@@ -1771,3 +1771,6 @@ a.bz-row:hover{background:var(--surface-2)}
   .mini b{font-size:15px}
 }
 .ar-head > div{min-width:0;max-width:100%}
+/* Offenes Pop-up: Hintergrund steht still, gescrollt wird nur im Pop-up */
+html:has(.overlay:not([hidden])){overflow:hidden}
+.overlay,.overlay *{overscroll-behavior:contain}

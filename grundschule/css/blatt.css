@@ -175,7 +175,7 @@ body.ab-zieht,body.ab-zieht *{cursor:grabbing!important;user-select:none}
 .ab-pop .ab-kat-el.an{color:var(--akzent);font-weight:800}
 .ab-pop .ab-kat-kopf{display:flex;padding:6px 6px;font-size:13px}
 
-.ab-pop{position:fixed;z-index:150;background:var(--karte);border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.16);padding:5px;min-width:180px;border:1px solid var(--linie)}
+.ab-pop{overscroll-behavior:contain;position:fixed;z-index:150;background:var(--karte);border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.16);padding:5px;min-width:180px;border:1px solid var(--linie)}
 .ab-pop.breit{min-width:260px}
 .ab-pop button{display:block;width:100%;text-align:left;padding:7px 12px;border-radius:8px;font-size:14px;font-weight:700}
 .ab-pop button small{display:block;font-size:11.5px;font-weight:600;color:var(--hell)}
