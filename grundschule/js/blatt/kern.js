@@ -211,7 +211,46 @@ function lhWort(s, xx, bl, sz, farbe, d) {
   s.lh.forEach((g, j) => { if (g.vp) out += `<circle cx="${r2(xx + (pos[j][0] + pos[j][1]) / 2 * k)}" cy="${r2(bl + d * .17)}" r="${r2(d * .065)}" fill="${g.vp}"/>`; });
   return out;
 }
+/* ---------- Direkt bearbeiten: jedes Textelement eines Bausteins bekommt eine Nummer ----------
+   Änderungen stehen im Baustein unter b.tx[nr] = {o: Originaltext, t, b, i, u, m, farbe} und gelten nur,
+   solange der Originaltext noch passt (nach „Neu würfeln“ verfallen sie von selbst). */
+let TX = null;
+const txStart = (b, def) => { TX = { b, def, ov: b.tx || {}, n: 0, info: [], meta: null }; };
+const txEnde = () => { const t = TX; TX = null; return t ? { info: t.info } : null; };
+const txMeta = m => { if (TX) TX.meta = m; };
+// Zahlen, die zusammenhängen oder aus einem Muster kommen, dürfen nicht einzeln geändert werden
+const ZUSAMMEN = new Set(["zahlenmauer", "rechendreieck", "zahlenhaus", "zauberdreieck", "zauberquadrat", "rechenquadrat", "malplushaus", "zahlenkette", "rechenschlange", "zahlengitter", "rechentabelle", "hundertertafel", "stellenwert", "schriftlich", "ziffernkarten", "werbinich", "zahlenstrahl", "rechenstrich", "zwanzigerfeld", "geld", "uhr", "groessen", "sachaufgabe", "daten"]);
+const RAETSEL = new Set(["suchsel", "kreuzwort", "buchstabensalat", "lesespur", "silben", "abc", "satzbau"]);
+function sperrGrund(T, t) {
+  const b = T.b, def = T.def; if (!def?.gen || T.meta?.frei) return "";
+  const s = String(t).trim(); if (!s) return "";
+  if (!/\p{L}/u.test(s)) {
+    if (def.kat !== "mathe" && !/\d/.test(s)) return "";
+    if (b.aufbau && b.aufbau !== "zufall") return "Teil des Musters – über die Einstellungen ändern";
+    if (ZUSAMMEN.has(b.typ)) return "Hängt mit den anderen Zahlen zusammen – über die Einstellungen ändern oder neu würfeln";
+    return "Wird aus den Einstellungen erzeugt – dort ändern oder neu würfeln";
+  }
+  if (RAETSEL.has(b.typ) && !/:$/.test(s)) return [...s].length <= 2 ? "Gehört zum Rätsel – sonst stimmt die Lösung nicht mehr" : "Gehört zur Aufgabe – Wörter über die Einstellungen ändern";
+  return "";
+}
 function textEl(xx, y, t, o) {
+  let ov = null, n = -1;
+  if (TX && !o.ohneTx && o.farbe !== FARBE.loes) {
+    n = TX.n++;
+    const v = TX.ov[n], orig = t;
+    if (v && v.o === t) { ov = v; if (v.t != null) t = v.t; o = { ...o, b: v.b ?? o.b, i: v.i ?? o.i, farbe: v.farbe || o.farbe }; }
+    TX.info[n] = { t: orig, fam: o.fam || "GS", size: o.size || 14, b: !!o.b, i: !!o.i, u: !!ov?.u, m: !!ov?.m, farbe: o.farbe || FARBE.tinte, sperre: sperrGrund(TX, orig), meta: TX.meta };
+  }
+  const el = textElRoh(xx, y, t, o, n >= 0 ? ` data-b="${x(TX.b.id)}" data-ti="${n}"` : "");
+  if (!ov || !(ov.u || ov.m) || !el) return el;
+  const fam = o.fam || "GS", d = (o.size || 14) * PT; let w = mess(t.trim(), fam, o.size || 14, o.b, o.i), x0 = xx;
+  if (o.anchor === "mitte") x0 -= w / 2; else if (o.anchor === "rechts") x0 -= w;
+  const vorn = /^ +/.exec(t); if (vorn) x0 += mess(vorn[0], fam, o.size || 14, o.b, o.i);
+  const f = o.farbe || FARBE.tinte;
+  return (ov.m ? `<rect x="${r2(x0 - .3)}" y="${r2(y - d * .82)}" width="${r2(w + .6)}" height="${r2(d * 1.08)}" fill="${FARBE.mark}"/>` : "") + el
+    + (ov.u ? `<line x1="${r2(x0)}" x2="${r2(x0 + w)}" y1="${r2(y + d * .14)}" y2="${r2(y + d * .14)}" stroke="${f}" stroke-width="${r2(d * .055)}"/>` : "");
+}
+function textElRoh(xx, y, t, o, attrZusatz = "") {
   const fam = o.fam || "GS", size = (o.size || 14) * PT, farbe = o.farbe || FARBE.tinte;
   let w = 0;
   if (o.anchor === "mitte" || o.anchor === "rechts") { w = mess(t, fam, o.size || 14, o.b, o.i); xx -= o.anchor === "mitte" ? w / 2 : w; }
@@ -219,8 +258,25 @@ function textEl(xx, y, t, o) {
   t = t.replace(/ +$/, ""); if (!t) return "";
   const andika = fam === "Andika";
   const attr = `font-family="${fam}" font-size="${r2(size)}" fill="${farbe}"${andika && o.b ? ' font-weight="bold"' : ""}${andika && o.i ? ' font-style="italic"' : ""}${!andika && o.b ? ` stroke="${farbe}" stroke-width="${r2(size * .045)}" stroke-linejoin="round"` : ""}`;
-  if (!andika && o.i) return `<g transform="translate(${r2(xx)} ${r2(y)}) skewX(-11)"><text x="0" y="0" ${attr}>${x(t)}</text></g>`;
-  return `<text x="${r2(xx)}" y="${r2(y)}" ${attr}>${x(t)}</text>`;
+  if (!andika && o.i) return `<g transform="translate(${r2(xx)} ${r2(y)}) skewX(-11)"><text x="0" y="0" ${attr}${attrZusatz}>${x(t)}</text></g>`;
+  return `<text x="${r2(xx)}" y="${r2(y)}" ${attr}${attrZusatz}>${x(t)}</text>`;
+}
+/* Rechenaufgabe mit genau einer Lücke lösen: "4 + 3 = {}", "{} + 3 = 7", "12 {o} 9" → Lösungstext oder null */
+function loeseAufgabe(t) {
+  t = String(t || ""); const n = (t.match(/\{o?\}/g) || []).length; if (n !== 1) return null;
+  const tausend = /\d[ .\u202f]\d{3}/.test(t);
+  const norm = s => s.replace(/(\d)[ .\u202f](?=\d{3}(?!\d))/g, "$1").replace(/[·×]/g, "*").replace(/:/g, "/").replace(/[−–]/g, "-").replace(/,/g, ".").replace(/\s+/g, "");
+  const ev = s => { s = norm(s); if (!s || !/^[\d+\-*/().]+$/.test(s)) return NaN; try { const v = Function("return (" + s + ")")(); return typeof v === "number" && isFinite(v) ? Math.round(v * 1e6) / 1e6 : NaN; } catch { return NaN; } };
+  const aus = v => { if (!Number.isInteger(v) && Math.abs(v * 100 - Math.round(v * 100)) > 1e-6) return null; const s = Number.isInteger(v) ? String(v) : v.toFixed(2).replace(/0$/, "").replace(".", ","); return tausend && Math.abs(v) >= 1000 ? s.replace(/\B(?=(\d{3})+(?!\d))/g, " ") : s; };
+  if (t.includes("{o}")) { const [a, b] = t.split("{o}"); const va = ev(a), vb = ev(b); return isNaN(va) || isNaN(vb) ? null : va < vb ? "<" : va > vb ? ">" : "="; }
+  const teile = t.split("="); if (teile.length !== 2) return null;
+  const [l, r] = teile;
+  if (r.trim() === "{}") { const v = ev(l); return isNaN(v) ? null : aus(v); }
+  if (l.trim() === "{}") { const v = ev(r); return isNaN(v) ? null : aus(v); }
+  const ziel = ev(r.includes("{}") ? l : r), seite = r.includes("{}") ? r : l;
+  if (isNaN(ziel)) return null;
+  for (let v = 0; v <= 100000; v++) if (ev(seite.replace("{}", v)) === ziel) return aus(v);
+  return null;
 }
 /* einzeilige Beschriftung mit Schriftwechsel für fehlende Zeichen */
 function txt(xx, y, t, o = {}) {
@@ -386,6 +442,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+return { txStart, txEnde, txMeta, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
 })();

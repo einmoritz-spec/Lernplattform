@@ -15,6 +15,9 @@ function ctxBasis(doc, loes) {
   return { fam: FAM[s.schrift] || "GS", size: s.groesse || 15, lh: 1.45, lin: s.lin || "2", linK, loes: !!loes, doc };
 }
 
+/* Schriftart und -größe können je Baustein abweichen (Start → Schrift bei gewähltem Baustein) */
+const ctxBaustein = (c0, b, w) => ({ ...c0, w, ...(b.fam && FAM[b.fam] ? { fam: FAM[b.fam] } : {}), ...(b.fs ? { size: c0.size * b.fs } : {}) });
+
 /* Kopf des Blatts */
 function kopf(doc, w) {
   const s = doc.s, k = s.kopf || {}, c = ctxBasis(doc), fam = c.fam;
@@ -78,10 +81,14 @@ function rendere(b, c, nr) {
   const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + "|" + nr + "|" + JSON.stringify(lhB) + JSON.stringify(lhA);
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
-  let r;
+  let r, tx = null;
   try {
-    const body = def ? AB.mitLesehilfe(lhB, () => def.render(b, c)) : { h: 8, svg: "" };
-    const a = def ? AB.mitLesehilfe(lhA, () => anweisung(b, c, nr)) : null;
+    let body, a;
+    AB.txStart(b, def);
+    try {
+      body = def ? AB.mitLesehilfe(lhB, () => def.render(b, c)) : { h: 8, svg: "" };
+      a = def ? AB.mitLesehilfe(lhA, () => anweisung(b, c, nr)) : null;
+    } finally { tx = AB.txEnde(); }
     // Klick irgendwo auf den Baustein → passendes Feld in der Seitenleiste
     const haupt = def && (def.haupt || ((def.f || []).find(f => ["lang", "raster", "text"].includes(f.t) && f.k && (!f.wenn || f.wenn(b))) || (def.f || []).find(f => f.k && f.t !== "wuerfel" && (!f.wenn || f.wenn(b))))?.k);
     const feld = haupt && body.h ? { t: "feld", k: haupt, x: 0, y: 0, w: c.w, h: body.h } : null;
@@ -90,6 +97,7 @@ function rendere(b, c, nr) {
       r = { h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off, zieh: body.zieh,
         zonen: [a.zone, ...(feld ? [{ ...feld, y: off }] : []), ...(body.zonen || []).map(z => ({ ...z, y: z.y + off }))] };
     } else r = { ...body, br: body.br || [], kopfH: 0, zonen: [...(feld ? [feld] : []), ...(body.zonen || [])] };
+    r.tx = tx;
   } catch (e) {
     console.error(e);
     r = { h: 10, svg: S.rect(0, 0, c.w, 10, { farbe: FARBE.loes, strich: "1 1" }) + txt(2, 6.5, "Fehler in diesem Baustein", { fam: "Andika", size: 10, farbe: FARBE.loes }), br: [], kopfH: 0 };
@@ -129,7 +137,7 @@ function layout(doc, o = {}) {
       const def = B[t.b.typ];
       const hatNr = s.nummern !== false && def.anw !== undefined && (t.b.anw || "").trim() && t.b.nr !== false;
       t.nr = hatNr ? ++nr : 0;
-      t.x = xx; t.w = z.teile.length === 1 && t.f < 1 ? w : w; t.r = rendere(t.b, { ...c0, w }, t.nr);
+      t.x = xx; t.w = z.teile.length === 1 && t.f < 1 ? w : w; t.r = rendere(t.b, ctxBaustein(c0, t.b, w), t.nr);
       xx += w + ABSTAND;
     }
     z.h = Math.max(...z.teile.map(t => t.r.h));
@@ -193,5 +201,5 @@ function seiteSvg(L, p, doc, o = {}) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="#fff"/>${svg}</svg>`;
 }
 
-Object.assign(AB, { layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
+Object.assign(AB, { ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();

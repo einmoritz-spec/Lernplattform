@@ -179,7 +179,12 @@ baustein("paeckchen", {
       if (!d.items) paeckchenGen(d);
       const its = d.items, sp = Math.max(1, Math.min(d.sp || 3, its.length || 1)), cw = (c.w - gap * (sp - 1)) / sp;
       const proSp = Math.ceil(its.length / sp);
-      for (let s = 0; s < sp; s++) its.slice(s * proSp, (s + 1) * proSp).forEach((it, i) => { svg += zeichneAufgabe(it, s * (cw + gap), i * lh + lh * .68, o).svg; });
+      // Gemischte Päckchen: Aufgaben direkt auf dem Blatt änderbar, die Lösung rechnet sich neu
+      for (let s = 0; s < sp; s++) its.slice(s * proSp, (s + 1) * proSp).forEach((it, i) => {
+        AB.txMeta(AB.loeseAufgabe(it.t) != null ? { frei: true, aufgabe: s * proSp + i } : null);
+        svg += zeichneAufgabe(it, s * (cw + gap), i * lh + lh * .68, o).svg;
+      });
+      AB.txMeta(null);
       for (let i = 1; i <= proSp; i++) br.push(i * lh);
       h = proSp * lh;
     }
