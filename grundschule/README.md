@@ -83,6 +83,14 @@ Abschnitte nur für ein Land: `## Sachinfo [th]`.
 
 Die Illustrationen werden mit `python3 tools/bilder.py` erzeugt (benötigt `fonttools` und `brotli`).
 
+## Arbeitsblatt-Editor
+
+Unter `js/blatt/`: `kern.js` (Textsatz, Lineaturen, Symbole), `layout.js` (Spalten, Nummern, Seitenumbruch), `bausteine-basis.js`, `bausteine-mathe.js`, `bausteine-deutsch.js`, `vorlagen.js`, `editor.js`, `export.js` (PDF über jsPDF + svg2pdf, Word über docx), `speicher.js` (IndexedDB, immer geladen). Bibliotheken in `../gemeinsam/lib/`. Plan: `plan/ARBEITSBLATT_PLAN.md`.
+
+Ein Baustein: `AB.baustein(typ, { name, kat, ic, neu(), anw, f: [Felder], gen(d), render(d, c) → {h, svg, br}, word(d, c, W) })` – alle Maße in mm, `br` sind mögliche Seitenumbruchstellen.
+
+Schriften: Grundschrift (© Grundschulverband e. V. / Laborschule Bielefeld, nur nicht kommerziell), Andika (SIL OFL).
+
 ## Tastatur
 
 ←/→ Unterleiste · ↑/↓ Seitenleiste · Strg+←/→ Fach · Esc zurück · f Suche · h Kopfzeile · m Merkliste · a Arbeitsblatt

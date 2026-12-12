@@ -1,0 +1,165 @@
+/* Arbeitsblatt – Seitenaufbau (gemeinsam für Bildschirm, Druck, PDF, Word) */
+(() => {
+"use strict";
+const { B, FAM, FARBE, PT, satz, txt, txtBreite, S, r2, symbol, stern } = AB;
+const BRUCH = { "1": 1, "3/4": .75, "2/3": 2 / 3, "1/2": .5, "1/3": 1 / 3, "1/4": .25 };
+const ABSTAND = 5;
+const cache = new Map();
+
+function masse(s) { return s.format === "quer" ? { W: 297, H: 210 } : { W: 210, H: 297 }; }
+function ctxBasis(doc, loes) {
+  const s = doc.s;
+  return { fam: FAM[s.schrift] || "GS", size: s.groesse || 15, lh: 1.45, lin: s.lin || "2", loes: !!loes, doc };
+}
+
+/* Kopf des Blatts */
+function kopf(doc, w) {
+  const s = doc.s, k = s.kopf || {}, c = ctxBasis(doc), fam = c.fam;
+  const felder = [["name", "Name", 52], ["klasse", "Klasse", 20], ["datum", "Datum", 30], ["nr", "Nr.", 14]].filter(f => k[f[0]]);
+  if (!s.titel && !felder.length) return { h: 0, svg: "" };
+  const fs = c.size * .72;
+  let fb = felder.reduce((a, f) => a + txtBreite(f[1] + ":", { fam, size: fs }) + 2 + f[2] + 5, 0);
+  let svg = "", zeileY = 9;
+  // Felder rechts
+  let xx = w - fb + 5;
+  const titelW = w - fb - 4;
+  const t = s.titel ? satz([{ t: s.titel, b: true }], { w: Math.max(60, titelW), size: c.size * 1.45, fam, lh: 1.15 }) : { h: 0, svg: "" };
+  const h = Math.max(t.h, 10) + 2;
+  zeileY = h - 2.2;
+  for (const [, l, lw] of felder) {
+    svg += txt(xx, zeileY, l + ":", { fam, size: fs, farbe: "#333" });
+    xx += txtBreite(l + ":", { fam, size: fs }) + 2;
+    svg += S.linie(xx, zeileY + .6, xx + lw, zeileY + .6, { d: .3 });
+    xx += lw + 5;
+  }
+  svg += `<g transform="translate(0 ${r2(h - t.h - 1.2)})">${t.svg}</g>`;
+  svg += S.linie(0, h + 1.2, w, h + 1.2, { d: .5 });
+  return { h: h + 1.2, svg };
+}
+
+/* Arbeitsanweisung über einem Baustein */
+function anweisung(b, c, nr) {
+  const def = B[b.typ]; if (def.anw === undefined) return null;
+  const text = (b.anw || "").trim();
+  if (!text && !nr && !(b.sym || []).length && !b.niveau) return null;
+  const d = c.size * PT, r = d * .56;
+  let xx = 0, svg = "";
+  if (nr) {
+    svg += S.kreis(r, d * .62, r, { d: .35 }) + txt(r, d * .62 + d * .3, String(nr), { fam: "Andika", size: c.size * .78, b: true, anchor: "mitte" });
+    xx = 2 * r + 2.2;
+  }
+  for (const sy of b.sym || []) { svg += symbol(sy, xx, d * .62 - d * .55, d * 1.1); xx += d * 1.1 + 1.6; }
+  if ((b.sym || []).length) xx += .6;
+  const sternW = b.niveau ? b.niveau * d * .62 + 2 : 0;
+  const t = satz(text, { w: c.w - xx - sternW, size: c.size, fam: c.fam, lh: 1.3, x0: xx });
+  svg += t.svg;
+  for (let i = 0; i < (b.niveau || 0); i++) svg += stern(c.w - (b.niveau - i) * d * .62 + d * .28, d * .55, d * .26, "#e0a400", "#c38b00");
+  return { h: Math.max(t.h, d * 1.3), svg };
+}
+
+/* einen Baustein rendern (mit Zwischenspeicher) */
+function rendere(b, c, nr) {
+  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + c.loes + "|" + nr;
+  if (cache.has(key)) return cache.get(key);
+  const def = B[b.typ];
+  let r;
+  try {
+    const body = def ? def.render(b, c) : { h: 8, svg: "" };
+    const a = def ? anweisung(b, c, nr) : null;
+    if (a) {
+      const off = a.h + (body.h ? 2 : 0);
+      r = { h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off };
+    } else r = { ...body, br: body.br || [], kopfH: 0 };
+  } catch (e) {
+    console.error(e);
+    r = { h: 10, svg: S.rect(0, 0, c.w, 10, { farbe: FARBE.loes, strich: "1 1" }) + txt(2, 6.5, "Fehler in diesem Baustein", { fam: "Andika", size: 10, farbe: FARBE.loes }), br: [], kopfH: 0 };
+  }
+  if (cache.size > 800) cache.clear();
+  cache.set(key, r);
+  return r;
+}
+
+/* ganzes Dokument auf Seiten verteilen */
+function layout(doc, o = {}) {
+  const s = doc.s, { W, H } = masse(s), m = s.rand ?? 14, cw = W - 2 * m;
+  const c0 = ctxBasis(doc, o.loes);
+  const k = kopf(doc, cw);
+  const unten = H - m - (s.seitenzahl ? 4 : 0);
+  // Zeilen bilden
+  const zeilen = []; let zeile = null, summe = 0, nr = 0;
+  for (const b of doc.bs) {
+    const def = B[b.typ]; if (!def) continue;
+    if (def.umbruch) { zeilen.push({ umbruch: true, b }); zeile = null; continue; }
+    const f = BRUCH[b.br] || 1;
+    if (!zeile || summe + f > 1.001 || f === 1) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
+    zeile.teile.push({ b, f }); summe += f;
+    if (f === 1) zeile = null;
+  }
+  // rendern
+  for (const z of zeilen) {
+    if (z.umbruch) continue;
+    let xx = 0;
+    for (const t of z.teile) {
+      const w = t.f * (cw + ABSTAND) - ABSTAND;
+      const def = B[t.b.typ];
+      const hatNr = s.nummern !== false && def.anw !== undefined && (t.b.anw || "").trim() && t.b.nr !== false;
+      t.nr = hatNr ? ++nr : 0;
+      t.x = xx; t.w = z.teile.length === 1 && t.f < 1 ? w : w; t.r = rendere(t.b, { ...c0, w }, t.nr);
+      xx += w + ABSTAND;
+    }
+    z.h = Math.max(...z.teile.map(t => t.r.h));
+  }
+  // verteilen
+  const seiten = [];
+  const neueSeite = () => { const p = { stuecke: [], nr: seiten.length }; seiten.push(p); return p; };
+  let seite = neueSeite();
+  const oben = i => m + (i === 0 && k.h ? k.h + 5 : 0);
+  let y = oben(0);
+  const setze = (t, off, h) => seite.stuecke.push({ b: t.b, x: m + t.x, y, w: t.w, off, h, ganz: t.r.h, r: t.r, nr: t.nr });
+  for (const z of zeilen) {
+    if (z.umbruch) { seite.stuecke.push({ b: z.b, x: m, y, w: cw, off: 0, h: 0, ganz: 0, r: { svg: "" }, umbruch: true }); seite = neueSeite(); y = oben(seite.nr); continue; }
+    if (z.h === 0 && z.teile.every(t => !t.r.h)) { z.teile.forEach(t => setze(t, 0, 0)); continue; }
+    if (y + z.h <= unten + .01) { z.teile.forEach(t => setze(t, 0, t.r.h)); y += z.h + ABSTAND; continue; }
+    if (z.teile.length === 1 && z.teile[0].r.br.length) {
+      const t = z.teile[0]; let off = 0;
+      while (true) {
+        const rest = t.r.h - off;
+        if (y + rest <= unten + .01) { setze(t, off, rest); y += rest + ABSTAND; break; }
+        const platz = unten - y;
+        const bruch = [...t.r.br].reverse().find(p => p > off + Math.max(8, t.r.kopfH + 4) && p - off <= platz && p < t.r.h - 1);
+        if (bruch == null) {
+          if (y > oben(seite.nr) + .01) { seite = neueSeite(); y = oben(seite.nr); continue; }
+          const h = Math.min(rest, unten - y); setze(t, off, h); off += h; seite = neueSeite(); y = oben(seite.nr); if (off >= t.r.h - .01) break; continue;
+        }
+        setze(t, off, bruch - off); off = bruch; seite = neueSeite(); y = oben(seite.nr);
+      }
+      continue;
+    }
+    if (y > oben(seite.nr) + .01) { seite = neueSeite(); y = oben(seite.nr); }
+    z.teile.forEach(t => setze(t, 0, Math.min(t.r.h, unten - y)));
+    y += Math.min(z.h, unten - y) + ABSTAND;
+  }
+  return { W, H, m, cw, kopf: k, seiten, unten };
+}
+
+/* SVG einer Seite */
+function seiteSvg(L, p, doc, o = {}) {
+  let svg = "", defs = "";
+  if (p.nr === 0 && L.kopf.h) svg += `<g transform="translate(${L.m} ${L.m})">${L.kopf.svg}</g>`;
+  p.stuecke.forEach((st, i) => {
+    if (!st.h && !st.r.svg) return;
+    if (st.off === 0 && st.h >= st.ganz - .01) svg += `<g transform="translate(${r2(st.x)} ${r2(st.y)})">${st.r.svg}</g>`;
+    else {
+      const id = `c${p.nr}_${i}_${o.id || ""}`;
+      const y0 = st.off > 0 ? st.y + .3 : st.y - .4, y1 = st.y + st.h + .4;
+      defs += `<clipPath id="${id}"><rect x="${r2(st.x - 3)}" y="${r2(y0)}" width="${r2(st.w + 6)}" height="${r2(y1 - y0)}"/></clipPath>`;
+      svg += `<g clip-path="url(#${id})"><g transform="translate(${r2(st.x)} ${r2(st.y - st.off)})">${st.r.svg}</g></g>`;
+    }
+  });
+  for (const f of doc.frei || []) if ((f.seite || 0) === p.nr && f.src) svg += S.bild(f.src, f.x, f.y, f.w, f.w * (f.ratio || .75)) + (f.rahmen ? S.rect(f.x, f.y, f.w, f.w * (f.ratio || .75), { d: .35 }) : "");
+  if (doc.s.seitenzahl && L.seiten.length > 1) svg += txt(L.W / 2, L.H - L.m + 3, `S. ${p.nr + 1}`, { fam: "Andika", size: 8, farbe: FARBE.grau, anchor: "mitte" });
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="#fff"/>${svg}</svg>`;
+}
+
+Object.assign(AB, { layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND });
+})();
