@@ -223,7 +223,7 @@ AB.exportWord = async (doc, art) => {
       const b = t.b, def = B[b.typ], c = { ...c0, w }, out = [];
       if (freiVor.has(b.id)) out.push(await freiAbsatz(freiVor.get(b.id)));
       // Arbeitsanweisung: Nummer und Symbole als kleines Bild, Text bearbeitbar
-      const a = def.anw !== undefined ? anweisung({ ...b, anw: "" , niveau: 0 }, { ...c, w: 200 }, t.nr) : null;
+      const a = def.anw !== undefined ? anweisung({ ...b, anw: "", niveau: 0 }, { ...c, w: 200 }, t.nr) : null;
       const text = (b.anw || "").trim();
       if (text || (a && (t.nr || (b.sym || []).length))) {
         const kids = [];
@@ -236,9 +236,10 @@ AB.exportWord = async (doc, art) => {
         if (b.niveau) kids.push(new D.TextRun({ text: "  " + "★".repeat(b.niveau), color: "E0A400", size: Math.round(c.size * 1.4) }));
         out.push(new D.Paragraph({ children: kids, keepNext: true, spacing: { after: 100 } }));
       }
-      if (def.word) out.push(...await def.word(b, c, W));
+      // mit Lesehilfe als Bild, damit Bögen und Farben auch in Word erhalten bleiben
+      if (def.word && !AB.lesehilfeVon?.(doc, b)) out.push(...await def.word(b, c, W));
       else {
-        const r = def.render(b, c);
+        const r = AB.mitLesehilfe(AB.lesehilfeVon?.(doc, b), () => def.render(b, c));
         if (r.h > 0) {
           // sehr hohe Bausteine an den Umbruchstellen in Teile schneiden
           const max = Hp - 2 * m - 30;

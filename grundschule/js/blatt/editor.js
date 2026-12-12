@@ -29,6 +29,7 @@ const IC = {
   wuerfel: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="15" r="1" fill="currentColor"/><circle cx="15" cy="9" r="1" fill="currentColor"/><circle cx="9" cy="15" r="1" fill="currentColor"/></svg>',
   frei: '<svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3"/></svg>',
   pfeil: '<svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg>',
+  alle: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>',
 };
 
 let app = null, doc = null, wahl = null, wahlFrei = null, zeigeLoes = false, geteilt = false;
@@ -63,6 +64,9 @@ function planeRender() { if (renderGeplant) return; renderGeplant = true; reques
 function neuerBaustein(typ) {
   const def = B[typ];
   const b = { id: uid(), typ, br: "1", ...(def.neu ? JSON.parse(JSON.stringify(def.neu())) : {}) };
+  // Voreinstellung der Klassenstufe des Blatts (Zahlenraum usw.)
+  const kv = doc?.s?.klasse && AB.klassenVorgabe ? AB.klassenVorgabe(typ, doc.s.klasse) : null;
+  if (kv) Object.assign(b, kv);
   if (def.anw !== undefined && b.anw === undefined) b.anw = def.anw;
   if (def.gen) def.gen(b);
   return b;
@@ -85,10 +89,12 @@ async function zeige(a, teil) {
   await ABSpeicher.init();
   await AB.schriftenLaden();
   geteilt = false;
+  if (teil?.[0] === "alle") { zeigeBrowser(); return; }
   if (teil?.[0] === "teilen" && teil[1]) { await teilenOeffnen(teil[1]); geteilt = true; }
   else if (teil?.[0] && ABSpeicher.holen(teil[0])) ABSpeicher.setze(teil[0]);
   doc = ABSpeicher.aktuell();
   migrieren(doc);
+  if (!geteilt) { doc.geoeffnet = Date.now(); ABSpeicher.speichere(doc); }
   if (wahl && !doc.bs.find(b => b.id === wahl)) wahl = null;
   document.body.classList.toggle("ab-geteilt", geteilt);
   document.body.classList.add("ab-modus");
@@ -113,7 +119,8 @@ function migrieren(d) { // ältere Einträge (z, Lineatur „Blatt“) bleiben g
 
 /* ---------- Unterleiste: Blätter + Werkzeuge ---------- */
 function baueLeiste() {
-  const chips = geteilt ? "" : ABSpeicher.liste().map(d => `<a href="#/arbeitsblatt/${d.id}" class="ul-l ${d.id === doc.id ? "aktiv" : ""}">${esc(d.name || "Arbeitsblatt")}</a>`).join("")
+  const zuletzt = ABSpeicher.liste().slice().sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, 5).sort((a, b) => (a.erstellt || 0) - (b.erstellt || 0));
+  const chips = geteilt ? "" : `<a href="#/arbeitsblatt/alle" class="ab-plus ab-alle" data-tip="Alle Blätter">${IC.alle}</a>` + zuletzt.map(d => `<a href="#/arbeitsblatt/${d.id}" class="ul-l ${d.id === doc.id ? "aktiv" : ""}">${esc(d.name || "Arbeitsblatt")}</a>`).join("")
     + `<button class="ab-plus" id="abNeu" data-tip="Neues Blatt">${IC.plus}</button>`;
   const k = (id, ic, tip) => `<button class="ab-ik" id="${id}" data-tip="${tip}">${ic}</button>`;
   app.unterleiste(`${chips}<div class="rechts ab-werkzeuge">
@@ -336,6 +343,9 @@ function zeigeEig() {
     const s = doc.s;
     box.innerHTML = kopfZeile("Blatt") + `<div class="ab-felder">${felder([
       { t: "text", k: "name", l: "Name des Blatts", ziel: "doc" },
+      { t: "wahl", k: "klasse", l: "Klassenstufe", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" },
+      { t: "knopf", a: "klasseAlle", l: "Klassenstufe auf alle Bausteine anwenden", wenn: s => s.klasse },
+      { t: "text", k: "ordner", l: "Ordner", platzhalter: "z. B. Herbst, Einmaleins …" },
       { t: "text", k: "titel", l: "Überschrift" },
       { t: "mehr", k: "kopf", l: "Kopfzeile", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] },
       { t: "wahl", k: "schrift", l: "Schrift", o: Object.entries(FAM_NAME).map(([k, v]) => [k, v.replace("Grundschrift mit Grundlinie", "Mit Grundlinie")]) },
@@ -350,6 +360,10 @@ function zeigeEig() {
       { t: "an", k: "duplex", l: "Beidseitig drucken", wenn: s => s.loch },
       { t: "an", k: "nummern", l: "Aufgaben nummerieren" },
       { t: "an", k: "seitenzahl", l: "Seitenzahlen" },
+      { t: "mehr", k: "lh", l: "Lesehilfe", o: [["boegen", "Silbenbögen"], ["farbe", "Silben farbig"], ["trenn", "Silbenpunkte"], ["anw", "Auch Anweisungen"]] },
+      { t: "wahl", k: "lhVokale", l: "Vokale", o: [["aus", "Aus"], ["punkt", "Punkt"], ["rot", "Rot"], ["rotblau", "Rot/blau"]], std: "aus" },
+      { t: "wahl", k: "lhAb", l: "Silbenhilfe ab", o: [["1", "1 Silbe"], ["2", "2 Silben"], ["3", "3 Silben"]], std: "2", wenn: s => s.lh?.boegen || s.lh?.farbe || s.lh?.trenn },
+      { t: "knopf", a: "lhKopie", l: "Fassung mit Lesehilfe als neues Blatt" },
       { t: "knopf", a: "blattWeg", l: "Blatt löschen", gefahr: true },
     ], s, "s")}</div>`;
     bindeFelder(box, s, false);
@@ -360,6 +374,7 @@ function zeigeEig() {
   if (def.stufen) vorne.push({ t: "stufe" });
   const hinten = def.umbruch ? [] : [{ t: "breite" }];
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
+  if (AB.lesehilfeVon?.(doc, {}) ) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
   box.innerHTML = kopfZeile(esc(def.name), `<button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button>`)
     + `<div class="ab-felder">${felder([...vorne, ...def.f.filter(f => !f.t || f.t !== "suche" || app.aufgabenListe), ...hinten], b, "b")}</div>`;
   bindeFelder(box, b, true);
@@ -406,7 +421,7 @@ function felder(liste, d, ziel) {
     const id = "abf" + i, [lt, lh] = teileLabel(f.l), lab = f.l ? `<label for="${id}">${esc(lt)}${lh ? `<small class="ab-hint">${esc(lh)}</small>` : ""}</label>` : "";
     const wert = f.ziel === "doc" ? doc[f.k] : d[f.k];
     switch (f.t) {
-      case "text": return `<div class="ab-f">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} value="${esc(wert ?? "")}"></div>`;
+      case "text": return `<div class="ab-f">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.platzhalter ? `placeholder="${esc(f.platzhalter)}"` : ""} value="${esc(wert ?? "")}"></div>`;
       case "lang": if (f.rich) return `<div class="ab-f">${lab}${richFeld(f.k, wert, f.zeilen || 4, f.gen)}</div>`;
         return `<div class="ab-f">${lab}<textarea id="${id}" data-k="${f.k}" rows="${f.zeilen || 4}" ${f.gen ? "data-gen" : ""}>${esc(wert ?? "")}</textarea></div>`;
       case "zahl": return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${wert ?? f.std ?? f.min ?? ""}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
@@ -616,6 +631,7 @@ function bindeFelder(box, d, istBaustein) {
   const ziel = el => el.dataset.ziel === "doc" ? doc : d;
   const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) def.gen(d); };
   const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen); ziel(el)[k] = v;
+    if (k === "klasse" && !istBaustein && AB.KLASSE_BLATT?.[v]) { Object.assign(doc.s, AB.KLASSE_BLATT[v]); AB.setzeLinEigen(doc.s); }
     if (/^lm/.test(k)) { AB.setzeLinEigen(doc.s); $$(".ab-lin button", box).forEach(bt => { const sv = bt.querySelector("svg"); if (sv) sv.outerHTML = linBild(bt.dataset.v || doc.s.lin || "2"); }); } if (k === "name" && el.dataset.ziel === "doc") baueLeiste(); if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); geaendert(!!panelNeu); if (!panelNeu) liveNeu(box, d); };
   $$("input[type=text][data-k], textarea[data-k]", box).forEach(el => el.oninput = () => setze(el, el.dataset.k, el.value, true, false));
   $$("input[type=number][data-k]", box).forEach(el => el.onchange = el.oninput = () => { const v = parseFloat(el.value); if (isNaN(v)) return; setze(el, el.dataset.k, Math.max(+el.min || -1e9, Math.min(+el.max || 1e9, v)), true, false); });
@@ -695,6 +711,13 @@ function bindeFelder(box, d, istBaustein) {
     }
     else if (a === "freiZurueck") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); const b = { ...neuerBaustein("bild"), src: d.src, ratio: d.ratio, rahmen: d.rahmen }; doc.bs.push(b); wahlFrei = null; wahl = b.id; geaendert(true); }
     else if (a === "freiweg") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); wahlFrei = null; geaendert(true); }
+    else if (a === "klasseAlle") { merken(); for (const b of doc.bs) { const kv = AB.klassenVorgabe?.(b.typ, doc.s.klasse); if (kv) { Object.assign(b, kv); B[b.typ].gen?.(b); } } geaendert(true); }
+    else if (a === "lhKopie") {
+      const n = JSON.parse(JSON.stringify(doc)); n.name = (doc.name || "Arbeitsblatt") + " (Lesehilfe)";
+      n.s.lh = { ...(doc.s.lh || {}) }; if (!n.s.lh.boegen && !n.s.lh.farbe && !n.s.lh.trenn) n.s.lh.boegen = true;
+      if (!n.s.lhVokale || n.s.lhVokale === "aus") n.s.lhVokale = "punkt";
+      const d2 = await ABSpeicher.neu(n); wahl = null; location.hash = "#/arbeitsblatt/" + d2.id;
+    }
     else if (a === "linStandard") { merken(); for (const x of ["ob", "mi", "un", "ab"]) delete doc.s["lm" + (doc.s.lin || "2") + x]; geaendert(true); }
     else if (def?.aktion?.[a]) { merken(); def.aktion[a](d); geaendert(true); }
   }
@@ -1003,6 +1026,71 @@ function tasten(e) {
     wahl = doc.bs[j].id; wahlFrei = null; zeichne(); zeigeEig();
     $(`.ab-bs[data-id="${wahl}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" });
   }
+}
+
+/* ---------- Alle Blätter: Übersicht mit Vorschau, Suche, Filter und Sortierung ---------- */
+const FACH = { mathe: "Mathematik", deutsch: "Deutsch", sache: "Sachunterricht" };
+function fachVon(d) {
+  const n = {}; for (const b of d.bs || []) { const k = B[b.typ]?.kat; if (FACH[k]) n[k] = (n[k] || 0) + 1; }
+  const ks = Object.keys(n); return !ks.length ? "" : ks.length === 1 ? ks[0] : "gemischt";
+}
+const vorschauCache = new Map();
+function vorschau(d) {
+  const key = d.id + ":" + (d.geaendert || 0);
+  if (vorschauCache.has(key)) return vorschauCache.get(key);
+  let svg = "";
+  try { const Lx = layout(d, { loes: false }); svg = Lx.seiten.length ? seiteSvg(Lx, Lx.seiten[0], d, { id: "v" + d.id }) : ""; } catch (e) { console.error(e); }
+  vorschauCache.set(key, svg); return svg;
+}
+let bAnsicht = lsGet("abAlle", { sort: "geaendert", klasse: "", fach: "", q: "" });
+function zeigeBrowser() {
+  document.body.classList.remove("ab-modus", "ab-geteilt", "kopf-zeigen");
+  app.kopf("");
+  const docs = ABSpeicher.liste();
+  app.unterleiste(`<span class="ul-l aktiv">Alle Blätter</span><button class="ab-plus" id="abNeu" data-tip="Neues Blatt">${IC.plus}</button>`);
+  const h = app.haupt();
+  const seg = (k, o) => `<div class="ab-seg klein" data-filter="${k}">${o.map(([v, n]) => `<button data-v="${v}" class="${(bAnsicht[k] || "") === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
+  h.innerHTML = `<div class="ab-alle-seite">
+    <div class="ab-alle-leiste">
+      <div class="ab-bib-suche">${IC.suche}<input type="search" id="abAlleSuche" placeholder="Blätter suchen" value="${esc(bAnsicht.q || "")}"></div>
+      ${seg("klasse", [["", "Alle Klassen"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]])}
+      ${seg("fach", [["", "Alle Fächer"], ["mathe", "Mathe"], ["deutsch", "Deutsch"], ["sache", "Sache"], ["gemischt", "Gemischt"]])}
+      <select id="abAlleSort"><option value="geaendert">Zuletzt bearbeitet</option><option value="erstellt">Neueste zuerst</option><option value="name">Name</option><option value="klasse">Klassenstufe</option></select>
+    </div>
+    <div id="abAlleListe"></div></div>`;
+  $("#abAlleSort").value = bAnsicht.sort;
+  const liste = () => {
+    const q = (bAnsicht.q || "").toLowerCase();
+    let ds = docs.filter(d => (!bAnsicht.klasse || String(d.s.klasse || "") === bAnsicht.klasse) && (!bAnsicht.fach || fachVon(d) === bAnsicht.fach)
+      && (!q || [d.name, d.s.titel, d.s.ordner, ...(d.bs || []).map(b => B[b.typ]?.name)].join(" ").toLowerCase().includes(q)));
+    const sort = { geaendert: (a, b) => (b.geaendert || 0) - (a.geaendert || 0), erstellt: (a, b) => (b.erstellt || 0) - (a.erstellt || 0), name: (a, b) => (a.name || "").localeCompare(b.name || "", "de"), klasse: (a, b) => (+a.s.klasse || 9) - (+b.s.klasse || 9) || (a.name || "").localeCompare(b.name || "", "de") }[bAnsicht.sort] || (() => 0);
+    ds.sort(sort);
+    // nach Ordnern gruppieren; Blätter ohne Ordner zuletzt
+    const gruppen = new Map(); for (const d of ds) { const o = (d.s.ordner || "").trim(); if (!gruppen.has(o)) gruppen.set(o, []); gruppen.get(o).push(d); }
+    const namen = [...gruppen.keys()].sort((a, b) => !a ? 1 : !b ? -1 : a.localeCompare(b, "de"));
+    const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: "numeric" }) : "";
+    const karte = d => { const f = fachVon(d); return `<div class="ab-karte" data-id="${d.id}"><div class="ab-karte-bild" data-vorschau="${d.id}"></div>
+      <div class="ab-karte-text"><b>${esc(d.name || "Arbeitsblatt")}</b><span>${[d.s.klasse ? "Klasse " + d.s.klasse : "", FACH[f] || (f === "gemischt" ? "Gemischt" : ""), datum(d.geaendert)].filter(Boolean).map(esc).join(" · ")}</span></div>
+      <div class="ab-karte-wz"><button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button></div></div>`; };
+    $("#abAlleListe").innerHTML = ds.length ? namen.map(n => `${gruppen.size > 1 || n ? `<h3 class="ab-alle-ordner">${esc(n || "Ohne Ordner")}<small>${gruppen.get(n).length}</small></h3>` : ""}<div class="ab-alle-raster">${gruppen.get(n).map(karte).join("")}</div>`).join("")
+      : `<div class="ab-alle-leer">Keine Blätter gefunden.</div>`;
+    // Vorschauen erst zeichnen, wenn sie sichtbar werden
+    const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target); const d = ABSpeicher.holen(e.target.dataset.vorschau); if (d) { migrieren(d); e.target.innerHTML = vorschau(d); } }), { rootMargin: "200px" });
+    $$("[data-vorschau]").forEach(el => io.observe(el));
+  };
+  liste();
+  const merke = () => lsSet("abAlle", bAnsicht);
+  $("#abAlleSuche").oninput = e => { bAnsicht.q = e.target.value; merke(); liste(); };
+  $("#abAlleSort").onchange = e => { bAnsicht.sort = e.target.value; merke(); liste(); };
+  $$("[data-filter]").forEach(sg => sg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; bAnsicht[sg.dataset.filter] = bt.dataset.v; merke(); $$("button", sg).forEach(x => x.classList.toggle("an", x === bt)); liste(); });
+  $("#abAlleListe").onclick = async e => {
+    const k = e.target.closest(".ab-karte"); if (!k) return;
+    const d = ABSpeicher.holen(k.dataset.id), a = e.target.closest("[data-a]")?.dataset.a;
+    if (a === "weg") { if (confirm(`„${d.name}“ wirklich löschen? Das lässt sich nicht rückgängig machen.`)) { await ABSpeicher.loesche(d.id); zeigeBrowser(); } return; }
+    if (a === "kopie") { const n = JSON.parse(JSON.stringify(d)); n.name = (d.name || "Arbeitsblatt") + " (Kopie)"; await ABSpeicher.neu(n); zeigeBrowser(); return; }
+    location.hash = "#/arbeitsblatt/" + d.id;
+  };
+  $("#unterleiste").onclick = e => { const b = e.target.closest("#abNeu"); if (b) neuMenue(b); };
 }
 
 return { zeige, weg };

@@ -40,6 +40,13 @@ Bei allen Mathe-Bausteinen einstellbar statt nur Zufall (Grundlage: Wittmann & M
 5. Sachunterricht: Kreislauf ergänzen, Zeitleiste, Beobachtungstagebuch, Venn-Vergleich, Bestimmungsschlüssel, Beetplan/Saatkalender
 6. Escape Room (eigener Plan, noch nicht begonnen)
 
+## Differenzierung, Klassenstufe, Blätter-Übersicht (Dez. 2026)
+- [x] Lesehilfe je Blatt: Silbenbögen, Silben farbig (blau/rot), Silbenpunkte, Vokale („Silbenkönige“) als Punkt, rot oder rot mit blauen Mitlauten; Silbenhilfe ab 1/2/3 Silben; wahlweise auch für Arbeitsanweisungen; je Baustein abschaltbar; „Fassung mit Lesehilfe als neues Blatt“ für einzelne Kinder
+  - Fachlich: Brügelmann (2025) – farbige Silben helfen nur manchen Kindern, andere stört der Farbwechsel; daher gezielt für einzelne Kinder, in der Übergangsphase zum flüssigen Lesen, vor allem bei Wörtern ab drei Silben. Silbenbögen/Trennzeichen sind in der Förderung seit Langem üblich.
+  - Technik: Sprechsilben über deutsche Trennmuster (Liang/Hypher) plus Regel „Vokal am Wortanfang“ (O-ma, A-bend); Wort bleibt ein Textstück (Grundschrift-Formen bleiben), Farben als tspan, bei Einzelbuchstaben-Farben ohne Ligaturen; in Word als Bild
+- [x] Klassenstufe je Blatt: Lineatur 1–4 und Schriftgröße, neue Bausteine mit Zahlenraum der Klasse (1: bis 20, 2: bis 100, 3: bis 1 000, 4: bis 1 Mio.) und passenden Einstellungen; auf alle Bausteine anwendbar
+- [x] Alle Blätter: Übersicht mit Vorschau der ersten Seite, Suche, Filter Klasse/Fach, Sortierung, Ordner als Gruppen, Duplizieren/Löschen; in der Unterleiste nur die fünf zuletzt geöffneten Blätter
+
 ## Ideen für später
 - Text direkt auf dem Blatt bearbeiten
 - Differenzierte Fassungen (★/★★/★★★) aus einem Blatt erzeugen
