@@ -508,3 +508,25 @@ html:has(.overlay:not([hidden])){overflow:hidden}
 /* Fakultative Lehrplaninhalte (im Original graue Schrift) */
 .lp-b li.fak,.lp-b .fak{color:#9aa1ab}
 .lp-b li.fak::marker{color:#c3c8cf}
+/* Passende Arbeitsblatt-Bausteine auf den Themenseiten */
+.vorschlaege{margin:0 0 26px}
+.vs-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.vk{background:var(--karte);border-radius:12px;box-shadow:var(--schatten);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .15s}
+.vk:hover{box-shadow:0 6px 22px rgba(20,30,45,.13)}
+.vk.leer{height:244px;background:linear-gradient(100deg,var(--karte) 40%,var(--flaeche) 50%,var(--karte) 60%) 0 0/300% 100%;animation:vk-laden 1.4s linear infinite}
+@keyframes vk-laden{to{background-position:-150% 0}}
+.vk-bild{position:relative;height:210px;overflow:hidden;background:#fff;padding:14px 16px 0;cursor:zoom-in}
+.vk-bild svg{width:100%;height:auto;display:block}
+.vk-bild::after{content:"";position:absolute;left:0;right:0;bottom:0;height:52px;background:linear-gradient(rgba(255,255,255,0),#fff);pointer-events:none}
+.vk.offen{grid-column:1/-1}
+.vk.offen .vk-bild{height:auto;cursor:zoom-out;padding:22px 24px 16px}
+.vk.offen .vk-bild svg{max-width:820px;margin:0 auto}
+.vk.offen .vk-bild::after{display:none}
+.vk-fuss{display:flex;align-items:center;gap:2px;padding:9px 8px 9px 15px;border-top:1px solid var(--flaeche)}
+.vk-name{flex:1;min-width:0;font-weight:700;font-size:14.5px;line-height:1.25}
+.vk-name small{display:block;font-weight:500;color:var(--hell);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vk-fuss button{width:32px;height:32px;border-radius:8px;display:grid;place-items:center;color:var(--hell);flex:none}
+.vk-fuss button:hover{background:var(--flaeche);color:var(--tinte)}
+.vk-fuss button svg{width:18px;height:18px}
+.vk.gewaehlt{outline:2px solid var(--akzent)}
+.vk.gewaehlt .vk-plus,.vk.gewaehlt .vk-plus:hover{background:var(--akzent);color:#fff}

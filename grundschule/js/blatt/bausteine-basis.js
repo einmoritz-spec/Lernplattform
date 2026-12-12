@@ -294,15 +294,23 @@ baustein("zuordnen", {
   render(d, c) {
     const paare = zeilen(d.text).map(z => { const [a, ...b] = z.split("="); return [a.trim(), b.join("=").trim()]; });
     if (!d.reihe || d.reihe.length !== paare.length) this.gen(d);
-    const lh = Math.max(9, c.size * PT * 1.9), sw = c.w * .36;
+    // Spalten nach der Textlänge; reicht der Platz nicht, wird die Schrift kleiner
+    let size = c.size, lw, rw;
+    for (let k = 0; k < 8; k++) {
+      lw = Math.max(0, ...paare.map(p => AB.mess(p[0], c.fam, size))); rw = Math.max(0, ...paare.map(p => AB.mess(p[1], c.fam, size)));
+      if (lw + rw + 8 + 22 <= c.w || size <= c.size * .62) break;
+      size *= .92;
+    }
+    const lh = Math.max(9, size * PT * 1.9), luecke = Math.max(22, Math.min(55, c.w - lw - rw - 8));
+    const start = Math.max(0, (c.w - (lw + rw + 8 + luecke)) / 2), sw = start + lw + 4, rx = sw + luecke;
     let svg = "";
     paare.forEach((p, i) => {
       const y = i * lh + lh / 2;
-      svg += txt(sw - 4, y + c.size * PT * .3, p[0], { fam: c.fam, size: c.size, anchor: "rechts" }) + S.kreis(sw, y, 1, { fill: FARBE.linie, farbe: "none" });
+      svg += txt(sw - 4, y + size * PT * .3, p[0], { fam: c.fam, size, anchor: "rechts" }) + S.kreis(sw, y, 1, { fill: FARBE.linie, farbe: "none" });
       const rp = paare[d.reihe[i]];
-      svg += S.kreis(c.w - sw, y, 1, { fill: FARBE.linie, farbe: "none" }) + txt(c.w - sw + 4, y + c.size * PT * .3, rp ? rp[1] : "", { fam: c.fam, size: c.size });
+      svg += S.kreis(rx, y, 1, { fill: FARBE.linie, farbe: "none" }) + txt(rx + 4, y + size * PT * .3, rp ? rp[1] : "", { fam: c.fam, size });
     });
-    if (c.loes) paare.forEach((_, i) => { const j = d.reihe.indexOf(i); svg += S.linie(sw + 1.5, i * lh + lh / 2, c.w - sw - 1.5, j * lh + lh / 2, { farbe: FARBE.loes, d: .45 }); });
+    if (c.loes) paare.forEach((_, i) => { const j = d.reihe.indexOf(i); svg += S.linie(sw + 1.5, i * lh + lh / 2, rx - 1.5, j * lh + lh / 2, { farbe: FARBE.loes, d: .45 }); });
     return { h: paare.length * lh, svg };
   },
 });

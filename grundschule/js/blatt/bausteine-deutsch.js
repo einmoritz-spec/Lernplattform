@@ -52,11 +52,12 @@ function lueckenRuns(text) {
 const lueckenWoerter = t => [...String(t || "").matchAll(/\[([^\]]+)\]/g)].map(m => m[1]);
 /* Themen, zu denen gegebene Wörter passen (Wortstamm oder Themenname), beste zuerst */
 const stamm = w => wNorm(w).replace(/Ä/g, "A").replace(/Ö/g, "O").replace(/Ü/g, "U").slice(0, 4);
-function themenZu(woerter) {
+function themenZu(woerter, min = 1) {
   const st = new Set(woerter.map(stamm).filter(x => x.length >= 3));
   return Object.values(AB.WORT.themen).map(t => ({ t, n: t.paare.filter(p => st.has(stamm(p.w))).length + (st.has(stamm(t.name)) ? 3 : 0) }))
-    .filter(x => x.n).sort((a, b) => b.n - a.n).map(x => x.t);
+    .filter(x => x.n >= min).sort((a, b) => b.n - a.n).map(x => x.t);
 }
+AB.themenZu = themenZu; AB.wNorm = wNorm;
 /* Wortspeicher: Lückenwörter plus zusätzliche Wörter (Ablenker) */
 const speicherWoerter = d => [...lueckenWoerter(d.text), ...(d.speicher && d.extra ? liste(d.extraText) : [])];
 const istNomen = w => /^[A-ZÄÖÜ]/.test(w);
