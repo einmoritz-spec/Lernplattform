@@ -220,7 +220,7 @@ AB.exportWord = async (doc, art) => {
     };
 
     async function baustein(t, w) {
-      const b = t.b, def = B[b.typ], c = { ...c0, w }, out = [];
+      const b = t.b, def = B[b.typ], c = AB.ctxBaustein(c0, b, w), out = [], direkt = b.tx && Object.keys(b.tx).length;
       if (freiVor.has(b.id)) out.push(await freiAbsatz(freiVor.get(b.id)));
       // Arbeitsanweisung: Nummer und Symbole als kleines Bild, Text bearbeitbar
       const a = def.anw !== undefined ? anweisung({ ...b, anw: "", niveau: 0 }, { ...c, w: 200 }, t.nr) : null;
@@ -237,9 +237,11 @@ AB.exportWord = async (doc, art) => {
         out.push(new D.Paragraph({ children: kids, keepNext: true, spacing: { after: 100 } }));
       }
       // mit Lesehilfe als Bild, damit Bögen und Farben auch in Word erhalten bleiben
-      if (def.word && !AB.lesehilfeVon?.(doc, b)) out.push(...await def.word(b, c, W));
+      // direkt auf dem Blatt geänderte Texte: als Bild, damit die Änderungen sicher übernommen werden
+      if (def.word && !AB.lesehilfeVon?.(doc, b) && !direkt) out.push(...await def.word(b, c, W));
       else {
-        const r = AB.mitLesehilfe(AB.lesehilfeVon?.(doc, b), () => def.render(b, c));
+        AB.txStart(b, def); let r;
+        try { r = AB.mitLesehilfe(AB.lesehilfeVon?.(doc, b), () => def.render(b, c)); } finally { AB.txEnde(); }
         if (r.h > 0) {
           // sehr hohe Bausteine an den Umbruchstellen in Teile schneiden
           const max = Hp - 2 * m - 30;
