@@ -639,3 +639,4 @@ body.ab-modus,html:has(body.ab-modus){overflow:hidden;overscroll-behavior:none}
 .ab-rahmen.schmal:not(.handy) .ab-datei-nav{width:200px}
 .ab-rahmen.handy .ab-band .ab-f>.ab-seg:only-child{width:100%;justify-content:stretch}
 .ab-rahmen.handy .ab-band .ab-f>.ab-seg:only-child button{flex:1}
+.ab-rahmen.handy.band-auf .ab-fab{opacity:0;pointer-events:none}
