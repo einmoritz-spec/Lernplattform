@@ -1,4 +1,5 @@
 // Werkzeuge aus der Kopfzeile: Wortliste, Karteikarten, Fortschritt
+import { dateLocale } from '../i18n.js';
 import { el, esc, icon, shuffle, tts, toast } from '../util.js';
 import { manifest, entries, load, href, entryByKey } from '../data.js';
 import { store } from '../store.js';
@@ -267,7 +268,7 @@ export function statsView(main){
   // Blitzrunden: wie oft gespielt, richtig/falsch, Serien
   const blitz = store.blitzAll(), played = entries.filter(e => e.format === 'speed' && (blitz[`${e.key}/0`] || []).length);
   if(played.length){
-    const d = t => new Date(t).toLocaleDateString('de-DE', { day: 'numeric', month: 'short' });
+    const d = t => new Date(t).toLocaleDateString(dateLocale(), { day: 'numeric', month: 'short' });
     main.append(el(`<section class="card bz-stats"><div class="ex-head"><h3>Blitzrunden</h3></div>
       <div class="bz-table"><div class="bz-row bz-hd"><span></span><span>Runden</span><span>Richtig</span><span>Falsch</span><span>Quote</span><span>Rekord</span><span>Beste Serie</span><span>Zuletzt</span></div>
       ${played.map(e => { const r = blitz[`${e.key}/0`], ok = r.reduce((a, x) => a + x.ok, 0), bad = r.reduce((a, x) => a + x.bad, 0);
