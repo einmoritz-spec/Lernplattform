@@ -37,11 +37,45 @@ async function transferView(main, code){
 const main = $('#main');
 let navIdx = -1;   // Position im Verlauf der App (für Esc = zurück)
 
+// Scrollposition je Verlaufseintrag merken: zurück (Wischgeste, Esc, Zurück-Knopf) landet wieder an derselben Stelle
+let scrollPos = {}; try { scrollPos = JSON.parse(sessionStorage.getItem('lae.scroll')) || {}; } catch {}
+let scrollT = 0, routing = false;
+window.addEventListener('scroll', () => {
+  if(routing) return;
+  scrollPos[navIdx] = Math.round(window.scrollY);
+  clearTimeout(scrollT); scrollT = setTimeout(() => { try { sessionStorage.setItem('lae.scroll', JSON.stringify(scrollPos)); } catch {} }, 250);
+}, { passive: true });
+
+// Handy: untere Reiterleiste beim Runterscrollen ausblenden (sonst tippt man beim Scrollen leicht aus Versehen drauf),
+// beim Hochscrollen wieder einblenden
+{ let lastY = window.scrollY;
+  const mq = window.matchMedia('(max-width:700px)');
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY, dy = y - lastY;
+    if(Math.abs(dy) < 6) return;
+    document.body.classList.toggle('nav-away', mq.matches && dy > 0 && y > 60);
+    lastY = y;
+  }, { passive: true });
+}
+
 async function route(){
   closeOverlay();
   $('#popover').hidden = true;
-  if(history.state && typeof history.state.idx === 'number') navIdx = history.state.idx;
-  else { navIdx++; history.replaceState({ idx: navIdx }, ''); }
+  const back = !!(history.state && typeof history.state.idx === 'number');
+  if(back) navIdx = history.state.idx;
+  else { navIdx++; history.replaceState({ idx: navIdx }, ''); delete scrollPos[navIdx]; }
+  routing = true;
+  document.body.classList.remove('nav-away');
+  try { await render(); } finally { routing = false; }
+  const y = back ? scrollPos[navIdx] : 0;
+  if(y > 0){
+    // Inhalte laden teils nach – mehrmals versuchen, bis die Seite lang genug ist
+    let n = 0; const go = () => { window.scrollTo(0, y); if(Math.abs(window.scrollY - y) > 2 && n++ < 12) setTimeout(go, 120); };
+    requestAnimationFrame(go);
+  }
+}
+
+async function render(){
   const parts = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/').filter(Boolean);
   const [a, b, c, d, e] = parts;
   window.scrollTo(0, 0);

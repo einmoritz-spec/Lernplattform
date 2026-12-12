@@ -1644,6 +1644,7 @@ a.bz-row:hover{background:var(--surface-2)}
     gap:0;background:var(--navy-900);border-top:1px solid rgba(255,255,255,.08);transition:transform .25s}
   body.home .tabs{display:none}
   body.no-head .tabs{transform:translateY(100%)}
+  body.nav-away .tabs{transform:translateY(100%)}
   .tab{flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:3px;margin:0;padding:0;border-radius:0;font-size:10px;font-weight:700;letter-spacing:-.01em;color:rgba(255,255,255,.62)}
   .tab span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .tab-ic{display:block;width:22px;height:22px;stroke-width:1.8}
@@ -1877,3 +1878,4 @@ html:has(.overlay:not([hidden])){overflow:hidden}
 
 /* Oberfläche auf Englisch: englische Anführungszeichen */
 .lang-en q, .lang-en .nb-marks q, .lang-en .nb-new q{quotes:"“" "”" "‘" "’"}
+.ff-opt{min-width:0;overflow-wrap:anywhere;hyphens:auto}
