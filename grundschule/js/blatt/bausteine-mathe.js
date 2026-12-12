@@ -1253,5 +1253,5 @@ const STUFEN = {
   rechentabelle: { leicht: { op: "+", max: 10, maxL: 10 }, mittel: { op: "·", max: 10, maxL: 10 }, knifflig: { op: "·", max: 1000, maxL: 10 } },
 };
 for (const [typ, st] of Object.entries(STUFEN)) AB.B[typ].stufen = st;
-AB.paeckchenArten = ARTEN; AB.paeckchenName = ARTNAME;
+AB.paeckchenArten = ARTEN; AB.paeckchenName = ARTNAME; AB.zeichneAufgabe = zeichneAufgabe; AB.aufgabeRuns = aufgabeRuns;
 })();
