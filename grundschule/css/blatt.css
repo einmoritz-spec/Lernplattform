@@ -517,50 +517,115 @@ a.ab-alle:hover{color:var(--tinte);background:rgba(255,255,255,.7)}
 @media (hover:none){.ab-rahmen [data-tip]::after,.ab-pop [data-tip]::after{display:none}}
 .ab-pop{max-width:calc(100vw - 16px)}
 
-/* Handy: Menüband klappt beim Antippen eines Reiters über dem Blatt auf */
-.ab-rahmen.handy .ab-titel{height:auto;min-height:50px;gap:4px;padding-left:10px;padding-right:4px}
-.ab-rahmen.handy .ab-name{min-width:0;flex:1}
-.ab-rahmen.handy .ab-name input{max-width:100%;min-width:0;width:100%;field-sizing:fixed;text-overflow:ellipsis}
-.ab-rahmen.handy #abTeilen,.ab-rahmen.handy #abDruck,.ab-rahmen.handy .ab-titel-rechts .ab-trenn{display:none}
-.ab-rahmen.handy .ab-reiter{height:auto;flex-wrap:wrap;padding:0 4px;row-gap:0}
-.ab-rahmen.handy .ab-reiter button{padding:9px 9px;font-size:13.5px}
-.ab-rahmen.handy .ab-reiter .kontext{margin-left:0}
-.ab-rahmen.handy .ab-reiter .kontext::before{display:none}
-.ab-rahmen.handy .ab-band{display:none;position:absolute;left:0;right:0;top:100%;height:auto;max-height:72vh;overflow:hidden auto;flex-wrap:wrap;align-items:flex-start;gap:0;padding:6px 4px 10px;background:#fff;box-shadow:0 14px 30px rgba(20,30,40,.18);border-radius:0 0 16px 16px}
+/* ---------- Handy ---------- */
+.ab-nur-handy{display:none!important}
+.ab-rahmen.handy .ab-nur-handy{display:grid!important}
+/* Titelzeile */
+.ab-rahmen.handy .ab-titel{height:auto;min-height:52px;gap:2px;padding:env(safe-area-inset-top) 4px 0 12px}
+.ab-rahmen.handy .ab-logo svg{width:28px;height:28px}
+.ab-rahmen.handy .ab-name{flex:0 1 auto;min-width:0;margin-left:4px}
+.ab-rahmen.handy .ab-name input{field-sizing:fixed;width:auto;min-width:3ch;max-width:calc(100vw - 250px);font-size:16px!important;padding:6px 4px 6px 6px;text-overflow:ellipsis}
+.ab-rahmen.handy .ab-name-pfeil{width:24px}
+.ab-rahmen.handy .ab-titel-rechts{gap:0}
+.ab-rahmen.handy #abTeilen,.ab-rahmen.handy #abDruck,.ab-rahmen.handy #abLoes,.ab-rahmen.handy .ab-titel-rechts .ab-trenn{display:none}
+.ab-rahmen.handy .ab-titel .ab-ik{width:40px;height:40px}
+/* Reiter: eine Zeile, gleichmäßig verteilt; Datei steckt im Ordner-Symbol */
+.ab-rahmen.handy .ab-reiter{height:auto;flex-wrap:wrap;justify-content:space-between;padding:0 6px;gap:0}
+.ab-rahmen.handy .ab-reiter .ab-reiter-datei{display:none}
+.ab-rahmen.handy .ab-reiter button{height:40px;padding:0 clamp(4px,1.8vw,10px);font-size:clamp(12.5px,3.6vw,14px)}
+.ab-rahmen.handy .ab-reiter button.an::after{left:4px;right:4px}
+/* gewählter Baustein: eigene Leiste unter den Reitern */
+.ab-rahmen.handy .ab-reiter .kontext{order:9;flex:1 0 100%;margin:0 -6px;height:42px;display:flex;align-items:center;gap:8px;padding:0 16px;background:#fff6ea;border-top:1px solid #f6dcb3;color:#b45309;font-size:14.5px;text-align:left}
+.ab-rahmen.handy .ab-reiter .kontext::before{content:"";position:static;width:8px;height:8px;border-radius:50%;background:#e08a16;flex:none}
+.ab-rahmen.handy .ab-reiter .kontext::after{content:"Bearbeiten";position:static;margin-left:auto;height:auto;background:none;border-radius:0;font-size:13px;font-weight:700;color:#c2690a}
+.ab-rahmen.handy .ab-reiter .kontext.an::after{content:"Fertig"}
+/* Menüband: klappt als Feld über dem Blatt auf, Blatt dahinter abgedunkelt */
+.ab-rahmen.handy .ab-band{display:none;position:absolute;left:0;right:0;top:100%;height:auto;max-height:calc(100dvh - 150px);overflow:hidden auto;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:0;padding:4px 0 calc(14px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--linie);box-shadow:0 18px 40px rgba(20,30,40,.2);border-radius:0 0 18px 18px}
 .ab-rahmen.handy.band-auf .ab-band{display:flex}
-.ab-rahmen.handy .ab-band.kontext{background:linear-gradient(#fffaf2,#fff 60px)}
-.ab-rahmen.handy .ab-gruppe{border-right:0;padding:6px 8px;max-width:100%}
-.ab-rahmen.handy .ab-gruppe-inhalt{flex-wrap:wrap;gap:6px 8px}
-.ab-rahmen.handy .ab-gruppe-name{text-align:left;order:-1;padding:0 0 4px;font-size:11px}
-.ab-rahmen.handy .ab-g-anw{width:100%}
-.ab-rahmen.handy .ab-band-anw{width:100%}
-.ab-rahmen.handy .ab-band-felder{display:flex;flex-wrap:wrap;gap:10px 18px}
-.ab-rahmen.handy .ab-band .ab-f{white-space:normal;flex-wrap:wrap}
-.ab-rahmen.handy .ab-band .ab-seg{flex-wrap:wrap}
-.ab-rahmen.handy .ab-band .ab-f input[type=text]{width:min(260px,80vw)}
-.ab-rahmen.handy .ab-gross{height:58px}
-.ab-editor.handy .ab-mitte{padding:10px 10px 96px}
+.ab-rahmen.handy.band-auf .ab-editor::after{content:"";position:absolute;inset:0;z-index:28;background:rgba(20,30,40,.28)}
+.ab-rahmen.handy .ab-band.kontext{background:#fff;border-top-color:#f6dcb3}
+.ab-rahmen.handy .ab-gruppe{flex:none;width:100%;max-width:none;padding:12px 16px;border:0;border-bottom:1px solid #f1eee8}
+.ab-rahmen.handy .ab-gruppe:last-child{border-bottom:0}
+.ab-rahmen.handy .ab-gruppe-name{order:-1;text-align:left;padding:0 0 8px;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell)}
+.ab-rahmen.handy .ab-gruppe-inhalt{flex-wrap:wrap;align-items:center;gap:8px 10px}
+.ab-rahmen.handy .ab-gruppe-inhalt:has(>.ab-gross:nth-child(2)){display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:6px}
+.ab-rahmen.handy .ab-gross{width:100%;min-width:0;height:64px;background:var(--flaeche);border-radius:12px}
+.ab-rahmen.handy .ab-gross span{white-space:normal;text-align:center;font-size:12px}
+.ab-rahmen.handy .ab-band.kontext .ab-gross{background:#fdf3e4}
+.ab-rahmen.handy .ab-gruppe-inhalt>.ab-gross:only-child{width:auto;min-width:110px;padding:0 16px}
+.ab-rahmen.handy .ab-spalte{width:100%;gap:10px}
+.ab-rahmen.handy .ab-dd{width:100%}
+.ab-rahmen.handy .ab-lin-gross{background:none!important;width:auto!important;height:auto!important}
+.ab-rahmen.handy .ab-schalt{height:38px;padding:0 12px;background:var(--flaeche)}
+.ab-rahmen.handy .ab-schalt.an{background:var(--akzent-hell)}
+/* Felder als saubere Formularzeilen: Beschriftung links, Bedienelement rechts */
+.ab-rahmen.handy .ab-band-felder{display:flex;flex-direction:column;align-items:stretch;gap:10px;width:100%}
+.ab-rahmen.handy .ab-band .ab-f{width:100%;justify-content:space-between;white-space:normal;gap:12px}
+.ab-rahmen.handy .ab-band .ab-f>label{font-size:14px;font-weight:700;color:var(--tinte)}
+.ab-rahmen.handy .ab-band .ab-f.ab-schalter{flex-direction:row-reverse}
+.ab-rahmen.handy .ab-band .ab-f.ab-schalter em{flex:1;font-size:14px}
+.ab-rahmen.handy .ab-band .ab-seg{flex-wrap:wrap;justify-content:flex-end}
+.ab-rahmen.handy .ab-band .ab-seg button{padding:6px 10px;font-size:13px}
+.ab-rahmen.handy .ab-band .ab-katwahl{max-width:60%;min-width:140px;height:38px;font-size:14px}
+.ab-rahmen.handy .ab-band .ab-f input[type=text]{width:100%;height:40px}
+.ab-rahmen.handy .ab-kopf-gruppe .ab-f{flex-direction:column;align-items:stretch}
+.ab-rahmen.handy .ab-kopf-gruppe .ab-seg{justify-content:flex-start}
+.ab-rahmen.handy .ab-band .ab-zahl input{width:46px}
+.ab-rahmen.handy .ab-g-anw .ab-band-anw{width:100%}
+.ab-rahmen.handy .ab-band-anw .ab-ce{min-height:44px;max-height:96px;padding:8px 10px}
+.ab-rahmen.handy .ab-band [data-stufe]{width:100%}
+.ab-rahmen.handy .ab-band [data-stufe] button{flex:1}
+.ab-rahmen.handy .ab-ik-raster{grid-template-columns:repeat(4,44px);gap:6px}
+.ab-rahmen.handy .ab-ik-raster .ab-ik{width:44px;height:44px;background:#fdf3e4;border-radius:12px}
+.ab-rahmen.handy .ab-lin-info{font-size:12.5px}
+.ab-editor.handy .ab-mitte{padding:12px 10px 96px}
 .ab-editor.handy .ab-seiten{gap:12px}
+.ab-editor.handy .ab-leer-hinweis{font-size:15px;margin-top:4px}
 
-/* Datei-Ansicht auf schmalen Bildschirmen */
-.ab-rahmen.handy .ab-datei{flex-direction:column}
-.ab-rahmen.handy .ab-datei-nav{width:auto;flex-direction:row;flex-wrap:wrap;gap:2px;padding:calc(8px + env(safe-area-inset-top)) 8px 8px}
-.ab-rahmen.handy .ab-datei-nav button{padding:7px 10px;font-size:13px;gap:7px}
-.ab-rahmen.handy .ab-datei-nav button svg{width:16px;height:16px}
-.ab-rahmen.handy .ab-datei-zurueck{margin:0;width:100%}
-.ab-rahmen.handy .ab-datei-trenn{display:none}
-.ab-rahmen.handy .ab-datei-inhalt{padding:18px 14px 60px}
-.ab-rahmen.handy .ab-datei-inhalt h2{font-size:21px;margin-bottom:12px}
-.ab-rahmen.handy .ab-alle-raster{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
-.ab-rahmen.handy .ab-alle-leiste .ab-bib-suche{flex:1 1 100%;max-width:none}
-.ab-rahmen.handy .ab-info-seite{flex-direction:column;gap:18px}
-.ab-rahmen.handy .ab-info-bild{width:160px}
+/* ---------- Datei auf dem Handy: Menü als Liste, Seiten mit Zurück-Leiste ---------- */
+.ab-rahmen.handy .ab-datei{flex-direction:column;background:var(--papier)}
+.ab-rahmen.handy .ab-datei-leiste{flex:none;display:grid;grid-template-columns:44px 1fr 44px;align-items:center;height:52px;padding:env(safe-area-inset-top) 4px 0;background:#fff;border-bottom:1px solid var(--linie)}
+.ab-rahmen.handy .ab-datei-leiste b{text-align:center;font-size:16px;font-weight:800}
+.ab-rahmen.handy .ab-datei-leiste button{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;color:var(--grau)}
+.ab-rahmen.handy .ab-datei-leiste svg{width:22px;height:22px}
+.ab-rahmen.handy .ab-datei-nav{width:auto;flex:1;display:block;background:var(--papier);padding:0 0 30px;overflow:auto}
+.ab-rahmen.handy .ab-datei-nav>.ab-datei-leiste{margin-bottom:14px}
+.ab-rahmen.handy .ab-datei-nav>button{display:flex;align-items:center;gap:14px;width:calc(100% - 28px);margin:0 14px;padding:0 14px;height:52px;background:#fff;color:var(--tinte);font-size:15.5px;font-weight:700;border-radius:0;border-bottom:1px solid #f1eee8}
+.ab-rahmen.handy .ab-datei-nav>button svg{width:21px;height:21px;color:var(--akzent)}
+.ab-rahmen.handy .ab-datei-nav>button>svg:last-child{margin-left:auto;width:17px;height:17px;color:var(--hell)}
+.ab-rahmen.handy .ab-datei-nav>button.an{background:#fff}
+.ab-rahmen.handy .ab-datei-nav>button:hover{background:#fff}
+.ab-rahmen.handy .ab-datei-nav>.ab-datei-leiste+button,.ab-rahmen.handy .ab-datei-trenn+button{border-radius:14px 14px 0 0}
+.ab-rahmen.handy .ab-datei-nav>button:has(+.ab-datei-trenn),.ab-rahmen.handy .ab-datei-nav>button:last-child{border-radius:0 0 14px 14px;border-bottom:0}
+.ab-rahmen.handy .ab-datei-trenn{display:block;height:18px;background:none;margin:0}
+.ab-rahmen.handy .ab-datei-inhalt{flex:1;padding:16px 14px 60px;overflow:auto}
+.ab-rahmen.handy .ab-datei-inhalt h2{display:none}
+.ab-rahmen.schmal .ab-alle-leiste{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:8px;margin-bottom:6px}
+.ab-rahmen.handy .ab-alle-leiste{grid-template-columns:repeat(3,1fr)}
+.ab-rahmen.schmal .ab-alle-leiste .ab-bib-suche{max-width:none;height:40px;background:#fff;border:1px solid var(--linie);border-radius:12px}
+.ab-rahmen.handy .ab-alle-leiste .ab-bib-suche{grid-column:1/-1;height:42px}
+.ab-rahmen.schmal .ab-alle-leiste select{width:100%;min-width:0;height:38px;border-radius:10px;padding:0 6px;font-size:13.5px!important;font-weight:700;color:var(--tinte);border:1px solid var(--linie);background:#fff}
+.ab-rahmen.handy .ab-alle-raster{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ab-rahmen.handy .ab-alle-ordner{margin:16px 0 8px}
+.ab-rahmen.handy .ab-karte-text{padding:8px 10px 10px}
+.ab-rahmen.handy .ab-karte-text b{font-size:13.5px}
+.ab-rahmen.handy .ab-karte-text span{font-size:11.5px}
+.ab-rahmen.handy .ab-karte-wz{top:6px;right:6px;opacity:1;gap:4px}
+.ab-rahmen.handy .ab-karte-wz .ab-ik{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.95);box-shadow:0 1px 4px rgba(0,0,0,.15);color:var(--grau)}
+.ab-rahmen.handy .ab-info-seite{flex-direction:column;align-items:stretch;gap:18px}
+.ab-rahmen.handy .ab-info-bild{width:150px;align-self:center}
 .ab-rahmen.handy .ab-info-rechts{width:100%}
-.ab-rahmen.handy .ab-ausgabe{width:100%;flex-direction:row;align-items:center;flex-wrap:wrap;gap:4px 10px;padding:12px 14px}
-.ab-rahmen.handy .ab-ausgabe svg{margin:0}
-.ab-rahmen.handy .ab-ausgabe span{width:100%;padding-left:36px}
-.ab-rahmen.schmal .ab-datei-nav{width:200px}
-.ab-rahmen.handy .ab-datei-nav{width:auto}
+.ab-rahmen.handy .ab-info-knoepfe .knopf{flex:1;justify-content:center;height:42px}
+.ab-rahmen.handy .ab-alle-ordner:first-child{margin-top:4px}
+/* Export und Druck als gruppierte Liste */
+.ab-rahmen.handy .ab-ausgabe-reihe{flex-direction:column;gap:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px var(--linie);margin-bottom:8px}
+.ab-rahmen.handy .ab-ausgabe{width:100%;display:grid;grid-template-columns:30px 1fr;grid-template-rows:auto auto;column-gap:12px;row-gap:1px;align-items:center;padding:12px 14px;border-radius:0;box-shadow:none;border-bottom:1px solid #f1eee8;background:#fff}
+.ab-rahmen.handy .ab-ausgabe:last-child{border-bottom:0}
+.ab-rahmen.handy .ab-ausgabe svg{grid-row:1/3;width:24px;height:24px;margin:0}
+.ab-rahmen.handy .ab-ausgabe b,.ab-rahmen.handy .ab-ausgabe span{grid-column:2;justify-self:start;text-align:left;width:auto;padding:0;margin:0}
+.ab-rahmen.handy .ab-ausgabe span{font-size:12.5px}
+.ab-rahmen.handy .ab-ausgabe:active{background:var(--flaeche)}
+.ab-rahmen.handy .ab-datei-inhalt .ab-alle-ordner{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell);margin:6px 4px 8px}
 @media (hover:none){.ab-karte-wz{opacity:1}}
 .ab-editor.schmal{overflow:hidden}
 body.ab-modus,html:has(body.ab-modus){overflow:hidden;overscroll-behavior:none}
@@ -569,3 +634,8 @@ body.ab-modus,html:has(body.ab-modus){overflow:hidden;overscroll-behavior:none}
 .ab-rahmen.schmal:not(.handy) .ab-band [data-stufe] button{padding:3px 6px}
 .ab-rahmen.schmal:not(.handy) .ab-gruppe{padding:0 9px}
 @media (pointer:coarse){.ab-band-anw .ab-ce{height:auto;min-height:38px;max-height:58px;line-height:1.3}}
+.ab-rahmen.handy .ab-datei-nav{width:auto}
+.ab-rahmen.handy .ab-kopf{z-index:40}
+.ab-rahmen.schmal:not(.handy) .ab-datei-nav{width:200px}
+.ab-rahmen.handy .ab-band .ab-f>.ab-seg:only-child{width:100%;justify-content:stretch}
+.ab-rahmen.handy .ab-band .ab-f>.ab-seg:only-child button{flex:1}

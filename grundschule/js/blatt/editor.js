@@ -195,14 +195,16 @@ function baueKopf() {
     <a href="#/" class="ab-logo" data-tip="Startseite">${LOGO}</a>
     <div class="ab-name"><input id="abName" value="${esc(doc.name || "")}" spellcheck="false" ${geteilt ? "readonly" : ""} aria-label="Name des Blatts">${geteilt ? "" : `<button class="ab-name-pfeil" id="abBlaetter" data-tip="Blätter">${IC.pfeil}</button>`}</div>
     <div class="ab-titel-rechts">
-      ${geteilt ? "" : ik("abRueck", IC.rueck, "Rückgängig (Strg+Z)") + ik("abVor", IC.vor, "Wiederholen (Strg+Y)") + `<span class="ab-trenn"></span>`}
+      ${geteilt ? "" : ik("abRueck", IC.rueck, "Rückgängig (Strg+Z)") + ik("abVor", IC.vor, "Wiederholen (Strg+Y)") + `<span class="ab-trenn"></span>` + `<button class="ab-ik ab-nur-handy" id="abDateiKnopf" aria-label="Datei">${IC.ordner}</button>`}
       ${ik("abLoes", IC.auge, "Lösungen zeigen")}
       ${geteilt ? ik("abSichern", IC.sichern, "Als Datei sichern") + ik("abWord", IC.word, "Word") + ik("abPdf", IC.pdf, "PDF") : ik("abTeilen", IC.teilen, "Link teilen")}
       ${ik("abDruck", IC.druck, "Drucken (Strg+P)")}
       ${geteilt ? "" : `<span class="ab-trenn"></span>` + ik("abSchliessen", IC.zu, "Schließen")}
     </div></div>` + (geteilt ? "" : `<nav class="ab-reiter" id="abReiter"></nav><div class="ab-band" id="abBand"></div>`);
   const name = $("#abName");
-  name.oninput = () => { doc.name = name.value; ABSpeicher.speichere(doc); const f = $('#abDatei input[data-k="name"]'); if (f) f.value = name.value; };
+  const breite = () => name.size = Math.max(4, Math.min(40, (name.value || "").length + 1));
+  breite();
+  name.oninput = () => { breite(); doc.name = name.value; ABSpeicher.speichere(doc); const f = $('#abDatei input[data-k="name"]'); if (f) f.value = name.value; };
   name.onkeydown = e => { if (e.key === "Enter" || e.key === "Escape") { e.preventDefault(); e.stopPropagation(); name.blur(); } };
   leisteZustand();
 }
@@ -420,6 +422,7 @@ function baueBib() {
     $$(".ab-kat", bib).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-bib-el:not([hidden])", k).length; });
   };
   bib.onclick = e => {
+    if (Date.now() - geistKlick < 600) return; // nachlaufender Klick nach dem Einfügen per Finger
     const kk = e.target.closest(".ab-kat-kopf");
     if (kk) { const kat = kk.parentElement; kat.classList.toggle("offen"); kat.classList.contains("offen") ? bibOffen.add(kat.dataset.kat) : bibOffen.delete(kat.dataset.kat); lsSet("abBibOffen", [...bibOffen]); return; }
     if (e.target.closest(".ab-zuklapp, .ab-aufklapp")) bibUmschalten();
@@ -513,7 +516,7 @@ function randZiehen(ev, id, seite) {
 }
 
 /* ---------- Ziehen (Bibliothek → Blatt, Bausteine umsortieren, freie Bilder) ---------- */
-let zieh = null;
+let zieh = null, geistKlick = 0;
 function ziehStart(ev, info) {
   if (ev.button > 0) return;
   const sx = ev.clientX, sy = ev.clientY;
@@ -538,7 +541,7 @@ function ziehStart(ev, info) {
     document.removeEventListener("pointermove", bewegen); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
     geist?.remove(); marke?.remove(); document.body.classList.remove("ab-zieht"); zieh = null;
     if (ev?.type === "pointercancel" || (!aktiv && Math.hypot(ev.clientX - sx, ev.clientY - sy) > 10)) return; // gescrollt
-    if (!aktiv) { info.klick?.(); if (info.neu) { einfuegen(neuerBaustein(info.neu)); if (istSchmal()) bibUmschalten(false); } return; }
+    if (!aktiv) { info.klick?.(); if (info.neu) { geistKlick = Date.now(); einfuegen(neuerBaustein(info.neu)); if (istSchmal()) bibUmschalten(false); } return; }
     if (!ziel) return;
     if (info.neu) einfuegen(neuerBaustein(info.neu), ziel.index);
     else {
@@ -1164,6 +1167,7 @@ function binden() {
     if (b.dataset.band) { bandAktion(b.dataset.band, b); return; }
     switch (b.id) {
       case "abBlaetter": blaetterMenue(b); break;
+      case "abDateiKnopf": dateiZeigen("menue"); break;
       case "abRueck": rueck(); break;
       case "abVor": vor(); break;
       case "abLoes": zeigeLoes = !zeigeLoes; leisteZustand(); zeichne(); break;
@@ -1178,7 +1182,7 @@ function binden() {
   $("#abFab")?.addEventListener("click", () => { bandAuf = false; bibUmschalten(); });
   $("#abSchleier").onclick = () => { bibAuf = false; eigAuf = false; layoutKlassen(); baueBand(); planeRender(); };
   // Handy: Tippen aufs Blatt klappt das Menüband wieder zu
-  $("#abMitte").addEventListener("pointerdown", () => { if (bandAuf) { bandAuf = false; layoutKlassen(); baueReiter(); } }, true);
+  $("#abEditor").addEventListener("pointerdown", e => { if (bandAuf) { e.preventDefault(); e.stopPropagation(); bandAuf = false; layoutKlassen(); baueReiter(); } }, true);
   const seiten = $("#abSeiten");
   seiten.addEventListener("pointerdown", e => {
     if (geteilt) return;
@@ -1272,19 +1276,25 @@ function dateiZeigen(seite) {
   dateiSeite = seite;
   const box = $("#abDatei"); if (!box) return;
   box.hidden = false;
-  const p = (v, ic, n) => `<button data-dseite="${v}" class="${seite === v ? "an" : ""}">${ic}${n}</button>`;
-  const ak = (v, ic, n) => `<button data-daktion="${v}">${ic}${n}</button>`;
-  box.innerHTML = `<nav class="ab-datei-nav"><button class="ab-datei-zurueck" data-daktion="zu">${IC.links}Zurück</button>
+  const handy = istHandy();
+  if (!handy && seite === "menue") seite = dateiSeite = "blaetter";
+  const TITEL = { blaetter: "Meine Blätter", neu: "Neu", info: "Informationen", export: "Exportieren", drucken: "Drucken" };
+  const p = (v, ic, n) => `<button data-dseite="${v}" class="${seite === v ? "an" : ""}">${ic}<span>${n}</span>${handy ? IC.rechts : ""}</button>`;
+  const ak = (v, ic, n) => `<button data-daktion="${v}">${ic}<span>${n}</span></button>`;
+  box.classList.toggle("menue", handy && seite === "menue");
+  if (handy && seite !== "menue") {
+    box.innerHTML = `<div class="ab-datei-leiste"><button data-dseite="menue" aria-label="Zurück">${IC.links}</button><b>${TITEL[seite] || ""}</b><button data-daktion="zu" aria-label="Schließen">${IC.zu}</button></div><div class="ab-datei-inhalt" id="abDateiInhalt"></div>`;
+  } else box.innerHTML = `<nav class="ab-datei-nav">${handy ? `<div class="ab-datei-leiste"><span></span><b>Datei</b><button data-daktion="zu" aria-label="Schließen">${IC.zu}</button></div>` : `<button class="ab-datei-zurueck" data-daktion="zu">${IC.links}Zurück</button>`}
     ${p("blaetter", IC.ordner, "Meine Blätter")}${p("neu", IC.plus, "Neu")}${p("info", IC.info, "Informationen")}<span class="ab-datei-trenn"></span>
     ${ak("laden", IC.laden, "Datei laden")}${ak("sichern", IC.sichern, "Als Datei sichern")}${ak("teilen", IC.teilen, "Link teilen")}<span class="ab-datei-trenn"></span>
-    ${p("export", IC.pdf, "Exportieren")}${p("drucken", IC.druck, "Drucken")}</nav><div class="ab-datei-inhalt" id="abDateiInhalt"></div>`;
+    ${p("export", IC.pdf, "Exportieren")}${p("drucken", IC.druck, "Drucken")}</nav>${handy ? "" : `<div class="ab-datei-inhalt" id="abDateiInhalt"></div>`}`;
   box.onclick = e => {
     const b = e.target.closest("[data-dseite], [data-daktion]"); if (!b) return;
     if (b.dataset.dseite) return dateiZeigen(b.dataset.dseite);
     const a = b.dataset.daktion;
     if (a === "zu") dateiZu(); else if (a === "laden") laden(); else if (a === "sichern") sichern(); else if (a === "teilen") teilen();
   };
-  const inh = $("#abDateiInhalt");
+  const inh = $("#abDateiInhalt"); if (!inh) return;
   if (seite === "blaetter") browserIn(inh);
   else if (seite === "neu") neuIn(inh);
   else if (seite === "info") infoIn(inh);
@@ -1299,12 +1309,13 @@ function dateiZu() {
 let bAnsicht = lsGet("abAlle", { sort: "geaendert", klasse: "", fach: "", q: "" });
 function browserIn(h) {
   const docs = ABSpeicher.liste();
-  const seg = (k, o) => `<div class="ab-seg klein" data-filter="${k}">${o.map(([v, n]) => `<button data-v="${v}" class="${(bAnsicht[k] || "") === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
+  const seg = (k, o) => istSchmal() ? `<select data-filterwahl="${k}">${o.map(([v, n]) => `<option value="${v}" ${(bAnsicht[k] || "") === v ? "selected" : ""}>${/^\d$/.test(n) ? "Klasse " + n : n === "Alle Klassen" ? "Klasse" : n === "Alle Fächer" ? "Fach" : n}</option>`).join("")}</select>`
+    : `<div class="ab-seg klein" data-filter="${k}">${o.map(([v, n]) => `<button data-v="${v}" class="${(bAnsicht[k] || "") === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
   h.innerHTML = `<h2>Meine Blätter</h2><div class="ab-alle-leiste">
       <div class="ab-bib-suche">${IC.suche}<input type="search" id="abAlleSuche" placeholder="Blätter suchen" value="${esc(bAnsicht.q || "")}"></div>
       ${seg("klasse", [["", "Alle Klassen"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]])}
       ${seg("fach", [["", "Alle Fächer"], ["mathe", "Mathe"], ["deutsch", "Deutsch"], ["sache", "Sache"], ["gemischt", "Gemischt"]])}
-      <select id="abAlleSort"><option value="geaendert">Zuletzt bearbeitet</option><option value="erstellt">Neueste zuerst</option><option value="name">Name</option><option value="klasse">Klassenstufe</option></select>
+      <select id="abAlleSort"><option value="geaendert">${istSchmal() ? "Zuletzt" : "Zuletzt bearbeitet"}</option><option value="erstellt">${istSchmal() ? "Neueste" : "Neueste zuerst"}</option><option value="name">Name</option><option value="klasse">${istSchmal() ? "Klasse" : "Klassenstufe"}</option></select>
     </div><div id="abAlleListe"></div>`;
   $("#abAlleSort").value = bAnsicht.sort;
   const liste = () => {
@@ -1329,6 +1340,7 @@ function browserIn(h) {
   const merke = () => lsSet("abAlle", bAnsicht);
   $("#abAlleSuche").oninput = e => { bAnsicht.q = e.target.value; merke(); liste(); };
   $("#abAlleSort").onchange = e => { bAnsicht.sort = e.target.value; merke(); liste(); };
+  $$("[data-filterwahl]", h).forEach(sl => sl.onchange = () => { bAnsicht[sl.dataset.filterwahl] = sl.value; merke(); liste(); });
   $$("[data-filter]", h).forEach(sg => sg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; bAnsicht[sg.dataset.filter] = bt.dataset.v; merke(); $$("button", sg).forEach(x => x.classList.toggle("an", x === bt)); liste(); });
   $("#abAlleListe").onclick = async e => {
     const k = e.target.closest(".ab-karte"); if (!k) return;
