@@ -1,6 +1,6 @@
 # Grundschulportal
 
-Themenportal für **Mathematik, Deutsch, Sachunterricht und Schulgarten** (Schulgarten nur Thüringen) in der Grundschule – nach den Lehrplänen von **Hessen, Thüringen und Sachsen-Anhalt**.
+Themenportal für **Mathematik, Deutsch, Sachunterricht, Schulgarten und Werken** (Schulgarten und Werken nur Thüringen) in der Grundschule – nach den Lehrplänen von **Hessen, Thüringen und Sachsen-Anhalt**.
 
 Jedes Thema hat Sachinfo, typische Fehler, einen Kindertext, Bilder, interaktive Werkzeuge, Aufgaben in drei Niveaus mit Lösungen, Versuche, Unterrichtsideen, Wortschatz, Buch- und Medientipps und den Bezug zu allen drei Lehrplänen (mit Seitenangabe).
 
@@ -13,6 +13,7 @@ inhalte/mathe/einmaleins.md
 inhalte/deutsch/satzglieder.md
 inhalte/sachunterricht/wetter.md
 inhalte/schulgarten/kompost.md
+inhalte/werken/weben.md
 lehrplaene/lsa-mathe.md      ← Lehrplan je Land und Fach
 lehrplaene/th-mathe-2010.md  ← zweite Fassung (Zeile `variante: 2010`)
 ```
@@ -77,6 +78,8 @@ Abschnitte nur für ein Land: `## Sachinfo [th]`.
 
 ### Werkzeuge
 
+Werken: `reihe` (Arbeitsschritte ordnen), `massstab`, `stromkreis`, `riemen`, `roboter`.
+
 `zwanzigerfeld`, `hundertertafel`, `stellenwerttafel`, `uhr`, `zahlenmauer`, `zahlenstrahl:20|100|1000`, `wuerfel`, `einmaleins`, `wortarten`, `abc`, `rechnen:<typ>` (plus10, plus20, minus20, plusminus100, mal, geteilt, rest, plusminus1000, halbschriftlich, schriftlich-plus, schriftlich-minus, schriftlich-mal, schriftlich-geteilt, runden, verdoppeln, geld, laengen, gewicht).
 
 ### Bilder
@@ -97,7 +100,7 @@ Schriften: Grundschrift (© Grundschulverband e. V. / Laborschule Bielefeld, nur
 
 ## Quellen
 
-Lehrplantexte Sachsen-Anhalt: LISA, CC BY-SA 4.0. Hessen: Kerncurricula 2011 (Deutsch, Sachunterricht vollständig; Mathematik noch zusammengefasst). Thüringen: Lehrpläne Mathematik, Deutsch und Schulgarten 2026 und 2010, Heimat- und Sachkunde 2015. Seitenangaben sind PDF-Seiten des jeweiligen Originals.
+Lehrplantexte Sachsen-Anhalt: LISA, CC BY-SA 4.0. Hessen: Kerncurricula 2011 (Deutsch, Sachunterricht vollständig; Mathematik noch zusammengefasst). Thüringen: Lehrpläne Mathematik, Deutsch, Schulgarten und Werken 2026 und 2010, Heimat- und Sachkunde 2015. Fakultative Inhalte (im Original grau) sind im Lehrplanformat mit `- ~ ` (ganzer Punkt) bzw. `{{…}}` (Teil) markiert. Seitenangaben sind PDF-Seiten des jeweiligen Originals.
 
 ## Zeitschriften
 
