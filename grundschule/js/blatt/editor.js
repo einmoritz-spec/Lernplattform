@@ -333,6 +333,7 @@ function zeigeEig() {
   }
   const def = B[b.typ];
   const vorne = def.anw !== undefined ? [{ t: "anw" }] : [];
+  if (def.stufen) vorne.push({ t: "stufe" });
   const hinten = def.umbruch ? [] : [{ t: "breite" }];
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   box.innerHTML = kopfZeile(esc(def.name), `<button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button>`)
@@ -340,7 +341,7 @@ function zeigeEig() {
   bindeFelder(box, b, true);
 }
 
-const SEG_MAX = 5;
+const SEG_MAX = 6;
 const LIN_KURZ = { "1": "1", "2": "2", "3": "3", "4": "4", "5": "8 mm", k7: "Karo 7", k5: "Karo 5", "0": "leer" };
 /* Kleine maßstäbliche Vorschau einer Lineatur (Ausschnitt 24 × 18 mm, ein System mittig) */
 function linBild(v) {
@@ -393,6 +394,7 @@ function felder(liste, d, ziel) {
           <div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div></div>`;
       }
       case "raster": return rasterFeld(d, f);
+      case "stufe": return `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg" data-stufe>${[["leicht", "Leicht ★"], ["mittel", "Mittel ★★"], ["knifflig", "Knifflig ★★★"]].map(([v, n]) => `<button data-v="${v}" class="${d.stufe === v ? "an" : ""}">${n}</button>`).join("")}</div></div>`;
       case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}">${esc(n)}${IC.pfeil}</button></div>`; }
       case "suche": return `<div class="ab-f ab-suche-f"><label>${esc(f.l)}</label><input type="search" data-suche placeholder="Aufgaben im Portal suchen"><div class="ab-suchliste"></div></div>`;
       case "eigen": return `<div class="ab-f">${lab}${f.html(d)}</div>`;
@@ -461,6 +463,16 @@ function bindeFelder(box, d, istBaustein) {
   $$("select[data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.value, false, true));
   $$(".ab-lin[data-k]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; setze(seg, seg.dataset.k, bt.dataset.v, false, true); });
   $$(".ab-seg[data-k]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; setze(seg, seg.dataset.k, bt.dataset.v, false, true); });
+  $$("[data-mehrliste]", box).forEach(seg => seg.onclick = e => {
+    const bt = e.target.closest("button"); if (!bt) return; merken();
+    const k = seg.dataset.mehrliste, set = new Set(d[k] || []); set.has(bt.dataset.v) ? set.delete(bt.dataset.v) : set.add(bt.dataset.v);
+    if (!set.size) return; d[k] = [...set]; if (def?.gen) def.gen(d); geaendert(true);
+  });
+  $$(".ab-seg[data-stufe]", box).forEach(seg => seg.onclick = e => {
+    const bt = e.target.closest("button"); if (!bt || !def?.stufen) return;
+    merken(); const v = bt.dataset.v; Object.assign(d, JSON.parse(JSON.stringify(def.stufen[v]))); d.stufe = v; d.niveau = { leicht: 1, mittel: 2, knifflig: 3 }[v];
+    if (def.gen) def.gen(d); geaendert(true);
+  });
   $$(".ab-seg[data-breite]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d.bf = +bt.dataset.v; delete d.br; geaendert(true); });
   $$(".ab-seg[data-mehr]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d[seg.dataset.mehr] = { ...(d[seg.dataset.mehr] || {}), [bt.dataset.v]: !d[seg.dataset.mehr]?.[bt.dataset.v] }; geaendert(true); });
   $$(".ab-sym [data-sym]", box).forEach(bt => bt.onclick = () => { merken(); const s = new Set(d.sym || []); s.has(bt.dataset.sym) ? s.delete(bt.dataset.sym) : s.add(bt.dataset.sym); d.sym = [...s]; geaendert(true); });

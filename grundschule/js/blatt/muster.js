@@ -55,13 +55,25 @@ function serie(op, key, p) {
   }
   return null;
 }
-/* Störung: eine Aufgabe (nicht die ersten beiden) passt nicht ins Muster */
-function stoeren(s, bis) {
-  for (let t = 0; t < 60; t++) {
-    const i = z(2, s.length - 1), [a, op, b] = s[i], d = [-2, -1, 1, 2][z(0, 3)], neu = Math.random() < .5 ? [a + d, op, b] : [a, op, b + d];
-    if (gueltig([neu], bis) && !s.some(x => x.join() === neu.join())) { const kopie = s.map(x => [...x]); kopie[i] = neu; return { serie: kopie, i, richtig: s[i] }; }
+/* Störungen: Aufgaben (nicht die ersten beiden) passen nicht ins Muster */
+function stoeren(s, bis, anzahl = 1) {
+  const kopie = s.map(x => [...x]), stellen = [];
+  for (let t = 0; t < 200 && stellen.length < Math.min(anzahl, s.length - 2); t++) {
+    const i = z(2, s.length - 1); if (stellen.includes(i)) continue;
+    const [a, op, b] = s[i], d = [-2, -1, 1, 2][z(0, 3)], neu = Math.random() < .5 ? [a + d, op, b] : [a, op, b + d];
+    if (gueltig([neu], bis) && !kopie.some(x => x.join() === neu.join())) { kopie[i] = neu; stellen.push(i); }
   }
-  return { serie: s, i: -1 };
+  return { serie: kopie, stellen };
+}
+/* Päckchen ohne Muster (für „Entdecker-Päckchen – ja oder nein?“) */
+function zufallsSerie(op, p) {
+  const out = [];
+  for (let t = 0; t < 500 && out.length < p.n; t++) {
+    const a = z(1, op === "·" || op === ":" ? 10 : p.bis), b = z(1, op === "·" || op === ":" ? 10 : p.bis);
+    const x = op === ":" ? [a * b, ":", b] : op === "−" ? [Math.max(a, b), "−", Math.min(a, b)] : [a, op, b];
+    if (gueltig([x], p.bis) && !out.some(y => y.join() === x.join())) out.push(x);
+  }
+  return out;
 }
 const zahl = n => { const s = String(n); return s.length > 4 ? s.replace(/\B(?=(\d{3})+(?!\d))/g, " ") : s; };
 const alsAufgabe = ([a, op, b]) => ({ t: `${zahl(a)} ${op} ${zahl(b)} = {}`, l: [zahl(rechne(a, op, b))] });
@@ -72,8 +84,24 @@ const ANW = {
   stoerung: "Rechne. Eine Aufgabe passt nicht. Finde sie.",
   fortsetzen: "Rechne und setze fort.",
   erfinden: "Rechne. Erfinde selbst ein Päckchen.",
+  janein: "Rechne. Ist es ein Entdecker-Päckchen? Kreuze an.",
+};
+const FRAGE_MUSTER = {
+  "+erster": "Warum wird das Ergebnis immer größer? Begründe.", "+zweiter": "Warum wird das Ergebnis immer größer? Begründe.",
+  "+beide": "Warum wächst das Ergebnis doppelt so schnell? Begründe.", "+gegen": "Warum bleibt das Ergebnis immer gleich? Begründe.",
+  "+tausch": "Was fällt dir an den Aufgaben und Ergebnissen auf?", "+nachbar": "Wie hilft dir die Verdopplungsaufgabe? Erkläre.",
+  "+zehner": "Wie hilft dir die erste Aufgabe bei den anderen? Erkläre.", "+stellen": "Wie hilft dir die erste Aufgabe bei den anderen? Erkläre.",
+  "−minuend": "Warum wird das Ergebnis immer größer? Begründe.", "−subtrahend": "Warum wird das Ergebnis immer kleiner? Begründe.",
+  "−gleich": "Warum bleibt das Ergebnis immer gleich? Begründe.", "−gegen": "Warum wächst das Ergebnis doppelt so schnell? Begründe.",
+  "−umkehr": "Wie gehören die Aufgaben zusammen? Erkläre.", "−zehner": "Wie hilft dir die erste Aufgabe bei den anderen? Erkläre.", "−stellen": "Wie hilft dir die erste Aufgabe bei den anderen? Erkläre.",
+  "·reihe": "Um wie viel wächst das Ergebnis? Warum?", "·nachbar": "Um wie viel wächst das Ergebnis? Warum?", "·kern": "Wie helfen dir die leichten Aufgaben bei den schweren?",
+  "·verdoppeln": "Was passiert mit dem Ergebnis, wenn eine Zahl verdoppelt wird?", "·gegen": "Warum bleibt das Ergebnis immer gleich? Begründe.",
+  "·tausch": "Was fällt dir an den Aufgaben und Ergebnissen auf?", "·stellen": "Wie hilft dir die erste Aufgabe bei den anderen? Erkläre.",
+  ":reihe": "Um wie viel wächst das Ergebnis? Warum?", ":verdoppeln": "Was passiert mit dem Ergebnis? Begründe.", ":gleich": "Warum bleibt das Ergebnis immer gleich? Begründe.",
+  ":umkehr": "Wie gehören die Aufgaben zusammen? Erkläre.", ":stellen": "Wie hilft dir die erste Aufgabe bei den anderen? Erkläre.",
 };
 const FRAGE = {
+  janein: "Woran erkennst du ein Entdecker-Päckchen? Erkläre.",
   entdecker: "Was fällt dir auf? Beschreibe und begründe.",
   stoerung: "Warum passt die Aufgabe nicht? Erkläre.",
   fortsetzen: "Wie geht das Päckchen weiter? Erkläre deine Regel.",
@@ -91,14 +119,19 @@ function paeckchen(d) {
     let s = serie(d.op, key, p) || [];
     for (let t = 0; t < 15 && packs.some(pk => pk.quelle === s.map(x => x.join()).join("|")); t++) s = serie(d.op, key, p) || [];
     let items;
-    if (d.aufbau === "erfinden" && k > 0) items = s.map(x => ({ ...leer(x), l: ["", "", ""] }));
-    else if (d.aufbau === "fortsetzen") items = s.map((x, i) => i < 3 ? alsAufgabe(x) : leer(x));
-    else if (d.aufbau === "stoerung") { const st = stoeren(s, p.bis); items = st.serie.map((x, i) => ({ ...alsAufgabe(x), ...(i === st.i ? { stoer: true, richtig: alsAufgabe(st.richtig).t.replace(" = {}", "") } : {}) })); }
+    const vorgabe = Math.max(2, Math.min(p.n - 1, +d.vorgabe || 3));
+    if (d.aufbau === "erfinden" && k > 0) { items = s.map(x => ({ ...leer(x), l: ["", "", ""] })); items.bedingung = d.bedingung || ""; }
+    else if (d.aufbau === "fortsetzen") items = s.map((x, i) => i < vorgabe ? alsAufgabe(x) : leer(x));
+    else if (d.aufbau === "stoerung") { const st = stoeren(s, p.bis, +d.stoerungen || 1); items = st.serie.map((x, i) => ({ ...alsAufgabe(x), ...(st.stellen.includes(i) ? { stoer: true, richtig: alsAufgabe(s[i]).t.replace(" = {}", "") } : {}) })); }
+    else if (d.aufbau === "janein") {
+      const ja = k === 0 ? true : k === 1 ? false : Math.random() < .5;
+      items = (ja ? s : zufallsSerie(d.op, p)).map(alsAufgabe); items.janein = ja ? "ja" : "nein";
+    }
     else items = s.map(alsAufgabe);
     items.quelle = s.map(x => x.join()).join("|");
     packs.push(items);
   }
-  return packs;
+  return d.aufbau === "janein" ? mischen(packs) : packs;
 }
 
 /* Forscherfrage mit Schreiblinien unter einem Baustein */
@@ -115,6 +148,7 @@ AB.musterListe = op => (M[op] || M["+"]).map(([k, n]) => [k, n]);
 AB.musterPaeckchen = paeckchen;
 AB.forscher = forscher;
 AB.FRAGE_FELDER = FRAGE_FELDER;
-AB.PAECKCHEN_ANW = ANW; AB.PAECKCHEN_FRAGE = FRAGE;
+AB.PAECKCHEN_ANW = ANW; AB.PAECKCHEN_FRAGE = FRAGE; AB.FRAGE_MUSTER = FRAGE_MUSTER;
+AB.musterName = (op, key) => ((M[op] || M["+"]).find(x => x[0] === key) || [])[1] || "";
 void mischen;
 })();
