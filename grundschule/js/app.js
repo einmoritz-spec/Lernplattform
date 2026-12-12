@@ -17,7 +17,7 @@ const FAECHER = {
 };
 const LAENDER = { alle: ["Alle Länder", "Alle"], he: ["Hessen", "HE"], th: ["Thüringen", "TH"], lsa: ["Sachsen-Anhalt", "LSA"] };
 const LAND_REIHE = ["he", "th", "lsa"];
-const ABSCHNITT_REIHE = ["sachinfo", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "ideen", "spiele", "differenzierung", "wortschatz", "medien", "zeitschriften", "lehrplan"];
+const ABSCHNITT_REIHE = ["sachinfo", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan"];
 const ABSCHNITT_NAME = { sachinfo: "Sachinfo", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
   aufgaben: "Aufgaben", versuche: "Versuche", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan" };
 
