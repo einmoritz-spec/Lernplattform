@@ -47,12 +47,11 @@ const Z = {
   land: ls.get("land", "alle"),
   klassen: new Set(ls.get("klassen", [])),
   merk: ls.get("merk", []),
-  blatt: ls.get("blatt", []),
   zuletzt: ls.get("zuletzt", []),
   leisteZu: ls.get("leisteZu", false),
   index: [], lp: {}, knoten: {}, rueck: {}, themaCache: {}, hefte: [], zsThema: {}, voll: {},
 };
-const speichern = () => { ls.set("merk", Z.merk); ls.set("blatt", Z.blatt); zaehler(); };
+const speichern = () => { ls.set("merk", Z.merk); zaehler(); };
 const faecherSichtbar = () => Object.keys(FAECHER).filter(f => !FAECHER[f].nur || Z.land === "alle" || FAECHER[f].nur.includes(Z.land));
 const fachName = f => (f === "sachunterricht" && Z.land === "th") ? FAECHER[f].nameTh : FAECHER[f].name;
 const bereichName = (f, b) => (FAECHER[f].bereiche.find(x => x[0] === b) || [, b])[1];
@@ -62,8 +61,9 @@ const passtKlasse = t => !Z.klassen.size || t.klassen.some(k => Z.klassen.has(k)
 
 function zaehler() {
   $("#merkZahl").textContent = Z.merk.length || "";
-  $("#blattZahl").textContent = Z.blatt.length || "";
-  $("#menuePunkt").hidden = !(Z.merk.length || Z.blatt.length);
+  const nb = window.ABSpeicher ? ABSpeicher.anzahl() : 0;
+  $("#blattZahl").textContent = nb || "";
+  $("#menuePunkt").hidden = !(Z.merk.length || nb);
 }
 
 /* ---------- Laden ---------- */
@@ -240,7 +240,7 @@ async function zeigeThema(fach, id) {
 }
 
 function aufgabenHtml(t, aufgaben) {
-  const imBlatt = new Set(Z.blatt.filter(b => b.t === themaKey(t)).map(b => b.i));
+  const keys = ABSpeicher.aufgabeKeys(), imBlatt = new Set(aufgaben.map(a => a.i).filter(i => keys.has(themaKey(t) + "|" + i)));
   return `<div class="aufgaben-kopf"><div class="niveau-filter">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="an">${"★".repeat(n)}</button>`).join("")}</div>
     <div class="rechts"><button class="knopf" id="alleLoes">${ICON.auge}Alle Lösungen</button><button class="knopf" id="alleBlatt">${ICON.blatt}Alle aufs Arbeitsblatt</button></div></div>
     <div class="aufgaben">${aufgaben.map(a => `
@@ -261,8 +261,7 @@ function aufgabenBinden(t, key) {
   });
   const setze = (el, an) => {
     const i = +el.dataset.i;
-    Z.blatt = Z.blatt.filter(b => !(b.t === key && b.i === i));
-    if (an) Z.blatt.push({ t: key, i });
+    ABSpeicher.aufgabeUmschalten(key + "|" + i, an, t.aufgaben[i] || {});
     el.classList.toggle("gewaehlt", an);
     const k = $(".ankreuz", el); k.innerHTML = an ? ICON.haken : ICON.plus; k.dataset.tip = an ? "Auf dem Arbeitsblatt" : "Aufs Arbeitsblatt";
   };
@@ -392,79 +391,42 @@ function zeigeMerkliste() {
   const ts = Z.merk.map(k => Z.index.find(t => themaKey(t) === k)).filter(Boolean);
   haupt().innerHTML = `<div class="seite"><div class="bereich-titel"><h2>Merkliste</h2></div>${ts.length ? `<div class="raster">${ts.map(karte).join("")}</div>` : `<div class="leer">Noch nichts gemerkt.</div>`}</div>`;
 }
-/* Lineaturen in mm: ein System = Ober-, Mittel-, Grund-, Unterlinie; raster = Systemhöhe inkl. Abstand */
-const LINEATUR = {
-  "1": { name: "1", tip: "Klasse 1 · Linienabstand 5 mm", raster: 21, sys: [5, 5, 5] },
-  "2": { name: "2", tip: "Klasse 2 · Linienabstand 4 mm", raster: 18, sys: [4, 4, 4] },
-  "3": { name: "3", tip: "Klasse 3 · Mittelband 3,5 mm", raster: 15, sys: [3.5, 3.5, 3.5] },
-  "4": { name: "4", tip: "Klasse 4 · einfache Linien, 10 mm", raster: 10, einfach: true },
-  "k7": { name: "▦ 7", tip: "Karo 7 mm · Klasse 1/2", raster: 7, karo: 7 },
-  "k5": { name: "▦ 5", tip: "Karo 5 mm · ab Klasse 2", raster: 5, karo: 5 },
-  "0": { name: "leer", tip: "ohne Linien", raster: 10 },
+/* Arbeitsblatt-Editor (wird bei Bedarf nachgeladen) */
+const geladen = {};
+function ladeSkript(src) {
+  return geladen[src] ||= new Promise((ok, fehl) => { const el = document.createElement("script"); el.src = src; el.onload = ok; el.onerror = () => { delete geladen[src]; fehl(); }; document.head.appendChild(el); });
+}
+let aufgabenCache = null;
+const blattApi = {
+  haupt: () => haupt(), kopf, unterleiste, zaehler, ladeSkript,
+  async aufgabenListe() {
+    if (aufgabenCache) return aufgabenCache;
+    const ts = Z.index.filter(passtLand);
+    const alle = await Promise.all(ts.map(t => thema(t.fach, t.id).then(d => ({ t, d })).catch(() => null)));
+    aufgabenCache = [];
+    for (const x of alle) if (x) (x.d.aufgaben || []).forEach((a, i) => aufgabenCache.push({ ...a, ref: themaKey(x.t) + "|" + i, thema: x.t.titel,
+      such: (x.t.titel + " " + a.frage + " " + a.loesung).toLowerCase().replace(/<[^>]+>/g, "") }));
+    return aufgabenCache;
+  },
+  bilderListe() {
+    const out = [], gesehen = new Set();
+    for (const t of Z.index.filter(passtLand)) for (const b of [{ src: t.bild, titel: t.titel }, ...t.bilder]) if (b.src && !gesehen.has(b.src)) { gesehen.add(b.src); out.push({ ...b, such: (b.titel + " " + t.titel).toLowerCase() }); }
+    return out;
+  },
 };
-function karoBild(k) {
-  const s = `<svg xmlns='http://www.w3.org/2000/svg' width='${k}mm' height='${k}mm' viewBox='0 0 ${k * 10} ${k * 10}'><path d='M0 ${k * 10 - .5}H${k * 10}M${k * 10 - .5} 0V${k * 10}' stroke='#99aab8' stroke-width='1.6' fill='none'/></svg>`;
-  return `url("data:image/svg+xml;utf8,${s.replace(/#/g, "%23")}")`;
+async function zeigeBlatt(teil) {
+  for (const f of ["kern", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "layout", "vorlagen", "editor"]) await ladeSkript(`js/blatt/${f}.js`);
+  await blattUebernehmen();
+  await ABEditor.zeige(blattApi, teil);
 }
-/* echte Vektorlinien (scharf am Bildschirm und im Druck) */
-function linienSvg(l, z) {
-  if (l.karo || (!l.sys && !l.einfach) || !z) return "";
-  const H = z * l.raster, W = 100;
-  const linie = (y, farbe, dicke) => `<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="${farbe}" stroke-width="${dicke}" vector-effect="non-scaling-stroke"/>`;
-  let o = "";
-  for (let i = 0; i < z; i++) {
-    const y0 = i * l.raster;
-    if (l.einfach) { o += linie(y0 + l.raster - 1.5, "#7d8894", 1.1); continue; }
-    const [ob, mi, un] = l.sys, luft = (l.raster - ob - mi - un) / 2;
-    const yo = y0 + luft, ym = yo + ob, yg = ym + mi, yu = yg + un;
-    o += `<rect x="0" y="${ym}" width="${W}" height="${mi}" fill="#fdf1c7" stroke="none"/>`;
-    o += linie(yo, "#b5bec8", .8) + linie(ym, "#8c97a3", .9) + linie(yg, "#2f3a46", 1.5) + linie(yu, "#b5bec8", .8);
-  }
-  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="display:block;width:100%;height:100%">${o}</svg>`;
-}
-async function zeigeBlatt() {
-  kopf(""); unterleiste("");
-  const titel = ls.get("blattTitel", "Arbeitsblatt"), mitLoes = ls.get("blattLoes", false), platz = ls.get("blattPlatz", true);
-  const standard = Z.klassen.size === 1 ? String([...Z.klassen][0]) : "4";
-  const linKey = LINEATUR[ls.get("blattLineatur", "")] ? ls.get("blattLineatur") : standard;
-  const lin = LINEATUR[linKey];
-  const eintraege = [];
-  for (const b of Z.blatt) {
+/* frühere Arbeitsblatt-Liste (nur Aufgaben) einmalig übernehmen */
+async function blattUebernehmen() {
+  const alt = ls.get("blatt", null); if (!alt || !alt.length) return;
+  for (const b of alt) {
     const [f, id] = b.t.split("/");
-    try { const t = await thema(f, id); const a = t.aufgaben[b.i]; if (a) eintraege.push({ ...a, b, thema: t.titel }); } catch {}
+    try { const t = await thema(f, id); const a = t.aufgaben[b.i]; if (a && !ABSpeicher.aufgabeKeys().has(b.t + "|" + b.i)) ABSpeicher.aufgabeUmschalten(b.t + "|" + b.i, true, { ...a, z: b.z }); } catch {}
   }
-  const zeilen = b => b.z ?? 2;
-  haupt().innerHTML = `<div class="seite">
-    <div class="blatt-werkzeug"><input type="text" id="blattTitel" value="${esc(titel)}">
-      <label><input type="checkbox" id="blattPlatz" ${platz ? "checked" : ""}>Platz zum Schreiben</label>
-      <div class="lin-wahl ${platz ? "" : "aus"}"><span>Lineatur</span>${Object.entries(LINEATUR).map(([k, l]) => `<button data-lin="${k}" class="${k === linKey ? "an" : ""}" data-tip="${esc(l.tip)}">${l.name}</button>`).join("")}</div>
-      <label><input type="checkbox" id="blattLoes" ${mitLoes ? "checked" : ""}>Lösungsblatt</label>
-      <span style="margin-left:auto;display:flex;gap:6px"><button class="knopf" id="blattLeeren">${ICON.muell}Leeren</button><button class="knopf primaer" id="blattDruck">${ICON.druck}Drucken</button></span></div>
-    ${eintraege.length ? `<div class="a4"><div class="ab-kopf"><h2>${esc(titel)}</h2><div class="linien"><label>Name:<span></span></label><label>Datum:<span style="width:90px"></span></label></div></div>
-      <ol>${eintraege.map((e, n) => `<li>${e.frage}<span class="st">${"★".repeat(e.niveau)}</span>${platz ? `<div class="platz" data-n="${n}" style="height:${zeilen(e.b) * lin.raster}mm"></div><div class="ziehen" data-n="${n}" data-tip="Ziehen: Platz anpassen"></div>` : ""}</li>`).join("")}</ol>
-      ${mitLoes ? `<div class="loes-blatt"><h3>Lösungen</h3><ol>${eintraege.map(e => `<li>${e.loesung || "–"}</li>`).join("")}</ol></div>` : ""}
-      </div>`
-      : `<div class="blatt-leer">Das Arbeitsblatt ist leer. Über das <b>+</b> an einer Aufgabe kommt sie hierher.</div>`}</div>`;
-  $("#blattTitel").oninput = e => { ls.set("blattTitel", e.target.value); const h = $(".a4 h2"); if (h) h.textContent = e.target.value; };
-  $("#blattLoes").onchange = e => { ls.set("blattLoes", e.target.checked); zeigeBlatt(); };
-  $("#blattPlatz").onchange = e => { ls.set("blattPlatz", e.target.checked); zeigeBlatt(); };
-  $$(".lin-wahl [data-lin]").forEach(b => b.onclick = () => { ls.set("blattLineatur", b.dataset.lin); zeigeBlatt(); });
-  $("#blattLeeren").onclick = () => { Z.blatt = []; speichern(); zeigeBlatt(); };
-  $("#blattDruck").onclick = () => window.print();
-  const zeichne = (p, z) => { if (lin.karo) { p.style.backgroundImage = karoBild(lin.karo); p.style.backgroundSize = `${lin.karo}mm ${lin.karo}mm`; } else p.innerHTML = linienSvg(lin, z); };
-  $$(".platz").forEach(p => zeichne(p, zeilen(eintraege[+p.dataset.n].b)));
-  // Platz ziehen: rastet auf ganze Liniensysteme ein
-  const mmPx = $(".a4") ? $(".a4").getBoundingClientRect().width / 210 : 3.78;
-  $$(".ziehen").forEach(g => g.onpointerdown = ev => {
-    ev.preventDefault();
-    const n = +g.dataset.n, e = eintraege[n], feld = $(`.platz[data-n="${n}"]`), start = ev.clientY, z0 = zeilen(e.b);
-    g.setPointerCapture(ev.pointerId); g.classList.add("aktiv");
-    g.onpointermove = m => {
-      const z = Math.max(0, Math.min(40, z0 + Math.round((m.clientY - start) / (lin.raster * mmPx))));
-      if (z !== e.b.z) { e.b.z = z; feld.style.height = z * lin.raster + "mm"; zeichne(feld, z); }
-    };
-    g.onpointerup = () => { g.onpointermove = g.onpointerup = null; g.classList.remove("aktiv"); speichern(); };
-  });
+  try { localStorage.removeItem("gsp.blatt"); } catch {}
 }
 function zeigeGalerie() {
   kopf(""); unterleiste("");
@@ -562,8 +524,14 @@ function infoAuf() {
     <tr><td><kbd>Strg</kbd>+<kbd>←</kbd> <kbd>→</kbd></td><td>Fach wechseln</td></tr>
     <tr><td><kbd>Esc</kbd></td><td>zurück</td></tr><tr><td><kbd>f</kbd></td><td>Suche</td></tr>
     <tr><td><kbd>h</kbd></td><td>Kopfzeile aus/ein</td></tr><tr><td><kbd>m</kbd></td><td>Merkliste</td></tr><tr><td><kbd>a</kbd></td><td>Arbeitsblatt</td></tr></table>
+    <h3>Arbeitsblatt</h3><table>
+    <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Baustein wählen</td></tr><tr><td><kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>↓</kbd></td><td>Baustein verschieben</td></tr>
+    <tr><td><kbd>Strg</kbd>+<kbd>D</kbd></td><td>Duplizieren</td></tr><tr><td><kbd>Entf</kbd></td><td>Löschen</td></tr>
+    <tr><td><kbd>Strg</kbd>+<kbd>Z</kbd> / <kbd>Y</kbd></td><td>Rückgängig / Wiederholen</td></tr><tr><td><kbd>Strg</kbd>+<kbd>P</kbd></td><td>Drucken</td></tr>
+    <tr><td><code>**fett**</code> <code>*kursiv*</code></td><td><code>__unterstrichen__</code> <code>==markiert==</code></td></tr></table>
     <h3>Lehrpläne</h3><ul>${quellen}</ul>
-    <h3>Lizenz</h3><p style="margin:0">Lehrplantexte Sachsen-Anhalt: LISA, CC BY-SA 4.0. Hessen und Thüringen sind sinngemäß zusammengefasst.</p>`;
+    <h3>Lizenz</h3><p style="margin:0">Lehrplantexte Sachsen-Anhalt: LISA, CC BY-SA 4.0. Hessen und Thüringen sind sinngemäß zusammengefasst.</p>
+    <p style="margin:6px 0 0">Grundschrift: © 2011 Grundschulverband e.V. und Wissenschaftliche Einrichtung der Laborschule Bielefeld – Nutzung nur für nicht kommerzielle Zwecke. Andika: SIL Open Font License.</p>`;
   $("#info").hidden = false;
 }
 
@@ -729,12 +697,13 @@ async function route() {
   $$(".overlay").forEach(o => o.hidden = true);
   window.scrollTo(0, 0);
   beobachter?.disconnect();
+  window.ABEditor?.weg();
   if (!p[0]) zeigeStart();
   else if (FAECHER[p[0]]) zeigeFach(p[0], p[1]);
   else if (p[0] === "thema") await zeigeThema(p[1], p[2]);
   else if (p[0] === "lehrplan") await zeigeLehrplan(p[1], p[2], p[3]);
   else if (p[0] === "merkliste") zeigeMerkliste();
-  else if (p[0] === "arbeitsblatt") await zeigeBlatt();
+  else if (p[0] === "arbeitsblatt") await zeigeBlatt(p.slice(1));
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
   else if (p[0] === "gestalten") zeigeGestalten(p[1]);
@@ -822,6 +791,7 @@ function binden() {
 /* ---------- Start ---------- */
 (async () => {
   binden();
+  try { await ABSpeicher.init(); } catch {}
   try { await laden(); } catch (e) { haupt().innerHTML = `<div class="seite leer">Daten konnten nicht geladen werden.</div>`; return; }
   route();
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("../sw.js", { scope: "../" }).catch(() => {});

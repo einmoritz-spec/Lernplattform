@@ -1,0 +1,367 @@
+/* Arbeitsblatt – Deutsch-Bausteine und Rätsel */
+(() => {
+"use strict";
+const { satz, txt, txtBreite, S, FARBE, PT, r2, zufall: z, mischen, baustein, parse, mess, raster } = AB;
+const L = FARBE.loes;
+const liste = t => String(t || "").split(/[\n,;]+/).map(s => s.trim()).filter(Boolean);
+
+/* ---------- Lückentext ---------- */
+function lueckenRuns(text) {
+  const runs = []; let last = 0; const re = /\[([^\]]+)\]/g; let m;
+  while ((m = re.exec(text))) { if (m.index > last) runs.push(...parse(text.slice(last, m.index))); runs.push({ lw: m[1] }); last = re.lastIndex; }
+  if (last < text.length) runs.push(...parse(text.slice(last)));
+  return runs;
+}
+const lueckenWoerter = t => [...String(t || "").matchAll(/\[([^\]]+)\]/g)].map(m => m[1]);
+baustein("lueckentext", {
+  name: "Lückentext", kat: "deutsch", such: "lücken einsetzen wortspeicher", ic: "M3 8h5M11 8h4M3 14h3M9 14h6M18 14h3M3 20h8M10 8h0M16 8h5",
+  neu: () => ({ anw: "Setze die passenden Wörter ein.", text: "Im [Herbst] fallen die bunten [Blätter] von den Bäumen. Der [Igel] sucht sich ein warmes [Versteck] für den Winter.", speicher: true, laenge: "gleich", reihe: [] }),
+  anw: "Setze die passenden Wörter ein.",
+  f: [{ t: "lang", k: "text", l: "Text ([Wort] wird zur Lücke)", rich: true, zeilen: 7, gen: true }, { t: "an", k: "speicher", l: "Wortspeicher" },
+    { t: "wahl", k: "laenge", l: "Lückenlänge", o: [["gleich", "Gleich lang"], ["passend", "Passend"]] }, { t: "wuerfel", l: "Wortspeicher mischen", wenn: d => d.speicher }],
+  gen(d) { d.reihe = mischen(lueckenWoerter(d.text).map((_, i) => i)); },
+  render(d, c) {
+    const ws = lueckenWoerter(d.text), o = { fam: c.fam, size: c.size };
+    if (!d.reihe || d.reihe.length !== ws.length) this.gen(d);
+    const maxW = Math.max(18, ...ws.map(w => txtBreite(w, o) + 6));
+    const runs = lueckenRuns(d.text || "").map(r => r.lw != null ? { luecke: d.laenge === "passend" ? Math.max(12, txtBreite(r.lw, o) + 6) : maxW, loes: r.lw } : r);
+    let y = 0, svg = "";
+    const br = [];
+    if (d.speicher && ws.length) {
+      const pad = 3, items = d.reihe.map(i => ws[i]), lh = c.size * PT * 1.6;
+      let xx = pad, zy = pad, inner = "";
+      for (const w of items) { const bw = txtBreite(w, o); if (xx + bw > c.w - pad && xx > pad) { xx = pad; zy += lh; } inner += txt(xx, zy + lh * .7, w, o); xx += bw + 7; }
+      const h = zy + lh + pad;
+      svg += S.rect(.2, .2, c.w - .4, h, { d: .35, rx: 2, strich: "1.6 1.1" }) + inner;
+      y = h + 4; br.push(y);
+    }
+    const s = satz(runs, { w: c.w, size: c.size, fam: c.fam, lh: 1.75, loes: c.loes, y0: y });
+    svg += s.svg; s.zeilen.forEach(zz => br.push(zz.y1));
+    return { h: y + s.h, svg, br };
+  },
+  word: (d, c, W) => {
+    const ws = lueckenWoerter(d.text), out = [];
+    if (d.speicher && ws.length) out.push(W.kasten([W.p((d.reihe || ws.map((_, i) => i)).map(i => ws[i]).join("     "), {})], { strich: true }));
+    const runs = lueckenRuns(d.text || "").map(r => r.lw != null ? { luecke: Math.max(18, ...ws.map(w => txtBreite(w, { fam: c.fam, size: c.size }) + 6)), loes: r.lw } : r);
+    out.push(...W.text(runs, { zeilenabstand: 1.75, loes: c.loes }));
+    return out;
+  },
+});
+
+/* ---------- Silben ---------- */
+const VOK = "aeiouäöüyAEIOUÄÖÜY";
+const ZWIELAUT = ["ei", "ai", "au", "eu", "äu", "ie", "aa", "ee", "oo"];
+const EINHEIT = ["sch", "ch", "ck", "ph", "qu", "th"];
+function silben(wort) {
+  if (wort.includes("|")) return wort.split("|");
+  const w = wort, lw = w.toLowerCase();
+  // Laute bilden
+  const t = []; let i = 0;
+  while (i < w.length) {
+    const rest = lw.slice(i);
+    const zw = ZWIELAUT.find(x => rest.startsWith(x));
+    if (zw) { t.push({ v: true, s: w.slice(i, i + zw.length) }); i += zw.length; continue; }
+    const ei = EINHEIT.find(x => rest.startsWith(x));
+    if (ei) { t.push({ v: false, s: w.slice(i, i + ei.length), e: true }); i += ei.length; continue; }
+    t.push({ v: VOK.includes(w[i]), s: w[i] }); i++;
+  }
+  const vi = t.map((x, k) => (x.v ? k : -1)).filter(k => k >= 0);
+  if (vi.length < 2) return [w];
+  const grenzen = [];
+  for (let k = 0; k < vi.length - 1; k++) {
+    const a = vi[k], b = vi[k + 1], kons = b - a - 1;
+    if (kons <= 0) grenzen.push(b);
+    else if (kons === 1) grenzen.push(a + 1);
+    else grenzen.push(b - 1);
+  }
+  const out = []; let start = 0;
+  for (const g of grenzen) { out.push(t.slice(start, g).map(x => x.s).join("")); start = g; }
+  out.push(t.slice(start).map(x => x.s).join(""));
+  return out.filter(Boolean);
+}
+AB.silben = silben;
+baustein("silben", {
+  name: "Silben", kat: "deutsch", such: "silbenbögen silbentrennung lesen silben schwingen", ic: "M3 14c2 4 5 4 7 0M12 14c2 4 5 4 7 0M4 10h5M13 10h5",
+  neu: () => ({ anw: "Lies die Wörter in Silben.", text: "Banane Tomate Schokolade\nSonne Wolke Regenbogen", art: "boegen", gr: "gross" }),
+  anw: "Lies die Wörter in Silben.",
+  f: [{ t: "lang", k: "text", l: "Text (Trennung selbst festlegen: Ba|na|ne)", zeilen: 5 },
+    { t: "wahl", k: "art", l: "Darstellung", o: [["boegen", "Bögen"], ["farbig", "Farbig"], ["aufgabe", "Bögen selbst zeichnen"]] },
+    { t: "wahl", k: "gr", l: "Schriftgröße", o: [["normal", "Normal"], ["gross", "Groß"], ["riesig", "Sehr groß"]] }],
+  render(d, c) {
+    const size = c.size * ({ normal: 1, gross: 1.3, riesig: 1.6 }[d.gr] || 1.3);
+    const runs = [];
+    String(d.text || "").split("\n").forEach((zeile, zi) => {
+      if (zi) runs.push({ nl: true });
+      zeile.split(/(\s+)/).forEach(tok => {
+        if (!tok) return;
+        if (/^\s+$/.test(tok)) { runs.push({ t: " " }); return; }
+        const m = /^([^\p{L}|]*)([\p{L}|]+)([^\p{L}|]*)$/u.exec(tok);
+        if (!m) { runs.push({ t: tok }); return; }
+        if (m[1]) runs.push({ t: m[1] });
+        silben(m[2]).forEach((sb, k) => {
+          const bogen = d.art === "boegen" || (d.art === "aufgabe" && c.loes);
+          runs.push({ t: sb, bogen, farbe: d.art === "farbig" ? (k % 2 ? "#d22f27" : "#1f5fd1") : undefined, bogenFarbe: d.art === "aufgabe" ? L : undefined });
+        });
+        if (m[3]) runs.push({ t: m[3] });
+      });
+    });
+    const s = satz(runs, { w: c.w, size, fam: c.fam, lh: 2.1 });
+    return { h: s.h, svg: s.svg, br: s.zeilen.map(zz => zz.y1) };
+  },
+});
+
+/* ---------- Buchstabensalat ---------- */
+function salatGen(d) { d.salat = liste(d.woerter).map(w => { let s = w; for (let i = 0; i < 20 && (s === w || s.length < 2); i++) s = mischen(w.split("")).join(""); return s; }); }
+baustein("buchstabensalat", {
+  name: "Buchstabensalat", kat: "deutsch", such: "buchstaben ordnen wörter", ic: "M4 7h3M10 6l3 3M16 7h4M5 15h14",
+  neu: () => ({ anw: "Ordne die Buchstaben. Schreibe das Wort.", woerter: "Apfel, Birne, Banane, Kirsche, Pflaume, Melone", klein: true, sp: 2 }),
+  anw: "Ordne die Buchstaben. Schreibe das Wort.",
+  f: [{ t: "lang", k: "woerter", l: "Wörter", zeilen: 3, gen: true }, { t: "an", k: "klein", l: "Alle Buchstaben klein", gen: false }, { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 4 }, { t: "wuerfel" }],
+  gen: salatGen,
+  render(d, c) {
+    const ws = liste(d.woerter); if (!d.salat || d.salat.length !== ws.length) salatGen(d);
+    const sp = d.sp || 2, gap = 8, cw = (c.w - gap * (sp - 1)) / sp, lh = c.size * PT * 3.1, pro = Math.ceil(ws.length / sp);
+    let svg = "";
+    ws.forEach((w, i) => {
+      const xx = Math.floor(i / pro) * (cw + gap), y = (i % pro) * lh, sal = (d.klein ? d.salat[i].toLowerCase() : d.salat[i]).split("").join(" ");
+      svg += txt(xx, y + c.size * PT * 1.1, sal, { fam: c.fam, size: c.size, b: true });
+      svg += S.linie(xx, y + lh - 4, xx + cw - 2, y + lh - 4, { d: .3 });
+      if (c.loes) svg += txt(xx + 1, y + lh - 5, w, { fam: c.fam, size: c.size, farbe: L });
+    });
+    return { h: pro * lh, svg, br: Array.from({ length: pro }, (_, i) => (i + 1) * lh) };
+  },
+});
+
+/* ---------- Sätze ordnen ---------- */
+function satzGen(d) { d.mix = String(d.saetze || "").split("\n").map(s => s.trim()).filter(Boolean).map(s => { const w = s.split(/\s+/); let m = w; for (let i = 0; i < 20 && m.join(" ") === w.join(" ") && w.length > 1; i++) m = mischen(w); return m; }); }
+baustein("satzbau", {
+  name: "Sätze ordnen", kat: "deutsch", such: "satzbau wörter ordnen satz", ic: "M3 6h5v4H3zM10 6h4v4h-4zM16 6h5v4h-5zM3 16h18",
+  neu: () => ({ anw: "Ordne die Wörter zu einem Satz.", saetze: "Der Hund spielt im Garten.\nIm Herbst fallen die Blätter.\nWir lesen ein spannendes Buch.", lin: "" }),
+  anw: "Ordne die Wörter zu einem Satz.",
+  f: [{ t: "lang", k: "saetze", l: "Sätze (je Zeile einer)", zeilen: 5, gen: true }, { t: "lin", k: "lin", l: "Lineatur" }, { t: "wuerfel" }],
+  gen: satzGen,
+  render(d, c) {
+    const ss = String(d.saetze || "").split("\n").map(s => s.trim()).filter(Boolean);
+    if (!d.mix || d.mix.length !== ss.length) satzGen(d);
+    const art = d.lin && AB.LINEATUR[d.lin] ? d.lin : c.lin, o = { fam: c.fam, size: c.size };
+    let y = 0, svg = ""; const br = [];
+    ss.forEach((s, i) => {
+      let xx = 0, zy = y; const bh = c.size * PT * 1.5;
+      for (const w of d.mix[i]) { const bw = txtBreite(w, o) + 4; if (xx + bw > c.w) { xx = 0; zy += bh + 2; } svg += S.rect(xx, zy, bw, bh, { d: .3, rx: 1 }) + txt(xx + 2, zy + bh * .72, w, o); xx += bw + 2.5; }
+      y = zy + bh + 2;
+      const Lt = AB.lineatur(art, c.w, Math.max(1, Math.ceil(txtBreite(s, { fam: c.fam, size: AB.lineaturGroesse(art, c.fam, c.size) }) / c.w)));
+      svg += `<g transform="translate(0 ${r2(y)})">${Lt.svg}${c.loes ? AB.loesAufLinien(s, Lt, art, c) : ""}</g>`;
+      y += Lt.h + 5; br.push(y - 5);
+    });
+    return { h: y - 5, svg, br };
+  },
+});
+
+/* ---------- Nach dem Abc ordnen ---------- */
+function abcGen(d) { d.mix = mischen(liste(d.woerter)); }
+baustein("abc", {
+  name: "Nach dem Abc ordnen", kat: "deutsch", such: "alphabet abc ordnen wörterbuch", ic: "M4 17l3-10 3 10M5 14h4M13 7v10h3a2.5 2.5 0 0 0 0-5h-3 2.5a2.5 2.5 0 0 0 0-5z",
+  neu: () => ({ anw: "Ordne die Wörter nach dem Abc.", woerter: "Zebra, Affe, Igel, Maus, Elefant, Tiger" }),
+  anw: "Ordne die Wörter nach dem Abc.",
+  f: [{ t: "lang", k: "woerter", l: "Wörter", zeilen: 3, gen: true }, { t: "wuerfel", l: "Neu mischen" }],
+  gen: abcGen,
+  render(d, c) {
+    const ws = liste(d.woerter); if (!d.mix || d.mix.length !== ws.length) abcGen(d);
+    const o = { fam: c.fam, size: c.size }, sortiert = [...ws].sort((a, b) => a.localeCompare(b, "de"));
+    let xx = 3, zy = 3, inner = ""; const lh = c.size * PT * 1.6;
+    for (const w of d.mix) { const bw = txtBreite(w, o); if (xx + bw > c.w - 3 && xx > 3) { xx = 3; zy += lh; } inner += txt(xx, zy + lh * .7, w, o); xx += bw + 8; }
+    const kh = zy + lh + 3;
+    let svg = S.rect(.2, .2, c.w - .4, kh, { d: .35, rx: 2, strich: "1.6 1.1" }) + inner, y = kh + 5;
+    const sp = 2, zl = Math.ceil(ws.length / sp), cw = (c.w - 8) / sp, rz = c.size * PT * 2.4;
+    for (let i = 0; i < ws.length; i++) {
+      const xx2 = Math.floor(i / zl) * (cw + 8), yy = y + (i % zl) * rz + rz - 3;
+      svg += txt(xx2, yy - .8, `${i + 1}.`, { fam: c.fam, size: c.size }) + S.linie(xx2 + 8, yy, xx2 + cw, yy, { d: .3 });
+      if (c.loes) svg += txt(xx2 + 9, yy - 1.2, sortiert[i], { fam: c.fam, size: c.size, farbe: L });
+    }
+    return { h: y + zl * rz, svg };
+  },
+});
+
+/* ---------- Anlautbilder (Grundschrift-Bilderschrift) ---------- */
+const MEHR = [["sch", "S"], ["au", "A"], ["eu", "E"], ["äu", "E"], ["ei", "I"], ["ai", "I"], ["ie", "i"], ["pf", "F"], ["ng", "G"], ["qu", "Q"], ["ck", "k"], ["tz", "z"], ["ch", "#"]];
+function lautbilder(wort) {
+  const w = wort.toLowerCase().replace(/[^a-zäöüß]/g, ""), out = [];
+  let i = 0;
+  while (i < w.length) {
+    const r = w.slice(i);
+    if (i === 0 && (r.startsWith("sp") || r.startsWith("st"))) { out.push(r.startsWith("sp") ? "P" : "T"); i += 2; continue; }
+    const m = MEHR.find(([g]) => r.startsWith(g));
+    if (m) {
+      let ch = m[1];
+      if (ch === "#") { const vor = w.slice(Math.max(0, i - 2), i); ch = /(a|o|u|au)$/.test(vor) && !/(eu|äu|ei|ai)$/.test(vor) ? "C" : "H"; }
+      if (out[out.length - 1] !== ch) out.push(ch);
+      i += m[0].length; continue;
+    }
+    const ch = w[i];
+    if (!(ch === "h" && i > 0 && "aeiouäöü".includes(w[i - 1]) && (i === w.length - 1 || !"aeiouäöü".includes(w[i + 1])))) if (out[out.length - 1] !== ch) out.push(ch);
+    i++;
+  }
+  return out;
+}
+AB.lautbilder = lautbilder;
+const GSB_W = .6, GSB_H = .45;
+baustein("anlaut", {
+  name: "Anlautbilder", kat: "deutsch", such: "anlaut lautbilder anlauttabelle bilderschrift lesen schreiben", ic: "M3 6h8v6H3zM13 6h8v6h-8zM4 17h16",
+  neu: () => ({ anw: "Lies die Bilder. Schreibe das Wort.", woerter: "Mama, Oma, Sofa, Nase, Limo", modus: "woerter", gr: 26 }),
+  anw: "Lies die Bilder. Schreibe das Wort.",
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["woerter", "Wörter lesen"], ["anlaut", "Anlaut finden"]] },
+    { t: "lang", k: "woerter", l: "Wörter", zeilen: 3, wenn: d => d.modus !== "anlaut" }, { t: "lang", k: "laute", l: "Laute (z. B. m, a, sch, au)", zeilen: 2, wenn: d => d.modus === "anlaut" },
+    { t: "zahl", k: "gr", l: "Bildgröße (mm)", min: 10, max: 40 }],
+  render(d, c) {
+    const g = d.gr || 18, bw = g * GSB_W, bh = g * GSB_H, fs = g / PT;
+    let svg = ""; const br = [];
+    if (d.modus === "anlaut") {
+      const ls = liste(d.laute || "m, a, s, o, l, i, sch, au");
+      const ww = bw + 4 + 14, R = raster(ls.length, c.w, ww, 8), hh = bh + 2;
+      ls.forEach((l, i) => {
+        const p = R.pos(i), xx = p.x + (R.zw - ww) / 2, y = p.z * (hh + 6);
+        const ch = lautbilder(l)[0] || l[0];
+        svg += `<text x="${r2(xx)}" y="${r2(y + bh)}" font-family="GSB" font-size="${r2(g)}">${AB.x(ch)}</text>`;
+        svg += S.rect(xx + bw + 4, y + bh / 2 - 6, 14, 12, { d: .35, rx: 1 });
+        if (c.loes) svg += txt(xx + bw + 11, y + bh / 2 + 3, l.length > 2 ? l : l, { fam: c.fam, size: Math.min(c.size * 1.2, 7 / PT), anchor: "mitte", farbe: L });
+      });
+      return { h: R.zeilen * (hh + 6) - 6, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + 6) - 6) };
+    }
+    let y = 0;
+    for (const w of liste(d.woerter)) {
+      const bs = lautbilder(w);
+      let xx = 0, zy = y;
+      for (const ch of bs) { if (xx + bw > c.w) { xx = 0; zy += bh + 2; } svg += `<text x="${r2(xx)}" y="${r2(zy + bh)}" font-family="GSB" font-size="${r2(g)}">${AB.x(ch)}</text>`; xx += bw + .8; }
+      const ly = zy + bh + 10;
+      svg += S.linie(0, ly, Math.min(c.w, Math.max(60, xx)), ly, { d: .3 });
+      if (c.loes) svg += txt(1, ly - 1.4, w, { fam: c.fam, size: c.size * 1.1, farbe: L });
+      y = ly + 6; br.push(y - 6);
+    }
+    return { h: y - 6, svg, br };
+  },
+});
+
+/* ---------- Wörtersuchsel ---------- */
+const RICHT = { einfach: [[1, 0], [0, 1]], mittel: [[1, 0], [0, 1], [1, 1]], schwer: [[1, 0], [0, 1], [1, 1], [-1, 0], [0, -1], [1, -1], [-1, -1], [-1, 1]] };
+const ABC = "ABCDEFGHIJKLMNOPRSTUVWZEEEAAINRST";
+function suchselGen(d) {
+  const n = d.groesse || 10, ws = liste(d.woerter).map(w => w.toUpperCase().replace(/ß/g, "SS").replace(/[^A-ZÄÖÜ]/g, "")).filter(w => w.length <= n);
+  let best = null;
+  for (let versuch = 0; versuch < 30; versuch++) {
+    const g = Array.from({ length: n }, () => Array(n).fill("")), lage = [];
+    for (const w of [...ws].sort((a, b) => b.length - a.length)) {
+      let ok = false;
+      for (let t = 0; t < 300 && !ok; t++) {
+        const [dx, dy] = RICHT[d.richtung || "einfach"][z(0, RICHT[d.richtung || "einfach"].length - 1)];
+        const x0 = z(0, n - 1), y0 = z(0, n - 1), xe = x0 + dx * (w.length - 1), ye = y0 + dy * (w.length - 1);
+        if (xe < 0 || xe >= n || ye < 0 || ye >= n) continue;
+        let passt = true; for (let i = 0; i < w.length; i++) { const v = g[y0 + dy * i][x0 + dx * i]; if (v && v !== w[i]) { passt = false; break; } }
+        if (!passt) continue;
+        for (let i = 0; i < w.length; i++) g[y0 + dy * i][x0 + dx * i] = w[i];
+        lage.push({ w, x0, y0, xe, ye }); ok = true;
+      }
+    }
+    if (!best || lage.length > best.lage.length) best = { g, lage };
+    if (lage.length === ws.length) break;
+  }
+  best.g = best.g.map(r => r.map(v => v || ABC[z(0, ABC.length - 1)]));
+  d.gitter = best.g.map(r => r.join("")); d.lage = best.lage;
+}
+baustein("suchsel", {
+  name: "Wörtersuchsel", kat: "quiz", such: "suchsel buchstabengitter wörter suchen rätsel", ic: "M4 4h16v16H4zM8 8h.01M12 8h.01M16 8h.01M8 12h8M8 16h.01M12 16h.01",
+  neu: () => ({ anw: "Finde die Wörter und kreise sie ein.", woerter: "Igel, Fuchs, Reh, Hase, Eule, Dachs, Maus", groesse: 10, richtung: "einfach", liste: true }),
+  anw: "Finde die Wörter und kreise sie ein.",
+  f: [{ t: "lang", k: "woerter", l: "Wörter", zeilen: 3, gen: true }, { t: "zahl", k: "groesse", l: "Größe", min: 5, max: 20, gen: true },
+    { t: "wahl", k: "richtung", l: "Richtungen", o: [["einfach", "→ ↓"], ["mittel", "→ ↓ ↘"], ["schwer", "Alle"]], gen: true }, { t: "an", k: "liste", l: "Wörter anzeigen" }, { t: "wuerfel" }],
+  gen: suchselGen,
+  render(d, c) {
+    if (!d.gitter || d.gitter.length !== d.groesse) suchselGen(d);
+    const n = d.gitter.length, listeW = d.liste ? 44 : 0, k = Math.min(9, (c.w - listeW - 6) / n), fs = k * .62 / PT;
+    let svg = "";
+    for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { svg += S.rect(x * k, y * k, k, k, { d: .22, farbe: "#9aa6b2" }); svg += txt(x * k + k / 2, y * k + k * .72, d.gitter[y][x], { fam: "Andika", size: fs, anchor: "mitte" }); }
+    svg += S.rect(0, 0, n * k, n * k, { d: .45 });
+    if (c.loes) for (const l of d.lage) {
+      const x1 = l.x0 * k + k / 2, y1 = l.y0 * k + k / 2, x2 = l.xe * k + k / 2, y2 = l.ye * k + k / 2, ang = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI, len = Math.hypot(x2 - x1, y2 - y1);
+      svg += `<rect x="${r2(x1 - k * .45)}" y="${r2(y1 - k * .4)}" width="${r2(len + k * .9)}" height="${r2(k * .8)}" rx="${r2(k * .4)}" fill="none" stroke="${L}" stroke-width=".45" transform="rotate(${r2(ang)} ${r2(x1)} ${r2(y1)})"/>`;
+    }
+    if (d.liste) liste(d.woerter).forEach((w, i) => { svg += S.rect(n * k + 8, i * 7.5 + 1.2, 3.6, 3.6, { d: .3, rx: .4 }) + txt(n * k + 14, i * 7.5 + 4.6, w, { fam: c.fam, size: c.size * .9 }); });
+    return { h: Math.max(n * k, d.liste ? liste(d.woerter).length * 7.5 : 0), svg };
+  },
+});
+
+/* ---------- Kreuzworträtsel ---------- */
+function kwGen(d) {
+  const paare = String(d.text || "").split("\n").map(s => s.trim()).filter(Boolean).map(s => { const [w, ...h] = s.split("="); return { w: w.trim().toUpperCase().replace(/ß/g, "SS").replace(/[^A-ZÄÖÜ]/g, ""), h: h.join("=").trim() }; }).filter(p => p.w.length > 1);
+  let best = null;
+  for (let versuch = 0; versuch < 40; versuch++) {
+    const reihe = versuch ? mischen(paare) : [...paare].sort((a, b) => b.w.length - a.w.length);
+    const zellen = new Map(), gesetzt = [];
+    const key = (x, y) => x + "," + y;
+    const kannSetzen = (w, x, y, dx, dy) => {
+      let kreuz = 0;
+      if (zellen.has(key(x - dx, y - dy)) || zellen.has(key(x + dx * w.length, y + dy * w.length))) return -1;
+      for (let i = 0; i < w.length; i++) {
+        const cx = x + dx * i, cy = y + dy * i, v = zellen.get(key(cx, cy));
+        if (v) { if (v.ch !== w[i] || v[dx ? "h" : "v"]) return -1; kreuz++; continue; }
+        if (zellen.has(key(cx + dy, cy + dx)) || zellen.has(key(cx - dy, cy - dx))) return -1;
+      }
+      return kreuz;
+    };
+    const setze = (p, x, y, dx, dy) => { for (let i = 0; i < p.w.length; i++) { const k = key(x + dx * i, y + dy * i); const v = zellen.get(k) || { ch: p.w[i] }; v[dx ? "h" : "v"] = true; zellen.set(k, v); } gesetzt.push({ ...p, x, y, dx, dy }); };
+    const offen = [...reihe];
+    setze(offen.shift(), 0, 0, 1, 0);
+    let fortschritt = true;
+    while (offen.length && fortschritt) {
+      fortschritt = false;
+      for (let oi = 0; oi < offen.length; oi++) {
+        const p = offen[oi]; let bestP = null;
+        for (const [k, v] of zellen) {
+          const [cx, cy] = k.split(",").map(Number);
+          for (let i = 0; i < p.w.length; i++) if (p.w[i] === v.ch) for (const [dx, dy] of [[1, 0], [0, 1]]) {
+            const x = cx - dx * i, y = cy - dy * i, s = kannSetzen(p.w, x, y, dx, dy);
+            if (s > 0 && (!bestP || s > bestP.s || (s === bestP.s && Math.random() < .3))) bestP = { x, y, dx, dy, s };
+          }
+        }
+        if (bestP) { setze(p, bestP.x, bestP.y, bestP.dx, bestP.dy); offen.splice(oi, 1); oi--; fortschritt = true; }
+      }
+    }
+    const xs = [...zellen.keys()].map(k => +k.split(",")[0]), ys = [...zellen.keys()].map(k => +k.split(",")[1]);
+    const bw = Math.max(...xs) - Math.min(...xs) + 1, bh = Math.max(...ys) - Math.min(...ys) + 1;
+    const wert = gesetzt.length * 100 - (bw * bh) / 10 - Math.abs(bw - bh * 1.3);
+    if (!best || wert > best.wert) best = { wert, gesetzt: gesetzt.map(g => ({ ...g, x: g.x - Math.min(...xs), y: g.y - Math.min(...ys) })), bw, bh };
+  }
+  // Nummern nach Lesereihenfolge
+  const starts = [...new Set(best.gesetzt.map(g => g.y * 1000 + g.x))].sort((a, b) => a - b);
+  best.gesetzt.forEach(g => g.nr = starts.indexOf(g.y * 1000 + g.x) + 1);
+  d.kw = { w: best.bw, h: best.bh, woerter: best.gesetzt.map(({ w, h, x, y, dx, nr }) => ({ w, h, x, y, q: dx === 1, nr })) };
+}
+baustein("kreuzwort", {
+  name: "Kreuzworträtsel", kat: "quiz", such: "kreuzwort rätsel", ic: "M4 9h5v5H4zM9 9h5v5H9zM14 9h5v5h-5zM9 4h5v5H9zM9 14h5v5H9z",
+  neu: () => ({ anw: "Löse das Kreuzworträtsel.", text: "Igel = hat Stacheln\nFuchs = hat einen buschigen Schwanz\nEule = fliegt nachts\nHase = hat lange Ohren\nSpecht = klopft an Bäume\nDachs = lebt in einem Bau" }),
+  anw: "Löse das Kreuzworträtsel.",
+  f: [{ t: "lang", k: "text", l: "Wort = Hinweis (je Zeile)", zeilen: 7, gen: true }, { t: "wuerfel", l: "Neu anordnen" }],
+  gen: kwGen,
+  render(d, c) {
+    if (!d.kw) kwGen(d);
+    const { w, h, woerter } = d.kw, k = Math.min(8, c.w / w), ox = (c.w - w * k) / 2;
+    let svg = ""; const zellen = new Map(); const nrBei = new Map();
+    for (const q of woerter) { for (let i = 0; i < q.w.length; i++) zellen.set((q.x + (q.q ? i : 0)) + "," + (q.y + (q.q ? 0 : i)), q.w[i]); nrBei.set(q.x + "," + q.y, q.nr); }
+    for (const [key, ch] of zellen) {
+      const [x, y] = key.split(",").map(Number);
+      svg += S.rect(ox + x * k, y * k, k, k, { d: .4, fill: "#fff" });
+      if (c.loes) svg += txt(ox + x * k + k / 2, y * k + k * .74, ch, { fam: "Andika", size: k * .55 / PT, anchor: "mitte", farbe: L });
+    }
+    for (const [key, nr] of nrBei) { const [x, y] = key.split(",").map(Number); svg += txt(ox + x * k + .6, y * k + 2.2, String(nr), { fam: "Andika", size: 6, farbe: FARBE.grau }); }
+    let y = h * k + 6;
+    const o = { fam: c.fam, size: c.size * .9 };
+    const spalte = (titel, ws, xx, breite) => {
+      let yy = y, s = txt(xx, yy + 4, titel, { ...o, b: true }); yy += 7;
+      for (const q of ws.sort((a, b) => a.nr - b.nr)) { const t = satz(`${q.nr}. ${q.h}`, { w: breite, size: o.size, fam: c.fam, x0: xx, y0: yy, lh: 1.3 }); s += t.svg; yy += t.h; }
+      return { s, h: yy - y };
+    };
+    const a = spalte("Waagerecht", woerter.filter(q => q.q), 0, c.w / 2 - 4), b = spalte("Senkrecht", woerter.filter(q => !q.q), c.w / 2 + 4, c.w / 2 - 4);
+    svg += a.s + b.s;
+    return { h: y + Math.max(a.h, b.h), svg };
+  },
+});
+})();

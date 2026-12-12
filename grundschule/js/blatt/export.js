@@ -1,0 +1,289 @@
+/* Arbeitsblatt – Export als PDF (Vektor, Schriften eingebettet) und Word (bearbeitbar) */
+(() => {
+"use strict";
+const { B, PT, FARBE, WORD_FONT, layout, mess, parse, ctxBasis, anweisung, BRUCH, ABSTAND } = AB;
+const lib = p => new URL("../" + p, location.href).href;
+const geladen = {};
+const lade = src => geladen[src] ||= new Promise((ok, fehl) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = fehl; document.head.appendChild(s); });
+
+/* ---------- Schriften ---------- */
+const SCHRIFTEN = [
+  ["GS", "normal", "fonts/grundschrift.ttf"], ["GSL", "normal", "fonts/grundschrift-grundlinie.ttf"], ["GSB", "normal", "fonts/grundschrift-bilder.ttf"],
+  ["Andika", "normal", "fonts/andika-400-normal.ttf"], ["Andika", "bold", "fonts/andika-700-normal.ttf"], ["Andika", "italic", "fonts/andika-400-italic.ttf"], ["Andika", "bolditalic", "fonts/andika-700-italic.ttf"],
+];
+const b64Cache = {};
+async function b64(url) {
+  if (b64Cache[url]) return b64Cache[url];
+  const buf = await (await fetch(url)).arrayBuffer(), a = new Uint8Array(buf); let s = "";
+  for (let i = 0; i < a.length; i += 8192) s += String.fromCharCode.apply(null, a.subarray(i, i + 8192));
+  return (b64Cache[url] = btoa(s));
+}
+const pfad = p => new URL(p, location.href).href;
+
+/* ---------- Bilder für PDF/Word in PNG/JPEG wandeln ---------- */
+function rastern(src, wmm, hmm, dpmm = 10) {
+  return new Promise(ok => {
+    const i = new Image(); i.crossOrigin = "anonymous";
+    i.onload = () => {
+      const c = document.createElement("canvas"); c.width = Math.max(4, Math.round(wmm * dpmm)); c.height = Math.max(4, Math.round(hmm * dpmm));
+      const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height);
+      const r = Math.min(c.width / (i.naturalWidth || c.width), c.height / (i.naturalHeight || c.height));
+      const w = (i.naturalWidth || c.width) * r, h = (i.naturalHeight || c.height) * r;
+      g.drawImage(i, (c.width - w) / 2, (c.height - h) / 2, w, h);
+      ok(c.toDataURL(src.startsWith("data:image/jpeg") ? "image/jpeg" : "image/png", .9));
+    };
+    i.onerror = () => ok(null);
+    i.src = src;
+  });
+}
+async function bilderVorbereiten(el) {
+  for (const img of el.querySelectorAll("image")) {
+    const src = img.getAttribute("href") || img.getAttribute("xlink:href"); if (!src) continue;
+    if (/^data:image\/(png|jpeg)/.test(src)) continue;
+    const d = await rastern(pfad(src), +img.getAttribute("width"), +img.getAttribute("height"), 12);
+    if (d) img.setAttribute("href", d); else img.remove();
+  }
+}
+
+/* ---------- PDF ---------- */
+AB.exportPdf = async (doc, { svgs, W, H }) => {
+  await lade(lib("gemeinsam/lib/jspdf.umd.min.js")); await lade(lib("gemeinsam/lib/svg2pdf.umd.min.js"));
+  const { jsPDF } = window.jspdf;
+  const pdf = new jsPDF({ unit: "mm", format: "a4", orientation: W > H ? "landscape" : "portrait", compress: true });
+  const alle = svgs.join("");
+  for (const [fam, stil, datei] of SCHRIFTEN) {
+    if (!alle.includes(`font-family="${fam}"`)) continue;
+    const name = datei.split("/").pop();
+    pdf.addFileToVFS(name, await b64(pfad(datei))); pdf.addFont(name, fam, stil);
+  }
+  pdf.setProperties({ title: doc.s.titel || doc.name || "Arbeitsblatt", creator: "Grundschulportal" });
+  const box = document.createElement("div"); box.style.cssText = "position:fixed;left:-10000px;top:0;width:0;height:0;overflow:hidden";
+  document.body.appendChild(box);
+  try {
+    for (let i = 0; i < svgs.length; i++) {
+      box.innerHTML = svgs[i];
+      const el = box.firstElementChild;
+      await bilderVorbereiten(el);
+      if (i) pdf.addPage("a4", W > H ? "landscape" : "portrait");
+      await pdf.svg(el, { x: 0, y: 0, width: W, height: H });
+    }
+  } finally { box.remove(); }
+  return pdf.output("blob");
+};
+
+/* ---------- Word ---------- */
+let fontStil = null;
+async function svgFontStil(svg) {
+  let css = "";
+  const fams = { GS: "fonts/grundschrift.ttf", GSL: "fonts/grundschrift-grundlinie.ttf", GSB: "fonts/grundschrift-bilder.ttf" };
+  for (const [f, d] of Object.entries(fams)) if (svg.includes(`font-family="${f}"`)) css += `@font-face{font-family:${f};src:url(data:font/ttf;base64,${await b64(pfad(d))})}`;
+  if (svg.includes('font-family="Andika"')) {
+    css += `@font-face{font-family:Andika;font-weight:400;src:url(data:font/ttf;base64,${await b64(pfad("fonts/andika-400-normal.ttf"))})}`;
+    if (svg.includes('font-weight="bold"')) css += `@font-face{font-family:Andika;font-weight:700;src:url(data:font/ttf;base64,${await b64(pfad("fonts/andika-700-normal.ttf"))})}`;
+  }
+  return css;
+}
+void fontStil;
+/* SVG-Ausschnitt (mm) als PNG-Bytes */
+async function svgPng(inhalt, w, h) {
+  let svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w * 10}" height="${h * 10}" fill="#16202b" stroke="none">${inhalt}</svg>`;
+  const css = await svgFontStil(svg);
+  if (css) svg = svg.replace(">", `><style>${css}</style>`);
+  // eingebettete Bilder vorher in Daten-URLs wandeln
+  const box = document.createElement("div"); box.innerHTML = svg; const el = box.firstElementChild;
+  for (const img of el.querySelectorAll("image")) { const src = img.getAttribute("href"); if (src && !src.startsWith("data:")) { const dd = await rastern(pfad(src), +img.getAttribute("width"), +img.getAttribute("height"), 10); if (dd) img.setAttribute("href", dd); } }
+  svg = el.outerHTML;
+  const url = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
+  try {
+    const bild = await new Promise((ok, fehl) => { const i = new Image(); i.onload = () => ok(i); i.onerror = fehl; i.src = url; });
+    await new Promise(r => setTimeout(r, 30));
+    const c = document.createElement("canvas"); c.width = Math.ceil(w * 10); c.height = Math.ceil(h * 10);
+    const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(bild, 0, 0, c.width, c.height);
+    const blob = await new Promise(r => c.toBlob(r, "image/png"));
+    return new Uint8Array(await blob.arrayBuffer());
+  } finally { URL.revokeObjectURL(url); }
+}
+
+AB.exportWord = async (doc, art) => {
+  await lade(lib("gemeinsam/lib/docx.iife.js"));
+  const D = window.docx;
+  const s = doc.s, quer = s.format === "quer", Wp = quer ? 297 : 210, Hp = quer ? 210 : 297, m = s.rand ?? 14, cw = Wp - 2 * m;
+  const TW = mm => Math.round(mm * 56.6929), PX = mm => Math.round(mm / 25.4 * 96), EMU = mm => Math.round(mm * 36000);
+  const hex = f => (f || FARBE.tinte).replace("#", "").toUpperCase();
+
+  async function abschnitt(loes) {
+    const c0 = ctxBasis(doc, loes), font = WORD_FONT[c0.fam] || "Grundschrift";
+    const runFont = f => WORD_FONT[f] || font;
+    /* --- Bausteine für Word --- */
+    const W = {
+      runs(inhalt, o = {}) {
+        const runs = typeof inhalt === "string" ? parse(inhalt) : inhalt, out = [];
+        const size = Math.round((o.size || c0.size) * 2);
+        const spW = mess(" ", "Andika", o.size || c0.size) || 1;
+        for (const r of runs) {
+          if (r.nl) { out.push(new D.TextRun({ break: 1 })); continue; }
+          if (r.luecke != null || r.box != null) {
+            const zeig = (o.loes ?? c0.loes) && r.loes, breit = r.luecke ?? r.box;
+            if (r.box != null) {
+              const n = Math.max(2, Math.round(breit / spW));
+              const t = zeig ? "\u00a0" + r.loes + "\u00a0" : "\u00a0".repeat(n);
+              out.push(new D.TextRun({ text: t, font: zeig ? font : "Andika", size, color: zeig ? hex(FARBE.loes) : undefined, border: { style: D.BorderStyle.SINGLE, size: 4, color: "2F3A46", space: 1 } }), new D.TextRun({ text: "\u200b", size }));
+            } else if (zeig) out.push(new D.TextRun({ text: "\u00a0" + r.loes + "\u00a0", font, size, color: hex(FARBE.loes), underline: { color: "2F3A46" } }));
+            else { const uw = mess("_", "Andika", o.size || c0.size) || 1; out.push(new D.TextRun({ text: "_".repeat(Math.max(3, Math.round(breit / uw))), font: "Andika", size, color: "6B7680" })); }
+            continue;
+          }
+          if (r.kreis) { out.push(new D.TextRun({ text: (o.loes ?? c0.loes) && r.loes ? ` ${r.loes} ` : "   ", font, size, color: hex(FARBE.loes), border: { style: D.BorderStyle.SINGLE, size: 4, color: "2F3A46", space: 1 } })); continue; }
+          if (r.t == null) continue;
+          out.push(new D.TextRun({ text: r.t, font: runFont(r.fam), size: r.size ? Math.round(r.size * 2) : size, bold: !!r.b, italics: !!r.i, underline: r.u ? {} : undefined, highlight: r.m ? "yellow" : undefined, color: hex(r.loes != null ? FARBE.loes : r.grau ? FARBE.grau : r.farbe || o.farbe) }));
+        }
+        return out;
+      },
+      p(inhalt, o = {}) {
+        return new D.Paragraph({ children: W.runs(inhalt, o), alignment: o.align === "mitte" ? D.AlignmentType.CENTER : o.align === "rechts" ? D.AlignmentType.RIGHT : D.AlignmentType.LEFT,
+          spacing: { after: Math.round((o.nach ?? 0) * 56.69), before: Math.round((o.vor ?? 0) * 56.69), line: Math.round(240 * (o.zeilenabstand || 1.25)) }, indent: o.einzug ? { left: TW(o.einzug), hanging: TW(o.haengend || 0) } : undefined });
+      },
+      text(inhalt, o = {}) {
+        const runs = typeof inhalt === "string" ? parse(inhalt) : inhalt, abs = [[]];
+        for (const r of runs) { if (r.nl) abs.push([]); else abs[abs.length - 1].push(r); }
+        return abs.map(a => {
+          const erst = a[0]?.t;
+          if (erst && /^[-•] /.test(erst)) { a = [{ ...a[0], t: "•\t" + erst.slice(2) }, ...a.slice(1)]; return W.p(a, { ...o, einzug: 6, haengend: 6 }); }
+          return W.p(a, o);
+        });
+      },
+      tab(zeilen, o = {}) {
+        const sp = Math.max(...zeilen.map(z => z.length)), breite = o.breite || cw, colW = TW(breite / sp);
+        const rand = o.rahmen ? { style: D.BorderStyle.SINGLE, size: 4, color: "2F3A46" } : { style: D.BorderStyle.NONE, size: 0, color: "FFFFFF" };
+        return new D.Table({
+          width: { size: TW(breite), type: D.WidthType.DXA }, columnWidths: Array(sp).fill(colW), layout: D.TableLayoutType.FIXED,
+          borders: { top: rand, bottom: rand, left: rand, right: rand, insideHorizontal: rand, insideVertical: rand },
+          rows: zeilen.map(z => new D.TableRow({ cantSplit: true, height: o.zeilenH ? { value: TW(o.zeilenH), rule: D.HeightRule.ATLEAST } : undefined,
+            children: z.map(zelle => new D.TableCell({ width: { size: colW, type: D.WidthType.DXA }, verticalAlign: D.VerticalAlign.CENTER, shading: zelle.fill ? { type: D.ShadingType.CLEAR, fill: zelle.fill, color: "auto" } : undefined,
+              margins: { top: 40, bottom: 40, left: 80, right: 80 }, children: zelle.inhalt?.length ? zelle.inhalt : [new D.Paragraph("")] })) })),
+        });
+      },
+      kasten(kinder, o = {}) {
+        const r = { style: o.strich ? D.BorderStyle.DASHED : D.BorderStyle.SINGLE, size: 8, color: hex(o.farbe || FARBE.linie) };
+        return new D.Table({ width: { size: TW(o.breite || cw), type: D.WidthType.DXA }, columnWidths: [TW(o.breite || cw)], borders: { top: r, bottom: r, left: r, right: r, insideHorizontal: r, insideVertical: r },
+          rows: [new D.TableRow({ cantSplit: true, children: [new D.TableCell({ width: { size: TW(o.breite || cw), type: D.WidthType.DXA }, shading: o.fill && o.fill !== "none" ? { type: D.ShadingType.CLEAR, fill: hex(o.fill), color: "auto" } : undefined, margins: { top: 120, bottom: 120, left: 160, right: 160 }, children: kinder })] })] });
+      },
+      leer: h => new D.Paragraph({ spacing: { before: 0, after: 0, line: Math.max(20, TW(h)), lineRule: D.LineRuleType.EXACT }, children: [] }),
+      async bild(inhalt, w, h, o = {}) {
+        const data = await svgPng(inhalt, w, h);
+        return new D.Paragraph({ alignment: o.align === "mitte" ? D.AlignmentType.CENTER : D.AlignmentType.LEFT, keepLines: true, children: [new D.ImageRun({ type: "png", data, transformation: { width: PX(w), height: PX(h) } })] });
+      },
+    };
+
+    /* Kopf */
+    const kinder = [];
+    const k = s.kopf || {};
+    const felder = [["name", "Name", 13], ["klasse", "Klasse", 5], ["datum", "Datum", 8], ["nr", "Nr.", 3]].filter(f => k[f[0]]);
+    if (s.titel || felder.length) {
+      const rechts = [];
+      felder.forEach(([, l, n], i) => { rechts.push(new D.TextRun({ text: (i ? "   " : "") + l + ": ", font, size: Math.round(c0.size * .72 * 2) }), new D.TextRun({ text: "_".repeat(n * 2), font: "Andika", size: Math.round(c0.size * .72 * 2), color: "6B7680" })); });
+      kinder.push(new D.Paragraph({ tabStops: [{ type: D.TabStopType.RIGHT, position: TW(cw) }], border: { bottom: { style: D.BorderStyle.SINGLE, size: 10, color: "16202B", space: 3 } }, spacing: { after: 240 },
+        children: [new D.TextRun({ text: s.titel || "", font, bold: true, size: Math.round(c0.size * 1.45 * 2) }), new D.TextRun({ text: "\t" }), ...rechts] }));
+    }
+    if (loes) kinder.push(new D.Paragraph({ alignment: D.AlignmentType.RIGHT, children: [new D.TextRun({ text: "Lösung", bold: true, color: hex(FARBE.loes), font: "Andika", size: 18 })] }));
+
+    /* Zeilen wie im Layout bilden */
+    const zeilen = []; let zeile = null, summe = 0, nr = 0;
+    for (const b of doc.bs) {
+      const def = B[b.typ]; if (!def) continue;
+      if (def.umbruch) { zeilen.push({ umbruch: true }); zeile = null; continue; }
+      const f = BRUCH[b.br] || 1;
+      if (!zeile || summe + f > 1.001 || f === 1) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
+      const hatNr = s.nummern !== false && def.anw !== undefined && (b.anw || "").trim() && b.nr !== false;
+      zeile.teile.push({ b, f, nr: hatNr ? ++nr : 0 }); summe += f;
+      if (f === 1) zeile = null;
+    }
+    /* freie Bilder: an den ersten Baustein ihrer Seite hängen */
+    const Lx = layout(doc, { loes });
+    const freiVor = new Map();
+    for (const fr of doc.frei || []) {
+      if (!fr.src) continue;
+      const seite = Lx.seiten[fr.seite || 0]; const erst = seite?.stuecke.find(st => !st.umbruch);
+      const key = erst ? erst.b.id : "_ende";
+      if (!freiVor.has(key)) freiVor.set(key, []); freiVor.get(key).push(fr);
+    }
+    const freiAbsatz = async list => {
+      const runs = [];
+      for (const fr of list) {
+        const h = fr.w * (fr.ratio || .75);
+        const data = await svgPng(AB.S.bild(fr.src, 0, 0, fr.w, h), fr.w, h);
+        runs.push(new D.ImageRun({ type: "png", data, transformation: { width: PX(fr.w), height: PX(h) },
+          floating: { horizontalPosition: { relative: D.HorizontalPositionRelativeFrom.PAGE, offset: EMU(fr.x) }, verticalPosition: { relative: D.VerticalPositionRelativeFrom.PAGE, offset: EMU(fr.y) }, wrap: { type: D.TextWrappingType.SQUARE, side: D.TextWrappingSide.BOTH_SIDES }, margins: { left: EMU(2), right: EMU(2) } } }));
+      }
+      return new D.Paragraph({ spacing: { after: 0, line: 20, lineRule: D.LineRuleType.EXACT }, children: runs });
+    };
+
+    async function baustein(t, w) {
+      const b = t.b, def = B[b.typ], c = { ...c0, w }, out = [];
+      if (freiVor.has(b.id)) out.push(await freiAbsatz(freiVor.get(b.id)));
+      // Arbeitsanweisung: Nummer und Symbole als kleines Bild, Text bearbeitbar
+      const a = def.anw !== undefined ? anweisung({ ...b, anw: "" , niveau: 0 }, { ...c, w: 200 }, t.nr) : null;
+      const text = (b.anw || "").trim();
+      if (text || (a && (t.nr || (b.sym || []).length))) {
+        const kids = [];
+        if (a && (t.nr || (b.sym || []).length)) {
+          const d0 = c.size * PT, breite = (t.nr ? d0 * 1.12 + 2.2 : 0) + (b.sym || []).length * (d0 * 1.1 + 1.6);
+          const data = await svgPng(`<g transform="translate(.3 .3)">${a.svg}</g>`, breite + 1, d0 * 1.3 + .6);
+          kids.push(new D.ImageRun({ type: "png", data, transformation: { width: PX(breite + 1), height: PX(d0 * 1.3 + .6) } }), new D.TextRun({ text: " " }));
+        }
+        kids.push(...W.runs(text));
+        if (b.niveau) kids.push(new D.TextRun({ text: "  " + "★".repeat(b.niveau), color: "E0A400", size: Math.round(c.size * 1.4) }));
+        out.push(new D.Paragraph({ children: kids, keepNext: true, spacing: { after: 100 } }));
+      }
+      if (def.word) out.push(...await def.word(b, c, W));
+      else {
+        const r = def.render(b, c);
+        if (r.h > 0) {
+          // sehr hohe Bausteine an den Umbruchstellen in Teile schneiden
+          const max = Hp - 2 * m - 30;
+          if (r.h <= max || !(r.br || []).length) out.push(await W.bild(r.svg, w, Math.min(r.h, Hp - 2 * m - 10)));
+          else {
+            let off = 0;
+            while (off < r.h - .5) {
+              const bis = [...r.br].reverse().find(p => p > off + 10 && p - off <= max) ?? Math.min(r.h, off + max);
+              out.push(await W.bild(`<defs><clipPath id="k"><rect x="-2" y="0" width="${w + 4}" height="${bis - off + .4}"/></clipPath></defs><g clip-path="url(#k)"><g transform="translate(0 ${-off})">${r.svg}</g></g>`, w, bis - off + .4));
+              off = bis;
+            }
+          }
+        }
+      }
+      return out;
+    }
+
+    for (const z of zeilen) {
+      if (z.umbruch) { kinder.push(new D.Paragraph({ children: [new D.PageBreak()] })); continue; }
+      if (z.teile.length === 1 && z.teile[0].f === 1) kinder.push(...await baustein(z.teile[0], cw));
+      else {
+        const breiten = z.teile.map(t => t.f * (cw + ABSTAND) - ABSTAND), rest = cw - breiten.reduce((a, b) => a + b, 0) - ABSTAND * (z.teile.length - 1);
+        const zellen = [];
+        for (let i = 0; i < z.teile.length; i++) zellen.push({ w: breiten[i], inhalt: await baustein(z.teile[i], breiten[i]) });
+        if (rest > 1) zellen.push({ w: rest, inhalt: [] });
+        const keine = { style: D.BorderStyle.NONE, size: 0, color: "FFFFFF" };
+        kinder.push(new D.Table({ width: { size: TW(cw), type: D.WidthType.DXA }, columnWidths: zellen.map(zz => TW(zz.w + ABSTAND)), layout: D.TableLayoutType.FIXED,
+          borders: { top: keine, bottom: keine, left: keine, right: keine, insideHorizontal: keine, insideVertical: keine },
+          rows: [new D.TableRow({ cantSplit: true, children: zellen.map(zz => new D.TableCell({ width: { size: TW(zz.w + ABSTAND), type: D.WidthType.DXA }, margins: { left: 0, right: TW(ABSTAND), top: 0, bottom: 0 }, children: zz.inhalt.length ? zz.inhalt : [new D.Paragraph("")] })) })] }));
+      }
+      kinder.push(W.leer(4));
+    }
+    if (freiVor.has("_ende")) kinder.push(await freiAbsatz(freiVor.get("_ende")));
+    return {
+      properties: { page: { size: { width: TW(210), height: TW(297), orientation: quer ? D.PageOrientation.LANDSCAPE : D.PageOrientation.PORTRAIT }, margin: { top: TW(m), bottom: TW(m), left: TW(m), right: TW(m) } } },
+      children: kinder,
+    };
+  }
+
+  const abschnitte = [];
+  if (art !== "loes") abschnitte.push(await abschnitt(false));
+  if (art !== "blatt") abschnitte.push(await abschnitt(true));
+  const dokument = new D.Document({
+    creator: "Grundschulportal", title: s.titel || doc.name || "Arbeitsblatt",
+    styles: { default: { document: { run: { font: WORD_FONT[AB.FAM[s.schrift]] || "Grundschrift", size: Math.round((s.groesse || 15) * 2) } } } },
+    sections: abschnitte,
+  });
+  return D.Packer.toBlob(dokument);
+};
+})();

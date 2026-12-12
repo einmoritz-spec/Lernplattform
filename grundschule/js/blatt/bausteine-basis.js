@@ -1,0 +1,305 @@
+/* Arbeitsblatt – Basis-Bausteine */
+(() => {
+"use strict";
+const { satz, txt, txtBreite, S, FARBE, lineatur, lineaturGroesse, LINEATUR, PT, r2, mischen, x, smiley, stern, baustein, parse, ohneAuszeichnung } = AB;
+
+const AUSRICHT = { t: "wahl", k: "align", l: "Ausrichtung", o: [["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"]] };
+const LIN = (k = "lin", l = "Lineatur") => ({ t: "lin", k, l });
+const linArt = (d, c, k = "lin") => d[k] && LINEATUR[d[k]] ? d[k] : c.lin;
+
+/* ---------- Überschrift ---------- */
+baustein("ueberschrift", {
+  name: "Überschrift", kat: "text", ic: "M5 5v14M13 5v14M5 12h8M17 9l2-1.5V19",
+  neu: () => ({ text: "Überschrift", stufe: "1", align: "links" }),
+  f: [{ t: "text", k: "text", l: "Text" }, { t: "wahl", k: "stufe", l: "Größe", o: [["1", "Groß"], ["2", "Mittel"], ["3", "Klein"]] }, AUSRICHT],
+  render(d, c) {
+    const size = c.size * ({ 1: 1.55, 2: 1.28, 3: 1.1 }[d.stufe] || 1.3);
+    const s = satz([{ t: d.text || "", b: true }], { w: c.w, size, fam: c.fam, lh: 1.25, align: d.align });
+    return { h: s.h, svg: s.svg };
+  },
+  word: (d, c, W) => [W.p([{ t: d.text, b: true }], { size: c.size * ({ 1: 1.55, 2: 1.28, 3: 1.1 }[d.stufe] || 1.3), align: d.align, nach: 3 })],
+});
+
+/* ---------- Text ---------- */
+const GR = { klein: .85, normal: 1, gross: 1.2, riesig: 1.5 };
+baustein("text", {
+  name: "Text", kat: "text", ic: "M5 6h14M5 10h14M5 14h14M5 18h9",
+  neu: () => ({ text: "Hier steht dein Text. **Fett**, *kursiv*, __unterstrichen__ oder ==markiert==.", align: "links", gr: "normal", zeilenNr: false }),
+  anw: "",
+  f: [{ t: "lang", k: "text", l: "Text", rich: true, zeilen: 7 }, AUSRICHT, { t: "wahl", k: "gr", l: "Schriftgröße", o: [["klein", "Klein"], ["normal", "Normal"], ["gross", "Groß"], ["riesig", "Sehr groß"]] }, { t: "an", k: "zeilenNr", l: "Zeilennummern" }],
+  render(d, c) {
+    const nr = d.zeilenNr ? 7 : 0;
+    const s = satz(d.text || "", { w: c.w - nr, size: c.size * (GR[d.gr] || 1), fam: c.fam, lh: c.lh, align: d.align, x0: nr });
+    let svg = s.svg;
+    if (nr) s.zeilen.forEach((z, i) => { if ((i + 1) % 5 === 0) svg += txt(0, z.grund, String(i + 1), { fam: "Andika", size: c.size * .6, farbe: FARBE.grau }); });
+    return { h: s.h, svg, br: s.zeilen.map(z => z.y1) };
+  },
+  word: (d, c, W) => W.text(d.text, { size: c.size * (GR[d.gr] || 1), align: d.align }),
+});
+
+/* ---------- Kasten ---------- */
+const KASTEN = {
+  merk: { name: "Merke", farbe: "#e0a400", fill: "#fff8de" },
+  info: { name: "Info", farbe: "#2d6cdf", fill: "#eef4fd" },
+  tipp: { name: "Tipp", farbe: "#23935a", fill: "#eaf6ef" },
+  rahmen: { name: "Rahmen", farbe: FARBE.linie, fill: "none" },
+  strich: { name: "Gestrichelt", farbe: FARBE.grau, fill: "none", strich: "1.6 1.2" },
+};
+baustein("kasten", {
+  name: "Merkkasten", kat: "text", ic: "M4 5h16v14H4zM8 9h8M8 13h6",
+  neu: () => ({ titel: "Merke", text: "Nomen schreibt man **groß**.", stil: "merk", align: "links" }),
+  f: [{ t: "text", k: "titel", l: "Titel" }, { t: "lang", k: "text", l: "Text", rich: true, zeilen: 5 },
+    { t: "wahl", k: "stil", l: "Stil", o: Object.entries(KASTEN).map(([k, v]) => [k, v.name]) }, AUSRICHT],
+  render(d, c) {
+    const st = KASTEN[d.stil] || KASTEN.merk, pad = 4;
+    let y = pad, svg = "";
+    if (d.titel) { const t = satz([{ t: d.titel, b: true, farbe: st.farbe === FARBE.linie ? FARBE.tinte : st.farbe }], { w: c.w - 2 * pad, size: c.size * 1.05, fam: c.fam, lh: 1.25, x0: pad, y0: y }); svg += t.svg; y += t.h + 1; }
+    const s = satz(d.text || "", { w: c.w - 2 * pad, size: c.size, fam: c.fam, lh: c.lh, x0: pad, y0: y, align: d.align });
+    y += s.h + pad;
+    return { h: y, svg: S.rect(.2, .2, c.w - .4, y - .4, { farbe: st.farbe, fill: st.fill, d: st.stil === "rahmen" ? .35 : .5, rx: 2.5, strich: st.strich }) + svg + s.svg };
+  },
+  word: (d, c, W) => {
+    const st = KASTEN[d.stil] || KASTEN.merk;
+    return [W.kasten([...(d.titel ? [W.p([{ t: d.titel, b: true, farbe: st.farbe }], { size: c.size * 1.05 })] : []), ...W.text(d.text, { align: d.align })], { farbe: st.farbe, fill: st.fill, strich: !!st.strich })];
+  },
+});
+
+/* ---------- Aufgabe (frei oder aus dem Portal) ---------- */
+baustein("aufgabe", {
+  name: "Aufgabe", kat: "text", ic: "M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1",
+  neu: () => ({ anw: "Schreibe die Aufgabe hier hin.", loesung: "", niveau: 0, z: 2, lin: "" }),
+  anw: "",
+  anwLang: true,
+  f: [{ t: "suche", l: "Aus dem Portal" }, { t: "lang", k: "loesung", l: "Lösung", zeilen: 2 }, { t: "zahl", k: "z", l: "Schreibzeilen", min: 0, max: 30 }, LIN()],
+  render(d, c) {
+    if (!d.z) return { h: d.loesung && c.loes ? satz(d.loesung, { w: c.w, size: c.size, fam: c.fam, farbe: FARBE.loes }).h : 0, svg: d.loesung && c.loes ? satz(d.loesung, { w: c.w, size: c.size, fam: c.fam, farbe: FARBE.loes }).svg : "" };
+    const art = linArt(d, c), L = lineatur(art, c.w, d.z);
+    let svg = L.svg;
+    if (c.loes && d.loesung) svg += loesAufLinien(d.loesung, L, art, c);
+    return { h: L.h, svg, br: L.grund.map((g, i) => (i + 1) * L.l.raster) };
+  },
+});
+/* Lösungstext auf Linien setzen */
+function loesAufLinien(text, L, art, c) {
+  const size = Math.min(c.size, lineaturGroesse(art, c.fam, c.size));
+  return AB.umbrechen(ohneAuszeichnung(text), c.w - 3, { fam: c.fam, size }).map((t, i) => {
+    const g = L.grund[i] ?? (L.grund[L.grund.length - 1] + (i - L.grund.length + 1) * L.l.raster);
+    return txt(1.5, g, t, { fam: c.fam, size, farbe: FARBE.loes });
+  }).join("");
+}
+AB.loesAufLinien = loesAufLinien;
+
+/* ---------- Schreiblinien / Abschreiben / Nachspuren ---------- */
+baustein("linien", {
+  name: "Schreiblinien", kat: "schreiben", ic: "M3 7h18M3 12h18M3 17h18",
+  neu: () => ({ z: 4, lin: "", modus: "leer", text: "" }),
+  anw: "",
+  f: [LIN(), { t: "zahl", k: "z", l: "Zeilen", min: 1, max: 40 },
+    { t: "wahl", k: "modus", l: "Inhalt", o: [["leer", "Leer"], ["abschreiben", "Abschreiben"], ["nachspuren", "Nachspuren"], ["vorgabe", "Vorgabe"]] },
+    { t: "lang", k: "text", l: "Text", zeilen: 3, wenn: d => d.modus !== "leer" }],
+  render(d, c) {
+    const art = linArt(d, c), L0 = LINEATUR[art];
+    const size = lineaturGroesse(art, c.fam, c.size);
+    const textZeilen = d.modus !== "leer" && d.text ? AB.umbrechen(d.text, c.w - 3, { fam: c.fam, size }) : [];
+    const schritt = d.modus === "abschreiben" ? 2 : 1;
+    const z = Math.max(d.z, textZeilen.length * schritt);
+    const L = lineatur(art, c.w, z);
+    let svg = L.svg;
+    textZeilen.forEach((t, i) => {
+      const g = L.grund[i * schritt]; if (g == null) return;
+      svg += txt(1.5, g, t, { fam: c.fam, size, farbe: d.modus === "nachspuren" ? "#b6bcc4" : FARBE.tinte });
+    });
+    if (d.modus === "nachspuren" && textZeilen.length) for (let i = textZeilen.length; i < z; i++) { const t = textZeilen[i % textZeilen.length]; svg += txt(1.5, L.grund[i], t, { fam: c.fam, size, farbe: "#b6bcc4" }); }
+    return { h: L.h, svg, br: L.grund.map((_, i) => (i + 1) * L0.raster) };
+  },
+});
+
+/* ---------- Bild ---------- */
+baustein("bild", {
+  name: "Bild", kat: "text", ic: "M4 5h16v14H4zM8.5 10.5a1.5 1.5 0 1 0 0-.01M20 16l-5-5-9 8",
+  neu: () => ({ src: "", ratio: .75, breite: 60, align: "mitte", rahmen: false, unter: "" }),
+  anw: "",
+  f: [{ t: "bild", k: "src" }, { t: "zahl", k: "breite", l: "Breite (%)", min: 10, max: 100, step: 5 }, AUSRICHT, { t: "text", k: "unter", l: "Bildunterschrift" }, { t: "an", k: "rahmen", l: "Rahmen" }],
+  render(d, c) {
+    const w = c.w * Math.min(100, d.breite || 60) / 100, h = w * (d.ratio || .75);
+    const xx = d.align === "links" ? 0 : d.align === "rechts" ? c.w - w : (c.w - w) / 2;
+    let svg = d.src ? S.bild(d.src, xx, 0, w, h) : S.rect(xx, 0, w, h, { farbe: FARBE.hell, strich: "2 1.5", fill: "#f7f8fa" }) + txt(xx + w / 2, h / 2 + 2, "Bild wählen", { fam: "Andika", size: 11, farbe: FARBE.grau, anchor: "mitte" });
+    if (d.rahmen) svg += S.rect(xx, 0, w, h, { d: .35 });
+    let hh = h;
+    if (d.unter) { const s = satz(d.unter, { w, size: c.size * .8, fam: c.fam, align: "mitte", x0: xx, y0: h + 1 }); svg += s.svg; hh += s.h + 1; }
+    return { h: hh, svg };
+  },
+});
+
+/* ---------- Tabelle ---------- */
+const zellText = t => { // [x] = Lücke mit Lösung
+  const runs = []; let rest = String(t ?? "");
+  const re = /\[([^\]]*)\]/g; let m, last = 0;
+  while ((m = re.exec(rest))) { if (m.index > last) runs.push(...parse(rest.slice(last, m.index))); runs.push({ leer: true, loes: m[1] }); last = re.lastIndex; }
+  if (last < rest.length) runs.push(...parse(rest.slice(last)));
+  return runs;
+};
+baustein("tabelle", {
+  name: "Tabelle", kat: "text", ic: "M4 5h16v14H4zM4 10h16M4 15h16M10 5v14M15 5v14",
+  neu: () => ({ zellen: [["Wort", "Einzahl", "Mehrzahl"], ["", "", ""], ["", "", ""]], kopf: true, zh: 11, align: "links" }),
+  anw: "",
+  f: [{ t: "raster", k: "zellen", l: "Inhalt" }, { t: "an", k: "kopf", l: "Kopfzeile hervorheben" }, { t: "zahl", k: "zh", l: "Zeilenhöhe (mm)", min: 6, max: 40 }, AUSRICHT],
+  render(d, c) {
+    const Z = d.zellen || [[""]], sp = Math.max(...Z.map(r => r.length)), cw = c.w / sp, pad = 1.8;
+    let y = 0, svg = "";
+    const zeilenH = [];
+    Z.forEach((row, ri) => {
+      let h = d.zh || 10; const inhalte = [];
+      for (let ci = 0; ci < sp; ci++) {
+        const runs = zellText(row[ci] ?? "").map(r => r.leer ? { t: c.loes ? r.loes : "", farbe: FARBE.loes } : (d.kopf && ri === 0 ? { ...r, b: true } : r)).filter(r => r.nl || r.t);
+        const s = satz(runs, { w: cw - 2 * pad, size: c.size * .95, fam: c.fam, align: d.kopf && ri === 0 ? "mitte" : d.align, x0: ci * cw + pad, y0: 0 });
+        inhalte.push(s); h = Math.max(h, s.h + 2 * pad);
+      }
+      if (d.kopf && ri === 0) svg += S.rect(0, y, c.w, h, { fill: "#eef1f4", farbe: "none" });
+      inhalte.forEach(s => { svg += `<g transform="translate(0 ${r2(y + (h - s.h) / 2)})">${s.svg}</g>`; });
+      zeilenH.push(h); y += h;
+    });
+    let yy = 0; for (const h of zeilenH) { svg += S.linie(0, yy, c.w, yy, { d: .3 }); yy += h; }
+    svg += S.linie(0, y, c.w, y, { d: .3 });
+    for (let i = 0; i <= sp; i++) svg += S.linie(i * cw, 0, i * cw, y, { d: .3 });
+    let acc = 0;
+    return { h: y, svg, br: zeilenH.map(h => (acc += h)) };
+  },
+  word: (d, c, W) => {
+    const Z = d.zellen || [[""]], sp = Math.max(...Z.map(r => r.length));
+    return [W.tab(Z.map((row, ri) => Array.from({ length: sp }, (_, ci) => {
+      const runs = zellText(row[ci] ?? "").map(r => r.leer ? { t: c.loes ? r.loes : "", farbe: FARBE.loes } : (d.kopf && ri === 0 ? { ...r, b: true } : r)).filter(r => r.nl || r.t);
+      return { inhalt: [W.p(runs, { align: d.kopf && ri === 0 ? "mitte" : d.align, size: c.size * .95 })], fill: d.kopf && ri === 0 ? "EEF1F4" : null };
+    })), { zeilenH: d.zh, rahmen: true, breite: c.w })];
+  },
+});
+
+/* ---------- Linie / Schneidelinie ---------- */
+baustein("linie", {
+  name: "Trennlinie", kat: "text", ic: "M3 12h18",
+  neu: () => ({ art: "linie" }),
+  f: [{ t: "wahl", k: "art", l: "Art", o: [["linie", "Linie"], ["strich", "Gestrichelt"], ["schere", "Schneiden"], ["punkte", "Punkte"]] }],
+  render(d, c) {
+    const y = 3;
+    if (d.art === "schere") {
+      const sch = `<g transform="translate(1 ${y - 2.6}) scale(.52)"><path d="M3 3a1.3 1.3 0 1 1-.01 0M3 7a1.3 1.3 0 1 1-.01 0M4.1 3.7L9 7M4.1 6.3L9 3" transform="scale(1)" fill="none" stroke="${FARBE.linie}" stroke-width=".7" stroke-linecap="round"/></g>`;
+      return { h: 6, svg: sch + S.linie(7, y, c.w, y, { strich: "1.5 1", d: .3 }) };
+    }
+    return { h: 6, svg: S.linie(0, y, c.w, y, { d: d.art === "linie" ? .4 : .35, strich: d.art === "strich" ? "2 1.2" : d.art === "punkte" ? ".1 1.2" : null, rund: d.art === "punkte", farbe: d.art === "punkte" ? FARBE.linie : undefined }) };
+  },
+});
+
+/* ---------- Abstand / Seitenumbruch ---------- */
+baustein("abstand", {
+  name: "Abstand", kat: "text", ic: "M12 4v16M8 8l4-4 4 4M8 16l4 4 4-4",
+  neu: () => ({ h: 15 }),
+  f: [{ t: "zahl", k: "h", l: "Höhe (mm)", min: 2, max: 200, step: 1 }],
+  render: d => ({ h: d.h || 10, svg: "" }),
+  word: (d, c, W) => [W.leer(d.h)],
+});
+baustein("umbruch", {
+  name: "Seitenumbruch", kat: "text", ic: "M5 3v6h14V3M5 21v-6h14v6M3 12h3M9 12h2M14 12h2M19 12h2",
+  neu: () => ({}), f: [], umbruch: true,
+  render: () => ({ h: 0, svg: "" }),
+});
+
+/* ---------- Selbsteinschätzung ---------- */
+baustein("selbst", {
+  name: "Selbsteinschätzung", kat: "text", ic: "M12 3a9 9 0 1 0 .01 0M9 10h.01M15 10h.01M8.5 14.5c2 2 5 2 7 0",
+  neu: () => ({ text: "So gut konnte ich das:", art: "smileys" }),
+  f: [{ t: "text", k: "text", l: "Text" }, { t: "wahl", k: "art", l: "Darstellung", o: [["smileys", "Smileys"], ["sterne", "Sterne"], ["ampel", "Ampel"]] }],
+  render(d, c) {
+    const h = 12, cy = h / 2;
+    const s = satz(d.text || "", { w: c.w - 45, size: c.size * .95, fam: c.fam });
+    let svg = `<g transform="translate(0 ${r2(cy - s.h / 2)})">${s.svg}</g>`, xx = Math.min(s.breite + 6, c.w - 40);
+    if (d.art === "smileys") ["gut", "mittel", "schlecht"].forEach((a, i) => { svg += smiley(xx + 5 + i * 12, cy, 4.5, a); });
+    else if (d.art === "sterne") for (let i = 0; i < 3; i++) svg += stern(xx + 5 + i * 11, cy, 4.6, "none", FARBE.linie);
+    else ["#e74c3c", "#f1c40f", "#2ecc71"].forEach((f, i) => { svg += S.kreis(xx + 5 + i * 11, cy, 4.2, { d: .35 }) + S.kreis(xx + 5 + i * 11, cy, 3, { farbe: f, d: .5 }); });
+    return { h, svg };
+  },
+});
+
+/* ---------- Richtig oder falsch ---------- */
+const zeilen = t => String(t || "").split("\n").map(s => s.trim()).filter(Boolean);
+baustein("richtigfalsch", {
+  name: "Richtig oder falsch", kat: "quiz", ic: "M4 6h10M4 12h10M4 18h10M17 5l1.5 1.5L21 4M17 11l4 4M21 11l-4 4",
+  neu: () => ({ anw: "Kreuze an: richtig oder falsch?", text: "Der Igel hält Winterschlaf. = r\nSpinnen haben sechs Beine. = f\nDer Wal ist ein Säugetier. = r" }),
+  anw: "Kreuze an: richtig oder falsch?",
+  f: [{ t: "lang", k: "text", l: "Aussagen (je Zeile, am Ende = r oder = f)", zeilen: 6 }],
+  render(d, c) {
+    const items = zeilen(d.text).map(z => { const m = /^(.*?)\s*=\s*([rf])\s*$/i.exec(z); return m ? { t: m[1], r: m[2].toLowerCase() === "r" } : { t: z, r: null }; });
+    const sp = 16, tw = c.w - 2 * sp, kb = 5;
+    let y = 0, svg = txt(tw + sp / 2, 4, "richtig", { fam: c.fam, size: c.size * .75, anchor: "mitte", farbe: FARBE.grau }) + txt(tw + sp * 1.5, 4, "falsch", { fam: c.fam, size: c.size * .75, anchor: "mitte", farbe: FARBE.grau });
+    y = 6; const br = [];
+    for (const it of items) {
+      const s = satz(it.t, { w: tw - 3, size: c.size, fam: c.fam, y0: y });
+      const h = Math.max(s.h, 8), my = y + h / 2;
+      svg += s.svg;
+      [true, false].forEach((v, i) => {
+        const cx = tw + sp / 2 + i * sp;
+        svg += S.rect(cx - kb / 2, my - kb / 2, kb, kb, { d: .35, rx: .6 });
+        if (c.loes && it.r === v) svg += S.pfad(`M${r2(cx - 1.8)} ${r2(my - 1.8)}l3.6 3.6M${r2(cx + 1.8)} ${r2(my - 1.8)}l-3.6 3.6`, { farbe: FARBE.loes, d: .55 });
+      });
+      svg += S.linie(0, y + h + .8, c.w, y + h + .8, { farbe: "#dde2e7", d: .2 });
+      y += h + 1.6; br.push(y);
+    }
+    return { h: y, svg, br };
+  },
+});
+
+/* ---------- Ankreuzen (Auswahl) ---------- */
+baustein("auswahl", {
+  name: "Ankreuzen", kat: "quiz", ic: "M4 5h4v4H4zM4 15h4v4H4zM11 7h9M11 17h9M5 16l2 2",
+  neu: () => ({ anw: "Kreuze die richtige Antwort an.", text: "Wie viele Beine hat ein Käfer?\n- vier\n+ sechs\n- acht\nWelches Tier legt Eier?\n+ das Huhn\n- die Kuh\n- das Pferd", nebeneinander: true }),
+  anw: "Kreuze die richtige Antwort an.",
+  f: [{ t: "lang", k: "text", l: "Fragen und Antworten (+ richtig, − falsch)", zeilen: 8 }, { t: "an", k: "nebeneinander", l: "Antworten nebeneinander" }],
+  render(d, c) {
+    const fragen = []; let f = null;
+    for (const z of zeilen(d.text)) {
+      const m = /^([+-])\s*(.*)$/.exec(z);
+      if (m) { if (!f) { f = { t: "", a: [] }; fragen.push(f); } f.a.push({ t: m[2], r: m[1] === "+" }); }
+      else { f = { t: z, a: [] }; fragen.push(f); }
+    }
+    let y = 0, svg = ""; const br = [], kb = c.size * PT * .72;
+    for (const q of fragen) {
+      if (q.t) { const s = satz(q.t, { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += s.svg; y += s.h; }
+      const lh = c.size * PT * 1.55;
+      let xx = 3, zeileY = y;
+      for (const a of q.a) {
+        const tw = txtBreite(a.t, { fam: c.fam, size: c.size }) + kb + 3;
+        if (!d.nebeneinander || xx + tw > c.w) { if (xx > 3) { zeileY += lh; } xx = 3; }
+        const bl = zeileY + lh * .72;
+        svg += S.rect(xx, bl - kb * .95, kb, kb, { d: .35, rx: .5 });
+        if (c.loes && a.r) svg += S.pfad(`M${r2(xx + .8)} ${r2(bl - kb * .95 + .8)}l${r2(kb - 1.6)} ${r2(kb - 1.6)}M${r2(xx + kb - .8)} ${r2(bl - kb * .95 + .8)}l${r2(-(kb - 1.6))} ${r2(kb - 1.6)}`, { farbe: FARBE.loes, d: .55 });
+        svg += txt(xx + kb + 2, bl, a.t, { fam: c.fam, size: c.size });
+        if (d.nebeneinander) xx += tw + 8; else zeileY += lh;
+      }
+      y = (d.nebeneinander ? zeileY + lh : zeileY) + 2.5; br.push(y);
+    }
+    return { h: y, svg, br };
+  },
+});
+
+/* ---------- Zuordnen / Verbinden ---------- */
+baustein("zuordnen", {
+  name: "Verbinden", kat: "quiz", ic: "M4 6h5M4 12h5M4 18h5M15 6h5M15 12h5M15 18h5M9 6l6 12M9 18l6-6M9 12l6-6",
+  neu: () => ({ anw: "Verbinde, was zusammengehört.", text: "Hund = bellen\nKatze = miauen\nKuh = muhen\nEnte = quaken", reihe: [] }),
+  anw: "Verbinde, was zusammengehört.",
+  f: [{ t: "lang", k: "text", l: "Paare (links = rechts)", zeilen: 6, gen: true }, { t: "wuerfel", l: "Rechts neu mischen" }],
+  gen(d) { const n = zeilen(d.text).length; let r = mischen([...Array(n).keys()]); if (n > 2) for (let k = 0; k < 10 && r.some((v, i) => v === i); k++) r = mischen(r); d.reihe = r; },
+  render(d, c) {
+    const paare = zeilen(d.text).map(z => { const [a, ...b] = z.split("="); return [a.trim(), b.join("=").trim()]; });
+    if (!d.reihe || d.reihe.length !== paare.length) this.gen(d);
+    const lh = Math.max(9, c.size * PT * 1.9), sw = c.w * .36;
+    let svg = "";
+    paare.forEach((p, i) => {
+      const y = i * lh + lh / 2;
+      svg += txt(sw - 4, y + c.size * PT * .3, p[0], { fam: c.fam, size: c.size, anchor: "rechts" }) + S.kreis(sw, y, 1, { fill: FARBE.linie, farbe: "none" });
+      const rp = paare[d.reihe[i]];
+      svg += S.kreis(c.w - sw, y, 1, { fill: FARBE.linie, farbe: "none" }) + txt(c.w - sw + 4, y + c.size * PT * .3, rp ? rp[1] : "", { fam: c.fam, size: c.size });
+    });
+    if (c.loes) paare.forEach((_, i) => { const j = d.reihe.indexOf(i); svg += S.linie(sw + 1.5, i * lh + lh / 2, c.w - sw - 1.5, j * lh + lh / 2, { farbe: FARBE.loes, d: .45 }); });
+    return { h: paare.length * lh, svg };
+  },
+});
+})();
