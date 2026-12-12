@@ -8,7 +8,16 @@
    "fake": "Aktion",
    "fakeEn": "campaign, special offer",
    "lvl": 2,
-   "ex": "We need [action], not just words."
+   "ex": "We need [action], not just words.",
+   "opts": [
+    "campaign",
+    "special offer",
+    "promotion"
+   ],
+   "deOpts": [
+    "Aktion, Werbeaktion",
+    "Bewegung"
+   ]
   },
   {
    "en": "actual",
@@ -16,7 +25,16 @@
    "fake": "aktuell",
    "fakeEn": "current, up-to-date",
    "lvl": 2,
-   "ex": "The [actual] cost was much higher than we thought."
+   "ex": "The [actual] cost was much higher than we thought.",
+   "opts": [
+    "current",
+    "recent",
+    "topical"
+   ],
+   "deOpts": [
+    "aktuell",
+    "derzeitig"
+   ]
   },
   {
    "en": "actually",
@@ -24,7 +42,16 @@
    "fake": "aktuell",
    "fakeEn": "currently",
    "lvl": 2,
-   "ex": "I thought it was easy, but it's [actually] quite hard."
+   "ex": "I thought it was easy, but it's [actually] quite hard.",
+   "opts": [
+    "currently",
+    "recently",
+    "presently"
+   ],
+   "deOpts": [
+    "aktuell, derzeit",
+    "neulich"
+   ]
   },
   {
    "en": "also",
@@ -32,7 +59,16 @@
    "fake": "also",
    "fakeEn": "so, therefore",
    "lvl": 1,
-   "ex": "I like pizza, and I [also] like pasta."
+   "ex": "I like pizza, and I [also] like pasta.",
+   "opts": [
+    "so",
+    "therefore",
+    "then"
+   ],
+   "deOpts": [
+    "also, deshalb",
+    "ebenso wenig"
+   ]
   },
   {
    "en": "ambulance",
@@ -40,7 +76,16 @@
    "fake": "Ambulanz",
    "fakeEn": "outpatient clinic",
    "lvl": 2,
-   "ex": "Call an [ambulance]! He's hurt."
+   "ex": "Call an [ambulance]! He's hurt.",
+   "opts": [
+    "outpatient clinic",
+    "emergency room",
+    "operation"
+   ],
+   "deOpts": [
+    "Ambulanz",
+    "Notaufnahme"
+   ]
   },
   {
    "en": "arm",
@@ -48,7 +93,16 @@
    "fake": "arm",
    "fakeEn": "poor",
    "lvl": 1,
-   "ex": "He broke his [arm] when he fell off his bike."
+   "ex": "He broke his [arm] when he fell off his bike.",
+   "opts": [
+    "leg",
+    "poor",
+    "wrist"
+   ],
+   "deOpts": [
+    "arm (nicht reich)",
+    "Ärmel"
+   ]
   },
   {
    "en": "art",
@@ -56,7 +110,16 @@
    "fake": "Art",
    "fakeEn": "kind, type, way",
    "lvl": 1,
-   "ex": "My favourite subject at school is [art]."
+   "ex": "My favourite subject at school is [art].",
+   "opts": [
+    "kind",
+    "sport",
+    "music"
+   ],
+   "deOpts": [
+    "Art, Sorte",
+    "Handwerk"
+   ]
   },
   {
    "en": "bad",
@@ -64,7 +127,16 @@
    "fake": "Bad",
    "fakeEn": "bath, bathroom",
    "lvl": 1,
-   "ex": "The weather was really [bad] yesterday."
+   "ex": "The weather was really [bad] yesterday.",
+   "opts": [
+    "bath",
+    "good",
+    "wet"
+   ],
+   "deOpts": [
+    "Bad, Badezimmer",
+    "böse"
+   ]
   },
   {
    "en": "bald",
@@ -72,7 +144,16 @@
    "fake": "bald",
    "fakeEn": "soon",
    "lvl": 1,
-   "ex": "My grandpa is completely [bald]."
+   "ex": "My grandpa is completely [bald].",
+   "opts": [
+    "soon",
+    "blond",
+    "bold"
+   ],
+   "deOpts": [
+    "bald (gleich)",
+    "mutig"
+   ]
   },
   {
    "en": "become",
@@ -80,7 +161,16 @@
    "fake": "bekommen",
    "fakeEn": "get, receive",
    "lvl": 1,
-   "ex": "She wants to [become] a vet."
+   "ex": "She wants to [become] a vet.",
+   "opts": [
+    "get",
+    "receive",
+    "come"
+   ],
+   "deOpts": [
+    "bekommen",
+    "erhalten"
+   ]
   },
   {
    "en": "billion",
@@ -88,7 +178,16 @@
    "fake": "Billion",
    "fakeEn": "trillion",
    "lvl": 2,
-   "ex": "About eight [billion] people live on Earth."
+   "ex": "About eight [billion] people live on Earth.",
+   "opts": [
+    "million",
+    "trillion",
+    "thousand"
+   ],
+   "deOpts": [
+    "Billion (1000 Milliarden)",
+    "Million"
+   ]
   },
   {
    "en": "blame",
@@ -96,7 +195,16 @@
    "fake": "sich blamieren",
    "fakeEn": "embarrass yourself, make a fool of yourself",
    "lvl": 2,
-   "ex": "Don't [blame] me – it wasn't my fault!"
+   "ex": "Don't [blame] me – it wasn't my fault!",
+   "opts": [
+    "embarrass",
+    "shame",
+    "praise"
+   ],
+   "deOpts": [
+    "sich blamieren",
+    "loben"
+   ]
   },
   {
    "en": "blank",
@@ -104,7 +212,16 @@
    "fake": "blank",
    "fakeEn": "shiny, polished",
    "lvl": 3,
-   "ex": "Write your name on the [blank] line."
+   "ex": "Write your name on the [blank] line.",
+   "opts": [
+    "shiny",
+    "black",
+    "polished"
+   ],
+   "deOpts": [
+    "blank, glänzend",
+    "falsch"
+   ]
   },
   {
    "en": "boot",
@@ -112,7 +229,16 @@
    "fake": "Boot",
    "fakeEn": "boat",
    "lvl": 1,
-   "ex": "Put your [boots] on – it's muddy outside."
+   "ex": "Put your [boots] on – it's muddy outside.",
+   "opts": [
+    "boats",
+    "shoes",
+    "sandals"
+   ],
+   "deOpts": [
+    "Boot",
+    "Hut"
+   ]
   },
   {
    "en": "brand",
@@ -120,7 +246,16 @@
    "fake": "Brand",
    "fakeEn": "fire",
    "lvl": 2,
-   "ex": "Which [brand] of trainers do you like best?"
+   "ex": "Which [brand] of trainers do you like best?",
+   "opts": [
+    "fire",
+    "mark",
+    "flame"
+   ],
+   "deOpts": [
+    "Brand, Feuer",
+    "Sorte"
+   ]
   },
   {
    "en": "brave",
@@ -128,7 +263,16 @@
    "fake": "brav",
    "fakeEn": "good, well-behaved",
    "lvl": 1,
-   "ex": "The [brave] firefighter saved the cat."
+   "ex": "The [brave] firefighter saved the cat.",
+   "opts": [
+    "well-behaved",
+    "good",
+    "nice"
+   ],
+   "deOpts": [
+    "brav",
+    "schlau"
+   ]
   },
   {
    "en": "brief",
@@ -136,7 +280,16 @@
    "fake": "Brief",
    "fakeEn": "letter",
    "lvl": 2,
-   "ex": "The head teacher gave a [brief] speech."
+   "ex": "The head teacher gave a [brief] speech.",
+   "opts": [
+    "letter",
+    "long",
+    "boring"
+   ],
+   "deOpts": [
+    "Brief",
+    "klug"
+   ]
   },
   {
    "en": "build",
@@ -144,7 +297,16 @@
    "fake": "Bild",
    "fakeEn": "picture",
    "lvl": 1,
-   "ex": "They want to [build] a new school here."
+   "ex": "They want to [build] a new school here.",
+   "opts": [
+    "picture",
+    "paint",
+    "draw"
+   ],
+   "deOpts": [
+    "Bild",
+    "bilden"
+   ]
   },
   {
    "en": "caution",
@@ -152,7 +314,16 @@
    "fake": "Kaution",
    "fakeEn": "deposit",
    "lvl": 2,
-   "ex": "Please drive with [caution] – the road is icy."
+   "ex": "Please drive with [caution] – the road is icy.",
+   "opts": [
+    "deposit",
+    "danger",
+    "speed"
+   ],
+   "deOpts": [
+    "Kaution",
+    "Gefahr"
+   ]
   },
   {
    "en": "chef",
@@ -160,7 +331,16 @@
    "fake": "Chef",
    "fakeEn": "boss",
    "lvl": 1,
-   "ex": "The [chef] cooked a wonderful dinner."
+   "ex": "The [chef] cooked a wonderful dinner.",
+   "opts": [
+    "boss",
+    "manager",
+    "waiter"
+   ],
+   "deOpts": [
+    "Chef, Vorgesetzter",
+    "Kellner"
+   ]
   },
   {
    "en": "chips",
@@ -168,7 +348,16 @@
    "fake": "Chips",
    "fakeEn": "crisps (BE)",
    "lvl": 2,
-   "ex": "We had fish and [chips] by the sea."
+   "ex": "We had fish and [chips] by the sea.",
+   "opts": [
+    "crisps",
+    "chops",
+    "cheese"
+   ],
+   "deOpts": [
+    "Kartoffelchips",
+    "Pommes-Bude"
+   ]
   },
   {
    "en": "closet",
@@ -176,7 +365,16 @@
    "fake": "Klosett",
    "fakeEn": "toilet",
    "lvl": 3,
-   "ex": "Hang your coat in the [closet]."
+   "ex": "Hang your coat in the [closet].",
+   "opts": [
+    "toilet",
+    "cellar",
+    "kitchen"
+   ],
+   "deOpts": [
+    "Klo, Klosett",
+    "Keller"
+   ]
   },
   {
    "en": "concern",
@@ -184,7 +382,16 @@
    "fake": "Konzern",
    "fakeEn": "company, corporation",
    "lvl": 2,
-   "ex": "Climate change is a big [concern] for young people."
+   "ex": "Climate change is a big [concern] for young people.",
+   "opts": [
+    "company",
+    "consent",
+    "contest"
+   ],
+   "deOpts": [
+    "Konzern",
+    "Konzert"
+   ]
   },
   {
    "en": "concurrence",
@@ -192,7 +399,16 @@
    "fake": "Konkurrenz",
    "fakeEn": "competition",
    "lvl": 3,
-   "ex": "There was general [concurrence] on the plan."
+   "ex": "There was general [concurrence] on the plan.",
+   "opts": [
+    "competition",
+    "contest",
+    "rivalry"
+   ],
+   "deOpts": [
+    "Konkurrenz",
+    "Wettbewerb"
+   ]
   },
   {
    "en": "confession",
@@ -200,7 +416,16 @@
    "fake": "Konfession",
    "fakeEn": "denomination, religion",
    "lvl": 3,
-   "ex": "The thief made a full [confession]."
+   "ex": "The thief made a full [confession].",
+   "opts": [
+    "religion",
+    "denomination",
+    "profession"
+   ],
+   "deOpts": [
+    "Konfession",
+    "Bekenntnis zum Glauben"
+   ]
   },
   {
    "en": "consequent",
@@ -208,7 +433,16 @@
    "fake": "konsequent",
    "fakeEn": "consistent",
    "lvl": 3,
-   "ex": "The storm and the [consequent] floods destroyed many homes."
+   "ex": "The storm and the [consequent] floods destroyed many homes.",
+   "opts": [
+    "consistent",
+    "constant",
+    "considerate"
+   ],
+   "deOpts": [
+    "konsequent",
+    "rücksichtsvoll"
+   ]
   },
   {
    "en": "control",
@@ -216,7 +450,16 @@
    "fake": "kontrollieren",
    "fakeEn": "check",
    "lvl": 2,
-   "ex": "He couldn't [control] his anger."
+   "ex": "He couldn't [control] his anger.",
+   "opts": [
+    "check",
+    "inspect",
+    "examine"
+   ],
+   "deOpts": [
+    "kontrollieren, überprüfen",
+    "untersuchen"
+   ]
   },
   {
    "en": "corn",
@@ -224,7 +467,16 @@
    "fake": "Korn",
    "fakeEn": "grain",
    "lvl": 3,
-   "ex": "We had [corn] on the cob at the barbecue."
+   "ex": "We had [corn] on the cob at the barbecue.",
+   "opts": [
+    "grain",
+    "wheat",
+    "seeds"
+   ],
+   "deOpts": [
+    "Korn",
+    "Weizen"
+   ]
   },
   {
    "en": "critic",
@@ -232,7 +484,16 @@
    "fake": "Kritik",
    "fakeEn": "criticism; review",
    "lvl": 2,
-   "ex": "The film [critic] gave it five stars."
+   "ex": "The film [critic] gave it five stars.",
+   "opts": [
+    "criticism",
+    "review",
+    "critique"
+   ],
+   "deOpts": [
+    "Kritik",
+    "Rezension"
+   ]
   },
   {
    "en": "cure",
@@ -240,7 +501,16 @@
    "fake": "Kur",
    "fakeEn": "health cure, stay at a spa",
    "lvl": 3,
-   "ex": "Scientists are looking for a [cure] for the disease."
+   "ex": "Scientists are looking for a [cure] for the disease.",
+   "opts": [
+    "spa stay",
+    "health resort",
+    "holiday"
+   ],
+   "deOpts": [
+    "Kur",
+    "Kurort"
+   ]
   },
   {
    "en": "decent",
@@ -248,7 +518,16 @@
    "fake": "dezent",
    "fakeEn": "discreet, subtle",
    "lvl": 3,
-   "ex": "He earns a [decent] salary."
+   "ex": "He earns a [decent] salary.",
+   "opts": [
+    "discreet",
+    "subtle",
+    "modest"
+   ],
+   "deOpts": [
+    "dezent",
+    "bescheiden"
+   ]
   },
   {
    "en": "director",
@@ -256,7 +535,16 @@
    "fake": "Direktor (Schule)",
    "fakeEn": "head teacher, principal",
    "lvl": 2,
-   "ex": "The [director] of the film won an Oscar."
+   "ex": "The [director] of the film won an Oscar.",
+   "opts": [
+    "head teacher",
+    "principal",
+    "headmaster"
+   ],
+   "deOpts": [
+    "Direktor (Schule)",
+    "Schulleiter"
+   ]
   },
   {
    "en": "dome",
@@ -264,7 +552,16 @@
    "fake": "Dom",
    "fakeEn": "cathedral",
    "lvl": 2,
-   "ex": "The [dome] of St Paul's is famous."
+   "ex": "The [dome] of St Paul's is famous.",
+   "opts": [
+    "cathedral",
+    "church",
+    "tower"
+   ],
+   "deOpts": [
+    "Dom",
+    "Turm"
+   ]
   },
   {
    "en": "dose",
@@ -272,7 +569,16 @@
    "fake": "Dose",
    "fakeEn": "tin, can",
    "lvl": 2,
-   "ex": "Take one [dose] of this medicine every morning."
+   "ex": "Take one [dose] of this medicine every morning.",
+   "opts": [
+    "tin",
+    "can",
+    "box"
+   ],
+   "deOpts": [
+    "Dose, Büchse",
+    "Schachtel"
+   ]
   },
   {
    "en": "eagle",
@@ -280,7 +586,16 @@
    "fake": "Igel",
    "fakeEn": "hedgehog",
    "lvl": 1,
-   "ex": "An [eagle] was flying high above the mountains."
+   "ex": "An [eagle] was flying high above the mountains.",
+   "opts": [
+    "owl",
+    "ostrich",
+    "emu"
+   ],
+   "deOpts": [
+    "Igel",
+    "Eule"
+   ]
   },
   {
    "en": "engaged",
@@ -288,7 +603,16 @@
    "fake": "engagiert",
    "fakeEn": "committed, dedicated",
    "lvl": 3,
-   "ex": "My sister got [engaged] last week."
+   "ex": "My sister got [engaged] last week.",
+   "opts": [
+    "committed",
+    "dedicated",
+    "busy"
+   ],
+   "deOpts": [
+    "engagiert",
+    "beschäftigt"
+   ]
   },
   {
    "en": "eventually",
@@ -296,7 +620,16 @@
    "fake": "eventuell",
    "fakeEn": "possibly, perhaps, maybe",
    "lvl": 2,
-   "ex": "We waited for hours, but [eventually] the bus came."
+   "ex": "We waited for hours, but [eventually] the bus came.",
+   "opts": [
+    "possibly",
+    "perhaps",
+    "maybe"
+   ],
+   "deOpts": [
+    "eventuell, vielleicht",
+    "möglicherweise"
+   ]
   },
   {
    "en": "fabric",
@@ -304,7 +637,16 @@
    "fake": "Fabrik",
    "fakeEn": "factory",
    "lvl": 2,
-   "ex": "This shirt is made of a soft [fabric]."
+   "ex": "This shirt is made of a soft [fabric].",
+   "opts": [
+    "factory",
+    "fabrication",
+    "frame"
+   ],
+   "deOpts": [
+    "Fabrik",
+    "Fabrikat"
+   ]
   },
   {
    "en": "familiar",
@@ -312,7 +654,16 @@
    "fake": "familiär",
    "fakeEn": "family; informal",
    "lvl": 2,
-   "ex": "Her face looks [familiar] – have we met before?"
+   "ex": "Her face looks [familiar] – have we met before?",
+   "opts": [
+    "family",
+    "famous",
+    "friendly"
+   ],
+   "deOpts": [
+    "familiär",
+    "berühmt"
+   ]
   },
   {
    "en": "fantasy",
@@ -320,7 +671,16 @@
    "fake": "Fantasie",
    "fakeEn": "imagination",
    "lvl": 2,
-   "ex": "Winning the lottery is just a [fantasy]."
+   "ex": "Winning the lottery is just a [fantasy].",
+   "opts": [
+    "imagination",
+    "phantom",
+    "fan"
+   ],
+   "deOpts": [
+    "Fantasie, Vorstellungskraft",
+    "Gespenst"
+   ]
   },
   {
    "en": "fast",
@@ -328,7 +688,16 @@
    "fake": "fast",
    "fakeEn": "almost, nearly",
    "lvl": 1,
-   "ex": "Cheetahs can run very [fast]."
+   "ex": "Cheetahs can run very [fast].",
+   "opts": [
+    "almost",
+    "nearly",
+    "slowly"
+   ],
+   "deOpts": [
+    "fast, beinahe",
+    "fest"
+   ]
   },
   {
    "en": "flipper",
@@ -336,7 +705,16 @@
    "fake": "Flipper",
    "fakeEn": "pinball machine",
    "lvl": 2,
-   "ex": "Seals use their [flippers] to swim."
+   "ex": "Seals use their [flippers] to swim.",
+   "opts": [
+    "pinball machines",
+    "flaps",
+    "tails"
+   ],
+   "deOpts": [
+    "Flipper (Spielautomat)",
+    "Paddel"
+   ]
   },
   {
    "en": "formula",
@@ -344,7 +722,16 @@
    "fake": "Formular",
    "fakeEn": "form",
    "lvl": 2,
-   "ex": "Learn this [formula] for the maths test."
+   "ex": "Learn this [formula] for the maths test.",
+   "opts": [
+    "form",
+    "formation",
+    "formal"
+   ],
+   "deOpts": [
+    "Formular",
+    "Formation"
+   ]
   },
   {
    "en": "fraction",
@@ -352,7 +739,16 @@
    "fake": "Fraktion",
    "fakeEn": "parliamentary group",
    "lvl": 3,
-   "ex": "Only a [fraction] of the money reached the poor."
+   "ex": "Only a [fraction] of the money reached the poor.",
+   "opts": [
+    "faction",
+    "party",
+    "fracture"
+   ],
+   "deOpts": [
+    "Fraktion (Partei)",
+    "Bruchstelle"
+   ]
   },
   {
    "en": "genial",
@@ -360,7 +756,16 @@
    "fake": "genial",
    "fakeEn": "brilliant, ingenious",
    "lvl": 3,
-   "ex": "Our host was a [genial] old man."
+   "ex": "Our host was a [genial] old man.",
+   "opts": [
+    "brilliant",
+    "genius",
+    "clever"
+   ],
+   "deOpts": [
+    "genial",
+    "geistreich"
+   ]
   },
   {
    "en": "gift",
@@ -368,7 +773,16 @@
    "fake": "Gift",
    "fakeEn": "poison",
    "lvl": 1,
-   "ex": "This book was a [gift] from my aunt."
+   "ex": "This book was a [gift] from my aunt.",
+   "opts": [
+    "poison",
+    "prize",
+    "loan"
+   ],
+   "deOpts": [
+    "Gift",
+    "Preis"
+   ]
   },
   {
    "en": "gross",
@@ -376,7 +790,16 @@
    "fake": "groß",
    "fakeEn": "big, tall",
    "lvl": 1,
-   "ex": "Ugh, this soup tastes [gross]!"
+   "ex": "Ugh, this soup tastes [gross]!",
+   "opts": [
+    "big",
+    "great",
+    "tall"
+   ],
+   "deOpts": [
+    "groß",
+    "großartig"
+   ]
   },
   {
    "en": "gymnasium",
@@ -384,7 +807,16 @@
    "fake": "Gymnasium",
    "fakeEn": "grammar school, secondary school",
    "lvl": 1,
-   "ex": "We play basketball in the [gymnasium]."
+   "ex": "We play basketball in the [gymnasium].",
+   "opts": [
+    "grammar school",
+    "secondary school",
+    "sports field"
+   ],
+   "deOpts": [
+    "Gymnasium",
+    "Sportplatz"
+   ]
   },
   {
    "en": "handy",
@@ -392,7 +824,16 @@
    "fake": "Handy",
    "fakeEn": "mobile phone, mobile",
    "lvl": 1,
-   "ex": "A pocket knife is very [handy] on a camping trip."
+   "ex": "A pocket knife is very [handy] on a camping trip.",
+   "opts": [
+    "mobile",
+    "handsome",
+    "heavy"
+   ],
+   "deOpts": [
+    "Handy, Mobiltelefon",
+    "gutaussehend"
+   ]
   },
   {
    "en": "hell",
@@ -400,7 +841,16 @@
    "fake": "hell",
    "fakeEn": "bright, light",
    "lvl": 1,
-   "ex": "The film was about a journey through [hell]."
+   "ex": "The film was about a journey through [hell].",
+   "opts": [
+    "bright",
+    "light",
+    "heaven"
+   ],
+   "deOpts": [
+    "hell, leuchtend",
+    "Himmel"
+   ]
   },
   {
    "en": "herb",
@@ -408,7 +858,16 @@
    "fake": "herb",
    "fakeEn": "bitter, tart; dry (wine)",
    "lvl": 2,
-   "ex": "Basil is my favourite [herb]."
+   "ex": "Basil is my favourite [herb].",
+   "opts": [
+    "bitter",
+    "tart",
+    "spice"
+   ],
+   "deOpts": [
+    "herb, bitter",
+    "Gewürz"
+   ]
   },
   {
    "en": "herd",
@@ -416,7 +875,16 @@
    "fake": "Herd",
    "fakeEn": "cooker, stove",
    "lvl": 2,
-   "ex": "A [herd] of cows was standing in the field."
+   "ex": "A [herd] of cows was standing in the field.",
+   "opts": [
+    "stove",
+    "cooker",
+    "hurt"
+   ],
+   "deOpts": [
+    "Herd",
+    "Schwarm"
+   ]
   },
   {
    "en": "high school",
@@ -424,7 +892,16 @@
    "fake": "Hochschule",
    "fakeEn": "university, college",
    "lvl": 1,
-   "ex": "My cousin goes to [high school] in Ohio."
+   "ex": "My cousin goes to [high school] in Ohio.",
+   "opts": [
+    "university",
+    "college",
+    "primary school"
+   ],
+   "deOpts": [
+    "Hochschule, Universität",
+    "Grundschule"
+   ]
   },
   {
    "en": "home office",
@@ -432,7 +909,16 @@
    "fake": "Homeoffice",
    "fakeEn": "working from home",
    "lvl": 3,
-   "ex": "The [Home Office] is responsible for immigration in the UK."
+   "ex": "The [Home Office] is responsible for immigration in the UK.",
+   "opts": [
+    "Home Secretary",
+    "Foreign Office",
+    "home working"
+   ],
+   "deOpts": [
+    "Homeoffice",
+    "Auswärtiges Amt"
+   ]
   },
   {
    "en": "hose",
@@ -440,7 +926,16 @@
    "fake": "Hose",
    "fakeEn": "trousers",
    "lvl": 1,
-   "ex": "Dad watered the garden with the [hose]."
+   "ex": "Dad watered the garden with the [hose].",
+   "opts": [
+    "trousers",
+    "pipe",
+    "bucket"
+   ],
+   "deOpts": [
+    "Hose",
+    "Rohr"
+   ]
   },
   {
    "en": "hut",
@@ -448,7 +943,16 @@
    "fake": "Hut",
    "fakeEn": "hat",
    "lvl": 1,
-   "ex": "We stayed in a small [hut] in the mountains."
+   "ex": "We stayed in a small [hut] in the mountains.",
+   "opts": [
+    "hat",
+    "tent",
+    "cave"
+   ],
+   "deOpts": [
+    "Hut",
+    "Zelt"
+   ]
   },
   {
    "en": "infusion",
@@ -456,7 +960,16 @@
    "fake": "Infusion",
    "fakeEn": "drip",
    "lvl": 3,
-   "ex": "An [infusion] of money saved the company."
+   "ex": "An [infusion] of money saved the company.",
+   "opts": [
+    "inflation",
+    "illusion",
+    "instruction"
+   ],
+   "deOpts": [
+    "Infusion",
+    "Spritze"
+   ]
   },
   {
    "en": "irritated",
@@ -464,7 +977,16 @@
    "fake": "irritiert",
    "fakeEn": "confused",
    "lvl": 2,
-   "ex": "She was [irritated] because the bus was late again."
+   "ex": "She was [irritated] because the bus was late again.",
+   "opts": [
+    "confused",
+    "irritating",
+    "surprised"
+   ],
+   "deOpts": [
+    "irritiert, verwirrt",
+    "überrascht"
+   ]
   },
   {
    "en": "kind",
@@ -472,7 +994,16 @@
    "fake": "Kind",
    "fakeEn": "child",
    "lvl": 1,
-   "ex": "It was very [kind] of you to help me."
+   "ex": "It was very [kind] of you to help me.",
+   "opts": [
+    "child",
+    "childish",
+    "keen"
+   ],
+   "deOpts": [
+    "Kind",
+    "Art, Sorte"
+   ]
   },
   {
    "en": "labour",
@@ -480,7 +1011,16 @@
    "fake": "Labor",
    "fakeEn": "laboratory, lab",
    "lvl": 2,
-   "ex": "Building the wall took weeks of hard [labour]."
+   "ex": "Building the wall took weeks of hard [labour].",
+   "opts": [
+    "laboratory",
+    "lab",
+    "liberty"
+   ],
+   "deOpts": [
+    "Labor",
+    "Arbeitsmarkt"
+   ]
   },
   {
    "en": "lack",
@@ -488,7 +1028,16 @@
    "fake": "Lack",
    "fakeEn": "paint, varnish",
    "lvl": 2,
-   "ex": "The plants died because of a [lack] of water."
+   "ex": "The plants died because of a [lack] of water.",
+   "opts": [
+    "paint",
+    "varnish",
+    "lake"
+   ],
+   "deOpts": [
+    "Lack",
+    "Lage"
+   ]
   },
   {
    "en": "lager",
@@ -496,7 +1045,16 @@
    "fake": "Lager",
    "fakeEn": "warehouse; camp",
    "lvl": 2,
-   "ex": "He ordered a [lager] at the pub."
+   "ex": "He ordered a [lager] at the pub.",
+   "opts": [
+    "warehouse",
+    "camp",
+    "store"
+   ],
+   "deOpts": [
+    "Lager",
+    "Lagerfeuer"
+   ]
   },
   {
    "en": "last",
@@ -504,7 +1062,16 @@
    "fake": "Last",
    "fakeEn": "burden, load",
    "lvl": 2,
-   "ex": "The film [lasts] two hours."
+   "ex": "The film [lasts] two hours.",
+   "opts": [
+    "loads",
+    "burdens",
+    "lists"
+   ],
+   "deOpts": [
+    "Last, Bürde",
+    "zuletzt"
+   ]
   },
   {
    "en": "lecture",
@@ -512,7 +1079,16 @@
    "fake": "Lektüre",
    "fakeEn": "reading (material)",
    "lvl": 3,
-   "ex": "The professor gave a [lecture] on climate change."
+   "ex": "The professor gave a [lecture] on climate change.",
+   "opts": [
+    "reading",
+    "lesson",
+    "literature"
+   ],
+   "deOpts": [
+    "Lektüre",
+    "Lektion"
+   ]
   },
   {
    "en": "list",
@@ -520,7 +1096,16 @@
    "fake": "List",
    "fakeEn": "trick, cunning",
    "lvl": 2,
-   "ex": "Write a shopping [list] before you go."
+   "ex": "Write a shopping [list] before you go.",
+   "opts": [
+    "trick",
+    "cunning",
+    "lust"
+   ],
+   "deOpts": [
+    "List",
+    "Lust"
+   ]
   },
   {
    "en": "local",
@@ -528,7 +1113,16 @@
    "fake": "Lokal",
    "fakeEn": "pub, restaurant",
    "lvl": 2,
-   "ex": "We buy our bread at the [local] bakery."
+   "ex": "We buy our bread at the [local] bakery.",
+   "opts": [
+    "pub",
+    "restaurant",
+    "locale"
+   ],
+   "deOpts": [
+    "Lokal, Kneipe",
+    "Einwohner"
+   ]
   },
   {
    "en": "lust",
@@ -536,7 +1130,16 @@
    "fake": "Lust (auf etwas)",
    "fakeEn": "feel like, want",
    "lvl": 3,
-   "ex": "His [lust] for power was dangerous."
+   "ex": "His [lust] for power was dangerous.",
+   "opts": [
+    "fun",
+    "pleasure",
+    "wish"
+   ],
+   "deOpts": [
+    "Lust",
+    "Laune"
+   ]
   },
   {
    "en": "mantle",
@@ -544,7 +1147,16 @@
    "fake": "Mantel",
    "fakeEn": "coat",
    "lvl": 2,
-   "ex": "The king wore a red [mantle]."
+   "ex": "The king wore a red [mantle].",
+   "opts": [
+    "coat",
+    "mantel",
+    "jacket"
+   ],
+   "deOpts": [
+    "Mantel",
+    "Kamin"
+   ]
   },
   {
    "en": "map",
@@ -552,7 +1164,16 @@
    "fake": "Mappe",
    "fakeEn": "folder",
    "lvl": 1,
-   "ex": "Let's look at the [map] to find the station."
+   "ex": "Let's look at the [map] to find the station.",
+   "opts": [
+    "folder",
+    "bag",
+    "file"
+   ],
+   "deOpts": [
+    "Mappe",
+    "Kartei"
+   ]
   },
   {
    "en": "marmalade",
@@ -560,7 +1181,16 @@
    "fake": "Marmelade",
    "fakeEn": "jam",
    "lvl": 2,
-   "ex": "I like toast with orange [marmalade]."
+   "ex": "I like toast with orange [marmalade].",
+   "opts": [
+    "jam",
+    "jelly",
+    "honey"
+   ],
+   "deOpts": [
+    "Marmelade (allgemein)",
+    "Gelee"
+   ]
   },
   {
    "en": "massive",
@@ -568,7 +1198,16 @@
    "fake": "massiv",
    "fakeEn": "solid",
    "lvl": 3,
-   "ex": "The storm caused [massive] damage."
+   "ex": "The storm caused [massive] damage.",
+   "opts": [
+    "solid",
+    "mass",
+    "massed"
+   ],
+   "deOpts": [
+    "massiv, fest",
+    "schwer"
+   ]
   },
   {
    "en": "meal",
@@ -576,7 +1215,16 @@
    "fake": "Mehl",
    "fakeEn": "flour",
    "lvl": 1,
-   "ex": "Breakfast is the most important [meal] of the day."
+   "ex": "Breakfast is the most important [meal] of the day.",
+   "opts": [
+    "flour",
+    "meat",
+    "menu"
+   ],
+   "deOpts": [
+    "Mehl",
+    "Menü"
+   ]
   },
   {
    "en": "menu",
@@ -584,7 +1232,16 @@
    "fake": "Menü",
    "fakeEn": "set meal, set menu",
    "lvl": 2,
-   "ex": "Could we see the [menu], please?"
+   "ex": "Could we see the [menu], please?",
+   "opts": [
+    "set meal",
+    "set menu",
+    "meal"
+   ],
+   "deOpts": [
+    "Menü, Tagesgericht",
+    "Mahlzeit"
+   ]
   },
   {
    "en": "mist",
@@ -592,7 +1249,16 @@
    "fake": "Mist",
    "fakeEn": "manure; rubbish, nonsense",
    "lvl": 1,
-   "ex": "The hills were covered in [mist] this morning."
+   "ex": "The hills were covered in [mist] this morning.",
+   "opts": [
+    "manure",
+    "rubbish",
+    "nonsense"
+   ],
+   "deOpts": [
+    "Mist",
+    "Müll"
+   ]
   },
   {
    "en": "mobbing",
@@ -600,7 +1266,16 @@
    "fake": "Mobbing",
    "fakeEn": "bullying",
    "lvl": 2,
-   "ex": "The singer was hurt in the [mobbing] by fans."
+   "ex": "The singer was hurt in the [mobbing] by fans.",
+   "opts": [
+    "bullying",
+    "mob",
+    "teasing"
+   ],
+   "deOpts": [
+    "Mobbing",
+    "Hänselei"
+   ]
   },
   {
    "en": "murder",
@@ -608,7 +1283,16 @@
    "fake": "Mörder",
    "fakeEn": "murderer",
    "lvl": 2,
-   "ex": "The police are investigating the [murder]."
+   "ex": "The police are investigating the [murder].",
+   "opts": [
+    "murderer",
+    "mother",
+    "mortal"
+   ],
+   "deOpts": [
+    "Mörder",
+    "Mörtel"
+   ]
   },
   {
    "en": "mutter",
@@ -616,7 +1300,16 @@
    "fake": "Mutter",
    "fakeEn": "mother",
    "lvl": 2,
-   "ex": "He [muttered] something and left the room."
+   "ex": "He [muttered] something and left the room.",
+   "opts": [
+    "mothered",
+    "shouted",
+    "matured"
+   ],
+   "deOpts": [
+    "Mutter",
+    "murren"
+   ]
   },
   {
    "en": "nervous",
@@ -624,7 +1317,16 @@
    "fake": "nervig",
    "fakeEn": "annoying",
    "lvl": 1,
-   "ex": "I'm always [nervous] before a test."
+   "ex": "I'm always [nervous] before a test.",
+   "opts": [
+    "annoying",
+    "angry",
+    "naughty"
+   ],
+   "deOpts": [
+    "nervig",
+    "Nerv"
+   ]
   },
   {
    "en": "note",
@@ -632,7 +1334,16 @@
    "fake": "Note (Schulnote)",
    "fakeEn": "mark, grade",
    "lvl": 1,
-   "ex": "I left a [note] on the fridge for Mum."
+   "ex": "I left a [note] on the fridge for Mum.",
+   "opts": [
+    "mark",
+    "grade",
+    "notice"
+   ],
+   "deOpts": [
+    "Note (Schulnote)",
+    "Notiz im Kalender"
+   ]
   },
   {
    "en": "notice",
@@ -640,7 +1351,16 @@
    "fake": "Notiz",
    "fakeEn": "note",
    "lvl": 2,
-   "ex": "Did you [notice] her new haircut?"
+   "ex": "Did you [notice] her new haircut?",
+   "opts": [
+    "notify",
+    "mark",
+    "nod"
+   ],
+   "deOpts": [
+    "Notiz",
+    "benachrichtigen"
+   ]
   },
   {
    "en": "novel",
@@ -648,7 +1368,16 @@
    "fake": "Novelle",
    "fakeEn": "novella",
    "lvl": 2,
-   "ex": "I'm reading a [novel] by a Scottish writer."
+   "ex": "I'm reading a [novel] by a Scottish writer.",
+   "opts": [
+    "novella",
+    "new",
+    "news"
+   ],
+   "deOpts": [
+    "Novelle",
+    "Neuigkeit"
+   ]
   },
   {
    "en": "objective",
@@ -656,7 +1385,16 @@
    "fake": "Objektiv",
    "fakeEn": "lens",
    "lvl": 3,
-   "ex": "Our main [objective] is to reduce waste."
+   "ex": "Our main [objective] is to reduce waste.",
+   "opts": [
+    "lens",
+    "object",
+    "subject"
+   ],
+   "deOpts": [
+    "Objektiv (Kamera)",
+    "Gegenstand"
+   ]
   },
   {
    "en": "oldtimer",
@@ -664,7 +1402,16 @@
    "fake": "Oldtimer",
    "fakeEn": "vintage car, classic car",
    "lvl": 2,
-   "ex": "He's an [oldtimer] in this club – he's been here for 40 years."
+   "ex": "He's an [oldtimer] in this club – he's been here for 40 years.",
+   "opts": [
+    "old car",
+    "antique",
+    "engine"
+   ],
+   "deOpts": [
+    "Oldtimer (Auto)",
+    "Rentner"
+   ]
   },
   {
    "en": "ordinary",
@@ -672,7 +1419,16 @@
    "fake": "ordinär",
    "fakeEn": "vulgar, common",
    "lvl": 3,
-   "ex": "It was just an [ordinary] day."
+   "ex": "It was just an [ordinary] day.",
+   "opts": [
+    "odd",
+    "unusual",
+    "exciting"
+   ],
+   "deOpts": [
+    "ordinär",
+    "unhöflich"
+   ]
   },
   {
    "en": "overhear",
@@ -680,7 +1436,16 @@
    "fake": "überhören",
    "fakeEn": "not hear, ignore",
    "lvl": 3,
-   "ex": "I [overheard] my parents talking about my birthday."
+   "ex": "I [overheard] my parents talking about my birthday.",
+   "opts": [
+    "ignored",
+    "missed",
+    "didn't hear"
+   ],
+   "deOpts": [
+    "überhören",
+    "überhört haben"
+   ]
   },
   {
    "en": "oversee",
@@ -688,7 +1453,16 @@
    "fake": "übersehen",
    "fakeEn": "overlook, miss",
    "lvl": 3,
-   "ex": "She [oversees] the whole project."
+   "ex": "She [oversees] the whole project.",
+   "opts": [
+    "overlooks",
+    "misses",
+    "overestimates"
+   ],
+   "deOpts": [
+    "übersehen",
+    "übersetzen"
+   ]
   },
   {
    "en": "paragraph",
@@ -696,7 +1470,16 @@
    "fake": "Paragraph",
    "fakeEn": "section, clause (of a law)",
    "lvl": 3,
-   "ex": "Start a new [paragraph] for each idea."
+   "ex": "Start a new [paragraph] for each idea.",
+   "opts": [
+    "clause",
+    "article",
+    "sentence"
+   ],
+   "deOpts": [
+    "Paragraph (Gesetz)",
+    "Artikel"
+   ]
   },
   {
    "en": "parole",
@@ -704,7 +1487,16 @@
    "fake": "Parole",
    "fakeEn": "slogan",
    "lvl": 3,
-   "ex": "He was released on [parole] after five years."
+   "ex": "He was released on [parole] after five years.",
+   "opts": [
+    "slogan",
+    "password",
+    "motto"
+   ],
+   "deOpts": [
+    "Parole",
+    "Passwort"
+   ]
   },
   {
    "en": "pass",
@@ -712,7 +1504,16 @@
    "fake": "Pass",
    "fakeEn": "passport",
    "lvl": 2,
-   "ex": "Could you [pass] me the salt, please?"
+   "ex": "Could you [pass] me the salt, please?",
+   "opts": [
+    "passport",
+    "fit",
+    "pace"
+   ],
+   "deOpts": [
+    "Pass, Reisepass",
+    "passen"
+   ]
   },
   {
    "en": "pathetic",
@@ -720,7 +1521,16 @@
    "fake": "pathetisch",
    "fakeEn": "melodramatic, over-emotional",
    "lvl": 3,
-   "ex": "That was a [pathetic] excuse!"
+   "ex": "That was a [pathetic] excuse!",
+   "opts": [
+    "melodramatic",
+    "emotional",
+    "sympathetic"
+   ],
+   "deOpts": [
+    "pathetisch",
+    "mitfühlend"
+   ]
   },
   {
    "en": "pension",
@@ -728,7 +1538,16 @@
    "fake": "Pension",
    "fakeEn": "guesthouse, B&B",
    "lvl": 2,
-   "ex": "My grandma lives on a small [pension]."
+   "ex": "My grandma lives on a small [pension].",
+   "opts": [
+    "guesthouse",
+    "B&B",
+    "hotel"
+   ],
+   "deOpts": [
+    "Pension",
+    "Gasthaus"
+   ]
   },
   {
    "en": "personal",
@@ -736,7 +1555,16 @@
    "fake": "Personal",
    "fakeEn": "staff",
    "lvl": 2,
-   "ex": "That's a very [personal] question."
+   "ex": "That's a very [personal] question.",
+   "opts": [
+    "staff",
+    "personnel",
+    "personality"
+   ],
+   "deOpts": [
+    "Personal",
+    "privat"
+   ]
   },
   {
    "en": "pest",
@@ -744,7 +1572,16 @@
    "fake": "Pest",
    "fakeEn": "plague",
    "lvl": 2,
-   "ex": "My little brother is such a [pest]!"
+   "ex": "My little brother is such a [pest]!",
+   "opts": [
+    "plague",
+    "disease",
+    "rest"
+   ],
+   "deOpts": [
+    "Pest",
+    "Krankheit"
+   ]
   },
   {
    "en": "photograph",
@@ -752,7 +1589,16 @@
    "fake": "Fotograf",
    "fakeEn": "photographer",
    "lvl": 2,
-   "ex": "She took a [photograph] of the sunset."
+   "ex": "She took a [photograph] of the sunset.",
+   "opts": [
+    "photographer",
+    "photocopy",
+    "photo album"
+   ],
+   "deOpts": [
+    "Fotograf",
+    "Fotoalbum"
+   ]
   },
   {
    "en": "physician",
@@ -760,7 +1606,16 @@
    "fake": "Physiker",
    "fakeEn": "physicist",
    "lvl": 3,
-   "ex": "You should see a [physician] about that cough."
+   "ex": "You should see a [physician] about that cough.",
+   "opts": [
+    "physicist",
+    "physiologist",
+    "psychologist"
+   ],
+   "deOpts": [
+    "Physiker",
+    "Psychologe"
+   ]
   },
   {
    "en": "pickle",
@@ -768,7 +1623,16 @@
    "fake": "Pickel",
    "fakeEn": "spot, pimple",
    "lvl": 1,
-   "ex": "Would you like a [pickle] with your burger?"
+   "ex": "Would you like a [pickle] with your burger?",
+   "opts": [
+    "pimple",
+    "spot",
+    "pick"
+   ],
+   "deOpts": [
+    "Pickel",
+    "Picknick"
+   ]
   },
   {
    "en": "pony",
@@ -776,7 +1640,16 @@
    "fake": "Pony (Frisur)",
    "fakeEn": "fringe (BE), bangs (AE)",
    "lvl": 2,
-   "ex": "My little sister rides a [pony] every Saturday."
+   "ex": "My little sister rides a [pony] every Saturday.",
+   "opts": [
+    "fringe",
+    "bangs",
+    "bike"
+   ],
+   "deOpts": [
+    "Pony (Frisur)",
+    "Fohlen"
+   ]
   },
   {
    "en": "pregnant",
@@ -784,7 +1657,16 @@
    "fake": "prägnant",
    "fakeEn": "concise, to the point",
    "lvl": 2,
-   "ex": "My aunt is [pregnant] with twins."
+   "ex": "My aunt is [pregnant] with twins.",
+   "opts": [
+    "concise",
+    "succinct",
+    "to the point"
+   ],
+   "deOpts": [
+    "prägnant",
+    "knapp"
+   ]
   },
   {
    "en": "probe",
@@ -792,7 +1674,16 @@
    "fake": "Probe",
    "fakeEn": "rehearsal; sample, test",
    "lvl": 3,
-   "ex": "The [probe] landed on Mars last year."
+   "ex": "The [probe] landed on Mars last year.",
+   "opts": [
+    "sample",
+    "rehearsal",
+    "test"
+   ],
+   "deOpts": [
+    "Probe",
+    "Prüfung"
+   ]
   },
   {
    "en": "promotion",
@@ -800,7 +1691,16 @@
    "fake": "Promotion",
    "fakeEn": "doctorate, PhD",
    "lvl": 3,
-   "ex": "She got a [promotion] and now leads the team."
+   "ex": "She got a [promotion] and now leads the team.",
+   "opts": [
+    "doctorate",
+    "PhD",
+    "degree"
+   ],
+   "deOpts": [
+    "Promotion, Doktortitel",
+    "Abschluss"
+   ]
   },
   {
    "en": "prospect",
@@ -808,7 +1708,16 @@
    "fake": "Prospekt",
    "fakeEn": "brochure, leaflet",
    "lvl": 2,
-   "ex": "The [prospect] of a holiday made us happy."
+   "ex": "The [prospect] of a holiday made us happy.",
+   "opts": [
+    "brochure",
+    "leaflet",
+    "catalogue"
+   ],
+   "deOpts": [
+    "Prospekt",
+    "Katalog"
+   ]
   },
   {
    "en": "provision",
@@ -816,7 +1725,16 @@
    "fake": "Provision",
    "fakeEn": "commission",
    "lvl": 3,
-   "ex": "The [provision] of free meals helps many families."
+   "ex": "The [provision] of free meals helps many families.",
+   "opts": [
+    "commission",
+    "fee",
+    "bonus"
+   ],
+   "deOpts": [
+    "Provision",
+    "Gebühr"
+   ]
   },
   {
    "en": "public viewing",
@@ -824,7 +1742,16 @@
    "fake": "Public Viewing",
    "fakeEn": "open-air screening",
    "lvl": 3,
-   "ex": "The [public viewing] of the late queen took place in Westminster Hall."
+   "ex": "The [public viewing] of the late queen took place in Westminster Hall.",
+   "opts": [
+    "open-air screening",
+    "public screening",
+    "street party"
+   ],
+   "deOpts": [
+    "Public Viewing",
+    "Straßenfest"
+   ]
   },
   {
    "en": "quark",
@@ -832,7 +1759,16 @@
    "fake": "Quark",
    "fakeEn": "curd cheese, quark",
    "lvl": 3,
-   "ex": "A [quark] is smaller than a proton."
+   "ex": "A [quark] is smaller than a proton.",
+   "opts": [
+    "curd cheese",
+    "cream cheese",
+    "yoghurt"
+   ],
+   "deOpts": [
+    "Quark",
+    "Joghurt"
+   ]
   },
   {
    "en": "rat",
@@ -840,7 +1776,16 @@
    "fake": "Rat",
    "fakeEn": "advice; council",
    "lvl": 1,
-   "ex": "There was a [rat] in the cellar!"
+   "ex": "There was a [rat] in the cellar!",
+   "opts": [
+    "advice",
+    "council",
+    "mouse"
+   ],
+   "deOpts": [
+    "Rat, Ratschlag",
+    "Maus"
+   ]
   },
   {
    "en": "rate",
@@ -848,7 +1793,16 @@
    "fake": "Rate",
    "fakeEn": "instalment",
    "lvl": 3,
-   "ex": "The unemployment [rate] has fallen."
+   "ex": "The unemployment [rate] has fallen.",
+   "opts": [
+    "instalment",
+    "payment",
+    "rent"
+   ],
+   "deOpts": [
+    "Ratenzahlung",
+    "Miete"
+   ]
   },
   {
    "en": "receipt",
@@ -856,7 +1810,16 @@
    "fake": "Rezept",
    "fakeEn": "recipe; prescription",
    "lvl": 2,
-   "ex": "Keep the [receipt] in case you want to return it."
+   "ex": "Keep the [receipt] in case you want to return it.",
+   "opts": [
+    "recipe",
+    "prescription",
+    "receiver"
+   ],
+   "deOpts": [
+    "Rezept",
+    "Empfänger"
+   ]
   },
   {
    "en": "rent",
@@ -864,7 +1827,16 @@
    "fake": "Rente",
    "fakeEn": "pension",
    "lvl": 2,
-   "ex": "The [rent] for our flat is very high."
+   "ex": "The [rent] for our flat is very high.",
+   "opts": [
+    "pension",
+    "retirement",
+    "loan"
+   ],
+   "deOpts": [
+    "Rente",
+    "Kredit"
+   ]
   },
   {
    "en": "rock",
@@ -872,7 +1844,16 @@
    "fake": "Rock",
    "fakeEn": "skirt",
    "lvl": 1,
-   "ex": "We sat on a big [rock] by the sea."
+   "ex": "We sat on a big [rock] by the sea.",
+   "opts": [
+    "skirt",
+    "dress",
+    "rug"
+   ],
+   "deOpts": [
+    "Rock (Kleidungsstück)",
+    "Kleid"
+   ]
   },
   {
    "en": "roman",
@@ -880,7 +1861,16 @@
    "fake": "Roman",
    "fakeEn": "novel",
    "lvl": 2,
-   "ex": "We visited an old [Roman] bath in England."
+   "ex": "We visited an old [Roman] bath in England.",
+   "opts": [
+    "novel",
+    "Romantic",
+    "romance"
+   ],
+   "deOpts": [
+    "Roman",
+    "romantisch"
+   ]
   },
   {
    "en": "sect",
@@ -888,7 +1878,16 @@
    "fake": "Sekt",
    "fakeEn": "sparkling wine",
    "lvl": 3,
-   "ex": "He left the [sect] and started a new life."
+   "ex": "He left the [sect] and started a new life.",
+   "opts": [
+    "sparkling wine",
+    "champagne",
+    "section"
+   ],
+   "deOpts": [
+    "Sekt",
+    "Sektion"
+   ]
   },
   {
    "en": "see",
@@ -896,7 +1895,16 @@
    "fake": "See",
    "fakeEn": "lake",
    "lvl": 1,
-   "ex": "Can you [see] the castle on the hill?"
+   "ex": "Can you [see] the castle on the hill?",
+   "opts": [
+    "lake",
+    "sea",
+    "look"
+   ],
+   "deOpts": [
+    "See",
+    "Meer"
+   ]
   },
   {
    "en": "sensible",
@@ -904,7 +1912,16 @@
    "fake": "sensibel",
    "fakeEn": "sensitive",
    "lvl": 2,
-   "ex": "Wearing a helmet is a [sensible] thing to do."
+   "ex": "Wearing a helmet is a [sensible] thing to do.",
+   "opts": [
+    "sensitive",
+    "sensual",
+    "sentimental"
+   ],
+   "deOpts": [
+    "sensibel",
+    "sentimental"
+   ]
   },
   {
    "en": "serious",
@@ -912,7 +1929,16 @@
    "fake": "seriös",
    "fakeEn": "respectable, reputable",
    "lvl": 3,
-   "ex": "Are you [serious]? That's amazing!"
+   "ex": "Are you [serious]? That's amazing!",
+   "opts": [
+    "respectable",
+    "reputable",
+    "serial"
+   ],
+   "deOpts": [
+    "seriös",
+    "seriell"
+   ]
   },
   {
    "en": "slip",
@@ -920,7 +1946,16 @@
    "fake": "Slip",
    "fakeEn": "pants, briefs",
    "lvl": 2,
-   "ex": "Be careful not to [slip] on the ice."
+   "ex": "Be careful not to [slip] on the ice.",
+   "opts": [
+    "briefs",
+    "pants",
+    "sleep"
+   ],
+   "deOpts": [
+    "Slip, Unterhose",
+    "schlafen"
+   ]
   },
   {
    "en": "smoking",
@@ -928,7 +1963,16 @@
    "fake": "Smoking",
    "fakeEn": "dinner jacket, tuxedo",
    "lvl": 2,
-   "ex": "[Smoking] is bad for your health."
+   "ex": "[Smoking] is bad for your health.",
+   "opts": [
+    "Dinner jackets",
+    "Tuxedos",
+    "Smiling"
+   ],
+   "deOpts": [
+    "Smoking (Anzug)",
+    "Rauch"
+   ]
   },
   {
    "en": "spare",
@@ -936,7 +1980,16 @@
    "fake": "sparen",
    "fakeEn": "save",
    "lvl": 2,
-   "ex": "Have you got a [spare] pen?"
+   "ex": "Have you got a [spare] pen?",
+   "opts": [
+    "saved",
+    "savings",
+    "sparing"
+   ],
+   "deOpts": [
+    "sparen",
+    "sparsam"
+   ]
   },
   {
    "en": "spend",
@@ -944,7 +1997,16 @@
    "fake": "spenden",
    "fakeEn": "donate",
    "lvl": 1,
-   "ex": "We [spend] every summer at the coast."
+   "ex": "We [spend] every summer at the coast.",
+   "opts": [
+    "donate",
+    "give",
+    "save"
+   ],
+   "deOpts": [
+    "spenden",
+    "sparen"
+   ]
   },
   {
    "en": "spleen",
@@ -952,7 +2014,16 @@
    "fake": "Spleen",
    "fakeEn": "quirk, obsession",
    "lvl": 3,
-   "ex": "The [spleen] is an organ near the stomach."
+   "ex": "The [spleen] is an organ near the stomach.",
+   "opts": [
+    "quirk",
+    "obsession",
+    "spin"
+   ],
+   "deOpts": [
+    "Spleen, Tick",
+    "Laune"
+   ]
   },
   {
    "en": "stark",
@@ -960,7 +2031,16 @@
    "fake": "stark",
    "fakeEn": "strong",
    "lvl": 3,
-   "ex": "There is a [stark] difference between the two cities."
+   "ex": "There is a [stark] difference between the two cities.",
+   "opts": [
+    "strong",
+    "stiff",
+    "starkly"
+   ],
+   "deOpts": [
+    "stark, kräftig",
+    "steif"
+   ]
   },
   {
    "en": "stern",
@@ -968,7 +2048,16 @@
    "fake": "Stern",
    "fakeEn": "star",
    "lvl": 1,
-   "ex": "Our new teacher is very [stern]."
+   "ex": "Our new teacher is very [stern].",
+   "opts": [
+    "star",
+    "stem",
+    "stormy"
+   ],
+   "deOpts": [
+    "Stern",
+    "Sturm"
+   ]
   },
   {
    "en": "still",
@@ -976,7 +2065,16 @@
    "fake": "still",
    "fakeEn": "quiet, silent",
    "lvl": 2,
-   "ex": "Are you [still] hungry?"
+   "ex": "Are you [still] hungry?",
+   "opts": [
+    "quiet",
+    "silent",
+    "calm"
+   ],
+   "deOpts": [
+    "still, leise",
+    "ruhig"
+   ]
   },
   {
    "en": "stock",
@@ -984,7 +2082,16 @@
    "fake": "Stock",
    "fakeEn": "stick; floor (Etage)",
    "lvl": 2,
-   "ex": "The shop has a big [stock] of games."
+   "ex": "The shop has a big [stock] of games.",
+   "opts": [
+    "stick",
+    "floor",
+    "stocking"
+   ],
+   "deOpts": [
+    "Stock (Stab)",
+    "Stockwerk"
+   ]
   },
   {
    "en": "stool",
@@ -992,7 +2099,16 @@
    "fake": "Stuhl",
    "fakeEn": "chair",
    "lvl": 1,
-   "ex": "The children sat on wooden [stools]."
+   "ex": "The children sat on wooden [stools].",
+   "opts": [
+    "chairs",
+    "stalls",
+    "stoves"
+   ],
+   "deOpts": [
+    "Stuhl",
+    "Stall"
+   ]
   },
   {
    "en": "stuff",
@@ -1000,7 +2116,16 @@
    "fake": "Stoff",
    "fakeEn": "fabric, material",
    "lvl": 2,
-   "ex": "There's a lot of [stuff] in my bag."
+   "ex": "There's a lot of [stuff] in my bag.",
+   "opts": [
+    "fabric",
+    "material",
+    "staff"
+   ],
+   "deOpts": [
+    "Stoff",
+    "Material"
+   ]
   },
   {
    "en": "sympathetic",
@@ -1008,7 +2133,16 @@
    "fake": "sympathisch",
    "fakeEn": "nice, likeable",
    "lvl": 2,
-   "ex": "My friend was very [sympathetic] when my cat died."
+   "ex": "My friend was very [sympathetic] when my cat died.",
+   "opts": [
+    "nice",
+    "likeable",
+    "pleasant"
+   ],
+   "deOpts": [
+    "sympathisch",
+    "angenehm"
+   ]
   },
   {
    "en": "tag",
@@ -1016,7 +2150,16 @@
    "fake": "Tag",
    "fakeEn": "day",
    "lvl": 1,
-   "ex": "Cut the price [tag] off your new T-shirt."
+   "ex": "Cut the price [tag] off your new T-shirt.",
+   "opts": [
+    "day",
+    "date",
+    "tack"
+   ],
+   "deOpts": [
+    "Tag",
+    "Datum"
+   ]
   },
   {
    "en": "taste",
@@ -1024,7 +2167,16 @@
    "fake": "Taste",
    "fakeEn": "key, button",
    "lvl": 2,
-   "ex": "This cake [tastes] delicious."
+   "ex": "This cake [tastes] delicious.",
+   "opts": [
+    "keys",
+    "buttons",
+    "tests"
+   ],
+   "deOpts": [
+    "Taste",
+    "testen"
+   ]
   },
   {
    "en": "technique",
@@ -1032,7 +2184,16 @@
    "fake": "Technik (Geräte)",
    "fakeEn": "technology",
    "lvl": 2,
-   "ex": "She has a great [technique] for learning words."
+   "ex": "She has a great [technique] for learning words.",
+   "opts": [
+    "technology",
+    "technical",
+    "technician"
+   ],
+   "deOpts": [
+    "Technik, Technologie",
+    "Techniker"
+   ]
   },
   {
    "en": "undertaker",
@@ -1040,7 +2201,16 @@
    "fake": "Unternehmer",
    "fakeEn": "entrepreneur, businessman, businesswoman",
    "lvl": 3,
-   "ex": "The [undertaker] organised the funeral."
+   "ex": "The [undertaker] organised the funeral.",
+   "opts": [
+    "entrepreneur",
+    "businessman",
+    "undertaking"
+   ],
+   "deOpts": [
+    "Unternehmer",
+    "Unternehmen"
+   ]
   },
   {
    "en": "wand",
@@ -1048,7 +2218,16 @@
    "fake": "Wand",
    "fakeEn": "wall",
    "lvl": 1,
-   "ex": "The wizard waved his [wand]."
+   "ex": "The wizard waved his [wand].",
+   "opts": [
+    "wall",
+    "wardrobe",
+    "wane"
+   ],
+   "deOpts": [
+    "Wand",
+    "Schrank"
+   ]
   },
   {
    "en": "warehouse",
@@ -1056,7 +2235,16 @@
    "fake": "Warenhaus",
    "fakeEn": "department store",
    "lvl": 3,
-   "ex": "The goods are stored in a huge [warehouse]."
+   "ex": "The goods are stored in a huge [warehouse].",
+   "opts": [
+    "department store",
+    "shopping centre",
+    "wardrobe"
+   ],
+   "deOpts": [
+    "Warenhaus, Kaufhaus",
+    "Kleiderschrank"
+   ]
   },
   {
    "en": "where",
@@ -1064,7 +2252,16 @@
    "fake": "wer",
    "fakeEn": "who",
    "lvl": 1,
-   "ex": "[Where] do you live?"
+   "ex": "[Where] do you live?",
+   "opts": [
+    "Who",
+    "When",
+    "Were"
+   ],
+   "deOpts": [
+    "wer",
+    "wann"
+   ]
   },
   {
    "en": "who",
@@ -1072,7 +2269,16 @@
    "fake": "wo",
    "fakeEn": "where",
    "lvl": 1,
-   "ex": "[Who] is your best friend?"
+   "ex": "[Who] is your best friend?",
+   "opts": [
+    "Where",
+    "Whose",
+    "Which"
+   ],
+   "deOpts": [
+    "wo",
+    "welcher"
+   ]
   },
   {
    "en": "will",
@@ -1080,7 +2286,16 @@
    "fake": "will (wollen)",
    "fakeEn": "want",
    "lvl": 1,
-   "ex": "It [will] rain tomorrow."
+   "ex": "It [will] rain tomorrow.",
+   "opts": [
+    "wants to",
+    "would",
+    "well"
+   ],
+   "deOpts": [
+    "will, wollen",
+    "würde"
+   ]
   },
   {
    "en": "wink",
@@ -1088,7 +2303,16 @@
    "fake": "winken",
    "fakeEn": "wave",
    "lvl": 2,
-   "ex": "He [winked] at me to show it was a joke."
+   "ex": "He [winked] at me to show it was a joke.",
+   "opts": [
+    "waved",
+    "winced",
+    "wandered"
+   ],
+   "deOpts": [
+    "winken",
+    "zucken"
+   ]
   },
   {
    "en": "wonder",
@@ -1096,7 +2320,16 @@
    "fake": "sich wundern",
    "fakeEn": "be surprised",
    "lvl": 2,
-   "ex": "I [wonder] where my keys are."
+   "ex": "I [wonder] where my keys are.",
+   "opts": [
+    "am surprised",
+    "wander",
+    "wonderful"
+   ],
+   "deOpts": [
+    "sich wundern",
+    "wandern"
+   ]
   }
  ],
  "schein": [
@@ -1109,7 +2342,12 @@
     "phone"
    ],
    "lvl": 1,
-   "ex": "Can I borrow your [mobile phone]?"
+   "ex": "Can I borrow your [mobile phone]?",
+   "opts": [
+    "handy",
+    "hand phone",
+    "telephone box"
+   ]
   },
   {
    "de": "Beamer",
@@ -1117,7 +2355,12 @@
     "projector"
    ],
    "lvl": 1,
-   "ex": "The teacher switched on the [projector]."
+   "ex": "The teacher switched on the [projector].",
+   "opts": [
+    "beamer",
+    "flashlight",
+    "screen"
+   ]
   },
   {
    "de": "Oldtimer",
@@ -1126,7 +2369,12 @@
     "classic car"
    ],
    "lvl": 2,
-   "ex": "He drives a beautiful [vintage car] from 1965."
+   "ex": "He drives a beautiful [vintage car] from 1965.",
+   "opts": [
+    "oldtimer",
+    "antique",
+    "old wagon"
+   ]
   },
   {
    "de": "Smoking",
@@ -1135,7 +2383,12 @@
     "tuxedo"
    ],
    "lvl": 2,
-   "ex": "He wore a [dinner jacket] to the ball."
+   "ex": "He wore a [dinner jacket] to the ball.",
+   "opts": [
+    "smoking",
+    "tailcoat",
+    "tracksuit"
+   ]
   },
   {
    "de": "Public Viewing",
@@ -1144,7 +2397,12 @@
     "public screening"
    ],
    "lvl": 2,
-   "ex": "Thousands watched the final at an [open-air screening]."
+   "ex": "Thousands watched the final at an [open-air screening].",
+   "opts": [
+    "public viewing",
+    "fan mile",
+    "public hearing"
+   ]
   },
   {
    "de": "Homeoffice",
@@ -1153,7 +2411,12 @@
     "remote work"
    ],
    "lvl": 2,
-   "ex": "Mum is [working from home] today."
+   "ex": "Mum is [working from home] today.",
+   "opts": [
+    "home office",
+    "homework",
+    "housework"
+   ]
   },
   {
    "de": "Basecap",
@@ -1162,7 +2425,12 @@
     "cap"
    ],
    "lvl": 1,
-   "ex": "He always wears a [baseball cap]."
+   "ex": "He always wears a [baseball cap].",
+   "opts": [
+    "base cap",
+    "beanie",
+    "helmet"
+   ]
   },
   {
    "de": "Shooting",
@@ -1170,7 +2438,12 @@
     "photo shoot"
    ],
    "lvl": 2,
-   "ex": "The model had a [photo shoot] in Paris."
+   "ex": "The model had a [photo shoot] in Paris.",
+   "opts": [
+    "shooting",
+    "shoot-out",
+    "photo finish"
+   ]
   },
   {
    "de": "Wellness",
@@ -1178,7 +2451,12 @@
     "spa"
    ],
    "lvl": 2,
-   "ex": "We spent the weekend at a [spa]."
+   "ex": "We spent the weekend at a [spa].",
+   "opts": [
+    "wellness",
+    "wellbeing",
+    "fitness"
+   ]
   },
   {
    "de": "Showmaster",
@@ -1187,7 +2465,12 @@
     "presenter"
    ],
    "lvl": 2,
-   "ex": "The [host] of the quiz show was very funny."
+   "ex": "The [host] of the quiz show was very funny.",
+   "opts": [
+    "showmaster",
+    "show-off",
+    "stage manager"
+   ]
   },
   {
    "de": "Talkmaster",
@@ -1195,7 +2478,12 @@
     "talk show host"
    ],
    "lvl": 3,
-   "ex": "The [talk show host] asked difficult questions."
+   "ex": "The [talk show host] asked difficult questions.",
+   "opts": [
+    "talkmaster",
+    "talker",
+    "chat master"
+   ]
   },
   {
    "de": "Castingshow",
@@ -1203,7 +2491,12 @@
     "talent show"
    ],
    "lvl": 2,
-   "ex": "She won a [talent show] on TV."
+   "ex": "She won a [talent show] on TV.",
+   "opts": [
+    "casting show",
+    "cast party",
+    "audition room"
+   ]
   },
   {
    "de": "Dressman",
@@ -1211,7 +2504,12 @@
     "male model"
    ],
    "lvl": 3,
-   "ex": "He works as a [male model]."
+   "ex": "He works as a [male model].",
+   "opts": [
+    "dressman",
+    "dresser",
+    "tailor"
+   ]
   },
   {
    "de": "Peeling",
@@ -1220,7 +2518,12 @@
     "exfoliation"
    ],
    "lvl": 3,
-   "ex": "This [face scrub] smells of lemons."
+   "ex": "This [face scrub] smells of lemons.",
+   "opts": [
+    "peeling",
+    "peeler",
+    "face cream"
+   ]
   },
   {
    "de": "Bodybag",
@@ -1229,7 +2532,12 @@
     "shoulder bag"
    ],
    "lvl": 3,
-   "ex": "He carries his laptop in a [messenger bag]."
+   "ex": "He carries his laptop in a [messenger bag].",
+   "opts": [
+    "body bag",
+    "handbag",
+    "sleeping bag"
+   ]
   },
   {
    "de": "Pullunder",
@@ -1239,7 +2547,12 @@
     "tank top"
    ],
    "lvl": 3,
-   "ex": "Grandpa wore a woolly [sleeveless jumper]."
+   "ex": "Grandpa wore a woolly [sleeveless jumper].",
+   "opts": [
+    "pullunder",
+    "pullover",
+    "cardigan"
+   ]
   },
   {
    "de": "Mailbox",
@@ -1247,7 +2560,12 @@
     "voicemail"
    ],
    "lvl": 2,
-   "ex": "I left a message on your [voicemail]."
+   "ex": "I left a message on your [voicemail].",
+   "opts": [
+    "mailbox",
+    "inbox",
+    "letterbox"
+   ]
   },
   {
    "de": "Partnerlook",
@@ -1255,7 +2573,12 @@
     "matching outfits"
    ],
    "lvl": 3,
-   "ex": "The couple were wearing [matching outfits]."
+   "ex": "The couple were wearing [matching outfits].",
+   "opts": [
+    "partner look",
+    "uniform",
+    "couple style"
+   ]
   },
   {
    "de": "Hometrainer",
@@ -1263,7 +2586,12 @@
     "exercise bike"
    ],
    "lvl": 2,
-   "ex": "My dad uses an [exercise bike] every morning."
+   "ex": "My dad uses an [exercise bike] every morning.",
+   "opts": [
+    "home trainer",
+    "personal trainer",
+    "treadmill"
+   ]
   },
   {
    "de": "Last-Minute-Reise",
@@ -1272,7 +2600,12 @@
     "last-minute trip"
    ],
    "lvl": 3,
-   "ex": "We booked a [last-minute holiday] to Greece."
+   "ex": "We booked a [last-minute holiday] to Greece.",
+   "opts": [
+    "last-minute journey",
+    "late trip",
+    "short break"
+   ]
   },
   {
    "de": "Happy End",
@@ -1280,7 +2613,12 @@
     "happy ending"
    ],
    "lvl": 1,
-   "ex": "The film has a [happy ending]."
+   "ex": "The film has a [happy ending].",
+   "opts": [
+    "happy end",
+    "good end",
+    "final happiness"
+   ]
   },
   {
    "de": "Fitnessstudio",
@@ -1289,7 +2627,12 @@
     "fitness centre"
    ],
    "lvl": 1,
-   "ex": "I go to the [gym] three times a week."
+   "ex": "I go to the [gym] three times a week.",
+   "opts": [
+    "fitness studio",
+    "studio",
+    "sports hall"
+   ]
   },
   {
    "de": "Notebook",
@@ -1297,7 +2640,12 @@
     "laptop"
    ],
    "lvl": 1,
-   "ex": "I do my homework on my [laptop]."
+   "ex": "I do my homework on my [laptop].",
+   "opts": [
+    "notebook",
+    "exercise book",
+    "tablet"
+   ]
   },
   {
    "de": "Kicker",
@@ -1306,7 +2654,12 @@
     "foosball"
    ],
    "lvl": 1,
-   "ex": "We play [table football] in the youth club."
+   "ex": "We play [table football] in the youth club.",
+   "opts": [
+    "kicker",
+    "table tennis",
+    "pinball"
+   ]
   },
   {
    "de": "Body",
@@ -1314,7 +2667,12 @@
     "bodysuit"
    ],
    "lvl": 2,
-   "ex": "The baby is wearing a white [bodysuit]."
+   "ex": "The baby is wearing a white [bodysuit].",
+   "opts": [
+    "body",
+    "vest",
+    "jumper"
+   ]
   },
   {
    "de": "Tramper",
@@ -1322,7 +2680,12 @@
     "hitchhiker"
    ],
    "lvl": 2,
-   "ex": "We picked up a [hitchhiker] on the way to Bath."
+   "ex": "We picked up a [hitchhiker] on the way to Bath.",
+   "opts": [
+    "tramper",
+    "tramp",
+    "backpacker"
+   ]
   },
   {
    "de": "Beautycase",
@@ -1331,7 +2694,12 @@
     "vanity case"
    ],
    "lvl": 2,
-   "ex": "I packed my toothbrush in my [toiletry bag]."
+   "ex": "I packed my toothbrush in my [toiletry bag].",
+   "opts": [
+    "beauty case",
+    "make-up box",
+    "suitcase"
+   ]
   },
   {
    "de": "Backshop",
@@ -1339,7 +2707,12 @@
     "bakery"
    ],
    "lvl": 2,
-   "ex": "I bought rolls at the [bakery] near the station."
+   "ex": "I bought rolls at the [bakery] near the station.",
+   "opts": [
+    "back shop",
+    "backery",
+    "butcher's"
+   ]
   },
   {
    "de": "Messie",
@@ -1347,7 +2720,12 @@
     "hoarder"
    ],
    "lvl": 3,
-   "ex": "Her neighbour is a [hoarder] – his flat is full of old newspapers."
+   "ex": "Her neighbour is a [hoarder] – his flat is full of old newspapers.",
+   "opts": [
+    "messie",
+    "messer",
+    "collector"
+   ]
   },
   {
    "de": "Streetworker",
@@ -1356,7 +2734,12 @@
     "youth worker"
    ],
    "lvl": 3,
-   "ex": "An [outreach worker] talks to homeless teenagers."
+   "ex": "An [outreach worker] talks to homeless teenagers.",
+   "opts": [
+    "street worker",
+    "street sweeper",
+    "road worker"
+   ]
   }
  ]
 }
