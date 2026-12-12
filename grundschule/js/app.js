@@ -63,6 +63,7 @@ const passtKlasse = t => !Z.klassen.size || t.klassen.some(k => Z.klassen.has(k)
 function zaehler() {
   $("#merkZahl").textContent = Z.merk.length || "";
   $("#blattZahl").textContent = Z.blatt.length || "";
+  $("#menuePunkt").hidden = !(Z.merk.length || Z.blatt.length);
 }
 
 /* ---------- Laden ---------- */
@@ -578,6 +579,12 @@ function binden() {
   $("#kMerk").onclick = () => location.hash = "#/merkliste";
   $("#kBlatt").onclick = () => location.hash = "#/arbeitsblatt";
   $("#kGalerie").onclick = () => location.hash = "#/galerie";
+  const menue = $("#gsMenue"), menueKnopf = $("#kMenue");
+  const menueZu = () => { menue.hidden = true; menueKnopf.setAttribute("aria-expanded", "false"); };
+  menueKnopf.onclick = e => { e.stopPropagation(); menue.hidden = !menue.hidden; menueKnopf.setAttribute("aria-expanded", String(!menue.hidden)); };
+  menue.addEventListener("click", e => { if (e.target.closest("button")) menueZu(); });
+  document.addEventListener("pointerdown", e => { if (!menue.hidden && !e.target.closest("#gsMenue, #kMenue")) menueZu(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !menue.hidden) { e.stopImmediatePropagation(); menueZu(); } }, true);
   $("#kSuche").onclick = sucheAuf;
   $("#kInfo").onclick = infoAuf;
   $("#suchEingabe").oninput = e => suchen(e.target.value);

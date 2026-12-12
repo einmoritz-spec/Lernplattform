@@ -26,7 +26,7 @@ img{max-width:100%}
 /* ---------- Kopfzeile ---------- */
 #kopf{position:sticky;top:0;z-index:50;background:var(--papier);transition:transform .25s,background .25s}
 body.kopf-weg #kopf{transform:translateY(-100%)}
-.kopf-zeile{height:var(--kopf);display:flex;align-items:center;gap:28px;padding:0 24px}
+.kopf-zeile{position:relative;height:var(--kopf);display:flex;align-items:center;gap:28px;padding:0 24px}
 .logo-wahl{position:relative;display:flex;align-items:center;gap:2px;flex:none}
 .logo svg{width:30px;height:30px}
 .logo span{color:var(--tinte)}
@@ -48,6 +48,14 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 .knoepfe svg{width:21px;height:21px}
 .zaehler{position:absolute;top:3px;right:2px;min-width:16px;height:16px;border-radius:8px;background:var(--akzent);color:#fff;font-size:10px;font-weight:800;line-height:16px;padding:0 4px}
 .zaehler:empty{display:none}
+.knoepfe{position:relative}
+.menue-punkt{position:absolute;top:8px;right:8px;width:7px;height:7px;border-radius:50%;background:var(--akzent)}
+.gs-menue{position:absolute;top:calc(100% - 4px);right:20px;z-index:70;min-width:220px;padding:6px;background:var(--karte);border:1px solid var(--linie);border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.14)}
+.gs-menue[hidden]{display:none}
+.gs-menue-eintrag{display:flex;align-items:center;gap:11px;width:100%;height:42px;padding:0 12px;border-radius:10px;font-weight:700;font-size:15px;color:var(--tinte);text-align:left}
+.gs-menue-eintrag:hover{background:var(--flaeche)}
+.gs-menue-eintrag svg{width:19px;height:19px;color:var(--grau)}
+.gs-menue-eintrag .zaehler{position:static;margin-left:auto}
 [data-tip]::after{content:attr(data-tip);position:absolute;top:calc(100% + 4px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:11px;color:var(--grau);background:rgba(250,248,244,.92);padding:1px 6px;border-radius:5px;opacity:0;pointer-events:none;transition:opacity .15s .3s}
 [data-tip]:hover::after{opacity:1}
 
