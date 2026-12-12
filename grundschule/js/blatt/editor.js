@@ -164,7 +164,7 @@ function zeichne() {
   box.style.setProperty("--k", k);
   const pct = (v, g) => (v / g * 100) + "%";
   box.innerHTML = L.seiten.map(p => `<div class="ab-seite" data-seite="${p.nr}" style="width:${L.W * k}px;height:${L.H * k}px">${seiteSvg(L, p, doc, { id: "e" })}
-    <div class="ab-treffer">${p.nr === 0 && L.kopf.h ? `<div class="ab-bs ab-kopfwahl ${wahl === "#kopf" ? "gewaehlt" : ""}" data-kopf="1" style="left:${pct(L.m, L.W)};top:${pct(L.m, L.H)};width:${pct(L.cw, L.W)};height:${pct(L.kopf.h + .5, L.H)}">${wahl === "#kopf" && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">Kopf</span><button data-k="hoch" data-tip="Linie höher (↑)">${IC.hoch}</button><button data-k="runter" data-tip="Linie tiefer (↓)">${IC.runter}</button><button data-k="linie" data-tip="${doc.s.kopfLinie === false ? "Linie zeigen" : "Linie entfernen (Entf)"}">${doc.s.kopfLinie === false ? IC.plus : IC.muell}</button></div>` : ""}</div>` : ""}${p.stuecke.map(st => {
+    ${lochMarken(p)}<div class="ab-treffer">${p.nr === 0 && L.kopf.h ? `<div class="ab-bs ab-kopfwahl ${wahl === "#kopf" ? "gewaehlt" : ""}" data-kopf="1" style="left:${pct(L.m + p.dx, L.W)};top:${pct(L.m + p.dy, L.H)};width:${pct(L.cw, L.W)};height:${pct(L.kopf.h + .5, L.H)}">${wahl === "#kopf" && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">Kopf</span><button data-k="hoch" data-tip="Linie höher (↑)">${IC.hoch}</button><button data-k="runter" data-tip="Linie tiefer (↓)">${IC.runter}</button><button data-k="linie" data-tip="${doc.s.kopfLinie === false ? "Linie zeigen" : "Linie entfernen (Entf)"}">${doc.s.kopfLinie === false ? IC.plus : IC.muell}</button></div>` : ""}</div>` : ""}${p.stuecke.map(st => {
       const def = B[st.b.typ];
       const h = st.umbruch ? 0 : Math.max(st.h, 4);
       return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""}" data-id="${st.b.id}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
@@ -179,6 +179,14 @@ function zeichne() {
   inlinePos();
 }
 
+/* Lochung und Heftrand nur am Bildschirm andeuten (DIN ISO 838: Lochmitte 12 mm vom Rand, 80 mm Abstand) */
+function lochMarken(p) {
+  if (!p.heftSeite || geteilt) return "";
+  const pct = (v, g) => (v / g * 100) + "%", senk = p.heftSeite === "links" || p.heftSeite === "rechts", r = 2.75;
+  const loecher = [-40, 40].map(o => senk ? [p.heftSeite === "links" ? 12 : L.W - 12, L.H / 2 + o] : [L.W / 2 + o, p.heftSeite === "oben" ? 12 : L.H - 12]);
+  const rand = senk ? `left:${pct(p.heftSeite === "links" ? 0 : L.W - L.heftMass, L.W)};top:0;width:${pct(L.heftMass, L.W)};height:100%` : `top:${pct(p.heftSeite === "oben" ? 0 : L.H - L.heftMass, L.H)};left:0;height:${pct(L.heftMass, L.H)};width:100%`;
+  return `<div class="ab-heftrand ${p.heftSeite}" style="${rand}"></div>` + loecher.map(([x, y]) => `<div class="ab-loch" style="left:${pct(x - r, L.W)};top:${pct(y - r, L.H)};width:${pct(2 * r, L.W)};height:${pct(2 * r, L.H)}"></div>`).join("");
+}
 const zonenHtml = st => (st.r.zonen || []).map((z, i) => {
   const y0 = Math.max(z.y, st.off), y1 = Math.min(z.y + z.h, st.off + st.h);
   if (!(y1 > y0)) return "";
@@ -274,7 +282,7 @@ function zielBei(cx, cy) {
     }
     const letzte = bs[bs.length - 1];
     if (letzte) { const er = letzte.getBoundingClientRect(); best = { seite: s, index: idx(letzte.dataset.id) + 1, y: er.bottom - r.top + 2 }; }
-    else best = { seite: s, index: doc.bs.length, y: (L.m + (s.dataset.seite === "0" && L.kopf.h ? L.kopf.h + 5 : 0)) * k };
+    else best = { seite: s, index: doc.bs.length, y: (L.m + (L.seiten[+s.dataset.seite]?.dy || 0) + (s.dataset.seite === "0" && L.kopf.h ? L.kopf.h + 5 : 0)) * k };
     // nach dem letzten Baustein dieser Seite, falls auf der nächsten Seite noch etwas folgt
     const naechste = seiten[seiten.indexOf(s) + 1];
     if (naechste) { const n = $$(".ab-bs", naechste).find(el => !el.classList.contains("fortsetzung")); if (n) best.index = idx(n.dataset.id); }
@@ -335,6 +343,10 @@ function zeigeEig() {
       { t: "lin", k: "lin", l: "Lineatur", ohneBlatt: true },
       { t: "wahl", k: "format", l: "Format", o: [["hoch", "Hochformat"], ["quer", "Querformat"]] },
       { t: "zahl", k: "rand", l: "Rand (mm)", min: 6, max: 30 },
+      { t: "an", k: "loch", l: "Lochrand zum Abheften" },
+      { t: "wahl", k: "lochSeite", l: "Lochung", o: [["links", "Links"], ["oben", "Oben"]], std: "links", wenn: s => s.loch },
+      { t: "zahl", k: "heft", l: "Lochrand (mm)", min: 18, max: 40, std: 25, wenn: s => s.loch },
+      { t: "an", k: "duplex", l: "Beidseitig drucken", wenn: s => s.loch },
       { t: "an", k: "nummern", l: "Aufgaben nummerieren" },
       { t: "an", k: "seitenzahl", l: "Seitenzahlen" },
       { t: "knopf", a: "blattWeg", l: "Blatt löschen", gefahr: true },
@@ -381,10 +393,10 @@ function felder(liste, d, ziel) {
       case "text": return `<div class="ab-f">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} value="${esc(wert ?? "")}"></div>`;
       case "lang": if (f.rich) return `<div class="ab-f">${lab}${richFeld(f.k, wert, f.zeilen || 4, f.gen)}</div>`;
         return `<div class="ab-f">${lab}<textarea id="${id}" data-k="${f.k}" rows="${f.zeilen || 4}" ${f.gen ? "data-gen" : ""}>${esc(wert ?? "")}</textarea></div>`;
-      case "zahl": return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${wert ?? f.min ?? ""}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
+      case "zahl": return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${wert ?? f.std ?? f.min ?? ""}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
       case "an": return `<label class="ab-f ab-schalter"><input type="checkbox" data-k="${f.k}" ${f.gen ? "data-gen" : ""} ${(f.standard ? wert !== false : wert) ? "checked" : ""}><span></span>${esc(f.l)}</label>`;
       case "wahl":
-        if (f.o.length <= SEG_MAX && f.o.every(o => o[1].length < 14)) return `<div class="ab-f">${lab}<div class="ab-seg" data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n]) => `<button data-v="${esc(v)}" class="${String(wert) === String(v) ? "an" : ""}">${esc(n)}</button>`).join("")}</div></div>`;
+        if (f.o.length <= SEG_MAX && f.o.every(o => o[1].length < 14)) return `<div class="ab-f">${lab}<div class="ab-seg" data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n]) => `<button data-v="${esc(v)}" class="${String(wert ?? f.std) === String(v) ? "an" : ""}">${esc(n)}</button>`).join("")}</div></div>`;
         return `<div class="ab-f">${lab}<select id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n]) => `<option value="${esc(v)}" ${String(wert) === String(v) ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></div>`;
       case "mehr": return `<div class="ab-f">${lab}<div class="ab-seg mehr" data-mehr="${f.k}">${f.o.map(([v, n]) => `<button data-v="${v}" class="${d[f.k]?.[v] ? "an" : ""}">${n}</button>`).join("")}</div></div>`;
       case "lin": {
@@ -620,6 +632,7 @@ function bindeFelder(box, d, istBaustein) {
     if (a === "kopie") dupliziere(d.id);
     else if (a === "weg") entferne(d.id);
     else if (a === "wuerfel") { merken(); def.gen(d); geaendert(true); }
+    else if (a === "suchselRi") { merken(); d.ri = [...bt.dataset.v]; def.gen(d); geaendert(true); }
     else if (a === "suchselGroesse") { merken(); d.groesse = +bt.dataset.v; def.gen(d); geaendert(true); }
     else if (a === "hochladen") { const r = await bildHochladen(); if (r) { merken(); Object.assign(d, r); geaendert(true); } }
     else if (a === "galerie") galerie(r => { merken(); Object.assign(d, r); geaendert(true); });

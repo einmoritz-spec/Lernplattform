@@ -239,3 +239,20 @@ body.ab-zieht-hoehe,body.ab-zieht-hoehe *{cursor:ns-resize!important;user-select
 .ab-linpop .ab-lin button:hover{background:none}
 .ab-linpop{position:fixed;z-index:120;width:300px;padding:10px;background:var(--karte);border:1px solid var(--linie);border-radius:12px;box-shadow:0 10px 34px rgba(0,0,0,.16)}
 .ab-bs-warn{position:absolute;left:1.5mm;bottom:-11px;z-index:3;padding:2px 8px;border-radius:6px;background:#c0392b;color:#fff;font-size:11.5px;font-weight:800;white-space:nowrap;pointer-events:none;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.ab-kompass-reihe{display:flex;gap:12px;align-items:center}
+.ab-kompass{display:grid;grid-template-columns:repeat(3,30px);grid-auto-rows:30px;gap:3px;padding:4px;background:var(--flaeche);border-radius:10px}
+.ab-kompass button{position:relative;border-radius:7px;font-size:16px;font-weight:700;color:var(--hell);line-height:1}
+.ab-kompass button:hover{color:var(--tinte);background:rgba(255,255,255,.6)}
+.ab-kompass button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.ab-kompass span{display:grid;place-items:center;font:800 14px Andika,sans-serif;color:var(--tinte);background:#fff;border:1px dashed var(--linie);border-radius:7px}
+.ab-kompass-schnell{display:flex;flex-direction:column;gap:3px;flex:1}
+.ab-kompass-schnell button{padding:4px 9px;border-radius:7px;font-size:12px;font-weight:700;color:var(--grau);text-align:left;background:var(--flaeche)}
+.ab-kompass-schnell button:hover{color:var(--tinte)}
+.ab-kompass-schnell button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.ab-heftrand{position:absolute;pointer-events:none;background:repeating-linear-gradient(135deg,rgba(45,108,223,.045) 0 6px,transparent 6px 12px)}
+.ab-heftrand.links{border-right:1px dashed rgba(45,108,223,.3)}
+.ab-heftrand.rechts{border-left:1px dashed rgba(45,108,223,.3)}
+.ab-heftrand.oben{border-bottom:1px dashed rgba(45,108,223,.3)}
+.ab-heftrand.unten{border-top:1px dashed rgba(45,108,223,.3)}
+.ab-loch{position:absolute;pointer-events:none;border-radius:50%;border:1.5px dashed rgba(45,108,223,.45);box-sizing:border-box}
+@media print{.ab-heftrand,.ab-loch{display:none}}

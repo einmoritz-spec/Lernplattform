@@ -109,7 +109,7 @@ async function svgPng(inhalt, w, h) {
 AB.exportWord = async (doc, art) => {
   await lade(lib("gemeinsam/lib/docx.iife.js"));
   const D = window.docx;
-  const s = doc.s, quer = s.format === "quer", Wp = quer ? 297 : 210, Hp = quer ? 210 : 297, m = s.rand ?? 14, cw = Wp - 2 * m;
+  const s = doc.s, quer = s.format === "quer", Wp = quer ? 297 : 210, Hp = quer ? 210 : 297, m = s.rand ?? 14, heft = s.loch ? Math.max(0, (s.heft ?? 25) - m) : 0, heftOben = s.lochSeite === "oben", cw = Wp - 2 * m - (heftOben ? 0 : heft);
   const TW = mm => Math.round(mm * 56.6929), PX = mm => Math.round(mm / 25.4 * 96), EMU = mm => Math.round(mm * 36000);
   const hex = f => (f || FARBE.tinte).replace("#", "").toUpperCase();
 
@@ -274,7 +274,7 @@ AB.exportWord = async (doc, art) => {
     }
     if (freiVor.has("_ende")) kinder.push(await freiAbsatz(freiVor.get("_ende")));
     return {
-      properties: { page: { size: { width: TW(210), height: TW(297), orientation: quer ? D.PageOrientation.LANDSCAPE : D.PageOrientation.PORTRAIT }, margin: { top: TW(m), bottom: TW(m), left: TW(m), right: TW(m) } } },
+      properties: { page: { size: { width: TW(210), height: TW(297), orientation: quer ? D.PageOrientation.LANDSCAPE : D.PageOrientation.PORTRAIT }, margin: { top: TW(m), bottom: TW(m), left: TW(m), right: TW(m), gutter: TW(heft) } } },
       children: kinder,
     };
   }
@@ -287,6 +287,16 @@ AB.exportWord = async (doc, art) => {
     styles: { default: { document: { run: { font: WORD_FONT[AB.FAM[s.schrift]] || "Grundschrift", size: Math.round((s.groesse || 15) * 2) } } } },
     sections: abschnitte,
   });
+  // Lochrand: Bundsteg oben bzw. beim beidseitigen Druck gespiegelte Ränder (Bundsteg innen)
+  try {
+    const root = dokument.settings?.root;
+    if (root && heft && (s.duplex || heftOben)) {
+      const nach = n => { const i = root.findIndex(e => e?.rootKey === n); return i; };
+      let i = Math.max(nach("w:displayBackgroundShape"), nach("w:embedTrueTypeFonts"), nach("w:saveSubsetFonts"));
+      if (s.duplex && !heftOben) root.splice(++i, 0, new D.OnOffElement("w:mirrorMargins", true));
+      if (heftOben) root.splice(++i, 0, new D.OnOffElement("w:gutterAtTop", true));
+    }
+  } catch (e) { console.warn("Word-Einstellungen", e); }
   return D.Packer.toBlob(dokument);
 };
 })();
