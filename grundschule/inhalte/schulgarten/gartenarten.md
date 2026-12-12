@@ -12,13 +12,19 @@ schlagworte: Gartenarten, Kleingarten, Schrebergarten, Gemeinschaftsgarten, Baue
 Ein **Garten** ist ein eingegrenztes Stück Land, das Menschen bewusst gestalten und pflegen. Damit unterscheidet er sich von der „wilden“ Natur: Der Garten ist ein **Kulturökosystem** – Pflanzen, Tiere und Boden wirken zusammen, aber der Mensch lenkt.
 
 ### Funktionen von Gärten
-- **Nutzgarten:** Ertrag – Gemüse, Obst, Kräuter
-- **Ziergarten:** Schönheit – Blumen, Rasen, Gehölze
-- **Lebensraum:** Insekten, Vögel, Igel, Kröten
+Gärten erfüllen viele Aufgaben:
+- **Nahrung:** Gemüse, Obst, Kräuter
 - **Erholungsraum:** Spielen, Ausruhen, Feiern
+- **Lebensraum:** Insekten, Vögel, Igel, Kröten
 - **Lernort:** Schulgarten, Lehrgarten
+- **Stadtklima:** Schatten, Verdunstung, Wasseraufnahme
+- **Gemeinschaft:** gemeinsam gärtnern, Nachbarschaft
 
-### Gartenarten
+Versiegelte Flächen und **Schottergärten** erwärmen sich stärker und bieten wenig Lebensraum.
+
+### Gärten im Vergleich
+Kinder vergleichen **Nutzgarten** (Gemüse, Obst, Kräuter), **Ziergarten** (Blumen, Rasen), **Naturgarten** (heimische Wildpflanzen, wenig Eingriffe), **Hausgarten**, **Kleingarten**, **Schulgarten**, **Gemeinschaftsgarten** (Urban Gardening), **Dachgarten, Balkon, Fensterbank**, **Botanischer Garten**, **Park und Schlossgarten**.
+
 | Gartenart | Merkmal |
 |---|---|
 | Hausgarten | gehört zum Wohnhaus |
@@ -26,22 +32,16 @@ Ein **Garten** ist ein eingegrenztes Stück Land, das Menschen bewusst gestalten
 | Bauerngarten | Gemüse, Kräuter und Blumen gemischt, oft mit Wegekreuz |
 | Gemeinschaftsgarten | viele Menschen gärtnern gemeinsam, oft in der Stadt |
 | Park | öffentlicher Garten zur Erholung |
-| Klostergarten | Heil- und Küchenkräuter, früher wichtig für die Medizin |
+| Klostergarten | Heil- und Küchenkräuter |
 
-### Geschichte
-Vor etwa 12 000 Jahren begannen Menschen, Pflanzen gezielt anzubauen statt nur zu sammeln – der Beginn von **Ackerbau** und Gärten. Im Mittelalter pflegten **Klöster** Kräuter- und Heilpflanzengärten. Kartoffel, Tomate und Mais kamen erst nach 1500 aus Amerika nach Europa. Die **Kleingartenbewegung** entstand im 19. Jahrhundert: Arbeiterfamilien in den Städten bekamen Land zum Gemüseanbau. Leipzig gilt als Ursprungsort der „Schrebergärten“.
-
-### Gärten im Vergleich
-Kinder vergleichen **Nutzgarten** (Gemüse, Obst, Kräuter), **Ziergarten** (Blumen, Rasen), **Naturgarten** (heimische Wildpflanzen, wenig Eingriffe), **Kleingarten** (Parzelle mit Laube), **Schulgarten**, **Gemeinschaftsgarten** (Urban Gardening), **Dachgarten, Balkon, Fensterbank**, **Botanischer Garten**, **Park und Schlossgarten**.
-
-### Gärten und ihre Vorteile
-Gärten liefern **Nahrung**, **Erholung**, **Lebensraum für Tiere**, verbessern das **Stadtklima** (Schatten, Verdunstung, Wasseraufnahme) und fördern **Gemeinschaft**. Versiegelte Flächen und **Schottergärten** erwärmen sich stärker und bieten wenig Lebensraum.
+Untersuchungsfragen: Wie viele Pflanzenarten? Wie viel versiegelte Fläche? Welche Tiere kommen vor? Wer nutzt den Garten?
 
 ### Gartengeschichte
-Von den **Klostergärten** im Mittelalter über **Bauerngärten** und **Barockgärten** (Symmetrie) bis zu **Landschaftsgärten** (natürliche Wirkung). Regionale Beispiele: **Gartenreich Dessau-Wörlitz** (Sachsen-Anhalt), **Schlossgärten Weimar und Gotha** (Thüringen), **Bergpark Wilhelmshöhe Kassel** (Hessen). Kleingärten entstanden im 19. Jahrhundert als **Schrebergärten** (nach Dr. Schreber, Leipzig).
+Vor etwa 12 000 Jahren begannen Menschen, Pflanzen gezielt anzubauen statt nur zu sammeln – der Beginn von **Ackerbau** und Gärten. Im Mittelalter pflegten **Klöster** Kräuter- und Heilpflanzengärten, die für die Medizin wichtig waren. Es folgten **Bauerngärten**, **Barockgärten** (Symmetrie) und **Landschaftsgärten** (natürliche Wirkung). Kartoffel, Tomate und Mais kamen erst nach 1500 aus Amerika nach Europa.
 
-### Gartentypen im Vergleich
-Kinder untersuchen: Wie viele Pflanzenarten? Wie viel versiegelte Fläche? Welche Tiere kommen vor? Wer nutzt den Garten?
+Regionale Beispiele: **Gartenreich Dessau-Wörlitz** (Sachsen-Anhalt), **Schlossgärten Weimar und Gotha** (Thüringen), **Bergpark Wilhelmshöhe Kassel** (Hessen).
+
+Die **Kleingartenbewegung** entstand im 19. Jahrhundert: Arbeiterfamilien in den Städten bekamen Land zum Gemüseanbau. Leipzig gilt als Ursprungsort der **Schrebergärten** (nach Dr. Schreber).
 
 ## Typische Fehler
 - Garten = nur Blumen. Viele Gärten dienen vor allem dem Anbau von Nahrung.

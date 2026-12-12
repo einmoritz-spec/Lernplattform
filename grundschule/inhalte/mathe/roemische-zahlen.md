@@ -8,30 +8,20 @@ bild: mathe/roemisch.svg
 schlagworte: römische Zahlen, I V X L C D M, ägyptische Zahlen, Binärsystem, Zweiersystem, Stellenwert, Zahlschrift
 ---
 ## Sachinfo
-Unsere Zahlschrift ist ein **Stellenwertsystem**: Der Wert einer Ziffer hängt von ihrer Stelle ab. Andere Kulturen schrieben Zahlen anders – der Vergleich zeigt, wie geschickt unser System ist.
-
-### Römische Zahlen
-Zeichen: **I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000**. Die Werte werden **addiert** (XVI = 16). Steht ein kleineres Zeichen vor einem größeren, wird es **abgezogen** (IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900). Ein Zeichen steht höchstens dreimal hintereinander. Es gibt keine Null.
-
-### Ägyptische Zahlen
-Für 1, 10, 100, 1000 … gab es eigene Bildzeichen (Strich, Bügel, Seil, Lotusblüte). Sie wurden so oft gezeichnet wie nötig – ein **Additionssystem** ohne Stellenwert.
-
-### Zweiersystem (Binärsystem)
-Nur mit 0 und 1 – Computer rechnen so. Die Stellen sind 1, 2, 4, 8, 16 … 1011 bedeutet 8 + 0 + 2 + 1 = 11.
-
-> Römische Zahlen findest du heute noch auf Uhren, Gebäuden und in Buchkapiteln.
-
 ### Zahlensysteme im Vergleich
-Unser **Stellenwertsystem** (Ziffern 0 bis 9, Wert hängt vom Platz ab) ist nur eines von vielen. Römische Zahlen (**additives System**) und ägyptische Zeichen (**Bündelungssystem**) funktionieren anders. Der Vergleich zeigt, warum das Stellenwertsystem so mächtig und die Null so wichtig ist.
+Unsere Zahlschrift ist ein **Stellenwertsystem**: zehn Ziffern 0 bis 9, der Wert einer Ziffer hängt von ihrer Stelle ab. Andere Kulturen schrieben Zahlen anders: Römische Zahlen sind ein **additives System**, ägyptische Zeichen ein **Bündelungssystem**. Der Vergleich zeigt, warum das Stellenwertsystem so mächtig und die Null so wichtig ist.
 
 ### Regeln der römischen Zahlen
-Zeichen: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000. Gleiche Zeichen werden addiert (III = 3), ein kleineres Zeichen **vor** einem größeren wird subtrahiert (IV = 4, IX = 9, XL = 40). Ein Zeichen darf höchstens dreimal hintereinander stehen. Rechnen ist umständlich – das ist der Hauptgrund, warum das System abgelöst wurde.
+Zeichen: **I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000**. Die Werte werden **addiert** (III = 3, XVI = 16). Steht ein kleineres Zeichen **vor** einem größeren, wird es **abgezogen** (IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900). Ein Zeichen steht höchstens dreimal hintereinander. Es gibt keine Null. Rechnen ist umständlich – der Hauptgrund, warum das System abgelöst wurde.
 
 ### Ägyptische Zahlen
-Die Ägypter hatten Zeichen für 1, 10, 100, 1000 usw. und **wiederholten** sie bis zum benötigten Wert. Eine Null brauchten sie nicht. Wie die römischen Zahlen sind sie **keine Stellenwertsysteme**.
+Für 1, 10, 100, 1000 … gab es eigene Bildzeichen (Strich, Bügel, Seil, Lotusblüte). Sie wurden so oft **wiederholt** wie nötig – ein **Additionssystem** ohne Stellenwert, das keine Null brauchte.
 
 ### Das Zweiersystem
+
 Computer rechnen im **Binärsystem** mit nur zwei Ziffern (0 und 1). Jede Stelle hat den Wert 1, 2, 4, 8, 16 … Die Zahl 13 = 8 + 4 + 1 wird als 1101 geschrieben. So lässt sich zeigen, dass auch ein Stellenwertsystem mit anderer Basis funktioniert.
+
+> Römische Zahlen findest du heute noch auf Uhren, Gebäuden und in Buchkapiteln.
 
 ## Typische Fehler
 - IIII statt IV, VV statt X.
@@ -58,10 +48,9 @@ Die Römer hatten keine Ziffern wie wir, sondern **Buchstaben**: I, V, X, L, C, 
 - ★★★ Warum ist Rechnen mit römischen Zahlen schwer? => Es gibt keinen Stellenwert und keine Null, schriftliche Verfahren funktionieren nicht.
 
 ## Unterrichtsideen
-- **Römische Spuren suchen:** Uhren, Kirchen, Inschriften, Buchkapitel fotografieren.
+- **Römische Zahlen suchen:** Uhren, Kirchen, Buchkapitel, Jahreszahlen an Gebäuden fotografieren.
 - **Geheimschrift-Werkstatt:** Mit ägyptischen Zeichen Nachrichten schreiben.
 - **Zweiersystem mit Fingern:** Mit einer Hand bis 31 zählen.
-- **Römische Zahlen suchen:** Uhren, Kirchen, Buchkapitel, Jahreszahlen an Gebäuden fotografieren.
 - **Römische Zahlen legen:** Mit Streichhölzern oder Stäbchen Zahlen legen, Streichholz-Rätsel („Lege eine Streichholz um: VI + IV = X“).
 - **Eigene Zahlschrift erfinden:** Kinder entwerfen ein eigenes Zahlsystem und schreiben eine Botschaft mit Zahlen.
 - **Rechnen ohne Null:** Aufgaben mit römischen Zahlen lösen und das Problem erleben.
@@ -84,10 +73,9 @@ Die Römer hatten keine Ziffern wie wir, sondern **Buchstaben**: I, V, X, L, C, 
 
 ## Wortschatz
 - Stellenwertsystem: Wert einer Ziffer hängt von ihrer Stelle ab
-- Zahlzeichen: Zeichen für eine Zahl
+- Zahlzeichen: Schriftzeichen für Zahlen
 - Binärsystem: Zahlsystem mit nur 0 und 1
 - Ziffer: Zeichen zur Darstellung von Zahlen
-- Zahlzeichen: Schriftzeichen für Zahlen
 - additiv: Werte werden zusammengezählt
 - Basis: Grundzahl eines Zahlensystems (zum Beispiel 10 oder 2)
 

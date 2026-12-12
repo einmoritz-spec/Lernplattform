@@ -10,27 +10,20 @@ schlagworte: Saatgut, Samen ernten, Samentüte, samenfest, Steckling, Ableger, A
 ---
 ## Sachinfo
 ### Samen gewinnen
-Viele Pflanzen kann man nach der Blüte **Samen** abnehmen: Ringelblume, Sonnenblume, Kapuzinerkresse, Bohnen, Erbsen, Tomaten. Samen müssen **reif und trocken** sein. Man bewahrt sie kühl, dunkel und trocken in beschrifteten **Papiertüten** auf (Name, Sorte, Erntedatum). Nur aus **samenfesten** Sorten wachsen wieder gleiche Pflanzen; aus F1-Hybriden oft nicht.
+Viele Pflanzen kann man nach der Blüte **Samen** abnehmen: Ringelblume, Sonnenblume, Kapuzinerkresse, Bohnen, Erbsen, Salat, Kürbis, Tomaten. Samen müssen von **reifen, trockenen Fruchtständen** stammen. Nach dem Trocknen werden sie **beschriftet** (Art, Sorte, Erntejahr) und **kühl, dunkel und trocken** aufbewahrt (Papiertüte, Glas). Nur aus **samenfesten** Sorten wachsen wieder gleiche Pflanzen; aus **Hybriden** (F1) oft nicht.
 
 ### Vermehren ohne Samen
-- **Stecklinge:** Triebstücke (z. B. von Minze, Geranie, Weide) bilden in Wasser oder Erde Wurzeln.
-- **Ausläufer:** Erdbeeren, Grünlilie
+- **Stecklinge:** Triebstücke (z. B. von Minze und anderen Kräutern, Geranie/Pelargonie, Weide) bilden in Wasser oder Erde Wurzeln.
+- **Ausläufer, Ableger:** Erdbeeren, Grünlilie
+- **Absenker:** ein Trieb wird zur Erde gebogen und bewurzelt sich
 - **Teilung:** Stauden wie Schnittlauch oder Minze mit dem Spaten teilen
 - **Knollen und Zwiebeln:** Kartoffeln, Tulpen, Knoblauch
+- **Veredlung:** bei Obstbäumen
 
 Diese Pflanzen sind **genetisch gleich** wie die Mutterpflanze.
 
 ### Sortenvielfalt
-Wer Saatgut selbst gewinnt und tauscht, hilft, alte Sorten zu erhalten.
-
-### Samen gewinnen
-Man erntet Samen von **reifen, trockenen Fruchtständen** (Ringelblume, Kapuzinerkresse, Sonnenblume, Bohne, Erbse, Salat, Kürbis). **Samenfeste Sorten** liefern gleiche Pflanzen; **Hybriden** (F1) nicht. Nach dem Trocknen **beschriften** (Art, Sorte, Jahr) und **kühl, trocken, dunkel** lagern (Papiertüte, Glas).
-
-### Vermehren ohne Samen
-**Stecklinge** (Geranie, Pelargonie, Weide, Kräuter wie Minze), **Ableger** (Erdbeere, Grünlilie), **Teilung** (Stauden, Schnittlauch), **Zwiebeln und Knollen** (Tulpe, Kartoffel), **Absenker**, **Veredlung** (Obstbäume).
-
-### Sortenvielfalt
-Es gibt tausende alte Sorten, die zu **Region und Klima** passen: Möhren in Farben, Tomaten, Bohnen. Der Verlust von Sorten ist ein **Verlust von Vielfalt**. **Saatgutbanken** und Vereine (VEN, Dreschflegel) bewahren sie.
+Es gibt tausende alte Sorten, die zu **Region und Klima** passen: Möhren in vielen Farben, Tomaten, Bohnen. Der Verlust von Sorten ist ein **Verlust von Vielfalt**. **Saatgutbanken** und Vereine (VEN, Dreschflegel) bewahren sie – und wer Saatgut selbst gewinnt und tauscht, hilft mit.
 
 ### Saatgut und Recht
 Seit Jahrzehnten dürfen nur **zugelassene Sorten** verkauft werden; Tauschen im privaten Rahmen ist üblich. Saatgutkonzerne und Patente: Thema für Klasse 4 (Diskussion Vielfalt und Abhängigkeit).
@@ -59,9 +52,7 @@ Nach der Blüte bilden Pflanzen **Samen**. Wir sammeln sie, trocknen sie und sä
 
 ## Versuche
 ### Stecklinge im Wasserglas
-Triebe von Minze oder Basilikum (10 cm) unten entblättern und in ein Glas Wasser stellen. Täglich beobachten, wann Wurzeln erscheinen.
-### Steckling ziehen
-Triebspitze (Grünlilie, Pelargonie) abschneiden, in Wasser stellen: Wurzeln bilden sich. Danach eintopfen.
+Triebe von Minze, Basilikum, Grünlilie oder Pelargonie (ca. 10 cm) abschneiden, unten entblättern und in ein Glas Wasser stellen. Täglich beobachten, wann Wurzeln erscheinen. Danach eintopfen.
 
 ### Samen auszählen
 Eine Sonnenblume oder Tomate: Wie viele Samen? Schätzen, zählen, Mittelwert der Klasse berechnen.
@@ -69,8 +60,6 @@ Eine Sonnenblume oder Tomate: Wie viele Samen? Schätzen, zählen, Mittelwert de
 ## Unterrichtsideen
 - **Saatgut-Tauschbörse** in der Schule.
 - **Samentüten falten** und gestalten.
-- **Saatgut-Tauschbörse in der Schule.**
-- **Samentüten falten und gestalten.**
 - **Samenarchiv mit Beschriftung.**
 - **Stecklinge ziehen und verkaufen.**
 - **Alte Sorten entdecken:** Verkostung.
@@ -93,9 +82,8 @@ Eine Sonnenblume oder Tomate: Wie viele Samen? Schätzen, zählen, Mittelwert de
 
 ## Wortschatz
 - Saatgut: Samen zum Säen
-- Steckling: Triebstück, das Wurzeln bildet
-- vermehren: neue Pflanzen gewinnen
 - Steckling: Abgeschnittener Pflanzenteil, der Wurzeln bildet
+- vermehren: neue Pflanzen gewinnen
 - samenfest: Nachzuchtbar
 - Hybride: Kreuzungspflanze, Samen unzuverlässig
 - Saatgutbank: Sammlung von Samen
