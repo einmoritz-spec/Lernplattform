@@ -34,11 +34,11 @@ export async function vocabView(entry, main){
   main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry, `${data.words.length} Wörter`) });
   const card = el(`<section class="card" id="woerter">
       <div class="toolbar">
-        <button class="btn ghost small" data-hide>${icon('eye')} Deutsch verdecken</button>
+        <button class="btn ghost small" data-hide>${icon('eye')} Deutsch zeigen</button>
         <a class="btn ghost small" href="#/karteikarten/${entry.area}/${entry.id}">${icon('cards')} Als Karteikarten</a>
         <button class="btn ghost small" data-all>${icon('plus')} Alle in die Wortliste</button>
       </div>
-      <div class="vocab-grid">${data.words.map(w => `<div class="vcard" data-en="${esc(w.en)}">
+      <div class="vocab-grid hide-de">${data.words.map(w => `<div class="vcard" data-en="${esc(w.en)}">
         <svg class="say"><use href="#i-speaker"/></svg><div class="en">${esc(w.en)}</div><div class="de">${esc(w.de)}</div>${w.example ? `<div class="ex-sentence">${words(w.example.replace(/[\[\]]/g, ''))}</div>` : ''}</div>`).join('')}</div>
     </section>`);
   main.append(card);
