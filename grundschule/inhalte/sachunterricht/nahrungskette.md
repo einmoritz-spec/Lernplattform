@@ -8,7 +8,7 @@ bild: sachunterricht/nahrungskette.svg
 schlagworte: Nahrungskette, Nahrungsnetz, Produzent, Pflanzenfresser, Fleischfresser, Allesfresser, Räuber, Beute, Gleichgewicht, Artenschutz, Rote Liste, Biodiversität, Wolf, Luchs
 ---
 ## Sachinfo
-In der Natur sind Lebewesen durch **Nahrungsbeziehungen** verbunden. Eine **Nahrungskette** beginnt immer mit einer **Pflanze** (Erzeuger), die mit Sonnenlicht Nahrung herstellt. Dann folgen **Pflanzenfresser** und **Fleischfresser**:
+In der Natur sind Lebewesen durch **Nahrungsbeziehungen** verbunden. Eine **Nahrungskette** beginnt immer mit einer **Pflanze** (Erzeuger), die mit Sonnenlicht Nahrung herstellt (**Fotosynthese**, eigenes Thema). Dann folgen **Pflanzenfresser** und **Fleischfresser**:
 
 *Gras → Maus → Schlange → Bussard*
 

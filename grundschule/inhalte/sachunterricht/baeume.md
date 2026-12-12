@@ -38,7 +38,7 @@ Zur Bestimmung nutzt man **Blätter, Früchte, Rinde, Knospen und Wuchsform**. E
 - **Eberesche (Vogelbeere):** gefiederte Blätter, rote Beeren für Vögel.
 
 ### Wuchs und Leben
-Ein Baum wächst **jährlich** in Länge und Dicke. Im Frühjahr bildet er **hellere Holzringe**, im Sommer dunklere: Ein **Jahresring** zeigt ein Jahr. Bäume geben **Sauerstoff**, binden **Kohlenstoffdioxid**, spenden Schatten und sind Lebensraum.
+Ein Baum wächst **jährlich** in Länge und Dicke. Im Frühjahr bildet er **hellere Holzringe**, im Sommer dunklere: Ein **Jahresring** zeigt ein Jahr. Bäume geben durch **Fotosynthese** **Sauerstoff** ab, binden **Kohlenstoffdioxid**, spenden Schatten und sind Lebensraum.
 
 ### Bäume im Klimawandel
 Trockenjahre, Hitze und Schädlinge (Borkenkäfer) setzen Fichten und Buchen zu. **Mischwälder** gelten als robuster als reine Fichtenwälder.

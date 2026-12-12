@@ -176,7 +176,7 @@ bild("ernaehrung", "sachunterricht", E(150, 128, 128, 52, "#ffffff", INK, 2.5) +
 def ballon(x, y, s=1, f="#e2513b"):
     o = P("M0 0 Q-10 30 4 56 Q12 70 2 84", "none", INK, 1.8)
     o += P("M0 -2 C-34 -10 -34 -66 0 -66 C34 -66 34 -10 0 -2Z", f, INK, 2.5) + P("M-4 -2 L4 -2 L2 4 L-2 4Z", f, INK, 2)
-    o += E(-12, -46, 5, 9, "#ffffff", None, -20, ' opacity=".5"')
+    o += E(-12, -46, 5, 9, "#ffffff", None, rot=-20, extra=' opacity=".5"')
     return G(o, x, y, s)
 
 
@@ -298,9 +298,9 @@ def korb(x, y, s=1):
     return G(o, x, y, s)
 
 
-bild("ernte", "schulgarten", boden_linie(184) + korb(150, 182, 1.2).replace("<g transform", "<g id='k' transform", 0)
+bild("ernte", "schulgarten", boden_linie(184) + korb(150, 182, 1.2)
      + apfel(110, 116, 16) + apfel(150, 108, 15, "#9bc53d") + G(moehre(0, 0, .9), 188, 100, 1, 220) + C_(176, 120, 12, "#e2513b", INK, 2.2)
-     + brokkoli(128, 132, .9) + kartoffel(196, 130, .7) + korb(150, 182, 1.2).replace('fill="#c98a4a" stroke="#1e2633" stroke-width="2.4"', 'fill="#c98a4a" stroke="#1e2633" stroke-width="2.4"').split("</g>")[0][:0])
+     + brokkoli(128, 132, .9) + kartoffel(196, 130, .7))
 
 
 def spaten(x, y, s=1, rot=0):

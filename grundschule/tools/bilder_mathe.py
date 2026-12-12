@@ -205,9 +205,10 @@ B["symmetrie"] = svg(path("M120 40 C90 0 30 20 44 66 C52 92 90 92 120 76 Z", C["
 
 def baue_turm(x0, y0, s, pos, f, d, h):
     out = ""
-    for (c, r, z) in sorted(pos, key=lambda p: (p[2], -p[1], p[0])):
-        x = x0 + c * s - r * s * .45
-        y = y0 - z * s + r * s * .45
+    # r = Tiefe: 0 vorn, größere Werte weiter hinten (schräg nach rechts oben)
+    for (c, r, z) in sorted(pos, key=lambda p: (-p[1], p[2], p[0])):
+        x = x0 + c * s + r * s * .45
+        y = y0 - z * s - r * s * .45
         out += wuerfel_k(x, y, s, f, d, h)
     return out
 
@@ -215,7 +216,7 @@ def baue_turm(x0, y0, s, pos, f, d, h):
 B["wuerfelgebaeude"] = svg(baue_turm(60, 108, 30, [(0, 0, 0), (1, 0, 0), (2, 0, 0), (0, 0, 1), (0, 1, 0), (1, 1, 0), (0, 1, 1), (0, 1, 2)], C["gelb"], C["gelbd"], "#fbe3a0") +
                            rect(176, 40, 54, 54, C["weiss"], 4, INK, 2) + T("3", 185, 58, 13) + T("1", 203, 58, 13) + T("", 0, 0) +
                            line(194, 40, 194, 94, INK, 1.5) + line(212, 40, 212, 94, INK, 1.5) + line(176, 58, 230, 58, INK, 1.5) + line(176, 76, 230, 76, INK, 1.5))
-B["wuerfelgebaeude"] = svg(baue_turm(40, 108, 30, [(0, 0, 0), (1, 0, 0), (2, 0, 0), (0, 0, 1), (0, 1, 0), (1, 1, 0), (0, 1, 1), (0, 1, 2)], C["gelb"], C["gelbd"], "#fbe3a0") +
+B["wuerfelgebaeude"] = svg(baue_turm(30, 122, 30, [(0, 0, 0), (1, 0, 0), (2, 0, 0), (0, 0, 1), (0, 1, 0), (1, 1, 0), (0, 1, 1), (0, 1, 2)], C["gelb"], C["gelbd"], "#fbe3a0") +
                            "".join(rect(170 + c * 20, 60 + r * 20, 20, 20, C["weiss"], 0, INK, 1.5) + T(t, 180 + c * 20, 75 + r * 20, 13)
                                    for r, row in enumerate([["3", "1", ""], ["2", "1", "1"]]) for c, t in enumerate(row)) +
                            T("Bauplan", 200, 122, 13, "#6b7280", weight=700))
