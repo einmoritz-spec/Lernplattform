@@ -1,0 +1,370 @@
+/* Arbeitsblatt – weitere Deutsch-Formate: Wortarten, Zeitformen, wörtliche Rede, Wortfeld, Reime, Lesetraining, Geschichte ordnen, Dosendiktat */
+(() => {
+"use strict";
+const { satz, txt, txtBreite, S, FARBE, PT, r2, zufall: z, mischen, wahl, baustein, lineatur, LINEATUR } = AB;
+const L = FARBE.loes;
+const zeilen = t => String(t || "").split("\n").map(s => s.trim()).filter(Boolean);
+const linArt = (d, c) => d.lin && LINEATUR[d.lin] ? d.lin : c.lin;
+const gT = (y, inner, x = 0) => `<g transform="translate(${r2(x)} ${r2(y)})">${inner}</g>`;
+const gross = s => s.charAt(0).toUpperCase() + s.slice(1);
+// Wortkärtchen nebeneinander, bei Bedarf umbrechen
+function kaertchen(woerter, y0, c) {
+  const o = { fam: c.fam, size: c.size * .95 }, ch = c.size * PT * 1.6; let xx = 0, yy = y0, svg = "";
+  woerter.forEach(wd => { const w = txtBreite(wd, o) + 5; if (xx + w > c.w) { xx = 0; yy += ch + 2.5; } svg += S.rect(xx, yy, w, ch, { d: .3, rx: 1.5, fill: "#fbfaf6", farbe: "#c9ced4" }) + txt(xx + 2.5, yy + ch * .7, wd, o); xx += w + 3; });
+  return { svg, h: yy + ch - y0 };
+}
+function standards(d, anw, key) { if (!d.anw || Object.values(anw).includes(d.anw)) d.anw = anw[key]; }
+
+/* =====================================================================
+   Wortarten: Nomen, Verben, Adjektive markieren oder sortieren
+   Texte mit Auszeichnung [N:Wort] [V:Wort] [A:Wort]
+   ===================================================================== */
+const WA_TEXTE = {
+  igel: { name: "Der Igel", text: "Der [A:kleine] [N:Igel] [V:sucht] im [N:Garten] nach [N:Käfern]. Er [V:schnüffelt] unter dem [A:nassen] [N:Laub]. Bald [V:kommt] der [A:kalte] [N:Winter]. Dann [V:schläft] der [N:Igel] in einem [A:warmen] [N:Nest] aus [N:Blättern]." },
+  schule: { name: "In der Schule", text: "[N:Lena] [V:packt] ihre [A:neue] [N:Schultasche]. Sie [V:freut] sich auf ihre [N:Freunde]. Im [N:Klassenzimmer] [V:hängen] [A:bunte] [N:Bilder]. Die [N:Lehrerin] [V:erzählt] eine [A:lustige] [N:Geschichte]." },
+  wiese: { name: "Auf der Wiese", text: "Heute [V:scheint] die [A:warme] [N:Sonne]. Die [N:Kinder] [V:spielen] auf der [A:grünen] [N:Wiese]. [N:Tom] [V:wirft] einen [A:roten] [N:Ball]. Sein [N:Hund] [V:rennt] [A:schnell] hinterher." },
+  zoo: { name: "Im Zoo", text: "Im [N:Zoo] [V:sehen] wir einen [A:großen] [N:Elefanten]. Er [V:trinkt] mit seinem [A:langen] [N:Rüssel]. Die [A:frechen] [N:Affen] [V:klettern] auf einen [N:Baum]. Ein [N:Löwe] [V:brüllt] [A:laut]." },
+};
+const WA = { N: ["Nomen", "#2d6cdf"], V: ["Verben", "#e5484d"], A: ["Adjektive", "#22a35a"] };
+const WA_ANW = { markieren: "Markiere die Nomen, Verben und Adjektive in ihren Farben.", sortieren: "Sortiere die Wörter in die Tabelle." };
+function waTeile(text) {
+  const out = []; let rest = String(text || "");
+  const re = /\[([NVA]):([^\]]+)\]/g; let m, last = 0;
+  while ((m = re.exec(rest))) { if (m.index > last) out.push({ t: rest.slice(last, m.index) }); out.push({ t: m[2], art: m[1] }); last = re.lastIndex; }
+  if (last < rest.length) out.push({ t: rest.slice(last) });
+  return out;
+}
+function waGen(d) {
+  standards(d, WA_ANW, d.modus || "markieren");
+  if (d.textwahl !== "eigen" && WA_TEXTE[d.textwahl]) d.text = WA_TEXTE[d.textwahl].text;
+  d.reihe = mischen(waTeile(d.text).filter(t => t.art && (d.arten || ["N", "V", "A"]).includes(t.art)).map(t => t.t));
+}
+baustein("wortarten", {
+  name: "Wortarten", kat: "deutsch", such: "wortarten nomen verben adjektive namenwort tunwort wiewort markieren sortieren grammatik",
+  ic: "M4 6h6M4 12h9M4 18h5M14 6h6M16 12h4M10 18h10",
+  neu: () => ({ anw: WA_ANW.markieren, modus: "markieren", textwahl: "igel", text: WA_TEXTE.igel.text, arten: ["N", "V", "A"], zeilen: 5 }),
+  anw: WA_ANW.markieren,
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["markieren", "Im Text markieren"], ["sortieren", "In Tabelle sortieren"]], gen: true },
+    { t: "wahl", k: "textwahl", l: "Text", o: [...Object.entries(WA_TEXTE).map(([k, v]) => [k, v.name]), ["eigen", "Eigener Text"]], gen: true },
+    { t: "lang", k: "text", l: "Text ([N:Hund] [V:bellt] [A:laut])", zeilen: 6, gen: true, wenn: d => d.textwahl === "eigen" },
+    { t: "eigen", k: "arten", l: "Wortarten", html: d => `<div class="ab-seg mehr raster" style="--sp:3" data-mehrliste="arten">${Object.entries(WA).map(([v, [n]]) => `<button data-v="${v}" class="${(d.arten || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
+    { t: "zahl", k: "zeilen", l: "Zeilen in der Tabelle", min: 2, max: 15, wenn: d => d.modus === "sortieren" }, { t: "wuerfel", l: "Neu mischen", wenn: d => d.modus === "sortieren" }],
+  gen: waGen,
+  render(d, c) {
+    if (!d.reihe) waGen(d);
+    const arten = Object.keys(WA).filter(a => (d.arten || ["N", "V", "A"]).includes(a)), o = { fam: c.fam, size: c.size };
+    let svg = "", y = 0; const br = [];
+    // Legende
+    let x = 0;
+    arten.forEach(a => { const [n, f] = WA[a]; svg += S.rect(x, y, 4, 4, { fill: f, farbe: "none", rx: .8 }) + txt(x + 5.5, y + 3.5, n, { ...o, size: c.size * .85 }); x += txtBreite(n, { ...o, size: c.size * .85 }) + 12; });
+    y += 9;
+    if (d.modus === "sortieren") {
+      const k = kaertchen(d.reihe, y, c); svg += k.svg; y += k.h + 7; br.push(y - 2);
+      const sp = arten.length, cw = c.w / sp, zh = c.size * PT * 1.9, n = Math.max(d.zeilen || 5, ...arten.map(a => waTeile(d.text).filter(t => t.art === a).length));
+      arten.forEach((a, i) => { const [nn, f] = WA[a]; svg += S.rect(i * cw, y, cw, zh, { fill: f, farbe: "none", d: .35 }) + txt(i * cw + cw / 2, y + zh * .68, nn, { ...o, b: true, anchor: "mitte", farbe: "#fff" }); });
+      const loes = arten.map(a => [...new Set(waTeile(d.text).filter(t => t.art === a).map(t => t.t))]);
+      for (let j = 0; j < n; j++) {
+        const yy = y + zh * (j + 1);
+        arten.forEach((a, i) => { svg += S.rect(i * cw, yy, cw, zh, { d: .3 }); if (c.loes && loes[i][j]) svg += txt(i * cw + 2.5, yy + zh * .68, loes[i][j], { ...o, farbe: L }); });
+        br.push(yy + zh);
+      }
+      y += zh * (n + 1);
+      return { h: y, svg, br };
+    }
+    const runs = waTeile(d.text).map(t => t.art && arten.includes(t.art) && c.loes ? { t: t.t, farbe: WA[t.art][1], u: true, b: true } : { t: t.t });
+    const s = satz(runs, { w: c.w, size: c.size * 1.05, fam: c.fam, y0: y, lh: 2 });
+    svg += s.svg; y += s.h;
+    return { h: y, svg, br: s.zeilen.map(zz => zz.y1) };
+  },
+});
+
+/* =====================================================================
+   Zeitformen: Präsens, Präteritum, Perfekt, Futur (er/sie/es-Form)
+   ===================================================================== */
+// Infinitiv, Präsens (er), Präteritum (er), Hilfsverb im Perfekt, Partizip II, regelmäßig?
+const VERBEN = [
+  ["spielen", "spielt", "spielte", "hat", "gespielt", 1], ["lachen", "lacht", "lachte", "hat", "gelacht", 1], ["malen", "malt", "malte", "hat", "gemalt", 1],
+  ["kaufen", "kauft", "kaufte", "hat", "gekauft", 1], ["bauen", "baut", "baute", "hat", "gebaut", 1], ["kochen", "kocht", "kochte", "hat", "gekocht", 1],
+  ["lernen", "lernt", "lernte", "hat", "gelernt", 1], ["machen", "macht", "machte", "hat", "gemacht", 1], ["hören", "hört", "hörte", "hat", "gehört", 1],
+  ["tanzen", "tanzt", "tanzte", "hat", "getanzt", 1], ["suchen", "sucht", "suchte", "hat", "gesucht", 1], ["fragen", "fragt", "fragte", "hat", "gefragt", 1],
+  ["wohnen", "wohnt", "wohnte", "hat", "gewohnt", 1], ["basteln", "bastelt", "bastelte", "hat", "gebastelt", 1], ["klettern", "klettert", "kletterte", "ist", "geklettert", 1],
+  ["laufen", "läuft", "lief", "ist", "gelaufen", 0], ["gehen", "geht", "ging", "ist", "gegangen", 0], ["fahren", "fährt", "fuhr", "ist", "gefahren", 0],
+  ["kommen", "kommt", "kam", "ist", "gekommen", 0], ["springen", "springt", "sprang", "ist", "gesprungen", 0], ["fliegen", "fliegt", "flog", "ist", "geflogen", 0],
+  ["schlafen", "schläft", "schlief", "hat", "geschlafen", 0], ["essen", "isst", "aß", "hat", "gegessen", 0], ["trinken", "trinkt", "trank", "hat", "getrunken", 0],
+  ["lesen", "liest", "las", "hat", "gelesen", 0], ["schreiben", "schreibt", "schrieb", "hat", "geschrieben", 0], ["singen", "singt", "sang", "hat", "gesungen", 0],
+  ["sehen", "sieht", "sah", "hat", "gesehen", 0], ["finden", "findet", "fand", "hat", "gefunden", 0], ["geben", "gibt", "gab", "hat", "gegeben", 0],
+  ["nehmen", "nimmt", "nahm", "hat", "genommen", 0], ["helfen", "hilft", "half", "hat", "geholfen", 0], ["werfen", "wirft", "warf", "hat", "geworfen", 0],
+  ["rufen", "ruft", "rief", "hat", "gerufen", 0], ["bringen", "bringt", "brachte", "hat", "gebracht", 0], ["denken", "denkt", "dachte", "hat", "gedacht", 0],
+  ["sitzen", "sitzt", "saß", "hat", "gesessen", 0], ["stehen", "steht", "stand", "hat", "gestanden", 0], ["fallen", "fällt", "fiel", "ist", "gefallen", 0],
+  ["bleiben", "bleibt", "blieb", "ist", "geblieben", 0], ["rennen", "rennt", "rannte", "ist", "gerannt", 0], ["tragen", "trägt", "trug", "hat", "getragen", 0],
+  ["backen", "backt", "backte", "hat", "gebacken", 0], ["waschen", "wäscht", "wusch", "hat", "gewaschen", 0],
+];
+const V = Object.fromEntries(VERBEN.map(v => [v[0], v]));
+// Satzbausteine: Subjekt, Verb (Infinitiv), Rest
+const ZF_SAETZE = [["Lena", "spielen", "im Garten"], ["Tim", "lesen", "ein spannendes Buch"], ["Oma", "backen", "einen Kuchen"], ["Der Hund", "laufen", "über die Wiese"], ["Paul", "schreiben", "einen Brief"],
+  ["Mia", "trinken", "ein Glas Wasser"], ["Die Katze", "schlafen", "auf dem Sofa"], ["Ben", "fahren", "mit dem Fahrrad zur Schule"], ["Opa", "bauen", "ein Vogelhaus"], ["Emma", "singen", "ein Lied"],
+  ["Der Vogel", "fliegen", "auf den Baum"], ["Jonas", "finden", "einen Stein"], ["Lisa", "malen", "ein Bild"], ["Der Frosch", "springen", "in den Teich"], ["Mama", "kaufen", "Äpfel"],
+  ["Leon", "essen", "eine Banane"], ["Anna", "helfen", "ihrer Freundin"], ["Das Baby", "lachen", "laut"], ["Max", "werfen", "den Ball"], ["Sara", "gehen", "in den Park"]];
+const ZF = { praesens: "Präsens", praeteritum: "Präteritum", perfekt: "Perfekt", futur: "Futur" };
+const zfSatz = ([s, inf, rest], zf) => { const v = V[inf]; return zf === "praesens" ? `${s} ${v[1]} ${rest}.` : zf === "praeteritum" ? `${s} ${v[2]} ${rest}.` : zf === "perfekt" ? `${s} ${v[3]} ${rest} ${v[4]}.` : `${s} wird ${rest} ${inf}.`; };
+const ZF_ANW = { tabelle: "Ergänze die Tabelle.", saetze: "Schreibe den Satz in der neuen Zeitform." };
+function zfGen(d) {
+  standards(d, ZF_ANW, d.modus || "tabelle");
+  const pool = VERBEN.filter(v => d.verben === "regel" ? v[5] : d.verben === "unregel" ? !v[5] : true);
+  if (d.modus === "saetze") { const sp = ZF_SAETZE.filter(s => pool.some(v => v[0] === s[1])); d.items = mischen(sp.length ? sp : ZF_SAETZE).slice(0, d.n || 5).map(s => ({ s, von: d.von || "praesens", nach: d.nach || "praeteritum" })); return; }
+  const spalten = ["inf", ...(d.formen || ["praesens", "praeteritum", "perfekt"])];
+  d.items = mischen(pool).slice(0, d.n || 6).map(v => ({ v: v[0], sicht: spalten.map((_, i) => i === 0 || (d.gemischt && Math.random() < .3)) }));
+  d.spalten = spalten;
+}
+baustein("zeitformen", {
+  name: "Zeitformen", kat: "deutsch", such: "zeitformen präsens präteritum perfekt futur gegenwart vergangenheit zukunft verben grammatik",
+  ic: "M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 8v4l3 2M3 12h2M19 12h2",
+  neu: () => ({ anw: ZF_ANW.tabelle, modus: "tabelle", verben: "alle", formen: ["praesens", "praeteritum", "perfekt"], gemischt: false, von: "praesens", nach: "praeteritum", n: 6 }),
+  anw: ZF_ANW.tabelle,
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tabelle", "Verbtabelle"], ["saetze", "Sätze umformen"]], gen: true },
+    { t: "wahl", k: "verben", l: "Verben", o: [["alle", "Gemischt"], ["regel", "Regelmäßig"], ["unregel", "Unregelmäßig"]], gen: true },
+    { t: "eigen", k: "formen", l: "Zeitformen", wenn: d => d.modus !== "saetze", html: d => `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="formen">${Object.entries(ZF).map(([v, n]) => `<button data-v="${v}" class="${(d.formen || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
+    { t: "an", k: "gemischt", l: "Auch andere Formen vorgeben", gen: true, wenn: d => d.modus !== "saetze" },
+    { t: "wahl", k: "von", l: "Von", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" }, { t: "wahl", k: "nach", l: "Nach", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" },
+    { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "saetze" },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 20, gen: true }, { t: "wuerfel" }],
+  gen: zfGen,
+  render(d, c) {
+    if (!d.items) zfGen(d);
+    const o = { fam: c.fam, size: c.size * .95 };
+    let svg = "", y = 0; const br = [];
+    if (d.modus === "saetze") {
+      const art = linArt(d, c);
+      d.items.forEach((it, i) => {
+        const s = satz([{ t: `${i + 1}. `, b: true }, { t: zfSatz(it.s, it.von) }, { t: `  → ${ZF[it.nach]}`, grau: true }], { w: c.w, size: c.size, fam: c.fam, y0: y });
+        svg += s.svg; y += s.h + 1;
+        const Lz = lineatur(art, c.w, 1); svg += gT(y, Lz.svg + (c.loes ? AB.loesAufLinien(zfSatz(it.s, it.nach), Lz, art, c) : "")); y += Lz.h + 3; br.push(y);
+      });
+      return { h: y - 3, svg, br };
+    }
+    // Tabelle: Infinitiv | gewählte Zeitformen (er/sie/es)
+    const sp = d.spalten || ["inf", ...(d.formen || [])], cw = c.w / sp.length, zh = c.size * PT * 1.9;
+    const kopf = { inf: "Grundform", praesens: "Präsens", praeteritum: "Präteritum", perfekt: "Perfekt", futur: "Futur" };
+    sp.forEach((k, i) => { svg += S.rect(i * cw, 0, cw, zh, { fill: "#eef1f4", d: .35 }) + txt(i * cw + cw / 2, zh * .68, kopf[k] + (k === "inf" ? "" : " (er)"), { ...o, b: true, anchor: "mitte" }); });
+    y = zh;
+    d.items.forEach(it => {
+      const v = V[it.v], form = { inf: v[0], praesens: "er " + v[1], praeteritum: "er " + v[2], perfekt: `er ${v[3]} ${v[4]}`, futur: `er wird ${v[0]}` };
+      sp.forEach((k, i) => { const vis = it.sicht[i]; svg += S.rect(i * cw, y, cw, zh, { d: .3 }); if (vis || c.loes) svg += txt(i * cw + 2.5, y + zh * .68, form[k], { ...o, farbe: vis ? FARBE.tinte : L }); });
+      y += zh; br.push(y);
+    });
+    return { h: y, svg, br };
+  },
+});
+
+/* =====================================================================
+   Wörtliche Rede: Satzzeichen ergänzen oder Begleitsatz umstellen
+   ===================================================================== */
+const REDEN = [["Mia", "sagt", "Ich komme gleich", "."], ["Tim", "fragt", "Kommst du mit", "?"], ["Oma", "ruft", "Pass auf", "!"], ["Ben", "flüstert", "Das ist ein Geheimnis", "."],
+  ["Lea", "fragt", "Wo ist mein Stift", "?"], ["Papa", "sagt", "Das Essen ist fertig", "."], ["Ali", "ruft", "Wir haben gewonnen", "!"], ["die Lehrerin", "fragt", "Wer weiß die Antwort", "?"],
+  ["Emma", "antwortet", "Ich weiß es", "."], ["Jonas", "schreit", "Hilfe", "!"], ["Mama", "sagt", "Zieh deine Jacke an", "."], ["Paul", "fragt", "Darf ich mitspielen", "?"],
+  ["der Hund", "bellt", "Wuff", "!"], ["Lina", "erzählt", "Gestern war ich im Zoo", "."], ["Opa", "fragt", "Wer hat meine Brille gesehen", "?"]];
+const RD_ANW = { zeichen: "Setze die Satzzeichen der wörtlichen Rede ein.", umstellen: "Stelle den Begleitsatz nach hinten. Schreibe den Satz neu." };
+const vorne = ([w, v, r, z]) => `${gross(w)} ${v}: „${r}${z}“`;
+const hinten = ([w, v, r, z]) => `„${r}${z === "." ? "" : z}“, ${v} ${w}.`;
+function redeGen(d) { standards(d, RD_ANW, d.modus || "zeichen"); d.items = mischen(REDEN).slice(0, d.n || 6).map(r => ({ r, vorn: d.stellung === "hinten" ? false : d.stellung === "vorne" ? true : Math.random() < .5 })); }
+baustein("rede", {
+  name: "Wörtliche Rede", kat: "deutsch", such: "wörtliche rede anführungszeichen redezeichen begleitsatz satzzeichen doppelpunkt komma",
+  ic: "M5 7c0-1.5 1-2 2-2M9 7c0-1.5 1-2 2-2M4 12h16M4 17h10",
+  neu: () => ({ anw: RD_ANW.zeichen, modus: "zeichen", stellung: "gemischt", n: 6 }),
+  anw: RD_ANW.zeichen,
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["zeichen", "Satzzeichen einsetzen"], ["umstellen", "Begleitsatz umstellen"]], gen: true },
+    { t: "wahl", k: "stellung", l: "Begleitsatz", o: [["vorne", "Vorne"], ["hinten", "Hinten"], ["gemischt", "Gemischt"]], gen: true, wenn: d => d.modus === "zeichen" },
+    { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "umstellen" },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 15, gen: true }, { t: "wuerfel" }],
+  gen: redeGen,
+  render(d, c) {
+    if (!d.items) redeGen(d);
+    let svg = "", y = 0; const br = [], kb = c.size * PT * 1.25;
+    d.items.forEach((it, i) => {
+      const [w, v, r, zz] = it.r;
+      if (d.modus === "umstellen") {
+        const s = satz([{ t: `${i + 1}. `, b: true }, { t: vorne(it.r) }], { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += s.svg; y += s.h + 1;
+        const art = linArt(d, c), Lz = lineatur(art, c.w, 1); svg += gT(y, Lz.svg + (c.loes ? AB.loesAufLinien(hinten(it.r), Lz, art, c) : "")); y += Lz.h + 3; br.push(y);
+        return;
+      }
+      // Kästchen für jede Zeichengruppe
+      const box = l => ({ box: kb * (l.length > 1 ? 1.8 : 1.2), loes: l });
+      const sp = { t: " " };
+      const runs = it.vorn ? [{ t: `${i + 1}. `, b: true }, { t: `${gross(w)} ${v}` }, sp, box(":„"), sp, { t: r }, sp, box(zz + "“")]
+        : [{ t: `${i + 1}. `, b: true }, box("„"), sp, { t: r }, sp, box(zz === "." ? "“," : zz + "“,"), sp, { t: `${v} ${w}` }, sp, box(".")];
+      const s = satz(runs, { w: c.w, size: c.size, fam: c.fam, y0: y, lh: 1.8, loes: c.loes }); svg += s.svg; y += s.h + 1; br.push(y);
+    });
+    return { h: y, svg, br };
+  },
+});
+
+/* =====================================================================
+   Wortfeld: Wortigel mit treffenden Wörtern
+   ===================================================================== */
+const WORTFELDER = {
+  sagen: ["rufen", "flüstern", "fragen", "antworten", "schreien", "erzählen", "erklären", "murmeln", "brüllen", "meinen", "behaupten", "jubeln"],
+  gehen: ["laufen", "rennen", "schleichen", "hüpfen", "schlendern", "spazieren", "stolpern", "wandern", "eilen", "humpeln", "trippeln", "stapfen"],
+  sehen: ["schauen", "gucken", "betrachten", "beobachten", "entdecken", "starren", "blicken", "erkennen", "zuschauen", "anschauen"],
+  essen: ["futtern", "naschen", "kauen", "knabbern", "schlingen", "schlecken", "probieren", "verspeisen", "mampfen"],
+  lachen: ["kichern", "grinsen", "lächeln", "schmunzeln", "prusten", "glucksen", "strahlen"],
+  machen: ["bauen", "basteln", "malen", "kochen", "backen", "schreiben", "reparieren", "herstellen", "erledigen"],
+};
+function wortfeldGen(d) { const ws = WORTFELDER[d.wort] || []; d.wahl = mischen(ws).slice(0, d.strahlen || 8); }
+baustein("wortfeld", {
+  name: "Wortfeld", kat: "deutsch", such: "wortfeld wortigel treffende verben sagen gehen sehen wortschatz schreiben",
+  ic: "M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8",
+  neu: () => ({ anw: "Finde Wörter, die besser passen.", wort: "sagen", strahlen: 8, vorgeben: false }),
+  anw: "Finde Wörter, die besser passen.",
+  f: [{ t: "wahl", k: "wort", l: "Wortfeld", o: Object.keys(WORTFELDER).map(k => [k, k]), gen: true },
+    { t: "zahl", k: "strahlen", l: "Strahlen", min: 4, max: 12, gen: true }, { t: "an", k: "vorgeben", l: "Wörter zur Auswahl zeigen" }, { t: "wuerfel" }],
+  gen: wortfeldGen,
+  render(d, c) {
+    if (!d.wahl) wortfeldGen(d);
+    const n = d.wahl.length, rx = Math.max(20, Math.min(70, c.w / 2 - 38)), H = 78, cx = c.w / 2, cy = H / 2, o = { fam: c.fam, size: c.size };
+    let svg = "";
+    const ew = txtBreite(d.wort, { ...o, b: true }) + 10;
+    for (let i = 0; i < n; i++) {
+      const a = -Math.PI / 2 + i * 2 * Math.PI / n, ex = cx + Math.cos(a) * rx, ey = cy + Math.sin(a) * (H / 2 - 5);
+      svg += S.linie(cx + Math.cos(a) * ew / 2, cy + Math.sin(a) * 7, ex - Math.cos(a) * 2, ey - Math.sin(a) * 2, { d: .35 });
+      const lx = Math.abs(Math.cos(a)) < .3 ? ex - 17 : Math.cos(a) > 0 ? ex : ex - 34;
+      svg += S.linie(lx, ey + 1, lx + 34, ey + 1, { d: .3 });
+      if (c.loes) svg += txt(lx + 17, ey, d.wahl[i], { ...o, size: c.size * .85, anchor: "mitte", farbe: L });
+    }
+    svg += `<ellipse cx="${r2(cx)}" cy="${r2(cy)}" rx="${r2(ew / 2)}" ry="7" fill="#fff8de" stroke="#e0a400" stroke-width=".5"/>` + txt(cx, cy + 1.8, d.wort, { ...o, b: true, anchor: "mitte" });
+    let h = H + 4;
+    if (d.vorgeben) { const andere = mischen(Object.entries(WORTFELDER).filter(([k]) => k !== d.wort).flatMap(([, w]) => w)).slice(0, 3); const kk = kaertchen(mischen([...d.wahl, ...andere]), h + 1, c); svg += kk.svg; h += kk.h + 1; }
+    return { h, svg, br: [h] };
+  },
+});
+
+/* =====================================================================
+   Reime
+   ===================================================================== */
+const REIME = [["Maus", "Haus"], ["Hund", "Mund"], ["Kind", "Wind"], ["Tasche", "Flasche"], ["Kanne", "Tanne"], ["Fisch", "Tisch"], ["Rose", "Hose"], ["Nase", "Hase"], ["Bein", "Schwein"], ["Ball", "Stall"],
+  ["Baum", "Traum"], ["Sonne", "Tonne"], ["Hand", "Sand"], ["Brille", "Grille"], ["Katze", "Tatze"], ["Keller", "Teller"], ["Socke", "Glocke"], ["Biene", "Schiene"], ["Topf", "Kopf"], ["Hahn", "Zahn"],
+  ["Dose", "Hose"], ["Schnecke", "Decke"], ["Mücke", "Brücke"], ["Igel", "Spiegel"], ["Lampe", "Rampe"], ["Feder", "Leder"]];
+const RM_ANW = { verbinden: "Verbinde die Reimwörter.", ergaenzen: "Ergänze das Reimwort.", finden: "Finde ein Reimwort." };
+function reimGen(d) { standards(d, RM_ANW, d.modus || "verbinden"); const ps = mischen(REIME).slice(0, d.n || 6); d.paare = ps; d.rechts = mischen(ps.map(p => p[1])); }
+baustein("reime", {
+  name: "Reime", kat: "deutsch", such: "reime reimwörter reimen verbinden phonologische bewusstheit",
+  ic: "M5 7h5M5 12h5M5 17h5M14 7h5M14 12h5M14 17h5M10 7l4 5M10 12l4 5M10 17l4-10",
+  neu: () => ({ anw: RM_ANW.verbinden, modus: "verbinden", n: 6 }),
+  anw: RM_ANW.verbinden,
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["verbinden", "Verbinden"], ["ergaenzen", "Ergänzen"], ["finden", "Frei finden"]], gen: true },
+    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 12, gen: true }, { t: "wuerfel" }],
+  gen: reimGen,
+  render(d, c) {
+    if (!d.paare) reimGen(d);
+    const o = { fam: c.fam, size: c.size }, zh = c.size * PT * 2.1;
+    let svg = "";
+    if (d.modus === "verbinden") {
+      const xl = c.w * .3, xr = c.w * .7;
+      d.paare.forEach((p, i) => {
+        const y = i * zh + zh * .62;
+        svg += txt(xl - 4, y, p[0], { ...o, anchor: "rechts" }) + S.kreis(xl, y - 1.2, .9, { fill: FARBE.linie, farbe: "none" });
+        svg += S.kreis(xr, y - 1.2, .9, { fill: FARBE.linie, farbe: "none" }) + txt(xr + 4, y, d.rechts[i], o);
+        if (c.loes) { const j = d.rechts.indexOf(p[1]); svg += S.linie(xl, y - 1.2, xr, j * zh + zh * .62 - 1.2, { farbe: L, d: .45 }); }
+      });
+    } else {
+      const sp = 2, cw = c.w / sp, pro = Math.ceil(d.paare.length / sp);
+      d.paare.forEach((p, i) => {
+        const x = Math.floor(i / pro) * cw, y = (i % pro) * zh + zh * .62, w0 = p[0] + "  –  ", tw = txtBreite(w0, o);
+        svg += txt(x, y, w0, o);
+        if (d.modus === "ergaenzen") { const a = p[1][0], aw = txtBreite(a, o); svg += txt(x + tw, y, a, o); const lw = Math.max(14, txtBreite(p[1].slice(1), o) + 6); svg += S.linie(x + tw + aw + .5, y + 1, x + tw + aw + lw, y + 1, { d: .3 }); if (c.loes) svg += txt(x + tw + aw + 1, y, p[1].slice(1), { ...o, farbe: L }); }
+        else { svg += S.linie(x + tw, y + 1, x + cw - 6, y + 1, { d: .3 }); if (c.loes) svg += txt(x + tw + 1, y, p[1], { ...o, farbe: L }); }
+      });
+      return { h: Math.ceil(d.paare.length / sp) * zh, svg, br: Array.from({ length: Math.ceil(d.paare.length / sp) }, (_, i) => (i + 1) * zh) };
+    }
+    return { h: d.paare.length * zh, svg, br: [d.paare.length * zh] };
+  },
+});
+
+/* =====================================================================
+   Lesetraining: Silbenteppich und Lesepyramide
+   ===================================================================== */
+const SILB_KONS = ["M", "L", "R", "S", "N", "T", "W", "F", "H", "B", "D", "K", "P", "G", "Sch", "Fl", "Kr", "Br"];
+function lesenGen(d) {
+  if (d.modus === "teppich") {
+  const kons = (d.kons || "M L S R").split(/[\s,]+/).filter(Boolean), vok = d.zwielaut ? ["a", "e", "i", "o", "u", "au", "ei", "eu"] : ["a", "e", "i", "o", "u"];
+    d.raster = Array.from({ length: d.reihen || 6 }, (_, i) => Array.from({ length: d.spalten || 6 }, () => (d.gemischt ? wahl(kons) : kons[i % kons.length]) + wahl(vok)));
+  }
+}
+baustein("lesetraining", {
+  name: "Lesetraining", kat: "deutsch", such: "silbenteppich lesepyramide blitzlesen lesen üben leseflüssigkeit silben",
+  ic: "M4 5h4v4H4zM10 5h4v4h-4zM16 5h4v4h-4zM4 11h4v4H4zM10 11h4v4h-4zM9 19h6",
+  neu: () => ({ anw: "Lies die Silben laut vor.", modus: "teppich", kons: "M L S R", reihen: 6, spalten: 6, zwielaut: false, gemischt: false, text: "Der Hund\nDer Hund spielt\nDer Hund spielt im Garten.\nDer kleine Hund spielt im Garten." }),
+  anw: "Lies die Silben laut vor.",
+  f: [{ t: "wahl", k: "modus", l: "Art", o: [["teppich", "Silbenteppich"], ["pyramide", "Lesepyramide"]], gen: true },
+    { t: "text", k: "kons", l: "Anlaute (mit Leerzeichen)", gen: true, wenn: d => d.modus === "teppich" },
+    { t: "an", k: "zwielaut", l: "Auch au, ei, eu", gen: true, wenn: d => d.modus === "teppich" }, { t: "an", k: "gemischt", l: "Anlaute mischen", gen: true, wenn: d => d.modus === "teppich" },
+    { t: "zahl", k: "reihen", l: "Reihen", min: 2, max: 12, gen: true, wenn: d => d.modus === "teppich" }, { t: "zahl", k: "spalten", l: "Spalten", min: 3, max: 10, gen: true, wenn: d => d.modus === "teppich" },
+    { t: "lang", k: "text", l: "Zeilen (je Zeile wird es länger)", zeilen: 6, wenn: d => d.modus === "pyramide" }, { t: "wuerfel", wenn: d => d.modus === "teppich" }],
+  gen: lesenGen,
+  render(d, c) {
+    if (d.modus === "pyramide") {
+      let y = 0, svg = ""; const br = [];
+      zeilen(d.text).forEach(zl => { const s = satz(zl, { w: c.w, size: c.size * 1.15, fam: c.fam, y0: y, align: "mitte", lh: 1.7 }); svg += s.svg; y += s.h; br.push(y); });
+      return { h: y, svg, br };
+    }
+    if (!d.raster) lesenGen(d);
+    const sp = d.raster[0].length, cw = Math.min(26, c.w / sp), ch = 11, ox = (c.w - sp * cw) / 2;
+    let svg = "";
+    d.raster.forEach((reihe, i) => reihe.forEach((s, j) => { svg += S.rect(ox + j * cw, i * ch, cw, ch, { d: .3, fill: (i + j) % 2 ? "#fff" : "#f4f7fb" }) + txt(ox + j * cw + cw / 2, i * ch + ch * .7, s, { fam: c.fam, size: c.size * 1.25, anchor: "mitte" }); }));
+    return { h: d.raster.length * ch, svg, br: d.raster.map((_, i) => (i + 1) * ch) };
+  },
+});
+void SILB_KONS;
+
+/* =====================================================================
+   Geschichte ordnen: Sätze nummerieren
+   ===================================================================== */
+const ORDNEN = {
+  zaehne: { name: "Zähne putzen", text: "Paul nimmt seine Zahnbürste.\nEr drückt Zahnpasta auf die Bürste.\nDann putzt er gründlich seine Zähne.\nDanach spült er den Mund mit Wasser aus.\nZum Schluss stellt er die Zahnbürste in den Becher." },
+  kresse: { name: "Kresse säen", text: "Mia legt Watte in eine Schale.\nSie macht die Watte mit Wasser feucht.\nDann streut sie Kressesamen darauf.\nJeden Tag gießt sie die Kresse ein bisschen.\nNach einer Woche kann sie die Kresse ernten." },
+  schneemann: { name: "Der Schneemann", text: "In der Nacht hat es viel geschneit.\nNach dem Frühstück laufen Ben und Lea in den Garten.\nSie rollen drei große Schneekugeln.\nDann setzen sie die Kugeln aufeinander.\nZum Schluss bekommt der Schneemann eine Möhre als Nase." },
+};
+function ordnenGen(d) { if (d.geschichte !== "eigen" && ORDNEN[d.geschichte]) d.text = ORDNEN[d.geschichte].text; const zs = zeilen(d.text); let r; do r = mischen(zs.map((_, i) => i)); while (zs.length > 2 && r.every((v, i) => v === i)); d.reihe = r; }
+baustein("ordnen", {
+  name: "Geschichte ordnen", kat: "deutsch", such: "geschichte ordnen reihenfolge nummerieren sätze ablauf handlungsfolge lesen",
+  ic: "M4 6h2M4 12h2M4 18h2M9 6h11M9 12h11M9 18h11",
+  neu: () => ({ anw: "In welcher Reihenfolge passiert es? Nummeriere.", geschichte: "zaehne", text: ORDNEN.zaehne.text }),
+  anw: "In welcher Reihenfolge passiert es? Nummeriere.",
+  f: [{ t: "wahl", k: "geschichte", l: "Geschichte", o: [...Object.entries(ORDNEN).map(([k, v]) => [k, v.name]), ["eigen", "Eigene Sätze"]], gen: true },
+    { t: "lang", k: "text", l: "Sätze in der richtigen Reihenfolge (je Zeile einer)", zeilen: 7, gen: true, wenn: d => d.geschichte === "eigen" }, { t: "wuerfel", l: "Neu mischen" }],
+  gen: ordnenGen,
+  render(d, c) {
+    if (!d.reihe) ordnenGen(d);
+    const zs = zeilen(d.text), kb = 7;
+    let svg = "", y = 0; const br = [];
+    d.reihe.forEach(i => {
+      const s = satz(zs[i] || "", { w: c.w - kb - 4, size: c.size, fam: c.fam, x0: kb + 4, y0: y, lh: 1.5 });
+      const h = Math.max(s.h, kb + 1);
+      svg += S.rect(0, y + (h - kb) / 2 - .5, kb, kb, { d: .4, rx: 1 }) + (c.loes ? txt(kb / 2, y + (h - kb) / 2 - .5 + kb * .75, String(i + 1), { fam: c.fam, size: c.size, anchor: "mitte", farbe: L }) : "") + s.svg;
+      y += h + 2; br.push(y);
+    });
+    return { h: y - 2, svg, br };
+  },
+});
+
+/* =====================================================================
+   Dosendiktat: Satzstreifen zum Ausschneiden
+   ===================================================================== */
+baustein("dosendiktat", {
+  name: "Dosendiktat", kat: "deutsch", such: "dosendiktat laufdiktat diktat satzstreifen ausschneiden abschreiben rechtschreibung",
+  ic: "M4 6h16M4 12h16M4 18h16M6 4l2 4M6 8l2-4",
+  neu: () => ({ anw: "Schneide die Sätze aus. Lies einen Satz, merke ihn dir und lege ihn in die Dose. Schreibe ihn dann auswendig auf.", text: "Im Herbst werden die Blätter bunt.\nDer Wind weht sie von den Bäumen.\nDie Kinder sammeln Kastanien.\nSie basteln lustige Tiere daraus.", nummern: true }),
+  anw: "Schneide die Sätze aus. Lies einen Satz, merke ihn dir und lege ihn in die Dose. Schreibe ihn dann auswendig auf.",
+  f: [{ t: "lang", k: "text", l: "Sätze (je Zeile ein Streifen)", zeilen: 8 }, { t: "an", k: "nummern", l: "Streifen nummerieren" }],
+  render(d, c) {
+    const zs = zeilen(d.text);
+    let svg = "", y = 0; const br = [];
+    const schnitt = yy => S.linie(0, yy, c.w, yy, { d: .3, farbe: "#8a939d", strich: "1.6 1.2" }) + `<g transform="translate(${r2(c.w - 6)} ${r2(yy - 2.2)}) scale(.18)" fill="none" stroke="#8a939d" stroke-width="2"><circle cx="5" cy="6" r="4"/><circle cx="5" cy="19" r="4"/><path d="M8 9l16 9M8 16l16-9"/></g>`;
+    svg += schnitt(0);
+    zs.forEach((zl, i) => {
+      const s = satz((d.nummern !== false ? `${i + 1}. ` : "") + zl, { w: c.w - 6, size: c.size * 1.1, fam: c.fam, x0: 3, y0: y + 3, lh: 1.5 });
+      svg += s.svg; y += s.h + 6; svg += schnitt(y); br.push(y);
+    });
+    return { h: y, svg, br };
+  },
+});
+})();

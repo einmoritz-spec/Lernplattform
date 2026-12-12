@@ -188,8 +188,15 @@ baustein("zahlengitter", {
 /* =====================================================================
    Mal-Plus-Haus
    ===================================================================== */
-const HAUS_ANW = { rechnen: "Rechne die Mal-Plus-Häuser aus.", luecken: "Finde die fehlenden Zahlen.", links: "Rechne die Mal-Plus-Häuser aus.", aussen: "Rechne die Mal-Plus-Häuser aus.", gegen: "Rechne die Mal-Plus-Häuser aus.", mitte: "Rechne die Mal-Plus-Häuser aus.", tausch: "Rechne die Mal-Plus-Häuser aus.", ziel: "Finde verschiedene Mal-Plus-Häuser mit dieser Dachzahl." };
-const HAUS_FRAGE = { rechnen: "Was fällt dir auf?", luecken: "Wie hast du die fehlenden Zahlen gefunden?", links: "Was passiert mit der Dachzahl, wenn die linke Kellerzahl größer wird? Begründe.", aussen: "Was passiert mit der Dachzahl, wenn beide äußeren Kellerzahlen größer werden? Begründe.", gegen: "Was passiert mit der Dachzahl? Begründe.", mitte: "Was passiert mit der Dachzahl, wenn die mittlere Kellerzahl größer wird? Begründe.", tausch: "Was passiert, wenn man die äußeren Kellerzahlen tauscht? Begründe.", ziel: "Hast du alle Häuser gefunden? Wie bist du vorgegangen?" };
+const HAUS_R = "Rechne die Mal-Plus-Häuser aus.";
+const HAUS_ANW = { rechnen: HAUS_R, luecken: "Finde die fehlenden Zahlen.", links: HAUS_R, rechts: HAUS_R, aussen: HAUS_R, gegen: HAUS_R, mitte: HAUS_R, doppelt: HAUS_R, tausch: HAUS_R, gleichemitte: HAUS_R,
+  ziel: "Finde verschiedene Mal-Plus-Häuser mit dieser Dachzahl.", mittedach: "Finde die Kellerzahlen. Die Mittelzahl und die Dachzahl sind gegeben.", zehner: "Finde Mal-Plus-Häuser, deren Dachzahl eine Zehnerzahl ist." };
+const HAUS_FRAGE = { rechnen: "Was fällt dir auf?", luecken: "Wie hast du die fehlenden Zahlen gefunden?",
+  links: "Was passiert mit der Dachzahl, wenn die linke Kellerzahl größer wird? Begründe.", rechts: "Was passiert mit der Dachzahl, wenn die rechte Kellerzahl größer wird? Begründe.",
+  aussen: "Was passiert mit der Dachzahl, wenn beide äußeren Kellerzahlen größer werden? Begründe.", gegen: "Die linke Kellerzahl wird größer, die rechte kleiner. Was passiert mit der Dachzahl? Begründe.",
+  mitte: "Was passiert mit der Dachzahl, wenn die mittlere Kellerzahl größer wird? Begründe.", doppelt: "Die Mittelzahl wird verdoppelt. Was passiert mit der Dachzahl? Begründe.",
+  tausch: "Was passiert, wenn man die äußeren Kellerzahlen tauscht? Begründe.", gleichemitte: "Alle Häuser haben dieselbe Mittelzahl. Was fällt dir bei den Dachzahlen auf? Begründe.",
+  ziel: "Hast du alle Häuser gefunden? Wie bist du vorgegangen?", mittedach: "Gibt es mehrere Lösungen? Wie findest du sie?", zehner: "Wann ist die Dachzahl eine Zehnerzahl? Beschreibe deinen Trick." };
 // Knoten: 0–2 Keller (a, b, c), 3–4 Wohnung (a·b, b·c), 5 Dach (a·b + b·c)
 const H_BEZ = [[0, 1, 3], [1, 2, 4], [3, 4, 5]];
 const haus = (a, b, cc) => [a, b, cc, a * b, b * cc, a * b + b * cc];
@@ -207,10 +214,28 @@ function malPlusGen(d) {
     d.loesungen = gem.slice(anz).sort((x, y) => x[1] - y[1] || x[0] - y[0]).map(([a, b, cc]) => `(${a}, ${b}, ${cc})`);
     return;
   }
-  if (["links", "aussen", "gegen", "mitte", "tausch"].includes(auf)) {
-    const sch = 1, b = kz(2, Math.min(k, 9)), a = kz(1, Math.max(1, k - anz)), cc = kz(auf === "gegen" ? anz : 1, Math.max(auf === "gegen" ? anz : 1, k - anz));
-    if (auf === "tausch") { const paare = []; for (let i = 0; paare.length < Math.max(2, anz); i++) { let x = kz(1, k), y = kz(1, k); if (x === y) y = x % k + 1; const m = kz(2, k); paare.push(haus(x, m, y), haus(y, m, x)); } d.items = paare.slice(0, Math.max(2, anz + anz % 2)).map(h => ({ h, sicht: [0, 1, 2] })); return; }
-    d.items = Array.from({ length: anz }, (_, i) => ({ h: haus(a + (auf === "links" || auf === "aussen" || auf === "gegen" ? i * sch : 0), b + (auf === "mitte" ? i * sch : 0), cc + (auf === "aussen" ? i * sch : auf === "gegen" ? -i * sch : 0)), sicht: [0, 1, 2] }));
+  if (["links", "rechts", "aussen", "gegen", "mitte", "doppelt", "tausch", "gleichemitte"].includes(auf)) {
+    // Schrittweite und Anzahl so begrenzen, dass alle Kellerzahlen im gewählten Bereich bleiben
+    const n2 = Math.min(anz, k), sch = Math.max(1, Math.min(+d.schritt || 1, Math.floor((k - 1) / Math.max(1, n2 - 1)))), platz = (n2 - 1) * sch;
+    if (auf === "tausch") { const paare = []; while (paare.length < Math.max(2, anz)) { const x = kz(1, k); let y = kz(1, k); if (x === y) y = x % k + 1; const m = kz(2, k); paare.push(haus(x, m, y), haus(y, m, x)); } d.items = paare.slice(0, Math.max(2, anz + anz % 2)).map(h => ({ h, sicht: [0, 1, 2] })); return; }
+    if (auf === "gleichemitte") { const m = kz(2, k), ges = new Set(); d.items = []; for (let t = 0; d.items.length < anz && t < 200; t++) { const a = kz(1, k), c2 = kz(1, k); if (ges.has(a + c2)) continue; ges.add(a + c2); d.items.push({ h: haus(a, m, c2), sicht: [0, 1, 2] }); } return; }
+    if (auf === "doppelt") { const a = kz(1, k), c2 = kz(1, k); d.items = Array.from({ length: Math.min(anz, 4) }, (_, i) => ({ h: haus(a, 2 ** i, c2), sicht: [0, 1, 2] })); return; }
+    // Startwerte so, dass alle Zahlen im gewählten Bereich bleiben
+    const a = kz(1, Math.max(1, k - platz)), b = kz(2, Math.max(2, Math.min(k, 9) - (auf === "mitte" ? platz : 0))), cc = auf === "gegen" ? kz(Math.min(k, 1 + platz), k) : kz(1, Math.max(1, k - platz));
+    d.items = Array.from({ length: n2 }, (_, i) => {
+      const da = ["links", "aussen", "gegen"].includes(auf) ? i * sch : 0, dc = auf === "rechts" || auf === "aussen" ? i * sch : auf === "gegen" ? -i * sch : 0, db = auf === "mitte" ? i * sch : 0;
+      return { h: haus(a + da, b + db, Math.max(1, cc + dc)), sicht: [0, 1, 2] };
+    });
+    return;
+  }
+  if (auf === "mittedach") {
+    d.items = Array.from({ length: anz }, () => { const b = kz(2, k), a = kz(1, k), c2 = kz(1, k); return { h: haus(a, b, c2), sicht: [1, 5] }; });
+    return;
+  }
+  if (auf === "zehner") {
+    // eine Lösung je Haus mit Dachzahl als Zehnerzahl (b·(a+c) durch 10 teilbar)
+    d.items = []; const ges = new Set();
+    for (let t = 0; d.items.length < anz && t < 500; t++) { const a = kz(1, k), b = kz(1, k), c2 = kz(1, k); const h = haus(a, b, c2); if (h[5] % 10 || ges.has(h.join())) continue; ges.add(h.join()); d.items.push({ h, sicht: [] }); }
     return;
   }
   d.items = Array.from({ length: anz }, () => {
@@ -223,7 +248,8 @@ baustein("malplushaus", {
   ic: "M12 3l8 6H4zM4 9h16v5H4zM12 9v5M4 14h16v6H4zM9.3 14v6M14.7 14v6",
   neu: () => ({ anw: HAUS_ANW.rechnen, aufbau: "rechnen", keller: "9", n: 4, ziel: 24, frage: false, fz: 2 }),
   anw: HAUS_ANW.rechnen,
-  f: [{ t: "katwahl", k: "aufbau", l: "Aufbau", o: [["Rechnen", [["rechnen", "Keller gegeben"], ["luecken", "Lücken finden"]]], ["Entdecken", [["links", "Linke Kellerzahl wächst"], ["aussen", "Beide äußeren Kellerzahlen wachsen"], ["gegen", "Links wächst, rechts schrumpft"], ["mitte", "Mittlere Kellerzahl wächst"], ["tausch", "Äußere Kellerzahlen tauschen"]]], ["Forschen", [["ziel", "Dachzahl treffen"]]]], gen: true },
+  f: [{ t: "katwahl", k: "aufbau", l: "Aufbau", o: [["Rechnen", [["rechnen", "Keller gegeben"], ["luecken", "Lücken finden"]]], ["Entdecken", [["links", "Linke Kellerzahl wächst"], ["rechts", "Rechte Kellerzahl wächst"], ["aussen", "Beide äußeren Kellerzahlen wachsen"], ["gegen", "Links wächst, rechts schrumpft"], ["mitte", "Mittlere Kellerzahl wächst"], ["doppelt", "Mittlere Kellerzahl verdoppelt sich"], ["tausch", "Äußere Kellerzahlen tauschen"], ["gleichemitte", "Gleiche Mittelzahl"]]], ["Forschen", [["ziel", "Dachzahl treffen"], ["mittedach", "Mittel- und Dachzahl gegeben"], ["zehner", "Dachzahl ist eine Zehnerzahl"]]]], gen: true },
+    { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["3", "3"]], gen: true, wenn: d => ["links", "rechts", "aussen", "gegen", "mitte"].includes(d.aufbau) },
     { t: "wahl", k: "keller", l: "Kellerzahlen bis", o: [["5", "5"], ["9", "9"], ["10", "10"], ["20", "20"]], gen: true },
     { t: "zahl", k: "ziel", l: "Dachzahl", min: 2, max: 1000, gen: true, wenn: d => d.aufbau === "ziel" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, { t: "wuerfel" }],
