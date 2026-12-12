@@ -1095,8 +1095,8 @@ baustein("punktfeld", {
 
 /* ---------- Rechenquadrat mit Ohren (PIKAS) ----------
    Innenzahlen in zwei Spalten, alle Zeilen haben dieselbe Summe; die Ohren links und rechts sind die Spaltensummen. */
-const RQ_ANW = { innen: "Rechne die Ohrenzahlen aus.", teil: "Ergänze die fehlenden Zahlen.", ohren: "Finde passende Innenzahlen.", pruefen: "Ist es ein Rechenquadrat mit Ohren? Kreuze an.", entdecken: "Rechne die Ohrenzahlen aus.", leer: "Erfinde eigene Rechenquadrate mit Ohren." };
-const RQ_FRAGE = { innen: "Was fällt dir bei den Ohrenzahlen auf? Begründe.", teil: "Wie hast du die fehlenden Zahlen gefunden? Beschreibe.", ohren: "Gibt es mehrere Lösungen? Warum?", pruefen: "Woran erkennst du ein Rechenquadrat mit Ohren?", entdecken: "Was passiert mit den Ohren? Begründe.", leer: "Warum sind beide Ohrenzahlen immer gerade oder beide ungerade?" };
+const RQ_ANW = { gleich: "Finde Rechenquadrate, bei denen beide Ohren gleich sind.", folge: "Lege die Zahlen so, dass ein Rechenquadrat mit Ohren entsteht.", gesamt: "Alle vier Innenzahlen zusammen ergeben die Zahl unter dem Quadrat. Finde Rechenquadrate.", innen: "Rechne die Ohrenzahlen aus.", teil: "Ergänze die fehlenden Zahlen.", ohren: "Finde passende Innenzahlen.", pruefen: "Ist es ein Rechenquadrat mit Ohren? Kreuze an.", entdecken: "Rechne die Ohrenzahlen aus.", leer: "Erfinde eigene Rechenquadrate mit Ohren." };
+const RQ_FRAGE = { gleich: "Wann sind beide Ohren gleich? Begründe.", folge: "Wie hast du die Zahlen verteilt? Klappt das mit allen Zahlen, die aufeinander folgen?", gesamt: "Warum ist die Summe aller Innenzahlen immer gerade?", innen: "Was fällt dir bei den Ohrenzahlen auf? Begründe.", teil: "Wie hast du die fehlenden Zahlen gefunden? Beschreibe.", ohren: "Gibt es mehrere Lösungen? Warum?", pruefen: "Woran erkennst du ein Rechenquadrat mit Ohren?", entdecken: "Was passiert mit den Ohren? Begründe.", leer: "Warum sind beide Ohrenzahlen immer gerade oder beide ungerade?" };
 function rqGen(d) {
   const auf = d.aufbau || "innen", zl = +d.zeilen || 2, max = +d.max || 20;
   standards(d, RQ_ANW, RQ_FRAGE, auf);
@@ -1119,11 +1119,37 @@ function rqGen(d) {
   const n = d.n || 4;
   if (auf === "entdecken") {
     const sch = +d.schritt || 1, art = zl > 2 && d.veraendern === "diagonal" ? "links" : (d.veraendern || "links");
-    const b = neu(Math.max(2, Math.floor(smax / 2)));
-    d.items = Array.from({ length: n }, (_, k) => {
-      const rows = b.z.map((r, ri) => art === "links" ? [r[0] + k * sch, r[1]] : art === "rechts" ? [r[0], r[1] + k * sch] : ri === 0 ? [r[0] + k * sch, r[1]] : [r[0], r[1] + k * sch]);
-      return { z: rows, sicht: new Set(alle().map(i => "i" + i)) };
+    if (art === "tausch") {
+      // Paare: Spalten getauscht (Ohren tauschen) und Zeilen getauscht (nichts ändert sich)
+      d.items = [];
+      while (d.items.length < Math.max(2, n)) { const q = neu(); const sp = q.z.map(r => [r[1], r[0]]), zt = [...q.z].reverse(); d.items.push({ z: q.z, sicht: new Set(alle().map(i => "i" + i)) }, { z: d.items.length % 4 === 0 ? sp : zt, sicht: new Set(alle().map(i => "i" + i)) }); }
+      d.items = d.items.slice(0, Math.max(2, n + n % 2));
+    } else {
+      // gegensinnig: linke Spalte wächst, rechte schrumpft – die Zeilensumme bleibt gleich
+      const platz = (n - 1) * sch;
+      let b = neu(Math.max(2, Math.floor(smax / 2)));
+      if (art === "gegen") { const S0 = Math.max(platz + 2, b.S); b = { S: S0, z: Array.from({ length: zl }, () => { const x = z(0, S0 - platz); return [x, S0 - x]; }) }; }
+      d.items = Array.from({ length: n }, (_, k) => {
+        const rows = b.z.map((r, ri) => art === "links" ? [r[0] + k * sch, r[1]] : art === "rechts" ? [r[0], r[1] + k * sch] : art === "gegen" ? [r[0] + k * sch, r[1] - k * sch] : ri === 0 ? [r[0] + k * sch, r[1]] : [r[0], r[1] + k * sch]);
+        return { z: rows, sicht: new Set(alle().map(i => "i" + i)) };
+      });
+    }
+  } else if (auf === "gleich") {
+    // beide Ohren gleich: bei 2 Zeilen ist das genau dann so, wenn die Zahlen über Kreuz gleich sind
+    d.items = Array.from({ length: n }, () => { for (let t = 0; t < 400; t++) { const q = neu(); const sp = [0, 1].map(j => q.z.reduce((a, r) => a + r[j], 0)); if (sp[0] === sp[1]) return { ...q, sicht: new Set(["o0", "o1"]) }; } const a = z(1, 5), b = z(1, 5); return { z: [[a, b], [b, a]], sicht: new Set(["o0", "o1"]) }; });
+  } else if (auf === "folge") {
+    // aufeinanderfolgende Zahlen (Abstand 1 oder 2): kleinste und größte Zahl in eine Zeile, usw.
+    const sch = +d.schritt || 1;
+    d.items = Array.from({ length: n }, () => {
+      const st = z(0, Math.max(0, Math.floor(max / 2) - 2 * zl * sch)), zahlen = Array.from({ length: 2 * zl }, (_, i) => st + i * sch);
+      const rows = Array.from({ length: zl }, (_, i) => Math.random() < .5 ? [zahlen[i], zahlen[2 * zl - 1 - i]] : [zahlen[2 * zl - 1 - i], zahlen[i]]);
+      return { z: mischen(rows), sicht: new Set(), label: zahlen.map(zahl).join("   ") };
     });
+  } else if (auf === "gesamt") {
+    // Summe aller Innenzahlen = Zeilen · Zeilensumme (bei 2 Zeilen also immer gerade)
+    const T = Math.max(zl * 2, Math.round((+d.gesamt || 20) / zl) * zl);
+    if (zl === 3 && d.frageText === RQ_FRAGE.gesamt) d.frageText = "Warum lässt sich die Summe aller Innenzahlen immer durch 3 teilen?";
+    d.items = Array.from({ length: n }, () => ({ ...neu(T / zl), sicht: new Set(), label: "zusammen " + zahl(T) }));
   } else d.items = Array.from({ length: n }, (_, k) => {
     const q = neu();
     if (auf === "innen") q.sicht = new Set(alle().map(i => "i" + i));
@@ -1142,12 +1168,13 @@ baustein("rechenquadrat", {
   name: "Rechenquadrat mit Ohren", kat: "mathe", such: "rechenquadrate ohren zeilensumme spaltensumme pikas", ic: "M8 5h8v14H8zM8 12h8M12 5v14M8 12a3 3.5 0 1 1 0-.01M16 12a3 3.5 0 1 0 0-.01",
   neu: () => ({ anw: RQ_ANW.innen, aufbau: "innen", zeilen: 2, max: 20, n: 4, zsumme: false, veraendern: "links", schritt: "1", frage: false, fz: 2 }),
   anw: RQ_ANW.innen,
-  f: [{ t: "katwahl", k: "aufbau", l: "Aufgabe", o: [["Aufgabentypen", [["innen", "Ohren ausrechnen"], ["teil", "Fehlende Zahlen ergänzen"], ["ohren", "Innenzahlen zu den Ohren finden"], ["pruefen", "Prüfen: ja oder nein?"], ["entdecken", "Operativ verändern"], ["leer", "Selbst erfinden"]]]], gen: true },
+  f: [{ t: "katwahl", k: "aufbau", l: "Aufgabe", o: [["Aufgabentypen", [["innen", "Ohren ausrechnen"], ["teil", "Fehlende Zahlen ergänzen"], ["ohren", "Innenzahlen zu den Ohren finden"], ["pruefen", "Prüfen: ja oder nein?"], ["entdecken", "Operativ verändern"], ["leer", "Selbst erfinden"]]], ["Forschen", [["gleich", "Beide Ohren gleich"], ["folge", "Aufeinanderfolgende Zahlen legen"], ["gesamt", "Summe aller Innenzahlen gegeben"]]]], gen: true },
+    { t: "zahl", k: "gesamt", l: "Summe aller Innenzahlen (gerade)", min: 4, max: 10000, step: 2, gen: true, wenn: d => d.aufbau === "gesamt" },
     { t: "wahl", k: "zeilen", l: "Zahlen je Spalte", o: [["2", "2"], ["3", "3"]], gen: true },
     { t: "zahl", k: "max", l: "Ohrenzahlen bis", min: 4, max: 100000, gen: true },
     { t: "an", k: "zsumme", l: "Drittes Ohr: Zeilensumme", gen: true },
-    { t: "wahl", k: "veraendern", l: "Was wächst?", o: [["links", "Linke Spalte"], ["rechts", "Rechte Spalte"], ["diagonal", "Diagonal"]], gen: true, wenn: d => d.aufbau === "entdecken" },
-    { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["5", "5"], ["10", "10"]], gen: true, wenn: d => d.aufbau === "entdecken" },
+    { t: "wahl", k: "veraendern", l: "Was verändert sich?", o: [["links", "Linke Spalte wächst"], ["rechts", "Rechte Spalte wächst"], ["diagonal", "Diagonal wachsen"], ["gegen", "Links wächst, rechts schrumpft"], ["tausch", "Spalten oder Zeilen tauschen"]], gen: true, wenn: d => d.aufbau === "entdecken" },
+    { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["5", "5"], ["10", "10"]], gen: true, wenn: d => d.aufbau === "entdecken" || d.aufbau === "folge" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
   gen: rqGen,
   render(d, c) {
@@ -1160,7 +1187,7 @@ baustein("rechenquadrat", {
     // Ohr nie höher als das Quadrat: lieber die Kästchen etwas größer machen
     k = Math.max(k, noetig * 2 / zl / .92);
     const r0 = Math.min(zl * k / 2 * .92, Math.max(k * .8, noetig, zl > 2 ? k * 1.2 : 0)), rz = Math.max(k * .62, (zw / 2 + 1.2) / .5);
-    const oben = d.zsumme ? rz + 1 : 0, pruefH = d.aufbau === "pruefen" ? 9 : 0;
+    const oben = d.zsumme ? rz + 1 : 0, pruefH = d.aufbau === "pruefen" ? 9 : d.items.some(q => q.label) ? 8 : 0;
     const ww = 2 * k + 2 * r0 + 2, hh = oben + zl * k + pruefH, gap = 9, R = raster(d.items.length, c.w, ww, gap);
     let svg = "";
     d.items.forEach((q, i) => {
@@ -1175,6 +1202,7 @@ baustein("rechenquadrat", {
       svg += S.rect(ox, oy, 2 * k, zl * k, { d: .45, fill: "#fff" }) + S.linie(ox + k, oy, ox + k, oy + zl * k, { d: .35 });
       for (let r = 1; r < zl; r++) svg += S.linie(ox, oy + r * k, ox + 2 * k, oy + r * k, { d: .35 });
       q.z.forEach((row, r) => row.forEach((v, j) => zeige("i" + (r * 2 + j), v, ox + j * k + k / 2, oy + r * k + k / 2)));
+      if (q.label) svg += txt(ox + k, oy + zl * k + 6, q.label, { fam: c.fam, size: c.size * .8, anchor: "mitte", farbe: FARBE.tinte });
       if (d.aufbau === "pruefen") {
         const y = oy + zl * k + 6.5, f = c.size * .75;
         [["ja", false], ["nein", true]].forEach(([t, falsch], j) => {
