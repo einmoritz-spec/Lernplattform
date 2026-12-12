@@ -192,3 +192,9 @@ body.ab-geteilt .ab-bs:hover{outline:0}
   .ab-druckseite svg{display:block}
 }
 .ab-kopfwahl{z-index:1}
+/* Breite am Rand ziehen */
+.ab-rand{position:absolute;top:50%;width:8px;height:34px;max-height:80%;transform:translateY(-50%);background:#fff;border:2px solid var(--akzent);border-radius:5px;cursor:ew-resize;z-index:4;touch-action:none}
+.ab-rand.links{left:-5px}
+.ab-rand.rechts{right:-5px}
+.ab-rand:hover{background:var(--akzent)}
+body.ab-zieht-breite,body.ab-zieht-breite *{cursor:ew-resize!important;user-select:none}

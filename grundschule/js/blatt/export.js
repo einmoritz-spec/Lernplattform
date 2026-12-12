@@ -1,7 +1,7 @@
 /* Arbeitsblatt – Export als PDF (Vektor, Schriften eingebettet) und Word (bearbeitbar) */
 (() => {
 "use strict";
-const { B, PT, FARBE, WORD_FONT, layout, mess, parse, ctxBasis, anweisung, BRUCH, ABSTAND } = AB;
+const { B, PT, FARBE, WORD_FONT, layout, mess, parse, ctxBasis, anweisung, ABSTAND, bruch } = AB;
 const lib = p => new URL("../" + p, location.href).href;
 const geladen = {};
 const lade = src => geladen[src] ||= new Promise((ok, fehl) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = fehl; document.head.appendChild(s); });
@@ -191,11 +191,11 @@ AB.exportWord = async (doc, art) => {
     for (const b of doc.bs) {
       const def = B[b.typ]; if (!def) continue;
       if (def.umbruch) { zeilen.push({ umbruch: true }); zeile = null; continue; }
-      const f = BRUCH[b.br] || 1;
-      if (!zeile || summe + f > 1.001 || f === 1) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
+      const f = bruch(b);
+      if (!zeile || summe + f > 1.001 || f > .999) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
       const hatNr = s.nummern !== false && def.anw !== undefined && (b.anw || "").trim() && b.nr !== false;
       zeile.teile.push({ b, f, nr: hatNr ? ++nr : 0 }); summe += f;
-      if (f === 1) zeile = null;
+      if (f > .999) zeile = null;
     }
     /* freie Bilder: an den ersten Baustein ihrer Seite hängen */
     const Lx = layout(doc, { loes });
@@ -256,12 +256,13 @@ AB.exportWord = async (doc, art) => {
 
     for (const z of zeilen) {
       if (z.umbruch) { kinder.push(new D.Paragraph({ children: [new D.PageBreak()] })); continue; }
-      if (z.teile.length === 1 && z.teile[0].f === 1) kinder.push(...await baustein(z.teile[0], cw));
+      if (z.teile.length === 1 && z.teile[0].f > .999) kinder.push(...await baustein(z.teile[0], cw));
       else {
         const breiten = z.teile.map(t => t.f * (cw + ABSTAND) - ABSTAND), rest = cw - breiten.reduce((a, b) => a + b, 0) - ABSTAND * (z.teile.length - 1);
-        const zellen = [];
+        const zellen = [], pos = z.teile[0].b.pos, vorn = pos === "mitte" ? rest / 2 : pos === "rechts" ? rest : 0;
+        if (vorn > 1) zellen.push({ w: vorn - ABSTAND, inhalt: [] });
         for (let i = 0; i < z.teile.length; i++) zellen.push({ w: breiten[i], inhalt: await baustein(z.teile[i], breiten[i]) });
-        if (rest > 1) zellen.push({ w: rest, inhalt: [] });
+        if (rest - vorn > 1) zellen.push({ w: rest - vorn, inhalt: [] });
         const keine = { style: D.BorderStyle.NONE, size: 0, color: "FFFFFF" };
         kinder.push(new D.Table({ width: { size: TW(cw), type: D.WidthType.DXA }, columnWidths: zellen.map(zz => TW(zz.w + ABSTAND)), layout: D.TableLayoutType.FIXED,
           borders: { top: keine, bottom: keine, left: keine, right: keine, insideHorizontal: keine, insideVertical: keine },
