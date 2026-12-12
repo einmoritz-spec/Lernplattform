@@ -364,8 +364,22 @@ def seite_analysieren(page):
     # Rubrikzeile ("THEMA. Grundsätzliches zur Sache") nicht ins Foto nehmen
     for f in figs:
         for z in zeilen:
-            if re.match(r"^(PRAXIS|THEMA|MAGAZIN|MATERIAL)\.", z.text.strip()) and ueberlapp(z.bbox, f) and z.y1 - f[1] < 45 and f[3] - z.y1 > 60:
-                f[1] = z.y1 + 2
+            if re.match(r"^(PRAXIS|THEMA|MAGAZIN|MATERIAL)\.", z.text.strip()) and ueberlapp(z.bbox, f) and z.y1 - f[1] < 45:
+                if f[3] - z.y1 > 60:
+                    f[1] = z.y1 + 2
+                else:
+                    f[:] = [0, 0, 0, 0]       # nur Kopfstreifen mit Rubrik
+                break
+    # Download-Stempel am Seitenrand (schmales, hohes Bild) nicht ins Foto nehmen
+    for info in page.get_image_info():
+        sb = info["bbox"]
+        if (sb[2] - sb[0]) < 32 and (sb[3] - sb[1]) > 200:
+            for f in figs:
+                if f[3] > f[1] and ueberlapp(f, sb):
+                    if sb[2] <= W / 2:
+                        f[0] = max(f[0], sb[2] + 1)
+                    else:
+                        f[2] = min(f[2], sb[0] - 1)
     # Bildunterschriften
     def ist_unterschrift_farbe(z):
         r, g, b = farbe(z.color)
@@ -374,7 +388,9 @@ def seite_analysieren(page):
     for z in zeilen:
         if any(innen(z.bbox, k["rect"]) for k in kaesten):
             continue
-        if ist_unterschrift_farbe(z) and z.size < 10.5:
+        gesamt = sum(len(x["text"].strip()) for x in z.spans) or 1
+        grau = sum(len(x["text"].strip()) for x in z.spans if 0.2 < farbe(x["color"])[0] < 0.4)
+        if ist_unterschrift_farbe(z) and z.size < 10.5 and grau / gesamt > .85:
             caps.append(z)
     # zu Blöcken zusammenfassen
     cap_bloecke = []
@@ -677,7 +693,7 @@ def beitrag(doc, hid, art, seiten, bildordner, log):
             weiss = sum(1 for v in grau.getdata() if v > 235) / (grau.width * grau.height)
             textrest = any(ueberlapp(z.bbox, f, 1) for z in a["zeilen"])
             dunkel = sum(1 for v in grau.getdata() if v < 200) / (grau.width * grau.height)
-            if dunkel < .0025:
+            if dunkel < .006:
                 bildnr -= 1
                 continue
             if (weiss > .94 and textrest) or (min(im.size) < 80 * DPI / 72 * .72 and weiss > .97):
