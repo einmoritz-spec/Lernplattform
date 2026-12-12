@@ -3,12 +3,44 @@
  "type": "fflist",
  "words": [
   {
+   "en": "action",
+   "de": "Handlung, Tat",
+   "fake": "Aktion",
+   "fakeEn": "campaign, special offer",
+   "lvl": 2,
+   "ex": "We need [action], not just words."
+  },
+  {
+   "en": "actual",
+   "de": "tatsächlich, eigentlich",
+   "fake": "aktuell",
+   "fakeEn": "current, up-to-date",
+   "lvl": 2,
+   "ex": "The [actual] cost was much higher than we thought."
+  },
+  {
+   "en": "actually",
+   "de": "eigentlich, tatsächlich",
+   "fake": "aktuell",
+   "fakeEn": "currently",
+   "lvl": 2,
+   "ex": "I thought it was easy, but it's [actually] quite hard."
+  },
+  {
    "en": "also",
    "de": "auch",
    "fake": "also",
    "fakeEn": "so, therefore",
    "lvl": 1,
    "ex": "I like pizza, and I [also] like pasta."
+  },
+  {
+   "en": "ambulance",
+   "de": "Krankenwagen",
+   "fake": "Ambulanz",
+   "fakeEn": "outpatient clinic",
+   "lvl": 2,
+   "ex": "Call an [ambulance]! He's hurt."
   },
   {
    "en": "arm",
@@ -51,12 +83,44 @@
    "ex": "She wants to [become] a vet."
   },
   {
+   "en": "billion",
+   "de": "Milliarde",
+   "fake": "Billion",
+   "fakeEn": "trillion",
+   "lvl": 2,
+   "ex": "About eight [billion] people live on Earth."
+  },
+  {
+   "en": "blame",
+   "de": "beschuldigen, die Schuld geben",
+   "fake": "sich blamieren",
+   "fakeEn": "embarrass yourself, make a fool of yourself",
+   "lvl": 2,
+   "ex": "Don't [blame] me – it wasn't my fault!"
+  },
+  {
+   "en": "blank",
+   "de": "leer, unbeschrieben",
+   "fake": "blank",
+   "fakeEn": "shiny, polished",
+   "lvl": 3,
+   "ex": "Write your name on the [blank] line."
+  },
+  {
    "en": "boot",
    "de": "Stiefel; Kofferraum (BE)",
    "fake": "Boot",
    "fakeEn": "boat",
    "lvl": 1,
    "ex": "Put your [boots] on – it's muddy outside."
+  },
+  {
+   "en": "brand",
+   "de": "Marke",
+   "fake": "Brand",
+   "fakeEn": "fire",
+   "lvl": 2,
+   "ex": "Which [brand] of trainers do you like best?"
   },
   {
    "en": "brave",
@@ -67,12 +131,148 @@
    "ex": "The [brave] firefighter saved the cat."
   },
   {
+   "en": "brief",
+   "de": "kurz",
+   "fake": "Brief",
+   "fakeEn": "letter",
+   "lvl": 2,
+   "ex": "The head teacher gave a [brief] speech."
+  },
+  {
+   "en": "build",
+   "de": "bauen",
+   "fake": "Bild",
+   "fakeEn": "picture",
+   "lvl": 1,
+   "ex": "They want to [build] a new school here."
+  },
+  {
+   "en": "caution",
+   "de": "Vorsicht",
+   "fake": "Kaution",
+   "fakeEn": "deposit",
+   "lvl": 2,
+   "ex": "Please drive with [caution] – the road is icy."
+  },
+  {
    "en": "chef",
    "de": "Koch, Köchin",
    "fake": "Chef",
    "fakeEn": "boss",
    "lvl": 1,
    "ex": "The [chef] cooked a wonderful dinner."
+  },
+  {
+   "en": "chips",
+   "de": "Pommes frites (BE)",
+   "fake": "Chips",
+   "fakeEn": "crisps (BE)",
+   "lvl": 2,
+   "ex": "We had fish and [chips] by the sea."
+  },
+  {
+   "en": "closet",
+   "de": "(Wand-)Schrank (AE)",
+   "fake": "Klosett",
+   "fakeEn": "toilet",
+   "lvl": 3,
+   "ex": "Hang your coat in the [closet]."
+  },
+  {
+   "en": "concern",
+   "de": "Sorge; betreffen",
+   "fake": "Konzern",
+   "fakeEn": "company, corporation",
+   "lvl": 2,
+   "ex": "Climate change is a big [concern] for young people."
+  },
+  {
+   "en": "concurrence",
+   "de": "Übereinstimmung",
+   "fake": "Konkurrenz",
+   "fakeEn": "competition",
+   "lvl": 3,
+   "ex": "There was general [concurrence] on the plan."
+  },
+  {
+   "en": "confession",
+   "de": "Geständnis",
+   "fake": "Konfession",
+   "fakeEn": "denomination, religion",
+   "lvl": 3,
+   "ex": "The thief made a full [confession]."
+  },
+  {
+   "en": "consequent",
+   "de": "sich ergebend, folgend",
+   "fake": "konsequent",
+   "fakeEn": "consistent",
+   "lvl": 3,
+   "ex": "The storm and the [consequent] floods destroyed many homes."
+  },
+  {
+   "en": "control",
+   "de": "steuern, beherrschen",
+   "fake": "kontrollieren",
+   "fakeEn": "check",
+   "lvl": 2,
+   "ex": "He couldn't [control] his anger."
+  },
+  {
+   "en": "corn",
+   "de": "Mais (AE); Getreide (BE)",
+   "fake": "Korn",
+   "fakeEn": "grain",
+   "lvl": 3,
+   "ex": "We had [corn] on the cob at the barbecue."
+  },
+  {
+   "en": "critic",
+   "de": "Kritiker, Kritikerin",
+   "fake": "Kritik",
+   "fakeEn": "criticism; review",
+   "lvl": 2,
+   "ex": "The film [critic] gave it five stars."
+  },
+  {
+   "en": "cure",
+   "de": "Heilung, Heilmittel",
+   "fake": "Kur",
+   "fakeEn": "health cure, stay at a spa",
+   "lvl": 3,
+   "ex": "Scientists are looking for a [cure] for the disease."
+  },
+  {
+   "en": "decent",
+   "de": "anständig, ordentlich",
+   "fake": "dezent",
+   "fakeEn": "discreet, subtle",
+   "lvl": 3,
+   "ex": "He earns a [decent] salary."
+  },
+  {
+   "en": "director",
+   "de": "Regisseur/in; Geschäftsführer/in",
+   "fake": "Direktor (Schule)",
+   "fakeEn": "head teacher, principal",
+   "lvl": 2,
+   "ex": "The [director] of the film won an Oscar."
+  },
+  {
+   "en": "dome",
+   "de": "Kuppel",
+   "fake": "Dom",
+   "fakeEn": "cathedral",
+   "lvl": 2,
+   "ex": "The [dome] of St Paul's is famous."
+  },
+  {
+   "en": "dose",
+   "de": "Dosis",
+   "fake": "Dose",
+   "fakeEn": "tin, can",
+   "lvl": 2,
+   "ex": "Take one [dose] of this medicine every morning."
   },
   {
    "en": "eagle",
@@ -83,12 +283,84 @@
    "ex": "An [eagle] was flying high above the mountains."
   },
   {
+   "en": "engaged",
+   "de": "verlobt; besetzt",
+   "fake": "engagiert",
+   "fakeEn": "committed, dedicated",
+   "lvl": 3,
+   "ex": "My sister got [engaged] last week."
+  },
+  {
+   "en": "eventually",
+   "de": "schließlich, letztendlich",
+   "fake": "eventuell",
+   "fakeEn": "possibly, perhaps, maybe",
+   "lvl": 2,
+   "ex": "We waited for hours, but [eventually] the bus came."
+  },
+  {
+   "en": "fabric",
+   "de": "Stoff",
+   "fake": "Fabrik",
+   "fakeEn": "factory",
+   "lvl": 2,
+   "ex": "This shirt is made of a soft [fabric]."
+  },
+  {
+   "en": "familiar",
+   "de": "vertraut, bekannt",
+   "fake": "familiär",
+   "fakeEn": "family; informal",
+   "lvl": 2,
+   "ex": "Her face looks [familiar] – have we met before?"
+  },
+  {
+   "en": "fantasy",
+   "de": "Fantasy; Wunschtraum",
+   "fake": "Fantasie",
+   "fakeEn": "imagination",
+   "lvl": 2,
+   "ex": "Winning the lottery is just a [fantasy]."
+  },
+  {
    "en": "fast",
    "de": "schnell",
    "fake": "fast",
    "fakeEn": "almost, nearly",
    "lvl": 1,
    "ex": "Cheetahs can run very [fast]."
+  },
+  {
+   "en": "flipper",
+   "de": "Flosse",
+   "fake": "Flipper",
+   "fakeEn": "pinball machine",
+   "lvl": 2,
+   "ex": "Seals use their [flippers] to swim."
+  },
+  {
+   "en": "formula",
+   "de": "Formel",
+   "fake": "Formular",
+   "fakeEn": "form",
+   "lvl": 2,
+   "ex": "Learn this [formula] for the maths test."
+  },
+  {
+   "en": "fraction",
+   "de": "Bruchteil; Bruch (Mathe)",
+   "fake": "Fraktion",
+   "fakeEn": "parliamentary group",
+   "lvl": 3,
+   "ex": "Only a [fraction] of the money reached the poor."
+  },
+  {
+   "en": "genial",
+   "de": "freundlich, herzlich",
+   "fake": "genial",
+   "fakeEn": "brilliant, ingenious",
+   "lvl": 3,
+   "ex": "Our host was a [genial] old man."
   },
   {
    "en": "gift",
@@ -131,6 +403,38 @@
    "ex": "The film was about a journey through [hell]."
   },
   {
+   "en": "herb",
+   "de": "Kraut, Gewürzpflanze",
+   "fake": "herb",
+   "fakeEn": "bitter, tart; dry (wine)",
+   "lvl": 2,
+   "ex": "Basil is my favourite [herb]."
+  },
+  {
+   "en": "herd",
+   "de": "Herde",
+   "fake": "Herd",
+   "fakeEn": "cooker, stove",
+   "lvl": 2,
+   "ex": "A [herd] of cows was standing in the field."
+  },
+  {
+   "en": "high school",
+   "de": "weiterführende Schule (USA)",
+   "fake": "Hochschule",
+   "fakeEn": "university, college",
+   "lvl": 1,
+   "ex": "My cousin goes to [high school] in Ohio."
+  },
+  {
+   "en": "home office",
+   "de": "Innenministerium (GB)",
+   "fake": "Homeoffice",
+   "fakeEn": "working from home",
+   "lvl": 3,
+   "ex": "The [Home Office] is responsible for immigration in the UK."
+  },
+  {
    "en": "hose",
    "de": "Schlauch",
    "fake": "Hose",
@@ -147,252 +451,12 @@
    "ex": "We stayed in a small [hut] in the mountains."
   },
   {
-   "en": "kind",
-   "de": "nett, freundlich",
-   "fake": "Kind",
-   "fakeEn": "child",
-   "lvl": 1,
-   "ex": "It was very [kind] of you to help me."
-  },
-  {
-   "en": "map",
-   "de": "Landkarte, Stadtplan",
-   "fake": "Mappe",
-   "fakeEn": "folder",
-   "lvl": 1,
-   "ex": "Let's look at the [map] to find the station."
-  },
-  {
-   "en": "meal",
-   "de": "Mahlzeit, Essen",
-   "fake": "Mehl",
-   "fakeEn": "flour",
-   "lvl": 1,
-   "ex": "Breakfast is the most important [meal] of the day."
-  },
-  {
-   "en": "mist",
-   "de": "Nebel, Dunst",
-   "fake": "Mist",
-   "fakeEn": "manure; rubbish, nonsense",
-   "lvl": 1,
-   "ex": "The hills were covered in [mist] this morning."
-  },
-  {
-   "en": "note",
-   "de": "Notiz, Zettel; Note (Musik)",
-   "fake": "Note (Schulnote)",
-   "fakeEn": "mark, grade",
-   "lvl": 1,
-   "ex": "I left a [note] on the fridge for Mum."
-  },
-  {
-   "en": "rat",
-   "de": "Ratte",
-   "fake": "Rat",
-   "fakeEn": "advice; council",
-   "lvl": 1,
-   "ex": "There was a [rat] in the cellar!"
-  },
-  {
-   "en": "rock",
-   "de": "Fels, Gestein; Rockmusik",
-   "fake": "Rock",
-   "fakeEn": "skirt",
-   "lvl": 1,
-   "ex": "We sat on a big [rock] by the sea."
-  },
-  {
-   "en": "see",
-   "de": "sehen",
-   "fake": "See",
-   "fakeEn": "lake",
-   "lvl": 1,
-   "ex": "Can you [see] the castle on the hill?"
-  },
-  {
-   "en": "spend",
-   "de": "ausgeben (Geld); verbringen (Zeit)",
-   "fake": "spenden",
-   "fakeEn": "donate",
-   "lvl": 1,
-   "ex": "We [spend] every summer at the coast."
-  },
-  {
-   "en": "stern",
-   "de": "streng",
-   "fake": "Stern",
-   "fakeEn": "star",
-   "lvl": 1,
-   "ex": "Our new teacher is very [stern]."
-  },
-  {
-   "en": "stool",
-   "de": "Hocker",
-   "fake": "Stuhl",
-   "fakeEn": "chair",
-   "lvl": 1,
-   "ex": "The children sat on wooden [stools]."
-  },
-  {
-   "en": "wand",
-   "de": "Zauberstab",
-   "fake": "Wand",
-   "fakeEn": "wall",
-   "lvl": 1,
-   "ex": "The wizard waved his [wand]."
-  },
-  {
-   "en": "who",
-   "de": "wer",
-   "fake": "wo",
-   "fakeEn": "where",
-   "lvl": 1,
-   "ex": "[Who] is your best friend?"
-  },
-  {
-   "en": "will",
-   "de": "wird / werden (Zukunft)",
-   "fake": "will (wollen)",
-   "fakeEn": "want",
-   "lvl": 1,
-   "ex": "It [will] rain tomorrow."
-  },
-  {
-   "en": "actual",
-   "de": "tatsächlich, eigentlich",
-   "fake": "aktuell",
-   "fakeEn": "current, up-to-date",
-   "lvl": 2,
-   "ex": "The [actual] cost was much higher than we thought."
-  },
-  {
-   "en": "actually",
-   "de": "eigentlich, tatsächlich",
-   "fake": "aktuell",
-   "fakeEn": "currently",
-   "lvl": 2,
-   "ex": "I thought it was easy, but it's [actually] quite hard."
-  },
-  {
-   "en": "billion",
-   "de": "Milliarde",
-   "fake": "Billion",
-   "fakeEn": "trillion",
-   "lvl": 2,
-   "ex": "About eight [billion] people live on Earth."
-  },
-  {
-   "en": "blame",
-   "de": "beschuldigen, die Schuld geben",
-   "fake": "sich blamieren",
-   "fakeEn": "embarrass yourself, make a fool of yourself",
-   "lvl": 2,
-   "ex": "Don't [blame] me – it wasn't my fault!"
-  },
-  {
-   "en": "brand",
-   "de": "Marke",
-   "fake": "Brand",
-   "fakeEn": "fire",
-   "lvl": 2,
-   "ex": "Which [brand] of trainers do you like best?"
-  },
-  {
-   "en": "brief",
-   "de": "kurz",
-   "fake": "Brief",
-   "fakeEn": "letter",
-   "lvl": 2,
-   "ex": "The head teacher gave a [brief] speech."
-  },
-  {
-   "en": "caution",
-   "de": "Vorsicht",
-   "fake": "Kaution",
-   "fakeEn": "deposit",
-   "lvl": 2,
-   "ex": "Please drive with [caution] – the road is icy."
-  },
-  {
-   "en": "chips",
-   "de": "Pommes frites (BE)",
-   "fake": "Chips",
-   "fakeEn": "crisps (BE)",
-   "lvl": 2,
-   "ex": "We had fish and [chips] by the sea."
-  },
-  {
-   "en": "critic",
-   "de": "Kritiker, Kritikerin",
-   "fake": "Kritik",
-   "fakeEn": "criticism; review",
-   "lvl": 2,
-   "ex": "The film [critic] gave it five stars."
-  },
-  {
-   "en": "dome",
-   "de": "Kuppel",
-   "fake": "Dom",
-   "fakeEn": "cathedral",
-   "lvl": 2,
-   "ex": "The [dome] of St Paul's is famous."
-  },
-  {
-   "en": "dose",
-   "de": "Dosis",
-   "fake": "Dose",
-   "fakeEn": "tin, can",
-   "lvl": 2,
-   "ex": "Take one [dose] of this medicine every morning."
-  },
-  {
-   "en": "eventually",
-   "de": "schließlich, letztendlich",
-   "fake": "eventuell",
-   "fakeEn": "possibly, perhaps, maybe",
-   "lvl": 2,
-   "ex": "We waited for hours, but [eventually] the bus came."
-  },
-  {
-   "en": "fabric",
-   "de": "Stoff",
-   "fake": "Fabrik",
-   "fakeEn": "factory",
-   "lvl": 2,
-   "ex": "This shirt is made of a soft [fabric]."
-  },
-  {
-   "en": "familiar",
-   "de": "vertraut, bekannt",
-   "fake": "familiär",
-   "fakeEn": "family; informal",
-   "lvl": 2,
-   "ex": "Her face looks [familiar] – have we met before?"
-  },
-  {
-   "en": "flipper",
-   "de": "Flosse",
-   "fake": "Flipper",
-   "fakeEn": "pinball machine",
-   "lvl": 2,
-   "ex": "Seals use their [flippers] to swim."
-  },
-  {
-   "en": "formula",
-   "de": "Formel",
-   "fake": "Formular",
-   "fakeEn": "form",
-   "lvl": 2,
-   "ex": "Learn this [formula] for the maths test."
-  },
-  {
-   "en": "herb",
-   "de": "Kraut, Gewürzpflanze",
-   "fake": "herb",
-   "fakeEn": "bitter, tart; dry (wine)",
-   "lvl": 2,
-   "ex": "Basil is my favourite [herb]."
+   "en": "infusion",
+   "de": "Aufguss; Zufuhr",
+   "fake": "Infusion",
+   "fakeEn": "drip",
+   "lvl": 3,
+   "ex": "An [infusion] of money saved the company."
   },
   {
    "en": "irritated",
@@ -401,6 +465,22 @@
    "fakeEn": "confused",
    "lvl": 2,
    "ex": "She was [irritated] because the bus was late again."
+  },
+  {
+   "en": "kind",
+   "de": "nett, freundlich",
+   "fake": "Kind",
+   "fakeEn": "child",
+   "lvl": 1,
+   "ex": "It was very [kind] of you to help me."
+  },
+  {
+   "en": "labour",
+   "de": "Arbeit (körperlich)",
+   "fake": "Labor",
+   "fakeEn": "laboratory, lab",
+   "lvl": 2,
+   "ex": "Building the wall took weeks of hard [labour]."
   },
   {
    "en": "lack",
@@ -427,12 +507,36 @@
    "ex": "The film [lasts] two hours."
   },
   {
+   "en": "lecture",
+   "de": "Vorlesung, Vortrag",
+   "fake": "Lektüre",
+   "fakeEn": "reading (material)",
+   "lvl": 3,
+   "ex": "The professor gave a [lecture] on climate change."
+  },
+  {
    "en": "list",
    "de": "Liste",
    "fake": "List",
    "fakeEn": "trick, cunning",
    "lvl": 2,
    "ex": "Write a shopping [list] before you go."
+  },
+  {
+   "en": "local",
+   "de": "örtlich, einheimisch",
+   "fake": "Lokal",
+   "fakeEn": "pub, restaurant",
+   "lvl": 2,
+   "ex": "We buy our bread at the [local] bakery."
+  },
+  {
+   "en": "lust",
+   "de": "(starke) Begierde, Gier",
+   "fake": "Lust (auf etwas)",
+   "fakeEn": "feel like, want",
+   "lvl": 3,
+   "ex": "His [lust] for power was dangerous."
   },
   {
    "en": "mantle",
@@ -443,12 +547,36 @@
    "ex": "The king wore a red [mantle]."
   },
   {
+   "en": "map",
+   "de": "Landkarte, Stadtplan",
+   "fake": "Mappe",
+   "fakeEn": "folder",
+   "lvl": 1,
+   "ex": "Let's look at the [map] to find the station."
+  },
+  {
    "en": "marmalade",
    "de": "Orangenmarmelade",
    "fake": "Marmelade",
    "fakeEn": "jam",
    "lvl": 2,
    "ex": "I like toast with orange [marmalade]."
+  },
+  {
+   "en": "massive",
+   "de": "riesig, gewaltig",
+   "fake": "massiv",
+   "fakeEn": "solid",
+   "lvl": 3,
+   "ex": "The storm caused [massive] damage."
+  },
+  {
+   "en": "meal",
+   "de": "Mahlzeit, Essen",
+   "fake": "Mehl",
+   "fakeEn": "flour",
+   "lvl": 1,
+   "ex": "Breakfast is the most important [meal] of the day."
   },
   {
    "en": "menu",
@@ -459,12 +587,28 @@
    "ex": "Could we see the [menu], please?"
   },
   {
+   "en": "mist",
+   "de": "Nebel, Dunst",
+   "fake": "Mist",
+   "fakeEn": "manure; rubbish, nonsense",
+   "lvl": 1,
+   "ex": "The hills were covered in [mist] this morning."
+  },
+  {
    "en": "mobbing",
    "de": "Bedrängen (durch eine Menge)",
    "fake": "Mobbing",
    "fakeEn": "bullying",
    "lvl": 2,
    "ex": "The singer was hurt in the [mobbing] by fans."
+  },
+  {
+   "en": "murder",
+   "de": "Mord; ermorden",
+   "fake": "Mörder",
+   "fakeEn": "murderer",
+   "lvl": 2,
+   "ex": "The police are investigating the [murder]."
   },
   {
    "en": "mutter",
@@ -475,268 +619,52 @@
    "ex": "He [muttered] something and left the room."
   },
   {
+   "en": "nervous",
+   "de": "nervös",
+   "fake": "nervig",
+   "fakeEn": "annoying",
+   "lvl": 1,
+   "ex": "I'm always [nervous] before a test."
+  },
+  {
+   "en": "note",
+   "de": "Notiz, Zettel; Note (Musik)",
+   "fake": "Note (Schulnote)",
+   "fakeEn": "mark, grade",
+   "lvl": 1,
+   "ex": "I left a [note] on the fridge for Mum."
+  },
+  {
+   "en": "notice",
+   "de": "Aushang; bemerken",
+   "fake": "Notiz",
+   "fakeEn": "note",
+   "lvl": 2,
+   "ex": "Did you [notice] her new haircut?"
+  },
+  {
+   "en": "novel",
+   "de": "Roman",
+   "fake": "Novelle",
+   "fakeEn": "novella",
+   "lvl": 2,
+   "ex": "I'm reading a [novel] by a Scottish writer."
+  },
+  {
+   "en": "objective",
+   "de": "Ziel; sachlich",
+   "fake": "Objektiv",
+   "fakeEn": "lens",
+   "lvl": 3,
+   "ex": "Our main [objective] is to reduce waste."
+  },
+  {
    "en": "oldtimer",
    "de": "alter Hase, Veteran",
    "fake": "Oldtimer",
    "fakeEn": "vintage car, classic car",
    "lvl": 2,
    "ex": "He's an [oldtimer] in this club – he's been here for 40 years."
-  },
-  {
-   "en": "pension",
-   "de": "Rente",
-   "fake": "Pension",
-   "fakeEn": "guesthouse, B&B",
-   "lvl": 2,
-   "ex": "My grandma lives on a small [pension]."
-  },
-  {
-   "en": "pest",
-   "de": "Schädling; Nervensack",
-   "fake": "Pest",
-   "fakeEn": "plague",
-   "lvl": 2,
-   "ex": "My little brother is such a [pest]!"
-  },
-  {
-   "en": "photograph",
-   "de": "Foto",
-   "fake": "Fotograf",
-   "fakeEn": "photographer",
-   "lvl": 2,
-   "ex": "She took a [photograph] of the sunset."
-  },
-  {
-   "en": "prospect",
-   "de": "Aussicht",
-   "fake": "Prospekt",
-   "fakeEn": "brochure, leaflet",
-   "lvl": 2,
-   "ex": "The [prospect] of a holiday made us happy."
-  },
-  {
-   "en": "receipt",
-   "de": "Quittung, Kassenbon",
-   "fake": "Rezept",
-   "fakeEn": "recipe; prescription",
-   "lvl": 2,
-   "ex": "Keep the [receipt] in case you want to return it."
-  },
-  {
-   "en": "rent",
-   "de": "Miete",
-   "fake": "Rente",
-   "fakeEn": "pension",
-   "lvl": 2,
-   "ex": "The [rent] for our flat is very high."
-  },
-  {
-   "en": "roman",
-   "de": "römisch; Römer",
-   "fake": "Roman",
-   "fakeEn": "novel",
-   "lvl": 2,
-   "ex": "We visited an old [Roman] bath in England."
-  },
-  {
-   "en": "sensible",
-   "de": "vernünftig",
-   "fake": "sensibel",
-   "fakeEn": "sensitive",
-   "lvl": 2,
-   "ex": "Wearing a helmet is a [sensible] thing to do."
-  },
-  {
-   "en": "slip",
-   "de": "ausrutschen",
-   "fake": "Slip",
-   "fakeEn": "pants, briefs",
-   "lvl": 2,
-   "ex": "Be careful not to [slip] on the ice."
-  },
-  {
-   "en": "smoking",
-   "de": "Rauchen",
-   "fake": "Smoking",
-   "fakeEn": "dinner jacket, tuxedo",
-   "lvl": 2,
-   "ex": "[Smoking] is bad for your health."
-  },
-  {
-   "en": "spare",
-   "de": "übrig, Ersatz-",
-   "fake": "sparen",
-   "fakeEn": "save",
-   "lvl": 2,
-   "ex": "Have you got a [spare] pen?"
-  },
-  {
-   "en": "still",
-   "de": "noch (immer)",
-   "fake": "still",
-   "fakeEn": "quiet, silent",
-   "lvl": 2,
-   "ex": "Are you [still] hungry?"
-  },
-  {
-   "en": "stock",
-   "de": "Vorrat; Aktie",
-   "fake": "Stock",
-   "fakeEn": "stick; floor (Etage)",
-   "lvl": 2,
-   "ex": "The shop has a big [stock] of games."
-  },
-  {
-   "en": "stuff",
-   "de": "Zeug, Kram",
-   "fake": "Stoff",
-   "fakeEn": "fabric, material",
-   "lvl": 2,
-   "ex": "There's a lot of [stuff] in my bag."
-  },
-  {
-   "en": "sympathetic",
-   "de": "mitfühlend, verständnisvoll",
-   "fake": "sympathisch",
-   "fakeEn": "nice, likeable",
-   "lvl": 2,
-   "ex": "My friend was very [sympathetic] when my cat died."
-  },
-  {
-   "en": "taste",
-   "de": "schmecken; Geschmack",
-   "fake": "Taste",
-   "fakeEn": "key, button",
-   "lvl": 2,
-   "ex": "This cake [tastes] delicious."
-  },
-  {
-   "en": "wink",
-   "de": "zwinkern",
-   "fake": "winken",
-   "fakeEn": "wave",
-   "lvl": 2,
-   "ex": "He [winked] at me to show it was a joke."
-  },
-  {
-   "en": "wonder",
-   "de": "sich fragen",
-   "fake": "sich wundern",
-   "fakeEn": "be surprised",
-   "lvl": 2,
-   "ex": "I [wonder] where my keys are."
-  },
-  {
-   "en": "blank",
-   "de": "leer, unbeschrieben",
-   "fake": "blank",
-   "fakeEn": "shiny, polished",
-   "lvl": 3,
-   "ex": "Write your name on the [blank] line."
-  },
-  {
-   "en": "closet",
-   "de": "(Wand-)Schrank (AE)",
-   "fake": "Klosett",
-   "fakeEn": "toilet",
-   "lvl": 3,
-   "ex": "Hang your coat in the [closet]."
-  },
-  {
-   "en": "concurrence",
-   "de": "Übereinstimmung",
-   "fake": "Konkurrenz",
-   "fakeEn": "competition",
-   "lvl": 3,
-   "ex": "There was general [concurrence] on the plan."
-  },
-  {
-   "en": "confession",
-   "de": "Geständnis",
-   "fake": "Konfession",
-   "fakeEn": "denomination, religion",
-   "lvl": 3,
-   "ex": "The thief made a full [confession]."
-  },
-  {
-   "en": "consequent",
-   "de": "sich ergebend, folgend",
-   "fake": "konsequent",
-   "fakeEn": "consistent",
-   "lvl": 3,
-   "ex": "The storm and the [consequent] floods destroyed many homes."
-  },
-  {
-   "en": "corn",
-   "de": "Mais (AE); Getreide (BE)",
-   "fake": "Korn",
-   "fakeEn": "grain",
-   "lvl": 3,
-   "ex": "We had [corn] on the cob at the barbecue."
-  },
-  {
-   "en": "cure",
-   "de": "Heilung, Heilmittel",
-   "fake": "Kur",
-   "fakeEn": "health cure, stay at a spa",
-   "lvl": 3,
-   "ex": "Scientists are looking for a [cure] for the disease."
-  },
-  {
-   "en": "decent",
-   "de": "anständig, ordentlich",
-   "fake": "dezent",
-   "fakeEn": "discreet, subtle",
-   "lvl": 3,
-   "ex": "He earns a [decent] salary."
-  },
-  {
-   "en": "engaged",
-   "de": "verlobt; besetzt",
-   "fake": "engagiert",
-   "fakeEn": "committed, dedicated",
-   "lvl": 3,
-   "ex": "My sister got [engaged] last week."
-  },
-  {
-   "en": "genial",
-   "de": "freundlich, herzlich",
-   "fake": "genial",
-   "fakeEn": "brilliant, ingenious",
-   "lvl": 3,
-   "ex": "Our host was a [genial] old man."
-  },
-  {
-   "en": "home office",
-   "de": "Innenministerium (GB)",
-   "fake": "Homeoffice",
-   "fakeEn": "working from home",
-   "lvl": 3,
-   "ex": "The [Home Office] is responsible for immigration in the UK."
-  },
-  {
-   "en": "infusion",
-   "de": "Aufguss; Zufuhr",
-   "fake": "Infusion",
-   "fakeEn": "drip",
-   "lvl": 3,
-   "ex": "An [infusion] of money saved the company."
-  },
-  {
-   "en": "lecture",
-   "de": "Vorlesung, Vortrag",
-   "fake": "Lektüre",
-   "fakeEn": "reading (material)",
-   "lvl": 3,
-   "ex": "The professor gave a [lecture] on climate change."
-  },
-  {
-   "en": "lust",
-   "de": "(starke) Begierde, Gier",
-   "fake": "Lust (auf etwas)",
-   "fakeEn": "feel like, want",
-   "lvl": 3,
-   "ex": "His [lust] for power was dangerous."
   },
   {
    "en": "ordinary",
@@ -771,6 +699,22 @@
    "ex": "Start a new [paragraph] for each idea."
   },
   {
+   "en": "parole",
+   "de": "Bewährung (Haft)",
+   "fake": "Parole",
+   "fakeEn": "slogan",
+   "lvl": 3,
+   "ex": "He was released on [parole] after five years."
+  },
+  {
+   "en": "pass",
+   "de": "bestehen; reichen; vorbeigehen",
+   "fake": "Pass",
+   "fakeEn": "passport",
+   "lvl": 2,
+   "ex": "Could you [pass] me the salt, please?"
+  },
+  {
    "en": "pathetic",
    "de": "erbärmlich, kläglich",
    "fake": "pathetisch",
@@ -779,12 +723,92 @@
    "ex": "That was a [pathetic] excuse!"
   },
   {
+   "en": "pension",
+   "de": "Rente",
+   "fake": "Pension",
+   "fakeEn": "guesthouse, B&B",
+   "lvl": 2,
+   "ex": "My grandma lives on a small [pension]."
+  },
+  {
+   "en": "personal",
+   "de": "persönlich",
+   "fake": "Personal",
+   "fakeEn": "staff",
+   "lvl": 2,
+   "ex": "That's a very [personal] question."
+  },
+  {
+   "en": "pest",
+   "de": "Schädling; Nervensack",
+   "fake": "Pest",
+   "fakeEn": "plague",
+   "lvl": 2,
+   "ex": "My little brother is such a [pest]!"
+  },
+  {
+   "en": "photograph",
+   "de": "Foto",
+   "fake": "Fotograf",
+   "fakeEn": "photographer",
+   "lvl": 2,
+   "ex": "She took a [photograph] of the sunset."
+  },
+  {
    "en": "physician",
    "de": "Arzt, Ärztin",
    "fake": "Physiker",
    "fakeEn": "physicist",
    "lvl": 3,
    "ex": "You should see a [physician] about that cough."
+  },
+  {
+   "en": "pickle",
+   "de": "Essiggurke",
+   "fake": "Pickel",
+   "fakeEn": "spot, pimple",
+   "lvl": 1,
+   "ex": "Would you like a [pickle] with your burger?"
+  },
+  {
+   "en": "pony",
+   "de": "Pony (Tier)",
+   "fake": "Pony (Frisur)",
+   "fakeEn": "fringe (BE), bangs (AE)",
+   "lvl": 2,
+   "ex": "My little sister rides a [pony] every Saturday."
+  },
+  {
+   "en": "pregnant",
+   "de": "schwanger",
+   "fake": "prägnant",
+   "fakeEn": "concise, to the point",
+   "lvl": 2,
+   "ex": "My aunt is [pregnant] with twins."
+  },
+  {
+   "en": "probe",
+   "de": "Sonde; untersuchen",
+   "fake": "Probe",
+   "fakeEn": "rehearsal; sample, test",
+   "lvl": 3,
+   "ex": "The [probe] landed on Mars last year."
+  },
+  {
+   "en": "promotion",
+   "de": "Beförderung; Werbeaktion",
+   "fake": "Promotion",
+   "fakeEn": "doctorate, PhD",
+   "lvl": 3,
+   "ex": "She got a [promotion] and now leads the team."
+  },
+  {
+   "en": "prospect",
+   "de": "Aussicht",
+   "fake": "Prospekt",
+   "fakeEn": "brochure, leaflet",
+   "lvl": 2,
+   "ex": "The [prospect] of a holiday made us happy."
   },
   {
    "en": "provision",
@@ -811,12 +835,76 @@
    "ex": "A [quark] is smaller than a proton."
   },
   {
+   "en": "rat",
+   "de": "Ratte",
+   "fake": "Rat",
+   "fakeEn": "advice; council",
+   "lvl": 1,
+   "ex": "There was a [rat] in the cellar!"
+  },
+  {
    "en": "rate",
    "de": "Rate (Quote); Tarif",
    "fake": "Rate",
    "fakeEn": "instalment",
    "lvl": 3,
    "ex": "The unemployment [rate] has fallen."
+  },
+  {
+   "en": "receipt",
+   "de": "Quittung, Kassenbon",
+   "fake": "Rezept",
+   "fakeEn": "recipe; prescription",
+   "lvl": 2,
+   "ex": "Keep the [receipt] in case you want to return it."
+  },
+  {
+   "en": "rent",
+   "de": "Miete",
+   "fake": "Rente",
+   "fakeEn": "pension",
+   "lvl": 2,
+   "ex": "The [rent] for our flat is very high."
+  },
+  {
+   "en": "rock",
+   "de": "Fels, Gestein; Rockmusik",
+   "fake": "Rock",
+   "fakeEn": "skirt",
+   "lvl": 1,
+   "ex": "We sat on a big [rock] by the sea."
+  },
+  {
+   "en": "roman",
+   "de": "römisch; Römer",
+   "fake": "Roman",
+   "fakeEn": "novel",
+   "lvl": 2,
+   "ex": "We visited an old [Roman] bath in England."
+  },
+  {
+   "en": "sect",
+   "de": "Sekte",
+   "fake": "Sekt",
+   "fakeEn": "sparkling wine",
+   "lvl": 3,
+   "ex": "He left the [sect] and started a new life."
+  },
+  {
+   "en": "see",
+   "de": "sehen",
+   "fake": "See",
+   "fakeEn": "lake",
+   "lvl": 1,
+   "ex": "Can you [see] the castle on the hill?"
+  },
+  {
+   "en": "sensible",
+   "de": "vernünftig",
+   "fake": "sensibel",
+   "fakeEn": "sensitive",
+   "lvl": 2,
+   "ex": "Wearing a helmet is a [sensible] thing to do."
   },
   {
    "en": "serious",
@@ -827,12 +915,124 @@
    "ex": "Are you [serious]? That's amazing!"
   },
   {
+   "en": "slip",
+   "de": "ausrutschen",
+   "fake": "Slip",
+   "fakeEn": "pants, briefs",
+   "lvl": 2,
+   "ex": "Be careful not to [slip] on the ice."
+  },
+  {
+   "en": "smoking",
+   "de": "Rauchen",
+   "fake": "Smoking",
+   "fakeEn": "dinner jacket, tuxedo",
+   "lvl": 2,
+   "ex": "[Smoking] is bad for your health."
+  },
+  {
+   "en": "spare",
+   "de": "übrig, Ersatz-",
+   "fake": "sparen",
+   "fakeEn": "save",
+   "lvl": 2,
+   "ex": "Have you got a [spare] pen?"
+  },
+  {
+   "en": "spend",
+   "de": "ausgeben (Geld); verbringen (Zeit)",
+   "fake": "spenden",
+   "fakeEn": "donate",
+   "lvl": 1,
+   "ex": "We [spend] every summer at the coast."
+  },
+  {
+   "en": "spleen",
+   "de": "Milz",
+   "fake": "Spleen",
+   "fakeEn": "quirk, obsession",
+   "lvl": 3,
+   "ex": "The [spleen] is an organ near the stomach."
+  },
+  {
    "en": "stark",
    "de": "krass, deutlich; kahl",
    "fake": "stark",
    "fakeEn": "strong",
    "lvl": 3,
    "ex": "There is a [stark] difference between the two cities."
+  },
+  {
+   "en": "stern",
+   "de": "streng",
+   "fake": "Stern",
+   "fakeEn": "star",
+   "lvl": 1,
+   "ex": "Our new teacher is very [stern]."
+  },
+  {
+   "en": "still",
+   "de": "noch (immer)",
+   "fake": "still",
+   "fakeEn": "quiet, silent",
+   "lvl": 2,
+   "ex": "Are you [still] hungry?"
+  },
+  {
+   "en": "stock",
+   "de": "Vorrat; Aktie",
+   "fake": "Stock",
+   "fakeEn": "stick; floor (Etage)",
+   "lvl": 2,
+   "ex": "The shop has a big [stock] of games."
+  },
+  {
+   "en": "stool",
+   "de": "Hocker",
+   "fake": "Stuhl",
+   "fakeEn": "chair",
+   "lvl": 1,
+   "ex": "The children sat on wooden [stools]."
+  },
+  {
+   "en": "stuff",
+   "de": "Zeug, Kram",
+   "fake": "Stoff",
+   "fakeEn": "fabric, material",
+   "lvl": 2,
+   "ex": "There's a lot of [stuff] in my bag."
+  },
+  {
+   "en": "sympathetic",
+   "de": "mitfühlend, verständnisvoll",
+   "fake": "sympathisch",
+   "fakeEn": "nice, likeable",
+   "lvl": 2,
+   "ex": "My friend was very [sympathetic] when my cat died."
+  },
+  {
+   "en": "tag",
+   "de": "Etikett, Schild; markieren",
+   "fake": "Tag",
+   "fakeEn": "day",
+   "lvl": 1,
+   "ex": "Cut the price [tag] off your new T-shirt."
+  },
+  {
+   "en": "taste",
+   "de": "schmecken; Geschmack",
+   "fake": "Taste",
+   "fakeEn": "key, button",
+   "lvl": 2,
+   "ex": "This cake [tastes] delicious."
+  },
+  {
+   "en": "technique",
+   "de": "Methode, Verfahren",
+   "fake": "Technik (Geräte)",
+   "fakeEn": "technology",
+   "lvl": 2,
+   "ex": "She has a great [technique] for learning words."
   },
   {
    "en": "undertaker",
@@ -843,12 +1043,60 @@
    "ex": "The [undertaker] organised the funeral."
   },
   {
+   "en": "wand",
+   "de": "Zauberstab",
+   "fake": "Wand",
+   "fakeEn": "wall",
+   "lvl": 1,
+   "ex": "The wizard waved his [wand]."
+  },
+  {
    "en": "warehouse",
    "de": "Lagerhaus",
    "fake": "Warenhaus",
    "fakeEn": "department store",
    "lvl": 3,
    "ex": "The goods are stored in a huge [warehouse]."
+  },
+  {
+   "en": "where",
+   "de": "wo",
+   "fake": "wer",
+   "fakeEn": "who",
+   "lvl": 1,
+   "ex": "[Where] do you live?"
+  },
+  {
+   "en": "who",
+   "de": "wer",
+   "fake": "wo",
+   "fakeEn": "where",
+   "lvl": 1,
+   "ex": "[Who] is your best friend?"
+  },
+  {
+   "en": "will",
+   "de": "wird / werden (Zukunft)",
+   "fake": "will (wollen)",
+   "fakeEn": "want",
+   "lvl": 1,
+   "ex": "It [will] rain tomorrow."
+  },
+  {
+   "en": "wink",
+   "de": "zwinkern",
+   "fake": "winken",
+   "fakeEn": "wave",
+   "lvl": 2,
+   "ex": "He [winked] at me to show it was a joke."
+  },
+  {
+   "en": "wonder",
+   "de": "sich fragen",
+   "fake": "sich wundern",
+   "fakeEn": "be surprised",
+   "lvl": 2,
+   "ex": "I [wonder] where my keys are."
   }
  ],
  "schein": [
@@ -1025,6 +1273,90 @@
    ],
    "lvl": 3,
    "ex": "We booked a [last-minute holiday] to Greece."
+  },
+  {
+   "de": "Happy End",
+   "en": [
+    "happy ending"
+   ],
+   "lvl": 1,
+   "ex": "The film has a [happy ending]."
+  },
+  {
+   "de": "Fitnessstudio",
+   "en": [
+    "gym",
+    "fitness centre"
+   ],
+   "lvl": 1,
+   "ex": "I go to the [gym] three times a week."
+  },
+  {
+   "de": "Notebook",
+   "en": [
+    "laptop"
+   ],
+   "lvl": 1,
+   "ex": "I do my homework on my [laptop]."
+  },
+  {
+   "de": "Kicker",
+   "en": [
+    "table football",
+    "foosball"
+   ],
+   "lvl": 1,
+   "ex": "We play [table football] in the youth club."
+  },
+  {
+   "de": "Body",
+   "en": [
+    "bodysuit"
+   ],
+   "lvl": 2,
+   "ex": "The baby is wearing a white [bodysuit]."
+  },
+  {
+   "de": "Tramper",
+   "en": [
+    "hitchhiker"
+   ],
+   "lvl": 2,
+   "ex": "We picked up a [hitchhiker] on the way to Bath."
+  },
+  {
+   "de": "Beautycase",
+   "en": [
+    "toiletry bag",
+    "vanity case"
+   ],
+   "lvl": 2,
+   "ex": "I packed my toothbrush in my [toiletry bag]."
+  },
+  {
+   "de": "Backshop",
+   "en": [
+    "bakery"
+   ],
+   "lvl": 2,
+   "ex": "I bought rolls at the [bakery] near the station."
+  },
+  {
+   "de": "Messie",
+   "en": [
+    "hoarder"
+   ],
+   "lvl": 3,
+   "ex": "Her neighbour is a [hoarder] – his flat is full of old newspapers."
+  },
+  {
+   "de": "Streetworker",
+   "en": [
+    "outreach worker",
+    "youth worker"
+   ],
+   "lvl": 3,
+   "ex": "An [outreach worker] talks to homeless teenagers."
   }
  ]
 }

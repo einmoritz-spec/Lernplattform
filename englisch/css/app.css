@@ -1178,3 +1178,35 @@ body.home .tabs{visibility:hidden}
 .reading .panel small{display:block;color:var(--muted);font-style:italic;margin-bottom:6px}
 .reading .bubble{display:block;background:#fff;border:1.5px solid var(--ink);border-radius:14px;padding:5px 10px;margin:4px 0;font-weight:600}
 .reading .poem{white-space:pre-line;font-style:italic;margin:0 0 16px}
+
+/* Bereiche mit wenigen Einträgen je Klasse: Raster statt Zeitleiste */
+.ar-grid.dicht{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.ar-grid.dicht .ar-card{min-height:0;padding:11px 13px 9px}
+.ar-grid.dicht .ar-top b{font-size:15px}
+.ar-kb{display:inline-block;font-style:normal;font-family:var(--font);font-size:11px;font-weight:700;letter-spacing:.03em;color:var(--muted);background:var(--surface-2);border-radius:5px;padding:2px 6px;margin-right:7px;vertical-align:2px}
+
+/* False-Friends-Liste kompakt: Zeilen statt Karten */
+.ff-list .ff-grid{grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:0 28px}
+.ff-list .ff-item{border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:8px 2px 7px}
+.ff-list .ff-item header{gap:8px;align-items:baseline}
+.ff-list .ff-en{font-size:16px}
+.ff-list .ff-de{font-size:14.5px}
+.ff-list .ff-act{opacity:0}
+.ff-list .ff-item:hover .ff-act{opacity:1}
+.ff-list .ff-act .icon-btn{width:24px;height:24px}
+.ff-not{margin:1px 0 0;font-size:13px;color:var(--muted)}
+.ff-not s{text-decoration-color:var(--bad);text-decoration-thickness:1.5px;color:var(--bad)}
+.ff-not.ff-ok{color:var(--ok);font-weight:600}
+.ff-list .ff-ex{margin:2px 0 0;font-size:13.5px;color:var(--muted);line-height:1.4}
+/* Überblick-Karten in den Erklärungen: kompakt in einer Zeile */
+.ff-grid:has(.ff-card){grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.ff-card{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;padding:9px 12px 8px;border-radius:9px}
+.ff-card .ff-word{font-size:17px;margin:0}
+.ff-card .ff-row{margin:0;font-size:14.5px;line-height:1.35}
+.ff-card .ff-key{display:none}
+.ff-card .ff-row{display:block}
+.ff-card .ff-trap{text-decoration-thickness:1.5px}
+.ff-card .ff-fix{flex-basis:100%;margin:2px 0 0;padding:0;border:0;font-size:12.5px}
+.ff-card .ff-row + .ff-row{flex-basis:100%}
+.ff-card .ff-truth{font-weight:700}
+.ff-card{align-content:flex-start}
