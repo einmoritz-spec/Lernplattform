@@ -9,6 +9,7 @@
   --papier:#faf8f4; --karte:#fff; --tinte:#1e2633; --grau:#6b7280; --hell:#9aa1ab; --linie:#e8e4dc; --flaeche:#f2efe8;
   --mathe:#2d6cdf; --mathe-hell:#e8f0fd; --deutsch:#e2513b; --deutsch-hell:#fdecea; --sachunterricht:#23935a; --sachunterricht-hell:#e5f5ec; --schulgarten:#7c8f1c; --schulgarten-hell:#f2f5e1;
   --akzent:#2d6cdf; --akzent-hell:#e8f0fd;
+  --zs-gm:#2d6cdf; --zs-gd:#e2513b; --zs-gs:#23935a; --zs-fm:#8a5cc7;
   --kopf:56px; --unter:44px; --rad:14px; --schatten:0 1px 2px rgba(30,38,51,.06),0 4px 14px rgba(30,38,51,.06);
 }
 body[data-fach=deutsch]{--akzent:var(--deutsch);--akzent-hell:var(--deutsch-hell)}
@@ -399,3 +400,67 @@ figure.bild figcaption{font-size:13px;color:var(--grau);margin-top:8px;text-alig
 .text table.tab th{background:var(--akzent-hell);color:var(--akzent);text-align:left;font-weight:800;padding:7px 12px}
 .text table.tab td{padding:6px 12px;border-top:1px solid var(--flaeche);vertical-align:top}
 .lin-wahl button,.a4 li .ziehen{position:relative}
+
+/* ---------- Zeitschriften ---------- */
+.zs-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.zs-raster.klein{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;margin-top:12px}
+.zs-karte{position:relative;display:flex;flex-direction:column;gap:5px;text-align:left;background:var(--karte);border-radius:12px;padding:12px 14px 11px 17px;box-shadow:var(--schatten);overflow:hidden;transition:transform .15s,box-shadow .15s}
+.zs-karte::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--zs)}
+.zs-karte:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(30,38,51,.07),0 10px 24px rgba(30,38,51,.09)}
+.zs-karte b{font-size:15px;line-height:1.3;font-weight:800}
+.zs-kopf{display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:800}
+.zs-heft{color:var(--zs);letter-spacing:.02em}
+.zs-heft small{font-weight:700;color:var(--hell);margin-left:5px}
+.zs-art{margin-left:auto;font-size:11px;font-weight:700;color:var(--grau);background:var(--flaeche);border-radius:6px;padding:1px 7px;white-space:nowrap}
+.zs-txt{font-size:13px;line-height:1.45;color:var(--grau);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.zs-fuss{display:flex;gap:8px;align-items:baseline;font-size:11.5px;font-weight:700;color:var(--hell);margin-top:auto;padding-top:2px;min-width:0}
+.zs-fuss > span:first-child:not(.zs-hn){color:var(--grau);flex:none}
+.zs-hn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zs-karte.klein{padding:9px 12px 9px 15px;gap:3px}
+.zs-karte.klein b{font-size:13.5px;font-weight:700}
+.zs-karte.klein .zs-fuss{display:none}
+
+.zs-detail{width:min(620px,92vw);background:var(--karte);border-radius:18px;padding:22px 28px 22px;box-shadow:0 30px 80px rgba(0,0,0,.25);max-height:78vh;overflow:auto}
+.zs-d-kopf{display:flex;align-items:baseline;gap:12px;font-size:12.5px;font-weight:700;border-left:4px solid var(--zs);padding-left:10px;margin-left:-14px}
+.zs-d-heft{color:var(--zs);text-decoration:none}
+.zs-d-heft i{font-style:normal;color:var(--grau)}
+.zs-d-heft:hover{text-decoration:underline}
+.zs-d-kopf .seite-link{margin-left:auto}
+.zs-detail h2{margin:10px 0 6px;font-size:22px;line-height:1.25;font-weight:800}
+.zs-d-meta{display:flex;gap:8px;align-items:center;font-size:12.5px;font-weight:700;color:var(--grau)}
+.zs-d-meta .zs-art{margin-left:0}
+.zs-d-text{margin:12px 0 10px;font-size:15.5px;line-height:1.6}
+.zs-d-mat{display:flex;gap:7px;align-items:flex-start;font-size:13.5px;color:var(--grau);margin:4px 0 10px}
+.zs-d-mat svg{width:16px;height:16px;flex:none;margin-top:3px}
+.zs-d-themen{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.zs-chip{font-size:12px;font-weight:700;text-decoration:none;padding:2px 9px;border-radius:8px;background:var(--flaeche);color:var(--grau)}
+a.zs-chip{color:var(--akzent)}
+a.zs-chip:hover{background:#e9e5dc}
+.zs-chip.did{background:#f1ebfa;color:#7a52b3}
+.zs-d-fuss{display:flex;gap:8px;margin-top:16px;padding-top:14px;border-top:1px solid var(--linie)}
+.knopf.leise{background:none}
+
+.zs-hefte{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-bottom:12px}
+.zs-heftkachel{position:relative;display:flex;flex-direction:column;gap:2px;text-decoration:none;background:var(--karte);border-radius:12px;padding:12px 14px 12px 58px;box-shadow:var(--schatten);min-height:72px;transition:transform .15s}
+.zs-heftkachel:hover{transform:translateY(-2px)}
+.zs-heftkachel .nr{position:absolute;left:12px;top:12px;width:36px;height:36px;border-radius:9px;background:var(--zs);color:#fff;font-weight:800;font-size:15px;display:grid;place-items:center}
+.zs-heftkachel b{font-size:14.5px;line-height:1.3}
+.zs-heftkachel small{font-size:12px;color:var(--hell);font-weight:700}
+.bereich-titel .n{font-size:13px;color:var(--hell);font-weight:700}
+
+.zs-baum .eintrag{display:flex;flex-direction:column;line-height:1.25}
+.zs-baum .eintrag small{font-size:11.5px;color:var(--hell);font-weight:600}
+.zs-h-kopf{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+.zs-h-kopf .nr{flex:none;width:52px;height:52px;border-radius:12px;background:var(--zs);color:#fff;font-weight:800;font-size:20px;display:grid;place-items:center}
+.zs-h-kopf h1{margin:0;font-size:26px;line-height:1.2}
+.zs-h-sub{font-size:13px;color:var(--grau);font-weight:700}
+.zs-h-kopf .rechts{margin-left:auto;display:flex;gap:8px;flex:none}
+.zs-gruppe h3{font-size:12px;font-weight:800;color:var(--hell);letter-spacing:.06em;text-transform:uppercase;margin:26px 0 6px}
+.zs-zeile{padding:12px 0;border-bottom:1px solid var(--linie);cursor:pointer}
+.zs-zeile:hover b{color:var(--akzent)}
+.zs-z-kopf{display:flex;align-items:baseline;gap:12px}
+.zs-z-kopf b{font-size:16px}
+.zs-z-meta{margin-left:auto;display:flex;gap:10px;font-size:12px;font-weight:700;color:var(--grau);flex:none}
+.zs-zeile p{margin:3px 0 6px;font-size:14.5px;color:var(--grau);line-height:1.5}
+.zs-zeile .zs-d-mat{margin:0 0 4px}
+@media (max-width:700px){.zs-h-kopf{flex-wrap:wrap}.zs-h-kopf .rechts{margin-left:0}}
