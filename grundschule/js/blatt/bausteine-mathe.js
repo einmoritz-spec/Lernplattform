@@ -561,7 +561,7 @@ baustein("zahlenstrahl", {
   neu: () => ({ anw: "Welche Zahlen sind markiert?", von: 0, bis: 20, schritt: 1, beschr: 5, anzahl: 4, modus: "ablesen" }),
   anw: "Welche Zahlen sind markiert?",
   f: [{ t: "zahl", k: "von", l: "Von", min: 0, max: 100000, gen: true }, { t: "zahl", k: "bis", l: "Bis", min: 1, max: 1000000, gen: true },
-    { t: "zahl", k: "schritt", l: "Schritt je Strich", min: 1, max: 10000, gen: true }, { t: "zahl", k: "beschr", l: "Beschriftung alle … Striche", min: 1, max: 50, gen: true },
+    { t: "zahl", k: "schritt", l: "Schritt je Strich", min: 1, max: 10000, gen: true }, { t: "zahl", k: "beschr", l: "Beschriftung (an jedem n-ten Strich)", min: 1, max: 50, gen: true },
     { t: "katwahl", k: "modus", l: "Aufgabe", o: [["Zahlen", [["ablesen", "Markierte Zahlen ablesen"], ["eintragen", "Zahlen eintragen"], ["leer", "Nur der Zahlenstrahl"]]], ["Entdecken", [["mitte", "Mitte zwischen zwei Zahlen"], ["nachbar", "Nachbarzehner/-hunderter"]]]], gen: true },
     { t: "zahl", k: "anzahl", l: "Anzahl", min: 0, max: 12, gen: true },
     { t: "an", k: "folge", l: "In gleichen Abständen (Muster)", gen: true }, { t: "zahl", k: "folgeSchritt", l: "Abstand (Striche)", min: 1, max: 50, gen: true, wenn: d => d.folge }, { t: "wuerfel" }],
