@@ -4,7 +4,7 @@
  "instruction": "Überfliege den Text und wähle die Hauptidee – so schnell du kannst.",
  "sets": [
   {
-   "title": "Hauptidee finden",
+   "title": "Einstieg (Hauptidee finden)",
    "mode": "choice",
    "seconds": 90,
    "items": [
@@ -111,7 +111,7 @@
    ]
   },
   {
-   "title": "Hauptidee: Berichte und Anzeigen",
+   "title": "Berichte (und Anzeigen)",
    "mode": "choice",
    "seconds": 90,
    "items": [

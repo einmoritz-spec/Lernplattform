@@ -4,7 +4,7 @@
  "instruction": "Suche nur die gefragte Information – nicht alles lesen!",
  "sets": [
   {
-   "title": "Details finden",
+   "title": "Einstieg (Details finden)",
    "mode": "choice",
    "seconds": 90,
    "items": [
@@ -111,7 +111,7 @@
    ]
   },
   {
-   "title": "Detail: Speisekarte, Stundenplan, Programm",
+   "title": "Detail: Alltagstexte (Speisekarte, Stundenplan, Programm)",
    "mode": "choice",
    "seconds": 90,
    "items": [
@@ -168,7 +168,7 @@
    ]
   },
   {
-   "title": "Detail: Texte mit Zahlen und Namen",
+   "title": "Zahlen & Namen (Texte mit Zahlen und Namen)",
    "mode": "choice",
    "seconds": 100,
    "items": [

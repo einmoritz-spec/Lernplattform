@@ -11,19 +11,26 @@ export function speed(set, ctx){
   const key = ctx.id, SEC = set.seconds || 60;
   let st = null;
   const TARGET = Math.min(10, set.items.length);
+  // Teile (z. B. Simple Past / Present / Perfect) wählbar – standardmäßig alle gemischt
+  const TAGS = [...new Set(set.items.map(it => it.tag).filter(Boolean))];
+  const short = t => t.replace(/\s*\(.*?\)\s*/g, ' ').replace(/^[^:]{2,12}:\s*/, '').replace(/,.*$/, '').trim();
+  let on; try { on = JSON.parse(sessionStorage.getItem('lae.blitz.' + key)) || null; } catch { on = null; }
+  if(!on || !on.length || on.some(t => !TAGS.includes(t))) on = [...TAGS];
+  const pool = () => set.items.map((it, i) => i).filter(i => !TAGS.length || on.includes(set.items[i].tag));
 
   function idle(res){
     card.body.innerHTML = `<div class="sp-idle">
       ${res ? `<div class="sp-res"><b>${res.ok}</b><span>richtig</span></div><div class="sp-res bad"><b>${res.bad}</b><span>falsch</span></div>${res.rec ? '<div class="sp-rec">Neuer Rekord!</div>' : ''}` : ''}
+      ${TAGS.length > 1 ? `<div class="sp-pick">${TAGS.map(t => `<button type="button" class="sp-chip${on.includes(t) ? ' on' : ''}" data-tag="${esc(t)}">${esc(short(t))}</button>`).join('')}</div>` : ''}
       <div class="sp-info"><span>${icon('play')} ${SEC} Sekunden</span><span>Rekord <b>${store.best(key)}</b></span></div>
       <button class="btn red sp-go" data-go>${res ? 'Nochmal' : 'Los geht\'s'}</button></div>`;
   }
   function next(){
-    if(st.pos >= st.order.length){ st.order = shuffle(set.items.map((_, i) => i)); st.pos = 0; }
+    if(st.pos >= st.order.length){ st.order = shuffle(pool()); st.pos = 0; }
     const it = set.items[st.order[st.pos]];
     const top = `<div class="sp-top"><div class="sp-time"><i style="width:${st.left / SEC * 100}%"></i><b>${st.left}</b></div>
       <span class="sp-n ok">${icon('check')}${st.ok}</span><span class="sp-n bad">${icon('x')}${st.bad}</span>${st.streak > 1 ? `<span class="sp-n streak">${st.streak}er-Serie</span>` : ''}</div>`;
-    const tag = it.tag ? `<div class="sp-tag">${esc(it.tag)}</div>` : '';
+    const tag = it.tag && on.length > 1 ? `<div class="sp-tag">${esc(short(it.tag))}</div>` : '';
     // Rückmeldung zur vorigen Aufgabe – mit der Aufgabe, damit klar ist, worauf sie sich bezieht
     const last = st.last ? `<div class="sp-last ${st.last.ok ? 'ok' : 'bad'}"><small>Eben:</small> ${esc(st.last.q)} → <b>${esc(st.last.sol)}</b> ${st.last.ok ? icon('check') : icon('x')}</div>` : '<div class="sp-last"></div>';
     if(set.mode === 'choice'){
@@ -50,7 +57,7 @@ export function speed(set, ctx){
   }
   card.body.addEventListener('click', e => {
     if(e.target.closest('[data-go]')){
-      st = { order: shuffle(set.items.map((_, i) => i)), pos: 0, ok: 0, bad: 0, streak: 0, left: SEC, last: null };
+      st = { order: shuffle(pool()), pos: 0, ok: 0, bad: 0, streak: 0, left: SEC, last: null };
       st.timer = setInterval(() => {
         if(!card.el.isConnected){ clearInterval(st.timer); return; }
         st.left--;
@@ -58,6 +65,14 @@ export function speed(set, ctx){
         if(st.left <= 0) stop();
       }, 1000);
       next(); return;
+    }
+    const chip = e.target.closest('[data-tag]');
+    if(chip && !st){
+      const t = chip.dataset.tag;
+      on = on.includes(t) ? (on.length > 1 ? on.filter(x => x !== t) : on) : [...on, t];
+      try { sessionStorage.setItem('lae.blitz.' + key, JSON.stringify(on)); } catch {}
+      card.body.querySelectorAll('[data-tag]').forEach(b => b.classList.toggle('on', on.includes(b.dataset.tag)));
+      return;
     }
     if(!st) return;
     const it = set.items[st.order[st.pos]];
