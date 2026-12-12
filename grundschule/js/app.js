@@ -228,7 +228,15 @@ async function zeigeThema(fach, id) {
     });
     box.replaceWith(karten);
   });
-  $$(".bilder figure").forEach(f => f.onclick = () => lupe(f.querySelector("img").src, f.querySelector("figcaption")?.textContent));
+  $$(".bilder figure").forEach(f => {
+    f.onclick = () => lupe(f.querySelector("img").src, f.querySelector("figcaption")?.textContent);
+    const img = f.querySelector("img"), form = () => {
+      const q = img.naturalWidth / img.naturalHeight;
+      f.classList.toggle("breit", q > 1.8 && q <= 2.6);
+      f.classList.toggle("ganz", q > 2.6);
+    };
+    img.complete && img.naturalWidth ? form() : img.addEventListener("load", form, { once: true });
+  });
 }
 
 function aufgabenHtml(t, aufgaben) {
