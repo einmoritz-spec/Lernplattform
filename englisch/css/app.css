@@ -774,7 +774,7 @@ body.side-rail .sidebar-open{display:none !important}
 .ar-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin:4px 0 20px}
 .ar-head h1{font-family:var(--display);font-size:38px;line-height:1.05;margin:0 0 6px}
 .ar-head p{margin:0;color:var(--muted);font-size:14.5px}
-.ar-count{font-family:var(--font);font-size:13px;font-weight:400;color:var(--faint);letter-spacing:0;margin-left:12px}
+.ar-count{white-space:nowrap;font-family:var(--font);font-size:13px;font-weight:400;color:var(--faint);letter-spacing:0;margin-left:12px}
 .ar-filter{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .ar-filter button{all:unset;cursor:pointer;position:relative;font-size:13.5px;font-weight:700;line-height:1;padding:7px 12px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);min-width:10px;text-align:center;transition:background .12s,border-color .12s}
 .ar-filter button:hover{border-color:var(--navy-700)}
@@ -1499,7 +1499,7 @@ a.nb-chip:hover{background:#f8d9d2}
 @media (max-width:700px){
   .nb-row{padding:11px 14px;gap:11px}
   .nb-side small{display:none}
-  .page-head h1 .ar-count{display:block;margin:6px 0 0;line-height:1.4}
+  .page-head h1 .ar-count{margin-left:8px}
   .nb-new{padding:12px 14px;gap:12px}
 }
 
@@ -1760,3 +1760,4 @@ a.bz-row:hover{background:var(--surface-2)}
   .mini{flex-direction:row;align-items:center;gap:10px;padding:12px}
   .mini b{font-size:15px}
 }
+.ar-head > div{min-width:0;max-width:100%}

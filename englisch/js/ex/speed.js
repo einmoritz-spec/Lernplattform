@@ -1,5 +1,5 @@
 // Blitzrunde: 60 Sekunden, so viele richtige Antworten wie möglich
-import { esc, shuffle, icon } from '../util.js';
+import { esc, shuffle, icon, fitLine } from '../util.js';
 import { same } from '../check.js';
 import { store } from '../store.js';
 import { makeCard } from './card.js';
@@ -60,16 +60,7 @@ export function speed(set, ctx){
         <div class="sp-row"><input class="blank wide" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Antwort"><button class="btn" data-ok aria-label="Weiter">${icon('arrow')}</button></div>` + last;
       card.body.querySelector('input').focus();
     }
-    fit(card.body.querySelector('.sp-q:not(.small)'), 15); fit(card.body.querySelector('.sp-last'), 12, true);
-  }
-  // Schrift verkleinern, bis alles in eine Zeile passt; erst unter der Mindestgröße wird umgebrochen
-  function fit(el, min, cut){
-    if(!el) return;
-    el.style.fontSize = '';
-    let fs = parseFloat(getComputedStyle(el).fontSize);
-    const m = (cut && el.querySelector('.q')) || el, over = () => m.scrollWidth > m.clientWidth + 1;
-    while(over() && fs > min){ fs -= 1; el.style.fontSize = fs + 'px'; }
-    if(over() && !cut){ el.style.whiteSpace = 'normal'; el.style.flexWrap = 'wrap'; }
+    fitLine(card.body.querySelector('.sp-q:not(.small)'), 15); fitLine(card.body.querySelector('.sp-last'), 12, true);
   }
   function answer(ok){
     const it = set.items[st.order[st.pos]];
