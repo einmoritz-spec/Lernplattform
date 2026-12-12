@@ -71,6 +71,7 @@ SP = {
     "spatz": dict(base="#a0703f", wing="#93653a", tail="#6f4f33", beak="#3a3a40", beakform="korn", leg="#c49a7a"),
     "buchfink": dict(base="#a06a45", wing="#2f3238", tail="#3b3f46", beak="#8796a8", beakform="korn", leg="#b08f7d"),
     "elster": dict(base="#202127", wing="#1d2333", tail="#1e3a3a", beak="#202127", beakform="elster", leg="#26262b", tail_len=2.1, size=1.25),
+    "rabe": dict(base="#24262e", wing="#1c1e26", tail="#1c1e26", beak="#24262e", beakform="elster", leg="#24262e", size=1.2),
     "star": dict(base="#2a2c38", wing="#2b3040", tail="#262a36", beak="#f2c01d", beakform="amsel", leg="#c48b6a"),
 }
 
