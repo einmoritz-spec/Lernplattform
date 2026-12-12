@@ -58,8 +58,7 @@ export function areaView(tab, area, main){
 
   main.innerHTML = '';
   const root = el(`<div class="ar">
-    <header class="ar-head"><div><h1>${esc(area.title)}</h1>
-      <p>${rest.length} ${rest.length === 1 ? 'Eintrag' : 'Einträge'}${doneN ? ` · ${doneN} erledigt` : ''}</p></div>
+    <header class="ar-head"><div><h1>${esc(area.title)}<small class="ar-count">${rest.length} ${rest.length === 1 ? 'Eintrag' : 'Einträge'}${doneN ? ` · ${doneN} erledigt` : ''}</small></h1></div>
       <nav class="ar-filter"></nav></header>
     ${top.length || area.id === 'schreibtraining' ? `<div class="ar-feats">${top.map(featCard).join('')}${area.id === 'schreibtraining' ? `<a class="ar-feat" href="#/schreibheft"><span class="ar-feat-ic">${icon('notebook')}</span><span class="ar-feat-tx"><em>Deine Texte</em><b>Schreibheft</b></span><span class="ar-feat-go">Öffnen</span></a>` : ''}</div>` : ''}
     <div class="ar-list"></div></div>`);
