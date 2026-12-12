@@ -1,0 +1,643 @@
+/* Arbeitsblatt – Editor */
+window.ABEditor = (() => {
+"use strict";
+const { B, KAT, LINEATUR, SYM, FAM_NAME, uid, x: esc, layout, seiteSvg, BRUCH } = AB;
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const lsGet = (k, d) => { try { const v = localStorage.getItem("gsp." + k); return v == null ? d : JSON.parse(v); } catch { return d; } };
+const lsSet = (k, v) => { try { localStorage.setItem("gsp." + k, JSON.stringify(v)); } catch {} };
+
+const IC = {
+  rueck: '<svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>',
+  vor: '<svg viewBox="0 0 24 24"><path d="M15 14l5-5-5-5"/><path d="M20 9H9a5 5 0 0 0 0 10h3"/></svg>',
+  auge: '<svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+  teilen: '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>',
+  sichern: '<svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
+  laden: '<svg viewBox="0 0 24 24"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg>',
+  pdf: '<svg viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-6h8v6"/></svg>',
+  word: '<svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M8.5 12l1.5 6 2-4.5 2 4.5 1.5-6"/></svg>',
+  druck: '<svg viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2"/><path d="M6 14h12v7H6z"/></svg>',
+  leeren: '<svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v5h5"/></svg>',
+  plus: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
+  hoch: '<svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>',
+  runter: '<svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>',
+  kopie: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
+  muell: '<svg viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>',
+  links: '<svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>',
+  rechts: '<svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>',
+  suche: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',
+  wuerfel: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="15" r="1" fill="currentColor"/><circle cx="15" cy="9" r="1" fill="currentColor"/><circle cx="9" cy="15" r="1" fill="currentColor"/></svg>',
+  frei: '<svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3"/></svg>',
+  pfeil: '<svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg>',
+};
+
+let app = null, doc = null, wahl = null, wahlFrei = null, zeigeLoes = false, geteilt = false;
+let L = null, k = 3.2;
+const hist = new Map();
+let letzterPush = 0, renderGeplant = false, tastenAn = false;
+const bibOffen = new Set(lsGet("abBibOffen", []));
+let bibZu = lsGet("abBibZu", false), eigZu = lsGet("abEigZu", false);
+
+/* ---------- Verlauf ---------- */
+const H = () => { if (!hist.has(doc.id)) hist.set(doc.id, { u: [], r: [] }); return hist.get(doc.id); };
+function merken(zusammen) {
+  const h = H(), jetzt = Date.now();
+  if (zusammen && jetzt - letzterPush < 900) return;
+  letzterPush = jetzt;
+  h.u.push(JSON.stringify(doc)); if (h.u.length > 120) h.u.shift(); h.r = [];
+}
+function rueck() { const h = H(); if (!h.u.length) return; h.r.push(JSON.stringify(doc)); ersetze(JSON.parse(h.u.pop())); }
+function vor() { const h = H(); if (!h.r.length) return; h.u.push(JSON.stringify(doc)); ersetze(JSON.parse(h.r.pop())); }
+function ersetze(neu) { Object.keys(doc).forEach(k => delete doc[k]); Object.assign(doc, neu); if (wahl && !doc.bs.find(b => b.id === wahl)) wahl = null; geaendert(true); }
+
+function geaendert(panel) {
+  ABSpeicher.speichere(doc);
+  app.zaehler?.();
+  planeRender();
+  if (panel) zeigeEig();
+  leisteZustand();
+}
+function planeRender() { if (renderGeplant) return; renderGeplant = true; requestAnimationFrame(() => { renderGeplant = false; zeichne(); }); }
+
+/* ---------- Bausteine ---------- */
+function neuerBaustein(typ) {
+  const def = B[typ];
+  const b = { id: uid(), typ, br: "1", ...(def.neu ? JSON.parse(JSON.stringify(def.neu())) : {}) };
+  if (def.anw !== undefined && b.anw === undefined) b.anw = def.anw;
+  if (def.gen) def.gen(b);
+  return b;
+}
+function einfuegen(b, index) {
+  merken();
+  if (index == null) { const i = doc.bs.findIndex(x => x.id === wahl); index = i < 0 ? doc.bs.length : i + 1; }
+  doc.bs.splice(index, 0, b); wahl = b.id; wahlFrei = null;
+  geaendert(true);
+  requestAnimationFrame(() => requestAnimationFrame(() => $(`.ab-bs[data-id="${b.id}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" })));
+}
+const idx = id => doc.bs.findIndex(b => b.id === id);
+function verschiebe(id, d) { const i = idx(id), j = i + d; if (i < 0 || j < 0 || j >= doc.bs.length) return; merken(); [doc.bs[i], doc.bs[j]] = [doc.bs[j], doc.bs[i]]; geaendert(false); }
+function dupliziere(id) { const i = idx(id); if (i < 0) return; const b = JSON.parse(JSON.stringify(doc.bs[i])); b.id = uid(); delete b.ref; einfuegen(b, i + 1); }
+function entferne(id) { const i = idx(id); if (i < 0) return; merken(); doc.bs.splice(i, 1); wahl = doc.bs[Math.min(i, doc.bs.length - 1)]?.id || null; geaendert(true); }
+
+/* ---------- Grundgerüst ---------- */
+async function zeige(a, teil) {
+  app = a;
+  await ABSpeicher.init();
+  await AB.schriftenLaden();
+  geteilt = false;
+  if (teil?.[0] === "teilen" && teil[1]) { await teilenOeffnen(teil[1]); geteilt = true; }
+  else if (teil?.[0] && ABSpeicher.holen(teil[0])) ABSpeicher.setze(teil[0]);
+  doc = ABSpeicher.aktuell();
+  migrieren(doc);
+  if (wahl && !doc.bs.find(b => b.id === wahl)) wahl = null;
+  document.body.classList.toggle("ab-geteilt", geteilt);
+  app.kopf("");
+  baueLeiste();
+  const h = app.haupt();
+  h.innerHTML = `<div class="ab-editor ${bibZu ? "bib-zu" : ""} ${eigZu ? "eig-zu" : ""}" id="abEditor">
+    <aside class="ab-bib" id="abBib"></aside>
+    <div class="ab-mitte" id="abMitte"><div class="ab-seiten" id="abSeiten"></div></div>
+    <aside class="ab-eig" id="abEig"></aside></div>`;
+  baueBib(); zeigeEig(); zeichne();
+  binden();
+}
+function weg() {
+  if (tastenAn) { document.removeEventListener("keydown", tasten, true); window.removeEventListener("resize", planeRender); tastenAn = false; }
+  document.body.classList.remove("ab-geteilt");
+}
+function migrieren(d) { // ältere Einträge (z, Lineatur „Blatt“) bleiben gültig
+  d.frei ||= []; d.s.kopf ||= { name: true, datum: true };
+  for (const b of d.bs) if (!b.id) b.id = uid();
+}
+
+/* ---------- Unterleiste: Blätter + Werkzeuge ---------- */
+function baueLeiste() {
+  const chips = geteilt ? "" : ABSpeicher.liste().map(d => `<a href="#/arbeitsblatt/${d.id}" class="ul-l ${d.id === doc.id ? "aktiv" : ""}">${esc(d.name || "Arbeitsblatt")}</a>`).join("")
+    + `<button class="ab-plus" id="abNeu" data-tip="Neues Blatt">${IC.plus}</button>`;
+  const k = (id, ic, tip) => `<button class="ab-ik" id="${id}" data-tip="${tip}">${ic}</button>`;
+  app.unterleiste(`${chips}<div class="rechts ab-werkzeuge">
+    ${geteilt ? "" : k("abRueck", IC.rueck, "Rückgängig (Strg+Z)") + k("abVor", IC.vor, "Wiederholen (Strg+Y)") + `<span class="ab-trenn"></span>`}
+    ${k("abLoes", IC.auge, "Lösungen zeigen")}
+    <span class="ab-trenn"></span>
+    ${geteilt ? "" : k("abLeeren", IC.leeren, "Blatt leeren") + k("abTeilen", IC.teilen, "Link teilen")}
+    ${k("abSichern", IC.sichern, "Als Datei sichern")}${geteilt ? "" : k("abLaden", IC.laden, "Datei laden")}
+    <span class="ab-trenn"></span>
+    ${k("abWord", IC.word, "Word")}${k("abPdf", IC.pdf, "PDF")}${k("abDruck", IC.druck, "Drucken")}</div>`);
+  leisteZustand();
+}
+function leisteZustand() {
+  const h = doc && hist.get(doc.id);
+  $("#abRueck")?.classList.toggle("aus", !h?.u.length);
+  $("#abVor")?.classList.toggle("aus", !h?.r.length);
+  $("#abLoes")?.classList.toggle("an", zeigeLoes);
+}
+
+/* ---------- Bibliothek ---------- */
+function baueBib() {
+  const bib = $("#abBib");
+  const gruppen = KAT.map(([k, n]) => [k, n, Object.values(B).filter(d => d.kat === k && !d.versteckt)]).filter(g => g[2].length);
+  bib.innerHTML = `<div class="ab-bib-kopf"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBibSuche" placeholder="Baustein suchen"></div><button class="ab-zuklapp" data-tip="Einklappen">${IC.links}</button></div>
+    <button class="ab-aufklapp" data-tip="Bausteine">${IC.rechts}</button>
+    <div class="ab-bib-liste">${gruppen.map(([k, n, ds]) => `<div class="ab-kat ${bibOffen.has(k) ? "offen" : ""}" data-kat="${k}"><button class="ab-kat-kopf">${IC.pfeil}${esc(n)}<span>${ds.length}</span></button>
+      <div class="ab-kat-inhalt">${ds.map(d => `<button class="ab-bib-el" data-typ="${d.typ}" data-such="${esc((d.name + " " + (d.such || "")).toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg>${esc(d.name)}</button>`).join("")}</div></div>`).join("")}</div>`;
+  $("#abBibSuche").oninput = e => {
+    const q = e.target.value.trim().toLowerCase();
+    $$(".ab-bib-el", bib).forEach(el => el.hidden = q && !el.dataset.such.includes(q));
+    $$(".ab-kat", bib).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-bib-el:not([hidden])", k).length; });
+  };
+  bib.onclick = e => {
+    const kk = e.target.closest(".ab-kat-kopf");
+    if (kk) { const kat = kk.parentElement; kat.classList.toggle("offen"); kat.classList.contains("offen") ? bibOffen.add(kat.dataset.kat) : bibOffen.delete(kat.dataset.kat); lsSet("abBibOffen", [...bibOffen]); return; }
+    if (e.target.closest(".ab-zuklapp, .ab-aufklapp")) { bibZu = !bibZu; lsSet("abBibZu", bibZu); $("#abEditor").classList.toggle("bib-zu", bibZu); planeRender(); }
+  };
+  $$(".ab-bib-el", bib).forEach(el => el.onpointerdown = ev => ziehStart(ev, { neu: el.dataset.typ, el }));
+}
+
+/* ---------- Seiten zeichnen ---------- */
+function zeichne() {
+  if (!doc || !$("#abSeiten")) return;
+  L = layout(doc, { loes: zeigeLoes });
+  const mitte = $("#abMitte");
+  k = Math.max(1.5, Math.min(4.3, (mitte.clientWidth - 56) / L.W));
+  const box = $("#abSeiten");
+  box.style.setProperty("--k", k);
+  const pct = (v, g) => (v / g * 100) + "%";
+  box.innerHTML = L.seiten.map(p => `<div class="ab-seite" data-seite="${p.nr}" style="width:${L.W * k}px;height:${L.H * k}px">${seiteSvg(L, p, doc, { id: "e" })}
+    <div class="ab-treffer">${p.stuecke.map(st => {
+      const def = B[st.b.typ];
+      const h = st.umbruch ? 0 : Math.max(st.h, 4);
+      return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""}" data-id="${st.b.id}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
+        ${st.b.id === wahl && !st.off && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">${esc(def?.name || "")}</span><button data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button></div>` : ""}</div>`;
+    }).join("")}
+    ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
+    </div></div>`).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">Bausteine links anklicken oder auf das Blatt ziehen.</div>`);
+}
+
+/* ---------- Ziehen (Bibliothek → Blatt, Bausteine umsortieren, freie Bilder) ---------- */
+let zieh = null;
+function ziehStart(ev, info) {
+  if (ev.button > 0) return;
+  const sx = ev.clientX, sy = ev.clientY;
+  let aktiv = false, geist = null, marke = null, ziel = null;
+  const bewegen = m => {
+    if (!aktiv) {
+      if (Math.hypot(m.clientX - sx, m.clientY - sy) < 6) return;
+      if (info.neu && m.pointerType === "touch") return;
+      aktiv = true; zieh = info;
+      geist = document.createElement("div"); geist.className = "ab-geist";
+      geist.textContent = info.neu ? B[info.neu].name : (B[doc.bs.find(b => b.id === info.id)?.typ]?.name || "");
+      document.body.appendChild(geist); document.body.classList.add("ab-zieht");
+      marke = document.createElement("div"); marke.className = "ab-marke";
+    }
+    m.preventDefault();
+    geist.style.left = m.clientX + 12 + "px"; geist.style.top = m.clientY + 10 + "px";
+    ziel = zielBei(m.clientX, m.clientY);
+    if (ziel) { ziel.seite.querySelector(".ab-treffer").appendChild(marke); marke.style.top = ziel.y + "px"; marke.hidden = false; }
+    else marke.hidden = true;
+  };
+  const ende = () => {
+    document.removeEventListener("pointermove", bewegen); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
+    geist?.remove(); marke?.remove(); document.body.classList.remove("ab-zieht"); zieh = null;
+    if (!aktiv) { info.klick?.(); if (info.neu) einfuegen(neuerBaustein(info.neu)); return; }
+    if (!ziel) return;
+    if (info.neu) einfuegen(neuerBaustein(info.neu), ziel.index);
+    else {
+      const i = idx(info.id); if (i < 0) return;
+      let j = ziel.index; if (j > i) j--;
+      if (j === i) return;
+      merken(); const [b] = doc.bs.splice(i, 1); doc.bs.splice(j, 0, b); geaendert(false);
+    }
+  };
+  document.addEventListener("pointermove", bewegen); document.addEventListener("pointerup", ende); document.addEventListener("pointercancel", ende);
+}
+function zielBei(cx, cy) {
+  const seiten = $$(".ab-seite");
+  let best = null;
+  for (const s of seiten) {
+    const r = s.getBoundingClientRect();
+    if (cx < r.left - 80 || cx > r.right + 80 || cy < r.top - 30 || cy > r.bottom + 30) continue;
+    const bs = $$(".ab-bs", s).filter(el => !el.classList.contains("fortsetzung"));
+    // Einfügen vor dem ersten Baustein, dessen Mitte unter dem Zeiger liegt
+    for (const el of bs) {
+      const er = el.getBoundingClientRect();
+      if (cy < er.top + er.height / 2) return { seite: s, index: idx(el.dataset.id), y: er.top - r.top - 3 };
+    }
+    const letzte = bs[bs.length - 1];
+    if (letzte) { const er = letzte.getBoundingClientRect(); best = { seite: s, index: idx(letzte.dataset.id) + 1, y: er.bottom - r.top + 2 }; }
+    else best = { seite: s, index: doc.bs.length, y: (L.m + (s.dataset.seite === "0" && L.kopf.h ? L.kopf.h + 5 : 0)) * k };
+    // nach dem letzten Baustein dieser Seite, falls auf der nächsten Seite noch etwas folgt
+    const naechste = seiten[seiten.indexOf(s) + 1];
+    if (naechste) { const n = $$(".ab-bs", naechste).find(el => !el.classList.contains("fortsetzung")); if (n) best.index = idx(n.dataset.id); }
+    return best;
+  }
+  return null;
+}
+function freiZiehen(ev, f, modus) {
+  ev.preventDefault(); ev.stopPropagation();
+  const seite = ev.target.closest(".ab-seite"), r = seite.getBoundingClientRect(), mm = r.width / L.W;
+  const sx = ev.clientX, sy = ev.clientY, x0 = f.x, y0 = f.y, w0 = f.w;
+  let bewegt = false;
+  const el = ev.target.closest(".ab-frei");
+  const mv = m => {
+    const dx = (m.clientX - sx) / mm, dy = (m.clientY - sy) / mm;
+    if (!bewegt && Math.hypot(dx, dy) < 1) return;
+    if (!bewegt) { merken(); bewegt = true; }
+    if (modus === "groesse") f.w = Math.max(10, Math.min(L.W - f.x, w0 + dx));
+    else { f.x = Math.max(-f.w / 2, Math.min(L.W - f.w / 2, x0 + dx)); f.y = Math.max(0, Math.min(L.H - 10, y0 + dy)); }
+    el.style.left = f.x / L.W * 100 + "%"; el.style.top = f.y / L.H * 100 + "%"; el.style.width = f.w / L.W * 100 + "%"; el.style.height = f.w * (f.ratio || .75) / L.H * 100 + "%";
+    const img = seite.querySelector(`svg image[href="${CSS.escape(f.src)}"]`);
+    if (img) { img.setAttribute("x", f.x); img.setAttribute("y", f.y); img.setAttribute("width", f.w); img.setAttribute("height", f.w * (f.ratio || .75)); }
+  };
+  const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); if (bewegt) geaendert(false); };
+  document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
+}
+
+/* ---------- Eigenschaften ---------- */
+function zeigeEig() {
+  const box = $("#abEig"); if (!box) return;
+  const kopfZeile = (titel, extra = "") => `<div class="ab-eig-kopf"><button class="ab-zuklapp" data-tip="Einklappen">${IC.rechts}</button><h3>${titel}</h3>${extra}</div><button class="ab-aufklapp" data-tip="Eigenschaften">${IC.links}</button>`;
+  if (wahlFrei) {
+    const f = doc.frei.find(x => x.id === wahlFrei);
+    if (!f) { wahlFrei = null; return zeigeEig(); }
+    box.innerHTML = kopfZeile("Freies Bild", `<button class="ab-ik klein" data-a="freiweg" data-tip="Löschen">${IC.muell}</button>`) + `<div class="ab-felder">${felder([{ t: "bild", k: "src" }, { t: "zahl", k: "w", l: "Breite (mm)", min: 10, max: 280 }, { t: "an", k: "rahmen", l: "Rahmen" }, { t: "knopf", a: "freiZurueck", l: "In den Textfluss setzen" }], f, "frei")}</div>`;
+    bindeFelder(box, f, true);
+    return;
+  }
+  const b = doc.bs.find(x => x.id === wahl);
+  if (!b) {
+    const s = doc.s;
+    box.innerHTML = kopfZeile("Blatt") + `<div class="ab-felder">${felder([
+      { t: "text", k: "name", l: "Name des Blatts", ziel: "doc" },
+      { t: "text", k: "titel", l: "Überschrift" },
+      { t: "mehr", k: "kopf", l: "Kopfzeile", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] },
+      { t: "wahl", k: "schrift", l: "Schrift", o: Object.entries(FAM_NAME).map(([k, v]) => [k, v.replace("Grundschrift mit Grundlinie", "Mit Grundlinie")]) },
+      { t: "zahl", k: "groesse", l: "Schriftgröße (pt)", min: 9, max: 28, step: .5 },
+      { t: "lin", k: "lin", l: "Lineatur", ohneBlatt: true },
+      { t: "wahl", k: "format", l: "Format", o: [["hoch", "Hochformat"], ["quer", "Querformat"]] },
+      { t: "zahl", k: "rand", l: "Rand (mm)", min: 6, max: 30 },
+      { t: "an", k: "nummern", l: "Aufgaben nummerieren" },
+      { t: "an", k: "seitenzahl", l: "Seitenzahlen" },
+      { t: "knopf", a: "blattWeg", l: "Blatt löschen", gefahr: true },
+    ], s, "s")}</div>`;
+    bindeFelder(box, s, false);
+    return;
+  }
+  const def = B[b.typ];
+  const vorne = def.anw !== undefined ? [{ t: "anw" }] : [];
+  const hinten = def.umbruch ? [] : [{ t: "breite" }];
+  if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
+  box.innerHTML = kopfZeile(esc(def.name), `<button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button>`)
+    + `<div class="ab-felder">${felder([...vorne, ...def.f.filter(f => !f.t || f.t !== "suche" || app.aufgabenListe), ...hinten], b, "b")}</div>`;
+  bindeFelder(box, b, true);
+}
+
+const SEG_MAX = 5;
+function felder(liste, d, ziel) {
+  return liste.filter(f => !f.wenn || f.wenn(d)).map((f, i) => {
+    const id = "abf" + i, lab = f.l ? `<label for="${id}">${esc(f.l)}</label>` : "";
+    const wert = f.ziel === "doc" ? doc[f.k] : d[f.k];
+    switch (f.t) {
+      case "text": return `<div class="ab-f">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} value="${esc(wert ?? "")}"></div>`;
+      case "lang": return `<div class="ab-f">${lab}${f.rich ? werkzeugRich() : ""}<textarea id="${id}" data-k="${f.k}" rows="${f.zeilen || 4}" ${f.gen ? "data-gen" : ""}>${esc(wert ?? "")}</textarea></div>`;
+      case "zahl": return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${wert ?? ""}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
+      case "an": return `<label class="ab-f ab-schalter"><input type="checkbox" data-k="${f.k}" ${f.gen ? "data-gen" : ""} ${wert ? "checked" : ""}><span></span>${esc(f.l)}</label>`;
+      case "wahl":
+        if (f.o.length <= SEG_MAX && f.o.every(o => o[1].length < 14)) return `<div class="ab-f">${lab}<div class="ab-seg" data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n]) => `<button data-v="${esc(v)}" class="${String(wert) === String(v) ? "an" : ""}">${esc(n)}</button>`).join("")}</div></div>`;
+        return `<div class="ab-f">${lab}<select id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n]) => `<option value="${esc(v)}" ${String(wert) === String(v) ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></div>`;
+      case "mehr": return `<div class="ab-f">${lab}<div class="ab-seg mehr" data-mehr="${f.k}">${f.o.map(([v, n]) => `<button data-v="${v}" class="${d[f.k]?.[v] ? "an" : ""}">${n}</button>`).join("")}</div></div>`;
+      case "lin": return `<div class="ab-f">${lab}<div class="ab-seg lin" data-k="${f.k}">${f.ohneBlatt ? "" : `<button data-v="" class="${!wert ? "an" : ""}" data-tip="wie das Blatt">Blatt</button>`}${Object.entries(LINEATUR).map(([v, l]) => `<button data-v="${v}" class="${wert === v ? "an" : ""}" data-tip="${esc(l.name)}">${esc(l.kurz)}</button>`).join("")}</div></div>`;
+      case "wuerfel": return `<div class="ab-f"><button class="knopf ab-wuerfel" data-a="wuerfel">${IC.wuerfel}${esc(f.l || "Neu würfeln")}</button></div>`;
+      case "knopf": return `<div class="ab-f"><button class="knopf ${f.gefahr ? "gefahr" : ""}" data-a="${f.a}">${esc(f.l)}</button></div>`;
+      case "bild": return `<div class="ab-f ab-bildwahl">${d.src ? `<img src="${esc(d.src)}" alt="">` : ""}<div class="reihe"><button class="knopf" data-a="hochladen">${IC.laden}Hochladen</button><button class="knopf" data-a="galerie">Aus der Galerie</button></div></div>`;
+      case "breite": return `<div class="ab-f"><label>Breite</label><div class="ab-seg" data-k="br">${Object.keys(BRUCH).map(v => `<button data-v="${v}" class="${(d.br || "1") === v ? "an" : ""}">${v === "1" ? "ganz" : v.replace("/", "⁄")}</button>`).join("")}</div></div>`;
+      case "anw": {
+        const def = B[d.typ];
+        return `<div class="ab-f">${`<label>${def.anwLang ? "Aufgabe" : "Arbeitsanweisung"}</label>`}${werkzeugRich()}<textarea data-k="anw" rows="${def.anwLang ? 3 : 2}">${esc(d.anw ?? "")}</textarea>
+          <div class="ab-anw-reihe"><div class="ab-sym">${Object.entries(SYM).map(([k, s]) => `<button data-sym="${k}" class="${(d.sym || []).includes(k) ? "an" : ""}" data-tip="${esc(s[0])}"><svg viewBox="0 0 10 10"><path d="${s[1]}"/></svg></button>`).join("")}</div>
+          <div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div></div>`;
+      }
+      case "raster": return rasterFeld(d, f);
+      case "katwahl": { const n = f.o.flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}">${esc(n)}${IC.pfeil}</button></div>`; }
+      case "suche": return `<div class="ab-f ab-suche-f"><label>${esc(f.l)}</label><input type="search" data-suche placeholder="Aufgaben im Portal suchen"><div class="ab-suchliste"></div></div>`;
+      case "eigen": return `<div class="ab-f">${lab}${f.html(d)}</div>`;
+      case "info": return `<div class="ab-f ab-info">${f.html ? f.html(d) : esc(f.l)}</div>`;
+    }
+    return "";
+  }).join("");
+}
+const werkzeugRich = () => `<div class="ab-rich"><button data-mark="**" data-tip="Fett"><b>F</b></button><button data-mark="*" data-tip="Kursiv"><i>K</i></button><button data-mark="__" data-tip="Unterstrichen"><u>U</u></button><button data-mark="==" data-tip="Markieren"><span class="mk">M</span></button></div>`;
+function rasterFeld(d, f) {
+  const Z = d[f.k] || [[""]], sp = Math.max(...Z.map(r => r.length));
+  return `<div class="ab-f"><label>${esc(f.l)} <small>[x] = Lücke mit Lösung</small></label><div class="ab-raster" style="grid-template-columns:repeat(${sp},1fr)">${Z.map((r, ri) => Array.from({ length: sp }, (_, ci) => `<input data-zelle="${ri},${ci}" value="${esc(r[ci] ?? "")}">`).join("")).join("")}</div>
+    <div class="reihe ab-raster-knoepfe"><button class="knopf" data-raster="z+">+ Zeile</button><button class="knopf" data-raster="z-">− Zeile</button><button class="knopf" data-raster="s+">+ Spalte</button><button class="knopf" data-raster="s-">− Spalte</button></div></div>`;
+}
+
+function bindeFelder(box, d, istBaustein) {
+  const def = istBaustein && !wahlFrei ? B[d.typ] : null;
+  const ziel = el => el.dataset.ziel === "doc" ? doc : d;
+  const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) def.gen(d); };
+  const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen); ziel(el)[k] = v; if (k === "name" && el.dataset.ziel === "doc") baueLeiste(); if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); geaendert(!!panelNeu); };
+  $$("input[type=text][data-k], textarea[data-k]", box).forEach(el => el.oninput = () => setze(el, el.dataset.k, el.value, true, false));
+  $$("input[type=number][data-k]", box).forEach(el => el.onchange = el.oninput = () => { const v = parseFloat(el.value); if (isNaN(v)) return; setze(el, el.dataset.k, Math.max(+el.min || -1e9, Math.min(+el.max || 1e9, v)), true, false); });
+  $$("[data-schritt]", box).forEach(bt => bt.onclick = () => { const inp = bt.parentElement.querySelector("input"); const st = +inp.step || 1; inp.value = Math.max(+inp.min || -1e9, Math.min(+inp.max || 1e9, (parseFloat(inp.value) || 0) + st * +bt.dataset.schritt)); inp.oninput(); });
+  $$("input[type=checkbox][data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.checked, false, true));
+  $$("select[data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.value, false, true));
+  $$(".ab-seg[data-k]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; setze(seg, seg.dataset.k, bt.dataset.v, false, true); });
+  $$(".ab-seg[data-mehr]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d[seg.dataset.mehr] = { ...(d[seg.dataset.mehr] || {}), [bt.dataset.v]: !d[seg.dataset.mehr]?.[bt.dataset.v] }; geaendert(true); });
+  $$(".ab-sym [data-sym]", box).forEach(bt => bt.onclick = () => { merken(); const s = new Set(d.sym || []); s.has(bt.dataset.sym) ? s.delete(bt.dataset.sym) : s.add(bt.dataset.sym); d.sym = [...s]; geaendert(true); });
+  $$(".ab-sterne [data-niveau]", box).forEach(bt => bt.onclick = () => { merken(); const n = +bt.dataset.niveau; d.niveau = d.niveau === n ? n - 1 : n; geaendert(true); });
+  $$(".ab-rich [data-mark]", box).forEach(bt => bt.onmousedown = e => {
+    e.preventDefault();
+    const ta = bt.closest(".ab-f").querySelector("textarea"), m = bt.dataset.mark, a = ta.selectionStart, z = ta.selectionEnd;
+    const sel = ta.value.slice(a, z) || "Text";
+    ta.value = ta.value.slice(0, a) + m + sel + m + ta.value.slice(z);
+    ta.focus(); ta.setSelectionRange(a + m.length, a + m.length + sel.length); ta.oninput();
+  });
+  // Auswahl mit Kategorien und Suche
+  $$("[data-katwahl]", box).forEach(bt => bt.onclick = () => {
+    const f = (def?.f || []).find(x => x.k === bt.dataset.katwahl); if (!f) return;
+    katPopup(bt, f.o, d[f.k], v => { merken(); d[f.k] = v; if (f.gen && def.gen) def.gen(d); geaendert(true); });
+  });
+  // Tabellenraster
+  $$("[data-zelle]", box).forEach(inp => inp.oninput = () => { const [r, c] = inp.dataset.zelle.split(",").map(Number); merken(true); d.zellen[r][c] = inp.value; geaendert(false); });
+  $$("[data-raster]", box).forEach(bt => bt.onclick = () => {
+    merken(); const Z = d.zellen, sp = Math.max(...Z.map(r => r.length)), a = bt.dataset.raster;
+    if (a === "z+") Z.push(Array(sp).fill("")); if (a === "z-" && Z.length > 1) Z.pop();
+    if (a === "s+") Z.forEach(r => { while (r.length < sp) r.push(""); r.push(""); }); if (a === "s-" && sp > 1) Z.forEach(r => r.length = sp - 1);
+    geaendert(true);
+  });
+  // Aufgabensuche
+  const such = $("[data-suche]", box);
+  if (such) {
+    const liste = $(".ab-suchliste", box);
+    such.oninput = async () => {
+      const q = such.value.trim().toLowerCase(); if (q.length < 2) { liste.innerHTML = ""; return; }
+      const alle = await app.aufgabenListe();
+      const w = q.split(/\s+/);
+      const tr = alle.filter(a => w.every(x => a.such.includes(x))).slice(0, 40);
+      liste.innerHTML = tr.map((a, i) => `<button data-i="${i}"><b>${esc(a.thema)}</b>${esc(AB.ohneAuszeichnung(AB.ausHtml(a.frage))).slice(0, 140)}</button>`).join("") || `<div class="nix">Nichts gefunden.</div>`;
+      liste.onclick = e => { const bt = e.target.closest("[data-i]"); if (!bt) return; const a = tr[+bt.dataset.i]; merken(); Object.assign(d, { anw: AB.ausHtml(a.frage), loesung: AB.ausHtml(a.loesung), niveau: a.niveau || 0, ref: a.ref }); geaendert(true); };
+    };
+  }
+  // Knöpfe
+  $$("[data-a]", box).forEach(bt => bt.onclick = async () => {
+    const a = bt.dataset.a;
+    if (a === "kopie") dupliziere(d.id);
+    else if (a === "weg") entferne(d.id);
+    else if (a === "wuerfel") { merken(); def.gen(d); geaendert(true); }
+    else if (a === "hochladen") { const r = await bildHochladen(); if (r) { merken(); Object.assign(d, r); geaendert(true); } }
+    else if (a === "galerie") galerie(r => { merken(); Object.assign(d, r); geaendert(true); });
+    else if (a === "blattWeg") { if (confirm(`„${doc.name}“ wirklich löschen?`)) { await ABSpeicher.loesche(doc.id); location.hash = "#/arbeitsblatt/" + ABSpeicher.aktuell().id; } }
+    else if (a === "freiMachen") {
+      merken(); const st = L.seiten.flatMap(p => p.stuecke.map(s => ({ ...s, seite: p.nr }))).find(s => s.b.id === d.id);
+      const w = st ? st.w * (d.breite || 60) / 100 : 80;
+      const f = { id: uid(), src: d.src, ratio: d.ratio, w, x: st ? st.x + (st.w - w) / 2 : 30, y: st ? st.y : 40, seite: st ? st.seite : 0, rahmen: d.rahmen };
+      doc.frei.push(f); doc.bs.splice(idx(d.id), 1); wahl = null; wahlFrei = f.id; geaendert(true);
+    }
+    else if (a === "freiZurueck") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); const b = { ...neuerBaustein("bild"), src: d.src, ratio: d.ratio, rahmen: d.rahmen }; doc.bs.push(b); wahlFrei = null; wahl = b.id; geaendert(true); }
+    else if (a === "freiweg") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); wahlFrei = null; geaendert(true); }
+  });
+  $$(".ab-zuklapp, .ab-aufklapp", box).forEach(bt => bt.onclick = () => { eigZu = !eigZu; lsSet("abEigZu", eigZu); $("#abEditor").classList.toggle("eig-zu", eigZu); planeRender(); });
+}
+
+function katPopup(knopf, gruppen, aktuell, fertig) {
+  $(".ab-pop")?.remove();
+  const pop = document.createElement("div"); pop.className = "ab-pop ab-katpop";
+  pop.innerHTML = `<div class="ab-bib-suche">${IC.suche}<input type="search" placeholder="Suchen"></div><div class="ab-katliste">${gruppen.map(([g, os]) => `<div class="ab-kat" data-g="${esc(g)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(g)}<span>${os.length}</span></button><div class="ab-kat-inhalt">${os.map(([v, n]) => `<button class="ab-kat-el ${v === aktuell ? "an" : ""}" data-v="${esc(v)}" data-such="${esc(n.toLowerCase() + " " + g.toLowerCase())}">${esc(n)}</button>`).join("")}</div></div>`).join("")}</div>`;
+  document.body.appendChild(pop);
+  const r = knopf.getBoundingClientRect();
+  pop.style.top = Math.min(r.bottom + 4, innerHeight - 420) + "px"; pop.style.left = Math.max(8, r.right - 280) + "px";
+  const inp = $("input", pop);
+  inp.oninput = () => { const q = inp.value.trim().toLowerCase(); $$(".ab-kat-el", pop).forEach(el => el.hidden = q && !el.dataset.such.includes(q)); $$(".ab-kat", pop).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-kat-el:not([hidden])", k).length; }); };
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
+  const aussen = e => { if (!e.target.closest(".ab-pop")) zu(); };
+  const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
+  setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
+  pop.onclick = e => {
+    const kk = e.target.closest(".ab-kat-kopf"); if (kk) { kk.parentElement.classList.toggle("offen"); return; }
+    const el = e.target.closest(".ab-kat-el"); if (el) { zu(); fertig(el.dataset.v); }
+  };
+  inp.focus();
+}
+
+/* ---------- Bilder ---------- */
+function bildMasse(src) {
+  return new Promise(ok => {
+    const i = new Image();
+    i.onload = async () => {
+      if (i.naturalWidth && i.naturalHeight && !(src.endsWith(".svg") && i.naturalWidth === 150 && i.naturalHeight === 150)) return ok(i.naturalHeight / i.naturalWidth);
+      try { const t = await fetch(src).then(r => r.text()); const m = /viewBox="([\d.\s-]+)"/.exec(t); if (m) { const v = m[1].trim().split(/\s+/).map(Number); return ok(v[3] / v[2]); } } catch {}
+      ok(.75);
+    };
+    i.onerror = () => ok(.75); i.src = src;
+  });
+}
+function bildHochladen() {
+  return new Promise(ok => {
+    const inp = document.createElement("input"); inp.type = "file"; inp.accept = "image/*";
+    inp.onchange = () => {
+      const f = inp.files[0]; if (!f) return ok(null);
+      const fr = new FileReader();
+      fr.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+          const max = 1800, s = Math.min(1, max / Math.max(img.width, img.height));
+          const c = document.createElement("canvas"); c.width = Math.round(img.width * s); c.height = Math.round(img.height * s);
+          const g = c.getContext("2d");
+          const png = f.type === "image/png" || f.type === "image/gif";
+          if (!png) { g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); }
+          g.drawImage(img, 0, 0, c.width, c.height);
+          ok({ src: c.toDataURL(png ? "image/png" : "image/jpeg", .88), ratio: c.height / c.width });
+        };
+        img.onerror = () => ok(null); img.src = fr.result;
+      };
+      fr.readAsDataURL(f);
+    };
+    inp.click();
+  });
+}
+function galerie(fertig) {
+  const bilder = app.bilderListe();
+  const ov = document.createElement("div"); ov.className = "overlay ab-galerie"; ov.innerHTML = `<div class="ab-gal-box"><div class="ab-gal-kopf">${IC.suche}<input type="search" placeholder="Bilder suchen"></div><div class="ab-gal-raster"></div></div>`;
+  document.body.appendChild(ov);
+  const raster = $(".ab-gal-raster", ov), inp = $("input", ov);
+  const zeigeListe = () => {
+    const q = inp.value.trim().toLowerCase();
+    const l = bilder.filter(b => !q || b.such.includes(q)).slice(0, 300);
+    raster.innerHTML = l.map((b, i) => `<figure data-i="${i}"><img src="${esc(b.src)}" loading="lazy" alt=""><figcaption>${esc(b.titel)}</figcaption></figure>`).join("");
+    raster.onclick = async e => { const fg = e.target.closest("figure"); if (!fg) return; const b = l[+fg.dataset.i]; zu(); fertig({ src: b.src, ratio: await bildMasse(b.src) }); };
+  };
+  const zu = () => { ov.remove(); document.removeEventListener("keydown", esc2, true); };
+  const esc2 = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
+  document.addEventListener("keydown", esc2, true);
+  ov.onclick = e => { if (e.target === ov) zu(); };
+  inp.oninput = zeigeListe; zeigeListe(); inp.focus();
+}
+
+/* ---------- Teilen, Sichern, Laden ---------- */
+const b64u = buf => { let s = ""; const a = new Uint8Array(buf); for (let i = 0; i < a.length; i += 8192) s += String.fromCharCode.apply(null, a.subarray(i, i + 8192)); return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); };
+const vonB64u = s => { const b = atob(s.replace(/-/g, "+").replace(/_/g, "/")); const a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; };
+async function packen(obj) { const s = new Blob([JSON.stringify(obj)]).stream().pipeThrough(new CompressionStream("deflate-raw")); return b64u(await new Response(s).arrayBuffer()); }
+async function entpacken(t) { const s = new Blob([vonB64u(t)]).stream().pipeThrough(new DecompressionStream("deflate-raw")); return JSON.parse(await new Response(s).text()); }
+async function kleinesBild(src) {
+  if (!src.startsWith("data:")) return src;
+  return new Promise(ok => { const i = new Image(); i.onload = () => { const s = Math.min(1, 520 / Math.max(i.width, i.height)); const c = document.createElement("canvas"); c.width = i.width * s; c.height = i.height * s; const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(i, 0, 0, c.width, c.height); ok(c.toDataURL("image/jpeg", .6)); }; i.onerror = () => ok(""); i.src = src; });
+}
+async function teilen() {
+  const kopie = JSON.parse(JSON.stringify(doc)); delete kopie.id;
+  for (const b of kopie.bs) if (b.src) b.src = await kleinesBild(b.src);
+  for (const f of kopie.frei) f.src = await kleinesBild(f.src);
+  const url = location.href.split("#")[0] + "#/arbeitsblatt/teilen/" + await packen(kopie);
+  try { await navigator.clipboard.writeText(url); meldung("Link kopiert"); } catch { prompt("Link zum Teilen:", url); }
+}
+async function teilenOeffnen(daten) {
+  const schon = ABSpeicher.liste().find(d => d.quelle === daten.slice(0, 64) + daten.length);
+  if (schon) { ABSpeicher.setze(schon.id); return; }
+  try { const d = await entpacken(daten); d.quelle = daten.slice(0, 64) + daten.length; await ABSpeicher.neu(d); }
+  catch { meldung("Der Link ist leider beschädigt."); }
+}
+function sichern() {
+  const blob = new Blob([JSON.stringify({ arbeitsblatt: 1, ...doc }, null, 1)], { type: "application/json" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = dateiname(doc) + ".json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+function laden() {
+  const inp = document.createElement("input"); inp.type = "file"; inp.accept = ".json,application/json";
+  inp.onchange = async () => {
+    try { const d = JSON.parse(await inp.files[0].text()); if (!d.bs || !d.s) throw 0; delete d.arbeitsblatt; const neu = await ABSpeicher.neu(d); location.hash = "#/arbeitsblatt/" + neu.id; }
+    catch { meldung("Diese Datei ist kein Arbeitsblatt."); }
+  };
+  inp.click();
+}
+const dateiname = d => (d.s.titel || d.name || "Arbeitsblatt").replace(/[^\p{L}\p{N} _.-]+/gu, "").trim().replace(/\s+/g, " ") || "Arbeitsblatt";
+function meldung(t) { const m = document.createElement("div"); m.className = "ab-meldung"; m.textContent = t; document.body.appendChild(m); setTimeout(() => m.classList.add("weg"), 1800); setTimeout(() => m.remove(), 2300); }
+
+/* ---------- Ausgabe-Auswahl (Blatt / mit Lösungen / nur Lösungen) ---------- */
+function ausgabeMenue(knopf, fn) {
+  $(".ab-pop")?.remove();
+  const pop = document.createElement("div"); pop.className = "ab-pop";
+  pop.innerHTML = [["blatt", "Arbeitsblatt"], ["beide", "Mit Lösungsblatt"], ["loes", "Nur Lösungen"]].map(([v, n]) => `<button data-v="${v}">${n}</button>`).join("");
+  document.body.appendChild(pop);
+  const r = knopf.getBoundingClientRect(); pop.style.top = r.bottom + 6 + "px"; pop.style.left = Math.min(innerWidth - 200, r.left - 60) + "px";
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); };
+  const aussen = e => { if (!e.target.closest(".ab-pop")) zu(); };
+  setTimeout(() => document.addEventListener("pointerdown", aussen, true));
+  pop.onclick = e => { const b = e.target.closest("[data-v]"); if (!b) return; zu(); fn(b.dataset.v); };
+}
+function seitenFuer(art) {
+  const out = [];
+  const L1 = layout(doc, { loes: false }), L2 = art !== "blatt" ? layout(doc, { loes: true }) : null;
+  if (art !== "loes") L1.seiten.forEach(p => out.push(seiteSvg(L1, p, doc, { id: "a" })));
+  if (L2) L2.seiten.forEach(p => out.push(seiteSvg(L2, p, doc, { id: "l" }).replace("</svg>", `${AB.txt(L2.W - L2.m, L2.m - 4, "Lösung", { fam: "Andika", size: 9, b: true, farbe: AB.FARBE.loes, anchor: "rechts" })}</svg>`)));
+  return { svgs: out, W: L1.W, H: L1.H };
+}
+function drucken(art) {
+  const { svgs, W, H } = seitenFuer(art);
+  $("#abDruckbox")?.remove(); $("#abDruckStil")?.remove();
+  const box = document.createElement("div"); box.id = "abDruckbox"; box.innerHTML = svgs.map(s => `<div class="ab-druckseite">${s}</div>`).join("");
+  document.body.appendChild(box);
+  const st = document.createElement("style"); st.id = "abDruckStil"; st.textContent = `@page{size:${W === 297 ? "A4 landscape" : "A4"};margin:0} .ab-druckseite svg{width:${W}mm;height:${H}mm}`;
+  document.head.appendChild(st);
+  document.body.classList.add("ab-druckt");
+  const fertig = () => { document.body.classList.remove("ab-druckt"); box.remove(); st.remove(); window.removeEventListener("afterprint", fertig); };
+  window.addEventListener("afterprint", fertig);
+  setTimeout(() => window.print(), 60);
+}
+async function exportieren(wie, art) {
+  meldung(wie === "pdf" ? "PDF wird erstellt …" : "Word-Datei wird erstellt …");
+  try {
+    await app.ladeSkript("js/blatt/export.js");
+    const blob = wie === "pdf" ? await AB.exportPdf(doc, seitenFuer(art)) : await AB.exportWord(doc, art);
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+    a.download = dateiname(doc) + (art === "loes" ? " Lösungen" : "") + (wie === "pdf" ? ".pdf" : ".docx"); a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  } catch (e) { console.error(e); meldung("Export fehlgeschlagen."); }
+}
+
+/* ---------- Neues Blatt / Vorlagen ---------- */
+function neuMenue(knopf) {
+  $(".ab-pop")?.remove();
+  const pop = document.createElement("div"); pop.className = "ab-pop breit";
+  pop.innerHTML = `<button data-v="-1">Leeres Blatt</button>${(AB.VORLAGEN || []).map((v, i) => `<button data-v="${i}">${esc(v.name)}<small>${esc(v.kurz || "")}</small></button>`).join("")}`;
+  document.body.appendChild(pop);
+  const r = knopf.getBoundingClientRect(); pop.style.top = r.bottom + 6 + "px"; pop.style.left = r.left + "px";
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); };
+  const aussen = e => { if (!e.target.closest(".ab-pop")) zu(); };
+  setTimeout(() => document.addEventListener("pointerdown", aussen, true));
+  pop.onclick = async e => {
+    const b = e.target.closest("[data-v]"); if (!b) return; zu();
+    const v = AB.VORLAGEN?.[+b.dataset.v];
+    const n = ABSpeicher.leer(v ? v.name : "Arbeitsblatt " + (ABSpeicher.liste().length + 1));
+    if (v) { Object.assign(n.s, v.s || {}); n.s.titel = v.titel ?? v.name; n.bs = v.bs().map(x => { const bb = { ...neuerBaustein(x.typ), ...x }; if (B[x.typ].gen && !x.ohneGen) B[x.typ].gen(bb); return bb; }); }
+    const d = await ABSpeicher.neu(n); wahl = null; location.hash = "#/arbeitsblatt/" + d.id;
+  };
+}
+
+/* ---------- Ereignisse ---------- */
+function binden() {
+  const ul = $("#unterleiste");
+  ul.onclick = e => {
+    const b = e.target.closest("button"); if (!b) return;
+    switch (b.id) {
+      case "abNeu": neuMenue(b); break;
+      case "abRueck": rueck(); break;
+      case "abVor": vor(); break;
+      case "abLoes": zeigeLoes = !zeigeLoes; leisteZustand(); zeichne(); break;
+      case "abLeeren": if (doc.bs.length && confirm("Alle Bausteine von diesem Blatt entfernen?")) { merken(); doc.bs = []; doc.frei = []; wahl = null; geaendert(true); } break;
+      case "abTeilen": teilen(); break;
+      case "abSichern": sichern(); break;
+      case "abLaden": laden(); break;
+      case "abDruck": ausgabeMenue(b, drucken); break;
+      case "abPdf": ausgabeMenue(b, art => exportieren("pdf", art)); break;
+      case "abWord": ausgabeMenue(b, art => exportieren("word", art)); break;
+    }
+  };
+  const seiten = $("#abSeiten");
+  seiten.addEventListener("pointerdown", e => {
+    if (geteilt) return;
+    const wz = e.target.closest(".ab-bs-wz button");
+    if (wz) return;
+    const fr = e.target.closest(".ab-frei");
+    if (fr) { const f = doc.frei.find(x => x.id === fr.dataset.frei); if (wahlFrei !== f.id) { wahlFrei = f.id; wahl = null; zeigeEig(); $$(".ab-frei").forEach(el => el.classList.toggle("gewaehlt", el.dataset.frei === f.id)); $$(".ab-bs.gewaehlt").forEach(el => el.classList.remove("gewaehlt")); } freiZiehen(e, f, e.target.closest(".ab-griff") ? "groesse" : "ort"); return; }
+    const bs = e.target.closest(".ab-bs");
+    if (bs) {
+      const id = bs.dataset.id;
+      ziehStart(e, { id, klick: () => { if (wahl !== id || wahlFrei) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); } } });
+      return;
+    }
+    if (e.target.closest(".ab-seite") || e.target === seiten || e.target.id === "abMitte") { if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }
+  });
+  seiten.addEventListener("click", e => {
+    const bt = e.target.closest(".ab-bs-wz button"); if (!bt) return;
+    const id = bt.closest(".ab-bs").dataset.id, a = bt.dataset.a;
+    if (a === "hoch") verschiebe(id, -1); else if (a === "runter") verschiebe(id, 1); else if (a === "kopie") dupliziere(id); else if (a === "weg") entferne(id);
+  });
+  seiten.addEventListener("dblclick", e => { const bs = e.target.closest(".ab-bs"); if (!bs) return; const f = $("#abEig textarea, #abEig input[type=text]"); f?.focus(); f?.select?.(); });
+  $("#abMitte").addEventListener("pointerdown", e => { if (e.target.id === "abMitte" && (wahl || wahlFrei)) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } });
+  if (!tastenAn) { document.addEventListener("keydown", tasten, true); window.addEventListener("resize", planeRender); tastenAn = true; }
+}
+function tasten(e) {
+  if (!$("#abEditor")) return;
+  if ($(".overlay:not([hidden])") && !e.target.closest?.(".ab-galerie")) return;
+  const imFeld = e.target.matches?.("input, textarea, select, [contenteditable]");
+  const strg = e.ctrlKey || e.metaKey;
+  if (strg && e.key.toLowerCase() === "p") { e.preventDefault(); e.stopImmediatePropagation(); drucken("blatt"); return; }
+  if (geteilt) return;
+  if (strg && !imFeld && (e.key.toLowerCase() === "z" && !e.shiftKey)) { e.preventDefault(); e.stopImmediatePropagation(); rueck(); return; }
+  if (strg && !imFeld && (e.key.toLowerCase() === "y" || (e.key.toLowerCase() === "z" && e.shiftKey))) { e.preventDefault(); e.stopImmediatePropagation(); vor(); return; }
+  if (e.key === "Escape") { if (imFeld) { e.target.blur(); e.stopImmediatePropagation(); return; } if (wahl || wahlFrei) { e.stopImmediatePropagation(); wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } return; }
+  if (imFeld) return;
+  if ((e.key === "Delete" || e.key === "Backspace") && (wahl || wahlFrei)) { e.preventDefault(); e.stopImmediatePropagation(); if (wahl) entferne(wahl); else { merken(); doc.frei = doc.frei.filter(x => x.id !== wahlFrei); wahlFrei = null; geaendert(true); } return; }
+  if (strg && e.key.toLowerCase() === "d" && wahl) { e.preventDefault(); e.stopImmediatePropagation(); dupliziere(wahl); return; }
+  if ((e.key === "ArrowUp" || e.key === "ArrowDown") && !strg) {
+    e.preventDefault(); e.stopImmediatePropagation();
+    const d = e.key === "ArrowUp" ? -1 : 1;
+    if (e.altKey && wahl) { verschiebe(wahl, d); return; }
+    if (!doc.bs.length) return;
+    const i = idx(wahl), j = i < 0 ? (d > 0 ? 0 : doc.bs.length - 1) : Math.max(0, Math.min(doc.bs.length - 1, i + d));
+    wahl = doc.bs[j].id; wahlFrei = null; zeichne(); zeigeEig();
+    $(`.ab-bs[data-id="${wahl}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+}
+
+return { zeige, weg };
+})();

@@ -1,0 +1,327 @@
+/* Arbeitsblatt – Kern: Schriften, Textsatz, Zeichenhilfen (alle Maße in mm) */
+window.AB = (() => {
+"use strict";
+const PT = 0.3528;                       // 1 pt in mm
+const FAM = { grundschrift: "GS", grundlinie: "GSL", andika: "Andika" };
+const FAM_NAME = { grundschrift: "Grundschrift", grundlinie: "Grundschrift mit Grundlinie", andika: "Andika" };
+const WORD_FONT = { GS: "Grundschrift", GSL: "Grundschrift Grundlinie", Andika: "Andika", GSB: "Grundschrift Illustrationen" };
+// Maße relativ zur Schriftgröße
+const METRIK = { GS: { xh: .451, cap: .768, desc: .28 }, GSL: { xh: .451, cap: .768, desc: .28 }, Andika: { xh: .5, cap: .71, desc: .23 } };
+const ZEICHEN = {
+  GS: new Set(" !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]_abcdefghijklmnopqrstuvwxyz{|}¢£§«°¶·»ÄÖÜßäöü‘’‚“”„•‹›€−∕∙≤≥"),
+  Andika: null,
+};
+const FARBE = { tinte: "#16202b", loes: "#d22f27", grau: "#8a939d", hell: "#c9ced4", linie: "#2f3a46", flaeche: "#eef1f4", mark: "#fff0a0" };
+const SONDER = { "·": "malpunkt", "☐": "box", "□": "box", "★": "stern", "☆": "sternleer", "✓": "haken", "✔": "haken", "○": "kreis", "◯": "kreis" };
+
+const x = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const r2 = n => Math.round(n * 100) / 100;
+const uid = () => Math.random().toString(36).slice(2, 10);
+const zufall = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const mischen = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const wahl = a => a[Math.floor(Math.random() * a.length)];
+
+/* ---------- Messen ---------- */
+const cv = document.createElement("canvas").getContext("2d");
+const messCache = new Map();
+function cssFont(fam, b, i) {
+  const f = fam === "Andika" ? "Andika" : fam;
+  return `${i && fam === "Andika" ? "italic " : ""}${b && fam === "Andika" ? "700 " : "400 "}100px ${f}`;
+}
+function mess(t, fam, size, b, i) {   // Breite in mm, size in pt
+  if (!t) return 0;
+  const k = fam + (b ? "b" : "") + (i ? "i" : "") + t;
+  let w = messCache.get(k);
+  if (w == null) { cv.font = cssFont(fam, b, i); w = cv.measureText(t).width / 100; messCache.set(k, w); if (messCache.size > 20000) messCache.clear(); }
+  return w * size * PT * (b && fam !== "Andika" ? 1.02 : 1);
+}
+async function schriftenLaden() {
+  await Promise.all(["400 10px GS", "400 10px GSL", "400 10px GSB", "400 10px Andika", "700 10px Andika", "italic 400 10px Andika", "italic 700 10px Andika"].map(f => document.fonts.load(f).catch(() => {})));
+  messCache.clear();
+}
+
+/* ---------- Auszeichnung: **fett**  *kursiv*  __unterstrichen__  ==markiert== ---------- */
+function parse(s) {
+  const runs = []; let st = { b: false, i: false, u: false, m: false }, buf = "";
+  const flush = () => { if (buf) runs.push({ t: buf, ...st }); buf = ""; };
+  for (let p = 0; p < s.length; p++) {
+    const c = s[p], n = s[p + 1];
+    if (c === "*" && n === "*") { flush(); st = { ...st, b: !st.b }; p++; continue; }
+    if (c === "_" && n === "_") { flush(); st = { ...st, u: !st.u }; p++; continue; }
+    if (c === "=" && n === "=") { flush(); st = { ...st, m: !st.m }; p++; continue; }
+    if (c === "*") { flush(); st = { ...st, i: !st.i }; continue; }
+    if (c === "\n") { flush(); runs.push({ nl: true }); continue; }
+    buf += c;
+  }
+  flush();
+  return runs;
+}
+const ohneAuszeichnung = s => String(s || "").replace(/\*\*|__|==|\*/g, "");
+// HTML aus dem Portal (em, b, br …) in Auszeichnung
+function ausHtml(h) {
+  return String(h || "").replace(/<br\s*\/?>/gi, "\n").replace(/<\/?(b|strong)>/gi, "**").replace(/<\/?(em|i)>/gi, "*").replace(/<\/?u>/gi, "__")
+    .replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"');
+}
+
+/* Schrift je Zeichen: Hauptschrift, sonst Andika, Sonderzeichen gezeichnet */
+function teileNachSchrift(t, fam) {
+  const out = []; let cur = null;
+  for (const ch of t) {
+    let f = fam;
+    if (SONDER[ch]) f = "#" + SONDER[ch];
+    else if (fam !== "Andika" && !ZEICHEN.GS.has(ch)) f = "Andika";
+    if (f.startsWith("#")) { out.push({ t: ch, f }); cur = null; continue; }
+    if (cur && cur.f === f) cur.t += ch; else { cur = { t: ch, f }; out.push(cur); }
+  }
+  return out;
+}
+const sonderBreite = (size, art) => size * PT * (art === "malpunkt" ? .5 : .82);
+
+/* ---------- Textsatz ----------
+   runs: [{t, b, i, u, m, farbe, nl, luecke:mm, loes:"Text", bogen, sonder}] oder Auszeichnungs-Text
+   o: {w, size(pt), fam, lh(Faktor), align, farbe, loes, einzug} */
+function satz(inhalt, o) {
+  const size = o.size, fam = o.fam, lhF = o.lh || 1.45, LH = size * PT * lhF, sp = mess(" ", fam, size);
+  const runs = typeof inhalt === "string" ? parse(inhalt) : inhalt;
+  // Absätze → Wörter aus Stücken
+  const absaetze = [[]];
+  for (const r of runs) {
+    if (r.nl) { absaetze.push([]); continue; }
+    if (r.luecke != null || r.box) { absaetze[absaetze.length - 1].push({ ...r, w: r.luecke ?? r.box }); continue; }
+    const st = { b: r.b, i: r.i, u: r.u, m: r.m, farbe: r.farbe, bogen: r.bogen, bogenFarbe: r.bogenFarbe, grau: r.grau, size: r.size };
+    for (const teil of r.t.split(/( )/)) {
+      if (teil === "") continue;
+      if (teil === " ") absaetze[absaetze.length - 1].push({ sp: true });
+      else for (const s of teileNachSchrift(teil, r.fam || fam)) absaetze[absaetze.length - 1].push({ ...st, t: s.t, f: s.f, w: s.f.startsWith("#") ? sonderBreite(st.size || size, s.f.slice(1)) : mess(s.t, s.f, st.size || size, st.b, st.i) });
+    }
+  }
+  const zeilen = [];
+  for (const abs of absaetze) {
+    // Aufzählung
+    let einzug = 0, punkt = false;
+    if (abs[0] && !abs[0].sp && /^[-•]$/.test(abs[0].t) && abs[1]?.sp) { abs.splice(0, 2); punkt = true; einzug = size * PT * 1.1; }
+    // Wörter bilden
+    const woerter = []; let w = null;
+    for (const s of abs) { if (s.sp) { w = null; continue; } if (!w) { w = { teile: [], w: 0 }; woerter.push(w); } w.teile.push(s); w.w += s.w; }
+    if (!woerter.length) { zeilen.push({ woerter: [], w: 0, leer: true, einzug: 0 }); continue; }
+    let z = { woerter: [], w: 0, einzug, punkt };
+    const breite = () => o.w - z.einzug;
+    for (const wo of woerter) {
+      const neu = z.woerter.length ? z.w + sp + wo.w : wo.w;
+      if (neu > breite() + .01 && z.woerter.length) { zeilen.push(z); z = { woerter: [], w: 0, einzug }; }
+      if (wo.w > breite() && wo.teile.length === 1 && wo.teile[0].t && !wo.teile[0].f.startsWith("#")) {
+        // überlanges Wort zeichenweise trennen
+        let rest = wo.teile[0].t;
+        while (rest) {
+          let n = rest.length; while (n > 1 && mess(rest.slice(0, n), wo.teile[0].f, size, wo.teile[0].b, wo.teile[0].i) > breite() - z.w) n--;
+          const t = rest.slice(0, n); rest = rest.slice(n);
+          const st = { ...wo.teile[0], t, w: mess(t, wo.teile[0].f, size, wo.teile[0].b, wo.teile[0].i) };
+          z.woerter.push({ teile: [st], w: st.w }); z.w += st.w;
+          if (rest) { zeilen.push(z); z = { woerter: [], w: 0, einzug }; }
+        }
+        continue;
+      }
+      z.w = z.woerter.length ? z.w + sp + wo.w : wo.w; z.woerter.push(wo);
+    }
+    zeilen.push(z);
+  }
+  // zeichnen
+  let svg = "", y = o.y0 || 0;
+  const x0 = o.x0 || 0, farbe = o.farbe || FARBE.tinte, d = size * PT;
+  const grund = y0 => y0 + (LH - d) / 2 + d * .8;
+  const zInfo = [];
+  for (const z of zeilen) {
+    const bl = grund(y);
+    let xx = x0 + z.einzug;
+    if (o.align === "mitte") xx += (o.w - z.einzug - z.w) / 2;
+    else if (o.align === "rechts") xx += o.w - z.einzug - z.w;
+    if (z.punkt) svg += `<circle cx="${r2(x0 + z.einzug * .4)}" cy="${r2(bl - d * .25)}" r="${r2(d * .09)}" fill="${farbe}"/>`;
+    z.woerter.forEach((wo, wi) => {
+      if (wi) xx += sp;
+      for (const s of wo.teile) {
+        const f = s.loes != null ? FARBE.loes : s.grau ? FARBE.grau : (s.farbe || farbe), sz = s.size || size;
+        if (s.m) svg += `<rect x="${r2(xx - .3)}" y="${r2(bl - d * .82)}" width="${r2(s.w + .6)}" height="${r2(d * 1.08)}" fill="${FARBE.mark}"/>`;
+        if (s.luecke != null) {
+          svg += `<line x1="${r2(xx)}" x2="${r2(xx + s.w)}" y1="${r2(bl + d * .16)}" y2="${r2(bl + d * .16)}" stroke="${FARBE.linie}" stroke-width=".3"/>`;
+          if (o.loes && s.loes) svg += textEl(xx + s.w / 2, bl, s.loes, { fam, size: sz, farbe: FARBE.loes, anchor: "mitte" });
+        } else if (s.box != null) {
+          svg += `<rect x="${r2(xx)}" y="${r2(bl - d * .85)}" width="${r2(s.w)}" height="${r2(d * 1.1)}" fill="none" stroke="${FARBE.linie}" stroke-width=".3" rx=".6"/>`;
+          if (o.loes && s.loes) svg += textEl(xx + s.w / 2, bl, s.loes, { fam, size: sz, farbe: FARBE.loes, anchor: "mitte" });
+        } else if (s.f.startsWith("#")) svg += sonder(s.f.slice(1), xx, bl, sz, f);
+        else svg += textEl(xx, bl, s.t, { fam: s.f, size: sz, b: s.b, i: s.i, farbe: f });
+        if (s.u) svg += `<line x1="${r2(xx)}" x2="${r2(xx + s.w)}" y1="${r2(bl + d * .14)}" y2="${r2(bl + d * .14)}" stroke="${f}" stroke-width="${r2(d * .055)}"/>`;
+        if (s.bogen) svg += `<path d="M${r2(xx + .3)} ${r2(bl + d * .2)} Q${r2(xx + s.w / 2)} ${r2(bl + d * .2 + Math.min(d * .5, s.w * .35))} ${r2(xx + s.w - .3)} ${r2(bl + d * .2)}" fill="none" stroke="${s.bogenFarbe || FARBE.linie}" stroke-width=".35"/>`;
+        if (o.nachStueck) svg += o.nachStueck(s, xx, bl, d) || "";
+        xx += s.w;
+      }
+    });
+    zInfo.push({ y0: y, y1: y + LH, grund: bl });
+    y += LH;
+  }
+  return { h: zeilen.length * LH, svg, zeilen: zInfo, LH, breite: Math.max(0, ...zeilen.map(z => z.w + z.einzug)) };
+}
+
+/* einzelnes Textelement; fett bei Grundschrift über Kontur, kursiv über Schrägstellung */
+function textEl(xx, y, t, o) {
+  const fam = o.fam || "GS", size = (o.size || 14) * PT, farbe = o.farbe || FARBE.tinte;
+  let w = 0;
+  if (o.anchor === "mitte" || o.anchor === "rechts") { w = mess(t, fam, o.size || 14, o.b, o.i); xx -= o.anchor === "mitte" ? w / 2 : w; }
+  const vorn = /^ +/.exec(t); if (vorn) { xx += mess(vorn[0], fam, o.size || 14, o.b, o.i); t = t.slice(vorn[0].length); }
+  t = t.replace(/ +$/, ""); if (!t) return "";
+  const andika = fam === "Andika";
+  const attr = `font-family="${fam}" font-size="${r2(size)}" fill="${farbe}"${andika && o.b ? ' font-weight="bold"' : ""}${andika && o.i ? ' font-style="italic"' : ""}${!andika && o.b ? ` stroke="${farbe}" stroke-width="${r2(size * .045)}" stroke-linejoin="round"` : ""}`;
+  if (!andika && o.i) return `<g transform="translate(${r2(xx)} ${r2(y)}) skewX(-11)"><text x="0" y="0" ${attr}>${x(t)}</text></g>`;
+  return `<text x="${r2(xx)}" y="${r2(y)}" ${attr}>${x(t)}</text>`;
+}
+/* einzeilige Beschriftung mit Schriftwechsel für fehlende Zeichen */
+function txt(xx, y, t, o = {}) {
+  const fam = o.fam || "GS", teile = teileNachSchrift(String(t), fam), size = o.size || 14;
+  const breite = teile.reduce((s, p) => s + (p.f.startsWith("#") ? sonderBreite(size, p.f.slice(1)) : mess(p.t, p.f, size, o.b, o.i)), 0);
+  if (o.anchor === "mitte") xx -= breite / 2; else if (o.anchor === "rechts") xx -= breite;
+  let out = "";
+  for (const p of teile) {
+    if (p.f.startsWith("#")) { out += sonder(p.f.slice(1), xx, y, size, o.farbe || FARBE.tinte); xx += sonderBreite(size, p.f.slice(1)); continue; }
+    out += textEl(xx, y, p.t, { ...o, fam: p.f, anchor: null }); xx += mess(p.t, p.f, size, o.b, o.i);
+  }
+  return out;
+}
+/* einfacher Zeilenumbruch für schlichten Text (ohne Auszeichnung) */
+function umbrechen(text, w, o = {}) {
+  const out = [];
+  for (const abs of String(text || "").split("\n")) {
+    let z = "";
+    for (const wo of abs.split(/\s+/).filter(Boolean)) { const t = z ? z + " " + wo : wo; if (txtBreite(t, o) > w && z) { out.push(z); z = wo; } else z = t; }
+    out.push(z);
+  }
+  return out;
+}
+const txtBreite = (t, o = {}) => teileNachSchrift(String(t), o.fam || "GS").reduce((s, p) => s + (p.f.startsWith("#") ? sonderBreite(o.size || 14, p.f.slice(1)) : mess(p.t, p.f, o.size || 14, o.b, o.i)), 0);
+
+function sonder(art, xx, bl, size, farbe) {
+  const d = size * PT, s = d * .7, y = bl - d * .62, cx = xx + d * .41;
+  if (art === "malpunkt") return `<circle cx="${r2(xx + d * .25)}" cy="${r2(bl - d * .3)}" r="${r2(d * .075)}" fill="${farbe}"/>`;
+  if (art === "box") return `<rect x="${r2(cx - s / 2)}" y="${r2(y)}" width="${r2(s)}" height="${r2(s)}" fill="none" stroke="${farbe}" stroke-width="${r2(d * .05)}" rx="${r2(d * .05)}"/>`;
+  if (art === "kreis") return `<circle cx="${r2(cx)}" cy="${r2(y + s / 2)}" r="${r2(s / 2)}" fill="none" stroke="${farbe}" stroke-width="${r2(d * .05)}"/>`;
+  if (art === "haken") return `<path d="M${r2(cx - s * .4)} ${r2(y + s * .55)}l${r2(s * .3)} ${r2(s * .3)} ${r2(s * .5)} ${r2(-s * .75)}" fill="none" stroke="${farbe}" stroke-width="${r2(d * .09)}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return stern(cx, y + s / 2, s * .62, art === "sternleer" ? "none" : farbe, farbe);
+}
+function stern(cx, cy, r, fill, stroke = fill) {
+  let p = "";
+  for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * .45 : r; p += (i ? "L" : "M") + r2(cx + rr * Math.cos(a)) + " " + r2(cy + rr * Math.sin(a)); }
+  return `<path d="${p}Z" fill="${fill}" stroke="${stroke}" stroke-width="${r2(r * .12)}" stroke-linejoin="round"/>`;
+}
+
+/* ---------- Zeichenhilfen ---------- */
+const S = {
+  linie: (x1, y1, x2, y2, o = {}) => `<line x1="${r2(x1)}" y1="${r2(y1)}" x2="${r2(x2)}" y2="${r2(y2)}" stroke="${o.farbe || FARBE.linie}" stroke-width="${o.d || .3}"${o.strich ? ` stroke-dasharray="${o.strich}"` : ""}${o.rund ? ' stroke-linecap="round"' : ""}/>`,
+  rect: (xx, y, w, h, o = {}) => `<rect x="${r2(xx)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" fill="${o.fill || "none"}"${o.farbe !== "none" ? ` stroke="${o.farbe || FARBE.linie}" stroke-width="${o.d || .3}"` : ""}${o.rx ? ` rx="${o.rx}"` : ""}${o.strich ? ` stroke-dasharray="${o.strich}"` : ""}/>`,
+  kreis: (cx, cy, r, o = {}) => `<circle cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(r)}" fill="${o.fill || "none"}"${o.farbe !== "none" ? ` stroke="${o.farbe || FARBE.linie}" stroke-width="${o.d || .3}"` : ""}/>`,
+  pfad: (d, o = {}) => `<path d="${d}" fill="${o.fill || "none"}" stroke="${o.farbe || FARBE.linie}" stroke-width="${o.d || .3}" stroke-linecap="round" stroke-linejoin="round"${o.strich ? ` stroke-dasharray="${o.strich}"` : ""}/>`,
+  bild: (src, xx, y, w, h) => `<image href="${x(src)}" x="${r2(xx)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" preserveAspectRatio="xMidYMid meet"/>`,
+  g: (xx, y, inhalt) => `<g transform="translate(${r2(xx)} ${r2(y)})">${inhalt}</g>`,
+  // Kästchen/Karo-Raster
+  karo: (xx, y, w, h, k, o = {}) => {
+    let s = ""; const f = o.farbe || "#9fb0bf", d = o.d || .18;
+    for (let i = 0; i <= Math.round(w / k); i++) s += S.linie(xx + i * k, y, xx + i * k, y + h, { farbe: f, d });
+    for (let j = 0; j <= Math.round(h / k); j++) s += S.linie(xx, y + j * k, xx + w, y + j * k, { farbe: f, d });
+    return s;
+  },
+};
+
+/* ---------- Lineaturen ---------- */
+const LINEATUR = {
+  "1": { name: "Lineatur 1", kurz: "1", raster: 21, sys: [5, 5, 5] },
+  "2": { name: "Lineatur 2", kurz: "2", raster: 18, sys: [4, 4, 4] },
+  "3": { name: "Lineatur 3", kurz: "3", raster: 15, sys: [3.5, 3.5, 3.5] },
+  "4": { name: "Lineatur 4", kurz: "4", raster: 10, einfach: true },
+  "5": { name: "Linien 8 mm", kurz: "5", raster: 8, einfach: true },
+  "k7": { name: "Karo 7 mm", kurz: "▦7", raster: 7, karo: 7 },
+  "k5": { name: "Karo 5 mm", kurz: "▦5", raster: 5, karo: 5 },
+  "0": { name: "ohne Linien", kurz: "leer", raster: 10 },
+};
+/* Zeichnet z Zeilen einer Lineatur, gibt {svg,h,grund:[y je Zeile],xh} zurück */
+function lineatur(art, w, z, o = {}) {
+  const l = LINEATUR[art] || LINEATUR["2"];
+  let svg = "", grund = [];
+  if (l.karo) {
+    const h = z * l.raster; svg += S.karo(0, 0, w - (w % l.karo), h, l.karo);
+    for (let i = 0; i < z; i++) grund.push((i + 1) * l.raster - l.raster * .2);
+    return { svg, h, grund, l };
+  }
+  for (let i = 0; i < z; i++) {
+    const y0 = i * l.raster;
+    if (l.einfach) { const g = y0 + l.raster - 1.5; svg += S.linie(0, g, w, g, { farbe: "#6f7b87", d: .3 }); grund.push(g); continue; }
+    if (!l.sys) { grund.push(y0 + l.raster * .7); continue; }
+    const [ob, mi, un] = l.sys, luft = (l.raster - ob - mi - un) / 2;
+    const yo = y0 + luft, ym = yo + ob, yg = ym + mi, yu = yg + un;
+    if (!o.ohneBand) svg += `<rect x="0" y="${r2(ym)}" width="${r2(w)}" height="${mi}" fill="#fdf1c7"/>`;
+    svg += S.linie(0, yo, w, yo, { farbe: "#aeb8c2", d: .2 }) + S.linie(0, ym, w, ym, { farbe: "#8c97a3", d: .22 }) + S.linie(0, yg, w, yg, { farbe: "#2f3a46", d: .4 }) + S.linie(0, yu, w, yu, { farbe: "#aeb8c2", d: .2 });
+    grund.push(yg);
+  }
+  return { svg, h: z * l.raster, grund, l };
+}
+/* Schriftgröße (pt), die zum Mittelband einer Lineatur passt */
+function lineaturGroesse(art, fam, fallback) {
+  const l = LINEATUR[art];
+  if (!l || !l.sys) return l?.einfach ? Math.min(fallback * 1.2, l.raster / PT * .55) : fallback;
+  return l.sys[1] / (METRIK[fam] || METRIK.GS).xh / PT;
+}
+
+/* ---------- Arbeitsanweisungs-Symbole (10 × 10) ---------- */
+const SYM = {
+  schreiben: ["Schreiben", "M2 8.5l1-3 5-5 2 2-5 5zM6.5 1.5l2 2"],
+  lesen: ["Lesen", "M5 2.5C3.5 1.5 2 1.5 .8 2v6c1.2-.5 2.7-.5 4.2.5 1.5-1 3-1 4.2-.5V2C8 1.5 6.5 1.5 5 2.5zM5 2.5v6"],
+  rechnen: ["Rechnen", "M1 1h8v8H1zM2.5 3.5h2M3.5 2.5v2M5.5 3.5h2M2.5 6.5h2M5.5 6h2M5.5 7h2"],
+  malen: ["Malen", "M6.5 1l2.5 2.5-4.5 4.5-2.5-2.5zM2 6l2 2-3 1z"],
+  ankreuzen: ["Ankreuzen", "M1.5 1.5h7v7h-7zM3 3l4 4M7 3L3 7"],
+  verbinden: ["Verbinden", "M2 2.5h.01M8 7.5h.01M2 2.5l6 5"],
+  einkreisen: ["Einkreisen", "M5 1.8c2.6 0 4.2 1.4 4.2 3.2S7.6 8.2 5 8.2.8 6.8.8 5 2.4 1.8 5 1.8zM4 5h2"],
+  unterstreichen: ["Unterstreichen", "M1.5 6.5c.5-3 2-4.5 2.5-4.5s1 1.5 1.5 4.5M2.4 4.8h2.4M6.5 2v4.5c1.5 0 2.5-.5 2.5-1.5S8 3.5 6.5 4M1 8.5h8"],
+  schneiden: ["Ausschneiden", "M3 3a1.3 1.3 0 1 1-.01 0M3 7a1.3 1.3 0 1 1-.01 0M4.1 3.7L9 7M4.1 6.3L9 3"],
+  kleben: ["Kleben", "M3.5 4h3v5h-3zM4 4V2.2h2V4M4.2 1.2h1.6"],
+  partner: ["Partnerarbeit", "M3.2 2.2a1.2 1.2 0 1 1-.01 0M6.8 2.2a1.2 1.2 0 1 1-.01 0M1 8c0-2 1-3 2.2-3s2.2 1 2.2 3M4.6 8c0-2 1-3 2.2-3S9 6 9 8"],
+  gruppe: ["Gruppenarbeit", "M5 1.3a1 1 0 1 1-.01 0M2 3.5a1 1 0 1 1-.01 0M8 3.5a1 1 0 1 1-.01 0M3.3 6.5c0-2 .8-3 1.7-3s1.7 1 1.7 3M.4 8.5c0-1.8.7-2.8 1.6-2.8s1.6 1 1.6 2.8M6.4 8.5c0-1.8.7-2.8 1.6-2.8s1.6 1 1.6 2.8"],
+  hoeren: ["Hören", "M3 4c0-2 1.2-3 2.8-3S8.5 2 8.5 3.8c0 2-2 2.2-2 4C6.5 8.8 5.8 9.3 5 9.3M4.8 4c0-.8.4-1.3 1-1.3s1 .5 1 1.2"],
+  sprechen: ["Sprechen", "M1 2h8v5H4.5L2.5 9V7H1z"],
+  denken: ["Nachdenken", "M5 1a3 3 0 0 1 1.8 5.4V7.8H3.2V6.4A3 3 0 0 1 5 1zM3.6 9h2.8"],
+  heft: ["Ins Heft", "M2 1h6v8H2zM3.5 1v8M4.5 3.5h2.5"],
+  fragen: ["Fragen", "M3.2 3.3c0-1.2.8-2 1.9-2s1.9.8 1.9 1.8c0 1.4-1.9 1.5-1.9 3M5.1 8.3v.1"],
+};
+function symbol(name, xx, y, g = 6, farbe = FARBE.linie) {
+  const s = SYM[name]; if (!s) return "";
+  const k = g / 10;
+  return `<g transform="translate(${r2(xx)} ${r2(y)}) scale(${r2(k)})"><path d="${s[1]}" fill="none" stroke="${farbe}" stroke-width="${r2(.55)}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+}
+/* Smileys für die Selbsteinschätzung */
+function smiley(cx, cy, r, art, farbe = FARBE.linie) {
+  const m = art === "gut" ? `M${r2(cx - r * .45)} ${r2(cy + r * .2)}Q${r2(cx)} ${r2(cy + r * .75)} ${r2(cx + r * .45)} ${r2(cy + r * .2)}`
+    : art === "mittel" ? `M${r2(cx - r * .4)} ${r2(cy + r * .38)}H${r2(cx + r * .4)}`
+      : `M${r2(cx - r * .45)} ${r2(cy + r * .55)}Q${r2(cx)} ${r2(cy + r * .05)} ${r2(cx + r * .45)} ${r2(cy + r * .55)}`;
+  return S.kreis(cx, cy, r, { farbe, d: .35 }) + S.kreis(cx - r * .35, cy - r * .25, r * .08, { fill: farbe, farbe }) + S.kreis(cx + r * .35, cy - r * .25, r * .08, { fill: farbe, farbe }) + S.pfad(m, { farbe, d: .35 });
+}
+
+/* ---------- Baustein-Register ---------- */
+const B = {};
+const KAT = [
+  ["text", "Text und Gestaltung"], ["schreiben", "Schreiben"], ["mathe", "Mathematik"], ["deutsch", "Deutsch"],
+  ["quiz", "Rätsel und Quiz"], ["portal", "Aus dem Portal"],
+];
+function baustein(typ, def) { B[typ] = { typ, ...def }; }
+
+/* Ränder/Spalten-Hilfe: n Elemente gleichmäßig in Zeilen verteilen */
+function raster(n, w, zelleW, abstand = 6) {
+  const sp = Math.max(1, Math.floor((w + abstand) / (zelleW + abstand)));
+  const zw = sp > 1 ? (w - (sp - 1) * abstand) / sp : w;
+  return { sp, zw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (zw + abstand), z: Math.floor(i / sp) }) };
+}
+/* sichere Berechnung einfacher Rechenausdrücke (für eigene Päckchen) */
+function rechne(a) {
+  const s = String(a).replace(/\s/g, "").replace(/[·×x*]/g, "*").replace(/[:÷]/g, "/").replace(/[−–]/g, "-").replace(/(\d)\.(\d{3})/g, "$1$2").replace(/,/g, ".");
+  if (!/^[\d+\-*/().]+$/.test(s)) return null;
+  try { const v = Function(`"use strict";return (${s})`)(); if (!isFinite(v)) return null; return Math.round(v * 1000) / 1000; } catch { return null; }
+}
+const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
+
+return { PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+  S, LINEATUR, lineatur, lineaturGroesse, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
+})();
