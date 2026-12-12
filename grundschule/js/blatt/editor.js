@@ -341,6 +341,7 @@ function zeigeEig() {
       { t: "wahl", k: "schrift", l: "Schrift", o: Object.entries(FAM_NAME).map(([k, v]) => [k, v.replace("Grundschrift mit Grundlinie", "Mit Grundlinie")]) },
       { t: "zahl", k: "groesse", l: "Schriftgröße (pt)", min: 9, max: 28, step: .5 },
       { t: "lin", k: "lin", l: "Lineatur", ohneBlatt: true },
+      ...linMassFelder(s),
       { t: "wahl", k: "format", l: "Format", o: [["hoch", "Hochformat"], ["quer", "Querformat"]] },
       { t: "zahl", k: "rand", l: "Rand (mm)", min: 6, max: 30 },
       { t: "an", k: "loch", l: "Lochrand zum Abheften" },
@@ -364,6 +365,18 @@ function zeigeEig() {
   bindeFelder(box, b, true);
 }
 
+/* Eigene Linienabstände für die gewählte Lineatur des Blatts */
+function linMassFelder(s) {
+  const art = s.lin || "2", m = AB.linStd(art); if (!m) return [];
+  const k = x => "lm" + art + x;
+  const f = m.ob != null ? [
+    { t: "zahl", k: k("ob"), l: "Oberlänge (mm)", min: 1, max: 12, step: .5, std: m.ob },
+    { t: "zahl", k: k("mi"), l: "Mittelband (mm)", min: 2, max: 14, step: .5, std: m.mi },
+    { t: "zahl", k: k("un"), l: "Unterlänge (mm)", min: 1, max: 12, step: .5, std: m.un },
+    { t: "zahl", k: k("ab"), l: "Abstand zwischen den Zeilen (mm)", min: 0, max: 20, step: .5, std: m.ab },
+  ] : [{ t: "zahl", k: k("ab"), l: "Linienabstand (mm)", min: 4, max: 25, step: .5, std: m.ab }];
+  return [...f, { t: "knopf", a: "linStandard", l: "Standardabstände" }];
+}
 const SEG_MAX = 6;
 const LIVE = new Map(); let liveNr = 0;
 const WAHL = new Map(); let wahlNr = 0;
@@ -602,7 +615,8 @@ function bindeFelder(box, d, istBaustein) {
   const def = istBaustein && !wahlFrei ? B[d.typ] : null;
   const ziel = el => el.dataset.ziel === "doc" ? doc : d;
   const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) def.gen(d); };
-  const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen); ziel(el)[k] = v; if (k === "name" && el.dataset.ziel === "doc") baueLeiste(); if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); geaendert(!!panelNeu); if (!panelNeu) liveNeu(box, d); };
+  const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen); ziel(el)[k] = v;
+    if (/^lm/.test(k)) { AB.setzeLinEigen(doc.s); $$(".ab-lin button", box).forEach(bt => { const sv = bt.querySelector("svg"); if (sv) sv.outerHTML = linBild(bt.dataset.v || doc.s.lin || "2"); }); } if (k === "name" && el.dataset.ziel === "doc") baueLeiste(); if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); geaendert(!!panelNeu); if (!panelNeu) liveNeu(box, d); };
   $$("input[type=text][data-k], textarea[data-k]", box).forEach(el => el.oninput = () => setze(el, el.dataset.k, el.value, true, false));
   $$("input[type=number][data-k]", box).forEach(el => el.onchange = el.oninput = () => { const v = parseFloat(el.value); if (isNaN(v)) return; setze(el, el.dataset.k, Math.max(+el.min || -1e9, Math.min(+el.max || 1e9, v)), true, false); });
   $$("[data-schritt]", box).forEach(bt => bt.onclick = () => { const inp = bt.parentElement.querySelector("input"); const st = +inp.step || 1; inp.value = Math.max(+inp.min || -1e9, Math.min(+inp.max || 1e9, (parseFloat(inp.value) || 0) + st * +bt.dataset.schritt)); inp.oninput(); });
@@ -681,6 +695,7 @@ function bindeFelder(box, d, istBaustein) {
     }
     else if (a === "freiZurueck") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); const b = { ...neuerBaustein("bild"), src: d.src, ratio: d.ratio, rahmen: d.rahmen }; doc.bs.push(b); wahlFrei = null; wahl = b.id; geaendert(true); }
     else if (a === "freiweg") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); wahlFrei = null; geaendert(true); }
+    else if (a === "linStandard") { merken(); for (const x of ["ob", "mi", "un", "ab"]) delete doc.s["lm" + (doc.s.lin || "2") + x]; geaendert(true); }
     else if (def?.aktion?.[a]) { merken(); def.aktion[a](d); geaendert(true); }
   }
   $$(".ab-zuklapp, .ab-aufklapp", box).forEach(bt => bt.onclick = () => { eigZu = !eigZu; lsSet("abEigZu", eigZu); $("#abEditor").classList.toggle("eig-zu", eigZu); planeRender(); });

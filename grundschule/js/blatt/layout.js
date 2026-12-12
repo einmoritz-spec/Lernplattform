@@ -11,7 +11,8 @@ const cache = new Map();
 function masse(s) { return s.format === "quer" ? { W: 297, H: 210 } : { W: 210, H: 297 }; }
 function ctxBasis(doc, loes) {
   const s = doc.s;
-  return { fam: FAM[s.schrift] || "GS", size: s.groesse || 15, lh: 1.45, lin: s.lin || "2", loes: !!loes, doc };
+  const linK = AB.setzeLinEigen(s);
+  return { fam: FAM[s.schrift] || "GS", size: s.groesse || 15, lh: 1.45, lin: s.lin || "2", linK, loes: !!loes, doc };
 }
 
 /* Kopf des Blatts */
@@ -73,7 +74,7 @@ function anweisung(b, c, nr) {
 
 /* einen Baustein rendern (mit Zwischenspeicher) */
 function rendere(b, c, nr) {
-  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + c.loes + "|" + nr;
+  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + "|" + nr;
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
   let r;
