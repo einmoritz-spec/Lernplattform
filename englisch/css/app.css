@@ -1144,7 +1144,6 @@ body.side-rail .sidebar-open{display:none !important}
 .next-card>svg{width:26px;height:26px;color:var(--accent);transition:transform .15s}
 .next-card:hover>svg{transform:translateX(4px)}
 .fmt-bar.many .fmt{flex:1 0 var(--half);min-width:0}
-@media (max-width:1180px){.fmt,.fmt.learn{flex:1 0 var(--half);min-width:0}}
 @media (max-width:900px){
   .topbar{gap:14px;padding:0 12px 0 16px}
   .logo-word{display:none}
@@ -1217,6 +1216,26 @@ body.home .tabs{visibility:hidden}
 .ar-filter button:hover{background:var(--surface-2);color:var(--muted);border:0}
 .ar-filter button.on{background:var(--surface-2);color:var(--ink);border:0}
 .ar-filter .sep{height:14px;margin:0 6px;background:var(--line)}
+
+
+/* Aufgabenformate auf allen Bildschirmen: eine Zeile mit dem aktiven Format, Pfeil klappt alle untereinander auf */
+.fmt-bar{display:flex;flex-wrap:nowrap;margin:0 0 14px;border-radius:12px}
+.fmt,.fmt.learn,.fmt-bar.many .fmt{display:none;flex:1 1 auto;min-width:0;padding:9px 12px;gap:10px;box-shadow:none;background:#fff}
+.fmt.active{display:flex}
+.fmt.active::after,.fmt-p{display:none}
+.fmt-t{flex-direction:row;align-items:baseline;gap:8px;white-space:nowrap;overflow:hidden;font-size:15px}
+.fmt-t small{margin:0;font-size:12px}
+.fmt-bar.open{flex-wrap:wrap}
+.fmt-bar.open .fmt{display:flex;flex:0 0 100%;order:1;border-top:1px solid var(--line)}
+.fmt-bar.open .fmt.active{order:0;flex:0 0 calc(100% - 44px);border-top:0}
+.fmt-bar.open .fold-btn{order:0;height:44px}
+.fmt-bar.open .fmt:not(.active) .fmt-t{color:var(--ink)}
+.fmt-bar{max-width:560px}
+.fmt-bar .fold-btn{display:grid;place-items:center;flex:none;width:44px;border:0;background:none;color:var(--muted);cursor:pointer;padding:0}
+.fmt-bar .fold-btn svg{width:20px;height:20px;transition:transform .15s}
+.fmt-bar.open .fold-btn svg{transform:rotate(180deg)}
+.fmt-bar.open .fmt:not(.active):hover{background:var(--surface-2)}
+.fmt.active .fmt-t,.fmt.active{color:var(--ink)}
 
 /* =========================================================================
    Handy (bis 700 px): eigene Ansicht
@@ -1332,22 +1351,9 @@ body.home .tabs{visibility:hidden}
 
   /* Themenseite: Kompaktansicht oben (Zeitstrahl + Bildung), Format-Leiste zweispaltig */
   .glance{grid-template-columns:1fr;gap:14px;padding:14px}
-  /* Formate: eine Zeile mit dem aktiven Format, Pfeil klappt alle auf */
-  .fmt-bar{display:flex;flex-wrap:nowrap;margin:0 0 14px;border-radius:12px}
-  .fmt,.fmt.learn,.fmt-bar.many .fmt{display:none;flex:1 1 auto;min-width:0;padding:9px 12px;gap:10px;box-shadow:none;background:#fff}
-  .fmt.active{display:flex}
-  .fmt.active::after,.fmt-p{display:none}
-  .fmt-t{flex-direction:row;align-items:baseline;gap:8px;white-space:nowrap;overflow:hidden;font-size:15px}
-  .fmt-t small{margin:0;font-size:12px}
   .fold-btn{display:grid;place-items:center;flex:none;width:44px;border:0;background:none;color:var(--muted);cursor:pointer;padding:0}
   .fold-btn svg{width:20px;height:20px;transition:transform .15s}
   .open > .fold-btn svg{transform:rotate(180deg)}
-  .fmt-bar.open{flex-wrap:wrap}
-  .fmt-bar.open .fmt{display:flex;flex:0 0 100%;order:1;border-top:1px solid var(--line)}
-  .fmt-bar.open .fmt.active{order:0;flex:0 0 calc(100% - 44px);border-top:0}
-  .fmt-bar.open .fold-btn{order:0;height:44px}
-  .fmt-bar.open .fmt:not(.active) .fmt-t{color:var(--ink)}
-
   .mbtn,.tok,.opt{overflow-wrap:anywhere;hyphens:auto;min-width:0}
   .ex-foot{gap:6px}
   .card.ex > .ex-foot{margin:18px -14px -16px;padding:12px 14px}

@@ -63,7 +63,7 @@ export async function topicView(entry, mode, level, main){
   const fmtBar = el(`<nav class="fmt-bar${fmts.length > 7 ? " many" : ""}" style="--half:${100 / Math.ceil(fmts.length / 2)}%">${barHtml()}</nav>`);
   const updBar = () => { if(!fmtBar.isConnected) return window.removeEventListener('progress', updBar); count(); fmtBar.innerHTML = barHtml(); };
   window.addEventListener('progress', updBar);
-  fmtBar.addEventListener('click', e => { if(e.target.closest('.fold-btn')) fmtBar.classList.toggle('open'); });
+  fmtBar.addEventListener('click', e => { if(e.target.closest('.fold-btn') || (e.target.closest('.fmt.active') && !fmtBar.classList.contains('open') && (e.preventDefault(), true))) fmtBar.classList.toggle('open'); });
 
   const pool = mode === 'uebungen' ? data.exercises : mode === 'lueckentexte' ? data.gapTexts : null;
   let levelsHtml = '';
