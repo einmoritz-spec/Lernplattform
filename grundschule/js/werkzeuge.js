@@ -240,7 +240,181 @@ function abc(box) {
   d.querySelector("[data-neu]").onclick = baue; baue();
 }
 
-const REGISTER = { zwanzigerfeld, hundertertafel, stellenwerttafel, uhr, zahlenmauer, zahlenstrahl, wuerfel, einmaleins, wortarten, abc };
+/* ================= Werken ================= */
+const INK = "#1e2633";
+const svgEl = (w, h, inhalt, stil = "") => `<svg viewBox="0 0 ${w} ${h}" style="width:100%;max-width:${w * 1.6}px;display:block;fill:#1e2633;stroke:none;stroke-width:0;${stil}" stroke-linecap="round" stroke-linejoin="round">${inhalt}</svg>`;
+
+/* ---------- Methodische Reihe ordnen ---------- */
+const REIHEN = {
+  "Papierschiff falten": ["Blatt quer in der Mitte falten", "Ecken oben zur Mitte falten", "untere Streifen nach oben klappen", "Ecken einschlagen und zum Quadrat öffnen", "Spitzen nach oben ziehen – fertig"],
+  "Kleisterpapier": ["Arbeitsplatz abdecken", "Kleister mit Farbe anrühren", "Kleister auf das Papier streichen", "Muster mit Kamm oder Fingern ziehen", "Bogen trocknen lassen", "glatt pressen"],
+  "Papier schöpfen": ["Altpapier einweichen", "zu Brei pürieren", "Sieb mit Deckel eintauchen und waagrecht herausheben", "auf ein Tuch gautschen", "Wasser herauspressen", "trocknen lassen"],
+  "Kordel drehen": ["Faden abmessen und Enden verknoten", "Faden spannen und verdrehen", "in der Mitte fassen und zusammenlegen", "loslassen – die Kordel dreht sich", "Enden verknoten"],
+  "Pappe beziehen": ["Bezugspapier mit Einschlag zuschneiden", "Papier einkleistern", "Pappe auflegen und glatt streichen", "Ecken schräg abschneiden", "Ränder einschlagen", "unter Gewicht trocknen"],
+  "Leiste sägen": ["Bezugskante prüfen", "Länge messen und anreißen", "Leiste in die Sägelade legen", "neben der Linie ansägen", "mit langen Zügen durchsägen", "Schnittkante schleifen"],
+  "Weben": ["Kettfäden spannen", "Schuss über und unter die Kette führen", "Reihe anschlagen", "nächste Reihe umgekehrt weben", "Gewebe abnehmen", "Kettfäden verknoten"],
+};
+function reihe(box) {
+  const namen = Object.keys(REIHEN);
+  let welche = namen[0];
+  const [d, inh] = rahmen(box, "Arbeitsschritte ordnen", `<select class="knopf" data-wahl>${namen.map(n => `<option>${n}</option>`).join("")}</select>` + neuKnopf);
+  const baue = () => {
+    const ziel = REIHEN[welche], w = [...ziel].sort(() => Math.random() - .5);
+    let folge = [];
+    const zeig = () => {
+      const fertig = folge.length === ziel.length, ok = folge.every((x, i) => x === ziel[i]);
+      inh.innerHTML = `<div class="abc-woerter" style="font:16px Nunito;font-weight:700">${w.map(x => `<button class="${folge.includes(x) ? "n" : ""}" data-w="${x}">${x}</button>`).join("")}</div>
+        <ol style="margin:14px 0 0;padding-left:22px;font-weight:700">${folge.map((x, i) => `<li style="color:${x === ziel[i] ? "#23935a" : "#e2513b"}">${x}</li>`).join("") || ""}</ol>
+        <p style="margin:8px 0 0;font-weight:800;color:${ok ? "#23935a" : "var(--hell)"}">${fertig ? (ok ? "Richtige Reihenfolge!" : "Noch nicht ganz – tippe Schritte an, um sie zu entfernen.") : "Tippe die Schritte in der richtigen Reihenfolge an."}</p>`;
+      inh.querySelectorAll("[data-w]").forEach(b => b.onclick = () => { const x = b.dataset.w; folge = folge.includes(x) ? folge.filter(y => y !== x) : [...folge, x]; zeig(); });
+    };
+    zeig();
+  };
+  d.querySelector("[data-wahl]").onchange = e => { welche = e.target.value; baue(); };
+  d.querySelector("[data-neu]").onclick = baue; baue();
+}
+
+/* ---------- Stahlmaßstab ablesen ---------- */
+function massstab(box) {
+  const [d, inh] = rahmen(box, "Stahlmaßstab ablesen", '<button class="knopf" data-art>cm / mm</button>' + neuKnopf);
+  let mm = true;
+  const baue = () => {
+    const wert = mm ? zufall(12, 118) : zufall(1, 11) * 10, px = 3.2, x0 = 20;
+    let striche = "";
+    for (let i = 0; i <= 120; i++) {
+      const h = i % 10 === 0 ? 22 : i % 5 === 0 ? 15 : 9, x = x0 + i * px;
+      striche += `<line x1="${x}" y1="30" x2="${x}" y2="${30 + h}" stroke="${INK}" stroke-width="${i % 10 ? .8 : 1.4}"/>`;
+      if (i % 10 === 0) striche += `<text x="${x + (i ? 0 : 4)}" y="72" font-size="11" font-weight="800" text-anchor="middle" font-family="Nunito" fill="${INK}">${i / 10}</text>`;
+    }
+    const xm = x0 + wert * px;
+    inh.innerHTML = svgEl(420, 120, `<rect x="0" y="86" width="420" height="30" fill="#d9a66b" stroke="${INK}" stroke-width="2" rx="3"/>
+      <rect x="${x0}" y="28" width="${120 * px}" height="50" fill="#dfe5ea" stroke="${INK}" stroke-width="2" rx="3"/>${striche}
+      <line x1="${xm}" y1="10" x2="${xm}" y2="110" stroke="#e2513b" stroke-width="2.5"/><path d="M${xm - 6} 8 L${xm + 6} 8 L${xm} 18Z" fill="#e2513b"/>`) +
+      `<div class="wz-zeile" style="margin-top:10px">Wo ist der Strich? <input class="wz-eingabe" data-frage style="width:90px"> ${mm ? "mm" : "cm"}</div>`;
+    pruefFeld(inh.querySelector("[data-frage]"), mm ? wert : wert / 10);
+  };
+  d.querySelector("[data-art]").onclick = () => { mm = !mm; baue(); };
+  d.querySelector("[data-neu]").onclick = baue; baue();
+}
+
+/* ---------- Stromkreis-Baukasten ---------- */
+const TEILE = { kabel: ["Kabel", true], luecke: ["Lücke", false], klammer: ["Büroklammer", true], muenze: ["Münze", true], alu: ["Alufolie", true], holz: ["Holz", false], gummi: ["Gummi", false], papier: ["Papier", false] };
+function stromkreis(box) {
+  const [d, inh] = rahmen(box, "Stromkreis-Baukasten", '<button class="knopf" data-art>Reihe / parallel</button>');
+  let parallel = false, schalter = [true, true], lueckeA = "kabel", lueckeB = "kabel";
+  const lampe = (x, y, an, hell = 1) => `${an ? `<circle cx="${x}" cy="${y}" r="${16 + 8 * hell}" fill="#ffe27a" opacity="${.35 + .4 * hell}"/>` : ""}<circle cx="${x}" cy="${y}" r="13" fill="${an ? "#fff3b0" : "#fff"}" stroke="${INK}" stroke-width="2.4"/><path d="M${x - 9} ${y - 9} L${x + 9} ${y + 9} M${x - 9} ${y + 9} L${x + 9} ${y - 9}" stroke="${INK}" stroke-width="2.2"/>`;
+  const batt = (x, y) => `<path d="M${x} ${y - 30} V${y - 10} M${x - 16} ${y - 10} H${x + 16} M${x - 9} ${y + 2} H${x + 9} M${x} ${y + 2} V${y + 30}" stroke="${INK}" stroke-width="2.4" fill="none"/><path d="M${x - 9} ${y + 2} H${x + 9}" stroke="${INK}" stroke-width="6"/><text x="${x + 20}" y="${y - 12}" font-size="14" font-weight="800" font-family="Nunito">+</text>`;
+  const schalt = (x, y, zu, i) => `<g data-s="${i}" style="cursor:pointer"><rect x="${x - 24}" y="${y - 22}" width="48" height="36" fill="transparent"/><circle cx="${x - 16}" cy="${y}" r="3.4" fill="${INK}"/><circle cx="${x + 16}" cy="${y}" r="3.4" fill="${INK}"/><line x1="${x - 16}" y1="${y}" x2="${zu ? x + 16 : x + 12}" y2="${zu ? y : y - 16}" stroke="${INK}" stroke-width="2.6"/></g>`;
+  const luecke = (x, y, t) => TEILE[t][1] && t !== "luecke" && t !== "kabel" ? `<rect x="${x - 22}" y="${y - 8}" width="44" height="16" rx="4" fill="${t === "muenze" ? "#e8b84a" : t === "alu" ? "#dfe5ea" : "#c4ccd4"}" stroke="${INK}" stroke-width="1.6"/>`
+    : t === "kabel" ? `<line x1="${x - 22}" y1="${y}" x2="${x + 22}" y2="${y}" stroke="${INK}" stroke-width="2.4"/>`
+    : t === "luecke" ? "" : `<rect x="${x - 22}" y="${y - 8}" width="44" height="16" rx="4" fill="${t === "holz" ? "#d9a66b" : t === "gummi" ? "#2b3d66" : "#ffffff"}" stroke="${INK}" stroke-width="1.6"/>`;
+  const wahl = (k, v) => `<label style="font-weight:700">${k}: <select class="knopf" data-l="${k}">${Object.entries(TEILE).map(([n, [t]]) => `<option value="${n}" ${n === v ? "selected" : ""}>${t}</option>`).join("")}</select></label>`;
+  const zeich = () => {
+    const leitA = TEILE[lueckeA][1], leitB = TEILE[lueckeB][1];
+    let svg = "", text = "";
+    if (!parallel) {
+      const zu = schalter[0] && leitA, hell = .45;
+      svg = `<path d="M60 40 H360 V180 H60 Z" fill="none" stroke="${INK}" stroke-width="2.4"/>
+        <rect x="52" y="81" width="16" height="58" fill="#fff"/><rect x="195" y="172" width="30" height="16" fill="#fff"/><rect x="352" y="89" width="16" height="42" fill="#fff"/>
+        ${batt(60, 110)}${lampe(170, 40, zu, hell)}${lampe(310, 40, zu, hell)}${schalt(210, 180, schalter[0], 0)}<rect x="344" y="84" width="32" height="52" rx="6" fill="none" stroke="#9aa3ad" stroke-width="1.4" stroke-dasharray="4 3"/><g transform="rotate(90 360 110)">${luecke(360, 110, lueckeA)}</g>
+        <text x="380" y="114" font-size="13" font-weight="800" font-family="Nunito">A</text>`;
+      text = zu ? "Der Kreis ist geschlossen: Beide Lampen leuchten – in Reihe etwas schwächer." : !schalter[0] ? "Der Schalter ist offen – der Kreis ist unterbrochen." : `${TEILE[lueckeA][0]} leitet nicht – der Kreis ist unterbrochen.`;
+    } else {
+      const a = schalter[0] && leitA, b = schalter[1] && leitB;
+      svg = `<path d="M60 40 H360 V180 H60 Z M220 40 V180" fill="none" stroke="${INK}" stroke-width="2.4"/>
+        <rect x="52" y="81" width="16" height="58" fill="#fff"/><rect x="114" y="32" width="32" height="16" fill="#fff"/><rect x="274" y="172" width="32" height="16" fill="#fff"/>
+        <path d="M220 118 V162 M360 118 V162" stroke="#fff" stroke-width="8"/>
+        ${batt(60, 110)}${lampe(220, 70, a, 1)}${lampe(360, 70, b, 1)}
+        <rect x="204" y="114" width="32" height="52" rx="6" fill="none" stroke="#9aa3ad" stroke-width="1.4" stroke-dasharray="4 3"/><rect x="344" y="114" width="32" height="52" rx="6" fill="none" stroke="#9aa3ad" stroke-width="1.4" stroke-dasharray="4 3"/><g transform="rotate(90 220 140)">${luecke(220, 140, lueckeA)}</g><g transform="rotate(90 360 140)">${luecke(360, 140, lueckeB)}</g>
+
+        ${schalt(130, 40, schalter[0], 0)}${schalt(290, 180, schalter[1], 1)}
+        <text x="240" y="146" font-size="13" font-weight="800" font-family="Nunito">A</text><text x="380" y="146" font-size="13" font-weight="800" font-family="Nunito">B</text>`;
+      text = a && b ? "Beide Zweige sind geschlossen: Beide Lampen leuchten hell." : a || b ? "Ein Zweig ist unterbrochen – die andere Lampe leuchtet trotzdem weiter." : "Beide Zweige sind unterbrochen.";
+    }
+    inh.innerHTML = svgEl(420, 210, svg) + `<div class="wz-zeile" style="margin-top:10px">${wahl("A", lueckeA)}${parallel ? wahl("B", lueckeB) : ""}<span style="color:var(--hell);font-size:13px">Schalter antippen zum Öffnen und Schließen</span></div>
+      <p style="margin:8px 0 0;font-weight:800">${text}</p>`;
+    inh.querySelectorAll("[data-s]").forEach(g => g.onclick = () => { schalter[+g.dataset.s] = !schalter[+g.dataset.s]; zeich(); });
+    inh.querySelectorAll("[data-l]").forEach(sel => sel.onchange = () => { if (sel.dataset.l === "A") lueckeA = sel.value; else lueckeB = sel.value; zeich(); });
+  };
+  d.querySelector("[data-art]").onclick = () => { parallel = !parallel; zeich(); };
+  zeich();
+}
+
+/* ---------- Riemengetriebe ---------- */
+function riemen(box) {
+  const [d, inh] = rahmen(box, "Riemengetriebe", '<button class="knopf" data-art>offen / gekreuzt</button>');
+  let r1 = 20, r2 = 40, kreuz = false, w = 0, letzte = 0, lauf = true;
+  inh.innerHTML = `<div data-bild></div><div class="wz-zeile" style="margin-top:10px">
+    <label style="font-weight:700">Antrieb <input type="range" min="10" max="50" value="${r1}" data-r="1"></label>
+    <label style="font-weight:700">Abtrieb <input type="range" min="10" max="50" value="${r2}" data-r="2"></label>
+    <button class="knopf" data-lauf>Pause</button></div><p data-text style="margin:8px 0 0;font-weight:800"></p>`;
+  const bild = inh.querySelector("[data-bild]");
+  const scheibe = (x, y, r, a, f) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${INK}" stroke-width="2.4"/><circle cx="${x}" cy="${y}" r="${r - 5}" fill="none" stroke="#00000030" stroke-width="1.4"/>
+    <line x1="${x}" y1="${y}" x2="${x + (r - 6) * Math.cos(a)}" y2="${y + (r - 6) * Math.sin(a)}" stroke="#e2513b" stroke-width="3"/><circle cx="${x}" cy="${y}" r="3" fill="${INK}"/>`;
+  const text = () => {
+    const v = r1 / r2, f = v.toLocaleString("de-DE", { maximumFractionDigits: 2 });
+    inh.querySelector("[data-text]").textContent = `Dreht sich der Antrieb 1-mal, dreht sich der Abtrieb ${f}-mal – ${v > 1 ? "schneller" : v < 1 ? "langsamer" : "gleich schnell"}, ${kreuz ? "in Gegenrichtung" : "in gleicher Richtung"}.`;
+  };
+  const zeich = () => {
+    const x1 = 90, x2 = 250, y = 70, a2 = (kreuz ? -1 : 1) * w * r1 / r2;
+    const riemen = kreuz ? `<line x1="${x1}" y1="${y - r1}" x2="${x2}" y2="${y + r2}" stroke="${INK}" stroke-width="3"/><line x1="${x1}" y1="${y + r1}" x2="${x2}" y2="${y - r2}" stroke="${INK}" stroke-width="3"/>`
+      : `<line x1="${x1}" y1="${y - r1}" x2="${x2}" y2="${y - r2}" stroke="${INK}" stroke-width="3"/><line x1="${x1}" y1="${y + r1}" x2="${x2}" y2="${y + r2}" stroke="${INK}" stroke-width="3"/>`;
+    bild.innerHTML = svgEl(340, 140, riemen + scheibe(x1, y, r1, w, "#f6c445") + scheibe(x2, y, r2, a2, "#7fb6f0") +
+      `<text x="${x1}" y="136" text-anchor="middle" font-size="12" font-weight="800" font-family="Nunito">Antrieb</text><text x="${x2}" y="136" text-anchor="middle" font-size="12" font-weight="800" font-family="Nunito">Abtrieb</text>`);
+  };
+  const schritt = t => {
+    if (!d.isConnected) return;
+    if (lauf) w += Math.min(.05, (t - letzte) / 1000 * 2.2);
+    letzte = t; zeich(); requestAnimationFrame(schritt);
+  };
+  inh.querySelectorAll("[data-r]").forEach(r => r.oninput = () => { if (r.dataset.r === "1") r1 = +r.value; else r2 = +r.value; text(); });
+  inh.querySelector("[data-lauf]").onclick = e => { lauf = !lauf; e.target.textContent = lauf ? "Pause" : "Weiter"; };
+  d.querySelector("[data-art]").onclick = () => { kreuz = !kreuz; text(); };
+  text(); requestAnimationFrame(t => { letzte = t; schritt(t); });
+}
+
+/* ---------- Roboterspiel ---------- */
+function roboter(box) {
+  const [d, inh] = rahmen(box, "Roboterspiel", neuKnopf);
+  const N = 5, K = 48;
+  let ziel, prog = [], pos, laeuft = false;
+  const neu = () => { ziel = [zufall(1, 4), zufall(0, 3)]; prog = []; pos = { x: 0, y: 4, r: 0 }; zeich(); };
+  const DX = [[0, -1], [1, 0], [0, 1], [-1, 0]];
+  const SYM = { v: "↑", r: "↻", l: "↺" };
+  const zeich = (meldung = "") => {
+    let feld = "";
+    for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) feld += `<rect x="${i * K}" y="${j * K}" width="${K}" height="${K}" fill="${(i + j) % 2 ? "#fff" : "#f3ede3"}" stroke="#c9c3b8" stroke-width="1"/>`;
+    const sx = ziel[0] * K + K / 2, sy = ziel[1] * K + K / 2;
+    let stern = ""; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? 6 : 14; stern += `${sx + rr * Math.cos(a)},${sy + rr * Math.sin(a)} `; }
+    const rx = pos.x * K + K / 2, ry = pos.y * K + K / 2;
+    const rob = `<g transform="translate(${rx} ${ry}) rotate(${pos.r * 90})"><rect x="-15" y="-15" width="30" height="30" rx="7" fill="#f6c445" stroke="${INK}" stroke-width="2.4"/><circle cx="-6" cy="-4" r="2.6" fill="${INK}"/><circle cx="6" cy="-4" r="2.6" fill="${INK}"/><path d="M-8 -15 L0 -24 L8 -15" fill="none" stroke="${INK}" stroke-width="2.6"/></g>`;
+    inh.innerHTML = `<div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start"><div style="width:240px">${svgEl(N * K, N * K, feld + `<polygon points="${stern}" fill="#f6c445" stroke="${INK}" stroke-width="1.6"/>` + rob)}</div>
+      <div style="flex:1;min-width:200px"><div class="wz-zeile">${Object.entries(SYM).map(([k, s]) => `<button class="knopf" data-b="${k}" style="font-size:22px;min-width:52px">${s}</button>`).join("")}</div>
+      <div style="margin:12px 0;min-height:44px;display:flex;flex-wrap:wrap;gap:6px">${prog.map((b, i) => `<span data-i="${i}" style="cursor:pointer;display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;color:#fff;font-size:20px;background:${b === "v" ? "#2d6cdf" : "#e2513b"}">${SYM[b]}</span>`).join("") || '<span style="color:var(--hell)">Programm: Befehle antippen</span>'}</div>
+      <div class="wz-zeile"><button class="knopf" data-start>Start</button><button class="knopf" data-leer>Löschen</button></div>
+      <p style="margin:10px 0 0;font-weight:800">${meldung}</p></div></div>`;
+    inh.querySelectorAll("[data-b]").forEach(b => b.onclick = () => { if (!laeuft && prog.length < 20) { prog.push(b.dataset.b); zeich(); } });
+    inh.querySelectorAll("[data-i]").forEach(b => b.onclick = () => { if (!laeuft) { prog.splice(+b.dataset.i, 1); zeich(); } });
+    inh.querySelector("[data-leer]").onclick = () => { if (!laeuft) { prog = []; pos = { x: 0, y: 4, r: 0 }; zeich(); } };
+    inh.querySelector("[data-start]").onclick = start;
+  };
+  const start = async () => {
+    if (laeuft) return; laeuft = true; pos = { x: 0, y: 4, r: 0 }; zeich();
+    for (const b of prog) {
+      await new Promise(r => setTimeout(r, 450));
+      if (!d.isConnected) return;
+      if (b === "r") pos.r = (pos.r + 1) % 4; else if (b === "l") pos.r = (pos.r + 3) % 4;
+      else { const nx = pos.x + DX[pos.r][0], ny = pos.y + DX[pos.r][1]; if (nx < 0 || ny < 0 || nx >= N || ny >= N) { laeuft = false; zeich("Achtung, der Roboter würde vom Feld fallen!"); return; } pos.x = nx; pos.y = ny; }
+      zeich();
+    }
+    laeuft = false;
+    zeich(pos.x === ziel[0] && pos.y === ziel[1] ? "Geschafft – der Roboter ist am Stern!" : "Noch nicht am Ziel. Verbessere dein Programm.");
+  };
+  d.querySelector("[data-neu]").onclick = () => { if (!laeuft) neu(); };
+  neu();
+}
+
+const REGISTER = { zwanzigerfeld, hundertertafel, stellenwerttafel, uhr, zahlenmauer, zahlenstrahl, wuerfel, einmaleins, wortarten, abc, reihe, massstab, stromkreis, riemen, roboter };
 return {
   zeige(name, box) {
     const [n, arg] = name.split(":");

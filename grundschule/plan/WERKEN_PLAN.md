@@ -1,5 +1,7 @@
 # Werken – Plan für den Einbau
 
+Stand Dez. 2026: Schritte 1–4 umgesetzt (Gerüst, beide Lehrpläne mit fakultativer Kennzeichnung, 26 Themen mit 42 Grafiken, fünf Werkzeuge: `reihe`, `massstab`, `stromkreis`, `riemen`, `roboter`). Offen: Schritt 5 (Arbeitsblatt-Bausteine).
+
 Grundlage: Thüringer Lehrplan Werken 2026 (Erprobungsfassung, Stand 13.08.2026) und Lehrplan Werken 2010.
 Werken wird wie Schulgarten ein eigenes Fach, nur Thüringen, immer sichtbar.
 
