@@ -164,7 +164,7 @@ function zeichne() {
   box.style.setProperty("--k", k);
   const pct = (v, g) => (v / g * 100) + "%";
   box.innerHTML = L.seiten.map(p => `<div class="ab-seite" data-seite="${p.nr}" style="width:${L.W * k}px;height:${L.H * k}px">${seiteSvg(L, p, doc, { id: "e" })}
-    <div class="ab-treffer">${p.stuecke.map(st => {
+    <div class="ab-treffer">${p.nr === 0 && L.kopf.h ? `<div class="ab-bs ab-kopfwahl ${wahl === "#kopf" ? "gewaehlt" : ""}" data-kopf="1" style="left:${pct(L.m, L.W)};top:${pct(L.m, L.H)};width:${pct(L.cw, L.W)};height:${pct(L.kopf.h + .5, L.H)}">${wahl === "#kopf" && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">Kopf</span><button data-k="hoch" data-tip="Linie höher (↑)">${IC.hoch}</button><button data-k="runter" data-tip="Linie tiefer (↓)">${IC.runter}</button><button data-k="linie" data-tip="${doc.s.kopfLinie === false ? "Linie zeigen" : "Linie entfernen (Entf)"}">${doc.s.kopfLinie === false ? IC.plus : IC.muell}</button></div>` : ""}</div>` : ""}${p.stuecke.map(st => {
       const def = B[st.b.typ];
       const h = st.umbruch ? 0 : Math.max(st.h, 4);
       return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""}" data-id="${st.b.id}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
@@ -264,6 +264,16 @@ function zeigeEig() {
     bindeFelder(box, f, true);
     return;
   }
+  if (wahl === "#kopf") {
+    box.innerHTML = kopfZeile("Kopf") + `<div class="ab-felder">${felder([
+      { t: "text", k: "titel", l: "Überschrift" },
+      { t: "mehr", k: "kopf", l: "Felder", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] },
+      { t: "an", k: "kopfLinie", l: "Trennlinie", standard: true },
+      { t: "zahl", k: "kopfAbstand", l: "Abstand der Linie (mm)", min: 0, max: 60 },
+    ], doc.s, "s")}</div>`;
+    bindeFelder(box, doc.s, false);
+    return;
+  }
   const b = doc.bs.find(x => x.id === wahl);
   if (!b) {
     const s = doc.s;
@@ -300,8 +310,8 @@ function felder(liste, d, ziel) {
     switch (f.t) {
       case "text": return `<div class="ab-f">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} value="${esc(wert ?? "")}"></div>`;
       case "lang": return `<div class="ab-f">${lab}${f.rich ? werkzeugRich() : ""}<textarea id="${id}" data-k="${f.k}" rows="${f.zeilen || 4}" ${f.gen ? "data-gen" : ""}>${esc(wert ?? "")}</textarea></div>`;
-      case "zahl": return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${wert ?? ""}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
-      case "an": return `<label class="ab-f ab-schalter"><input type="checkbox" data-k="${f.k}" ${f.gen ? "data-gen" : ""} ${wert ? "checked" : ""}><span></span>${esc(f.l)}</label>`;
+      case "zahl": return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${wert ?? f.min ?? ""}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
+      case "an": return `<label class="ab-f ab-schalter"><input type="checkbox" data-k="${f.k}" ${f.gen ? "data-gen" : ""} ${(f.standard ? wert !== false : wert) ? "checked" : ""}><span></span>${esc(f.l)}</label>`;
       case "wahl":
         if (f.o.length <= SEG_MAX && f.o.every(o => o[1].length < 14)) return `<div class="ab-f">${lab}<div class="ab-seg" data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n]) => `<button data-v="${esc(v)}" class="${String(wert) === String(v) ? "an" : ""}">${esc(n)}</button>`).join("")}</div></div>`;
         return `<div class="ab-f">${lab}<select id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n]) => `<option value="${esc(v)}" ${String(wert) === String(v) ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></div>`;
@@ -599,6 +609,7 @@ function binden() {
     if (wz) return;
     const fr = e.target.closest(".ab-frei");
     if (fr) { const f = doc.frei.find(x => x.id === fr.dataset.frei); if (wahlFrei !== f.id) { wahlFrei = f.id; wahl = null; zeigeEig(); $$(".ab-frei").forEach(el => el.classList.toggle("gewaehlt", el.dataset.frei === f.id)); $$(".ab-bs.gewaehlt").forEach(el => el.classList.remove("gewaehlt")); } freiZiehen(e, f, e.target.closest(".ab-griff") ? "groesse" : "ort"); return; }
+    if (e.target.closest(".ab-kopfwahl")) { if (!e.target.closest(".ab-bs-wz") && wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } return; }
     const bs = e.target.closest(".ab-bs");
     if (bs) {
       const id = bs.dataset.id;
@@ -608,6 +619,8 @@ function binden() {
     if (e.target.closest(".ab-seite") || e.target === seiten || e.target.id === "abMitte") { if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }
   });
   seiten.addEventListener("click", e => {
+    const kb = e.target.closest(".ab-kopfwahl .ab-bs-wz button");
+    if (kb) { kopfAktion(kb.dataset.k); return; }
     const bt = e.target.closest(".ab-bs-wz button"); if (!bt) return;
     const id = bt.closest(".ab-bs").dataset.id, a = bt.dataset.a;
     if (a === "hoch") verschiebe(id, -1); else if (a === "runter") verschiebe(id, 1); else if (a === "kopie") dupliziere(id); else if (a === "weg") entferne(id);
@@ -622,6 +635,14 @@ function kopfMaus(e) {
   if (e.clientY <= 8) { if (!b.classList.contains("kopf-zeigen")) b.classList.add("kopf-zeigen"); return; }
   if (b.classList.contains("kopf-zeigen") && !e.target.closest?.("#kopf, .land-menue, .gs-menue") && e.clientY > $("#kopf").getBoundingClientRect().bottom) b.classList.remove("kopf-zeigen");
 }
+function kopfAktion(a, schritt = 1) {
+  merken(a !== "linie");
+  const s = doc.s;
+  if (a === "linie") s.kopfLinie = s.kopfLinie === false;
+  else if (a === "weg") s.kopfLinie = false;
+  else s.kopfAbstand = Math.max(0, Math.min(60, (+s.kopfAbstand || 0) + (a === "runter" ? schritt : -schritt)));
+  geaendert(true);
+}
 function tasten(e) {
   if (!$("#abEditor")) return;
   if ($(".overlay:not([hidden])") && !e.target.closest?.(".ab-galerie")) return;
@@ -633,6 +654,10 @@ function tasten(e) {
   if (strg && !imFeld && (e.key.toLowerCase() === "y" || (e.key.toLowerCase() === "z" && e.shiftKey))) { e.preventDefault(); e.stopImmediatePropagation(); vor(); return; }
   if (e.key === "Escape") { if (imFeld) { e.target.blur(); e.stopImmediatePropagation(); return; } if (wahl || wahlFrei) { e.stopImmediatePropagation(); wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } return; }
   if (imFeld) return;
+  if (wahl === "#kopf") {
+    if (e.key === "Delete" || e.key === "Backspace") { e.preventDefault(); e.stopImmediatePropagation(); kopfAktion("weg"); return; }
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); e.stopImmediatePropagation(); kopfAktion(e.key === "ArrowDown" ? "runter" : "hoch", e.shiftKey ? 5 : 1); return; }
+  }
   if ((e.key === "Delete" || e.key === "Backspace") && (wahl || wahlFrei)) { e.preventDefault(); e.stopImmediatePropagation(); if (wahl) entferne(wahl); else { merken(); doc.frei = doc.frei.filter(x => x.id !== wahlFrei); wahlFrei = null; geaendert(true); } return; }
   if (strg && e.key.toLowerCase() === "d" && wahl) { e.preventDefault(); e.stopImmediatePropagation(); dupliziere(wahl); return; }
   if ((e.key === "ArrowUp" || e.key === "ArrowDown") && !strg) {
