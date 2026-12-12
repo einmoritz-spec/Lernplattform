@@ -34,7 +34,9 @@ Bei allen Mathe-Bausteinen einstellbar statt nur Zufall (Grundlage: Wittmann & M
 1. Schaubild beschriften (Bild aus der Galerie, Beschriftungspunkte ziehen)
 2. [x] Zauberdreieck (3 oder 4 Kreise je Seite, Zahlenreihe wählbar), Zauberquadrat (ergänzen, alle Zahlen wachsen, prüfen), Rechenschlange (vorwärts, rückwärts, Rechenschritte finden), Ziffernkarten, Zahlenrätsel „Wer bin ich?“; bei „Zielzahl treffen“ stehen die Lösungen im Lösungsblatt direkt in den Figuren
 3. [x] Geometrie und Größen: Würfelnetze (Faltprüfung, alle 11 Netze möglich; Netz oder nicht, Gegenüber finden, Spielwürfel-Augen), Ansichten von Würfelgebäuden (vorne/rechts/oben), Wege im Gitter (Pfeilwege, Weg beschreiben, Koordinaten), Geobrett (nachspannen, Fläche in Kästchen, erfinden), Größen umwandeln (Längen, Gewichte, Zeit, Hohlmaße, Geld; einfach, zwei Einheiten, Komma – nie bei Zeit –, Brüche, Vergleichen)
-4. Deutsch: Fragen zum Text, Wortarten sortieren, Satzglieder/Umstellprobe, Zeitformen, wörtliche Rede, Wortfeld, Reime, Silbenteppich/Lesepyramide, Bildergeschichte ordnen, Dosendiktat, Elfchen/Akrostichon
+4. [x] Deutsch: Wortarten (markieren, sortieren), Zeitformen (Verbtabelle, Sätze umformen; 44 Verben mit geprüften Formen), wörtliche Rede (Zeichen einsetzen, Begleitsatz umstellen), Wortfeld (Wortigel), Reime, Lesetraining (Silbenteppich, Lesepyramide), Geschichte ordnen, Dosendiktat. Fragen zum Text und Elfchen/Akrostichon gab es schon (Lesetext, Schreibplan). Offen: Satzglieder/Umstellprobe, Bildergeschichte (braucht Bilder)
+   - Mal-Plus-Haus zusätzlich: rechte Kellerzahl wächst, Mittelzahl verdoppelt, gleiche Mittelzahl, Mittel- und Dachzahl gegeben, Dachzahl ist Zehnerzahl, Schrittweite wählbar
+   - Rechenquadrat mit Ohren zusätzlich (PIKAS): gegensinnig verändern, Spalten/Zeilen tauschen, beide Ohren gleich, aufeinanderfolgende Zahlen legen, Summe aller Innenzahlen gegeben
 5. Sachunterricht: Kreislauf ergänzen, Zeitleiste, Beobachtungstagebuch, Venn-Vergleich, Bestimmungsschlüssel, Beetplan/Saatkalender
 6. Escape Room (eigener Plan, noch nicht begonnen)
 
