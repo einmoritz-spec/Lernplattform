@@ -191,3 +191,4 @@ body.ab-geteilt .ab-bs:hover{outline:0}
   .ab-druckseite:last-child{break-after:auto;page-break-after:auto}
   .ab-druckseite svg{display:block}
 }
+.ab-kopfwahl{z-index:1}
