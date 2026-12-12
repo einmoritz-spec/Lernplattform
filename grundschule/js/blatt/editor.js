@@ -91,6 +91,7 @@ async function zeige(a, teil) {
   migrieren(doc);
   if (wahl && !doc.bs.find(b => b.id === wahl)) wahl = null;
   document.body.classList.toggle("ab-geteilt", geteilt);
+  document.body.classList.add("ab-modus");
   app.kopf("");
   baueLeiste();
   const h = app.haupt();
@@ -102,8 +103,8 @@ async function zeige(a, teil) {
   binden();
 }
 function weg() {
-  if (tastenAn) { document.removeEventListener("keydown", tasten, true); window.removeEventListener("resize", planeRender); tastenAn = false; }
-  document.body.classList.remove("ab-geteilt");
+  if (tastenAn) { document.removeEventListener("keydown", tasten, true); window.removeEventListener("resize", planeRender); document.removeEventListener("mousemove", kopfMaus); tastenAn = false; }
+  document.body.classList.remove("ab-geteilt", "ab-modus", "kopf-zeigen");
 }
 function migrieren(d) { // ältere Einträge (z, Lineatur „Blatt“) bleiben gültig
   d.frei ||= []; d.s.kopf ||= { name: true, datum: true };
@@ -613,7 +614,13 @@ function binden() {
   });
   seiten.addEventListener("dblclick", e => { const bs = e.target.closest(".ab-bs"); if (!bs) return; const f = $("#abEig textarea, #abEig input[type=text]"); f?.focus(); f?.select?.(); });
   $("#abMitte").addEventListener("pointerdown", e => { if (e.target.id === "abMitte" && (wahl || wahlFrei)) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } });
-  if (!tastenAn) { document.addEventListener("keydown", tasten, true); window.addEventListener("resize", planeRender); tastenAn = true; }
+  if (!tastenAn) { document.addEventListener("keydown", tasten, true); window.addEventListener("resize", planeRender); document.addEventListener("mousemove", kopfMaus); tastenAn = true; }
+}
+/* Kopfzeile erscheint nur, wenn die Maus an den oberen Rand geht */
+function kopfMaus(e) {
+  const b = document.body;
+  if (e.clientY <= 8) { if (!b.classList.contains("kopf-zeigen")) b.classList.add("kopf-zeigen"); return; }
+  if (b.classList.contains("kopf-zeigen") && !e.target.closest?.("#kopf, .land-menue, .gs-menue") && e.clientY > $("#kopf").getBoundingClientRect().bottom) b.classList.remove("kopf-zeigen");
 }
 function tasten(e) {
   if (!$("#abEditor")) return;
