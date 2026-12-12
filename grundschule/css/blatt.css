@@ -57,7 +57,7 @@ body.kopf-weg .ab-editor{height:100vh}
 .ab-editor.bib-zu .ab-aufklapp{display:grid;margin:10px auto}
 
 /* Mitte */
-.ab-mitte{overflow:auto;background:#e9e6df;padding:24px 28px 80px}
+.ab-mitte{position:relative;overflow:auto;background:#e9e6df;padding:24px 28px 80px}
 .ab-seiten{display:flex;flex-direction:column;align-items:center;gap:22px}
 .ab-seite{position:relative;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.13);flex:none}
 .ab-seite>svg,#abDruckbox svg{fill:#16202b;stroke:none;stroke-width:0}
@@ -154,6 +154,12 @@ body.ab-zieht,body.ab-zieht *{cursor:grabbing!important;user-select:none}
 .ab-suchliste b{display:block;font-size:11px;color:var(--akzent)}
 .ab-suchliste .nix{font-size:12.5px;color:var(--hell);padding:6px}
 .ab-info{font-size:12.5px;color:var(--grau)}
+.ab-info:empty{display:none}
+.ab-warn{display:flex;flex-direction:column;gap:3px;margin-top:-4px;padding:9px 11px;border-radius:9px;background:#fdecea;border:1px solid #f3c2bc;color:#8a2a1f;font-size:12.5px;line-height:1.35}
+.ab-warn b{font-size:13px;margin-bottom:1px}
+.ab-warn i{font-style:normal;font-weight:800}
+.ab-warn small{color:#a5483c}
+.ab-warn .knopf{align-self:flex-start;margin-top:5px;padding:4px 10px;font-size:12px}
 
 /* Auswahlmenüs, Galerie, Meldung */
 .ab-katwahl{display:flex;align-items:center;justify-content:space-between;width:100%;height:36px;padding:0 8px 0 11px;border:1px solid var(--linie);border-radius:9px;background:var(--karte);font-size:14px;font-weight:700}
@@ -211,3 +217,25 @@ body.ab-geteilt .ab-bs:hover{outline:0}
 .ab-rand.rechts{right:-5px}
 .ab-rand:hover{background:var(--akzent)}
 body.ab-zieht-breite,body.ab-zieht-breite *{cursor:ew-resize!important;user-select:none}
+
+/* Direkt auf dem Blatt */
+.ab-zone{position:absolute;z-index:1;border-radius:2px}
+.ab-zone.text{cursor:text}
+.ab-zone.lin{cursor:pointer}
+.ab-bs:hover .ab-zone.text:hover{background:rgba(45,108,223,.06);box-shadow:0 0 0 1px rgba(45,108,223,.25)}
+.ab-bs:hover .ab-zone.lin:hover{background:rgba(45,108,223,.05);box-shadow:inset 0 0 0 1px rgba(45,108,223,.3)}
+.ab-zone.aktiv{pointer-events:none}
+.ab-unten{position:absolute;left:50%;bottom:-5px;width:38px;height:8px;transform:translateX(-50%);background:#fff;border:2px solid var(--akzent);border-radius:5px;cursor:ns-resize;z-index:4;touch-action:none}
+.ab-unten:hover{background:var(--akzent)}
+body.ab-zieht-hoehe,body.ab-zieht-hoehe *{cursor:ns-resize!important;user-select:none}
+.ab-inline{position:absolute;z-index:20}
+.ab-inline-ce{margin:0;padding:0;border:0;border-radius:2px;outline:2px solid var(--akzent);outline-offset:3px;max-height:none;overflow:visible;white-space:pre-wrap;font-weight:400;cursor:text}
+.ab-inline-ce b{font-weight:700}
+.ab-inline-leiste{position:absolute;left:-5px;bottom:calc(100% + 9px);background:var(--tinte);border:0;border-radius:9px;padding:2px 3px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.ab-inline-leiste button{color:rgba(255,255,255,.85);height:24px;width:27px}
+.ab-inline-leiste button:hover{background:rgba(255,255,255,.16);color:#fff}
+.ab-inline-leiste button.an{background:rgba(255,255,255,.22);color:#fff;box-shadow:none}
+.ab-linpop .ab-lin button{display:flex;width:auto;padding:0;text-align:center;font-size:11px;border-radius:8px}
+.ab-linpop .ab-lin button:hover{background:none}
+.ab-linpop{position:fixed;z-index:120;width:300px;padding:10px;background:var(--karte);border:1px solid var(--linie);border-radius:12px;box-shadow:0 10px 34px rgba(0,0,0,.16)}
+.ab-bs-warn{position:absolute;left:1.5mm;bottom:-11px;z-index:3;padding:2px 8px;border-radius:6px;background:#c0392b;color:#fff;font-size:11.5px;font-weight:800;white-space:nowrap;pointer-events:none;box-shadow:0 2px 6px rgba(0,0,0,.15)}

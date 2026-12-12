@@ -67,7 +67,8 @@ function anweisung(b, c, nr) {
   const t = satz(text, { w: c.w - xx - sternW, size: c.size, fam: c.fam, lh: 1.3, x0: xx });
   svg += t.svg;
   for (let i = 0; i < (b.niveau || 0); i++) svg += stern(c.w - (b.niveau - i) * d * .62 + d * .28, d * .55, d * .26, "#e0a400", "#c38b00");
-  return { h: Math.max(t.h, d * 1.3), svg };
+  const h = Math.max(t.h, d * 1.3);
+  return { h, svg, zone: { t: "text", k: "anw", x: xx, y: 0, w: c.w - xx - sternW, h, size: c.size, lh: 1.3 } };
 }
 
 /* einen Baustein rendern (mit Zwischenspeicher) */
@@ -81,8 +82,9 @@ function rendere(b, c, nr) {
     const a = def ? anweisung(b, c, nr) : null;
     if (a) {
       const off = a.h + (body.h ? 2 : 0);
-      r = { h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off };
-    } else r = { ...body, br: body.br || [], kopfH: 0 };
+      r = { h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off, zieh: body.zieh,
+        zonen: [a.zone, ...(body.zonen || []).map(z => ({ ...z, y: z.y + off }))] };
+    } else r = { ...body, br: body.br || [], kopfH: 0, zonen: body.zonen || [] };
   } catch (e) {
     console.error(e);
     r = { h: 10, svg: S.rect(0, 0, c.w, 10, { farbe: FARBE.loes, strich: "1 1" }) + txt(2, 6.5, "Fehler in diesem Baustein", { fam: "Andika", size: 10, farbe: FARBE.loes }), br: [], kopfH: 0 };
