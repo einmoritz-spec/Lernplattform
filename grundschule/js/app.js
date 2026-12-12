@@ -52,11 +52,12 @@ const Z = {
   index: [], lp: {}, knoten: {}, rueck: {}, themaCache: {}, hefte: [], zsThema: {}, voll: {},
 };
 const speichern = () => { ls.set("merk", Z.merk); zaehler(); };
-const faecherSichtbar = () => Object.keys(FAECHER).filter(f => !FAECHER[f].nur || Z.land === "alle" || FAECHER[f].nur.includes(Z.land));
+// Alle Fächer bleiben immer sichtbar; Fächer mit „nur“ (z. B. Schulgarten = Thüringen) ignorieren den Länderfilter
+const faecherSichtbar = () => Object.keys(FAECHER);
 const fachName = f => (f === "sachunterricht" && Z.land === "th") ? FAECHER[f].nameTh : FAECHER[f].name;
 const bereichName = (f, b) => (FAECHER[f].bereiche.find(x => x[0] === b) || [, b])[1];
 const themaKey = t => t.fach + "/" + t.id;
-const passtLand = t => Z.land === "alle" || !t.laender.length || t.laender.includes(Z.land);
+const passtLand = t => Z.land === "alle" || !t.laender.length || t.laender.includes(Z.land) || !!FAECHER[t.fach]?.nur;
 const passtKlasse = t => !Z.klassen.size || t.klassen.some(k => Z.klassen.has(k));
 
 function zaehler() {
@@ -130,7 +131,7 @@ function zeigeStart() {
       <div class="text"><h1>Grundschulportal</h1>
       <button class="such-start" id="suchStart"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Thema suchen …<kbd>f</kbd></button></div>
     </section>
-    <section class="faecher" style="grid-template-columns:repeat(${faecherSichtbar().length},1fr)">${faecherSichtbar().map(f => `
+    <section class="faecher" style="--n:${faecherSichtbar().length}">${faecherSichtbar().map(f => `
       <a class="fach-karte fk-${f}" href="#/${f}"><div class="bild"><img src="bilder/start-${f}.svg" alt=""></div>
       <div class="unten"><span class="zahl">${zahl(f)} Themen</span><h2>${fachName(f)}</h2></div></a>`).join("")}
     </section>
