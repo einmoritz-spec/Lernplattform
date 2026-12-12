@@ -1189,35 +1189,46 @@ baustein("rechenquadrat", {
 });
 
 /* ---------- Rechentabelle ---------- */
+// Oben und links haben eigene Zahlenräume: bei Mal z. B. oben große Zahlen, links das kleine Einmaleins
 function tabGen(d) {
-  const max = d.max || 10;
-  if (d.geordnet) { const a = z(1, Math.max(1, max - (d.spalten || 4))), b = z(1, Math.max(1, max - (d.zeilen || 4))); d.oben = Array.from({ length: d.spalten || 4 }, (_, i) => a + i); d.links = Array.from({ length: d.zeilen || 4 }, (_, i) => b + i); return; }
-  const verschieden = n => { const s = new Set(); const lo = max > 100 ? Math.ceil(max / 10) : 1; while (s.size < Math.min(n, max - lo + 1)) s.add(z(lo, max)); return [...s]; };
-  d.oben = verschieden(d.spalten || 4); d.links = verschieden(d.zeilen || 4);
+  if (d.maxL == null) d.maxL = d.op === "·" ? 10 : d.max || 10;
+  const mo = d.max || 10, ml = d.maxL || 10, ns = d.spalten || 4, nz = d.zeilen || 4;
+  const reihe = (n, m) => { const a = z(1, Math.max(1, m - n + 1)); return Array.from({ length: n }, (_, i) => a + i); };
+  const verschieden = (n, m) => { const s = new Set(), lo = m > 100 ? Math.ceil(m / 10) : 1; let v = 0; while (s.size < Math.min(n, m - lo + 1) && v++ < 999) s.add(z(lo, m)); return [...s]; };
+  d.oben = d.geordnet ? reihe(ns, mo) : verschieden(ns, mo);
+  d.links = d.geordnet ? reihe(nz, ml) : verschieden(nz, ml);
 }
 baustein("rechentabelle", {
   name: "Rechentabelle", kat: "mathe", such: "plustabelle maltabelle einmaleins", ic: "M4 4h16v16H4zM4 9h16M9 4v16M5.5 6.5h2M6.5 5.5v2",
-  neu: () => ({ anw: "Fülle die Tabelle aus.", op: "+", max: 10, zeilen: 4, spalten: 4 }),
+  neu: () => ({ anw: "Fülle die Tabelle aus.", op: "+", max: 10, maxL: 10, zeilen: 4, spalten: 4 }),
   anw: "Fülle die Tabelle aus.",
-  f: [{ t: "wahl", k: "op", l: "Rechenart", o: [["+", "Plus"], ["·", "Mal"]] }, { t: "zahl", k: "max", l: "Zahlen bis", min: 5, max: 1000000, gen: true },
+  f: [{ t: "wahl", k: "op", l: "Rechenart", o: [["+", "Plus"], ["·", "Mal"]], gen: true },
+    { t: "zahl", k: "max", l: "Zahlen oben bis", min: 5, max: 1000000, gen: true }, { t: "zahl", k: "maxL", l: "Zahlen links bis", min: 2, max: 1000000, gen: true },
     { t: "zahl", k: "zeilen", l: "Zeilen", min: 1, max: 10, gen: true }, { t: "zahl", k: "spalten", l: "Spalten", min: 1, max: 10, gen: true },
     { t: "an", k: "geordnet", l: "Zahlen der Reihe nach (Muster entdecken)", gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
   gen: tabGen,
   render(d, c) {
-    if (!d.oben) tabGen(d);
-    const groesst = d.op === "+" ? Math.max(...d.oben) + Math.max(...d.links) : Math.max(...d.oben) * Math.max(...d.links);
-    const stellen = zahl(groesst).length, sp = d.oben.length + 1, zl = d.links.length + 1, k = Math.min(Math.max(16, stellen * 3.3 + 5), c.w / sp), h = 9, ox = (c.w - sp * k) / 2;
-    const fs = Math.min(c.size, 5.4 / PT, (k - 3) / (stellen * .62) / PT);
-    let svg = S.rect(ox, 0, sp * k, h, { fill: "#eef1f4", farbe: "none" }) + S.rect(ox, 0, k, zl * h, { fill: "#eef1f4", farbe: "none" });
-    svg += txt(ox + k / 2, h * .7, d.op, { fam: c.fam, size: fs, b: true, anchor: "mitte" });
-    d.oben.forEach((v, i) => { svg += txt(ox + (i + 1.5) * k, h * .7, zahl(v), { fam: c.fam, size: fs, b: true, anchor: "mitte" }); });
+    if (!d.oben || d.maxL == null) tabGen(d);
+    const erg = (v, o) => d.op === "+" ? v + o : v * o;
+    const lang = a => Math.max(...a.map(v => zahl(v).length));
+    const sErg = zahl(erg(Math.max(...d.links), Math.max(...d.oben))).length, sOben = lang(d.oben), sLinks = lang(d.links);
+    const breit = Math.max(sErg, sOben), sp = d.oben.length + 1, zl = d.links.length + 1;
+    // Spaltenbreite nach dem längsten Eintrag; Schrift erst kleiner, wenn die Seite zu schmal wird
+    const k = Math.min(Math.max(14, breit * 2.6 + 6), (c.w - Math.max(14, sLinks * 2.6 + 6)) / (sp - 1));
+    const k0 = Math.min(Math.max(14, sLinks * 2.6 + 6), c.w - k * (sp - 1));
+    const fsFuer = (st, w) => Math.min(c.size, (w - 3) / (st * .55) / PT);
+    const fs = fsFuer(breit, k), fsL = Math.min(fs * 1.15, fsFuer(sLinks, k0)), h = Math.max(9, fs * PT * 2), W = k0 + (sp - 1) * k, ox = (c.w - W) / 2;
+    const xm = i => ox + k0 + (i + .5) * k, ym = j => j * h + h / 2 + fs * PT * .35;
+    let svg = S.rect(ox, 0, W, h, { fill: "#eef1f4", farbe: "none" }) + S.rect(ox, 0, k0, zl * h, { fill: "#eef1f4", farbe: "none" });
+    svg += txt(ox + k0 / 2, ym(0), d.op, { fam: c.fam, size: fsL, b: true, anchor: "mitte" });
+    d.oben.forEach((v, i) => { svg += txt(xm(i), ym(0), zahl(v), { fam: c.fam, size: fs, b: true, anchor: "mitte" }); });
     d.links.forEach((v, j) => {
-      svg += txt(ox + k / 2, (j + 1) * h + h * .7, zahl(v), { fam: c.fam, size: fs, b: true, anchor: "mitte" });
-      if (c.loes) d.oben.forEach((o, i) => { svg += txt(ox + (i + 1.5) * k, (j + 1) * h + h * .7, zahl(d.op === "+" ? v + o : v * o), { fam: c.fam, size: fs, anchor: "mitte", farbe: L }); });
+      svg += txt(ox + k0 / 2, ym(j + 1), zahl(v), { fam: c.fam, size: fsL, b: true, anchor: "mitte" });
+      if (c.loes) d.oben.forEach((o, i) => { svg += txt(xm(i), ym(j + 1), zahl(erg(v, o)), { fam: c.fam, size: fs, anchor: "mitte", farbe: L }); });
     });
-    for (let i = 0; i <= sp; i++) svg += S.linie(ox + i * k, 0, ox + i * k, zl * h, { d: i <= 1 || i === sp ? .45 : .3 });
-    for (let j = 0; j <= zl; j++) svg += S.linie(ox, j * h, ox + sp * k, j * h, { d: j <= 1 || j === zl ? .45 : .3 });
-    return { h: zl * h, svg };
+    for (let i = 0; i <= sp; i++) { const x = i === 0 ? ox : ox + k0 + (i - 1) * k; svg += S.linie(x, 0, x, zl * h, { d: i <= 1 || i === sp ? .45 : .3 }); }
+    for (let j = 0; j <= zl; j++) svg += S.linie(ox, j * h, ox + W, j * h, { d: j <= 1 || j === zl ? .45 : .3 });
+    return { h: zl * h, svg, br: Array.from({ length: zl }, (_, j) => (j + 1) * h) };
   },
 });
 
@@ -1239,7 +1250,7 @@ const STUFEN = {
   uhr: { leicht: { genau: "halb" }, mittel: { genau: "viertel" }, knifflig: { genau: "minute" } },
   geld: { leicht: { max: 10, cent: false }, mittel: { max: 20, cent: true }, knifflig: { max: 200, cent: true } },
   zwanzigerfeld: { leicht: { feld: "10" }, mittel: { feld: "20" }, knifflig: { feld: "100" } },
-  rechentabelle: { leicht: { op: "+", max: 10 }, mittel: { op: "·", max: 10 }, knifflig: { op: "·", max: 100 } },
+  rechentabelle: { leicht: { op: "+", max: 10, maxL: 10 }, mittel: { op: "·", max: 10, maxL: 10 }, knifflig: { op: "·", max: 1000, maxL: 10 } },
 };
 for (const [typ, st] of Object.entries(STUFEN)) AB.B[typ].stufen = st;
 AB.paeckchenArten = ARTEN; AB.paeckchenName = ARTNAME;
