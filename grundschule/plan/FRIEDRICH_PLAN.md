@@ -13,9 +13,20 @@ Bisher je Beitrag nur Zusammenfassung, Material, Themen (`daten/zeitschriften.js
 ## Ablage
 
 ```
-zeitschriften/inhalte/<heft-id>/<seite>.md   ← ein Beitrag pro Datei (Seite = Startseite im Index)
-bilder/zeitschriften/<heft-id>/<seite>-<nr>-<kurzname>.webp
+zeitschriften/volltext/<heft-id>/<seite>.md   ← ein Beitrag pro Datei (Seite = Startseite im Index)
+bilder/zeitschriften/<heft-id>/<seite>-<nr>.webp
+daten/volltext/<heft-id>/<seite>.json         ← von build.py erzeugt (fertiges HTML fürs Pop-up)
+daten/volltext/suche.json                     ← Volltextsuche
 ```
+
+Neues Heft einbauen:
+
+```
+python3 tools/friedrich/extrahieren.py gm-71 /pfad/zum/heft.pdf
+python3 tools/build.py
+```
+
+Danach Bilder per Kontaktbogen und jeden Beitrag im Pop-up per Screenshot prüfen.
 
 Index (`zeitschriften/<heft-id>.md`) bleibt die Quelle für Titel, Seiten, Art, Klassen, Themen, Material.
 `tools/build.py` hängt pro Beitrag `voll: true` an und baut einen Volltext-Suchindex.
@@ -51,9 +62,9 @@ Mehrere Hefte parallel mit Sonnet-Agents, danach Prüfung jedes Hefts.
 
 ## Schritte
 
-- [ ] 0. Repo privat (Moritz)
-- [ ] 1. App: Leseseite, Kästen, Bilder, Suche, Galerie
-- [ ] 2. Pilot GM 79 → Screenshots an Moritz
+- [ ] 0. Repo privat (Moritz) – Inhalte werden erst danach gepusht
+- [x] 1. App: Artikel-Pop-up mit Volltext, Kästen, Bildern, Lupe, ←/→ durchs Heft, Volltextsuche (Galerie offen)
+- [x] 2. Pilot GM 70 → Screenshots an Moritz
 - [ ] 3. GM 70–90 in Schüben (3–5 Hefte)
 - [ ] 4. GD 71–91
 - [ ] 5. GS 91–106
