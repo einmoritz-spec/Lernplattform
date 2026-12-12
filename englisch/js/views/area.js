@@ -68,9 +68,9 @@ export function areaView(tab, area, main){
 
   function drawFilter(){
     const chip = (attr, val, label, on, tip) => `<button type="button" data-${attr}="${val}" class="${on ? 'on' : ''}"${tip ? ` data-tip="${tip}"` : ''}>${label}</button>`;
-    const gr = grouped ? grades.filter(Boolean).map(g => chip('g', g, g, f.grade === g, g === klasse ? 'deine Klasse' : '')).join('') : '';
+    const gr = grouped && !sparse ? grades.filter(Boolean).map(g => chip('g', g, g, f.grade === g, g === klasse ? 'deine Klasse' : '')).join('') : '';
     const st = tracked.length ? chip('s', 'open', 'Offen', f.status === 'open') + chip('s', 'done', 'Erledigt', f.status === 'done') : '';
-    nav.innerHTML = (gr || st) ? chip('all', 1, 'Alle', !f.grade && !f.status) + gr + (gr && st ? '<span class="sep"></span>' : '') + st : '';
+    nav.innerHTML = gr ? chip('all', 1, 'Alle', !f.grade && !f.status) + gr + (st ? '<span class="sep"></span>' : '') + st : st;
   }
   function draw(){
     const keep = e => (!f.grade || e.grade === f.grade) && (!f.status || (f.status === 'done') === isDone(e));
