@@ -1047,7 +1047,7 @@ function zeigeBrowser() {
   document.body.classList.remove("ab-modus", "ab-geteilt", "kopf-zeigen");
   app.kopf("");
   const docs = ABSpeicher.liste();
-  app.unterleiste(`<span class="ul-l aktiv">Alle Blätter</span><button class="ab-plus" id="abNeu" data-tip="Neues Blatt">${IC.plus}</button>`);
+  app.unterleiste(`<a href="#/arbeitsblatt/alle" class="ul-l aktiv">Alle Blätter</a><button class="ab-plus" id="abNeu" data-tip="Neues Blatt">${IC.plus}</button>`);
   const h = app.haupt();
   const seg = (k, o) => `<div class="ab-seg klein" data-filter="${k}">${o.map(([v, n]) => `<button data-v="${v}" class="${(bAnsicht[k] || "") === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
   h.innerHTML = `<div class="ab-alle-seite">
