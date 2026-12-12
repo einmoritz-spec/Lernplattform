@@ -8,38 +8,26 @@ bild: deutsch/sprachen.svg
 schlagworte: Mehrsprachigkeit, Herkunftssprachen, Dialekt, Mundart, Standardsprache, Hochdeutsch, Gebärdensprache, DGS, Schriftsysteme, Sprachvergleich, Jugendsprache
 ---
 ## Sachinfo
-In vielen Klassen werden **mehrere Sprachen** gesprochen. Mehrsprachigkeit ist eine **Ressource**: Sprachvergleiche machen Strukturen des Deutschen bewusst (Artikel, Wortstellung, Schrift).
+In vielen Klassen werden **mehrere Sprachen** gesprochen: Deutsch, Türkisch, Arabisch, Russisch, Polnisch, Englisch, Ukrainisch und mehr. Mehrsprachigkeit ist eine **Ressource**: Kinder können vergleichen, übersetzen und besitzen oft besondere Sprachsensibilität; Sprachvergleiche machen Strukturen des Deutschen bewusst (Artikel, Wortstellung, Schrift). Wertschätzung stärkt **Selbstvertrauen und Lernmotivation**.
 
-### Dialekte (Mundarten)
-Regionale Sprachformen unterscheiden sich in Aussprache, Wortschatz und Grammatik:
+### Dialekte und Standardsprache
+Dialekte (Mundarten) gehören zur regionalen Identität und unterscheiden sich in Aussprache, Wortschatz und Grammatik:
 - **Hessisch** (z. B. *Ebbelwoi* für Apfelwein)
 - **Thüringisch** (z. B. *Rostbrätel*, *nu* für ja)
 - **Sachsen-Anhalt:** im Süden ostmitteldeutsche Mundarten (z. B. Anhaltisch), im Norden niederdeutsche (Altmärkisch)
 
-Neben dem Dialekt gibt es die **Standardsprache** (Hochdeutsch), die überall verstanden wird und in Schule und Medien üblich ist.
+Daneben gibt es die **Standardsprache** (Hochdeutsch), die überall verstanden wird und in Schule, Schrift und Medien üblich ist. Kinder lernen zu wechseln (**Code-Switching**) und zu wissen, wann welche Sprache passt (Familie, Freunde, Schule).
 
 ### Gebärdensprache
-Die **Deutsche Gebärdensprache (DGS)** ist eine eigenständige Sprache mit eigener Grammatik, die mit Händen, Mimik und Körperhaltung gesprochen wird. Sie ist in Deutschland als Sprache anerkannt. Ein **Fingeralphabet** ergänzt sie.
+Die **Deutsche Gebärdensprache (DGS)** ist eine eigenständige Sprache mit eigener Grammatik und eigenem Wortschatz, kein „Zeichenalphabet“. Sie wird mit Händen, Mimik und Körperhaltung gesprochen und ist in Deutschland als Sprache anerkannt; ein **Fingeralphabet** ergänzt sie. Gehörlose Menschen sind eine **Sprachgemeinschaft**. Kinder lernen einfache Gebärden und erleben Verständigung ohne Lautsprache.
 
 ### Sprachregister
-Alltagssprache, Bildungssprache, Fachsprache, digitale Kommunikation (Emojis, Abkürzungen) – je nach Situation sprechen wir anders.
-
-> Jedes Kind darf zeigen, welche Sprachen es spricht – das stärkt und macht die Klasse reicher.
-
-### Sprachen in der Klasse
-In Klassen gibt es oft **viele Sprachen**: Deutsch, Türkisch, Arabisch, Russisch, Polnisch, Englisch, Ukrainisch und mehr. Mehrsprachigkeit ist eine **Ressource**: Kinder können vergleichen, übersetzen und besitzen oft besondere Sprachsensibilität. Wertschätzung stärkt **Selbstvertrauen und Lernmotivation**.
-
-### Dialekte und Standardsprache
-Dialekte (Mundarten) gehören zur regionalen Identität, z. B. **Hessisch**, **Thüringisch**, **Sächsisch/Anhaltisch**. Die **Standardsprache** (Hochdeutsch) ist die Schul- und Schriftsprache. Kinder lernen zu wechseln (**Code-Switching**) und zu wissen, wann welche Sprache passt (Familie, Freunde, Schule).
-
-### Gebärdensprache
-Die **Deutsche Gebärdensprache (DGS)** ist eine eigene Sprache mit Grammatik und Wortschatz, kein „Zeichenalphabet“. Gehörlose Menschen sind eine **Sprachgemeinschaft**. Kinder lernen einfache Gebärden und erleben Verständigung ohne Lautsprache.
-
-### Sprachregister
-Je nach Situation sprechen wir anders: **Umgangssprache**, **Standardsprache**, **Jugendsprache**, **formelle Sprache**. Kinder lernen **angemessen** zu sprechen („Was passt zu wem?“) und **sprachliche Vielfalt** wertzuschätzen.
+Je nach Situation sprechen wir anders: **Umgangssprache/Alltagssprache**, **Standardsprache**, **Bildungssprache**, **Fachsprache**, **Jugendsprache**, **formelle Sprache**, digitale Kommunikation (Emojis, Abkürzungen). Kinder lernen **angemessen** zu sprechen („Was passt zu wem?“) und **sprachliche Vielfalt** wertzuschätzen.
 
 ### Sprachwandel
 Sprachen verändern sich: Neue Wörter (Handy, Selfie), Fremdwörter, alte Wörter verschwinden. **Lehnwörter** (Fenster, Kaffee, Sofa) zeigen, wie Sprachen sich beeinflussen.
+
+> Jedes Kind darf zeigen, welche Sprachen es spricht – das stärkt und macht die Klasse reicher.
 
 ## Typische Fehler
 - Dialekte werden als „falsches Deutsch“ abgewertet.
@@ -65,12 +53,9 @@ In manchen Gegenden spricht man **Dialekt**. Und manche Menschen sprechen mit de
 - ★★★ Schreibe eine Chatnachricht und dieselbe Nachricht als Brief. Was ändert sich? => individuell
 
 ## Unterrichtsideen
-- **Sprachenporträt:** Umriss eines Körpers mit Farben für jede Sprache.
+- **Sprachenporträt:** Kinder malen ihre Sprachen in eine Körperumriss-Figur.
 - **Willkommensplakat** in allen Klassensprachen.
 - **Gebärdensprach-Workshop** mit gehörlosen Gästen.
-- **Sprachenporträt:** Kinder malen ihre Sprachen in eine Körperumriss-Figur.
-- **Willkommensplakat in allen Klassensprachen.**
-- **Gebärdensprach-Workshop mit gehörlosen Gästen.**
 - **Wörter aus aller Welt:** Begrüßung, Zahlen, Familie in allen Klassensprachen sammeln.
 - **Dialekt-Forschung:** Großeltern befragen, Dialektwörter sammeln.
 - **Lehnwörter-Detektive:** Wörter aus anderen Sprachen im Deutschen suchen.
@@ -94,10 +79,7 @@ In manchen Gegenden spricht man **Dialekt**. Und manche Menschen sprechen mit de
 - Dialekt: regionale Sprechweise
 - Standardsprache: Hochdeutsch
 - Gebärdensprache: Sprache mit Händen und Mimik
-- mehrsprachig: mehrere Sprachen sprechen
 - Mehrsprachigkeit: Mehr als eine Sprache sprechen
-- Dialekt: Regionale Sprechweise
-- Gebärdensprache: Sprache mit Händen und Mimik
 - Lehnwort: Wort aus einer anderen Sprache
 
 ## Bücher und Medien

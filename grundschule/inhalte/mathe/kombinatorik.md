@@ -8,18 +8,7 @@ bild: mathe/kombinatorik.svg
 schlagworte: Kombinatorik, alle Möglichkeiten, systematisch, Baumdiagramm, Tabelle, Anordnungen, Eiskugeln, Handschlag
 ---
 ## Sachinfo
-Kombinatorische Aufgaben fragen: **Wie viele Möglichkeiten gibt es?** Kinder lösen sie zunächst durch Probieren, dann **systematisch** mit Tabellen, Listen oder **Baumdiagrammen**.
-
-### Typische Fragestellungen
-- **Kombinieren:** 3 T-Shirts und 2 Hosen → 3 · 2 = 6 Outfits
-- **Anordnen:** Wie viele Reihenfolgen gibt es für 3 Kinder? → 3 · 2 · 1 = 6
-- **Auswählen:** Wie viele Handschläge bei 4 Kindern, wenn sich jedes mit jedem begrüßt? → 6
-- Mit oder ohne Wiederholung (Eiskugeln mit gleicher Sorte?)
-
-> Die Kunst ist das **Ordnen**: Wer systematisch vorgeht, vergisst keine Möglichkeit und zählt keine doppelt.
-
-### Systematisch zählen
-Kombinatorik beantwortet: **Wie viele Möglichkeiten gibt es?** Beispiele: Wie viele Kleidungskombinationen (3 T-Shirts, 2 Hosen)? Wie viele Reihenfolgen für 3 Kinder? Wie viele Eissorten-Paare? Kinder sollen **systematisch** vorgehen, um keine Möglichkeit zu vergessen oder doppelt zu zählen.
+Kombinatorische Aufgaben fragen: **Wie viele Möglichkeiten gibt es?** Beispiele: Wie viele Kleidungskombinationen aus 3 T-Shirts und 2 Hosen? Wie viele Reihenfolgen für 3 Kinder? Wie viele Eissorten-Paare? Kinder lösen solche Aufgaben zunächst durch Probieren, dann **systematisch** mit Tabellen, Listen oder **Baumdiagrammen**, um keine Möglichkeit zu vergessen oder doppelt zu zählen.
 
 ### Darstellungsformen
 - **Handeln:** Mit Papierfiguren und Kleidung legen.
@@ -28,13 +17,17 @@ Kombinatorik beantwortet: **Wie viele Möglichkeiten gibt es?** Beispiele: Wie v
 - **Mal-Aufgabe:** 3 · 2 = 6 Möglichkeiten (Produktregel).
 
 ### Typische Fragestellungen
+- **Kombinationen:** Wie viele Möglichkeiten gibt es bei zwei Auswahlen (z. B. Hose und Shirt)?
 - **Anordnungen:** Wie viele Reihenfolgen gibt es für 3 Dinge? (3 · 2 · 1 = 6)
-- **Kombinationen:** Wie viele Möglichkeiten bei zwei Auswahlen?
-- **Paare:** Wie viele Händedrücke bei 5 Personen?
+- **Auswählen / Paare:** Wie viele Handschläge gibt es bei 4 Kindern, wenn sich jedes mit jedem begrüßt? (6) Wie viele bei 5 Personen?
+- Mit oder ohne Wiederholung (Eiskugeln mit gleicher Sorte?)
+
 Das **Systematisieren** („immer zuerst das rote Shirt“) ist die Kernkompetenz.
 
 ### Mathematisches Denken
 Kombinatorik schult **Strukturieren, Begründen und Beweisen**: „Wir haben alle Möglichkeiten gefunden, weil …“ Sie bereitet Wahrscheinlichkeit vor.
+
+> Die Kunst ist das **Ordnen**: Wer systematisch vorgeht, vergisst keine Möglichkeit und zählt keine doppelt.
 
 ## Typische Fehler
 - Möglichkeiten werden doppelt gezählt (Erdbeere–Vanille und Vanille–Erdbeere im Becher).
@@ -60,11 +53,8 @@ Ordne deine Lösungen – dann vergisst du keine.
 - ★★★ 3 Vorspeisen, 4 Hauptgerichte, 2 Nachspeisen. Wie viele Menüs? => 24
 
 ## Unterrichtsideen
-- **Anziehpuppen** mit Papierkleidung – alle Kombinationen finden.
-- **Eiscafé:** Becher mit zwei Kugeln aus Papier gestalten.
-- **Klassenfoto-Reihenfolge** für 3 Kinder spielen.
 - **Anziehpuppen:** Papierpuppen mit Kleidung – alle Kombinationen legen.
-- **Eiscafé:** Eissorten und Soßen kombinieren.
+- **Eiscafé:** Becher mit zwei Kugeln aus Papier gestalten. Eissorten und Soßen kombinieren.
 - **Klassenfoto-Reihenfolgen:** Wie viele Aufstellungen gibt es für 3 Kinder?
 - **Fahnen gestalten:** Mit drei Farben dreistreifige Fahnen – wie viele?
 - **Zahlenschlösser:** Mit Ziffernkarten zwei- und dreistellige Zahlen bilden.
@@ -89,9 +79,6 @@ Ordne deine Lösungen – dann vergisst du keine.
 - Kombination: Zusammenstellung
 - systematisch: geordnet, Schritt für Schritt
 - Baumdiagramm: verzweigte Zeichnung, die alle Möglichkeiten zeigt
-- Kombination: Zusammenstellung
-- systematisch: planvoll und vollständig
-- Baumdiagramm: Verzweigtes Schaubild
 - Möglichkeit: Mögliches Ergebnis
 
 ## Bücher und Medien

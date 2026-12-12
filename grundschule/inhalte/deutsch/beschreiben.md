@@ -8,34 +8,22 @@ bild: deutsch/beschreiben.svg
 schlagworte: Beschreibung, Gegenstandsbeschreibung, Personenbeschreibung, Wegbeschreibung, Vorgangsbeschreibung, Anleitung, Rezept, sachlich, Präsens
 ---
 ## Sachinfo
-Eine Beschreibung soll einem Leser ermöglichen, sich etwas genau **vorzustellen** oder etwas **nachzumachen**. Sie ist **sachlich** und steht im **Präsens**.
+Beim Beschreiben (Gegenstand, Person, Tier, Vorgang, Weg) kommt es auf **Genauigkeit** an: Die Leser sollen sich etwas genau **vorstellen** oder einen Vorgang **nachmachen** können. Kinder lernen, Merkmale gezielt zu beobachten und **sachlich** darzustellen (Größe, Form, Farbe, Material, Verwendung). Beschreibungen stehen im **Präsens**.
 
 ### Arten
-- **Gegenstandsbeschreibung** (Fundsache, Lieblingsspielzeug): vom Gesamteindruck zu Einzelheiten – Form, Farbe, Größe, Material, Besonderheiten
-- **Tier- und Personenbeschreibung:** von oben nach unten oder vom Auffälligen zum Detail
-- **Wegbeschreibung:** in der richtigen Reihenfolge mit Richtungsangaben
-- **Vorgangsbeschreibung / Anleitung / Rezept:** Material, dann Schritte (nummeriert), passende Verben
+- **Gegenstandsbeschreibung** (Fundsache, Fundbüro-Zettel, Lieblingsspielzeug, Steckbrief): vom Gesamteindruck zu Einzelheiten – Form, Farbe, Größe, Material, Besonderheiten
+- **Personenbeschreibung** (Fahndung, Verlustmeldung): Aussehen, Kleidung, auffällige Merkmale – von oben nach unten oder vom Auffälligen zum Detail
+- **Tierbeschreibung:** Steckbrief, Merkmale, Lebensraum
+- **Wegbeschreibung:** in der richtigen Reihenfolge, mit Richtungswörtern (geradeaus, links, rechts) und markanten Punkten
+- **Vorgangsbeschreibung / Anleitung / Rezept / Spielanleitung / Experiment:** erst das Material, dann die Schritte (nummeriert, in der richtigen Reihenfolge), passende Verben im Präsens
 
 ### Sprachliche Mittel
-Treffende Adjektive (gestreift, oval, glänzend), Fachwörter, genaue Mengen und Maße, keine Gefühle oder Wertungen.
-
-> Test: Kann jemand, der den Gegenstand nicht kennt, ihn anhand der Beschreibung finden?
-
-### Beschreiben als sachliche Textsorte
-Beim Beschreiben (Gegenstand, Person, Tier, Vorgang, Weg) kommt es auf **Genauigkeit** an. Kinder lernen, Merkmale gezielt zu beobachten und **sachlich** darzustellen: Größe, Form, Farbe, Material, Verwendung. Die Leser sollen sich den Gegenstand **vorstellen** oder den Vorgang **nachmachen** können.
-
-### Arten
-- **Gegenstandsbeschreibung:** Fundbüro-Zettel, Spielzeug, Steckbrief.
-- **Personenbeschreibung:** Aussehen, Kleidung, auffällige Merkmale (Fahndung, Verlustmeldung).
-- **Tierbeschreibung:** Steckbrief, Merkmale, Lebensraum.
-- **Vorgangsbeschreibung:** Rezept, Spielanleitung, Experiment (Reihenfolge, Zeitwörter im Präsens).
-- **Wegbeschreibung:** Richtungswörter (geradeaus, links, rechts), markante Punkte.
-
-### Sprachliche Mittel
-**Sachlicher Stil**, **Präsens**, **Fachwörter**, genaue **Adjektive** (rund, glatt, orange), **Reihenfolge** (zuerst, dann, danach, zum Schluss), **Satzanfänge variieren**, keine wertenden oder erzählenden Ausschmückungen.
+**Sachlicher Stil**, **Präsens**, **Fachwörter**, treffende **Adjektive** (gestreift, oval, glänzend, rund, glatt, orange), genaue **Mengen und Maße**, **Reihenfolge** (zuerst, dann, danach, zum Schluss), **Satzanfänge variieren**. Keine Gefühle, Wertungen oder erzählenden Ausschmückungen.
 
 ### Typische Fehler
 Meinung statt Beschreibung („schön“, „toll“), Erzählen statt Beschreiben, Reihenfolge fehlt, wichtige Angaben vergessen. **Wortspeicher** und Checklisten helfen.
+
+> Test: Kann jemand, der den Gegenstand nicht kennt, ihn anhand der Beschreibung finden?
 
 ## Typische Fehler
 - Unsystematische Reihenfolge.
@@ -62,9 +50,6 @@ Schreib so, dass jemand anderes den Gegenstand sofort erkennt.
 - ★★★ Verbessere: „Der Hund ist schön und toll.“ => z. B. „Der Hund hat ein glänzendes, braun-weiß geflecktes Fell und lange Schlappohren.“
 
 ## Unterrichtsideen
-- **Fundbüro-Spiel** mit echten Gegenständen.
-- **Bilddiktat:** Ein Kind beschreibt, eines zeichnet.
-- **Kochen nach Rezept** im Unterricht.
 - **Fundbüro-Spiel:** Verlorene Gegenstände beschreiben, andere finden den passenden.
 - **Bilddiktat:** Ein Kind beschreibt ein Bild, das andere zeichnet.
 - **Kochen nach Rezept:** Vorgangsbeschreibung im Unterricht umsetzen.
@@ -91,7 +76,6 @@ Schreib so, dass jemand anderes den Gegenstand sofort erkennt.
 - sachlich: ohne Gefühle und Meinungen
 - Adjektiv: Wiewort, beschreibt Eigenschaften
 - Anleitung: Schritt-für-Schritt-Beschreibung
-- sachlich: ohne Meinung, nur Fakten
 - Merkmal: Eigenschaft, die etwas kennzeichnet
 - Reihenfolge: Ordnung der Schritte
 - Präsens: Gegenwartsform

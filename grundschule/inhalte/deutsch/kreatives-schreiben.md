@@ -8,15 +8,16 @@ bild: deutsch/elfchen.svg
 schlagworte: Elfchen, Akrostichon, Rondell, Haiku, Schreibspiel, Fantasie, Cluster, Schreibimpuls, Gedicht schreiben
 ---
 ## Sachinfo
-Kreatives Schreiben bietet **feste Formen** mit klaren Regeln, die Kindern Sicherheit geben und gleichzeitig Spielraum lassen. Besonders geeignet sind:
+### Spielerisch mit Sprache
+Kreatives Schreiben macht **Freude an Sprache** und erlaubt individuelle Ausdrucksweisen. Es fördert Wortschatz, Fantasie und Mut. Es gibt **keine falsche Lösung** – **feste Formen** mit klaren Regeln geben Kindern Sicherheit und lassen gleichzeitig Spielraum.
 
 ### Formen
-- **Elfchen:** 11 Wörter in 5 Zeilen (1 – 2 – 3 – 4 – 1)
+- **Elfchen:** Gedicht aus elf Wörtern in fünf Zeilen (1 – 2 – 3 – 4 – 1)
+- **Haiku:** drei Zeilen mit 5-7-5 Silben, Naturthema
 - **Akrostichon:** Die Anfangsbuchstaben der Zeilen ergeben ein Wort.
 - **Rondell:** 8 Zeilen, die erste Zeile wiederholt sich als 4. und 7.
-- **Haiku:** dreizeilig, 5 – 7 – 5 Silben
-- **Schneeballgedicht, Wortbilder (konkrete Poesie)**
-- Geschichten mit Fantasiewörtern, Schreiben zu Bildern, Musik oder Gegenständen
+- **Schneeballgedicht, Parallelgedicht, Reimgedicht, Bildgedicht, Wortbilder (konkrete Poesie)**
+- **Geschichten, Briefe, Tagebuch, Zungenbrecher, Rätsel**
 
 ### Aufbau eines Elfchens
 1. ein Wort (Farbe oder Gegenstand)
@@ -25,23 +26,13 @@ Kreatives Schreiben bietet **feste Formen** mit klaren Regeln, die Kindern Siche
 4. vier Wörter (etwas über mich)
 5. ein Abschlusswort
 
-> Beim kreativen Schreiben zählt zuerst die Idee. Rechtschreibung kommt bei der Überarbeitung.
-
-### Spielerisch mit Sprache
-Kreatives Schreiben macht **Freude an Sprache** und erlaubt individuelle Ausdrucksweisen. Es fördert Wortschatz, Fantasie und Mut. Es gibt **keine falsche Lösung** – Regeln und Formen (Elfchen, Haiku, Akrostichon) geben Halt und Anlass.
-
-### Formen
-- **Elfchen:** Gedicht aus elf Wörtern in fünf Zeilen (1 – 2 – 3 – 4 – 1).
-- **Akrostichon:** Buchstaben eines Wortes beginnen die Zeilen.
-- **Haiku:** Drei Zeilen mit 5-7-5 Silben, Naturthema.
-- **Rondell, Parallelgedicht, Reimgedicht, Bildgedicht.**
-- **Geschichten, Briefe, Tagebuch, Elfchen, Zungenbrecher, Rätsel.**
-
 ### Schreibimpulse
 Bilder, Musik, Gegenstände, Düfte, Reizwörter, Traumreisen, offene Satzanfänge („Wenn ich ein Vogel wäre, …“), Fantasiewörter. **Wundertüte** mit Impulsen und Schreibaufträgen.
 
 ### Würdigung
 Texte werden **nicht korrigiert**, sondern gewürdigt: Vorlesen, Ausstellen, Bücher binden. Erst nach dem Entwurf wird die Sprache auf Wunsch überarbeitet.
+
+> Beim kreativen Schreiben zählt zuerst die Idee. Rechtschreibung kommt bei der Überarbeitung.
 
 ## Typische Fehler
 - Die Wortzahl beim Elfchen stimmt nicht.
@@ -68,9 +59,6 @@ Beim **Akrostichon** schreibst du ein Wort senkrecht und findest zu jedem Buchst
 
 ## Unterrichtsideen
 - **Gedichtewerkstatt** mit Stationen für jede Form.
-- **Schreibimpulse aus der Wundertüte.**
-- **Lesung** der Texte mit Kerzenlicht.
-- **Gedichtewerkstatt:** Stationen für jede Form.
 - **Schreibimpulse aus der Wundertüte:** Gegenstand, Bild, Wort, Frage.
 - **Lesung der Texte mit Kerzenlicht:** Besondere Atmosphäre.
 - **Dinggedichte:** Ein Gegenstand wird mit Sinnen beschrieben.
@@ -93,11 +81,9 @@ Beim **Akrostichon** schreibst du ein Wort senkrecht und findest zu jedem Buchst
 - **Hinweis:** Rechtschreibung nicht überbetonen; kreative Texte brauchen Freiraum.
 
 ## Wortschatz
-- Elfchen: Gedicht aus 11 Wörtern
+- Elfchen: Gedicht aus elf Wörtern
 - Akrostichon: Gedicht, dessen Zeilenanfänge ein Wort bilden
 - Haiku: kurzes Gedicht aus Japan
-- Elfchen: Gedicht aus elf Wörtern
-- Akrostichon: Wortgedicht aus Anfangsbuchstaben
 - Reim: Gleichklang am Zeilenende
 - Fantasie: Vorstellungskraft
 

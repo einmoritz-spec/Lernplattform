@@ -9,27 +9,22 @@ werkzeug: rechnen:geld
 schlagworte: Euro, Cent, Münzen, Scheine, bezahlen, Wechselgeld, Kommaschreibweise, einkaufen
 ---
 ## Sachinfo
-Geld ist für viele Kinder die erste **Größe**, mit der sie im Alltag rechnen. Es gibt **8 Münzen** (1, 2, 5, 10, 20, 50 Cent, 1 €, 2 €) und **7 Scheine** (5, 10, 20, 50, 100, 200, 500 €; der 500-€-Schein wird nicht mehr ausgegeben). Es gilt **1 € = 100 ct**.
-
-### Wichtige Fähigkeiten
-- Münzen und Scheine erkennen und nach Wert ordnen (nicht nach Größe!)
-- Beträge auf verschiedene Weise legen (Ziel: mit möglichst wenigen Münzen)
-- Preise vergleichen, bezahlen, **Wechselgeld** durch Ergänzen bestimmen
-- **Kommaschreibweise**: 3,45 € = 3 € 45 ct = 345 ct
-
-> Das Komma trennt Euro und Cent. Nach dem Komma stehen immer **zwei** Stellen: 3,05 € (nicht 3,5 € für 3 € 5 ct).
-
 ### Geld als Lernfeld
-Geld verbindet Zahlen, Größen und Alltag. Kinder lernen die **Münzen und Scheine** (1, 2, 5, 10, 20, 50 Cent; 1 und 2 Euro; 5, 10, 20, 50 Euro) und ihre Wertigkeit kennen. Die Umrechnung **1 € = 100 Cent** ist ein Anwendungsfall des Stellenwertsystems.
+Geld verbindet Zahlen, Größen und Alltag; für viele Kinder ist es die erste **Größe**, mit der sie rechnen. Es gibt **8 Münzen** (1, 2, 5, 10, 20, 50 Cent, 1 €, 2 €) und **7 Scheine** (5, 10, 20, 50, 100, 200, 500 €; der 500-€-Schein wird nicht mehr ausgegeben). Kinder lernen sie und ihre Wertigkeit kennen. Die Umrechnung **1 € = 100 ct** ist ein Anwendungsfall des Stellenwertsystems.
 
 ### Schreibweisen
-Preise werden auf zwei Arten geschrieben: **2,50 €** (mit Komma) und **2 € 50 ct**. Das Komma trennt Euro und Cent – das ist der erste Kontakt mit Dezimalzahlen. Kinder sollten beide Schreibweisen lesen und ineinander umwandeln.
+Preise werden auf zwei Arten geschrieben: **2,50 €** (mit Komma) und **2 € 50 ct**; auch in Cent ist möglich: 3,45 € = 3 € 45 ct = 345 ct. Das Komma trennt Euro und Cent – das ist der erste Kontakt mit Dezimalzahlen. Kinder sollten die Schreibweisen lesen und ineinander umwandeln.
 
 ### Rechnen mit Geld
-Typische Aufgaben: Beträge legen, Zusammenstellen mit möglichst wenigen Münzen, Einkaufen mit Wechselgeld, Preise vergleichen, Sparpläne. Beim **Herausgeben** wird oft **ergänzt**: Bei 3,70 € Preis und 5 € Zahlung legt man zum Preis dazu, bis 5 € erreicht sind.
+- Münzen und Scheine erkennen und nach **Wert** ordnen (nicht nach Größe!)
+- Beträge auf verschiedene Weise legen, auch mit möglichst wenigen Münzen
+- Preise vergleichen, einkaufen, Sparpläne machen
+- **Wechselgeld** bestimmen: Beim Herausgeben wird oft **ergänzt** – bei 3,70 € Preis und 5 € Zahlung legt man zum Preis dazu, bis 5 € erreicht sind.
 
 ### Verantwortungsvoller Umgang
 Über Rechenaufgaben hinaus ist Geld ein Thema der **Verbraucherbildung**: Taschengeld einteilen, Wünsche und Bedürfnisse unterscheiden, Preise vergleichen, Werbung kritisch sehen (siehe Konsum und Werbung).
+
+> Das Komma trennt Euro und Cent. Nach dem Komma stehen immer **zwei** Stellen: 3,05 € (nicht 3,5 € für 3 € 5 ct).
 
 ## Typische Fehler
 - Größere Münzen werden für wertvoller gehalten (die 10-Cent-Münze ist kleiner als die 5-Cent-Münze).
@@ -57,13 +52,11 @@ Auf dem Preisschild steht **2,50 €**. Das sind 2 Euro und 50 Cent.
 - ★★★ Wie viele verschiedene Beträge kannst du mit einer 1-ct-, einer 2-ct- und einer 5-ct-Münze legen? => 7 (1, 2, 3, 5, 6, 7, 8 ct)
 
 ## Unterrichtsideen
-- **Kaufladen** in der Klasse mit Preisschildern und Spielgeld.
-- **Prospektrechnen:** Einkaufsliste mit 10 € Budget planen.
-- **Münz-Fühlspiel:** Münzen ertasten (Rand, Größe, Dicke).
 - **Klassen-Kaufladen:** Waren mit Preisschildern, Spielgeld, Kasse; Kinder wechseln Rollen (Kunde, Verkäufer, Kassenprüfer).
+- **Prospektrechnen:** Einkaufsliste mit 10 € Budget planen. Aus Supermarktprospekten Warenkörbe zusammenstellen und die Summe bilden.
+- **Münz-Fühlspiel:** Münzen ertasten (Rand, Größe, Dicke).
 - **Flohmarkt:** Eigene Gegenstände (Spielzeug, Bücher) mit Preisen anbieten, Einnahmen berechnen.
 - **Taschengeld-Plan:** Ein Monat Taschengeld: Was kaufe ich, was spare ich?
-- **Prospektrechnen:** Aus Supermarktprospekten Warenkörbe zusammenstellen und die Summe bilden.
 - **Münzen-Forschung:** Münzen genau betrachten (Bildseite, Wertseite, Land), Münzdurchreiben mit Bleistift.
 - **Geld im Wandel:** Tauschhandel, Muscheln, Münzen, Papiergeld und Karten – eine Zeitleiste im Klassenzimmer.
 - **Restaurant spielen:** Speisekarte, Bestellung, Rechnung, Trinkgeld.
@@ -87,7 +80,6 @@ Auf dem Preisschild steht **2,50 €**. Das sind 2 Euro und 50 Cent.
 - Wechselgeld: Geld, das man zurückbekommt
 - Preis: was etwas kostet
 - Betrag: Summe an Geld
-- Wechselgeld: Geld, das man zurückbekommt
 - sparen: Geld für später aufheben
 - Taschengeld: Regelmäßiges Geld für Kinder
 

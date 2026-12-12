@@ -8,33 +8,24 @@ bild: deutsch/vorlesen.svg
 schlagworte: Leseflüssigkeit, Lautlesen, Lautleseverfahren, Lesetandem, Lesegeschwindigkeit, betont vorlesen, Intonation, Vorlesewettbewerb
 ---
 ## Sachinfo
-**Leseflüssigkeit** umfasst **genaues** Dekodieren, **automatisiertes** Worterkennen, angemessenes **Tempo** und **sinngestaltendes** Betonen. Wer flüssig liest, hat Kapazität frei für das Verstehen – deshalb ist Leseflüssigkeit eine Voraussetzung für Leseverstehen.
+**Leseflüssigkeit** umfasst **genaues** Dekodieren, **automatisiertes** Worterkennen, angemessenes **Tempo** und **sinngestaltendes** Betonen. Wer flüssig liest, hat Kapazität frei für das Verstehen – deshalb ist Leseflüssigkeit eine Voraussetzung für Leseverstehen. Umgekehrt zeigt gutes Betonen, dass der Sinn verstanden wurde. Vorlesen trainiert **Aussprache, Lautstärke, Tempo, Pausen und Betonung**.
 
 ### Lautleseverfahren
-- **Lesetandem:** Ein stärkerer und ein schwächerer Leser lesen synchron; bei Fehlern korrigiert der Trainer, bei Sicherheit liest der Sportler allein.
-- **Wiederholtes Lesen:** Ein kurzer Text wird mehrmals gelesen, bis er flüssig klingt.
-- **Chorlesen**, **Echolesen**
-
-### Vorlesen mit Ausdruck
-Gutes Vorlesen beachtet Satzzeichen (Stimme hebt sich bei Fragen), Figurenstimmen, Pausen und Tempo. Vorbereitung: Text markieren (Betonungen, Pausenstriche).
-
-> Tägliche Lesezeiten von 15–20 Minuten wirken nachhaltig.
-
-### Lesen als Vortrag
-Vorlesen mit Ausdruck verbindet **Leseflüssigkeit** (genau, zügig, betont) mit **Textverständnis**. Wer gut betonen kann, hat den Sinn verstanden. Vorlesen trainiert **Aussprache, Lautstärke, Tempo, Pausen und Betonung**.
-
-### Lautleseverfahren
-- **Lesetandem:** Zwei Kinder lesen sich abwechselnd vor, geben Feedback.
+- **Lesetandem:** Ein stärkerer und ein schwächerer Leser lesen synchron; bei Fehlern korrigiert der Trainer, bei Sicherheit liest der Sportler allein. Anschließend geben sie sich Feedback.
 - **Wiederholtes Lesen:** Ein Text wird mehrfach gelesen, bis er flüssig klingt.
-- **Chorlesen:** Alle zusammen lesen, schwächere Kinder werden mitgetragen.
+- **Chorlesen:** Alle lesen zusammen, schwächere Kinder werden mitgetragen.
+- **Echolesen:** Ein Kind oder die Lehrkraft liest vor, die anderen lesen nach.
 - **Theaterlesen:** Rollen verteilen.
+
 Studien zeigen, dass regelmäßiges **Lautlesen** die Leseflüssigkeit deutlich verbessert.
 
 ### Vorlesen mit Ausdruck
-Satzzeichen beachten, Stimme variieren (laut – leise, schnell – langsam), Gefühle zeigen, Pausen, Blickkontakt. **Probelesen** vor dem Vorlesen hilft.
+Gutes Vorlesen beachtet **Satzzeichen** (Stimme hebt sich bei Fragen), variiert die **Stimme** (laut – leise, schnell – langsam, Figurenstimmen), zeigt Gefühle, setzt **Pausen** und sucht **Blickkontakt**. Vorbereitung: **Probelesen**, Text markieren (Betonungen, Pausenstriche).
 
 ### Vorleser sein
 Auch Kinder sollen anderen vorlesen: kleineren Kindern, Eltern, Senioren. Das schafft **Anlass und Stolz**.
+
+> Tägliche Lesezeiten von 15–20 Minuten wirken nachhaltig.
 
 ## Typische Fehler
 - Monotones Vorlesen ohne Beachtung der Satzzeichen.
@@ -62,9 +53,6 @@ Beim Vorlesen hebst du die Stimme bei einem **Fragezeichen**. Mach bei einem **P
 ## Unterrichtsideen
 - **Lesetandems** dreimal pro Woche.
 - **Vorlesestunde** mit Lesesessel.
-- **Leseflüssigkeitskurven** sichtbar machen.
-- **Lesetandems dreimal pro Woche.**
-- **Vorlesestunde mit Lesesessel.**
 - **Leseflüssigkeitskurven sichtbar machen:** Wörter pro Minute mit Diagramm.
 - **Vorlese-Wettbewerb:** Mit Kriterienkarte (laut, deutlich, betont).
 - **Hörbuch aufnehmen:** Kinder lesen Geschichten vor und nehmen sie auf.
@@ -86,11 +74,8 @@ Beim Vorlesen hebst du die Stimme bei einem **Fragezeichen**. Mach bei einem **P
 - **Hinweis:** Ängstliche Kinder zuerst in kleiner Gruppe oder allein mit Tonaufnahme üben lassen.
 
 ## Wortschatz
-- Leseflüssigkeit: genau, schnell und betont lesen
-- betonen: wichtige Wörter hervorheben
-- Lesetandem: zwei lesen gemeinsam
-- betonen: Wörter besonders hervorheben
 - Leseflüssigkeit: Schnell, genau und mit Betonung lesen
+- betonen: Wörter besonders hervorheben
 - Lesetandem: Zwei Kinder, die sich vorlesen
 - Pause: Kurze Unterbrechung beim Lesen
 

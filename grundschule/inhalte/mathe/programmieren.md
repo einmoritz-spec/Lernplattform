@@ -8,36 +8,30 @@ bild: mathe/programmieren.svg
 schlagworte: Algorithmus, programmieren, Befehle, Schleife, Bedingung, Bee-Bot, Scratch Jr, Ozobot, Calliope, informatische Bildung
 ---
 ## Sachinfo
-Ein **Algorithmus** ist eine eindeutige Schritt-für-Schritt-Anleitung, die zu einem Ziel führt – wie ein Rezept oder eine Wegbeschreibung. **Programmieren** heißt, Algorithmen so aufzuschreiben, dass eine Maschine sie ausführen kann.
-
-### Stufen
-- **Analog (unplugged):** Kinder steuern sich gegenseitig mit Pfeilkarten durch ein Raster.
-- **Bodenroboter** (z. B. Bee-Bot): Befehle eintippen und ausprobieren.
-- **Visuelle Programmierung** (z. B. Scratch Jr., Open Roberta, Calliope mini): Blöcke zusammensetzen.
-
-### Grundbegriffe
-- **Befehl:** einzelne Anweisung (vor, links drehen)
-- **Sequenz:** Befehle in Reihenfolge
-- **Schleife:** Wiederholung („4-mal: vor, rechts“)
-- **Bedingung:** „Wenn …, dann …“
-- **Fehler finden (Debuggen):** Programm prüfen und verbessern
-
-> Sachsen-Anhalt verankert erste Programmiererfahrungen ab 2026 ausdrücklich im Mathematik-Lehrplan.
-
 ### Informatisches Denken
-**Algorithmen** sind eindeutige Handlungsanweisungen in festen Schritten (Rezept, Spielregel, Wegbeschreibung). Programmieren bedeutet, solche Anweisungen für eine Maschine zu formulieren. In der Grundschule geht es um **Denkweisen**, nicht um Computerhardware: Probleme zerlegen, Muster erkennen, Schritte planen, Fehler suchen.
+Ein **Algorithmus** ist eine eindeutige Schritt-für-Schritt-Anleitung, die zu einem Ziel führt – wie ein Rezept, eine Spielregel oder eine Wegbeschreibung. **Programmieren** heißt, Algorithmen so aufzuschreiben, dass eine Maschine sie ausführen kann. In der Grundschule geht es um **Denkweisen**, nicht um Computerhardware: Probleme zerlegen, Muster erkennen, Schritte planen, Fehler suchen.
 
 ### Stufen
-1. **Unplugged:** Ohne Computer (Roboter-Spiele, Pfeilkarten, Tanz-Algorithmen).
-2. **Programmierbare Roboter:** Bee-Bot, Blue-Bot, Ozobot.
-3. **Visuelle Programmierung:** Scratch Jr, Scratch, Code.org.
+1. **Unplugged (analog):** ohne Computer – Kinder steuern sich gegenseitig mit Pfeilkarten durch ein Raster, Roboter-Spiele, Tanz-Algorithmen.
+2. **Programmierbare (Boden-)Roboter:** Bee-Bot, Blue-Bot, Ozobot – Befehle eintippen und ausprobieren.
+3. **Visuelle Programmierung:** Blöcke zusammensetzen, z. B. Scratch Jr, Scratch, Open Roberta, Calliope mini, Code.org.
+
 Alle Stufen trainieren **Befehle, Reihenfolge, Schleifen, Bedingungen, Fehlersuche**.
 
 ### Grundbegriffe
-**Befehl** (eine Anweisung), **Sequenz** (Reihenfolge), **Schleife** (Wiederholung), **Bedingung** (wenn–dann), **Variable** (Platzhalter), **Debuggen** (Fehler finden). Kinder erleben, dass genaue Sprache nötig ist.
+- **Befehl:** einzelne Anweisung (vor, links drehen)
+- **Sequenz:** Reihenfolge der Befehle
+- **Schleife:** Wiederholung („4-mal: vor, rechts“)
+- **Bedingung:** wenn – dann
+- **Variable:** Platzhalter
+- **Debuggen:** Fehler finden, Programm prüfen und verbessern
+
+Kinder erleben, dass genaue Sprache nötig ist.
 
 ### Warum wichtig?
 Digitale Bildung ist Teil der Lehrpläne. Programmieren fördert **Problemlösen**, **Kreativität** und **Verständnis** für die digitale Welt. Wichtig: Kinder sind nicht nur Anwender, sondern gestalten.
+
+> Sachsen-Anhalt verankert erste Programmiererfahrungen ab 2026 ausdrücklich im Mathematik-Lehrplan.
 
 ## Typische Fehler
 - Links/rechts-Drehungen aus Sicht des Roboters werden verwechselt.
@@ -64,12 +58,9 @@ Wiederholt sich etwas, kannst du sagen: **„4-mal: vor, rechts drehen.“** Das
 - ★★★ Programmiere ein Bild in Scratch Jr. oder Open Roberta mit einer Schleife. => individuell
 
 ## Unterrichtsideen
-- **Robotersprache auf dem Schulhof:** Kreideraster, ein Kind ist Roboter.
-- **Bee-Bot-Parcours** mit Aufgabenkarten.
-- **Tanz-Algorithmus:** Eine Choreografie als Befehlsfolge mit Schleifen.
 - **Roboter-Spiel auf dem Schulhof:** Ein Kind ist Roboter, das andere programmiert.
 - **Bee-Bot-Parcours:** Aufgabenkarten, Strecken, Rätsel.
-- **Tanz-Algorithmus:** Eine Choreographie in Befehlen aufschreiben.
+- **Tanz-Algorithmus:** Eine Choreografie als Befehlsfolge mit Schleifen.
 - **Rezepte als Algorithmen:** Pausenbrot machen in Schritten.
 - **Pixelbilder:** Bilder als Zahlencodes (Pixel-Zeichnen) – Grundidee digitaler Bilder.
 - **Fehlersuche:** Programme mit Fehlern korrigieren.
@@ -92,12 +83,9 @@ Wiederholt sich etwas, kannst du sagen: **„4-mal: vor, rechts drehen.“** Das
 ## Wortschatz
 - Algorithmus: genaue Schritt-für-Schritt-Anleitung
 - Befehl: einzelne Anweisung
-- Schleife: Wiederholung
-- debuggen: Fehler im Programm finden
-- Algorithmus: Folge von Schritten zur Lösung
 - Schleife: Wiederholung von Befehlen
+- debuggen: Fehler im Programm finden
 - Bedingung: wenn–dann
-- debuggen: Fehler im Programm suchen
 
 ## Bücher und Medien
 - Scratch Jr. (kostenlose App), Open Roberta Lab, Calliope mini

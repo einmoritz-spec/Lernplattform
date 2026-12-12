@@ -12,34 +12,24 @@ schlagworte: Gartenjahr, Jahreszeiten, Frühling, Sommer, Herbst, Winter, Arbeit
 ### Arbeiten im Jahreslauf
 | Zeit | Gartenarbeiten |
 |---|---|
-| Frühling | Beete vorbereiten, säen, vorziehen, Kartoffeln legen; nach den Eisheiligen (Mitte Mai) Tomaten, Kürbis auspflanzen |
-| Sommer | gießen, hacken, jäten, mulchen, ernten (Radieschen, Salat, Beeren) |
-| Herbst | ernten (Kartoffeln, Äpfel, Kürbis), Blumenzwiebeln stecken, Laub auf Beete, Kompost umsetzen |
-| Winter | Gartenplan fürs nächste Jahr, Saatgut sortieren, Vögel beobachten, Geräte pflegen |
+| Frühling | Boden und Beete vorbereiten, säen, vorziehen, Kartoffeln legen; nach den Eisheiligen (Mitte Mai) Tomaten, Kürbis auspflanzen |
+| Sommer | gießen, hacken, jäten, mulchen, ernten (Radieschen, Salat, Beeren), Ferienpflege organisieren |
+| Herbst | ernten (Kartoffeln, Äpfel, Kürbis), Blumenzwiebeln stecken, Laub auf Beete, mulchen, Kompost umsetzen |
+| Winter | Gartenplan fürs nächste Jahr, Saatgut sortieren und bestellen, Vögel beobachten und füttern, Geräte pflegen |
 
 ### Wetter beobachten
-Mit **Thermometer** und **Regenmesser** lässt sich das Gartenwetter messen. Ein Liter Wasser pro Quadratmeter entspricht 1 mm Niederschlag. Frost unter 0 °C schadet empfindlichen Pflanzen.
+**Temperatur, Niederschlag, Wind und Sonne** wirken auf Pflanzen. Eine **Wetterstation** mit **Thermometer**, **Regenmesser** und Hygrometer misst das Gartenwetter. Ein Liter Wasser pro Quadratmeter entspricht 1 mm Niederschlag. Frost unter 0 °C schadet empfindlichen Pflanzen: Die **Eisheiligen** (11.–15. Mai) gelten als Spätfrostgrenze, im Juni folgt oft die **Schafskälte**. **Bauernregeln** sammeln und prüfen.
 
 ### Wasser sparen
-- **Regenwasser** in Tonnen sammeln
-- morgens oder abends gießen, direkt an die Wurzel
+- **Regenwasser** sammeln (Tonne)
+- **morgens oder abends** und **unten** an der Wurzel gießen
 - **mulchen** und **hacken**
-- trockenheitsverträgliche Pflanzen wählen (Kräuter wie Thymian, Lavendel)
+- trockenheitsverträgliche, **wassersparende Pflanzen** wählen (Kräuter wie Thymian, Lavendel)
+- **Beete mit Humus** speichern Wasser
+- Gießplan für die Klasse und die Ferien organisieren (Patenschaften, Tropfbewässerung)
 
 ### Klimawandel im Garten
-Längere Trockenzeiten, Hitze und Starkregen werden häufiger. Gärtnerinnen und Gärtner reagieren mit Wasserspeichern, Mulch, Schatten, angepassten Pflanzen und humusreichem Boden, der Wasser wie ein Schwamm hält.
-
-### Arbeiten im Jahreslauf
-**Frühling**: Boden vorbereiten, säen, pflanzen, Eisheilige abwarten. **Sommer**: gießen, jäten, ernten, Ferienpflege. **Herbst**: ernten, Zwiebeln stecken, Laub, Kompost, Mulchen. **Winter**: Planen, Geräte pflegen, Vögel füttern, Saatgutbestellung.
-
-### Wetter beobachten
-**Temperatur, Niederschlag, Wind, Sonne** wirken auf Pflanzen. **Wetterstation** mit Thermometer, Regenmesser, Hygrometer. **Bauernregeln** sammeln und prüfen. **Eisheilige** (11.–15. Mai) gelten als Spätfrostgrenze; **Schafskälte** im Juni.
-
-### Wasser sparen
-**Regenwasser** sammeln (Tonne), **morgens oder abends gießen**, **unten gießen**, **mulchen**, **Wassersparende Pflanzen** wählen, **Beete mit Humus** speichern Wasser. Gießplan für die Klasse und die Ferien organisieren (Patenschaften, Tropfbewässerung).
-
-### Klimawandel im Garten
-Längere Hitze- und Trockenperioden, Starkregen, mildere Winter, Spätfröste nach früher Blüte, neue Schädlinge. Folgen: **Wasserbedarf steigt**, neue Sorten und Pflanzen (Mittelmeerkräuter), **Gründüngung**, **Schattenplätze**, **Hecken** als Windschutz. Gärten können **Klima verbessern** (Speichern von Kohlenstoff im Humus, Kühlung).
+Längere Hitze- und Trockenperioden, Starkregen, mildere Winter, Spätfröste nach früher Blüte und neue Schädlinge werden häufiger. Der **Wasserbedarf steigt**. Gärtnerinnen und Gärtner reagieren mit Wasserspeichern, Mulch, **Gründüngung**, **Schattenplätzen**, **Hecken** als Windschutz, angepassten Pflanzen und Sorten (z. B. Mittelmeerkräuter) und humusreichem Boden, der Wasser wie ein Schwamm hält. Gärten können das **Klima verbessern**: Humus speichert Kohlenstoff, Pflanzen kühlen.
 
 ### Phänologie
 **Phänologischer Kalender**: Zeigerpflanzen (Schneeglöckchen = Vorfrühling, Forsythie = Erstfrühling, Apfelblüte = Vollfrühling, Holunderblüte = Frühsommer, Linde, Herbst). Kinder können **Beobachtungen** an Wetterdienst melden (DWD).
@@ -75,9 +65,6 @@ Zwei Töpfe mit gleicher Erde gleich gießen, einen mit Rasenschnitt abdecken. N
 - **Garten-Jahreskalender** für das Klassenzimmer.
 - **Wetterstation** im Schulgarten mit Wetterprotokoll.
 - **Gießplan** für die Klasse, Ferienbetreuung organisieren.
-- **Garten-Jahreskalender für das Klassenzimmer.**
-- **Wetterstation im Schulgarten mit Wetterprotokoll.**
-- **Gießplan für die Klasse, Ferienbetreuung organisieren.**
 - **Phänologischer Kalender:** Zeigerpflanzen beobachten.
 - **Regentonne aufstellen und Wasserverbrauch messen.**
 - **Bauernregeln prüfen.**

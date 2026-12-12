@@ -11,18 +11,15 @@ schlagworte: Zeit, Tagesablauf, Wochentage, Monate, Jahreszeiten, Jahreskreis, K
 Zeit ist für Kinder schwer greifbar. Sie wird zuerst über **wiederkehrende Abläufe** (zyklisch) erlebt: Tag und Nacht, Wochentage, Jahreszeiten, Feste. Erst später kommt das **lineare** Zeitverständnis (Zeitstrahl, Geschichte).
 
 ### Zeiteinheiten
-- **Tag:** Morgen, Vormittag, Mittag, Nachmittag, Abend, Nacht
+- **Sekunde, Minute, Stunde:** 60 Sekunden = 1 Minute, 60 Minuten = 1 Stunde
+- **Tag:** 24 Stunden; Morgen, Vormittag, Mittag, Nachmittag, Abend, Nacht
 - **Woche:** 7 Tage, Montag bis Sonntag
-- **Jahr:** 12 Monate, 4 Jahreszeiten, 365 Tage
+- **Monat und Jahr:** 12 Monate = 1 Jahr (365 Tage, Schaltjahr 366)
+- **Jahreszeiten:** Frühling, Sommer, Herbst, Winter
 - gestern – heute – morgen; Vergangenheit – Gegenwart – Zukunft
 
 ### Werkzeuge
 **Stundenplan, Wochenplan, Kalender, Jahreskreis**, Geburtstagskalender. Feste im Jahreskreis aus verschiedenen Kulturen und Religionen (Weihnachten, Ostern, Zuckerfest, Chanukka, Neujahr) werden gemeinsam entdeckt.
-
-> Merkhilfe für die Monatslänge: Fingerknöchel zählen – Knöchel = 31 Tage, Lücke = 30 (Februar 28/29).
-
-### Zeiteinheiten
-**Sekunde, Minute, Stunde, Tag, Woche, Monat, Jahr**. 60 Sekunden = 1 Minute, 60 Minuten = 1 Stunde, 24 Stunden = 1 Tag, 7 Tage = 1 Woche, 12 Monate = 1 Jahr (365 Tage, Schaltjahr 366). **Jahreszeiten**: Frühling, Sommer, Herbst, Winter.
 
 ### Uhr und Kalender
 **Uhrzeit** lesen (analoge Uhr: Stunden- und Minutenzeiger; digitale Uhr; Viertel, halb, Viertel vor). **Kalender**: Wochentage, Monatsnamen, Datum schreiben (Tag.Monat.Jahr). Wiederkehrende Ereignisse (Geburtstage, Feiertage).
@@ -31,10 +28,12 @@ Zeit ist für Kinder schwer greifbar. Sie wird zuerst über **wiederkehrende Abl
 Zeit vergeht **gefühlt unterschiedlich** (Langeweile, Spaß). Zeiträume schätzen: Wie lange dauert Zähneputzen, Pause, Weg zur Schule? Zeit messen: **Sanduhr, Stoppuhr, Wecker**.
 
 ### Tagesablauf und Rhythmen
-Morgens, Mittag, Abend, Nacht. **Schlafenszeit** ist wichtig. Wochenrhythmus (Schule, Wochenende), Jahreslauf (Ferien, Feste, Feiertage).
+Der Tag hat einen Rhythmus; **Schlafenszeit** ist wichtig. Dazu kommen der Wochenrhythmus (Schule, Wochenende) und der Jahreslauf (Ferien, Feste, Feiertage).
 
 ### Zeitgeschichte
 Früher: **Sonnenuhr, Wasseruhr, Kerzenuhr**; heute Quarz- und Atomuhren. **Zeitzonen**: Auf der Erde ist nicht überall gleichzeitig Mittag. **Sommerzeit/Winterzeit** (Regelung in der EU bisher noch gültig).
+
+> Merkhilfe für die Monatslänge: Fingerknöchel zählen – Knöchel = 31 Tage, Lücke = 30 (Februar 28/29).
 
 ## Typische Fehler
 - Monate und Wochentage werden verwechselt.
@@ -61,9 +60,6 @@ Zähl die Monatstage an deinen **Fingerknöcheln**: Auf dem Knöchel hat der Mon
 ## Unterrichtsideen
 - **Geburtstagskalender** der Klasse.
 - **Jahreszeitentisch** mit Fundstücken.
-- **Tagesablauf-Fotoserie.**
-- **Geburtstagskalender der Klasse.**
-- **Jahreszeitentisch mit Fundstücken.**
 - **Tagesablauf-Fotoserie.**
 - **Kalender selbst gestalten.**
 - **Uhrenwerkstatt:** Uhr aus Pappe mit beweglichen Zeigern.

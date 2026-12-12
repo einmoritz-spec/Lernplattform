@@ -8,38 +8,25 @@ bild: deutsch/theater.svg
 schlagworte: Theater, Rollenspiel, Standbild, Pantomime, szenisches Lesen, Requisite, Kulisse, Dialog, Improvisation
 ---
 ## Sachinfo
-Im szenischen Spiel versetzen sich Kinder in **Figuren** hinein und erproben Sprache mit Stimme, Mimik und Gestik. Es fördert Textverstehen, Sprechausdruck und soziale Kompetenzen.
+Szenisches Spiel verbindet **Sprache, Körper und Fantasie**. Kinder versetzen sich in **Figuren** hinein, erproben Rollen und Sprache mit Stimme, Mimik und Gestik und spüren Gefühle nach. Das fördert Textverstehen, Sprechausdruck und soziale Kompetenzen. Es ist eine Form des handelnden Lernens, die alle Kinder einbezieht – auch jene, die sonst wenig sprechen.
 
 ### Formen
-- **Pantomime:** ohne Worte
-- **Standbild (Freeze):** Szene wird eingefroren, Zuschauer deuten sie
+- **Standbild (Freeze):** Szene wird „eingefroren“, Zuschauer deuten sie
+- **Pantomime:** ohne Worte, mit Körper und Mimik
 - **Rollenspiel:** Alltagssituationen nachspielen (Einkaufen, Streit schlichten)
+- **Stegreifspiel (Improvisation):** frei spielen
 - **Szenisches Lesen:** mit verteilten Rollen lesen
-- **Improvisation:** spontan spielen
-- **Theaterstück** mit Kulisse und Requisiten
+- **Theaterstück:** geprobtes Spiel mit Text, Kulisse und Requisiten
+- **Puppen- und Schattentheater:** auch für schüchterne Kinder gut
+- **Hörspiel und Sprechchor:** Stimme ohne Bühne
 
 ### Bezug zu Texten
-Szenisches Spiel ist eine Methode, um literarische Texte zu erschließen: Welche Gefühle hat die Figur? Wie spricht sie? Was denkt sie in diesem Moment (Hilfs-Ich hinter der Figur)?
-
-> Begriffe: **Kulisse** (Hintergrund), **Requisit** (Gegenstand im Spiel), **Regieanweisung** (steht in Klammern im Text).
-
-### Spielen, um zu verstehen
-Szenisches Spiel verbindet **Sprache, Körper und Fantasie**. Kinder erproben Rollen, spüren Gefühle, verstehen Texte besser und üben Sprechen vor anderen. Es ist eine Form des handelnden Lernens, die alle Kinder einbezieht – auch jene, die sonst wenig sprechen.
-
-### Formen
-- **Pantomime:** ohne Worte, mit Körper und Mimik.
-- **Standbilder:** Szenen „einfrieren“.
-- **Stegreifspiel (Improvisation):** frei spielen.
-- **Rollenspiel:** Situationen aus dem Alltag.
-- **Theaterstück:** geprobtes Spiel mit Text.
-- **Puppen- und Schattentheater:** auch für schüchterne Kinder gut.
-- **Hörspiel und Sprechchor:** Stimme ohne Bühne.
-
-### Bezug zu Texten
-Märchen, Gedichte, Bilderbücher und Fabeln lassen sich **szenisch erschließen**: Welche Gefühle hat die Figur? Was denkt sie? Wie bewegt sie sich? So wird Textverständnis **erlebt** statt abgefragt.
+Märchen, Gedichte, Bilderbücher und Fabeln lassen sich **szenisch erschließen**: Welche Gefühle hat die Figur? Wie spricht und bewegt sie sich? Was denkt sie in diesem Moment (Hilfs-Ich hinter der Figur)? So wird Textverständnis **erlebt** statt abgefragt.
 
 ### Sicherer Rahmen
 Wichtig: Regeln (niemand wird ausgelacht), Freiwilligkeit bei Auftritten, Aufwärmspiele, Rollenwechsel. Auch **Beobachtung** und **Feedback** (Was hat mir gefallen?) sind Teil des Lernens.
+
+> Begriffe: **Kulisse** (Hintergrund), **Requisit** (Gegenstand im Spiel), **Regieanweisung** (steht in Klammern im Text).
 
 ## Typische Fehler
 - Mit dem Rücken zum Publikum spielen.
@@ -64,13 +51,10 @@ Beim **Standbild** frierst du ein – wie auf einem Foto!
 - ★★★ Plant eine Aufführung: Rollen, Kulisse, Requisiten. => Projekt
 
 ## Unterrichtsideen
-- **Aufwärmspiele:** Spiegelspiel, Gefühle-Würfel, Zauberstab.
-- **Märchen-Theater** zum Schulfest.
-- **Hörspiel-Variante** mit Geräuschen.
-- **Aufwärmspiele:** Raumlauf, Spiegeln, Bewegungsgeschichten.
+- **Aufwärmspiele:** Spiegelspiel, Gefühle-Würfel, Zauberstab. Raumlauf, Spiegeln, Bewegungsgeschichten.
 - **Märchen-Theater zum Schulfest:** Gemeinsam ein Märchen einstudieren, Kostüme und Kulissen bauen.
-- **Standbilder bauen:** Szenen aus Geschichten als Bilder darstellen und mit Gedanken versehen.
 - **Hörspiel-Variante:** Statt Bühne ein Hörspiel mit Geräuschen.
+- **Standbilder bauen:** Szenen aus Geschichten als Bilder darstellen und mit Gedanken versehen.
 - **Handpuppen und Schattentheater:** Figuren bauen, kleine Szenen spielen.
 - **Heißer Stuhl:** Ein Kind sitzt in der Rolle einer Figur und beantwortet Fragen der Klasse.
 - **Rollenkarten:** Alltagssituationen (Einkauf, Streit, Arztbesuch) spielen.

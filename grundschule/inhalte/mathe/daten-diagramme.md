@@ -10,33 +10,26 @@ schlagworte: Strichliste, Tabelle, Säulendiagramm, Balkendiagramm, Bilddiagramm
 ## Sachinfo
 Kinder lernen, **Fragen zu stellen, Daten zu sammeln, sie darzustellen und auszuwerten**. Dieser Kreislauf ist eine Grundlage für Statistik.
 
-### Darstellungen
-- **Strichliste:** jeder fünfte Strich quer (||||)
-- **Tabelle** mit Kopfzeile, Zeilen und Spalten
-- **Bilddiagramm:** ein Symbol steht für eine Anzahl
-- **Säulen- und Balkendiagramm:** die Höhe zeigt die Häufigkeit; die Achse beginnt bei 0
-- **Kreisdiagramm** (lesen, ab Klasse 4)
-
-### Auswerten und kritisch lesen
-Was ist am häufigsten? Wie viele mehr? Ab Klasse 4 auch: Ist die Darstellung fair? Beginnt die Achse bei 0? Wie viele Leute wurden befragt?
-
-> Gute Diagramme haben eine Überschrift, beschriftete Achsen und gleich breite Säulen.
-
 ### Daten erheben und darstellen
-Der Weg: **Fragestellung** → **Daten sammeln** (Umfrage, Messung, Zählung) → **ordnen** (Strichliste, Tabelle) → **darstellen** (Säulendiagramm, Piktogramm, Liniendiagramm) → **auswerten** („Was fällt auf?“). Kinder erleben den ganzen Prozess an eigenen Daten.
+Der Weg: **Fragestellung** → **Daten sammeln** (Umfrage, Messung, Zählung) → **ordnen** (Strichliste, Tabelle) → **darstellen** (Diagramm) → **auswerten** („Was fällt auf?“). Kinder erleben den ganzen Prozess an eigenen Daten.
 
 ### Diagrammarten
-- **Strichliste/Tabelle:** Urliste ordnen.
-- **Piktogramm:** Symbole stehen für Mengen.
-- **Säulen-/Balkendiagramm:** Häufigkeiten vergleichen.
-- **Liniendiagramm:** Verlauf über Zeit (Temperatur, Wachstum).
-- **Kreisdiagramm:** Anteile – meist erst in der Sekundarstufe.
+- **Strichliste:** jeder fünfte Strich quer (||||); ordnet die Urliste
+- **Tabelle** mit Kopfzeile, Zeilen und Spalten
+- **Bilddiagramm (Piktogramm):** ein Symbol steht für eine Anzahl
+- **Säulen- und Balkendiagramm:** die Höhe zeigt die Häufigkeit; die Achse beginnt bei 0
+- **Liniendiagramm:** Verlauf über die Zeit (Temperatur, Wachstum)
+- **Kreisdiagramm:** zeigt Anteile; in Klasse 4 höchstens lesen, meist erst in der Sekundarstufe
 
 ### Auswerten und kritisch lesen
-Fragen: Was ist am häufigsten? Wie viele insgesamt? Wie groß ist der Unterschied? Sind die Achsen vollständig? Diagramme können **täuschen** (abgeschnittene Achsen, ungleiche Skalen). Kritisches Lesen gehört zur Medienbildung.
+Fragen: Was ist am häufigsten? Wie viele insgesamt, wie viele mehr? Wie groß ist der Unterschied? Ab Klasse 4 auch: Ist die Darstellung fair? Beginnt die Achse bei 0, sind die Achsen vollständig? Wie viele Leute wurden befragt?
+
+Diagramme können **täuschen** (abgeschnittene Achsen, ungleiche Skalen). Kritisches Lesen gehört zur Medienbildung.
 
 ### Kenngrößen
 Als Ausblick: **Häufigster Wert (Modus)**, **Größter/kleinster Wert**, **Spannweite**, **Mittelwert**. Der Mittelwert wird in Klasse 4 erarbeitet („Alle sollen gleich viele haben“).
+
+> Gute Diagramme haben eine Überschrift, beschriftete Achsen und gleich breite Säulen.
 
 ## Typische Fehler
 - Strichlisten ohne Fünferbündel sind schwer zu zählen.
@@ -63,10 +56,7 @@ Im **Säulendiagramm** zeigt die höchste Säule, was am häufigsten vorkommt.
 - ★★★ Erstelle ein Diagramm mit einem Tabellenprogramm am Computer. => individuell
 
 ## Unterrichtsideen
-- **Klassenstatistik:** Geburtsmonate, Haustiere, Schuhgrößen.
-- **Wetterbeobachtung** über einen Monat mit Diagramm.
-- **Diagramme aus Zeitungen** kritisch betrachten.
-- **Klassenstatistik:** Haustiere, Lieblingsessen, Verkehrsmittel zur Schule.
+- **Klassenstatistik:** Geburtsmonate, Haustiere, Schuhgrößen. Haustiere, Lieblingsessen, Verkehrsmittel zur Schule.
 - **Wetterbeobachtung:** Einen Monat Temperatur messen und als Liniendiagramm zeichnen.
 - **Diagramme aus Zeitungen:** Kritisch betrachten, Aussagen prüfen.
 - **Würfelexperimente:** Häufigkeiten notieren und darstellen.
@@ -93,7 +83,6 @@ Im **Säulendiagramm** zeigt die höchste Säule, was am häufigsten vorkommt.
 - Säulendiagramm: Darstellung mit senkrechten Säulen
 - Häufigkeit: wie oft etwas vorkommt
 - Umfrage: Befragung vieler Personen
-- Häufigkeit: Wie oft etwas vorkommt
 - Piktogramm: Diagramm mit Symbolen
 - Liniendiagramm: Diagramm mit Linie über die Zeit
 - Mittelwert: Durchschnitt

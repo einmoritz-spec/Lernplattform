@@ -8,38 +8,26 @@ bild: sachunterricht/zahn.svg
 schlagworte: Zähne, Milchzähne, bleibende Zähne, Zahnwechsel, Schneidezahn, Eckzahn, Backenzahn, Karies, Zähneputzen, KAI-Methode, Zahnarzt, Zucker
 ---
 ## Sachinfo
-Kinder haben **20 Milchzähne**. Ab etwa 6 Jahren beginnt der **Zahnwechsel**: Die bleibenden Zähne schieben sich nach und lösen die Milchzähne. Ein Erwachsener hat **32 Zähne** (inklusive Weisheitszähne). Die ersten bleibenden Backenzähne (Sechsjahrmolaren) kommen hinter den Milchzähnen durch, ohne dass ein Milchzahn ausfällt.
-
-### Zahnarten
-- **Schneidezähne:** abbeißen
-- **Eckzähne:** festhalten, reißen
-- **Backenzähne:** zermahlen
-
-### Aufbau
-Krone (sichtbar, mit Zahnschmelz – dem härtesten Stoff im Körper), Hals, Wurzel im Kiefer.
-
-### Karies
-Bakterien im Zahnbelag verwandeln **Zucker** in Säuren, die den Zahnschmelz angreifen. Schutz: zweimal täglich putzen mit **Fluorid-Zahnpasta**, wenig Süßes zwischendurch, regelmäßig zum Zahnarzt.
-
-### Putztechnik für Kinder (KAI)
-**K**auflächen – **A**ußenflächen – **I**nnenflächen, jeweils gründlich, etwa 2–3 Minuten.
-
-> Gesunde Milchzähne sind wichtig – sie halten den Platz für die bleibenden Zähne frei.
-
 ### Aufbau und Aufgaben
-Zähne zerkleinern Nahrung und helfen beim Sprechen. **Aufbau:** **Zahnkrone** (sichtbar, von **Zahnschmelz** bedeckt), **Zahnhals**, **Zahnwurzel** (im Kiefer), darunter **Zahnbein**, innen das **Zahnmark** mit Nerven und Blutgefäßen. Zahnschmelz ist die **härteste Substanz im Körper**.
+Zähne zerkleinern die Nahrung und helfen beim Sprechen. **Aufbau:** **Zahnkrone** (sichtbar, von **Zahnschmelz** bedeckt – der **härtesten Substanz im Körper**), **Zahnhals**, **Zahnwurzel** (im Kiefer); darunter liegt das **Zahnbein**, innen das **Zahnmark** mit Nerven und Blutgefäßen.
 
 ### Gebiss
-**Milchgebiss** (20 Zähne, bis ca. 6 Jahre), **bleibendes Gebiss** (28 bis 32 Zähne, mit Weisheitszähnen). **Schneidezähne** (abbeißen), **Eckzähne** (festhalten, reißen), **Backenzähne** (zermahlen). Der **Zahnwechsel** beginnt oft mit etwa 6 Jahren, die Wurzeln der Milchzähne lösen sich auf.
+- **Milchgebiss:** 20 Milchzähne
+- **Bleibendes Gebiss:** 32 Zähne mit Weisheitszähnen (28 ohne)
+- **Schneidezähne** (abbeißen), **Eckzähne** (festhalten, reißen), **Backenzähne** (zermahlen)
+
+Ab etwa 6 Jahren beginnt der **Zahnwechsel**: Die Wurzeln der Milchzähne lösen sich auf, die bleibenden Zähne schieben sich nach. Die ersten bleibenden Backenzähne (Sechsjahrmolaren) kommen hinter den Milchzähnen durch, ohne dass ein Milchzahn ausfällt.
 
 ### Karies und Zahnfleisch
-**Karies** entsteht, wenn **Bakterien** im Zahnbelag Zucker in **Säure** umwandeln, die den Schmelz angreift. **Zahnfleischentzündung** (Gingivitis) entsteht durch Beläge. **Vorbeugung:** Zähneputzen (mind. 2-mal täglich, 2 Minuten), **fluoridhaltige Zahnpasta**, wenig Zucker, **Zahnarztbesuche**, Zahnseide für Erwachsene.
+**Karies** entsteht, wenn **Bakterien** im Zahnbelag **Zucker** in **Säure** umwandeln, die den Zahnschmelz angreift. Eine **Zahnfleischentzündung** (Gingivitis) entsteht durch Beläge. **Vorbeugung:** mindestens 2-mal täglich 2 Minuten putzen mit **Fluorid-Zahnpasta**, wenig Süßes zwischendurch, regelmäßig zum **Zahnarzt**; Erwachsene nutzen zusätzlich Zahnseide.
 
-### Putztechnik für Kinder
-**KAI-Methode:** erst **Kauflächen**, dann **Außenflächen**, dann **Innenflächen**. Kleine kreisende Bewegungen, Reihenfolge einhalten, Zähne nach dem Essen nicht sofort putzen (nach sauren Lebensmitteln 30 Minuten warten). Kinder brauchen bis ca. 8 Jahre **Hilfe** oder Nachputzen durch Erwachsene.
+### Putztechnik für Kinder (KAI)
+**KAI-Methode:** erst **K**auflächen, dann **A**ußenflächen, dann **I**nnenflächen – jeweils gründlich, mit kleinen kreisenden Bewegungen, insgesamt etwa 2–3 Minuten. Nach sauren Lebensmitteln 30 Minuten mit dem Putzen warten. Kinder brauchen bis ca. 8 Jahre **Hilfe** oder Nachputzen durch Erwachsene.
 
 ### Ernährung und Zähne
 **Zuckerhaltige Getränke** (Limo, Saft) und **häufiges Naschen** schaden. Wasser, Milch, Obst und Gemüse sind gut. **Zahngesund essen** bedeutet: Zucker nur zu Mahlzeiten, nicht nebenbei.
+
+> Gesunde Milchzähne sind wichtig – sie halten den Platz für die bleibenden Zähne frei.
 
 ## Typische Fehler
 - „Milchzähne muss man nicht pflegen, die fallen eh aus.“
@@ -65,18 +53,13 @@ Putz deine Zähne **zweimal am Tag** nach **KAI**: Kauflächen, Außenflächen, 
 - ★★★ Plane ein zahngesundes Frühstück. => z. B. Vollkornbrot, Käse, Gemüse, Wasser
 
 ## Versuche
-### Ei in Cola und Wasser
-Ein hartgekochtes Ei (Schale ähnlich wie Zahnschmelz) über Nacht in Cola legen, ein zweites in Wasser. Am nächsten Tag vergleichen: verfärbt, angegriffen?
-### Zahnschmelz und Säure
-Ei in Essig legen (die Schale löst sich auf): Säure greift Kalk an. Ein Ei in Wasser dient als Vergleich. Ergebnis: Säure schadet Zahnschmelz.
+### Zahnschmelz und Säure (Ei-Versuch)
+Eierschale besteht aus Kalk, ähnlich wie Zahnschmelz. Ein hartgekochtes Ei über Nacht in Cola legen, ein zweites in Essig, ein drittes in Wasser (Vergleich). Am nächsten Tag vergleichen: verfärbt, angegriffen? Im Essig löst sich die Schale auf. Ergebnis: Säure greift Kalk an – und schadet dem Zahnschmelz.
 
 ### Plaque sichtbar machen
 Mit Plaque-Färbetabletten (Apotheke, mit Zahnarztfreigabe) zeigen sich Beläge an den Zähnen. Anschließend gründlich putzen.
 
 ## Unterrichtsideen
-- **Zahnputztraining** mit Zahnmodell.
-- **Besuch** der Zahnprophylaxe (Arbeitskreis Jugendzahnpflege).
-- **Zahnlückenkalender** der Klasse.
 - **Zahnputztraining mit Zahnmodell:** KAI üben.
 - **Besuch der Zahnprophylaxe (Arbeitskreis Jugendzahnpflege):** Gruppenprophylaxe in Schule.
 - **Zahnlückenkalender der Klasse:** Gelöste Zähne, Zahnfee-Geschichten.
@@ -102,9 +85,8 @@ Mit Plaque-Färbetabletten (Apotheke, mit Zahnarztfreigabe) zeigen sich Beläge 
 ## Wortschatz
 - Milchzähne: erste Zähne eines Kindes
 - Karies: Loch im Zahn
-- Zahnschmelz: harte Schutzschicht
-- Zahnwechsel: Milchzähne werden durch bleibende Zähne ersetzt
 - Zahnschmelz: Harte Schicht auf der Zahnkrone
+- Zahnwechsel: Milchzähne werden durch bleibende Zähne ersetzt
 - Plaque: Zahnbelag aus Bakterien
 - Fluorid: Stoff, der Zähne stärkt
 - Prophylaxe: Vorbeugung

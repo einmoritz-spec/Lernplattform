@@ -11,20 +11,16 @@ schlagworte: Addition, Subtraktion, Zehnerübergang, Tauschaufgabe, Umkehraufgab
 ## Sachinfo
 Das **kleine Einspluseins** umfasst alle Additionsaufgaben mit zwei einstelligen Summanden (0 + 0 bis 10 + 10) und ihre Umkehrungen. Am Ende von Klasse 1 sollen diese Aufgaben **auswendig** gewusst oder schnell **abgeleitet** werden – nicht abgezählt.
 
-### Vom Zählen zum Rechnen
-Kinder lösen Plusaufgaben anfangs durch Weiterzählen. Damit sie nicht im zählenden Rechnen stecken bleiben, werden **Kernaufgaben** gesichert und daraus andere abgeleitet:
-- Verdopplungsaufgaben: 6 + 6, 7 + 7
-- Aufgaben mit 10: 10 + 4, 14 − 4
-- Zehnerfreunde: 7 + 3, 10 − 3
-- Nachbaraufgaben: 6 + 7 ist eins mehr als 6 + 6
-
-### Der Zehnerübergang
-Bei 8 + 5 wird **schrittweise** gerechnet: erst bis zur 10 (8 + 2), dann den Rest (10 + 3). Voraussetzung sind sichere Zerlegungen der Zahlen bis 10. Bei der Subtraktion entsprechend: 13 − 5 = 13 − 3 − 2.
-
-> Tauschaufgabe nutzen: 2 + 9 ist leichter als 9 + 2? Nein – aber 9 + 2 rechnet sich schneller.
-
 ### Die Rechenstrategien im Überblick
-Kinder lösen Einspluseins-Aufgaben mit verschiedenen Wegen: **Zählen** (weiterzählen vom größeren Summanden), **Kernaufgaben** (Verdoppeln, Nachbaraufgaben, Zehnerfreunde), **Ableiten** (6 + 7 = 6 + 6 + 1) und **Zehnerübergang** (8 + 5 = 8 + 2 + 3). Ziel ist, dass Aufgaben nach und nach **automatisiert** werden – das geschieht durch Verstehen, Ableiten und Üben, nicht durch bloßes Auswendiglernen.
+Kinder lösen Plusaufgaben anfangs durch **Weiterzählen** (vom größeren Summanden aus). Damit sie nicht im zählenden Rechnen stecken bleiben, werden **Kernaufgaben** gesichert und daraus andere abgeleitet:
+- **Verdopplungsaufgaben:** 6 + 6, 7 + 7
+- **Aufgaben mit 10:** 10 + 4, 14 − 4
+- **Zehnerfreunde:** 7 + 3, 10 − 3
+- **Nachbaraufgaben ableiten:** 6 + 7 ist eins mehr als 6 + 6
+
+**Zehnerübergang:** Bei 8 + 5 wird **schrittweise** gerechnet: erst bis zur 10 (8 + 2), dann den Rest (10 + 3). Voraussetzung sind sichere Zerlegungen der Zahlen bis 10. Bei der Subtraktion entsprechend: 13 − 5 = 13 − 3 − 2.
+
+Ziel ist, dass Aufgaben nach und nach **automatisiert** werden – durch Verstehen, Ableiten und Üben, nicht durch bloßes Auswendiglernen.
 
 ### Subtraktion als Ergänzen
 Subtraktion kann **Abziehen** („8 − 3: 3 weg“) oder **Ergänzen** („8 − 5: Wie viel fehlt von 5 bis 8?“) bedeuten. Bei Aufgaben, bei denen die Differenz klein ist (11 − 9), ist Ergänzen viel schneller. Kinder sollen beide Wege kennen und flexibel wählen.
@@ -34,6 +30,8 @@ In einer Zahlenmauer ergeben die zwei Steine darunter den Stein darüber. So üb
 
 ### Rechnen und Verstehen verbinden
 Der Weg „Handlung → Bild → Zeichen“ bleibt zentral: Kinder legen mit Material, malen oder zeichnen im Zwanzigerfeld und schreiben dann die Aufgabe. Wer einmal verstanden hat, warum 8 + 5 = 13, merkt es sich anders als jemand, der nur auswendig lernt.
+
+> Tauschaufgabe nutzen: 2 + 9 ist leichter als 9 + 2? Nein – aber 9 + 2 rechnet sich schneller.
 
 ## Typische Fehler
 - Zählendes Rechnen mit „Off-by-one“-Fehlern: Bei 8 + 3 wird ab der 8 mitgezählt (8, 9, 10 → 10).
@@ -70,7 +68,6 @@ Kennst du schon **6 + 6 = 12**? Dann weißt du auch **6 + 7**. Das ist nur eins 
 - **Rechenschiffe:** Kinder malen Aufgaben als Rechenschiff, das Ergebnis steht auf der Fahne.
 - **Rechenpyramide aus Bechern:** Becher stapeln, Zahlen aufkleben; in jedem Stein steht die Summe der beiden darunter.
 - **Tägliches Kopfrechnen:** Jeden Morgen 3 Blitzaufgaben, Fortschritte im Kopfrechenheft eintragen.
-- **Rechengeschichten:** Kinder erfinden zu Aufgaben Geschichten und zeichnen sie.
 - **Einspluseins-Zauberkarten:** Karten mit Aufgabe vorn und Ergebnis hinten; sichere Karten wandern in die „Schatzkiste“.
 - **Rechentheater:** Kinder stellen eine Aufgabe mit Spielfiguren (Zugabe, Wegnahme, Vergleich) dar.
 

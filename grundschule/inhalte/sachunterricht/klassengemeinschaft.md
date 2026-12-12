@@ -8,39 +8,25 @@ bild: sachunterricht/klasse.svg
 schlagworte: Klassengemeinschaft, Klassenregeln, Klassendienste, Streitschlichtung, Freundschaft, Gefühle, Anderssein, Rechte und Pflichten, Klassenrat, Gemeinschaft
 ---
 ## Sachinfo
-Die Klasse ist für Kinder eine der ersten **Gemeinschaften** außerhalb der Familie. Hier lernen sie, Regeln **gemeinsam zu vereinbaren**, Verantwortung zu übernehmen (Klassendienste) und **Konflikte** fair zu lösen.
-
-### Regeln
-Regeln wirken besser, wenn Kinder sie mitentwickeln, wenn sie **positiv** formuliert sind („Wir gehen im Schulhaus.“ statt „Nicht rennen!“) und wenn klar ist, was passiert, wenn man sie nicht einhält.
-
-### Klassendienste
-Tafeldienst, Blumendienst, Ordnungsdienst, Austeildienst – Arbeitsteilung wird erlebbar. Dienste rotieren, damit alle Verantwortung übernehmen.
-
-### Streit lösen
-Streitschlichtung in Schritten: Stopp – beide erzählen – Gefühle benennen – Lösungen sammeln – Einigung. Ältere Kinder können Streitschlichter werden.
-
-### Vielfalt
-Jedes Kind ist anders – im Aussehen, in Sprache, Fähigkeiten, Familie. Anderssein akzeptieren ist Teil der Gemeinschaft.
-
-> Rechte und Pflichten gehören zusammen: Ich darf mitbestimmen, ich muss mich an Vereinbarungen halten.
-
 ### Zusammen lernen und leben
-Eine **Klassengemeinschaft** entsteht durch gemeinsame **Regeln**, **Rituale**, **Aufgaben** und **Respekt**. Kinder lernen, **Verantwortung** zu übernehmen und einander **zuzuhören**.
+Die Klasse ist für Kinder eine der ersten **Gemeinschaften** außerhalb der Familie. Sie entsteht durch gemeinsame **Regeln**, **Rituale**, **Aufgaben** und **Respekt**. Kinder lernen, Regeln **gemeinsam zu vereinbaren**, **Verantwortung** zu übernehmen (Klassendienste), einander **zuzuhören** und **Konflikte** fair zu lösen.
 
 ### Regeln
-Regeln entstehen **gemeinsam** (Klassenvertrag), sind **verständlich**, **positiv formuliert** („Wir hören zu“ statt „Nicht quatschen“) und gelten für alle, auch Erwachsene. Konsequenzen sind vorher bekannt.
+Regeln wirken besser, wenn Kinder sie **mitentwickeln** (Klassenvertrag), wenn sie **verständlich** und **positiv** formuliert sind („Wir gehen im Schulhaus.“ statt „Nicht rennen!“, „Wir hören zu“ statt „Nicht quatschen“) und für alle gelten, auch für Erwachsene. Was passiert, wenn man sie nicht einhält, ist vorher bekannt.
 
 ### Klassendienste
-Tafeldienst, Blumendienst, Ordnungsdienst, Tischdienst, Pausenspiele, Postbote. Wechsel im Wochenrhythmus. Aufgaben stärken **Zugehörigkeit**.
+Tafeldienst, Blumendienst, Ordnungsdienst, Austeil- und Tischdienst, Pausenspiele, Postbote – Arbeitsteilung wird erlebbar. Dienste wechseln im Wochenrhythmus, damit alle Verantwortung übernehmen. Aufgaben stärken die **Zugehörigkeit**.
 
 ### Streit lösen
-**Stopp sagen**, **Ich-Botschaften** („Ich fühle mich ... wenn ...“), **zuhören**, **Lösung finden**, **entschuldigen**. **Streitschlichter** (Paten, Klassenrat). Auch **Konflikte** sind normal.
+Konflikte sind normal. Streitschlichtung in Schritten: **Stopp sagen** – beide erzählen, die anderen **hören zu** – Gefühle benennen mit **Ich-Botschaften** („Ich fühle mich …, wenn …“) – Lösungen sammeln – Einigung, ggf. **entschuldigen**. Ältere Kinder können **Streitschlichter** werden (Paten, Klassenrat).
 
 ### Gefühle und Vielfalt
-Gefühle benennen (Freude, Wut, Angst, Traurigkeit). Unterschiedlichkeit akzeptieren (Sprache, Herkunft, Familienform, Fähigkeiten). **Niemand wird ausgeschlossen.**
+Gefühle benennen (Freude, Wut, Angst, Traurigkeit). Jedes Kind ist anders – in Aussehen, Sprache, Herkunft, Familienform und Fähigkeiten. Anderssein akzeptieren ist Teil der Gemeinschaft: **Niemand wird ausgeschlossen.**
 
 ### Klassenrat
 Der **Klassenrat** ist ein regelmäßiges Gremium: Anliegen sammeln, besprechen, Beschlüsse fassen. So lernen Kinder **Demokratie**.
+
+> Rechte und Pflichten gehören zusammen: Ich darf mitbestimmen, ich muss mich an Vereinbarungen halten.
 
 ## Typische Fehler
 - Regeln werden von oben vorgegeben und nicht verstanden.
@@ -68,9 +54,6 @@ Jeder hat einen **Dienst**: Tafel putzen, Blumen gießen, austeilen. So hilft je
 - **Klassenvertrag** mit Unterschriften.
 - **Dienstplan** an der Pinnwand.
 - **Kind der Woche** mit Steckbrief.
-- **Klassenvertrag mit Unterschriften.**
-- **Dienstplan an der Pinnwand.**
-- **Kind der Woche mit Steckbrief.**
 - **Klassenrat einführen.**
 - **Gefühle-Barometer.**
 - **Kummerkasten und Lobkasten.**

@@ -9,33 +9,25 @@ werkzeug: wortarten
 schlagworte: Nomen, Substantiv, Hauptwort, Namenwort, Artikel, Begleiter, Einzahl, Mehrzahl, Plural, Singular, Genus, Artikelprobe, zusammengesetzte Nomen, Fälle
 ---
 ## Sachinfo
-**Nomen** (Substantive) bezeichnen Lebewesen, Dinge, Gefühle und Ideen. Sie werden **großgeschrieben** und haben ein **grammatisches Geschlecht** (Genus): *der* (maskulin), *die* (feminin), *das* (neutrum). Das grammatische Geschlecht hat wenig mit dem natürlichen zu tun (*das Mädchen*).
-
-### Merkmale
-- Begleiter: bestimmter Artikel (der, die, das), unbestimmter (ein, eine)
-- **Einzahl und Mehrzahl** (Singular/Plural) mit verschiedenen Endungen: *Hund – Hunde, Kind – Kinder, Auto – Autos, Maus – Mäuse*
-- **Zusammengesetzte Nomen**: Das letzte Wort bestimmt Artikel und Bedeutung (*die Haustür*)
-- Ab Klasse 3/4: Nomen verändern sich in den **Fällen** (wer? wessen? wem? wen?)
-
 ### Konkret und abstrakt
 Konkrete Nomen kann man anfassen (Tisch), abstrakte nicht (Mut, Freude). Abstrakte sind schwerer zu erkennen.
 
-> Für Kinder mit anderer Herkunftssprache ist der Artikel schwer – er muss mit jedem Nomen gelernt werden.
-
 ### Nomen im Überblick
-Nomen (Substantive) benennen **Lebewesen, Dinge, Orte, Gefühle und Gedanken**. Sie haben einen **Artikel** (der, die, das), eine **Zahl** (Einzahl/Mehrzahl) und einen **Fall** (Nominativ, Genitiv, Dativ, Akkusativ). Sie werden **großgeschrieben**.
+**Nomen** (Substantive) benennen **Lebewesen, Dinge, Orte, Gefühle und Gedanken**. Sie werden **großgeschrieben** und haben einen **Begleiter** (bestimmter Artikel der, die, das; unbestimmter ein, eine), ein **grammatisches Geschlecht**, eine **Zahl** (Einzahl/Mehrzahl) und einen **Fall**.
 
 ### Genus
-Das **Genus** (grammatisches Geschlecht) ist oft nicht logisch: **der** Löffel, **die** Gabel, **das** Messer, **das** Mädchen. Kinder merken sich Nomen **immer mit Artikel**. Hilfen: Wortendungen (-ung → die, -chen → das, -er → oft der), Beispiele auf Karten, farbige Artikelkodierung (der blau, die rot, das grün).
+Das **Genus** (grammatisches Geschlecht) ist *der* (maskulin), *die* (feminin) oder *das* (neutrum). Es ist oft nicht logisch und hat wenig mit dem natürlichen Geschlecht zu tun: **der** Löffel, **die** Gabel, **das** Messer, **das** Mädchen. Kinder merken sich Nomen **immer mit Artikel**. Hilfen: Wortendungen (-ung → die, -chen → das, -er → oft der), Beispiele auf Karten, farbige Artikelkodierung (der blau, die rot, das grün).
 
 ### Mehrzahlbildung
-Endungen: -e (Hunde), -n (Blumen), -en (Frauen), -er (Kinder), -s (Autos), Umlaut (Hände), unverändert (Lehrer). Es gibt **keine allgemeine Regel**, Kinder sammeln Beispiele und entdecken Muster.
+Endungen: -e (Hunde), -n (Blumen), -en (Frauen), -er (Kinder), -s (Autos), Umlaut (Hände, Mäuse), unverändert (Lehrer). Es gibt **keine allgemeine Regel** – Kinder sammeln Beispiele und entdecken Muster.
 
 ### Fälle
 In Klasse 3/4: **Vier Fälle** mit Fragen: Wer oder was? (Nom.), Wessen? (Gen.), Wem? (Dat.), Wen oder was? (Akk.). Sie werden an **Satzteilen** und mit **Präpositionen** geübt. Deutsch als Zweitsprache: Hier brauchen Kinder besonders viel Unterstützung.
 
 ### Zusammengesetzte Nomen
-Aus zwei oder mehr Nomen entstehen neue: **Schul + Hof = Schulhof**. Das **Grundwort** (hinten) bestimmt das Genus (**die** Schule, **der** Hof → der Schulhof). Sie sind eine Fundgrube für **Wortschatz** und **Rechtschreibung**.
+Aus zwei oder mehr Nomen entstehen neue: **Schul + Hof = Schulhof**. Das **Grundwort** (hinten) bestimmt Artikel und Bedeutung (**die** Schule, **der** Hof → **der** Schulhof; **die** Haustür ist eine Tür). Zusammengesetzte Nomen sind eine Fundgrube für **Wortschatz** und **Rechtschreibung**.
+
+> Für Kinder mit anderer Herkunftssprache ist der Artikel schwer – er muss mit jedem Nomen gelernt werden.
 
 ## Typische Fehler
 - Abstrakte Nomen werden nicht erkannt.
@@ -62,9 +54,6 @@ Vor einem Nomen kann **der, die** oder **das** stehen. Nomen schreibst du **gro�
 - ★★★ Warum heißt es *das Mädchen*, obwohl es ein Mädchen ist? => Wörter auf -chen sind immer sächlich (Verkleinerung).
 
 ## Unterrichtsideen
-- **Nomen-Sammeltüten** für der/die/das.
-- **Wortarten-Ampel** mit Farben (Nomen blau).
-- **Längstes-Nomen-Wettbewerb.**
 - **Nomen-Sammeltüten für der/die/das:** Gegenstände nach Artikel ordnen.
 - **Wortarten-Ampel mit Farben (Nomen blau):** Wortarten farbig markieren.
 - **Längstes-Nomen-Wettbewerb:** Zusammengesetzte Nomen bilden.

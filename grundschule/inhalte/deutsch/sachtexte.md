@@ -8,34 +8,22 @@ bild: deutsch/sachtext.svg
 schlagworte: Sachtext, Lexikon, Kindersachbuch, Schaubild, Diagramm, Inhaltsverzeichnis, Register, Steckbrief, Informationen entnehmen, Zeitung
 ---
 ## Sachinfo
-Sachtexte **informieren** über die Wirklichkeit. Sie unterscheiden sich von literarischen Texten durch Sachlichkeit, Fachwörter und oft durch **nicht-lineare Elemente** (Bilder, Tabellen, Diagramme, Infokästen).
-
 ### Typische Sachtextsorten
-Sachbuch, Lexikonartikel, Zeitungsbericht, Anleitung, Steckbrief, Plakat, Internetseite, Schaubild.
-
-### Informationen entnehmen
-- Vorwissen und Fragen klären
-- Überschriften, Bilder, Bildunterschriften beachten
-- **Schlüsselwörter** markieren
-- Abschnitte zusammenfassen
-- Ergebnisse in **Steckbrief**, Mindmap oder Tabelle festhalten
-
-### Bücher erschließen
-Inhaltsverzeichnis, **Register** (Stichwortverzeichnis), Glossar, Kapitelüberschriften.
-
-> Sachtexte eignen sich hervorragend für fächerübergreifendes Arbeiten mit dem Sachunterricht.
+Sachbuch, Lexikonartikel, Zeitschrift, Zeitungsbericht, Anleitung und Gebrauchsanweisung, Steckbrief, Plakat, Internetseite, Schaubild.
 
 ### Sachtexte verstehen
-Sachtexte **informieren** über die Welt: Lexikonartikel, Zeitschriften, Sachbücher, Websites, Plakate, Gebrauchsanweisungen. Anders als Geschichten haben sie **Überschriften, Abschnitte, Fachwörter, Bilder, Tabellen und Schaubilder**. Kinder lernen, Informationen **gezielt zu finden, zu ordnen und zu nutzen**.
+Sachtexte **informieren** über die Wirklichkeit. Anders als literarische Texte sind sie sachlich, enthalten **Fachwörter** und sind durch **Überschriften und Abschnitte** gegliedert; oft haben sie **nicht-lineare Elemente** (Bilder, Tabellen, Diagramme, Schaubilder, Infokästen). Kinder lernen, Informationen **gezielt zu finden, zu ordnen und zu nutzen**.
 
 ### Informationen entnehmen
-Schritte: Überschrift und Bilder betrachten → Fragen formulieren → Abschnitte lesen → Schlüsselwörter markieren → Stichwörter notieren → Antworten in eigenen Worten formulieren. **Schaubilder** und **Tabellen** haben eigene Lesweisen (Legende, Achsen, Überschriften).
+Schritte: Vorwissen klären → Überschrift, Bilder und Bildunterschriften betrachten → Fragen formulieren → Abschnitte lesen → Schlüsselwörter markieren → Abschnitte zusammenfassen, Stichwörter notieren → Antworten in eigenen Worten formulieren. Ergebnisse werden in **Steckbrief**, Mindmap oder Tabelle festgehalten. **Schaubilder** und **Tabellen** haben eigene Lesweisen (Legende, Achsen, Überschriften).
 
 ### Sachtexte nutzen
 **Inhaltsverzeichnis**, **Register**, **Glossar** und **Stichwortsuche** helfen beim Nachschlagen. Digitale Quellen: Kindersuchmaschinen (z. B. Blinde Kuh, Frag Finn), Kinderlexika; **Quellen prüfen** (Wer schreibt? Wann? Wozu?).
 
 ### Eigene Sachtexte
 **Steckbrief**, **Lexikoneintrag**, **Plakat**, **Vortrag**, **Wissensblatt**: Kinder fassen Informationen **in eigenen Worten** zusammen, ohne abzuschreiben, und geben Quellen an.
+
+> Sachtexte eignen sich hervorragend für fächerübergreifendes Arbeiten mit dem Sachunterricht.
 
 ## Typische Fehler
 - Ganze Sätze werden abgeschrieben statt Stichwörter.
@@ -61,10 +49,7 @@ Im **Register** hinten im Buch findest du schnell, auf welcher Seite etwas steht
 - ★★★ Prüfe: Woher stammt die Information auf einer Internetseite? => Impressum, Autor, Datum
 
 ## Unterrichtsideen
-- **Expertenkarten:** Gruppen lesen Sachtexte und informieren sich gegenseitig.
-- **Klassenlexikon** zu einem Sachunterrichtsthema.
-- **Sachtext-Rallye** in der Bücherei.
-- **Expertenkarten:** Kinder werden Experten für ein Thema und stellen eine Karte her.
+- **Expertenkarten:** Gruppen lesen Sachtexte und informieren sich gegenseitig. Kinder werden Experten für ein Thema und stellen eine Karte her.
 - **Klassenlexikon zu einem Sachunterrichtsthema:** Jedes Kind schreibt einen Eintrag.
 - **Sachtext-Rallye in der Bücherei:** Fragen beantworten mit Sachbüchern.
 - **Steckbrief-Werkstatt:** Tiere, Pflanzen, Länder, Berufe.
@@ -91,10 +76,8 @@ Im **Register** hinten im Buch findest du schnell, auf welcher Seite etwas steht
 - Register: alphabetisches Stichwortverzeichnis
 - Steckbrief: kurze Übersicht der wichtigsten Infos
 - Schaubild: Bild, das Zusammenhänge zeigt
-- Register: Alphabetische Liste am Buchende
 - Glossar: Wörterliste mit Erklärungen
 - Quelle: Herkunft einer Information
-- Schaubild: Bild mit Informationen
 
 ## Bücher und Medien
 - *Wieso? Weshalb? Warum?* (Ravensburger)

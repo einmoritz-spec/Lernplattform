@@ -13,40 +13,31 @@ Ein Feuer brennt nur, wenn drei Dinge zusammenkommen – das **Feuerdreieck**:
 2. **Sauerstoff** (aus der Luft)
 3. **Hitze** (Zündtemperatur)
 
-### Löschen
-Fehlt eine Seite des Dreiecks, geht das Feuer aus:
-- Sauerstoff wegnehmen: Deckel auf den Topf, Löschdecke, Sand
-- Hitze wegnehmen: kühlen mit Wasser
-- Brennstoff wegnehmen: Waldbrand-Schneisen
+Feuer ist eine **chemische Reaktion**; dabei entstehen Wärme, Licht, Rauch und Asche.
 
-**Achtung:** Brennendes Fett nie mit Wasser löschen – es kommt zur Fettexplosion!
+### Löschen
+Fehlt eine Seite des Verbrennungsdreiecks, geht das Feuer aus:
+- **Sauerstoff wegnehmen:** Deckel auf den Topf, Löschdecke, Sand
+- **Hitze wegnehmen:** kühlen mit Wasser
+- **Brennstoff wegnehmen:** Waldbrand-Schneisen
+
+**Feuerlöscher** arbeiten mit Schaum, Pulver oder CO₂. **Achtung:** Brennendes Fett nie mit Wasser löschen – es kommt zur Fettexplosion! **Brennende Kleidung:** stehen bleiben, fallen lassen, rollen, Decke.
 
 ### Verhalten im Brandfall
-- Ruhe bewahren, **Feuerwehr 112** rufen (W-Fragen)
-- Raum verlassen, Türen schließen, andere warnen
-- Bei Rauch **tief gebückt** gehen (unten ist mehr Luft)
-- Nie in brennende Räume zurückgehen
+- Ruhe bewahren, **Feuerwehr 112** rufen (W-Fragen), andere warnen
+- Gefahrenbereich verlassen, **Türen schließen**, Fluchtwege nutzen, zum **Sammelplatz/Treffpunkt** gehen
+- Bei Rauch **tief gebückt** gehen (Rauch steigt auf, unten ist mehr Luft)
+- **Aufzug nicht benutzen**, nie in ein brennendes Gebäude zurück
 - Fluchtwege und Sammelplatz der Schule kennen
 
 ### Brandschutz
-**Rauchmelder** retten Leben. Kerzen nie unbeaufsichtigt lassen. Streichhölzer und Feuerzeuge sind Werkzeuge für Erwachsene oder für begleitete Versuche.
 
-> Versuche mit Feuer nur mit Lehrkraft, auf feuerfester Unterlage, Haare zusammengebunden, Löschwasser bereit.
-
-### Verbrennung
-Zum Brennen braucht man **Brennstoff**, **Sauerstoff** und **Zündtemperatur** (**Feuerdreieck**). Fehlt eines, erlischt das Feuer. Feuer ist eine **chemische Reaktion**; es entstehen Wärme, Licht, Rauch, Asche.
-
-### Löschen
-**Wasser** kühlt, **Sand/Decke** nimmt Sauerstoff, **Feuerlöscher** (Schaum/Pulver/CO₂). **Nie Wasser auf Fettbrände**. **Brennende Kleidung:** Stehen bleiben, fallen lassen, rollen, Decke.
-
-### Verhalten im Brandfall
-Ruhe, **Alarm** (Notruf 112), Gefahrenbereich verlassen, **Türen schließen**, **Fluchtwege** nutzen, **Treffpunkt**, **Aufzug nicht benutzen**. Bei Rauch **tief bleiben** (Rauch steigt auf). Nie in brennendes Gebäude zurück.
-
-### Brandschutz
 **Rauchmelder** retten Leben (in Schlafzimmer, Flur), **Fluchtplan**, keine Streichhölzer für Kinder, Kerzen nie unbeaufsichtigt, Feuerwerk nur mit Erwachsenen, Löschdecke und Löscher kennen.
 
 ### Feuer in der Geschichte
 Feuer war ein Meilenstein der Menschheit: Wärme, Kochen, Licht, Schutz, Werkzeugherstellung. Feuer nutzen heute: Heizung, Industrie, Energieerzeugung.
+
+> Versuche mit Feuer nur mit Lehrkraft, auf feuerfester Unterlage, Haare zusammengebunden, Löschwasser bereit.
 
 ## Typische Fehler
 - „Wasser löscht jedes Feuer.“ (Nicht bei Fett und Elektrogeräten.)
@@ -73,9 +64,7 @@ Wenn es brennt: **raus**, Tür zu, **112** anrufen. Bei Rauch **krabbeln**!
 
 ## Versuche
 ### Kerze unter dem Glas (nur mit Lehrkraft)
-Eine Kerze anzünden und ein Glas darüberstülpen. Die Flamme erlischt nach kurzer Zeit, weil der Sauerstoff fehlt.
-### Kerze unter Glas
-Teelicht (Erwachsene entzünden), Glas darüberstülpen: Flamme erlischt, wenn der Sauerstoff verbraucht ist.
+Ein Teelicht anzünden (Erwachsene) und ein Glas darüberstülpen. Die Flamme erlischt nach kurzer Zeit, weil der Sauerstoff verbraucht ist.
 
 ### Feuerdreieck
 Kerze brennt; Glas darüber – kein Sauerstoff → aus; Kerze ausblasen – keine Zündtemperatur → aus.
@@ -86,9 +75,6 @@ Kerze brennt; Glas darüber – kein Sauerstoff → aus; Kerze ausblasen – kei
 - **Besuch der Feuerwehr** und Brandschutzerziehung.
 - **Feueralarm-Übung** nachbesprechen.
 - **Rauchmelder-Check** als Hausaufgabe.
-- **Besuch der Feuerwehr und Brandschutzerziehung.**
-- **Feueralarm-Übung nachbesprechen.**
-- **Rauchmelder-Check als Hausaufgabe.**
 - **Fluchtplan für das eigene Zuhause zeichnen.**
 - **Feuerwehrmann zu Gast.**
 - **Notruf üben.**
@@ -109,9 +95,6 @@ Kerze brennt; Glas darüber – kein Sauerstoff → aus; Kerze ausblasen – kei
 - **Hinweis:** Bei Kindern mit Brand-Erfahrung behutsam vorgehen.
 
 ## Wortschatz
-- Feuerdreieck: die drei Bedingungen für ein Feuer
-- Rauchmelder: warnt bei Rauch
-- Fluchtweg: Weg nach draußen im Notfall
 - Feuerdreieck: Brennstoff, Sauerstoff, Zündtemperatur
 - Rauchmelder: Gerät, das bei Rauch Alarm gibt
 - Fluchtweg: Sicherer Weg aus dem Gebäude

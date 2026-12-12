@@ -8,29 +8,20 @@ bild: deutsch/ohr.svg
 schlagworte: zuhören, Hörverstehen, Hörspiel, Hörstrategien, Hörauftrag, Geräusche, Hörbuch, Podcast
 ---
 ## Sachinfo
-Zuhören ist eine **aktive** Tätigkeit: Man muss Gehörtes aufnehmen, ordnen und behalten. Viele Kinder haben wenig Übung im konzentrierten Zuhören, gleichzeitig ist Unterricht stark auf Hören angewiesen.
+Zuhören ist mehr als Hören – es ist eine **aktive** Tätigkeit: aufmerksam sein, Gehörtes aufnehmen, ordnen, Wichtiges merken, Verständnisfragen stellen, Gehörtes wiedergeben. Viele Kinder haben wenig Übung im konzentrierten Zuhören, gleichzeitig ist Unterricht stark auf Hören angewiesen. Zuhören lässt sich **systematisch üben** und ist Voraussetzung für Lesen, Schreiben und soziales Lernen.
 
 ### Hörstrategien
-- **Vor dem Hören:** Was erwarte ich? Hörauftrag klären.
-- **Während des Hörens:** Stichwörter oder Bilder notieren, auf Schlüsselwörter achten.
-- **Nach dem Hören:** Zusammenfassen, Fragen beantworten, über Gehörtes sprechen.
+- **Vor dem Hören:** Ziel klären („Worauf achte ich?“). **Hörauftragskarten** machen den Auftrag konkret („Wer kommt in der Geschichte vor?“).
+- **Während des Hörens:** auf Schlüsselwörter achten, Stichwörter oder Bilder notieren oder merken, Bilder im Kopf entstehen lassen.
+- **Nach dem Hören:** wiedergeben, zusammenfassen, Fragen beantworten, über Gehörtes sprechen und Eindrücke austauschen.
 
 ### Hörmedien
-Vorlesegeschichten, Hörspiele, Hörbücher, Kinderpodcasts und Radiobeiträge eignen sich, um Hörverstehen gezielt zu üben.
-
-> Ein Hörauftrag vor dem Hören („Achte darauf, wer …“) verbessert das Verstehen deutlich.
-
-### Zuhören als Fähigkeit
-Zuhören ist mehr als Hören: Aufmerksam sein, Wichtiges merken, Verständnisfragen stellen, Gehörtes wiedergeben. Es lässt sich **systematisch üben** und ist Voraussetzung für Lesen, Schreiben und soziales Lernen.
-
-### Hörstrategien
-Vor dem Hören: Ziel klären („Worauf achte ich?“). Beim Hören: Stichwörter merken oder notieren, Bilder im Kopf. Nach dem Hören: Wiedergeben, Fragen beantworten, Eindrücke austauschen. **Hörauftragskarten** machen den Auftrag konkret („Wer kommt in der Geschichte vor?“).
-
-### Hörmedien
-Hörspiele, Hörbücher, Radiosendungen und Podcasts bieten Anlässe für **konzentriertes Zuhören**. Kinder untersuchen, wie **Geräusche, Musik und Stimmen** Stimmung erzeugen, und können eigene Hörspiele aufnehmen.
+Vorlesegeschichten, Hörspiele, Hörbücher, Kinderpodcasts und Radiosendungen bieten Anlässe für **konzentriertes Zuhören** und gezieltes Üben des Hörverstehens. Kinder untersuchen, wie **Geräusche, Musik und Stimmen** Stimmung erzeugen, und können eigene Hörspiele aufnehmen.
 
 ### Zuhören und Hörverstehen im Alltag
 Hörverständnis ist Teil der **Lesekompetenz**: Wer Geschichten gut verstehen kann, wenn sie vorgelesen werden, versteht auch geschriebene Texte besser. Regelmäßiges Vorlesen ist deshalb zentral.
+
+> Ein Hörauftrag vor dem Hören („Achte darauf, wer …“) verbessert das Verstehen deutlich.
 
 ## Typische Fehler
 - Kinder hören „irgendwie“ zu, ohne Ziel.
@@ -55,11 +46,8 @@ Wenn du etwas nicht verstanden hast, darfst du **nachfragen**!
 - ★★★ Höre zwei Meinungen zu einem Thema. Welche Gründe werden genannt? => individuell
 
 ## Unterrichtsideen
-- **Geräusche-Memory** und Geräusche-Raten.
-- **Hörspiel-Werkstatt:** eigene Hörspiele mit Tablet aufnehmen.
-- **Hörauftragskarten** zu Vorlesegeschichten.
 - **Geräusche-Memory und -Raten:** Geräusche aufnehmen und zuordnen.
-- **Hörspiel-Werkstatt:** Eine Geschichte vertonen mit Geräuschen, Musik und Sprechrollen, aufnehmen und vorspielen.
+- **Hörspiel-Werkstatt:** eigene Hörspiele mit Tablet aufnehmen. Eine Geschichte vertonen mit Geräuschen, Musik und Sprechrollen, aufnehmen und vorspielen.
 - **Hörauftragskarten:** Zu Vorlesegeschichten Aufträge verteilen (Figuren, Orte, Gefühle).
 - **Vorlesestunde:** Regelmäßiges Vorlesen mit anschließendem Gespräch.
 - **Stilleübungen:** Lauschen im Schulgarten, Klangspaziergang durch die Schule.
@@ -82,13 +70,10 @@ Wenn du etwas nicht verstanden hast, darfst du **nachfragen**!
 - **Hinweis:** Bei Auffälligkeiten (Hörprobleme) ärztlich abklären lassen.
 
 ## Wortschatz
-- Hörauftrag: Worauf soll ich beim Zuhören achten?
+- Hörauftrag: Aufgabe, auf die man beim Zuhören achtet
 - Hörspiel: Geschichte nur zum Hören, mit Stimmen und Geräuschen
 - zusammenfassen: das Wichtigste kurz wiedergeben
-- Hörauftrag: Aufgabe, auf die man beim Zuhören achtet
-- Hörspiel: Geschichte nur mit Stimmen, Geräuschen und Musik
 - Stichwort: Wichtiges Wort zum Merken
-- zusammenfassen: Das Wichtigste kurz sagen
 
 ## Bücher und Medien
 - Kinderpodcasts der öffentlich-rechtlichen Sender (z. B. „Kakadu“, „Mikado“)

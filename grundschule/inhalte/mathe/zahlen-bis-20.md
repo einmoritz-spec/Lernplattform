@@ -9,29 +9,28 @@ werkzeug: zwanzigerfeld, zahlenstrahl:20
 schlagworte: zählen, Ziffern, Menge, Anzahl, Simultanerfassung, Fünferstruktur, Ordnungszahl
 ---
 ## Sachinfo
-Zahlen haben für Kinder viele Gesichter: Sie geben eine **Anzahl** an (5 Äpfel), eine **Reihenfolge** (der 5. in der Schlange), sind **Maßzahlen** (5 cm) oder einfach **Kennzeichen** (Bus Nr. 5). Am Schulanfang können die meisten Kinder schon weit zählen, haben aber oft noch keine sichere Vorstellung davon, wie viel eine Zahl ist.
-
-Zentral ist das **strukturierte Erfassen**: Anzahlen bis 4 oder 5 erkennen Kinder auf einen Blick (simultan). Größere Anzahlen werden quasi-simultan erfasst, wenn sie gegliedert sind, z. B. in Fünfer- und Zehnerstrukturen wie am Zwanzigerfeld oder an den Fingern. Zählendes Rechnen soll so früh wie möglich durch strukturierte Vorstellungen ersetzt werden.
-
-### Zählkompetenz
-- Zahlwortreihe aufsagen (vorwärts, rückwärts, ab einer beliebigen Zahl)
-- Eins-zu-eins-Zuordnung: jedes Objekt genau einmal zählen
-- Kardinalprinzip: das letzte Zahlwort nennt die Anzahl
-- In Schritten zählen (2er, 5er, 10er)
-
-> Ziel ist nicht schnelles Zählen, sondern das Sehen von Strukturen: „7 ist 5 und 2“.
+Am Schulanfang können die meisten Kinder schon weit zählen, haben aber oft noch keine sichere Vorstellung davon, wie viel eine Zahl ist.
 
 ### Fünf Teilkompetenzen des Zahlbegriffs
-Der Zahlbegriff ist mehr als Aufsagen der Zahlwortreihe. Kinder brauchen: **Zählen** (Zahlwortreihe, Eins-zu-eins-Zuordnung, Anzahlerfassung), **Ordnen** (Vorgänger, Nachfolger, größer/kleiner), **Kardinalität** (die letzte genannte Zahl gibt die Anzahl an), **Simultanerfassung** (kleine Mengen bis 4 auf einen Blick) und **Teil-Ganzes-Verständnis** (7 besteht aus 3 und 4). Fehlt eines, zeigt sich das später beim Rechnen.
+Der Zahlbegriff ist mehr als Aufsagen der Zahlwortreihe. Kinder brauchen:
+- **Zählen:** Zahlwortreihe aufsagen (vorwärts, rückwärts, ab einer beliebigen Zahl, in Schritten: 2er, 5er, 10er); **Eins-zu-eins-Zuordnung** (jedes Objekt genau einmal zählen)
+- **Ordnen:** Vorgänger, Nachfolger, größer/kleiner
+- **Kardinalität:** Das letzte genannte Zahlwort gibt die Anzahl an.
+- **Simultanerfassung:** kleine Mengen bis 4 auf einen Blick erkennen
+- **Teil-Ganzes-Verständnis:** 7 besteht aus 3 und 4.
+
+Fehlt eines, zeigt sich das später beim Rechnen.
 
 ### Vom Zählen zum Strukturieren
-Kinder, die jede Menge einzeln abzählen, brauchen lange und machen Zählfehler. Strukturierte Darstellungen (Fünferstreifen, Zwanzigerfeld, Würfelbilder) lassen **Mengen auf einen Blick** erfassen: 8 ist „5 und 3“ oder „10 ohne 2“. Das ist die Grundlage für das spätere Rechnen und für das Ablösen vom zählenden Rechnen.
+Zentral ist das **strukturierte Erfassen**. Anzahlen bis 4 oder 5 erkennen Kinder auf einen Blick (simultan). Größere Anzahlen werden quasi-simultan erfasst, wenn sie gegliedert sind – in Fünfer- und Zehnerstrukturen wie am Fünferstreifen, Zwanzigerfeld, in Würfelbildern oder an den Fingern: 8 ist „5 und 3“ oder „10 ohne 2“. Kinder, die jede Menge einzeln abzählen, brauchen lange und machen Zählfehler. Zählendes Rechnen soll deshalb so früh wie möglich durch strukturierte Vorstellungen ersetzt werden – die Grundlage für das spätere Rechnen.
 
 ### Zahlen in der Lebenswelt
-Zahlen haben verschiedene Aspekte: **Kardinalzahl** (3 Äpfel), **Ordinalzahl** (der Dritte im Lauf), **Maßzahl** (3 cm), **Codierung** (Hausnummer, Telefonnummer) und **Rechenzahl**. Kinder sollten möglichst viele dieser Aspekte kennenlernen.
+Zahlen haben für Kinder viele Gesichter: Sie geben eine **Anzahl** an (Kardinalzahl: 5 Äpfel), eine **Reihenfolge** (Ordinalzahl: der 5. in der Schlange), sind **Maßzahlen** (5 cm), **Codierungen** (Bus Nr. 5, Hausnummer, Telefonnummer) oder **Rechenzahlen**. Kinder sollten möglichst viele dieser Aspekte kennenlernen.
 
 ### Zahlen schreiben
 Ziffern werden von oben begonnen und in einem Zug geschrieben. Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt; bei Zahlen wie 12 oder 21 kommt es zu Zahlendrehern. Spiegelschreibung ist in Klasse 1 normal und verwächst sich meist.
+
+> Ziel ist nicht schnelles Zählen, sondern das Sehen von Strukturen: „7 ist 5 und 2“.
 
 ## Typische Fehler
 - Ziffern werden gespiegelt geschrieben (besonders 3, 7, 9) – im ersten Schuljahr normal.

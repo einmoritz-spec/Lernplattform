@@ -8,36 +8,25 @@ bild: sachunterricht/vielfalt.svg
 schlagworte: Vielfalt, Respekt, Toleranz, Vorurteile, Stereotype, Ausgrenzung, Mobbing, Rassismus, Diskriminierung, Zivilcourage, Inklusion, Familienformen, Kulturen, Religionen
 ---
 ## Sachinfo
-Kinder wachsen in einer **vielfältigen Gesellschaft** auf: verschiedene Familienformen, Herkunft, Sprachen, Religionen, Fähigkeiten und Interessen. Ziel ist, Vielfalt als **Normalität und Bereicherung** zu erleben und **Respekt, Toleranz und Solidarität** zu üben.
-
-### Vorurteile und Stereotype
-Vorurteile sind vorschnelle Urteile über Menschen, weil sie zu einer Gruppe gehören („Alle Jungen …“, „Mädchen können nicht …“). Kinder lernen, solche Aussagen zu erkennen und zu hinterfragen.
-
-### Ausgrenzung und Mobbing
-Mobbing ist wiederholtes, absichtliches Schikanieren einer Person durch eine oder mehrere andere. Es braucht ein **klares Vorgehen** der Schule. Kinder lernen: Hinschauen, Hilfe holen, Betroffene unterstützen (**Zivilcourage**). Sachsen-Anhalt nennt auch Rassismus und Antisemitismus als Formen von Diskriminierung.
-
-### Inklusion
-Alle Kinder lernen gemeinsam – mit und ohne Behinderung. Barrieren abbauen ist Aufgabe aller.
-
-> Der Sachunterricht in Sachsen-Anhalt ab 2026 fordert, eigene Vorurteile und Stereotype zu prüfen.
-
 ### Verschieden und gleichberechtigt
-Menschen sind **verschieden**: Aussehen, Sprache, Herkunft, Religion, Familienform, Fähigkeiten, Interessen. **Vielfalt** ist normal und bereichernd. Alle Menschen haben die **gleiche Würde** und Rechte (Grundgesetz Artikel 1 und 3).
+Menschen sind **verschieden**: Aussehen, Sprache, Herkunft, Religion, Familienform, Fähigkeiten, Interessen. Kinder wachsen in einer **vielfältigen Gesellschaft** auf. Ziel ist, Vielfalt als **Normalität und Bereicherung** zu erleben und **Respekt, Toleranz und Solidarität** zu üben. Alle Menschen haben die **gleiche Würde** und die gleichen Rechte (Grundgesetz Artikel 1 und 3).
 
 ### Familienformen und Lebensweisen
 Es gibt viele Familien: Eltern mit Kindern, Alleinerziehende, Patchwork, Regenbogenfamilien, Großeltern, Pflegefamilien. Wichtig ist, dass Kinder **geliebt und geschützt** werden. Kinder lernen, **nicht zu bewerten**.
 
 ### Vorurteile und Stereotype
-**Vorurteile** sind feste Urteile ohne Prüfung. **Stereotype** vereinfachen („Mädchen mögen Rosa“). Kinder lernen, **zu hinterfragen**, Vorurteile zu erkennen, und **Einzelne** nicht pauschal zu beurteilen.
+**Vorurteile** sind vorschnelle, feste Urteile über Menschen ohne Prüfung – nur weil sie zu einer Gruppe gehören („Alle Jungen …“, „Mädchen können nicht …“). **Stereotype** vereinfachen („Mädchen mögen Rosa“). Kinder lernen, solche Aussagen zu erkennen, zu **hinterfragen** und **Einzelne** nicht pauschal zu beurteilen.
 
 ### Ausgrenzung und Mobbing
-**Mobbing** ist wiederholtes, absichtliches Ausgrenzen oder Verletzen. Wichtig: **Hilfe holen**, **Zivilcourage** zeigen, Opfer unterstützen, **Täter** klar stoppen. **Klassenregeln**, Schulsozialarbeit, Gespräch mit Eltern.
+**Mobbing** ist wiederholtes, absichtliches Ausgrenzen, Schikanieren oder Verletzen einer Person durch eine oder mehrere andere. Es braucht ein **klares Vorgehen** der Schule (Klassenregeln, Schulsozialarbeit, Gespräch mit Eltern). Kinder lernen: hinschauen, **Hilfe holen**, Betroffene unterstützen (**Zivilcourage**); Täter werden klar gestoppt. Sachsen-Anhalt nennt auch Rassismus und Antisemitismus als Formen von Diskriminierung.
 
 ### Inklusion
-**Inklusion** heißt: Alle gehören dazu, auch Kinder mit Behinderungen. Unterstützung durch **Barrierefreiheit**, Hilfsmittel, Assistenz. Behinderung ist nicht **Krankheit**; Respekt und Hilfsbereitschaft.
+**Inklusion** heißt: Alle gehören dazu und lernen gemeinsam – mit und ohne Behinderung. Barrieren abbauen ist Aufgabe aller: **Barrierefreiheit**, Hilfsmittel, Assistenz. Behinderung ist keine **Krankheit**; Respekt und Hilfsbereitschaft zählen.
 
 ### Kulturen und Religionen
 Feste und Bräuche in unterschiedlichen Religionen (Weihnachten, Ramadan, Chanukka, Diwali, Neujahr). Respekt und Neugier. Kinder lernen, **Gemeinsames** zu erkennen.
+
+> Der Sachunterricht in Sachsen-Anhalt ab 2026 fordert, eigene Vorurteile und Stereotype zu prüfen.
 
 ## Typische Fehler
 - „Das war doch nur Spaß.“ – Spaß ist es nur, wenn alle lachen.
@@ -64,9 +53,6 @@ Wenn jemand immer wieder geärgert oder ausgeschlossen wird, schau nicht weg. **
 - **Ich-Du-Wir-Plakat.**
 - **Rollenspiele** zu Zivilcourage.
 - **Feste und Bräuche** aus den Familien der Klasse.
-- **Ich-Du-Wir-Plakat.**
-- **Rollenspiele zu Zivilcourage.**
-- **Feste und Bräuche aus den Familien der Klasse.**
 - **Länder-Frühstück** mit Spezialitäten.
 - **Mehrsprachige Begrüßung** im Klassenraum.
 - **Besuch von Menschen mit Behinderung oder Geflüchteten.**
@@ -92,9 +78,7 @@ Wenn jemand immer wieder geärgert oder ausgeschlossen wird, schau nicht weg. **
 - Mobbing: wiederholtes Ärgern und Ausgrenzen
 - Zivilcourage: Mut, anderen zu helfen
 - Vielfalt: Verschiedenheit
-- Vorurteil: Urteil ohne Prüfung
 - Inklusion: Alle gehören dazu
-- Zivilcourage: Mut, einzugreifen
 
 ## Bücher und Medien
 - *Irgendwie Anders* (Kathryn Cave, Chris Riddell)

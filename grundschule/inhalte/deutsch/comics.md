@@ -8,36 +8,24 @@ bild: deutsch/comic.svg
 schlagworte: Comic, Bilderbuch, Panel, Sprechblase, Denkblase, Soundword, Onomatopoesie, Graphic Novel, Manga, Bild-Text-Beziehung, multimodal
 ---
 ## Sachinfo
-Comics und Bilderbücher sind **multimodale** Texte: Bild und Schrift erzählen gemeinsam. Sie sind keineswegs nur „leichte“ Lektüre, sondern verlangen eigene Lesekompetenzen.
+Comics und Bilderbücher sind **multimodale** Texte: **Bild und Text** erzählen gemeinsam und bilden eigene Erzählformen. Sie sind keineswegs nur „leichte“ Lektüre, sondern verlangen eigene Lesekompetenzen: Sie fördern **visuelles Lesen**, Interpretation und Erzählverständnis und sprechen viele Kinder an, auch Leseschwächere. Auch Rollenbilder und Figurendarstellungen lassen sich an Comics gut untersuchen.
 
 ### Comic-Elemente
-- **Panel:** einzelnes Bild; zwischen den Panels liegt die **Lücke** (Rinnstein), die der Leser im Kopf füllt
+- **Panel** (Bildfeld): einzelnes Bild; zwischen den Panels liegt die **Lücke** (Rinnstein), die der Leser im Kopf füllt
 - **Sprechblase**, **Denkblase** (Wolkenform), **Flüsterblase** (gestrichelt), **Schreiblase** (gezackt)
-- **Soundwords** (Onomatopoesie): *WUMM, KRACH, Zisch*
+- **Erzählkasten** (Textkasten, Blocktext)
+- **Soundwords** (Onomatopoesie): *WUMM, KRACH, Zisch, Bumm!, Klirr!*
 - **Speedlines** (Bewegungslinien), Symbole (Glühbirne für Idee)
-- **Erzählkasten** (Blocktext)
-- Leserichtung von links oben nach rechts unten; in **Manga** von rechts nach links
+- **Perspektive** und **Farbe** als Stimmungsträger
+- **Lesen von links nach rechts, oben nach unten** (Manga: von rechts nach links!)
 
 ### Bilderbücher
-Im Bilderbuch können Bild und Text **dasselbe** erzählen, sich **ergänzen** oder sogar **widersprechen** (das Bild zeigt mehr, als der Text sagt). Darüber zu sprechen, schult genaues Hinsehen und Deuten.
-
-### Unterricht
-Comics lesen und ordnen, Sprechblasen ergänzen, Geschichte in Comic umsetzen oder Comic in Text umschreiben (wörtliche Rede!), Darstellung von Figuren reflektieren (z. B. wie Jungen und Mädchen gezeigt werden).
-
-> Gute Einstiege: kurze Comics mit wenig Text, stumme Bilderbücher, Comic-Apps.
-
-### Comics als Literatur
-Comics und Bilderbücher verbinden **Bild und Text** zu eigenen Erzählformen. Sie fördern **visuelles Lesen**, Interpretation und Erzählverständnis und sprechen viele Kinder an, auch Leseschwächere. Auch Rollenbilder und Figurendarstellungen lassen sich an Comics gut untersuchen.
-
-### Comic-Elemente
-- **Panels** (Bildfelder), **Rinnstein** (Zwischenraum), **Sprechblase**, **Denkblase**, **Erzählkasten (Textkasten)**, **Soundwords** (Onomatopoesie: „Bumm!“, „Klirr!“), **Speedlines**, **Perspektive** und **Farbe** als Stimmungsträger.
-- **Lesen von links nach rechts, oben nach unten** (Manga: von rechts nach links!).
-
-### Bilderbücher
-Bilderbücher erzählen durch **Text und Bild**, manchmal auch **nur durch Bilder** (stumme Bilderbücher). Bild und Text können sich ergänzen, widersprechen oder ironisch kommentieren. Das Betrachten fördert **Genauigkeit, Fantasie und Deutung**.
+Bilderbücher erzählen durch **Text und Bild**, manchmal auch **nur durch Bilder** (stumme Bilderbücher). Bild und Text können **dasselbe** erzählen, sich **ergänzen**, sich **widersprechen** (das Bild zeigt mehr, als der Text sagt) oder ironisch kommentieren. Darüber zu sprechen, schult **genaues Hinsehen, Fantasie und Deutung**.
 
 ### Im Unterricht
-Comics lesen, Sprechblasen ergänzen, Comics selbst zeichnen (Storyboard), Comic → Text und Text → Comic, **Medienvergleich** (Buch/Film/Comic), **Rollenbilder reflektieren** („Wer ist stark? Wer rettet wen?“).
+Comics lesen und ordnen, Sprechblasen ergänzen, Comics selbst zeichnen (Storyboard), Geschichte in Comic umsetzen oder Comic in Text umschreiben (wörtliche Rede!), **Medienvergleich** (Buch/Film/Comic), **Rollenbilder reflektieren**: Wie werden Jungen und Mädchen gezeigt? „Wer ist stark? Wer rettet wen?“
+
+> Gute Einstiege: kurze Comics mit wenig Text, stumme Bilderbücher, Comic-Apps.
 
 ## Typische Fehler
 - Panels werden in falscher Reihenfolge gelesen.
@@ -63,12 +51,9 @@ Was eine Figur sagt, steht in der **Sprechblase**. Was sie denkt, steht in der *
 - ★★★ Wie werden Mädchen und Jungen in deinem Lieblingscomic dargestellt? Sammle Beispiele. => individuell
 
 ## Unterrichtsideen
-- **Comic-Werkstatt** mit Vorlagen und Sprechblasen-Stickern.
-- **Stumme Bilderbücher** gemeinsam erzählen.
-- **Comic-Ausstellung** in der Schule.
 - **Comic-Werkstatt mit Vorlagen und Sprechblasen-Stempeln:** Eigene Comics zeichnen.
 - **Stumme Bilderbücher gemeinsam erzählen:** Bilder lesen, Geschichten erfinden.
-- **Comic-Ausstellung in der Schule.**
+- **Comic-Ausstellung** in der Schule.
 - **Comic-Tagebuch:** Einen Tag in vier Panels.
 - **Mangaseite lesen:** Leserichtung erkunden, Unterschiede zu westlichen Comics.
 - **Figuren-Analyse:** Wie sehen Mädchen und Jungen im Comic aus? Was machen sie?
@@ -89,13 +74,10 @@ Was eine Figur sagt, steht in der **Sprechblase**. Was sie denkt, steht in der *
 - **Hinweis:** Comics sind kein „Leseersatz“, sondern ein eigenes Lesemedium.
 
 ## Wortschatz
-- Panel: einzelnes Comicbild
-- Sprechblase: zeigt, was jemand sagt
-- Soundword: Wort für ein Geräusch
-- Bilderbuch: Buch, in dem Bilder mit erzählen
 - Panel: Einzelnes Bild im Comic
 - Sprechblase: Blase mit gesprochenem Text
 - Soundword: Lautmalendes Wort (Peng!)
+- Bilderbuch: Buch, in dem Bilder mit erzählen
 - Storyboard: Skizzenfolge einer Geschichte
 
 ## Bücher und Medien

@@ -8,27 +8,22 @@ bild: mathe/wuerfelnetz.svg
 schlagworte: Würfelnetz, Quadernetz, falten, aufklappen, 11 Würfelnetze, gegenüberliegende Flächen
 ---
 ## Sachinfo
-Klappt man einen Würfel an einigen Kanten auf und legt ihn flach hin, entsteht ein **Netz**. Ein Würfelnetz besteht aus **6 Quadraten**. Es gibt genau **11 verschiedene Würfelnetze** (Drehungen und Spiegelungen nicht mitgezählt).
-
-### Netze prüfen
-Kinder sollen gedanklich falten: Welche Flächen liegen sich gegenüber? Bei einem Würfelnetz liegen Flächen gegenüber, die in einer Reihe durch genau eine Fläche getrennt sind. Beim **Spielwürfel** ergeben gegenüberliegende Augenzahlen immer **7**.
-
-### Quader
-Ein Quadernetz besteht aus 3 Paaren gleicher Rechtecke.
-
-> Fünf Quadrate in einer Reihe oder ein 2×2-Block (4 Quadrate im Quadrat) können nie Teil eines Würfelnetzes sein.
-
 ### Von der Fläche zum Körper
-Ein **Netz** ist die auseinandergeklappte Oberfläche eines Körpers. Faltet man es richtig, entsteht der Körper. Netze verbinden **Fläche und Raum**: Kinder erkennen, dass ein Körper aus Flächen besteht und wie sie zusammenhängen.
+Klappt man einen Körper an einigen Kanten auf und legt ihn flach hin, entsteht ein **Netz** – die auseinandergeklappte Oberfläche des Körpers. Faltet man es richtig, entsteht wieder der Körper. Netze verbinden **Fläche und Raum**: Kinder erkennen, dass ein Körper aus Flächen besteht und wie sie zusammenhängen.
 
 ### Würfelnetze
-Es gibt genau **11 verschiedene Würfelnetze** (aus 6 Quadraten). Nicht jede Anordnung funktioniert: Vier Quadrate in einer Reihe plus je eines oben und unten ist ein Netz; vier Quadrate in einer 2×2-Anordnung nicht. Beim Prüfen hilft die Frage: Welche Flächen liegen **gegenüber**?
+Ein Würfelnetz besteht aus **6 Quadraten**. Es gibt genau **11 verschiedene Würfelnetze** (Drehungen und Spiegelungen nicht mitgezählt). Nicht jede Anordnung funktioniert: Vier Quadrate in einer Reihe plus je eines oben und unten ist ein Netz; vier Quadrate in einer 2×2-Anordnung nicht.
+
+Beim Prüfen falten Kinder gedanklich: Welche Flächen liegen sich **gegenüber**? Im Würfelnetz liegen Flächen gegenüber, die in einer Reihe durch genau eine Fläche getrennt sind. Beim **Spielwürfel** ergeben gegenüberliegende Augenzahlen immer **7**.
 
 ### Quader und andere Körper
+
 Quadernetze haben Rechtecke in drei Paaren. Weitere Netze: Pyramide, Prisma, Zylinder (Rechteck und zwei Kreise). Kinder können Netze **ausprobieren**, **vorhersagen** und **begründen**.
 
 ### Netze in der Praxis
 Verpackungen werden als Netze gestanzt und zusammengeklebt. Wer Schachteln aufschneidet, sieht, wie ein Netz entsteht. Das ist ein praxisnaher Anlass zum Experimentieren.
+
+> Fünf Quadrate in einer Reihe oder ein 2×2-Block (4 Quadrate im Quadrat) können nie Teil eines Würfelnetzes sein.
 
 ## Typische Fehler
 - Netze mit 4 Quadraten im Block werden für Würfelnetze gehalten.
@@ -55,12 +50,9 @@ Es gibt **11** verschiedene Würfelnetze. Findest du sie alle?
 - ★★★ Zeichne das Netz eines Quaders 4 cm × 2 cm × 1 cm. => 2 Rechtecke 4×2, 2 Rechtecke 4×1, 2 Rechtecke 2×1
 
 ## Unterrichtsideen
-- **Netz-Werkstatt:** Polydron- oder Klickquadrate zusammenstecken und falten.
-- **Verpackungen aufschneiden** und Netze vergleichen.
-- **Galerie der 11:** Klasse sammelt alle Netze auf einem Plakat.
-- **Netz-Werkstatt:** Würfelnetze ausschneiden, falten, prüfen, welche Formen funktionieren.
+- **Netz-Werkstatt:** Polydron- oder Klickquadrate zusammenstecken und falten. Würfelnetze ausschneiden, falten, prüfen, welche Formen funktionieren.
 - **Verpackungen aufschneiden:** Schachteln zerlegen und Netze vergleichen.
-- **Galerie der 11:** Alle Würfelnetze sammeln und an die Wand hängen.
+- **Galerie der 11:** Die Klasse sammelt alle Würfelnetze auf einem Plakat an der Wand.
 - **Netze entwerfen:** Eigene Körper (Haus, Zelt) mit Netzen konstruieren.
 - **Geschenkschachteln bauen:** Aus Karton Verpackungen entwerfen und gestalten.
 - **Netz-Detektive:** Fehlerhafte Netze erkennen und korrigieren.
@@ -81,12 +73,9 @@ Es gibt **11** verschiedene Würfelnetze. Findest du sie alle?
 - **Hinweis:** Vorstellungskraft wächst durch Probieren; Fehlversuche gehören dazu.
 
 ## Wortschatz
-- Netz: aufgeklappter Körper
-- gegenüberliegend: Flächen, die sich nicht berühren
-- falten: entlang einer Linie knicken
 - Netz: Aufgeklappte Oberfläche eines Körpers
 - gegenüberliegend: Flächen, die sich nicht berühren
-- falten: Papier an Kanten knicken
+- falten: entlang einer Linie knicken
 - Klebelasche: Streifen zum Zusammenkleben
 
 ## Bücher und Medien

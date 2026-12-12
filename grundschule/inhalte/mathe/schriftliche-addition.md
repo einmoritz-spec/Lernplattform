@@ -9,33 +9,26 @@ werkzeug: rechnen:schriftlich-plus
 schlagworte: schriftlich addieren, Übertrag, stellengerecht, Überschlag, Summand, Summe
 ---
 ## Sachinfo
-Beim schriftlichen Addieren schreibt man die Zahlen **stellengerecht untereinander** (Einer unter Einer) und addiert von rechts nach links stellenweise. Ergibt eine Stelle 10 oder mehr, wird der Zehner als **Übertrag** in die nächste Spalte geschrieben.
+### Vom Material zum Verfahren
+Die schriftliche Addition entwickelt sich aus dem Rechnen mit **Material** (Stellenwerttafel, Dienes): Einer, Zehner und Hunderter werden **stellenweise** addiert; ergibt eine Stelle mehr als 9, wird **gebündelt** (10 Einer = 1 Zehner) und der **Übertrag** in die nächste Stelle notiert. Der Übertrag ist also ein gebündelter Zehner – Kinder, die das am Material gesehen haben, verstehen ihn.
 
 ### Ablauf (Beispiel 457 + 368)
+Zahlen **stellengerecht** untereinander schreiben (Einer unter Einer), Rechenzeichen links, Strich darunter. Von rechts beginnen, jede Spalte addieren, Übertrag klein notieren:
 1. Einer: 7 + 8 = 15, schreibe 5, Übertrag 1
 2. Zehner: 5 + 6 + 1 = 12, schreibe 2, Übertrag 1
 3. Hunderter: 4 + 3 + 1 = 8
 4. Ergebnis 825
 
-### Verständnis vor Technik
-Das Verfahren sollte am **Material** (Stellenwerttafel, Dienes) begründet werden: Der Übertrag ist ein gebündelter Zehner. Vor dem Rechnen wird ein **Überschlag** gemacht (460 + 370 ≈ 830), danach wird das Ergebnis geprüft.
-
-> In Sachsen-Anhalt werden bis zu drei Summanden schriftlich addiert.
-
-### Vom Material zum Verfahren
-Die schriftliche Addition entwickelt sich aus dem Rechnen mit Material: Einer, Zehner und Hunderter werden **stellenweise** addiert; wenn eine Stelle mehr als 9 ergibt, wird **gebündelt** (10 Einer = 1 Zehner) und der **Übertrag** in die nächste Stelle notiert. Kinder, die das am Material gesehen haben, verstehen den Übertrag.
-
-### Ablauf
-Zahlen **stellengerecht** untereinander schreiben (Einer unter Einer), von rechts beginnen, jede Spalte addieren, Übertrag klein notieren, Ergebnis unten eintragen. Wichtig: Strich unter die Zahlen, Rechenzeichen links.
-
 ### Überschlag und Probe
-Vor dem Rechnen wird das Ergebnis **überschlagen** (457 + 368 ≈ 500 + 400 = 900). Nach dem Rechnen kann man mit der **Umkehraufgabe** prüfen (Subtraktion) oder die Reihenfolge der Summanden tauschen.
+Vor dem Rechnen wird das Ergebnis **überschlagen** (457 + 368 ≈ 460 + 370 = 830). Nach dem Rechnen wird geprüft: mit der **Umkehraufgabe** (Subtraktion) oder durch Tauschen der Summanden.
 
 ### Häufige Fehlerquellen
 - Ziffern nicht stellengerecht untereinander
 - Übertrag vergessen oder in die falsche Spalte geschrieben
 - Bei Zahlen mit Null (305 + 98) verrutscht die Spaltenordnung
 - Fehler bei Einspluseins-Aufgaben (unsichere Basis)
+
+> In Sachsen-Anhalt werden bis zu drei Summanden schriftlich addiert.
 
 ## Typische Fehler
 - Zahlen nicht stellengerecht notiert (besonders bei unterschiedlich langen Zahlen).
@@ -64,14 +57,13 @@ Fang **rechts** an. Ist das Ergebnis 10 oder mehr, schreibst du die **kleine 1**
 
 ## Unterrichtsideen
 - **Vom Material zur Notation:** Rechnung zuerst an der Stellenwerttafel mit Plättchen legen und den Übertrag als Bündeln erleben.
-- **Fehlerdetektive:** Falsch gelöste Aufgaben untersuchen.
 - **Ziffernkarten-Knobelei:** Mit sechs Karten möglichst große, kleine oder runde Summen bilden.
 - **Mit Geld rechnen:** Scheine und Münzen im Stellenwertspiel – Bündeln und Tauschen sichtbar machen.
 - **Stellenwerttafel mit Material:** Dienes-Material und Plättchen auf der Tafel zusammenschieben.
 - **Rechengeschichten:** Aus Alltagssituationen (Einkauf, Reisewege) Aufgaben bilden.
 - **Karten mit Spalten:** Spaltenfarben (Einer blau, Zehner rot, Hunderter grün) anwenden.
 - **Zahlenzauber:** Ziffernkarten mischen, größte Summe bilden.
-- **Fehler-Werkstatt:** Falsch gerechnete Aufgaben von „Rechenroboter Rudi“ korrigieren.
+- **Fehler-Werkstatt / Fehlerdetektive:** Falsch gerechnete Aufgaben (z. B. von „Rechenroboter Rudi“) untersuchen und korrigieren.
 - **Plakat „So geht’s“:** Schritt für Schritt mit Beispiel gestalten.
 
 ## Spiele und Methoden
@@ -90,10 +82,9 @@ Fang **rechts** an. Ist das Ergebnis 10 oder mehr, schreibst du die **kleine 1**
 ## Wortschatz
 - Summand: Zahl, die addiert wird
 - Summe: Ergebnis der Addition
-- Übertrag: gebündelter Zehner, der in die nächste Spalte wandert
+- Übertrag: Zehner, die in die nächste Stelle weitergegeben werden
 - Überschlag: grobe Rechnung mit gerundeten Zahlen
 - stellengerecht: Einer unter Einer, Zehner unter Zehner
-- Übertrag: Zehner, die in die nächste Stelle weitergegeben werden
 - Probe: Kontrolle mit der Umkehraufgabe
 - Spalte: Stelle in der schriftlichen Rechnung
 

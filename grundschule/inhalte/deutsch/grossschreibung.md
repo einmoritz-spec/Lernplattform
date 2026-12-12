@@ -15,24 +15,17 @@ Im Deutschen werden großgeschrieben:
 - die **Höflichkeitsanrede** *Sie, Ihnen*
 
 ### Nomen erkennen
-Die **Artikelprobe** (der, die, das, ein, eine) hilft bei konkreten Dingen. Aber auch Gefühle und Ideen sind Nomen (*die Freude, die Angst*). Sicherer ist die **Erweiterungsprobe**: Lässt sich ein Adjektiv davorsetzen, das sich anpasst? (*die große Freude*). Der Kern einer **Nominalgruppe** wird großgeschrieben.
+Nomen werden großgeschrieben. Man erkennt sie am **Artikel** (**Artikelprobe**: der, die, das, ein, eine), an der **Mehrzahlbildung** (Tisch – Tische) und an der Frage **„Kann man es sehen, anfassen oder fühlen?“** – aber Vorsicht: Auch Gefühle und Ideen (**Abstrakta**: Freude, Angst, Mut, Zeit) sind Nomen, obwohl man sie nicht anfassen kann.
 
-### Nominalisierung (Klasse 3/4)
-Verben und Adjektive werden zu Nomen, wenn ein Begleiter davorsteht: *das Laufen, beim Spielen, etwas Schönes, viel Gutes*.
-
-> Großschreibung ist eine Besonderheit des Deutschen – andere Sprachen schreiben Nomen klein.
-
-### Nomen erkennen
-Nomen werden großgeschrieben. Man erkennt sie am **Artikel** (der, die, das, ein), an der **Mehrzahlbildung** (Tisch – Tische) und an der Frage **„Kann man es sehen, anfassen oder fühlen?“** – aber Vorsicht: Auch **Abstrakta** (Freude, Mut, Zeit) sind Nomen, obwohl man sie nicht anfassen kann.
+Sicherer ist die **Erweiterungsprobe**: Lässt sich ein Adjektiv davorsetzen, das sich anpasst? (*die große Freude*). Der Kern einer **Nominalgruppe** wird großgeschrieben.
 
 ### Wortarten unterscheiden
-Nur Nomen schreibt man groß. Verben (laufen) und Adjektive (schön) bleiben klein. Wenn ein Verb oder Adjektiv als **Nomen gebraucht** wird (das Laufen, das Schöne), schreibt man es groß: **Nominalisierung**. Erkennungszeichen: Artikel, Präposition + Artikel (beim Laufen), Mengenwörter (viel, etwas, nichts, alles).
-
-### Satzanfänge und Namen
-Das erste Wort im Satz und **Namen** schreibt man groß. Höflichkeitsform **Sie** ebenfalls. Das **ß/ss** und die **Satzzeichen** werden getrennt geübt.
+Nur Nomen schreibt man groß. Verben (laufen) und Adjektive (schön) bleiben klein. Wenn ein Verb oder Adjektiv als **Nomen gebraucht** wird, schreibt man es groß: **Nominalisierung** (Klasse 3/4) – *das Laufen, beim Spielen, das Schöne, etwas Schönes, viel Gutes*. Erkennungszeichen: Artikel, Präposition + Artikel (*beim* Laufen), Mengenwörter (viel, etwas, nichts, alles).
 
 ### Gedankenstützen
-Artikelprobe: Man kann **einen Artikel davorsetzen** (Der Hund). Mehrzahlprobe. Fragen: Wer oder was? Hilfreich sind **Großschreib-Ampel**, Wortarten-Symbole und **Nomen-Detektive**.
+Fragen: Wer oder was? Hilfreich sind **Großschreib-Ampel**, Wortarten-Symbole und **Nomen-Detektive**.
+
+> Großschreibung ist eine Besonderheit des Deutschen – andere Sprachen schreiben Nomen klein.
 
 ## Typische Fehler
 - Abstrakte Nomen klein (*die angst*).
@@ -59,10 +52,7 @@ Auch Gefühle sind Nomen: **die Freude**, **die Wut**, **die Angst**.
 - ★★★ Finde 5 Nominalisierungen in einem Lesetext. => individuell
 
 ## Unterrichtsideen
-- **Nomen-Detektive:** Nomen im Klassenraum mit Artikelkarten beschriften.
-- **Großschreib-Ampel:** grün = groß, rot = klein.
-- **Nomen-Bingo.**
-- **Nomen-Detektive:** Im Text alle Nomen suchen und markieren.
+- **Nomen-Detektive:** Nomen im Klassenraum mit Artikelkarten beschriften. Im Text alle Nomen suchen und markieren.
 - **Großschreib-Ampel:** Rot für Nomen (groß), grün für andere (klein).
 - **Nomen-Bingo:** Bilder und Wörter, Nomen werden erkannt.
 - **Wortarten-Symbole:** Nomen = Dreieck, Verb = Kreis, Adjektiv = Quadrat.
@@ -85,13 +75,10 @@ Auch Gefühle sind Nomen: **die Freude**, **die Wut**, **die Angst**.
 - **Hinweis:** „Nomen sind Dinge“ greift zu kurz – Abstrakta ausdrücklich behandeln.
 
 ## Wortschatz
-- Nomen: Namenwort, Hauptwort
+- Nomen: Wort für Lebewesen, Dinge, Gedanken und Gefühle
 - Artikel: Begleiter (der, die, das, ein, eine)
 - Nominalgruppe: Nomen mit Begleitern
 - Nominalisierung: Verb oder Adjektiv als Nomen
-- Nomen: Wort für Lebewesen, Dinge, Gedanken und Gefühle
-- Artikel: Begleiter des Nomens
-- Nominalisierung: Verb/Adjektiv wird zum Nomen
 - Abstraktum: Nomen für Unsichtbares (Freude, Zeit)
 
 ## Bücher und Medien

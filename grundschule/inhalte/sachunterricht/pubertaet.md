@@ -8,34 +8,13 @@ bild: sachunterricht/entwicklung.svg
 schlagworte: Pubertät, Entwicklung, Wachstum, Baby, Kind, Jugendlicher, Erwachsener, Körper verändert sich, Gefühle, Hygiene, Körperbilder, Rollenbilder, Sexualerziehung, Fortpflanzung
 ---
 ## Sachinfo
-Der Mensch entwickelt sich vom **Baby** über das **Kind** zum **Jugendlichen** und **Erwachsenen**. Die **Pubertät** beginnt meist zwischen 9 und 14 Jahren – bei jedem zu einer anderen Zeit. Hormone sorgen für Veränderungen:
-
-### Körperlich
-- Wachstumsschub
-- Haare unter den Achseln und im Intimbereich
-- mehr Schweiß und Hautfett, manchmal Pickel
-- Mädchen: Brust wächst, die **Regelblutung (Menstruation)** setzt ein
-- Jungen: Stimmbruch, Bartwuchs, erster Samenerguss
-
-### Seelisch
-Stimmungsschwankungen, neue Interessen, Wunsch nach mehr Selbstständigkeit, Unsicherheit. Das ist normal.
-
-### Hygiene
-Täglich waschen, Deo, frische Kleidung, Haare waschen.
-
-### Fortpflanzung (sachlich, altersgemäß)
-Ein Baby entsteht, wenn sich eine **Eizelle** der Frau und eine **Samenzelle** des Mannes verbinden. Es wächst etwa neun Monate in der Gebärmutter.
-
-### Körperbilder und Rollenbilder
-Bilder in Medien sind oft bearbeitet. Körper sind verschieden – und alle sind in Ordnung. Auch Vorstellungen davon, was „typisch Junge“ oder „typisch Mädchen“ sei, können hinterfragt werden.
-
-> Sexualerziehung ist in allen drei Ländern Aufgabe der Schule; Eltern werden vorher informiert. Fragen der Kinder werden sachlich und mit richtigen Begriffen beantwortet.
-
 ### Veränderungen verstehen
-Die **Pubertät** beginnt bei Mädchen meist zwischen **8 und 13**, bei Jungen zwischen **9 und 14 Jahren**. Sie bedeutet **Wachstumsschub, körperliche Reife und seelische Veränderungen**. **Hormone** steuern diese Entwicklung. Jeder Körper entwickelt sich **in eigenem Tempo**: früh oder spät ist normal.
+Der Mensch entwickelt sich vom **Baby** über das **Kind** zum **Jugendlichen** und **Erwachsenen**. Die **Pubertät** beginnt bei Mädchen meist zwischen **8 und 13**, bei Jungen zwischen **9 und 14 Jahren**. Sie bedeutet **Wachstumsschub, körperliche Reife und seelische Veränderungen**, gesteuert von **Hormonen**. Jeder Körper entwickelt sich **in eigenem Tempo**: früh oder spät ist normal.
 
 ### Körperliche Veränderungen
-Mädchen: Brustentwicklung, Schambehaarung, Hüften, erste Regelblutung (**Menstruation**). Jungen: **Stimmbruch**, Körperbehaarung, Bartwuchs, erster Samenerguss. Bei beiden: **Schweißgeruch**, **Pickel**, Wachstum.
+- **Bei beiden:** Wachstum, Haare unter den Achseln und im Intimbereich, mehr Schweiß und Hautfett, manchmal Pickel
+- **Mädchen:** Brust wächst, Hüften werden breiter, die **Regelblutung (Menstruation)** setzt ein
+- **Jungen:** **Stimmbruch**, Körperbehaarung, Bartwuchs, erster Samenerguss
 
 ### Seelische Veränderungen
 Stimmungsschwankungen, neue Interessen, Wunsch nach Unabhängigkeit, erste Verliebtheit, Unsicherheit über das eigene Aussehen. Das ist **normal**. **Vertrauen** und Gespräche helfen.
@@ -44,10 +23,12 @@ Stimmungsschwankungen, neue Interessen, Wunsch nach Unabhängigkeit, erste Verli
 Täglich waschen, Haare pflegen, Kleidung wechseln, Deo (altersgemäß), **Zähneputzen**. Mädchen lernen mit **Binden/Tampons** umzugehen; Jungen mit Körperpflege.
 
 ### Fortpflanzung (sachlich, altersgemäß)
-Eizelle und Spermium verschmelzen (Befruchtung), das Baby wächst in der **Gebärmutter** etwa **neun Monate**. Informationen sachlich und **ohne Wertung**; Fragen der Kinder ernst nehmen. Respekt vor **unterschiedlichen Lebensweisen** und Familien.
+Ein Baby entsteht, wenn sich eine **Eizelle** der Frau und eine **Samenzelle** (Spermium) des Mannes verbinden (**Befruchtung**). Es wächst etwa **neun Monate** in der **Gebärmutter**. Informationen sachlich und **ohne Wertung** geben, Fragen der Kinder ernst nehmen. Respekt vor **unterschiedlichen Lebensweisen** und Familien.
 
 ### Körperbilder und Rollenbilder
-Medien zeigen oft **unrealistische Körper**. Kinder lernen, dass **Vielfalt** normal ist und dass **Aussehen nicht den Wert** eines Menschen bestimmt. Rollenbilder („Jungs sind stark, Mädchen sind brav“) werden hinterfragt.
+Bilder in Medien sind oft bearbeitet und zeigen **unrealistische Körper**. Kinder lernen: Körper sind verschieden – und alle sind in Ordnung; **Aussehen bestimmt nicht den Wert** eines Menschen. Auch Rollenbilder, was „typisch Junge“ oder „typisch Mädchen“ sei („Jungs sind stark, Mädchen sind brav“), werden hinterfragt.
+
+> Sexualerziehung ist in allen drei Ländern Aufgabe der Schule; Eltern werden vorher informiert. Fragen der Kinder werden sachlich und mit richtigen Begriffen beantwortet.
 
 ## Typische Fehler
 - Kinder vergleichen sich und glauben, mit ihnen stimme etwas nicht.
@@ -71,11 +52,8 @@ Auch deine **Gefühle** können sich ändern. Mal bist du fröhlich, mal genervt
 - ★★★ Sammelt: Was gilt als „typisch Junge“, „typisch Mädchen“? Stimmt das immer? => Diskussion
 
 ## Unterrichtsideen
-- **Fragenkasten** für anonyme Fragen.
-- **Babyfotos** raten und Entwicklungsstufen besprechen.
-- **Externe Fachkräfte** (z. B. Beratungsstellen) einladen.
 - **Fragenkasten für anonyme Fragen:** Kinder stellen Fragen schriftlich.
-- **Babyfotos raten und Entwicklungsstufen besprechen.**
+- **Babyfotos** raten und Entwicklungsstufen besprechen.
 - **Externe Fachkräfte (z. B. Beratungsstellen) einladen:** Pro Familia, Gesundheitsamt, Schulärztin.
 - **Mädchen- und Jungengruppen:** Falls sinnvoll, mit Wahlmöglichkeit.
 - **Körpervielfalt:** Bilder zeigen verschiedene Körper, Hautfarben, Größen.
@@ -100,11 +78,7 @@ Auch deine **Gefühle** können sich ändern. Mal bist du fröhlich, mal genervt
 - Pubertät: Zeit, in der Kinder zu Erwachsenen werden
 - Hormone: Botenstoffe im Körper
 - Menstruation: monatliche Regelblutung
-- Stimmbruch: Stimme wird tiefer
-- Hormone: Botenstoffe im Körper
-- Menstruation: Regelblutung
 - Stimmbruch: Stimmveränderung bei Jungen
-- Pubertät: Zeit der körperlichen Reife
 
 ## Bücher und Medien
 - BZgA / BIÖG: Materialien zur Sexualerziehung in der Grundschule

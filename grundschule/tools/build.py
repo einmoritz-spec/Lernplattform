@@ -129,6 +129,32 @@ def liste(v):
     return [x.strip() for x in v.split(",") if x.strip()] if v else []
 
 
+def _schluessel(text):
+    """Vergleichsschlüssel: fetter Titel bzw. Text vor dem Doppelpunkt, ohne Satzzeichen."""
+    m = re.match(r"\*\*(.+?)\*\*", text)
+    k = m.group(1) if m else re.split(r"[:=]", text)[0]
+    return re.sub(r"[^a-zäöüß0-9 -]", "", k.lower()).strip()
+
+
+def pruefe_doppelt(pfad, titel, inhalt):
+    """Verhindert doppelte Inhalte: gleiche Zwischenüberschriften, gleiche Listenpunkte
+    und gleiche Absätze innerhalb eines Abschnitts. Neue Inhalte immer einarbeiten, nie anhängen."""
+    if titel.lower() == "aufgaben":
+        return
+    gesehen = {}
+    for art, muster in (("Zwischenüberschrift", r"^### (.+)$"), ("Punkt", r"^- (.+)$")):
+        for z in re.findall(muster, inhalt, flags=re.M):
+            k = (art, _schluessel(z))
+            if not k[1]:
+                continue
+            if k in gesehen:
+                FEHLER.append(f"{pfad.name} / {titel}: {art} doppelt – „{z.strip()[:50]}“")
+            gesehen[k] = True
+    absaetze = [a.strip() for a in re.split(r"\n\s*\n", inhalt) if a.strip() and not a.strip().startswith(("-", "#", "|", ">"))]
+    for a in {x for x in absaetze if absaetze.count(x) > 1}:
+        FEHLER.append(f"{pfad.name} / {titel}: Absatz doppelt – „{a[:50]}“")
+
+
 def baue_thema(pfad, fach):
     src = pfad.read_text(encoding="utf-8")
     kopf, rumpf = frontmatter(src, pfad)
@@ -146,6 +172,7 @@ def baue_thema(pfad, fach):
         key = TITEL_ZU_KEY.get(titel_roh.lower())
         if not key:
             FEHLER.append(f"{pfad.name}: unbekannter Abschnitt „{titel_roh}“"); continue
+        pruefe_doppelt(pfad, titel_roh, inhalt)
         volltext.append(plain(inhalt))
         if key == "aufgaben":
             for z in inhalt.split("\n"):

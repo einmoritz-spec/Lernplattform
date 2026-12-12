@@ -8,28 +8,23 @@ bild: mathe/figuren.svg
 schlagworte: Dreieck, Viereck, Rechteck, Quadrat, Kreis, Ecke, Seite, Formen, Tangram, legen, falten
 ---
 ## Sachinfo
-Ebene Figuren sind flache Formen. Kinder lernen, sie zu **erkennen, zu benennen, zu sortieren** und ihre **Eigenschaften** zu beschreiben (Anzahl der Ecken und Seiten, gleich lange Seiten, rechte Winkel).
-
-### Die Grundformen
-- **Dreieck:** 3 Ecken, 3 Seiten
-- **Viereck:** 4 Ecken, 4 Seiten; Sonderfälle **Rechteck** (4 rechte Winkel) und **Quadrat** (4 rechte Winkel und 4 gleich lange Seiten)
-- **Kreis:** keine Ecken, eine gebogene Linie; jeder Punkt am Rand ist gleich weit vom Mittelpunkt entfernt
-
-Wichtig ist, Figuren auch in **ungewohnter Lage** zu erkennen: Ein auf der Spitze stehendes Quadrat ist kein „Raute-Quadrat“, sondern immer noch ein Quadrat. Und: **Jedes Quadrat ist ein Rechteck** – nicht umgekehrt.
-
-> Figuren und Körper auseinanderhalten: Der Würfel ist ein Körper, seine Seitenflächen sind Quadrate.
-
 ### Eigenschaften statt Namen
-Kinder lernen ebene Figuren über **Eigenschaften** kennen: Zahl der Ecken und Seiten, gerade oder krumme Linien, gleiche Seitenlängen, rechte Winkel, parallele Seiten. Wer nur Namen lernt, erkennt Figuren in ungewohnter Lage (gedrehtes Quadrat, schiefes Dreieck) oft nicht.
+Ebene Figuren sind flache Formen. Kinder lernen, sie zu **erkennen, zu benennen, zu sortieren** und über ihre **Eigenschaften** zu beschreiben: Zahl der Ecken und Seiten, gerade oder krumme Linien, gleiche Seitenlängen, rechte Winkel, parallele Seiten. Wer nur Namen lernt, erkennt Figuren in ungewohnter Lage (gedrehtes Quadrat, schiefes Dreieck) oft nicht.
 
 ### Dreiecke, Vierecke, Kreis
-Dreiecke haben 3 Ecken und 3 Seiten. **Vierecke** haben 4 Ecken: Quadrat, Rechteck, Raute, Parallelogramm, Trapez, Drachen. Das **Quadrat** ist ein Spezialfall des Rechtecks. Der **Kreis** hat keine Ecken und besteht aus Punkten mit gleichem Abstand zum Mittelpunkt.
+- **Dreieck:** 3 Ecken, 3 Seiten
+- **Viereck:** 4 Ecken, 4 Seiten – Quadrat, Rechteck, Raute, Parallelogramm, Trapez, Drachen. **Rechteck:** 4 rechte Winkel; **Quadrat:** 4 rechte Winkel und 4 gleich lange Seiten
+- **Kreis:** keine Ecken, eine gebogene Linie; jeder Punkt am Rand ist gleich weit vom Mittelpunkt entfernt
+
+**Jedes Quadrat ist ein Rechteck** – nicht umgekehrt. Ein auf der Spitze stehendes Quadrat ist kein „Raute-Quadrat“, sondern immer noch ein Quadrat.
 
 ### Handelnd entdecken
 Figuren legen (Tangram), auf dem **Geobrett** spannen, mit Streichhölzern bauen, falten, ausschneiden und zerlegen. Dabei entdecken Kinder: Zwei Dreiecke ergeben ein Viereck, ein Rechteck lässt sich in zwei Dreiecke zerlegen.
 
 ### Erste Begriffe
 Ecke, Seite, Winkel (rechter Winkel), parallel, senkrecht, Umfang, Fläche. Fachbegriffe werden durch **Gebrauch** gelernt, nicht durch Auswendiglernen.
+
+> Figuren und Körper auseinanderhalten: Der Würfel ist ein Körper, seine Seitenflächen sind Quadrate.
 
 ## Typische Fehler
 - Ein gedrehtes Quadrat wird nicht als Quadrat erkannt.
@@ -57,13 +52,11 @@ Ein **Quadrat** hat 4 gleich lange Seiten – auch wenn es auf der Spitze steht.
 - ★★★ Lege mit 12 Streichhölzern ein Viereck, ein Dreieck und ein Sechseck. => z. B. 3·4, 4·3, 6·2
 
 ## Unterrichtsideen
-- **Formen-Fotosafari** im Schulhaus.
+- **Formen-Fotosafari:** Im Schulgelände Formen fotografieren und ordnen.
 - **Fühlsäckchen:** Formen ertasten und beschreiben.
 - **Tangram** und Legeplättchen: Figuren nach Vorlage legen.
-- **Geobrett:** Mit Gummis Figuren spannen.
-- **Formen-Fotosafari:** Im Schulgelände Formen fotografieren und ordnen.
-- **Tangram-Werkstatt:** Figuren nachlegen und eigene Bilder entwerfen.
 - **Geobrett-Bilder:** Figuren spannen, abzeichnen und beschreiben.
+- **Tangram-Werkstatt:** Figuren nachlegen und eigene Bilder entwerfen.
 - **Formen-Steckbriefe:** Jede Form bekommt einen Steckbrief mit Eigenschaften.
 - **Formen-Collage:** Bilder (Haus, Stadt, Tier) nur aus Formen kleben.
 - **Falten und Schneiden:** Aus Papier Dreiecke, Rechtecke und Quadrate falten und die Eigenschaften prüfen.

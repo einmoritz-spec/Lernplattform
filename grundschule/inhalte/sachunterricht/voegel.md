@@ -8,7 +8,7 @@ bild: sachunterricht/vogel.svg
 schlagworte: Vögel, Federn, Schnabel, Nest, Ei, Amsel, Meise, Spatz, Rotkehlchen, Buntspecht, Zugvögel, Standvögel, Vogelschutz, Nistkasten, Vogelzug
 ---
 ## Sachinfo
-Vögel sind **gleichwarme Wirbeltiere** mit **Federn**, **Schnabel** und **Flügeln**. Sie legen **Eier** mit harter Schale. Ihr Körper ist leicht gebaut (hohle Knochen) und ideal zum Fliegen.
+Vögel sind **gleichwarme Wirbeltiere** mit **Federn**, **Schnabel** und **Flügeln**. Sie legen **Eier** mit harter Schale. Ihr Körper ist leicht gebaut (hohle Knochen) und ideal zum Fliegen. Vögel leben fast überall: Wald, Garten, Stadt, Gewässer.
 
 ### Federn
 - **Deckfedern** geben die Form und schützen
@@ -16,21 +16,11 @@ Vögel sind **gleichwarme Wirbeltiere** mit **Federn**, **Schnabel** und **Flüg
 - **Daunen** wärmen
 
 ### Schnabelformen verraten die Nahrung
-Kegelförmig (Körner: Spatz, Fink), spitz und dünn (Insekten: Meise, Rotkehlchen), Meißel (Specht), Haken (Greifvögel).
-
-### Heimische Vögel
-Amsel, Kohlmeise, Blaumeise, Haussperling (Spatz), Rotkehlchen, Buchfink, Elster, Buntspecht.
-
-### Zugvögel und Standvögel
-**Zugvögel** (Weißstorch, Rauchschwalbe, Kuckuck, Kranich) überwintern im Süden, weil sie hier keine Insekten mehr finden. **Standvögel** (Meise, Amsel, Spatz) bleiben.
-
-### Vogelschutz
-Nistkästen, Hecken, naturnahe Gärten, keine Glasflächen ohne Markierung, Katzen beaufsichtigen. Winterfütterung mit geeignetem Futter; in der Brutzeit genug Insekten durch blühende Pflanzen.
-
-> Viele Vogelarten sind gesetzlich geschützt – Nester dürfen nicht gestört werden.
-
-### Vogelkunde im Überblick
-Vögel haben **Federn**, legen **Eier**, sind **gleichwarm** und haben einen **Schnabel**. Sie leben fast überall: Wald, Garten, Stadt, Gewässer. **Schnabelform** verrät die Nahrung (Körnerfresser: kurzer, kräftiger Schnabel; Insektenfresser: spitzer, dünner; Greifvogel: Hakenschnabel; Ente: Seihschnabel).
+- **Kegelförmig, kurz und kräftig:** Körnerfresser (Spatz, Fink)
+- **Spitz und dünn:** Insektenfresser (Meise, Rotkehlchen)
+- **Meißel:** Specht
+- **Haken:** Greifvögel
+- **Seihschnabel:** Ente
 
 ### Heimische Vögel im Porträt
 - **Blaumeise, Kohlmeise:** Höhlenbrüter, Insektenfresser, Körner im Winter.
@@ -38,14 +28,17 @@ Vögel haben **Federn**, legen **Eier**, sind **gleichwarm** und haben einen **S
 - **Rotkehlchen:** rote Brust, singt auch im Winter.
 - **Spatz (Haussperling):** gesellig, lebt in Siedlungen.
 - **Buntspecht:** hämmert in Bäume, Nistplatz in Höhlen.
+- **Buchfink, Elster:** häufige Garten- und Siedlungsvögel.
 - **Star, Rauchschwalbe, Storch:** Zugvögel.
 - **Eule, Mäusebussard, Turmfalke:** Greifvögel/Eulen.
 
 ### Zugvögel und Standvögel
-**Zugvögel** (Storch, Rauchschwalbe, Kuckuck) fliegen im Herbst nach Süden, **Standvögel** (Amsel, Meise, Spatz) bleiben, **Teilzieher** (Rotkehlchen) teilweise. Zugvögel orientieren sich an Sonne, Sternen und Magnetfeld der Erde.
+**Zugvögel** (Weißstorch, Rauchschwalbe, Kuckuck, Kranich) fliegen im Herbst nach Süden und überwintern dort, weil sie hier keine Insekten mehr finden. Sie orientieren sich an Sonne, Sternen und dem Magnetfeld der Erde. **Standvögel** (Meise, Amsel, Spatz) bleiben, **Teilzieher** (Rotkehlchen) ziehen teilweise.
 
 ### Vogelschutz
-Rückgang vieler Arten durch **Lebensraumverlust**, **Insektensterben**, **Gifte**, **Glasflächen**, **Katzen**. Hilfen: **Nistkästen**, naturnaher Garten, heimische Hecken, kein Gift, **Vogeltränke**, Wintervogelfütterung nach Fachempfehlung (nur Körner-/Fettfutter, ohne Salz, sauber).
+Viele Arten gehen zurück: durch **Lebensraumverlust**, **Insektensterben**, **Gifte**, **Glasflächen** und **Katzen**. Hilfen: **Nistkästen**, naturnahe Gärten, heimische Hecken, kein Gift, Glasflächen markieren, Katzen beaufsichtigen, **Vogeltränke**, in der Brutzeit genug Insekten durch blühende Pflanzen, Winterfütterung nach Fachempfehlung (nur Körner-/Fettfutter, ohne Salz, sauber).
+
+> Viele Vogelarten sind gesetzlich geschützt – Nester dürfen nicht gestört werden.
 
 ## Typische Fehler
 - Fledermäuse werden zu den Vögeln gezählt (sie sind Säugetiere).
@@ -84,17 +77,12 @@ Manche Vögel fliegen im Herbst in den Süden. Das sind **Zugvögel**, zum Beisp
 
 ## Versuche
 ### Federn untersuchen
-Deck- und Daunenfeder mit der Lupe betrachten. Wasser auf eine Deckfeder tropfen – was passiert? Durch eine Daune pusten – was spürst du?
-### Vogelfeder untersuchen
-Federn unter der Lupe betrachten; Federn mit Wasser beträufeln (Wassertropfen perlen ab); Feder aufblasen und leicht ausstreichen (Häkchen und Strahlen verhaken sich wieder).
+Deck- und Daunenfeder mit der Lupe betrachten. Wasser auf eine Deckfeder tropfen – die Tropfen perlen ab. Durch eine Daune pusten – was spürst du? Eine Feder leicht auseinanderziehen und wieder ausstreichen: Häkchen und Strahlen verhaken sich wieder.
 
 ### Schnabelmodelle
 Verschiedene „Schnäbel“ (Pinzette, Zange, Löffel, Sieb) probieren, Futter (Reiskörner, Gummiwürmer, Wasser) zu erreichen. Kinder erkennen, warum Schnabelformen angepasst sind.
 
 ## Unterrichtsideen
-- **Nistkasten bauen** mit Eltern oder Hausmeister.
-- **Stunde der Wintervögel** (NABU) mitmachen.
-- **Vogelstimmen** mit App erkennen.
 - **Nistkasten bauen mit Eltern oder Hausmeister:** Lochgröße je nach Vogelart.
 - **Stunde der Wintervögel (NABU) mitmachen:** Zählen, melden, auswerten.
 - **Vogelstimmen mit App erkennen:** Zum Beispiel mit Bestimmungs-Apps.
@@ -119,14 +107,13 @@ Verschiedene „Schnäbel“ (Pinzette, Zange, Löffel, Sieb) probieren, Futter 
 - **Hinweis:** Beobachtungen ohne Störung; Nistkästen im Frühjahr nicht kontrollieren.
 
 ## Wortschatz
-- Zugvogel: fliegt im Winter in den Süden
+- Zugvogel: Vogel, der im Winter fortzieht
 - Standvogel: bleibt das ganze Jahr
 - Daune: weiche, wärmende Feder
 - Nistkasten: künstliche Bruthöhle
 - Gleichwarm: Körpertemperatur bleibt gleich
 - Schnabel: Mundwerkzeug der Vögel
 - Nest: Brutplatz
-- Zugvogel: Vogel, der im Winter fortzieht
 
 ## Bücher und Medien
 - NABU: „Stunde der Gartenvögel“ und „Stunde der Wintervögel“

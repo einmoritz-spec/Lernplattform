@@ -11,40 +11,28 @@ schlagworte: Verb, Tunwort, Zeitwort, Grundform, Infinitiv, Personalform, Präse
 ## Sachinfo
 **Verben** drücken aus, was jemand **tut** (laufen), was **geschieht** (regnen) oder in welchem **Zustand** etwas ist (schlafen). Sie werden kleingeschrieben.
 
-### Grundform und Personalform
-Die **Grundform** (Infinitiv) endet auf *-en* oder *-n*: *spielen, wandern*. In Sätzen steht die **Personalform**, die sich nach der Person richtet: *ich spiele, du spielst, er spielt, wir spielen …*
+### Verben als Wortart
+Die **Grundform** (Infinitiv) endet auf *-en* oder *-n*: *spielen, wandern*. In Sätzen steht die **Personalform**. Verben ändern sich nach **Person** (ich spiele, du spielst, er spielt), **Zahl** (er lacht, sie lachen), **Zeit** und **Modus**.
 
 ### Zeitformen
 - **Präsens** (Gegenwart): Ich spiele.
 - **Präteritum** (1. Vergangenheit, Erzählzeit): Ich spielte.
 - **Perfekt** (2. Vergangenheit, mündlich): Ich habe gespielt.
-- **Futur** (Zukunft): Ich werde spielen.
-
-**Starke (unregelmäßige) Verben** ändern den Stammvokal: *gehen – ging – gegangen, sehen – sah – gesehen*.
+- **Futur I** (Zukunft): Ich werde spielen.
 
 ### Zeitformprobe
-Ein Wort ist ein Verb, wenn man es in eine andere Zeit setzen kann: *Er läuft → er lief*.
-
-> Perfekt und Futur werden mit Hilfsverben gebildet (haben/sein bzw. werden).
-
-### Verben als Wortart
-Verben beschreiben **Tätigkeiten, Vorgänge und Zustände** (laufen, wachsen, sein). Sie ändern sich nach **Person** (ich lache, du lachst), **Zahl** (er lacht, sie lachen), **Zeit** (Präsens, Präteritum, Perfekt, Futur) und **Modus**. In der Grundform (Infinitiv) enden sie meist auf **-en**.
-
-### Zeitformen
-- **Präsens:** Gegenwart (Ich spiele.)
-- **Präteritum:** erzählende Vergangenheit (Ich spielte.)
-- **Perfekt:** mündliche Vergangenheit (Ich habe gespielt.)
-- **Futur I:** Zukunft (Ich werde spielen.)
-Die **Zeitformprobe** (Satz in eine andere Zeitform setzen) zeigt Veränderungen und hilft beim Schreiben.
+Ein Wort ist ein Verb, wenn man es in eine andere Zeit setzen kann: *Er läuft → er lief*. Die Zeitformprobe zeigt Veränderungen und hilft beim Schreiben.
 
 ### Starke und schwache Verben
-**Schwache** Verben bilden Präteritum mit -te (spielen – spielte – gespielt). **Starke** Verben ändern den Stamm (singen – sang – gesungen, fahren – fuhr – gefahren). Kinder sammeln und lernen **Verbformen** in Tabellen.
+**Schwache** Verben bilden das Präteritum mit -te (spielen – spielte – gespielt). **Starke (unregelmäßige)** Verben ändern den Stammvokal (gehen – ging – gegangen, sehen – sah – gesehen, singen – sang – gesungen, fahren – fuhr – gefahren). Kinder sammeln und lernen **Verbformen** in Tabellen.
 
 ### Hilfsverben und Modalverben
 sein, haben, werden helfen beim Bilden der Zeiten. **Modalverben** (können, müssen, wollen, dürfen, sollen, mögen) drücken Möglichkeiten und Absichten aus.
 
 ### Verben im Schreiben
 Treffende Verben machen Texte lebendig (schleichen statt gehen). Wortfelder (sagen – flüstern, rufen, brüllen) erweitern den Ausdruck.
+
+> Perfekt und Futur werden mit Hilfsverben gebildet (haben/sein bzw. werden).
 
 ## Typische Fehler
 - Falsche Präteritumformen starker Verben (*er gehte*).
@@ -71,11 +59,8 @@ Mit Verben kannst du sagen, **wann** etwas passiert: *Ich spiele* (jetzt), *ich 
 - ★★★ Erzähle einen Text vom Präsens ins Präteritum um. => individuell
 
 ## Unterrichtsideen
-- **Verben-Pantomime.**
-- **Zeitreise-Spiel:** Sätze auf Zeitstrahl legen.
-- **Starke-Verben-Quartett.**
 - **Verben-Pantomime:** Tätigkeiten darstellen, andere raten.
-- **Zeitreise-Spiel:** Dieselbe Geschichte in Präsens, Präteritum, Perfekt erzählen.
+- **Zeitreise-Spiel:** Sätze auf Zeitstrahl legen. Dieselbe Geschichte in Präsens, Präteritum, Perfekt erzählen.
 - **Starke-Verben-Quartett:** Verben mit Stammformen.
 - **Wortfeld „gehen“:** Viele treffende Verben sammeln.
 - **Verben-Detektive:** Im Text Verben markieren und Zeit bestimmen.
@@ -97,11 +82,10 @@ Mit Verben kannst du sagen, **wann** etwas passiert: *Ich spiele* (jetzt), *ich 
 - **Hinweis:** Bei Mehrsprachigkeit auf Hilfsverben und Konjugation besonders achten.
 
 ## Wortschatz
-- Verb: Tunwort
+- Verb: Tätigkeitswort
 - Grundform: Form mit -en am Ende
 - Personalform: Form, die zur Person passt
 - Präteritum: Vergangenheit in Erzählungen
-- Verb: Tätigkeitswort
 - Infinitiv: Grundform des Verbs
 - Konjugation: Verändern des Verbs nach Person und Zeit
 - Hilfsverb: sein, haben, werden

@@ -9,42 +9,34 @@ laender: th
 schlagworte: Nützlinge, Schädlinge, Marienkäfer, Blattlaus, Florfliege, Igel, Kröte, Vögel, Schnecken, Insektenhotel, Wildbienen, naturnaher Garten, Totholz, Blühwiese, ohne Gift, biologischer Pflanzenschutz, Nistkasten, Vogelfütterung
 ---
 ## Sachinfo
-### Nützlinge und Schädlinge
+### Nützlinge im Garten
 Im Garten gibt es Tiere, die unseren Pflanzen schaden (**Schädlinge**), und solche, die diese fressen oder Blüten bestäuben (**Nützlinge**). In der Natur ist das kein „gut“ oder „böse“ – alle gehören ins Nahrungsnetz.
+
 | Nützling | hilft gegen / bei |
 |---|---|
-| Marienkäfer und seine Larve | Blattläuse |
-| Florfliegenlarve | Blattläuse |
+| Marienkäfer und seine Larve, Florfliegenlarve | Blattläuse |
 | Igel, Kröte, Laufkäfer | Schnecken |
-| Meise | Raupen |
+| Meise und andere Vögel | Raupen |
 | Wildbienen, Hummeln, Schwebfliegen | Bestäubung |
 | Regenwurm | Bodenlockerung |
 
-### Naturnah gärtnern
-- Wildblumenwiese oder Blühstreifen statt nur Rasen
-- **Totholz-** und **Laubhaufen** (Igel, Käfer), Steinhaufen (Eidechsen)
-- **Insektenhotel** mit Bohrlöchern in Hartholz und Schilfröhrchen
-- **Nistkästen**, Hecken aus heimischen Sträuchern
-- **Kein Gift**: Schnecken absammeln, Kulturschutznetze, Pflanzenjauche (Brennnessel), Mischkultur
-- Wasserstelle für Vögel und Insekten
-
-### Vogelfütterung
-Vögel im Winter zu füttern ist erlaubt, sollte aber mit passendem Futter und sauberen Futterstellen erfolgen. Wichtiger ist ein Garten mit Beeren, Samen und Insekten das ganze Jahr.
-
-### Nützlinge im Garten
-**Marienkäfer und Larven** (fressen Blattläuse), **Florfliegen**, **Schwebfliegen**, **Ohrwürmer**, **Laufkäfer**, **Igel** (Schnecken), **Vögel**, **Fledermäuse**, **Kröten**, **Spitzmäuse**, **Schlupfwespen**, **Spinnen**, **Wildbienen und Hummeln** (Bestäuber). Regenwürmer verbessern den Boden.
+Weitere Nützlinge: Ohrwürmer, Fledermäuse, Spitzmäuse, Schlupfwespen, Spinnen.
 
 ### Schädlinge
-**Blattläuse**, **Schnecken**, **Kohlweißling**-Raupen, **Möhrenfliege**, **Mehltau**, **Drahtwürmer**, **Wühlmäuse**. Ein paar Schädlinge sind normal und **Nahrung** für Nützlinge. Ein Garten ist im **Gleichgewicht**, wenn Vielfalt herrscht.
+Typische Schädlinge: **Blattläuse**, **Schnecken**, Raupen des **Kohlweißlings**, **Möhrenfliege**, **Drahtwürmer**, **Wühlmäuse**; dazu Pilzkrankheiten wie **Mehltau**. Ein paar Schädlinge sind normal und **Nahrung** für Nützlinge; ein Garten ist im **Gleichgewicht**, wenn Vielfalt herrscht.
 
 ### Naturnah gärtnern
-**Kein Gift**, **heimische Pflanzen**, **Blühpflanzen**, **Totholz**, **Wasserstelle**, **Laub liegenlassen**, **Mischkultur**, **Mulch**, **Netze** gegen Raupen, **Schneckenzaun**, **Absammeln**. Nützlinge **ansiedeln**: Ohrwurmtöpfe, Insektenhotel, Nistkästen, Igelhaus.
+- **Kein Gift**; Schädlinge absammeln, **Netze** gegen Raupen, **Schneckenzaun**
+- **Heimische Pflanzen** und Blühpflanzen: Wildblumenwiese oder Blühstreifen statt nur Rasen, Hecken aus heimischen Sträuchern
+- **Totholz-** und **Laubhaufen** (Igel, Käfer), Steinhaufen (Eidechsen), Laub liegen lassen, **Wasserstelle**
+- **Mischkultur** und **Mulch**
+- Nützlinge **ansiedeln:** Insektenhotel (Bohrlöcher in Hartholz, Schilfröhrchen), Nistkästen, Ohrwurmtöpfe, Igelhaus
 
 ### Insektenhotel richtig bauen
 Hartholz (Buche, Eiche) mit **sauberen, glatten Löchern von 2 bis 9 mm** bohren (Längsholz, nicht ins Stirnholz), Schilfrohr, Bambus, Lehmwand. Nicht geeignet: Tannenzapfen, gelochte Ziegel, Stroh. Standort **sonnig und regengeschützt**.
 
 ### Vogelfütterung
-Im Winter Körner und Fettfutter ohne Salz, sauber, trocken; Ganzjahresfütterung wird heute diskutiert. **Vogeltränke** im Sommer. **Nistkästen** im Herbst/Winter aufhängen (Einflugloch: 26 mm Blaumeise, 32 mm Kohlmeise, 45 mm Star).
+Vögel im Winter zu füttern ist erlaubt – mit passendem Futter (Körner und Fettfutter ohne Salz) an sauberen, trockenen Futterstellen; ob man ganzjährig füttern sollte, wird heute diskutiert. Wichtiger ist ein Garten mit Beeren, Samen und Insekten das ganze Jahr. Im Sommer hilft eine **Vogeltränke**. **Nistkästen** im Herbst/Winter aufhängen (Einflugloch: 26 mm Blaumeise, 32 mm Kohlmeise, 45 mm Star).
 
 ## Typische Fehler
 - Alle Insekten im Garten seien schädlich.
@@ -74,9 +66,6 @@ Einen Trieb mit Blattläusen und Marienkäferlarven mit der Becherlupe beobachte
 - **Insektenhotel bauen** (Hartholz bohren, Löcher 3–8 mm, glatt geschliffen).
 - **Tierspuren-Suche** im Schulgarten.
 - **Nistkasten** im Werkunterricht bauen und aufhängen.
-- **Insektenhotel bauen (Hartholz bohren, Löcher 3–8 mm).**
-- **Tierspuren-Suche im Schulgarten.**
-- **Nistkasten im Werkunterricht bauen und aufhängen.**
 - **Ohrwurmtopf aufhängen.**
 - **Marienkäfer-Larven suchen.**
 - **Laubhaufen und Totholzecke einrichten.**
@@ -100,8 +89,6 @@ Einen Trieb mit Blattläusen und Marienkäferlarven mit der Becherlupe beobachte
 - Nützling: Tier, das dem Gärtner hilft
 - Schädling: Tier, das Kulturpflanzen schadet
 - naturnah: so, dass viele Tiere und Pflanzen Platz haben
-- Nützling: Tier, das im Garten hilft
-- Schädling: Tier, das Pflanzen schädigt
 - Blattlaus: Kleines Saugtier an Pflanzen
 - Gleichgewicht: Ausgewogene Zahl
 

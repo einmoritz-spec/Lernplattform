@@ -8,33 +8,27 @@ bild: deutsch/schreibprozess.svg
 schlagworte: Schreibprozess, Schreibplan, Cluster, Mindmap, Schreibkonferenz, Textlupe, überarbeiten, Checkliste, Reinschrift
 ---
 ## Sachinfo
-Gute Texte entstehen in mehreren Schritten. Der **Schreibprozess** hat drei Hauptphasen, die sich wiederholen können:
-
-1. **Planen:** Schreibziel und Leser klären, Ideen sammeln (Cluster, Mindmap, Stichwortliste), ordnen
-2. **Schreiben:** einen Entwurf verfassen – Ideen zählen mehr als Rechtschreibung
-3. **Überarbeiten:** inhaltlich (Ist alles verständlich?), sprachlich (Satzanfänge, Wortwahl), dann orthografisch
-
-Zum Schluss folgt die **Veröffentlichung**: vorlesen, aushängen, Klassenbuch, Blog.
-
-### Schreibkonferenz und Textlupe
-In der **Schreibkonferenz** liest ein Kind seinen Text vor, die anderen geben Rückmeldung. Bei der **Textlupe** wandert der Text, und jedes Kind schreibt Hinweise zu einem Kriterium dazu.
-
-### Kriterien
-Kriterien sollten vorher feststehen und zum Text passen (bei einer Erzählung z. B. spannender Höhepunkt, wörtliche Rede, passende Überschrift).
-
-> Überarbeiten ist kein Strafarbeit, sondern was echte Autorinnen und Autoren auch tun.
-
 ### Schreiben als Prozess
-Gutes Schreiben entsteht in Phasen: **Planen** (Ideen sammeln, Thema wählen), **Entwerfen** (ersten Text aufschreiben), **Überarbeiten** (Inhalt, Aufbau, Sprache verbessern), **Korrigieren** (Rechtschreibung, Zeichensetzung), **Veröffentlichen** (Reinschrift, Vorlesen, Ausstellen). Kinder erleben, dass Texte **wachsen** und verbessert werden dürfen.
+Gute Texte entstehen in mehreren Schritten, die sich wiederholen können:
+
+1. **Planen:** Schreibziel und Leser klären, Thema wählen, Ideen sammeln (Cluster, Mindmap, Stichwortliste), ordnen
+2. **Entwerfen:** einen ersten Text aufschreiben – Ideen zählen mehr als Rechtschreibung
+3. **Überarbeiten:** inhaltlich (Ist alles verständlich? Aufbau?), sprachlich (Satzanfänge, Wortwahl)
+4. **Korrigieren:** Rechtschreibung, Zeichensetzung
+5. **Veröffentlichen:** Reinschrift, vorlesen, aushängen, Klassenbuch, Blog
+
+Kinder erleben, dass Texte **wachsen** und verbessert werden dürfen.
 
 ### Schreibkonferenz und Textlupe
-In der **Schreibkonferenz** lesen Kinder ihren Text vor, andere geben Rückmeldung: Was gefällt mir? Was habe ich nicht verstanden? Was könnte der Autor ändern? Die **Textlupe** prüft einzelne Kriterien (Anfang, Spannung, Satzanfänge, wörtliche Rede). So lernen Kinder, **Texte kritisch und freundlich** zu beurteilen.
+In der **Schreibkonferenz** lesen Kinder ihren Text vor, andere geben Rückmeldung: Was gefällt mir? Was habe ich nicht verstanden? Was könnte der Autor ändern? Bei der **Textlupe** wandert der Text, und jedes Kind schreibt Hinweise zu einem Kriterium dazu (Anfang, Spannung, Satzanfänge, wörtliche Rede). So lernen Kinder, **Texte kritisch und freundlich** zu beurteilen.
 
 ### Kriterien
-Für Texte gelten klare Kriterien: Inhalt (roter Faden), Aufbau (Anfang, Mitte, Schluss), Sprache (abwechslungsreiche Wörter, passende Zeit), Rechtschreibung, Form (Überschrift, Absätze). Kriterienlisten helfen beim Überarbeiten und Bewerten.
+Für Texte gelten klare Kriterien: **Inhalt** (roter Faden), **Aufbau** (Anfang, Mitte, Schluss), **Sprache** (abwechslungsreiche Wörter, passende Zeit), **Rechtschreibung**, **Form** (Überschrift, Absätze). Sie sollten vorher feststehen und zur Textsorte passen (bei einer Erzählung z. B. spannender Höhepunkt, wörtliche Rede, passende Überschrift). Kriterienlisten helfen beim Überarbeiten und Bewerten.
 
 ### Motivation
 Schreiben macht Freude, wenn Texte **Leser** haben: Klassenbuch, Ausstellung, Briefe, Blogs. Wertschätzung und echter Anlass sind wichtiger als Perfektion.
+
+> Überarbeiten ist kein Strafarbeit, sondern was echte Autorinnen und Autoren auch tun.
 
 ## Typische Fehler
 - Ohne Planung losschreiben – der Text verliert den roten Faden.
@@ -62,9 +56,6 @@ Echte Schriftsteller überarbeiten ihre Texte auch oft!
 
 ## Unterrichtsideen
 - **Autorenstuhl:** Ein besonderer Stuhl, auf dem fertige Texte vorgelesen werden.
-- **Schreibkonferenz-Karten** mit Satzanfängen („Mir gefällt …“, „Ich wünsche mir …“).
-- **Klassenbuch** mit Texten aller Kinder.
-- **Autorenstuhl:** Ein besonderer Stuhl, auf dem Kinder ihre Texte vorlesen.
 - **Schreibkonferenz-Karten:** Mit Satzanfängen („Mir gefällt, dass …“, „Ich verstehe nicht, …“).
 - **Klassenbuch mit Texten aller Kinder:** Gemeinsame Sammlung.
 - **Textlupe:** Mit Farben Anfänge, wörtliche Rede, Verben markieren.
@@ -91,10 +82,7 @@ Echte Schriftsteller überarbeiten ihre Texte auch oft!
 - überarbeiten: einen Text verbessern
 - Schreibkonferenz: Kinder besprechen gemeinsam einen Text
 - Reinschrift: sauber abgeschriebene Endfassung
-- Entwurf: Erste Fassung eines Textes
 - Textlupe: Prüfen nach Kriterien
-- überarbeiten: Text verbessern
-- Reinschrift: Saubere Endfassung
 
 ## Bücher und Medien
 - Grundschulverband: Materialien „Schreiben im Prozess“

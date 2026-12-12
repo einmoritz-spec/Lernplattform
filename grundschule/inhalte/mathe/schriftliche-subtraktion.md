@@ -9,24 +9,16 @@ werkzeug: rechnen:schriftlich-minus
 schlagworte: schriftlich subtrahieren, Abziehverfahren, Ergänzungsverfahren, Entbündeln, Übertrag, Minuend, Subtrahend
 ---
 ## Sachinfo
-Für die schriftliche Subtraktion gibt es mehrere Verfahren. Seit den KMK-Bildungsstandards wird kein bestimmtes Verfahren mehr vorgeschrieben; die Schule entscheidet. Verbreitet sind:
+### Zwei Verfahren
+In Deutschland sind zwei Verfahren üblich. Seit den KMK-Bildungsstandards wird keines mehr vorgeschrieben; welches gelehrt wird, richtet sich nach Schule und Schulbuch. Wichtig ist, dass **ein** Verfahren sicher beherrscht wird.
+- **Abziehen mit Entbündeln:** Reicht eine Stelle nicht, wird **ein Zehner in 10 Einer umgetauscht** („Ich nehme aus dem Zehner einen weg und mache daraus 10 Einer“). Das Verfahren lässt sich am Material sehr gut verstehen.
+- **Ergänzen mit Übertrag:** Man fragt: „Wie viel fehlt von 8 bis 12?“ bzw. „Was muss zu 458 dazu, damit 732 herauskommt?“ Der Übertrag wird unten beim Subtrahenden notiert. Das Verfahren ist rechnerisch schlank, aber schwerer zu begründen.
 
-### Abziehen mit Entbündeln
-Reicht eine Stelle nicht, wird **ein Zehner in 10 Einer umgetauscht** (entbündelt). Dieses Verfahren lässt sich am Material sehr gut verstehen.
-
-### Ergänzen mit Übertrag
-Man fragt: „Wie viel fehlt von 8 bis 12?“ Der Übertrag wird unten beim Subtrahenden notiert. Das Verfahren ist rechnerisch schlank, aber schwerer zu begründen.
-
-### Beispiel 732 − 458 (Ergänzen)
+Beispiel 732 − 458 (Ergänzen):
 1. Einer: 8 + ☐ = 12 → 4, Übertrag 1
 2. Zehner: 5 + 1 = 6, 6 + ☐ = 13 → 7, Übertrag 1
 3. Hunderter: 4 + 1 = 5, 5 + ☐ = 7 → 2
 4. Ergebnis 274. **Probe:** 274 + 458 = 732
-
-> Bei Nullen im Minuenden (z. B. 503 − 268) ist das Entbündeln über mehrere Stellen besonders fehleranfällig.
-
-### Zwei Verfahren
-In Deutschland sind zwei Verfahren üblich: das **Abziehverfahren mit Entbündeln** („Ich nehme aus dem Zehner einen weg und mache daraus 10 Einer“) und das **Ergänzungsverfahren** („Was muss zu 458 dazu, damit 732 herauskommt?“). Welches Verfahren in der Schule gelehrt wird, richtet sich nach Bundesland und Schulbuch. Wichtig ist, dass **ein** Verfahren sicher beherrscht wird.
 
 ### Entbündeln mit Material
 Mit Dienes-Material oder Spielgeld sieht man, was „Entbündeln“ bedeutet: Ein Zehner wird in 10 Einer **getauscht**, wenn die Einer nicht ausreichen. Dieses Tauschen sollte vor dem Zahlenverfahren handelnd erlebt werden.
@@ -39,6 +31,8 @@ Mit Dienes-Material oder Spielgeld sieht man, was „Entbündeln“ bedeutet: Ei
 
 ### Probe
 Die **Probe** erfolgt durch die Addition der Differenz zum Subtrahenden (Umkehraufgabe): Erhält man den Minuenden, stimmt die Rechnung.
+
+> Bei Nullen im Minuenden (z. B. 503 − 268) ist das Entbündeln über mehrere Stellen besonders fehleranfällig.
 
 ## Typische Fehler
 - Die kleinere Ziffer wird immer von der größeren abgezogen (732 − 458 = 326).
@@ -74,7 +68,6 @@ Mach am Ende die **Probe** mit Plus – dann weißt du, ob es stimmt.
 - **Ziffernkarten legen:** Zwei Zahlen legen und die Differenz berechnen; wer die kleinste Differenz hat, gewinnt.
 - **Fehlerdetektive:** „Marta hat gerechnet … Wo ist der Fehler?“
 - **Rechenweg-Vergleich:** Gleiche Aufgabe mit Abziehen und Ergänzen lösen und vergleichen.
-- **Nullen-Werkstatt:** Aufgaben mit mehreren Nullen (1000 − 457) üben.
 - **Sachaufgaben mit Fahrplänen:** Unterschiede von Strecken, Preisen, Einwohnerzahlen.
 
 ## Spiele und Methoden
@@ -93,13 +86,9 @@ Mach am Ende die **Probe** mit Plus – dann weißt du, ob es stimmt.
 ## Wortschatz
 - Minuend: Zahl, von der abgezogen wird
 - Subtrahend: Zahl, die abgezogen wird
-- Differenz: Ergebnis der Subtraktion
+- Differenz: Ergebnis einer Subtraktion
 - entbündeln: einen Zehner in 10 Einer umtauschen
 - Probe: Kontrolle mit der Umkehraufgabe
-- Minuend: Zahl, von der abgezogen wird
-- Subtrahend: Zahl, die abgezogen wird
-- Differenz: Ergebnis einer Subtraktion
-- entbündeln: Einen Zehner in 10 Einer tauschen
 
 ## Bücher und Medien
 - PIKAS: „Schriftliche Subtraktion – Verfahren im Vergleich“

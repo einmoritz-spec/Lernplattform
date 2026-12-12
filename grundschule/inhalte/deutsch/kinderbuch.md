@@ -10,32 +10,28 @@ schlagworte: Kinderbuch, Ganzschrift, Klassenlektüre, Lesetagebuch, literarisch
 ## Sachinfo
 Die gemeinsame Lektüre eines Kinderbuchs (**Ganzschrift**) oder das Lesen selbst gewählter Bücher ist Kern literarischen Lernens. Ziel ist **Lesefreude** und der Aufbau einer eigenen **Lesebiografie**.
 
-### Buchwissen
-Autor/Autorin, Illustrator/in, Titel, Verlag, Klappentext, Inhaltsverzeichnis, Kapitel.
-
 ### Literarisches Lernen
+Kinder lernen, **Bücher zu wählen, zu verstehen und darüber zu sprechen**:
 - **Figuren** beschreiben: Aussehen, Eigenschaften, Gefühle, Beziehungen (Figurenkonstellation)
-- **Handlung** und Wendepunkte erkennen
-- **Perspektive** übernehmen: Was denkt die Figur?
-- Eigene Deutungen mit **Textstellen** belegen
-- Im **literarischen Gespräch** offene Fragen gemeinsam besprechen
+- **Handlung**, Orte, Konflikte und Wendepunkte erkennen
+- **Perspektive** übernehmen: Was denkt die Figur? (**Empathie**)
+- mit eigenen Erfahrungen vergleichen
+- eigene Deutungen mit **Textstellen** belegen
+- im **literarischen Gespräch** offene Fragen gemeinsam besprechen
 
-### Methoden
-Lesetagebuch, Leserolle, Lesekiste (Dinge aus dem Buch), Figurenplakat, Buchvorstellung, Brief an eine Figur.
-
-> Klassiker für die Grundschule: *Das Sams*, *Pippi Langstrumpf*, *Die kleine Hexe*, *Rico, Oskar und die Tieferschatten* (eher Klasse 4).
-
-### Literarisches Lernen
-Kinder lernen, **Bücher zu wählen, zu verstehen und darüber zu sprechen**. Sie lernen Figuren, Handlung, Orte und Konflikte kennen, entwickeln **Empathie**, vergleichen mit eigenen Erfahrungen und erweitern Wortschatz. Kinderliteratur umfasst **Bilderbücher, Erstlesebücher, Kinderromane, Sachbücher, Comics, Lyrik, Hörbücher**.
+Dabei wächst auch der Wortschatz. Kinderliteratur umfasst **Bilderbücher, Erstlesebücher, Kinderromane, Sachbücher, Comics, Lyrik, Hörbücher**.
 
 ### Buchwissen
 Titel, Autor/Autorin, Illustrator/Illustratorin, Verlag, **Klappentext**, Inhaltsverzeichnis, Kapitel, Umschlag. Kinder lernen, wie Bücher aufgebaut sind und wie man **Bücher findet** (Bibliothek, Signatur).
 
 ### Methoden
+
 **Ganzschrift** lesen (Kapitel für Kapitel), **Lesetagebuch**, **Buchvorstellung**, **Lesekiste**, **Leserolle**, **Rollenspiel**, **Figurenporträts**, **Gespräch über das Buch** („Was hat dich überrascht?“). **Vorlesen** bleibt wichtig.
 
 ### Lesemotivation
 Kinder lesen mehr, wenn sie **frei wählen** dürfen, **Zeit zum Lesen** bekommen, **Gespräche** über Bücher führen und **Lesevorbilder** erleben. Büchereien, Lesenächte, Autorenlesungen und Büchertauschbörsen fördern die Freude.
+
+> Klassiker für die Grundschule: *Das Sams*, *Pippi Langstrumpf*, *Die kleine Hexe*, *Rico, Oskar und die Tieferschatten* (eher Klasse 4).
 
 ## Typische Fehler
 - Lesetagebücher als reine Abfrage von Inhalten.
@@ -62,10 +58,8 @@ Stell dir vor, du wärst die **Hauptfigur**: Was würdest du tun?
 ## Unterrichtsideen
 - **Lesekiste** und **Leserolle** als Buchvorstellung.
 - **Büchereibesuch** und Leseausweis.
-- **Lesenacht** in der Schule.
-- **Lesekiste und Leserolle:** Eine Kiste mit Gegenständen aus dem Buch, eine Papierrolle mit Bildern.
-- **Büchereibesuch und Leseausweis.**
 - **Lesenacht in der Schule:** Taschenlampen, Schlafsäcke, Vorlesen.
+- **Lesekiste und Leserolle:** Eine Kiste mit Gegenständen aus dem Buch, eine Papierrolle mit Bildern.
 - **Buchvorstellung:** Kinder stellen ihr Lieblingsbuch vor (Plakat, Interview, Werbung).
 - **Autorenlesung:** Autorinnen und Autoren einladen.
 - **Büchertauschbörse:** Kinder tauschen Bücher.
@@ -90,8 +84,6 @@ Stell dir vor, du wärst die **Hauptfigur**: Was würdest du tun?
 - Hauptfigur: wichtigste Person der Geschichte
 - Klappentext: kurzer Text auf dem Buchrücken
 - Lesetagebuch: Heft mit Notizen zum Buch
-- Klappentext: Kurzer Text auf der Rückseite
-- Ganzschrift: Ein ganzes Buch
 - Illustrator: Person, die Bilder zeichnet
 - Bibliothek: Sammlung von Büchern
 

@@ -8,27 +8,30 @@ bild: sachunterricht/keimling.svg
 schlagworte: Pflanze, Fotosynthese, Photosynthese, Wurzel, Stängel, Blatt, Blüte, Samen, keimen, Keimversuch, Kresse, Bohne, Wasser, Licht, Wärme, Wachstumsprotokoll
 ---
 ## Sachinfo
-Eine Blütenpflanze besteht aus **Wurzel, Sprossachse (Stängel), Blättern und Blüte**. Die **Wurzel** verankert die Pflanze und nimmt Wasser und Nährstoffe auf. Der **Stängel** transportiert sie nach oben. In den grünen **Blättern** stellt die Pflanze mit Sonnenlicht ihre Nahrung her (Fotosynthese). Aus der **Blüte** entstehen nach der Bestäubung **Früchte mit Samen**.
+### Was Pflanzen zum Wachsen brauchen
+Pflanzen brauchen **Licht, Wasser, Luft (Kohlenstoffdioxid), Wärme und Nährstoffe** (im Boden). Mit Hilfe von Licht bilden sie in den grünen Blättern Zucker (**Fotosynthese**, eigenes Thema) und geben dabei Sauerstoff ab.
 
-### Keimen und Wachsen
-Ein Samen enthält einen winzigen Keimling und Nährstoffvorrat. Zum **Keimen** braucht er **Wasser, Wärme und Luft** – Licht ist dafür meist nicht nötig. Zum **Weiterwachsen** braucht die junge Pflanze dann **Licht**.
+Ein Samen enthält einen winzigen Keimling und einen Nährstoffvorrat. Zum **Keimen** braucht er **Wasser, Wärme und Luft** – Licht ist dafür meist nicht nötig. Zum **Weiterwachsen** braucht die junge Pflanze dann **Licht**.
 
 ### Versuche gut planen
 Im Keimversuch wird immer nur **eine Bedingung verändert** (z. B. mit/ohne Wasser), alles andere bleibt gleich. So lernen Kinder naturwissenschaftliches Arbeiten: Vermutung – Versuch – Beobachtung – Ergebnis.
 
-> Kresse keimt in 1–2 Tagen, Bohnen in etwa einer Woche – ideal für die Schule.
-
-### Was Pflanzen zum Wachsen brauchen
-Pflanzen brauchen **Licht, Wasser, Luft (Kohlenstoffdioxid), Wärme und Nährstoffe** (im Boden). Mit Hilfe von Licht bilden sie in den grünen Blättern Zucker (**Fotosynthese**, eigenes Thema) und geben dabei Sauerstoff ab. Samen keimen auch ohne Licht, sobald **Wasser und Wärme** da sind; später brauchen sie Licht.
-
 ### Aufbau einer Pflanze
-**Wurzel** (verankert, nimmt Wasser und Nährstoffe auf), **Spross/Stängel** (trägt und leitet), **Blätter** (Fotosynthese), **Blüte** (Fortpflanzung), **Frucht und Samen** (Verbreitung). Kinder zeichnen und beschriften Pflanzen und erkennen, wie Teile zusammenarbeiten.
+Eine Blütenpflanze besteht aus **Wurzel, Sprossachse (Stängel), Blättern und Blüte**:
+- **Wurzel:** verankert die Pflanze, nimmt Wasser und Nährstoffe auf
+- **Stängel:** trägt die Pflanze und leitet Wasser und Nährstoffe nach oben
+- **Blätter:** stellen mit Sonnenlicht die Nahrung her (Fotosynthese)
+- **Blüte:** dient der Fortpflanzung; nach der Bestäubung entstehen **Früchte mit Samen**, die verbreitet werden
+
+Kinder zeichnen und beschriften Pflanzen und erkennen, wie die Teile zusammenarbeiten.
 
 ### Verschiedene Keimlinge
 Die **Bohne** (Zweikeimblättrige) keimt mit einer Wurzel, dann zeigt sich ein gebogener Spross. Der **Mais** oder **Weizen** (Einkeimblättrige) bildet ein einzelnes Keimblatt. In der Grundschule genügt: Alle Samen enthalten einen **kleinen Pflanzenkeim** und einen **Vorrat**.
 
 ### Wachstum beobachten
 Wachstum lässt sich **messen** (cm pro Woche), **zeichnen** und **fotografieren**. Das **Wachstumstagebuch** verbindet Sachunterricht, Mathematik und Deutsch. Wichtig: **Fehlschläge** (Samen faulen, Pflanzen vertrocknen) sind Lerngelegenheiten.
+
+> Kresse keimt in 1–2 Tagen, Bohnen in etwa einer Woche – ideal für die Schule.
 
 ## Typische Fehler
 - „Pflanzen fressen Erde.“ (Die Erde liefert Wasser und Mineralstoffe, die Nahrung bildet die Pflanze selbst.)
@@ -64,18 +67,17 @@ Ein Samen braucht **Wasser** und **Wärme**, damit er keimt. Danach braucht die 
 
 ### Bohnenglas
 Eine eingeweichte Bohne zwischen Glaswand und nasses Küchenpapier stecken. So sieht man Wurzel und Spross wachsen.
+
 ### Licht und Dunkel
 Gleiche Bohnenkeimlinge: einer im Hellen, einer im Dunkeln, einer im Schrank mit Licht von der Seite. Täglich beobachten und zeichnen. Ergebnis: Ohne Licht werden Pflanzen lang, dünn und blass; sie wachsen zum Licht hin.
 
 ### Wasser und Wurzel
-Bohnen in einem Glas mit nassem Küchenpapier keimen lassen; Wurzeln wachsen zuerst und immer nach unten (Schwerkraft). Glas drehen und beobachten: Die Wurzel biegt sich wieder nach unten.
+Im Bohnenglas sieht man: Die Wurzel wächst zuerst und immer nach unten (Schwerkraft). Glas drehen und beobachten: Die Wurzel biegt sich wieder nach unten.
 
 ## Unterrichtsideen
-- **Klassengarten** auf der Fensterbank mit Wachstumskalender.
-- **Samensammlung** aus Obst und Gemüse.
-- **Schulgarten:** eigene Beete anlegen (in Thüringen eigenes Fach).
 - **Klassengarten auf der Fensterbank mit Wachstumskalender:** Bohnen, Kresse, Radieschen, Sonnenblumen.
 - **Samensammlung aus Obst und Gemüse:** Kerne von Apfel, Kürbis, Tomate, Paprika sammeln, vergleichen und aussäen.
+- **Schulgarten:** eigene Beete anlegen (in Thüringen eigenes Fach).
 - **Wachstumstagebuch:** Messen, zeichnen, fotografieren.
 - **Zeitraffer-Film:** Mit Tablet jeden Tag ein Foto und daraus einen Film machen.
 - **Pflanzen-Steckbrief:** Wurzel, Stängel, Blatt, Blüte, Frucht.

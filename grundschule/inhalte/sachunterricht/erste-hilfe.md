@@ -8,45 +8,41 @@ bild: sachunterricht/erste-hilfe.svg
 schlagworte: Erste Hilfe, Notruf, 112, 110, W-Fragen, Pflaster, Wunde, Kühlen, stabile Seitenlage, Trösten, Rettungsdienst, Unfall, Juniorhelfer
 ---
 ## Sachinfo
-Auch Kinder können helfen: **Ruhe bewahren, Hilfe holen, trösten** und kleine Wunden versorgen.
+### Hilfe holen
+Auch Kinder können helfen: **Notfälle erkennen**, **Ruhe bewahren**, **Erwachsene rufen**, **Notruf absetzen**, trösten und kleine Wunden versorgen.
 
 ### Notrufnummern
-- **112:** Feuerwehr und Rettungsdienst
+- **112:** Feuerwehr und Rettungsdienst (europaweit)
 - **110:** Polizei
-Beide sind kostenlos, auch vom Handy ohne Guthaben.
+- **116 117:** Ärztlicher Bereitschaftsdienst
+- **116 111:** Nummer gegen Kummer
+
+112 und 110 sind kostenlos, auch vom Handy ohne Guthaben. Kinder üben, **in Ruhe zu sprechen**.
 
 ### Die W-Fragen beim Notruf
 1. **Wo** ist es passiert?
-2. **Was** ist passiert?
-3. **Wie viele** Verletzte?
-4. **Welche** Verletzungen?
-5. **Warten** auf Rückfragen – nicht auflegen, bis die Leitstelle das Gespräch beendet.
+2. **Wer** ruft an?
+3. **Was** ist passiert?
+4. **Wie viele** Verletzte?
+5. **Welche** Verletzungen?
+6. **Warten** auf Rückfragen – nicht auflegen, bis die Leitstelle das Gespräch beendet.
+
+Ein Merkzettel am Telefon kann helfen.
 
 ### Kleine Erste Hilfe
 - **Schürfwunde:** mit sauberem Wasser reinigen, Pflaster
 - **Beule/Prellung:** kühlen (Kühlpack in ein Tuch)
-- **Nasenbluten:** Kopf nach **vorn** beugen, Nacken kühlen
+- **Nasenbluten:** Kopf leicht nach **vorn** beugen, Nase zudrücken, Nacken kühlen
+- **Verbrennung:** mit kaltem Wasser kühlen (nicht Eis); große Verbrennungen nur kühlen und Notruf
 - **Insektenstich:** kühlen; bei Stich im Mund oder Atemnot sofort 112
+- **Sturz:** Ruhe, Kühlung, Notruf bei Verdacht auf Bruch
 - Verletzte nicht allein lassen, zudecken, trösten
-
-In Klasse 3/4 kann die **stabile Seitenlage** geübt werden. Programme wie „Juniorhelfer“ (DRK) bieten Kurse für Grundschulkinder.
-
-> Selbstschutz zuerst: An Straßen und bei Gefahr Erwachsene holen.
-
-### Hilfe holen
-Kinder lernen, **Notfälle zu erkennen**, **Hilfe zu holen** und kleine **Erste-Hilfe-Maßnahmen** auszuführen. Wichtig sind **Ruhe bewahren**, **Erwachsene rufen**, **Notruf absetzen**.
-
-### Notrufnummern
-**112:** Feuerwehr und Rettungsdienst (europaweit). **110:** Polizei. **116 117:** Ärztlicher Bereitschaftsdienst. **Nummer gegen Kummer:** 116 111. Kinder üben, **in Ruhe zu sprechen**: Wer ruft an? Was ist passiert? Wo? Wie viele Verletzte? Warten auf Rückfragen. Das Telefon **erst auflegen, wenn die Leitstelle es sagt**.
-
-### Die W-Fragen beim Notruf
-**Wo** ist es passiert? **Wer** ruft an? **Was** ist passiert? **Wie viele** Verletzte? **Warten** auf Rückfragen. Der Merkzettel am Telefon kann helfen.
-
-### Kleine Erste Hilfe
-Kleine Wunden **sauber machen** und mit **Pflaster** versorgen; bei Nasenbluten **Kopf leicht nach vorn**, Nase zudrücken, kalter Umschlag; bei Verbrennungen **mit kaltem Wasser kühlen** (nicht Eis), große Verbrennungen nur kühlen und Notruf; bei Insektenstich kühlen; bei Sturz **Ruhe, Kühlung, Notruf** bei Verdacht auf Bruch. Medikamente nur durch Erwachsene.
+- Medikamente nur durch Erwachsene
 
 ### Stabile Seitenlage
-Bewusstlose Person, die atmet: **stabile Seitenlage** (Atemwege frei halten) und **Notruf 112**. Kinder lernen in der Grundschule nur die Grundidee; Üben in Kursen (z. B. Juniorhelfer).
+Eine bewusstlose Person, die atmet, kommt in die **stabile Seitenlage** (Atemwege frei halten), dazu **Notruf 112**. In Klasse 3/4 kann die Seitenlage in ihrer Grundidee geübt werden; Programme wie „Juniorhelfer“ (DRK) bieten Kurse für Grundschulkinder.
+
+> Selbstschutz zuerst: An Straßen und bei Gefahr Erwachsene holen.
 
 ## Typische Fehler
 - Bei Nasenbluten den Kopf nach hinten legen (Blut läuft in den Hals).
@@ -79,11 +75,8 @@ Pflaster, Mullbinde, Dreiecktuch, Verbandschere, Handschuhe, Rettungsdecke anseh
 
 ## Unterrichtsideen
 - **Juniorhelfer-Kurs** mit dem DRK oder anderen Hilfsorganisationen.
-- **Besuch** der Rettungswache.
-- **Notruf-Telefon** zum Üben.
-- **Juniorhelfer-Kurs mit dem DRK oder anderen Hilfsorganisationen.**
 - **Besuch der Rettungswache oder Feuerwehr.**
-- **Notruf-Telefon zum Üben.**
+- **Notruf-Telefon** zum Üben.
 - **Erste-Hilfe-Ecke im Klassenzimmer.**
 - **Rollenspiele:** Unfall im Schulhof.
 - **Sicherheit zuhause:** Gefahrenstellen finden.
@@ -104,11 +97,9 @@ Pflaster, Mullbinde, Dreiecktuch, Verbandschere, Handschuhe, Rettungsdecke anseh
 - **Hinweis:** Kinder nicht überfordern; Ziel: Hilfe holen, nicht medizinisch behandeln.
 
 ## Wortschatz
-- Notruf: Anruf in einer Notlage
+- Notruf: Anruf bei Rettungsdienst
 - Leitstelle: dort kommt der Notruf an
 - stabile Seitenlage: sichere Lage für Bewusstlose
-- Notruf: Anruf bei Rettungsdienst
-- Leitstelle: Zentrale für Notrufe
 - Ersthelfer: Person, die zuerst hilft
 - Verband: Schutz einer Wunde
 

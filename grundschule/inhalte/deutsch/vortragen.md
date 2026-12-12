@@ -8,32 +8,25 @@ bild: deutsch/praesentieren.svg
 schlagworte: Vortrag, Referat, Präsentation, Stichwortzettel, Plakat, Buchvorstellung, Gedichtvortrag, Feedback
 ---
 ## Sachinfo
-Ab Klasse 3 halten Kinder **kleine Vorträge**: Buchvorstellungen, Sachreferate, Gedichtvorträge. Sie lernen, sich **vorzubereiten**, **frei zu sprechen** und **Medien** (Plakat, Bilder, digitale Folien) einzusetzen.
-
-### Aufbau eines Vortrags
-1. **Einleitung:** Thema nennen, Neugier wecken
-2. **Hauptteil:** 3–5 wichtige Informationen, geordnet
-3. **Schluss:** Zusammenfassung, eigene Meinung, Fragen
-
-### Stichwortzettel
-Nur Schlüsselwörter, groß geschrieben, nummeriert. Kein ganzer Text – sonst wird abgelesen.
-
-### Vortragsweise
-Laut und deutlich, Blickkontakt, ruhige Körperhaltung, Pausen.
-
-> Kriterien vorher bekannt geben: Dann können Mitschüler gezieltes Feedback geben.
-
 ### Vortrag und Präsentation
-Kinder lernen, **Wissen und Ideen** vor anderen vorzustellen. Das umfasst die **Vorbereitung** (Thema wählen, Informationen sammeln, Stichwörter notieren), die **Gestaltung** (Plakat, Bilder, Modelle) und den **Auftritt** (laut, deutlich, mit Blickkontakt). Der Vortrag fördert Sprechen, Strukturieren und Selbstvertrauen.
+Ab Klasse 3 halten Kinder **kleine Vorträge**: Buchvorstellungen, Sachreferate, Gedichtvorträge. Sie lernen, **Wissen und Ideen** vor anderen vorzustellen. Das umfasst die **Vorbereitung** (Thema wählen, Informationen sammeln, Stichwörter notieren), die **Gestaltung** mit **Medien** (Plakat, Bilder, Modelle, digitale Folien) und den **Auftritt** (frei, laut und deutlich sprechen, mit Blickkontakt). Der Vortrag fördert Sprechen, Strukturieren und Selbstvertrauen.
 
 ### Aufbau
-**Einleitung** (Wer bin ich, was ist mein Thema?), **Hauptteil** (wichtige Informationen in sinnvoller Reihenfolge), **Schluss** (Zusammenfassung, Frage ans Publikum). Ein **Stichwortzettel** statt vollständiger Sätze verhindert Ablesen.
+1. **Einleitung:** Wer bin ich, was ist mein Thema? Neugier wecken
+2. **Hauptteil:** 3–5 wichtige Informationen in sinnvoller Reihenfolge
+3. **Schluss:** Zusammenfassung, eigene Meinung, Frage ans Publikum
+
+### Stichwortzettel
+Nur Schlüsselwörter, groß geschrieben, nummeriert. Kein ganzer Text und keine vollständigen Sätze – sonst wird abgelesen.
 
 ### Vortragsweise
+
 Laut und deutlich sprechen, Tempo variieren, Pausen machen, Blickkontakt halten, Körperhaltung beachten, Medien gezielt nutzen (Bilder statt Textwände). Beim Zuhören üben die anderen Kinder, **Fragen** zu stellen und **Feedback** zu geben.
 
 ### Rückmeldung
 Nach dem Vortrag: Was war gut? Was kann man verbessern? Kriterienkarte („Ich spreche laut“, „Ich schaue die Zuhörer an“) hilft bei **fairer Bewertung**. Videofeedback kann zusätzlich helfen.
+
+> Kriterien vorher bekannt geben: Dann können Mitschüler gezieltes Feedback geben.
 
 ## Typische Fehler
 - Ablesen eines ganzen Textes.
@@ -59,12 +52,9 @@ Schreib auf deinen **Stichwortzettel** nur wichtige Wörter. Schau beim Sprechen
 - ★★★ Gib Feedback mit dem Bewertungsbogen: Inhalt, Sprache, Plakat. => individuell
 
 ## Unterrichtsideen
-- **Expertenstunde:** Jedes Kind ist Experte für ein Hobby.
-- **Buchkoffer:** Wöchentlich stellt ein Kind ein Buch vor.
-- **Videofeedback:** Vortrag aufnehmen und selbst anschauen.
 - **Expertenstunde:** Kinder stellen ihr Lieblingsthema (Tiere, Hobby, Land) vor.
-- **Buchkoffer:** Ein Lieblingsbuch mit Gegenständen aus der Handlung vorstellen.
-- **Videofeedback:** Vorträge filmen, gemeinsam auswerten.
+- **Buchkoffer:** Wöchentlich stellt ein Kind ein Buch vor. Ein Lieblingsbuch mit Gegenständen aus der Handlung vorstellen.
+- **Videofeedback:** Vorträge filmen, selbst anschauen und gemeinsam auswerten.
 - **Plakat gestalten:** Informationen übersichtlich und ansprechend darstellen.
 - **Vortrag mit Modell:** Etwas vorführen (Experiment, Basteln, Rezept).
 - **Zeitschaltuhr:** Vorträge zwischen 2 und 5 Minuten üben.

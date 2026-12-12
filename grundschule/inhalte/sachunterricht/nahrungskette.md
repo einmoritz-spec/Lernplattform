@@ -8,34 +8,25 @@ bild: sachunterricht/nahrungskette.svg
 schlagworte: Nahrungskette, Nahrungsnetz, Produzent, Pflanzenfresser, Fleischfresser, Allesfresser, Räuber, Beute, Gleichgewicht, Artenschutz, Rote Liste, Biodiversität, Wolf, Luchs
 ---
 ## Sachinfo
-In der Natur sind Lebewesen durch **Nahrungsbeziehungen** verbunden. Eine **Nahrungskette** beginnt immer mit einer **Pflanze** (Erzeuger), die mit Sonnenlicht Nahrung herstellt (**Fotosynthese**, eigenes Thema). Dann folgen **Pflanzenfresser** und **Fleischfresser**:
+In der Natur sind Lebewesen durch **Nahrungsbeziehungen** verbunden. Eine **Nahrungskette** zeigt, wie Energie von Pflanzen zu Tieren übertragen wird. Sie beginnt immer mit einer **Pflanze** (Erzeuger, **Produzent**), die mit Sonnenlicht Nahrung herstellt (**Fotosynthese**, eigenes Thema). Dann folgen **Konsumenten** (Pflanzenfresser, Fleischfresser); dazu kommen **Destruenten** (Zersetzer: Pilze, Bakterien, Würmer):
 
-*Gras → Maus → Schlange → Bussard*
+*Gras → Maus → Schlange → Bussard*, *Gras → Hase → Fuchs*
 
-Der Pfeil bedeutet „wird gefressen von“. Weil die meisten Tiere mehrere Nahrungsquellen haben, entstehen **Nahrungsnetze**.
-
-### Gleichgewicht
-Räuber und Beute beeinflussen sich: Gibt es viele Mäuse, haben Füchse und Eulen genug Futter und bekommen mehr Junge. Fällt ein Glied weg, gerät das Netz durcheinander.
-
-### Artenvielfalt und Artenschutz
-**Biodiversität** ist die Vielfalt der Arten und Lebensräume. Viele Arten sind gefährdet; sie stehen auf der **Roten Liste**. Schutzmaßnahmen: Lebensräume erhalten, Schutzgebiete, Wiederansiedlung (z. B. **Luchs im Harz**), Rückkehr des **Wolfs**.
-
-> Zersetzer (Pilze, Bakterien, Regenwürmer) schließen den Kreislauf: Sie machen aus toten Pflanzen und Tieren wieder Nährstoffe für Pflanzen.
-
-### Wer frisst wen?
-Eine **Nahrungskette** zeigt, wie Energie von Pflanzen zu Tieren übertragen wird: **Produzenten** (Pflanzen) → **Konsumenten** (Pflanzenfresser, Fleischfresser) → **Destruenten** (Zersetzer: Pilze, Bakterien, Würmer). Beispiel: Gras → Hase → Fuchs. Die Pfeile bedeuten „wird gefressen von“.
+Der Pfeil bedeutet „wird gefressen von“.
 
 ### Nahrungsnetz
 In der Natur sind Ketten **verknüpft**: Ein Tier hat mehrere Nahrungsquellen und mehrere Fressfeinde. Das **Nahrungsnetz** zeigt Abhängigkeiten. Fällt eine Art weg, hat das Folgen für viele andere.
 
 ### Gleichgewicht
-In einem **Gleichgewicht** schwankt die Zahl der Tiere um einen Mittelwert. Beispiel: Viele Hasen → mehr Füchse → weniger Hasen → weniger Füchse. Menschen können das Gleichgewicht **stören** (Jagd, Lebensraumverlust, eingeschleppte Arten).
+Räuber und Beute beeinflussen sich: Gibt es viele Mäuse, haben Füchse und Eulen genug Futter und bekommen mehr Junge. Im **Gleichgewicht** schwankt die Zahl der Tiere um einen Mittelwert: viele Hasen → mehr Füchse → weniger Hasen → weniger Füchse. Fällt ein Glied weg, gerät das Netz durcheinander. Menschen können das Gleichgewicht **stören** (Jagd, Lebensraumverlust, eingeschleppte Arten).
 
 ### Artenvielfalt und Artenschutz
-**Biodiversität** ist Vielfalt von Arten, Lebensräumen und Genen. **Rote Listen** zeigen gefährdete Arten. Artenschutz: Lebensräume erhalten, nachhaltig wirtschaften, Pestizide reduzieren, Naturschutzgebiete, Schutz von Zugvögeln.
+**Biodiversität** ist die Vielfalt von Arten, Lebensräumen und Genen. Viele Arten sind gefährdet; sie stehen auf der **Roten Liste**. Artenschutz: Lebensräume erhalten, Naturschutzgebiete, nachhaltig wirtschaften, Pestizide reduzieren, Zugvögel schützen, Wiederansiedlung (z. B. **Luchs im Harz**), Rückkehr des **Wolfs**.
 
 ### Falsche Vorstellungen
 „Raubtiere sind böse“ stimmt nicht: Sie sind Teil des Gleichgewichts. „Tiere füttern hilft immer“ – Wildtiere sollten nicht gefüttert werden.
+
+> Zersetzer (Pilze, Bakterien, Regenwürmer) schließen den Kreislauf: Sie machen aus toten Pflanzen und Tieren wieder Nährstoffe für Pflanzen.
 
 ## Typische Fehler
 - Pfeile werden in die falsche Richtung gezeichnet.
@@ -61,8 +52,6 @@ Am Anfang steht immer eine **Pflanze**.
 - ★★★ Recherchiere: Welches Tier wurde in deinem Bundesland wieder angesiedelt? => z. B. der Luchs im Harz (seit 2000); der Wolf ist von selbst zurückgekehrt
 
 ## Unterrichtsideen
-- **Nahrungsnetz-Spiel** mit Wollknäuel: Jedes Kind ist ein Lebewesen.
-- **Rote-Liste-Plakat** zu Tieren der Region.
 - **Nahrungsnetz-Spiel mit Wollknäuel:** Kinder sind Pflanzen und Tiere, verbinden sich mit Wollfäden.
 - **Rote-Liste-Plakat zu Tieren der Region:** Gefährdete Arten recherchieren.
 - **Nahrungskettenkarten:** Eigene Ketten legen und erklären.

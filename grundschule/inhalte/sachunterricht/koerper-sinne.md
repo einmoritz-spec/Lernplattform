@@ -24,27 +24,24 @@ Seit Aristoteles spricht man von **fünf Sinnen**. Das ist eine starke Vereinfac
 - **Körpersinn (Tiefensensibilität)** – Sensoren in Muskeln, Sehnen und Gelenken melden Lage und Bewegung der Körperteile, auch mit geschlossenen Augen
 - **Wahrnehmung des Körperinneren (Interozeption)** – z. B. Hunger, Durst, Herzschlag, Atmung, Harndrang
 
-Sinne arbeiten oft zusammen: Wer die Nase zuhält, schmeckt weniger. Für das Gleichgewicht arbeiten Innenohr, Augen und Körpersinn zusammen.
-
-### Sinnesorgane schützen
-Nicht in die Sonne schauen, Sonnenbrille, Lärm vermeiden, Kopfhörer leise stellen, keine spitzen Gegenstände in Ohr oder Nase, Haut vor Sonne schützen (Sonnencreme, Kopfbedeckung).
-
-### Menschen mit Sinnesbeeinträchtigung
-Blinde Menschen lesen mit der **Blindenschrift** (Braille) und nutzen Blindenstock oder Blindenführhund. Gehörlose Menschen verständigen sich mit **Gebärdensprache**. Das Thema fördert Respekt und Rücksicht.
-
-> Körperteile, einschließlich der äußeren Geschlechtsmerkmale, werden mit den richtigen Wörtern benannt.
+Sinne arbeiten oft zusammen: Wer die Nase zuhält, schmeckt weniger – Geschmack hängt stark vom **Geruch** ab (bei Schnupfen schmeckt vieles fad). Für das Gleichgewicht arbeiten Innenohr, Augen und Körpersinn zusammen.
 
 ### Wahrnehmung im Gehirn
-Sinneszellen leiten **Reize** über **Nerven** zum **Gehirn**; dort entsteht die **Wahrnehmung**. Das Gehirn kann „getäuscht“ werden (optische Täuschungen, Tastsinn-Täuschungen). Sinne arbeiten zusammen: Geschmack ist stark vom **Geruch** abhängig (bei Schnupfen schmeckt vieles fad).
+Sinneszellen leiten **Reize** über **Nerven** zum **Gehirn**; dort entsteht die **Wahrnehmung**. Das Gehirn kann „getäuscht“ werden (optische Täuschungen, Tastsinn-Täuschungen).
 
 ### Besondere Fähigkeiten
 Menschen können ihre Sinne **trainieren**: Sehr gut riechen (Parfümeure), hören (Musiker), tasten (Blinde lesen Braille). Tiere haben oft **besondere Sinne** (Hunde riechen sehr gut, Fledermäuse nutzen Ultraschall, Bienen sehen UV-Licht).
 
 ### Sinnesorgane schützen
-Augen: Nicht zu nah am Bildschirm, Sonnenbrille, keine direkten Lichtquellen. Ohren: **Lärmschutz** (Kopfhörer nicht zu laut), keine Gegenstände ins Ohr. Haut: Sonnencreme. Nase und Zunge: Vorsicht bei heißen Speisen.
+- **Augen:** nicht in die Sonne oder direkte Lichtquellen schauen, Sonnenbrille, nicht zu nah am Bildschirm
+- **Ohren:** Lärm vermeiden, Kopfhörer leise stellen, keine Gegenstände ins Ohr
+- **Haut:** vor Sonne schützen (Sonnencreme, Kopfbedeckung)
+- **Nase und Zunge:** keine spitzen Gegenstände in die Nase, Vorsicht bei heißen Speisen
 
 ### Menschen mit Sinnesbeeinträchtigung
-Blinde und sehbehinderte Menschen nutzen **Blindenstock, Braille, Hörbücher, Assistenzhunde**; gehörlose und schwerhörige Menschen **Gebärdensprache, Hörgeräte, Cochlea-Implantate**. Kinder lernen **Respekt und Hilfsbereitschaft** und erleben, dass **Vielfalt** normal ist.
+Blinde und sehbehinderte Menschen lesen mit der **Blindenschrift** (Braille) und nutzen **Blindenstock, Hörbücher, Blindenführhund**. Gehörlose und schwerhörige Menschen verständigen sich mit **Gebärdensprache** und nutzen **Hörgeräte** oder **Cochlea-Implantate**. Das Thema fördert **Respekt, Rücksicht und Hilfsbereitschaft** – Vielfalt ist normal.
+
+> Körperteile, einschließlich der äußeren Geschlechtsmerkmale, werden mit den richtigen Wörtern benannt.
 
 ## Typische Fehler
 - „Der Mensch hat genau fünf Sinne.“ (Das ist die klassische Einteilung; dazu kommen u. a. Temperatur-, Schmerz-, Gleichgewichts- und Körpersinn.)
@@ -79,19 +76,14 @@ Filmdöschen mit Gewürzen, Kaffee, Zitrone füllen. Gleiche Gerüche finden.
 
 ### Blinder Fleck
 Auf ein Papier links ein Kreuz, rechts einen Punkt malen (ca. 8 cm Abstand). Linkes Auge zu, mit dem rechten das Kreuz ansehen und das Blatt langsam heranführen: Der Punkt verschwindet.
+
 ### Tast- und Fühlkasten
 Gegenstände in einem Karton (mit Loch) ertasten und benennen. Auch Stoffe, Naturmaterialien und Formen.
 
 ### Geschmackstest mit Nasenklammer
 Mit zugehaltener Nase Apfel, Kartoffel, Zwiebel probieren: Der Unterschied ist schwer zu schmecken. Ergebnis: Geruch ist wichtig für den Geschmack. (Allergien vorher klären!)
 
-### Blinder Fleck
-Ein Kreuz und einen Punkt auf Papier malen (ca. 8 cm Abstand); mit einem Auge das Kreuz fixieren und den Kopf langsam bewegen: Der Punkt verschwindet.
-
 ## Unterrichtsideen
-- **Sinnesparcours** mit Stationen.
-- **Körperumriss** auf Packpapier beschriften.
-- **Besuch** eines blinden Gastes oder eines Hörakustikers.
 - **Sinnesparcours mit Stationen:** Hören, Fühlen, Riechen, Schmecken, Sehen, dazu Balancieren (Gleichgewicht), Warm-kalt-Becher (Temperatur) und Augen-zu-Aufgaben (Körpersinn).
 - **Körperumriss auf Packpapier beschriften:** Sinnesorgane einzeichnen.
 - **Besuch eines blinden Gastes oder eines Hörakustikers:** Fragen stellen.
@@ -115,15 +107,13 @@ Ein Kreuz und einen Punkt auf Papier malen (ca. 8 cm Abstand); mit einem Auge da
 - **Sicherheit:** Allergien, Hygiene, keine Gerüche, die Kindern Probleme machen.
 
 ## Wortschatz
-- Sinnesorgan: Körperteil, mit dem wir wahrnehmen
-- Blindenschrift: Schrift aus fühlbaren Punkten
+- Sinnesorgan: Organ, mit dem wir Reize aus der Umwelt aufnehmen
+- Reiz: Signal aus der Umwelt
+- Nerven: Leitungen zum Gehirn
+- Blindenschrift (Braille): Schrift aus fühlbaren Punkten
 - Gleichgewichtssinn: sorgt dafür, dass wir nicht umfallen
 - Körpersinn: spürt, wo die Körperteile sind und wie sie sich bewegen
 - Temperatursinn: spürt Wärme und Kälte
-- Sinnesorgan: Organ zur Aufnahme von Reizen
-- Reiz: Signal aus der Umwelt
-- Nerven: Leitungen zum Gehirn
-- Braille: Blindenschrift
 
 ## Bücher und Medien
 - *Das kleine Ich bin ich* (Mira Lobe)

@@ -9,37 +9,22 @@ werkzeug: abc
 schlagworte: Alphabet, Abc, nachschlagen, Wörterbuch, Grundform, Leitwort, alphabetisch ordnen, Wörterliste, Duden
 ---
 ## Sachinfo
-Nachschlagen ist eine wichtige Rechtschreibhilfe. Voraussetzung ist ein sicheres **Alphabet** (vorwärts und rückwärts, Vorgänger und Nachfolger von Buchstaben) und die Fähigkeit, nach dem **2. und 3. Buchstaben** zu ordnen.
-
-### Nachschlagen in Schritten
-1. Ersten Buchstaben finden (Register, Daumenregister)
-2. Nach dem zweiten, dritten Buchstaben weiterblättern
-3. **Leitwörter** oben auf der Seite nutzen
-4. Gebeugte Wörter in der **Grundform** suchen: *lief → laufen, Bäume → Baum*
-
-### Ä, ö, ü und ß
-Umlaute werden im Wörterbuch wie a, o, u einsortiert, ß wie ss.
-
-### Digital
-Digitale Wörterbücher und die Suchfunktion bieten schnelle Hilfe, setzen aber auch voraus, dass man ungefähr weiß, wie das Wort beginnt.
-
-> Wörterbuchrallyes machen Nachschlagen zum Spiel.
-
-### Nachschlagen lernen
-Das Wörterbuch ist ein **Werkzeug für selbstständiges Schreiben**. Kinder lernen Alphabet, Aufbau (Leitwörter, Stichwörter, Hinweise), Schlüsselwörter und Grundformen. Auch **Wörterbuch-Apps** und Online-Wörterbücher gehören in den Unterricht.
+Das Wörterbuch ist ein **Werkzeug für selbstständiges Schreiben** und eine wichtige Rechtschreibhilfe. Voraussetzung ist ein sicheres **Alphabet** (vorwärts und rückwärts, Vorgänger und Nachfolger von Buchstaben) und die Fähigkeit, nach dem **2. und 3. Buchstaben** zu ordnen. Kinder lernen außerdem den Aufbau (Leitwörter, Stichwörter, Hinweise) und das Suchen in der Grundform.
 
 ### Schritte
-1. Wort in Grundform bringen (Verb: Infinitiv, Nomen: Einzahl, Adjektiv: Grundform).
-2. Anfangsbuchstaben finden.
-3. Zweite, dritte Buchstaben beachten.
-4. Leitwörter oben nutzen.
-5. Eintrag lesen (Mehrzahl, Hinweise, Beispielsatz).
+1. Wort in die **Grundform** bringen (Verb: Infinitiv, Nomen: Einzahl, Adjektiv: Grundform): *lief → laufen, Bäume → Baum*
+2. Ersten Buchstaben finden (Register, Daumenregister)
+3. Nach dem zweiten, dritten Buchstaben weiterblättern
+4. **Leitwörter** oben auf der Seite nutzen
+5. Eintrag lesen (Mehrzahl, Hinweise, Beispielsatz)
 
 ### Besonderheiten
 ä, ö, ü werden wie a, o, u sortiert; ß wie ss; Umlaute stehen im Alphabet bei den ursprünglichen Buchstaben. **Rechtschreibhilfen**: Lösungswörter verlängern, Wörter mit Strategien erschließen, dann prüfen.
 
 ### Digital
-Online-Wörterbücher bieten Vorlesefunktion und Beispielsätze; für Kinder zugängliche Seiten (z. B. Wörterbücher für die Grundschule) nutzen. Auch dort gilt: **Grundform eingeben**, Ergebnisse prüfen.
+Digitale Wörterbücher und Online-Wörterbücher bieten schnelle Hilfe, oft mit Vorlesefunktion und Beispielsätzen; für Kinder geeignet sind Wörterbücher für die Grundschule. Auch dort gilt: **Grundform eingeben**, Ergebnisse prüfen – und man muss ungefähr wissen, wie das Wort beginnt.
+
+> Wörterbuchrallyes machen Nachschlagen zum Spiel.
 
 ## Typische Fehler
 - Gebeugte Formen werden direkt gesucht (*lief*).
@@ -65,9 +50,6 @@ Suchst du *lief*? Schlag die **Grundform** *laufen* nach.
 - ★★★ Schlage nach: Wie trennt man „Fenster“? => Fens-ter
 
 ## Unterrichtsideen
-- **Abc-Lied** und Abc-Aufstellung der Klasse nach Vornamen.
-- **Wörterbuch-Wettlauf** in Teams.
-- **Eigenes Klassenwörterbuch** mit schwierigen Wörtern.
 - **Abc-Lied und Abc-Aufstellung:** Die Klasse stellt sich nach Vornamen auf.
 - **Wörterbuch-Wettlauf in Teams:** Wörter finden, Seitenzahl nennen.
 - **Eigenes Klassenwörterbuch:** Schwierige Wörter sammeln und alphabetisch ordnen.
@@ -94,9 +76,6 @@ Suchst du *lief*? Schlag die **Grundform** *laufen* nach.
 - Alphabet: Abc, Reihenfolge der Buchstaben
 - Leitwort: Wort oben auf der Wörterbuchseite
 - Grundform: Form, unter der ein Wort im Wörterbuch steht
-- Alphabet: Reihenfolge der Buchstaben
-- Leitwort: Wort oben auf der Wörterbuchseite
-- Grundform: Form eines Wortes im Wörterbuch
 - Stichwort: Wort, das man nachschlägt
 
 ## Bücher und Medien

@@ -8,29 +8,19 @@ bild: mathe/symmetrie.svg
 schlagworte: Achsensymmetrie, Spiegelachse, Symmetrieachse, spiegeln, Klecksbild, Faltschnitt, Spiegel, deckungsgleich
 ---
 ## Sachinfo
-Eine Figur ist **achsensymmetrisch**, wenn man sie entlang einer Linie so falten kann, dass beide Hälften genau aufeinanderliegen. Diese Linie heißt **Symmetrieachse** oder Spiegelachse.
-
-### Eigenschaften
-- Jeder Punkt hat auf der anderen Seite einen **Spiegelpunkt** im gleichen Abstand zur Achse.
-- Die Verbindungslinie von Punkt und Spiegelpunkt steht **senkrecht** auf der Achse.
-- Figuren können mehrere Achsen haben: Rechteck 2, Quadrat 4, Kreis unendlich viele.
-
-### Handlungsorientierte Zugänge
-Falten, Klecksbilder, Faltschnitte, Spiegeln mit dem Taschenspiegel, Nachzeichnen auf Kästchenpapier und am Geobrett.
-
-> Symmetrie ist überall: Schmetterlinge, Blätter, Gesichter, Verkehrszeichen, Buchstaben (A, H, M, O …).
-
 ### Spiegelsymmetrie
 Eine Figur ist **achsensymmetrisch**, wenn man sie so falten kann, dass beide Hälften genau aufeinanderliegen. Die Faltlinie ist die **Symmetrieachse**. Manche Figuren haben mehrere Achsen (Quadrat 4, Kreis unendlich viele), andere keine (Parallelogramm).
 
 ### Spiegeln und Ergänzen
-Beim **Spiegeln** entsteht zu jedem Punkt ein Bildpunkt mit gleichem Abstand zur Achse auf der anderen Seite. Das lässt sich mit Spiegel, Faltpapier, Pauspapier und am Gitter üben. Typischer Fehler: Die Figur wird einfach **verschoben** statt gespiegelt.
+Beim **Spiegeln** hat jeder Punkt auf der anderen Seite einen **Spiegelpunkt** im gleichen Abstand zur Achse; die Verbindungslinie von Punkt und Spiegelpunkt steht **senkrecht** auf der Achse. Üben lässt sich das handelnd: Falten, Klecksbilder, Faltschnitte, Taschenspiegel, Pauspapier, Nachzeichnen auf Kästchenpapier und am Geobrett. Typischer Fehler: Die Figur wird einfach **verschoben** statt gespiegelt.
 
 ### Weitere Symmetrien
 **Drehsymmetrie** (Figur passt nach einer Drehung auf sich selbst, z. B. Windrad), **Punktsymmetrie** und **Verschiebung** (Muster) sind Ausblicke für Klasse 4.
 
 ### Symmetrie im Alltag
 Schmetterlinge, Blätter, Gebäude, Logos, Buchstaben (A, H, M, O) – Symmetrie ist überall. Sie verbindet Mathematik mit Kunst, Natur und Technik.
+
+> Symmetrie ist überall: Schmetterlinge, Blätter, Gesichter, Verkehrszeichen, Buchstaben (A, H, M, O …).
 
 ## Typische Fehler
 - Beim Spiegeln wird verschoben statt gespiegelt.
@@ -57,11 +47,8 @@ Die Faltlinie heißt **Spiegelachse**. Halte einen Spiegel daran – du siehst w
 - ★★★ Spiegle eine Figur an zwei Achsen hintereinander. Was entsteht? => Stehen die Achsen senkrecht zueinander, entsteht eine Drehung um 180°.
 
 ## Unterrichtsideen
-- **Klecksbilder** mit Wasserfarben.
-- **Spiegelbuch:** Zwei Spiegel im Winkel, ein Muster darunter – wie viele Bilder siehst du?
-- **Symmetrie-Fotojagd** im Schulgelände.
 - **Klecksbilder:** Farbe auf Papier, falten, öffnen – symmetrische Bilder.
-- **Spiegelbuch:** Mit dem Spiegel Figuren ergänzen und Achsen finden.
+- **Spiegelbuch:** Zwei Spiegel im Winkel, ein Muster darunter – wie viele Bilder siehst du? Mit dem Spiegel Figuren ergänzen und Achsen finden.
 - **Symmetrie-Fotojagd:** Symmetrische Dinge im Schulgelände fotografieren.
 - **Faltschnitte:** Aus gefaltetem Papier Sterne, Herzen oder Girlanden schneiden.
 - **Buchstaben-Forschung:** Welche Buchstaben sind symmetrisch (waagerecht, senkrecht)?
@@ -85,10 +72,9 @@ Die Faltlinie heißt **Spiegelachse**. Halte einen Spiegel daran – du siehst w
 ## Wortschatz
 - symmetrisch: beide Hälften sind gleich
 - Spiegelachse: Linie, an der gespiegelt wird
-- spiegeln: eine Figur genau gegenüber abbilden
+- spiegeln: Figur auf die andere Seite der Achse abbilden
 - deckungsgleich: passt genau aufeinander
 - Symmetrieachse: Linie, an der man falten kann
-- spiegeln: Figur auf die andere Seite der Achse abbilden
 - Spiegelbild: Bild, das durch Spiegeln entsteht
 - Drehsymmetrie: Figur passt nach Drehung auf sich selbst
 

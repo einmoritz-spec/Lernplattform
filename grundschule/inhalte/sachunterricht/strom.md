@@ -8,37 +8,23 @@ bild: sachunterricht/stromkreis.svg
 schlagworte: Strom, Stromkreis, Batterie, Lämpchen, Kabel, Schalter, Leiter, Nichtleiter, Isolator, Reihenschaltung, Parallelschaltung, Steckdose, Gefahr, Energie sparen
 ---
 ## Sachinfo
-Elektrischer Strom fließt nur in einem **geschlossenen Stromkreis**: von einem Pol der **Batterie** durch Kabel und **Lämpchen** zum anderen Pol. Ist der Kreis unterbrochen, leuchtet das Lämpchen nicht. Ein **Schalter** öffnet und schließt den Kreis.
-
-### Leiter und Nichtleiter
-- **Leiter:** Metalle (Kupfer, Eisen, Alu), Graphit (Bleistiftmine), Wasser mit Salz
-- **Nichtleiter (Isolatoren):** Kunststoff, Holz, Glas, Gummi, Papier
-
-Kabel haben einen Metallkern und eine Kunststoffhülle.
-
-### Schaltungen (Klasse 4)
-- **Reihenschaltung:** Lämpchen hintereinander – geht eins kaputt, gehen alle aus
-- **Parallelschaltung:** Lämpchen nebeneinander – jedes hat seinen eigenen Weg
-
-### Sicherheit
-Versuche **nur mit Batterien** (4,5 V). Strom aus der **Steckdose ist lebensgefährlich**. Nie Geräte mit nassen Händen anfassen, keine Drachen an Stromleitungen, Abstand zu Oberleitungen an Bahnstrecken.
-
-> Strom sparen: Licht aus, Geräte ganz ausschalten statt Stand-by.
-
 ### Strom und Stromkreis
-Strom fließt nur im **geschlossenen Stromkreis**: Stromquelle (Batterie), **Leitungen**, **Verbraucher** (Lampe, Motor) und **Schalter**. Bei geöffnetem Schalter ist der Kreis unterbrochen: kein Strom. **Spannung** (Volt) und **Stromstärke** (Ampere) sind für Grundschule nur kurz anzusprechen.
+Elektrischer Strom fließt nur in einem **geschlossenen Stromkreis**: von einem Pol der Stromquelle (**Batterie**) durch **Leitungen** und **Verbraucher** (Lämpchen, Motor) zum anderen Pol. Ein **Schalter** öffnet und schließt den Kreis; ist er offen, ist der Kreis unterbrochen, und das Lämpchen leuchtet nicht. **Spannung** (Volt) und **Stromstärke** (Ampere) werden in der Grundschule nur kurz angesprochen.
 
 ### Leiter und Nichtleiter
 **Leiter**: Metalle (Kupfer, Eisen, Alu), Graphit, Salzwasser. **Nichtleiter (Isolatoren)**: Kunststoff, Gummi, Holz, Glas, Papier. Kabel haben **Kupferadern** mit **Kunststoffhülle**.
 
 ### Schaltungen (Klasse 4)
-**Reihenschaltung**: Lampen hintereinander, leuchten schwächer, fällt eine aus, gehen alle aus. **Parallelschaltung**: Lampen nebeneinander, hell, jede für sich. Haushalt: **Parallelschaltung**.
+- **Reihenschaltung:** Lämpchen hintereinander – sie leuchten schwächer; geht eins kaputt, gehen alle aus
+- **Parallelschaltung:** Lämpchen nebeneinander – jedes hat seinen eigenen Weg, leuchtet hell und funktioniert für sich. Im Haushalt sind Geräte parallel geschaltet.
 
 ### Stromerzeugung
 Batterie (chemisch), **Solarzelle**, **Windkraft**, **Wasserkraft**, **Kohle, Gas** (fossil), **Kernkraft**. **Erneuerbare Energien** (Sonne, Wind, Wasser) schonen das Klima.
 
 ### Sicherheit
-**Nie Steckdose** anfassen oder etwas hineinstecken. **Nie Freileitungen**, Strommasten, Trafohäuser. **Kein Strom aus Haushaltssteckdose** für Versuche; **nur Batterien** (max. 4,5 V). Elektrogeräte nicht mit Wasser, nie in Badewanne.
+Versuche **nur mit Batterien** (höchstens 4,5 V). Strom aus der **Steckdose ist lebensgefährlich**: nie etwas hineinstecken, nie für Versuche nutzen. Elektrogeräte nie mit nassen Händen anfassen und nie in die Nähe von Wasser (Badewanne) bringen. Abstand zu Freileitungen, Strommasten, Trafohäusern und Oberleitungen an Bahnstrecken; keine Drachen an Stromleitungen.
+
+> Strom sparen: Licht aus, Geräte ganz ausschalten statt Stand-by.
 
 ## Typische Fehler
 - „Der Strom wird im Lämpchen verbraucht.“ (Er fließt durch; Energie wird umgewandelt.)
@@ -64,20 +50,15 @@ Strom aus der **Steckdose** ist **gefährlich**! Experimentiere nur mit **Batter
 
 ## Versuche
 ### Leitertester
-Stromkreis mit einer Lücke bauen. Gegenstände in die Lücke halten: Leuchtet das Lämpchen, leitet der Stoff.
+Stromkreis mit einer Lücke bauen. Gegenstände in die Lücke halten oder einbauen (Münze, Büroklammer, Gummi, Holz, Radiergummi): Leuchtet das Lämpchen, leitet der Stoff.
+
 ### Einfachen Stromkreis bauen
 Batterie, Lampe und zwei Kabel: Wie muss man sie verbinden, damit sie leuchtet? Mehrere Versuche, dann Schalter einbauen.
-
-### Leiter prüfen
-Verschiedene Gegenstände in den Stromkreis einbauen: Münze, Büroklammer, Gummi, Holz, Radiergummi. Lampe leuchtet = Leiter.
 
 ## Unterrichtsideen
 - **Elektro-Werkstatt** mit Experimentierkästen.
 - **Leuchtende Weihnachtskarte** mit LED und Knopfzelle.
-- **Strom-Detektive:** Stand-by-Geräte in der Schule finden.
-- **Elektro-Werkstatt mit Experimentierkästen.**
-- **Leuchtende Weihnachtskarte mit LED und Knopfzelle.**
-- **Strom-Detektive:** Geräte im Haushalt, Stromverbrauch.
+- **Strom-Detektive:** Stand-by-Geräte in der Schule finden. Geräte im Haushalt, Stromverbrauch.
 - **Taschenlampe bauen.**
 - **Elektro-Quiz-Spiel (Schaltbrett).**
 - **Besuch im Elektrizitätswerk oder Stadtwerke.**

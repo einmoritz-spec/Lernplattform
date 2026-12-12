@@ -9,33 +9,18 @@ werkzeug: wortarten
 schlagworte: Adjektiv, Wiewort, Eigenschaftswort, steigern, Grundstufe, Vergleichsstufe, Höchststufe, Komparativ, Superlativ, Gegenteil, Wortfeld
 ---
 ## Sachinfo
-**Adjektive** beschreiben, **wie** jemand oder etwas ist: *groß, rot, freundlich, schnell*. Sie werden kleingeschrieben und können vor einem Nomen stehen (*der große Hund*) – dann passen sie ihre Endung an – oder nach einem Verb (*der Hund ist groß*).
+**Adjektive** (Wiewörter, Eigenschaftswörter) beschreiben, **wie** jemand oder etwas ist: *groß, rot, freundlich, schnell, kalt*. Sie werden **kleingeschrieben** und können **gesteigert** werden. Sie stehen vor einem Nomen (*der große Hund*) – dann passen sie ihre Endung an (*ein großer Hund, einem großen Hund*) – oder nach einem Verb (*der Hund ist groß*).
 
 ### Steigerung (Vergleichsstufen)
-- **Grundstufe:** groß
-- **Vergleichsstufe:** größer (… als)
-- **Höchststufe:** am größten
-
-Unregelmäßig: *gut – besser – am besten, viel – mehr – am meisten, gern – lieber – am liebsten*.
-
-Vergleich: **so … wie** bei Gleichheit (*so groß wie*), **… als** bei Ungleichheit (*größer als*).
-
-### Adjektive beim Schreiben
-Treffende Adjektive machen Beschreibungen und Erzählungen anschaulich. Wortfelder (Farbe, Gefühl, Geschmack) erweitern den Wortschatz.
-
-> Nicht jedes Adjektiv lässt sich steigern: *tot, schwanger, rund* (eigentlich).
-
-### Adjektive beschreiben
-Adjektive (Wiewörter, Eigenschaftswörter) sagen, **wie etwas ist**: groß, rot, freundlich, kalt. Sie werden **kleingeschrieben**, **gesteigert** (Positiv, Komparativ, Superlativ) und **dekliniert** (ein großer Hund, einem großen Hund).
-
-### Steigerung
 **Grundstufe** (schnell), **Höherstufe** (schneller), **Höchststufe** (am schnellsten). Unregelmäßig: gut – besser – am besten, viel – mehr – am meisten, gern – lieber – am liebsten. **Umlaute** (groß – größer – am größten). Nicht alle Adjektive lassen sich steigern (tot, schwanger, einzig).
 
 ### Adjektive beim Schreiben
-Treffende Adjektive machen Beschreibungen **genau** und Geschichten **lebendig**. Aber: **Nicht zu viele**, sondern **passende**. **Wortfelder** (schön – hübsch, prächtig, reizend; kalt – eisig, kühl, frostig) bereichern Sprache.
+Treffende Adjektive machen Beschreibungen **genau** und Geschichten **lebendig**. Aber: **Nicht zu viele**, sondern **passende**. **Wortfelder** (Farbe, Gefühl, Geschmack; schön – hübsch, prächtig, reizend; kalt – eisig, kühl, frostig) erweitern den Wortschatz.
 
 ### Adjektive und Vergleich
 Mit **wie** (so groß wie) und **als** (größer als) werden Vergleiche gebildet. Dichterische Vergleiche („schnell wie der Blitz“) fördern Kreativität.
+
+> Nicht jedes Adjektiv lässt sich steigern: *tot, schwanger, rund* (eigentlich).
 
 ## Typische Fehler
 - *größer wie* statt *größer als*.
@@ -62,12 +47,9 @@ Du kannst sie **steigern**: schnell – schneller – am schnellsten.
 - ★★★ Verbessere die Beschreibung mit treffenden Adjektiven: „Das Haus ist schön.“ => z. B. „Das alte Fachwerkhaus hat rote Fensterläden und einen verwilderten Garten.“
 
 ## Unterrichtsideen
-- **Adjektiv-Fühlkiste:** Gegenstände ertasten und beschreiben.
-- **Steigerungs-Treppe** mit Wortkarten.
-- **Elfchen** mit vielen Adjektiven.
 - **Adjektiv-Fühlkiste:** Gegenstände fühlen und beschreiben (rau, weich, spitz).
 - **Steigerungs-Treppe mit Wortkarten:** Stufen von Positiv bis Superlativ.
-- **Elfchen mit vielen Adjektiven.**
+- **Elfchen** mit vielen Adjektiven.
 - **Adjektiv-Sammlung für Gefühle:** Wortfeld Freude, Angst, Wut.
 - **Gegenteile-Memory:** groß – klein, warm – kalt.
 - **Wetterbericht:** Adjektive zum Wetter sammeln.
@@ -91,10 +73,8 @@ Du kannst sie **steigern**: schnell – schneller – am schnellsten.
 - Adjektiv: Wiewort, Eigenschaftswort
 - steigern: Vergleichsstufen bilden
 - Wortfeld: Wörter mit ähnlicher Bedeutung
-- Adjektiv: Eigenschaftswort
 - Komparativ: Höherstufe (größer)
 - Superlativ: Höchststufe (am größten)
-- Wortfeld: Wörter mit ähnlicher Bedeutung
 
 ## Bücher und Medien
 - ANTON-App: Adjektive

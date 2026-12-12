@@ -8,39 +8,34 @@ bild: deutsch/sprechblasen.svg
 schlagworte: Gesprächsregeln, Klassenrat, Sitzkreis, Feedback, Ich-Botschaft, Konflikt, diskutieren, moderieren, Redekette
 ---
 ## Sachinfo
-Gesprächskompetenz ist eine Grundlage für Lernen und Zusammenleben. Kinder lernen, **Gesprächsregeln zu entwickeln und einzuhalten**, auf Beiträge anderer **einzugehen**, ihre **Meinung zu begründen** und Konflikte **lösungsorientiert** zu besprechen.
-
-### Gesprächsregeln
-Regeln wirken am besten, wenn die Klasse sie selbst erarbeitet und mit Symbolen sichtbar macht:
-- Ich höre zu, wenn jemand spricht.
-- Ich lasse andere ausreden.
-- Ich melde mich.
-- Ich spreche freundlich und sage, wenn ich etwas nicht verstehe.
-- Ich gehe auf das ein, was mein Vorredner gesagt hat.
-
-### Gesprächsformen in der Grundschule
-Erzählkreis, Klassenrat, Diskussion, Partnergespräch, Schreibkonferenz, Feedbackrunde. In Klasse 3/4 übernehmen Kinder Rollen wie **Moderator**, Zeitwächter oder Protokollant.
-
-### Ich-Botschaften
-In Konflikten helfen Ich-Botschaften: „Ich ärgere mich, wenn du mein Lineal nimmst, ohne zu fragen.“ statt „Du nimmst immer meine Sachen!“
-
-> Feedback-Regel: erst etwas Gelungenes nennen, dann einen Tipp geben.
-
-### Gespräche als Lerngegenstand
-Sprechen und Zuhören sind nicht nur Mittel, sondern **eigener Lernbereich**. Kinder lernen, einander zuzuhören, sich zu beteiligen, Beiträge aufzugreifen und Konflikte sprachlich zu lösen. Gesprächsregeln entstehen am wirksamsten **gemeinsam**: Die Klasse sammelt, was ein gutes Gespräch braucht, und hängt die Regeln sichtbar auf.
+Gesprächskompetenz ist eine Grundlage für Lernen und Zusammenleben: Sprechen und Zuhören sind nicht nur Mittel, sondern **eigener Lernbereich**. Kinder lernen, einander zuzuhören, sich zu beteiligen, auf Beiträge anderer **einzugehen**, ihre **Meinung zu begründen** und Konflikte **lösungsorientiert** und sprachlich zu lösen.
 
 ### Typische Regeln
-Aussprechen lassen, einander anschauen, beim Thema bleiben, sich melden, auf Beiträge eingehen, freundlich bleiben, keine Auslachen oder Abwerten. Besser als Verbote sind **positiv formulierte Regeln** („Ich höre zu, wenn andere sprechen“).
+Gesprächsregeln wirken am besten, wenn die Klasse sie **gemeinsam** erarbeitet (Was braucht ein gutes Gespräch?) und mit Symbolen sichtbar aufhängt. Besser als Verbote sind **positiv formulierte Regeln**:
+- Ich höre zu, wenn jemand spricht, und schaue ihn an.
+- Ich lasse andere ausreden.
+- Ich melde mich.
+- Ich bleibe beim Thema.
+- Ich gehe auf das ein, was mein Vorredner gesagt hat.
+- Ich spreche freundlich und sage, wenn ich etwas nicht verstehe.
+- Niemand wird ausgelacht oder abgewertet.
 
 ### Gesprächsformen
-- **Erzählkreis:** freier Austausch, jeder kommt dran.
-- **Klassenrat:** Anliegen, Lob, Konflikte, Beschlüsse mit Protokoll.
-- **Partner- und Gruppengespräch:** Austausch zu Aufgaben (Think – Pair – Share).
-- **Diskussion:** Argumente austauschen, Meinungen begründen.
-- **Fishbowl:** Innenkreis diskutiert, Außenkreis beobachtet.
+- **Erzählkreis:** freier Austausch, jeder kommt dran
+- **Klassenrat:** Anliegen, Lob, Konflikte, Beschlüsse mit Protokoll
+- **Partner- und Gruppengespräch:** Austausch zu Aufgaben (Think – Pair – Share)
+- **Diskussion:** Argumente austauschen, Meinungen begründen
+- **Fishbowl:** Innenkreis diskutiert, Außenkreis beobachtet
+- **Schreibkonferenz, Feedbackrunde**
+
+In Klasse 3/4 übernehmen Kinder Rollen wie **Moderator**, Zeitwächter oder Protokollant.
 
 ### Ich-Botschaften und Feedback
-Statt Vorwürfen („Du nervst!“) sagen Kinder, was sie **fühlen und brauchen** („Ich bin verärgert, weil ich nicht ausreden durfte. Ich möchte, dass du mich ausreden lässt.“). Feedback folgt der Reihenfolge: **Positives – Verbesserungsvorschlag**.
+Statt Vorwürfen („Du nervst!“, „Du nimmst immer meine Sachen!“) sagen Kinder, was sie **fühlen und brauchen**: „Ich ärgere mich, wenn du mein Lineal nimmst, ohne zu fragen.“ – „Ich bin verärgert, weil ich nicht ausreden durfte. Ich möchte, dass du mich ausreden lässt.“
+
+Feedback folgt der Reihenfolge: **Positives – Verbesserungsvorschlag**.
+
+> Feedback-Regel: erst etwas Gelungenes nennen, dann einen Tipp geben.
 
 ## Typische Fehler
 - Beiträge werden aneinandergereiht, ohne aufeinander einzugehen.
@@ -67,13 +62,11 @@ Sag, was **du** fühlst: „**Ich** bin traurig, weil …“ Das hilft beim Stre
 - ★★★ Beobachte ein Gespräch und notiere, welche Regeln eingehalten wurden. => Beobachtungsbogen
 
 ## Unterrichtsideen
-- **Gesprächsregeln-Plakat** mit Symbolen (Ohr, Hand, Mund).
-- **Redestein / Redeball:** Nur wer ihn hält, spricht.
-- **Klassenrat** wöchentlich mit Wandzeitung (Ich lobe …, Ich kritisiere …, Ich wünsche mir …).
-- **Fishbowl:** Innenkreis diskutiert, Außenkreis beobachtet.
 - **Regeln-Plakat gemeinsam entwickeln:** Mit Symbolen (Ohr, Hand, Mund, Augen) und eigenen Zeichnungen gestalten.
-- **Redestein oder Redeball:** Nur wer den Gegenstand hat, darf sprechen.
+- **Redestein / Redeball:** Nur wer ihn hält, spricht.
 - **Klassenrat einführen:** Wöchentlich mit Wandzeitung (Ich lobe / Ich kritisiere / Ich wünsche); Rollen (Leitung, Protokoll, Zeitwächter) wechseln.
+- **Fishbowl:** Innenkreis diskutiert, Außenkreis beobachtet.
+- **Redestein oder Redeball:** Nur wer den Gegenstand hat, darf sprechen.
 - **Streitschlichter:** Kinder ausbilden, die Konflikte in der Pause begleiten.
 - **Gefühlskarten:** Gefühle benennen und passende Ich-Botschaften formulieren.
 - **Rollenspiele:** Schwierige Gesprächssituationen (Entschuldigung, Nein-Sagen, Bitte) spielen.

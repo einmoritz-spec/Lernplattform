@@ -9,48 +9,36 @@ bild: sachunterricht/bundesland-th.svg
 schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise
 ---
 ## Sachinfo
-**Thüringen** wird das **„grüne Herz Deutschlands“** genannt, weil es in der Mitte liegt und viel Wald hat. Es hat rund **2,1 Millionen Einwohner**. **Landeshauptstadt** ist **Erfurt**.
-
-### Aufbau
-Thüringen hat **17 Landkreise** und **5 kreisfreie Städte** (Erfurt, Gera, Jena, Suhl, Weimar). Nachbarländer: Niedersachsen, Sachsen-Anhalt, Sachsen, Bayern und Hessen.
+### Thüringen im Überblick
+**Thüringen** liegt in der **Mitte Deutschlands** und wird wegen seiner Lage und seiner vielen Wälder das **„grüne Herz Deutschlands“** genannt. Es hat rund **2,1 Millionen Einwohner**. **Landeshauptstadt** ist **Erfurt**. Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenburg. Nachbarn: Niedersachsen, Sachsen-Anhalt, Sachsen, Bayern, Hessen.
 
 ### Landschaft
-- **Thüringer Wald** mit dem **Rennsteig** (berühmter Kammweg) und dem **Großen Beerberg** (983 m, höchster Berg)
-- Thüringer Schiefergebirge, Südharz, Rhön, Kyffhäuser, Hainich
+- **Thüringer Wald** mit dem **Rennsteig** (berühmter Kammweg und Wanderweg) und dem **Großen Beerberg** (983 m, höchster Berg)
+- Thüringer Schiefergebirge, Rhön, Südharz, Kyffhäuser, Hainich, Saaletal
 - **Thüringer Becken** mit fruchtbaren Böden
 - **Flüsse:** Saale, Werra, Unstrut, Ilm, Gera, Weiße Elster
+- **Stauseen:** Bleiloch, Hohenwarte (Saalekaskade)
 
 ### Natur und Kultur
-- **Nationalpark Hainich** mit alten Buchenwäldern (UNESCO-Weltnaturerbe) und Baumkronenpfad
-- **Wartburg** bei Eisenach (UNESCO): Martin Luther übersetzte hier das Neue Testament
-- **Weimar:** Stadt von Goethe und Schiller; Gründungsort des **Bauhauses**
-- **Erfurt:** Dom und Severikirche, Krämerbrücke, mittelalterliches jüdisches Erbe (UNESCO)
+- **Nationalpark Hainich** (alte Buchenwälder, UNESCO-Weltnaturerbe) mit Baumkronenpfad
+- **Wartburg** bei Eisenach (UNESCO): Luther übersetzte hier das Neue Testament
+- **Weimar:** Stadt von Goethe und Schiller, Gründungsort des **Bauhauses**; Zwiebelmarkt
+- **Erfurt:** Dom und Severikirche, Krämerbrücke, Altstadt, mittelalterliches jüdisches Erbe (UNESCO)
 - **Jena:** Optik und Forschung (Carl Zeiss), Zeiss-Planetarium
 - **Kyffhäuser:** Sage von Kaiser Barbarossa
-- Thüringer Klöße und Rostbratwurst
-
-### Wappen
-Ein rot-weiß gestreifter **Löwe** auf blauem Grund, umgeben von **acht silbernen Sternen**.
-
-> In Thüringen heißt das Fach „Heimat- und Sachkunde“ – Heimat ist ausdrücklich Lehrplanthema.
-
-### Thüringen im Überblick
-Thüringen liegt in der **Mitte Deutschlands**. **Landeshauptstadt: Erfurt**. Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenburg. Nachbarn: Niedersachsen, Sachsen-Anhalt, Sachsen, Bayern, Hessen. Es heißt „**Das grüne Herz Deutschlands**“.
-
-### Landschaft
-**Thüringer Wald** mit **Rennsteig** (Wanderweg), **Thüringer Becken** (fruchtbar), **Rhön**, **Harz** (Südharz), **Kyffhäuser**, **Saaletal**. Höchster Berg: **Großer Beerberg (983 m)**. Flüsse: **Saale, Werra, Unstrut, Ilm, Gera**. Stauseen: Bleiloch, Hohenwarte (Saalekaskade).
-
-### Natur und Kultur
-Nationalpark **Hainich** (Buchenwälder, UNESCO-Weltnaturerbe). **Wartburg** bei Eisenach (Luther übersetzte hier das Neue Testament), **Weimar** (Goethe, Schiller, Bauhaus), **Erfurt** (Dom, Krämerbrücke, Altstadt, jüdisches Erbe, UNESCO), **Gotha**. **Thüringer Bratwurst**, **Klöße**, **Zwiebelmarkt (Weimar)**. Volksfeste, Weihnachtsmärkte. Spielzeugstadt **Sonneberg** (Puppen), **Lauscha** (Glaskunst).
+- **Gotha**, Spielzeugstadt **Sonneberg** (Puppen), **Lauscha** (Glaskunst)
+- **Typisch thüringisch:** Thüringer Klöße und Rostbratwurst, Volksfeste und Weihnachtsmärkte
 
 ### Wappen und Politik
-Wappen: **Löwe mit acht Sternen** (je Stern ein früheres Gebiet). Thüringen hat **17 Landkreise** und **6 kreisfreie Städte** (Erfurt, Gera, Jena, Suhl, Weimar, Eisenach). Der **Landtag** sitzt in Erfurt.
+Wappen: ein rot-weiß gestreifter **Löwe** auf blauem Grund, umgeben von **acht silbernen Sternen** (je Stern ein früheres Gebiet). Thüringen hat **17 Landkreise** und **5 kreisfreie Städte** (Erfurt, Gera, Jena, Suhl, Weimar; Eisenach gehört seit 2021 zum Wartburgkreis). Der **Landtag** sitzt in Erfurt.
 
 ### Geschichte
 Wiedervereinigung 1990: Thüringen wird neu gegründet. Davor: Teil der **DDR** (Bezirke Erfurt, Gera, Suhl).
 
 ### Erinnern
 Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben altersgerecht Erinnerungskultur, möglichst im Gespräch und mit Begleitung.
+
+> In Thüringen heißt das Fach „Heimat- und Sachkunde“ – Heimat ist ausdrücklich Lehrplanthema.
 
 ## Für Kinder
 **Thüringen** heißt das **grüne Herz Deutschlands**, weil es so viel Wald hat. Die Landeshauptstadt ist **Erfurt**.
@@ -74,9 +62,6 @@ Auf dem **Rennsteig** kann man weit durch den Thüringer Wald wandern.
 - **Thüringenpuzzle** der Landkreise.
 - **Landtag in Erfurt** besuchen.
 - **Sagenwanderung** in der Region.
-- **Thüringenpuzzle der Landkreise.**
-- **Landtag in Erfurt besuchen.**
-- **Sagenwanderung in der Region.**
 - **Besuch der Wartburg und Weimar.**
 - **Rennsteig-Wanderung.**
 - **Thüringer Klöße selbst machen.**
@@ -100,7 +85,6 @@ Auf dem **Rennsteig** kann man weit durch den Thüringer Wald wandern.
 - Landeshauptstadt: Sitz der Landesregierung
 - Rennsteig: Kammweg im Thüringer Wald
 - Landkreis: Teil des Bundeslands
-- Rennsteig: Bekannter Höhenwanderweg
 - Wartburg: Burg bei Eisenach
 - kreisfreie Stadt: Stadt ohne Landkreis
 - Hainich: Nationalpark

@@ -8,42 +8,27 @@ bild: sachunterricht/stopp.svg
 schlagworte: Prävention, Gefühle, Nein sagen, Grenzen, gute Geheimnisse, schlechte Geheimnisse, Hilfe holen, Vertrauensperson, Nummer gegen Kummer, Selbstbestimmung
 ---
 ## Sachinfo
-Präventionsunterricht stärkt Kinder: Sie lernen, ihre **Gefühle** wahrzunehmen, ihre **Grenzen** zu kennen und zu äußern und sich **Hilfe zu holen**. Der Lehrplan Sachsen-Anhalt nennt ausdrücklich, dass Kinder über ihren Körper selbst bestimmen und sich gegen ungewollte Handlungen abgrenzen.
+### Mein Körper gehört mir
+Präventionsunterricht stärkt Kinder: Sie lernen, dass sie **über ihren Körper selbst bestimmen**, ihre **Gefühle** wahrzunehmen, ihre **Grenzen** zu kennen und zu benennen, **Nein zu sagen**, **gute und schlechte Geheimnisse** zu unterscheiden und sich bei **Vertrauenspersonen** **Hilfe zu holen**. Das stärkt ihr Selbstvertrauen. Der Lehrplan Sachsen-Anhalt nennt ausdrücklich, dass Kinder über ihren Körper selbst bestimmen und sich gegen ungewollte Handlungen abgrenzen.
 
 ### Kernbotschaften
-- Mein Körper gehört mir.
-- Ich darf meinen Gefühlen trauen.
-- Ich darf **Nein** sagen – auch zu Erwachsenen.
-- Es gibt **gute Geheimnisse** (Geburtstagsüberraschung) und **schlechte Geheimnisse**, die Bauchweh machen. Schlechte Geheimnisse darf und soll man weitererzählen.
-- **Hilfe holen ist kein Petzen.**
-- Wenn etwas Unangenehmes passiert, ist das Kind **nie schuld**.
-
-### Hilfe
-Vertrauenspersonen in Familie und Schule; die **Nummer gegen Kummer 116 111** (kostenlos, anonym).
-
-### Für Lehrkräfte
-Präventionsarbeit braucht ein Schutzkonzept der Schule und Zusammenarbeit mit Eltern. Bei Verdacht auf Kindeswohlgefährdung gilt das Vorgehen der Schule; Fachberatungsstellen unterstützen.
-
-> Prävention ist Stärkung, nicht Angstmachen.
-
-### Mein Körper gehört mir
-Kinder lernen, dass sie **über ihren Körper selbst bestimmen**, dass es **gute und schlechte Geheimnisse** gibt und dass sie **Nein sagen** dürfen. **Prävention** stärkt Kinder: Selbstvertrauen, Gefühle erkennen, Vertrauenspersonen, Hilfe holen, Grenzen benennen.
-
-### Kernbotschaften (Prävention)
 - **Mein Körper gehört mir.**
+- Ich darf meinen **Gefühlen** trauen und sie ernst nehmen (gute, schlechte, komische Gefühle).
 - **Ich darf Nein sagen** und Grenzen setzen.
-- **Gefühle ernst nehmen** (gute, schlechte, komische Gefühle).
-- **Es gibt gute und schlechte Geheimnisse**; schlechte Geheimnisse darf man weitererzählen.
-- **Ich hole mir Hilfe**, bis mir jemand glaubt. Niemals sind Kinder schuld.
+- Es gibt **gute Geheimnisse** (Geburtstagsüberraschung) und **schlechte Geheimnisse**, die Bauchweh machen. Schlechte Geheimnisse darf und soll man weitererzählen.
+- **Hilfe holen ist kein Petzen.** Ich hole mir Hilfe, bis mir jemand glaubt.
+- Wenn etwas Unangenehmes passiert, ist das Kind **nie schuld**.
 
 ### Hilfe
 Vertrauenspersonen (Eltern, Lehrkräfte, Schulsozialarbeit), **Nummer gegen Kummer** (116 111, kostenfrei, anonym), **Hilfetelefon Sexueller Missbrauch** (0800 22 55 530), Beratungsstellen. Kinder brauchen mehrere **Erwachsene, denen sie vertrauen**.
 
 ### Für Lehrkräfte
-Kinder sprechen nicht immer direkt, sondern über **Andeutungen**. Handeln Sie nach dem **Schutzkonzept der Schule**; bei Verdacht nicht selbst befragen, sondern an die zuständigen Stellen (Schulleitung, Jugendamt, Fachberatung) wenden und dokumentieren. Prävention gehört zum Bildungsauftrag; **Eltern frühzeitig informieren**.
+Prävention gehört zum Bildungsauftrag. Sie braucht ein **Schutzkonzept der Schule** und Zusammenarbeit mit den Eltern; **Eltern frühzeitig informieren**. Kinder sprechen nicht immer direkt, sondern über **Andeutungen**. Bei Verdacht auf Kindeswohlgefährdung gilt das Vorgehen der Schule: nicht selbst befragen, sondern an die zuständigen Stellen wenden (Schulleitung, Jugendamt, Fachberatungsstellen) und dokumentieren.
 
 ### Sprache und Begriffe
 Kinder sollten **korrekte Begriffe** für Körperteile kennen und benutzen können; das hilft ihnen, sich verständlich zu machen. **Altersgerecht** und **ohne Angst** auf Gefahren hinweisen.
+
+> Prävention ist Stärkung, nicht Angstmachen.
 
 ## Typische Fehler
 - Gespräche werden mit Angst statt mit Stärkung geführt.
@@ -70,11 +55,8 @@ Du kannst auch die **Nummer gegen Kummer** anrufen: **116 111**.
 - ★★★ Gestalte ein Plakat mit Telefonnummern und Personen, die helfen. => individuell
 
 ## Unterrichtsideen
-- **Gefühlsbarometer** im Klassenraum.
-- **Stopp-Spiel:** Ein Kind geht auf ein anderes zu, das Stopp sagt, wenn es reicht.
-- **Präventionstheater** an der Schule.
 - **Gefühlsbarometer im Klassenraum:** Täglich Stimmung anzeigen.
-- **Stopp-Spiel:** Nein sagen üben, Stopp-Zeichen mit Hand.
+- **Stopp-Spiel:** Ein Kind geht auf ein anderes zu, das Stopp sagt, wenn es reicht. Nein sagen üben, Stopp-Zeichen mit Hand.
 - **Präventionstheater an der Schule:** Professionelle Theatergruppe.
 - **Gefühle-Karten:** Gefühle benennen und zuordnen.
 - **Mein-Netzwerk-Hand:** Fünf Finger = fünf Vertrauenspersonen.
@@ -97,11 +79,8 @@ Du kannst auch die **Nummer gegen Kummer** anrufen: **116 111**.
 
 ## Wortschatz
 - Grenze: bis hierhin und nicht weiter
-- Vertrauensperson: jemand, dem ich mich anvertrauen kann
-- Prävention: Schutz und Vorbeugung
-- Grenze: Was jemand nicht möchte
 - Vertrauensperson: Erwachsener, dem man sich anvertrauen kann
-- Prävention: Vorbeugung
+- Prävention: Schutz und Vorbeugung
 - Selbstbestimmung: Über sich selbst entscheiden
 
 ## Bücher und Medien

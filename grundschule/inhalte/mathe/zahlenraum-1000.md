@@ -9,30 +9,25 @@ werkzeug: stellenwerttafel, zahlenstrahl:1000, rechnen:plusminus1000
 schlagworte: Hunderter, Tausenderbuch, Zahlenstrahl, Stellenwerttafel, Nachbarhunderter, Dienes, bündeln
 ---
 ## Sachinfo
-Im dritten Schuljahr wird das Stellenwertsystem um die **Hunderterstelle** erweitert. Das Prinzip bleibt gleich: 10 Zehner bündelt man zu 1 Hunderter, 10 Hunderter zu 1 Tausender. Wer das **Bündelungsprinzip** verstanden hat, kann es auf jeden Zahlenraum übertragen.
-
 ### Darstellungen
 - **Dienes-Material:** Würfel (E), Stangen (Z), Platten (H), großer Würfel (T)
 - **Tausenderbuch:** 10 Hundertertafeln hintereinander
 - **Tausenderfeld** und **Zahlenstrahl** mit Hunderter- und Zehnermarken
 - **Stellenwerttafel** H | Z | E
 
-### Zahlbeziehungen
-Kinder lernen Nachbarhunderter und Nachbarzehner zu bestimmen, Zahlen am Strahl zu verorten, zu runden und ihre Größe abzuschätzen („Wie viele Kinder passen in eine Turnhalle?“). Das **Schätzen** großer Mengen baut Zahlvorstellung auf.
-
-> Die Null ist ein Platzhalter: In 305 gibt es keine Zehner – trotzdem muss die Stelle besetzt werden.
-
 ### Erweiterung des Stellenwertsystems
-Der Hunderter ist die neue Bündelungseinheit: 10 Zehner = 1 Hunderter. Kinder erkennen, dass das System sich **wiederholt**: Aus Einern werden Zehner, aus Zehnern Hunderter, aus Hundertern Tausender. Diese Einsicht ist wichtiger als jedes einzelne Zahlbild.
+Im dritten Schuljahr wird das Stellenwertsystem um die **Hunderterstelle** erweitert. Der Hunderter ist die neue Bündelungseinheit: 10 Zehner = 1 Hunderter, 10 Hunderter = 1 Tausender. Kinder erkennen, dass das System sich **wiederholt**: Aus Einern werden Zehner, aus Zehnern Hunderter, aus Hundertern Tausender. Wer dieses **Bündelungsprinzip** verstanden hat, kann es auf jeden Zahlenraum übertragen – diese Einsicht ist wichtiger als jedes einzelne Zahlbild.
 
 ### Stellenwerttafel und Platzhalter-Null
 In der **Stellenwerttafel** (H | Z | E) steht jede Ziffer auf ihrem Platz. Die **Null** ist der Platzhalter für „keine Zehner“ oder „keine Einer“: 305 hat 3 H, 0 Z, 5 E. Typischer Fehler: 305 wird als „dreihundertfünf“ gesprochen, aber „3005“ geschrieben (Zahlwort wird 1 zu 1 hingeschrieben).
 
 ### Zahlbeziehungen
-Zahlen werden verglichen, geordnet, nachbarn gebildet und auf Hunderter gerundet. **Nachbarhunderter** und **Nachbarzehner** unterstützen Schätzen und Überschlagen. Wichtig: Strukturen wie „Die Hunderterzahl 400 liegt zwischen 300 und 500“ übertragen das Wissen aus dem Hunderterraum.
+Zahlen werden verglichen, geordnet, am Strahl verortet und auf Zehner und Hunderter gerundet. **Nachbarzehner** und **Nachbarhunderter** unterstützen Schätzen und Überschlagen. Strukturen wie „Die Hunderterzahl 400 liegt zwischen 300 und 500“ übertragen das Wissen aus dem Hunderterraum. Das **Schätzen** großer Mengen („Wie viele Kinder passen in eine Turnhalle?“) baut Zahlvorstellung auf.
 
 ### Zahlenstrahl als zentrales Bild
 Der Zahlenstrahl bis 1000 wird mit Unterteilungen (Hunderter, Fünfziger, Zehner) gelesen und beschriftet. Zahlen können geschätzt eingeordnet werden („Wo ungefähr liegt 640?“). Das stärkt das Zahlverständnis.
+
+> Die Null ist ein Platzhalter: In 305 gibt es keine Zehner – trotzdem muss die Stelle besetzt werden.
 
 ## Typische Fehler
 - Null als Platzhalter wird weggelassen (35 statt 305).
@@ -93,7 +88,6 @@ Steht eine **0** in der Zahl, ist an dieser Stelle nichts. Bei **305** gibt es k
 - Platzhalter-Null: zeigt, dass eine Stelle leer ist
 - dreistellig: Zahl mit Hundertern, Zehnern, Einern
 - Stellenwerttafel: Tabelle für H, Z, E
-- Nachbarhunderter: Hunderter vor und nach einer Zahl
 - runden: Auf einen Stellenwert annähern
 
 ## Bücher und Medien

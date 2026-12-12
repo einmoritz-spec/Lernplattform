@@ -8,32 +8,24 @@ bild: sachunterricht/bauernhof.svg
 schlagworte: Haustier, Nutztier, Hund, Katze, Kaninchen, Meerschweinchen, Huhn, Kuh, Schwein, Schaf, Bauernhof, Haltungsform, Tierschutz, artgerecht, Bio, Eierkennzeichnung
 ---
 ## Sachinfo
-**Haustiere** leben mit Menschen zusammen (Hund, Katze, Kaninchen, Meerschweinchen, Wellensittich). **Nutztiere** werden gehalten, weil sie Nahrung oder Rohstoffe liefern (Kuh: Milch, Fleisch, Leder; Huhn: Eier; Schaf: Wolle; Schwein: Fleisch).
-
-### Artgerechte Haltung
-Jedes Tier hat Bedürfnisse: Platz, Bewegung, passendes Futter, Artgenossen, Rückzugsorte, Pflege und tierärztliche Versorgung. Kaninchen und Meerschweinchen sind **Gruppentiere** und dürfen nicht allein gehalten werden. Ein Haustier ist eine **Verantwortung für viele Jahre**.
-
-### Haltungsformen bei Nutztieren
-Am Beispiel Huhn: **Käfighaltung** (in Deutschland verboten), **Bodenhaltung**, **Freilandhaltung**, **ökologische Haltung (Bio)**. Der Code auf dem Ei verrät es: 0 = Bio, 1 = Freiland, 2 = Boden, 3 = Kleingruppen-/Käfighaltung; dann Land und Betrieb.
-
-Das Thema eignet sich, um mit Kindern über **Tierwohl** und **Konsum** zu sprechen, ohne zu moralisieren.
-
-> Thüringen und Sachsen-Anhalt nennen ausdrücklich Haltungsformen und ihre Auswirkungen.
-
 ### Haus- und Nutztiere
 **Haustiere** (Hund, Katze, Kaninchen, Meerschweinchen, Wellensittich) leben als **Begleiter** beim Menschen. **Nutztiere** (Rind, Schwein, Schaf, Ziege, Huhn, Pferd, Biene) liefern **Milch, Fleisch, Eier, Wolle, Honig** oder Arbeitskraft. Manche Tiere sind beides (Pferd, Huhn).
 
 ### Bedürfnisse von Tieren
-Tiere brauchen **artgerechte Haltung**: Nahrung, Wasser, Platz, Bewegung, Gesellschaft von Artgenossen, Schutz, Rückzugsorte und Beschäftigung. Meerschweinchen und Kaninchen sind **Gruppentiere** und sollten nicht allein gehalten werden.
+Jedes Tier braucht **artgerechte Haltung**: Platz, Bewegung, passendes Futter und Wasser, Artgenossen, Schutz, Rückzugsorte, Beschäftigung, Pflege und tierärztliche Versorgung. Kaninchen und Meerschweinchen sind **Gruppentiere** und dürfen nicht allein gehalten werden.
 
 ### Haltungsformen bei Nutztieren
-**Eier:** Haltungsformen 0 (Bio), 1 (Freilandhaltung), 2 (Bodenhaltung), 3 (Kleingruppen); **Fleisch/Milch** zunehmend mit Kennzeichnung nach Stufen. Diese Kennzeichnungen helfen Kindern, **Konsum und Tierwohl** zu verbinden. Wichtig: Sachlich informieren, keine Schuldgefühle auslösen.
+Am Beispiel Huhn: **Käfighaltung** (in Deutschland verboten), **Bodenhaltung**, **Freilandhaltung**, **ökologische Haltung (Bio)**. Der Code auf dem Ei verrät es: 0 = Bio, 1 = Freiland, 2 = Boden, 3 = Kleingruppen-/Käfighaltung; dann Land und Betrieb. **Fleisch und Milch** werden zunehmend nach Haltungsstufen gekennzeichnet.
+
+Das Thema eignet sich, um mit Kindern über **Tierwohl** und **Konsum** zu sprechen – sachlich informieren, ohne zu moralisieren oder Schuldgefühle auszulösen.
 
 ### Von der Weide auf den Tisch
 Weg von Lebensmitteln: Eier, Milch, Fleisch, Wolle – von der **Erzeugung** zur **Verarbeitung**. Bauernhofbesuche („Lernort Bauernhof“) zeigen, wie Landwirtschaft funktioniert und warum **regionale Produkte** wichtig sind.
 
 ### Verantwortung für Haustiere
 Ein Haustier ist ein **Lebewesen mit Rechten**. Zur Verantwortung gehören Pflege, Kosten, Tierarzt, Zeit und Rücksicht auf andere Menschen (Allergien, Lärm). Verantwortungsvolle Tierhalter informieren sich vorher.
+
+> Thüringen und Sachsen-Anhalt nennen ausdrücklich Haltungsformen und ihre Auswirkungen.
 
 ## Typische Fehler
 - Kaninchen werden allein in kleinen Käfigen gehalten.
@@ -59,20 +51,15 @@ Auf dem **Bauernhof** leben Nutztiere: Die Kuh gibt Milch, das Huhn legt Eier, d
 
 ## Versuche
 ### Butter schütteln
-Sahne in ein Schraubglas füllen und kräftig schütteln (ca. 10 Minuten). Erst entsteht Schlagsahne, dann trennen sich Butter und Buttermilch.
+Sahne in ein Schraubglas füllen und kräftig schütteln (ca. 10 Minuten). Erst entsteht Schlagsahne, dann trennen sich Butter und Buttermilch. Weiterführend: Käse oder Joghurt einfach herstellen.
+
 ### Eier untersuchen
 Rohe Eier aufschlagen (Schale, Hagelschnur, Eiweiß, Dotter) und vergleichen; hartgekochte Eier schneiden und die Luftkammer finden. Eierschalen auf Kalk untersuchen (Essig).
 
-### Milch verarbeiten
-Aus Sahne Butter schütteln (Glas, 10 Minuten) und Buttermilch trennen. Käse oder Joghurt einfach herstellen.
-
 ## Unterrichtsideen
-- **Bauernhofbesuch** (Lernort Bauernhof).
-- **Haustier-Steckbriefe** der Klasse.
-- **Eier-Detektive:** Eiercodes im Supermarkt untersuchen.
 - **Bauernhofbesuch (Lernort Bauernhof):** Tiere kennenlernen, Fragen an Landwirte stellen.
 - **Haustier-Steckbriefe der Klasse:** Eigene Tiere vorstellen.
-- **Eier-Detektive:** Eiernummern entschlüsseln, Haltungsformen vergleichen.
+- **Eier-Detektive:** Eiercodes im Supermarkt entschlüsseln und Haltungsformen vergleichen.
 - **Milchprodukte-Werkstatt:** Butter, Quark, Joghurt herstellen.
 - **Tierärztin zu Gast:** Fragen zu Pflege und Gesundheit.
 - **Haustier-Pass:** Kinder gestalten einen Pass mit Pflege, Futter, Besonderheiten.
@@ -95,10 +82,8 @@ Aus Sahne Butter schütteln (Glas, 10 Minuten) und Buttermilch trennen. Käse od
 ## Wortschatz
 - Haustier: lebt bei Menschen
 - Nutztier: liefert Nahrung oder Rohstoffe
-- artgerecht: so, wie es das Tier braucht
-- Haltungsform: Art, wie Tiere gehalten werden
 - artgerecht: passend zu den Bedürfnissen der Tierart
-- Nutztier: Tier, das Produkte liefert
+- Haltungsform: Art, wie Tiere gehalten werden
 - Freilandhaltung: Tiere haben Auslauf im Freien
 - Landwirtschaft: Anbau und Tierhaltung für Lebensmittel
 

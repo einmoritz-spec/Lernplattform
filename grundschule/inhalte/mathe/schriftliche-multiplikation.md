@@ -9,25 +9,15 @@ werkzeug: rechnen:schriftlich-mal, rechnen:halbschriftlich
 schlagworte: schriftlich multiplizieren, Teilprodukte, Stellenwert, Übertrag, Faktor, Produkt
 ---
 ## Sachinfo
-Die schriftliche Multiplikation beruht auf dem **Verteilungsgesetz**: 243 · 21 = 243 · 20 + 243 · 1. Jede Ziffer des zweiten Faktors erzeugt ein **Teilprodukt**, das stellengerecht notiert wird. Die Teilprodukte werden anschließend schriftlich addiert.
+### Vom Malkreuz zur Normalform
+Die schriftliche Multiplikation beruht auf dem **Verteilungsgesetz**: 243 · 21 = 243 · 20 + 243 · 1. Sie baut auf dem **Malkreuz** auf (Zerlegen in Hunderter, Zehner, Einer und Teilprodukte). Jede Ziffer des zweiten Faktors erzeugt ein **Teilprodukt**, das stellengerecht **versetzt** notiert wird; die Teilprodukte werden anschließend schriftlich addiert. Wer das Malkreuz verstanden hat, versteht, warum man beim Zehner eine Stelle „einrückt“.
 
 ### Ablauf (Beispiel 243 · 21)
-1. 243 · 2 (eigentlich 243 · 20) = 486, eine Stelle nach links versetzt notieren
-2. 243 · 1 = 243, unter die Einerstelle schreiben
+1. Mit der Zehnerziffer des zweiten Faktors beginnen: 243 · 2 (eigentlich 243 · 20) = 486, eine Stelle nach links versetzt notieren → 4 860
+2. Mit der Einerziffer: 243 · 1 = 243, unter die Einerstelle schreiben
 3. Teilprodukte addieren: 4 860 + 243 = 5 103
 
-Voraussetzung ist ein sicheres **Einmaleins**. Vorher sollte das Verfahren halbschriftlich (Malkreuz) vorbereitet werden, damit die Versetzung verstanden wird.
-
-> In Sachsen-Anhalt ist ein Faktor höchstens zweistellig.
-
-### Vom Malkreuz zur Normalform
-Die schriftliche Multiplikation baut auf dem **Malkreuz** (Zerlegen in Hunderter, Zehner, Einer und Teilprodukte) auf. Im Normalverfahren werden die **Teilprodukte** untereinander **versetzt** notiert und addiert. Wer das Malkreuz verstanden hat, versteht warum man beim Zehner eine Null (oder Stelle) „einrückt“.
-
-### Ablauf (Beispiel 243 · 21)
-1. Mit der Zehnerziffer des zweiten Faktors beginnen: 243 · 2 = 486, eine Stelle nach links versetzen → 4860.
-2. Mit der Einerziffer: 243 · 1 = 243.
-3. Teilprodukte addieren: 4860 + 243 = 5103.
-Beim ersten Teilprodukt entspricht die nach links verschobene Stelle einer Null (**Stellenwert beachten**).
+Die nach links verschobene Stelle entspricht einer Null (**Stellenwert beachten**). Voraussetzung ist ein sicheres **Einmaleins**. Vorher sollte das Verfahren halbschriftlich (Malkreuz) vorbereitet werden, damit die Versetzung verstanden wird.
 
 ### Überschlag
 Vorher überschlagen: 243 · 21 ≈ 250 · 20 = 5000. So erkennt man grobe Fehler wie Stellenverschiebungen.
@@ -37,6 +27,8 @@ Vorher überschlagen: 243 · 21 ≈ 250 · 20 = 5000. So erkennt man grobe Fehle
 - Übertrag in der Multiplikation vergessen oder falsch addiert
 - Einmaleins-Fehler (Basiswissen unsicher)
 - Faktoren mit Null (305 · 4) – Null in der Mitte wird vergessen
+
+> In Sachsen-Anhalt ist ein Faktor höchstens zweistellig.
 
 ## Typische Fehler
 - Teilprodukte nicht stellengerecht versetzt.
@@ -92,8 +84,6 @@ Zum Schluss zählst du die beiden Zeilen zusammen.
 - Teilprodukt: Ergebnis mit einer einzelnen Ziffer
 - versetzt: eine Stelle nach links verschoben notiert
 - Produkt: Ergebnis der Multiplikation
-- Teilprodukt: Ergebnis einer Teilmultiplikation
-- versetzt: Eine Stelle nach links verschoben
 - Faktor: Zahl, die multipliziert wird
 - Malkreuz: Schema zur Zerlegung bei der Multiplikation
 

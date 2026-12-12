@@ -10,29 +10,25 @@ schlagworte: Satzarten, Aussagesatz, Fragesatz, Aufforderungssatz, Ausrufesatz, 
 ## Sachinfo
 Je nach Absicht des Sprechers unterscheidet man:
 
-- **Aussagesatz:** teilt etwas mit, Verb an 2. Stelle, Punkt. *Ich lache.*
-- **Fragesatz:**
-  - **W-Frage** (Ergänzungsfrage): beginnt mit Fragewort, Verb an 2. Stelle. *Wann kommst du?*
-  - **Entscheidungsfrage** (Ja/Nein): Verb an 1. Stelle. *Kommst du?*
-- **Aufforderungssatz:** Verb meist an 1. Stelle (Imperativ), Ausrufe- oder Punkt. *Komm her!*
+- **Aussagesatz:** teilt etwas mit, Punkt. *Ich lache.*
+- **Fragesatz:** fragt, Fragezeichen – **W-Frage** (Ergänzungsfrage) mit Fragewort: *Wann kommst du?*; **Entscheidungsfrage** (Ja/Nein): *Kommst du?*
+- **Aufforderungssatz:** fordert auf (Imperativ), Ausrufezeichen oder Punkt. *Komm her!*
 - **Ausrufesatz:** drückt Gefühle aus. *Was für ein schöner Tag!*
 
-### Satzgrenzen
-Das Erkennen von Satzgrenzen ist eine wichtige Voraussetzung für das Lesen und das Setzen der Satzschlusszeichen.
-
-> Am Klang hört man die Satzart: Bei Ja/Nein-Fragen geht die Stimme am Ende hoch.
-
-### Aussage, Frage, Aufforderung
-Sätze haben unterschiedliche Funktionen: **Aussagesatz** (informiert, Punkt), **Fragesatz** (fragt, Fragezeichen), **Aufforderungssatz** (fordert auf, Ausrufezeichen oder Punkt). Kinder erleben sie im Gespräch und am Text: Intonation (Stimme geht am Ende hoch oder runter), Satzstellung (Verb an erster Stelle bei Ja-Nein-Fragen).
+Kinder erleben die Satzarten im Gespräch und am Text, auch an der **Intonation**: Die Stimme geht am Ende hoch oder runter.
 
 ### Satzgrenzen erkennen
-Beim Schreiben ohne Zeichen müssen Kinder Satzgrenzen finden: durch **Vorlesen mit Pausen**, **Umstellproben**, **Satzschlusszeichen setzen** und **Großschreibung des Satzanfangs**. Typischer Fehler: **Endlossätze** mit „und dann“ – Hilfen: Satzanfänge variieren, Nebensätze, Satzkarten.
+Das Erkennen von Satzgrenzen ist eine wichtige Voraussetzung für das Lesen und das Setzen der Satzschlusszeichen. Beim Schreiben finden Kinder Satzgrenzen durch **Vorlesen mit Pausen**, **Umstellproben**, **Satzschlusszeichen setzen** und **Großschreibung des Satzanfangs**.
+
+Typischer Fehler: **Endlossätze** mit „und dann“ – Hilfen: Satzanfänge variieren, Nebensätze, Satzkarten.
 
 ### Satzstellung
 Im Aussagesatz steht das **Verb an zweiter Stelle** („Anna spielt Fußball.“ – „Heute spielt Anna Fußball.“). In Fragen mit Fragewort ebenfalls (Wer spielt?), in Entscheidungsfragen an **erster** Stelle (Spielt Anna?). Im Aufforderungssatz steht es vorn (Spiel mit!).
 
 ### Wirkung
 Satzarten beeinflussen die **Wirkung**: „Gib mir das Buch!“ klingt anders als „Kannst du mir bitte das Buch geben?“ Sprachliche **Höflichkeit** ist ein wichtiges Gesprächsthema.
+
+> Am Klang hört man die Satzart: Bei Ja/Nein-Fragen geht die Stimme am Ende hoch.
 
 ## Typische Fehler
 - Fragezeichen fehlt bei W-Fragen.
@@ -57,9 +53,6 @@ Fragen mit **W** am Anfang: **W**er? **W**as? **W**o? **W**ann? **W**arum?
 - ★★★ Schreibe ein Interview mit 5 Fragen an ein Tier. => individuell
 
 ## Unterrichtsideen
-- **Satzarten-Kärtchen** mit Zeichen hochhalten.
-- **Interviews** führen und aufschreiben.
-- **Satzumbau-Werkstatt.**
 - **Satzarten-Kärtchen mit Zeichen hochhalten:** Kinder zeigen Punkt, Fragezeichen, Ausrufezeichen.
 - **Interviews führen und aufschreiben:** Fragen formulieren.
 - **Satzumbau-Werkstatt:** Aussagesätze in Fragen umwandeln.
@@ -83,9 +76,6 @@ Fragen mit **W** am Anfang: **W**er? **W**as? **W**o? **W**ann? **W**arum?
 - **Hinweis:** Auf Betonung achten, besonders bei Kindern mit anderer Erstsprache.
 
 ## Wortschatz
-- Aussagesatz: teilt etwas mit
-- Fragesatz: fragt etwas
-- Aufforderungssatz: fordert jemanden auf
 - Aussagesatz: Satz, der etwas mitteilt
 - Fragesatz: Satz, der etwas wissen will
 - Aufforderungssatz: Satz, der etwas verlangt

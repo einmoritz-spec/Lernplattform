@@ -9,28 +9,24 @@ werkzeug: rechnen:geteilt, rechnen:rest
 schlagworte: teilen, dividieren, verteilen, aufteilen, Rest, Umkehraufgabe, Quotient, Dividend, Divisor
 ---
 ## Sachinfo
-Division hat zwei Grundvorstellungen:
-- **Verteilen:** 12 Äpfel werden auf 3 Kinder verteilt. Wie viele bekommt jedes? (12 : 3 = 4)
-- **Aufteilen:** 12 Äpfel werden in Tüten zu je 3 gepackt. Wie viele Tüten? (12 : 3 = 4)
-
-Beide Situationen führen zur selben Rechnung. Wichtig ist die Verbindung zur **Malaufgabe**: 12 : 3 = 4, weil 4 · 3 = 12. Division wird deshalb über die **Umkehraufgabe** gelöst.
-
-### Division mit Rest
-Geht eine Division nicht auf, bleibt ein **Rest**: 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 = 2. Der Rest muss immer **kleiner als der Divisor** sein. In Sachaufgaben muss man überlegen, was der Rest bedeutet (Braucht man ein Auto mehr? Bleibt etwas übrig?).
-
-> Durch 0 kann man nicht teilen – keine Zahl mal 0 ergibt z. B. 5.
-
 ### Zwei Vorstellungen vom Teilen
-**Verteilen**: 12 Bonbons gerecht auf 3 Kinder verteilen – gesucht ist die Menge pro Kind. **Aufteilen**: 12 Bonbons in Tüten zu je 3 – gesucht ist die Anzahl der Tüten. Beide Situationen führen auf 12 : 3 = 4, sind aber kognitiv verschieden. Kinder sollten beide kennenlernen.
+Division hat zwei Grundvorstellungen:
+- **Verteilen:** 12 Äpfel werden gerecht auf 3 Kinder verteilt. Wie viele bekommt jedes? Gesucht ist die Menge pro Kind. (12 : 3 = 4)
+- **Aufteilen:** 12 Äpfel werden in Tüten zu je 3 gepackt. Wie viele Tüten? Gesucht ist die Anzahl der Tüten. (12 : 3 = 4)
+
+Beide Situationen führen zur selben Rechnung, sind aber kognitiv verschieden – Kinder sollten beide kennenlernen. Wichtig ist die Verbindung zur **Malaufgabe**: 12 : 3 = 4, weil 4 · 3 = 12. Division wird deshalb über die **Umkehraufgabe** gelöst.
 
 ### Division als Umkehrung der Multiplikation
 Wer das Einmaleins versteht, kann dividieren: 12 : 3 heißt „Wie oft passt 3 in 12?“ oder „3 mal was ist 12?“. Aufgabenfamilien (3 · 4 = 12, 4 · 3 = 12, 12 : 3 = 4, 12 : 4 = 3) machen den Zusammenhang sichtbar.
 
 ### Besonderheiten
-Durch 0 darf man **nicht** teilen. 0 : 5 = 0, aber 5 : 0 ist nicht definiert. Nicht jede Division geht auf: **Rest** entsteht, wenn der Teiler nicht in die Zahl passt (17 : 5 = 3 Rest 2). Der Rest ist immer kleiner als der Teiler.
+- **Rest:** Nicht jede Division geht auf. 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 = 2. Der Rest ist immer **kleiner als der Divisor** (Teiler).
+- **Null:** 0 : 5 = 0, aber durch 0 darf man **nicht** teilen – 5 : 0 ist nicht definiert.
 
 ### Sachbezug und Rest
-Beim Sachproblem muss man den **Rest interpretieren**: 17 Kinder, Autos mit 5 Plätzen → man braucht 4 Autos (aufrunden), 17 Kekse zu je 5 pro Tüte → 3 volle Tüten (Rest bleibt).
+In Sachaufgaben muss man überlegen, was der **Rest bedeutet**: 17 Kinder, Autos mit 5 Plätzen → man braucht 4 Autos (aufrunden, ein Auto mehr); 17 Kekse, je 5 pro Tüte → 3 volle Tüten, 2 Kekse bleiben übrig.
+
+> Durch 0 kann man nicht teilen – keine Zahl mal 0 ergibt z. B. 5.
 
 ## Typische Fehler
 - Dividend und Divisor werden vertauscht (3 : 12).
@@ -58,10 +54,9 @@ Manchmal bleibt etwas übrig. Das ist der **Rest**: 14 Bonbons für 3 Kinder →
 - ★★★ Warum kann bei : 5 nie der Rest 5 oder größer sein? => Dann könnte man noch einmal 5 wegnehmen.
 
 ## Unterrichtsideen
-- **Teilen mit echten Dingen:** Kekse, Muggelsteine, Karten – erst handeln, dann aufschreiben.
+- **Teilen mit echten Dingen:** Kekse, Muggelsteine, Karten – erst handeln, dann aufschreiben. Murmeln, Kekse, Bausteine; Kinder verteilen und Aufteilen und erzählen, was passiert.
 - **Aufteilen vs. Verteilen:** Zwei Rechengeschichten zur gleichen Aufgabe erfinden.
 - **Rest-Detektive:** Sachaufgaben, bei denen der Rest unterschiedlich zu deuten ist (aufrunden, abrunden, übrig).
-- **Teilen mit echten Dingen:** Murmeln, Kekse, Bausteine; Kinder verteilen und Aufteilen und erzählen, was passiert.
 - **Rest-Geschichten:** Zu jeder Aufgabe mit Rest eine Geschichte erfinden (Was geschieht mit dem Rest?).
 - **Divisions-Domino:** Aufgabe und Ergebnis in Dominoform.
 - **Teilen im Alltag:** Pizza, Schulbrot, Gruppen für Sport bilden – wo kommt Teilen vor?

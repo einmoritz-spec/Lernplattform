@@ -9,39 +9,26 @@ werkzeug: rechnen:halbschriftlich, rechnen:plusminus1000
 schlagworte: Rechenwege, Zerlegen, Hilfsaufgabe, Rechenstrich, Malkreuz, Zwischenergebnisse, Strategien
 ---
 ## Sachinfo
-Halbschriftlich rechnen heißt: Man rechnet im Kopf, notiert aber **Zwischenergebnisse**. Diese Verfahren bauen auf Zahlverständnis auf und fördern flexibles Denken. Sie sind die Brücke zwischen Kopfrechnen und schriftlichen Verfahren.
+### Was bedeutet halbschriftlich?
+Halbschriftlich rechnen heißt: Man rechnet im Kopf, notiert aber **Zwischenergebnisse**, die man im Kopf nicht sicher behalten könnte. Diese Verfahren bauen auf Zahlverständnis auf und fördern flexibles Denken. Sie sind die Brücke zwischen Kopfrechnen und schriftlichen Normalverfahren. Ziel: Kinder rechnen **verstehend** und flexibel, bevor sie Normalverfahren nutzen.
 
 ### Strategien bei Plus und Minus
-- schrittweise: 347 + 236 = 347 + 200 + 30 + 6
-- stellenweise: 300 + 200, 40 + 30, 7 + 6
-- Hilfsaufgabe: 347 + 199 = 347 + 200 − 1
-- ergänzen: 503 − 498 → von 498 bis 503 sind es 5
+- **Stellenwerte getrennt:** 346 + 128 = 300 + 100, 40 + 20, 6 + 8 = 474
+- **Schrittweise:** 347 + 236 = 347 + 200 + 30 + 6; 346 + 100 = 446, + 20 = 466, + 8 = 474
+- **Hilfsaufgabe:** 347 + 199 = 347 + 200 − 1; 346 + 128 = 346 + 130 − 2
+- **Ergänzen:** 503 − 498 → von 498 bis 503 sind es 5; 502 − 487: 487 + 3 = 490, + 10 = 500, + 2 = 502 → 15
 
 ### Strategien bei Mal und Geteilt
 - **Zerlegen:** 7 · 46 = 7 · 40 + 7 · 6 = 280 + 42 = 322
 - **Malkreuz:** Faktoren in Zehner und Einer zerlegen und in einer Tabelle multiplizieren
-- **Division zerlegen:** 156 : 6 = 120 : 6 + 36 : 6 = 20 + 6 = 26
-
-> Gute Rechner wählen den Weg passend zur Aufgabe. 999 + 457 rechnet man mit Hilfsaufgabe, nicht stellenweise.
-
-### Was bedeutet halbschriftlich?
-Beim halbschriftlichen Rechnen werden **Zwischenschritte notiert**, die man im Kopf nicht sicher behalten könnte. Es steht zwischen Kopfrechnen und schriftlichen Normalverfahren. Ziel: Kinder rechnen **verstehend** und flexibel, bevor sie Normalverfahren nutzen.
-
-### Strategien bei Plus und Minus
-- **Stellenwerte getrennt:** 346 + 128 = 300 + 100, 40 + 20, 6 + 8 = 474
-- **Schrittweise:** 346 + 100 = 446, + 20 = 466, + 8 = 474
-- **Hilfsaufgabe:** 346 + 128 = 346 + 130 − 2
-- **Ergänzen:** 502 − 487: 487 + 3 = 490, + 10 = 500, + 2 = 502 → 15
-
-### Strategien bei Mal und Geteilt
-- **Zerlegen:** 7 · 24 = 7 · 20 + 7 · 4
-- **Verdoppeln und Halbieren:** 25 · 18 = 50 · 9
 - **Vom Einfacheren ableiten:** 9 · 23 = 10 · 23 − 23
-- **Teilen in Schritten:** 156 : 6 = (120 : 6) + (36 : 6)
-- Das **Malkreuz** unterstützt die Zerlegung bei Multiplikationen.
+- **Verdoppeln und Halbieren:** 25 · 18 = 50 · 9
+- **Teilen in Schritten:** 156 : 6 = 120 : 6 + 36 : 6 = 20 + 6 = 26
 
 ### Warum nicht gleich schriftlich?
 Halbschriftliches Rechnen schult **Zahlverständnis** und **Stellenwertdenken**. Kinder, die Zahlen nur als Ziffernfolgen sehen, machen später bei schriftlichen Verfahren mehr Fehler. Außerdem kann man viele Aufgaben schneller und sicherer im Kopf mit Zwischenschritten lösen.
+
+> Gute Rechner wählen den Weg passend zur Aufgabe. 999 + 457 rechnet man mit Hilfsaufgabe, nicht stellenweise.
 
 ## Typische Fehler
 - Beim Zerlegen der Multiplikation wird ein Teilprodukt vergessen (7 · 46 = 280 + 6).
@@ -95,10 +82,9 @@ Schreib dir die Zwischenergebnisse auf – dann verlierst du nichts!
 
 ## Wortschatz
 - halbschriftlich: mit notierten Zwischenschritten rechnen
-- Malkreuz: Tabelle zum Zerlegen von Malaufgaben
+- Malkreuz: Schema zum Zerlegen bei der Multiplikation
 - Zwischenergebnis: Ergebnis eines Teilschritts
 - Rechenweg: Zwischenschritte beim Rechnen
-- Malkreuz: Schema zum Zerlegen bei der Multiplikation
 - Zerlegen: Eine Zahl in leichter zu rechnende Teile zerlegen
 - Hilfsaufgabe: Einfache Aufgabe, die beim Lösen hilft
 

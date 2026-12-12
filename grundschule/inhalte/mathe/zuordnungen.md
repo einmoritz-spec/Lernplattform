@@ -8,30 +8,25 @@ bild: mathe/zuordnung.svg
 schlagworte: Zuordnung, Tabelle, proportional, je mehr desto mehr, Dreisatz, Preis, Menge, Rezept
 ---
 ## Sachinfo
-Viele Alltagssituationen enthalten **Zuordnungen**: Jeder Anzahl Hefte ist ein Preis zugeordnet, jeder Fahrzeit eine Strecke. Bei **proportionalen Zuordnungen** gilt: Verdoppelt sich die eine Größe, verdoppelt sich auch die andere („je mehr, desto mehr“ im gleichen Verhältnis).
-
-### Darstellung in Tabellen
-| Hefte | 1 | 2 | 3 | 5 |
-| Preis | 2 € | 4 € | 6 € | 10 € |
-
-Aus der Tabelle lassen sich neue Werte erschließen: Wenn 3 Hefte 6 € kosten, kostet 1 Heft 2 €, also kosten 7 Hefte 14 €. Das ist eine Vorstufe des **Dreisatzes**.
-
-### Nicht alles ist proportional
-Ein Kind ist mit 5 Jahren 1,10 m groß – mit 10 Jahren aber nicht 2,20 m. Solche Beispiele schärfen den Blick.
-
-> Bei Rezepten für mehr Personen werden alle Zutaten mit derselben Zahl multipliziert.
-
 ### Was ist eine Zuordnung?
-Eine **Zuordnung** verbindet zwei Größen: Anzahl Hefte → Preis, Zeit → Strecke. Sie wird als **Tabelle**, **Pfeildiagramm**, **Text** oder **Graph** dargestellt. Zuordnungen sind Vorbereitung auf die Funktionen der Sekundarstufe.
+Viele Alltagssituationen enthalten **Zuordnungen**: Eine Zuordnung verbindet zwei Größen – jeder Anzahl Hefte ist ein Preis zugeordnet, jeder Fahrzeit eine Strecke. Sie wird als **Tabelle**, **Pfeildiagramm**, **Text** oder **Graph** dargestellt. Zuordnungen sind Vorbereitung auf die Funktionen der Sekundarstufe.
 
 ### Proportionale Zuordnungen
-Wenn die doppelte Menge den doppelten Preis kostet, ist die Zuordnung **proportional**. In der Tabelle: Vervielfachen und Teilen. Hilfsmittel: Preis für 1 (Einheitspreis) bestimmen. Dreisatz-Denken („Wenn 3 Hefte 6 € kosten, wie viel kosten 5?“).
+Bei **proportionalen Zuordnungen** gilt: Verdoppelt sich die eine Größe, verdoppelt sich auch die andere („je mehr, desto mehr“ im gleichen Verhältnis) – die doppelte Menge kostet den doppelten Preis.
+
+| Hefte | 1 | 2 | 3 | 5 |
+|---|---|---|---|---|
+| Preis | 2 € | 4 € | 6 € | 10 € |
+
+In der Tabelle wird vervielfacht und geteilt. Hilfreich ist der Preis für 1 (**Einheitspreis**): Wenn 3 Hefte 6 € kosten, kostet 1 Heft 2 €, also kosten 7 Hefte 14 €. Das ist eine Vorstufe des **Dreisatzes**.
 
 ### Nicht alles ist proportional
-Das Alter und die Körpergröße eines Kindes: Doppelt so alt heißt nicht doppelt so groß. Auch bei Rabatten, Fahrpreisen mit Grundgebühr oder Schlangen vor einer Kasse gilt keine Proportionalität. Gerade solche **Gegenbeispiele** schärfen das Verständnis.
+Ein Kind ist mit 5 Jahren 1,10 m groß – mit 10 Jahren aber nicht 2,20 m: Doppelt so alt heißt nicht doppelt so groß. Auch bei Rabatten, Fahrpreisen mit Grundgebühr oder Schlangen vor einer Kasse gilt keine Proportionalität. Gerade solche **Gegenbeispiele** schärfen das Verständnis.
 
 ### Graphen
 Werte in einem **Koordinatensystem** eintragen und verbinden. Proportionale Zuordnungen liefern **Geraden durch den Ursprung**. Kinder lernen: Graphen lesen, Werte ablesen, Verläufe beschreiben.
+
+> Bei Rezepten für mehr Personen werden alle Zutaten mit derselben Zahl multipliziert.
 
 ## Typische Fehler
 - Es wird addiert statt vervielfacht (3 Hefte 6 €, 6 Hefte 9 €).
@@ -56,13 +51,10 @@ Eine **Tabelle** hilft dir, den Überblick zu behalten.
 - ★★★ Eine Kerze ist 20 cm lang und brennt pro Stunde 2 cm ab. Wann ist sie nur noch 6 cm lang? => nach 7 Stunden
 
 ## Unterrichtsideen
-- **Rezepte hochrechnen** für eine Klassenfeier.
-- **Einkaufszettel mit Tabelle** planen.
-- **Proportional oder nicht?** Kartensortierung mit Alltagssituationen.
 - **Rezepte hochrechnen:** Für 4, 8, 12 Personen Rezepte berechnen.
 - **Einkaufszettel mit Tabelle:** Preise pro Stück, pro Kilo, Gesamtpreis.
+- **Proportional oder nicht?** Kartensortierung mit Alltagssituationen.
 - **Tabellen aus dem Alltag:** Fahrpläne, Handytarife, Eintrittspreise.
-- **Proportional oder nicht?** Karten sortieren und begründen.
 - **Graphen zeichnen:** Wachstum einer Pflanze, Wassermenge pro Zeit.
 - **Reiseplanung:** Entfernung und Dauer berechnen.
 - **Geschwindigkeit erfahren:** Mit Schritten messen: Wie weit in 10 Sekunden?
@@ -85,8 +77,6 @@ Eine **Tabelle** hilft dir, den Überblick zu behalten.
 - Zuordnung: Jedem Wert gehört ein anderer Wert
 - proportional: verdoppelt sich das eine, verdoppelt sich das andere
 - Tabelle: Darstellung in Zeilen und Spalten
-- Zuordnung: Verbindung von zwei Größen
-- proportional: doppelte Menge, doppelter Preis
 - Einheitspreis: Preis für eine Einheit
 - Graph: Zeichnung der Zuordnung im Koordinatensystem
 

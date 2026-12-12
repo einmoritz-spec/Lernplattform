@@ -8,40 +8,29 @@ bild: sachunterricht/ernaehrung.svg
 schlagworte: Ernährung, Ernährungskreis, Ernährungspyramide, Obst, Gemüse, Getreide, Milch, Wasser, Zucker, Pausenbrot, Frühstück, saisonal, regional, Lebensmittelverschwendung
 ---
 ## Sachinfo
-Ausgewogene Ernährung liefert dem Körper Energie und Baustoffe. Die Deutsche Gesellschaft für Ernährung (DGE) zeigt das im **Ernährungskreis**; viele Schulbücher nutzen eine **Ernährungspyramide**. Die Grundidee:
+### Was der Körper braucht
+Ausgewogene Ernährung liefert dem Körper **Energie** (Kohlenhydrate, Fette), **Baustoffe** (Eiweiß), **Schutzstoffe** (Vitamine, Mineralstoffe), **Ballaststoffe** und **Wasser**. Die Deutsche Gesellschaft für Ernährung (DGE) zeigt das im **Ernährungskreis**; viele Schulbücher nutzen eine **Ernährungspyramide**. Die Grundidee:
 
-- **Reichlich:** Getränke (vor allem Wasser, ungesüßter Tee), Gemüse, Obst, Vollkornprodukte, Kartoffeln
+- **Reichlich:** Getränke (vor allem Wasser, ungesüßter Tee), Gemüse, Obst, Vollkornprodukte, Kartoffeln, Hülsenfrüchte
 - **Mäßig:** Milch und Milchprodukte, Fisch, Eier, Fleisch
 - **Sparsam:** Öle und Fette, Süßigkeiten, salzige Snacks, süße Getränke
 
-### Trinken
-Kinder sollten über den Tag verteilt etwa **1 Liter** trinken, am besten Wasser.
-
-### Frühstück und Pausenbrot
-Ein gutes Pausenbrot: Vollkornbrot, Käse oder Aufstrich, Gemüse- oder Obststücke, Wasser.
-
-### Nachhaltig essen
-Regional (kurze Wege), saisonal (Erdbeeren im Juni, nicht im Dezember), weniger Fleisch, **Lebensmittel nicht verschwenden** (Mindesthaltbarkeitsdatum heißt nicht „sofort schlecht“).
-
-> Wichtig: Über Essen wird nicht wertend gesprochen. Es gibt keine „verbotenen“ Lebensmittel – es kommt auf die Menge an.
-
-### Was der Körper braucht
-Der Körper braucht **Energie** (Kohlenhydrate, Fette), **Baustoffe** (Eiweiß), **Schutzstoffe** (Vitamine, Mineralstoffe), **Ballaststoffe** und **Wasser**. Kinder orientieren sich an der **Ernährungspyramide** oder dem **Ernährungskreis**: viel Wasser, Gemüse, Obst, Vollkornprodukte, Hülsenfrüchte; mäßig Milchprodukte, Eier, Fleisch, Fisch; wenig Süßes, Salziges, Fettes.
-
 ### Trinken und Pausenbrot
-Wasser und ungesüßter Tee sind die besten Durstlöscher. Zuckerreiche Getränke enthalten viel versteckten Zucker. Ein **Pausenbrot** mit Vollkornbrot, Gemüse, Obst, etwas Käse oder Frischkäse macht lange satt.
+Kinder sollten über den Tag verteilt etwa **1 Liter** trinken. Wasser und ungesüßter Tee sind die besten Durstlöscher; zuckerreiche Getränke enthalten viel versteckten Zucker. Ein **Pausenbrot** mit Vollkornbrot, Gemüse, Obst, etwas Käse oder Frischkäse macht lange satt.
 
 ### Mahlzeiten und Esskultur
-Gemeinsames Essen, **Tischmanieren**, Esskultur in verschiedenen Familien und Ländern. Kinder lernen, **Hunger und Sättigung** zu spüren und **Lebensmittel wertzuschätzen** (Lebensmittelverschwendung).
+Gemeinsames Essen, **Tischmanieren**, Esskultur in verschiedenen Familien und Ländern. Kinder lernen, **Hunger und Sättigung** zu spüren und **Lebensmittel wertzuschätzen**.
 
 ### Nachhaltig essen
-Regional, saisonal, möglichst wenig Verpackung, weniger Fleisch, Fairtrade bei Importprodukten. **Lebensmittel retten** (Resteverwertung, Mindesthaltbarkeitsdatum).
+Regional (kurze Wege), saisonal (Erdbeeren im Juni, nicht im Dezember), möglichst wenig Verpackung, weniger Fleisch, Fairtrade bei Importprodukten. **Lebensmittel nicht verschwenden**: Reste verwerten; das Mindesthaltbarkeitsdatum heißt nicht „sofort schlecht“.
 
 ### Lebensmittelkennzeichnung
 Zutatenlisten, Nährwerttabelle, Bio-Siegel, Haltungsform-Kennzeichnung, Nutri-Score. Kinder lernen, einfache Angaben zu lesen. **Allergene** müssen gekennzeichnet sein.
 
 ### Sensibilität
 Familien essen unterschiedlich (vegetarisch, halal, koscher, vegan, Allergien). Gespräche sollten **respektvoll** sein; keine Bewertung von Familien oder Körpern, keine Diäten oder Gewichtsthemen in der Grundschule betonen.
+
+> Wichtig: Über Essen wird nicht wertend gesprochen. Es gibt keine „verbotenen“ Lebensmittel – es kommt auf die Menge an.
 
 ## Typische Fehler
 - Saft wird als „gesundes Getränk“ in großen Mengen gesehen (enthält viel Zucker).
@@ -70,9 +59,7 @@ Das beste Getränk ist **Wasser**!
 Lebensmittel (Chips, Apfel, Nuss, Brot) auf Butterbrotpapier reiben. Wo entsteht ein Fettfleck?
 
 ### Zucker sichtbar machen
-Zuckergehalt auf Verpackungen lesen und in Zuckerwürfeln (je 3 g) neben die Verpackung legen.
-### Zucker in Getränken
-Würfelzucker-Mengen in verschiedenen Getränken (Cola, Saft, Tee) mit Etiketten berechnen und anschaulich auf einem Teller darstellen (ein Würfel = ca. 3 g).
+Zuckergehalt auf Verpackungen und Etiketten lesen (z. B. Cola, Saft, Tee, Joghurt) und in Zuckerwürfeln (je ca. 3 g) anschaulich neben die Verpackung oder auf einen Teller legen.
 
 ### Stärkenachweis
 Tropfen Jod-Lösung (Erwachsene) auf Kartoffel, Brot, Apfel: Blauviolett zeigt Stärke. Ergebnis: Kartoffel und Brot enthalten Stärke.
@@ -80,9 +67,6 @@ Tropfen Jod-Lösung (Erwachsene) auf Kartoffel, Brot, Apfel: Blauviolett zeigt S
 ## Unterrichtsideen
 - **Gesundes Klassenfrühstück** gemeinsam zubereiten.
 - **Saisonkalender** für Obst und Gemüse.
-- **Supermarkt-Detektive:** Zutatenlisten lesen.
-- **Gesundes Klassenfrühstück gemeinsam zubereiten.**
-- **Saisonkalender für Obst und Gemüse.**
 - **Supermarkt-Detektive:** Zutaten, Herkunft, Verpackung untersuchen.
 - **Ernährungspyramide basteln.**
 - **Obst und Gemüse-Verkostung:** Farben, Geschmack, Konsistenz.

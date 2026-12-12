@@ -8,32 +8,18 @@ bild: deutsch/erzaehlen.svg
 schlagworte: mündlich erzählen, Erzählkreis, Bildergeschichte, Erzählstein, Reihenfolge, Erzählfaden, Erlebnisse
 ---
 ## Sachinfo
-Mündliches Erzählen ist eine Brücke zum Schreiben. Kinder lernen, **in einer sinnvollen Reihenfolge** zu erzählen, wichtige Informationen (Wer? Wo? Wann? Was?) zu geben und ihre Zuhörer zu **fesseln**.
+Mündliches Erzählen ist die Grundlage und Brücke zum späteren Schreiben. Kinder erzählen von **Erlebnissen**, **Fantasiegeschichten**, **Bildern** oder **Märchen**. Sie lernen, **in einer sinnvollen Reihenfolge** zu erzählen, wichtige Informationen zu geben (Wer? Wo? Wann? Was?), Gefühle zu beschreiben, Spannung aufzubauen und ihre Zuhörer zu **fesseln**.
 
 ### Erzählanlässe
-- Erlebnisse aus Ferien, Wochenende, Ausflug
-- Bildergeschichten und Bilderbücher ohne Text
-- Erzählsteine, Erzählwürfel (Figur, Ort, Problem)
-- Gegenstände aus einer „Erzählkiste“
-
-### Gute Erzählungen
-- haben einen Anfang, eine spannende Mitte und ein Ende
-- nutzen Wörter wie *zuerst, dann, plötzlich, zum Schluss*
-- arbeiten mit Stimme, Pausen, Mimik und Gestik
-
-> Viele Kinder kommen mit sehr unterschiedlichen Erzählerfahrungen in die Schule. Erzählen braucht feste Zeiten und eine wertschätzende Atmosphäre.
-
-### Mündliches Erzählen
-Erzählen ist die Grundlage des späteren Schreibens. Kinder erzählen von **Erlebnissen**, **Fantasiegeschichten**, **Bildern** oder **Märchen**. Gute Erzählungen haben **Anfang** (Wer? Wo? Wann?), **Mitte** (Was passiert? Spannung) und **Schluss** (Wie endet es?). Dabei lernen Kinder, eine Reihenfolge einzuhalten, Gefühle zu beschreiben und Spannung aufzubauen.
-
-### Erzählanlässe
-Wochenenderlebnisse (Montagskreis), Bilder und Bildergeschichten, Gegenstände im Beutel, Fantasiereisen, Reizwörter, Erzählwürfel. Wichtig ist eine **angstfreie Atmosphäre**, in der alle sprechen dürfen und niemand unterbrochen wird.
+Erlebnisse aus Ferien, Wochenende oder Ausflug (Montagskreis), Bilder, Bildergeschichten und Bilderbücher ohne Text, Gegenstände im Beutel, Erzählsteine, Erzählwürfel (Figur, Ort, Problem), Fantasiereisen, Reizwörter. Wichtig ist eine **angstfreie Atmosphäre**, in der alle sprechen dürfen und niemand unterbrochen wird.
 
 ### Erzählmittel
-Wörtliche Rede („‚Hilfe!‘, rief Mia“), Gestik und Mimik, Stimme (laut – leise, schnell – langsam), treffende Verben und Adjektive. Beim mündlichen Erzählen wirken auch **Pausen** und **Betonung**.
+Gute Erzählungen haben einen **Anfang** (Wer? Wo? Wann?), eine spannende **Mitte** (Was passiert?) und einen **Schluss** (Wie endet es?) und nutzen Wörter wie *zuerst, dann, plötzlich, zum Schluss*. Lebendig wird es durch wörtliche Rede („‚Hilfe!‘, rief Mia“), treffende Verben und Adjektive, Gestik und Mimik und die Stimme (laut – leise, schnell – langsam). Beim mündlichen Erzählen wirken auch **Pausen** und **Betonung**.
 
 ### Fördermöglichkeiten
 Kinder mit wenig Wortschatz profitieren von Bildern, Gegenständen und Sprechanlässen mit Struktur (Erzählkarten, Satzanfänge). Mehrsprachige Kinder dürfen zunächst in ihrer Erstsprache erzählen und anschließend gemeinsam ins Deutsche übersetzen.
+
+> Viele Kinder kommen mit sehr unterschiedlichen Erzählerfahrungen in die Schule. Erzählen braucht feste Zeiten und eine wertschätzende Atmosphäre.
 
 ## Typische Fehler
 - „Und dann … und dann …“ als einzige Verknüpfung.
@@ -59,9 +45,6 @@ Statt immer „und dann“ kannst du sagen: **zuerst**, **danach**, **plötzlich
 - ★★★ Erzähle ein Märchen aus der Sicht des Wolfs. => individuell
 
 ## Unterrichtsideen
-- **Montagskreis** mit Erzählstein.
-- **Kamishibai** (Erzähltheater) mit Bildkarten.
-- **Erzählwürfel** selbst basteln.
 - **Montagskreis mit Erzählstein:** Wochenenderlebnisse reihum.
 - **Kamishibai (Erzähltheater):** Bildkarten in einem kleinen Holzrahmen, Geschichte frei erzählen.
 - **Erzählwürfel selbst basteln:** Würfel mit Bildern (Tiere, Orte, Gegenstände); Geschichte aus gewürfelten Bildern.
@@ -87,8 +70,6 @@ Statt immer „und dann“ kannst du sagen: **zuerst**, **danach**, **plötzlich
 ## Wortschatz
 - erzählen: etwas mündlich berichten oder ausdenken
 - Reihenfolge: was zuerst, was danach passiert
-- spannend: man möchte wissen, wie es weitergeht
-- erzählen: Eine Geschichte mündlich weitergeben
 - Spannung: Gefühl, dass man wissen will, wie es weitergeht
 - Höhepunkt: spannendster Teil
 - Erzähler: Person, die erzählt

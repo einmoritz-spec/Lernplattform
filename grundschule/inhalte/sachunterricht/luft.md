@@ -8,39 +8,26 @@ bild: sachunterricht/luft.svg
 schlagworte: Luft, Luft braucht Platz, Luftdruck, Wind, warme Luft steigt, Ausdehnung, Barometer, Atmung, Sauerstoff, Luftverschmutzung
 ---
 ## Sachinfo
-Luft ist unsichtbar, aber **nicht nichts**. Sie ist ein Gasgemisch (vor allem Stickstoff und **Sauerstoff**), das wir zum Atmen brauchen.
+### Luft ist etwas
+Luft ist unsichtbar, aber **nicht nichts**. Sie ist ein Gasgemisch aus **Stickstoff (ca. 78 %)**, **Sauerstoff (ca. 21 %)**, **Edelgasen** und **Kohlenstoffdioxid (ca. 0,04 %)**. Den Sauerstoff brauchen wir zum Atmen. Luft hat **Masse**, braucht **Platz**, lässt sich **zusammendrücken** und übt **Druck** aus. Wir leben am Boden eines „Luftmeeres“, der **Atmosphäre**.
 
 ### Eigenschaften
 - **Luft braucht Platz:** Ein umgedrehtes Glas, ins Wasser gedrückt, bleibt innen trocken.
-- **Luft hat Gewicht:** Ein aufgeblasener Ballon wiegt etwas mehr als ein leerer.
-- **Warme Luft dehnt sich aus und steigt nach oben:** Heißluftballon, Luftballon auf einer Flasche im warmen Wasser.
+- **Luft hat Gewicht:** Ein aufgeblasener Ballon ist etwas schwerer als ein leerer (Balkenwaage).
+- **Luft lässt sich zusammenpressen:** Spritze ohne Nadel.
+- **Warme Luft dehnt sich aus und steigt nach oben:** Luftballon auf einer Flasche im warmen Wasser, Heißluftballon.
 - **Luft übt Druck aus:** Luftdruck, Strohhalm, Saugnapf.
 
-### Wind
-Wind ist **bewegte Luft**. Er entsteht, weil sich Luft unterschiedlich erwärmt und Druckunterschiede ausgeglichen werden.
-
-### Saubere Luft
-Abgase von Autos, Fabriken und Heizungen verschmutzen die Luft. Bäume, weniger Autofahrten und saubere Energie helfen.
-
-> Mit Luft lassen sich viele staunenswerte Versuche machen – fast ohne Material.
-
-### Luft ist etwas
-Luft besteht aus **Stickstoff (ca. 78 %)**, **Sauerstoff (ca. 21 %)**, **Edelgasen** und **Kohlenstoffdioxid (ca. 0,04 %)**. Sie ist **unsichtbar**, hat aber **Masse**, braucht **Platz**, lässt sich **zusammendrücken** und übt **Druck** aus. Wir leben am Boden eines „Luftmeeres“, der **Atmosphäre**.
-
-### Eigenschaften
-- **Luft nimmt Raum ein:** Umgedrehtes Glas im Wasser bleibt innen trocken.
-- **Luft hat Gewicht:** Ein aufgeblasener Ballon ist schwerer als ein leerer (Balkenwaage).
-- **Luft lässt sich zusammenpressen:** Spritze ohne Nadel.
-- **Luft dehnt sich bei Wärme aus:** Ballon auf Flasche und warmes Wasser.
-
 ### Wind und Luftdruck
-**Wind** entsteht durch Luftdruckunterschiede (Hoch → Tief). Luftdruck verändert sich mit **Höhe und Wetter**. Wind wird genutzt: Segelboote, Windräder, Drachen, Mühlen.
+**Wind** ist **bewegte Luft**. Er entsteht, weil sich Luft unterschiedlich erwärmt: Es entstehen Luftdruckunterschiede, die sich ausgleichen – die Luft strömt vom Hoch zum Tief. Der Luftdruck verändert sich mit **Höhe und Wetter**. Wind wird genutzt: Segelboote, Windräder, Drachen, Mühlen.
 
 ### Saubere Luft
-Luftverschmutzung durch **Abgase**, **Feinstaub**, **Heizung**, **Industrie**. Gesunde Luft ist wichtig. Hilfen: Fahrrad/Bus, weniger Heizen, **Bäume** pflanzen, Luftqualität messen, **Luftschadstoffe** begrenzen. **Rauchen** belastet die Luft.
+**Abgase** von Autos, **Industrie**, **Heizungen**, **Feinstaub** und **Rauchen** belasten die Luft. Gesunde Luft ist wichtig. Was hilft: Fahrrad und Bus statt Auto, weniger heizen, saubere Energie, **Bäume** pflanzen, Luftqualität messen, **Luftschadstoffe** begrenzen.
 
 ### Atmung und Verbrennung
 Menschen atmen Sauerstoff ein und Kohlenstoffdioxid aus. **Verbrennung** braucht Sauerstoff (Kerze unter Glas erlischt). **Pflanzen** atmen ebenfalls, nehmen aber bei Licht für die **Fotosynthese** Kohlenstoffdioxid auf und geben dabei mehr Sauerstoff ab, als sie verbrauchen.
+
+> Mit Luft lassen sich viele staunenswerte Versuche machen – fast ohne Material.
 
 ## Typische Fehler
 - „Das Glas ist leer“ – es ist voller Luft.
@@ -65,15 +52,13 @@ Menschen atmen Sauerstoff ein und Kohlenstoffdioxid aus. **Verbrennung** braucht
 
 ## Versuche
 ### Taschentuch im Glas
-Ein Taschentuch in ein Glas stopfen, Glas umgedreht senkrecht in eine Wasserschüssel drücken. Herausnehmen: Das Taschentuch ist trocken.
+Ein Taschentuch oder zerknülltes Papier in ein Glas stopfen, Glas umgedreht senkrecht in eine Wasserschüssel drücken: Das Wasser steigt nicht in das Glas. Herausnehmen: Das Taschentuch ist trocken – Luft nimmt Platz ein.
 
 ### Ballon auf der Flasche
 Luftballon über eine leere Flasche stülpen, Flasche in heißes Wasser stellen: Ballon bläst sich auf. In Eiswasser: Er fällt zusammen.
 
 ### Papierbrücke
 Zwei Bücher, ein Blatt Papier darüber, darunter pusten: Das Papier biegt sich nach unten statt nach oben.
-### Luft nimmt Platz ein
-Ein Glas mit zerknülltem Papier umgedreht ins Wasser drücken: Papier bleibt trocken, Wasser steigt nicht in das Glas.
 
 ### Luft hat Gewicht
 Zwei gleich große Luftballons an einem Stab (Balkenwaage), einen aufblasen: Er senkt sich leicht.
@@ -82,10 +67,8 @@ Zwei gleich große Luftballons an einem Stab (Balkenwaage), einen aufblasen: Er 
 Eine Kerze (Erwachsene) brennt unter einem Glas kurze Zeit; ohne Sauerstoff erlischt sie. (Sicherheit: Teelicht, Aufsicht.)
 
 ## Unterrichtsideen
-- **Luft-Forscherstationen.**
-- **Fallschirme** aus Taschentüchern bauen und testen.
 - **Luft-Forscherstationen:** Luft spüren, Wind, Luftballons, Strohhalm, Spritze.
-- **Fallschirme aus Taschentüchern bauen und testen.**
+- **Fallschirme** aus Taschentüchern bauen und testen.
 - **Drachen bauen und steigen lassen.**
 - **Windräder basteln.**
 - **Luftqualität erkunden:** Fahrradweg gegenüber Autostraße vergleichen.
@@ -110,8 +93,6 @@ Eine Kerze (Erwachsene) brennt unter einem Glas kurze Zeit; ohne Sauerstoff erli
 - Sauerstoff: Teil der Luft, den wir zum Atmen brauchen
 - Luftdruck: Kraft, mit der die Luft drückt
 - Wind: bewegte Luft
-- Sauerstoff: Gas, das wir zum Atmen brauchen
-- Luftdruck: Druck, den Luft ausübt
 - Atmosphäre: Lufthülle der Erde
 - Feinstaub: Winzige Staubteilchen in der Luft
 

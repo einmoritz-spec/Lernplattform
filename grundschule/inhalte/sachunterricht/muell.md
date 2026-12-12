@@ -8,6 +8,7 @@ bild: sachunterricht/muell.svg
 schlagworte: Müll, Abfall, Mülltrennung, gelbe Tonne, blaue Tonne, Biotonne, Restmüll, Glascontainer, Recycling, Pfand, Müll vermeiden, Plastik, Mehrweg, Kompost
 ---
 ## Sachinfo
+### Müll und Mülltrennung
 Müll wird getrennt, damit **Wertstoffe** wiederverwertet werden können (**Recycling**). Die Farben der Tonnen können je nach Ort leicht abweichen; üblich ist:
 
 - **Gelbe Tonne/Sack:** Verpackungen aus Kunststoff, Metall, Verbundstoff (Joghurtbecher, Dosen, Getränkekartons)
@@ -15,30 +16,22 @@ Müll wird getrennt, damit **Wertstoffe** wiederverwertet werden können (**Recy
 - **Biotonne (braun):** Obst- und Gemüsereste, Gartenabfälle
 - **Restmüll (grau/schwarz):** was nicht verwertet werden kann (Windeln, Staubsaugerbeutel)
 - **Glascontainer:** nach Farben (weiß, braun, grün)
-- **Sondermüll:** Batterien, Elektrogeräte, Farben – zu Sammelstellen
+- **Sondermüll:** Batterien, Elektrogeräte, Farben – zu Sammelstellen oder zum Wertstoffhof
+- **Pfandflaschen** werden zurückgegeben
 
 ### Recycling
-Aus Altpapier wird Recyclingpapier, aus Glas neues Glas, aus Bioabfall Kompost und Biogas.
+Wertstoffe werden **sortiert**, **zerkleinert**, **eingeschmolzen** und zu neuen Produkten verarbeitet: Aus Altpapier wird Recyclingpapier, aus Glas neues Glas. **Glas und Metall** lassen sich sehr gut recyceln, Kunststoff nur eingeschränkt. Bioabfall wird zu **Kompost** oder **Biogas**.
 
 ### Vermeiden ist am besten
-Brotdose statt Alufolie, Trinkflasche statt Einwegflaschen, Mehrweg und **Pfand**, reparieren statt wegwerfen, Second Hand.
-
-> Die Reihenfolge lautet: vermeiden – wiederverwenden – recyceln – entsorgen.
-
-### Müll und Mülltrennung
-In Deutschland trennt man: **Gelber Sack/gelbe Tonne** (Verpackungen aus Kunststoff, Metall, Verbundstoffe), **Papier** (blau), **Bio** (braun), **Restmüll** (grau/schwarz), **Glas** (nach Farben), **Elektro, Batterien, Sondermüll** (Wertstoffhof). Pfandflaschen werden zurückgegeben.
-
-### Recycling
-Wertstoffe werden **sortiert**, **zerkleinert**, **eingeschmolzen** und zu neuen Produkten (Papier, Glas, Metall, Kunststoff). **Glas und Metall** lassen sich sehr gut recyceln; Kunststoff nur eingeschränkt. Bioabfall wird zu **Kompost** oder **Biogas**.
-
-### Vermeiden ist am besten
-**5 R**: Refuse (ablehnen), Reduce (reduzieren), Reuse (wiederverwenden), Repair (reparieren), Recycle. Beispiele: Stoffbeutel, Mehrweg, Brotdose, Leitungswasser, Second-Hand, Reparatur-Café.
+Die **5 R**: Refuse (ablehnen), Reduce (reduzieren), Reuse (wiederverwenden), Repair (reparieren), Recycle. Beispiele: Brotdose statt Alufolie, Trinkflasche und Leitungswasser statt Einwegflaschen, Stoffbeutel, Mehrweg und **Pfand**, reparieren statt wegwerfen (Reparatur-Café), Second-Hand.
 
 ### Müll und Umwelt
 Müll in der Natur (Plastik, Zigaretten) braucht **sehr lange**, bis er zerfällt (Plastikflasche Jahrhunderte). **Meeresplastik** gefährdet Tiere. **Mikroplastik** gelangt in die Nahrungskette.
 
 ### Müll weltweit
 Müllexporte, Müll in Entwicklungsländern, Wegwerfkultur. Kinder lernen, dass Konsumverhalten **globale Folgen** hat.
+
+> Die Reihenfolge lautet: vermeiden – wiederverwenden – recyceln – entsorgen.
 
 ## Typische Fehler
 - Joghurtbecher landen im Papiermüll, weil der Deckel aus Pappe ist.
@@ -62,13 +55,11 @@ Noch besser als trennen: **weniger Müll machen** – mit Brotdose und Trinkflas
 - ★★★ Plane eine müllfreie Klassenfeier. => z. B. Geschirr mitbringen, Getränke in Mehrwegflaschen, Reste aufteilen
 
 ## Versuche
-### Kompost im Glas
-Erde, Blätter, Apfelreste und ein Stück Plastik in ein Glas schichten, feucht halten, Wochen beobachten.
-
 ### Papier schöpfen
 Altpapier einweichen, pürieren, mit einem Sieb schöpfen und trocknen: neues Papier.
+
 ### Verrottungsversuch
-Verschiedene Stoffe (Apfelschale, Papier, Plastik, Alu) in Erde in Gläsern vergraben, nach Wochen ausgraben und vergleichen.
+Verschiedene Stoffe (Apfelschale, Blätter, Papier, Plastik, Alu) in Gläsern mit feuchter Erde vergraben, feucht halten, nach einigen Wochen ausgraben und vergleichen: Was verrottet, was nicht?
 
 ### Müllwaage
 Eine Woche Klassenmüll wiegen und sortieren; Diagramm erstellen.
@@ -76,9 +67,6 @@ Eine Woche Klassenmüll wiegen und sortieren; Diagramm erstellen.
 ## Unterrichtsideen
 - **Müllsammelaktion** rund um die Schule.
 - **Recyclinghof** besuchen.
-- **Upcycling-Werkstatt.**
-- **Müllsammelaktion rund um die Schule.**
-- **Recyclinghof besuchen.**
 - **Upcycling-Werkstatt:** Neues aus Altem (Flaschen-Blumentöpfe, Dosen-Stiftehalter).
 - **Müllvermeidung in der Pause:** Brotdose-Wettbewerb.
 - **Papier schöpfen.**
@@ -101,11 +89,10 @@ Eine Woche Klassenmüll wiegen und sortieren; Diagramm erstellen.
 
 ## Wortschatz
 - Recycling: Wiederverwerten von Stoffen
-- Wertstoff: Müll, aus dem Neues gemacht wird
+- Wertstoff: Stoff, der wiederverwendet werden kann
 - Pfand: Geld, das man zurückbekommt
 - Kompost: Erde aus Bioabfall
 - Restmüll: Müll, der nicht recycelt wird
-- Wertstoff: Stoff, der wiederverwendet werden kann
 - Upcycling: Aus Altem etwas Wertvolleres machen
 - Mikroplastik: Winzige Plastikteilchen
 
