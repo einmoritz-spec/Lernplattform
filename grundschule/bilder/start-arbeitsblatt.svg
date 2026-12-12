@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef3fe"/><stop offset="1" stop-color="#fdf3e4"/></linearGradient>
+    <pattern id="karo" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#d9e3f7" stroke-width="1.2"/></pattern>
+  </defs>
+  <rect width="560" height="300" fill="url(#bg)"/>
+  <rect width="560" height="300" fill="url(#karo)" opacity=".8"/>
+
+  <!-- hinteres Blatt: Uhren -->
+  <g transform="rotate(-9 190 160)">
+    <rect x="96" y="40" width="190" height="250" rx="8" fill="#fff" stroke="#2b3440" stroke-width="3"/>
+    <path d="M116 66h70" stroke="#2b3440" stroke-width="4"/>
+    <path d="M116 80h150" stroke="#2b3440" stroke-width="2"/>
+    <g fill="#fff" stroke="#2b3440" stroke-width="2.5">
+      <circle cx="148" cy="122" r="25"/><circle cx="232" cy="122" r="25"/>
+      <circle cx="148" cy="196" r="25"/><circle cx="232" cy="196" r="25"/>
+    </g>
+    <g stroke="#2b3440" stroke-width="3">
+      <path d="M148 122v-17M148 122l11 6"/><path d="M232 122v-17M232 122l-12-5"/>
+      <path d="M148 196v-17M148 196l2 13"/><path d="M232 196l12-9M232 196l-4 13"/>
+    </g>
+    <path d="M124 252h48M208 252h48" stroke="#b7c0cb" stroke-width="2"/>
+  </g>
+
+  <!-- vorderes Blatt: Kopf, Zahlenmauer, Lineatur -->
+  <g transform="rotate(4 330 160)">
+    <rect x="228" y="28" width="214" height="262" rx="8" fill="#fff" stroke="#2b3440" stroke-width="3"/>
+    <path d="M250 58c6-8 12-8 14 0s8 8 12 0 10-8 14 0 8 6 12 0" fill="none" stroke="#2b3440" stroke-width="3.2"/>
+    <path d="M330 60h40M384 60h36" stroke="#b7c0cb" stroke-width="2"/>
+    <path d="M250 72h172" stroke="#2b3440" stroke-width="2.5"/>
+    <circle cx="258" cy="92" r="8" fill="#fff" stroke="#2b3440" stroke-width="2.2"/>
+    <path d="M272 92h70" stroke="#9aa3ad" stroke-width="2.4"/>
+    <!-- Zahlenmauer -->
+    <g fill="#fff" stroke="#2b3440" stroke-width="2.5">
+      <rect x="318" y="104" width="34" height="24"/>
+      <rect x="301" y="128" width="34" height="24" fill="#e8f0fd"/><rect x="335" y="128" width="34" height="24"/>
+      <rect x="284" y="152" width="34" height="24"/><rect x="318" y="152" width="34" height="24"/><rect x="352" y="152" width="34" height="24"/>
+    </g>
+    <g fill="#2d6cdf" font-family="Nunito,Arial,sans-serif" font-weight="800" font-size="15" text-anchor="middle" stroke="none">
+      <text x="301" y="169">5</text><text x="335" y="169">3</text><text x="369" y="169">4</text><text x="318" y="145">8</text>
+    </g>
+    <!-- Lineatur mit Mittelband -->
+    <g>
+      <rect x="250" y="206" width="172" height="12" fill="#fdf1c7"/>
+      <path d="M250 198h172M250 206h172" stroke="#b9c4cf" stroke-width="1.6"/>
+      <path d="M250 218h172" stroke="#2b3440" stroke-width="2.2"/>
+      <path d="M250 226h172" stroke="#b9c4cf" stroke-width="1.6"/>
+      <rect x="250" y="250" width="172" height="12" fill="#fdf1c7"/>
+      <path d="M250 242h172M250 250h172" stroke="#b9c4cf" stroke-width="1.6"/>
+      <path d="M250 262h172" stroke="#2b3440" stroke-width="2.2"/>
+      <path d="M256 216c4-9 8-9 9-1 2 7 6 7 9 0M280 216c3-6 7-6 8 0" fill="none" stroke="#e2513b" stroke-width="2.6"/>
+    </g>
+  </g>
+
+  <!-- Bleistift -->
+  <g transform="rotate(38 470 170)">
+    <rect x="455" y="70" width="28" height="150" rx="3" fill="#f6c445" stroke="#2b3440" stroke-width="3"/>
+    <path d="M464 70v150M474 70v150" stroke="#e0a400" stroke-width="2"/>
+    <rect x="455" y="58" width="28" height="16" rx="3" fill="#f2a3a3" stroke="#2b3440" stroke-width="3"/>
+    <path d="M455 220h28l-14 30z" fill="#f8e2c0" stroke="#2b3440" stroke-width="3"/>
+    <path d="M464 240l5 10 5-10z" fill="#2b3440" stroke="#2b3440" stroke-width="2"/>
+  </g>
+
+  <!-- Sterne fürs Niveau -->
+  <g fill="#f6c445" stroke="#2b3440" stroke-width="2.4">
+    <path d="M70 70l6 12 13 2-9.5 9 2.3 13L70 100l-11.8 6 2.3-13-9.5-9 13-2z"/>
+    <path d="M520 40l4.5 9 10 1.4-7.2 7 1.7 9.8-9-4.7-9 4.7 1.7-9.8-7.2-7 10-1.4z"/>
+  </g>
+  <!-- Export-Plaketten -->
+  <g font-family="Nunito,Arial,sans-serif" font-weight="800" font-size="16" text-anchor="middle">
+    <rect x="34" y="214" width="54" height="34" rx="9" fill="#e2513b" stroke="#2b3440" stroke-width="2.6" transform="rotate(-8 61 231)"/>
+    <text x="61" y="237" fill="#fff" transform="rotate(-8 61 231)">PDF</text>
+    <rect x="44" y="160" width="40" height="34" rx="9" fill="#2d6cdf" stroke="#2b3440" stroke-width="2.6" transform="rotate(6 64 177)"/>
+    <text x="64" y="183" fill="#fff" transform="rotate(6 64 177)">W</text>
+  </g>
+</svg>
