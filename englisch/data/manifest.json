@@ -1589,7 +1589,7 @@
        "type": "exercise",
        "format": "match",
        "file": "wortschatz/false-friends/zuordnen.json",
-       "n": 14
+       "n": 18
       },
       {
        "id": "richtig-falsch",
@@ -1597,7 +1597,7 @@
        "type": "exercise",
        "format": "truefalse",
        "file": "wortschatz/false-friends/richtig-falsch.json",
-       "n": 12
+       "n": 16
       },
       {
        "id": "doppelbedeutung",
@@ -1605,7 +1605,7 @@
        "type": "exercise",
        "format": "mc",
        "file": "wortschatz/false-friends/doppelbedeutung.json",
-       "n": 18
+       "n": 23
       },
       {
        "id": "fehler",
@@ -1613,7 +1613,7 @@
        "type": "exercise",
        "format": "free",
        "file": "wortschatz/false-friends/fehler.json",
-       "n": 6
+       "n": 10
       }
      ]
     },

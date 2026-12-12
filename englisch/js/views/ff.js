@@ -32,14 +32,14 @@ export async function ffListView(entry, main){
       grid.innerHTML = list.length ? list.map(w => `<article class="ff-item">
         <header><b class="ff-en">${esc(w.en)}</b><span class="ff-de">${esc(w.de)}</span>
           <span class="ff-act"><button class="icon-btn plain" data-say="${esc(w.en)}" data-tip="Vorlesen">${icon('speaker')}</button><button class="icon-btn plain" data-add="${esc(w.en)}" data-de="${esc(w.de)}" data-tip="In die Wortliste">${icon('plus')}</button></span></header>
-        <p class="ff-trap"><span>nicht</span> ${esc(w.fake)} <i>→ ${esc(w.fakeEn)}</i></p>
+        <p class="ff-not"><s>${esc(w.fake)}</s> = ${esc(w.fakeEn)}</p>
         <p class="ff-ex">${example(w.ex)}</p></article>`).join('') : '<p class="empty">Nichts gefunden.</p>';
     } else {
       const list = data.schein.filter(w => (!st.lv || w.lvl === st.lv) && (!q || [w.de, ...w.en].some(x => norm(x).includes(q))));
       grid.innerHTML = list.length ? list.map(w => `<article class="ff-item">
         <header><b class="ff-en ff-dl">${esc(w.de)}</b><span class="ff-de">gibt es so im Englischen nicht</span>
           <span class="ff-act"><button class="icon-btn plain" data-say="${esc(w.en[0])}" data-tip="Vorlesen">${icon('speaker')}</button><button class="icon-btn plain" data-add="${esc(w.en[0])}" data-de="${esc(w.de)}" data-tip="In die Wortliste">${icon('plus')}</button></span></header>
-        <p class="ff-right"><span>richtig</span> ${w.en.map(esc).join(' · ')}</p>
+        <p class="ff-not ff-ok">${w.en.map(esc).join(' · ')}</p>
         <p class="ff-ex">${example(w.ex)}</p></article>`).join('') : '<p class="empty">Nichts gefunden.</p>';
     }
   }
