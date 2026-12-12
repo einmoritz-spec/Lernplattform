@@ -370,7 +370,7 @@ function felder(liste, d, ziel) {
           <div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div></div>`;
       }
       case "raster": return rasterFeld(d, f);
-      case "katwahl": { const n = f.o.flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}">${esc(n)}${IC.pfeil}</button></div>`; }
+      case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}">${esc(n)}${IC.pfeil}</button></div>`; }
       case "suche": return `<div class="ab-f ab-suche-f"><label>${esc(f.l)}</label><input type="search" data-suche placeholder="Aufgaben im Portal suchen"><div class="ab-suchliste"></div></div>`;
       case "eigen": return `<div class="ab-f">${lab}${f.html(d)}</div>`;
       case "info": return `<div class="ab-f ab-info">${f.html ? f.html(d) : esc(f.l)}</div>`;
@@ -410,7 +410,7 @@ function bindeFelder(box, d, istBaustein) {
   // Auswahl mit Kategorien und Suche
   $$("[data-katwahl]", box).forEach(bt => bt.onclick = () => {
     const f = (def?.f || []).find(x => x.k === bt.dataset.katwahl); if (!f) return;
-    katPopup(bt, f.o, d[f.k], v => { merken(); d[f.k] = v; if (f.gen && def.gen) def.gen(d); geaendert(true); });
+    katPopup(bt, typeof f.o === "function" ? f.o(d) : f.o, d[f.k], v => { merken(); d[f.k] = v; if (f.gen && def.gen) def.gen(d); geaendert(true); });
   });
   // Tabellenraster
   $$("[data-zelle]", box).forEach(inp => inp.oninput = () => { const [r, c] = inp.dataset.zelle.split(",").map(Number); merken(true); d.zellen[r][c] = inp.value; geaendert(false); });
@@ -457,7 +457,7 @@ function bindeFelder(box, d, istBaustein) {
 function katPopup(knopf, gruppen, aktuell, fertig) {
   $(".ab-pop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-pop ab-katpop";
-  pop.innerHTML = `<div class="ab-bib-suche">${IC.suche}<input type="search" placeholder="Suchen"></div><div class="ab-katliste">${gruppen.map(([g, os]) => `<div class="ab-kat" data-g="${esc(g)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(g)}<span>${os.length}</span></button><div class="ab-kat-inhalt">${os.map(([v, n]) => `<button class="ab-kat-el ${v === aktuell ? "an" : ""}" data-v="${esc(v)}" data-such="${esc(n.toLowerCase() + " " + g.toLowerCase())}">${esc(n)}</button>`).join("")}</div></div>`).join("")}</div>`;
+  pop.innerHTML = `<div class="ab-bib-suche">${IC.suche}<input type="search" placeholder="Suchen"></div><div class="ab-katliste">${gruppen.map(([g, os]) => `<div class="ab-kat ${gruppen.length === 1 || os.some(o => o[0] === aktuell) ? "offen" : ""}" data-g="${esc(g)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(g)}<span>${os.length}</span></button><div class="ab-kat-inhalt">${os.map(([v, n]) => `<button class="ab-kat-el ${v === aktuell ? "an" : ""}" data-v="${esc(v)}" data-such="${esc(n.toLowerCase() + " " + g.toLowerCase())}">${esc(n)}</button>`).join("")}</div></div>`).join("")}</div>`;
   document.body.appendChild(pop);
   const r = knopf.getBoundingClientRect();
   pop.style.top = Math.min(r.bottom + 4, innerHeight - 420) + "px"; pop.style.left = Math.max(8, r.right - 280) + "px";

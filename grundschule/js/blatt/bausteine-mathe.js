@@ -104,47 +104,105 @@ function zeichneAufgabe(it, x0, bl, o) {
 }
 const breiteAufgabe = (it, o) => aufgabeRuns(it, o).reduce((s, r) => s + (r.t != null ? txtBreite(r.t, { fam: o.fam, size: o.size }) : r.kreis ? o.size * PT * .9 : (r.box ?? r.luecke)), 0);
 
+const AUFBAU = [["zufall", "Gemischt"], ["entdecker", "Entdecker"], ["stoerung", "Störung"], ["fortsetzen", "Fortsetzen"], ["erfinden", "Erfinden"]];
+const STANDARD_ANW = ["Rechne.", ...Object.values(AB.PAECKCHEN_ANW)], STANDARD_FRAGE = Object.values(AB.PAECKCHEN_FRAGE);
+function paeckchenAlles(d) {
+  if (STANDARD_ANW.includes(d.anw ?? "Rechne.")) d.anw = d.aufbau && d.aufbau !== "zufall" ? AB.PAECKCHEN_ANW[d.aufbau] : "Rechne.";
+  if (!d.frageText || STANDARD_FRAGE.includes(d.frageText)) d.frageText = AB.PAECKCHEN_FRAGE[d.aufbau] || AB.PAECKCHEN_FRAGE.entdecker;
+  if (!d.aufbau || d.aufbau === "zufall") { d.packs = null; paeckchenGen(d); return; }
+  if (!d.n || d.n > 8) d.n = 5;
+  if (!AB.musterListe(d.op).some(m => m[0] === d.muster)) d.muster = AB.musterListe(d.op)[0][0];
+  d.packs = AB.musterPaeckchen(d);
+}
 baustein("paeckchen", {
-  name: "Rechenpäckchen", kat: "mathe", such: "plus minus mal geteilt einmaleins aufgaben vergleichen nachbarzahlen zahlenfolge platzhalter größen", ic: "M4 6h3M5.5 4.5v3M4 12h3M4 18h3M10 6h2M10 12h2M10 18h2M15 6h5M15 12h5M15 18h5",
-  neu: () => ({ anw: "Rechne.", art: "plus20", n: 12, sp: 3, form: "linie", reihe: 0, eigene: "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13" }),
+  name: "Rechenpäckchen", kat: "mathe", such: "plus minus mal geteilt einmaleins aufgaben vergleichen nachbarzahlen zahlenfolge platzhalter größen entdeckerpäckchen schöne päckchen muster", ic: "M4 6h3M5.5 4.5v3M4 12h3M4 18h3M10 6h2M10 12h2M10 18h2M15 6h5M15 12h5M15 18h5",
+  neu: () => ({ anw: "Rechne.", aufbau: "zufall", art: "plus20", n: 12, sp: 3, form: "linie", reihe: 0, eigene: "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13", op: "+", muster: "erster", bis: "20", schritt: "1", pk: 3, frage: false, fz: 2 }),
   anw: "Rechne.",
-  f: [{ t: "katwahl", k: "art", l: "Aufgaben", o: ARTEN, gen: true },
-    { t: "zahl", k: "reihe", l: "Einmaleins-Reihe (0 = gemischt)", min: 0, max: 10, gen: true, wenn: d => ["mal", "geteilt", "malgeteilt", "platzmal", "rest"].includes(d.art) },
-    { t: "lang", k: "eigene", l: "Eigene Aufgaben (je Zeile; {x} = Lücke)", zeilen: 6, gen: true, wenn: d => d.art === "eigene" },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 60, gen: true, wenn: d => d.art !== "eigene" },
-    { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 6 },
+  f: [{ t: "wahl", k: "aufbau", l: "Aufbau", o: AUFBAU, gen: true },
+    { t: "katwahl", k: "art", l: "Aufgaben", o: ARTEN, gen: true, wenn: d => !d.aufbau || d.aufbau === "zufall" },
+    { t: "zahl", k: "reihe", l: "Einmaleins-Reihe (0 = gemischt)", min: 0, max: 10, gen: true, wenn: d => (!d.aufbau || d.aufbau === "zufall") ? ["mal", "geteilt", "malgeteilt", "platzmal", "rest"].includes(d.art) : (d.op === "·" || d.op === ":") },
+    { t: "lang", k: "eigene", l: "Eigene Aufgaben (je Zeile; {x} = Lücke)", zeilen: 6, gen: true, wenn: d => (!d.aufbau || d.aufbau === "zufall") && d.art === "eigene" },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 60, gen: true, wenn: d => (!d.aufbau || d.aufbau === "zufall") && d.art !== "eigene" },
+    { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 6, wenn: d => !d.aufbau || d.aufbau === "zufall" },
+    { t: "wahl", k: "op", l: "Rechenart", o: [["+", "Plus"], ["−", "Minus"], ["·", "Mal"], [":", "Geteilt"]], gen: true, wenn: d => d.aufbau && d.aufbau !== "zufall" },
+    { t: "katwahl", k: "muster", l: "Muster", o: d => [[{ "+": "Plus", "−": "Minus", "·": "Mal", ":": "Geteilt" }[d.op] || "Plus", AB.musterListe(d.op)]], gen: true, wenn: d => d.aufbau && d.aufbau !== "zufall" },
+    { t: "wahl", k: "bis", l: "Zahlenraum bis", o: [["10", "10"], ["20", "20"], ["100", "100"], ["1000", "1 000"], ["10000", "10 000"], ["100000", "100 000"], ["1000000", "1 Mio."]], gen: true, wenn: d => d.aufbau && d.aufbau !== "zufall" },
+    { t: "wahl", k: "schritt", l: "Schritt", o: [["1", "1"], ["2", "2"], ["5", "5"], ["10", "10"], ["zufall", "Gemischt"]], gen: true, wenn: d => d.aufbau && d.aufbau !== "zufall" && ["+erster", "+zweiter", "+beide", "+gegen", "−minuend", "−subtrahend", "−gleich", "−gegen"].includes(d.op + d.muster) },
+    { t: "zahl", k: "n", l: "Aufgaben je Päckchen", min: 3, max: 10, gen: true, wenn: d => d.aufbau && d.aufbau !== "zufall" },
+    { t: "zahl", k: "pk", l: "Päckchen", min: 1, max: 4, gen: true, wenn: d => d.aufbau && d.aufbau !== "zufall" },
     { t: "wahl", k: "form", l: "Antwortfeld", o: [["linie", "Linie"], ["kasten", "Kästchen"]] },
-    { t: "wuerfel", wenn: d => d.art !== "eigene" }],
-  gen: paeckchenGen,
+    ...AB.FRAGE_FELDER(),
+    { t: "wuerfel", wenn: d => d.art !== "eigene" || (d.aufbau && d.aufbau !== "zufall") }],
+  gen: paeckchenAlles,
   render(d, c) {
-    if (!d.items) paeckchenGen(d);
-    const its = d.items, sp = Math.max(1, Math.min(d.sp || 3, its.length || 1)), gap = 6;
-    const o = { fam: c.fam, size: c.size, loes: c.loes, kasten: d.form === "kasten", minW: c.size * PT * 2.2 };
-    const lh = c.size * PT * 2, cw = (c.w - gap * (sp - 1)) / sp;
-    // gleiche Spalten untereinander: Aufgaben spaltenweise verteilen
-    const proSp = Math.ceil(its.length / sp);
-    let svg = ""; const br = [];
-    for (let s = 0; s < sp; s++) {
-      const teil = its.slice(s * proSp, (s + 1) * proSp);
-      teil.forEach((it, i) => { svg += zeichneAufgabe(it, s * (cw + gap), i * lh + lh * .68, o).svg; });
+    if (!d.items && !d.packs) paeckchenAlles(d);
+    const gap = 6, o = { fam: c.fam, size: c.size, loes: c.loes, kasten: d.form === "kasten", minW: c.size * PT * 2.2 };
+    const lh = c.size * PT * 2;
+    let svg = "", h; const br = [];
+    if (d.packs && d.aufbau !== "zufall") {
+      const sp = d.packs.length, cw = (c.w - gap * (sp - 1)) / sp, n = Math.max(...d.packs.map(p => p.length)), pad = 2.5;
+      d.packs.forEach((pk, s) => {
+        const x0 = s * (cw + gap);
+        svg += S.rect(x0, 0, cw, n * lh + 2 * pad, { farbe: "#c9ced4", d: .3, rx: 2 });
+        pk.forEach((it, i) => {
+          const bl = pad + i * lh + lh * .68, r = zeichneAufgabe(it, x0 + 3, bl, o);
+          svg += r.svg;
+          if (c.loes && it.stoer) {
+            svg += S.rect(x0 + 1.2, pad + i * lh + 1, Math.min(cw - 2.4, r.w + 4), lh - 1.5, { farbe: L, d: .45, rx: 1.5 });
+            if (cw - r.w - 8 > txtBreite(it.richtig, { fam: c.fam, size: c.size * .7 })) svg += txt(x0 + cw - 2, bl, it.richtig, { fam: c.fam, size: c.size * .7, farbe: L, anchor: "rechts" });
+          }
+        });
+      });
+      h = n * lh + 2 * pad;
+      for (let i = 1; i <= n; i++) br.push(i * lh + 2 * pad);
+      br.length = 0; br.push(h);
+    } else {
+      if (!d.items) paeckchenGen(d);
+      const its = d.items, sp = Math.max(1, Math.min(d.sp || 3, its.length || 1)), cw = (c.w - gap * (sp - 1)) / sp;
+      const proSp = Math.ceil(its.length / sp);
+      for (let s = 0; s < sp; s++) its.slice(s * proSp, (s + 1) * proSp).forEach((it, i) => { svg += zeichneAufgabe(it, s * (cw + gap), i * lh + lh * .68, o).svg; });
+      for (let i = 1; i <= proSp; i++) br.push(i * lh);
+      h = proSp * lh;
     }
-    for (let i = 1; i <= proSp; i++) br.push(i * lh);
+    const f = AB.forscher(d, c, h);
     void breiteAufgabe;
-    return { h: proSp * lh, svg, br };
+    return { h: h + f.h, svg: svg + f.svg, br: [...br, ...(f.br || [])] };
   },
   word: (d, c, W) => {
-    const its = d.items || [], sp = Math.max(1, Math.min(d.sp || 3, its.length || 1)), proSp = Math.ceil(its.length / sp);
     const o = { fam: c.fam, size: c.size, loes: c.loes, kasten: d.form === "kasten", minW: c.size * PT * 2.2 };
-    const zeilen = [];
-    for (let i = 0; i < proSp; i++) zeilen.push(Array.from({ length: sp }, (_, s) => { const it = its[s * proSp + i]; return { inhalt: [W.p(it ? aufgabeRuns(it, o).map(r => r.kreis ? { kreis: true, loes: r.loes } : r) : [], { loes: c.loes, nach: 4 })] }; }));
-    return [W.tab(zeilen, { rahmen: false, breite: c.w })];
+    const runs = it => it ? aufgabeRuns(it, o).map(r => r.kreis ? { kreis: true, loes: r.loes } : r).concat(c.loes && it.stoer ? [{ t: "   ✗ " + it.richtig, farbe: L, size: c.size * .7 }] : []) : [];
+    let zeilen = [];
+    if (d.packs && d.aufbau !== "zufall") {
+      const n = Math.max(...d.packs.map(p => p.length));
+      zeilen = [d.packs.map(pk => ({ inhalt: Array.from({ length: n }, (_, i) => W.p(runs(pk[i]), { loes: c.loes, nach: 3 })) }))];
+    } else {
+      const its = d.items || [], sp = Math.max(1, Math.min(d.sp || 3, its.length || 1)), proSp = Math.ceil(its.length / sp);
+      for (let i = 0; i < proSp; i++) zeilen.push(Array.from({ length: sp }, (_, s) => ({ inhalt: [W.p(runs(its[s * proSp + i]), { loes: c.loes, nach: 4 })] })));
+    }
+    const out = [W.tab(zeilen, { rahmen: !!(d.packs && d.aufbau !== "zufall"), breite: c.w })];
+    if (d.frage) out.push(W.p(d.frageText || "", { vor: 4 }), ...Array.from({ length: d.fz ?? 2 }, () => W.p("_".repeat(60), { farbe: "#9AA3AD" })));
+    return out;
   },
 });
 
 /* ---------- Schriftlich rechnen (im Karo) ---------- */
 const ziff = n => String(n).split("").map(Number);
+const SCHR_ANW = { zufall: "Rechne schriftlich.", umkehr: "Rechne schriftlich." };
+const SCHR_FRAGE = { zufall: "Wie hast du gerechnet?", umkehr: "Was fällt dir bei den Ergebnissen auf? Begründe." };
 function schriftGen(d) {
+  standards(d, SCHR_ANW, SCHR_FRAGE, d.aufbau || "zufall");
   const max = 10 ** (d.stellen || 3) - 1, min = 10 ** ((d.stellen || 3) - 1);
+  if (d.aufbau === "umkehr" && (d.op === "+" || d.op === "−")) {
+    const um = n => +String(n).split("").reverse().join(""), gesehen = new Set();
+    d.items = [];
+    for (let t = 0; t < 500 && d.items.length < (d.n || 4); t++) {
+      const a = z(min, max), b = um(a);
+      if (String(a).endsWith("0") || a === b || gesehen.has(a)) continue;
+      gesehen.add(a); gesehen.add(b);
+      d.items.push({ zs: d.op === "−" ? [Math.max(a, b), Math.min(a, b)] : [a, b] });
+    }
+    return;
+  }
   d.items = Array.from({ length: d.n || 4 }, () => {
     if (d.op === "+") { const k = d.summanden || 2; const zs = Array.from({ length: k }, () => z(min, Math.floor(max / k))); return { zs }; }
     if (d.op === "−") { const a = z(Math.floor((min + max) / 2), max), b = z(Math.floor(min / 2) || 1, a - 1); return { zs: [a, b] }; }
@@ -216,9 +274,10 @@ function schriftZellen(it, op, loes) {
 }
 baustein("schriftlich", {
   name: "Schriftlich rechnen", kat: "mathe", such: "addieren subtrahieren multiplizieren dividieren karo", ic: "M5 4h14v16H5zM9 8h6M12 5v6M9 15h6M7 18h10",
-  neu: () => ({ anw: "Rechne schriftlich.", op: "+", n: 4, stellen: 3, summanden: 2, zweistellig: false, mitRest: false }),
+  neu: () => ({ anw: "Rechne schriftlich.", aufbau: "zufall", op: "+", n: 4, stellen: 3, summanden: 2, zweistellig: false, mitRest: false, frage: false, fz: 2 }),
   anw: "Rechne schriftlich.",
-  f: [{ t: "wahl", k: "op", l: "Rechenart", o: [["+", "Plus"], ["−", "Minus"], ["·", "Mal"], [":", "Geteilt"]], gen: true },
+  f: [{ t: "wahl", k: "aufbau", l: "Aufbau", o: [["zufall", "Gemischt"], ["umkehr", "Umkehrzahlen"]], gen: true, wenn: d => d.op === "+" || d.op === "−" },
+    { t: "wahl", k: "op", l: "Rechenart", o: [["+", "Plus"], ["−", "Minus"], ["·", "Mal"], [":", "Geteilt"]], gen: true },
     { t: "wahl", k: "stellen", l: "Zahlen bis", o: [["2", "100"], ["3", "1 000"], ["4", "10 000"], ["5", "100 000"]], gen: true },
     { t: "wahl", k: "summanden", l: "Summanden", o: [["2", "2"], ["3", "3"]], gen: true, wenn: d => d.op === "+" },
     { t: "an", k: "zweistellig", l: "Zweistelliger Faktor/Teiler", gen: true, wenn: d => d.op === "·" || d.op === ":" },
@@ -255,8 +314,41 @@ function rang(vs) {
   }
   return r;
 }
+const mauerAus = unten => { const reihen = [unten]; while (reihen[reihen.length - 1].length > 1) { const r = reihen[reihen.length - 1]; reihen.push(r.slice(1).map((v, i) => v + r[i])); } return reihen; };
+const MAUER_ANW = { zufall: "Rechne die Zahlenmauern aus.", entdecken: "Rechne die Zahlenmauern aus.", ziel: "Finde verschiedene Zahlenmauern mit diesem Deckstein.", umordnen: "Rechne die Zahlenmauern aus." };
+const MAUER_FRAGE = { zufall: "Was fällt dir auf?", entdecken: "Was passiert mit dem Deckstein? Begründe.", ziel: "Wie hast du die Mauern gefunden? Beschreibe deinen Trick.", umordnen: "Wann ist der Deckstein am größten? Begründe." };
+function standards(d, anw, frage, key) {
+  if (!d.anw || Object.values(anw).includes(d.anw)) d.anw = anw[key];
+  if (!d.frageText || Object.values(frage).includes(d.frageText)) d.frageText = frage[key];
+}
 function mauerGen(d) {
-  const st = d.stufen || 3, max = d.max || 20;
+  const st = d.stufen || 3, max = d.max || 20, auf = d.aufbau || "zufall";
+  standards(d, MAUER_ANW, MAUER_FRAGE, auf);
+  const deck = u => u.reduce((a, v, i) => a + v * binom(st - 1, i), 0);
+  if (auf === "entdecken") {
+    const sch = +d.schritt || 1, pos = d.stein || "mitte";
+    const idx = pos === "links" ? [0] : pos === "rechts" ? [st - 1] : pos === "alle" ? [...Array(st).keys()] : [Math.floor((st - 1) / 2)];
+    let u0; for (let t = 0; t < 300; t++) { u0 = Array.from({ length: st }, () => z(1, Math.max(2, Math.floor(max / 2 ** (st - 1))))); const u = u0.map((v, i) => idx.includes(i) ? v + (d.n - 1) * sch : v); if (deck(u) <= max) break; }
+    d.items = Array.from({ length: d.n || 4 }, (_, k) => { const u = u0.map((v, i) => idx.includes(i) ? v + k * sch : v); return { reihen: mauerAus(u), sicht: u.map((_, i) => `0,${i}`) }; });
+    return;
+  }
+  if (auf === "ziel") {
+    const ziel = Math.max(st, +d.ziel || 20), gesehen = new Set();
+    d.items = Array.from({ length: d.n || 4 }, () => {
+      let u;
+      for (let t = 0; t < 2000; t++) { u = Array.from({ length: st - 1 }, () => z(0, Math.floor(ziel / binom(st - 1, Math.floor((st - 1) / 2))))); const rest = ziel - deck([...u, 0]); if (rest >= 0) { u.push(rest); if (!gesehen.has(u.join())) break; } }
+      gesehen.add(u.join());
+      return { reihen: mauerAus(u), sicht: [`${st - 1},0`] };
+    });
+    return;
+  }
+  if (auf === "umordnen") {
+    let basis; do basis = Array.from({ length: st }, () => z(1, Math.max(2, Math.floor(max / 2 ** (st - 1))))); while (new Set(basis).size < st);
+    const perms = []; const perm = (a, r = []) => { if (!a.length) { perms.push(r); return; } a.forEach((v, i) => perm([...a.slice(0, i), ...a.slice(i + 1)], [...r, v])); };
+    perm(basis);
+    d.items = mischen(perms).slice(0, Math.min(d.n || 4, perms.length)).map(u => ({ reihen: mauerAus(u), sicht: u.map((_, i) => `0,${i}`) }));
+    return;
+  }
   d.items = Array.from({ length: d.n || 3 }, () => {
     let unten;
     for (let t = 0; t < 200; t++) { unten = Array.from({ length: st }, () => z(d.max > 100 ? 5 : 0, Math.max(1, Math.floor(max / 2 ** (st - 1))) )); const top = unten.reduce((a, v, i) => a + v * binom(st - 1, i), 0); if (top <= max && top > max * .35) break; }
@@ -268,21 +360,38 @@ function mauerGen(d) {
     let sicht;
     if (d.modus === "unten") sicht = unten.map((_, i) => `0,${i}`);
     else if (d.modus === "leer") sicht = [];
-    else for (let t = 0; t < 300; t++) {
+    else for (let t = 0; t < 600; t++) {
+      // Kinder rechnen Stein für Stein: aus zwei bekannten Steinen eines Dreiecks folgt der dritte
       const wahlZ = mischen(zellen).slice(0, st);
-      if (rang(wahlZ.map(([r, c]) => koef[r][c])) === st) { sicht = wahlZ.map(([r, c]) => `${r},${c}`); break; }
+      if (rang(wahlZ.map(([r, c]) => koef[r][c])) === st && schrittweise(st, new Set(wahlZ.map(([r, c]) => `${r},${c}`)))) { sicht = wahlZ.map(([r, c]) => `${r},${c}`); break; }
     }
     return { reihen, sicht: sicht || unten.map((_, i) => `0,${i}`) };
   });
 }
+/* lösbar ohne Gleichungen? (immer zwei bekannte Steine eines Dreiecks ergeben den dritten) */
+function schrittweise(st, bekannt) {
+  const k = new Set(bekannt); let neu = true;
+  while (neu) {
+    neu = false;
+    for (let r = 1; r < st; r++) for (let c = 0; c < st - r; c++) {
+      const drei = [`${r},${c}`, `${r - 1},${c}`, `${r - 1},${c + 1}`], n = drei.filter(x => k.has(x)).length;
+      if (n === 2) { drei.forEach(x => k.add(x)); neu = true; }
+    }
+  }
+  return k.size === st * (st + 1) / 2;
+}
 const binom = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - k + i) / i; return r; };
 baustein("zahlenmauer", {
   name: "Zahlenmauer", kat: "mathe", ic: "M4 20h16M4 15h16M7 10h10M10 5h4M4 15v5M12 15v5M20 15v5M8 10v5M16 10v5M7 10v0M10 5v5M14 5v5",
-  neu: () => ({ anw: "Rechne die Zahlenmauern aus.", stufen: 3, max: 20, n: 4, modus: "unten" }),
+  neu: () => ({ anw: "Rechne die Zahlenmauern aus.", aufbau: "zufall", stufen: 3, max: 20, n: 4, modus: "unten", stein: "mitte", schritt: "1", ziel: 20, frage: false, fz: 2 }),
   anw: "Rechne die Zahlenmauern aus.",
-  f: [{ t: "zahl", k: "stufen", l: "Stufen", min: 2, max: 6, gen: true }, { t: "zahl", k: "max", l: "Zahlen bis", min: 10, max: 10000, step: 10, gen: true },
-    { t: "wahl", k: "modus", l: "Vorgegeben", o: [["unten", "Untere Reihe"], ["gemischt", "Gemischt"], ["leer", "Leer"]], gen: true },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, { t: "wuerfel" }],
+  f: [{ t: "wahl", k: "aufbau", l: "Aufbau", o: [["zufall", "Gemischt"], ["entdecken", "Entdecken"], ["ziel", "Deckstein"], ["umordnen", "Umordnen"]], gen: true },
+    { t: "zahl", k: "stufen", l: "Stufen", min: 2, max: 6, gen: true }, { t: "zahl", k: "max", l: "Zahlen bis", min: 10, max: 10000, step: 10, gen: true, wenn: d => d.aufbau !== "ziel" },
+    { t: "wahl", k: "modus", l: "Vorgegeben", o: [["unten", "Untere Reihe"], ["gemischt", "Gemischt"], ["leer", "Leer"]], gen: true, wenn: d => !d.aufbau || d.aufbau === "zufall" },
+    { t: "wahl", k: "stein", l: "Welcher Grundstein wächst?", o: [["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"], ["alle", "Alle"]], gen: true, wenn: d => d.aufbau === "entdecken" },
+    { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["5", "5"], ["10", "10"]], gen: true, wenn: d => d.aufbau === "entdecken" },
+    { t: "zahl", k: "ziel", l: "Deckstein", min: 3, max: 10000, gen: true, wenn: d => d.aufbau === "ziel" },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
   gen: mauerGen,
   render(d, c) {
     if (!d.items) mauerGen(d);
@@ -305,36 +414,62 @@ baustein("zahlenmauer", {
 });
 
 /* ---------- Rechendreieck ---------- */
-function dreieckGen(d) { d.items = Array.from({ length: d.n || 3 }, () => { const m = Math.floor((d.max || 20) / 2); return [z(1, m), z(1, m), z(1, m)]; }); }
+const DREI_ANW = { zufall: "Rechne die Rechendreiecke aus.", entdecken: "Rechne die Rechendreiecke aus." };
+const DREI_FRAGE = { zufall: "Was fällt dir auf?", entdecken: "Welche Außenzahlen verändern sich und warum? Begründe." };
+function dreieckGen(d) {
+  standards(d, DREI_ANW, DREI_FRAGE, d.aufbau || "zufall");
+  const m = Math.floor((d.max || 20) / 2);
+  if (d.aufbau === "entdecken") {
+    const sch = +d.schritt || 1, i0 = { oben: 0, links: 1, rechts: 2 }[d.feld || "oben"];
+    const basis = [z(1, Math.max(1, m - sch * d.n)), z(1, m), z(1, m)];
+    d.items = Array.from({ length: d.n || 3 }, (_, k) => basis.map((v, i) => i === i0 ? v + k * sch : v));
+    return;
+  }
+  d.items = Array.from({ length: d.n || 3 }, () => [z(1, m), z(1, m), z(1, m)]);
+}
 baustein("rechendreieck", {
   name: "Rechendreieck", kat: "mathe", ic: "M12 3l9 16H3zM12 13l0-10M12 13l-4.5-2M12 13l4.5-2",
-  neu: () => ({ anw: "Rechne die Rechendreiecke aus.", max: 20, n: 3, modus: "innen", punkte: false }),
+  neu: () => ({ anw: "Rechne die Rechendreiecke aus.", aufbau: "zufall", max: 20, n: 3, modus: "innen", feld: "oben", schritt: "1", frage: false, fz: 2 }),
   anw: "Rechne die Rechendreiecke aus.",
-  f: [{ t: "zahl", k: "max", l: "Zahlen bis", min: 10, max: 1000, step: 10, gen: true }, { t: "wahl", k: "modus", l: "Gegeben", o: [["innen", "Innen"], ["aussen", "Außen"], ["gemischt", "Gemischt"]] },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 9, gen: true }, { t: "wuerfel" }],
+  f: [{ t: "wahl", k: "aufbau", l: "Aufbau", o: [["zufall", "Gemischt"], ["entdecken", "Entdecken"]], gen: true },
+    { t: "zahl", k: "max", l: "Zahlen bis", min: 10, max: 1000000, step: 10, gen: true }, { t: "wahl", k: "modus", l: "Gegeben", o: [["innen", "Innen"], ["aussen", "Außen"], ["gemischt", "Gemischt"]] },
+    { t: "wahl", k: "feld", l: "Welche Innenzahl wächst?", o: [["oben", "Oben"], ["links", "Links"], ["rechts", "Rechts"]], gen: true, wenn: d => d.aufbau === "entdecken" },
+    { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["5", "5"], ["10", "10"]], gen: true, wenn: d => d.aufbau === "entdecken" },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 9, gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
   gen: dreieckGen,
   render(d, c) {
     if (!d.items) dreieckGen(d);
-    const s = 46, h = s * .866, box = 13, bh = 8, gap = 8, ww = s + 2 * box, hh = h + bh + 6;
+    const stellen = String(d.max || 20).length, fs = Math.min(c.size, 5.6 / PT);
+    const bw = Math.max(14, stellen * 3.2 + 5), bh = 9, abst = 2.2;           // Außenkästen
+    const sd = Math.max(50, stellen * 11);                                    // Seitenlänge
+    const hd = sd * Math.sqrt(3) / 2;
+    // Geometrie relativ zur linken unteren Ecke
+    const A = [sd / 2, 0], Bp = [0, hd], C = [sd, hd], G = [sd / 2, hd * 2 / 3];
+    const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+    const seiten = [[A, Bp], [Bp, C], [C, A]].map(([P, Q]) => {
+      const M = mid(P, Q); let nx = M[0] - G[0], ny = M[1] - G[1]; const l = Math.hypot(nx, ny); nx /= l; ny /= l;
+      const aus = Math.abs(nx) * bw / 2 + Math.abs(ny) * bh / 2 + abst;
+      return { M, box: [M[0] + nx * aus - bw / 2, M[1] + ny * aus - bh / 2] };
+    });
+    const xs = [0, sd, ...seiten.map(t => t.box[0]), ...seiten.map(t => t.box[0] + bw)], ys = [0, hd, ...seiten.map(t => t.box[1]), ...seiten.map(t => t.box[1] + bh)];
+    const minX = Math.min(...xs), minY = Math.min(...ys), ww = Math.max(...xs) - minX, hh = Math.max(...ys) - minY, gap = 8;
     const R = raster(d.items.length, c.w, ww, gap);
-    const fs = Math.min(c.size, 5.6 / PT);
+    // Mittelpunkte der drei Innenfelder (Viereck aus Ecke, zwei Seitenmitten und Schwerpunkt)
+    const ecken = [A, Bp, C], feldM = ecken.map((E, i) => { const m1 = mid(E, ecken[(i + 1) % 3]), m2 = mid(E, ecken[(i + 2) % 3]); return [(E[0] + m1[0] + m2[0] + G[0]) / 4, (E[1] + m1[1] + m2[1] + G[1]) / 4]; });
     let svg = "";
     d.items.forEach(([a, b, cc], i) => {
-      const p = R.pos(i), ox = p.x + (R.zw - ww) / 2 + box, oy = p.z * (hh + gap) + 2;
-      const A = [ox + s / 2, oy], Bp = [ox, oy + h], C = [ox + s, oy + h], Gx = ox + s / 2, Gy = oy + h * 2 / 3;
-      const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
-      const mAB = mid(A, Bp), mBC = mid(Bp, C), mCA = mid(C, A);
-      svg += S.pfad(`M${r2(A[0])} ${r2(A[1])}L${r2(Bp[0])} ${r2(Bp[1])}L${r2(C[0])} ${r2(C[1])}Z`, { d: .4 });
-      svg += S.linie(Gx, Gy, mAB[0], mAB[1], { d: .3 }) + S.linie(Gx, Gy, mBC[0], mBC[1], { d: .3 }) + S.linie(Gx, Gy, mCA[0], mCA[1], { d: .3 });
+      const p = R.pos(i), ox = p.x + (R.zw - ww) / 2 - minX, oy = p.z * (hh + gap) - minY;
+      const P = q => `${r2(ox + q[0])} ${r2(oy + q[1])}`;
+      svg += `<path d="M${P(A)}L${P(Bp)}L${P(C)}Z" fill="#fff" stroke="${FARBE.linie}" stroke-width=".45" stroke-linejoin="round"/>`;
+      for (const t of seiten) svg += S.linie(ox + G[0], oy + G[1], ox + t.M[0], oy + t.M[1], { d: .35 });
       const innen = d.modus === "innen" ? [1, 1, 1] : d.modus === "aussen" ? [0, 0, 0] : [1, 0, 0];
       const aussen = d.modus === "innen" ? [0, 0, 0] : d.modus === "aussen" ? [1, 1, 1] : [0, 1, 0];
-      const iP = [[Gx, oy + h * .38], [ox + s * .25, oy + h * .86], [ox + s * .75, oy + h * .86]];
-      [a, b, cc].forEach((v, k) => { if (innen[k] || c.loes) svg += txt(iP[k][0], iP[k][1] + fs * PT * .35, String(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: innen[k] ? FARBE.tinte : L }); });
-      const sums = [[a + b, mAB, -1], [b + cc, mBC, 0], [a + cc, mCA, 1]];
-      sums.forEach(([v, M, seite], k) => {
-        const bx = seite === -1 ? M[0] - box - 1.5 : seite === 1 ? M[0] + 1.5 : M[0] - box / 2, by = seite === 0 ? M[1] + 2 : M[1] - bh / 2;
-        svg += S.rect(bx, by, box, bh, { d: .35, rx: .8 });
-        if (aussen[k] || c.loes) svg += txt(bx + box / 2, by + bh * .72, String(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: aussen[k] ? FARBE.tinte : L });
+      [a, b, cc].forEach((v, k) => { if (innen[k] || c.loes) svg += txt(ox + feldM[k][0], oy + feldM[k][1] + fs * PT * .33, zahl(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: innen[k] ? FARBE.tinte : L }); });
+      // Seite A–B grenzt an a und b, B–C an b und c, C–A an c und a
+      [a + b, b + cc, cc + a].forEach((v, k) => {
+        const [bx, by] = seiten[k].box;
+        svg += S.rect(ox + bx, oy + by, bw, bh, { d: .4, rx: 1.2, fill: "#fff" });
+        if (aussen[k] || c.loes) svg += txt(ox + bx + bw / 2, oy + by + bh * .7, zahl(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: aussen[k] ? FARBE.tinte : L });
       });
     });
     return { h: R.zeilen * (hh + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gap) - gap) };
@@ -345,7 +480,7 @@ baustein("rechendreieck", {
 function hausGen(d) {
   d.items = Array.from({ length: d.n || 3 }, (_, i) => {
     const dach = d.dach > 0 ? d.dach : z(5, 20);
-    const st = Array.from({ length: d.stockwerke || 5 }, () => { const a = z(0, dach); return [a, dach - a, Math.random() < .5 ? 0 : 1]; });
+    const st = d.modus === "geordnet" ? Array.from({ length: Math.min(dach + 1, 13) }, (_, a) => [a, dach - a, 0]) : Array.from({ length: d.stockwerke || 5 }, () => { const a = z(0, dach); return [a, dach - a, Math.random() < .5 ? 0 : 1]; });
     return { dach, st };
   });
 }
@@ -353,8 +488,8 @@ baustein("zahlenhaus", {
   name: "Zahlenhaus", kat: "mathe", such: "zerlegen zerlegungshaus", ic: "M4 10l8-6 8 6M5 10h14v10H5zM12 10v10M5 15h14",
   neu: () => ({ anw: "Fülle die Zahlenhäuser aus.", dach: 10, n: 3, stockwerke: 5, modus: "gemischt" }),
   anw: "Fülle die Zahlenhäuser aus.",
-  f: [{ t: "zahl", k: "dach", l: "Dachzahl (0 = gemischt)", min: 0, max: 1000, gen: true }, { t: "zahl", k: "stockwerke", l: "Stockwerke", min: 2, max: 12, gen: true },
-    { t: "wahl", k: "modus", l: "Gegeben", o: [["links", "Links"], ["gemischt", "Gemischt"], ["dach", "Nur Dach"]] }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, { t: "wuerfel" }],
+  f: [{ t: "zahl", k: "dach", l: "Dachzahl (0 = gemischt)", min: 0, max: 1000000, gen: true }, { t: "zahl", k: "stockwerke", l: "Stockwerke", min: 2, max: 12, gen: true },
+    { t: "wahl", k: "modus", l: "Gegeben", o: [["links", "Links"], ["gemischt", "Gemischt"], ["dach", "Nur Dach"], ["geordnet", "Geordnet"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
   gen: hausGen,
   render(d, c) {
     if (!d.items) hausGen(d);
@@ -370,7 +505,7 @@ baustein("zahlenhaus", {
         const y = oy + dachH + k * zh;
         svg += S.rect(ox, y, cw, zh, { d: .35 }) + S.rect(ox + cw, y, cw, zh, { d: .35 });
         [a, b].forEach((v, j) => {
-          const gegeben = d.modus === "links" ? j === 0 : d.modus === "gemischt" ? j === seite : false;
+          const gegeben = d.modus === "links" ? j === 0 : d.modus === "gemischt" ? j === seite : d.modus === "geordnet" ? k < 2 : false;
           if (gegeben || c.loes) svg += txt(ox + cw * j + cw / 2, y + zh * .72, String(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: gegeben ? FARBE.tinte : L });
         });
       });
@@ -382,6 +517,12 @@ baustein("zahlenhaus", {
 /* ---------- Zahlenstrahl ---------- */
 function strahlGen(d) {
   const n = d.anzahl || 4, set = new Set();
+  if (d.folge) {
+    const schritte = Math.round((d.bis - d.von) / d.schritt), k = Math.max(1, +d.folgeSchritt || 2);
+    const start = z(1, Math.max(1, schritte - k * (n - 1) - 1));
+    d.marken = Array.from({ length: n }, (_, i) => d.von + (start + i * k) * d.schritt).filter(v => v < d.bis);
+    return;
+  }
   const schritte = Math.round((d.bis - d.von) / d.schritt);
   const min = Math.max(2, Math.round(schritte / 14));
   for (let t = 0; t < 400 && set.size < n; t++) { const v = d.von + z(1, schritte - 1) * d.schritt; if ((v - d.von) % (d.beschr * d.schritt) !== 0 && [...set].every(w => Math.abs(w - v) >= min * d.schritt)) set.add(v); }
@@ -394,7 +535,8 @@ baustein("zahlenstrahl", {
   f: [{ t: "zahl", k: "von", l: "Von", min: 0, max: 100000, gen: true }, { t: "zahl", k: "bis", l: "Bis", min: 1, max: 1000000, gen: true },
     { t: "zahl", k: "schritt", l: "Schritt je Strich", min: 1, max: 10000, gen: true }, { t: "zahl", k: "beschr", l: "Beschriftung alle … Striche", min: 1, max: 50, gen: true },
     { t: "wahl", k: "modus", l: "Aufgabe", o: [["ablesen", "Ablesen"], ["eintragen", "Eintragen"], ["leer", "Nur Strahl"]] },
-    { t: "zahl", k: "anzahl", l: "Markierungen", min: 0, max: 12, gen: true }, { t: "wuerfel" }],
+    { t: "zahl", k: "anzahl", l: "Markierungen", min: 0, max: 12, gen: true },
+    { t: "an", k: "folge", l: "In gleichen Abständen (Muster)", gen: true }, { t: "zahl", k: "folgeSchritt", l: "Abstand (Striche)", min: 1, max: 50, gen: true, wenn: d => d.folge }, { t: "wuerfel" }],
   gen: strahlGen,
   render(d, c) {
     if (!d.marken) strahlGen(d);
@@ -430,8 +572,17 @@ baustein("zahlenstrahl", {
 });
 
 /* ---------- Hundertertafel ---------- */
+const TAFEL_ANW = { luecken: "Ergänze die fehlenden Zahlen.", leer: "Trage die Zahlen ein.", ausschnitt: "Ergänze die Ausschnitte aus der Hundertertafel.", reihe: "Male alle Zahlen der Reihe an.", muster: "Ergänze die fehlenden Zahlen." };
+const TAFEL_FRAGE = { luecken: "Was fällt dir auf?", leer: "Was fällt dir auf?", ausschnitt: "Wie findest du die Nachbarzahlen? Erkläre.", reihe: "Welches Muster entsteht? Begründe.", muster: "Beschreibe das Muster. Wie geht es weiter?" };
 function tafelGen(d) {
   const n = d.zeilen * d.spalten;
+  standards(d, TAFEL_ANW, TAFEL_FRAGE, d.modus || "luecken");
+  if (d.modus === "muster") {
+    const out = [];
+    for (let i = 0; i < n; i++) { const v = d.start + i, r = Math.floor(i / d.spalten), s = i % d.spalten;
+      if ((d.mart === "spalte" && s === (d.reihe || 3) - 1) || (d.mart === "diagonale" && r === s) || (d.mart === "vielfache" && v % (d.reihe || 3) === 0) || (d.mart === "treppe" && (s === r || s === r + 1))) out.push(i); }
+    d.items = out; return;
+  }
   if (d.modus === "ausschnitt") { d.items = Array.from({ length: d.n || 4 }, () => z(d.start + d.spalten + 1, d.start + n - d.spalten - 2)).map(v => (v - d.start) % d.spalten === 0 || (v - d.start + 1) % d.spalten === 0 ? v + (((v - d.start) % d.spalten === 0) ? 1 : -1) : v); return; }
   const k = Math.round(n * (d.luecken || 30) / 100);
   d.items = mischen([...Array(n).keys()]).slice(0, k);
@@ -440,11 +591,13 @@ baustein("hundertertafel", {
   name: "Hundertertafel", kat: "mathe", such: "zahlentafel tausenderbuch ausschnitt", ic: "M4 4h16v16H4zM4 9h16M4 14h16M9 4v16M14 4v16",
   neu: () => ({ anw: "Ergänze die fehlenden Zahlen.", start: 1, zeilen: 10, spalten: 10, luecken: 35, modus: "luecken", n: 4 }),
   anw: "Ergänze die fehlenden Zahlen.",
-  f: [{ t: "wahl", k: "modus", l: "Art", o: [["luecken", "Lücken"], ["leer", "Leer"], ["ausschnitt", "Ausschnitte"]], gen: true },
+  f: [{ t: "wahl", k: "modus", l: "Art", o: [["luecken", "Lücken"], ["leer", "Leer"], ["ausschnitt", "Ausschnitte"], ["reihe", "Reihe anmalen"], ["muster", "Muster"]], gen: true },
+    { t: "wahl", k: "mart", l: "Muster", o: [["vielfache", "Reihe"], ["spalte", "Spalte"], ["diagonale", "Diagonale"], ["treppe", "Treppe"]], gen: true, wenn: d => d.modus === "muster" },
+    { t: "zahl", k: "reihe", l: "Reihe bzw. Spalte", min: 2, max: 10, gen: true, wenn: d => d.modus === "reihe" || (d.modus === "muster" && (d.mart === "vielfache" || d.mart === "spalte")) },
     { t: "zahl", k: "start", l: "Beginnt mit", min: 0, max: 99999, gen: true }, { t: "zahl", k: "zeilen", l: "Zeilen", min: 1, max: 20, gen: true },
     { t: "zahl", k: "spalten", l: "Spalten", min: 2, max: 10, gen: true },
     { t: "zahl", k: "luecken", l: "Lücken (%)", min: 5, max: 95, step: 5, gen: true, wenn: d => d.modus === "luecken" },
-    { t: "zahl", k: "n", l: "Ausschnitte", min: 1, max: 12, gen: true, wenn: d => d.modus === "ausschnitt" }, { t: "wuerfel" }],
+    { t: "zahl", k: "n", l: "Ausschnitte", min: 1, max: 12, gen: true, wenn: d => d.modus === "ausschnitt" }, ...AB.FRAGE_FELDER(), { t: "wuerfel", wenn: d => d.modus !== "reihe" && d.modus !== "muster" }],
   gen: tafelGen,
   render(d, c) {
     if (!d.items) tafelGen(d);
@@ -463,8 +616,10 @@ baustein("hundertertafel", {
       });
       return { h: R.zeilen * (pw + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (pw + gap) - gap) };
     }
-    const ox = (c.w - k * d.spalten) / 2, versteckt = new Set(d.modus === "leer" ? [...Array(d.zeilen * d.spalten).keys()] : d.items);
-    let svg = "";
+    const ox = (c.w - k * d.spalten) / 2, versteckt = new Set(d.modus === "leer" ? [...Array(d.zeilen * d.spalten).keys()] : d.modus === "reihe" ? [] : d.items);
+    let svg0 = "";
+    if (d.modus === "reihe" && c.loes) for (let i = 0; i < d.zeilen * d.spalten; i++) if ((d.start + i) % (d.reihe || 3) === 0) svg0 += S.rect(ox + (i % d.spalten) * k + .4, Math.floor(i / d.spalten) * k + .4, k - .8, k - .8, { fill: "#fbd3cf", farbe: "none" });
+    let svg = svg0;
     for (let r = 0; r < d.zeilen; r++) for (let s = 0; s < d.spalten; s++) {
       const i = r * d.spalten + s, xx = ox + s * k, yy = r * k;
       svg += S.rect(xx, yy, k, k, { d: .3 });
@@ -521,6 +676,12 @@ baustein("stellenwert", {
 /* ---------- Uhr ---------- */
 const STUNDENWORT = ["zwölf", "eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "elf", "zwölf"];
 function uhrGen(d) {
+  if (d.folge) {
+    const ab = +d.abstand || 15, m0 = { stunde: 0, halb: wahl([0, 30]), viertel: wahl([0, 15, 30, 45]), "5min": z(0, 11) * 5, minute: z(0, 59) }[d.genau] ?? 0;
+    let t = z(1, 12) * 60 + m0;
+    d.items = Array.from({ length: d.n || 6 }, () => { const h = Math.floor(t / 60) % 12 || 12, m = t % 60; t += ab; return [h, m]; });
+    return;
+  }
   d.items = Array.from({ length: d.n || 6 }, () => {
     const h = z(1, 12);
     const m = { stunde: 0, halb: wahl([0, 30]), viertel: wahl([0, 15, 30, 45]), "5min": z(0, 11) * 5, minute: z(0, 59) }[d.genau] ?? 0;
@@ -556,6 +717,7 @@ baustein("uhr", {
     { t: "wahl", k: "genau", l: "Genauigkeit", o: [["stunde", "Volle"], ["halb", "Halbe"], ["viertel", "Viertel"], ["5min", "5 Minuten"], ["minute", "Minute"]], gen: true },
     { t: "wahl", k: "text", l: "Uhrzeit als", o: [["wort", "Worte"], ["digital", "Ziffern"]] },
     { t: "zahl", k: "groesse", l: "Größe (mm)", min: 20, max: 80, step: 2 },
+    { t: "an", k: "folge", l: "Zeitfolge (gleicher Abstand)", gen: true }, { t: "wahl", k: "abstand", l: "Abstand", o: [["5", "5 min"], ["15", "15 min"], ["30", "30 min"], ["60", "1 h"], ["90", "1½ h"]], gen: true, wenn: d => d.folge },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "wuerfel" }],
   gen: uhrGen,
   render(d, c) {
@@ -578,8 +740,20 @@ baustein("uhr", {
 });
 
 /* ---------- Geld ---------- */
-const GELD = [[10000, "100 €", "s", "#a8d5a2"], [5000, "50 €", "s", "#f3c08b"], [2000, "20 €", "s", "#a9c6ee"], [1000, "10 €", "s", "#f1a7a0"], [500, "5 €", "s", "#cfcfcf"],
-  [200, "2 €", "m2"], [100, "1 €", "m1"], [50, "50 ct", "g", 4.3], [20, "20 ct", "g", 4], [10, "10 ct", "g", 3.6], [5, "5 ct", "k", 3.8], [2, "2 ct", "k", 3.4], [1, "1 ct", "k", 3]];
+/* Euro-Münzen und -Scheine: Farben und Größenverhältnisse wie das echte Geld
+   Münzen (Durchmesser mm): 1 ct 16,25 · 2 ct 18,75 · 5 ct 21,25 · 10 ct 19,75 · 20 ct 22,25 · 50 ct 24,25 · 1 € 23,25 · 2 € 25,75
+   Scheine (Europa-Serie, mm): 5 € 120×62 · 10 € 127×67 · 20 € 133×72 · 50 € 140×77 · 100 € 147×77 · 200 € 153×77 */
+const GELD = [
+  [20000, "200", "s", { bild: "bilder/geld/200euro.jpg", ratio: 0.508, w: 153, h: 77, f: "#f3dd99", a: "#8a5a1e", b: "#e2c46f" }],
+  [10000, "100", "s", { bild: "bilder/geld/100euro.jpg", ratio: 0.523, w: 147, h: 77, f: "#cfe39a", a: "#4f7a25", b: "#b4d176" }],
+  [5000, "50", "s", { bild: "bilder/geld/50euro.jpg", ratio: 0.562, w: 140, h: 77, f: "#f6c08d", a: "#b5571f", b: "#eea56c" }],
+  [2000, "20", "s", { bild: "bilder/geld/20euro.jpg", ratio: 0.537, w: 133, h: 72, f: "#bcd0ef", a: "#2f4f9a", b: "#9fb8e4" }],
+  [1000, "10", "s", { bild: "bilder/geld/10euro.jpg", ratio: 0.522, w: 127, h: 67, f: "#f2b6ae", a: "#a8342c", b: "#e99a91" }],
+  [500, "5", "s", { bild: "bilder/geld/5euro.jpg", ratio: 0.517, w: 120, h: 62, f: "#cfd6cf", a: "#56655d", b: "#b7c2b9" }],
+  [200, "2", "m2", { bild: "bilder/geld/2euro.png", d: 25.75 }], [100, "1", "m1", { bild: "bilder/geld/1euro.png", d: 23.25 }],
+  [50, "50", "g", { bild: "bilder/geld/50ct.png", d: 24.25 }], [20, "20", "g", { bild: "bilder/geld/20ct.png", d: 22.25, blume: true }], [10, "10", "g", { bild: "bilder/geld/10ct.png", d: 19.75 }],
+  [5, "5", "k", { bild: "bilder/geld/5ct.png", d: 21.25 }], [2, "2", "k", { bild: "bilder/geld/2ct.png", d: 18.75 }], [1, "1", "k", { bild: "bilder/geld/1ct.png", d: 16.25 }],
+];
 function zerlege(betrag) {
   const out = []; let r = betrag;
   for (const g of GELD) while (r >= g[0]) { out.push(g); r -= g[0]; }
@@ -591,22 +765,61 @@ function geldGen(d) {
   d.items = Array.from({ length: d.n || 4 }, () => { let v = z(d.max > 20 ? 500 : 30, max); if (!d.cent) v = Math.max(100, Math.round(v / 100) * 100); else v = Math.round(v / 5) * 5; return v; });
 }
 const euro = v => v % 100 === 0 ? `${v / 100} €` : v < 100 ? `${v} ct` : `${kom(v / 100)} €`;
-function geldStueck(g, xx, y) {
-  const [, name, art] = g;
-  if (art === "s") { const w = 22, h = 11.5; return { w, h, svg: S.rect(xx, y, w, h, { fill: g[3], d: .3, rx: .8 }) + S.rect(xx + 1.5, y + 1.5, w - 3, h - 3, { d: .2, rx: .5 }) + txt(xx + w / 2, y + h * .66, name, { fam: "Andika", size: 9.5, b: true, anchor: "mitte" }) }; }
-  const r = art === "m2" ? 4.7 : art === "m1" ? 4.4 : g[3];
-  const aussen = art === "m2" ? "#d9d9d9" : art === "m1" ? "#e8c35a" : art === "g" ? "#e8c35a" : "#d08a5b";
-  const innen = art === "m2" ? "#e8c35a" : art === "m1" ? "#d9d9d9" : null;
-  let svg = S.kreis(xx + r, y + r, r, { fill: aussen, d: .3 });
-  if (innen) svg += S.kreis(xx + r, y + r, r * .68, { fill: innen, d: .2 });
-  svg += txt(xx + r, y + r + r * .28, name.replace(" ct", "").replace(" €", "€"), { fam: "Andika", size: r * .62 / PT * (art === "k" || art === "g" ? 1 : .95), b: true, anchor: "mitte" });
+const MK = .8, SK = .26;   // Maßstab Münzen / Scheine
+const METALL = {
+  k: { f: "#d38a5f", rand: "#a65c34", hell: "#e6a983", t: "#6e3417" },         // Kupfer
+  g: { f: "#e7c45e", rand: "#b88f22", hell: "#f3da8e", t: "#6b5010" },         // Nordisches Gold
+  s: { f: "#d9dde1", rand: "#9aa2aa", hell: "#eef0f2", t: "#3c4248" },         // Silber (Neusilber)
+};
+function blume(cx, cy, r, n = 7) { // „Spanische Blume“ der 20-Cent-Münze: sieben Einkerbungen
+  let p = "";
+  for (let i = 0; i < n; i++) {
+    const a0 = (i / n) * 2 * Math.PI - Math.PI / 2, a1 = ((i + .82) / n) * 2 * Math.PI - Math.PI / 2, am = ((i + .91) / n) * 2 * Math.PI - Math.PI / 2, a2 = ((i + 1) / n) * 2 * Math.PI - Math.PI / 2;
+    const P = (a, rr) => `${r2(cx + rr * Math.cos(a))} ${r2(cy + rr * Math.sin(a))}`;
+    p += (i ? "L" : "M") + P(a0, r) + `A${r2(r)} ${r2(r)} 0 0 1 ` + P(a1, r) + "Q" + P(am, r * .86) + " " + P(a2, r);
+  }
+  return p + "Z";
+}
+function muenze(g, xx, y) {
+  const [, wert, art, o] = g, r = o.d * MK / 2, cx = xx + r, cy = y + r;
+  const aussen = art === "m2" ? METALL.s : art === "m1" ? METALL.g : art === "k" ? METALL.k : METALL.g;
+  const innen = art === "m2" ? METALL.g : art === "m1" ? METALL.s : null;
+  let svg = o.blume ? `<path d="${blume(cx, cy, r)}" fill="${aussen.f}" stroke="${aussen.rand}" stroke-width=".3"/>` : S.kreis(cx, cy, r, { fill: aussen.f, farbe: aussen.rand, d: .3 });
+  svg += S.kreis(cx, cy, r * .86, { farbe: aussen.rand, d: .15 });
+  svg += `<path d="M${r2(cx - r * .62)} ${r2(cy - r * .42)}A${r2(r * .75)} ${r2(r * .75)} 0 0 1 ${r2(cx + r * .1)} ${r2(cy - r * .74)}" fill="none" stroke="${aussen.hell}" stroke-width="${r2(r * .1)}" stroke-linecap="round"/>`;
+  if (innen) svg += S.kreis(cx, cy, r * .68, { fill: innen.f, farbe: innen.rand, d: .2 });
+  const tf = (innen || aussen).t;
+  svg += txt(cx - r * .05, cy + r * .18, wert, { fam: "Andika", size: r * (wert.length > 1 ? .78 : .95) / PT, b: true, anchor: "mitte", farbe: tf });
+  svg += txt(cx, cy + r * .58, art === "m1" || art === "m2" ? "EURO" : "CENT", { fam: "Andika", size: r * .3 / PT, b: true, anchor: "mitte", farbe: tf });
   return { w: 2 * r, h: 2 * r, svg };
 }
+function schein(g, xx, y) {
+  const [, wert, , o] = g, w = o.w * SK, h = o.h * SK;
+  let svg = S.rect(xx, y, w, h, { fill: o.f, farbe: o.a, d: .25, rx: .8 });
+  svg += `<rect x="${r2(xx)}" y="${r2(y)}" width="${r2(w * .12)}" height="${r2(h)}" fill="${o.b}"/>`;
+  // Bauwerk (Fenster/Tor) als Umriss rechts
+  const bx = xx + w * .7, bw = w * .16, by = y + h * .3, bh = h * .58;
+  svg += `<path d="M${r2(bx)} ${r2(by + bh)}V${r2(by + bw / 2)}A${r2(bw / 2)} ${r2(bw / 2)} 0 0 1 ${r2(bx + bw)} ${r2(by + bw / 2)}V${r2(by + bh)}" fill="${o.b}" stroke="${o.a}" stroke-width=".3"/>`;
+  svg += `<path d="M${r2(bx + bw * .3)} ${r2(by + bh)}V${r2(by + bw * .7)}A${r2(bw * .2)} ${r2(bw * .2)} 0 0 1 ${r2(bx + bw * .7)} ${r2(by + bw * .7)}V${r2(by + bh)}" fill="none" stroke="${o.a}" stroke-width=".25"/>`;
+  // EU-Flagge
+  svg += `<rect x="${r2(xx + w * .15)} " y="${r2(y + h * .1)}" width="${r2(w * .1)}" height="${r2(h * .13)}" fill="#2a4a9b"/>`;
+  svg += txt(xx + w * .15, y + h * .62, wert, { fam: "Andika", size: h * .42 / PT, b: true, farbe: o.a });
+  svg += txt(xx + w * .15, y + h * .86, "EURO", { fam: "Andika", size: h * .15 / PT, b: true, farbe: o.a });
+  svg += txt(xx + w * .95, y + h * .22, wert, { fam: "Andika", size: h * .15 / PT, b: true, farbe: o.a, anchor: "rechts" });
+  return { w, h, svg };
+}
+/* Originalbilder (Münzen freigestellt, Scheine verkleinert – deutlich unter 75 % der Originalgröße) */
+function geldBild(g, xx, y) {
+  const o = g[3];
+  if (g[2] === "s") { const w = o.w * SK, h = w * o.ratio; return { w, h, svg: S.bild(o.bild, xx, y, w, h) + S.rect(xx, y, w, h, { farbe: "#00000033", d: .15, rx: .3 }) }; }
+  const w = o.d * MK; return { w, h: w, svg: S.bild(o.bild, xx, y, w, w) };
+}
+const geldStueck = (g, xx, y) => g[3].bild ? geldBild(g, xx, y) : g[2] === "s" ? schein(g, xx, y) : muenze(g, xx, y);
 baustein("geld", {
   name: "Geld", kat: "mathe", such: "euro cent münzen scheine", ic: "M9 8a5 5 0 1 0 .01 0M15 9a5 5 0 1 1-2 9.6",
   neu: () => ({ anw: "Wie viel Geld ist es?", n: 4, max: 10, cent: true, modus: "zaehlen" }),
   anw: "Wie viel Geld ist es?",
-  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["zaehlen", "Zählen"], ["legen", "Legen"]] }, { t: "zahl", k: "max", l: "Bis … Euro", min: 1, max: 200, gen: true },
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["zaehlen", "Zählen"], ["legen", "Legen"]] }, { t: "zahl", k: "max", l: "Bis … Euro", min: 1, max: 1000, gen: true },
     { t: "an", k: "cent", l: "Mit Cent", gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 10, gen: true }, { t: "wuerfel" }],
   gen: geldGen,
   render(d, c) {
@@ -614,22 +827,25 @@ baustein("geld", {
     const fs = Math.min(c.size, 5.4 / PT), zeilenH = [];
     let svg = "", y = 0;
     d.items.forEach(v => {
-      const stuecke = zerlege(v); let xx = 0, h = 10, zeilenY = y, maxH = 0; const teile = [];
-      let maxX = 0;
-      for (const g of stuecke) { const s = geldStueck(g, 0, 0); if (xx + s.w > c.w - 45) { zeilenY += maxH + 2; xx = 0; maxH = 0; } teile.push({ g, x: xx, y: zeilenY }); xx += s.w + 1.6; maxH = Math.max(maxH, s.h); maxX = Math.max(maxX, xx); }
-      const ax = Math.min(c.w - 42, maxX + 4);
-      h = zeilenY - y + maxH;
-      if (d.modus === "zaehlen") {
-        for (const t of teile) svg += geldStueck(t.g, t.x, t.y).svg;
-        svg += txt(ax, y + h / 2 + 2, "=", { fam: c.fam, size: c.size }) + S.linie(ax + 6, y + h / 2 + 3, ax + 36, y + h / 2 + 3, { d: .3 });
-        if (c.loes) svg += txt(ax + 21, y + h / 2 + 1.8, euro(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: L });
+      const stuecke = zerlege(v), legen = d.modus !== "zaehlen", x0 = legen ? 34 : 0, breite = c.w - (legen ? 36 : 46);
+      // in Zeilen umbrechen, jede Zeile vertikal mittig
+      const zeilen = [[]]; let xx = 0;
+      for (const g of stuecke) { const m = geldStueck(g, 0, 0); if (xx + m.w > breite && xx > 0) { zeilen.push([]); xx = 0; } zeilen[zeilen.length - 1].push({ g, x: xx, m }); xx += m.w + 1.8; }
+      const hoehen = zeilen.map(z => Math.max(...z.map(t => t.m.h))), maxX = Math.max(...zeilen.map(z => z.reduce((a, t) => Math.max(a, t.x + t.m.w), 0)));
+      const h = hoehen.reduce((a, b) => a + b, 0) + (zeilen.length - 1) * 2;
+      const bild = () => { let s2 = "", yy = 0; zeilen.forEach((z, i) => { for (const t of z) s2 += geldStueck(t.g, t.x, yy + (hoehen[i] - t.m.h) / 2).svg; yy += hoehen[i] + 2; }); return s2; };
+      if (!legen) {
+        const ax = Math.min(c.w - 42, maxX + 5), my = y + h / 2;
+        svg += `<g transform="translate(0 ${r2(y)})">${bild()}</g>`;
+        svg += txt(ax, my + 1.8, "=", { fam: c.fam, size: c.size }) + S.linie(ax + 6, my + 2.6, ax + 36, my + 2.6, { d: .3 });
+        if (c.loes) svg += txt(ax + 21, my + 1.6, euro(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: L });
+        y += h + 6; zeilenH.push(y - 6);
       } else {
-        const bh = Math.max(16, h + 4);
-        svg += txt(0, y + bh / 2 + 2, euro(v), { fam: c.fam, size: c.size, b: true }) + S.rect(30, y, c.w - 30, bh, { d: .3, rx: 1.5, strich: "1.5 1" });
-        if (c.loes) { let lx = 33; for (const t of teile) { const s = geldStueck(t.g, lx, y + 2 + (t.y - y)); svg += `<g opacity=".75">${s.svg}</g>`; lx += s.w + 1.6; if (lx > c.w - 20) lx = 33; } }
-        h = bh;
+        const bh = Math.max(16, h + 5);
+        svg += txt(0, y + bh / 2 + 2, euro(v), { fam: c.fam, size: c.size, b: true }) + S.rect(x0 - 3, y, c.w - x0 + 3, bh, { d: .3, rx: 1.5, strich: "1.5 1" });
+        if (c.loes) svg += `<g transform="translate(${r2(x0)} ${r2(y + (bh - h) / 2)})" opacity=".8">${bild()}</g>`;
+        y += bh + 6; zeilenH.push(y - 6);
       }
-      y += h + 6; zeilenH.push(y - 6);
     });
     return { h: y - 6, svg, br: zeilenH };
   },
@@ -705,29 +921,119 @@ baustein("punktfeld", {
   },
 });
 
+/* ---------- Rechenquadrat mit Ohren (PIKAS) ----------
+   Innenzahlen in zwei Spalten, alle Zeilen haben dieselbe Summe; die Ohren links und rechts sind die Spaltensummen. */
+const RQ_ANW = { innen: "Rechne die Ohrenzahlen aus.", teil: "Ergänze die fehlenden Zahlen.", ohren: "Finde passende Innenzahlen.", pruefen: "Ist es ein Rechenquadrat mit Ohren? Kreuze an.", entdecken: "Rechne die Ohrenzahlen aus.", leer: "Erfinde eigene Rechenquadrate mit Ohren." };
+const RQ_FRAGE = { innen: "Was fällt dir bei den Ohrenzahlen auf? Begründe.", teil: "Wie hast du die fehlenden Zahlen gefunden? Beschreibe.", ohren: "Gibt es mehrere Lösungen? Warum?", pruefen: "Woran erkennst du ein Rechenquadrat mit Ohren?", entdecken: "Was passiert mit den Ohren? Begründe.", leer: "Warum sind beide Ohrenzahlen immer gerade oder beide ungerade?" };
+function rqGen(d) {
+  const auf = d.aufbau || "innen", zl = +d.zeilen || 2, max = +d.max || 20;
+  standards(d, RQ_ANW, RQ_FRAGE, auf);
+  const smax = Math.max(2, Math.floor(max / zl));
+  const neu = S0 => { const Sx = S0 ?? z(Math.min(4, smax), smax); const xs = new Set(); while (xs.size < Math.min(zl, Sx - 1)) xs.add(Sx >= 4 ? z(1, Sx - 1) : z(0, Sx)); const rows = [...xs]; while (rows.length < zl) rows.push(z(0, Sx)); return { S: Sx, z: rows.map(x => [x, Sx - x]) }; };
+  const alle = () => [...Array(zl * 2).keys()];
+  const sichtTeil = q => {
+    // eindeutig lösbar: Gleichungen = gleiche Zeilensummen, gegebene Zahlen, gegebene Ohren
+    for (let t = 0; t < 400; t++) {
+      const innen = mischen(alle()).slice(0, z(Math.max(1, zl * 2 - 3), zl * 2 - 1)), ohren = mischen(["o0", "o1"]).slice(0, z(0, 2));
+      const gl = [];
+      for (let r = 1; r < zl; r++) gl.push(alle().map(i => (Math.floor(i / 2) === 0 ? 1 : 0) - (Math.floor(i / 2) === r ? 1 : 0)));
+      innen.forEach(i => gl.push(alle().map(j => +(j === i))));
+      ohren.forEach(o => gl.push(alle().map(j => +(j % 2 === +o[1]))));
+      if (d.zsumme) gl.push(alle().map(j => +(Math.floor(j / 2) === 0)));
+      if (rang(gl) === zl * 2) return new Set([...innen.map(i => "i" + i), ...ohren, ...(d.zsumme ? ["s"] : [])]);
+    }
+    return new Set(alle().map(i => "i" + i));
+  };
+  const n = d.n || 4;
+  if (auf === "entdecken") {
+    const sch = +d.schritt || 1, art = zl > 2 && d.veraendern === "diagonal" ? "links" : (d.veraendern || "links");
+    const b = neu(Math.max(2, Math.floor(smax / 2)));
+    d.items = Array.from({ length: n }, (_, k) => {
+      const rows = b.z.map((r, ri) => art === "links" ? [r[0] + k * sch, r[1]] : art === "rechts" ? [r[0], r[1] + k * sch] : ri === 0 ? [r[0] + k * sch, r[1]] : [r[0], r[1] + k * sch]);
+      return { z: rows, sicht: new Set(alle().map(i => "i" + i)) };
+    });
+  } else d.items = Array.from({ length: n }, (_, k) => {
+    const q = neu();
+    if (auf === "innen") q.sicht = new Set(alle().map(i => "i" + i));
+    else if (auf === "teil") q.sicht = sichtTeil(q);
+    else if (auf === "ohren") q.sicht = new Set(["o0", "o1", ...(d.zsumme ? ["s"] : [])]);
+    else if (auf === "leer") q.sicht = new Set();
+    else if (auf === "pruefen") {
+      q.sicht = new Set([...alle().map(i => "i" + i), "o0", "o1"]);
+      if (k % 2 === 1 || Math.random() < .3) { const r = z(0, zl - 1), c = z(0, 1), dd = [-3, -2, -1, 1, 2, 3].filter(x => q.z[r][c] + x >= 0)[z(0, 4)] || 1; q.z[r][c] += dd; q.falsch = true; }
+    }
+    return q;
+  });
+  d.items.forEach(q => { q.sicht = [...q.sicht]; });
+}
+baustein("rechenquadrat", {
+  name: "Rechenquadrat mit Ohren", kat: "mathe", such: "rechenquadrate ohren zeilensumme spaltensumme pikas", ic: "M8 5h8v14H8zM8 12h8M12 5v14M8 12a3 3.5 0 1 1 0-.01M16 12a3 3.5 0 1 0 0-.01",
+  neu: () => ({ anw: RQ_ANW.innen, aufbau: "innen", zeilen: 2, max: 20, n: 4, zsumme: false, veraendern: "links", schritt: "1", frage: false, fz: 2 }),
+  anw: RQ_ANW.innen,
+  f: [{ t: "katwahl", k: "aufbau", l: "Aufgabe", o: [["Aufgabentypen", [["innen", "Ohren ausrechnen"], ["teil", "Fehlende Zahlen ergänzen"], ["ohren", "Innenzahlen zu den Ohren finden"], ["pruefen", "Prüfen: ja oder nein?"], ["entdecken", "Operativ verändern"], ["leer", "Selbst erfinden"]]]], gen: true },
+    { t: "wahl", k: "zeilen", l: "Zahlen je Spalte", o: [["2", "2"], ["3", "3"]], gen: true },
+    { t: "zahl", k: "max", l: "Ohrenzahlen bis", min: 4, max: 100000, gen: true },
+    { t: "an", k: "zsumme", l: "Drittes Ohr: Zeilensumme", gen: true },
+    { t: "wahl", k: "veraendern", l: "Was wächst?", o: [["links", "Linke Spalte"], ["rechts", "Rechte Spalte"], ["diagonal", "Diagonal"]], gen: true, wenn: d => d.aufbau === "entdecken" },
+    { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["5", "5"], ["10", "10"]], gen: true, wenn: d => d.aufbau === "entdecken" },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
+  gen: rqGen,
+  render(d, c) {
+    if (!d.items) rqGen(d);
+    const zl = d.items[0]?.z.length || 2, stellen = String(d.max || 20).length;
+    const k = Math.max(11, stellen * 3.2 + 4), rx = k * .62, ry = Math.min(k * .8, zl * k / 2 - 1), fs = Math.min(c.size, k * .5 / PT);
+    const oben = d.zsumme ? ry * 1.5 : 0, pruefH = d.aufbau === "pruefen" ? 9 : 0;
+    const ww = 2 * k + 2 * (rx * 1.7), hh = oben + zl * k + pruefH, gap = 9, R = raster(d.items.length, c.w, ww, gap);
+    let svg = "";
+    d.items.forEach((q, i) => {
+      const p = R.pos(i), ox = p.x + (R.zw - ww) / 2 + rx * 1.7, oy = p.z * (hh + gap) + oben, my = oy + zl * k / 2;
+      const zeige = (key, v, cx, cy) => { const g = q.sicht.includes(key); if (g || (c.loes && d.aufbau !== "leer")) svg += txt(cx, cy + fs * PT * .35, zahl(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: g ? FARBE.tinte : L }); };
+      const ohr = (cx, cy, key, v) => { svg += `<ellipse cx="${r2(cx)}" cy="${r2(cy)}" rx="${r2(rx)}" ry="${r2(ry)}" fill="#fff" stroke="${FARBE.linie}" stroke-width=".4"/>`; zeige(key, v, cx, cy); };
+      const sp = [0, 1].map(j => q.z.reduce((a, r) => a + r[j], 0));
+      ohr(ox - rx * .85, my, "o0", sp[0]); ohr(ox + 2 * k + rx * .85, my, "o1", sp[1]);
+      if (d.zsumme) ohr(ox + k, oy - ry * .85, "s", q.z[0][0] + q.z[0][1]);
+      svg += S.rect(ox, oy, 2 * k, zl * k, { d: .45, fill: "#fff" }) + S.linie(ox + k, oy, ox + k, oy + zl * k, { d: .35 });
+      for (let r = 1; r < zl; r++) svg += S.linie(ox, oy + r * k, ox + 2 * k, oy + r * k, { d: .35 });
+      q.z.forEach((row, r) => row.forEach((v, j) => zeige("i" + (r * 2 + j), v, ox + j * k + k / 2, oy + r * k + k / 2)));
+      if (d.aufbau === "pruefen") {
+        const y = oy + zl * k + 6.5, f = c.size * .75;
+        [["ja", false], ["nein", true]].forEach(([t, falsch], j) => {
+          const x0 = ox + j * k * 1.05 - (j ? 0 : 2);
+          svg += S.rect(x0, y - 3.2, 3.6, 3.6, { d: .3, rx: .4 }) + txt(x0 + 4.8, y, t, { fam: c.fam, size: f });
+          if (c.loes && !!q.falsch === falsch) svg += S.pfad(`M${r2(x0 + .5)} ${r2(y - 2.7)}l2.6 2.6M${r2(x0 + 3.1)} ${r2(y - 2.7)}l-2.6 2.6`, { farbe: L, d: .5 });
+        });
+      }
+    });
+    return { h: R.zeilen * (hh + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gap) - gap) };
+  },
+});
+
 /* ---------- Rechentabelle ---------- */
 function tabGen(d) {
   const max = d.max || 10;
-  d.oben = mischen([...Array(max).keys()].map(i => i + 1)).slice(0, d.spalten || 4);
-  d.links = mischen([...Array(max).keys()].map(i => i + 1)).slice(0, d.zeilen || 4);
+  if (d.geordnet) { const a = z(1, Math.max(1, max - (d.spalten || 4))), b = z(1, Math.max(1, max - (d.zeilen || 4))); d.oben = Array.from({ length: d.spalten || 4 }, (_, i) => a + i); d.links = Array.from({ length: d.zeilen || 4 }, (_, i) => b + i); return; }
+  const verschieden = n => { const s = new Set(); const lo = max > 100 ? Math.ceil(max / 10) : 1; while (s.size < Math.min(n, max - lo + 1)) s.add(z(lo, max)); return [...s]; };
+  d.oben = verschieden(d.spalten || 4); d.links = verschieden(d.zeilen || 4);
 }
 baustein("rechentabelle", {
   name: "Rechentabelle", kat: "mathe", such: "plustabelle maltabelle einmaleins", ic: "M4 4h16v16H4zM4 9h16M9 4v16M5.5 6.5h2M6.5 5.5v2",
   neu: () => ({ anw: "Fülle die Tabelle aus.", op: "+", max: 10, zeilen: 4, spalten: 4 }),
   anw: "Fülle die Tabelle aus.",
-  f: [{ t: "wahl", k: "op", l: "Rechenart", o: [["+", "Plus"], ["·", "Mal"]] }, { t: "zahl", k: "max", l: "Zahlen bis", min: 5, max: 100, gen: true },
-    { t: "zahl", k: "zeilen", l: "Zeilen", min: 1, max: 10, gen: true }, { t: "zahl", k: "spalten", l: "Spalten", min: 1, max: 10, gen: true }, { t: "wuerfel" }],
+  f: [{ t: "wahl", k: "op", l: "Rechenart", o: [["+", "Plus"], ["·", "Mal"]] }, { t: "zahl", k: "max", l: "Zahlen bis", min: 5, max: 1000000, gen: true },
+    { t: "zahl", k: "zeilen", l: "Zeilen", min: 1, max: 10, gen: true }, { t: "zahl", k: "spalten", l: "Spalten", min: 1, max: 10, gen: true },
+    { t: "an", k: "geordnet", l: "Zahlen der Reihe nach (Muster entdecken)", gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
   gen: tabGen,
   render(d, c) {
     if (!d.oben) tabGen(d);
-    const sp = d.oben.length + 1, zl = d.links.length + 1, k = Math.min(16, c.w / sp), h = 9, ox = (c.w - sp * k) / 2;
-    const fs = Math.min(c.size, 5.4 / PT);
+    const groesst = d.op === "+" ? Math.max(...d.oben) + Math.max(...d.links) : Math.max(...d.oben) * Math.max(...d.links);
+    const stellen = zahl(groesst).length, sp = d.oben.length + 1, zl = d.links.length + 1, k = Math.min(Math.max(16, stellen * 3.3 + 5), c.w / sp), h = 9, ox = (c.w - sp * k) / 2;
+    const fs = Math.min(c.size, 5.4 / PT, (k - 3) / (stellen * .62) / PT);
     let svg = S.rect(ox, 0, sp * k, h, { fill: "#eef1f4", farbe: "none" }) + S.rect(ox, 0, k, zl * h, { fill: "#eef1f4", farbe: "none" });
     svg += txt(ox + k / 2, h * .7, d.op, { fam: c.fam, size: fs, b: true, anchor: "mitte" });
-    d.oben.forEach((v, i) => { svg += txt(ox + (i + 1.5) * k, h * .7, String(v), { fam: c.fam, size: fs, b: true, anchor: "mitte" }); });
+    d.oben.forEach((v, i) => { svg += txt(ox + (i + 1.5) * k, h * .7, zahl(v), { fam: c.fam, size: fs, b: true, anchor: "mitte" }); });
     d.links.forEach((v, j) => {
-      svg += txt(ox + k / 2, (j + 1) * h + h * .7, String(v), { fam: c.fam, size: fs, b: true, anchor: "mitte" });
-      if (c.loes) d.oben.forEach((o, i) => { svg += txt(ox + (i + 1.5) * k, (j + 1) * h + h * .7, String(d.op === "+" ? v + o : v * o), { fam: c.fam, size: fs, anchor: "mitte", farbe: L }); });
+      svg += txt(ox + k / 2, (j + 1) * h + h * .7, zahl(v), { fam: c.fam, size: fs, b: true, anchor: "mitte" });
+      if (c.loes) d.oben.forEach((o, i) => { svg += txt(ox + (i + 1.5) * k, (j + 1) * h + h * .7, zahl(d.op === "+" ? v + o : v * o), { fam: c.fam, size: fs, anchor: "mitte", farbe: L }); });
     });
     for (let i = 0; i <= sp; i++) svg += S.linie(ox + i * k, 0, ox + i * k, zl * h, { d: i <= 1 || i === sp ? .45 : .3 });
     for (let j = 0; j <= zl; j++) svg += S.linie(ox, j * h, ox + sp * k, j * h, { d: j <= 1 || j === zl ? .45 : .3 });
@@ -735,5 +1041,10 @@ baustein("rechentabelle", {
   },
 });
 
+for (const typ of ["zahlenmauer", "rechendreieck", "zahlenhaus", "hundertertafel", "rechentabelle", "rechenquadrat", "schriftlich", "zahlenstrahl", "stellenwert", "uhr", "geld", "zwanzigerfeld", "punktfeld"]) {
+  const def = AB.B[typ], orig = def.render;
+  if (!def.f.some(f => f.k === "frage")) { const w = def.f.findIndex(f => f.t === "wuerfel"); def.f.splice(w < 0 ? def.f.length : w, 0, ...AB.FRAGE_FELDER()); }
+  def.render = function (d, c) { const r = orig.call(this, d, c), f = AB.forscher(d, c, r.h); return f.h ? { h: r.h + f.h, svg: r.svg + f.svg, br: [...(r.br || []), r.h, ...f.br] } : r; };
+}
 AB.paeckchenArten = ARTEN; AB.paeckchenName = ARTNAME;
 })();
