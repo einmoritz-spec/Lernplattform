@@ -92,15 +92,17 @@ async function svgPng(inhalt, w, h) {
   // eingebettete Bilder vorher in Daten-URLs wandeln
   const box = document.createElement("div"); box.innerHTML = svg; const el = box.firstElementChild;
   for (const img of el.querySelectorAll("image")) { const src = img.getAttribute("href"); if (src && !src.startsWith("data:")) { const dd = await rastern(pfad(src), +img.getAttribute("width"), +img.getAttribute("height"), 10); if (dd) img.setAttribute("href", dd); } }
-  svg = el.outerHTML;
+  svg = new XMLSerializer().serializeToString(el);
   const url = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
   try {
-    const bild = await new Promise((ok, fehl) => { const i = new Image(); i.onload = () => ok(i); i.onerror = fehl; i.src = url; });
+    const bild = await new Promise((ok, fehl) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => { console.error("SVG-Bild fehlerhaft: " + svg.slice(0, 300).replace(/base64,[^)]*/g, "…") + " … " + svg.slice(-300)); fehl(new Error("Bild")); }; i.src = url; });
     await new Promise(r => setTimeout(r, 30));
     const c = document.createElement("canvas"); c.width = Math.ceil(w * 10); c.height = Math.ceil(h * 10);
     const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(bild, 0, 0, c.width, c.height);
-    const blob = await new Promise(r => c.toBlob(r, "image/png"));
-    return new Uint8Array(await blob.arrayBuffer());
+    const foto = svg.includes("<image");
+    const blob = await new Promise(r => c.toBlob(r, foto ? "image/jpeg" : "image/png", .9));
+    const data = new Uint8Array(await blob.arrayBuffer()); data.typ = foto ? "jpg" : "png";
+    return data;
   } finally { URL.revokeObjectURL(url); }
 }
 
@@ -170,7 +172,7 @@ AB.exportWord = async (doc, art) => {
       leer: h => new D.Paragraph({ spacing: { before: 0, after: 0, line: Math.max(20, TW(h)), lineRule: D.LineRuleType.EXACT }, children: [] }),
       async bild(inhalt, w, h, o = {}) {
         const data = await svgPng(inhalt, w, h);
-        return new D.Paragraph({ alignment: o.align === "mitte" ? D.AlignmentType.CENTER : D.AlignmentType.LEFT, keepLines: true, children: [new D.ImageRun({ type: "png", data, transformation: { width: PX(w), height: PX(h) } })] });
+        return new D.Paragraph({ alignment: o.align === "mitte" ? D.AlignmentType.CENTER : D.AlignmentType.LEFT, keepLines: true, children: [new D.ImageRun({ type: data.typ || "png", data, transformation: { width: PX(w), height: PX(h) } })] });
       },
     };
 
@@ -211,7 +213,7 @@ AB.exportWord = async (doc, art) => {
       for (const fr of list) {
         const h = fr.w * (fr.ratio || .75);
         const data = await svgPng(AB.S.bild(fr.src, 0, 0, fr.w, h), fr.w, h);
-        runs.push(new D.ImageRun({ type: "png", data, transformation: { width: PX(fr.w), height: PX(h) },
+        runs.push(new D.ImageRun({ type: data.typ || "png", data, transformation: { width: PX(fr.w), height: PX(h) },
           floating: { horizontalPosition: { relative: D.HorizontalPositionRelativeFrom.PAGE, offset: EMU(fr.x) }, verticalPosition: { relative: D.VerticalPositionRelativeFrom.PAGE, offset: EMU(fr.y) }, wrap: { type: D.TextWrappingType.SQUARE, side: D.TextWrappingSide.BOTH_SIDES }, margins: { left: EMU(2), right: EMU(2) } } }));
       }
       return new D.Paragraph({ spacing: { after: 0, line: 20, lineRule: D.LineRuleType.EXACT }, children: runs });
@@ -228,7 +230,7 @@ AB.exportWord = async (doc, art) => {
         if (a && (t.nr || (b.sym || []).length)) {
           const d0 = c.size * PT, breite = (t.nr ? d0 * 1.12 + 2.2 : 0) + (b.sym || []).length * (d0 * 1.1 + 1.6);
           const data = await svgPng(`<g transform="translate(.3 .3)">${a.svg}</g>`, breite + 1, d0 * 1.3 + .6);
-          kids.push(new D.ImageRun({ type: "png", data, transformation: { width: PX(breite + 1), height: PX(d0 * 1.3 + .6) } }), new D.TextRun({ text: " " }));
+          kids.push(new D.ImageRun({ type: data.typ || "png", data, transformation: { width: PX(breite + 1), height: PX(d0 * 1.3 + .6) } }), new D.TextRun({ text: " " }));
         }
         kids.push(...W.runs(text));
         if (b.niveau) kids.push(new D.TextRun({ text: "  " + "★".repeat(b.niveau), color: "E0A400", size: Math.round(c.size * 1.4) }));

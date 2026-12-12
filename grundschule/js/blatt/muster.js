@@ -1,0 +1,120 @@
+/* Arbeitsblatt – Muster für produktives Üben (Entdeckerpäckchen, operative Serien)
+   Grundlage: „schöne Päckchen“/Entdecker-Päckchen nach Wittmann & Müller, PIKAS (Haus 1), SINUS-Starterpaket */
+(() => {
+"use strict";
+const { zufall: z, mischen } = AB;
+
+/* Jedes Muster liefert für einen Startwert eine Serie von Aufgaben [a, op, b].
+   p = { n, s (Schritt), bis, reihe } – start = zufällige Startwerte, die das Muster prüft */
+const M = {
+  "+": [
+    ["erster", "Erster Summand wird größer", "Ergebnis wird um den Schritt größer.", (p, a, b) => Array.from({ length: p.n }, (_, i) => [a + i * p.s, "+", b])],
+    ["zweiter", "Zweiter Summand wird größer", "Ergebnis wird um den Schritt größer.", (p, a, b) => Array.from({ length: p.n }, (_, i) => [a, "+", b + i * p.s])],
+    ["beide", "Beide Summanden werden größer", "Ergebnis wird um das Doppelte des Schritts größer.", (p, a, b) => Array.from({ length: p.n }, (_, i) => [a + i * p.s, "+", b + i * p.s])],
+    ["gegen", "Gegensinnig verändern (Summe bleibt gleich)", "Konstanz der Summe.", (p, a, b) => Array.from({ length: p.n }, (_, i) => [a + i * p.s, "+", b - i * p.s])],
+    ["tausch", "Tauschaufgaben", "Kommutativgesetz.", p => { const out = []; while (out.length < p.n) { const a = z(1, Math.floor(p.bis / 2)), b = z(1, p.bis - a); if (a === b) continue; out.push([a, "+", b], [b, "+", a]); } return out.slice(0, p.n); }],
+    ["nachbar", "Verdoppeln und Nachbaraufgaben", "Ergebnis wird immer um 1 größer.", (p, a) => Array.from({ length: p.n }, (_, i) => [a + Math.floor(i / 2), "+", a + Math.ceil(i / 2)])],
+    ["zehner", "Analog: Zehner dazu", "Einer bleiben gleich, Zehner wachsen.", (p, a, b) => { a %= 10; b %= 10; return Array.from({ length: p.n }, (_, i) => [a + 10 * i, "+", b]); }],
+    ["stellen", "Analog: 3 + 4, 30 + 40, 300 + 400", "Stellenwerte: zehnmal so groß.", (p, a, b) => { a = a % 9 + 1; b = b % 9 + 1; return Array.from({ length: Math.min(p.n, 4) }, (_, i) => [a * 10 ** i, "+", b * 10 ** i]); }],
+  ],
+  "−": [
+    ["minuend", "Minuend wird größer", "Differenz wird um den Schritt größer.", (p, a, b) => Array.from({ length: p.n }, (_, i) => [a + i * p.s, "−", b])],
+    ["subtrahend", "Subtrahend wird größer", "Differenz wird um den Schritt kleiner.", (p, a, b) => Array.from({ length: p.n }, (_, i) => [a, "−", b + i * p.s])],
+    ["gleich", "Beide werden größer (Differenz bleibt gleich)", "Konstanz der Differenz.", (p, a, b) => Array.from({ length: p.n }, (_, i) => [a + i * p.s, "−", b + i * p.s])],
+    ["gegen", "Minuend größer, Subtrahend kleiner", "Differenz wird um das Doppelte des Schritts größer.", (p, a, b) => Array.from({ length: p.n }, (_, i) => [a + i * p.s, "−", b - i * p.s])],
+    ["umkehr", "Umkehraufgaben (Plus und Minus)", "Addition und Subtraktion sind Umkehroperationen.", p => { const out = []; while (out.length < p.n) { const a = z(1, Math.floor(p.bis / 2)), b = z(1, p.bis - a); out.push([a, "+", b], [a + b, "−", b]); } return out.slice(0, p.n); }],
+    ["zehner", "Analog: Zehner dazu", "Einer bleiben gleich, Zehner wachsen.", (p, a, b) => { b %= 10; a = b + (a % (10 - b)); return Array.from({ length: p.n }, (_, i) => [a + 10 * i, "−", b]); }],
+    ["stellen", "Analog: 7 − 3, 70 − 30, 700 − 300", "Stellenwerte: zehnmal so groß.", (p, a, b) => { a = a % 8 + 2; b = b % (a - 1) + 1; return Array.from({ length: Math.min(p.n, 4) }, (_, i) => [a * 10 ** i, "−", b * 10 ** i]); }],
+  ],
+  "·": [
+    ["reihe", "Einmaleinsreihe der Reihe nach", "Produkt wächst immer um den zweiten Faktor.", (p, a, b) => { const r = p.reihe || (b % 9) + 2, st = a % 4; return Array.from({ length: p.n }, (_, i) => [st + i + 1, "·", r]); }],
+    ["nachbar", "Nachbaraufgaben (ein Faktor +1)", "Produkt wächst um den anderen Faktor.", (p, a, b) => { const r = p.reihe || (b % 9) + 2; return Array.from({ length: p.n }, (_, i) => [a % 6 + 1 + i, "·", r]); }],
+    ["kern", "Von Kernaufgaben ableiten (1·, 2·, 5·, 10·)", "Schwierige Aufgaben aus leichten ableiten.", (p, a, b) => { const r = p.reihe || (b % 9) + 2; return [1, 2, 5, 10, 4, 9, 6].slice(0, p.n).map(k => [k, "·", r]); }],
+    ["verdoppeln", "Ein Faktor wird verdoppelt", "Produkt verdoppelt sich.", (p, a, b) => Array.from({ length: p.n }, (_, i) => [(a % 3 + 1) * 2 ** i, "·", b % 8 + 2])],
+    ["gegen", "Verdoppeln und Halbieren (Produkt bleibt gleich)", "Konstanz des Produkts.", (p, a, b) => { const m = a % 3 + 1, f = [1, 3, 5, 7][b % 4], k = 2 ** (p.n - 1); return Array.from({ length: p.n }, (_, i) => [m * 2 ** i, "·", k * f / 2 ** i]); }],
+    ["tausch", "Tauschaufgaben", "Kommutativgesetz.", p => { const out = []; while (out.length < p.n) { const a = z(2, 10), b = z(2, 10); if (a === b) continue; out.push([a, "·", b], [b, "·", a]); } return out.slice(0, p.n); }],
+    ["stellen", "Analog: 3 · 4, 3 · 40, 30 · 40", "Stellenwerte: zehnmal so groß.", (p, a, b) => { a = a % 8 + 2; b = b % 8 + 2; return [[a, b], [a, 10 * b], [10 * a, 10 * b], [10 * a, 100 * b]].slice(0, Math.min(p.n, 4)).map(([x, y]) => [x, "·", y]); }],
+  ],
+  ":": [
+    ["reihe", "Dividend wächst um den Teiler", "Quotient wächst um 1.", (p, a, b) => { const t = p.reihe || (b % 9) + 2; return Array.from({ length: p.n }, (_, i) => [t * (a % 4 + 1 + i), ":", t]); }],
+    ["verdoppeln", "Dividend wird verdoppelt", "Quotient verdoppelt sich.", (p, a, b) => { const t = b % 4 + 2, q = a % 3 + 1; return Array.from({ length: p.n }, (_, i) => [t * q * 2 ** i, ":", t]); }],
+    ["gleich", "Beide verdoppeln (Quotient bleibt gleich)", "Konstanz des Quotienten.", (p, a, b) => { const t = b % 3 + 2, q = a % 5 + 2; return Array.from({ length: p.n }, (_, i) => [t * q * 2 ** i, ":", t * 2 ** i]); }],
+    ["umkehr", "Umkehraufgaben (Mal und Geteilt)", "Multiplikation und Division sind Umkehroperationen.", p => { const out = []; while (out.length < p.n) { const a = z(2, 10), b = z(2, 10); out.push([a, "·", b], [a * b, ":", b]); } return out.slice(0, p.n); }],
+    ["stellen", "Analog: 12 : 3, 120 : 3, 1200 : 3", "Stellenwerte: zehnmal so groß.", (p, a, b) => { const t = b % 8 + 2, q = a % 8 + 2; return Array.from({ length: Math.min(p.n, 4) }, (_, i) => [t * q * 10 ** i, ":", t]); }],
+  ],
+};
+const rechne = (a, op, b) => op === "+" ? a + b : op === "−" ? a - b : op === "·" ? a * b : (b ? a / b : NaN);
+const gueltig = (serie, bis) => serie.length && serie.every(([a, op, b]) => { const e = rechne(a, op, b); return a >= 1 && b >= 1 && e >= 0 && Number.isInteger(e) && a <= bis && b <= bis && e <= bis && !(op === ":" && b === 0); });
+
+function serie(op, key, p) {
+  const m = (M[op] || M["+"]).find(x => x[0] === key) || M[op][0];
+  for (let t = 0; t < 600; t++) {
+    const grenze = Math.max(2, Math.floor(p.bis * (t < 300 ? .6 : 1)));
+    const s = m[3](p, z(op === "−" ? Math.floor(grenze / 3) : 0, grenze), z(0, Math.floor(grenze / 2)));
+    if (gueltig(s, p.bis) && new Set(s.map(x => x.join())).size === s.length) return s;
+  }
+  return null;
+}
+/* Störung: eine Aufgabe (nicht die ersten beiden) passt nicht ins Muster */
+function stoeren(s, bis) {
+  for (let t = 0; t < 60; t++) {
+    const i = z(2, s.length - 1), [a, op, b] = s[i], d = [-2, -1, 1, 2][z(0, 3)], neu = Math.random() < .5 ? [a + d, op, b] : [a, op, b + d];
+    if (gueltig([neu], bis) && !s.some(x => x.join() === neu.join())) { const kopie = s.map(x => [...x]); kopie[i] = neu; return { serie: kopie, i, richtig: s[i] }; }
+  }
+  return { serie: s, i: -1 };
+}
+const zahl = n => { const s = String(n); return s.length > 4 ? s.replace(/\B(?=(\d{3})+(?!\d))/g, " ") : s; };
+const alsAufgabe = ([a, op, b]) => ({ t: `${zahl(a)} ${op} ${zahl(b)} = {}`, l: [zahl(rechne(a, op, b))] });
+const leer = ([a, op, b]) => ({ t: `{} ${op} {} = {}`, l: [zahl(a), zahl(b), zahl(rechne(a, op, b))] });
+
+const ANW = {
+  entdecker: "Rechne.",
+  stoerung: "Rechne. Eine Aufgabe passt nicht. Finde sie.",
+  fortsetzen: "Rechne und setze fort.",
+  erfinden: "Rechne. Erfinde selbst ein Päckchen.",
+};
+const FRAGE = {
+  entdecker: "Was fällt dir auf? Beschreibe und begründe.",
+  stoerung: "Warum passt die Aufgabe nicht? Erkläre.",
+  fortsetzen: "Wie geht das Päckchen weiter? Erkläre deine Regel.",
+  erfinden: "Beschreibe dein Päckchen.",
+};
+
+/* Päckchen erzeugen: d.aufbau, d.op, d.muster, d.bis, d.schritt, d.n, d.pk */
+function paeckchen(d) {
+  const p = { n: Math.max(3, Math.min(10, d.n || 5)), bis: +d.bis || 20, reihe: +d.reihe || 0 };
+  const packs = [], ops = M[d.op] || M["+"];
+  const key = ops.find(x => x[0] === d.muster) ? d.muster : ops[0][0];
+  for (let k = 0; k < (d.pk || 3); k++) {
+    p.s = d.schritt === "zufall" || !d.schritt ? [1, 1, 2, 10][z(0, 3)] : +d.schritt;
+    if (p.bis <= 10 && p.s > 2) p.s = 1;
+    let s = serie(d.op, key, p) || [];
+    for (let t = 0; t < 15 && packs.some(pk => pk.quelle === s.map(x => x.join()).join("|")); t++) s = serie(d.op, key, p) || [];
+    let items;
+    if (d.aufbau === "erfinden" && k > 0) items = s.map(x => ({ ...leer(x), l: ["", "", ""] }));
+    else if (d.aufbau === "fortsetzen") items = s.map((x, i) => i < 3 ? alsAufgabe(x) : leer(x));
+    else if (d.aufbau === "stoerung") { const st = stoeren(s, p.bis); items = st.serie.map((x, i) => ({ ...alsAufgabe(x), ...(i === st.i ? { stoer: true, richtig: alsAufgabe(st.richtig).t.replace(" = {}", "") } : {}) })); }
+    else items = s.map(alsAufgabe);
+    items.quelle = s.map(x => x.join()).join("|");
+    packs.push(items);
+  }
+  return packs;
+}
+
+/* Forscherfrage mit Schreiblinien unter einem Baustein */
+function forscher(d, c, y0) {
+  if (!d.frage) return { h: 0, svg: "" };
+  const t = AB.satz(d.frageText || "Was fällt dir auf? Beschreibe und begründe.", { w: c.w, size: c.size, fam: c.fam, x0: 0, y0: y0 + 3 });
+  const art = c.lin, L = AB.lineatur(art, c.w, Math.max(1, d.fz ?? 2));
+  return { h: 3 + t.h + 1 + L.h, svg: t.svg + `<g transform="translate(0 ${AB.r2(y0 + 4 + t.h)})">${L.svg}</g>`, br: [y0 + 3 + t.h + 1 + L.h] };
+}
+const FRAGE_FELDER = (text) => [{ t: "an", k: "frage", l: "Forscherfrage" }, { t: "text", k: "frageText", l: "Frage", wenn: d => d.frage, platzhalter: text }, { t: "zahl", k: "fz", l: "Zeilen für die Antwort", min: 1, max: 10, wenn: d => d.frage }];
+
+AB.MUSTER = M;
+AB.musterListe = op => (M[op] || M["+"]).map(([k, n]) => [k, n]);
+AB.musterPaeckchen = paeckchen;
+AB.forscher = forscher;
+AB.FRAGE_FELDER = FRAGE_FELDER;
+AB.PAECKCHEN_ANW = ANW; AB.PAECKCHEN_FRAGE = FRAGE;
+void mischen;
+})();

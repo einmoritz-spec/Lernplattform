@@ -16,6 +16,14 @@ Ziel: Arbeitsblätter wie mit Worksheet Crafter gestalten und sauber als PDF und
 4. [x] Deutsch/Rätsel: Lückentext, Silben, Buchstabensalat, Sätze ordnen, Abc, Anlautbilder (Grundschrift-Bilderschrift), Suchsel, Kreuzworträtsel, Richtig/Falsch, Ankreuzen, Verbinden
 5. [x] Vorlagen, Lösungsblatt, Teilen
 
+## Prinzipien guter Aufgaben (Dez. 2026)
+Bei allen Mathe-Bausteinen einstellbar statt nur Zufall (Grundlage: Wittmann & Müller, PIKAS, SINUS):
+- Rechenpäckchen: Entdecker/schöne Päckchen mit Mustern je Rechenart (Summand wächst, gegensinnig, Konstanz von Summe/Differenz/Quotient, Tausch-, Umkehr-, Nachbar-, Analogieaufgaben, Kernaufgaben), Störung finden, Fortsetzen, Erfinden; Zahlenraum bis 1 Mio.
+- Zahlenmauer: Grundstein verändern, Deckstein vorgegeben, Grundsteine umordnen; gemischte Vorgaben immer schrittweise lösbar
+- Rechendreieck: Innenzahl verändern; Rechenquadrat mit Ohren (PIKAS): ausrechnen, ergänzen, Ohren gegeben, prüfen, operativ verändern, erfinden, 3 Zahlen je Spalte, Zeilensummen-Ohr
+- Zahlenhaus geordnet, Hundertertafel Reihe anmalen/Muster, Rechentabelle geordnet, Schriftlich mit Umkehrzahlen, Zahlenstrahl in gleichen Abständen, Uhr als Zeitfolge
+- Forscherfrage mit Schreibzeilen optional bei allen Mathe-Bausteinen (standardmäßig aus)
+
 ## Ideen für später
 - Text direkt auf dem Blatt bearbeiten
 - Differenzierte Fassungen (★/★★/★★★) aus einem Blatt erzeugen
