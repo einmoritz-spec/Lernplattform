@@ -22,11 +22,17 @@ export function speed(set, ctx){
   const pool = () => set.items.map((it, i) => i).filter(i => !TAGS.length || on.includes(set.items[i].tag));
 
   function idle(res){
+    const runs = store.blitzRuns(key), best = runs.length ? Math.max(...runs.map(x => x.streak || 0)) : 0;
+    const info = [`${SEC} Sekunden`, `Rekord ${store.best(key)}`, runs.length && `${runs.length} ${runs.length === 1 ? 'Runde' : 'Runden'}`, best && `beste Serie ${best}`].filter(Boolean).join(' · ');
     card.body.innerHTML = `<div class="sp-idle">
-      ${res ? `<div class="sp-res"><b>${res.ok}</b><span>richtig</span></div><div class="sp-res bad"><b>${res.bad}</b><span>falsch</span></div>${res.rec ? '<div class="sp-rec">Neuer Rekord!</div>' : res.streak > 2 ? `<div class="sp-rec">${res.streak}er-Serie</div>` : ''}` : ''}
+      ${res ? `<div class="sp-result">
+        <div class="sp-tile ok"><b>${res.ok}</b><span>richtig</span></div>
+        <div class="sp-tile bad"><b>${res.bad}</b><span>falsch</span></div>
+        <div class="sp-tile"><b>${res.streak}</b><span>Serie</span></div></div>
+        ${res.rec ? '<div class="sp-rec">Neuer Rekord!</div>' : ''}` : ''}
       ${TAGS.length > 1 ? `<div class="sp-pick">${TAGS.map(t => `<button type="button" class="sp-chip${on.includes(t) ? ' on' : ''}" data-tag="${esc(t)}">${esc(short(t))}</button>`).join('')}</div>` : ''}
-      <div class="sp-info"><span>${icon('play')} ${SEC} s</span><span>Rekord <b>${store.best(key)}</b></span>${(() => { const r = store.blitzRuns(key); return r.length ? `<span>${r.length} ${r.length === 1 ? 'Runde' : 'Runden'}</span><span>beste Serie <b>${Math.max(...r.map(x => x.streak || 0))}</b></span>` : ''; })()}</div>
-      <button class="btn red sp-go" data-go>${res ? 'Nochmal' : 'Los geht\'s'}</button></div>`;
+      <button class="btn red sp-go" data-go>${icon('play')} ${res ? 'Nochmal' : 'Los geht\'s'}</button>
+      <div class="sp-info">${esc(info)}</div></div>`;
   }
   function next(){
     if(st.pos >= st.order.length){ st.order = shuffle(pool()); st.pos = 0; }

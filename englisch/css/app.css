@@ -1504,24 +1504,20 @@ a.nb-chip:hover{background:#f8d9d2}
 }
 
 /* Blitzrunde */
-.sp-idle{display:flex;flex-direction:column;align-items:center;gap:14px;padding:18px 0 8px;text-align:center}
-.sp-idle .sp-res{display:inline-flex;flex-direction:column;align-items:center;margin:0 14px}
-.sp-res b{font-family:var(--display);font-size:44px;line-height:1;color:var(--ok)}
-.sp-res.bad b{color:var(--bad)}
-.sp-res span{font-size:13px;color:var(--muted)}
-.sp-idle:has(.sp-res){display:grid;grid-template-columns:auto auto;justify-content:center;column-gap:10px}
-.sp-idle:has(.sp-res) .sp-rec,.sp-idle:has(.sp-res) .sp-info,.sp-idle:has(.sp-res) .sp-go{grid-column:1/-1;justify-self:center}
+.sp-idle{display:flex;flex-direction:column;align-items:center;gap:16px;padding:14px 0 6px;text-align:center}
+.sp-result{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;max-width:420px}
+.sp-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 6px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line)}
+.sp-tile b{font-family:var(--display);font-size:32px;line-height:1;color:var(--ink)}
+.sp-tile span{font-size:12.5px;color:var(--muted)}
+.sp-tile.ok{background:var(--ok-bg);border-color:#bfe3d0}.sp-tile.ok b{color:var(--ok)}
+.sp-tile.bad{background:var(--bad-bg);border-color:#f3c9c1}.sp-tile.bad b{color:var(--bad)}
+.sp-rec{margin-top:-6px;font-weight:700;color:var(--ok)}
+.sp-info{font-size:13px;color:var(--faint)}
+.sp-go{min-width:200px;justify-content:center}
+.sp-go svg{width:18px;height:18px}
 .sp-pick{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
-.sp-idle:has(.sp-res) .sp-pick{grid-column:1/-1;justify-self:center}
 .sp-chip{border:1.5px solid var(--line-strong);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-weight:700;font-size:14.5px;color:var(--muted);cursor:pointer}
 .sp-chip.on{background:var(--navy-800);border-color:var(--navy-800);color:#fff}
-.sp-rec{font-weight:700;color:var(--ok)}
-.sp-info{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;color:var(--muted);font-size:14.5px}
-.sp-info span{white-space:nowrap}
-.sp-info span{display:inline-flex;align-items:center;gap:6px}
-.sp-info svg{width:16px;height:16px}
-.sp-info b{color:var(--ink)}
-.sp-go{min-width:180px;justify-content:center}
 .sp-top{display:flex;align-items:center;gap:10px;margin-bottom:18px}
 .sp-time{position:relative;flex:1;height:30px;border-radius:999px;background:#ece7db;overflow:hidden}
 .sp-time i{position:absolute;inset:0 auto 0 0;background:var(--navy-800);border-radius:999px;transition:width 1s linear}
@@ -1558,6 +1554,7 @@ a.nb-chip:hover{background:#f8d9d2}
   .sp-chip{padding:6px 7px;font-size:12px}
   .sp-top{gap:6px}
   .sp-n{padding:0 8px}
+  .sp-tile b{font-size:28px}
 }
 
 /* Statistik: Blitzrunden */
