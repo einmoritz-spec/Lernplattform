@@ -570,4 +570,5 @@ for (const typ of ["rechenstrich", "wuerfelbau", "muster"]) {
   if (!def.f.some(f => f.k === "frage")) { const w = def.f.findIndex(f => f.t === "wuerfel"); def.f.splice(w < 0 ? def.f.length : w, 0, ...AB.FRAGE_FELDER()); }
   def.render = function (d, c) { const r = orig.call(this, d, c), f = AB.forscher(d, c, r.h); return f.h ? { h: r.h + f.h, svg: r.svg + f.svg, br: [...(r.br || []), r.h, ...f.br] } : r; };
 }
+AB.wuerfelGen = wgGen; AB.wuerfelSvg = wgSvg;
 })();
