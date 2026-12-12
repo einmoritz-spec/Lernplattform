@@ -7,79 +7,779 @@
    "mode": "type",
    "items": [
     {
-     "prompt": "go (yesterday)",
-     "answer": "went",
-     "plain": "go"
+     "prompt": "arise (yesterday)",
+     "answer": "arose",
+     "plain": "arise"
     },
     {
-     "prompt": "see (last night)",
-     "answer": "saw",
-     "plain": "see"
+     "prompt": "awake (last week)",
+     "answer": "awoke",
+     "plain": "awake"
     },
     {
-     "prompt": "buy (last week)",
-     "answer": "bought",
-     "plain": "buy"
+     "prompt": "be (two days ago)",
+     "answer": [
+      "was",
+      "were"
+     ],
+     "plain": "be"
     },
     {
-     "prompt": "come (an hour ago)",
-     "answer": "came",
-     "plain": "come"
+     "prompt": "bear (last night)",
+     "answer": "bore",
+     "plain": "bear"
     },
     {
-     "prompt": "take (this morning)",
-     "answer": "took",
-     "plain": "take"
+     "prompt": "beat (in 2020)",
+     "answer": "beat",
+     "plain": "beat"
     },
     {
-     "prompt": "write (yesterday)",
-     "answer": "wrote",
-     "plain": "write"
+     "prompt": "become (last summer)",
+     "answer": "became",
+     "plain": "become"
     },
     {
-     "prompt": "eat (at noon)",
-     "answer": "ate",
-     "plain": "eat"
-    },
-    {
-     "prompt": "give (last Monday)",
-     "answer": "gave",
-     "plain": "give"
-    },
-    {
-     "prompt": "think (a moment ago)",
-     "answer": "thought",
-     "plain": "think"
-    },
-    {
-     "prompt": "find (last year)",
-     "answer": "found",
-     "plain": "find"
-    },
-    {
-     "prompt": "break (yesterday)",
-     "answer": "broke",
-     "plain": "break"
-    },
-    {
-     "prompt": "begin (an hour ago)",
+     "prompt": "begin (on Monday)",
      "answer": "began",
      "plain": "begin"
     },
     {
-     "prompt": "speak (this morning)",
-     "answer": "spoke",
-     "plain": "speak"
+     "prompt": "bend (an hour ago)",
+     "answer": "bent",
+     "plain": "bend"
     },
     {
-     "prompt": "know (back then)",
+     "prompt": "bet (last year)",
+     "answer": "bet",
+     "plain": "bet"
+    },
+    {
+     "prompt": "bind (last weekend)",
+     "answer": "bound",
+     "plain": "bind"
+    },
+    {
+     "prompt": "bite (three weeks ago)",
+     "answer": "bit",
+     "plain": "bite"
+    },
+    {
+     "prompt": "bleed (when I was five)",
+     "answer": "bled",
+     "plain": "bleed"
+    },
+    {
+     "prompt": "blow (yesterday)",
+     "answer": "blew",
+     "plain": "blow"
+    },
+    {
+     "prompt": "break (last week)",
+     "answer": "broke",
+     "plain": "break"
+    },
+    {
+     "prompt": "breed (two days ago)",
+     "answer": "bred",
+     "plain": "breed"
+    },
+    {
+     "prompt": "bring (last night)",
+     "answer": "brought",
+     "plain": "bring"
+    },
+    {
+     "prompt": "broadcast (in 2020)",
+     "answer": "broadcast",
+     "plain": "broadcast"
+    },
+    {
+     "prompt": "build (last summer)",
+     "answer": "built",
+     "plain": "build"
+    },
+    {
+     "prompt": "burn (on Monday)",
+     "answer": [
+      "burnt",
+      "burned"
+     ],
+     "plain": "burn"
+    },
+    {
+     "prompt": "burst (an hour ago)",
+     "answer": "burst",
+     "plain": "burst"
+    },
+    {
+     "prompt": "buy (last year)",
+     "answer": "bought",
+     "plain": "buy"
+    },
+    {
+     "prompt": "catch (last weekend)",
+     "answer": "caught",
+     "plain": "catch"
+    },
+    {
+     "prompt": "choose (three weeks ago)",
+     "answer": "chose",
+     "plain": "choose"
+    },
+    {
+     "prompt": "come (when I was five)",
+     "answer": "came",
+     "plain": "come"
+    },
+    {
+     "prompt": "cost (yesterday)",
+     "answer": "cost",
+     "plain": "cost"
+    },
+    {
+     "prompt": "creep (last week)",
+     "answer": "crept",
+     "plain": "creep"
+    },
+    {
+     "prompt": "cut (two days ago)",
+     "answer": "cut",
+     "plain": "cut"
+    },
+    {
+     "prompt": "deal (last night)",
+     "answer": "dealt",
+     "plain": "deal"
+    },
+    {
+     "prompt": "dig (in 2020)",
+     "answer": "dug",
+     "plain": "dig"
+    },
+    {
+     "prompt": "dive (last summer)",
+     "answer": [
+      "dived",
+      "dove"
+     ],
+     "plain": "dive"
+    },
+    {
+     "prompt": "do (on Monday)",
+     "answer": "did",
+     "plain": "do"
+    },
+    {
+     "prompt": "draw (an hour ago)",
+     "answer": "drew",
+     "plain": "draw"
+    },
+    {
+     "prompt": "dream (last year)",
+     "answer": [
+      "dreamt",
+      "dreamed"
+     ],
+     "plain": "dream"
+    },
+    {
+     "prompt": "drink (last weekend)",
+     "answer": "drank",
+     "plain": "drink"
+    },
+    {
+     "prompt": "drive (three weeks ago)",
+     "answer": "drove",
+     "plain": "drive"
+    },
+    {
+     "prompt": "eat (when I was five)",
+     "answer": "ate",
+     "plain": "eat"
+    },
+    {
+     "prompt": "fall (yesterday)",
+     "answer": "fell",
+     "plain": "fall"
+    },
+    {
+     "prompt": "feed (last week)",
+     "answer": "fed",
+     "plain": "feed"
+    },
+    {
+     "prompt": "feel (two days ago)",
+     "answer": "felt",
+     "plain": "feel"
+    },
+    {
+     "prompt": "fight (last night)",
+     "answer": "fought",
+     "plain": "fight"
+    },
+    {
+     "prompt": "find (in 2020)",
+     "answer": "found",
+     "plain": "find"
+    },
+    {
+     "prompt": "fit (last summer)",
+     "answer": [
+      "fit",
+      "fitted"
+     ],
+     "plain": "fit"
+    },
+    {
+     "prompt": "flee (on Monday)",
+     "answer": "fled",
+     "plain": "flee"
+    },
+    {
+     "prompt": "fly (an hour ago)",
+     "answer": "flew",
+     "plain": "fly"
+    },
+    {
+     "prompt": "forbid (last year)",
+     "answer": "forbade",
+     "plain": "forbid"
+    },
+    {
+     "prompt": "forecast (last weekend)",
+     "answer": "forecast",
+     "plain": "forecast"
+    },
+    {
+     "prompt": "forget (three weeks ago)",
+     "answer": "forgot",
+     "plain": "forget"
+    },
+    {
+     "prompt": "forgive (when I was five)",
+     "answer": "forgave",
+     "plain": "forgive"
+    },
+    {
+     "prompt": "freeze (yesterday)",
+     "answer": "froze",
+     "plain": "freeze"
+    },
+    {
+     "prompt": "get (last week)",
+     "answer": "got",
+     "plain": "get"
+    },
+    {
+     "prompt": "give (two days ago)",
+     "answer": "gave",
+     "plain": "give"
+    },
+    {
+     "prompt": "go (last night)",
+     "answer": "went",
+     "plain": "go"
+    },
+    {
+     "prompt": "grind (in 2020)",
+     "answer": "ground",
+     "plain": "grind"
+    },
+    {
+     "prompt": "grow (last summer)",
+     "answer": "grew",
+     "plain": "grow"
+    },
+    {
+     "prompt": "hang (on Monday)",
+     "answer": "hung",
+     "plain": "hang"
+    },
+    {
+     "prompt": "have (an hour ago)",
+     "answer": "had",
+     "plain": "have"
+    },
+    {
+     "prompt": "hear (last year)",
+     "answer": "heard",
+     "plain": "hear"
+    },
+    {
+     "prompt": "hide (last weekend)",
+     "answer": "hid",
+     "plain": "hide"
+    },
+    {
+     "prompt": "hit (three weeks ago)",
+     "answer": "hit",
+     "plain": "hit"
+    },
+    {
+     "prompt": "hold (when I was five)",
+     "answer": "held",
+     "plain": "hold"
+    },
+    {
+     "prompt": "hurt (yesterday)",
+     "answer": "hurt",
+     "plain": "hurt"
+    },
+    {
+     "prompt": "keep (last week)",
+     "answer": "kept",
+     "plain": "keep"
+    },
+    {
+     "prompt": "kneel (two days ago)",
+     "answer": [
+      "knelt",
+      "kneeled"
+     ],
+     "plain": "kneel"
+    },
+    {
+     "prompt": "know (last night)",
      "answer": "knew",
      "plain": "know"
     },
     {
-     "prompt": "run (yesterday)",
+     "prompt": "lay (in 2020)",
+     "answer": "laid",
+     "plain": "lay"
+    },
+    {
+     "prompt": "lead (last summer)",
+     "answer": "led",
+     "plain": "lead"
+    },
+    {
+     "prompt": "lean (on Monday)",
+     "answer": [
+      "leant",
+      "leaned"
+     ],
+     "plain": "lean"
+    },
+    {
+     "prompt": "leap (an hour ago)",
+     "answer": [
+      "leapt",
+      "leaped"
+     ],
+     "plain": "leap"
+    },
+    {
+     "prompt": "learn (last year)",
+     "answer": [
+      "learnt",
+      "learned"
+     ],
+     "plain": "learn"
+    },
+    {
+     "prompt": "leave (last weekend)",
+     "answer": "left",
+     "plain": "leave"
+    },
+    {
+     "prompt": "lend (three weeks ago)",
+     "answer": "lent",
+     "plain": "lend"
+    },
+    {
+     "prompt": "let (when I was five)",
+     "answer": "let",
+     "plain": "let"
+    },
+    {
+     "prompt": "lie (yesterday)",
+     "answer": "lay",
+     "plain": "lie"
+    },
+    {
+     "prompt": "light (last week)",
+     "answer": [
+      "lit",
+      "lighted"
+     ],
+     "plain": "light"
+    },
+    {
+     "prompt": "lose (two days ago)",
+     "answer": "lost",
+     "plain": "lose"
+    },
+    {
+     "prompt": "make (last night)",
+     "answer": "made",
+     "plain": "make"
+    },
+    {
+     "prompt": "mean (in 2020)",
+     "answer": "meant",
+     "plain": "mean"
+    },
+    {
+     "prompt": "meet (last summer)",
+     "answer": "met",
+     "plain": "meet"
+    },
+    {
+     "prompt": "mistake (on Monday)",
+     "answer": "mistook",
+     "plain": "mistake"
+    },
+    {
+     "prompt": "overcome (an hour ago)",
+     "answer": "overcame",
+     "plain": "overcome"
+    },
+    {
+     "prompt": "pay (last year)",
+     "answer": "paid",
+     "plain": "pay"
+    },
+    {
+     "prompt": "put (last weekend)",
+     "answer": "put",
+     "plain": "put"
+    },
+    {
+     "prompt": "quit (three weeks ago)",
+     "answer": "quit",
+     "plain": "quit"
+    },
+    {
+     "prompt": "read (when I was five)",
+     "answer": "read",
+     "plain": "read"
+    },
+    {
+     "prompt": "ride (yesterday)",
+     "answer": "rode",
+     "plain": "ride"
+    },
+    {
+     "prompt": "ring (last week)",
+     "answer": "rang",
+     "plain": "ring"
+    },
+    {
+     "prompt": "rise (two days ago)",
+     "answer": "rose",
+     "plain": "rise"
+    },
+    {
+     "prompt": "run (last night)",
      "answer": "ran",
      "plain": "run"
+    },
+    {
+     "prompt": "say (in 2020)",
+     "answer": "said",
+     "plain": "say"
+    },
+    {
+     "prompt": "see (last summer)",
+     "answer": "saw",
+     "plain": "see"
+    },
+    {
+     "prompt": "seek (on Monday)",
+     "answer": "sought",
+     "plain": "seek"
+    },
+    {
+     "prompt": "sell (an hour ago)",
+     "answer": "sold",
+     "plain": "sell"
+    },
+    {
+     "prompt": "send (last year)",
+     "answer": "sent",
+     "plain": "send"
+    },
+    {
+     "prompt": "set (last weekend)",
+     "answer": "set",
+     "plain": "set"
+    },
+    {
+     "prompt": "sew (three weeks ago)",
+     "answer": "sewed",
+     "plain": "sew"
+    },
+    {
+     "prompt": "shake (when I was five)",
+     "answer": "shook",
+     "plain": "shake"
+    },
+    {
+     "prompt": "shed (yesterday)",
+     "answer": "shed",
+     "plain": "shed"
+    },
+    {
+     "prompt": "shine (last week)",
+     "answer": "shone",
+     "plain": "shine"
+    },
+    {
+     "prompt": "shoot (two days ago)",
+     "answer": "shot",
+     "plain": "shoot"
+    },
+    {
+     "prompt": "show (last night)",
+     "answer": "showed",
+     "plain": "show"
+    },
+    {
+     "prompt": "shrink (in 2020)",
+     "answer": "shrank",
+     "plain": "shrink"
+    },
+    {
+     "prompt": "shut (last summer)",
+     "answer": "shut",
+     "plain": "shut"
+    },
+    {
+     "prompt": "sing (on Monday)",
+     "answer": "sang",
+     "plain": "sing"
+    },
+    {
+     "prompt": "sink (an hour ago)",
+     "answer": "sank",
+     "plain": "sink"
+    },
+    {
+     "prompt": "sit (last year)",
+     "answer": "sat",
+     "plain": "sit"
+    },
+    {
+     "prompt": "sleep (last weekend)",
+     "answer": "slept",
+     "plain": "sleep"
+    },
+    {
+     "prompt": "slide (three weeks ago)",
+     "answer": "slid",
+     "plain": "slide"
+    },
+    {
+     "prompt": "smell (when I was five)",
+     "answer": [
+      "smelt",
+      "smelled"
+     ],
+     "plain": "smell"
+    },
+    {
+     "prompt": "sow (yesterday)",
+     "answer": "sowed",
+     "plain": "sow"
+    },
+    {
+     "prompt": "speak (last week)",
+     "answer": "spoke",
+     "plain": "speak"
+    },
+    {
+     "prompt": "speed (two days ago)",
+     "answer": [
+      "sped",
+      "speeded"
+     ],
+     "plain": "speed"
+    },
+    {
+     "prompt": "spell (last night)",
+     "answer": [
+      "spelt",
+      "spelled"
+     ],
+     "plain": "spell"
+    },
+    {
+     "prompt": "spend (in 2020)",
+     "answer": "spent",
+     "plain": "spend"
+    },
+    {
+     "prompt": "spill (last summer)",
+     "answer": [
+      "spilt",
+      "spilled"
+     ],
+     "plain": "spill"
+    },
+    {
+     "prompt": "spin (on Monday)",
+     "answer": "spun",
+     "plain": "spin"
+    },
+    {
+     "prompt": "spit (an hour ago)",
+     "answer": "spat",
+     "plain": "spit"
+    },
+    {
+     "prompt": "split (last year)",
+     "answer": "split",
+     "plain": "split"
+    },
+    {
+     "prompt": "spread (last weekend)",
+     "answer": "spread",
+     "plain": "spread"
+    },
+    {
+     "prompt": "spring (three weeks ago)",
+     "answer": "sprang",
+     "plain": "spring"
+    },
+    {
+     "prompt": "stand (when I was five)",
+     "answer": "stood",
+     "plain": "stand"
+    },
+    {
+     "prompt": "steal (yesterday)",
+     "answer": "stole",
+     "plain": "steal"
+    },
+    {
+     "prompt": "stick (last week)",
+     "answer": "stuck",
+     "plain": "stick"
+    },
+    {
+     "prompt": "sting (two days ago)",
+     "answer": "stung",
+     "plain": "sting"
+    },
+    {
+     "prompt": "stink (last night)",
+     "answer": [
+      "stank",
+      "stunk"
+     ],
+     "plain": "stink"
+    },
+    {
+     "prompt": "strike (in 2020)",
+     "answer": "struck",
+     "plain": "strike"
+    },
+    {
+     "prompt": "swear (last summer)",
+     "answer": "swore",
+     "plain": "swear"
+    },
+    {
+     "prompt": "sweep (on Monday)",
+     "answer": "swept",
+     "plain": "sweep"
+    },
+    {
+     "prompt": "swell (an hour ago)",
+     "answer": "swelled",
+     "plain": "swell"
+    },
+    {
+     "prompt": "swim (last year)",
+     "answer": "swam",
+     "plain": "swim"
+    },
+    {
+     "prompt": "swing (last weekend)",
+     "answer": "swung",
+     "plain": "swing"
+    },
+    {
+     "prompt": "take (three weeks ago)",
+     "answer": "took",
+     "plain": "take"
+    },
+    {
+     "prompt": "teach (when I was five)",
+     "answer": "taught",
+     "plain": "teach"
+    },
+    {
+     "prompt": "tear (yesterday)",
+     "answer": "tore",
+     "plain": "tear"
+    },
+    {
+     "prompt": "tell (last week)",
+     "answer": "told",
+     "plain": "tell"
+    },
+    {
+     "prompt": "think (two days ago)",
+     "answer": "thought",
+     "plain": "think"
+    },
+    {
+     "prompt": "throw (last night)",
+     "answer": "threw",
+     "plain": "throw"
+    },
+    {
+     "prompt": "understand (in 2020)",
+     "answer": "understood",
+     "plain": "understand"
+    },
+    {
+     "prompt": "upset (last summer)",
+     "answer": "upset",
+     "plain": "upset"
+    },
+    {
+     "prompt": "wake (on Monday)",
+     "answer": "woke",
+     "plain": "wake"
+    },
+    {
+     "prompt": "wear (an hour ago)",
+     "answer": "wore",
+     "plain": "wear"
+    },
+    {
+     "prompt": "weave (last year)",
+     "answer": "wove",
+     "plain": "weave"
+    },
+    {
+     "prompt": "weep (last weekend)",
+     "answer": "wept",
+     "plain": "weep"
+    },
+    {
+     "prompt": "win (three weeks ago)",
+     "answer": "won",
+     "plain": "win"
+    },
+    {
+     "prompt": "wind (when I was five)",
+     "answer": "wound",
+     "plain": "wind"
+    },
+    {
+     "prompt": "withdraw (yesterday)",
+     "answer": "withdrew",
+     "plain": "withdraw"
+    },
+    {
+     "prompt": "write (last week)",
+     "answer": "wrote",
+     "plain": "write"
     }
    ]
   },
