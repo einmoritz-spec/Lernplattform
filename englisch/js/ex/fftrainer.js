@@ -1,7 +1,7 @@
 // False-Friends-Trainer: endlos neue Aufgaben aus der False-Friends-Liste
 // {source: "wortschatz/false-friends/liste.json"}
 // Aufgabenarten: Bedeutung wählen, Lückensatz, Übersetzen (tippen), Stimmt das?, Scheinanglizismen
-import { esc, words, tts, toast } from '../util.js';
+import { esc, words, tts, toast, fitLine } from '../util.js';
 import { store } from '../store.js';
 import { load } from '../data.js';
 import { same } from '../check.js';
@@ -94,7 +94,7 @@ export function fftrainer(set, ctx){
     else html = `<p class="ff-prompt">${t.prompt}</p>`;
     if(t.options) html += `<div class="ff-opts${t.kind === 'stimmt' ? ' two' : ''}">${t.options.map((o, i) => `<button type="button" class="ff-opt${st.answered ? (i === t.correct ? ' ok' : i === st.chosen ? ' bad' : '') : ''}" data-opt="${i}"${st.answered ? ' disabled' : ''}>${esc(o)}</button>`).join('')}</div>`;
     else html += `<input class="field ff-input${st.answered ? (same(st.value, t.answers) ? ' ok' : ' bad') : ''}" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(st.value)}"${st.answered ? ' readonly' : ''} placeholder="auf Englisch">`;
-    $('.ff-task').innerHTML = html;
+    $('.ff-task').innerHTML = html; fitLine($('.ff-task .ff-prompt'), 16);
     $('[data-go]').hidden = !!t.options && !st.answered;
     $('[data-go]').textContent = st.answered ? 'Weiter' : 'Prüfen';
     $('[data-skip]').hidden = st.answered;

@@ -1,6 +1,6 @@
 // Vokabeltest mit Eintippen – Deutsch → Englisch oder Englisch → Deutsch
 // words: [{en, de}] · opts: {id, title, leitner, src, anchor}
-import { esc, icon, shuffle, tts } from '../util.js';
+import { esc, icon, shuffle, tts, fitLine } from '../util.js';
 import { store } from '../store.js';
 import { same } from '../check.js';
 import { makeCard } from './card.js';
@@ -34,6 +34,7 @@ export function vocabTest(words, opts = {}){
     cur = queue[0]; answered = false;
     const q = dirEn ? cur.w.de : cur.w.en;
     card.body.querySelector('.vt-q').innerHTML = `${esc(q)}${dirEn ? '' : ` <button class="icon-btn plain" data-say title="Vorlesen">${icon('speaker')}</button>`}`;
+    fitLine(card.body.querySelector('.vt-q'), 18);
     const inp = card.body.querySelector('.vt-in');
     inp.value = ''; inp.className = 'blank vt-in'; inp.readOnly = false; inp.placeholder = dirEn ? 'auf Englisch' : 'auf Deutsch';
     inp.focus({ preventScroll: true });

@@ -134,3 +134,15 @@ function next(){
   speechSynthesis.speak(u);
 }
 if(tts.ok){ speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => {}; }
+
+// Schrift verkleinern, bis der Text in eine Zeile passt (min = kleinste Schriftgröße in px).
+// cut: statt umzubrechen wird das Element .q darin mit „…“ gekürzt; sonst bei Nichtpassen normale Größe und Umbruch.
+export function fitLine(el, min, cut){
+  if(!el) return;
+  el.style.fontSize = ''; el.style.whiteSpace = 'nowrap'; el.style.flexWrap = 'nowrap';
+  const base = parseFloat(getComputedStyle(el).fontSize);
+  const m = (cut && el.querySelector('.q')) || el, over = () => m.scrollWidth > m.clientWidth + 1;
+  let fs = base;
+  while(over() && fs > min){ fs -= 1; el.style.fontSize = fs + 'px'; }
+  if(over() && !cut){ el.style.fontSize = ''; el.style.whiteSpace = ''; el.style.flexWrap = ''; }
+}

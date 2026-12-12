@@ -7,7 +7,7 @@
 // Aufgabe: { type: 'blanks', sentence, blanks } | { type: 'mc', question, options, correct }
 //        | { type: 'type', question, answers } | { type: 'order', tokens, answer, end }
 //        + badge, info, word?: {en, de}, key (für „nicht gleich wiederholen“)
-import { esc, words, toast } from '../util.js';
+import { esc, words, toast, fitLine } from '../util.js';
 import { store } from '../store.js';
 import { same, splitBlanks } from '../check.js';
 import { note } from '../mistakes.js';
@@ -96,7 +96,7 @@ export function trainer(def){
         html = `${t.lead ? `<p class="ff-lead">${esc(t.lead)}</p>` : ''}<div class="ord-line${A ? (isRight() ? ' ok' : ' bad') : ''}">${st.built.map((i, n) => `<button type="button" class="ord-tok" data-back="${n}"${A ? ' disabled' : ''}>${esc(t.tokens[i])}</button>`).join('') || '<span class="ord-ph">Tippe die Wörter in der richtigen Reihenfolge an</span>'}<span class="ord-end">${esc(t.end || '')}</span></div>
           <div class="ord-pool">${t.tokens.map((w, i) => `<button type="button" class="ord-tok${used.has(i) ? ' used' : ''}" data-tok="${i}"${used.has(i) || A ? ' disabled' : ''}>${esc(w)}</button>`).join('')}</div>`;
       }
-      $('.ff-task').innerHTML = html;
+      $('.ff-task').innerHTML = html; fitLine($('.ff-task .ff-prompt'), 16);
       $('[data-go]').hidden = t.type === 'mc' && !A;
       $('[data-go]').textContent = A ? 'Weiter' : 'Prüfen';
       $('[data-skip]').hidden = A;
