@@ -23,8 +23,8 @@ function makeTask(data, f, recent){
   for(let tries = 0; tries < 40; tries++){
     const kind = pick(f.kinds.filter(k => k !== 'schein' || spool.length));
     if(kind === 'schein'){
-      const w = pick(spool), others = shuffle(data.schein.filter(x => x !== w)).slice(0, 2).map(x => x.en[0]);
-      const opts = shuffle([w.en[0], w.de.toLowerCase(), ...others]);
+      // Ablenker: die deutsche „englische“ Form und naheliegende, aber falsche Wörter (aus der Liste, nicht zufällig)
+      const w = pick(spool), opts = shuffle([w.en[0], ...(w.opts || [w.de.toLowerCase()])].slice(0, 4));
       const t = { kind, key: 'schein:' + w.de, prompt: `Wie sagt man <b>„${esc(w.de)}“</b> auf Englisch?`, options: opts, correct: opts.indexOf(w.en[0]), word: { en: w.en[0], de: w.de },
         info: `<b>${esc(w.de)}</b> ist ein Scheinanglizismus – richtig: <b>${w.en.map(esc).join(', ')}</b>`, ex: w.ex };
       if(!recent.includes(t.key)) return t; continue;
@@ -36,11 +36,14 @@ function makeTask(data, f, recent){
     const info = `<b>${esc(w.en)}</b> = ${esc(w.de)} · <span class="ff-no">nicht ${esc(w.fake)}</span> (das heißt <i>${esc(w.fakeEn)}</i>)`;
     const word = { en: w.en, de: first(w.de) };
     if(kind === 'bedeutung'){
-      const opts = shuffle([first(w.de), w.fake, ...others(2).map(x => first(x.de))]);
+      // Ablenker: die Falle (deutsches Wort, das ähnlich aussieht) und nahe Bedeutungen – keine zufälligen Wörter
+      const trap = w.fake.replace(/\s*\(.*\)$/, ''), dist = w.deOpts || [];
+      const opts = shuffle([first(w.de), ...dist, ...(dist.some(x => x.toLowerCase().startsWith(trap.toLowerCase())) ? [] : [trap])].slice(0, 4));
       return { kind, key, prompt: `Was bedeutet <b>„${esc(w.en)}“</b>?`, options: opts, correct: opts.indexOf(first(w.de)), word, info, ex: w.ex };
     }
     if(kind === 'satz'){
-      const right = bracket(w.ex), opts = shuffle([right, ...others(3).map(x => bracket(x.ex))]);
+      // Ablenker passen in den Satz (gleiche Wortart/Form) und enthalten die False-Friend-Falle
+      const right = bracket(w.ex), opts = shuffle([right, ...(w.opts || others(3).map(x => bracket(x.ex)))]);
       if(new Set(opts.map(o => o.toLowerCase())).size < 4) continue;
       return { kind, key, sentence: w.ex.replace(/\[[^\]]+\]/, '___'), hint: first(w.de), options: opts, correct: opts.indexOf(right), word, info, ex: w.ex };
     }
