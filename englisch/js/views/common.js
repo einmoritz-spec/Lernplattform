@@ -1,5 +1,5 @@
 // Gemeinsame Bausteine der Seiten
-import { el, esc, icon, gradeLabel } from '../util.js';
+import { el, esc, icon } from '../util.js';
 import { areaById, href, entries } from '../data.js';
 import { store } from '../store.js';
 import { renderSidebar } from '../shell.js';
@@ -13,7 +13,7 @@ export function levelSwitch(available, current, linkFor){
   return `<nav class="levels">${LEVELS.filter(([k]) => available.includes(k)).map(([k, label]) =>
     `<a class="level ${k} ${k === current ? 'active' : ''}" href="${linkFor(k)}">${label}</a>`).join('')}</nav>`;
 }
-export const metaLine = (e, extra) => [gradeLabel(e.grade) && `ab ${gradeLabel(e.grade)}`, e.areaTitle, extra].filter(Boolean).map(esc).join(' · ');
+export const metaLine = (e, extra) => extra ? esc(extra) : '';
 
 // Seitenleiste eines Unterbereichs
 // Seitenleiste nur für die aktuelle Aufgabe: Titel + ihre Abschnitte. Ohne Abschnitte keine Seitenleiste.
@@ -76,7 +76,9 @@ export function collapseRounds(cards, ids, names){
   const rtNav = group.querySelector('.rt-tabs');
   rtNav.addEventListener('click', e => {
     if(e.target.closest('.fold-btn')){ rtNav.classList.toggle('open'); return; }
-    const t = e.target.closest('.rt'); if(t){ show(+t.dataset.r); rtNav.classList.remove('open'); }
+    const t = e.target.closest('.rt'); if(!t) return;
+    if(t.classList.contains('on') && !rtNav.classList.contains('open')){ rtNav.classList.add('open'); return; }
+    show(+t.dataset.r); rtNav.classList.remove('open');
   });
   // Sprung von außen (Seitenleiste, Links mit Anker)
   cards.forEach((c, k) => c.addEventListener('showround', () => show(k)));
