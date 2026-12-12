@@ -319,3 +319,196 @@ def schule(x, y, s=1):
     o += C_(-8, -46, 3, "#ffc93c", None) + C_(8, -46, 3, "#ffc93c", None)
     o += R(-50, -120, 100, 22, "#ffffff", 6, INK, 2 / s) + T("SCHULE", 0, -103, 17, INK)
     return G(o, x, y, s)
+
+
+# ------------------------------------------------------------------ weitere Tiere
+def igel(x, y, s=1, flip=False):
+    """Igel nach rechts, Bauchlinie bei y."""
+    pts = []
+    n = 26
+    for i in range(n + 1):
+        a = math.radians(180 + i * (124 / n))
+        r = 50 if i % 2 else 36
+        pts.append((-6 + r * math.cos(a) * 1.08, 2 + r * math.sin(a) * .95))
+    d = "M-50 2 " + " ".join(f"L{px:.1f} {py:.1f}" for px, py in pts) + " L30 -6 L34 2Z"
+    o = P(d, "#6b4a33", INK, W / s)
+    for i in range(1, n, 2):
+        a = math.radians(180 + i * (124 / n))
+        o += L(-6 + 22 * math.cos(a), 2 + 20 * math.sin(a), -6 + 40 * math.cos(a), 2 + 38 * math.sin(a), "#9a7354", 2 / s)
+    o += P("M22 -30 C40 -28 54 -14 62 -6 C64 -2 62 2 56 2 L18 2 C10 -10 12 -26 22 -30Z", "#e9c9a0", INK, W / s)
+    o += C_(62, -4, 4.2, INK, None) + C_(40, -16, 3.2, INK, None) + C_(41, -17, 1, "#fff", None)
+    o += E(32, -6, 5, 3, "#f2a7a0", None, extra=' opacity=".7"')
+    o += L(-30, 2, -32, 9, INK, 4.5 / s) + L(-8, 2, -8, 9, INK, 4.5 / s) + L(16, 2, 18, 9, INK, 4.5 / s)
+    return f'<g transform="translate({x} {y}) scale({-s if flip else s} {s})">{o}</g>'
+
+
+def fisch(x, y, s=1, f="#f08a3c", flip=False):
+    o = P("M-34 0 L-50 -14 L-48 0 L-50 14Z", f, INK, W / s)
+    o += P("M-36 0 C-24 -22 14 -24 30 -4 C32 0 32 2 30 4 C14 24 -24 22 -36 0Z", f, INK, W / s)
+    o += P("M-6 -16 Q2 -28 12 -18", "#ffd45c", INK, 2 / s) + P("M-14 -12 Q-8 0 -14 12 M-2 -14 Q4 0 -2 14", "none", INK, 1.4 / s, ' stroke-opacity=".4"')
+    o += C_(18, -5, 3.4, INK, None) + C_(19, -6, 1.1, "#fff", None)
+    return f'<g transform="translate({x} {y}) scale({-s if flip else s} {s})">{o}</g>'
+
+
+def frosch(x, y, s=1):
+    o = E(-26, -2, 16, 7, "#3f9a4a", INK, W / s) + E(26, -2, 16, 7, "#3f9a4a", INK, W / s)
+    o += P("M-30 0 C-34 -30 -16 -40 0 -40 C16 -40 34 -30 30 0Z", "#5fbf5a", INK, W / s)
+    o += E(0, -10, 16, 10, "#c9eab0", None)
+    for sg in (-1, 1):
+        o += C_(sg * 14, -40, 10, "#5fbf5a", INK, W / s) + C_(sg * 14, -40, 5.5, "#fff", None) + C_(sg * 14 + 1, -40, 3.2, INK, None)
+    o += P("M-12 -26 Q0 -18 12 -26", "none", INK, 2.2 / s)
+    return G(o, x, y, s)
+
+
+def ente(x, y, s=1, f="#b9b2a5", kopf="#2f7d4f"):
+    """schwimmende Stockente (Erpel) nach rechts, Wasserlinie y."""
+    import vogelkit as VK
+    body = VK.ell(0, -14, 40, 17)
+    neck = VK.ell(24, -30, 9, 16)
+    head = VK.circ(30, -48, 13)
+    tail = VK.path("M-36 -18 L-50 -30 L-34 -6Z")
+    o = P("M40 -50 L58 -46 C60 -42 56 -38 42 -42Z", "#ffc93c", INK, 2.2 / s)
+    o += VK.silhouette([(tail, "#3a3a40"), (body, f), (neck, kopf), (head, kopf)], 2.5 / s)
+    o += clip(body + neck, E(30, -10, 16, 14, "#7a4a32", None) + R(14, -34, 22, 4, "#ffffff", 2, None))
+    o += P("M-26 -16 C-12 -28 10 -26 18 -16 C6 -8 -14 -8 -26 -16Z", "#8f877a", INK, 2 / s) + P("M-8 -18 L6 -17", "none", "#3f6fd8", 3.4 / s)
+    o += C_(34, -52, 2.6, INK, None) + C_(35, -53, .9, "#fff", None)
+    o += P("M-46 0 Q0 6 46 0", "none", "#5aa3d8", 2.4 / s)
+    return G(o, x, y, s)
+
+
+def pilz(x, y, s=1, f="#e2513b"):
+    o = P("M-8 0 Q-10 -16 -6 -24 L6 -24 Q10 -16 8 0Z", "#f6ecd8", INK, W / s)
+    o += P("M-26 -22 C-24 -44 24 -44 26 -22 Q0 -16 -26 -22Z", f, INK, W / s)
+    o += C_(-10, -32, 3.5, "#fff", None) + C_(6, -36, 3, "#fff", None) + C_(14, -27, 2.6, "#fff", None)
+    return G(o, x, y, s)
+
+
+def eichhoernchen(x, y, s=1):
+    o = P("M-14 -6 C-50 -10 -56 -50 -40 -70 C-30 -82 -10 -78 -14 -62 C-26 -60 -34 -44 -22 -30 Z", "#c8682e", INK, W / s)
+    o += P("M-16 0 C-22 -20 -16 -40 0 -44 C14 -46 20 -30 16 -10 C14 0 -6 4 -16 0Z", "#d9783a", INK, W / s)
+    o += E(4, -18, 7, 12, "#f3dcc0", None)
+    o += C_(8, -52, 13, "#d9783a", INK, W / s) + P("M0 -62 L-2 -74 L8 -64Z", "#d9783a", INK, 2 / s)
+    o += C_(13, -54, 2.4, INK, None) + C_(20, -49, 1.8, INK, None)
+    o += E(8, -2, 8, 4, "#c8682e", INK, 2 / s) + C_(16, -26, 5, "#9a5a2a", INK, 2 / s)
+    return G(o, x, y, s)
+
+
+# ------------------------------------------------------------------ weitere Pflanzen
+def schilf(x, y, s=1, h=110):
+    o = P(f"M0 0 Q-4 {-h/2} 2 {-h}", "none", "#4f8f3a", 3.2 / s) + R(-4, -h - 24, 9, 30, "#8a5a3b", 4.5, INK, 2 / s)
+    o += P(f"M0 -10 Q14 {-h*.4} 18 {-h*.7}", "none", "#5fa84a", 3 / s)
+    return G(o, x, y, s)
+
+
+def seerose(x, y, s=1):
+    o = P("M-30 0 A30 12 0 1 1 0 12 L0 0Z", "#43a868", INK, 2 / s)
+    bl = ""
+    for a in (-60, -30, 0, 30, 60):
+        bl += G(P("M0 0 Q-7 -10 0 -20 Q7 -10 0 0Z", "#ffffff", INK, 1.8 / s), 0, -2, 1, a)
+    return G(o + bl + C_(0, -4, 4, "#ffd45c", INK, 1.4 / s), x, y, s)
+
+
+def schneegloeckchen(x, y, s=1):
+    o = P("M0 0 Q2 -36 -2 -56 Q8 -60 14 -52", "none", "#2f8a4f", 3 / s)
+    o += P("M-6 0 Q-16 -24 -10 -40 Q-2 -24 0 0Z", "#43a868", INK, 1.8 / s) + P("M4 0 Q14 -26 8 -42 Q2 -24 0 0Z", "#43a868", INK, 1.8 / s)
+    o += P("M14 -52 Q6 -46 8 -30 Q14 -34 14 -52 Q22 -34 20 -30 Q24 -46 14 -52Z", "#ffffff", INK, 2 / s)
+    o += P("M11 -32 Q14 -36 17 -32", "none", "#43a868", 2 / s)
+    return G(o, x, y, s)
+
+
+def krokus(x, y, s=1, f="#8b5cf6"):
+    o = P("M0 0 L0 -36", "none", "#2f8a4f", 3.4 / s)
+    o += P("M-4 0 Q-12 -20 -8 -40 M4 0 Q12 -20 8 -40", "none", "#43a868", 3 / s)
+    o += P("M0 -32 C-16 -36 -14 -62 -6 -66 L0 -58 L6 -66 C14 -62 16 -36 0 -32Z", f, INK, 2.2 / s)
+    o += P("M0 -58 L0 -40", "none", "#ffd45c", 2 / s)
+    return G(o, x, y, s)
+
+
+def aehre(x, y, s=1, h=120):
+    o = P(f"M0 0 Q-2 {-h/2} 0 {-h}", "none", "#d9a21b", 3 / s)
+    o += P(f"M0 -20 Q12 -40 22 -44", "none", "#c9b04a", 2.4 / s)
+    for i in range(7):
+        yy = -h + 4 + i * 10
+        for sg in (-1, 1):
+            o += E(sg * 6, yy, 5.5, 9, "#f2c14e", INK, 1.6 / s, sg * 20)
+        o += P(f"M{-6} {yy - 8} L{-14} {yy - 24} M6 {yy - 8} L14 {yy - 24}", "none", "#c9a23a", 1.2 / s)
+    o += E(0, -h - 4, 5, 9, "#f2c14e", INK, 1.6 / s)
+    return G(o, x, y, s)
+
+
+def kartoffel(x, y, s=1):
+    o = P("M-30 0 C-34 -20 -10 -30 12 -26 C32 -22 36 -4 26 6 C14 16 -26 14 -30 0Z", "#d9a86a", INK, W / s)
+    for px, py in [(-12, -10), (6, -14), (14, 0), (-4, 4)]:
+        o += C_(px, py, 1.8, "#8a5a3b", None)
+    return G(o, x, y, s)
+
+
+def keimling(x, y, s=1):
+    o = E(0, 12, 14, 10, "#d9a86a", INK, 2 / s)
+    o += P("M-4 16 Q-14 26 -20 30 M2 20 Q4 30 0 38 M6 16 Q16 24 20 28", "none", "#a27a4a", 2 / s)
+    o += P("M0 4 Q-2 -24 0 -46", "none", "#2f8a4f", 3.2 / s)
+    o += P("M0 -44 Q-30 -56 -34 -38 Q-16 -30 0 -44Z", "#5fbf5a", INK, 2 / s) + P("M0 -44 Q30 -60 36 -42 Q16 -32 0 -44Z", "#5fbf5a", INK, 2 / s)
+    return G(o, x, y, s)
+
+
+# ------------------------------------------------------------------ Wetter & Technik
+def regen(x, y, s=1, n=5):
+    o = "".join(P(f"M{i*16 - n*8} {(i%2)*10} q-3 8 0 12 q3 -4 0 -12Z", "#4a90e2", INK, 1.6 / s) for i in range(n))
+    return G(o, x, y, s)
+
+
+def thermometer(x, y, s=1, stand=.6):
+    o = R(-8, -90, 16, 84, "#ffffff", 8, INK, W / s) + C_(0, 0, 13, "#e2513b", INK, W / s)
+    o += R(-3.5, -90 + 84 * (1 - stand), 7, 84 * stand, "#e2513b", 3, None)
+    for i in range(6):
+        o += L(8, -80 + i * 12, 14, -80 + i * 12, INK, 1.6 / s)
+    return G(o, x, y, s)
+
+
+def windrad(x, y, s=1, h=150, rot=10):
+    o = P(f"M-5 0 L-2 {-h} L2 {-h} L5 0Z", "#ffffff", INK, W / s)
+    fl = ""
+    for a in (0, 120, 240):
+        fl += G(P("M0 0 C4 -10 6 -40 2 -70 C-2 -70 -4 -40 -6 -10Z", "#ffffff", INK, 2 / s), 0, 0, 1, a + rot)
+    o += G(fl + C_(0, 0, 6, "#c9c3b8", INK, 2 / s), 0, -h)
+    return G(o, x, y, s)
+
+
+# ------------------------------------------------------------------ Menschen
+HAUT = ["#f6d2b0", "#e8b48a", "#c68c5a", "#8d5a3b"]
+HAAR = ["#4a3020", "#2b211c", "#c9822e", "#e8c26a", "#7a3a1e"]
+
+
+def kind(x, y, h=1.0, haut=HAUT[0], haar=HAAR[0], shirt="#2d6cdf", hose="#2b3d66", frisur="kurz", arm="unten", blick=1):
+    """Kind von vorn, Füße bei (x,y). Standardgröße ca. 120 hoch."""
+    o = ""
+    # Beine & Schuhe
+    o += R(-13, -44, 11, 42, hose, 3, INK, 2.2 / h) + R(2, -44, 11, 42, hose, 3, INK, 2.2 / h)
+    o += P("M-16 0 Q-16 -8 -8 -8 L-2 -8 L-2 0Z", "#3a3a40", INK, 2 / h) + P("M16 0 Q16 -8 8 -8 L2 -8 L2 0Z", "#3a3a40", INK, 2 / h)
+    # Arme
+    if arm == "oben":
+        o += P("M-17 -72 Q-30 -90 -30 -110", "none", INK, 10 / h) + P("M-17 -72 Q-30 -90 -30 -110", "none", shirt, 6 / h) + C_(-30, -112, 5.5, haut, INK, 2 / h)
+        o += P("M17 -72 Q28 -60 30 -46", "none", INK, 10 / h) + P("M17 -72 Q28 -60 30 -46", "none", shirt, 6 / h) + C_(30, -44, 5.5, haut, INK, 2 / h)
+    else:
+        for sg in (-1, 1):
+            o += P(f"M{sg*17} -72 Q{sg*26} -60 {sg*26} -46", "none", INK, 10 / h) + P(f"M{sg*17} -72 Q{sg*26} -60 {sg*26} -46", "none", shirt, 6 / h)
+            o += C_(sg * 26, -44, 5.5, haut, INK, 2 / h)
+    # Körper
+    o += P("M-18 -40 L-19 -70 Q-18 -80 -8 -80 L8 -80 Q18 -80 19 -70 L18 -40Z", shirt, INK, 2.4 / h)
+    o += R(-7, -84, 14, 8, haut, 2, INK, 2 / h)
+    # Kopf
+    if frisur == "lang":
+        o += P("M-24 -100 C-28 -130 28 -130 24 -100 L26 -74 Q20 -70 16 -78 L-16 -78 Q-20 -70 -26 -74Z", haar, INK, 2.2 / h)
+    o += C_(0, -104, 22, haut, INK, 2.4 / h)
+    if frisur in ("kurz", "lang"):
+        o += P("M-22 -104 C-24 -130 24 -130 22 -104 C14 -112 2 -116 -6 -114 C-12 -112 -18 -110 -22 -104Z", haar, INK, 2.2 / h)
+    elif frisur == "zopf":
+        o += P("M-22 -104 C-24 -130 24 -130 22 -104 C10 -116 -10 -116 -22 -104Z", haar, INK, 2.2 / h)
+        o += C_(-26, -116, 8, haar, INK, 2 / h) + C_(26, -116, 8, haar, INK, 2 / h)
+    elif frisur == "locken":
+        for cx, cy in [(-18, -112), (-8, -122), (6, -124), (18, -114), (0, -118)]:
+            o += C_(cx, cy, 9, haar, INK, 2 / h)
+    o += C_(-7 + blick, -103, 2.6, INK, None) + C_(7 + blick, -103, 2.6, INK, None)
+    o += E(-13, -96, 4, 2.5, "#f2a7a0", None, extra=' opacity=".6"') + E(13, -96, 4, 2.5, "#f2a7a0", None, extra=' opacity=".6"')
+    o += P(f"M-6 -95 Q{blick} -89 6 -95", "none", INK, 2 / h)
+    return G(o, x, y, h)
