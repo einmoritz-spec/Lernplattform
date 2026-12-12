@@ -1,0 +1,704 @@
+{
+ "title": "Tagesimpuls: jeden Tag ein paar Sätze",
+ "intro": "Jeden Tag eine neue Frage. Schreib drei bis fünf Sätze – regelmäßig schreiben macht dich am schnellsten sicherer.",
+ "daily": true,
+ "itemTitle": "Heute",
+ "help": [
+  "begruenden",
+  "verbinden",
+  "wortfeld-gut",
+  "meinung"
+ ],
+ "items": [
+  {
+   "prompt": "What did you have for breakfast today? Describe it.",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Describe your way to school.",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What is the best thing that happened to you this week?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Would you rather live in a big city or in the countryside? Why?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What is your favourite season? Why?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Describe your bedroom.",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "If you had a superpower, what would it be?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What is your favourite film or series? What is it about?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Describe a perfect Sunday.",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What do you like about your best friend?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What was your best birthday ever?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Which animal would you like to be for one day? Why?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What makes you laugh?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Describe your favourite food and how it tastes.",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What would you buy with 100 euros?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What do you want to learn this year?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Describe a teacher you like. Why do you like him or her?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What do you do when it rains?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Which place would you like to visit? Why?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What did you do yesterday after school?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What is your favourite song? How does it make you feel?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Describe your family.",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What would you do on a day without phones and internet?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What are you good at?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What is the most beautiful place you know?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Which rule at school would you change? Why?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "Describe your favourite toy when you were little.",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What is your favourite sport to play or watch?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What would you take to a desert island? Name three things and explain.",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  },
+  {
+   "prompt": "What does a good friend do?",
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    },
+    {
+     "t": "Ein Verbindungswort (because, but, so …)",
+     "any": [
+      "because",
+      "but",
+      "so",
+      "when",
+      "that's why"
+     ]
+    }
+   ]
+  }
+ ]
+}

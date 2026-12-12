@@ -1,0 +1,229 @@
+{
+ "title": "Satz-Upgrade: aus einfach wird gut",
+ "intro": "Jeder Satz ist richtig, aber langweilig. Schreib ihn besser: mit Detail (wo? wann? mit wem?), Begründung und einem genaueren Wort.",
+ "itemTitle": "Upgrade",
+ "help": [
+  "begruenden",
+  "wortfeld-gut",
+  "zeit"
+ ],
+ "items": [
+  {
+   "given": "The film was good.",
+   "checks": [
+    {
+     "t": "Länger als der Ausgangssatz",
+     "min": 9
+    },
+    {
+     "t": "Genaueres Wort statt good",
+     "none": [
+      "good"
+     ]
+    },
+    {
+     "t": "Begründung oder Detail",
+     "any": [
+      "because",
+      "so",
+      "when",
+      "with",
+      "about",
+      "and"
+     ]
+    }
+   ],
+   "samples": [
+    "The film was really exciting because the story was full of surprises.",
+    "Last night I watched a fantastic film about a girl who could talk to animals."
+   ]
+  },
+  {
+   "given": "I like pizza.",
+   "checks": [
+    {
+     "t": "Mindestens 10 Wörter",
+     "min": 10
+    },
+    {
+     "t": "Ein Detail oder Grund",
+     "any": [
+      "because",
+      "with",
+      "especially",
+      "on",
+      "every",
+      "when"
+     ]
+    }
+   ],
+   "samples": [
+    "I absolutely love pizza, especially with mushrooms and lots of cheese.",
+    "On Friday evenings my family often orders pizza because nobody wants to cook."
+   ]
+  },
+  {
+   "given": "We went to the park.",
+   "help": [
+    "zeit",
+    "wortfeld-gehen",
+    "begruenden"
+   ],
+   "checks": [
+    {
+     "t": "Mindestens 10 Wörter",
+     "min": 10
+    },
+    {
+     "t": "Wann?",
+     "any": [
+      "yesterday",
+      "last",
+      "on",
+      "after school",
+      "in the",
+      "at the weekend"
+     ]
+    },
+    {
+     "t": "Mit wem oder warum?",
+     "any": [
+      "with",
+      "because",
+      "to"
+     ]
+    }
+   ],
+   "samples": [
+    "Yesterday afternoon my friends and I cycled to the park to play football."
+   ]
+  },
+  {
+   "given": "The dog is big.",
+   "help": [
+    "wortfeld-gross",
+    "beschreiben"
+   ],
+   "checks": [
+    {
+     "t": "Genaueres Wort statt big",
+     "none": [
+      "big"
+     ]
+    },
+    {
+     "t": "Mindestens 9 Wörter",
+     "min": 9
+    }
+   ],
+   "samples": [
+    "Our neighbour's dog is huge and has got soft brown fur.",
+    "The enormous black dog next door barks every time I walk past."
+   ]
+  },
+  {
+   "given": "She was sad.",
+   "help": [
+    "gefuehle",
+    "begruenden"
+   ],
+   "checks": [
+    {
+     "t": "Genaueres Gefühl statt sad",
+     "none": [
+      "sad"
+     ]
+    },
+    {
+     "t": "Grund mit because",
+     "any": [
+      "because"
+     ]
+    }
+   ],
+   "samples": [
+    "Emma was really disappointed because she didn't get a part in the school play."
+   ]
+  },
+  {
+   "given": "It was a nice day.",
+   "help": [
+    "wortfeld-gut",
+    "wortfeld-sehr"
+   ],
+   "checks": [
+    {
+     "t": "Genaueres Wort statt nice",
+     "none": [
+      "nice"
+     ]
+    },
+    {
+     "t": "Mindestens 12 Wörter",
+     "min": 12
+    },
+    {
+     "t": "Was war schön? (Detail)",
+     "any": [
+      "because",
+      "sun",
+      "we",
+      "and",
+      "with"
+     ]
+    }
+   ],
+   "samples": [
+    "It was a wonderful day: the sun was shining and we had a picnic by the lake."
+   ]
+  },
+  {
+   "given": "He said: \"Stop!\"",
+   "help": [
+    "wortfeld-sagen"
+   ],
+   "checks": [
+    {
+     "t": "Genaueres Wort statt said",
+     "none": [
+      "said"
+     ]
+    },
+    {
+     "t": "Mindestens 7 Wörter",
+     "min": 7
+    }
+   ],
+   "samples": [
+    "\"Stop!\" Tom shouted when he saw the car coming round the corner."
+   ]
+  },
+  {
+   "given": "I have a cat.",
+   "help": [
+    "beschreiben",
+    "wortfeld-gut"
+   ],
+   "checks": [
+    {
+     "t": "Mindestens 2 Sätze",
+     "sentences": 2
+    },
+    {
+     "t": "Name, Aussehen oder Charakter",
+     "any": [
+      "called",
+      "name",
+      "has got",
+      "is",
+      "loves",
+      "likes"
+     ]
+    }
+   ],
+   "samples": [
+    "I have got a lazy grey cat called Smudge. He sleeps on my bed all day and only wakes up for his dinner."
+   ]
+  }
+ ]
+}

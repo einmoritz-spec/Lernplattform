@@ -351,6 +351,7 @@ const MENU = [
   { href: '#/trainer', icon: 'spark', title: 'Trainer', sub: 'immer neue Aufgaben' },
   { href: '#/wortliste', icon: 'list', title: 'Wortliste', count: () => store.words().length },
   { href: '#/karteikarten', icon: 'cards', title: 'Karteikarten' },
+  { href: '#/schreibheft', icon: 'notebook', title: 'Schreibheft', count: () => { try { return JSON.parse(localStorage.getItem('lae.texts') || '[]').length; } catch { return 0; } } },
   { href: '#/statistik', icon: 'chart', title: 'Fortschritt' },
   { act: 'settings', icon: 'gear', title: 'Einstellungen' }
 ];

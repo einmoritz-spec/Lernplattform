@@ -1,0 +1,155 @@
+{
+ "title": "Sätze verbinden",
+ "intro": "Mach aus zwei kurzen Sätzen einen langen. Nutze das passende Verbindungswort.",
+ "itemTitle": "Verbinden",
+ "tips": [
+  "and = und (mehr davon) · but = aber (Gegensatz) · because = weil (Grund) · so = deshalb (Folge) · when = als/wenn (Zeit)",
+  "Vor but und so steht oft ein Komma: „It was cold, so we stayed at home.“"
+ ],
+ "help": [
+  "verbinden"
+ ],
+ "items": [
+  {
+   "given": "I was tired. I went to bed early.",
+   "prompt": "Verbinde mit so.",
+   "checks": [
+    {
+     "t": "Mit so",
+     "any": [
+      "so"
+     ]
+    },
+    {
+     "t": "Ein Satz",
+     "sentences": 1
+    }
+   ],
+   "samples": [
+    "I was tired, so I went to bed early."
+   ]
+  },
+  {
+   "given": "We wanted to play football. It started to rain.",
+   "prompt": "Verbinde mit but.",
+   "checks": [
+    {
+     "t": "Mit but",
+     "any": [
+      "but"
+     ]
+    }
+   ],
+   "samples": [
+    "We wanted to play football, but it started to rain."
+   ]
+  },
+  {
+   "given": "Lisa is happy. She got a good mark in English.",
+   "prompt": "Verbinde mit because.",
+   "checks": [
+    {
+     "t": "Mit because",
+     "any": [
+      "because"
+     ]
+    }
+   ],
+   "samples": [
+    "Lisa is happy because she got a good mark in English."
+   ]
+  },
+  {
+   "given": "I was in the bath. The phone rang.",
+   "prompt": "Verbinde mit when.",
+   "checks": [
+    {
+     "t": "Mit when",
+     "any": [
+      "when"
+     ]
+    }
+   ],
+   "samples": [
+    "I was in the bath when the phone rang.",
+    "When the phone rang, I was in the bath."
+   ]
+  },
+  {
+   "given": "My brother likes rap music. I like pop music.",
+   "prompt": "Wähle selbst das passende Wort.",
+   "checks": [
+    {
+     "t": "Mit but (Gegensatz)",
+     "any": [
+      "but",
+      "while",
+      "whereas"
+     ]
+    }
+   ],
+   "samples": [
+    "My brother likes rap music, but I like pop music."
+   ]
+  },
+  {
+   "given": "The bus was late. We missed the start of the film.",
+   "prompt": "Wähle selbst das passende Wort.",
+   "checks": [
+    {
+     "t": "Mit so oder because",
+     "any": [
+      "so",
+      "because"
+     ]
+    }
+   ],
+   "samples": [
+    "The bus was late, so we missed the start of the film.",
+    "We missed the start of the film because the bus was late."
+   ]
+  },
+  {
+   "given": "I opened the door. I saw a big present on the table.",
+   "prompt": "Verbinde mit when oder and.",
+   "checks": [
+    {
+     "t": "Mit when oder and",
+     "any": [
+      "when",
+      "and"
+     ]
+    }
+   ],
+   "samples": [
+    "When I opened the door, I saw a big present on the table."
+   ]
+  },
+  {
+   "given": "It was cold. We went swimming. The water was lovely.",
+   "prompt": "Drei Sätze → ein Satz. Nutze zwei Verbindungswörter.",
+   "checks": [
+    {
+     "t": "Mit but",
+     "any": [
+      "but",
+      "although"
+     ]
+    },
+    {
+     "t": "Mit and",
+     "any": [
+      "and"
+     ]
+    },
+    {
+     "t": "Ein Satz",
+     "sentences": 1
+    }
+   ],
+   "samples": [
+    "It was cold, but we went swimming and the water was lovely."
+   ]
+  }
+ ]
+}

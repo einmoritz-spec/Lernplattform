@@ -14,6 +14,8 @@ import { examView } from './views/exam.js';
 import { dailyView } from './views/daily.js';
 import { wordListView, flashcardsView, statsView, mistakesView, vocabTestView, learnPathView } from './views/tools.js';
 import { errorBox, pageHead } from './views/common.js';
+import { writingView } from './views/writing.js';
+import { notebookView, notebookEntryView, correctionView, feedbackView } from './views/notebook.js';
 import { el, esc, toast } from './util.js';
 
 // Übertragungs-Link öffnen: Zusammenfassung zeigen, dann zusammenführen
@@ -42,6 +44,7 @@ async function route(){
   const parts = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/').filter(Boolean);
   const [a, b, c, d, e] = parts;
   window.scrollTo(0, 0);
+  document.body.classList.remove('solo');
   try {
     if(!a){ setNav({}); return homeView(main); }
     if(a === 'wortliste'){ setNav({ page: a }); return wordListView(main); }
@@ -50,6 +53,9 @@ async function route(){
     if(a === 'lernpfad'){ setNav({ page: a }); document.title = 'Lernpfad · Englisch'; return learnPathView(main, b, c, d); }
     if(a === 'vokabeltest'){ setNav({ page: 'wortliste' }); return vocabTestView(main); }
     if(a === 'trainer'){ setNav({ page: a }); document.title = 'Trainer · Englisch'; return trainerView(main); }
+    if(a === 'schreibheft'){ setNav({ page: a }); return b ? notebookEntryView(main, parts.slice(1).join('/')) : notebookView(main); }
+    if(a === 'korrektur' && b){ setNav({ page: a }); return correctionView(main, parts.slice(1).join('/')); }
+    if(a === 'rueckmeldung' && b){ setNav({ page: a }); return feedbackView(main, parts.slice(1).join('/')); }
     if(a === 'statistik'){ setNav({ page: a }); return statsView(main); }
 
     const tab = tabById(a);
@@ -75,7 +81,8 @@ async function route(){
     else if(entry.type === 'exam') await examView(entry, main);
     else if(entry.type === 'mistakes') mistakesView(entry, main);
     else if(entry.type === 'daily') await dailyView(entry, main);
-    const trainer = /^generator$|trainer$/.test(entry.format || '');
+    else if(entry.type === 'writing') await writingView(entry, main);
+    const trainer = /^generator$|trainer$|^impuls$/.test(entry.format || '');
     if(!trainer && !['daily', 'mistakes', 'fflist', 'verblist'].includes(entry.type)) markEntry(entry);
     backToArea(entry);
   } catch(err){

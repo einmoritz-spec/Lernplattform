@@ -1,0 +1,133 @@
+{
+ "title": "Langweilige Wörter ersetzen",
+ "intro": "Im Text stecken Wörter wie nice, good, bad, very, went oder said. Ersetze sie durch genauere Wörter. Du kannst direkt im Text ändern.",
+ "itemTitle": "Text",
+ "items": [
+  {
+   "given": "On Saturday we went to a very nice restaurant. The food was good and the waiter was nice. After dinner we went home. It was a good evening.",
+   "prefill": true,
+   "rows": 5,
+   "help": [
+    "wortfeld-gut",
+    "wortfeld-sehr",
+    "wortfeld-gehen"
+   ],
+   "checks": [
+    {
+     "t": "Kein „nice“ mehr",
+     "none": [
+      "nice"
+     ]
+    },
+    {
+     "t": "Kein „good“ mehr",
+     "none": [
+      "good"
+     ]
+    },
+    {
+     "t": "Kein „very“ mehr",
+     "none": [
+      "very"
+     ]
+    }
+   ],
+   "samples": [
+    "On Saturday we went to a really cosy restaurant. The food was delicious and the waiter was very friendly. After dinner we walked home. It was a lovely evening."
+   ]
+  },
+  {
+   "given": "\"Where is my bag?\" said Ben. \"I don't know,\" said his sister. \"Look under your bed!\" said Mum.",
+   "prefill": true,
+   "rows": 4,
+   "help": [
+    "wortfeld-sagen"
+   ],
+   "checks": [
+    {
+     "t": "Kein „said“ mehr",
+     "none": [
+      "said"
+     ]
+    }
+   ],
+   "samples": [
+    "\"Where is my bag?\" asked Ben. \"I don't know,\" answered his sister. \"Look under your bed!\" shouted Mum."
+   ]
+  },
+  {
+   "given": "The weather was bad. We had a bad trip because the bus was bad and the hotel was bad too.",
+   "prefill": true,
+   "rows": 4,
+   "help": [
+    "wortfeld-schlecht"
+   ],
+   "checks": [
+    {
+     "t": "Kein „bad“ mehr",
+     "none": [
+      "bad"
+     ]
+    }
+   ],
+   "samples": [
+    "The weather was terrible. We had an awful trip because the bus was uncomfortable and the hotel was dirty too."
+   ]
+  },
+  {
+   "given": "My house is big. It has got a big garden with a big tree. My room is small but I have a small desk and a big bed.",
+   "prefill": true,
+   "rows": 4,
+   "help": [
+    "wortfeld-gross"
+   ],
+   "checks": [
+    {
+     "t": "Kein „big“ mehr",
+     "none": [
+      "big"
+     ]
+    },
+    {
+     "t": "Kein „small“ mehr",
+     "none": [
+      "small"
+     ]
+    }
+   ],
+   "samples": [
+    "My house is quite large. It has got a huge garden with an enormous old tree. My room is tiny, but I have a little desk and a comfortable bed."
+   ]
+  },
+  {
+   "given": "The trip to the zoo was very good. The animals were very nice and the lions were very big. I was very happy.",
+   "prefill": true,
+   "rows": 4,
+   "help": [
+    "wortfeld-gut",
+    "wortfeld-sehr",
+    "gefuehle",
+    "wortfeld-gross"
+   ],
+   "checks": [
+    {
+     "t": "Höchstens noch ein „very“",
+     "max": [
+      "very",
+      1
+     ]
+    },
+    {
+     "t": "Kein „good“ und kein „nice“",
+     "none": [
+      "good",
+      "nice"
+     ]
+    }
+   ],
+   "samples": [
+    "The trip to the zoo was fantastic. The animals were really cute and the lions were enormous. I was so excited."
+   ]
+  }
+ ]
+}
