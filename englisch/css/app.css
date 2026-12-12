@@ -1225,6 +1225,7 @@ body.home .tabs{visibility:hidden}
    ========================================================================= */
 .tab-ic{display:none}
 .sub-pick{display:none}
+.fold-btn,.ar-sels{display:none}
 .btn.icon-only{position:relative;padding-left:10px;padding-right:10px}
 .btn.icon-only svg{margin:0}
 .area{min-height:0}
@@ -1331,18 +1332,51 @@ body.home .tabs{visibility:hidden}
 
   /* Themenseite: Kompaktansicht oben (Zeitstrahl + Bildung), Format-Leiste zweispaltig */
   .glance{grid-template-columns:1fr;gap:14px;padding:14px}
-  .fmt-bar{display:grid;grid-template-columns:1fr 1fr;margin:0 0 16px}
-  .fmt,.fmt.learn,.fmt-bar.many .fmt{min-width:0;padding:10px 10px 13px;gap:8px}
-  .fmt.learn{grid-column:1/-1}
-  .fmt-t{white-space:normal;font-size:14px}
-  .fmt-p{left:10px;right:10px}
-  .rt-bar{padding:6px 8px 0;gap:4px 10px}
-  .rt{padding:8px 8px 11px;font-size:14px;white-space:normal}
+  /* Formate: eine Zeile mit dem aktiven Format, Pfeil klappt alle auf */
+  .fmt-bar{display:flex;flex-wrap:nowrap;margin:0 0 14px;border-radius:12px}
+  .fmt,.fmt.learn,.fmt-bar.many .fmt{display:none;flex:1 1 auto;min-width:0;padding:9px 12px;gap:10px;box-shadow:none;background:#fff}
+  .fmt.active{display:flex}
+  .fmt.active::after,.fmt-p{display:none}
+  .fmt-t{flex-direction:row;align-items:baseline;gap:8px;white-space:nowrap;overflow:hidden;font-size:15px}
+  .fmt-t small{margin:0;font-size:12px}
+  .fold-btn{display:grid;place-items:center;flex:none;width:44px;border:0;background:none;color:var(--muted);cursor:pointer;padding:0}
+  .fold-btn svg{width:20px;height:20px;transition:transform .15s}
+  .open > .fold-btn svg{transform:rotate(180deg)}
+  .fmt-bar.open{flex-wrap:wrap}
+  .fmt-bar.open .fmt{display:flex;flex:0 0 100%;order:1;border-top:1px solid var(--line)}
+  .fmt-bar.open .fmt.active{order:0;flex:0 0 calc(100% - 44px);border-top:0}
+  .fmt-bar.open .fold-btn{order:0;height:44px}
+  .fmt-bar.open .fmt:not(.active) .fmt-t{color:var(--ink)}
+
   .mbtn,.tok,.opt{overflow-wrap:anywhere;hyphens:auto;min-width:0}
   .ex-foot{gap:6px}
   .card.ex > .ex-foot{margin:18px -14px -16px;padding:12px 14px}
   .ex-foot .btn{padding:0 13px;font-size:15px}
-  .rt-side{width:100%;margin-left:0;padding:0 0 8px}
+
+  /* Runden: ebenso eine Zeile, daneben nur der Stand */
+  .rt-bar{padding:0 6px 0 4px;gap:0 8px;flex-wrap:nowrap;align-items:center}
+  .rt-tabs{display:flex;flex-wrap:nowrap;gap:0;flex:1 1 auto;min-width:0}
+  .rt{display:none;box-sizing:border-box;padding:12px 8px;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  .rt.on{display:flex;flex:1 1 auto}
+  .rt.on::after{display:none}
+  .rt-tabs .fold-btn{height:44px;width:36px}
+  .rt-tabs.open{flex-wrap:wrap}
+  .rt-tabs.open .rt{display:flex;flex:0 0 100%;order:1;white-space:normal;border-top:1px solid var(--line)}
+  .rt-tabs.open .rt.on{order:0;flex:0 0 calc(100% - 36px);border-top:0}
+  .rt-tabs.open .fold-btn{order:0}
+  .rt-bar:has(.rt-tabs.open) .rt-side{display:none}
+  .rt-side{width:auto;margin-left:auto;padding:0;align-self:center;gap:6px}
+  .rt-prog{display:none}
+
+  /* Filter in Bereichen: zwei Auswahlfelder statt Chip-Reihe */
+  .ar-filter > button,.ar-filter > .sep{display:none}
+  .ar-sels{display:flex;gap:8px;width:100%}
+  .ar-sel{position:relative;flex:1 1 0;min-width:0}
+  .ar-sel select{appearance:none;-webkit-appearance:none;width:100%;height:38px;padding:0 30px 0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:14.5px;font-weight:600;color:var(--ink)}
+  .ar-sel svg{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted);pointer-events:none}
+  .ar-filter{width:100%}
+  .ar-head{gap:12px;margin:0 0 16px}
+  .ar-head h1{font-size:30px}
   .next-card{padding:14px 16px;gap:12px}
   .nc-t b{font-size:18px}
 
