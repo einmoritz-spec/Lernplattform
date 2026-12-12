@@ -552,16 +552,17 @@ function untenZiehen(ev, id) {
   ev.preventDefault(); ev.stopPropagation();
   const b = doc.bs.find(x => x.id === id); if (!b) return;
   const st = L.seiten.flatMap(p => p.stuecke).find(s => s.b.id === id); const zz = st?.r.zieh; if (!zz) return;
-  const sy = ev.clientY, start = +b[zz.k] || 0;
+  const lies = () => zz.wert ? zz.wert(b) : +b[zz.k] || 0, schreib = n => zz.setze ? zz.setze(b, n) : (b[zz.k] = n);
+  const sy = ev.clientY, start = lies(), stufe = zz.stufe || 1;
   merken();
   const label = document.createElement("div"); label.className = "ab-geist"; document.body.appendChild(label);
   document.body.classList.add("ab-zieht-hoehe");
   const mv = m => {
-    const n = Math.max(zz.min, Math.min(zz.max, start + Math.round((m.clientY - sy) / k / zz.schritt)));
-    if (n !== +b[zz.k]) { b[zz.k] = n; planeRender(); }
+    const n = Math.max(zz.min, Math.min(zz.max, start + Math.round((m.clientY - sy) / k / zz.schritt) * stufe));
+    if (n !== lies()) { schreib(n); planeRender(); }
     label.textContent = `${zz.name}: ${n}`; label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
   };
-  const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); label.remove(); document.body.classList.remove("ab-zieht-hoehe"); geaendert(true); };
+  const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); label.remove(); document.body.classList.remove("ab-zieht-hoehe"); if (zz.genKleiner && lies() < start) B[b.typ].gen?.(b); geaendert(true); };
   document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
 }
 

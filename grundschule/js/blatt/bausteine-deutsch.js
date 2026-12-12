@@ -154,7 +154,7 @@ baustein("satzbau", {
       zonen.push({ t: "lin", k: "lin", x: 0, y, w: c.w, h: Lt.h });
       y += Lt.h + 5; br.push(y - 5);
     });
-    return { h: y - 5, svg, br, zonen, zieh: { k: "plus", min: 0, max: 6, schritt: AB.LINEATUR[art].raster * Math.max(1, ss.length), name: "Zusätzliche Zeilen" } };
+    return { h: y - 5, svg, br, zonen, zieh: { k: "plus", min: 0, max: 6, schritt: AB.LINEATUR[art].raster, name: "Zusätzliche Zeilen" } };
   },
 });
 
@@ -472,7 +472,7 @@ baustein("rechtschreibung", {
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 30, gen: true, wenn: d => d.modus !== "wortfamilie" },
     { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 3, wenn: d => d.modus !== "wortfamilie" },
     { t: "an", k: "hinweis", l: "Auswahl klein anzeigen (d/t, ä/e …)", wenn: d => d.modus !== "wortfamilie" },
-    { t: "zahl", k: "zeilen", l: "Schreibzeilen je Wort", min: 1, max: 8, wenn: d => d.modus === "wortfamilie" }, { t: "wuerfel", l: "Neu mischen" }],
+    { t: "zahl", k: "zeilen", l: "Schreibzeilen je Wort", min: 1, max: 8, wenn: d => d.modus === "wortfamilie" }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "wortfamilie" }, { t: "wuerfel", l: "Neu mischen" }],
   gen(d) {
     if (!d.text || Object.values(LISTEN).includes(d.text)) d.text = LISTEN[d.modus];
     if (!d.anw || Object.values(ANW).includes(d.anw)) d.anw = ANW[d.modus];
@@ -483,16 +483,17 @@ baustein("rechtschreibung", {
     const fs = c.size, o = { fam: c.fam, size: fs };
     let svg = "", h = 0; const br = [];
     if (d.modus === "wortfamilie") {
-      const art = c.lin, y0 = 0; let y = y0;
+      const art = d.lin && AB.LINEATUR[d.lin] ? d.lin : c.lin, y0 = 0; let y = y0; const zonen = [];
       zs.forEach(z0 => {
         const [stamm, rest] = z0.split(":"), fam = (rest || "").split(",").map(x => x.trim()).filter(Boolean);
         const bw = txtBreite(stamm.trim(), { ...o, b: true }) + 8;
         svg += S.rect(0, y, bw, 9, { d: .4, rx: 1.5, fill: "#eef4fd", farbe: "#2d6cdf" }) + txt(4, y + 6.4, stamm.trim(), { ...o, b: true });
         const Lt = AB.lineatur(art, c.w, d.zeilen || 3);
         svg += `<g transform="translate(0 ${r2(y + 11)})">${Lt.svg}${c.loes ? AB.loesAufLinien(fam.join(", "), Lt, art, c) : ""}</g>`;
+        zonen.push({ t: "lin", k: "lin", x: 0, y: y + 11, w: c.w, h: Lt.h });
         y += 11 + Lt.h + 5; br.push(y - 5);
       });
-      return { h: y - 5, svg, br };
+      return { h: y - 5, svg, br, zonen, zieh: { k: "zeilen", wert: b => +b.zeilen || 3, min: 1, max: 8, schritt: AB.LINEATUR[art].raster, name: "Schreibzeilen je Wort" } };
     }
     const items = d.reihe.map(i => zs[i]).filter(Boolean), sp = Math.max(1, d.sp || 2), gap = 8, cw = (c.w - gap * (sp - 1)) / sp, lh = fs * PT * 2.6, pro = Math.ceil(items.length / sp);
     items.forEach((z0, i) => {

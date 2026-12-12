@@ -166,7 +166,8 @@ baustein("tabelle", {
     svg += S.linie(0, y, c.w, y, { d: .3 });
     for (let i = 0; i <= sp; i++) svg += S.linie(i * cw, 0, i * cw, y, { d: .3 });
     let acc = 0;
-    return { h: y, svg, br: zeilenH.map(h => (acc += h)) };
+    return { h: y, svg, br: zeilenH.map(h => (acc += h)), zieh: { name: "Zeilen", min: 1, max: 60, schritt: d.zh || 10, wert: b => (b.zellen || [[""]]).length,
+      setze: (b, n) => { const Zs = b.zellen || [[""]], spn = Math.max(...Zs.map(r => r.length)); while (Zs.length < n) Zs.push(Array(spn).fill("")); while (Zs.length > n && Zs.length > 1) Zs.pop(); b.zellen = Zs; } } };
   },
   word: (d, c, W) => {
     const Z = d.zellen || [[""]], sp = Math.max(...Z.map(r => r.length));
@@ -197,7 +198,7 @@ baustein("abstand", {
   name: "Abstand", kat: "text", ic: "M12 4v16M8 8l4-4 4 4M8 16l4 4 4-4",
   neu: () => ({ h: 15 }),
   f: [{ t: "zahl", k: "h", l: "Höhe (mm)", min: 2, max: 200, step: 1 }],
-  render: d => ({ h: d.h || 10, svg: "" }),
+  render: d => ({ h: d.h || 10, svg: "", zieh: { k: "h", min: 2, max: 200, schritt: 1, name: "Abstand (mm)" } }),
   word: (d, c, W) => [W.leer(d.h)],
 });
 baustein("umbruch", {
