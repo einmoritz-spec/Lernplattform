@@ -1,0 +1,1766 @@
+{
+ "id": "past-perfect",
+ "title": "Past Perfect",
+ "grade": 8,
+ "explanation": "past-perfect.html",
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "When I arrived, the film ___ (already / start).",
+     "answers": [
+      "had already started"
+     ]
+    },
+    {
+     "sentence": "She ___ (never / see) snow before she moved to Canada.",
+     "answers": [
+      "had never seen"
+     ]
+    },
+    {
+     "sentence": "By 8 pm, we ___ (finish) dinner.",
+     "answers": [
+      "had finished"
+     ]
+    },
+    {
+     "sentence": "She ___ (finish) dinner before we arrived.",
+     "answers": [
+      "had finished",
+      "finished"
+     ]
+    },
+    {
+     "sentence": "They ___ (leave) before the rain started.",
+     "answers": [
+      "had left",
+      "left"
+     ]
+    },
+    {
+     "sentence": "By the time I called, she ___ (already / leave).",
+     "answers": [
+      "had already left"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He ___ (never / try) sushi before that trip.",
+     "answers": [
+      "had never tried"
+     ]
+    },
+    {
+     "sentence": "By nine, they ___ (finish) the game.",
+     "answers": [
+      "had finished"
+     ]
+    },
+    {
+     "sentence": "She ___ (finish) her homework before dinner.",
+     "answers": [
+      "had finished",
+      "finished"
+     ]
+    },
+    {
+     "sentence": "She ___ (never / see) the ocean before that summer.",
+     "answers": [
+      "had never seen"
+     ]
+    },
+    {
+     "sentence": "By ten, we ___ (pack) our bags.",
+     "answers": [
+      "had packed"
+     ]
+    },
+    {
+     "sentence": "He ___ (clean) the flat before the guests arrived.",
+     "answers": [
+      "had cleaned",
+      "cleaned"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "When I arrived, the film ___ (start).",
+     "answers": [
+      "had started"
+     ]
+    },
+    {
+     "sentence": "She ___ (finish) her homework before dinner.",
+     "answers": [
+      "had finished"
+     ]
+    },
+    {
+     "sentence": "We ___ (eat) everything before the guests came.",
+     "answers": [
+      "had eaten"
+     ]
+    },
+    {
+     "sentence": "He was sad because his team ___ (lose).",
+     "answers": [
+      "had lost"
+     ]
+    },
+    {
+     "sentence": "They ___ (leave) when we got there.",
+     "answers": [
+      "had left"
+     ]
+    },
+    {
+     "sentence": "I ___ (forget) my password, so I couldn't log in.",
+     "answers": [
+      "had forgotten"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (not / see) the film before.",
+     "answers": [
+      "hadn't seen",
+      "had not seen"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / do) her homework, so the teacher was angry.",
+     "answers": [
+      "hadn't done",
+      "had not done"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / book) a table, so we had to wait.",
+     "answers": [
+      "hadn't booked",
+      "had not booked"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / sleep) well, so he was tired.",
+     "answers": [
+      "hadn't slept",
+      "had not slept"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / hear) the news yet.",
+     "answers": [
+      "hadn't heard",
+      "had not heard"
+     ]
+    },
+    {
+     "sentence": "The bus ___ (not / arrive) yet.",
+     "answers": [
+      "hadn't arrived",
+      "had not arrived"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "When we got to the station, the train ___ (already / leave).",
+     "answers": [
+      "had already left"
+     ]
+    },
+    {
+     "sentence": "She ___ (just / go) to bed when the phone rang.",
+     "answers": [
+      "had just gone"
+     ]
+    },
+    {
+     "sentence": "I ___ (never / see) the sea before that trip.",
+     "answers": [
+      "had never seen"
+     ]
+    },
+    {
+     "sentence": "The lesson ___ (already / begin).",
+     "answers": [
+      "had already begun"
+     ]
+    },
+    {
+     "sentence": "He ___ (just / finish) when I came in.",
+     "answers": [
+      "had just finished"
+     ]
+    },
+    {
+     "sentence": "We ___ (never / meet) before.",
+     "answers": [
+      "had never met"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "I couldn't call you because I ___ (forget) my phone at home.",
+     "answers": [
+      "had forgotten"
+     ]
+    },
+    {
+     "sentence": "After she ___ (do) her homework, she watched TV. (erst Past Perfect, dann Simple Past)",
+     "answers": [
+      "had done"
+     ]
+    },
+    {
+     "sentence": "They ___ (already / leave) by the time we got there.",
+     "answers": [
+      "had already left"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / see) that film before last night.",
+     "answers": [
+      "hadn't seen"
+     ]
+    },
+    {
+     "sentence": "By the time I woke up, everyone ___ (already / leave).",
+     "answers": [
+      "had already left"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I was upset because I ___ (forget) my ticket.",
+     "answers": [
+      "had forgotten"
+     ]
+    },
+    {
+     "sentence": "After he ___ (finish) his coffee, he left for work.",
+     "answers": [
+      "had finished",
+      "finished"
+     ]
+    },
+    {
+     "sentence": "By the time I got up, my parents ___ (already / leave).",
+     "answers": [
+      "had already left"
+     ]
+    },
+    {
+     "sentence": "After she ___ (finish) her essay, she went for a walk.",
+     "answers": [
+      "had finished",
+      "finished"
+     ]
+    },
+    {
+     "sentence": "We ___ (already / eat) by the time they arrived.",
+     "answers": [
+      "had already eaten"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "After she ___ (read) the letter, she started to cry.",
+     "answers": [
+      "had read"
+     ]
+    },
+    {
+     "sentence": "We went out after we ___ (have) dinner.",
+     "answers": [
+      "had had"
+     ]
+    },
+    {
+     "sentence": "Before he ___ (go) to Japan, he ___ (learn) some Japanese.",
+     "blanks": [
+      [
+       "went"
+      ],
+      [
+       "had learned",
+       "had learnt"
+      ]
+     ]
+    },
+    {
+     "sentence": "When I ___ (arrive), everyone ___ (go) home.",
+     "blanks": [
+      [
+       "arrived"
+      ],
+      [
+       "had gone"
+      ]
+     ]
+    },
+    {
+     "sentence": "After the guests ___ (leave), we ___ (tidy) up.",
+     "blanks": [
+      [
+       "had left"
+      ],
+      [
+       "tidied"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (call) you as soon as I ___ (hear) the news.",
+     "blanks": [
+      [
+       "called"
+      ],
+      [
+       "had heard",
+       "heard"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ you ___ (be) to Rome before your school trip?",
+     "blanks": [
+      [
+       "Had"
+      ],
+      [
+       "been"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ she ___ (do) to make him so angry?",
+     "blanks": [
+      [
+       "had"
+      ],
+      [
+       "done"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ they ___ (eat) when you arrived?",
+     "blanks": [
+      [
+       "Had"
+      ],
+      [
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "sentence": "Why ___ he ___ (leave) so early?",
+     "blanks": [
+      [
+       "had"
+      ],
+      [
+       "left"
+      ]
+     ]
+    },
+    {
+     "sentence": "Where ___ you ___ (put) the keys?",
+     "blanks": [
+      [
+       "had"
+      ],
+      [
+       "put"
+      ]
+     ]
+    },
+    {
+     "sentence": "How long ___ they ___ (know) each other before they married?",
+     "blanks": [
+      [
+       "had"
+      ],
+      [
+       "known"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I couldn't get in because I ___ (lose) my key.",
+     "answers": [
+      "had lost"
+     ]
+    },
+    {
+     "sentence": "She was nervous because she ___ (never / fly) before.",
+     "answers": [
+      "had never flown"
+     ]
+    },
+    {
+     "sentence": "The streets were wet because it ___ (rain).",
+     "answers": [
+      "had rained",
+      "had been raining"
+     ]
+    },
+    {
+     "sentence": "He got a bad mark because he ___ (not / revise).",
+     "answers": [
+      "hadn't revised",
+      "had not revised"
+     ]
+    },
+    {
+     "sentence": "We were hungry because we ___ (not / eat) all day.",
+     "answers": [
+      "hadn't eaten",
+      "had not eaten"
+     ]
+    },
+    {
+     "sentence": "The teacher was happy because we ___ (do) well.",
+     "answers": [
+      "had done"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "He was tired because he ___ (not / sleep) well the night before.",
+     "answers": [
+      "hadn't slept"
+     ]
+    },
+    {
+     "sentence": "By the time the ambulance arrived, the situation ___ (get) worse.",
+     "answers": [
+      "had gotten",
+      "had got"
+     ]
+    },
+    {
+     "sentence": "___ (you / ever / be) abroad before your trip to Spain last year?",
+     "answers": [
+      "had you ever been"
+     ]
+    },
+    {
+     "sentence": "She was upset because she ___ (lose) her favourite necklace.",
+     "answers": [
+      "had lost"
+     ]
+    },
+    {
+     "sentence": "___ (you / finish) your homework before dinner?",
+     "answers": [
+      "had you finished"
+     ]
+    },
+    {
+     "sentence": "He was upset because he ___ (not / pass) the test.",
+     "answers": [
+      "hadn't passed",
+      "had not passed"
+     ]
+    },
+    {
+     "sentence": "By the time help arrived, the situation ___ (worsen).",
+     "answers": [
+      "had worsened"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (you / ever / see) snow before you moved north?",
+     "answers": [
+      "had you ever seen"
+     ]
+    },
+    {
+     "sentence": "She was relieved because she ___ (find) her passport.",
+     "answers": [
+      "had found"
+     ]
+    },
+    {
+     "sentence": "___ (you / pack) everything before the taxi arrived?",
+     "answers": [
+      "had you packed"
+     ]
+    },
+    {
+     "sentence": "By the time the doctor came, the patient ___ (recover) a little.",
+     "answers": [
+      "had recovered"
+     ]
+    },
+    {
+     "sentence": "___ (you / ever / travel) alone before that journey?",
+     "answers": [
+      "had you ever travelled"
+     ]
+    },
+    {
+     "sentence": "She was thrilled because she ___ (win) the competition.",
+     "answers": [
+      "had won"
+     ]
+    },
+    {
+     "sentence": "___ (you / finish) the report before the meeting started?",
+     "answers": [
+      "had you finished"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "When I got home, my mum ___ (cook). Dinner was ready.",
+     "answers": [
+      "had cooked"
+     ]
+    },
+    {
+     "sentence": "When I got home, my mum ___ (cook). Then we ate together.",
+     "answers": [
+      "cooked",
+      "was cooking"
+     ]
+    },
+    {
+     "sentence": "When the police arrived, the thief ___ (escape).",
+     "answers": [
+      "had escaped"
+     ]
+    },
+    {
+     "sentence": "When the police arrived, the thief ___ (run) away. (danach)",
+     "answers": [
+      "ran"
+     ]
+    },
+    {
+     "sentence": "She ___ (live) in Paris for five years before she ___ (move) to Berlin.",
+     "blanks": [
+      [
+       "had lived"
+      ],
+      [
+       "moved"
+      ]
+     ]
+    },
+    {
+     "sentence": "By the time we ___ (find) a seat, the concert ___ (begin).",
+     "blanks": [
+      [
+       "found"
+      ],
+      [
+       "had begun"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "By the time we got there, the shop ___ (close).",
+     "answers": [
+      "had closed"
+     ]
+    },
+    {
+     "sentence": "I didn't understand it until she ___ (explain) it.",
+     "answers": [
+      "had explained",
+      "explained"
+     ]
+    },
+    {
+     "sentence": "By the time he was 20, he ___ (write) three books.",
+     "answers": [
+      "had written"
+     ]
+    },
+    {
+     "sentence": "By the time I woke up, everyone ___ (have) breakfast.",
+     "answers": [
+      "had had"
+     ]
+    },
+    {
+     "sentence": "We didn't leave until we ___ (say) goodbye to everyone.",
+     "answers": [
+      "had said"
+     ]
+    },
+    {
+     "sentence": "By the time the doctor came, the patient ___ (feel) better.",
+     "answers": [
+      "had felt",
+      "felt"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She said she ___ (see) the film. (\"I saw the film.\")",
+     "answers": [
+      "had seen"
+     ]
+    },
+    {
+     "sentence": "He told me he ___ (lose) his wallet. (\"I've lost my wallet.\")",
+     "answers": [
+      "had lost"
+     ]
+    },
+    {
+     "sentence": "They said they ___ (not / receive) the email.",
+     "answers": [
+      "hadn't received",
+      "had not received"
+     ]
+    },
+    {
+     "sentence": "Tom asked if I ___ (finish) my work.",
+     "answers": [
+      "had finished"
+     ]
+    },
+    {
+     "sentence": "She explained that she ___ (miss) the bus.",
+     "answers": [
+      "had missed"
+     ]
+    },
+    {
+     "sentence": "He admitted that he ___ (break) the window.",
+     "answers": [
+      "had broken"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "She ___ (never / fly) before, so she ___ (be) nervous on the plane.",
+     "blanks": [
+      [
+       "had never flown"
+      ],
+      [
+       "was"
+      ]
+     ]
+    },
+    {
+     "sentence": "By the time the firefighters ___ (arrive), the house ___ (burn) down.",
+     "blanks": [
+      [
+       "arrived"
+      ],
+      [
+       "had burnt",
+       "had burned"
+      ]
+     ]
+    },
+    {
+     "sentence": "After they ___ (eat), they ___ (go) for a walk.",
+     "blanks": [
+      [
+       "had eaten",
+       "ate"
+      ],
+      [
+       "went"
+      ]
+     ]
+    },
+    {
+     "sentence": "I didn't recognise him because he ___ (grow) a beard.",
+     "answers": [
+      "had grown"
+     ]
+    },
+    {
+     "sentence": "When you watched it last night, ___ (you / see) the film before?",
+     "answers": [
+      "had you seen"
+     ]
+    },
+    {
+     "sentence": "The streets were wet because it ___ (rain) all night.",
+     "answers": [
+      "had rained",
+      "had been raining"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "When I ___ (open) the door, I ___ (see) that someone ___ (break) in.",
+     "blanks": [
+      [
+       "opened"
+      ],
+      [
+       "saw"
+      ],
+      [
+       "had broken"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (not / recognise) him because he ___ (grow) a beard.",
+     "blanks": [
+      [
+       "didn't recognise",
+       "did not recognise",
+       "didn't recognize",
+       "did not recognize"
+      ],
+      [
+       "had grown"
+      ]
+     ]
+    },
+    {
+     "sentence": "After we ___ (walk) for hours, we finally ___ (find) the hut.",
+     "blanks": [
+      [
+       "had walked",
+       "had been walking"
+      ],
+      [
+       "found"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ever ___ (ski) before you ___ (go) to Austria?",
+     "blanks": [
+      [
+       "Had"
+      ],
+      [
+       "skied"
+      ],
+      [
+       "went"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (realise) that I ___ (leave) my phone in the taxi.",
+     "blanks": [
+      [
+       "realised",
+       "realized"
+      ],
+      [
+       "had left"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If I ___ (know) about the party, I would have come.",
+     "answers": [
+      "had known"
+     ]
+    },
+    {
+     "sentence": "If she ___ (not / miss) the bus, she wouldn't have been late.",
+     "answers": [
+      "hadn't missed",
+      "had not missed"
+     ]
+    },
+    {
+     "sentence": "We would have won if we ___ (play) better.",
+     "answers": [
+      "had played"
+     ]
+    },
+    {
+     "sentence": "If you ___ (ask) me, I would have helped you.",
+     "answers": [
+      "had asked"
+     ]
+    },
+    {
+     "sentence": "He wouldn't have got lost if he ___ (take) a map.",
+     "answers": [
+      "had taken"
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "had + 3. Form",
+   "Verneinung mit hadn't",
+   "already, just, never … before"
+  ],
+  "mittel": [
+   "",
+   "",
+   "after, before, when",
+   "Fragen",
+   "Warum? Weil vorher etwas passiert war"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Simple Past oder Past Perfect?",
+   "by the time und until",
+   "Indirekte Rede"
+  ],
+  "profi": [
+   "",
+   "Mehrere Lücken",
+   "if-Sätze Typ 3"
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "When I arrived, they ___ already left.",
+     "options": [
+      "have",
+      "had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ never seen snow before.",
+     "options": [
+      "had",
+      "has"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "By 8 pm, we ___ finished dinner.",
+     "options": [
+      "have",
+      "had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ you ever been abroad before that trip?",
+     "options": [
+      "Did",
+      "Had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He was tired because he ___ not slept well.",
+     "options": [
+      "has",
+      "had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "When we arrived, the train ___ already left.",
+     "options": [
+      "have",
+      "had"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "He was upset because he ___ not passed the test.",
+     "options": [
+      "has",
+      "had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "When she called, he ___ already gone.",
+     "options": [
+      "have",
+      "had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ never visited that city before.",
+     "options": [
+      "had",
+      "has"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "By seven, we ___ packed everything.",
+     "options": [
+      "have",
+      "had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ you ever seen snow before that winter?",
+     "options": [
+      "Did",
+      "Had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She was relieved because she ___ found her keys.",
+     "options": [
+      "has",
+      "had"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Formen",
+   "items": [
+    {
+     "question": "When I arrived, she ___ left.",
+     "options": [
+      "has",
+      "had",
+      "have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He had ___ the book before.",
+     "options": [
+      "readed",
+      "read",
+      "reading"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ seen the film before.",
+     "options": [
+      "hasn't",
+      "hadn't",
+      "didn't"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ you finished before he called?",
+     "options": [
+      "Have",
+      "Had",
+      "Did"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The train had already ___.",
+     "options": [
+      "leave",
+      "left",
+      "leaving"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She had never ___ so happy.",
+     "options": [
+      "be",
+      "been",
+      "was"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Was war zuerst?",
+   "items": [
+    {
+     "question": "After I ___ my homework, I watched TV.",
+     "options": [
+      "finish",
+      "had finished",
+      "have finished"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "When we got to the cinema, the film ___.",
+     "options": [
+      "already started",
+      "had already started",
+      "has already started"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ tired because she had worked all night.",
+     "options": [
+      "had been",
+      "was",
+      "has been"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I didn't know her because I ___ her before.",
+     "options": [
+      "didn't meet",
+      "hadn't met",
+      "haven't met"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "By the time he arrived, we ___ dinner.",
+     "options": [
+      "ate",
+      "had eaten",
+      "have eaten"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Before she moved to Berlin, she ___ in Rome.",
+     "options": [
+      "has lived",
+      "had lived",
+      "lives"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Fallen",
+   "items": [
+    {
+     "question": "If I ___ the answer, I would have told you.",
+     "options": [
+      "knew",
+      "had known",
+      "have known"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She said she ___ the email.",
+     "options": [
+      "has sent",
+      "had sent",
+      "sends"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "When I arrived, he had went.",
+      "When I arrived, he had gone.",
+      "When I arrived, he has gone."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I had seen him yesterday.",
+      "I saw him yesterday.",
+      "I have seen him yesterday."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "We had ate before.",
+      "We had eaten before.",
+      "We have eaten before yesterday."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He was angry because somebody ___ his bike.",
+     "options": [
+      "has taken",
+      "had taken",
+      "takes"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "When we arrived, the film had already started.",
+    "She had never seen the sea before.",
+    "After he had eaten, he went to bed.",
+    "Had you finished your homework before dinner?",
+    "I hadn't met him until last year."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Verbinde: She finished her homework. Then she went out. (after)",
+     "answers": [
+      "After she had finished her homework, she went out.",
+      "She went out after she had finished her homework."
+     ]
+    },
+    {
+     "task": "Verbinde: The train left. Then we got to the station. (when, already)",
+     "answers": [
+      "When we got to the station, the train had already left.",
+      "The train had already left when we got to the station."
+     ]
+    },
+    {
+     "task": "Verneine: I had seen the film before.",
+     "answers": [
+      "I hadn't seen the film before."
+     ]
+    },
+    {
+     "task": "Frage: They had met before.",
+     "answers": [
+      "Had they met before?"
+     ]
+    },
+    {
+     "task": "Verbinde: He lost his ticket. So he couldn't get on the bus. (because)",
+     "answers": [
+      "He couldn't get on the bus because he had lost his ticket."
+     ]
+    },
+    {
+     "task": "Mit never … before: I / never / fly",
+     "answers": [
+      "I had never flown before.",
+      "I'd never flown before."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "When I arrived, she already left.",
+     "answers": [
+      "When I arrived, she had already left."
+     ]
+    },
+    {
+     "task": "He had went home before the rain started.",
+     "answers": [
+      "He had gone home before the rain started."
+     ]
+    },
+    {
+     "task": "After I finished had my homework, I went out.",
+     "answers": [
+      "After I had finished my homework, I went out."
+     ]
+    },
+    {
+     "task": "She has never seen snow before she moved to Canada.",
+     "answers": [
+      "She had never seen snow before she moved to Canada."
+     ]
+    },
+    {
+     "task": "We had ate before the guests came.",
+     "answers": [
+      "We had eaten before the guests came."
+     ]
+    },
+    {
+     "task": "I didn't know that he has moved.",
+     "answers": [
+      "I didn't know that he had moved."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Was vorher geschah",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "When we arrived, the party had already started.",
+    "She had never been on a plane before.",
+    "After they had eaten, they went for a walk.",
+    "I couldn't pay because I had lost my wallet.",
+    "Had you finished your work before he called?",
+    "By the time I got home, everyone had gone to bed.",
+    "He said that he had seen the film.",
+    "We hadn't heard the news yet."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Ins Past Perfect",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Past Perfect: She leaves.",
+     "answers": [
+      "She had left."
+     ]
+    },
+    {
+     "task": "Verneinung: They had seen the film.",
+     "answers": [
+      "They hadn't seen the film.",
+      "They had not seen the film."
+     ]
+    },
+    {
+     "task": "Frage: You had finished.",
+     "answers": [
+      "Had you finished?"
+     ]
+    },
+    {
+     "task": "Mit already: The bus had gone.",
+     "answers": [
+      "The bus had already gone."
+     ]
+    },
+    {
+     "task": "Mit after verbinden: I did my homework. Then I went out.",
+     "answers": [
+      "After I had done my homework, I went out.",
+      "I went out after I had done my homework."
+     ]
+    },
+    {
+     "task": "Mit never … before: I had seen snow.",
+     "answers": [
+      "I had never seen snow before."
+     ]
+    },
+    {
+     "task": "Indirekte Rede: \"I have lost my key,\" he said.",
+     "answers": [
+      "He said that he had lost his key.",
+      "He said he had lost his key."
+     ]
+    },
+    {
+     "task": "Mit because: He was hungry. He didn't eat breakfast.",
+     "answers": [
+      "He was hungry because he hadn't eaten breakfast.",
+      "He was hungry because he had not eaten breakfast.",
+      "He was hungry because he hadn't had breakfast."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "When I arrived, she has already left.",
+     "answers": [
+      "When I arrived, she had already left."
+     ]
+    },
+    {
+     "task": "He had went home before I came.",
+     "answers": [
+      "He had gone home before I came."
+     ]
+    },
+    {
+     "task": "After she finished had her work, she left.",
+     "answers": [
+      "After she had finished her work, she left."
+     ]
+    },
+    {
+     "task": "I had seen him yesterday at the station.",
+     "answers": [
+      "I saw him yesterday at the station."
+     ]
+    },
+    {
+     "task": "We didn't knew that he had left.",
+     "answers": [
+      "We didn't know that he had left.",
+      "We did not know that he had left."
+     ]
+    },
+    {
+     "task": "If I would have known, I had come.",
+     "answers": [
+      "If I had known, I would have come."
+     ]
+    },
+    {
+     "task": "They hadn't ate anything all day.",
+     "answers": [
+      "They hadn't eaten anything all day.",
+      "They had not eaten anything all day."
+     ]
+    },
+    {
+     "task": "She said she has seen the film.",
+     "answers": [
+      "She said she had seen the film.",
+      "She said that she had seen the film."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Zu spät zum Bahnhof",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "When we got to the station, the train had already left.",
+    "We had forgotten to check the timetable.",
+    "My dad had parked the car in the wrong place.",
+    "Had anyone bought the tickets?",
+    "Nobody had thought of that."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Eine Detektivgeschichte",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The thief had escaped through the window.",
+    "The police found out that he had worn gloves.",
+    "Had the guard locked the door?",
+    "Someone had switched off the alarm.",
+    "The painting had disappeared before midnight."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Was war vorher passiert?",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Vorher (already): When I arrived, the shop / close",
+     "answers": [
+      "When I arrived, the shop had already closed."
+     ]
+    },
+    {
+     "task": "Vorher (never … before): She was nervous. She / fly / before",
+     "answers": [
+      "She had never flown before."
+     ]
+    },
+    {
+     "task": "Vorher (because): He was hungry because he / not / eat / all day",
+     "answers": [
+      "He was hungry because he hadn't eaten all day."
+     ]
+    },
+    {
+     "task": "Vorher (after): After we / finish / dinner, we watched a film",
+     "answers": [
+      "After we had finished dinner, we watched a film."
+     ]
+    },
+    {
+     "task": "Vorher (by the time): By the time the police came, the thief / run away",
+     "answers": [
+      "By the time the police came, the thief had run away."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Fragen zur Vorgeschichte",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Frage (Had … before): you / see / the film / before",
+     "answers": [
+      "Had you seen the film before?"
+     ]
+    },
+    {
+     "task": "Frage (Why): she / leave / so early",
+     "answers": [
+      "Why had she left so early?"
+     ]
+    },
+    {
+     "task": "Frage (How long … before): they / know / each other / before they married",
+     "answers": [
+      "How long had they known each other before they married?"
+     ]
+    },
+    {
+     "task": "Frage (What): he / do / to make her so angry",
+     "answers": [
+      "What had he done to make her so angry?"
+     ]
+    },
+    {
+     "task": "Frage (Where): you / put / the keys",
+     "answers": [
+      "Where had you put the keys?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Reihenfolge der Ereignisse",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "After she cleaned the kitchen, she had gone to bed.",
+     "answers": [
+      "After she had cleaned the kitchen, she went to bed."
+     ]
+    },
+    {
+     "task": "When I had arrived, they ate dinner already.",
+     "answers": [
+      "When I arrived, they had already eaten dinner."
+     ]
+    },
+    {
+     "task": "I was tired because I didn't sleep the night before.",
+     "answers": [
+      "I was tired because I hadn't slept the night before."
+     ]
+    },
+    {
+     "task": "He had told me the story after he heard it.",
+     "answers": [
+      "He told me the story after he had heard it."
+     ]
+    },
+    {
+     "task": "When we got to the cinema, the film already started.",
+     "answers": [
+      "When we got to the cinema, the film had already started."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Partizipien im Past Perfect",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "They had already ate when we came.",
+     "answers": [
+      "They had already eaten when we came."
+     ]
+    },
+    {
+     "task": "She had never rode a horse before.",
+     "answers": [
+      "She had never ridden a horse before."
+     ]
+    },
+    {
+     "task": "I had forgot my password.",
+     "answers": [
+      "I had forgotten my password."
+     ]
+    },
+    {
+     "task": "We had spoke to him the day before.",
+     "answers": [
+      "We had spoken to him the day before."
+     ]
+    },
+    {
+     "task": "He had broke his glasses.",
+     "answers": [
+      "He had broken his glasses."
+     ]
+    }
+   ]
+  }
+ ],
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "Too Late!",
+    "text": "Yesterday was a bad day. When I got to the station, the train ___. When I arrived at the cinema, the film ___. When I went to the shop, it ___. And when I came home, my brother ___ all the pizza!",
+    "blanks": [
+     [
+      "had left"
+     ],
+     [
+      "had started"
+     ],
+     [
+      "had closed"
+     ],
+     [
+      "had eaten"
+     ]
+    ],
+    "words": [
+     "had left",
+     "had eaten",
+     "had started",
+     "had closed",
+     "left",
+     "has started",
+     "was closing"
+    ]
+   },
+   {
+    "title": "Too late!",
+    "text": "Yesterday I was late for school. When I arrived, the lesson ___ already ___ (start). My teacher ___ (collect) the homework and the class ___ (begin) a test. I ___ (not / hear) my alarm!",
+    "blanks": [
+     [
+      "had"
+     ],
+     [
+      "started"
+     ],
+     [
+      "had collected"
+     ],
+     [
+      "had begun"
+     ],
+     [
+      "hadn't heard",
+      "had not heard"
+     ]
+    ]
+   },
+   {
+    "title": "The empty fridge",
+    "text": "When I opened the fridge, it was empty. My brothers ___ (eat) all the yoghurt. Somebody ___ (drink) the milk, and the cheese ___ (disappear) too. Nobody ___ (go) shopping.",
+    "blanks": [
+     [
+      "had eaten"
+     ],
+     [
+      "had drunk"
+     ],
+     [
+      "had disappeared"
+     ],
+     [
+      "had gone"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "A Surprise Party",
+    "text": "When Anna opened the door, she couldn't believe her eyes. Her friends ___ (decorate) the whole flat. They ___ (bake) a huge cake and ___ (invite) all her classmates. Anna ___ (not / expect) a party at all, because nobody ___ (say) a word about it.",
+    "blanks": [
+     [
+      "had decorated"
+     ],
+     [
+      "had baked"
+     ],
+     [
+      "had invited"
+     ],
+     [
+      "had not expected",
+      "hadn't expected"
+     ],
+     [
+      "had said"
+     ]
+    ]
+   },
+   {
+    "title": "A strange holiday",
+    "text": "When we arrived at the hotel, we got a shock. They ___ (give) our room to another family. The manager said that somebody ___ (make) a mistake. We ___ (book) the room six months before! In the end they gave us a much better room – we ___ (never / stay) in such a nice place.",
+    "blanks": [
+     [
+      "had given"
+     ],
+     [
+      "had made"
+     ],
+     [
+      "had booked"
+     ],
+     [
+      "had never stayed"
+     ]
+    ]
+   },
+   {
+    "title": "The lost wallet",
+    "text": "After I ___ (pay) for my coffee, I left the café. Ten minutes later I realised that I ___ (leave) my wallet on the table. I ran back, but somebody ___ already ___ (take) it. Luckily, the waitress ___ (see) the thief and called the police.",
+    "blanks": [
+     [
+      "had paid"
+     ],
+     [
+      "had left"
+     ],
+     [
+      "had"
+     ],
+     [
+      "taken"
+     ],
+     [
+      "had seen"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "The Missing Necklace",
+    "text": "By the time the police ___ (arrive), the thief ___ (disappear). The owner ___ (tell) them that she ___ (lock) the door before she ___ (go) out. However, the detective soon ___ (realise) that someone ___ (climb) through the bathroom window, which nobody ___ (close) since the morning.",
+    "blanks": [
+     [
+      "arrived"
+     ],
+     [
+      "had disappeared",
+      "'d disappeared"
+     ],
+     [
+      "told"
+     ],
+     [
+      "had locked",
+      "'d locked"
+     ],
+     [
+      "went"
+     ],
+     [
+      "realised",
+      "realized"
+     ],
+     [
+      "had climbed",
+      "'d climbed"
+     ],
+     [
+      "had closed",
+      "'d closed"
+     ]
+    ]
+   },
+   {
+    "title": "A historic flight",
+    "text": "On 17 December 1903 the Wright brothers made the first powered flight. Before that, they ___ (spend) years experimenting with gliders. Many people ___ (try) to build flying machines, but nobody ___ (succeed). By 1905 the brothers ___ (improve) their plane so much that it could fly for over 30 minutes.",
+    "blanks": [
+     [
+      "had spent"
+     ],
+     [
+      "had tried"
+     ],
+     [
+      "had succeeded"
+     ],
+     [
+      "had improved"
+     ]
+    ]
+   },
+   {
+    "title": "Back home",
+    "text": "When Mia returned to her home town after ten years, a lot ___ (change). They ___ (pull) down the old cinema and ___ (build) a shopping centre. Her best friend ___ (move) away. But the little bakery was still there – nothing about it ___ (change).",
+    "blanks": [
+     [
+      "had changed"
+     ],
+     [
+      "had pulled"
+     ],
+     [
+      "had built"
+     ],
+     [
+      "had moved"
+     ],
+     [
+      "had changed"
+     ]
+    ]
+   }
+  ]
+ }
+}

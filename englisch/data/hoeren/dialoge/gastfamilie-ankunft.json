@@ -1,0 +1,153 @@
+{
+ "title": "Ankunft bei der Gastfamilie",
+ "type": "dialog",
+ "grade": 9,
+ "sets": [
+  {
+   "title": "Ankunft bei der Gastfamilie",
+   "situation": "Du kommst für einen Schüleraustausch bei deiner Gastfamilie in Manchester an.",
+   "lines": [
+    {
+     "who": "Host mum",
+     "text": "Hello! You must be Jonas. Welcome to Manchester! How was your journey?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you! It was quite long, but everything went well.",
+      "Hello. It was long. Very long.",
+      "Yes, my journey was going good."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "You must be tired. Would you like something to eat or drink?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "A cup of tea would be lovely, thank you.",
+      "Yes, give me tea.",
+      "I would like that you make me a tea."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "Of course. Is there anything you don't eat? Any allergies?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'm allergic to nuts, but apart from that I eat everything.",
+      "I have an allergy against nuts.",
+      "Nuts are not good for me, I think so."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "No problem, I'll remember that. Breakfast is at half past seven on school days."
+    },
+    {
+     "who": "you",
+     "options": [
+      "That's fine. Could you tell me how I get to school?",
+      "OK. And how do I come to the school?",
+      "Fine. Where is the school from here?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "Our son Liam will take you by bus. Do you have any other questions?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Would it be possible to use the Wi-Fi to call my parents?",
+      "I need the internet now.",
+      "Can I become the Wi-Fi password?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "Of course – the password is on the fridge. Make yourself at home!"
+    }
+   ]
+  },
+  {
+   "title": "Das erste Abendessen",
+   "situation": "Es ist dein erster Abend bei deiner Gastfamilie. Du sitzt mit allen am Tisch.",
+   "lines": [
+    {
+     "who": "Host mum",
+     "text": "Dinner's ready! Do you like lasagne?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, I love it. It smells delicious!",
+      "Yes, I love it. It smells deliciously!",
+      "Yes, I like it very. It smells good!"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "Wonderful. Help yourself to some salad, too."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you. Could you pass me the salad, please?",
+      "Thank you. Can you give me the salad, please?",
+      "Thank you. You pass me the salad."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host dad",
+     "text": "So, tell us about your family back in Germany."
+    },
+    {
+     "who": "you",
+     "options": [
+      "I have a younger brother, and my parents both work in a hospital.",
+      "I have a young brother, and my parents are working both in a hospital.",
+      "I have a little brother and my parents works in hospital."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host dad",
+     "text": "That sounds nice. What do you usually do at the weekend?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I usually meet my friends or play football.",
+      "I usually meet me with my friends or play football.",
+      "I usually meeting friends or play the football."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host mum",
+     "text": "We'll have to take you to a match while you're here!"
+    },
+    {
+     "who": "you",
+     "options": [
+      "That would be great! I'd love to go.",
+      "That would be great! I would love go.",
+      "That is great! I love to go."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}
