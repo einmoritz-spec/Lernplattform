@@ -137,12 +137,23 @@ if(tts.ok){ speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () =>
 
 // Schrift verkleinern, bis der Text in eine Zeile passt (min = kleinste Schriftgröße in px).
 // cut: statt umzubrechen wird das Element .q darin mit „…“ gekürzt; sonst bei Nichtpassen normale Größe und Umbruch.
+// Passt sich neu an, wenn sich die Breite ändert (z. B. Element war beim Zeichnen noch ausgeblendet).
 export function fitLine(el, min, cut){
   if(!el) return;
-  el.style.fontSize = ''; el.style.whiteSpace = 'nowrap'; el.style.flexWrap = 'nowrap';
-  const base = parseFloat(getComputedStyle(el).fontSize);
-  const m = (cut && el.querySelector('.q')) || el, over = () => m.scrollWidth > m.clientWidth + 1;
-  let fs = base;
-  while(over() && fs > min){ fs -= 1; el.style.fontSize = fs + 'px'; }
-  if(over() && !cut){ el.style.fontSize = ''; el.style.whiteSpace = ''; el.style.flexWrap = ''; }
+  const reset = () => { el.style.fontSize = ''; el.style.whiteSpace = ''; el.style.flexWrap = ''; };
+  const run = () => {
+    reset();
+    if(!el.clientWidth) return;
+    el.style.whiteSpace = 'nowrap'; el.style.flexWrap = 'nowrap';
+    const m = (cut && el.querySelector('.q')) || el, over = () => m.scrollWidth > m.clientWidth + 1;
+    let fs = parseFloat(getComputedStyle(el).fontSize);
+    while(over() && fs > min){ fs -= 1; el.style.fontSize = fs + 'px'; }
+    if(over() && !cut) reset();
+  };
+  run();
+  if(typeof ResizeObserver !== 'undefined' && !el._fitRO){
+    let w = el.clientWidth;
+    el._fitRO = new ResizeObserver(() => { if(el.clientWidth !== w){ w = el.clientWidth; run(); } });
+    el._fitRO.observe(el);
+  }
 }
