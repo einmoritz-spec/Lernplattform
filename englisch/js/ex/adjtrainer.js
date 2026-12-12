@@ -1,6 +1,6 @@
 // Steigerungs-Trainer: endlos neue Aufgaben zur Steigerung der Adjektive
 // Auswahl nach Steigerungsart und Aufgabenart; Stand bleibt gespeichert.
-import { esc, words, toast } from '../util.js';
+import { esc, words, toast, fitLine } from '../util.js';
 import { store } from '../store.js';
 import { same, splitBlanks } from '../check.js';
 import { note } from '../mistakes.js';
@@ -47,7 +47,7 @@ export function adjtrainer(set, ctx){
       const parts = splitBlanks(t.sentence);
       html = `<p class="gen-sentence">${parts.map((p, i) => words(p) + (i < parts.length - 1 ? `<input class="blank${st.answered ? (same(st.values[i] || '', t.blanks[i]) ? ' ok' : ' bad') : ''}" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(st.values[i] || '')}"${st.answered ? ' readonly' : ''}>` : '')).join('')}</p>`;
     }
-    $('.ff-task').innerHTML = html;
+    $('.ff-task').innerHTML = html; fitLine($('.ff-task .ff-prompt'), 16);
     $('[data-go]').hidden = !!t.options && !st.answered;
     $('[data-go]').textContent = st.answered ? 'Weiter' : 'Prüfen';
     $('[data-skip]').hidden = st.answered;

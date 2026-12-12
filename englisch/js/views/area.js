@@ -1,6 +1,6 @@
 // Übersicht eines Bereichs (z. B. Zeiten): Trainer als Banner, darunter die Einträge als Zeitleiste nach Klassen,
 // mit Filter nach Klasse und Stand. Erst ein Klick auf einen Eintrag führt in die Ansicht mit Seitenleiste.
-import { el, esc, icon } from '../util.js';
+import { el, esc, icon, fitLine } from '../util.js';
 import { entries, href } from '../data.js';
 import { store } from '../store.js';
 import { renderSidebar } from '../shell.js';
@@ -63,6 +63,8 @@ export function areaView(tab, area, main){
     ${top.length || area.id === 'schreibtraining' ? `<div class="ar-feats">${top.map(featCard).join('')}${area.id === 'schreibtraining' ? `<a class="ar-feat" href="#/schreibheft"><span class="ar-feat-ic">${icon('notebook')}</span><span class="ar-feat-tx"><em>Deine Texte</em><b>Schreibheft</b></span><span class="ar-feat-go">Öffnen</span></a>` : ''}</div>` : ''}
     <div class="ar-list"></div></div>`);
   main.append(root);
+  // Überschrift samt Anzahl möglichst in einer Zeile
+  fitLine(root.querySelector('.ar-head h1'), 22);
   const nav = root.querySelector('.ar-filter'), box = root.querySelector('.ar-list');
 
   function drawFilter(){
