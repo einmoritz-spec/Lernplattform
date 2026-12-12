@@ -1,7 +1,7 @@
 /* Arbeitsblatt – Editor */
 window.ABEditor = (() => {
 "use strict";
-const { B, KAT, LINEATUR, SYM, FAM_NAME, uid, x: esc, layout, seiteSvg, BRUCH } = AB;
+const { B, KAT, LINEATUR, SYM, FAM_NAME, uid, x: esc, layout, seiteSvg, BRUCH, bruch, ABSTAND } = AB;
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const lsGet = (k, d) => { try { const v = localStorage.getItem("gsp." + k); return v == null ? d : JSON.parse(v); } catch { return d; } };
@@ -168,10 +168,48 @@ function zeichne() {
       const def = B[st.b.typ];
       const h = st.umbruch ? 0 : Math.max(st.h, 4);
       return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""}" data-id="${st.b.id}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
+        ${st.b.id === wahl && !st.umbruch && !geteilt ? griffe(st.b) : ""}
         ${st.b.id === wahl && !st.off && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">${esc(def?.name || "")}</span><button data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button></div>` : ""}</div>`;
     }).join("")}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">Bausteine links anklicken oder auf das Blatt ziehen.</div>`);
+}
+
+/* ---------- Breite am Rand ziehen ---------- */
+function griffe(b) {
+  const pos = b.pos || "links", f = bruch(b);
+  const l = pos === "rechts" || pos === "mitte" || f > .999, r = pos !== "rechts" || f > .999;
+  return (l ? `<span class="ab-rand links" data-rand="l"></span>` : "") + (r ? `<span class="ab-rand rechts" data-rand="r"></span>` : "");
+}
+const RASTER = [1, .75, 2 / 3, .5, 1 / 3, .25];
+function randZiehen(ev, id, seite) {
+  ev.preventDefault(); ev.stopPropagation();
+  const b = doc.bs.find(x => x.id === id); if (!b) return;
+  const bsEl = ev.target.closest(".ab-bs"), seiteEl = ev.target.closest(".ab-seite");
+  const sr = seiteEl.getBoundingClientRect(), mm = sr.width / L.W, r = bsEl.getBoundingClientRect();
+  const links = (r.left - sr.left) / mm + 1.5, rechts = (r.right - sr.left) / mm - 1.5, mitte = (links + rechts) / 2;
+  const pos0 = b.pos || "links", voll = bruch(b) > .999;
+  merken();
+  const label = document.createElement("div"); label.className = "ab-geist"; document.body.appendChild(label);
+  document.body.classList.add("ab-zieht-breite");
+  const mv = m => {
+    const x = (m.clientX - sr.left) / mm;
+    let w;
+    if (pos0 === "mitte" && !voll) w = 2 * Math.abs(x - mitte);
+    else if (seite === "r") w = x - links;
+    else w = rechts - x;
+    if (voll) b.pos = seite === "r" ? "links" : "rechts";
+    let f = (w + ABSTAND) / (L.cw + ABSTAND);
+    const schnapp = RASTER.find(s => Math.abs(s - f) < .018);
+    if (schnapp) f = schnapp;
+    f = Math.max(.15, Math.min(1, f));
+    b.bf = Math.round(f * 1000) / 1000; delete b.br;
+    label.textContent = schnapp ? ({ 1: "ganz", .75: "¾", .5: "½", .25: "¼" }[schnapp] || (schnapp > .6 ? "⅔" : "⅓")) : Math.round(f * 100) + " %";
+    label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
+    planeRender();
+  };
+  const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); label.remove(); document.body.classList.remove("ab-zieht-breite"); geaendert(true); };
+  document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
 }
 
 /* ---------- Ziehen (Bibliothek → Blatt, Bausteine umsortieren, freie Bilder) ---------- */
@@ -320,7 +358,11 @@ function felder(liste, d, ziel) {
       case "wuerfel": return `<div class="ab-f"><button class="knopf ab-wuerfel" data-a="wuerfel">${IC.wuerfel}${esc(f.l || "Neu würfeln")}</button></div>`;
       case "knopf": return `<div class="ab-f"><button class="knopf ${f.gefahr ? "gefahr" : ""}" data-a="${f.a}">${esc(f.l)}</button></div>`;
       case "bild": return `<div class="ab-f ab-bildwahl">${d.src ? `<img src="${esc(d.src)}" alt="">` : ""}<div class="reihe"><button class="knopf" data-a="hochladen">${IC.laden}Hochladen</button><button class="knopf" data-a="galerie">Aus der Galerie</button></div></div>`;
-      case "breite": return `<div class="ab-f"><label>Breite</label><div class="ab-seg" data-k="br">${Object.keys(BRUCH).map(v => `<button data-v="${v}" class="${(d.br || "1") === v ? "an" : ""}">${v === "1" ? "ganz" : v.replace("/", "⁄")}</button>`).join("")}</div></div>`;
+      case "breite": {
+        const f = bruch(d);
+        return `<div class="ab-f"><label>Breite <small>${Math.round(f * 100)} %</small></label><div class="ab-seg" data-breite>${Object.entries(BRUCH).map(([v, n]) => `<button data-v="${n}" class="${Math.abs(f - n) < .005 ? "an" : ""}">${v === "1" ? "ganz" : v.replace("/", "⁄")}</button>`).join("")}</div></div>`
+          + (f < .999 ? `<div class="ab-f"><label>Position</label><div class="ab-seg" data-k="pos">${[["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"]].map(([v, n]) => `<button data-v="${v}" class="${(d.pos || "links") === v ? "an" : ""}">${n}</button>`).join("")}</div></div>` : "");
+      }
       case "anw": {
         const def = B[d.typ];
         return `<div class="ab-f">${`<label>${def.anwLang ? "Aufgabe" : "Arbeitsanweisung"}</label>`}${werkzeugRich()}<textarea data-k="anw" rows="${def.anwLang ? 3 : 2}">${esc(d.anw ?? "")}</textarea>
@@ -354,6 +396,7 @@ function bindeFelder(box, d, istBaustein) {
   $$("input[type=checkbox][data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.checked, false, true));
   $$("select[data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.value, false, true));
   $$(".ab-seg[data-k]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; setze(seg, seg.dataset.k, bt.dataset.v, false, true); });
+  $$(".ab-seg[data-breite]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d.bf = +bt.dataset.v; delete d.br; geaendert(true); });
   $$(".ab-seg[data-mehr]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d[seg.dataset.mehr] = { ...(d[seg.dataset.mehr] || {}), [bt.dataset.v]: !d[seg.dataset.mehr]?.[bt.dataset.v] }; geaendert(true); });
   $$(".ab-sym [data-sym]", box).forEach(bt => bt.onclick = () => { merken(); const s = new Set(d.sym || []); s.has(bt.dataset.sym) ? s.delete(bt.dataset.sym) : s.add(bt.dataset.sym); d.sym = [...s]; geaendert(true); });
   $$(".ab-sterne [data-niveau]", box).forEach(bt => bt.onclick = () => { merken(); const n = +bt.dataset.niveau; d.niveau = d.niveau === n ? n - 1 : n; geaendert(true); });
@@ -609,6 +652,8 @@ function binden() {
     if (wz) return;
     const fr = e.target.closest(".ab-frei");
     if (fr) { const f = doc.frei.find(x => x.id === fr.dataset.frei); if (wahlFrei !== f.id) { wahlFrei = f.id; wahl = null; zeigeEig(); $$(".ab-frei").forEach(el => el.classList.toggle("gewaehlt", el.dataset.frei === f.id)); $$(".ab-bs.gewaehlt").forEach(el => el.classList.remove("gewaehlt")); } freiZiehen(e, f, e.target.closest(".ab-griff") ? "groesse" : "ort"); return; }
+    const rand = e.target.closest(".ab-rand");
+    if (rand) { randZiehen(e, rand.closest(".ab-bs").dataset.id, rand.dataset.rand); return; }
     if (e.target.closest(".ab-kopfwahl")) { if (!e.target.closest(".ab-bs-wz") && wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } return; }
     const bs = e.target.closest(".ab-bs");
     if (bs) {
