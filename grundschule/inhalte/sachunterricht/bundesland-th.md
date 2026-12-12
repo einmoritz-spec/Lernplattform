@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Das grüne Herz Deutschlands: Landkreise, Städte, Flüsse, Thüringer Wald und Kultur.
 laender: th
 lehrplan: th15-s-18
-bild: sachunterricht/bundesland.svg
+bild: sachunterricht/bundesland-th.svg
 schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise
 ---
 ## Sachinfo
@@ -58,7 +58,7 @@ Gedenkstätte **Buchenwald** bei Weimar erinnert an die NS-Zeit. Kinder erleben 
 Auf dem **Rennsteig** kann man weit durch den Thüringer Wald wandern.
 
 ## Bilder
-![Bundesland mit Hauptstadt und Fluss](sachunterricht/bundesland.svg)
+![Thüringen mit Landeshauptstadt, Flüssen und höchstem Berg](sachunterricht/bundesland-th.svg)
 
 ## Aufgaben
 - ★ Wie heißt die Landeshauptstadt von Thüringen? => Erfurt
