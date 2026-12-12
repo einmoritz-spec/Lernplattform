@@ -151,7 +151,7 @@ function vorschlaege(t) {
   if (tPaare.length >= 6) {
     const nomen = tPaare.filter(p => /^[A-ZÄÖÜ]/.test(p.w) && p.w.length <= 9).slice(0, 6).map(p => p.w);
     if (nomen.length >= 4) add("buchstabensalat", { woerter: nomen.join(", ") }, tName);
-    if (!SPEZIAL[key]?.some(s => s[0] === "abc")) add("abc", { woerter: tPaare.slice(6, 12).map(p => p.w).join(", ") }, tName);
+    if (!SPEZIAL[key]?.some(s => s[0] === "abc")) add("abc", { woerter: (tPaare.length >= 12 ? tPaare.slice(6, 12) : tPaare.slice(-6)).map(p => p.w).join(", ") }, tName);
   }
   // 5. Werken: eigenes Werkstück einschätzen
   if (t.fach === "werken" && !out.some(v => v.typ === "selbst")) add("selbst", { text: "So gut ist mein Werkstück gelungen:", art: "sterne" });
