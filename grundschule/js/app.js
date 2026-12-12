@@ -132,8 +132,7 @@ function zeigeStart() {
     </section>
     <section class="faecher" style="grid-template-columns:repeat(${faecherSichtbar().length},1fr)">${faecherSichtbar().map(f => `
       <a class="fach-karte fk-${f}" href="#/${f}"><div class="bild"><img src="bilder/start-${f}.svg" alt=""></div>
-      <div class="unten"><span class="zahl">${zahl(f)} Themen</span><h2>${fachName(f)}</h2>
-      <div class="bereiche">${FAECHER[f].bereiche.map(b => `<span>${b[1]}</span>`).join("")}</div></div></a>`).join("")}
+      <div class="unten"><span class="zahl">${zahl(f)} Themen</span><h2>${fachName(f)}</h2></div></a>`).join("")}
     </section>
     <section class="start-unten">${zul.length ? `<h3>Zuletzt angesehen</h3><div class="zuletzt">${zul.map(t =>
       `<a href="#/thema/${t.fach}/${t.id}"><img src="${esc(t.bild)}" alt="">${esc(t.titel)}</a>`).join("")}</div>` : ""}</section>`;
