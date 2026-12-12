@@ -47,7 +47,7 @@ async function route(){
     if(a === 'wortliste'){ setNav({ page: a }); return wordListView(main); }
     if(a === 'karteikarten'){ setNav({ page: a }); return flashcardsView(main, b && c ? `${b}/${c}` : null); }
     if(a === 'uebertragen' && b){ setNav({ page: a }); document.title = 'Lernstand übernehmen · Englisch'; return transferView(main, parts.slice(1).join('/')); }
-    if(a === 'lernpfad'){ setNav({ page: a }); document.title = 'Lernpfad · Englisch'; return learnPathView(main, b); }
+    if(a === 'lernpfad'){ setNav({ page: a }); document.title = 'Lernpfad · Englisch'; return learnPathView(main, b, c, d); }
     if(a === 'vokabeltest'){ setNav({ page: 'wortliste' }); return vocabTestView(main); }
     if(a === 'trainer'){ setNav({ page: a }); document.title = 'Trainer · Englisch'; return trainerView(main); }
     if(a === 'statistik'){ setNav({ page: a }); return statsView(main); }

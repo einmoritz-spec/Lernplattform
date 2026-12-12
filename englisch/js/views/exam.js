@@ -53,11 +53,11 @@ export async function examView(entry, main){
   start.querySelector('[data-start]').addEventListener('click', async () => {
     const grade = +start.querySelector('select').value;
     const items = (await pool(entry.mode, grade)).slice(0, conf.n).map(it => entry.mode === 'mc' ? shuffleOptions(it) : it);
-    run(entry, main, conf, items, id);
+    run(entry, main, conf, items, id, grade);
   });
 }
 
-function run(entry, main, conf, items, id){
+function run(entry, main, conf, items, id, grade){
   let left = conf.min * 60, submitted = false;
   main.innerHTML = pageHead({ title: conf.label, meta: conf.text });
   const bar = el(`<div class="exam-bar"><span class="time"></span><button class="btn" data-submit>Abgeben</button><span class="result" style="font-weight:700"></span></div>`);
@@ -103,7 +103,7 @@ function run(entry, main, conf, items, id){
     }
     const pct = Math.round(c / items.length * 100), passed = pct >= 80;
     store.save(id, c, items.length);
-    if(passed) store.markDone(id);
+    if(passed){ store.markDone(id); store.markDone(`${entry.key}/klasse-${grade}`); }
     const res = bar.querySelector('.result');
     res.textContent = `${c} / ${items.length} richtig (${pct} %) – ${passed ? 'bestanden!' : 'noch nicht bestanden'}`;
     res.style.color = passed ? 'var(--ok)' : 'var(--bad)';
@@ -150,7 +150,7 @@ async function classTestView(entry, main){
     if(!keys.length){ toastMsg(card, 'Bitte mindestens ein Thema auswählen.'); return; }
     const n = +card.querySelector('[data-n]').value, timed = card.querySelector('[data-time]').checked;
     const items = await classPool(keys, n);
-    runMixed(entry, main, items, id, timed ? 45 : 0);
+    runMixed(entry, main, items, id, timed ? 45 : 0, { gradeId: `${entry.key}/klasse-${grade}` });
   });
 }
 function toastMsg(card, msg){ let p = card.querySelector('.ka-msg'); if(!p){ p = el('<p class="ka-msg"></p>'); card.prepend(p); } p.textContent = msg; }
@@ -178,10 +178,11 @@ async function classPool(keys, n){
   return shuffle(out);
 }
 
-function runMixed(entry, main, items, id, minutes){
+function runMixed(entry, main, items, id, minutes, opt = {}){
   clearInterval(timer);
   let left = minutes * 60, submitted = false;
-  main.innerHTML = pageHead({ title: 'Klassenarbeit', meta: `${items.length} Aufgaben${minutes ? ` · ${minutes} Minuten` : ''}` });
+  main.innerHTML = pageHead({ title: opt.title || 'Klassenarbeit', meta: opt.meta || `${items.length} Aufgaben${minutes ? ` · ${minutes} Minuten` : ''}` });
+  if(opt.back) main.prepend(el(opt.back));
   const bar = el(`<div class="exam-bar"><span class="time"></span><button class="btn" data-submit>Abgeben</button><span class="result" style="font-weight:700"></span></div>`);
   const card = el(`<section class="card"></section>`);
   main.append(bar, card);
@@ -217,12 +218,30 @@ function runMixed(entry, main, items, id, minutes){
     });
     const pct = Math.round(c / items.length * 100), note6 = NOTE(pct);
     store.save(id, c, items.length);
-    if(note6 <= 2) store.markDone(id);
     const res = bar.querySelector('.result');
-    res.innerHTML = `${c} / ${items.length} Punkte (${pct} %) · <span class="ka-note n${note6}">Note ${note6}</span>`;
     const btn = bar.querySelector('[data-submit]');
-    btn.innerHTML = `${icon('reset')} Neue Klassenarbeit`; btn.onclick = () => classTestView(entry, main);
+    if(opt.review){
+      const passed = pct >= 80;
+      if(passed) store.markDone(id);
+      res.textContent = `${c} / ${items.length} richtig (${pct} %) – ${passed ? 'geschafft!' : 'ab 80 % ist die Etappe abgeschlossen'}`;
+      res.style.color = passed ? 'var(--ok)' : 'var(--bad)';
+      btn.innerHTML = `${icon('reset')} Neue Runde`; btn.onclick = opt.again;
+    } else {
+      if(note6 <= 2){ store.markDone(id); if(opt.gradeId) store.markDone(opt.gradeId); }
+      res.innerHTML = `${c} / ${items.length} Punkte (${pct} %) · <span class="ka-note n${note6}">Note ${note6}</span>`;
+      btn.innerHTML = `${icon('reset')} Neue Klassenarbeit`; btn.onclick = () => classTestView(entry, main);
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
   bar.querySelector('[data-submit]').addEventListener('click', submit, { once: true });
+}
+
+// ------------------------------------------------------------------ Wiederholung am Ende einer Lernpfad-Etappe
+// Gemischte Aufgaben aus Grammatik und Wortschatz der Etappe, ohne Zeitlimit; ab 80 % gilt die Etappe als wiederholt.
+export async function reviewView(main, { keys, id, title, back, n = 12 }){
+  clearInterval(timer);
+  const items = await classPool(keys, n);
+  if(!items.length){ main.innerHTML = pageHead({ title }); main.append(el(`<section class="card"><p class="empty">Zu dieser Etappe gibt es keine Wiederholungsaufgaben.</p></section>`)); return; }
+  runMixed(null, main, items, id, 0, { review: true, title, back, meta: `${items.length} gemischte Aufgaben aus der Etappe · ab 80 % geschafft`,
+    again: () => reviewView(main, { keys, id, title, back, n }) });
 }

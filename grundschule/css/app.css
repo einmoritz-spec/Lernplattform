@@ -79,11 +79,8 @@ body.start .reiter a:hover{color:#fff}
 body.start .knoepfe button{color:rgba(255,255,255,.85)}
 body.start .knoepfe button:hover{background:rgba(255,255,255,.15);color:#fff}
 body.start .land-knopf{color:rgba(255,255,255,.8)}
-body.start .logo-wahl{opacity:0;transition:opacity .2s}
-body.start #kopf:hover .logo-wahl{opacity:1}
 body.start.gescrollt #kopf{background:rgba(250,248,244,.96);box-shadow:0 1px 0 var(--linie)}
 body.start.gescrollt .reiter a,body.start.gescrollt .knoepfe button,body.start.gescrollt .land-knopf{color:var(--grau)}
-body.start.gescrollt .logo-wahl{opacity:1}
 body.start [data-tip]::after{background:rgba(0,0,0,.35);color:#fff}
 body.start.gescrollt [data-tip]::after{background:rgba(250,248,244,.92);color:var(--grau)}
 
