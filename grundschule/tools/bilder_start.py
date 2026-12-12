@@ -97,13 +97,13 @@ def kachel(x, y, inhalt, rot=0, a=76):
 
 
 def held():
-    Wd, Hd = 1600, 560
+    Wd, Hd = 1600, 495
     v, gl = uid("v"), uid("g")
     o = (f'<defs>{verlauf(v, "#3f74d6", "#a6d6f6")}<radialGradient id="{gl}"><stop offset="0" stop-color="#fff3b0" stop-opacity=".9"/>'
          f'<stop offset="1" stop-color="#fff3b0" stop-opacity="0"/></radialGradient></defs>')
     o += R(0, 0, Wd, Hd, f"url(#{v})", 0, None)
     o += C_(1390, 112, 150, f"url(#{gl})", None) + sonne(1390, 112, 50)
-    o += wolke(300, 96, 1.5) + wolke(1010, 70, 1.1) + wolke(1560, 250, .9)
+    o += wolke(560, 64, 1.0) + wolke(1010, 70, 1.1) + wolke(1560, 250, .9)
     o += "".join(VK.schwalbe(x, y, .22, r) for x, y, r in [(1010, 175, -20), (1050, 150, -10), (1070, 195, -25)])
     # Hügel
     o += P("M-10 392 Q260 328 560 372 T1120 344 T1620 360 V570 H-10Z", "#9bd6a6", INK, 3)
@@ -115,10 +115,10 @@ def held():
     o += "".join(gras(x, y, 1.1) for x, y in [(120, 452), (360, 446), (690, 450), (1560, 452)])
     o += blume(230, 456, .75, "#ef6f8f") + blume(276, 462, .6, "#ffffff", "#ffc93c") + tulpe(480, 458, .7) + blume(760, 462, .7, "#8b5cf6")
     # schwebende Lernkärtchen
-    o += kachel(870, 120, T("1+1", 0, 11, 30, "#2d6cdf"), -10)
-    o += kachel(820, 300, T("Aa", 0, 13, 36, "#e2513b"), 8)
-    o += kachel(720, 210, G(P("M-22 10 Q-4 -24 24 -16 Q14 16 -22 10Z", "#43a868", INK, 2.2) + P("M-22 10 L14 -10", "none", INK, 1.4)), -6, 70)
-    o += kachel(730, 70, P("M0 -20 L6 -6 L21 -6 L9 4 L13 19 L0 10 L-13 19 L-9 4 L-21 -6 L-6 -6Z", "#ffc93c", INK, 2.2), 12, 64)
+    o += kachel(920, 112, T("1+1", 0, 11, 30, "#2d6cdf"), -10)
+    o += kachel(852, 262, T("Aa", 0, 13, 36, "#e2513b"), 8)
+    o += kachel(752, 196, G(P("M-22 10 Q-4 -24 24 -16 Q14 16 -22 10Z", "#43a868", INK, 2.2) + P("M-22 10 L14 -10", "none", INK, 1.4)), -6, 70)
+    o += kachel(790, 64, P("M0 -20 L6 -6 L21 -6 L9 4 L13 19 L0 10 L-13 19 L-9 4 L-21 -6 L-6 -6Z", "#ffc93c", INK, 2.2), 12, 64)
     s = svg(o, Wd, Hd)
     return s.replace(f'width="{Wd}" height="{Hd}"', f'width="{Wd}" height="{Hd}" preserveAspectRatio="xMidYMid slice"', 1)
 
