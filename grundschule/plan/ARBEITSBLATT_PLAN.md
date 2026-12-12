@@ -32,7 +32,7 @@ Bei allen Mathe-Bausteinen einstellbar statt nur Zufall (Grundlage: Wittmann & M
 
 ## Weitere Bausteine (Recherche Dez. 2026, Reihenfolge)
 1. Schaubild beschriften (Bild aus der Galerie, Beschriftungspunkte ziehen)
-2. Zauberdreieck/Zauberquadrat, Zahlen legen mit Ziffernkarten, Rechenschlange, Zahlenrätsel „Wer bin ich?“
+2. [x] Zauberdreieck (3 oder 4 Kreise je Seite, Zahlenreihe wählbar), Zauberquadrat (ergänzen, alle Zahlen wachsen, prüfen), Rechenschlange (vorwärts, rückwärts, Rechenschritte finden), Ziffernkarten, Zahlenrätsel „Wer bin ich?“; bei „Zielzahl treffen“ stehen die Lösungen im Lösungsblatt direkt in den Figuren
 3. Geometrie: Geobrett/Punktraster, Würfelnetze, Ansichten zuordnen, Wege im Gitter, Größen umwandeln
 4. Deutsch: Fragen zum Text, Wortarten sortieren, Satzglieder/Umstellprobe, Zeitformen, wörtliche Rede, Wortfeld, Reime, Silbenteppich/Lesepyramide, Bildergeschichte ordnen, Dosendiktat, Elfchen/Akrostichon
 5. Sachunterricht: Kreislauf ergänzen, Zeitleiste, Beobachtungstagebuch, Venn-Vergleich, Bestimmungsschlüssel, Beetplan/Saatkalender
