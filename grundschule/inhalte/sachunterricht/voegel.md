@@ -57,7 +57,20 @@ Vögel haben **Federn**, einen **Schnabel** und legen **Eier**. Am Schnabel erke
 Manche Vögel fliegen im Herbst in den Süden. Das sind **Zugvögel**, zum Beispiel der **Storch**.
 
 ## Bilder
-![Rotkehlchen auf dem Ast](sachunterricht/vogel.svg)
+![Schnabelformen und Nahrung](sachunterricht/vogel-schnaebel.svg)
+![Körperbau eines Vogels](sachunterricht/vogel-koerperbau.svg)
+![Federarten](sachunterricht/vogel-federn.svg)
+![Rotkehlchen](sachunterricht/vogel.svg)
+![Amsel (Männchen)](sachunterricht/vogel-amsel.svg)
+![Kohlmeise](sachunterricht/vogel-kohlmeise.svg)
+![Blaumeise](sachunterricht/vogel-blaumeise.svg)
+![Haussperling (Männchen)](sachunterricht/vogel-spatz.svg)
+![Buchfink (Männchen)](sachunterricht/vogel-buchfink.svg)
+![Elster](sachunterricht/vogel-elster.svg)
+![Buntspecht](sachunterricht/vogel-buntspecht.svg)
+![Star](sachunterricht/vogel-star.svg)
+![Weißstorch – Zugvogel](sachunterricht/vogel-storch.svg)
+![Rauchschwalbe – Zugvogel](sachunterricht/vogel-schwalbe.svg)
 
 ## Aufgaben
 - ★ Nenne vier Vögel aus deiner Umgebung. => z. B. Amsel, Meise, Spatz, Taube
