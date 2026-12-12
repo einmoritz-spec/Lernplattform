@@ -15,7 +15,7 @@ function payload(withMistakes){
   const p = read('progress', {}), prog = {};
   for(const k in p) prog[k] = [p[k].best || 0, p[k].total || 0, p[k].done ? 1 : 0];
   const s = read('settings', {});
-  return { v: 1, p: prog, w: read('words', []).map(w => [w.en, w.de, w.source || '']), l: read('leitner', {}), d: read('dict', {}),
+  return { v: 1, p: prog, w: read('words', []).map(w => [w.en, w.de, w.source || '', ...(w.forms ? [w.forms.past, w.forms.pp] : [])]), l: read('leitner', {}), d: read('dict', {}),
     s: read('speed', {}), k: s.klasse || null, x: Object.keys(read('manual', {})), ...(withMistakes ? { m: read('mistakes', []) } : {}) };
 }
 // Link enthält immer alles; der QR-Code nur, solange er noch gut lesbar ist
@@ -55,7 +55,11 @@ export function merge(o){
   }
   write('progress', p);
   const words = read('words', []), have = new Set(words.map(w => w.en.toLowerCase()));
-  o.w.forEach(([en, de, source]) => { if(!have.has(en.toLowerCase())){ words.push({ en, de, source, date: '' }); have.add(en.toLowerCase()); } });
+  o.w.forEach(([en, de, source, past, pp]) => {
+    const forms = past ? { forms: { past, pp } } : {};
+    if(!have.has(en.toLowerCase())){ words.push({ en, de, source, date: '', ...forms }); have.add(en.toLowerCase()); }
+    else if(past){ const w = words.find(x => x.en.toLowerCase() === en.toLowerCase()); if(!w.forms) w.forms = forms.forms; }
+  });
   write('words', words);
   const l = read('leitner', {}); for(const k in o.l) l[k] = Math.max(l[k] || 1, o.l[k]); write('leitner', l);
   write('dict', { ...o.d, ...read('dict', {}) });
