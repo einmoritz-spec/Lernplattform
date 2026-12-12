@@ -1511,6 +1511,10 @@ a.nb-chip:hover{background:#f8d9d2}
 .sp-res span{font-size:13px;color:var(--muted)}
 .sp-idle:has(.sp-res){display:grid;grid-template-columns:auto auto;justify-content:center;column-gap:10px}
 .sp-idle:has(.sp-res) .sp-rec,.sp-idle:has(.sp-res) .sp-info,.sp-idle:has(.sp-res) .sp-go{grid-column:1/-1;justify-self:center}
+.sp-pick{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.sp-idle:has(.sp-res) .sp-pick{grid-column:1/-1;justify-self:center}
+.sp-chip{border:1.5px solid var(--line-strong);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-weight:700;font-size:14.5px;color:var(--muted);cursor:pointer}
+.sp-chip.on{background:var(--navy-800);border-color:var(--navy-800);color:#fff}
 .sp-rec{font-weight:700;color:var(--ok)}
 .sp-info{display:flex;gap:18px;color:var(--muted);font-size:14.5px}
 .sp-info span{display:inline-flex;align-items:center;gap:6px}
@@ -1549,6 +1553,8 @@ a.nb-chip:hover{background:#f8d9d2}
 .rt-tabs.open .rt.done{display:flex}
 @media (max-width:700px){
   .sp-q{font-size:25px}
+  .sp-pick{gap:4px}
+  .sp-chip{padding:6px 7px;font-size:12px}
   .sp-top{gap:6px}
   .sp-n{padding:0 8px}
 }
