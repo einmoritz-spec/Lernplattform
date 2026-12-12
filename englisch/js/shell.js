@@ -23,10 +23,14 @@ export function renderSubbar(tab, activeArea){
     // Handy: nur der aktive Unterbereich in einer Zeile, Pfeil klappt die Liste auf
     + (t.areas.length > 1 ? `<button type="button" class="sub-pick" aria-label="Unterbereiche zeigen" aria-expanded="false"><svg aria-hidden="true"><use href="#i-cdown"/></svg></button>` : '') : '';
   const pick = sb.querySelector('.sub-pick');
-  if(pick) pick.addEventListener('click', () => {
-    const open = sb.classList.toggle('open');
-    pick.setAttribute('aria-expanded', open);
-  });
+  const mobil = () => window.matchMedia('(max-width:700px)').matches;
+  const umschalten = () => { const open = sb.classList.toggle('open'); if(pick) pick.setAttribute('aria-expanded', open); };
+  if(pick) pick.addEventListener('click', umschalten);
+  // Handy: Klick auf die ganze aktive Zeile klappt die Auswahl auf/zu (statt nur auf den Pfeil)
+  const aktiv = sb.querySelector('.sub.active');
+  if(aktiv && pick) aktiv.addEventListener('click', e => { if(mobil()){ e.preventDefault(); umschalten(); } });
+  // Auswahl eines anderen Bereichs schließt die Liste
+  sb.querySelectorAll('.sub:not(.active)').forEach(a => a.addEventListener('click', () => sb.classList.remove('open')));
 }
 // Unterleiste kann auf schmalen Bildschirmen umbrechen: echte Höhe als --sub übernehmen
 let subObs = null;
