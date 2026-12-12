@@ -295,3 +295,30 @@ body.ab-zieht-hoehe,body.ab-zieht-hoehe *{cursor:ns-resize!important;user-select
 .ab-meldung.arbeitet{display:flex;align-items:center;gap:10px}
 .ab-dreh{width:15px;height:15px;border-radius:50%;border:2.5px solid rgba(255,255,255,.3);border-top-color:#fff;animation:ab-dreh .8s linear infinite;flex:none}
 @keyframes ab-dreh{to{transform:rotate(360deg)}}
+
+/* Alle Blätter */
+.ab-alle.aktiv{color:var(--akzent)}
+.ab-alle-seite{max-width:1400px;margin:0 auto;padding:22px 28px 60px}
+.ab-alle-leiste{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.ab-alle-leiste .ab-bib-suche{flex:1 1 220px;max-width:340px}
+.ab-alle-leiste select{height:36px;border-radius:10px;border:1px solid #dde2e8;background:#fff;padding:0 10px;font:inherit;font-size:14px}
+.ab-seg.klein{display:inline-flex;width:auto}
+.ab-seg.klein button{padding:0 12px;font-size:13.5px;white-space:nowrap}
+.ab-alle-ordner{font-size:15px;font-weight:650;margin:22px 0 10px;display:flex;gap:8px;align-items:baseline}
+.ab-alle-ordner small{color:var(--grau);font-weight:400;font-size:12.5px}
+.ab-alle-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px}
+.ab-karte{position:relative;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(20,30,40,.08),0 0 0 1px rgba(20,30,40,.06);cursor:pointer;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.ab-karte:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(20,30,40,.12),0 0 0 1px rgba(20,30,40,.06)}
+.ab-karte-bild{aspect-ratio:210/297;background:#f3f5f7;border-bottom:1px solid #eef1f4;overflow:hidden}
+.ab-karte-bild svg{display:block;width:100%;height:auto;fill:#16202b;stroke:none;stroke-width:0}
+.ab-karte-text{padding:9px 11px 11px;display:grid;gap:2px}
+.ab-karte-text b{font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ab-karte-text span{font-size:12px;color:var(--grau)}
+.ab-karte-wz{position:absolute;top:6px;right:6px;display:flex;gap:2px;opacity:0;transition:opacity .15s}
+.ab-karte:hover .ab-karte-wz{opacity:1}
+.ab-karte-wz .ab-ik{width:30px;height:30px;background:rgba(255,255,255,.92);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+@media (hover:none){.ab-karte-wz{opacity:1}}
+.ab-alle-leer{padding:60px 0;text-align:center;color:var(--grau)}
+a.ab-alle{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;color:var(--grau)}
+a.ab-alle svg{width:18px;height:18px}
+a.ab-alle:hover{color:var(--tinte);background:rgba(255,255,255,.7)}

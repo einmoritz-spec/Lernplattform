@@ -74,13 +74,14 @@ function anweisung(b, c, nr) {
 
 /* einen Baustein rendern (mit Zwischenspeicher) */
 function rendere(b, c, nr) {
-  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + "|" + nr;
+  const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
+  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + "|" + nr + "|" + JSON.stringify(lhB) + JSON.stringify(lhA);
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
   let r;
   try {
-    const body = def ? def.render(b, c) : { h: 8, svg: "" };
-    const a = def ? anweisung(b, c, nr) : null;
+    const body = def ? AB.mitLesehilfe(lhB, () => def.render(b, c)) : { h: 8, svg: "" };
+    const a = def ? AB.mitLesehilfe(lhA, () => anweisung(b, c, nr)) : null;
     // Klick irgendwo auf den Baustein → passendes Feld in der Seitenleiste
     const haupt = def && (def.haupt || ((def.f || []).find(f => ["lang", "raster", "text"].includes(f.t) && f.k && (!f.wenn || f.wenn(b))) || (def.f || []).find(f => f.k && f.t !== "wuerfel" && (!f.wenn || f.wenn(b))))?.k);
     const feld = haupt && body.h ? { t: "feld", k: haupt, x: 0, y: 0, w: c.w, h: body.h } : null;
