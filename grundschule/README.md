@@ -23,7 +23,7 @@ Nach dem Bearbeiten die Daten neu bauen:
 python3 tools/build.py
 ```
 
-Das Skript prüft auch, ob jeder Lehrplan-Verweis existiert.
+Das Skript prüft auch, ob jeder Lehrplan-Verweis existiert – und bricht ab, wenn in einem Abschnitt eine Zwischenüberschrift, ein Listenpunkt oder ein Absatz doppelt vorkommt. Neue Inhalte immer in die vorhandenen Unterpunkte einarbeiten, nie unten anhängen.
 
 ### Aufbau einer Lehrplandatei
 

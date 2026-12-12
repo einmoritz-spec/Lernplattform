@@ -8,43 +8,22 @@ bild: deutsch/lesestrategien.svg
 schlagworte: Lesestrategien, Leseverstehen, markieren, Schlüsselwörter, Überschriften, Vorwissen, Fragen an den Text, überfliegen, Lesedetektive
 ---
 ## Sachinfo
-Lesestrategien helfen, Texte **aktiv** zu verstehen. Sie werden explizit vermittelt, vorgemacht (lautes Denken) und geübt.
-
-### Vor dem Lesen
-- Überschrift und Bilder betrachten
-- **Vorwissen** aktivieren: Was weiß ich schon?
-- Erwartungen und Fragen formulieren
-
-### Während des Lesens
-- Unbekannte Wörter klären (Kontext, Nachfragen, Nachschlagen)
-- **Schlüsselwörter markieren**
-- Abschnittsweise lesen und Zwischenüberschriften finden
-- Randnotizen machen
-
-### Nach dem Lesen
-- Den Inhalt mit eigenen Worten **zusammenfassen**
-- Fragen beantworten
-- Über den Text sprechen
+### Strategien machen Lesen sichtbar
+Lesestrategien sind **Werkzeuge**, die helfen, Texte **aktiv** zu verstehen. Sie werden explizit vermittelt, vorgemacht (lautes Denken) und in drei Phasen geübt:
+- **Vor dem Lesen:** Überschrift und Bilder betrachten, **Vorwissen** aktivieren („Was weiß ich schon?“), Erwartungen und Fragen formulieren („Worum geht es?“).
+- **Beim Lesen:** abschnittsweise lesen, Zwischenüberschriften finden, unbekannte Wörter klären (Kontext, Nachfragen, Nachschlagen), Schlüsselwörter unterstreichen, Randnotizen machen, Bilder im Kopf entstehen lassen, Fragen stellen.
+- **Nach dem Lesen:** den Inhalt mit eigenen Worten **zusammenfassen**, Fragen beantworten, über den Text sprechen, Meinung bilden, Text mit eigenen Erfahrungen verbinden.
 
 ### Lesetechniken (Klasse 3/4)
-**Überfliegendes** Lesen (Worum geht es?), **selektives** Lesen (gezielt Information suchen), **genaues** Lesen.
-
-> Bekannte Programme nennen die Strategien „Lesedetektive“ mit Symbolen (Lupe, Glühbirne …).
-
-### Strategien machen Lesen sichtbar
-Lesestrategien sind **Werkzeuge**, die helfen, Texte aktiv zu verstehen. Sie lassen sich in drei Phasen üben:
-- **Vor dem Lesen:** Überschrift und Bilder betrachten, Vorwissen aktivieren, Fragen stellen („Worum geht es?“).
-- **Beim Lesen:** Abschnitte bilden, Unbekanntes markieren, Schlüsselwörter unterstreichen, Bilder im Kopf, Fragen stellen.
-- **Nach dem Lesen:** Zusammenfassen, Fragen beantworten, Meinung bilden, Text mit eigenen Erfahrungen verbinden.
-
-### Lesetechniken
-**Überfliegen** (schnell nach Stichwörtern suchen), **genau lesen**, **Zeilen- und Abschnittslesen**, **Markieren** mit Farben, **Randnotizen**. In Klasse 3/4 kommen **Schlüsselwörter und Stichwortzettel** dazu.
+**Überfliegendes** Lesen (Worum geht es? Schnell nach Stichwörtern suchen), **selektives** Lesen (gezielt Information suchen), **genaues** Lesen, **Zeilen- und Abschnittslesen**, **Markieren** mit Farben, **Randnotizen**. In Klasse 3/4 kommen **Schlüsselwörter und Stichwortzettel** dazu.
 
 ### Lautes Denken
 Die Lehrkraft (später die Kinder) denkt beim Lesen **laut**: „Das Wort kenne ich nicht, ich lese weiter und schaue, ob ich es verstehe.“ So lernen Kinder, **Verstehen zu überwachen**.
 
 ### Reziprokes Lesen
-In Vierergruppen: **Zusammenfassen – Fragen stellen – Klären – Vorhersagen**. Rollen wechseln. Diese Methode ist gut erforscht und fördert Verständnis nachweislich.
+In Vierergruppen: **Zusammenfassen – Fragen stellen – Klären – Vorhersagen**. Die Rollen wechseln. Diese Methode ist gut erforscht und fördert das Verständnis nachweislich.
+
+> Bekannte Programme nennen die Strategien „Lesedetektive“ mit Symbolen (Lupe, Glühbirne …).
 
 ## Typische Fehler
 - Alles markieren.
@@ -72,12 +51,9 @@ Danach: Erzähle mit eigenen Worten, worum es ging.
 - ★★★ Vergleiche zwei Texte zum gleichen Thema. => individuell
 
 ## Unterrichtsideen
-- **Lesedetektive** mit Strategiekarten.
-- **Lautes Denken:** Die Lehrkraft liest und spricht ihre Gedanken aus.
-- **Reziprokes Lesen** in Vierergruppen (Fragen, Klären, Zusammenfassen, Vorhersagen).
 - **Lesedetektive mit Strategiekarten:** Karten mit Aufgaben pro Phase.
-- **Lautes Denken:** Lehrkraft und Kinder zeigen, wie sie Texte erschließen.
-- **Reziprokes Lesen in Vierergruppen:** Fragen, Klären, Zusammenfassen, Vorhersagen.
+- **Lautes Denken:** Die Lehrkraft liest und spricht ihre Gedanken aus. Lehrkraft und Kinder zeigen, wie sie Texte erschließen.
+- **Reziprokes Lesen** in Vierergruppen (Fragen, Klären, Zusammenfassen, Vorhersagen).
 - **Textlupe:** Schlüsselwörter, Überschriften, Abschnitte markieren.
 - **Fragen an den Text:** Wer? Was? Wo? Wann? Warum?
 - **Lesetagebuch:** Fragen, Notizen und Gedanken festhalten.
@@ -102,8 +78,6 @@ Danach: Erzähle mit eigenen Worten, worum es ging.
 - Schlüsselwort: besonders wichtiges Wort
 - überfliegen: schnell lesen, um das Thema zu erfassen
 - Strategie: Planvolles Vorgehen
-- Schlüsselwort: Wichtiges Wort im Text
-- überfliegen: Schnell nach Wichtigem suchen
 - zusammenfassen: Kurz das Wichtigste sagen
 
 ## Bücher und Medien

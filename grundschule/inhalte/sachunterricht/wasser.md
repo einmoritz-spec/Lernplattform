@@ -8,36 +8,30 @@ bild: sachunterricht/wasserkreislauf.svg
 schlagworte: Wasser, Eis, Wasserdampf, fest, flüssig, gasförmig, schmelzen, gefrieren, verdunsten, kondensieren, Wasserkreislauf, Trinkwasser, Kläranlage, Talsperre, Wasser sparen
 ---
 ## Sachinfo
-Wasser kommt in **drei Zustandsformen** vor:
-- **fest:** Eis, Schnee (unter 0 °C)
+### Wasser in drei Zuständen
+Wasser kommt in drei Zuständen vor:
+- **fest:** Eis
 - **flüssig:** Wasser
 - **gasförmig:** Wasserdampf (unsichtbar; der sichtbare „Dampf“ über dem Topf sind schon wieder winzige Tröpfchen)
+
+Wasser **gefriert bei 0 °C** und dehnt sich dabei aus; es **siedet bei 100 °C**. Eis schwimmt, weil es **leichter** ist als Wasser.
 
 ### Übergänge
 **Schmelzen** (fest → flüssig), **gefrieren** (flüssig → fest), **verdunsten/verdampfen** (flüssig → gasförmig), **kondensieren** (gasförmig → flüssig). Wasser verdunstet auch ohne Kochen – schneller bei Wärme und Wind.
 
 ### Wasserkreislauf
-Sonne erwärmt Meere und Seen → Wasser **verdunstet** → steigt auf, kühlt ab und **kondensiert** zu Wolken → **Niederschlag** → versickert ins Grundwasser oder **fließt** über Bäche und Flüsse ins Meer.
-
-### Trinkwasser
-Kommt aus Grundwasser oder **Talsperren** (z. B. Rappbodetalsperre im Harz, Ohratalsperre in Thüringen), wird im Wasserwerk aufbereitet. Abwasser wird in der **Kläranlage** gereinigt. Wasser ist kostbar: Ein Mensch in Deutschland verbraucht etwa 125 Liter pro Tag.
-
-> Eis braucht mehr Platz als Wasser – deshalb platzen Flaschen im Gefrierfach und Eis schwimmt.
-
-### Wasser in drei Zuständen
-Wasser kommt als **Flüssigkeit**, **Eis** (fest) und **Wasserdampf** (gasförmig) vor. Es **gefriert bei 0 °C** (dehnt sich dabei aus) und **siedet bei 100 °C**. Eis schwimmt, weil es **leichter** ist als Wasser.
-
-### Wasserkreislauf
 Sonne erwärmt Wasser: **Verdunsten** → Wasserdampf steigt auf → **Kondensieren** zu Wolken → **Niederschlag** (Regen, Schnee) → Versickern, Flüsse, Meer. Kreislauf: Das Wasser auf der Erde bleibt zum großen Teil im Kreislauf.
 
 ### Trinkwasser
-**Trinkwasser** kommt aus **Grundwasser, Quellwasser, Talsperren** und wird im **Wasserwerk** aufbereitet. Es ist **streng kontrolliert**. Abwasser kommt über **Kanalisation** in die **Kläranlage**. **Wasser sparen**: Hahn zudrehen, Dusche statt Wanne, Regenwasser nutzen.
+**Trinkwasser** kommt aus **Grundwasser, Quellwasser** oder **Talsperren** (z. B. Rappbodetalsperre im Harz, Ohratalsperre in Thüringen) und wird im **Wasserwerk** aufbereitet und **streng kontrolliert**. Abwasser fließt über die **Kanalisation** in die **Kläranlage** und wird dort gereinigt. Wasser ist kostbar: Ein Mensch in Deutschland verbraucht etwa 125 Liter pro Tag. **Wasser sparen**: Hahn zudrehen, Dusche statt Wanne, Regenwasser nutzen.
 
 ### Wasser weltweit
 Nicht überall gibt es sauberes Wasser. Etwa **2 Milliarden Menschen** haben keinen sicheren Zugang zu Trinkwasser. Die UN hat den Zugang zu Wasser als Menschenrecht anerkannt. Thema: **Wasserverbrauch**, **virtuelles Wasser** (wie viel Wasser steckt in einem T-Shirt?).
 
 ### Eigenschaften von Wasser
 Wasser löst viele Stoffe (Salz, Zucker), hat **Oberflächenspannung** (Wasserläufer), steigt in **Kapillaren** (Pflanzenwurzel), passt sich der Form an.
+
+> Eis braucht mehr Platz als Wasser – deshalb platzen Flaschen im Gefrierfach und Eis schwimmt.
 
 ## Typische Fehler
 - Wasser „verschwindet“ beim Verdunsten.
@@ -64,33 +58,28 @@ Die Sonne lässt Wasser **verdunsten**. Es steigt auf, bildet **Wolken** und fä
 
 ## Versuche
 ### Wasserkreislauf im Glas
-Etwas warmes Wasser in ein großes Glas, mit Frischhaltefolie abdecken, Eiswürfel obendrauf legen. Nach kurzer Zeit bilden sich Tropfen unter der Folie, die „regnen“.
+Etwas warmes Wasser in ein großes Glas oder eine Schüssel geben, mit Frischhaltefolie abdecken und Eiswürfel obendrauf legen – oder in die Sonne stellen. Nach kurzer Zeit bilden sich Tropfen unter der Folie, die „regnen“: Verdunsten, Kondensieren, Niederschlag.
 
 ### Verdunstung messen
-Zwei gleiche Schalen mit Wasser füllen, eine in die Sonne, eine in den Schatten. Wasserstand täglich markieren.
+Zwei gleiche Schalen mit Wasser füllen, eine in die Sonne, eine in den Schatten. Wasserstand täglich markieren: Der Wasserstand sinkt, in der Sonne schneller.
 
 ### Eis dehnt sich aus
 Einen Becher randvoll mit Wasser füllen und einfrieren. Das Eis wölbt sich über den Rand.
-### Eis schmilzt und verdunstet
-Eiswürfel in Schale, Wasser in Schale, Wasser im Kühlschrank; Veränderungen notieren. Wasser in offener Schale einige Tage stehen lassen: Der Wasserstand sinkt (Verdunstung).
 
-### Kreislauf im Glas
-Wasser in eine Schüssel geben, Folie spannen, mit Stein beschweren, an die Sonne stellen. Tropfen an der Folie zeigen: Verdunsten, Kondensieren, Regen.
+### Eis schmilzt
+Eiswürfel in eine Schale, Wasser in eine Schale, Wasser in den Kühlschrank stellen; Veränderungen beobachten und notieren.
 
 ### Wasser reinigen
 Schmutziges Wasser durch Kaffeefilter, Sand, Kies filtern; sauber aussehendes Wasser ist trotzdem nicht Trinkwasser (Keime). Nur zum Versuch, nie trinken!
 
 ## Unterrichtsideen
 - **Wasserwerk oder Kläranlage** besuchen.
-- **Wasser-Tagebuch:** Verbrauch einer Familie schätzen.
-- **Wasserwerk oder Kläranlage besuchen.**
-- **Wasser-Tagebuch:** Wo benutze ich Wasser am Tag?
+- **Wasser-Tagebuch:** Verbrauch einer Familie schätzen. Wo benutze ich Wasser am Tag?
 - **Wasser sparen:** Wasseruhr ablesen, Verbrauch vergleichen.
 - **Wasserstationen im Schulhof:** Experimente.
 - **Wasser in der Welt:** Wege zum Wasser (Eimer tragen).
 - **Wasser-Kunst:** Wassertropfen-Fotografie, Aquarell.
 - **Quellensuche:** Quellen der Region erkunden.
-- **Wasserlieder und Wassergeschichten.**
 
 ## Spiele und Methoden
 - **Wasserkreislauf-Spiel:** Kinder spielen Tropfen und erleben den Kreislauf.
@@ -109,11 +98,8 @@ Schmutziges Wasser durch Kaffeefilter, Sand, Kies filtern; sauber aussehendes Wa
 - verdunsten: Wasser wird zu Wasserdampf
 - kondensieren: Wasserdampf wird zu Wasser
 - Talsperre: Staudamm, der einen See aufstaut
-- Kläranlage: reinigt Abwasser
-- verdunsten: Wasser wird zu Dampf
-- kondensieren: Dampf wird zu Wasser
-- Grundwasser: Wasser im Boden
 - Kläranlage: Anlage zur Abwasserreinigung
+- Grundwasser: Wasser im Boden
 
 ## Bücher und Medien
 - Die Sendung mit der Maus: Wo kommt das Wasser her?

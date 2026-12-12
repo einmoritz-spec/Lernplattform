@@ -10,28 +10,20 @@ schlagworte: Blumen, Zierpflanzen, Sommerblumen, einjährig, zweijährig, Staude
 ---
 ## Sachinfo
 ### Lebensdauer
-- **Einjährige Sommerblumen** keimen, blühen und sterben in einem Jahr: Sonnenblume, Ringelblume, Kapuzinerkresse, Kornblume.
-- **Zweijährige**: im ersten Jahr Blätter, im zweiten Jahr Blüten: Stiefmütterchen, Vergissmeinnicht, Fingerhut (giftig!).
-- **Stauden** treiben jedes Jahr aus der Wurzel neu aus: Lavendel, Katzenminze, Sonnenhut.
-- **Zwiebel- und Knollenblumen** speichern Nährstoffe in der Zwiebel: Tulpe, Narzisse, Krokus, Schneeglöckchen. Sie werden im **Herbst** gesteckt und blühen im Frühling.
-
-### Blumen zum Essen und für Insekten
-Die Blüten von Kapuzinerkresse, Ringelblume und Gänseblümchen sind essbar. Gefüllte Blüten (viele Blütenblätter) haben oft keinen Pollen – ungefüllte Blüten sind besser für Bienen.
-
-### Zimmerpflanzen
-Auch drinnen lässt sich gärtnern: Grünlilie (bildet Kindel), Efeutute, Kakteen. Wichtig: nicht zu viel gießen – Staunässe lässt Wurzeln faulen.
-
-### Blumen und Pflanzen mit Namen
-**Einjährige**: Kapuzinerkresse, Ringelblume, Sonnenblume, Tagetes, Zinnie, Löwenmäulchen. **Zweijährige**: Stockrose, Fingerhut, Vergissmeinnicht. **Stauden** (mehrjährig): Phlox, Rittersporn, Sonnenhut, Margerite. **Zwiebelblumen**: Tulpe, Narzisse, Krokus, Hyazinthe, Schneeglöckchen. **Sträucher**: Flieder, Forsythie, Rose.
+- **Einjährige Sommerblumen** keimen, blühen und sterben in einem Jahr: Sonnenblume, Ringelblume, Kapuzinerkresse, Kornblume, Tagetes, Zinnie, Löwenmäulchen.
+- **Zweijährige** bilden im ersten Jahr Blätter, im zweiten Jahr Blüten: Stiefmütterchen, Vergissmeinnicht, Stockrose, Fingerhut (giftig!).
+- **Stauden** (mehrjährig) treiben jedes Jahr aus der Wurzel neu aus: Lavendel, Katzenminze, Sonnenhut, Phlox, Rittersporn, Margerite.
+- **Zwiebel- und Knollenblumen** speichern Nährstoffe in der Zwiebel: Tulpe, Narzisse, Krokus, Hyazinthe, Schneeglöckchen. Sie werden im **Herbst** gesteckt und blühen im Frühling.
+- **Sträucher:** Flieder, Forsythie, Rose.
 
 ### Blüten und Insekten
-Gefüllte Blüten bieten **kaum Nektar oder Pollen**; **ungefüllte** (einfache) Blüten sind für Bienen und Schmetterlinge wertvoll. Gute Pflanzen: Lavendel, Borretsch, Phacelia, Malve, Sonnenhut, Kornblume, Natternkopf, Wilde Möhre.
+Gefüllte Blüten (viele Blütenblätter) bieten **kaum Nektar oder Pollen**; **ungefüllte** (einfache) Blüten sind für Bienen und Schmetterlinge wertvoll. Gute Pflanzen: Lavendel, Borretsch, Phacelia, Malve, Sonnenhut, Kornblume, Natternkopf, Wilde Möhre.
 
-### Blumen zum Essen und für Insekten
-**Essbar:** Kapuzinerkresse, Ringelblume, Borretsch, Gänseblümchen, Veilchen. (Nur sicher bestimmte Pflanzen, nicht gespritzt.) **Giftig:** Fingerhut, Eisenhut, Rittersporn, Maiglöckchen, Goldregen, Eibe: **nicht essen**, nach Kontakt Hände waschen.
+### Essbare und giftige Blumen
+**Essbare Blüten:** Kapuzinerkresse, Ringelblume, Borretsch, Gänseblümchen, Veilchen – nur sicher bestimmte, nicht gespritzte Pflanzen. **Giftig:** Fingerhut, Eisenhut, Rittersporn, Maiglöckchen, Goldregen, Eibe – **nicht essen**, nach Kontakt Hände waschen.
 
 ### Zimmerpflanzen
-Grünlilie, Zimmerlinde, Usambaraveilchen, Geldbaum, Aloe. Pflege: **Licht, Wasser nach Bedarf (Fingerprobe)**, **Staubtuch**, **umtopfen**. Pflanzen verbessern Raumklima, sind aber kein Ersatz fürs Lüften.
+Auch drinnen lässt sich gärtnern: Grünlilie (bildet Kindel), Efeutute, Zimmerlinde, Usambaraveilchen, Geldbaum, Aloe, Kakteen. Pflege: **Licht**, **Wasser nach Bedarf (Fingerprobe)** – nicht zu viel gießen, Staunässe lässt Wurzeln faulen –, Blätter abstauben, **umtopfen**. Pflanzen verbessern das Raumklima, ersetzen aber nicht das Lüften.
 
 ### Schnittblumen und Sträuße
 Wasserwechsel, Stiele schräg anschneiden, Blätter unter Wasser entfernen. Blumen verbinden mit **Festen** (Muttertag, Ostern, Erntedank), **Farben** und **Bedeutungen**.
@@ -67,8 +59,6 @@ Eine Hyazinthenzwiebel auf ein Glas mit Wasser setzen (Zwiebel berührt das Wass
 - **Blühstreifen** für Insekten anlegen.
 - **Pflanzenverkauf** von vorgezogenen Sommerblumen beim Schulfest.
 - **Zwiebelblumen-Aktion im Herbst:** Tulpen, Narzissen, Krokusse pflanzen.
-- **Blühstreifen für Insekten anlegen.**
-- **Pflanzenverkauf von vorgezogenen Sommerblumen beim Schulfest.**
 - **Blumenpressen und Herbarium.**
 - **Duftgarten:** Lavendel, Minze, Thymian, Rosen.
 - **Farbkreis-Beet:** Blumen nach Farben.
@@ -92,7 +82,6 @@ Eine Hyazinthenzwiebel auf ein Glas mit Wasser setzen (Zwiebel berührt das Wass
 - einjährig: lebt nur ein Jahr
 - Staude: Pflanze, die jedes Jahr neu austreibt
 - Zwiebel: Speicherorgan unter der Erde
-- Staude: Mehrjährige Pflanze
 - Nektar: Süßer Saft der Blüte
 - gefüllt: Blüte mit vielen Blütenblättern
 - Herbarium: Sammlung gepresster Pflanzen

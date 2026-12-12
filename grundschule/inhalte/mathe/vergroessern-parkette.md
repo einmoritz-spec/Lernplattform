@@ -8,27 +8,18 @@ bild: mathe/parkett.svg
 schlagworte: vergrößern, verkleinern, Maßstab, Parkett, Bandornament, Muster, Verschiebung, Drehung, Pentomino
 ---
 ## Sachinfo
-Wird eine Figur **maßstäblich vergrößert**, werden alle Strecken mit derselben Zahl multipliziert: Bei **2 : 1** werden alle Seiten doppelt so lang. Die Form bleibt gleich, die Winkel bleiben erhalten. Bei **1 : 2** wird verkleinert. Auf Kästchenpapier gelingt das gut: aus 1 Kästchen werden 2.
+Wird eine Figur **maßstäblich vergrößert**, werden alle Strecken mit demselben Faktor multipliziert: Bei **2 : 1** werden alle Seiten doppelt so lang, bei **1 : 2** wird verkleinert. Die Form bleibt gleich, die Winkel bleiben erhalten, nur die Größe ändert sich (**Ähnlichkeit**). Auf Kästchenpapier gelingt das gut: Aus 1 Kästchen werden 2. Der **Maßstab** gibt den Faktor an – bei Landkarten und Plänen ist das alltäglich (1 : 100: 1 cm auf dem Plan sind 100 cm in Wirklichkeit).
 
 ### Parkette
-Ein **Parkett** bedeckt eine Fläche lückenlos und ohne Überlappung mit Figuren. Mit Quadraten, Rechtecken, gleichseitigen Dreiecken und regelmäßigen Sechsecken geht das; mit regelmäßigen Fünfecken nicht.
+Ein **Parkett** (Pflasterung) bedeckt eine Fläche lückenlos und ohne Überlappung mit Figuren. Mit Quadraten, Rechtecken, gleichseitigen Dreiecken und regelmäßigen Sechsecken geht das; mit regelmäßigen Fünfecken nicht. Kinder entdecken: Die Winkel, die an einem Punkt zusammenstoßen, müssen zusammen 360° ergeben.
 
 ### Bandornamente
-Ein **Bandornament** ist ein Muster, das sich in einer Richtung immer wiederholt (Verschiebung). Es kann zusätzlich Spiegelungen und Drehungen enthalten. Kinder finden Bandornamente an Häusern, auf Stoffen und Geschirr.
-
-> Bei einer Vergrößerung mit 2 : 1 wird die Fläche viermal so groß!
-
-### Vergrößern und Verkleinern
-Beim **Vergrößern** werden alle Längen mit demselben Faktor multipliziert; die Form bleibt gleich, nur die Größe ändert sich (**Ähnlichkeit**). Der **Maßstab** gibt den Faktor an (1 : 100: 1 cm auf dem Plan sind 100 cm in Wirklichkeit). Bei Landkarten und Plänen ist das alltäglich.
-
-### Parkette
-Ein **Parkett** (Pflasterung) füllt eine Fläche lückenlos und überlappungsfrei mit Formen. Regelmäßige Vielecke eignen sich nur zum Teil: Dreiecke, Vierecke und Sechsecke lassen sich lückenlos legen, Fünfecke nicht. Kinder entdecken: Winkelsummen an einem Punkt müssen 360° ergeben.
-
-### Bandornamente
-Ein **Bandornament** entsteht, wenn ein Motiv in einer Richtung **wiederholt** wird (Verschieben, Spiegeln, Drehen). Sie finden sich an Gebäuden, Stoffen, Zäunen und Bordüren. Es gibt genau sieben Grundtypen.
+Ein **Bandornament** entsteht, wenn ein Motiv in einer Richtung immer wieder **verschoben** wird; zusätzlich kann es Spiegelungen und Drehungen enthalten. Es gibt genau sieben Grundtypen. Kinder finden Bandornamente an Häusern und Zäunen, auf Stoffen, Bordüren und Geschirr.
 
 ### Kunst und Mathematik
 M. C. Escher hat Parkette mit Tieren, Vögeln und Fischen gestaltet. Kinder können mit einer einfachen Methode (Ausschneiden und Ansetzen) eigene Parkette erfinden.
+
+> Bei einer Vergrößerung mit 2 : 1 wird die Fläche viermal so groß!
 
 ## Typische Fehler
 - Nur eine Seite wird verdoppelt, die Form verzerrt sich.
@@ -55,11 +46,9 @@ Ein **Parkett** ist wie ein Fliesenboden: Keine Lücke, nichts liegt übereinand
 - ★★★ Lege mit allen 12 Pentominos ein Rechteck 6 × 10. => Knobelaufgabe, viele Lösungen
 
 ## Unterrichtsideen
-- **Parkettwerkstatt** mit Moosgummi-Formen.
-- **Fotojagd nach Bandornamenten** an Gebäuden und Kleidung.
-- **Escher-Bilder** betrachten und selbst eine Parkettfigur durch Verschieben entwerfen.
 - **Parkettwerkstatt:** Mit Moosgummi-Formen Parkette legen und aufkleben.
 - **Fotojagd:** Bandornamente an Gebäuden und Kleidung fotografieren.
+- **Escher-Bilder** betrachten und selbst eine Parkettfigur durch Verschieben entwerfen.
 - **Escher-Parkette:** Kinder verändern eine Seite eines Quadrats und setzen sie gegenüber an.
 - **Vergrößern mit Gitter:** Ein Bild auf ein größeres Gitter übertragen.
 - **Maßstab erleben:** Zimmer im Maßstab 1 : 20 zeichnen oder Modelle bauen.
@@ -82,9 +71,6 @@ Ein **Parkett** ist wie ein Fliesenboden: Keine Lücke, nichts liegt übereinand
 
 ## Wortschatz
 - Maßstab: Verhältnis der Vergrößerung oder Verkleinerung
-- Parkett: lückenlose Fläche aus Figuren
-- Bandornament: sich wiederholendes Muster in einer Reihe
-- Maßstab: Verhältnis zwischen Zeichnung und Wirklichkeit
 - Parkett: Lückenlose Pflasterung einer Fläche
 - Bandornament: Wiederholung eines Motivs in einer Richtung
 - Vergrößern: Alle Längen mit demselben Faktor multiplizieren

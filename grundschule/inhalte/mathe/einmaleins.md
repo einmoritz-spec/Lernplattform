@@ -11,19 +11,16 @@ schlagworte: malnehmen, multiplizieren, Punktefeld, Kernaufgaben, Einmaleinsreih
 ## Sachinfo
 Multiplikation ist zunächst die **wiederholte Addition gleich großer Mengen**: 3 · 5 bedeutet „3-mal 5“, also 5 + 5 + 5. Ein zweites, sehr tragfähiges Bild ist das **Punktefeld** (Rechteckanordnung): 3 Reihen mit je 5 Punkten. Am Feld sieht man auch sofort die **Tauschaufgabe** 5 · 3.
 
-### Kernaufgaben
-Statt alle 100 Aufgaben einzeln auswendig zu lernen, werden **Kernaufgaben** gesichert: 1 · n, 2 · n, 5 · n, 10 · n (und die Quadrataufgaben). Alle anderen werden davon abgeleitet:
-- 6 · 7 = 5 · 7 + 1 · 7 = 35 + 7 = 42
-- 9 · 6 = 10 · 6 − 1 · 6 = 54
-- 4 · 8 = Doppelte von 2 · 8
+### Von der Struktur zum Auswendigwissen
+Das Einmaleins wird nicht als 100 einzelne Aufgaben gelernt, sondern über **Strukturen**: Punktefeld, Tauschaufgaben, Quadratzahlen und vor allem **Kernaufgaben** (1 · n, 2 · n, 5 · n, 10 · n). Alle anderen Aufgaben werden davon abgeleitet:
+- **Nachbaraufgabe:** 6 · 7 = 5 · 7 + 1 · 7 = 35 + 7 = 42
+- **Minus-eins-Aufgabe:** 9 · 6 = 10 · 6 − 1 · 6 = 54
+- **Verdoppeln:** 4 · 8 ist das Doppelte von 2 · 8
+
+Erst wenn Kinder diese Zusammenhänge verstehen, kann das **Automatisieren** gelingen.
 
 ### Schreibweise
 In Deutschland ist üblich: **erster Faktor = Anzahl der Gruppen**, zweiter Faktor = Größe einer Gruppe. 3 · 5 = 3 Fünfer.
-
-> Am Ende von Klasse 2 sollen die Kernaufgaben sicher sein; das ganze Einmaleins wird in Klasse 3 automatisiert.
-
-### Von der Struktur zum Auswendigwissen
-Das Einmaleins wird nicht als 100 einzelne Aufgaben gelernt, sondern über **Strukturen**: Punktefeld, Kernaufgaben (1er, 2er, 5er, 10er), Tauschaufgaben, Nachbaraufgaben (7 · 6 → 7 · 5 + 7) und Quadratzahlen. Erst wenn Kinder diese Zusammenhänge verstehen, kann das **Automatisieren** gelingen.
 
 ### Reihenfolge der Erarbeitung
 Üblich: 10er, 5er, 2er (leicht, Kernaufgaben), dann 4er (Verdoppeln der 2er), 8er (Verdoppeln der 4er), dann 3er, 6er (Verdoppeln der 3er), 9er (10er minus 1er) und zuletzt 7er (bleiben als Rest übrig, weil die meisten schon bekannt sind). So bleibt immer weniger Neues.
@@ -33,6 +30,8 @@ Wenn man die Reihen im Hunderterfeld farbig markiert, entstehen **Muster**: Die 
 
 ### Auswendigwissen und Verstehen
 Es genügt nicht, Reihen aufzusagen. Wichtig ist der **freie Abruf** („7 · 8?“), die **Umkehrung** („Wie oft passt 8 in 56?“) und das **Ableiten** unbekannter Aufgaben. Spiele, tägliches kurzes Üben und Kartenspiele sind besser als langes Pauken.
+
+> Am Ende von Klasse 2 sollen die Kernaufgaben sicher sein; das ganze Einmaleins wird in Klasse 3 automatisiert.
 
 ## Typische Fehler
 - Malaufgaben werden mit Plusaufgaben verwechselt (3 · 5 = 8).

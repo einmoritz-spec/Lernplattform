@@ -8,36 +8,26 @@ bild: sachunterricht/biene.svg
 schlagworte: Insekten, sechs Beine, Kopf Brust Hinterleib, Honigbiene, Wildbiene, Hummel, Bienenvolk, Königin, Drohne, Arbeiterin, Bestäubung, Honig, Insektensterben, Insektenhotel, Schmetterling, Metamorphose
 ---
 ## Sachinfo
-**Insekten** sind die artenreichste Tiergruppe der Erde. Ihr Körper hat **drei Teile**: Kopf, Brust und Hinterleib. Sie haben **sechs Beine**, meist zwei Paar Flügel und **Fühler**. Ein Außenskelett (Chitinpanzer) schützt sie.
+### Bau der Insekten
+**Insekten** sind die artenreichste Tiergruppe der Erde. Sie haben **sechs Beine, drei Körperabschnitte (Kopf, Brust, Hinterleib)**, meist **Fühler** und häufig **Flügel**; ein Außenskelett (Chitinpanzer) schützt sie. Dazu gehören Bienen, Käfer, Schmetterlinge, Fliegen, Ameisen, Heuschrecken. **Spinnen** gehören nicht dazu (acht Beine, zwei Körperabschnitte).
 
 ### Die Honigbiene
-Ein Bienenvolk besteht aus einer **Königin** (legt Eier), im Sommer bis zu 50 000 **Arbeiterinnen** (sammeln, bauen, pflegen, verteidigen) und einigen hundert **Drohnen** (Männchen). Bienen sammeln **Nektar** (wird zu Honig) und **Pollen** (Eiweißfutter). Mit dem **Schwänzeltanz** zeigen sie anderen die Futterquelle.
-
-### Bestäubung
-Beim Blütenbesuch tragen Bienen Pollen von Blüte zu Blüte. Ohne Bestäubung keine Äpfel, Kirschen oder Erdbeeren. Neben Honigbienen gibt es in Deutschland über **500 Wildbienenarten** (z. B. Hummeln, Mauerbienen), die meist allein leben.
-
-### Insektenschutz
-Insekten werden weniger – Gründe sind fehlende Blühflächen, Pestizide, Licht in der Nacht. Hilfe: Wildblumen säen, Totholz und Laub liegen lassen, Insektenhotels (gut gebaut!), auf Gifte verzichten.
-
-### Verwandlung
-Schmetterlinge durchlaufen eine **vollständige Metamorphose**: Ei → Raupe → Puppe → Falter.
-
-> Spinnen (8 Beine) und Asseln sind keine Insekten.
-
-### Bau der Insekten
-Insekten haben **sechs Beine, drei Körperabschnitte (Kopf, Brust, Hinterleib)**, meist **Fühler** und häufig **Flügel**. Dazu gehören Bienen, Käfer, Schmetterlinge, Fliegen, Ameisen, Heuschrecken. **Spinnen** gehören nicht dazu (acht Beine, zwei Körperabschnitte).
+Ein Bienenvolk besteht aus einer **Königin** (legt Eier), im Sommer bis zu 50 000 **Arbeiterinnen** (weiblich: sammeln Nektar, bauen, pflegen die Brut, halten Wache) und einigen hundert **Drohnen** (Männchen). Bienen sammeln **Nektar** (wird zu Honig) und **Pollen** (Eiweißfutter). Mit dem **Schwänzeltanz** zeigen sie anderen die Futterquelle.
 
 ### Das Bienenjahr
-Ein Honigbienenvolk hat **eine Königin** (legt Eier), **Arbeiterinnen** (weiblich, Nektar sammeln, Bau, Brutpflege, Wache) und im Sommer **Drohnen** (männlich). Im Winter bilden Bienen eine **Wintertraube**, die Königin überlebt. **Wildbienen** (Hummeln, Mauerbienen, Sandbienen) leben meist einzeln und sind für Bestäubung sehr wichtig.
+Drohnen gibt es nur im Sommer. Im Winter bilden die Bienen eine **Wintertraube** und wärmen sich gegenseitig; die Königin überlebt den Winter.
 
 ### Bestäubung
-Blütenbesuch: Bienen sammeln **Nektar und Pollen**, dabei bleibt Pollen am Körper hängen und gelangt zur nächsten Blüte: **Bestäubung** führt zur **Frucht**. Ohne Bestäuber gäbe es viel weniger Obst und Gemüse (z. B. Äpfel, Kürbis, Raps).
+Beim Blütenbesuch sammeln Bienen **Nektar und Pollen**. Dabei bleibt Pollen am Körper hängen und gelangt zur nächsten Blüte: Die **Bestäubung** führt zur **Frucht**. Ohne Bestäuber gäbe es viel weniger Obst und Gemüse (Äpfel, Kirschen, Erdbeeren, Kürbis, Raps). Neben Honigbienen gibt es in Deutschland über **500 Wildbienenarten** (z. B. Hummeln, Mauerbienen), die meist allein leben.
 
 ### Verwandlung
+
 Schmetterlinge durchlaufen eine **vollständige Verwandlung**: Ei – Raupe – Puppe – Schmetterling. Heuschrecken und Libellen haben eine **unvollständige Verwandlung** (Ei – Larve – fertiges Tier).
 
 ### Insektenschutz
-Insektenbestände sind stark zurückgegangen: weniger Lebensraum, **Pestizide**, Lichtverschmutzung, Monokulturen. Hilfen: **Blühwiesen**, **Wildblumen**, **Totholz**, **Insektenhotels** (richtig gebaut), weniger Mähen, kein Torf, Gifte vermeiden.
+Insektenbestände sind stark zurückgegangen. Gründe: weniger Lebensraum und Blühflächen, Monokulturen, **Pestizide**, Licht in der Nacht. Hilfen: **Blühwiesen** und **Wildblumen** säen, weniger mähen, **Totholz** und Laub liegen lassen, **Insektenhotels** (richtig gebaut!), kein Torf, auf Gifte verzichten.
+
+> Spinnen (8 Beine) und Asseln sind keine Insekten.
 
 ## Typische Fehler
 - Alle Bienen machen Honig (nur Honigbienen).
@@ -64,6 +54,7 @@ Bienen tragen **Blütenstaub** von Blume zu Blume. So können Äpfel und Kirsche
 ## Versuche
 ### Blüte unter der Lupe
 Eine Blüte mit der Lupe betrachten: Wo ist der Pollen (gelber Staub)? Mit einem Wattestäbchen Pollen auf eine andere Blüte bringen – so arbeitet die Biene.
+
 ### Bienenwachs und Honig
 Honig verschiedener Sorten verkosten (Erwachsene beachten Allergien; Kinder unter einem Jahr nie Honig geben), Bienenwachs fühlen und riechen, Kerzen rollen.
 
@@ -71,9 +62,6 @@ Honig verschiedener Sorten verkosten (Erwachsene beachten Allergien; Kinder unte
 Raupen des Distelfalters in einer Raupenbox (Fachhandel) beobachten, Puppe und Schlupf verfolgen, Falter freilassen.
 
 ## Unterrichtsideen
-- **Imker besuchen** oder einladen.
-- **Insektenhotel bauen** (Hartholz bohren, keine Tannenzapfen-Füllung).
-- **Raupen beobachten** in einer Raupenbox (Distelfalter).
 - **Imker besuchen oder einladen:** Bienenvolk erleben (Schutzkleidung!).
 - **Insektenhotel bauen (Hartholz bohren, keine Tannenzapfen):** Richtig bauen: Löcher 2 bis 9 mm, glatt, nicht durchbohren.
 - **Raupen beobachten in einer Raupenbox (Distelfalter):** Verwandlung erleben.

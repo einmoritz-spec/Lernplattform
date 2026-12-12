@@ -8,39 +8,33 @@ bild: mathe/sachaufgaben.svg
 schlagworte: Textaufgabe, Rechengeschichte, Modellieren, Frage, Rechnung, Antwort, Skizze, Lösungshilfen, Kapitänsaufgabe
 ---
 ## Sachinfo
+### Modellieren statt Schlüsselwörter
 Sachaufgaben verbinden Mathematik mit dem Alltag. Kinder müssen eine Situation **verstehen**, in eine **Rechnung übersetzen**, rechnen und das Ergebnis wieder auf die **Situation zurückbeziehen**. Dieser Kreislauf heißt **Modellieren**.
 
-### Lösungshilfen
-- Text zweimal lesen, wichtige Angaben markieren
-- **Skizze** oder Tabelle anlegen
-- Frage in eigenen Worten formulieren
-- Überschlagen: Kann das Ergebnis stimmen?
-- **Antwortsatz** schreiben
-
-### Verschiedene Aufgabenformen
-- Rechengeschichten zu Bildern
-- Aufgaben mit zu vielen oder zu wenigen Angaben
-- Aufgaben ohne Frage („Finde eigene Fragen“)
-- Fermi-Aufgaben („Wie viele Haare hat ein Mensch?“)
-- Kapitänsaufgaben ohne sinnvolle Lösung, um Rechnen ohne Nachdenken zu entlarven
-
-> Ein guter Antwortsatz greift die Frage auf: „Wie viele …?“ → „Es sind … .“
-
-### Modellieren statt Schlüsselwörter
-Sachaufgaben sind **Modellierungsaufgaben**: Eine Situation wird in Mathematik übersetzt (Rechnung) und das Ergebnis wieder auf die Situation bezogen. Schlüsselwörter wie „mehr“ oder „weniger“ führen oft in die Irre („Anna hat 3 mehr als Ben. Ben hat 5“ – gesucht: Anna → plus; „Ben hat 3 weniger als Anna, Anna hat 8“ → trotzdem minus). Besser ist es, die Situation zu **verstehen und darzustellen**.
+Schlüsselwörter wie „mehr“ oder „weniger“ führen oft in die Irre („Anna hat 3 mehr als Ben. Ben hat 5“ – gesucht: Anna → plus; „Ben hat 3 weniger als Anna, Anna hat 8“ → trotzdem minus). Besser ist es, die Situation zu **verstehen und darzustellen**.
 
 ### Der Lösungsweg in Schritten
-1. **Verstehen:** Aufgabe in eigenen Worten wiedergeben, Frage unterstreichen.
-2. **Darstellen:** Skizze, Tabelle, Rechenstrich, Spielhandlung.
-3. **Rechnen:** Rechnung aufschreiben (Überschlag nicht vergessen).
-4. **Prüfen:** Ist das Ergebnis sinnvoll? Passt es zur Frage?
-5. **Antworten:** Antwortsatz mit Einheit.
+1. **Verstehen:** Text zweimal lesen, wichtige Angaben markieren, Frage unterstreichen und in eigenen Worten wiedergeben.
+2. **Darstellen:** Skizze, Tabelle, Rechenstrich oder Spielhandlung.
+3. **Rechnen:** Rechnung aufschreiben, Überschlag nicht vergessen.
+4. **Prüfen:** Kann das Ergebnis stimmen? Ist es sinnvoll, passt es zur Frage?
+5. **Antworten:** Antwortsatz mit Einheit schreiben.
 
 ### Aufgabenarten
-Neben klassischen Textaufgaben gibt es **Aufgaben mit zu viel oder zu wenig Angaben**, **Fermi-Fragen** (Schätzaufgaben), **Aufgaben ohne Fragen** (Frage erfinden), **Rätselaufgaben** und **Aufgaben mit mehreren Lösungen**. Sie fördern verständiges Lesen und Problemlösen.
+Neben klassischen Textaufgaben gibt es:
+- Rechengeschichten zu Bildern
+- Aufgaben mit **zu vielen oder zu wenigen Angaben**
+- **Fermi-Aufgaben** (Schätzaufgaben: „Wie viele Haare hat ein Mensch?“)
+- **Aufgaben ohne Frage** (Frage erfinden)
+- **Rätselaufgaben** und **Aufgaben mit mehreren Lösungen**
+- **Kapitänsaufgaben** ohne sinnvolle Lösung, um Rechnen ohne Nachdenken zu entlarven
+
+Sie fördern verständiges Lesen und Problemlösen.
 
 ### Sprache als Hürde
 Kinder mit Leseschwierigkeiten oder anderen Erstsprachen scheitern oft an der Sprache, nicht an der Mathematik. Hilfreich: Aufgaben vorlesen, in einfache Sprache umformulieren, mit Bildern, Gegenständen und Handlungen verbinden.
+
+> Ein guter Antwortsatz greift die Frage auf: „Wie viele …?“ → „Es sind … .“
 
 ## Typische Fehler
 - Schlüsselwörter werden mechanisch übersetzt („mehr“ heißt immer plus).
@@ -68,14 +62,13 @@ Male eine kleine **Skizze**. Dann rechne – und schreibe am Ende einen **Antwor
 - ★★★ Wie viele Kinder passen ungefähr in euer Klassenzimmer, wenn alle stehen? Schätze und begründe. => Fermi-Aufgabe, z. B. 60 m² · 4 Kinder pro m² ≈ 240
 
 ## Unterrichtsideen
-- **Rechengeschichten-Buch:** Jedes Kind erfindet eine Geschichte zu einer Rechnung; daraus entsteht ein Klassenbuch.
+- **Rechengeschichten-Buch:** Jedes Kind erfindet eine Geschichte zu einer Rechnung; daraus entsteht ein Klassenbuch. Kinder bebildern eigene Sachaufgaben mit Lösungen.
 - **Fermi-Fragen:** Wöchentliche Schätzfrage mit Lösungsplakat.
 - **Sachaufgaben aus der Zeitung:** Prospekte, Fahrpläne, Eintrittspreise.
 - **Eigene Sachaufgaben erfinden:** Aus Bildern, Zeitungsartikeln oder Alltagssituationen Aufgaben schreiben und tauschen.
 - **Aufgaben-Doktor:** Aufgaben mit fehlenden oder zu vielen Angaben „heilen“.
 - **Klassenfragen:** Aus Alltag der Klasse Fragen sammeln (Wie viele Schritte bis zur Turnhalle?).
 - **Tagesaufgabe:** Jeden Tag eine Aufgabe aus dem Schulalltag (Mittagessen, Pausenverkauf, Busfahrt).
-- **Rechengeschichten-Buch:** Kinder bebildern eigene Sachaufgaben mit Lösungen.
 - **Aufgaben darstellen:** Mit Spielfiguren, Plättchen oder Rollenspiel die Situation nachspielen.
 - **Fermi-Werkstatt:** „Wie viele Kinder passen auf den Schulhof?“ – schätzen, Annahmen treffen, begründen.
 - **Aufgaben im Projekt:** Klassenfahrt, Schulfest, Schulgarten mit Rechnungen planen.

@@ -11,28 +11,24 @@ schlagworte: Rechenstrich, schrittweise, stellenweise, Hilfsaufgabe, ergänzen, 
 ## Sachinfo
 Im Hunderterraum lernen Kinder **halbschriftliche Strategien**. Sie notieren Zwischenschritte, rechnen aber im Kopf. Ziel ist die **flexible Wahl** des Rechenwegs je nach Aufgabe.
 
-### Die wichtigsten Strategien
-- **Schrittweise:** 45 + 34 = 45 + 30 + 4 = 79
-- **Stellenweise:** 45 + 34 → 40 + 30 = 70, 5 + 4 = 9, zusammen 79
-- **Hilfsaufgabe:** 45 + 29 = 45 + 30 − 1 = 74
-- **Ergänzen:** 82 − 78 → von 78 bis 82 sind es 4
-- **Vereinfachen:** 46 + 29 = 45 + 30
-
-Der **Rechenstrich** ist ein leerer Zahlenstrahl ohne Maßstab. Auf ihm notieren Kinder ihre Sprünge.
-
-> Stellenweises Rechnen bei Minus mit Übergang (52 − 27) führt oft zu Fehlern. Schrittweise oder Ergänzen ist sicherer.
-
 ### Rechenstrategien statt Rechenregeln
-Im Hunderterraum lernen Kinder **verschiedene Wege**, nicht eine einzige Methode. Gute Rechner wählen den Weg, der zur Aufgabe passt: **schrittweise** (47 + 25: 47 + 20 + 5), **Stellenwerte getrennt** (40 + 20, 7 + 5), **Hilfsaufgabe** (49 + 25 = 50 + 25 − 1), **gegensinniges Verändern** (48 + 26 = 50 + 24) und bei der Subtraktion **Ergänzen** (82 − 79: 79 + 3).
+Gute Rechner wählen den Weg, der zur Aufgabe passt:
+- **Schrittweise:** 47 + 25 → 47 + 20 + 5
+- **Stellenweise** (Stellenwerte getrennt): 45 + 34 → 40 + 30 = 70, 5 + 4 = 9, zusammen 79
+- **Hilfsaufgabe:** 49 + 25 = 50 + 25 − 1
+- **Vereinfachen** (gegensinniges Verändern): 46 + 29 = 45 + 30; 48 + 26 = 50 + 24
+- **Ergänzen** bei der Subtraktion: 82 − 78 → von 78 bis 82 sind es 4
 
 ### Der Rechenstrich
-Der **leere Zahlenstrahl (Rechenstrich)** macht Denkwege sichtbar: Sprünge von Zehnern und Einern, Rückwärtssprünge, Ergänzungen. Er ist keine Rechenmaschine, sondern ein Notierwerkzeug für **eigene Wege** und eignet sich besonders gut zum Vergleichen verschiedener Strategien.
+Der **Rechenstrich** ist ein leerer Zahlenstrahl ohne Maßstab. Auf ihm notieren Kinder ihre Sprünge: Zehner und Einer, Rückwärtssprünge, Ergänzungen. Er ist keine Rechenmaschine, sondern ein Notierwerkzeug, das **eigene Denkwege** sichtbar macht, und eignet sich besonders gut zum Vergleichen verschiedener Strategien.
 
 ### Überschlagen und Kontrollieren
 Kinder sollen Ergebnisse **überschlagen** (47 + 25 ≈ 50 + 25 = 75) und überprüfen („Es müssen mehr als 70 sein“). Das beugt Flüchtigkeitsfehlern und Stellenwertfehlern (47 + 25 = 612) vor.
 
 ### Gute Aufgaben
 **Aufgabenfamilien**, **Zahlenmauern**, **Rechendreiecke** und **Zahlenketten** üben das Rechnen in zusammenhängenden Zusammenhängen, in denen Muster entdeckt werden können („Was passiert, wenn ich beide Zahlen um 1 erhöhe?“).
+
+> Stellenweises Rechnen bei Minus mit Übergang (52 − 27) führt oft zu Fehlern. Schrittweise oder Ergänzen ist sicherer.
 
 ## Typische Fehler
 - Bei 52 − 27 stellenweise: 50 − 20 = 30, 2 − 7 = 5 (falsch, „kleinere von größerer“).
@@ -92,7 +88,6 @@ Bei **45 + 29** ist ein Trick praktisch: Rechne **+ 30** und nimm dann **1 weg**
 - schrittweise: erst Zehner, dann Einer dazurechnen
 - Rechenweg: Weg, wie man zu einem Ergebnis kommt
 - überschlagen: Ergebnis grob schätzen
-- Hilfsaufgabe: leichte Aufgabe, die beim Lösen hilft
 - Aufgabenfamilie: Aufgaben, die zusammengehören
 
 ## Bücher und Medien

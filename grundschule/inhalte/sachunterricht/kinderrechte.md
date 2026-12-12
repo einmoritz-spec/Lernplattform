@@ -8,39 +8,32 @@ bild: sachunterricht/kinderrechte.svg
 schlagworte: Kinderrechte, UN-Kinderrechtskonvention, Recht auf Bildung, Recht auf Spiel, Schutz vor Gewalt, Beteiligung, Gleichheit, Kinder weltweit, 20. November, UNICEF
 ---
 ## Sachinfo
-Die **UN-Kinderrechtskonvention** wurde **1989** von den Vereinten Nationen beschlossen; fast alle Länder der Welt haben sie unterschrieben, Deutschland 1992. Sie gilt für alle Menschen unter 18 Jahren. Der **20. November** ist der Internationale Tag der Kinderrechte.
+### Rechte für alle Kinder
+Die **UN-Kinderrechtskonvention** wurde **1989** von den Vereinten Nationen beschlossen; fast alle Länder der Welt haben sie unterschrieben, Deutschland 1992. Sie gilt für alle Menschen unter 18 Jahren: Kinder sind **Menschen mit eigenen Rechten**. Der **20. November** ist der Internationale Tag der Kinderrechte; in Deutschland wird der Weltkindertag meist am **20. September** gefeiert.
 
 ### Wichtige Rechte (vereinfacht)
-- Recht auf **Gleichheit** (kein Kind darf benachteiligt werden)
+- Recht auf **Gleichbehandlung** (kein Kind darf benachteiligt werden)
+- Recht auf **Name und Staatsangehörigkeit**
+- Recht auf **Familie** und **elterliche Fürsorge**
 - Recht auf **Gesundheit**
 - Recht auf **Bildung**
 - Recht auf **Spiel und Freizeit**
-- Recht auf **freie Meinungsäußerung und Beteiligung**
-- Recht auf **Schutz vor Gewalt**
-- Recht auf **elterliche Fürsorge**
-- Recht auf besondere Fürsorge und Förderung bei Behinderung
-- Recht auf **Schutz im Krieg und auf der Flucht**
+- Recht auf **Meinungsfreiheit und Beteiligung**
 - Recht auf **Privatsphäre**
+- Recht auf **Schutz vor Gewalt und Ausbeutung**
+- Recht auf **Schutz im Krieg und auf der Flucht**
+- Recht auf besondere Fürsorge und Förderung bei Behinderung
 
 ### Rechte und Wirklichkeit
-Nicht überall werden Kinderrechte eingehalten (Kinderarbeit, fehlende Schulen). Kinder vergleichen Lebensbedingungen und überlegen, was sie selbst tun können.
-
-> Rechte gelten für alle Kinder – auch für die anderen in der Klasse.
-
-### Rechte für alle Kinder
-Die **UN-Kinderrechtskonvention** (1989) gilt in fast allen Ländern der Welt (auch Deutschland seit 1992). Kinder sind **Menschen mit eigenen Rechten**. Weltkindertag: **20. November** (Verabschiedung 1989) und in Deutschland meist **20. September**.
-
-### Wichtige Rechte (vereinfacht)
-Recht auf **Gleichbehandlung**, **Name und Staatsangehörigkeit**, **Gesundheit**, **Bildung**, **Spiel und Freizeit**, **Schutz vor Gewalt und Ausbeutung**, **Familie**, **Meinungsfreiheit und Beteiligung**, **Schutz im Krieg und auf der Flucht**, **Privatsphäre**.
-
-### Rechte und Wirklichkeit
-Nicht alle Kinder erleben diese Rechte: **Kinderarbeit**, **Krieg**, **Armut**, **fehlende Schulen**. Auch in Deutschland gibt es **Kinderarmut**, Gewalt, Mobbing. Wichtig: Kinder lernen, wo sie **Hilfe** bekommen (Nummer gegen Kummer, Jugendamt).
+Nicht überall werden Kinderrechte eingehalten: **Kinderarbeit**, **Krieg**, **Armut**, **fehlende Schulen**. Auch in Deutschland gibt es **Kinderarmut**, Gewalt und Mobbing. Kinder vergleichen Lebensbedingungen, überlegen, was sie selbst tun können, und lernen, wo sie **Hilfe** bekommen (Nummer gegen Kummer, Jugendamt).
 
 ### Rechte und Pflichten
 Kinder haben auch **Pflichten** (Rücksicht, Regeln, Schulpflicht). Rechte bedeuten nicht, alles tun zu dürfen: Die **Rechte anderer** sind zu achten.
 
 ### Kinderrechte in Deutschland
 Ob und wie Kinderrechte ins **Grundgesetz** aufgenommen werden, wird politisch diskutiert (Stand bitte aktuell prüfen). Wichtig ist die **Beteiligung von Kindern** in Schule und Gemeinde (Klassenrat, Kinderparlament).
+
+> Rechte gelten für alle Kinder – auch für die anderen in der Klasse.
 
 ## Typische Fehler
 - Kinderrechte werden mit „Ich darf alles“ verwechselt.
@@ -67,9 +60,6 @@ Am **20. November** ist der Tag der Kinderrechte.
 - **Kinderrechte-Ausstellung** zum 20. November.
 - **Kinderrechte-Memory** mit Bildkarten.
 - **Klassenrat** als gelebte Beteiligung.
-- **Kinderrechte-Ausstellung zum 20. November.**
-- **Kinderrechte-Memory mit Bildkarten.**
-- **Klassenrat als gelebte Beteiligung.**
 - **Plakat „Meine Rechte“.**
 - **Kinderrechte-Rap oder -Lied.**
 - **Kinder der Welt:** Wie leben Kinder in anderen Ländern?
@@ -93,7 +83,6 @@ Am **20. November** ist der Tag der Kinderrechte.
 - Recht: etwas, das einem zusteht
 - Konvention: Vereinbarung zwischen Ländern
 - Beteiligung: mitreden und mitentscheiden
-- Recht: Das, was einem zusteht
 - Pflicht: Das, was man tun muss
 - UN: Vereinte Nationen
 - Gleichberechtigung: Gleiche Rechte für alle

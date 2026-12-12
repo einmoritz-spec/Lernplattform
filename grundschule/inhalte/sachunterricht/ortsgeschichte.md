@@ -8,36 +8,25 @@ bild: sachunterricht/burg.svg
 schlagworte: Ortsgeschichte, Heimat, Denkmal, Burg, Kirche, Stadtmauer, Straßennamen, Wappen, Chronik, Archiv, Museum, Gedenkstätte, Stolpersteine, Erinnerungskultur, Mittelalter
 ---
 ## Sachinfo
-Geschichte ist im eigenen Ort **sichtbar**: alte Kirchen, Burgen, Stadtmauern, Fachwerkhäuser, Denkmäler, Straßennamen, Wappen, Inschriften. Kinder werden zu **Geschichtsforschern**.
+Jeder Ort hat eine **Geschichte**, und sie ist **sichtbar**: Gründung und Namensherkunft, alte Kirchen, Marktplatz, Burgen und Schlösser, Stadtmauern, Fachwerkhäuser, Mühlen, Fabriken, Denkmäler, Brunnen, Friedhöfe, Straßennamen, Wappen, Inschriften. Kinder lesen den Ort wie ein **Geschichtsbuch** und werden zu **Geschichtsforschern**.
 
 ### Quellen vor Ort
-- Gebäude und Denkmäler (Jahreszahlen suchen!)
-- Straßennamen (nach wem oder was benannt?)
-- Ortschronik, Archiv, Heimatmuseum
+- Gebäude, Denkmäler, Gedenktafeln (Jahreszahlen suchen!)
+- Straßennamen und Ortsnamen (nach wem oder was benannt? Endungen wie -rode, -leben, -dorf, -hausen verraten Geschichte)
+- Heimatmuseum, Stadtarchiv, Ortschronik
+- alte Fotos, Ansichts- und Postkarten, alte Stadtpläne
 - Gespräche mit Ortschronisten oder älteren Menschen
 
 ### Erinnern und Gedenken
-Gedenkstätten, Kriegerdenkmäler und **Stolpersteine** erinnern an Menschen, die verfolgt wurden. Sachsen-Anhalt nennt ausdrücklich Lebensgeschichten (z. B. jüdischer Kinder) und Erinnerungskultur. Wichtig ist ein altersgemäßer, behutsamer Zugang über einzelne Lebenswege.
+Gedenkstätten, Denkmale, Gedenktafeln und **Stolpersteine** erinnern an **Menschen** und **Ereignisse**, z. B. an Verfolgte der NS-Zeit. Sachsen-Anhalt nennt ausdrücklich Lebensgeschichten (z. B. jüdischer Kinder) und Erinnerungskultur. Wichtig ist ein altersgemäßer, behutsamer Zugang über einzelne Lebenswege, mit Begleitung: nicht belasten, aber ehrlich.
 
 ### Denkmalschutz
-Alte Gebäude stehen oft unter **Denkmalschutz** – sie sind Zeugnisse der Vergangenheit für alle.
-
-> Ein Stadtrundgang, den die Kinder selbst für Eltern führen, ist ein starker Projektabschluss.
-
-### Spuren im Ort
-Jeder Ort hat eine **Geschichte**: Gründung, Namensherkunft, Kirche, Marktplatz, Burg/Schloss, Mühle, Fabrik, Stadtmauer, Straßennamen, Denkmale, Brunnen, Friedhof. Kinder lesen den Ort wie ein **Geschichtsbuch**.
-
-### Quellen vor Ort
-**Heimatmuseum, Stadtarchiv, Chronik, alte Fotos, Ansichtskarten, Postkarten, Stadtpläne, Straßenschilder, Gedenktafeln**, Gespräche mit Menschen. Namen verraten Geschichte (Straße, Ortsname mit -rode, -leben, -dorf, -hausen).
-
-### Erinnern und Gedenken
-Denkmale, **Stolpersteine** (Gedenken an Verfolgte der NS-Zeit), Gedenktafeln. Kinder lernen, dass man an **Menschen** und **Ereignisse** erinnert. Altersgerecht und mit Begleitung; nicht belasten, aber ehrlich.
-
-### Denkmalschutz
-**Denkmalschutz** schützt historische Gebäude, damit sie erhalten bleiben. Kinder erleben Verantwortung für das **kulturelle Erbe**. Erhalten ist oft teuer, aber wertvoll.
+Alte Gebäude stehen oft unter **Denkmalschutz**, damit sie als Zeugnisse der Vergangenheit für alle erhalten bleiben. Kinder erleben Verantwortung für das **kulturelle Erbe**. Erhalten ist oft teuer, aber wertvoll.
 
 ### Wandel des Ortes
 Wie hat sich der Ort verändert? Wachsende Stadt, schrumpfendes Dorf, Strukturwandel, neue Bewohner (Zuwanderung), Verkehr, Landwirtschaft.
+
+> Ein Stadtrundgang, den die Kinder selbst für Eltern führen, ist ein starker Projektabschluss.
 
 ## Typische Fehler
 - Jahreszahlen werden nicht eingeordnet (Wie lange ist 1350 her?).
@@ -64,9 +53,6 @@ Such nach **Jahreszahlen** an Häusern. Wie alt ist das Gebäude?
 - **Heimatmuseum** oder Archiv besuchen.
 - **Ortsrallye** mit Fotos.
 - **Zeitleiste** der Ortsgeschichte im Flur.
-- **Heimatmuseum oder Archiv besuchen.**
-- **Ortsrallye mit Fotos.**
-- **Zeitleiste der Ortsgeschichte im Flur.**
 - **Straßennamen erkunden.**
 - **Alte Karten und Bilder vergleichen.**
 - **Zeitzeugen einladen.**
@@ -91,8 +77,6 @@ Such nach **Jahreszahlen** an Häusern. Wie alt ist das Gebäude?
 - Chronik: Aufzeichnung der Geschichte eines Ortes
 - Denkmalschutz: Schutz alter Gebäude
 - Gedenkstätte: Ort der Erinnerung
-- Chronik: Geschichtsaufzeichnung
-- Denkmal: Zeichen der Erinnerung
 - Stolperstein: Gedenkstein im Gehweg
 - Archiv: Sammlung alter Schriftstücke
 

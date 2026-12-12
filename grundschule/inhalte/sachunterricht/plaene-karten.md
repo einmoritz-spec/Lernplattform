@@ -8,29 +8,20 @@ bild: sachunterricht/karte.svg
 schlagworte: Plan, Grundriss, Draufsicht, Karte, Maßstab, Legende, Kartenzeichen, Stadtplan, Atlas, Globus, Höhenlinien, Relief, digitale Karte, Navigation
 ---
 ## Sachinfo
-Karten sind **verkleinerte Darstellungen von oben** (Draufsicht). Kinder lernen sie schrittweise lesen:
+### Von der Draufsicht zum Plan
+Eine **Karte** zeigt die Welt **von oben** (Draufsicht, Vogelperspektive), **verkleinert** und mit **Symbolen**. Kinder lernen sie schrittweise lesen:
 
 1. Gegenstände von oben betrachten und zeichnen
 2. **Grundriss** des Klassenzimmers (Tische als Rechtecke)
-3. **Plan** der Schule und des Schulwegs
+3. **Plan** des Schulhofs, der Schule und des Schulwegs
 4. **Stadtplan**, **Landkarte**, Atlas und **Globus**
 
 ### Wichtige Bestandteile
-- **Legende:** erklärt die Kartenzeichen (Symbole, Farben)
+- **Titel** und **Legende** (erklärt die Symbole)
 - **Maßstab:** 1 : 10 000 bedeutet 1 cm auf der Karte = 10 000 cm = 100 m in Wirklichkeit
 - **Nordpfeil:** Karten sind meist eingenordet (oben = Norden)
-- **Farben** auf physischen Karten: Grün = Tiefland, Gelb/Braun = Gebirge, Blau = Wasser
-
-### Digitale Karten
-Online-Karten und Navigationsapps zeigen den eigenen Standort, können Routen berechnen und verschiedene Ansichten (Karte, Satellit) zeigen.
-
-> Ein Modell des Klassenzimmers aus Schachteln hilft beim Übergang von 3D zur Draufsicht.
-
-### Von der Draufsicht zum Plan
-Kinder lernen: Eine **Karte** zeigt die Welt **von oben (Vogelperspektive)**, **verkleinert** und mit **Symbolen**. Erste Übungen: Gegenstände von oben zeichnen, Klassenzimmerplan, Schulhofplan.
-
-### Wichtige Bestandteile
-**Legende** (erklärt Symbole), **Maßstab** (z. B. 1 : 10 000: 1 cm = 100 m), **Himmelsrichtung** (Norden oben), **Farben** (blau Wasser, grün Wiese/Wald, braun Berge), **Gitternetz** (A1, B2), **Titel**.
+- **Farben** auf physischen Karten: Grün = Tiefland, Wiese, Wald; Gelb/Braun = Gebirge; Blau = Wasser
+- **Gitternetz** (A1, B2) zum Finden von Orten
 
 ### Kartenarten
 Stadtplan, Wanderkarte, Straßenkarte, Landkarte, physische Karte, politische Karte, **Globus**, Luftbild. **Globus** zeigt die Erde ohne Verzerrung; Karten sind **Abbildungen** und immer verzerrt.
@@ -39,7 +30,9 @@ Stadtplan, Wanderkarte, Straßenkarte, Landkarte, physische Karte, politische Ka
 Mit Karte und **Kompass** ein Ziel finden. **Standort** bestimmen, Weg beschreiben (links, rechts, geradeaus; Himmelsrichtungen).
 
 ### Digitale Karten
-Google Maps, OpenStreetMap, Kartenapps: Zoomen, Navigation, **Standortdaten** (Datenschutz beachten). Kinder lernen, auch ohne Navi zu orientieren und kritisch mit Apps umzugehen.
+Online-Karten und Navigationsapps (z. B. Google Maps, OpenStreetMap) zeigen den eigenen Standort, berechnen Routen, lassen sich zoomen und bieten verschiedene Ansichten (Karte, Satellit). **Standortdaten** sind sensibel (Datenschutz beachten). Kinder lernen, sich auch ohne Navi zu orientieren und kritisch mit Apps umzugehen.
+
+> Ein Modell des Klassenzimmers aus Schachteln hilft beim Übergang von 3D zur Draufsicht.
 
 ## Typische Fehler
 - Gegenstände werden in Seitenansicht in den Plan gezeichnet.
@@ -68,6 +61,7 @@ Die **Legende** erklärt dir, was die Zeichen auf der Karte bedeuten.
 ## Versuche
 ### Vom Modell zum Plan
 Mit Schachteln das Klassenzimmer nachbauen, von oben fotografieren, Umrisse nachzeichnen.
+
 ### Maßstab erleben
 Strecke auf Schulhof (10 m) messen und auf Papier im Maßstab 1:100 (10 cm) einzeichnen.
 
@@ -78,9 +72,6 @@ Gegenstände auf dem Tisch fotografieren (von oben) und mit Zeichnung vergleiche
 - **Schatzkarte** für den Schulhof erstellen.
 - **Orientierungslauf** mit Plan.
 - **Stadtrallye** mit Karte und Aufgaben.
-- **Schatzkarte für den Schulhof erstellen.**
-- **Orientierungslauf mit Plan.**
-- **Stadtrallye mit Karte und Aufgaben.**
 - **Klassenzimmerplan zeichnen oder bauen.**
 - **Modell-Stadt aus Kartons mit Plan.**
 - **Digitale Karte (OpenStreetMap) erkunden.**
@@ -103,10 +94,9 @@ Gegenstände auf dem Tisch fotografieren (von oben) und mit Zeichnung vergleiche
 ## Wortschatz
 - Grundriss: Zeichnung von oben
 - Legende: Erklärung der Kartenzeichen
-- Maßstab: gibt an, wie stark verkleinert ist
+- Maßstab: Verhältnis von Karte zu Wirklichkeit
 - Globus: Modell der Erde als Kugel
 - Vogelperspektive: Sicht von oben
-- Maßstab: Verhältnis von Karte zu Wirklichkeit
 - Himmelsrichtung: Norden, Osten, Süden, Westen
 - Atlas: Kartenbuch
 

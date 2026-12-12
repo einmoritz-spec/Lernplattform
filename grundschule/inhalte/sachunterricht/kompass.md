@@ -8,33 +8,22 @@ bild: sachunterricht/kompass.svg
 schlagworte: Himmelsrichtungen, Norden, Osten, Süden, Westen, Kompass, Windrose, Sonnenstand, Mittagssonne, Karte einnorden, Orientierung
 ---
 ## Sachinfo
-Die vier **Haupthimmelsrichtungen** sind **Norden, Osten, Süden, Westen**. Dazwischen liegen Nordosten, Südosten, Südwesten, Nordwesten – zusammen bilden sie die **Windrose**.
+Die vier **Haupthimmelsrichtungen** sind **Norden, Osten, Süden, Westen**. Dazwischen liegen Nordosten, Südosten, Südwesten, Nordwesten (NO, SO, SW, NW) – zusammen bilden sie die **Windrose**. Merkspruch: **N**ie **O**hne **S**eife **W**aschen.
 
 ### Orientierung an der Sonne
-Die Sonne geht im **Osten** auf, steht mittags (ca. 12 Uhr, Sommerzeit 13 Uhr) im **Süden** und geht im **Westen** unter. Merkspruch: „Im Osten geht die Sonne auf, im Süden nimmt sie ihren Lauf, im Westen wird sie untergehn, im Norden ist sie nie zu sehn.“
-
-### Der Kompass
-Die Kompassnadel ist ein kleiner Magnet und richtet sich nach dem Magnetfeld der Erde aus – die farbige Spitze zeigt nach **Norden**. Zum Benutzen: Kompass waagerecht halten, von Metall fernhalten, Gehäuse drehen, bis N unter der Nadel liegt.
-
-### Karte einnorden
-Karte so drehen, dass ihr Norden (oben) mit dem Norden in der Wirklichkeit übereinstimmt.
-
-> Merkspruch für die Reihenfolge im Uhrzeigersinn: „Nie ohne Seife waschen“ (N – O – S – W).
-
-### Himmelsrichtungen
-**Norden, Osten, Süden, Westen** (und Zwischenrichtungen NO, SO, SW, NW). Merkspruch: **N**ie **O**hne **S**eife **W**aschen. **Sonne** geht im **Osten** auf, steht mittags im **Süden** (in Deutschland) und geht im **Westen** unter.
-
-### Orientierung an der Sonne
-Sonnenstand, Schatten, **Sonnenuhr**; mit Uhr und Sonne: Stundenzeiger auf die Sonne, Winkelhalbierende zur 12 zeigt nach Süden (auf der Nordhalbkugel). Schatten sind morgens lang, mittags kurz, abends lang.
+Die **Sonne** geht im **Osten** auf, steht mittags im **Süden** (in Deutschland) und geht im **Westen** unter. Merkspruch: „Im Osten geht die Sonne auf, im Süden nimmt sie ihren Lauf, im Westen wird sie untergehn, im Norden ist sie nie zu sehn.“ Schatten sind morgens lang, mittags kurz, abends lang; danach richtet sich auch die **Sonnenuhr**. Mit Uhr und Sonne: Stundenzeiger auf die Sonne richten – die Winkelhalbierende zur 12 zeigt nach Süden (auf der Nordhalbkugel).
 
 ### Der Kompass
 Eine **Magnetnadel** richtet sich nach dem **Magnetfeld der Erde** aus; die rote Spitze zeigt nach **Norden**. Kompass: **flach halten**, Abstand zu Metall/Magneten, **Kompassdose drehen**, bis N oben ist.
 
 ### Karte einnorden
+
 Karte so drehen, dass **Norden der Karte** zum **Norden des Kompasses** zeigt. Dann stimmen Karte und Umgebung überein.
 
 ### Andere Orientierungshilfen
 Sterne (**Polarstern** zeigt Norden), Moos am Baum (unzuverlässig!), Kirche (Altar im Osten), GPS. Kinder erfahren: Mehrere Hinweise kombinieren.
+
+> Merkspruch für die Reihenfolge im Uhrzeigersinn: „Nie ohne Seife waschen“ (N – O – S – W).
 
 ## Typische Fehler
 - Osten und Westen werden vertauscht.
@@ -62,18 +51,14 @@ Die Sonne geht im **Osten** auf und im **Westen** unter.
 
 ## Versuche
 ### Schattenstab
-Einen Stab senkrecht in die Erde stecken und alle Stunde die Schattenspitze markieren. Zur Mittagszeit ist der Schatten am kürzesten und zeigt nach Norden.
+Einen Stab senkrecht in die Erde stecken und jede Stunde die Schattenspitze markieren und die Schattenlänge messen: Die Sonne wandert, der Schatten wandert mit. Zur Mittagszeit ist der Schatten am kürzesten und zeigt nach Norden.
+
 ### Kompass prüfen
 Kompass auf Tisch legen, Magnete und Eisen annähern: Die Nadel weicht ab. Kinder erkennen Störeinflüsse.
-
-### Schattenuhr
-Stab aufstellen, stündlich den Schatten markieren und Länge messen: Sonne wandert, Schatten wandert.
 
 ## Unterrichtsideen
 - **Kompass-Rallye** auf dem Schulhof.
 - **Windrose** auf den Boden malen.
-- **Kompass-Rallye auf dem Schulhof.**
-- **Windrose auf den Boden malen.**
 - **Orientierungswanderung mit Karte und Kompass.**
 - **Schatzsuche mit Himmelsrichtungen.**
 - **Sonnenuhr bauen.**
@@ -100,7 +85,6 @@ Stab aufstellen, stündlich den Schatten markieren und Länge messen: Sonne wand
 - Windrose: Darstellung aller Himmelsrichtungen
 - einnorden: Karte nach Norden ausrichten
 - Magnetnadel: Nadel des Kompasses
-- Windrose: Zeichnung der Himmelsrichtungen
 - Peilung: Richtung zu einem Ziel
 - Polarstern: Stern im Norden
 

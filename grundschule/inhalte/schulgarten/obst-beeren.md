@@ -13,32 +13,23 @@ schlagworte: Obst, Apfel, Birne, Kirsche, Pflaume, Erdbeere, Himbeere, Johannisb
 | Gruppe | Beispiele | Merkmal |
 |---|---|---|
 | Kernobst | Apfel, Birne, Quitte | Kerngehäuse mit mehreren Kernen |
-| Steinobst | Kirsche, Pflaume, Pfirsich | ein harter Stein in der Mitte |
-| Beerenobst | Johannisbeere, Stachelbeere, Himbeere | kleine Früchte an Sträuchern |
+| Steinobst | Kirsche, Pflaume, Zwetschge, Pfirsich | ein harter Stein in der Mitte |
+| Beerenobst | Johannisbeere, Stachelbeere, Himbeere, Brombeere, Heidelbeere | kleine Früchte an Sträuchern |
+| Schalenobst | Haselnuss, Walnuss | harte Schale |
 | Erdbeere | | eigentlich eine Sammelnussfrucht: die „Kerne“ außen sind die Früchte |
 
 ### Von der Blüte zur Frucht
-Im Frühling blühen die Obstbäume. **Bienen** und andere Insekten bringen Pollen von Blüte zu Blüte (**Bestäubung**). Danach wächst aus dem Fruchtknoten die Frucht mit den Samen. Viele Apfelsorten brauchen eine **andere Apfelsorte** in der Nähe, damit sie Früchte tragen. Frost während der Blüte kann die Ernte zerstören.
+Blüte → **Bestäubung** → **Befruchtung** → **Fruchtbildung** → Reife: Im Frühling blühen die Obstbäume – Hochzeit für Bienen. **Bienen** und andere Insekten bringen Pollen von Blüte zu Blüte. Danach wächst aus dem Fruchtknoten die Frucht mit den Samen. Viele Obstbäume brauchen **Fremdbestäubung** durch eine **andere Sorte** in der Nähe, damit sie Früchte tragen (z. B. Äpfel). Frost während der Blüte kann die Ernte zerstören.
 
 ### Pflege
-- Obstbäume werden geschnitten, damit Licht in die Krone kommt.
-- Erdbeeren bilden **Ausläufer** – daran wachsen neue Pflanzen, die man abtrennen kann. Stroh unter den Früchten hält sie sauber.
-- Himbeeren tragen an den Ruten; abgetragene Ruten werden abgeschnitten.
+- **Pflanzen** im Herbst oder zeitigen Frühjahr, mit **Pfahl und Baumscheibe**.
+- Obstbäume werden **geschnitten** (im Winter oder Spätsommer, durch Fachleute), damit Licht in die Krone kommt.
+- **Mulchen**, bei Trockenheit **gießen**, **Netze** gegen Vögel, **Fruchtmumien** absammeln.
+- Erdbeeren bilden **Ausläufer** – daran wachsen Jungpflanzen, die man abtrennen kann. Stroh unter den Früchten hält sie sauber.
+- Beerensträucher werden nach der Ernte geschnitten; bei Himbeeren werden die abgetragenen Ruten abgeschnitten.
 
 ### Streuobstwiese
-Hochstämmige Obstbäume auf einer Wiese – ein sehr artenreicher Lebensraum und Heimat **alter Sorten**.
-
-### Obstarten
-**Kernobst** (Apfel, Birne, Quitte), **Steinobst** (Kirsche, Pflaume, Zwetschge, Pfirsich), **Beerenobst** (Erdbeere, Himbeere, Brombeere, Johannisbeere, Stachelbeere, Heidelbeere), **Schalenobst** (Haselnuss, Walnuss). Botanisch ist die Erdbeere eine **Sammelnussfrucht**.
-
-### Von der Blüte zur Frucht
-Blüte → **Bestäubung** durch Insekten → **Befruchtung** → **Fruchtbildung** → Reife. Viele Obstbäume brauchen **Fremdbestäubung** durch eine zweite Sorte. **Obstbaumblüte** = Hochzeit für Bienen. Fröste in der Blüte schaden der Ernte.
-
-### Pflege
-**Pflanzen im Herbst oder zeitigen Frühjahr**, **Pfahl und Baumscheibe**, **Schnitt im Winter/Spätsommer** durch Fachleute, **Mulchen**, **Gießen** bei Trockenheit, **Netze** gegen Vögel, **Absammeln** von Fruchtmumien. Beerensträucher: **Schnitt** nach der Ernte, **Ausläufer** bei Erdbeeren (Jungpflanzen).
-
-### Streuobstwiese
-Wiese mit hochstämmigen Obstbäumen, **Lebensraum** für Steinkauz, Wendehals, Fledermäuse, Insekten. In Thüringen, Sachsen-Anhalt und Hessen weit verbreitet (Hessen: **Apfelwein**). Alte Sorten (Boskoop, Goldparmäne, Schöner aus Nordhausen, Bohnapfel) sind **robust** und **vielfältig**.
+Eine Wiese mit hochstämmigen Obstbäumen ist ein sehr artenreicher **Lebensraum** (Steinkauz, Wendehals, Fledermäuse, Insekten) und Heimat **alter Sorten** wie Boskoop, Goldparmäne, Schöner aus Nordhausen und Bohnapfel, die **robust** und **vielfältig** sind. Streuobstwiesen sind in Thüringen, Sachsen-Anhalt und Hessen weit verbreitet (Hessen: **Apfelwein**).
 
 ### Verwertung
 Frisch essen, Saft, Mus, Kuchen, Marmelade, Trocknen, Einkochen, **Most**/Apfelsaft pressen. Gärten mit Obst fördern gesunde Ernährung und Wertschätzung.
@@ -66,9 +57,6 @@ Im Frühling blüht der Apfelbaum. **Bienen** tragen den Blütenstaub weiter. Da
 ## Unterrichtsideen
 - **Baumpatenschaft**: einen Obstbaum ein Jahr lang beobachten (Fotos zu jeder Jahreszeit).
 - **Apfelsortenverkostung** mit alten und neuen Sorten.
-- **Apfel aufschneiden**: quer – Kerngehäuse als Stern.
-- **Baumpatenschaft:** Obstbaum betreuen und beobachten.
-- **Apfelsortenverkostung mit alten und neuen Sorten.**
 - **Apfel aufschneiden:** Kerngehäuse, Kerne, Stern entdecken.
 - **Saft pressen mit einer Obstpresse.**
 - **Streuobstwiese besuchen und Fledermäuse/Vögel beobachten.**
@@ -94,8 +82,5 @@ Im Frühling blüht der Apfelbaum. **Bienen** tragen den Blütenstaub weiter. Da
 - Steinobst: Obst mit einem harten Stein
 - Ausläufer: Trieb, an dem eine neue Pflanze wächst
 - Streuobstwiese: Wiese mit hohen Obstbäumen
-- Kernobst: Obst mit Kernen
-- Steinobst: Obst mit hartem Stein
-- Ausläufer: Seitenspross zur Vermehrung
 - Fremdbestäubung: Bestäubung durch andere Sorte
 

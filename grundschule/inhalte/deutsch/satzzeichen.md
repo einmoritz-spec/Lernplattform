@@ -8,36 +8,27 @@ bild: deutsch/satzzeichen.svg
 schlagworte: Satzzeichen, Punkt, Fragezeichen, Ausrufezeichen, Komma, Aufzählung, wörtliche Rede, Redezeichen, Anführungszeichen, Begleitsatz, Doppelpunkt
 ---
 ## Sachinfo
-Satzzeichen gliedern Texte und machen sie verständlich.
+Satzzeichen gliedern Texte und machen sie verständlich: Sie zeigen, wo ein Satz endet, welche Satzart vorliegt (Aussage, Frage, Aufforderung) und wann jemand spricht. Sie sind **Lesehilfen** – wer vorliest, braucht Punkt, Frage- und Ausrufezeichen und Komma.
 
 ### Satzschlusszeichen
 - **Punkt** nach Aussagesätzen
 - **Fragezeichen** nach Fragesätzen
 - **Ausrufezeichen** nach Aufforderungen und Ausrufen
 
+Nach dem Satzzeichen beginnt der nächste Satz mit einem **Großbuchstaben**.
+
 ### Komma (Grundschule)
-- bei **Aufzählungen**: *Ich esse Äpfel, Birnen und Bananen.* (vor *und* kein Komma)
-- vor *dass, weil, aber* (ab Klasse 4 angebahnt)
+Das Komma steht bei **Aufzählungen** („Ich esse Äpfel, Birnen und Pflaumen.“), vor **aber, sondern, denn**, bei **Nebensätzen** (dass, weil, wenn, als, ob – ab Klasse 4 angebahnt) und in **Anrede und Ausruf**. In der Grundschule steht das Verständnis von Aufzählung und Nebensatz im Vordergrund.
 
 ### Wörtliche Rede
-Was jemand **wörtlich** sagt, steht in **Redezeichen** („…“). Der **Begleitsatz** sagt, wer spricht.
+Die **Redezeichen** („…“) schließen das Gesprochene ein. Der **Begleitsatz** sagt, wer spricht:
 - Begleitsatz vorne: *Lea fragt: „Kommst du mit?“* (Doppelpunkt)
-- Begleitsatz hinten: *„Kommst du mit?“, fragt Lea.* (Komma nach dem Redezeichen, Punkt der Rede entfällt)
+- Begleitsatz hinten: *„Kommst du mit?“, fragt Lea.* (Komma nach dem Redezeichen, der Punkt der Rede entfällt)
 - Begleitsatz in der Mitte: *„Morgen“, sagt Tim, „gehen wir schwimmen.“*
 
+Das Zeichensetzen bei wörtlicher Rede ist eine typische Hürde und wird mit **Comics** (Sprechblasen → Text) gut geübt.
+
 > Im Deutschen beginnen die Redezeichen unten („) und enden oben (“).
-
-### Satzzeichen gliedern Texte
-Satzzeichen zeigen, wo ein Satz endet, welche Satzart vorliegt (Aussage, Frage, Aufforderung) und wann jemand spricht. Sie sind **Lesehilfen**: Wer vorliest, braucht Punkt, Frage- und Ausrufezeichen, Komma.
-
-### Satzschlusszeichen
-Punkt (Aussage), Fragezeichen (Frage), Ausrufezeichen (Aufforderung, Ausruf). Nach dem Satzzeichen beginnt der nächste Satz mit einem **Großbuchstaben**.
-
-### Komma (Grundschule)
-Das Komma steht bei **Aufzählungen** („Ich esse Äpfel, Birnen und Pflaumen.“), vor **aber, sondern, denn**, bei **Nebensätzen** (dass, weil, wenn, als, ob) und in **Anrede und Ausruf**. In der Grundschule steht das Verständnis von Aufzählung und Nebensatz im Vordergrund.
-
-### Wörtliche Rede
-Die **Redezeichen** („…“) schließen das Gesprochene ein. Der **Begleitsatz** sagt, wer spricht. Beispiele: „Komm her!“, rief Anna. – Anna rief: „Komm her!“ – „Ich komme“, sagte Ben, „sofort.“ Das Zeichensetzen bei wörtlicher Rede ist eine typische Hürde und wird mit **Comics** (Sprechblasen → Text) gut geübt.
 
 ## Typische Fehler
 - Satzschlusszeichen fehlen, Texte werden zu „Bandwurmsätzen“.
@@ -64,12 +55,9 @@ Wenn jemand spricht, setzt du die Worte in **Redezeichen**: Mia ruft: **„**Hal
 - ★★★ Komma vor dass: Ich weiß dass du recht hast. => Ich weiß, dass du recht hast.
 
 ## Unterrichtsideen
-- **Satzzeichen-Theater:** Kinder sind Satzzeichen und stellen sich in den Satz.
+- **Satzzeichen-Theater:** Kinder sind Satzzeichen und stellen sich in den Satz. Kinder sprechen Sätze und führen Satzzeichen als Gesten ein.
 - **Comic → Text:** Sprechblasen in wörtliche Rede umschreiben.
-- **Vorlesen mit Satzzeichen:** Stimme hebt sich beim Fragezeichen.
-- **Satzzeichen-Theater:** Kinder sprechen Sätze und führen Satzzeichen als Gesten ein.
-- **Comic → Text:** Sprechblasen in wörtliche Rede umschreiben.
-- **Vorlesen mit Satzzeichen:** Lesen mit Pausen und Betonung.
+- **Vorlesen mit Satzzeichen:** Stimme hebt sich beim Fragezeichen. Lesen mit Pausen und Betonung.
 - **Satzzeichen-Detektive:** Texte ohne Zeichen ergänzen.
 - **Satzzeichen-Plakat:** Zeichen, Namen, Beispiele.
 - **Textlupe:** Satzzeichen in eigenen Texten prüfen.
@@ -92,11 +80,9 @@ Wenn jemand spricht, setzt du die Worte in **Redezeichen**: Mia ruft: **„**Hal
 ## Wortschatz
 - Satzzeichen: Zeichen, die Sätze gliedern
 - wörtliche Rede: genau, was jemand sagt
-- Begleitsatz: sagt, wer spricht
+- Begleitsatz: Satz, der sagt, wer spricht
 - Redezeichen: Anführungszeichen „ “
 - Satzschlusszeichen: Zeichen am Satzende
-- Redezeichen: Anführungszeichen
-- Begleitsatz: Satz, der sagt, wer spricht
 - Aufzählung: Mehrere Dinge nebeneinander
 
 ## Bücher und Medien

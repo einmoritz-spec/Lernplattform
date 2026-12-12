@@ -9,30 +9,24 @@ werkzeug: hundertertafel, zahlenstrahl:100
 schlagworte: Zehner, Einer, Stellenwert, Hundertertafel, Hunderterfeld, Nachbarzehner, gerade, ungerade, bündeln
 ---
 ## Sachinfo
-Mit dem Zahlenraum bis 100 lernen die Kinder das **dezimale Stellenwertsystem** kennen. Zentral ist das **Bündeln**: Zehn Einer werden zu einem Zehner zusammengefasst. Die Ziffer 3 in 35 bedeutet deshalb 3 Zehner (30), die 5 bedeutet 5 Einer.
+### Stellenwerte verstehen
+Im Zahlenraum bis 100 lernen Kinder erstmals das **Stellenwertsystem**: Die Ziffer 3 in 35 bedeutet 30, in 53 aber nur 3. Zehner und Einer werden durch **Bündeln** (10 Einer = 1 Zehner) sichtbar. Wichtig ist, dass Kinder Zahlen mit Material (Zehnerstangen, Einerwürfel), am Hunderterfeld, am Zahlenstrahl und in der Stellenwerttafel darstellen können.
 
 ### Wichtige Darstellungen
 - **Hunderterfeld** (10 × 10 Punkte): zeigt die Mengen
 - **Hundertertafel:** ordnet die Zahlen zeilenweise; Muster und Nachbarschaften werden sichtbar
 - **Zahlenstrahl:** zeigt die Lage und Abstände von Zahlen
-- **Stellenwerttafel** mit Z und E
-
-### Besonderheit der deutschen Zahlwörter
-Im Deutschen sprechen wir die Einer vor den Zehnern („fünfunddreißig“), schreiben aber erst die Zehner. Das führt zu **Zahlendrehern**. Hilfreich: die Zehnerziffer zuerst schreiben lassen und laut mitdenken.
-
-> Eine Zahl kann man auf viele Arten zeigen: 47 = 4 Zehner und 7 Einer = 40 + 7 = 3 Zehner und 17 Einer.
-
-### Stellenwerte verstehen
-Im Zahlenraum bis 100 lernen Kinder erstmals das **Stellenwertsystem**: Die Ziffer 3 in 35 bedeutet 30, in 53 aber nur 3. Zehner und Einer werden durch **Bündeln** (10 Einer = 1 Zehner) sichtbar. Wichtig ist, dass Kinder Zahlen mit Material (Zehnerstangen, Einerwürfel), am Hunderterfeld, am Zahlenstrahl und in der Stellenwerttafel darstellen können.
 
 ### Die deutsche Sprechweise
-Im Deutschen wird die **Einerzahl zuerst gesprochen** („vierundzwanzig“ = 4 und 20), aber **Zehner zuerst geschrieben** (24). Das ist einzigartig unter den großen europäischen Sprachen und führt zu **Zahlendrehern** (42 statt 24). Kinder brauchen viele Gelegenheiten, Zahlen zu hören, zu sprechen, zu legen und zu schreiben.
+Im Deutschen wird die **Einerzahl zuerst gesprochen** („vierundzwanzig“ = 4 und 20), aber der **Zehner zuerst geschrieben** (24). Das ist einzigartig unter den großen europäischen Sprachen und führt zu **Zahlendrehern** (42 statt 24). Hilfreich: die Zehnerziffer zuerst schreiben lassen und laut mitdenken. Kinder brauchen viele Gelegenheiten, Zahlen zu hören, zu sprechen, zu legen und zu schreiben.
 
 ### Orientierung im Hunderterraum
 Zahlen können über **Nachbarzehner**, **Nachbarzahlen** und **Hunderterfeld** eingeordnet werden. Schätzen („Etwa wo auf dem Zahlenstrahl liegt 68?“) und Runden fördern die Zahlvorstellung. Auch **Teilbarkeitsmuster** (gerade/ungerade, Fünferreihe) werden hier erste Male entdeckt.
 
 ### Vom Material zum Kopf
 Material und Bilder sind Hilfen auf dem Weg zur **Vorstellung im Kopf**. Zeichen für Zehner (Strich) und Einer (Punkt) vereinfachen die Darstellung und sind schnell zu zeichnen. Später werden sie durch Ziffern ersetzt.
+
+> Eine Zahl kann man auf viele Arten zeigen: 47 = 4 Zehner und 7 Einer = 40 + 7 = 3 Zehner und 17 Einer.
 
 ## Typische Fehler
 - Zahlendreher: 74 statt 47.

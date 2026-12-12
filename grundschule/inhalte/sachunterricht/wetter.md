@@ -8,25 +8,17 @@ bild: sachunterricht/wetter.svg
 schlagworte: Wetter, Temperatur, Thermometer, Grad Celsius, Niederschlag, Regen, Schnee, Hagel, Nebel, Tau, Reif, Wind, Windrichtung, Wolken, Wetterbericht, Wetterstation, Extremwetter, Gewitter
 ---
 ## Sachinfo
-**Wetter** ist der Zustand der Luft zu einem bestimmten Zeitpunkt an einem Ort. Es wird durch **Wetterelemente** beschrieben:
+### Wetter beobachten
+**Wetter** ist der Zustand der Luft (Atmosphäre) zu einem bestimmten Zeitpunkt an einem Ort. Es wird durch **Wetterelemente** beschrieben:
 
 - **Temperatur:** gemessen mit dem Thermometer in **Grad Celsius (°C)**; bei 0 °C gefriert Wasser
-- **Niederschlag:** Regen, Schnee, Hagel, Graupel; gemessen mit dem Regenmesser in Litern pro m² (= mm)
-- **Wind:** Richtung (Windfahne, benannt nach der Herkunft: Westwind kommt aus Westen) und Stärke
-- **Bewölkung:** heiter, bewölkt, bedeckt
+- **Niederschlag:** gemessen mit dem Regenmesser in Litern pro m² (= mm)
+- **Wind:** Richtung (Windfahne) und Stärke
+- **Bewölkung und Sonne:** heiter, bewölkt, bedeckt
 - **Luftdruck:** mit dem Barometer (Klasse 3/4)
 - weitere: Nebel, Tau, Reif, Gewitter
 
-### Wetter und Klima
-**Wetter** ändert sich täglich, **Klima** ist das durchschnittliche Wetter über viele Jahre.
-
-### Extremwetter und Verhalten
-Gewitter (nicht unter Bäume, in Gebäude gehen), Hitze (trinken, Schatten), Starkregen, Sturm, Glätte. Durch den Klimawandel werden Hitzetage und Starkregen häufiger.
-
-> Faustregel bei Gewitter: Sekunden zwischen Blitz und Donner durch 3 teilen = Entfernung in Kilometern.
-
-### Wetter beobachten
-**Wetter** ist der Zustand der Atmosphäre an einem Ort zu einer Zeit: **Temperatur, Niederschlag, Wind, Wolken, Sonne**. Kinder beobachten, messen und protokollieren Wetter mit **Thermometer, Regenmesser, Windfahne, Wetterhäuschen**.
+Kinder beobachten, messen und protokollieren das Wetter mit **Thermometer, Regenmesser, Windfahne** und **Wetterhäuschen**.
 
 ### Wolken und Niederschlag
 Wolken bestehen aus **winzigen Wassertröpfchen oder Eiskristallen**. **Schäfchenwolken (Cumulus)**, **Schleierwolken (Cirrus)**, **Schichtwolken (Stratus)**, **Gewitterwolken (Cumulonimbus)**. **Niederschlag**: Regen, Schnee, Hagel, Graupel. **Nebel** ist Wolke am Boden.
@@ -35,10 +27,13 @@ Wolken bestehen aus **winzigen Wassertröpfchen oder Eiskristallen**. **Schäfch
 Wind ist **bewegte Luft**; sie strömt von Hochdruck zu Tiefdruck. **Windstärke** wird in Beaufort gemessen (0 bis 12). **Windrichtung** wird nach der Herkunft benannt: Westwind kommt aus Westen.
 
 ### Wetter und Klima
-**Wetter** ist kurzfristig, **Klima** ist das durchschnittliche Wetter über Jahrzehnte. **Klimawandel**: Die globale Temperatur steigt, Extremwetter nimmt zu. Kinder lernen, was das mit **Treibhausgasen** zu tun hat, und was jeder tun kann (Energie sparen, Wege ohne Auto).
+**Wetter** ist kurzfristig und ändert sich täglich, **Klima** ist das durchschnittliche Wetter über viele Jahre (Jahrzehnte). **Klimawandel**: Die globale Temperatur steigt, Extremwetter nimmt zu. Kinder lernen, was das mit **Treibhausgasen** zu tun hat und was jeder tun kann (Energie sparen, Wege ohne Auto).
 
 ### Extremwetter und Verhalten
+
 **Gewitter:** Schutz in Gebäuden, nicht unter einzelnen Bäumen; Abstand 30 Sekunden zwischen Blitz und Donner = Gewitter nah. **Hitze:** Trinken, Schatten, Kopfbedeckung, Sonnencreme. **Sturm:** drinnen bleiben. **Frost und Glätte:** Vorsicht, warme Kleidung. **Starkregen/Hochwasser:** Warn-Apps beachten.
+
+> Faustregel bei Gewitter: Sekunden zwischen Blitz und Donner durch 3 teilen = Entfernung in Kilometern.
 
 ## Typische Fehler
 - Windrichtung wird nach der Zugrichtung benannt.
@@ -69,20 +64,12 @@ Wenn du einen **Blitz** siehst, zähle bis zum **Donner**. Teile durch 3 – so 
 Eine PET-Flasche oben abschneiden, umgedreht als Trichter einsetzen, außen eine cm-Skala aufkleben. Ins Freie stellen und täglich ablesen.
 
 ### Windfahne
-Strohhalm mit Pfeilspitze und Schwanzflosse aus Pappe auf eine Stecknadel in einen Radiergummi stecken. Die Spitze zeigt, woher der Wind kommt.
-### Regenmesser bauen
-Aus einer durchsichtigen Flasche (oben abschneiden, trichterförmig einsetzen), Skala aufkleben; Niederschlag in mm ablesen.
+Strohhalm mit Pfeilspitze und Schwanzflosse aus Pappe auf eine Stecknadel in einen Radiergummi stecken. Die Spitze zeigt, woher der Wind kommt. Wind beobachten und aufschreiben.
 
 ### Wolke im Glas
 Warmes Wasser ins Glas, Eiswürfel auf Teller darauflegen, Wasserdampf kondensiert: kleine „Wolke“. Zeigt Verdunsten, Abkühlen, Kondensieren.
 
-### Windfahne und Windmesser
-Aus Papier, Strohhalm und Stecknadel eine Windfahne bauen; Wind beobachten und aufschreiben.
-
 ## Unterrichtsideen
-- **Schulwetterstation** mit Thermometer, Regenmesser, Windfahne.
-- **Wetterbericht** selbst moderieren.
-- **Wetterkalender** über einen Monat mit Diagramm (Mathe!).
 - **Schulwetterstation mit Thermometer, Regenmesser, Windfahne:** Täglich messen und protokollieren.
 - **Wetterbericht selbst moderieren:** Wetterkarte, Symbole, Vorhersage.
 - **Wetterkalender über einen Monat mit Diagramm (Mathematik).**
@@ -111,7 +98,6 @@ Aus Papier, Strohhalm und Stecknadel eine Windfahne bauen; Wind beobachten und a
 - Klima: durchschnittliches Wetter über viele Jahre
 - Grad Celsius: Einheit der Temperatur
 - Atmosphäre: Lufthülle der Erde
-- Niederschlag: Regen, Schnee, Hagel
 - Wolke: Ansammlung von Wassertröpfchen
 - Klimawandel: Veränderung des Klimas
 

@@ -8,46 +8,29 @@ bild: sachunterricht/gluehbirne.svg
 schlagworte: Erfindungen, Zeitleiste, Jahrhundert, Jahrtausend, Rad, Buchdruck, Gutenberg, Glühbirne, Telefon, Auto, Fahrrad, Computer, Internet, Erfinder, Folgen, Technikgeschichte
 ---
 ## Sachinfo
-Erfindungen verändern, wie Menschen leben, arbeiten und kommunizieren. Kinder lernen Erfindungen auf einer **Zeitleiste** einzuordnen und ihre **Folgen** für Lebensweise und Umwelt zu bewerten.
-
-### Beispiele
-- **Rad** (vor über 5 000 Jahren)
-- **Buchdruck** mit beweglichen Lettern (Johannes Gutenberg, Mainz, um 1450) – Bücher wurden günstiger, mehr Menschen konnten lesen
-- **Laufmaschine** (Karl Drais, 1817) als Vorläufer des Fahrrads
-- **Telefon** (1870er-Jahre)
-- **Glühbirne** (Ende des 19. Jahrhunderts, u. a. Edison) – Licht ohne Feuer
-- **Auto** (Carl Benz, 1886)
-- **Computer** (Konrad Zuse, Z3, 1941) und **Internet** (Ende 20. Jahrhundert)
-
-### Zeitbegriffe
-**Jahrzehnt** (10 Jahre), **Jahrhundert** (100 Jahre), **Jahrtausend** (1 000 Jahre). Das 20. Jahrhundert umfasst die Jahre 1901–2000 (umgangssprachlich die 1900er).
-
-### Folgen bewerten
-Jede Erfindung hat Vor- und Nachteile: Das Auto macht mobil, verursacht aber Abgase und Unfälle.
-
-> Regional: Optik aus Jena (Zeiss), Bauhaus-Design aus Weimar und Dessau, Gutenberg aus Mainz (nahe Hessen).
-
-### Erfindungen verändern Leben
-**Erfindungen** erleichtern Arbeit, Reisen, Kommunikation, Gesundheit und Alltag. Beispiele: **Rad, Feuer, Schrift, Buchdruck (Gutenberg, um 1450), Dampfmaschine, Glühlampe, Telefon, Auto, Fahrrad, Flugzeug, Computer, Internet**.
+Erfindungen verändern, wie Menschen leben, arbeiten, reisen und kommunizieren; sie erleichtern Arbeit und Alltag und verbessern die Gesundheit. Kinder lernen, Erfindungen auf einer **Zeitleiste** einzuordnen und ihre **Folgen** für Lebensweise und Umwelt zu bewerten. Weitere Beispiele neben den unten genannten: Feuer, Schrift, Flugzeug.
 
 ### Wichtige Beispiele
-- **Rad** (ca. 3500 v. Chr.): Transport.
-- **Papier und Buchdruck:** Wissen verbreiten.
-- **Dampfmaschine (James Watt):** Industrie, Eisenbahn.
-- **Glühlampe (Edison, Goebel):** Licht.
-- **Telefon (Bell, Reis):** Gespräche über Entfernung.
-- **Auto (Carl Benz 1886):** Mobilität.
-- **Computer und Smartphone:** Digitale Welt.
-- Thüringen und Umgebung: **Carl Zeiss in Jena** (Optik), **Gutenberg-Museum Mainz** (Nachbarland), **Magdeburger Halbkugeln (Otto von Guericke)**, **Bauhaus**.
+- **Rad** (vor über 5 000 Jahren, ca. 3500 v. Chr.): Transport
+- **Papier und Buchdruck** mit beweglichen Lettern (Johannes Gutenberg, Mainz, um 1450): Bücher wurden günstiger, mehr Menschen konnten lesen, Wissen verbreitete sich
+- **Dampfmaschine** (James Watt): Industrie, Eisenbahn
+- **Laufmaschine** (Karl Drais, 1817) als Vorläufer des Fahrrads
+- **Telefon** (1870er-Jahre; Bell, Reis): Gespräche über Entfernung
+- **Glühlampe** (Ende des 19. Jahrhunderts; u. a. Edison, Goebel): Licht ohne Feuer
+- **Auto** (Carl Benz, 1886): Mobilität
+- **Computer** (Konrad Zuse, Z3, 1941), **Internet** (Ende 20. Jahrhundert) und **Smartphone:** digitale Welt
+- Regional: **Carl Zeiss in Jena** (Optik), **Gutenberg-Museum Mainz** (Nachbarland), **Magdeburger Halbkugeln** (Otto von Guericke), **Bauhaus**
 
 ### Zeitbegriffe
-Jahrhundert, Jahrtausend, v. Chr./n. Chr. Reihenfolge am Zeitstrahl. Kinder lernen, historische Zeiträume einzuordnen.
+**Jahrzehnt** (10 Jahre), **Jahrhundert** (100 Jahre), **Jahrtausend** (1 000 Jahre), **v. Chr./n. Chr.** Das 20. Jahrhundert umfasst die Jahre 1901–2000 (umgangssprachlich die 1900er). Am **Zeitstrahl** lernen Kinder, historische Zeiträume einzuordnen.
 
 ### Folgen bewerten
-Erfindungen haben **Vorteile und Nachteile** (Auto: Mobilität, aber Abgase). Kinder diskutieren: Brauchen wir alles? Was wäre ohne Strom oder Handy?
+Jede Erfindung hat **Vor- und Nachteile**: Das Auto macht mobil, verursacht aber Abgase und Unfälle. Kinder diskutieren: Brauchen wir alles? Was wäre ohne Strom oder Handy?
 
 ### Erfinden heute
 Kinder können auch selbst **erfinden**: Problem erkennen, Idee skizzieren, Modell bauen, testen, verbessern.
+
+> Regional: Optik aus Jena (Zeiss), Bauhaus-Design aus Weimar und Dessau, Gutenberg aus Mainz (nahe Hessen).
 
 ## Typische Fehler
 - Das 20. Jahrhundert wird für die 2000er gehalten.
@@ -77,11 +60,8 @@ Buchstaben spiegelverkehrt in Kartoffeln schnitzen und drucken – wie Gutenberg
 
 ## Unterrichtsideen
 - **Erfinder-Zeitleiste** über die Klassenwand.
-- **Museumsbesuch** (Technikmuseum, Gutenberg-Museum Mainz).
-- **Erfinderwerkstatt** mit Bastelmaterial.
-- **Erfinder-Zeitleiste über die Klassenwand.**
 - **Museumsbesuch (Technikmuseum, Gutenberg-Museum Mainz, Optisches Museum Jena, Deutsches Museum).**
-- **Erfinderwerkstatt mit Bastelmaterial.**
+- **Erfinderwerkstatt** mit Bastelmaterial.
 - **Ein Tag ohne Strom:** Was fehlt uns?
 - **Buchdruck ausprobieren:** Stempeldruck.
 - **Erfinder-Steckbriefe.**
@@ -105,9 +85,6 @@ Buchstaben spiegelverkehrt in Kartoffeln schnitzen und drucken – wie Gutenberg
 - Erfindung: etwas Neues, das sich jemand ausgedacht hat
 - Jahrhundert: 100 Jahre
 - Zeitleiste: Linie mit Ereignissen in zeitlicher Reihenfolge
-- Erfindung: Neu geschaffene Sache
-- Jahrhundert: 100 Jahre
-- Zeitleiste: Linie mit Jahreszahlen
 - Industrie: Herstellung von Waren in Fabriken
 
 ## Bücher und Medien

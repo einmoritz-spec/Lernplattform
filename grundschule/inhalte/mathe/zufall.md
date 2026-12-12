@@ -9,25 +9,17 @@ werkzeug: wuerfel
 schlagworte: Zufall, Wahrscheinlichkeit, sicher, möglich, unmöglich, Würfel, Münze, Glücksrad, Gewinnchance, fair, Experiment
 ---
 ## Sachinfo
-Bei einem **Zufallsexperiment** kennt man die möglichen Ergebnisse, kann aber nicht vorhersagen, welches eintritt. Kinder lernen, Ereignisse als **sicher, möglich** (wahrscheinlich, unwahrscheinlich) oder **unmöglich** einzustufen und Chancen zu vergleichen.
+### Zufall und Wahrscheinlichkeit
+**Zufallsexperimente** (Würfeln, Münzwurf, Glücksrad) haben mehrere mögliche Ergebnisse, die man vorher nicht kennt. Kinder lernen, Ereignisse als **sicher**, **unmöglich**, **wahrscheinlich** oder **unwahrscheinlich** einzuordnen. Erste Vorstellungen von Wahrscheinlichkeit entstehen durch Experimentieren.
 
-### Experimente
+### Experimente und Häufigkeit
 - Münzwurf (Kopf/Zahl)
 - Würfeln: Jede Augenzahl hat die gleiche Chance (1 von 6)
 - **Zwei Würfel**: Die Augensumme 7 kommt am häufigsten (6 von 36 Möglichkeiten), 2 und 12 am seltensten (je 1 von 36)
 - Ziehen aus einem Säckchen (3 rote, 1 blaue Kugel)
 - Glücksräder mit unterschiedlich großen Feldern
 
-### Viele Würfe
-Erst bei **vielen Wiederholungen** zeigen sich die Wahrscheinlichkeiten. Bei 10 Würfen kann die 6 gar nicht vorkommen; bei 1 000 Würfen etwa 167-mal.
-
-> Der Würfel hat kein Gedächtnis: Nach drei Sechsen ist die nächste Sechs genauso wahrscheinlich wie vorher.
-
-### Zufall und Wahrscheinlichkeit
-**Zufallsexperimente** (Würfeln, Münzwurf, Glücksrad) haben mehrere mögliche Ergebnisse, die man vorher nicht kennt. Kinder lernen, Ereignisse als **sicher**, **unmöglich**, **wahrscheinlich** oder **unwahrscheinlich** einzuordnen. Erste Vorstellungen von Wahrscheinlichkeit entstehen durch Experimentieren.
-
-### Experimente und Häufigkeit
-Bei wenigen Würfen sind die Ergebnisse unregelmäßig; bei **vielen Würfen** nähern sich die relativen Häufigkeiten den Erwartungswerten (Gesetz der großen Zahlen). Kinder erleben das in Klassenstatistiken: Alle würfeln 20-mal, die Daten werden zusammengelegt.
+Erst bei **vielen Wiederholungen** zeigen sich die Wahrscheinlichkeiten: Bei wenigen Würfen sind die Ergebnisse unregelmäßig – bei 10 Würfen kann die 6 gar nicht vorkommen, bei 1 000 Würfen etwa 167-mal. Die relativen Häufigkeiten nähern sich den Erwartungswerten (Gesetz der großen Zahlen). Kinder erleben das in Klassenstatistiken: Alle würfeln 20-mal, die Daten werden zusammengelegt.
 
 ### Fairness
 Ein Spiel ist **fair**, wenn alle Spieler gleiche Gewinnchancen haben. Kinder prüfen: Ist das Spiel fair? („Ich gewinne bei 1 oder 2, du bei 3, 4, 5, 6“).
@@ -36,7 +28,10 @@ Ein Spiel ist **fair**, wenn alle Spieler gleiche Gewinnchancen haben. Kinder pr
 - „Nach drei Sechsen ist keine Sechs mehr dran.“ (Gedächtnislosigkeit des Würfels)
 - „Eine 6 ist schwerer zu würfeln.“
 - „Das Glücksrad mit großem Feld muss gewinnen.“
+
 Experimente und Gespräche klären diese Vorstellungen.
+
+> Der Würfel hat kein Gedächtnis: Nach drei Sechsen ist die nächste Sechs genauso wahrscheinlich wie vorher.
 
 ## Typische Fehler
 - „Die 6 ist am schwersten zu würfeln.“
@@ -64,9 +59,6 @@ Mit **zwei** Würfeln kommt die Summe **7** am häufigsten. Probier es aus!
 
 ## Unterrichtsideen
 - **Würfelrennen:** 11 Pferde (2–12) laufen bei ihrer Würfelsumme einen Schritt – welches gewinnt am häufigsten?
-- **Glücksräder** basteln und testen.
-- **Wahrscheinlichkeitsleiste** von unmöglich bis sicher mit Alltagsereignissen.
-- **Würfelrennen:** Pferde (Zahlen 2 bis 12) laufen, je nach Augensumme; welches Pferd gewinnt oft? Warum?
 - **Glücksräder basteln:** Felder größer/kleiner machen und testen.
 - **Wahrscheinlichkeitsleiste:** Von „unmöglich“ bis „sicher“ Ereignisse einsortieren.
 - **Münzwurf-Serien:** Kinder werfen 50-mal, Ergebnisse als Strichliste.
@@ -89,13 +81,10 @@ Mit **zwei** Würfeln kommt die Summe **7** am häufigsten. Probier es aus!
 - **Hinweis:** Experimentierfreude fördern; Rechnen kommt später.
 
 ## Wortschatz
-- Zufall: Ergebnis lässt sich nicht vorhersagen
-- wahrscheinlich: kommt eher vor
+- Zufall: Ergebnis, das man nicht vorhersagen kann
 - unmöglich: kann nie passieren
 - fair: alle haben die gleiche Chance
-- Zufall: Ergebnis, das man nicht vorhersagen kann
-- Wahrscheinlichkeit: Maß für die Chance
-- fair: gerecht für alle
+- wahrscheinlich, Wahrscheinlichkeit: wie groß die Chance ist, dass etwas eintritt
 - Ergebnis: Ausgang eines Zufallsexperiments
 
 ## Bücher und Medien

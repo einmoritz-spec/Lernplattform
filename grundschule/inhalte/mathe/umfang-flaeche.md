@@ -8,32 +8,20 @@ bild: mathe/flaeche.svg
 schlagworte: Umfang, Flächeninhalt, Einheitsquadrate, Kästchen, Rechteck, auslegen, Zaun, Fliesen, Rauminhalt
 ---
 ## Sachinfo
-**Flächeninhalt** beschreibt, wie groß eine Fläche ist. In der Grundschule wird er durch **Auslegen mit Einheitsquadraten** (z. B. Kästchen, cm²-Plättchen) bestimmt. **Umfang** ist die Länge der Randlinie – wie ein Zaun um ein Grundstück.
-
-### Zwei verschiedene Größen
-Figuren mit gleichem Flächeninhalt können verschiedenen Umfang haben und umgekehrt:
-- 4 × 4 Kästchen: Fläche 16, Umfang 16
-- 8 × 2 Kästchen: Fläche 16, Umfang 20
-- 16 × 1 Kästchen: Fläche 16, Umfang 34
-
-Beim Rechteck findet man die Fläche schnell durch **Reihen mal Spalten** – ein schöner Bezug zum Einmaleins-Punktefeld.
-
-### Rauminhalt
-Analog wird der Rauminhalt (Volumen) mit **Einheitswürfeln** bestimmt.
-
-> Merke: Flächeninhalt = „Wie viele Plättchen passen hinein?“, Umfang = „Wie lang ist der Rand?“
-
 ### Umfang und Fläche unterscheiden
 Der **Umfang** ist die Länge der Randlinie (Zaun um einen Garten), der **Flächeninhalt** die Größe der Fläche (Rasen im Garten). Beide Größen können unabhängig voneinander verändert werden: Zwei Rechtecke mit gleichem Umfang können verschiedenen Flächeninhalt haben und umgekehrt.
 
 ### Messen durch Auslegen
-Flächen werden mit **Einheitsquadraten** ausgelegt (Fliesen, Karos). Dann wird gezählt oder multipliziert (Länge · Breite). Danach erst kommen **Einheiten**: cm², m². Kinder sollten erfahren, dass **1 cm²** ein Quadrat mit 1 cm Seitenlänge ist.
+Flächen werden mit **Einheitsquadraten** ausgelegt (Kästchen, Fliesen, cm²-Plättchen). Dann wird gezählt oder multipliziert – beim Rechteck schnell durch **Reihen mal Spalten**, ein schöner Bezug zum Einmaleins-Punktefeld. Danach erst kommen **Einheiten**: cm², m². Kinder sollten erfahren, dass **1 cm²** ein Quadrat mit 1 cm Seitenlänge ist.
 
 ### Formeln verstehen
 Rechteck: Fläche = Länge · Breite; Umfang = 2 · (Länge + Breite). Die Formeln entstehen aus dem Auslegen mit Quadraten. Zusammengesetzte Figuren werden zerlegt.
 
 ### Rauminhalt
+
 Der **Rauminhalt** (Volumen) wird mit Einheitswürfeln gemessen. Ein Würfel mit 1 cm Kantenlänge hat 1 cm³. Ein Quader mit 4, 3 und 2 cm hat 24 cm³. Die Einheiten Liter und Milliliter hängen damit zusammen (1 l = 1 dm³).
+
+> Merke: Flächeninhalt = „Wie viele Plättchen passen hinein?“, Umfang = „Wie lang ist der Rand?“
 
 ## Typische Fehler
 - Flächeninhalt und Umfang werden verwechselt.
@@ -60,12 +48,9 @@ Wenn du um einen Garten einen **Zaun** baust, brauchst du den Umfang. Wenn du ih
 - ★★★ Wie viele Würfel brauchst du für einen Quader 4 × 3 × 2? => 24
 
 ## Unterrichtsideen
-- **Fliesenleger:** Den Klassenraum oder Tisch mit Zeitungsquadraten (1 m²) auslegen.
-- **Zaun bauen:** Mit 20 Streichhölzern möglichst große Weideflächen umzäunen.
-- **Pentominos:** Alle haben 5 Kästchen – aber gleichen Umfang?
-- **Fliesenleger:** Eine Fläche mit Quadraten auslegen und Anzahl bestimmen.
-- **Zaun bauen:** Mit Zäunen aus Streichhölzern oder Faden Flächen mit festem Umfang bauen.
-- **Pentominos:** Aus 5 Quadraten alle Figuren legen; Umfang und Fläche vergleichen.
+- **Fliesenleger:** Den Tisch oder Klassenraum mit Quadraten (z. B. Zeitungsquadraten, 1 m²) auslegen und die Anzahl bestimmen.
+- **Zaun bauen:** Mit 20 Streichhölzern oder einem Faden (fester Umfang) möglichst große Weideflächen umzäunen.
+- **Pentominos:** Aus 5 Quadraten alle Figuren legen – alle haben die gleiche Fläche, aber auch den gleichen Umfang?
 - **Flächen schätzen:** Schulhof, Tafel, Tisch schätzen und mit Karos vergleichen.
 - **Geobrett:** Figuren mit gleichem Umfang, aber verschiedenem Flächeninhalt spannen.
 - **Plan des Klassenzimmers:** Boden mit Fliesen auslegen und Fläche berechnen.
@@ -90,9 +75,6 @@ Wenn du um einen Garten einen **Zaun** baust, brauchst du den Umfang. Wenn du ih
 - Umfang: Länge des Randes
 - Einheitsquadrat: kleines Quadrat zum Auslegen
 - Rauminhalt: wie viel in einen Körper hineinpasst
-- Umfang: Länge des Randes
-- Flächeninhalt: Größe der Fläche
-- Rauminhalt: Größe eines Körpers (Volumen)
 - Quadratzentimeter (cm²): Fläche eines Quadrats mit 1 cm Seite
 
 ## Bücher und Medien

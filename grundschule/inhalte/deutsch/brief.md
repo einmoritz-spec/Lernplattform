@@ -8,31 +8,27 @@ bild: deutsch/brief.svg
 schlagworte: Brief, Einladung, E-Mail, Anrede, Gruß, Datum, Briefumschlag, Adresse, Höflichkeitsform, Sie, adressatengerecht
 ---
 ## Sachinfo
-Briefe sind **adressatenbezogene** Texte: Wer schreibt wem und warum? Davon hängen Ton und Form ab.
+### Briefe und andere Mitteilungen
+Briefe, Karten, E-Mails und Nachrichten dienen dem **Mitteilen**. Sie sind **adressatenbezogen**: Wer schreibt wem und warum? Davon hängen Ton und Form ab. Kinder lernen, **Adressat, Anlass und Form** zu beachten: Ein Brief an Oma klingt anders als eine Bewerbung oder eine E-Mail an die Lehrkraft. Textsortenwissen heißt, die **Wirkung** der Sprache zu steuern.
 
 ### Aufbau eines Briefs
 - Ort und **Datum** oben rechts
 - **Anrede** mit Komma (Liebe Oma, / Sehr geehrte Frau Müller,)
-- Brieftext: Nach dem Komma geht es klein weiter (außer bei Nomen)
+- **Brieftext:** Nach der Anrede geht es klein weiter (außer bei Namen und Nomen)
 - **Grußformel** (Viele Grüße / Mit freundlichen Grüßen)
-- **Unterschrift**
+- **Unterschrift** (Deine Mia)
+
+**Anrede und Gruß** richten sich nach der Beziehung (persönlich oder förmlich).
 
 ### Anredepronomen
 Die **Höflichkeitsform** *Sie, Ihnen, Ihr* wird **großgeschrieben**. Die vertraute Anrede *du, dich, dein* darf im Brief klein- oder großgeschrieben werden.
 
-### Einladung und E-Mail
-Eine Einladung braucht: Wer lädt ein? Wozu? Wann? Wo? Was mitbringen? Bis wann zusagen? Bei E-Mails kommen Betreff und Empfängeradresse dazu.
+### Einladung und E-Mail im Detail
+Eine **Einladung** braucht: Wer lädt ein? Wozu (Anlass)? Wann? Wo? Was mitbringen? Bis wann zusagen?
+
+**E-Mails** haben Empfängeradresse, Betreff, Anrede, Text und Gruß. Wichtig: Datenschutz, Höflichkeit, Rechtschreibung, **kein Kettenbrief**.
 
 > Briefe an echte Empfänger (Autoren, Bürgermeister, Partnerklasse) motivieren besonders.
-
-### Briefe und andere Mitteilungen
-Briefe, Karten, E-Mails und Nachrichten dienen dem **Mitteilen**. Kinder lernen, **Adressat, Anlass und Form** zu beachten: Ein Brief an Oma klingt anders als eine Bewerbung oder eine E-Mail an die Lehrkraft. Textsortenwissen heißt, die **Wirkung** der Sprache zu steuern.
-
-### Aufbau eines Briefs
-Ort und Datum, Anrede („Liebe Oma,“), Haupttext, Gruß („Viele Grüße“, „Deine Mia“), Unterschrift. **Anrede und Gruß** richten sich nach Beziehung (persönlich oder förmlich). Im Brief wird nach der Anrede klein weitergeschrieben (außer Namen und Nomen).
-
-### Einladung und E-Mail im Detail
-Eine **Einladung** nennt Anlass, Zeit, Ort, Wünsche (mitbringen, zusagen). **E-Mails** haben Betreff, Anrede, Text, Gruß. Wichtig: Datenschutz, Höflichkeit, Rechtschreibung, **kein Kettenbrief**.
 
 ## Typische Fehler
 - Anrede ohne Komma oder Textbeginn nach dem Komma großgeschrieben.
@@ -59,9 +55,6 @@ Schreibst du einer Erwachsenen, die du nicht gut kennst, schreibst du **Sie** �
 - ★★★ Setze die richtigen Pronomen ein: Wir danken ☐ (Sie) für ☐ (Ihr) Besuch. => Ihnen, Ihren
 
 ## Unterrichtsideen
-- **Klassenbriefkasten:** Kinder schreiben sich gegenseitig.
-- **Brieffreundschaft** mit einer anderen Schule.
-- **Briefmarken entwerfen.**
 - **Klassenbriefkasten:** Kinder schreiben sich Briefe, Post wird verteilt.
 - **Brieffreundschaft:** Mit einer anderen Schule oder Klasse Briefe tauschen.
 - **Briefmarken entwerfen:** Eigene Briefmarken mit Motiven gestalten.
@@ -85,14 +78,11 @@ Schreibst du einer Erwachsenen, die du nicht gut kennst, schreibst du **Sie** �
 - **Hinweis:** Anschrift auf Umschlag und Briefmarke zusammen üben.
 
 ## Wortschatz
-- Anrede: Begrüßung am Briefanfang
+- Anrede: Wie man den Empfänger anspricht
 - Grußformel: Verabschiedung am Ende
 - Höflichkeitsform: Sie, Ihnen, Ihr
-- Betreff: Thema einer E-Mail
-- Anrede: Wie man den Empfänger anspricht
-- Grußformel: Abschluss des Briefes
-- Adressat: Empfänger
 - Betreff: Überschrift einer E-Mail
+- Adressat: Empfänger
 
 ## Bücher und Medien
 - *Post für den Tiger* (Janosch) – Briefe im Bilderbuch

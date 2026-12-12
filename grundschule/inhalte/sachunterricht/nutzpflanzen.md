@@ -8,37 +8,30 @@ bild: sachunterricht/getreide.svg
 schlagworte: Getreide, Weizen, Roggen, Gerste, Hafer, Mais, Korn, Mehl, Brot, Mühle, Kartoffel, Knolle, Ernte, Landwirtschaft, Saatgut, regional, saisonal
 ---
 ## Sachinfo
-**Nutzpflanzen** werden angebaut, weil sie Nahrung, Futter oder Rohstoffe liefern.
+### Von der Pflanze zur Nahrung
+**Nutzpflanzen** liefern Nahrung, Futter, Rohstoffe oder Energie.
 
 ### Getreide
-Getreide sind **Gräser**, deren Körner wir essen. Die wichtigsten Arten erkennt man an der Ähre:
+Getreide sind **Gräser**, deren Körner wir essen. Aus ihnen entstehen **Mehl, Brot, Nudeln, Flocken, Bier**. Die wichtigsten Arten erkennt man an der Ähre:
 - **Weizen:** ohne lange Grannen (Brötchen, Kuchen, Nudeln)
+- **Dinkel:** mit Weizen verwandt, Körner fest im Spelz
 - **Roggen:** lange Grannen, nickende Ähre (dunkles Brot)
 - **Gerste:** sehr lange Grannen (Viehfutter, Bier, Graupen)
 - **Hafer:** Rispe statt Ähre (Haferflocken)
 - **Mais:** Kolben (Futter, Popcorn, Cornflakes)
 
-**Vom Korn zum Brot:** säen – wachsen – ernten (Mähdrescher) – mahlen (Mühle) – Teig kneten – backen.
+**Vom Korn zum Brot:** säen – wachsen – ernten (Mähdrescher) – mahlen (Mühle) – Teig kneten – backen (Bäckerei).
 
 ### Kartoffel
-Die Kartoffel stammt aus **Südamerika** und kam im 16. Jahrhundert nach Europa. Wir essen die **Knolle** (Speicherorgan an unterirdischen Ausläufern), nicht die Frucht: Die grünen Beeren und grünen Stellen der Knolle sind **giftig** (Solanin). Aus einer Saatkartoffel wachsen viele neue Knollen.
-
-> Sachsen-Anhalt hat mit der Magdeburger Börde besonders fruchtbare Böden für Weizen und Zuckerrüben.
-
-### Von der Pflanze zur Nahrung
-**Nutzpflanzen** liefern Nahrung, Futter, Rohstoffe oder Energie: Getreide, Kartoffeln, Gemüse, Obst, Hülsenfrüchte, Raps, Zuckerrüben, Mais, Lein.
-
-### Getreide
-Heimische Getreide: **Weizen, Roggen, Gerste, Hafer, Dinkel**; dazu **Mais**. Merkmale: **Ähre**, **Körner**, bei Gerste **Grannen**. Aus Getreide entstehen **Mehl, Brot, Nudeln, Flocken, Bier**. Der Weg: **Aussaat → Wachsen → Ernte (Mähdrescher) → Mühle → Bäckerei**.
-
-### Kartoffel
-Herkunft Südamerika (Anden), seit dem 16. Jahrhundert in Europa, im 18. Jahrhundert verbreitet (Friedrich der Große). Die Kartoffel bildet **Knollen** (Speicherorgane) unter der Erde. Die **grünen Teile und grüne Knollen** sind **giftig** (Solanin). Gelegt werden **Saatkartoffeln** (Frühjahr), geerntet im Spätsommer/Herbst.
+Die Kartoffel stammt aus **Südamerika** (Anden), kam im 16. Jahrhundert nach Europa und wurde im 18. Jahrhundert verbreitet (Friedrich der Große). Wir essen die **Knolle** (Speicherorgan an unterirdischen Ausläufern), nicht die Frucht: Die grünen Beeren, grünen Pflanzenteile und grünen Stellen der Knolle sind **giftig** (Solanin). Im Frühjahr werden **Saatkartoffeln** gelegt; aus einer wachsen viele neue Knollen, die im Spätsommer/Herbst geerntet werden.
 
 ### Weitere Nutzpflanzen
 **Zuckerrübe** (Zucker), **Raps** (Öl), **Sonnenblume** (Öl), **Lein** (Leinöl, Stoff), **Hülsenfrüchte** (Erbse, Bohne, Linse – Eiweiß). Auch Gemüse und Obst, Kräuter, Gewürze, Tee.
 
 ### Regional und saisonal
 Regionale und saisonale Produkte haben kürzere Wege und weniger Verpackung. **Ernährung** und **Landwirtschaft** hängen zusammen (siehe Ernährung, Konsum).
+
+> Sachsen-Anhalt hat mit der Magdeburger Börde besonders fruchtbare Böden für Weizen und Zuckerrüben.
 
 ## Typische Fehler
 - Kartoffeln werden für Wurzeln gehalten (es sind Sprossknollen).
@@ -67,19 +60,14 @@ Die **Kartoffel** wächst unter der Erde. Aus einer Kartoffel werden viele neue!
 Eine Kartoffel reiben, in ein Tuch geben und in Wasser auswaschen. Nach einiger Zeit setzt sich weißes Pulver ab: Stärke.
 
 ### Brot backen
-Einfaches Brot aus Mehl, Wasser, Hefe und Salz backen.
-### Brot backen
 Teig aus Mehl, Wasser, Hefe, Salz, Zucker; gehen lassen, backen. Kinder beobachten, wie Hefe Gas bildet.
 
 ### Mehl mahlen
 Mit Getreidemühle oder Mörser Körner zerkleinern, Mehl sieben, Schrot und Mehl unterscheiden.
 
 ## Unterrichtsideen
-- **Kartoffeln anpflanzen** im Schulgarten oder in einem Sack.
-- **Mühlenbesuch** oder Bäckerei.
-- **Getreide-Fühlkiste.**
 - **Kartoffeln anpflanzen im Schulgarten oder in einem Eimer:** Pflanzen, häufeln, ernten.
-- **Mühlenbesuch oder Bäckerei.**
+- **Mühlenbesuch** oder Bäckerei.
 - **Getreide-Fühlkiste:** Körner und Ähren unterscheiden.
 - **Brot-Tag:** Brot backen, verschiedene Brote vergleichen.
 - **Kartoffelküche:** Kartoffeln auf viele Arten zubereiten, Sorten verkosten.
@@ -102,9 +90,6 @@ Mit Getreidemühle oder Mörser Körner zerkleinern, Mehl sieben, Schrot und Meh
 
 ## Wortschatz
 - Getreide: Gräser mit essbaren Körnern
-- Ähre: Blütenstand mit Körnern
-- Granne: Borste an der Ähre
-- Knolle: verdickter Speicherteil
 - Ähre: Blütenstand des Getreides
 - Granne: Borste an der Ähre
 - Knolle: Speicherorgan der Kartoffel

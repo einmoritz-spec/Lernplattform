@@ -8,30 +8,23 @@ bild: deutsch/anlaute.svg
 schlagworte: Anlaut, Anlauttabelle, Laut, Buchstabe, phonologische Bewusstheit, Lautieren, Schreiben nach Gehör, Silbe, Alphabet
 ---
 ## Sachinfo
-Am Schulanfang lernen Kinder, dass die Schrift **Laute** abbildet. Dazu brauchen sie **phonologische Bewusstheit**: Reime erkennen, Silben klatschen, Anlaute heraushören, Wörter in Laute zerlegen.
-
-### Laut und Buchstabe
-Ein **Laut** ist, was man hört (/m/), ein **Buchstabe**, was man schreibt (M m). Nicht immer passt ein Buchstabe zu einem Laut: *sch* sind drei Buchstaben für einen Laut, *x* ist ein Buchstabe für zwei Laute (/ks/).
-
-### Anlauttabelle
-Zu jedem Buchstaben ein Bild, dessen Name mit dem Laut beginnt (A – Apfel). Mit der Tabelle können Kinder früh **eigene Wörter verschriften**. Lautgetreue Schreibungen wie *FATA* (Vater) sind in dieser Phase ein **Entwicklungsschritt**, kein Fehler. Rechtschreibung wird parallel und zunehmend systematisch aufgebaut.
-
-### Lautieren
-Buchstaben werden mit ihrem **Laut** benannt (/mmm/), nicht mit dem Buchstabennamen (/em/) – sonst gelingt das Zusammenschleifen nicht.
-
-> Vokale (a, e, i, o, u) und Umlaute (ä, ö, ü) sind die „Königsbuchstaben“: Jede Silbe hat einen.
+Am Schulanfang lernen Kinder, dass die Schrift **Laute** abbildet. Dazu brauchen sie **phonologische Bewusstheit**: Reime erkennen, Silben klatschen, Anlaute heraushören, Wörter in Laute zerlegen. Sie ist eine wichtige Voraussetzung für das Lesen- und Schreibenlernen und entwickelt sich schon im Kindergarten durch Reime, Lieder und Spiele.
 
 ### Vom Laut zum Buchstaben
-Kinder lernen, **Laute (Phoneme)** zu unterscheiden und ihnen **Buchstaben (Grapheme)** zuzuordnen. Die Fähigkeit, Wörter in Laute zu zerlegen (**phonologische Bewusstheit**), ist eine wichtige Voraussetzung für das Lesen- und Schreibenlernen. Sie entwickelt sich schon im Kindergarten durch Reime, Lieder und Spiele.
+Kinder lernen, **Laute (Phoneme)** zu unterscheiden und ihnen **Buchstaben (Grapheme)** zuzuordnen. Ein **Laut** ist, was man hört (/m/), ein **Buchstabe**, was man schreibt (M m). Nicht immer passt ein Buchstabe zu einem Laut: *sch* sind drei Buchstaben für einen Laut, *x* ist ein Buchstabe für zwei Laute (/ks/).
 
 ### Methoden im Anfangsunterricht
-Die **Anlauttabelle** zeigt zu jedem Buchstaben ein Bild (A wie Affe). Kinder sprechen das Wort, hören den Anlaut und schreiben den Buchstaben. Das **Lautieren** (Laute einzeln sprechen) und das **Verschleifen** (Laute zu Wörtern verbinden) werden getrennt geübt. Ergänzend: **Lautgebärden**, **Silbenhüpfen** und **Buchstabenhäuser**.
+Die **Anlauttabelle** zeigt zu jedem Buchstaben ein Bild, dessen Name mit dem Laut beginnt (A – Apfel, A wie Affe). Kinder sprechen das Wort, hören den Anlaut und schreiben den Buchstaben – so können sie früh **eigene Wörter verschriften**.
+
+Beim **Lautieren** werden Buchstaben mit ihrem **Laut** benannt (/mmm/), nicht mit dem Buchstabennamen (/em/) – sonst gelingt das Zusammenschleifen nicht. Lautieren (Laute einzeln sprechen) und **Verschleifen** (Laute zu Wörtern verbinden) werden getrennt geübt. Ergänzend: **Lautgebärden**, **Silbenhüpfen** und **Buchstabenhäuser**.
 
 ### Schreiben nach Gehör
-Kinder schreiben anfangs, wie sie hören. Das Ergebnis („Fata“ für Vater) ist ein wertvoller Zwischenschritt, der zeigt, was sie schon verstanden haben. Später kommen **Rechtschreibregeln** und Merkwörter dazu.
+Kinder schreiben anfangs, wie sie hören. Lautgetreue Schreibungen wie *FATA* (Vater) sind in dieser Phase ein wertvoller **Entwicklungsschritt**, kein Fehler: Sie zeigen, was die Kinder schon verstanden haben. Rechtschreibung wird parallel und zunehmend systematisch aufgebaut – mit **Rechtschreibregeln** und Merkwörtern.
 
 ### Vom Hören zum Lesen
 Lesen- und Schreibenlernen gehören zusammen. Kinder, die sicher lautieren, verstehen Wörter beim Lesen schneller. Wichtig ist Lesen **von Anfang an** mit sinnvollen Texten, nicht nur Silbenübungen.
+
+> Vokale (a, e, i, o, u) und Umlaute (ä, ö, ü) sind die „Königsbuchstaben“: Jede Silbe hat einen.
 
 ## Typische Fehler
 - Auslassen von Lauten, besonders bei Konsonantenhäufung (*Bot* statt *Brot*).
@@ -59,11 +52,7 @@ In der **Anlauttabelle** findest du zu jedem Laut ein Bild. So kannst du jedes W
 - ★★★ Schreibe einen Satz über dein Lieblingstier mit der Anlauttabelle. => individuell
 
 ## Unterrichtsideen
-- **Buchstabenhaus:** Jede Woche ein neuer Buchstabe mit Fühlbuchstaben, Kneten, Spuren.
-- **Anlaut-Kiste:** Gegenstände nach Anlaut sortieren.
-- **Silbenhüpfen:** Für jede Silbe ein Sprung.
-- **Lautgebärden:** Zu jedem Laut eine Handbewegung.
-- **Buchstabenhaus:** Jedes Kind „besitzt“ einen Buchstaben und sucht Gegenstände dazu.
+- **Buchstabenhaus:** Jede Woche ein neuer Buchstabe mit Fühlbuchstaben, Kneten, Spuren. Jedes Kind „besitzt“ einen Buchstaben und sucht Gegenstände dazu.
 - **Anlaut-Kiste:** Gegenstände, deren Anlaute geübt werden, in Kisten sortieren.
 - **Silbenhüpfen:** Zu jeder Silbe hüpfen oder klatschen.
 - **Lautgebärden:** Zu jedem Laut eine Bewegung, die den Laut unterstützt.
@@ -92,7 +81,6 @@ In der **Anlauttabelle** findest du zu jedem Laut ein Bild. So kannst du jedes W
 - Anlaut: erster Laut eines Wortes
 - Vokal: Selbstlaut (a, e, i, o, u)
 - Konsonant: Mitlaut (b, d, f, g …)
-- Anlaut: Erster Laut im Wort
 - Silbe: Sprecheinheit
 - Reim: Wörter mit gleichem Klang am Ende
 - Lautgebärde: Bewegung, die zu einem Laut gehört

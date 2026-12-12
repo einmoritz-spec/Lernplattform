@@ -8,38 +8,25 @@ bild: deutsch/maerchen.svg
 schlagworte: Märchen, Brüder Grimm, Märchenmerkmale, Es war einmal, Gut und Böse, Zauber, magische Zahlen, Volksmärchen, Kunstmärchen
 ---
 ## Sachinfo
-Märchen sind kurze, fantastische Erzählungen, die ursprünglich **mündlich** weitergegeben wurden. Die **Brüder Grimm** sammelten im 19. Jahrhundert deutsche Volksmärchen und veröffentlichten sie in den *Kinder- und Hausmärchen*. Daneben gibt es **Kunstmärchen** bekannter Autoren (Hans Christian Andersen, Wilhelm Hauff).
-
-### Typische Märchenmerkmale
-- Formelhafter Anfang und Schluss: *Es war einmal … / Und wenn sie nicht gestorben sind …*
-- Ort und Zeit sind unbestimmt
-- Klare Gegensätze: **gut – böse**, arm – reich, schön – hässlich
-- **Magische Zahlen** (3, 7, 12)
-- **Zauberwesen** und sprechende Tiere
-- Prüfungen, die der Held besteht
-- **Gutes Ende**: Das Gute siegt
-
-### Mit Märchen arbeiten
-Nacherzählen, mit Bildkarten ordnen, Märchen spielen, Märchen „umschreiben“ (moderne Märchen, Märchen aus anderer Sicht), Märchen aus anderen Ländern vergleichen.
-
-> Viele Kinder kennen Märchen vor allem aus Filmen. Der Vergleich von Buch und Film ist ein guter Unterrichtsanlass.
-
 ### Das Märchen als Gattung
-Märchen sind **erfundene Geschichten** mit Zauber und Wunder. **Volksmärchen** wurden mündlich weitergegeben und von Sammlern (Brüder Grimm, Wilhelm Hauff) aufgeschrieben, **Kunstmärchen** (Hans Christian Andersen, Michael Ende) stammen von einzelnen Autoren. Märchen gibt es in **allen Kulturen**.
+Märchen sind kurze, **erfundene Geschichten** mit Zauber und Wunder. **Volksmärchen** wurden ursprünglich **mündlich** weitergegeben und von Sammlern aufgeschrieben: Die **Brüder Grimm** veröffentlichten im 19. Jahrhundert deutsche Volksmärchen in den *Kinder- und Hausmärchen*. **Kunstmärchen** stammen von einzelnen Autoren (Hans Christian Andersen, Wilhelm Hauff, Michael Ende). Märchen gibt es in **allen Kulturen**.
 
 ### Typische Märchenmerkmale
 - Feste **Anfangs- und Schlussformeln** („Es war einmal …“, „… und wenn sie nicht gestorben sind …“)
-- Die **Zahlen** 3, 7, 12
-- **Gute und böse** Figuren, Held, Helfer, Gegenspieler
+- Ort und Zeit sind **unbestimmt**
+- Klare Gegensätze: **gut – böse**, arm – reich, schön – hässlich; Held, Helfer, Gegenspieler
+- **Magische Zahlen** (3, 7, 12)
 - **Zauberdinge** und sprechende Tiere
-- Orte und Zeiten **unbestimmt**
-- Gerechter Schluss: Das Gute siegt
+- Prüfungen, die der Held besteht
+- **Gutes, gerechtes Ende**: Das Gute siegt
 
 ### Mit Märchen arbeiten
-Nacherzählen, Szenisches Spiel, Märchenwerkstatt, Bildergeschichten, Hörspiel, Rollenbiografien, Märchen verändern, Märchen aus aller Welt vergleichen. Kinder erkennen **Strukturen** und können eigene Märchen erfinden.
+Nacherzählen, mit Bildkarten ordnen, Bildergeschichten, Märchen spielen (szenisches Spiel), Hörspiel, Rollenbiografien, Märchenwerkstatt, Märchen „umschreiben“ (moderne Märchen, Märchen aus anderer Sicht), Märchen aus aller Welt vergleichen. Kinder erkennen **Strukturen** und können eigene Märchen erfinden.
 
 ### Märchen und Gefühle
 Märchen erzählen von **Mut, Angst, Neid, Freundschaft und Gerechtigkeit**. Sie können Kindern helfen, eigene Gefühle zu erkennen. Wichtig: Dunkle Motive vorsichtig besprechen und kindgerecht einordnen.
+
+> Viele Kinder kennen Märchen vor allem aus Filmen. Der Vergleich von Buch und Film ist ein guter Unterrichtsanlass.
 
 ## Typische Fehler
 - Märchen werden mit Fabeln und Sagen verwechselt.
@@ -65,11 +52,8 @@ Am Ende siegt fast immer **das Gute**.
 - ★★★ Vergleiche ein Grimm-Märchen mit seiner Verfilmung. Was ist anders? => individuell
 
 ## Unterrichtsideen
-- **Märchenkoffer** mit Requisiten zum Raten.
-- **Märchenwerkstatt:** Bausteine (Held, Gegner, Zauberding, Aufgabe) würfeln.
-- **Märchen aus aller Welt** von Kindern mit verschiedenen Herkunftssprachen.
 - **Märchenkoffer mit Requisiten zum Raten:** Gegenstände (Spindel, Apfel, Glasschuh) erkennen.
-- **Märchenwerkstatt:** Stationen zu Figuren, Orten, Formeln, Handlung.
+- **Märchenwerkstatt:** Bausteine (Held, Gegner, Zauberding, Aufgabe) würfeln. Stationen zu Figuren, Orten, Formeln, Handlung.
 - **Märchen aus aller Welt:** Kinder mit verschiedenen Herkunftssprachen bringen Märchen mit.
 - **Märchen-Hörspiel:** Mit Geräuschen und Sprechern vertonen.
 - **Märchenfiguren-Steckbriefe:** Held, Helfer, Gegenspieler.

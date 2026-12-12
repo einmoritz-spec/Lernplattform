@@ -9,32 +9,25 @@ werkzeug: uhr
 schlagworte: Uhr, Uhrzeit, Stunde, Minute, Sekunde, Zeitpunkt, Zeitspanne, Kalender, Datum, Viertel, halb, analog, digital
 ---
 ## Sachinfo
-Zeit ist eine besonders abstrakte Größe: Man kann sie nicht sehen oder anfassen. Kinder müssen **Zeitpunkte** (Wann? – 8:15 Uhr) von **Zeitspannen** (Wie lange? – 45 Minuten) unterscheiden.
+### Zeit als Größe
+Zeit ist eine besonders abstrakte Größe: Man kann sie nicht sehen oder anfassen. Kinder unterscheiden **Zeitpunkte** (Wann? – Uhrzeit, Datum: 8:15 Uhr) und **Zeitspannen** (Wie lange? – Dauer: 45 Minuten). Beides wird mit **Uhr und Kalender** erfasst. Erste Zugänge sind Rhythmen: Tagesablauf, Wochentage, Jahreszeiten.
 
-### Die Uhr
-- Der **kleine Zeiger** zeigt die Stunden, der **große** die Minuten.
+### Die Uhr lesen lernen
 - Ein Tag hat 24 Stunden; die Uhr zeigt 12 – also kann 3 Uhr morgens oder 15 Uhr nachmittags gemeint sein.
 - Umgangssprachlich: „Viertel nach 3“, „halb 4“ (= 3:30!), „Viertel vor 4“, regional auch „viertel 4“ und „dreiviertel 4“ (besonders in Sachsen und Thüringen).
 
+Die Reihenfolge ist wichtig: erst **volle Stunden**, dann **halbe**, dann **Viertelstunden**, dann **Fünf-Minuten-Schritte** und zuletzt **genaue Minuten**. Der kleine Zeiger zeigt die Stunde, der große die Minuten. Typische Fehler: Zeiger verwechselt, bei „Viertel vor / nach“ falsch gezählt, bei **halb drei** wird 2:30 und 3:30 vertauscht (halb drei = eine halbe Stunde vor drei).
+
 ### Einheiten
 1 min = 60 s, 1 h = 60 min, 1 Tag = 24 h, 1 Woche = 7 Tage, 1 Jahr = 12 Monate = 365 Tage (Schaltjahr 366).
-
-### Zeitspannen berechnen
-Am besten am **Zeitstrahl** in Schritten: von 7:45 Uhr bis 9:10 Uhr → 15 min bis 8:00, 1 h bis 9:00, 10 min → 1 h 25 min.
-
-> Achtung: Zeit wird nicht im Zehnersystem gerechnet – 1 h 30 min sind nicht 1,30 h!
-
-### Zeit als Größe
-Zeit ist unsichtbar und schwer greifbar. Kinder unterscheiden **Zeitpunkte** (Uhrzeit, Datum) und **Zeitspannen** (Dauer). Beides wird mit **Uhr und Kalender** erfasst. Erste Zugänge sind Rhythmen: Tagesablauf, Wochentage, Jahreszeiten.
-
-### Die Uhr lesen lernen
-Die Reihenfolge ist wichtig: erst **volle Stunden**, dann **halbe**, dann **Viertelstunden**, dann **Fünf-Minuten-Schritte** und zuletzt **genaue Minuten**. Der kleine Zeiger zeigt die Stunde, der große die Minuten. Typische Fehler: Zeiger verwechselt, bei „Viertel vor / nach“ falsch gezählt, bei **halb drei** wird 2:30 und 3:30 vertauscht (halb drei = eine halbe Stunde vor drei).
 
 ### Digital und analog
 **Analoge Uhren** zeigen den Zeitverlauf anschaulich, **digitale Uhren** liefern genaue Zahlen. Kinder sollen beide Zeitangaben kennen, ineinander umrechnen und die **24-Stunden-Angabe** (15:30 Uhr = halb vier nachmittags) verstehen.
 
 ### Rechnen mit Zeit
-Zeitspannen werden durch **Ergänzen** berechnet („Von 8:45 bis 10:15 sind es 1 h 30 min“) oder mit dem **Zeitstrahl**. Wichtig: 1 h = 60 min, nicht 100. Im Kalender: 12 Monate, 7 Tage, **Schaltjahr** alle vier Jahre.
+Zeitspannen werden durch **Ergänzen** berechnet, am besten in Schritten am **Zeitstrahl**: von 7:45 Uhr bis 9:10 Uhr → 15 min bis 8:00, 1 h bis 9:00, 10 min → 1 h 25 min. Wichtig: 1 h = 60 min, nicht 100.
+
+> Achtung: Zeit wird nicht im Zehnersystem gerechnet – 1 h 30 min sind nicht 1,30 h!
 
 ## Typische Fehler
 - „Halb 4“ wird als 4:30 Uhr verstanden.
@@ -63,13 +56,11 @@ Der **kleine Zeiger** zeigt die Stunde. Der **große Zeiger** zeigt die Minuten.
 
 ## Unterrichtsideen
 - **Lernuhr** (siehe Ausprobieren) und Bastel-Uhren aus Papptellern.
-- **Tagesablauf-Zeitstrahl:** Eigenen Tag mit Uhrzeiten darstellen.
-- **Eine Minute schätzen:** Augen zu, aufstehen, wenn man glaubt, eine Minute ist um.
-- **Klassenkalender** mit Geburtstagen.
-- **Lernuhr basteln:** Mit Papptellern, Klammern und Zeigern eine eigene Uhr bauen.
 - **Tagesablauf-Zeitstrahl:** Kinder zeichnen ihren Tag mit Uhrzeiten und Tätigkeiten.
-- **Zeit schätzen:** „Eine Minute“ fühlen, dann mit Stoppuhr prüfen; wie viel schafft man in einer Minute (Hampelmänner, Seilspringen, Wörter schreiben)?
+- **Eine Minute schätzen:** Augen zu, aufstehen, wenn man glaubt, eine Minute ist um.
 - **Klassenkalender:** Geburtstage, Feiertage, Ferien; Wochen- und Monatspläne.
+- **Lernuhr basteln:** Mit Papptellern, Klammern und Zeigern eine eigene Uhr bauen.
+- **Zeit schätzen:** „Eine Minute“ fühlen, dann mit Stoppuhr prüfen; wie viel schafft man in einer Minute (Hampelmänner, Seilspringen, Wörter schreiben)?
 - **Stundenplan-Rechnen:** Wie lange dauert Schule? Wie viele Minuten Pause?
 - **Zeit in der Geschichte:** Sonnenuhr, Sanduhr, Kerzenuhr, Wasseruhr bauen und vergleichen.
 - **Zeitzonen:** Uhrzeiten in anderen Ländern (Telefonat mit einer Partnerklasse).

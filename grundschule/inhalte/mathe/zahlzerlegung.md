@@ -9,8 +9,6 @@ werkzeug: zwanzigerfeld, rechnen:verdoppeln
 schlagworte: Zahlenhaus, Schüttelbox, Teile-Ganzes, Doppelte, Hälfte, Zerlegung bis 10
 ---
 ## Sachinfo
-Wer Zahlen zerlegen kann, kann rechnen. Die **Teile-Ganzes-Beziehung** ist eines der wichtigsten Konzepte im Anfangsunterricht: Jede Zahl lässt sich in zwei (oder mehr) Teile aufteilen, und aus den Teilen entsteht wieder das Ganze. Aus „7 ist 5 und 2“ folgen sofort die Aufgaben 5 + 2, 2 + 5, 7 − 2 und 7 − 5.
-
 Die **Zerlegungen bis 10** sollen am Ende von Klasse 1 automatisiert sein, besonders die **Zehnerfreunde** (Zahlenpaare, die zusammen 10 ergeben). Sie sind die Grundlage für den Zehnerübergang.
 
 ### Typische Darstellungen
@@ -19,19 +17,19 @@ Die **Zerlegungen bis 10** sollen am Ende von Klasse 1 automatisiert sein, beson
 - **Wendeplättchen:** rot/blau werfen und die Zerlegung ablesen
 - **Verdoppeln und Halbieren:** besondere Zerlegung in zwei gleiche Teile
 
-> Systematisch vorgehen lohnt sich: 0 + 7, 1 + 6, 2 + 5 … So findet man alle Zerlegungen und sieht ein Muster.
-
 ### Warum Zerlegen so wichtig ist
-Wer 7 sicher als 3 + 4, 2 + 5 oder 1 + 6 kennt, kann später beim Zehnerübergang **geschickt rechnen**: 8 + 5 = 8 + 2 + 3. Zahlzerlegung ist deshalb das Fundament der Addition und Subtraktion. Wichtig ist, dass Kinder Zerlegungen nicht nur auswendig lernen, sondern **an Mengen verstehen**.
+Wer Zahlen zerlegen kann, kann rechnen: Wer 7 sicher als 3 + 4, 2 + 5 oder 1 + 6 kennt, kann später beim Zehnerübergang **geschickt rechnen** (8 + 5 = 8 + 2 + 3). Zahlzerlegung ist deshalb das Fundament der Addition und Subtraktion. Wichtig ist, dass Kinder Zerlegungen nicht nur auswendig lernen, sondern **an Mengen verstehen**.
 
 ### Das Teil-Ganzes-Konzept
-Eine Zahl ist ein **Ganzes**, das aus zwei **Teilen** besteht. Dieses Bild gilt für Plus („Teil + Teil = Ganzes“) und Minus („Ganzes − Teil = anderer Teil“) gleichermaßen. Es hilft, **Umkehraufgaben** und **Tauschaufgaben** zu erkennen.
+Die **Teile-Ganzes-Beziehung** ist eines der wichtigsten Konzepte im Anfangsunterricht: Eine Zahl ist ein **Ganzes**, das sich in zwei (oder mehr) **Teile** aufteilen lässt; aus den Teilen entsteht wieder das Ganze. Dieses Bild gilt für Plus („Teil + Teil = Ganzes“) und Minus („Ganzes − Teil = anderer Teil“) gleichermaßen und hilft, **Umkehraufgaben** und **Tauschaufgaben** zu erkennen: Aus „7 ist 5 und 2“ folgen sofort 5 + 2, 2 + 5, 7 − 2 und 7 − 5.
 
 ### Systematisches Zerlegen
 Alle Zerlegungen einer Zahl können **systematisch** gefunden werden: 6 = 0+6, 1+5, 2+4, 3+3, 4+2, 5+1, 6+0. Das Muster („ein Teil wird immer um 1 größer, der andere kleiner“) ist eine erste Entdeckung von **Gesetzmäßigkeiten** und zeigt, wie viele Möglichkeiten es gibt.
 
 ### Darstellungen ineinander übersetzen
 Kinder sollen zwischen Handlung (Plättchen), Bild (Zwanzigerfeld), Zahlenhaus, Rechenhaus und Gleichung wechseln können. Genau dieses **Übersetzen** zwischen Darstellungen ist ein zentrales mathematisches Lernziel.
+
+> Systematisch vorgehen lohnt sich: 0 + 7, 1 + 6, 2 + 5 … So findet man alle Zerlegungen und sieht ein Muster.
 
 ## Typische Fehler
 - Zerlegungen werden unsystematisch gesucht, einige fehlen.
@@ -94,7 +92,6 @@ Die **Zehnerfreunde** sind besonders wichtig: 1 und 9, 2 und 8, 3 und 7, 4 und 6
 - Zahlenhaus: Haus, in dem die Zerlegungen einer Zahl wohnen
 - Teil, Ganzes: Teil-Ganzes-Konzept
 - Summe: Ergebnis einer Addition
-- Zerlegung: Aufteilung einer Zahl in zwei Teile
 
 ## Bücher und Medien
 - PIKAS: „Zahlzerlegung im Zahlenraum bis 10“ mit Schüttelbox-Material

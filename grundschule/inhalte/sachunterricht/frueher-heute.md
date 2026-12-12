@@ -8,24 +8,16 @@ bild: sachunterricht/frueher.svg
 schlagworte: früher, heute, Kindheit, Großeltern, Zeitzeugen, Interview, Spielzeug, Schule früher, Schiefertafel, Wohnen, Waschtag, Kleidung, Quellen, Museum, DDR, Wandel
 ---
 ## Sachinfo
-Kinder vergleichen ihr Leben mit dem früherer Generationen: **Wohnen, Schule, Spielen, Kleidung, Ernährung, Mobilität, Kommunikation**. So entdecken sie **Wandel** (was sich verändert hat) und **Kontinuität** (was gleich geblieben ist).
+### Wandel erkennen
+Kinder vergleichen ihr Leben mit dem früherer Generationen: **Wohnen, Kleidung, Schule, Spielen, Ernährung, Verkehr, Arbeit, Technik, Kommunikation**. So entdecken sie **Wandel** (was sich verändert hat) und **Kontinuität** (was gleich geblieben ist) und lernen, dass jede Zeit ihre eigenen Lebensbedingungen hatte.
 
 ### Methoden historischen Lernens
 - **Zeitzeugen befragen:** Großeltern, Nachbarn (Interviewfragen vorbereiten)
-- **Gegenstände untersuchen:** altes Spielzeug, Schiefertafel und Griffel, Waschbrett, Wählscheibentelefon
-- **Fotos und Bilder** vergleichen
-- **Museum** oder Schulmuseum besuchen
+- **Quellen und Gegenstände untersuchen:** Fotos, Texte, altes Spielzeug, Schiefertafel und Griffel, Waschbrett, Wählscheibentelefon
+- **Museum** oder Schulmuseum besuchen, **Spuren** vor Ort suchen
+- **Zeitstrahl** und **Vergleichstabelle** nutzen
 
-### Regionale Besonderheit
-In Thüringen und Sachsen-Anhalt haben Großeltern ihre Kindheit oft in der **DDR** erlebt (Pioniere, Ferienlager, andere Schulbücher). In Hessen erzählen Großeltern von der Bundesrepublik der 1960er–80er-Jahre. Auch Familien mit Migrationsgeschichte bringen eigene Kindheitserinnerungen ein.
-
-> Früher war nicht „schlechter“ oder „besser“ – sondern anders. Wertungen vorsichtig besprechen.
-
-### Wandel erkennen
-Vergleichen von **früher und heute**: Wohnen, Kleidung, Schule, Spiele, Verkehr, Arbeit, Technik, Kommunikation. Kinder erkennen **Veränderung und Beständigkeit** und lernen, dass jede Zeit ihre eigenen Lebensbedingungen hatte.
-
-### Methoden historischen Lernens
-**Quellen** untersuchen (Fotos, Objekte, Texte), **Zeitzeugen** befragen, **Museen** besuchen, **Spuren** vor Ort suchen. **Zeitstrahl** und **Vergleichstabelle** nutzen. Frage: Woher wissen wir das? Wie sicher ist das?
+Leitfragen: Woher wissen wir das? Wie sicher ist das?
 
 ### Alltag in verschiedenen Zeiten
 Steinzeit, Mittelalter (Burg und Ritter, Stadt, Dorf), 1950er/1960er, DDR-Alltag, heute. Je nach Region: **Bergbau** (Mansfelder Land), **Glas** (Thüringen), **Landwirtschaft**, **Bauhaus**. Die Lebensverhältnisse waren sehr **unterschiedlich** (arm und reich).
@@ -36,8 +28,12 @@ Kinder mussten oft mitarbeiten; **Schulpflicht** (in Preußen ab 1717 gefordert,
 ### Regionale Besonderheit
 Bezug zum Wohnort: Welche **Berufe**, **Häuser**, **Bräuche** gab es früher? Gibt es ein **Heimatmuseum**? Was wissen die Großeltern?
 
+In Thüringen und Sachsen-Anhalt haben Großeltern ihre Kindheit oft in der **DDR** erlebt (Pioniere, Ferienlager, andere Schulbücher). In Hessen erzählen Großeltern von der Bundesrepublik der 1960er–80er-Jahre. Auch Familien mit Migrationsgeschichte bringen eigene Kindheitserinnerungen ein.
+
 ### Vorsicht bei Klischees
 Früher war nicht „besser“ oder „schlechter“, sondern anders. Kinder diskutieren Vor- und Nachteile.
+
+> Früher war nicht „schlechter“ oder „besser“ – sondern anders. Wertungen vorsichtig besprechen.
 
 ## Typische Fehler
 - „Früher“ wird als eine einzige Zeit gesehen (Ritter, Oma und Dinosaurier gleich lang her).
@@ -64,9 +60,6 @@ Frag deine Großeltern: **Wie war es bei dir in der Schule?**
 - **Großelterntag** mit Spielen von früher.
 - **Schulmuseum** besuchen (Schreiben mit Griffel).
 - **Klassen-Jahrbuch** für die Zukunft gestalten.
-- **Großelterntag mit Spielen von früher.**
-- **Schulmuseum besuchen (Schreiben mit Griffel).**
-- **Klassen-Jahrbuch für die Zukunft gestalten.**
 - **Zeitkapsel vergraben.**
 - **Interview mit Zeitzeugen.**
 - **Fotovergleich:** Ort früher und heute.
@@ -89,9 +82,7 @@ Frag deine Großeltern: **Wie war es bei dir in der Schule?**
 ## Wortschatz
 - Zeitzeuge: jemand, der etwas selbst erlebt hat
 - Wandel: Veränderung über die Zeit
-- Quelle: Hinweis auf die Vergangenheit
 - Quelle: Etwas, das uns über die Vergangenheit informiert
-- Wandel: Veränderung
 - Archiv: Sammlung alter Dokumente
 - Museum: Haus für Sammlungen
 

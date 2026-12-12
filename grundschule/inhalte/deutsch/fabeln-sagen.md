@@ -9,23 +9,19 @@ schlagworte: Fabel, Äsop, Lehre, Moral, Fuchs und Rabe, Sage, Heimatsage, Rübe
 ---
 ## Sachinfo
 ### Fabeln
-Fabeln sind kurze Erzählungen, in denen **Tiere wie Menschen handeln und sprechen**. Jedes Tier steht für eine Eigenschaft: Fuchs = schlau, Löwe = mächtig, Esel = dumm, Lamm = unschuldig. Am Ende steht eine **Lehre** (Moral). Bekannte Fabeldichter: **Äsop** (Griechenland), Jean de La Fontaine, Gotthold Ephraim Lessing.
+Fabeln sind **kurze Tiergeschichten**, in denen **Tiere wie Menschen handeln und sprechen**. Jedes Tier steht für eine Eigenschaft: Fuchs = schlau, Rabe = eitel, Löwe = mächtig, Esel = dumm, Lamm = unschuldig. Am Ende steht eine **Lehre** (Moral). Bekannte Fabeln: *Der Fuchs und der Rabe*, *Der Hase und der Igel*, *Der Wolf und das Lamm*. Bekannte Fabeldichter: **Äsop** (Griechenland), Jean de La Fontaine, Gotthold Ephraim Lessing.
 
 **Aufbau:** Ausgangssituation – Rede und Gegenrede – überraschende Lösung – Lehre.
 
+Fabeln regen an, über **Gerechtigkeit und Verhalten** nachzudenken.
+
 ### Sagen
-Sagen beziehen sich auf **reale Orte, Personen oder Naturerscheinungen** und enthalten einen wahren Kern, sind aber fantastisch ausgeschmückt. Viele Regionen haben eigene Sagen:
+Sagen sind **mündlich überlieferte Erzählungen** über **reale Orte, Personen, Burgen, Naturerscheinungen oder Ereignisse**. Sie haben einen **wahren Kern**, sind aber fantastisch ausgeschmückt. Beispiele aus Deutschland: *Die Loreley*, *Der Rattenfänger von Hameln*, *Dr. Faust*, *Die Heinzelmännchen von Köln*.
+
+Viele Regionen haben eigene Sagen – sie verbinden **Heimat und Geschichte**:
 - Hessen: Frau Holle am Hohen Meißner
 - Thüringen: Barbarossa im Kyffhäuser, der Rennsteig, die Wartburg
 - Sachsen-Anhalt: die Hexen auf dem Brocken, die Rosstrappe im Bodetal, der Hexentanzplatz bei Thale
-
-> Fabel = Tiere + Lehre; Sage = wahrer Kern + bestimmter Ort; Märchen = Zauber + irgendwo, irgendwann.
-
-### Fabeln
-Fabeln sind **kurze Tiergeschichten** mit einer **Lehre**: Die Tiere verhalten sich wie Menschen (Fuchs = schlau, Rabe = eitel, Löwe = mächtig). Bekannte Fabeln: *Der Fuchs und der Rabe*, *Der Hase und der Igel*, *Der Wolf und das Lamm*. Autoren: Äsop, Jean de La Fontaine, Gotthold Ephraim Lessing. Fabeln regen an, über **Gerechtigkeit und Verhalten** nachzudenken.
-
-### Sagen
-Sagen sind **mündlich überlieferte Erzählungen** über Orte, Personen, Burgen, Naturerscheinungen oder Ereignisse. Sie haben oft einen **wahren Kern** (Ort, Person), sind aber ausgeschmückt. Beispiele aus Deutschland: *Die Loreley*, *Der Rattenfänger von Hameln*, *Dr. Faust*, *Die Heinzelmännchen von Köln*. Regionale Sagen verbinden **Heimat und Geschichte**.
 
 ### Unterschiede
 | Fabel | Sage | Märchen |
@@ -36,6 +32,8 @@ Sagen sind **mündlich überlieferte Erzählungen** über Orte, Personen, Burgen
 
 ### Methoden
 Fabeln szenisch spielen, Lehren formulieren, **Tiereigenschaften** sammeln, Sagen am Ort erkunden (Burg, Brunnen, Felsen), Sagenwanderung, Sagenbuch der Region erstellen.
+
+> Fabel = Tiere + Lehre; Sage = wahrer Kern + bestimmter Ort; Märchen = Zauber + irgendwo, irgendwann.
 
 ## Typische Fehler
 - Die Lehre wird nacherzählt statt verallgemeinert.
@@ -61,9 +59,6 @@ Eine **Sage** erzählt von einem echten Ort – vielleicht sogar in deiner Nähe
 - ★★★ Was ist in der Sage vom Kyffhäuser wahr, was erfunden? => wahr: Kaiser Barbarossa lebte; erfunden: Er schläft im Berg.
 
 ## Unterrichtsideen
-- **Fabel-Tierkartei** mit Eigenschaften.
-- **Sagenwanderung** zu einem Ort aus der Region.
-- **Lehren-Memory:** Fabel und Lehre zuordnen.
 - **Fabel-Tierkartei mit Eigenschaften:** Welches Tier steht für welche Eigenschaft?
 - **Sagenwanderung zu einem Ort aus der Region:** Gemeinsam hingehen und die Sage erzählen.
 - **Lehren-Memory:** Fabel und Lehre zuordnen.
@@ -88,11 +83,8 @@ Eine **Sage** erzählt von einem echten Ort – vielleicht sogar in deiner Nähe
 
 ## Wortschatz
 - Fabel: Tiergeschichte mit Lehre
-- Lehre/Moral: was man aus der Geschichte lernen soll
 - Sage: Geschichte mit wahrem Kern, an einem bestimmten Ort
 - Lehre, Moral: Aussage am Ende einer Fabel
-- Fabel: Tiergeschichte mit Lehre
-- Sage: Überlieferte Erzählung mit wahrem Kern
 - überliefert: von Generation zu Generation weitergegeben
 
 ## Bücher und Medien

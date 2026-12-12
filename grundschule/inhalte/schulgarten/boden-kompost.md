@@ -9,31 +9,25 @@ laender: th
 schlagworte: Boden, Erde, Humus, Sand, Lehm, Ton, Regenwurm, Kompost, Bodenlebewesen, Zersetzung, Mulch, Nährstoffe, Kreislauf
 ---
 ## Sachinfo
-### Boden
-Gartenboden besteht aus **Mineralteilchen** (Sand, Schluff, Ton), **Humus** (zersetzte Pflanzenreste), **Wasser**, **Luft** und unzähligen **Bodenlebewesen**. In einer Handvoll Erde leben mehr Lebewesen als Menschen auf der Erde – vor allem Bakterien und Pilze.
+### Bodenarten und -eigenschaften
+Der Boden besteht aus **Mineralteilchen** (Sand, Schluff, Ton), **Humus** (zersetzte Pflanzenreste), **Wasser**, **Luft** und unzähligen **Bodenlebewesen**. Gute Gartenerde ist **krümelig**.
 
 | Bodenart | Eigenschaft |
 |---|---|
-| Sandboden | locker, warm, Wasser versickert schnell, wenig Nährstoffe |
-| Lehmboden | hält Wasser und Nährstoffe gut, guter Gartenboden |
-| Tonboden | schwer, klebrig, nass, wird hart beim Trocknen |
-
-### Regenwurm
-Regenwürmer fressen abgestorbene Pflanzenteile und Erde. Ihre Gänge lockern und belüften den Boden, Regenwasser kann versickern. Ihr Kot ist wertvoller Dünger.
-
-### Kompost
-Auf dem Kompost zersetzen Bakterien, Pilze, Asseln, Würmer und Insekten Garten- und Küchenabfälle zu **Komposterde** (Humus). Das dauert etwa 6–12 Monate. So schließt sich ein **Kreislauf**: Pflanzen wachsen – werden geerntet – Reste kommen auf den Kompost – Kompost düngt neue Pflanzen.
-- **Darf drauf:** Gemüse- und Obstreste, Laub, Rasenschnitt (dünn), Kaffeesatz, Eierschalen, kleine Zweige
-- **Nicht drauf:** Fleisch, Wurst, Käse, gekochte Speisen, Plastik, Glas, kranke Pflanzen
-
-### Bodenarten und -eigenschaften
-**Sand** (locker, wasserdurchlässig, nährstoffarm), **Lehm** (Mischung, nährstoffreich), **Ton** (schwer, hält Wasser), **Humus** (dunkel, nährstoffreich, locker). Der Boden besteht aus **mineralischen Teilen, Humus, Wasser, Luft und Lebewesen**. Gute Gartenerde ist **krümelig**.
+| Sandboden | locker, warm, wasserdurchlässig – Wasser versickert schnell, wenig Nährstoffe |
+| Lehmboden | Mischung, hält Wasser und Nährstoffe gut, guter Gartenboden |
+| Tonboden | schwer, klebrig, hält viel Wasser, wird hart beim Trocknen |
+| Humus | dunkel, locker, nährstoffreich |
 
 ### Bodentiere
-**Regenwurm** (lockert, mischt, düngt mit Kot), **Asseln**, **Springschwänze**, **Käfer, Tausendfüßer, Milben**, **Pilze und Bakterien**. Sie zersetzen Pflanzenreste zu **Humus**. Ein Teelöffel Gartenerde enthält Milliarden von Lebewesen.
+**Regenwurm**, **Asseln**, **Springschwänze**, **Käfer, Tausendfüßer, Milben**, **Pilze und Bakterien** zersetzen Pflanzenreste zu **Humus**. In einer Handvoll Erde leben mehr Lebewesen als Menschen auf der Erde – vor allem Bakterien und Pilze.
+
+Der **Regenwurm** frisst abgestorbene Pflanzenteile und Erde. Seine Gänge lockern und belüften den Boden, Regenwasser kann versickern. Er mischt den Boden, und sein Kot ist wertvoller Dünger.
 
 ### Kompost
-Auf dem **Komposthaufen** verwandeln Bodenlebewesen **Küchen- und Gartenabfälle** in Humus (nach etwa 6 bis 12 Monaten). **Rein:** Obst- und Gemüsereste, Laub, Rasenschnitt (dünn), Kaffeesatz, Teebeutel (ohne Metall), Eierschalen. **Nicht rein:** Fleisch, Knochen, Milchprodukte, Katzenstreu, Glanzpapier, kranke Pflanzen. Mischen, feucht halten, Luft zufügen.
+Auf dem **Komposthaufen** zersetzen Bakterien, Pilze, Asseln, Würmer und Insekten Küchen- und Gartenabfälle zu **Komposterde** (Humus). Das dauert etwa 6–12 Monaten. Wichtig: mischen, feucht halten, Luft zuführen. So schließt sich ein **Kreislauf**: Pflanzen wachsen – werden geerntet – Reste kommen auf den Kompost – Kompost düngt neue Pflanzen.
+- **Darf drauf:** Obst- und Gemüsereste, Laub, Rasenschnitt (dünn), Kaffeesatz, Teebeutel (ohne Metall), Eierschalen, kleine Zweige
+- **Nicht drauf:** Fleisch, Wurst, Knochen, Käse und Milchprodukte, gekochte Speisen, Katzenstreu, Plastik, Glas, Glanzpapier, kranke Pflanzen
 
 ### Bodenpflege
 **Mulchen** (Rasenschnitt, Stroh), **Gründüngung** (Phacelia, Senf), **Fruchtwechsel**, **nicht umgraben, sondern lockern**, **keine Verdichtung** (Wege nutzen). Torf schont man nicht (Moorschutz): **torffreie Erde**.
@@ -65,24 +59,19 @@ Im Boden leben ganz viele kleine Tiere. Der **Regenwurm** frisst Blätter und ma
 ## Versuche
 ### Schlämmprobe
 Ein Glas zu einem Drittel mit Gartenerde füllen, mit Wasser auffüllen, kräftig schütteln und stehen lassen. Nach einer Stunde sieht man Schichten: unten Sand, darüber feinere Teilchen, oben schwimmen Pflanzenreste.
+
 ### Wie schnell versickert Wasser?
-Zwei Blumentöpfe mit Sand und mit Lehmerde füllen, gleich viel Wasser hineingießen und messen, wie viel unten herausläuft und wie lange es dauert.
+Gleich viel Sand, Lehm und Humus in Blumentöpfe oder Trichter mit Filter füllen, gleich viel Wasser darübergießen. Messen, wie viel nach 1 Minute unten herausgelaufen ist und wie lange es dauert.
+
 ### Regenwurm-Glas
 Ein großes Glas abwechselnd mit Sand und dunkler Erde schichten, Laub obenauf, 2–3 Regenwürmer hinein, dunkel und feucht halten. Nach einigen Tagen sind die Schichten vermischt. Würmer danach zurück in den Garten setzen.
-### Schlämmprobe
-Erde in ein Glas mit Wasser rühren, absetzen lassen: Von unten Sand, Schluff, Ton, oben schwimmt Humus. So erkennt man die Bodenbestandteile.
-
-### Wasserdurchlässigkeit
-Gleich viel Sand, Lehm und Humus in Trichter mit Filter geben, gleich viel Wasser darübergießen, Durchlaufmenge nach 1 Minute vergleichen.
 
 ### Zersetzungsversuch
 Gleichartige Stücke (Apfel, Papier, Folie) in Erde in Gläsern; nach Wochen vergleichen.
 
 ## Unterrichtsideen
-- **Bodentiere bestimmen** mit Becherlupe und Bestimmungskarte.
-- **Kompost-Ampel**: Bildkarten sortieren (darf drauf / darf nicht drauf).
 - **Bodentiere bestimmen mit Becherlupe und Bestimmungskarten.**
-- **Kompost-Ampel:** Was darf auf den Kompost? (Rot/Gelb/Grün)
+- **Kompost-Ampel**: Bildkarten sortieren (darf drauf / darf nicht drauf). Was darf auf den Kompost? (Rot/Gelb/Grün)
 - **Regenwurm-Farm im Glas beobachten.**
 - **Kompost anlegen und im Frühjahr Erde sieben.**
 - **Bodenprofil graben (Spatenstich) und zeichnen.**

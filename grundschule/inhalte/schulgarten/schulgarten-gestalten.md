@@ -16,32 +16,28 @@ Ein Schulgarten braucht eine gute **Planung**. Er soll Platz für Anbau, Naturer
 - **Wege** zwischen den Beeten (nicht auf Beete treten – der Boden wird sonst verdichtet)
 - **Kompost** für Garten- und Küchenabfälle
 - **Wasser**: Regentonne, Wasseranschluss, Gießkannen
-- **Geräteschuppen** oder Gerätekiste
 - **Obstgehölze** und Beerensträucher
 - **Sitzecke** als grünes Klassenzimmer
 
-### Naturnahe Elemente
-Wiese, Hecke, Totholzhaufen, Trockensteinmauer, Teich oder Wasserstelle bieten Tieren Unterschlupf und Nahrung.
-
-### Planen
-1. Wünsche sammeln und Platz vermessen
-2. Lage beachten: Sonne, Schatten, Wasser, Weg vom Klassenzimmer
-3. **Gartenplan** zeichnen (von oben, mit Maßstab)
-4. Aufgaben verteilen und gemeinsam bauen
-
-Auch drinnen lässt sich „gärtnern“: Zimmerpflanzen, Kresse am Fenster, Kübel und Balkonkästen.
-
 ### Planung Schritt für Schritt
-**1. Ziel klären** (Nutzgarten, Naturgarten, Lerngarten), **2. Fläche erkunden** (Sonne, Schatten, Boden, Wasser, Zaun), **3. Wünsche sammeln**, **4. Plan zeichnen** (Draufsicht, Maßstab), **5. Material und Kosten**, **6. Bauen und Pflanzen**, **7. Pflegeplan** (auch Ferien!). Beteiligung aller Klassen und des Hausmeisters.
+1. **Ziel klären:** Nutzgarten, Naturgarten, Lerngarten
+2. **Fläche erkunden und vermessen:** Sonne, Schatten, Boden, Wasser, Zaun, Weg vom Klassenzimmer
+3. **Wünsche sammeln**
+4. **Gartenplan zeichnen:** Draufsicht, mit Maßstab
+5. **Material und Kosten** klären
+6. **Aufgaben verteilen**, gemeinsam bauen und pflanzen
+7. **Pflegeplan** aufstellen (auch für die Ferien!)
+
+Beteiligt werden alle Klassen und der Hausmeister. Auch drinnen lässt sich „gärtnern“: Zimmerpflanzen, Kresse am Fenster, Kübel und Balkonkästen.
 
 ### Beetformen
-**Reihenbeet** (ca. 1,2 m breit, damit man von beiden Seiten arbeiten kann), **Hochbeet** (rückenfreundlich, schnell warm, rollstuhlgeeignet), **Kübel und Kisten** (wenn kein Boden vorhanden), **Kräuterspirale**, **Trockenmauer**, **Hügelbeet**. Wege bleiben frei und befestigt.
+**Reihenbeet**, **Hochbeet** (rückenfreundlich, schnell warm, rollstuhlgeeignet), **Kübel und Kisten** (wenn kein Boden vorhanden), **Kräuterspirale**, **Trockenmauer**, **Hügelbeet**. Wege bleiben frei und befestigt.
 
 ### Standort
 Gemüse braucht **mindestens 6 Stunden Sonne**; Schattenplätze für Farne, Kräuter wie Petersilie, Erdbeeren. Wasseranschluss in der Nähe, **Zugang für Rollstuhl**, Platz für Kompost und Geräteschuppen.
 
 ### Naturnahe Elemente
-**Teich oder Wasserstelle**, **Wildblumenwiese**, **Hecke** aus heimischen Sträuchern, **Totholzhaufen**, **Steinhaufen**, **Insektenhotel**, **Nistkästen**, **Sandarium** für Wildbienen, **Weidentipi**, **Duft- und Fühlbeet**.
+**Teich oder Wasserstelle**, **Wildblumenwiese**, **Hecke** aus heimischen Sträuchern, **Totholzhaufen**, **Steinhaufen** oder Trockensteinmauer, **Insektenhotel**, **Nistkästen**, **Sandarium** für Wildbienen bieten Tieren Unterschlupf und Nahrung. Für Kinder: **Weidentipi**, **Duft- und Fühlbeet**.
 
 ### Rechtliches und Organisation
 Genehmigung der Schulleitung/des Trägers, **Versicherungsschutz**, **Verantwortliche** für Ferien, **Geldquellen** (Förderverein, Sponsoren, Wettbewerbe, Stiftungen), Zusammenarbeit mit Eltern und Gartenvereinen.
@@ -71,9 +67,6 @@ Im Schulgarten gibt es **Beete**, **Wege**, einen **Kompost** und eine **Regento
 - **Wunschgarten** malen, dann gemeinsam einen realistischen Plan erstellen.
 - **Beet abstecken** mit Schnur und Stöcken (Verbindung zu Längen und Flächen in Mathe).
 - **Kübelbeete** auf dem Schulhof gestalten, wenn kein Garten vorhanden ist.
-- **Wunschgarten malen, dann gemeinsam einen realistischen Plan erstellen.**
-- **Beet abstecken mit Schnur und Stöcken (Verbindung zu Mathe: Flächen, Umfang).**
-- **Kübelbeete auf dem Schulhof gestalten, wenn kein Boden vorhanden ist.**
 - **Hochbeet bauen mit Eltern und Hausmeister.**
 - **Sonnenstunden messen:** Wo scheint wie lange die Sonne?
 - **Gartenmodell aus Naturmaterial.**
@@ -97,7 +90,6 @@ Im Schulgarten gibt es **Beete**, **Wege**, einen **Kompost** und eine **Regento
 - Hochbeet: erhöhtes Beet in einem Rahmen
 - Kompost: Haufen, auf dem Abfälle zu Erde werden
 - Gartenplan: Zeichnung des Gartens von oben
-- Hochbeet: Erhöhtes Pflanzbeet
 - Standort: Platz mit Licht und Boden
 - Trockenmauer: Mauer ohne Mörtel
 - Sandarium: Sandfläche für Wildbienen

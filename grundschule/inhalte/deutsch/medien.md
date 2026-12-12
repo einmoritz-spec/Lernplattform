@@ -8,35 +8,22 @@ bild: deutsch/medien.svg
 schlagworte: Medien, Hörspiel, Film, Kinderfilm, Internetrecherche, Kindersuchmaschine, Fake News, Quelle, Podcast, Erklärvideo, Urheberrecht
 ---
 ## Sachinfo
-Kinder wachsen mit vielfältigen Medien auf. Der Deutschunterricht fördert einen **bewussten, kritischen und kreativen** Umgang damit.
+### Medien im Alltag
+Kinder wachsen mit **Büchern, Fernsehen, Hörspielen, Videospielen, Apps, Streaming, Social Media** auf. Der Deutschunterricht fördert einen **bewussten, kritischen und kreativen** Umgang damit: Informationen suchen, Inhalte verstehen, eigene Medien herstellen und kritisch prüfen. Medienkompetenz umfasst **Nutzen, Verstehen, Gestalten, Reflektieren**.
 
 ### Medien als Texte
 Hörspiele, Filme und Erklärvideos werden wie literarische Texte erschlossen: Figuren, Handlung, Gestaltungsmittel (Musik, Geräusche, Kamera). Der Vergleich **Buch – Film** zeigt, wie Medien unterschiedlich erzählen.
 
 ### Recherchieren
-- Kindersuchmaschinen (fragFINN, Blinde Kuh, Helles Köpfchen)
-- passende Suchbegriffe wählen
-- Treffer bewerten: Wer hat die Seite gemacht? Ist sie aktuell? Ist es Werbung?
+Kinder üben, Fragen zu formulieren, **Kindersuchmaschinen** zu nutzen (fragFINN, Blinde Kuh, Helles Köpfchen), passende Suchbegriffe zu wählen und Treffer zu bewerten: Wer hat die Seite gemacht? Ist sie aktuell? Ist es Werbung? Quellen werden notiert. **Datenschutz** (keine persönlichen Daten angeben) und **Urheberrecht** (Bilder und Texte nicht einfach kopieren) gehören dazu.
 
 ### Falschmeldungen erkennen
-Übertriebene Überschriften, fehlende Quelle, nur eine Quelle – Kinder lernen, Informationen zu **prüfen**.
+Merkmale von **Fake News**: übertriebene Überschriften, fehlende oder nur eine Quelle, Emotionen schüren, Bilder ohne Beleg. Kinder lernen, Informationen zu **prüfen**: **Wer sagt das? Gibt es andere Quellen? Wann wurde es veröffentlicht? Ist das Bild echt?** (z. B. Rückwärts-Bildersuche, Faktencheck-Seiten).
 
 ### Selbst produzieren
-Hörspiel, Podcast, Erklärvideo, Fotostory. Dabei wird auch das **Recht am eigenen Bild** und das **Urheberrecht** thematisiert.
+Hörspiel, Podcast, Erklärvideo, Fotostory, Klassenzeitung, Blog, Stop-Motion-Film. **Medienproduktion** macht erlebbar, wie Medien wirken (Perspektive, Schnitt, Ton). Dabei werden auch das **Recht am eigenen Bild** und das **Urheberrecht** thematisiert.
 
 > Sachsen-Anhalt nennt ab Klasse 3 ausdrücklich das Erkennen von Fake News.
-
-### Medien im Alltag
-Kinder wachsen mit **Büchern, Fernsehen, Hörspielen, Videospielen, Apps, Streaming, Social Media** auf. In der Schule lernen sie, Medien **bewusst** zu nutzen: Informationen suchen, Inhalte verstehen, eigene Medien herstellen und **kritisch** prüfen. Medienkompetenz umfasst **Nutzen, Verstehen, Gestalten, Reflektieren**.
-
-### Recherchieren
-Kinder üben, Fragen zu formulieren, **Kindersuchmaschinen** zu nutzen, Suchbegriffe auszuwählen, Ergebnisse zu bewerten und Quellen zu notieren. **Datenschutz** (keine persönlichen Daten angeben) und **Urheberrecht** (Bilder und Texte nicht einfach kopieren) gehören dazu.
-
-### Falschmeldungen erkennen
-Merkmale von **Fake News**: übertriebene Überschriften, fehlende Quellen, Emotionen schüren, Bilder ohne Beleg. Prüfstrategien: **Wer sagt das? Gibt es andere Quellen? Wann wurde es veröffentlicht? Ist das Bild echt?** (z. B. Rückwärts-Bildersuche, Faktencheck-Seiten).
-
-### Selbst produzieren
-Hörspiele, Fotogeschichten, Videos, Klassenzeitung, Blogs, Stop-Motion-Filme. **Medienproduktion** macht erlebbar, wie Medien wirken (Perspektive, Schnitt, Ton).
 
 ## Typische Fehler
 - Erster Suchtreffer wird ungeprüft übernommen.
@@ -64,9 +51,6 @@ Kinder-Suchmaschinen wie **fragFINN** zeigen nur Seiten, die für Kinder geeigne
 ## Unterrichtsideen
 - **Hörspielwerkstatt** mit Geräuschekiste.
 - **Fake-News-Detektive** mit Checkliste.
-- **Medientagebuch** eine Woche lang.
-- **Hörspielwerkstatt mit Geräuschekiste.**
-- **Fake-News-Detektive mit Checkliste.**
 - **Medientagebuch eine Woche lang:** Wie lange nutze ich welches Medium?
 - **Stop-Motion-Film:** Mit Tablet und Knete eine kurze Geschichte filmen.
 - **Klassenzeitung:** Texte, Bilder und Layout.
@@ -88,11 +72,10 @@ Kinder-Suchmaschinen wie **fragFINN** zeigen nur Seiten, die für Kinder geeigne
 - **Hinweis:** Elternarbeit: Mediennutzung ist Familiensache; Altersfreigaben besprechen.
 
 ## Wortschatz
-- Medien: Mittel zur Information und Unterhaltung
+- Medien: Mittel zur Information (Zeitung, Radio, Internet)
 - Suchmaschine: Programm, das Internetseiten findet
 - Fake News: falsche Nachricht
 - Urheberrecht: Recht der Person, die etwas geschaffen hat
-- Medien: Mittel zur Information (Zeitung, Radio, Internet)
 - Quelle: Ursprung einer Information
 - Datenschutz: Schutz persönlicher Daten
 - Faktencheck: Prüfung, ob etwas stimmt

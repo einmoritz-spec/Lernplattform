@@ -8,33 +8,29 @@ bild: deutsch/schrift.svg
 schlagworte: Grundschrift, Schulausgangsschrift, Lateinische Ausgangsschrift, vereinfachte Ausgangsschrift, Stifthaltung, Lineatur, Schreibmotorik, Handschrift
 ---
 ## Sachinfo
-Ziel ist eine **individuelle, leserliche und flüssige Handschrift**. Die Länder regeln die Ausgangsschrift unterschiedlich:
-
-- **Sachsen-Anhalt:** Kinder lernen die **Grundschrift**, eine Druckschrift mit Ausgangsschwüngen, aus der sich verbundene Formen entwickeln.
-- **Hessen** und **Thüringen:** Die Schulen wählen; verbreitet sind Druckschrift als Erstschrift und danach eine verbundene Schrift (Schulausgangsschrift, Vereinfachte oder Lateinische Ausgangsschrift) oder ebenfalls die Grundschrift.
-
-### Grundlagen
-- **Schreibhaltung:** aufrechtes Sitzen, beide Füße am Boden, Blatt leicht schräg
-- **Stifthaltung:** Dreipunktgriff, lockere Hand
-- **Lineatur:** Kinder orientieren sich an Ober-, Mittel- und Unterlänge
-- **Bewegungsablauf:** Buchstaben werden in festgelegter Richtung geschrieben
-
-### Linkshänder
-Brauchen Platz links, Blatt nach rechts gedreht, spezielle Füller. Sie dürfen nicht umgewöhnt werden.
-
-> Handschrift und Tastaturschreiben ergänzen sich – beide werden in der Grundschule geübt.
+Ziel ist eine **individuelle, leserliche und flüssige Handschrift**.
 
 ### Schreiben lernen mit der Hand
-Handschrift ist **Feinmotorik, Wahrnehmung und Denken** zugleich. Sie muss lesbar, flüssig und mit der Zeit zügig sein. Das Lernen beginnt mit **Schwungübungen**, geht über **Buchstabenformen** zu **Wörtern und Sätzen** und mündet in eine persönliche, gut lesbare **Handschrift**.
+Handschrift ist **Feinmotorik, Wahrnehmung und Denken** zugleich. Sie muss lesbar, flüssig und mit der Zeit zügig sein. Das Lernen beginnt mit **Schwungübungen**, geht über **Buchstabenformen** zu **Wörtern und Sätzen** und mündet in eine persönliche, gut lesbare **Handschrift**. Dabei orientieren sich Kinder an der **Lineatur** (Ober-, Mittel- und Unterlänge); Buchstaben werden in festgelegter **Bewegungsrichtung** geschrieben.
 
 ### Schriftformen
-In den Bundesländern werden unterschiedliche Ausgangsschriften genutzt: **Grundschrift** (unverbundene Druckbuchstaben mit späterer Verbindung), **Schulausgangsschrift (SAS)**, **Lateinische Ausgangsschrift (LA)**, **Vereinfachte Ausgangsschrift (VA)**. Wichtig ist, was an der Schule vereinbart ist.
+Genutzt werden unterschiedliche Ausgangsschriften: **Grundschrift** (Druckschrift mit Ausgangsschwüngen, aus der sich verbundene Formen entwickeln), **Druckschrift** als Erstschrift, **Schulausgangsschrift (SAS)**, **Lateinische Ausgangsschrift (LA)**, **Vereinfachte Ausgangsschrift (VA)**. Die Länder regeln das unterschiedlich:
+- **Sachsen-Anhalt:** Kinder lernen die Grundschrift.
+- **Hessen** und **Thüringen:** Die Schulen wählen; verbreitet sind Druckschrift als Erstschrift und danach eine verbundene Schrift oder ebenfalls die Grundschrift.
+
+Wichtig ist, was an der Schule vereinbart ist.
 
 ### Körperhaltung und Stifthaltung
-Gerader Rücken, Füße auf dem Boden, Heft schräg, Stift locker mit drei Fingern halten, Linkshänder: Heft nach rechts gedreht, Stift weiter oben fassen, nicht verdecken. Eine **entspannte Haltung** beugt Verkrampfung vor.
+- **Schreibhaltung:** gerader Rücken, aufrecht sitzen, beide Füße am Boden, Blatt/Heft leicht schräg
+- **Stifthaltung:** Dreipunktgriff, Stift locker mit drei Fingern halten
+- **Linkshänder:** brauchen Platz links, Heft nach rechts gedreht, Stift weiter oben fassen, damit sie das Geschriebene nicht verdecken; spezielle Füller. Sie dürfen nicht umgewöhnt werden.
+
+Eine **entspannte Haltung** beugt Verkrampfung vor.
 
 ### Digital und analog
 Auch im digitalen Zeitalter bleibt die Handschrift wichtig: Sie fördert **Gedächtnis und Textverständnis**. Tastaturschreiben ergänzt sie später (siehe Digital schreiben).
+
+> Handschrift und Tastaturschreiben ergänzen sich – beide werden in der Grundschule geübt.
 
 ## Typische Fehler
 - Verkrampfte Stifthaltung führt zu schneller Ermüdung.
@@ -60,11 +56,8 @@ Achte auf die **Linien**: Manche Buchstaben sind klein (a, e, o), manche haben e
 - ★★★ Gestalte eine Glückwunschkarte in deiner schönsten Schrift. => individuell
 
 ## Unterrichtsideen
-- **Schwungübungen** mit Musik.
-- **Schreibmotorik-Stationen:** Knete, Fädeln, Sand schreiben.
-- **Schönschrift-Wettbewerb** mit eigenen Kriterien.
 - **Schwungübungen mit Musik:** Wellen, Girlanden, Kreise mit Fingern oder Stiften zu Musik.
-- **Schreibmotorik-Stationen:** Rollen, Fädeln, Kneten, Scherenschnitte zur Stärkung der Handmuskulatur.
+- **Schreibmotorik-Stationen:** Knete, Fädeln, Sand schreiben. Rollen, Fädeln, Kneten, Scherenschnitte zur Stärkung der Handmuskulatur.
 - **Schönschrift-Wettbewerb:** Gemeinsame Kriterien entwickeln (Lage, Größe, Abstand, Lesbarkeit).
 - **Buchstabenwerkstatt:** Buchstaben in verschiedenen Materialien (Sand, Knete, Draht, Zahnstocher).
 - **Schreibtagebuch:** Jede Woche eine Schriftprobe zum Vergleich.
@@ -91,7 +84,6 @@ Achte auf die **Linien**: Manche Buchstaben sind klein (a, e, o), manche haben e
 - Unterlänge: Teil unter der Grundlinie
 - Grundschrift: Druckschrift mit Ausgangsschwüngen
 - Schwungübung: Übung für gleichmäßige Bewegungen
-- Lineatur: Linien im Heft
 - Ausgangsschrift: Schrift, die in der Schule gelehrt wird
 - Verbindung: Übergang zwischen Buchstaben
 

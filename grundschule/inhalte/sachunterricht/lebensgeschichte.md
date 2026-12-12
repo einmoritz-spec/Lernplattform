@@ -8,30 +8,21 @@ bild: sachunterricht/zeitstrahl.svg
 schlagworte: Lebensgeschichte, Zeitstrahl, Babyfoto, Erinnerung, Quelle, Vergangenheit, Gegenwart, Zukunft, Ich-Buch, Familie, Lebenslauf
 ---
 ## Sachinfo
-Mit der **eigenen Lebensgeschichte** erschließen Kinder erstmals historische Denkweisen: Ereignisse zeitlich **ordnen**, **Quellen** befragen (Fotos, Babykleidung, Kuscheltier, Erzählungen der Eltern) und zwischen **Erinnerung** und **Quelle** unterscheiden.
+Jeder Mensch hat eine **eigene Lebensgeschichte**: Geburt, Kindergarten, Schule, Umzüge, Familie, Freunde, Erlebnisse. Mit ihr erschließen Kinder erstmals historische Denkweisen: Erinnerungen und Ereignisse zeitlich **ordnen**, **Quellen** befragen (Fotos, Babykleidung, Kuscheltier, Erzählungen der Eltern) und zwischen **Erinnerung** und **Quelle** unterscheiden.
 
 ### Zeitstrahl
-Auf einem **Zeitstrahl** werden Ereignisse in der richtigen Reihenfolge und mit Abständen dargestellt: Geburt – erster Zahn – erste Schritte – Kindergarten – Schulanfang. Jedes Jahr hat gleich viel Platz.
-
-### Sensibel vorgehen
-Familiengeschichten sind verschieden (Pflegefamilien, Trennung, Flucht, fehlende Fotos). Kinder entscheiden selbst, was sie zeigen. Alternativen anbieten: „Was ich heute kann“, Wünsche für die Zukunft.
-
-> Erinnerungen können täuschen – Quellen helfen, sie zu prüfen.
-
-### Meine Geschichte
-Jeder Mensch hat eine **eigene Lebensgeschichte**: Geburt, Kindergarten, Schule, Umzüge, Familie, Freunde, Erlebnisse. Kinder sammeln und ordnen ihre **Erinnerungen** zeitlich.
-
-### Zeitstrahl
-Ein **Zeitstrahl** ordnet Ereignisse nach der Zeit. Beim Ich-Zeitstrahl: 0 Jahre (Geburt), 1, 2, 3 ... bis heute. Zeigen: Was kam früher, was später? Kinder wachsen und verändern sich: Größe, Kleidung, Spielzeug, Können.
+Ein **Zeitstrahl** ordnet Ereignisse in der richtigen Reihenfolge und mit Abständen: Jedes Jahr hat gleich viel Platz. Beim Ich-Zeitstrahl: 0 Jahre (Geburt) – erster Zahn – erste Schritte – Kindergarten – Schulanfang … bis heute. Er zeigt: Was kam früher, was später? Kinder sehen, wie sie wachsen und sich verändern: Größe, Kleidung, Spielzeug, Können.
 
 ### Quellen
 **Fotos, Erzählungen, Urkunden, Kinderbücher, Zeichnungen, Gegenstände** (erste Schuhe) sind **Quellen** für die Geschichte. Ältere Familienmitglieder erzählen: Zeitzeugen. Gespräche und Interviews zu Hause.
 
 ### Sensibel vorgehen
-Nicht alle Familien haben Fotos oder Geschichten (Flucht, Verlust, Pflegefamilie, Trennung). **Freiwilligkeit** ist wichtig; Ersatzmöglichkeiten: **Geschichten aus der Gegenwart**, Wünsche, Zukunftspläne. Kein Vergleich oder Bewertung.
+Familiengeschichten sind verschieden; nicht alle Familien haben Fotos oder Geschichten (Pflegefamilie, Trennung, Flucht, Verlust). **Freiwilligkeit** ist wichtig: Kinder entscheiden selbst, was sie zeigen. Alternativen anbieten: „Was ich heute kann“, Geschichten aus der Gegenwart, Wünsche und Zukunftspläne. Kein Vergleich und keine Bewertung.
 
 ### Wachsen und Lernen
 Was konnte ich mit einem Jahr, drei, sechs? Kinder erkennen: **Veränderung** gehört zum Leben, auch Lernen: Laufen, Sprechen, Lesen, Radfahren.
+
+> Erinnerungen können täuschen – Quellen helfen, sie zu prüfen.
 
 ## Typische Fehler
 - Ereignisse ohne gleiche Abstände auf dem Zeitstrahl.
@@ -58,9 +49,6 @@ Auf einem **Zeitstrahl** kannst du dein Leben zeigen: Geburt, erste Schritte, Ki
 - **Ich-Buch** oder Ich-Kiste.
 - **Babyfoto-Raten** (freiwillig).
 - **Klassen-Zeitstrahl** des Schuljahrs.
-- **Ich-Buch oder Ich-Kiste.**
-- **Babyfoto-Raten (freiwillig).**
-- **Klassen-Zeitstrahl des Schuljahrs.**
 - **Interviews mit Eltern/Großeltern.**
 - **Meine Familie und Geschichten.**
 - **Alte Kleidung und Spielzeug ausstellen.**
@@ -85,7 +73,6 @@ Auf einem **Zeitstrahl** kannst du dein Leben zeigen: Geburt, erste Schritte, Ki
 - Quelle: etwas, das über die Vergangenheit erzählt
 - Erinnerung: was man im Kopf behalten hat
 - Lebensgeschichte: Verlauf des eigenen Lebens
-- Zeitstrahl: Gerade Linie mit Zeitpunkten
 - Zeitzeuge: Person, die etwas erlebt hat
 - Urkunde: Offizielles Dokument
 

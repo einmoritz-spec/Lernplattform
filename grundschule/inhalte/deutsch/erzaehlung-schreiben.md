@@ -10,31 +10,28 @@ schlagworte: Erlebniserzählung, Fantasiegeschichte, Bildergeschichte, Einleitun
 ## Sachinfo
 Erzählungen sind die häufigste Textsorte im Grundschulunterricht. Kinder schreiben **Erlebniserzählungen** (was wirklich passiert ist), **Fantasiegeschichten**, **Bildergeschichten** und **Reizwortgeschichten** (drei vorgegebene Wörter).
 
-### Aufbau
+### Aufbau einer Erzählung
 - **Einleitung:** Wer? Wo? Wann?
-- **Hauptteil:** Ereignisse steigern sich bis zum **Höhepunkt**
-- **Schluss:** Auflösung, Gefühle, Ausblick
+- **Hauptteil:** Ereignisse steigern sich bis zum **Höhepunkt** (Problem, Spannung)
+- **Schluss:** Auflösung, Gefühle, Ausblick, Ausklang
+
+Die **Spannungskurve** zeigt, wie die Spannung steigt und nach dem Höhepunkt wieder fällt. Kinder lernen, an der richtigen Stelle auszuführen und zu raffen.
 
 ### Sprachliche Mittel
-- Erzählzeit meist **Präteritum** (ging, sah, rief)
-- abwechslungsreiche Satzanfänge
-- treffende Verben (*flüstern, brüllen, schleichen* statt *sagen, gehen*)
-- **wörtliche Rede** und Gefühle machen lebendig
+- treffende **Verben** (*flüstern, brüllen, schleichen, stürmen* statt *sagen, gehen*) und **Adjektive**
+- **wörtliche Rede** mit Redebegleitsätzen und Gefühle machen lebendig
+- **Vergleiche**, abwechslungsreiche **Satzanfänge**
 - Spannung durch Andeutungen, kurze Sätze und Gedanken der Figur
 
-> Eine passende Überschrift verrät nicht das Ende.
-
-### Aufbau einer Erzählung
-Eine Erzählung hat **Einleitung** (Wer? Wo? Wann?), **Hauptteil** mit **Höhepunkt** (Problem, Spannung) und **Schluss** (Lösung, Ausklang). Die **Spannungskurve** zeigt, wie die Spannung steigt und nach dem Höhepunkt wieder fällt. Kinder lernen, an der richtigen Stelle auszuführen und zu raffen.
-
-### Sprachliche Mittel
-Treffende **Verben** (flüstern, schleichen, stürmen), **Adjektive**, **wörtliche Rede** mit Redebegleitsätzen, **Vergleiche**, abwechslungsreiche **Satzanfänge**. Erzählt wird meist im **Präteritum** („Er ging, sie sah“). Ich-Erzählungen und Fantasiegeschichten erlauben unterschiedliche Perspektiven.
+Erzählt wird meist im **Präteritum** („Er ging, sie sah“). Ich-Erzählungen und Fantasiegeschichten erlauben unterschiedliche Perspektiven.
 
 ### Schreibanlässe
 Bildergeschichten, Reizwörter, Geschichtenwürfel, Erlebnisse, Fortsetzungen, Märchenabwandlungen, Geschichten mit vorgegebenem Anfang. Gemeinsame Wortspeicher und Schreibkonferenzen unterstützen.
 
 ### Gütekriterien
 Roter Faden, Zusammenhang, Spannung, **Show, don’t tell** (Gefühle zeigen: „Ihre Knie zitterten.“ statt „Sie hatte Angst.“), passende Überschrift.
+
+> Eine passende Überschrift verrät nicht das Ende.
 
 ## Typische Fehler
 - Der Höhepunkt fehlt oder kommt zu schnell.
@@ -61,12 +58,9 @@ Lass deine Figuren **sprechen**: „Hilfe!“, rief Lea. So wird deine Geschicht
 - ★★★ Überarbeite eine Geschichte: Füge wörtliche Rede und Gefühle ein. => individuell
 
 ## Unterrichtsideen
-- **Spannungskurve** an der Tafel: Wo ist der Höhepunkt?
-- **Geschichtenwürfel** und Reizwortkarten.
-- **Wortschatzkisten** für Verben, Adjektive und Gefühlswörter.
-- **Spannungskurve an der Tafel:** Gemeinsam eine Geschichte zeichnen und markieren.
 - **Geschichtenwürfel und Reizwortkarten:** Drei Wörter, die in der Geschichte vorkommen müssen.
-- **Wortschatzkisten:** Verben, Adjektive und Gefühle sammeln.
+- **Wortschatzkisten** für Verben, Adjektive und Gefühlswörter.
+- **Spannungskurve an der Tafel:** Gemeinsam eine Geschichte zeichnen und markieren: Wo ist der Höhepunkt?
 - **Bildergeschichten:** Mit Bildfolgen Geschichten schreiben (z. B. e.o. plauen).
 - **Märchenabwandlung:** Rotkäppchen im Weltall, Hänsel und Gretel heute.
 - **Erzählanfänge:** Kinder schreiben die Geschichte fort.
@@ -93,7 +87,6 @@ Lass deine Figuren **sprechen**: „Hilfe!“, rief Lea. So wird deine Geschicht
 - wörtliche Rede: was eine Figur genau sagt
 - Spannungskurve: Verlauf der Spannung in einer Geschichte
 - Redebegleitsatz: Satz, der sagt, wer spricht („sagte Anna“)
-- Präteritum: Vergangenheitsform (ging, sah)
 - Perspektive: Blickwinkel des Erzählers
 
 ## Bücher und Medien

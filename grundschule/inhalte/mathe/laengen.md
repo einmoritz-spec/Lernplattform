@@ -9,34 +9,28 @@ werkzeug: rechnen:laengen
 schlagworte: Länge, messen, Lineal, Zollstock, Maßband, Millimeter, Zentimeter, Meter, Kilometer, schätzen, Stützpunktvorstellung
 ---
 ## Sachinfo
-Messen heißt **vergleichen mit einer Einheit**. Kinder durchlaufen typischerweise diese Stufen:
+### Messen als Vergleichen
+Messen heißt, eine Größe mit einer **Einheit** zu vergleichen. Kinder durchlaufen typischerweise diese Stufen:
 1. **Direkt vergleichen** (Stifte nebeneinanderlegen)
 2. **Indirekt vergleichen** (mit einem Band)
-3. Mit **Körpermaßen** messen (Schritt, Fuß, Spanne) – und feststellen, dass die Ergebnisse verschieden sind
-4. Mit **Standardeinheiten** messen
-
-### Einheiten
-- 1 cm = 10 mm
-- 1 m = 100 cm
-- 1 km = 1 000 m
-- 1 dm = 10 cm (in Sachsen-Anhalt in Klasse 3/4)
-
-### Stützpunktvorstellungen
-1 mm ≈ Dicke einer Kreditkarte, 1 cm ≈ Breite des kleinen Fingers, 1 m ≈ großer Schritt eines Erwachsenen, 1 km ≈ 15 Minuten Fußweg. Mit solchen Vergleichsgrößen können Kinder **schätzen**.
-
-> Beim Messen mit dem Lineal immer bei der **0** anfangen, nicht am Rand des Lineals.
-
-### Messen als Vergleichen
-Messen heißt, eine Größe mit einer **Einheit** zu vergleichen. Kinder beginnen mit **Körpermaßen** (Spanne, Elle, Schritt, Fuß), erleben die Probleme (jeder hat andere Maße) und erkennen den Sinn **genormter Einheiten**: Millimeter, Zentimeter, Dezimeter, Meter, Kilometer.
+3. Mit **Körpermaßen** messen (Spanne, Elle, Schritt, Fuß) – und feststellen, dass die Ergebnisse verschieden sind, weil jeder andere Maße hat
+4. Mit **genormten Einheiten** messen: Millimeter, Zentimeter, Dezimeter, Meter, Kilometer
 
 ### Umrechnen
-1 m = 100 cm = 10 dm = 1000 mm; 1 km = 1000 m. Das Dezimalsystem macht Umrechnen leicht: Es sind **Zehnerübergänge**. Hilfreich ist eine **Umrechnungstabelle** (km | m | cm | mm) und das Notieren in der **Stellenwerttafel**.
+- 1 cm = 10 mm
+- 1 dm = 10 cm (in Sachsen-Anhalt in Klasse 3/4)
+- 1 m = 10 dm = 100 cm = 1 000 mm
+- 1 km = 1 000 m
+
+Das Dezimalsystem macht Umrechnen leicht: Es sind **Zehnerübergänge**. Hilfreich ist eine **Umrechnungstabelle** (km | m | cm | mm) und das Notieren in der **Stellenwerttafel**.
 
 ### Stützpunktvorstellungen
-Kinder verbinden Einheiten mit **Alltagsgrößen**: 1 mm = Dicke einer Münze, 1 cm = Fingerbreite, 1 dm = Handbreite, 1 m = großer Schritt, 1 km = 10 Minuten zu Fuß. So können sie **schätzen** und Ergebnisse auf Plausibilität prüfen.
+Kinder verbinden Einheiten mit **Alltagsgrößen**: 1 mm ≈ Dicke einer Kreditkarte oder Münze, 1 cm ≈ Breite des kleinen Fingers, 1 dm ≈ Handbreite, 1 m ≈ großer Schritt eines Erwachsenen, 1 km ≈ 10–15 Minuten Fußweg. Mit solchen Vergleichsgrößen können sie **schätzen** und Ergebnisse auf Plausibilität prüfen.
 
 ### Messen und Rechnen
 Typische Aufgaben: Messen mit Lineal und Maßband, Schätzen, Vergleichen, Addieren und Subtrahieren von Längen, Sachaufgaben (Schulweg, Sprungweite). Kommaschreibweise (1,50 m) wird in Klasse 4 vertieft.
+
+> Beim Messen mit dem Lineal immer bei der **0** anfangen, nicht am Rand des Lineals.
 
 ## Typische Fehler
 - Messen beginnt am Linealrand oder bei 1.
@@ -64,11 +58,8 @@ Leg das Lineal genau an und fang bei der **0** an zu messen!
 - ★★★ Welche Länge passt? Ein Bus ist etwa 12 ☐ lang, ein Daumennagel 1 ☐ breit, der Schulweg 2 ☐ lang. => m, cm, km
 
 ## Unterrichtsideen
-- **Körpermaße-Tag:** Tisch mit Spannen, Klassenraum mit Schritten messen – warum kommen verschiedene Zahlen heraus?
-- **Meterband-Ausstellung:** Gegenstände sammeln, die etwa 1 m, 10 cm, 1 cm lang sind.
-- **Weitsprung-Messung** auf dem Sportplatz.
-- **Körpermaße-Tag:** Mit Spanne, Elle und Fuß messen, Messergebnisse vergleichen und Probleme entdecken.
-- **Meterband-Ausstellung:** Ein Meterband mit selbst gebastelten Stützpunkten an die Wand hängen.
+- **Körpermaße-Tag:** Tisch mit Spannen, Klassenraum mit Schritten messen – warum kommen verschiedene Zahlen heraus? Mit Spanne, Elle und Fuß messen, Messergebnisse vergleichen und Probleme entdecken.
+- **Meterband-Ausstellung:** Gegenstände sammeln, die etwa 1 m, 10 cm, 1 cm lang sind. Ein Meterband mit selbst gebastelten Stützpunkten an die Wand hängen.
 - **Weitsprung-Messung:** Sprungweiten messen und in Tabellen eintragen.
 - **Schulweg messen:** Wie viele Schritte, wie viele Meter?
 - **Größen-Detektive:** Gegenstände im Raum schätzen, dann messen.

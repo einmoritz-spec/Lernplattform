@@ -8,27 +8,21 @@ bild: mathe/wuerfelgebaeude.svg
 schlagworte: Bauplan, Würfelgebäude, Ansicht von vorne, von oben, von der Seite, Kopfgeometrie, Raumvorstellung
 ---
 ## Sachinfo
-Ein **Würfelgebäude** besteht aus gleich großen Würfeln. Ein **Bauplan** ist eine Draufsicht: In jedes Feld wird geschrieben, wie viele Würfel übereinander stehen. Damit ist das Gebäude eindeutig beschrieben.
-
-### Ansichten
-Von **vorne**, **von der Seite** und **von oben** sieht ein Gebäude unterschiedlich aus. Kinder lernen, zu einem Gebäude die passende Ansicht zu finden und umgekehrt zu einer Ansicht passende Gebäude zu bauen. Mehrere Gebäude können dieselbe Ansicht haben!
-
-### Kopfgeometrie
-Fortgeschrittene Aufgaben werden **ohne Material** gelöst: „Wie viele Würfel brauchst du?“ oder „Wie sieht das Gebäude von hinten aus?“
-
-> Baupläne immer von oben lesen – die Zahl im Feld sagt, wie hoch der Turm an dieser Stelle ist.
-
 ### Räumliche Vorstellung trainieren
-Würfelgebäude bestehen aus gleich großen Würfeln. Kinder lernen, sie aus **verschiedenen Ansichten** (Draufsicht, Vorderansicht, Seitenansicht) zu beschreiben und zu **bauen** – eine wichtige Übung für räumliches Denken.
+Ein **Würfelgebäude** besteht aus gleich großen Würfeln. Kinder lernen, es aus **verschiedenen Ansichten** zu beschreiben und zu **bauen** – eine wichtige Übung für räumliches Denken.
 
 ### Baupläne
-Ein **Bauplan** zeigt die Draufsicht mit **Zahlen** für die Höhe der Türme. Wer einen Bauplan lesen kann, kann das Gebäude nachbauen. Umgekehrt zeichnen Kinder Baupläne zu eigenen Gebäuden.
+Ein **Bauplan** ist eine Draufsicht: In jedes Feld wird geschrieben, wie viele Würfel übereinander stehen (Höhe der Türme). Damit ist das Gebäude eindeutig beschrieben. Wer einen Bauplan lesen kann, kann das Gebäude nachbauen; umgekehrt zeichnen Kinder Baupläne zu eigenen Gebäuden.
 
 ### Ansichten und Kopfgeometrie
-Aus Ansichten ein Gebäude **vorstellen** und **im Kopf** drehen ist anspruchsvoll. Hilfreich ist das **schrittweise Abbauen** der Hilfen: Zuerst bauen und anschauen, dann mit Skizze, dann im Kopf.
+Von **vorne**, **von der Seite** und **von oben** sieht ein Gebäude unterschiedlich aus. Kinder finden zu einem Gebäude die passende Ansicht und bauen umgekehrt zu einer Ansicht passende Gebäude.
+
+Aus Ansichten ein Gebäude **vorstellen** und **im Kopf** drehen ist anspruchsvoll. Hilfreich ist das **schrittweise Abbauen** der Hilfen: zuerst bauen und anschauen, dann mit Skizze, dann im Kopf. Fortgeschrittene Aufgaben werden **ohne Material** gelöst: „Wie viele Würfel brauchst du?“ oder „Wie sieht das Gebäude von hinten aus?“
 
 ### Mehrere Lösungen
 Zu einer Ansicht passen oft **verschiedene** Gebäude. Das führt zur Frage: Wie viele Würfel braucht man mindestens, wie viele höchstens? So üben Kinder systematisches Denken und Begründen.
+
+> Baupläne immer von oben lesen – die Zahl im Feld sagt, wie hoch der Turm an dieser Stelle ist.
 
 ## Typische Fehler
 - Versteckte Würfel werden nicht mitgezählt.
@@ -53,12 +47,9 @@ Ein **Bauplan** zeigt das Gebäude **von oben**. Die Zahl im Kästchen sagt dir,
 - ★★★ Ein 3×3×3-Würfel wird außen rot angemalt und zerlegt. Wie viele kleine Würfel haben genau 2 rote Flächen? => 12
 
 ## Unterrichtsideen
-- **Baumeister-Diktat:** Ein Kind beschreibt, das andere baut.
-- **Soma-Würfel** zusammensetzen.
-- **Ansichten-Memory:** Gebäudefoto und passende Ansicht finden.
 - **Baumeister-Diktat:** Ein Kind beschreibt sein Gebäude, das andere baut nach.
 - **Soma-Würfel:** Sieben Teile zu einem Würfel zusammenbauen.
-- **Ansichten-Memory:** Gebäude und passende Ansichten zuordnen.
+- **Ansichten-Memory:** Gebäudefoto und passende Ansicht finden.
 - **Baupläne zeichnen:** Kinder zeichnen Baupläne und tauschen.
 - **Mindestens – höchstens:** Zu einer Ansicht kleinstes und größtes Gebäude bauen.
 - **Fotografieren:** Gebäude von vorn, rechts, oben fotografieren und zuordnen.
@@ -79,10 +70,8 @@ Ein **Bauplan** zeigt das Gebäude **von oben**. Die Zahl im Kästchen sagt dir,
 - **Hinweis:** Räumliches Denken trainiert man durch **Bauen, Betrachten, Skizzieren**; nicht nur Zeichnen.
 
 ## Wortschatz
-- Bauplan: Draufsicht mit Zahlen für die Höhe
-- Ansicht: wie etwas von einer Seite aussieht
-- Draufsicht: Blick von oben
 - Bauplan: Plan mit Zahlen für die Höhe der Türme
+- Ansicht: wie etwas von einer Seite aussieht
 - Draufsicht: Ansicht von oben
 - Vorderansicht: Ansicht von vorn
 - Seitenansicht: Ansicht von der Seite

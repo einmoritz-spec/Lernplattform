@@ -10,39 +10,30 @@ schlagworte: Teich, See, Bach, Fluss, stehendes Gewässer, fließendes Gewässer
 ## Sachinfo
 Man unterscheidet **stehende Gewässer** (Teich, Tümpel, See) und **fließende Gewässer** (Quelle, Bach, Fluss, Strom).
 
-### Teich – Zonen und Bewohner
-- **Uferzone:** Schilf, Rohrkolben, Sumpfdotterblume; Frösche, Libellen
-- **Schwimmblattzone:** Seerose; Wasserläufer auf der Oberfläche
-- **Tiefwasserzone:** Fische, Wasserflöhe, Wasserpflanzen unter Wasser
-
-### Entwicklung des Frosches (Metamorphose)
-Laich → Kaulquappe mit Kiemen → Hinterbeine → Vorderbeine → Jungfrosch mit Lunge.
-
-### Fließgewässer
-Bach und Fluss haben eine Strömung; hier leben Tiere, die sich festhalten (Köcherfliegenlarve, Bachflohkrebs). Manche Kleintiere zeigen die **Wassergüte** an: Steinfliegenlarven leben nur in sauberem Wasser.
-
-### Gewässerschutz
-Kein Müll, Abwasser klären, Uferstreifen erhalten, Flüsse renaturieren. Amphibien wandern im Frühjahr zu ihren Laichgewässern – Krötenzäune helfen.
-
-> In Sachsen-Anhalt fließen Elbe und Saale, in Thüringen Saale und Werra, in Hessen Main, Lahn und Fulda.
-
 ### Stehende Gewässer
-Teiche und Seen sind **stehende Gewässer**. Sie haben **Zonen**: Uferzone (Schilf, Frösche, Libellen), Flachwasserzone (Wasserpflanzen), Freiwasser (Fische, Plankton), Tiefenzone. **Pflanzen** (Seerose, Wasserpest) erzeugen Sauerstoff und geben Tieren Versteck.
+Teiche und Seen sind **stehende Gewässer**. Sie haben **Zonen**:
+- **Uferzone:** Schilf, Rohrkolben, Sumpfdotterblume; Frösche, Libellen
+- **Flachwasser- und Schwimmblattzone:** Wasserpflanzen, Seerose; Wasserläufer auf der Oberfläche
+- **Freiwasser und Tiefenzone:** Fische, Plankton, Wasserflöhe, Wasserpflanzen unter Wasser
+
+**Pflanzen** (Seerose, Wasserpest) erzeugen Sauerstoff und geben Tieren Versteck.
 
 ### Bewohner
 Frosch, Molch, Libelle, Wasserläufer, Schnecke, Karpfen, Hecht, Enten, Haubentaucher. Gewässer sind Lebensraum für Kleinstlebewesen (Wasserflöhe, Mückenlarven), die Nahrung für größere Tiere sind.
 
-### Entwicklung des Frosches
-**Laich** (Eier im Wasser) → **Kaulquappe** (Kiemen, Schwanz) → **Frosch mit Beinen** → **ausgewachsener Frosch** mit Lungenatmung. Diese **Metamorphose** zeigt Anpassung an Wasser und Land. Amphibien sind stark gefährdet (Gewässerverlust, Straßen, Pilzerkrankungen).
+### Entwicklung des Frosches (Metamorphose)
+**Laich** (Eier im Wasser) → **Kaulquappe** mit Kiemen und Schwanz → Hinterbeine → Vorderbeine → **Jungfrosch** mit Lungenatmung. Diese **Metamorphose** zeigt Anpassung an Wasser und Land. Amphibien sind stark gefährdet (Gewässerverlust, Straßen, Pilzerkrankungen).
 
 ### Fließgewässer
-Bäche und Flüsse haben **Quelle, Oberlauf, Mittellauf, Unterlauf, Mündung**. Strömung, Sauerstoffgehalt und Temperatur bestimmen, welche Tiere leben (Forelle im sauberen Bach, Bachflohkrebse, Eintagsfliegenlarven). Die **Gewässergüte** zeigt, wie sauber ein Gewässer ist.
+Bäche und Flüsse haben **Quelle, Oberlauf, Mittellauf, Unterlauf, Mündung** und eine Strömung. Strömung, Sauerstoffgehalt und Temperatur bestimmen, welche Tiere dort leben: Tiere, die sich festhalten (Köcherfliegenlarve, Bachflohkrebs), Eintagsfliegenlarven, Forelle im sauberen Bach. Manche Kleintiere zeigen die **Gewässergüte** an: Steinfliegenlarven leben nur in sauberem Wasser.
 
 ### Gewässerschutz
-Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Hilfen: **Renaturierung**, **Gewässerrandstreifen**, **Kläranlagen**, kein Müll, Wasser sparen.
+Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Hilfen: kein Müll, **Kläranlagen**, **Gewässerrandstreifen** erhalten, Flüsse **renaturieren**, Wasser sparen. Amphibien wandern im Frühjahr zu ihren Laichgewässern – Krötenzäune helfen.
 
 ### Sicherheit
 **Nie allein** ans Wasser, Gewässer nur mit Aufsicht erkunden, rutschige Ufer meiden, Hände waschen nach Wasserkontakt, **Rettungsregeln** besprechen.
+
+> In Sachsen-Anhalt fließen Elbe und Saale, in Thüringen Saale und Werra, in Hessen Main, Lahn und Fulda.
 
 ## Typische Fehler
 - Kaulquappen werden für Fische gehalten.
@@ -69,6 +60,7 @@ Aus einem **Froschei** wird eine **Kaulquappe** – und daraus ein kleiner **Fro
 ## Versuche
 ### Oberflächenspannung
 Eine Büroklammer vorsichtig mit einem Stück Papier auf Wasser legen. Das Papier sinkt, die Klammer schwimmt. Ein Tropfen Spülmittel – und sie geht unter.
+
 ### Wasserproben
 Wasserproben von Teich und Leitungswasser in Gläsern vergleichen: Farbe, Geruch, Trübung, Schwebeteilchen unter der Lupe. Teichwasser mit Mikroskop betrachten (wenn vorhanden).
 
@@ -77,8 +69,6 @@ Kleintiere im Bach mit Kescher fangen und mit Bestimmungskarte als **Zeigerarten
 
 ## Unterrichtsideen
 - **Gewässerexkursion** mit Keschern und Becherlupen (Sicherheitsregeln!).
-- **Schulteich** oder Mini-Teich in der Wanne.
-- **Gewässerexkursion mit Keschern und Becherlupen (mit Aufsicht).**
 - **Schulteich oder Mini-Teich in der Wanne:** Kleines Biotop im Schulgarten.
 - **Froschentwicklung beobachten:** Laich nur im Fachhandel oder Fotoreihe, keine Entnahme aus der Natur.
 - **Bachlauf nachbauen:** Sandkasten mit Wasser, Quelle, Mündung.
@@ -102,11 +92,9 @@ Kleintiere im Bach mit Kescher fangen und mit Bestimmungskarte als **Zeigerarten
 
 ## Wortschatz
 - stehendes Gewässer: Wasser ohne Strömung
-- Kaulquappe: Larve des Frosches
+- Kaulquappe: Junge Frösche mit Schwanz
 - Laich: Eier von Fröschen und Fischen
 - Metamorphose: Verwandlung
-- Laich: Eier von Fröschen
-- Kaulquappe: Junge Frösche mit Schwanz
 - Strömung: Fließbewegung des Wassers
 - Renaturierung: Wiederherstellen eines natürlichen Gewässers
 

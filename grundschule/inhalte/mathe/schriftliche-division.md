@@ -9,23 +9,16 @@ werkzeug: rechnen:schriftlich-geteilt, rechnen:rest
 schlagworte: schriftlich dividieren, teilen, Rest, Probe, Divisor, Dividend, Quotient
 ---
 ## Sachinfo
-Die schriftliche Division ist das anspruchsvollste der vier Verfahren. Man **teilt stellenweise von links nach rechts**: Zuerst wird die größte Stelle geteilt, der Rest wird mit der nächsten Stelle zusammengenommen.
+### Verfahren und Verständnis
+Die schriftliche Division ist das anspruchsvollste der vier Verfahren. Der Dividend wird **stellenweise von links nach rechts** geteilt: Zuerst wird die größte Stelle durch den Divisor geteilt, der **Rest** wird mit der nächsten Stelle zu einer neuen Zahl verbunden („herunterholen“). Anders als bei Plus, Minus und Mal beginnt man links, weil der Rest weitergegeben wird.
 
 ### Ablauf (Beispiel 846 : 3)
 1. 8 : 3 = 2, 2 · 3 = 6, Rest 2
-2. Die 4 dazunehmen: 24 : 3 = 8, Rest 0
-3. Die 6 dazunehmen: 6 : 3 = 2, Rest 0
+2. Die 4 herunterholen: 24 : 3 = 8, Rest 0
+3. Die 6 herunterholen: 6 : 3 = 2, Rest 0
 4. Ergebnis 282, **Probe:** 282 · 3 = 846
 
 Kinder sollten vorher **überschlagen**, wie viele Stellen das Ergebnis hat (846 : 3 → Ergebnis über 200, also dreistellig). Das verhindert vergessene Nullen im Quotienten.
-
-> Steht beim Herunterholen eine Zahl kleiner als der Divisor, schreibt man **0** in das Ergebnis.
-
-### Verfahren und Verständnis
-Beim schriftlichen Dividieren wird der Dividend **stellenweise** geteilt: Von links nach rechts wird jede Stelle durch den Divisor geteilt; der **Rest** wird mit der nächsten Stelle zu einer neuen Zahl verbunden („herunterholen“). Anders als bei Plus, Minus und Mal beginnt man links, weil der Rest weitergegeben wird.
-
-### Ablauf (Beispiel 846 : 3)
-8 : 3 = 2 Rest 2; Rest 2 und die 4 heruntergeholt: 24 : 3 = 8; dann die 6: 6 : 3 = 2. Ergebnis 282. Zum Kontrollieren dient die **Probe**: 282 · 3 = 846.
 
 ### Verständnis herstellen
 Hilfreich ist die Verbindung zum Aufteilen mit Material: Hunderter, Zehner, Einer werden auf die Gruppen verteilt, **Entbündeln** inklusive („Ein Hunderter wird in 10 Zehner getauscht“).
@@ -35,6 +28,8 @@ Hilfreich ist die Verbindung zum Aufteilen mit Material: Hunderter, Zehner, Eine
 - Falsche Zuordnung der Stellen im Ergebnis
 - Rest wird nicht kontrolliert (Rest muss kleiner als Divisor sein)
 - Einmaleins und Umkehraufgaben nicht sicher
+
+> Steht beim Herunterholen eine Zahl kleiner als der Divisor, schreibt man **0** in das Ergebnis.
 
 ## Typische Fehler
 - Nullen im Quotienten werden vergessen (624 : 6 = 14 statt 104).
@@ -62,10 +57,9 @@ Passt der Divisor gar nicht hinein, schreibst du eine **0** ins Ergebnis.
 - ★★★ Welche Ziffer fehlt? 7☐2 : 4 = 188 => 752
 
 ## Unterrichtsideen
-- **Teilen mit Geld:** 846 € (Scheine und Münzen) auf 3 Personen aufteilen; Hunderter müssen gewechselt werden.
+- **Teilen mit Geld:** 846 € (Scheine und Münzen) auf 3 Personen aufteilen; Hunderter müssen gewechselt werden. Spielgeld auf mehrere Kinder verteilen, Wechseln und Tauschen mitdenken.
 - **Nullen-Fallen:** Aufgaben mit Nullen im Quotienten gezielt untersuchen.
 - **Probe-Partner:** Ein Kind dividiert, das andere prüft mit der Malaufgabe.
-- **Teilen mit Geld:** Spielgeld auf mehrere Kinder verteilen, Wechseln und Tauschen mitdenken.
 - **Verteilen mit Dienes-Material:** Hunderter, Zehner, Einer auf Gruppen verteilen.
 - **Divisionsgeschichten:** „Ein Kasten mit 846 Flaschen, 3 Kisten…“ – Aufgaben mit Sachbezug.
 - **Fehlerdetektive:** Rechenwege mit Fehlern („Die Null fehlt!“) finden.
@@ -87,10 +81,6 @@ Passt der Divisor gar nicht hinein, schreibst du eine **0** ins Ergebnis.
 - **Hinweis:** Nicht jedes Kind muss das Verfahren mit zweistelligem Divisor beherrschen, aber alle sollten Aufgaben mit einstelligem Divisor lösen können.
 
 ## Wortschatz
-- Dividend: Zahl, die geteilt wird
-- Divisor: Zahl, durch die geteilt wird
-- Quotient: Ergebnis
-- herunterholen: die nächste Ziffer dazunehmen
 - Dividend: Zahl, die geteilt wird
 - Divisor: Zahl, durch die geteilt wird
 - Quotient: Ergebnis einer Division

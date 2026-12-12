@@ -10,31 +10,20 @@ schlagworte: Kommutativgesetz, Assoziativgesetz, Distributivgesetz, Tauschaufgab
 ## Sachinfo
 Rechengesetze machen das Rechnen leichter. In der Grundschule werden sie nicht formal gelernt, sondern **entdeckt und genutzt**.
 
-### Die Gesetze
-- **Vertauschungsgesetz (Kommutativgesetz):** a + b = b + a und a · b = b · a. Gilt nicht für Minus und Geteilt!
-- **Verbindungsgesetz (Assoziativgesetz):** (a + b) + c = a + (b + c). Man kann geschickt zusammenfassen: 17 + 28 + 3 = 17 + 3 + 28.
-- **Verteilungsgesetz (Distributivgesetz):** a · (b + c) = a · b + a · c. Grundlage für 7 · 16 = 7 · 10 + 7 · 6.
-- **Konstanz der Summe/Differenz:** 46 + 29 = 45 + 30; 82 − 38 = 84 − 40.
-
-### Punkt vor Strich
-Mal und Geteilt werden **vor** Plus und Minus gerechnet; was in **Klammern** steht, zuerst: 3 + 4 · 5 = 23, aber (3 + 4) · 5 = 35.
-
-> Am Punktefeld sieht man das Verteilungsgesetz: Ein Rechteck lässt sich in zwei Rechtecke zerschneiden.
-
 ### Warum Rechengesetze?
-Die Gesetze erklären, **warum** bestimmte Rechenvorteile funktionieren: Wer weiß, dass man bei 4 + 17 + 6 die Reihenfolge tauschen kann, rechnet 4 + 6 + 17 viel schneller. Kinder entdecken die Gesetze an Beispielen und Punktefeldern, bevor sie Namen bekommen.
+Die Gesetze erklären, **warum** bestimmte Rechenvorteile funktionieren: Wer weiß, dass man bei 4 + 17 + 6 die Reihenfolge tauschen kann, rechnet 4 + 6 + 17 viel schneller. Sie machen **Kopfrechnen** leichter und sind die Basis für die Algebra in der Sekundarstufe. Kinder entdecken die Gesetze an Beispielen und Punktefeldern, bevor sie Namen bekommen – im Mittelpunkt steht das **Erkennen und Nutzen**, nicht das Benennen.
 
 ### Entdeckungen an Beispielen
-- **Kommutativgesetz** (Tauschgesetz): 3 + 5 = 5 + 3 und 3 · 5 = 5 · 3.
-- **Assoziativgesetz** (Verbindungsgesetz): (2 + 3) + 4 = 2 + (3 + 4); sinnvoll Zahlen zusammenfassen: 25 · 4 · 7 = 100 · 7.
-- **Distributivgesetz** (Verteilungsgesetz): 6 · 7 = 5 · 7 + 1 · 7; 4 · 13 = 4 · 10 + 4 · 3.
+- **Vertauschungsgesetz** (Kommutativ-, Tauschgesetz): a + b = b + a und a · b = b · a, z. B. 3 + 5 = 5 + 3, 3 · 5 = 5 · 3.
+- **Verbindungsgesetz** (Assoziativgesetz): (a + b) + c = a + (b + c), z. B. (2 + 3) + 4 = 2 + (3 + 4). Man kann geschickt zusammenfassen: 17 + 28 + 3 = 17 + 3 + 28; 25 · 4 · 7 = 100 · 7.
+- **Verteilungsgesetz** (Distributivgesetz): a · (b + c) = a · b + a · c, z. B. 7 · 16 = 7 · 10 + 7 · 6; 6 · 7 = 5 · 7 + 1 · 7.
+- **Konstanz der Summe/Differenz:** 46 + 29 = 45 + 30; 82 − 38 = 84 − 40.
 - Für Subtraktion und Division gelten Tausch- und Verbindungsgesetz **nicht**: 8 − 3 ≠ 3 − 8.
 
 ### Klammern und Rechenreihenfolge
-Klammern zeigen, was zuerst gerechnet wird. **Punkt vor Strich** bedeutet: Mal und Geteilt werden vor Plus und Minus gerechnet. Der Rechenbaum und farbige Markierungen helfen, die Reihenfolge zu sehen. Typisches Missverständnis: Kinder rechnen strikt von links nach rechts.
+Was in **Klammern** steht, wird zuerst gerechnet. **Punkt vor Strich** bedeutet: Mal und Geteilt werden vor Plus und Minus gerechnet: 3 + 4 · 5 = 23, aber (3 + 4) · 5 = 35. Der Rechenbaum und farbige Markierungen helfen, die Reihenfolge zu sehen. Typisches Missverständnis: Kinder rechnen strikt von links nach rechts.
 
-### Zu welchem Zweck?
-Rechengesetze machen **Kopfrechnen** leichter, sie begründen **Rechenvorteile** und sind die Basis für die Algebra in der Sekundarstufe. In der Grundschule steht das **Erkennen und Nutzen**, nicht das Benennen im Mittelpunkt.
+> Am Punktefeld sieht man das Verteilungsgesetz: Ein Rechteck lässt sich in zwei Rechtecke zerschneiden.
 
 ## Typische Fehler
 - Tauschen bei Minus: 3 − 8 = 8 − 3.
@@ -69,7 +58,6 @@ Bei **Plus** und **Mal** darfst du die Zahlen tauschen. Bei Minus geht das nicht
 - **Rechenkonferenz:** Gemeinsam begründen, warum Tauschen erlaubt ist, wo nicht.
 - **Rechenregeln-Plakat:** Eigene Beispiele für Tausch- und Verteilungsgesetze mit Bildern.
 - **Punktefelder zerschneiden:** 6 · 8 zerlegen in 5 · 8 + 1 · 8 – Felder ausschneiden und neu legen.
-- **Klammer-Rätsel:** Setze Klammern so, dass das Ergebnis stimmt (3 + 4 · 2 = 14).
 - **Rechenbaum zeichnen:** Aufgaben mit Klammern als Baum darstellen.
 - **Eigene Aufgaben entwerfen:** Aufgaben, bei denen Kinder einen Rechenvorteil nutzen müssen.
 
@@ -92,7 +80,6 @@ Bei **Plus** und **Mal** darfst du die Zahlen tauschen. Bei Minus geht das nicht
 - Klammer: was darin steht, wird zuerst gerechnet
 - Rechenvorteil: Geschickter Weg, eine Aufgabe zu lösen
 - Verteilungsgesetz: a · (b + c) = a · b + a · c
-- Klammer: Zeigt, was zuerst gerechnet wird
 - Rechenbaum: Darstellung der Rechenreihenfolge als Baum
 
 ## Bücher und Medien

@@ -11,29 +11,25 @@ schlagworte: Doppelkonsonant, Schärfung, ck, tz, langer Vokal, kurzer Vokal, ie
 Ob ein **Vokal kurz oder lang** gesprochen wird, beeinflusst die Schreibung. Kinder müssen die Vokallänge zuerst **hören** lernen (Punkt für kurz, Strich für lang).
 
 ### Kurzer Vokal (Schärfung)
-Nach einem kurzen betonten Vokal folgen meist **zwei Konsonanten**. Hört man nur einen, wird er **verdoppelt**: *Ball, Sonne, Mutter*. Statt *kk* schreibt man **ck** (*Zucker*), statt *zz* **tz** (*Katze*).
-
-**Silbentrick:** Beim Schwingen hört man den Konsonanten in beiden Silben: *Son-ne, Mut-ter*.
+Nach einem kurzen betonten Vokal folgen meist **zwei Konsonanten** (Hand, Hund). Hört man nur einen, wird er **verdoppelt**: *Ball, Sonne, kommen, Mutter*. Statt *kk* schreibt man **ck** (*Zucker*), statt *zz* **tz** (*Katze*).
 
 ### Langer Vokal
-- Meist ohne Kennzeichen: *Hose, Tafel, Blume*
-- Langes **i** wird fast immer **ie** geschrieben: *Biene, Spiel, Wiese* (Ausnahmen: *Igel, Tiger, Krokodil, mir, dir, wir*)
-- **Dehnungs-h** steht oft vor l, m, n, r: *Fahrrad, Huhn, Zahl* – nicht vorhersagbar, also Merkwörter
-- **Doppelvokal** (aa, ee, oo): *Saal, Meer, Boot* – Merkwörter
-
-> Nach l, n, r – das merke ja – steht nie tz und nie ck (*Wolke, Herz, Pilz*).
-
-### Kurz oder lang?
-Die Schreibung hängt von der **Vokallänge** ab. Nach **kurzem Vokal** folgt meist ein **Doppelkonsonant** (Sonne, kommen, Mutter) oder zwei verschiedene Konsonanten (Hand, Hund). Nach **langem Vokal** steht ein einfacher Konsonant (Rose, Hase, Nase), manchmal mit **Dehnungs-h** (Zahl, Bahn, wohnen) oder **Doppelvokal** (Boot, Haar, Meer) oder **ie** (Liebe, Tier).
+Nach langem Vokal steht meist nur ein einfacher Konsonant:
+- Meist ohne Kennzeichen: *Hose, Tafel, Blume, Hase*
+- Langes **i** wird fast immer **ie** geschrieben: *Biene, Spiel, Wiese, Tier* (Ausnahmen: *Igel, Tiger, Krokodil, mir, dir, wir*)
+- **Dehnungs-h** steht oft vor l, m, n, r: *Fahrrad, Huhn, Zahl, Bahn, wohnen*
+- **Doppelvokal:** *Boot, Haar, Meer*
 
 ### Silbenmodell
-Wörter bestehen aus **Silben**. Ist die erste Silbe **offen** (endet auf Vokal: Ha-se), ist der Vokal lang. Ist sie **geschlossen** (endet auf Konsonant: Son-ne, Kat-ze), ist er kurz. Die Silbenregel hilft: Wo zwei Konsonanten gesprochen werden oder der Konsonant „doppelt wirkt“, schreibt man ihn doppelt.
+Wörter bestehen aus **Silben**. Ist die erste Silbe **offen** (endet auf Vokal: *Ha-se*), ist der Vokal lang. Ist sie **geschlossen** (endet auf Konsonant), ist er kurz. **Silbentrick:** Beim Schwingen hört man den Konsonanten in beiden Silben (*Son-ne, Mut-ter, Kat-ze*) – dann schreibt man ihn doppelt.
 
 ### Ausnahmen
-Dehnungs-h, ie und Doppelvokal sind **Merkschreibungen**. **ck** und **tz** ersetzen **kk** und **zz** (Zucker, Katze). Auch einsilbige Wörter (mit, ab, an, in) schreiben ohne Doppelung. Die Ableitung hilft: Bälle ← Ball, Hände ← Hand.
+Dehnungs-h, ie und Doppelvokal sind nicht vorhersagbar – es sind **Merkschreibungen** (Merkwörter). Kurze einsilbige Wörter wie *mit, ab, an, in* werden ohne Doppelung geschrieben. Die Ableitung hilft: *Bälle ← Ball, Hände ← Hand*.
 
 ### Lernen
 **Vokallängen hören**, Silbenbögen markieren, Reimwörter mit gleicher Schreibung sammeln, Regelkarten nutzen.
+
+> Nach l, n, r – das merke ja – steht nie tz und nie ck (*Wolke, Herz, Pilz*).
 
 ## Typische Fehler
 - *Sone, Bal* – Verdopplung vergessen.
@@ -62,11 +58,8 @@ Langes **i** schreibst du meistens **ie**: Bi**e**ne, Sp**ie**l.
 - ★★★ Finde ein Reimwort mit gleicher Schreibung: Katze, Ball, Biene => Tatze, Fall, Schiene
 
 ## Unterrichtsideen
-- **Vokallängen-Hüpfen:** kurzer Vokal = kleiner Hüpfer, langer = großer Schritt.
+- **Vokallängen-Hüpfen:** kurzer Vokal = kleiner Hüpfer, langer Vokal = großer Sprung.
 - **Silbenbögen** malen und Doppelkonsonanten einfärben.
-- **Reimwort-Ketten** mit gleicher Schreibung.
-- **Vokallängen-Hüpfen:** Lange Vokale ein Sprung, kurze Vokale kurz.
-- **Silbenbögen malen:** Doppelkonsonanten einfärben.
 - **Reimwort-Ketten:** Wörter mit gleicher Schreibung sammeln (Mitte, Bitte, Kitte).
 - **Wortfamilien:** Fall, fallen, Fälle, Fallobst.
 - **Dehnungs-h-Detektive:** Wörter mit Dehnungs-h suchen.
@@ -88,10 +81,9 @@ Langes **i** schreibst du meistens **ie**: Bi**e**ne, Sp**ie**l.
 - **Hinweis:** Dialekte beachten; Aussprache variiert regional.
 
 ## Wortschatz
-- Vokal: Selbstlaut
+- Vokal: Selbstlaut (a, e, i, o, u)
 - Doppelkonsonant: zwei gleiche Mitlaute
 - Dehnungs-h: stummes h nach langem Vokal
-- Vokal: Selbstlaut (a, e, i, o, u)
 - Konsonant: Mitlaut
 - Dehnung: Verlängerung des Vokals
 - Schärfung: Verkürzung des Vokals durch Doppelkonsonanten

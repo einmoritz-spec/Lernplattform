@@ -9,32 +9,24 @@ werkzeug: rechnen:gewicht
 schlagworte: Gewicht, Masse, wiegen, Waage, Gramm, Kilogramm, Tonne, Balkenwaage, Küchenwaage, schätzen
 ---
 ## Sachinfo
-Fachlich spricht man von **Masse**, im Alltag von **Gewicht**. Wie bei den Längen geht der Weg vom **direkten Vergleich** (in den Händen abwägen) über die **Balkenwaage** zum Wiegen mit **Standardeinheiten**.
-
-### Einheiten
-- 1 kg = 1 000 g
-- 1 t = 1 000 kg
-- (½ kg = 500 g, ¼ kg = 250 g)
-
-### Stützpunktvorstellungen
-1 g ≈ eine Büroklammer, 100 g ≈ eine Tafel Schokolade, 1 kg ≈ eine Packung Mehl oder Zucker, 1 t ≈ ein kleines Auto.
-
-### Waagen
-Balkenwaage (Gleichgewicht), Küchenwaage, Personenwaage, Briefwaage, Federwaage. Kinder lernen, die passende Waage auszuwählen und Skalen abzulesen.
-
-> Groß heißt nicht schwer: Ein Luftballon ist größer, aber leichter als eine Kartoffel.
+Wie bei den Längen geht der Weg vom **direkten Vergleich** (in den Händen abwägen) über die **Balkenwaage** zum Wiegen mit **Standardeinheiten**.
 
 ### Masse und Gewicht
 Im Alltag sagen wir „Gewicht“, fachlich meint man die **Masse** (in g, kg, t). Das Gewicht ist die Kraft, mit der ein Körper zur Erde gezogen wird. Für die Grundschule genügt: Wir **wiegen** und sprechen vom Gewicht, die Einheiten sind g, kg und t.
 
 ### Einheiten und Stützpunkte
-1 kg = 1000 g; 1 t = 1000 kg. Stützpunkte: 1 g = Büroklammer, 100 g = Tafel Schokolade, 1 kg = Packung Mehl, 1 t = kleines Auto. Mit solchen Beispielen können Kinder **schätzen** und Ergebnisse prüfen.
+- 1 kg = 1 000 g (½ kg = 500 g, ¼ kg = 250 g)
+- 1 t = 1 000 kg
+
+Stützpunkte: 1 g ≈ eine Büroklammer, 100 g ≈ eine Tafel Schokolade, 1 kg ≈ eine Packung Mehl oder Zucker, 1 t ≈ ein kleines Auto. Mit solchen Beispielen können Kinder **schätzen** und Ergebnisse prüfen.
 
 ### Wiegen
-Mit **Balkenwaage**, Küchenwaage und Personenwaage wird gewogen. Kinder lernen: Waage auf null stellen, Last gleichmäßig legen, Skala ablesen. Auch das **Vergleichen** ohne Zahlen (Balkenwaage im Gleichgewicht) ist wichtig.
+Waagen: **Balkenwaage** (Gleichgewicht), Küchenwaage, Personenwaage, Briefwaage, Federwaage. Kinder lernen, die passende Waage auszuwählen und zu benutzen: Waage auf null stellen, Last gleichmäßig legen, Skala ablesen. Auch das **Vergleichen** ohne Zahlen (Balkenwaage im Gleichgewicht) ist wichtig.
 
 ### Schwer und leicht
 Schwer bedeutet nicht groß: Ein Wattebausch ist groß und leicht, ein Stein klein und schwer. Das ist ein guter Anlass, das **Dichte-Konzept** erlebbar zu machen.
+
+> Groß heißt nicht schwer: Ein Luftballon ist größer, aber leichter als eine Kartoffel.
 
 ## Typische Fehler
 - Größe wird mit Gewicht gleichgesetzt.
@@ -62,13 +54,9 @@ Ein kleines Auto wiegt ungefähr **1 Tonne** – das sind 1 000 kg!
 - ★★★ Ein Elefant wiegt ca. 5 t. Wie viele Kinder mit 30 kg wiegen gleich viel? => etwa 167
 
 ## Unterrichtsideen
-- **Wiegestationen:** Schulsachen schätzen, dann wiegen.
+- **Wiegestationen:** Schulsachen und andere Gegenstände schätzen, wiegen und nach Gewicht ordnen.
 - **1-kg-Tüten packen:** Mit Sand, Reis oder Kastanien genau 1 kg abfüllen.
-- **Balkenwaage bauen** aus Kleiderbügel und Bechern.
-- **Wiegestationen:** Gegenstände wiegen und nach Gewicht ordnen.
-- **1-kg-Tüten packen:** Reis, Mehl und Sand in 1-kg-Tüten abwiegen.
 - **Balkenwaage bauen:** Kleiderbügel mit Bechern als Waage, Gegenstände vergleichen.
-- **Schätz-Rallye:** Gegenstände schätzen und dann wiegen.
 - **Rezepte wiegen:** Backen und Kochen mit Mengenangaben in g und kg.
 - **Schulranzen wiegen:** Wie schwer ist der Ranzen? Was ist ein gesundes Gewicht?
 - **Gewichte im Tierreich:** Elefant, Maus, Pferd – Tabellen und Vergleiche.
@@ -88,12 +76,9 @@ Ein kleines Auto wiegt ungefähr **1 Tonne** – das sind 1 000 kg!
 - **Hinweis:** Zahlenwerte bei Skalen genau ablesen (Strichabstände beachten).
 
 ## Wortschatz
-- Masse/Gewicht: wie schwer etwas ist
 - Gramm (g), Kilogramm (kg), Tonne (t): Gewichtseinheiten
 - Balkenwaage: Waage, die zwei Seiten vergleicht
-- Masse: Menge an Stoff, gemessen in g und kg
-- Balkenwaage: Waage mit zwei Schalen
-- Gramm, Kilogramm, Tonne: Einheiten der Masse
+- Masse (im Alltag: Gewicht): wie schwer etwas ist; Menge an Stoff, gemessen in g und kg
 - schwerer, leichter: Vergleichswörter
 
 ## Bücher und Medien

@@ -10,16 +10,11 @@ schlagworte: Lagebegriffe, links, rechts, oben, unten, vor, hinter, neben, zwisc
 ## Sachinfo
 Räumliches Vorstellungsvermögen ist eine Grundlage für Geometrie, aber auch für Lesen (b/d) und Schreiben. Kinder lernen, **Lagebeziehungen** sprachlich genau zu beschreiben und sich auf **Plänen** zu orientieren.
 
-### Lagebegriffe
-oben – unten, vor – hinter, links – rechts, auf – unter, neben, zwischen, innen – außen. Besonders **links/rechts** ist für viele Kinder lange schwierig, vor allem aus der Perspektive eines Gegenübers.
-
 ### Perspektiven
-Ein Gegenstand sieht von vorne anders aus als von der Seite oder von oben. Das Einnehmen anderer Sichtweisen („Was sieht das Kind gegenüber?“) ist anspruchsvoll und wird an echten Objekten geübt.
-
-> Sprache und Handlung gehören zusammen: Erst bewegen und legen, dann beschreiben.
+Ein Gegenstand sieht von vorne anders aus als von der Seite oder von oben. Das Einnehmen anderer Sichtweisen („Was sieht mein Gegenüber?“) ist anspruchsvoll und wird an echten Objekten geübt.
 
 ### Raumvorstellung als Basiskompetenz
-Raumvorstellung hilft beim Zurechtfinden (Wege, Pläne), beim Bauen und Zeichnen und später in Geometrie und Technik. Kinder lernen **Lage und Richtung** zu benennen (vorn, hinten, links, rechts, oben, unten, zwischen, neben) und zwischen **Perspektiven** zu wechseln („Was sieht mein Gegenüber?“).
+Raumvorstellung hilft beim Zurechtfinden (Wege, Pläne), beim Bauen und Zeichnen und später in Geometrie und Technik. Kinder lernen, **Lage und Richtung** genau zu benennen: oben – unten, vor – hinter, links – rechts, auf – unter, neben, zwischen, innen – außen.
 
 ### Links und rechts
 Links und rechts sind für viele Kinder lange schwierig. Hilfen: Körperbezug (linke Hand), Armbändchen am rechten Handgelenk, Spiele mit Bewegung. Verwechslungen kommen auch dann vor, wenn das Gegenüber eine andere Sicht hat (rechts von mir ist links von dir).
@@ -29,6 +24,8 @@ Der Weg von der **Handlung** (Weg gehen) über das **Modell** (Wege mit Spielfig
 
 ### Programmieren und Raum
 Wegbeschreibungen sind zugleich **Algorithmen**: Befehlsfolgen für einen Roboter. Das verbindet Raumorientierung mit informatischem Denken.
+
+> Sprache und Handlung gehören zusammen: Erst bewegen und legen, dann beschreiben.
 
 ## Typische Fehler
 - Links und rechts werden aus der Sicht des Gegenübers vertauscht.
@@ -57,10 +54,8 @@ Ein Trick für **links**: Halte Daumen und Zeigefinger der linken Hand hoch – 
 ## Unterrichtsideen
 - **Simon sagt:** Bewegungsspiel mit Lagebegriffen.
 - **Diktat für Bauwerke:** Ein Kind baut hinter einer Sichtwand, das andere baut nach Beschreibung.
-- **Schatzsuche** mit Wegbeschreibung über den Schulhof.
 - **Schatzsuche im Schulhaus:** Kinder schreiben Wegbeschreibungen und folgen denen der Mitschüler.
 - **Mein Schulweg als Plan:** Skizze des eigenen Schulwegs mit wichtigen Orten.
-- **Bauwerk-Diktat:** Ein Kind baut ein Bauwerk und beschreibt, der Partner baut nach.
 - **Klassenzimmer-Modell:** Klassenzimmer im Schuhkarton nachbauen; Draufsicht zeichnen.
 - **Roboter-Spiel:** Ein Kind ist der „Roboter“, das andere steuert mit Befehlen („Zwei Schritte vor, nach links drehen“).
 - **Raumbegriffe-Werkstatt:** Gegenstände in, auf, unter, neben, zwischen platzieren und beschreiben.
@@ -85,7 +80,6 @@ Ein Trick für **links**: Halte Daumen und Zeigefinger der linken Hand hoch – 
 - zwischen: in der Mitte von zwei Dingen
 - Perspektive: Blickwinkel, von dem aus man etwas sieht
 - Plan: Zeichnung von oben
-- Perspektive: Blickwinkel
 - Draufsicht: Ansicht von oben
 - Legende: Erklärung der Zeichen auf einem Plan
 - Koordinaten: Zahlen, die einen Ort im Gitter beschreiben

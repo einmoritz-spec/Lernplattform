@@ -8,38 +8,28 @@ bild: sachunterricht/skelett.svg
 schlagworte: Skelett, Knochen, Gelenke, Muskeln, Wirbelsäule, Schädel, Rippen, Beuger, Strecker, Bewegung, Haltung, Kugelgelenk, Scharniergelenk, Sitzhaltung
 ---
 ## Sachinfo
-Das **Skelett** stützt den Körper, schützt Organe (Schädel – Gehirn, Rippen – Herz und Lunge) und ermöglicht Bewegung. Ein Erwachsener hat **rund 206 Knochen**, ein Baby mehr, weil einige erst später zusammenwachsen.
-
-### Wichtige Teile
-Schädel, **Wirbelsäule** (doppelt S-förmig, federt Stöße ab), Rippen, Schultergürtel, Arme, Becken, Beine.
-
-### Gelenke
-Bewegliche Verbindungen zwischen Knochen:
-- **Kugelgelenk** (Schulter, Hüfte): in viele Richtungen
-- **Scharniergelenk** (Ellenbogen, Knie, Finger): wie eine Tür
-
-### Muskeln
-Muskeln können sich nur **zusammenziehen**. Deshalb arbeiten sie paarweise: Der **Beuger** (Bizeps) beugt den Arm, der **Strecker** (Trizeps) streckt ihn.
-
-### Gesund bleiben
-Regelmäßige Bewegung (mindestens 1 Stunde am Tag), gute Sitzhaltung, schwere Schultasche richtig tragen (beide Gurte), Pausen vom Sitzen.
-
-> Knochen sind lebendig: Sie wachsen und heilen nach einem Bruch.
-
 ### Das Skelett
-Das menschliche **Skelett** hat etwa **206 Knochen** (bei Erwachsenen); Kinder haben mehr, die später verwachsen. Es **stützt, schützt** (Schädel das Gehirn, Rippen Herz und Lunge, Wirbelsäule das Rückenmark) und **bewegt** (zusammen mit Muskeln). Knochen sind **lebendig**: sie wachsen, heilen und bilden **Blutzellen** im Mark.
+Das **Skelett** eines Erwachsenen hat **rund 206 Knochen**; ein Baby hat mehr, weil einige erst später zusammenwachsen. Es **stützt** den Körper, **schützt** Organe (Schädel – Gehirn, Rippen – Herz und Lunge, Wirbelsäule – Rückenmark) und ermöglicht zusammen mit den Muskeln **Bewegung**. Knochen sind **lebendig**: Sie wachsen, heilen nach einem Bruch und bilden im Mark **Blutzellen**.
 
 ### Wichtige Teile
 **Schädel**, **Wirbelsäule** (33 Wirbel, doppelt-S-förmig), **Brustkorb**, **Becken**, **Arm- und Beinknochen**, **Handwurzel**, **Fußwurzel**. Der **Oberschenkelknochen** ist der längste und stärkste. Die Wirbelsäule federt Stöße ab.
 
 ### Gelenke
-Gelenke verbinden Knochen und erlauben Bewegungen: **Kugelgelenk** (Schulter, Hüfte), **Scharniergelenk** (Knie, Ellenbogen), **Drehgelenk** (Hals), **Sattelgelenk** (Daumen). **Knorpel** schützt, **Gelenkschmiere** reduziert Reibung, **Bänder** halten Gelenke stabil.
+Gelenke sind bewegliche Verbindungen zwischen Knochen:
+- **Kugelgelenk** (Schulter, Hüfte): in viele Richtungen
+- **Scharniergelenk** (Ellenbogen, Knie, Finger): wie eine Tür
+- **Drehgelenk** (Hals)
+- **Sattelgelenk** (Daumen)
+
+**Knorpel** schützt die Knochenenden, **Gelenkschmiere** verringert Reibung, **Bänder** halten Gelenke stabil.
 
 ### Muskeln
 Muskeln bewegen Knochen durch **Zusammenziehen**. **Beuger und Strecker** arbeiten als **Gegenspieler** (Bizeps beugt den Arm, Trizeps streckt ihn). Muskeln werden durch Training stärker. **Herzmuskel** und **glatte Muskeln** (Darm) arbeiten ohne unseren Willen.
 
 ### Gesund bleiben
-Bewegung, Haltung (Rücken schonen, Ranzen richtig tragen: nahe am Rücken, bis ca. 10 bis 12 % des Körpergewichts), **Dehnen**, **Calcium und Vitamin D** (Milch, Käse, Sonne), **Aufwärmen** vor dem Sport, **Schutzkleidung** (Helm, Knieschoner).
+Regelmäßige Bewegung (mindestens 1 Stunde am Tag), **Aufwärmen** und **Dehnen** beim Sport, gute Sitzhaltung und Pausen vom Sitzen, Schultasche richtig tragen (beide Gurte, nahe am Rücken, höchstens ca. 10 bis 12 % des Körpergewichts), **Calcium und Vitamin D** (Milch, Käse, Sonne), **Schutzkleidung** (Helm, Knieschoner).
+
+> Knochen sind lebendig: Sie wachsen und heilen nach einem Bruch.
 
 ## Typische Fehler
 - Muskeln würden „drücken“ – sie können nur ziehen.
@@ -65,22 +55,17 @@ Dein **Skelett** besteht aus über **200 Knochen**. Es hält dich aufrecht und s
 
 ## Versuche
 ### Muskelmodell
-Zwei Pappstreifen (Ober- und Unterarm) mit einer Musterbeutelklammer verbinden, zwei Gummibänder als Muskeln anbringen. Zieht man am „Bizeps“, beugt sich der Arm.
+Am Oberarm die Muskeln fühlen: Beim Beugen wird der Bizeps hart, beim Strecken der Trizeps (Beuger und Strecker). Dann ein Modell bauen: Zwei Pappstreifen (Ober- und Unterarm) mit einer Musterbeutelklammer verbinden, zwei Gummibänder als Muskeln anbringen. Zieht man am „Bizeps“, beugt sich der Arm.
 
 ### Hohle Knochen sind stabil
 Ein Papierblatt zu einer Röhre rollen und Bücher darauf stapeln – erstaunlich stabil.
+
 ### Kniegelenk erkunden
 Mit Fingern am Kniegelenk Kniescheibe, Gelenkspalt und Bewegung spüren; Knie beugen und strecken. Mit Modell vergleichen.
-
-### Beuger und Strecker
-Am Oberarm die Muskeln fühlen: beim Beugen wird der Bizeps hart, beim Strecken der Trizeps. Mit Modell aus Pappe und Gummibändern nachbauen.
 
 ## Unterrichtsideen
 - **Skelettmodell** erkunden, Knochen beschriften.
 - **Röntgenbilder** betrachten (Arztpraxis fragen).
-- **Bewegte Schule:** tägliche Bewegungspausen.
-- **Skelettmodell erkunden, Knochen beschriften.**
-- **Röntgenbilder betrachten (Arztpraxis fragen).**
 - **Bewegte Schule:** Bewegungspausen, Gymnastik, Sport.
 - **Gelenke-Forscher:** Welche Bewegung geht mit welchem Gelenk?
 - **Rückenschule:** Richtig sitzen, heben, tragen.
@@ -102,12 +87,10 @@ Am Oberarm die Muskeln fühlen: beim Beugen wird der Bizeps hart, beim Strecken 
 - **Hinweis:** Kinder mit Einschränkungen (Rollstuhl, Prothese) einbeziehen und Vielfalt thematisieren.
 
 ## Wortschatz
-- Skelett: Knochengerüst
+- Skelett: Gesamtheit der Knochen
 - Gelenk: bewegliche Verbindung von Knochen
 - Beuger, Strecker: Muskelpaar
 - Wirbelsäule: Rückgrat
-- Skelett: Gesamtheit der Knochen
-- Gelenk: Verbindung zwischen Knochen
 - Muskel: Gewebe, das Bewegungen auslöst
 - Gegenspieler: Muskeln, die gegensätzlich arbeiten
 

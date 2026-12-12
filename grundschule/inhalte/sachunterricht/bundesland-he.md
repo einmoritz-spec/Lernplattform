@@ -9,41 +9,31 @@ bild: sachunterricht/bundesland-he.svg
 schlagworte: Hessen, Wiesbaden, Frankfurt, Kassel, Darmstadt, Main, Rhein, Lahn, Fulda, Rhön, Wasserkuppe, Vogelsberg, Taunus, Odenwald, Nationalpark Kellerwald-Edersee, Grube Messel, Brüder Grimm, Landkreise
 ---
 ## Sachinfo
-**Hessen** liegt in der Mitte Deutschlands und hat rund **6,3 Millionen Einwohner**. Die **Landeshauptstadt** ist **Wiesbaden**, die größte Stadt **Frankfurt am Main** mit Banken, Börse und dem größten Flughafen Deutschlands.
-
-### Aufbau
-Hessen ist in **drei Regierungsbezirke** (Darmstadt, Gießen, Kassel) und **21 Landkreise** sowie **5 kreisfreie Städte** gegliedert. Nachbarländer: Nordrhein-Westfalen, Niedersachsen, Thüringen, Bayern, Baden-Württemberg und Rheinland-Pfalz.
-
-### Landschaft
-- **Mittelgebirge:** Rhön mit der **Wasserkuppe** (950 m, höchster Berg Hessens), Vogelsberg, Taunus, Odenwald, Spessart, Westerwald, Kellerwald
-- **Flüsse:** Rhein, Main, Lahn, Fulda, Werra, Eder
-- **Ebenen:** Wetterau, Hessisches Ried
-
-### Natur und Kultur
-- **Nationalpark Kellerwald-Edersee** mit alten Buchenwäldern (UNESCO-Weltnaturerbe)
-- **Grube Messel** bei Darmstadt (Fossilien, UNESCO)
-- Die **Brüder Grimm** lebten in Hanau, Kassel und Marburg (Deutsche Märchenstraße, Grimmwelt in Kassel)
-- Bergpark Wilhelmshöhe in Kassel (UNESCO), Kloster Lorsch, Römerkastell Saalburg am Limes
-
-### Wappen
-Der **hessische Löwe**, rot-weiß gestreift, auf blauem Grund.
-
-> Eigene Gemeinde und Landkreis zuerst – dann Schritt für Schritt das ganze Land.
-
 ### Hessen im Überblick
-Hessen liegt in der **Mitte Deutschlands**. **Landeshauptstadt: Wiesbaden**; größte Stadt: **Frankfurt am Main** (Finanzzentrum, Flughafen, Messe). Weitere Städte: Kassel, Darmstadt, Offenbach, Gießen, Marburg, Fulda. Nachbarländer: Niedersachsen, NRW, Rheinland-Pfalz, Baden-Württemberg, Bayern, Thüringen.
+**Hessen** liegt in der **Mitte Deutschlands** und hat rund **6,3 Millionen Einwohner**. **Landeshauptstadt** ist **Wiesbaden**; die größte Stadt ist **Frankfurt am Main** mit Banken, Börse, Messe und dem größten Flughafen Deutschlands. Weitere Städte: Kassel, Darmstadt, Offenbach, Gießen, Marburg, Fulda. Hessen ist in **drei Regierungsbezirke** (Darmstadt, Gießen, Kassel) gegliedert. Nachbarländer: Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Baden-Württemberg, Bayern, Thüringen.
 
 ### Landschaften und Flüsse
-Mittelgebirge: **Rhön, Vogelsberg, Taunus, Spessart, Odenwald, Westerwald, Knüll, Kellerwald**. Höchster Berg: **Wasserkuppe (950 m)** in der Rhön. Flüsse: **Main, Rhein, Fulda, Werra, Lahn, Eder, Kinzig**. Rheingau mit Weinbau; Edersee als großer Stausee.
+- **Mittelgebirge:** Rhön, Vogelsberg, Taunus, Spessart, Odenwald, Westerwald, Knüll, Kellerwald
+- **Höchster Berg:** Wasserkuppe (950 m) in der Rhön
+- **Ebenen:** Wetterau, Hessisches Ried
+- **Flüsse:** Main, Rhein, Fulda, Werra, Lahn, Eder, Kinzig
+- **Besonderes:** Rheingau mit Weinbau, Edersee als großer Stausee
 
 ### Natur und Kultur
-Nationalpark **Kellerwald-Edersee** (Buchenwälder, UNESCO-Weltnaturerbe). **Bergpark Wilhelmshöhe** in Kassel (UNESCO-Welterbe), **Kloster Lorsch**, **Oberes Mittelrheintal**. Bekannt: **Grimm-Märchen** (Brüder Grimm lebten in Kassel), **Apfelwein**, **Grüne Soße**, **Handkäs mit Musik**. Persönlichkeiten: Goethe (Frankfurt), Brüder Grimm.
+- **Nationalpark Kellerwald-Edersee** (alte Buchenwälder, UNESCO-Weltnaturerbe)
+- **UNESCO-Welterbe:** Bergpark Wilhelmshöhe in Kassel, Kloster Lorsch, Oberes Mittelrheintal, **Grube Messel** bei Darmstadt (Fossilien)
+- **Römerkastell Saalburg** am Limes
+- **Brüder Grimm:** lebten in Hanau, Kassel und Marburg (Deutsche Märchenstraße, Grimmwelt in Kassel)
+- **Goethe** stammt aus Frankfurt
+- **Typisch hessisch:** Apfelwein, Grüne Soße, Handkäs mit Musik
 
 ### Wappen und Politik
-Wappen: Der **gestreifte (rot-silberne) Löwe** auf blauem Grund. Hessen hat **21 Landkreise** und **5 kreisfreie Städte** (Frankfurt, Wiesbaden, Kassel, Darmstadt, Offenbach). Der **Landtag** in Wiesbaden wird alle fünf Jahre gewählt.
+Wappen: der **gestreifte (rot-silberne) Löwe** auf blauem Grund. Hessen hat **21 Landkreise** und **5 kreisfreie Städte** (Frankfurt, Wiesbaden, Kassel, Darmstadt, Offenbach). Der **Landtag** in Wiesbaden wird alle fünf Jahre gewählt.
 
 ### Hessen im Vergleich
 Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Größe, Hauptstadt, Landschaft.
+
+> Eigene Gemeinde und Landkreis zuerst – dann Schritt für Schritt das ganze Land.
 
 ## Für Kinder
 **Hessen** liegt in der Mitte Deutschlands. Die Landeshauptstadt ist **Wiesbaden**. Die größte Stadt ist **Frankfurt** mit seinen Hochhäusern.
@@ -67,9 +57,6 @@ Der höchste Berg ist die **Wasserkuppe** in der Rhön. Dort starten Segelfliege
 - **Hessenpuzzle** der Landkreise.
 - **Ausflug** in die Landeshauptstadt (Landtag).
 - **Steckbrief** des eigenen Landkreises.
-- **Hessenpuzzle der Landkreise.**
-- **Ausflug in die Landeshauptstadt (Landtag).**
-- **Steckbrief des eigenen Landkreises.**
 - **Hessen-Rallye:** Orte und Besonderheiten auf Karte.
 - **Märchenwerkstatt zu den Brüdern Grimm.**
 - **Besuch Bergpark Wilhelmshöhe oder Nationalpark.**
@@ -93,8 +80,6 @@ Der höchste Berg ist die **Wasserkuppe** in der Rhön. Dort starten Segelfliege
 - Landeshauptstadt: Sitz der Landesregierung
 - Landkreis: Teil eines Bundeslands mit mehreren Gemeinden
 - Mittelgebirge: Gebirge bis etwa 1 500 m
-- Landkreis: Verwaltungsgebiet
-- Mittelgebirge: Niedrigeres Gebirge
 - Landtag: Parlament des Landes
 - Weltnaturerbe: Von UNESCO geschützte Natur
 

@@ -15,31 +15,22 @@ Der Wald ist ein **Ökosystem** mit vielen Lebewesen. Er ist in **Stockwerke** g
 4. **Moosschicht** (Moose, Pilze, Laub)
 5. **Wurzelschicht** (Wurzeln, Bodentiere, Pilzgeflecht)
 
-### Tiere des Waldes
-Reh, Hirsch, Wildschwein, Fuchs, Dachs, Eichhörnchen, Specht, Eule, Ameise, Borkenkäfer, Regenwurm.
-
-### Bedeutung
-Wälder produzieren Sauerstoff, speichern **Kohlenstoff** und Wasser, filtern Luft, liefern Holz und sind Erholungsorte.
-
-### Gefährdung
-Trockene Sommer, Hitze und **Borkenkäfer** haben große Fichtenwälder geschädigt – auch im **Harz** und im **Thüringer Wald**. Gegenmaßnahmen: **Mischwälder** pflanzen (Aufforstung), Totholz liegen lassen, Schutzgebiete. Der **Nationalpark Harz** (Sachsen-Anhalt/Niedersachsen), der **Nationalpark Hainich** (Thüringen) und der **Nationalpark Kellerwald-Edersee** (Hessen) schützen Wälder.
-
-> Waldregeln: auf Wegen bleiben, leise sein, keinen Müll zurücklassen, kein Feuer, Pilze nur mit Fachwissen sammeln.
-
 ### Wald als Ökosystem
-Der Wald ist ein **Lebensraum** mit Boden, Streu, Kraut-, Strauch- und Baumschicht. **Mischwälder** mit Laub- und Nadelbäumen sind artenreicher als **Monokulturen**. Wald speichert **Wasser**, reinigt **Luft**, bindet **Kohlenstoffdioxid**, schützt **Boden** und dient der **Erholung**.
+**Mischwälder** mit Laub- und Nadelbäumen sind artenreicher als **Monokulturen**. Wälder produzieren **Sauerstoff**, speichern **Wasser** und **Kohlenstoff** (sie binden Kohlenstoffdioxid), filtern die **Luft**, schützen den **Boden**, liefern **Holz** und dienen der **Erholung**.
 
 ### Tiere des Waldes
-Reh, Wildschwein, Fuchs, Dachs, Eichhörnchen, Specht, Eichelhäher, Waldkauz, Ameisen, Borkenkäfer. **Totholz** ist wichtig: Es bietet Nahrung und Wohnraum für Käfer, Pilze, Spechte.
+Reh, Hirsch, Wildschwein, Fuchs, Dachs, Eichhörnchen, Specht, Eichelhäher, Waldkauz und andere Eulen, Ameisen, Borkenkäfer, Regenwurm. **Totholz** ist wichtig: Es bietet Nahrung und Wohnraum für Käfer, Pilze, Spechte.
 
 ### Kreislauf im Wald
 Laub fällt, **Bodenlebewesen** (Würmer, Asseln, Pilze) zersetzen es, die Nährstoffe gelangen zurück zu den Bäumen. Pilze leben oft in Gemeinschaft mit Bäumen (**Mykorrhiza**) und tauschen Nährstoffe und Wasser.
 
 ### Gefährdung und Waldumbau
-**Trockenheit, Hitze, Stürme und Borkenkäfer** haben vielen Wäldern in Deutschland geschadet; Fichtenwälder sind besonders betroffen. **Waldumbau** zu Mischwald, **Naturverjüngung** und **Aufforstung** sollen Wälder stabiler machen. **Nationalparks** (z. B. Hainich in Thüringen, Harz in Sachsen-Anhalt, Kellerwald-Edersee in Hessen) schützen Wälder, in denen sich die Natur ungestört entwickeln darf.
+**Trockenheit, Hitze, Stürme und Borkenkäfer** haben vielen Wäldern in Deutschland geschadet; besonders betroffen sind Fichtenwälder, auch im **Harz** und im **Thüringer Wald**. **Waldumbau** zu Mischwald, **Naturverjüngung**, **Aufforstung**, Totholz liegen lassen und Schutzgebiete sollen Wälder stabiler machen. **Nationalparks** (z. B. Hainich in Thüringen, Harz in Sachsen-Anhalt, Kellerwald-Edersee in Hessen) schützen Wälder, in denen sich die Natur ungestört entwickeln darf.
 
 ### Verhalten im Wald
 Wege nicht verlassen, **keinen Müll** hinterlassen, **leise** sein, Wildtiere nicht stören, **Feuer nur auf erlaubten Plätzen**, bei **Gewitter** nicht unter Bäumen schutzsuchen.
+
+> Waldregeln: auf Wegen bleiben, leise sein, keinen Müll zurücklassen, kein Feuer, Pilze nur mit Fachwissen sammeln.
 
 ## Typische Fehler
 - Pilze werden für Pflanzen gehalten (sie sind eigene Lebewesen).
@@ -65,17 +56,12 @@ Im Wald leben **Reh, Fuchs, Wildschwein, Specht** und viele kleine Tiere. Sei le
 
 ## Versuche
 ### Waldboden als Schwamm
-Ein Stück Waldboden (mit Moos) und ein Stück festgetretene Erde in je einen Trichter geben. Gleich viel Wasser darüber gießen. Wo kommt das Wasser schneller und trüber unten an?
+Ein Stück Waldboden (mit Moos) und ein Stück festgetretene Erde in je einen Trichter geben. Gleich viel Wasser darüber gießen. Wo kommt das Wasser schneller und trüber unten an? Das Moos nimmt Wasser auf wie ein Schwamm – so versteht man, wie der Wald bei Regen Wasser speichert.
+
 ### Waldboden untersuchen
 Eine Handvoll Laubstreu und Humus aus dem Wald auf einem weißen Tuch ausbreiten, mit Lupe Tiere (Asseln, Springschwänze, Regenwürmer) entdecken und danach zurückbringen.
 
-### Wasserspeicher Moos
-Moos und Erde mit Wasser übergießen: Moos nimmt Wasser auf wie ein Schwamm. So versteht man, wie Wald bei Regen Wasser speichert.
-
 ## Unterrichtsideen
-- **Waldtag** mit Revierförster oder Waldpädagogen.
-- **Waldbingo** und Fühlpfad.
-- **Pflanzaktion** im Rahmen einer Aufforstung.
 - **Waldtag mit Revierförster oder Waldpädagogen:** Wald erleben, Fragen stellen.
 - **Waldbingo und Fühlpfad:** Barfuß auf dem Waldboden, Gegenstände suchen.
 - **Pflanzaktion im Rahmen einer Aufforstung:** Mit Forstverwaltung.
@@ -103,8 +89,6 @@ Moos und Erde mit Wasser übergießen: Moos nimmt Wasser auf wie ein Schwamm. So
 - Mischwald: Wald aus Laub- und Nadelbäumen
 - Totholz: abgestorbenes Holz, Lebensraum für Tiere
 - Nationalpark: großes Schutzgebiet
-- Ökosystem: Lebensraum mit allen Lebewesen
-- Totholz: Abgestorbenes Holz im Wald
 - Mykorrhiza: Verbindung zwischen Pilzen und Baumwurzeln
 - Aufforstung: Neue Bäume pflanzen
 

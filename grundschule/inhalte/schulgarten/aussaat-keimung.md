@@ -9,30 +9,24 @@ laender: th
 schlagworte: Samen, Saatgut, Keimung, Keimling, Keimblätter, Aussaat, Saattiefe, Reihensaat, Breitsaat, Vorziehen, Pikieren, Lichtkeimer, Dunkelkeimer, Kresse, Bohne
 ---
 ## Sachinfo
-### Was ein Samen braucht
-Zum **Keimen** brauchen Samen **Wasser**, **Wärme** und **Luft** (Sauerstoff). Licht brauchen die meisten erst, wenn die ersten Blätter da sind. Manche Samen sind **Lichtkeimer** (z. B. Salat, Kresse keimt auch im Hellen) und werden nur angedrückt, **Dunkelkeimer** (z. B. Bohne, Erbse) brauchen Erde darüber.
-
 ### Aufbau eines Samens
 Samenschale, Keimling (Würzelchen, Sprossknospe) und Nährgewebe bzw. dicke **Keimblätter** mit Vorrat. Aus dem Würzelchen wird die Wurzel, die zuerst wächst.
 
-### Richtig säen
-- **Saattiefe**: etwa zwei- bis dreimal so tief, wie der Samen dick ist
-- **Reihensaat**: Rille ziehen, Samen hineinlegen, zudecken, andrücken, mit feiner Brause gießen
-- Reihen beschriften (Stecketikett)
-- Erde feucht halten, bis die Keimlinge da sind
-- Zu dicht stehende Pflanzen später **vereinzeln**
-
-### Vorziehen
-Wärmebedürftige Pflanzen (Tomate, Kürbis, Sonnenblume) werden im Frühjahr drinnen in Töpfen vorgezogen und nach den **Eisheiligen** (Mitte Mai) ins Beet gepflanzt. Zu dicht stehende Sämlinge werden **pikiert** (einzeln umgesetzt).
-
 ### Aussaatzeiten
-Frühling: **Radieschen, Salat, Spinat, Möhren, Erbsen** ab März/April, **Bohnen, Kürbis, Zucchini, Mais** nach den Eisheiligen (Mitte Mai). **Direktsaat** ins Beet oder **Vorziehen** auf der Fensterbank (Tomaten, Paprika, Sonnenblumen). Auf der **Samentüte** stehen Aussaat- und Erntezeit, Tiefe, Abstand.
+Frühling: **Radieschen, Salat, Spinat, Möhren, Erbsen** ab März/April, **Bohnen, Kürbis, Zucchini, Mais** nach den **Eisheiligen** (Mitte Mai). Gesät wird direkt ins Beet (**Direktsaat**) oder es wird **vorgezogen**: Wärmebedürftige Pflanzen (Tomate, Paprika, Kürbis, Sonnenblume) wachsen im Frühjahr drinnen auf der Fensterbank in Töpfen heran und kommen nach den Eisheiligen ins Beet. Auf der **Samentüte** stehen Aussaat- und Erntezeit, Saattiefe und Abstand.
 
 ### Aussaattechnik
-**Saattiefe**: etwa **doppelter Samendurchmesser**; Lichtkeimer (z. B. Möhre, Salat) nur leicht abdecken. **Reihenabstand** beachten. **Andrücken** und **angießen**. **Vereinzeln**: Zu dichte Pflanzen ausdünnen. **Pikieren**: Jungpflanzen in größere Töpfe setzen.
+- **Saattiefe:** etwa zwei- bis dreimal so tief, wie der Samen dick ist; Lichtkeimer nur andrücken oder ganz leicht abdecken
+- **Reihensaat:** Rille ziehen, Samen hineinlegen, zudecken, **andrücken**, mit feiner Brause **angießen**; **Reihenabstand** beachten
+- Reihen beschriften (Stecketikett)
+- Erde feucht halten, bis die Keimlinge da sind
+- **Vereinzeln:** zu dicht stehende Pflanzen ausdünnen
+- **Pikieren:** Sämlinge einzeln in größere Töpfe umsetzen
 
 ### Keimung
-Voraussetzungen: **Wasser, Wärme, Luft** (und bei Lichtkeimern Licht). Ablauf: Quellen → Wurzel bricht durch → **Keimblätter** → erste echte **Laubblätter**. Keimdauer unterscheidet sich (Radieschen 3–5 Tage, Möhren 2–3 Wochen).
+Zum **Keimen** brauchen Samen **Wasser**, **Wärme** und **Luft** (Sauerstoff). Licht brauchen die meisten erst, wenn die ersten Blätter da sind. Manche Samen sind **Lichtkeimer** (z. B. Salat, Kresse) und werden nur angedrückt, **Dunkelkeimer** (z. B. Bohne, Erbse) brauchen Erde darüber.
+
+Ablauf: Der Samen **quillt** → das Würzelchen bricht durch und wächst zuerst → die **Keimblätter** erscheinen → dann die ersten echten **Laubblätter**. Die Keimdauer ist verschieden (Radieschen 3–5 Tage, Möhren 2–3 Wochen).
 
 ### Probleme und Lösungen
 Samen **faulen** (zu nass), **keimen nicht** (zu kalt, zu alt), **Jungpflanzen fallen um** (Keimlingskrankheit), **Schnecken**, **Vögel**. Lösungen: Saatgut-Test, Saatgutkorn nicht zu tief, Schneckenschutz, Vogelnetz.
@@ -64,8 +58,10 @@ Ein Samen braucht **Wasser**, **Wärme** und **Luft**, dann keimt er. Zuerst wä
 ## Versuche
 ### Was braucht der Samen?
 Vier Schalen mit Kresse: (1) feucht und warm, (2) trocken, (3) feucht im Kühlschrank, (4) unter Wasser. Täglich beobachten und notieren. Nur in Schale 1 keimt die Kresse gut.
+
 ### Bohne im Glas
 Löschpapier an die Innenwand eines Glases legen, eine Bohne zwischen Papier und Glas stecken, unten etwas Wasser. So sieht man Wurzel und Spross wachsen. Ein Keimtagebuch führen.
+
 ### Keimprobe
 10 Samen auf feuchtes Küchenpapier legen, zudecken, warm stellen. Nach einigen Tagen auszählen: Keimrate in Prozent.
 
@@ -73,10 +69,8 @@ Löschpapier an die Innenwand eines Glases legen, eine Bohne zwischen Papier und
 Kresse und andere Samen mit und ohne Abdeckung keimen lassen; vergleichen.
 
 ## Unterrichtsideen
-- **Keimtagebuch** mit Zeichnungen und Messungen (Höhe in mm).
-- **Samen sortieren**: Größe, Form, Farbe – Bohne, Kürbis, Sonnenblume, Möhre.
 - **Keimtagebuch mit Zeichnungen und Messungen (Höhe, Datum).**
-- **Samen sortieren:** Größe, Form, Farbe.
+- **Samen sortieren**: Größe, Form, Farbe – Bohne, Kürbis, Sonnenblume, Möhre.
 - **Eierkarton-Gärtnerei.**
 - **Kressebild:** Kressesamen auf Watte in Form.
 - **Aussaatkalender zeichnen.**

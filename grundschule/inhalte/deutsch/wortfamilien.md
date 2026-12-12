@@ -11,28 +11,19 @@ schlagworte: Wortfamilie, Wortstamm, Vorsilbe, Präfix, Nachsilbe, Suffix, Ablei
 Viele Wörter sind aus **Bausteinen** (Morphemen) aufgebaut:
 
 - **Wortstamm:** Kern mit der Grundbedeutung (*fahr*)
-- **Vorsilbe (Präfix):** *ab-, an-, aus-, be-, ver-, vor-, zer- …* (*abfahren, verfahren*)
-- **Nachsilbe (Suffix):** *-ung, -heit, -keit, -lich, -ig, -bar …* (*Erfahrung, fahrbar*)
+- **Vorsilbe (Präfix):** *ab-, an-, aus-, be-, ge-, ver-, vor-, ent-, er-, zer-, un-, ur- …* (*abfahren, verfahren, unfair*)
+- **Nachsilbe (Suffix):** *-ung, -heit, -keit, -lich, -ig, -bar, -los …* (*Erfahrung, Freiheit, freundlich, fahrbar*)
 - **Endung:** grammatische Form (*fahr-en, fahr-st*)
 
-### Wortfamilie
-Alle Wörter mit gleichem Stamm bilden eine Wortfamilie: *fahren, Fahrer, Fahrrad, Abfahrt, Fähre, fährt, Fahrzeug*. Der Stamm wird in der Regel **gleich geschrieben** (Stammprinzip) – eine wichtige Rechtschreibhilfe.
-
-### Wortbildung
-- **Zusammensetzung:** *Haus + Tür = Haustür*
-- **Ableitung:** mit Vor- und Nachsilben (*frei → Freiheit, befreien*)
-- Nachsilben verändern oft die **Wortart**: *-ung, -heit, -keit* machen Nomen (*Freiheit*), *-ig, -lich* Adjektive (*freundlich*).
-
-> Stammvokalwechsel: *fahren – fuhr – Fähre*. Auch das gehört zur Wortfamilie.
-
 ### Wörter hängen zusammen
-Wörter mit demselben **Wortstamm** gehören zu einer **Wortfamilie**: fahren, Fahrer, Fahrrad, Abfahrt, befahren. Der Stamm bleibt gleich (**Stammschreibung**), auch wenn sich der Klang ändert (Bäume – Baum). Das hilft beim **Rechtschreiben** (Ableiten) und beim **Wortschatzaufbau**.
+Alle Wörter mit demselben **Wortstamm** bilden eine **Wortfamilie**: *fahren, Fahrer, Fahrrad, Abfahrt, befahren, Fähre, fährt, Fahrzeug*. Der Stamm wird in der Regel **gleich geschrieben** (Stammprinzip), auch wenn sich der Klang ändert. Wortfamilien helfen beim **Wortschatzaufbau** und beim Rechtschreiben.
 
 ### Wortbildung
-- **Zusammensetzung:** Schul + Hof = Schulhof.
-- **Ableitung mit Vorsilbe (Präfix):** be-, ge-, ver-, ent-, er-, zer-, un-, ur- (verfahren, gefahren, unfair).
-- **Ableitung mit Nachsilbe (Suffix):** -ung, -heit, -keit, -lich, -ig, -bar, -los (Fahrung, Freiheit, freundlich).
-- **Umlaut:** a → ä, o → ö, u → ü (Rad – Räder).
+- **Zusammensetzung:** *Haus + Tür = Haustür, Schul + Hof = Schulhof*
+- **Ableitung** mit Vor- und Nachsilben: *frei → Freiheit, befreien*
+- Nachsilben verändern oft die **Wortart**: *-ung, -heit, -keit* machen Nomen (*Freiheit*), *-ig, -lich* Adjektive (*freundlich*).
+- **Umlaut:** a → ä, o → ö, u → ü (*Rad – Räder*)
+
 Wer Wortbausteine kennt, kann **neue Wörter erschließen** und **Fehler vermeiden**.
 
 ### Nutzen für die Rechtschreibung
@@ -40,6 +31,8 @@ Wer Wortbausteine kennt, kann **neue Wörter erschließen** und **Fehler vermeid
 
 ### Wortfelder
 Wortfeld ≠ Wortfamilie: Ein **Wortfeld** sammelt Wörter mit **ähnlicher Bedeutung** (gehen, laufen, rennen), eine **Wortfamilie** Wörter mit **gleichem Stamm**. Beides erweitert Wortschatz.
+
+> Stammvokalwechsel: *fahren – fuhr – Fähre*. Auch das gehört zur Wortfamilie.
 
 ## Typische Fehler
 - Wörter mit ähnlichem Klang werden fälschlich zur Familie gezählt (*Fahne* gehört nicht zu *fahren*).
@@ -65,12 +58,9 @@ Vorsilben wie **ver-** oder **ab-** und Nachsilben wie **-ung** oder **-lich** b
 - ★★★ Erfinde ein neues zusammengesetztes Wort und erkläre es. => individuell
 
 ## Unterrichtsideen
-- **Wortfamilien-Bäume** an der Wand.
-- **Wortbaukasten** mit Vorsilben-, Stamm- und Nachsilbenkarten.
-- **Erfinderwörter:** lustige neue Zusammensetzungen.
 - **Wortfamilien-Bäume an der Wand:** Stamm als Baumstamm, Wörter als Blätter.
 - **Wortbaukasten mit Vorsilben-, Stamm- und Nachsilbenkarten:** Neue Wörter bauen.
-- **Erfinderwörter:** Neue Wörter erfinden und erklären (Eisgeburtstag).
+- **Erfinderwörter:** lustige neue Zusammensetzungen. Neue Wörter erfinden und erklären (Eisgeburtstag).
 - **Wortfamilien in Texten markieren.**
 - **Wortstammforscher:** Wörter in Bausteine zerlegen.
 - **Wortfamilien-Wörterbuch:** Klasse sammelt Familien.
@@ -91,11 +81,10 @@ Vorsilben wie **ver-** oder **ab-** und Nachsilben wie **-ung** oder **-lich** b
 - **Hinweis:** Wortfamilien sind auch für mehrsprachige Kinder eine Brücke (Ähnlichkeiten zu anderen Sprachen).
 
 ## Wortschatz
-- Wortstamm: Kern eines Wortes
+- Wortstamm: Teil, der in allen Familienwörtern vorkommt
 - Vorsilbe: Baustein vor dem Stamm
 - Nachsilbe: Baustein nach dem Stamm
 - Wortfamilie: Wörter mit gleichem Stamm
-- Wortstamm: Teil, der in allen Familienwörtern vorkommt
 - Präfix: Vorsilbe
 - Suffix: Nachsilbe
 - Stammschreibung: Gleicher Stamm, gleiche Schreibung

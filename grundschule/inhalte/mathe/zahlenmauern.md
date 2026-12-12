@@ -11,28 +11,19 @@ schlagworte: Zahlenmauer, Rechendreieck, Entdeckerpäckchen, schöne Päckchen, 
 ## Sachinfo
 Diese **substanziellen Aufgabenformate** verbinden Üben mit Entdecken. Sie haben eine einfache Regel, lassen aber tiefe Fragen zu.
 
-### Zahlenmauer
-Zwei nebeneinanderliegende Steine ergeben addiert den Stein darüber. Fragen: Was passiert mit dem Deckstein, wenn ein Grundstein um 1 größer wird? (Mittlerer Grundstein wirkt in einer 3er-Mauer doppelt!)
-
-### Rechendreieck
-Innen liegen Plättchen, außen steht die Summe der beiden angrenzenden Felder. Knobelfrage: Aus den Außenzahlen die Innenzahlen finden.
-
-### Entdeckerpäckchen
-Aufgabenserien mit System, z. B. 3 + 7, 4 + 8, 5 + 9 … Kinder rechnen, beschreiben die Veränderung und begründen sie („Beide Summanden werden um 1 größer, also wird das Ergebnis um 2 größer“).
-
-> Das Ziel ist nicht nur das Ausrechnen, sondern das Begründen: „Warum ist das so?“
-
 ### Zahlenmauern
-In einer Zahlenmauer ergeben je zwei benachbarte Steine in der unteren Reihe die Zahl im Stein darüber. Sie üben **Addition und Subtraktion** und führen zu **Gleichungen mit Unbekannten** (propädeutisch). Beim Ergänzen ist Subtraktion nötig – ein natürlicher Anlass für Umkehraufgaben.
+Je zwei benachbarte Steine ergeben addiert die Zahl im Stein darüber. Zahlenmauern üben **Addition und Subtraktion** und führen zu **Gleichungen mit Unbekannten** (propädeutisch). Beim Ergänzen ist Subtraktion nötig – ein natürlicher Anlass für Umkehraufgaben. Forscherfrage: Was passiert mit dem Deckstein, wenn ein Grundstein um 1 größer wird? (Der mittlere Grundstein wirkt in einer 3er-Mauer doppelt!)
 
 ### Rechendreiecke
-Beim Rechendreieck stehen drei Zahlen in den Ecken, die Summen zweier Ecken stehen auf den Seiten. Sie können vorwärts (Ecken → Summen) und rückwärts (Summen → Ecken) gelöst werden. Rückwärts ist anspruchsvoller und lädt zum Probieren und systematischen Denken ein.
+Innen liegen Plättchen oder Zahlen in den drei Feldern, außen steht die Summe der beiden angrenzenden Felder. Rechendreiecke können vorwärts (innen → außen) und rückwärts (aus den Außenzahlen die Innenzahlen finden) gelöst werden. Rückwärts ist anspruchsvoller und lädt zum Probieren und systematischen Denken ein.
 
 ### Entdeckerpäckchen
-**Entdeckerpäckchen** sind Aufgabenreihen mit Muster (23 + 15, 24 + 14, 25 + 13 …). Kinder entdecken Beziehungen („Wenn ein Summand größer wird und der andere kleiner, bleibt die Summe gleich“) und beschreiben sie. Das schult algebraisches Denken.
+Aufgabenserien mit System, z. B. 3 + 7, 4 + 8, 5 + 9 … oder 23 + 15, 24 + 14, 25 + 13 … Kinder rechnen, entdecken Beziehungen, beschreiben die Veränderung und begründen sie („Beide Summanden werden um 1 größer, also wird das Ergebnis um 2 größer“; „Wenn ein Summand größer wird und der andere kleiner, bleibt die Summe gleich“). Das schult algebraisches Denken.
 
 ### Forscherhefte
 In **Forscherheften** halten Kinder ihre Entdeckungen fest: Aufgabe, Beobachtung, Vermutung, Begründung. So entstehen Mathematik als **Denkprozess**, nicht als Rechenübung.
+
+> Das Ziel ist nicht nur das Ausrechnen, sondern das Begründen: „Warum ist das so?“
 
 ## Typische Fehler
 - Beim Rückwärtsrechnen in der Mauer wird addiert statt subtrahiert.
@@ -58,10 +49,7 @@ Rechne die **Entdeckerpäckchen** und schau genau hin: Was verändert sich? Was 
 - ★★★ Rechendreieck: Warum ist die Summe der Außenzahlen immer gerade? => Jede Innenzahl wird zweimal gezählt.
 
 ## Unterrichtsideen
-- **Forscherhefte:** Kinder notieren Entdeckungen zu einer Mauer und begründen sie.
-- **Zielzahl-Wettbewerb:** Wer findet die meisten Mauern mit Deckstein 30?
-- **Rechendreieck-Rätsel** gegenseitig stellen.
-- **Forscherhefte:** Entdeckungen festhalten, einander vorstellen.
+- **Forscherhefte:** Kinder notieren Entdeckungen zu einer Mauer, begründen sie und stellen sie einander vor.
 - **Zielzahl-Wettbewerb:** Wer findet die meisten Mauern mit dem Deckstein 20?
 - **Rechendreieck-Rätsel:** Kinder stellen sich Rätsel mit fehlenden Zahlen.
 - **Mauern mit Material:** Aus Bechern oder Kartons Zahlenmauern bauen.
@@ -85,10 +73,9 @@ Rechne die **Entdeckerpäckchen** und schau genau hin: Was verändert sich? Was 
 
 ## Wortschatz
 - Zahlenmauer: Mauer aus Zahlensteinen
-- Deckstein: oberster Stein
+- Deckstein: Stein ganz oben
 - Entdeckerpäckchen: Aufgabenfolge mit Muster
 - Basisstein: Stein in der untersten Reihe
-- Deckstein: Stein ganz oben
 - Rechendreieck: Dreieck mit Zahlen in Ecken und Seiten
 - Vermutung: Annahme, die geprüft wird
 

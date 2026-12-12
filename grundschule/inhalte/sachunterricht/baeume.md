@@ -14,34 +14,34 @@ Ein **Baum** hat einen **Stamm**, der sich oben zur **Krone** verzweigt. Ein **S
 - **Laubbäume** haben breite Blätter, die sie meist im Herbst abwerfen: Eiche, Buche, Ahorn, Linde, Birke, Rosskastanie.
 - **Nadelbäume** haben schmale Nadeln und sind meist **immergrün**: Fichte, Kiefer, Tanne. Ausnahme: Die **Lärche** wirft im Herbst ihre Nadeln ab.
 
-### Erkennungsmerkmale
-- **Blattform:** Eiche (gebuchtet), Ahorn (handförmig gelappt), Kastanie (gefingert), Buche (eiförmig, gewellter Rand)
-- **Früchte:** Eichel, Buchecker, Ahorn-„Nasen“, Kastanie, Zapfen
-- **Rinde:** Birke weiß, Buche glatt und grau, Eiche rissig
-
 ### Bäume im Jahreslauf
 Frühling: Knospen und Blüten; Sommer: Laub und Früchte; Herbst: Laubfärbung und Laubfall – der Baum schützt sich so vor Wasserverlust im Winter; Winter: Knospen für das nächste Jahr sind schon da.
 
-> Merkhilfe Fichte/Tanne: „Die Fichte sticht, die Tanne nicht.“ Fichtenzapfen hängen, Tannenzapfen stehen.
-
 ### Bäume bestimmen
-Zur Bestimmung nutzt man **Blätter, Früchte, Rinde, Knospen und Wuchsform**. Ein **Bestimmungsschlüssel** führt über Ja-Nein-Fragen zum Ergebnis: Hat der Baum Blätter oder Nadeln? Sind die Blätter gelappt, gefingert, gefiedert oder ganzrandig? Ein Bestimmungsschlüssel schult genaues Beobachten und logisches Denken.
+Zur Bestimmung nutzt man **Blätter, Früchte, Rinde, Knospen und Wuchsform**:
+- **Blattform:** Eiche (gebuchtet), Ahorn (handförmig gelappt), Kastanie (gefingert), Buche (eiförmig, gewellter Rand), Eberesche (gefiedert)
+- **Früchte:** Eichel, Buchecker, Ahorn-„Nasen“, Kastanie, Zapfen
+- **Rinde:** Birke weiß, Buche glatt und grau, Eiche rissig
+
+Ein **Bestimmungsschlüssel** führt über Ja-Nein-Fragen zum Ergebnis: Hat der Baum Blätter oder Nadeln? Sind die Blätter gelappt, gefingert, gefiedert oder ganzrandig? Das schult genaues Beobachten und logisches Denken.
 
 ### Heimische Bäume im Porträt
-- **Stieleiche:** gelappte Blätter, Eicheln; über 500 Jahre alt; wichtig für über 500 Tierarten.
+- **Stieleiche:** gebuchtete Blätter, Eicheln, rissige Rinde; über 500 Jahre alt; wichtig für über 500 Tierarten.
 - **Rotbuche:** glatte graue Rinde, ganzrandige Blätter, Bucheckern (essbar nur in kleinen Mengen, roh leicht giftig).
 - **Bergahorn:** handförmige Blätter, Flügelfrüchte („Nasen“).
 - **Linde:** herzförmige Blätter, duftende Blüten, beliebt bei Bienen.
 - **Birke:** weiße Rinde, kleine Dreiecksblätter.
 - **Rosskastanie:** gefingerte Blätter, Kastanien (nicht essen).
-- **Fichte und Kiefer:** Nadelbäume, Zapfen; Kiefer mit Nadelpaaren.
 - **Eberesche (Vogelbeere):** gefiederte Blätter, rote Beeren für Vögel.
+- **Fichte und Kiefer:** Nadelbäume mit Zapfen; die Kiefer hat Nadelpaare.
 
 ### Wuchs und Leben
 Ein Baum wächst **jährlich** in Länge und Dicke. Im Frühjahr bildet er **hellere Holzringe**, im Sommer dunklere: Ein **Jahresring** zeigt ein Jahr. Bäume geben durch **Fotosynthese** **Sauerstoff** ab, binden **Kohlenstoffdioxid**, spenden Schatten und sind Lebensraum.
 
 ### Bäume im Klimawandel
 Trockenjahre, Hitze und Schädlinge (Borkenkäfer) setzen Fichten und Buchen zu. **Mischwälder** gelten als robuster als reine Fichtenwälder.
+
+> Merkhilfe Fichte/Tanne: „Die Fichte sticht, die Tanne nicht.“ Fichtenzapfen hängen, Tannenzapfen stehen.
 
 ## Typische Fehler
 - Alle Nadelbäume werden „Tannenbaum“ genannt.
@@ -69,18 +69,13 @@ Die **Eiche** hat Eicheln, die **Buche** Bucheckern und der **Ahorn** Flügelfr�
 ### Rindenabdruck
 Papier an den Stamm halten und mit Wachsmalkreide darüberreiben. Vergleiche die Muster verschiedener Bäume.
 
-### Blätter pressen
-Blätter zwischen Zeitungspapier in dicke Bücher legen. Nach 1–2 Wochen sind sie trocken und können aufgeklebt werden.
-### Blattabdruck und Blattpresse
-Blätter mit Wachsmalkreide durchrubbeln (Papier darüber) oder in Zeitungspapier pressen. Verschiedene Blätter vergleichen und ordnen.
+### Blätter pressen und durchrubbeln
+Blätter zwischen Zeitungspapier in dicke Bücher legen. Nach 1–2 Wochen sind sie trocken und können aufgeklebt werden. Oder Papier über ein Blatt legen und mit Wachsmalkreide durchrubbeln. Verschiedene Blätter vergleichen und ordnen.
 
 ### Wasserverdunstung am Baum
 Eine Plastiktüte über einen belaubten Zweig stülpen und zubinden (am Baum oder abgeschnittener Zweig im Wasserglas). Nach einigen Stunden sind Tröpfchen zu sehen: Blätter geben Wasser ab.
 
 ## Unterrichtsideen
-- **Baumpatenschaft** für einen Baum auf dem Schulgelände.
-- **Waldtag** mit Förster oder Försterin.
-- **Bestimmungsschlüssel** zum Ausklappen.
 - **Baumpatenschaft für einen Baum auf dem Schulgelände:** Einen Baum übers Jahr beobachten, messen, zeichnen, fotografieren.
 - **Waldtag mit Förster oder Försterin:** Erkundung im Wald.
 - **Bestimmungsschlüssel zum Ausklappen:** Mit Blättern selbst gestalten.

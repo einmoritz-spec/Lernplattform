@@ -20,20 +20,15 @@ schlagworte: Kräuter, Schnittlauch, Petersilie, Minze, Pfefferminze, Melisse, T
 | Thymian, Salbei | Würzen, Tee bei Halsweh |
 | Dill | Gurkensalat |
 | Basilikum | Tomaten, Pesto (braucht Wärme) |
+| Oregano, Rosmarin | Würzen |
 
-Mittelmeerkräuter (Thymian, Salbei, Rosmarin) mögen Sonne und trockenen Boden, Minze und Petersilie eher feuchten Boden. Eine **Kräuterspirale** bietet beides auf kleiner Fläche. Minze wuchert – am besten im Topf oder mit Wurzelsperre pflanzen.
-
-### Wildpflanzen
-Viele „Unkräuter“ sind essbar und wichtig für Insekten: **Löwenzahn**, **Gänseblümchen**, **Brennnessel** (Futter für Raupen von Tagpfauenauge und Kleinem Fuchs), **Giersch**. Wildkräuter nur sammeln, wenn man sie **sicher** kennt – es gibt giftige Doppelgänger. Keine Pflanzen am Straßenrand oder wo Hunde laufen.
-
-### Kräuter im Schulgarten
-**Küchenkräuter:** Schnittlauch, Petersilie, Dill, Basilikum, Minze, Thymian, Oregano, Salbei, Rosmarin, Melisse. **Mehrjährig**: Schnittlauch, Thymian, Salbei, Minze. **Einjährig**: Basilikum, Dill. Minze **wuchert**: im Topf halten. **Ätherische Öle** machen Duft und Geschmack.
+**Mehrjährig**: Schnittlauch, Thymian, Salbei, Minze. **Einjährig**: Basilikum, Dill. Mittelmeerkräuter (Thymian, Salbei, Rosmarin) mögen Sonne und trockenen Boden, Minze und Petersilie eher feuchten Boden. Eine **Kräuterspirale** bietet beides auf kleiner Fläche. Minze wuchert – am besten im Topf oder mit Wurzelsperre pflanzen.
 
 ### Verwendung
 Kräuterquark, Kräutersalz, Tee (Minze, Melisse, Kamille), Kräuteröl, Kräuterbutter, **Duftsäckchen**. Trocknen: kühl, luftig, im Schatten.
 
 ### Wildpflanzen
-**Brennnessel, Löwenzahn, Gänseblümchen, Giersch, Spitzwegerich, Knoblauchsrauke, Sauerampfer, Bärlauch**. Viele sind **essbar**, aber Verwechslung möglich (Bärlauch und Maiglöckchen/Herbstzeitlose!). **Nur essen, was ein Erwachsener sicher bestimmt hat.**
+Viele „Unkräuter“ sind essbar und wichtig für Insekten: **Löwenzahn**, **Gänseblümchen**, **Brennnessel** (Futter für Raupen von Tagpfauenauge und Kleinem Fuchs), **Giersch**, Spitzwegerich, Knoblauchsrauke, Sauerampfer, Bärlauch. Aber: Es gibt giftige Doppelgänger (Bärlauch und Maiglöckchen/Herbstzeitlose!). **Nur essen, was ein Erwachsener sicher bestimmt hat.** Keine Pflanzen vom Straßenrand oder wo Hunde laufen.
 
 ### Wildpflanzen und Tiere
 Brennnessel ist Nahrung für Raupen (Tagpfauenauge, Kleiner Fuchs). **Wildkräuter** bieten Nektar und Samen. Eine **wilde Ecke** im Garten fördert Artenvielfalt.
@@ -71,9 +66,6 @@ Kräuter bündeln und kopfüber an einem luftigen, schattigen Ort aufhängen. Na
 - **Kräuterquark** zubereiten.
 - **Kräuterspirale bauen** mit Natursteinen.
 - **Wildkräuter-Steckbriefe** mit Foto und Nutzen.
-- **Kräuterquark zubereiten.**
-- **Kräuterspirale bauen mit Natursteinen.**
-- **Wildkräuter-Steckbriefe mit Foto und Nutzen.**
 - **Kräutertee-Verkostung.**
 - **Duftkissen füllen und verschenken.**
 - **Kräuter-Rallye mit Duftproben.**
@@ -97,8 +89,5 @@ Kräuter bündeln und kopfüber an einem luftigen, schattigen Ort aufhängen. Na
 - ätherisches Öl: Duftstoff in Pflanzen
 - Kräuterspirale: schneckenförmiges Kräuterbeet aus Steinen
 - Wildkraut: Pflanze, die von selbst wächst
-- ätherisches Öl: Duftstoff der Pflanze
-- Kräuterspirale: Spiralförmiges Kräuterbeet
-- Wildkraut: Wild wachsende Pflanze
 - essbar: Zum Essen geeignet
 

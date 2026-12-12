@@ -9,37 +9,32 @@ laender: th
 schlagworte: Gartengeräte, Spaten, Grabegabel, Harke, Rechen, Hacke, Pflanzkelle, Gießkanne, Schubkarre, Gartenschere, Sicherheit, Handschuhe, Giftpflanzen, Unfall
 ---
 ## Sachinfo
-### Wichtige Geräte
+### Wichtige Geräte im Überblick
 | Gerät | Verwendung |
 |---|---|
 | Spaten | Boden umgraben, Löcher stechen |
 | Grabegabel | Boden lockern, Kartoffeln ernten |
-| Harke (Rechen) | Boden glätten, Laub zusammenrechen |
-| Hacke | Boden lockern, Unkraut entfernen |
-| Pflanzkelle (Schaufel) | kleine Pflanzlöcher graben |
+| Harke (Rechen) | Boden glätten, Steine entfernen, Laub zusammenrechen |
+| Hacke, Krail | Boden lockern, Unkraut entfernen |
+| Pflanzkelle (Handschaufel) | kleine Pflanzlöcher graben |
+| Pflanzholz | Löcher für Setzlinge stechen |
 | Gießkanne | gießen (mit Brause für Saaten) |
 | Schubkarre | Erde, Kompost, Laub transportieren |
 | Gartenschere | Zweige, Kräuter, Blumen schneiden |
 
+Dazu: **Handschuhe**, **Saatrille**, **Maßband**.
+
 ### Sicherheitsregeln
-- Geräte **nie** mit den Zinken oder der Schneide nach oben ablegen.
-- Geräte senkrecht mit dem Stiel nach unten tragen, nicht laufen.
-- Abstand halten beim Graben und Hacken.
-- Handschuhe tragen bei Dornen und Brennnesseln.
+- Geräte senkrecht mit Stiel bzw. Spitze nach unten **tragen**, nicht laufen, nicht herumschwingen, nicht werfen.
+- Geräte **nie** mit den Zinken oder der Schneide nach oben ablegen (Rechen mit Zinken nach unten – sonst Verletzung!).
+- **Abstand halten** beim Graben und Hacken.
+- Scharfe Geräte nur nach **Einweisung** benutzen.
+- Feste Schuhe; Handschuhe bei Dornen und Brennnesseln.
 - **Giftige Pflanzen** nicht essen (z. B. Eibe, Goldregen, Maiglöckchen, Herbstzeitlose). Nur essen, was die Lehrkraft freigibt.
-- Hände nach der Gartenarbeit waschen.
-
-### Pflege
-Geräte nach der Arbeit säubern, trocknen und an ihren Platz zurückbringen.
-
-### Wichtige Geräte im Überblick
-**Spaten** (graben), **Grabegabel** (lockern), **Rechen** (glätten, Steine entfernen), **Hacke/Krail** (Boden lockern, Unkraut), **Handschaufel** (pflanzen), **Gießkanne** (mit Brause), **Schubkarre**, **Gartenschere**, **Handschuhe**, **Pflanzholz**, **Saatrille**, **Maßband**.
-
-### Sicherheitsregeln
-Geräte **tragen** (Spitze nach unten), **nicht herumschwingen**, **Abstand halten**, nicht werfen, **nach der Arbeit** wegräumen, **Rechen mit Zinken nach unten** ablegen (sonst Verletzung!), scharfe Geräte nur nach **Einweisung**. Feste Schuhe, Handschuhe.
+- Nach der Arbeit Geräte wegräumen und Hände waschen.
 
 ### Pflege der Geräte
-Nach Gebrauch **Erde abbürsten**, **trocken lagern**, **Stiele** ölen (Leinöl), Metallteile leicht einfetten. **Ordnung** durch Gerätewand mit Umrissen. Verbogenes oder defektes Gerät melden.
+Nach Gebrauch **Erde abbürsten**, trocknen und **trocken lagern**, **Stiele** ölen (Leinöl), Metallteile leicht einfetten. Jedes Gerät kommt zurück an seinen Platz – **Ordnung** schafft eine Gerätewand mit Umrissen. Verbogenes oder defektes Gerät melden.
 
 ### Das richtige Gerät
 Kinder lernen, **Aufgabe und Gerät** zuzuordnen: Wer Kartoffeln erntet, nimmt die Grabegabel (Spaten würde sie durchstechen). Kindgerechte Geräte (kürzere Stiele) erleichtern die Arbeit.
@@ -68,10 +63,8 @@ Mit dem **Spaten** graben wir um. Mit der **Harke** machen wir die Erde glatt. W
 - ★★★ Warum sollen Geräte nach der Arbeit gesäubert werden? => damit sie nicht rosten, lange halten und keine Krankheiten übertragen
 
 ## Unterrichtsideen
-- **Geräte-Führerschein**: Geräte benennen, richtig tragen, ablegen, säubern.
+- **Geräte-Führerschein**: Geräte benennen, richtig tragen, ablegen, säubern. Sicherheitsregeln lernen, Prüfung abnehmen.
 - **Gerätewand** mit Umrissen malen, damit jedes Gerät seinen Platz hat.
-- **Geräte-Führerschein:** Sicherheitsregeln lernen, Prüfung abnehmen.
-- **Gerätewand mit Umrissen malen, damit jedes Gerät seinen Platz hat.**
 - **Geräte-Steckbriefe:** Name, Aufgabe, Pflege.
 - **Gartenwerkstatt:** Stiele ölen, Geräte reinigen.
 - **Alte und neue Geräte vergleichen (Museum, Großeltern).**

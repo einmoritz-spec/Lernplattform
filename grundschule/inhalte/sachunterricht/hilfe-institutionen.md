@@ -10,27 +10,18 @@ schlagworte: Feuerwehr, Polizei, Rettungsdienst, Notruf, 112, 110, Hilfsorganisa
 ## Sachinfo
 In jeder Gemeinde gibt es Einrichtungen, die für alle da sind und helfen.
 
-### Helfer im Notfall
+### Wer hilft wem?
 - **Feuerwehr (112):** löscht Brände, rettet Menschen und Tiere, hilft bei Unfällen und Unwettern. Viele Feuerwehrleute sind **ehrenamtlich** in der **freiwilligen Feuerwehr**; es gibt **Kinder- und Jugendfeuerwehren**.
 - **Rettungsdienst (112):** versorgt Verletzte und Kranke.
 - **Polizei (110):** sorgt für Sicherheit, regelt den Verkehr, hilft bei Gefahr.
+- **Ärztinnen und Ärzte, Apotheken**
 - **Hilfsorganisationen:** Deutsches Rotes Kreuz, Johanniter, Malteser, Arbeiter-Samariter-Bund, DLRG (Wasserrettung), Technisches Hilfswerk (THW).
 
 ### Öffentliche Einrichtungen
-Rathaus/Bürgeramt (Ausweise, Anmeldungen), **Bücherei**, Kinder- und Jugendzentrum, Museum, Schwimmbad, Spielplatz. Sie werden aus **Steuern** bezahlt.
+**Rathaus/Gemeindeverwaltung**, **Bürgeramt** (Ausweise, Anmeldungen), **Schule**, **Kita**, **Bücherei**, Kinder- und Jugendzentrum, Museum, **Schwimmbad**, Spielplatz, **Müllabfuhr**, **Stadtwerke**, **Jugendamt**, **Gesundheitsamt**, **Post**. Öffentliche Einrichtungen werden aus **Steuern** bezahlt.
 
 ### Zusammenwirken
-Bei einem großen Unfall arbeiten Feuerwehr, Rettungsdienst und Polizei zusammen.
 
-> Viele Feuerwachen und Polizeistationen bieten Besuche für Schulklassen an.
-
-### Wer hilft wem?
-**Feuerwehr** (112), **Rettungsdienst** (112), **Polizei** (110), **Ärztinnen**, **Apotheken**, **Technisches Hilfswerk (THW)**, **DLRG, Rotes Kreuz, Malteser, Johanniter, Arbeiter-Samariter-Bund**. Oft helfen **Ehrenamtliche** (Freiwillige Feuerwehr).
-
-### Öffentliche Einrichtungen
-**Rathaus/Gemeindeverwaltung**, **Bürgeramt**, **Schule**, **Bibliothek**, **Schwimmbad**, **Müllabfuhr**, **Stadtwerke**, **Jugendamt**, **Gesundheitsamt**, **Post**, **Kita**. Sie werden aus **Steuern** finanziert.
-
-### Zusammenwirken
 Bei Unfällen arbeiten Feuerwehr, Polizei und Rettungsdienst zusammen. Auch bei **Hochwasser** oder **Katastrophen** hilft das THW. Nachbarschaftshilfe, Vereine, Kirchen und Initiativen unterstützen Menschen.
 
 ### Hilfe für Kinder
@@ -38,6 +29,8 @@ Bei Unfällen arbeiten Feuerwehr, Polizei und Rettungsdienst zusammen. Auch bei 
 
 ### Verantwortung der Bürger
 Alle können beitragen: **Ehrenamt**, **Spenden**, Rücksicht, Müll vermeiden, Hilfe holen. Aufrufe zu Hilfsaktionen.
+
+> Viele Feuerwachen und Polizeistationen bieten Besuche für Schulklassen an.
 
 ## Typische Fehler
 - Notrufnummern werden verwechselt.
@@ -65,9 +58,6 @@ Viele Feuerwehrleute arbeiten **freiwillig** – neben ihrem Beruf!
 - **Besuch der Feuerwache** oder Polizeistation.
 - **Rettungswagen** auf dem Schulhof besichtigen.
 - **Bücherei-Führerschein.**
-- **Besuch der Feuerwache oder Polizeistation.**
-- **Rettungswagen auf dem Schulhof besichtigen.**
-- **Bücherei-Führerschein.**
 - **Rathaus besuchen.**
 - **Helfer-Interview.**
 - **Notruf-Übung.**
@@ -91,7 +81,6 @@ Viele Feuerwehrleute arbeiten **freiwillig** – neben ihrem Beruf!
 - Feuerwehr: löscht Brände und rettet
 - Polizei: sorgt für Sicherheit
 - öffentliche Einrichtung: Ort, der für alle da ist
-- Ehrenamt: freiwillige Arbeit
 - Ehrenamt: Freiwillige, unbezahlte Arbeit
 - Steuern: Geld für öffentliche Aufgaben
 - Verwaltung: Behörde

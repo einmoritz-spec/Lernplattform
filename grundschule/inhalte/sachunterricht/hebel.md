@@ -8,30 +8,25 @@ bild: sachunterricht/hebel.svg
 schlagworte: Hebel, Wippe, Drehpunkt, Hebelarm, Kraft, Last, Schere, Zange, Schubkarre, Flaschenöffner, Rolle, Flaschenzug, schiefe Ebene, Zahnrad, Kraftübertragung
 ---
 ## Sachinfo
-Ein **Hebel** ist eine Stange, die sich um einen **Drehpunkt** dreht. Je **länger der Hebelarm** auf der Seite der Kraft, desto **weniger Kraft** braucht man, um eine Last zu heben. Dafür muss man einen längeren Weg zurücklegen.
-
-### Beispiele
-- **Wippe:** Ein leichtes Kind weit außen kann ein schweres Kind nahe der Mitte heben.
-- **Schere, Zange, Nussknacker, Flaschenöffner, Schubkarre, Brechstange**
-
-### Weitere einfache Maschinen
-- **Rolle und Flaschenzug:** Lasten nach oben ziehen
-- **Schiefe Ebene (Rampe):** längerer Weg, weniger Kraft
-- **Zahnräder:** übertragen Drehbewegungen (Fahrrad)
-
-> „Gebt mir einen festen Punkt, und ich hebe die Welt aus den Angeln.“ – Archimedes, der das Hebelgesetz beschrieb.
-
 ### Hebel und Drehpunkt
 Ein **Hebel** ist eine starre Stange, die sich um einen **Drehpunkt** dreht. Mit einem Hebel kann man **Kraft sparen**: Je **länger der Hebelarm** (Abstand zum Drehpunkt) auf der Kraftseite, desto weniger Kraft braucht man. Dafür muss man einen **weiteren Weg** zurücklegen. Das **Hebelgesetz**: Kraft × Kraftarm = Last × Lastarm.
 
 ### Zweiseitiger und einseitiger Hebel
-**Zweiseitig**: Wippe, Schere, Zange (Drehpunkt in der Mitte). **Einseitig**: Schubkarre, Nussknacker, Flaschenöffner (Drehpunkt am Ende).
+- **Zweiseitiger Hebel** (Drehpunkt zwischen Kraft und Last): Wippe, Schere, Zange. An der Wippe kann ein leichtes Kind weit außen ein schweres Kind nahe der Mitte heben.
+- **Einseitiger Hebel** (Drehpunkt am Ende): Schubkarre, Nussknacker, Flaschenöffner.
 
 ### Weitere einfache Maschinen
-**Schiefe Ebene**, **Rolle/Flaschenzug**, **Rad und Achse**, **Keil**, **Schraube**. Alle erleichtern Arbeit (aber nicht die Gesamtenergie).
+- **Rolle und Flaschenzug:** Lasten nach oben ziehen
+- **Schiefe Ebene (Rampe):** längerer Weg, weniger Kraft
+- **Rad und Achse**, **Zahnräder:** übertragen Drehbewegungen (Fahrrad)
+- **Keil** und **Schraube**
+
+Alle erleichtern die Arbeit, sparen aber keine Energie.
 
 ### Hebel im Alltag
 Brecheisen, Brechstange, Wippe, Tür (Türklinke), Zange, Schere, Hammer-Klauenseite, Angel, Besen. Körper: **Unterarm** als Hebel.
+
+> „Gebt mir einen festen Punkt, und ich hebe die Welt aus den Angeln.“ – Archimedes, der das Hebelgesetz beschrieb.
 
 ## Typische Fehler
 - Der Drehpunkt wird nicht erkannt.
@@ -56,21 +51,17 @@ Dinge wie **Schere** und **Zange** sind Hebel. Sie machen deine Kraft größer.
 
 ## Versuche
 ### Lineal-Wippe
-Lineal auf einen Bleistift legen, Münzen auf beide Seiten. Wo müssen sie liegen, damit es im Gleichgewicht ist?
+Lineal auf einen Bleistift legen (Balkenwaage), Münzen auf beide Seiten. Wo müssen sie liegen, damit es im Gleichgewicht ist? Münzen verschieben und den Abstand zum Drehpunkt messen.
 
 ### Nüsse knacken
 Mit der Hand, dann mit dem Nussknacker: Wo braucht man weniger Kraft?
-### Balkenwaage
-Lineal auf Stift, Münzen auf beiden Seiten: Gleichgewicht herstellen; Münzen verschieben und Abstand messen.
 
 ### Hebelversuch
 Stift als Drehpunkt, Lineal als Hebel; ein Buch mit dem Finger anheben, den Drehpunkt näher oder weiter zur Last stellen, Kraft spüren.
 
 ## Unterrichtsideen
 - **Werkzeugkiste** untersuchen.
-- **Spielplatzbesuch:** Wippe, Rutsche (schiefe Ebene).
-- **Werkzeugkiste untersuchen.**
-- **Spielplatzbesuch:** Wippe, Schaukel, Karussell.
+- **Spielplatzbesuch:** Wippe, Rutsche (schiefe Ebene). Wippe, Schaukel, Karussell.
 - **Wippe selbst bauen.**
 - **Hebel-Detektive:** Zu Hause Hebel finden.
 - **Katapult bauen (sicher).**
@@ -93,11 +84,9 @@ Stift als Drehpunkt, Lineal als Hebel; ein Buch mit dem Finger anheben, den Dreh
 
 ## Wortschatz
 - Hebel: Stange mit Drehpunkt
-- Drehpunkt: Punkt, um den sich der Hebel dreht
-- Last: was gehoben werden soll
 - Drehpunkt: Stelle, um die sich der Hebel dreht
+- Last: was gehoben werden soll
 - Hebelarm: Abstand vom Drehpunkt
-- Last: Das, was bewegt wird
 - Flaschenzug: Rollen mit Seil
 
 ## Bücher und Medien

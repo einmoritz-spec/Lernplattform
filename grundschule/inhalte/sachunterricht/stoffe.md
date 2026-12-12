@@ -8,7 +8,8 @@ bild: sachunterricht/stoffe.svg
 schlagworte: Material, Stoff, Holz, Metall, Glas, Kunststoff, Papier, Wolle, formbar, elastisch, fest, löslich, durchsichtig, wasserdicht, abbaubar, Eigenschaften, Zucker lösen
 ---
 ## Sachinfo
-Alle Gegenstände bestehen aus **Materialien** (Stoffen). Jedes Material hat bestimmte **Eigenschaften**, die es für einen Zweck geeignet machen:
+### Stoffe und Eigenschaften
+Alle Gegenstände bestehen aus **Materialien** (Stoffen) wie Holz, Metall, Glas, Kunststoff, Papier, Stein, Textil, Gummi. Man unterscheidet sie nach **Eigenschaften**: hart/weich, biegsam/starr, durchsichtig/undurchsichtig, wasserdurchlässig/wasserdicht, schwimmt/sinkt, leitet Wärme oder Strom, magnetisch. Die Eigenschaften machen ein Material für einen Zweck geeignet:
 
 - **Holz:** fest, leicht, schwimmt, brennt, nachwachsend
 - **Metall:** hart, leitet Wärme und Strom, manche rosten
@@ -20,14 +21,6 @@ Alle Gegenstände bestehen aus **Materialien** (Stoffen). Jedes Material hat bes
 ### Eigenschaften testen
 Formbarkeit (Knete), **Elastizität** (Gummiband springt zurück), **Festigkeit** (Bruchtest), **Löslichkeit** (Zucker und Salz lösen sich in Wasser, Sand nicht), **Abbaubarkeit** (vergraben und nach Wochen nachsehen).
 
-### Material bewusst wählen
-Warum sind Fenster aus Glas, Töpfe aus Metall, Regenjacken aus Kunststoff? Was ist nachhaltig? Sachsen-Anhalt nennt auch Gesundheits- und Nachhaltigkeitsaspekte.
-
-> „Stoff“ meint in der Naturwissenschaft jedes Material, nicht nur Stoff zum Nähen.
-
-### Stoffe und Eigenschaften
-Gegenstände bestehen aus **Materialien** wie Holz, Metall, Glas, Kunststoff, Papier, Stein, Textil, Gummi. Man unterscheidet sie nach **Eigenschaften**: hart/weich, biegsam/starr, durchsichtig/undurchsichtig, wasserdurchlässig/wasserdicht, schwimmt/sinkt, leitet Wärme oder Strom, magnetisch.
-
 ### Natürliche und künstliche Stoffe
 **Natürlich:** Holz, Wolle, Baumwolle, Leder, Stein, Ton. **Künstlich hergestellt:** Kunststoff, Glas, Beton, Papier (aus Holz), Metalllegierungen. Kunststoffe werden aus **Erdöl** hergestellt; sie sind langlebig, aber belasten die Umwelt (Mikroplastik).
 
@@ -38,7 +31,9 @@ Beim **Lösen** verschwinden Zucker oder Salz im Wasser (sie sind noch da: Verdu
 Sieben, Filtern, Sortieren mit Magnet, Verdunsten und Absetzenlassen trennen Gemische (Sand-Salz-Wasser, Kies-Sand, Eisen-Sand).
 
 ### Material bewusst wählen
-Passende Materialien für Zweck: Regenjacke wasserdicht, Topf hitzebeständig. Wichtig für **Nachhaltigkeit**: Müll vermeiden, wiederverwenden, recyceln.
+Warum sind Fenster aus Glas, Töpfe aus Metall (hitzebeständig), Regenjacken aus Kunststoff (wasserdicht)? Materialien werden passend zum Zweck gewählt. Was ist nachhaltig? Müll vermeiden, wiederverwenden, recyceln. Sachsen-Anhalt nennt auch Gesundheits- und Nachhaltigkeitsaspekte.
+
+> „Stoff“ meint in der Naturwissenschaft jedes Material, nicht nur Stoff zum Nähen.
 
 ## Typische Fehler
 - Lösen wird mit Schmelzen verwechselt (Zucker „schmilzt“ im Tee – er löst sich).
@@ -63,21 +58,17 @@ Dinge sind aus verschiedenen **Materialien**: Holz, Metall, Glas, Kunststoff, Pa
 
 ## Versuche
 ### Lösen oder nicht?
-Je ein Glas Wasser, dazu Zucker, Salz, Sand, Mehl, Öl. Umrühren, beobachten, notieren.
+Zucker, Salz, Sand, Mehl, Öl, Kakao in Wasser rühren, beobachten, vermuten und protokollieren.
 
 ### Salz zurückgewinnen
 Salzwasser in eine flache Schale geben und auf die Heizung stellen. Nach einigen Tagen bleiben Salzkristalle zurück.
-### Löslich oder nicht?
-Zucker, Salz, Sand, Mehl, Öl, Kakao in Wasser rühren, beobachten, vermuten und protokollieren.
 
 ### Gemisch trennen
 Sand und Salz mischen, in Wasser lösen, filtern (Sand bleibt im Filter), Wasser verdunsten (Salz bleibt zurück).
 
 ## Unterrichtsideen
 - **Materialkiste** mit Proben zum Fühlen und Testen.
-- **Forscherprotokoll:** Vermutung – Versuch – Ergebnis.
-- **Materialkiste mit Proben zum Fühlen und Testen.**
-- **Forscherprotokoll:** Eigenschaften testen und in Tabelle eintragen.
+- **Forscherprotokoll:** Vermutung – Versuch – Ergebnis. Eigenschaften testen und in Tabelle eintragen.
 - **Gegenstände-Detektive:** Aus welchem Material besteht das Klassenzimmer?
 - **Papier schöpfen:** Altpapier recyceln.
 - **Töpfern:** Ton formen und trocknen.

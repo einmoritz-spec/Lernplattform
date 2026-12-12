@@ -10,20 +10,17 @@ schlagworte: Würfel, Quader, Kugel, Zylinder, Kegel, Pyramide, Ecken, Kanten, F
 ## Sachinfo
 Körper sind **dreidimensional**: Sie haben Länge, Breite und Höhe. Kinder sortieren Körper zuerst nach Alltagsmerkmalen (rollt / rollt nicht, hat Ecken / keine Ecken) und lernen dann Fachbegriffe.
 
-### Ecken, Kanten, Flächen
+### Körper und Flächen
+Körper unterscheiden sich in **Flächen, Kanten und Ecken**:
 - **Würfel:** 8 Ecken, 12 Kanten, 6 gleiche quadratische Flächen
 - **Quader:** 8 Ecken, 12 Kanten, 6 rechteckige Flächen (je 2 gegenüberliegende gleich)
 - **Kugel:** keine Ecken, keine Kanten, eine gekrümmte Fläche
 - **Zylinder:** 2 Kreisflächen, 1 gekrümmte Fläche, 2 Kanten
 - **Kegel:** 1 Kreisfläche, 1 gekrümmte Fläche, 1 Kante, 1 Spitze
 - **Pyramide** (quadratisch): 5 Ecken, 8 Kanten, 5 Flächen
+- **Prisma:** zwei gleiche Grundflächen, die durch Rechtecke verbunden sind
 
-Der Würfel ist ein **besonderer Quader**. Mit Kanten- und Flächenmodellen (Knete und Zahnstocher, Klickbausteine) werden Körper selbst gebaut.
-
-> Merkhilfe: Eine Kante entsteht, wo zwei Flächen zusammenstoßen; eine Ecke, wo mehrere Kanten zusammentreffen.
-
-### Körper und Flächen
-Körper sind dreidimensional (Würfel, Quader, Kugel, Zylinder, Kegel, Pyramide, Prisma). Sie unterscheiden sich in **Flächen, Kanten und Ecken**: Würfel und Quader haben 6 Flächen, 12 Kanten, 8 Ecken. Kugel, Zylinder und Kegel haben **gekrümmte** Flächen und rollen.
+Der Würfel ist ein **besonderer Quader**. Kugel, Zylinder und Kegel haben **gekrümmte** Flächen und rollen. Mit Kanten- und Flächenmodellen (Knete und Zahnstocher, Klickbausteine) werden Körper selbst gebaut.
 
 ### Merkmale beschreiben
 Kinder lernen, Körper nach Eigenschaften zu ordnen: Rollt er? Kann man ihn stapeln? Hat er Spitzen? Welche Flächen hat er? So entstehen **Begriffe** und Beschreibungsfähigkeit.
@@ -33,6 +30,8 @@ Verpackungen (Quader, Zylinder), Bälle (Kugel), Dächer (Prisma), Eistüten (Ke
 
 ### Wege zum Körperverständnis
 Bauen, abtasten, mit Knete und Stäbchen Kantenmodelle erstellen, Abdrücke von Flächen machen, Netze aufschneiden. Erst Handlung, dann Beschreibung, dann Begriff.
+
+> Merkhilfe: Eine Kante entsteht, wo zwei Flächen zusammenstoßen; eine Ecke, wo mehrere Kanten zusammentreffen.
 
 ## Typische Fehler
 - Würfel wird „Quadrat“ genannt.
@@ -61,11 +60,8 @@ Die **Kugel** rollt in alle Richtungen. Der **Zylinder** rollt nur geradeaus –
 
 ## Unterrichtsideen
 - **Körperausstellung:** Verpackungen aus dem Alltag sammeln und sortieren.
-- **Kantenmodelle bauen** mit Knete und Zahnstochern oder Strohhalmen.
-- **Körper-Detektiv:** Ein Körper im Fühlsack, Kinder raten nach Fragen („Hat er Ecken?“).
-- **Körper-Ausstellung:** Verpackungen sammeln, sortieren und beschriften.
 - **Kantenmodelle bauen:** Mit Zahnstochern und Knete oder Strohhalmen Würfel und Pyramiden bauen.
-- **Körper-Detektiv:** Gegenstände im Haus als Körper bestimmen.
+- **Körper-Detektiv:** Ein Körper im Fühlsack, Kinder raten nach Fragen („Hat er Ecken?“). Gegenstände im Haus als Körper bestimmen.
 - **Fühlen und Beschreiben:** Körper im Fühlsack ertasten, beschreiben und raten.
 - **Bauen mit Körpern:** Türme und Städte bauen, dabei Stabilität und Standfestigkeit erleben.
 - **Abdrücke:** Mit Farbe oder Knete Flächen von Körpern abdrucken und zuordnen.
