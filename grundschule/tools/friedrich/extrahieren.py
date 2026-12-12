@@ -821,6 +821,9 @@ def verbinde_zeilen(l):
     return t.replace(WEICH, "")
 
 
+LEER = re.compile(r"\n:::kasten([^\n]*)\n:::\n")
+
+
 def main():
     hid, pdf = sys.argv[1], sys.argv[2]
     nur = sys.argv[3:]
@@ -870,7 +873,7 @@ def main():
             if r and r0 and r != r0:
                 seiten = seiten[:i]; break
         k, el = beitrag(doc, hid, a, seiten, bilder, log)
-        (ziel / f"{a['seite']}.md").write_text(markdown(a, k, el), encoding="utf-8")
+        (ziel / f"{a['seite']}.md").write_text(LEER.sub(lambda m: "\n**" + m.group(1).strip() + "**\n" if m.group(1).strip() else "\n", markdown(a, k, el)), encoding="utf-8")
         print(f"{a['seite']:>3} {a['titel'][:40]:40} {len(el):3} Elemente, Seiten {seiten[0]+1}–{seiten[-1]+1}")
     for l in log:
         print("  !", l)
