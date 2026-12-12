@@ -1,12 +1,13 @@
 // Lädt Inhalte aus dem Ordner data/. Jede Datei wird nur einmal geladen.
 import { store } from './store.js';
+import { trData } from './i18n.js';
 const cache = new Map();
 
 export function load(path){
   if(!cache.has(path)){
     cache.set(path, fetch('data/' + path).then(r => {
       if(!r.ok) throw new Error('Datei fehlt: data/' + path);
-      return path.endsWith('.json') ? r.json() : r.text();
+      return path.endsWith('.json') ? r.json().then(d => path.startsWith('en/') ? d : trData(d)) : r.text();
     }));
   }
   return cache.get(path);

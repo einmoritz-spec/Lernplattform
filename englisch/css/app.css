@@ -1874,3 +1874,6 @@ html:has(.overlay:not([hidden])){overflow:hidden}
   .nb-focus .nb-chip{font-size:12.5px;padding:4px 9px}
   .nb-fbtext{font-size:16px}
 }
+
+/* Oberfläche auf Englisch: englische Anführungszeichen */
+.lang-en q, .lang-en .nb-marks q, .lang-en .nb-new q{quotes:"“" "”" "‘" "’"}

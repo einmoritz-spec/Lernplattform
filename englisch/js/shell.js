@@ -212,6 +212,8 @@ function openSettings(){
   const box = openOverlay(`<div class="dialog" role="dialog" aria-label="Einstellungen">
     <div class="dialog-head"><h3>Einstellungen</h3><button class="icon-btn" data-close>${icon('x')}</button></div>
     <div class="dialog-body pad">
+      <div class="setting"><label>Sprache der Oberfläche<small>Menüs, Überschriften und Aufgabenstellungen – Erklärungen bleiben deutsch</small></label>
+        <select data-lang data-keep-de><option value="de" ${s.lang !== 'en' ? 'selected' : ''}>Deutsch</option><option value="en" ${s.lang === 'en' ? 'selected' : ''}>English</option></select></div>
       <div class="setting"><label>Meine Klasse<small>Tagesmix und Prüfungen passen sich an, spätere Themen werden blasser</small></label>
         <select data-klasse><option value="">keine Auswahl</option>${[5, 6, 7, 8, 9, 10, 11, 12].map(k => `<option value="${k}" ${k === s.klasse ? 'selected' : ''}>Klasse ${k}</option>`).join('')}</select></div>
       <div class="setting"><label>Stimme</label>
@@ -241,6 +243,8 @@ function openSettings(){
     if(e.target.closest('[data-transfer]')) openTransfer();
     if(e.target.closest('[data-reset]') && confirm('Wirklich den gesamten Fortschritt löschen?')){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); }
   });
+  // Sprache wechseln: neu laden, damit Inhalte und Oberfläche einheitlich in der neuen Sprache kommen
+  box.querySelector('[data-lang]').addEventListener('change', e => { store.set('lang', e.target.value); location.reload(); });
   box.querySelector('[data-voice]').addEventListener('change', e => { store.set('voice', e.target.value); tts.resetVoices(); });
   box.querySelector('[data-klasse]').addEventListener('change', e => { store.set('klasse', +e.target.value || null); showKlasse(); window.dispatchEvent(new HashChangeEvent('hashchange')); });
   box.querySelector('[data-rate]').addEventListener('change', e => store.set('rate', +e.target.value));
