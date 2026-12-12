@@ -358,3 +358,60 @@ def tuete(x, y, s=1):
 
 bild("samentuete", "schulgarten", boden_linie(184) + tuete(110, 182, 1.15)
      + "".join(G(E(0, 0, 5, 9, "#3b3b3b", INK, 1.2) + L(0, -6, 0, 6, "#ffffff", 1.4), x, y, 1, r) for x, y, r in [(196, 170, -20), (214, 176, 30), (232, 166, 10), (204, 154, 60), (250, 176, -40), (226, 182, 80)]))
+
+
+# ---------------------------------------------------------------- Deutsch
+def fuchs(x, y, s=1):
+    """sitzender Fuchs nach rechts, Boden bei y."""
+    o = P("M-30 -6 C-70 0 -84 -40 -60 -60 C-50 -46 -40 -30 -20 -22Z", "#e8792f", INK, 2.5)
+    o += P("M-72 -30 C-80 -42 -72 -56 -62 -60 C-64 -48 -66 -38 -60 -30Z", "#ffffff", INK, 2)
+    o += P("M-34 0 C-40 -40 -24 -76 2 -78 C24 -78 30 -50 26 -20 C24 -6 20 0 10 0Z", "#f08a3c", INK, 2.5)
+    o += P("M4 -70 C18 -60 20 -30 14 -8 C10 -2 2 -2 0 -10 C-2 -36 -4 -56 4 -70Z", "#fff6ea", None)
+    o += R(-4, -14, 10, 14, "#3a2a20", 4, INK, 2) + R(12, -14, 10, 14, "#3a2a20", 4, INK, 2)
+    head = "M-8 -96 C-8 -116 22 -122 34 -108 L60 -98 C64 -94 62 -90 56 -88 L30 -80 C14 -74 -6 -80 -8 -96Z"
+    o += P("M-4 -110 L-6 -136 L12 -116Z", "#f08a3c", INK, 2.4) + P("M12 -116 L22 -138 L28 -112Z", "#f08a3c", INK, 2.4)
+    o += P("M-2 -114 L-4 -128 L6 -118Z", "#3a2a20", None)
+    o += P(head, "#f08a3c", INK, 2.5) + clip(P(head), P("M10 -96 C24 -96 40 -92 64 -92 L64 -70 L10 -70Z", "#fff6ea", None))
+    o += P(head, "none", INK, 2.5) + C_(60, -93, 3.6, INK, None) + C_(22, -102, 3, INK, None) + C_(23, -103, 1, "#fff", None)
+    return G(o, x, y, s)
+
+
+bild("fabel", "deutsch", wiese(182) + P("M150 98 Q220 92 310 102", "none", INK, 10) + P("M150 98 Q220 92 310 102", "none", "#8a5a3b", 5.5)
+     + VK.songbird("rabe", 226, 98 - 40 * .85, .85)
+     + G(P("M0 0 L14 -5 L16 6 Z", "#ffd45c", INK, 1.8), 268, 38)
+     + fuchs(96, 186, 1.05) + gras(250, 188) + gras(20, 186))
+
+
+def krone(x, y, s=1):
+    o = P("M-40 0 L-46 -44 L-22 -22 L0 -54 L22 -22 L46 -44 L40 0Z", "#ffc93c", INK, 2.6) + R(-42, -8, 84, 12, "#f2b632", 3, INK, 2.4)
+    o += C_(-46, -46, 5, "#ffc93c", INK, 2) + C_(0, -56, 6, "#ffc93c", INK, 2) + C_(46, -46, 5, "#ffc93c", INK, 2)
+    o += C_(-20, -2, 4, "#e2513b", None) + C_(0, -2, 4.5, "#2d6cdf", None) + C_(20, -2, 4, "#23935a", None)
+    return G(o, x, y, s)
+
+
+def stern5(x, y, r, f="#ffc93c"):
+    pts = " ".join(f"{x + (r if i % 2 == 0 else r*.45)*math.cos(math.radians(-90 + i*36)):.1f},{y + (r if i % 2 == 0 else r*.45)*math.sin(math.radians(-90 + i*36)):.1f}" for i in range(10))
+    return f'<polygon points="{pts}" fill="{f}" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/>'
+
+
+bild("maerchen", "deutsch", buch_offen(150, 186, 1.05, "#8b5cf6") + krone(150, 110, 1.0)
+     + P("M90 140 Q70 100 84 64 M210 140 Q230 100 216 64", "none", "#c9b6f5", 3, ' stroke-dasharray="2 8"')
+     + stern5(80, 56, 12) + stern5(224, 50, 14) + stern5(250, 100, 8) + stern5(50, 108, 8))
+bild("erzaehlen", "deutsch", boden_linie(190) + kind(84, 190, 1.1, **K[2], arm="oben") + sprechblase(200, 64, 180, 70, "Es war einmal …", 1, "#ffe7a0", 18))
+
+
+# ---------------------------------------------------------------- Mathe
+bild("koerper", "mathe", schatten(64, 168, 44) + schatten(160, 168, 32) + schatten(242, 168, 32)
+     + wuerfel(20, 168, 64) + kugel(160, 168, 36) + zylinder(242, 168, 56, 84))
+bild("symmetrie", "mathe", schmetterling(150, 104, 3.0, "#8b5cf6", "#f6a8c8")
+     + L(150, 12, 150, 190, "#e2513b", 2.5, ' stroke-dasharray="7 6"'))
+
+
+def minikind(x, y, shirt, hose, haut=HAUT[0], haar=HAAR[0], frisur="kurz"):
+    return kind(x, y, .5, haut=haut, haar=haar, shirt=shirt, hose=hose, frisur=frisur)
+
+
+bild("kombinatorik", "mathe", "".join(minikind(36 + i * 46, 118, s, h, HAUT[i % 4], HAAR[i % 5], ["kurz", "zopf", "locken"][i % 3])
+                                       for i, (s, h) in enumerate([("#e2513b", "#2d6cdf"), ("#e2513b", "#23935a"), ("#ffc93c", "#2d6cdf"),
+                                                                   ("#ffc93c", "#23935a"), ("#8b5cf6", "#2d6cdf"), ("#8b5cf6", "#23935a")]))
+     + T("3 · 2 = 6", 150, 164, 30, INK) + T("Shirts · Hosen", 150, 190, 15, "#6b7280", "middle", 700), 300, 200)
