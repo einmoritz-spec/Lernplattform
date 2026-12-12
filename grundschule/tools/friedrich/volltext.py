@@ -50,7 +50,7 @@ def figuren(gruppe, bildordner, url):
 
 
 def kasten(titel, zeilen):
-    steck = titel.upper().startswith("KURZ GESAGT")
+    steck = titel.upper().startswith(("KURZ GESAGT", "ZUM THEMA"))
     out = []
     liste = None
 
@@ -60,6 +60,7 @@ def kasten(titel, zeilen):
             out.append(f"<{liste[0]}>" + "".join(f"<li>{inline(i)}</li>" for i in liste[1]) + f"</{liste[0]}>")
             liste = None
     for z in zeilen:
+        z = z.replace("MMATERIALPAKET", "MATERIALPAKET")
         m = re.match(r"^(\d+)\.\s+(.*)$", z)
         if z.startswith("#### "):
             zu(); out.append(f"<h5>{inline(z[5:])}</h5>")
@@ -75,8 +76,9 @@ def kasten(titel, zeilen):
             zu(); out.append(f"<p>{inline(z)}</p>")
     zu()
     if steck:
-        name = titel[len("KURZ GESAGT"):].strip()
-        kopf = f'<div class="vt-k-titel"><small>Kurz gesagt</small>{inline(name)}</div>'
+        marke = "Zum Thema" if titel.upper().startswith("ZUM THEMA") else "Kurz gesagt"
+        name = titel[len(marke):].strip()
+        kopf = f'<div class="vt-k-titel"><small>{marke}</small>{inline(name)}</div>'
         return f'<aside class="vt-kasten steckbrief">{kopf}{"".join(out)}</aside>'
     kopf = f'<div class="vt-k-titel">{inline(re.sub(r"^(\d+):\s*", r"\1 · ", titel))}</div>' if titel else ""
     return f'<aside class="vt-kasten">{kopf}{"".join(out)}</aside>'
