@@ -27,7 +27,7 @@ data/
   wortschatz/ lesen/ hoeren/ schreiben/ training/
   woerterbuch.json      Wörter für die Rechtsklick-Übersetzung
 assets/                 Icon und Schriften (selbst gehostet)
-sw.js, manifest.webmanifest   Offline-Nutzung und „Zum Startbildschirm hinzufügen“
+../sw.js, ../manifest.webmanifest   Offline-Nutzung und App-Installation (gemeinsam für die Lernplattform)
 tools/index.mjs         zählt Übungen, baut Suchindex und Dateiliste neu
 tools/pruefen.mjs       prüft alle Inhaltsdateien auf typische Fehler
 tools/lernpfad-pruefen.mjs  prüft data/lernpfad.json (jeder Eintrag einer Klasse genau einmal im Lernpfad)
