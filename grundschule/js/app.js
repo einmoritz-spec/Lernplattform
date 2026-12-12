@@ -244,7 +244,7 @@ async function zeigeThema(fach, id) {
 }
 
 /* Passende Arbeitsblatt-Bausteine zum Thema: Vorschau, neu würfeln, aufs Blatt legen */
-const BLATT_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "layout", "vorschlaege"];
+const BLATT_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "layout", "vorschlaege"];
 async function blattKern() { for (const f of BLATT_SKRIPTE) await ladeSkript(`js/blatt/${f}.js`); await ABSpeicher.init(); await AB.schriftenLaden(); }
 const WUERFEL_IC = '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3.5"/><g style="fill:currentColor;stroke:none"><circle cx="9" cy="9" r="1.4"/><circle cx="15" cy="9" r="1.4"/><circle cx="9" cy="15" r="1.4"/><circle cx="15" cy="15" r="1.4"/></g></svg>';
 async function vorschlaegeZeigen(t, key) {
@@ -463,7 +463,7 @@ const blattApi = {
   },
 };
 async function zeigeBlatt(teil) {
-  for (const f of ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "layout", "vorlagen", "editor"]) await ladeSkript(`js/blatt/${f}.js`);
+  for (const f of ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "layout", "vorschlaege", "vorlagen", "editor"]) await ladeSkript(`js/blatt/${f}.js`);
   await blattUebernehmen();
   await ABEditor.zeige(blattApi, teil);
 }
