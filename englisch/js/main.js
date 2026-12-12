@@ -7,6 +7,7 @@ import { init, manifest, entries, tabById, areaById, href } from './data.js';
 import { store } from './store.js';
 import { initShell, setNav, renderSidebar, closeOverlay } from './shell.js';
 import { initDictionary } from './dictionary.js';
+import { initI18n } from './i18n.js';
 import { homeView } from './views/home.js';
 import { topicView } from './views/topic.js';
 import { exerciseView, vocabView, textView, openView, verbListView, guideView } from './views/pages.js';
@@ -165,6 +166,7 @@ window.addEventListener('progress', () => {
 
 (async function start(){
   try {
+    await initI18n();
     await init();
     initShell();
     await initDictionary().catch(() => {});

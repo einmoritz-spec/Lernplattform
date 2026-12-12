@@ -17,6 +17,7 @@ js/
   check.js              Antworten vergleichen (Kurzformen, BE/AE-Schreibweise, verschobene Zeitangaben …)
   mistakes.js           „Meine Fehler“ und Regel-Hinweise bei falschen Antworten
   dictionary.js         Rechtsklick-Übersetzung
+  i18n.js               Oberfläche auf Englisch (Einstellung „Sprache der Oberfläche“)
   ex/                   ein Modul pro Übungsformat
   write/                freies Schreiben: rules.js (eigene Prüfregeln), lt.js (LanguageTool), panel.js (Prüfen/Senden),
                         notebook.js (Schreibheft), share.js (Text senden / Korrektur zurückschicken per Link)
@@ -28,12 +29,22 @@ data/
   grammatik/<bereich>/<thema>.json + .html   Übungen + Erklärung je Thema
   wortschatz/ lesen/ hoeren/ schreiben/ training/
   woerterbuch.json      Wörter für die Rechtsklick-Übersetzung
+  en/ui.json            englische Oberfläche: deutscher Text → Englisch ({} = Zahl/Wort, {*} = beliebiger Text)
+  en/inhalte.json       englische Titel, Aufgabenstellungen, Checklisten der Inhalte (deutscher Text → Englisch)
 assets/                 Icon und Schriften (selbst gehostet)
 ../sw.js, ../manifest.webmanifest   Offline-Nutzung und App-Installation (gemeinsam für die Lernplattform)
 tools/index.mjs         zählt Übungen, baut Suchindex und Dateiliste neu
 tools/pruefen.mjs       prüft alle Inhaltsdateien auf typische Fehler
 tools/lernpfad-pruefen.mjs  prüft data/lernpfad.json (jeder Eintrag einer Klasse genau einmal im Lernpfad)
 ```
+
+## Oberfläche auf Englisch
+
+In den Einstellungen lässt sich die Oberfläche auf Englisch stellen. Übersetzt werden Menüs, Überschriften, Knöpfe,
+Hinweise, Aufgabenstellungen, Checklisten und das Schreibheft. Deutsch bleiben bewusst: Erklärseiten (`.explain`),
+deutsche Sätze zum Übersetzen, Vokabel-Bedeutungen, Ausgangstexte der Mediation und eigene Korrektur-Kommentare.
+Wer neue Inhalte oder Bedienelemente mit deutschem Text anlegt, ergänzt die englische Fassung in `data/en/inhalte.json`
+bzw. `data/en/ui.json` (Schlüssel = deutscher Text genau wie angezeigt). Fehlt ein Eintrag, erscheint einfach der deutsche Text.
 
 ## Inhalte bearbeiten
 

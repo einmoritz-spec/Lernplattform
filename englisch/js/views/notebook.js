@@ -1,4 +1,5 @@
 // Schreibheft (eigene Texte), Korrekturansicht (für die Lehrkraft) und Rückmeldung (zurück beim Schüler)
+import { dateLocale } from '../i18n.js';
 import { el, esc, icon, toast } from '../util.js';
 import { renderSidebar } from '../shell.js';
 import { store } from '../store.js';
@@ -8,7 +9,7 @@ import { attachCheck, markedHtml, CAT_NAMES } from '../write/panel.js';
 import { checkRules } from '../write/rules.js';
 import { unpack, feedbackLink, shareLink } from '../write/share.js';
 
-const date = t => new Date(t).toLocaleDateString('de-DE', { day: 'numeric', month: 'short' });
+const date = t => new Date(t).toLocaleDateString(dateLocale(), { day: 'numeric', month: 'short' });
 const wordsOf = t => (String(t || '').match(/[A-Za-z][A-Za-z']*/g) || []).length;
 const plain = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 

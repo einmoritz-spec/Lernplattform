@@ -1,4 +1,5 @@
 // Tagesmix: jeden Tag eine feste Mischung aus offenen Fehlern, Grammatik und Vokabeln der eigenen Klasse
+import { dateLocale } from '../i18n.js';
 import { el, esc, icon } from '../util.js';
 import { load, entries, entryByKey, href } from '../data.js';
 import { renderRail } from '../shell.js';
@@ -68,7 +69,7 @@ export async function dailyView(entry, main){
   }));
 
   const s = streak();
-  main.innerHTML = pageHead({ title: 'Tagesmix', meta: `Klasse ${klasse} · ${new Date().toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' })}` });
+  main.innerHTML = pageHead({ title: 'Tagesmix', meta: `Klasse ${klasse} · ${new Date().toLocaleDateString(dateLocale(), { weekday: 'long', day: 'numeric', month: 'long' })}` });
   const head = el(`<section class="card daily-head">
       <div><b>${s ? `${s} Tag${s > 1 ? 'e' : ''} in Folge` : 'Starte deine Serie'}</b><small>Ein Tag zählt ab 80 % richtig in allen drei Teilen.</small></div>
       <span class="daily-state"></span></section>`);
