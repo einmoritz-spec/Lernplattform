@@ -39,21 +39,22 @@ export function speed(set, ctx){
     const it = set.items[st.order[st.pos]];
     const top = `<div class="sp-top"><div class="sp-time"><i style="width:${st.left / SEC * 100}%"></i><b>${st.left}</b></div>
       <span class="sp-n ok">${icon('check')}${st.ok}</span><span class="sp-n bad">${icon('x')}${st.bad}</span>${st.streak > 1 ? `<span class="sp-n streak">${st.streak}er-Serie</span>` : ''}</div>`;
-    const tag = it.tag && on.length > 1 ? `<div class="sp-tag">${esc(short(it.tag))}</div>` : '';
+    // nur ein Teil gewählt: ohne Signalwörter (plain); mehrere: mit Signalwörtern, damit man die Zeit erkennt
+    const prompt = on.length === 1 && it.plain ? it.plain : it.prompt, tag = '';
     // Rückmeldung zur vorigen Aufgabe – mit der Aufgabe, damit klar ist, worauf sie sich bezieht
     const last = st.last ? `<div class="sp-last ${st.last.ok ? 'ok' : 'bad'}"><small>Eben:</small> ${esc(st.last.q)} → <b>${esc(st.last.sol)}</b> ${st.last.ok ? icon('check') : icon('x')}</div>` : '<div class="sp-last"></div>';
     if(set.mode === 'choice'){
       card.body.innerHTML = top + tag + (it.text ? `<div class="speed-text">${esc(it.text)}</div>` : '') + `<div class="sp-q${it.text ? ' small' : ''}">${esc(it.question)}</div>
         <div class="opts sp-opts">${it.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>` + last;
     } else {
-      card.body.innerHTML = top + tag + `<div class="sp-q">${esc(it.prompt)}</div>
+      card.body.innerHTML = top + tag + `<div class="sp-q">${esc(prompt)}</div>
         <div class="sp-row"><input class="blank wide" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Antwort"><button class="btn" data-ok aria-label="Weiter">${icon('arrow')}</button></div>` + last;
       card.body.querySelector('input').focus();
     }
   }
   function answer(ok){
     const it = set.items[st.order[st.pos]];
-    st.last = { ok, q: it.prompt ?? it.question, sol: [].concat(it.answer ?? it.options?.[it.correctIndex])[0] };
+    st.last = { ok, q: (on.length === 1 && it.plain ? it.plain : it.prompt) ?? it.question, sol: [].concat(it.answer ?? it.options?.[it.correctIndex])[0] };
     if(ok){ st.ok++; st.streak++; st.maxStreak = Math.max(st.maxStreak || 0, st.streak); } else { st.bad++; st.streak = 0; }
     st.pos++; next();
   }
