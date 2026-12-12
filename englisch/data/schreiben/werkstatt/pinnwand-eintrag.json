@@ -1,0 +1,26 @@
+{
+ "title": "Digitale Pinnwand – einen Eintrag schreiben",
+ "grade": 7,
+ "sourceTitle": "Klassenpinnwand: Projekt „Helping in our town“",
+ "sourceHtml": "<div class=\"box\"><strong>Class 7b – Helping in our town</strong><br>Our class wants to help people in our town. Write a short post for our digital pinboard: What can we do? Who can join? When and where?<br><br><em>Tom:</em> Clean-up day at the park, Saturday?<br><em>Aisha:</em> I can help at the animal shelter!</div>",
+ "wordCount": "40–60 Wörter",
+ "timeLimit": "ca. 15 Minuten",
+ "checklist": [
+  "Passende Überschrift?",
+  "Was, wer, wann, wo – alles genannt?",
+  "Kurze, klare Sätze oder Stichpunkte?",
+  "Freundlicher Ton und Aufforderung zum Mitmachen?",
+  "Rechtschreibung geprüft?"
+ ],
+ "guide": "<p>Ein Eintrag auf einer digitalen Pinnwand ist kurz und gut lesbar. Alle in der Klasse sollen auf einen Blick verstehen, worum es geht.</p><h4>Aufbau</h4><table><tr><td><strong>Überschrift</strong></td><td>Thema in wenigen Wörtern</td></tr><tr><td><strong>Kerninfo</strong></td><td>What? Who? When? Where?</td></tr><tr><td><strong>Aufruf</strong></td><td>Wie kann man mitmachen?</td></tr></table><h4>Redemittel</h4><ul class=\"phrases\"><li><em>We are looking for helpers.</em></li><li><em>Who wants to join us?</em></li><li><em>Please write a comment / bring …</em></li><li><em>We meet at … on …</em></li><li><em>Thank you for your help!</em></li></ul><h4>Tipps</h4><ul><li>Nutze Stichpunkte oder eine kurze Liste.</li><li>Ein Satz pro Information.</li><li>Keine privaten Daten wie Telefonnummern.</li></ul>",
+ "tasks": [
+  {
+   "prompt": "Write a pinboard post (40–60 words) about a clean-up day in the town park. Say what you want to do, when and where you meet and what to bring.",
+   "sample": "Clean-up day in the park!\nWhat: We collect rubbish and make our park clean.\nWhen: Saturday, 10 a.m. to 12 noon\nWhere: Meet at the main gate.\nBring: gloves and a bag.\nWho wants to join us? Please write a comment. Thank you!"
+  },
+  {
+   "prompt": "Write a post for the pinboard in which you offer help at the animal shelter or in your neighbourhood. Say what you can do and when you have time (40–60 words).",
+   "sample": "I can help at the animal shelter!\nI love dogs, and I can walk them after school on Tuesdays and Thursdays. I can also help clean the cages on Saturday morning. Who wants to come with me? Write a comment below. It will be fun!"
+  }
+ ]
+}

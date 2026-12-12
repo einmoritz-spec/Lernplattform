@@ -152,7 +152,7 @@ export async function textView(entry, main){
         <button class="btn" data-play>${icon('play')} Abspielen</button><button class="btn ghost" data-stop>${icon('stop')}</button>
         <label>Tempo <input type="range" min="0.6" max="1.2" step="0.05" value="${store.settings().rate || 1}" data-rate></label>
         <button class="btn ghost small" data-show style="margin-left:auto">${icon('eye')} Text zeigen</button></div>` : ''}
-      <div class="reading ${data.listening ? 'hidden-text' : ''}">${paragraphs(data.text)}</div></section>`);
+      <div class="reading ${data.listening ? 'hidden-text' : ''}">${data.html || paragraphs(data.text)}</div></section>`);
   left.append(textCard);
   textCard.addEventListener('click', e => {
     if(e.target.closest('[data-play]')) tts.speak(data.text, +textCard.querySelector('[data-rate]').value);

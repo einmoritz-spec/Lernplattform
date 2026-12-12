@@ -1,0 +1,140 @@
+{
+ "title": "Is It an Ad? Influencers and Hidden Advertising",
+ "grade": 8,
+ "text": "Zoe is fourteen and loves watching videos about sport and fashion. Last week she watched a video by her favourite influencer, Mia Brooks. In the video, Mia showed her new water bottle and said, \"I take this bottle everywhere. It keeps my drinks cold for 24 hours, and it looks great!\" Zoe wanted the bottle at once. But then she read the small text under the video: \"Thanks to AquaGo for the free bottle.\" Was this an advert?\n\nYes, it was. Many companies pay influencers or send them free products. The influencers then show these products to their followers. This is a kind of advertising, and it is sometimes hard to see because the posts look like normal videos from a friend. People call it hidden advertising.\n\nProduct placement is similar. A character in a film drinks a certain soft drink, or a singer wears a certain brand of trainers in a music video. The company has paid for this, so more people see its product.\n\nIn many countries, there are rules. If an influencer gets money or free things for a post, it must be clear that it is an ad. That is why you often see words like #ad, #sponsored or \"paid partnership\" at the top of a post. The label should be easy to see, not hidden between twenty other hashtags.\n\nUnfortunately, not everyone follows the rules. Some influencers only write \"thanks\" or use a very small label. Young people can find it hard to notice the difference between an honest tip and an advert.\n\nSo what can you do? First, look for labels like #ad. Second, ask yourself: Does the person get something for this post? Does he or she only say good things? Is there a link or a discount code? Third, compare the product with others before you buy it. And remember: an influencer can be nice and still want to sell you something.\n\nZoe decided to wait. She read some reviews of the bottle and found a cheaper one with the same quality. \"I'm glad I checked,\" she said. \"Now I always ask myself: is it an ad or not?\"",
+ "questions": [
+  {
+   "question": "Why did Zoe want the water bottle?",
+   "options": [
+    "Her friend gave her one",
+    "Mia Brooks said it was great",
+    "She saw it in a shop window",
+    "It was cheap"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did the small text under Mia's video say?",
+   "options": [
+    "The bottle was a gift from AquaGo",
+    "Mia had bought the bottle herself",
+    "The video was not allowed",
+    "The bottle was on sale"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What is hidden advertising?",
+   "options": [
+    "Adverts that are shown at night",
+    "Posts that look normal but are really adverts",
+    "Adverts without any pictures",
+    "Adverts that nobody sees"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is product placement?",
+   "options": [
+    "A company shows its product in a film or video",
+    "A shop puts products on a high shelf",
+    "A company sells products online only",
+    "An influencer reviews a product honestly"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Where should a label like #ad be?",
+   "options": [
+    "At the end of twenty hashtags",
+    "In a different video",
+    "Where everybody can see it easily",
+    "Only in the comments"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What did Zoe do in the end?",
+   "options": [
+    "She bought the bottle at once",
+    "She compared the bottle with others",
+    "She stopped watching videos",
+    "She wrote to AquaGo"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Mia Brooks paid for the water bottle herself.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Product placement can be part of a film or a music video.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Influencers have to make clear that a post is an advert if they get money or free products.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "All influencers follow the rules.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Zoe found a cheaper bottle with the same quality.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Mia Brooks has more than a million followers.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Name two questions you can ask yourself to find out if a post is an ad.",
+   "sample": "You can ask: Does the person get money or a free product for the post? Is there a link or a discount code? Does the person only say good things about the product?"
+  },
+  {
+   "question": "Do you think influencers should always say when a post is an advert? Give a reason.",
+   "sample": "Yes, I think so. Followers trust influencers like friends, so they should know if the opinion is honest or paid. If an ad is labelled, everybody can decide for themselves."
+  }
+ ],
+ "keywords": [
+  "advert",
+  "influencer",
+  "hidden advertising",
+  "product placement",
+  "sponsored"
+ ]
+}

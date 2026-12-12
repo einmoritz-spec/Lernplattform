@@ -1,0 +1,162 @@
+{
+ "title": "A Song for the Summer Holidays",
+ "grade": 6,
+ "text": "Mia and her friends sing this song in the last week before the summer holidays. Verse 1: The school is out, the sun is high, We look up at the summer sky. No more books and no more tests, We run outside, we do our best. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We are free for every day! Verse 2: We go to the beach, we dig in the sand, We eat an ice cream in our hand. The waves are blue, the sea is wide, We swim together, side by side. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We are free for every day!",
+ "html": "<p>Mia and her friends sing this song in the last week before the summer holidays.</p><h3>Verse 1</h3><div class='poem'>The school is out, the sun is high,\nWe look up at the summer sky.\nNo more books and no more tests,\nWe run outside, we do our best.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe are free for every day!</div><h3>Verse 2</h3><div class='poem'>We go to the beach, we dig in the sand,\nWe eat an ice cream in our hand.\nThe waves are blue, the sea is wide,\nWe swim together, side by side.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe are free for every day!</div>",
+ "questions": [
+  {
+   "question": "When do the friends sing the song?",
+   "options": [
+    "At Christmas",
+    "In the last week before the holidays",
+    "On the first day of school",
+    "At a birthday party"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is gone in the holidays?",
+   "options": [
+    "The sun",
+    "The books and tests",
+    "The friends",
+    "The sea"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Where do the friends go in verse 2?",
+   "options": [
+    "To the beach",
+    "To the mountains",
+    "To school",
+    "To a museum"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What do they eat?",
+   "options": [
+    "Pizza",
+    "Apples",
+    "Ice cream",
+    "Sandwiches"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Which words rhyme in the chorus?",
+   "options": [
+    "come and fun",
+    "hooray and sky",
+    "swim and sun",
+    "here and day"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The song is about winter.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The chorus is sung two times.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The children swim in the sea.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The friends travel to Spain.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "The sun is high in the first verse.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "It rains in verse 2.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "What do you like to do in the summer holidays?",
+   "sample": "In the summer holidays I like to ride my bike, meet my friends and swim in the lake. I also visit my grandparents in the country."
+  },
+  {
+   "question": "Write two more lines for the song. They should rhyme.",
+   "sample": "We play football in the park,\nAnd go home when it is dark."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "holidays",
+   "de": "Ferien"
+  },
+  {
+   "en": "chorus",
+   "de": "Refrain"
+  },
+  {
+   "en": "verse",
+   "de": "Strophe"
+  },
+  {
+   "en": "sky",
+   "de": "Himmel"
+  },
+  {
+   "en": "wave",
+   "de": "Welle"
+  },
+  {
+   "en": "castle",
+   "de": "Burg"
+  },
+  {
+   "en": "sand",
+   "de": "Sand"
+  },
+  {
+   "en": "free",
+   "de": "frei"
+  },
+  {
+   "en": "rhyme",
+   "de": "sich reimen"
+  }
+ ]
+}

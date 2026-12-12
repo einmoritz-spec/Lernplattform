@@ -1,0 +1,176 @@
+{
+ "title": "Rosalind Franklin – The Woman Behind the Double Helix",
+ "grade": 10,
+ "text": "Rosalind Franklin was born on 25 July 1920 in London. Her family was wealthy and well educated, and her parents valued learning. Rosalind showed very early that she was clever, especially in science and mathematics. At the age of fifteen she knew that she wanted to become a scientist. Her father did not like the idea, because in the 1930s it was not usual for women to study science, but she followed her plan anyway.\n\nShe studied chemistry at the University of Cambridge and later worked in Paris, where she learned a lot about X-ray diffraction. This method uses X-rays to find out how the atoms in a material are arranged. In 1951 she returned to London and started working at King's College. There she studied DNA, the molecule that carries the genetic information of living things.\n\nAt King's College, Franklin and her student Raymond Gosling took very clear X-ray pictures of DNA. One of them, taken in 1952, is known as Photo 51. It showed that DNA probably has the shape of a helix. At the same college, her colleague Maurice Wilkins also worked on DNA, and the working relationship between the two scientists was difficult.\n\nIn 1953 the scientists James Watson and Francis Crick in Cambridge built a model of the double helix of DNA. They used data from Franklin's work, including Photo 51, which Wilkins had shown to Watson without Franklin's knowledge. Watson and Crick published their model in the journal Nature in 1953. Franklin and Wilkins also published their papers in the same issue, but Franklin's role was mentioned only in a small way.\n\nAfter King's College, Franklin moved to Birkbeck College in London, where she worked on the structure of viruses. Her work was very important and respected by other scientists. In 1958, she died of cancer at the age of only 37. In 1962, Watson, Crick and Wilkins received the Nobel Prize for the discovery of the structure of DNA. The prize is not given after death, so Franklin could not be chosen.\n\nToday many people think that Franklin did not get the credit she deserved. For a long time her name was missing from the story of DNA. Her story also shows how difficult it was for women in science in the 20th century. They often had less money, fewer chances and less recognition than men. Many universities and prizes now carry her name. Her work reminds us that great discoveries are made by many people, and that everybody's contribution should be honoured.",
+ "html": "<p>Rosalind Franklin was born on 25 July 1920 in London. Her family was wealthy and well educated, and her parents valued learning. Rosalind showed very early that she was clever, especially in science and mathematics. At the age of fifteen she knew that she wanted to become a scientist. Her father did not like the idea, because in the 1930s it was not usual for women to study science, but she followed her plan anyway.</p><p>She studied chemistry at the University of Cambridge and later worked in Paris, where she learned a lot about X-ray diffraction. This method uses X-rays to find out how the atoms in a material are arranged. In 1951 she returned to London and started working at King's College. There she studied DNA, the molecule that carries the genetic information of living things.</p><p>At King's College, Franklin and her student Raymond Gosling took very clear X-ray pictures of DNA. One of them, taken in 1952, is known as Photo 51. It showed that DNA probably has the shape of a helix. At the same college, her colleague Maurice Wilkins also worked on DNA, and the working relationship between the two scientists was difficult.</p><p>In 1953 the scientists James Watson and Francis Crick in Cambridge built a model of the double helix of DNA. They used data from Franklin's work, including Photo 51, which Wilkins had shown to Watson without Franklin's knowledge. Watson and Crick published their model in the journal Nature in 1953. Franklin and Wilkins also published their papers in the same issue, but Franklin's role was mentioned only in a small way.</p><p>After King's College, Franklin moved to Birkbeck College in London, where she worked on the structure of viruses. Her work was very important and respected by other scientists. In 1958, she died of cancer at the age of only 37. In 1962, Watson, Crick and Wilkins received the Nobel Prize for the discovery of the structure of DNA. The prize is not given after death, so Franklin could not be chosen.</p><p>Today many people think that Franklin did not get the credit she deserved. For a long time her name was missing from the story of DNA. Her story also shows how difficult it was for women in science in the 20th century. They often had less money, fewer chances and less recognition than men. Many universities and prizes now carry her name. Her work reminds us that great discoveries are made by many people, and that everybody's contribution should be honoured.</p>",
+ "questions": [
+  {
+   "question": "What did Franklin study at King's College?",
+   "options": [
+    "The structure of DNA",
+    "The structure of viruses",
+    "The chemistry of plants",
+    "Nuclear energy"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What is Photo 51?",
+   "options": [
+    "A picture of Franklin",
+    "An X-ray image of DNA",
+    "A model made by Watson and Crick",
+    "A photo of a virus"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why did Franklin not receive the Nobel Prize in 1962?",
+   "options": [
+    "She refused it",
+    "Her work was wrong",
+    "She had died and the prize is not given after death",
+    "She was not a scientist"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How did Watson and Crick use Franklin's work?",
+   "options": [
+    "They asked her for help",
+    "They used her data, including Photo 51, without her knowledge",
+    "They worked with her at King's College",
+    "They copied her book"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the text say about women in science in the 20th century?",
+   "options": [
+    "They had the same chances as men",
+    "They often had less money and recognition",
+    "They were not interested",
+    "They won most prizes"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did Franklin work on after King's College?",
+   "options": [
+    "Chemistry in Paris",
+    "The structure of viruses",
+    "Photography",
+    "Medicine"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Franklin was born in London in 1920.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Franklin won the Nobel Prize in 1962.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Franklin worked at King's College in London.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Her father fully supported her career plans.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Franklin died at the age of 37.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Franklin was married to Maurice Wilkins.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Why do you think Rosalind Franklin was not given enough credit for her work during her lifetime? Give at least two reasons.",
+   "sample": "One reason is that women in science were not taken as seriously as men in the 1950s. Another reason is that her data was passed on without her knowledge, so she did not know that others used it. Also, she died young and could not defend her role or receive the Nobel Prize."
+  },
+  {
+   "question": "Do women today get the same recognition in science as men? Give your opinion with examples.",
+   "sample": "I think there has been progress, but not full equality. More women study and work in science today and many have won Nobel Prizes. However, women are still a minority in some fields, such as physics and engineering, and they often receive fewer grants or leading positions. We need role models like Franklin to encourage girls."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "X-ray diffraction",
+   "de": "Röntgenbeugung"
+  },
+  {
+   "en": "molecule",
+   "de": "Molekül"
+  },
+  {
+   "en": "double helix",
+   "de": "Doppelhelix"
+  },
+  {
+   "en": "credit",
+   "de": "Anerkennung"
+  },
+  {
+   "en": "deserve",
+   "de": "verdienen"
+  },
+  {
+   "en": "discovery",
+   "de": "Entdeckung"
+  },
+  {
+   "en": "recognition",
+   "de": "Anerkennung, Würdigung"
+  },
+  {
+   "en": "contribution",
+   "de": "Beitrag"
+  },
+  {
+   "en": "structure",
+   "de": "Struktur"
+  },
+  {
+   "en": "genetic",
+   "de": "genetisch"
+  }
+ ]
+}

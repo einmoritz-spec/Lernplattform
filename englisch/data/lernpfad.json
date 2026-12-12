@@ -58,7 +58,10 @@
     "schreiben/uebersetzen/freizeit-hobbys",
     "lesen/texte/the-big-football-match",
     "hoeren/texte/max-s-weekend",
-    "schreiben/werkstatt/einladung"
+    "lesen/texte/adventure-park-leaflet",
+    "schreiben/werkstatt/einladung",
+    "hoeren/vortrag/vortrag-redemittel",
+    "hoeren/vortrag/kurzvortrag-hobby"
    ]
   },
   {
@@ -75,6 +78,8 @@
    "titel": "Wetter, Tiere & Ferien",
    "eintraege": [
     "wortschatz/themen/wetter-jahreszeiten",
+    "lesen/texte/the-weather-forecast",
+    "lesen/texte/poems-about-the-seasons",
     "grammatik/zeiten/simple-past",
     "lesen/texte/a-day-on-the-farm",
     "hoeren/texte/a-day-at-the-zoo",
@@ -92,6 +97,7 @@
     "wortschatz/wortarbeit/wortpaare",
     "wortschatz/themen/medien-alltag",
     "lesen/texte/the-new-neighbours",
+    "lesen/texte/comic-the-missing-homework",
     "schreiben/texte/a-letter-to-your-pen-friend",
     "hoeren/aussprache/stumme-buchstaben"
    ]
@@ -126,6 +132,7 @@
    "titel": "Feste & Feiern",
    "eintraege": [
     "wortschatz/themen/feste-feiertage",
+    "wortschatz/themen/musik-instrumente",
     "wortschatz/themen/kleidung-einkaufen",
     "wortschatz/themen/lebensmittel-mengen",
     "grammatik/satzbau/reflexivpronomen",
@@ -133,7 +140,8 @@
     "schreiben/uebersetzen/zukunft-going-to",
     "hoeren/texte/planning-a-birthday-party",
     "hoeren/dialoge/im-restaurant",
-    "schreiben/mediation/rezept-pfannkuchen"
+    "schreiben/mediation/rezept-pfannkuchen",
+    "lesen/texte/song-summer-holidays"
    ]
   },
   {
@@ -146,6 +154,7 @@
     "hoeren/dialoge/am-bahnhof",
     "hoeren/dialoge/nach-dem-weg-fragen",
     "hoeren/texte/asking-the-way",
+    "lesen/texte/bus-timetable-brighton",
     "schreiben/werkstatt/wegbeschreibung",
     "schreiben/mediation/wandertag-info",
     "wortschatz/false-friends/ff-uebersicht",
@@ -168,7 +177,8 @@
     "wortschatz/themen/tiere-natur",
     "wortschatz/themen/umwelt-alltag",
     "grammatik/strukturen/conditional-1",
-    "lesen/texte/the-green-team"
+    "lesen/texte/the-green-team",
+    "lesen/texte/how-to-make-a-paper-boat"
    ]
   }
  ],
@@ -205,9 +215,12 @@
     "training/lerntechniken/scanning",
     "lesen/texte/a-day-without-a-phone",
     "lesen/texte/think-before-you-post",
+    "lesen/uebungen/werbung-erkennen",
     "lesen/texte/my-favourite-book",
     "training/lerntechniken/abkuerzungen",
-    "schreiben/werkstatt/chatnachricht"
+    "schreiben/werkstatt/chatnachricht",
+    "hoeren/vortrag/redemittel-sortieren",
+    "schreiben/werkstatt/storytelling-post"
    ]
   },
   {
@@ -222,7 +235,8 @@
     "schreiben/uebersetzen/modalverben",
     "hoeren/texte/cooking-with-grandpa",
     "schreiben/werkstatt/dialog-schreiben",
-    "schreiben/mediation/elternbrief-zusammenfassen"
+    "schreiben/mediation/elternbrief-zusammenfassen",
+    "schreiben/werkstatt/pinnwand-eintrag"
    ]
   },
   {
@@ -231,6 +245,7 @@
     "wortschatz/themen/usa",
     "wortschatz/themen/geschichte-grundlagen",
     "wortschatz/wortarbeit/britisch-amerikanisch",
+    "lesen/texte/road-trip-across-the-usa",
     "grammatik/zeiten/zeiten-mix",
     "grammatik/zeiten/zeiten-generator",
     "training/blitz/zeitformen",
@@ -263,14 +278,18 @@
     "hoeren/diktat/linking-words-kommas",
     "schreiben/mediation/mediation-schulhof-regeln",
     "training/lerntechniken/umschreiben-ueben",
-    "schreiben/werkstatt/bericht-schulzeitung"
+    "schreiben/werkstatt/bericht-schulzeitung",
+    "schreiben/werkstatt/podcast-skript",
+    "hoeren/vortrag/nachfragen-dialog"
    ]
   },
   {
    "titel": "Medien & Internet",
    "eintraege": [
     "wortschatz/themen/medien-internet-handy",
+    "wortschatz/themen/werbung-marketing",
     "lesen/texte/how-much-screen-time-is-too-much",
+    "lesen/texte/is-it-an-ad",
     "grammatik/strukturen/indirekte-rede",
     "grammatik/strukturen/indirekte-rede-trainer",
     "schreiben/uebersetzen/indirekte-rede",
@@ -329,7 +348,8 @@
     "lesen/texte/australia-more-than-kangaroos",
     "lesen/texte/christmas-on-the-beach-my-exchange-year-in-australia",
     "hoeren/dialoge/gastfamilie-ankunft",
-    "schreiben/mediation/hausordnung-jugendherberge"
+    "schreiben/mediation/hausordnung-jugendherberge",
+    "hoeren/vortrag/praesentation-land"
    ]
   },
   {
@@ -358,7 +378,8 @@
     "grammatik/satzbau/although-despite",
     "grammatik/strukturen/gerund-infinitiv",
     "training/sortieren/gerund-infinitiv",
-    "schreiben/texte/formal-email-a-complaint"
+    "schreiben/texte/formal-email-a-complaint",
+    "schreiben/werkstatt/werbung-analysieren"
    ]
   },
   {
@@ -367,6 +388,7 @@
     "wortschatz/themen/berufe-arbeitswelt",
     "wortschatz/themen/phrasal-verbs",
     "hoeren/texte/a-podcast-about-sleep",
+    "hoeren/texte/podcast-a-school-for-everyone",
     "hoeren/texte/an-interview-about-part-time-jobs",
     "grammatik/strukturen/modal-ersatzformen",
     "grammatik/strukturen/make-let-have",
@@ -405,6 +427,7 @@
     "hoeren/texte/podcast-how-your-memory-works",
     "hoeren/texte/radio-feature-a-four-day-school-week",
     "lesen/texte/sugar-tax-sweet-success-or-nanny-state",
+    "lesen/texte/song-lyrics-paper-planes",
     "schreiben/werkstatt/diary-entry"
    ]
   },
@@ -448,6 +471,7 @@
     "hoeren/texte/debate-votes-at-sixteen",
     "hoeren/diktat/nachrichten-diktat",
     "lesen/texte/south-africa-the-rainbow-nation",
+    "lesen/texte/rosalind-franklin",
     "lesen/texte/the-speech",
     "schreiben/werkstatt/speech-writing",
     "schreiben/werkstatt/letter-to-the-editor",
@@ -486,6 +510,13 @@
    ]
   },
   {
+   "titel": "Identity & Diversity",
+   "eintraege": [
+    "wortschatz/themen/diversity-equality",
+    "lesen/texte/gender-equality"
+   ]
+  },
+  {
    "titel": "The United Kingdom",
    "eintraege": [
     "wortschatz/themen/great-britain",
@@ -509,7 +540,8 @@
     "lesen/texte/1968-the-year-america-came-apart",
     "grammatik/strukturen/modal-perfect",
     "schreiben/uebersetzen/oberstufe-vermutungen",
-    "lesen/texte/is-the-american-dream-still-alive"
+    "lesen/texte/is-the-american-dream-still-alive",
+    "hoeren/aussprache/aussprache-be-ae"
    ]
   },
   {
@@ -523,7 +555,8 @@
     "schreiben/uebersetzen/oberstufe-betonung",
     "hoeren/diktat/diktat-oberstufe-gesellschaft",
     "hoeren/dialoge/podiumsdiskussion",
-    "schreiben/mediation/mediation-ki-im-unterricht"
+    "schreiben/mediation/mediation-ki-im-unterricht",
+    "hoeren/vortrag/praesentation-oberstufe"
    ]
   },
   {

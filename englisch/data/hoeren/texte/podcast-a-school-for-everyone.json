@@ -1,0 +1,115 @@
+{
+ "title": "Podcast: A School for Everyone",
+ "grade": 9,
+ "listening": true,
+ "text": "Host: Hello and welcome to \"Teen Talk\", the podcast about school life. I'm Nina, and today's topic is inclusive education. My guest is Daniel, a teacher at Oakfield Secondary School. Daniel, what does \"inclusive\" mean?\n\nDaniel: Hi, Nina. It means that every child learns together in the same school and the same classroom, whether they have a disability or not. Nobody is sent to a separate school just because they need extra help.\n\nHost: What does that look like in your school?\n\nDaniel: First of all, the building. We built a ramp at the main entrance and put in a lift, so students in wheelchairs can reach every classroom. Last year, a deaf girl called Maya joined Year 8. A sign language interpreter now works with her during lessons, and her classmates have started a sign language club. About thirty students go every week!\n\nHost: That's great. Does it ever make lessons more difficult for the others?\n\nDaniel: Many parents asked that before we started. But we found that the opposite is true. Students learn to listen, to help each other and to be patient. And often the support is useful for everybody. For example, we now put important instructions on the board and say them aloud, which helps all students.\n\nHost: Who gives the extra help?\n\nDaniel: Some students have a learning assistant, an adult who sits with them and explains tasks in a different way. There are also two special-needs teachers who plan lessons together with the class teachers. It takes time and it costs money, and honestly, we don't have enough staff yet. That is the biggest problem.\n\nHost: Some people say that special schools are better because they have more experience.\n\nDaniel: That's a fair point. Special schools do excellent work. But the idea of inclusion is about equal opportunities. If children grow up together, they have friends from different backgrounds, and later at work, nobody is surprised to meet a colleague with a disability.\n\nHost: What would you like to change?\n\nDaniel: More staff, smaller classes, and better training for teachers. And the attitude, that's the most important thing: we shouldn't ask \"What is wrong with this student?\" but \"What does this student need so that they can learn?\"\n\nHost: Daniel, thank you for talking to us. And to our listeners: what could your school do to be more inclusive? Tell us online. Bye for now!",
+ "questions": [
+  {
+   "question": "What does \"inclusive education\" mean, according to Daniel?",
+   "options": [
+    "Children with a disability go to a special school.",
+    "All children learn together in the same classroom.",
+    "Only some children get extra help.",
+    "Students choose their own lessons."
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What did the school build so that students in wheelchairs can reach every classroom?",
+   "options": [
+    "A ramp and a lift",
+    "A new playground",
+    "A sign language club",
+    "A second building"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "How does Maya get help in lessons?",
+   "options": [
+    "A sign language interpreter works with her.",
+    "She has private lessons at home.",
+    "She sits in a different room.",
+    "She listens to a podcast."
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What is the biggest problem at Oakfield Secondary School?",
+   "options": [
+    "The building is too old.",
+    "Parents are against inclusion.",
+    "There is not enough staff.",
+    "Students do not like each other."
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What question should teachers ask, in Daniel's opinion?",
+   "options": [
+    "\"What is wrong with this student?\"",
+    "\"What does this student need to learn?\"",
+    "\"Who can leave the class?\"",
+    "\"How much does this cost?\""
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "About thirty students go to the sign language club every week.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Daniel thinks that special schools do bad work.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Maya joined Year 8 last year.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Inclusion is cheap and needs no extra time.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Daniel works at Oakfield Secondary School.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Do you think inclusive schools are a good idea? Give reasons.",
+   "sample": "Yes, I think they are a good idea because children learn from each other and become more tolerant. Students with a disability can make friends in their neighbourhood and are not separated from others. However, schools need enough staff and money, otherwise inclusion does not work well for anybody."
+  },
+  {
+   "question": "What could your school do to become more inclusive?",
+   "sample": "My school could build more ramps and put a lift in the old building. We could also start a club where students learn sign language, and teachers could get more training so that they can help students who learn in different ways."
+  }
+ ]
+}

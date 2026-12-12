@@ -1,0 +1,162 @@
+{
+ "title": "Poems About the Seasons",
+ "grade": 5,
+ "text": "Spring. The sun is out, the birds can sing, The flowers grow, it is spring. I run outside and play all day, The lambs are jumping in the hay. Summer. The summer sun is hot and bright, We swim and play until the night. I eat an ice cream by the sea, The holidays are fun for me. Autumn. The leaves are red and brown and gold, The days get short, the nights are cold. I wear my coat and my red hat, And jump in leaves, and that is that. Winter. The snow falls down, the world is white, The stars are shining in the night. We build a snowman, big and round, And drink hot tea with friends around.",
+ "html": "<h3>Spring</h3><div class='poem'>The sun is out, the birds can sing,\nThe flowers grow, it is spring.\nI run outside and play all day,\nThe lambs are jumping in the hay.</div><h3>Summer</h3><div class='poem'>The summer sun is hot and bright,\nWe swim and play until the night.\nI eat an ice cream by the sea,\nThe holidays are fun for me.</div><h3>Autumn</h3><div class='poem'>The leaves are red and brown and gold,\nThe days get short, the nights are cold.\nI wear my coat and my red hat,\nAnd jump in leaves, and that is that.</div><h3>Winter</h3><div class='poem'>The snow falls down, the world is white,\nThe stars are shining in the night.\nWe build a snowman, big and round,\nAnd drink hot tea with friends around.</div>",
+ "questions": [
+  {
+   "question": "What can you see in the spring poem?",
+   "options": [
+    "Snow and a snowman",
+    "Lambs and flowers",
+    "Red and gold leaves",
+    "The sea"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the child eat in the summer poem?",
+   "options": [
+    "Hot tea",
+    "An ice cream",
+    "A sandwich",
+    "Pizza"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What colours are the leaves in the autumn poem?",
+   "options": [
+    "Green and blue",
+    "White and grey",
+    "Red, brown and gold",
+    "Pink and purple"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Which word rhymes with \"white\" in the winter poem?",
+   "options": [
+    "snow",
+    "night",
+    "tea",
+    "round"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which word rhymes with \"sea\"?",
+   "options": [
+    "me",
+    "sun",
+    "play",
+    "cold"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The spring poem is about birds and flowers.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "In the summer poem the child goes to school.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The nights are cold in autumn.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "In the winter poem the children build a snowman.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The autumn poem is about a rainy day.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The poet likes winter best.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Which poem do you like best? Why?",
+   "sample": "I like the winter poem best because I love snow. The words rhyme well and I can imagine the snowman and the hot tea."
+  },
+  {
+   "question": "Write two lines about your favourite season. Try to make them rhyme.",
+   "sample": "I like the summer, it is hot,\nI go swimming a lot."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "spring",
+   "de": "Frühling"
+  },
+  {
+   "en": "summer",
+   "de": "Sommer"
+  },
+  {
+   "en": "autumn",
+   "de": "Herbst"
+  },
+  {
+   "en": "winter",
+   "de": "Winter"
+  },
+  {
+   "en": "leaves",
+   "de": "Blätter"
+  },
+  {
+   "en": "lamb",
+   "de": "Lamm"
+  },
+  {
+   "en": "rhyme",
+   "de": "sich reimen"
+  },
+  {
+   "en": "poem",
+   "de": "Gedicht"
+  },
+  {
+   "en": "snowman",
+   "de": "Schneemann"
+  }
+ ]
+}

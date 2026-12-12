@@ -1167,3 +1167,14 @@ body.home .tabs{visibility:hidden}
 .topbar .fw-marke svg{width:34px;height:34px}
 .topbar .fw-knopf{color:rgba(255,255,255,.65)}
 .topbar .fw-knopf:hover,.topbar .fw-knopf.offen{background:rgba(255,255,255,.1);color:#fff}
+
+/* Lesetexte mit eigenem HTML (Fahrplan, Wetterbericht, Prospekt, Comic …) */
+.reading table{border-collapse:collapse;margin:6px 0 16px;font-size:15px;width:auto;max-width:100%}
+.reading th,.reading td{border:1px solid var(--line);padding:6px 12px;text-align:left;vertical-align:top}
+.reading th{background:var(--surface-2);font-weight:700}
+.reading .box{border:1.5px solid var(--line-strong,#cfcabc);border-radius:12px;padding:12px 16px;margin:0 0 14px;background:var(--surface)}
+.reading .panels{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:0 0 14px}
+.reading .panel{border:2px solid var(--ink);border-radius:6px;padding:10px 12px;background:var(--surface)}
+.reading .panel small{display:block;color:var(--muted);font-style:italic;margin-bottom:6px}
+.reading .bubble{display:block;background:#fff;border:1.5px solid var(--ink);border-radius:14px;padding:5px 10px;margin:4px 0;font-weight:600}
+.reading .poem{white-space:pre-line;font-style:italic;margin:0 0 16px}

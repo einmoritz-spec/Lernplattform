@@ -1,0 +1,125 @@
+{
+ "title": "Redemittel für Vorträge sortieren",
+ "type": "sort",
+ "grade": 7,
+ "sets": [
+  {
+   "title": "Redemittel für Vorträge – Set 1",
+   "categories": [
+    "Einleitung",
+    "Hauptteil / Überleitung",
+    "Schluss",
+    "Fragen beantworten"
+   ],
+   "items": [
+    {
+     "text": "Today I'd like to talk about school uniforms.",
+     "cat": 0
+    },
+    {
+     "text": "My presentation has three parts.",
+     "cat": 0
+    },
+    {
+     "text": "Good morning, everyone. My topic is online safety.",
+     "cat": 0
+    },
+    {
+     "text": "Let's move on to the next point.",
+     "cat": 1
+    },
+    {
+     "text": "As you can see on this slide, most pupils use their phones every day.",
+     "cat": 1
+    },
+    {
+     "text": "That brings me to my second point.",
+     "cat": 1
+    },
+    {
+     "text": "To sum up, phones are useful but sometimes dangerous.",
+     "cat": 2
+    },
+    {
+     "text": "Thank you for your attention.",
+     "cat": 2
+    },
+    {
+     "text": "In conclusion, I think we need clear rules.",
+     "cat": 2
+    },
+    {
+     "text": "That's a good question.",
+     "cat": 3
+    },
+    {
+     "text": "Could you repeat the question, please?",
+     "cat": 3
+    },
+    {
+     "text": "I'm afraid I don't know that.",
+     "cat": 3
+    }
+   ]
+  },
+  {
+   "title": "Redemittel für Vorträge – Set 2",
+   "categories": [
+    "Einleitung",
+    "Hauptteil / Überleitung",
+    "Schluss",
+    "Fragen beantworten"
+   ],
+   "items": [
+    {
+     "text": "Have you ever wondered how many hours you spend online?",
+     "cat": 0
+    },
+    {
+     "text": "I chose this topic because I use social media a lot.",
+     "cat": 0
+    },
+    {
+     "text": "First, I'll tell you about the history of video games.",
+     "cat": 0
+    },
+    {
+     "text": "Now let's turn to the advantages of messaging apps.",
+     "cat": 1
+    },
+    {
+     "text": "Another important aspect is privacy.",
+     "cat": 1
+    },
+    {
+     "text": "The chart shows how much time teenagers spend online.",
+     "cat": 1
+    },
+    {
+     "text": "The most important points were privacy, time and safety.",
+     "cat": 2
+    },
+    {
+     "text": "My personal view is that we should use our phones less.",
+     "cat": 2
+    },
+    {
+     "text": "I hope my talk was interesting. Thank you for listening.",
+     "cat": 2
+    },
+    {
+     "text": "Let me think for a moment.",
+     "cat": 3
+    },
+    {
+     "text": "If I understand you correctly, you're asking about the rules.",
+     "cat": 3
+    },
+    {
+     "text": "Does that answer your question?",
+     "cat": 3
+    }
+   ]
+  }
+ ]
+}
