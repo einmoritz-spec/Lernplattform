@@ -28,7 +28,7 @@ export function wordListView(main){
       <button class="icon-btn plain" data-clear data-tip="Liste leeren">${icon('trash')}</button>
     </div><div data-list></div></section>`);
   main.append(card);
-  let hide = false;
+  let hide = true;   // Übersetzung standardmäßig verdeckt – antippen deckt einzeln auf
   const deFirst = () => store.settings().wlDir === 'de';
   // Fach 1–5: Klick auf einen Punkt setzt das Fach direkt
   const dots = (n, en) => `<span class="wl-box" data-word="${esc(en)}" aria-label="Fach ${n} von 5">${[1, 2, 3, 4, 5].map(i => `<button type="button" data-box="${i}" class="${i <= n ? 'on' : ''}" title="Fach ${i}"></button>`).join('')}<b>${n}</b></span>`;
