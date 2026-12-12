@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Wurzel, Stängel, Blatt, Blüte – und was Pflanzen zum Wachsen brauchen.
 lehrplan: lsa-s12-tiere, he-s-natur, th15-s-5, th15-s-6, he-s-dokumentieren, he-s-erkunden
 bild: sachunterricht/keimling.svg
-schlagworte: Pflanze, Wurzel, Stängel, Blatt, Blüte, Samen, keimen, Keimversuch, Kresse, Bohne, Wasser, Licht, Wärme, Wachstumsprotokoll
+schlagworte: Pflanze, Fotosynthese, Photosynthese, Wurzel, Stängel, Blatt, Blüte, Samen, keimen, Keimversuch, Kresse, Bohne, Wasser, Licht, Wärme, Wachstumsprotokoll
 ---
 ## Sachinfo
 Eine Blütenpflanze besteht aus **Wurzel, Sprossachse (Stängel), Blättern und Blüte**. Die **Wurzel** verankert die Pflanze und nimmt Wasser und Nährstoffe auf. Der **Stängel** transportiert sie nach oben. In den grünen **Blättern** stellt die Pflanze mit Sonnenlicht ihre Nahrung her (Fotosynthese). Aus der **Blüte** entstehen nach der Bestäubung **Früchte mit Samen**.
@@ -19,7 +19,7 @@ Im Keimversuch wird immer nur **eine Bedingung verändert** (z. B. mit/ohne Wass
 > Kresse keimt in 1–2 Tagen, Bohnen in etwa einer Woche – ideal für die Schule.
 
 ### Was Pflanzen zum Wachsen brauchen
-Pflanzen brauchen **Licht, Wasser, Luft (Kohlenstoffdioxid), Wärme und Nährstoffe** (im Boden). Mit Hilfe von Licht bilden sie in den grünen Blättern Zucker (**Fotosynthese**) und geben dabei Sauerstoff ab. Samen keimen auch ohne Licht, sobald **Wasser und Wärme** da sind; später brauchen sie Licht.
+Pflanzen brauchen **Licht, Wasser, Luft (Kohlenstoffdioxid), Wärme und Nährstoffe** (im Boden). Mit Hilfe von Licht bilden sie in den grünen Blättern Zucker (**Fotosynthese**, eigenes Thema) und geben dabei Sauerstoff ab. Samen keimen auch ohne Licht, sobald **Wasser und Wärme** da sind; später brauchen sie Licht.
 
 ### Aufbau einer Pflanze
 **Wurzel** (verankert, nimmt Wasser und Nährstoffe auf), **Spross/Stängel** (trägt und leitet), **Blätter** (Fotosynthese), **Blüte** (Fortpflanzung), **Frucht und Samen** (Verbreitung). Kinder zeichnen und beschriften Pflanzen und erkennen, wie Teile zusammenarbeiten.

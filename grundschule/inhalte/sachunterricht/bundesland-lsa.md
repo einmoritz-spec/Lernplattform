@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Landkreise, Städte, Harz, Elbe, Börde und Welterbe in Sachsen-Anhalt.
 laender: lsa
 lehrplan: lsa-s34-bundesland, lsa-s34-region
-bild: sachunterricht/bundesland.svg
+bild: sachunterricht/bundesland-lsa.svg
 schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, Harz, Brocken, Elbe, Saale, Bode, Börde, Altmark, Nationalpark Harz, Biosphärenreservat Mittelelbe, Himmelsscheibe von Nebra, Bauhaus, Landkreise
 ---
 ## Sachinfo
@@ -53,7 +53,7 @@ Wiedergegründet 1990. Ort der **Reformation** (Luther) und der Ottonen (Kaiser 
 Bei **Nebra** wurde eine uralte **Himmelsscheibe** gefunden – sie zeigt Sonne, Mond und Sterne.
 
 ## Bilder
-![Bundesland mit Hauptstadt und Fluss](sachunterricht/bundesland.svg)
+![Sachsen-Anhalt mit Landeshauptstadt, Flüssen und höchstem Berg](sachunterricht/bundesland-lsa.svg)
 
 ## Aufgaben
 - ★ Wie heißt die Landeshauptstadt von Sachsen-Anhalt? => Magdeburg

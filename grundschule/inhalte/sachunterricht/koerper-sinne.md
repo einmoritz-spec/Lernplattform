@@ -2,21 +2,29 @@
 titel: Unser Körper und die Sinne
 bereich: mensch
 klassen: 1, 2
-kurz: Körperteile benennen, mit fünf Sinnen die Welt wahrnehmen und Sinnesorgane schützen.
+kurz: Körperteile benennen, mit vielen Sinnen die Welt wahrnehmen und Sinnesorgane schützen.
 lehrplan: lsa-s12-koerper, he-s-natur, th15-s-2
-bild: sachunterricht/sinne.svg
-schlagworte: Körper, Körperteile, Sinne, sehen, hören, riechen, schmecken, tasten, Auge, Ohr, Nase, Zunge, Haut, Sinnesorgane schützen, Brille, Blindenschrift
+bild: sachunterricht/sinne-karte.svg
+schlagworte: Körper, Körperteile, Sinne, Temperatursinn, Schmerz, Gleichgewicht, Körpersinn, Hunger, Durst, sehen, hören, riechen, schmecken, tasten, Auge, Ohr, Nase, Zunge, Haut, Sinnesorgane schützen, Brille, Blindenschrift
 ---
 ## Sachinfo
-Der Mensch nimmt seine Umwelt mit **fünf Sinnen** wahr:
+Seit Aristoteles spricht man von **fünf Sinnen**. Das ist eine starke Vereinfachung: Der Mensch hat deutlich mehr Sinne. Wie viele es genau sind, hängt davon ab, wie man zählt (je nach Einteilung 8 bis über 20).
 
+**Die fünf klassischen Sinne**
 - **Sehen** – Augen
 - **Hören** – Ohren
 - **Riechen** – Nase
 - **Schmecken** – Zunge (süß, sauer, salzig, bitter, umami)
-- **Tasten/Fühlen** – Haut (Druck, Wärme, Kälte, Schmerz)
+- **Tasten** – Haut (Berührung, Druck, Vibration)
 
-Zusätzlich gibt es den **Gleichgewichtssinn** (im Innenohr). Sinne arbeiten oft zusammen: Wer die Nase zuhält, schmeckt weniger.
+**Weitere Sinne**
+- **Temperatursinn** – Wärme- und Kältesensoren in der Haut
+- **Schmerzsinn** – Schmerzsensoren in fast allen Körpergeweben; warnt vor Verletzungen
+- **Gleichgewichtssinn** – Gleichgewichtsorgan im Innenohr
+- **Körpersinn (Tiefensensibilität)** – Sensoren in Muskeln, Sehnen und Gelenken melden Lage und Bewegung der Körperteile, auch mit geschlossenen Augen
+- **Wahrnehmung des Körperinneren (Interozeption)** – z. B. Hunger, Durst, Herzschlag, Atmung, Harndrang
+
+Sinne arbeiten oft zusammen: Wer die Nase zuhält, schmeckt weniger. Für das Gleichgewicht arbeiten Innenohr, Augen und Körpersinn zusammen.
 
 ### Sinnesorgane schützen
 Nicht in die Sonne schauen, Sonnenbrille, Lärm vermeiden, Kopfhörer leise stellen, keine spitzen Gegenstände in Ohr oder Nase, Haut vor Sonne schützen (Sonnencreme, Kopfbedeckung).
@@ -25,9 +33,6 @@ Nicht in die Sonne schauen, Sonnenbrille, Lärm vermeiden, Kopfhörer leise stel
 Blinde Menschen lesen mit der **Blindenschrift** (Braille) und nutzen Blindenstock oder Blindenführhund. Gehörlose Menschen verständigen sich mit **Gebärdensprache**. Das Thema fördert Respekt und Rücksicht.
 
 > Körperteile, einschließlich der äußeren Geschlechtsmerkmale, werden mit den richtigen Wörtern benannt.
-
-### Fünf Sinne und mehr
-Der Mensch nimmt die Welt über **Sinnesorgane** wahr: **Augen** (Sehen), **Ohren** (Hören, Gleichgewicht), **Nase** (Riechen), **Zunge** (Schmecken: süß, sauer, salzig, bitter, umami), **Haut** (Tasten, Druck, Temperatur, Schmerz). Zusätzlich gibt es **Gleichgewichtssinn** (im Innenohr) und **Körpersinn** (Lage und Bewegung der Gliedmaßen).
 
 ### Wahrnehmung im Gehirn
 Sinneszellen leiten **Reize** über **Nerven** zum **Gehirn**; dort entsteht die **Wahrnehmung**. Das Gehirn kann „getäuscht“ werden (optische Täuschungen, Tastsinn-Täuschungen). Sinne arbeiten zusammen: Geschmack ist stark vom **Geruch** abhängig (bei Schnupfen schmeckt vieles fad).
@@ -42,24 +47,29 @@ Augen: Nicht zu nah am Bildschirm, Sonnenbrille, keine direkten Lichtquellen. Oh
 Blinde und sehbehinderte Menschen nutzen **Blindenstock, Braille, Hörbücher, Assistenzhunde**; gehörlose und schwerhörige Menschen **Gebärdensprache, Hörgeräte, Cochlea-Implantate**. Kinder lernen **Respekt und Hilfsbereitschaft** und erleben, dass **Vielfalt** normal ist.
 
 ## Typische Fehler
+- „Der Mensch hat genau fünf Sinne.“ (Das ist die klassische Einteilung; dazu kommen u. a. Temperatur-, Schmerz-, Gleichgewichts- und Körpersinn.)
 - „Mit der Zunge schmeckt man nur süß.“ (Die Zunge schmeckt mehrere Geschmacksrichtungen überall.)
 - Hören und Zuhören werden gleichgesetzt.
 
 ## Für Kinder
-Du hast **fünf Sinne**: Mit den **Augen** siehst du, mit den **Ohren** hörst du, mit der **Nase** riechst du, mit der **Zunge** schmeckst du und mit der **Haut** fühlst du.
+Mit den **Augen** siehst du, mit den **Ohren** hörst du, mit der **Nase** riechst du, mit der **Zunge** schmeckst du und mit der **Haut** fühlst du. Das sind die **fünf bekannten Sinne**.
+
+Du hast aber noch **mehr Sinne**: Du spürst, ob etwas **warm oder kalt** ist und ob etwas **weh tut**. Du hältst das **Gleichgewicht**. Du weißt auch mit geschlossenen Augen, wo deine Arme und Beine sind. Und du merkst, wenn du **Hunger** oder **Durst** hast.
 
 Pass gut auf deine Sinne auf! Schau nie direkt in die Sonne.
 
 ## Bilder
-![Die fünf Sinne](sachunterricht/sinne.svg)
+![Die Sinne des Menschen](sachunterricht/sinne.svg)
 
 ## Aufgaben
-- ★ Nenne die fünf Sinne und die Sinnesorgane. => sehen–Augen, hören–Ohren, riechen–Nase, schmecken–Zunge, fühlen–Haut
+- ★ Nenne die fünf klassischen Sinne und die Sinnesorgane. => sehen–Augen, hören–Ohren, riechen–Nase, schmecken–Zunge, tasten–Haut
+- ★★ Der Mensch hat mehr als fünf Sinne. Nenne drei weitere. => z. B. Temperatursinn, Schmerzsinn, Gleichgewichtssinn, Körpersinn, Hunger und Durst spüren
+- ★★ Schließe die Augen und tippe dir auf die Nase. Welcher Sinn hilft dir? => der Körpersinn (Tiefensensibilität)
 - ★ Benenne 10 Körperteile. => z. B. Kopf, Hals, Schulter, Arm, Ellenbogen, Hand, Bauch, Knie, Bein, Fuß
 - ★ Fühlkiste: Errate Gegenstände nur mit den Händen. => Spiel
 - ★★ Halte die Nase zu und probiere Apfel und Zwiebel. Was merkst du? => Ohne Riechen schmeckt man kaum Unterschiede.
 - ★★ Wie kannst du deine Ohren schützen? => leise Musik, Gehörschutz bei Lärm, nichts ins Ohr stecken
-- ★★ Welche Geschmacksrichtungen kennst du? Nenne je ein Lebensmittel. => süß (Honig), sauer (Zitrone), salzig (Brezel), bitter (Chicorée)
+- ★★ Welche Geschmacksrichtungen kennst du? Nenne je ein Lebensmittel. => süß (Honig), sauer (Zitrone), salzig (Brezel), bitter (Chicorée), umami (Tomate, Käse)
 - ★★★ Wie orientiert sich ein blinder Mensch? => Blindenstock, Führhund, Tasten, Hören, Blindenschrift
 - ★★★ Plane einen Sinnesparcours für die Klasse. => Projekt
 
@@ -82,7 +92,7 @@ Ein Kreuz und einen Punkt auf Papier malen (ca. 8 cm Abstand); mit einem Auge da
 - **Sinnesparcours** mit Stationen.
 - **Körperumriss** auf Packpapier beschriften.
 - **Besuch** eines blinden Gastes oder eines Hörakustikers.
-- **Sinnesparcours mit Stationen:** Hören, Fühlen, Riechen, Schmecken, Sehen.
+- **Sinnesparcours mit Stationen:** Hören, Fühlen, Riechen, Schmecken, Sehen, dazu Balancieren (Gleichgewicht), Warm-kalt-Becher (Temperatur) und Augen-zu-Aufgaben (Körpersinn).
 - **Körperumriss auf Packpapier beschriften:** Sinnesorgane einzeichnen.
 - **Besuch eines blinden Gastes oder eines Hörakustikers:** Fragen stellen.
 - **Vertrauensspaziergang:** Ein Kind führt ein anderes mit geschlossenen Augen durch Schulgelände.
@@ -108,6 +118,8 @@ Ein Kreuz und einen Punkt auf Papier malen (ca. 8 cm Abstand); mit einem Auge da
 - Sinnesorgan: Körperteil, mit dem wir wahrnehmen
 - Blindenschrift: Schrift aus fühlbaren Punkten
 - Gleichgewichtssinn: sorgt dafür, dass wir nicht umfallen
+- Körpersinn: spürt, wo die Körperteile sind und wie sie sich bewegen
+- Temperatursinn: spürt Wärme und Kälte
 - Sinnesorgan: Organ zur Aufnahme von Reizen
 - Reiz: Signal aus der Umwelt
 - Nerven: Leitungen zum Gehirn

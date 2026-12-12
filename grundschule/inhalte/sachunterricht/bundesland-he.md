@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Landkreise, Städte, Flüsse, Mittelgebirge und Besonderheiten Hessens.
 laender: he
 lehrplan: he-s-raum, he-s-zeit
-bild: sachunterricht/bundesland.svg
+bild: sachunterricht/bundesland-he.svg
 schlagworte: Hessen, Wiesbaden, Frankfurt, Kassel, Darmstadt, Main, Rhein, Lahn, Fulda, Rhön, Wasserkuppe, Vogelsberg, Taunus, Odenwald, Nationalpark Kellerwald-Edersee, Grube Messel, Brüder Grimm, Landkreise
 ---
 ## Sachinfo
@@ -51,7 +51,7 @@ Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Gr
 Der höchste Berg ist die **Wasserkuppe** in der Rhön. Dort starten Segelflieger.
 
 ## Bilder
-![Bundesland mit Hauptstadt und Fluss](sachunterricht/bundesland.svg)
+![Hessen mit Landeshauptstadt, Flüssen und höchstem Berg](sachunterricht/bundesland-he.svg)
 
 ## Aufgaben
 - ★ Wie heißt die Landeshauptstadt von Hessen? => Wiesbaden

@@ -40,7 +40,7 @@ Luft besteht aus **Stickstoff (ca. 78 %)**, **Sauerstoff (ca. 21 %)**, **Edelgas
 Luftverschmutzung durch **Abgase**, **Feinstaub**, **Heizung**, **Industrie**. Gesunde Luft ist wichtig. Hilfen: Fahrrad/Bus, weniger Heizen, **Bäume** pflanzen, Luftqualität messen, **Luftschadstoffe** begrenzen. **Rauchen** belastet die Luft.
 
 ### Atmung und Verbrennung
-Menschen atmen Sauerstoff ein und Kohlenstoffdioxid aus. **Verbrennung** braucht Sauerstoff (Kerze unter Glas erlischt). **Pflanzen** nehmen Kohlenstoffdioxid auf und geben Sauerstoff ab.
+Menschen atmen Sauerstoff ein und Kohlenstoffdioxid aus. **Verbrennung** braucht Sauerstoff (Kerze unter Glas erlischt). **Pflanzen** atmen ebenfalls, nehmen aber bei Licht für die **Fotosynthese** Kohlenstoffdioxid auf und geben dabei mehr Sauerstoff ab, als sie verbrauchen.
 
 ## Typische Fehler
 - „Das Glas ist leer“ – es ist voller Luft.
