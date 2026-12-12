@@ -21,6 +21,15 @@ export function speed(set, ctx){
   if(!on || !on.length || on.some(t => !TAGS.includes(t))) on = [...TAGS];
   const pool = () => set.items.map((it, i) => i).filter(i => !TAGS.length || on.includes(set.items[i].tag));
 
+  // gemischt: jede gewählte Zeit gleich oft, egal wie viele Verben sie hat; ohne Wiederholung, bis alle dran waren
+  function mixOrder(){
+    const ids = pool();
+    if(on.length < 2 || !TAGS.length) return shuffle(ids);
+    const q = on.map(t => shuffle(ids.filter(i => set.items[i].tag === t)));
+    const out = [];
+    for(let r = 0; r < Math.max(...q.map(x => x.length)); r++) out.push(...shuffle(q.map(x => x[r % x.length])));
+    return out;
+  }
   function idle(res){
     const runs = store.blitzRuns(key), best = runs.length ? Math.max(...runs.map(x => x.streak || 0)) : 0;
     const info = [`${SEC} Sekunden`, `Rekord ${store.best(key)}`, runs.length && `${runs.length} ${runs.length === 1 ? 'Runde' : 'Runden'}`, best && `beste Serie ${best}`].filter(Boolean).join(' · ');
@@ -35,7 +44,7 @@ export function speed(set, ctx){
       <div class="sp-info">${esc(info)}</div></div>`;
   }
   function next(){
-    if(st.pos >= st.order.length){ st.order = shuffle(pool()); st.pos = 0; }
+    if(st.pos >= st.order.length){ st.order = mixOrder(); st.pos = 0; }
     const it = set.items[st.order[st.pos]];
     const top = `<div class="sp-top"><div class="sp-time"><i style="width:${st.left / SEC * 100}%"></i><b>${st.left}</b></div>
       <span class="sp-n ok">${icon('check')}${st.ok}</span><span class="sp-n bad">${icon('x')}${st.bad}</span>${st.streak > 1 ? `<span class="sp-n streak">${st.streak}er-Serie</span>` : ''}</div>`;
@@ -54,7 +63,7 @@ export function speed(set, ctx){
   }
   function answer(ok){
     const it = set.items[st.order[st.pos]];
-    st.last = { ok, q: (on.length === 1 && it.plain ? it.plain : it.prompt) ?? it.question, sol: [].concat(it.answer ?? it.options?.[it.correctIndex])[0] };
+    st.last = { ok, q: (on.length === 1 && it.plain ? it.plain : it.prompt) ?? it.question, sol: [].concat(it.answer ?? it.options?.[it.correctIndex]).join(' / ') };
     if(ok){ st.ok++; st.streak++; st.maxStreak = Math.max(st.maxStreak || 0, st.streak); } else { st.bad++; st.streak = 0; }
     st.pos++; next();
   }
@@ -68,7 +77,7 @@ export function speed(set, ctx){
   }
   card.body.addEventListener('click', e => {
     if(e.target.closest('[data-go]')){
-      st = { order: shuffle(pool()), pos: 0, ok: 0, bad: 0, streak: 0, left: SEC, last: null };
+      st = { order: mixOrder(), pos: 0, ok: 0, bad: 0, streak: 0, left: SEC, last: null };
       st.timer = setInterval(() => {
         if(!card.el.isConnected){ clearInterval(st.timer); return; }
         st.left--;
