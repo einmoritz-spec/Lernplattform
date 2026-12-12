@@ -271,3 +271,90 @@ def smartphone(x, y, s=1):
 
 bild("frueher", "sachunterricht", boden_linie(176) + telefon_alt(84, 174, 1.05) + L(150, 30, 150, 170, "#d6cfc2", 2, ' stroke-dasharray="6 6"') + smartphone(220, 174, 1.1)
      + T("früher", 84, 196, 16, "#6b7280", "middle", 800) + T("heute", 220, 196, 16, "#6b7280", "middle", 800), 300, 204)
+
+
+# ---------------------------------------------------------------- Schulgarten
+def tomatenpflanze(x, y, s=1):
+    o = R(-4, -110, 6, 110, "#b98a56", 2, INK, 1.8) + P("M0 0 Q-6 -50 2 -100", "none", "#2f8a4f", 3.4)
+    for yy, sg in [(-30, 1), (-54, -1), (-78, 1)]:
+        o += G(P("M0 0 Q12 -12 26 -6 Q14 6 0 0Z", "#43a868", INK, 1.8), 0, yy, 1, 0 if sg > 0 else 180)
+    for tx, ty, r in [(14, -40, 9), (-16, -64, 8), (12, -88, 7)]:
+        o += C_(tx, ty, r, "#e2513b", INK, 2) + P(f"M{tx-4} {ty-r+1} l4 3 l4 -3", "none", "#2f8a4f", 2) + C_(tx - r * .35, ty - r * .3, r * .22, "#ffffff", None, extra=' opacity=".6"')
+    return G(o, x, y, s)
+
+
+bild("apfelbaum", "schulgarten", wiese(178) + baum(130, 182, 1.1, fruechte="#e2513b") + apfel(220, 176, 11) + apfel(246, 180, 9, "#9bc53d") + biene(242, 70, .8, -10))
+bild("blumen", "schulgarten", wiese(178) + sonnenblume(60, 186, .95, 150) + tulpe(130, 188, 1.1, "#e2513b") + tulpe(166, 188, 1.0, "#ffc93c")
+     + tulpe(200, 188, 1.1, "#8b5cf6") + blume(250, 190, 1.0, "#ef6f8f", "#ffd45c", 80) + gras(100, 190) + gras(230, 192))
+bild("gemuesebeet", "schulgarten", erde(150, "#a8774a") + "".join(salat(x, 156, .8) for x in (40, 96)) + "".join(G(moehre(0, 0, .8), x, 160) for x in (148, 174, 200))
+     + tomatenpflanze(258, 168, .95))
+
+
+def korb(x, y, s=1):
+    o = P("M-70 -40 L-56 0 H56 L70 -40Z", "#d9a05a", INK, 2.5)
+    o += "".join(L(-64 + i * 16, -40, -52 + i * 13.5, 0, "#a8702e", 1.8) for i in range(1, 8)) + "".join(L(-66, -40 + i * 10, 66, -40 + i * 10, "#a8702e", 1.6) for i in range(1, 4))
+    o += R(-74, -46, 148, 10, "#c98a4a", 5, INK, 2.4)
+    o += P("M-50 -46 Q0 -110 50 -46", "none", INK, 8) + P("M-50 -46 Q0 -110 50 -46", "none", "#c98a4a", 4)
+    return G(o, x, y, s)
+
+
+bild("ernte", "schulgarten", boden_linie(184) + korb(150, 182, 1.2).replace("<g transform", "<g id='k' transform", 0)
+     + apfel(110, 116, 16) + apfel(150, 108, 15, "#9bc53d") + G(moehre(0, 0, .9), 188, 100, 1, 220) + C_(176, 120, 12, "#e2513b", INK, 2.2)
+     + brokkoli(128, 132, .9) + kartoffel(196, 130, .7) + korb(150, 182, 1.2).replace('fill="#c98a4a" stroke="#1e2633" stroke-width="2.4"', 'fill="#c98a4a" stroke="#1e2633" stroke-width="2.4"').split("</g>")[0][:0])
+
+
+def spaten(x, y, s=1, rot=0):
+    o = R(-4, -150, 8, 110, "#b98a56", 3, INK, 2.2) + P("M-14 -160 H14 V-150 H-14Z", "#b98a56", INK, 2.2)
+    o += P("M-20 -40 H20 V-4 Q0 12 -20 -4Z", "#9aa3ad", INK, 2.4) + P("M-12 -32 V-6", "none", "#e6eaee", 3)
+    return G(o, x, y, s, rot)
+
+
+def harke(x, y, s=1, rot=0):
+    o = R(-4, -160, 8, 140, "#b98a56", 3, INK, 2.2) + R(-34, -24, 68, 8, "#9aa3ad", 3, INK, 2.2)
+    o += "".join(L(-30 + i * 10, -16, -30 + i * 10, 0, INK, 3) for i in range(7))
+    return G(o, x, y, s, rot)
+
+
+bild("geraete", "schulgarten", boden_linie(186) + spaten(58, 186, 1.0, -4) + harke(116, 186, 1.0, 4) + giesskanne(200, 186, 1.0))
+bild("keimung", "schulgarten", erde(110, "#a8774a") + E(46, 150, 12, 8, "#d9a86a", INK, 2)
+     + G(E(0, 0, 12, 8, "#d9a86a", INK, 2) + P("M0 6 Q-4 16 -2 24", "none", "#f6ecd8", 2.4), 110, 150)
+     + G(E(0, 0, 12, 8, "#d9a86a", INK, 2) + P("M0 6 Q-6 18 -4 30 M2 6 Q8 16 10 24", "none", "#f6ecd8", 2.4) + P("M0 -6 Q-2 -24 2 -40", "none", "#2f8a4f", 3) + G(P("M0 0 Q-10 -10 -20 -6 Q-10 2 0 0Z", "#5fbf5a", INK, 1.8), 2, -40), 180, 150)
+     + G(E(0, 0, 12, 8, "#d9a86a", INK, 2) + P("M0 6 Q-6 20 -6 34 M2 6 Q10 18 14 28", "none", "#f6ecd8", 2.4), 250, 150)
+     + G(P("M0 -6 Q-2 -40 0 -74", "none", "#2f8a4f", 3.2) + P("M0 -72 Q-26 -84 -30 -66 Q-14 -60 0 -72Z", "#5fbf5a", INK, 2) + P("M0 -72 Q26 -88 32 -70 Q14 -62 0 -72Z", "#5fbf5a", INK, 2), 250, 150)
+     + "".join(G(P("M0 -12 C-6 -2 -6 4 0 6 C6 4 6 -2 0 -12Z", "#4a90e2", INK, 1.6), x, y) for x, y in [(40, 40), (70, 62)]))
+
+
+def wurm(x, y, s=1):
+    return G(P("M-40 0 Q-30 -12 -20 0 T0 0 T20 0 T36 -2", "none", INK, 8) + P("M-40 0 Q-30 -12 -20 0 T0 0 T20 0 T36 -2", "none", "#e8919a", 5)
+             + C_(36, -3, 1.4, INK, None), x, y, s)
+
+
+bild("kompost", "schulgarten", erde(150, "#c9a27a") + P("M40 152 C50 80 250 80 260 152Z", "#7a5232", INK, 2.5)
+     + G(P("M0 0 Q9 -7 20 0 Q9 7 0 0Z", "#f08a3c", INK, 1.8), 90, 112, 1, -20) + G(P("M0 0 Q9 -7 20 0 Q9 7 0 0Z", "#ffc93c", INK, 1.8), 190, 104, 1, 30)
+     + apfel(140, 100, 9, "#c9a23a") + G(P("M-14 0 Q0 -10 14 0 Q0 6 -14 0Z", "#f6ecd8", INK, 1.8), 210, 128) + G(P("M0 0 L18 -6 L14 4Z", "#9bc53d", INK, 1.6), 100, 132)
+     + wurm(120, 178, .9) + wurm(220, 186, .6))
+
+
+def topf(x, y, s=1, inhalt=""):
+    return G(inhalt + P("M-30 -44 L-24 0 H24 L30 -44Z", "#d9784a", INK, 2.5) + R(-34, -52, 68, 12, "#c8683a", 3, INK, 2.4), x, y, s)
+
+
+bild("kraeuter", "schulgarten", boden_linie(178)
+     + topf(64, 176, 1, "".join(P(f"M{dx} -50 L{dx*1.6} -110", "none", "#3f9a4a", 3.4) for dx in (-12, -6, 0, 6, 12)))
+     + topf(150, 176, 1, "".join(G(E(0, -8, 8, 12, "#5fbf5a", INK, 1.8), lx, ly, 1, r) for lx, ly, r in [(-14, -64, -30), (14, -66, 30), (0, -80, 0), (-8, -96, -20), (10, -98, 20)]) + P("M0 -50 Q-2 -80 0 -100", "none", "#2f8a4f", 2.4))
+     + topf(236, 176, 1, "".join(C_(lx, ly, 7, "#3f9a4a", INK, 1.8) for lx, ly in [(-14, -62), (0, -70), (14, -62), (-8, -82), (8, -84), (0, -96)])))
+bild("nuetzlinge", "schulgarten", wiese(176) + G(R(-36, -110, 72, 110, "#c98a4a", 4, INK, 2.5) + P("M-44 -106 L0 -136 L44 -106Z", "#e2513b", INK, 2.5)
+     + "".join(C_(-22 + (i % 4) * 14.6, -94 + (i // 4) * 14, 4.2, "#4a3020", None) for i in range(20)) + R(-28, -26, 56, 14, "#e8d0aa", 2, INK, 1.8)
+     + "".join(L(-26 + i * 6, -24, -26 + i * 6, -14, "#a8702e", 1.4) for i in range(9)), 230, 178)
+     + igel(92, 176, .9) + marienkaefer(150, 70, .9, -30) + G(P("M0 0 Q9 -7 20 0 Q9 7 0 0Z", "#43a868", INK, 2), 132, 86, 1, 10) + biene(60, 60, .8, 8))
+
+
+def tuete(x, y, s=1):
+    o = R(-50, -130, 100, 130, "#f2e3c4", 4, INK, 2.5) + P("M-50 -130 L0 -100 L50 -130", "none", INK, 2)
+    o += R(-36, -88, 72, 60, "#ffffff", 6, INK, 2) + sonnenblume(0, -36, .55, 60)
+    o += R(-36, -22, 72, 10, "#e2513b", 3, None)
+    return G(o, x, y, s)
+
+
+bild("samentuete", "schulgarten", boden_linie(184) + tuete(110, 182, 1.15)
+     + "".join(G(E(0, 0, 5, 9, "#3b3b3b", INK, 1.2) + L(0, -6, 0, 6, "#ffffff", 1.4), x, y, 1, r) for x, y, r in [(196, 170, -20), (214, 176, 30), (232, 166, 10), (204, 154, 60), (250, 176, -40), (226, 182, 80)]))
