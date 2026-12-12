@@ -175,6 +175,35 @@
    ]
   },
   {
+   "title": "Grundlagen 4",
+   "items": [
+    {
+     "statement": "'nervous' means 'nervös'.",
+     "true": true
+    },
+    {
+     "statement": "'high school' means 'Hochschule'.",
+     "true": false
+    },
+    {
+     "statement": "'pickle' means 'Essiggurke'.",
+     "true": true
+    },
+    {
+     "statement": "'tag' means 'Tag'.",
+     "true": false
+    },
+    {
+     "statement": "'where' means 'wo'.",
+     "true": true
+    },
+    {
+     "statement": "'build' means 'Bild'.",
+     "true": false
+    }
+   ]
+  },
+  {
    "title": "Fortgeschritten 1",
    "items": [
     {
@@ -384,6 +413,84 @@
    ]
   },
   {
+   "title": "Fortgeschritten 6",
+   "items": [
+    {
+     "statement": "'personal' means 'persönlich'.",
+     "true": true
+    },
+    {
+     "statement": "'pregnant' means 'prägnant'.",
+     "true": false
+    },
+    {
+     "statement": "'local' means 'örtlich'.",
+     "true": true
+    },
+    {
+     "statement": "'murder' means 'Mörder'.",
+     "true": false
+    },
+    {
+     "statement": "'pony' can mean 'Pony (Frisur)'.",
+     "true": false
+    },
+    {
+     "statement": "'ambulance' means 'Ambulanz'.",
+     "true": false
+    },
+    {
+     "statement": "'action' means 'Handlung'.",
+     "true": true
+    },
+    {
+     "statement": "'labour' means 'Labor'.",
+     "true": false
+    },
+    {
+     "statement": "'notice' means 'Aushang'.",
+     "true": true
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 7",
+   "items": [
+    {
+     "statement": "'technique' means 'Methode'.",
+     "true": true
+    },
+    {
+     "statement": "'director' means 'Direktor'.",
+     "true": false
+    },
+    {
+     "statement": "'fantasy' means 'Wunschtraum'.",
+     "true": true
+    },
+    {
+     "statement": "'novel' means 'Novelle'.",
+     "true": false
+    },
+    {
+     "statement": "'herd' means 'Herde'.",
+     "true": true
+    },
+    {
+     "statement": "'pass' means 'Pass'.",
+     "true": false
+    },
+    {
+     "statement": "'concern' means 'Sorge'.",
+     "true": true
+    },
+    {
+     "statement": "'control' means 'kontrollieren'.",
+     "true": false
+    }
+   ]
+  },
+  {
    "title": "Profi 1",
    "items": [
     {
@@ -506,6 +613,43 @@
     },
     {
      "statement": "'overhear' means 'überhören'.",
+     "true": false
+    }
+   ]
+  },
+  {
+   "title": "Profi 4",
+   "items": [
+    {
+     "statement": "'objective' means 'Ziel'.",
+     "true": true
+    },
+    {
+     "statement": "'fraction' means 'Fraktion'.",
+     "true": false
+    },
+    {
+     "statement": "'spleen' means 'Milz'.",
+     "true": true
+    },
+    {
+     "statement": "'promotion' means 'Promotion'.",
+     "true": false
+    },
+    {
+     "statement": "'probe' means 'Sonde'.",
+     "true": true
+    },
+    {
+     "statement": "'massive' means 'massiv'.",
+     "true": false
+    },
+    {
+     "statement": "'parole' means 'Bewährung'.",
+     "true": true
+    },
+    {
+     "statement": "'sect' means 'Sekt'.",
      "true": false
     }
    ]

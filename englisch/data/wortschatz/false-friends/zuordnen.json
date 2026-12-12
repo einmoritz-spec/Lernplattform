@@ -196,6 +196,43 @@
    ]
   },
   {
+   "title": "Grundlagen 5",
+   "pairs": [
+    {
+     "left": "nervous",
+     "right": "nervös"
+    },
+    {
+     "left": "high school",
+     "right": "weiterführende Schule"
+    },
+    {
+     "left": "pickle",
+     "right": "Essiggurke"
+    },
+    {
+     "left": "tag",
+     "right": "Etikett"
+    },
+    {
+     "left": "where",
+     "right": "wo"
+    },
+    {
+     "left": "build",
+     "right": "bauen"
+    },
+    {
+     "left": "become",
+     "right": "werden"
+    },
+    {
+     "left": "gift",
+     "right": "Geschenk"
+    }
+   ]
+  },
+  {
    "title": "Fortgeschritten 1",
    "pairs": [
     {
@@ -410,6 +447,80 @@
    ]
   },
   {
+   "title": "Fortgeschritten 7",
+   "pairs": [
+    {
+     "left": "personal",
+     "right": "persönlich"
+    },
+    {
+     "left": "pregnant",
+     "right": "schwanger"
+    },
+    {
+     "left": "local",
+     "right": "örtlich"
+    },
+    {
+     "left": "murder",
+     "right": "Mord"
+    },
+    {
+     "left": "pony",
+     "right": "Pony (Tier)"
+    },
+    {
+     "left": "ambulance",
+     "right": "Krankenwagen"
+    },
+    {
+     "left": "action",
+     "right": "Handlung"
+    },
+    {
+     "left": "labour",
+     "right": "Arbeit"
+    }
+   ]
+  },
+  {
+   "title": "Fortgeschritten 8",
+   "pairs": [
+    {
+     "left": "notice",
+     "right": "Aushang"
+    },
+    {
+     "left": "technique",
+     "right": "Methode"
+    },
+    {
+     "left": "director",
+     "right": "Regisseur/in"
+    },
+    {
+     "left": "fantasy",
+     "right": "Wunschtraum"
+    },
+    {
+     "left": "novel",
+     "right": "Roman"
+    },
+    {
+     "left": "herd",
+     "right": "Herde"
+    },
+    {
+     "left": "pass",
+     "right": "bestehen"
+    },
+    {
+     "left": "concern",
+     "right": "Sorge"
+    }
+   ]
+  },
+  {
    "title": "Profi 1",
    "pairs": [
     {
@@ -517,6 +628,43 @@
     {
      "left": "provision",
      "right": "Bereitstellung"
+    }
+   ]
+  },
+  {
+   "title": "Profi 4",
+   "pairs": [
+    {
+     "left": "objective",
+     "right": "Ziel"
+    },
+    {
+     "left": "fraction",
+     "right": "Bruchteil"
+    },
+    {
+     "left": "spleen",
+     "right": "Milz"
+    },
+    {
+     "left": "promotion",
+     "right": "Beförderung"
+    },
+    {
+     "left": "probe",
+     "right": "Sonde"
+    },
+    {
+     "left": "massive",
+     "right": "riesig"
+    },
+    {
+     "left": "parole",
+     "right": "Bewährung"
+    },
+    {
+     "left": "sect",
+     "right": "Sekte"
     }
    ]
   }

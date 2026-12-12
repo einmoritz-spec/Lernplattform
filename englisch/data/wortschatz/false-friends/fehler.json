@@ -214,6 +214,52 @@
    ]
   },
   {
+   "title": "Grundlagen 2 (Sätze)",
+   "items": [
+    {
+     "task": "This film is really nervous – I want to watch something else.",
+     "answers": [
+      "This film is really annoying – I want to watch something else.",
+      "This film is really annoying - I want to watch something else."
+     ]
+    },
+    {
+     "task": "After school I want to study at a high school in Berlin.",
+     "answers": [
+      "After school I want to study at a university in Berlin.",
+      "After school I want to study at university in Berlin."
+     ]
+    },
+    {
+     "task": "I have a big pickle on my nose.",
+     "answers": [
+      "I have a big spot on my nose.",
+      "I have a big pimple on my nose."
+     ]
+    },
+    {
+     "task": "Have a nice tag!",
+     "answers": [
+      "Have a nice day!"
+     ]
+    },
+    {
+     "task": "Where is that boy? – That's my brother.",
+     "answers": [
+      "Who is that boy? – That's my brother.",
+      "Who is that boy? - That's my brother."
+     ]
+    },
+    {
+     "task": "Look at this build – I painted it myself.",
+     "answers": [
+      "Look at this picture – I painted it myself.",
+      "Look at this picture - I painted it myself."
+     ]
+    }
+   ]
+  },
+  {
    "title": "Fortgeschritten (Sätze)",
    "items": [
     {
@@ -309,6 +355,113 @@
    ]
   },
   {
+   "title": "Fortgeschritten 2 (Sätze)",
+   "items": [
+    {
+     "task": "The personal of the hotel was very friendly.",
+     "answers": [
+      "The staff of the hotel was very friendly.",
+      "The staff of the hotel were very friendly.",
+      "The hotel staff was very friendly.",
+      "The hotel staff were very friendly."
+     ]
+    },
+    {
+     "task": "Her summary was short and pregnant.",
+     "answers": [
+      "Her summary was short and concise.",
+      "Her summary was short and to the point."
+     ]
+    },
+    {
+     "task": "Let's meet in a nice local in the old town.",
+     "answers": [
+      "Let's meet in a nice pub in the old town.",
+      "Let's meet in a nice restaurant in the old town."
+     ]
+    },
+    {
+     "task": "The police finally caught the murder.",
+     "answers": [
+      "The police finally caught the murderer."
+     ]
+    },
+    {
+     "task": "I want a new haircut with a pony.",
+     "answers": [
+      "I want a new haircut with a fringe.",
+      "I want a new haircut with bangs."
+     ]
+    },
+    {
+     "task": "The supermarket has a special action on apples this week.",
+     "answers": [
+      "The supermarket has a special offer on apples this week."
+     ]
+    },
+    {
+     "task": "The scientists work in a modern labour.",
+     "answers": [
+      "The scientists work in a modern laboratory.",
+      "The scientists work in a modern lab."
+     ]
+    },
+    {
+     "task": "I wrote a short notice on a piece of paper.",
+     "answers": [
+      "I wrote a short note on a piece of paper."
+     ]
+    },
+    {
+     "task": "I'm interested in computers and modern technique.",
+     "answers": [
+      "I'm interested in computers and modern technology."
+     ]
+    },
+    {
+     "task": "The director of our school gave a speech.",
+     "answers": [
+      "The head teacher of our school gave a speech.",
+      "The headteacher of our school gave a speech.",
+      "The principal of our school gave a speech.",
+      "The head of our school gave a speech."
+     ]
+    },
+    {
+     "task": "Children have a lot of fantasy.",
+     "answers": [
+      "Children have a lot of imagination."
+     ]
+    },
+    {
+     "task": "Don't forget your pass at the airport.",
+     "answers": [
+      "Don't forget your passport at the airport."
+     ]
+    },
+    {
+     "task": "My father works for a big car concern.",
+     "answers": [
+      "My father works for a big car company.",
+      "My father works for a big car corporation."
+     ]
+    },
+    {
+     "task": "The teacher controlled our homework.",
+     "answers": [
+      "The teacher checked our homework."
+     ]
+    },
+    {
+     "task": "Put the pan on the herd.",
+     "answers": [
+      "Put the pan on the cooker.",
+      "Put the pan on the stove."
+     ]
+    }
+   ]
+  },
+  {
    "title": "Profi (Sätze)",
    "items": [
     {
@@ -390,6 +543,117 @@
      "answers": [
       "I overlooked the mistake in the text, sorry.",
       "I missed the mistake in the text, sorry."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Profi 2 (Sätze)",
+   "items": [
+    {
+     "task": "I need a new objective for my camera.",
+     "answers": [
+      "I need a new lens for my camera."
+     ]
+    },
+    {
+     "task": "The Green fraction voted against the law.",
+     "answers": [
+      "The Green parliamentary group voted against the law."
+     ]
+    },
+    {
+     "task": "My uncle has a spleen – he collects old train tickets.",
+     "answers": [
+      "My uncle has a quirk – he collects old train tickets.",
+      "My uncle has an obsession – he collects old train tickets."
+     ]
+    },
+    {
+     "task": "She finished her promotion in chemistry last year.",
+     "answers": [
+      "She finished her doctorate in chemistry last year.",
+      "She finished her PhD in chemistry last year."
+     ]
+    },
+    {
+     "task": "The band has a probe every Friday.",
+     "answers": [
+      "The band has a rehearsal every Friday."
+     ]
+    },
+    {
+     "task": "The table is made of massive oak.",
+     "answers": [
+      "The table is made of solid oak."
+     ]
+    },
+    {
+     "task": "'Yes we can' was a famous election parole.",
+     "answers": [
+      "'Yes we can' was a famous election slogan."
+     ]
+    },
+    {
+     "task": "At midnight we drank a glass of sect.",
+     "answers": [
+      "At midnight we drank a glass of sparkling wine."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Scheinanglizismen 2 (Sätze)",
+   "items": [
+    {
+     "task": "I love films with a happy end.",
+     "answers": [
+      "I love films with a happy ending."
+     ]
+    },
+    {
+     "task": "After work I go to the fitness studio.",
+     "answers": [
+      "After work I go to the gym."
+     ]
+    },
+    {
+     "task": "I bought a new notebook with a fast processor.",
+     "answers": [
+      "I bought a new laptop with a fast processor."
+     ]
+    },
+    {
+     "task": "Let's play kicker in the youth club.",
+     "answers": [
+      "Let's play table football in the youth club.",
+      "Let's play foosball in the youth club."
+     ]
+    },
+    {
+     "task": "We picked up a tramper near Oxford.",
+     "answers": [
+      "We picked up a hitchhiker near Oxford."
+     ]
+    },
+    {
+     "task": "I get my rolls from the backshop at the station.",
+     "answers": [
+      "I get my rolls from the bakery at the station."
+     ]
+    },
+    {
+     "task": "Her neighbour is a messie – his flat is full of rubbish.",
+     "answers": [
+      "Her neighbour is a hoarder – his flat is full of rubbish.",
+      "Her neighbour is a hoarder - his flat is full of rubbish."
+     ]
+    },
+    {
+     "task": "A streetworker helps young people in our area.",
+     "answers": [
+      "An outreach worker helps young people in our area.",
+      "A youth worker helps young people in our area."
      ]
     }
    ]
