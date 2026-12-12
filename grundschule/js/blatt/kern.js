@@ -258,6 +258,21 @@ const LINEATUR = {
   "k5": { name: "Karo 5 mm", kurz: "▦5", raster: 5, karo: 5 },
   "0": { name: "ohne Linien", kurz: "leer", raster: 10 },
 };
+/* Eigene Linienabstände je Blatt: doc.s.lm<Art><ob|mi|un|ab> (mm); verändert LINEATUR an Ort und Stelle */
+const LIN_STD = JSON.parse(JSON.stringify(LINEATUR));
+function linStd(art) { const l = LIN_STD[art]; if (!l) return null; if (l.sys) { const [ob, mi, un] = l.sys; return { ob, mi, un, ab: l.raster - ob - mi - un }; } return l.einfach ? { ab: l.raster } : null; }
+function setzeLinEigen(s = {}) {
+  let sig = "";
+  for (const art of Object.keys(LIN_STD)) {
+    const std = LIN_STD[art], l = LINEATUR[art], m = linStd(art);
+    if (!m) continue;
+    const w = k => { const v = +s["lm" + art + k]; return v > 0 || (k === "ab" && v === 0 && std.sys) ? v : m[k]; };
+    if (std.sys) { l.sys = [w("ob"), w("mi"), w("un")]; l.raster = l.sys[0] + l.sys[1] + l.sys[2] + w("ab"); }
+    else l.raster = w("ab");
+    if (l.raster !== std.raster || (l.sys && l.sys.join() !== std.sys.join())) sig += art + ":" + l.raster + "/" + (l.sys || []).join(",") + ";";
+  }
+  return sig;
+}
 /* Zeichnet z Zeilen einer Lineatur, gibt {svg,h,grund:[y je Zeile],xh} zurück */
 function lineatur(art, w, z, o = {}) {
   const l = LINEATUR[art] || LINEATUR["2"];
@@ -342,5 +357,5 @@ function rechne(a) {
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
 return { PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
-  S, LINEATUR, lineatur, lineaturGroesse, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
+  S, LINEATUR, lineatur, lineaturGroesse, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
 })();
