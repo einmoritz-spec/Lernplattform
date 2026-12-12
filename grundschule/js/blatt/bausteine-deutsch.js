@@ -387,6 +387,7 @@ baustein("rechtschreibung", {
     { t: "lang", k: "text", l: "Wörter", zeilen: 8, gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 30, gen: true, wenn: d => d.modus !== "wortfamilie" },
     { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 3, wenn: d => d.modus !== "wortfamilie" },
+    { t: "an", k: "hinweis", l: "Auswahl klein anzeigen (d/t, ä/e …)", wenn: d => d.modus !== "wortfamilie" },
     { t: "zahl", k: "zeilen", l: "Schreibzeilen je Wort", min: 1, max: 8, wenn: d => d.modus === "wortfamilie" }, { t: "wuerfel", l: "Neu mischen" }],
   gen(d) {
     if (!d.text || Object.values(LISTEN).includes(d.text)) d.text = LISTEN[d.modus];
@@ -422,7 +423,7 @@ baustein("rechtschreibung", {
       svg += S.linie(xp + .3, bl + 1, xp + lw - .3, bl + 1, { d: .3 });
       if (c.loes) svg += txt(xp + lw / 2, bl, luecke, { ...o, farbe: L, anchor: "mitte" });
       xp += lw; svg += txt(xp, bl, hinten, o); xp += txtBreite(hinten, o);
-      svg += txt(xp + 2, bl - fs * PT * .55, wahl, { fam: c.fam, size: fs * .6, farbe: FARBE.grau });
+      if (d.hinweis) svg += txt(xp + 2, bl - fs * PT * .55, wahl, { fam: c.fam, size: fs * .6, farbe: FARBE.grau });
       const ax = Math.max(xp + 14, xx + cw * .45);
       if (d.modus === "verlaengern" || verwandt || d.modus === "ableiten") {
         const ay = bl - fs * PT * .3, rechts = d.modus === "verlaengern";
