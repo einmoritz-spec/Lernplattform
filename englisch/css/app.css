@@ -1237,6 +1237,33 @@ body.home .tabs{visibility:hidden}
 .fmt-bar.open .fmt:not(.active):hover{background:var(--surface-2)}
 .fmt.active .fmt-t,.fmt.active{color:var(--ink)}
 
+/* Runden auf allen Bildschirmen: aktive Runde mit Pfeil, aufgeklappt alle untereinander */
+.rt-bar{padding:0 14px 0 10px;gap:0 12px;flex-wrap:nowrap;align-items:center}
+.rt-tabs{display:flex;flex-wrap:nowrap;gap:0;flex:1 1 auto;min-width:0;align-items:center}
+.rt{display:none;box-sizing:border-box;padding:12px 8px;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.rt.on{display:flex;flex:0 1 auto}
+.rt.on::after{display:none}
+.rt-tabs .fold-btn{display:grid;place-items:center;flex:none;height:44px;width:36px;border:0;background:none;color:var(--muted);cursor:pointer;padding:0}
+.rt-tabs .fold-btn svg{width:20px;height:20px;transition:transform .15s}
+.rt-tabs.open .fold-btn svg{transform:rotate(180deg)}
+.rt-tabs.open{flex-wrap:wrap;padding-bottom:4px;max-width:560px}
+.rt-tabs.open .rt{display:flex;flex:0 0 100%;order:1;white-space:normal;border-top:1px solid var(--line);color:var(--ink)}
+.rt-tabs.open .rt:not(.on):hover{background:var(--surface-2)}
+.rt-tabs.open .rt.on{order:0;flex:0 0 calc(100% - 36px);border-top:0}
+.rt-tabs.open .fold-btn{order:0}
+.rt-bar:has(.rt-tabs.open) .rt-side{display:none}
+.rt-side{width:auto;margin-left:auto;padding:0;align-self:center;gap:10px}
+
+/* Kopf der Eintragsseiten: Zurück-Knopf und Überschrift in einer Zeile */
+.ph-title{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;min-width:0}
+.ph-title .lp-back{margin:0}
+.ph-title .meta{flex-basis:100%}
+.page-head:has(.ph-title){margin-bottom:16px}
+/* Format-Auswahl und Schwierigkeit in einer Zeile */
+.topic-bar{display:flex;align-items:flex-start;gap:10px 16px;flex-wrap:wrap;margin:0 0 16px}
+.topic-bar .fmt-bar{flex:1 1 300px;margin:0}
+.topic-bar .levels{flex:none;margin-top:3px}
+
 /* =========================================================================
    Handy (bis 700 px): eigene Ansicht
    Reiter als Leiste unten, Unterbereiche umbrechend unter der Kopfzeile,
@@ -1316,6 +1343,12 @@ body.home .tabs{visibility:hidden}
   .ex-head{flex-wrap:wrap;gap:6px 10px}
   .ex-head h3{font-size:17px}
   .levels{width:100%}
+  .topic-bar .levels{flex:1 1 100%;margin:0}
+  .rt-bar{padding:0 6px 0 4px;gap:0 8px}
+  .rt{font-size:14.5px}
+  .rt-prog{display:none}
+  .ph-title{gap:4px 10px}
+  .ph-title .lp-back{padding:5px 11px 5px 6px}
   .level{flex:1;padding:7px 4px;text-align:center}
   .item{gap:8px;line-height:2.1}
   .blank{min-width:72px}
@@ -1358,21 +1391,6 @@ body.home .tabs{visibility:hidden}
   .ex-foot{gap:6px}
   .card.ex > .ex-foot{margin:18px -14px -16px;padding:12px 14px}
   .ex-foot .btn{padding:0 13px;font-size:15px}
-
-  /* Runden: ebenso eine Zeile, daneben nur der Stand */
-  .rt-bar{padding:0 6px 0 4px;gap:0 8px;flex-wrap:nowrap;align-items:center}
-  .rt-tabs{display:flex;flex-wrap:nowrap;gap:0;flex:1 1 auto;min-width:0}
-  .rt{display:none;box-sizing:border-box;padding:12px 8px;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-  .rt.on{display:flex;flex:1 1 auto}
-  .rt.on::after{display:none}
-  .rt-tabs .fold-btn{height:44px;width:36px}
-  .rt-tabs.open{flex-wrap:wrap}
-  .rt-tabs.open .rt{display:flex;flex:0 0 100%;order:1;white-space:normal;border-top:1px solid var(--line)}
-  .rt-tabs.open .rt.on{order:0;flex:0 0 calc(100% - 36px);border-top:0}
-  .rt-tabs.open .fold-btn{order:0}
-  .rt-bar:has(.rt-tabs.open) .rt-side{display:none}
-  .rt-side{width:auto;margin-left:auto;padding:0;align-self:center;gap:6px}
-  .rt-prog{display:none}
 
   /* Filter in Bereichen: zwei Auswahlfelder statt Chip-Reihe */
   .ar-filter > button,.ar-filter > .sep{display:none}
