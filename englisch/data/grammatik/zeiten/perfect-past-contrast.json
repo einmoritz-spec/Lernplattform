@@ -1,0 +1,2054 @@
+{
+ "id": "perfect-past-contrast",
+ "title": "Present Perfect vs. Simple Past",
+ "grade": 7,
+ "explanation": "perfect-past-contrast.html",
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "I ___ (see) that film last year.",
+     "answers": [
+      "saw"
+     ]
+    },
+    {
+     "sentence": "She ___ (never / be) to New York.",
+     "answers": [
+      "has never been"
+     ]
+    },
+    {
+     "sentence": "We ___ (visit) our grandparents yesterday.",
+     "answers": [
+      "visited"
+     ]
+    },
+    {
+     "sentence": "___ (you / finish) your homework yet?",
+     "answers": [
+      "have you finished"
+     ]
+    },
+    {
+     "sentence": "We ___ (visit) Rome in 2018.",
+     "answers": [
+      "visited"
+     ]
+    },
+    {
+     "sentence": "I ___ (visit) Rome last summer.",
+     "answers": [
+      "visited"
+     ]
+    },
+    {
+     "sentence": "She ___ (never / try) sushi.",
+     "answers": [
+      "has never tried"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We ___ (see) that film on Tuesday.",
+     "answers": [
+      "saw"
+     ]
+    },
+    {
+     "sentence": "___ (you / finish) breakfast yet?",
+     "answers": [
+      "have you finished"
+     ]
+    },
+    {
+     "sentence": "They ___ (move) to Spain in 2021.",
+     "answers": [
+      "moved"
+     ]
+    },
+    {
+     "sentence": "I ___ (visit) the castle two years ago.",
+     "answers": [
+      "visited"
+     ]
+    },
+    {
+     "sentence": "She ___ (never / be) on a plane.",
+     "answers": [
+      "has never been"
+     ]
+    },
+    {
+     "sentence": "We ___ (watch) that show last night.",
+     "answers": [
+      "watched"
+     ]
+    },
+    {
+     "sentence": "They ___ (buy) a new car in March.",
+     "answers": [
+      "bought"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (see) that film last week.",
+     "answers": [
+      "saw"
+     ]
+    },
+    {
+     "sentence": "I ___ (see) that film – it's great!",
+     "answers": [
+      "have seen",
+      "'ve seen"
+     ]
+    },
+    {
+     "sentence": "She ___ (lose) her keys yesterday.",
+     "answers": [
+      "lost"
+     ]
+    },
+    {
+     "sentence": "Oh no! I ___ (lose) my keys.",
+     "answers": [
+      "have lost",
+      "'ve lost"
+     ]
+    },
+    {
+     "sentence": "We ___ (be) to Italy in 2019.",
+     "answers": [
+      "were",
+      "went"
+     ]
+    },
+    {
+     "sentence": "We ___ (be) to Italy three times.",
+     "answers": [
+      "have been",
+      "'ve been"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Two days ago I ___ (meet) Tom.",
+     "answers": [
+      "met"
+     ]
+    },
+    {
+     "sentence": "I ___ (already / meet) Tom.",
+     "answers": [
+      "have already met",
+      "'ve already met"
+     ]
+    },
+    {
+     "sentence": "___ you ever ___ (eat) sushi?",
+     "blanks": [
+      [
+       "Have"
+      ],
+      [
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "sentence": "When ___ you ___ (eat) sushi for the first time?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "eat"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (just / come) home.",
+     "answers": [
+      "has just come",
+      "'s just come"
+     ]
+    },
+    {
+     "sentence": "She ___ (come) home at six.",
+     "answers": [
+      "came"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (not / finish) my homework yet.",
+     "answers": [
+      "haven't finished",
+      "have not finished"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / finish) my homework last night.",
+     "answers": [
+      "didn't finish",
+      "did not finish"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / call) me yesterday.",
+     "answers": [
+      "didn't call",
+      "did not call"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / call) me since Monday.",
+     "answers": [
+      "hasn't called",
+      "has not called"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / go) out last weekend.",
+     "answers": [
+      "didn't go",
+      "did not go"
+     ]
+    },
+    {
+     "sentence": "We ___ (never / go) out on a school night.",
+     "answers": [
+      "have never gone",
+      "'ve never gone"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "You can't speak to him now — he ___ (already / leave) the house.",
+     "answers": [
+      "has already left",
+      "'s already left"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / see) her since Monday.",
+     "answers": [
+      "haven't seen"
+     ]
+    },
+    {
+     "sentence": "When ___ (you / start) learning English?",
+     "answers": [
+      "did you start"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / read) that book yet.",
+     "answers": [
+      "hasn't read"
+     ]
+    },
+    {
+     "sentence": "He ___ (already / send) the email.",
+     "answers": [
+      "has already sent"
+     ]
+    },
+    {
+     "sentence": "They ___ (arrive) yesterday afternoon.",
+     "answers": [
+      "arrived"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (not / call) her since last week.",
+     "answers": [
+      "haven't called",
+      "have not called"
+     ]
+    },
+    {
+     "sentence": "When ___ (you / move) here?",
+     "answers": [
+      "did you move"
+     ]
+    },
+    {
+     "sentence": "They ___ (leave) early this morning.",
+     "answers": [
+      "left"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / see) that show since April.",
+     "answers": [
+      "haven't seen",
+      "have not seen"
+     ]
+    },
+    {
+     "sentence": "When ___ (she / start) her new job?",
+     "answers": [
+      "did she start"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / finish) the book yet.",
+     "answers": [
+      "hasn't finished",
+      "has not finished"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Have you ever been to Spain? – Yes, I ___ (go) there last summer.",
+     "answers": [
+      "went"
+     ]
+    },
+    {
+     "sentence": "___ you ___ (finish) your project? – Yes, I finished it on Sunday.",
+     "blanks": [
+      [
+       "Have"
+      ],
+      [
+       "finished"
+      ]
+     ]
+    },
+    {
+     "sentence": "Has Tom arrived? – Yes, he ___ (arrive) ten minutes ago.",
+     "answers": [
+      "arrived"
+     ]
+    },
+    {
+     "sentence": "When ___ you ___ (buy) that jacket?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "buy"
+      ]
+     ]
+    },
+    {
+     "sentence": "Have you seen my phone? – Yes, I ___ (see) it in the kitchen a minute ago.",
+     "answers": [
+      "saw"
+     ]
+    },
+    {
+     "sentence": "How long ___ you ___ (know) Anna?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "known"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (live) here for five years. (immer noch)",
+     "answers": [
+      "have lived",
+      "'ve lived"
+     ]
+    },
+    {
+     "sentence": "I ___ (live) in Bonn for five years. (jetzt nicht mehr)",
+     "answers": [
+      "lived"
+     ]
+    },
+    {
+     "sentence": "She ___ (start) school two years ago.",
+     "answers": [
+      "started"
+     ]
+    },
+    {
+     "sentence": "She ___ (be) at this school since 2023.",
+     "answers": [
+      "has been",
+      "'s been"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / see) each other for ages.",
+     "answers": [
+      "haven't seen",
+      "have not seen"
+     ]
+    },
+    {
+     "sentence": "My grandpa ___ (die) ten years ago.",
+     "answers": [
+      "died"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Guess what! I ___ (pass) my driving test!",
+     "answers": [
+      "have passed",
+      "'ve passed"
+     ]
+    },
+    {
+     "sentence": "Great! When ___ you ___ (take) it?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "take"
+      ]
+     ]
+    },
+    {
+     "sentence": "Our neighbours ___ (have) a baby!",
+     "answers": [
+      "have had",
+      "'ve had"
+     ]
+    },
+    {
+     "sentence": "Really? What ___ they ___ (call) her?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "call"
+      ]
+     ]
+    },
+    {
+     "sentence": "Someone ___ (steal) my bike!",
+     "answers": [
+      "has stolen",
+      "'s stolen"
+     ]
+    },
+    {
+     "sentence": "Oh no! Where ___ you ___ (leave) it?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "leave"
+      ]
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "We ___ (live) in this town for ten years now.",
+     "answers": [
+      "have lived",
+      "have been living"
+     ]
+    },
+    {
+     "sentence": "Shakespeare ___ (write) many famous plays.",
+     "answers": [
+      "wrote"
+     ]
+    },
+    {
+     "sentence": "I ___ (just / receive) an email from my pen pal.",
+     "answers": [
+      "have just received"
+     ]
+    },
+    {
+     "sentence": "___ (you / ever / try) sushi? — Yes, I ___ (try) it last summer.",
+     "blanks": [
+      [
+       "have you ever tried"
+      ],
+      [
+       "tried"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (work) here since January.",
+     "answers": [
+      "has worked",
+      "has been working"
+     ]
+    },
+    {
+     "sentence": "We ___ (know) him since we were teenagers.",
+     "answers": [
+      "have known"
+     ]
+    },
+    {
+     "sentence": "Newton ___ (discover) the laws of motion.",
+     "answers": [
+      "discovered"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (just / finish) my final exam.",
+     "answers": [
+      "have just finished"
+     ]
+    },
+    {
+     "sentence": "___ (you / ever / visit) Japan? — Yes, I ___ (go) there in 2019.",
+     "blanks": [
+      [
+       "have you ever visited",
+       "have you ever been to"
+      ],
+      [
+       "went"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (teach) here since 2016.",
+     "answers": [
+      "has taught",
+      "has been teaching"
+     ]
+    },
+    {
+     "sentence": "We ___ (be) neighbours for fifteen years now.",
+     "answers": [
+      "have been"
+     ]
+    },
+    {
+     "sentence": "Einstein ___ (develop) the theory of relativity.",
+     "answers": [
+      "developed"
+     ]
+    },
+    {
+     "sentence": "I ___ (just / submit) my application.",
+     "answers": [
+      "have just submitted"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (drink) three cups of coffee today.",
+     "answers": [
+      "have drunk",
+      "'ve drunk"
+     ]
+    },
+    {
+     "sentence": "I ___ (drink) a lot of coffee yesterday.",
+     "answers": [
+      "drank"
+     ]
+    },
+    {
+     "sentence": "It's 11 a.m. I ___ (not / see) Tom this morning.",
+     "answers": [
+      "haven't seen",
+      "have not seen"
+     ]
+    },
+    {
+     "sentence": "It's 3 p.m. I ___ (not / see) Tom this morning.",
+     "answers": [
+      "didn't see",
+      "did not see"
+     ]
+    },
+    {
+     "sentence": "We ___ (have) two tests this week.",
+     "answers": [
+      "have had",
+      "'ve had"
+     ]
+    },
+    {
+     "sentence": "We ___ (have) two tests last week.",
+     "answers": [
+      "had"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Shakespeare ___ (write) 37 plays.",
+     "answers": [
+      "wrote"
+     ]
+    },
+    {
+     "sentence": "My favourite author ___ (write) twelve books so far.",
+     "answers": [
+      "has written",
+      "'s written"
+     ]
+    },
+    {
+     "sentence": "Einstein ___ (win) the Nobel Prize in 1921.",
+     "answers": [
+      "won"
+     ]
+    },
+    {
+     "sentence": "Our team ___ (win) every match this season.",
+     "answers": [
+      "has won",
+      "'s won"
+     ]
+    },
+    {
+     "sentence": "My grandma ___ (travel) a lot when she was young.",
+     "answers": [
+      "travelled",
+      "traveled"
+     ]
+    },
+    {
+     "sentence": "My mum ___ (travel) to 30 countries.",
+     "answers": [
+      "has travelled",
+      "has traveled",
+      "'s travelled"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "What ___ you ___ (do) last weekend?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "do"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ (do) to your hair? It looks great!",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "done"
+      ]
+     ]
+    },
+    {
+     "sentence": "Where ___ you ___ (be)? I've been waiting for an hour!",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "been"
+      ]
+     ]
+    },
+    {
+     "sentence": "Where ___ you (be) yesterday at 6?",
+     "answers": [
+      "were"
+     ]
+    },
+    {
+     "sentence": "How many books ___ you ___ (read) this year?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "read"
+      ]
+     ]
+    },
+    {
+     "sentence": "Who ___ (paint) the Mona Lisa?",
+     "answers": [
+      "painted"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "I ___ (know) her for ten years — we ___ (meet) at primary school.",
+     "blanks": [
+      [
+       "have known",
+       "'ve known"
+      ],
+      [
+       "met"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (you / do) your homework yet? — Yes, I ___ (finish) it an hour ago.",
+     "blanks": [
+      [
+       "have you done"
+      ],
+      [
+       "finished"
+      ]
+     ]
+    },
+    {
+     "sentence": "Shakespeare ___ (write) 37 plays; my favourite author ___ (write) six novels so far.",
+     "blanks": [
+      [
+       "wrote"
+      ],
+      [
+       "has written",
+       "'s written"
+      ]
+     ]
+    },
+    {
+     "sentence": "When ___ (you / lose) your glasses?",
+     "answers": [
+      "did you lose"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / see) each other since the summer holidays.",
+     "answers": [
+      "haven't seen",
+      "have not seen"
+     ]
+    },
+    {
+     "sentence": "I ___ (just / speak) to Jane — she ___ (call) a minute ago.",
+     "blanks": [
+      [
+       "have just spoken",
+       "'ve just spoken"
+      ],
+      [
+       "called"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (know) Lisa since we ___ (be) five.",
+     "blanks": [
+      [
+       "have known",
+       "'ve known"
+      ],
+      [
+       "were"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (live) in Paris before she ___ (move) here.",
+     "blanks": [
+      [
+       "lived"
+      ],
+      [
+       "moved"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (ever / visit) Berlin? – Yes, I ___ (go) there in May.",
+     "blanks": [
+      [
+       "Have"
+      ],
+      [
+       "ever visited"
+      ],
+      [
+       "went"
+      ]
+     ]
+    },
+    {
+     "sentence": "Since he ___ (start) the new job, he ___ (be) much happier.",
+     "blanks": [
+      [
+       "started"
+      ],
+      [
+       "has been",
+       "'s been"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (lose) my phone yesterday and I ___ (not / find) it yet.",
+     "blanks": [
+      [
+       "lost"
+      ],
+      [
+       "haven't found",
+       "have not found"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "When ___ you ___ (start) learning English? – I ___ (learn) it for six years now.",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "start"
+      ],
+      [
+       "have learned",
+       "have learnt",
+       "'ve learned",
+       "'ve learnt"
+      ]
+     ]
+    },
+    {
+     "sentence": "It's the first time I ___ (ever / be) on a plane.",
+     "answers": [
+      "have ever been",
+      "'ve ever been"
+     ]
+    },
+    {
+     "sentence": "My dad ___ (work) for this company in 2010 and he still ___ (work) there.",
+     "blanks": [
+      [
+       "started"
+      ],
+      [
+       "works"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (just / have) lunch, so we aren't hungry.",
+     "answers": [
+      "have just had",
+      "'ve just had"
+     ]
+    },
+    {
+     "sentence": "They ___ (get) married last year, so they ___ (be) married for a year now.",
+     "blanks": [
+      [
+       "got"
+      ],
+      [
+       "have been",
+       "'ve been"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Zeitpunkt genannt oder nicht?",
+   "Signalwörter zuordnen",
+   "Verneinung"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Frage und Antwort",
+   "for, since, ago",
+   "Neuigkeiten erzählen"
+  ],
+  "schwer": [
+   "",
+   "",
+   "this morning, today, this week",
+   "Lebenserfahrung oder abgeschlossen?",
+   "Gemischte Fragen"
+  ],
+  "profi": [
+   "",
+   "Beide Zeiten in einem Satz",
+   "Typische Fallen"
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "I ___ him yesterday.",
+     "options": [
+      "have seen",
+      "saw"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ never been abroad.",
+     "options": [
+      "has",
+      "have"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We ___ to Spain in 2019.",
+     "options": [
+      "have gone",
+      "went"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ you finished your homework yet?",
+     "options": [
+      "Did",
+      "Have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "He ___ here since 2018.",
+     "options": [
+      "lived",
+      "has lived"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ that book last year.",
+     "options": [
+      "have read",
+      "read"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "She ___ never been to Egypt.",
+     "options": [
+      "has",
+      "have"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I ___ him at the party last night.",
+     "options": [
+      "have met",
+      "met"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ never tried snowboarding.",
+     "options": [
+      "has",
+      "have"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I ___ my homework yet.",
+     "options": [
+      "didn't finish",
+      "haven't finished",
+      "don't finish"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ to Italy in 2019.",
+     "options": [
+      "have gone",
+      "went",
+      "have been"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ you ever ___ a horse?",
+     "options": [
+      "Did … ride",
+      "Have … ridden",
+      "Do … ride"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Signalwörter",
+   "items": [
+    {
+     "question": "I ___ him yesterday.",
+     "options": [
+      "have seen",
+      "saw",
+      "see"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ him since Monday.",
+     "options": [
+      "didn't see",
+      "haven't seen",
+      "don't see"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ to London three times.",
+     "options": [
+      "went",
+      "has been",
+      "goes"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ to London in 2021.",
+     "options": [
+      "has been",
+      "went",
+      "has gone"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ just ___ lunch.",
+     "options": [
+      "did … have",
+      "have … had",
+      "are … having"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "When ___ you arrive?",
+     "options": [
+      "have",
+      "did",
+      "do"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Welche Zeit passt?",
+   "items": [
+    {
+     "question": "___ you ever ___ a famous person?",
+     "options": [
+      "Did … meet",
+      "Have … met",
+      "Do … meet"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Columbus ___ to America in 1492.",
+     "options": [
+      "has sailed",
+      "sailed",
+      "sails"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Oh no, I ___ my homework at home!",
+     "options": [
+      "left",
+      "have left",
+      "leave"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ my homework at home yesterday.",
+     "options": [
+      "have left",
+      "left",
+      "leave"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "How long ___ in this town?",
+     "options": [
+      "did you live",
+      "have you lived",
+      "do you live"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ married in 1995.",
+     "options": [
+      "have got",
+      "got",
+      "get"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Fallen",
+   "items": [
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I have bought this bike last year.",
+      "I bought this bike last year.",
+      "I buy this bike last year."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I know him for ten years.",
+      "I have known him for ten years.",
+      "I knew him since ten years."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "When have you finished?",
+      "When did you finish?",
+      "When you finished?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "She has went home.",
+      "She has gone home.",
+      "She gone home."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I have saw a whale.",
+      "Have you ever seen a whale?",
+      "Have you ever saw a whale?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "We have met two days ago.",
+      "We met two days ago.",
+      "We meet two days ago."
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "sort",
+   "title": "Signalwörter sortieren",
+   "instruction": "Ordne jede Karte der passenden Zeitform zu.",
+   "categories": [
+    "Simple Past",
+    "Present Perfect"
+   ],
+   "items": [
+    {
+     "text": "yesterday",
+     "cat": 0
+    },
+    {
+     "text": "already",
+     "cat": 1
+    },
+    {
+     "text": "two years ago",
+     "cat": 0
+    },
+    {
+     "text": "ever",
+     "cat": 1
+    },
+    {
+     "text": "last summer",
+     "cat": 0
+    },
+    {
+     "text": "yet",
+     "cat": 1
+    },
+    {
+     "text": "in 2015",
+     "cat": 0
+    },
+    {
+     "text": "so far",
+     "cat": 1
+    },
+    {
+     "text": "when I was young",
+     "cat": 0
+    },
+    {
+     "text": "just",
+     "cat": 1
+    }
+   ],
+   "subtitle": "Signalwörter sortieren"
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Mit yesterday: I have seen Tom.",
+     "answers": [
+      "I saw Tom yesterday.",
+      "Yesterday I saw Tom."
+     ]
+    },
+    {
+     "task": "Ohne Zeitangabe: She went to Paris last year. (ever?)",
+     "answers": [
+      "Has she ever been to Paris?"
+     ]
+    },
+    {
+     "task": "Frage mit When: He has bought a new car.",
+     "answers": [
+      "When did he buy a new car?"
+     ]
+    },
+    {
+     "task": "Mit since: I know her. (2019)",
+     "answers": [
+      "I have known her since 2019.",
+      "I've known her since 2019."
+     ]
+    },
+    {
+     "task": "Mit ago: They have moved. (two weeks)",
+     "answers": [
+      "They moved two weeks ago."
+     ]
+    },
+    {
+     "task": "Mit yet: Did you finish your project?",
+     "answers": [
+      "Have you finished your project yet?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I have seen him yesterday.",
+     "answers": [
+      "I saw him yesterday."
+     ]
+    },
+    {
+     "task": "Did you ever eat snails?",
+     "answers": [
+      "Have you ever eaten snails?"
+     ]
+    },
+    {
+     "task": "When have you arrived?",
+     "answers": [
+      "When did you arrive?"
+     ]
+    },
+    {
+     "task": "She lives here for ten years.",
+     "answers": [
+      "She has lived here for ten years."
+     ]
+    },
+    {
+     "task": "I have lost my phone last week.",
+     "answers": [
+      "I lost my phone last week."
+     ]
+    },
+    {
+     "task": "Shakespeare has written many plays.",
+     "answers": [
+      "Shakespeare wrote many plays."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Beide Zeiten",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I have never been to America.",
+    "We went to New York last year.",
+    "Have you finished your homework yet?",
+    "When did you finish your homework?",
+    "She has lived here since 2020.",
+    "He moved to Leipzig two years ago.",
+    "How long have you had your dog?",
+    "Did you see the match on Saturday?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Zeitangabe ändert die Zeit",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Mit yesterday: I have seen Tom.",
+     "answers": [
+      "I saw Tom yesterday.",
+      "Yesterday I saw Tom."
+     ]
+    },
+    {
+     "task": "Mit already: She finished her work.",
+     "answers": [
+      "She has already finished her work.",
+      "She's already finished her work."
+     ]
+    },
+    {
+     "task": "Mit last week: We have been to the zoo.",
+     "answers": [
+      "We went to the zoo last week.",
+      "Last week we went to the zoo."
+     ]
+    },
+    {
+     "task": "Mit ever (Frage): Did you play golf?",
+     "answers": [
+      "Have you ever played golf?"
+     ]
+    },
+    {
+     "task": "Mit two days ago: He has called me.",
+     "answers": [
+      "He called me two days ago."
+     ]
+    },
+    {
+     "task": "Mit since Monday: I didn't see her.",
+     "answers": [
+      "I haven't seen her since Monday.",
+      "I have not seen her since Monday."
+     ]
+    },
+    {
+     "task": "Frage mit When: You bought this phone.",
+     "answers": [
+      "When did you buy this phone?"
+     ]
+    },
+    {
+     "task": "Frage mit How long: You have known her.",
+     "answers": [
+      "How long have you known her?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Falsche Zeit",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I have seen him yesterday.",
+     "answers": [
+      "I saw him yesterday."
+     ]
+    },
+    {
+     "task": "When have you arrived?",
+     "answers": [
+      "When did you arrive?"
+     ]
+    },
+    {
+     "task": "I live here since 2015.",
+     "answers": [
+      "I have lived here since 2015.",
+      "I've lived here since 2015."
+     ]
+    },
+    {
+     "task": "Did you ever eat snails?",
+     "answers": [
+      "Have you ever eaten snails?"
+     ]
+    },
+    {
+     "task": "She has finished school in 2020.",
+     "answers": [
+      "She finished school in 2020."
+     ]
+    },
+    {
+     "task": "We didn't see him since Monday.",
+     "answers": [
+      "We haven't seen him since Monday.",
+      "We have not seen him since Monday."
+     ]
+    },
+    {
+     "task": "I have been to Paris last summer.",
+     "answers": [
+      "I went to Paris last summer.",
+      "I was in Paris last summer."
+     ]
+    },
+    {
+     "task": "How long do you know her?",
+     "answers": [
+      "How long have you known her?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Urlaubserinnerungen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I have been to Italy three times.",
+    "The last time I went there was in 2022.",
+    "We stayed in a tiny hotel in Florence.",
+    "Have you ever tried real Italian pizza?",
+    "I ate it every day when I was there."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Bewerbungsgespräch",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "How long have you worked as a waiter?",
+    "I have worked in restaurants for five years.",
+    "Where did you work before that?",
+    "I worked in a hotel in London.",
+    "Why did you leave that job?"
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Gespräch über Filme",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Have you seen the new Batman film yet?",
+    "Yes, I saw it last weekend.",
+    "I've never liked superhero films.",
+    "Did you go to the cinema with your brother?",
+    "He has already seen it twice."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Nachfragen: Wann genau?",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Nachfrage (When): I have been to Japan.",
+     "answers": [
+      "When did you go to Japan?"
+     ]
+    },
+    {
+     "task": "Nachfrage (Where): She has bought a new dress.",
+     "answers": [
+      "Where did she buy it?"
+     ]
+    },
+    {
+     "task": "Nachfrage (How): He has broken his leg.",
+     "answers": [
+      "How did he break it?"
+     ]
+    },
+    {
+     "task": "Nachfrage (Who … with): We have seen that film.",
+     "answers": [
+      "Who did you see it with?"
+     ]
+    },
+    {
+     "task": "Nachfrage (What … like): They have met the new teacher.",
+     "answers": [
+      "What was the new teacher like?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Erfahrung oder bestimmter Zeitpunkt",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Erfahrung (ever): You / climb / a mountain?",
+     "answers": [
+      "Have you ever climbed a mountain?"
+     ]
+    },
+    {
+     "task": "Zeitpunkt (last year): I / climb / Mount Snowdon",
+     "answers": [
+      "I climbed Mount Snowdon last year."
+     ]
+    },
+    {
+     "task": "Erfahrung (never): She / try / sushi",
+     "answers": [
+      "She has never tried sushi."
+     ]
+    },
+    {
+     "task": "Zeitpunkt (on Friday): She / try / sushi / for the first time",
+     "answers": [
+      "She tried sushi for the first time on Friday."
+     ]
+    },
+    {
+     "task": "Erfahrung (three times): We / be / to London",
+     "answers": [
+      "We have been to London three times."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Bestimmte Zeitangaben",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I have finished school in 2021.",
+     "answers": [
+      "I finished school in 2021."
+     ]
+    },
+    {
+     "task": "Did you ever play golf?",
+     "answers": [
+      "Have you ever played golf?"
+     ]
+    },
+    {
+     "task": "He has gone to the doctor yesterday.",
+     "answers": [
+      "He went to the doctor yesterday."
+     ]
+    },
+    {
+     "task": "When have you met your wife?",
+     "answers": [
+      "When did you meet your wife?"
+     ]
+    },
+    {
+     "task": "I didn't see him since last week.",
+     "answers": [
+      "I haven't seen him since last week."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Nachrichten und Neuigkeiten",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "Have you heard? Lisa has won the lottery! She has bought a car yesterday.",
+     "answers": [
+      "Have you heard? Lisa has won the lottery! She bought a car yesterday."
+     ]
+    },
+    {
+     "task": "The Prime Minister has arrived in Berlin two hours ago.",
+     "answers": [
+      "The Prime Minister arrived in Berlin two hours ago."
+     ]
+    },
+    {
+     "task": "I can't believe it – I have passed my driving test last week!",
+     "answers": [
+      "I can't believe it – I passed my driving test last week!"
+     ]
+    },
+    {
+     "task": "Neptune has been discovered in 1846.",
+     "answers": [
+      "Neptune was discovered in 1846."
+     ]
+    },
+    {
+     "task": "My uncle has visited us last Christmas.",
+     "answers": [
+      "My uncle visited us last Christmas."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Zeitangabe und Zeitform",
+   "instruction": "Ordne jede Karte der richtigen Gruppe zu.",
+   "categories": [
+    "Simple Past",
+    "Present Perfect"
+   ],
+   "items": [
+    {
+     "text": "yesterday",
+     "cat": 0
+    },
+    {
+     "text": "in 1999",
+     "cat": 0
+    },
+    {
+     "text": "last Christmas",
+     "cat": 0
+    },
+    {
+     "text": "two days ago",
+     "cat": 0
+    },
+    {
+     "text": "when I was a child",
+     "cat": 0
+    },
+    {
+     "text": "ever",
+     "cat": 1
+    },
+    {
+     "text": "so far",
+     "cat": 1
+    },
+    {
+     "text": "not … yet",
+     "cat": 1
+    },
+    {
+     "text": "since Monday",
+     "cat": 1
+    },
+    {
+     "text": "just",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Gilt es noch?",
+   "instruction": "Ordne jede Karte der richtigen Gruppe zu.",
+   "categories": [
+    "Gilt nicht mehr (Simple Past)",
+    "Gilt noch (Present Perfect)"
+   ],
+   "items": [
+    {
+     "text": "I lived in Hamburg for five years, then I moved.",
+     "cat": 0
+    },
+    {
+     "text": "I have lived in Hamburg for five years.",
+     "cat": 1
+    },
+    {
+     "text": "She worked at the bank until 2019.",
+     "cat": 0
+    },
+    {
+     "text": "She has worked at the bank since 2019.",
+     "cat": 1
+    },
+    {
+     "text": "We were friends at primary school.",
+     "cat": 0
+    },
+    {
+     "text": "We have been friends since primary school.",
+     "cat": 1
+    },
+    {
+     "text": "He had a beard when he was young.",
+     "cat": 0
+    },
+    {
+     "text": "He has had a beard for ages.",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Zuordnen",
+   "subtitle": "Frage und Antwort",
+   "instruction": "Verbinde, was zusammengehört.",
+   "pairs": [
+    {
+     "left": "Have you ever been to Scotland?",
+     "right": "Yes, I went there last year."
+    },
+    {
+     "left": "When did you go there?",
+     "right": "In August."
+    },
+    {
+     "left": "How long have you known Tom?",
+     "right": "Since we were ten."
+    },
+    {
+     "left": "Did you enjoy the party?",
+     "right": "Yes, it was great."
+    },
+    {
+     "left": "Have you finished your homework?",
+     "right": "Not yet."
+    },
+    {
+     "left": "What did you do last weekend?",
+     "right": "I visited my grandma."
+    }
+   ]
+  }
+ ],
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "My Travels",
+    "text": "I ___ to many countries. Last year we ___ to Norway. We ___ the fjords and ___ lots of waterfalls. But I ___ the Northern Lights – maybe next time!",
+    "blanks": [
+     [
+      "have been"
+     ],
+     [
+      "went"
+     ],
+     [
+      "visited"
+     ],
+     [
+      "saw"
+     ],
+     [
+      "have never seen"
+     ]
+    ],
+    "words": [
+     "have been",
+     "went",
+     "have never seen",
+     "saw",
+     "visited",
+     "have gone",
+     "never saw",
+     "have visited"
+    ]
+   },
+   {
+    "title": "My holidays",
+    "text": "I ___ (be) to many countries. Last summer I ___ (go) to Greece. We ___ (stay) in a small hotel. I ___ (never / see) such a blue sea! I ___ (already / plan) my next trip.",
+    "blanks": [
+     [
+      "have been",
+      "'ve been"
+     ],
+     [
+      "went"
+     ],
+     [
+      "stayed"
+     ],
+     [
+      "have never seen",
+      "'ve never seen"
+     ],
+     [
+      "have already planned",
+      "'ve already planned"
+     ]
+    ]
+   },
+   {
+    "title": "A new pet",
+    "text": "We ___ (get) a new cat! We ___ (get) her from the animal shelter on Saturday. She ___ (sleep) on my bed every night since then. Yesterday she ___ (catch) her first mouse.",
+    "blanks": [
+     [
+      "have got",
+      "'ve got",
+      "have gotten"
+     ],
+     [
+      "got"
+     ],
+     [
+      "has slept",
+      "'s slept"
+     ],
+     [
+      "caught"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Lost Keys",
+    "text": "Mum: ___ (Frage, Present Perfect) you ___ (see) my keys? I ___ (look) everywhere! Tom: When ___ you last ___ (have) them? Mum: I ___ (have) them yesterday evening when I ___ (come) home. Tom: Look – they're in the door! You ___ (leave) them there all night!",
+    "blanks": [
+     [
+      "Have"
+     ],
+     [
+      "seen"
+     ],
+     [
+      "have looked",
+      "'ve looked"
+     ],
+     [
+      "did"
+     ],
+     [
+      "have"
+     ],
+     [
+      "had"
+     ],
+     [
+      "came"
+     ],
+     [
+      "have left",
+      "'ve left"
+     ]
+    ]
+   },
+   {
+    "title": "Email to a friend",
+    "text": "Hi Jess, sorry I ___ (not / write) for so long! A lot ___ (happen). Last month we ___ (move) to a new flat. I ___ (make) some new friends already. Yesterday we ___ (have) a party at school. How ___ you ___ (be)?",
+    "blanks": [
+     [
+      "haven't written",
+      "have not written"
+     ],
+     [
+      "has happened",
+      "'s happened"
+     ],
+     [
+      "moved"
+     ],
+     [
+      "have made",
+      "'ve made"
+     ],
+     [
+      "had"
+     ],
+     [
+      "have"
+     ],
+     [
+      "been"
+     ]
+    ]
+   },
+   {
+    "title": "The famous singer",
+    "text": "Adele ___ (sell) millions of albums. She ___ (release) her first album in 2008. Since then she ___ (win) many awards. In 2017 she ___ (win) five Grammys in one night. She ___ (not / release) a new album recently.",
+    "blanks": [
+     [
+      "has sold",
+      "'s sold"
+     ],
+     [
+      "released"
+     ],
+     [
+      "has won",
+      "'s won"
+     ],
+     [
+      "won"
+     ],
+     [
+      "hasn't released",
+      "has not released"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "A Famous Inventor",
+    "text": "Thomas Edison ___ (be) one of the most famous inventors in history. He ___ (register) more than 1,000 patents. His light bulb ___ (change) the world. Since then, inventors ___ (develop) much better lamps, and the LED ___ (replace) the old bulb in most homes. I ___ (read) two books about him so far, and last week I ___ (visit) an exhibition about his life.",
+    "blanks": [
+     [
+      "was"
+     ],
+     [
+      "registered"
+     ],
+     [
+      "changed"
+     ],
+     [
+      "have developed",
+      "'ve developed"
+     ],
+     [
+      "has replaced",
+      "'s replaced"
+     ],
+     [
+      "have read",
+      "'ve read"
+     ],
+     [
+      "visited"
+     ]
+    ]
+   },
+   {
+    "title": "Job interview",
+    "text": "I ___ (finish) school in 2022. After that I ___ (work) in a bakery for a year. Since last September I ___ (do) an apprenticeship at a hotel. I ___ (learn) a lot there. Last month the hotel ___ (give) me an award for 'Trainee of the Month'.",
+    "blanks": [
+     [
+      "finished"
+     ],
+     [
+      "worked"
+     ],
+     [
+      "have done",
+      "'ve done"
+     ],
+     [
+      "have learned",
+      "'ve learned",
+      "have learnt",
+      "'ve learnt"
+     ],
+     [
+      "gave"
+     ]
+    ]
+   },
+   {
+    "title": "Lost and found",
+    "text": "I ___ (lose) my favourite cap. I think I ___ (leave) it on the bus on Tuesday. I ___ (call) the bus company twice, but they ___ (not / find) it yet. When I ___ (call) them this morning, they ___ (tell) me to wait.",
+    "blanks": [
+     [
+      "have lost",
+      "'ve lost"
+     ],
+     [
+      "left"
+     ],
+     [
+      "have called",
+      "'ve called"
+     ],
+     [
+      "haven't found",
+      "have not found"
+     ],
+     [
+      "called"
+     ],
+     [
+      "told"
+     ]
+    ]
+   }
+  ]
+ }
+}

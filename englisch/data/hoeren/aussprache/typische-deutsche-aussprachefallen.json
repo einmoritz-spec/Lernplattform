@@ -1,0 +1,148 @@
+{
+ "title": "Typische deutsche Aussprachefallen",
+ "type": "minpairs",
+ "instruction": "Diese Laute (th, v/w, s/th) bereiten deutschen Lernenden besonders oft Schwierigkeiten.",
+ "sets": [
+  {
+   "title": "th, w und v",
+   "pairs": [
+    {
+     "a": "think",
+     "ade": "denken",
+     "b": "sink",
+     "bde": "sinken/Spüle"
+    },
+    {
+     "a": "three",
+     "ade": "drei",
+     "b": "tree",
+     "bde": "Baum"
+    },
+    {
+     "a": "wet",
+     "ade": "nass",
+     "b": "vet",
+     "bde": "Tierarzt"
+    },
+    {
+     "a": "west",
+     "ade": "Westen",
+     "b": "vest",
+     "bde": "Weste"
+    },
+    {
+     "a": "berry",
+     "ade": "Beere",
+     "b": "very",
+     "bde": "sehr"
+    },
+    {
+     "a": "worse",
+     "ade": "schlimmer",
+     "b": "verse",
+     "bde": "Vers"
+    },
+    {
+     "a": "bath",
+     "ade": "Bad",
+     "b": "bass",
+     "bde": "Bass"
+    }
+   ]
+  },
+  {
+   "title": "th, w, v – weitere Paare",
+   "pairs": [
+    {
+     "a": "thin",
+     "ade": "dünn",
+     "b": "sin",
+     "bde": "Sünde"
+    },
+    {
+     "a": "thank",
+     "ade": "danken",
+     "b": "sank",
+     "bde": "sank"
+    },
+    {
+     "a": "mouth",
+     "ade": "Mund",
+     "b": "mouse",
+     "bde": "Maus"
+    },
+    {
+     "a": "wine",
+     "ade": "Wein",
+     "b": "vine",
+     "bde": "Weinrebe"
+    },
+    {
+     "a": "while",
+     "ade": "während",
+     "b": "vile",
+     "bde": "abscheulich"
+    },
+    {
+     "a": "three",
+     "ade": "drei",
+     "b": "free",
+     "bde": "frei"
+    },
+    {
+     "a": "thought",
+     "ade": "Gedanke",
+     "b": "fought",
+     "bde": "kämpfte"
+    }
+   ]
+  },
+  {
+   "title": "Stimmhafte und stimmlose Endlaute",
+   "pairs": [
+    {
+     "a": "back",
+     "ade": "Rücken",
+     "b": "bag",
+     "bde": "Tasche"
+    },
+    {
+     "a": "cap",
+     "ade": "Mütze",
+     "b": "cab",
+     "bde": "Taxi"
+    },
+    {
+     "a": "safe",
+     "ade": "sicher",
+     "b": "save",
+     "bde": "sparen"
+    },
+    {
+     "a": "rice",
+     "ade": "Reis",
+     "b": "rise",
+     "bde": "steigen"
+    },
+    {
+     "a": "price",
+     "ade": "Preis",
+     "b": "prize",
+     "bde": "Preis (Gewinn)"
+    },
+    {
+     "a": "ice",
+     "ade": "Eis",
+     "b": "eyes",
+     "bde": "Augen"
+    },
+    {
+     "a": "bus",
+     "ade": "Bus",
+     "b": "buzz",
+     "bde": "Summen"
+    }
+   ]
+  }
+ ]
+}

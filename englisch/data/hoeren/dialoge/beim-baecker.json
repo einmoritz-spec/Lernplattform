@@ -1,0 +1,136 @@
+{
+ "title": "Einkaufen beim Bäcker",
+ "type": "dialog",
+ "grade": 5,
+ "sets": [
+  {
+   "title": "Rolls und Kuchen",
+   "situation": "Du kaufst in einer Bäckerei in London ein.",
+   "lines": [
+    {
+     "who": "Shop assistant",
+     "text": "Good morning! What can I get you?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Can I have two rolls, please?",
+      "Give me two rolls.",
+      "I want two roll."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Shop assistant",
+     "text": "Of course. Anything else?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, a piece of chocolate cake, please.",
+      "Yes, a piece chocolate cake.",
+      "No, I don't like you."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Shop assistant",
+     "text": "That's three pounds twenty."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Here you are.",
+      "Here are you.",
+      "That's too much, no!"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Shop assistant",
+     "text": "Thank you. Have a nice day!"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thanks, you too!",
+      "Thanks, me too!",
+      "Yes, I have."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Im Café",
+   "situation": "Du bestellst mit deinem Freund Getränke und einen Snack in einem Café.",
+   "lines": [
+    {
+     "who": "Waiter",
+     "text": "Hi there! Are you ready to order?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, please. I'd like a hot chocolate, please.",
+      "Yes, I want a hot chocolate now.",
+      "Yes, I like hot chocolate, please."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "Of course. Small or large?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "A small one, please.",
+      "Small please one.",
+      "I am small."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "And would you like anything to eat?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, could I have a cheese sandwich, please?",
+      "Yes, give a cheese sandwich.",
+      "Yes, a cheese sandwich, I want."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "Sure. Is that to eat in or take away?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "To eat in, please.",
+      "To eat in, thank you very much me.",
+      "I eat in."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "That's four pounds fifty, please."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Here you are. Thank you!",
+      "Here are you. Thank!",
+      "Thanks, but I have no money."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

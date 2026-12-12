@@ -1,0 +1,2066 @@
+{
+ "id": "zeiten-mix",
+ "title": "Zeiten kombinieren",
+ "grade": 7,
+ "explanation": "zeiten-mix.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "A Week to Remember",
+    "text": "Last week ___ (be) amazing! On Monday, we ___ (visit) a museum. Right now, I ___ (write) a report about it for school. I ___ (never / see) so many old paintings before!",
+    "blanks": [
+     [
+      "was"
+     ],
+     [
+      "visited"
+     ],
+     [
+      "am writing"
+     ],
+     [
+      "have never seen"
+     ]
+    ]
+   },
+   {
+    "title": "About me",
+    "text": "Hi! My name is Jonas. I ___ (live) in Erfurt. Right now I ___ (write) this in my room. Last year I ___ (go) to London with my class. Next summer I ___ (visit) my pen friend in Dublin.",
+    "blanks": [
+     [
+      "live"
+     ],
+     [
+      "am writing",
+      "'m writing"
+     ],
+     [
+      "went"
+     ],
+     [
+      "am going to visit",
+      "'m going to visit"
+     ]
+    ]
+   },
+   {
+    "title": "A rainy Sunday",
+    "text": "It ___ (rain) again. On Sundays we usually ___ (go) for a walk, but not today. Last Sunday we ___ (play) games all afternoon. I think we ___ (watch) a film today.",
+    "blanks": [
+     [
+      "is raining",
+      "'s raining"
+     ],
+     [
+      "go"
+     ],
+     [
+      "played"
+     ],
+     [
+      "will watch",
+      "'ll watch"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "A School Project",
+    "text": "Our class ___ (work) on a big project at the moment. Last week, we ___ (choose) our topics, and next Friday we ___ (present) our results.",
+    "blanks": [
+     [
+      "is working"
+     ],
+     [
+      "chose"
+     ],
+     [
+      "are going to present"
+     ]
+    ]
+   },
+   {
+    "title": "My grandma",
+    "text": "My grandma ___ (be) 80 years old. She ___ (live) in the same house for 50 years. When she ___ (be) young, she ___ (work) as a nurse. Right now she ___ (learn) to use a smartphone. Next month she ___ (fly) to Canada to visit my uncle.",
+    "blanks": [
+     [
+      "is"
+     ],
+     [
+      "has lived",
+      "'s lived"
+     ],
+     [
+      "was"
+     ],
+     [
+      "worked"
+     ],
+     [
+      "is learning",
+      "'s learning"
+     ],
+     [
+      "is going to fly",
+      "'s going to fly"
+     ]
+    ]
+   },
+   {
+    "title": "The new student",
+    "text": "A new student ___ (join) our class. His name is Ali and he ___ (come) from Syria. He ___ (come) to Germany two years ago. Yesterday, while we ___ (have) lunch, he ___ (tell) us about his old school. I think we ___ (become) good friends.",
+    "blanks": [
+     [
+      "has joined",
+      "'s joined"
+     ],
+     [
+      "comes"
+     ],
+     [
+      "came"
+     ],
+     [
+      "were having"
+     ],
+     [
+      "told"
+     ],
+     [
+      "will become",
+      "'ll become"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Looking Back and Ahead",
+    "text": "I ___ (never / do) a project like this before. Right now, I ___ (write) the final chapter, and by next week I ___ (finish) everything. Two months ago, I ___ (not / know) anything about this topic!",
+    "blanks": [
+     [
+      "have never done"
+     ],
+     [
+      "am writing"
+     ],
+     [
+      "am going to finish"
+     ],
+     [
+      "didn't know"
+     ]
+    ]
+   },
+   {
+    "title": "A great day",
+    "text": "I ___ (just / come) back from the best day ever. This morning, while I ___ (walk) to the bus stop, I ___ (find) a 20-euro note. Later I ___ (discover) that I ___ (win) a writing competition. Tomorrow my parents ___ (take) me out for dinner to celebrate.",
+    "blanks": [
+     [
+      "have just come",
+      "'ve just come"
+     ],
+     [
+      "was walking"
+     ],
+     [
+      "found"
+     ],
+     [
+      "discovered"
+     ],
+     [
+      "had won"
+     ],
+     [
+      "are taking",
+      "'re taking"
+     ]
+    ]
+   },
+   {
+    "title": "Climate change",
+    "text": "The earth ___ (get) warmer. Since 1900, temperatures ___ (rise) by about one degree. Scientists ___ (believe) that humans ___ (cause) most of this warming. In the past, people ___ (not / know) about the problem. If we don't act now, the situation ___ (get) worse.",
+    "blanks": [
+     [
+      "is getting"
+     ],
+     [
+      "have risen"
+     ],
+     [
+      "believe"
+     ],
+     [
+      "have caused"
+     ],
+     [
+      "didn't know",
+      "did not know"
+     ],
+     [
+      "will get",
+      "'ll get"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "She ___ (walk) to school every day.",
+     "answers": [
+      "walks"
+     ]
+    },
+    {
+     "sentence": "Listen! The birds ___ (sing) in the garden.",
+     "answers": [
+      "are singing"
+     ]
+    },
+    {
+     "sentence": "Yesterday, we ___ (go) to the cinema.",
+     "answers": [
+      "went"
+     ]
+    },
+    {
+     "sentence": "I ___ (visit) my aunt next weekend. (going to)",
+     "answers": [
+      "am going to visit"
+     ]
+    },
+    {
+     "sentence": "He ___ (already / do) his homework.",
+     "answers": [
+      "has already done"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / have) school on Sundays.",
+     "answers": [
+      "don't have",
+      "do not have"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He ___ (brush) his teeth every morning.",
+     "answers": [
+      "brushes"
+     ]
+    },
+    {
+     "sentence": "Right now, she ___ (cook) dinner.",
+     "answers": [
+      "is cooking"
+     ]
+    },
+    {
+     "sentence": "Last week, they ___ (travel) to Rome.",
+     "answers": [
+      "travelled",
+      "traveled"
+     ]
+    },
+    {
+     "sentence": "I ___ (meet) my friends tomorrow. (going to)",
+     "answers": [
+      "am going to meet"
+     ]
+    },
+    {
+     "sentence": "We ___ (already / clean) the house.",
+     "answers": [
+      "have already cleaned"
+     ]
+    },
+    {
+     "sentence": "My grandparents ___ (not / have) a car.",
+     "answers": [
+      "don't have",
+      "do not have"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "They ___ (play) tennis every Friday.",
+     "answers": [
+      "play"
+     ]
+    },
+    {
+     "sentence": "Listen! Somebody ___ (knock) at the door.",
+     "answers": [
+      "is knocking"
+     ]
+    },
+    {
+     "sentence": "Yesterday, I ___ (lose) my umbrella.",
+     "answers": [
+      "lost"
+     ]
+    },
+    {
+     "sentence": "We ___ (visit) our cousins next week. (going to)",
+     "answers": [
+      "are going to visit"
+     ]
+    },
+    {
+     "sentence": "She ___ (never / try) Indian food.",
+     "answers": [
+      "has never tried"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / like) rainy days.",
+     "answers": [
+      "don't like",
+      "do not like"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Every day she ___ (walk) to school.",
+     "answers": [
+      "walks"
+     ]
+    },
+    {
+     "sentence": "Right now she ___ (walk) to school.",
+     "answers": [
+      "is walking",
+      "'s walking"
+     ]
+    },
+    {
+     "sentence": "We usually ___ (eat) at seven.",
+     "answers": [
+      "eat"
+     ]
+    },
+    {
+     "sentence": "Look! The baby ___ (laugh).",
+     "answers": [
+      "is laughing"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / like) horror films.",
+     "answers": [
+      "doesn't like",
+      "does not like"
+     ]
+    },
+    {
+     "sentence": "Why ___ you ___ (wear) a hat indoors?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "wearing"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Yesterday I ___ (go) to the dentist.",
+     "answers": [
+      "went"
+     ]
+    },
+    {
+     "sentence": "Last week we ___ (buy) a new car.",
+     "answers": [
+      "bought"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / come) to school on Monday.",
+     "answers": [
+      "didn't come",
+      "did not come"
+     ]
+    },
+    {
+     "sentence": "___ you ___ (enjoy) the party?",
+     "blanks": [
+      [
+       "Did"
+      ],
+      [
+       "enjoy"
+      ]
+     ]
+    },
+    {
+     "sentence": "In 2020 they ___ (move) to Dresden.",
+     "answers": [
+      "moved"
+     ]
+    },
+    {
+     "sentence": "He ___ (write) me a long letter.",
+     "answers": [
+      "wrote"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Look at the clouds! It ___ (rain).",
+     "answers": [
+      "is going to rain",
+      "'s going to rain"
+     ]
+    },
+    {
+     "sentence": "I'm tired. – I ___ (make) you a coffee.",
+     "answers": [
+      "will make",
+      "'ll make"
+     ]
+    },
+    {
+     "sentence": "We ___ (visit) Granny next Sunday – it's all planned.",
+     "answers": [
+      "are going to visit",
+      "'re going to visit",
+      "are visiting",
+      "'re visiting"
+     ]
+    },
+    {
+     "sentence": "I think you ___ (like) the film.",
+     "answers": [
+      "will like",
+      "'ll like"
+     ]
+    },
+    {
+     "sentence": "She ___ (study) law – she's decided.",
+     "answers": [
+      "is going to study",
+      "'s going to study"
+     ]
+    },
+    {
+     "sentence": "I promise I ___ (not / be) late.",
+     "answers": [
+      "won't be",
+      "will not be"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "We ___ (play) tennis every Saturday.",
+     "answers": [
+      "play"
+     ]
+    },
+    {
+     "sentence": "At the moment, I ___ (do) my homework.",
+     "answers": [
+      "am doing"
+     ]
+    },
+    {
+     "sentence": "She ___ (never / try) Thai food before.",
+     "answers": [
+      "has never tried"
+     ]
+    },
+    {
+     "sentence": "Careful, that vase ___ (fall)!",
+     "answers": [
+      "is going to fall"
+     ]
+    },
+    {
+     "sentence": "I'm sure he ___ (like) the present. (Vermutung)",
+     "answers": [
+      "will like",
+      "is going to like"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We ___ (go) swimming every summer.",
+     "answers": [
+      "go"
+     ]
+    },
+    {
+     "sentence": "At the moment, he ___ (write) an email.",
+     "answers": [
+      "is writing"
+     ]
+    },
+    {
+     "sentence": "Last year, she ___ (move) to Berlin.",
+     "answers": [
+      "moved"
+     ]
+    },
+    {
+     "sentence": "He ___ (never / see) a whale before.",
+     "answers": [
+      "has never seen"
+     ]
+    },
+    {
+     "sentence": "Careful, the glass ___ (break)!",
+     "answers": [
+      "is going to break"
+     ]
+    },
+    {
+     "sentence": "I'm sure it ___ (get) better soon. (Vermutung)",
+     "answers": [
+      "will get",
+      "is going to get"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Right now, they ___ (paint) the fence.",
+     "answers": [
+      "are painting"
+     ]
+    },
+    {
+     "sentence": "Two years ago, we ___ (buy) a new car.",
+     "answers": [
+      "bought"
+     ]
+    },
+    {
+     "sentence": "She ___ (already / finish) the book.",
+     "answers": [
+      "has already finished"
+     ]
+    },
+    {
+     "sentence": "Watch out, you ___ (drop) that plate!",
+     "answers": [
+      "are going to drop"
+     ]
+    },
+    {
+     "sentence": "I think she ___ (like) the gift. (Vermutung)",
+     "answers": [
+      "will like",
+      "is going to like"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (never / be) to Ireland.",
+     "answers": [
+      "have never been",
+      "'ve never been"
+     ]
+    },
+    {
+     "sentence": "Two years ago we ___ (spend) Christmas in Austria.",
+     "answers": [
+      "spent"
+     ]
+    },
+    {
+     "sentence": "At the moment my brother ___ (revise) for a test.",
+     "answers": [
+      "is revising"
+     ]
+    },
+    {
+     "sentence": "She often ___ (go) jogging in the evening.",
+     "answers": [
+      "goes"
+     ]
+    },
+    {
+     "sentence": "While I ___ (cook), the lights went out.",
+     "answers": [
+      "was cooking"
+     ]
+    },
+    {
+     "sentence": "Tomorrow it ___ (probably / snow).",
+     "answers": [
+      "will probably snow",
+      "'ll probably snow"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "What ___ you ___ (do) at the moment?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "doing"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ (do) last weekend?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "do"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ever ___ (ride) a camel?",
+     "blanks": [
+      [
+       "Have"
+      ],
+      [
+       "ridden"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ (do) at 8 last night?",
+     "blanks": [
+      [
+       "were"
+      ],
+      [
+       "doing"
+      ]
+     ]
+    },
+    {
+     "sentence": "How often ___ you ___ (go) to the cinema?",
+     "blanks": [
+      [
+       "do"
+      ],
+      [
+       "go"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ you going to ___ (do) after school tomorrow?",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "do"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She ___ (not / eat) meat. (nie)",
+     "answers": [
+      "doesn't eat",
+      "does not eat"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / sleep) well last night.",
+     "answers": [
+      "didn't sleep",
+      "did not sleep"
+     ]
+    },
+    {
+     "sentence": "We ___ (not / finish) yet.",
+     "answers": [
+      "haven't finished",
+      "have not finished"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / listen) when I explained it.",
+     "answers": [
+      "weren't listening",
+      "were not listening"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / play) right now.",
+     "answers": [
+      "isn't playing",
+      "is not playing"
+     ]
+    },
+    {
+     "sentence": "It ___ (not / be) easy tomorrow.",
+     "answers": [
+      "won't be",
+      "will not be"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Yesterday, while I ___ (walk) home, it started to rain.",
+     "answers": [
+      "was walking"
+     ]
+    },
+    {
+     "sentence": "Next year, my sister ___ (study) French at university.",
+     "answers": [
+      "is going to study",
+      "will study",
+      "is studying"
+     ]
+    },
+    {
+     "sentence": "We ___ (live) in this house since 2015.",
+     "answers": [
+      "have lived",
+      "have been living"
+     ]
+    },
+    {
+     "sentence": "I'm sure the weather ___ (get) better tomorrow.",
+     "answers": [
+      "will get",
+      "is going to get"
+     ]
+    },
+    {
+     "sentence": "While she ___ (read), her brother was watching TV.",
+     "answers": [
+      "was reading"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "By the time we arrived, the concert ___ (already / start).",
+     "answers": [
+      "had already started"
+     ]
+    },
+    {
+     "sentence": "Yesterday, while I ___ (cook), the phone rang.",
+     "answers": [
+      "was cooking"
+     ]
+    },
+    {
+     "sentence": "Next month, my brother ___ (start) a new job.",
+     "answers": [
+      "is going to start",
+      "will start",
+      "is starting"
+     ]
+    },
+    {
+     "sentence": "We ___ (know) each other since we were kids.",
+     "answers": [
+      "have known"
+     ]
+    },
+    {
+     "sentence": "By the time we got there, the film ___ (already / start).",
+     "answers": [
+      "had already started"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Yesterday, while he ___ (drive) home, he saw an accident.",
+     "answers": [
+      "was driving"
+     ]
+    },
+    {
+     "sentence": "Next year, she ___ (move) abroad.",
+     "answers": [
+      "is going to move",
+      "will move",
+      "is moving"
+     ]
+    },
+    {
+     "sentence": "I'm sure things ___ (change) for the better.",
+     "answers": [
+      "will change",
+      "are going to change"
+     ]
+    },
+    {
+     "sentence": "While they ___ (talk), the teacher walked in.",
+     "answers": [
+      "were talking"
+     ]
+    },
+    {
+     "sentence": "By the time the guests arrived, we ___ (already / finish) cooking.",
+     "answers": [
+      "had already finished"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My name is Lara and I ___ (live) in Hamburg.",
+     "answers": [
+      "live"
+     ]
+    },
+    {
+     "sentence": "I ___ (live) here since I was ten.",
+     "answers": [
+      "have lived",
+      "'ve lived"
+     ]
+    },
+    {
+     "sentence": "Before that we ___ (live) in Munich.",
+     "answers": [
+      "lived"
+     ]
+    },
+    {
+     "sentence": "Right now I ___ (sit) in a café by the harbour.",
+     "answers": [
+      "am sitting",
+      "'m sitting"
+     ]
+    },
+    {
+     "sentence": "Next year I ___ (start) university.",
+     "answers": [
+      "am going to start",
+      "'m going to start",
+      "will start",
+      "'ll start",
+      "am starting",
+      "'m starting"
+     ]
+    },
+    {
+     "sentence": "When I arrived this morning, it ___ (rain).",
+     "answers": [
+      "was raining"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "When we arrived, the film ___ (already / start).",
+     "answers": [
+      "had already started"
+     ]
+    },
+    {
+     "sentence": "She was sad because she ___ (lose) her ring.",
+     "answers": [
+      "had lost"
+     ]
+    },
+    {
+     "sentence": "After he ___ (finish) his homework, he went out.",
+     "answers": [
+      "had finished",
+      "finished"
+     ]
+    },
+    {
+     "sentence": "I didn't know him because I ___ (never / meet) him before.",
+     "answers": [
+      "had never met"
+     ]
+    },
+    {
+     "sentence": "By the time the police came, the thieves ___ (escape).",
+     "answers": [
+      "had escaped"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / eat) anything all day, so they were starving.",
+     "answers": [
+      "hadn't eaten",
+      "had not eaten"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (wait) for you for an hour!",
+     "answers": [
+      "have been waiting",
+      "'ve been waiting"
+     ]
+    },
+    {
+     "sentence": "She's tired because she ___ (work) all day.",
+     "answers": [
+      "has been working",
+      "'s been working"
+     ]
+    },
+    {
+     "sentence": "How long ___ you ___ (learn) English?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "been learning"
+      ]
+     ]
+    },
+    {
+     "sentence": "It ___ (rain) since this morning.",
+     "answers": [
+      "has been raining",
+      "'s been raining"
+     ]
+    },
+    {
+     "sentence": "We ___ (play) for two hours – let's stop.",
+     "answers": [
+      "have been playing",
+      "'ve been playing"
+     ]
+    },
+    {
+     "sentence": "Your eyes are red. ___ you ___ (cry)?",
+     "blanks": [
+      [
+       "Have"
+      ],
+      [
+       "been crying"
+      ]
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "I ___ (live) in Berlin since 2020, but before that I ___ (live) in Hamburg for six years.",
+     "blanks": [
+      [
+       "have lived",
+       "have been living",
+       "'ve lived",
+       "'ve been living"
+      ],
+      [
+       "lived"
+      ]
+     ]
+    },
+    {
+     "sentence": "When I ___ (arrive) at the station, the train ___ (already / leave).",
+     "blanks": [
+      [
+       "arrived"
+      ],
+      [
+       "had already left"
+      ]
+     ]
+    },
+    {
+     "sentence": "Look at the sky! It ___ (rain) any minute.",
+     "answers": [
+      "is going to rain",
+      "'s going to rain"
+     ]
+    },
+    {
+     "sentence": "She usually ___ (cycle) to school, but this week she ___ (take) the bus because her bike is broken.",
+     "blanks": [
+      [
+       "cycles"
+      ],
+      [
+       "is taking",
+       "'s taking"
+      ]
+     ]
+    },
+    {
+     "sentence": "While we ___ (watch) the match last night, the power ___ (go) off.",
+     "blanks": [
+      [
+       "were watching"
+      ],
+      [
+       "went"
+      ]
+     ]
+    },
+    {
+     "sentence": "This time next week, I ___ (lie) on a beach in Spain.",
+     "answers": [
+      "will be lying",
+      "'ll be lying"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I ___ (know) Tom for years – we ___ (meet) at primary school.",
+     "blanks": [
+      [
+       "have known",
+       "'ve known"
+      ],
+      [
+       "met"
+      ]
+     ]
+    },
+    {
+     "sentence": "While she ___ (shop), someone ___ (steal) her purse.",
+     "blanks": [
+      [
+       "was shopping"
+      ],
+      [
+       "stole"
+      ]
+     ]
+    },
+    {
+     "sentence": "When I ___ (get) to the station, the train ___ (already / leave).",
+     "blanks": [
+      [
+       "got"
+      ],
+      [
+       "had already left"
+      ]
+     ]
+    },
+    {
+     "sentence": "If it ___ (rain) tomorrow, we ___ (stay) at home.",
+     "blanks": [
+      [
+       "rains"
+      ],
+      [
+       "will stay",
+       "'ll stay"
+      ]
+     ]
+    },
+    {
+     "sentence": "He usually ___ (cycle) to work, but this week he ___ (take) the bus.",
+     "blanks": [
+      [
+       "cycles"
+      ],
+      [
+       "is taking",
+       "'s taking"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "By the time you ___ (read) this, I ___ (leave).",
+     "blanks": [
+      [
+       "read"
+      ],
+      [
+       "will have left",
+       "'ll have left"
+      ]
+     ]
+    },
+    {
+     "sentence": "She ___ (study) for hours when her friend finally ___ (call).",
+     "blanks": [
+      [
+       "had been studying"
+      ],
+      [
+       "called"
+      ]
+     ]
+    },
+    {
+     "sentence": "This time tomorrow we ___ (lie) on the beach.",
+     "answers": [
+      "will be lying",
+      "'ll be lying"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / see) her since she ___ (move) to Canada.",
+     "blanks": [
+      [
+       "haven't seen",
+       "have not seen"
+      ],
+      [
+       "moved"
+      ]
+     ]
+    },
+    {
+     "sentence": "Look! The bus ___ (come). Hurry, or we ___ (miss) it!",
+     "blanks": [
+      [
+       "is coming",
+       "'s coming"
+      ],
+      [
+       "will miss",
+       "'ll miss"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "Gegenwart: Simple oder Progressive",
+   "Vergangenheit: Simple Past",
+   "Zukunft: will oder going to"
+  ],
+  "mittel": [
+   "",
+   "",
+   "",
+   "Signalwörter erkennen",
+   "Fragen in allen Zeiten",
+   "Verneinung in allen Zeiten"
+  ],
+  "schwer": [
+   "",
+   "",
+   "",
+   "Eine Geschichte in allen Zeiten",
+   "Past Perfect dazu",
+   "Present Perfect Progressive dazu"
+  ],
+  "profi": [
+   "",
+   "Mehrere Zeiten in einem Satz",
+   "Profi-Mix"
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "Every day, she ___ to school.",
+     "options": [
+      "walk",
+      "walks"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Right now, they ___ football.",
+     "options": [
+      "play",
+      "are playing"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Yesterday, we ___ to the cinema.",
+     "options": [
+      "go",
+      "went"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ never been to Rome.",
+     "options": [
+      "have",
+      "has"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Tomorrow, I ___ visit my aunt. (schon geplant)",
+     "options": [
+      "will",
+      "am going to"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Every morning, he ___ to work.",
+     "options": [
+      "drive",
+      "drives"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Right now, we ___ dinner.",
+     "options": [
+      "cook",
+      "are cooking"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "Last night, she ___ a great film.",
+     "options": [
+      "watch",
+      "watched"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ already finished my homework.",
+     "options": [
+      "have",
+      "has"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Next week, they ___ visit us. (schon geplant)",
+     "options": [
+      "will",
+      "are going to"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "At the moment, he ___ a letter.",
+     "options": [
+      "writes",
+      "is writing"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Two days ago, we ___ to the museum.",
+     "options": [
+      "go",
+      "went"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They ___ never been abroad.",
+     "options": [
+      "have",
+      "has"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Tomorrow, she ___ start her new job. (schon geplant)",
+     "options": [
+      "will",
+      "is going to"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Welche Zeit?",
+   "items": [
+    {
+     "question": "I ___ English every day.",
+     "options": [
+      "am studying",
+      "study",
+      "studied"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We ___ to the beach last Saturday.",
+     "options": [
+      "have gone",
+      "went",
+      "go"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ her homework yet.",
+     "options": [
+      "didn't finish",
+      "hasn't finished",
+      "doesn't finish"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Listen! Someone ___ at the door.",
+     "options": [
+      "knocks",
+      "is knocking",
+      "knocked"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ TV when you called.",
+     "options": [
+      "watched",
+      "was watching",
+      "have watched"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Look out! You ___ fall!",
+     "options": [
+      "will",
+      "are going to",
+      "are"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Signalwörter",
+   "items": [
+    {
+     "question": "___ I've lived here.",
+     "options": [
+      "For 2010",
+      "Since 2010",
+      "Ago 2010"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I met her three years ___.",
+     "options": [
+      "since",
+      "ago",
+      "for"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She has ___ finished.",
+     "options": [
+      "yet",
+      "just",
+      "ago"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Have you finished ___?",
+     "options": [
+      "already",
+      "yet",
+      "just"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ I was cooking, he set the table.",
+     "options": [
+      "When",
+      "While",
+      "Since"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I'll call you as soon as I ___.",
+     "options": [
+      "will arrive",
+      "arrive",
+      "arrived"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Profi-Fallen",
+   "items": [
+    {
+     "question": "When I arrived, the film ___.",
+     "options": [
+      "has already started",
+      "had already started",
+      "already starts"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I ___ for you for two hours!",
+     "options": [
+      "wait",
+      "have been waiting",
+      "am waiting"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "This time tomorrow I ___ on a plane.",
+     "options": [
+      "will sit",
+      "will be sitting",
+      "sit"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "By 2030 I ___ school.",
+     "options": [
+      "will finish",
+      "will have finished",
+      "finish"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She ___ when the phone rang.",
+     "options": [
+      "slept",
+      "was sleeping",
+      "has slept"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "How long ___ each other?",
+     "options": [
+      "do you know",
+      "have you known",
+      "did you know"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "sort",
+   "title": "Welche Zeit passt?",
+   "instruction": "Ordne jede Karte der passenden Zeitform zu.",
+   "categories": [
+    "Simple Present",
+    "Present Progressive",
+    "Simple Past",
+    "Present Perfect"
+   ],
+   "items": [
+    {
+     "text": "She usually ___ (walk) to school.",
+     "cat": 0
+    },
+    {
+     "text": "Look! It ___ (snow).",
+     "cat": 1
+    },
+    {
+     "text": "We ___ (go) to Rome in 2019.",
+     "cat": 2
+    },
+    {
+     "text": "I ___ (never / be) to Japan.",
+     "cat": 3
+    },
+    {
+     "text": "Water ___ (boil) at 100 °C.",
+     "cat": 0
+    },
+    {
+     "text": "They ___ (just / arrive).",
+     "cat": 3
+    },
+    {
+     "text": "Listen! Someone ___ (sing).",
+     "cat": 1
+    },
+    {
+     "text": "He ___ (lose) his keys yesterday.",
+     "cat": 2
+    }
+   ],
+   "subtitle": "Welche Zeit passt?"
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Simple Past: She is late. (yesterday)",
+     "answers": [
+      "She was late yesterday.",
+      "Yesterday she was late."
+     ]
+    },
+    {
+     "task": "Present Perfect: I finish my homework. (just)",
+     "answers": [
+      "I have just finished my homework.",
+      "I've just finished my homework."
+     ]
+    },
+    {
+     "task": "Present Progressive: They play cards. (now)",
+     "answers": [
+      "They are playing cards now.",
+      "Now they are playing cards."
+     ]
+    },
+    {
+     "task": "going to: We visit Grandma. (tomorrow, Plan)",
+     "answers": [
+      "We are going to visit Grandma tomorrow.",
+      "We're going to visit Grandma tomorrow.",
+      "Tomorrow we are going to visit Grandma."
+     ]
+    },
+    {
+     "task": "Past Progressive: I sleep. (at midnight yesterday)",
+     "answers": [
+      "I was sleeping at midnight yesterday.",
+      "At midnight yesterday I was sleeping."
+     ]
+    },
+    {
+     "task": "Past Perfect: The film starts. (when we arrived, already)",
+     "answers": [
+      "When we arrived, the film had already started.",
+      "The film had already started when we arrived."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I have visited my aunt last weekend.",
+     "answers": [
+      "I visited my aunt last weekend."
+     ]
+    },
+    {
+     "task": "She is going to school every day.",
+     "answers": [
+      "She goes to school every day."
+     ]
+    },
+    {
+     "task": "When I arrived, they already left.",
+     "answers": [
+      "When I arrived, they had already left."
+     ]
+    },
+    {
+     "task": "Look! The bus come.",
+     "answers": [
+      "Look! The bus is coming."
+     ]
+    },
+    {
+     "task": "I am knowing him since 2020.",
+     "answers": [
+      "I have known him since 2020."
+     ]
+    },
+    {
+     "task": "Tomorrow I visit my grandma, I have already planned it.",
+     "answers": [
+      "Tomorrow I am going to visit my grandma, I have already planned it.",
+      "Tomorrow I'm visiting my grandma, I have already planned it."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Alle Zeiten",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I usually walk to school.",
+    "She is talking on the phone right now.",
+    "We went to the zoo last weekend.",
+    "Have you ever met a famous person?",
+    "They were sleeping when the storm started.",
+    "I think it will rain tomorrow.",
+    "We are going to paint the kitchen.",
+    "He had already left when I arrived."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Zeit wechseln",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Simple Past mit yesterday: I play tennis.",
+     "answers": [
+      "I played tennis yesterday.",
+      "Yesterday I played tennis."
+     ]
+    },
+    {
+     "task": "Present Progressive mit now: She reads a book.",
+     "answers": [
+      "She is reading a book now.",
+      "She's reading a book now.",
+      "Now she is reading a book."
+     ]
+    },
+    {
+     "task": "Present Perfect mit already: We eat.",
+     "answers": [
+      "We have already eaten.",
+      "We've already eaten."
+     ]
+    },
+    {
+     "task": "will-Future mit tomorrow: It is cold.",
+     "answers": [
+      "It will be cold tomorrow.",
+      "It'll be cold tomorrow.",
+      "Tomorrow it will be cold."
+     ]
+    },
+    {
+     "task": "going to: They visit Rome next year.",
+     "answers": [
+      "They are going to visit Rome next year.",
+      "They're going to visit Rome next year."
+     ]
+    },
+    {
+     "task": "Past Progressive: I watch TV.",
+     "answers": [
+      "I was watching TV."
+     ]
+    },
+    {
+     "task": "Present Perfect mit never: I see a whale.",
+     "answers": [
+      "I have never seen a whale.",
+      "I've never seen a whale."
+     ]
+    },
+    {
+     "task": "Past Perfect: She leaves before I arrive.",
+     "answers": [
+      "She had left before I arrived."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Fehler in allen Zeiten",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "She don't like coffee.",
+     "answers": [
+      "She doesn't like coffee.",
+      "She does not like coffee."
+     ]
+    },
+    {
+     "task": "I am knowing the answer.",
+     "answers": [
+      "I know the answer."
+     ]
+    },
+    {
+     "task": "We have gone to Paris last year.",
+     "answers": [
+      "We went to Paris last year."
+     ]
+    },
+    {
+     "task": "Look! It rains.",
+     "answers": [
+      "Look! It is raining.",
+      "Look! It's raining."
+     ]
+    },
+    {
+     "task": "I will call you when I will arrive.",
+     "answers": [
+      "I will call you when I arrive.",
+      "I'll call you when I arrive."
+     ]
+    },
+    {
+     "task": "While I cooked, the phone was ringing.",
+     "answers": [
+      "While I was cooking, the phone rang."
+     ]
+    },
+    {
+     "task": "How long do you live here?",
+     "answers": [
+      "How long have you lived here?",
+      "How long have you been living here?"
+     ]
+    },
+    {
+     "task": "When I arrived, she already left.",
+     "answers": [
+      "When I arrived, she had already left."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Lebenslauf",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "My grandfather was born in Leipzig in 1950.",
+    "He had worked as a teacher before he became a writer.",
+    "He has written more than twenty books.",
+    "At the moment he is writing his memoirs.",
+    "He is going to publish them next year."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Nachrichten aus der Schule",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The school has just opened a new library.",
+    "Last year the old library was flooded.",
+    "Students had been asking for more space for years.",
+    "Now everyone is enjoying the comfortable chairs.",
+    "Next month a famous author will visit us."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Ein Interview mit einer Sportlerin",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "How long have you been playing tennis?",
+    "I started when I was six.",
+    "I had never won a tournament before last year.",
+    "I'm training six days a week at the moment.",
+    "I will be competing in Australia next spring."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Verben in die richtige Zeit setzen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Richtige Zeit: Last summer we (fly) to Canada.",
+     "answers": [
+      "Last summer we flew to Canada."
+     ]
+    },
+    {
+     "task": "Richtige Zeit: Look! The children (build) a snowman.",
+     "answers": [
+      "Look! The children are building a snowman."
+     ]
+    },
+    {
+     "task": "Richtige Zeit: I (know) her since we were five.",
+     "answers": [
+      "I have known her since we were five."
+     ]
+    },
+    {
+     "task": "Richtige Zeit: When I got home, my sister (already / eat) all the biscuits.",
+     "answers": [
+      "When I got home, my sister had already eaten all the biscuits."
+     ]
+    },
+    {
+     "task": "Richtige Zeit: Water (boil) at 100 degrees.",
+     "answers": [
+      "Water boils at 100 degrees."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Eine Geschichte in die Vergangenheit setzen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Vergangenheit: It is raining when Sam leaves the house.",
+     "answers": [
+      "It was raining when Sam left the house."
+     ]
+    },
+    {
+     "task": "Vergangenheit: He realises that he has forgotten his umbrella.",
+     "answers": [
+      "He realised that he had forgotten his umbrella."
+     ]
+    },
+    {
+     "task": "Vergangenheit: While he is waiting for the bus, he meets Anna.",
+     "answers": [
+      "While he was waiting for the bus, he met Anna."
+     ]
+    },
+    {
+     "task": "Vergangenheit: They haven't seen each other for years.",
+     "answers": [
+      "They hadn't seen each other for years."
+     ]
+    },
+    {
+     "task": "Vergangenheit: She says she is going to move to Ireland.",
+     "answers": [
+      "She said she was going to move to Ireland."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Signalwörter und Zeit",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I have bought this jacket two weeks ago.",
+     "answers": [
+      "I bought this jacket two weeks ago."
+     ]
+    },
+    {
+     "task": "She is living in this town since 2015.",
+     "answers": [
+      "She has lived in this town since 2015."
+     ]
+    },
+    {
+     "task": "By the time we arrived, the film started.",
+     "answers": [
+      "By the time we arrived, the film had started."
+     ]
+    },
+    {
+     "task": "Every Sunday we are visiting our grandparents.",
+     "answers": [
+      "Every Sunday we visit our grandparents."
+     ]
+    },
+    {
+     "task": "This time tomorrow I will lie on the beach.",
+     "answers": [
+      "This time tomorrow I will be lying on the beach."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Fragen in allen Zeiten",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "How long you have lived here?",
+     "answers": [
+      "How long have you lived here?"
+     ]
+    },
+    {
+     "task": "What did you doing at nine last night?",
+     "answers": [
+      "What were you doing at nine last night?"
+     ]
+    },
+    {
+     "task": "Where does your parents work?",
+     "answers": [
+      "Where do your parents work?"
+     ]
+    },
+    {
+     "task": "When have you finished school?",
+     "answers": [
+      "When did you finish school?"
+     ]
+    },
+    {
+     "task": "What you are going to do after school?",
+     "answers": [
+      "What are you going to do after school?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Zuordnen",
+   "subtitle": "Signalwort und Zeitform",
+   "instruction": "Verbinde, was zusammengehört.",
+   "pairs": [
+    {
+     "left": "every Saturday",
+     "right": "Simple Present"
+    },
+    {
+     "left": "right now",
+     "right": "Present Progressive"
+    },
+    {
+     "left": "two years ago",
+     "right": "Simple Past"
+    },
+    {
+     "left": "since 2019",
+     "right": "Present Perfect"
+    },
+    {
+     "left": "by the time we arrived",
+     "right": "Past Perfect"
+    },
+    {
+     "left": "this time tomorrow",
+     "right": "Future Progressive"
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Abgeschlossen oder noch nicht?",
+   "instruction": "Ordne jede Karte der richtigen Gruppe zu.",
+   "categories": [
+    "Abgeschlossen (Simple Past)",
+    "Bezug zur Gegenwart (Present Perfect)"
+   ],
+   "items": [
+    {
+     "text": "We went to Rome in 2018.",
+     "cat": 0
+    },
+    {
+     "text": "I have lost my keys – I can't get in.",
+     "cat": 1
+    },
+    {
+     "text": "She has lived here since 2010.",
+     "cat": 1
+    },
+    {
+     "text": "They met at a party last year.",
+     "cat": 0
+    },
+    {
+     "text": "Have you ever seen a whale?",
+     "cat": 1
+    },
+    {
+     "text": "Shakespeare wrote many plays.",
+     "cat": 0
+    },
+    {
+     "text": "I have just finished my homework.",
+     "cat": 1
+    },
+    {
+     "text": "He broke his arm two weeks ago.",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Zuordnen",
+   "subtitle": "Situation und passende Zeit",
+   "instruction": "Verbinde, was zusammengehört.",
+   "pairs": [
+    {
+     "left": "A plan you have already decided on",
+     "right": "We are going to paint the house."
+    },
+    {
+     "left": "A timetable",
+     "right": "The train leaves at 7:15."
+    },
+    {
+     "left": "An offer you make right now",
+     "right": "I'll carry that for you."
+    },
+    {
+     "left": "An arrangement with a time and place",
+     "right": "I'm meeting Lisa at six."
+    },
+    {
+     "left": "A prediction based on evidence",
+     "right": "Look at those clouds – it's going to rain."
+    },
+    {
+     "left": "A general prediction",
+     "right": "I think robots will do our jobs."
+    }
+   ]
+  }
+ ]
+}

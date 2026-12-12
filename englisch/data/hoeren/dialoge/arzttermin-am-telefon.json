@@ -1,0 +1,127 @@
+{
+ "title": "Am Telefon: einen Termin vereinbaren",
+ "type": "dialog",
+ "grade": 7,
+ "sets": [
+  {
+   "title": "Beim Zahnarzt anrufen",
+   "situation": "Du rufst beim Zahnarzt an, weil du Zahnschmerzen hast.",
+   "lines": [
+    {
+     "who": "Receptionist",
+     "text": "Good afternoon, Dr Miller's practice. How can I help you?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Hello, I'd like to make an appointment, please. I've got toothache.",
+      "Hello, I want a date with the doctor.",
+      "Hello, I have tooth pain since two days."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "I'm sorry to hear that. Could you come tomorrow at 9:30?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'm afraid I have school then. Is the afternoon possible?",
+      "No, I can't, I'm in school.",
+      "Tomorrow I am going in school."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "Let me check … 4 o'clock would be fine."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Perfect, 4 o'clock suits me.",
+      "Perfect, 4 o'clock fits me.",
+      "Perfect, I come at 4 clock."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "Could I have your name, please?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "It's Ben Schulz – S-C-H-U-L-Z.",
+      "My name is Schulz Ben.",
+      "I am called how Ben Schulz."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "Thank you, Ben. See you tomorrow."
+    }
+   ]
+  },
+  {
+   "title": "Termin verschieben",
+   "situation": "Du hast morgen einen Arzttermin, kannst aber nicht kommen. Du rufst in der Praxis an.",
+   "lines": [
+    {
+     "who": "Receptionist",
+     "text": "Good morning, Dr Brown's surgery. How can I help?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Hello, I'm calling because I need to change my appointment.",
+      "Hello, I call because I must change my appointment.",
+      "Hello, I am calling that I change my appointment."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "Of course. Could I have your name and the time of your appointment?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "It's Anna Berg, and the appointment is tomorrow at ten.",
+      "I'm Anna Berg, and the appointment is on tomorrow at ten.",
+      "It is Anna Berg, appointment tomorrow ten o'clock."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "I see. Unfortunately, I don't have anything free tomorrow. How about Thursday afternoon?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thursday afternoon would be fine. What time exactly?",
+      "Thursday afternoon would be fine. At what time exactly?",
+      "Thursday afternoon is fine. Which time is exactly?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "Quarter past three."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Perfect. Thank you very much. Could you confirm that by email?",
+      "Perfect. Thank you very much. Can you confirming that per email?",
+      "Perfect. Thanks. Please you send me a email."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

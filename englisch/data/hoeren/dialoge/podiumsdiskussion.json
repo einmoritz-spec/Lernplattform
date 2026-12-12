@@ -1,0 +1,128 @@
+{
+ "title": "Podiumsdiskussion moderieren",
+ "type": "dialog",
+ "grade": 11,
+ "sets": [
+  {
+   "title": "Pflicht zum Freiwilligendienst",
+   "situation": "Du moderierst eine Schuldiskussion zum Thema „Sollte der Freiwilligendienst verpflichtend werden?“.",
+   "lines": [
+    {
+     "who": "you",
+     "options": [
+      "Good evening, everyone, and welcome to tonight's discussion.",
+      "Hi guys, let's start talking.",
+      "Good evening, today we make a discussion."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "you",
+     "options": [
+      "Let me briefly introduce our guests: Ms Patel, a social worker, and Mr Hughes, a local politician.",
+      "Here are two people.",
+      "Our guests are presenting themselves now alone."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Mr Hughes",
+     "text": "In my view, a compulsory year of service would strengthen our society."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you, Mr Hughes. Ms Patel, would you agree with that?",
+      "Ms Patel, you are against it, right?",
+      "Thank you. Next one."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Ms Patel",
+     "text": "Not entirely. Forcing young people into service could undermine the idea of volunteering."
+    },
+    {
+     "who": "you",
+     "options": [
+      "That's an interesting point. Could you elaborate on that?",
+      "Interesting. Say more.",
+      "Wrong, I think."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Ms Patel",
+     "text": "Of course. Volunteering works best when people choose it freely."
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'm afraid we're running out of time. Let me sum up the main arguments.",
+      "Time is over, bye.",
+      "We have no more time, so nobody won."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Handyverbot an Schulen",
+   "situation": "Du moderierst eine Schuldiskussion zum Thema „Sollten Handys an Schulen verboten werden?“.",
+   "lines": [
+    {
+     "who": "you",
+     "text": "Good afternoon, everyone, and welcome to our discussion. Today's topic is whether phones should be banned at school."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Let's start with Ben. What is your opinion on this question?",
+      "Let us start with Ben. What is your opinion to this question?",
+      "Start we with Ben. How is your opinion?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Ben",
+     "text": "I think a ban is necessary. Phones distract students from learning."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you, Ben. Lena, would you like to respond to that?",
+      "Thank you, Ben. Lena, will you respond on that?",
+      "Thanks, Ben. Lena, you must respond."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Lena",
+     "text": "I disagree. Phones can be useful tools, for example for research."
+    },
+    {
+     "who": "you",
+     "options": [
+      "That's an interesting point. Could you give us an example?",
+      "That's an interesting point. Can you give us a example?",
+      "That is interesting point. Give us example."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Lena",
+     "text": "Sure. In my English class we use our phones to look up words."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you both. Let's open the discussion to the audience.",
+      "Thank you both. Let us open the discussion for the audience.",
+      "Thanks both. Now audience can talk."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

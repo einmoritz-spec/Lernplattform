@@ -1,0 +1,132 @@
+{
+ "title": "Vergleiche",
+ "type": "free",
+ "instruction": "Nutze Comparative-Formen (taller, more interesting, colder ...) oder Superlative (the best).",
+ "grade": 7,
+ "sets": [
+  {
+   "title": "Grundlagen",
+   "items": [
+    {
+     "task": "Mein Bruder ist größer als ich.",
+     "answers": [
+      "My brother is taller than me",
+      "my brother is taller than i am",
+      "my brother is bigger than me",
+      "my brother is bigger than i am"
+     ]
+    },
+    {
+     "task": "Dieses Buch ist interessanter als der Film.",
+     "answers": [
+      "This book is more interesting than the film",
+      "this book is more interesting than the movie"
+     ]
+    },
+    {
+     "task": "Das ist das beste Restaurant der Stadt.",
+     "answers": [
+      "That is the best restaurant in the city",
+      "this is the best restaurant in the city",
+      "this is the best restaurant in town",
+      "that is the best restaurant in town"
+     ]
+    },
+    {
+     "task": "Heute ist kälter als gestern.",
+     "answers": [
+      "Today is colder than yesterday",
+      "it is colder today than yesterday",
+      "today it is colder than yesterday",
+      "it is colder today than it was yesterday",
+      "today is colder than yesterday was"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tiere und Orte",
+   "items": [
+    {
+     "task": "Ein Elefant ist schwerer als ein Pferd.",
+     "answers": [
+      "An elephant is heavier than a horse"
+     ]
+    },
+    {
+     "task": "London ist größer als Leeds.",
+     "answers": [
+      "London is bigger than Leeds",
+      "London is larger than Leeds"
+     ]
+    },
+    {
+     "task": "Die Giraffe ist das größte Tier im Zoo.",
+     "answers": [
+      "The giraffe is the tallest animal in the zoo"
+     ]
+    },
+    {
+     "task": "Mein Hund ist nicht so schnell wie deiner.",
+     "answers": [
+      "My dog isn't as fast as yours",
+      "My dog is not as fast as yours",
+      "My dog isn't as quick as yours"
+     ]
+    },
+    {
+     "task": "Der Winter ist die kälteste Jahreszeit.",
+     "answers": [
+      "Winter is the coldest season",
+      "Winter is the coldest season of the year",
+      "The winter is the coldest season"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Meinungen vergleichen",
+   "items": [
+    {
+     "task": "Ich finde Englisch einfacher als Französisch.",
+     "answers": [
+      "I think English is easier than French",
+      "I find English easier than French"
+     ]
+    },
+    {
+     "task": "Das war der lustigste Film des Jahres.",
+     "answers": [
+      "That was the funniest film of the year",
+      "It was the funniest film of the year",
+      "That was the funniest movie of the year"
+     ]
+    },
+    {
+     "task": "Fußball ist beliebter als Tennis.",
+     "answers": [
+      "Football is more popular than tennis"
+     ]
+    },
+    {
+     "task": "Das ist das teuerste Handy im Laden.",
+     "answers": [
+      "This is the most expensive phone in the shop",
+      "That is the most expensive phone in the shop",
+      "This is the most expensive mobile in the shop",
+      "That's the most expensive phone in the shop"
+     ]
+    },
+    {
+     "task": "Je mehr ich übe, desto besser werde ich.",
+     "answers": [
+      "The more I practise, the better I get",
+      "The more I practice, the better I get",
+      "The more I practise, the better I become",
+      "The more I practice, the better I become"
+     ]
+    }
+   ]
+  }
+ ]
+}
