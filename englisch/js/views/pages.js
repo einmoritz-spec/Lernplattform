@@ -5,6 +5,7 @@ import { store } from '../store.js';
 import { vocabTest } from '../ex/vocabtest.js';
 import { renderSet } from '../ex/index.js';
 import { pageHead, metaLine, sidebarFor, setTotals, collapseRounds } from './common.js';
+import { attachCheck } from '../write/panel.js';
 
 // ------------------------------------------------------------------ Übungssammlung (eine Datei, mehrere Sets)
 export async function exerciseView(entry, main){
@@ -202,6 +203,7 @@ export async function textView(entry, main){
         <div class="sample" hidden>${words(q.sample)}</div></div>`).join('')}</section>`);
     oq.addEventListener('click', e => { const b = e.target.closest('[data-sample]'); if(b){ const s = b.nextElementSibling; s.hidden = !s.hidden; } });
     oq.addEventListener('input', e => { if(e.target.dataset.draft) store.setDraft(e.target.dataset.draft, e.target.value); });
+    oq.querySelectorAll('textarea').forEach((ta, i) => attachCheck(ta, { id: ta.dataset.draft, draft: ta.dataset.draft, title: `${data.title} – Frage ${i + 1}`, task: data.openQuestions[i].question, href: href(entry) }));
     (data.keywords ? right : left).append(oq);
   }
 }
@@ -239,6 +241,8 @@ export async function openView(entry, main){
   main.append(g);
   const count = ta => { const n = (ta.value.match(/[A-Za-zÄÖÜäöüß0-9'’-]+/g) || []).length; ta.nextElementSibling.textContent = `${n} Wörter`; };
   g.querySelectorAll('textarea').forEach(ta => { count(ta); ta.addEventListener('input', () => { store.setDraft(+ta.dataset.k ? `${entry.key}/${ta.dataset.k}` : entry.key, ta.value); count(ta); }); });
+  g.querySelectorAll('textarea').forEach(ta => { const k = +ta.dataset.k, key = k ? `${entry.key}/${k}` : entry.key;
+    attachCheck(ta, { id: key, draft: key, title: tasks.length > 1 ? `${data.title} – Aufgabe ${k + 1}` : data.title, task: tasks[k].prompt, href: href(entry) }, { after: ta.nextElementSibling }); });
   const boxes = [...g.querySelectorAll('.checklist input')];
   const score = g.querySelector('.score');
   if(store.isDone(id)){ boxes.forEach(b => b.checked = true); score.textContent = 'geschafft'; score.className = 'score full'; }

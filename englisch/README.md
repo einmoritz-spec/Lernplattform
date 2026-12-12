@@ -18,7 +18,9 @@ js/
   mistakes.js           „Meine Fehler“ und Regel-Hinweise bei falschen Antworten
   dictionary.js         Rechtsklick-Übersetzung
   ex/                   ein Modul pro Übungsformat
-  views/                Seiten (Startseite, Grammatikthema, Texte, Werkzeuge, Prüfung)
+  write/                freies Schreiben: rules.js (eigene Prüfregeln), lt.js (LanguageTool), panel.js (Prüfen/Senden),
+                        notebook.js (Schreibheft), share.js (Text senden / Korrektur zurückschicken per Link)
+  views/                Seiten (Startseite, Grammatikthema, Texte, Werkzeuge, Prüfung, Schreibtraining, Schreibheft/Korrektur)
 data/
   manifest.json         Inhaltsverzeichnis: Reiter → Unterbereiche → Einträge
   suche.json            Suchindex (wird erzeugt)

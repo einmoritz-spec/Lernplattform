@@ -9,7 +9,9 @@
     "grammatik/satzbau/pronomen",
     "grammatik/strukturen/imperativ",
     "hoeren/dialoge/im-klassenzimmer",
-    "hoeren/aussprache/lautschrift-lesen"
+    "hoeren/aussprache/lautschrift-lesen",
+    "schreiben/schreibtraining/fragen-ueber-dich",
+    "schreiben/schreibtraining/schritte-email-brieffreundin"
    ]
   },
   {
@@ -20,7 +22,8 @@
     "wortschatz/themen/farben-formen-adjektive",
     "grammatik/satzbau/s-genitiv",
     "lesen/texte/my-new-pet",
-    "schreiben/werkstatt/personenbeschreibung"
+    "schreiben/werkstatt/personenbeschreibung",
+    "schreiben/schreibtraining/satz-upgrade"
    ]
   },
   {
@@ -30,7 +33,8 @@
     "grammatik/satzbau/there-is-are",
     "grammatik/satzbau/praepositionen",
     "grammatik/satzbau/praepositionen-trainer",
-    "lesen/texte/a-rainy-day-at-home"
+    "lesen/texte/a-rainy-day-at-home",
+    "schreiben/schreibtraining/schritte-zimmer-beschreiben"
    ]
   },
   {
@@ -45,7 +49,8 @@
     "grammatik/satzbau/satzbau",
     "training/saetze/satzstellung",
     "schreiben/uebersetzen/fragen-stellen",
-    "schreiben/texte/my-daily-routine"
+    "schreiben/texte/my-daily-routine",
+    "schreiben/schreibtraining/fragen-ganze-saetze"
    ]
   },
   {
@@ -61,7 +66,9 @@
     "lesen/texte/adventure-park-leaflet",
     "schreiben/werkstatt/einladung",
     "hoeren/vortrag/vortrag-redemittel",
-    "hoeren/vortrag/kurzvortrag-hobby"
+    "hoeren/vortrag/kurzvortrag-hobby",
+    "schreiben/schreibtraining/saetze-verbinden",
+    "schreiben/schreibtraining/schritte-einladung"
    ]
   },
   {
@@ -84,7 +91,8 @@
     "lesen/texte/a-day-on-the-farm",
     "hoeren/texte/a-day-at-the-zoo",
     "hoeren/texte/a-letter-from-london",
-    "schreiben/werkstatt/postkarte"
+    "schreiben/werkstatt/postkarte",
+    "schreiben/schreibtraining/schritte-postkarte"
    ]
   }
  ],
@@ -99,7 +107,9 @@
     "lesen/texte/the-new-neighbours",
     "lesen/texte/comic-the-missing-homework",
     "schreiben/texte/a-letter-to-your-pen-friend",
-    "hoeren/aussprache/stumme-buchstaben"
+    "hoeren/aussprache/stumme-buchstaben",
+    "schreiben/schreibtraining/fragen-begruenden",
+    "schreiben/schreibtraining/schritte-person-beschreiben"
    ]
   },
   {
@@ -114,7 +124,9 @@
     "lesen/texte/the-class-trip-to-the-museum",
     "hoeren/texte/the-lost-backpack",
     "schreiben/werkstatt/bildgeschichte",
-    "schreiben/werkstatt/erlebnisbericht"
+    "schreiben/werkstatt/erlebnisbericht",
+    "schreiben/schreibtraining/anfang-und-schluss",
+    "schreiben/schreibtraining/schritte-erlebnisbericht"
    ]
   },
   {
@@ -125,7 +137,8 @@
     "grammatik/satzbau/adjektive",
     "grammatik/satzbau/steigerungs-trainer",
     "grammatik/satzbau/adverbien",
-    "lesen/texte/the-school-talent-show"
+    "lesen/texte/the-school-talent-show",
+    "schreiben/schreibtraining/absatz-bauen"
    ]
   },
   {
@@ -141,7 +154,8 @@
     "hoeren/texte/planning-a-birthday-party",
     "hoeren/dialoge/im-restaurant",
     "schreiben/mediation/rezept-pfannkuchen",
-    "lesen/texte/song-summer-holidays"
+    "lesen/texte/song-summer-holidays",
+    "schreiben/schreibtraining/schritte-tagebuch"
    ]
   },
   {
@@ -158,7 +172,8 @@
     "schreiben/werkstatt/wegbeschreibung",
     "schreiben/mediation/wandertag-info",
     "wortschatz/false-friends/ff-uebersicht",
-    "wortschatz/false-friends/ff-trainer"
+    "wortschatz/false-friends/ff-trainer",
+    "schreiben/schreibtraining/geschichte-weiterschreiben"
    ]
   },
   {
@@ -168,7 +183,8 @@
     "grammatik/strukturen/modalverben",
     "grammatik/strukturen/modalverben-trainer",
     "hoeren/diktat/praepositionen-modalverben-signalwoerter",
-    "schreiben/mediation/mediation-schwimmbad"
+    "schreiben/mediation/mediation-schwimmbad",
+    "schreiben/schreibtraining/bessere-woerter"
    ]
   },
   {
@@ -191,7 +207,8 @@
     "grammatik/zeiten/past-contrast",
     "lesen/texte/the-mystery-of-the-missing-bike",
     "schreiben/texte/story-an-unexpected-visitor",
-    "schreiben/werkstatt/tagebucheintrag-7"
+    "schreiben/werkstatt/tagebucheintrag-7",
+    "schreiben/schreibtraining/schritte-geschichte"
    ]
   },
   {

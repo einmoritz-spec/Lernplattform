@@ -5,10 +5,10 @@ import { entries, href } from '../data.js';
 import { store } from '../store.js';
 import { renderSidebar } from '../shell.js';
 
-const isTrainer = e => /trainer$|^generator$/.test(e.format || '');
+const isTrainer = e => /trainer$|^generator$|^impuls$/.test(e.format || '');
 const KIND = { topic: 'Thema', exercise: 'Übung', vocab: 'Wortschatz', text: 'Text', open: 'Schreiben',
   verblist: 'Liste', fflist: 'Liste', guide: 'Nachschlagen', exam: 'Prüfung', mistakes: 'Fehler', daily: 'Tagesmix' };
-const kind = e => isTrainer(e) ? 'Trainer' : (KIND[e.type] || 'Übung');
+const kind = e => e.format === 'impuls' ? 'Jeden Tag' : isTrainer(e) ? 'Trainer' : e.format === 'steps' ? 'Text in Schritten' : (KIND[e.type] || 'Übung');
 const featured = e => isTrainer(e) || ['verblist', 'fflist', 'daily'].includes(e.type);
 const split = t => { const m = String(t).split(/\s[–—]\s/); return [m[0], m.slice(1).join(' – ')]; };
 const filters = {};   // Filter je Bereich, bleibt während der Sitzung erhalten
@@ -61,7 +61,7 @@ export function areaView(tab, area, main){
     <header class="ar-head"><div><h1>${esc(area.title)}</h1>
       <p>${rest.length} ${rest.length === 1 ? 'Eintrag' : 'Einträge'}${doneN ? ` · ${doneN} erledigt` : ''}</p></div>
       <nav class="ar-filter"></nav></header>
-    ${top.length ? `<div class="ar-feats">${top.map(featCard).join('')}</div>` : ''}
+    ${top.length || area.id === 'schreibtraining' ? `<div class="ar-feats">${top.map(featCard).join('')}${area.id === 'schreibtraining' ? `<a class="ar-feat" href="#/schreibheft"><span class="ar-feat-ic">${icon('notebook')}</span><span class="ar-feat-tx"><em>Deine Texte</em><b>Schreibheft</b></span><span class="ar-feat-go">Öffnen</span></a>` : ''}</div>` : ''}
     <div class="ar-list"></div></div>`);
   main.append(root);
   const nav = root.querySelector('.ar-filter'), box = root.querySelector('.ar-list');

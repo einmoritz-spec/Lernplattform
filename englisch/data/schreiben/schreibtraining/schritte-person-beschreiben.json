@@ -1,0 +1,121 @@
+{
+ "title": "Eine Person beschreiben",
+ "words": "ca. 70–90 Wörter",
+ "grammar": "Simple Present, have got",
+ "task": "Beschreib eine Person, die dir wichtig ist (z. B. beste Freundin, Opa, Trainer). Wie sieht sie aus, wie ist sie, was macht sie gern – und warum ist sie dir wichtig?",
+ "ideas": [
+  "Wer ist es? Wie alt? Woher kennst du die Person?",
+  "Aussehen: Haare, Augen, Größe, Kleidung",
+  "Charakter: Wie ist sie? Ein Beispiel dafür?",
+  "Was macht sie gern? Was macht ihr zusammen?",
+  "Warum ist sie dir wichtig?"
+ ],
+ "parts": [
+  {
+   "name": "Einleitung",
+   "hint": "Wer, wie alt, woher kennst du sie?",
+   "phrases": [
+    "I'd like to tell you about …",
+    "… is my best friend / my grandad.",
+    "He/She is … years old.",
+    "We met …"
+   ]
+  },
+  {
+   "name": "Aussehen",
+   "hint": "Haare, Augen, Kleidung",
+   "phrases": [
+    "He/She has got long/short … hair.",
+    "He/She has got … eyes.",
+    "He/She is tall/quite short.",
+    "He/She often wears …"
+   ]
+  },
+  {
+   "name": "Charakter",
+   "hint": "Eigenschaften mit Beispiel",
+   "phrases": [
+    "He/She is very funny/kind/clever.",
+    "For example, …",
+    "He/She always …",
+    "He/She never …"
+   ]
+  },
+  {
+   "name": "Gemeinsam & Schluss",
+   "hint": "Was ihr macht, warum wichtig",
+   "phrases": [
+    "We often … together.",
+    "He/She is good at …",
+    "He/She is important to me because …",
+    "I'm really happy that …"
+   ]
+  }
+ ],
+ "help": [
+  "beschreiben",
+  "beispiel",
+  "begruenden",
+  "wortfeld-gut"
+ ],
+ "checks": [
+  {
+   "t": "Name / wer es ist",
+   "any": [
+    "my best friend",
+    "my",
+    "his name",
+    "her name",
+    "is called"
+   ]
+  },
+  {
+   "t": "Aussehen (has got … hair/eyes)",
+   "any": [
+    "hair",
+    "eyes",
+    "tall",
+    "short",
+    "wears"
+   ]
+  },
+  {
+   "t": "Charakter mit Adjektiv",
+   "any": [
+    "funny",
+    "kind",
+    "friendly",
+    "clever",
+    "helpful",
+    "shy",
+    "brave",
+    "patient",
+    "creative",
+    "loud",
+    "quiet",
+    "nice"
+   ]
+  },
+  {
+   "t": "Ein Beispiel",
+   "any": [
+    "for example",
+    "always",
+    "once",
+    "when"
+   ]
+  },
+  {
+   "t": "Begründung mit because",
+   "any": [
+    "because"
+   ]
+  },
+  {
+   "t": "Mindestens 70 Wörter",
+   "min": 70
+  }
+ ],
+ "model": "I'd like to tell you about my grandad Klaus. He is seventy years old and he lives in a small village near our town.\nHe is quite tall and he has got short grey hair and blue eyes. He almost always wears a funny old hat.\nMy grandad is very patient and kind. For example, when I had problems with maths last year, he helped me every weekend.\nWe often go fishing together or we work in his garden. He is really good at growing tomatoes!\nHe is important to me because I can talk to him about everything.",
+ "kind": "steps"
+}

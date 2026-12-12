@@ -3019,6 +3019,164 @@
    "title": "Schreiben",
    "areas": [
     {
+     "id": "schreibtraining",
+     "title": "Schreibtraining",
+     "entries": [
+      {
+       "id": "tagesimpuls",
+       "title": "Tagesimpuls – jeden Tag ein paar Sätze",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/tagesimpuls.json",
+       "format": "impuls",
+       "n": 1
+      },
+      {
+       "id": "fragen-ganze-saetze",
+       "title": "Fragen in ganzen Sätzen beantworten",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/fragen-ganze-saetze.json",
+       "grade": 5,
+       "n": 6
+      },
+      {
+       "id": "fragen-ueber-dich",
+       "title": "Fragen über dich ausführlich beantworten",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/fragen-ueber-dich.json",
+       "grade": 5,
+       "n": 6
+      },
+      {
+       "id": "satz-upgrade",
+       "title": "Satz-Upgrade – aus einfach wird gut",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/satz-upgrade.json",
+       "grade": 5,
+       "n": 8
+      },
+      {
+       "id": "saetze-verbinden",
+       "title": "Sätze verbinden",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/saetze-verbinden.json",
+       "grade": 5,
+       "n": 8
+      },
+      {
+       "id": "schritte-email-brieffreundin",
+       "title": "E-Mail an eine neue Brieffreundin",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/schritte-email-brieffreundin.json",
+       "grade": 5,
+       "format": "steps",
+       "n": 1
+      },
+      {
+       "id": "schritte-einladung",
+       "title": "Einladung zur Geburtstagsparty",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/schritte-einladung.json",
+       "grade": 5,
+       "format": "steps",
+       "n": 1
+      },
+      {
+       "id": "schritte-zimmer-beschreiben",
+       "title": "Mein Zimmer beschreiben",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/schritte-zimmer-beschreiben.json",
+       "grade": 5,
+       "format": "steps",
+       "n": 1
+      },
+      {
+       "id": "schritte-postkarte",
+       "title": "Postkarte aus dem Urlaub",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/schritte-postkarte.json",
+       "grade": 5,
+       "format": "steps",
+       "n": 1
+      },
+      {
+       "id": "fragen-begruenden",
+       "title": "Fragen beantworten und begründen",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/fragen-begruenden.json",
+       "grade": 6,
+       "n": 5
+      },
+      {
+       "id": "bessere-woerter",
+       "title": "Langweilige Wörter ersetzen",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/bessere-woerter.json",
+       "grade": 6,
+       "n": 5
+      },
+      {
+       "id": "absatz-bauen",
+       "title": "Einen Absatz bauen",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/absatz-bauen.json",
+       "grade": 6,
+       "n": 4
+      },
+      {
+       "id": "anfang-und-schluss",
+       "title": "Anfang und Schluss schreiben",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/anfang-und-schluss.json",
+       "grade": 6,
+       "n": 4
+      },
+      {
+       "id": "geschichte-weiterschreiben",
+       "title": "Eine Geschichte weiterschreiben",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/geschichte-weiterschreiben.json",
+       "grade": 6,
+       "n": 3
+      },
+      {
+       "id": "schritte-person-beschreiben",
+       "title": "Eine Person beschreiben",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/schritte-person-beschreiben.json",
+       "grade": 6,
+       "format": "steps",
+       "n": 1
+      },
+      {
+       "id": "schritte-erlebnisbericht",
+       "title": "Erlebnisbericht – ein toller Ausflug",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/schritte-erlebnisbericht.json",
+       "grade": 6,
+       "format": "steps",
+       "n": 1
+      },
+      {
+       "id": "schritte-tagebuch",
+       "title": "Tagebucheintrag – ein verrückter Tag",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/schritte-tagebuch.json",
+       "grade": 6,
+       "format": "steps",
+       "n": 1
+      },
+      {
+       "id": "schritte-geschichte",
+       "title": "Eine Geschichte nach Stichpunkten",
+       "type": "writing",
+       "file": "schreiben/schreibtraining/schritte-geschichte.json",
+       "grade": 7,
+       "format": "steps",
+       "n": 1
+      }
+     ]
+    },
+    {
      "id": "texte",
      "title": "Texte schreiben",
      "entries": [

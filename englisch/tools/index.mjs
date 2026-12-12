@@ -30,6 +30,7 @@ manifest.tabs.forEach(tab => tab.areas.forEach(area => area.entries.forEach(e =>
   else if(e.type === 'vocab') e.n = d.words.some(w => w.example) ? 2 : 1;
   else if(e.type === 'text') e.n = 1 + (d.trueFalse ? 1 : 0) + 1 + 1; // Fragen, Richtig/falsch, (Hör-)Lückentext, Reihenfolge
   else if(e.type === 'open') e.n = 1;
+  else if(e.type === 'writing') e.n = d.kind === 'steps' || d.daily ? 1 : d.items.length;
   const texts = [];
   const walk = v => { if(typeof v === 'string') texts.push(v); else if(Array.isArray(v)) v.forEach(walk);
     else if(v && typeof v === 'object') Object.entries(v).forEach(([k, x]) => { if(!/^(file|id|type|mode|correctIndex|cat|grade|explanation)$/.test(k)) walk(x); }); };

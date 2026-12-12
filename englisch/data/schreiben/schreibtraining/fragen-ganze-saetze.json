@@ -1,0 +1,142 @@
+{
+ "title": "Fragen in ganzen Sätzen beantworten",
+ "intro": "Lies den Text. Beantworte dann jede Frage in einem ganzen Satz – nicht nur mit einem Wort.",
+ "tips": [
+  "Nimm die Wörter aus der Frage als Gerüst: „Where does Mia live?“ → „Mia lives in …“",
+  "Aus does/did in der Frage wird ein Verb mit -s bzw. in der Vergangenheit: does … live → lives, did … go → went.",
+  "Schreib die Person beim Namen oder mit he/she – nicht „I“, wenn es um jemand anderen geht."
+ ],
+ "textTitle": "A New Girl in Class 6b",
+ "text": "Mia is twelve years old and she lives in Leeds, a city in the north of England. Last month her family moved to a new flat because her mum got a new job at the hospital.\n\nOn her first day at the new school Mia was very nervous. She didn't know anybody. But at lunchtime a girl called Priya sat down next to her. Priya showed her the library and the sports hall. They found out that they both love drawing and playing basketball.\n\nNow Mia and Priya meet every Wednesday after school. They go to the art club together, and on Saturdays they often play basketball in the park. Mia says that Leeds is not so bad after all.",
+ "help": [
+  "begruenden"
+ ],
+ "items": [
+  {
+   "prompt": "How old is Mia?",
+   "frame": "Mia is …",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Mit „Mia is“ oder „She is“",
+     "any": [
+      "mia is",
+      "she is",
+      "she's"
+     ]
+    }
+   ],
+   "samples": [
+    "Mia is twelve years old."
+   ]
+  },
+  {
+   "prompt": "Where does Mia live?",
+   "frame": "Mia lives in …",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Verb mit -s: lives",
+     "any": [
+      "lives"
+     ]
+    }
+   ],
+   "samples": [
+    "Mia lives in Leeds, a city in the north of England."
+   ]
+  },
+  {
+   "prompt": "Why did Mia's family move?",
+   "frame": "Her family moved because …",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Begründung mit because",
+     "any": [
+      "because"
+     ]
+    },
+    {
+     "t": "Vergangenheit: moved / got",
+     "any": [
+      "moved",
+      "got"
+     ]
+    }
+   ],
+   "samples": [
+    "Her family moved because her mum got a new job at the hospital."
+   ]
+  },
+  {
+   "prompt": "How did Mia feel on her first day?",
+   "frame": "On her first day Mia felt …",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Vergangenheit: felt / was",
+     "any": [
+      "felt",
+      "was"
+     ]
+    }
+   ],
+   "samples": [
+    "On her first day Mia felt very nervous because she didn't know anybody.",
+    "She was very nervous."
+   ]
+  },
+  {
+   "prompt": "What did Priya show Mia?",
+   "frame": "Priya showed her …",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Vergangenheit: showed",
+     "any": [
+      "showed"
+     ]
+    }
+   ],
+   "samples": [
+    "Priya showed her the library and the sports hall."
+   ]
+  },
+  {
+   "prompt": "What do Mia and Priya do on Wednesdays?",
+   "frame": "On Wednesdays they …",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Mit „they“ oder beiden Namen",
+     "any": [
+      "they",
+      "mia and priya"
+     ]
+    }
+   ],
+   "samples": [
+    "On Wednesdays they go to the art club together after school."
+   ]
+  }
+ ]
+}

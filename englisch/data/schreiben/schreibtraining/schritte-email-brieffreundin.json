@@ -1,0 +1,139 @@
+{
+ "title": "E-Mail an eine neue Brieffreundin",
+ "words": "ca. 80–100 Wörter",
+ "grammar": "Simple Present",
+ "task": "Du hast eine neue Brieffreundin in England, Holly. Schreib ihr eine erste E-Mail: Stell dich vor, erzähl von deiner Familie, deiner Schule und deinen Hobbys und stell ihr zwei Fragen.",
+ "ideas": [
+  "Wie heißt du, wie alt bist du, wo wohnst du?",
+  "Wer gehört zu deiner Familie? Habt ihr Haustiere?",
+  "Welche Schule, welche Klasse, welches Lieblingsfach – und warum?",
+  "Was machst du in deiner Freizeit?",
+  "Was möchtest du von Holly wissen?"
+ ],
+ "parts": [
+  {
+   "name": "Anrede & Einleitung",
+   "hint": "Hallo sagen, dich kurz vorstellen",
+   "phrases": [
+    "Hi Holly,",
+    "My name is … and I'm … years old.",
+    "I live in … with …",
+    "I'm your new e-pal from Germany."
+   ]
+  },
+  {
+   "name": "Familie",
+   "hint": "Wer? Wie sind sie?",
+   "phrases": [
+    "I've got … brother(s)/sister(s).",
+    "My mum is a …",
+    "We have got a pet …",
+    "He/She is very …"
+   ]
+  },
+  {
+   "name": "Schule",
+   "hint": "Klasse, Fächer, Lieblingsfach",
+   "phrases": [
+    "I'm in Year 6 at …",
+    "My favourite subject is … because …",
+    "I don't like … because …"
+   ]
+  },
+  {
+   "name": "Hobbys",
+   "hint": "Was, wann, mit wem?",
+   "phrases": [
+    "In my free time I …",
+    "I often … with …",
+    "On … I go to …",
+    "I'm good at …"
+   ]
+  },
+  {
+   "name": "Fragen & Schluss",
+   "hint": "Zwei Fragen, Gruß",
+   "phrases": [
+    "What about you?",
+    "What do you like doing?",
+    "Have you got any pets?",
+    "Write back soon!",
+    "Best wishes,",
+    "Love,"
+   ]
+  }
+ ],
+ "help": [
+  "verbinden",
+  "begruenden",
+  "wortfeld-gut"
+ ],
+ "checks": [
+  {
+   "t": "Anrede (Hi … / Dear …)",
+   "any": [
+    "hi",
+    "hello",
+    "dear"
+   ]
+  },
+  {
+   "t": "Du stellst dich vor (My name is … / I'm …)",
+   "any": [
+    "my name is",
+    "i'm",
+    "i am"
+   ]
+  },
+  {
+   "t": "Familie erwähnt",
+   "any": [
+    "brother",
+    "sister",
+    "mum",
+    "dad",
+    "mother",
+    "father",
+    "parents",
+    "family"
+   ]
+  },
+  {
+   "t": "Schule und Hobbys",
+   "any": [
+    "school",
+    "subject",
+    "hobby",
+    "free time"
+   ]
+  },
+  {
+   "t": "Begründung mit because",
+   "any": [
+    "because"
+   ]
+  },
+  {
+   "t": "Mindestens zwei Fragen",
+   "count": [
+    "?",
+    2
+   ]
+  },
+  {
+   "t": "Grußformel (Best wishes, / Love,)",
+   "any": [
+    "best wishes",
+    "love",
+    "bye",
+    "see you"
+   ]
+  },
+  {
+   "t": "Mindestens 80 Wörter",
+   "min": 80
+  }
+ ],
+ "model": "Hi Holly,\nMy name is Lena and I'm eleven years old. I live in Magdeburg, a city in the east of Germany. I live with my mum, my dad and my little brother Jonas. He is seven and a bit annoying sometimes! We have got a cat called Mimi.\nI'm in Year 6 at the Goethe School. My favourite subject is art because I love drawing. I don't like maths very much because it is often difficult for me.\nIn my free time I play handball. I train with my team on Tuesdays and Thursdays. I also like reading and listening to music.\nWhat about you? What do you like doing in your free time? And have you got any pets?\nWrite back soon!\nLove,\nLena",
+ "kind": "steps"
+}

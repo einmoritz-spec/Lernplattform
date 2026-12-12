@@ -1,0 +1,137 @@
+{
+ "title": "Erlebnisbericht: Ein toller Ausflug",
+ "words": "ca. 80–100 Wörter",
+ "grammar": "Simple Past",
+ "task": "Schreib über einen Ausflug oder ein Erlebnis, das dir gefallen hat (z. B. Klassenfahrt, Freizeitpark, Zoo, Konzert). Erzähl der Reihe nach und in der Vergangenheit.",
+ "ideas": [
+  "Wann und wo war es? Mit wem?",
+  "Was habt ihr zuerst gemacht, was danach?",
+  "Was war das Highlight?",
+  "Ist etwas Lustiges oder Unerwartetes passiert?",
+  "Wie hast du dich am Ende gefühlt?"
+ ],
+ "parts": [
+  {
+   "name": "Einleitung",
+   "hint": "Wann, wo, mit wem?",
+   "phrases": [
+    "Last summer I went to … with …",
+    "In May our class visited …",
+    "We travelled by …"
+   ]
+  },
+  {
+   "name": "Ablauf",
+   "hint": "Zuerst – dann – danach",
+   "phrases": [
+    "First we …",
+    "Then we …",
+    "After that …",
+    "At lunchtime we …",
+    "In the afternoon …"
+   ]
+  },
+  {
+   "name": "Highlight",
+   "hint": "Das Beste / etwas Besonderes",
+   "phrases": [
+    "The best part was …",
+    "Suddenly …",
+    "I couldn't believe it when …",
+    "It was so funny when …"
+   ]
+  },
+  {
+   "name": "Schluss",
+   "hint": "Gefühl, Meinung",
+   "phrases": [
+    "In the end we …",
+    "I was tired but happy.",
+    "It was one of the best days because …",
+    "I'd love to go there again."
+   ]
+  }
+ ],
+ "help": [
+  "zeit",
+  "reihenfolge",
+  "gefuehle",
+  "wortfeld-gehen",
+  "wortfeld-gut"
+ ],
+ "checks": [
+  {
+   "t": "Wann? (Last …, In …)",
+   "any": [
+    "last",
+    "yesterday",
+    "ago",
+    "in january",
+    "in february",
+    "in march",
+    "in april",
+    "in may",
+    "in june",
+    "in july",
+    "in august",
+    "in september",
+    "in october",
+    "in november",
+    "in december",
+    "on saturday",
+    "on sunday",
+    "in the summer"
+   ]
+  },
+  {
+   "t": "Simple Past (went, visited, was …)",
+   "any": [
+    "went",
+    "visited",
+    "was",
+    "were",
+    "saw",
+    "had",
+    "travelled",
+    "played"
+   ]
+  },
+  {
+   "t": "Reihenfolge-Wörter",
+   "any": [
+    "first",
+    "then",
+    "after that",
+    "later",
+    "in the end",
+    "finally"
+   ]
+  },
+  {
+   "t": "Ein Gefühl",
+   "any": [
+    "happy",
+    "excited",
+    "tired",
+    "scared",
+    "proud",
+    "surprised",
+    "nervous",
+    "relieved"
+   ]
+  },
+  {
+   "t": "Begründung",
+   "any": [
+    "because",
+    "so"
+   ]
+  },
+  {
+   "t": "Mindestens 80 Wörter",
+   "min": 80
+  }
+ ],
+ "model": "Last June our class went to Heide Park, a big theme park in the north of Germany. We travelled there by bus and the journey took two hours.\nFirst we went on a small roller coaster to warm up. Then my friends and I tried the giant swing. I was a bit scared, but it was great fun! At lunchtime we had chips and ice cream.\nThe best part was the water ride. We got completely wet and our teacher laughed at us.\nIn the evening I was tired but really happy. It was one of the best days of the year because I spent it with my friends.",
+ "kind": "steps"
+}

@@ -1,0 +1,117 @@
+{
+ "title": "Tagebucheintrag: Ein verrückter Tag",
+ "words": "ca. 70–90 Wörter",
+ "grammar": "Simple Past",
+ "task": "Schreib einen Tagebucheintrag über einen Tag, an dem alles schiefging – oder alles super lief. Erzähl, was passiert ist und wie du dich gefühlt hast.",
+ "ideas": [
+  "Was war das Erste, das heute passiert ist?",
+  "Was ging schief / was lief super?",
+  "Wer war dabei, was haben andere gesagt?",
+  "Wie hast du dich gefühlt – am Anfang, am Ende?",
+  "Was hoffst du für morgen?"
+ ],
+ "parts": [
+  {
+   "name": "Datum & Anrede",
+   "hint": "Wie im Tagebuch",
+   "phrases": [
+    "Monday, 3rd March",
+    "Dear Diary,",
+    "What a day!",
+    "Today was the worst/best day ever!"
+   ]
+  },
+  {
+   "name": "Was passiert ist",
+   "hint": "Der Reihe nach",
+   "phrases": [
+    "First I …",
+    "Then …",
+    "After that …",
+    "To make things worse, …",
+    "Luckily …"
+   ]
+  },
+  {
+   "name": "Gefühle",
+   "hint": "Wie ging es dir?",
+   "phrases": [
+    "I felt so …",
+    "I was really … because …",
+    "I couldn't stop laughing.",
+    "I nearly cried."
+   ]
+  },
+  {
+   "name": "Schluss",
+   "hint": "Blick auf morgen",
+   "phrases": [
+    "I hope tomorrow will be better.",
+    "I can't wait for …",
+    "Good night!"
+   ]
+  }
+ ],
+ "help": [
+  "gefuehle",
+  "reihenfolge",
+  "geschichte",
+  "begruenden"
+ ],
+ "checks": [
+  {
+   "t": "Anrede (Dear Diary,)",
+   "any": [
+    "dear diary"
+   ]
+  },
+  {
+   "t": "Vergangenheit",
+   "any": [
+    "was",
+    "went",
+    "had",
+    "forgot",
+    "lost",
+    "got",
+    "saw"
+   ]
+  },
+  {
+   "t": "Mindestens zwei Gefühle",
+   "any": [
+    "happy",
+    "sad",
+    "angry",
+    "nervous",
+    "embarrassed",
+    "excited",
+    "proud",
+    "disappointed",
+    "relieved",
+    "tired",
+    "annoyed"
+   ]
+  },
+  {
+   "t": "Begründung mit because",
+   "any": [
+    "because"
+   ]
+  },
+  {
+   "t": "Blick auf morgen",
+   "any": [
+    "tomorrow",
+    "next",
+    "hope"
+   ]
+  },
+  {
+   "t": "Mindestens 70 Wörter",
+   "min": 70
+  }
+ ],
+ "model": "Monday, 3rd March\nDear Diary,\nWhat a day! First my alarm didn't ring, so I woke up twenty minutes late. I ran to the bus stop, but the bus was already gone. To make things worse, it started to rain.\nAt school I noticed that I forgot my English homework at home. I was so embarrassed because Mrs Brown checked it today.\nLuckily the afternoon was better. In PE we played basketball and I scored three times! I felt really proud.\nI hope tomorrow will be a normal day.\nGood night!",
+ "kind": "steps"
+}
