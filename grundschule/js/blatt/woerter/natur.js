@@ -1,0 +1,207 @@
+/* Wortschatz: Natur, Jahreszeiten und Wetter */
+AB.wortThemen("Natur und Wetter", [
+{ id: "fruehling", name: "Frühling", w: `
+Krokus = blüht früh, lila oder gelb
+Schneeglöckchen = weiße Blume, blüht ganz früh
+Tulpe = Frühlingsblume aus einer Zwiebel
+Knospe = daraus öffnet sich eine Blüte
+Blüte = davon gibt es im Frühling viele
+Nest = darin brüten die Vögel
+Küken = junges Huhn
+Lamm = junges Schaf
+Gänseblümchen = kleine weiße Blume auf dem Rasen
+Löwenzahn = gelbe Blume, später Pusteblume
+Kirschblüte = weiß-rosa Blüten am Baum
+Schmetterling = flattert von Blüte zu Blüte
+Biene = sammelt Nektar
+Storch = kehrt im Frühling aus Afrika zurück
+Aussaat = Samen kommen in die Erde
+Regenbogen = bunter Bogen nach dem Regen
+März = Monat, in dem der Frühling beginnt
+April = Monat mit wechselhaftem Wetter
+Mai = Monat, in dem vieles blüht
+Ostern = Fest im Frühling
+Frühjahrsputz = großes Aufräumen und Putzen
+Märzenbecher = weiße Glockenblume im Frühling
+` },
+{ id: "sommer", name: "Sommer", w: `
+Sonne = scheint im Sommer lange
+Hitze = sehr warmes Wetter
+Freibad = hier schwimmt man draußen
+Badehose = zieht man zum Schwimmen an
+Sonnencreme = schützt die Haut
+Eis = kalte Süßigkeit
+Strand = Sand am Meer
+Ferien = schulfreie Zeit
+Urlaub = freie Zeit zum Verreisen
+Gewitter = mit Blitz und Donner
+Erdbeere = rote Frucht im Frühsommer
+Sonnenbrille = schützt die Augen
+Sandburg = baut man am Strand
+Grill = darauf wird Essen gebraten
+Juni = Monat, in dem der Sommer beginnt
+Juli = siebter Monat
+August = achter Monat
+Zelt = Haus aus Stoff zum Campen
+Picknick = Essen auf einer Decke im Freien
+Sonnenhut = schützt den Kopf
+Mücke = sticht an warmen Abenden
+Wasserball = bunter Ball zum Planschen
+Getreide = wird im Sommer geerntet
+` },
+{ id: "herbst", name: "Herbst", w: `
+Laub = bunte Blätter am Boden
+Kastanie = braune Frucht in stacheliger Hülle
+Eichel = Frucht der Eiche
+Drachen = lässt man im Wind steigen
+Nebel = Wolke direkt am Boden
+Sturm = sehr starker Wind
+Kürbis = großes oranges Gemüse
+Ernte = man holt ein, was gewachsen ist
+Apfel = wird im Herbst gepflückt
+Pilz = wächst im Wald, nicht alle sind essbar
+Igel = sucht sich ein Winterquartier
+Zugvogel = fliegt in den Süden
+September = neunter Monat
+Oktober = zehnter Monat
+November = elfter Monat
+Laterne = trägt man beim Martinsumzug
+Erntedank = Fest für die Ernte
+Regen = fällt aus den Wolken
+Gummistiefel = halten die Füße trocken
+Regenschirm = schützt vor Regen
+Walnuss = Nuss mit harter Schale
+Weintraube = wird im Herbst gelesen
+Kartoffelfeuer = Feuer nach der Kartoffelernte
+` },
+{ id: "winter", name: "Winter", w: `
+Schnee = weiße Flocken vom Himmel
+Eis = gefrorenes Wasser
+Frost = Temperatur unter null Grad
+Schneemann = Figur aus Schneekugeln
+Schlitten = damit fährt man den Berg hinunter
+Schal = wärmt den Hals
+Mütze = wärmt den Kopf
+Handschuhe = wärmen die Hände
+Winterschlaf = halten Igel und Siebenschläfer
+Schneeflocke = Eiskristall aus der Wolke
+Eiszapfen = hängt vom Dach herab
+Dezember = Monat, in dem der Winter beginnt
+Januar = erster Monat des Jahres
+Februar = kürzester Monat
+Kamin = Ofen mit offenem Feuer
+Weihnachten = Fest im Dezember
+Ski = damit gleitet man den Hang hinunter
+Schlittschuh = damit fährt man auf dem Eis
+Futterhaus = hier finden Vögel Futter
+Glatteis = gefährlich glatte Straße
+Iglu = Haus aus Schneeblöcken
+Schneeball = damit wirft man im Winter
+Winterjacke = dicke, warme Jacke
+` },
+{ id: "wetter", name: "Wetter", w: `
+Sonne = scheint am Himmel
+Regen = Wasser, das aus Wolken fällt
+Wolke = besteht aus winzigen Wassertropfen
+Wind = bewegte Luft
+Sturm = sehr starker Wind
+Orkan = noch stärker als ein Sturm
+Gewitter = Wetter mit Blitz und Donner
+Blitz = heller elektrischer Funke am Himmel
+Donner = lauter Knall nach dem Blitz
+Nebel = Wolke direkt am Boden
+Hagel = Eiskörner fallen vom Himmel
+Schnee = gefrorene Flocken
+Frost = Temperatur unter null Grad
+Tau = Wassertropfen am Morgen auf dem Gras
+Regenbogen = entsteht, wenn Sonne auf Regentropfen scheint
+Thermometer = misst die Temperatur
+Temperatur = sagt, wie warm oder kalt es ist
+Grad = Einheit der Temperatur
+Wetterbericht = sagt das Wetter voraus
+Glatteis = gefrorene Nässe auf der Straße
+Nieselregen = sehr feiner Regen
+Windrichtung = zeigt die Wetterfahne an
+Wetterfahne = dreht sich nach dem Wind
+Hitze = sehr warmes Wetter
+` },
+{ id: "wasser", name: "Wasser", w: `
+Regen = fällt als Tropfen aus der Wolke
+Wolke = entsteht aus Wasserdampf
+Wasserdampf = Wasser als Gas
+Eis = Wasser im festen Zustand
+Tropfen = kleine Menge Wasser
+Quelle = hier kommt Wasser aus der Erde
+Bach = kleiner Fluss
+Fluss = großes fließendes Gewässer
+See = großes stehendes Gewässer
+Meer = riesiges Salzwasser
+Grundwasser = Wasser tief im Boden
+Kläranlage = reinigt das Abwasser
+Abwasser = gebrauchtes, schmutziges Wasser
+Wasserhahn = daraus kommt Leitungswasser
+Pfütze = kleine Wasserlache auf dem Weg
+Kreislauf = Wasser verdunstet und regnet wieder
+Brunnen = hier holt man Wasser aus der Tiefe
+Verdunsten = Wasser wird zu Dampf
+Schmelzen = Eis wird zu Wasser
+Gefrieren = Wasser wird zu Eis
+Hochwasser = der Fluss tritt über das Ufer
+Wasserwerk = macht Trinkwasser sauber
+Ufer = Rand eines Gewässers
+Welle = bewegte Wasseroberfläche
+` },
+{ id: "weltall", name: "Weltall", w: `
+Sonne = Stern, um den die Erde kreist
+Mond = kreist um die Erde
+Erde = Planet, auf dem wir leben
+Merkur = Planet, der der Sonne am nächsten ist
+Venus = zweiter Planet von der Sonne aus
+Mars = der rote Planet
+Jupiter = größter Planet
+Saturn = Planet mit großen Ringen
+Uranus = siebter Planet von der Sonne aus
+Neptun = äußerster Planet
+Stern = leuchtet selbst am Nachthimmel
+Planet = kreist um einen Stern
+Komet = hat einen leuchtenden Schweif
+Rakete = fliegt ins Weltall
+Astronautin = reist ins Weltall
+Satellit = kreist um die Erde, zum Beispiel für Wetterbilder
+Galaxie = riesige Ansammlung von Sternen
+Milchstraße = unsere Galaxie
+Krater = Loch auf dem Mond
+Sternbild = Sterne, die man zu Figuren verbindet
+Teleskop = Fernrohr für den Himmel
+Umlaufbahn = Weg eines Planeten um die Sonne
+Raumstation = darin leben Astronauten im All
+Meteorit = Gestein aus dem All, das auf der Erde landet
+Mondfinsternis = der Mond liegt im Erdschatten
+` },
+{ id: "landschaft", name: "Landschaften", w: `
+Berg = hohe Erhebung
+Tal = liegt zwischen Bergen
+Hügel = kleiner Berg
+Gebirge = viele Berge zusammen
+Fluss = fließt ins Meer
+Bach = kleiner Fluss
+See = Wasser, umgeben von Land
+Meer = großes Salzwasser
+Insel = Land mitten im Wasser
+Küste = hier trifft Land auf Meer
+Strand = sandiges Ufer
+Wald = viele Bäume zusammen
+Wiese = Fläche mit Gras und Blumen
+Feld = hier wird Getreide angebaut
+Wüste = sehr trocken, kaum Regen
+Vulkan = Berg, aus dem Lava kommen kann
+Gletscher = Fluss aus Eis
+Höhle = Hohlraum im Berg
+Moor = sehr nasser, weicher Boden
+Wasserfall = Wasser stürzt in die Tiefe
+Schlucht = tiefes, enges Tal
+Quelle = Anfang eines Baches
+Dorf = kleiner Ort
+Stadt = großer Ort mit vielen Häusern
+` },
+]);
