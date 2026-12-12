@@ -1354,8 +1354,8 @@ button.wc-chip.on{border-color:var(--c)}
 .nb-marks li::before{content:counter(nm);position:absolute;left:10px;top:8px;width:18px;height:18px;border-radius:50%;background:var(--c);color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center}
 .nb-marks li.on{border-color:var(--c);background:#fff}
 .nb-marks li .wc-chip{margin-right:6px}
-.nb-marks q{quotes:"„" "“";font-style:italic}
-.nb-note{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
+.nb-marks q{quotes:"„" "“";font-style:normal}
+.nb-note{display:block;color:var(--muted);font-size:13.5px;margin-top:2px;font-style:italic}
 .nb-marks .kr-empty{padding-left:10px;color:var(--muted);cursor:default;background:none}
 .nb-marks .kr-empty::before{display:none}
 .nb-comment{margin-top:12px;padding:12px 14px;border-radius:10px;background:#fff6dc;border:1px solid #f1dc9f;font-size:15px}
