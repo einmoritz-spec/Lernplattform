@@ -63,10 +63,19 @@ const themaKey = t => t.fach + "/" + t.id;
 const passtLand = t => Z.land === "alle" || !t.laender.length || t.laender.includes(Z.land) || !!FAECHER[t.fach]?.nur;
 const passtKlasse = t => !Z.klassen.size || t.klassen.some(k => Z.klassen.has(k));
 
+let blattVorher = -1;
 function zaehler() {
   $("#merkZahl").textContent = Z.merk.length || "";
   const nb = window.ABSpeicher ? ABSpeicher.anzahl() : 0;
   $("#blattZahl").textContent = nb || "";
+  // aktuelles Blatt mit Aufgaben: sichtbar in der Kopfzeile
+  const chip = $("#blattChip");
+  if (chip) {
+    chip.hidden = !nb;
+    if (nb) { $("#blattChipName").textContent = ABSpeicher.aktuell()?.name || "Arbeitsblatt"; $("#blattChipZahl").textContent = nb; }
+    if (blattVorher >= 0 && nb > blattVorher) { chip.classList.remove("neu"); void chip.offsetWidth; chip.classList.add("neu"); }
+    blattVorher = nb;
+  }
   $("#menuePunkt").hidden = !(Z.merk.length || nb);
 }
 
@@ -138,9 +147,29 @@ function zeigeStart() {
       <a class="fach-karte fk-${f}" href="#/${f}"><div class="bild"><img src="bilder/start-${f}.svg" alt=""></div>
       <div class="unten"><span class="zahl">${zahl(f)} Themen</span><h2>${fachName(f)}</h2></div></a>`).join("")}
     </section>
+    ${blattStart()}
     <section class="start-unten">${zul.length ? `<h3>Zuletzt angesehen</h3><div class="zuletzt">${zul.map(t =>
       `<a href="#/thema/${t.fach}/${t.id}"><img src="${esc(t.bild)}" alt="">${esc(t.titel)}</a>`).join("")}</div>` : ""}</section>`;
   $("#suchStart").onclick = sucheAuf;
+}
+
+/* Einstieg zum Arbeitsblatt-Editor auf der Startseite */
+function blattStart() {
+  if (!window.ABSpeicher) return "";
+  const docs = ABSpeicher.liste(), akt = ABSpeicher.aktuell();
+  const n = akt?.bs?.length || 0, datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short" }) : "";
+  const zuletzt = docs.filter(d => d.bs?.length && d.id !== akt?.id).sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, n ? 2 : 3);
+  const zeile = (d, aktiv) => `<a href="#/arbeitsblatt/${d.id}" class="${aktiv ? "aktiv" : ""}"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/></svg><span><b>${esc(d.name || "Arbeitsblatt")}</b><small>${[d.s?.klasse ? "Klasse " + d.s.klasse : "", d.bs.length + (d.bs.length === 1 ? " Aufgabe" : " Aufgaben"), datum(d.geaendert)].filter(Boolean).join(" · ")}</small></span>${aktiv ? "<em>Offen</em>" : ""}</a>`;
+  const liste = [...(n ? [zeile(akt, true)] : []), ...zuletzt.map(d => zeile(d, false))];
+  return `<section class="ab-start">
+    <a class="ab-start-bild" href="#/arbeitsblatt/neu" aria-label="Neues Arbeitsblatt"><img src="bilder/start-arbeitsblatt.svg" alt=""></a>
+    <div class="ab-start-text"><h2>Arbeitsblätter</h2><p>Aufgaben zusammenstellen und als PDF oder Word ausgeben.</p>
+      <div class="ab-start-knoepfe">
+        <a class="ab-start-knopf haupt" href="#/arbeitsblatt/neu"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Neues Blatt</a>
+        <a class="ab-start-knopf" href="#/arbeitsblatt/alle"><svg viewBox="0 0 24 24"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg>Meine Blätter${docs.length ? `<span>${docs.length}</span>` : ""}</a>
+      </div></div>
+    ${liste.length ? `<div class="ab-start-liste"><h4>${n ? "Weiterbearbeiten" : "Zuletzt bearbeitet"}</h4>${liste.join("")}</div>` : ""}
+  </section>`;
 }
 
 function zeigeFach(fach, bereich) {

@@ -144,6 +144,7 @@ async function zeige(a, teil) {
   await AB.schriftenLaden();
   geteilt = false; dateiSeite = null;
   if (teil?.[0] === "alle") dateiSeite = "blaetter";
+  else if (teil?.[0] === "neu") dateiSeite = "neu";
   else if (teil?.[0] === "teilen" && teil[1]) { await teilenOeffnen(teil[1]); geteilt = true; }
   else if (teil?.[0] && ABSpeicher.holen(teil[0])) ABSpeicher.setze(teil[0]);
   doc = ABSpeicher.aktuell();
@@ -1303,7 +1304,7 @@ function dateiZeigen(seite) {
 function dateiZu() {
   dateiSeite = null;
   const box = $("#abDatei"); if (box) { box.hidden = true; box.innerHTML = ""; }
-  if (/^#\/arbeitsblatt\/alle/.test(location.hash)) { history.replaceState(null, "", "#/arbeitsblatt/" + doc.id); doc.geoeffnet = Date.now(); ABSpeicher.speichere(doc); }
+  if (/^#\/arbeitsblatt\/(alle|neu)/.test(location.hash)) { history.replaceState(null, "", "#/arbeitsblatt/" + doc.id); doc.geoeffnet = Date.now(); ABSpeicher.speichere(doc); }
   baueKopf(); zeigeEig(); planeRender();
 }
 let bAnsicht = lsGet("abAlle", { sort: "geaendert", klasse: "", fach: "", q: "" });
