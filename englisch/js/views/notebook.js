@@ -13,12 +13,25 @@ const wordsOf = t => (String(t || '').match(/[A-Za-z][A-Za-z']*/g) || []).length
 const plain = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 
 // ------------------------------------------------------------------ Übersicht
+// Stand eines Textes
+const stateOf = e => {
+  const fb = e.feedback[e.feedback.length - 1];
+  if(fb && !fb.seen) return ['neu', 'Neue Rückmeldung'];
+  if(fb && e.versions.some(v => v.t > fb.t)) return ['ueberarbeitet', 'Überarbeitet'];
+  if(fb) return ['korrigiert', 'Korrigiert'];
+  if(e.versions.length) return ['geprueft', 'Geprüft'];
+  return ['entwurf', 'Entwurf'];
+};
+const sourceOf = e => String(e.title || 'Eigener Text').split(/\s[–—]\s/)[0];
+const headOf = e => plain(e.task) || sourceOf(e);
+const lastErrs = e => { const v = e.versions[e.versions.length - 1]; return v && v.text === e.text ? v.errs : null; };
+
 export function notebookView(main){
   renderSidebar(null);
   document.title = 'Schreibheft · Englisch';
   const list = notebook.list();
-  main.innerHTML = pageHead({ title: 'Schreibheft' });
   if(!list.length){
+    main.innerHTML = pageHead({ title: 'Schreibheft' });
     main.append(el(`<section class="card nb-empty"><p>Noch keine Texte. Sobald du bei einer Schreibaufgabe auf <b>Prüfen</b> oder <b>Senden</b> tippst, landet dein Text hier.</p>
       <a class="btn" href="#/schreiben/schreibtraining">${icon('pen')} Zum Schreibtraining</a></section>`));
     return;
@@ -29,38 +42,29 @@ export function notebookView(main){
   const rate = hist.length ? avg(hist.slice(-3)) : null;
   const trend = hist.length >= 4 ? avg(hist.slice(-3)) - avg(hist.slice(0, 3)) : 0;
   const fmt = n => n.toFixed(1).replace('.', ',');
-  // Kopfzeile: Zahlen klein hinter der Überschrift
-  main.querySelector('.page-head h1').insertAdjacentHTML('beforeend', `<small class="ar-count">${list.length} ${list.length === 1 ? 'Text' : 'Texte'} · ${totalWords} Wörter${rate != null ? ` · ${fmt(rate)} Fehler je 100 Wörter` : ''}${trend < -0.3 ? ' <b class="nb-up">↓ besser als am Anfang</b>' : trend > 0.3 ? ' <b class="nb-down">↑ mehr als am Anfang</b>' : ''}</small>`);
+  main.innerHTML = pageHead({ title: 'Schreibheft', meta: `${list.length} ${list.length === 1 ? 'Text' : 'Texte'} · ${totalWords} Wörter${rate != null ? ` · ${fmt(rate)} Fehler je 100 Wörter` : ''}${trend < -0.3 ? ' · <b class="nb-up">besser als am Anfang</b>' : trend > 0.3 ? ' · <b class="nb-down">mehr Fehler als am Anfang</b>' : ''}` });
 
-  // Stand eines Textes
-  const state = e => {
-    const fb = e.feedback[e.feedback.length - 1];
-    if(fb && !fb.seen) return ['neu', 'Neue Rückmeldung'];
-    if(fb && e.versions.some(v => v.t > fb.t)) return ['ueberarbeitet', 'Überarbeitet'];
-    if(fb) return ['korrigiert', 'Korrigiert'];
-    if(e.versions.length) return ['geprueft', 'Geprüft'];
-    return ['entwurf', 'Entwurf'];
-  };
-  const source = e => String(e.title || 'Eigener Text').split(/\s[–—]\s/)[0];
-  const head = e => plain(e.task) || source(e);
-  const row = e => { const [k, label] = state(e);
-    return `<a class="nb-row st-${k}" href="#/schreibheft/${encodeURIComponent(e.id)}"><i class="nb-dot" title="${label}"></i>
-      <span class="nb-main"><small>${esc(source(e))}</small><b>${esc(head(e))}</b></span>
-      <span class="nb-side"><em>${label}</em><small>${date(e.updated)} · ${wordsOf(e.text)} Wörter</small></span></a>`; };
+  const link = e => `#/schreibheft/${encodeURIComponent(e.id)}`;
+  // eine Heftseite: Quelle + Stand, Aufgabe, Textanfang auf Linien, Datum und Wörter
+  const page = e => { const [k, label] = stateOf(e), n = lastErrs(e);
+    return `<a class="nb-page st-${k}" href="${link(e)}">
+      <span class="nb-top"><small>${esc(sourceOf(e))}</small><em>${label}</em></span>
+      <b class="nb-head">${esc(headOf(e))}</b>
+      <span class="nb-lines">${esc(e.text || '')}</span>
+      <span class="nb-foot">${date(e.updated)} · ${wordsOf(e.text)} Wörter${n != null ? ` · ${n ? `${n} ${n === 1 ? 'Fehler' : 'Fehler'}` : 'ohne Fehler'}` : ''}</span></a>`; };
 
-  const fresh = list.filter(e => state(e)[0] === 'neu');
-  const rest = list.filter(e => state(e)[0] !== 'neu');
-  const wrap = el(`<div class="nb-layout"><div class="nb-col"></div><aside class="nb-aside"></aside></div>`);
-  const col = wrap.querySelector('.nb-col'), aside = wrap.querySelector('.nb-aside');
+  const fresh = list.filter(e => stateOf(e)[0] === 'neu'), rest = list.filter(e => stateOf(e)[0] !== 'neu');
   fresh.forEach(e => { const fb = e.feedback[e.feedback.length - 1];
-    col.append(el(`<a class="nb-new" href="#/schreibheft/${encodeURIComponent(e.id)}"><span class="nb-new-ic">${icon('check')}</span>
-      <span class="nb-main"><small>Neue Rückmeldung · ${esc(source(e))}</small><b>${esc(head(e))}</b>
-        ${fb.comment ? `<q>${esc(fb.comment)}</q>` : `<q>${fb.marks.length} ${fb.marks.length === 1 ? 'Anmerkung' : 'Anmerkungen'}</q>`}</span>${icon('arrow')}</a>`)); });
-  if(rest.length) col.append(el(`<section class="card nb-list">${rest.map(row).join('')}</section>`));
+    main.append(el(`<a class="nb-new" href="${link(e)}"><span class="nb-new-ic">${icon('check')}</span>
+      <span class="nb-main"><small>Neue Rückmeldung</small><b>${esc(headOf(e))}</b>
+        <q>${fb.comment ? esc(fb.comment) : `${fb.marks.length} ${fb.marks.length === 1 ? 'Anmerkung' : 'Anmerkungen'}`}</q></span>${icon('arrow')}</a>`)); });
 
+  const wrap = el(`<div class="nb-layout"><div class="nb-grid">${rest.map(page).join('')}</div><aside class="nb-aside"></aside></div>`);
+  const aside = wrap.querySelector('.nb-aside');
+  if(!rest.length) wrap.querySelector('.nb-grid').remove();
   if(top.length) aside.append(el(`<section class="card nb-focus"><div class="ex-head"><h3>Darauf achten</h3></div>
     <div class="nb-chips">${top.map(([r, n]) => { const l = ruleLink(r);
-      return `<${l ? `a href="${l}"` : 'span'} class="nb-chip">${esc(ruleLabel(r))}<em>${n}×</em>${l ? icon('arrow') : ''}</${l ? 'a' : 'span'}>`; }).join('')}</div></section>`));
+      return `<${l ? `a href="${l}"` : 'span'} class="nb-chip">${esc(ruleLabel(r))}<em>${n}×</em></${l ? 'a' : 'span'}>`; }).join('')}</div></section>`));
   if(hist.length >= 5) aside.append(el(`<section class="card nb-trend"><div class="ex-head"><h3>Verlauf</h3><span class="score">Fehler je 100 Wörter</span></div>${chart(hist.slice(-20))}</section>`));
   if(!aside.children.length) aside.remove();
   main.append(wrap);
@@ -78,50 +82,63 @@ function chart(pts){
     <text x="${pad}" y="${H - 2}">${date(pts[0].t)}</text><text x="${W}" y="${H - 2}" text-anchor="end">${date(pts[pts.length - 1].t)}</text></svg>`;
 }
 
-// ------------------------------------------------------------------ Ein Text: Rückmeldung ansehen und überarbeiten
+// ------------------------------------------------------------------ Ein Text: lesen, Rückmeldung ansehen, überarbeiten
 export function notebookEntryView(main, id){
   renderSidebar(null);
   const e = notebook.get(id);
   if(!e){ location.replace('#/schreibheft'); return; }
-  document.title = `${e.title || 'Eigener Text'} · Schreibheft`;
-  main.innerHTML = pageHead({ title: e.title || 'Eigener Text' });
+  document.title = `${headOf(e)} · Schreibheft`;
+  const [k, label] = stateOf(e);
+  main.innerHTML = pageHead({ title: headOf(e) === sourceOf(e) ? sourceOf(e) : headOf(e) });
   const h1 = main.querySelector('.page-head h1');
-  h1.parentElement.classList.add('ph-title');
+  h1.parentElement.classList.add('ph-title', 'nb-ph');
   h1.before(el(`<a class="lp-back" href="#/schreibheft"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>Schreibheft</span></a>`));
+  h1.after(el(`<div class="meta nb-meta"><span class="nb-state st-${k}">${label}</span><span>${esc(sourceOf(e))}</span>${e.href ? `<span>·</span><a href="${e.href}">zur Aufgabe</a>` : ''}</div>`));
+  main.querySelector('.page-head').append(el(`<button class="icon-btn plain nb-del" data-del data-tip="Text löschen">${icon('trash')}</button>`));
+  main.querySelector('[data-del]').addEventListener('click', () => { if(window.confirm('Diesen Text aus dem Schreibheft löschen?')){ notebook.remove(e.id); location.hash = '#/schreibheft'; } });
+
   const fb = e.feedback[e.feedback.length - 1];
-  const wrap = el(`<div class="nb-entry"></div>`);
+  const wrap = el(`<div class="nb-entry${fb ? ' has-fb' : ''}"><div class="nb-left"></div><aside class="nb-right"></aside></div>`);
   main.append(wrap);
-  const left = wrap, side = wrap;
-  if(e.task) left.append(el(`<section class="card nb-task"><div class="ex-head"><h3>Aufgabe</h3>${e.href ? `<a class="nb-open" href="${e.href}">Zur Aufgabe</a>` : ''}</div><p>${esc(plain(e.task))}</p></section>`));
+  const left = wrap.querySelector('.nb-left'), right = wrap.querySelector('.nb-right');
+
   if(fb){
     const marks = fb.marks.map((m, i) => ({ ...m, cat: m.c, n: i + 1 }));
-    const card = el(`<section class="card nb-fb"><div class="ex-head"><h3>Rückmeldung</h3><span class="score">${date(fb.t)}</span></div>
-      <div class="wc-text nb-fbtext">${markedHtml(fb.text, marks, true)}</div>
-      ${marks.length ? `<ol class="nb-marks">${marks.map(m => `<li class="cat-${m.cat}" data-i="${m.n - 1}"><span class="wc-chip cat-${m.cat}">${esc(CAT_NAMES[m.cat] || '')}</span>
-        <q>${esc(fb.text.slice(m.s, m.e))}</q>${m.fix ? ` → <b>${esc(m.fix)}</b>` : ''}${m.note ? `<span class="nb-note">${esc(m.note)}</span>` : ''}</li>`).join('')}</ol>` : ''}
-      ${fb.comment ? `<div class="nb-comment">${esc(fb.comment).replace(/\n/g, '<br>')}</div>` : ''}</section>`);
-    card.addEventListener('click', ev => { const m = ev.target.closest('[data-i]'); if(!m) return;
-      card.querySelectorAll('.on').forEach(x => x.classList.remove('on'));
-      card.querySelectorAll(`[data-i="${m.dataset.i}"]`).forEach(x => x.classList.add('on')); });
-    left.append(card);
+    // korrigierter Text mit Nummern; die Anmerkungen stehen daneben (Handy: darunter)
+    const txt = el(`<section class="card nb-fb"><div class="ex-head"><h3>Rückmeldung</h3><span class="score">${date(fb.t)}</span></div>
+      ${fb.comment ? `<div class="nb-comment">${esc(fb.comment).replace(/\n/g, '<br>')}</div>` : ''}
+      <div class="wc-text nb-fbtext">${markedHtml(fb.text, marks, true)}</div></section>`);
+    left.append(txt);
+    if(marks.length){
+      const ml = el(`<section class="card nb-mlist"><div class="ex-head"><h3>Anmerkungen</h3><span class="score">${marks.length}</span></div>
+        <ol class="nb-marks">${marks.map(m => `<li class="cat-${m.cat}" data-i="${m.n - 1}"><span class="wc-chip cat-${m.cat}">${esc(CAT_NAMES[m.cat] || '')}</span>
+        <q>${esc(fb.text.slice(m.s, m.e))}</q>${m.fix ? ` → <b>${esc(m.fix)}</b>` : ''}${m.note ? `<span class="nb-note">${esc(m.note)}</span>` : ''}</li>`).join('')}</ol></section>`);
+      right.append(ml);
+      const pick = i => wrap.querySelectorAll('.nb-fb [data-i], .nb-mlist [data-i]').forEach(x => x.classList.toggle('on', x.dataset.i === i));
+      wrap.addEventListener('click', ev => { const m = ev.target.closest('.nb-fb [data-i], .nb-mlist [data-i]'); if(m) pick(m.dataset.i); });
+    }
     notebook.markSeen(e.id);
   }
-  const ed = el(`<section class="card"><div class="ex-head"><h3>${fb ? 'Überarbeiten' : 'Dein Text'}</h3></div>
-    <textarea class="field" style="min-height:240px" placeholder="Dein Text …">${esc(e.text || '')}</textarea><div class="counter"></div></section>`);
+
+  const ed = el(`<section class="card nb-edit"><div class="ex-head"><h3>${fb ? 'Überarbeiten' : 'Dein Text'}</h3><span class="score nb-count"></span></div>
+    <textarea class="field nb-ta" placeholder="Dein Text …">${esc(e.text || '')}</textarea></section>`);
   left.append(ed);
-  const ta = ed.querySelector('textarea'), counter = ed.querySelector('.counter');
+  const ta = ed.querySelector('textarea'), counter = ed.querySelector('.nb-count');
+  // Feld wächst mit dem Text – kein Scrollen im Kasten
+  const grow = () => { ta.style.height = 'auto'; ta.style.height = Math.max(160, ta.scrollHeight + 2) + 'px'; };
   const count = () => { counter.textContent = `${wordsOf(ta.value)} Wörter`; };
-  count();
-  ta.addEventListener('input', () => { count(); notebook.upsert(e, ta.value); if(e.draft) store.setDraft(e.draft, ta.value); });
-  attachCheck(ta, e, { after: counter });
-  // Versionen und Löschen
-  const foot = el(`<section class="card nb-vers">${e.versions.length > 1 ? `<details><summary>${e.versions.length} Versionen</summary><ul>${[...e.versions].reverse().map(v =>
-      `<li><details><summary>${date(v.t)} · ${v.words} Wörter · ${v.errs} Fehler</summary><p>${esc(v.text)}</p></details></li>`).join('')}</ul></details>` : ''}
-    <button class="btn ghost small" data-del>${icon('trash')} Text löschen</button></section>`);
-  side.append(foot);
-  foot.addEventListener('click', ev => { if(ev.target.closest('[data-del]') && confirmDelete()){ notebook.remove(e.id); location.hash = '#/schreibheft'; } });
+  count(); requestAnimationFrame(grow);
+  ta.addEventListener('input', () => { count(); grow(); notebook.upsert(e, ta.value); if(e.draft) store.setDraft(e.draft, ta.value); });
+  attachCheck(ta, e, { inNotebook: true });
+
+  // Versionen: kompakt in der Seitenspalte
+  if(e.versions.length){
+    const vs = [...e.versions].reverse();
+    right.append(el(`<section class="card nb-vers"><div class="ex-head"><h3>Versionen</h3><span class="score">${vs.length}</span></div>
+      <ul>${vs.map((v, i) => `<li><details><summary><span>${date(v.t)}</span><small>${v.words} Wörter · ${v.errs ? `${v.errs} Fehler` : 'ohne Fehler'}</small></summary><p>${esc(v.text)}</p></details></li>`).join('')}</ul></section>`));
+  }
+  if(!right.children.length){ right.remove(); wrap.classList.add('single'); }
 }
-function confirmDelete(){ return window.confirm('Diesen Text aus dem Schreibheft löschen?'); }
 
 // ------------------------------------------------------------------ Korrigieren (geöffnet über den gesendeten Link)
 export async function correctionView(main, code){

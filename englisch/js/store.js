@@ -50,7 +50,16 @@ export const store = {
   addWord(en, de, source, extra){
     const list = read('words', []);
     const old = list.find(w => w.en.toLowerCase() === en.toLowerCase());
-    if(old){ if(extra && Object.keys(extra).some(k => old[k] == null)){ Object.keys(extra).forEach(k => { if(old[k] == null) old[k] = extra[k]; }); write('words', list); } return false; }
+    if(old){
+      let changed = false, merged = false;
+      if(extra) Object.keys(extra).forEach(k => { if(old[k] == null){ old[k] = extra[k]; changed = true; } });
+      // weitere Bedeutung (like = mögen, später like = wie): ergänzen statt die alte stehen zu lassen
+      const has = old.de.toLowerCase().split(/\s*[;,/]\s*/);
+      const neu = String(de).split(/\s*;\s*/).filter(x => x && !x.toLowerCase().split(/\s*[,/]\s*/).every(y => has.includes(y)));
+      if(neu.length){ old.de = [old.de, ...neu].join('; '); changed = merged = true; }
+      if(changed) write('words', list);
+      return merged ? 'merged' : false;
+    }
     list.unshift({ en, de, source: source || '', date: new Date().toISOString().slice(0, 10), ...(extra || {}) });
     write('words', list); return true;
   },

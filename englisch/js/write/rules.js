@@ -197,9 +197,32 @@ export function checkRules(raw){
 
 // ---------- Stil-Rückmeldung für den ganzen Text
 const CONNECTORS = /\b(and|but|because|so|then|after that|first|finally|although|however|when|while|that's why|also|or|before|after|if|which|who|that|for example|in addition|on the other hand|in my opinion|I think)\b/gi;
-const BORING = { nice: 'lovely, pleasant, friendly, beautiful', good: 'great, excellent, fantastic, helpful', bad: 'terrible, awful, horrible, disappointing',
+const BORING = { nice: 'lovely, pleasant, friendly, beautiful', good: 'great, excellent, fantastic', bad: 'terrible, awful, horrible, disappointing',
   big: 'huge, enormous, large', small: 'tiny, little', thing: 'object, idea, item, activity', things: 'objects, ideas, activities', got: 'received, became, bought', get: 'receive, buy, become',
-  'a lot': 'many, lots of, plenty of', very: 'really, extremely, incredibly', said: 'explained, shouted, whispered, answered', went: 'walked, ran, travelled, drove', like: 'love, enjoy, prefer, am into', fun: 'exciting, enjoyable, entertaining', happy: 'glad, delighted, excited, cheerful', sad: 'unhappy, disappointed, upset' };
+  'a lot': 'many, lots of, plenty of', very: 'really, extremely, incredibly', said: 'explained, shouted, whispered, answered', went: 'walked, ran, travelled, drove', like: 'love, enjoy, prefer', fun: 'exciting, enjoyable, entertaining', happy: 'glad, delighted, excited, cheerful', sad: 'unhappy, disappointed, upset' };
+// Nur zählen (und Ersatzwörter anbieten), wenn das Wort in der gemeinten Bedeutung steht.
+// like als Verb (I like …) – nicht „is like a friend“, „looks like“, „would like“, „animals like dogs“
+// p = Wort davor, n = Wort danach (klein), ends = Satzgrenze dazwischen
+const SENSE = {
+  like: (p, n) => /^(i|you|we|they|don't|didn't|do|really|also|still|always|never|both|all|usually|often|sometimes)$/.test(p),
+  very: (p, n) => n !== 'much' && n !== 'well',
+  got: (p, n) => !/^(have|has|had|i've|you've|we've|they've|he's|she's|it's|haven't|hasn't)$/.test(p) && /^(a|an|the|my|your|his|her|our|their|some|lots|many|new|two|three|presents?)$/.test(n),
+  get: (p, n) => /^(a|an|the|my|your|his|her|our|their|some|lots|many|new|presents?)$/.test(n),
+  went: (p, n) => /^(to|into|by|with|from|across|along|through|around|home|back)$/.test(n),
+  fun: (p, n) => /^(is|was|are|were|be|very|so|really)$/.test(p),
+  good: (p, n) => !/^(morning|afternoon|evening|night|luck|bye)$/.test(n),
+  nice: (p, n) => n !== 'to' && n !== 'and',
+  happy: (p, n) => n !== 'birthday' && n !== 'new',
+  thing: (p, n) => true, things: (p, n) => true
+};
+// Ersatzwörter passend zur Stelle (I like to swim → love/prefer, nicht „enjoy to swim“)
+const fixFor = (k, p, n) => {
+  if(k === 'like') return n === 'to' ? ['love', 'prefer'] : /^(you|him|them|me|us)$/.test(n) ? ['love', 'really like'] : ['love', 'enjoy', 'prefer'];
+  if(k === 'got') return ['received', 'bought'];
+  if(k === 'get') return ['receive', 'buy'];
+  if(k === 'went') return n === 'home' || n === 'back' ? ['walked', 'ran', 'drove'] : BORING[k].split(', ');
+  return BORING[k].split(', ');
+};
 const STOP = new Set('the a an and or but so to of in on at for with my your his her our their it is are was were be been i you he she we they me him us them this that there then very not do does did have has had can will just from as by up out about all some what when who how which if because'.split(' '));
 
 export function stats(raw){
@@ -220,12 +243,18 @@ export function styleNotes(raw){
   // langweilige / sehr häufige Wörter
   const count = {};
   W.forEach(t => { count[t.lw] = (count[t.lw] || 0) + 1; });
-  const lot = (text.match(/\ba lot\b/gi) || []).length; if(lot) count['a lot'] = lot;
+  // Nachbarwörter innerhalb desselben Satzes
+  const near = i => { const t = W[i], pv = W[i - 1], nx = W[i + 1];
+    const p = pv && !/[.!?;:]/.test(text.slice(pv.e, t.s)) ? pv.lw : '', n = nx && !/[.!?;:,]/.test(text.slice(t.e, nx.s)) ? nx.lw : '';
+    return [p, n]; };
+  const lot = (text.match(/\ba lot of\b/gi) || []).length;
   Object.keys(BORING).forEach(k => {
-    const n = count[k] || 0;
+    if(k === 'a lot'){ if(lot >= 2) notes.push({ cat: 'wortwahl', text: `„a lot of“ kommt ${lot}-mal vor. Abwechslung: lots of, plenty of, many (bei zählbaren Dingen), much (bei nicht zählbaren).` }); return; }
+    const hits = W.map((t, i) => ({ t, i })).filter(({ t, i }) => t.lw === k && (!SENSE[k] || SENSE[k](...near(i))));
+    const n = hits.length;
     if(n >= (k === 'very' || k === 'like' || k === 'went' || k === 'said' ? 3 : 2)) {
-      notes.push({ cat: 'wortwahl', text: `„${k}“ kommt ${n}-mal vor. Abwechslung: ${BORING[k]}.` });
-      W.filter(t => t.lw === k).slice(1).forEach(t => marks.push({ s: t.s, e: t.e, cat: 'wortwahl', rule: 'wortfeld-' + k, title: 'Wortwahl', tip: `Probier ein genaueres Wort statt „${t.w}“.`, fix: BORING[k].split(', '), src: 'stil' }));
+      notes.push({ cat: 'wortwahl', text: `„${k}“${k === 'like' ? ' (= mögen)' : ''} kommt ${n}-mal vor. Abwechslung: ${BORING[k]}.` });
+      hits.slice(1).forEach(({ t, i }) => marks.push({ s: t.s, e: t.e, cat: 'wortwahl', rule: 'wortfeld-' + k, title: 'Wortwahl', tip: `Probier ein genaueres Wort statt „${t.w}“.`, fix: fixFor(k, ...near(i)), src: 'stil' }));
     }
   });
   // Wortwiederholung
