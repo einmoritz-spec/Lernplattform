@@ -1,0 +1,115 @@
+{
+ "title": "Werbung oder Information?",
+ "type": "sort",
+ "grade": 7,
+ "sets": [
+  {
+   "title": "Posts, Anzeigen und Nachrichten",
+   "categories": [
+    "Werbung",
+    "Information",
+    "versteckte Werbung"
+   ],
+   "items": [
+    {
+     "text": "Buy one, get one free! Only this weekend at FreshMart.",
+     "cat": 0
+    },
+    {
+     "text": "The school library is closed on Monday because of a teacher training day.",
+     "cat": 1
+    },
+    {
+     "text": "OMG, I love my new trainers from SpeedStep! Best run of my life. #lovemyshoes (the company sent them to me for free)",
+     "cat": 2
+    },
+    {
+     "text": "Your bus number 12 leaves from stop B at 7:45 every morning.",
+     "cat": 1
+    },
+    {
+     "text": "New! Crunchy Cheeze Puffs – the snack you can't stop eating. Try them today!",
+     "cat": 0
+    },
+    {
+     "text": "Hey guys, this is my morning routine. I always use GlowUp face cream, it's the only one that works. Link in my bio!",
+     "cat": 2
+    },
+    {
+     "text": "The weather tomorrow: sunny in the morning, rain in the afternoon, 14 degrees.",
+     "cat": 1
+    },
+    {
+     "text": "Download the Zoomy game now and win a free prize!",
+     "cat": 0
+    },
+    {
+     "text": "Our class trip to Berlin will be on 12 May. Please bring a packed lunch.",
+     "cat": 1
+    },
+    {
+     "text": "Look at my new phone case! My followers get 20% off with my code LENA20. Thanks, TechTok!",
+     "cat": 2
+    }
+   ],
+   "reflection": {
+    "prompt": "Woran hast du versteckte Werbung erkannt? Nenne zwei Hinweise (auf Deutsch oder Englisch).",
+    "sample": "Versteckte Werbung klingt wie eine persönliche Meinung, will aber etwas verkaufen. Hinweise sind: ein Markenname, Rabattcodes oder Links zum Kaufen, Hinweise wie 'gift' oder 'paid for this' und sehr viel Lob für genau ein Produkt."
+   }
+  },
+  {
+   "title": "Im Internet unterwegs",
+   "categories": [
+    "Werbung",
+    "Information",
+    "versteckte Werbung"
+   ],
+   "items": [
+    {
+     "text": "Join our swimming club! First month free. Call 555 0142 now.",
+     "cat": 0
+    },
+    {
+     "text": "The new youth centre opens on Saturday at 10 a.m. Everyone is welcome.",
+     "cat": 1
+    },
+    {
+     "text": "Just had breakfast at my favourite place: Sunny Side Café. Their pancakes are amazing, you have to try them! (the café paid for this video)",
+     "cat": 2
+    },
+    {
+     "text": "Last chance! Sale ends today – 50% off all jeans at Denim Dreams.",
+     "cat": 0
+    },
+    {
+     "text": "The museum is open from Tuesday to Sunday, 9 a.m. to 5 p.m. Entry for children is free.",
+     "cat": 1
+    },
+    {
+     "text": "My secret to good grades? I study with BrainBox headphones. They block all the noise! Thanks for the gift, BrainBox!",
+     "cat": 2
+    },
+    {
+     "text": "Mix 200 g of flour with two eggs and 300 ml of milk. Let the batter rest for 20 minutes.",
+     "cat": 1
+    },
+    {
+     "text": "Get the new SkyPhone 5 – faster, smarter, better. Order online today!",
+     "cat": 0
+    },
+    {
+     "text": "Unboxing time! This sports bottle came in the mail today and honestly, I never drink anything else now. Use my link to buy yours!",
+     "cat": 2
+    },
+    {
+     "text": "Because of road works, Mill Street will be closed until Friday.",
+     "cat": 1
+    }
+   ],
+   "reflection": {
+    "prompt": "Warum ist es wichtig, dass Influencer Werbung kennzeichnen? Schreibe 1–2 Sätze.",
+    "sample": "Wenn Werbung nicht gekennzeichnet ist, glauben Fans, es sei die ehrliche Meinung der Person. Mit einer Kennzeichnung wie #ad können sie selbst entscheiden, ob sie dem Tipp trauen."
+   }
+  }
+ ]
+}

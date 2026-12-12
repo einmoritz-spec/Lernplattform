@@ -1,0 +1,26 @@
+{
+ "title": "My hobby – einen Kurzvortrag vorbereiten",
+ "grade": 5,
+ "wordCount": "ca. 40–60 Wörter",
+ "timeLimit": "ca. 20 Minuten",
+ "checklist": [
+  "Stichwortzettel mit höchstens 5 Stichpunkten, keine ganzen Sätze?",
+  "Begrüßung am Anfang (Hello, everyone!)?",
+  "Hobby genannt und gesagt, was du dabei machst?",
+  "Mindestens zwei Informationen (wann, wo, mit wem, wie oft)?",
+  "Eine Meinung (I like it because …)?",
+  "Schluss und Dank (Thank you for listening.)?",
+  "Vortrag dauert laut gelesen etwa 1 Minute?"
+ ],
+ "guide": "<p>Du hältst einen Kurzvortrag von etwa <strong>1 Minute</strong> über dein Hobby. Zuerst machst du einen <strong>Stichwortzettel</strong> (cue card). Dann schreibst du den Text, den du sprichst.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Anfang</strong></td><td>Hello, everyone! My name is … . My hobby is …</td></tr><tr><td><strong>Mitte</strong></td><td>Was machst du? Wann? Mit wem? Wo?</td></tr><tr><td><strong>Meinung</strong></td><td>Ich mag es, weil …</td></tr><tr><td><strong>Ende</strong></td><td>Thank you for listening.</td></tr></table>\n<h4>Redemittel</h4><ul class=\"phrases\"><li><em>My hobby is …</em></li><li><em>I play / I like / I love …</em></li><li><em>I do it on Mondays / at the weekend.</em></li><li><em>I play with my friends / my brother.</em></li><li><em>I like it because it is fun / exciting / cool.</em></li><li><em>Thank you for listening.</em></li></ul>\n<h4>Tipps</h4><ul><li>Auf den Stichwortzettel schreibst du nur Wörter, zum Beispiel: <em>football – Tuesday, Friday – friends – fun</em>.</li><li>Sprich langsam und schau in die Klasse.</li><li>Übe den Vortrag zu Hause laut.</li></ul>",
+ "tasks": [
+  {
+   "prompt": "1. Make a cue card (Stichwortzettel) for a one-minute talk about your hobby. Write 4–5 keywords or short phrases (no full sentences). Choose a hobby: football, drawing, reading, swimming, music …",
+   "sample": "My hobby: football\n- name, age\n- play for a club\n- Tuesday and Friday\n- with friends\n- fun, favourite player"
+  },
+  {
+   "prompt": "2. Now write the text for your talk (about 40–60 words). Use your cue card. Start with a greeting and end with a thank-you.",
+   "sample": "Hello, everyone! My name is Tom and I'm eleven. My hobby is football. I play for a football club in my town. We train on Tuesdays and Fridays, and we play a match on Saturdays. I play with my friends. I like football because it is fun and I can run a lot. My favourite player is Messi. Thank you for listening!"
+  }
+ ]
+}

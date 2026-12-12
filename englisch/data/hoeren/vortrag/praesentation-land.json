@@ -1,0 +1,32 @@
+{
+ "title": "Presentation: an English-speaking country you'd like to visit",
+ "grade": 9,
+ "wordCount": "ca. 350–400 Wörter (ca. 3 Minuten)",
+ "timeLimit": "ca. 45 Minuten",
+ "checklist": [
+  "Gliederung mit 3 Hauptpunkten und passenden Folientiteln?",
+  "Einleitung: Begrüßung, Thema, Gliederung angekündigt?",
+  "Jeder Hauptpunkt mit mindestens einem Beispiel oder einer Information?",
+  "Überleitungen zwischen den Punkten (Now let's move on to …)?",
+  "Verweise auf Folien oder Bilder (As you can see …)?",
+  "Eigene Meinung und Begründung (I'd like to go there because …)?",
+  "Schluss mit Zusammenfassung und Dank?",
+  "Mindestens 3 mögliche Nachfragen mit Antworten vorbereitet?",
+  "Laut gelesen ca. 3 Minuten?"
+ ],
+ "guide": "<p>Du bereitest eine Präsentation von etwa <strong>3 Minuten</strong> vor und planst zuerst die Folien, dann den Text und zuletzt die Nachfragen. Alle Redemittel findest du auch auf der Nachschlageseite „Vortragen und präsentieren – Redemittel“.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Folie 1</strong></td><td>Titel, Name, Bild des Landes</td></tr><tr><td><strong>Folie 2</strong></td><td>Gliederung: Landschaft, Sehenswürdigkeiten, Essen und Kultur</td></tr><tr><td><strong>Folien 3–5</strong></td><td>je ein Hauptpunkt mit Bild und 2–3 Stichwörtern</td></tr><tr><td><strong>Folie 6</strong></td><td>Fazit: Warum möchte ich dorthin? Dank, Fragen</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Einleitung</strong></p><ul class=\"phrases\"><li><em>Today I'd like to present … My talk has three parts.</em></li><li><em>I chose this country because …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Hauptteil</strong></p><ul class=\"phrases\"><li><em>As you can see on this slide, …</em></li><li><em>Now let's move on to …</em></li><li><em>It is famous for … / It is known for …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Schluss und Nachfragen</strong></p><ul class=\"phrases\"><li><em>To sum up, … / That's why I'd love to visit …</em></li><li><em>Are there any questions?</em></li><li><em>That's a good question. Let me think …</em></li></ul>\n<h4>Tipps</h4><ul><li>Pro Folie höchstens drei Stichwörter und ein Bild.</li><li>Schreibe den Text frei, lies ihn aber später nicht ab – nutze Stichwortkarten.</li><li>Rechne mit etwa 130 Wörtern pro Minute.</li></ul>",
+ "tasks": [
+  {
+   "prompt": "1. Plan your slides. Choose an English-speaking country (e.g. Canada, Australia, Ireland, New Zealand, the USA). Write a title and 2–3 keywords for each of your 6 slides.",
+   "sample": "Slide 1: \"Discover New Zealand\" – my name, photo of a mountain lake\nSlide 2: Outline – 1. nature, 2. activities, 3. Maori culture\nSlide 3: Nature – mountains, lakes, beaches, sheep\nSlide 4: Activities – hiking, kayaking, bungee jumping\nSlide 5: Maori culture – haka, language, traditional food\nSlide 6: Conclusion – why I'd like to go, thank you, questions"
+  },
+  {
+   "prompt": "2. Write the text of your presentation (about 350–400 words, about 3 minutes). Use an introduction, three main points with transitions, a conclusion and an invitation to ask questions.",
+   "sample": "Good morning, everyone. My name is Jana and today I'd like to talk about New Zealand, a country I would love to visit one day. My presentation has three parts: first the nature, then the activities you can do there, and finally the Maori culture.\n\nLet's start with the nature. As you can see on this slide, New Zealand has high mountains, blue lakes and beautiful beaches, all on two islands. The country is also known for its sheep: there are about five sheep for every person! Many films were shot there because the landscapes look so special.\n\nNow let's move on to the activities. New Zealand is a paradise for sport fans. You can go hiking in the national parks, kayak on the lakes or even try bungee jumping, which was made popular there. I'm not sure I would dare to jump, but I'd really like to go hiking and see the mountains.\n\nThat brings me to my last point, the Maori culture. The Maori were the first people to live in New Zealand, and their culture is still very important today. For example, the Maori language is an official language, and many places have Maori names. Maybe you know the haka, a traditional dance that the national rugby team performs before matches. I would like to learn more about this culture, try traditional food and listen to the stories of the people.\n\nTo sum up, New Zealand offers beautiful nature, exciting activities and an interesting culture. That's why it is at the top of my travel list. The only problem is that the flight takes more than twenty-four hours! Thank you for your attention. Are there any questions?"
+  },
+  {
+   "prompt": "3. Prepare answers to three questions your classmates might ask (e.g. about costs, the best time to travel, safety, food, language).",
+   "sample": "Q1: When is the best time to travel there? – That's a good question. In New Zealand the seasons are the other way round, so the summer is from December to February. I'd go in January because the weather is warm and the days are long.\nQ2: Is it expensive? – I'm afraid it can be quite expensive, especially the flight. But you can save money by staying in hostels and cooking yourself.\nQ3: Do you speak Maori? – No, I don't, but I know a few words like \"kia ora\", which means \"hello\". I'd like to learn more before I go."
+  }
+ ]
+}

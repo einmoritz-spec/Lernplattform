@@ -1060,6 +1060,14 @@
        "n": 2
       },
       {
+       "id": "musik-instrumente",
+       "title": "Musik & Instrumente",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/musik-instrumente.json",
+       "n": 2
+      },
+      {
        "id": "usa",
        "title": "Landeskunde USA",
        "grade": 7,
@@ -1153,6 +1161,14 @@
        "grade": 8,
        "type": "vocab",
        "file": "wortschatz/themen/jugendkultur.json",
+       "n": 2
+      },
+      {
+       "id": "werbung-marketing",
+       "title": "Werbung & Marketing",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/werbung-marketing.json",
        "n": 2
       },
       {
@@ -1369,6 +1385,14 @@
        "grade": 11,
        "type": "vocab",
        "file": "wortschatz/themen/world-of-work.json",
+       "n": 2
+      },
+      {
+       "id": "diversity-equality",
+       "title": "Diversity & Equality",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/diversity-equality.json",
        "n": 2
       },
       {
@@ -1702,6 +1726,30 @@
        "n": 4
       },
       {
+       "id": "the-weather-forecast",
+       "title": "The Weather Forecast",
+       "grade": 5,
+       "type": "text",
+       "file": "lesen/texte/the-weather-forecast.json",
+       "n": 4
+      },
+      {
+       "id": "adventure-park-leaflet",
+       "title": "A Leaflet: Riverside Adventure Park",
+       "grade": 5,
+       "type": "text",
+       "file": "lesen/texte/adventure-park-leaflet.json",
+       "n": 4
+      },
+      {
+       "id": "poems-about-the-seasons",
+       "title": "Poems About the Seasons",
+       "grade": 5,
+       "type": "text",
+       "file": "lesen/texte/poems-about-the-seasons.json",
+       "n": 4
+      },
+      {
        "id": "the-school-camping-trip",
        "title": "The School Camping Trip",
        "grade": 6,
@@ -1742,6 +1790,38 @@
        "n": 4
       },
       {
+       "id": "bus-timetable-brighton",
+       "title": "Bus Timetable: A Trip to Brighton",
+       "grade": 6,
+       "type": "text",
+       "file": "lesen/texte/bus-timetable-brighton.json",
+       "n": 4
+      },
+      {
+       "id": "how-to-make-a-paper-boat",
+       "title": "How to Make a Paper Boat",
+       "grade": 6,
+       "type": "text",
+       "file": "lesen/texte/how-to-make-a-paper-boat.json",
+       "n": 4
+      },
+      {
+       "id": "comic-the-missing-homework",
+       "title": "Comic: The Missing Homework",
+       "grade": 6,
+       "type": "text",
+       "file": "lesen/texte/comic-the-missing-homework.json",
+       "n": 4
+      },
+      {
+       "id": "song-summer-holidays",
+       "title": "A Song for the Summer Holidays",
+       "grade": 6,
+       "type": "text",
+       "file": "lesen/texte/song-summer-holidays.json",
+       "n": 4
+      },
+      {
        "id": "my-favourite-book",
        "title": "My Favourite Book",
        "grade": 7,
@@ -1779,6 +1859,14 @@
        "grade": 7,
        "type": "text",
        "file": "lesen/texte/think-before-you-post.json",
+       "n": 4
+      },
+      {
+       "id": "road-trip-across-the-usa",
+       "title": "A Road Trip Across the USA",
+       "grade": 7,
+       "type": "text",
+       "file": "lesen/texte/road-trip-across-the-usa.json",
        "n": 4
       },
       {
@@ -1835,6 +1923,14 @@
        "grade": 8,
        "type": "text",
        "file": "lesen/texte/famous-faces.json",
+       "n": 4
+      },
+      {
+       "id": "is-it-an-ad",
+       "title": "Is It an Ad? Influencers and Hidden Advertising",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/is-it-an-ad.json",
        "n": 4
       },
       {
@@ -1966,6 +2062,22 @@
        "n": 4
       },
       {
+       "id": "song-lyrics-paper-planes",
+       "title": "Song Lyrics: Paper Planes",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/song-lyrics-paper-planes.json",
+       "n": 4
+      },
+      {
+       "id": "rosalind-franklin",
+       "title": "Rosalind Franklin – The Woman Behind the Double Helix",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/rosalind-franklin.json",
+       "n": 4
+      },
+      {
        "id": "scotland-a-nation-within-a-nation",
        "title": "Scotland – A Nation Within a Nation",
        "grade": 11,
@@ -2051,6 +2163,14 @@
        "grade": 11,
        "type": "text",
        "file": "lesen/texte/india-from-the-raj-to-independence.json",
+       "n": 4
+      },
+      {
+       "id": "gender-equality",
+       "title": "Gender Equality – Are We There Yet?",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/gender-equality.json",
        "n": 4
       },
       {
@@ -2221,6 +2341,15 @@
        "format": "match",
        "file": "lesen/uebungen/ueberschriften.json",
        "n": 4
+      },
+      {
+       "id": "werbung-erkennen",
+       "title": "Werbung oder Information?",
+       "grade": 7,
+       "type": "exercise",
+       "format": "sort",
+       "file": "lesen/uebungen/werbung-erkennen.json",
+       "n": 2
       }
      ]
     }
@@ -2408,6 +2537,14 @@
        "grade": 9,
        "type": "text",
        "file": "hoeren/texte/podcast-english-around-the-world.json",
+       "n": 4
+      },
+      {
+       "id": "podcast-a-school-for-everyone",
+       "title": "Podcast: A School for Everyone",
+       "grade": 9,
+       "type": "text",
+       "file": "hoeren/texte/podcast-a-school-for-everyone.json",
        "n": 4
       },
       {
@@ -2654,6 +2791,60 @@
      ]
     },
     {
+     "id": "vortrag",
+     "title": "Vortragen",
+     "entries": [
+      {
+       "id": "vortrag-redemittel",
+       "title": "Vortragen und präsentieren – Redemittel",
+       "type": "guide",
+       "file": "hoeren/vortrag/vortrag-redemittel.html"
+      },
+      {
+       "id": "kurzvortrag-hobby",
+       "title": "My hobby – einen Kurzvortrag vorbereiten",
+       "grade": 5,
+       "type": "open",
+       "file": "hoeren/vortrag/kurzvortrag-hobby.json",
+       "n": 1
+      },
+      {
+       "id": "redemittel-sortieren",
+       "title": "Redemittel für Vorträge sortieren",
+       "grade": 7,
+       "type": "exercise",
+       "format": "sort",
+       "file": "hoeren/vortrag/redemittel-sortieren.json",
+       "n": 2
+      },
+      {
+       "id": "nachfragen-dialog",
+       "title": "Fragen nach dem Vortrag beantworten",
+       "grade": 8,
+       "type": "exercise",
+       "format": "dialog",
+       "file": "hoeren/vortrag/nachfragen-dialog.json",
+       "n": 3
+      },
+      {
+       "id": "praesentation-land",
+       "title": "Presentation: an English-speaking country you'd like to visit",
+       "grade": 9,
+       "type": "open",
+       "file": "hoeren/vortrag/praesentation-land.json",
+       "n": 1
+      },
+      {
+       "id": "praesentation-oberstufe",
+       "title": "Presentation with discussion – mündliche Prüfung (Social media and democracy)",
+       "grade": 11,
+       "type": "open",
+       "file": "hoeren/vortrag/praesentation-oberstufe.json",
+       "n": 1
+      }
+     ]
+    },
+    {
      "id": "diktat",
      "title": "Diktat",
      "entries": [
@@ -2808,6 +2999,15 @@
        "type": "exercise",
        "format": "minpairs",
        "file": "hoeren/aussprache/vokale-die-im-deutschen-aehnlich-klingen.json",
+       "n": 3
+      },
+      {
+       "id": "aussprache-be-ae",
+       "title": "Britisch oder amerikanisch? – Aussprache",
+       "grade": 11,
+       "type": "exercise",
+       "file": "hoeren/aussprache/aussprache-be-ae.json",
+       "format": "mc",
        "n": 3
       }
      ]
@@ -2977,6 +3177,22 @@
        "n": 1
       },
       {
+       "id": "storytelling-post",
+       "title": "Storytelling post – eine Geschichte in einem Bild-Post erzählen",
+       "grade": 7,
+       "type": "open",
+       "file": "schreiben/werkstatt/storytelling-post.json",
+       "n": 1
+      },
+      {
+       "id": "pinnwand-eintrag",
+       "title": "Digitale Pinnwand – einen Eintrag schreiben",
+       "grade": 7,
+       "type": "open",
+       "file": "schreiben/werkstatt/pinnwand-eintrag.json",
+       "n": 1
+      },
+      {
        "id": "bericht-schulzeitung",
        "title": "Report – einen Bericht für die Schülerzeitung schreiben",
        "grade": 8,
@@ -2998,6 +3214,14 @@
        "grade": 8,
        "type": "open",
        "file": "schreiben/werkstatt/online-formular.json",
+       "n": 1
+      },
+      {
+       "id": "podcast-skript",
+       "title": "Podcast – ein Skript schreiben",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/werkstatt/podcast-skript.json",
        "n": 1
       },
       {
@@ -3046,6 +3270,14 @@
        "grade": 9,
        "type": "open",
        "file": "schreiben/werkstatt/leserkommentar.json",
+       "n": 1
+      },
+      {
+       "id": "werbung-analysieren",
+       "title": "Analysing an advert – eine Anzeige untersuchen",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/werkstatt/werbung-analysieren.json",
        "n": 1
       },
       {

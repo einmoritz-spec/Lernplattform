@@ -1,0 +1,27 @@
+{
+ "title": "Storytelling post – eine Geschichte in einem Bild-Post erzählen",
+ "grade": 7,
+ "sourceTitle": "Bildbeschreibung als Vorlage",
+ "sourceText": "Bild: Ein Mädchen steht am frühen Morgen allein am Ufer eines Sees. Der Himmel ist rosa und orange, ein Nebel liegt über dem Wasser. Das Mädchen hält ein altes Fernglas in der Hand und blickt auf einen Vogel mit langen Beinen, der im flachen Wasser steht. Neben ihr liegt ein Rucksack. Im Hintergrund sieht man dunkle Bäume.",
+ "wordCount": "40–70 Wörter",
+ "timeLimit": "ca. 20 Minuten",
+ "checklist": [
+  "Kurze Geschichte erzählt (Anfang, Mitte, Ende) und nicht nur das Bild beschrieben?",
+  "Present oder Past Tense passend und einheitlich benutzt?",
+  "Gefühle oder Gedanken genannt?",
+  "Caption beginnt mit einem Satz, der neugierig macht?",
+  "2–4 passende Hashtags am Ende?",
+  "Keine privaten Daten (voller Name, Adresse, Schule) und keine fremden Personen ohne Erlaubnis?"
+ ],
+ "guide": "<p>Ein Storytelling-Post erzählt mit einem Bild und wenigen Sätzen eine kleine Geschichte. Die Caption (Bildtext) ist wie ein Mini-Text.</p><h4>Aufbau</h4><table><tr><td><strong>Einstieg</strong></td><td>Ein Satz, der neugierig macht</td></tr><tr><td><strong>Geschichte</strong></td><td>2–4 Sätze: Was passiert? Was fühlst du?</td></tr><tr><td><strong>Schluss</strong></td><td>Frage an die Follower oder ein Gedanke</td></tr><tr><td><strong>Hashtags</strong></td><td>2–4 kurze Hashtags</td></tr></table><h4>Redemittel</h4><ul class=\"phrases\"><li><em>It was early in the morning when …</em></li><li><em>Suddenly I saw …</em></li><li><em>I felt …  / I will never forget …</em></li><li><em>Have you ever …?</em></li></ul><h4>Regeln für verantwortungsvolles Posten</h4><ul><li>Frage immer um Erlaubnis, bevor du Fotos von anderen Personen postest.</li><li>Schreibe nie deine Adresse, Schule oder Telefonnummer in einen Post.</li><li>Schalte den Standort aus oder gib ihn nicht genau an.</li><li>Denke vor dem Posten: Würde ich das auch in zehn Jahren noch gut finden?</li><li>Sei freundlich – schreibe nichts, was andere verletzt.</li></ul>",
+ "tasks": [
+  {
+   "prompt": "Look at the picture description. Write a caption for a post (40–70 words) that tells a short story about the girl at the lake. Add three hashtags.",
+   "sample": "It was five o'clock in the morning when I left the house. I wanted to see the herons at the lake, and suddenly there was one, standing quietly in the mist. I held my breath and watched it for ten minutes. Some mornings are worth getting up for. Have you ever seen a bird like this?\n#sunrise #birdwatching #lakelife"
+  },
+  {
+   "prompt": "Imagine you have a photo of your best day this summer. Write a caption for it (40–70 words) with a small story and two or three hashtags. Do not use any private data.",
+   "sample": "Last Saturday we cycled to the river with our class. First it rained, and we were all wet and cold. Then the sun came out, and we jumped into the water and laughed for an hour. Best day of the summer! What was your best day?\n#summerdays #friends #cycling"
+  }
+ ]
+}

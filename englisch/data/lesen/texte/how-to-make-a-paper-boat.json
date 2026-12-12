@@ -1,0 +1,162 @@
+{
+ "title": "How to Make a Paper Boat",
+ "grade": 6,
+ "text": "How to Make a Paper Boat. You need: a piece of paper (A4), a table and some water for the test. Follow these steps. 1. Take a piece of paper (A4) and put it on the table. 2. Fold the paper in half from top to bottom. Then open it again. 3. Fold the top corners down to the middle line. 4. Fold the bottom edge up on both sides. You have a hat now. 5. Open the hat in the middle and fold the two bottom corners together. 6. Fold the bottom corners up to the top. 7. Open the new shape again and pull the sides apart. 8. Press the boat flat at the bottom and pull the top corners a little. Now your boat is ready! Put your boat in a bowl of water. Does it swim? You can colour your boat with pens or paint.",
+ "html": "<div class='box'><p><b>You need:</b></p><ul><li>a piece of paper (A4)</li><li>a table</li><li>a bowl of water for the test</li><li>pens (if you want to colour your boat)</li></ul></div><p><b>Follow these steps:</b></p><ol><li>Take a piece of paper (A4) and put it on the table.</li><li>Fold the paper in half from top to bottom. Then open it again.</li><li>Fold the top corners down to the middle line.</li><li>Fold the bottom edge up on both sides. You have a hat now.</li><li>Open the hat in the middle and fold the two bottom corners together.</li><li>Fold the bottom corners up to the top.</li><li>Open the new shape again and pull the sides apart.</li><li>Press the boat flat at the bottom and pull the top corners a little. Now your boat is ready!</li></ol><p>Put your boat in a bowl of water. Does it swim? You can colour your boat with pens or paint.</p>",
+ "questions": [
+  {
+   "question": "What do you do first?",
+   "options": [
+    "Fold the paper in half",
+    "Take a piece of paper and put it on the table",
+    "Fold the top corners",
+    "Press the boat flat"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do you do after you fold the top corners down?",
+   "options": [
+    "Open the hat",
+    "Fold the paper in half",
+    "Fold the bottom edge up on both sides",
+    "Pull the sides apart"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What do you have after step 4?",
+   "options": [
+    "A hat",
+    "A boat",
+    "A plane",
+    "A star"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What is the last step?",
+   "options": [
+    "Fold the corners up",
+    "Press the boat flat and pull the top corners",
+    "Open the hat",
+    "Colour the boat"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What size of paper do you need?",
+   "options": [
+    "A3",
+    "A4",
+    "A5",
+    "Any size under A6"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "You need scissors for the paper boat.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "You fold the paper in half at the beginning.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "You need a bowl of water to test the boat.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The boat has eight steps.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "You must use blue paper.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The boat can carry a toy.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Write three steps to make something simple, for example a sandwich. Use the imperative.",
+   "sample": "First, take two slices of bread. Then put some cheese and a tomato on one slice. Finally, put the other slice on top and eat it!"
+  },
+  {
+   "question": "Do you like making things? What do you like to make?",
+   "sample": "Yes, I do. I like making paper planes and cards for my family. It is fun and I can use my own ideas."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "fold",
+   "de": "falten"
+  },
+  {
+   "en": "corner",
+   "de": "Ecke"
+  },
+  {
+   "en": "edge",
+   "de": "Kante"
+  },
+  {
+   "en": "half",
+   "de": "Hälfte"
+  },
+  {
+   "en": "pull",
+   "de": "ziehen"
+  },
+  {
+   "en": "press",
+   "de": "drücken"
+  },
+  {
+   "en": "open",
+   "de": "öffnen"
+  },
+  {
+   "en": "follow",
+   "de": "befolgen"
+  },
+  {
+   "en": "steps",
+   "de": "Schritte"
+  }
+ ]
+}

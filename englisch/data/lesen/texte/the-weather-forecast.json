@@ -1,0 +1,158 @@
+{
+ "title": "The Weather Forecast",
+ "grade": 5,
+ "text": "Good morning! This is the weather forecast for Britain for Saturday. In Scotland it is cold and cloudy. There is snow on the mountains, and the temperature is only 3 degrees. In Northern Ireland it is wet and windy. It is 7 degrees there. In Wales it rains in the morning, but in the afternoon the sun comes out. It is 9 degrees. In the north of England it is foggy in the morning, but it is dry later. The temperature is 8 degrees. The south of England is the best place today. It is sunny and warm, and it is 14 degrees. So, if you live in the south, go to the park or the beach! If you live in the north or in the west, take your umbrella and a warm jacket. And now back to the music. Have a nice weekend, everybody!",
+ "html": "<p><b>Radio Brighton, 8 o'clock news: the weather forecast for Saturday</b></p><p>Good morning! This is the weather forecast for Britain for Saturday. In Scotland it is cold and cloudy. There is snow on the mountains, and the temperature is only 3 degrees. In Northern Ireland it is wet and windy. It is 7 degrees there. In Wales it rains in the morning, but in the afternoon the sun comes out. It is 9 degrees. In the north of England it is foggy in the morning, but it is dry later. The temperature is 8 degrees. The south of England is the best place today. It is sunny and warm, and it is 14 degrees. So, if you live in the south, go to the park or the beach! If you live in the north or in the west, take your umbrella and a warm jacket. And now back to the music. Have a nice weekend, everybody!</p><table><tr><th>Region</th><th>Weather</th><th>Temperature</th></tr><tr><td>Scotland</td><td>cold and cloudy, snow on the mountains</td><td>3 degrees</td></tr><tr><td>Northern Ireland</td><td>wet and windy</td><td>7 degrees</td></tr><tr><td>Wales</td><td>rain in the morning, sunny in the afternoon</td><td>9 degrees</td></tr><tr><td>North of England</td><td>foggy in the morning, dry later</td><td>8 degrees</td></tr><tr><td>South of England</td><td>sunny and warm</td><td>14 degrees</td></tr></table>",
+ "questions": [
+  {
+   "question": "What is the weather like in Scotland?",
+   "options": [
+    "Cold and cloudy",
+    "Wet and windy",
+    "Sunny and warm",
+    "Foggy and dry"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Where is the weather the best today?",
+   "options": [
+    "In Wales",
+    "In the north of England",
+    "In the south of England",
+    "In Northern Ireland"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What is the temperature in Wales?",
+   "options": [
+    "3 degrees",
+    "7 degrees",
+    "9 degrees",
+    "14 degrees"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What happens in Wales in the afternoon?",
+   "options": [
+    "It snows",
+    "The sun comes out",
+    "It is foggy",
+    "It is windy"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What should you take in the north or in the west?",
+   "options": [
+    "Sunglasses",
+    "A swimsuit",
+    "An umbrella and a warm jacket",
+    "A bike"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "It is 7 degrees in Northern Ireland.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "There is snow in the south of England.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The forecast is for Saturday.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "It is foggy in the north of England in the morning.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "It is sunny in Scotland.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "It rains in London all day.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "What is the weather like today where you live?",
+   "sample": "Today it is cloudy and a bit cold where I live. It is about 8 degrees, and it is windy. I need a jacket."
+  },
+  {
+   "question": "What is your favourite weather? Why?",
+   "sample": "My favourite weather is sunny and warm. I like it because I can play outside with my friends and eat ice cream."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "weather forecast",
+   "de": "Wetterbericht"
+  },
+  {
+   "en": "temperature",
+   "de": "Temperatur"
+  },
+  {
+   "en": "degrees",
+   "de": "Grad"
+  },
+  {
+   "en": "cloudy",
+   "de": "bewölkt"
+  },
+  {
+   "en": "windy",
+   "de": "windig"
+  },
+  {
+   "en": "foggy",
+   "de": "neblig"
+  },
+  {
+   "en": "wet",
+   "de": "nass"
+  },
+  {
+   "en": "umbrella",
+   "de": "Regenschirm"
+  }
+ ]
+}

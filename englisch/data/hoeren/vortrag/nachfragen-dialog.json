@@ -1,0 +1,184 @@
+{
+ "title": "Fragen nach dem Vortrag beantworten",
+ "type": "dialog",
+ "grade": 8,
+ "sets": [
+  {
+   "title": "Fragen zum Sommerprojekt",
+   "situation": "Du hast in der Klasse einen Kurzvortrag über dein Sommerprojekt (ein Fahrradausflug an der Ostsee) gehalten. Jetzt stellt die Klasse Fragen.",
+   "lines": [
+    {
+     "who": "Teacher",
+     "text": "Thank you, Alex. Does anyone have a question?"
+    },
+    {
+     "who": "Mia",
+     "text": "How long did the trip take?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "It took five days. We cycled about forty kilometres a day.",
+      "It took five day. We cycle forty kilometres.",
+      "Five days, why do you ask?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Mia",
+     "text": "Wow! Was it hard?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, it was hard, stop asking.",
+      "Sometimes, yes. The wind was strong on the second day.",
+      "Sometimes, yes. The wind is strong at the second day."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "who": "Ben",
+     "text": "Where did you sleep?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "We slept in small hotels and once in a tent.",
+      "We sleeped in hotels.",
+      "That is not important."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Teacher",
+     "text": "Great. Thank you very much, Alex."
+    }
+   ]
+  },
+  {
+   "title": "Zeit gewinnen",
+   "situation": "Nach deinem Vortrag über Plastikmüll im Meer stellt ein Mitschüler eine schwierige Frage.",
+   "lines": [
+    {
+     "who": "Teacher",
+     "text": "Are there any questions for Lena?"
+    },
+    {
+     "who": "Tim",
+     "text": "How much plastic ends up in the sea every year?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I don't care.",
+      "What? Say it again!",
+      "That's a good question. Let me think for a moment."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "who": "Tim",
+     "text": "Take your time."
+    },
+    {
+     "who": "you",
+     "options": [
+      "I know the number exactly, it is a lot.",
+      "I think it's several million tonnes, but I'm not sure about the exact number.",
+      "The number is a secret."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "who": "Tim",
+     "text": "Where did you read that?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I found it somewhere, I forget.",
+      "I found it on a website of an environmental organisation. I can send you the link.",
+      "I found it. Why?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "who": "Tim",
+     "text": "Thanks, that would be great."
+    },
+    {
+     "who": "you",
+     "options": [
+      "You're welcome. Does that answer your question?",
+      "You're welcome. That's all.",
+      "Okay, bye."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Nachfragen und etwas nicht wissen",
+   "situation": "Du hast über ein Austauschprojekt mit einer Schule in Schottland gesprochen. Eine Mitschülerin fragt etwas, das du nicht genau verstehst und nicht weißt.",
+   "lines": [
+    {
+     "who": "Teacher",
+     "text": "Lena, you have a question for Jonas?"
+    },
+    {
+     "who": "Lena",
+     "text": "Do the Scottish pupils wear school uniforms, and what do they think about them?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Sorry, could you repeat the second part of your question, please?",
+      "Sorry, I don't hear you, you speak too fast.",
+      "Pardon? Speak English!"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Lena",
+     "text": "I asked what the Scottish pupils think about their uniforms."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Ah, I see. If I understand you correctly, you want to know their opinion.",
+      "Ah, I see. You ask me for the opinion.",
+      "I see. The opinion is good."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Lena",
+     "text": "Yes, exactly."
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'm afraid I don't know. We didn't talk about that. But I can ask my exchange partner and tell you next week.",
+      "I don't know. Ask someone else.",
+      "I know it, but I won't say."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Lena",
+     "text": "That would be nice. Thank you."
+    },
+    {
+     "who": "you",
+     "options": [
+      "It is not my problem.",
+      "My pleasure. Thank you for your question.",
+      "No, thank you for your question I am happy."
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

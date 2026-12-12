@@ -1,0 +1,114 @@
+{
+ "title": "A Road Trip Across the USA",
+ "grade": 7,
+ "text": "Our Road Trip Diary, by Emily (age 12)\n\nDay 1, New York, New York. We landed at JFK in the afternoon. While we were driving into the city, I was staring out of the window like a tourist, which I was! In the evening we walked through Times Square. It was so bright that it felt like daytime.\n\nDay 3, New York. We took a ferry to the Statue of Liberty. It was raining when we arrived, but nobody was complaining. Dad took about a hundred photos while Mum was reading the information board aloud.\n\nDay 6, Chicago, Illinois. We flew to Chicago, a big city on Lake Michigan. We went up a skyscraper and looked down at the streets. The wind was blowing so strongly that my brother nearly lost his cap. In the evening we ate a deep-dish pizza, and it was as big as a car wheel.\n\nDay 9, Grand Canyon, Arizona. We flew to Phoenix, rented a car and drove north. When we reached the canyon, the sun was setting. I couldn't speak. The rocks were red, orange and gold, and far below us the Colorado River was shining like a silver thread. A ranger told us that the river carved the canyon over millions of years.\n\nDay 11, Las Vegas, Nevada, and Death Valley, California. In Las Vegas we saw hotels with fountains and huge lights. The next day we drove to Death Valley, one of the hottest places on Earth. It was so hot that the road was shimmering. While Dad was filling up the car, I was drinking three bottles of water. We didn't see a single cloud.\n\nDay 14, San Francisco, California. We arrived in the morning, but the Golden Gate Bridge was hidden in fog. We were walking along the bay when suddenly the fog cleared, and the red bridge appeared. Everybody started to cheer!\n\nDay 16. Tomorrow we fly home. I was crying when I wrote my last postcard, because this was the best holiday of my life.",
+ "questions": [
+  {
+   "question": "What did Emily do while they were driving into New York?",
+   "options": [
+    "She was sleeping.",
+    "She was staring out of the window.",
+    "She was reading a book.",
+    "She was taking photos."
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What was the weather like when the family arrived at the Statue of Liberty?",
+   "options": [
+    "It was sunny.",
+    "It was snowing.",
+    "It was raining.",
+    "It was foggy."
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Which lake is Chicago on?",
+   "options": [
+    "Lake Michigan",
+    "Lake Erie",
+    "Lake Tahoe",
+    "Lake Powell"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What did the ranger say about the Grand Canyon?",
+   "options": [
+    "The Colorado River carved it over millions of years.",
+    "It was built by people.",
+    "It is only a hundred years old.",
+    "It is in Nevada."
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Why couldn't the family see the Golden Gate Bridge at first?",
+   "options": [
+    "It was closed.",
+    "It was night.",
+    "It was hidden in fog.",
+    "It was raining."
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The family landed in New York in the morning.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Emily's brother nearly lost his cap in Chicago.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Death Valley is in Nevada.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Emily drank three bottles of water in Death Valley.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The family stayed in San Francisco for a week.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Which place in the diary would you like to visit most? Give two reasons.",
+   "sample": "I would most like to visit the Grand Canyon. Firstly, I love nature and I would like to see the huge red rocks with my own eyes. Secondly, I think it must be amazing to watch the sun set over such a big and quiet place."
+  },
+  {
+   "question": "Write three sentences about a day on holiday. Use the past progressive (e.g. \"I was ... when ...\").",
+   "sample": "Last summer we were staying at a lake. I was swimming when it suddenly started to rain. My sister was reading a book when we all ran back to our tent."
+  }
+ ]
+}

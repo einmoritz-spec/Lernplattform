@@ -1,0 +1,172 @@
+{
+ "title": "A Leaflet: Riverside Adventure Park",
+ "grade": 5,
+ "text": "Welcome to Riverside Adventure Park! The park is open every day from 9 a.m. to 6 p.m. in summer. In winter it is open from 10 a.m. to 4 p.m. A ticket for a child (4 to 12 years) is 12 pounds. A ticket for a teenager (13 to 17 years) is 15 pounds, and a ticket for an adult is 18 pounds. A family ticket for two adults and two children is 45 pounds. Children under 4 are free. There are lots of attractions. You can ride the Water Dragon, a big water slide. You can climb the Rope Forest and fly over the trees on the zip wire. Small children can play in Pirate Island, and everybody can take a boat on the river. There is also a cafe with pizza, burgers and ice cream. Please follow our rules. Children under 8 must stay with an adult. Do not run near the water. Wear your helmet on the zip wire. Please put your rubbish in the bins. Have a great day!",
+ "html": "<div class='box'><h3>Riverside Adventure Park</h3><p><b>Opening times</b><br>Summer: every day, 9 a.m. to 6 p.m.<br>Winter: every day, 10 a.m. to 4 p.m.</p></div><div class='box'><p><b>Prices</b></p><table><tr><th>Ticket</th><th>Price</th></tr><tr><td>Child (4 to 12)</td><td>12 pounds</td></tr><tr><td>Teenager (13 to 17)</td><td>15 pounds</td></tr><tr><td>Adult</td><td>18 pounds</td></tr><tr><td>Family (2 adults, 2 children)</td><td>45 pounds</td></tr><tr><td>Children under 4</td><td>free</td></tr></table></div><div class='box'><p><b>Attractions</b></p><ul><li>Water Dragon: a big water slide</li><li>Rope Forest: climb and fly over the trees on the zip wire</li><li>Pirate Island: for small children</li><li>River boats: for everybody</li><li>Cafe: pizza, burgers and ice cream</li></ul></div><div class='box'><p><b>Our rules</b></p><ul><li>Children under 8 must stay with an adult.</li><li>Do not run near the water.</li><li>Wear your helmet on the zip wire.</li><li>Put your rubbish in the bins.</li></ul></div>",
+ "questions": [
+  {
+   "question": "When is the park open in summer?",
+   "options": [
+    "10 a.m. to 4 p.m.",
+    "9 a.m. to 6 p.m.",
+    "9 a.m. to 4 p.m.",
+    "10 a.m. to 6 p.m."
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How much is a ticket for a 14-year-old?",
+   "options": [
+    "12 pounds",
+    "15 pounds",
+    "18 pounds",
+    "45 pounds"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is the Water Dragon?",
+   "options": [
+    "A boat",
+    "A zip wire",
+    "A water slide",
+    "A cafe"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Who can play in Pirate Island?",
+   "options": [
+    "Small children",
+    "Only adults",
+    "Only teenagers",
+    "Nobody"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What must you wear on the zip wire?",
+   "options": [
+    "A jacket",
+    "A helmet",
+    "A swimsuit",
+    "Sunglasses"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How much is a family ticket?",
+   "options": [
+    "36 pounds",
+    "45 pounds",
+    "48 pounds",
+    "60 pounds"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The park is open every day.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Children under 4 pay 12 pounds.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "You can eat ice cream at the park.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "There is a hotel in the park.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Children under 8 can go alone.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "You can take a boat on the river.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Which attraction at the park do you like best? Why?",
+   "sample": "I like the Rope Forest best because I love climbing and the zip wire looks exciting. I also like being high up in the trees."
+  },
+  {
+   "question": "You go to the park with your mum, your dad and your little sister (6). Which ticket do you buy? Why?",
+   "sample": "We buy the family ticket for 45 pounds. It is cheaper than three tickets and one child ticket, and it is for two adults and two children."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "leaflet",
+   "de": "Prospekt"
+  },
+  {
+   "en": "opening times",
+   "de": "Öffnungszeiten"
+  },
+  {
+   "en": "ticket",
+   "de": "Eintrittskarte"
+  },
+  {
+   "en": "free",
+   "de": "kostenlos"
+  },
+  {
+   "en": "slide",
+   "de": "Rutsche"
+  },
+  {
+   "en": "zip wire",
+   "de": "Seilrutsche"
+  },
+  {
+   "en": "rules",
+   "de": "Regeln"
+  },
+  {
+   "en": "rubbish",
+   "de": "Müll"
+  },
+  {
+   "en": "helmet",
+   "de": "Helm"
+  }
+ ]
+}

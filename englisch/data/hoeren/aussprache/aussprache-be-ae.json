@@ -1,0 +1,292 @@
+{
+ "title": "Britisch oder amerikanisch? – Aussprache",
+ "type": "mc",
+ "instruction": "Welche Aussprache (Lautschrift) passt zur angegebenen Variante?",
+ "sets": [
+  {
+   "title": "Typische Unterschiede",
+   "items": [
+    {
+     "question": "Britisch: tomato",
+     "options": [
+      "/təˈmɑːtəʊ/",
+      "/təˈmeɪtəʊ/",
+      "/ˈtɒmətəʊ/"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Amerikanisch: tomato",
+     "options": [
+      "/təˈmɑːtoʊ/",
+      "/təˈmeɪtoʊ/",
+      "/ˈtoʊmətoʊ/"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Britisch: schedule",
+     "options": [
+      "/ˈskedʒuːl/",
+      "/ˈʃedjuːl/",
+      "/ˈʃeduːl/"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Amerikanisch: schedule",
+     "options": [
+      "/ˈskedʒuːl/",
+      "/ˈʃedjuːl/",
+      "/ˈsedʒuːl/"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Britisch: can't",
+     "options": [
+      "/kænt/",
+      "/keɪnt/",
+      "/kɑːnt/"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Amerikanisch: can't",
+     "options": [
+      "/kænt/",
+      "/kɑːnt/",
+      "/kaʊnt/"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Britisch: bath",
+     "options": [
+      "/bæθ/",
+      "/bɑːθ/",
+      "/beɪθ/"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Amerikanisch: vitamin",
+     "options": [
+      "/ˈvaɪtəmɪn/",
+      "/ˈvɪtəmɪn/",
+      "/ˈvaɪtəmaɪn/"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Amerikanisch: herb (Kraut) – das h ist ...",
+     "options": [
+      "/hɜːrb/ (h wird gesprochen)",
+      "/ɜːrb/ (h bleibt stumm)",
+      "/hɑːrb/ (langes a)"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Britisch: yoghurt",
+     "options": [
+      "/ˈjɒɡət/",
+      "/ˈjoʊɡərt/",
+      "/ˈjɑːɡɜːt/"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Flap-t, Betonung und Endungen",
+   "items": [
+    {
+     "question": "Amerikanisch: water – wie klingt das t in der Mitte?",
+     "options": [
+      "als klares, hartes /t/ wie in Britisch",
+      "weich und kurz, fast wie ein /d/ (Flap-t)",
+      "gar nicht, es fällt weg"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Amerikanisch: better",
+     "options": [
+      "/ˈbetə/",
+      "/ˈbeɾər/",
+      "/ˈbeθər/"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Britisch: ballet (Betonung)",
+     "options": [
+      "/ˈbæleɪ/",
+      "/bælˈeɪ/",
+      "/bəˈlet/"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Amerikanisch: ballet (Betonung)",
+     "options": [
+      "/ˈbæleɪ/",
+      "/bælˈeɪ/",
+      "/ˈbælet/"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Britisch: advertisement",
+     "options": [
+      "/ədˈvɜːtɪsmənt/",
+      "/ˌædvərˈtaɪzmənt/",
+      "/ˈædvɜːtaɪsmənt/"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Amerikanisch: advertisement",
+     "options": [
+      "/ədˈvɜːtɪsmənt/",
+      "/ˌædvərˈtaɪzmənt/",
+      "/ˈædvɜːtɪsmənt/"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Britisch: mobile",
+     "options": [
+      "/ˈməʊbaɪl/",
+      "/ˈmɒbɪl/",
+      "/ˈməʊbəl/"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Amerikanisch: fragile",
+     "options": [
+      "/ˈfrædʒaɪl/",
+      "/ˈfreɪdʒaɪl/",
+      "/ˈfrædʒəl/"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Britisch: lieutenant",
+     "options": [
+      "/luːˈtenənt/",
+      "/lefˈtenənt/",
+      "/liːˈtenənt/"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Britisch: laboratory (Betonung)",
+     "options": [
+      "/ləˈbɒrətri/",
+      "/ˈlæbrətɔːri/",
+      "/ˌlæbəˈrɑːtəri/"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Z, r, o und mehr",
+   "items": [
+    {
+     "question": "Wie heißt der Buchstabe Z im britischen Englisch?",
+     "options": [
+      "/zi:/ (zee)",
+      "/zɛd/ (zed)",
+      "/zeɪ/ (zay)"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Wie heißt der Buchstabe Z im amerikanischen Englisch?",
+     "options": [
+      "/zɛd/ (zed)",
+      "/zeɪ/ (zay)",
+      "/zi:/ (zee)"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Amerikanisch: car – was passiert mit dem r?",
+     "options": [
+      "Es wird gesprochen: /kɑːr/",
+      "Es bleibt stumm: /kɑː/",
+      "Es wird zu /w/: /kɑːw/"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Amerikanisch: hot",
+     "options": [
+      "/hɒt/",
+      "/hɑːt/",
+      "/hoʊt/"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Amerikanisch: new",
+     "options": [
+      "/njuː/",
+      "/nuː/",
+      "/nɪu/"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Amerikanisch: Tuesday",
+     "options": [
+      "/ˈtuːzdeɪ/",
+      "/ˈtjuːzdeɪ/",
+      "/ˈtʃuːzdeɪ/"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Amerikanisch: aluminum",
+     "options": [
+      "/ˌæljəˈmɪniəm/",
+      "/əˈluːmɪnəm/",
+      "/ˈæljəmɪnəm/"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Amerikanisch: pasta",
+     "options": [
+      "/ˈpɑːstə/",
+      "/ˈpæstə/",
+      "/ˈpeɪstə/"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Welche Aussprache von route ist im britischen Englisch üblich?",
+     "options": [
+      "/raʊt/",
+      "/rɒt/",
+      "/ruːt/"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Amerikanisch: city – wie klingt das t?",
+     "options": [
+      "/ˈsɪti/ mit hartem t",
+      "/ˈsɪɾi/ mit weichem Flap-t",
+      "/ˈsɪsi/ mit s statt t"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ]
+}

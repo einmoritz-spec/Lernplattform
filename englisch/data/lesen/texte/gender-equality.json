@@ -1,0 +1,124 @@
+{
+ "title": "Gender Equality – Are We There Yet?",
+ "grade": 11,
+ "text": "Over the past hundred years, women in the UK and the USA have won the right to vote, to study at university and to work in almost every profession. Today, girls often get better school results than boys, and more women than men go on to higher education in both countries. So is the job done? Many people say: not yet.\n\nOne of the most discussed topics is the gender pay gap, the difference between the average earnings of men and women. In the UK, large employers have to publish their figures every year, and in both countries women still earn less on average than men. Researchers stress that this does not mean that employers pay a woman less than a man for exactly the same job, which is illegal. The gap is mainly explained by other things: women more often work part-time, they are more likely to work in sectors that pay less, and fewer of them reach the highest positions.\n\nThis leads to the question of representation. Women make up about half of the population, but they are still a minority among the chief executives of big companies and in parliament and Congress, although the numbers have been rising. The UK has had several female prime ministers, but the United States has never had a female president. Supporters of quotas argue that they are the quickest way to change this. Critics reply that people should be chosen because of their skills, not their gender, and that quotas can make women seem like second-choice candidates.\n\nStereotypes play a role, too. Nurses and primary school teachers are still mostly women, while engineers and pilots are mostly men. Studies suggest that children pick up such ideas very early, from toys, advertising, films and social media. A girl who rarely sees a woman programmer on screen may never think of becoming one. That is why many schools and companies run projects to encourage girls to try science and technology, and boys to consider careers in teaching or care.\n\nA fourth issue is unpaid work. In most countries, women still do more housework and childcare than men, and they are more likely to reduce their working hours when a baby is born. Some governments offer shared parental leave so that fathers can stay at home, too, but in practice only a small number of fathers use it. Without affordable childcare, many parents, usually mothers, have little real choice.\n\nNot everybody sees the debate in the same way. Some argue that many differences come from free personal choices and that the state should not interfere. Others answer that choices are never completely free if they are shaped by expectations and by a lack of support. Some men feel that their problems are overlooked, for example boys who fall behind at school or the mental health of young men. Many experts agree that equality is not a competition between the sexes: stereotypes about how a man or a woman should behave limit everybody.\n\nSo, are we there yet? Probably not, but the direction is clear. The big questions for the next generation are how to share work and care more fairly, and how to make sure that talent and effort, not gender, decide who gets ahead.",
+ "questions": [
+  {
+   "question": "What does the text say about school and university today?",
+   "options": [
+    "Boys are far ahead of girls in both countries.",
+    "Girls often do better at school and more women go to higher education.",
+    "Women are not allowed to study some subjects.",
+    "There is no difference between girls and boys."
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How do researchers explain most of the gender pay gap?",
+   "options": [
+    "Women are paid less for exactly the same job.",
+    "Women never ask for a pay rise.",
+    "Women more often work part-time and in lower-paid sectors.",
+    "Women work fewer years than men."
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What is the main argument of critics of quotas?",
+   "options": [
+    "Quotas are too expensive.",
+    "People should be chosen for their skills, not their gender.",
+    "Quotas only help men.",
+    "Women do not want to be managers."
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "According to the text, how do children learn stereotypes?",
+   "options": [
+    "Only at school",
+    "Only from their parents",
+    "From toys, advertising, films and social media",
+    "They do not learn them"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why do few fathers use shared parental leave?",
+   "options": [
+    "It is illegal in the UK and the USA.",
+    "The text says that only a small number of fathers use it in practice.",
+    "Fathers are not interested in children.",
+    "It lasts only one day."
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do many experts say about equality?",
+   "options": [
+    "It is a competition between men and women.",
+    "It is only a problem for women.",
+    "Stereotypes limit everybody, not only women.",
+    "It has already been achieved."
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The text says that it is illegal to pay a woman less than a man for exactly the same job.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The United States has already had a female president.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Some people argue that many differences come from free personal choices.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The text names the exact percentage of the pay gap in the UK.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Mothers are more likely than fathers to reduce their working hours after a birth.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Comment on the statement: \"Quotas are the best way to achieve gender equality.\"",
+   "sample": "I think quotas can be useful for a limited time because change is very slow without them. They make women visible in leading positions and can act as role models for girls. However, the critics have a point: a woman should never be seen as a \"quota woman\" who got the job only because of her gender. In my opinion, quotas should be combined with other measures such as better childcare and mentoring programmes, so that more women can succeed on the basis of their skills."
+  },
+  {
+   "question": "Analyse how the author presents the different perspectives on gender equality.",
+   "sample": "The author gives a balanced view. Each topic is introduced with facts, such as the pay gap and the number of female leaders, and then followed by different opinions, for example supporters and critics of quotas or people who stress free choice and people who stress expectations. The author also mentions the problems of men, which shows that the text does not take sides. The language is neutral and the author avoids exact figures, so the text sounds objective and careful rather than emotional."
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "title": "Comic: The Missing Homework",
+ "grade": 6,
+ "text": "On Monday morning Ben looked into his bag. He was worried. His homework was not there. His friend Lily asked, \"What is the matter, Ben? Did you forget your homework?\" Ben answered, \"No, I did it yesterday. I have finished it, but I have lost it!\" Then Mr Green, the teacher, came to Ben's desk. \"Ben, where is your maths homework?\" he asked. Ben stood up. He was nervous. \"I did it, Mr Green, but I can't find it. I have looked in my bag three times.\" Suddenly Lily looked under the table and saw a paper on the floor. \"Look! I have found something!\" she said. She gave the paper to Ben. It was dirty and there was a footprint on it. \"That's my homework! Somebody stepped on it!\" said Ben. Mr Green looked at the paper and smiled. \"Thank you for doing your homework, Ben. I can read it, no problem.\" At the end of the day, Ben and Lily walked home. Ben said, \"Thank you, Lily. Yesterday I put my homework in my bag, and today it was on the floor!\" Then a little dog ran past with a paper in its mouth. Lily laughed. \"Look at that dog! Is that your English homework, too?\"",
+ "html": "<div class='panels'><div class='panel'><small>Monday morning in the classroom. Ben looks into his bag. He is worried.</small><span class='bubble'>Ben: Oh no! My homework is not here!</span></div><div class='panel'><small>Ben's friend Lily sits next to him.</small><span class='bubble'>Lily: What is the matter, Ben? Did you forget your homework?</span></div><div class='panel'><small>Ben looks sad.</small><span class='bubble'>Ben: No, I did it yesterday. I have finished it, but I have lost it!</span></div><div class='panel'><small>Mr Green, the teacher, comes to Ben's desk.</small><span class='bubble'>Mr Green: Ben, where is your maths homework?</span></div><div class='panel'><small>Ben stands up. He is nervous.</small><span class='bubble'>Ben: I did it, Mr Green, but I can't find it. I have looked in my bag three times.</span></div><div class='panel'><small>Lily looks under the table and sees a paper on the floor.</small><span class='bubble'>Lily: Look! I have found something under the table!</span></div><div class='panel'><small>Lily gives the paper to Ben. It is dirty and has a footprint on it.</small><span class='bubble'>Ben: That's my homework! Somebody stepped on it!</span></div><div class='panel'><small>Mr Green looks at the paper and smiles.</small><span class='bubble'>Mr Green: Thank you for doing your homework, Ben. I can read it, no problem.</span></div><div class='panel'><small>At the end of the day, Ben and Lily walk home.</small><span class='bubble'>Ben: Thank you, Lily. Yesterday I put my homework in my bag, and today it was on the floor!</span></div><div class='panel'><small>A little dog is running past with a paper in its mouth.</small><span class='bubble'>Lily: Look at that dog! Is that your English homework, too?</span></div></div>",
+ "questions": [
+  {
+   "question": "What is Ben's problem?",
+   "options": [
+    "He is late for school",
+    "He can't find his homework",
+    "He has forgotten his lunch",
+    "He is ill"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Who finds the homework?",
+   "options": [
+    "Ben",
+    "Mr Green",
+    "Lily",
+    "A dog"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Where does Lily find it?",
+   "options": [
+    "In the bag",
+    "Under the table",
+    "In the teacher's desk",
+    "In the playground"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is wrong with the paper?",
+   "options": [
+    "It is wet",
+    "It is torn",
+    "It is dirty with a footprint",
+    "It is empty"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "How does Mr Green react?",
+   "options": [
+    "He is angry",
+    "He gives Ben extra homework",
+    "He smiles and says he can read it",
+    "He sends Ben home"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does Ben say about his bag in panel 5?",
+   "options": [
+    "He has looked in it three times",
+    "He has never looked in it",
+    "He has lost it",
+    "He has given it to Lily"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Ben did his homework on Sunday.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Lily is Ben's sister.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Mr Green is the maths teacher.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Ben is nervous in front of the teacher.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The teacher cannot read the paper.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "A dog runs past at the end.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "What would you do if you lost your homework? Write two or three sentences.",
+   "sample": "I would tell my teacher the truth. I would say that I did the homework, and I would do it again at home. I would also look in my room."
+  },
+  {
+   "question": "Have you ever lost something important? What happened?",
+   "sample": "Yes, I have. Last year I lost my key at school. I looked everywhere and my teacher found it in the sports hall. I was very happy."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "homework",
+   "de": "Hausaufgaben"
+  },
+  {
+   "en": "worried",
+   "de": "besorgt"
+  },
+  {
+   "en": "nervous",
+   "de": "nervös"
+  },
+  {
+   "en": "lost",
+   "de": "verloren"
+  },
+  {
+   "en": "found",
+   "de": "gefunden"
+  },
+  {
+   "en": "footprint",
+   "de": "Fußabdruck"
+  },
+  {
+   "en": "floor",
+   "de": "Fußboden"
+  },
+  {
+   "en": "desk",
+   "de": "Schreibtisch, Pult"
+  }
+ ]
+}
