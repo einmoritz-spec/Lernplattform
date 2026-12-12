@@ -44,6 +44,7 @@ def flaeche(r):
     return max(0, r[2] - r[0]) * max(0, r[3] - r[1])
 
 WEICH = "­"
+CAPRE = re.compile(r"^(Abb\.|\d+(\s*(und|–|,)\s*\d+)?\s*\|)")
 BINDEWOERTER = {"und", "oder", "bis", "sowie", "bzw.", "noch", "als", "statt"}
 
 def heft_lesen(hid):
@@ -66,7 +67,11 @@ def heft_lesen(hid):
 class Zeile:
     def __init__(self, l):
         self.bbox = list(l["bbox"])
-        self.spans = [s for s in l["spans"] if s["text"]]
+        self.spans = []
+        for s in l["spans"]:
+            t = s["text"].replace("\x07", "")        # Steuerzeichen vor Bildunterschriften
+            if t:
+                self.spans.append({**s, "text": t})
         haupt = max(self.spans, key=lambda s: len(s["text"].strip()) or .1)
         self.size = round(haupt["size"], 1)
         self.font = haupt["font"]
@@ -112,6 +117,8 @@ def seite_analysieren(page):
         if z.size < 6.6:
             return True
         t = z.text.strip()
+        if z.y1 < 25 and "nhaltsverzeichnis" in t:
+            return True                       # roter Reiter in der Kopfzeile
         if re.match(r"^(Fotos?|Grafik(en)?|Abbildung \d+: aus|Illustration(en)?)\s*:", t) or t.startswith("Foto: ©") or t.startswith("© "):
             return True
         return False
@@ -149,12 +156,12 @@ def seite_analysieren(page):
                         inhalt = list(ib) if inhalt is None else vereinige(inhalt, ib)
                 if inhalt:
                     for z in zeilen:   # Beschriftungen in der Grafik
-                        if z.size < 9.2 and ueberlapp(z.bbox, inhalt, 2) and not z.text.strip().startswith("Abb"):
+                        if z.size < 9.2 and ueberlapp(z.bbox, inhalt, 2) and not CAPRE.match(z.text.strip()):
                             inhalt = vereinige(inhalt, z.bbox)
                 if inhalt and flaeche(inhalt) > 2500:
                     baender.append([inhalt[0] - 4, inhalt[1] - 4, inhalt[2] + 4, inhalt[3] + 4])
                 continue
-            drin = [z for z in zeilen if innen(z.bbox, r) and not (z.text.strip().startswith("Abb") or (0.2 < farbe(z.color)[0] < 0.4 and z.size < 9.6 and not z.fett))]
+            drin = [z for z in zeilen if innen(z.bbox, r) and not (CAPRE.match(z.text.strip()) or (0.2 < farbe(z.color)[0] < 0.4 and z.size < 9.6 and not z.fett))]
             if len(drin) >= 2 and flaeche(r) < .45 * W * H:
                 kaesten.append({"rect": r, "titelbalken": None})
     # Titelbalken: bunte Flächen mit weißem Text, direkt über/am Kasten
@@ -162,6 +169,8 @@ def seite_analysieren(page):
     for r, dr in zeichn:
         if dr.get("fill") and ist_bunt(dr["fill"]) and (r[3] - r[1]) < 110 and (r[2] - r[0]) > 60:
             drin = [z for z in zeilen if innen(z.bbox, r) and farbe(z.color) > (.9, .9, .9)]
+            if r[1] < 25 and all("nhaltsverzeichnis" in z.text for z in drin):
+                continue                      # roter Reiter der Kopfzeile
             if drin:
                 balken.append(r)
     for br in balken:
@@ -274,7 +283,7 @@ def seite_analysieren(page):
         teile = [r for r in roh_bilder if innen(r, f, 2)]
         if not (len(teile) >= 2 and all((r[2]-r[0]) < 130 and (r[3]-r[1]) < 130 for r in teile)):
             return False
-        return not any(z.text.strip().startswith("Abb") and ueberlapp(z.bbox, f, 60) for z in zeilen)
+        return not any(CAPRE.match(z.text.strip()) and ueberlapp(z.bbox, f, 60) for z in zeilen)
     figs = [f for f in figs if not deko(f)]
     # Figuren, die einen Kasten komplett enthalten → war Kasten-Hintergrund? dann Kasten behalten
     figs = [f for f in figs if not any(innen(k["rect"], f, 2) and flaeche(f) < 1.15 * flaeche(k["rect"]) for k in kaesten)]
@@ -284,7 +293,7 @@ def seite_analysieren(page):
         if z.size < 8.6 or farbe(z.color) > (.9, .9, .9):
             return False
         r, g, bl = farbe(z.color)
-        if 0.2 < r < 0.4 and z.text.strip().startswith("Abb"):
+        if 0.2 < r < 0.4 and CAPRE.match(z.text.strip()):
             return True                       # Bildunterschrift
         if len(z.text.strip()) < 25:
             return False                      # Beschriftung in der Grafik
@@ -313,6 +322,7 @@ def seite_analysieren(page):
                 for f in figs:
                     if ueberlapp(f, l["bbox"]) and f[3] - l["bbox"][1] < 40:
                         f[3] = min(f[3], l["bbox"][1] - 2)
+    # roter Kopfzeilen-Reiter ("Inhaltsverzeichnis") liegt über Fotos am Seitenrand
     # Figuren nicht in Kästen hineinragen lassen (beschnittene Fotos)
     for f in figs:
         for k in kaesten:
@@ -324,6 +334,15 @@ def seite_analysieren(page):
             elif kr[2] < cx: f[0] = max(f[0], kr[2] + 2)
             elif kr[1] > cy: f[3] = min(f[3], kr[1] - 2)
             elif kr[3] < cy: f[1] = max(f[1], kr[3] + 2)
+    # Kasten mit mehreren bunten Tabellenzellen (Preislisten o. Ä.) → Tabelle als Grafik
+    tab_k = []
+    for k in kaesten:
+        kr = k["rect"]
+        zellen_b = [r for r, dr in zeichn if dr.get("fill") and ist_bunt(dr["fill"]) and innen(r, kr, 2)
+                    and 30 < (r[2] - r[0]) < kr[2] - kr[0] - 20 and (r[3] - r[1]) < 40]
+        if len(zellen_b) >= 3 and flaeche(kr) > 6000:
+            figs.append([max(kr[0], 0), max(kr[1], 0), min(kr[2], W), min(kr[3], H)]); tab_k.append(k)
+    kaesten = [k for k in kaesten if k not in tab_k]
     # Kasten, der fast nur eine Grafik umrahmt → Grafik
     def schnitt(a, b):
         return flaeche([max(a[0], b[0]), max(a[1], b[1]), min(a[2], b[2]), min(a[3], b[3])]) if ueberlapp(a, b) else 0
@@ -338,6 +357,15 @@ def seite_analysieren(page):
     # Kästen innerhalb einer Figur gehören zur Figur (z. B. Tabellen-Grafik)
     kaesten = [k for k in kaesten if not any(innen(k["rect"], f, 2) for f in figs)]
 
+    # roter Kopfzeilen-Reiter ("Inhaltsverzeichnis") liegt über Fotos am Seitenrand
+    for f in figs:
+        if f[1] < 25 and f[3] > 80:
+            f[1] = 25
+    # Rubrikzeile ("THEMA. Grundsätzliches zur Sache") nicht ins Foto nehmen
+    for f in figs:
+        for z in zeilen:
+            if re.match(r"^(PRAXIS|THEMA|MAGAZIN|MATERIAL)\.", z.text.strip()) and ueberlapp(z.bbox, f) and z.y1 - f[1] < 45 and f[3] - z.y1 > 60:
+                f[1] = z.y1 + 2
     # Bildunterschriften
     def ist_unterschrift_farbe(z):
         r, g, b = farbe(z.color)
@@ -353,11 +381,11 @@ def seite_analysieren(page):
     for z in sorted(caps, key=lambda z: z.y0):
         for b in cap_bloecke:
             l = b[-1]
-            if (min(l.x1, z.x1) - max(l.x0, z.x0)) > 10 and -1 <= z.y0 - l.y1 < 6 and not re.match(r"^Abb\.", z.text.strip()):
+            if (min(l.x1, z.x1) - max(l.x0, z.x0)) > 10 and -1 <= z.y0 - l.y1 < 6 and not CAPRE.match(z.text.strip()):
                 b.append(z); break
         else:
             cap_bloecke.append([z])
-    cap_bloecke = [b for b in cap_bloecke if re.match(r"^Abb", b[0].text.strip())]
+    cap_bloecke = [b for b in cap_bloecke if CAPRE.match(b[0].text.strip())]
     cap_zeilen = {id(z) for b in cap_bloecke for z in b}
 
     # Text in Figuren → Beschriftung, nicht Fließtext
@@ -604,28 +632,57 @@ def beitrag(doc, hid, art, seiten, bildordner, log):
         # Figuren
         caps = a["caps"]
         zuordnung = {}
-        for cb in caps:
-            r = [min(z.x0 for z in cb), min(z.y0 for z in cb), max(z.x1 for z in cb), max(z.y1 for z in cb)]
-            beste, bd = None, 1e9
-            for i, f in enumerate(a["figs"]):
-                dx = max(0, f[0] - r[2], r[0] - f[2]); dy = max(0, f[1] - r[3], r[1] - f[3])
-                dist = dx + dy * 1.2
-                if dist < bd:
-                    beste, bd = i, dist
+        def cap_rect(cb):
+            return [min(z.x0 for z in cb), min(z.y0 for z in cb), max(z.x1 for z in cb), max(z.y1 for z in cb)]
+        def cap_text(cb):
             txt = ""
             for z in cb:
                 txt = verbinde(txt, span_md(z.spans))
-            txt = re.sub(r"\*\*(Abb\.[^*]*)\*\*", r"\1", txt).replace("*", "")
-            if beste is not None and bd < 120:
+            return re.sub(r"\*\*(Abb\.[^*]*)\*\*", r"\1", txt).replace("*", "")
+        def cap_nr(cb):
+            m = re.match(r"^(\d+)", cb[0].text.strip())
+            return int(m.group(1)) if m else None
+        figs = a["figs"]
+        paare = {}
+        nummeriert = [cb for cb in caps if cap_nr(cb) is not None]
+        if len(figs) >= 2 and len(nummeriert) == len(caps) == len(figs):
+            # gleiche Anzahl: Bildunterschrift Nr. n gehört zur n-ten Grafik in Leserichtung
+            lese = sorted(range(len(figs)), key=lambda i: (spalte_von(figs[i][0], starts), figs[i][1]))
+            for i, cb in zip(lese, sorted(caps, key=cap_nr)):
+                paare[id(cb)] = i
+        for cb in caps:
+            r = cap_rect(cb)
+            beste, bd = paare.get(id(cb)), 0
+            if beste is None:
+                beste, bd = None, 1e9
+                for i, f in enumerate(figs):
+                    dx = max(0, f[0] - r[2], r[0] - f[2]); dy = max(0, f[1] - r[3], r[1] - f[3])
+                    dist = dx + dy * 1.2
+                    if dist < bd:
+                        beste, bd = i, dist
+            txt = cap_text(cb)
+            if beste is not None and bd < (320 if CAPRE.match(cb[0].text.strip()) and not cb[0].text.strip().startswith("Abb") else 120):
                 zuordnung.setdefault(beste, []).append((r[1], txt))
             else:
                 log.append(f"S.{pi+1}: Bildunterschrift ohne Bild: {txt[:50]}")
+                elemente.append((pi, spalte_von(r[0], starts), r[1], "cap", txt))
         for i, f in enumerate(a["figs"]):
             bildnr += 1
             name = f"{art['seite']}-{bildnr:02d}.webp"
             clip = fitz.Rect(f)
             pm = page.get_pixmap(clip=clip, dpi=DPI)
             im = Image.open(io.BytesIO(pm.tobytes("png"))).convert("RGB")
+            # Schnipsel (fast weiß, Textreste oder hauchdünn) sind keine Bilder
+            grau = im.convert("L").resize((max(1, im.width // 4), max(1, im.height // 4)))
+            weiss = sum(1 for v in grau.getdata() if v > 235) / (grau.width * grau.height)
+            textrest = any(ueberlapp(z.bbox, f, 1) for z in a["zeilen"])
+            dunkel = sum(1 for v in grau.getdata() if v < 200) / (grau.width * grau.height)
+            if dunkel < .0025:
+                bildnr -= 1
+                continue
+            if (weiss > .94 and textrest) or (min(im.size) < 80 * DPI / 72 * .72 and weiss > .97):
+                bildnr -= 1
+                continue
             if max(im.size) > 1600:
                 im.thumbnail((1600, 1600))
             im.save(bildordner / name, "WEBP", quality=80, method=4)
@@ -667,7 +724,7 @@ def markdown(art, kopf, elemente):
             t = e[4]
             # Fortsetzung über Spalten/Seiten/Bilder hinweg
             j = len(bloecke) - 1
-            while j >= 0 and bloecke[j][0] in ("bild", "kasten"):
+            while j >= 0 and bloecke[j][0] in ("bild", "kasten", "cap"):
                 j -= 1
             if typ == "p" and j >= 0 and bloecke[j][0] in ("p", "li") and not satzende(bloecke[j][1]) and (len(bloecke) - 1 - j) < 6:
                 bloecke[j][1] = verbinde(bloecke[j][1], t)
@@ -677,6 +734,8 @@ def markdown(art, kopf, elemente):
             bloecke.append(["kasten", e[4]])
         elif typ == "bild":
             bloecke.append(["bild", e[4]])
+        elif typ == "cap":
+            bloecke.append(["cap", e[4]])
     md = kopfz + [""]
     vor = None
     for b in bloecke:
@@ -687,6 +746,8 @@ def markdown(art, kopf, elemente):
             md += ["### " + b[1], ""]
         elif typ == "p":
             md += [b[1], ""]
+        elif typ == "cap":
+            md += ["*" + b[1].replace("*", "") + "*", ""]
         elif typ == "li":
             if vor == "li" and md and md[-1] == "":
                 md.pop()
