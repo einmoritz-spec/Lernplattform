@@ -492,26 +492,74 @@ function kwLegen(d) {
   best.gesetzt.forEach(g => g.nr = starts.indexOf(g.y * 1000 + g.x) + 1);
   d.kw = { w: best.bw, h: best.bh, woerter: best.gesetzt.map(({ w, h, x, y, dx, nr }) => ({ w, h, x, y, q: dx === 1, nr })) };
 }
+/* Lösungswort: markierte Felder ergeben der Reihe nach ein Wort */
+const LW_VORSCHLAG = ["SONNE", "BLUME", "SCHULE", "FREUND", "SOMMER", "WINTER", "FERIEN", "TIERE", "SPIEL", "STERN", "REGEN", "WALD", "BAUM", "NEST", "HAUS", "BALL", "ROSE", "TEE", "EIS", "MOND", "LAMPE", "NATUR", "GARTEN", "APFEL", "LESEN", "RATEN"];
+function kwLoesung(d) {
+  if (!d.kw) return;
+  if (d.lw === false) { d.kw.loes = null; return; }
+  const zellen = new Map(), wortVon = new Map();
+  d.kw.woerter.forEach((q, wi) => { for (let i = 0; i < q.w.length; i++) { const k = (q.x + (q.q ? i : 0)) + "," + (q.y + (q.q ? 0 : i)); zellen.set(k, q.w[i]); if (!wortVon.has(k)) wortVon.set(k, wi); } });
+  const versuche = wort => {
+    let best = null;
+    for (let t = 0; t < 40; t++) {
+      const benutzt = new Set(), woerterBenutzt = new Map(), wahl = [];
+      let ok = true;
+      for (const ch of wort) {
+        const kand = mischen([...zellen].filter(([k, v]) => v === ch && !benutzt.has(k)).map(([k]) => k));
+        if (!kand.length) { ok = false; break; }
+        kand.sort((a, b) => (woerterBenutzt.get(wortVon.get(a)) || 0) - (woerterBenutzt.get(wortVon.get(b)) || 0));
+        const k = kand[0]; benutzt.add(k); wahl.push(k); woerterBenutzt.set(wortVon.get(k), (woerterBenutzt.get(wortVon.get(k)) || 0) + 1);
+      }
+      if (!ok) return null;
+      const wert = new Set(wahl.map(k => wortVon.get(k))).size;
+      if (!best || wert > best.wert) best = { wert, wahl };
+    }
+    return best.wahl;
+  };
+  const eigen = wNorm(d.lwort || "");
+  if (eigen) { const z = versuche(eigen); d.kw.loes = z ? { wort: eigen, zellen: z } : { wort: eigen, zellen: null }; return; }
+  const imRaetsel = new Set(d.kw.woerter.map(q => q.w));
+  const themen = (d.themen || []).map(t => wNorm(String(t).split(/[-_]/)[0]));
+  const kandidaten = [...new Set([...themen, ...mischen(LW_VORSCHLAG)])].filter(w => w.length >= 3 && w.length <= Math.min(8, zellen.size - 2) && !imRaetsel.has(w));
+  for (const w of kandidaten) { const z = versuche(w); if (z) { d.kw.loes = { wort: w, zellen: z }; return; } }
+  d.kw.loes = null;
+}
+const kwLwWarnung = d => d.lw !== false && d.kw?.loes && !d.kw.loes.zellen ? `Das Lösungswort „${d.kw.loes.wort}“ lässt sich aus den Buchstaben im Rätsel nicht bilden.` : "";
 baustein("kreuzwort", {
   name: "Kreuzworträtsel", kat: "quiz", such: "kreuzwort rätsel", ic: "M4 9h5v5H4zM9 9h5v5H9zM14 9h5v5h-5zM9 4h5v5H9zM9 14h5v5H9z",
-  neu: () => ({ anw: "Löse das Kreuzworträtsel.", quelle: "themen", themen: ["wald"], anzahl: 8, laenge: "alle", text: "Igel = hat Stacheln\nFuchs = hat einen buschigen Schwanz\nEule = fliegt nachts\nHase = hat lange Ohren\nSpecht = klopft an Bäume\nDachs = lebt in einem Bau" }),
+  neu: () => ({ anw: "Löse das Kreuzworträtsel.", lw: true, lwort: "", quelle: "themen", themen: ["wald"], anzahl: 8, laenge: "alle", text: "Igel = hat Stacheln\nFuchs = hat einen buschigen Schwanz\nEule = fliegt nachts\nHase = hat lange Ohren\nSpecht = klopft an Bäume\nDachs = lebt in einem Bau" }),
   anw: "Löse das Kreuzworträtsel.",
-  f: [...THEMEN_FELDER, { t: "lang", k: "text", l: "Wort = Hinweis (je Zeile)", zeilen: 7, gen: true }, { t: "info", live: true, html: d => { const f = kwFehlt(d); return f.length ? `<div class="ab-warn"><b>${f.length === 1 ? "Ein Wort passt" : f.length + " Wörter passen"} nicht ins Rätsel</b><span>${f.map(AB.x).join(", ")}</span><small>Neu würfeln oder andere Wörter wählen.</small></div>` : ""; } }, { t: "wuerfel", l: "Neu würfeln" }],
-  warnung: d => { const n = kwFehlt(d).length; return n ? (n === 1 ? "1 Wort passt nicht ins Rätsel" : n + " Wörter passen nicht ins Rätsel") : ""; },
-  gen: kwGen,
+  f: [...THEMEN_FELDER, { t: "lang", k: "text", l: "Wort = Hinweis (je Zeile)", zeilen: 7, gen: true },
+    { t: "an", k: "lw", l: "Lösungswort", standard: true, gen: true }, { t: "text", k: "lwort", l: "Eigenes Lösungswort (leer = automatisch)", gen: true, wenn: d => d.lw !== false },
+    { t: "info", live: true, html: d => { const lw = kwLwWarnung(d); if (lw) return `<div class="ab-warn"><b>${AB.x(lw)}</b><small>Anderes Wort wählen oder neu würfeln.</small></div>`; const f = kwFehlt(d); return f.length ? `<div class="ab-warn"><b>${f.length === 1 ? "Ein Wort passt" : f.length + " Wörter passen"} nicht ins Rätsel</b><span>${f.map(AB.x).join(", ")}</span><small>Neu würfeln oder andere Wörter wählen.</small></div>` : ""; } }, { t: "wuerfel", l: "Neu würfeln" }],
+  warnung: d => { if (kwLwWarnung(d)) return "Lösungswort passt nicht"; const n = kwFehlt(d).length; return n ? (n === 1 ? "1 Wort passt nicht ins Rätsel" : n + " Wörter passen nicht ins Rätsel") : ""; },
+  gen(d) { kwGen(d); kwLoesung(d); },
   render(d, c) {
-    if (!d.kw) kwGen(d);
+    if (!d.kw) { kwGen(d); }
+    if (d.kw.loes === undefined) kwLoesung(d);
     const { w, h, woerter } = d.kw, k = Math.min(8, c.w / w), ox = (c.w - w * k) / 2;
     let svg = ""; const zellen = new Map(); const nrBei = new Map();
     for (const q of woerter) { for (let i = 0; i < q.w.length; i++) zellen.set((q.x + (q.q ? i : 0)) + "," + (q.y + (q.q ? 0 : i)), q.w[i]); nrBei.set(q.x + "," + q.y, q.nr); }
+    const lz = d.lw !== false && d.kw.loes?.zellen ? d.kw.loes.zellen : [];
     for (const [key, ch] of zellen) {
-      const [x, y] = key.split(",").map(Number);
-      svg += S.rect(ox + x * k, y * k, k, k, { d: .4, fill: "#fff" });
+      const [x, y] = key.split(",").map(Number), li = lz.indexOf(key);
+      svg += S.rect(ox + x * k, y * k, k, k, { d: .4, fill: li >= 0 ? "#e3e8ee" : "#fff" });
+      if (li >= 0) svg += S.kreis(ox + x * k + k - 1.55, y * k + k - 1.55, 1.3, { d: .22, fill: "#fff" }) + txt(ox + x * k + k - 1.55, y * k + k - .98, String(li + 1), { fam: "Andika", size: 4, anchor: "mitte", farbe: FARBE.tinte });
       if (c.loes) svg += txt(ox + x * k + k / 2, y * k + k * .74, ch, { fam: "Andika", size: k * .55 / PT, anchor: "mitte", farbe: L });
     }
     for (const [key, nr] of nrBei) { const [x, y] = key.split(",").map(Number); svg += txt(ox + x * k + .6, y * k + 2.2, String(nr), { fam: "Andika", size: 6, farbe: FARBE.grau }); }
     let y = h * k + 6;
     const o = { fam: c.fam, size: c.size * .9 };
+    if (lz.length) {
+      const wort = d.kw.loes.wort, n = wort.length, kb = Math.min(8, (c.w - 34) / n), lab = txt(0, y + kb * .7, "Lösungswort:", { ...o, b: true });
+      const x0 = Math.min(34, c.w - n * kb);
+      svg += lab;
+      for (let i = 0; i < n; i++) {
+        svg += S.rect(x0 + i * kb, y, kb, kb, { d: .45, fill: "#e3e8ee" }) + txt(x0 + i * kb + kb - 1.4, y + kb - 1, String(i + 1), { fam: "Andika", size: 4.6, anchor: "mitte", farbe: FARBE.grau });
+        if (c.loes) svg += txt(x0 + i * kb + kb / 2, y + kb * .74, wort[i], { fam: "Andika", size: kb * .55 / PT, anchor: "mitte", farbe: L });
+      }
+      y += kb + 7;
+    }
     const spalte = (titel, ws, xx, breite) => {
       let yy = y, s = txt(xx, yy + 4, titel, { ...o, b: true }); yy += 7;
       for (const q of ws.sort((a, b) => a.nr - b.nr)) { const t = satz(`${q.nr}. ${q.h}`, { w: breite, size: o.size, fam: c.fam, x0: xx, y0: yy, lh: 1.3 }); s += t.svg; yy += t.h; }
