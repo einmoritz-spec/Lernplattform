@@ -46,6 +46,7 @@ function parse(s) {
   const flush = () => { if (buf) runs.push({ t: buf, ...st }); buf = ""; };
   for (let p = 0; p < s.length; p++) {
     const c = s[p], n = s[p + 1];
+    if (c === "\\" && n && "*_=\\".includes(n)) { buf += n; p++; continue; }
     if (c === "*" && n === "*") { flush(); st = { ...st, b: !st.b }; p++; continue; }
     if (c === "_" && n === "_") { flush(); st = { ...st, u: !st.u }; p++; continue; }
     if (c === "=" && n === "=") { flush(); st = { ...st, m: !st.m }; p++; continue; }
@@ -56,11 +57,29 @@ function parse(s) {
   flush();
   return runs;
 }
-const ohneAuszeichnung = s => String(s || "").replace(/\*\*|__|==|\*/g, "");
+const ohneAuszeichnung = s => String(s || "").replace(/\\([*_=\\])|\*\*|__|==|\*/g, (m, e) => e || "");
+// Reiner Text → Auszeichnung mit Escapes (damit z. B. „3 * 4“ nichts umschaltet)
+const schuetze = t => String(t).replace(/\\(?=[*_=\\]|$)/g, "\\\\").replace(/\*/g, "\\*").replace(/__/g, "\\_\\_").replace(/==/g, "\\=\\=");
+// Läufe {t,b,i,u,m}|{nl} → Auszeichnung; schließt alles sauber
+function ausLaeufen(runs) {
+  let out = "", st = { b: false, i: false, u: false, m: false };
+  const M = { b: "**", u: "__", m: "==", i: "*" };
+  const nach = z => { for (const k of ["i", "m", "u", "b"]) if (st[k] && !z[k]) out += M[k]; for (const k of ["b", "u", "m", "i"]) if (!st[k] && z[k]) out += M[k]; st = { b: !!z.b, i: !!z.i, u: !!z.u, m: !!z.m }; };
+  for (const r of runs) { if (r.nl) { nach({}); out += "\n"; continue; } if (!r.t) continue; nach(r); out += schuetze(r.t); }
+  nach({}); return out;
+}
 // HTML aus dem Portal (em, b, br …) in Auszeichnung
 function ausHtml(h) {
-  return String(h || "").replace(/<br\s*\/?>/gi, "\n").replace(/<\/?(b|strong)>/gi, "**").replace(/<\/?(em|i)>/gi, "*").replace(/<\/?u>/gi, "__")
-    .replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"');
+  const runs = [], st = { b: 0, i: 0, u: 0, m: 0 }, T = { b: "b", strong: "b", em: "i", i: "i", u: "u", mark: "m" };
+  const ent = t => t.replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+  for (const teil of String(h || "").split(/(<[^>]+>)/)) {
+    const tag = teil.match(/^<(\/?)([a-z0-9]+)/i);
+    if (!tag) { if (teil) runs.push({ t: ent(teil), b: st.b > 0, i: st.i > 0, u: st.u > 0, m: st.m > 0 }); continue; }
+    const n = tag[2].toLowerCase();
+    if (n === "br") runs.push({ nl: true });
+    else if (T[n]) st[T[n]] = Math.max(0, st[T[n]] + (tag[1] ? -1 : 1));
+  }
+  return ausLaeufen(runs);
 }
 
 /* Schrift je Zeichen: Hauptschrift, sonst Andika, Sonderzeichen gezeichnet */
@@ -322,6 +341,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+return { PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
 })();
