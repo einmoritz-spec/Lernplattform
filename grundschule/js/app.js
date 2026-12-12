@@ -90,7 +90,8 @@ async function thema(fach, id) {
 function kopf(fach) {
   document.body.dataset.fach = fach || "";
   $("#reiter").innerHTML = faecherSichtbar().map(f =>
-    `<a href="#/${f}" class="${f === fach ? "aktiv" : ""}" data-fach="${f}">${fachName(f)}</a>`).join("");
+    `<a href="#/${f}" class="${f === fach ? "aktiv" : ""}" data-fach="${f}">${fachName(f)}</a>`).join("")
+    + `<a href="#/gestalten" class="${fach === "gestalten" ? "aktiv" : ""}" data-fach="gestalten">Unterricht gestalten</a>`;
   $("#landKurz").textContent = LAENDER[Z.land][1];
   $("#landMenue").innerHTML = Object.entries(LAENDER).map(([k, v]) =>
     `<button data-land="${k}" class="${k === Z.land ? "aktiv" : ""}">${v[0]}${k === "alle" ? "" : `<small>${v[1]}</small>`}</button>`).join("");
@@ -575,7 +576,7 @@ function zsFinde(heftId, seite) {
 }
 function zsThemenChips(a, ohne) {
   return a.themen.filter(t => t !== ohne).map(t => {
-    if (t.startsWith("didaktik:")) return `<span class="zs-chip did">${esc(ZS_DIDAKTIK[t.slice(9)] || t.slice(9))}</span>`;
+    if (t.startsWith("didaktik:")) return `<a class="zs-chip did" href="#/gestalten/${esc(t.slice(9))}">${esc(ZS_DIDAKTIK[t.slice(9)] || t.slice(9))}</a>`;
     const th = Z.index.find(x => x.id === t); if (!th) return "";
     return `<a class="zs-chip" href="#/thema/${th.fach}/${th.id}" style="--akzent:var(--${th.fach})">${esc(th.titel)}</a>`;
   }).join("");
@@ -649,12 +650,37 @@ async function zeigeZeitschriften(heftId) {
   $("#heftPdf").onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern("heft", h.id, f.files[0]); zeigeZeitschriften(h.id); } f.value = ""; }; f.click(); };
 }
 
+
+/* ---------- Unterricht gestalten (fachübergreifend, nach Schlüsseln) ---------- */
+function zeigeGestalten(schluessel) {
+  kopf("gestalten");
+  const keys = Object.keys(ZS_DIDAKTIK).map(k => [k, Z.zsThema["didaktik:" + k] || []]).filter(x => x[1].length)
+    .sort((a, b) => b[1].length - a[1].length);
+  const aktiv = keys.find(x => x[0] === schluessel);
+  unterleiste(`<a href="#/gestalten" class="ul-l ${!aktiv ? "aktiv" : ""}">Alle</a>` + keys.map(([k]) =>
+    `<a href="#/gestalten/${k}" class="ul-l ${aktiv && aktiv[0] === k ? "aktiv" : ""}">${esc(ZS_DIDAKTIK[k])}</a>`).join(""));
+  if (!aktiv) {
+    haupt().innerHTML = `<div class="seite"><div class="bereich-titel"><h2>Unterricht gestalten</h2><span class="n">${keys.length} Themen</span></div>
+      <div class="gs-raster">${keys.map(([k, l]) => {
+        const reihen = [...new Set(l.map(a => ZS_KURZ[a.heft.reihe]))].join(" · ");
+        const ideen = l.filter(a => a.art === "Unterrichtsidee" || a.art === "Leistung & Beurteilung").length;
+        return `<a class="gs-karte" href="#/gestalten/${k}"><b>${esc(ZS_DIDAKTIK[k])}</b><span>${l.length} Beiträge · ${ideen} Unterrichtsideen</span><small>${reihen}</small></a>`;
+      }).join("")}</div></div>`;
+    return;
+  }
+  const l = aktiv[1];
+  const gruppen = ["Unterrichtsidee", "Leistung & Beurteilung", "Grundlagen", "Magazin"].map(art => [art, l.filter(a => a.art === art)]).filter(g => g[1].length);
+  haupt().innerHTML = `<div class="seite"><div class="bereich-titel"><h2>${esc(ZS_DIDAKTIK[aktiv[0]])}</h2><span class="n">${l.length} Beiträge</span></div>
+    ${gruppen.map(([art, as]) => `<h3 class="gs-gruppe">${esc(art === "Unterrichtsidee" ? "Unterrichtsideen" : art === "Grundlagen" ? "Zur Sache" : art)}</h3>${zsKarten(as)}`).join("")}</div>`;
+}
+
 /* ---------- Router ---------- */
 function eltern() {
   const p = location.hash.replace(/^#\/?/, "").split("/");
   if (p[0] === "thema") { const t = Z.index.find(x => x.fach === p[1] && x.id === p[2]); return `#/${p[1]}/${t?.bereich || ""}`; }
   if (FAECHER[p[0]] && p[1]) return `#/${p[0]}`;
   if (p[0] === "lehrplan" && p[3]) return `#/lehrplan/${p[1]}/${p[2]}`;
+  if (p[0] === "gestalten" && p[1]) return "#/gestalten";
   if (p[0] === "zeitschriften" && p[1]) { const h = Z.hefte.find(x => x.id === p[1]); return h ? `#/zeitschriften/${h.reihe}` : "#/zeitschriften"; }
   return "#/";
 }
@@ -672,6 +698,7 @@ async function route() {
   else if (p[0] === "arbeitsblatt") await zeigeBlatt();
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
+  else if (p[0] === "gestalten") zeigeGestalten(p[1]);
   else zeigeStart();
   zaehler();
 }
