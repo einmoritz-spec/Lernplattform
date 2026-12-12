@@ -1224,6 +1224,10 @@ body.home .tabs{visibility:hidden}
    Seitenleiste als wischbare Zeile, alles einspaltig
    ========================================================================= */
 .tab-ic{display:none}
+.sub-pick{display:none}
+.btn.icon-only{position:relative;padding-left:10px;padding-right:10px}
+.btn.icon-only svg{margin:0}
+.area{min-height:0}
 /* Tablet: Kopfzeile schlanker, Unterleiste darf umbrechen (Höhe misst shell.js) */
 .subbar{height:auto;min-height:var(--sub-base,44px)}
 .sub{min-height:44px}
@@ -1252,11 +1256,20 @@ body.home .tabs{visibility:hidden}
   .tab.active{background:none;color:var(--accent);position:relative}
   .tab.active::before{content:"";position:absolute;top:0;left:22%;right:22%;height:3px;border-radius:0 0 3px 3px;background:var(--accent)}
 
-  /* Unterleiste: im Fluss unter der Kopfzeile, bricht um statt seitlich zu scrollen */
-  .subbar{position:relative;top:0;height:auto;margin-top:var(--top);padding:4px 8px 0;gap:0 2px}
+  /* Unterleiste: eine Zeile mit dem aktiven Unterbereich, Pfeil klappt alle untereinander auf */
+  .subbar{position:relative;top:0;height:auto;min-height:0;margin-top:var(--top);padding:0 4px 0 6px;gap:0;flex-wrap:nowrap;align-items:stretch}
   body.no-head .subbar{transform:none}
-  .sub{padding:9px 9px 11px;font-size:14px}
-  .sub.active::after{left:9px;right:9px}
+  .sub{display:none;min-height:46px;padding:0 10px;font-size:15px}
+  .sub.active{display:flex;flex:1;min-width:0}
+  .sub.active::after{left:10px;right:auto;width:28px}
+  .sub-pick{display:grid;place-items:center;flex:none;width:44px;border:0;background:none;color:rgba(255,255,255,.75);cursor:pointer;padding:0}
+  .sub-pick svg{width:20px;height:20px;transition:transform .15s}
+  .subbar.open{flex-wrap:wrap;padding-bottom:6px}
+  .subbar.open .sub{display:flex;flex:0 0 calc(100% - 44px);order:1;min-height:42px}
+  .subbar.open .sub.active{order:0}
+  .subbar.open .sub-pick{order:0;height:46px}
+  .subbar.open .sub-pick svg{transform:rotate(180deg)}
+  .subbar.open .sub:not(.active)::after{display:none}
   .subbar:not(:empty) + .layout{padding-top:0}
   .layout{flex-direction:column}
 
