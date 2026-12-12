@@ -99,15 +99,23 @@ const sonderBreite = (size, art) => size * PT * (art === "malpunkt" ? .5 : .82);
 /* ---------- Textsatz ----------
    runs: [{t, b, i, u, m, farbe, nl, luecke:mm, loes:"Text", bogen, sonder}] oder Auszeichnungs-Text
    o: {w, size(pt), fam, lh(Faktor), align, farbe, loes, einzug} */
+/* Lesehilfe (Silbenbögen, Silbenfarben, Vokale): wird während des Zeichnens eines Bausteins gesetzt */
+let LESEHILFE = null;
+const setzeLesehilfe = lh => { LESEHILFE = lh || null; };
+const mitLesehilfe = (lh, fn) => { const alt = LESEHILFE; LESEHILFE = lh || null; try { return fn(); } finally { LESEHILFE = alt; } };
 function satz(inhalt, o) {
-  const size = o.size, fam = o.fam, lhF = o.lh || 1.45, LH = size * PT * lhF, sp = mess(" ", fam, size);
-  const runs = typeof inhalt === "string" ? parse(inhalt) : inhalt;
+  let runs = typeof inhalt === "string" ? parse(inhalt) : inhalt;
+  const lh = !o.ohneHilfe && LESEHILFE && AB.lesehilfeRuns ? LESEHILFE : null;
+  if (lh) runs = AB.lesehilfeRuns(runs, lh);
+  const size = o.size, fam = o.fam, lhF = Math.max(o.lh || 1.45, lh && (lh.boegen || lh.vokale === "punkt") ? 1.75 : 0), LH = size * PT * lhF, sp = mess(" ", fam, size);
   // Absätze → Wörter aus Stücken
   const absaetze = [[]];
   for (const r of runs) {
     if (r.nl) { absaetze.push([]); continue; }
     if (r.luecke != null || r.box) { absaetze[absaetze.length - 1].push({ ...r, w: r.luecke ?? r.box }); continue; }
     const st = { b: r.b, i: r.i, u: r.u, m: r.m, farbe: r.farbe, bogen: r.bogen, bogenFarbe: r.bogenFarbe, grau: r.grau, size: r.size, extra: r.extra };
+    // Lesehilfe: ganzes Wort als ein Stück mit Abschnitten
+    if (r.lh) { const f0 = r.fam || fam; absaetze[absaetze.length - 1].push({ ...st, t: r.t, f: f0, lh: r.lh, w: mess(r.t, f0, st.size || size, st.b, st.i) }); continue; }
     for (const teil of r.t.split(/( )/)) {
       if (teil === "") continue;
       if (teil === " ") absaetze[absaetze.length - 1].push({ sp: true });
@@ -166,7 +174,8 @@ function satz(inhalt, o) {
         } else if (s.box != null) {
           svg += `<rect x="${r2(xx)}" y="${r2(bl - d * .85)}" width="${r2(s.w)}" height="${r2(d * 1.1)}" fill="none" stroke="${FARBE.linie}" stroke-width=".3" rx=".6"/>`;
           if (o.loes && s.loes) svg += textEl(xx + s.w / 2, bl, s.loes, { fam, size: sz, farbe: FARBE.loes, anchor: "mitte" });
-        } else if (s.f.startsWith("#")) svg += sonder(s.f.slice(1), xx, bl, sz, f);
+        } else if (s.lh) svg += lhWort(s, xx, bl, sz, f, d);
+        else if (s.f.startsWith("#")) svg += sonder(s.f.slice(1), xx, bl, sz, f);
         else svg += textEl(xx, bl, s.t, { fam: s.f, size: sz, b: s.b, i: s.i, farbe: f });
         if (s.u) svg += `<line x1="${r2(xx)}" x2="${r2(xx + s.w)}" y1="${r2(bl + d * .14)}" y2="${r2(bl + d * .14)}" stroke="${f}" stroke-width="${r2(d * .055)}"/>`;
         if (s.bogen) svg += `<path d="M${r2(xx + .3)} ${r2(bl + d * .2)} Q${r2(xx + s.w / 2)} ${r2(bl + d * .2 + Math.min(d * .5, s.w * .35))} ${r2(xx + s.w - .3)} ${r2(bl + d * .2)}" fill="none" stroke="${s.bogenFarbe || FARBE.linie}" stroke-width=".35"/>`;
@@ -181,6 +190,25 @@ function satz(inhalt, o) {
 }
 
 /* einzelnes Textelement; fett bei Grundschrift über Kontur, kursiv über Schrägstellung */
+/* Wort mit Lesehilfe: ein <text> mit farbigen Abschnitten, darunter Silbenbögen und Vokalpunkte */
+function lhWort(s, xx, bl, sz, farbe, d) {
+  const pos = []; let vor = "";
+  for (const g of s.lh) { const a = mess(vor, s.f, sz, s.b, s.i); vor += g.t; pos.push([a, mess(vor, s.f, sz, s.b, s.i)]); }
+  const k = s.w / (pos.length ? pos[pos.length - 1][1] || 1 : 1);
+  const el = textEl(xx, bl, s.t, { fam: s.f, size: sz, b: s.b, i: s.i, farbe });
+  const spans = s.lh.map(g => g.farbe ? `<tspan fill="${g.farbe}"${!/Andika/.test(s.f) && s.b ? ` stroke="${g.farbe}"` : ""}>${x(g.t)}</tspan>` : x(g.t)).join("");
+  // Einzelne Buchstaben farbig: Ligaturen ausschalten, sonst färbt der Browser ganze Buchstabengruppen
+  const einzeln = s.lh.some(g => g.t.length === 1 && g.farbe);
+  let out = el.replace(/>([^<]*)<\/text>/, `${einzeln ? ' style="font-variant-ligatures:none;font-feature-settings:&apos;liga&apos; 0,&apos;clig&apos; 0,&apos;calt&apos; 0"' : ""}>${spans}</text>`);
+  const bogen = (a, b) => { const bw = b - a; return `<path d="M${r2(a + .35)} ${r2(bl + d * .2)} Q${r2(a + bw / 2)} ${r2(bl + d * .2 + Math.min(d * .55, bw * .4))} ${r2(a + bw - .35)} ${r2(bl + d * .2)}" fill="none" stroke="#5b6670" stroke-width="${r2(Math.max(.28, d * .045))}" stroke-linecap="round"/>`; };
+  let i = 0;
+  while (i < s.lh.length) {
+    const g = s.lh[i];
+    if (g.sb) { let j = i; while (j + 1 < s.lh.length && s.lh[j + 1].sb === g.sb) j++; out += bogen(xx + pos[i][0] * k, xx + pos[j][1] * k); i = j + 1; } else i++;
+  }
+  s.lh.forEach((g, j) => { if (g.vp) out += `<circle cx="${r2(xx + (pos[j][0] + pos[j][1]) / 2 * k)}" cy="${r2(bl + d * .36)}" r="${r2(d * .075)}" fill="${g.vp}"/>`; });
+  return out;
+}
 function textEl(xx, y, t, o) {
   const fam = o.fam || "GS", size = (o.size || 14) * PT, farbe = o.farbe || FARBE.tinte;
   let w = 0;
@@ -356,6 +384,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+return { setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
 })();
