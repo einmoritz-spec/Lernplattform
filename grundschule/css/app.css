@@ -7,7 +7,7 @@
 
 :root{
   --papier:#faf8f4; --karte:#fff; --tinte:#1e2633; --grau:#6b7280; --hell:#9aa1ab; --linie:#e8e4dc; --flaeche:#f2efe8;
-  --mathe:#2d6cdf; --mathe-hell:#e8f0fd; --deutsch:#e2513b; --deutsch-hell:#fdecea; --sachunterricht:#23935a; --sachunterricht-hell:#e5f5ec; --schulgarten:#7c8f1c; --schulgarten-hell:#f2f5e1;
+  --mathe:#2d6cdf; --mathe-hell:#e8f0fd; --deutsch:#e2513b; --deutsch-hell:#fdecea; --sachunterricht:#23935a; --sachunterricht-hell:#e5f5ec; --schulgarten:#7c8f1c; --schulgarten-hell:#f2f5e1; --werken:#b3652a; --werken-hell:#f8ede3;
   --akzent:#2d6cdf; --akzent-hell:#e8f0fd;
   --zs-gm:#2d6cdf; --zs-gd:#e2513b; --zs-gs:#23935a; --zs-fm:#8a5cc7;
   --kopf:56px; --unter:44px; --rad:14px; --schatten:0 1px 2px rgba(30,38,51,.06),0 4px 14px rgba(30,38,51,.06);
@@ -16,6 +16,7 @@ body[data-fach=deutsch]{--akzent:var(--deutsch);--akzent-hell:var(--deutsch-hell
 body[data-fach=sachunterricht]{--akzent:var(--sachunterricht);--akzent-hell:var(--sachunterricht-hell)}
 body[data-fach=gestalten]{--akzent:var(--zs-fm);--akzent-hell:#f0e8fa}
 body[data-fach=schulgarten]{--akzent:var(--schulgarten);--akzent-hell:var(--schulgarten-hell)}
+body[data-fach=werken]{--akzent:var(--werken);--akzent-hell:var(--werken-hell)}
 *{box-sizing:border-box}
 html{scroll-padding-top:calc(var(--kopf) + var(--unter) + 84px)}
 body{margin:0;background:var(--papier);color:var(--tinte);font:16px/1.6 Nunito,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -120,7 +121,7 @@ kbd{font:700 11px Nunito;border:1px solid var(--linie);border-bottom-width:2px;b
 .fach-karte .bereiche{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .fach-karte .bereiche span{font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:20px;background:var(--flaeche);color:var(--grau)}
 .fach-karte .zahl{order:2;font-size:13px;color:var(--hell);font-weight:700;margin-top:2px}
-.fk-mathe h2{color:var(--mathe)} .fk-deutsch h2{color:var(--deutsch)} .fk-sachunterricht h2{color:var(--sachunterricht)} .fk-schulgarten h2{color:var(--schulgarten)}
+.fk-mathe h2{color:var(--mathe)} .fk-deutsch h2{color:var(--deutsch)} .fk-sachunterricht h2{color:var(--sachunterricht)} .fk-schulgarten h2{color:var(--schulgarten)} .fk-werken h2{color:var(--werken)}
 .start-unten{max-width:max(1500px,min(72vw,1680px));margin:48px auto 0;padding:0 40px 80px}
 .start-unten h3{font-size:15px;color:var(--grau);font-weight:800;margin:0 0 12px;letter-spacing:.02em}
 
@@ -504,3 +505,6 @@ body[data-fach=gestalten] .unterleiste a{min-height:44px;padding:0 11px}
 /* Offenes Pop-up: Hintergrund steht still, gescrollt wird nur im Pop-up */
 html:has(.overlay:not([hidden])){overflow:hidden}
 .overlay,.overlay *{overscroll-behavior:contain}
+/* Fakultative Lehrplaninhalte (im Original graue Schrift) */
+.lp-b li.fak,.lp-b .fak{color:#9aa1ab}
+.lp-b li.fak::marker{color:#c3c8cf}

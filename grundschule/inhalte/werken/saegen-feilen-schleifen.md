@@ -1,0 +1,87 @@
+---
+titel: Sägen, Raspeln, Feilen, Schleifen
+bereich: holz
+klassen: 3, 4
+kurz: Feinsäge mit Sägelade, Laubsäge mit Laubsägetischchen, Raspel und Feile, Schleifpapier und Körnung.
+lehrplan: th26-we-8, th26-we-9, th10-we-10, th10-we-12
+bild: werken/saegen.svg
+laender: th
+schlagworte: Sägen, Feinsäge, Rückensäge, Sägelade, Gehrungslade, Laubsäge, Laubsägeblatt, Laubsägetischchen, Zwinge, Stoß, Zug, Raspel, Feile, Hieb, Schleifen, Schleifpapier, Körnung, Schleifklotz, Faserrichtung, Schraubstock
+---
+## Sachinfo
+### Feinsäge
+Die **Feinsäge** (Rückensäge) hat ein dünnes Blatt mit feinen Zähnen und eine **Rückenverstärkung**, damit sich das Blatt nicht verbiegt. Sie arbeitet **auf Stoß**: Die Zähne zeigen vom Griff weg, gesägt wird beim Vorschieben. Sie dient für gerade Schnitte in **Leisten** und Stäben.
+- Werkstück in den Schraubstock, eine Zwinge oder in eine **Sägelade** legen; die Sägelade führt die Säge rechtwinklig (oder im 45°-Winkel = Gehrung).
+- **Neben** der Linie sägen (auf der Abfallseite), sonst wird das Teil zu kurz.
+- Mit kurzen Zügen ohne Druck **ansägen**, dann mit dem ganzen Blatt lang und gleichmäßig sägen.
+- Gegen Ende langsamer werden und das abfallende Stück festhalten, damit es nicht abbricht.
+
+### Laubsäge
+Die **Laubsäge** hat einen U-förmigen Bügel und ein sehr dünnes, auswechselbares Blatt. Sie arbeitet **auf Zug**: Das Blatt wird so eingespannt, dass die **Zähne zum Griff** (nach unten) zeigen; gesägt wird beim Herunterziehen. Sie dient für **Kurven** und Formen in **Sperrholz** (3–6 mm).
+- **Blatt einspannen:** Zähne nach außen und zum Griff, erst oben einspannen, Bügel leicht zusammendrücken, unten einspannen. Richtig gespannt klingt das Blatt beim Anzupfen hell.
+- Das Werkstück liegt auf dem **Laubsägetischchen** (Brett mit V-Ausschnitt, mit Zwinge am Tisch befestigt).
+- Säge **senkrecht** halten, ohne Druck gleichmäßig auf und ab bewegen; bei Kurven das **Werkstück drehen**, die Säge bleibt an der Stelle und bewegt sich weiter.
+- **Innenausschnitte:** Loch vorbohren, Blatt durchfädeln und erst dann wieder einspannen.
+
+### Raspeln und Feilen
+- **Raspel:** einzelne, grobe Zähne – trägt schnell viel Holz ab, die Oberfläche wird rau.
+- **Feile:** feine Rillen (**Hiebe**) – glättet Kanten und Rundungen.
+Es gibt sie flach, halbrund, rund und dreikantig. Das Werkstück wird eingespannt, die Raspel oder Feile mit beiden Händen geführt; sie arbeitet **auf Stoß** (beim Vorschieben), beim Zurückziehen anheben.
+
+### Schleifen
+**Schleifpapier** hat eine **Körnung**: Je **größer die Zahl**, desto **feiner** (z. B. 80 grob, 120 mittel, 180–240 fein). Man beginnt grob und wird immer feiner. Für ebene Flächen wird das Papier um einen **Schleifklotz** gelegt; geschliffen wird **in Faserrichtung**, damit keine Kratzer quer zur Maserung entstehen. Kanten werden leicht gebrochen (abgerundet), damit sie nicht splittern. Staub mit Handfeger, nicht pusten.
+
+### Sicherheit
+Werkstück immer einspannen, Hände aus der Säge- und Feilrichtung, nicht mit dem Finger am Sägeblatt fühlen, Sägen nur mit Blattschutz weglegen.
+
+## Typische Fehler
+- Mit viel Druck sägen – die Säge verkantet, das Laubsägeblatt reißt.
+- Laubsägeblatt falsch herum einspannen (Zähne nach oben).
+- Bei Kurven die Laubsäge drehen statt das Werkstück.
+- Quer zur Faser schleifen – sichtbare Kratzer.
+
+## Für Kinder
+Die **Feinsäge** sägt beim **Schieben**, die **Laubsäge** beim **Ziehen nach unten** – darum zeigen ihre Zähne zum Griff. Sägen ohne Druck, ganz ruhig. Mit der **Raspel** nimmst du viel Holz weg, mit der **Feile** machst du es glatter, mit **Schleifpapier** wird es ganz glatt.
+
+## Bilder
+![Feinsäge mit Sägelade und Laubsäge mit Laubsägetischchen](werken/saegen.svg)
+![Raspel, Feile und Schleifklotz](werken/feilen.svg)
+
+## Aufgaben
+- ★ Wohin zeigen die Zähne beim Laubsägeblatt? => nach unten zum Griff
+- ★ Womit sägst du eine Kurve in Sperrholz? => mit der Laubsäge
+- ★★ Was ist feiner: Schleifpapier 80 oder 180? => 180
+- ★★ Warum sägt man neben der Linie? => damit das Werkstück nicht zu kurz wird
+- ★★ Was ist der Unterschied zwischen Raspel und Feile? => Die Raspel hat grobe Einzelzähne und nimmt viel ab, die Feile hat feine Rillen und glättet.
+- ★★★ Wie sägst du ein Loch in der Mitte eines Sperrholzbrettes aus? => Loch vorbohren, Blatt oben lösen, durchfädeln, wieder einspannen und aussägen
+- ★★★ Warum schleift man in Faserrichtung? => Quer zur Faser entstehen sichtbare Kratzer.
+
+## Versuche
+### Körnung vergleichen
+Drei Holzstücke mit Körnung 80, 120 und 180 schleifen und mit geschlossenen Augen befühlen. Welche Reihenfolge ergibt die glatteste Oberfläche?
+
+### Säge auf Stoß oder Zug?
+Zahnform mit der Lupe betrachten und zeichnen: In welche Richtung „beißen“ die Zähne?
+
+## Unterrichtsideen
+- **Sägeführerschein:** gerader Schnitt mit Sägelade, Wellenlinie mit der Laubsäge.
+- **Laubsägearbeiten:** Tiere als Kühlschrankmagnete, Puzzle, Schlüsselbrett.
+- **Leisten-Bilderrahmen** mit Sägelade (Gehrung 45°).
+- **Werkzeug-Steckbriefe** zu Säge, Raspel, Feile (DS).
+
+## Spiele und Methoden
+- **Werkzeug-Detektiv:** Spuren auf Holz dem Werkzeug zuordnen.
+- **Partnerkontrolle:** Hält der Partner die Säge senkrecht?
+
+## Differenzierung
+- **Hilfen:** dickere Laubsägeblätter, einfache Formen ohne enge Kurven, Sägelade mit Anschlag.
+- **Fördern:** gerade Schnitte in weiche Leisten.
+- **Fordern:** Innenausschnitte, Puzzles, Gehrungsschnitte.
+
+## Wortschatz
+- Feinsäge: Säge mit Rückenverstärkung, arbeitet auf Stoß
+- Laubsäge: Bügelsäge für Kurven, arbeitet auf Zug
+- Sägelade: Hilfe für gerade und schräge Schnitte
+- Laubsägetischchen: Auflage mit V-Ausschnitt
+- Raspel, Feile: Werkzeuge zum Abtragen und Glätten
+- Körnung: Feinheit des Schleifpapiers

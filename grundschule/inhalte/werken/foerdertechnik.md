@@ -1,0 +1,92 @@
+---
+titel: Fördertechnik – Rolle, Seil und Kran
+bereich: modelle
+klassen: 3, 4
+kurz: Fördermittel, feste Rolle und Seilwinde, Kran und Bauaufzug bauen, Lasten mit einer Sperrvorrichtung sichern.
+lehrplan: th26-we-10, th26-we-11, th26-we-12, th10-we-21, th10-we-22, th10-we-23, th10-we-24
+bild: werken/kran.svg
+laender: th
+schlagworte: Fördertechnik, Fördermittel, Kran, Turmdrehkran, Ausleger, Gegengewicht, Laufkatze, Haken, Seil, Rolle, Umlenkrolle, Seilwinde, Kurbel, Trommel, Bauaufzug, Seilbahn, Sperrrad, Sperrklinke, Sperrvorrichtung, Baustelle, Sicherheit, Flaschenzug
+---
+## Sachinfo
+### Fördermittel
+**Fördermittel** heben, senken, schwenken oder befördern Lasten und Personen in einem begrenzten Bereich: **Kran**, **Seilwinde**, **Bauaufzug**, **Aufzug**, **Seilbahn**, Förderband, Rolltreppe, Gabelstapler. Kinder kennen sie von Baustellen, aus dem Kaufhaus oder dem Skiurlaub.
+
+### Rolle und Seil
+Eine **Rolle** ist ein Rad mit einer Rille, in der ein Seil läuft. Eine **feste Rolle** (Umlenkrolle) **ändert die Richtung der Kraft**: Man zieht nach unten, die Last geht nach oben – das ist bequemer, die Kraft bleibt aber gleich groß. Kombiniert man feste und **lose** Rollen zu einem **Flaschenzug**, braucht man weniger Kraft, muss aber mehr Seil ziehen (für Interessierte). Damit das Seil nicht herausspringt, muss es **in der Rille** geführt und **gespannt** sein.
+
+### Seilwinde
+Eine **Seilwinde** besteht aus einer **Trommel** (Walze) und einer **Kurbel**. Dreht man die Kurbel, wickelt sich das Seil auf die Trommel und die Last wird gehoben. Je länger die Kurbel, desto leichter lässt sie sich drehen.
+
+### Sperrvorrichtung
+Lässt man die Kurbel los, würde die Last wieder herunterfallen. Eine **Sperrvorrichtung** verhindert das: Ein **Sperrrad** (Zahnrad mit schrägen Zähnen) sitzt auf der Trommelachse, eine **Sperrklinke** greift in die Zähne. In Hubrichtung rutscht die Klinke über die Zähne („Klack-Klack“), in Gegenrichtung blockiert sie. Zum Absenken wird die Klinke angehoben und die Kurbel festgehalten.
+
+### Der Kran
+| Baugruppe | Aufgabe |
+|---|---|
+| **Unterbau / Fundament** | steht fest, trägt alles |
+| **Turm** | bringt den Ausleger in die Höhe; Streben machen ihn stabil |
+| **Ausleger** | ragt weit hinaus, an ihm hängt die Last |
+| **Gegengewicht** | verhindert, dass der Kran zur Lastseite kippt |
+| **Drehkranz** | lässt den Ausleger schwenken |
+| **Laufkatze** | fährt am Ausleger hin und her |
+| **Seil, Rolle, Haken** | heben die Last |
+| **Winde** | wickelt das Seil auf |
+
+### Sicherheit auf Baustellen
+Baustellen sind keine Spielplätze: nie betreten, **nie unter schwebende Lasten** treten, Absperrungen beachten. Auf Baustellen tragen Arbeiter Helm und Sicherheitsschuhe. Kranführer/in, Maurer/in, Bauarbeiter/in sind Berufe auf der Baustelle (BO).
+
+### Geschichte
+Schon in der Antike hoben Menschen Lasten mit Seilen und Rollen; die Römer bauten Kräne mit Flaschenzügen, die von Menschen in großen **Treträdern** angetrieben wurden. Im Mittelalter halfen Tretradkräne beim Bau von Domen und Burgen (KB).
+
+## Typische Fehler
+- Ausleger ohne Gegengewicht – das Modell kippt bei Last.
+- Seil läuft nicht in der Rille oder ist zu locker – es springt ab.
+- Kurbel ohne Sperre – die Last saust herunter.
+- Turm ohne Streben – er verbiegt sich.
+
+## Für Kinder
+Ein **Kran** hebt schwere Lasten. Das **Seil** läuft über eine **Rolle** und wird von einer **Kurbel** auf eine Walze gewickelt. Das **Gegengewicht** hinten sorgt dafür, dass der Kran nicht umfällt. Eine **Sperrklinke** hält die Last fest, wenn du die Kurbel loslässt.
+
+## Bilder
+![Kran mit Baugruppen](werken/kran.svg)
+![Seilwinde mit Sperrrad und Sperrklinke](werken/sperrklinke.svg)
+
+## Aufgaben
+- ★ Nenne drei Fördermittel. => z. B. Kran, Aufzug, Seilbahn, Förderband, Rolltreppe
+- ★ Wozu hat ein Kran ein Gegengewicht? => damit er nicht umkippt
+- ★★ Was bewirkt eine feste Rolle? => Sie lenkt die Kraft um: Man zieht nach unten, die Last geht nach oben.
+- ★★ Was passiert bei einer Seilwinde ohne Sperre, wenn man die Kurbel loslässt? => Die Last fällt herunter.
+- ★★ Wie heißen die Teile der Sperrvorrichtung? => Sperrrad und Sperrklinke
+- ★★★ Erkläre, wie die Sperrklinke funktioniert. => Beim Hochkurbeln rutscht sie über die schrägen Zähne, beim Zurückdrehen hakt sie ein und blockiert.
+- ★★★ Warum darf man nie unter einer schwebenden Last stehen? => Die Last kann herunterfallen oder pendeln.
+
+## Versuche
+### Feste Rolle
+Eine Garnrolle auf einen Stab stecken, eine Schnur darüberlegen und eine Last (Wasserflasche) hochziehen – einmal mit, einmal ohne Rolle. Was ist bequemer?
+
+### Gegengewicht
+Am Kranmodell schrittweise Lasten anhängen: Ab wann kippt es ohne, ab wann mit Gegengewicht?
+
+## Unterrichtsideen
+- **Baustellen-Beobachtung** aus sicherer Entfernung: Welche Fördermittel arbeiten dort?
+- **Partnerarbeit:** Seilwinde oder Bauaufzug mit Sperrvorrichtung bauen, dann Kran mit Ausleger und Gegengewicht.
+- **Seilbahn im Klassenraum** zwischen zwei Stühlen mit einer Gondel aus Karton.
+- **Kranführer-Interview** oder Video eines Turmdrehkrans (BO, MB).
+
+## Spiele und Methoden
+- **Lasten-Challenge:** Wessen Kran hebt die Last am höchsten und sichersten?
+- **Funktionstest mit Protokoll:** Stabilität, Funktion, Sicherheit bewerten.
+
+## Differenzierung
+- **Hilfen:** vorgebaute Trommel mit Kurbel, Bauvorlage, Seil mit Haken.
+- **Fördern:** einfache Seilwinde an einem Tischbein.
+- **Fordern:** schwenkbarer Kran mit Laufkatze, Flaschenzug, Motor als Antrieb (→ Motor und Getriebe).
+
+## Wortschatz
+- Fördermittel: Gerät zum Heben und Befördern
+- Rolle: Rad mit Rille für ein Seil
+- Seilwinde: Trommel mit Kurbel zum Aufwickeln
+- Sperrrad, Sperrklinke: verhindern das Zurückdrehen
+- Ausleger: langer Arm des Krans
+- Gegengewicht: Gewicht gegen das Kippen
