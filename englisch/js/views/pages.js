@@ -9,7 +9,10 @@ import { attachCheck } from '../write/panel.js';
 
 // ------------------------------------------------------------------ Übungssammlung (eine Datei, mehrere Sets)
 export async function exerciseView(entry, main){
-  const data = await load(entry.file);
+  let data = await load(entry.file);
+  if(data.type === 'speed' && data.sets.length > 1 && data.sets.every(s => s.mode === data.sets[0].mode))
+    data = { ...data, sets: [{ mode: data.sets[0].mode, seconds: Math.max(...data.sets.map(s => s.seconds || 60)),
+      items: data.sets.flatMap(s => s.items.map(it => ({ ...it, tag: s.title }))) }] };
   const ids = data.sets.map((_, i) => `${entry.key}/${i}`);
   setTotals(entry.key, ids);
   sidebarFor(entry, data.sets.length > 1 ? data.sets.map((s, i) => ({ title: s.title || `Teil ${i + 1}`, href: href(entry), anchor: `set-${i}`, done: store.isDone(ids[i]) })) : null);
