@@ -50,22 +50,61 @@ function lueckenRuns(text) {
   return runs;
 }
 const lueckenWoerter = t => [...String(t || "").matchAll(/\[([^\]]+)\]/g)].map(m => m[1]);
+/* Themen, zu denen gegebene Wörter passen (Wortstamm oder Themenname), beste zuerst */
+const stamm = w => wNorm(w).replace(/Ä/g, "A").replace(/Ö/g, "O").replace(/Ü/g, "U").slice(0, 4);
+function themenZu(woerter) {
+  const st = new Set(woerter.map(stamm).filter(x => x.length >= 3));
+  return Object.values(AB.WORT.themen).map(t => ({ t, n: t.paare.filter(p => st.has(stamm(p.w))).length + (st.has(stamm(t.name)) ? 3 : 0) }))
+    .filter(x => x.n).sort((a, b) => b.n - a.n).map(x => x.t);
+}
+/* Wortspeicher: Lückenwörter plus zusätzliche Wörter (Ablenker) */
+const speicherWoerter = d => [...lueckenWoerter(d.text), ...(d.speicher && d.extra ? liste(d.extraText) : [])];
+const istNomen = w => /^[A-ZÄÖÜ]/.test(w);
+function ablenker(d) {
+  const luecken = lueckenWoerter(d.text), ln = new Set(luecken.map(wNorm)), anz = d.extraAnz || 3;
+  const nomenAnteil = luecken.length ? luecken.filter(istNomen).length / luecken.length : 1;
+  // Themen, in denen Lückenwörter vorkommen – daraus thematisch passende Wörter ziehen
+  const treffer = themenZu(luecken).slice(0, 3), lst = new Set(luecken.map(stamm));
+  let pool = mischen(treffer.flatMap(t => t.paare.map(p => p.w))).filter(w => !lst.has(stamm(w)));
+  // ergänzend: Nomen aus dem Text selbst, die keine Lücke sind, und Themen derselben Gruppe
+  const ausText = String(d.text || "").replace(/\[[^\]]*\]/g, " ").match(/[A-ZÄÖÜ][a-zäöüß]{2,}/g) || [];
+  const satzAnfang = new Set((String(d.text || "").match(/(?:^|[.!?]\s+)([A-ZÄÖÜ][a-zäöüß]+)/g) || []).map(x => x.replace(/^[.!?\s]+/, "")));
+  pool.push(...ausText.filter(w => !satzAnfang.has(w)));
+  if (treffer.length && pool.length < anz * 2) { const gr = treffer[0].gruppe; pool.push(...Object.values(AB.WORT.themen).filter(t => t.gruppe === gr).flatMap(t => t.paare.map(p => p.w))); }
+  const gesehen = new Set(ln), kand = [];
+  for (const w of pool) { const n = wNorm(w); if (!n || gesehen.has(n) || w.includes(" ")) continue; gesehen.add(n); kand.push(w); }
+  // ähnliche Wortart und Länge bevorzugen, damit es nicht zu leicht wird
+  const laengen = luecken.map(w => w.length), lmin = Math.min(...laengen, 3) - 2, lmax = Math.max(...laengen, 6) + 3;
+  const gut = mischen(kand.filter(w => w.length >= lmin && w.length <= lmax)), rest = mischen(kand.filter(w => !gut.includes(w)));
+  const wahl = [], nomenSoll = Math.round(anz * nomenAnteil);
+  for (const w of [...gut, ...rest]) { if (wahl.length >= anz) break; const nomen = istNomen(w), nomenIst = wahl.filter(istNomen).length; if (nomen && nomenIst >= nomenSoll && wahl.length - nomenIst < anz - nomenSoll) continue; wahl.push(w); }
+  for (const w of [...gut, ...rest]) { if (wahl.length >= anz) break; if (!wahl.includes(w)) wahl.push(w); }
+  return wahl;
+}
 baustein("lueckentext", {
   name: "Lückentext", kat: "deutsch", such: "lücken einsetzen wortspeicher", ic: "M3 8h5M11 8h4M3 14h3M9 14h6M18 14h3M3 20h8M10 8h0M16 8h5",
-  neu: () => ({ anw: "Setze die passenden Wörter ein.", text: "Im [Herbst] fallen die bunten [Blätter] von den Bäumen. Der [Igel] sucht sich ein warmes [Versteck] für den Winter.", speicher: true, laenge: "gleich", reihe: [] }),
+  neu: () => ({ anw: "Setze die passenden Wörter ein.", text: "Im [Herbst] fallen die bunten [Blätter] von den Bäumen. Der [Igel] sucht sich ein warmes [Versteck] für den Winter.", speicher: true, laenge: "gleich", reihe: [], extra: false, extraAnz: 3, extraText: "" }),
   anw: "Setze die passenden Wörter ein.",
   f: [{ t: "lang", k: "text", l: "Text ([Wort] wird zur Lücke)", rich: true, zeilen: 7, gen: true }, { t: "an", k: "speicher", l: "Wortspeicher" },
+    { t: "an", k: "extra", l: "Zusätzliche Wörter im Wortspeicher", gen: true, wenn: d => d.speicher },
+    { t: "zahl", k: "extraAnz", l: "Anzahl zusätzlicher Wörter", min: 1, max: 12, gen: true, wenn: d => d.speicher && d.extra },
+    { t: "lang", k: "extraText", l: "Zusätzliche Wörter (anpassbar, mit Komma getrennt)", zeilen: 2, gen: true, wenn: d => d.speicher && d.extra },
+    { t: "knopf", a: "extraNeu", l: "Neue Vorschläge", wenn: d => d.speicher && d.extra },
     { t: "wahl", k: "laenge", l: "Lückenlänge", o: [["gleich", "Gleich lang"], ["passend", "Passend"]] }, { t: "wuerfel", l: "Wortspeicher mischen", wenn: d => d.speicher }],
-  gen(d) { d.reihe = mischen(lueckenWoerter(d.text).map((_, i) => i)); },
+  gen(d) {
+    if (d.extra && (!d.extraText || d.extraText === d._extraAuto || (d._extraAnz && d._extraAnz !== d.extraAnz && d.extraText === d._extraAuto))) { d.extraText = d._extraAuto = ablenker(d).join(", "); d._extraAnz = d.extraAnz; }
+    d.reihe = mischen(speicherWoerter(d).map((_, i) => i));
+  },
+  aktion: { extraNeu(d) { d.extraText = d._extraAuto = ablenker(d).join(", "); d._extraAnz = d.extraAnz; d.reihe = mischen(speicherWoerter(d).map((_, i) => i)); } },
   render(d, c) {
-    const ws = lueckenWoerter(d.text), o = { fam: c.fam, size: c.size };
-    if (!d.reihe || d.reihe.length !== ws.length) this.gen(d);
+    const ws = lueckenWoerter(d.text), o = { fam: c.fam, size: c.size }, alleW = speicherWoerter(d);
+    if (!d.reihe || d.reihe.length !== alleW.length) d.reihe = mischen(alleW.map((_, i) => i));
     const maxW = Math.max(18, ...ws.map(w => txtBreite(w, o) + 6));
     const runs = lueckenRuns(d.text || "").map(r => r.lw != null ? { luecke: d.laenge === "passend" ? Math.max(12, txtBreite(r.lw, o) + 6) : maxW, loes: r.lw } : r);
     let y = 0, svg = "";
     const br = [];
     if (d.speicher && ws.length) {
-      const pad = 3, items = d.reihe.map(i => ws[i]), lh = c.size * PT * 1.6;
+      const pad = 3, items = d.reihe.map(i => alleW[i]).filter(Boolean), lh = c.size * PT * 1.6;
       let xx = pad, zy = pad, inner = "";
       for (const w of items) { const bw = txtBreite(w, o); if (xx + bw > c.w - pad && xx > pad) { xx = pad; zy += lh; } inner += txt(xx, zy + lh * .7, w, o); xx += bw + 7; }
       const h = zy + lh + pad;
@@ -78,7 +117,8 @@ baustein("lueckentext", {
   },
   word: (d, c, W) => {
     const ws = lueckenWoerter(d.text), out = [];
-    if (d.speicher && ws.length) out.push(W.kasten([W.p((d.reihe || ws.map((_, i) => i)).map(i => ws[i]).join("     "), {})], { strich: true }));
+    const alleW = speicherWoerter(d);
+    if (d.speicher && ws.length) out.push(W.kasten([W.p((d.reihe && d.reihe.length === alleW.length ? d.reihe : alleW.map((_, i) => i)).map(i => alleW[i]).join("     "), {})], { strich: true }));
     const runs = lueckenRuns(d.text || "").map(r => r.lw != null ? { luecke: Math.max(18, ...ws.map(w => txtBreite(w, { fam: c.fam, size: c.size }) + 6)), loes: r.lw } : r);
     out.push(...W.text(runs, { zeilenabstand: 1.75, loes: c.loes }));
     return out;
@@ -509,7 +549,9 @@ function kwLoesung(d) {
   ws.forEach(q => { for (let i = 0; i < q.w.length; i++) { const z = zelle(q, i); kreuzt.set(z, (kreuzt.get(z) || 0) + 1); } });
   // Buchstabe k des Lösungsworts stammt aus Wort Nummer k – jedes Wort höchstens einmal, kein Feld doppelt
   const zuordnen = wort => {
-    for (let t = 0; t < 30; t++) {
+    // schneller Vorabtest: jeder Buchstabe muss in genug Wörtern vorkommen
+    for (const ch of new Set(wort)) if (ws.filter(q => q.w.includes(ch)).length < [...wort].filter(x => x === ch).length) return null;
+    for (let t = 0; t < 12; t++) {
       const wahlW = [], wahlZ = [], belegt = new Set();
       const geht = k => {
         if (k === wort.length) return true;
@@ -534,11 +576,19 @@ function kwLoesung(d) {
   let treffer = null, wort = eigen;
   if (eigen) treffer = eigen.length <= ws.length ? zuordnen(eigen) : null;
   else {
-    const imRaetsel = new Set(ws.map(q => q.w));
-    const themen = (d.themen || []).map(t => wNorm(String(t).split(/[-_]/)[0]));
-    const kand = [...new Set([...themen, ...mischen(LW_VORSCHLAG)])].filter(w => w.length >= 3 && w.length <= ws.length && !imRaetsel.has(w));
-    kand.sort((a, b) => b.length - a.length);
-    for (const w of kand) { const z = zuordnen(w); if (z) { treffer = z; wort = w; break; } }
+    // Kandidaten: erst Themenname und Wörter der gewählten Themen, dann der gesamte Wortschatz und eine Grundliste
+    const imRaetsel = new Set(ws.map(q => q.w)), max = Math.min(8, ws.length);
+    const themenNamen = (d.themen || []).map(t => wNorm(AB.WORT.themen[t]?.name || String(t).split(/[-_]/)[0]));
+    const themenWoerter = (d.quelle === "themen" ? (d.themen || []).map(t => AB.WORT.themen[t]).filter(Boolean) : themenZu(ws.map(q => q.w)).slice(0, 3)).flatMap(t => [wNorm(t.name.split(" ")[0]), ...t.paare.map(p => wNorm(p.w))]);
+    const alle = Object.values(AB.WORT.themen).flatMap(t => t.paare.map(p => wNorm(p.w)));
+    const passt = w => w.length >= 3 && w.length <= max && !imRaetsel.has(w);
+    const stufen = [themenNamen, mischen(themenWoerter), mischen([...LW_VORSCHLAG, ...alle])].map(l => [...new Set(l.filter(passt))].sort((a, b) => b.length - a.length));
+    // erst lange Wörter (mindestens 4 Buchstaben bzw. alle Wörter), dann kürzere
+    const minLang = Math.min(4, max);
+    suche: for (const grenze of [minLang, 3]) for (const liste of stufen) {
+      let n = 0;
+      for (const w of liste) { if (w.length < grenze) continue; if (++n > 400) break; const z = zuordnen(w); if (z) { treffer = z; wort = w; break suche; } }
+    }
   }
   if (!wort) { d.kw.loes = null; kwNummern(d); return; }
   if (!treffer) { d.kw.loes = { wort, zellen: null }; kwNummern(d); return; }
