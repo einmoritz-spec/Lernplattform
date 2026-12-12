@@ -19,30 +19,63 @@ export function notebookView(main){
   const list = notebook.list();
   main.innerHTML = pageHead({ title: 'Schreibheft' });
   if(!list.length){
-    main.append(el(`<section class="card"><p class="empty">Noch leer. Sobald du bei einer Schreibaufgabe auf <b>Prüfen</b> tippst, landet dein Text hier – mit allen Versionen und Rückmeldungen.</p>
-      <p style="text-align:center;margin:0"><a class="btn" href="#/schreiben">${icon('pen')} Zum Schreiben</a></p></section>`));
+    main.append(el(`<section class="card nb-empty"><p>Noch keine Texte. Sobald du bei einer Schreibaufgabe auf <b>Prüfen</b> oder <b>Senden</b> tippst, landet dein Text hier.</p>
+      <a class="btn" href="#/schreiben/schreibtraining">${icon('pen')} Zum Schreibtraining</a></section>`));
     return;
   }
-  const hist = notebook.history(), top = notebook.topRules().slice(0, 6);
+  const hist = notebook.history(), top = notebook.topRules().slice(0, 8);
   const totalWords = list.reduce((a, e) => a + wordsOf(e.text), 0);
-  const recent = hist.slice(-12), maxR = Math.max(10, ...recent.map(p => p.rate));
-  const firstRate = hist.length ? hist.slice(0, 3).reduce((a, p) => a + p.rate, 0) / Math.min(3, hist.length) : 0;
-  const lastRate = hist.length ? hist.slice(-3).reduce((a, p) => a + p.rate, 0) / Math.min(3, hist.length) : 0;
-  const stats = el(`<div class="nb-stats">
-    <section class="card nb-nums"><div><b>${list.length}</b><span>${list.length === 1 ? 'Text' : 'Texte'}</span></div><div><b>${totalWords}</b><span>Wörter</span></div>
-      <div><b>${hist.length ? lastRate.toFixed(1).replace('.', ',') : '–'}</b><span>Fehler je 100 Wörter</span></div></section>
-    ${recent.length >= 2 ? `<section class="card nb-chart"><div class="ex-head"><h3>Verlauf</h3><span class="score ${lastRate < firstRate ? 'full' : ''}">${lastRate < firstRate ? 'weniger Fehler als am Anfang' : 'Fehler je 100 Wörter'}</span></div>
-      <div class="nb-bars">${recent.map(p => `<i style="height:${Math.max(4, p.rate / maxR * 100)}%" title="${esc(p.title)}: ${p.rate.toFixed(1)}"></i>`).join('')}</div></section>` : ''}
-    ${top.length ? `<section class="card nb-top"><div class="ex-head"><h3>Darauf achten</h3></div><ul>${top.map(([r, n]) =>
-      `<li><span>${esc(ruleLabel(r))}</span><em>${n}×</em>${ruleLink(r) ? `<a href="${ruleLink(r)}">üben</a>` : ''}</li>`).join('')}</ul></section>` : ''}
-  </div>`);
-  main.append(stats);
-  main.append(el(`<div class="nb-list">${list.map(e => {
-    const fb = e.feedback.length, unseen = e.feedback.some(f => !f.seen), v = e.versions.length;
-    return `<a class="ar-card nb-card${unseen ? ' new' : ''}" href="#/schreibheft/${encodeURIComponent(e.id)}">
-      <span class="ar-top"><b>${esc(e.title || 'Eigener Text')}</b>${unseen ? '<span class="nb-badge">Rückmeldung</span>' : ''}</span>
-      <small class="nb-snip">${esc(String(e.text || '').slice(0, 120))}</small>
-      <span class="ar-meta">${date(e.updated)} · ${wordsOf(e.text)} Wörter${v > 1 ? ` · ${v} Versionen` : ''}${fb && !unseen ? ' · korrigiert' : ''}</span></a>`; }).join('')}</div>`));
+  const avg = a => a.reduce((x, p) => x + p.rate, 0) / a.length;
+  const rate = hist.length ? avg(hist.slice(-3)) : null;
+  const trend = hist.length >= 4 ? avg(hist.slice(-3)) - avg(hist.slice(0, 3)) : 0;
+  const fmt = n => n.toFixed(1).replace('.', ',');
+  // Kopfzeile: Zahlen klein hinter der Überschrift
+  main.querySelector('.page-head h1').insertAdjacentHTML('beforeend', `<small class="ar-count">${list.length} ${list.length === 1 ? 'Text' : 'Texte'} · ${totalWords} Wörter${rate != null ? ` · ${fmt(rate)} Fehler je 100 Wörter` : ''}${trend < -0.3 ? ' <b class="nb-up">↓ besser als am Anfang</b>' : trend > 0.3 ? ' <b class="nb-down">↑ mehr als am Anfang</b>' : ''}</small>`);
+
+  // Stand eines Textes
+  const state = e => {
+    const fb = e.feedback[e.feedback.length - 1];
+    if(fb && !fb.seen) return ['neu', 'Neue Rückmeldung'];
+    if(fb && e.versions.some(v => v.t > fb.t)) return ['ueberarbeitet', 'Überarbeitet'];
+    if(fb) return ['korrigiert', 'Korrigiert'];
+    if(e.versions.length) return ['geprueft', 'Geprüft'];
+    return ['entwurf', 'Entwurf'];
+  };
+  const source = e => String(e.title || 'Eigener Text').split(/\s[–—]\s/)[0];
+  const head = e => plain(e.task) || source(e);
+  const row = e => { const [k, label] = state(e);
+    return `<a class="nb-row st-${k}" href="#/schreibheft/${encodeURIComponent(e.id)}"><i class="nb-dot" title="${label}"></i>
+      <span class="nb-main"><small>${esc(source(e))}</small><b>${esc(head(e))}</b></span>
+      <span class="nb-side"><em>${label}</em><small>${date(e.updated)} · ${wordsOf(e.text)} Wörter</small></span></a>`; };
+
+  const fresh = list.filter(e => state(e)[0] === 'neu');
+  const rest = list.filter(e => state(e)[0] !== 'neu');
+  const wrap = el(`<div class="nb-layout"><div class="nb-col"></div><aside class="nb-aside"></aside></div>`);
+  const col = wrap.querySelector('.nb-col'), aside = wrap.querySelector('.nb-aside');
+  fresh.forEach(e => { const fb = e.feedback[e.feedback.length - 1];
+    col.append(el(`<a class="nb-new" href="#/schreibheft/${encodeURIComponent(e.id)}"><span class="nb-new-ic">${icon('check')}</span>
+      <span class="nb-main"><small>Neue Rückmeldung · ${esc(source(e))}</small><b>${esc(head(e))}</b>
+        ${fb.comment ? `<q>${esc(fb.comment)}</q>` : `<q>${fb.marks.length} ${fb.marks.length === 1 ? 'Anmerkung' : 'Anmerkungen'}</q>`}</span>${icon('arrow')}</a>`)); });
+  if(rest.length) col.append(el(`<section class="card nb-list">${rest.map(row).join('')}</section>`));
+
+  if(top.length) aside.append(el(`<section class="card nb-focus"><div class="ex-head"><h3>Darauf achten</h3></div>
+    <div class="nb-chips">${top.map(([r, n]) => { const l = ruleLink(r);
+      return `<${l ? `a href="${l}"` : 'span'} class="nb-chip">${esc(ruleLabel(r))}<em>${n}×</em>${l ? icon('arrow') : ''}</${l ? 'a' : 'span'}>`; }).join('')}</div></section>`));
+  if(hist.length >= 5) aside.append(el(`<section class="card nb-trend"><div class="ex-head"><h3>Verlauf</h3><span class="score">Fehler je 100 Wörter</span></div>${chart(hist.slice(-20))}</section>`));
+  if(!aside.children.length) aside.remove();
+  main.append(wrap);
+}
+
+// kleine Linie: Fehler je 100 Wörter über die Zeit
+function chart(pts){
+  const W = 300, H = 110, pad = 22, max = Math.max(5, ...pts.map(p => p.rate)), step = (W - pad - 6) / Math.max(1, pts.length - 1);
+  const xy = pts.map((p, i) => [pad + i * step, H - 16 - (p.rate / max) * (H - 30)]);
+  const line = xy.map((q, i) => `${i ? 'L' : 'M'}${q[0].toFixed(1)} ${q[1].toFixed(1)}`).join(' ');
+  return `<svg class="nb-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Fehler je 100 Wörter">
+    <line x1="${pad}" y1="${H - 16}" x2="${W}" y2="${H - 16}" class="ax"/><text x="${pad - 6}" y="${H - 13}" text-anchor="end">0</text>
+    <text x="${pad - 6}" y="${H - 16 - (H - 30) + 4}" text-anchor="end">${Math.round(max)}</text>
+    <path d="${line}" class="ln"/>${xy.map(q => `<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="3"/>`).join('')}
+    <text x="${pad}" y="${H - 2}">${date(pts[0].t)}</text><text x="${W}" y="${H - 2}" text-anchor="end">${date(pts[pts.length - 1].t)}</text></svg>`;
 }
 
 // ------------------------------------------------------------------ Ein Text: Rückmeldung ansehen und überarbeiten
