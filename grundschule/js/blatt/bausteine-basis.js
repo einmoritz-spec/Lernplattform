@@ -182,7 +182,7 @@ baustein("linie", {
   render(d, c) {
     const y = 3;
     if (d.art === "schere") {
-      const sch = `<g transform="translate(1 ${y - 2.6}) scale(.52)"><path d="M3 3a1.3 1.3 0 1 1-.01 0M3 7a1.3 1.3 0 1 1-.01 0M4.1 3.7L9 7M4.1 6.3L9 3" transform="scale(1)" fill="none" stroke="${FARBE.linie}" stroke-width=".7" stroke-linecap="round"/></g>`;
+      const sch = AB.symbol("schneiden", 0, y - 3, 6);
       return { h: 6, svg: sch + S.linie(7, y, c.w, y, { strich: "1.5 1", d: .3 }) };
     }
     return { h: 6, svg: S.linie(0, y, c.w, y, { d: d.art === "linie" ? .4 : .35, strich: d.art === "strich" ? "2 1.2" : d.art === "punkte" ? ".1 1.2" : null, rund: d.art === "punkte", farbe: d.art === "punkte" ? FARBE.linie : undefined }) };

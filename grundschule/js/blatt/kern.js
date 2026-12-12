@@ -272,12 +272,12 @@ const SYM = {
   schreiben: ["Schreiben", "M2 8.5l1-3 5-5 2 2-5 5zM6.5 1.5l2 2"],
   lesen: ["Lesen", "M5 2.5C3.5 1.5 2 1.5 .8 2v6c1.2-.5 2.7-.5 4.2.5 1.5-1 3-1 4.2-.5V2C8 1.5 6.5 1.5 5 2.5zM5 2.5v6"],
   rechnen: ["Rechnen", "M1 1h8v8H1zM2.5 3.5h2M3.5 2.5v2M5.5 3.5h2M2.5 6.5h2M5.5 6h2M5.5 7h2"],
-  malen: ["Malen", "M6.5 1l2.5 2.5-4.5 4.5-2.5-2.5zM2 6l2 2-3 1z"],
+  malen: ["Malen", "M18.37 2.63 14 7l-1.59-1.59a2 2 0 0 0-2.82 0L8 7l9 9 1.59-1.59a2 2 0 0 0 0-2.82L17 10l4.37-4.37a2.12 2.12 0 1 0-3-3ZM9 8c-2 3-4 3.5-7 4l8 10c2-1 6-5 6-7M14.5 17.5 4.5 15", 24],
   ankreuzen: ["Ankreuzen", "M1.5 1.5h7v7h-7zM3 3l4 4M7 3L3 7"],
-  verbinden: ["Verbinden", "M2 2.5h.01M8 7.5h.01M2 2.5l6 5"],
-  einkreisen: ["Einkreisen", "M5 1.8c2.6 0 4.2 1.4 4.2 3.2S7.6 8.2 5 8.2.8 6.8.8 5 2.4 1.8 5 1.8zM4 5h2"],
+  verbinden: ["Verbinden", "M5 4.6a1.4 1.4 0 1 0 .01 0M19 16.6a1.4 1.4 0 1 0 .01 0M7.2 7.1C10.5 8.8 14 14 16.8 16", 24],
+  einkreisen: ["Einkreisen", "M5 1.8c2.6 0 4.2 1.4 4.2 3.2S7.6 8.2 5 8.2.8 6.8.8 5 2.4 1.8 5 1.8zM3 5.3c.45-.9.9-.9 1.3 0s.85.9 1.3 0 .85-.9 1.3 0"],
   unterstreichen: ["Unterstreichen", "M1.5 6.5c.5-3 2-4.5 2.5-4.5s1 1.5 1.5 4.5M2.4 4.8h2.4M6.5 2v4.5c1.5 0 2.5-.5 2.5-1.5S8 3.5 6.5 4M1 8.5h8"],
-  schneiden: ["Ausschneiden", "M3 3a1.3 1.3 0 1 1-.01 0M3 7a1.3 1.3 0 1 1-.01 0M4.1 3.7L9 7M4.1 6.3L9 3"],
+  schneiden: ["Ausschneiden", "M6 3a3 3 0 1 0 .01 0M6 15a3 3 0 1 0 .01 0M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12", 24],
   kleben: ["Kleben", "M3.5 4h3v5h-3zM4 4V2.2h2V4M4.2 1.2h1.6"],
   partner: ["Partnerarbeit", "M3.2 2.2a1.2 1.2 0 1 1-.01 0M6.8 2.2a1.2 1.2 0 1 1-.01 0M1 8c0-2 1-3 2.2-3s2.2 1 2.2 3M4.6 8c0-2 1-3 2.2-3S9 6 9 8"],
   gruppe: ["Gruppenarbeit", "M5 1.3a1 1 0 1 1-.01 0M2 3.5a1 1 0 1 1-.01 0M8 3.5a1 1 0 1 1-.01 0M3.3 6.5c0-2 .8-3 1.7-3s1.7 1 1.7 3M.4 8.5c0-1.8.7-2.8 1.6-2.8s1.6 1 1.6 2.8M6.4 8.5c0-1.8.7-2.8 1.6-2.8s1.6 1 1.6 2.8"],
@@ -289,8 +289,8 @@ const SYM = {
 };
 function symbol(name, xx, y, g = 6, farbe = FARBE.linie) {
   const s = SYM[name]; if (!s) return "";
-  const k = g / 10;
-  return `<g transform="translate(${r2(xx)} ${r2(y)}) scale(${r2(k)})"><path d="${s[1]}" fill="none" stroke="${farbe}" stroke-width="${r2(.55)}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+  const raster = s[2] || 10, k = g / raster;
+  return `<g transform="translate(${r2(xx)} ${r2(y)}) scale(${r2(k * 1000) / 1000})"><path d="${s[1]}" fill="none" stroke="${farbe}" stroke-width="${r2(.55 * raster / 10)}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
 }
 /* Smileys für die Selbsteinschätzung */
 function smiley(cx, cy, r, art, farbe = FARBE.linie) {
