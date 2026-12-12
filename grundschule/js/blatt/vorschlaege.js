@@ -130,12 +130,11 @@ function vorschlaege(t) {
   const ws = (t.wortschatz || []).map(w => ({ w: ohneHtml(w.wort).replace(/\s*\(.*?\)\s*/g, " ").replace(/^(der|die|das)\s+/i, "").trim(), h: kurzHinweis(w.erkl) })).filter(p => p.w && p.h);
   const fach = ws.filter(p => einWort(p.w) && AB.wNorm(p.w) !== AB.wNorm(p.h));
   let themen = (WORTTHEMEN[key] || []).filter(id => AB.WORT.themen[id]);
-  const tName = themen.map(id => AB.WORT.themen[id].name).join(", ");
+  if (!themen.length && AB.WORT.themen["p-" + t.id]) themen = ["p-" + t.id];
+  const tName = themen[0]?.startsWith("p-") ? "Fachwörter" : themen.map(id => AB.WORT.themen[id].name).join(", ");
   const tPaare = mischen(themen.flatMap(id => AB.WORT.themen[id].paare)).filter(p => einWort(p.w));
 
-  // 1. Fachspezifische Bausteine
-  for (const [typ, d, unter] of SPEZIAL[key] || []) add(typ, d, unter || "");
-  // 2. Rätsel mit den Wörtern des Themas
+  // 1. Rätsel mit den Wörtern des Themas
   if (themen.length) {
     add("kreuzwort", { quelle: "themen", themen, anzahl: 8, laenge: "alle" }, tName);
     add("suchsel", { quelle: "themen", themen, anzahl: 8, laenge: "alle" }, tName);
@@ -143,6 +142,8 @@ function vorschlaege(t) {
     add("kreuzwort", { quelle: "eigen", text: fach.slice(0, 8).map(p => p.w + " = " + p.h).join("\n") }, "Fachwörter");
     add("suchsel", { quelle: "eigen", woerter: fach.slice(0, 10).map(p => p.w).join(", ") }, "Fachwörter");
   }
+  // 2. Fachspezifische Bausteine
+  for (const [typ, d, unter] of SPEZIAL[key] || []) add(typ, d, unter || "");
   // 3. Fachwörter erklären
   const verb = ws.filter(p => p.w.length <= 22 && p.h.length <= 34).slice(0, 6);
   if (verb.length >= 3) add("zuordnen", { text: verb.map(p => p.w + " = " + p.h).join("\n") }, "Fachwörter");
