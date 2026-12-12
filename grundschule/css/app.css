@@ -474,3 +474,45 @@ a.zs-chip:hover{background:#e9e5dc}
 .gs-gruppe{margin:26px 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#777}
 body[data-fach=gestalten] .unterleiste{height:auto;flex-wrap:wrap}
 body[data-fach=gestalten] .unterleiste a{min-height:44px;padding:0 11px}
+
+/* ---------- Friedrich-Volltext im Pop-up ---------- */
+#zsDetail:has(.zs-detail.voll){padding-top:4vh}
+.zs-detail.voll{width:min(1160px,95vw);max-height:92vh;padding:26px 44px 30px}
+.zs-detail.voll h2{font-size:28px;margin:12px 0 4px;letter-spacing:-.01em}
+.zs-d-unter{margin:0 0 8px;font-size:17px;font-weight:700;color:#4d4d4f;line-height:1.35}
+.zs-d-autor{margin-left:auto;font-weight:600;color:var(--hell)}
+.vt{font-size:16px;line-height:1.68;color:var(--tinte);margin-top:14px;display:flow-root}
+.vt p{margin:0 0 .85em}
+.vt .vt-einl{font-size:17.5px;line-height:1.6;color:#4d4d4f;margin:0 0 1.2em;max-width:860px}
+.vt h3{font-size:18.5px;font-weight:800;margin:1.3em 0 .4em;line-height:1.3;color:var(--zs, var(--tinte))}
+.vt ul,.vt ol{margin:0 0 .9em;padding-left:1.3em}
+.vt li{margin:.15em 0}
+.vt li::marker{color:var(--zs)}
+.vt a{color:var(--zs);word-break:break-all}
+/* Bilder: gleiche Höhe in einer Zeile, Breite nach Seitenverhältnis */
+.vt-bilder{display:flex;gap:14px;margin:6px 0 18px;align-items:flex-start}
+.vt-bilder figure{margin:0;min-width:0;cursor:zoom-in}
+.vt-bilder img{width:100%;height:auto;display:block;border-radius:8px;background:var(--flaeche)}
+.vt-bilder figcaption{font-size:13px;line-height:1.45;color:var(--grau);margin-top:6px}
+.vt-bilder.breit{}
+.vt-bilder.mittel{float:right;clear:right;width:min(44%,440px);margin:4px 0 16px 28px}
+.vt-bilder.hoch{float:right;clear:right;width:min(30%,300px);margin:4px 0 16px 28px}
+/* Kästen wie im Heft */
+.vt-kasten{display:flow-root;background:#eef6f9;border-radius:12px;padding:14px 20px 8px;margin:10px 0 20px;font-size:15px;line-height:1.55}
+.vt-kasten .vt-k-titel{font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#0b8fa8;margin-bottom:8px}
+.vt-kasten h5{margin:.7em 0 .2em;font-size:14px;font-weight:800;color:#2b3440}
+.vt-kasten h5:first-of-type{margin-top:.1em}
+.vt-kasten p{margin:0 0 .5em}
+.vt-kasten ol{list-style:none;padding-left:0}
+.vt-kasten ol strong{display:inline-block;min-width:1.4em;color:#cd1316}
+.vt-kasten.steckbrief{float:right;clear:right;width:310px;margin:4px 0 18px 28px;background:#f3f3f3;padding:0 0 10px;overflow:hidden;font-size:14px}
+.vt-kasten.steckbrief .vt-k-titel{background:#1dafcd;color:#fff;text-transform:none;letter-spacing:0;font-size:18px;padding:12px 18px 12px;margin:0 0 6px}
+.vt-kasten.steckbrief .vt-k-titel small{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.9;font-weight:700}
+.vt-kasten.steckbrief>:not(.vt-k-titel){margin-left:18px;margin-right:18px}
+.vt-kasten.steckbrief h5{font-size:12px;letter-spacing:.05em;color:#1dafcd;text-transform:uppercase}
+.vt-klein{clear:both;font-size:13px;line-height:1.5;color:var(--grau);border-top:1px solid var(--linie);padding-top:10px;margin-top:22px}
+.vt-klein p{margin:0 0 .35em;padding-left:1.2em;text-indent:-1.2em}
+@media (max-width:760px){
+  .zs-detail.voll{padding:20px 18px}
+  .vt-bilder.mittel,.vt-bilder.hoch,.vt-kasten.steckbrief{float:none;width:auto;margin:6px 0 16px}
+}
