@@ -243,9 +243,22 @@ baustein("anlaut", {
 });
 
 /* ---------- Wörtersuchsel ---------- */
-const RICHT = { einfach: [[1, 0], [0, 1]], mittel: [[1, 0], [0, 1], [1, 1]], schwer: [[1, 0], [0, 1], [1, 1], [-1, 0], [0, -1], [1, -1], [-1, -1], [-1, 1]] };
+const RI = { "→": [1, 0], "↓": [0, 1], "↘": [1, 1], "↗": [1, -1], "←": [-1, 0], "↑": [0, -1], "↖": [-1, -1], "↙": [-1, 1] };
+const RI_ALT = { einfach: ["→", "↓"], mittel: ["→", "↓", "↘"], schwer: Object.keys(RI) };
+const KOMPASS = ["↖", "↑", "↗", "←", "", "→", "↙", "↓", "↘"];
 const ABC = "ABCDEFGHIJKLMNOPRSTUVWZEEEAAINRST";
 const ssNorm = w => w.toUpperCase().replace(/ß/g, "SS").replace(/[^A-ZÄÖÜ]/g, "");
+const ssRi = d => (d.ri && d.ri.length ? d.ri : RI_ALT[d.richtung || "einfach"]).filter(r => RI[r]);
+const ssListe = d => d.lm || (d.liste === false ? "aus" : "woerter");
+const pfeilVon = l => { const dx = l.dx ?? Math.sign(l.xe - l.x0), dy = l.dy ?? Math.sign(l.ye - l.y0); return Object.keys(RI).find(k => RI[k][0] === dx && RI[k][1] === dy) || "→"; };
+/* Pfeil als Linie mit Spitze, Mittelpunkt cx/cy */
+function pfeilSvg(cx, cy, r, len, farbe = "#2f3a46", dk = .45) {
+  const [dx, dy] = RI[r], m = Math.hypot(dx, dy), ux = dx / m, uy = dy / m, h = len / 2, s = len * .3;
+  const x1 = cx - ux * h, y1 = cy - uy * h, x2 = cx + ux * h, y2 = cy + uy * h, w = .5;
+  const a1x = x2 - s * (ux * Math.cos(w) - uy * Math.sin(w)), a1y = y2 - s * (uy * Math.cos(w) + ux * Math.sin(w));
+  const a2x = x2 - s * (ux * Math.cos(-w) - uy * Math.sin(-w)), a2y = y2 - s * (uy * Math.cos(-w) + ux * Math.sin(-w));
+  return `<path d="M${r2(x1)} ${r2(y1)}L${r2(x2)} ${r2(y2)}M${r2(a1x)} ${r2(a1y)}L${r2(x2)} ${r2(y2)}L${r2(a2x)} ${r2(a2y)}" fill="none" stroke="${farbe}" stroke-width="${dk}" stroke-linecap="round" stroke-linejoin="round"/>`;
+}
 /* Wörter, die nicht im Gitter stehen, mit Grund */
 function suchselFehlt(d) {
   const n = d.groesse || 10, drin = new Map();
@@ -260,31 +273,32 @@ function suchselFehlt(d) {
 }
 AB.suchselFehlt = suchselFehlt;
 function suchselGen(d) {
-  const n = d.groesse || 10, ws = liste(d.woerter).map(ssNorm).filter(w => w && w.length <= n);
+  const n = d.groesse || 10, ws = liste(d.woerter).map(ssNorm).filter(w => w && w.length <= n), ri = ssRi(d), kreuzen = d.kreuzen !== false;
   let best = null;
-  for (let versuch = 0; versuch < 30; versuch++) {
+  for (let versuch = 0; versuch < 40; versuch++) {
     const g = Array.from({ length: n }, () => Array(n).fill("")), lage = [];
     for (const w of [...ws].sort((a, b) => b.length - a.length)) {
       let ok = false;
-      for (let t = 0; t < 300 && !ok; t++) {
-        const [dx, dy] = RICHT[d.richtung || "einfach"][z(0, RICHT[d.richtung || "einfach"].length - 1)];
+      for (let t = 0; t < 400 && !ok; t++) {
+        const [dx, dy] = RI[ri[z(0, ri.length - 1)]];
         const x0 = z(0, n - 1), y0 = z(0, n - 1), xe = x0 + dx * (w.length - 1), ye = y0 + dy * (w.length - 1);
         if (xe < 0 || xe >= n || ye < 0 || ye >= n) continue;
-        let passt = true; for (let i = 0; i < w.length; i++) { const v = g[y0 + dy * i][x0 + dx * i]; if (v && v !== w[i]) { passt = false; break; } }
+        let passt = true; for (let i = 0; i < w.length; i++) { const v = g[y0 + dy * i][x0 + dx * i]; if (v && (!kreuzen || v !== w[i])) { passt = false; break; } }
         if (!passt) continue;
         for (let i = 0; i < w.length; i++) g[y0 + dy * i][x0 + dx * i] = w[i];
-        lage.push({ w, x0, y0, xe, ye }); ok = true;
+        lage.push({ w, x0, y0, xe, ye, dx, dy }); ok = true;
       }
     }
     if (!best || lage.length > best.lage.length) best = { g, lage };
     if (lage.length === ws.length) break;
   }
-  best.g = best.g.map(r => r.map(v => v || ABC[z(0, ABC.length - 1)]));
+  const pool = d.fuell === "woerter" && ws.length ? ws.join("") : ABC;
+  best.g = best.g.map(r => r.map(v => v || pool[z(0, pool.length - 1)]));
   d.gitter = best.g.map(r => r.join("")); d.lage = best.lage;
 }
 baustein("suchsel", {
   name: "Wörtersuchsel", kat: "quiz", such: "suchsel buchstabengitter wörter suchen rätsel", ic: "M4 4h16v16H4zM8 8h.01M12 8h.01M16 8h.01M8 12h8M8 16h.01M12 16h.01",
-  neu: () => ({ anw: "Finde die Wörter und kreise sie ein.", woerter: "Igel, Fuchs, Reh, Hase, Eule, Dachs, Maus", groesse: 10, richtung: "einfach", liste: true }),
+  neu: () => ({ anw: "Finde die Wörter und kreise sie ein.", woerter: "Igel, Fuchs, Reh, Hase, Eule, Dachs, Maus", groesse: 10, ri: ["→", "↓"], kreuzen: true, fuell: "zufall", schrift: "gross", lm: "woerter", lp: "rechts", zeigeRi: true, pfeil: false, start: false }),
   anw: "Finde die Wörter und kreise sie ein.",
   f: [{ t: "lang", k: "woerter", l: "Wörter", zeilen: 3, gen: true }, { t: "info", live: true, html: d => {
       const f = suchselFehlt(d); if (!f.length) return "";
@@ -292,22 +306,70 @@ baustein("suchsel", {
       const vorschlag = Math.min(20, Math.max((d.groesse || 10) + 1, lang + (f.some(x => x.grund.startsWith("passt")) ? 2 : 0)));
       return `<div class="ab-warn"><b>${f.length === 1 ? "Ein Wort fehlt" : f.length + " Wörter fehlen"} im Gitter</b>${f.map(x => `<span><i>${AB.x(x.o)}</i> – ${x.grund}</span>`).join("")}${lang > 20 ? `<small>Höchstens 20 Buchstaben pro Wort.</small>` : `<button class="knopf" data-a="suchselGroesse" data-v="${vorschlag}">Gitter auf ${vorschlag} × ${vorschlag}</button>`}</div>`;
     } }, { t: "zahl", k: "groesse", l: "Größe", min: 5, max: 20, gen: true },
-    { t: "wahl", k: "richtung", l: "Richtungen", o: [["einfach", "→ ↓"], ["mittel", "→ ↓ ↘"], ["schwer", "Alle"]], gen: true }, { t: "an", k: "liste", l: "Wörter anzeigen" }, { t: "wuerfel" }],
+    { t: "eigen", k: "ri", l: "Richtungen", html: d => { if (!d.ri) d.ri = ssRi(d); return `<div class="ab-kompass-reihe"><div class="ab-kompass" data-mehrliste="ri">${KOMPASS.map(r => r ? `<button data-v="${r}" class="${d.ri.includes(r) ? "an" : ""}" data-tip="${{ "→": "vorwärts", "↓": "nach unten", "↘": "schräg nach unten", "↗": "schräg nach oben", "←": "rückwärts", "↑": "nach oben", "↖": "schräg rückwärts nach oben", "↙": "schräg rückwärts nach unten" }[r]}">${r}</button>` : `<span>A</span>`).join("")}</div><div class="ab-kompass-schnell">${[["→ ↓", ["→", "↓"]], ["+ schräg", ["→", "↓", "↘"]], ["+ rückwärts", ["→", "↓", "←", "↑"]], ["Alle", Object.keys(RI)]].map(([n, v]) => `<button data-a="suchselRi" data-v="${v.join("")}" class="${v.length === d.ri.length && v.every(x => d.ri.includes(x)) ? "an" : ""}">${n}</button>`).join("")}</div></div>`; } },
+    { t: "an", k: "kreuzen", l: "Wörter dürfen sich kreuzen", standard: true, gen: true },
+    { t: "wahl", k: "fuell", l: "Füllbuchstaben", o: [["zufall", "Zufällig"], ["woerter", "Aus Wörtern"]], gen: true },
+    { t: "wahl", k: "schrift", l: "Buchstaben", o: [["gross", "GROSS"], ["klein", "klein"]] },
+    { t: "wahl", k: "lm", l: "Wortliste", o: [["woerter", "Wörter"], ["luecke", "I _ _ _"], ["anzahl", "Aufschreiben"], ["aus", "Keine"]] },
+    { t: "wahl", k: "lp", l: "Liste", o: [["rechts", "Rechts"], ["unten", "Unten"]], wenn: d => ssListe(d) !== "aus" },
+    { t: "an", k: "zeigeRi", l: "Richtungen auf dem Blatt zeigen" },
+    { t: "an", k: "pfeil", l: "Richtung hinter jedem Wort", wenn: d => ["woerter", "luecke"].includes(ssListe(d)) },
+    { t: "an", k: "start", l: "Anfangsbuchstaben markieren" },
+    { t: "wuerfel" }],
   gen: suchselGen,
   warnung: d => { const n = suchselFehlt(d).length; return n ? (n === 1 ? "1 Wort fehlt im Gitter" : n + " Wörter fehlen im Gitter") : ""; },
   render(d, c) {
     if (!d.gitter || d.gitter.length !== d.groesse) suchselGen(d);
-    const n = d.gitter.length, listeW = d.liste ? 44 : 0, k = Math.min(9, (c.w - listeW - 6) / n), fs = k * .62 / PT;
+    const n = d.gitter.length, lm = ssListe(d), klein = d.schrift === "klein", fsL = c.size * .9, o = { fam: c.fam, size: fsL };
+    const fehlt = new Set(suchselFehlt(d).map(f => f.o)), gezeigt = liste(d.woerter).filter(w => !fehlt.has(w) || !fehlt.delete(w));
+    // Lage je gezeigtem Wort (für Pfeile)
+    const frei = [...(d.lage || [])], lageVon = w => { const i = frei.findIndex(l => l.w === ssNorm(w)); return i < 0 ? null : frei.splice(i, 1)[0]; };
+    const eintraege = gezeigt.map(w => ({ w, l: lageVon(w) }));
+    const pf = d.pfeil && (lm === "woerter" || lm === "luecke");
+    const breiteEintrag = e => lm === "anzahl" ? 40 : (lm === "luecke" ? txtBreite(e.w[0], o) + 1.5 + (ssNorm(e.w).length - 1) * 3.6 : txtBreite(e.w, o)) + 6 + (pf ? 7 : 0);
+    const zeilenL = lm === "anzahl" ? gezeigt.map(w => ({ w })) : eintraege;
+    const listeW = lm === "aus" || !zeilenL.length ? 0 : Math.max(24, ...zeilenL.map(breiteEintrag)) + 2;
+    const rechts = lm !== "aus" && d.lp !== "unten";
+    const k = Math.min(9, (c.w - (rechts ? listeW + 8 : 0)) / n), fs = k * .62 / PT;
     let svg = "";
-    for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { svg += S.rect(x * k, y * k, k, k, { d: .22, farbe: "#9aa6b2" }); svg += txt(x * k + k / 2, y * k + k * .72, d.gitter[y][x], { fam: "Andika", size: fs, anchor: "mitte" }); }
+    const starts = new Set(d.start ? (d.lage || []).map(l => l.x0 + "," + l.y0) : []);
+    for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) {
+      svg += S.rect(x * k, y * k, k, k, { d: .22, farbe: "#9aa6b2", fill: starts.has(x + "," + y) ? "#fff1b8" : "none" });
+      const ch = d.gitter[y][x];
+      svg += txt(x * k + k / 2, y * k + k * .72, klein ? ch.toLowerCase() : ch, { fam: "Andika", size: fs, anchor: "mitte" });
+    }
     svg += S.rect(0, 0, n * k, n * k, { d: .45 });
     if (c.loes) for (const l of d.lage) {
       const x1 = l.x0 * k + k / 2, y1 = l.y0 * k + k / 2, x2 = l.xe * k + k / 2, y2 = l.ye * k + k / 2, ang = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI, len = Math.hypot(x2 - x1, y2 - y1);
       svg += `<rect x="${r2(x1 - k * .45)}" y="${r2(y1 - k * .4)}" width="${r2(len + k * .9)}" height="${r2(k * .8)}" rx="${r2(k * .4)}" fill="none" stroke="${L}" stroke-width=".45" transform="rotate(${r2(ang)} ${r2(x1)} ${r2(y1)})"/>`;
     }
-    const fehlt = new Set(suchselFehlt(d).map(f => f.o)), gezeigt = liste(d.woerter).filter(w => !fehlt.has(w) || !fehlt.delete(w));
-    if (d.liste) gezeigt.forEach((w, i) => { svg += S.rect(n * k + 8, i * 7.5 + 1.2, 3.6, 3.6, { d: .3, rx: .4 }) + txt(n * k + 14, i * 7.5 + 4.6, w, { fam: c.fam, size: c.size * .9 }); });
-    return { h: Math.max(n * k, d.liste ? gezeigt.length * 7.5 : 0), svg };
+    let unten = n * k;
+    // Richtungen offenlegen
+    if (d.zeigeRi) {
+      const y0 = unten + 3, lab = "So stehen die Wörter:", lo = { fam: c.fam, size: c.size * .8 }, bw = 6.5;
+      svg += txt(0, y0 + bw * .68, lab, { ...lo, farbe: "#3b4652" });
+      let xx = txtBreite(lab, lo) + 2.5;
+      for (const r of Object.keys(RI).filter(r => ssRi(d).includes(r))) { svg += S.rect(xx, y0, bw, bw, { d: .3, rx: 1.2, farbe: "#9aa6b2" }) + pfeilSvg(xx + bw / 2, y0 + bw / 2, r, bw * .62); xx += bw + 1.6; }
+      unten = y0 + bw;
+    }
+    // Wortliste
+    let hListe = 0;
+    if (lm !== "aus" && zeilenL.length) {
+      const zh = 7.5, cols = rechts ? 1 : Math.max(1, Math.floor((c.w + 6) / (listeW + 6))), x0 = rechts ? n * k + 8 : 0, y0 = rechts ? 0 : unten + 5;
+      zeilenL.forEach((e, i) => {
+        const xx = x0 + (i % cols) * (listeW + 6), yy = y0 + Math.floor(i / cols) * zh;
+        svg += S.rect(xx, yy + 1.2, 3.6, 3.6, { d: .3, rx: .4 });
+        let tx = xx + 6;
+        if (lm === "anzahl") svg += S.linie(tx, yy + 5.2, tx + 34, yy + 5.2, { d: .3, farbe: "#6f7b87" });
+        else if (lm === "luecke") {
+          svg += txt(tx, yy + 4.6, e.w[0], o); tx += txtBreite(e.w[0], o) + 1.5;
+          for (let j = 1; j < ssNorm(e.w).length; j++) { svg += S.linie(tx, yy + 4.9, tx + 2.6, yy + 4.9, { d: .3 }); tx += 3.6; }
+        } else { svg += txt(tx, yy + 4.6, e.w, o); tx += txtBreite(e.w, o); }
+        if (pf && e.l) svg += pfeilSvg(tx + 4.2, yy + 3, pfeilVon(e.l), 4.2, "#2d6cdf", .4);
+      });
+      hListe = (rechts ? 0 : y0) + Math.ceil(zeilenL.length / cols) * zh;
+    }
+    return { h: Math.max(unten, hListe), svg };
   },
 });
 
@@ -537,5 +599,9 @@ baustein("fehlertext", {
 });
 
 /* Schwierigkeitsstufen für Rätsel */
-AB.B.suchsel.stufen = { leicht: { groesse: 8, richtung: "einfach" }, mittel: { groesse: 10, richtung: "mittel" }, knifflig: { groesse: 14, richtung: "schwer" } };
+AB.B.suchsel.stufen = {
+  leicht: { groesse: 8, ri: ["→", "↓"], kreuzen: false, fuell: "zufall", lm: "woerter", zeigeRi: true, pfeil: true, start: true },
+  mittel: { groesse: 10, ri: ["→", "↓", "↘"], kreuzen: true, fuell: "zufall", lm: "woerter", zeigeRi: true, pfeil: false, start: false },
+  knifflig: { groesse: 13, ri: ["→", "↓", "↘", "↗", "←", "↑", "↖", "↙"], kreuzen: true, fuell: "woerter", lm: "luecke", zeigeRi: false, pfeil: false, start: false },
+};
 })();
