@@ -1,0 +1,148 @@
+{
+ "title": "Einen Absatz bauen",
+ "intro": "Ein guter Absatz hat einen Kernsatz (Thema), zwei bis drei Sätze mit Gründen oder Beispielen und einen Schlusssatz. Der Kernsatz ist vorgegeben – schreib den Rest.",
+ "tips": [
+  "Kernsatz → Grund 1 → Beispiel → Grund 2 → Schlusssatz",
+  "Verbinde die Sätze mit Wörtern wie First, Also, For example, That's why."
+ ],
+ "itemTitle": "Absatz",
+ "help": [
+  "begruenden",
+  "beispiel",
+  "verbinden",
+  "meinung"
+ ],
+ "items": [
+  {
+   "given": "Saturday is my favourite day of the week.",
+   "rows": 6,
+   "checks": [
+    {
+     "t": "Mindestens 4 Sätze",
+     "sentences": 4
+    },
+    {
+     "t": "Ein Grund (because …)",
+     "any": [
+      "because"
+     ]
+    },
+    {
+     "t": "Ein Beispiel (for example …)",
+     "any": [
+      "for example",
+      "like",
+      "such as",
+      "often",
+      "usually"
+     ]
+    },
+    {
+     "t": "Mindestens 40 Wörter",
+     "min": 40
+    }
+   ],
+   "samples": [
+    "Saturday is my favourite day of the week. First, I don't have to get up early because there is no school. For example, last Saturday I slept until ten o'clock! Also, I usually meet my friends in the afternoon and we go to the skate park. That's why I always look forward to Saturdays."
+   ]
+  },
+  {
+   "given": "Pets are great for children.",
+   "rows": 6,
+   "checks": [
+    {
+     "t": "Mindestens 4 Sätze",
+     "sentences": 4
+    },
+    {
+     "t": "Ein Grund",
+     "any": [
+      "because"
+     ]
+    },
+    {
+     "t": "Ein Beispiel",
+     "any": [
+      "for example",
+      "like",
+      "such as"
+     ]
+    },
+    {
+     "t": "Mindestens 40 Wörter",
+     "min": 40
+    }
+   ],
+   "samples": [
+    "Pets are great for children. They teach you to be responsible because you have to feed them and clean their cages every day. For example, my little sister looks after our rabbit on her own. Pets are also good friends when you are sad. So I think every child should have a pet."
+   ]
+  },
+  {
+   "given": "Our town has some great places for young people.",
+   "rows": 6,
+   "checks": [
+    {
+     "t": "Mindestens 4 Sätze",
+     "sentences": 4
+    },
+    {
+     "t": "Mindestens zwei Orte (z. B. park, pool, cinema)",
+     "any": [
+      "park",
+      "pool",
+      "cinema",
+      "library",
+      "skate",
+      "club",
+      "centre",
+      "center",
+      "museum",
+      "zoo"
+     ]
+    },
+    {
+     "t": "Mindestens 40 Wörter",
+     "min": 40
+    }
+   ],
+   "samples": [
+    "Our town has some great places for young people. There is a big swimming pool with a long slide, and in summer it is always full. For example, my friends and I go there every Wednesday. There is also a youth club where you can play table tennis for free. That's why I never get bored here."
+   ]
+  },
+  {
+   "given": "Homework can be really annoying.",
+   "rows": 6,
+   "help": [
+    "meinung",
+    "begruenden",
+    "beispiel",
+    "wortfeld-schlecht"
+   ],
+   "checks": [
+    {
+     "t": "Mindestens 4 Sätze",
+     "sentences": 4
+    },
+    {
+     "t": "Ein Grund",
+     "any": [
+      "because"
+     ]
+    },
+    {
+     "t": "Ein Schlusssatz (That's why / So / In the end …)",
+     "any": [
+      "that's why",
+      "so ",
+      "in the end",
+      "all in all",
+      "i think"
+     ]
+    }
+   ],
+   "samples": [
+    "Homework can be really annoying. After six lessons I am often tired and I want to relax. For example, yesterday I had maths and English homework and it took two hours! Sometimes I also don't understand the tasks. That's why I think teachers should give us less homework."
+   ]
+  }
+ ]
+}

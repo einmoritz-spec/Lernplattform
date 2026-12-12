@@ -1,0 +1,22 @@
+{
+ "sets": {
+  "verbinden": {"title": "Verbindungswörter", "items": ["and", "but", "because", "so", "when", "then", "after that", "finally", "also", "or"]},
+  "begruenden": {"title": "Begründen", "items": ["because …", "That's why …", "The reason is that …", "so …", "I think so because …"]},
+  "meinung": {"title": "Meinung sagen", "items": ["I think …", "In my opinion …", "I really like … because …", "I don't like … because …", "My favourite … is …"]},
+  "reihenfolge": {"title": "Reihenfolge", "items": ["First …", "Then …", "After that …", "Later …", "In the end …", "Finally …"]},
+  "zeit": {"title": "Zeitangaben", "items": ["Last weekend …", "Yesterday …", "On Saturday …", "In the morning …", "In the afternoon …", "In the evening …", "A few minutes later …"]},
+  "beispiel": {"title": "Beispiel geben", "items": ["for example …", "like …", "such as …"]},
+  "gefuehle": {"title": "Gefühle", "items": ["happy", "excited", "nervous", "scared", "surprised", "proud", "disappointed", "bored", "angry", "relieved"]},
+  "wortfeld-gut": {"title": "Statt good / nice", "items": ["great", "fantastic", "amazing", "lovely", "wonderful", "excellent", "exciting", "delicious", "friendly", "funny"]},
+  "wortfeld-schlecht": {"title": "Statt bad", "items": ["terrible", "awful", "boring", "horrible", "disappointing", "annoying", "scary"]},
+  "wortfeld-gross": {"title": "Statt big / small", "items": ["huge", "enormous", "large", "tall", "tiny", "little", "short"]},
+  "wortfeld-sagen": {"title": "Statt said", "items": ["shouted", "whispered", "asked", "answered", "explained", "laughed", "cried"]},
+  "wortfeld-gehen": {"title": "Statt went", "items": ["walked", "ran", "rushed", "hurried", "cycled", "drove", "travelled"]},
+  "wortfeld-sehr": {"title": "Statt very", "items": ["really", "so", "extremely", "incredibly", "quite"]},
+  "beschreiben": {"title": "Beschreiben", "items": ["He/She has got …", "He/She is …", "He/She looks …", "He/She wears …", "He/She is good at …", "He/She likes …"]},
+  "ort": {"title": "Wo?", "items": ["next to …", "in front of …", "behind …", "between … and …", "on the left", "on the right", "in the corner", "above …", "under …"]},
+  "brief": {"title": "Brief & E-Mail", "items": ["Dear …,", "Hi …,", "Thanks for your email.", "How are you?", "I hope you are fine.", "Write back soon!", "Best wishes,", "Love,"]},
+  "einladung": {"title": "Einladen", "items": ["I'd like to invite you to …", "The party is on … at …", "It starts at …", "Please bring …", "Can you come?", "Please let me know by …"]},
+  "geschichte": {"title": "Spannend erzählen", "items": ["Suddenly …", "All of a sudden …", "Luckily …", "Unfortunately …", "At first …", "I couldn't believe it!", "In the end …"]}
+ }
+}

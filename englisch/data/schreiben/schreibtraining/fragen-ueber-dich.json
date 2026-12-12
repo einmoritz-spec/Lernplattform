@@ -1,0 +1,198 @@
+{
+ "title": "Fragen über dich ausführlich beantworten",
+ "intro": "Antworte nicht nur mit „Yes“ oder einem Wort. Sag, was – und dann noch etwas mehr: warum, wann, mit wem oder ein Beispiel.",
+ "tips": [
+  "Formel für gute Antworten: Antwort + Grund + Beispiel/Detail.",
+  "„Do you like sport?“ – schlecht: „Yes.“ – gut: „Yes, I love sport, especially swimming. I go to the pool twice a week with my best friend.“"
+ ],
+ "help": [
+  "begruenden",
+  "beispiel",
+  "verbinden",
+  "wortfeld-gut"
+ ],
+ "items": [
+  {
+   "prompt": "What do you usually do at the weekend?",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Mindestens 2 Sätze",
+     "sentences": 2
+    },
+    {
+     "t": "Ein Detail: mit wem, wann oder wo",
+     "any": [
+      "with",
+      "on saturday",
+      "on sunday",
+      "in the morning",
+      "in the afternoon",
+      "in the evening",
+      "at home",
+      "in the park"
+     ]
+    },
+    {
+     "t": "Mindestens 20 Wörter",
+     "min": 20
+    }
+   ],
+   "samples": [
+    "At the weekend I usually sleep a bit longer. On Saturday afternoon I often meet my friends in the park, and on Sunday I visit my grandma with my family."
+   ]
+  },
+  {
+   "prompt": "What is your favourite school subject? Why?",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Begründung mit because",
+     "any": [
+      "because"
+     ]
+    },
+    {
+     "t": "Mindestens 2 Sätze",
+     "sentences": 2
+    }
+   ],
+   "samples": [
+    "My favourite subject is art because I love drawing and painting. Our art teacher is really friendly and we often do creative projects."
+   ]
+  },
+  {
+   "prompt": "Describe your best friend.",
+   "help": [
+    "beschreiben",
+    "wortfeld-gut"
+   ],
+   "checks": [
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Aussehen oder Charakter (has got / is)",
+     "any": [
+      "has got",
+      "is",
+      "has"
+     ]
+    },
+    {
+     "t": "Mindestens 25 Wörter",
+     "min": 25
+    }
+   ],
+   "samples": [
+    "My best friend is Lena. She is eleven and she has got long brown hair and green eyes. She is very funny and always helps me when I have a problem. We often play volleyball together."
+   ]
+  },
+  {
+   "prompt": "What did you do last weekend?",
+   "help": [
+    "zeit",
+    "reihenfolge",
+    "gefuehle"
+   ],
+   "checks": [
+    {
+     "t": "Vergangenheit (went, played, was …)",
+     "any": [
+      "went",
+      "played",
+      "was",
+      "were",
+      "visited",
+      "watched",
+      "had",
+      "met",
+      "saw",
+      "made"
+     ]
+    },
+    {
+     "t": "Mindestens 3 Sätze",
+     "sentences": 3
+    },
+    {
+     "t": "Ein Reihenfolge-Wort",
+     "any": [
+      "first",
+      "then",
+      "after that",
+      "later",
+      "in the end",
+      "finally"
+     ]
+    }
+   ],
+   "samples": [
+    "Last weekend I visited my cousins in Hamburg. First we went to the harbour, then we had lunch at a little café. In the evening we watched a funny film. It was a great weekend!"
+   ]
+  },
+  {
+   "prompt": "Would you like to have a pet? Why or why not?",
+   "checks": [
+    {
+     "t": "Mit „I would / I wouldn't“",
+     "any": [
+      "i would",
+      "i'd",
+      "i wouldn't"
+     ]
+    },
+    {
+     "t": "Begründung",
+     "any": [
+      "because",
+      "so",
+      "that's why"
+     ]
+    },
+    {
+     "t": "Mindestens 20 Wörter",
+     "min": 20
+    }
+   ],
+   "samples": [
+    "Yes, I would love to have a dog because dogs are loyal and fun. I would take it for a walk every day after school, so I would get more exercise too."
+   ]
+  },
+  {
+   "prompt": "What is your dream job? Explain.",
+   "checks": [
+    {
+     "t": "Mit „I would like to be …“ oder „I want to be …“",
+     "any": [
+      "would like to be",
+      "want to be",
+      "'d like to be",
+      "would like to become",
+      "want to become"
+     ]
+    },
+    {
+     "t": "Begründung",
+     "any": [
+      "because"
+     ]
+    },
+    {
+     "t": "Mindestens 20 Wörter",
+     "min": 20
+    }
+   ],
+   "samples": [
+    "I would like to be a vet because I love animals. I want to help sick dogs and cats and I think it is an important job."
+   ]
+  }
+ ]
+}

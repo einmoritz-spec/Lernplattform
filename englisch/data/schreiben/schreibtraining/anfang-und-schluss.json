@@ -1,0 +1,132 @@
+{
+ "title": "Anfang und Schluss schreiben",
+ "intro": "Ein guter Anfang macht neugierig, ein guter Schluss rundet ab. Schreib nur den Anfang oder nur den Schluss.",
+ "itemTitle": "Teil",
+ "help": [
+  "geschichte",
+  "gefuehle",
+  "zeit"
+ ],
+ "items": [
+  {
+   "prompt": "Schreib einen spannenden ersten Satz (oder zwei) für eine Geschichte mit dem Titel „The Mysterious Box“.",
+   "checks": [
+    {
+     "t": "Mindestens 12 Wörter",
+     "min": 12
+    },
+    {
+     "t": "Wann oder wo? (Zeit/Ort)",
+     "any": [
+      "one",
+      "last",
+      "yesterday",
+      "on",
+      "in the",
+      "at"
+     ]
+    }
+   ],
+   "samples": [
+    "When I came home from school on Friday, there was a small wooden box on my bed – and it was moving!",
+    "Nobody knew where the box came from. It just stood in front of our door one cold winter morning."
+   ]
+  },
+  {
+   "prompt": "Schreib einen Schluss für diese Geschichte: Anna lost her phone on the school trip. She looked everywhere. In the evening …",
+   "checks": [
+    {
+     "t": "Mindestens 2 Sätze",
+     "sentences": 2
+    },
+    {
+     "t": "Ein Gefühl am Ende",
+     "any": [
+      "happy",
+      "relieved",
+      "glad",
+      "excited",
+      "proud",
+      "laughed",
+      "smiled"
+     ]
+    },
+    {
+     "t": "Vergangenheit",
+     "any": [
+      "found",
+      "was",
+      "saw",
+      "gave",
+      "rang",
+      "called"
+     ]
+    }
+   ],
+   "samples": [
+    "In the evening her teacher called. A bus driver had found the phone under a seat! Anna was so relieved that she couldn't stop smiling."
+   ]
+  },
+  {
+   "prompt": "Schreib eine Einleitung für einen Text über dein Hobby. Sag, was dein Hobby ist und seit wann du es machst.",
+   "checks": [
+    {
+     "t": "Hobby genannt",
+     "any": [
+      "my hobby",
+      "my favourite hobby",
+      "i love",
+      "i like",
+      "i enjoy"
+     ]
+    },
+    {
+     "t": "Seit wann? (since / for … years)",
+     "any": [
+      "since",
+      "for",
+      "years",
+      "when i was"
+     ]
+    },
+    {
+     "t": "Mindestens 2 Sätze",
+     "sentences": 2
+    }
+   ],
+   "samples": [
+    "My favourite hobby is horse riding. I have been riding since I was seven, and I go to the stables every Tuesday."
+   ]
+  },
+  {
+   "prompt": "Schreib einen Schluss für eine E-Mail an eine Freundin, die du bald besuchst.",
+   "help": [
+    "brief"
+   ],
+   "checks": [
+    {
+     "t": "Vorfreude oder Bitte (can't wait / write back …)",
+     "any": [
+      "can't wait",
+      "looking forward",
+      "write back",
+      "see you",
+      "soon"
+     ]
+    },
+    {
+     "t": "Grußformel (Love, / Best wishes,)",
+     "any": [
+      "love",
+      "best wishes",
+      "see you",
+      "bye"
+     ]
+    }
+   ],
+   "samples": [
+    "I can't wait to see you next week! Write back soon and tell me what we can do together.\nLove,\nMia"
+   ]
+  }
+ ]
+}

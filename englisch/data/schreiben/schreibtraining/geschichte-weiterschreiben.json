@@ -1,0 +1,138 @@
+{
+ "title": "Eine Geschichte weiterschreiben",
+ "intro": "Lies den Anfang und schreib weiter. Was passiert? Wie fühlen sich die Personen? Wie endet es?",
+ "itemTitle": "Geschichte",
+ "tips": [
+  "Erzähle in der Vergangenheit (went, saw, was …).",
+  "Nutze Wörter wie Suddenly, Then, Luckily, In the end.",
+  "Ein Gefühl und ein kurzer Satz in wörtlicher Rede machen die Geschichte lebendig."
+ ],
+ "help": [
+  "geschichte",
+  "gefuehle",
+  "reihenfolge",
+  "wortfeld-sagen"
+ ],
+ "items": [
+  {
+   "given": "It was the last day before the summer holidays. When Leon opened his locker, he found a letter. It said: \"Meet me at the old tree at 4 o'clock. Come alone!\"",
+   "rows": 8,
+   "checks": [
+    {
+     "t": "Mindestens 60 Wörter",
+     "min": 60
+    },
+    {
+     "t": "Vergangenheit",
+     "any": [
+      "went",
+      "was",
+      "saw",
+      "walked",
+      "found",
+      "looked"
+     ]
+    },
+    {
+     "t": "Ein Spannungswort (Suddenly, Luckily …)",
+     "any": [
+      "suddenly",
+      "all of a sudden",
+      "luckily",
+      "unfortunately",
+      "at first"
+     ]
+    },
+    {
+     "t": "Ein Gefühl",
+     "any": [
+      "nervous",
+      "scared",
+      "excited",
+      "surprised",
+      "happy",
+      "relieved",
+      "curious"
+     ]
+    }
+   ],
+   "samples": [
+    "Leon was nervous, but also curious. At four o'clock he walked to the old tree. At first nobody was there. Suddenly someone jumped out from behind the tree. It was his best friend Max! \"Surprise!\" Max shouted. He gave Leon a map. \"Let's find the treasure in the forest this summer!\" Leon laughed. It was the start of a great holiday."
+   ]
+  },
+  {
+   "given": "Emma was alone at home. Her parents were at the cinema. At ten o'clock the lights went out and she heard a strange noise in the kitchen …",
+   "rows": 8,
+   "checks": [
+    {
+     "t": "Mindestens 60 Wörter",
+     "min": 60
+    },
+    {
+     "t": "Vergangenheit",
+     "any": [
+      "went",
+      "was",
+      "saw",
+      "walked",
+      "found",
+      "looked",
+      "heard"
+     ]
+    },
+    {
+     "t": "Wörtliche Rede in Anführungszeichen",
+     "any": [
+      "\""
+     ]
+    },
+    {
+     "t": "Ein Ende (In the end / Finally …)",
+     "any": [
+      "in the end",
+      "finally",
+      "at last"
+     ]
+    }
+   ],
+   "samples": [
+    "Emma was scared. She took her phone and switched on the torch. Slowly she walked into the kitchen. Something was moving under the table! \"Who's there?\" she whispered. Then she saw two green eyes. It was the neighbour's cat. It came in through the open window and knocked over a cup. Emma laughed. In the end she gave the cat some milk and waited for her parents."
+   ]
+  },
+  {
+   "given": "On our class trip to London, I suddenly realised that my group was gone. I was alone in the middle of a big crowd at Piccadilly Circus.",
+   "rows": 8,
+   "checks": [
+    {
+     "t": "Mindestens 60 Wörter",
+     "min": 60
+    },
+    {
+     "t": "Ich-Erzählung in der Vergangenheit",
+     "any": [
+      "i was",
+      "i went",
+      "i saw",
+      "i asked",
+      "i looked",
+      "i felt"
+     ]
+    },
+    {
+     "t": "Ein Reihenfolge-Wort",
+     "any": [
+      "first",
+      "then",
+      "after that",
+      "later",
+      "in the end",
+      "finally"
+     ]
+    }
+   ],
+   "samples": [
+    "At first I felt really scared. Then I remembered our teacher's words: \"If you get lost, go to the nearest shop and ask for help.\" I went into a bookshop and asked the shop assistant. She was very friendly and called my teacher. Twenty minutes later my class came to the shop. I was so relieved! In the end we all had ice cream together."
+   ]
+  }
+ ]
+}

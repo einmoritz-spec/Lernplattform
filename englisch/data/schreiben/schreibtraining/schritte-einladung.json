@@ -1,0 +1,144 @@
+{
+ "title": "Einladung zur Geburtstagsparty",
+ "words": "ca. 50–70 Wörter",
+ "grammar": "Simple Present, will/going to",
+ "task": "Du feierst deinen Geburtstag und lädst deinen Freund Sam aus England ein, der gerade bei euch zu Besuch ist. Schreib eine Einladung mit allen wichtigen Infos.",
+ "ideas": [
+  "Was für eine Party? (Pizza, Kino, Übernachtung …)",
+  "Wann? Datum und Uhrzeit (Beginn und Ende)",
+  "Wo? Adresse oder Treffpunkt",
+  "Was gibt es zu tun und zu essen?",
+  "Was soll Sam mitbringen? Bis wann soll er antworten?"
+ ],
+ "parts": [
+  {
+   "name": "Anrede & Anlass",
+   "hint": "Wer wird eingeladen, wozu?",
+   "phrases": [
+    "Dear Sam,",
+    "Hi Sam,",
+    "I'm going to be twelve on …",
+    "I'd like to invite you to my birthday party."
+   ]
+  },
+  {
+   "name": "Wann & wo",
+   "hint": "Datum, Uhrzeit, Ort",
+   "phrases": [
+    "The party is on Saturday, … at …",
+    "It starts at … and ends at …",
+    "We are going to meet at …",
+    "My address is …"
+   ]
+  },
+  {
+   "name": "Programm",
+   "hint": "Was macht ihr?",
+   "phrases": [
+    "First we are going to …",
+    "Then we will …",
+    "There will be pizza and …",
+    "It's going to be fun!"
+   ]
+  },
+  {
+   "name": "Bitte & Schluss",
+   "hint": "Mitbringen, Antwort, Gruß",
+   "phrases": [
+    "Please bring …",
+    "Can you come?",
+    "Please let me know by …",
+    "I hope you can come!",
+    "See you soon,"
+   ]
+  }
+ ],
+ "help": [
+  "einladung",
+  "verbinden",
+  "wortfeld-gut"
+ ],
+ "checks": [
+  {
+   "t": "Anrede",
+   "any": [
+    "dear",
+    "hi",
+    "hello"
+   ]
+  },
+  {
+   "t": "Einladung (invite …)",
+   "any": [
+    "invite",
+    "invitation"
+   ]
+  },
+  {
+   "t": "Datum oder Tag",
+   "any": [
+    "monday",
+    "tuesday",
+    "wednesday",
+    "thursday",
+    "friday",
+    "saturday",
+    "sunday",
+    "january",
+    "february",
+    "march",
+    "april",
+    "may",
+    "june",
+    "july",
+    "august",
+    "september",
+    "october",
+    "november",
+    "december"
+   ]
+  },
+  {
+   "t": "Uhrzeit (at … o'clock / pm)",
+   "any": [
+    "o'clock",
+    "pm",
+    "p.m.",
+    "at 1",
+    "at 2",
+    "at 3",
+    "at 4",
+    "at 5",
+    "at 6",
+    "half past"
+   ]
+  },
+  {
+   "t": "Ort / Adresse",
+   "any": [
+    "address",
+    "at my house",
+    "street",
+    "meet at",
+    "at home",
+    "in the"
+   ]
+  },
+  {
+   "t": "Bitte um Antwort",
+   "any": [
+    "let me know",
+    "can you come",
+    "tell me",
+    "answer",
+    "reply"
+   ]
+  },
+  {
+   "t": "Mindestens 50 Wörter",
+   "min": 50
+  }
+ ],
+ "model": "Dear Sam,\nI'm going to be twelve on 14th March, and I'd like to invite you to my birthday party!\nThe party is on Saturday, 15th March. It starts at 3 o'clock and ends at 7 o'clock. My address is Lindenstraße 12.\nFirst we are going to play games in the garden. Then we will go to the cinema together. After that there will be pizza and a big chocolate cake.\nPlease bring your swimming things because we may go to the pool too. Can you come? Please let me know by Wednesday.\nI hope you can come!\nSee you soon,\nPaul",
+ "kind": "steps"
+}

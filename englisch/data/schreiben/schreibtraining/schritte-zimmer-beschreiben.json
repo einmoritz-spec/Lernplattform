@@ -1,0 +1,96 @@
+{
+ "title": "Mein Zimmer beschreiben",
+ "words": "ca. 60–80 Wörter",
+ "grammar": "there is / there are, Präpositionen",
+ "task": "Beschreib dein Zimmer (oder dein Traumzimmer) so genau, dass man es sich vorstellen kann. Was steht wo? Was magst du besonders?",
+ "ideas": [
+  "Wie groß ist das Zimmer, welche Farbe haben die Wände?",
+  "Welche Möbel gibt es? Wo stehen sie?",
+  "Was hängt an den Wänden?",
+  "Was ist dein Lieblingsplatz im Zimmer?",
+  "Was würdest du gern ändern?"
+ ],
+ "parts": [
+  {
+   "name": "Einleitung",
+   "hint": "Groß/klein, Farbe, Gefühl",
+   "phrases": [
+    "My room is quite small/big.",
+    "The walls are …",
+    "I really like my room because …"
+   ]
+  },
+  {
+   "name": "Möbel & Dinge",
+   "hint": "Was steht wo?",
+   "phrases": [
+    "There is a … next to …",
+    "There are … on the …",
+    "In the corner there is …",
+    "Under my bed …",
+    "Above my desk …"
+   ]
+  },
+  {
+   "name": "Lieblingsplatz",
+   "hint": "Wo bist du am liebsten?",
+   "phrases": [
+    "My favourite place is …",
+    "I love sitting …",
+    "That's where I …"
+   ]
+  },
+  {
+   "name": "Schluss",
+   "hint": "Was du ändern würdest / Gesamteindruck",
+   "phrases": [
+    "I would like to have …",
+    "In my dream room there would be …",
+    "All in all, …"
+   ]
+  }
+ ],
+ "help": [
+  "ort",
+  "wortfeld-gross",
+  "wortfeld-gut"
+ ],
+ "checks": [
+  {
+   "t": "there is / there are",
+   "any": [
+    "there is",
+    "there are",
+    "there's"
+   ]
+  },
+  {
+   "t": "Mindestens zwei Ortsangaben (next to, under …)",
+   "any": [
+    "next to",
+    "in front of",
+    "behind",
+    "between",
+    "under",
+    "above",
+    "in the corner",
+    "on the left",
+    "on the right"
+   ]
+  },
+  {
+   "t": "Lieblingsplatz",
+   "any": [
+    "favourite",
+    "i love",
+    "i like"
+   ]
+  },
+  {
+   "t": "Mindestens 60 Wörter",
+   "min": 60
+  }
+ ],
+ "model": "My room is quite small, but I really like it. The walls are light blue and there is a big window opposite the door.\nNext to the window there is my desk. Above my desk there are photos of my friends. My bed is in the corner on the left, and under my bed there is a box with my old comics.\nMy favourite place is a soft green beanbag next to the bookshelf. That's where I read and listen to music.\nI would like to have a bigger wardrobe, because my clothes are everywhere!",
+ "kind": "steps"
+}

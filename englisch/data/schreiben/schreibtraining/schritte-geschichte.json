@@ -1,0 +1,117 @@
+{
+ "title": "Eine Geschichte nach Stichpunkten",
+ "words": "ca. 90–120 Wörter",
+ "grammar": "Simple Past, Past Progressive",
+ "task": "Schreib eine Geschichte mit dem Titel „The Wrong Bag“. Nutze diese Stichpunkte: train station – two identical bags – wrong bag at home – strange things inside – find the owner – happy ending.",
+ "ideas": [
+  "Wer ist die Hauptfigur? Wohin fährt sie?",
+  "Wie kommt es zur Verwechslung?",
+  "Was ist in der fremden Tasche? (lustig, spannend, geheimnisvoll?)",
+  "Wie findet sie den Besitzer?",
+  "Wie endet die Geschichte? Wie fühlen sich alle?"
+ ],
+ "parts": [
+  {
+   "name": "Anfang",
+   "hint": "Wer, wo, wann – neugierig machen",
+   "phrases": [
+    "Last Friday … was waiting for the train.",
+    "It was a cold, rainy morning.",
+    "Next to her there was a man with exactly the same bag."
+   ]
+  },
+  {
+   "name": "Problem",
+   "hint": "Verwechslung, Entdeckung",
+   "phrases": [
+    "When she got home, she opened her bag and …",
+    "Suddenly she realised …",
+    "Inside there was …",
+    "She couldn't believe her eyes."
+   ]
+  },
+  {
+   "name": "Lösung",
+   "hint": "Was tut sie?",
+   "phrases": [
+    "She decided to …",
+    "Luckily there was a name tag …",
+    "She called …",
+    "An hour later …"
+   ]
+  },
+  {
+   "name": "Ende",
+   "hint": "Happy End, Gefühl, wörtliche Rede",
+   "phrases": [
+    "\"Thank you so much!\" he said.",
+    "In the end …",
+    "She was so relieved.",
+    "From that day on …"
+   ]
+  }
+ ],
+ "help": [
+  "geschichte",
+  "gefuehle",
+  "wortfeld-sagen",
+  "reihenfolge"
+ ],
+ "checks": [
+  {
+   "t": "Vergangenheit",
+   "any": [
+    "was",
+    "were",
+    "went",
+    "saw",
+    "opened",
+    "found",
+    "took"
+   ]
+  },
+  {
+   "t": "Past Progressive (was waiting …)",
+   "any": [
+    "was waiting",
+    "was sitting",
+    "was standing",
+    "were waiting",
+    "was walking",
+    "was reading",
+    "was raining"
+   ]
+  },
+  {
+   "t": "Spannungswort (Suddenly, Luckily …)",
+   "any": [
+    "suddenly",
+    "luckily",
+    "unfortunately",
+    "all of a sudden",
+    "at first"
+   ]
+  },
+  {
+   "t": "Wörtliche Rede in Anführungszeichen",
+   "any": [
+    "\""
+   ]
+  },
+  {
+   "t": "Ein Ende (In the end / Finally …)",
+   "any": [
+    "in the end",
+    "finally",
+    "at last",
+    "from that day"
+   ]
+  },
+  {
+   "t": "Mindestens 90 Wörter",
+   "min": 90
+  }
+ ],
+ "model": "Last Friday Mia was waiting for the train to her grandma's. It was a cold, rainy morning. Next to her a man with exactly the same red bag was reading a newspaper.\nWhen the train came, everybody rushed to the doors. In the evening Mia opened her bag – and screamed. Inside there was a magic hat, a wand and a white rabbit made of fabric!\nLuckily there was a card in the bag: \"The Great Marvello – Magic Shows\". Mia called the number. An hour later the man was at her door with her bag.\n\"Thank you so much!\" he said. \"I have a show tonight!\" In the end Mia and her grandma got free tickets – and it was the best show ever.",
+ "kind": "steps"
+}

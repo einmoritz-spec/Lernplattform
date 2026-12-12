@@ -1,0 +1,151 @@
+{
+ "title": "Fragen beantworten und begründen",
+ "intro": "Hier reicht ein Satz nicht: Beantworte die Frage und sag auch, warum. Nutze because, so oder that's why.",
+ "tips": [
+  "Erst die Antwort, dann die Begründung: „I think Tom is brave because he …“",
+  "Beleg deine Antwort mit etwas aus dem Text.",
+  "Zwei Sätze sind gut, drei noch besser."
+ ],
+ "textTitle": "The Lost Dog",
+ "text": "It was a rainy Sunday afternoon. Tom was on his way home from football practice when he heard a strange noise behind a big bin. He looked behind it and saw a small, wet dog. The dog was shaking and it had no collar.\n\nTom took off his jacket and wrapped the dog in it. Then he carried it home. His dad wasn't very happy at first. \"We can't keep a dog,\" he said. \"Our flat is too small.\" But he gave the dog some water and a bit of chicken.\n\nThe next morning Tom made posters with a photo of the dog and put them up in the street. Two days later the phone rang. It was an old lady. She was crying with happiness. \"That's my Bella!\" she said. To say thank you, she gave Tom a big box of chocolates – and she asked him to walk Bella every Saturday.",
+ "help": [
+  "begruenden",
+  "meinung",
+  "gefuehle"
+ ],
+ "items": [
+  {
+   "prompt": "Why was the dog shaking?",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Begründung (because / so)",
+     "any": [
+      "because",
+      "so",
+      "that's why"
+     ]
+    }
+   ],
+   "samples": [
+    "The dog was shaking because it was wet and cold. It was raining and the dog had no home."
+   ]
+  },
+  {
+   "prompt": "Do you think Tom is a kind boy? Why?",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Meinung: I think …",
+     "any": [
+      "i think",
+      "in my opinion",
+      "i believe"
+     ]
+    },
+    {
+     "t": "Begründung mit because",
+     "any": [
+      "because"
+     ]
+    },
+    {
+     "t": "Mindestens 15 Wörter",
+     "min": 15
+    }
+   ],
+   "samples": [
+    "I think Tom is a very kind boy because he helped the dog. He wrapped it in his own jacket and carried it home in the rain.",
+    "Yes, I think he is kind. He didn't just walk past the dog, he took it home and made posters to find the owner."
+   ]
+  },
+  {
+   "prompt": "Why didn't Tom's dad want to keep the dog?",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Begründung",
+     "any": [
+      "because",
+      "so",
+      "that's why"
+     ]
+    }
+   ],
+   "samples": [
+    "Tom's dad didn't want to keep the dog because their flat was too small."
+   ]
+  },
+  {
+   "prompt": "How did the old lady feel when she heard about Bella? How do you know?",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Ein Gefühl genannt",
+     "any": [
+      "happy",
+      "glad",
+      "relieved",
+      "excited",
+      "thankful",
+      "grateful"
+     ]
+    },
+    {
+     "t": "Beleg aus dem Text (cried / said …)",
+     "any": [
+      "crying",
+      "cried",
+      "said",
+      "chocolates"
+     ]
+    }
+   ],
+   "samples": [
+    "She felt very happy and relieved. I know this because she was crying with happiness and she gave Tom a box of chocolates."
+   ]
+  },
+  {
+   "prompt": "What would you do if you found a lost dog? Explain.",
+   "checks": [
+    {
+     "t": "Ganzer Satz mit Großbuchstabe und Punkt",
+     "full": true
+    },
+    {
+     "t": "Mit „I would …“",
+     "any": [
+      "i would",
+      "i'd"
+     ]
+    },
+    {
+     "t": "Begründung",
+     "any": [
+      "because",
+      "so"
+     ]
+    },
+    {
+     "t": "Mindestens 20 Wörter",
+     "min": 20
+    }
+   ],
+   "samples": [
+    "I would take the dog home and give it some water. Then I would ask my neighbours and put a photo online, because the owner is probably looking for it."
+   ]
+  }
+ ]
+}

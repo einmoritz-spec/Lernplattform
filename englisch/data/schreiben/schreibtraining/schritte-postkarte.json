@@ -1,0 +1,111 @@
+{
+ "title": "Postkarte aus dem Urlaub",
+ "words": "ca. 40–60 Wörter",
+ "grammar": "Simple Present, Simple Past, Present Progressive",
+ "task": "Du bist im Urlaub. Schreib eine Postkarte an deine englische Freundin Amy: Wo bist du, wie ist es dort, was hast du schon gemacht und was machst du noch?",
+ "ideas": [
+  "Wo bist du und mit wem?",
+  "Wie ist das Wetter, das Hotel, das Essen?",
+  "Was hast du schon gemacht? (gestern …)",
+  "Was machst du gerade / noch?",
+  "Wann kommst du zurück?"
+ ],
+ "parts": [
+  {
+   "name": "Anrede & Ort",
+   "hint": "Wo, mit wem, wie lange",
+   "phrases": [
+    "Hi Amy,",
+    "Greetings from …!",
+    "I'm on holiday in … with …",
+    "We are staying in a …"
+   ]
+  },
+  {
+   "name": "Wie ist es?",
+   "hint": "Wetter, Unterkunft, Essen",
+   "phrases": [
+    "The weather is …",
+    "The hotel is …",
+    "The food is …"
+   ]
+  },
+  {
+   "name": "Erlebt & geplant",
+   "hint": "gestern / heute / morgen",
+   "phrases": [
+    "Yesterday we …",
+    "Right now I'm …",
+    "Tomorrow we are going to …"
+   ]
+  },
+  {
+   "name": "Gruß",
+   "hint": "kurz und herzlich",
+   "phrases": [
+    "See you soon!",
+    "Wish you were here!",
+    "Love,"
+   ]
+  }
+ ],
+ "help": [
+  "wortfeld-gut",
+  "zeit",
+  "gefuehle"
+ ],
+ "checks": [
+  {
+   "t": "Anrede",
+   "any": [
+    "hi",
+    "hello",
+    "dear"
+   ]
+  },
+  {
+   "t": "Wo bist du?",
+   "any": [
+    "in",
+    "at",
+    "greetings from"
+   ]
+  },
+  {
+   "t": "Wetter",
+   "any": [
+    "weather",
+    "sunny",
+    "hot",
+    "warm",
+    "rain",
+    "cold"
+   ]
+  },
+  {
+   "t": "Vergangenheit (Yesterday we …)",
+   "any": [
+    "yesterday",
+    "went",
+    "was",
+    "visited",
+    "saw"
+   ]
+  },
+  {
+   "t": "Grußformel",
+   "any": [
+    "love",
+    "see you",
+    "best wishes",
+    "bye"
+   ]
+  },
+  {
+   "t": "Mindestens 40 Wörter",
+   "min": 40
+  }
+ ],
+ "model": "Hi Amy,\nGreetings from Italy! I'm on holiday at Lake Garda with my family. We are staying in a small hotel near the lake.\nThe weather is fantastic – sunny and hot every day. Yesterday we rented a boat and went to a little island. Right now I'm sitting by the pool and eating a huge ice cream.\nTomorrow we are going to climb a mountain.\nWish you were here!\nLove,\nLea",
+ "kind": "steps"
+}
