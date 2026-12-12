@@ -322,7 +322,7 @@ function smiley(cx, cy, r, art, farbe = FARBE.linie) {
 /* ---------- Baustein-Register ---------- */
 const B = {};
 const KAT = [
-  ["text", "Text und Gestaltung"], ["schreiben", "Schreiben"], ["mathe", "Mathematik"], ["deutsch", "Deutsch"],
+  ["text", "Text und Gestaltung"], ["schreiben", "Schreiben"], ["mathe", "Mathematik"], ["deutsch", "Deutsch"], ["sache", "Sachunterricht"],
   ["quiz", "Rätsel und Quiz"], ["portal", "Aus dem Portal"],
 ];
 function baustein(typ, def) { B[typ] = { typ, ...def }; }

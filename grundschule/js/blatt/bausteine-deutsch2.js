@@ -1,0 +1,172 @@
+/* Arbeitsblatt – weitere Deutsch-Bausteine: Lesetext mit Fragen, Schreibplan */
+(() => {
+"use strict";
+const { satz, txt, txtBreite, S, FARBE, PT, r2, zufall: z, mischen, wahl, baustein, lineatur, LINEATUR } = AB;
+const L = FARBE.loes;
+const g = (y, inner, x = 0) => `<g transform="translate(${r2(x)} ${r2(y)})">${inner}</g>`;
+const linArt = (d, c) => d.lin && LINEATUR[d.lin] ? d.lin : c.lin;
+const haken = (x, y) => `<path d="M${r2(x + .7)} ${r2(y + 2)}l1.1 1.2 2-2.6" fill="none" stroke="${L}" stroke-width=".5"/>`;
+const kasten = (x, y) => S.rect(x, y, 4, 4, { d: .3, rx: .5 });
+const sterne = (x, y, n) => { let s = ""; for (let i = 0; i < 3; i++) s += AB.stern(x + i * 3.4, y, 1.45, i < n ? "#e0a400" : "none", i < n ? "#c38b00" : "#c4ccd4"); return s; };
+
+/* =====================================================================
+   Lesetext mit Fragen (Niveaus nach IGLU: finden – verknüpfen – bewerten)
+   ===================================================================== */
+const textListe = () => {
+  const gr = {};
+  for (const t of AB.LESETEXTE || []) (gr[`Klasse ${t.klasse}`] ||= []).push([t.id, `${t.titel} (${t.art})`]);
+  return [...Object.entries(gr), ["Eigener Text", [["eigen", "Eigenen Text schreiben"]]]];
+};
+/* eigene Fragen: je Zeile „★★ Frage = Antwort“ */
+const eigeneFragen = s => String(s || "").split("\n").map(l => l.trim()).filter(Boolean).map(l => { const m = /^(★*)\s*(.*)$/.exec(l), [f, ...a] = m[2].split("="); return { n: Math.min(3, Math.max(1, m[1].length || 1)), typ: "offen", f: f.trim(), a: a.join("=").trim() }; });
+baustein("lesetext", {
+  name: "Lesetext mit Fragen", kat: "deutsch", such: "lesen leseverständnis text fragen sachtext geschichte iglu niveau",
+  ic: "M4 5h7a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-7a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h7z",
+  neu: () => ({ anw: "Lies den Text genau. Beantworte dann die Fragen.", text: "igel", niveaus: ["1", "2", "3"], nummern: true, zeigeNiveau: true, zeilen: 2, titel: "Mein Text", eigenText: "", eigenFragen: "★ Wer …? = \n★★ Warum …? = \n★★★ Was meinst du …? =" }),
+  anw: "Lies den Text genau. Beantworte dann die Fragen.",
+  f: [{ t: "katwahl", k: "text", l: "Text", o: textListe() },
+    { t: "text", k: "titel", l: "Überschrift", wenn: d => d.text === "eigen" },
+    { t: "lang", k: "eigenText", l: "Text (Leerzeile = neuer Absatz)", zeilen: 8, wenn: d => d.text === "eigen" },
+    { t: "lang", k: "eigenFragen", l: "Fragen (★ bis ★★★ = Niveau, „= Antwort“)", zeilen: 5, wenn: d => d.text === "eigen" },
+    { t: "eigen", k: "niveaus", l: "Fragen", html: d => `<div class="ab-seg mehr" data-mehrliste="niveaus">${[["1", "★ finden"], ["2", "★★ verknüpfen"], ["3", "★★★ bewerten"]].map(([v, n]) => `<button data-v="${v}" class="${(d.niveaus || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
+    { t: "zahl", k: "zeilen", l: "Zeilen je Antwort", min: 1, max: 6 },
+    { t: "an", k: "nummern", l: "Zeilennummern am Text" }, { t: "an", k: "zeigeNiveau", l: "Niveau an den Fragen zeigen" }, { t: "lin", k: "lin", l: "Lineatur für Antworten" }],
+  render(d, c) {
+    const t = d.text === "eigen" ? { titel: d.titel, art: "", text: d.eigenText || "", fragen: eigeneFragen(d.eigenFragen) } : (AB.LESETEXTE || []).find(x => x.id === d.text) || AB.LESETEXTE?.[0];
+    if (!t) return { h: 8, svg: "" };
+    const o = { fam: c.fam, size: c.size }, nrW = d.nummern !== false ? 7 : 0, art = linArt(d, c);
+    let y = 0, svg = ""; const br = [];
+    // Überschrift
+    if (t.titel) { const s = satz([{ t: t.titel, b: true }], { w: c.w, size: c.size * 1.2, fam: c.fam, lh: 1.25 }); svg += s.svg; y += s.h; }
+    if (t.art || t.quelle) { svg += txt(0, y + 3, [t.art, t.quelle].filter(Boolean).join(" · "), { fam: "Andika", size: 7.5, farbe: FARBE.grau }); y += 5; }
+    y += 1.5;
+    // Text mit Zeilennummern (alle 5 Zeilen) zum Belegen
+    let zeile = 0;
+    for (const abs of String(t.text || "").trim().split(/\n\s*\n/)) {
+      const s = satz(abs.replace(/\s*\n\s*/g, " "), { w: c.w - nrW, size: c.size, fam: c.fam, lh: 1.55, x0: nrW, y0: y });
+      svg += s.svg;
+      for (const zl of s.zeilen) { zeile++; if (nrW && zeile % 5 === 0) svg += txt(0, zl.grund, String(zeile), { fam: "Andika", size: 7, farbe: FARBE.grau }); }
+      y += s.h + 2.5; br.push(y - 1);
+    }
+    y += 2;
+    svg += S.linie(0, y, c.w, y, { d: .3, farbe: "#c4ccd4" }); y += 4;
+    // Fragen
+    const ns = new Set(d.niveaus && d.niveaus.length ? d.niveaus.map(Number) : [1, 2, 3]);
+    const fr = t.fragen.filter(f => ns.has(f.n)).sort((a, b) => a.n - b.n);
+    const sw = d.zeigeNiveau !== false ? 12 : 0;
+    fr.forEach((f, i) => {
+      const nr = `${i + 1}.`, nw = 5.5;
+      if (sw) svg += sterne(c.w - sw + 1.5, y + 2.4, f.n);
+      svg += txt(0, y + c.size * PT * .95, nr, { ...o, b: true });
+      if (f.typ === "rf") {
+        const ro = { ...o, size: c.size * .8 }, bw = [txtBreite("richtig", ro) + 9, txtBreite("falsch", ro) + 7], bx = c.w - sw - bw[0] - bw[1] - 2;
+        const s = satz(f.f, { w: bx - nw - 3, size: c.size, fam: c.fam, x0: nw, y0: y }); svg += s.svg;
+        [["richtig", true], ["falsch", false]].forEach(([n, v], k) => { const xx = bx + (k ? bw[0] : 0); svg += kasten(xx, y + .8) + txt(xx + 5.4, y + 4.2, n, ro); if (c.loes && v === f.a) svg += haken(xx, y + .8); });
+        y += Math.max(s.h, 6) + 3;
+      } else if (f.typ === "mc") {
+        const s = satz(f.f, { w: c.w - nw - sw, size: c.size, fam: c.fam, x0: nw, y0: y }); svg += s.svg; y += s.h + 1;
+        f.o.forEach((opt, k) => { svg += kasten(nw, y + .6); if (c.loes && k === f.a) svg += haken(nw, y + .6); const so = satz(opt, { w: c.w - nw - 7 - sw, size: c.size * .95, fam: c.fam, x0: nw + 6, y0: y }); svg += so.svg; y += Math.max(so.h, 5.5) + .6; });
+        y += 2.5;
+      } else {
+        const s = satz(f.f, { w: c.w - nw - sw, size: c.size, fam: c.fam, x0: nw, y0: y }); svg += s.svg; y += s.h;
+        const Lz = lineatur(art, c.w - nw, Math.max(1, (d.zeilen || 2) + (f.n === 3 ? 1 : 0)));
+        svg += g(y, Lz.svg + (c.loes && f.a ? AB.loesAufLinien(f.a, Lz, art, { ...c, w: c.w - nw }) : ""), nw); y += Lz.h + 3;
+      }
+      br.push(y - 1);
+    });
+    return { h: Math.max(0, y - 3), svg, br };
+  },
+});
+
+/* =====================================================================
+   Schreibplan – Elfchen, Akrostichon, W-Fragen, Brief, Textlupe
+   ===================================================================== */
+const SP_ANW = { elfchen: "Schreibe ein Elfchen.", akrostichon: "Schreibe zu jedem Buchstaben ein Wort oder einen Satz.", wfragen: "Plane deine Geschichte. Schreibe Stichwörter auf.", brief: "Schreibe einen Brief.", textlupe: "Überprüfe deinen Text mit der Textlupe." };
+const ELFCHEN = [[1, "ein Wort: eine Farbe oder Eigenschaft"], [2, "zwei Wörter: Wer oder was ist so?"], [3, "drei Wörter: Wo oder wie ist es?"], [4, "vier Wörter: Was denkst oder fühlst du? (Ich …)"], [1, "ein Wort: ein Schlusswort"]];
+const WFRAGEN = [["Wer?", "Wer kommt in der Geschichte vor?"], ["Wo?", "Wo spielt die Geschichte?"], ["Wann?", "Wann passiert es?"], ["Was passiert?", "Was ist das Problem oder das Abenteuer?"], ["Wie endet es?", "Wie geht die Geschichte aus?"]];
+const LUPE = [["ueberschrift", "Mein Text hat eine passende Überschrift."], ["anfaenge", "Ich habe verschiedene Satzanfänge benutzt."], ["reihenfolge", "Die Reihenfolge stimmt: Anfang, Mitte, Schluss."], ["woerter", "Ich habe treffende Wörter benutzt (Verben, Adjektive)."], ["zeichen", "Am Satzende steht ein Satzzeichen."], ["gross", "Nomen und Satzanfänge schreibe ich groß."], ["gelesen", "Ich habe meinen Text noch einmal laut gelesen."]];
+baustein("schreibplan", {
+  name: "Schreibplan", kat: "deutsch", such: "schreiben elfchen akrostichon w-fragen brief textlupe überarbeiten planen geschichte",
+  ic: "M4 20h4L19 9l-4-4L4 16zM13 7l4 4",
+  neu: () => ({ anw: SP_ANW.elfchen, art: "elfchen", thema: "", wort: "HERBST", zeilen: 8, hilfen: true, lupe: LUPE.map(l => l[0]), wortspeicher: "" }),
+  anw: SP_ANW.elfchen,
+  f: [{ t: "wahl", k: "art", l: "Art", o: [["elfchen", "Elfchen"], ["akrostichon", "Akrostichon"], ["wfragen", "W-Fragen-Plan"], ["brief", "Brief"], ["textlupe", "Textlupe"]], gen: true },
+    { t: "text", k: "thema", l: "Thema (frei lassen = selbst wählen)", wenn: d => d.art === "elfchen" || d.art === "wfragen" },
+    { t: "text", k: "wort", l: "Wort", wenn: d => d.art === "akrostichon" },
+    { t: "an", k: "hilfen", l: "Hilfen anzeigen", wenn: d => d.art === "elfchen" || d.art === "wfragen" },
+    { t: "text", k: "wortspeicher", l: "Wortspeicher (Wörter mit Komma)", wenn: d => d.art === "wfragen" || d.art === "brief" || d.art === "elfchen" },
+    { t: "eigen", k: "lupe", l: "Prüfpunkte", wenn: d => d.art === "textlupe", html: d => `<div class="ab-seg mehr raster" style="--sp:1" data-mehrliste="lupe">${LUPE.map(([v, n]) => `<button data-v="${v}" class="${(d.lupe || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
+    { t: "zahl", k: "zeilen", l: "Schreibzeilen", min: 2, max: 30, wenn: d => d.art === "brief" },
+    { t: "lin", k: "lin", l: "Lineatur" }],
+  gen(d) { if (!d.anw || Object.values(SP_ANW).includes(d.anw)) d.anw = SP_ANW[d.art] || SP_ANW.elfchen; },
+  render(d, c) {
+    const o = { fam: c.fam, size: c.size }, art = linArt(d, c), klein = { fam: "Andika", size: c.size * .62, farbe: FARBE.grau };
+    let y = 0, svg = ""; const br = [];
+    const thema = (lab, wert) => { svg += txt(0, y + 5, lab, { ...o, b: true }); const x0 = txtBreite(lab, { ...o, b: true }) + 3; if (wert) svg += txt(x0, y + 5, wert, o); else svg += S.linie(x0, y + 5.6, Math.min(c.w, x0 + 80), y + 5.6, { d: .3, farbe: "#6f7b87" }); y += 10; };
+    const speicher = () => {
+      const w = String(d.wortspeicher || "").split(",").map(s => s.trim()).filter(Boolean); if (!w.length) return;
+      const s = satz([{ t: "Wortspeicher: ", b: true }, { t: w.join(" · ") }], { w: c.w - 6, size: c.size * .9, fam: c.fam, x0: 3, y0: y + 2.5 });
+      svg += S.rect(0, y, c.w, s.h + 5, { fill: "#fff8de", farbe: "#e0a400", d: .35, rx: 2 }) + s.svg; y += s.h + 8;
+    };
+    if (d.art === "elfchen") {
+      thema("Thema:", d.thema);
+      speicher();
+      ELFCHEN.forEach(([n, hilfe], i) => {
+        const sw = Math.min(34, (c.w - 8 * (n - 1)) / n), Lz = lineatur(art, sw, 1), ges = n * sw + (n - 1) * 8, x0 = (c.w - ges) / 2;
+        let lin = ""; for (let k = 0; k < n; k++) lin += g(0, Lz.svg, x0 + k * (sw + 8));
+        if (d.hilfen !== false) svg += txt(0, y + 3, `${i + 1}. Zeile – ${hilfe}`, klein);
+        y += d.hilfen !== false ? 3.5 : 0;
+        svg += g(y, lin); y += Lz.h + 2.5; br.push(y - 1);
+      });
+      return { h: y, svg, br };
+    }
+    if (d.art === "akrostichon") {
+      const wort = String(d.wort || "WORT").toUpperCase().replace(/[^A-ZÄÖÜß]/g, "").slice(0, 16) || "WORT";
+      const Lz = lineatur(art, c.w - 14, 1);
+      for (const b of wort) {
+        svg += S.rect(0, y + Lz.h / 2 - 5, 10, 10, { d: .4, rx: 1.5, fill: "#eef4fd", farbe: "#2d6cdf" }) + txt(5, y + Lz.h / 2 + 2.6, b, { fam: c.fam, size: c.size * 1.3, b: true, anchor: "mitte" });
+        svg += g(y, Lz.svg, 14); y += Lz.h + 1.5; br.push(y - 1);
+      }
+      return { h: y, svg, br };
+    }
+    if (d.art === "wfragen") {
+      thema("Thema:", d.thema);
+      const lw = 30;
+      WFRAGEN.forEach(([f, hilfe]) => {
+        const Lz = lineatur(art, c.w - lw - 2, 2);
+        svg += S.rect(0, y, lw, Lz.h, { fill: "#eef4fd", farbe: "none", rx: 2 }) + txt(3, y + 6, f, { ...o, b: true, farbe: "#2d6cdf" });
+        if (d.hilfen !== false) { const s = satz(hilfe, { w: lw - 5, size: c.size * .58, fam: "Andika", x0: 3, y0: y + 8, lh: 1.15, farbe: FARBE.grau }); svg += s.svg; }
+        svg += g(y, Lz.svg, lw + 2); y += Lz.h + 2.5; br.push(y - 1);
+      });
+      speicher();
+      thema("Meine Überschrift:", "");
+      return { h: y - 2, svg, br };
+    }
+    if (d.art === "brief") {
+      const rw = 60, Lr = lineatur(art, rw, 1);
+      svg += g(y, Lr.svg, c.w - rw) + txt(c.w - rw, y + Lr.h + 2.5, "Ort, Datum", klein); y += Lr.h + 6;
+      const La = lineatur(art, Math.min(90, c.w), 1); svg += g(y, La.svg) + txt(0, y + La.h + 2.5, "Anrede: Liebe … / Lieber …,", klein); y += La.h + 6;
+      speicher();
+      const Lt = lineatur(art, c.w, d.zeilen || 8); svg += g(y, Lt.svg); y += Lt.h + 3; br.push(y - 1);
+      const Lg = lineatur(art, 70, 2); svg += g(y, Lg.svg) + txt(0, y + Lg.h + 2.5, "Gruß und Name", klein); y += Lg.h + 4;
+      return { h: y, svg, br };
+    }
+    // Textlupe
+    const punkte = LUPE.filter(l => (d.lupe || LUPE.map(x => x[0])).includes(l[0])), sw = 18, tw = c.w - 2 * sw;
+    svg += txt(tw + sw / 2, y + 4, "Ich", { ...o, size: c.size * .8, b: true, anchor: "mitte" }) + txt(tw + sw * 1.5, y + 4, "Partnerkind", { ...o, size: c.size * .72, b: true, anchor: "mitte" });
+    y += 6;
+    punkte.forEach(([, p]) => {
+      const s = satz(p, { w: tw - 2, size: c.size * .95, fam: c.fam, y0: y + 1 }); const h = Math.max(s.h + 2, 8);
+      svg += S.linie(0, y, c.w, y, { d: .2, farbe: "#c4ccd4" }) + s.svg;
+      [0, 1].forEach(k => { svg += kasten(tw + sw * (k + .5) - 2, y + h / 2 - 2); });
+      y += h;
+    });
+    svg += S.linie(0, y, c.w, y, { d: .2, farbe: "#c4ccd4" }); y += 4; br.push(y - 1);
+    for (const lab of ["Das gefällt mir besonders gut:", "Mein Tipp für dich:"]) {
+      svg += txt(0, y + 4, lab, { ...o, b: true }); y += 5;
+      const Lz = lineatur(art, c.w, 2); svg += g(y, Lz.svg); y += Lz.h + 3; br.push(y - 1);
+    }
+    return { h: y - 3, svg, br };
+  },
+});
+})();

@@ -423,7 +423,7 @@ const blattApi = {
   },
 };
 async function zeigeBlatt(teil) {
-  for (const f of ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "layout", "vorlagen", "editor"]) await ladeSkript(`js/blatt/${f}.js`);
+  for (const f of ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "layout", "vorlagen", "editor"]) await ladeSkript(`js/blatt/${f}.js`);
   await blattUebernehmen();
   await ABEditor.zeige(blattApi, teil);
 }
