@@ -1622,12 +1622,22 @@ a.bz-row:hover{background:var(--surface-2)}
   .sub.active::after{left:10px;right:auto;width:28px}
   .sub-pick{display:grid;place-items:center;flex:none;width:44px;border:0;background:none;color:rgba(255,255,255,.75);cursor:pointer;padding:0}
   .sub-pick svg{width:20px;height:20px;transition:transform .15s}
-  .subbar.open{flex-wrap:wrap;padding-bottom:6px}
-  .subbar.open .sub{display:flex;flex:0 0 calc(100% - 44px);order:1;min-height:42px}
-  .subbar.open .sub.active{order:0}
+  .sub.active{cursor:pointer}
+  .subbar.open .sub.active::after{display:none}
+  .subbar.open{flex-wrap:wrap;padding-bottom:10px}
   .subbar.open .sub-pick{order:0;height:46px}
   .subbar.open .sub-pick svg{transform:rotate(180deg)}
+  .subbar.open .sub.active{order:0}
+  .subbar.open .sub:not(.active){display:flex;order:1;flex:0 0 calc(100% - 14px);align-items:center;min-height:50px;margin:0 2px 6px 6px;padding:0 16px;border-radius:12px;
+    background:rgba(255,255,255,.06);color:rgba(255,255,255,.9);font-size:16px;animation:subIn .22s ease both}
+  .subbar.open .sub:not(.active):nth-of-type(2){animation-delay:.03s}
+  .subbar.open .sub:not(.active):nth-of-type(3){animation-delay:.06s}
+  .subbar.open .sub:not(.active):nth-of-type(4){animation-delay:.09s}
+  .subbar.open .sub:not(.active):nth-of-type(5){animation-delay:.12s}
+  .subbar.open .sub:not(.active)::before{content:"";width:6px;height:6px;border-radius:50%;margin-right:12px;background:rgba(255,255,255,.35)}
+  .subbar.open .sub:not(.active):active{background:rgba(255,255,255,.14)}
   .subbar.open .sub:not(.active)::after{display:none}
+  @keyframes subIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
   .subbar:not(:empty) + .layout{padding-top:0}
   .layout{flex-direction:column}
 
