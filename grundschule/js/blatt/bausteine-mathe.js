@@ -297,7 +297,7 @@ baustein("schriftlich", {
     { t: "wahl", k: "summanden", l: "Summanden", o: [["2", "2"], ["3", "3"]], gen: true, wenn: d => d.op === "+" },
     { t: "an", k: "zweistellig", l: "Zweistelliger Faktor/Teiler", gen: true, wenn: d => d.op === "·" || d.op === ":" },
     { t: "an", k: "mitRest", l: "Mit Rest", gen: true, wenn: d => d.op === ":" },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "wuerfel" }],
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "zahl", k: "plusZ", l: "Zusätzliche Kästchenreihen", min: 0, max: 40 }, { t: "wuerfel" }],
   gen(d) { d.stellen = +d.stellen; d.summanden = +d.summanden; schriftGen(d); },
   render(d, c) {
     if (!d.items) schriftGen(d);
@@ -305,7 +305,7 @@ baustein("schriftlich", {
     const leer = d.items.map(it => schriftZellen(it, d.op, false));
     const cols = Math.max(...ops.map((o, i) => Math.max(o.cols, leer[i].cols))) + 2, rows = Math.max(...ops.map((o, i) => Math.max(o.rows, leer[i].rows))) + 1;
     const W = Math.floor(c.w / k) * k, proZ = Math.max(1, Math.floor(W / k / cols));
-    const zeilen = Math.ceil(ops.length / proZ), H = zeilen * rows * k + k;
+    const zeilen = Math.ceil(ops.length / proZ), H = zeilen * rows * k + k + (+d.plusZ || 0) * k;
     let svg = S.karo(0, 0, W, H, k);
     const fs = k * .78 / PT;
     ops.forEach((o, i) => {
@@ -314,7 +314,7 @@ baustein("schriftlich", {
       for (const l of o.linien) svg += S.linie((gx + l.von) * k + .3, (gy + l.r) * k, (gx + l.bis) * k - .3, (gy + l.r) * k, { d: .45, farbe: l.farbe || FARBE.tinte });
     });
     const br = []; for (let i = 1; i <= zeilen; i++) br.push(i * rows * k + (i === zeilen ? k : 0));
-    return { h: H, svg, br };
+    return { h: H, svg, br, zieh: { k: "plusZ", min: 0, max: 40, schritt: k, name: "Zusätzliche Kästchenreihen" } };
   },
 });
 
@@ -1078,7 +1078,7 @@ baustein("punktfeld", {
       const zug = (sx, sy, farbe) => S.pfad((d.figur || []).map(([q, p], i) => (i ? "L" : "M") + r2(ax + sx * q * k) + " " + r2(ay + sy * p * k)).join(""), { farbe, d: .6 });
       svg += zug(-1, -1, FARBE.tinte);
       if (c.loes) svg += zug(1, -1, L) + zug(-1, 1, L) + zug(1, 1, L);
-      return { h: H, svg };
+      return { h: H, svg, zieh: { k: "hoehe", min: 2, max: 40, schritt: 2 * k, stufe: 2, genKleiner: true, name: "Höhe (Kästchen)" } };
     }
     if (d.achse !== "keine") {
       const ax = ox + Math.floor(bw / 2) * k, ay = Math.floor(d.hoehe / 2) * k, finden = d.modus === "finden";
@@ -1089,7 +1089,7 @@ baustein("punktfeld", {
       svg += zug(false, FARBE.tinte);
       if (finden) svg += zug(true, FARBE.tinte); else if (c.loes) svg += zug(true, L);
     }
-    return { h: H, svg };
+    return { h: H, svg, zieh: { k: "hoehe", min: 2, max: 40, schritt: 2 * k, stufe: 2, genKleiner: true, name: "Höhe (Kästchen)" } };
   },
 });
 
