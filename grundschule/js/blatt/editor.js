@@ -216,6 +216,7 @@ function leisteZustand() {
   $("#abLoes")?.classList.toggle("an", zeigeLoes);
   $$('[data-band="loes"]').forEach(b => b.classList.toggle("an", zeigeLoes));
 }
+const selBaustein = () => wahl && wahl !== "#kopf" && !wahlFrei ? doc.bs.find(x => x.id === wahl) || null : null;
 const kontextName = () => wahlFrei ? "Bild" : wahl === "#kopf" ? "Kopf" : (wahl && B[doc.bs.find(b => b.id === wahl)?.typ]?.name) || "";
 function baueReiter() {
   const r = $("#abReiter"); if (!r) return;
@@ -270,7 +271,14 @@ function baueBand() {
   const schalt = (attr, ic, l, an) => `<button class="ab-schalt ${an ? "an" : ""}" ${attr}>${ic}<span>${l}</span></button>`;
   let h = "";
   if (reiter === "start") {
-    h = G("Schrift", `<div class="ab-spalte"><button class="ab-dd" data-band="schrift" style="font-family:${AB.FAM[s.schrift] || "GS"},Andika">${esc(FAM_NAME[s.schrift] || "Grundschrift")}${IC.pfeil}</button>${F([{ t: "zahl", k: "groesse", l: "Größe (pt)", min: 9, max: 28, step: .5 }], "bs")}</div>`)
+    const bSel = selBaustein(), fam = bSel?.fam || s.schrift, gr = Math.round((s.groesse || 15) * (bSel?.fs || 1) * 2) / 2;
+    const st = formatStatus() || {}, aus = !formatZiele() ? "aus" : "";
+    const fk = (c, l, ic) => `<button class="ab-fk ${st[c] ? "an" : ""} ${aus}" data-fmt="${c}" data-tip="${l}">${ic}</button>`;
+    h = G(bSel ? "Schrift des Bausteins" : "Schrift", `<div class="ab-spalte"><button class="ab-dd" data-band="schrift" style="font-family:${AB.FAM[fam] || "GS"},Andika">${esc(FAM_NAME[fam] || "Grundschrift")}${IC.pfeil}</button>${bSel
+        ? `<div class="ab-f reihe"><label>Größe (pt)</label><div class="ab-zahl"><button data-band="gr:-">−</button><input type="number" id="abBausteinGr" value="${gr}" step=".5" min="6" max="40"><button data-band="gr:+">+</button></div></div>`
+        : F([{ t: "zahl", k: "groesse", l: "Größe (pt)", min: 9, max: 28, step: .5 }], "bs")}</div>`)
+      + G("Format", `<div class="ab-spalte"><div class="ab-fmt">${fk("b", "Fett (Strg+B)", "<b>F</b>")}${fk("i", "Kursiv (Strg+I)", "<i>K</i>")}${fk("u", "Unterstrichen (Strg+U)", "<u>U</u>")}${fk("m", "Markieren", '<span class="mk">M</span>')}</div>
+        <div class="ab-fmt"><button class="ab-farbknopf ${aus}" data-band="farbe" data-tip="Schriftfarbe"><span style="--f:${st.farbe || "#16202b"}">A</span>${IC.pfeil}</button><button class="ab-fk ${aus}" data-fmt="weg" data-tip="Formatierung zurücksetzen">${IC.leeren}</button></div></div>`)
       + G("Lineatur", `<button class="ab-gross ab-lin-gross" data-band="lineatur">${linBild(s.lin || "2")}<span>${/^\d$/.test(s.lin || "2") ? "Lineatur " : ""}${esc(LIN_KURZ[s.lin || "2"] || "")}${IC.pfeil}</span></button><div class="ab-lin-info">${linMassText(s)}</div>`)
       + G("Kopf", `<div class="ab-spalte ab-kopf-gruppe">${F([{ t: "text", k: "titel", platzhalter: "Überschrift" }, { t: "mehr", k: "kopf", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] }], "bk")}</div>`)
       + G("Klassenstufe", `<div class="ab-spalte">${F([{ t: "wahl", k: "klasse", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" }], "bc")}${s.klasse ? `<button class="ab-link" data-a="klasseAlle">Auf alle Bausteine anwenden</button>` : ""}</div>`)
@@ -377,8 +385,11 @@ function bandPopup(knopf, key, render, binde, kl = "") {
 function bandAktion(a, el) {
   const s = doc.s;
   const setzeS = (k, v) => { merken(); s[k] = v; geaendert(true); };
-  if (a === "schrift") bandPopup(el, a, () => Object.entries(FAM_NAME).map(([k, n]) => `<button data-v="${k}" class="${s.schrift === k ? "an" : ""}" style="font-family:${AB.FAM[k]},Andika;font-weight:400;font-size:17px">${esc(n)}</button>`).join(""),
-    pop => pop.onclick = e => { const b = e.target.closest("[data-v]"); if (!b) return; bandPop?.zu(); setzeS("schrift", b.dataset.v); }, "ab-schriftpop");
+  if (a === "schrift") bandPopup(el, a, () => Object.entries(FAM_NAME).map(([k, n]) => `<button data-v="${k}" class="${(selBaustein()?.fam || s.schrift) === k ? "an" : ""}" style="font-family:${AB.FAM[k]},Andika;font-weight:400;font-size:17px">${esc(n)}</button>`).join(""),
+    pop => pop.onclick = e => { const b = e.target.closest("[data-v]"); if (!b) return; bandPop?.zu(); const bs = selBaustein(); if (bs) { merken(); if (b.dataset.v === s.schrift) delete bs.fam; else bs.fam = b.dataset.v; geaendert(true); } else setzeS("schrift", b.dataset.v); }, "ab-schriftpop");
+  else if (a === "farbe") { if (!formatZiele()) return; const st = formatStatus() || {}; bandPopup(el, a, () => `<div class="ab-farbraster">${FARBEN.map(([v, n, c]) => `<button class="${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" style="--f:${c}"><i></i>${n}</button>`).join("")}</div>`,
+    pop => { pop.onmousedown = e => e.preventDefault(); pop.onclick = e => { const b = e.target.closest("[data-farbe]"); if (!b) return; bandPop?.zu(); formatAnwenden("farbe", b.dataset.farbe); }; }, "ab-farbpop"); }
+  else if (a.startsWith("gr:")) { const b = selBaustein(); if (!b) return; const cur = (s.groesse || 15) * (b.fs || 1), neu = Math.max(6, Math.min(40, cur + (a.endsWith("+") ? .5 : -.5))); merken(); b.fs = Math.round(neu / (s.groesse || 15) * 1000) / 1000; if (Math.abs(b.fs - 1) < .001) delete b.fs; geaendert(true); }
   else if (a === "lineatur") bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "lin", k: "lin", ohneBlatt: true }, ...linMassFelder(doc.s)], doc.s, "s", "lp")}</div>`, pop => bindeFelder(pop, doc.s, false), "ab-linbandpop");
   else if (a === "breite") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "breite" }], A.d, "b", "bb")}</div>`, pop => bindeFelder(pop, A.d, true), "ab-breitepop"); }
   else if (a === "symbole") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => symRaster(A.d), pop => bindeFelder(pop, A.d, true), "ab-sympop"); }
@@ -452,7 +463,15 @@ function zeichne() {
     }).join("")}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
-  inlinePos();
+  inlinePos(); elPos();
+  fmtZustand();
+}
+/* Formatknöpfe im Menüband an die aktuelle Auswahl anpassen (ohne das Band neu zu bauen) */
+function fmtZustand() {
+  if (!$("#abBand [data-fmt]")) return;
+  const st = formatStatus() || {}, aus = !formatZiele();
+  $$("#abBand [data-fmt]").forEach(b => { b.classList.toggle("an", !!st[b.dataset.fmt]); b.classList.toggle("aus", aus); });
+  const fb = $('#abBand [data-band="farbe"]'); if (fb) { fb.classList.toggle("aus", aus); fb.firstElementChild?.style.setProperty("--f", st.farbe || "#16202b"); }
 }
 
 /* Maßstab: fester Zoom oder Seitenbreite (rechts immer Platz für die Optionsleiste mitgerechnet, damit das Blatt beim Auswählen nicht springt) */
@@ -601,7 +620,7 @@ let letzteWahl = null;
 function zeigeEig() {
   if (!$("#abEig")) return;
   const sel = wahlFrei ? "f:" + wahlFrei : wahl;
-  if (sel !== letzteWahl) { letzteWahl = sel; kontextReiter = !!sel; bandPop?.zu(); if (eigAuf) { eigAuf = false; layoutKlassen(); } }
+  if (sel !== letzteWahl) { letzteWahl = sel; kontextReiter = !!sel; bandPop?.zu(); if (textZiel && textZiel.id !== sel) textZiel = null; if (eigAuf) { eigAuf = false; layoutKlassen(); } }
   if (geteilt) { $("#abEditor").classList.add("eig-weg"); return; }
   baueReiter(); baueBand(); panelZeigen();
 }
@@ -803,7 +822,7 @@ function textDirekt(b, z, zi) {
   const el = document.createElement("div"); el.className = "ab-inline";
   const fam = AB.FAM[doc.s.schrift] || "GS";
   el.innerHTML = (z.plain ? "" : `<div class="ab-rich ab-inline-leiste">${RICH.map(([c, n, t, ic]) => `<button data-rich="${c}" data-tip="${n} · ${t}" tabindex="-1">${ic}</button>`).join("")}</div>`)
-    + `<div class="ab-ce ab-inline-ce" contenteditable="true" spellcheck="true" style="font-family:${fam},Andika;color:${z.farbe || "#16202b"};background:${z.bg || "#fff"};${z.b ? "font-weight:700;" : ""}">${z.plain ? esc(b[z.k] || "") : zuRichHtml(b[z.k])}</div>`;
+    + `<div class="ab-ce ab-inline-ce" contenteditable="true" spellcheck="true" style="font-family:${fam},Andika;color:${z.farbe || formatStatus()?.farbe || "#16202b"};background:${z.bg || "#fff"};${z.b ? "font-weight:700;" : ""}">${z.plain ? esc(b[z.k] || "") : zuRichHtml(b[z.k])}</div>`;
   $("#abMitte").appendChild(el);
   const ce = $(".ab-ce", el);
   inline = { id: b.id, zi, el, ce };
@@ -815,6 +834,190 @@ function textDirekt(b, z, zi) {
   const sel = getSelection(), r = document.createRange(); r.selectNodeContents(ce); r.collapse(false); sel.removeAllRanges(); sel.addRange(r);
   richZustand();
 }
+/* ---------- Direkt bearbeiten: einzelne Wörter und Zahlen, Formatierung wie in Word ---------- */
+let textZiel = null;
+const stueckVon = id => L?.seiten.flatMap(p => p.stuecke).find(s => s.b.id === id && s.r?.tx);
+/* Textelement eines Bausteins unter dem Zeiger (kleinstes, das den Punkt enthält) */
+function textBei(id, cx, cy) {
+  const st = stueckVon(id); if (!st) return null;
+  let best = null;
+  for (const el of $$(`#abSeiten text[data-b="${CSS.escape(id)}"]`)) {
+    const r = el.getBoundingClientRect(), pad = 2;
+    if (cx < r.left - pad || cx > r.right + pad || cy < r.top - pad || cy > r.bottom + pad) continue;
+    const n = +el.dataset.ti, info = st.r.tx.info[n]; if (!info) continue;
+    const fl = r.width * r.height; if (!best || fl < best.fl) best = { el, n, info, rect: r, fl };
+  }
+  return best;
+}
+const rechteckIn = r => { const m = $("#abMitte"), mr = m.getBoundingClientRect(); return { left: r.left - mr.left + m.scrollLeft, top: r.top - mr.top + m.scrollTop, width: r.width, height: r.height }; };
+/* gesperrte Zahl: kurz rot markieren und sagen, warum */
+function gesperrt(tr, grund) {
+  $$(".ab-sperre").forEach(x => x.remove());
+  const textEl = tr.el || (tr.n != null && tr.id ? $(`#abSeiten text[data-b="${CSS.escape(tr.id)}"][data-ti="${tr.n}"]`) : null);
+  const p = rechteckIn(textEl?.isConnected ? textEl.getBoundingClientRect() : tr.rect), el = document.createElement("div");
+  el.className = "ab-sperre";
+  Object.assign(el.style, { left: p.left - 3 + "px", top: p.top - 2 + "px", width: p.width + 6 + "px", height: p.height + 4 + "px" });
+  el.innerHTML = `<span>${esc(grund || tr.info.sperre)}</span>`;
+  $("#abMitte").appendChild(el);
+  const sp = el.firstElementChild, mw = $("#abMitte").clientWidth;
+  if (p.left + sp.offsetWidth > mw - 10) sp.style.left = Math.max(-p.left + 8, mw - 10 - p.left - sp.offsetWidth) + "px";
+  setTimeout(() => el.classList.add("weg"), 2600); setTimeout(() => el.remove(), 3000);
+}
+/* Wort oder Zahl direkt an Ort und Stelle bearbeiten */
+let elInline = null;
+function elementDirekt(id, tr) {
+  inlineZu(); elementZu(false);
+  const b = doc.bs.find(x => x.id === id); if (!b) return;
+  const info = tr.info, alt = b.tx?.[tr.n]?.o === info.t ? b.tx[tr.n].t ?? info.t : info.t;
+  const p = rechteckIn(tr.rect), box = document.createElement("div");
+  box.className = "ab-elinline";
+  const fs = info.size * AB.PT * k;
+  Object.assign(box.style, { left: p.left - 3 + "px", top: p.top + p.height / 2 - fs * .72 + "px", minWidth: p.width + 6 + "px" });
+  box.innerHTML = `<span contenteditable="true" spellcheck="true" style="font-family:${info.fam},Andika;font-size:${fs}px;color:${info.farbe};${info.b ? (info.fam === "Andika" ? "font-weight:700;" : "-webkit-text-stroke:" + (fs * .045) + "px " + info.farbe + ";") : ""}${info.i ? "font-style:italic;" : ""}${info.u ? "text-decoration:underline;" : ""}${info.m ? "background:#fff0a0;" : ""}">${esc(alt.trim())}</span>`;
+  $("#abMitte").appendChild(box);
+  const ce = box.firstElementChild;
+  elInline = { id, n: tr.n, info, box, ce, alt: alt.trim(), rect: tr.rect };
+  elPos();
+  ce.focus();
+  const r = document.createRange(); r.selectNodeContents(ce); getSelection().removeAllRanges(); getSelection().addRange(r);
+  ce.onkeydown = e => {
+    if (e.key === "Enter") { e.preventDefault(); elementZu(true); }
+    else if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); elementZu(false); }
+    e.stopPropagation();
+  };
+  ce.onpaste = e => { e.preventDefault(); document.execCommand("insertText", false, (e.clipboardData.getData("text/plain") || "").replace(/\s+/g, " ")); };
+  ce.addEventListener("blur", () => setTimeout(() => { if (elInline?.ce === ce && document.activeElement !== ce) elementZu(true); }));
+}
+function elPos() {
+  if (!elInline) return;
+  const el = $(`#abSeiten text[data-b="${CSS.escape(elInline.id)}"][data-ti="${elInline.n}"]`); if (!el) return;
+  const r = el.getBoundingClientRect(), p = rechteckIn(r), fs = elInline.info.size * AB.PT * k;
+  Object.assign(elInline.box.style, { left: p.left - 3 + "px", top: p.top + p.height / 2 - fs * .72 + "px", minWidth: p.width + 6 + "px" });
+  elInline.rect = r;
+}
+function elementZu(speichern) {
+  if (!elInline) return;
+  const e = elInline; elInline = null; e.box.remove();
+  if (!speichern) return;
+  const neu = e.ce.textContent.replace(/\s+/g, " ").trim();
+  if (neu === e.alt) return;
+  const b = doc.bs.find(x => x.id === e.id); if (!b) return;
+  // Rechenaufgabe: Zahl ändern und die Lösung neu ausrechnen
+  if (e.info.meta?.aufgabe != null && b.items?.[e.info.meta.aufgabe]) {
+    const it = b.items[e.info.meta.aufgabe], teil = e.info.t.trim();
+    const tNeu = it.t.includes(teil) ? it.t.replace(teil, neu) : null, l = tNeu ? AB.loeseAufgabe(tNeu) : null;
+    if (l == null) { gesperrt({ rect: e.rect, info: e.info }, "So lässt sich die Aufgabe nicht ausrechnen"); return; }
+    merken(); it.t = tNeu; it.l = [l]; geaendert(true); return;
+  }
+  merken();
+  b.tx ||= {};
+  const v = b.tx[e.n]?.o === e.info.t ? { ...b.tx[e.n] } : { o: e.info.t };
+  if (neu === e.info.t.trim()) delete v.t; else v.t = e.info.t.replace(e.info.t.trim(), neu || " ");
+  b.tx[e.n] = v; txAufraeumen(b);
+  geaendert(true);
+}
+function txAufraeumen(b) {
+  for (const [n, v] of Object.entries(b.tx || {})) if (!["t", "b", "i", "u", "m", "farbe"].some(k => v[k] != null && v[k] !== false && v[k] !== "")) delete b.tx[n];
+  if (b.tx && !Object.keys(b.tx).length) delete b.tx;
+}
+/* Ziele für die Formatierung: Wort, ganze Textzone oder alle Texte des Bausteins */
+function formatZiele() {
+  const id = textZiel?.id || (wahl && wahl !== "#kopf" ? wahl : null); if (!id) return null;
+  const b = doc.bs.find(x => x.id === id), st = stueckVon(id); if (!b || !st) return null;
+  const info = st.r.tx.info; let ns;
+  if (textZiel?.id === id && textZiel.n != null) ns = [textZiel.n];
+  else if (textZiel?.id === id && textZiel.zone != null) {
+    const zEl = $(`.ab-bs[data-id="${CSS.escape(id)}"] .ab-zone[data-zi="${textZiel.zone}"]`), zr = zEl?.getBoundingClientRect();
+    ns = zr ? $$(`#abSeiten text[data-b="${CSS.escape(id)}"]`).filter(el => { const r = el.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2; return cx >= zr.left && cx <= zr.right && cy >= zr.top && cy <= zr.bottom; }).map(el => +el.dataset.ti) : [];
+  } else ns = info.map((x, n) => x ? n : -1).filter(n => n >= 0);
+  return { b, info, ns: ns.filter(n => info[n]) };
+}
+const FARBEN = [["", "Automatisch", "#16202b"], ["#d22f27", "Rot", "#d22f27"], ["#2d6cdf", "Blau", "#2d6cdf"], ["#23935a", "Grün", "#23935a"], ["#e07b00", "Orange", "#e07b00"], ["#8a5cc7", "Lila", "#8a5cc7"], ["#8a939d", "Grau", "#8a939d"]];
+function formatStatus() {
+  const z = formatZiele(); if (!z || !z.ns.length) return null;
+  const alle = k => z.ns.every(n => z.info[n][k]);
+  const f = z.ns.map(n => z.info[n].farbe); return { b: alle("b"), i: alle("i"), u: alle("u"), m: alle("m"), farbe: f.every(x => x === f[0]) ? f[0] : null };
+}
+function formatAnwenden(cmd, wert) {
+  // in einem offenen Textfeld wirkt Fett/Kursiv/… auf die markierte Stelle
+  const ce = document.activeElement?.closest?.(".ab-inline .ab-ce");
+  if (ce && ["b", "i", "u", "m"].includes(cmd) && !getSelection().isCollapsed) { richBefehl(cmd); richZustand(); ce.dispatchEvent(new Event("input")); return; }
+  elementZu(true);
+  const z = formatZiele(); if (!z || !z.ns.length) return;
+  merken(); z.b.tx ||= {};
+  const st = formatStatus();
+  for (const n of z.ns) {
+    const orig = z.info[n].t, v = z.b.tx[n]?.o === orig ? { ...z.b.tx[n] } : { o: orig };
+    if (cmd === "weg") { for (const k of ["b", "i", "u", "m", "farbe"]) delete v[k]; }
+    else if (cmd === "farbe") { if (wert) v.farbe = wert; else delete v.farbe; }
+    else v[cmd] = !st[cmd];
+    z.b.tx[n] = v;
+  }
+  txAufraeumen(z.b);
+  geaendert(true);
+}
+/* Rechtsklick: Menü wie in Word */
+function kontextMenue(ev) {
+  const bsEl = ev.target.closest(".ab-bs[data-id]"), inl = ev.target.closest(".ab-inline");
+  if (!bsEl && !inl) return;
+  ev.preventDefault();
+  if (bsEl) {
+    const id = bsEl.dataset.id;
+    const zEl = document.elementsFromPoint(ev.clientX, ev.clientY).find(x => x.classList?.contains("ab-zone") && x.closest(".ab-bs")?.dataset.id === id);
+    const z = zEl ? stueckMitZone(id, +zEl.dataset.zi)?.z : null;
+    const tr = z?.t === "text" ? null : textBei(id, ev.clientX, ev.clientY);
+    if (wahl !== id) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); }
+    textZiel = z?.t === "text" ? { id, zone: +zEl.dataset.zi } : tr ? { id, n: tr.n } : { id };
+    menueOeffnen(ev.clientX, ev.clientY, tr, z?.t === "text" ? +zEl.dataset.zi : null);
+  } else menueOeffnen(ev.clientX, ev.clientY, null, null, true);
+}
+function menueOeffnen(x, y, tr, zone, imText) {
+  $(".ab-pop")?.remove(); bandPop?.zu();
+  const b = doc.bs.find(z => z.id === (textZiel?.id || wahl)), st = formatStatus() || {};
+  const pop = document.createElement("div"); pop.className = "ab-pop ab-kmenue";
+  const fk = (c, l, ic) => `<button class="fk ${st[c] ? "an" : ""}" data-fmt="${c}" data-tip="${l}">${ic}</button>`;
+  pop.innerHTML = `<div class="ab-km-leiste">${fk("b", "Fett (Strg+B)", "<b>F</b>")}${fk("i", "Kursiv (Strg+I)", "<i>K</i>")}${fk("u", "Unterstrichen (Strg+U)", "<u>U</u>")}${fk("m", "Markieren", '<span class="mk">M</span>')}<span class="ab-km-trenn"></span>
+      ${FARBEN.map(([v, n, c]) => `<button class="ab-km-farbe ${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" data-tip="${n}" style="--f:${c}"></button>`).join("")}</div>
+    ${imText ? "" : `<div class="ab-km-liste">
+      ${tr ? (tr.info.sperre ? `<button disabled>${IC.text}<span>Text bearbeiten<small>${esc(tr.info.sperre)}</small></span></button>` : `<button data-km="bearbeiten">${IC.text}<span>Text bearbeiten</span></button>`) : zone != null ? `<button data-km="zone">${IC.text}<span>Text bearbeiten</span></button>` : ""}
+      <button data-km="weg">${IC.leeren}<span>Formatierung zurücksetzen</span></button>
+      ${b?.tx && Object.values(b.tx).some(v => v.t != null) ? `<button data-km="texte">${IC.rueck}<span>Geänderte Texte zurücksetzen</span></button>` : ""}
+      <hr><button data-km="kopie">${IC.kopie}<span>Duplizieren</span><kbd>Strg+D</kbd></button><button data-km="hoch">${IC.hoch}<span>Nach oben</span><kbd>Alt+↑</kbd></button><button data-km="runter">${IC.runter}<span>Nach unten</span><kbd>Alt+↓</kbd></button><button data-km="loeschen" class="gefahr">${IC.muell}<span>Löschen</span><kbd>Entf</kbd></button></div>`}`;
+  document.body.appendChild(pop);
+  pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, x)) + "px";
+  pop.style.top = Math.max(8, Math.min(innerHeight - pop.offsetHeight - 8, y)) + "px";
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
+  const aussen = e => { if (!pop.contains(e.target)) zu(); };
+  const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
+  setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
+  pop.onmousedown = e => { if (e.target.closest("[data-fmt], [data-farbe]")) e.preventDefault(); };
+  pop.onclick = e => {
+    const f = e.target.closest("[data-fmt]"), fa = e.target.closest("[data-farbe]"), km = e.target.closest("[data-km]")?.dataset.km;
+    if (f) { formatAnwenden(f.dataset.fmt); zu(); return; }
+    if (fa) { formatAnwenden("farbe", fa.dataset.farbe); zu(); return; }
+    if (!km) return; zu();
+    const id = b?.id;
+    if (km === "bearbeiten" && tr) { const neu = textBei(id, tr.rect.left + tr.rect.width / 2, tr.rect.top + tr.rect.height / 2) || tr; elementDirekt(id, neu); }
+    else if (km === "zone") zoneOeffnen(id, zone, { x, y });
+    else if (km === "weg") formatAnwenden("weg");
+    else if (km === "texte") { merken(); for (const v of Object.values(b.tx)) delete v.t; txAufraeumen(b); geaendert(true); }
+    else if (km === "kopie") dupliziere(id); else if (km === "hoch") verschiebe(id, -1); else if (km === "runter") verschiebe(id, 1); else if (km === "loeschen") entferne(id);
+  };
+}
+/* Mauszeiger zeigt, was sich bearbeiten lässt */
+let zeigerPlan = false;
+function zeigerPruefen(ev) {
+  if (zeigerPlan || geteilt) return; zeigerPlan = true;
+  requestAnimationFrame(() => {
+    zeigerPlan = false;
+    const bs = ev.target.closest?.(".ab-bs[data-id]");
+    $$(".ab-bs.tx-text, .ab-bs.tx-sperre").forEach(x => { if (x !== bs) x.classList.remove("tx-text", "tx-sperre"); });
+    if (!bs || ev.target.closest(".ab-zone.text, .ab-bs-wz, .ab-rand, .ab-unten")) { bs?.classList.remove("tx-text", "tx-sperre"); return; }
+    const tr = textBei(bs.dataset.id, ev.clientX, ev.clientY);
+    bs.classList.toggle("tx-text", !!tr && !tr.info.sperre); bs.classList.toggle("tx-sperre", !!tr?.info.sperre);
+  });
+}
+
 function linPop(b, key, pt) {
   $(".ab-pop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-pop ab-linpop";
@@ -929,7 +1132,7 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "hoch") verschiebe(d.id, -1);
     else if (a === "runter") verschiebe(d.id, 1);
     else if (a === "weg") entferne(d.id);
-    else if (a === "wuerfel") { merken(); delete d.zugSig; def.gen(d); geaendert(true); }
+    else if (a === "wuerfel") { merken(); delete d.zugSig; delete d.tx; def.gen(d); geaendert(true); }
     else if (a === "suchselRi") { merken(); d.ri = [...bt.dataset.v]; def.gen(d); geaendert(true); }
     else if (a === "suchselGroesse") { merken(); d.groesse = +bt.dataset.v; def.gen(d); geaendert(true); }
     else if (a === "hochladen") { const r = await bildHochladen(); if (r) { merken(); Object.assign(d, r); geaendert(true); } }
@@ -1161,8 +1364,11 @@ async function neuesBlatt(i) { const d = await ABSpeicher.neu(vorlageDoc(i)); wa
 
 /* ---------- Ereignisse ---------- */
 function binden() {
+  $("#abKopf").onmousedown = e => { if (e.target.closest("[data-fmt]")) e.preventDefault(); };
+  $("#abKopf").onchange = e => { if (e.target.id === "abBausteinGr") { const b = selBaustein(), v = parseFloat(e.target.value); if (!b || isNaN(v)) return; merken(); b.fs = Math.round(Math.max(6, Math.min(40, v)) / (doc.s.groesse || 15) * 1000) / 1000; if (Math.abs(b.fs - 1) < .001) delete b.fs; geaendert(true); } };
   $("#abKopf").onclick = e => {
     const b = e.target.closest("button, a"); if (!b) return;
+    if (b.dataset.fmt) { if (!b.classList.contains("aus")) formatAnwenden(b.dataset.fmt); return; }
     if (b.dataset.reiter) { if (b.dataset.reiter === "datei") dateiZeigen("blaetter"); else reiterWechseln(b.dataset.reiter, true); return; }
     if (b.dataset.typ) { einfuegen(neuerBaustein(b.dataset.typ)); return; }
     if (b.dataset.band) { bandAktion(b.dataset.band, b); return; }
@@ -1199,11 +1405,25 @@ function binden() {
     const bs = e.target.closest(".ab-bs");
     if (bs) {
       const id = bs.dataset.id, zEl = e.target.closest(".ab-zone"), zi = zEl ? +zEl.dataset.zi : -1, pt = { x: e.clientX, y: e.clientY };
-      ziehStart(e, { id, klick: () => { if (wahl !== id || wahlFrei) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); } if (zi >= 0) zoneOeffnen(id, zi, pt); } });
+      ziehStart(e, { id, klick: () => {
+        // Treffer bestimmen, bevor sich durch die Auswahl das Layout verschiebt
+        const z = zi >= 0 ? stueckMitZone(id, zi)?.z : null;
+        const tr = z && z.t !== "feld" ? null : textBei(id, pt.x, pt.y);
+        if (wahl !== id || wahlFrei) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); }
+        // Textzonen (Anweisung, Texte) zuerst, sonst das angeklickte Wort bzw. die Zahl direkt bearbeiten
+        if (z && z.t !== "feld") { textZiel = { id, zone: zi }; zoneOeffnen(id, zi, pt); return; }
+        if (tr) { textZiel = { id, n: tr.n }; if (reiter === "start" && !kontextReiter) baueBand(); if (tr.info.sperre) gesperrt({ ...tr, el: null, id }); else elementDirekt(id, tr); return; }
+        textZiel = null;
+        if (zi >= 0) zoneOeffnen(id, zi, pt);
+      } });
       return;
     }
     if (e.target.closest(".ab-seite") || e.target === seiten || e.target.id === "abMitte") { if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }
   });
+  seiten.addEventListener("contextmenu", kontextMenue);
+  $("#abEditor").addEventListener("transitionend", e => { if (e.target.id === "abEditor") { inlinePos(); elPos(); } });
+  $("#abMitte").addEventListener("contextmenu", e => { if (e.target.closest(".ab-inline")) kontextMenue(e); });
+  seiten.addEventListener("mousemove", zeigerPruefen);
   seiten.addEventListener("click", e => {
     const kb = e.target.closest(".ab-kopfwahl .ab-bs-wz button");
     if (kb) { kopfAktion(kb.dataset.k); return; }
@@ -1247,6 +1467,7 @@ function tasten(e) {
     if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); e.stopImmediatePropagation(); kopfAktion(e.key === "ArrowDown" ? "runter" : "hoch", e.shiftKey ? 5 : 1); return; }
   }
   if ((e.key === "Delete" || e.key === "Backspace") && (wahl || wahlFrei)) { e.preventDefault(); e.stopImmediatePropagation(); if (wahl) entferne(wahl); else { merken(); doc.frei = doc.frei.filter(x => x.id !== wahlFrei); wahlFrei = null; geaendert(true); } return; }
+  if (strg && !e.altKey && { b: 1, i: 1, u: 1 }[e.key.toLowerCase()] && formatZiele()) { e.preventDefault(); e.stopImmediatePropagation(); formatAnwenden(e.key.toLowerCase()); return; }
   if (strg && e.key.toLowerCase() === "d" && wahl) { e.preventDefault(); e.stopImmediatePropagation(); dupliziere(wahl); return; }
   if ((e.key === "ArrowUp" || e.key === "ArrowDown") && !strg) {
     e.preventDefault(); e.stopImmediatePropagation();
