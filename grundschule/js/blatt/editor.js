@@ -30,7 +30,32 @@ const IC = {
   frei: '<svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3"/></svg>',
   pfeil: '<svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg>',
   alle: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>',
+  zu: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  ordner: '<svg viewBox="0 0 24 24"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg>',
+  info: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>',
+  hochf: '<svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="1.5"/></svg>',
+  querf: '<svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="1.5"/></svg>',
+  rand: '<svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8.5 7h7M8.5 10.5h7M8.5 14h7M8.5 17.5h4" stroke-dasharray="1.5 1.6"/></svg>',
+  loch: '<svg viewBox="0 0 24 24"><rect x="6" y="3" width="14" height="18" rx="1.5"/><circle cx="9.5" cy="8.5" r="1.3"/><circle cx="9.5" cy="15.5" r="1.3"/></svg>',
+  umbruch: '<svg viewBox="0 0 24 24"><path d="M6 3v5h12V3M6 21v-5h12v5"/><path d="M3 12h3M9 12h2M13 12h2M18 12h3"/></svg>',
+  seitenzahl: '<svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M10.5 17h3"/></svg>',
+  nummer: '<svg viewBox="0 0 24 24"><circle cx="6.5" cy="7" r="2.8"/><circle cx="6.5" cy="17" r="2.8"/><path d="M12 7h8M12 17h8"/></svg>',
+  lupe: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M8 11h6M11 8v6"/></svg>',
+  lupeKlein: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M8 11h6"/></svg>',
+  breite: '<svg viewBox="0 0 24 24"><path d="M4 5v14M20 5v14M7.5 12h9M10 9.5L7.5 12l2.5 2.5M14 9.5l2.5 2.5-2.5 2.5"/></svg>',
+  optionen: '<svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>',
+  leiste: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg>',
+  text: '<svg viewBox="0 0 24 24"><path d="M5 7V5h14v2M12 5v14M9 19h6"/></svg>',
+  ueberschrift: '<svg viewBox="0 0 24 24"><path d="M6 5v14M16 5v14M6 12h10M19 19v-6l-2 1"/></svg>',
+  bild: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-9 8"/></svg>',
+  linien: '<svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
+  tabelle: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16M15 4v16"/></svg>',
+  kategorie: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>',
+  lesehilfe: '<svg viewBox="0 0 24 24"><path d="M3 9h18"/><path d="M4 13c1.5 3 5.5 3 7 0M13 13c1.5 3 5.5 3 7 0"/></svg>',
+  vorlage: '<svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h5"/></svg>',
+  schrift: '<svg viewBox="0 0 24 24"><path d="M4 19L9.5 5h1L16 19M6.3 14h7.4M17 19v-6.5a2.3 2.3 0 0 1 4.5 0V19M17 16h4.5"/></svg>',
 };
+const LOGO = '<svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#2d6cdf"/><g transform="rotate(45 16 16)"><rect x="13" y="5" width="6" height="16" rx="1" fill="#fff"/><rect x="13" y="5" width="6" height="3.2" rx="1" fill="#f6c445"/><path d="M13 21h6l-3 5.5z" fill="#fff"/><path d="M15 24.2h2l-1 1.9z" fill="#0f172a"/></g></svg>';
 
 let app = null, doc = null, wahl = null, wahlFrei = null, zeigeLoes = false, geteilt = false;
 let L = null, k = 3.2;
@@ -38,6 +63,9 @@ const hist = new Map();
 let letzterPush = 0, renderGeplant = false, tastenAn = false;
 const bibOffen = new Set(lsGet("abBibOffen", []));
 let bibZu = lsGet("abBibZu", false), eigZu = lsGet("abEigZu", false);
+/* Menüband: aktiver Reiter, Datei-Ansicht, Zoom (0 = Seitenbreite) */
+let reiter = lsGet("abReiter", "start"), kontextReiter = false, dateiSeite = null, zoom = lsGet("abZoom", 0);
+let restFelder = [], bandPop = null;
 
 /* ---------- Verlauf ---------- */
 const H = () => { if (!hist.has(doc.id)) hist.set(doc.id, { u: [], r: [] }); return hist.get(doc.id); };
@@ -55,7 +83,7 @@ function geaendert(panel) {
   ABSpeicher.speichere(doc);
   app.zaehler?.();
   planeRender();
-  if (panel) zeigeEig();
+  if (panel) { zeigeEig(); bandPop?.neu(); }
   leisteZustand();
 }
 function planeRender() { if (renderGeplant) return; renderGeplant = true; requestAnimationFrame(() => { renderGeplant = false; zeichne(); }); }
@@ -88,49 +116,58 @@ async function zeige(a, teil) {
   app = a;
   await ABSpeicher.init();
   await AB.schriftenLaden();
-  geteilt = false;
-  if (teil?.[0] === "alle") { zeigeBrowser(); return; }
-  if (teil?.[0] === "teilen" && teil[1]) { await teilenOeffnen(teil[1]); geteilt = true; }
+  geteilt = false; dateiSeite = null;
+  if (teil?.[0] === "alle") dateiSeite = "blaetter";
+  else if (teil?.[0] === "teilen" && teil[1]) { await teilenOeffnen(teil[1]); geteilt = true; }
   else if (teil?.[0] && ABSpeicher.holen(teil[0])) ABSpeicher.setze(teil[0]);
   doc = ABSpeicher.aktuell();
   migrieren(doc);
-  if (!geteilt) { doc.geoeffnet = Date.now(); ABSpeicher.speichere(doc); }
+  if (!geteilt && !dateiSeite) { doc.geoeffnet = Date.now(); ABSpeicher.speichere(doc); }
   if (wahl && !doc.bs.find(b => b.id === wahl)) wahl = null;
   document.body.classList.toggle("ab-geteilt", geteilt);
   document.body.classList.add("ab-modus");
-  app.kopf("");
-  baueLeiste();
+  app.kopf(""); app.unterleiste("");
   const h = app.haupt();
-  h.innerHTML = `<div class="ab-editor ${bibZu ? "bib-zu" : ""} ${eigZu ? "eig-zu" : ""}" id="abEditor">
+  h.innerHTML = `<div class="ab-rahmen" id="abRahmen">
+    <div class="ab-kopf" id="abKopf"></div>
+    <div class="ab-editor ${bibZu ? "bib-zu" : ""} ${eigZu ? "eig-zu" : ""}" id="abEditor">
     <aside class="ab-bib" id="abBib"></aside>
     <div class="ab-mitte" id="abMitte"><div class="ab-seiten" id="abSeiten"></div></div>
-    <aside class="ab-eig" id="abEig"></aside></div>`;
-  baueBib(); zeigeEig(); zeichne();
+    <aside class="ab-eig" id="abEig"></aside></div>
+    <div class="ab-datei" id="abDatei" hidden></div></div>`;
+  baueKopf(); baueBib(); zeigeEig(); zeichne();
   binden();
+  if (dateiSeite) dateiZeigen(dateiSeite);
 }
 function weg() {
-  if (tastenAn) { document.removeEventListener("keydown", tasten, true); window.removeEventListener("resize", planeRender); document.removeEventListener("mousemove", kopfMaus); tastenAn = false; }
+  if (tastenAn) { document.removeEventListener("keydown", tasten, true); window.removeEventListener("resize", groesse); tastenAn = false; }
+  bandPop?.zu();
   document.body.classList.remove("ab-geteilt", "ab-modus", "kopf-zeigen");
 }
+function groesse() { planeRender(); if (!geteilt) zeigeEig(); }
 function migrieren(d) { // ältere Einträge (z, Lineatur „Blatt“) bleiben gültig
   d.frei ||= []; d.s.kopf ||= { name: true, datum: true };
   for (const b of d.bs) if (!b.id) b.id = uid();
 }
 
-/* ---------- Unterleiste: Blätter + Werkzeuge ---------- */
-function baueLeiste() {
-  const zuletzt = ABSpeicher.liste().slice().sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, 5).sort((a, b) => (a.erstellt || 0) - (b.erstellt || 0));
-  const chips = geteilt ? "" : `<a href="#/arbeitsblatt/alle" class="ab-plus ab-alle" data-tip="Alle Blätter">${IC.alle}</a>` + zuletzt.map(d => `<a href="#/arbeitsblatt/${d.id}" class="ul-l ${d.id === doc.id ? "aktiv" : ""}">${esc(d.name || "Arbeitsblatt")}</a>`).join("")
-    + `<button class="ab-plus" id="abNeu" data-tip="Neues Blatt">${IC.plus}</button>`;
-  const k = (id, ic, tip) => `<button class="ab-ik" id="${id}" data-tip="${tip}">${ic}</button>`;
-  app.unterleiste(`${chips}<div class="rechts ab-werkzeuge">
-    ${geteilt ? "" : k("abRueck", IC.rueck, "Rückgängig (Strg+Z)") + k("abVor", IC.vor, "Wiederholen (Strg+Y)") + `<span class="ab-trenn"></span>`}
-    ${k("abLoes", IC.auge, "Lösungen zeigen")}
-    <span class="ab-trenn"></span>
-    ${geteilt ? "" : k("abLeeren", IC.leeren, "Blatt leeren") + k("abTeilen", IC.teilen, "Link teilen")}
-    ${k("abSichern", IC.sichern, "Als Datei sichern")}${geteilt ? "" : k("abLaden", IC.laden, "Datei laden")}
-    <span class="ab-trenn"></span>
-    ${k("abWord", IC.word, "Word")}${k("abPdf", IC.pdf, "PDF")}${k("abDruck", IC.druck, "Drucken")}</div>`);
+/* ---------- Kopf des Editors: Titelzeile, Reiter, Menüband ---------- */
+const REITER = [["start", "Start"], ["einfuegen", "Einfügen"], ["seite", "Seite"], ["diff", "Differenzierung"], ["ansicht", "Ansicht"]];
+function baueKopf() {
+  const kopf = $("#abKopf"); if (!kopf) return;
+  const ik = (id, ic, tip) => `<button class="ab-ik" id="${id}" data-tip="${tip}">${ic}</button>`;
+  kopf.innerHTML = `<div class="ab-titel">
+    <a href="#/" class="ab-logo" data-tip="Startseite">${LOGO}</a>
+    <div class="ab-name"><input id="abName" value="${esc(doc.name || "")}" spellcheck="false" ${geteilt ? "readonly" : ""} aria-label="Name des Blatts">${geteilt ? "" : `<button class="ab-name-pfeil" id="abBlaetter" data-tip="Blätter">${IC.pfeil}</button>`}</div>
+    <div class="ab-titel-rechts">
+      ${geteilt ? "" : ik("abRueck", IC.rueck, "Rückgängig (Strg+Z)") + ik("abVor", IC.vor, "Wiederholen (Strg+Y)") + `<span class="ab-trenn"></span>`}
+      ${ik("abLoes", IC.auge, "Lösungen zeigen")}
+      ${geteilt ? ik("abSichern", IC.sichern, "Als Datei sichern") + ik("abWord", IC.word, "Word") + ik("abPdf", IC.pdf, "PDF") : ik("abTeilen", IC.teilen, "Link teilen")}
+      ${ik("abDruck", IC.druck, "Drucken (Strg+P)")}
+      ${geteilt ? "" : `<span class="ab-trenn"></span>` + ik("abSchliessen", IC.zu, "Schließen")}
+    </div></div>` + (geteilt ? "" : `<nav class="ab-reiter" id="abReiter"></nav><div class="ab-band" id="abBand"></div>`);
+  const name = $("#abName");
+  name.oninput = () => { doc.name = name.value; ABSpeicher.speichere(doc); const f = $('#abDatei input[data-k="name"]'); if (f) f.value = name.value; };
+  name.onkeydown = e => { if (e.key === "Enter" || e.key === "Escape") { e.preventDefault(); e.stopPropagation(); name.blur(); } };
   leisteZustand();
 }
 function leisteZustand() {
@@ -138,7 +175,198 @@ function leisteZustand() {
   $("#abRueck")?.classList.toggle("aus", !h?.u.length);
   $("#abVor")?.classList.toggle("aus", !h?.r.length);
   $("#abLoes")?.classList.toggle("an", zeigeLoes);
+  $$('[data-band="loes"]').forEach(b => b.classList.toggle("an", zeigeLoes));
 }
+const kontextName = () => wahlFrei ? "Bild" : wahl === "#kopf" ? "Kopf" : (wahl && B[doc.bs.find(b => b.id === wahl)?.typ]?.name) || "";
+function baueReiter() {
+  const r = $("#abReiter"); if (!r) return;
+  const kn = kontextName();
+  if (!kn) kontextReiter = false;
+  r.innerHTML = `<button class="ab-reiter-datei" data-reiter="datei">Datei</button>` + REITER.map(([v, n]) => `<button data-reiter="${v}" class="${!kontextReiter && reiter === v ? "an" : ""}">${n}</button>`).join("")
+    + (kn ? `<button data-reiter="kontext" class="kontext ${kontextReiter ? "an" : ""}">${esc(kn)}</button>` : "");
+}
+function reiterWechseln(v) {
+  bandPop?.zu();
+  if (v === "kontext") kontextReiter = true;
+  else { reiter = v; kontextReiter = false; lsSet("abReiter", v); }
+  baueReiter(); baueBand(); panelZeigen(); planeRender();
+}
+
+/* Felder der aktuellen Auswahl (Baustein, Kopf oder freies Bild) */
+function auswahlFelder() {
+  if (wahlFrei) {
+    const f = doc.frei.find(x => x.id === wahlFrei); if (!f) return null;
+    return { d: f, istB: true, titel: "Freies Bild", frei: true, alle: [{ t: "bild", k: "src" }, { t: "zahl", k: "w", l: "Breite (mm)", min: 10, max: 280 }, { t: "an", k: "rahmen", l: "Rahmen" }, { t: "knopf", a: "freiZurueck", l: "In den Textfluss setzen" }] };
+  }
+  if (wahl === "#kopf") return { d: doc.s, istB: false, titel: "Kopf", alle: [
+    { t: "text", k: "titel", l: "Überschrift" },
+    { t: "mehr", k: "kopf", l: "Felder", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] },
+    { t: "an", k: "kopfLinie", l: "Trennlinie", standard: true },
+    { t: "zahl", k: "kopfAbstand", l: "Abstand (mm)", min: 0, max: 60 }] };
+  const b = doc.bs.find(x => x.id === wahl); if (!b) return null;
+  const def = B[b.typ];
+  const vorne = def.anw !== undefined ? [{ t: "anw" }] : [];
+  if (def.stufen) vorne.push({ t: "stufe" });
+  const hinten = def.umbruch ? [] : [{ t: "breite" }];
+  if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
+  if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
+  return { d: b, istB: true, titel: def.name, def, alle: [...vorne, ...def.f.filter(f => !f.t || f.t !== "suche" || app.aufgabenListe), ...hinten] };
+}
+/* Was passt kompakt ins Menüband? Alles andere klappt rechts auf. */
+const BAND_EXTRA = new Set(["anw", "stufe", "wuerfel", "breite"]);
+const imBand = f => ["zahl", "an", "wahl", "katwahl", "text", "knopf", "bild"].includes(f.t) || (f.t === "mehr" && f.o.length <= 4);
+
+function baueBand() {
+  const band = $("#abBand"); if (!band) return;
+  restFelder = [];
+  const A = auswahlFelder();
+  if (!A) kontextReiter = false;
+  band.classList.toggle("kontext", kontextReiter);
+  if (kontextReiter) return kontextBand(band, A);
+  const s = doc.s, F = (liste, pre) => felder(liste, s, "s", pre, true);
+  const G = (name, inhalt, kl = "") => `<div class="ab-gruppe ${kl}"><div class="ab-gruppe-inhalt">${inhalt}</div><div class="ab-gruppe-name">${name}</div></div>`;
+  const gross = (attr, ic, l, an, pfeil) => `<button class="ab-gross ${an ? "an" : ""}" ${attr}>${ic}<span>${l}${pfeil ? IC.pfeil : ""}</span></button>`;
+  const schalt = (attr, ic, l, an) => `<button class="ab-schalt ${an ? "an" : ""}" ${attr}>${ic}<span>${l}</span></button>`;
+  let h = "";
+  if (reiter === "start") {
+    h = G("Schrift", `<div class="ab-spalte"><button class="ab-dd" data-band="schrift" style="font-family:${AB.FAM[s.schrift] || "GS"},Andika">${esc(FAM_NAME[s.schrift] || "Grundschrift")}${IC.pfeil}</button>${F([{ t: "zahl", k: "groesse", l: "Größe (pt)", min: 9, max: 28, step: .5 }], "bs")}</div>`)
+      + G("Lineatur", `<button class="ab-gross ab-lin-gross" data-band="lineatur">${linBild(s.lin || "2")}<span>${/^\d$/.test(s.lin || "2") ? "Lineatur " : ""}${esc(LIN_KURZ[s.lin || "2"] || "")}${IC.pfeil}</span></button><div class="ab-lin-info">${linMassText(s)}</div>`)
+      + G("Kopf", `<div class="ab-spalte ab-kopf-gruppe">${F([{ t: "text", k: "titel", platzhalter: "Überschrift" }, { t: "mehr", k: "kopf", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] }], "bk")}</div>`)
+      + G("Klassenstufe", `<div class="ab-spalte">${F([{ t: "wahl", k: "klasse", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" }], "bc")}${s.klasse ? `<button class="ab-link" data-a="klasseAlle">Auf alle Bausteine anwenden</button>` : ""}</div>`)
+      + G("Aufgaben", `<div class="ab-spalte">${schalt(`data-band="nummern"`, IC.nummer, "Nummerieren", s.nummern)}${schalt(`data-band="loes"`, IC.auge, "Lösungen zeigen", zeigeLoes)}</div>`)
+      + G("Exportieren", gross(`data-band="pdf"`, IC.pdf, "PDF", false, true) + gross(`data-band="word"`, IC.word, "Word", false, true) + gross(`data-band="druck"`, IC.druck, "Drucken", false, true));
+  } else if (reiter === "einfuegen") {
+    const typ = (t, ic, l) => B[t] ? `<button class="ab-gross" data-typ="${t}">${ic}<span>${l}</span></button>` : "";
+    const kats = KAT.map(([k, n]) => [k, n, Object.values(B).filter(d => d.kat === k && !d.versteckt)]).filter(g => g[2].length && g[0] !== "text");
+    const KIC = { schreiben: IC.linien, mathe: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>', deutsch: '<svg viewBox="0 0 24 24"><path d="M5 19L10.5 5h1L17 19M7.3 14h8.4"/></svg>', sache: '<svg viewBox="0 0 24 24"><path d="M12 21c-5-3-7-7-7-11a7 7 0 0 1 14 0c0 4-2 8-7 11z"/><path d="M12 21V10"/></svg>', quiz: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.6v.6M12 17v.5"/></svg>', portal: IC.alle };
+    h = G("Text und Gestaltung", typ("ueberschrift", IC.ueberschrift, "Überschrift") + typ("text", IC.text, "Text") + typ("kasten", IC.kategorie, "Merkkasten") + typ("tabelle", IC.tabelle, "Tabelle") + gross(`data-band="kat:text"`, IC.alle, "Mehr", false, true))
+      + G("Bilder", typ("bild", IC.bild, "Bild"))
+      + G("Bausteine", kats.map(([k, n, ds]) => gross(`data-band="kat:${k}"`, KIC[k] || IC.kategorie, esc(n.replace("Rätsel und Quiz", "Rätsel").replace("Sachunterricht", "Sache")), false, true)).join(""))
+      + G("Gliedern", typ("linie", '<svg viewBox="0 0 24 24"><path d="M3 12h18"/></svg>', "Trennlinie") + typ("abstand", '<svg viewBox="0 0 24 24"><path d="M12 4v16M8 8l4-4 4 4M8 16l4 4 4-4"/></svg>', "Abstand") + typ("umbruch", IC.umbruch, "Seitenumbruch"));
+  } else if (reiter === "seite") {
+    h = G("Format", gross(`data-band="format:hoch"`, IC.hochf, "Hoch", (s.format || "hoch") === "hoch") + gross(`data-band="format:quer"`, IC.querf, "Quer", s.format === "quer"))
+      + G("Seitenrand", `<div class="ab-spalte">${F([{ t: "zahl", k: "rand", l: "Rand (mm)", min: 6, max: 30 }], "br")}${schalt(`data-band="seitenzahl"`, IC.seitenzahl, "Seitenzahlen", s.seitenzahl)}</div>`)
+      + G("Abheften", `<div class="ab-band-felder">${schalt(`data-band="loch"`, IC.loch, "Lochrand", s.loch)}${s.loch ? F([{ t: "wahl", k: "lochSeite", l: "Lochung", o: [["links", "Links"], ["oben", "Oben"]], std: "links" }, { t: "zahl", k: "heft", l: "Breite (mm)", min: 18, max: 40, std: 25 }, { t: "an", k: "duplex", l: "Beidseitig drucken" }], "bh") : ""}</div>`)
+      + G("Umbruch", `<button class="ab-gross" data-typ="umbruch">${IC.umbruch}<span>Seitenumbruch</span></button>`);
+  } else if (reiter === "diff") {
+    const lhAn = s.lh?.boegen || s.lh?.farbe || s.lh?.trenn;
+    h = G("Silbenhilfe", `<div class="ab-spalte">${F([{ t: "mehr", k: "lh", o: [["boegen", "Silbenbögen"], ["farbe", "Silben farbig"], ["trenn", "Silbenpunkte"]] }], "bl")}${lhAn ? F([{ t: "wahl", k: "lhAb", l: "Ab", o: [["1", "1 Silbe"], ["2", "2 Silben"], ["3", "3 Silben"]], std: "2" }], "ba") : ""}</div>`)
+      + G("Vokale", F([{ t: "wahl", k: "lhVokale", o: [["aus", "Aus"], ["punkt", "Punkt"], ["rot", "Rot"], ["rotblau", "Rot/blau"]], std: "aus" }], "bv"))
+      + G("Gilt für", F([{ t: "mehr", k: "lh", o: [["anw", "Auch Anweisungen"]] }], "bw"))
+      + G("Fassung", `<button class="ab-gross" data-a="lhKopie">${IC.kopie}<span>Mit Lesehilfe als neues Blatt</span></button>`);
+  } else if (reiter === "ansicht") {
+    const pz = Math.round(kBerechnen() / MM_PX * 100);
+    h = G("Zoom", `<button class="ab-ik" data-band="zoom:-" data-tip="Verkleinern">${IC.lupeKlein}</button><span class="ab-zoomwert">${pz} %</span><button class="ab-ik" data-band="zoom:+" data-tip="Vergrößern">${IC.lupe}</button>`
+        + gross(`data-band="zoom:0"`, IC.breite, "Seitenbreite", !zoom) + gross(`data-band="zoom:1"`, IC.hochf, "100 %", zoom === 1))
+      + G("Leisten", schalt(`data-band="bib"`, IC.leiste, "Bausteine", !bibZu))
+      + G("Lösungen", schalt(`data-band="loes"`, IC.auge, "Lösungen zeigen", zeigeLoes));
+  }
+  band.innerHTML = h;
+  bindeFelder(band, s, false);
+}
+/* Kontext-Reiter: Einstellungen des gewählten Bausteins */
+function kontextBand(band, A) {
+  const d = A.d, sicht = A.alle.filter(f => !f.wenn || f.wenn(d));
+  const schnell = sicht.filter(f => !BAND_EXTRA.has(f.t) && imBand(f));
+  const hat = t => sicht.some(f => f.t === t);
+  const G = (name, inhalt, kl = "") => `<div class="ab-gruppe ${kl}"><div class="ab-gruppe-inhalt">${inhalt}</div><div class="ab-gruppe-name">${name}</div></div>`;
+  const bf = bruch(d), BR = { 1: "ganz", .75: "¾", .5: "½", .25: "¼" };
+  const brName = bf > .999 ? "ganz" : BR[bf] || (Math.abs(bf - 2 / 3) < .01 ? "⅔" : Math.abs(bf - 1 / 3) < .01 ? "⅓" : Math.round(bf * 100) + " %");
+  const male = n => {
+    const drin = new Set(schnell.slice(0, n));
+    restFelder = sicht.filter(f => !BAND_EXTRA.has(f.t) && !drin.has(f));
+    band.innerHTML = (hat("anw") ? G(A.def?.anwLang ? "Aufgabe" : "Arbeitsanweisung", anwBand(d), "ab-g-anw") : "")
+      + (hat("stufe") ? G("Schwierigkeit", felder([{ t: "stufe" }], d, "b", "bt")) : "")
+      + (n ? G("Einstellungen", `<div class="ab-band-felder">${felder(schnell.slice(0, n), d, "b", "bq", true)}</div>`) : "")
+      + (hat("wuerfel") ? G("Erzeugen", `<button class="ab-gross" data-a="wuerfel">${IC.wuerfel}<span>Neu würfeln</span></button>`) : "")
+      + (hat("breite") ? G("Breite", `<button class="ab-gross" data-band="breite">${IC.breite}<span>${brName}${bf < .999 ? " · " + ({ links: "links", mitte: "Mitte", rechts: "rechts" }[d.pos || "links"]) : ""}${IC.pfeil}</span></button>`) : "")
+      + (A.istB && !A.frei ? G("Anordnen", `<div class="ab-ik-raster"><button class="ab-ik" data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button class="ab-ik" data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button class="ab-ik" data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button></div>`) : "")
+      + (A.frei ? G("Anordnen", `<button class="ab-gross" data-a="freiweg">${IC.muell}<span>Löschen</span></button>`) : "")
+      + (restFelder.length ? G("Optionen", `<button class="ab-gross ${eigZu ? "" : "an"}" data-band="optionen">${IC.optionen}<span>Weitere Optionen</span></button>`) : "");
+  };
+  let n = schnell.length;
+  male(n);
+  while (n > 0 && band.scrollWidth > band.clientWidth + 1) male(--n);
+  bindeFelder(band, d, A.istB);
+}
+const anwBand = d => `<div class="ab-richbox ab-band-anw"><div class="ab-ce" contenteditable="true" spellcheck="true" data-k="anw">${zuRichHtml(d.anw)}</div>
+  <div class="ab-band-anw-unten"><div class="ab-rich">${RICH.map(([c, n, t, ic]) => `<button data-rich="${c}" data-tip="${n} · ${t}" tabindex="-1">${ic}</button>`).join("")}</div>
+  <button class="ab-symwahl" data-band="symbole" data-tip="Symbole">${(d.sym || []).length ? (d.sym || []).slice(0, 3).map(symSvg).join("") : symSvg("schreiben")}${IC.pfeil}</button>
+  <div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div></div>`;
+const symSvg = k => { const s = SYM[k]; return s ? `<svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="stroke-width:${s[2] ? 1.55 : .65}"><path d="${s[1]}"/></svg>` : ""; };
+const symRaster = d => `<div class="ab-sym ab-sym-raster">${Object.entries(SYM).map(([k, s]) => `<button data-sym="${k}" class="${(d.sym || []).includes(k) ? "an" : ""}">${symSvg(k)}<span>${esc(s[0])}</span></button>`).join("")}</div>`;
+function linMassText(s) {
+  const art = s.lin || "2", m = AB.linStd(art); if (!m) return "";
+  const v = x => s["lm" + art + x] ?? m[x];
+  return m.ob != null ? `<span>Ober ${v("ob")} · Mittel ${v("mi")} · Unter ${v("un")}</span><span>Zeilenabstand ${v("ab")} mm</span>` : `<span>Linienabstand ${v("ab")} mm</span>`;
+}
+
+/* Rechte Leiste: nur, was nicht ins Menüband passt */
+function panelZeigen() {
+  const box = $("#abEig"), ed = $("#abEditor"); if (!box || !ed) return;
+  const A = auswahlFelder();
+  const rest = A ? (kontextReiter ? restFelder : A.alle) : [];
+  ed.classList.toggle("eig-weg", !rest.length || geteilt);
+  if (!rest.length || geteilt) { box.innerHTML = ""; return; }
+  box.innerHTML = `<div class="ab-eig-kopf"><button class="ab-zuklapp" data-tip="Einklappen">${IC.rechts}</button><h3>${esc(A.titel)}</h3>${kontextReiter ? "" : A.istB && !A.frei ? `<button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button>` : ""}</div><button class="ab-aufklapp" data-tip="Optionen">${IC.links}</button>`
+    + `<div class="ab-felder">${felder(rest, A.d, "b")}</div>`;
+  bindeFelder(box, A.d, A.istB);
+}
+
+/* Aufklappfenster am Menüband (bleibt offen, bis man daneben klickt) */
+let popZuletzt = { key: "", t: 0 };
+function bandPopup(knopf, key, render, binde, kl = "") {
+  if (bandPop?.key === key) { bandPop.zu(); return; }
+  if (popZuletzt.key === key && Date.now() - popZuletzt.t < 350) return;
+  bandPop?.zu();
+  const pop = document.createElement("div"); pop.className = "ab-pop ab-bandpop " + kl;
+  document.body.appendChild(pop);
+  const r = knopf.getBoundingClientRect();
+  const neu = () => { pop.innerHTML = render(); binde?.(pop); };
+  neu();
+  pop.style.top = r.bottom + 6 + "px";
+  pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.left)) + "px";
+  const aussen = e => { if (pop.contains(e.target) || e.target.closest(".ab-pop")) return; popZuletzt = { key, t: Date.now() }; zu(); };
+  const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); if (bandPop?.pop === pop) bandPop = null; $$(`[data-band="${key}"]`).forEach(b => b.classList.remove("offen")); };
+  setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
+  bandPop = { pop, key, neu: () => { neu(); $$(`[data-band="${key}"]`).forEach(b => b.classList.add("offen")); }, zu };
+  knopf.classList.add("offen");
+}
+function bandAktion(a, el) {
+  const s = doc.s;
+  const setzeS = (k, v) => { merken(); s[k] = v; geaendert(true); };
+  if (a === "schrift") bandPopup(el, a, () => Object.entries(FAM_NAME).map(([k, n]) => `<button data-v="${k}" class="${s.schrift === k ? "an" : ""}" style="font-family:${AB.FAM[k]},Andika;font-weight:400;font-size:17px">${esc(n)}</button>`).join(""),
+    pop => pop.onclick = e => { const b = e.target.closest("[data-v]"); if (!b) return; bandPop?.zu(); setzeS("schrift", b.dataset.v); }, "ab-schriftpop");
+  else if (a === "lineatur") bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "lin", k: "lin", ohneBlatt: true }, ...linMassFelder(doc.s)], doc.s, "s", "lp")}</div>`, pop => bindeFelder(pop, doc.s, false), "ab-linbandpop");
+  else if (a === "breite") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "breite" }], A.d, "b", "bb")}</div>`, pop => bindeFelder(pop, A.d, true), "ab-breitepop"); }
+  else if (a === "symbole") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => symRaster(A.d), pop => bindeFelder(pop, A.d, true), "ab-sympop"); }
+  else if (a.startsWith("kat:")) {
+    const k = a.slice(4), n = KAT.find(x => x[0] === k)?.[1] || "";
+    katPopup(el, [[n, Object.values(B).filter(d => d.kat === k && !d.versteckt).map(d => [d.typ, d.name])]], "", typ => einfuegen(neuerBaustein(typ)), { flach: true, links: true });
+  }
+  else if (a === "pdf") ausgabeMenue(el, art => exportieren("pdf", art));
+  else if (a === "word") ausgabeMenue(el, art => exportieren("word", art));
+  else if (a === "druck") ausgabeMenue(el, drucken);
+  else if (a === "loes") { zeigeLoes = !zeigeLoes; leisteZustand(); zeichne(); }
+  else if (a === "nummern" || a === "seitenzahl" || a === "loch") setzeS(a, !s[a]);
+  else if (a.startsWith("format:")) setzeS("format", a.slice(7));
+  else if (a === "bib") { bibZu = !bibZu; lsSet("abBibZu", bibZu); $("#abEditor").classList.toggle("bib-zu", bibZu); baueBand(); planeRender(); }
+  else if (a === "optionen") { eigZu = !eigZu; lsSet("abEigZu", eigZu); $("#abEditor").classList.toggle("eig-zu", eigZu); baueBand(); planeRender(); }
+  else if (a.startsWith("zoom:")) {
+    const v = a.slice(5), jetzt = kBerechnen() / MM_PX;
+    zoom = v === "+" ? Math.min(3, Math.round(jetzt * 10 + 1) / 10) : v === "-" ? Math.max(.4, Math.round(jetzt * 10 - 1) / 10) : +v;
+    lsSet("abZoom", zoom); zeichne(); baueBand();
+  }
+}
+/* Blätter-Auswahl am Namen */
+function blaetterMenue(knopf) {
+  const zuletzt = ABSpeicher.liste().filter(d => d.id !== doc.id).sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, 8);
+  bandPopup(knopf, "blaetter", () => (zuletzt.length ? `<div class="ab-pop-titel">Zuletzt geöffnet</div>` + zuletzt.map(d => `<button data-id="${d.id}">${esc(d.name || "Arbeitsblatt")}<small>${datum(d.geoeffnet || d.geaendert)}</small></button>`).join("") + `<hr>` : "")
+    + `<button data-seite="blaetter">${IC.ordner}Alle Blätter</button><button data-seite="neu">${IC.plus}Neues Blatt</button>`,
+    pop => pop.onclick = e => { const b = e.target.closest("button"); if (!b) return; bandPop?.zu(); if (b.dataset.id) location.hash = "#/arbeitsblatt/" + b.dataset.id; else dateiZeigen(b.dataset.seite); }, "ab-blaetterpop");
+}
+const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: "numeric" }) : "";
 
 /* ---------- Bibliothek ---------- */
 function baueBib() {
@@ -165,8 +393,7 @@ function baueBib() {
 function zeichne() {
   if (!doc || !$("#abSeiten")) return;
   L = layout(doc, { loes: zeigeLoes });
-  const mitte = $("#abMitte");
-  k = Math.max(1.5, Math.min(4.3, (mitte.clientWidth - 56) / L.W));
+  k = kBerechnen();
   const box = $("#abSeiten");
   box.style.setProperty("--k", k);
   const pct = (v, g) => (v / g * 100) + "%";
@@ -186,6 +413,14 @@ function zeichne() {
   inlinePos();
 }
 
+/* Maßstab: fester Zoom oder Seitenbreite (rechts immer Platz für die Optionsleiste mitgerechnet, damit das Blatt beim Auswählen nicht springt) */
+const MM_PX = 96 / 25.4;
+function kBerechnen() {
+  if (zoom) return zoom * MM_PX;
+  const ed = $("#abEditor"), W = L?.W || (doc?.s?.format === "quer" ? 297 : 210);
+  const frei = (ed?.clientWidth || innerWidth) - (geteilt ? 0 : (bibZu ? 28 : 232) + 300) - 56;
+  return Math.max(1.5, Math.min(4.3, frei / W));
+}
 /* Lochung und Heftrand nur am Bildschirm andeuten (DIN ISO 838: Lochmitte 12 mm vom Rand, 80 mm Abstand) */
 function lochMarken(p) {
   if (!p.heftSeite || geteilt) return "";
@@ -317,67 +552,14 @@ function freiZiehen(ev, f, modus) {
   document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
 }
 
-/* ---------- Eigenschaften ---------- */
+/* ---------- Auswahl geändert: Reiter, Menüband und rechte Leiste neu ---------- */
+let letzteWahl = null;
 function zeigeEig() {
-  const box = $("#abEig"); if (!box) return;
-  const kopfZeile = (titel, extra = "") => `<div class="ab-eig-kopf"><button class="ab-zuklapp" data-tip="Einklappen">${IC.rechts}</button><h3>${titel}</h3>${extra}</div><button class="ab-aufklapp" data-tip="Eigenschaften">${IC.links}</button>`;
-  if (wahlFrei) {
-    const f = doc.frei.find(x => x.id === wahlFrei);
-    if (!f) { wahlFrei = null; return zeigeEig(); }
-    box.innerHTML = kopfZeile("Freies Bild", `<button class="ab-ik klein" data-a="freiweg" data-tip="Löschen">${IC.muell}</button>`) + `<div class="ab-felder">${felder([{ t: "bild", k: "src" }, { t: "zahl", k: "w", l: "Breite (mm)", min: 10, max: 280 }, { t: "an", k: "rahmen", l: "Rahmen" }, { t: "knopf", a: "freiZurueck", l: "In den Textfluss setzen" }], f, "frei")}</div>`;
-    bindeFelder(box, f, true);
-    return;
-  }
-  if (wahl === "#kopf") {
-    box.innerHTML = kopfZeile("Kopf") + `<div class="ab-felder">${felder([
-      { t: "text", k: "titel", l: "Überschrift" },
-      { t: "mehr", k: "kopf", l: "Felder", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] },
-      { t: "an", k: "kopfLinie", l: "Trennlinie", standard: true },
-      { t: "zahl", k: "kopfAbstand", l: "Abstand der Linie (mm)", min: 0, max: 60 },
-    ], doc.s, "s")}</div>`;
-    bindeFelder(box, doc.s, false);
-    return;
-  }
-  const b = doc.bs.find(x => x.id === wahl);
-  if (!b) {
-    const s = doc.s;
-    box.innerHTML = kopfZeile("Blatt") + `<div class="ab-felder">${felder([
-      { t: "text", k: "name", l: "Name des Blatts", ziel: "doc" },
-      { t: "wahl", k: "klasse", l: "Klassenstufe", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" },
-      { t: "knopf", a: "klasseAlle", l: "Klassenstufe auf alle Bausteine anwenden", wenn: s => s.klasse },
-      { t: "text", k: "ordner", l: "Ordner", platzhalter: "z. B. Herbst, Einmaleins …" },
-      { t: "text", k: "titel", l: "Überschrift" },
-      { t: "mehr", k: "kopf", l: "Kopfzeile", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] },
-      { t: "wahl", k: "schrift", l: "Schrift", o: Object.entries(FAM_NAME).map(([k, v]) => [k, v.replace("Grundschrift mit Grundlinie", "Mit Grundlinie")]) },
-      { t: "zahl", k: "groesse", l: "Schriftgröße (pt)", min: 9, max: 28, step: .5 },
-      { t: "lin", k: "lin", l: "Lineatur", ohneBlatt: true },
-      ...linMassFelder(s),
-      { t: "wahl", k: "format", l: "Format", o: [["hoch", "Hochformat"], ["quer", "Querformat"]] },
-      { t: "zahl", k: "rand", l: "Rand (mm)", min: 6, max: 30 },
-      { t: "an", k: "loch", l: "Lochrand zum Abheften" },
-      { t: "wahl", k: "lochSeite", l: "Lochung", o: [["links", "Links"], ["oben", "Oben"]], std: "links", wenn: s => s.loch },
-      { t: "zahl", k: "heft", l: "Lochrand (mm)", min: 18, max: 40, std: 25, wenn: s => s.loch },
-      { t: "an", k: "duplex", l: "Beidseitig drucken", wenn: s => s.loch },
-      { t: "an", k: "nummern", l: "Aufgaben nummerieren" },
-      { t: "an", k: "seitenzahl", l: "Seitenzahlen" },
-      { t: "mehr", k: "lh", l: "Lesehilfe", o: [["boegen", "Silbenbögen"], ["farbe", "Silben farbig"], ["trenn", "Silbenpunkte"], ["anw", "Auch Anweisungen"]] },
-      { t: "wahl", k: "lhVokale", l: "Vokale", o: [["aus", "Aus"], ["punkt", "Punkt"], ["rot", "Rot"], ["rotblau", "Rot/blau"]], std: "aus" },
-      { t: "wahl", k: "lhAb", l: "Silbenhilfe ab", o: [["1", "1 Silbe"], ["2", "2 Silben"], ["3", "3 Silben"]], std: "2", wenn: s => s.lh?.boegen || s.lh?.farbe || s.lh?.trenn },
-      { t: "knopf", a: "lhKopie", l: "Fassung mit Lesehilfe als neues Blatt" },
-      { t: "knopf", a: "blattWeg", l: "Blatt löschen", gefahr: true },
-    ], s, "s")}</div>`;
-    bindeFelder(box, s, false);
-    return;
-  }
-  const def = B[b.typ];
-  const vorne = def.anw !== undefined ? [{ t: "anw" }] : [];
-  if (def.stufen) vorne.push({ t: "stufe" });
-  const hinten = def.umbruch ? [] : [{ t: "breite" }];
-  if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
-  if (AB.lesehilfeVon?.(doc, {}) ) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
-  box.innerHTML = kopfZeile(esc(def.name), `<button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button>`)
-    + `<div class="ab-felder">${felder([...vorne, ...def.f.filter(f => !f.t || f.t !== "suche" || app.aufgabenListe), ...hinten], b, "b")}</div>`;
-  bindeFelder(box, b, true);
+  if (!$("#abEig")) return;
+  const sel = wahlFrei ? "f:" + wahlFrei : wahl;
+  if (sel !== letzteWahl) { letzteWahl = sel; kontextReiter = !!sel; bandPop?.zu(); }
+  if (geteilt) { $("#abEditor").classList.add("eig-weg"); return; }
+  baueReiter(); baueBand(); panelZeigen();
 }
 
 /* Eigene Linienabstände für die gewählte Lineatur des Blatts */
@@ -416,9 +598,9 @@ function linBild(v) {
   }
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice">${g}</svg>`;
 }
-function felder(liste, d, ziel) {
+function felder(liste, d, ziel, pre = "abf", kompakt = false) {
   return liste.filter(f => !f.wenn || f.wenn(d)).map((f, i) => {
-    const id = "abf" + i, [lt, lh] = teileLabel(f.l), lab = f.l ? `<label for="${id}">${esc(lt)}${lh ? `<small class="ab-hint">${esc(lh)}</small>` : ""}</label>` : "";
+    const id = pre + i, [lt, lh] = teileLabel(f.l), lab = f.l ? `<label for="${id}">${esc(lt)}${lh ? `<small class="ab-hint">${esc(lh)}</small>` : ""}</label>` : "";
     const wert = f.ziel === "doc" ? doc[f.k] : d[f.k];
     switch (f.t) {
       case "text": return `<div class="ab-f">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.platzhalter ? `placeholder="${esc(f.platzhalter)}"` : ""} value="${esc(wert ?? "")}"></div>`;
@@ -429,8 +611,8 @@ function felder(liste, d, ziel) {
       case "wahl": {
         const akt = String(wert ?? f.std), lang = Math.max(...f.o.map(o => o[1].length));
         const breite = f.o.reduce((a, o) => a + o[1].length * 7 + 18, 0);
-        if (f.o.length <= SEG_MAX && lang <= 17) {
-          const sp = breite <= 262 ? 0 : lang > 10 || f.o.length === 4 ? 2 : 3;
+        if (kompakt ? f.o.length <= 5 && breite <= 250 && lang <= 9 : f.o.length <= SEG_MAX && lang <= 17) {
+          const sp = kompakt || breite <= 262 ? 0 : lang > 10 || f.o.length === 4 ? 2 : 3;
           return `<div class="ab-f">${lab}<div class="ab-seg${sp ? " raster" : ""}" ${sp ? `style="--sp:${sp}"` : ""} data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n]) => `<button data-v="${esc(v)}" class="${akt === String(v) ? "an" : ""}">${esc(n)}</button>`).join("")}</div></div>`;
         }
         const wid = (WAHL.set(++wahlNr, f), wahlNr), n = f.o.find(o => String(o[0]) === akt)?.[1] ?? "–";
@@ -542,11 +724,14 @@ function zoneOeffnen(id, zi, pt) {
 }
 /* Feld in der Seitenleiste anspringen, kurz aufleuchten lassen, Textfelder gleich bearbeitbar */
 function feldFokus(key) {
-  const box = $("#abEig"); if (!box || !key) return;
+  if (!key) return;
+  for (const box of [$("#abEig"), $("#abBand")]) if (box && feldFokusIn(box, key)) return;
+}
+function feldFokusIn(box, key) {
   const el = $(`.ab-ce[data-k="${key}"], textarea[data-k="${key}"], input[data-k="${key}"]:not([type=checkbox]), [data-katwahl="${key}"], [data-wahl][data-k="${key}"], .ab-seg[data-k="${key}"], [data-mehrliste="${key}"], .ab-lin[data-k="${key}"], input[type=checkbox][data-k="${key}"], .ab-raster [data-zelle]`, box)
     || (key === "zellen" ? $(".ab-raster [data-zelle]", box) : null);
-  const f = el?.closest(".ab-f"); if (!f) return;
-  f.scrollIntoView({ block: "center", behavior: "smooth" });
+  const f = el?.closest(".ab-f, .ab-band-anw"); if (!f) return false;
+  if (box.id === "abEig") f.scrollIntoView({ block: "center", behavior: "smooth" });
   f.classList.remove("ab-blink"); void f.offsetWidth; f.classList.add("ab-blink");
   setTimeout(() => f.classList.remove("ab-blink"), 1300);
   if (el.matches("textarea, input[type=text], input[type=number], .ab-ce, .ab-raster input")) {
@@ -554,6 +739,7 @@ function feldFokus(key) {
     if (el.matches(".ab-ce")) { const r = document.createRange(); r.selectNodeContents(el); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); }
     else if (el.setSelectionRange && el.type !== "number") { const n = el.value.length; el.setSelectionRange(n, n); }
   }
+  return true;
 }
 function inlineZu() {
   if (!inline) return;
@@ -579,7 +765,7 @@ function textDirekt(b, z, zi) {
   inline = { id: b.id, zi, el, ce };
   inlinePos();
   bindeRich(ce, $(".ab-rich", el), () => { merken(true); b[z.k] = z.plain ? plainText(ce).replace(z.einzeilig ? /\n/g : /$^/, " ") : ausRich(ce); geaendert(false);
-    const pf = $(`#abEig [data-k="${z.k}"]`); if (pf && pf !== document.activeElement) { if (pf.classList.contains("ab-ce")) pf.innerHTML = zuRichHtml(b[z.k]); else pf.value = b[z.k]; } }, { plain: z.plain, einzeilig: z.einzeilig, fertig: true });
+    $$(`#abEig [data-k="${z.k}"], #abBand [data-k="${z.k}"]`).forEach(pf => { if (pf !== document.activeElement) { if (pf.classList.contains("ab-ce")) pf.innerHTML = zuRichHtml(b[z.k]); else pf.value = b[z.k]; } }); }, { plain: z.plain, einzeilig: z.einzeilig, fertig: true });
   ce.addEventListener("blur", () => setTimeout(() => { if (inline?.ce === ce && document.activeElement !== ce) inlineZu(); }));
   ce.focus();
   const sel = getSelection(), r = document.createRange(); r.selectNodeContents(ce); r.collapse(false); sel.removeAllRanges(); sel.addRange(r);
@@ -632,7 +818,7 @@ function bindeFelder(box, d, istBaustein) {
   const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) def.gen(d); };
   const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen); ziel(el)[k] = v;
     if (k === "klasse" && !istBaustein && AB.KLASSE_BLATT?.[v]) { Object.assign(doc.s, AB.KLASSE_BLATT[v]); AB.setzeLinEigen(doc.s); }
-    if (/^lm/.test(k)) { AB.setzeLinEigen(doc.s); $$(".ab-lin button", box).forEach(bt => { const sv = bt.querySelector("svg"); if (sv) sv.outerHTML = linBild(bt.dataset.v || doc.s.lin || "2"); }); } if (k === "name" && el.dataset.ziel === "doc") baueLeiste(); if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); geaendert(!!panelNeu); if (!panelNeu) liveNeu(box, d); };
+    if (/^lm/.test(k)) { AB.setzeLinEigen(doc.s); $$(".ab-lin button", box).forEach(bt => { const sv = bt.querySelector("svg"); if (sv) sv.outerHTML = linBild(bt.dataset.v || doc.s.lin || "2"); }); } if (k === "name" && el.dataset.ziel === "doc") { const n = $("#abName"); if (n) n.value = v; } if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); geaendert(!!panelNeu); if (!panelNeu) liveNeu(box, d); };
   $$("input[type=text][data-k], textarea[data-k]", box).forEach(el => el.oninput = () => setze(el, el.dataset.k, el.value, true, false));
   $$("input[type=number][data-k]", box).forEach(el => el.onchange = el.oninput = () => { const v = parseFloat(el.value); if (isNaN(v)) return; setze(el, el.dataset.k, Math.max(+el.min || -1e9, Math.min(+el.max || 1e9, v)), true, false); });
   $$("[data-schritt]", box).forEach(bt => bt.onclick = () => { const inp = bt.parentElement.querySelector("input"); const st = +inp.step || 1; inp.value = Math.max(+inp.min || -1e9, Math.min(+inp.max || 1e9, (parseFloat(inp.value) || 0) + st * +bt.dataset.schritt)); inp.oninput(); });
@@ -696,13 +882,15 @@ function bindeFelder(box, d, istBaustein) {
   async function knopf(bt) {
     const a = bt.dataset.a;
     if (a === "kopie") dupliziere(d.id);
+    else if (a === "hoch") verschiebe(d.id, -1);
+    else if (a === "runter") verschiebe(d.id, 1);
     else if (a === "weg") entferne(d.id);
     else if (a === "wuerfel") { merken(); delete d.zugSig; def.gen(d); geaendert(true); }
     else if (a === "suchselRi") { merken(); d.ri = [...bt.dataset.v]; def.gen(d); geaendert(true); }
     else if (a === "suchselGroesse") { merken(); d.groesse = +bt.dataset.v; def.gen(d); geaendert(true); }
     else if (a === "hochladen") { const r = await bildHochladen(); if (r) { merken(); Object.assign(d, r); geaendert(true); } }
     else if (a === "galerie") galerie(r => { merken(); Object.assign(d, r); geaendert(true); });
-    else if (a === "blattWeg") { if (confirm(`„${doc.name}“ wirklich löschen?`)) { await ABSpeicher.loesche(doc.id); location.hash = "#/arbeitsblatt/" + ABSpeicher.aktuell().id; } }
+    else if (a === "blattWeg") { if (confirm(`„${doc.name}“ wirklich löschen? Das lässt sich nicht rückgängig machen.`)) { await ABSpeicher.loesche(doc.id); location.hash = "#/arbeitsblatt/" + ABSpeicher.aktuell().id; } }
     else if (a === "freiMachen") {
       merken(); const st = L.seiten.flatMap(p => p.stuecke.map(s => ({ ...s, seite: p.nr }))).find(s => s.b.id === d.id);
       const w = st ? st.w * (d.breite || 60) / 100 : 80;
@@ -758,12 +946,12 @@ function katPopup(knopf, gruppen, aktuell, fertig, o = {}) {
   $(".ab-pop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-pop ab-katpop" + (o.flach ? " flach" : "");
   const alle = gruppen.flatMap(g => g[1]), suche = !o.flach || alle.length > 10;
-  if (o.flach) pop.style.width = Math.max(knopf.getBoundingClientRect().width, 200) + "px";
+  if (o.flach) pop.style.width = Math.max(knopf.getBoundingClientRect().width, o.links ? 250 : 200) + "px";
   pop.innerHTML = (suche ? `<div class="ab-bib-suche">${IC.suche}<input type="search" placeholder="Suchen"></div>` : "") + (o.flach ? `<div class="ab-katliste">${alle.map(([v, n]) => `<button class="ab-kat-el ${v === aktuell ? "an" : ""}" data-v="${esc(v)}" data-such="${esc(n.toLowerCase())}">${esc(n)}</button>`).join("")}</div>` : "") + (o.flach ? "" : `<div class="ab-katliste">${gruppen.map(([g, os]) => `<div class="ab-kat ${gruppen.length === 1 || os.some(o => o[0] === aktuell) ? "offen" : ""}" data-g="${esc(g)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(g)}<span>${os.length}</span></button><div class="ab-kat-inhalt">${os.map(([v, n]) => `<button class="ab-kat-el ${v === aktuell ? "an" : ""}" data-v="${esc(v)}" data-such="${esc(n.toLowerCase() + " " + g.toLowerCase())}">${esc(n)}</button>`).join("")}</div></div>`).join("")}</div>`);
   document.body.appendChild(pop);
   const r = knopf.getBoundingClientRect();
   const ph = Math.min(pop.offsetHeight, 420);
-  pop.style.top = (r.bottom + 4 + ph <= innerHeight - 8 ? r.bottom + 4 : r.top - ph - 4 >= 8 ? r.top - ph - 4 : Math.max(8, innerHeight - ph - 8)) + "px"; pop.style.left = Math.max(8, r.right - pop.offsetWidth) + "px";
+  pop.style.top = (r.bottom + 4 + ph <= innerHeight - 8 ? r.bottom + 4 : r.top - ph - 4 >= 8 ? r.top - ph - 4 : Math.max(8, innerHeight - ph - 8)) + "px"; pop.style.left = (o.links ? Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.left)) : Math.max(8, r.right - pop.offsetWidth)) + "px";
   const inp = $("input", pop);
   if (inp) inp.oninput = () => { const q = inp.value.trim().toLowerCase(); $$(".ab-kat-el", pop).forEach(el => el.hidden = q && !el.dataset.such.includes(q)); $$(".ab-kat", pop).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-kat-el:not([hidden])", k).length; }); };
   const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
@@ -918,41 +1106,33 @@ async function exportieren(wie, art) {
 }
 
 /* ---------- Neues Blatt / Vorlagen ---------- */
-function neuMenue(knopf) {
-  $(".ab-pop")?.remove();
-  const pop = document.createElement("div"); pop.className = "ab-pop breit";
-  pop.innerHTML = `<button data-v="-1">Leeres Blatt</button>${(AB.VORLAGEN || []).map((v, i) => `<button data-v="${i}">${esc(v.name)}<small>${esc(v.kurz || "")}</small></button>`).join("")}`;
-  document.body.appendChild(pop);
-  const r = knopf.getBoundingClientRect(); pop.style.top = r.bottom + 6 + "px"; pop.style.left = r.left + "px";
-  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); };
-  const aussen = e => { if (!e.target.closest(".ab-pop")) zu(); };
-  setTimeout(() => document.addEventListener("pointerdown", aussen, true));
-  pop.onclick = async e => {
-    const b = e.target.closest("[data-v]"); if (!b) return; zu();
-    const v = AB.VORLAGEN?.[+b.dataset.v];
-    const n = ABSpeicher.leer(v ? v.name : "Arbeitsblatt " + (ABSpeicher.liste().length + 1));
-    if (v) { Object.assign(n.s, v.s || {}); n.s.titel = v.titel ?? v.name; n.bs = v.bs().map(x => { const bb = { ...neuerBaustein(x.typ), ...x }; if (B[x.typ].gen && !x.ohneGen) B[x.typ].gen(bb); return bb; }); }
-    const d = await ABSpeicher.neu(n); wahl = null; location.hash = "#/arbeitsblatt/" + d.id;
-  };
+function vorlageDoc(i) {
+  const v = AB.VORLAGEN?.[i];
+  const n = ABSpeicher.leer(v ? v.name : "Arbeitsblatt " + (ABSpeicher.liste().length + 1));
+  if (doc?.s?.klasse && !v) { n.s.klasse = doc.s.klasse; if (AB.KLASSE_BLATT?.[n.s.klasse]) Object.assign(n.s, AB.KLASSE_BLATT[n.s.klasse]); }
+  if (v) { Object.assign(n.s, v.s || {}); n.s.titel = v.titel ?? v.name; n.bs = v.bs().map(x => { const bb = { ...neuerBaustein(x.typ), ...x }; if (B[x.typ].gen && !x.ohneGen) B[x.typ].gen(bb); return bb; }); }
+  return n;
 }
+async function neuesBlatt(i) { const d = await ABSpeicher.neu(vorlageDoc(i)); wahl = null; location.hash = "#/arbeitsblatt/" + d.id; }
 
 /* ---------- Ereignisse ---------- */
 function binden() {
-  const ul = $("#unterleiste");
-  ul.onclick = e => {
-    const b = e.target.closest("button"); if (!b) return;
+  $("#abKopf").onclick = e => {
+    const b = e.target.closest("button, a"); if (!b) return;
+    if (b.dataset.reiter) { if (b.dataset.reiter === "datei") dateiZeigen("blaetter"); else reiterWechseln(b.dataset.reiter); return; }
+    if (b.dataset.typ) { einfuegen(neuerBaustein(b.dataset.typ)); return; }
+    if (b.dataset.band) { bandAktion(b.dataset.band, b); return; }
     switch (b.id) {
-      case "abNeu": neuMenue(b); break;
+      case "abBlaetter": blaetterMenue(b); break;
       case "abRueck": rueck(); break;
       case "abVor": vor(); break;
       case "abLoes": zeigeLoes = !zeigeLoes; leisteZustand(); zeichne(); break;
-      case "abLeeren": if (doc.bs.length && confirm("Alle Bausteine von diesem Blatt entfernen?")) { merken(); doc.bs = []; doc.frei = []; wahl = null; geaendert(true); } break;
       case "abTeilen": teilen(); break;
       case "abSichern": sichern(); break;
-      case "abLaden": laden(); break;
       case "abDruck": ausgabeMenue(b, drucken); break;
       case "abPdf": ausgabeMenue(b, art => exportieren("pdf", art)); break;
       case "abWord": ausgabeMenue(b, art => exportieren("word", art)); break;
+      case "abSchliessen": location.hash = "#/"; break;
     }
   };
   const seiten = $("#abSeiten");
@@ -984,14 +1164,9 @@ function binden() {
   });
   seiten.addEventListener("dblclick", e => { const bs = e.target.closest(".ab-bs"); if (!bs) return; const f = $("#abEig .ab-ce, #abEig textarea, #abEig input[type=text]"); f?.focus(); if (f?.select) f.select(); else if (f) { const r = document.createRange(); r.selectNodeContents(f); getSelection().removeAllRanges(); getSelection().addRange(r); } });
   $("#abMitte").addEventListener("pointerdown", e => { if (e.target.id === "abMitte" && (wahl || wahlFrei)) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } });
-  if (!tastenAn) { document.addEventListener("keydown", tasten, true); window.addEventListener("resize", planeRender); document.addEventListener("mousemove", kopfMaus); tastenAn = true; }
+  if (!tastenAn) { document.addEventListener("keydown", tasten, true); window.addEventListener("resize", groesse); tastenAn = true; }
 }
 /* Kopfzeile erscheint nur, wenn die Maus an den oberen Rand geht */
-function kopfMaus(e) {
-  const b = document.body;
-  if (e.clientY <= 8) { if (!b.classList.contains("kopf-zeigen")) b.classList.add("kopf-zeigen"); return; }
-  if (b.classList.contains("kopf-zeigen") && !e.target.closest?.("#kopf, .land-menue, .gs-menue") && e.clientY > $("#kopf").getBoundingClientRect().bottom) b.classList.remove("kopf-zeigen");
-}
 function kopfAktion(a, schritt = 1) {
   merken(a !== "linie");
   const s = doc.s;
@@ -1002,11 +1177,18 @@ function kopfAktion(a, schritt = 1) {
 }
 function tasten(e) {
   if (!$("#abEditor")) return;
+  if (e.key === "Escape" && $(".ab-pop")) return; // Aufklappfenster schließen sich selbst
   if ($(".overlay:not([hidden])") && !e.target.closest?.(".ab-galerie")) return;
   const imFeld = e.target.matches?.("input, textarea, select, [contenteditable]");
   const strg = e.ctrlKey || e.metaKey;
   if (strg && e.key.toLowerCase() === "p") { e.preventDefault(); e.stopImmediatePropagation(); drucken("blatt"); return; }
   if (geteilt) return;
+  if (dateiSeite) { if (e.key === "Escape" && !imFeld) { e.preventDefault(); e.stopImmediatePropagation(); dateiZu(); } return; }
+  if (strg && !imFeld && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+    e.preventDefault(); e.stopImmediatePropagation();
+    const r = REITER.map(x => x[0]).concat(kontextName() ? ["kontext"] : []), i = r.indexOf(kontextReiter ? "kontext" : reiter);
+    reiterWechseln(r[(i + (e.key === "ArrowRight" ? 1 : -1) + r.length) % r.length]); return;
+  }
   if (strg && !imFeld && (e.key.toLowerCase() === "z" && !e.shiftKey)) { e.preventDefault(); e.stopImmediatePropagation(); rueck(); return; }
   if (strg && !imFeld && (e.key.toLowerCase() === "y" || (e.key.toLowerCase() === "z" && e.shiftKey))) { e.preventDefault(); e.stopImmediatePropagation(); vor(); return; }
   if (e.key === "Escape") { if (imFeld) { e.target.blur(); e.stopImmediatePropagation(); return; } if (wahl || wahlFrei) { e.stopImmediatePropagation(); wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } return; }
@@ -1028,36 +1210,58 @@ function tasten(e) {
   }
 }
 
-/* ---------- Alle Blätter: Übersicht mit Vorschau, Suche, Filter und Sortierung ---------- */
+/* ---------- Datei: Meine Blätter, Neu, Informationen, Exportieren, Drucken ---------- */
 const FACH = { mathe: "Mathematik", deutsch: "Deutsch", sache: "Sachunterricht" };
 function fachVon(d) {
   const n = {}; for (const b of d.bs || []) { const k = B[b.typ]?.kat; if (FACH[k]) n[k] = (n[k] || 0) + 1; }
   const ks = Object.keys(n); return !ks.length ? "" : ks.length === 1 ? ks[0] : "gemischt";
 }
 const vorschauCache = new Map();
-function vorschau(d) {
-  const key = d.id + ":" + (d.geaendert || 0);
+function vorschau(d, key = d.id + ":" + (d.geaendert || 0)) {
   if (vorschauCache.has(key)) return vorschauCache.get(key);
   let svg = "";
-  try { const Lx = layout(d, { loes: false }); svg = Lx.seiten.length ? seiteSvg(Lx, Lx.seiten[0], d, { id: "v" + d.id }) : ""; } catch (e) { console.error(e); }
+  try { const Lx = layout(d, { loes: false }); svg = Lx.seiten.length ? seiteSvg(Lx, Lx.seiten[0], d, { id: "v" + key.replace(/\W/g, "") }) : ""; } catch (e) { console.error(e); }
   vorschauCache.set(key, svg); return svg;
 }
+function dateiZeigen(seite) {
+  bandPop?.zu(); inlineZu();
+  dateiSeite = seite;
+  const box = $("#abDatei"); if (!box) return;
+  box.hidden = false;
+  const p = (v, ic, n) => `<button data-dseite="${v}" class="${seite === v ? "an" : ""}">${ic}${n}</button>`;
+  const ak = (v, ic, n) => `<button data-daktion="${v}">${ic}${n}</button>`;
+  box.innerHTML = `<nav class="ab-datei-nav"><button class="ab-datei-zurueck" data-daktion="zu">${IC.links}Zurück</button>
+    ${p("blaetter", IC.ordner, "Meine Blätter")}${p("neu", IC.plus, "Neu")}${p("info", IC.info, "Informationen")}<span class="ab-datei-trenn"></span>
+    ${ak("laden", IC.laden, "Datei laden")}${ak("sichern", IC.sichern, "Als Datei sichern")}${ak("teilen", IC.teilen, "Link teilen")}<span class="ab-datei-trenn"></span>
+    ${p("export", IC.pdf, "Exportieren")}${p("drucken", IC.druck, "Drucken")}</nav><div class="ab-datei-inhalt" id="abDateiInhalt"></div>`;
+  box.onclick = e => {
+    const b = e.target.closest("[data-dseite], [data-daktion]"); if (!b) return;
+    if (b.dataset.dseite) return dateiZeigen(b.dataset.dseite);
+    const a = b.dataset.daktion;
+    if (a === "zu") dateiZu(); else if (a === "laden") laden(); else if (a === "sichern") sichern(); else if (a === "teilen") teilen();
+  };
+  const inh = $("#abDateiInhalt");
+  if (seite === "blaetter") browserIn(inh);
+  else if (seite === "neu") neuIn(inh);
+  else if (seite === "info") infoIn(inh);
+  else if (seite === "export" || seite === "drucken") ausgabeIn(inh, seite);
+}
+function dateiZu() {
+  dateiSeite = null;
+  const box = $("#abDatei"); if (box) { box.hidden = true; box.innerHTML = ""; }
+  if (/^#\/arbeitsblatt\/alle/.test(location.hash)) { history.replaceState(null, "", "#/arbeitsblatt/" + doc.id); doc.geoeffnet = Date.now(); ABSpeicher.speichere(doc); }
+  baueKopf(); zeigeEig(); planeRender();
+}
 let bAnsicht = lsGet("abAlle", { sort: "geaendert", klasse: "", fach: "", q: "" });
-function zeigeBrowser() {
-  document.body.classList.remove("ab-modus", "ab-geteilt", "kopf-zeigen");
-  app.kopf("");
+function browserIn(h) {
   const docs = ABSpeicher.liste();
-  app.unterleiste(`<a href="#/arbeitsblatt/alle" class="ul-l aktiv">Alle Blätter</a><button class="ab-plus" id="abNeu" data-tip="Neues Blatt">${IC.plus}</button>`);
-  const h = app.haupt();
   const seg = (k, o) => `<div class="ab-seg klein" data-filter="${k}">${o.map(([v, n]) => `<button data-v="${v}" class="${(bAnsicht[k] || "") === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
-  h.innerHTML = `<div class="ab-alle-seite">
-    <div class="ab-alle-leiste">
+  h.innerHTML = `<h2>Meine Blätter</h2><div class="ab-alle-leiste">
       <div class="ab-bib-suche">${IC.suche}<input type="search" id="abAlleSuche" placeholder="Blätter suchen" value="${esc(bAnsicht.q || "")}"></div>
       ${seg("klasse", [["", "Alle Klassen"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]])}
       ${seg("fach", [["", "Alle Fächer"], ["mathe", "Mathe"], ["deutsch", "Deutsch"], ["sache", "Sache"], ["gemischt", "Gemischt"]])}
       <select id="abAlleSort"><option value="geaendert">Zuletzt bearbeitet</option><option value="erstellt">Neueste zuerst</option><option value="name">Name</option><option value="klasse">Klassenstufe</option></select>
-    </div>
-    <div id="abAlleListe"></div></div>`;
+    </div><div id="abAlleListe"></div>`;
   $("#abAlleSort").value = bAnsicht.sort;
   const liste = () => {
     const q = (bAnsicht.q || "").toLowerCase();
@@ -1068,30 +1272,55 @@ function zeigeBrowser() {
     // nach Ordnern gruppieren; Blätter ohne Ordner zuletzt
     const gruppen = new Map(); for (const d of ds) { const o = (d.s.ordner || "").trim(); if (!gruppen.has(o)) gruppen.set(o, []); gruppen.get(o).push(d); }
     const namen = [...gruppen.keys()].sort((a, b) => !a ? 1 : !b ? -1 : a.localeCompare(b, "de"));
-    const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: "numeric" }) : "";
-    const karte = d => { const f = fachVon(d); return `<div class="ab-karte" data-id="${d.id}"><div class="ab-karte-bild" data-vorschau="${d.id}"></div>
+    const karte = d => { const f = fachVon(d); return `<div class="ab-karte ${d.id === doc.id ? "offen" : ""}" data-id="${d.id}"><div class="ab-karte-bild" data-vorschau="${d.id}"></div>
       <div class="ab-karte-text"><b>${esc(d.name || "Arbeitsblatt")}</b><span>${[d.s.klasse ? "Klasse " + d.s.klasse : "", FACH[f] || (f === "gemischt" ? "Gemischt" : ""), datum(d.geaendert)].filter(Boolean).map(esc).join(" · ")}</span></div>
       <div class="ab-karte-wz"><button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button></div></div>`; };
     $("#abAlleListe").innerHTML = ds.length ? namen.map(n => `${gruppen.size > 1 || n ? `<h3 class="ab-alle-ordner">${esc(n || "Ohne Ordner")}<small>${gruppen.get(n).length}</small></h3>` : ""}<div class="ab-alle-raster">${gruppen.get(n).map(karte).join("")}</div>`).join("")
       : `<div class="ab-alle-leer">Keine Blätter gefunden.</div>`;
     // Vorschauen erst zeichnen, wenn sie sichtbar werden
-    const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target); const d = ABSpeicher.holen(e.target.dataset.vorschau); if (d) { migrieren(d); e.target.innerHTML = vorschau(d); } }), { rootMargin: "200px" });
-    $$("[data-vorschau]").forEach(el => io.observe(el));
+    const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target); const d = ABSpeicher.holen(e.target.dataset.vorschau); if (d) { migrieren(d); e.target.innerHTML = vorschau(d); } }), { root: h, rootMargin: "200px" });
+    $$("[data-vorschau]", h).forEach(el => io.observe(el));
   };
   liste();
   const merke = () => lsSet("abAlle", bAnsicht);
   $("#abAlleSuche").oninput = e => { bAnsicht.q = e.target.value; merke(); liste(); };
   $("#abAlleSort").onchange = e => { bAnsicht.sort = e.target.value; merke(); liste(); };
-  $$("[data-filter]").forEach(sg => sg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; bAnsicht[sg.dataset.filter] = bt.dataset.v; merke(); $$("button", sg).forEach(x => x.classList.toggle("an", x === bt)); liste(); });
+  $$("[data-filter]", h).forEach(sg => sg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; bAnsicht[sg.dataset.filter] = bt.dataset.v; merke(); $$("button", sg).forEach(x => x.classList.toggle("an", x === bt)); liste(); });
   $("#abAlleListe").onclick = async e => {
     const k = e.target.closest(".ab-karte"); if (!k) return;
     const d = ABSpeicher.holen(k.dataset.id), a = e.target.closest("[data-a]")?.dataset.a;
-    if (a === "weg") { if (confirm(`„${d.name}“ wirklich löschen? Das lässt sich nicht rückgängig machen.`)) { await ABSpeicher.loesche(d.id); zeigeBrowser(); } return; }
-    if (a === "kopie") { const n = JSON.parse(JSON.stringify(d)); n.name = (d.name || "Arbeitsblatt") + " (Kopie)"; await ABSpeicher.neu(n); zeigeBrowser(); return; }
-    location.hash = "#/arbeitsblatt/" + d.id;
+    if (a === "weg") { if (confirm(`„${d.name}“ wirklich löschen? Das lässt sich nicht rückgängig machen.`)) { const war = d.id === doc.id; await ABSpeicher.loesche(d.id); if (war) location.hash = "#/arbeitsblatt/alle/" + Date.now(); else browserIn(h); } return; }
+    if (a === "kopie") { const n = JSON.parse(JSON.stringify(d)); n.name = (d.name || "Arbeitsblatt") + " (Kopie)"; await ABSpeicher.neu(n); ABSpeicher.setze(doc.id); browserIn(h); return; }
+    if (d.id === doc.id) dateiZu(); else location.hash = "#/arbeitsblatt/" + d.id;
   };
-  $("#unterleiste").onclick = e => { const b = e.target.closest("#abNeu"); if (b) neuMenue(b); };
 }
-
+function neuIn(h) {
+  const vl = AB.VORLAGEN || [];
+  h.innerHTML = `<h2>Neu</h2><div class="ab-alle-raster">
+    <div class="ab-karte ab-karte-neu" data-v="-1"><div class="ab-karte-bild">${IC.plus}</div><div class="ab-karte-text"><b>Leeres Blatt</b><span>${doc.s.klasse ? "Klasse " + doc.s.klasse : "Grundschrift · Lineatur 2"}</span></div></div>
+    ${vl.map((v, i) => `<div class="ab-karte" data-v="${i}"><div class="ab-karte-bild" data-vl="${i}"></div><div class="ab-karte-text"><b>${esc(v.name)}</b><span>${esc(v.kurz || "")}</span></div></div>`).join("")}</div>`;
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target); const i = +e.target.dataset.vl; try { e.target.innerHTML = vorschau(vorlageDoc(i), "vorlage" + i); } catch (err) { console.error(err); } }), { root: h, rootMargin: "200px" });
+  $$("[data-vl]", h).forEach(el => io.observe(el));
+  h.onclick = e => { const k = e.target.closest(".ab-karte[data-v]"); if (k) neuesBlatt(+k.dataset.v); };
+}
+function infoIn(h) {
+  const Lx = layout(doc, { loes: false });
+  h.innerHTML = `<h2>Informationen</h2><div class="ab-info-seite"><div class="ab-karte ab-info-bild"><div class="ab-karte-bild">${vorschau(doc, "info" + Date.now())}</div></div>
+    <div class="ab-info-rechts"><div class="ab-felder">${felder([
+      { t: "text", k: "name", l: "Name", ziel: "doc" },
+      { t: "text", k: "ordner", l: "Ordner", platzhalter: "z. B. Herbst, Einmaleins …" },
+      { t: "wahl", k: "klasse", l: "Klassenstufe", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" }], doc.s, "s", "di")}</div>
+    <dl class="ab-info-liste"><dt>Erstellt</dt><dd>${datum(doc.erstellt)}</dd><dt>Zuletzt bearbeitet</dt><dd>${datum(doc.geaendert)}</dd><dt>Seiten</dt><dd>${Lx.seiten.length}</dd><dt>Bausteine</dt><dd>${doc.bs.length}</dd></dl>
+    <div class="ab-info-knoepfe"><button class="knopf" data-a="leeren">Alle Bausteine entfernen</button><button class="knopf gefahr" data-a="blattWeg">Blatt löschen</button></div></div></div>`;
+  bindeFelder(h, doc.s, false);
+  $('[data-a="leeren"]', h).onclick = () => { if (doc.bs.length && confirm("Alle Bausteine von diesem Blatt entfernen?")) { merken(); doc.bs = []; doc.frei = []; wahl = null; geaendert(true); infoIn(h); } };
+}
+function ausgabeIn(h, seite) {
+  const arten = [["blatt", "Arbeitsblatt", "Nur die Aufgaben"], ["beide", "Mit Lösungsblatt", "Aufgaben und dahinter die Lösungen"], ["loes", "Nur Lösungen", "Zum Kontrollieren"]];
+  const reihe = (wie, titel, ic) => `<h3 class="ab-alle-ordner">${titel}</h3><div class="ab-ausgabe-reihe">${arten.map(([v, n, k]) => `<button class="ab-ausgabe" data-wie="${wie}" data-art="${v}">${ic}<b>${n}</b><span>${k}</span></button>`).join("")}</div>`;
+  h.innerHTML = seite === "drucken" ? `<h2>Drucken</h2>${reihe("druck", "Was soll gedruckt werden?", IC.druck)}`
+    : `<h2>Exportieren</h2>${reihe("pdf", "PDF", IC.pdf)}${reihe("word", "Word (bearbeitbar)", IC.word)}`;
+  h.onclick = e => { const b = e.target.closest(".ab-ausgabe"); if (!b) return; const { wie, art } = b.dataset; if (wie === "druck") drucken(art); else exportieren(wie, art); };
+}
 return { zeige, weg };
 })();

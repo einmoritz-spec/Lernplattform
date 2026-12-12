@@ -5,18 +5,17 @@
 @font-face{font-family:Andika;font-style:italic;font-weight:400;src:url(../fonts/andika-400-italic.ttf) format("truetype")}
 @font-face{font-family:Andika;font-style:italic;font-weight:700;src:url(../fonts/andika-700-italic.ttf) format("truetype")}
 
-.ab-editor{display:grid;grid-template-columns:232px 1fr 300px;height:calc(100vh - var(--kopf) - var(--unter));min-height:520px}
+.ab-editor{display:grid;grid-template-columns:232px 1fr 300px;flex:1;min-height:0}
 .ab-editor.bib-zu{grid-template-columns:28px 1fr 300px}
 .ab-editor.eig-zu{grid-template-columns:232px 1fr 28px}
 .ab-editor.bib-zu.eig-zu{grid-template-columns:28px 1fr 28px}
-body.kopf-weg .ab-editor{height:100vh}
-/* Kopfzeile im Arbeitsblatt automatisch ausblenden (nur mit Maus) */
-@media (hover:hover){
-  body.ab-modus .kopf-zeile{height:0;overflow:hidden;transition:height .2s}
-  body.ab-modus.kopf-zeigen .kopf-zeile{height:var(--kopf);overflow:visible}
-  body.ab-modus .ab-editor{height:calc(100vh - var(--unter))}
-  body.ab-modus.kopf-zeigen .ab-editor{height:calc(100vh - var(--kopf) - var(--unter))}
-}
+.ab-editor{transition:grid-template-columns .22s ease}
+.ab-editor.eig-weg{grid-template-columns:232px 1fr 0px}
+.ab-editor.eig-weg.bib-zu{grid-template-columns:28px 1fr 0px}
+.ab-editor.eig-weg .ab-eig{border-left:0;overflow:hidden}
+/* Im Editor gibt es nur die eigene Kopfzeile mit Menüband */
+body.ab-modus #kopf{display:none}
+.ab-rahmen{position:relative;display:flex;flex-direction:column;height:100vh;min-height:560px}
 
 /* Unterleiste */
 .ab-plus{display:grid;place-items:center;width:30px;color:var(--grau)}
@@ -300,7 +299,7 @@ body.ab-zieht-hoehe,body.ab-zieht-hoehe *{cursor:ns-resize!important;user-select
 .ab-alle.aktiv{color:var(--akzent)}
 .ab-alle-seite{max-width:1400px;margin:0 auto;padding:22px 28px 60px}
 .ab-alle-leiste{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
-.ab-alle-leiste .ab-bib-suche{flex:1 1 220px;max-width:340px}
+.ab-alle-leiste .ab-bib-suche{flex:1 1 180px;max-width:300px}
 .ab-alle-leiste select{height:36px;border-radius:10px;border:1px solid #dde2e8;background:#fff;padding:0 10px;font:inherit;font-size:14px}
 .ab-seg.klein{display:inline-flex;width:auto}
 .ab-seg.klein button{padding:0 12px;font-size:13.5px;white-space:nowrap}
@@ -322,3 +321,160 @@ body.ab-zieht-hoehe,body.ab-zieht-hoehe *{cursor:ns-resize!important;user-select
 .unterleiste a.ab-alle{align-self:center;display:grid;place-items:center;width:32px;height:32px;padding:0;border-radius:8px;color:var(--grau)}
 a.ab-alle svg{width:18px;height:18px}
 a.ab-alle:hover{color:var(--tinte);background:rgba(255,255,255,.7)}
+
+/* ---------- Editor-Kopf: Titelzeile, Reiter, Menüband (wie Word) ---------- */
+.ab-kopf{flex:none;background:var(--karte);border-bottom:1px solid var(--linie);box-shadow:0 2px 8px rgba(30,38,51,.04);position:relative;z-index:10}
+.ab-titel{height:44px;display:flex;align-items:center;gap:10px;padding:0 12px 0 16px}
+.ab-logo{position:relative;display:grid;place-items:center;flex:none}
+.ab-logo svg{width:26px;height:26px;display:block}
+.ab-name{display:flex;align-items:center;min-width:0;border-radius:8px}
+.ab-name input{border:0;background:none;outline:0;font:800 15px Nunito;color:var(--tinte);padding:5px 8px;border-radius:8px;width:auto;field-sizing:content;min-width:60px;max-width:420px}
+.ab-name input:hover{background:var(--flaeche)}
+.ab-name input:focus{background:var(--flaeche);box-shadow:inset 0 0 0 1.5px var(--akzent)}
+.ab-name-pfeil{position:relative;width:26px;height:28px;display:grid;place-items:center;color:var(--grau);border-radius:7px}
+.ab-name-pfeil:hover,.ab-name-pfeil.offen{background:var(--flaeche);color:var(--tinte)}
+.ab-name-pfeil svg{width:16px;height:16px}
+.ab-titel-rechts{margin-left:auto;display:flex;align-items:center;gap:2px}
+.ab-titel .ab-ik:hover{background:var(--flaeche)}
+.ab-titel .ab-ik.an{background:var(--akzent-hell)}
+.ab-reiter{height:32px;display:flex;align-items:stretch;gap:2px;padding:0 10px}
+.ab-reiter button{position:relative;padding:0 13px;font-size:13.5px;font-weight:700;color:var(--grau);white-space:nowrap}
+.ab-reiter button:hover{color:var(--tinte)}
+.ab-reiter button.an{color:var(--akzent);font-weight:800}
+.ab-reiter button.an::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--akzent)}
+.ab-reiter .ab-reiter-datei{color:var(--akzent)}
+.ab-reiter .kontext{color:#b45309;margin-left:6px}
+.ab-reiter .kontext::before{content:"";position:absolute;left:-4px;top:9px;bottom:9px;width:1px;background:var(--linie)}
+.ab-reiter .kontext.an{color:#b45309}
+.ab-reiter .kontext.an::after{background:#e08a16}
+.ab-band{height:88px;display:flex;align-items:stretch;padding:4px 6px 0;border-top:1px solid #f0ede6;overflow:hidden}
+.ab-band.kontext{border-top-color:#f6cf95;background:linear-gradient(#fffaf2,#fff 30%)}
+.ab-gruppe{display:flex;flex-direction:column;padding:0 12px;border-right:1px solid #efebe4;flex:none}
+.ab-gruppe:last-child{border-right:0}
+.ab-gruppe-inhalt{flex:1;display:flex;align-items:center;gap:6px;min-height:0}
+.ab-gruppe-name{font-size:10.5px;font-weight:700;color:var(--hell);text-align:center;padding:1px 0 4px;white-space:nowrap;letter-spacing:.02em}
+.ab-spalte{display:flex;flex-direction:column;justify-content:center;gap:6px}
+/* große Knöpfe mit Symbol */
+.ab-gross{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:54px;height:62px;padding:4px 7px;border-radius:9px;color:var(--tinte)}
+.ab-gross>svg{width:22px;height:22px;color:var(--akzent)}
+.ab-gross span{display:flex;align-items:center;gap:1px;font-size:11.5px;font-weight:700;color:#3a4352;white-space:nowrap;line-height:1.15}
+.ab-gross span svg{width:12px;height:12px;color:var(--hell)}
+.ab-gross:hover,.ab-gross.offen{background:var(--akzent-hell)}
+.ab-gross.an{background:var(--akzent-hell)}
+.ab-gross.an span{color:var(--akzent)}
+.ab-band.kontext .ab-gross:hover,.ab-band.kontext .ab-gross.offen,.ab-band.kontext .ab-gross.an{background:#fdf0dc}
+.ab-band.kontext .ab-gross>svg{color:#d07a0c}
+.ab-band.kontext .ab-gross.an span{color:#b45309}
+.ab-lin-gross>svg{width:46px!important;height:34px!important;border:1px solid var(--linie);border-radius:5px;background:#fff;stroke:none}
+.ab-lin-info{display:flex;flex-direction:column;gap:3px;font-size:11.5px;font-weight:700;color:var(--grau);white-space:nowrap}
+/* Umschalter mit Symbol */
+.ab-schalt{position:relative;display:flex;align-items:center;gap:7px;height:28px;padding:0 10px 0 8px;border-radius:8px;font-size:12.5px;font-weight:700;color:#3a4352;white-space:nowrap}
+.ab-schalt svg{width:17px;height:17px;color:var(--grau)}
+.ab-schalt:hover{background:var(--flaeche)}
+.ab-schalt.an{background:var(--akzent-hell);color:var(--akzent)}
+.ab-schalt.an svg{color:var(--akzent)}
+.ab-dd{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:170px;height:30px;padding:0 6px 0 10px;border:1px solid var(--linie);border-radius:8px;background:#fff;font-size:17px;color:var(--tinte)}
+.ab-dd svg{width:14px;height:14px;color:var(--grau);flex:none}
+.ab-dd:hover,.ab-dd.offen{border-color:var(--hell)}
+.ab-link{font-size:11.5px;font-weight:700;color:var(--akzent);padding:2px 4px;border-radius:5px;text-align:left}
+.ab-link:hover{background:var(--akzent-hell)}
+.ab-ik-raster{display:grid;grid-template-columns:repeat(2,30px);gap:2px}
+.ab-ik-raster .ab-ik{width:30px;height:30px}
+.ab-ik-raster .ab-ik:hover{background:#fdf0dc}
+.ab-zoomwert{min-width:48px;text-align:center;font-size:13px;font-weight:800}
+.ab-band .ab-ik:hover{background:var(--flaeche)}
+/* Felder im Band: kompakt, Beschriftung links */
+.ab-band .ab-f{margin:0;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.ab-band .ab-f>label{margin:0;font-size:11.5px;font-weight:700;color:var(--grau)}
+.ab-band .ab-f>label .ab-hint{display:none}
+.ab-band .ab-seg{flex-wrap:nowrap;padding:2px}
+.ab-band .ab-seg button{padding:3px 9px;font-size:12px;flex:0 0 auto}
+.ab-band .ab-zahl button{height:26px}
+.ab-band .ab-zahl input{width:40px;font-size:13px}
+.ab-band .ab-f input[type=text]{height:30px;padding:4px 9px;font-size:13.5px;width:200px}
+.ab-band .ab-katwahl{height:30px;min-width:130px;max-width:210px;font-size:13px}
+.ab-band .ab-schalter{font-size:12.5px;gap:7px}
+.ab-band .ab-schalter em small{display:none}
+.ab-band .knopf{height:30px;padding:0 12px;font-size:12.5px;margin:0}
+.ab-band .ab-bildwahl{display:flex;align-items:center;gap:8px}
+.ab-band .ab-bildwahl img{height:52px;width:auto;max-width:80px;object-fit:contain;border-radius:6px;background:var(--flaeche);margin:0}
+.ab-band .ab-bildwahl .reihe{display:flex;flex-direction:column;gap:4px}
+.ab-band-felder{display:grid;grid-template-rows:repeat(2,32px);grid-auto-flow:column;grid-auto-columns:auto;column-gap:18px;row-gap:6px;align-items:center}
+.ab-band .ab-f.reihe{justify-content:flex-start}
+.ab-band .ab-f.reihe>label{flex:none}
+.ab-kopf-gruppe .ab-f input[type=text]{width:230px}
+/* Arbeitsanweisung im Band */
+.ab-band-anw{display:flex;flex-direction:column;gap:3px;width:300px}
+.ab-band-anw .ab-ce{height:38px;overflow:auto;border:1px solid var(--linie);border-radius:8px;padding:3px 8px;font:600 13px/1.4 Nunito;background:#fff;outline:0;white-space:pre-wrap}
+.ab-band-anw .ab-ce:focus{border-color:#e08a16}
+.ab-band-anw-unten{display:flex;align-items:center;gap:6px}
+.ab-band-anw .ab-rich{display:flex;gap:1px;border:0;padding:0;background:none}
+.ab-band-anw .ab-rich button{width:20px;height:20px;font-size:11.5px;border-radius:5px}
+.ab-band-anw .ab-sym{display:flex;gap:1px;flex-wrap:nowrap}
+.ab-band-anw .ab-sym button{width:20px;height:20px;padding:3px}
+.ab-band-anw .ab-sterne button{font-size:13px;width:15px}
+/* Aufklappfenster am Band */
+.ab-bandpop{padding:8px}
+.ab-bandpop .ab-felder{padding:2px 4px 0;width:300px}
+.ab-bandpop .ab-f{margin-bottom:10px}
+.ab-schriftpop{min-width:230px}
+.ab-schriftpop button.an{color:var(--akzent);background:var(--akzent-hell)}
+.ab-breitepop .ab-felder{width:280px}
+.ab-blaetterpop{min-width:260px;max-width:340px}
+.ab-blaetterpop button{display:flex;align-items:center;gap:9px;font-weight:700}
+.ab-blaetterpop button small{margin-left:auto;font-weight:600}
+.ab-blaetterpop button>svg{width:17px;height:17px;color:var(--grau);flex:none}
+.ab-blaetterpop hr{border:0;border-top:1px solid var(--linie);margin:5px 4px}
+.ab-pop-titel{font-size:10.5px;font-weight:800;color:var(--hell);letter-spacing:.06em;text-transform:uppercase;padding:6px 12px 3px}
+
+/* ---------- Datei-Ansicht (wie Word „Datei“) ---------- */
+.ab-datei{position:absolute;inset:0;z-index:40;display:flex;background:var(--papier)}
+.ab-datei[hidden]{display:none}
+.ab-datei-nav{width:230px;flex:none;background:var(--akzent);padding:14px 10px;display:flex;flex-direction:column;gap:2px;overflow:auto}
+.ab-datei-nav button{display:flex;align-items:center;gap:12px;padding:9px 13px;border-radius:9px;color:#fff;font-size:14.5px;font-weight:700;text-align:left}
+.ab-datei-nav button svg{width:19px;height:19px;flex:none}
+.ab-datei-nav button:hover{background:rgba(255,255,255,.12)}
+.ab-datei-nav button.an{background:rgba(255,255,255,.22)}
+.ab-datei-zurueck{margin-bottom:12px}
+.ab-datei-trenn{height:1px;background:rgba(255,255,255,.22);margin:8px 10px}
+.ab-datei-inhalt{flex:1;overflow:auto;padding:30px 44px 60px}
+.ab-datei-inhalt h2{margin:0 0 18px;font-size:26px;font-weight:800}
+.ab-karte.offen{box-shadow:0 0 0 2px var(--akzent),0 6px 18px rgba(20,30,40,.12)}
+.ab-karte-neu .ab-karte-bild{display:grid;place-items:center;background:#fff;color:var(--akzent)}
+.ab-karte-neu .ab-karte-bild svg{width:46px;height:46px;fill:none;stroke:currentColor;stroke-width:1.6}
+.ab-info-seite{display:flex;gap:36px;align-items:flex-start}
+.ab-info-bild{width:260px;flex:none;cursor:default}
+.ab-info-bild:hover{transform:none}
+.ab-info-rechts{width:380px}
+.ab-info-rechts .ab-felder{padding:0}
+.ab-info-liste{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:8px 0 22px;font-size:14px}
+.ab-info-liste dt{color:var(--grau);font-weight:700}
+.ab-info-liste dd{margin:0;font-weight:600}
+.ab-info-knoepfe{display:flex;gap:8px;flex-wrap:wrap}
+.ab-ausgabe-reihe{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.ab-ausgabe{width:220px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:16px 18px;border-radius:12px;background:#fff;box-shadow:0 1px 3px rgba(20,30,40,.08),0 0 0 1px rgba(20,30,40,.06);text-align:left}
+.ab-ausgabe:hover{box-shadow:0 0 0 2px var(--akzent),0 6px 18px rgba(20,30,40,.1)}
+.ab-ausgabe svg{width:26px;height:26px;color:var(--akzent);margin-bottom:6px}
+.ab-ausgabe b{font-size:15px}
+.ab-ausgabe span{font-size:12.5px;color:var(--grau);font-weight:600}
+.ab-seiten{width:max-content;min-width:100%}
+.ab-band [data-stufe]{min-width:200px}
+.ab-band .ab-f:has(>.ab-seg[data-stufe])>label{display:none}
+.ab-symwahl{position:relative;display:flex;align-items:center;gap:2px;height:22px;padding:0 4px 0 6px;border-radius:6px;color:var(--tinte)}
+.ab-symwahl:hover,.ab-symwahl.offen{background:#fdf0dc}
+.ab-symwahl svg{width:15px;height:15px;fill:none;stroke:currentColor}
+.ab-symwahl>svg:last-child{width:12px;height:12px;stroke-width:2;color:var(--hell)}
+.ab-sympop{padding:8px}
+.ab-sym-raster{display:grid!important;grid-template-columns:repeat(2,1fr);gap:2px;width:300px}
+.ab-pop .ab-sym-raster button{display:flex;align-items:center;gap:8px;width:auto;height:auto;padding:5px 8px;font-size:13px;font-weight:600;color:var(--tinte)}
+.ab-sym-raster button svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor}
+.ab-sym-raster button.an{background:var(--akzent-hell);color:var(--akzent)}
+.ab-band-anw-unten .ab-sterne{margin-left:auto}
+.ab-bandpop .ab-lin button{display:flex;flex-direction:column;align-items:stretch;width:auto;padding:0;text-align:center;font-size:11px;border-radius:8px}
+.ab-bandpop .ab-lin button:hover{background:none}
+.ab-bandpop .ab-zahl button{display:grid;place-items:center;width:26px;height:30px;padding:0;border-radius:0;text-align:center;font-size:14px}
+.ab-bandpop .ab-seg button{display:block;width:auto;flex:1 0 auto;text-align:center;padding:4px 8px;font-size:12.5px;border-radius:7px}
+.ab-bandpop .ab-seg button:hover{background:none}
+.ab-bandpop .ab-seg button.an{background:var(--karte)}
+.ab-bandpop .knopf{display:inline-flex;width:auto;height:30px;padding:0 12px;font-size:13px}
+.ab-bandpop .knopf:hover{background:var(--linie)}
