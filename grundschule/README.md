@@ -90,3 +90,16 @@ Die Illustrationen werden mit `python3 tools/bilder.py` erzeugt (benötigt `font
 ## Quellen
 
 Lehrplantexte Sachsen-Anhalt: LISA, CC BY-SA 4.0. Hessen: Kerncurricula 2011 (Deutsch, Sachunterricht vollständig; Mathematik noch zusammengefasst). Thüringen: Lehrpläne Mathematik, Deutsch und Schulgarten 2026 und 2010, Heimat- und Sachkunde 2015. Seitenangaben sind PDF-Seiten des jeweiligen Originals.
+
+## Zeitschriften
+
+`zeitschriften/<reihe>-<nr>.md` – ein Heft pro Datei (Reihen: `gm` Grundschule Mathematik, `gd` Deutsch, `gs` Sachunterricht, `fm` Fördermagazin). Jeder Beitrag ist ein Block:
+
+```
+## Titel | Seite | Art | Klassen
+themen: thema-id, didaktik:sichern
+Kurze Zusammenfassung in eigenen Worten.
+material: …
+```
+
+Arten: Grundlagen, Unterrichtsidee, Leistung & Beurteilung, Eltern, Knobelei. `versatz` im Kopf = PDF-Seite minus Heftseite. Die Beiträge erscheinen auf jeder zugeordneten Themenseite unter „Aus Zeitschriften“ und gesammelt unter Menü → Zeitschriften; das Heft-PDF lässt sich dort lokal hinterlegen, „S.“-Links öffnen dann die richtige Seite.
