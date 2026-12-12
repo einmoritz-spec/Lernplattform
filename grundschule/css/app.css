@@ -74,6 +74,7 @@ body.start:not(.gescrollt) .logo span{color:#fff}
 body.start:not(.gescrollt) .fw-knopf{color:rgba(255,255,255,.8)}
 body.start:not(.gescrollt) .fw-knopf:hover,body.start:not(.gescrollt) .fw-knopf.offen{background:rgba(255,255,255,.15);color:#fff}
 body.start #kopf{position:fixed;left:0;right:0;background:transparent}
+body.start .reiter{visibility:hidden}
 body.start .reiter a{color:rgba(255,255,255,.85)}
 body.start .reiter a:hover{color:#fff}
 body.start .knoepfe button{color:rgba(255,255,255,.85)}
