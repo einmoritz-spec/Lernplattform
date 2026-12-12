@@ -1,10 +1,10 @@
 """Schreibt alle Portal-Illustrationen nach bilder/."""
 import sys
 from pathlib import Path
-import bilder_mathe, bilder_deutsch, bilder_su, bilder_gross, bilder_sg, bilder_voegel
+import bilder_mathe, bilder_deutsch, bilder_su, bilder_gross, bilder_sg, bilder_voegel, bilder_start
 ROOT = Path(__file__).resolve().parent.parent / "bilder"
 n = 0
-for modul, ordner in [(bilder_mathe, "mathe"), (bilder_deutsch, "deutsch"), (bilder_su, "sachunterricht"), (bilder_gross, ""), (bilder_sg, "schulgarten"), (bilder_voegel, "sachunterricht")]:
+for modul, ordner in [(bilder_mathe, "mathe"), (bilder_deutsch, "deutsch"), (bilder_su, "sachunterricht"), (bilder_gross, ""), (bilder_sg, "schulgarten"), (bilder_voegel, "sachunterricht"), (bilder_start, "")]:
     for name, inhalt in modul.B.items():
         if not inhalt or name in ("logo", "icon"):  # Logo/Icon (Bleistift) werden von Hand gepflegt
             continue
