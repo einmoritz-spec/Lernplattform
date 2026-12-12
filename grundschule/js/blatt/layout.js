@@ -96,10 +96,13 @@ function rendere(b, c, nr) {
 
 /* ganzes Dokument auf Seiten verteilen */
 function layout(doc, o = {}) {
-  const s = doc.s, { W, H } = masse(s), m = s.rand ?? 14, cw = W - 2 * m;
+  const s = doc.s, { W, H } = masse(s), m = s.rand ?? 14;
+  // Lochrand: zusätzlicher Platz an der Heftkante; beidseitig wandert er auf geraden Seiten auf die Gegenseite
+  const heft = s.loch ? Math.max(0, (s.heft ?? 25) - m) : 0, heftOben = s.lochSeite === "oben";
+  const cw = W - 2 * m - (heftOben ? 0 : heft);
   const c0 = ctxBasis(doc, o.loes);
   const k = kopf(doc, cw);
-  const unten = H - m - (s.seitenzahl ? 4 : 0);
+  const unten = H - m - (s.seitenzahl ? 4 : 0) - (heftOben ? heft : 0);
   // Zeilen bilden
   const zeilen = []; let zeile = null, summe = 0, nr = 0;
   for (const b of doc.bs) {
@@ -156,13 +159,20 @@ function layout(doc, o = {}) {
     z.teile.forEach(t => setze(t, 0, Math.min(t.r.h, unten - y)));
     y += Math.min(z.h, unten - y) + ABSTAND;
   }
-  return { W, H, m, cw, kopf: k, seiten, unten };
+  // Seiten an die Heftkante schieben
+  for (const p of seiten) {
+    const vorn = !s.duplex || p.nr % 2 === 0;
+    p.dx = !heftOben && vorn ? heft : 0; p.dy = heftOben && vorn ? heft : 0;
+    p.heftSeite = !heft ? null : heftOben ? (vorn ? "oben" : "unten") : (vorn ? "links" : "rechts");
+    for (const st of p.stuecke) { st.x += p.dx; st.y += p.dy; }
+  }
+  return { W, H, m, cw, kopf: k, seiten, unten, heft, heftMass: s.loch ? Math.max(m, s.heft ?? 25) : 0 };
 }
 
 /* SVG einer Seite */
 function seiteSvg(L, p, doc, o = {}) {
   let svg = "", defs = "";
-  if (p.nr === 0 && L.kopf.h) svg += `<g transform="translate(${L.m} ${L.m})">${L.kopf.svg}</g>`;
+  if (p.nr === 0 && L.kopf.h) svg += `<g transform="translate(${L.m + (p.dx || 0)} ${L.m + (p.dy || 0)})">${L.kopf.svg}</g>`;
   p.stuecke.forEach((st, i) => {
     if (!st.h && !st.r.svg) return;
     if (st.off === 0 && st.h >= st.ganz - .01) svg += `<g transform="translate(${r2(st.x)} ${r2(st.y)})">${st.r.svg}</g>`;
@@ -174,7 +184,7 @@ function seiteSvg(L, p, doc, o = {}) {
     }
   });
   for (const f of doc.frei || []) if ((f.seite || 0) === p.nr && f.src) svg += S.bild(f.src, f.x, f.y, f.w, f.w * (f.ratio || .75)) + (f.rahmen ? S.rect(f.x, f.y, f.w, f.w * (f.ratio || .75), { d: .35 }) : "");
-  if (doc.s.seitenzahl && L.seiten.length > 1) svg += txt(L.W / 2, L.H - L.m + 3, `S. ${p.nr + 1}`, { fam: "Andika", size: 8, farbe: FARBE.grau, anchor: "mitte" });
+  if (doc.s.seitenzahl && L.seiten.length > 1) svg += txt(L.m + (p.dx || 0) + L.cw / 2, L.H - L.m - (p.heftSeite === "unten" ? L.heft : 0) + 3, `S. ${p.nr + 1}`, { fam: "Andika", size: 8, farbe: FARBE.grau, anchor: "mitte" });
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="#fff"/>${svg}</svg>`;
 }
 
