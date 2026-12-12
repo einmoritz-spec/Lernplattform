@@ -128,7 +128,6 @@ function zeigeStart() {
   haupt().innerHTML = `
     <section class="held"><img class="hg" src="bilder/held.svg" alt="">
       <div class="text"><h1>Grundschulportal</h1>
-      <p>Alle Themen aus Mathematik, Deutsch, Sachunterricht und Schulgarten – nach den Lehrplänen von Hessen, Thüringen und Sachsen-Anhalt.</p>
       <button class="such-start" id="suchStart"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Thema suchen …<kbd>f</kbd></button></div>
     </section>
     <section class="faecher" style="grid-template-columns:repeat(${faecherSichtbar().length},1fr)">${faecherSichtbar().map(f => `

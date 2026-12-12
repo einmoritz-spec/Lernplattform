@@ -101,10 +101,9 @@ main{min-height:calc(100vh - var(--kopf))}
 /* ---------- Startseite ---------- */
 .held{position:relative;height:560px;overflow:hidden;color:#fff;background:#24324a}
 .held img.hg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.held .text{position:absolute;left:64px;bottom:120px;max-width:620px}
+.held .text{position:absolute;left:64px;bottom:200px;max-width:620px}
 .held h1{font-size:60px;line-height:1.05;margin:0 0 14px;font-weight:800;letter-spacing:-.02em;text-shadow:0 2px 24px rgba(0,0,0,.25)}
-.held p{font-size:19px;margin:0;opacity:.92}
-.held .such-start{margin-top:26px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.96);color:var(--grau);border-radius:14px;height:52px;padding:0 18px;width:460px;font-size:16px;box-shadow:0 8px 30px rgba(0,0,0,.18)}
+.held .such-start{margin-top:22px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.96);color:var(--grau);border-radius:14px;height:52px;padding:0 18px;width:460px;font-size:16px;box-shadow:0 8px 30px rgba(0,0,0,.18)}
 .held .such-start svg{width:20px;height:20px}
 .held .such-start kbd{margin-left:auto}
 kbd{font:700 11px Nunito;border:1px solid var(--linie);border-bottom-width:2px;border-radius:5px;padding:1px 6px;color:var(--grau);background:#fff}
