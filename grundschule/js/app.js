@@ -172,7 +172,7 @@ async function zeigeThema(fach, id) {
 
   const teile = [];
   for (const key of ABSCHNITT_REIHE) {
-    if (key === "aufgaben" && aufgaben.length) teile.push({ key, html: aufgabenHtml(t, aufgaben) });
+    if (key === "aufgaben") teile.push({ key, html: `<div class="vorschlaege" id="vorschlaege"><div class="vs-raster">${'<div class="vk leer"></div>'.repeat(4)}</div></div>` + (aufgaben.length ? aufgabenHtml(t, aufgaben) : "") });
     else if (key === "werkzeug" && t.werkzeuge.length) teile.push({ key, html: `<div id="werkzeuge"></div>` });
     else if (key === "wortschatz" && t.wortschatz.length)
       teile.push({ key, html: `<div class="wort-c"><dl class="wort">${t.wortschatz.map(w => `<div><dt>${esc(w.wort)}</dt><dd>${w.erkl}</dd></div>`).join("")}</dl></div>` });
@@ -213,6 +213,7 @@ async function zeigeThema(fach, id) {
     for (const w of t.werkzeuge) Werkzeuge.zeige(w, box);
   }
   aufgabenBinden(t, key);
+  vorschlaegeZeigen(t, key);
   $("#merkKnopf").onclick = e => {
     const i = Z.merk.indexOf(key);
     i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1);
@@ -240,6 +241,45 @@ async function zeigeThema(fach, id) {
     };
     img.complete && img.naturalWidth ? form() : img.addEventListener("load", form, { once: true });
   });
+}
+
+/* Passende Arbeitsblatt-Bausteine zum Thema: Vorschau, neu würfeln, aufs Blatt legen */
+const BLATT_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "layout", "vorschlaege"];
+async function blattKern() { for (const f of BLATT_SKRIPTE) await ladeSkript(`js/blatt/${f}.js`); await ABSpeicher.init(); await AB.schriftenLaden(); }
+const WUERFEL_IC = '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3.5"/><g style="fill:currentColor;stroke:none"><circle cx="9" cy="9" r="1.4"/><circle cx="15" cy="9" r="1.4"/><circle cx="9" cy="15" r="1.4"/><circle cx="15" cy="15" r="1.4"/></g></svg>';
+async function vorschlaegeZeigen(t, key) {
+  const box = $("#vorschlaege"); if (!box) return;
+  try { await blattKern(); } catch (e) { console.error(e); box.remove(); return; }
+  if (!box.isConnected) return;
+  const doc = ABSpeicher.aktuell();
+  const liste = AB.vorschlaege(t).map(v => ({ ...v, ref: key + "|" + v.typ + "|" + (v.unter || "") }));
+  const imBlatt = v => doc.bs.find(b => b.vref === v.ref);
+  liste.forEach(v => { v.b = imBlatt(v) || AB.vorschlagBaustein(v); });
+  const karte = (v, i) => {
+    const an = !!imBlatt(v), off = box.querySelector(`.vk[data-i="${i}"]`)?.classList.contains("offen");
+    const pv = AB.vorschauSvg(v.b, doc);
+    return `<div class="vk ${an ? "gewaehlt" : ""} ${off ? "offen" : ""}" data-i="${i}">
+      <div class="vk-bild" data-tip="${off ? "Verkleinern" : "Ganz zeigen"}">${pv.svg}</div>
+      <div class="vk-fuss"><span class="vk-name">${esc(v.name)}${v.unter ? `<small>${esc(v.unter)}</small>` : ""}</span>
+        <button class="vk-neu" data-tip="Neu erstellen">${WUERFEL_IC}</button>
+        <button class="vk-plus" data-tip="${an ? "Auf dem Arbeitsblatt" : "Aufs Arbeitsblatt"}">${an ? ICON.haken : ICON.plus}</button></div></div>`;
+  };
+  const zeichne = i => { const el = box.querySelector(`.vk[data-i="${i}"]`); if (el) el.outerHTML = karte(liste[i], i); };
+  box.innerHTML = `<div class="vs-raster">${liste.map(karte).join("")}</div>`;
+  box.onclick = e => {
+    const el = e.target.closest(".vk"); if (!el) return;
+    const i = +el.dataset.i, v = liste[i];
+    if (e.target.closest(".vk-plus")) {
+      const da = imBlatt(v);
+      if (da) doc.bs = doc.bs.filter(b => b !== da);
+      else { v.b = { ...JSON.parse(JSON.stringify(v.b)), id: AB.uid(), vref: v.ref }; doc.bs.push(v.b); }
+      ABSpeicher.speichere(doc); zaehler(); zeichne(i);
+    } else if (e.target.closest(".vk-neu")) {
+      const da = imBlatt(v), neu = AB.vorschlagBaustein(v);
+      if (da) { neu.id = da.id; neu.vref = v.ref; doc.bs[doc.bs.indexOf(da)] = neu; ABSpeicher.speichere(doc); }
+      v.b = neu; zeichne(i);
+    } else if (e.target.closest(".vk-bild")) { el.classList.toggle("offen"); zeichne(i); }
+  };
 }
 
 function aufgabenHtml(t, aufgaben) {
