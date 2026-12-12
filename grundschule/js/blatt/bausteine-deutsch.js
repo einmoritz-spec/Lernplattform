@@ -136,24 +136,25 @@ baustein("buchstabensalat", {
 function satzGen(d) { d.mix = String(d.saetze || "").split("\n").map(s => s.trim()).filter(Boolean).map(s => { const w = s.split(/\s+/); let m = w; for (let i = 0; i < 20 && m.join(" ") === w.join(" ") && w.length > 1; i++) m = mischen(w); return m; }); }
 baustein("satzbau", {
   name: "Sätze ordnen", kat: "deutsch", such: "satzbau wörter ordnen satz", ic: "M3 6h5v4H3zM10 6h4v4h-4zM16 6h5v4h-5zM3 16h18",
-  neu: () => ({ anw: "Ordne die Wörter zu einem Satz.", saetze: "Der Hund spielt im Garten.\nIm Herbst fallen die Blätter.\nWir lesen ein spannendes Buch.", lin: "" }),
+  neu: () => ({ anw: "Ordne die Wörter zu einem Satz.", saetze: "Der Hund spielt im Garten.\nIm Herbst fallen die Blätter.\nWir lesen ein spannendes Buch.", lin: "", plus: 0 }),
   anw: "Ordne die Wörter zu einem Satz.",
-  f: [{ t: "lang", k: "saetze", l: "Sätze (je Zeile einer)", zeilen: 5, gen: true }, { t: "lin", k: "lin", l: "Lineatur" }, { t: "wuerfel" }],
+  f: [{ t: "lang", k: "saetze", l: "Sätze (je Zeile einer)", zeilen: 5, gen: true }, { t: "lin", k: "lin", l: "Lineatur" }, { t: "zahl", k: "plus", l: "Zusätzliche Zeilen je Satz", min: 0, max: 6 }, { t: "wuerfel" }],
   gen: satzGen,
   render(d, c) {
     const ss = String(d.saetze || "").split("\n").map(s => s.trim()).filter(Boolean);
     if (!d.mix || d.mix.length !== ss.length) satzGen(d);
     const art = d.lin && AB.LINEATUR[d.lin] ? d.lin : c.lin, o = { fam: c.fam, size: c.size };
-    let y = 0, svg = ""; const br = [];
+    let y = 0, svg = ""; const br = [], zonen = [];
     ss.forEach((s, i) => {
       let xx = 0, zy = y; const bh = c.size * PT * 1.5;
       for (const w of d.mix[i]) { const bw = txtBreite(w, o) + 4; if (xx + bw > c.w) { xx = 0; zy += bh + 2; } svg += S.rect(xx, zy, bw, bh, { d: .3, rx: 1 }) + txt(xx + 2, zy + bh * .72, w, o); xx += bw + 2.5; }
       y = zy + bh + 2;
-      const Lt = AB.lineatur(art, c.w, Math.max(1, Math.ceil(txtBreite(s, { fam: c.fam, size: AB.lineaturGroesse(art, c.fam, c.size) }) / c.w)));
+      const Lt = AB.lineatur(art, c.w, Math.max(1, Math.ceil(txtBreite(s, { fam: c.fam, size: AB.lineaturGroesse(art, c.fam, c.size) }) / c.w)) + (+d.plus || 0));
       svg += `<g transform="translate(0 ${r2(y)})">${Lt.svg}${c.loes ? AB.loesAufLinien(s, Lt, art, c) : ""}</g>`;
+      zonen.push({ t: "lin", k: "lin", x: 0, y, w: c.w, h: Lt.h });
       y += Lt.h + 5; br.push(y - 5);
     });
-    return { h: y - 5, svg, br };
+    return { h: y - 5, svg, br, zonen, zieh: { k: "plus", min: 0, max: 6, schritt: AB.LINEATUR[art].raster * Math.max(1, ss.length), name: "Zusätzliche Zeilen" } };
   },
 });
 
@@ -244,8 +245,22 @@ baustein("anlaut", {
 /* ---------- Wörtersuchsel ---------- */
 const RICHT = { einfach: [[1, 0], [0, 1]], mittel: [[1, 0], [0, 1], [1, 1]], schwer: [[1, 0], [0, 1], [1, 1], [-1, 0], [0, -1], [1, -1], [-1, -1], [-1, 1]] };
 const ABC = "ABCDEFGHIJKLMNOPRSTUVWZEEEAAINRST";
+const ssNorm = w => w.toUpperCase().replace(/ß/g, "SS").replace(/[^A-ZÄÖÜ]/g, "");
+/* Wörter, die nicht im Gitter stehen, mit Grund */
+function suchselFehlt(d) {
+  const n = d.groesse || 10, drin = new Map();
+  for (const l of d.lage || []) drin.set(l.w, (drin.get(l.w) || 0) + 1);
+  return liste(d.woerter).map(o => {
+    const w = ssNorm(o);
+    if (!w) return { o, grund: "keine Buchstaben" };
+    if (w.length > n) return { o, grund: `zu lang (${w.length} Buchstaben, Gitter ${n})` };
+    if (drin.get(w)) { drin.set(w, drin.get(w) - 1); return null; }
+    return { o, grund: "passt nicht mehr ins Gitter" };
+  }).filter(Boolean);
+}
+AB.suchselFehlt = suchselFehlt;
 function suchselGen(d) {
-  const n = d.groesse || 10, ws = liste(d.woerter).map(w => w.toUpperCase().replace(/ß/g, "SS").replace(/[^A-ZÄÖÜ]/g, "")).filter(w => w.length <= n);
+  const n = d.groesse || 10, ws = liste(d.woerter).map(ssNorm).filter(w => w && w.length <= n);
   let best = null;
   for (let versuch = 0; versuch < 30; versuch++) {
     const g = Array.from({ length: n }, () => Array(n).fill("")), lage = [];
@@ -271,9 +286,15 @@ baustein("suchsel", {
   name: "Wörtersuchsel", kat: "quiz", such: "suchsel buchstabengitter wörter suchen rätsel", ic: "M4 4h16v16H4zM8 8h.01M12 8h.01M16 8h.01M8 12h8M8 16h.01M12 16h.01",
   neu: () => ({ anw: "Finde die Wörter und kreise sie ein.", woerter: "Igel, Fuchs, Reh, Hase, Eule, Dachs, Maus", groesse: 10, richtung: "einfach", liste: true }),
   anw: "Finde die Wörter und kreise sie ein.",
-  f: [{ t: "lang", k: "woerter", l: "Wörter", zeilen: 3, gen: true }, { t: "zahl", k: "groesse", l: "Größe", min: 5, max: 20, gen: true },
+  f: [{ t: "lang", k: "woerter", l: "Wörter", zeilen: 3, gen: true }, { t: "info", live: true, html: d => {
+      const f = suchselFehlt(d); if (!f.length) return "";
+      const lang = Math.max(0, ...liste(d.woerter).map(o => ssNorm(o).length));
+      const vorschlag = Math.min(20, Math.max((d.groesse || 10) + 1, lang + (f.some(x => x.grund.startsWith("passt")) ? 2 : 0)));
+      return `<div class="ab-warn"><b>${f.length === 1 ? "Ein Wort fehlt" : f.length + " Wörter fehlen"} im Gitter</b>${f.map(x => `<span><i>${AB.x(x.o)}</i> – ${x.grund}</span>`).join("")}${lang > 20 ? `<small>Höchstens 20 Buchstaben pro Wort.</small>` : `<button class="knopf" data-a="suchselGroesse" data-v="${vorschlag}">Gitter auf ${vorschlag} × ${vorschlag}</button>`}</div>`;
+    } }, { t: "zahl", k: "groesse", l: "Größe", min: 5, max: 20, gen: true },
     { t: "wahl", k: "richtung", l: "Richtungen", o: [["einfach", "→ ↓"], ["mittel", "→ ↓ ↘"], ["schwer", "Alle"]], gen: true }, { t: "an", k: "liste", l: "Wörter anzeigen" }, { t: "wuerfel" }],
   gen: suchselGen,
+  warnung: d => { const n = suchselFehlt(d).length; return n ? (n === 1 ? "1 Wort fehlt im Gitter" : n + " Wörter fehlen im Gitter") : ""; },
   render(d, c) {
     if (!d.gitter || d.gitter.length !== d.groesse) suchselGen(d);
     const n = d.gitter.length, listeW = d.liste ? 44 : 0, k = Math.min(9, (c.w - listeW - 6) / n), fs = k * .62 / PT;
@@ -284,8 +305,9 @@ baustein("suchsel", {
       const x1 = l.x0 * k + k / 2, y1 = l.y0 * k + k / 2, x2 = l.xe * k + k / 2, y2 = l.ye * k + k / 2, ang = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI, len = Math.hypot(x2 - x1, y2 - y1);
       svg += `<rect x="${r2(x1 - k * .45)}" y="${r2(y1 - k * .4)}" width="${r2(len + k * .9)}" height="${r2(k * .8)}" rx="${r2(k * .4)}" fill="none" stroke="${L}" stroke-width=".45" transform="rotate(${r2(ang)} ${r2(x1)} ${r2(y1)})"/>`;
     }
-    if (d.liste) liste(d.woerter).forEach((w, i) => { svg += S.rect(n * k + 8, i * 7.5 + 1.2, 3.6, 3.6, { d: .3, rx: .4 }) + txt(n * k + 14, i * 7.5 + 4.6, w, { fam: c.fam, size: c.size * .9 }); });
-    return { h: Math.max(n * k, d.liste ? liste(d.woerter).length * 7.5 : 0), svg };
+    const fehlt = new Set(suchselFehlt(d).map(f => f.o)), gezeigt = liste(d.woerter).filter(w => !fehlt.has(w) || !fehlt.delete(w));
+    if (d.liste) gezeigt.forEach((w, i) => { svg += S.rect(n * k + 8, i * 7.5 + 1.2, 3.6, 3.6, { d: .3, rx: .4 }) + txt(n * k + 14, i * 7.5 + 4.6, w, { fam: c.fam, size: c.size * .9 }); });
+    return { h: Math.max(n * k, d.liste ? gezeigt.length * 7.5 : 0), svg };
   },
 });
 

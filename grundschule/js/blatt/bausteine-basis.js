@@ -15,7 +15,7 @@ baustein("ueberschrift", {
   render(d, c) {
     const size = c.size * ({ 1: 1.55, 2: 1.28, 3: 1.1 }[d.stufe] || 1.3);
     const s = satz([{ t: d.text || "", b: true }], { w: c.w, size, fam: c.fam, lh: 1.25, align: d.align });
-    return { h: s.h, svg: s.svg };
+    return { h: s.h, svg: s.svg, zonen: [{ t: "text", k: "text", plain: true, einzeilig: true, b: true, x: 0, y: 0, w: c.w, h: s.h, size, lh: 1.25, align: d.align }] };
   },
   word: (d, c, W) => [W.p([{ t: d.text, b: true }], { size: c.size * ({ 1: 1.55, 2: 1.28, 3: 1.1 }[d.stufe] || 1.3), align: d.align, nach: 3 })],
 });
@@ -32,7 +32,7 @@ baustein("text", {
     const s = satz(d.text || "", { w: c.w - nr, size: c.size * (GR[d.gr] || 1), fam: c.fam, lh: c.lh, align: d.align, x0: nr });
     let svg = s.svg;
     if (nr) s.zeilen.forEach((z, i) => { if ((i + 1) % 5 === 0) svg += txt(0, z.grund, String(i + 1), { fam: "Andika", size: c.size * .6, farbe: FARBE.grau }); });
-    return { h: s.h, svg, br: s.zeilen.map(z => z.y1) };
+    return { h: s.h, svg, br: s.zeilen.map(z => z.y1), zonen: [{ t: "text", k: "text", x: nr, y: 0, w: c.w - nr, h: Math.max(s.h, c.size * PT * c.lh), size: c.size * (GR[d.gr] || 1), lh: c.lh, align: d.align }] };
   },
   word: (d, c, W) => W.text(d.text, { size: c.size * (GR[d.gr] || 1), align: d.align }),
 });
@@ -53,10 +53,12 @@ baustein("kasten", {
   render(d, c) {
     const st = KASTEN[d.stil] || KASTEN.merk, pad = 4;
     let y = pad, svg = "";
-    if (d.titel) { const t = satz([{ t: d.titel, b: true, farbe: st.farbe === FARBE.linie ? FARBE.tinte : st.farbe }], { w: c.w - 2 * pad, size: c.size * 1.05, fam: c.fam, lh: 1.25, x0: pad, y0: y }); svg += t.svg; y += t.h + 1; }
+    const bg = st.fill === "none" ? "#fff" : st.fill, tf = st.farbe === FARBE.linie ? FARBE.tinte : st.farbe, zonen = [];
+    if (d.titel) { const t = satz([{ t: d.titel, b: true, farbe: tf }], { w: c.w - 2 * pad, size: c.size * 1.05, fam: c.fam, lh: 1.25, x0: pad, y0: y }); svg += t.svg; zonen.push({ t: "text", k: "titel", plain: true, einzeilig: true, b: true, farbe: tf, bg, x: pad, y, w: c.w - 2 * pad, h: t.h, size: c.size * 1.05, lh: 1.25 }); y += t.h + 1; }
     const s = satz(d.text || "", { w: c.w - 2 * pad, size: c.size, fam: c.fam, lh: c.lh, x0: pad, y0: y, align: d.align });
+    zonen.push({ t: "text", k: "text", bg, x: pad, y, w: c.w - 2 * pad, h: Math.max(s.h, c.size * PT * c.lh), size: c.size, lh: c.lh, align: d.align });
     y += s.h + pad;
-    return { h: y, svg: S.rect(.2, .2, c.w - .4, y - .4, { farbe: st.farbe, fill: st.fill, d: st.stil === "rahmen" ? .35 : .5, rx: 2.5, strich: st.strich }) + svg + s.svg };
+    return { h: y, svg: S.rect(.2, .2, c.w - .4, y - .4, { farbe: st.farbe, fill: st.fill, d: st.stil === "rahmen" ? .35 : .5, rx: 2.5, strich: st.strich }) + svg + s.svg, zonen };
   },
   word: (d, c, W) => {
     const st = KASTEN[d.stil] || KASTEN.merk;
@@ -72,11 +74,12 @@ baustein("aufgabe", {
   anwLang: true,
   f: [{ t: "suche", l: "Aus dem Portal" }, { t: "lang", k: "loesung", l: "Lösung", zeilen: 2 }, { t: "zahl", k: "z", l: "Schreibzeilen", min: 0, max: 30 }, LIN()],
   render(d, c) {
-    if (!d.z) return { h: d.loesung && c.loes ? satz(d.loesung, { w: c.w, size: c.size, fam: c.fam, farbe: FARBE.loes }).h : 0, svg: d.loesung && c.loes ? satz(d.loesung, { w: c.w, size: c.size, fam: c.fam, farbe: FARBE.loes }).svg : "" };
-    const art = linArt(d, c), L = lineatur(art, c.w, d.z);
+    const art = linArt(d, c), zieh = { k: "z", min: 0, max: 30, schritt: LINEATUR[art].raster, name: "Schreibzeilen" };
+    if (!d.z) { const h = d.loesung && c.loes ? satz(d.loesung, { w: c.w, size: c.size, fam: c.fam, farbe: FARBE.loes }).h : 0; return { h, svg: d.loesung && c.loes ? satz(d.loesung, { w: c.w, size: c.size, fam: c.fam, farbe: FARBE.loes }).svg : "", zieh }; }
+    const L = lineatur(art, c.w, d.z);
     let svg = L.svg;
     if (c.loes && d.loesung) svg += loesAufLinien(d.loesung, L, art, c);
-    return { h: L.h, svg, br: L.grund.map((g, i) => (i + 1) * L.l.raster) };
+    return { h: L.h, svg, br: L.grund.map((g, i) => (i + 1) * L.l.raster), zonen: [{ t: "lin", k: "lin", x: 0, y: 0, w: c.w, h: L.h }], zieh };
   },
 });
 /* Lösungstext auf Linien setzen */
@@ -110,7 +113,7 @@ baustein("linien", {
       svg += txt(1.5, g, t, { fam: c.fam, size, farbe: d.modus === "nachspuren" ? "#b6bcc4" : FARBE.tinte });
     });
     if (d.modus === "nachspuren" && textZeilen.length) for (let i = textZeilen.length; i < z; i++) { const t = textZeilen[i % textZeilen.length]; svg += txt(1.5, L.grund[i], t, { fam: c.fam, size, farbe: "#b6bcc4" }); }
-    return { h: L.h, svg, br: L.grund.map((_, i) => (i + 1) * L0.raster) };
+    return { h: L.h, svg, br: L.grund.map((_, i) => (i + 1) * L0.raster), zonen: [{ t: "lin", k: "lin", x: 0, y: 0, w: c.w, h: L.h }], zieh: { k: "z", min: 1, max: 40, schritt: L0.raster, name: "Zeilen" } };
   },
 });
 

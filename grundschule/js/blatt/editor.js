@@ -168,12 +168,23 @@ function zeichne() {
       const def = B[st.b.typ];
       const h = st.umbruch ? 0 : Math.max(st.h, 4);
       return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""}" data-id="${st.b.id}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
+        ${!st.umbruch && !geteilt ? zonenHtml(st) : ""}
+        ${!geteilt && !st.off && def?.warnung?.(st.b) ? `<span class="ab-bs-warn">${esc(def.warnung(st.b))}</span>` : ""}
         ${st.b.id === wahl && !st.umbruch && !geteilt ? griffe(st.b) : ""}
+        ${st.b.id === wahl && !geteilt && st.r.zieh && st.off + st.h >= st.ganz - .01 ? `<span class="ab-unten" data-tip="Ziehen für mehr oder weniger Zeilen"></span>` : ""}
         ${st.b.id === wahl && !st.off && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">${esc(def?.name || "")}</span><button data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button></div>` : ""}</div>`;
     }).join("")}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">Bausteine links anklicken oder auf das Blatt ziehen.</div>`);
+  inlinePos();
 }
+
+const zonenHtml = st => (st.r.zonen || []).map((z, i) => {
+  const y0 = Math.max(z.y, st.off), y1 = Math.min(z.y + z.h, st.off + st.h);
+  if (!(y1 > y0)) return "";
+  return `<div class="ab-zone ${z.t}${inline && inline.id === st.b.id && inline.zi === i ? " aktiv" : ""}" data-zi="${i}" style="left:calc(1.5mm + ${r2(z.x * k)}px);top:calc(1.5mm + ${r2((y0 - st.off) * k)}px);width:${r2(z.w * k)}px;height:${r2((y1 - y0) * k)}px"></div>`;
+}).join("");
+const r2 = n => Math.round(n * 100) / 100;
 
 /* ---------- Breite am Rand ziehen ---------- */
 function griffe(b) {
@@ -342,6 +353,8 @@ function zeigeEig() {
 }
 
 const SEG_MAX = 6;
+const LIVE = new Map(); let liveNr = 0;
+const liveNeu = (box, d) => $$("[data-live]", box).forEach(el => { const f = LIVE.get(+el.dataset.live); if (f) { el.innerHTML = f(d); el.querySelectorAll("[data-a]").forEach(b => b.onclick = () => box._knopf?.(b)); } });
 const LIN_KURZ = { "1": "1", "2": "2", "3": "3", "4": "4", "5": "8 mm", k7: "Karo 7", k5: "Karo 5", "0": "leer" };
 /* Kleine maßstäbliche Vorschau einer Lineatur (Ausschnitt 24 × 18 mm, ein System mittig) */
 function linBild(v) {
@@ -398,7 +411,7 @@ function felder(liste, d, ziel) {
       case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}">${esc(n)}${IC.pfeil}</button></div>`; }
       case "suche": return `<div class="ab-f ab-suche-f"><label>${esc(f.l)}</label><input type="search" data-suche placeholder="Aufgaben im Portal suchen"><div class="ab-suchliste"></div></div>`;
       case "eigen": return `<div class="ab-f">${lab}${f.html(d)}</div>`;
-      case "info": return `<div class="ab-f ab-info">${f.html ? f.html(d) : esc(f.l)}</div>`;
+      case "info": { const lid = f.live ? (LIVE.set(++liveNr, f.html), liveNr) : 0; return `<div class="ab-f ab-info" ${lid ? `data-live="${lid}"` : ""}>${f.html ? f.html(d) : esc(f.l)}</div>`; }
     }
     return "";
   }).join("");
@@ -441,10 +454,105 @@ function richBefehl(c) {
 }
 const richZustand = box => {
   const ce = document.activeElement?.closest?.(".ab-ce"); if (!ce) return;
-  const leiste = ce.parentElement.querySelector(".ab-rich");
+  const leiste = ce.parentElement.querySelector(".ab-rich"); if (!leiste) return;
   $$("[data-rich]", leiste).forEach(bt => bt.classList.toggle("an", bt.dataset.rich === "m" ? imMark() : document.queryCommandState({ b: "bold", i: "italic", u: "underline" }[bt.dataset.rich])));
 };
 document.addEventListener("selectionchange", () => richZustand());
+/* Formatierfeld verdrahten (Seitenleiste und direkt auf dem Blatt) */
+const plainText = ce => { let t = ""; const lauf = n => { if (n.nodeType === 3) t += n.data; else if (n.tagName === "BR") t += "\n"; else { if (/^(DIV|P)$/.test(n.tagName) && t && !t.endsWith("\n")) t += "\n"; n.childNodes.forEach(lauf); } }; ce.childNodes.forEach(lauf); return t.replace(/\u00a0/g, " ").replace(/\n$/, ""); };
+function bindeRich(ce, leiste, aenderung, o = {}) {
+  ce.oninput = aenderung;
+  ce.onkeydown = e => {
+    if (e.key === "Enter") { e.preventDefault(); if (o.einzeilig) { ce.blur(); return; } document.execCommand("insertLineBreak"); return; }
+    if (e.key === "Escape" && o.fertig) { e.preventDefault(); e.stopPropagation(); ce.blur(); return; }
+    const k = !o.plain && (e.ctrlKey || e.metaKey) && !e.altKey && { b: "b", i: "i", u: "u", m: "m" }[e.key.toLowerCase()];
+    if (k) { e.preventDefault(); e.stopPropagation(); richBefehl(k); richZustand(); }
+    else if (o.plain && (e.ctrlKey || e.metaKey) && "biu".includes(e.key.toLowerCase())) e.preventDefault();
+  };
+  ce.onpaste = e => { e.preventDefault(); let t = (e.clipboardData.getData("text/plain") || "").replace(/\r\n?/g, "\n"); if (o.einzeilig) t = t.replace(/\n+/g, " "); document.execCommand("insertText", false, t); };
+  ce.ondrop = e => e.preventDefault();
+  if (leiste) $$("[data-rich]", leiste).forEach(bt => bt.onmousedown = e => {
+    e.preventDefault();
+    if (document.activeElement !== ce) { ce.focus(); const r = document.createRange(); r.selectNodeContents(ce); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); }
+    richBefehl(bt.dataset.rich); richZustand(); aenderung();
+  });
+}
+
+/* ---------- Direkt auf dem Blatt: Text bearbeiten, Lineatur wählen, Zeilen ziehen ---------- */
+let inline = null;
+function stueckMitZone(id, zi) {
+  for (const p of L.seiten) for (const st of p.stuecke) { const z = st.r.zonen?.[zi]; if (st.b.id === id && z && z.y + z.h > st.off && z.y < st.off + st.h + .01) return { st, z, seite: p.nr }; }
+  return null;
+}
+function zoneOeffnen(id, zi, pt) {
+  const b = doc.bs.find(x => x.id === id), f = stueckMitZone(id, zi); if (!b || !f) return;
+  if (f.z.t === "lin") linPop(b, f.z.k, pt);
+  else if (f.z.t === "text") textDirekt(b, f.z, zi);
+}
+function inlineZu() {
+  if (!inline) return;
+  const i = inline; inline = null; i.el.remove();
+  zeichne(); zeigeEig();
+}
+function inlinePos() {
+  if (!inline) return;
+  const f = stueckMitZone(inline.id, inline.zi), zEl = $(`.ab-bs[data-id="${inline.id}"] .ab-zone[data-zi="${inline.zi}"]`);
+  if (!f || !zEl) { inlineZu(); return; }
+  const mitte = $("#abMitte"), mr = mitte.getBoundingClientRect(), r = zEl.getBoundingClientRect(), z = f.z, el = inline.el;
+  Object.assign(el.style, { left: r.left - mr.left + mitte.scrollLeft + "px", top: r.top - mr.top + mitte.scrollTop + "px", width: r.width + "px" });
+  Object.assign(inline.ce.style, { fontSize: z.size * AB.PT * k + "px", lineHeight: z.lh || 1.45, minHeight: (z.size * AB.PT * (z.lh || 1.45)) * k + "px", textAlign: { mitte: "center", rechts: "right", block: "justify" }[z.align] || "left" });
+}
+function textDirekt(b, z, zi) {
+  inlineZu();
+  const el = document.createElement("div"); el.className = "ab-inline";
+  const fam = AB.FAM[doc.s.schrift] || "GS";
+  el.innerHTML = (z.plain ? "" : `<div class="ab-rich ab-inline-leiste">${RICH.map(([c, n, t, ic]) => `<button data-rich="${c}" data-tip="${n} · ${t}" tabindex="-1">${ic}</button>`).join("")}</div>`)
+    + `<div class="ab-ce ab-inline-ce" contenteditable="true" spellcheck="true" style="font-family:${fam},Andika;color:${z.farbe || "#16202b"};background:${z.bg || "#fff"};${z.b ? "font-weight:700;" : ""}">${z.plain ? esc(b[z.k] || "") : zuRichHtml(b[z.k])}</div>`;
+  $("#abMitte").appendChild(el);
+  const ce = $(".ab-ce", el);
+  inline = { id: b.id, zi, el, ce };
+  inlinePos();
+  bindeRich(ce, $(".ab-rich", el), () => { merken(true); b[z.k] = z.plain ? plainText(ce).replace(z.einzeilig ? /\n/g : /$^/, " ") : ausRich(ce); geaendert(false);
+    const pf = $(`#abEig [data-k="${z.k}"]`); if (pf && pf !== document.activeElement) { if (pf.classList.contains("ab-ce")) pf.innerHTML = zuRichHtml(b[z.k]); else pf.value = b[z.k]; } }, { plain: z.plain, einzeilig: z.einzeilig, fertig: true });
+  ce.addEventListener("blur", () => setTimeout(() => { if (inline?.ce === ce && document.activeElement !== ce) inlineZu(); }));
+  ce.focus();
+  const sel = getSelection(), r = document.createRange(); r.selectNodeContents(ce); r.collapse(false); sel.removeAllRanges(); sel.addRange(r);
+  richZustand();
+}
+function linPop(b, key, pt) {
+  $(".ab-pop")?.remove();
+  const pop = document.createElement("div"); pop.className = "ab-pop ab-linpop";
+  const wert = b[key] || "";
+  const reihe = ["1", "2", "3", "4", "5", "k7", "k5", "0"].filter(v => LINEATUR[v]);
+  const kachel = (v, name, tip, blatt) => `<button data-v="${v}" class="${(wert || "") === v ? "an" : ""}${blatt ? " blatt" : ""}" data-tip="${esc(tip)}">${linBild(blatt ? (doc.s.lin || "2") : v)}<span>${esc(name)}</span></button>`;
+  pop.innerHTML = `<div class="ab-lin" style="--sp:5">${kachel("", "Blatt", "wie das Blatt", true)}${reihe.map(v => kachel(v, LIN_KURZ[v], LINEATUR[v].name)).join("")}</div>`;
+  document.body.appendChild(pop);
+  const w = pop.offsetWidth, h = pop.offsetHeight;
+  pop.style.left = Math.max(8, Math.min(innerWidth - w - 8, pt.x - w / 2)) + "px";
+  pop.style.top = (pt.y + 14 + h < innerHeight - 8 ? pt.y + 14 : Math.max(8, pt.y - h - 14)) + "px";
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
+  const aussen = e => { if (!pop.contains(e.target)) zu(); };
+  const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
+  pop.onclick = e => { const bt = e.target.closest("button[data-v]"); if (!bt) return; merken(); b[key] = bt.dataset.v; geaendert(true); zu(); };
+  setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
+}
+function untenZiehen(ev, id) {
+  ev.preventDefault(); ev.stopPropagation();
+  const b = doc.bs.find(x => x.id === id); if (!b) return;
+  const st = L.seiten.flatMap(p => p.stuecke).find(s => s.b.id === id); const zz = st?.r.zieh; if (!zz) return;
+  const sy = ev.clientY, start = +b[zz.k] || 0;
+  merken();
+  const label = document.createElement("div"); label.className = "ab-geist"; document.body.appendChild(label);
+  document.body.classList.add("ab-zieht-hoehe");
+  const mv = m => {
+    const n = Math.max(zz.min, Math.min(zz.max, start + Math.round((m.clientY - sy) / k / zz.schritt)));
+    if (n !== +b[zz.k]) { b[zz.k] = n; planeRender(); }
+    label.textContent = `${zz.name}: ${n}`; label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
+  };
+  const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); label.remove(); document.body.classList.remove("ab-zieht-hoehe"); geaendert(true); };
+  document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
+}
+
 function rasterFeld(d, f) {
   const Z = d[f.k] || [[""]], sp = Math.max(...Z.map(r => r.length));
   return `<div class="ab-f"><label>${esc(f.l)} <small>[x] = Lücke mit Lösung</small></label><div class="ab-raster" style="grid-template-columns:repeat(${sp},1fr)">${Z.map((r, ri) => Array.from({ length: sp }, (_, ci) => `<input data-zelle="${ri},${ci}" value="${esc(r[ci] ?? "")}">`).join("")).join("")}</div>
@@ -455,7 +563,7 @@ function bindeFelder(box, d, istBaustein) {
   const def = istBaustein && !wahlFrei ? B[d.typ] : null;
   const ziel = el => el.dataset.ziel === "doc" ? doc : d;
   const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) def.gen(d); };
-  const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen); ziel(el)[k] = v; if (k === "name" && el.dataset.ziel === "doc") baueLeiste(); if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); geaendert(!!panelNeu); };
+  const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen); ziel(el)[k] = v; if (k === "name" && el.dataset.ziel === "doc") baueLeiste(); if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); geaendert(!!panelNeu); if (!panelNeu) liveNeu(box, d); };
   $$("input[type=text][data-k], textarea[data-k]", box).forEach(el => el.oninput = () => setze(el, el.dataset.k, el.value, true, false));
   $$("input[type=number][data-k]", box).forEach(el => el.onchange = el.oninput = () => { const v = parseFloat(el.value); if (isNaN(v)) return; setze(el, el.dataset.k, Math.max(+el.min || -1e9, Math.min(+el.max || 1e9, v)), true, false); });
   $$("[data-schritt]", box).forEach(bt => bt.onclick = () => { const inp = bt.parentElement.querySelector("input"); const st = +inp.step || 1; inp.value = Math.max(+inp.min || -1e9, Math.min(+inp.max || 1e9, (parseFloat(inp.value) || 0) + st * +bt.dataset.schritt)); inp.oninput(); });
@@ -477,22 +585,7 @@ function bindeFelder(box, d, istBaustein) {
   $$(".ab-seg[data-mehr]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d[seg.dataset.mehr] = { ...(d[seg.dataset.mehr] || {}), [bt.dataset.v]: !d[seg.dataset.mehr]?.[bt.dataset.v] }; geaendert(true); });
   $$(".ab-sym [data-sym]", box).forEach(bt => bt.onclick = () => { merken(); const s = new Set(d.sym || []); s.has(bt.dataset.sym) ? s.delete(bt.dataset.sym) : s.add(bt.dataset.sym); d.sym = [...s]; geaendert(true); });
   $$(".ab-sterne [data-niveau]", box).forEach(bt => bt.onclick = () => { merken(); const n = +bt.dataset.niveau; d.niveau = d.niveau === n ? n - 1 : n; geaendert(true); });
-  $$(".ab-ce[data-k]", box).forEach(ce => {
-    ce.oninput = () => setze(ce, ce.dataset.k, ausRich(ce), true, false);
-    ce.onkeydown = e => {
-      if (e.key === "Enter") { e.preventDefault(); document.execCommand("insertLineBreak"); return; }
-      const k = (e.ctrlKey || e.metaKey) && !e.altKey && { b: "b", i: "i", u: "u", m: "m" }[e.key.toLowerCase()];
-      if (k) { e.preventDefault(); e.stopPropagation(); richBefehl(k); richZustand(); }
-    };
-    ce.onpaste = e => { e.preventDefault(); document.execCommand("insertText", false, (e.clipboardData.getData("text/plain") || "").replace(/\r\n?/g, "\n")); };
-    ce.ondrop = e => e.preventDefault();
-  });
-  $$(".ab-rich [data-rich]", box).forEach(bt => bt.onmousedown = e => {
-    e.preventDefault();
-    const ce = bt.closest(".ab-richbox").querySelector(".ab-ce");
-    if (document.activeElement !== ce) { ce.focus(); const r = document.createRange(); r.selectNodeContents(ce); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); }
-    richBefehl(bt.dataset.rich); richZustand(); ce.oninput();
-  });
+  $$(".ab-richbox", box).forEach(rb => { const ce = $(".ab-ce", rb); bindeRich(ce, $(".ab-rich", rb), () => setze(ce, ce.dataset.k, ausRich(ce), true, false)); });
   // Auswahl mit Kategorien und Suche
   $$("[data-katwahl]", box).forEach(bt => bt.onclick = () => {
     const f = (def?.f || []).find(x => x.k === bt.dataset.katwahl); if (!f) return;
@@ -520,11 +613,14 @@ function bindeFelder(box, d, istBaustein) {
     };
   }
   // Knöpfe
-  $$("[data-a]", box).forEach(bt => bt.onclick = async () => {
+  box._knopf = knopf;
+  $$("[data-a]", box).forEach(bt => bt.onclick = () => knopf(bt));
+  async function knopf(bt) {
     const a = bt.dataset.a;
     if (a === "kopie") dupliziere(d.id);
     else if (a === "weg") entferne(d.id);
     else if (a === "wuerfel") { merken(); def.gen(d); geaendert(true); }
+    else if (a === "suchselGroesse") { merken(); d.groesse = +bt.dataset.v; def.gen(d); geaendert(true); }
     else if (a === "hochladen") { const r = await bildHochladen(); if (r) { merken(); Object.assign(d, r); geaendert(true); } }
     else if (a === "galerie") galerie(r => { merken(); Object.assign(d, r); geaendert(true); });
     else if (a === "blattWeg") { if (confirm(`„${doc.name}“ wirklich löschen?`)) { await ABSpeicher.loesche(doc.id); location.hash = "#/arbeitsblatt/" + ABSpeicher.aktuell().id; } }
@@ -536,7 +632,7 @@ function bindeFelder(box, d, istBaustein) {
     }
     else if (a === "freiZurueck") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); const b = { ...neuerBaustein("bild"), src: d.src, ratio: d.ratio, rahmen: d.rahmen }; doc.bs.push(b); wahlFrei = null; wahl = b.id; geaendert(true); }
     else if (a === "freiweg") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); wahlFrei = null; geaendert(true); }
-  });
+  }
   $$(".ab-zuklapp, .ab-aufklapp", box).forEach(bt => bt.onclick = () => { eigZu = !eigZu; lsSet("abEigZu", eigZu); $("#abEditor").classList.toggle("eig-zu", eigZu); planeRender(); });
 }
 
@@ -741,10 +837,12 @@ function binden() {
     const rand = e.target.closest(".ab-rand");
     if (rand) { randZiehen(e, rand.closest(".ab-bs").dataset.id, rand.dataset.rand); return; }
     if (e.target.closest(".ab-kopfwahl")) { if (!e.target.closest(".ab-bs-wz") && wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } return; }
+    const unten = e.target.closest(".ab-unten");
+    if (unten) { untenZiehen(e, unten.closest(".ab-bs").dataset.id); return; }
     const bs = e.target.closest(".ab-bs");
     if (bs) {
-      const id = bs.dataset.id;
-      ziehStart(e, { id, klick: () => { if (wahl !== id || wahlFrei) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); } } });
+      const id = bs.dataset.id, zEl = e.target.closest(".ab-zone"), zi = zEl ? +zEl.dataset.zi : -1, pt = { x: e.clientX, y: e.clientY };
+      ziehStart(e, { id, klick: () => { if (wahl !== id || wahlFrei) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); } if (zi >= 0) zoneOeffnen(id, zi, pt); } });
       return;
     }
     if (e.target.closest(".ab-seite") || e.target === seiten || e.target.id === "abMitte") { if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }
