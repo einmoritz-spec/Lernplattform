@@ -8,6 +8,9 @@ import { makeCard } from './card.js';
 export function speed(set, ctx){
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor });
   card.el.classList.add('sp-card');
+  // Blitzrunden hakt man nicht ab – sie werden in der Statistik gezählt
+  card.el.querySelector('[data-mark]')?.remove();
+  card.el.querySelector('.ex-head .score')?.remove();
   const key = ctx.id, SEC = set.seconds || 60;
   let st = null;
   const TARGET = Math.min(10, set.items.length);
@@ -20,9 +23,9 @@ export function speed(set, ctx){
 
   function idle(res){
     card.body.innerHTML = `<div class="sp-idle">
-      ${res ? `<div class="sp-res"><b>${res.ok}</b><span>richtig</span></div><div class="sp-res bad"><b>${res.bad}</b><span>falsch</span></div>${res.rec ? '<div class="sp-rec">Neuer Rekord!</div>' : ''}` : ''}
+      ${res ? `<div class="sp-res"><b>${res.ok}</b><span>richtig</span></div><div class="sp-res bad"><b>${res.bad}</b><span>falsch</span></div>${res.rec ? '<div class="sp-rec">Neuer Rekord!</div>' : res.streak > 2 ? `<div class="sp-rec">${res.streak}er-Serie</div>` : ''}` : ''}
       ${TAGS.length > 1 ? `<div class="sp-pick">${TAGS.map(t => `<button type="button" class="sp-chip${on.includes(t) ? ' on' : ''}" data-tag="${esc(t)}">${esc(short(t))}</button>`).join('')}</div>` : ''}
-      <div class="sp-info"><span>${icon('play')} ${SEC} Sekunden</span><span>Rekord <b>${store.best(key)}</b></span></div>
+      <div class="sp-info"><span>${icon('play')} ${SEC} s</span><span>Rekord <b>${store.best(key)}</b></span>${(() => { const r = store.blitzRuns(key); return r.length ? `<span>${r.length} ${r.length === 1 ? 'Runde' : 'Runden'}</span><span>beste Serie <b>${Math.max(...r.map(x => x.streak || 0))}</b></span>` : ''; })()}</div>
       <button class="btn red sp-go" data-go>${res ? 'Nochmal' : 'Los geht\'s'}</button></div>`;
   }
   function next(){
@@ -45,14 +48,15 @@ export function speed(set, ctx){
   function answer(ok){
     const it = set.items[st.order[st.pos]];
     st.last = { ok, q: it.prompt ?? it.question, sol: [].concat(it.answer ?? it.options?.[it.correctIndex])[0] };
-    if(ok){ st.ok++; st.streak++; } else { st.bad++; st.streak = 0; }
+    if(ok){ st.ok++; st.streak++; st.maxStreak = Math.max(st.maxStreak || 0, st.streak); } else { st.bad++; st.streak = 0; }
     st.pos++; next();
   }
   function stop(){
     clearInterval(st.timer);
     const rec = store.setBest(key, st.ok);
-    card.result(Math.min(st.ok, TARGET), TARGET);
-    const res = { ok: st.ok, bad: st.bad, rec };
+    store.addBlitzRun(key, { ok: st.ok, bad: st.bad, streak: st.maxStreak || 0, parts: TAGS.length > 1 && on.length < TAGS.length ? on.map(short) : null });
+    if(st.ok + st.bad > 0) store.markDone(key);   // gespielt – zählt im Lernpfad
+    const res = { ok: st.ok, bad: st.bad, rec, streak: st.maxStreak || 0 };
     st = null; idle(res);
   }
   card.body.addEventListener('click', e => {

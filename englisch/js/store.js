@@ -2,7 +2,7 @@
 const P = 'lae.';
 const read = (k, d) => { try { const v = localStorage.getItem(P + k); return v == null ? d : JSON.parse(v); } catch { return d; } };
 const write = (k, v) => { try { localStorage.setItem(P + k, JSON.stringify(v)); } catch {} };
-const KEYS = ['progress', 'totals', 'words', 'leitner', 'settings', 'last', 'speed', 'drafts', 'dict', 'mistakes', 'manual', 'texts'];
+const KEYS = ['progress', 'totals', 'words', 'leitner', 'settings', 'last', 'speed', 'drafts', 'dict', 'mistakes', 'manual', 'texts', 'blitz'];
 
 let progress = read('progress', {});
 let totals = read('totals', {});
@@ -62,6 +62,11 @@ export const store = {
   // ---------- Karteikarten (Leitner-Fächer 1–5)
   box: en => read('leitner', {})[en] || 1,
   setBox(en, b){ const l = read('leitner', {}); l[en] = b; write('leitner', l); },
+
+  // ---------- Blitzrunden-Statistik: je Runde Zeitpunkt, richtig, falsch, längste Serie
+  blitzRuns: k => read('blitz', {})[k] || [],
+  blitzAll: () => read('blitz', {}),
+  addBlitzRun(k, run){ const b = read('blitz', {}); (b[k] = b[k] || []).push({ t: Date.now(), ...run }); b[k] = b[k].slice(-200); write('blitz', b); },
 
   // ---------- Blitzrunden-Rekorde
   best: k => read('speed', {})[k] || 0,
