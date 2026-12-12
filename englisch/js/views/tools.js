@@ -249,6 +249,16 @@ export function statsView(main){
   const pct = Math.round(store.share(entries) * 100);
   main.append(el(`<section class="card"><div class="stat-row" style="grid-template-columns:1fr 2fr 70px;font-size:18px"><b>Insgesamt</b><span class="stat-bar" style="height:12px"><i style="width:${pct}%"></i></span><span class="num" style="font-size:16px">${pct} %</span></div>
     <p class="instruction" style="margin:6px 0 0">${done} von ${all} Einträgen vollständig erledigt · ${store.words().length} Wörter in der Wortliste</p></section>`), grid);
+  // Blitzrunden: wie oft gespielt, richtig/falsch, Serien
+  const blitz = store.blitzAll(), played = entries.filter(e => e.format === 'speed' && (blitz[`${e.key}/0`] || []).length);
+  if(played.length){
+    const d = t => new Date(t).toLocaleDateString('de-DE', { day: 'numeric', month: 'short' });
+    main.append(el(`<section class="card bz-stats"><div class="ex-head"><h3>Blitzrunden</h3></div>
+      <div class="bz-table"><div class="bz-row bz-hd"><span></span><span>Runden</span><span>Richtig</span><span>Falsch</span><span>Quote</span><span>Rekord</span><span>Beste Serie</span><span>Zuletzt</span></div>
+      ${played.map(e => { const r = blitz[`${e.key}/0`], ok = r.reduce((a, x) => a + x.ok, 0), bad = r.reduce((a, x) => a + x.bad, 0);
+        return `<a class="bz-row" href="${href(e)}"><b>${esc(e.title.split(' – ')[0])}</b><span data-l="Runden">${r.length}</span><span data-l="Richtig" class="ok">${ok}</span><span data-l="Falsch" class="bad">${bad}</span>
+          <span data-l="Quote">${ok + bad ? Math.round(ok / (ok + bad) * 100) : 0} %</span><span data-l="Rekord">${Math.max(...r.map(x => x.ok))}</span><span data-l="Beste Serie">${Math.max(...r.map(x => x.streak || 0))}</span><span data-l="Zuletzt">${d(r[r.length - 1].t)}</span></a>`; }).join('')}</div></section>`));
+  }
 }
 
 // ------------------------------------------------------------------ Meine Fehler

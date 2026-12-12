@@ -26,7 +26,7 @@ manifest.tabs.forEach(tab => tab.areas.forEach(area => area.entries.forEach(e =>
     e.parts = { uebungen: sum(d.exercises), lueckentexte: sum(d.gapTexts), 'multiple-choice': (d.multipleChoice || []).length, ...(d.more ? { mehr: d.more.length } : {}) };
     e.n = Object.values(e.parts).reduce((a, b) => a + b, 0);
   }
-  else if(e.type === 'exercise') e.n = d.sets.length;
+  else if(e.type === 'exercise') e.n = e.format === 'speed' ? 1 : d.sets.length;
   else if(e.type === 'vocab') e.n = d.words.some(w => w.example) ? 2 : 1;
   else if(e.type === 'text') e.n = 1 + (d.trueFalse ? 1 : 0) + 1 + 1; // Fragen, Richtig/falsch, (Hör-)Lückentext, Reihenfolge
   else if(e.type === 'open') e.n = 1;
