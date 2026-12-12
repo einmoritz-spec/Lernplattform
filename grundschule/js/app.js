@@ -414,7 +414,7 @@ const blattApi = {
   },
 };
 async function zeigeBlatt(teil) {
-  for (const f of ["kern", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "layout", "vorlagen", "editor"]) await ladeSkript(`js/blatt/${f}.js`);
+  for (const f of ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "layout", "vorlagen", "editor"]) await ladeSkript(`js/blatt/${f}.js`);
   await blattUebernehmen();
   await ABEditor.zeige(blattApi, teil);
 }
