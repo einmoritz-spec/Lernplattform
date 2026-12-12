@@ -47,8 +47,10 @@ function ketteGen(d) {
   if (auf === "ziel") {
     const ziel = Math.max(fa + fb, +d.ziel || 50), alle = [];
     for (let b = 0; b * fb <= ziel; b++) if ((ziel - b * fb) % fa === 0) alle.push([(ziel - b * fb) / fa, b]);
-    d.items = Array.from({ length: anz }, () => ({ k: Array(n).fill(null).map((_, i) => i === n - 1 ? ziel : null), sicht: [n - 1] }));
-    d.loesungen = alle.map(([a, b]) => `(${kette(a, b, n).join(", ")})`);
+    // Lösungen stehen auf dem Lösungsblatt direkt in den Ketten, übrige darunter
+    const gem = mischen(alle);
+    d.items = Array.from({ length: anz }, (_, i) => ({ k: gem[i] ? kette(...gem[i], n) : Array(n).fill(null).map((_, j) => j === n - 1 ? ziel : null), sicht: [n - 1] }));
+    d.loesungen = gem.slice(anz).sort((x, y) => x[1] - y[1]).map(([a, b]) => `(${kette(a, b, n).join(", ")})`);
     return;
   }
   d.loesungen = null;
@@ -95,7 +97,7 @@ baustein("zahlenkette", {
         svg += feld(x, oy, bw, bh, v, it.sicht.includes(j), c.loes, fs, c.fam, { fill: j < 2 ? KELLER : "#fff", dick: j === n - 1 });
       });
     });
-    const h = R.zeilen * (bh + zg) - zg, l = loesListe(d.loesungen || [], c, h);
+    const h = R.zeilen * (bh + zg) - zg, l = loesListe(d.loesungen || [], c, h, "Weitere Lösungen: ");
     return { h: h + l.h, svg: svg + l.svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (bh + zg) - zg) };
   },
 });
@@ -117,9 +119,10 @@ function gitterGen(d) {
   if (auf === "ziel") {
     let ziel = Math.max(2, +d.ziel || 20); if (ziel % 2) ziel++;
     d.ziel = ziel;
-    d.items = Array.from({ length: anz }, () => ({ g: [0, ...Array(7).fill(null), ziel, null, null], sicht: [0, 8] }));
-    const alle = []; for (let r = 0; r <= ziel / 2; r++) alle.push(`+${r}/+${ziel / 2 - r}`);
-    d.loesungen = alle;
+    const alle = []; for (let r = 0; r <= ziel / 2; r++) alle.push([r, ziel / 2 - r]);
+    const reihe = mischen(alle);
+    d.items = Array.from({ length: anz }, (_, i) => ({ g: reihe[i] ? gitter(0, ...reihe[i]) : [0, ...Array(7).fill(null), ziel, null, null], sicht: [0, 8] }));
+    d.loesungen = reihe.slice(anz).sort((a, b) => a[0] - b[0]).map(([r, u]) => `+${r}/+${u}`);
     return;
   }
   if (["start", "rechts", "unten", "beide", "tausch"].includes(auf)) {
@@ -177,7 +180,7 @@ baustein("zahlengitter", {
         svg += feld(x, y, bw, bh, it.g[k], it.sicht.includes(k), c.loes, fs, c.fam, { fill: k === 0 ? KELLER : "#fff", dick: k === 8 });
       }
     });
-    const h = R.zeilen * (ih + gap) - gap, l = loesListe(d.loesungen || [], c, h, "Pluszahlen (rechts/unten): ");
+    const h = R.zeilen * (ih + gap) - gap, l = loesListe(d.loesungen || [], c, h, "Weitere Pluszahlen (rechts/unten): ");
     return { h: h + l.h, svg: svg + l.svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (ih + gap) - gap) };
   },
 });
@@ -197,9 +200,11 @@ function malPlusGen(d) {
   d.loesungen = null;
   if (auf === "ziel") {
     const dach = Math.max(2, +d.ziel || 24), alle = [];
-    for (let b = 1; b <= k; b++) if (dach % b === 0) { const s = dach / b; for (let a = 1; a <= k; a++) { const cc = s - a; if (cc >= a && cc >= 1 && cc <= k) alle.push(`(${a}, ${b}, ${cc})`); } }
-    d.items = Array.from({ length: anz }, () => ({ h: [null, null, null, null, null, dach], sicht: [5] }));
-    d.loesungen = alle;
+    for (let b = 1; b <= k; b++) if (dach % b === 0) { const s = dach / b; for (let a = 1; a <= k; a++) { const cc = s - a; if (cc >= a && cc >= 1 && cc <= k) alle.push([a, b, cc]); } }
+    // in die Häuser: erst verschiedene, dann gespiegelte; übrige als Liste
+    const gem = mischen(alle), reihe = [...gem, ...gem.filter(([a, , cc]) => a !== cc).map(([a, b, cc]) => [cc, b, a])];
+    d.items = Array.from({ length: anz }, (_, i) => ({ h: reihe[i] ? haus(...reihe[i]) : [null, null, null, null, null, dach], sicht: [5] }));
+    d.loesungen = gem.slice(anz).sort((x, y) => x[1] - y[1] || x[0] - y[0]).map(([a, b, cc]) => `(${a}, ${b}, ${cc})`);
     return;
   }
   if (["links", "aussen", "gegen", "mitte", "tausch"].includes(auf)) {
@@ -237,7 +242,7 @@ baustein("malplushaus", {
       svg += feld(ox, oy + dachH, hw / 2, bh, w1, s(3), c.loes, fs, c.fam) + feld(ox + hw / 2, oy + dachH, hw / 2, bh, w2, s(4), c.loes, fs, c.fam);
       [a, b, cc].forEach((v, k) => { svg += feld(ox + k * kw, oy + dachH + bh, kw, bh, v, s(k), c.loes, fs, c.fam, { fill: KELLER }); });
     });
-    const h = R.zeilen * (ih + gap) - gap, l = loesListe(d.loesungen || [], c, h, "Kellerzahlen (auch gespiegelt): ");
+    const h = R.zeilen * (ih + gap) - gap, l = loesListe(d.loesungen || [], c, h, "Weitere Kellerzahlen (auch gespiegelt): ");
     return { h: h + l.h, svg: svg + l.svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (ih + gap) - gap) };
   },
 });
