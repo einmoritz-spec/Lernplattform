@@ -8,16 +8,30 @@ let nav = { tab: null, area: null, entry: null };
 let sideState = null;
 
 // ------------------------------------------------------------------ Kopfzeile & Unterleiste
+// Symbole der Reiter (nur auf dem Handy sichtbar, dort als Leiste unten)
+const TAB_ICONS = { grammatik: 'blocks', wortschatz: 'cards', lesen: 'book', hoeren: 'speaker', schreiben: 'pen', training: 'spark' };
 export function renderTabs(activeTab){
   $('#tabs').innerHTML = manifest.tabs.map(t =>
-    `<a class="tab ${t.id === activeTab ? 'active' : ''}" href="#/${t.id}">${esc(t.title)}</a>`).join('');
+    `<a class="tab ${t.id === activeTab ? 'active' : ''}" href="#/${t.id}"><svg class="tab-ic" aria-hidden="true"><use href="#i-${TAB_ICONS[t.id] || 'book'}"/></svg><span>${esc(t.title)}</span></a>`).join('');
 }
 export function renderSubbar(tab, activeArea){
   const t = manifest.tabs.find(x => x.id === tab);
   $('#subbar').innerHTML = t ? t.areas.map(a =>
     `<a class="sub ${a.id === activeArea ? 'active' : ''}" href="#/${tab}/${a.id}">${esc(a.title)}</a>`).join('') : '';
 }
+// Unterleiste kann auf schmalen Bildschirmen umbrechen: echte Höhe als --sub übernehmen
+let subObs = null;
+function watchSubbar(){
+  if(subObs || !window.ResizeObserver) return;
+  const sb = $('#subbar');
+  subObs = new ResizeObserver(() => {
+    const h = sb.offsetHeight;
+    if(h) document.documentElement.style.setProperty('--sub', h + 'px');
+  });
+  subObs.observe(sb);
+}
 export function setNav(n){
+  watchSubbar();
   nav = n;
   document.body.classList.toggle('home', !n.tab && !n.page);
   document.body.classList.toggle('no-sub', !n.tab);
@@ -52,7 +66,11 @@ export function renderSidebar(items){
   if(first){ first.style.position = 'relative'; }
   side.querySelector('.side-collapse').style.top = (first.offsetTop + 4) + 'px';
   const act = side.querySelector('.side-item.active');
-  if(act){
+  const actSub = side.querySelector('.side-sub.active');
+  if(actSub && side.scrollWidth > side.clientWidth + 2){
+    // Handy: Abschnitte als wischbare Zeile – aktiven Abschnitt mittig zeigen
+    side.scrollLeft = actSub.offsetLeft - (side.clientWidth - actSub.offsetWidth) / 2;
+  } else if(act){
     const r = act.getBoundingClientRect(), s = side.getBoundingClientRect();
     if(r.top < s.top || r.bottom > s.bottom) act.scrollIntoView({ block: 'nearest' });
   }
