@@ -10,6 +10,13 @@
 .ab-editor.eig-zu{grid-template-columns:232px 1fr 28px}
 .ab-editor.bib-zu.eig-zu{grid-template-columns:28px 1fr 28px}
 body.kopf-weg .ab-editor{height:100vh}
+/* Kopfzeile im Arbeitsblatt automatisch ausblenden (nur mit Maus) */
+@media (hover:hover){
+  body.ab-modus .kopf-zeile{height:0;overflow:hidden;transition:height .2s}
+  body.ab-modus.kopf-zeigen .kopf-zeile{height:var(--kopf);overflow:visible}
+  body.ab-modus .ab-editor{height:calc(100vh - var(--unter))}
+  body.ab-modus.kopf-zeigen .ab-editor{height:calc(100vh - var(--kopf) - var(--unter))}
+}
 
 /* Unterleiste */
 .ab-plus{display:grid;place-items:center;width:30px;color:var(--grau)}
