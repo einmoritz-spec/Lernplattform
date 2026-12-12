@@ -1519,7 +1519,7 @@
        "type": "exercise",
        "format": "speed",
        "file": "wortschatz/wortarbeit/kollokationen.json",
-       "n": 2
+       "n": 1
       }
      ]
     },
@@ -1679,7 +1679,7 @@
        "type": "exercise",
        "format": "speed",
        "file": "wortschatz/verben/blitzrunde.json",
-       "n": 3
+       "n": 1
       }
      ]
     }
@@ -3968,7 +3968,7 @@
        "type": "exercise",
        "format": "speed",
        "file": "training/blitz/zeitformen.json",
-       "n": 3
+       "n": 1
       }
      ]
     },
@@ -4044,7 +4044,7 @@
        "type": "exercise",
        "format": "speed",
        "file": "training/lerntechniken/skimming.json",
-       "n": 3
+       "n": 1
       },
       {
        "id": "scanning",
@@ -4053,7 +4053,7 @@
        "type": "exercise",
        "format": "speed",
        "file": "training/lerntechniken/scanning.json",
-       "n": 3
+       "n": 1
       },
       {
        "id": "umschreiben-ueben",

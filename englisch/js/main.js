@@ -82,7 +82,7 @@ async function route(){
     else if(entry.type === 'mistakes') mistakesView(entry, main);
     else if(entry.type === 'daily') await dailyView(entry, main);
     else if(entry.type === 'writing') await writingView(entry, main);
-    const trainer = /^generator$|trainer$|^impuls$/.test(entry.format || '');
+    const trainer = /^generator$|trainer$|^impuls$|^speed$/.test(entry.format || '');
     if(!trainer && !['daily', 'mistakes', 'fflist', 'verblist'].includes(entry.type)) markEntry(entry);
     backToArea(entry);
   } catch(err){
