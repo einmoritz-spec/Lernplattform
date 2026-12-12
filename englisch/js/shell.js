@@ -16,8 +16,17 @@ export function renderTabs(activeTab){
 }
 export function renderSubbar(tab, activeArea){
   const t = manifest.tabs.find(x => x.id === tab);
-  $('#subbar').innerHTML = t ? t.areas.map(a =>
-    `<a class="sub ${a.id === activeArea ? 'active' : ''}" href="#/${tab}/${a.id}">${esc(a.title)}</a>`).join('') : '';
+  const sb = $('#subbar');
+  sb.classList.remove('open');
+  sb.innerHTML = t ? t.areas.map(a =>
+    `<a class="sub ${a.id === activeArea ? 'active' : ''}" href="#/${tab}/${a.id}">${esc(a.title)}</a>`).join('')
+    // Handy: nur der aktive Unterbereich in einer Zeile, Pfeil klappt die Liste auf
+    + (t.areas.length > 1 ? `<button type="button" class="sub-pick" aria-label="Unterbereiche zeigen" aria-expanded="false"><svg aria-hidden="true"><use href="#i-cdown"/></svg></button>` : '') : '';
+  const pick = sb.querySelector('.sub-pick');
+  if(pick) pick.addEventListener('click', () => {
+    const open = sb.classList.toggle('open');
+    pick.setAttribute('aria-expanded', open);
+  });
 }
 // Unterleiste kann auf schmalen Bildschirmen umbrechen: echte Höhe als --sub übernehmen
 let subObs = null;

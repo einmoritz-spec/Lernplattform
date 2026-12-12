@@ -8,7 +8,7 @@ export function makeCard({ id, title, check, solve, reset, anchor, rule }){
     <div class="ex-foot">
       <button class="btn" data-a="check">${icon('check')} Prüfen</button>
       ${solve ? '<button class="btn ghost" data-a="solve">Lösung</button>' : ''}
-      ${reset ? `<button class="btn ghost" data-a="reset">${icon('reset')} Neu</button>` : ''}
+      ${reset ? `<button class="btn ghost icon-only" data-a="reset" data-tip="Neue Aufgaben" aria-label="Neue Aufgaben">${icon('reset')}</button>` : ''}
       <span class="result"></span>
     </div>` : '';
   const card = el(`<section class="card ex" ${anchor ? `id="${anchor}"` : ''}>
