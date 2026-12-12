@@ -1,0 +1,17 @@
+/* Fach-Auswahl (Logo + Pfeil, Liste der Fächer) */
+.fw-wahl { display: flex; align-items: center; gap: 0; flex: none; }
+.fw-marke { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 18px; letter-spacing: -.02em; color: inherit; text-decoration: none; }
+.fw-marke svg { width: 32px; height: 32px; flex: none; display: block; }
+/* Logos gegen allgemeine svg-Regeln der Fächer schützen */
+.fw-marke svg, .fw-menue svg { fill: #000; stroke: none; stroke-width: 1; }
+.fw-knopf { display: grid; place-items: center; width: 24px; height: 30px; margin-left: 2px; padding: 0; border: 0; border-radius: 7px; background: none; color: #94a3b8; cursor: pointer; }
+.fw-knopf svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .15s; }
+.fw-knopf:hover, .fw-knopf.offen { background: rgba(15, 23, 42, .06); color: #0f172a; }
+.fw-knopf.offen svg { transform: rotate(180deg); }
+.fw-menue { position: fixed; z-index: 1000; min-width: 210px; padding: 6px; background: #fff; border: 1px solid #e5e9ef; border-radius: 14px; box-shadow: 0 14px 44px rgba(15, 23, 42, .16), 0 2px 6px rgba(15, 23, 42, .06); font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+.fw-menue[hidden] { display: none; }
+.fw-menue a { display: flex; align-items: center; gap: 11px; height: 44px; padding: 0 10px; border-radius: 10px; color: #334155; font-weight: 700; font-size: 15px; letter-spacing: -.01em; text-decoration: none; }
+.fw-menue a:hover { background: #f1f4f8; color: #0f172a; }
+.fw-menue a.aktiv { background: #f1f4f8; color: #0f172a; }
+.fw-menue svg { width: 28px; height: 28px; flex: none; }
+@media (max-width: 640px) { .fw-marke span { display: none; } }

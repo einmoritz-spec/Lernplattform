@@ -1,0 +1,10 @@
+import './core.js'; import './quadratisch.js'; import './kurve.js'; import './link.js'; import './parameter.js'; import './wachstum.js'; import './ableiten.js'; import './nullstellen.js'; import './kurvendiskussion.js'; import './tangente.js'; import './steckbrief.js'; import './stammfunktionen.js'; import './flaechen.js'; import './extremwert.js'; import './lgs.js'; import './vektoren.js'; import './erwartungswert.js'; import './raum.js'; import './lagebeziehungen.js'; import './abstaende.js'; import './vierfeldertafel.js'; import './binomial.js'; import './trigonometrie.js'; import './gleichungen.js'; import './potenzen.js'; import './terme.js'; import './linear.js'; import './pythagoras.js'; import './kl79.js'; import './oberstufe2.js'; import './klasse56.js'; import './samen.js'; import './funktionsklassen.js'; import './textaufgaben.js'; import './stochastik.js'; import './rechner.js'; import './rechner2.js'; import './rechner3.js';
+import './rechner4.js';
+import './rechenwerk.js';
+import './loeser.js';
+import './loeser2.js';
+import './loeser3.js';
+import './loeser4.js';
+import './loeser5.js';
+import './arbeit.js';
+import './neue-trainer.js';

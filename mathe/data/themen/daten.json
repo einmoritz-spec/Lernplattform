@@ -1,0 +1,213 @@
+{
+  "id": "daten",
+  "titel": "Daten und Zufall",
+  "themen": [
+    {
+      "id": "daten-darstellen",
+      "jahrgang": "5-6",
+      "titel": "Daten darstellen",
+      "inhalte": "Strichliste, Häufigkeitstabelle, Diagramme, Mittelwert, Median",
+      "module": [
+        {
+          "titel": "Daten darstellen",
+          "art": "trainer",
+          "id": "diagramme"
+        },
+        {
+          "titel": "Kenngrößen",
+          "art": "trainer",
+          "id": "kenngroessen"
+        },
+        {
+          "titel": "Kreisdiagramm",
+          "art": "trainer",
+          "id": "kreisdiagramm"
+        },
+        {
+          "titel": "Zufallsexperimente",
+          "art": "trainer",
+          "id": "zufall56"
+        },
+        {
+          "titel": "Statistik",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "wahrscheinlichkeit",
+      "jahrgang": "7-8",
+      "titel": "Wahrscheinlichkeit",
+      "inhalte": "relative Häufigkeit, Laplace-Versuche, Gegenereignis, Simulation",
+      "module": [
+        {
+          "titel": "Häufigkeiten und Wahrscheinlichkeit",
+          "art": "trainer",
+          "id": "haeufigkeiten"
+        },
+        {
+          "titel": "Laplace",
+          "art": "trainer",
+          "id": "laplace"
+        },
+        {
+          "titel": "Ereignisse verknüpfen",
+          "art": "trainer",
+          "id": "ereignisse"
+        },
+        {
+          "titel": "Monte-Carlo-Simulation",
+          "art": "trainer",
+          "id": "montecarlo"
+        },
+        {
+          "titel": "Wahrscheinlichkeit",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "mehrstufige-zufallsversuche",
+      "jahrgang": "7-8",
+      "titel": "Mehrstufige Zufallsversuche",
+      "inhalte": "Baumdiagramm, Pfadregeln, Urne mit und ohne Zurücklegen",
+      "module": [
+        {
+          "titel": "Abzählen und Urnenmodell",
+          "art": "trainer",
+          "id": "kombinatorik"
+        },
+        {
+          "titel": "Baumdiagramm",
+          "art": "trainer",
+          "id": "baumdiagramm"
+        },
+        {
+          "titel": "Baumdiagramm-Rechner",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "haeufigkeitsverteilungen",
+      "jahrgang": "9",
+      "titel": "Häufigkeitsverteilungen",
+      "inhalte": "Histogramm, Boxplot, Lage- und Streumaße, Standardabweichung",
+      "module": [
+        {
+          "titel": "Streuung und Standardabweichung",
+          "art": "trainer",
+          "id": "streuung"
+        },
+        {
+          "titel": "Boxplot",
+          "art": "trainer",
+          "id": "boxplot"
+        },
+        {
+          "titel": "Statistik",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "zufallsgroessen",
+      "jahrgang": "10",
+      "titel": "Zufallsgrößen",
+      "inhalte": "Wahrscheinlichkeitsverteilung, Erwartungswert, Varianz, Standardabweichung",
+      "module": [
+        {
+          "titel": "Erwartungswert",
+          "art": "trainer",
+          "id": "erwartungswert"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-stochastik"
+        },
+        {
+          "titel": "Statistik",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "bedingte-wahrscheinlichkeit",
+      "jahrgang": "11-12",
+      "titel": "Bedingte Wahrscheinlichkeit",
+      "inhalte": "Vierfeldertafel, Unabhängigkeit",
+      "module": [
+        {
+          "titel": "Vierfeldertafel und Baumdiagramm",
+          "art": "trainer",
+          "id": "vierfeldertafel"
+        },
+        {
+          "titel": "Übergangsmatrizen",
+          "art": "trainer",
+          "id": "markow"
+        },
+        {
+          "titel": "Baumdiagramm mit Bedingung",
+          "art": "trainer",
+          "id": "baumbedingt"
+        },
+        {
+          "titel": "Vierfeldertafel ausfüllen",
+          "art": "trainer",
+          "id": "vierfeldziehen"
+        },
+        {
+          "titel": "Baumdiagramm-Rechner",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "binomialverteilung",
+      "jahrgang": "11-12",
+      "titel": "Binomialverteilung",
+      "inhalte": "Bernoulli-Ketten, Kenngrößen, Vertrauensintervalle",
+      "module": [
+        {
+          "titel": "Binomialverteilung",
+          "art": "trainer",
+          "id": "binomial"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-binomial"
+        },
+        {
+          "titel": "Binomial-Rechner",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "normalverteilung-und-intervalle",
+      "jahrgang": "11-12",
+      "titel": "Normalverteilung und Intervalle",
+      "inhalte": "stetige Zufallsgrößen, Konfidenz- und Prognoseintervalle",
+      "module": [
+        {
+          "titel": "Beurteilende Statistik",
+          "art": "trainer",
+          "id": "beurteilende-statistik"
+        },
+        {
+          "titel": "Normalverteilung",
+          "art": "trainer",
+          "id": "normalverteilung"
+        },
+        {
+          "titel": "Hypothesentest",
+          "art": "trainer",
+          "id": "hypothesentest"
+        }
+      ]
+    }
+  ]
+}

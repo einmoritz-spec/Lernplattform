@@ -1,0 +1,279 @@
+#!/usr/bin/env python3
+"""Baut aus inhalte/*.md und lehrplaene/*.md die JSON-Daten für das Grundschulportal.
+
+Aufruf:  python3 tools/build.py
+"""
+import html, json, re, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten"]
+ABSCHNITTE = {
+    "sachinfo": "Sachinfo",
+    "fehler": "Typische Fehler",
+    "kinder": "Für Kinder",
+    "bilder": "Bilder",
+    "werkzeug": "Werkzeug",
+    "aufgaben": "Aufgaben",
+    "versuche": "Versuche",
+    "ideen": "Unterrichtsideen",
+    "spiele": "Spiele und Methoden",
+    "differenzierung": "Differenzierung",
+    "wortschatz": "Wortschatz",
+    "medien": "Bücher und Medien",
+}
+TITEL_ZU_KEY = {v.lower(): k for k, v in ABSCHNITTE.items()}
+TITEL_ZU_KEY.update({"typische fehlvorstellungen": "fehler", "experimente": "versuche"})
+
+FEHLER = []
+REIHE = {
+    "schulgarten": "gartenarten schulgarten-gestalten gartengeraete blumen-zierpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren ernte-verwertung saatgut-vermehrung nuetzlinge gartenjahr-klima",
+    "mathe": "zahlen-bis-20 zahlzerlegung einspluseins zahlenraum-100 rechnen-bis-100 einmaleins division rechengesetze zahlenraum-1000 halbschriftlich schriftliche-addition schriftliche-subtraktion roemische-zahlen zahlenraum-million schriftliche-multiplikation schriftliche-division teilbarkeit sachaufgaben orientierung-raum ebene-figuren koerper symmetrie wuerfelgebaeude koerpernetze geodreieck-zirkel umfang-flaeche vergroessern-parkette geld zeit-uhr laengen gewichte hohlmasse brueche-komma muster-folgen zahlenmauern zuordnungen programmieren daten-diagramme kombinatorik zufall",
+    "deutsch": "gespraechsregeln erzaehlen zuhoeren szenisches-spiel vortragen anlaute handschrift schreibprozess erzaehlung-schreiben beschreiben brief kreatives-schreiben digital-schreiben rechtschreibstrategien grossschreibung doppelkonsonant-dehnung woerterbuch satzzeichen s-laute lesen-lernen vorlesen lesestrategien maerchen gedichte kinderbuch comics sachtexte fabeln-sagen medien nomen satzarten verben adjektive wortfamilien pronomen satzglieder sprachvielfalt",
+    "sachunterricht": "pflanzen-wachstum fruehblueher baeume tiere-winter voegel haus-nutztiere wiese insekten-bienen wald gewaesser nahrungskette nutzpflanzen koerper-sinne zaehne ernaehrung mein-koerper erste-hilfe skelett-bewegung pubertaet wetter wasser luft schwimmen-sinken magnetismus stoffe schall muell sonnensystem feuer strom energie hebel schulweg plaene-karten fahrrad kompass bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung vielfalt demokratie medien-nutzung internet",
+}
+
+
+def inline(t):
+    t = html.escape(t, quote=False)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?!\w)", r"<em>\1</em>", t)
+    t = re.sub(r"`(.+?)`", r"<code>\1</code>", t)
+    t = re.sub(r"\[(.+?)\]\((https?://[^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', t)
+    return t
+
+
+def md(text):
+    """Kleines Markdown: Absätze, Listen, Zwischenüberschriften, Merkkästen, Bilder."""
+    out, liste, para = [], None, []
+
+    def flush_para():
+        if para:
+            out.append("<p>" + inline(" ".join(para)) + "</p>")
+            para.clear()
+
+    def flush_liste():
+        nonlocal liste
+        if liste:
+            tag, items = liste
+            out.append(f"<{tag}>" + "".join(f"<li>{inline(i)}</li>" for i in items) + f"</{tag}>")
+            liste = None
+
+    bilder = []
+    tabelle = []
+
+    def flush_tabelle():
+        if not tabelle:
+            return
+        zeilen = [[inline(z.strip()) for z in r.strip().strip("|").split("|")] for r in tabelle if not re.match(r"^\|[\s:|-]+\|$", r.strip())]
+        kopf = zeilen[0]
+        out.append('<table class="tab"><thead><tr>' + "".join(f"<th>{z}</th>" for z in kopf) + "</tr></thead><tbody>" +
+                   "".join("<tr>" + "".join(f"<td>{z}</td>" for z in r) + "</tr>" for r in zeilen[1:]) + "</tbody></table>")
+        tabelle.clear()
+
+    for raw in text.split("\n"):
+        line = raw.rstrip()
+        s = line.strip()
+        if s.startswith("|"):
+            flush_para(); flush_liste(); tabelle.append(s); continue
+        flush_tabelle()
+        m_img = re.match(r"^!\[(.*?)\]\((.+?)\)$", s)
+        if not s:
+            flush_para(); flush_liste(); continue
+        if m_img:
+            flush_para(); flush_liste()
+            bilder.append({"titel": m_img.group(1), "src": "bilder/" + m_img.group(2)})
+            out.append(f'<figure class="bild"><img src="bilder/{html.escape(m_img.group(2))}" alt="{html.escape(m_img.group(1))}" loading="lazy"><figcaption>{inline(m_img.group(1))}</figcaption></figure>')
+            continue
+        if s.startswith("### "):
+            flush_para(); flush_liste()
+            out.append("<h4>" + inline(s[4:]) + "</h4>"); continue
+        if s.startswith("> "):
+            flush_para(); flush_liste()
+            out.append('<div class="merke">' + inline(s[2:]) + "</div>"); continue
+        m_ol = re.match(r"^\d+\.\s+(.*)", s)
+        if s.startswith("- ") or m_ol:
+            flush_para()
+            tag = "ol" if m_ol else "ul"
+            item = m_ol.group(1) if m_ol else s[2:]
+            if liste and liste[0] == tag:
+                liste[1].append(item)
+            else:
+                flush_liste(); liste = (tag, [item])
+            continue
+        if liste and raw.startswith("  "):
+            liste[1][-1] += " " + s; continue
+        flush_liste(); para.append(s)
+    flush_para(); flush_liste(); flush_tabelle()
+    return "".join(out), bilder
+
+
+def plain(text):
+    t = re.sub(r"!\[.*?\]\(.*?\)", "", text)
+    t = re.sub(r"[*#>`★=]", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def frontmatter(src, pfad):
+    m = re.match(r"^---\n(.*?)\n---\n(.*)$", src, re.S)
+    if not m:
+        FEHLER.append(f"{pfad}: Kopf fehlt"); return {}, src
+    kopf = {}
+    for z in m.group(1).split("\n"):
+        if ":" in z:
+            k, v = z.split(":", 1); kopf[k.strip()] = v.strip()
+    return kopf, m.group(2)
+
+
+def liste(v):
+    return [x.strip() for x in v.split(",") if x.strip()] if v else []
+
+
+def baue_thema(pfad, fach):
+    src = pfad.read_text(encoding="utf-8")
+    kopf, rumpf = frontmatter(src, pfad)
+    tid = pfad.stem
+    teile = re.split(r"^## (.+)$", rumpf, flags=re.M)
+    abschnitte, aufgaben, wortschatz, bilder, volltext = [], [], [], [], []
+    werkzeuge = liste(kopf.get("werkzeug", ""))
+    for i in range(1, len(teile), 2):
+        titel_roh = teile[i].strip()
+        inhalt = teile[i + 1].strip()
+        land = None
+        m = re.match(r"^(.*?)\s*\[(he|th|lsa)\]$", titel_roh)
+        if m:
+            titel_roh, land = m.group(1), m.group(2)
+        key = TITEL_ZU_KEY.get(titel_roh.lower())
+        if not key:
+            FEHLER.append(f"{pfad.name}: unbekannter Abschnitt „{titel_roh}“"); continue
+        volltext.append(plain(inhalt))
+        if key == "aufgaben":
+            for z in inhalt.split("\n"):
+                z = z.strip()
+                mm = re.match(r"^-\s*(★{1,3})\s*(.+)$", z)
+                if not mm:
+                    if z: FEHLER.append(f"{pfad.name}: Aufgabenzeile ohne ★: {z[:40]}")
+                    continue
+                frage, _, loes = mm.group(2).partition("=>")
+                aufgaben.append({"niveau": len(mm.group(1)), "frage": inline(frage.strip()),
+                                 "loesung": inline(loes.strip()), "land": land})
+            continue
+        if key == "wortschatz":
+            for z in inhalt.split("\n"):
+                mm = re.match(r"^-\s*(.+?):\s*(.+)$", z.strip())
+                if mm:
+                    wortschatz.append({"wort": mm.group(1), "erkl": inline(mm.group(2))})
+            continue
+        if key == "werkzeug":
+            werkzeuge += [w for w in liste(inhalt.replace("\n", ",")) if w not in werkzeuge]
+            continue
+        h, b = md(inhalt)
+        bilder += b
+        abschnitte.append({"key": key, "titel": ABSCHNITTE[key], "land": land, "html": h})
+    if not kopf.get("titel"):
+        FEHLER.append(f"{pfad.name}: titel fehlt")
+    if not aufgaben:
+        FEHLER.append(f"{pfad.name}: keine Aufgaben")
+    thema = {
+        "id": tid, "fach": fach, "titel": kopf.get("titel", tid),
+        "bereich": kopf.get("bereich", ""), "klassen": [int(k) for k in liste(kopf.get("klassen", ""))],
+        "kurz": kopf.get("kurz", ""), "lehrplan": liste(kopf.get("lehrplan", "")),
+        "bild": ("bilder/" + kopf["bild"]) if kopf.get("bild") else (bilder[0]["src"] if bilder else ""),
+        "laender": liste(kopf.get("laender", "")),
+        "werkzeuge": werkzeuge, "abschnitte": abschnitte, "aufgaben": aufgaben,
+        "wortschatz": wortschatz, "bilder": bilder,
+    }
+    text = " ".join([thema["titel"], thema["kurz"], kopf.get("schlagworte", "")] + volltext
+                    + [w["wort"] for w in wortschatz])
+    meta = {k: thema[k] for k in ("id", "fach", "titel", "bereich", "klassen", "kurz", "lehrplan", "bild", "laender")}
+    meta["n"] = len(aufgaben)
+    meta["text"] = text
+    meta["bilder"] = bilder
+    return thema, meta
+
+
+def baue_lehrplan(pfad):
+    lp = {"gruppen": []}
+    gruppe = bereich = knoten = block = None
+    for z in pfad.read_text(encoding="utf-8").split("\n"):
+        s = z.strip()
+        if not s:
+            continue
+        ebene = (len(z) - len(z.lstrip(" "))) // 2
+        if s.startswith("# "):
+            lp["titel"] = s[2:]
+        elif s.startswith("#### "):
+            teile = [t.strip() for t in s[5:].split("|")]
+            knoten = {"id": teile[0], "titel": teile[1], "seite": teile[2] if len(teile) > 2 else "", "bloecke": []}
+            block = None
+            bereich["knoten"].append(knoten)
+        elif s.startswith("### "):
+            bereich = {"titel": s[4:], "text": [], "knoten": []}; knoten = None; gruppe["bereiche"].append(bereich)
+        elif s.startswith("## "):
+            gruppe = {"stufe": s[3:], "bereiche": []}; knoten = bereich = None; lp["gruppen"].append(gruppe)
+        elif gruppe is None and re.match(r"^\w+:", s):
+            k, v = s.split(":", 1); lp[k.strip()] = v.strip()
+        elif knoten is not None:
+            if s.startswith("[") and s.endswith("]"):
+                block = {"t": s[1:-1].strip(), "p": [], "l": []}; knoten["bloecke"].append(block)
+            elif s.startswith("Grundwissen:"):
+                knoten["bloecke"].append({"t": "Grundwissen", "p": [], "l": [x.strip() for x in s.split(":", 1)[1].split(";")]})
+                block = None
+            else:
+                if block is None:
+                    block = {"t": "", "p": [], "l": []}; knoten["bloecke"].append(block)
+                if s.startswith("- "):
+                    eintrag = re.sub(r"(\bd\. ?h|\bz\. ?B|\bu\. ?a|\bbzw|\busw|\betc)$", r"\1.", s[2:])
+                    block["l"].append("\t" * min(ebene, 3) + eintrag)
+                else:
+                    if block["l"]:
+                        block = {"t": "", "p": [], "l": []}; knoten["bloecke"].append(block)
+                    block["p"].append(s)
+        elif bereich is not None:
+            bereich["text"].append(s)
+    return lp
+
+
+def main():
+    daten = ROOT / "daten"
+    (daten / "themen").mkdir(parents=True, exist_ok=True)
+    index = []
+    for fach in FAECHER:
+        ziel = daten / "themen" / fach
+        ziel.mkdir(parents=True, exist_ok=True)
+        for alt in ziel.glob("*.json"):
+            alt.unlink()
+        for p in sorted((ROOT / "inhalte" / fach).glob("*.md")):
+            thema, meta = baue_thema(p, fach)
+            (ziel / f"{p.stem}.json").write_text(json.dumps(thema, ensure_ascii=False), encoding="utf-8")
+            index.append(meta)
+    lehrplaene = {}
+    alle_ids = set()
+    for p in sorted((ROOT / "lehrplaene").glob("*.md")):
+        lp = baue_lehrplan(p)
+        schluessel = lp["fach"] + ("~" + lp["variante"] if lp.get("variante") else "")
+        lehrplaene.setdefault(lp["land"], {})[schluessel] = lp
+        for g in lp["gruppen"]:
+            for b in g["bereiche"]:
+                for k in b["knoten"]:
+                    alle_ids.add(k["id"])
+    for t in index:
+        for lid in t["lehrplan"]:
+            if lid not in alle_ids:
+                FEHLER.append(f"{t['id']}: Lehrplan-Verweis „{lid}“ unbekannt")
+    pos = {f: {t: i for i, t in enumerate(REIHE[f].split())} for f in REIHE}
+    for t in index:
+        if t["id"] not in pos[t["fach"]]:
+            FEHLER.append(f"{t['id']}: fehlt in REIHE")
+    index.sort(key=lambda t: (FAECHER.index(t["fach"]), pos[t["fach"]].get(t["id"], 999)))
+    (daten / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
+    (daten / "lehrplaene.json").write_text(json.dumps(lehrplaene, ensure_ascii=False), encoding="utf-8")
+    zahl = {f: sum(1 for t in index if t["fach"] == f) for f in FAECHER}
+    print("Themen:", zahl, "Aufgaben:", sum(t["n"] for t in index))
+    for f in FEHLER:
+        print("  !", f)
+    return 1 if FEHLER else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

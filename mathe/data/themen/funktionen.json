@@ -1,0 +1,321 @@
+{
+  "id": "funktionen",
+  "titel": "Zuordnungen und Funktionen",
+  "themen": [
+    {
+      "id": "proportionalitaet",
+      "jahrgang": "5-6",
+      "titel": "Proportionalität",
+      "inhalte": "direkte und indirekte Proportionalität, Dreisatz",
+      "module": [
+        {
+          "titel": "Dreisatz",
+          "art": "trainer",
+          "id": "dreisatz"
+        },
+        {
+          "titel": "Zuordnungen",
+          "art": "trainer",
+          "id": "zuordnungen"
+        },
+        {
+          "titel": "Grafik",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "lineare-funktionen",
+      "jahrgang": "7-8",
+      "titel": "Lineare Funktionen",
+      "inhalte": "Steigung, y-Achsenabschnitt, Nullstellen, Schnittpunkte",
+      "module": [
+        {
+          "titel": "Steigung ablesen",
+          "art": "trainer",
+          "id": "steigung"
+        },
+        {
+          "titel": "Geradengleichung",
+          "art": "trainer",
+          "id": "geradengleichung"
+        },
+        {
+          "titel": "Schnittpunkt zweier Geraden",
+          "art": "trainer",
+          "id": "schnittpunkt"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-lineare-funktionen"
+        },
+        {
+          "titel": "Punkt und Gerade",
+          "art": "trainer",
+          "id": "geradenlage"
+        },
+        {
+          "titel": "Grafik",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "quadratische-gleichungen-und-funktionen",
+      "jahrgang": "9",
+      "titel": "Quadratische Gleichungen und Funktionen",
+      "inhalte": "Lösungsformel, Diskriminante, Scheitelpunkt, Parametereinfluss, Gleichungen höheren Grades",
+      "module": [
+        {
+          "titel": "Quadratische Gleichungen",
+          "art": "trainer",
+          "id": "quadratische-gleichungen"
+        },
+        {
+          "titel": "Quadratische Ergänzung und Scheitelform",
+          "art": "trainer",
+          "id": "scheitelform"
+        },
+        {
+          "titel": "Parabeln",
+          "art": "trainer",
+          "id": "parabeln"
+        },
+        {
+          "titel": "Parabel und Gerade",
+          "art": "trainer",
+          "id": "parabelgerade"
+        },
+        {
+          "titel": "Satz von Vieta",
+          "art": "trainer",
+          "id": "vieta"
+        },
+        {
+          "titel": "Parabelformen, drei Punkte, Extremwerte",
+          "art": "trainer",
+          "id": "parabelformen"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-quadratisch"
+        },
+        {
+          "titel": "Bruchgleichungen (quadratisch)",
+          "art": "trainer",
+          "id": "bruchgl2"
+        },
+        {
+          "titel": "Löser",
+          "art": "werkzeug"
+        },
+        {
+          "titel": "Grafik",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "funktionsklassen",
+      "jahrgang": "10",
+      "titel": "Funktionsklassen",
+      "inhalte": "Potenz-, Exponential-, Sinus-, Wurzel-, Logarithmusfunktionen, Parameter, Umkehrfunktion, Wachstum",
+      "module": [
+        {
+          "titel": "Potenzfunktionen",
+          "art": "trainer",
+          "id": "potenzfunktionen"
+        },
+        {
+          "titel": "Exponentialfunktionen",
+          "art": "trainer",
+          "id": "exponentialfunktionen"
+        },
+        {
+          "titel": "Sinusfunktionen",
+          "art": "trainer",
+          "id": "sinusfunktionen"
+        },
+        {
+          "titel": "Wurzel- und Logarithmusfunktionen",
+          "art": "trainer",
+          "id": "wurzel-log-funktionen"
+        },
+        {
+          "titel": "Umkehrfunktion",
+          "art": "trainer",
+          "id": "umkehrfunktion"
+        },
+        {
+          "titel": "Parameter erkennen",
+          "art": "trainer",
+          "id": "parameter-erkennen"
+        },
+        {
+          "titel": "Wachstum",
+          "art": "trainer",
+          "id": "wachstum"
+        },
+        {
+          "titel": "Beschränktes Wachstum",
+          "art": "trainer",
+          "id": "beschraenkt"
+        },
+        {
+          "titel": "Ganzrationale Funktionen",
+          "art": "trainer",
+          "id": "ganzrational"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-funktionsklassen"
+        },
+        {
+          "titel": "Eigenschaften von Funktionen",
+          "art": "trainer",
+          "id": "funktionsbegriff"
+        },
+        {
+          "titel": "Gebrochenrationale Funktionen",
+          "art": "trainer",
+          "id": "gebrochenrational"
+        },
+        {
+          "titel": "Graphen zuordnen",
+          "art": "trainer",
+          "id": "graphzuordnen"
+        },
+        {
+          "titel": "Grafik",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "grenzwerte-und-aenderungsraten",
+      "jahrgang": "11-12",
+      "titel": "Grenzwerte und Änderungsraten",
+      "inhalte": "Verhalten im Unendlichen, Stetigkeit, mittlere und lokale Änderungsrate",
+      "module": [
+        {
+          "titel": "Verhalten im Unendlichen",
+          "art": "trainer",
+          "id": "grenzwerte"
+        },
+        {
+          "titel": "Stetigkeit",
+          "art": "trainer",
+          "id": "stetigkeit"
+        },
+        {
+          "titel": "Änderungsraten",
+          "art": "trainer",
+          "id": "aenderungsraten"
+        },
+        {
+          "titel": "Differentialquotient (h-Methode)",
+          "art": "trainer",
+          "id": "differentialquotient"
+        }
+      ]
+    },
+    {
+      "id": "differentialrechnung",
+      "jahrgang": "11-12",
+      "titel": "Differentialrechnung",
+      "inhalte": "Ableitungsregeln, Monotonie, Krümmung, Extrema, Wendepunkte, Tangenten",
+      "module": [
+        {
+          "titel": "Ableiten – Regel für Regel",
+          "art": "trainer",
+          "id": "ableiten"
+        },
+        {
+          "titel": "Nullstellen bestimmen",
+          "art": "trainer",
+          "id": "nullstellen"
+        },
+        {
+          "titel": "Newton-Verfahren",
+          "art": "trainer",
+          "id": "newton"
+        },
+        {
+          "titel": "Kurvendiskussion",
+          "art": "trainer",
+          "id": "kurvendiskussion"
+        },
+        {
+          "titel": "Differentialgleichungen",
+          "art": "trainer",
+          "id": "dgl"
+        },
+        {
+          "titel": "Grafisches Ableiten",
+          "art": "werkzeug",
+          "id": "grafisch-ableiten"
+        },
+        {
+          "titel": "Tangente und Normale",
+          "art": "trainer",
+          "id": "tangente"
+        },
+        {
+          "titel": "Extremwertaufgaben",
+          "art": "trainer",
+          "id": "extremwert"
+        },
+        {
+          "titel": "Steckbriefaufgaben",
+          "art": "trainer",
+          "id": "steckbrief"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-differential"
+        }
+      ]
+    },
+    {
+      "id": "integralrechnung",
+      "jahrgang": "11-12",
+      "titel": "Integralrechnung",
+      "inhalte": "Stammfunktionen, Hauptsatz, Flächeninhalte",
+      "module": [
+        {
+          "titel": "Stammfunktionen",
+          "art": "trainer",
+          "id": "stammfunktionen"
+        },
+        {
+          "titel": "Flächen",
+          "art": "trainer",
+          "id": "flaechen"
+        },
+        {
+          "titel": "Grafisches Aufleiten",
+          "art": "trainer",
+          "id": "aufleiten"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-integral"
+        },
+        {
+          "titel": "Rotationsvolumen",
+          "art": "trainer",
+          "id": "rotationsvolumen"
+        },
+        {
+          "titel": "Integralrechner",
+          "art": "werkzeug"
+        }
+      ]
+    }
+  ]
+}
