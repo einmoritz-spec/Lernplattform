@@ -45,8 +45,7 @@ function speichere(d) {
   clearTimeout(warte.get(d.id));
   warte.set(d.id, setTimeout(() => { warte.delete(d.id); speichereSofort(d); }, 300));
 }
-const htmlZuText = h => String(h || "").replace(/<br\s*\/?>/gi, "\n").replace(/<\/?(b|strong)>/gi, "**").replace(/<\/?(em|i)>/gi, "*").replace(/<\/?u>/gi, "__")
-  .replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+const htmlZuText = h => AB.ausHtml(h);
 const aktuell = () => docs.find(d => d.id === aktuellId) || docs[0];
 
 return {

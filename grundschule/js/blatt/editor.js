@@ -341,20 +341,43 @@ function zeigeEig() {
 }
 
 const SEG_MAX = 5;
+const LIN_KURZ = { "1": "1", "2": "2", "3": "3", "4": "4", "5": "8 mm", k7: "Karo 7", k5: "Karo 5", "0": "leer" };
+/* Kleine maßstäbliche Vorschau einer Lineatur (Ausschnitt 24 × 18 mm, ein System mittig) */
+function linBild(v) {
+  const l = LINEATUR[v] || LINEATUR["2"], W = 24, H = 18;
+  const ln = (y, f, w) => y > -1 && y < H + 1 ? `<line x1="0" x2="${W}" y1="${r(y)}" y2="${r(y)}" stroke="${f}" stroke-width="${w}" vector-effect="non-scaling-stroke"/>` : "";
+  const r = n => Math.round(n * 100) / 100;
+  let g = "";
+  if (l.karo) { for (let x = l.karo / 2; x < W; x += l.karo) g += `<line x1="${x}" x2="${x}" y1="0" y2="${H}" stroke="#b9c4cf" stroke-width="1" vector-effect="non-scaling-stroke"/>`; for (let y = l.karo / 2; y < H; y += l.karo) g += ln(y, "#b9c4cf", 1); }
+  else if (l.einfach) { for (let y = H / 2 - l.raster / 2 - l.raster * 2; y < H; y += l.raster) g += ln(y, "#55606c", 1.2); }
+  else if (l.sys) {
+    const [ob, mi, un] = l.sys, luft = (l.raster - ob - mi - un) / 2, mitte = luft + ob + mi / 2;
+    for (let y0 = H / 2 - mitte - l.raster * 2; y0 < H; y0 += l.raster) {
+      const yo = y0 + luft, ym = yo + ob, yg = ym + mi, yu = yg + un;
+      g += `<rect x="0" y="${r(ym)}" width="${W}" height="${mi}" fill="#fdf1c7"/>` + ln(yo, "#b4bec8", 1) + ln(ym, "#b4bec8", 1) + ln(yg, "#2f3a46", 1.5) + ln(yu, "#a9b4bf", 1);
+    }
+  }
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice">${g}</svg>`;
+}
 function felder(liste, d, ziel) {
   return liste.filter(f => !f.wenn || f.wenn(d)).map((f, i) => {
     const id = "abf" + i, lab = f.l ? `<label for="${id}">${esc(f.l)}</label>` : "";
     const wert = f.ziel === "doc" ? doc[f.k] : d[f.k];
     switch (f.t) {
       case "text": return `<div class="ab-f">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} value="${esc(wert ?? "")}"></div>`;
-      case "lang": return `<div class="ab-f">${lab}${f.rich ? werkzeugRich() : ""}<textarea id="${id}" data-k="${f.k}" rows="${f.zeilen || 4}" ${f.gen ? "data-gen" : ""}>${esc(wert ?? "")}</textarea></div>`;
+      case "lang": if (f.rich) return `<div class="ab-f">${lab}${richFeld(f.k, wert, f.zeilen || 4, f.gen)}</div>`;
+        return `<div class="ab-f">${lab}<textarea id="${id}" data-k="${f.k}" rows="${f.zeilen || 4}" ${f.gen ? "data-gen" : ""}>${esc(wert ?? "")}</textarea></div>`;
       case "zahl": return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${wert ?? f.min ?? ""}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
       case "an": return `<label class="ab-f ab-schalter"><input type="checkbox" data-k="${f.k}" ${f.gen ? "data-gen" : ""} ${(f.standard ? wert !== false : wert) ? "checked" : ""}><span></span>${esc(f.l)}</label>`;
       case "wahl":
         if (f.o.length <= SEG_MAX && f.o.every(o => o[1].length < 14)) return `<div class="ab-f">${lab}<div class="ab-seg" data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n]) => `<button data-v="${esc(v)}" class="${String(wert) === String(v) ? "an" : ""}">${esc(n)}</button>`).join("")}</div></div>`;
         return `<div class="ab-f">${lab}<select id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n]) => `<option value="${esc(v)}" ${String(wert) === String(v) ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></div>`;
       case "mehr": return `<div class="ab-f">${lab}<div class="ab-seg mehr" data-mehr="${f.k}">${f.o.map(([v, n]) => `<button data-v="${v}" class="${d[f.k]?.[v] ? "an" : ""}">${n}</button>`).join("")}</div></div>`;
-      case "lin": return `<div class="ab-f">${lab}<div class="ab-seg lin" data-k="${f.k}">${f.ohneBlatt ? "" : `<button data-v="" class="${!wert ? "an" : ""}" data-tip="wie das Blatt">Blatt</button>`}${Object.entries(LINEATUR).map(([v, l]) => `<button data-v="${v}" class="${wert === v ? "an" : ""}" data-tip="${esc(l.name)}">${esc(l.kurz)}</button>`).join("")}</div></div>`;
+      case "lin": {
+        const reihe = ["1", "2", "3", "4", "5", "k7", "k5", "0"].filter(v => LINEATUR[v]);
+        const kachel = (v, name, tip, an, blatt) => `<button data-v="${v}" class="${an ? "an" : ""}${blatt ? " blatt" : ""}" data-tip="${esc(tip)}">${linBild(blatt ? (doc.s.lin || "2") : v)}<span>${esc(name)}</span></button>`;
+        return `<div class="ab-f">${lab}<div class="ab-lin" data-k="${f.k}" style="--sp:${f.ohneBlatt ? 4 : 5}">${f.ohneBlatt ? "" : kachel("", "Blatt", "wie das Blatt", !wert, true)}${reihe.map(v => kachel(v, LIN_KURZ[v] || LINEATUR[v].kurz, LINEATUR[v].name, (wert || "") === v)).join("")}</div></div>`;
+      }
       case "wuerfel": return `<div class="ab-f"><button class="knopf ab-wuerfel" data-a="wuerfel">${IC.wuerfel}${esc(f.l || "Neu würfeln")}</button></div>`;
       case "knopf": return `<div class="ab-f"><button class="knopf ${f.gefahr ? "gefahr" : ""}" data-a="${f.a}">${esc(f.l)}</button></div>`;
       case "bild": return `<div class="ab-f ab-bildwahl">${d.src ? `<img src="${esc(d.src)}" alt="">` : ""}<div class="reihe"><button class="knopf" data-a="hochladen">${IC.laden}Hochladen</button><button class="knopf" data-a="galerie">Aus der Galerie</button></div></div>`;
@@ -365,7 +388,7 @@ function felder(liste, d, ziel) {
       }
       case "anw": {
         const def = B[d.typ];
-        return `<div class="ab-f">${`<label>${def.anwLang ? "Aufgabe" : "Arbeitsanweisung"}</label>`}${werkzeugRich()}<textarea data-k="anw" rows="${def.anwLang ? 3 : 2}">${esc(d.anw ?? "")}</textarea>
+        return `<div class="ab-f">${`<label>${def.anwLang ? "Aufgabe" : "Arbeitsanweisung"}</label>`}${richFeld("anw", d.anw, def.anwLang ? 3 : 2)}
           <div class="ab-anw-reihe"><div class="ab-sym">${Object.entries(SYM).map(([k, s]) => `<button data-sym="${k}" class="${(d.sym || []).includes(k) ? "an" : ""}" data-tip="${esc(s[0])}"><svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="stroke-width:${s[2] ? 1.55 : .65}"><path d="${s[1]}"/></svg></button>`).join("")}</div>
           <div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div></div>`;
       }
@@ -378,7 +401,48 @@ function felder(liste, d, ziel) {
     return "";
   }).join("");
 }
-const werkzeugRich = () => `<div class="ab-rich"><button data-mark="**" data-tip="Fett"><b>F</b></button><button data-mark="*" data-tip="Kursiv"><i>K</i></button><button data-mark="__" data-tip="Unterstrichen"><u>U</u></button><button data-mark="==" data-tip="Markieren"><span class="mk">M</span></button></div>`;
+/* Formatierfeld: zeigt fett/kursiv … direkt an, gespeichert wird weiter als Auszeichnung */
+const RICH = [["b", "Fett", "Strg+B", "<b>F</b>"], ["i", "Kursiv", "Strg+I", "<i>K</i>"], ["u", "Unterstrichen", "Strg+U", "<u>U</u>"], ["m", "Markieren", "Strg+M", `<span class="mk">M</span>`]];
+const zuRichHtml = s => { const runs = AB.parse(String(s || "")); let h = runs.map(r => { if (r.nl) return "<br>"; let t = esc(r.t); if (r.m) t = `<mark>${t}</mark>`; if (r.u) t = `<u>${t}</u>`; if (r.i) t = `<i>${t}</i>`; if (r.b) t = `<b>${t}</b>`; return t; }).join(""); if (h.endsWith("<br>")) h += "<br>"; return h; };
+function ausRich(el) {
+  const runs = [];
+  const lauf = (n, st) => {
+    if (n.nodeType === 3) { n.data.replace(/\u00a0/g, " ").split("\n").forEach((t, j) => { if (j) runs.push({ nl: true }); if (t) runs.push({ t, ...st }); }); return; }
+    if (n.nodeType !== 1) return;
+    const tag = n.tagName;
+    if (tag === "BR") { runs.push({ nl: true }); return; }
+    const block = /^(DIV|P|LI)$/.test(tag);
+    if (block && runs.length && !runs[runs.length - 1].nl) runs.push({ nl: true });
+    const z = { ...st }, cs = n.style;
+    if (tag === "B" || tag === "STRONG") z.b = true;
+    if (tag === "I" || tag === "EM") z.i = true;
+    if (tag === "U") z.u = true;
+    if (tag === "MARK") z.m = true;
+    if (cs.fontWeight) z.b = /bold|[6-9]00/.test(cs.fontWeight);
+    if (cs.fontStyle) z.i = cs.fontStyle === "italic";
+    if (cs.textDecorationLine || cs.textDecoration) z.u = /underline/.test(cs.textDecorationLine || cs.textDecoration);
+    if (cs.backgroundColor) z.m = !/transparent|rgba\(0, 0, 0, 0\)|initial|inherit/.test(cs.backgroundColor);
+    n.childNodes.forEach(c => lauf(c, z));
+  };
+  el.childNodes.forEach(c => lauf(c, {}));
+  if (runs.length && runs[runs.length - 1].nl) runs.pop();
+  return AB.ausLaeufen(runs);
+}
+const richFeld = (k, wert, zeilen, gen) => `<div class="ab-richbox"><div class="ab-rich">${RICH.map(([c, n, t, ic]) => `<button data-rich="${c}" data-tip="${n} · ${t}" tabindex="-1">${ic}</button>`).join("")}</div><div class="ab-ce" contenteditable="true" spellcheck="true" data-k="${k}" ${gen ? "data-gen" : ""} style="min-height:${Math.max(2, zeilen) * 1.45 + .9}em">${zuRichHtml(wert)}</div></div>`;
+const imMark = () => { let n = getSelection().anchorNode; while (n && !(n.classList?.contains("ab-ce"))) { if (n.nodeType === 1 && (n.tagName === "MARK" || (n.style?.backgroundColor && !/transparent|rgba\(0, 0, 0, 0\)/.test(n.style.backgroundColor)))) return true; n = n.parentNode; } return false; };
+function richBefehl(c) {
+  document.execCommand("styleWithCSS", false, false);
+  if (c === "b") document.execCommand("bold");
+  else if (c === "i") document.execCommand("italic");
+  else if (c === "u") document.execCommand("underline");
+  else if (c === "m") { document.execCommand("styleWithCSS", false, true); document.execCommand("hiliteColor", false, imMark() ? "transparent" : "#fff0a0"); document.execCommand("styleWithCSS", false, false); }
+}
+const richZustand = box => {
+  const ce = document.activeElement?.closest?.(".ab-ce"); if (!ce) return;
+  const leiste = ce.parentElement.querySelector(".ab-rich");
+  $$("[data-rich]", leiste).forEach(bt => bt.classList.toggle("an", bt.dataset.rich === "m" ? imMark() : document.queryCommandState({ b: "bold", i: "italic", u: "underline" }[bt.dataset.rich])));
+};
+document.addEventListener("selectionchange", () => richZustand());
 function rasterFeld(d, f) {
   const Z = d[f.k] || [[""]], sp = Math.max(...Z.map(r => r.length));
   return `<div class="ab-f"><label>${esc(f.l)} <small>[x] = Lücke mit Lösung</small></label><div class="ab-raster" style="grid-template-columns:repeat(${sp},1fr)">${Z.map((r, ri) => Array.from({ length: sp }, (_, ci) => `<input data-zelle="${ri},${ci}" value="${esc(r[ci] ?? "")}">`).join("")).join("")}</div>
@@ -395,17 +459,27 @@ function bindeFelder(box, d, istBaustein) {
   $$("[data-schritt]", box).forEach(bt => bt.onclick = () => { const inp = bt.parentElement.querySelector("input"); const st = +inp.step || 1; inp.value = Math.max(+inp.min || -1e9, Math.min(+inp.max || 1e9, (parseFloat(inp.value) || 0) + st * +bt.dataset.schritt)); inp.oninput(); });
   $$("input[type=checkbox][data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.checked, false, true));
   $$("select[data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.value, false, true));
+  $$(".ab-lin[data-k]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; setze(seg, seg.dataset.k, bt.dataset.v, false, true); });
   $$(".ab-seg[data-k]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; setze(seg, seg.dataset.k, bt.dataset.v, false, true); });
   $$(".ab-seg[data-breite]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d.bf = +bt.dataset.v; delete d.br; geaendert(true); });
   $$(".ab-seg[data-mehr]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d[seg.dataset.mehr] = { ...(d[seg.dataset.mehr] || {}), [bt.dataset.v]: !d[seg.dataset.mehr]?.[bt.dataset.v] }; geaendert(true); });
   $$(".ab-sym [data-sym]", box).forEach(bt => bt.onclick = () => { merken(); const s = new Set(d.sym || []); s.has(bt.dataset.sym) ? s.delete(bt.dataset.sym) : s.add(bt.dataset.sym); d.sym = [...s]; geaendert(true); });
   $$(".ab-sterne [data-niveau]", box).forEach(bt => bt.onclick = () => { merken(); const n = +bt.dataset.niveau; d.niveau = d.niveau === n ? n - 1 : n; geaendert(true); });
-  $$(".ab-rich [data-mark]", box).forEach(bt => bt.onmousedown = e => {
+  $$(".ab-ce[data-k]", box).forEach(ce => {
+    ce.oninput = () => setze(ce, ce.dataset.k, ausRich(ce), true, false);
+    ce.onkeydown = e => {
+      if (e.key === "Enter") { e.preventDefault(); document.execCommand("insertLineBreak"); return; }
+      const k = (e.ctrlKey || e.metaKey) && !e.altKey && { b: "b", i: "i", u: "u", m: "m" }[e.key.toLowerCase()];
+      if (k) { e.preventDefault(); e.stopPropagation(); richBefehl(k); richZustand(); }
+    };
+    ce.onpaste = e => { e.preventDefault(); document.execCommand("insertText", false, (e.clipboardData.getData("text/plain") || "").replace(/\r\n?/g, "\n")); };
+    ce.ondrop = e => e.preventDefault();
+  });
+  $$(".ab-rich [data-rich]", box).forEach(bt => bt.onmousedown = e => {
     e.preventDefault();
-    const ta = bt.closest(".ab-f").querySelector("textarea"), m = bt.dataset.mark, a = ta.selectionStart, z = ta.selectionEnd;
-    const sel = ta.value.slice(a, z) || "Text";
-    ta.value = ta.value.slice(0, a) + m + sel + m + ta.value.slice(z);
-    ta.focus(); ta.setSelectionRange(a + m.length, a + m.length + sel.length); ta.oninput();
+    const ce = bt.closest(".ab-richbox").querySelector(".ab-ce");
+    if (document.activeElement !== ce) { ce.focus(); const r = document.createRange(); r.selectNodeContents(ce); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); }
+    richBefehl(bt.dataset.rich); richZustand(); ce.oninput();
   });
   // Auswahl mit Kategorien und Suche
   $$("[data-katwahl]", box).forEach(bt => bt.onclick = () => {
@@ -670,7 +744,7 @@ function binden() {
     const id = bt.closest(".ab-bs").dataset.id, a = bt.dataset.a;
     if (a === "hoch") verschiebe(id, -1); else if (a === "runter") verschiebe(id, 1); else if (a === "kopie") dupliziere(id); else if (a === "weg") entferne(id);
   });
-  seiten.addEventListener("dblclick", e => { const bs = e.target.closest(".ab-bs"); if (!bs) return; const f = $("#abEig textarea, #abEig input[type=text]"); f?.focus(); f?.select?.(); });
+  seiten.addEventListener("dblclick", e => { const bs = e.target.closest(".ab-bs"); if (!bs) return; const f = $("#abEig .ab-ce, #abEig textarea, #abEig input[type=text]"); f?.focus(); if (f?.select) f.select(); else if (f) { const r = document.createRange(); r.selectNodeContents(f); getSelection().removeAllRanges(); getSelection().addRange(r); } });
   $("#abMitte").addEventListener("pointerdown", e => { if (e.target.id === "abMitte" && (wahl || wahlFrei)) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } });
   if (!tastenAn) { document.addEventListener("keydown", tasten, true); window.addEventListener("resize", planeRender); document.addEventListener("mousemove", kopfMaus); tastenAn = true; }
 }

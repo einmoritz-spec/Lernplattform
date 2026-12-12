@@ -171,7 +171,7 @@ async function zeigeThema(fach, id) {
     if (key === "aufgaben" && aufgaben.length) teile.push({ key, html: aufgabenHtml(t, aufgaben) });
     else if (key === "werkzeug" && t.werkzeuge.length) teile.push({ key, html: `<div id="werkzeuge"></div>` });
     else if (key === "wortschatz" && t.wortschatz.length)
-      teile.push({ key, html: `<div class="wort">${t.wortschatz.map(w => `<div><b>${esc(w.wort)}</b>${w.erkl}</div>`).join("")}</div>` });
+      teile.push({ key, html: `<div class="wort-c"><dl class="wort">${t.wortschatz.map(w => `<div><dt>${esc(w.wort)}</dt><dd>${w.erkl}</dd></div>`).join("")}</dl></div>` });
     else if (key === "zeitschriften" && (Z.zsThema[id] || []).length) teile.push({ key, html: zsKarten(Z.zsThema[id], id) });
     else if (key === "lehrplan" && lpRefs.length) teile.push({ key, html: `<div class="lehrplan-bezug">${lpRefs.map(r => `
         <a class="lp-ref" href="#/lehrplan/${r.key}/${r.land}/${r.k.id}"><span class="lk">${LAENDER[r.land][1]}${r.plan.fassung ? " " + esc(r.plan.fassung) : ""}</span>
@@ -763,7 +763,7 @@ function binden() {
     const offen = $$(".overlay").filter(o => !o.hidden).pop();
     if (e.key === "Escape") { if (offen) { offen.hidden = true; return; } location.hash = eltern(); return; }
     if (offen?.id === "zsDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); zsBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
-    if (offen || e.target.matches("input, textarea, select") || e.altKey || e.metaKey) return;
+    if (offen || e.target.matches("input, textarea, select") || e.target.isContentEditable || e.altKey || e.metaKey) return;
     if (e.ctrlKey && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
       e.preventDefault(); const as = $$("#reiter a"), i = as.findIndex(a => a.classList.contains("aktiv"));
       const n = i < 0 ? 0 : (i + (e.key === "ArrowRight" ? 1 : -1) + as.length) % as.length; location.hash = as[n].getAttribute("href"); return;

@@ -107,18 +107,31 @@ body.ab-zieht,body.ab-zieht *{cursor:grabbing!important;user-select:none}
 .ab-seg button{position:relative;flex:1 0 auto;padding:4px 8px;border-radius:7px;font-size:12.5px;font-weight:700;color:var(--grau)}
 .ab-seg button:hover{color:var(--tinte)}
 .ab-seg button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(0,0,0,.08)}
-.ab-seg.lin{flex-wrap:nowrap}
-.ab-seg.lin button{flex:1 1 0;padding:4px 0;font-size:12px;min-width:0}
+.ab-lin{display:grid;grid-template-columns:repeat(var(--sp,4),1fr);gap:6px}
+.ab-lin button{position:relative;display:flex;flex-direction:column;align-items:stretch;gap:3px;padding:0;border-radius:8px;color:var(--grau);font-size:11px;font-weight:700;line-height:1.1}
+.ab-lin svg{stroke:none;stroke-width:0;stroke-linecap:butt;display:block;width:100%;aspect-ratio:4/3;background:#fff;border:1px solid var(--linie);border-radius:7px;transition:border-color .12s,box-shadow .12s}
+.ab-lin button:hover svg{border-color:#b9c4cf}
+.ab-lin button:hover{color:var(--tinte);z-index:3}
+.ab-lin button.an svg{border-color:var(--akzent);box-shadow:0 0 0 1.5px var(--akzent)}
+.ab-lin button.an{color:var(--akzent)}
+.ab-lin button.blatt svg{opacity:.45}
+.ab-lin button.blatt.an svg{opacity:1}
 .ab-schalter{display:flex!important;align-items:center;gap:9px;font-size:13.5px;font-weight:700;cursor:pointer}
 .ab-schalter input{display:none}
 .ab-schalter span{width:32px;height:19px;border-radius:10px;background:#d6d2c9;position:relative;flex:none;transition:background .15s}
 .ab-schalter span::after{content:"";position:absolute;top:2px;left:2px;width:15px;height:15px;border-radius:50%;background:#fff;transition:transform .15s}
 .ab-schalter input:checked+span{background:var(--akzent)}
 .ab-schalter input:checked+span::after{transform:translateX(13px)}
-.ab-rich{display:flex;gap:2px;margin-bottom:4px}
-.ab-rich button{position:relative;width:26px;height:24px;border-radius:6px;color:var(--grau);font-size:13px}
-.ab-rich button:hover{background:var(--flaeche);color:var(--tinte)}
-.ab-rich .mk{background:#fff0a0;padding:0 3px;border-radius:2px}
+.ab-richbox{border:1px solid var(--linie);border-radius:9px;background:var(--karte)}
+.ab-richbox:focus-within{border-color:var(--akzent)}
+.ab-rich{display:flex;gap:1px;padding:3px 4px;border-bottom:1px solid var(--linie);background:var(--flaeche);border-radius:8px 8px 0 0}
+.ab-rich button{position:relative;width:26px;height:22px;border-radius:5px;color:var(--grau);font-size:13px}
+.ab-rich button:hover{background:var(--karte);color:var(--tinte)}
+.ab-rich button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.ab-rich .mk{background:#fff0a0;padding:0 3px;border-radius:2px;color:var(--tinte)}
+.ab-ce{padding:7px 10px;font:500 14px/1.45 Nunito;color:var(--tinte);outline:0;white-space:pre-wrap;overflow-wrap:anywhere;max-height:340px;overflow-y:auto;cursor:text}
+.ab-ce b{font-weight:800}
+.ab-ce mark{background:#fff0a0;color:inherit;border-radius:2px}
 .ab-anw-reihe{display:flex;align-items:flex-start;gap:6px;margin-top:6px}
 .ab-sym{display:flex;flex-wrap:wrap;gap:1px;flex:1}
 .ab-sym button{position:relative;width:25px;height:25px;border-radius:6px;display:grid;place-items:center;color:var(--hell)}
