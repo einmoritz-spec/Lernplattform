@@ -276,6 +276,7 @@ def baue_zeitschriften(themen_ids):
                 if not t.startswith("didaktik:") and t not in themen_ids:
                     FEHLER.append(f"{pfad.name} / {a['titel'][:30]}: Thema „{t}“ unbekannt")
             heft["artikel"].append(a)
+        heft["artikel"].sort(key=lambda a: a["seite"])
         seiten = [a["seite"] for a in heft["artikel"]]
         for i, a in enumerate(heft["artikel"]):
             nach = [s for s in seiten if s > a["seite"]]

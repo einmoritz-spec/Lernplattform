@@ -171,6 +171,8 @@ def seite_analysieren(page):
             drin = [z for z in zeilen if innen(z.bbox, r) and farbe(z.color) > (.9, .9, .9)]
             if r[1] < 25 and all("nhaltsverzeichnis" in z.text for z in drin):
                 continue                      # roter Reiter der Kopfzeile
+            if r[1] < 70 and drin and all(re.fullmatch(r"[A-ZÄÖÜ .&]{4,28}", z.text.strip()) for z in drin):
+                continue                      # Rubrik-Marke („MAGAZIN“, „GRUNDLAGEN“)
             if drin:
                 balken.append(r)
     for br in balken:
@@ -361,6 +363,10 @@ def seite_analysieren(page):
     for f in figs:
         if f[1] < 25 and f[3] > 80:
             f[1] = 25
+    # Kopfband der Seite (roter Streifen mit Rubrik-Icon und Autorname) ist Gestaltung, kein Bild
+    for f in figs:
+        if f[3] > f[1] and f[1] < 60 and (f[2] - f[0]) > .7 * W and (f[3] - f[1]) < 130:
+            f[:] = [0, 0, 0, 0]
     # Rubrikzeile ("THEMA. Grundsätzliches zur Sache") nicht ins Foto nehmen
     for f in figs:
         for z in zeilen:
@@ -380,6 +386,7 @@ def seite_analysieren(page):
                         f[0] = max(f[0], sb[2] + 1)
                     else:
                         f[2] = min(f[2], sb[0] - 1)
+    figs[:] = [f for f in figs if f[3] - f[1] > 5 and f[2] - f[0] > 5]
     # Bildunterschriften
     def ist_unterschrift_farbe(z):
         r, g, b = farbe(z.color)
@@ -694,6 +701,14 @@ def beitrag(doc, hid, art, seiten, bildordner, log):
             textrest = any(ueberlapp(z.bbox, f, 1) for z in a["zeilen"])
             dunkel = sum(1 for v in grau.getdata() if v < 200) / (grau.width * grau.height)
             dunkel2 = sum(1 for v in grau.getdata() if v < 170) / (grau.width * grau.height)
+            # einfarbige Rubrik-Balken (Kopfstreifen mit Icon) sind keine Bilder
+            kl = im.resize((48, max(1, round(48 * im.height / im.width))))
+            px = list(kl.getdata())
+            med = sorted(px)[len(px) // 2]
+            nah = sum(1 for q in px if sum(abs(q[i] - med[i]) for i in range(3)) < 60) / len(px)
+            if im.width / im.height > 5 and nah > .6 and sum(med) < 600:
+                bildnr -= 1
+                continue
             if dunkel < .006 or (min(im.size) < 140 and dunkel < .03):
                 bildnr -= 1
                 continue
@@ -762,7 +777,8 @@ def markdown(art, kopf, elemente):
         elif typ == "h":
             md += ["### " + b[1], ""]
         elif typ == "p":
-            md += [b[1], ""]
+            # Interview: jeder Redebeitrag („**AW:** …“) steht in einem eigenen Absatz
+            md += [re.sub(r"\s+(\*\*[A-ZÄÖÜ]{2,3}:\*\*)", r"\n\n\1", b[1]), ""]
         elif typ == "cap":
             md += ["*" + b[1].replace("*", "") + "*", ""]
         elif typ == "li":
@@ -811,6 +827,20 @@ def main():
     kopf, artikel = heft_lesen(hid)
     vers = int(kopf.get("versatz", 2))
     doc = fitz.open(pdf)
+    # Seitenversatz prüfen: der Titel muss auf der ersten Beitragsseite stehen (GD-PDFs weichen ab)
+    def norm(t):
+        return re.sub(r"[^a-zäöüß]", "", t.replace(WEICH, "").lower())
+    def treffer(v):
+        n = 0
+        for a in artikel:
+            i = a["seite"] + v - 1
+            if 0 <= i < len(doc) and norm(a["titel"])[:14] and norm(a["titel"])[:14] in norm(doc[i].get_text()):
+                n += 1
+        return n
+    beste = max((vers, vers - 1, vers + 1), key=lambda v: (treffer(v), v == vers))
+    if beste != vers:
+        print(f"Seitenversatz {vers} → {beste} (Titel stehen dort: {treffer(beste)} gegen {treffer(vers)})")
+        vers = beste
     ziel = BASIS / "zeitschriften" / "volltext" / hid
     bilder = BASIS / "bilder" / "zeitschriften" / hid
     ziel.mkdir(parents=True, exist_ok=True); bilder.mkdir(parents=True, exist_ok=True)
@@ -834,6 +864,8 @@ def main():
         r0 = rubrik(seiten[0])
         for i, sx in enumerate(seiten[1:], 1):
             r = rubrik(sx)
+            if r and r.startswith("AUTOR"):
+                seiten = seiten[:i]; break          # Autorenseite / Impressum
             if r and r0 and r != r0:
                 seiten = seiten[:i]; break
         k, el = beitrag(doc, hid, a, seiten, bilder, log)
