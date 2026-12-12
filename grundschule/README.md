@@ -1,0 +1,92 @@
+# Grundschulportal
+
+Themenportal für **Mathematik, Deutsch, Sachunterricht und Schulgarten** (Schulgarten nur Thüringen) in der Grundschule – nach den Lehrplänen von **Hessen, Thüringen und Sachsen-Anhalt**.
+
+Jedes Thema hat Sachinfo, typische Fehler, einen Kindertext, Bilder, interaktive Werkzeuge, Aufgaben in drei Niveaus mit Lösungen, Versuche, Unterrichtsideen, Wortschatz, Buch- und Medientipps und den Bezug zu allen drei Lehrplänen (mit Seitenangabe).
+
+## Inhalte bearbeiten
+
+Alle Inhalte liegen als Markdown, eine Datei pro Thema:
+
+```
+inhalte/mathe/einmaleins.md
+inhalte/deutsch/satzglieder.md
+inhalte/sachunterricht/wetter.md
+inhalte/schulgarten/kompost.md
+lehrplaene/lsa-mathe.md      ← Lehrplan je Land und Fach
+lehrplaene/th-mathe-2010.md  ← zweite Fassung (Zeile `variante: 2010`)
+```
+
+Nach dem Bearbeiten die Daten neu bauen:
+
+```
+python3 tools/build.py
+```
+
+Das Skript prüft auch, ob jeder Lehrplan-Verweis existiert.
+
+### Aufbau einer Lehrplandatei
+
+```
+# Mathematik · Thüringen
+land: th
+fach: mathe
+fassung: 2026            ← Beschriftung des Umschalters
+## Gruppe                 ← z. B. Grundlagen, Schuleingangsphase
+### Bereich
+Einleitungstext des Bereichs
+#### id | Titel | Seite im PDF
+Absatz
+[Blocktitel]              ← z. B. Schuleingangsphase, Klassenstufe 4, Grundlegende Wissensbestände
+- Spiegelstrich
+  - eingerückter Unterpunkt
+```
+
+Blöcke mit „Schuleingangsphase“ und „Klassenstufe 4“ stehen nebeneinander, „Schuleingangsphase und Klassenstufe 4“ über die volle Breite. Die Zuordnung Thema → Lehrplanpunkte steht gesammelt in `tools/zuordnung.py` (`python3 tools/zuordnung.py` schreibt sie in die Themendateien).
+
+### Aufbau einer Themendatei
+
+```
+---
+titel: Einmaleins – Multiplikation
+bereich: zahl
+klassen: 2
+kurz: Ein Satz für die Karte.
+lehrplan: lsa-m12-rechnen, he-m-zahl, th-m12-operationen
+bild: mathe/einmaleins.svg
+werkzeug: einmaleins, rechnen:mal
+laender: he            ← optional, nur für ein Land
+---
+## Sachinfo
+## Typische Fehler
+## Für Kinder
+## Bilder
+![Beschriftung](mathe/datei.svg)
+## Aufgaben
+- ★ Aufgabe => Lösung
+- ★★ …
+- ★★★ …
+## Versuche
+## Unterrichtsideen
+## Wortschatz
+- Wort: Erklärung
+## Bücher und Medien
+```
+
+Abschnitte nur für ein Land: `## Sachinfo [th]`.
+
+### Werkzeuge
+
+`zwanzigerfeld`, `hundertertafel`, `stellenwerttafel`, `uhr`, `zahlenmauer`, `zahlenstrahl:20|100|1000`, `wuerfel`, `einmaleins`, `wortarten`, `abc`, `rechnen:<typ>` (plus10, plus20, minus20, plusminus100, mal, geteilt, rest, plusminus1000, halbschriftlich, schriftlich-plus, schriftlich-minus, schriftlich-mal, schriftlich-geteilt, runden, verdoppeln, geld, laengen, gewicht).
+
+### Bilder
+
+Die Illustrationen werden mit `python3 tools/bilder.py` erzeugt (benötigt `fonttools` und `brotli`).
+
+## Tastatur
+
+←/→ Unterleiste · ↑/↓ Seitenleiste · Strg+←/→ Fach · Esc zurück · f Suche · h Kopfzeile · m Merkliste · a Arbeitsblatt
+
+## Quellen
+
+Lehrplantexte Sachsen-Anhalt: LISA, CC BY-SA 4.0. Hessen: Kerncurricula 2011 (Deutsch, Sachunterricht vollständig; Mathematik noch zusammengefasst). Thüringen: Lehrpläne Mathematik, Deutsch und Schulgarten 2026 und 2010, Heimat- und Sachkunde 2015. Seitenangaben sind PDF-Seiten des jeweiligen Originals.
