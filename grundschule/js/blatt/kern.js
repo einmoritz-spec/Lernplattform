@@ -200,13 +200,15 @@ function lhWort(s, xx, bl, sz, farbe, d) {
   // Einzelne Buchstaben farbig: Ligaturen ausschalten, sonst färbt der Browser ganze Buchstabengruppen
   const einzeln = s.lh.some(g => g.t.length === 1 && g.farbe);
   let out = el.replace(/>([^<]*)<\/text>/, `${einzeln ? ' style="font-variant-ligatures:none;font-feature-settings:&apos;liga&apos; 0,&apos;clig&apos; 0,&apos;calt&apos; 0"' : ""}>${spans}</text>`);
-  const bogen = (a, b) => { const bw = b - a; return `<path d="M${r2(a + .35)} ${r2(bl + d * .2)} Q${r2(a + bw / 2)} ${r2(bl + d * .2 + Math.min(d * .55, bw * .4))} ${r2(a + bw - .35)} ${r2(bl + d * .2)}" fill="none" stroke="#5b6670" stroke-width="${r2(Math.max(.28, d * .045))}" stroke-linecap="round"/>`; };
+  // Bogen etwas tiefer als die Grundlinie, flach genug, dass auch kurze Silben (I-gel) keinen spitzen Haken bekommen
+  const y0 = bl + d * .3;
+  const bogen = (a, b) => { a -= .15; b += .15; if (b - a < d * .8) { const m = (a + b) / 2; a = m - d * .4; b = m + d * .4; } const bw = b - a; return `<path d="M${r2(a + .3)} ${r2(y0)} Q${r2(a + bw / 2)} ${r2(y0 + Math.min(d * .6, Math.max(d * .32, bw * .3)))} ${r2(b - .3)} ${r2(y0)}" fill="none" stroke="#5b6670" stroke-width="${r2(Math.max(.28, d * .045))}" stroke-linecap="round"/>`; };
   let i = 0;
   while (i < s.lh.length) {
     const g = s.lh[i];
     if (g.sb) { let j = i; while (j + 1 < s.lh.length && s.lh[j + 1].sb === g.sb) j++; out += bogen(xx + pos[i][0] * k, xx + pos[j][1] * k); i = j + 1; } else i++;
   }
-  s.lh.forEach((g, j) => { if (g.vp) out += `<circle cx="${r2(xx + (pos[j][0] + pos[j][1]) / 2 * k)}" cy="${r2(bl + d * .36)}" r="${r2(d * .075)}" fill="${g.vp}"/>`; });
+  s.lh.forEach((g, j) => { if (g.vp) out += `<circle cx="${r2(xx + (pos[j][0] + pos[j][1]) / 2 * k)}" cy="${r2(bl + d * .17)}" r="${r2(d * .065)}" fill="${g.vp}"/>`; });
   return out;
 }
 function textEl(xx, y, t, o) {

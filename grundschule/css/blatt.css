@@ -319,6 +319,6 @@ body.ab-zieht-hoehe,body.ab-zieht-hoehe *{cursor:ns-resize!important;user-select
 .ab-karte-wz .ab-ik{width:30px;height:30px;background:rgba(255,255,255,.92);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 @media (hover:none){.ab-karte-wz{opacity:1}}
 .ab-alle-leer{padding:60px 0;text-align:center;color:var(--grau)}
-a.ab-alle{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;color:var(--grau)}
+.unterleiste a.ab-alle{align-self:center;display:grid;place-items:center;width:32px;height:32px;padding:0;border-radius:8px;color:var(--grau)}
 a.ab-alle svg{width:18px;height:18px}
 a.ab-alle:hover{color:var(--tinte);background:rgba(255,255,255,.7)}
