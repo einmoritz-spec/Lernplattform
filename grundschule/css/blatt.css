@@ -292,3 +292,6 @@ body.ab-zieht-hoehe,body.ab-zieht-hoehe *{cursor:ns-resize!important;user-select
 .ab-pop .ab-themen-fuss button{display:inline-block;width:auto;font-size:12px;font-weight:700;color:var(--akzent);padding:3px 6px;border-radius:6px}
 .ab-pop .ab-themen-fuss button:hover{background:var(--flaeche)}
 .ab-katwahl span small{color:var(--hell);font-weight:700}
+.ab-meldung.arbeitet{display:flex;align-items:center;gap:10px}
+.ab-dreh{width:15px;height:15px;border-radius:50%;border:2.5px solid rgba(255,255,255,.3);border-top-color:#fff;animation:ab-dreh .8s linear infinite;flex:none}
+@keyframes ab-dreh{to{transform:rotate(360deg)}}
