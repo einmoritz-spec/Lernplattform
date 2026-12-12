@@ -1,0 +1,177 @@
+/* Arbeitsblatt – passende Bausteine zu jedem Portal-Thema (für die Themenseiten) */
+(() => {
+"use strict";
+const { B, mischen } = AB;
+
+/* Wortschätze (js/blatt/woerter) zu Themen des Portals */
+const WORTTHEMEN = {
+  "sachunterricht/voegel": ["voegel"], "sachunterricht/wald": ["wald", "baeume"], "sachunterricht/baeume": ["baeume"],
+  "sachunterricht/wiese": ["wiese", "blumen"], "sachunterricht/insekten-bienen": ["wiese"], "sachunterricht/haus-nutztiere": ["haustiere", "bauernhof"],
+  "sachunterricht/tiere-winter": ["winter", "wald"], "sachunterricht/gewaesser": ["teich"], "sachunterricht/wasser": ["wasser"],
+  "sachunterricht/wetter": ["wetter"], "sachunterricht/sonnensystem": ["weltall"], "sachunterricht/feuer": ["feuer"],
+  "sachunterricht/strom": ["strom"], "sachunterricht/magnetismus": ["strom"], "sachunterricht/muell": ["umwelt"],
+  "sachunterricht/ernaehrung": ["essen", "obst", "gemuese"], "sachunterricht/koerper-sinne": ["sinne"], "sachunterricht/mein-koerper": ["koerper"],
+  "sachunterricht/skelett-bewegung": ["koerper"], "sachunterricht/zaehne": ["gesundheit"], "sachunterricht/berufe": ["berufe"],
+  "sachunterricht/fahrrad": ["verkehr"], "sachunterricht/schulweg": ["verkehr"], "sachunterricht/zeit-kalender": ["zeit"],
+  "sachunterricht/fruehblueher": ["fruehling", "blumen"], "sachunterricht/pflanzen-wachstum": ["pflanzenteile"], "sachunterricht/fotosynthese": ["pflanzenteile"],
+  "sachunterricht/nutzpflanzen": ["gemuese", "obst"], "sachunterricht/erste-hilfe": ["gesundheit"], "sachunterricht/nahrungskette": ["wald", "wiese"],
+  "sachunterricht/klassengemeinschaft": ["gefuehle"], "sachunterricht/stoffe": ["kueche"], "sachunterricht/energie": ["strom"],
+  "schulgarten/gemueseanbau": ["gemuese"], "schulgarten/obst-beeren": ["obst"], "schulgarten/blumen-zierpflanzen": ["blumen"],
+  "schulgarten/kraeuter-wildpflanzen": ["garten", "blumen"], "schulgarten/gartengeraete": ["garten"], "schulgarten/schulgarten-gestalten": ["garten"],
+  "schulgarten/nuetzlinge": ["wiese"], "schulgarten/aussaat-keimung": ["pflanzenteile", "garten"], "schulgarten/ernte-verwertung": ["gemuese", "obst"],
+  "schulgarten/gartenjahr-klima": ["fruehling", "sommer", "herbst", "winter"], "schulgarten/boden-kompost": ["garten", "umwelt"],
+  "schulgarten/saatgut-vermehrung": ["pflanzenteile"], "schulgarten/gartenarten": ["garten"],
+  "deutsch/maerchen": ["maerchen"], "deutsch/fabeln-sagen": ["maerchen", "ritter"], "deutsch/anlaute": ["haustiere", "obst"],
+  "deutsch/nomen": ["schule", "haus"], "deutsch/woerterbuch": ["zoo"], "deutsch/lesen-lernen": ["haustiere"],
+  "mathe/ebene-figuren": ["formen"], "mathe/koerper": ["formen"], "mathe/laengen": ["messen"], "mathe/gewichte": ["messen"],
+  "mathe/hohlmasse": ["messen"], "mathe/zahlen-bis-20": ["zahlwoerter"], "mathe/zeit-uhr": ["zeit"],
+};
+
+/* Fachspezifische Bausteine je Thema: [Typ, Voreinstellungen, Untertitel] */
+const LT = (text, extra = true) => ["lueckentext", { text, extra, extraAnz: 3 }];
+const SPEZIAL = {
+  // Mathematik
+  "mathe/zahlen-bis-20": [["zwanzigerfeld", { feld: "20", modus: "anzahl" }], ["zahlenstrahl", { von: 0, bis: 20, schritt: 1, beschr: 5, modus: "ablesen" }, "0 bis 20"], ["paeckchen", { art: "vergleich20" }, "Vergleichen"]],
+  "mathe/zahlzerlegung": [["zahlenhaus", { dach: 10, stockwerke: 5 }], ["zwanzigerfeld", { feld: "10" }], ["paeckchen", { art: "zerlegen10" }, "Ergänzen bis 10"]],
+  "mathe/einspluseins": [["paeckchen", { aufbau: "entdecker", op: "+", bis: "20" }, "Entdecker-Päckchen"], ["rechendreieck", { max: 20 }], ["zahlenmauer", { max: 20 }], ["rechenquadrat", { max: 20 }]],
+  "mathe/zahlenraum-100": [["hundertertafel", { modus: "luecken" }], ["stellenwert", { stellen: "ZE" }], ["zahlenstrahl", { von: 0, bis: 100, schritt: 1, beschr: 10, modus: "ablesen" }, "0 bis 100"]],
+  "mathe/rechnen-bis-100": [["paeckchen", { aufbau: "entdecker", op: "+", bis: "100", schritt: "10" }, "Entdecker-Päckchen"], ["rechenstrich", { bis: "100" }], ["zahlenmauer", { max: 100 }], ["rechendreieck", { max: 100 }]],
+  "mathe/zahlenraum-1000": [["stellenwert", { stellen: "HZE" }], ["zahlenstrahl", { von: 0, bis: 1000, schritt: 10, beschr: 10, modus: "ablesen" }, "0 bis 1000"], ["paeckchen", { art: "pm1000" }, "Plus und Minus"]],
+  "mathe/zahlenraum-million": [["stellenwert", { stellen: "HTZTTHZE" }], ["paeckchen", { art: "runden" }, "Runden"], ["zahlenstrahl", { von: 0, bis: 100000, schritt: 1000, beschr: 10, modus: "ablesen" }, "bis 100 000"]],
+  "mathe/einmaleins": [["paeckchen", { aufbau: "entdecker", op: "·", bis: "100" }, "Entdecker-Päckchen"], ["rechentabelle", { op: "·", max: 10, maxL: 10 }], ["hundertertafel", { modus: "reihe", reihe: 4 }, "Reihe anmalen"]],
+  "mathe/division": [["paeckchen", { art: "geteilt" }, "Geteiltaufgaben"], ["paeckchen", { art: "rest" }, "Teilen mit Rest"]],
+  "mathe/halbschriftlich": [["paeckchen", { art: "halbschr" }, "Halbschriftlich"], ["rechenstrich", { bis: "1000" }]],
+  "mathe/schriftliche-addition": [["schriftlich", { op: "+", stellen: "3" }], ["schriftlich", { op: "+", aufbau: "umkehr", stellen: "3" }, "Umkehrzahlen"]],
+  "mathe/schriftliche-subtraktion": [["schriftlich", { op: "−", stellen: "3" }], ["schriftlich", { op: "−", aufbau: "umkehr", stellen: "3" }, "Umkehrzahlen"]],
+  "mathe/schriftliche-multiplikation": [["schriftlich", { op: "·", stellen: "3" }]],
+  "mathe/schriftliche-division": [["schriftlich", { op: ":", stellen: "3" }]],
+  "mathe/zahlenmauern": [["zahlenmauer", { aufbau: "entdecken" }, "Entdecken"], ["zahlenmauer", { aufbau: "ziel" }, "Deckstein"], ["zahlenmauer", { aufbau: "umordnen" }, "Umordnen"]],
+  "mathe/rechengesetze": [["rechenquadrat", { aufbau: "entdecken" }, "Operativ verändern"], ["paeckchen", { art: "vergleichterm" }, "Aufgaben vergleichen"]],
+  "mathe/geld": [["geld", { modus: "zaehlen" }], ["geld", { modus: "wechsel" }, "Rückgeld"], ["paeckchen", { art: "geld" }, "Euro und Cent"]],
+  "mathe/laengen": [["paeckchen", { art: "laenge" }, "Meter und Zentimeter"], ["sachaufgabe", { modus: "loesen" }]],
+  "mathe/gewichte": [["paeckchen", { art: "gewicht" }, "Kilogramm und Gramm"], ["sachaufgabe", { modus: "loesen" }]],
+  "mathe/hohlmasse": [["sachaufgabe", { modus: "loesen" }]],
+  "mathe/zeit-uhr": [["uhr", { modus: "ablesen" }], ["uhr", { modus: "zeichnen" }, "Zeiger zeichnen"], ["uhr", { modus: "spanne" }, "Zeitspanne"]],
+  "mathe/sachaufgaben": [["sachaufgabe", { modus: "loesen" }], ["sachaufgabe", { modus: "frage" }, "Frage finden"], ["sachaufgabe", { modus: "zuviel" }, "Überflüssiges streichen"]],
+  "mathe/daten-diagramme": [["daten", { modus: "strichliste" }], ["daten", { modus: "diagramm" }, "Diagramm zeichnen"], ["daten", { modus: "lesen" }, "Diagramm lesen"]],
+  "mathe/zufall": [["zufall", { modus: "saeckchen" }], ["zufall", { modus: "rad" }, "Glücksrad"], ["zufall", { modus: "wuerfeln" }, "Würfelexperiment"]],
+  "mathe/kombinatorik": [["sachaufgabe", { modus: "loesen" }]],
+  "mathe/wuerfelgebaeude": [["wuerfelbau", { modus: "bauplan" }], ["wuerfelbau", { modus: "zaehlen" }, "Würfel zählen"]],
+  "mathe/muster-folgen": [["muster", { modus: "formen" }], ["muster", { modus: "zahlen" }, "Zahlenfolgen"], ["muster", { modus: "wachsend" }, "Wachsende Muster"]],
+  "mathe/symmetrie": [["punktfeld", { achse: "senkrecht", modus: "spiegeln" }], ["punktfeld", { achse: "senkrecht", modus: "finden" }, "Achse finden"]],
+  "mathe/vergroessern-parkette": [["punktfeld", { achse: "keine" }, "Karoraster"]],
+  "mathe/geodreieck-zirkel": [["punktfeld", { achse: "zwei" }, "Zwei Achsen"]],
+  "mathe/umfang-flaeche": [["punktfeld", { achse: "keine" }, "Karoraster"]],
+  "mathe/teilbarkeit": [["hundertertafel", { modus: "reihe", reihe: 3 }, "Reihe anmalen"], ["hundertertafel", { modus: "muster", mart: "vielfache", reihe: 5 }, "Muster"]],
+  "mathe/roemische-zahlen": [["zuordnen", { text: "I = 1\nV = 5\nX = 10\nL = 50\nC = 100\nXII = 12\nXIV = 14" }, "Römische Zahlen"]],
+  "mathe/zuordnungen": [["sachaufgabe", { modus: "loesen" }]],
+  // Deutsch
+  "deutsch/rechtschreibstrategien": [["rechtschreibung", { modus: "verlaengern" }], ["rechtschreibung", { modus: "ableiten" }, "Ableiten"]],
+  "deutsch/wortfamilien": [["rechtschreibung", { modus: "wortfamilie" }, "Wortfamilie"]],
+  "deutsch/s-laute": [["sortieren", { art: "muster", muster: ["ß", "Doppelkonsonant"] }, "ß und ss"]],
+  "deutsch/doppelkonsonant-dehnung": [["sortieren", { art: "muster", muster: ["Doppelkonsonant", "ie", "ck"] }, "Rechtschreibmuster"]],
+  "deutsch/grossschreibung": [["fehlertext", {}], ["sortieren", { art: "silben" }, "Nach Silben"]],
+  "deutsch/nomen": [["tabelle", {}, "Einzahl und Mehrzahl"], ["abc", {}]],
+  "deutsch/verben": [LT("Der Hund [bellt] laut. Die Kinder [spielen] im Garten. Mama [liest] ein Buch. Wir [singen] ein Lied.")],
+  "deutsch/adjektive": [LT("Der Elefant ist [groß]. Die Maus ist [klein]. Die Zitrone schmeckt [sauer]. Der Schnee ist [kalt].")],
+  "deutsch/pronomen": [LT("Lena malt ein Bild. [Sie] malt eine Sonne. Tim und Ben spielen. [Sie] spielen Fußball. Der Hund bellt. [Er] ist laut.")],
+  "deutsch/satzglieder": [["satzbau", {}]], "deutsch/satzarten": [["satzbau", {}]],
+  "deutsch/satzzeichen": [["fehlertext", {}]],
+  "deutsch/woerterbuch": [["abc", {}]],
+  "deutsch/anlaute": [["anlaut", { modus: "anlaut" }, "Anlaut finden"], ["anlaut", { modus: "woerter" }, "Wörter lesen"]],
+  "deutsch/lesen-lernen": [["anlaut", { modus: "woerter" }, "Wörter lesen"], ["silben", {}]],
+  "deutsch/handschrift": [["linien", { z: 6 }]],
+  "deutsch/sachtexte": [["lesetext", { text: "maulwurf" }]], "deutsch/lesestrategien": [["lesetext", { text: "igel" }]],
+  "deutsch/kinderbuch": [["steckbrief", { art: "buch" }], ["lesetext", { text: "neu" }]],
+  "deutsch/maerchen": [["lesetext", { text: "hase" }]], "deutsch/fabeln-sagen": [["lesetext", { text: "hase" }]],
+  "deutsch/erzaehlung-schreiben": [["schreibplan", { art: "wfragen" }]], "deutsch/erzaehlen": [["schreibplan", { art: "wfragen" }]],
+  "deutsch/kreatives-schreiben": [["schreibplan", { art: "elfchen" }], ["schreibplan", { art: "akrostichon" }, "Akrostichon"]],
+  "deutsch/gedichte": [["schreibplan", { art: "elfchen" }], ["schreibplan", { art: "akrostichon" }, "Akrostichon"]],
+  "deutsch/brief": [["schreibplan", { art: "brief" }]], "deutsch/schreibprozess": [["schreibplan", { art: "textlupe" }, "Textlupe"]],
+  // Sachunterricht und Schulgarten
+  "sachunterricht/voegel": [["steckbrief", { art: "tier" }], ["daten", { thema: "vogel", modus: "strichliste" }, "Vögel zählen"], ["schreibplan", { art: "elfchen", thema: "Vogel", wort: "VOGEL" }, "Vogel-Elfchen"]],
+  "sachunterricht/wald": [["steckbrief", { art: "tier" }], ["steckbrief", { art: "pflanze", name: "" }, "Baum"]],
+  "sachunterricht/baeume": [["steckbrief", { art: "pflanze" }, "Baum"]],
+  "sachunterricht/wiese": [["lesetext", { text: "loewenzahn" }], ["lesetext", { text: "maulwurf" }], ["steckbrief", { art: "pflanze" }]],
+  "sachunterricht/insekten-bienen": [["lesetext", { text: "bienen" }], ["steckbrief", { art: "tier" }]],
+  "sachunterricht/haus-nutztiere": [["steckbrief", { art: "tier" }], ["daten", { thema: "tier", modus: "diagramm" }, "Lieblingstiere"]],
+  "sachunterricht/tiere-winter": [["lesetext", { text: "igel" }], ["steckbrief", { art: "tier" }]],
+  "sachunterricht/gewaesser": [["lesetext", { text: "teich" }], ["steckbrief", { art: "tier" }]],
+  "sachunterricht/wasser": [["lesetext", { text: "wasser" }], ["forscherbogen", { versuch: "verdunsten" }], ["forscherbogen", { versuch: "loesen" }, "Was löst sich?"]],
+  "sachunterricht/wetter": [["daten", { thema: "wetter", modus: "strichliste" }, "Wetter beobachten"], ["forscherbogen", { versuch: "verdunsten" }]],
+  "sachunterricht/schwimmen-sinken": [["forscherbogen", { versuch: "schwimmen" }]],
+  "sachunterricht/magnetismus": [["forscherbogen", { versuch: "magnet" }]],
+  "sachunterricht/luft": [["forscherbogen", { versuch: "luft" }]],
+  "sachunterricht/stoffe": [["forscherbogen", { versuch: "loesen" }]],
+  "sachunterricht/pflanzen-wachstum": [["forscherbogen", { versuch: "keimen" }], ["steckbrief", { art: "pflanze" }]],
+  "sachunterricht/fruehblueher": [["steckbrief", { art: "pflanze" }]], "sachunterricht/nutzpflanzen": [["steckbrief", { art: "pflanze" }]],
+  "sachunterricht/schulweg": [["daten", { thema: "weg", modus: "strichliste" }, "Schulweg"]],
+  "sachunterricht/ernaehrung": [["daten", { thema: "obst", modus: "diagramm" }, "Lieblingsobst"]],
+  "sachunterricht/klassengemeinschaft": [["lesetext", { text: "neu" }], ["steckbrief", { art: "ich" }]],
+  "sachunterricht/vielfalt": [["lesetext", { text: "neu" }], ["steckbrief", { art: "ich" }]],
+  "sachunterricht/lebensgeschichte": [["steckbrief", { art: "ich" }]],
+  "sachunterricht/zeit-kalender": [["uhr", { modus: "ablesen" }]],
+  "schulgarten/aussaat-keimung": [["forscherbogen", { versuch: "keimen" }]],
+  "schulgarten/kraeuter-wildpflanzen": [["lesetext", { text: "loewenzahn" }], ["steckbrief", { art: "pflanze" }]],
+  "schulgarten/blumen-zierpflanzen": [["steckbrief", { art: "pflanze" }]], "schulgarten/obst-beeren": [["steckbrief", { art: "pflanze" }]],
+  "schulgarten/gemueseanbau": [["steckbrief", { art: "pflanze" }]], "schulgarten/nuetzlinge": [["steckbrief", { art: "tier" }]],
+  // Werken
+  "werken/praesentieren-bewerten": [["selbst", { text: "So gut ist mein Werkstück gelungen:", art: "sterne" }]],
+};
+
+const ohneHtml = h => AB.ausHtml ? AB.ausHtml(String(h || "")).replace(/\*\*|__|==/g, "").replace(/\*/g, "") : String(h || "").replace(/<[^>]+>/g, "");
+const einWort = w => /^[A-Za-zÄÖÜäöüß]{3,15}$/.test(w);
+const kurzHinweis = h => { h = ohneHtml(h).replace(/\s+/g, " ").trim(); const s = h.split(/[;.(]/)[0].trim(); return (s.length > 6 ? s : h).slice(0, 70); };
+
+function vorschlaege(t) {
+  const key = t.fach + "/" + t.id, out = [];
+  const name = typ => B[typ]?.name || typ;
+  const add = (typ, d = {}, unter = "") => { if (B[typ]) out.push({ typ, d, unter }); };
+  const ws = (t.wortschatz || []).map(w => ({ w: ohneHtml(w.wort).replace(/\s*\(.*?\)\s*/g, " ").replace(/^(der|die|das)\s+/i, "").trim(), h: kurzHinweis(w.erkl) })).filter(p => p.w && p.h);
+  const fach = ws.filter(p => einWort(p.w) && AB.wNorm(p.w) !== AB.wNorm(p.h));
+  let themen = (WORTTHEMEN[key] || []).filter(id => AB.WORT.themen[id]);
+  const tName = themen.map(id => AB.WORT.themen[id].name).join(", ");
+  const tPaare = mischen(themen.flatMap(id => AB.WORT.themen[id].paare)).filter(p => einWort(p.w));
+
+  // 1. Fachspezifische Bausteine
+  for (const [typ, d, unter] of SPEZIAL[key] || []) add(typ, d, unter || "");
+  // 2. Rätsel mit den Wörtern des Themas
+  if (themen.length) {
+    add("kreuzwort", { quelle: "themen", themen, anzahl: 8, laenge: "alle" }, tName);
+    add("suchsel", { quelle: "themen", themen, anzahl: 8, laenge: "alle" }, tName);
+  } else if (fach.length >= 3) {
+    add("kreuzwort", { quelle: "eigen", text: fach.slice(0, 8).map(p => p.w + " = " + p.h).join("\n") }, "Fachwörter");
+    add("suchsel", { quelle: "eigen", woerter: fach.slice(0, 10).map(p => p.w).join(", ") }, "Fachwörter");
+  }
+  // 3. Fachwörter erklären
+  const verb = ws.filter(p => p.w.length <= 22 && p.h.length <= 34).slice(0, 6);
+  if (verb.length >= 3) add("zuordnen", { text: verb.map(p => p.w + " = " + p.h).join("\n") }, "Fachwörter");
+  // 4. Wörter des Themas üben
+  if (tPaare.length >= 6) {
+    const nomen = tPaare.filter(p => /^[A-ZÄÖÜ]/.test(p.w) && p.w.length <= 9).slice(0, 6).map(p => p.w);
+    if (nomen.length >= 4) add("buchstabensalat", { woerter: nomen.join(", ") }, tName);
+    if (!SPEZIAL[key]?.some(s => s[0] === "abc")) add("abc", { woerter: tPaare.slice(6, 12).map(p => p.w).join(", ") }, tName);
+  }
+  // 5. Werken: eigenes Werkstück einschätzen
+  if (t.fach === "werken" && !out.some(v => v.typ === "selbst")) add("selbst", { text: "So gut ist mein Werkstück gelungen:", art: "sterne" });
+  // 6. Nachdenken über das Gelernte
+  add("nachdenken", {});
+  return out.map(v => ({ ...v, name: name(v.typ) }));
+}
+
+/* Baustein mit Voreinstellungen erzeugen (wie im Editor) */
+function vorschlagBaustein(v) {
+  const def = B[v.typ];
+  const b = { id: AB.uid(), typ: v.typ, br: "1", ...(def.neu ? JSON.parse(JSON.stringify(def.neu())) : {}), ...JSON.parse(JSON.stringify(v.d)) };
+  if (def.anw !== undefined && b.anw === undefined) b.anw = def.anw;
+  if (def.gen) def.gen(b);
+  return b;
+}
+/* Vorschau als SVG in der Breite des Blatts */
+function vorschauSvg(b, doc) {
+  const s = doc.s, { W } = AB.masse(s), m = s.rand ?? 14, w = W - 2 * m;
+  const r = AB.rendere(b, { ...AB.ctxBasis(doc, false), w }, 1);
+  return { h: r.h, w, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 ${w + 4} ${r.h + 4}" style="fill:#16202b;stroke:none;stroke-width:0">${r.svg}</svg>` };
+}
+Object.assign(AB, { vorschlaege, vorschlagBaustein, vorschauSvg });
+})();
