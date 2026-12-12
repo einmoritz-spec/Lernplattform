@@ -828,6 +828,11 @@ function laden() {
   inp.click();
 }
 const dateiname = d => (d.s.titel || d.name || "Arbeitsblatt").replace(/[^\p{L}\p{N} _.-]+/gu, "").trim().replace(/\s+/g, " ") || "Arbeitsblatt";
+/* bleibt stehen, bis die Arbeit fertig ist (mit Drehkreis) */
+function arbeitet(t) {
+  const m = document.createElement("div"); m.className = "ab-meldung arbeitet"; m.innerHTML = `<span class="ab-dreh"></span>${esc(t)}`; document.body.appendChild(m);
+  return { fertig(t2) { if (t2) { m.classList.remove("arbeitet"); m.textContent = t2; setTimeout(() => m.classList.add("weg"), 1600); setTimeout(() => m.remove(), 2100); } else { m.classList.add("weg"); setTimeout(() => m.remove(), 400); } } };
+}
 function meldung(t) { const m = document.createElement("div"); m.className = "ab-meldung"; m.textContent = t; document.body.appendChild(m); setTimeout(() => m.classList.add("weg"), 1800); setTimeout(() => m.remove(), 2300); }
 
 /* ---------- Ausgabe-Auswahl (Blatt / mit Lösungen / nur Lösungen) ---------- */
@@ -862,14 +867,16 @@ function drucken(art) {
   setTimeout(() => window.print(), 60);
 }
 async function exportieren(wie, art) {
-  meldung(wie === "pdf" ? "PDF wird erstellt …" : "Word-Datei wird erstellt …");
+  const m = arbeitet(wie === "pdf" ? "PDF wird erstellt …" : "Word-Datei wird erstellt …");
+  await new Promise(r => setTimeout(r, 30));
   try {
     await app.ladeSkript("js/blatt/export.js");
     const blob = wie === "pdf" ? await AB.exportPdf(doc, seitenFuer(art)) : await AB.exportWord(doc, art);
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
     a.download = dateiname(doc) + (art === "loes" ? " Lösungen" : "") + (wie === "pdf" ? ".pdf" : ".docx"); a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-  } catch (e) { console.error(e); meldung("Export fehlgeschlagen."); }
+    m.fertig(wie === "pdf" ? "PDF ist fertig." : "Word-Datei ist fertig.");
+  } catch (e) { console.error(e); m.fertig(); meldung("Export fehlgeschlagen."); }
 }
 
 /* ---------- Neues Blatt / Vorlagen ---------- */
