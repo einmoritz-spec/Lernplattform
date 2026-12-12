@@ -66,6 +66,32 @@ let bibZu = lsGet("abBibZu", false), eigZu = lsGet("abEigZu", false);
 /* Menüband: aktiver Reiter, Datei-Ansicht, Zoom (0 = Seitenbreite) */
 let reiter = lsGet("abReiter", "start"), kontextReiter = false, dateiSeite = null, zoom = lsGet("abZoom", 0);
 let restFelder = [], bandPop = null;
+/* Tablet/Handy: Bausteine und Optionen als Schubladen, Menüband am Handy als aufklappendes Feld */
+let bibAuf = false, eigAuf = false, bandAuf = false;
+const istSchmal = () => innerWidth <= 1100, istHandy = () => innerWidth <= 700;
+/* Auf Touch-Geräten bekommt der Editor die echte Gerätebreite (sonst Desktop-Ansicht mit 1280 px) */
+const VP_ALT = "width=1280", VP_MOBIL = "width=device-width, initial-scale=1, viewport-fit=cover";
+const mobilGeraet = () => screen.width < 1280 || matchMedia("(hover: none)").matches;
+function viewport(mobil) { const m = document.querySelector('meta[name="viewport"]'); if (!m) return; const v = mobil ? VP_MOBIL : VP_ALT; if (m.content !== v) m.content = v; }
+function layoutKlassen() {
+  const ed = $("#abEditor"); if (!ed) return;
+  const schmal = istSchmal(), handy = istHandy();
+  if (!schmal) { bibAuf = false; eigAuf = false; bandAuf = false; }
+  ed.classList.toggle("schmal", schmal); ed.classList.toggle("handy", handy);
+  ed.classList.toggle("bib-zu", !schmal && bibZu); ed.classList.toggle("eig-zu", !schmal && eigZu);
+  ed.classList.toggle("bib-auf", schmal && bibAuf); ed.classList.toggle("eig-auf", schmal && eigAuf);
+  const r = $("#abRahmen"); r?.classList.toggle("schmal", schmal); r?.classList.toggle("handy", handy); r?.classList.toggle("band-auf", handy && bandAuf);
+}
+function bibUmschalten(an = undefined) {
+  if (istSchmal()) { bibAuf = an ?? !bibAuf; if (bibAuf) eigAuf = false; }
+  else { bibZu = an === undefined ? !bibZu : !an; lsSet("abBibZu", bibZu); }
+  layoutKlassen(); planeRender();
+}
+function eigUmschalten(an = undefined) {
+  if (istSchmal()) { eigAuf = an ?? !eigAuf; if (eigAuf) { bibAuf = false; bandAuf = false; } }
+  else { eigZu = an === undefined ? !eigZu : !an; lsSet("abEigZu", eigZu); }
+  layoutKlassen(); baueBand(); planeRender();
+}
 
 /* ---------- Verlauf ---------- */
 const H = () => { if (!hist.has(doc.id)) hist.set(doc.id, { u: [], r: [] }); return hist.get(doc.id); };
@@ -126,6 +152,7 @@ async function zeige(a, teil) {
   if (wahl && !doc.bs.find(b => b.id === wahl)) wahl = null;
   document.body.classList.toggle("ab-geteilt", geteilt);
   document.body.classList.add("ab-modus");
+  viewport(mobilGeraet());
   app.kopf(""); app.unterleiste("");
   const h = app.haupt();
   h.innerHTML = `<div class="ab-rahmen" id="abRahmen">
@@ -133,8 +160,11 @@ async function zeige(a, teil) {
     <div class="ab-editor ${bibZu ? "bib-zu" : ""} ${eigZu ? "eig-zu" : ""}" id="abEditor">
     <aside class="ab-bib" id="abBib"></aside>
     <div class="ab-mitte" id="abMitte"><div class="ab-seiten" id="abSeiten"></div></div>
-    <aside class="ab-eig" id="abEig"></aside></div>
+    <aside class="ab-eig" id="abEig"></aside>
+    <div class="ab-schleier" id="abSchleier"></div>
+    ${geteilt ? "" : `<button class="ab-fab" id="abFab" aria-label="Bausteine">${IC.plus}</button>`}</div>
     <div class="ab-datei" id="abDatei" hidden></div></div>`;
+  layoutKlassen();
   baueKopf(); baueBib(); zeigeEig(); zeichne();
   binden();
   if (dateiSeite) dateiZeigen(dateiSeite);
@@ -143,8 +173,14 @@ function weg() {
   if (tastenAn) { document.removeEventListener("keydown", tasten, true); window.removeEventListener("resize", groesse); tastenAn = false; }
   bandPop?.zu();
   document.body.classList.remove("ab-geteilt", "ab-modus", "kopf-zeigen");
+  viewport(false);
 }
-function groesse() { planeRender(); if (!geteilt) zeigeEig(); }
+let groesseVorher = "";
+function groesse() {
+  const art = istHandy() ? "h" : istSchmal() ? "s" : "d";
+  if (art !== groesseVorher) { groesseVorher = art; layoutKlassen(); }
+  planeRender(); if (!geteilt) zeigeEig();
+}
 function migrieren(d) { // ältere Einträge (z, Lineatur „Blatt“) bleiben gültig
   d.frei ||= []; d.s.kopf ||= { name: true, datum: true };
   for (const b of d.bs) if (!b.id) b.id = uid();
@@ -182,11 +218,13 @@ function baueReiter() {
   const r = $("#abReiter"); if (!r) return;
   const kn = kontextName();
   if (!kn) kontextReiter = false;
-  r.innerHTML = `<button class="ab-reiter-datei" data-reiter="datei">Datei</button>` + REITER.map(([v, n]) => `<button data-reiter="${v}" class="${!kontextReiter && reiter === v ? "an" : ""}">${n}</button>`).join("")
-    + (kn ? `<button data-reiter="kontext" class="kontext ${kontextReiter ? "an" : ""}">${esc(kn)}</button>` : "");
+  const an = v => (!istHandy() || bandAuf) && (v === "kontext" ? kontextReiter : !kontextReiter && reiter === v);
+  r.innerHTML = `<button class="ab-reiter-datei" data-reiter="datei">Datei</button>` + REITER.map(([v, n]) => `<button data-reiter="${v}" class="${an(v) ? "an" : ""}">${n}</button>`).join("")
+    + (kn ? `<button data-reiter="kontext" class="kontext ${an("kontext") ? "an" : ""}">${esc(kn)}</button>` : "");
 }
-function reiterWechseln(v) {
+function reiterWechseln(v, tippen) {
   bandPop?.zu();
+  if (istHandy() && tippen) { const jetzt = kontextReiter ? "kontext" : reiter; bandAuf = !(bandAuf && jetzt === v); layoutKlassen(); }
   if (v === "kontext") kontextReiter = true;
   else { reiter = v; kontextReiter = false; lsSet("abReiter", v); }
   baueReiter(); baueBand(); panelZeigen(); planeRender();
@@ -258,7 +296,7 @@ function baueBand() {
     const pz = Math.round(kBerechnen() / MM_PX * 100);
     h = G("Zoom", `<button class="ab-ik" data-band="zoom:-" data-tip="Verkleinern">${IC.lupeKlein}</button><span class="ab-zoomwert">${pz} %</span><button class="ab-ik" data-band="zoom:+" data-tip="Vergrößern">${IC.lupe}</button>`
         + gross(`data-band="zoom:0"`, IC.breite, "Seitenbreite", !zoom) + gross(`data-band="zoom:1"`, IC.hochf, "100 %", zoom === 1))
-      + G("Leisten", schalt(`data-band="bib"`, IC.leiste, "Bausteine", !bibZu))
+      + G("Leisten", schalt(`data-band="bib"`, IC.leiste, "Bausteine", istSchmal() ? bibAuf : !bibZu))
       + G("Lösungen", schalt(`data-band="loes"`, IC.auge, "Lösungen zeigen", zeigeLoes));
   }
   band.innerHTML = h;
@@ -282,11 +320,11 @@ function kontextBand(band, A) {
       + (hat("breite") ? G("Breite", `<button class="ab-gross" data-band="breite">${IC.breite}<span>${brName}${bf < .999 ? " · " + ({ links: "links", mitte: "Mitte", rechts: "rechts" }[d.pos || "links"]) : ""}${IC.pfeil}</span></button>`) : "")
       + (A.istB && !A.frei ? G("Anordnen", `<div class="ab-ik-raster"><button class="ab-ik" data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button class="ab-ik" data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button class="ab-ik" data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button></div>`) : "")
       + (A.frei ? G("Anordnen", `<button class="ab-gross" data-a="freiweg">${IC.muell}<span>Löschen</span></button>`) : "")
-      + (restFelder.length ? G("Optionen", `<button class="ab-gross ${eigZu ? "" : "an"}" data-band="optionen">${IC.optionen}<span>Weitere Optionen</span></button>`) : "");
+      + (restFelder.length ? G("Optionen", `<button class="ab-gross ${(istSchmal() ? eigAuf : !eigZu) ? "an" : ""}" data-band="optionen">${IC.optionen}<span>Weitere Optionen</span></button>`) : "");
   };
   let n = schnell.length;
   male(n);
-  while (n > 0 && band.scrollWidth > band.clientWidth + 1) male(--n);
+  if (!istHandy()) while (n > 0 && band.scrollWidth > band.clientWidth + 1) male(--n);
   bindeFelder(band, d, A.istB);
 }
 const anwBand = d => `<div class="ab-richbox ab-band-anw"><div class="ab-ce" contenteditable="true" spellcheck="true" data-k="anw">${zuRichHtml(d.anw)}</div>
@@ -351,8 +389,8 @@ function bandAktion(a, el) {
   else if (a === "loes") { zeigeLoes = !zeigeLoes; leisteZustand(); zeichne(); }
   else if (a === "nummern" || a === "seitenzahl" || a === "loch") setzeS(a, !s[a]);
   else if (a.startsWith("format:")) setzeS("format", a.slice(7));
-  else if (a === "bib") { bibZu = !bibZu; lsSet("abBibZu", bibZu); $("#abEditor").classList.toggle("bib-zu", bibZu); baueBand(); planeRender(); }
-  else if (a === "optionen") { eigZu = !eigZu; lsSet("abEigZu", eigZu); $("#abEditor").classList.toggle("eig-zu", eigZu); baueBand(); planeRender(); }
+  else if (a === "bib") { if (istHandy()) bandAuf = false; bibUmschalten(); baueBand(); }
+  else if (a === "optionen") eigUmschalten();
   else if (a.startsWith("zoom:")) {
     const v = a.slice(5), jetzt = kBerechnen() / MM_PX;
     zoom = v === "+" ? Math.min(3, Math.round(jetzt * 10 + 1) / 10) : v === "-" ? Math.max(.4, Math.round(jetzt * 10 - 1) / 10) : +v;
@@ -384,7 +422,7 @@ function baueBib() {
   bib.onclick = e => {
     const kk = e.target.closest(".ab-kat-kopf");
     if (kk) { const kat = kk.parentElement; kat.classList.toggle("offen"); kat.classList.contains("offen") ? bibOffen.add(kat.dataset.kat) : bibOffen.delete(kat.dataset.kat); lsSet("abBibOffen", [...bibOffen]); return; }
-    if (e.target.closest(".ab-zuklapp, .ab-aufklapp")) { bibZu = !bibZu; lsSet("abBibZu", bibZu); $("#abEditor").classList.toggle("bib-zu", bibZu); planeRender(); }
+    if (e.target.closest(".ab-zuklapp, .ab-aufklapp")) bibUmschalten();
   };
   $$(".ab-bib-el", bib).forEach(el => el.onpointerdown = ev => ziehStart(ev, { neu: el.dataset.typ, el }));
 }
@@ -409,7 +447,7 @@ function zeichne() {
         ${st.b.id === wahl && !st.off && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">${esc(def?.name || "")}</span><button data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button></div>` : ""}</div>`;
     }).join("")}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
-    </div></div>`).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">Bausteine links anklicken oder auf das Blatt ziehen.</div>`);
+    </div></div>`).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
   inlinePos();
 }
 
@@ -418,6 +456,7 @@ const MM_PX = 96 / 25.4;
 function kBerechnen() {
   if (zoom) return zoom * MM_PX;
   const ed = $("#abEditor"), W = L?.W || (doc?.s?.format === "quer" ? 297 : 210);
+  if (istSchmal()) return Math.max(1, Math.min(4.3, ((ed?.clientWidth || innerWidth) - (istHandy() ? 20 : 48)) / W));
   const frei = (ed?.clientWidth || innerWidth) - (geteilt ? 0 : (bibZu ? 28 : 232) + 300) - 56;
   return Math.max(1.5, Math.min(4.3, frei / W));
 }
@@ -482,7 +521,7 @@ function ziehStart(ev, info) {
   const bewegen = m => {
     if (!aktiv) {
       if (Math.hypot(m.clientX - sx, m.clientY - sy) < 6) return;
-      if (info.neu && m.pointerType === "touch") return;
+      if (m.pointerType === "touch") return;
       aktiv = true; zieh = info;
       geist = document.createElement("div"); geist.className = "ab-geist";
       geist.textContent = info.neu ? B[info.neu].name : (B[doc.bs.find(b => b.id === info.id)?.typ]?.name || "");
@@ -495,10 +534,11 @@ function ziehStart(ev, info) {
     if (ziel) { ziel.seite.querySelector(".ab-treffer").appendChild(marke); marke.style.top = ziel.y + "px"; marke.hidden = false; }
     else marke.hidden = true;
   };
-  const ende = () => {
+  const ende = ev => {
     document.removeEventListener("pointermove", bewegen); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
     geist?.remove(); marke?.remove(); document.body.classList.remove("ab-zieht"); zieh = null;
-    if (!aktiv) { info.klick?.(); if (info.neu) einfuegen(neuerBaustein(info.neu)); return; }
+    if (ev?.type === "pointercancel" || (!aktiv && Math.hypot(ev.clientX - sx, ev.clientY - sy) > 10)) return; // gescrollt
+    if (!aktiv) { info.klick?.(); if (info.neu) { einfuegen(neuerBaustein(info.neu)); if (istSchmal()) bibUmschalten(false); } return; }
     if (!ziel) return;
     if (info.neu) einfuegen(neuerBaustein(info.neu), ziel.index);
     else {
@@ -557,7 +597,7 @@ let letzteWahl = null;
 function zeigeEig() {
   if (!$("#abEig")) return;
   const sel = wahlFrei ? "f:" + wahlFrei : wahl;
-  if (sel !== letzteWahl) { letzteWahl = sel; kontextReiter = !!sel; bandPop?.zu(); }
+  if (sel !== letzteWahl) { letzteWahl = sel; kontextReiter = !!sel; bandPop?.zu(); if (eigAuf) { eigAuf = false; layoutKlassen(); } }
   if (geteilt) { $("#abEditor").classList.add("eig-weg"); return; }
   baueReiter(); baueBand(); panelZeigen();
 }
@@ -909,7 +949,7 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "linStandard") { merken(); for (const x of ["ob", "mi", "un", "ab"]) delete doc.s["lm" + (doc.s.lin || "2") + x]; geaendert(true); }
     else if (def?.aktion?.[a]) { merken(); def.aktion[a](d); geaendert(true); }
   }
-  $$(".ab-zuklapp, .ab-aufklapp", box).forEach(bt => bt.onclick = () => { eigZu = !eigZu; lsSet("abEigZu", eigZu); $("#abEditor").classList.toggle("eig-zu", eigZu); planeRender(); });
+  $$(".ab-zuklapp, .ab-aufklapp", box).forEach(bt => bt.onclick = () => eigUmschalten());
 }
 
 /* Mehrfachauswahl der Themen: Gruppen einklappbar (zu), Suche über alles */
@@ -1119,7 +1159,7 @@ async function neuesBlatt(i) { const d = await ABSpeicher.neu(vorlageDoc(i)); wa
 function binden() {
   $("#abKopf").onclick = e => {
     const b = e.target.closest("button, a"); if (!b) return;
-    if (b.dataset.reiter) { if (b.dataset.reiter === "datei") dateiZeigen("blaetter"); else reiterWechseln(b.dataset.reiter); return; }
+    if (b.dataset.reiter) { if (b.dataset.reiter === "datei") dateiZeigen("blaetter"); else reiterWechseln(b.dataset.reiter, true); return; }
     if (b.dataset.typ) { einfuegen(neuerBaustein(b.dataset.typ)); return; }
     if (b.dataset.band) { bandAktion(b.dataset.band, b); return; }
     switch (b.id) {
@@ -1135,6 +1175,10 @@ function binden() {
       case "abSchliessen": location.hash = "#/"; break;
     }
   };
+  $("#abFab")?.addEventListener("click", () => { bandAuf = false; bibUmschalten(); });
+  $("#abSchleier").onclick = () => { bibAuf = false; eigAuf = false; layoutKlassen(); baueBand(); planeRender(); };
+  // Handy: Tippen aufs Blatt klappt das Menüband wieder zu
+  $("#abMitte").addEventListener("pointerdown", () => { if (bandAuf) { bandAuf = false; layoutKlassen(); baueReiter(); } }, true);
   const seiten = $("#abSeiten");
   seiten.addEventListener("pointerdown", e => {
     if (geteilt) return;
