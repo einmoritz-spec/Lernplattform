@@ -30,6 +30,7 @@ assets/                 Icon und Schriften (selbst gehostet)
 sw.js, manifest.webmanifest   Offline-Nutzung und „Zum Startbildschirm hinzufügen“
 tools/index.mjs         zählt Übungen, baut Suchindex und Dateiliste neu
 tools/pruefen.mjs       prüft alle Inhaltsdateien auf typische Fehler
+tools/lernpfad-pruefen.mjs  prüft data/lernpfad.json (jeder Eintrag einer Klasse genau einmal im Lernpfad)
 ```
 
 ## Inhalte bearbeiten
