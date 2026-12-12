@@ -1,0 +1,24 @@
+"""Schreibt alle Portal-Illustrationen nach bilder/."""
+import sys
+from pathlib import Path
+import bilder_mathe, bilder_deutsch, bilder_su, bilder_gross, bilder_sg
+ROOT = Path(__file__).resolve().parent.parent / "bilder"
+n = 0
+for modul, ordner in [(bilder_mathe, "mathe"), (bilder_deutsch, "deutsch"), (bilder_su, "sachunterricht"), (bilder_gross, ""), (bilder_sg, "schulgarten")]:
+    for name, inhalt in modul.B.items():
+        if not inhalt:
+            continue
+        if ordner == "":
+            ziel = ROOT / (name + ".svg") if name in ("logo", "icon", "held") or name.startswith("start-") else None
+            if ziel is None:
+                fach = "mathe" if name in ("koerper-uebersicht", "figuren-uebersicht", "wuerfelnetze", "vierecke") else \
+                       "deutsch" if name in ("schreibprozess-gross", "satzglieder-gross") else "sachunterricht"
+                ziel = ROOT / fach / (name + ".svg")
+        elif name.startswith("start-"):
+            ziel = ROOT / (name + ".svg")
+        else:
+            ziel = ROOT / ordner / (name + ".svg")
+        ziel.parent.mkdir(parents=True, exist_ok=True)
+        ziel.write_text(inhalt, encoding="utf-8")
+        n += 1
+print(n, "Bilder")

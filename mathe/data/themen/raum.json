@@ -1,0 +1,360 @@
+{
+  "id": "raum",
+  "titel": "Raum und Form",
+  "themen": [
+    {
+      "id": "grundbegriffe-und-abbildungen",
+      "jahrgang": "5-6",
+      "titel": "Grundbegriffe und Abbildungen",
+      "inhalte": "Lagebeziehungen, Winkel, Symmetrie, Verschiebung, Drehung",
+      "module": [
+        {
+          "titel": "Drehung",
+          "art": "trainer",
+          "id": "drehung"
+        },
+        {
+          "titel": "Koordinatensystem",
+          "art": "trainer",
+          "id": "koordinaten"
+        },
+        {
+          "titel": "Strecken, Geraden, Abstand",
+          "art": "trainer",
+          "id": "linien"
+        },
+        {
+          "titel": "Symmetrie und Kongruenz",
+          "art": "trainer",
+          "id": "symmetrie"
+        },
+        {
+          "titel": "Geometrie",
+          "art": "werkzeug"
+        },
+        {
+          "titel": "Winkel erkennen und berechnen",
+          "art": "trainer",
+          "id": "winkelarten"
+        },
+        {
+          "titel": "Abbildungen im Koordinatensystem",
+          "art": "trainer",
+          "id": "abbildungen"
+        }
+      ]
+    },
+    {
+      "id": "umfang-flaeche-volumen",
+      "jahrgang": "5-6",
+      "titel": "Umfang, Fläche, Volumen",
+      "inhalte": "Rechteck, Quader, Netze, Schrägbilder",
+      "module": [
+        {
+          "titel": "Flächen und Volumen",
+          "art": "trainer",
+          "id": "flaechen56"
+        },
+        {
+          "titel": "Körper und Netze",
+          "art": "trainer",
+          "id": "koerper56"
+        },
+        {
+          "titel": "Parallelogramm und Trapez",
+          "art": "trainer",
+          "id": "parallelogramm"
+        },
+        {
+          "titel": "Prisma",
+          "art": "trainer",
+          "id": "prisma56"
+        },
+        {
+          "titel": "Würfelgebäude",
+          "art": "trainer",
+          "id": "wuerfel"
+        }
+      ]
+    },
+    {
+      "id": "winkelbeziehungen",
+      "jahrgang": "5-6",
+      "titel": "Winkelbeziehungen",
+      "inhalte": "Neben-, Scheitel-, Stufen-, Wechselwinkel",
+      "module": [
+        {
+          "titel": "Winkelbeziehungen",
+          "art": "trainer",
+          "id": "winkelbeziehungen"
+        }
+      ]
+    },
+    {
+      "id": "dreiecke-und-vierecke",
+      "jahrgang": "5-6",
+      "titel": "Dreiecke und Vierecke",
+      "inhalte": "Arten, Kongruenz, Konstruktion, Winkelsummen",
+      "module": [
+        {
+          "titel": "Dreiecke konstruieren",
+          "art": "trainer",
+          "id": "dreieckskonstruktion"
+        },
+        {
+          "titel": "Vierecke",
+          "art": "trainer",
+          "id": "vierecke"
+        },
+        {
+          "titel": "Besondere Punkte im Dreieck",
+          "art": "trainer",
+          "id": "dreieckspunkte"
+        }
+      ]
+    },
+    {
+      "id": "kreise",
+      "jahrgang": "7-8",
+      "titel": "Kreise",
+      "inhalte": "Thales, Peripherie- und Zentriwinkel, Tangenten, Umfang und Fläche",
+      "module": [
+        {
+          "titel": "Umfang und Fläche",
+          "art": "trainer",
+          "id": "kreis"
+        },
+        {
+          "titel": "Kreisbogen und Kreisausschnitt",
+          "art": "trainer",
+          "id": "kreisteile"
+        },
+        {
+          "titel": "Thales und Umfangswinkel",
+          "art": "trainer",
+          "id": "kreiswinkel"
+        },
+        {
+          "titel": "Tangenten am Kreis",
+          "art": "trainer",
+          "id": "kreistangenten"
+        }
+      ]
+    },
+    {
+      "id": "koerper",
+      "jahrgang": "7-8",
+      "titel": "Körper",
+      "inhalte": "Netze, Schrägbild, Zweitafelbild; Prisma, Zylinder, Kegel, Pyramide, Kugel",
+      "module": [
+        {
+          "titel": "Körperberechnung",
+          "art": "trainer",
+          "id": "koerper"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-koerper"
+        },
+        {
+          "titel": "Pyramidenstumpf",
+          "art": "trainer",
+          "id": "pyramidenstumpf"
+        },
+        {
+          "titel": "3D",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "aehnlichkeit",
+      "jahrgang": "7-8",
+      "titel": "Ähnlichkeit",
+      "inhalte": "Streckenverhältnisse, zentrische Streckung, Strahlensätze",
+      "module": [
+        {
+          "titel": "Strahlensätze",
+          "art": "trainer",
+          "id": "strahlensaetze"
+        },
+        {
+          "titel": "Zentrische Streckung",
+          "art": "trainer",
+          "id": "streckung"
+        }
+      ]
+    },
+    {
+      "id": "satzgruppe-des-pythagoras",
+      "jahrgang": "7-8",
+      "titel": "Satzgruppe des Pythagoras",
+      "inhalte": "Pythagoras, Höhen- und Kathetensatz",
+      "module": [
+        {
+          "titel": "Pythagoras",
+          "art": "trainer",
+          "id": "pythagoras"
+        },
+        {
+          "titel": "Kathetensatz und Höhensatz",
+          "art": "trainer",
+          "id": "kathetensatz"
+        },
+        {
+          "titel": "Pythagoras: Umkehrung und im Raum",
+          "art": "trainer",
+          "id": "pythagoras2"
+        }
+      ]
+    },
+    {
+      "id": "trigonometrie",
+      "jahrgang": "9",
+      "titel": "Trigonometrie",
+      "inhalte": "sin, cos, tan im rechtwinkligen Dreieck, Sinus- und Kosinussatz",
+      "module": [
+        {
+          "titel": "Dreiecksberechnung",
+          "art": "trainer",
+          "id": "trigonometrie"
+        },
+        {
+          "titel": "Einheitskreis und Bogenmaß",
+          "art": "trainer",
+          "id": "einheitskreis"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-trigonometrie"
+        },
+        {
+          "titel": "Drehung um beliebige Winkel",
+          "art": "trainer",
+          "id": "drehwinkel"
+        },
+        {
+          "titel": "Dreiecksrechner",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "vektoren",
+      "jahrgang": "10",
+      "titel": "Vektoren",
+      "inhalte": "Koordinaten, Vektoroperationen, lineare Abhängigkeit, Skalar- und Vektorprodukt, Winkel",
+      "module": [
+        {
+          "titel": "Vektorrechnung",
+          "art": "trainer",
+          "id": "vektoren"
+        },
+        {
+          "titel": "Lineare Abhängigkeit",
+          "art": "trainer",
+          "id": "linabh"
+        },
+        {
+          "titel": "Vektorprodukt",
+          "art": "trainer",
+          "id": "vektorprodukt"
+        },
+        {
+          "titel": "Skalarprodukt und Winkel",
+          "art": "trainer",
+          "id": "skalarprodukt"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-vektoren"
+        },
+        {
+          "titel": "Fläche mit Determinante",
+          "art": "trainer",
+          "id": "determinante"
+        },
+        {
+          "titel": "Strecken teilen",
+          "art": "trainer",
+          "id": "strecketeilen"
+        },
+        {
+          "titel": "Matrizen",
+          "art": "trainer",
+          "id": "matrizen"
+        },
+        {
+          "titel": "3D",
+          "art": "werkzeug"
+        },
+        {
+          "titel": "Vektorrechner",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "geraden-und-ebenen",
+      "jahrgang": "11-12",
+      "titel": "Geraden und Ebenen",
+      "inhalte": "Parameter-, Normalen-, Koordinatenform, Lagebeziehungen, Abstände, Winkel",
+      "module": [
+        {
+          "titel": "Lagebeziehungen",
+          "art": "trainer",
+          "id": "lagebeziehungen"
+        },
+        {
+          "titel": "Schnittgerade zweier Ebenen",
+          "art": "trainer",
+          "id": "schnittgerade"
+        },
+        {
+          "titel": "Abstände",
+          "art": "trainer",
+          "id": "abstaende"
+        },
+        {
+          "titel": "Ebenenformen umwandeln",
+          "art": "trainer",
+          "id": "ebenenformen"
+        },
+        {
+          "titel": "3D",
+          "art": "werkzeug"
+        },
+        {
+          "titel": "Vektorrechner",
+          "art": "werkzeug"
+        }
+      ]
+    },
+    {
+      "id": "kreise-in-koordinaten",
+      "jahrgang": "11-12",
+      "titel": "Kreise in Koordinaten",
+      "inhalte": "Kreisgleichung, Lage Punkt–Kreis und Gerade–Kreis",
+      "module": [
+        {
+          "titel": "Kreisgleichung",
+          "art": "trainer",
+          "id": "kreisgleichung"
+        },
+        {
+          "titel": "Kugeln im Raum",
+          "art": "trainer",
+          "id": "kugel"
+        },
+        {
+          "titel": "Tangenten an Kreise",
+          "art": "trainer",
+          "id": "kreistangente"
+        }
+      ]
+    }
+  ]
+}

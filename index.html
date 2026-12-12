@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lernplattform</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<script>
+  // Öffnet das zuletzt benutzte Fach (sonst Mathe)
+  let f = 'mathe';
+  try { f = localStorage.getItem('lernplattform:fach') || f; } catch {}
+  if (!['mathe', 'englisch', 'grundschule'].includes(f)) f = 'mathe';
+  location.replace(f + '/' + location.hash);
+</script>
+</head>
+<body></body>
+</html>

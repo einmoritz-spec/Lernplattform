@@ -1,0 +1,52 @@
+// Fach-Auswahl der Lernplattform: kleiner Pfeil neben dem Logo, öffnet die Liste der Fächer.
+// Einbinden: <script src="../gemeinsam/fachwahl.js" data-fach="mathe" defer></script>
+// Das Logo-Element im Kopf trägt das Attribut data-fachwahl.
+(() => {
+  const FAECHER = [
+    { id: 'mathe', name: 'Mathe', logo: `<svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#0f172a"/><path d="M6.00 24.00C6.65 18.03 7.29 14.60 7.94 12.67C8.47 11.06 9.01 10.50 9.55 10.50C10.41 10.50 11.27 11.91 12.13 13.31C13.42 15.42 14.71 17.36 16.00 17.36C17.29 17.36 18.58 15.42 19.87 13.31C20.73 11.91 21.59 10.50 22.45 10.50C22.99 10.50 23.53 11.06 24.06 12.67C24.71 14.60 25.35 18.03 26.00 24.00" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="17.36" r="2.2" fill="#38bdf8"/></svg>` },
+    { id: 'englisch', name: 'Englisch', logo: `<svg viewBox="0 0 64 64"><path d="M10 6h44a6 6 0 0 1 6 6v30a6 6 0 0 1-6 6H26l-12 10V48h-4a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z" fill="#e8493a"/><text x="32" y="36" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="24" fill="#fff">EN</text></svg>` },
+    { id: 'grundschule', name: 'Grundschule', logo: `<svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#2d6cdf"/><g transform="rotate(45 16 16)"><rect x="13" y="5" width="6" height="16" rx="1" fill="#fff"/><rect x="13" y="5" width="6" height="3.2" rx="1" fill="#f6c445"/><path d="M13 21h6l-3 5.5z" fill="#fff"/><path d="M15 24.2h2l-1 1.9z" fill="#0f172a"/></g></svg>` },
+  ];
+  const skript = document.currentScript;
+  const fach = skript?.dataset.fach;
+  try { localStorage.setItem('lernplattform:fach', fach); } catch { /* privat */ }
+
+  const los = () => {
+    const logo = document.querySelector('[data-fachwahl]');
+    if (!logo) return;
+    logo.classList.add('fw-marke');
+
+    const huelle = document.createElement('div');
+    huelle.className = 'fw-wahl';
+    logo.replaceWith(huelle);
+    huelle.append(logo);
+    const knopf = document.createElement('button');
+    knopf.className = 'fw-knopf';
+    knopf.type = 'button';
+    knopf.setAttribute('aria-label', 'Fach wechseln');
+    knopf.setAttribute('aria-haspopup', 'true');
+    knopf.innerHTML = '<svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg>';
+    huelle.append(knopf);
+
+    const menue = document.createElement('nav');
+    menue.className = 'fw-menue';
+    menue.hidden = true;
+    menue.innerHTML = FAECHER.map((x) => `<a href="../${x.id}/"${x.id === fach ? ' class="aktiv" aria-current="page"' : ''}>${x.logo}<span>${x.name}</span></a>`).join('');
+    document.body.append(menue);
+
+    const zu = () => { menue.hidden = true; knopf.classList.remove('offen'); };
+    knopf.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (!menue.hidden) { zu(); return; }
+      const r = huelle.getBoundingClientRect();
+      menue.style.left = `${Math.max(8, r.left)}px`;
+      menue.style.top = `${r.bottom + 6}px`;
+      menue.hidden = false; knopf.classList.add('offen');
+    });
+    menue.addEventListener('click', (e) => { if (e.target.closest('a.aktiv')) { e.preventDefault(); zu(); } });
+    document.addEventListener('pointerdown', (e) => { if (!menue.hidden && !e.target.closest('.fw-menue, .fw-knopf')) zu(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menue.hidden) { e.stopImmediatePropagation(); zu(); } }, true);
+    addEventListener('resize', zu);
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', los); else los();
+})();
