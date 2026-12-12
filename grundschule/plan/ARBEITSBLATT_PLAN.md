@@ -5,7 +5,7 @@ Ziel: Arbeitsblätter wie mit Worksheet Crafter gestalten und sauber als PDF und
 ## Aufbau
 - Dokument aus Bausteinen; jeder Baustein rendert sich selbst als SVG (mm) – Bildschirm, Druck und PDF nutzen dasselbe Bild.
 - Layout: Bausteine untereinander, Breite ganz/¾/⅔/½/⅓/¼ (nebeneinander), Arbeitsanweisung mit Nummer, Symbolen und Sternen, automatischer Seitenumbruch an Bruchstellen, Bilder auch frei platzierbar.
-- Oberfläche: links Bibliothek (Kategorien einklappbar, Suche), Mitte A4-Seiten, rechts Eigenschaften; Blätter als Reiter in der Unterleiste; Rückgängig, Tastenkürzel, Ziehen.
+- Oberfläche wie Word: eigene Titelzeile (Logo, Blattname mit Blätter-Auswahl, Rückgängig, Lösungen, Teilen, Drucken, Schließen) statt der Portal-Kopfzeile; darunter Reiter Datei · Start · Einfügen · Seite · Differenzierung · Ansicht mit Menüband. Beim Auswählen erscheint ein farbiger Kontext-Reiter für den Baustein (Arbeitsanweisung, Schwierigkeit, Einstellungen, Neu würfeln, Breite, Anordnen); was nicht ins Band passt, klappt rechts als „Weitere Optionen“ auf. „Datei“ öffnet eine Vollansicht mit Meine Blätter, Neu (Vorlagen mit Vorschau), Informationen, Laden/Sichern/Teilen, Exportieren und Drucken. Links bleibt die Bibliothek (Kategorien einklappbar, Suche); Rückgängig, Tastenkürzel (Strg+←/→ wechselt die Reiter), Ziehen.
 - Speicher: IndexedDB, mehrere Blätter, JSON sichern/laden, Teilen-Link (nur Blatt und Werkzeuge sichtbar).
 - Export: PDF (Vektor, Grundschrift/Andika eingebettet), Word (bearbeitbarer Text, Tabellen; Grafiken als Bilder), Druck; jeweils Blatt, mit Lösungsblatt oder nur Lösungen.
 
@@ -45,7 +45,7 @@ Bei allen Mathe-Bausteinen einstellbar statt nur Zufall (Grundlage: Wittmann & M
   - Fachlich: Brügelmann (2025) – farbige Silben helfen nur manchen Kindern, andere stört der Farbwechsel; daher gezielt für einzelne Kinder, in der Übergangsphase zum flüssigen Lesen, vor allem bei Wörtern ab drei Silben. Silbenbögen/Trennzeichen sind in der Förderung seit Langem üblich.
   - Technik: Sprechsilben über deutsche Trennmuster (Liang/Hypher) plus Regel „Vokal am Wortanfang“ (O-ma, A-bend); Wort bleibt ein Textstück (Grundschrift-Formen bleiben), Farben als tspan, bei Einzelbuchstaben-Farben ohne Ligaturen; in Word als Bild
 - [x] Klassenstufe je Blatt: Lineatur 1–4 und Schriftgröße, neue Bausteine mit Zahlenraum der Klasse (1: bis 20, 2: bis 100, 3: bis 1 000, 4: bis 1 Mio.) und passenden Einstellungen; auf alle Bausteine anwendbar
-- [x] Alle Blätter: Übersicht mit Vorschau der ersten Seite, Suche, Filter Klasse/Fach, Sortierung, Ordner als Gruppen, Duplizieren/Löschen; in der Unterleiste nur die fünf zuletzt geöffneten Blätter
+- [x] Alle Blätter: Übersicht mit Vorschau der ersten Seite, Suche, Filter Klasse/Fach, Sortierung, Ordner als Gruppen, Duplizieren/Löschen; jetzt unter Datei → Meine Blätter, zuletzt geöffnete Blätter über den Pfeil am Blattnamen
 
 ## Ideen für später
 - Text direkt auf dem Blatt bearbeiten
