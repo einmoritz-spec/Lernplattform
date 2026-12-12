@@ -208,6 +208,9 @@ figure.bild{margin:0;break-inside:avoid}
 .bilder{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start}
 .bilder figure.bild{background:var(--karte);border-radius:14px;padding:14px;box-shadow:var(--schatten);cursor:zoom-in;flex:1 1 300px;max-width:520px}
 .bilder figure.bild img{display:block;width:100%;height:240px;object-fit:contain}
+.bilder figure.bild.breit{flex:1 1 calc(50% - 9px);max-width:none}
+.bilder figure.bild.ganz{flex:1 1 100%;max-width:none}
+.bilder figure.bild.breit img,.bilder figure.bild.ganz img{height:auto;max-height:340px}
 figure.bild figcaption{font-size:13px;color:var(--grau);margin-top:8px;text-align:center}
 .wort{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
 .wort div{background:var(--karte);border-radius:12px;padding:10px 14px;box-shadow:var(--schatten);font-size:14.5px;line-height:1.45}
