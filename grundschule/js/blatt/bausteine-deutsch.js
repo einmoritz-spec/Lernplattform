@@ -5,6 +5,43 @@ const { satz, txt, txtBreite, S, FARBE, PT, r2, zufall: z, mischen, baustein, pa
 const L = FARBE.loes;
 const liste = t => String(t || "").split(/[\n,;]+/).map(s => s.trim()).filter(Boolean);
 
+/* ---------- Wortschätze nach Themen (Dateien in js/blatt/woerter/) ---------- */
+AB.WORT = { gruppen: [], themen: {} };
+AB.wortThemen = (gruppe, themen) => {
+  const g = { name: gruppe, themen: [] };
+  for (const t of themen) {
+    t.gruppe = gruppe;
+    t.paare = t.w.trim().split("\n").map(l => { const i = l.indexOf(" = "); return i < 0 ? { w: l.trim(), h: "" } : { w: l.slice(0, i).trim(), h: l.slice(i + 3).trim() }; }).filter(p => p.w);
+    AB.WORT.themen[t.id] = t; g.themen.push(t);
+  }
+  AB.WORT.gruppen.push(g);
+};
+const WLAENGE = { alle: [2, 99], kurz: [3, 5], mittel: [4, 7], lang: [6, 99] };
+const wNorm = w => w.toUpperCase().replace(/ß/g, "SS").replace(/[^A-ZÄÖÜ]/g, "");
+/* alle passenden Wörter der gewählten Themen (ohne Doppelte) */
+function wortPool(d, maxLen = 99) {
+  const [a, b] = WLAENGE[d.laenge] || WLAENGE.alle, gesehen = new Set(), out = [];
+  for (const id of d.themen || []) for (const p of AB.WORT.themen[id]?.paare || []) {
+    const n = wNorm(p.w); if (n.length < a || n.length > Math.min(b, maxLen) || gesehen.has(n)) continue;
+    gesehen.add(n); out.push(p);
+  }
+  return out;
+}
+/* zufällige Auswahl; „ohne“: Wörter, die nicht mehr gezogen werden sollen */
+const wortZiehen = (d, maxLen, n, ohne = new Set()) => mischen(wortPool(d, maxLen).filter(p => !ohne.has(wNorm(p.w)))).slice(0, n);
+const ausThemen = d => d.quelle === "themen" && (d.themen || []).length;
+const wortSig = (d, maxLen) => JSON.stringify([d.themen, d.anzahl, d.laenge, maxLen]);
+/* gemeinsame Felder für Suchsel und Kreuzworträtsel */
+const THEMEN_FELDER = [
+  { t: "wahl", k: "quelle", l: "Wörter", o: [["themen", "Aus Themen"], ["eigen", "Eigene"]], std: "eigen", gen: true },
+  { t: "eigen", k: "themen", l: "Themen", wenn: d => d.quelle === "themen", html: d => {
+    const ts = (d.themen || []).map(id => AB.WORT.themen[id]).filter(Boolean);
+    return `<button class="ab-katwahl" data-themen><span>${ts.length ? AB.x(ts.slice(0, 2).map(t => t.name).join(", ")) + (ts.length > 2 ? ` <small>+${ts.length - 2}</small>` : "") : "Themen wählen …"}</span>${'<svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>'}</button>`;
+  } },
+  { t: "zahl", k: "anzahl", l: "Anzahl Wörter", min: 3, max: 25, std: 8, gen: true, wenn: d => d.quelle === "themen" },
+  { t: "wahl", k: "laenge", l: "Wortlänge", o: [["alle", "Alle"], ["kurz", "Kurz"], ["mittel", "Mittel"], ["lang", "Lang"]], std: "alle", gen: true, wenn: d => d.quelle === "themen" },
+];
+
 /* ---------- Lückentext ---------- */
 function lueckenRuns(text) {
   const runs = []; let last = 0; const re = /\[([^\]]+)\]/g; let m;
@@ -273,6 +310,23 @@ function suchselFehlt(d) {
 }
 AB.suchselFehlt = suchselFehlt;
 function suchselGen(d) {
+  if (ausThemen(d)) {
+    const n = d.groesse || 10, sig = wortSig(d, n);
+    if (d.zugSig !== sig) { d.woerter = wortZiehen(d, n, d.anzahl || 8).map(p => p.w).join(", "); d.zugSig = sig; }
+    suchselLegen(d);
+    // nicht platzierte Wörter durch andere aus dem Themen-Wortschatz ersetzen
+    for (let runde = 0; runde < 4; runde++) {
+      const fehlt = suchselFehlt(d); if (!fehlt.length) break;
+      const raus = new Set(fehlt.map(f => f.o)), bleibt = liste(d.woerter).filter(w => !raus.has(w));
+      const neu = wortZiehen(d, n, fehlt.length, new Set([...liste(d.woerter)].map(wNorm)));
+      if (!neu.length) break;
+      d.woerter = [...bleibt, ...neu.map(p => p.w)].join(", "); suchselLegen(d);
+    }
+    return;
+  }
+  suchselLegen(d);
+}
+function suchselLegen(d) {
   const n = d.groesse || 10, ws = liste(d.woerter).map(ssNorm).filter(w => w && w.length <= n), ri = ssRi(d), kreuzen = d.kreuzen !== false;
   let best = null;
   for (let versuch = 0; versuch < 40; versuch++) {
@@ -298,9 +352,9 @@ function suchselGen(d) {
 }
 baustein("suchsel", {
   name: "Wörtersuchsel", kat: "quiz", such: "suchsel buchstabengitter wörter suchen rätsel", ic: "M4 4h16v16H4zM8 8h.01M12 8h.01M16 8h.01M8 12h8M8 16h.01M12 16h.01",
-  neu: () => ({ anw: "Finde die Wörter und kreise sie ein.", woerter: "Igel, Fuchs, Reh, Hase, Eule, Dachs, Maus", groesse: 10, ri: ["→", "↓"], kreuzen: true, fuell: "zufall", schrift: "gross", lm: "woerter", lp: "rechts", zeigeRi: true, pfeil: false, start: false }),
+  neu: () => ({ anw: "Finde die Wörter und kreise sie ein.", quelle: "themen", themen: ["wald"], anzahl: 8, laenge: "alle", woerter: "", groesse: 10, ri: ["→", "↓"], kreuzen: true, fuell: "zufall", schrift: "gross", lm: "woerter", lp: "rechts", zeigeRi: true, pfeil: false, start: false }),
   anw: "Finde die Wörter und kreise sie ein.",
-  f: [{ t: "lang", k: "woerter", l: "Wörter", zeilen: 3, gen: true }, { t: "info", live: true, html: d => {
+  f: [...THEMEN_FELDER, { t: "lang", k: "woerter", l: "Wörter im Rätsel", zeilen: 3, gen: true }, { t: "info", live: true, html: d => {
       const f = suchselFehlt(d); if (!f.length) return "";
       const lang = Math.max(0, ...liste(d.woerter).map(o => ssNorm(o).length));
       const vorschlag = Math.min(20, Math.max((d.groesse || 10) + 1, lang + (f.some(x => x.grund.startsWith("passt")) ? 2 : 0)));
@@ -375,6 +429,25 @@ baustein("suchsel", {
 
 /* ---------- Kreuzworträtsel ---------- */
 function kwGen(d) {
+  if (ausThemen(d)) {
+    const sig = wortSig(d, 14);
+    if (d.zugSig !== sig) { d.text = wortZiehen(d, 14, d.anzahl || 8).map(p => `${p.w} = ${p.h}`).join("\n"); d.zugSig = sig; }
+    kwLegen(d);
+    for (let runde = 0; runde < 5; runde++) {
+      const drin = new Set(d.kw.woerter.map(q => q.w)), zeilen = String(d.text).split("\n").filter(Boolean);
+      const raus = zeilen.filter(z => !drin.has(wNorm(z.split("=")[0])));
+      if (!raus.length) break;
+      const neu = wortZiehen(d, 14, raus.length, new Set(zeilen.map(z => wNorm(z.split("=")[0]))));
+      if (!neu.length) break;
+      d.text = [...zeilen.filter(z => !raus.includes(z)), ...neu.map(p => `${p.w} = ${p.h}`)].join("\n"); kwLegen(d);
+    }
+    return;
+  }
+  kwLegen(d);
+}
+/* Wörter, die im Kreuzworträtsel keinen Platz gefunden haben */
+const kwFehlt = d => { if (!d.kw) return []; const drin = d.kw.woerter.map(q => q.w); return String(d.text || "").split("\n").map(z => z.trim()).filter(Boolean).map(z => z.split("=")[0].trim()).filter(w => { const n = wNorm(w), i = drin.indexOf(n); if (i < 0) return n.length > 1; drin.splice(i, 1); return false; }); };
+function kwLegen(d) {
   const paare = String(d.text || "").split("\n").map(s => s.trim()).filter(Boolean).map(s => { const [w, ...h] = s.split("="); return { w: w.trim().toUpperCase().replace(/ß/g, "SS").replace(/[^A-ZÄÖÜ]/g, ""), h: h.join("=").trim() }; }).filter(p => p.w.length > 1);
   let best = null;
   for (let versuch = 0; versuch < 40; versuch++) {
@@ -421,9 +494,10 @@ function kwGen(d) {
 }
 baustein("kreuzwort", {
   name: "Kreuzworträtsel", kat: "quiz", such: "kreuzwort rätsel", ic: "M4 9h5v5H4zM9 9h5v5H9zM14 9h5v5h-5zM9 4h5v5H9zM9 14h5v5H9z",
-  neu: () => ({ anw: "Löse das Kreuzworträtsel.", text: "Igel = hat Stacheln\nFuchs = hat einen buschigen Schwanz\nEule = fliegt nachts\nHase = hat lange Ohren\nSpecht = klopft an Bäume\nDachs = lebt in einem Bau" }),
+  neu: () => ({ anw: "Löse das Kreuzworträtsel.", quelle: "themen", themen: ["wald"], anzahl: 8, laenge: "alle", text: "Igel = hat Stacheln\nFuchs = hat einen buschigen Schwanz\nEule = fliegt nachts\nHase = hat lange Ohren\nSpecht = klopft an Bäume\nDachs = lebt in einem Bau" }),
   anw: "Löse das Kreuzworträtsel.",
-  f: [{ t: "lang", k: "text", l: "Wort = Hinweis (je Zeile)", zeilen: 7, gen: true }, { t: "wuerfel", l: "Neu anordnen" }],
+  f: [...THEMEN_FELDER, { t: "lang", k: "text", l: "Wort = Hinweis (je Zeile)", zeilen: 7, gen: true }, { t: "info", live: true, html: d => { const f = kwFehlt(d); return f.length ? `<div class="ab-warn"><b>${f.length === 1 ? "Ein Wort passt" : f.length + " Wörter passen"} nicht ins Rätsel</b><span>${f.map(AB.x).join(", ")}</span><small>Neu würfeln oder andere Wörter wählen.</small></div>` : ""; } }, { t: "wuerfel", l: "Neu würfeln" }],
+  warnung: d => { const n = kwFehlt(d).length; return n ? (n === 1 ? "1 Wort passt nicht ins Rätsel" : n + " Wörter passen nicht ins Rätsel") : ""; },
   gen: kwGen,
   render(d, c) {
     if (!d.kw) kwGen(d);

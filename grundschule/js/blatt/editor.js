@@ -629,6 +629,11 @@ function bindeFelder(box, d, istBaustein) {
     const f = WAHL.get(+bt.dataset.wahl); if (!f) return;
     katPopup(bt, [[f.l, f.o.map(([v, n]) => [String(v), n])]], String(ziel(bt)[f.k] ?? f.std ?? ""), v => { const o = f.o.find(x => String(x[0]) === v); setze(bt, f.k, o ? o[0] : v, false, true); }, { flach: true });
   });
+  // Themen für Wortschätze (Suchsel, Kreuzworträtsel)
+  $$("[data-themen]", box).forEach(bt => {
+    bt.onclick = () => themenPopup(bt, d.themen || [], neu => { merken(); d.themen = neu; if (def?.gen) def.gen(d); geaendert(true); });
+    if (d.quelle === "themen" && !(d.themen || []).length) setTimeout(() => bt.isConnected && bt.click(), 50);
+  });
   // Auswahl mit Kategorien und Suche
   $$("[data-katwahl]", box).forEach(bt => bt.onclick = () => {
     const f = (def?.f || []).find(x => x.k === bt.dataset.katwahl); if (!f) return;
@@ -662,7 +667,7 @@ function bindeFelder(box, d, istBaustein) {
     const a = bt.dataset.a;
     if (a === "kopie") dupliziere(d.id);
     else if (a === "weg") entferne(d.id);
-    else if (a === "wuerfel") { merken(); def.gen(d); geaendert(true); }
+    else if (a === "wuerfel") { merken(); delete d.zugSig; def.gen(d); geaendert(true); }
     else if (a === "suchselRi") { merken(); d.ri = [...bt.dataset.v]; def.gen(d); geaendert(true); }
     else if (a === "suchselGroesse") { merken(); d.groesse = +bt.dataset.v; def.gen(d); geaendert(true); }
     else if (a === "hochladen") { const r = await bildHochladen(); if (r) { merken(); Object.assign(d, r); geaendert(true); } }
@@ -680,6 +685,36 @@ function bindeFelder(box, d, istBaustein) {
   $$(".ab-zuklapp, .ab-aufklapp", box).forEach(bt => bt.onclick = () => { eigZu = !eigZu; lsSet("abEigZu", eigZu); $("#abEditor").classList.toggle("eig-zu", eigZu); planeRender(); });
 }
 
+/* Mehrfachauswahl der Themen: Gruppen einklappbar (zu), Suche über alles */
+function themenPopup(knopf, auswahl, aenderung) {
+  $(".ab-pop")?.remove();
+  let sel = new Set(auswahl);
+  const pop = document.createElement("div"); pop.className = "ab-pop ab-katpop ab-themenpop";
+  const zeile = t => `<button class="ab-thema ${sel.has(t.id) ? "an" : ""}" data-id="${t.id}" data-such="${esc((t.name + " " + t.gruppe + " " + t.paare.map(p => p.w).join(" ")).toLowerCase())}"><i></i><span>${esc(t.name)}</span><small>${t.paare.length}</small></button>`;
+  const male = () => {
+    pop.innerHTML = `<div class="ab-bib-suche">${IC.suche}<input type="search" placeholder="Thema oder Wort suchen"></div><div class="ab-katliste">${AB.WORT.gruppen.map(g => { const n = g.themen.filter(t => sel.has(t.id)).length; return `<div class="ab-kat ${n ? "offen" : ""}"><button class="ab-kat-kopf">${IC.pfeil}${esc(g.name)}<span>${n ? `<b>${n}</b> / ` : ""}${g.themen.length}</span></button><div class="ab-kat-inhalt">${g.themen.map(zeile).join("")}</div></div>`; }).join("")}</div>${sel.size ? `<div class="ab-themen-fuss"><span>${sel.size} ${sel.size === 1 ? "Thema" : "Themen"} · ${new Set([...sel].flatMap(id => AB.WORT.themen[id]?.paare.map(p => p.w) || [])).size} Wörter</span><button data-leer>Leeren</button></div>` : ""}`;
+    const inp = $("input", pop);
+    inp.oninput = () => { const q = inp.value.trim().toLowerCase(); $$(".ab-thema", pop).forEach(el => el.hidden = q && !el.dataset.such.includes(q)); $$(".ab-kat", pop).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-thema:not([hidden])", k).length; }); };
+    return inp;
+  };
+  male();
+  document.body.appendChild(pop);
+  const platz = () => { const r = knopf.isConnected ? knopf.getBoundingClientRect() : pop.getBoundingClientRect(), ph = Math.min(pop.offsetHeight, innerHeight - 16); pop.style.top = (r.bottom + 4 + ph <= innerHeight - 8 ? r.bottom + 4 : Math.max(8, innerHeight - ph - 8)) + "px"; pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.right - pop.offsetWidth)) + "px"; };
+  platz();
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
+  const aussen = e => { if (!e.target.closest(".ab-pop")) zu(); };
+  const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
+  setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
+  pop.onclick = e => {
+    const kk = e.target.closest(".ab-kat-kopf"); if (kk) { kk.parentElement.classList.toggle("offen"); return; }
+    const offen = new Set($$(".ab-kat", pop).map((k, i) => k.classList.contains("offen") ? i : -1)), q = $("input", pop).value;
+    if (e.target.closest("[data-leer]")) sel = new Set();
+    else { const el = e.target.closest(".ab-thema"); if (!el) return; sel.has(el.dataset.id) ? sel.delete(el.dataset.id) : sel.add(el.dataset.id); }
+    const inp = male(); $$(".ab-kat", pop).forEach((k, i) => k.classList.toggle("offen", offen.has(i) || k.classList.contains("offen"))); inp.value = q; inp.oninput();
+    aenderung([...sel]);
+  };
+  $("input", pop).focus();
+}
 function katPopup(knopf, gruppen, aktuell, fertig, o = {}) {
   $(".ab-pop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-pop ab-katpop" + (o.flach ? " flach" : "");
