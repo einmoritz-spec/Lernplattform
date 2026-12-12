@@ -51,7 +51,7 @@ export function speed(set, ctx){
     // nur ein Teil gewählt: ohne Signalwörter (plain); mehrere: mit Signalwörtern, damit man die Zeit erkennt
     const prompt = on.length === 1 && it.plain ? it.plain : it.prompt, tag = '';
     // Rückmeldung zur vorigen Aufgabe – mit der Aufgabe, damit klar ist, worauf sie sich bezieht
-    const last = st.last ? `<div class="sp-last ${st.last.ok ? 'ok' : 'bad'}"><small>Eben:</small> ${esc(st.last.q)} → <b>${esc(st.last.sol)}</b> ${st.last.ok ? icon('check') : icon('x')}</div>` : '<div class="sp-last"></div>';
+    const last = st.last ? `<div class="sp-last ${st.last.ok ? 'ok' : 'bad'}"><small>Eben:</small> <span class="q">${esc(st.last.q)}</span> → <b>${esc(st.last.sol)}</b> ${st.last.ok ? icon('check') : icon('x')}</div>` : '<div class="sp-last"></div>';
     if(set.mode === 'choice'){
       card.body.innerHTML = top + tag + (it.text ? `<div class="speed-text">${esc(it.text)}</div>` : '') + `<div class="sp-q${it.text ? ' small' : ''}">${esc(it.question)}</div>
         <div class="opts sp-opts">${it.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>` + last;
@@ -60,6 +60,16 @@ export function speed(set, ctx){
         <div class="sp-row"><input class="blank wide" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Antwort"><button class="btn" data-ok aria-label="Weiter">${icon('arrow')}</button></div>` + last;
       card.body.querySelector('input').focus();
     }
+    fit(card.body.querySelector('.sp-q:not(.small)'), 15); fit(card.body.querySelector('.sp-last'), 12, true);
+  }
+  // Schrift verkleinern, bis alles in eine Zeile passt; erst unter der Mindestgröße wird umgebrochen
+  function fit(el, min, cut){
+    if(!el) return;
+    el.style.fontSize = '';
+    let fs = parseFloat(getComputedStyle(el).fontSize);
+    const m = (cut && el.querySelector('.q')) || el, over = () => m.scrollWidth > m.clientWidth + 1;
+    while(over() && fs > min){ fs -= 1; el.style.fontSize = fs + 'px'; }
+    if(over() && !cut){ el.style.whiteSpace = 'normal'; el.style.flexWrap = 'wrap'; }
   }
   function answer(ok){
     const it = set.items[st.order[st.pos]];
