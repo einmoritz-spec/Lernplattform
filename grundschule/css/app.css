@@ -530,3 +530,21 @@ html:has(.overlay:not([hidden])){overflow:hidden}
 .vk-fuss button svg{width:18px;height:18px}
 .vk.gewaehlt{outline:2px solid var(--akzent)}
 .vk.gewaehlt .vk-plus,.vk.gewaehlt .vk-plus:hover{background:var(--akzent);color:#fff}
+/* Ladeanzeige */
+.lader{min-height:calc(100vh - 170px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:40px 20px;text-align:center;animation:lader-ein .3s ease .15s both}
+@keyframes lader-ein{from{opacity:0}}
+.lader-bild{width:64px;height:80px;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lader-bild .b{stroke:var(--tinte);stroke-width:2.6;fill:var(--karte)}
+.lader-bild .z{stroke:var(--akzent);stroke-width:3.4;stroke-dasharray:30;stroke-dashoffset:30;animation:lader-schreiben 2.4s ease-in-out infinite}
+.lader-bild .z:nth-of-type(4){animation-delay:.3s}.lader-bild .z:nth-of-type(5){animation-delay:.6s}.lader-bild .z:nth-of-type(6){animation-delay:.9s}
+@keyframes lader-schreiben{0%{stroke-dashoffset:30}35%,75%{stroke-dashoffset:0;opacity:1}95%,100%{stroke-dashoffset:0;opacity:0}}
+.lader-text{font-weight:700;font-size:16px;color:var(--tinte);max-width:400px;line-height:1.45}
+.lader-balken i{transition:width .25s linear}
+.lader-balken{width:220px;max-width:70vw;height:5px;border-radius:5px;background:var(--flaeche);overflow:hidden;position:relative}
+.lader-balken i{display:block;height:100%;width:0;border-radius:5px;background:var(--akzent);transition:width .25s ease}
+.lader-balken.unbestimmt i{width:35%;position:absolute;animation:lader-lauf 1.3s ease-in-out infinite}
+@keyframes lader-lauf{from{left:-35%}to{left:100%}}
+.lader-hinweis{font-size:13px;color:var(--grau);max-width:340px;opacity:0;animation:lader-zeigen .5s ease 10s forwards}
+@keyframes lader-zeigen{to{opacity:1}}
+.lader.fehler .z{animation:none;stroke-dashoffset:0;stroke:var(--hell)}
+@media (prefers-reduced-motion:reduce){.lader-bild .z{animation:none;stroke-dashoffset:0}.lader-balken.unbestimmt i{animation-duration:3s}}

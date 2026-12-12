@@ -245,7 +245,7 @@ async function zeigeThema(fach, id) {
 
 /* Passende Arbeitsblatt-Bausteine zum Thema: Vorschau, neu würfeln, aufs Blatt legen */
 const BLATT_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "layout", "vorschlaege"];
-async function blattKern() { for (const f of BLATT_SKRIPTE) await ladeSkript(`js/blatt/${f}.js`); await ABSpeicher.init(); await AB.schriftenLaden(); }
+async function blattKern() { await skripteLaden(BLATT_SKRIPTE); await ABSpeicher.init(); await AB.schriftenLaden(); }
 const WUERFEL_IC = '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3.5"/><g style="fill:currentColor;stroke:none"><circle cx="9" cy="9" r="1.4"/><circle cx="15" cy="9" r="1.4"/><circle cx="9" cy="15" r="1.4"/><circle cx="15" cy="15" r="1.4"/></g></svg>';
 async function vorschlaegeZeigen(t, key) {
   const box = $("#vorschlaege"); if (!box) return;
@@ -439,10 +439,38 @@ function zeigeMerkliste() {
   const ts = Z.merk.map(k => Z.index.find(t => themaKey(t) === k)).filter(Boolean);
   haupt().innerHTML = `<div class="seite"><div class="bereich-titel"><h2>Merkliste</h2></div>${ts.length ? `<div class="raster">${ts.map(karte).join("")}</div>` : `<div class="leer">Noch nichts gemerkt.</div>`}</div>`;
 }
+/* Ladeanzeige: Blatt, dessen Zeilen sich schreiben; Balken mit Fortschritt; Hinweis, falls es lange dauert */
+const LADER_SVG = '<svg class="lader-bild" viewBox="0 0 64 80" aria-hidden="true"><path class="b" d="M9 4h33l13 13v59H9z"/><path class="b" d="M42 4v13h13"/><path class="z" d="M18 33h28"/><path class="z" d="M18 43h28"/><path class="z" d="M18 53h20"/><path class="z" d="M18 63h25"/></svg>';
+function zeigeLader(text = "Wird geladen …", ort = haupt()) {
+  ort.innerHTML = `<div class="lader" role="status" aria-live="polite">${LADER_SVG}<div class="lader-text">${esc(text)}</div>
+    <div class="lader-balken unbestimmt"><i></i></div><div class="lader-hinweis">Das dauert länger als sonst – vermutlich ist die Verbindung langsam.</div></div>`;
+  const el = $(".lader", ort);
+  // Balken rückt auch zwischen zwei Schritten langsam weiter, damit nichts „hängt“
+  let ziel = 0, jetzt = 0, uhr = 0;
+  const male = () => { const i = $(".lader-balken i", el); if (!i || !el.isConnected) { clearInterval(uhr); return; } i.style.width = (jetzt * 100).toFixed(1) + "%"; };
+  return {
+    setze(anteil) {
+      const b = $(".lader-balken", el); if (!b) return;
+      b.classList.remove("unbestimmt"); ziel = Math.min(1, anteil); jetzt = Math.max(jetzt, ziel); male();
+      uhr ||= setInterval(() => { jetzt += (Math.min(.97, ziel + .2) - jetzt) * .06; male(); }, 250);
+    },
+    fehler(t, nochmal) {
+      clearInterval(uhr); el.classList.add("fehler");
+      el.innerHTML = `${LADER_SVG}<div class="lader-text">${esc(t)}</div><button class="knopf" id="laderNochmal">Erneut versuchen</button>`;
+      $("#laderNochmal").onclick = nochmal || (() => location.reload());
+    },
+  };
+}
+async function skripteLaden(liste, lader, bis = 1) {
+  const offen = liste.filter(f => !geladen[`js/blatt/${f}.js`]); let n = 0;
+  lader?.setze(.04);
+  await Promise.all(liste.map(f => ladeSkript(`js/blatt/${f}.js`).then(() => { if (offen.includes(f)) lader?.setze(++n / offen.length * bis); })));
+}
+
 /* Arbeitsblatt-Editor (wird bei Bedarf nachgeladen) */
 const geladen = {};
 function ladeSkript(src) {
-  return geladen[src] ||= new Promise((ok, fehl) => { const el = document.createElement("script"); el.src = src; el.onload = ok; el.onerror = () => { delete geladen[src]; fehl(); }; document.head.appendChild(el); });
+  return geladen[src] ||= new Promise((ok, fehl) => { const el = document.createElement("script"); el.src = src; el.async = false; el.onload = ok; el.onerror = () => { delete geladen[src]; el.remove(); fehl(new Error(src)); }; document.head.appendChild(el); });
 }
 let aufgabenCache = null;
 const blattApi = {
@@ -462,9 +490,14 @@ const blattApi = {
     return out;
   },
 };
+const EDITOR_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "layout", "vorschlaege", "vorlagen", "editor"];
 async function zeigeBlatt(teil) {
-  for (const f of ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "layout", "vorschlaege", "vorlagen", "editor"]) await ladeSkript(`js/blatt/${f}.js`);
+  if (!window.ABEditor) { kopf(""); unterleiste(""); }
+  const lader = window.ABEditor ? null : zeigeLader("Arbeitsblatt wird geladen …");
+  try { await skripteLaden(EDITOR_SKRIPTE, lader, .85); }
+  catch (e) { console.error(e); lader ? lader.fehler("Das Arbeitsblatt konnte nicht geladen werden. Bitte prüfe die Internetverbindung und versuche es noch einmal.", () => zeigeBlatt(teil)) : null; return; }
   await blattUebernehmen();
+  lader?.setze(.95);
   await ABEditor.zeige(blattApi, teil);
 }
 /* frühere Arbeitsblatt-Liste (nur Aufgaben) einmalig übernehmen */
@@ -746,6 +779,11 @@ async function route() {
   window.scrollTo(0, 0);
   beobachter?.disconnect();
   window.ABEditor?.weg();
+  const langsam = p[0] !== "arbeitsblatt" ? setTimeout(() => zeigeLader(), 250) : 0;
+  try { await routeZeigen(p); } finally { clearTimeout(langsam); }
+  zaehler();
+}
+async function routeZeigen(p) {
   if (!p[0]) zeigeStart();
   else if (FAECHER[p[0]]) zeigeFach(p[0], p[1]);
   else if (p[0] === "thema") await zeigeThema(p[1], p[2]);
@@ -756,7 +794,6 @@ async function route() {
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
   else if (p[0] === "gestalten") zeigeGestalten(p[1]);
   else zeigeStart();
-  zaehler();
 }
 
 /* ---------- Ereignisse ---------- */
