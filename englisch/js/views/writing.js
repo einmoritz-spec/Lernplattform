@@ -91,20 +91,22 @@ export async function writingView(entry, main){
   if(data.kind === 'steps') return stepsView(entry, main, data, H);
   main.innerHTML = pageHead({ title: data.title });
   sidebarFor(entry, null);
-  if(data.intro) main.append(el(`<p class="wt-intro">${esc(data.intro)}</p>`));
   // Tagesimpuls: jeden Tag eine andere Aufgabe
   let items = data.items;
   if(data.daily){
     const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
-    const off = +(sessionStorage.getItem('lae.impuls') || 0);
-    const it = items[(day + off) % items.length];
-    items = [it];
     const ids = [`${entry.key}/${day}`];
     setTotals(entry.key, ids);
-    const days = Object.keys(JSON.parse(localStorage.getItem('lae.progress') || '{}')).filter(k => k.startsWith(entry.key + '/')).length;
-    main.append(el(`<div class="wt-daily"><span>${days ? `${days} ${days === 1 ? 'Tag' : 'Tage'} geschrieben` : 'Jeden Tag eine neue Frage'}</span><button class="btn ghost small" data-other>${icon('reset')} Andere Frage</button></div>`));
-    main.querySelector('[data-other]').addEventListener('click', () => { sessionStorage.setItem('lae.impuls', off + 1); writingView(entry, main); });
-    main.append(itemCard(entry, { ...data, items }, it, 0, H, ids));
+    // Frage des Tages als Überschrift, rechts daneben „andere Frage“
+    const make = () => {
+      const off = +(sessionStorage.getItem('lae.impuls') || 0), it = items[(day + off) % items.length];
+      const card = itemCard(entry, { ...data, items: [it] }, { ...it, title: it.prompt, prompt: null }, 0, H, ids);
+      card.classList.add('wt-daycard');
+      card.querySelector('.ex-head').insertAdjacentHTML('beforeend', `<button type="button" class="icon-btn plain wt-other" data-other data-tip="Andere Frage" aria-label="Andere Frage">${icon('reset')}</button>`);
+      card.querySelector('[data-other]').addEventListener('click', () => { sessionStorage.setItem('lae.impuls', off + 1); card.replaceWith(make()); });
+      return card;
+    };
+    main.append(make());
     return;
   }
   const ids = items.map((_, i) => `${entry.key}/${i}`);
