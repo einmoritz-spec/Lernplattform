@@ -50,7 +50,7 @@ const Z = {
   blatt: ls.get("blatt", []),
   zuletzt: ls.get("zuletzt", []),
   leisteZu: ls.get("leisteZu", false),
-  index: [], lp: {}, knoten: {}, rueck: {}, themaCache: {}, hefte: [], zsThema: {},
+  index: [], lp: {}, knoten: {}, rueck: {}, themaCache: {}, hefte: [], zsThema: {}, voll: {},
 };
 const speichern = () => { ls.set("merk", Z.merk); ls.set("blatt", Z.blatt); zaehler(); };
 const faecherSichtbar = () => Object.keys(FAECHER).filter(f => !FAECHER[f].nur || Z.land === "alle" || FAECHER[f].nur.includes(Z.land));
@@ -475,7 +475,13 @@ function lupe(src, titel, t) {
 /* ---------- Suche ---------- */
 const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss");
 let suchAuswahl = 0;
-function sucheAuf() { $("#suche").hidden = false; const i = $("#suchEingabe"); i.value = ""; suchen(""); i.focus(); }
+function sucheAuf() {
+  $("#suche").hidden = false; const i = $("#suchEingabe"); i.value = ""; suchen(""); i.focus();
+  if (!Z.vsuche) { Z.vsuche = {}; fetch("daten/volltext/suche.json").then(r => r.json()).then(d => {
+    for (const k in d) Z.vsuche[k] = { roh: d[k], n: norm(d[k]) };
+    if (!$("#suche").hidden && i.value) suchen(i.value);
+  }).catch(() => {}); }
+}
 function suchen(q) {
   const box = $("#suchTreffer"), w = norm(q).split(/\s+/).filter(Boolean);
   let erg = [];
@@ -519,14 +525,22 @@ function suchen(q) {
   if (w.length) {
     const zsErg = [];
     for (const h of Z.hefte) for (const a of h.artikel) {
-      const ti = norm(a.titel), tx = norm(a.text + " " + a.material + " " + h.titel);
-      let s = 0, ok = true;
-      for (const x of w) { if (ti.includes(x)) s += 5; else if (tx.includes(x)) s += 1; else { ok = false; break; } }
-      if (ok) zsErg.push({ a, s: s + (a.art === "Unterrichtsidee" ? .5 : 0) });
+      const ti = norm(a.titel), tx = norm(a.text + " " + a.material + " " + h.titel), v = Z.vsuche?.[`${h.id}|${a.seite}`];
+      let s = 0, ok = true, imText = null;
+      for (const x of w) {
+        if (ti.includes(x)) s += 5; else if (tx.includes(x)) s += 1;
+        else if (v && v.n.includes(x)) { s += .4; imText ??= x; } else { ok = false; break; }
+      }
+      if (ok) zsErg.push({ a, s: s + (a.art === "Unterrichtsidee" ? .5 : 0), v: imText && v, x: imText });
     }
     zsErg.sort((x, y) => y.s - x.s);
-    if (zsErg.length) box.innerHTML += `<div class="such-tr">Zeitschriften</div>` + zsErg.slice(0, 12).map(({ a }) =>
-      `<a href="#" data-zs="${a.heft.id}|${a.seite}" class="lp-tr"><span class="f" style="background:var(--zs-${a.heft.reihe})"></span><span class="lk">${zsHeftName(a.heft)}</span><span><b>${esc(a.titel)}</b><small>${esc(a.art)}${a.klassen ? " · " + zsKlasse(a) : ""} · ${a.text.replace(/<[^>]+>/g, "").slice(0, 110)}…</small></span></a>`).join("");
+    const stelle = (v, x) => {
+      const p = v.n.indexOf(x); let t = esc(v.roh.slice(Math.max(0, p - 50), p + 90));
+      for (const y of w) t = t.replace(new RegExp("(" + y.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>");
+      return "… " + t + " …";
+    };
+    if (zsErg.length) box.innerHTML += `<div class="such-tr">Zeitschriften</div>` + zsErg.slice(0, 12).map(({ a, v, x }) =>
+      `<a href="#" data-zs="${a.heft.id}|${a.seite}" class="lp-tr"><span class="f" style="background:var(--zs-${a.heft.reihe})"></span><span class="lk">${zsHeftName(a.heft)}</span><span><b>${esc(a.titel)}</b><small>${esc(a.art)}${a.klassen ? " · " + zsKlasse(a) : ""} · ${v ? stelle(v, x) : a.text.replace(/<[^>]+>/g, "").slice(0, 110) + "…"}</small></span></a>`).join("");
   }
   if (!box.innerHTML) box.innerHTML = `<div class="nix">${w.length ? "Nichts gefunden." : ""}</div>`;
 }
@@ -587,22 +601,40 @@ async function zsOeffne(heftId, seite) {
   if (datei) { window.open(URL.createObjectURL(datei) + "#page=" + ((+seite || 1) + h.versatz), "_blank"); return; }
   if (h.drive) window.open(`https://drive.google.com/file/d/${h.drive}/view`, "_blank", "noopener");
 }
-function zsZeige(heftId, seite) {
+async function zsZeige(heftId, seite) {
   const a = zsFinde(heftId, seite); if (!a) return;
   const h = a.heft, thema = (location.hash.match(/^#\/thema\/[^/]+\/([^/]+)/) || [])[1];
   const andere = h.artikel.filter(x => x !== a && x.art !== "Eltern" && x.art !== "Knobelei").length;
-  $("#zsInhalt").innerHTML = `
+  let v = null;
+  if (a.voll) v = Z.voll[`${h.id}/${a.seite}`] ||= await fetch(`daten/volltext/${h.id}/${a.seite}.json`).then(r => r.ok ? r.json() : null).catch(() => null);
+  const kopf = `
     <div class="zs-d-kopf" style="--zs:var(--zs-${h.reihe})">
       <a href="#/zeitschriften/${h.id}" class="zs-d-heft">${esc(h.reihenname)} ${esc(h.heftnr || h.nr)} · ${esc(h.jahr)} · <i>${esc(h.titel)}</i></a>
       <a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a></div>
     <h2>${esc(a.titel)}</h2>
-    <div class="zs-d-meta"><span class="zs-art">${esc(a.art)}</span>${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}</div>
+    ${v?.untertitel ? `<p class="zs-d-unter">${esc(v.untertitel)}</p>` : ""}
+    <div class="zs-d-meta"><span class="zs-art">${esc(a.art)}</span>${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}${v?.autor ? `<span class="zs-d-autor">${esc(v.autor)}</span>` : ""}</div>`;
+  const themen = a.themen.filter(t => t !== thema).length ? `<div class="zs-d-themen">${zsThemenChips(a, thema)}</div>` : "";
+  const box = $("#zsInhalt");
+  box.classList.toggle("voll", !!v);
+  box.innerHTML = v ? `${kopf}<div class="vt">${v.html}</div>${themen}` : `${kopf}
     <p class="zs-d-text">${a.text}</p>
     ${a.material ? `<div class="zs-d-mat">${ICON.blatt}<span>${esc(a.material)}</span></div>` : ""}
-    ${a.themen.filter(t => t !== thema).length ? `<div class="zs-d-themen">${zsThemenChips(a, thema)}</div>` : ""}
+    ${themen}
     <div class="zs-d-fuss"><button class="knopf" data-zsheft="${h.id}|${a.seite}">${ICON.rechts}Im Heft lesen</button>
       ${andere ? `<a class="knopf leise" href="#/zeitschriften/${h.id}">Ganzes Heft · ${andere + 1} Beiträge</a>` : ""}</div>`;
+  box.dataset.zs = `${h.id}|${a.seite}`;
+  box.style.setProperty("--zs", `var(--zs-${h.reihe})`);
+  box.scrollTop = 0;
+  box.querySelectorAll(".vt figure").forEach(f => f.onclick = () => lupe(f.querySelector("img").src, f.querySelector("figcaption")?.textContent));
   $("#zsDetail").hidden = false;
+}
+/* im offenen Artikel mit ←/→ durchs Heft */
+function zsBlaettern(schritt) {
+  const [hid, sei] = ($("#zsInhalt").dataset.zs || "").split("|");
+  const h = Z.hefte.find(x => x.id === hid); if (!h) return;
+  const i = h.artikel.findIndex(x => x.seite === +sei), n = h.artikel[i + schritt];
+  if (n) zsZeige(hid, n.seite);
 }
 function zsHeftTitel(h) { return `${esc(h.titel)}<small>${zsHeftName(h)} · ${esc(h.jahr)}</small>`; }
 async function zeigeZeitschriften(heftId) {
@@ -753,8 +785,9 @@ function binden() {
   $$(".overlay").forEach(o => o.addEventListener("click", e => { if (e.target === o || o.id === "lupe" && !e.target.closest("a")) o.hidden = true; }));
 
   document.addEventListener("keydown", e => {
-    const offen = $$(".overlay").find(o => !o.hidden);
+    const offen = $$(".overlay").filter(o => !o.hidden).pop();
     if (e.key === "Escape") { if (offen) { offen.hidden = true; return; } location.hash = eltern(); return; }
+    if (offen?.id === "zsDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); zsBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
     if (offen || e.target.matches("input, textarea, select") || e.altKey || e.metaKey) return;
     if (e.ctrlKey && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
       e.preventDefault(); const as = $$("#reiter a"), i = as.findIndex(a => a.classList.contains("aktiv"));
