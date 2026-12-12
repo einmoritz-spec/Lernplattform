@@ -296,6 +296,7 @@ textarea.field:focus{outline:none;border-color:var(--navy-700);background:#fff}
 .flash.flipped .flash-inner{transform:rotateY(180deg)}
 .flash-face{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;backface-visibility:hidden;border-radius:18px;
   font-family:var(--display);font-weight:800;font-size:34px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.flash-forms{display:block;font-family:var(--body,inherit);font-size:15px;font-weight:500;opacity:.7;margin-top:8px}
 .flash-back{transform:rotateY(180deg);background:var(--navy-800);color:#fff;border-color:var(--navy-800)}
 .flash-actions{display:flex;justify-content:center;gap:10px;margin-top:18px}
 .boxes{display:flex;gap:8px;justify-content:center;margin-top:8px}
@@ -531,6 +532,7 @@ body.no-sub{--sub:0px}
   padding:9px 4px;border-bottom:1px solid var(--line)}
 .wl-list li:hover{background:var(--surface-2)}
 .wl-a{font-weight:700;font-size:16.5px}
+.wl-forms{font-size:12.5px;font-weight:500;color:var(--faint);margin-left:8px}
 .wl-b{color:var(--ink-2,#3a4254);font-size:16px}
 .wl-b.hid{color:transparent;background:var(--surface-2);border-radius:5px;cursor:pointer;user-select:none;box-shadow:inset 0 0 0 1px var(--line)}
 .wl-list li:hover .wl-b.hid{background:#fff}
@@ -612,6 +614,17 @@ body.no-sub{--sub:0px}
 .vt-count{font-size:14px;color:var(--muted);font-weight:700}
 .vt-q{font-family:var(--display);font-size:28px;font-weight:700;margin:8px 0 12px;display:flex;align-items:center;gap:8px}
 .vt-row{display:flex;gap:10px;align-items:center}
+.fm-q{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin:8px 0 14px}
+.fm-q b{font-family:var(--display);font-size:30px}
+.fm-q .icon-btn{align-self:center}
+.fm-q small{flex-basis:100%;font-size:15px;color:var(--faint)}
+.fm-row{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
+.fm-row label{display:flex;flex-direction:column;gap:4px;flex:1;min-width:140px;max-width:240px}
+.fm-row label small{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--faint)}
+.fm-row .blank{height:44px;font-size:18px;text-align:left;padding:0 12px;margin:0;width:100%!important;min-width:0}
+.fm-fb .gen-fb span{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+.fm-fb .gen-fb.good span{display:inline;margin-left:6px}
+.fm-row .btn{min-height:44px}
 .vt-row .vt-in{flex:1;max-width:420px;height:44px;font-size:18px;text-align:left;padding:0 12px}
 /* Klassenarbeit */
 .ka-opts{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:14px}
@@ -1536,6 +1549,27 @@ a.nb-chip:hover{background:#f8d9d2}
 .sp-row .btn{flex:none;width:52px;min-height:48px;padding:0;justify-content:center}
 .sp-row .btn svg{width:22px;height:22px}
 .sp-opts .opt{min-height:46px}
+.sp-q.has-de{margin-bottom:2px}
+.sp-de{font-size:14.5px;color:var(--faint);margin:0 0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sp-sep{width:1px;align-self:stretch;background:var(--line-strong);margin:4px 4px}
+.sp-allok{font-weight:700;color:var(--ok)}
+.sp-wrong{width:100%;max-width:560px;text-align:left;margin-top:-2px}
+.sp-wrong h4{margin:0 0 8px;font-size:15px;color:var(--ink);display:flex;align-items:center;gap:8px}
+.sp-wrong h4 small{font-size:12px;font-weight:700;color:var(--bad);background:var(--bad-bg);border-radius:999px;padding:1px 8px}
+.sp-wrong ul{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;max-height:340px;overflow-y:auto}
+.sp-wrong li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:8px 14px;border-top:1px solid var(--line)}
+.sp-wrong li:first-child{border-top:0}
+.sp-wrong .q{font-weight:600;min-width:0;overflow-wrap:anywhere}
+.sp-wrong .a{display:flex;flex-wrap:wrap;gap:0 8px;align-items:baseline;justify-content:flex-end;text-align:right}
+.sp-wrong s{color:var(--bad);text-decoration-thickness:1.5px}
+.sp-wrong s.none{text-decoration:none;color:var(--faint)}
+.sp-wrong .a b{color:var(--ok)}
+.sp-wrong .de{grid-column:1/-1;font-size:13px;color:var(--faint)}
+.sp-wl{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;margin:10px 0 0;font-size:13.5px;color:var(--muted)}
+.sp-wl>svg{width:16px;height:16px;stroke-width:2.8;color:var(--ok);flex-shrink:0}
+.sp-wl>span:first-of-type{flex:1;min-width:180px}
+.sp-links{display:flex;gap:6px}
+.sp-links .btn svg{width:15px;height:15px}
 .sp-last{display:flex;align-items:center;flex-wrap:nowrap;white-space:nowrap;gap:4px 6px;min-height:22px;margin-top:12px;font-size:14.5px;color:var(--muted)}
 .sp-last .q{min-width:0;overflow:hidden;text-overflow:ellipsis}
 .sp-last b{flex-shrink:0}
@@ -1557,6 +1591,9 @@ a.nb-chip:hover{background:#f8d9d2}
   .sp-top{gap:6px}
   .sp-n{padding:0 8px}
   .sp-tile b{font-size:28px}
+  .sp-sep{flex-basis:100%;height:0;margin:0;background:none}
+  .sp-wrong li{padding:8px 12px;grid-template-columns:1fr}
+  .sp-wrong .a{justify-content:flex-start;text-align:left}
 }
 
 /* Statistik: Blitzrunden */

@@ -12,7 +12,7 @@ import { topicView } from './views/topic.js';
 import { exerciseView, vocabView, textView, openView, verbListView, guideView } from './views/pages.js';
 import { examView } from './views/exam.js';
 import { dailyView } from './views/daily.js';
-import { wordListView, flashcardsView, statsView, mistakesView, vocabTestView, learnPathView } from './views/tools.js';
+import { wordListView, flashcardsView, statsView, mistakesView, vocabTestView, verbFormsView, learnPathView } from './views/tools.js';
 import { errorBox, pageHead } from './views/common.js';
 import { writingView } from './views/writing.js';
 import { notebookView, notebookEntryView, correctionView, feedbackView } from './views/notebook.js';
@@ -52,6 +52,7 @@ async function route(){
     if(a === 'uebertragen' && b){ setNav({ page: a }); document.title = 'Lernstand übernehmen · Englisch'; return transferView(main, parts.slice(1).join('/')); }
     if(a === 'lernpfad'){ setNav({ page: a }); document.title = 'Lernpfad · Englisch'; return learnPathView(main, b, c, d); }
     if(a === 'vokabeltest'){ setNav({ page: 'wortliste' }); return vocabTestView(main); }
+    if(a === 'verbformen'){ setNav({ page: 'wortliste' }); document.title = 'Verbformen · Englisch'; return verbFormsView(main); }
     if(a === 'trainer'){ setNav({ page: a }); document.title = 'Trainer · Englisch'; return trainerView(main); }
     if(a === 'schreibheft'){ setNav({ page: a }); return b ? notebookEntryView(main, parts.slice(1).join('/')) : notebookView(main); }
     if(a === 'korrektur' && b){ setNav({ page: a }); return correctionView(main, parts.slice(1).join('/')); }

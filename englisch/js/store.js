@@ -46,10 +46,12 @@ export const store = {
 
   // ---------- Wortliste
   words: () => read('words', []),
-  addWord(en, de, source){
+  // extra (z. B. forms: {past, pp} bei unregelmäßigen Verben) wird auch bei schon vorhandenen Wörtern ergänzt
+  addWord(en, de, source, extra){
     const list = read('words', []);
-    if(list.some(w => w.en.toLowerCase() === en.toLowerCase())) return false;
-    list.unshift({ en, de, source: source || '', date: new Date().toISOString().slice(0, 10) });
+    const old = list.find(w => w.en.toLowerCase() === en.toLowerCase());
+    if(old){ if(extra && Object.keys(extra).some(k => old[k] == null)){ Object.keys(extra).forEach(k => { if(old[k] == null) old[k] = extra[k]; }); write('words', list); } return false; }
+    list.unshift({ en, de, source: source || '', date: new Date().toISOString().slice(0, 10), ...(extra || {}) });
     write('words', list); return true;
   },
   removeWord(en){ write('words', read('words', []).filter(w => w.en !== en)); },

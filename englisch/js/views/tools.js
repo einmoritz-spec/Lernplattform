@@ -7,6 +7,7 @@ import { translate } from '../dictionary.js';
 import { pageHead, sidebarFor } from './common.js';
 import { renderSet } from '../ex/index.js';
 import { vocabTest } from '../ex/vocabtest.js';
+import { formsTest } from '../ex/formstest.js';
 
 // ------------------------------------------------------------------ Wortliste
 export function wordListView(main){
@@ -21,6 +22,7 @@ export function wordListView(main){
       <button class="icon-btn plain" data-hide></button>
       <a class="btn small" href="#/karteikarten">${icon('cards')} Üben</a>
       <a class="btn ghost small" href="#/vokabeltest">${icon('check')} Test</a>
+      <a class="btn ghost small" href="#/verbformen" data-forms hidden>Formen</a>
       <button class="icon-btn plain" data-csv data-tip="Als CSV herunterladen">${icon('down')}</button>
       <button class="icon-btn plain" data-clear data-tip="Liste leeren">${icon('trash')}</button>
     </div><div data-list></div></section>`);
@@ -31,6 +33,9 @@ export function wordListView(main){
   const dots = (n, en) => `<span class="wl-box" data-word="${esc(en)}" aria-label="Fach ${n} von 5">${[1, 2, 3, 4, 5].map(i => `<button type="button" data-box="${i}" class="${i <= n ? 'on' : ''}" title="Fach ${i}"></button>`).join('')}<b>${n}</b></span>`;
   const draw = () => {
     const list = store.words(), rev = deFirst();
+    card.querySelector('[data-forms]').hidden = !list.some(w => w.forms);
+    // unregelmäßige Formen klein und grau hinter dem englischen Wort
+    const enHtml = w => `${esc(w.en)}${w.forms ? `<small class="wl-forms">${esc(w.forms.past)} · ${esc(w.forms.pp)}</small>` : ''}`;
     const dirBtn = card.querySelector('[data-dir]');
     dirBtn.innerHTML = `${rev ? 'Deutsch' : 'Englisch'} ${icon('swap')} ${rev ? 'Englisch' : 'Deutsch'}`;
     dirBtn.dataset.tip = 'Richtung tauschen';
@@ -44,8 +49,8 @@ export function wordListView(main){
       ${sorted.map(w => {
         const a = rev ? w.de : w.en, b = rev ? w.en : w.de;
         return `<li><button class="wl-say" data-say="${esc(w.en)}" data-tip="Vorlesen">${icon('speaker')}</button>
-          <span class="wl-a${rev ? '' : ' en'}">${esc(a)}</span>
-          <span class="wl-b${hide ? ' hid' : ''}${rev ? ' en' : ''}" ${hide ? 'data-reveal' : ''}>${esc(b)}</span>
+          <span class="wl-a${rev ? '' : ' en'}">${rev ? esc(a) : enHtml(w)}</span>
+          <span class="wl-b${hide ? ' hid' : ''}${rev ? ' en' : ''}" ${hide ? 'data-reveal' : ''}>${rev ? enHtml(w) : esc(b)}</span>
           ${dots(store.box(w.en), w.en)}
           <button class="wl-del" data-del="${esc(w.en)}" data-tip="Entfernen">${icon('x')}</button></li>`;
       }).join('')}</ul>`
@@ -71,7 +76,7 @@ export function wordListView(main){
     if(e.target.closest('[data-dir]')){ store.set('wlDir', deFirst() ? 'en' : 'de'); draw(); }
     if(e.target.closest('[data-clear]') && store.words().length && confirm('Wirklich alle Wörter löschen?')){ store.clearWords(); draw(); }
     if(e.target.closest('[data-csv]')){
-      const rows = [['Englisch', 'Deutsch'], ...store.words().map(w => [w.en, w.de])];
+      const rows = [['Englisch', 'Deutsch', 'Simple Past', 'Past Participle'], ...store.words().map(w => [w.en, w.de, w.forms?.past || '', w.forms?.pp || ''])];
       const csv = rows.map(r => r.map(x => `"${String(x).replace(/"/g, '""')}"`).join(';')).join('\n');
       const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + csv], { type: 'text/csv' })); a.download = 'wortliste.csv'; a.click();
     }
@@ -173,6 +178,15 @@ export function vocabTestView(main){
   main.append(vocabTest(words, { title: `${words.length} Wörter`, leitner: true }));
 }
 
+// ------------------------------------------------------------------ Unregelmäßige Formen der Verben aus der Wortliste üben
+export function verbFormsView(main){
+  renderSidebar(null);
+  const words = store.words().filter(w => w.forms);
+  main.innerHTML = pageHead({ title: 'Verbformen üben', meta: 'Unregelmäßige Verben aus deiner Wortliste' });
+  if(!words.length){ main.append(el(`<section class="card"><p class="empty">Noch keine unregelmäßigen Verben in deiner Wortliste. Verben, die du in einer Blitzrunde falsch hast, landen automatisch hier.</p></section>`)); return; }
+  main.append(formsTest(words, { title: `${words.length} ${words.length === 1 ? 'Verb' : 'Verben'}` }));
+}
+
 // ------------------------------------------------------------------ Karteikarten (Leitner-System)
 export async function flashcardsView(main, unitPath){
   renderSidebar(null);
@@ -202,10 +216,11 @@ export async function flashcardsView(main, unitPath){
       return;
     }
     const w = cards[pos];
+    const fm = w.forms ? `<small class="flash-forms">${esc(w.en)} – ${esc(w.forms.past)} – ${esc(w.forms.pp)}</small>` : '';
     const front = reverse ? w.de : w.en, back = reverse ? w.en : w.de;
     card.innerHTML = `<div class="toolbar" style="justify-content:space-between"><span class="instruction" style="margin:0">Karte ${pos + 1} von ${cards.length} · Fach ${store.box(w.en)}</span>
         <span style="display:flex;gap:8px"><button class="icon-btn" data-say title="Vorlesen">${icon('speaker')}</button><button class="btn ghost small" data-dir>${reverse ? 'Deutsch' : 'Englisch'} ${icon('swap')} ${reverse ? 'Englisch' : 'Deutsch'}</button></span></div>
-      <div class="flash"><div class="flash-inner"><div class="flash-face">${esc(front)}</div><div class="flash-face flash-back">${esc(back)}</div></div></div>
+      <div class="flash"><div class="flash-inner"><div class="flash-face">${esc(front)}</div><div class="flash-face flash-back">${esc(back)}${fm}</div></div></div>
       <div class="flash-actions" hidden><button class="btn ghost" data-k="0">Nochmal</button><button class="btn" data-k="1">${icon('check')} Gewusst</button></div>
       <p class="instruction" style="text-align:center;margin:10px 0 0" data-tipline>Karte antippen oder Leertaste zum Umdrehen</p>
       <div class="boxes">${boxes}</div>`;
