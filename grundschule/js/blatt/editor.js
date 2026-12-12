@@ -366,7 +366,7 @@ function felder(liste, d, ziel) {
       case "anw": {
         const def = B[d.typ];
         return `<div class="ab-f">${`<label>${def.anwLang ? "Aufgabe" : "Arbeitsanweisung"}</label>`}${werkzeugRich()}<textarea data-k="anw" rows="${def.anwLang ? 3 : 2}">${esc(d.anw ?? "")}</textarea>
-          <div class="ab-anw-reihe"><div class="ab-sym">${Object.entries(SYM).map(([k, s]) => `<button data-sym="${k}" class="${(d.sym || []).includes(k) ? "an" : ""}" data-tip="${esc(s[0])}"><svg viewBox="0 0 10 10"><path d="${s[1]}"/></svg></button>`).join("")}</div>
+          <div class="ab-anw-reihe"><div class="ab-sym">${Object.entries(SYM).map(([k, s]) => `<button data-sym="${k}" class="${(d.sym || []).includes(k) ? "an" : ""}" data-tip="${esc(s[0])}"><svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="stroke-width:${s[2] ? 1.55 : .65}"><path d="${s[1]}"/></svg></button>`).join("")}</div>
           <div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div></div>`;
       }
       case "raster": return rasterFeld(d, f);
