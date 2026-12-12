@@ -181,7 +181,7 @@ AB.exportWord = async (doc, art) => {
     if (s.titel || felder.length) {
       const rechts = [];
       felder.forEach(([, l, n], i) => { rechts.push(new D.TextRun({ text: (i ? "   " : "") + l + ": ", font, size: Math.round(c0.size * .72 * 2) }), new D.TextRun({ text: "_".repeat(n * 2), font: "Andika", size: Math.round(c0.size * .72 * 2), color: "6B7680" })); });
-      kinder.push(new D.Paragraph({ tabStops: [{ type: D.TabStopType.RIGHT, position: TW(cw) }], border: { bottom: { style: D.BorderStyle.SINGLE, size: 10, color: "16202B", space: 3 } }, spacing: { after: 240 },
+      kinder.push(new D.Paragraph({ tabStops: [{ type: D.TabStopType.RIGHT, position: TW(cw) }], border: s.kopfLinie === false ? undefined : { bottom: { style: D.BorderStyle.SINGLE, size: 10, color: "16202B", space: Math.min(31, Math.round(3 + (+s.kopfAbstand || 0) * 2.83)) } }, spacing: { after: 240 + TW(+s.kopfAbstand || 0) * (s.kopfLinie === false ? 1 : 0) },
         children: [new D.TextRun({ text: s.titel || "", font, bold: true, size: Math.round(c0.size * 1.45 * 2) }), new D.TextRun({ text: "\t" }), ...rechts] }));
     }
     if (loes) kinder.push(new D.Paragraph({ alignment: D.AlignmentType.RIGHT, children: [new D.TextRun({ text: "Lösung", bold: true, color: hex(FARBE.loes), font: "Andika", size: 18 })] }));

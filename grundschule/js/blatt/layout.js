@@ -20,14 +20,21 @@ function kopf(doc, w) {
   const fs = c.size * .72;
   let fb = felder.reduce((a, f) => a + txtBreite(f[1] + ":", { fam, size: fs }) + 2 + f[2] + 5, 0);
   let svg = "";
-  // passt der Titel neben die Felder? Sonst Felder in eine zweite Zeile
-  const t1 = s.titel ? satz([{ t: s.titel, b: true }], { w, size: c.size * 1.45, fam, lh: 1.15 }) : { h: 0, svg: "", breite: 0 };
-  const zweizeilig = felder.length && t1.breite + 6 + fb > w;
-  if (zweizeilig) fb = w + 5;   // Felder über die ganze Breite verteilen
-  const t = t1;
+  // Felder neben den Titel; erst schmaler machen, nur wenn es gar nicht passt in eine zweite Zeile
+  const t = s.titel ? satz([{ t: s.titel, b: true }], { w, size: c.size * 1.45, fam, lh: 1.15 }) : { h: 0, svg: "", breite: 0 };
+  const MIN = { name: 34, klasse: 12, datum: 22, nr: 9 };
+  const labels = felder.reduce((a, f) => a + txtBreite(f[1] + ":", { fam, size: fs }) + 2 + 5, 0);
+  const platz = w - (t.breite ? t.breite + 8 : 0) - labels + 5;
+  const summe = felder.reduce((a, f) => a + f[2], 0), minSumme = felder.reduce((a, f) => a + MIN[f[0]], 0);
+  let zweizeilig = false;
+  if (felder.length && summe > platz) {
+    if (minSumme <= platz) { const k = (platz - minSumme) / (summe - minSumme); felder.forEach(f => f[2] = MIN[f[0]] + (f[2] - MIN[f[0]]) * k); }
+    else { zweizeilig = true; const rest = w - labels + 5; felder.forEach(f => f[2] = f[2] / summe * rest); }
+  }
+  fb = felder.reduce((a, f) => a + txtBreite(f[1] + ":", { fam, size: fs }) + 2 + f[2] + 5, 0);
+  const luft = Math.max(0, +s.kopfAbstand || 0);
   const h = Math.max(t.h, 10) + 2 + (zweizeilig ? fs * PT * 2.4 : 0);
   const zeileY = h - 2.2;
-  if (zweizeilig) { const rest = w - felder.reduce((a, f) => a + txtBreite(f[1] + ":", { fam, size: fs }) + 2 + 5, 0) + 5; const summe = felder.reduce((a, f) => a + f[2], 0); felder.forEach(f => f[2] = f[2] / summe * rest); }
   let xx = w - fb + 5;
   for (const [, l, lw] of felder) {
     svg += txt(xx, zeileY, l + ":", { fam, size: fs, farbe: "#333" });
@@ -36,8 +43,9 @@ function kopf(doc, w) {
     xx += lw + 5;
   }
   svg += `<g transform="translate(0 ${r2(zweizeilig ? 0 : h - t.h - 1.2)})">${t.svg}</g>`;
-  svg += S.linie(0, h + 1.2, w, h + 1.2, { d: .5 });
-  return { h: h + 1.2, svg };
+  if (s.kopfLinie !== false) svg += S.linie(0, h + 1.2 + luft, w, h + 1.2 + luft, { d: .5 });
+  return { h: h + 1.2 + luft, svg, linieY: h + 1.2 + luft };
+
 }
 
 /* Arbeitsanweisung über einem Baustein */
