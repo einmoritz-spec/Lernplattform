@@ -838,6 +838,7 @@ def main():
                 n += 1
         return n
     beste = max((vers, vers - 1, vers + 1), key=lambda v: (treffer(v), v == vers))
+    beste = max(range(vers - 2, vers + 7), key=lambda v: (treffer(v), v == beste, -abs(v - vers))) if treffer(beste) < max(3, len(artikel) // 2) else beste
     if beste != vers:
         print(f"Seitenversatz {vers} → {beste} (Titel stehen dort: {treffer(beste)} gegen {treffer(vers)})")
         vers = beste
