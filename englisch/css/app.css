@@ -1811,3 +1811,66 @@ a.bz-row:hover{background:var(--surface-2)}
 /* Offenes Pop-up: Hintergrund steht still, gescrollt wird nur im Pop-up */
 html:has(.overlay:not([hidden])){overflow:hidden}
 .overlay,.overlay *{overscroll-behavior:contain}
+
+/* ---------- Schreibheft (neu) */
+.wc-nb{margin-left:auto;display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;color:var(--muted);text-decoration:none}
+.wc-nb svg{width:15px;height:15px}
+.wc-nb:hover{color:var(--navy-800)}
+.nb-up{color:var(--ok);font-weight:600}.nb-down{color:var(--bad);font-weight:600}
+.nb-new{margin-bottom:12px}
+.nb-new .nb-main small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nb-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+.nb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;min-width:0}
+.nb-page{display:flex;flex-direction:column;gap:6px;padding:16px 18px 14px;border-radius:14px;background:var(--surface,#fff);border:1px solid var(--line);box-shadow:var(--shadow);text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s;min-width:0}
+.nb-page:hover{transform:translateY(-2px);border-color:var(--line-strong)}
+.nb-page .nb-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.nb-page .nb-top small{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nb-page em,.nb-state{flex:none;font-style:normal;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--surface-2);color:var(--muted)}
+.st-korrigiert em,.nb-state.st-korrigiert{background:var(--ok-bg);color:var(--ok)}
+.st-ueberarbeitet em,.nb-state.st-ueberarbeitet{background:#e6efff;color:#2563c9}
+.st-neu em,.nb-state.st-neu{background:#fff3cf;color:#9a6a00}
+.nb-head{font-size:15.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nb-lines{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:26px;color:var(--muted);
+  background:repeating-linear-gradient(to bottom,transparent 0 25px,#e7e1d3 25px 26px);min-height:78px;margin-top:2px}
+.nb-foot{font-size:12px;color:var(--faint)}
+.nb-chip > svg{display:none}
+/* ein Text */
+.nb-ph{align-items:center}
+.nb-ph h1{flex:1 1 auto;min-width:0}
+.nb-meta{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;font-size:13.5px}
+.nb-meta a{color:var(--navy-800);font-weight:600}
+.page-head:has(.nb-ph){align-items:flex-start;flex-wrap:nowrap}
+.nb-del{flex:none;margin-top:4px}
+.nb-entry{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;align-items:start;max-width:none}
+.nb-entry.single{grid-template-columns:minmax(0,880px)}
+.nb-left,.nb-right{display:grid;gap:16px;min-width:0}
+.nb-left > .card,.nb-right > .card{margin:0}
+.nb-right{position:sticky;top:calc(var(--head) + 16px);max-height:calc(100vh - var(--head) - 32px);overflow:auto}
+.nb-fb .nb-comment{margin:0 0 12px}
+.nb-fbtext{font-size:16.5px;line-height:1.9}
+.nb-ta{min-height:160px;resize:none;overflow:hidden;font-size:16px;line-height:1.7}
+.nb-vers{display:block}
+.nb-vers ul{list-style:none;margin:0;padding:0}
+.nb-vers li{border-bottom:0;border-top:1px solid var(--line);padding:0}
+.nb-vers li:first-child{border-top:0}
+.nb-vers summary{display:flex;justify-content:space-between;gap:10px;padding:8px 0;cursor:pointer;font-size:14px;color:var(--ink);list-style:none}
+.nb-vers summary::-webkit-details-marker{display:none}
+.nb-vers summary small{color:var(--faint);font-size:12.5px}
+.nb-vers p{white-space:pre-wrap;margin:0 0 10px;font-size:13.5px;color:var(--muted)}
+@media (max-width:900px){
+  .nb-layout,.nb-entry{grid-template-columns:minmax(0,1fr)}
+  .nb-aside{position:static;order:-1}
+  .nb-entry{gap:14px}
+  .nb-left,.nb-right{display:contents}
+  .nb-fb{order:1}.nb-mlist{order:2}.nb-edit{order:3}.nb-vers{order:4}
+  .nb-grid{grid-template-columns:minmax(0,1fr)}
+  .nb-lines{-webkit-line-clamp:2;min-height:52px}
+}
+@media (max-width:700px){
+  .nb-page{padding:14px 15px 12px}
+  .nb-focus{padding:14px 16px}
+  .nb-focus .ex-head{margin-bottom:8px}
+  .nb-focus h3{font-size:16px}
+  .nb-focus .nb-chip{font-size:12.5px;padding:4px 9px}
+  .nb-fbtext{font-size:16px}
+}

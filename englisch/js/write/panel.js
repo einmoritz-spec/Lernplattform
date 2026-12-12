@@ -26,7 +26,7 @@ export function attachCheck(ta, ctx, opts = {}){
   box.innerHTML = `<div class="wc-bar">
       <button type="button" class="btn small" data-check>${icon('check')} Prüfen</button>
       <button type="button" class="btn ghost small" data-send>${icon('send')} Senden</button>
-      <span class="wc-status"></span></div>
+      <span class="wc-status"></span>${opts.inNotebook ? '' : `<a class="wc-nb" href="#/schreibheft/${encodeURIComponent(ctx.id)}"${notebook.get(ctx.id) ? '' : ' hidden'}>${icon('notebook')} Im Schreibheft</a>`}</div>
     <div class="wc-result" hidden><div class="wc-sum"></div><div class="wc-text"></div><div class="wc-detail" hidden></div><ul class="wc-notes"></ul></div>`;
   (opts.after || ta).after(box);
   const $ = s => box.querySelector(s);
@@ -70,6 +70,7 @@ export function attachCheck(ta, ctx, opts = {}){
     render(st.notes);
     status('Genaue Prüfung läuft …');
     notebook.addCheck(ctx, text, found);
+    const nb = box.querySelector('.wc-nb'); if(nb) nb.hidden = false;
     const online = await checkOnline(text);
     if(my !== run || ta.value !== text) return;
     if(online){
@@ -87,6 +88,7 @@ export function attachCheck(ta, ctx, opts = {}){
     if(e.target.closest('[data-send]')){
       if(!ta.value.trim()){ toast('Schreib zuerst etwas.'); return; }
       const entry = notebook.upsert(ctx, ta.value);
+      const nb = box.querySelector('.wc-nb'); if(nb) nb.hidden = false;
       shareLink(await sendLink(entry), 'Text senden');
       return;
     }

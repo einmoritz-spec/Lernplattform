@@ -2,7 +2,7 @@
 import { $, $$, esc, icon, gradeLabel, toast, tts } from './util.js';
 import { manifest, entries, load, href } from './data.js';
 import { store } from './store.js';
-import { translate } from './dictionary.js';
+import { translate, translateIn } from './dictionary.js';
 
 let nav = { tab: null, area: null, entry: null };
 let sideState = null;
@@ -290,7 +290,7 @@ function wordAt(x, y){
   const range = document.createRange(); range.setStart(node, i); range.setEnd(node, j);
   const rect = range.getBoundingClientRect();
   if(x < rect.left - 4 || x > rect.right + 4 || y < rect.top - 4 || y > rect.bottom + 4) return null;
-  return { word: word.replace(/’/g, "'"), rect, german: GERMAN.test(t) };
+  return { word: word.replace(/’/g, "'"), rect, german: GERMAN.test(t), before: t.slice(Math.max(0, i - 60), i), after: t.slice(j, j + 40) };
 }
 
 function placePopover(pop, rect){
@@ -304,12 +304,12 @@ function placePopover(pop, rect){
 function showPopover(hit){
   const { word, rect } = hit;
   const pop = $('#popover');
-  const t = translate(word);
+  const t = translateIn(word, hit.before, hit.after) || translate(word);
   const source = document.querySelector('.page-head h1')?.textContent || document.title.replace(/ · Englisch$/, '');
   if(t){
-    const added = store.addWord(t.lemma, t.de, source);
+    const res = store.addWord(t.lemma, t.de, source), added = res === true;
     pop.innerHTML = `<div class="en">${esc(t.lemma)}</div><div class="de">${esc(t.de)}</div>
-      <div class="row"><span class="pop-note">${icon('check')} ${added ? 'in der Wortliste' : 'steht schon in der Wortliste'}</span>
+      <div class="row"><span class="pop-note">${icon('check')} ${added ? 'in der Wortliste' : res === 'merged' ? 'Bedeutung in der Wortliste ergänzt' : 'steht schon in der Wortliste'}</span>
       ${added ? `<button class="btn ghost small" data-undo>Rückgängig</button>` : ''}<button class="btn ghost small" data-say title="Vorlesen">${icon('speaker')}</button></div>`;
     pop.onclick = e => {
       if(e.target.closest('[data-say]')) tts.speak(t.lemma);
