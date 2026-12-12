@@ -234,6 +234,57 @@ def baue_lehrplan(pfad):
     return lp
 
 
+REIHEN = {
+    "gm": ("Grundschule Mathematik", "mathe"),
+    "gd": ("Grundschule Deutsch", "deutsch"),
+    "gs": ("Grundschule Sachunterricht", "sachunterricht"),
+    "fm": ("Fördermagazin Grundschule", "foerder"),
+}
+ARTEN = {"Grundlagen", "Unterrichtsidee", "Leistung & Beurteilung", "Eltern", "Knobelei", "Magazin"}
+
+
+def baue_zeitschriften(themen_ids):
+    """Liest zeitschriften/*.md (ein Heft pro Datei) und liefert die Hefte mit Artikeln."""
+    hefte = []
+    for pfad in sorted((ROOT / "zeitschriften").glob("*.md")):
+        kopf, rest = frontmatter(pfad.read_text(encoding="utf-8"), pfad.name)
+        reihe = kopf.get("reihe", "")
+        if reihe not in REIHEN:
+            FEHLER.append(f"{pfad.name}: unbekannte Reihe „{reihe}“"); continue
+        heft = {"id": pfad.stem, "reihe": reihe, "reihenname": REIHEN[reihe][0], "nr": kopf.get("nr", ""),
+                "heftnr": kopf.get("heftnr", ""), "jahr": kopf.get("jahr", ""), "titel": kopf.get("titel", ""),
+                "drive": kopf.get("drive", ""), "versatz": int(kopf.get("versatz", "0") or 0), "artikel": []}
+        for block in re.split(r"^## ", rest, flags=re.M)[1:]:
+            zeilen = block.strip().split("\n")
+            teile = [t.strip() for t in zeilen[0].split("|")]
+            if len(teile) < 3:
+                FEHLER.append(f"{pfad.name}: Kopfzeile „{zeilen[0][:40]}“ unvollständig"); continue
+            a = {"titel": teile[0], "seite": int(teile[1]), "art": teile[2], "klassen": teile[3] if len(teile) > 3 else "",
+                 "themen": [], "material": "", "text": ""}
+            if a["art"] not in ARTEN:
+                FEHLER.append(f"{pfad.name}: unbekannte Art „{a['art']}“")
+            text = []
+            for z in zeilen[1:]:
+                if z.startswith("themen:"):
+                    a["themen"] = liste(z[7:])
+                elif z.startswith("material:"):
+                    a["material"] = z[9:].strip()
+                elif z.strip():
+                    text.append(z.strip())
+            a["text"] = inline(" ".join(text))
+            for t in a["themen"]:
+                if not t.startswith("didaktik:") and t not in themen_ids:
+                    FEHLER.append(f"{pfad.name} / {a['titel'][:30]}: Thema „{t}“ unbekannt")
+            heft["artikel"].append(a)
+        seiten = [a["seite"] for a in heft["artikel"]]
+        for i, a in enumerate(heft["artikel"]):
+            nach = [s for s in seiten if s > a["seite"]]
+            a["bis"] = (min(nach) - 1) if nach else a["seite"] + 1
+        hefte.append(heft)
+    hefte.sort(key=lambda h: (list(REIHEN).index(h["reihe"]), str(h["jahr"]), h["id"]))
+    return hefte
+
+
 def main():
     daten = ROOT / "daten"
     (daten / "themen").mkdir(parents=True, exist_ok=True)
@@ -267,6 +318,10 @@ def main():
             FEHLER.append(f"{t['id']}: fehlt in REIHE")
     index.sort(key=lambda t: (FAECHER.index(t["fach"]), pos[t["fach"]].get(t["id"], 999)))
     (daten / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
+    themen_ids = {t["id"] for t in index}
+    hefte = baue_zeitschriften(themen_ids)
+    (daten / "zeitschriften.json").write_text(json.dumps(hefte, ensure_ascii=False), encoding="utf-8")
+    print("Hefte:", len(hefte), "Artikel:", sum(len(h["artikel"]) for h in hefte))
     (daten / "lehrplaene.json").write_text(json.dumps(lehrplaene, ensure_ascii=False), encoding="utf-8")
     zahl = {f: sum(1 for t in index if t["fach"] == f) for f in FAECHER}
     print("Themen:", zahl, "Aufgaben:", sum(t["n"] for t in index))

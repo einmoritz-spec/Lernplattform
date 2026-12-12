@@ -17,9 +17,9 @@ const FAECHER = {
 };
 const LAENDER = { alle: ["Alle Länder", "Alle"], he: ["Hessen", "HE"], th: ["Thüringen", "TH"], lsa: ["Sachsen-Anhalt", "LSA"] };
 const LAND_REIHE = ["he", "th", "lsa"];
-const ABSCHNITT_REIHE = ["sachinfo", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "ideen", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan"];
+const ABSCHNITT_REIHE = ["sachinfo", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "ideen", "spiele", "differenzierung", "wortschatz", "medien", "zeitschriften", "lehrplan"];
 const ABSCHNITT_NAME = { sachinfo: "Sachinfo", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
-  aufgaben: "Aufgaben", versuche: "Versuche", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", lehrplan: "Lehrplan" };
+  aufgaben: "Aufgaben", versuche: "Versuche", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan" };
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -50,7 +50,7 @@ const Z = {
   blatt: ls.get("blatt", []),
   zuletzt: ls.get("zuletzt", []),
   leisteZu: ls.get("leisteZu", false),
-  index: [], lp: {}, knoten: {}, rueck: {}, themaCache: {},
+  index: [], lp: {}, knoten: {}, rueck: {}, themaCache: {}, hefte: [], zsThema: {},
 };
 const speichern = () => { ls.set("merk", Z.merk); ls.set("blatt", Z.blatt); zaehler(); };
 const faecherSichtbar = () => Object.keys(FAECHER).filter(f => !FAECHER[f].nur || Z.land === "alle" || FAECHER[f].nur.includes(Z.land));
@@ -77,6 +77,8 @@ async function laden() {
         text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l])].join(" ") };
   }
   for (const t of idx) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
+  try { Z.hefte = await fetch("daten/zeitschriften.json").then(r => r.json()); } catch { Z.hefte = []; }
+  for (const h of Z.hefte) for (const a of h.artikel) { a.heft = h; for (const t of a.themen) (Z.zsThema[t] ||= []).push(a); }
 }
 async function thema(fach, id) {
   const k = fach + "/" + id;
@@ -171,6 +173,7 @@ async function zeigeThema(fach, id) {
     else if (key === "werkzeug" && t.werkzeuge.length) teile.push({ key, html: `<div id="werkzeuge"></div>` });
     else if (key === "wortschatz" && t.wortschatz.length)
       teile.push({ key, html: `<div class="wort">${t.wortschatz.map(w => `<div><b>${esc(w.wort)}</b>${w.erkl}</div>`).join("")}</div>` });
+    else if (key === "zeitschriften" && (Z.zsThema[id] || []).length) teile.push({ key, html: zsKarten(Z.zsThema[id], id) });
     else if (key === "lehrplan" && lpRefs.length) teile.push({ key, html: `<div class="lehrplan-bezug">${lpRefs.map(r => `
         <a class="lp-ref" href="#/lehrplan/${r.key}/${r.land}/${r.k.id}"><span class="lk">${LAENDER[r.land][1]}${r.plan.fassung ? " " + esc(r.plan.fassung) : ""}</span>
         <span><b>${esc(r.k.titel)}</b><small>${esc(r.stufe)} · ${esc(r.bereich)}${r.k.seite ? ` · S. ${esc(r.k.seite)}` : ""}</small></span></a>`).join("")}</div>` });
@@ -512,6 +515,18 @@ function suchen(q) {
     for (const x of w) a = a.replace(new RegExp("(" + x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>");
     return `<a href="#/lehrplan/${r.key}/${r.land}/${r.k.id}" class="lp-tr"><span class="f" style="background:var(--${r.fach})"></span><span class="lk">${LAENDER[r.land][1]}${r.plan.fassung ? " " + esc(r.plan.fassung) : ""}</span><span><b>${esc(r.k.titel)}</b><small>${esc(r.stufe)} · ${esc(r.bereich)} · … ${a} …</small></span></a>`;
   }).join("");
+  if (w.length) {
+    const zsErg = [];
+    for (const h of Z.hefte) for (const a of h.artikel) {
+      const ti = norm(a.titel), tx = norm(a.text + " " + a.material + " " + h.titel);
+      let s = 0, ok = true;
+      for (const x of w) { if (ti.includes(x)) s += 5; else if (tx.includes(x)) s += 1; else { ok = false; break; } }
+      if (ok) zsErg.push({ a, s: s + (a.art === "Unterrichtsidee" ? .5 : 0) });
+    }
+    zsErg.sort((x, y) => y.s - x.s);
+    if (zsErg.length) box.innerHTML += `<div class="such-tr">Zeitschriften</div>` + zsErg.slice(0, 12).map(({ a }) =>
+      `<a href="#" data-zs="${a.heft.id}|${a.seite}" class="lp-tr"><span class="f" style="background:var(--zs-${a.heft.reihe})"></span><span class="lk">${zsHeftName(a.heft)}</span><span><b>${esc(a.titel)}</b><small>${esc(a.art)}${a.klassen ? " · " + zsKlasse(a) : ""} · ${a.text.replace(/<[^>]+>/g, "").slice(0, 110)}…</small></span></a>`).join("");
+  }
   if (!box.innerHTML) box.innerHTML = `<div class="nix">${w.length ? "Nichts gefunden." : ""}</div>`;
 }
 
@@ -530,12 +545,117 @@ function infoAuf() {
   $("#info").hidden = false;
 }
 
+
+/* ---------- Zeitschriften ---------- */
+const ZS_KURZ = { gm: "GM", gd: "GD", gs: "GS", fm: "FM" };
+const ZS_ART_REIHE = ["Unterrichtsidee", "Leistung & Beurteilung", "Grundlagen", "Knobelei", "Magazin", "Eltern"];
+const ZS_DIDAKTIK = { sichern: "Sichern", lernstrategien: "Lernstrategien", digital: "Digitale Medien", sprache: "Sprache im Fach",
+  kooperativ: "Kooperatives Lernen", darstellungen: "Darstellungen", methoden: "Methoden", bilderbuch: "Bilderbücher",
+  bewegung: "Bewegung", ausserschulisch: "Außerschulisch", spiele: "Spiele", differenzierung: "Differenzierung",
+  diagnose: "Diagnose", daz: "DaZ", ki: "KI", bne: "BNE", gespraech: "Gespräche", uebergaenge: "Übergänge", inklusion: "Inklusion" };
+const zsHeftName = h => `${ZS_KURZ[h.reihe]} ${h.heftnr || h.nr}`;
+const zsSeiten = a => a.bis > a.seite ? `S. ${a.seite}–${a.bis}` : `S. ${a.seite}`;
+const zsKlasse = a => a.klassen ? `Kl. ${a.klassen.replace(/\s*[–-]\s*/, "–")}` : "";
+const zsSort = (x, y) => ZS_ART_REIHE.indexOf(x.art) - ZS_ART_REIHE.indexOf(y.art) || String(y.heft.jahr).localeCompare(String(x.heft.jahr)) || x.seite - y.seite;
+function zsKarte(a) {
+  const klein = a.art === "Eltern" || a.art === "Knobelei";
+  return `<button class="zs-karte ${klein ? "klein" : ""}" data-zs="${a.heft.id}|${a.seite}" style="--zs:var(--zs-${a.heft.reihe})">
+    <span class="zs-kopf"><span class="zs-heft">${zsHeftName(a.heft)}<small>${esc(a.heft.jahr)}</small></span><span class="zs-art">${esc(a.art)}</span></span>
+    <b>${esc(a.titel)}</b>${klein ? "" : `<span class="zs-txt">${a.text}</span>`}
+    <span class="zs-fuss">${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}<span class="zs-hn">${esc(a.heft.titel)}</span></span></button>`;
+}
+function zsKarten(liste) {
+  const l = [...liste].sort(zsSort);
+  const haupt = l.filter(a => a.art !== "Eltern" && a.art !== "Knobelei"), rest = l.filter(a => !haupt.includes(a));
+  return `<div class="zs-raster">${haupt.map(zsKarte).join("")}</div>${rest.length ? `<div class="zs-raster klein">${rest.map(zsKarte).join("")}</div>` : ""}`;
+}
+function zsFinde(heftId, seite) {
+  const h = Z.hefte.find(x => x.id === heftId); if (!h) return null;
+  return h.artikel.find(a => a.seite === +seite) || null;
+}
+function zsThemenChips(a, ohne) {
+  return a.themen.filter(t => t !== ohne).map(t => {
+    if (t.startsWith("didaktik:")) return `<span class="zs-chip did">${esc(ZS_DIDAKTIK[t.slice(9)] || t.slice(9))}</span>`;
+    const th = Z.index.find(x => x.id === t); if (!th) return "";
+    return `<a class="zs-chip" href="#/thema/${th.fach}/${th.id}" style="--akzent:var(--${th.fach})">${esc(th.titel)}</a>`;
+  }).join("");
+}
+async function zsOeffne(heftId, seite) {
+  const h = Z.hefte.find(x => x.id === heftId); if (!h) return;
+  const datei = await pdfHole("heft", h.id);
+  if (datei) { window.open(URL.createObjectURL(datei) + "#page=" + ((+seite || 1) + h.versatz), "_blank"); return; }
+  if (h.drive) window.open(`https://drive.google.com/file/d/${h.drive}/view`, "_blank", "noopener");
+}
+function zsZeige(heftId, seite) {
+  const a = zsFinde(heftId, seite); if (!a) return;
+  const h = a.heft, thema = (location.hash.match(/^#\/thema\/[^/]+\/([^/]+)/) || [])[1];
+  const andere = h.artikel.filter(x => x !== a && x.art !== "Eltern" && x.art !== "Knobelei").length;
+  $("#zsInhalt").innerHTML = `
+    <div class="zs-d-kopf" style="--zs:var(--zs-${h.reihe})">
+      <a href="#/zeitschriften/${h.id}" class="zs-d-heft">${esc(h.reihenname)} ${esc(h.heftnr || h.nr)} · ${esc(h.jahr)} · <i>${esc(h.titel)}</i></a>
+      <a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a></div>
+    <h2>${esc(a.titel)}</h2>
+    <div class="zs-d-meta"><span class="zs-art">${esc(a.art)}</span>${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}</div>
+    <p class="zs-d-text">${a.text}</p>
+    ${a.material ? `<div class="zs-d-mat">${ICON.blatt}<span>${esc(a.material)}</span></div>` : ""}
+    ${a.themen.filter(t => t !== thema).length ? `<div class="zs-d-themen">${zsThemenChips(a, thema)}</div>` : ""}
+    <div class="zs-d-fuss"><button class="knopf" data-zsheft="${h.id}|${a.seite}">${ICON.rechts}Im Heft lesen</button>
+      ${andere ? `<a class="knopf leise" href="#/zeitschriften/${h.id}">Ganzes Heft · ${andere + 1} Beiträge</a>` : ""}</div>`;
+  $("#zsDetail").hidden = false;
+}
+function zsHeftTitel(h) { return `${esc(h.titel)}<small>${zsHeftName(h)} · ${esc(h.jahr)}</small>`; }
+async function zeigeZeitschriften(heftId) {
+  kopf(""); 
+  const reihen = Object.keys(ZS_KURZ).filter(r => Z.hefte.some(h => h.reihe === r));
+  const h = Z.hefte.find(x => x.id === heftId);
+  const aktReihe = h ? h.reihe : (reihen.includes(heftId) ? heftId : "");
+  unterleiste(`<a href="#/zeitschriften" class="ul-l ${!aktReihe ? "aktiv" : ""}">Alle</a>` + reihen.map(r => {
+    const n = Z.hefte.find(x => x.reihe === r).reihenname;
+    return `<a href="#/zeitschriften/${r}" class="ul-l ${r === aktReihe ? "aktiv" : ""}">${esc(n)}</a>`;
+  }).join(""));
+  if (!h) {
+    const zeigen = aktReihe ? [aktReihe] : reihen;
+    haupt().innerHTML = `<div class="seite">${zeigen.map(r => {
+      const hs = Z.hefte.filter(x => x.reihe === r).slice().reverse();
+      return `<div class="bereich-titel"><h2>${esc(hs[0].reihenname)}</h2><span class="n">${hs.length} Hefte</span></div>
+        <div class="zs-hefte">${hs.map(x => `<a class="zs-heftkachel" href="#/zeitschriften/${x.id}" style="--zs:var(--zs-${x.reihe})">
+          <span class="nr">${esc(x.heftnr || x.nr)}</span><b>${esc(x.titel)}</b><small>${esc(x.jahr)} · ${x.artikel.filter(a => a.art === "Unterrichtsidee" || a.art === "Leistung & Beurteilung").length} Unterrichtsideen</small></a>`).join("")}</div>`;
+    }).join("")}</div>`;
+    return;
+  }
+  const hs = Z.hefte.filter(x => x.reihe === h.reihe).slice().reverse();
+  const hatPdf = await pdfHat("heft", h.id);
+  const gruppen = ZS_ART_REIHE.map(art => [art, h.artikel.filter(a => a.art === art)]).filter(g => g[1].length);
+  haupt().innerHTML = `
+    <div class="mit-leiste ${Z.leisteZu ? "zu" : ""}" id="mitLeiste" style="padding-top:28px">
+      <nav class="seitenleiste baum zs-baum" id="leiste" style="--lt:28px"></nav>
+      <div class="inhalt">
+        <div class="zs-h-kopf" style="--zs:var(--zs-${h.reihe})"><span class="nr">${esc(h.heftnr || h.nr)}</span>
+          <div><h1>${esc(h.titel)}</h1><div class="zs-h-sub">${esc(h.reihenname)} · ${esc(h.jahr)}</div></div>
+          <div class="rechts"><button class="knopf" id="heftPdf" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "Heft-PDF lokal hinterlegen"}">${hatPdf ? ICON.haken + "PDF hinterlegt" : ICON.hoch + "PDF hinterlegen"}</button>
+          <button class="knopf" data-zsheft="${h.id}|1">Heft öffnen</button></div></div>
+        ${gruppen.map(([art, as]) => `<section class="zs-gruppe" id="g-${art.replace(/\W/g, "")}"><h3>${esc(art === "Unterrichtsidee" ? "Unterrichtsideen" : art === "Grundlagen" ? "Zur Sache" : art)}</h3>
+          ${as.map(a => `<div class="zs-zeile" data-zs="${h.id}|${a.seite}"><div class="zs-z-kopf"><b>${esc(a.titel)}</b>
+            <span class="zs-z-meta">${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}<a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a></span></div>
+            <p>${a.text}</p>${a.material ? `<div class="zs-d-mat">${ICON.blatt}<span>${esc(a.material)}</span></div>` : ""}<div class="zs-d-themen">${zsThemenChips(a)}</div></div>`).join("")}</section>`).join("")}
+      </div></div>`;
+  const leiste = $("#leiste");
+  leiste.innerHTML = `<button class="einklapp aufklapp" data-tip="Seitenleiste">${ICON.rechts}</button>` + hs.map((x, i) => {
+    const a = `<a href="#/zeitschriften/${x.id}" class="eintrag ${x === h ? "aktiv" : ""}">${esc(x.titel.split(" – ")[0])}<small>${esc(x.heftnr || x.nr)} · ${esc(x.jahr)}</small></a>`;
+    return i === 0 ? `<div class="erste">${a}<button class="einklapp zuklapp" data-tip="Einklappen">${ICON.links}</button></div>` : a;
+  }).join("");
+  leiste.onclick = ev => { if (ev.target.closest(".zuklapp, .aufklapp")) { const w = $("#mitLeiste"); Z.leisteZu = !w.classList.contains("zu"); w.classList.toggle("zu", Z.leisteZu); ls.set("leisteZu", Z.leisteZu); } };
+  $(".eintrag.aktiv", leiste)?.scrollIntoView({ block: "nearest" });
+  $("#heftPdf").onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern("heft", h.id, f.files[0]); zeigeZeitschriften(h.id); } f.value = ""; }; f.click(); };
+}
+
 /* ---------- Router ---------- */
 function eltern() {
   const p = location.hash.replace(/^#\/?/, "").split("/");
   if (p[0] === "thema") { const t = Z.index.find(x => x.fach === p[1] && x.id === p[2]); return `#/${p[1]}/${t?.bereich || ""}`; }
   if (FAECHER[p[0]] && p[1]) return `#/${p[0]}`;
   if (p[0] === "lehrplan" && p[3]) return `#/lehrplan/${p[1]}/${p[2]}`;
+  if (p[0] === "zeitschriften" && p[1]) { const h = Z.hefte.find(x => x.id === p[1]); return h ? `#/zeitschriften/${h.reihe}` : "#/zeitschriften"; }
   return "#/";
 }
 async function route() {
@@ -551,6 +671,7 @@ async function route() {
   else if (p[0] === "merkliste") zeigeMerkliste();
   else if (p[0] === "arbeitsblatt") await zeigeBlatt();
   else if (p[0] === "galerie") zeigeGalerie();
+  else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
   else zeigeStart();
   zaehler();
 }
@@ -572,6 +693,10 @@ function binden() {
     if (!e.target.closest(".logo-wahl")) $("#landMenue").hidden = true;
     const kl = e.target.closest("[data-klasse]");
     if (kl) { const k = +kl.dataset.klasse; Z.klassen.has(k) ? Z.klassen.delete(k) : Z.klassen.add(k); ls.set("klassen", [...Z.klassen]); route(); }
+    const zh = e.target.closest("[data-zsheft]");
+    if (zh) { e.preventDefault(); e.stopPropagation(); const [hid, sei] = zh.dataset.zsheft.split("|"); zsOeffne(hid, sei); return; }
+    const zs = e.target.closest("[data-zs]");
+    if (zs && (!e.target.closest("a") || e.target.closest("a").dataset.zs)) { $("#suche").hidden = true; e.preventDefault(); const [hid, sei] = zs.dataset.zs.split("|"); zsZeige(hid, sei); return; }
     const pdf = e.target.closest("[data-pdf]");
     if (pdf) { e.preventDefault(); const [l, f, s] = pdf.dataset.pdf.split("|"); oeffneSeite(l, f, s); }
   });
@@ -579,6 +704,7 @@ function binden() {
   $("#kMerk").onclick = () => location.hash = "#/merkliste";
   $("#kBlatt").onclick = () => location.hash = "#/arbeitsblatt";
   $("#kGalerie").onclick = () => location.hash = "#/galerie";
+  $("#kZeitschriften").onclick = () => location.hash = "#/zeitschriften";
   const menue = $("#gsMenue"), menueKnopf = $("#kMenue");
   const menueZu = () => { menue.hidden = true; menueKnopf.setAttribute("aria-expanded", "false"); };
   menueKnopf.onclick = e => { e.stopPropagation(); menue.hidden = !menue.hidden; menueKnopf.setAttribute("aria-expanded", String(!menue.hidden)); };
