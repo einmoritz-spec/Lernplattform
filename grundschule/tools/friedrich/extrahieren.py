@@ -295,8 +295,8 @@ def seite_analysieren(page):
         r, g, bl = farbe(z.color)
         if 0.2 < r < 0.4 and CAPRE.match(z.text.strip()):
             return True                       # Bildunterschrift
-        if len(z.text.strip()) < 25:
-            return False                      # Beschriftung in der Grafik
+        if len(z.text.strip()) < 25 and (innen(z.bbox, f, 1) or z.size < 9.2):
+            return False                      # Beschriftung in der Grafik (Zeile liegt ganz darin)
         return not any(innen(z.bbox, v, 3) and flaeche(v) < 20 * flaeche(z.bbox) for v in vek)
     geschuetzt = [list(b) for b in baender] + [g for g in tabellen]
     for f in figs:
@@ -693,10 +693,11 @@ def beitrag(doc, hid, art, seiten, bildordner, log):
             weiss = sum(1 for v in grau.getdata() if v > 235) / (grau.width * grau.height)
             textrest = any(ueberlapp(z.bbox, f, 1) for z in a["zeilen"])
             dunkel = sum(1 for v in grau.getdata() if v < 200) / (grau.width * grau.height)
-            if dunkel < .006:
+            dunkel2 = sum(1 for v in grau.getdata() if v < 170) / (grau.width * grau.height)
+            if dunkel < .006 or (min(im.size) < 140 and dunkel < .03):
                 bildnr -= 1
                 continue
-            if (weiss > .94 and textrest) or (min(im.size) < 80 * DPI / 72 * .72 and weiss > .97):
+            if ((weiss > .94 or (weiss > .85 and dunkel < .01)) and textrest) or (min(im.size) < 80 * DPI / 72 * .72 and weiss > .97):
                 bildnr -= 1
                 continue
             if max(im.size) > 1600:
