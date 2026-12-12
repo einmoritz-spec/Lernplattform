@@ -55,9 +55,9 @@ export function homeView(main){
     <section class="hero"><div class="hero-inner">
       <h1>Englisch üben – <span>Klasse 5 bis 12.</span></h1>
       <div class="hero-actions">
-        <a class="continue daily" href="#/training/wiederholen/tagesmix">${icon(dayDone(today()) ? 'check' : 'play')}<span><small>${streak() ? `${streak()} Tag${streak() > 1 ? 'e' : ''} in Folge` : 'Jeden Tag neue Aufgaben'}</small>Tagesmix</span></a>
-        <a class="continue" href="#/lernpfad">${icon('list')}<span><small>Alles für deine Klasse</small>Lernpfad${store.settings().klasse ? ` Klasse ${store.settings().klasse}` : ''}</span></a>
-        ${last ? `<a class="continue" href="${esc(last.href)}">${icon('play')}<span><small>Weitermachen</small>${esc(last.title)}</span></a>` : ''}
+        <a class="continue daily" href="#/training/wiederholen/tagesmix">${icon(dayDone(today()) ? 'check' : 'play')}<span>Tagesmix</span></a>
+        <a class="continue" href="#/lernpfad">${icon('list')}<span>Lernpfad</span></a>
+        ${last ? `<a class="continue" href="${esc(last.href)}">${icon('arrow')}<span>${esc(last.title.split(/\s[–—]\s/)[0])}${/\s[–—]\s/.test(last.title) ? `<i class="hc-sub"> – ${esc(last.title.split(/\s[–—]\s/).slice(1).join(' – '))}</i>` : ''}</span></a>` : ''}
       </div>
     </div></section>
     <div class="home-main">
