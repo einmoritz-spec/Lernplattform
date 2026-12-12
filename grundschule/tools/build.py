@@ -279,7 +279,7 @@ def baue_zeitschriften(themen_ids):
         seiten = [a["seite"] for a in heft["artikel"]]
         for i, a in enumerate(heft["artikel"]):
             nach = [s for s in seiten if s > a["seite"]]
-            a["bis"] = (min(nach) - 1) if nach else a["seite"] + 1
+            a["bis"] = (min(nach) - 1) if nach else (a["seite"] if a["art"] in ("Knobelei", "Eltern") else a["seite"] + 1)
         hefte.append(heft)
     hefte.sort(key=lambda h: (list(REIHEN).index(h["reihe"]), str(h["jahr"]), h["id"]))
     return hefte
@@ -320,6 +320,13 @@ def main():
     (daten / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
     themen_ids = {t["id"] for t in index}
     hefte = baue_zeitschriften(themen_ids)
+    sys.path.insert(0, str(ROOT / "tools" / "friedrich"))
+    import volltext
+    voll = volltext.alle(ROOT)
+    for h in hefte:
+        for a in h["artikel"]:
+            if a["seite"] in voll.get(h["id"], ()):
+                a["voll"] = 1
     (daten / "zeitschriften.json").write_text(json.dumps(hefte, ensure_ascii=False), encoding="utf-8")
     print("Hefte:", len(hefte), "Artikel:", sum(len(h["artikel"]) for h in hefte))
     (daten / "lehrplaene.json").write_text(json.dumps(lehrplaene, ensure_ascii=False), encoding="utf-8")
