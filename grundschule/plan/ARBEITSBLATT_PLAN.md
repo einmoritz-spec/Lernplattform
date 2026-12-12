@@ -24,6 +24,20 @@ Bei allen Mathe-Bausteinen einstellbar statt nur Zufall (Grundlage: Wittmann & M
 - Zahlenhaus geordnet, Hundertertafel Reihe anmalen/Muster, Rechentabelle geordnet, Schriftlich mit Umkehrzahlen, Zahlenstrahl in gleichen Abständen, Uhr als Zeitfolge
 - Forscherfrage mit Schreibzeilen optional bei allen Mathe-Bausteinen (standardmäßig aus)
 
+## Substanzielle Formate und Lesespur (Dez. 2026)
+- [x] Zahlenketten (PIKAS, Fünferkette Standard, Zielzahl 2a+3b): rechnen, Lücken, Startzahlen finden, erste/zweite Startzahl wächst, gleiche Startzahlen, Zielzahl treffen (alle Lösungen auf dem Lösungsblatt)
+- [x] Zahlengitter (3×3, Startzahl oben links, Pluszahlen rechts/unten): rechnen, Lücken, Startzahl/Pluszahlen wachsen, Pluszahlen tauschen, Zielzahl treffen mit Startzahl 0
+- [x] Mal-Plus-Haus (Keller a b c, Wohnung a·b und b·c, Dach b·(a+c)): rechnen, Lücken, operative Veränderungen, Dachzahl treffen
+- [x] Lesespur: nummerierte Abschnitte, falsche Antworten führen in Sackgassen zurück zur letzten richtigen Stelle, Lesespur-Code; drei eigene Geschichten (Kl. 1/2, 2/3, 3/4) und eigene Texte
+
+## Weitere Bausteine (Recherche Dez. 2026, Reihenfolge)
+1. Schaubild beschriften (Bild aus der Galerie, Beschriftungspunkte ziehen)
+2. Zauberdreieck/Zauberquadrat, Zahlen legen mit Ziffernkarten, Rechenschlange, Zahlenrätsel „Wer bin ich?“
+3. Geometrie: Geobrett/Punktraster, Würfelnetze, Ansichten zuordnen, Wege im Gitter, Größen umwandeln
+4. Deutsch: Fragen zum Text, Wortarten sortieren, Satzglieder/Umstellprobe, Zeitformen, wörtliche Rede, Wortfeld, Reime, Silbenteppich/Lesepyramide, Bildergeschichte ordnen, Dosendiktat, Elfchen/Akrostichon
+5. Sachunterricht: Kreislauf ergänzen, Zeitleiste, Beobachtungstagebuch, Venn-Vergleich, Bestimmungsschlüssel, Beetplan/Saatkalender
+6. Escape Room (eigener Plan, noch nicht begonnen)
+
 ## Ideen für später
 - Text direkt auf dem Blatt bearbeiten
 - Differenzierte Fassungen (★/★★/★★★) aus einem Blatt erzeugen
