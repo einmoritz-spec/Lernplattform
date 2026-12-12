@@ -14,6 +14,9 @@ const FAECHER = {
     ["raum", "Raum und Mobilität"], ["zeit", "Zeit und Wandel"], ["gesellschaft", "Zusammenleben"], ["medien", "Medien"]] },
   schulgarten: { name: "Schulgarten", nur: ["th"], bereiche: [
     ["gestalten", "Garten gestalten"], ["anbau", "Anbau und Pflege"], ["ernte", "Ernte und Verwertung"], ["natur", "Natur erleben und schützen"]] },
+  werken: { name: "Werken", nur: ["th"], bereiche: [
+    ["werkraum", "Werkraum und Planung"], ["papier", "Papier"], ["textil", "Textil"], ["holz", "Holz"],
+    ["modelle", "Modelle und Fahrzeuge"], ["strom", "Strom und Getriebe"], ["programmieren", "Programmieren"]] },
 };
 const LAENDER = { alle: ["Alle Länder", "Alle"], he: ["Hessen", "HE"], th: ["Thüringen", "TH"], lsa: ["Sachsen-Anhalt", "LSA"] };
 const LAND_REIHE = ["he", "th", "lsa"];
@@ -74,7 +77,7 @@ async function laden() {
   for (const land in lp) for (const key in lp[land]) {
     const plan = lp[land][key], fach = key.split("~")[0];
     for (const g of plan.gruppen) for (const b of g.bereiche) for (const k of b.knoten)
-      Z.knoten[k.id] = { land, fach, key, stufe: g.stufe, bereich: b.titel, k, plan,
+      Z.knoten[k.id] = { land, fach, key, stufe: g.stufe, bereich: b.titel.split(" | ").pop(), k, plan,
         text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l])].join(" ") };
   }
   for (const t of idx) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
@@ -311,18 +314,21 @@ function blockSpalte(t) {
   if (/Klassenstufe 4$|Klassenstufen 3\/4$/.test(t)) return "s2";
   return "s0";
 }
+// Fakultative Inhalte (im Lehrplan grau): ganze Punkte mit „~ “, Teile in {{…}}
+const fakText = t => esc(t).replace(/\{\{(.+?)\}\}/g, '<span class="fak">$1</span>');
 function listeHtml(l) {
-  return `<ul>${l.map(i => { const e = i.length - i.replace(/^\t+/, "").length; return `<li class="${e ? "e" + e : ""}">${esc(i.replace(/^\t+/, ""))}</li>`; }).join("")}</ul>`;
+  return `<ul>${l.map(i => { const e = i.length - i.replace(/^\t+/, "").length, t = i.replace(/^\t+/, ""), fak = t.startsWith("~ ");
+    return `<li class="${e ? "e" + e : ""}${fak ? " fak" : ""}">${fakText(fak ? t.slice(2) : t)}</li>`; }).join("")}</ul>`;
 }
 function blockHtml(x) {
   const t = x.t.replace(/ · Schuleingangsphase und Klassenstufe 4$/, "");
-  return `<div class="lp-b ${blockSpalte(x.t)}">${t ? `<div class="lp-bt">${esc(t)}</div>` : ""}${x.p.map(t => `<p>${esc(t)}</p>`).join("")}${x.l.length ? listeHtml(x.l) : ""}</div>`;
+  return `<div class="lp-b ${blockSpalte(x.t)}">${t ? `<div class="lp-bt">${esc(t)}</div>` : ""}${x.p.map(t => `<p>${fakText(t)}</p>`).join("")}${x.l.length ? listeHtml(x.l) : ""}</div>`;
 }
 async function zeigeLehrplan(key, land, ziel) {
   key ||= "mathe";
   let fach = key.split("~")[0];
   land ||= Z.land !== "alle" ? Z.land : "lsa";
-  if (fach === "schulgarten") land = "th";
+  if (FAECHER[fach]?.nur) land = FAECHER[fach].nur[0];
   kopf(fach);
   const laender = LAND_REIHE.filter(l => Object.keys(Z.lp[l] || {}).some(k => k.split("~")[0] === fach));
   unterleiste(laender.map(l => `<a href="#/lehrplan/${fach}/${l}" class="ul-l ${l === land ? "aktiv" : ""}">${LAENDER[l][0]}</a>`).join(""));
@@ -338,8 +344,10 @@ async function zeigeLehrplan(key, land, ziel) {
     html += `<div class="lp-stufe">${esc(g.stufe)}</div>`;
     g.bereiche.forEach((b, bi) => {
       const id = `lp-${gi}-${bi}`;
-      eintraege.push({ id, name: b.titel, stufe: g.stufe });
-      html += `<div class="lp-bereich" id="${id}"><h3>${esc(b.titel)}</h3>${b.text.map(t => `<p class="lp-intro">${esc(t)}</p>`).join("")}<div class="lp-knoten ${grund ? "" : "breit"}">${b.knoten.map(k => {
+      // „Kurz | Langer Titel“: Seitenleiste kurz, Überschrift lang
+      const [kurz, lang] = b.titel.includes(" | ") ? b.titel.split(" | ") : [b.titel, b.titel];
+      eintraege.push({ id, name: kurz, stufe: g.stufe });
+      html += `<div class="lp-bereich" id="${id}"><h3>${esc(lang)}</h3>${b.text.map(t => `<p class="lp-intro">${esc(t)}</p>`).join("")}<div class="lp-knoten ${grund ? "" : "breit"}">${b.knoten.map(k => {
         const ts = (Z.rueck[k.id] || []).filter(passtLand);
         const ohne = grund || /Selbst- und Sozial|Methoden-, Selbst|Lernausgangslage|Zum Aufbau|^Kompetenzentwicklung$/.test(k.titel);
         const themen = ohne && !ts.length ? "" : `<div class="themen">${ts.length ? ts.map(t => `<a href="#/thema/${t.fach}/${t.id}">${esc(t.titel)}</a>`).join("") : `<span class="keins">Noch kein Thema verknüpft</span>`}</div>`;
