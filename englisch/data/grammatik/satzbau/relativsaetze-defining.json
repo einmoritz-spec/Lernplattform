@@ -1,0 +1,752 @@
+{
+ "id": "relativsaetze-defining",
+ "title": "Relativsätze – defining, non-defining, contact clauses",
+ "grade": 9,
+ "explanation": "relativsaetze-defining.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "My Town",
+    "text": "I live in Halle, ___ is a city in Saxony-Anhalt. My best friend Lea, ___ lives in the same street, goes to my school. Her brother, ___ name is Paul, plays in a band. The band plays in a café ___ is next to the river. The people ___ go there are mostly students.",
+    "blanks": [
+     [
+      "which"
+     ],
+     [
+      "who"
+     ],
+     [
+      "whose"
+     ],
+     [
+      "which",
+      "that"
+     ],
+     [
+      "who",
+      "that"
+     ]
+    ],
+    "words": [
+     "who",
+     "which",
+     "whose",
+     "who",
+     "which"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "A Famous Writer",
+    "text": "J. K. Rowling, ___ wrote the Harry Potter books, was born in 1965. The first book, ___ was published in 1997, was rejected by many publishers. The publisher ___ finally accepted it was a small company in London. Rowling, ___ life had been very difficult before, became one of the richest women in Britain, ___ shows that you should never give up.",
+    "blanks": [
+     [
+      "who"
+     ],
+     [
+      "which"
+     ],
+     [
+      "who",
+      "that"
+     ],
+     [
+      "whose"
+     ],
+     [
+      "which"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Contact Clause or Not?",
+    "text": "The film (–) we watched last night was boring. The actor ___ played the hero was terrible. The popcorn (–) I bought was cold. The friend ___ came with me fell asleep. In the end, the only thing (–) I liked was the music. (Setze nur dort ein Pronomen ein, wo es nötig ist.)",
+    "blanks": [
+     [
+      "who",
+      "that"
+     ],
+     [
+      "who",
+      "that"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "The boy ___ sits next to me is from Poland. (who/which)",
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "The bike ___ I want is very expensive. (who/which)",
+     "answers": [
+      "which",
+      "that"
+     ]
+    },
+    {
+     "sentence": "This is the woman ___ dog bit me. (who/whose)",
+     "answers": [
+      "whose"
+     ]
+    },
+    {
+     "sentence": "My grandma, ___ is 80, still goes swimming. (who/that)",
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "Berlin, ___ is the capital of Germany, is huge. (which/that)",
+     "answers": [
+      "which"
+     ]
+    },
+    {
+     "sentence": "I have a friend ___ speaks five languages. (who/which)",
+     "answers": [
+      "who",
+      "that"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The house ___ roof is red belongs to my uncle. (which/whose)",
+     "answers": [
+      "whose"
+     ]
+    },
+    {
+     "sentence": "Mr Brown, ___ teaches us maths, is very strict. (who/that)",
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "The pizza ___ we ordered was cold. (who/which)",
+     "answers": [
+      "which",
+      "that"
+     ]
+    },
+    {
+     "sentence": "My phone, ___ is only a year old, is already broken. (which/that)",
+     "answers": [
+      "which"
+     ]
+    },
+    {
+     "sentence": "That's the girl ___ won the race. (who/whose)",
+     "answers": [
+      "who",
+      "that"
+     ]
+    },
+    {
+     "sentence": "The Thames, ___ flows through London, is 346 km long. (which/that)",
+     "answers": [
+      "which"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "Verbinde mit who/which: My brother lives in Leeds. He is a doctor. → My brother, ___ , lives in Leeds.",
+     "answers": [
+      "who is a doctor"
+     ]
+    },
+    {
+     "sentence": "Verbinde: I met a girl. She plays the drums. → I met a girl ___ the drums.",
+     "answers": [
+      "who plays",
+      "that plays"
+     ]
+    },
+    {
+     "sentence": "Verbinde: The cake was delicious. Mum made it. → The cake ___ made was delicious.",
+     "answers": [
+      "Mum",
+      "which Mum",
+      "that Mum"
+     ]
+    },
+    {
+     "sentence": "Verbinde: Paris is very romantic. I visited it last year. → Paris, ___ last year, is very romantic.",
+     "answers": [
+      "which I visited"
+     ]
+    },
+    {
+     "sentence": "Verbinde: The man is my neighbour. His car was stolen. → The man ___ car was stolen is my neighbour.",
+     "answers": [
+      "whose"
+     ]
+    },
+    {
+     "sentence": "Verbinde: He didn't call me. That made me angry. → He didn't call me, ___ made me angry.",
+     "answers": [
+      "which"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Verbinde: The students passed the test. They studied hard. → The students ___ studied hard passed the test.",
+     "answers": [
+      "who",
+      "that"
+     ]
+    },
+    {
+     "sentence": "Verbinde: Our teacher is from Wales. She is very funny. → Our teacher, ___ is very funny, is from Wales.",
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "Verbinde: I lost the book. You gave it to me. → I lost the book ___ gave me.",
+     "answers": [
+      "you",
+      "which you",
+      "that you"
+     ]
+    },
+    {
+     "sentence": "Verbinde: Shakespeare was born in Stratford. He wrote \"Hamlet\". → Shakespeare, ___ \"Hamlet\", was born in Stratford.",
+     "answers": [
+      "who wrote"
+     ]
+    },
+    {
+     "sentence": "Verbinde: The bus was late. We were waiting for it. → The bus ___ were waiting for was late.",
+     "answers": [
+      "we",
+      "which we",
+      "that we"
+     ]
+    },
+    {
+     "sentence": "Verbinde: She won the competition. Nobody had expected that. → She won the competition, ___ nobody had expected.",
+     "answers": [
+      "which"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Der Mann, der hier wohnt, ist Arzt. → The man ___ here is a doctor.",
+     "answers": [
+      "who lives",
+      "that lives"
+     ]
+    },
+    {
+     "sentence": "Das Buch, das ich lese, ist spannend. (ohne Pronomen) → The book ___ is exciting.",
+     "answers": [
+      "I am reading",
+      "I'm reading"
+     ]
+    },
+    {
+     "sentence": "Meine Schwester, die in Leipzig studiert, kommt morgen. → My sister, ___ in Leipzig, is coming tomorrow.",
+     "answers": [
+      "who studies",
+      "who is studying"
+     ]
+    },
+    {
+     "sentence": "Er hat die Prüfung bestanden, was mich freut. → He passed the exam, ___ me happy.",
+     "answers": [
+      "which makes"
+     ]
+    },
+    {
+     "sentence": "Das ist der Junge, dessen Vater Pilot ist. → That's the boy ___ father is a pilot.",
+     "answers": [
+      "whose"
+     ]
+    },
+    {
+     "sentence": "Die Leute, die ich getroffen habe, waren nett. (ohne Pronomen) → The people ___ were nice.",
+     "answers": [
+      "I met"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Dresden, das an der Elbe liegt, ist sehr schön. → Dresden, ___ on the Elbe, is very beautiful.",
+     "answers": [
+      "which lies",
+      "which is"
+     ]
+    },
+    {
+     "sentence": "Alles, was er sagt, ist falsch. → Everything ___ says is wrong.",
+     "answers": [
+      "he",
+      "that he"
+     ]
+    },
+    {
+     "sentence": "Der Film, den wir gesehen haben, war langweilig. (ohne Pronomen) → The film ___ was boring.",
+     "answers": [
+      "we saw",
+      "we watched",
+      "we have seen"
+     ]
+    },
+    {
+     "sentence": "Meine Oma, die 90 ist, lebt allein. → My grandma, ___ 90, lives alone.",
+     "answers": [
+      "who is"
+     ]
+    },
+    {
+     "sentence": "Das Mädchen, mit dem ich spreche, ist neu. (ohne Pronomen) → The girl ___ to is new.",
+     "answers": [
+      "I am talking",
+      "I'm talking",
+      "I am speaking",
+      "I'm speaking"
+     ]
+    },
+    {
+     "sentence": "Er kam zu spät, was den Lehrer ärgerte. → He came late, ___ the teacher.",
+     "answers": [
+      "which annoyed",
+      "which made angry"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "defining oder non-defining? My father, who is a pilot, travels a lot. → ___",
+     "answers": [
+      "non-defining"
+     ]
+    },
+    {
+     "sentence": "defining oder non-defining? Students who cheat will fail. → ___",
+     "answers": [
+      "defining"
+     ]
+    },
+    {
+     "sentence": "Korrigiere: Angela Merkel, that was chancellor for 16 years, studied physics. → ___",
+     "answers": [
+      "Angela Merkel, who was chancellor for 16 years, studied physics."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: It rained all day, what ruined our picnic. → ___",
+     "answers": [
+      "It rained all day, which ruined our picnic."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: The woman lives next door is a vet. → ___",
+     "answers": [
+      "The woman who lives next door is a vet.",
+      "The woman that lives next door is a vet."
+     ]
+    },
+    {
+     "sentence": "Korrigiere: My sister, who's husband is Italian, lives in Rome. → ___",
+     "answers": [
+      "My sister, whose husband is Italian, lives in Rome."
+     ]
+    }
+   ]
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Runde 1",
+   "items": [
+    {
+     "question": "My best friend, ___ lives in Munich, is visiting me.",
+     "options": [
+      "that",
+      "who",
+      "which"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The car ___ he bought is very old.",
+     "options": [
+      "who",
+      "whose",
+      "that"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence needs commas?",
+     "options": [
+      "The man who called you is here.",
+      "My mum who loves cats has three of them.",
+      "The books that I read are good."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "In which sentence can you leave out the relative pronoun?",
+     "options": [
+      "The girl who won is my sister.",
+      "The film which we saw was great.",
+      "The bus which goes to the station is late."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She forgot my birthday, ___ hurt me.",
+     "options": [
+      "what",
+      "that",
+      "which"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The singer, ___ songs I love, is giving a concert.",
+     "options": [
+      "who",
+      "whose",
+      "which"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 2",
+   "items": [
+    {
+     "question": "Edinburgh, ___ is the capital of Scotland, has a famous castle.",
+     "options": [
+      "that",
+      "which",
+      "who"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Is this the key ___ you were looking for?",
+     "options": [
+      "who",
+      "(no pronoun needed)",
+      "whose"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The students ___ arrived late missed the bus.",
+     "options": [
+      "which",
+      "who",
+      "whose"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "My brother, that is 20, studies law.",
+      "My brother, who is 20, studies law.",
+      "My brother who is 20, studies law."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "A non-defining relative clause …",
+     "options": [
+      "tells us which person we mean",
+      "gives extra information and has commas",
+      "can start with \"that\""
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The hotel ___ we stayed in was near the beach.",
+     "options": [
+      "who",
+      "which",
+      "whose"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Relativpronomen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "My sister, that lives in Rome, is a doctor.",
+     "wrong": 2,
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "The book who I'm reading is great.",
+     "wrong": 2,
+     "answers": [
+      "that",
+      "which"
+     ]
+    },
+    {
+     "sentence": "London, that is the capital of the UK, is huge.",
+     "wrong": 1,
+     "answers": [
+      "which"
+     ]
+    },
+    {
+     "sentence": "The man which helped me was very kind.",
+     "wrong": 2,
+     "answers": [
+      "who",
+      "that"
+     ]
+    },
+    {
+     "sentence": "That's the girl who bike was stolen.",
+     "wrong": 3,
+     "answers": [
+      "whose"
+     ]
+    },
+    {
+     "sentence": "The town which I grew up is very small.",
+     "wrong": 2,
+     "answers": [
+      "where"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Satzhälften verbinden",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "The boy who sits next to me",
+     "right": "is from Poland."
+    },
+    {
+     "left": "Paris, which I visited last year,",
+     "right": "is a beautiful city."
+    },
+    {
+     "left": "The film we saw yesterday",
+     "right": "was really scary."
+    },
+    {
+     "left": "My dad, who is a pilot,",
+     "right": "travels a lot."
+    },
+    {
+     "left": "That's the café where",
+     "right": "we met for the first time."
+    },
+    {
+     "left": "The woman whose car was stolen",
+     "right": "called the police."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The phone I bought last week is broken.",
+    "My aunt, who lives in Canada, is visiting us.",
+    "This is the house where my grandparents live.",
+    "The girl who won the race is my cousin.",
+    "Berlin, which is the capital of Germany, has many museums.",
+    "The people we met on holiday were very friendly."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Mit oder ohne Komma?",
+   "instruction": "Ist der Relativsatz notwendig (defining) oder eine Zusatzinformation (non-defining)?",
+   "categories": [
+    "defining (ohne Komma)",
+    "non-defining (mit Komma)"
+   ],
+   "items": [
+    {
+     "text": "The man who called you is my uncle.",
+     "cat": 0
+    },
+    {
+     "text": "My mother, who is 45, loves jogging.",
+     "cat": 1
+    },
+    {
+     "text": "The book that I lent you is mine.",
+     "cat": 0
+    },
+    {
+     "text": "Big Ben, which is in London, is famous.",
+     "cat": 1
+    },
+    {
+     "text": "The students who passed the test got a prize.",
+     "cat": 0
+    },
+    {
+     "text": "My brother, whose name is Max, is a cook.",
+     "cat": 1
+    },
+    {
+     "text": "I like films that make me laugh.",
+     "cat": 0
+    },
+    {
+     "text": "Hamburg, where I was born, is in the north.",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Sortieren",
+   "subtitle": "Contact clauses",
+   "instruction": "Ist das Pronomen Objekt des Relativsatzes, kann es wegfallen.",
+   "categories": [
+    "Relativpronomen kann wegfallen",
+    "Relativpronomen muss bleiben"
+   ],
+   "items": [
+    {
+     "text": "The cake (that) you made was delicious.",
+     "cat": 0
+    },
+    {
+     "text": "The woman (who) lives next door is nice.",
+     "cat": 1
+    },
+    {
+     "text": "The film (which) we watched was long.",
+     "cat": 0
+    },
+    {
+     "text": "The boy (who) I met yesterday is Tom.",
+     "cat": 0
+    },
+    {
+     "text": "The dog (that) bit me was huge.",
+     "cat": 1
+    },
+    {
+     "text": "The song (that) she sang was beautiful.",
+     "cat": 0
+    },
+    {
+     "text": "The bus (that) goes to school is late.",
+     "cat": 1
+    },
+    {
+     "text": "The man (who) phoned you is my teacher.",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Wer, was, wessen?",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "The girl which lives next door is a pilot.",
+     "wrong": 2,
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "The film who we saw was boring.",
+     "wrong": 2,
+     "answers": [
+      "which"
+     ]
+    },
+    {
+     "sentence": "That is the boy which father is a chef.",
+     "wrong": 4,
+     "answers": [
+      "whose"
+     ]
+    },
+    {
+     "sentence": "I know a shop who sells old records.",
+     "wrong": 4,
+     "answers": [
+      "which"
+     ]
+    },
+    {
+     "sentence": "The woman whose helped me was kind.",
+     "wrong": 2,
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "This is the house who my grandma lives in.",
+     "wrong": 4,
+     "answers": [
+      "which",
+      "that"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Relativsätze bauen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "the book that i borrowed was very funny",
+    "this is the girl whose bike was stolen",
+    "the man who lives upstairs plays the drums",
+    "the restaurant where we had dinner was closed",
+    "that is the film i told you about"
+   ]
+  }
+ ]
+}

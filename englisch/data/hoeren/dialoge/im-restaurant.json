@@ -1,0 +1,140 @@
+{
+ "title": "Im Restaurant bestellen",
+ "type": "dialog",
+ "grade": 6,
+ "sets": [
+  {
+   "title": "Bestellung in London",
+   "situation": "Du bist mit deiner Familie in einem Restaurant in London und bestellst.",
+   "lines": [
+    {
+     "who": "Waiter",
+     "text": "Good evening! Are you ready to order?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, please. I'd like the fish and chips.",
+      "Yes. Give me fish and chips.",
+      "Yes, I want have fish and chips."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "Would you like peas with that?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "No, thank you. Could I have a salad instead?",
+      "No. Salad.",
+      "No, I am not liking peas."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "Of course. And what would you like to drink?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "An orange juice, please.",
+      "I would like to drinking orange juice.",
+      "Juice of orange."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "Anything else?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "No, that's all, thanks.",
+      "No, it is everything.",
+      "Nothing more, go."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "Here you are. Enjoy your meal!"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Could we have the bill, please?",
+      "We want pay now.",
+      "Bring the money paper."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "Certainly. That's £34.50, please."
+    }
+   ]
+  },
+  {
+   "title": "Der Tisch ist reserviert",
+   "situation": "Du kommst mit deiner Gastfamilie in ein Restaurant. Ihr habt vorher reserviert.",
+   "lines": [
+    {
+     "who": "Host",
+     "text": "Good evening. Do you have a reservation?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, we booked a table for four under the name Schmidt.",
+      "Yes, we have booked a table for four with the name Schmidt.",
+      "Yes, we reserve a table for four by Schmidt."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host",
+     "text": "Ah yes, here we are. Would you like to sit inside or outside?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Outside, please, if that's possible.",
+      "Outside, please, if it is possibly.",
+      "Outside, please, when that's possible."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host",
+     "text": "No problem. Here are the menus. Can I get you something to drink?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Could we have a jug of water and two lemonades, please?",
+      "Could we have a jug water and two lemonades?",
+      "We want a jug of water and two lemonades."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Host",
+     "text": "Certainly. I'll be back in a minute to take your order."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you. Could you also bring the children's menu, please?",
+      "Thank you. Could you also bring the menu for children?",
+      "Thank you. Please also bring menu of children."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

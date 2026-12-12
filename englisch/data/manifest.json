@@ -1,0 +1,3682 @@
+{
+ "tabs": [
+  {
+   "id": "grammatik",
+   "title": "Grammatik",
+   "areas": [
+    {
+     "id": "zeiten",
+     "title": "Zeiten",
+     "entries": [
+      {
+       "id": "zeiten-generator",
+       "title": "Zeiten-Generator – unendlich üben",
+       "type": "exercise",
+       "format": "generator",
+       "file": "grammatik/zeiten/zeiten-generator.json",
+       "n": 1
+      },
+      {
+       "id": "simple-present",
+       "title": "Simple Present",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/zeiten/simple-present.json",
+       "parts": {
+        "uebungen": 21,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 12
+       },
+       "n": 47
+      },
+      {
+       "id": "present-progressive",
+       "title": "Present Progressive",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/zeiten/present-progressive.json",
+       "parts": {
+        "uebungen": 20,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 12
+       },
+       "n": 46
+      },
+      {
+       "id": "present-contrast",
+       "title": "Simple Present vs. Progressive",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/zeiten/present-contrast.json",
+       "parts": {
+        "uebungen": 19,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 16
+       },
+       "n": 49
+      },
+      {
+       "id": "simple-past",
+       "title": "Simple Past",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/zeiten/simple-past.json",
+       "parts": {
+        "uebungen": 21,
+        "lueckentexte": 9,
+        "multiple-choice": 6,
+        "mehr": 12
+       },
+       "n": 48
+      },
+      {
+       "id": "past-progressive",
+       "title": "Past Progressive",
+       "grade": 7,
+       "type": "topic",
+       "file": "grammatik/zeiten/past-progressive.json",
+       "parts": {
+        "uebungen": 20,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 12
+       },
+       "n": 46
+      },
+      {
+       "id": "past-contrast",
+       "title": "Simple Past vs. Past Progressive",
+       "grade": 7,
+       "type": "topic",
+       "file": "grammatik/zeiten/past-contrast.json",
+       "parts": {
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 16
+       },
+       "n": 48
+      },
+      {
+       "id": "present-perfect",
+       "title": "Present Perfect",
+       "grade": 6,
+       "type": "topic",
+       "file": "grammatik/zeiten/present-perfect.json",
+       "parts": {
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 12
+       },
+       "n": 44
+      },
+      {
+       "id": "going-to-future",
+       "title": "going to-Future",
+       "grade": 6,
+       "type": "topic",
+       "file": "grammatik/zeiten/going-to-future.json",
+       "parts": {
+        "uebungen": 19,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 12
+       },
+       "n": 45
+      },
+      {
+       "id": "will-future",
+       "title": "will-Future",
+       "grade": 6,
+       "type": "topic",
+       "file": "grammatik/zeiten/will-future.json",
+       "parts": {
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 12
+       },
+       "n": 44
+      },
+      {
+       "id": "perfect-past-contrast",
+       "title": "Present Perfect vs. Simple Past",
+       "grade": 7,
+       "type": "topic",
+       "file": "grammatik/zeiten/perfect-past-contrast.json",
+       "parts": {
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 16
+       },
+       "n": 48
+      },
+      {
+       "id": "zeiten-mix",
+       "title": "Zeiten kombinieren",
+       "grade": 7,
+       "type": "topic",
+       "file": "grammatik/zeiten/zeiten-mix.json",
+       "parts": {
+        "uebungen": 21,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 16
+       },
+       "n": 51
+      },
+      {
+       "id": "present-perfect-progressive",
+       "title": "Present Perfect Progressive",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/zeiten/present-perfect-progressive.json",
+       "parts": {
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 12
+       },
+       "n": 44
+      },
+      {
+       "id": "past-perfect",
+       "title": "Past Perfect",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/zeiten/past-perfect.json",
+       "parts": {
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 12
+       },
+       "n": 44
+      },
+      {
+       "id": "used-to",
+       "title": "used to und would – früher",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/zeiten/used-to.json",
+       "parts": {
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 12
+       },
+       "n": 44
+      },
+      {
+       "id": "future-advanced",
+       "title": "Future Progressive & Perfect",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/zeiten/future-advanced.json",
+       "parts": {
+        "uebungen": 19,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 12
+       },
+       "n": 45
+      },
+      {
+       "id": "zukunft-vergleich",
+       "title": "Zukunftsformen im Vergleich",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/zeiten/zukunft-vergleich.json",
+       "parts": {
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 12
+       },
+       "n": 44
+      }
+     ]
+    },
+    {
+     "id": "satzbau",
+     "title": "Satzbau & Wortarten",
+     "entries": [
+      {
+       "id": "satzbau",
+       "title": "Satzbau & Fragen",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/satzbau/satzbau.json",
+       "parts": {
+        "uebungen": 10,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 17
+      },
+      {
+       "id": "there-is-are",
+       "title": "there is / there are",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/satzbau/there-is-are.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "pronomen",
+       "title": "Pronomen",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/satzbau/pronomen.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "praepositionen",
+       "title": "Präpositionen",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/satzbau/praepositionen.json",
+       "parts": {
+        "uebungen": 9,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 16
+      },
+      {
+       "id": "praepositionen-trainer",
+       "title": "Präpositionen-Trainer",
+       "type": "exercise",
+       "format": "praeptrainer",
+       "file": "grammatik/satzbau/praepositionen-trainer.json",
+       "n": 1
+      },
+      {
+       "id": "mengenwoerter",
+       "title": "some, any, much, many – Mengenwörter",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/satzbau/mengenwoerter.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "s-genitiv",
+       "title": "s-Genitiv und of – Tom's bike",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/satzbau/s-genitiv.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "artikel-plural",
+       "title": "Artikel und Plural – a, an, the",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/satzbau/artikel-plural.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 7
+       },
+       "n": 19
+      },
+      {
+       "id": "adjektive",
+       "title": "Adjektive & Vergleiche",
+       "grade": 6,
+       "type": "topic",
+       "file": "grammatik/satzbau/adjektive.json",
+       "parts": {
+        "uebungen": 18,
+        "lueckentexte": 9,
+        "multiple-choice": 5,
+        "mehr": 6
+       },
+       "n": 38
+      },
+      {
+       "id": "steigerungs-trainer",
+       "title": "Steigerungs-Trainer",
+       "grade": 6,
+       "type": "exercise",
+       "format": "adjtrainer",
+       "file": "grammatik/satzbau/steigerungs-trainer.json",
+       "n": 1
+      },
+      {
+       "id": "reflexivpronomen",
+       "title": "myself, yourself … und each other",
+       "grade": 6,
+       "type": "topic",
+       "file": "grammatik/satzbau/reflexivpronomen.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 6
+       },
+       "n": 18
+      },
+      {
+       "id": "fragewoerter",
+       "title": "Fragewörter und Fragen mit Präposition",
+       "grade": 6,
+       "type": "topic",
+       "file": "grammatik/satzbau/fragewoerter.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 7
+       },
+       "n": 19
+      },
+      {
+       "id": "adverbien",
+       "title": "Adverbien",
+       "grade": 6,
+       "type": "topic",
+       "file": "grammatik/satzbau/adverbien.json",
+       "parts": {
+        "uebungen": 8,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 15
+      },
+      {
+       "id": "question-tags",
+       "title": "Question Tags",
+       "grade": 7,
+       "type": "topic",
+       "file": "grammatik/satzbau/question-tags.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "question-tags-trainer",
+       "title": "Question-Tags-Trainer",
+       "type": "exercise",
+       "format": "tagstrainer",
+       "file": "grammatik/satzbau/question-tags-trainer.json",
+       "n": 1
+      },
+      {
+       "id": "linking-words",
+       "title": "Linking Words – Sätze verbinden",
+       "grade": 7,
+       "type": "topic",
+       "file": "grammatik/satzbau/linking-words.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "too-enough-so-such",
+       "title": "too, enough, so, such – zu, genug, so",
+       "grade": 7,
+       "type": "topic",
+       "file": "grammatik/satzbau/too-enough-so-such.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 7
+       },
+       "n": 19
+      },
+      {
+       "id": "adjektive-ed-ing",
+       "title": "bored oder boring? – Adjektive auf -ed und -ing",
+       "grade": 7,
+       "type": "topic",
+       "file": "grammatik/satzbau/adjektive-ed-ing.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 3
+       },
+       "n": 15
+      },
+      {
+       "id": "relativsaetze",
+       "title": "Relativsätze",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/satzbau/relativsaetze.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "praepositionalverben",
+       "title": "Verben & Adjektive mit Präpositionen",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/satzbau/praepositionalverben.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "both-either-neither",
+       "title": "both, either, neither – beide, einer von beiden, keiner",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/satzbau/both-either-neither.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 6
+       },
+       "n": 18
+      },
+      {
+       "id": "adjektiv-reihenfolge",
+       "title": "Reihenfolge der Adjektive – a lovely old red car",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/satzbau/adjektiv-reihenfolge.json",
+       "parts": {
+        "uebungen": 6,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 3
+       },
+       "n": 14
+      },
+      {
+       "id": "relativsaetze-defining",
+       "title": "Relativsätze – defining, non-defining, contact clauses",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/satzbau/relativsaetze-defining.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 7
+       },
+       "n": 19
+      },
+      {
+       "id": "although-despite",
+       "title": "although, despite, however – Gegensätze ausdrücken",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/satzbau/although-despite.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 7
+       },
+       "n": 19
+      },
+      {
+       "id": "emphasis-inversion",
+       "title": "Emphasis und Inversion – Betonen und gehobener Stil",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/satzbau/emphasis-inversion.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      }
+     ]
+    },
+    {
+     "id": "strukturen",
+     "title": "Verben & Strukturen",
+     "entries": [
+      {
+       "id": "if-generator",
+       "title": "if-Sätze-Generator – unendlich üben",
+       "type": "exercise",
+       "format": "generator",
+       "file": "grammatik/strukturen/if-generator.json",
+       "n": 1
+      },
+      {
+       "id": "imperativ",
+       "title": "Imperativ – Aufforderungen",
+       "grade": 5,
+       "type": "topic",
+       "file": "grammatik/strukturen/imperativ.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 6
+       },
+       "n": 18
+      },
+      {
+       "id": "modalverben",
+       "title": "Modalverben",
+       "grade": 6,
+       "type": "topic",
+       "file": "grammatik/strukturen/modalverben.json",
+       "parts": {
+        "uebungen": 9,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 16
+      },
+      {
+       "id": "modalverben-trainer",
+       "title": "Modalverben-Trainer",
+       "type": "exercise",
+       "format": "modaltrainer",
+       "file": "grammatik/strukturen/modalverben-trainer.json",
+       "n": 1
+      },
+      {
+       "id": "modal-ersatzformen",
+       "title": "Ersatzformen der Modalverben",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/strukturen/modal-ersatzformen.json",
+       "parts": {
+        "uebungen": 8,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 15
+      },
+      {
+       "id": "conditional-1",
+       "title": "if-Sätze Typ I",
+       "grade": 6,
+       "type": "topic",
+       "file": "grammatik/strukturen/conditional-1.json",
+       "parts": {
+        "uebungen": 8,
+        "lueckentexte": 3,
+        "multiple-choice": 3,
+        "mehr": 2
+       },
+       "n": 16
+      },
+      {
+       "id": "conditional-2",
+       "title": "if-Sätze Typ II",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/strukturen/conditional-2.json",
+       "parts": {
+        "uebungen": 8,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 15
+      },
+      {
+       "id": "passiv",
+       "title": "Passiv (Passive Voice)",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/strukturen/passiv.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "passiv-trainer",
+       "title": "Passiv-Trainer",
+       "type": "exercise",
+       "format": "passivtrainer",
+       "file": "grammatik/strukturen/passiv-trainer.json",
+       "n": 1
+      },
+      {
+       "id": "make-let-have",
+       "title": "make, let, have, get – jemanden etwas tun lassen",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/strukturen/make-let-have.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 7
+       },
+       "n": 19
+      },
+      {
+       "id": "conditional-3",
+       "title": "if-Sätze Typ III",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/strukturen/conditional-3.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "conditional-mix",
+       "title": "if-Sätze kombinieren",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/strukturen/conditional-mix.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "gerund-infinitiv",
+       "title": "Gerund und Infinitiv",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/strukturen/gerund-infinitiv.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "indirekte-rede",
+       "title": "Indirekte Rede",
+       "grade": 8,
+       "type": "topic",
+       "file": "grammatik/strukturen/indirekte-rede.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "indirekte-rede-trainer",
+       "title": "Indirekte-Rede-Trainer",
+       "type": "exercise",
+       "format": "reportedtrainer",
+       "file": "grammatik/strukturen/indirekte-rede-trainer.json",
+       "n": 1
+      },
+      {
+       "id": "verbs-of-perception",
+       "title": "I saw him leave / leaving – Verben der Wahrnehmung",
+       "grade": 9,
+       "type": "topic",
+       "file": "grammatik/strukturen/verbs-of-perception.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "wish-if-only",
+       "title": "wish und if only – Wünsche und Bedauern",
+       "grade": 10,
+       "type": "topic",
+       "file": "grammatik/strukturen/wish-if-only.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 7
+       },
+       "n": 19
+      },
+      {
+       "id": "partizipien",
+       "title": "Partizipial­konstruktionen",
+       "grade": 10,
+       "type": "topic",
+       "file": "grammatik/strukturen/partizipien.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "have-something-done",
+       "title": "have / get something done",
+       "grade": 10,
+       "type": "topic",
+       "file": "grammatik/strukturen/have-something-done.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "modal-perfect",
+       "title": "must have done – Modalverben der Vergangenheit",
+       "grade": 11,
+       "type": "topic",
+       "file": "grammatik/strukturen/modal-perfect.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      },
+      {
+       "id": "passiv-berichtsverben",
+       "title": "It is said that … – Passiv mit Berichtsverben",
+       "grade": 11,
+       "type": "topic",
+       "file": "grammatik/strukturen/passiv-berichtsverben.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 2
+       },
+       "n": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wortschatz",
+   "title": "Wortschatz",
+   "areas": [
+    {
+     "id": "themen",
+     "title": "Themenwortschatz",
+     "entries": [
+      {
+       "id": "vokabel-trainer",
+       "title": "Vokabel-Trainer",
+       "type": "exercise",
+       "format": "vokabeltrainer",
+       "file": "wortschatz/themen/vokabel-trainer.json",
+       "n": 1
+      },
+      {
+       "id": "schule-alltag",
+       "title": "Schule & Alltag",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/schule-alltag.json",
+       "n": 2
+      },
+      {
+       "id": "freizeit-hobbys",
+       "title": "Freizeit & Hobbys",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/freizeit-hobbys.json",
+       "n": 2
+      },
+      {
+       "id": "essen-trinken",
+       "title": "Essen & Trinken",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/essen-trinken.json",
+       "n": 2
+      },
+      {
+       "id": "familie-personen",
+       "title": "Familie & Personen",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/familie-personen.json",
+       "n": 2
+      },
+      {
+       "id": "wetter-jahreszeiten",
+       "title": "Wetter & Jahreszeiten",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/wetter-jahreszeiten.json",
+       "n": 2
+      },
+      {
+       "id": "zahlen-zeit",
+       "title": "Zahlen, Uhrzeit & Datum",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/zahlen-zeit.json",
+       "n": 2
+      },
+      {
+       "id": "koerper-aussehen",
+       "title": "Körper & Aussehen",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/koerper-aussehen.json",
+       "n": 2
+      },
+      {
+       "id": "haus-wohnen",
+       "title": "Haus & Wohnen",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/haus-wohnen.json",
+       "n": 2
+      },
+      {
+       "id": "farben-formen-adjektive",
+       "title": "Farben & wichtige Adjektive",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/farben-formen-adjektive.json",
+       "n": 2
+      },
+      {
+       "id": "verben-grundwortschatz",
+       "title": "Wichtige Verben",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/verben-grundwortschatz.json",
+       "n": 2
+      },
+      {
+       "id": "classroom-english",
+       "title": "Classroom English",
+       "grade": 5,
+       "type": "vocab",
+       "file": "wortschatz/themen/classroom-english.json",
+       "n": 2
+      },
+      {
+       "id": "reisen-orte",
+       "title": "Reisen & Orte",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/reisen-orte.json",
+       "n": 2
+      },
+      {
+       "id": "tiere-natur",
+       "title": "Tiere & Natur",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/tiere-natur.json",
+       "n": 2
+      },
+      {
+       "id": "kleidung-einkaufen",
+       "title": "Kleidung & Einkaufen",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/kleidung-einkaufen.json",
+       "n": 2
+      },
+      {
+       "id": "sport",
+       "title": "Sport",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/sport.json",
+       "n": 2
+      },
+      {
+       "id": "feste-feiertage",
+       "title": "Feste & Feiertage",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/feste-feiertage.json",
+       "n": 2
+      },
+      {
+       "id": "beim-arzt",
+       "title": "Beim Arzt & Krankheit",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/beim-arzt.json",
+       "n": 2
+      },
+      {
+       "id": "lebensmittel-mengen",
+       "title": "Einkaufen & Mengenangaben",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/lebensmittel-mengen.json",
+       "n": 2
+      },
+      {
+       "id": "berufe-einfach",
+       "title": "Berufe",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/berufe-einfach.json",
+       "n": 2
+      },
+      {
+       "id": "landeskunde-grossbritannien",
+       "title": "Landeskunde Großbritannien",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/landeskunde-grossbritannien.json",
+       "n": 2
+      },
+      {
+       "id": "stadt-verkehr",
+       "title": "Stadt & Verkehr",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/stadt-verkehr.json",
+       "n": 2
+      },
+      {
+       "id": "umwelt-alltag",
+       "title": "Umwelt & Nachhaltigkeit im Alltag",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/umwelt-alltag.json",
+       "n": 2
+      },
+      {
+       "id": "medien-alltag",
+       "title": "Handy, Computer & Fernsehen",
+       "grade": 6,
+       "type": "vocab",
+       "file": "wortschatz/themen/medien-alltag.json",
+       "n": 2
+      },
+      {
+       "id": "usa",
+       "title": "Landeskunde USA",
+       "grade": 7,
+       "type": "vocab",
+       "file": "wortschatz/themen/usa.json",
+       "n": 2
+      },
+      {
+       "id": "musik-film-medien",
+       "title": "Musik, Film & Fernsehen",
+       "grade": 7,
+       "type": "vocab",
+       "file": "wortschatz/themen/musik-film-medien.json",
+       "n": 2
+      },
+      {
+       "id": "geschichte-grundlagen",
+       "title": "Geschichte – Grundwörter",
+       "grade": 7,
+       "type": "vocab",
+       "file": "wortschatz/themen/geschichte-grundlagen.json",
+       "n": 2
+      },
+      {
+       "id": "technik-alltag",
+       "title": "Technik im Alltag",
+       "grade": 7,
+       "type": "vocab",
+       "file": "wortschatz/themen/technik-alltag.json",
+       "n": 2
+      },
+      {
+       "id": "medien-internet-handy",
+       "title": "Medien, Internet & Handy",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/medien-internet-handy.json",
+       "n": 2
+      },
+      {
+       "id": "gesundheit-ernaehrung",
+       "title": "Gesundheit & Ernährung",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/gesundheit-ernaehrung.json",
+       "n": 2
+      },
+      {
+       "id": "gefuehle-charakter",
+       "title": "Gefühle & Charakter",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/gefuehle-charakter.json",
+       "n": 2
+      },
+      {
+       "id": "freundschaft-beziehungen",
+       "title": "Freundschaft & Beziehungen",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/freundschaft-beziehungen.json",
+       "n": 2
+      },
+      {
+       "id": "schule-bildung",
+       "title": "Schule & Bildung",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/schule-bildung.json",
+       "n": 2
+      },
+      {
+       "id": "kriminalitaet-detektiv",
+       "title": "Krimi & Kriminalität",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/kriminalitaet-detektiv.json",
+       "n": 2
+      },
+      {
+       "id": "abenteuer-ueberleben",
+       "title": "Abenteuer & Überleben",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/abenteuer-ueberleben.json",
+       "n": 2
+      },
+      {
+       "id": "jugendkultur",
+       "title": "Jugendkultur in UK & USA",
+       "grade": 8,
+       "type": "vocab",
+       "file": "wortschatz/themen/jugendkultur.json",
+       "n": 2
+      },
+      {
+       "id": "umwelt-klimawandel",
+       "title": "Umwelt & Klimawandel",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/umwelt-klimawandel.json",
+       "n": 2
+      },
+      {
+       "id": "berufe-arbeitswelt",
+       "title": "Berufe & Arbeitswelt",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/berufe-arbeitswelt.json",
+       "n": 2
+      },
+      {
+       "id": "wirtschaft-konsum",
+       "title": "Wirtschaft & Konsum",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/wirtschaft-konsum.json",
+       "n": 2
+      },
+      {
+       "id": "englisch-weltsprache",
+       "title": "Englisch als Weltsprache",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/englisch-weltsprache.json",
+       "n": 2
+      },
+      {
+       "id": "phrasal-verbs",
+       "title": "Phrasal Verbs",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/phrasal-verbs.json",
+       "n": 2
+      },
+      {
+       "id": "kollokationen",
+       "title": "Feste Wortverbindungen",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/kollokationen.json",
+       "n": 2
+      },
+      {
+       "id": "nachrichten-presse",
+       "title": "Nachrichten & Presse",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/nachrichten-presse.json",
+       "n": 2
+      },
+      {
+       "id": "englischsprachige-welt",
+       "title": "Die englischsprachige Welt – Irland, Indien, Südafrika & Co.",
+       "grade": 9,
+       "type": "vocab",
+       "file": "wortschatz/themen/englischsprachige-welt.json",
+       "n": 2
+      },
+      {
+       "id": "ehrenamt-engagement",
+       "title": "Engagement & Ehrenamt",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/ehrenamt-engagement.json",
+       "n": 2
+      },
+      {
+       "id": "gesellschaft-politik",
+       "title": "Gesellschaft & Politik",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/gesellschaft-politik.json",
+       "n": 2
+      },
+      {
+       "id": "technik-wissenschaft",
+       "title": "Technik & Wissenschaft",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/technik-wissenschaft.json",
+       "n": 2
+      },
+      {
+       "id": "growing-up-identitaet",
+       "title": "Growing up & Identität",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/growing-up-identitaet.json",
+       "n": 2
+      },
+      {
+       "id": "filmanalyse-wortschatz",
+       "title": "Film Analysis",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/filmanalyse-wortschatz.json",
+       "n": 2
+      },
+      {
+       "id": "meinung-argumentieren",
+       "title": "Meinung äußern & argumentieren",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/meinung-argumentieren.json",
+       "n": 2
+      },
+      {
+       "id": "kunst-kultur",
+       "title": "Kunst & Kultur",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/kunst-kultur.json",
+       "n": 2
+      },
+      {
+       "id": "recht-gerechtigkeit",
+       "title": "Recht & Gerechtigkeit",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/recht-gerechtigkeit.json",
+       "n": 2
+      },
+      {
+       "id": "wohlbefinden-stress",
+       "title": "Wohlbefinden & Stress",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/wohlbefinden-stress.json",
+       "n": 2
+      },
+      {
+       "id": "formell-informell",
+       "title": "Formelles & informelles Englisch",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/formell-informell.json",
+       "n": 2
+      },
+      {
+       "id": "reisen-interkulturell",
+       "title": "Reisen & interkulturelle Begegnungen",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/reisen-interkulturell.json",
+       "n": 2
+      },
+      {
+       "id": "biodiversitaet-greenwashing",
+       "title": "Biodiversität & Greenwashing",
+       "grade": 10,
+       "type": "vocab",
+       "file": "wortschatz/themen/biodiversitaet-greenwashing.json",
+       "n": 2
+      },
+      {
+       "id": "great-britain",
+       "title": "Great Britain – Gesellschaft & Geschichte",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/great-britain.json",
+       "n": 2
+      },
+      {
+       "id": "american-way-of-life",
+       "title": "The American Way of Life",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/american-way-of-life.json",
+       "n": 2
+      },
+      {
+       "id": "textanalyse",
+       "title": "Textanalyse & Interpretation",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/textanalyse.json",
+       "n": 2
+      },
+      {
+       "id": "human-experience",
+       "title": "The Human Experience",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/human-experience.json",
+       "n": 2
+      },
+      {
+       "id": "medien-manipulation",
+       "title": "Media & Manipulation",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/medien-manipulation.json",
+       "n": 2
+      },
+      {
+       "id": "politik-vertieft",
+       "title": "Politics & Democracy",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/politik-vertieft.json",
+       "n": 2
+      },
+      {
+       "id": "world-of-work",
+       "title": "The World of Work",
+       "grade": 11,
+       "type": "vocab",
+       "file": "wortschatz/themen/world-of-work.json",
+       "n": 2
+      },
+      {
+       "id": "challenges-of-our-time",
+       "title": "Challenges of Our Time",
+       "grade": 12,
+       "type": "vocab",
+       "file": "wortschatz/themen/challenges-of-our-time.json",
+       "n": 2
+      },
+      {
+       "id": "globalisierung-wirtschaft",
+       "title": "Globalisation & World Economy",
+       "grade": 12,
+       "type": "vocab",
+       "file": "wortschatz/themen/globalisierung-wirtschaft.json",
+       "n": 2
+      },
+      {
+       "id": "wissenschaft-ethik",
+       "title": "Science & Ethics",
+       "grade": 12,
+       "type": "vocab",
+       "file": "wortschatz/themen/wissenschaft-ethik.json",
+       "n": 2
+      },
+      {
+       "id": "stadt-land",
+       "title": "The City and the Country",
+       "grade": 12,
+       "type": "vocab",
+       "file": "wortschatz/themen/stadt-land.json",
+       "n": 2
+      },
+      {
+       "id": "utopia-dystopia",
+       "title": "Utopia & Dystopia",
+       "grade": 12,
+       "type": "vocab",
+       "file": "wortschatz/themen/utopia-dystopia.json",
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "wortarbeit",
+     "title": "Wortarbeit",
+     "entries": [
+      {
+       "id": "wortpaare",
+       "title": "Verwechselte Wortpaare",
+       "grade": 6,
+       "type": "topic",
+       "file": "wortschatz/wortarbeit/wortpaare.json",
+       "parts": {
+        "uebungen": 7,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 7
+       },
+       "n": 19
+      },
+      {
+       "id": "britisch-amerikanisch",
+       "title": "Britisch oder amerikanisch?",
+       "grade": 7,
+       "type": "exercise",
+       "format": "match",
+       "file": "wortschatz/wortarbeit/britisch-amerikanisch.json",
+       "n": 2
+      },
+      {
+       "id": "britisch-amerikanisch-schreibung",
+       "title": "Schreibweise: BE oder AE?",
+       "grade": 8,
+       "type": "exercise",
+       "format": "sort",
+       "file": "wortschatz/wortarbeit/britisch-amerikanisch-schreibung.json",
+       "n": 1
+      },
+      {
+       "id": "signalwoerter",
+       "title": "Signalwörter der Zeiten",
+       "type": "exercise",
+       "format": "match",
+       "file": "wortschatz/wortarbeit/signalwoerter.json",
+       "n": 3
+      },
+      {
+       "id": "wortfamilien",
+       "title": "Wortfamilien bauen",
+       "type": "exercise",
+       "format": "free",
+       "file": "wortschatz/wortarbeit/wortfamilien.json",
+       "n": 4
+      },
+      {
+       "id": "wortarten",
+       "title": "Wortarten sortieren",
+       "type": "exercise",
+       "format": "sort",
+       "file": "wortschatz/wortarbeit/wortarten.json",
+       "n": 2
+      },
+      {
+       "id": "anagramme",
+       "title": "Anagramme",
+       "type": "exercise",
+       "format": "anagram",
+       "file": "wortschatz/wortarbeit/anagramme.json",
+       "n": 3
+      },
+      {
+       "id": "odd-one-out",
+       "title": "Odd One Out",
+       "type": "exercise",
+       "format": "mc",
+       "file": "wortschatz/wortarbeit/odd-one-out.json",
+       "n": 3
+      },
+      {
+       "id": "kollokationen",
+       "title": "Kollokations-Sprint",
+       "type": "exercise",
+       "format": "speed",
+       "file": "wortschatz/wortarbeit/kollokationen.json",
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "false-friends",
+     "title": "False Friends",
+     "entries": [
+      {
+       "id": "ff-liste",
+       "title": "False-Friends-Liste",
+       "type": "fflist",
+       "file": "wortschatz/false-friends/liste.json"
+      },
+      {
+       "id": "ff-trainer",
+       "title": "False-Friends-Trainer",
+       "type": "exercise",
+       "format": "fftrainer",
+       "file": "wortschatz/false-friends/trainer.json",
+       "n": 1
+      },
+      {
+       "id": "ff-uebersicht",
+       "title": "Die wichtigsten False Friends",
+       "grade": 6,
+       "type": "topic",
+       "file": "wortschatz/false-friends/ff-uebersicht.json",
+       "parts": {
+        "uebungen": 8,
+        "lueckentexte": 3,
+        "multiple-choice": 3,
+        "mehr": 4
+       },
+       "n": 18
+      },
+      {
+       "id": "ff-fortgeschritten",
+       "title": "False Friends für Fortgeschrittene",
+       "grade": 9,
+       "type": "topic",
+       "file": "wortschatz/false-friends/ff-fortgeschritten.json",
+       "parts": {
+        "uebungen": 10,
+        "lueckentexte": 3,
+        "multiple-choice": 3,
+        "mehr": 4
+       },
+       "n": 20
+      },
+      {
+       "id": "ff-wortpaare",
+       "title": "Tückische Wortpaare",
+       "grade": 9,
+       "type": "topic",
+       "file": "wortschatz/false-friends/ff-wortpaare.json",
+       "parts": {
+        "uebungen": 8,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 4
+       },
+       "n": 17
+      },
+      {
+       "id": "zuordnen",
+       "title": "Bedeutungen zuordnen",
+       "type": "exercise",
+       "format": "match",
+       "file": "wortschatz/false-friends/zuordnen.json",
+       "n": 14
+      },
+      {
+       "id": "richtig-falsch",
+       "title": "Stimmt das?",
+       "type": "exercise",
+       "format": "truefalse",
+       "file": "wortschatz/false-friends/richtig-falsch.json",
+       "n": 12
+      },
+      {
+       "id": "doppelbedeutung",
+       "title": "Bedeutung im Satz",
+       "type": "exercise",
+       "format": "mc",
+       "file": "wortschatz/false-friends/doppelbedeutung.json",
+       "n": 18
+      },
+      {
+       "id": "fehler",
+       "title": "Fehler korrigieren",
+       "type": "exercise",
+       "format": "free",
+       "file": "wortschatz/false-friends/fehler.json",
+       "n": 6
+      }
+     ]
+    },
+    {
+     "id": "verben",
+     "title": "Unregelmäßige Verben",
+     "entries": [
+      {
+       "id": "liste",
+       "title": "Liste A–Z",
+       "type": "verblist",
+       "file": "wortschatz/verben/liste.json"
+      },
+      {
+       "id": "trainer",
+       "title": "Verben-Trainer",
+       "type": "exercise",
+       "format": "irrtrainer",
+       "file": "wortschatz/verben/trainer.json",
+       "n": 1
+      },
+      {
+       "id": "unregelmaessige-verben",
+       "title": "Unregelmäßige Verben",
+       "grade": 6,
+       "type": "topic",
+       "file": "wortschatz/verben/unregelmaessige-verben.json",
+       "parts": {
+        "uebungen": 8,
+        "lueckentexte": 3,
+        "multiple-choice": 2,
+        "mehr": 4
+       },
+       "n": 17
+      },
+      {
+       "id": "formen",
+       "title": "Formen eintragen",
+       "type": "exercise",
+       "format": "verbtable",
+       "file": "wortschatz/verben/formen.json",
+       "n": 2
+      },
+      {
+       "id": "multiple-choice",
+       "title": "Formen wählen",
+       "type": "exercise",
+       "format": "mc",
+       "file": "wortschatz/verben/multiple-choice.json",
+       "n": 3
+      },
+      {
+       "id": "zuordnen",
+       "title": "Formen zuordnen",
+       "type": "exercise",
+       "format": "match",
+       "file": "wortschatz/verben/zuordnen.json",
+       "n": 3
+      },
+      {
+       "id": "blitzrunde",
+       "title": "Blitzrunde",
+       "type": "exercise",
+       "format": "speed",
+       "file": "wortschatz/verben/blitzrunde.json",
+       "n": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lesen",
+   "title": "Lesen",
+   "areas": [
+    {
+     "id": "texte",
+     "title": "Texte",
+     "entries": [
+      {
+       "id": "my-new-pet",
+       "title": "My New Pet",
+       "grade": 5,
+       "type": "text",
+       "file": "lesen/texte/my-new-pet.json",
+       "n": 4
+      },
+      {
+       "id": "the-big-football-match",
+       "title": "The Big Football Match",
+       "grade": 5,
+       "type": "text",
+       "file": "lesen/texte/the-big-football-match.json",
+       "n": 4
+      },
+      {
+       "id": "a-rainy-day-at-home",
+       "title": "A Rainy Day at Home",
+       "grade": 5,
+       "type": "text",
+       "file": "lesen/texte/a-rainy-day-at-home.json",
+       "n": 4
+      },
+      {
+       "id": "a-day-on-the-farm",
+       "title": "A Day on the Farm",
+       "grade": 5,
+       "type": "text",
+       "file": "lesen/texte/a-day-on-the-farm.json",
+       "n": 4
+      },
+      {
+       "id": "the-school-camping-trip",
+       "title": "The School Camping Trip",
+       "grade": 6,
+       "type": "text",
+       "file": "lesen/texte/the-school-camping-trip.json",
+       "n": 4
+      },
+      {
+       "id": "the-class-trip-to-the-museum",
+       "title": "The Class Trip to the Museum",
+       "grade": 6,
+       "type": "text",
+       "file": "lesen/texte/the-class-trip-to-the-museum.json",
+       "n": 4
+      },
+      {
+       "id": "the-school-talent-show",
+       "title": "The School Talent Show",
+       "grade": 6,
+       "type": "text",
+       "file": "lesen/texte/the-school-talent-show.json",
+       "n": 4
+      },
+      {
+       "id": "the-new-neighbours",
+       "title": "The New Neighbours",
+       "grade": 6,
+       "type": "text",
+       "file": "lesen/texte/the-new-neighbours.json",
+       "n": 4
+      },
+      {
+       "id": "the-green-team",
+       "title": "The Green Team at Our School",
+       "grade": 6,
+       "type": "text",
+       "file": "lesen/texte/the-green-team.json",
+       "n": 4
+      },
+      {
+       "id": "my-favourite-book",
+       "title": "My Favourite Book",
+       "grade": 7,
+       "type": "text",
+       "file": "lesen/texte/my-favourite-book.json",
+       "n": 4
+      },
+      {
+       "id": "a-day-without-a-phone",
+       "title": "A Day Without a Phone",
+       "grade": 7,
+       "type": "text",
+       "file": "lesen/texte/a-day-without-a-phone.json",
+       "n": 4
+      },
+      {
+       "id": "a-day-in-the-life-of-a-zookeeper",
+       "title": "A Day in the Life of a Zookeeper",
+       "grade": 7,
+       "type": "text",
+       "file": "lesen/texte/a-day-in-the-life-of-a-zookeeper.json",
+       "n": 4
+      },
+      {
+       "id": "the-mystery-of-the-missing-bike",
+       "title": "The Mystery of the Missing Bike",
+       "grade": 7,
+       "type": "text",
+       "file": "lesen/texte/the-mystery-of-the-missing-bike.json",
+       "n": 4
+      },
+      {
+       "id": "think-before-you-post",
+       "title": "Think Before You Post",
+       "grade": 7,
+       "type": "text",
+       "file": "lesen/texte/think-before-you-post.json",
+       "n": 4
+      },
+      {
+       "id": "a-year-in-canada",
+       "title": "A Year in Canada",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/a-year-in-canada.json",
+       "n": 4
+      },
+      {
+       "id": "where-have-all-the-bees-gone",
+       "title": "Where Have All the Bees Gone?",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/where-have-all-the-bees-gone.json",
+       "n": 4
+      },
+      {
+       "id": "the-girl-who-cleaned-up-the-beach",
+       "title": "The Girl Who Cleaned Up the Beach",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/the-girl-who-cleaned-up-the-beach.json",
+       "n": 4
+      },
+      {
+       "id": "a-windmill-made-of-scrap",
+       "title": "A Windmill Made of Scrap",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/a-windmill-made-of-scrap.json",
+       "n": 4
+      },
+      {
+       "id": "the-new-girl",
+       "title": "The New Girl",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/the-new-girl.json",
+       "n": 4
+      },
+      {
+       "id": "how-much-screen-time-is-too-much",
+       "title": "How Much Screen Time Is Too Much?",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/how-much-screen-time-is-too-much.json",
+       "n": 4
+      },
+      {
+       "id": "famous-faces",
+       "title": "Famous Faces from British and American History",
+       "grade": 8,
+       "type": "text",
+       "file": "lesen/texte/famous-faces.json",
+       "n": 4
+      },
+      {
+       "id": "young-people-and-climate-change",
+       "title": "Young People and Climate Change",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/young-people-and-climate-change.json",
+       "n": 4
+      },
+      {
+       "id": "the-true-cost-of-fast-fashion",
+       "title": "The True Cost of Fast Fashion",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/the-true-cost-of-fast-fashion.json",
+       "n": 4
+      },
+      {
+       "id": "australia-more-than-kangaroos",
+       "title": "Australia – More Than Kangaroos",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/australia-more-than-kangaroos.json",
+       "n": 4
+      },
+      {
+       "id": "malala-the-girl-who-spoke-up",
+       "title": "Malala – The Girl Who Spoke Up",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/malala-the-girl-who-spoke-up.json",
+       "n": 4
+      },
+      {
+       "id": "christmas-on-the-beach-my-exchange-year-in-australia",
+       "title": "Christmas on the Beach – My Exchange Year in Australia",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/christmas-on-the-beach-my-exchange-year-in-australia.json",
+       "n": 4
+      },
+      {
+       "id": "our-plastic-ocean",
+       "title": "Our Plastic Ocean",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/our-plastic-ocean.json",
+       "n": 4
+      },
+      {
+       "id": "ireland-the-emerald-isle",
+       "title": "Ireland – The Emerald Isle",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/ireland-the-emerald-isle.json",
+       "n": 4
+      },
+      {
+       "id": "civil-rights-then-and-now",
+       "title": "Civil Rights – Then and Now",
+       "grade": 9,
+       "type": "text",
+       "file": "lesen/texte/civil-rights-then-and-now.json",
+       "n": 4
+      },
+      {
+       "id": "the-rise-of-social-media",
+       "title": "The Rise of Social Media",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/the-rise-of-social-media.json",
+       "n": 4
+      },
+      {
+       "id": "can-ai-do-my-homework",
+       "title": "Can AI Do My Homework?",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/can-ai-do-my-homework.json",
+       "n": 4
+      },
+      {
+       "id": "is-space-tourism-worth-it",
+       "title": "Is Space Tourism Worth It?",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/is-space-tourism-worth-it.json",
+       "n": 4
+      },
+      {
+       "id": "votes-at-16-ready-or-not",
+       "title": "Votes at 16 – Ready or Not?",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/votes-at-16-ready-or-not.json",
+       "n": 4
+      },
+      {
+       "id": "the-speech",
+       "title": "The Speech",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/the-speech.json",
+       "n": 4
+      },
+      {
+       "id": "sugar-tax-sweet-success-or-nanny-state",
+       "title": "Sugar Tax – Sweet Success or Nanny State?",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/sugar-tax-sweet-success-or-nanny-state.json",
+       "n": 4
+      },
+      {
+       "id": "greenwashing-how-green-is-green",
+       "title": "Greenwashing – How Green Is Green?",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/greenwashing-how-green-is-green.json",
+       "n": 4
+      },
+      {
+       "id": "south-africa-the-rainbow-nation",
+       "title": "South Africa – The Rainbow Nation",
+       "grade": 10,
+       "type": "text",
+       "file": "lesen/texte/south-africa-the-rainbow-nation.json",
+       "n": 4
+      },
+      {
+       "id": "scotland-a-nation-within-a-nation",
+       "title": "Scotland – A Nation Within a Nation",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/scotland-a-nation-within-a-nation.json",
+       "n": 4
+      },
+      {
+       "id": "is-the-american-dream-still-alive",
+       "title": "Is the American Dream Still Alive?",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/is-the-american-dream-still-alive.json",
+       "n": 4
+      },
+      {
+       "id": "the-letter-she-never-sent",
+       "title": "The Letter She Never Sent",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/the-letter-she-never-sent.json",
+       "n": 4
+      },
+      {
+       "id": "elizabeth-i-the-queen-who-made-england-great",
+       "title": "Elizabeth I – The Queen Who Made England Great?",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/elizabeth-i-the-queen-who-made-england-great.json",
+       "n": 4
+      },
+      {
+       "id": "the-empire-and-its-long-shadow",
+       "title": "The Empire and Its Long Shadow",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/the-empire-and-its-long-shadow.json",
+       "n": 4
+      },
+      {
+       "id": "wales-a-language-comes-back-to-life",
+       "title": "Wales – A Language Comes Back to Life",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/wales-a-language-comes-back-to-life.json",
+       "n": 4
+      },
+      {
+       "id": "northern-ireland-behind-the-peace-walls",
+       "title": "Northern Ireland – Behind the Peace Walls",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/northern-ireland-behind-the-peace-walls.json",
+       "n": 4
+      },
+      {
+       "id": "freedoms-long-road-slavery-and-the-civil-war",
+       "title": "Freedom's Long Road – Slavery and the Civil War",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/freedoms-long-road-slavery-and-the-civil-war.json",
+       "n": 4
+      },
+      {
+       "id": "1968-the-year-america-came-apart",
+       "title": "1968 – The Year America Came Apart",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/1968-the-year-america-came-apart.json",
+       "n": 4
+      },
+      {
+       "id": "will-a-robot-take-my-job",
+       "title": "Will a Robot Take My Job?",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/will-a-robot-take-my-job.json",
+       "n": 4
+      },
+      {
+       "id": "india-from-the-raj-to-independence",
+       "title": "India – From the Raj to Independence",
+       "grade": 11,
+       "type": "text",
+       "file": "lesen/texte/india-from-the-raj-to-independence.json",
+       "n": 4
+      },
+      {
+       "id": "conformity-and-rebellion-the-uniform",
+       "title": "Conformity and Rebellion: The Uniform",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/conformity-and-rebellion-the-uniform.json",
+       "n": 4
+      },
+      {
+       "id": "is-school-preparing-us-for-life",
+       "title": "Is School Preparing Us for Life?",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/is-school-preparing-us-for-life.json",
+       "n": 4
+      },
+      {
+       "id": "the-generation-gap-do-parents-still-understand-their-children",
+       "title": "The Generation Gap – Do Parents Still Understand Their Children?",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/the-generation-gap-do-parents-still-understand-their-children.json",
+       "n": 4
+      },
+      {
+       "id": "same-city-different-worlds",
+       "title": "Same City, Different Worlds",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/same-city-different-worlds.json",
+       "n": 4
+      },
+      {
+       "id": "the-last-bus-home",
+       "title": "The Last Bus Home",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/the-last-bus-home.json",
+       "n": 4
+      },
+      {
+       "id": "who-pays-for-our-coffee-the-north-south-divide",
+       "title": "Who Pays for Our Coffee? The North–South Divide",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/who-pays-for-our-coffee-the-north-south-divide.json",
+       "n": 4
+      },
+      {
+       "id": "designer-babies-should-we-edit-our-genes",
+       "title": "Designer Babies – Should We Edit Our Genes?",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/designer-babies-should-we-edit-our-genes.json",
+       "n": 4
+      },
+      {
+       "id": "brave-new-worlds",
+       "title": "Brave New Worlds – Why We Love Dystopias",
+       "grade": 12,
+       "type": "text",
+       "file": "lesen/texte/brave-new-worlds.json",
+       "n": 4
+      }
+     ]
+    },
+    {
+     "id": "literatur",
+     "title": "Literatur & Film",
+     "entries": [
+      {
+       "id": "fachbegriffe",
+       "title": "Literarische Fachbegriffe",
+       "type": "guide",
+       "file": "lesen/literatur/fachbegriffe.html"
+      },
+      {
+       "id": "film",
+       "title": "Filmanalyse – Fachbegriffe",
+       "type": "guide",
+       "file": "lesen/literatur/film.html"
+      },
+      {
+       "id": "ganzschrift",
+       "title": "Eine Ganzschrift lesen",
+       "type": "guide",
+       "file": "lesen/literatur/ganzschrift.html"
+      },
+      {
+       "id": "gedicht-analysieren",
+       "title": "Gedicht analysieren – Morning Train",
+       "grade": 10,
+       "type": "open",
+       "file": "lesen/literatur/gedicht-analysieren.json",
+       "n": 1
+      },
+      {
+       "id": "kurzgeschichte-analysieren",
+       "title": "Kurzgeschichte analysieren – Seat 14B",
+       "grade": 10,
+       "type": "open",
+       "file": "lesen/literatur/kurzgeschichte-analysieren.json",
+       "n": 1
+      },
+      {
+       "id": "erzaehlperspektive",
+       "title": "Erzählperspektive erkennen",
+       "grade": 10,
+       "type": "exercise",
+       "format": "mc",
+       "file": "lesen/literatur/erzaehlperspektive.json",
+       "n": 4
+      },
+      {
+       "id": "film-fachbegriffe",
+       "title": "Film-Fachbegriffe",
+       "grade": 10,
+       "type": "exercise",
+       "format": "mc",
+       "file": "lesen/literatur/film-fachbegriffe.json",
+       "n": 4
+      },
+      {
+       "id": "gattungen-sortieren",
+       "title": "Lyrik, Drama oder Erzählung?",
+       "grade": 10,
+       "type": "exercise",
+       "format": "sort",
+       "file": "lesen/literatur/gattungen-sortieren.json",
+       "n": 3
+      },
+      {
+       "id": "dramenszene-analysieren",
+       "title": "Dramenszene analysieren – Friday at the Crown",
+       "grade": 11,
+       "type": "open",
+       "file": "lesen/literatur/dramenszene-analysieren.json",
+       "n": 1
+      },
+      {
+       "id": "filmszene-analysieren",
+       "title": "Filmszene analysieren – The Last Train",
+       "grade": 11,
+       "type": "open",
+       "file": "lesen/literatur/filmszene-analysieren.json",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "uebungen",
+     "title": "Textarbeit",
+     "entries": [
+      {
+       "id": "cloze",
+       "title": "Cloze-Tests",
+       "type": "exercise",
+       "format": "gaptext",
+       "file": "lesen/uebungen/cloze.json",
+       "n": 5
+      },
+      {
+       "id": "ueberschriften",
+       "title": "Überschriften zuordnen",
+       "type": "exercise",
+       "format": "match",
+       "file": "lesen/uebungen/ueberschriften.json",
+       "n": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoeren",
+   "title": "Hören",
+   "areas": [
+    {
+     "id": "texte",
+     "title": "Hörtexte",
+     "entries": [
+      {
+       "id": "a-letter-from-london",
+       "title": "A Letter From London",
+       "grade": 5,
+       "type": "text",
+       "file": "hoeren/texte/a-letter-from-london.json",
+       "n": 4
+      },
+      {
+       "id": "max-s-weekend",
+       "title": "Max's Weekend",
+       "grade": 5,
+       "type": "text",
+       "file": "hoeren/texte/max-s-weekend.json",
+       "n": 4
+      },
+      {
+       "id": "a-day-at-the-zoo",
+       "title": "A Day at the Zoo",
+       "grade": 5,
+       "type": "text",
+       "file": "hoeren/texte/a-day-at-the-zoo.json",
+       "n": 4
+      },
+      {
+       "id": "at-the-caf",
+       "title": "At the Café",
+       "grade": 5,
+       "type": "text",
+       "file": "hoeren/texte/at-the-caf.json",
+       "n": 4
+      },
+      {
+       "id": "planning-a-birthday-party",
+       "title": "Planning a Birthday Party",
+       "grade": 6,
+       "type": "text",
+       "file": "hoeren/texte/planning-a-birthday-party.json",
+       "n": 4
+      },
+      {
+       "id": "the-lost-backpack",
+       "title": "The Lost Backpack",
+       "grade": 6,
+       "type": "text",
+       "file": "hoeren/texte/the-lost-backpack.json",
+       "n": 4
+      },
+      {
+       "id": "my-first-day-at-a-new-school",
+       "title": "My First Day at a New School",
+       "grade": 6,
+       "type": "text",
+       "file": "hoeren/texte/my-first-day-at-a-new-school.json",
+       "n": 4
+      },
+      {
+       "id": "asking-the-way",
+       "title": "Asking the Way",
+       "grade": 6,
+       "type": "text",
+       "file": "hoeren/texte/asking-the-way.json",
+       "n": 4
+      },
+      {
+       "id": "cooking-with-grandpa",
+       "title": "Cooking with Grandpa",
+       "grade": 7,
+       "type": "text",
+       "file": "hoeren/texte/cooking-with-grandpa.json",
+       "n": 4
+      },
+      {
+       "id": "losing-a-football-match",
+       "title": "Losing a Football Match",
+       "grade": 7,
+       "type": "text",
+       "file": "hoeren/texte/losing-a-football-match.json",
+       "n": 4
+      },
+      {
+       "id": "volunteering-at-the-animal-shelter",
+       "title": "Volunteering at the Animal Shelter",
+       "grade": 7,
+       "type": "text",
+       "file": "hoeren/texte/volunteering-at-the-animal-shelter.json",
+       "n": 4
+      },
+      {
+       "id": "school-radio-sports-day",
+       "title": "School Radio: Sports Day",
+       "grade": 7,
+       "type": "text",
+       "file": "hoeren/texte/school-radio-sports-day.json",
+       "n": 4
+      },
+      {
+       "id": "radio-report-the-school-garden",
+       "title": "Radio Report: The School Garden",
+       "grade": 8,
+       "type": "text",
+       "file": "hoeren/texte/radio-report-the-school-garden.json",
+       "n": 4
+      },
+      {
+       "id": "phone-call-booking-a-trip",
+       "title": "Phone Call: Booking a Trip",
+       "grade": 8,
+       "type": "text",
+       "file": "hoeren/texte/phone-call-booking-a-trip.json",
+       "n": 4
+      },
+      {
+       "id": "interview-a-junior-firefighter",
+       "title": "Interview: A Junior Firefighter",
+       "grade": 8,
+       "type": "text",
+       "file": "hoeren/texte/interview-a-junior-firefighter.json",
+       "n": 4
+      },
+      {
+       "id": "radio-phone-in-how-much-pocket-money",
+       "title": "Radio Phone-In: How Much Pocket Money?",
+       "grade": 8,
+       "type": "text",
+       "file": "hoeren/texte/radio-phone-in-how-much-pocket-money.json",
+       "n": 4
+      },
+      {
+       "id": "tour-guide-edinburgh-castle",
+       "title": "Tour Guide: Edinburgh Castle",
+       "grade": 8,
+       "type": "text",
+       "file": "hoeren/texte/tour-guide-edinburgh-castle.json",
+       "n": 4
+      },
+      {
+       "id": "an-interview-about-part-time-jobs",
+       "title": "An Interview About Part-Time Jobs",
+       "grade": 9,
+       "type": "text",
+       "file": "hoeren/texte/an-interview-about-part-time-jobs.json",
+       "n": 4
+      },
+      {
+       "id": "a-podcast-about-sleep",
+       "title": "A Podcast About Sleep",
+       "grade": 9,
+       "type": "text",
+       "file": "hoeren/texte/a-podcast-about-sleep.json",
+       "n": 4
+      },
+      {
+       "id": "podcast-living-without-plastic",
+       "title": "Podcast: Living Without Plastic",
+       "grade": 9,
+       "type": "text",
+       "file": "hoeren/texte/podcast-living-without-plastic.json",
+       "n": 4
+      },
+      {
+       "id": "interview-a-day-in-the-life-of-a-paramedic",
+       "title": "Interview: A Day in the Life of a Paramedic",
+       "grade": 9,
+       "type": "text",
+       "file": "hoeren/texte/interview-a-day-in-the-life-of-a-paramedic.json",
+       "n": 4
+      },
+      {
+       "id": "podcast-english-around-the-world",
+       "title": "Podcast: English Around the World",
+       "grade": 9,
+       "type": "text",
+       "file": "hoeren/texte/podcast-english-around-the-world.json",
+       "n": 4
+      },
+      {
+       "id": "debate-votes-at-sixteen",
+       "title": "Debate: Votes at Sixteen?",
+       "grade": 10,
+       "type": "text",
+       "file": "hoeren/texte/debate-votes-at-sixteen.json",
+       "n": 4
+      },
+      {
+       "id": "podcast-how-your-memory-works",
+       "title": "Podcast: How Your Memory Works",
+       "grade": 10,
+       "type": "text",
+       "file": "hoeren/texte/podcast-how-your-memory-works.json",
+       "n": 4
+      },
+      {
+       "id": "radio-feature-a-four-day-school-week",
+       "title": "Radio Feature: A Four-Day School Week?",
+       "grade": 10,
+       "type": "text",
+       "file": "hoeren/texte/radio-feature-a-four-day-school-week.json",
+       "n": 4
+      },
+      {
+       "id": "panel-discussion-is-a-gap-year-a-waste-of-time",
+       "title": "Panel Discussion: Is a Gap Year a Waste of Time?",
+       "grade": 10,
+       "type": "text",
+       "file": "hoeren/texte/panel-discussion-is-a-gap-year-a-waste-of-time.json",
+       "n": 4
+      },
+      {
+       "id": "radio-report-street-art-in-bristol",
+       "title": "Radio Report: Street Art in Bristol",
+       "grade": 10,
+       "type": "text",
+       "file": "hoeren/texte/radio-report-street-art-in-bristol.json",
+       "n": 4
+      },
+      {
+       "id": "radio-interview-growing-up-in-multicultural-london",
+       "title": "Radio Interview: Growing Up in Multicultural London",
+       "grade": 11,
+       "type": "text",
+       "file": "hoeren/texte/radio-interview-growing-up-in-multicultural-london.json",
+       "n": 4
+      },
+      {
+       "id": "podcast-friendship-in-the-digital-age",
+       "title": "Podcast: Friendship in the Digital Age",
+       "grade": 11,
+       "type": "text",
+       "file": "hoeren/texte/podcast-friendship-in-the-digital-age.json",
+       "n": 4
+      },
+      {
+       "id": "radio-feature-the-windrush-generation",
+       "title": "Radio Feature: The Windrush Generation",
+       "grade": 11,
+       "type": "text",
+       "file": "hoeren/texte/radio-feature-the-windrush-generation.json",
+       "n": 4
+      },
+      {
+       "id": "interview-the-american-dream-at-ellis-island",
+       "title": "Interview: The American Dream at Ellis Island",
+       "grade": 11,
+       "type": "text",
+       "file": "hoeren/texte/interview-the-american-dream-at-ellis-island.json",
+       "n": 4
+      },
+      {
+       "id": "debate-should-robots-pay-taxes",
+       "title": "Debate: Should Robots Pay Taxes?",
+       "grade": 12,
+       "type": "text",
+       "file": "hoeren/texte/debate-should-robots-pay-taxes.json",
+       "n": 4
+      },
+      {
+       "id": "interview-choosing-a-path-after-school",
+       "title": "Interview: Choosing a Path after School",
+       "grade": 12,
+       "type": "text",
+       "file": "hoeren/texte/interview-choosing-a-path-after-school.json",
+       "n": 4
+      },
+      {
+       "id": "debate-who-decides-your-future-you-or-your-parents",
+       "title": "Debate: Who Decides Your Future – You or Your Parents?",
+       "grade": 12,
+       "type": "text",
+       "file": "hoeren/texte/debate-who-decides-your-future-you-or-your-parents.json",
+       "n": 4
+      },
+      {
+       "id": "report-megacities-life-in-the-urban-century",
+       "title": "Report: Megacities – Life in the Urban Century",
+       "grade": 12,
+       "type": "text",
+       "file": "hoeren/texte/report-megacities-life-in-the-urban-century.json",
+       "n": 4
+      },
+      {
+       "id": "podcast-the-hidden-cost-of-your-smartphone",
+       "title": "Podcast: The Hidden Cost of Your Smartphone",
+       "grade": 12,
+       "type": "text",
+       "file": "hoeren/texte/podcast-the-hidden-cost-of-your-smartphone.json",
+       "n": 4
+      }
+     ]
+    },
+    {
+     "id": "dialoge",
+     "title": "Dialoge",
+     "entries": [
+      {
+       "id": "im-restaurant",
+       "title": "Im Restaurant bestellen",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 6,
+       "file": "hoeren/dialoge/im-restaurant.json",
+       "n": 2
+      },
+      {
+       "id": "am-bahnhof",
+       "title": "Am Bahnhof: eine Fahrkarte kaufen",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 6,
+       "file": "hoeren/dialoge/am-bahnhof.json",
+       "n": 2
+      },
+      {
+       "id": "gastfamilie-ankunft",
+       "title": "Ankunft bei der Gastfamilie",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 9,
+       "file": "hoeren/dialoge/gastfamilie-ankunft.json",
+       "n": 2
+      },
+      {
+       "id": "muendliche-pruefung-bild",
+       "title": "Mündliche Prüfung: über ein Bild sprechen",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 11,
+       "file": "hoeren/dialoge/muendliche-pruefung-bild.json",
+       "n": 2
+      },
+      {
+       "id": "redemittel-muendlich",
+       "title": "Redemittel – mündliche Prüfung",
+       "type": "guide",
+       "file": "hoeren/dialoge/redemittel-muendlich.html"
+      },
+      {
+       "id": "im-klassenzimmer",
+       "title": "Der erste Schultag",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 5,
+       "file": "hoeren/dialoge/im-klassenzimmer.json",
+       "n": 2
+      },
+      {
+       "id": "beim-baecker",
+       "title": "Einkaufen beim Bäcker",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 5,
+       "file": "hoeren/dialoge/beim-baecker.json",
+       "n": 2
+      },
+      {
+       "id": "nach-dem-weg-fragen",
+       "title": "Nach dem Weg fragen",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 6,
+       "file": "hoeren/dialoge/nach-dem-weg-fragen.json",
+       "n": 2
+      },
+      {
+       "id": "arzttermin-am-telefon",
+       "title": "Am Telefon: einen Termin vereinbaren",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 7,
+       "file": "hoeren/dialoge/arzttermin-am-telefon.json",
+       "n": 2
+      },
+      {
+       "id": "reklamation",
+       "title": "Eine Reklamation",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 8,
+       "file": "hoeren/dialoge/reklamation.json",
+       "n": 2
+      },
+      {
+       "id": "meinung-in-der-diskussion",
+       "title": "In einer Diskussion höflich widersprechen",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 9,
+       "file": "hoeren/dialoge/meinung-in-der-diskussion.json",
+       "n": 2
+      },
+      {
+       "id": "vorstellungsgespraech",
+       "title": "Ein Vorstellungsgespräch",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 10,
+       "file": "hoeren/dialoge/vorstellungsgespraech.json",
+       "n": 2
+      },
+      {
+       "id": "podiumsdiskussion",
+       "title": "Podiumsdiskussion moderieren",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 11,
+       "file": "hoeren/dialoge/podiumsdiskussion.json",
+       "n": 2
+      },
+      {
+       "id": "sprachmittlung-gastfamilie",
+       "title": "Dolmetschen für die Gastfamilie",
+       "type": "exercise",
+       "format": "dialog",
+       "grade": 12,
+       "file": "hoeren/dialoge/sprachmittlung-gastfamilie.json",
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "diktat",
+     "title": "Diktat",
+     "entries": [
+      {
+       "id": "3-person-singular-das-kleine-s",
+       "title": "3. Person Singular — das kleine -s",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/3-person-singular-das-kleine-s.json",
+       "grade": 5,
+       "n": 3
+      },
+      {
+       "id": "praesens-present-perfect-kontraktionen",
+       "title": "Präsens & Present Perfect — Kontraktionen",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/praesens-present-perfect-kontraktionen.json",
+       "grade": 6,
+       "n": 3
+      },
+      {
+       "id": "praepositionen-modalverben-signalwoerter",
+       "title": "Präpositionen & Modalverben — Signalwörter",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/praepositionen-modalverben-signalwoerter.json",
+       "grade": 6,
+       "n": 3
+      },
+      {
+       "id": "simple-past-unregelmaessig",
+       "title": "Simple Past – unregelmäßige Verben",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/simple-past-unregelmaessig.json",
+       "grade": 7,
+       "n": 3
+      },
+      {
+       "id": "linking-words-kommas",
+       "title": "Lange Sätze mit Linking Words",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/linking-words-kommas.json",
+       "grade": 8,
+       "n": 3
+      },
+      {
+       "id": "diktat-relativsaetze-conditionals",
+       "title": "Relativsätze und if-Sätze",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/diktat-relativsaetze-conditionals.json",
+       "grade": 9,
+       "n": 3
+      },
+      {
+       "id": "nachrichten-diktat",
+       "title": "Nachrichten – Passiv und Zahlen",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/nachrichten-diktat.json",
+       "grade": 10,
+       "n": 3
+      },
+      {
+       "id": "diktat-oberstufe-gesellschaft",
+       "title": "Gesellschaft und Politik",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/diktat-oberstufe-gesellschaft.json",
+       "grade": 11,
+       "n": 3
+      },
+      {
+       "id": "diktat-oberstufe-wissenschaft",
+       "title": "Wissenschaft und Ethik",
+       "type": "exercise",
+       "format": "dictation",
+       "file": "hoeren/diktat/diktat-oberstufe-wissenschaft.json",
+       "grade": 12,
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "aussprache",
+     "title": "Aussprache",
+     "entries": [
+      {
+       "id": "lautschrift",
+       "title": "Lautschrift – die wichtigsten Zeichen",
+       "type": "guide",
+       "file": "hoeren/aussprache/lautschrift.html"
+      },
+      {
+       "id": "lautschrift-lesen",
+       "title": "Lautschrift lesen",
+       "grade": 5,
+       "type": "exercise",
+       "format": "match",
+       "file": "hoeren/aussprache/lautschrift-lesen.json",
+       "n": 2
+      },
+      {
+       "id": "stumme-buchstaben",
+       "title": "Stumme Buchstaben",
+       "grade": 6,
+       "type": "exercise",
+       "format": "mc",
+       "file": "hoeren/aussprache/stumme-buchstaben.json",
+       "n": 2
+      },
+      {
+       "id": "wortbetonung",
+       "title": "Wortbetonung",
+       "grade": 7,
+       "type": "exercise",
+       "format": "mc",
+       "file": "hoeren/aussprache/wortbetonung.json",
+       "n": 2
+      },
+      {
+       "id": "intonation",
+       "title": "Intonation – Satzmelodie",
+       "grade": 7,
+       "type": "exercise",
+       "format": "mc",
+       "file": "hoeren/aussprache/intonation.json",
+       "n": 4
+      },
+      {
+       "id": "kurzer-vs-langer-vokal",
+       "title": "Kurzer vs. langer Vokal",
+       "type": "exercise",
+       "format": "minpairs",
+       "file": "hoeren/aussprache/kurzer-vs-langer-vokal.json",
+       "n": 3
+      },
+      {
+       "id": "typische-deutsche-aussprachefallen",
+       "title": "Typische deutsche Aussprachefallen",
+       "type": "exercise",
+       "format": "minpairs",
+       "file": "hoeren/aussprache/typische-deutsche-aussprachefallen.json",
+       "n": 3
+      },
+      {
+       "id": "vokale-die-im-deutschen-aehnlich-klingen",
+       "title": "Vokale, die im Deutschen ähnlich klingen",
+       "type": "exercise",
+       "format": "minpairs",
+       "file": "hoeren/aussprache/vokale-die-im-deutschen-aehnlich-klingen.json",
+       "n": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "schreiben",
+   "title": "Schreiben",
+   "areas": [
+    {
+     "id": "texte",
+     "title": "Texte schreiben",
+     "entries": [
+      {
+       "id": "my-daily-routine",
+       "title": "My Daily Routine",
+       "grade": 5,
+       "type": "open",
+       "file": "schreiben/texte/my-daily-routine.json",
+       "n": 1
+      },
+      {
+       "id": "a-letter-to-your-pen-friend",
+       "title": "A Letter to Your Pen Friend",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/texte/a-letter-to-your-pen-friend.json",
+       "n": 1
+      },
+      {
+       "id": "story-an-unexpected-visitor",
+       "title": "Story: An Unexpected Visitor",
+       "grade": 7,
+       "type": "open",
+       "file": "schreiben/texte/story-an-unexpected-visitor.json",
+       "n": 1
+      },
+      {
+       "id": "blog-post-my-favourite-place",
+       "title": "Blog Post: My Favourite Place",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/texte/blog-post-my-favourite-place.json",
+       "n": 1
+      },
+      {
+       "id": "opinion-essay-should-students-wear-schoo",
+       "title": "Opinion Essay: Should Students Wear School Uniforms?",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/texte/opinion-essay-should-students-wear-schoo.json",
+       "n": 1
+      },
+      {
+       "id": "formal-email-a-complaint",
+       "title": "Formal Email: A Complaint",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/texte/formal-email-a-complaint.json",
+       "n": 1
+      },
+      {
+       "id": "argumentative-essay-homework",
+       "title": "Argumentative Essay: Should Homework Be Abolished?",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/texte/argumentative-essay-homework.json",
+       "n": 1
+      },
+      {
+       "id": "application-summer-job",
+       "title": "Application: A Summer Job",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/texte/application-summer-job.json",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "werkstatt",
+     "title": "Schreibwerkstatt",
+     "entries": [
+      {
+       "id": "operatoren",
+       "title": "Operatoren – Arbeitsanweisungen",
+       "type": "guide",
+       "file": "schreiben/werkstatt/operatoren.html"
+      },
+      {
+       "id": "stilmittel",
+       "title": "Stilmittel – stylistic devices",
+       "type": "guide",
+       "file": "schreiben/werkstatt/stilmittel.html"
+      },
+      {
+       "id": "postkarte",
+       "title": "Postcard – eine Urlaubskarte schreiben",
+       "grade": 5,
+       "type": "open",
+       "file": "schreiben/werkstatt/postkarte.json",
+       "n": 1
+      },
+      {
+       "id": "einladung",
+       "title": "Invitation – eine Einladung schreiben",
+       "grade": 5,
+       "type": "open",
+       "file": "schreiben/werkstatt/einladung.json",
+       "n": 1
+      },
+      {
+       "id": "personenbeschreibung",
+       "title": "Describing a person – Steckbrief und Personenbeschreibung",
+       "grade": 5,
+       "type": "open",
+       "file": "schreiben/werkstatt/personenbeschreibung.json",
+       "n": 1
+      },
+      {
+       "id": "wegbeschreibung",
+       "title": "Giving directions – den Weg beschreiben",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/werkstatt/wegbeschreibung.json",
+       "n": 1
+      },
+      {
+       "id": "bildgeschichte",
+       "title": "Picture story – eine Bildgeschichte erzählen",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/werkstatt/bildgeschichte.json",
+       "n": 1
+      },
+      {
+       "id": "erlebnisbericht",
+       "title": "Erlebnisbericht – über ein Erlebnis berichten",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/werkstatt/erlebnisbericht.json",
+       "n": 1
+      },
+      {
+       "id": "dialog-schreiben",
+       "title": "Dialog schreiben – ein Gespräch gestalten",
+       "grade": 7,
+       "type": "open",
+       "file": "schreiben/werkstatt/dialog-schreiben.json",
+       "n": 1
+      },
+      {
+       "id": "tagebucheintrag-7",
+       "title": "Diary entry – einen Tagebucheintrag schreiben",
+       "grade": 7,
+       "type": "open",
+       "file": "schreiben/werkstatt/tagebucheintrag-7.json",
+       "n": 1
+      },
+      {
+       "id": "chatnachricht",
+       "title": "Chat- und Sprachnachricht – kurz und passend schreiben",
+       "grade": 7,
+       "type": "open",
+       "file": "schreiben/werkstatt/chatnachricht.json",
+       "n": 1
+      },
+      {
+       "id": "bericht-schulzeitung",
+       "title": "Report – einen Bericht für die Schülerzeitung schreiben",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/werkstatt/bericht-schulzeitung.json",
+       "n": 1
+      },
+      {
+       "id": "blogkommentar",
+       "title": "Blog comment – einen Blogkommentar schreiben",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/werkstatt/blogkommentar.json",
+       "n": 1
+      },
+      {
+       "id": "online-formular",
+       "title": "Online-Formular – sich für ein Sommercamp anmelden",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/werkstatt/online-formular.json",
+       "n": 1
+      },
+      {
+       "id": "bildbeschreibung",
+       "title": "Describing a picture – ein Bild beschreiben",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/werkstatt/bildbeschreibung.json",
+       "n": 1
+      },
+      {
+       "id": "summary",
+       "title": "Summary – einen Text zusammenfassen",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/werkstatt/summary.json",
+       "n": 1
+      },
+      {
+       "id": "statistik-beschreiben",
+       "title": "Statistiken und Diagramme beschreiben",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/werkstatt/statistik-beschreiben.json",
+       "n": 1
+      },
+      {
+       "id": "formal-enquiry",
+       "title": "Formal Letter – Anfrage schreiben",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/werkstatt/formal-enquiry.json",
+       "n": 1
+      },
+      {
+       "id": "application-cv",
+       "title": "Bewerbung mit Lebenslauf (CV)",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/werkstatt/application-cv.json",
+       "n": 1
+      },
+      {
+       "id": "leserkommentar",
+       "title": "Online comment – einen Leserkommentar schreiben",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/werkstatt/leserkommentar.json",
+       "n": 1
+      },
+      {
+       "id": "comment",
+       "title": "Comment – einen Kommentar schreiben",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/comment.json",
+       "n": 1
+      },
+      {
+       "id": "letter-to-the-editor",
+       "title": "Letter to the Editor – Leserbrief",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/letter-to-the-editor.json",
+       "n": 1
+      },
+      {
+       "id": "review",
+       "title": "Review – Film oder Buch besprechen",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/review.json",
+       "n": 1
+      },
+      {
+       "id": "creative-continuation",
+       "title": "Geschichte weiterschreiben – Creative Writing",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/creative-continuation.json",
+       "n": 1
+      },
+      {
+       "id": "diary-entry",
+       "title": "Tagebucheintrag – innerer Monolog",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/diary-entry.json",
+       "n": 1
+      },
+      {
+       "id": "cartoon-description",
+       "title": "Cartoon beschreiben und deuten",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/cartoon-description.json",
+       "n": 1
+      },
+      {
+       "id": "characterisation",
+       "title": "Characterisation – eine Figur charakterisieren",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/werkstatt/characterisation.json",
+       "n": 1
+      },
+      {
+       "id": "speech-analysis",
+       "title": "Analysis – Stilmittel einer Rede untersuchen",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/werkstatt/speech-analysis.json",
+       "n": 1
+      },
+      {
+       "id": "speech-writing",
+       "title": "Speech – eine Rede schreiben",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/werkstatt/speech-writing.json",
+       "n": 1
+      },
+      {
+       "id": "text-transformation",
+       "title": "Text umgestalten – Perspektive wechseln",
+       "grade": 12,
+       "type": "open",
+       "file": "schreiben/werkstatt/text-transformation.json",
+       "n": 1
+      },
+      {
+       "id": "abitur-komplettaufgabe",
+       "title": "Abitur-Training – Comprehension, Analysis, Evaluation",
+       "grade": 12,
+       "type": "open",
+       "file": "schreiben/werkstatt/abitur-komplettaufgabe.json",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "mediation",
+     "title": "Mediation",
+     "entries": [
+      {
+       "id": "mediation-speisekarte",
+       "title": "Speisekarte für Gäste erklären",
+       "grade": 5,
+       "type": "open",
+       "file": "schreiben/mediation/mediation-speisekarte.json",
+       "n": 1
+      },
+      {
+       "id": "mediation-schwimmbad",
+       "title": "Schwimmbad-Regeln erklären",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/mediation/mediation-schwimmbad.json",
+       "n": 1
+      },
+      {
+       "id": "wandertag-info",
+       "title": "Wandertag: Infos für den Austauschpartner",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/mediation/wandertag-info.json",
+       "n": 1
+      },
+      {
+       "id": "rezept-pfannkuchen",
+       "title": "Ein Rezept für die Gastmutter",
+       "grade": 6,
+       "type": "open",
+       "file": "schreiben/mediation/rezept-pfannkuchen.json",
+       "n": 1
+      },
+      {
+       "id": "elternbrief-zusammenfassen",
+       "title": "Elternbrief zusammenfassen",
+       "grade": 7,
+       "type": "open",
+       "file": "schreiben/mediation/elternbrief-zusammenfassen.json",
+       "n": 1
+      },
+      {
+       "id": "veranstaltungsplakat-uebertragen",
+       "title": "Veranstaltungsplakat übertragen",
+       "grade": 7,
+       "type": "open",
+       "file": "schreiben/mediation/veranstaltungsplakat-uebertragen.json",
+       "n": 1
+      },
+      {
+       "id": "mediation-schulhof-regeln",
+       "title": "Pausenregeln für den Austauschschüler",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/mediation/mediation-schulhof-regeln.json",
+       "n": 1
+      },
+      {
+       "id": "ferienprogramm-jugendzentrum",
+       "title": "Ferienprogramm des Jugendzentrums",
+       "grade": 8,
+       "type": "open",
+       "file": "schreiben/mediation/ferienprogramm-jugendzentrum.json",
+       "n": 1
+      },
+      {
+       "id": "hausordnung-jugendherberge",
+       "title": "Hausordnung der Jugendherberge erklären",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/mediation/hausordnung-jugendherberge.json",
+       "n": 1
+      },
+      {
+       "id": "fahrradstreifen-stadtrat",
+       "title": "Neue Radwege – Zeitungsmeldung zusammenfassen",
+       "grade": 9,
+       "type": "open",
+       "file": "schreiben/mediation/fahrradstreifen-stadtrat.json",
+       "n": 1
+      },
+      {
+       "id": "zeitungsartikel-handyverbot",
+       "title": "Zeitungsartikel zum Handyverbot zusammenfassen",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/mediation/zeitungsartikel-handyverbot.json",
+       "n": 1
+      },
+      {
+       "id": "edinburgh-festival-englisch",
+       "title": "Englischer Text für die Klassenfahrt",
+       "grade": 10,
+       "type": "open",
+       "file": "schreiben/mediation/edinburgh-festival-englisch.json",
+       "n": 1
+      },
+      {
+       "id": "mediation-ki-im-unterricht",
+       "title": "Sprachmittlung – KI im Unterricht",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/mediation/mediation-ki-im-unterricht.json",
+       "n": 1
+      },
+      {
+       "id": "gap-year-englisch",
+       "title": "Gap Year – Pro und Contra für die Eltern",
+       "grade": 11,
+       "type": "open",
+       "file": "schreiben/mediation/gap-year-englisch.json",
+       "n": 1
+      },
+      {
+       "id": "mediation-ehrenamt",
+       "title": "Sprachmittlung – Freiwilliges Engagement",
+       "grade": 12,
+       "type": "open",
+       "file": "schreiben/mediation/mediation-ehrenamt.json",
+       "n": 1
+      },
+      {
+       "id": "mediation-wohnungsnot",
+       "title": "Sprachmittlung – Wohnungsnot in Studentenstädten",
+       "grade": 12,
+       "type": "open",
+       "file": "schreiben/mediation/mediation-wohnungsnot.json",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "uebersetzen",
+     "title": "Übersetzen",
+     "entries": [
+      {
+       "id": "alltag-einfache-saetze",
+       "title": "Alltag — einfache Sätze",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/alltag-einfache-saetze.json",
+       "grade": 5,
+       "n": 3
+      },
+      {
+       "id": "fragen-stellen",
+       "title": "Fragen stellen",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/fragen-stellen.json",
+       "grade": 5,
+       "n": 3
+      },
+      {
+       "id": "freizeit-hobbys",
+       "title": "Freizeit & Hobbys",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/freizeit-hobbys.json",
+       "grade": 5,
+       "n": 3
+      },
+      {
+       "id": "vergangenheit",
+       "title": "Vergangenheit",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/vergangenheit.json",
+       "grade": 6,
+       "n": 3
+      },
+      {
+       "id": "zukunft-going-to",
+       "title": "Zukunft (going to)",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/zukunft-going-to.json",
+       "grade": 6,
+       "n": 3
+      },
+      {
+       "id": "vergleiche",
+       "title": "Vergleiche",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/vergleiche.json",
+       "grade": 7,
+       "n": 3
+      },
+      {
+       "id": "modalverben",
+       "title": "Modalverben",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/modalverben.json",
+       "grade": 7,
+       "n": 3
+      },
+      {
+       "id": "present-perfect-since-for",
+       "title": "Present Perfect mit since und for",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/present-perfect-since-for.json",
+       "grade": 8,
+       "n": 3
+      },
+      {
+       "id": "if-saetze",
+       "title": "if-Sätze",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/if-saetze.json",
+       "grade": 9,
+       "n": 3
+      },
+      {
+       "id": "passiv",
+       "title": "Passiv",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/passiv.json",
+       "grade": 9,
+       "n": 3
+      },
+      {
+       "id": "indirekte-rede",
+       "title": "Indirekte Rede",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/indirekte-rede.json",
+       "grade": 8,
+       "n": 3
+      },
+      {
+       "id": "oberstufe-betonung",
+       "title": "Oberstufe – Betonung und gehobener Stil",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/oberstufe-betonung.json",
+       "grade": 11,
+       "n": 3
+      },
+      {
+       "id": "oberstufe-vermutungen",
+       "title": "Oberstufe – Vermutungen und Berichte",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/oberstufe-vermutungen.json",
+       "grade": 11,
+       "n": 3
+      },
+      {
+       "id": "oberstufe-sachtexte",
+       "title": "Oberstufe – Sachtexte und Kommentare",
+       "type": "exercise",
+       "format": "free",
+       "file": "schreiben/uebersetzen/oberstufe-sachtexte.json",
+       "grade": 12,
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "sprachvergleich",
+     "title": "Deutsch → Englisch",
+     "entries": [
+      {
+       "id": "fallen",
+       "title": "Typische Übersetzungsfallen",
+       "type": "exercise",
+       "format": "deen",
+       "file": "schreiben/sprachvergleich/fallen.json",
+       "n": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "training",
+   "title": "Training",
+   "areas": [
+    {
+     "id": "wiederholen",
+     "title": "Wiederholen",
+     "entries": [
+      {
+       "id": "tagesmix",
+       "title": "Tagesmix",
+       "type": "daily"
+      },
+      {
+       "id": "meine-fehler",
+       "title": "Meine Fehler",
+       "type": "mistakes"
+      }
+     ]
+    },
+    {
+     "id": "saetze",
+     "title": "Sätze bauen",
+     "entries": [
+      {
+       "id": "satzbau-trainer",
+       "title": "Satzbau-Trainer",
+       "type": "exercise",
+       "format": "satzbautrainer",
+       "file": "training/saetze/satzbau-trainer.json",
+       "n": 1
+      },
+      {
+       "id": "satzstellung",
+       "title": "Satzstellung",
+       "type": "exercise",
+       "format": "order",
+       "file": "training/saetze/satzstellung.json",
+       "n": 7
+      },
+      {
+       "id": "saetze-verbinden",
+       "title": "Sätze verbinden",
+       "type": "exercise",
+       "format": "free",
+       "file": "training/saetze/saetze-verbinden.json",
+       "n": 3
+      },
+      {
+       "id": "umformen",
+       "title": "Sätze umformen",
+       "type": "exercise",
+       "format": "free",
+       "file": "training/saetze/umformen.json",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "fehler",
+     "title": "Fehler finden",
+     "entries": [
+      {
+       "id": "korrigieren",
+       "title": "Sätze korrigieren",
+       "type": "exercise",
+       "format": "free",
+       "file": "training/fehler/korrigieren.json",
+       "n": 5
+      },
+      {
+       "id": "fehlertypen",
+       "title": "Fehlertyp erkennen",
+       "type": "exercise",
+       "format": "sort",
+       "file": "training/fehler/fehlertypen.json",
+       "n": 3
+      },
+      {
+       "id": "richtig-falsch",
+       "title": "Richtig oder falsch?",
+       "type": "exercise",
+       "format": "truefalse",
+       "file": "training/fehler/richtig-falsch.json",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "id": "sortieren",
+     "title": "Sortieren",
+     "entries": [
+      {
+       "id": "register",
+       "title": "Formell oder informell?",
+       "type": "exercise",
+       "format": "sort",
+       "file": "training/sortieren/register.json",
+       "n": 2
+      },
+      {
+       "id": "gerund-infinitiv",
+       "title": "Gerund oder Infinitiv?",
+       "type": "exercise",
+       "format": "sort",
+       "file": "training/sortieren/gerund-infinitiv.json",
+       "n": 2
+      },
+      {
+       "id": "regel-ausnahme",
+       "title": "Regel oder Ausnahme?",
+       "type": "exercise",
+       "format": "sort",
+       "file": "training/sortieren/regel-ausnahme.json",
+       "n": 2
+      }
+     ]
+    },
+    {
+     "id": "denken",
+     "title": "Begründen",
+     "entries": [
+      {
+       "id": "grammatik-detektiv",
+       "title": "Grammatik-Detektiv",
+       "type": "exercise",
+       "format": "mc",
+       "file": "training/denken/grammatik-detektiv.json",
+       "n": 4
+      },
+      {
+       "id": "form-und-grund",
+       "title": "Form und Begründung",
+       "type": "exercise",
+       "format": "mcreason",
+       "file": "training/denken/form-und-grund.json",
+       "n": 4
+      },
+      {
+       "id": "grammatik-test",
+       "title": "Grammatik-Test",
+       "type": "exercise",
+       "format": "mc",
+       "file": "training/denken/grammatik-test.json",
+       "n": 4
+      }
+     ]
+    },
+    {
+     "id": "blitz",
+     "title": "Blitzrunden",
+     "entries": [
+      {
+       "id": "zeitformen",
+       "title": "Zeitformen-Blitz",
+       "type": "exercise",
+       "format": "speed",
+       "file": "training/blitz/zeitformen.json",
+       "n": 3
+      }
+     ]
+    },
+    {
+     "id": "pruefung",
+     "title": "Prüfung",
+     "entries": [
+      {
+       "id": "klassenarbeit",
+       "title": "Klassenarbeit",
+       "type": "exam",
+       "mode": "klassenarbeit",
+       "n": 1
+      },
+      {
+       "id": "mc",
+       "title": "Grammatik-Prüfung",
+       "type": "exam",
+       "mode": "mc",
+       "n": 1
+      },
+      {
+       "id": "profi",
+       "title": "Profi-Prüfung",
+       "type": "exam",
+       "mode": "type",
+       "n": 1
+      },
+      {
+       "id": "wortschatz",
+       "title": "Wortschatz-Prüfung",
+       "type": "exam",
+       "mode": "vocab",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "lerntechniken",
+     "title": "Lerntechniken",
+     "entries": [
+      {
+       "id": "notizen",
+       "title": "Notizen machen – note-taking",
+       "type": "guide",
+       "file": "training/lerntechniken/notizen.html"
+      },
+      {
+       "id": "lesetechniken",
+       "title": "Lesetechniken – skimming und scanning",
+       "type": "guide",
+       "file": "training/lerntechniken/lesetechniken.html"
+      },
+      {
+       "id": "umschreiben",
+       "title": "Umschreiben – wenn dir ein Wort fehlt",
+       "type": "guide",
+       "file": "training/lerntechniken/umschreiben.html"
+      },
+      {
+       "id": "abkuerzungen",
+       "title": "Abkürzungen und Symbole",
+       "grade": 7,
+       "type": "exercise",
+       "format": "match",
+       "file": "training/lerntechniken/abkuerzungen.json",
+       "n": 2
+      },
+      {
+       "id": "skimming",
+       "title": "Skimming – Worum geht es?",
+       "grade": 7,
+       "type": "exercise",
+       "format": "speed",
+       "file": "training/lerntechniken/skimming.json",
+       "n": 3
+      },
+      {
+       "id": "scanning",
+       "title": "Scanning – Infos schnell finden",
+       "grade": 7,
+       "type": "exercise",
+       "format": "speed",
+       "file": "training/lerntechniken/scanning.json",
+       "n": 3
+      },
+      {
+       "id": "umschreiben-ueben",
+       "title": "Umschreiben üben",
+       "grade": 8,
+       "type": "exercise",
+       "format": "mc",
+       "file": "training/lerntechniken/umschreiben-ueben.json",
+       "n": 4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

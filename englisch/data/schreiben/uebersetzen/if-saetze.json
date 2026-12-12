@@ -1,0 +1,212 @@
+{
+ "title": "if-Sätze",
+ "type": "free",
+ "instruction": "Typ I (real), Typ II (unwahrscheinlich – würde) oder Typ III (Vergangenheit – hätte). Im if-Teil steht nie will oder would.",
+ "grade": 9,
+ "sets": [
+  {
+   "title": "Grundlagen",
+   "items": [
+    {
+     "task": "Wenn es morgen regnet, bleiben wir zu Hause.",
+     "answers": [
+      "If it rains tomorrow, we will stay at home",
+      "if it rains tomorrow, we'll stay at home",
+      "if it rains tomorrow, we will stay home",
+      "if it rains tomorrow, we'll stay home",
+      "we will stay at home if it rains tomorrow",
+      "we'll stay at home if it rains tomorrow"
+     ]
+    },
+    {
+     "task": "Wenn ich reich wäre, würde ich um die Welt reisen.",
+     "answers": [
+      "If I were rich, I would travel around the world",
+      "if i was rich, i would travel around the world",
+      "if i were rich, i'd travel around the world",
+      "if i was rich, i'd travel around the world",
+      "if i were rich, i would travel the world",
+      "if i were rich, i'd travel the world"
+     ]
+    },
+    {
+     "task": "Wenn du gelernt hättest, hättest du bestanden.",
+     "answers": [
+      "If you had studied, you would have passed",
+      "if you'd studied, you would have passed",
+      "if you had studied, you'd have passed",
+      "if you'd studied, you'd have passed",
+      "if you had learned, you would have passed",
+      "if you had learnt, you would have passed"
+     ]
+    },
+    {
+     "task": "Was würdest du tun, wenn du einen Löwen sehen würdest?",
+     "answers": [
+      "What would you do if you saw a lion",
+      "what would you do if you saw a lion"
+     ]
+    },
+    {
+     "task": "Wenn ich du wäre, würde ich ihn anrufen.",
+     "answers": [
+      "If I were you, I would call him",
+      "if i were you, i'd call him",
+      "if i were you, i would phone him",
+      "if i were you, i'd phone him",
+      "if i was you, i would call him"
+     ]
+    },
+    {
+     "task": "Wenn du nicht bald gehst, verpasst du den Bus.",
+     "answers": [
+      "If you don't go soon, you will miss the bus",
+      "if you don't leave soon, you will miss the bus",
+      "if you don't leave soon, you'll miss the bus",
+      "if you don't go soon, you'll miss the bus",
+      "unless you leave soon, you will miss the bus",
+      "unless you leave soon, you'll miss the bus"
+     ]
+    },
+    {
+     "task": "Wenn wir den Zug genommen hätten, wären wir pünktlich gewesen.",
+     "answers": [
+      "If we had taken the train, we would have been on time",
+      "if we'd taken the train, we would have been on time",
+      "if we had taken the train, we'd have been on time",
+      "if we'd taken the train, we'd have been on time"
+     ]
+    },
+    {
+     "task": "Ich würde mitkommen, wenn ich Zeit hätte.",
+     "answers": [
+      "I would come along if I had time",
+      "i'd come along if i had time",
+      "i would come with you if i had time",
+      "i'd come with you if i had time",
+      "i would come if i had time",
+      "i'd come if i had time",
+      "i would come along if i had the time",
+      "i'd come along if i had the time"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Typ I und II",
+   "items": [
+    {
+     "task": "Wenn du Hunger hast, mache ich dir ein Sandwich.",
+     "answers": [
+      "If you're hungry, I'll make you a sandwich",
+      "If you are hungry, I will make you a sandwich",
+      "If you're hungry, I'll make a sandwich for you",
+      "I'll make you a sandwich if you're hungry"
+     ]
+    },
+    {
+     "task": "Wenn ich Zeit habe, rufe ich dich an.",
+     "answers": [
+      "If I have time, I'll call you",
+      "If I have time, I will call you",
+      "If I have time, I'll phone you",
+      "I'll call you if I have time",
+      "If I've got time, I'll call you"
+     ]
+    },
+    {
+     "task": "Wenn ich ein Auto hätte, würde ich dich abholen.",
+     "answers": [
+      "If I had a car, I would pick you up",
+      "If I had a car, I'd pick you up",
+      "I would pick you up if I had a car",
+      "I'd pick you up if I had a car"
+     ]
+    },
+    {
+     "task": "Wenn sie mehr üben würde, würde sie gewinnen.",
+     "answers": [
+      "If she practised more, she would win",
+      "If she practiced more, she would win",
+      "If she practised more, she'd win",
+      "If she trained more, she would win"
+     ]
+    },
+    {
+     "task": "Was würdest du machen, wenn du im Lotto gewinnen würdest?",
+     "answers": [
+      "What would you do if you won the lottery?",
+      "What would you do if you won the lotto?"
+     ]
+    },
+    {
+     "task": "Wenn es nicht so kalt wäre, würden wir schwimmen gehen.",
+     "answers": [
+      "If it wasn't so cold, we would go swimming",
+      "If it weren't so cold, we would go swimming",
+      "If it wasn't so cold, we'd go swimming",
+      "If it weren't so cold, we'd go swimming",
+      "If it was not so cold, we would go swimming"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Typ III – Bedauern",
+   "items": [
+    {
+     "task": "Wenn ich den Wecker gehört hätte, wäre ich nicht zu spät gekommen.",
+     "answers": [
+      "If I had heard the alarm, I wouldn't have been late",
+      "If I'd heard the alarm, I wouldn't have been late",
+      "If I had heard the alarm clock, I wouldn't have been late",
+      "If I had heard the alarm, I would not have been late"
+     ]
+    },
+    {
+     "task": "Wenn sie mich gefragt hätte, hätte ich ihr geholfen.",
+     "answers": [
+      "If she had asked me, I would have helped her",
+      "If she'd asked me, I'd have helped her",
+      "If she had asked me, I'd have helped her",
+      "If she'd asked me, I would have helped her"
+     ]
+    },
+    {
+     "task": "Wir hätten das Spiel gewonnen, wenn Tom gespielt hätte.",
+     "answers": [
+      "We would have won the match if Tom had played",
+      "We'd have won the match if Tom had played",
+      "We would have won the game if Tom had played",
+      "We'd have won the game if Tom had played"
+     ]
+    },
+    {
+     "task": "Wenn du mir die Wahrheit gesagt hättest, wäre ich nicht wütend gewesen.",
+     "answers": [
+      "If you had told me the truth, I wouldn't have been angry",
+      "If you'd told me the truth, I wouldn't have been angry",
+      "If you had told me the truth, I would not have been angry",
+      "If you'd told me the truth, I wouldn't have been mad"
+     ]
+    },
+    {
+     "task": "Was hättest du gemacht, wenn du den Zug verpasst hättest?",
+     "answers": [
+      "What would you have done if you had missed the train?",
+      "What would you have done if you'd missed the train?"
+     ]
+    },
+    {
+     "task": "Wenn es nicht geregnet hätte, hätten wir gegrillt.",
+     "answers": [
+      "If it hadn't rained, we would have had a barbecue",
+      "If it had not rained, we would have had a barbecue",
+      "If it hadn't rained, we'd have had a barbecue",
+      "If it hadn't rained, we would have barbecued"
+     ]
+    }
+   ]
+  }
+ ]
+}

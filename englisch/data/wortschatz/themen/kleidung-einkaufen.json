@@ -1,0 +1,216 @@
+{
+ "title": "Kleidung & Einkaufen",
+ "grade": 6,
+ "words": [
+  {
+   "en": "trousers",
+   "de": "Hose",
+   "example": "I need new [trousers] for school."
+  },
+  {
+   "en": "jumper",
+   "de": "Pullover",
+   "example": "It's cold – put on a [jumper]."
+  },
+  {
+   "en": "shoes",
+   "de": "Schuhe",
+   "example": "These [shoes] are too small for me."
+  },
+  {
+   "en": "jacket",
+   "de": "Jacke",
+   "example": "Don't forget your [jacket], it's raining."
+  },
+  {
+   "en": "dress",
+   "de": "Kleid",
+   "example": "She wore a blue [dress] to the party."
+  },
+  {
+   "en": "skirt",
+   "de": "Rock",
+   "example": "My sister's [skirt] is very short."
+  },
+  {
+   "en": "to try on",
+   "de": "anprobieren",
+   "example": "Can I [try on] these jeans, please?"
+  },
+  {
+   "en": "changing room",
+   "de": "Umkleidekabine",
+   "example": "The [changing room] is at the back of the shop."
+  },
+  {
+   "en": "size",
+   "de": "Größe",
+   "example": "What [size] are you – small or medium?"
+  },
+  {
+   "en": "to fit",
+   "de": "passen (Größe)",
+   "example": "The shoes don't [fit] – they're too big."
+  },
+  {
+   "en": "to suit",
+   "de": "stehen (gut aussehen)",
+   "example": "That colour really [suits] you!"
+  },
+  {
+   "en": "price",
+   "de": "Preis",
+   "example": "The [price] is on the label."
+  },
+  {
+   "en": "cheap",
+   "de": "billig, günstig",
+   "example": "This T-shirt was really [cheap] – only five euros."
+  },
+  {
+   "en": "expensive",
+   "de": "teuer",
+   "example": "Designer clothes are very [expensive]."
+  },
+  {
+   "en": "to pay",
+   "de": "bezahlen",
+   "example": "Can I [pay] by card?"
+  },
+  {
+   "en": "receipt",
+   "de": "Kassenbon, Quittung",
+   "example": "Keep the [receipt] in case you want to return it."
+  },
+  {
+   "en": "sale",
+   "de": "Ausverkauf",
+   "example": "Everything is 50 % off in the [sale]."
+  },
+  {
+   "en": "customer",
+   "de": "Kunde/Kundin",
+   "example": "The shop was full of [customers]."
+  },
+  {
+   "en": "shop assistant",
+   "de": "Verkäufer(in)",
+   "example": "The [shop assistant] helped me find a bigger size."
+  },
+  {
+   "en": "to return",
+   "de": "zurückgeben, umtauschen",
+   "example": "I want to [return] this jumper – it has a hole."
+  },
+  {
+   "en": "shirt",
+   "de": "Hemd",
+   "example": "He wore a white [shirt]."
+  },
+  {
+   "en": "T-shirt",
+   "de": "T-Shirt",
+   "example": "It's hot – I'll wear a [T-shirt]."
+  },
+  {
+   "en": "jeans",
+   "de": "Jeans",
+   "example": "These [jeans] are too long."
+  },
+  {
+   "en": "shorts",
+   "de": "kurze Hose",
+   "example": "Kids wear [shorts] in summer."
+  },
+  {
+   "en": "coat",
+   "de": "Mantel",
+   "example": "Put on your [coat], it's cold."
+  },
+  {
+   "en": "hat",
+   "de": "Hut, Mütze",
+   "example": "She is wearing a red [hat]."
+  },
+  {
+   "en": "scarf",
+   "de": "Schal",
+   "example": "My grandma knitted me a [scarf]."
+  },
+  {
+   "en": "gloves",
+   "de": "Handschuhe",
+   "example": "I need [gloves] in winter."
+  },
+  {
+   "en": "socks",
+   "de": "Socken",
+   "example": "Where are my blue [socks]?"
+  },
+  {
+   "en": "trainers",
+   "de": "Turnschuhe",
+   "example": "I need new [trainers] for PE."
+  },
+  {
+   "en": "boots",
+   "de": "Stiefel",
+   "example": "Wear [boots] when it snows."
+  },
+  {
+   "en": "hoodie",
+   "de": "Kapuzenpullover",
+   "example": "He always wears a black [hoodie]."
+  },
+  {
+   "en": "to wear",
+   "de": "tragen (Kleidung)",
+   "example": "What are you [wearing] to the party?"
+  },
+  {
+   "en": "to put on",
+   "de": "anziehen",
+   "example": "[Put on] your jacket."
+  },
+  {
+   "en": "to take off",
+   "de": "ausziehen",
+   "example": "[Take off] your shoes, please."
+  },
+  {
+   "en": "fashion",
+   "de": "Mode",
+   "example": "She is interested in [fashion]."
+  },
+  {
+   "en": "shopping centre",
+   "de": "Einkaufszentrum",
+   "example": "Let's meet at the [shopping centre]."
+  },
+  {
+   "en": "bakery",
+   "de": "Bäckerei",
+   "example": "I bought rolls at the [bakery]."
+  },
+  {
+   "en": "money",
+   "de": "Geld",
+   "example": "I haven't got enough [money]."
+  },
+  {
+   "en": "to cost",
+   "de": "kosten",
+   "example": "How much does it [cost]?"
+  },
+  {
+   "en": "to spend",
+   "de": "ausgeben",
+   "example": "Don't [spend] all your money."
+  },
+  {
+   "en": "pocket money",
+   "de": "Taschengeld",
+   "example": "I get ten euros [pocket money] a week."
+  }
+ ]
+}
