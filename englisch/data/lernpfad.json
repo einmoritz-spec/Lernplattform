@@ -1,0 +1,585 @@
+{
+ "_info": "Lernpfad je Klasse: Etappen nach Themenfeld (Fachlehrplan Englisch Gymnasium Sachsen-Anhalt 2022). Am Ende jeder Etappe kommt automatisch eine kurze Wiederholung, am Ende der Klasse der Abschluss mit Prüfungen. Prüfen: node tools/lernpfad-pruefen.mjs",
+ "5": [
+  {
+   "titel": "Hello! – Ich und meine Klasse",
+   "eintraege": [
+    "wortschatz/themen/classroom-english",
+    "grammatik/satzbau/artikel-plural",
+    "grammatik/satzbau/pronomen",
+    "grammatik/strukturen/imperativ",
+    "hoeren/dialoge/im-klassenzimmer",
+    "hoeren/aussprache/lautschrift-lesen"
+   ]
+  },
+  {
+   "titel": "Familie & Freunde",
+   "eintraege": [
+    "wortschatz/themen/familie-personen",
+    "wortschatz/themen/koerper-aussehen",
+    "wortschatz/themen/farben-formen-adjektive",
+    "grammatik/satzbau/s-genitiv",
+    "lesen/texte/my-new-pet",
+    "schreiben/werkstatt/personenbeschreibung"
+   ]
+  },
+  {
+   "titel": "Zu Hause",
+   "eintraege": [
+    "wortschatz/themen/haus-wohnen",
+    "grammatik/satzbau/there-is-are",
+    "grammatik/satzbau/praepositionen",
+    "grammatik/satzbau/praepositionen-trainer",
+    "lesen/texte/a-rainy-day-at-home"
+   ]
+  },
+  {
+   "titel": "Mein Tag & meine Schule",
+   "eintraege": [
+    "wortschatz/themen/schule-alltag",
+    "wortschatz/themen/zahlen-zeit",
+    "wortschatz/themen/verben-grundwortschatz",
+    "grammatik/zeiten/simple-present",
+    "hoeren/diktat/3-person-singular-das-kleine-s",
+    "schreiben/uebersetzen/alltag-einfache-saetze",
+    "grammatik/satzbau/satzbau",
+    "training/saetze/satzstellung",
+    "schreiben/uebersetzen/fragen-stellen",
+    "schreiben/texte/my-daily-routine"
+   ]
+  },
+  {
+   "titel": "Freizeit & Hobbys",
+   "eintraege": [
+    "wortschatz/themen/freizeit-hobbys",
+    "grammatik/zeiten/present-progressive",
+    "grammatik/zeiten/present-contrast",
+    "wortschatz/wortarbeit/signalwoerter",
+    "schreiben/uebersetzen/freizeit-hobbys",
+    "lesen/texte/the-big-football-match",
+    "hoeren/texte/max-s-weekend",
+    "schreiben/werkstatt/einladung"
+   ]
+  },
+  {
+   "titel": "Essen & Einkaufen",
+   "eintraege": [
+    "wortschatz/themen/essen-trinken",
+    "grammatik/satzbau/mengenwoerter",
+    "hoeren/dialoge/beim-baecker",
+    "hoeren/texte/at-the-caf",
+    "schreiben/mediation/mediation-speisekarte"
+   ]
+  },
+  {
+   "titel": "Wetter, Tiere & Ferien",
+   "eintraege": [
+    "wortschatz/themen/wetter-jahreszeiten",
+    "grammatik/zeiten/simple-past",
+    "lesen/texte/a-day-on-the-farm",
+    "hoeren/texte/a-day-at-the-zoo",
+    "hoeren/texte/a-letter-from-london",
+    "schreiben/werkstatt/postkarte"
+   ]
+  }
+ ],
+ "6": [
+  {
+   "titel": "Neue Schule, neue Freunde",
+   "eintraege": [
+    "hoeren/texte/my-first-day-at-a-new-school",
+    "grammatik/satzbau/fragewoerter",
+    "wortschatz/wortarbeit/wortpaare",
+    "wortschatz/themen/medien-alltag",
+    "lesen/texte/the-new-neighbours",
+    "schreiben/texte/a-letter-to-your-pen-friend",
+    "hoeren/aussprache/stumme-buchstaben"
+   ]
+  },
+  {
+   "titel": "Ausflüge & Erlebnisse",
+   "eintraege": [
+    "wortschatz/verben/unregelmaessige-verben",
+    "wortschatz/verben/trainer",
+    "grammatik/zeiten/present-perfect",
+    "hoeren/diktat/praesens-present-perfect-kontraktionen",
+    "schreiben/uebersetzen/vergangenheit",
+    "lesen/texte/the-school-camping-trip",
+    "lesen/texte/the-class-trip-to-the-museum",
+    "hoeren/texte/the-lost-backpack",
+    "schreiben/werkstatt/bildgeschichte",
+    "schreiben/werkstatt/erlebnisbericht"
+   ]
+  },
+  {
+   "titel": "Sport, Talente & Berufe",
+   "eintraege": [
+    "wortschatz/themen/sport",
+    "wortschatz/themen/berufe-einfach",
+    "grammatik/satzbau/adjektive",
+    "grammatik/satzbau/steigerungs-trainer",
+    "grammatik/satzbau/adverbien",
+    "lesen/texte/the-school-talent-show"
+   ]
+  },
+  {
+   "titel": "Feste & Feiern",
+   "eintraege": [
+    "wortschatz/themen/feste-feiertage",
+    "wortschatz/themen/kleidung-einkaufen",
+    "wortschatz/themen/lebensmittel-mengen",
+    "grammatik/satzbau/reflexivpronomen",
+    "grammatik/zeiten/going-to-future",
+    "schreiben/uebersetzen/zukunft-going-to",
+    "hoeren/texte/planning-a-birthday-party",
+    "hoeren/dialoge/im-restaurant",
+    "schreiben/mediation/rezept-pfannkuchen"
+   ]
+  },
+  {
+   "titel": "Unterwegs in Großbritannien",
+   "eintraege": [
+    "wortschatz/themen/landeskunde-grossbritannien",
+    "wortschatz/themen/reisen-orte",
+    "wortschatz/themen/stadt-verkehr",
+    "grammatik/zeiten/will-future",
+    "hoeren/dialoge/am-bahnhof",
+    "hoeren/dialoge/nach-dem-weg-fragen",
+    "hoeren/texte/asking-the-way",
+    "schreiben/werkstatt/wegbeschreibung",
+    "schreiben/mediation/wandertag-info",
+    "wortschatz/false-friends/ff-uebersicht",
+    "wortschatz/false-friends/ff-trainer"
+   ]
+  },
+  {
+   "titel": "Gesund & sicher",
+   "eintraege": [
+    "wortschatz/themen/beim-arzt",
+    "grammatik/strukturen/modalverben",
+    "grammatik/strukturen/modalverben-trainer",
+    "hoeren/diktat/praepositionen-modalverben-signalwoerter",
+    "schreiben/mediation/mediation-schwimmbad"
+   ]
+  },
+  {
+   "titel": "Natur & Umwelt",
+   "eintraege": [
+    "wortschatz/themen/tiere-natur",
+    "wortschatz/themen/umwelt-alltag",
+    "grammatik/strukturen/conditional-1",
+    "lesen/texte/the-green-team"
+   ]
+  }
+ ],
+ "7": [
+  {
+   "titel": "Geschichten & Erlebnisse",
+   "eintraege": [
+    "hoeren/diktat/simple-past-unregelmaessig",
+    "grammatik/zeiten/past-progressive",
+    "grammatik/zeiten/past-contrast",
+    "lesen/texte/the-mystery-of-the-missing-bike",
+    "schreiben/texte/story-an-unexpected-visitor",
+    "schreiben/werkstatt/tagebucheintrag-7"
+   ]
+  },
+  {
+   "titel": "Sport & Freizeit",
+   "eintraege": [
+    "hoeren/texte/losing-a-football-match",
+    "grammatik/satzbau/adjektive-ed-ing",
+    "grammatik/satzbau/too-enough-so-such",
+    "schreiben/uebersetzen/vergleiche",
+    "hoeren/texte/school-radio-sports-day"
+   ]
+  },
+  {
+   "titel": "Medien & Smartphone",
+   "eintraege": [
+    "wortschatz/themen/musik-film-medien",
+    "wortschatz/themen/technik-alltag",
+    "grammatik/zeiten/perfect-past-contrast",
+    "training/lerntechniken/lesetechniken",
+    "training/lerntechniken/skimming",
+    "training/lerntechniken/scanning",
+    "lesen/texte/a-day-without-a-phone",
+    "lesen/texte/think-before-you-post",
+    "lesen/texte/my-favourite-book",
+    "training/lerntechniken/abkuerzungen",
+    "schreiben/werkstatt/chatnachricht"
+   ]
+  },
+  {
+   "titel": "Helfen & Gesundheit",
+   "eintraege": [
+    "hoeren/texte/volunteering-at-the-animal-shelter",
+    "lesen/texte/a-day-in-the-life-of-a-zookeeper",
+    "grammatik/satzbau/question-tags",
+    "grammatik/satzbau/question-tags-trainer",
+    "hoeren/aussprache/intonation",
+    "hoeren/dialoge/arzttermin-am-telefon",
+    "schreiben/uebersetzen/modalverben",
+    "hoeren/texte/cooking-with-grandpa",
+    "schreiben/werkstatt/dialog-schreiben",
+    "schreiben/mediation/elternbrief-zusammenfassen"
+   ]
+  },
+  {
+   "titel": "USA & Geschichte",
+   "eintraege": [
+    "wortschatz/themen/usa",
+    "wortschatz/themen/geschichte-grundlagen",
+    "wortschatz/wortarbeit/britisch-amerikanisch",
+    "grammatik/zeiten/zeiten-mix",
+    "grammatik/zeiten/zeiten-generator",
+    "training/blitz/zeitformen",
+    "grammatik/satzbau/linking-words",
+    "hoeren/aussprache/wortbetonung",
+    "schreiben/mediation/veranstaltungsplakat-uebertragen"
+   ]
+  }
+ ],
+ "8": [
+  {
+   "titel": "Freundschaft & Gefühle",
+   "eintraege": [
+    "wortschatz/themen/gefuehle-charakter",
+    "wortschatz/themen/freundschaft-beziehungen",
+    "grammatik/zeiten/present-perfect-progressive",
+    "schreiben/uebersetzen/present-perfect-since-for",
+    "grammatik/satzbau/relativsaetze",
+    "grammatik/satzbau/adjektiv-reihenfolge",
+    "lesen/texte/the-new-girl"
+   ]
+  },
+  {
+   "titel": "Schule & Jugendkultur",
+   "eintraege": [
+    "wortschatz/themen/schule-bildung",
+    "wortschatz/themen/jugendkultur",
+    "grammatik/satzbau/both-either-neither",
+    "hoeren/texte/radio-phone-in-how-much-pocket-money",
+    "hoeren/diktat/linking-words-kommas",
+    "schreiben/mediation/mediation-schulhof-regeln",
+    "training/lerntechniken/umschreiben-ueben",
+    "schreiben/werkstatt/bericht-schulzeitung"
+   ]
+  },
+  {
+   "titel": "Medien & Internet",
+   "eintraege": [
+    "wortschatz/themen/medien-internet-handy",
+    "lesen/texte/how-much-screen-time-is-too-much",
+    "grammatik/strukturen/indirekte-rede",
+    "grammatik/strukturen/indirekte-rede-trainer",
+    "schreiben/uebersetzen/indirekte-rede",
+    "schreiben/werkstatt/blogkommentar",
+    "schreiben/werkstatt/summary"
+   ]
+  },
+  {
+   "titel": "Abenteuer, Reisen & Krimi",
+   "eintraege": [
+    "wortschatz/themen/kriminalitaet-detektiv",
+    "wortschatz/themen/abenteuer-ueberleben",
+    "grammatik/zeiten/past-perfect",
+    "lesen/texte/a-year-in-canada",
+    "hoeren/texte/interview-a-junior-firefighter",
+    "hoeren/texte/phone-call-booking-a-trip",
+    "hoeren/dialoge/reklamation",
+    "schreiben/werkstatt/online-formular",
+    "schreiben/mediation/ferienprogramm-jugendzentrum"
+   ]
+  },
+  {
+   "titel": "Gesundheit & Umwelt",
+   "eintraege": [
+    "wortschatz/themen/gesundheit-ernaehrung",
+    "grammatik/strukturen/passiv",
+    "grammatik/strukturen/passiv-trainer",
+    "grammatik/strukturen/conditional-2",
+    "lesen/texte/where-have-all-the-bees-gone",
+    "lesen/texte/the-girl-who-cleaned-up-the-beach",
+    "lesen/texte/a-windmill-made-of-scrap",
+    "hoeren/texte/radio-report-the-school-garden"
+   ]
+  },
+  {
+   "titel": "Großbritannien & USA",
+   "eintraege": [
+    "wortschatz/wortarbeit/britisch-amerikanisch-schreibung",
+    "grammatik/satzbau/praepositionalverben",
+    "lesen/texte/famous-faces",
+    "hoeren/texte/tour-guide-edinburgh-castle",
+    "schreiben/texte/blog-post-my-favourite-place"
+   ]
+  }
+ ],
+ "9": [
+  {
+   "titel": "Englisch weltweit",
+   "eintraege": [
+    "wortschatz/themen/englisch-weltsprache",
+    "wortschatz/themen/englischsprachige-welt",
+    "hoeren/texte/podcast-english-around-the-world",
+    "grammatik/zeiten/used-to",
+    "grammatik/satzbau/relativsaetze-defining",
+    "lesen/texte/ireland-the-emerald-isle",
+    "lesen/texte/australia-more-than-kangaroos",
+    "lesen/texte/christmas-on-the-beach-my-exchange-year-in-australia",
+    "hoeren/dialoge/gastfamilie-ankunft",
+    "schreiben/mediation/hausordnung-jugendherberge"
+   ]
+  },
+  {
+   "titel": "Umwelt & Klima",
+   "eintraege": [
+    "wortschatz/themen/umwelt-klimawandel",
+    "lesen/texte/young-people-and-climate-change",
+    "grammatik/strukturen/conditional-3",
+    "grammatik/strukturen/conditional-mix",
+    "grammatik/strukturen/if-generator",
+    "schreiben/uebersetzen/if-saetze",
+    "hoeren/diktat/diktat-relativsaetze-conditionals",
+    "lesen/texte/our-plastic-ocean",
+    "hoeren/texte/podcast-living-without-plastic",
+    "schreiben/werkstatt/statistik-beschreiben",
+    "schreiben/mediation/fahrradstreifen-stadtrat"
+   ]
+  },
+  {
+   "titel": "Konsum & Wirtschaft",
+   "eintraege": [
+    "wortschatz/themen/wirtschaft-konsum",
+    "wortschatz/themen/kollokationen",
+    "wortschatz/wortarbeit/kollokationen",
+    "lesen/texte/the-true-cost-of-fast-fashion",
+    "grammatik/satzbau/although-despite",
+    "grammatik/strukturen/gerund-infinitiv",
+    "training/sortieren/gerund-infinitiv",
+    "schreiben/texte/formal-email-a-complaint"
+   ]
+  },
+  {
+   "titel": "Jugend, Arbeit & Zukunft",
+   "eintraege": [
+    "wortschatz/themen/berufe-arbeitswelt",
+    "wortschatz/themen/phrasal-verbs",
+    "hoeren/texte/a-podcast-about-sleep",
+    "hoeren/texte/an-interview-about-part-time-jobs",
+    "grammatik/strukturen/modal-ersatzformen",
+    "grammatik/strukturen/make-let-have",
+    "hoeren/texte/interview-a-day-in-the-life-of-a-paramedic",
+    "grammatik/zeiten/future-advanced",
+    "grammatik/zeiten/zukunft-vergleich",
+    "schreiben/werkstatt/formal-enquiry",
+    "schreiben/werkstatt/application-cv"
+   ]
+  },
+  {
+   "titel": "Medien, Meinung & Gesellschaft",
+   "eintraege": [
+    "wortschatz/themen/nachrichten-presse",
+    "wortschatz/false-friends/ff-fortgeschritten",
+    "wortschatz/false-friends/ff-wortpaare",
+    "lesen/texte/malala-the-girl-who-spoke-up",
+    "lesen/texte/civil-rights-then-and-now",
+    "grammatik/satzbau/emphasis-inversion",
+    "grammatik/strukturen/verbs-of-perception",
+    "schreiben/uebersetzen/passiv",
+    "hoeren/dialoge/meinung-in-der-diskussion",
+    "schreiben/werkstatt/bildbeschreibung",
+    "schreiben/texte/opinion-essay-should-students-wear-schoo",
+    "schreiben/werkstatt/leserkommentar"
+   ]
+  }
+ ],
+ "10": [
+  {
+   "titel": "Growing up & Wohlbefinden",
+   "eintraege": [
+    "wortschatz/themen/growing-up-identitaet",
+    "wortschatz/themen/wohlbefinden-stress",
+    "grammatik/strukturen/wish-if-only",
+    "hoeren/texte/podcast-how-your-memory-works",
+    "hoeren/texte/radio-feature-a-four-day-school-week",
+    "lesen/texte/sugar-tax-sweet-success-or-nanny-state",
+    "schreiben/werkstatt/diary-entry"
+   ]
+  },
+  {
+   "titel": "Literatur & Film",
+   "eintraege": [
+    "lesen/literatur/fachbegriffe",
+    "lesen/literatur/gattungen-sortieren",
+    "lesen/literatur/erzaehlperspektive",
+    "lesen/literatur/kurzgeschichte-analysieren",
+    "lesen/literatur/gedicht-analysieren",
+    "grammatik/strukturen/partizipien",
+    "wortschatz/themen/filmanalyse-wortschatz",
+    "lesen/literatur/film",
+    "lesen/literatur/film-fachbegriffe",
+    "schreiben/werkstatt/review",
+    "schreiben/werkstatt/creative-continuation"
+   ]
+  },
+  {
+   "titel": "Medien, Technik & Umwelt",
+   "eintraege": [
+    "wortschatz/themen/technik-wissenschaft",
+    "lesen/texte/the-rise-of-social-media",
+    "lesen/texte/can-ai-do-my-homework",
+    "lesen/texte/is-space-tourism-worth-it",
+    "schreiben/mediation/zeitungsartikel-handyverbot",
+    "wortschatz/themen/biodiversitaet-greenwashing",
+    "lesen/texte/greenwashing-how-green-is-green",
+    "schreiben/werkstatt/cartoon-description",
+    "schreiben/werkstatt/comment"
+   ]
+  },
+  {
+   "titel": "Gesellschaft & Politik",
+   "eintraege": [
+    "wortschatz/themen/gesellschaft-politik",
+    "wortschatz/themen/recht-gerechtigkeit",
+    "wortschatz/themen/meinung-argumentieren",
+    "lesen/texte/votes-at-16-ready-or-not",
+    "hoeren/texte/debate-votes-at-sixteen",
+    "hoeren/diktat/nachrichten-diktat",
+    "lesen/texte/south-africa-the-rainbow-nation",
+    "lesen/texte/the-speech",
+    "schreiben/werkstatt/speech-writing",
+    "schreiben/werkstatt/letter-to-the-editor",
+    "schreiben/texte/argumentative-essay-homework"
+   ]
+  },
+  {
+   "titel": "Engagement, Arbeit & Reisen",
+   "eintraege": [
+    "wortschatz/themen/ehrenamt-engagement",
+    "wortschatz/themen/formell-informell",
+    "training/sortieren/register",
+    "grammatik/strukturen/have-something-done",
+    "hoeren/texte/panel-discussion-is-a-gap-year-a-waste-of-time",
+    "wortschatz/themen/reisen-interkulturell",
+    "wortschatz/themen/kunst-kultur",
+    "hoeren/texte/radio-report-street-art-in-bristol",
+    "schreiben/mediation/edinburgh-festival-englisch",
+    "hoeren/dialoge/vorstellungsgespraech",
+    "schreiben/texte/application-summer-job"
+   ]
+  }
+ ],
+ "11": [
+  {
+   "titel": "Texte verstehen & analysieren",
+   "eintraege": [
+    "schreiben/werkstatt/operatoren",
+    "wortschatz/themen/textanalyse",
+    "wortschatz/themen/human-experience",
+    "lesen/texte/the-letter-she-never-sent",
+    "schreiben/werkstatt/characterisation",
+    "lesen/literatur/dramenszene-analysieren",
+    "lesen/literatur/filmszene-analysieren",
+    "hoeren/dialoge/muendliche-pruefung-bild"
+   ]
+  },
+  {
+   "titel": "The United Kingdom",
+   "eintraege": [
+    "wortschatz/themen/great-britain",
+    "lesen/texte/elizabeth-i-the-queen-who-made-england-great",
+    "lesen/texte/the-empire-and-its-long-shadow",
+    "lesen/texte/india-from-the-raj-to-independence",
+    "grammatik/strukturen/passiv-berichtsverben",
+    "lesen/texte/scotland-a-nation-within-a-nation",
+    "lesen/texte/wales-a-language-comes-back-to-life",
+    "lesen/texte/northern-ireland-behind-the-peace-walls",
+    "hoeren/texte/radio-feature-the-windrush-generation",
+    "hoeren/texte/radio-interview-growing-up-in-multicultural-london"
+   ]
+  },
+  {
+   "titel": "The USA",
+   "eintraege": [
+    "wortschatz/themen/american-way-of-life",
+    "hoeren/texte/interview-the-american-dream-at-ellis-island",
+    "lesen/texte/freedoms-long-road-slavery-and-the-civil-war",
+    "lesen/texte/1968-the-year-america-came-apart",
+    "grammatik/strukturen/modal-perfect",
+    "schreiben/uebersetzen/oberstufe-vermutungen",
+    "lesen/texte/is-the-american-dream-still-alive"
+   ]
+  },
+  {
+   "titel": "Media & Politics",
+   "eintraege": [
+    "wortschatz/themen/medien-manipulation",
+    "wortschatz/themen/politik-vertieft",
+    "hoeren/texte/podcast-friendship-in-the-digital-age",
+    "schreiben/werkstatt/stilmittel",
+    "schreiben/werkstatt/speech-analysis",
+    "schreiben/uebersetzen/oberstufe-betonung",
+    "hoeren/diktat/diktat-oberstufe-gesellschaft",
+    "hoeren/dialoge/podiumsdiskussion",
+    "schreiben/mediation/mediation-ki-im-unterricht"
+   ]
+  },
+  {
+   "titel": "The World of Work",
+   "eintraege": [
+    "wortschatz/themen/world-of-work",
+    "lesen/texte/will-a-robot-take-my-job",
+    "schreiben/mediation/gap-year-englisch"
+   ]
+  }
+ ],
+ "12": [
+  {
+   "titel": "The Individual and Society",
+   "eintraege": [
+    "lesen/texte/conformity-and-rebellion-the-uniform",
+    "lesen/texte/the-generation-gap-do-parents-still-understand-their-children",
+    "hoeren/texte/debate-who-decides-your-future-you-or-your-parents",
+    "lesen/texte/is-school-preparing-us-for-life",
+    "hoeren/texte/interview-choosing-a-path-after-school",
+    "lesen/texte/the-last-bus-home",
+    "schreiben/werkstatt/text-transformation",
+    "schreiben/mediation/mediation-ehrenamt",
+    "hoeren/dialoge/sprachmittlung-gastfamilie"
+   ]
+  },
+  {
+   "titel": "The City and the Country",
+   "eintraege": [
+    "wortschatz/themen/stadt-land",
+    "lesen/texte/same-city-different-worlds",
+    "hoeren/texte/report-megacities-life-in-the-urban-century",
+    "schreiben/mediation/mediation-wohnungsnot"
+   ]
+  },
+  {
+   "titel": "Global Challenges",
+   "eintraege": [
+    "wortschatz/themen/challenges-of-our-time",
+    "wortschatz/themen/globalisierung-wirtschaft",
+    "lesen/texte/who-pays-for-our-coffee-the-north-south-divide",
+    "hoeren/texte/podcast-the-hidden-cost-of-your-smartphone",
+    "hoeren/texte/debate-should-robots-pay-taxes",
+    "schreiben/uebersetzen/oberstufe-sachtexte"
+   ]
+  },
+  {
+   "titel": "Science, Ethics & Utopia",
+   "eintraege": [
+    "wortschatz/themen/wissenschaft-ethik",
+    "lesen/texte/designer-babies-should-we-edit-our-genes",
+    "hoeren/diktat/diktat-oberstufe-wissenschaft",
+    "wortschatz/themen/utopia-dystopia",
+    "lesen/texte/brave-new-worlds",
+    "schreiben/werkstatt/abitur-komplettaufgabe"
+   ]
+  }
+ ]
+}

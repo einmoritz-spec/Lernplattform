@@ -83,6 +83,7 @@ export function wordListView(main){
 }
 
 // ------------------------------------------------------------------ Lernpfad: alle Inhalte einer Klasse in sinnvoller Reihenfolge
+// Feste Reihenfolge je Klasse aus data/lernpfad.json (Etappen nach Themenfeld); fehlt eine Klasse dort, wird automatisch verteilt.
 const KAT = [
   ['G', 'Grammatik', e => e.tab === 'grammatik' && e.type === 'topic'],
   ['W', 'Wortschatz', e => e.tab === 'wortschatz' && e.type !== 'guide'],
@@ -90,40 +91,72 @@ const KAT = [
   ['H', 'Hören', e => e.tab === 'hoeren' && e.type !== 'guide'],
   ['S', 'Schreiben', e => e.tab === 'schreiben' && e.type !== 'guide']
 ];
-const PRE = { diktat: 'Diktat', aussprache: 'Aussprache', dialoge: 'Dialog', mediation: 'Sprachmittlung', uebersetzen: 'Übersetzen', literatur: 'Literatur', werkstatt: '' };
+const ART = { grammatik: ['G', 'Grammatik'], wortschatz: ['W', 'Wortschatz'], lesen: ['L', 'Lesen'], hoeren: ['H', 'Hören'], schreiben: ['S', 'Schreiben'], training: ['T', 'Training'] };
+const PRE = { diktat: 'Diktat', aussprache: 'Aussprache', dialoge: 'Dialog', mediation: 'Sprachmittlung', uebersetzen: 'Übersetzen', literatur: 'Literatur', lerntechniken: 'Lerntechnik', werkstatt: '' };
 const label = e => { const [a, b] = e.title.split(' – '), pre = PRE[e.area];
   if(pre && b && a.trim() === pre) return `<small class="lp-pre">${pre}</small> ${esc(b)}`;
   return `${pre ? `<small class="lp-pre">${pre}</small> ` : ''}${esc(a)}`; };
-export function learnPathView(main, g){
-  renderSidebar(null);
-  const grade = +g || store.settings().klasse || 5;
-  const pools = KAT.map(([k, name, f]) => entries.filter(e => (e.grade === grade) && f(e)).map(e => ({ e, k, name })));
-  // Etappen: reihum je ein Grammatikthema, ein Wortschatzthema, ein Text und eine Schreibaufgabe
+const PRUEF = [['training/pruefung/mc', 'Grammatik-Prüfung'], ['training/pruefung/wortschatz', 'Wortschatz-Prüfung'], ['training/pruefung/klassenarbeit', 'Klassenarbeit']];
+const wdhId = (grade, i) => `lernpfad/${grade}/wdh/${i + 1}`;
+
+function autoStages(grade){
+  const pools = KAT.map(([k, name, f]) => entries.filter(e => (e.grade === grade) && f(e)));
   const stages = [];
   const n = Math.max(pools[0].length, Math.ceil(pools.reduce((a, p) => a + p.length, 0) / 4), 1);
-  for(let i = 0; i < n; i++) stages.push([]);
+  for(let i = 0; i < n; i++) stages.push({ titel: '', list: [] });
   const texts = []; for(let i = 0; i < Math.max(pools[2].length, pools[3].length); i++){ if(pools[2][i]) texts.push(pools[2][i]); if(pools[3][i]) texts.push(pools[3][i]); }
-  // gleichmäßig verteilen, Reihenfolge bleibt erhalten (Lesen und Hören abwechselnd)
-  [pools[0], pools[1], texts, pools[4]].forEach(p => p.forEach((it, i) => stages[Math.min(n - 1, Math.floor(i * n / p.length))].push(it)));
-  const order = 'GWLHS';
-  stages.forEach(s => s.sort((a, b) => order.indexOf(a.k) - order.indexOf(b.k)));
-  const all = stages.flat();
-  const prog = it => it.e.n ? Math.min(1, store.share([it.e])) : 0;
-  const done = it => store.prefixDone(it.e.key) || prog(it) >= 1;
-  const nextIt = all.find(it => !done(it));
-  const total = all.length ? Math.round(all.reduce((a, it) => a + (done(it) ? 1 : prog(it)), 0) / all.length * 100) : 0;
-  main.innerHTML = pageHead({ title: `Lernpfad Klasse ${grade}`, meta: `${all.length} Einträge in ${stages.filter(s => s.length).length} Etappen` });
+  [pools[0], pools[1], texts, pools[4]].forEach(p => p.forEach((e, i) => stages[Math.min(n - 1, Math.floor(i * n / p.length))].list.push(e)));
+  return stages.filter(s => s.list.length);
+}
+async function stagesFor(grade){
+  const plan = await load('lernpfad.json').catch(() => null);
+  const own = plan && plan[grade];
+  if(!own) return autoStages(grade);
+  return own.map(s => ({ titel: s.titel, list: s.eintraege.map(entryByKey).filter(Boolean) }));
+}
+// Stoff einer Etappe für die Wiederholung: Grammatikthemen und Themenwortschatz
+const reviewKeys = s => s.list.filter(e => e.type === 'topic' && e.tab === 'grammatik' || e.type === 'vocab').map(e => e.key);
+
+export async function learnPathView(main, g, sub, nr){
+  renderSidebar(null);
+  const grade = +g || store.settings().klasse || 5;
+  const stages = await stagesFor(grade);
+  if(sub === 'wiederholung'){
+    const i = +nr - 1, s = stages[i];
+    if(!s){ location.replace(`#/lernpfad/${grade}`); return; }
+    const { reviewView } = await import('./exam.js');
+    return reviewView(main, { keys: reviewKeys(s), id: wdhId(grade, i), title: `Wiederholung${s.titel ? ` – ${s.titel}` : ` – Etappe ${i + 1}`}`,
+      back: `<a class="lp-back" href="#/lernpfad/${grade}"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>Lernpfad <small>Klasse ${grade}</small></span></a>` });
+  }
+  // Einträge mit Art, Link und Erledigt-Zustand
+  const item = e => ({ e, k: ART[e.tab][0], name: ART[e.tab][1], href: href(e),
+    prog: () => e.n ? Math.min(1, store.share([e])) : 0, done: () => store.prefixDone(e.key) || (e.n ? store.share([e]) >= 1 : false) });
+  const blocks = stages.map((s, i) => {
+    const its = s.list.map(item);
+    if(reviewKeys(s).length) its.push({ k: 'R', name: 'Rückblick', href: `#/lernpfad/${grade}/wiederholung/${i + 1}`, text: 'Kurz wiederholen', prog: () => 0, done: () => store.isDone(wdhId(grade, i)) });
+    return { titel: s.titel, its };
+  });
+  blocks.push({ titel: 'Abschluss', abschluss: true, its: PRUEF.map(([key, text]) => ({ k: 'P', name: 'Prüfung', href: '#/' + key, text: `${text} <small class="lp-pre">bis Klasse ${grade}</small>`, exam: true,
+    prog: () => 0, done: () => store.isDone(`${key}/klasse-${grade}`) })) });
+  const all = blocks.flatMap(b => b.its);
+  const nextIt = all.find(it => !it.done());
+  const total = all.length ? Math.round(all.reduce((a, it) => a + (it.done() ? 1 : it.prog()), 0) / all.length * 100) : 0;
+  const text = it => it.text || label(it.e);
+  const kurz = it => it.e ? esc(it.e.title.split(' – ')[0]) : it.text.replace(/<small.*$/, '');
+  main.innerHTML = pageHead({ title: `Lernpfad Klasse ${grade}`, meta: `${stages.length} Etappen · ${all.length} Schritte` });
   const box = el(`<div class="lp">
     <div class="lp-top"><div class="gen-levels">${[5, 6, 7, 8, 9, 10, 11, 12].map(k => `<a class="chip-btn${k === grade ? ' on' : ''}" href="#/lernpfad/${k}">${k}</a>`).join('')}</div>
       <span class="stat-bar lp-bar"><i style="width:${total}%"></i></span><b class="lp-pct">${total} %</b>
-      ${nextIt ? `<a class="btn red" href="${href(nextIt.e)}">${icon('play')} Weiter: ${esc(nextIt.e.title.split(' – ')[0])}</a>` : '<span class="lp-done">Alles geschafft!</span>'}</div>
-    <div class="lp-grid">${stages.filter(s => s.length).map((s, i) => {
-      const d = s.filter(done).length;
-      return `<section class="card lp-stage${d === s.length ? ' complete' : ''}"><div class="ex-head"><h3>Etappe ${i + 1}</h3><span class="score">${d} / ${s.length}</span></div>
-        <ul>${s.map(it => `<li class="${done(it) ? 'ok' : ''}${it === nextIt ? ' next' : ''}"><span class="lp-k k${it.k}">${it.name}</span>
-          <a href="${href(it.e)}">${label(it.e)}</a>
-          ${done(it) ? `<svg class="done"><use href="#i-check"/></svg>` : prog(it) > 0 ? `<small>${Math.round(prog(it) * 100)} %</small>` : ''}</li>`).join('')}</ul></section>`;
+      ${nextIt ? `<a class="btn red" href="${nextIt.href}"${nextIt.exam ? ' data-exam' : ''}>${icon('play')} Weiter: ${kurz(nextIt)}</a>` : '<span class="lp-done">Alles geschafft!</span>'}</div>
+    <div class="lp-grid">${blocks.map((b, i) => {
+      const d = b.its.filter(it => it.done()).length;
+      return `<section class="card lp-stage${d === b.its.length ? ' complete' : ''}${b.abschluss ? ' lp-end' : ''}"><div class="ex-head"><h3>${b.abschluss ? 'Abschluss' : `<small class="lp-nr">Etappe ${i + 1}</small>${esc(b.titel || '')}`}</h3><span class="score">${d} / ${b.its.length}</span></div>
+        <ul>${b.its.map(it => `<li class="${it.done() ? 'ok' : ''}${it === nextIt ? ' next' : ''}"><span class="lp-k k${it.k}">${it.name}</span>
+          <a href="${it.href}"${it.exam ? ' data-exam' : ''}>${text(it)}</a>
+          ${it.done() ? `<svg class="done"><use href="#i-check"/></svg>` : it.prog() > 0 ? `<small>${Math.round(it.prog() * 100)} %</small>` : ''}</li>`).join('')}</ul></section>`;
     }).join('')}</div></div>`);
+  // Prüfungen aus dem Lernpfad: Stoff bis zu dieser Klasse vorwählen
+  box.addEventListener('click', e => { if(e.target.closest('[data-exam]')) store.set('examGrade', grade); });
   main.append(box);
 }
 
