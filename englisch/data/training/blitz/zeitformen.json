@@ -1,59 +1,192 @@
 {
-  "title": "Zeitformen-Blitz",
-  "type": "speed",
-  "sets": [
+ "title": "Zeitformen-Blitz",
+ "type": "speed",
+ "sets": [
+  {
+   "title": "Simple Past (unregelmäßige Verben)",
+   "mode": "type",
+   "items": [
     {
-      "title": "Simple Past (unregelmäßige Verben)",
-      "mode": "type",
-      "items": [
-        {"prompt": "go (yesterday)", "answer": "went"},
-        {"prompt": "see (last night)", "answer": "saw"},
-        {"prompt": "buy (last week)", "answer": "bought"},
-        {"prompt": "come (an hour ago)", "answer": "came"},
-        {"prompt": "take (this morning)", "answer": "took"},
-        {"prompt": "write (yesterday)", "answer": "wrote"},
-        {"prompt": "eat (at noon)", "answer": "ate"},
-        {"prompt": "give (last Monday)", "answer": "gave"},
-        {"prompt": "think (a moment ago)", "answer": "thought"},
-        {"prompt": "find (last year)", "answer": "found"},
-        {"prompt": "break (yesterday)", "answer": "broke"},
-        {"prompt": "begin (an hour ago)", "answer": "began"},
-        {"prompt": "speak (this morning)", "answer": "spoke"},
-        {"prompt": "know (back then)", "answer": "knew"},
-        {"prompt": "run (yesterday)", "answer": "ran"}
-      ]
+     "prompt": "go (yesterday)",
+     "answer": "went",
+     "plain": "go"
     },
     {
-      "title": "Simple Present, 3. Person Singular",
-      "mode": "type",
-      "items": [
-        {"prompt": "she (go) to school every day", "answer": "goes"},
-        {"prompt": "he (study) hard", "answer": "studies"},
-        {"prompt": "it (rain) a lot here", "answer": "rains"},
-        {"prompt": "my dad (watch) the news", "answer": "watches"},
-        {"prompt": "the shop (close) at six", "answer": "closes"},
-        {"prompt": "she (have) two brothers", "answer": "has"},
-        {"prompt": "he (do) his homework", "answer": "does"},
-        {"prompt": "the baby (cry) a lot", "answer": "cries"},
-        {"prompt": "my mum (fix) the car", "answer": "fixes"},
-        {"prompt": "the teacher (explain) it", "answer": "explains"},
-        {"prompt": "she (try) her best", "answer": "tries"},
-        {"prompt": "he (wash) the dishes", "answer": "washes"}
-      ]
+     "prompt": "see (last night)",
+     "answer": "saw",
+     "plain": "see"
     },
     {
-      "title": "Present Perfect (Signalwörter erkennen)",
-      "mode": "type",
-      "items": [
-        {"prompt": "she (already / finish) her homework", "answer": "has already finished"},
-        {"prompt": "I (never / be) to Australia", "answer": "have never been"},
-        {"prompt": "they (just / arrive)", "answer": "have just arrived"},
-        {"prompt": "he (not / see) that film yet", "answer": "hasn't seen"},
-        {"prompt": "we (live) here for ten years", "answer": "have lived"},
-        {"prompt": "she (know) him since 2019", "answer": "has known"},
-        {"prompt": "I (lose) my keys", "answer": "have lost"},
-        {"prompt": "he (already / eat)", "answer": "has already eaten"}
-      ]
+     "prompt": "buy (last week)",
+     "answer": "bought",
+     "plain": "buy"
+    },
+    {
+     "prompt": "come (an hour ago)",
+     "answer": "came",
+     "plain": "come"
+    },
+    {
+     "prompt": "take (this morning)",
+     "answer": "took",
+     "plain": "take"
+    },
+    {
+     "prompt": "write (yesterday)",
+     "answer": "wrote",
+     "plain": "write"
+    },
+    {
+     "prompt": "eat (at noon)",
+     "answer": "ate",
+     "plain": "eat"
+    },
+    {
+     "prompt": "give (last Monday)",
+     "answer": "gave",
+     "plain": "give"
+    },
+    {
+     "prompt": "think (a moment ago)",
+     "answer": "thought",
+     "plain": "think"
+    },
+    {
+     "prompt": "find (last year)",
+     "answer": "found",
+     "plain": "find"
+    },
+    {
+     "prompt": "break (yesterday)",
+     "answer": "broke",
+     "plain": "break"
+    },
+    {
+     "prompt": "begin (an hour ago)",
+     "answer": "began",
+     "plain": "begin"
+    },
+    {
+     "prompt": "speak (this morning)",
+     "answer": "spoke",
+     "plain": "speak"
+    },
+    {
+     "prompt": "know (back then)",
+     "answer": "knew",
+     "plain": "know"
+    },
+    {
+     "prompt": "run (yesterday)",
+     "answer": "ran",
+     "plain": "run"
     }
-  ]
+   ]
+  },
+  {
+   "title": "Simple Present, 3. Person Singular",
+   "mode": "type",
+   "items": [
+    {
+     "prompt": "she (go) to school every day",
+     "answer": "goes",
+     "plain": "she (go) to school"
+    },
+    {
+     "prompt": "he always (study) hard",
+     "answer": "studies",
+     "plain": "he (study) hard"
+    },
+    {
+     "prompt": "it often (rain) here",
+     "answer": "rains",
+     "plain": "it (rain) a lot here"
+    },
+    {
+     "prompt": "my dad (watch) the news every evening",
+     "answer": "watches",
+     "plain": "my dad (watch) the news"
+    },
+    {
+     "prompt": "the shop (close) at six every day",
+     "answer": "closes",
+     "plain": "the shop (close) at six"
+    },
+    {
+     "prompt": "she usually (have) lunch at school",
+     "answer": "has",
+     "plain": "she (have) lunch at school"
+    },
+    {
+     "prompt": "he (do) his homework every afternoon",
+     "answer": "does",
+     "plain": "he (do) his homework"
+    },
+    {
+     "prompt": "the baby often (cry) at night",
+     "answer": "cries",
+     "plain": "the baby (cry) a lot"
+    },
+    {
+     "prompt": "my mum usually (fix) the car",
+     "answer": "fixes",
+     "plain": "my mum (fix) the car"
+    },
+    {
+     "prompt": "the teacher always (explain) it well",
+     "answer": "explains",
+     "plain": "the teacher (explain) it"
+    },
+    {
+     "prompt": "she always (try) her best",
+     "answer": "tries",
+     "plain": "she (try) her best"
+    },
+    {
+     "prompt": "he (wash) the dishes every Sunday",
+     "answer": "washes",
+     "plain": "he (wash) the dishes"
+    }
+   ]
+  },
+  {
+   "title": "Present Perfect (Signalwörter erkennen)",
+   "mode": "type",
+   "items": [
+    {
+     "prompt": "she (already / finish) her homework",
+     "answer": "has already finished"
+    },
+    {
+     "prompt": "I (never / be) to Australia",
+     "answer": "have never been"
+    },
+    {
+     "prompt": "they (just / arrive)",
+     "answer": "have just arrived"
+    },
+    {
+     "prompt": "he (not / see) that film yet",
+     "answer": "hasn't seen"
+    },
+    {
+     "prompt": "we (live) here for ten years",
+     "answer": "have lived"
+    },
+    {
+     "prompt": "she (know) him since 2019",
+     "answer": "has known"
+    },
+    {
+     "prompt": "Oh no! I (lose) my keys",
+     "answer": "have lost",
+     "plain": "I (lose) my keys"
+    },
+    {
+     "prompt": "he (already / eat)",
+     "answer": "has already eaten"
+    }
+   ]
+  }
+ ]
 }

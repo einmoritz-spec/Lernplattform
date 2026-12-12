@@ -8,63 +8,78 @@
    "items": [
     {
      "prompt": "go (yesterday)",
-     "answer": "went"
+     "answer": "went",
+     "plain": "go"
     },
     {
      "prompt": "see (last night)",
-     "answer": "saw"
+     "answer": "saw",
+     "plain": "see"
     },
     {
      "prompt": "buy (last week)",
-     "answer": "bought"
+     "answer": "bought",
+     "plain": "buy"
     },
     {
      "prompt": "come (an hour ago)",
-     "answer": "came"
+     "answer": "came",
+     "plain": "come"
     },
     {
      "prompt": "take (this morning)",
-     "answer": "took"
+     "answer": "took",
+     "plain": "take"
     },
     {
      "prompt": "write (yesterday)",
-     "answer": "wrote"
+     "answer": "wrote",
+     "plain": "write"
     },
     {
      "prompt": "eat (at noon)",
-     "answer": "ate"
+     "answer": "ate",
+     "plain": "eat"
     },
     {
      "prompt": "give (last Monday)",
-     "answer": "gave"
+     "answer": "gave",
+     "plain": "give"
     },
     {
      "prompt": "think (a moment ago)",
-     "answer": "thought"
+     "answer": "thought",
+     "plain": "think"
     },
     {
      "prompt": "find (last year)",
-     "answer": "found"
+     "answer": "found",
+     "plain": "find"
     },
     {
      "prompt": "break (yesterday)",
-     "answer": "broke"
+     "answer": "broke",
+     "plain": "break"
     },
     {
      "prompt": "begin (an hour ago)",
-     "answer": "began"
+     "answer": "began",
+     "plain": "begin"
     },
     {
      "prompt": "speak (this morning)",
-     "answer": "spoke"
+     "answer": "spoke",
+     "plain": "speak"
     },
     {
      "prompt": "know (back then)",
-     "answer": "knew"
+     "answer": "knew",
+     "plain": "know"
     },
     {
      "prompt": "run (yesterday)",
-     "answer": "ran"
+     "answer": "ran",
+     "plain": "run"
     }
    ]
   },
@@ -75,51 +90,63 @@
    "items": [
     {
      "prompt": "go (have …)",
-     "answer": "gone"
+     "answer": "gone",
+     "plain": "go"
     },
     {
      "prompt": "write (have …)",
-     "answer": "written"
+     "answer": "written",
+     "plain": "write"
     },
     {
      "prompt": "eat (have …)",
-     "answer": "eaten"
+     "answer": "eaten",
+     "plain": "eat"
     },
     {
      "prompt": "take (have …)",
-     "answer": "taken"
+     "answer": "taken",
+     "plain": "take"
     },
     {
      "prompt": "see (have …)",
-     "answer": "seen"
+     "answer": "seen",
+     "plain": "see"
     },
     {
      "prompt": "break (have …)",
-     "answer": "broken"
+     "answer": "broken",
+     "plain": "break"
     },
     {
      "prompt": "speak (have …)",
-     "answer": "spoken"
+     "answer": "spoken",
+     "plain": "speak"
     },
     {
      "prompt": "choose (have …)",
-     "answer": "chosen"
+     "answer": "chosen",
+     "plain": "choose"
     },
     {
      "prompt": "drive (have …)",
-     "answer": "driven"
+     "answer": "driven",
+     "plain": "drive"
     },
     {
      "prompt": "begin (have …)",
-     "answer": "begun"
+     "answer": "begun",
+     "plain": "begin"
     },
     {
      "prompt": "forget (have …)",
-     "answer": "forgotten"
+     "answer": "forgotten",
+     "plain": "forget"
     },
     {
      "prompt": "bring (have …)",
-     "answer": "brought"
+     "answer": "brought",
+     "plain": "bring"
     }
    ]
   },
