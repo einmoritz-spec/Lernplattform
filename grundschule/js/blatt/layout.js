@@ -80,11 +80,14 @@ function rendere(b, c, nr) {
   try {
     const body = def ? def.render(b, c) : { h: 8, svg: "" };
     const a = def ? anweisung(b, c, nr) : null;
+    // Klick irgendwo auf den Baustein → passendes Feld in der Seitenleiste
+    const haupt = def && (def.haupt || ((def.f || []).find(f => ["lang", "raster", "text"].includes(f.t) && f.k && (!f.wenn || f.wenn(b))) || (def.f || []).find(f => f.k && f.t !== "wuerfel" && (!f.wenn || f.wenn(b))))?.k);
+    const feld = haupt && body.h ? { t: "feld", k: haupt, x: 0, y: 0, w: c.w, h: body.h } : null;
     if (a) {
       const off = a.h + (body.h ? 2 : 0);
       r = { h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off, zieh: body.zieh,
-        zonen: [a.zone, ...(body.zonen || []).map(z => ({ ...z, y: z.y + off }))] };
-    } else r = { ...body, br: body.br || [], kopfH: 0, zonen: body.zonen || [] };
+        zonen: [a.zone, ...(feld ? [{ ...feld, y: off }] : []), ...(body.zonen || []).map(z => ({ ...z, y: z.y + off }))] };
+    } else r = { ...body, br: body.br || [], kopfH: 0, zonen: [...(feld ? [feld] : []), ...(body.zonen || [])] };
   } catch (e) {
     console.error(e);
     r = { h: 10, svg: S.rect(0, 0, c.w, 10, { farbe: FARBE.loes, strich: "1 1" }) + txt(2, 6.5, "Fehler in diesem Baustein", { fam: "Andika", size: 10, farbe: FARBE.loes }), br: [], kopfH: 0 };
