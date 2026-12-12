@@ -4,6 +4,8 @@
 const { B, FAM, FARBE, PT, satz, txt, txtBreite, S, r2, symbol, stern } = AB;
 const BRUCH = { "1": 1, "3/4": .75, "2/3": 2 / 3, "1/2": .5, "1/3": 1 / 3, "1/4": .25 };
 const ABSTAND = 5;
+/* Breite eines Bausteins als Anteil der Zeile (stufenlos, ältere Blätter mit „br“) */
+const bruch = b => Math.max(.12, Math.min(1, +b.bf || BRUCH[b.br] || 1));
 const cache = new Map();
 
 function masse(s) { return s.format === "quer" ? { W: 297, H: 210 } : { W: 210, H: 297 }; }
@@ -101,15 +103,17 @@ function layout(doc, o = {}) {
   for (const b of doc.bs) {
     const def = B[b.typ]; if (!def) continue;
     if (def.umbruch) { zeilen.push({ umbruch: true, b }); zeile = null; continue; }
-    const f = BRUCH[b.br] || 1;
-    if (!zeile || summe + f > 1.001 || f === 1) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
+    const f = bruch(b);
+    if (!zeile || summe + f > 1.001 || f > .999) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
     zeile.teile.push({ b, f }); summe += f;
-    if (f === 1) zeile = null;
+    if (f > .999) zeile = null;
   }
   // rendern
   for (const z of zeilen) {
     if (z.umbruch) continue;
-    let xx = 0;
+    // Position der Zeile (links, mittig, rechts) nach dem ersten Baustein
+    const belegt = z.teile.reduce((a, t) => a + t.f * (cw + ABSTAND), 0) - ABSTAND, frei = Math.max(0, cw - belegt), pos = z.teile[0].b.pos;
+    let xx = pos === "mitte" ? frei / 2 : pos === "rechts" ? frei : 0;
     for (const t of z.teile) {
       const w = t.f * (cw + ABSTAND) - ABSTAND;
       const def = B[t.b.typ];
@@ -172,5 +176,5 @@ function seiteSvg(L, p, doc, o = {}) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="#fff"/>${svg}</svg>`;
 }
 
-Object.assign(AB, { layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND });
+Object.assign(AB, { layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();
