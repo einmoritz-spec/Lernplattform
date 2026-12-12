@@ -71,6 +71,11 @@ export function areaView(tab, area, main){
     const gr = grouped && !sparse ? grades.filter(Boolean).map(g => chip('g', g, g, f.grade === g, g === klasse ? 'deine Klasse' : '')).join('') : '';
     const st = tracked.length ? chip('s', 'open', 'Offen', f.status === 'open') + chip('s', 'done', 'Erledigt', f.status === 'done') : '';
     nav.innerHTML = gr ? chip('all', 1, 'Alle', !f.grade && !f.status) + gr + (st ? '<span class="sep"></span>' : '') + st : st;
+    // Handy: dieselben Filter als zwei schlichte Auswahlfelder in einer Zeile
+    const opt = (v, label, on) => `<option value="${v}"${on ? ' selected' : ''}>${label}</option>`;
+    const selG = gr ? `<label class="ar-sel"><select data-selg aria-label="Klasse">${opt('', 'Alle Klassen', !f.grade)}${grades.filter(Boolean).map(g => opt(g, `Klasse ${g}${g === klasse ? ' (deine)' : ''}`, f.grade === g)).join('')}</select>${icon('cdown')}</label>` : '';
+    const selS = st ? `<label class="ar-sel"><select data-sels aria-label="Stand">${opt('', 'Alle Einträge', !f.status)}${opt('open', 'Offen', f.status === 'open')}${opt('done', 'Erledigt', f.status === 'done')}</select>${icon('cdown')}</label>` : '';
+    if(selG || selS) nav.insertAdjacentHTML('beforeend', `<span class="ar-sels">${selG}${selS}</span>`);
   }
   function draw(){
     const keep = e => (!f.grade || e.grade === f.grade) && (!f.status || (f.status === 'done') === isDone(e));
@@ -89,6 +94,12 @@ export function areaView(tab, area, main){
     if(b.dataset.all){ f.grade = null; f.status = null; }
     if(b.dataset.g){ const g = +b.dataset.g; f.grade = f.grade === g ? null : g; }
     if(b.dataset.s){ f.status = f.status === b.dataset.s ? null : b.dataset.s; }
+    drawFilter(); draw();
+  });
+  nav.addEventListener('change', e => {
+    const t = e.target;
+    if(t.matches('[data-selg]')) f.grade = t.value ? +t.value : null;
+    if(t.matches('[data-sels]')) f.status = t.value || null;
     drawFilter(); draw();
   });
   drawFilter(); draw();

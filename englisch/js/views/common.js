@@ -41,7 +41,7 @@ export function collapseRounds(cards, ids, names){
   if(cards.length < 2) return;
   names = names || cards.map((c, i) => c.querySelector('.ex-head h3')?.textContent || `Runde ${i + 1}`);
   const group = el(`<section class="card ex-group"><div class="rt-bar"><nav class="rt-tabs">${names.map((n, i) =>
-      `<button type="button" class="rt" data-r="${i}"><span class="rt-dot"></span>${esc(n)}</button>`).join('')}</nav>
+      `<button type="button" class="rt" data-r="${i}"><span class="rt-dot"></span>${esc(n)}</button>`).join('')}<button type="button" class="fold-btn" aria-label="Alle Runden zeigen">${icon('cdown')}</button></nav>
     <div class="rt-side"><span class="rt-count"></span><span class="rt-prog"><i></i></span><span class="rt-slot"></span></div></div></section>`);
   cards[0].before(group);
   const tabs = [...group.querySelectorAll('.rt')], slot = group.querySelector('.rt-slot');
@@ -73,7 +73,11 @@ export function collapseRounds(cards, ids, names){
       foot.append(b);
     }
   };
-  group.querySelector('.rt-tabs').addEventListener('click', e => { const t = e.target.closest('.rt'); if(t) show(+t.dataset.r); });
+  const rtNav = group.querySelector('.rt-tabs');
+  rtNav.addEventListener('click', e => {
+    if(e.target.closest('.fold-btn')){ rtNav.classList.toggle('open'); return; }
+    const t = e.target.closest('.rt'); if(t){ show(+t.dataset.r); rtNav.classList.remove('open'); }
+  });
   // Sprung von außen (Seitenleiste, Links mit Anker)
   cards.forEach((c, k) => c.addEventListener('showround', () => show(k)));
   const first = ids.findIndex(id => !store.isDone(id));

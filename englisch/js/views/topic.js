@@ -56,12 +56,14 @@ export async function topicView(entry, mode, level, main){
   const count = () => fmts.forEach(f => { if(f.ids){ f.done = f.ids.filter(id => store.isDone(id)).length; f.total = f.ids.length; } });
   const barHtml = () => fmts.map((f, i) => `<a class="fmt ${f.active ? 'active' : ''} ${f.ids ? '' : 'learn'}" href="${f.href}">${icon(ICONS[f.key])}<span class="fmt-t">${esc(f.title)}<small>${
     !f.ids ? 'Regeln &amp; Beispiele' : f.done === f.total ? '<svg class="fmt-ok"><use href="#i-check"/></svg>geschafft' : `${f.done} / ${f.total} ${f.total === 1 ? 'Runde' : 'Runden'}`}</small></span>${
-    f.total ? `<i class="fmt-p"><b style="width:${f.done / f.total * 100}%"></b></i>` : ''}</a>`).join('');
+    f.total ? `<i class="fmt-p"><b style="width:${f.done / f.total * 100}%"></b></i>` : ''}</a>`).join('')
+    + `<button type="button" class="fold-btn" aria-label="Alle Formate zeigen">${icon('cdown')}</button>`;
   count();
   sidebarFor(entry, null);
   const fmtBar = el(`<nav class="fmt-bar${fmts.length > 7 ? " many" : ""}" style="--half:${100 / Math.ceil(fmts.length / 2)}%">${barHtml()}</nav>`);
   const updBar = () => { if(!fmtBar.isConnected) return window.removeEventListener('progress', updBar); count(); fmtBar.innerHTML = barHtml(); };
   window.addEventListener('progress', updBar);
+  fmtBar.addEventListener('click', e => { if(e.target.closest('.fold-btn')) fmtBar.classList.toggle('open'); });
 
   const pool = mode === 'uebungen' ? data.exercises : mode === 'lueckentexte' ? data.gapTexts : null;
   let levelsHtml = '';
