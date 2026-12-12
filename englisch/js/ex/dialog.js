@@ -18,7 +18,7 @@ export function dialog(set0, ctx){
   card.body.classList.add('chat-body');
   const foot = document.createElement('div');
   foot.className = 'ex-foot';
-  foot.innerHTML = `<button class="btn ghost" data-r>${icon('reset')} Neu</button><button class="btn ghost" data-s>Lösung</button><span class="m-count"></span><span class="result"></span>`;
+  foot.innerHTML = `<button class="btn ghost icon-only" data-r data-tip="Neu starten" aria-label="Neu starten">${icon('reset')}</button><button class="btn ghost" data-s>Lösung</button><span class="m-count"></span><span class="result"></span>`;
   card.el.append(foot);
   const res = foot.querySelector('.result'), count = foot.querySelector('.m-count');
 

@@ -5,15 +5,6 @@ import { store } from '../store.js';
 import { streak, dayDone, today } from './daily.js';
 import { renderSidebar } from '../shell.js';
 
-const TEXT = {
-  grammatik: 'Alle Zeiten, if-Sätze, Passiv & Co. – mit Erklärung und vier Stufen',
-  wortschatz: 'Themenwortschatz, False Friends und unregelmäßige Verben',
-  lesen: 'Texte von Klasse 5 bis 12 mit Fragen und Cloze-Tests',
-  hoeren: 'Hörtexte, Dialoge, Diktate und Aussprache',
-  schreiben: 'Schreibwerkstatt mit allen Textsorten bis zum Abitur, Mediation, Übersetzen',
-  training: 'Satzbau, Fehlersuche, Blitzrunden und Prüfungen'
-};
-
 // Bilder für die Bereichs-Kacheln (SVG, nutzt die Schriften der Seite)
 const ART = {
   grammatik: `<svg viewBox="0 0 400 120" preserveAspectRatio="xMidYMid slice"><rect width="400" height="120" fill="#1b2b4f"/>
@@ -72,7 +63,7 @@ export function homeView(main){
     <div class="home-main">
       <div class="areas">${manifest.tabs.map(t => `
         <a class="area" href="#/${t.id}"><span class="area-art">${ART[t.id] || ''}</span>
-          <span class="area-body"><h2>${esc(t.title)}</h2><p>${esc(TEXT[t.id] || '')}</p>
+          <span class="area-body"><h2>${esc(t.title)}</h2>
           <span class="bar" title="${pct(t.id)} % erledigt"><i style="width:${pct(t.id)}%"></i></span></span></a>`).join('')}</div>
       <div class="home-strip">
         <a class="mini" href="#/training/pruefung">${icon('check')}<span><b>Prüfung</b><small>Klassenarbeit & Prüfungen</small></span></a>
