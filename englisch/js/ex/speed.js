@@ -24,7 +24,8 @@ export function speed(set, ctx){
     const top = `<div class="sp-top"><div class="sp-time"><i style="width:${st.left / SEC * 100}%"></i><b>${st.left}</b></div>
       <span class="sp-n ok">${icon('check')}${st.ok}</span><span class="sp-n bad">${icon('x')}${st.bad}</span>${st.streak > 1 ? `<span class="sp-n streak">${st.streak}er-Serie</span>` : ''}</div>`;
     const tag = it.tag ? `<div class="sp-tag">${esc(it.tag)}</div>` : '';
-    const last = st.last ? `<div class="sp-last ${st.last.ok ? 'ok' : 'bad'}">${st.last.ok ? 'Richtig' : `Richtig wäre: <b>${esc(st.last.sol)}</b>`}</div>` : '<div class="sp-last"></div>';
+    // Rückmeldung zur vorigen Aufgabe – mit der Aufgabe, damit klar ist, worauf sie sich bezieht
+    const last = st.last ? `<div class="sp-last ${st.last.ok ? 'ok' : 'bad'}"><small>Eben:</small> ${esc(st.last.q)} → <b>${esc(st.last.sol)}</b> ${st.last.ok ? icon('check') : icon('x')}</div>` : '<div class="sp-last"></div>';
     if(set.mode === 'choice'){
       card.body.innerHTML = top + tag + (it.text ? `<div class="speed-text">${esc(it.text)}</div>` : '') + `<div class="sp-q${it.text ? ' small' : ''}">${esc(it.question)}</div>
         <div class="opts sp-opts">${it.options.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join('')}</div>` + last;
@@ -36,7 +37,7 @@ export function speed(set, ctx){
   }
   function answer(ok){
     const it = set.items[st.order[st.pos]];
-    st.last = { ok, sol: [].concat(it.answer ?? it.options?.[it.correctIndex])[0] };
+    st.last = { ok, q: it.prompt ?? it.question, sol: [].concat(it.answer ?? it.options?.[it.correctIndex])[0] };
     if(ok){ st.ok++; st.streak++; } else { st.bad++; st.streak = 0; }
     st.pos++; next();
   }
