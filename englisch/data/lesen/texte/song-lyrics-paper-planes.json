@@ -1,0 +1,176 @@
+{
+ "title": "Song Lyrics: Paper Planes",
+ "grade": 10,
+ "text": "Verse 1: We folded all our dreams in school, On paper planes, so light and cool. We threw them high above the town, And watched them fly, and none came down. Chorus: So fly, fly, little paper plane, Through the wind and through the rain. I don't know where you'll land at last, But I won't hold you, I'll let you pass. Verse 2: The streets we knew grow small and grey, The suitcase waits by the door today. My mother smiles, but her eyes are wet, She says, \"Go on, I'm not done yet.\" Chorus: So fly, fly, little paper plane, Through the wind and through the rain. I don't know where you'll land at last, But I won't hold you, I'll let you pass. Verse 3: The friends I had, they're far away, We write less often every day. The city lights are not my own, But every window feels like home. Bridge: Maybe I am an old oak tree, With roots in the ground I used to be. But I have learned that leaves must fall to grow again, taller than all. Chorus: So fly, fly, little paper plane, Through the wind and through the rain. I don't know where you'll land at last, But I won't hold you, I'll let you pass.",
+ "html": "<p>A song about growing up and leaving home</p><h3>Verse 1</h3><div class='poem'>We folded all our dreams in school,\nOn paper planes, so light and cool.\nWe threw them high above the town,\nAnd watched them fly, and none came down.</div><h3>Chorus</h3><div class='poem'>So fly, fly, little paper plane,\nThrough the wind and through the rain.\nI don't know where you'll land at last,\nBut I won't hold you, I'll let you pass.</div><h3>Verse 2</h3><div class='poem'>The streets we knew grow small and grey,\nThe suitcase waits by the door today.\nMy mother smiles, but her eyes are wet,\nShe says, \"Go on, I'm not done yet.\"</div><h3>Chorus</h3><div class='poem'>So fly, fly, little paper plane,\nThrough the wind and through the rain.\nI don't know where you'll land at last,\nBut I won't hold you, I'll let you pass.</div><h3>Verse 3</h3><div class='poem'>The friends I had, they're far away,\nWe write less often every day.\nThe city lights are not my own,\nBut every window feels like home.</div><h3>Bridge</h3><div class='poem'>Maybe I am an old oak tree,\nWith roots in the ground I used to be.\nBut I have learned that leaves must fall\nto grow again, taller than all.</div><h3>Chorus</h3><div class='poem'>So fly, fly, little paper plane,\nThrough the wind and through the rain.\nI don't know where you'll land at last,\nBut I won't hold you, I'll let you pass.</div>",
+ "questions": [
+  {
+   "question": "What do the paper planes stand for?",
+   "options": [
+    "A hobby the singer had at school",
+    "The childhood dreams and the singer's future",
+    "A trip by plane",
+    "The singer's job"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which stylistic device is \"Maybe I am an old oak tree\"?",
+   "options": [
+    "A simile",
+    "A metaphor",
+    "An exaggeration",
+    "A question"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is the situation in verse 2?",
+   "options": [
+    "The singer is moving out of home",
+    "The singer is on holiday",
+    "The singer is lost",
+    "The singer is at a party"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What does the mother's reaction show?",
+   "options": [
+    "She is angry",
+    "She is proud but sad",
+    "She does not care",
+    "She is surprised"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is the message of the bridge?",
+   "options": [
+    "Change and loss are necessary for growth",
+    "Trees are strong",
+    "The singer wants to go home",
+    "Nature is beautiful"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Which technique is used most in the chorus?",
+   "options": [
+    "Repetition of \"fly\"",
+    "Irony",
+    "Dialect",
+    "Questions"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "The song is about getting older and leaving home.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The singer is happy about the new city.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The song has three verses.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The singer's mother is crying loudly.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The singer still has contact with old friends, but less often.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The song was written for a film.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Explain the metaphor of the paper planes in the song. What does it say about growing up?",
+   "sample": "The paper planes are a metaphor for the dreams and hopes of childhood. Throwing them into the sky means letting go of the past and trusting the future. The singer does not know where the planes will land, which shows that growing up means uncertainty, but also freedom."
+  },
+  {
+   "question": "Analyse how the song uses repetition and imagery to show the feelings of the singer.",
+   "sample": "The chorus repeats the word \"fly\", which creates a rhythm like a wish or a prayer. The images of the suitcase, the wet eyes and the grey streets show sadness at leaving, while the oak tree and falling leaves in the bridge give hope: loss is part of growth. The mixed feelings reflect how growing up feels in real life."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "metaphor",
+   "de": "Metapher"
+  },
+  {
+   "en": "repetition",
+   "de": "Wiederholung"
+  },
+  {
+   "en": "imagery",
+   "de": "Bildsprache"
+  },
+  {
+   "en": "bridge",
+   "de": "Bridge (Überleitung im Lied)"
+  },
+  {
+   "en": "chorus",
+   "de": "Refrain"
+  },
+  {
+   "en": "verse",
+   "de": "Strophe"
+  },
+  {
+   "en": "let go",
+   "de": "loslassen"
+  },
+  {
+   "en": "suitcase",
+   "de": "Koffer"
+  },
+  {
+   "en": "roots",
+   "de": "Wurzeln"
+  },
+  {
+   "en": "uncertainty",
+   "de": "Ungewissheit"
+  }
+ ]
+}

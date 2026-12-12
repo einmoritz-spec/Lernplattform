@@ -1,0 +1,168 @@
+{
+ "title": "Bus Timetable: A Trip to Brighton",
+ "grade": 6,
+ "text": "Mia and her brother Sam live in Lewes. On Saturday they want to go to Brighton. Mia is looking at the bus timetable. \"The bus number 28 leaves Lewes at 9.15,\" she says. \"It arrives in Brighton at 9.50.\" \"That is a bit early,\" says Sam. \"The next bus leaves at 10.15 and arrives at 10.50.\" They decide to take the 10.15 bus. A child ticket costs 3 pounds 50 one way, and a day ticket costs 5 pounds. \"We buy the day ticket,\" says Mia. \"Then we can go back by bus for free.\" The last bus back to Lewes leaves Brighton at 17.30. It arrives in Lewes at 18.05. At the beach, they want to see the pier and eat fish and chips. If they want to go to the Sea Life Centre, they have to change at the Brighton train station and take bus number 7. Mia and Sam are very happy about their plan. Timetable, Bus 28, Lewes to Brighton: Lewes 9.15, 10.15, 11.15, 12.15; Falmer 9.30, 10.30, 11.30, 12.30; Brighton Station 9.50, 10.50, 11.50, 12.50. Tickets: single 3 pounds 50, day ticket 5 pounds.",
+ "html": "<p><b>Bus 28: Lewes to Brighton</b></p><table><tr><th>Stop</th><th>Bus 1</th><th>Bus 2</th><th>Bus 3</th><th>Bus 4</th></tr><tr><td>Lewes, Market Street</td><td>9.15</td><td>10.15</td><td>11.15</td><td>12.15</td></tr><tr><td>Falmer, University</td><td>9.30</td><td>10.30</td><td>11.30</td><td>12.30</td></tr><tr><td>Brighton Station</td><td>9.50</td><td>10.50</td><td>11.50</td><td>12.50</td></tr></table><p><b>Tickets (child):</b> single 3.50 pounds | day ticket 5 pounds. Last bus back: Brighton 17.30, Lewes 18.05. For the Sea Life Centre: change at Brighton Station to bus 7.</p><p>Mia and her brother Sam live in Lewes. On Saturday they want to go to Brighton. Mia is looking at the bus timetable.</p><p>\"The bus number 28 leaves Lewes at 9.15,\" she says. \"It arrives in Brighton at 9.50.\"</p><p>\"That is a bit early,\" says Sam. \"The next bus leaves at 10.15 and arrives at 10.50.\"</p><p>They decide to take the 10.15 bus. A child ticket costs 3 pounds 50 one way, and a day ticket costs 5 pounds. \"We buy the day ticket,\" says Mia. \"Then we can go back by bus for free.\"</p><p>The last bus back to Lewes leaves Brighton at 17.30. It arrives in Lewes at 18.05. At the beach, they want to see the pier and eat fish and chips. If they want to go to the Sea Life Centre, they have to change at the Brighton train station and take bus number 7.</p><p>Mia and Sam are very happy about their plan.</p>",
+ "questions": [
+  {
+   "question": "Which bus do Mia and Sam take?",
+   "options": [
+    "The 9.15 bus",
+    "The 10.15 bus",
+    "The 11.15 bus",
+    "The 12.15 bus"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "When does the 10.15 bus arrive in Brighton Station?",
+   "options": [
+    "9.50",
+    "10.30",
+    "10.50",
+    "11.50"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why do they buy a day ticket?",
+   "options": [
+    "It is cheaper than a single ticket",
+    "They can go back by bus for free",
+    "It is a train ticket",
+    "It is for the Sea Life Centre"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What time is the last bus back to Lewes?",
+   "options": [
+    "17.30 from Brighton",
+    "18.05 from Brighton",
+    "17.30 from Lewes",
+    "18.05 from Lewes"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What must they do to go to the Sea Life Centre?",
+   "options": [
+    "Walk from the pier",
+    "Take a taxi",
+    "Change to bus 7 at Brighton Station",
+    "Take bus 28 again"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "When does the bus leave Falmer after the 11.15 bus from Lewes?",
+   "options": [
+    "11.30",
+    "11.50",
+    "12.15",
+    "12.30"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Mia and Sam live in Brighton.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "A day ticket for a child costs 5 pounds.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The bus stops at Falmer on the way to Brighton.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "They want to eat fish and chips.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The last bus arrives in Lewes at 17.30.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Their parents go with them.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Plan a day trip to a town near you. How do you get there and what do you want to do?",
+   "sample": "I want to go to the city with my friend. We take the tram at 10 o'clock. First we go to the museum, then we eat a pizza and go shopping. We come home at 5 o'clock."
+  },
+  {
+   "question": "Is it better to go by bus, by train or by bike? Why?",
+   "sample": "I think it is better to go by bike because it is good for the environment and it is free. But when the weather is bad or the town is far away, I take the bus."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "timetable",
+   "de": "Fahrplan"
+  },
+  {
+   "en": "single ticket",
+   "de": "einfache Fahrkarte"
+  },
+  {
+   "en": "day ticket",
+   "de": "Tageskarte"
+  },
+  {
+   "en": "change",
+   "de": "umsteigen"
+  },
+  {
+   "en": "pier",
+   "de": "Seebrücke"
+  },
+  {
+   "en": "leave",
+   "de": "abfahren"
+  },
+  {
+   "en": "arrive",
+   "de": "ankommen"
+  },
+  {
+   "en": "one way",
+   "de": "einfache Fahrt"
+  }
+ ]
+}
