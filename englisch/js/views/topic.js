@@ -75,8 +75,10 @@ export async function topicView(entry, mode, level, main){
     levelsHtml = levelSwitch(avail, level, k => href(entry, mode, k));
   }
   const modeTitle = mode === 'mehr' ? kinds.find(([k]) => k === level)[1] : MODES.find(([m]) => m === mode)[1];
-  main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry), levels: levelsHtml });
-  main.querySelector('.page-head').after(fmtBar);
+  main.innerHTML = pageHead({ title: data.title, meta: metaLine(entry) });
+  const topicBar = el(`<div class="topic-bar">${levelsHtml}</div>`);
+  topicBar.prepend(fmtBar);
+  main.querySelector('.page-head').after(topicBar);
 
   let R = null;
   if(mode === 'erklaerung'){

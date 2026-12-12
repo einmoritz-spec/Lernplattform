@@ -90,7 +90,11 @@ async function route(){
 // Zurück zur Übersicht des Bereichs (oben links)
 function backToArea(entry){
   if(main.querySelector('.area-back')) return;
-  main.prepend(el(`<a class="lp-back area-back" href="#/${entry.tab}/${entry.area}"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>${esc(entry.areaTitle)}</span></a>`));
+  const back = el(`<a class="lp-back area-back" href="#/${entry.tab}/${entry.area}"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>${esc(entry.areaTitle)}</span></a>`);
+  const h1 = main.querySelector('.page-head h1');
+  // Überschrift steht rechts neben dem Zurück-Knopf in einer Zeile
+  if(h1){ h1.parentElement.classList.add('ph-title'); h1.before(back); }
+  else main.prepend(back);
 }
 
 // Ganzen Eintrag selbst als erledigt abhaken (Knopf im Seitenkopf)
