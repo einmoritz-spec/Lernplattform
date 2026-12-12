@@ -150,13 +150,17 @@ export async function learnPathView(main, g, sub, nr){
       ${nextIt ? `<a class="btn red" href="${nextIt.href}"${nextIt.exam ? ' data-exam' : ''}>${icon('play')} Weiter: ${kurz(nextIt)}</a>` : '<span class="lp-done">Alles geschafft!</span>'}</div>
     <div class="lp-grid">${blocks.map((b, i) => {
       const d = b.its.filter(it => it.done()).length;
-      return `<section class="card lp-stage${d === b.its.length ? ' complete' : ''}${b.abschluss ? ' lp-end' : ''}"><div class="ex-head"><h3>${b.abschluss ? 'Abschluss' : `<small class="lp-nr">Etappe ${i + 1}</small>${esc(b.titel || '')}`}</h3><span class="score">${d} / ${b.its.length}</span></div>
+      return `<section class="card lp-stage${d === b.its.length ? ' complete collapsed' : ''}${b.abschluss ? ' lp-end' : ''}"><div class="ex-head"><h3>${b.abschluss ? 'Abschluss' : `<small class="lp-nr">Etappe ${i + 1}</small>${esc(b.titel || '')}`}</h3><span class="score">${d} / ${b.its.length}</span></div>
         <ul>${b.its.map(it => `<li class="${it.done() ? 'ok' : ''}${it === nextIt ? ' next' : ''}"><span class="lp-k k${it.k}">${it.name}</span>
           <a href="${it.href}"${it.exam ? ' data-exam' : ''}>${text(it)}</a>
           ${it.done() ? `<svg class="done"><use href="#i-check"/></svg>` : it.prog() > 0 ? `<small>${Math.round(it.prog() * 100)} %</small>` : ''}</li>`).join('')}</ul></section>`;
     }).join('')}</div></div>`);
   // Prüfungen aus dem Lernpfad: Stoff bis zu dieser Klasse vorwählen
-  box.addEventListener('click', e => { if(e.target.closest('[data-exam]')) store.set('examGrade', grade); });
+  box.addEventListener('click', e => {
+    if(e.target.closest('[data-exam]')) store.set('examGrade', grade);
+    // fertige Etappen sind zugeklappt – Klick auf den Kopf klappt sie auf
+    const h = e.target.closest('.lp-stage.complete > .ex-head'); if(h) h.parentElement.classList.toggle('collapsed');
+  });
   main.append(box);
 }
 
