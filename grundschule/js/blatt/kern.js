@@ -336,9 +336,10 @@ const S = {
 
 /* ---------- Lineaturen ---------- */
 const LINEATUR = {
-  "1": { name: "Lineatur 1", kurz: "1", raster: 21, sys: [5, 5, 5] },
-  "2": { name: "Lineatur 2", kurz: "2", raster: 18, sys: [4, 4, 4] },
-  "3": { name: "Lineatur 3", kurz: "3", raster: 15, sys: [3.5, 3.5, 3.5] },
+  // Vierliniensystem (Ober-, Mittel-, Unterband) wie in den Schulheften; dazwischen ein deutlicher Zwischenraum, damit man die Zeilen klar trennt
+  "1": { name: "Lineatur 1", kurz: "1", raster: 24, sys: [5, 5, 5] },
+  "2": { name: "Lineatur 2", kurz: "2", raster: 20, sys: [4, 4, 4] },
+  "3": { name: "Lineatur 3", kurz: "3", raster: 16, sys: [3.5, 3.5, 3.5] },
   "4": { name: "Lineatur 4", kurz: "4", raster: 10, einfach: true },
   "5": { name: "Linien 8 mm", kurz: "5", raster: 8, einfach: true },
   "k7": { name: "Karo 7 mm", kurz: "▦7", raster: 7, karo: 7 },
@@ -348,8 +349,13 @@ const LINEATUR = {
 /* Eigene Linienabstände je Blatt: doc.s.lm<Art><ob|mi|un|ab> (mm); verändert LINEATUR an Ort und Stelle */
 const LIN_STD = JSON.parse(JSON.stringify(LINEATUR));
 function linStd(art) { const l = LIN_STD[art]; if (!l) return null; if (l.sys) { const [ob, mi, un] = l.sys; return { ob, mi, un, ab: l.raster - ob - mi - un }; } return l.einfach ? { ab: l.raster } : null; }
+/* Schreibhaus (Schreiblernhaus) am Zeilenanfang: Dach = Oberband, Erdgeschoss = Mittelband, Keller = Unterband.
+   doc.s.haus: undefined = bei Lineatur 1 und 2 an, true = bei allen Vierliniensystemen, false = aus */
+let HAUS = null;
+const hausAn = art => HAUS === true ? !!LINEATUR[art]?.sys : HAUS === false ? false : art === "1" || art === "2";
 function setzeLinEigen(s = {}) {
-  let sig = "";
+  HAUS = s.haus === true || s.haus === "an" ? true : s.haus === false || s.haus === "aus" ? false : null;
+  let sig = "h" + (HAUS === null ? "s" : +HAUS) + ";";
   for (const art of Object.keys(LIN_STD)) {
     const std = LIN_STD[art], l = LINEATUR[art], m = linStd(art);
     if (!m) continue;
@@ -360,15 +366,40 @@ function setzeLinEigen(s = {}) {
   }
   return sig;
 }
-/* Zeichnet z Zeilen einer Lineatur, gibt {svg,h,grund:[y je Zeile],xh} zurück */
+/* Schreibhaus (Schreiblernhaus) für ein System: das Haus steht AUF den vier Linien, die Linien sind seine Stockwerke.
+   Dach = Oberband (Spitze an der Oberlinie, Dachkante auf der Mittellinie), Erdgeschoss = Mittelband (zwischen Mittel- und Grundlinie),
+   Keller = Unterband (zwischen Grundlinie und Unterlinie). Die Linien laufen ohne Lücke weiter. */
+function schreibhaus(hw, yo, ym, yg, yu) {
+  const wl = .5, wr = hw - .5, m = (wl + wr) / 2, st = "#5d4a36", sw = .3;
+  let s = "";
+  // Keller: Wände von der Grundlinie bis zur Unterlinie, braun, kleines Kellerfenster
+  s += `<rect x="${r2(wl)}" y="${r2(yg)}" width="${r2(wr - wl)}" height="${r2(yu - yg)}" fill="#e3cfb4"/>`;
+  s += `<rect x="${r2(m - (yu - yg) * .32)}" y="${r2(yg + (yu - yg) * .3)}" width="${r2((yu - yg) * .64)}" height="${r2((yu - yg) * .36)}" fill="#fff" stroke="${st}" stroke-width=".18"/>`;
+  // Erdgeschoss: Wände zwischen Mittel- und Grundlinie (gelb wie das Mittelband), Tür und Fenster
+  s += `<rect x="${r2(wl)}" y="${r2(ym)}" width="${r2(wr - wl)}" height="${r2(yg - ym)}" fill="#fbe39a"/>`;
+  const mh = yg - ym, ww = wr - wl;
+  s += `<rect x="${r2(wl + ww * .14)}" y="${r2(yg - mh * .64)}" width="${r2(ww * .28)}" height="${r2(mh * .64)}" fill="#c98b52" stroke="${st}" stroke-width=".18"/>`;
+  s += `<rect x="${r2(wl + ww * .56)}" y="${r2(ym + mh * .22)}" width="${r2(ww * .3)}" height="${r2(mh * .36)}" fill="#d7ecfa" stroke="${st}" stroke-width=".18"/>`;
+  // Wände (senkrecht von der Mittellinie bis zur Unterlinie)
+  s += S.linie(wl, ym, wl, yu, { farbe: st, d: sw }) + S.linie(wr, ym, wr, yu, { farbe: st, d: sw });
+  // Dach: Dreieck im Oberband, steht auf der Mittellinie, Spitze auf der Oberlinie
+  s += `<path d="M${r2(wl - .5)} ${r2(ym)}L${r2(m)} ${r2(yo)}L${r2(wr + .5)} ${r2(ym)}Z" fill="#e8806f" stroke="#8f3a2f" stroke-width="${sw}" stroke-linejoin="round"/>`;
+  return s;
+}
+/* Zeichnet z Zeilen einer Lineatur, gibt {svg,h,grund:[y je Zeile],x0,l} zurück; x0 = wo das Schreiben beginnt (hinter dem Schreibhaus).
+   Die ganze Fläche ist auf dem Blatt anklickbar (data-lin), um die Lineatur zu wechseln. */
 function lineatur(art, w, z, o = {}) {
   const l = LINEATUR[art] || LINEATUR["2"];
+  const hit = h => `<rect data-lin="${TX ? x(TX.b.id) : 1}" x="0" y="0" width="${r2(w)}" height="${r2(h)}" fill="#fff" fill-opacity="0"/>`;
   let svg = "", grund = [];
   if (l.karo) {
-    const h = z * l.raster; svg += S.karo(0, 0, w - (w % l.karo), h, l.karo);
+    const h = z * l.raster; svg += hit(h) + S.karo(0, 0, w - (w % l.karo), h, l.karo);
     for (let i = 0; i < z; i++) grund.push((i + 1) * l.raster - l.raster * .2);
-    return { svg, h, grund, l };
+    return { svg, h, grund, l, x0: 0 };
   }
+  const haus = l.sys && !o.ohneHaus && hausAn(art) && w >= 45;
+  const hw = haus ? r2(l.sys[1] * 1.5) : 0, xs = haus ? hw + 1.2 : 0;
+  svg += hit(z * l.raster);
   for (let i = 0; i < z; i++) {
     const y0 = i * l.raster;
     if (l.einfach) { const g = y0 + l.raster - 1.5; svg += S.linie(0, g, w, g, { farbe: "#6f7b87", d: .3 }); grund.push(g); continue; }
@@ -376,10 +407,13 @@ function lineatur(art, w, z, o = {}) {
     const [ob, mi, un] = l.sys, luft = (l.raster - ob - mi - un) / 2;
     const yo = y0 + luft, ym = yo + ob, yg = ym + mi, yu = yg + un;
     if (!o.ohneBand) svg += `<rect x="0" y="${r2(ym)}" width="${r2(w)}" height="${mi}" fill="#fdf1c7"/>`;
+    if (haus) svg += schreibhaus(hw, yo, ym, yg, yu);
+    // Linien über die volle Breite – beim Schreibhaus bilden sie dessen Stockwerke
     svg += S.linie(0, yo, w, yo, { farbe: "#aeb8c2", d: .2 }) + S.linie(0, ym, w, ym, { farbe: "#8c97a3", d: .22 }) + S.linie(0, yg, w, yg, { farbe: "#2f3a46", d: .4 }) + S.linie(0, yu, w, yu, { farbe: "#aeb8c2", d: .2 });
+    if (haus) svg += `<path d="M${r2(.5 - .5)} ${r2(ym)}L${r2(hw / 2)} ${r2(yo)}L${r2(hw)} ${r2(ym)}" fill="none" stroke="#8f3a2f" stroke-width=".3" stroke-linejoin="round"/>`;
     grund.push(yg);
   }
-  return { svg, h: z * l.raster, grund, l };
+  return { svg, h: z * l.raster, grund, l, x0: xs };
 }
 /* Schriftgröße (pt), die zum Mittelband einer Lineatur passt */
 function lineaturGroesse(art, fam, fallback) {
@@ -444,5 +478,5 @@ function rechne(a) {
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
 return { txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
-  S, LINEATUR, lineatur, lineaturGroesse, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
+  S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
 })();
