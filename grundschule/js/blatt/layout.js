@@ -22,28 +22,31 @@ const ctxBaustein = (c0, b, w) => ({ ...c0, w, ...(b.fam && FAM[b.fam] ? { fam: 
 /* Kopf des Blatts: Name, Klasse, Datum, Nr. klein in einer Zeile ganz oben, die Überschrift darunter */
 function kopf(doc, w) {
   const s = doc.s, k = s.kopf || {}, c = ctxBasis(doc), fam = c.fam;
-  const felder = [["name", "Name", 60], ["klasse", "Klasse", 16], ["datum", "Datum", 30], ["nr", "Nr.", 12]].filter(f => k[f[0]]);
+  /* Anteile: Name braucht am meisten Platz (Vor- und Nachname in Kinderschrift), Datum mittel, Klasse und Nr. schmal */
+  const felder = [["name", "Name", 56], ["klasse", "Klasse", 13], ["datum", "Datum", 27], ["nr", "Nr.", 9]].filter(f => k[f[0]]);
   if (!s.titel && !felder.length) return { h: 0, svg: "" };
-  const fs = c.size * .6, fo = { fam, size: fs, farbe: "#444" }, abst = 6;
+  /* Schreibraum über der Linie: Kinder schreiben groß – Klasse 1/2 etwa 10 mm, sonst 8 mm */
+  const kl = +s.klasse || 0, schreib = kl && kl <= 2 ? 10 : 8;
+  const fs = Math.min(11.5, Math.max(9.5, c.size * .72)), fo = { fam, size: fs, farbe: "#46515c" }, abst = 7;
   let svg = "", y = 0;
   if (felder.length) {
-    // Felder über die ganze Breite verteilen (Name bekommt am meisten Platz)
-    const labels = felder.map(f => txtBreite(f[1] + ":", fo) + 1.5), frei = w - labels.reduce((a, b) => a + b, 0) - abst * (felder.length - 1);
-    const summe = felder.reduce((a, f) => a + f[2], 0), zeileY = fs * PT * 1.05;
+    const labels = felder.map(f => txtBreite(f[1] + ":", fo) + 2), frei = w - labels.reduce((a, b) => a + b, 0) - abst * (felder.length - 1);
+    const summe = felder.reduce((a, f) => a + f[2], 0), lin = schreib;
     let xx = 0;
     felder.forEach((f, i) => {
-      const lw = Math.max(8, frei * f[2] / summe);
-      svg += txt(xx, zeileY, f[1] + ":", fo); xx += labels[i];
-      svg += S.linie(xx, zeileY + .6, xx + lw, zeileY + .6, { d: .25, farbe: "#555" }); xx += lw + abst;
+      const lw = Math.max(10, frei * f[2] / summe);
+      svg += txt(xx, lin - .3, f[1] + ":", fo); xx += labels[i];
+      svg += S.linie(xx, lin, xx + lw, lin, { d: .3, farbe: "#7d8894" }); xx += lw + abst;
     });
-    y = zeileY + 2.5;
+    y = lin + 6;
   }
   if (s.titel) {
-    const t = satz([{ t: s.titel, b: true }], { w, size: c.size * 1.45, fam, lh: 1.15 });
-    svg += `<g transform="translate(0 ${r2(y + (felder.length ? 1.5 : 0))})">${t.svg}</g>`; y += t.h + (felder.length ? 1.5 : 0);
+    const t = satz([{ t: s.titel, b: true }], { w, size: c.size * 1.5, fam, lh: 1.15 });
+    svg += `<g transform="translate(0 ${r2(y)})">${t.svg}</g>`; y += t.h;
   }
-  const luft = Math.max(0, +s.kopfAbstand || 0), h = y + 1.2;
-  if (s.kopfLinie !== false) svg += S.linie(0, h + luft, w, h + luft, { d: .5 });
+  /* dünne Trennlinie unter der Überschrift: trennt Kopf und Aufgaben, wie die unterstrichene Überschrift im Heft */
+  const luft = Math.max(0, +s.kopfAbstand || 0), h = y + 2;
+  if (s.kopfLinie !== false) svg += S.linie(0, h + luft, w, h + luft, { d: .35, farbe: "#2f3a46" });
   return { h: h + luft, svg, linieY: h + luft };
 }
 
