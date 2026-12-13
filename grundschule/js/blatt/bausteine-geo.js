@@ -210,8 +210,31 @@ baustein("wege", {
 /* =====================================================================
    Geobrett: Figuren nachspannen, Flächen bestimmen, Figuren erfinden
    ===================================================================== */
-const GB_ANW = { nachspannen: "Spanne die Figur nach.", flaeche: "Wie viele Kästchen groß ist die Figur?", erfinden: "Spanne Figuren mit dieser Fläche." };
-const GB_FRAGE = { nachspannen: "Wie bist du vorgegangen?", flaeche: "Wie hast du die Kästchen gezählt?", erfinden: "Vergleiche deine Figuren. Was fällt dir auf?" };
+const GB_ANW = { nachspannen: "Spanne die Figur nach.", flaeche: "Wie viele Kästchen groß ist die Figur?", ecken: "Zähle die Ecken und Kanten.", erfinden: "Spanne Figuren mit dieser Fläche." };
+const GB_FRAGE = { nachspannen: "Wie bist du vorgegangen?", flaeche: "Wie hast du die Kästchen gezählt?", ecken: "Was fällt dir bei der Anzahl der Ecken und Kanten auf?", erfinden: "Vergleiche deine Figuren. Was fällt dir auf?" };
+/* Umriss einer zusammenhängenden Kästchenfigur (ohne Löcher) als Eckenliste, gerade Zwischenpunkte entfernt */
+function umriss(zellen) {
+  const set = new Set(zellen.map(([x, y]) => x + "," + y)), kanten = new Map();
+  const add = (a, b) => kanten.set(a.join(","), b);
+  for (const [x, y] of zellen) {
+    if (!set.has(x + "," + (y - 1))) add([x, y], [x + 1, y]);
+    if (!set.has((x + 1) + "," + y)) add([x + 1, y], [x + 1, y + 1]);
+    if (!set.has(x + "," + (y + 1))) add([x + 1, y + 1], [x, y + 1]);
+    if (!set.has((x - 1) + "," + y)) add([x, y + 1], [x, y]);
+  }
+  const start = kanten.keys().next().value, pkte = []; let k = start;
+  for (let i = 0; i < 400; i++) { pkte.push(k.split(",").map(Number)); k = kanten.get(k).join(","); if (k === start) break; }
+  return pkte.filter((p, i) => { const a = pkte[(i + pkte.length - 1) % pkte.length], b = pkte[(i + 1) % pkte.length]; return (p[0] - a[0]) * (b[1] - p[1]) - (p[1] - a[1]) * (b[0] - p[0]) !== 0; });
+}
+const ECKNAME = { 3: "Dreieck", 4: "Viereck", 5: "Fünfeck", 6: "Sechseck", 7: "Siebeneck", 8: "Achteck", 9: "Neuneck", 10: "Zehneck", 11: "Elfeck", 12: "Zwölfeck" };
+function eckName(p) {
+  if (p.length === 4) {
+    const l = p.map((a, i) => { const b = p[(i + 1) % 4]; return (b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2; });
+    const rw = p.every((a, i) => { const b = p[(i + 1) % 4], c = p[(i + 2) % 4]; return (b[0] - a[0]) * (c[0] - b[0]) + (b[1] - a[1]) * (c[1] - b[1]) === 0; });
+    if (rw) return l.every(x => x === l[0]) ? "Quadrat" : "Rechteck";
+  }
+  return ECKNAME[p.length] || p.length + "-Eck";
+}
 function huelle(pts) {
   pts = [...pts].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
   const kr = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]), lo = [], hi = [];
@@ -225,10 +248,21 @@ function gbGen(d) {
   const auf = d.aufbau || "nachspannen", n = +d.brett || 5; standards(d, GB_ANW, GB_FRAGE, auf);
   d.items = Array.from({ length: d.n || 3 }, () => {
     if (auf === "erfinden") return { poly: null, ziel: +d.ziel || 4 };
+    if (d.stufe === "knifflig") {
+      // eingebuchtete Figuren aus Kästchen (L-, T-, Treppenformen): mehr Ecken, Ecken nach innen
+      for (let t = 0; t < 500; t++) {
+        const zs = [[z(0, n - 2), z(0, n - 2)]], ziel = z(3, Math.min(7, (n - 1) ** 2 - 2));
+        while (zs.length < ziel) { const [x, y] = wahl(zs), [dx, dy] = wahl([[1, 0], [-1, 0], [0, 1], [0, -1]]), q = [x + dx, y + dy]; if (q[0] >= 0 && q[1] >= 0 && q[0] < n - 1 && q[1] < n - 1 && !zs.some(c => c[0] === q[0] && c[1] === q[1])) zs.push(q); }
+        const p = umriss(zs); if (p.length >= 6 && p.length <= 10) return { poly: p, a: zs.length };
+      }
+    }
+    const ziel = z(3, n >= 5 ? 6 : 5);
     for (let t = 0; t < 500; t++) {
       const m = z(3, d.stufe === "leicht" ? 4 : 6), pts = Array.from({ length: m }, () => [z(0, n - 1), z(0, n - 1)]), p = huelle(pts), a = flaeche(p);
       const schraeg = p.some((q, i) => { const r = p[(i + 1) % p.length]; return q[0] !== r[0] && q[1] !== r[1]; });
-      if (p.length >= 3 && a >= 1.5 && a <= (n - 1) ** 2 * .6 && (d.stufe !== "leicht" || !schraeg || a % 1 === 0)) return { poly: p, a };
+      // „Gerade Kanten“: nur waagerechte und senkrechte Kanten; beim Ecken-Zählen verschiedene Eckenzahlen anstreben
+      if (auf === "ecken" && d.stufe !== "leicht" && t < 300 && p.length !== ziel) continue;
+      if (p.length >= 3 && a >= 1.5 && a <= (n - 1) ** 2 * .6 && (d.stufe !== "leicht" || !schraeg)) return { poly: p, a };
     }
     return { poly: [[0, 0], [2, 0], [2, 2], [0, 2]], a: 4 };
   });
@@ -238,28 +272,51 @@ baustein("geobrett", {
   ic: "M5 5h.01M12 5h.01M19 5h.01M5 12h.01M12 12h.01M19 12h.01M5 19h.01M12 19h.01M19 19h.01M5 5l7 14 7-7z",
   neu: () => ({ anw: GB_ANW.nachspannen, aufbau: "nachspannen", brett: "5", stufe: "mittel", ziel: 4, n: 3, frage: false, fz: 2 }),
   anw: GB_ANW.nachspannen,
-  f: [{ t: "wahl", k: "aufbau", l: "Aufgabe", o: [["nachspannen", "Nachspannen"], ["flaeche", "Fläche bestimmen"], ["erfinden", "Figuren erfinden"]], gen: true },
+  f: [{ t: "wahl", k: "aufbau", l: "Aufgabe", o: [["nachspannen", "Nachspannen"], ["flaeche", "Fläche bestimmen"], ["ecken", "Ecken und Kanten zählen"], ["erfinden", "Figuren erfinden"]], gen: true },
     { t: "wahl", k: "brett", l: "Geobrett", o: [["3", "3 × 3"], ["4", "4 × 4"], ["5", "5 × 5"]], gen: true },
-    { t: "wahl", k: "stufe", l: "Figuren", o: [["leicht", "Gerade Kanten"], ["mittel", "Auch schräge Kanten"]], gen: true, wenn: d => d.aufbau !== "erfinden" },
+    { t: "wahl", k: "stufe", l: "Figuren", o: [["leicht", "Gerade Kanten"], ["mittel", "Auch schräge Kanten"], ["knifflig", "Mit Einbuchtungen"]], gen: true, wenn: d => d.aufbau !== "erfinden" },
+    { t: "an", k: "nameFrage", l: "Nach dem Namen der Figur fragen", wenn: d => d.aufbau === "ecken" },
+    // Differenzierung: weniger Nägel auf dem Brett, auf dem gearbeitet wird = schwieriger; Hilfen = leichter
+    { t: "wahl", k: "punkte", l: "Nägel auf dem Arbeitsbrett", o: [["alle", "Alle"], ["rand", "Nur Rand"], ["ecken", "Nur Ecken"], ["keine", "Keine"]], std: "alle" },
+    { t: "an", k: "start", l: "Startpunkt vorgeben", wenn: d => d.aufbau === "nachspannen" },
+    { t: "an", k: "gitter", l: "Kästchen als Hilfe einzeichnen", wenn: d => d.aufbau === "flaeche" || d.aufbau === "erfinden" },
     { t: "zahl", k: "ziel", l: "Fläche (Kästchen)", min: 1, max: 16, gen: true, wenn: d => d.aufbau === "erfinden" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 9, gen: true }, { t: "wuerfel" }],
   gen: gbGen,
   render(d, c) {
     if (!d.items) gbGen(d);
-    const n = +d.brett || 5, k = 7, bw = (n - 1) * k + 6, doppelt = d.aufbau === "nachspannen", iw = doppelt ? 2 * bw + 6 : bw, unten = d.aufbau === "nachspannen" ? 0 : 9, gap = 8;
-    const R = raster(d.items.length, c.w, iw, gap), ih = bw + unten;
-    const brett = (x, y, poly, farbe) => {
+    const n = +d.brett || 5, k = 7, bw = (n - 1) * k + 6, doppelt = d.aufbau === "nachspannen", iw = doppelt ? 2 * bw + 6 : bw, gap = 8;
+    const o = { fam: c.fam, size: c.size * .8 }, zh = c.size * PT * 1.7;
+    const unten = d.aufbau === "nachspannen" ? 0 : d.aufbau === "ecken" ? 5 + zh * (d.nameFrage ? 3 : 2) : 9;
+    const R = raster(d.items.length, c.w, Math.max(iw, d.aufbau === "ecken" ? 44 : 0), gap), ih = bw + unten;
+    // arbeit = das Brett, auf dem die Kinder arbeiten: dort gelten „Nägel ausblenden“, Startpunkt und Kästchenhilfe
+    const brett = (x, y, poly, farbe, arbeit, start) => {
       let s = S.rect(x, y, bw, bw, { d: .35, rx: 1.5, fill: "#f7f4ee", farbe: "#c8b99a" });
+      if (arbeit && d.gitter) for (let i = 1; i < n - 1; i++) s += S.linie(x + 3 + i * k, y + 3, x + 3 + i * k, y + 3 + (n - 1) * k, { d: .2, farbe: "#b9a98e" }) + S.linie(x + 3, y + 3 + i * k, x + 3 + (n - 1) * k, y + 3 + i * k, { d: .2, farbe: "#b9a98e" });
       if (poly) s += `<path d="M${poly.map(p => r2(x + 3 + p[0] * k) + " " + r2(y + 3 + p[1] * k)).join("L")}Z" fill="${farbe}" fill-opacity=".25" stroke="${farbe}" stroke-width=".6" stroke-linejoin="round"/>`;
-      for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) s += S.kreis(x + 3 + i * k, y + 3 + j * k, .55, { fill: "#5b4a33", farbe: "none" });
+      const art = arbeit ? d.punkte || "alle" : "alle";
+      for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+        const rand = i === 0 || j === 0 || i === n - 1 || j === n - 1, ecke = (i === 0 || i === n - 1) && (j === 0 || j === n - 1);
+        const sicht = art === "alle" || (art === "rand" && rand) || (art === "ecken" && ecke);
+        if (sicht || (poly && poly.some(p => p[0] === i && p[1] === j) && arbeit)) s += S.kreis(x + 3 + i * k, y + 3 + j * k, .55, { fill: "#5b4a33", farbe: "none" });
+      }
+      if (start) s += S.kreis(x + 3 + start[0] * k, y + 3 + start[1] * k, 1.3, { fill: "#2d6cdf", farbe: "none" });
       return s;
     };
+    const linie = (x, y, l, xEnde, loes) => { const tw = txtBreite(l, o); return txt(x, y, l, o) + S.linie(x + tw + 1.5, y + .8, xEnde, y + .8, { d: .3 }) + (c.loes && loes != null ? txt(x + tw + 3, y, String(loes), { ...o, farbe: L }) : ""); };
     let svg = "";
     d.items.forEach((it, i) => {
-      const p = R.pos(i), ox = p.x + (R.zw - iw) / 2, oy = p.z * (ih + gap), o = { fam: c.fam, size: c.size * .8 };
-      if (d.aufbau === "nachspannen") svg += brett(ox, oy, it.poly, "#2d6cdf") + brett(ox + bw + 6, oy, c.loes ? it.poly : null, L);
-      else if (d.aufbau === "flaeche") { svg += brett(ox, oy, it.poly, "#2d6cdf"); const t = "Fläche:", tw = txtBreite(t, o); svg += txt(ox, oy + bw + 6, t, o) + S.linie(ox + tw + 1.5, oy + bw + 6.8, ox + bw, oy + bw + 6.8, { d: .3 }) + (c.loes ? txt(ox + tw + 3, oy + bw + 6, halb(it.a) + " Kästchen", { ...o, farbe: L }) : ""); }
-      else { svg += brett(ox, oy, null) + txt(ox + bw / 2, oy + bw + 6, `Fläche: ${it.ziel} Kästchen`, { ...o, anchor: "mitte" }); }
+      const p = R.pos(i), ox = p.x + (R.zw - iw) / 2, oy = p.z * (ih + gap);
+      if (d.aufbau === "nachspannen") svg += brett(ox, oy, it.poly, "#2d6cdf", false) + brett(ox + bw + 6, oy, c.loes ? it.poly : null, L, true, d.start && it.poly ? it.poly[0] : null);
+      else if (d.aufbau === "flaeche") { svg += brett(ox, oy, it.poly, "#2d6cdf", true); const t = "Fläche:", tw = txtBreite(t, o); svg += txt(ox, oy + bw + 6, t, o) + S.linie(ox + tw + 1.5, oy + bw + 6.8, ox + bw, oy + bw + 6.8, { d: .3 }) + (c.loes ? txt(ox + tw + 3, oy + bw + 6, halb(it.a) + " Kästchen", { ...o, farbe: L }) : ""); }
+      else if (d.aufbau === "ecken") {
+        // Nägel, die nicht Ecke der Figur sind, bleiben auf dem Arbeitsbrett wie eingestellt; Ecken der Figur sind immer zu sehen
+        svg += brett(ox, oy, it.poly, "#2d6cdf", true);
+        const y1 = oy + bw + 6, W = Math.max(bw, Math.min(R.zw, 44)), bx = ox + (bw - W) / 2;
+        svg += linie(bx, y1, "Ecken:", bx + W, it.poly.length) + linie(bx, y1 + zh, "Kanten:", bx + W, it.poly.length);
+        if (d.nameFrage) svg += linie(bx, y1 + 2 * zh, "Das ist ein", bx + W, eckName(it.poly));
+      }
+      else { svg += brett(ox, oy, null, null, true) + txt(ox + bw / 2, oy + bw + 6, `Fläche: ${it.ziel} Kästchen`, { ...o, anchor: "mitte" }); }
     });
     return { h: R.zeilen * (ih + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (ih + gap) - gap) };
   },
@@ -350,7 +407,7 @@ for (const typ of ["wuerfelnetz", "ansichten", "geobrett", "groessen"]) {
 Object.assign(AB.B.wuerfelnetz, { stufen: { leicht: { aufbau: "erkennen" }, mittel: { aufbau: "gegenueber" }, knifflig: { aufbau: "augen" } } });
 Object.assign(AB.B.ansichten, { stufen: { leicht: { feld: "2", stufe: "leicht" }, mittel: { feld: "3", stufe: "mittel" }, knifflig: { feld: "3", stufe: "knifflig" } } });
 Object.assign(AB.B.wege, { stufen: { leicht: { aufbau: "folgen", umweg: false, breite: 6, hoehe: 5 }, mittel: { aufbau: "folgen", umweg: true }, knifflig: { aufbau: "koordinaten" } } });
-Object.assign(AB.B.geobrett, { stufen: { leicht: { aufbau: "nachspannen", stufe: "leicht" }, mittel: { aufbau: "flaeche", stufe: "leicht" }, knifflig: { aufbau: "flaeche", stufe: "mittel" } } });
+Object.assign(AB.B.geobrett, { stufen: { leicht: { stufe: "leicht", punkte: "alle", start: true, gitter: true }, mittel: { stufe: "mittel", punkte: "rand", start: false, gitter: false }, knifflig: { stufe: "knifflig", punkte: "ecken", start: false, gitter: false } } });
 Object.assign(AB.B.groessen, { stufen: { leicht: { art: "einfach" }, mittel: { art: "gemischt" }, knifflig: { art: "komma", gross: true } } });
 void zahl; void satz;
 })();

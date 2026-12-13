@@ -16,42 +16,35 @@ function ctxBasis(doc, loes) {
 }
 
 /* Schriftart und -größe können je Baustein abweichen (Start → Schrift bei gewähltem Baustein) */
-const ctxBaustein = (c0, b, w) => ({ ...c0, w, ...(b.fam && FAM[b.fam] ? { fam: FAM[b.fam] } : {}), ...(b.fs ? { size: c0.size * b.fs } : {}) });
+/* Lineatur je Baustein (b.lin) gilt für alle Bausteine, die Schreiblinien zeichnen – auch die ohne eigenes Feld dafür */
+const ctxBaustein = (c0, b, w) => ({ ...c0, w, ...(b.fam && FAM[b.fam] ? { fam: FAM[b.fam] } : {}), ...(b.fs ? { size: c0.size * b.fs } : {}), ...(b.lin && AB.LINEATUR[b.lin] ? { lin: b.lin } : {}) });
 
-/* Kopf des Blatts */
+/* Kopf des Blatts: Name, Klasse, Datum, Nr. klein in einer Zeile ganz oben, die Überschrift darunter */
 function kopf(doc, w) {
   const s = doc.s, k = s.kopf || {}, c = ctxBasis(doc), fam = c.fam;
-  const felder = [["name", "Name", 52], ["klasse", "Klasse", 20], ["datum", "Datum", 30], ["nr", "Nr.", 14]].filter(f => k[f[0]]);
+  const felder = [["name", "Name", 60], ["klasse", "Klasse", 16], ["datum", "Datum", 30], ["nr", "Nr.", 12]].filter(f => k[f[0]]);
   if (!s.titel && !felder.length) return { h: 0, svg: "" };
-  const fs = c.size * .72;
-  let fb = felder.reduce((a, f) => a + txtBreite(f[1] + ":", { fam, size: fs }) + 2 + f[2] + 5, 0);
-  let svg = "";
-  // Felder neben den Titel; erst schmaler machen, nur wenn es gar nicht passt in eine zweite Zeile
-  const t = s.titel ? satz([{ t: s.titel, b: true }], { w, size: c.size * 1.45, fam, lh: 1.15 }) : { h: 0, svg: "", breite: 0 };
-  const MIN = { name: 34, klasse: 12, datum: 22, nr: 9 };
-  const labels = felder.reduce((a, f) => a + txtBreite(f[1] + ":", { fam, size: fs }) + 2 + 5, 0);
-  const platz = w - (t.breite ? t.breite + 8 : 0) - labels + 5;
-  const summe = felder.reduce((a, f) => a + f[2], 0), minSumme = felder.reduce((a, f) => a + MIN[f[0]], 0);
-  let zweizeilig = false;
-  if (felder.length && summe > platz) {
-    if (minSumme <= platz) { const k = (platz - minSumme) / (summe - minSumme); felder.forEach(f => f[2] = MIN[f[0]] + (f[2] - MIN[f[0]]) * k); }
-    else { zweizeilig = true; const rest = w - labels + 5; felder.forEach(f => f[2] = f[2] / summe * rest); }
+  const fs = c.size * .6, fo = { fam, size: fs, farbe: "#444" }, abst = 6;
+  let svg = "", y = 0;
+  if (felder.length) {
+    // Felder über die ganze Breite verteilen (Name bekommt am meisten Platz)
+    const labels = felder.map(f => txtBreite(f[1] + ":", fo) + 1.5), frei = w - labels.reduce((a, b) => a + b, 0) - abst * (felder.length - 1);
+    const summe = felder.reduce((a, f) => a + f[2], 0), zeileY = fs * PT * 1.05;
+    let xx = 0;
+    felder.forEach((f, i) => {
+      const lw = Math.max(8, frei * f[2] / summe);
+      svg += txt(xx, zeileY, f[1] + ":", fo); xx += labels[i];
+      svg += S.linie(xx, zeileY + .6, xx + lw, zeileY + .6, { d: .25, farbe: "#555" }); xx += lw + abst;
+    });
+    y = zeileY + 2.5;
   }
-  fb = felder.reduce((a, f) => a + txtBreite(f[1] + ":", { fam, size: fs }) + 2 + f[2] + 5, 0);
-  const luft = Math.max(0, +s.kopfAbstand || 0);
-  const h = Math.max(t.h, 10) + 2 + (zweizeilig ? fs * PT * 2.4 : 0);
-  const zeileY = h - 2.2;
-  let xx = w - fb + 5;
-  for (const [, l, lw] of felder) {
-    svg += txt(xx, zeileY, l + ":", { fam, size: fs, farbe: "#333" });
-    xx += txtBreite(l + ":", { fam, size: fs }) + 2;
-    svg += S.linie(xx, zeileY + .6, xx + lw, zeileY + .6, { d: .3 });
-    xx += lw + 5;
+  if (s.titel) {
+    const t = satz([{ t: s.titel, b: true }], { w, size: c.size * 1.45, fam, lh: 1.15 });
+    svg += `<g transform="translate(0 ${r2(y + (felder.length ? 1.5 : 0))})">${t.svg}</g>`; y += t.h + (felder.length ? 1.5 : 0);
   }
-  svg += `<g transform="translate(0 ${r2(zweizeilig ? 0 : h - t.h - 1.2)})">${t.svg}</g>`;
-  if (s.kopfLinie !== false) svg += S.linie(0, h + 1.2 + luft, w, h + 1.2 + luft, { d: .5 });
-  return { h: h + 1.2 + luft, svg, linieY: h + 1.2 + luft };
-
+  const luft = Math.max(0, +s.kopfAbstand || 0), h = y + 1.2;
+  if (s.kopfLinie !== false) svg += S.linie(0, h + luft, w, h + luft, { d: .5 });
+  return { h: h + luft, svg, linieY: h + luft };
 }
 
 /* Arbeitsanweisung über einem Baustein */

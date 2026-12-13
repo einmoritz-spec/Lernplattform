@@ -766,16 +766,32 @@ function uhrGen(d) {
     return [h, m];
   });
 }
-const zeitText = (h, m, art) => {
+/* Uhrzeit in Worten, wie man sie spricht:
+   volle Stunde „drei Uhr“ (aber „ein Uhr“), „fünf nach drei“, „Viertel nach drei“, „zwanzig nach drei“, „fünf vor halb vier“, „halb vier“,
+   „fünf nach halb vier“, „zwanzig vor vier“, „Viertel vor vier“; minutengenau „sieben Minuten nach drei“.
+   Sprechweise „halb“: 20 nach = „zehn vor halb“, 40 = „zehn nach halb“. Regional (Ost/Süd): „viertel vier“, „dreiviertel vier“. */
+const ZW = ["", "eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "elf", "zwölf", "dreizehn", "vierzehn", "fünfzehn", "sechzehn", "siebzehn", "achtzehn", "neunzehn", "zwanzig"];
+const zahlwort = n => n <= 20 ? ZW[n] : (n % 10 ? (n % 10 === 1 ? "ein" : ZW[n % 10]) + "und" : "") + ["", "", "zwanzig", "dreißig", "vierzig", "fünfzig"][Math.floor(n / 10)];
+const minWort = n => n === 1 ? "eine Minute" : zahlwort(n) + " Minuten";
+const zeitText = (h, m, art, o = {}) => {
   if (art === "digital") return `${h}:${String(m).padStart(2, "0")} Uhr`;
-  const n = STUNDENWORT[h % 12 + 1] === undefined ? "" : STUNDENWORT[(h % 12) + 1];
-  if (m === 0) return `${STUNDENWORT[h]} Uhr`;
-  if (m === 30) return `halb ${n}`;
-  if (m === 15) return `Viertel nach ${STUNDENWORT[h]}`;
-  if (m === 45) return `Viertel vor ${n}`;
-  if (m < 30) return `${m} nach ${STUNDENWORT[h]}`;
-  return `${60 - m} vor ${n}`;
+  const st = STUNDENWORT[h % 12 || 12], nx = STUNDENWORT[(h % 12) + 1];
+  if (m === 0) return `${h % 12 === 1 ? "ein" : st} Uhr`;
+  if (m === 30) return `halb ${nx}`;
+  if (o.regional && m === 15) return `viertel ${nx}`;
+  if (o.regional && m === 45) return `dreiviertel ${nx}`;
+  if (m === 15) return `Viertel nach ${st}`;
+  if (m === 45) return `Viertel vor ${nx}`;
+  if (m % 5 === 0) {
+    if (m === 25) return `fünf vor halb ${nx}`;
+    if (m === 35) return `fünf nach halb ${nx}`;
+    if (m === 20) return o.halb ? `zehn vor halb ${nx}` : `zwanzig nach ${st}`;
+    if (m === 40) return o.halb ? `zehn nach halb ${nx}` : `zwanzig vor ${nx}`;
+    return m < 30 ? `${zahlwort(m)} nach ${st}` : `${zahlwort(60 - m)} vor ${nx}`;
+  }
+  return m < 30 ? `${minWort(m)} nach ${st}` : `${minWort(60 - m)} vor ${nx}`;
 };
+const zeitSatz = (h, m, d) => `Es ist ${zeitText(h, m, d.text, { halb: d.sprech === "halb", regional: d.sprech === "regional" })}.`;
 function uhrSvg(cx, cy, r, h, m, zeiger, farbe, c) {
   let s = S.kreis(cx, cy, r, { d: .5 });
   for (let i = 0; i < 60; i++) { const a = i * Math.PI / 30, gross = i % 5 === 0; s += S.linie(cx + Math.sin(a) * r * (gross ? .84 : .91), cy - Math.cos(a) * r * (gross ? .84 : .91), cx + Math.sin(a) * r * .97, cy - Math.cos(a) * r * .97, { d: gross ? .4 : .2 }); }
@@ -789,11 +805,13 @@ function uhrSvg(cx, cy, r, h, m, zeiger, farbe, c) {
 }
 baustein("uhr", {
   name: "Uhr", kat: "mathe", such: "uhrzeit zeit ablesen", ic: "M12 3a9 9 0 1 0 .01 0M12 7v5l3 2",
-  neu: () => ({ anw: "Wie spät ist es?", n: 6, genau: "halb", modus: "ablesen", text: "wort", groesse: 32 }),
+  neu: () => ({ anw: "Wie spät ist es?", n: 6, genau: "halb", modus: "ablesen", text: "wort", sprech: "", satz: true, groesse: 32 }),
   anw: "Wie spät ist es?",
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["ablesen", "Ablesen"], ["zeichnen", "Zeiger zeichnen"], ["spanne", "Zeitspanne"]], gen: true },
     { t: "wahl", k: "genau", l: "Genauigkeit", o: [["stunde", "Volle"], ["halb", "Halbe"], ["viertel", "Viertel"], ["5min", "5 Minuten"], ["minute", "Minute"]], gen: true },
     { t: "wahl", k: "text", l: "Uhrzeit als", o: [["wort", "Worte"], ["digital", "Ziffern"]] },
+    { t: "wahl", k: "sprech", l: "Sprechweise", o: [["", "zwanzig nach"], ["halb", "zehn vor halb"], ["regional", "viertel / dreiviertel"]], std: "", wenn: d => d.text !== "digital" },
+    { t: "an", k: "satz", l: "Als ganzer Satz („Es ist …“)", standard: true },
     { t: "zahl", k: "groesse", l: "Größe (mm)", min: 20, max: 80, step: 2 },
     { t: "an", k: "folge", l: "Zeitfolge (gleicher Abstand)", gen: true }, { t: "wahl", k: "abstand", l: "Abstand", o: [["5", "5 min"], ["15", "15 min"], ["30", "30 min"], ["60", "1 h"], ["90", "1½ h"]], gen: true, wenn: d => d.folge },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "wuerfel" }],
@@ -808,23 +826,46 @@ baustein("uhr", {
         const t2 = h * 60 + m + (dauer || 0), h2 = Math.floor(t2 / 60) % 12 || 12, m2 = t2 % 60;
         svg += uhrSvg(ox + r, cy, r, h, m, true, FARBE.linie, c) + uhrSvg(ox + D + 14 + r, cy, r, h2, m2, true, FARBE.linie, c);
         svg += S.pfad(`M${r2(ox + D + 2)} ${r2(cy)}L${r2(ox + D + 12)} ${r2(cy)}M${r2(ox + D + 9.5)} ${r2(cy - 2)}L${r2(ox + D + 12)} ${r2(cy)}L${r2(ox + D + 9.5)} ${r2(cy + 2)}`, { d: .45 });
-        const ly = cy + r + 8; svg += txt(ox, ly - 1.2, "Wie lange?", { fam: c.fam, size: fs * .9 }) + S.linie(ox + 24, ly, ox + ww, ly, { d: .3 });
-        if (c.loes) svg += txt(ox + 26, ly - 1.2, dauer % 60 === 0 ? `${dauer / 60} h` : dauer > 60 ? `${Math.floor(dauer / 60)} h ${dauer % 60} min` : `${dauer} min`, { fam: c.fam, size: fs, farbe: L });
+        const ly = cy + r + 8, vor = d.satz !== false ? "Es dauert" : "Wie lange?", wv = txtBreite(vor, { fam: c.fam, size: fs * .9 }) + 2;
+        svg += txt(ox, ly - 1.2, vor, { fam: c.fam, size: fs * .9 }) + S.linie(ox + wv, ly, ox + ww - (d.satz !== false ? 2 : 0), ly, { d: .3 }) + (d.satz !== false ? txt(ox + ww - 1.2, ly - 1.2, ".", { fam: c.fam, size: fs }) : "");
+        if (c.loes) svg += txt(ox + wv + 2, ly - 1.2, dauer % 60 === 0 ? `${dauer / 60} h` : dauer > 60 ? `${Math.floor(dauer / 60)} h ${dauer % 60} min` : `${dauer} min`, { fam: c.fam, size: fs, farbe: L });
       });
       return { h: R.zeilen * (hh + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gap) - gap) };
     }
-    const D = d.groesse || 32, r = D / 2, unten = 11, gap = 8, R = raster(d.items.length, c.w, D, gap), hh = D + unten;
-    const fs = Math.min(c.size, 5.2 / PT);
+    const D = d.groesse || 32, r = D / 2, gap = 8, zeig = d.modus === "ablesen", satz0 = d.satz !== false;
+    const fs = Math.min(c.size, 5.2 / PT), fsT = fs * .92, lhT = fsT * PT * 1.35, opt = { halb: d.sprech === "halb", regional: d.sprech === "regional" };
+    const R0 = raster(d.items.length, c.w, Math.max(D, 40), gap), W = Math.min(R0.zw, 54);
+    // Ablesen: Schreibplatz – bei 5-Minuten- und Minutenangaben in Worten zwei Zeilen, damit genug Platz zum Schreiben ist
+    const nZ = zeig && d.text !== "digital" && (d.genau === "5min" || d.genau === "minute") ? 2 : 1, zAbst = 8;
+    // Zeiger zeichnen: Satz unter der Uhr, einheitliche Schrift, bei Bedarf zweizeilig
+    const zeilenVon = t => AB.umbrechen(t, W, { fam: c.fam, size: fsT });
+    const texte = zeig ? [] : d.items.map(([h, m]) => satz0 ? zeitSatz(h, m, d) : zeitText(h, m, d.text, opt));
+    const nT = zeig ? 0 : Math.min(2, Math.max(1, ...texte.map(t => zeilenVon(t).length)));
+    const unten = zeig ? 11 + (nZ - 1) * zAbst : 5 + nT * lhT, hh = D + unten, R = R0;
     let svg = "";
     d.items.forEach(([h, m], i) => {
-      const p = R.pos(i), cx = p.x + R.zw / 2, cy = p.z * (hh + gap) + r;
-      const zeig = d.modus === "ablesen";
+      const p = R.pos(i), cx = p.x + R.zw / 2, cy = p.z * (hh + gap) + r, x0 = cx - W / 2;
       svg += uhrSvg(cx, cy, r, h, m, zeig || c.loes, zeig ? FARBE.linie : L, c);
-      const ly = cy + r + 8, bw = Math.min(R.zw, 40);
+      const ly = cy + r + 8;
       if (zeig) {
-        svg += S.linie(cx - bw / 2, ly, cx + bw / 2, ly, { d: .3 });
-        if (c.loes) svg += txt(cx, ly - 1.2, zeitText(h, m, d.text), { fam: c.fam, size: fs, anchor: "mitte", farbe: L });
-      } else svg += txt(cx, ly - 1.2, zeitText(h, m, d.text), { fam: c.fam, size: fs, anchor: "mitte" });
+        const vor = satz0 ? "Es ist" : "", wv = vor ? txtBreite(vor, { fam: c.fam, size: fs }) + 1.5 : 0;
+        if (vor) svg += txt(x0, ly - 1.2, vor, { fam: c.fam, size: fs });
+        const segs = Array.from({ length: nZ }, (_, z) => ({ x: z ? x0 : x0 + wv, w: W - (z ? 0 : wv) - (satz0 && z === nZ - 1 ? 2.2 : 0), y: ly + z * zAbst }));
+        segs.forEach(s => { svg += S.linie(s.x, s.y, s.x + s.w, s.y, { d: .3 }); });
+        if (satz0) { const s = segs[nZ - 1]; svg += txt(s.x + s.w + .6, s.y - 1.2, ".", { fam: c.fam, size: fs }); }
+        if (c.loes) {
+          // Lösung auf die Linien verteilen, Wort für Wort
+          const t = zeitText(h, m, d.text, opt), o = { fam: c.fam, size: fsT, farbe: L }, w = t.split(" ");
+          let si = 0, zeile = "";
+          const raus = () => { if (zeile && segs[si]) svg += txt(segs[si].x + 1.5, segs[si].y - 1.2, zeile, { ...o, size: Math.min(fsT, fsT * (segs[si].w - 2) / Math.max(1, txtBreite(zeile, o))) }); zeile = ""; si++; };
+          for (const wort of w) { const neu = zeile ? zeile + " " + wort : wort; if (zeile && si < segs.length - 1 && txtBreite(neu, o) > segs[si].w - 3) { raus(); zeile = wort; } else zeile = neu; }
+          raus();
+        }
+      } else zeilenVon(texte[i]).slice(0, 2).forEach((t, z, arr) => {
+        const o = { fam: c.fam, size: fsT, anchor: "mitte" }, tw = txtBreite(t, o);
+        svg += txt(cx, ly - 2 + z * lhT, t, { ...o, size: tw > W ? fsT * W / tw : fsT });
+        void arr;
+      });
     });
     return { h: R.zeilen * (hh + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gap) - gap) };
   },
@@ -1044,34 +1085,116 @@ baustein("zwanzigerfeld", {
   },
 });
 
-/* ---------- Punktefeld / Spiegeln ---------- */
+/* ---------- Punktefeld / Spiegeln ----------
+   Schwierigkeit (nach PIKAS / Fachdidaktik Symmetrie): leicht = nur Kästchenlinien (waagerecht/senkrecht), wenige Ecken, Figur liegt an der Achse;
+   mittel = auch schräge Linien; knifflig = mehr Ecken, schräge Linien in verschiedenen Steigungen, Teile, die nicht an der Achse liegen.
+   Motive: echte Gegenstände als halbe Figur. Jede Figur = Liste von Linienzügen aus Punkten [q, p]:
+   q = Abstand von der Achse (Kästchen), p = Zeile von oben. Bei zwei Achsen: Viertel, q und p = Abstand von den Achsen. */
+const MOTIVE = {
+  // leicht: nur Kästchenlinien
+  burg: { name: "Burg", stufe: "leicht", z: [[[0, 1], [1, 1], [1, 0], [2, 0], [2, 1], [3, 1], [3, 0], [4, 0], [4, 8], [0, 8]], [[1, 8], [1, 6], [0, 6]]] },
+  pokal: { name: "Pokal", stufe: "leicht", z: [[[0, 0], [3, 0], [3, 3], [2, 3], [2, 4], [1, 4], [1, 7], [2, 7], [2, 8], [0, 8]]] },
+  tanne1: { name: "Tannenbaum", stufe: "leicht", z: [[[0, 0], [1, 0], [1, 2], [2, 2], [2, 4], [3, 4], [3, 6], [4, 6], [4, 7], [1, 7], [1, 9], [0, 9]]] },
+  roboter: { name: "Roboter", stufe: "leicht", z: [[[0, 0], [2, 0], [2, 3], [1, 3], [1, 4], [4, 4], [4, 6], [5, 6], [5, 8], [4, 8], [4, 9], [3, 9], [3, 12], [1, 12], [1, 9], [0, 9]], [[1, 1], [1, 2]]] },
+  // mittel: auch schräge Linien
+  haus: { name: "Haus", stufe: "mittel", z: [[[0, 0], [5, 5], [4, 5], [4, 10], [0, 10]], [[1, 10], [1, 7], [0, 7]], [[2, 6], [3, 6], [3, 8], [2, 8], [2, 6]]] },
+  rakete: { name: "Rakete", stufe: "mittel", z: [[[0, 0], [1, 1], [2, 3], [2, 9], [4, 11], [4, 13], [2, 12], [1, 12], [1, 13], [0, 13]], [[0, 4], [1, 4], [1, 6], [0, 6]]] },
+  tanne: { name: "Tannenbaum", stufe: "mittel", z: [[[0, 0], [2, 3], [1, 3], [3, 6], [2, 6], [4, 9], [1, 9], [1, 11], [0, 11]]] },
+  krone: { name: "Krone", stufe: "mittel", z: [[[0, 1], [1, 4], [2, 2], [3, 4], [4, 0], [4, 7], [0, 7]]] },
+  herz: { name: "Herz", stufe: "mittel", z: [[[0, 2], [1, 1], [2, 0], [3, 0], [4, 1], [5, 3], [5, 4], [0, 9]]] },
+  // knifflig: viele Ecken, verschiedene Schrägen, Teile ohne Achsenkontakt
+  schmetterling: { name: "Schmetterling", stufe: "knifflig", z: [[[0, 3], [1, 3], [1, 10], [0, 11]], [[1, 4], [3, 1], [6, 1], [7, 3], [5, 6], [1, 6]], [[1, 7], [5, 7], [6, 9], [4, 11], [2, 10], [1, 8]], [[1, 3], [2, 0]]] },
+  blume: { name: "Blume", stufe: "knifflig", z: [[[0, 0], [1, 1], [2, 0], [3, 2], [4, 3], [3, 4], [4, 5], [2, 6], [1, 7], [0, 6]], [[0, 7], [1, 7], [1, 13], [0, 13]], [[1, 11], [3, 9], [5, 9], [4, 11], [1, 12]]] },
+  katze: { name: "Katze", stufe: "knifflig", z: [[[0, 2], [2, 2], [3, 0], [4, 3], [5, 5], [5, 8], [3, 10], [0, 10]], [[1, 5], [2, 4], [3, 5], [2, 6], [1, 5]], [[0, 7], [1, 7], [0, 8]], [[3, 7], [7, 6]], [[3, 8], [7, 9]]] },
+  flugzeug: { name: "Flugzeug", stufe: "knifflig", z: [[[0, 0], [1, 1], [1, 5], [7, 8], [7, 9], [1, 8], [1, 11], [3, 13], [3, 14], [0, 14]]] },
+};
+// Motive für zwei Achsen (Viertel oben links, q/p = Abstand von der senkrechten/waagerechten Achse)
+const MOTIVE2 = {
+  kreuz: { name: "Plus", stufe: "leicht", z: [[[0, 5], [2, 5], [2, 2], [5, 2], [5, 0]]] },
+  fenster: { name: "Fenster", stufe: "leicht", z: [[[0, 5], [4, 5], [4, 0]], [[0, 3], [2, 3], [2, 0]]] },
+  stern4: { name: "Stern", stufe: "mittel", z: [[[0, 6], [1, 1], [6, 0]]] },
+  raute: { name: "Raute", stufe: "mittel", z: [[[0, 6], [4, 0]], [[0, 3], [2, 0]]] },
+  stern8: { name: "Stern mit acht Zacken", stufe: "knifflig", z: [[[0, 6], [1, 2], [4, 4], [2, 1], [6, 0]]] },
+  bluete: { name: "Blüte", stufe: "knifflig", z: [[[0, 4], [1, 6], [3, 6], [3, 3], [6, 3], [6, 1], [4, 0]], [[0, 1], [1, 1], [1, 0]]] },
+};
+const motivListe = (zwei, stufe) => Object.entries(zwei ? MOTIVE2 : MOTIVE).filter(([, m]) => !stufe || m.stufe === stufe);
+const STUFE_N = { leicht: [2, 3], mittel: [3, 5], knifflig: [5, 7] };
+/* zufälliger Linienzug in der gewählten Schwierigkeit */
+function zufallsZug(lang, kurz, stufe) {
+  const [a, b] = STUFE_N[stufe] || STUFE_N.mittel, n = Math.min(z(a, b), Math.max(2, lang - 1));
+  const ps = mischen([...Array(Math.max(1, lang - 1)).keys()].map(i => i + 1)).slice(0, n + 1).sort((x, y) => x - y);
+  const extra = stufe === "knifflig" && kurz >= 6 && lang >= 5;
+  // bei „knifflig“ bleibt der Linienzug näher an der Achse, damit daneben ein Teil ohne Achsenkontakt Platz hat
+  const qmax = Math.max(1, extra ? Math.floor((kurz - 1) / 2) : kurz - 1);
+  if (stufe === "leicht") {
+    // Treppe aus Kästchenlinien: waagerecht weg von der Achse, senkrecht weiter
+    const qs = ps.slice(0, -1).map(() => z(1, qmax)), pk = [[0, ps[0]]];
+    qs.forEach((q, i) => { pk.push([q, ps[i]], [q, ps[i + 1]]); });
+    pk.push([0, ps[ps.length - 1]]);
+    return [pk];
+  }
+  const pk = [[0, ps[0]]];
+  for (let i = 1; i < ps.length - 1; i++) pk.push([z(1, qmax), ps[i]]);
+  pk.push([0, ps[ps.length - 1]]);
+  const zuege = [pk];
+  if (extra) {
+    // zusätzlich ein Dreieck, das die Achse und den Linienzug nicht berührt
+    const q0 = z(qmax + 3, kurz - 1), p0 = z(1, lang - 3);
+    zuege.push([[q0, p0], [Math.max(1, q0 - 2), p0 + 2], [q0, p0 + 2], [q0, p0]]);
+  }
+  return zuege;
+}
+const zuegeVon = f => !f || !f.length ? [] : Array.isArray(f[0][0]) ? f : [f];
 function spiegelGen(d) {
-  const hw = Math.floor(d.breite / 2), pkte = [];
+  const hw = Math.floor(d.breite / 2), stufe = d.stufe || "mittel";
   if (!d.anw || ["Zeichne das Spiegelbild.", "Zeichne die Spiegelachse ein.", "Spiegle an beiden Achsen."].includes(d.anw)) d.anw = d.modus === "finden" && d.achse !== "zwei" ? "Zeichne die Spiegelachse ein." : d.achse === "zwei" ? "Spiegle an beiden Achsen." : "Zeichne das Spiegelbild.";
+  d.motivName = "";
   if (d.achse === "keine") { d.figur = []; return; }
-  if (d.achse === "zwei") {
-    // Linienzug im Viertel oben links: von der senkrechten zur waagerechten Achse, ohne Überschneidung
-    const qx = hw, qy = Math.floor(d.hoehe / 2), n = Math.max(1, Math.min(z(2, 3), qx - 2, qy - 2));
-    const qs = mischen([...Array(Math.max(1, qx - 2)).keys()].map(i => i + 1)).slice(0, n).sort((a, b) => a - b);
-    const ps = mischen([...Array(Math.max(1, qy - 2)).keys()].map(i => i + 1)).slice(0, n).sort((a, b) => b - a);
-    d.figur = [[0, Math.min(qy - 1, (ps[0] || 1) + 1)], ...qs.map((q, i) => [q, ps[i] ?? 1]), [Math.min(qx - 1, (qs[qs.length - 1] || 1) + 1), 0]];
+  const zwei = d.achse === "zwei";
+  if (d.figurArt === "motiv") {
+    const liste = d.motiv && (zwei ? MOTIVE2 : MOTIVE)[d.motiv] ? [[d.motiv, (zwei ? MOTIVE2 : MOTIVE)[d.motiv]]] : motivListe(zwei, stufe);
+    const [, m] = wahl(liste.length ? liste : motivListe(zwei));
+    const zs = m.z, mq = Math.max(...zs.flat().map(p => p[0])), mp = Math.max(...zs.flat().map(p => p[1]));
+    // Raster groß genug machen: halbe Breite > größter Abstand, Höhe > Motivhöhe
+    if (zwei) { d.breite = Math.max(d.breite, 2 * (mq + 2)); d.hoehe = Math.max(d.hoehe, 2 * (mp + 2)); d.figur = zs; }
+    else if (d.achse === "senkrecht") {
+      d.breite = Math.max(d.breite, 2 * (mq + 2)); d.hoehe = Math.max(d.hoehe, mp + 2);
+      const off = Math.floor((d.hoehe - mp) / 2); d.figur = zs.map(zz => zz.map(([q, p]) => [q, p + off]));
+    } else {
+      // waagerechte Achse: Motiv liegt (um 90° gedreht), Achse in der Mitte der Höhe
+      d.hoehe = Math.max(d.hoehe, 2 * (mq + 2)); d.breite = Math.max(d.breite, mp + 2);
+      const off = Math.floor((Math.min(d.breite, 40) - mp) / 2); d.figur = zs.map(zz => zz.map(([q, p]) => [q, mp - p + off]));
+    }
+    d.motivName = m.name;
     return;
   }
-  // Linienzug von der Achse weg und zurück, entlang der Achse fortschreitend (überschneidungsfrei)
+  if (zwei) {
+    // Linienzug im Viertel oben links: von der senkrechten zur waagerechten Achse, ohne Überschneidung
+    const qx = hw, qy = Math.floor(d.hoehe / 2), lo = stufe === "leicht" ? 1 : 2, hi = stufe === "knifflig" ? 4 : stufe === "leicht" ? 2 : 3;
+    const n = Math.max(1, Math.min(z(lo, hi), qx - 2, qy - 2));
+    const qs = mischen([...Array(Math.max(1, qx - 2)).keys()].map(i => i + 1)).slice(0, n).sort((a, b) => a - b);
+    const ps = mischen([...Array(Math.max(1, qy - 2)).keys()].map(i => i + 1)).slice(0, n).sort((a, b) => b - a);
+    if (stufe === "leicht") {
+      // Treppe aus Kästchenlinien
+      const pk = [[0, ps[0] + 1 > qy - 1 ? qy - 1 : ps[0] + 1]];
+      qs.forEach((q, i) => { pk.push([q, pk[pk.length - 1][1]], [q, ps[i + 1] ?? 0]); });
+      if (pk[pk.length - 1][1] !== 0) pk.push([pk[pk.length - 1][0], 0]);
+      d.figur = [pk]; return;
+    }
+    d.figur = [[[0, Math.min(qy - 1, (ps[0] || 1) + 1)], ...qs.map((q, i) => [q, ps[i] ?? 1]), [Math.min(qx - 1, (qs[qs.length - 1] || 1) + 1), 0]]];
+    return;
+  }
   const lang = d.achse === "senkrecht" ? d.hoehe : d.breite, kurz = d.achse === "senkrecht" ? hw : Math.floor(d.hoehe / 2);
-  const n = Math.min(z(3, 5), Math.max(2, lang - 1));
-  const ps = mischen([...Array(Math.max(1, lang - 1)).keys()].map(i => i + 1)).slice(0, n + 1).sort((x, y) => x - y);
-  pkte.push([0, ps[0]]);
-  for (let i = 1; i < ps.length - 1; i++) pkte.push([z(1, Math.max(1, kurz - 1)), ps[i]]);
-  pkte.push([0, ps[ps.length - 1]]);
-  d.figur = pkte;
+  d.figur = zufallsZug(lang, kurz, stufe);
 }
 baustein("punktfeld", {
   name: "Spiegeln und Zeichnen", kat: "mathe", such: "punktefeld geobrett karo symmetrie achse geometrie", ic: "M12 3v18M5 7h.01M5 12h.01M5 17h.01M8 9.5h.01M16 9.5h.01M19 7h.01M19 12h.01M19 17h.01",
-  neu: () => ({ anw: "Zeichne das Spiegelbild.", art: "karo", breite: 16, hoehe: 10, achse: "senkrecht", k: 5, modus: "spiegeln" }),
+  neu: () => ({ anw: "Zeichne das Spiegelbild.", art: "karo", breite: 16, hoehe: 12, achse: "senkrecht", k: 5, modus: "spiegeln", figurArt: "motiv", motiv: "", stufe: "mittel" }),
   anw: "Zeichne das Spiegelbild.",
   f: [{ t: "wahl", k: "art", l: "Raster", o: [["karo", "Karo"], ["punkte", "Punkte"]] }, { t: "wahl", k: "achse", l: "Spiegelachse", o: [["senkrecht", "Senkrecht"], ["waagerecht", "Waagerecht"], ["zwei", "Zwei Achsen"], ["keine", "Keine"]], gen: true },
     { t: "wahl", k: "modus", l: "Aufgabe", o: [["spiegeln", "Spiegelbild zeichnen"], ["finden", "Achse finden"]], gen: true, wenn: d => d.achse === "senkrecht" || d.achse === "waagerecht" },
+    { t: "wahl", k: "figurArt", l: "Figur", o: [["motiv", "Gegenstand"], ["zufall", "Zufällige Linien"]], gen: true, wenn: d => d.achse !== "keine" },
+    { t: "katwahl", k: "motiv", l: "Gegenstand", o: d => [["Zufällig", [["", "Passend zur Schwierigkeit"]]], ...[["leicht", "Leicht (nur Kästchenlinien)"], ["mittel", "Mittel (auch schräge Linien)"], ["knifflig", "Knifflig (viele Ecken, Teile ohne Achse)"]].map(([st, n]) => [n, motivListe(d.achse === "zwei", st).map(([k, m]) => [k, m.name])])], gen: true, wenn: d => d.achse !== "keine" && d.figurArt === "motiv" },
     { t: "zahl", k: "breite", l: "Breite (Kästchen)", min: 4, max: 40, step: 2, gen: true }, { t: "zahl", k: "hoehe", l: "Höhe (Kästchen)", min: 2, max: 40, step: 2, gen: true },
     { t: "wahl", k: "k", l: "Kästchen", o: [["5", "5 mm"], ["7", "7 mm"], ["10", "10 mm"]] }, { t: "wuerfel", wenn: d => d.achse !== "keine" }],
   gen: spiegelGen,
@@ -1084,7 +1207,7 @@ baustein("punktfeld", {
     if (d.achse === "zwei") {
       const ax = ox + Math.floor(bw / 2) * k, ay = Math.floor(d.hoehe / 2) * k;
       svg += S.linie(ax, -2, ax, H + 2, { d: .7, farbe: "#2d6cdf" }) + S.linie(ox - 2, ay, ox + W + 2, ay, { d: .7, farbe: "#2d6cdf" });
-      const zug = (sx, sy, farbe) => S.pfad((d.figur || []).map(([q, p], i) => (i ? "L" : "M") + r2(ax + sx * q * k) + " " + r2(ay + sy * p * k)).join(""), { farbe, d: .6 });
+      const zug = (sx, sy, farbe) => zuegeVon(d.figur).map(zz => S.pfad(zz.map(([q, p], i) => (i ? "L" : "M") + r2(ax + sx * q * k) + " " + r2(ay + sy * p * k)).join(""), { farbe, d: .6 })).join("");
       svg += zug(-1, -1, FARBE.tinte);
       if (c.loes) svg += zug(1, -1, L) + zug(-1, 1, L) + zug(1, 1, L);
       return { h: H, svg, zieh: { k: "hoehe", min: 2, max: 40, schritt: 2 * k, stufe: 2, genKleiner: true, name: "Höhe (Kästchen)" } };
@@ -1094,7 +1217,7 @@ baustein("punktfeld", {
       const achse = farbe => d.achse === "senkrecht" ? S.linie(ax, -2, ax, H + 2, { d: .7, farbe, strich: finden ? "2 1" : null }) : S.linie(ox - 2, ay, ox + W + 2, ay, { d: .7, farbe, strich: finden ? "2 1" : null });
       if (!finden) svg += achse("#2d6cdf"); else if (c.loes) svg += achse(L);
       const punkt = ([q, p], sp) => d.achse === "senkrecht" ? [ax + (sp ? q : -q) * k, p * k] : [ox + p * k, ay + (sp ? q : -q) * k];
-      const zug = (sp, farbe) => S.pfad((d.figur || []).map((pt, i) => { const [xx, yy] = punkt(pt, sp); return (i ? "L" : "M") + r2(xx) + " " + r2(yy); }).join(""), { farbe, d: .6 });
+      const zug = (sp, farbe) => zuegeVon(d.figur).map(zz => S.pfad(zz.map((pt, i) => { const [xx, yy] = punkt(pt, sp); return (i ? "L" : "M") + r2(xx) + " " + r2(yy); }).join(""), { farbe, d: .6 })).join("");
       svg += zug(false, FARBE.tinte);
       if (finden) svg += zug(true, FARBE.tinte); else if (c.loes) svg += zug(true, L);
     }
@@ -1309,6 +1432,7 @@ const STUFEN = {
   uhr: { leicht: { genau: "halb" }, mittel: { genau: "viertel" }, knifflig: { genau: "minute" } },
   geld: { leicht: { max: 10, cent: false }, mittel: { max: 20, cent: true }, knifflig: { max: 200, cent: true } },
   zwanzigerfeld: { leicht: { feld: "10" }, mittel: { feld: "20" }, knifflig: { feld: "100" } },
+  punktfeld: { leicht: { motiv: "" }, mittel: { motiv: "" }, knifflig: { motiv: "" } },
   rechentabelle: { leicht: { op: "+", max: 10, maxL: 10 }, mittel: { op: "·", max: 10, maxL: 10 }, knifflig: { op: "·", max: 1000, maxL: 10 } },
 };
 for (const [typ, st] of Object.entries(STUFEN)) AB.B[typ].stufen = st;

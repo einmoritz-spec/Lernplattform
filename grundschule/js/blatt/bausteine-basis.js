@@ -85,9 +85,10 @@ baustein("aufgabe", {
 /* Lösungstext auf Linien setzen */
 function loesAufLinien(text, L, art, c) {
   const size = Math.min(c.size, lineaturGroesse(art, c.fam, c.size));
-  return AB.umbrechen(ohneAuszeichnung(text), c.w - 3, { fam: c.fam, size }).map((t, i) => {
+  const x0 = L.x0 || 0;
+  return AB.umbrechen(ohneAuszeichnung(text), c.w - 3 - x0, { fam: c.fam, size }).map((t, i) => {
     const g = L.grund[i] ?? (L.grund[L.grund.length - 1] + (i - L.grund.length + 1) * L.l.raster);
-    return txt(1.5, g, t, { fam: c.fam, size, farbe: FARBE.loes });
+    return txt(x0 + 1.5, g, t, { fam: c.fam, size, farbe: FARBE.loes });
   }).join("");
 }
 AB.loesAufLinien = loesAufLinien;
@@ -103,16 +104,17 @@ baustein("linien", {
   render(d, c) {
     const art = linArt(d, c), L0 = LINEATUR[art];
     const size = lineaturGroesse(art, c.fam, c.size);
-    const textZeilen = d.modus !== "leer" && d.text ? AB.umbrechen(d.text, c.w - 3, { fam: c.fam, size }) : [];
+    const x0 = L0.sys && AB.hausAn(art) && c.w >= 45 ? L0.sys[1] * 1.5 + 1.2 : 0;
+    const textZeilen = d.modus !== "leer" && d.text ? AB.umbrechen(d.text, c.w - 3 - x0, { fam: c.fam, size }) : [];
     const schritt = d.modus === "abschreiben" ? 2 : 1;
     const z = Math.max(d.z, textZeilen.length * schritt);
     const L = lineatur(art, c.w, z);
     let svg = L.svg;
     textZeilen.forEach((t, i) => {
       const g = L.grund[i * schritt]; if (g == null) return;
-      svg += txt(1.5, g, t, { fam: c.fam, size, farbe: d.modus === "nachspuren" ? "#b6bcc4" : FARBE.tinte });
+      svg += txt(L.x0 + 1.5, g, t, { fam: c.fam, size, farbe: d.modus === "nachspuren" ? "#b6bcc4" : FARBE.tinte });
     });
-    if (d.modus === "nachspuren" && textZeilen.length) for (let i = textZeilen.length; i < z; i++) { const t = textZeilen[i % textZeilen.length]; svg += txt(1.5, L.grund[i], t, { fam: c.fam, size, farbe: "#b6bcc4" }); }
+    if (d.modus === "nachspuren" && textZeilen.length) for (let i = textZeilen.length; i < z; i++) { const t = textZeilen[i % textZeilen.length]; svg += txt(L.x0 + 1.5, L.grund[i], t, { fam: c.fam, size, farbe: "#b6bcc4" }); }
     return { h: L.h, svg, br: L.grund.map((_, i) => (i + 1) * L0.raster), zonen: [{ t: "lin", k: "lin", x: 0, y: 0, w: c.w, h: L.h }], zieh: { k: "z", min: 1, max: 40, schritt: L0.raster, name: "Zeilen" } };
   },
 });
