@@ -1,0 +1,137 @@
+---
+titel: Färbe-, Faser- und Ölpflanzen
+bereich: anbau
+klassen: 3, 4
+kurz: Mit Pflanzen färben, Fasern aus Brennnesseln gewinnen und Öl aus Samen: Nutzpflanzen für den Schulgarten.
+lehrplan: th26-sg-4, th10-sg-2
+bild: schulgarten/faerben.svg
+laender: th
+buch: lkb 105–107 | mat 4.27
+schlagworte: Färbepflanzen, Naturfarben, Färben, Beizen, Flotte, Färberröte, Krapp, Saflor, Färberwaid, Färbergarten, Faserpflanzen, Brennnessel, Fasernessel, Saat-Lein, Ölpflanzen, Sonnenblume, Raps, Olive, Fettfleckprobe, Wolle, Baumwolle
+---
+## Sachinfo
+### Färben mit Pflanzenfarben [[lkb 105]]
+Das Färben mit Pflanzenfarben ist **so alt wie die Menschheit**. Blüten und Früchte, aber auch Wurzeln, Stängel, Rinde und Blätter enthalten **Farbstoffe und Pigmente** in unterschiedlicher Zusammensetzung. Es können ganz unterschiedliche Farbtöne gewonnen werden, je nachdem, welcher Stoff und welches Farbbad (**Flotte**) verwendet wird.
+
+### Färbepflanzen anbauen [[lkb 105–106]]
+Der Anbau von Färbepflanzen ist eine **anspruchsvolle Aufgabe**.
+- Die **Bodenansprüche** sind sehr unterschiedlich, deshalb können nicht alle in das gleiche Beet gepflanzt werden.
+- Zum Färben wird eine **große Menge** an Pflanzen benötigt, es müssen also viele angebaut werden.
+- Teilweise dauert es **sehr lange**, bis die Pflanzen zum Färben verwendet werden können: Die **Färberröte (Krapp)** muss drei Jahre wachsen, bevor die Wurzeln geerntet werden. Nach einem Jahr Lagerung kann man sie zum Färben verwenden.
+- Im Zusammenhang mit **ökologischer Textilproduktion** gewinnen Naturfarben zunehmend an Bedeutung.
+
+### Färbepflanzen und ihre Namen [[lkb 106]]
+Bei vielen Färbepflanzen geben die deutschen und die wissenschaftlichen Namen einen Hinweis auf die Verwendung oder die Farbe. Historisch wurde „Tinktur“ auch für „Färbung“ oder „Farbe“ verwendet, lateinisch „luteus“ bedeutet „gelb“.
+| Deutscher Name | Wissenschaftlicher Name |
+|---|---|
+| Färberwaid | Isatis tinctoria |
+| Echte Färberröte (Färber-Krapp) | Rubia tinctorum |
+| Färber-Ginster | Genista tinctoria |
+| Färber-Hundskamille | Anthemis tinctoria |
+| Färber-Distel (Saflor) | Carthamus tinctorius |
+| Färber-Scharte | Serrulata tinctoria |
+| Färber-Resede (Färber-Wau) | Reseda luteola |
+| Färber-Knöterich | Persicaria tinctoria |
+| Färber-Meier | Asperula tinctoria |
+
+### Stoffe zum Färben [[lkb 106]]
+Baumwolle, Wolle und Seide eignen sich unterschiedlich gut zum Färben.
+- **Baumwolle, Leinen und Nessel** bestehen aus pflanzlichen **Zellulosefasern**.
+- **Wolle und Seide** sind Fasern tierischen Ursprungs und aus **Eiweiß** aufgebaut.
+- In der Regel werden Stoffe vor dem Färben **vorbehandelt (gebeizt)**, damit die Färbung von Dauer ist.
+
+### Ein einfaches Färbeverfahren [[lkb 106]]
+Zum Färben von **100 g Stoff** werden etwa **400 g Pflanzenteile** benötigt.
+1. Die Pflanzenteile zerkleinern und **über Nacht in Wasser einweichen**.
+2. Den Auszug am nächsten Tag etwa **1 Stunde kochen**, abkühlen lassen und **durchsieben**.
+3. Den vorgebeizten Stoff in der Flotte **langsam erhitzen** und je nach Stoffart bei gleichbleibender Temperatur **1 Stunde färben**.
+4. Nach dem Abkühlen den Stoff **auswaschen** und so lange spülen, bis das ablaufende Wasser klar ist.
+5. Den Färbevorgang **wiederholen**, bis der gewünschte Farbton erreicht ist.
+Die Beize kann auch direkt mit dem Farbsud gemischt werden, dann entfällt das Vorbeizen.
+
+### Färbergärten [[lkb 106]]
+Der Essener Künstler Peter Reichenbach gründete 2006 die Initiative **„sevengardens“**, die inzwischen weltweit vernetzt ist. Im Projekt werden Färbergärten angelegt und aus den Pflanzen Naturfarben hergestellt.
+- Dabei lassen sich **ökologische und wirtschaftliche Zusammenhänge** spielerisch und ästhetisch vermitteln.
+- Gefärbt werden Tinte, Stoffe, Kosmetika oder Ähnliches, auch Nahrungsmittel wie Tee.
+- Die Färbergärten sind ein leicht durchführbares Modellprojekt zur **Partizipation**, wie sie die Bildung für nachhaltige Entwicklung fordert.
+
+### Faserpflanzen [[lkb 106–107]]
+Die meisten heute genutzten Faserpflanzen wie Baumwolle können **bei uns nicht angebaut** werden.
+- **Hanf** scheidet im Schulgarten aus gesetzlichen Gründen aus, obwohl er als Faserhanf landwirtschaftlich angebaut wird.
+- **Saat-Lein** (Linum usitatissimum) hat in letzter Zeit wieder an Bedeutung gewonnen. Er ist aber schwierig zu verarbeiten und eignet sich im Schulgarten in erster Linie als **Blickfang**.
+- Im schulischen Bereich kann die **Große Brennnessel** (Urtica dioica) für die Fasergewinnung verwendet werden. Aus einer besonderen Zuchtform, der **Fasernessel**, wird noch heute Nesselgewebe hergestellt. [[mat 4.27]]
+
+### Ölpflanzen [[lkb 107]]
+Samen oder Früchte vieler Kulturpflanzen werden zur Ölproduktion verwendet, zum Beispiel von **Saat-Lein, Sonnenblume, Raps, Färberdistel (Saflor), Walnuss und Olive**.
+- Die Ölgewinnung ist in der Regel **sehr aufwändig** und erfordert hochwertige Pressen. Die Ausbeute ist eher gering: **5 kg Sonnenblumenkerne ergeben höchstens einen Liter Öl.**
+- Im Schulgarten können Beete mit **Saat-Lein, Raps, Saflor und Sonnenblumen** angelegt werden. **Oliven** lassen sich im Kübel kultivieren.
+- Der Ölgehalt von Früchten oder Samen lässt sich mit einer einfachen **Fettfleckprobe** nachweisen.
+
+## Typische Fehler
+- Baumwolle bestehe wie Wolle aus Eiweiß. Baumwolle besteht aus Zellulosefasern, Wolle und Seide aus Eiweiß. [[lkb 106]]
+- Man könne alle Färbepflanzen in dasselbe Beet setzen. Die Bodenansprüche sind sehr unterschiedlich. [[lkb 105]]
+- Färberröte könne man schon im ersten Jahr zum Färben ernten. Sie muss drei Jahre wachsen und wird nach einem Jahr Lagerung verwendet. [[lkb 106]]
+- Man könne Baumwolle im Schulgarten anbauen. Sie wächst bei uns nicht. [[lkb 106]]
+- Aus Sonnenblumenkernen gewinne man viel Öl. 5 kg Kerne ergeben höchstens einen Liter. [[lkb 107]]
+
+## Für Kinder
+Mit **Pflanzen kann man färben**: Blüten, Blätter, Wurzeln und Rinde enthalten Farben. Man kocht die Pflanzenteile aus und legt einen Stoff in die Farbbrühe. Aus der **Brennnessel** kann man Fasern gewinnen, und aus **Sonnenblumenkernen** wird Öl. Das ist viel Arbeit: Für einen Liter Öl braucht man mindestens 5 kg Kerne. **Beim Kochen hilft immer ein Erwachsener.**
+
+## Bilder
+![Saflor (Färberdistel)](schulgarten/faerbe/saflor.png)
+![Mit Naturfarben gefärbte Wolle](schulgarten/faerbe/gefaerbte-wolle.png)
+![Blüten vom Saat-Lein](schulgarten/faerbe/saat-lein-blueten.png)
+
+## Aufgaben
+- ★ Woraus bekommt man Pflanzenfarben? => aus Blüten, Früchten, Wurzeln, Stängeln, Rinde und Blättern
+- ★ Nenne zwei Ölpflanzen. => z. B. Sonnenblume, Raps, Saat-Lein, Saflor, Olive
+- ★ Aus welcher Pflanze kann man im Schulgarten Fasern gewinnen? => aus der Großen Brennnessel
+- ★★ Wie heißt das Farbbad beim Färben? => Flotte
+- ★★ Warum werden Stoffe vor dem Färben gebeizt? => Die Färbung soll von Dauer sein.
+- ★★ Wie viel Pflanzenmaterial braucht man für 100 g Stoff? => etwa 400 g
+- ★★ Woraus bestehen Baumwolle und Leinen, woraus Wolle und Seide? => Baumwolle und Leinen aus Zellulosefasern, Wolle und Seide aus Eiweiß
+- ★★ Wie weist man Öl in Samen nach? => mit der Fettfleckprobe: Samen quetschen und auf Papier verreiben
+- ★★★ Warum ist der Anbau von Färbepflanzen anspruchsvoll? => unterschiedliche Bodenansprüche, große Mengen nötig, manche brauchen Jahre bis zur Ernte
+- ★★★ Wie lange dauert es bei der Färberröte bis zum Färben? => drei Jahre Wachstum und ein Jahr Lagerung der Wurzeln
+- ★★★ Warum lohnt sich der Anbau von Saat-Lein im Schulgarten vor allem als Blickfang? => Er ist schwierig zu verarbeiten.
+- ★★★ Welche Rolle spielen Färbergärten für die Bildung? => Sie vermitteln ökologische und wirtschaftliche Zusammenhänge und fördern Partizipation.
+
+## Versuche
+### Fettfleckprobe [[lkb 107]]
+Früchte oder Samen quetschen und auf einem Papier verreiben. Ein Fettfleck zeigt, dass Öl enthalten ist.
+
+### Mit Pflanzen färben [[lkb 106]]
+Nach dem einfachen Färbeverfahren: Pflanzenteile zerkleinern, über Nacht einweichen, kochen, durchsieben und vorgebeizten Stoff darin färben.
+
+### Fasern aus Brennnesseln [[mat 4.27]]
+Stängel trocknen, in Sodalösung kochen, Rinde vom Holzteil trennen, mit Natronlauge im Schnellkochtopf kochen, spülen, trocknen und versuchen, die Fasern zu kämmen oder zu verspinnen. Das Material verlangt Vorsichtsmaßnahmen: Schutzbrille, Schutzkleidung und Handschuhe.
+
+## Unterrichtsideen
+- **Schaubeet mit Färbepflanzen** anlegen und der Frage nachgehen, womit und wie früher gefärbt wurde. [[lkb 106]]
+- **Geschichte lesen:** Tuchmacher, Schönfärber und das Blaumachen, das aus der Waidfärberei stammt. [[lkb 106]]
+- **Färbergarten** nach dem Vorbild von „sevengardens“. [[lkb 106]]
+- **Beete mit Ölpflanzen** anlegen, Olive im Kübel ziehen. [[lkb 107]]
+- **Fasernessel und Nesselgewebe** erkunden. [[lkb 107]]
+- **Ernte-Vergleich:** Wie viel Öl steckt in 5 kg Sonnenblumenkernen? [[lkb 107]]
+- **Wolle in Naturfarben** färben und filzen. [[ohne Beleg]]
+
+## Spiele und Methoden
+- **Farben-Memory** mit Pflanze und Farbe. [[ohne Beleg]]
+- **Namen deuten:** Was verraten „Färber-“ und „tinctoria“ über die Pflanze? [[lkb 106]]
+
+## Differenzierung
+- **Hilfen:** Bildkarten der Pflanzen, Wörterkasten, Färbeablauf als Bildfolge.
+- **Fördern:** Pflanzenteile sammeln, einen Stoffstreifen färben, Fettfleckprobe machen.
+- **Fordern:** Stoffarten vergleichen, Mengen berechnen, Anbaubedingungen der Färbepflanzen erkunden.
+- **Sicherheit:** Kochen, Lauge und Schnellkochtopf bei der Fasergewinnung sind Sache von Erwachsenen. [[ohne Beleg]]
+
+## Wortschatz
+- Färbepflanze: Pflanze, aus der man Farbe gewinnt
+- Flotte: Farbbad zum Färben
+- Beizen: Stoff vorbehandeln, damit die Färbung hält
+- Zellulose: Stoff, aus dem pflanzliche Fasern bestehen
+- Faserpflanze: Pflanze, aus der man Fasern gewinnt
+- Fasernessel: besondere Zuchtform der Brennnessel für Nesselgewebe
+- Ölpflanze: Pflanze, aus deren Samen oder Früchten Öl gepresst wird
+- Fettfleckprobe: Test, der Fett in Samen zeigt
+- Färbergarten: Garten mit Pflanzen zum Färben
