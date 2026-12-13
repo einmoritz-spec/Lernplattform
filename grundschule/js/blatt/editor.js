@@ -821,6 +821,13 @@ function presetBaustein(id) {
 }
 /* Unterthemen je Fach (Kompetenzbereiche nach den Bildungsstandards bzw. Lehrplänen); nicht Zugeordnetes landet unter „Weitere“ */
 const UNTER = {
+  sache: [
+    ["Untersuchen und Forschen", ["forscherbogen", "beobachtung", "stromkreis"]],
+    ["Ordnen und Darstellen", ["beschriften", "kreislauf", "zeitleiste", "gruppen", "venn", "wissen"]],
+    ["Raum und Orientierung", ["karte"]],
+    ["Zusammen leben", ["meinung"]],
+    ["Steckbriefe", ["steckbrief"]],
+  ],
   mathe: [
     ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "ziffernkarten", "werbinich", "bruchteile"]],
     ["Rechnen", ["paeckchen", "rechenstrich", "rechentabelle", "schriftlich"]],
