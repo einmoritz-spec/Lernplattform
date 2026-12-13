@@ -406,6 +406,14 @@ function schrittweise(st, bekannt) {
   }
   return k.size === st * (st + 1) / 2;
 }
+const mauerRegeln = st => {
+  const R = [];
+  for (let r = 1; r < st; r++) for (let c = 0; c < st - r; c++) {
+    const a = `${r - 1},${c}`, b = `${r - 1},${c + 1}`, t = `${r},${c}`;
+    R.push(w => w[a] != null && w[b] != null ? [[t, w[a] + w[b]]] : w[t] != null && w[a] != null ? [[b, w[t] - w[a]]] : w[t] != null && w[b] != null ? [[a, w[t] - w[b]]] : null);
+  }
+  return R;
+};
 const binom = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - k + i) / i; return r; };
 baustein("zahlenmauer", {
   name: "Zahlenmauer", kat: "mathe", ic: "M4 20h16M4 15h16M7 10h10M10 5h4M4 15v5M12 15v5M20 15v5M8 10v5M16 10v5M7 10v0M10 5v5M14 5v5",
@@ -417,12 +425,28 @@ baustein("zahlenmauer", {
     { t: "katwahl", k: "stein", l: "Veränderung", o: [["Grundsteine", [["links", "Linker Grundstein wächst"], ["mitte", "Mittlerer Grundstein wächst"], ["rechts", "Rechter Grundstein wächst"], ["alle", "Alle Grundsteine wachsen"], ["gegen", "Links wächst, rechts schrumpft"], ["mittegegen", "Mitte wächst, außen schrumpfen (3 Stufen)"]]]], gen: true, wenn: d => d.aufbau === "entdecken" },
     { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["5", "5"], ["10", "10"]], gen: true, wenn: d => d.aufbau === "entdecken" },
     { t: "zahl", k: "ziel", l: "Deckstein", min: 3, max: 10000, gen: true, wenn: d => d.aufbau === "ziel" },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
-  gen: mauerGen,
-  zahlSperre: d => !!d.aufbau && d.aufbau !== "zufall",
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, ...AB.FRAGE_FELDER(),
+    { t: "knopf", a: "leeren", l: "Alle Steine leeren – selbst eintragen" }, { t: "knopf", a: "restZufall", l: "Rest ergänzen (Zufall)", wenn: d => d.eigen }, { t: "wuerfel" }],
+  gen: d => { delete d.eigen; mauerGen(d); },
+  aktion: {
+    leeren(d) { if (!d.items) mauerGen(d); d.eigen = true; d.aufbau = "zufall"; d.items.forEach(m => { m.eig = {}; delete m.zus; }); },
+    restZufall(d) {
+      d.items?.forEach(m => {
+        if (!m.eig) return; const st = m.reihen[0].length, R = mauerRegeln(st), alle = m.reihen.flatMap((r, ri) => r.map((_, ci) => `${ri},${ci}`));
+        const frei = Array.from({ length: st }, (_, c) => `0,${c}`), hi = Math.max(3, Math.floor((d.max || 20) / 2 ** (st - 1)));
+        const ex = AB.ergaenzeZufall(R, m.eig, frei, 1, hi, alle); if (ex) m.zus = ex;
+      });
+    },
+  },
+  zahlSperre: d => !d.eigen && !!d.aufbau && d.aufbau !== "zufall",
   /* Stein ändern: ein Grundstein darunter gleicht die Differenz aus, alles darüber rechnet sich neu */
   zahlEdit(d, [i, ri, ci], v) {
     const m = d.items?.[i]; if (!m || !Number.isInteger(v) || v < 0) return false;
+    if (m.eig) {
+      const alt = m.eig[`${ri},${ci}`], neu = { ...m.eig, [`${ri},${ci}`]: v }, E = AB.propagiere(mauerRegeln(m.reihen[0].length), { ...neu, ...(m.zus || {}) });
+      if (E.konflikt) return false;
+      m.eig = neu; void alt; return true;
+    }
     const st = m.reihen[0].length, unten = [...m.reihen[0]], delta = v - m.reihen[ri][ci];
     if (ri === 0) unten[ci] = v;
     else {
@@ -442,12 +466,15 @@ baustein("zahlenmauer", {
     let svg = "";
     d.items.forEach((m, i) => {
       const p = R.pos(i), ox = p.x + (R.zw - mw) / 2, oy = p.z * (mh + gap);
-      m.reihen.forEach((r, ri) => r.forEach((v, ci) => {
-        const xx = ox + ci * bw + ri * bw / 2, yy = oy + mh - (ri + 1) * bh;
+      const E = m.eig ? AB.propagiere(mauerRegeln(m.reihen[0].length), { ...m.eig, ...(m.zus || {}) }) : null;
+      const reihen = E ? m.reihen.map((r, ri) => r.map((_, ci) => E.werte[`${ri},${ci}`] ?? null)) : m.reihen, sichtM = E ? Object.keys(m.eig) : m.sicht;
+      reihen.forEach((r, ri) => r.forEach((v, ci) => {
+        const xx = ox + ci * bw + ri * bw / 2, yy = oy + mh - (ri + 1) * bh, key = `${ri},${ci}`;
         svg += S.rect(xx, yy, bw, bh, { d: .35 });
-        const zeig = m.sicht.includes(`${ri},${ci}`);
+        const zeig = sichtM.includes(key);
         AB.txMeta({ z: [i, ri, ci] });
-        if (zeig || c.loes) svg += txt(xx + bw / 2, yy + bh * .7, zahl(v), { fam: c.fam, size: Math.min(c.size, bh * .62 / PT), anchor: "mitte", farbe: zeig ? FARBE.tinte : L });
+        if (zeig || (c.loes && v != null)) svg += txt(xx + bw / 2, yy + bh * .7, zahl(v), { fam: c.fam, size: Math.min(c.size, bh * .62 / PT), anchor: "mitte", farbe: zeig ? FARBE.tinte : L });
+        else if (E) { AB.txMeta({ z: [i, ri, ci], leer: true }); svg += txt(xx + bw / 2, yy + bh * .7, "0", { fam: c.fam, size: Math.min(c.size, bh * .62 / PT), anchor: "mitte", farbe: "transparent" }); }
         AB.txMeta(null);
       }));
     });

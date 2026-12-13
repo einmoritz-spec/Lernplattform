@@ -498,6 +498,28 @@ function elementFlaechen(r) {
   for (let i = 0; i < R.n; i++) { const x0 = (i % R.sp) * (R.zw + R.abstand), z = Math.floor(i / R.sp); sv += `<rect data-item="${i}" x="${r2(x0)}" y="${r2(z * (zeile || 0))}" width="${r2(R.zw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0"/>`; }
   return { ...r, svg: sv + r.svg };
 }
+/* Selbst eintragen: eigene Zahlen setzen, der Rest wird aus den Regeln ergänzt (Regel = Funktion, die aus bekannten Werten neue ableitet) */
+function propagiere(regeln, eig) {
+  const w = { ...eig }; let neu = true, n = 0, konflikt = null;
+  while (neu && n++ < 60) {
+    neu = false;
+    for (const r of regeln) for (const [k, v] of r(w) || []) {
+      if (!Number.isFinite(v) || !Number.isInteger(v) || v < 0) { konflikt ||= k; continue; }
+      if (w[k] == null) { w[k] = v; neu = true; } else if (w[k] !== v) konflikt ||= k;
+    }
+  }
+  return { werte: w, konflikt, voll: null };
+}
+/* zufällig ergänzen: freie Felder mit Zufallszahlen belegen, bis alle Regeln aufgehen */
+function ergaenzeZufall(regeln, eig, freie, lo, hi, alle, pruefen) {
+  for (let t = 0; t < 200; t++) {
+    const extra = {};
+    for (const k of mischen(freie)) if (eig[k] == null) extra[k] = zufall(lo, hi);
+    const E = propagiere(regeln, { ...eig, ...extra });
+    if (!E.konflikt && alle.every(k => E.werte[k] != null) && (!pruefen || pruefen(E.werte))) return extra;
+  }
+  return null;
+}
 /* sichere Berechnung einfacher Rechenausdrücke (für eigene Päckchen) */
 function rechne(a) {
   const s = String(a).replace(/\s/g, "").replace(/[·×x*]/g, "*").replace(/[:÷]/g, "/").replace(/[−–]/g, "-").replace(/(\d)\.(\d{3})/g, "$1$2").replace(/,/g, ".");
@@ -506,6 +528,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+return { propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
 })();
