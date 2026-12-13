@@ -826,3 +826,5 @@ body.ab-zieht-hoehe .ab-lgriff::before{display:none}
 .ab-lgriff:hover + .ab-lfl,.ab-lgriff:active + .ab-lfl{opacity:1}
 @media (pointer:coarse){.ab-lgriff{width:64px;height:30px;margin-top:-8px}.ab-lgriff::after{width:34px;height:5px}.ab-lgriff.aktiv::before{display:none}}
 @media print{.ab-lgriff,.ab-lfl{display:none}}
+.ab-unterkat{margin-left:10px}
+.ab-unterkat>.ab-kat-kopf{font-weight:700;font-size:12.5px;padding:5px 6px}
