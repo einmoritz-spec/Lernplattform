@@ -2,92 +2,241 @@
 titel: Kräuter und Wildpflanzen
 bereich: anbau
 klassen: 1, 2, 3, 4
-kurz: Küchenkräuter mit allen Sinnen erleben, Wildkräuter kennen und sicher bestimmen.
+kurz: Küchenkräuter anbauen, Kräuterspirale und Kräuterturm bauen, Düfte erforschen, Wildpflanzen kennen und Giftpflanzen sicher unterscheiden.
 lehrplan: th26-sg-4, th26-sg-6, th10-sg-2
 bild: schulgarten/kraeuter.svg
 laender: th
-schlagworte: Kräuter, Schnittlauch, Petersilie, Minze, Pfefferminze, Melisse, Thymian, Salbei, Basilikum, Dill, Kräuterspirale, Wildkräuter, Löwenzahn, Brennnessel, Gänseblümchen, Giersch, Duft, Tee
+buch: lkb 90–98, 115–119 | mat 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12
+schlagworte: Kräuter, Schnittlauch, Petersilie, Pfefferminze, Zitronenmelisse, Thymian, Salbei, Rosmarin, Lavendel, Basilikum, Dill, Pesto, ätherisches Öl, Öldrüsen, Kräuterspirale, Kräuterturm, Mittelmeerkräuter, Wildpflanzen, Unkraut, Zeigerpflanzen, Giersch, Vogelmiere, Bärlauch, Giftpflanzen, Duft, Tee
 ---
 ## Sachinfo
-**Kräuter** sind Pflanzen, deren Blätter, Blüten oder Samen wir zum Würzen, für Tee oder als Heilmittel nutzen. Viele enthalten duftende **ätherische Öle**.
+### Kräuter: ein Wort, zwei Bedeutungen [[lkb 92]]
+Botanisch sind Kräuter alle **nicht oder nur wenig verholzten Pflanzen**, deren oberirdische Teile im Herbst oder Winter absterben. Im Alltag und im Garten meint man damit Pflanzen, die man **nutzt**. Dazu gehören:
+- **einjährige** wie Borretsch, Dill und Kresse
+- **zweijährige** wie Kümmel, Fenchel und Petersilie
+- **mehrjährige Stauden** wie Dost, Estragon, Liebstöckel und Meerrettich
+- **Zwergsträucher** wie Rosmarin, Thymian, Salbei und Lavendel
+- in der Küche auch Teile von Sträuchern und Bäumen, z. B. Lorbeerblätter und Wacholderbeeren
 
-### Kräuter im Schulgarten
-| Kraut | Nutzung |
-|---|---|
-| Schnittlauch | Quark, Brot, Salat |
-| Petersilie | Salate, Soßen |
-| Pfefferminze, Zitronenmelisse | Tee, Getränke |
-| Thymian, Salbei | Würzen, Tee bei Halsweh |
-| Dill | Gurkensalat |
-| Basilikum | Tomaten, Pesto (braucht Wärme) |
-| Oregano, Rosmarin | Würzen |
+### Warum Kräuter im Schulgarten? [[lkb 91–92]]
+Kräuter sind sehr vielfältig in Arten, Sorten, Standortansprüchen, Kulturformen und Nutzung. Sie eignen sich **hervorragend für Schulgartenanfänger**: Sie sind erschwinglich, brauchen wenig Platz und bereichern Unterricht, Küche und Schulbasar. Man kann sie leicht selbst vermehren und so **generative und vegetative Vermehrung** unterscheiden lernen. Das erfüllt wichtige Nachhaltigkeitskriterien.
+- Arten aus wärmeren Gebieten zieht man im zeitigen Frühjahr in Töpfen oder Schalen vor, oder vermehrt sie durch Teilung, Ableger oder Stecklinge.
+- Arten gemäßigter Klimate wie Gartenkresse oder Dill sät man meist direkt ins Beet.
 
-**Mehrjährig**: Schnittlauch, Thymian, Salbei, Minze. **Einjährig**: Basilikum, Dill. Mittelmeerkräuter (Thymian, Salbei, Rosmarin) mögen Sonne und trockenen Boden, Minze und Petersilie eher feuchten Boden. Eine **Kräuterspirale** bietet beides auf kleiner Fläche. Minze wuchert – am besten im Topf oder mit Wurzelsperre pflanzen.
+### Ausgewählte Kräuter im Überblick [[lkb 94–95]]
+| Kraut | Lebensdauer | Standort | Verwendung |
+|---|---|---|---|
+| Schnittlauch | Zwiebelpflanze | wechselfeucht, sonnig | Frischkäse, Salate, Gemüse |
+| Petersilie | zweijährig | frisch | milde Kräuterbeilage zu vielen Gerichten |
+| Dill | einjährig | frisch bis mäßig trocken | Gurken, Fisch; Futterpflanze für Schwalbenschwanz-Raupen |
+| Basilikum | meist einjährig | frisch, sonnig | roh, Soßen, Pizza; Lichtkeimer |
+| Gartenkerbel | einjährig | frisch, halbschattig | Suppen, Salate, „Frankfurter Grüne Soße“ |
+| Pfefferminze | Staude | frisch, sonnig | Tee; wanderndes Rhizom, Teilung im Herbst oder Frühjahr |
+| Zitronenmelisse | Staude | frisch, sonnig | Tee, Desserts; Bienenweide |
+| Liebstöckel | Staude | frisch | Suppenwürze („Maggikraut“) |
+| Echte Kamille | einjährig | frisch | Blüten für Tee |
+| Majoran | einjährig | frisch, sonnig | Fleischgerichte, Wurst |
+| Thymian | Staude, verholzend | sonnig, mäßig trocken | Fleisch, Soßen; Stecklinge im Sommer |
+| Salbei | Halbstrauch | sonnig, mäßig trocken | Fleisch, Tee, Gurgelmittel |
+| Rosmarin | Halbstrauch | sonnig, mäßig trocken | zu Fleisch und Kartoffeln; nur bedingt winterhart |
+| Lavendel | Staude, verholzend | sonnig, mäßig trocken | Duftkissen, Bäder, Parfüm; Stecklinge im Sommer |
 
-### Verwendung
-Kräuterquark, Kräutersalz, Tee (Minze, Melisse, Kamille), Kräuteröl, Kräuterbutter, **Duftsäckchen**. Trocknen: kühl, luftig, im Schatten.
+- **Petersilie** sät man nicht mehrfach an derselben Stelle aus.
+- **Knoblauch**: Brutzwiebeln oder Zehen werden im Herbst gesteckt.
+- **Rosmarin** ist nur bedingt winterhart, **Lorbeer** nicht winterhart (Kübel).
 
-### Wildpflanzen
-Viele „Unkräuter“ sind essbar und wichtig für Insekten: **Löwenzahn**, **Gänseblümchen**, **Brennnessel** (Futter für Raupen von Tagpfauenauge und Kleinem Fuchs), **Giersch**, Spitzwegerich, Knoblauchsrauke, Sauerampfer, Bärlauch. Aber: Es gibt giftige Doppelgänger (Bärlauch und Maiglöckchen/Herbstzeitlose!). **Nur essen, was ein Erwachsener sicher bestimmt hat.** Keine Pflanzen vom Straßenrand oder wo Hunde laufen.
+### Kräutertürme und Reihen [[lkb 93]]
+Traditionell wachsen Kräuter in einem Kräutergarten mit mehreren Beeten, **hohe Arten hinten, niedrige am Weg**. Für größere Mengen legt man lange Reihen an. Bei wenig Platz baut man einen **Kräuterturm** aus Töpfen.
+- Mehrere Blumentöpfe in unterschiedlicher Größe: jeden halb mit Pflanzerde füllen, den nächst kleineren daraufsetzen, wieder halb füllen und so weiter.
+- Zum Schluss alle Töpfe bis zum Rand füllen und bepflanzen.
+- In jeder Etage muss ein **Pflanzstreifen von mindestens 8 cm** bleiben, damit die Wurzeln Platz haben.
 
-### Wildpflanzen und Tiere
-Brennnessel ist Nahrung für Raupen (Tagpfauenauge, Kleiner Fuchs). **Wildkräuter** bieten Nektar und Samen. Eine **wilde Ecke** im Garten fördert Artenvielfalt.
+### Die Kräuterspirale [[lkb 93–97]]
+Das schneckenartig gewendelte Beet ist **äußerst beliebt**: Es sieht dekorativ aus, bietet auf kleiner Fläche viele Lernmöglichkeiten, braucht wenig Pflege, und frische Kräuter sind immer verfügbar. Auf engstem Raum entstehen sehr verschiedene Lebensbedingungen, vom **Feucht- bis zum Trockenstandort**. So kann man die Abhängigkeit einer Pflanze von ihrem Standort und ihre Angepasstheit unmittelbar erkunden.
+- **Standort:** sonnig und windgeschützt. Die wichtigste Größe ist die Sonneneinstrahlung. Die Trockenmauern sollen möglichst lange besonnt werden, um viel Wärme zu speichern.
+- **Größe:** mindestens **2,50 m Durchmesser** und mindestens **70 cm Höhe**, damit verschiedene Feuchtegrade entstehen. Grundfläche ca. 6 m².
+- **Ausrichtung:** Die „Nordhälfte“ liegt im Schatten der südlichen Teile und erwärmt sich weniger. Im Süden stehen die **wärmebedürftigen Arten der Mittelmeerländer**, im Norden Arten des gemäßigten Klimas.
+- **Teich:** Ein „Miniteich“ aus Maurerkübel, kleiner Teichwanne oder Teichfolie liegt am Fuß der Spirale. Dort wachsen **Brunnenkresse** und **Wasserminze** in einer ca. 15 cm dicken Sandschicht. Eine **„Rettungsrampe“**, z. B. ein Stein, verhindert, dass Insekten oder andere Tiere ertrinken.
 
-### Kräuterspirale
-Eine Spirale aus Steinen mit **verschiedenen Standorten** (trocken-sonnig oben, feucht-schattig unten, mit Teich). Auf wenig Platz viele Kräuter.
+### Kräuterspirale bauen [[lkb 96–97]]
+**Material** für 2,5 m Durchmesser und 0,7 m Höhe: ca. 1,5 t mittelgroße Bruchsteine, ca. 1 m³ Bauschutt oder Schotter, ca. ¼ m³ Sand, ca. ½ m³ komposthaltige Erde, ein Maurerkübel (ca. 80 cm) oder eine Teichwanne oder ca. 4 m² Teichfolie.
+- Den **Umriss** mit Schnüren und Zeltheringen auf dem Boden markieren.
+- Den **80 cm tiefen Teich** ausheben und die Wanne auf ein Sandbett setzen. Sie soll ebenerdig abschließen.
+- Entlang der Schnur die **Steine** setzen: Am Teich nur eine Reihe hoch, ca. 30 cm entfernt beginnt die zweite Reihe auf der ersten. Die Steine werden **Fugen überdeckend** gesetzt, es entstehen keine Kreuzfugen.
+- Das Innere mit **Bauschutt oder Schotter** auffüllen. Zum Teich hin kommt keine Drainageschicht. Die nächsten Steinreihen folgen jeweils etwas weiter vom Teich entfernt, bis etwa zur halben Höhe.
+- Dann in der mittleren Windung die **Drainageschicht** einfüllen.
+- Unten **Sand**, darauf **komposthaltige Erde**; oben kann die Erde mit Sand abgemagert werden.
+- Danach gießen, damit sich das Erdreich setzt, den Schwund ersetzen und **nach den Standortansprüchen bepflanzen**.
+- **Pflege:** Die Kräuter werden im Sommerhalbjahr regelmäßig geerntet und damit zurückgeschnitten, Wildkräuter entfernt. Im ersten Jahr regelmäßig gießen, später nur bei großer Hitze und Trockenheit.
+
+### Duft und ätherische Öle [[mat 4.8]]
+Viele Küchenkräuter stammen aus den **Ländern rund um das Mittelmeer**. An heißen, sonnigen Tagen verströmen sie einen intensiven Duft. Jedes Mittelmeerkraut duftet anders, daran kann man es erkennen: **Rosmarin, Lavendel, Salbei, Ysop, Thymian und Bohnenkraut**. Die Quelle des Duftes sieht man auf der **Blattunterseite**: Dort sitzen **Öldrüsen**, in denen ätherische Öle gebildet und abgegeben werden. [[mat 4.12]]
+
+### Minze ist nicht gleich Minze [[mat 4.9]]
+Die 1696 in einem Garten in England entdeckte **Pfefferminze** ist wohl aus drei Arten entstanden: **Wasserminze, Rossminze und Rundblättrige Minze**. Jede Minze duftet und schmeckt anders, und die Blätter unterscheiden sich auch im Aussehen. Es gibt Schokominze, Bananenminze, Erdbeerminze und viele andere.
+
+### Geschmack erforschen [[lkb 91]]
+Mit selbst angebauten Arten und Sorten lassen sich „**Schmecksperimente**“ machen: Radieschensorten, Apfelsorten, verschiedene Kressen (Brunnenkresse, Gartenkresse, Kapuzinerkresse) oder Kräutertee aus **Zitronenmelisse, Zitronenstrauch (Zitronenverbene), Zitronenthymian und Zitronengras**, die alle nach Zitrone schmecken. [[mat 4.10]] Auch Süße ist nicht gleich Süße: Pfefferminztee mit Honig, Haushaltszucker, Kandiszucker und Stevia schmeckt verschieden. [[mat 4.6]]
+
+### Aus dem Kräutergarten in die Küche [[mat 4.11]]
+**Pesto alla Genovese** ist in 20 Minuten fertig, wenn viele beim Kleinschneiden helfen. Zutaten für 20 Personen: ca. 200 g Basilikumblätter, ca. 200 ml kalt gepresstes Olivenöl, 20 g angeröstete Pinienkerne, 20 g Knoblauch (eine kleine Knolle), 10 g grobes Salz, dazu ca. 2 kg Spaghetti und 200 g geriebener Parmesan.
+- Basilikum pflücken, fleckige, beschädigte und verschmutzte Blätter aussortieren und waschen.
+- Wasser in der Salatschleuder entfernen und die Blätter vorsichtig trocken tupfen.
+- Blätter, Knoblauch und Pinienkerne sehr fein schneiden, oder im Mörser oder Fleischwolf zerkleinern (immer Öl dazugeben).
+- Alles gut mischen und vor dem Servieren unter die Spaghetti rühren, Parmesan darüberstreuen.
+- Frisch am besten. Mit Öl abgedeckt hält es im Kühlschrank einige Tage, portioniert im Eiswürfelbehälter kann man es einfrieren.
+
+### Vom Samen zum Samen [[mat 4.7]]
+Aus ausgesäten Samen wachsen Pflanzen, die wieder Samen bilden. Mit einem Beobachtungsprotokoll hält man den Kreislauf fest: Samen, zwei Blätter, vier Blätter, Knospe, Blüte (mit Insektenbesuch), Frucht, Samen aus der Frucht. Die Pflanze wird dabei immer wieder gezeichnet.
+
+### „In der Natur gibt es kein Unkraut“ [[lkb 117–118]]
+Spontan wachsende Wildpflanzen werden als „Unkraut“ bekämpft. **In der Natur gibt es kein Unkraut.** Man jätet, um den Nutzpflanzen bessere Bedingungen zu verschaffen: Wildpflanzen konkurrieren mit ihnen um **Wasser, Mineralstoffe und Licht**. Besonders die Arten, die Stickstoff anzeigen, wachsen sehr schnell.
+- Viele Wildpflanzen sind **Bioindikatoren** (Zeigerpflanzen): Sie geben Hinweise auf Standort- und Wachstumsbedingungen. Manche sind essbar, z. B. Vogelmiere und Portulak.
+- **Saatreihen beschildern**, damit man aufkeimende Kultur- und Wildpflanzen unterscheiden kann. Wer unsicher ist, wartet, bis die Pflanzen groß genug sind, und jätet dann gezielt um die Nutzpflanzen herum.
+- **Samenbank:** Welche Wildpflanzensamen im Boden stecken, zeigt eine Bodenprobe in Töpfen, regelmäßig, aber nicht zu stark gegossen und anfangs mit einer Plastiktüte abgedeckt. Die Keimlinge sind nicht einfach zu bestimmen.
+
+### Wildpflanzen und ihre Eigenschaften [[lkb 118]]
+| Wildpflanze | Zeigt an | Besonderheiten |
+|---|---|---|
+| Giersch | Stickstoff | bildet unterirdische Ausläufer, junge Blätter essbar |
+| Knoblauchsrauke | Stickstoff, lockeren Boden | Wildsalatpflanze, Größe zeigt den Stickstoffgehalt |
+| Zurückgekrümmter Fuchsschwanz | Stickstoff, Wärme | gutes Wildgemüse, eiweißreiche Körner |
+| Gänseblümchen | | Rosettenpflanze, blüht fast das ganze Jahr, Blätter und Blüten essbar, Knospen als Kapernersatz |
+| Viermänniges Schaumkraut | Stickstoff | weit ausgeschleuderte Samen, Blätter wie Kresse verwendbar |
+| Garten-Wolfsmilch | Stickstoff, Lehmboden | **stark giftig und hautreizend** |
+| Kleinblütiges Knopfkraut | Stickstoff, Bodengare | bis zu 300.000 Früchte pro Pflanze, junge Blätter essbar |
+| Weicher Storchschnabel | Trockenheit bis Wechselfeuchte, Magerkeit | Schleuderfrüchte mit großer Reichweite |
+| Gewöhnlicher Gundermann | Stickstoff | Bodenkriecher, in geringen Mengen als Würze, schwach giftig |
+| Gewöhnliches Greiskraut | Stickstoff, Bodengare | **stark giftig** |
+| Vogelmiere | Stickstoff, Überdüngung | Wildgemüse |
+
+### Attraktive Wildpflanzen [[lkb 119]]
+Es gibt auch **attraktive Wildpflanzen**. Einheimische Wildpflanzen
+- sind in der Natur oft gefährdet und bekommen im Garten eine Chance zum Überleben,
+- kommen häufig mit den Standortbedingungen besser zurecht als Exoten,
+- bieten zahlreichen Insektenarten Nahrung, z. B. Wildbienen, und einheimischen Nutzinsekten Lebensraum,
+- haben bei guter Auswahl einen reizvollen gestalterischen Wert.
+Beispiele: Wilde Möhre, Karthäuser-Nelke, Gewöhnlicher Natternkopf, Wiesen-Salbei, Scharfer Mauerpfeffer, Echtes Seifenkraut. Saatgut und Jungpflanzen gibt es in Wildpflanzen-Gärtnereien, oft im Versand.
+
+### Vorsicht: Giftpflanzen [[lkb 115–116]]
+Die Gefahr, sich an Pflanzen zu vergiften, sollte man **weder über- noch unterschätzen**. Kleine Kinder stecken alles in den Mund, ältere naschen aus Neugier. **Tödliche Vergiftungen entstehen eher durch Verwechslungen**, z. B. wenn **Herbstzeitlose oder Maiglöckchen mit Bärlauch** verwechselt und in großer Menge gegessen werden.
+- Alle giftigen Pflanzen aus dem Schulgarten zu entfernen, ist wenig sinnvoll. Die Kinder sollen sie **kennenlernen**, um Gefahren realistisch einzuschätzen.
+- Man isst nur, was man **sicher kennt**. Für den Rest gilt: **Nur schauen, nicht kauen!**
+- Auch rohe Bohnenkerne, Beeren von Kartoffelpflanzen und grün gewordene Kartoffeln sind giftig.
+- Bei Augen- oder Hautkontakt reichlich mit Wasser spülen. Bei Vergiftung ruhig bleiben, kein Erbrechen mit Salzwasser herbeiführen und **keine Milch** geben. Die Telefonnummer der nächsten Giftnotrufzentrale vorab notieren.
+- Für die Beratung wichtig: Wer (Alter, Gewicht), was (Name der Pflanze), wann, welche Menge, was wurde unternommen, wie geht es dem Kind, Rückrufnummer.
 
 ## Typische Fehler
-- Alle grünen Blätter mit gutem Duft seien essbar.
-- Unkraut sei nutzlos.
+- Alle grünen Blätter mit gutem Duft seien essbar. [[ohne Beleg]]
+- Unkraut sei nutzlos. Das Buch sieht in Wildpflanzen Bioindikatoren und Nahrung für Insekten. [[lkb 118–119]]
+- Giftpflanzen müsse man aus dem Garten entfernen. Das Buch hält das für wenig sinnvoll. [[lkb 115]]
+- Pfefferminze sei eine ursprünglich wild vorkommende Art. [[mat 4.9]]
 
 ## Für Kinder
-Kräuter riechen gut und machen das Essen lecker. **Schnittlauch** schmeckt auf dem Brot, aus **Minze** kann man Tee kochen. Wildpflanzen essen wir nur, wenn ein Erwachsener sicher ist, was es ist.
+Kräuter riechen gut und machen das Essen lecker. **Schnittlauch** schmeckt auf dem Brot, aus **Minze** und **Zitronenmelisse** kann man Tee kochen. Der Duft kommt aus winzigen **Öldrüsen** auf der Blattunterseite. Auch Pflanzen, die von selbst wachsen, sind wichtig: Sie zeigen uns, wie der Boden ist, und viele Insekten fressen sie. **Wir essen nur, was ein Erwachsener sicher kennt. Nur schauen, nicht kauen!**
 
 ## Bilder
-![Kräuter im Topf](schulgarten/kraeuter.svg)
+![Kräuterspirale: Ausrichtung zur Sonne](schulgarten/kraeuter/kraeuterspirale-plan.png)
+![Kräuterspirale: Querschnitt](schulgarten/kraeuter/kraeuterspirale-schnitt.png)
+![Kräuterturm aus Schalen und Töpfen](schulgarten/kraeuter/kraeuterturm.png)
+![Rosmarin](schulgarten/kraeuter/rosmarin.png)
+![Lavendel](schulgarten/kraeuter/lavendel.png)
+![Salbei](schulgarten/kraeuter/salbei.png)
+![Ysop](schulgarten/kraeuter/ysop.png)
+![Thymian](schulgarten/kraeuter/thymian.png)
+![Bohnenkraut](schulgarten/kraeuter/bohnenkraut.png)
+![Blattunterseite des Rosmarins mit Haaren und Öldrüsen](schulgarten/kraeuter/oeldruesen-rosmarin.png)
 
 ## Aufgaben
-- ★ Nenne drei Küchenkräuter. => z. B. Schnittlauch, Petersilie, Minze
-- ★ Aus welchem Kraut kann man Tee machen? => z. B. Pfefferminze, Melisse
-- ★ Warum riechen Kräuter so stark? => Sie enthalten duftende Öle.
-- ★★ Welche Kräuter mögen es sonnig und trocken? => Thymian, Salbei, Rosmarin
-- ★★ Warum pflanzt man Minze in einen Topf? => Sie breitet sich mit Ausläufern stark aus.
-- ★★ Welcher Schmetterling braucht Brennnesseln? => z. B. Tagpfauenauge, Kleiner Fuchs
-- ★★★ Was ist eine Kräuterspirale und warum ist sie praktisch? => schneckenförmiges Steinbeet: oben trocken und sonnig, unten feucht – viele Kräuter auf kleiner Fläche
-- ★★★ Warum sammelt man Wildkräuter nicht am Straßenrand? => wegen Abgasen, Hundekot und Schmutz
+- ★ Nenne drei Küchenkräuter. => z. B. Schnittlauch, Petersilie, Basilikum
+- ★ Aus welchem Kraut kocht man Tee? => z. B. Pfefferminze, Zitronenmelisse, Kamille
+- ★ Wo sitzt der Duft der Kräuter? => in den Öldrüsen auf der Blattunterseite
+- ★ Welche Kräuter stehen im Teich der Kräuterspirale? => Brunnenkresse und Wasserminze
+- ★ Nenne drei Mittelmeerkräuter. => z. B. Rosmarin, Lavendel, Salbei, Ysop, Thymian, Bohnenkraut
+- ★ Was macht eine Rettungsrampe im Teich? => Sie verhindert, dass Insekten und andere Tiere ertrinken.
+- ★★ Wie groß muss eine Kräuterspirale mindestens sein? => 2,50 m Durchmesser und 70 cm Höhe
+- ★★ Wohin pflanzt man die Mittelmeerkräuter in der Spirale? => auf die sonnige, warme Südseite
+- ★★ Warum soll die Spirale mindestens 70 cm hoch sein? => So entstehen verschiedene Grade der Bodenfeuchte, von trocken bis feucht.
+- ★★ Warum baut man den Kräuterturm mit mindestens 8 cm breitem Pflanzstreifen? => Die Kräuter brauchen Platz und genug Boden für ihre Wurzeln.
+- ★★ Welche Kräuter sät man direkt ins Beet? => Arten gemäßigter Klimate wie Gartenkresse und Dill
+- ★★ Was ist ein Zwergstrauch unter den Kräutern? => z. B. Rosmarin, Thymian, Salbei, Lavendel
+- ★★ Aus welchen drei Arten ist die Pfefferminze wohl entstanden? => Wasserminze, Rossminze und Rundblättrige Minze
+- ★★ Wie prüft man, wer die Düfte am besten erkennt? => Kräuter in verschlossenen Dosen mit verbundenen Augen riechen und benennen
+- ★★ Warum jätet man Wildpflanzen im Beet? => Sie konkurrieren mit den Nutzpflanzen um Wasser, Mineralstoffe und Licht.
+- ★★ Was zeigt eine Zeigerpflanze an? => etwas über den Boden und die Wachstumsbedingungen, z. B. viel Stickstoff
+- ★★ Nenne zwei essbare Wildpflanzen aus dem Beet. => z. B. Vogelmiere, Giersch, Gänseblümchen
+- ★★ Nenne zwei stark giftige Wildpflanzen aus dem Beet. => Garten-Wolfsmilch, Gewöhnliches Greiskraut
+- ★★ Wie unterscheidet man Kulturpflanzen von aufkeimenden Wildpflanzen? => Saatreihen beschildern und die Anordnung beachten
+- ★★★ Warum gelten Kräuter als gute Pflanzen für Schulgartenanfänger? => billig, wenig Platz, leicht zu vermehren, Nutzung im Unterricht, in der Küche und auf dem Basar
+- ★★★ Wofür eignet sich die Kräuterspirale als Lernort? => Standortbedingungen erforschen, von Feucht bis Trocken, auf kleiner Fläche
+- ★★★ Warum ist die Nordhälfte der Spirale kühler und feuchter? => Sie liegt im Schatten der südlichen Teile und trocknet weniger aus.
+- ★★★ Rechne: Das Pesto-Rezept gilt für 20 Personen mit 200 g Basilikum. Wie viel für 5 Personen? => 50 g
+- ★★★ Warum werden tödliche Vergiftungen eher durch Verwechslungen ausgelöst? => Man hält giftige Pflanzen für essbare, z. B. Herbstzeitlose oder Maiglöckchen für Bärlauch, und isst viel davon.
+- ★★★ Was sollte man bei einer Vergiftung nicht tun? => kein Erbrechen mit Salzwasser herbeiführen und keine Milch geben
+- ★★★ Warum sind einheimische Wildpflanzen im Garten wertvoll? => Sie sind oft gefährdet, vertragen den Standort gut und bieten Insekten Nahrung.
 
 ## Versuche
-### Duftmemory
-Blätter verschiedener Kräuter in Filmdosen oder Säckchen. Mit verbundenen Augen riechen und zuordnen.
-### Kräuter trocknen
-Kräuter bündeln und kopfüber an einem luftigen, schattigen Ort aufhängen. Nach 1–2 Wochen wiegen: Wie viel Gewicht hat das Wasser ausgemacht?
+### Duftwelt des Mittelmeers [[mat 4.8]]
+Sechs Dosen mit fein geschnittenen Blättern von Rosmarin, Lavendel, Salbei, Ysop, Thymian und Bohnenkraut füllen. Einem Partner die Augen verbinden, an jeder Dose riechen lassen und den Namen nennen. Danach die Düfte im Kräuterbeet wiederfinden, indem man Blätter zwischen den Fingern zerreibt.
+
+### Minze ist nicht gleich Minze [[mat 4.9]]
+Verschiedene Minzen vergleichen: Blätter zerreiben und riechen, kleine Blattstücke kauen und den Geschmack beschreiben. Blättchen in flüssige Kuvertüre tauchen, auf Backpapier abkühlen lassen und probieren.
+
+### Teetest mit Zitronenkräutern [[mat 4.10]]
+In drei nummerierten Kannen Tee aus Zitronenmelisse, Zitronenstrauch und Zitronenthymian aufgießen (5 bis 10 Minuten ziehen). Jedes Kind sucht seinen Lieblingstee, danach wird verglichen.
+
+### Süß ist nicht gleich süß [[mat 4.6]]
+Fünf Tassen Pfefferminztee: mit Honig, Haushaltszucker, Kandiszucker, einem Stevia-Blatt und ungesüßt. Probieren, Unterschiede beschreiben und einen Favoriten wählen. Auch als Blindversuch mit nummerierten Tassen möglich.
+
+### Woher kommt der Duft? [[mat 4.12]]
+Die Unterseite eines Salbeiblatts mit Lupe (ca. 10-fach) und Stereolupe (ca. 40-fach) betrachten und Öldrüsen suchen. Mit Rasierklinge im Styroporblöckchen dünne Blattquerschnitte schneiden und unter dem Mikroskop ansehen.
+
+### Pesto selbst machen [[mat 4.11]]
+Pesto alla Genovese aus Basilikum, Olivenöl, Pinienkernen, Knoblauch und Salz herstellen und unter Spaghetti rühren.
+
+### Vom Samen zum Samen [[mat 4.7]]
+Eine Pflanze vom Samen bis zur Frucht beobachten und in einem Protokoll sieben Stadien zeichnen.
+
+### Samenbank im Boden [[lkb 118–119]]
+Bodenproben aus dem Garten in Töpfe füllen, regelmäßig, aber nicht zu stark gießen und anfangs mit einer Plastiktüte abdecken. Beobachten, welche Wildpflanzen keimen.
+
+### Standortmessung an der Kräuterspirale [[ohne Beleg]]
+An heißen Sommertagen Temperatur und Feuchte an verschiedenen Stellen der Spirale messen und vergleichen.
 
 ## Unterrichtsideen
-- **Kräuterquark** zubereiten.
-- **Kräuterspirale bauen** mit Natursteinen.
-- **Wildkräuter-Steckbriefe** mit Foto und Nutzen.
-- **Kräutertee-Verkostung.**
-- **Duftkissen füllen und verschenken.**
-- **Kräuter-Rallye mit Duftproben.**
-- **Brennnessel-Projekt:** Fasern, Tee, Raupen.
-- **Heilkräuter früher:** Klostergärten.
+- **Kräuterspirale bauen** mit Steinen, Schotter, Sand und Erde. [[lkb 96–97]]
+- **Kräuterturm** aus Töpfen für wenig Platz. [[lkb 93]]
+- **Düfte erkennen** mit verbundenen Augen. [[mat 4.8]]
+- **Schmecksperimente:** Minzen, Zitronentees, Radieschen- oder Apfelsorten. [[mat 4.9]] [[mat 4.10]] [[lkb 91]]
+- **Pesto kochen** in der Schulküche. [[mat 4.11]]
+- **Kräuter selbst vermehren** und auf dem Schulbasar verkaufen. [[lkb 92]]
+- **Wildpflanzen als Zeigerpflanzen** deuten und Saatreihen beschildern. [[lkb 118]]
+- **Giftpflanzen kennenlernen,** ggf. ein klar begrenzter, gut beschilderter Giftpflanzengarten. [[lkb 116]]
+- **Wildpflanzenbeet** mit einheimischen Arten anlegen. [[lkb 119]]
+- **Kräuter-Duftkissen** füllen. [[ohne Beleg]]
+- **Wildkräuter-Steckbriefe.** [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Duft-Memory mit Döschen.**
-- **Kräuter-Raten mit verbundenen Augen.**
-- **Wildkräuter-Bingo.**
-- **Pantomime Kräuter.**
-- **Wer bin ich? (Kräuterrätsel).**
+- **Duft-Memory** mit Döschen. [[mat 4.8]]
+- **Kräuter-Raten mit verbundenen Augen.** [[mat 4.8]]
+- **Wildkräuter-Bingo.** [[ohne Beleg]]
+- **Wer bin ich? (Kräuterrätsel).** [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Bildkarten, Duftdöschen, Wortspeicher.
-- **Fördern:** Drei Küchenkräuter erkennen.
-- **Fordern:** Standorte und Ansprüche, Verwendung, Giftpflanzen unterscheiden.
-- **Sicherheit:** Giftige Doppelgänger (Maiglöckchen, Herbstzeitlose, Schierling) besprechen; nichts ohne Erwachsene probieren; Allergien beachten.
+- **Hilfen:** Bildkarten der Kräuter, Wörterkasten, fertig beschriftete Kräuterspirale.
+- **Fördern:** Drei Küchenkräuter erkennen, Duftproben, Teetest.
+- **Fordern:** Standortansprüche und Verwendung zuordnen, Kräuterspirale planen und bauen, Wildpflanzen als Zeigerpflanzen deuten, Giftpflanzen von Essbarem unterscheiden.
+- **Sicherheit:** Nichts essen, was ein Erwachsener nicht sicher kennt. Allergien beachten. Nummer der Giftnotrufzentrale bereithalten.
 
 ## Wortschatz
-- ätherisches Öl: Duftstoff in Pflanzen
-- Kräuterspirale: schneckenförmiges Kräuterbeet aus Steinen
-- Wildkraut: Pflanze, die von selbst wächst
-- essbar: Zum Essen geeignet
-
+- Kraut: Pflanze, die man zum Würzen oder für Tee nutzt
+- ätherisches Öl: Duftstoff aus den Öldrüsen der Blätter
+- Öldrüse: winzige Stelle im Blatt, die Duftöl bildet
+- Kräuterspirale: schneckenförmig gewendeltes Kräuterbeet aus Steinen
+- Drainage: Schicht aus Schotter, durch die Wasser abfließt
+- Staude: mehrjährige Pflanze
+- Zwergstrauch: kleiner, verholzender Strauch wie Rosmarin
+- Wildpflanze: Pflanze, die von selbst wächst
+- Zeigerpflanze: Pflanze, die etwas über den Boden verrät
+- Samenbank: Samen von Wildpflanzen, die im Boden liegen
+- Giftpflanze: Pflanze, die beim Essen krank machen kann
