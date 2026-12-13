@@ -148,13 +148,13 @@ AB.B.bewertung.word = (d, c, W) => {
   if (form === "check") { rows = [[{ inhalt: [W.p("")] }, { inhalt: [W.p("")] }, { inhalt: kopf("erledigt") }], ...ichListe(m).map(([b, t]) => [{ inhalt: kopf(b) }, { inhalt: zl(t) }, { inhalt: [W.p([{ t: "☐", font: "Segoe UI Symbol", size: c.size * 1.2 }], { align: "mitte" })] }])]; spalten = [c.w * .27, c.w * .6, c.w * .13]; }
   else if (form === "smiley") { rows = [[{ inhalt: kopf("Kriterien") }, ...["☺", "😐", "☹"].map(t => ({ inhalt: [W.p([{ t, font: "Segoe UI Symbol", size: c.size * 1.2 }], { align: "mitte" })] }))], ...ausListe(m).map(t => [{ inhalt: zl(t) }, { inhalt: [W.p("")] }, { inhalt: [W.p("")] }, { inhalt: [W.p("")] }])]; spalten = [c.w - 36, 12, 12, 12]; }
   else {
-    const n = form === "klasse" ? Math.max(1, Math.min(30, d.spalten || 12)) : 0, kw = form === "klasse" ? Math.min(13, Math.max(6, (c.w - 120) / n)) : 0;
+    const n = form === "klasse" ? Math.max(1, Math.min(30, d.spalten || 12)) : 0, kw = form === "klasse" ? Math.min(9, Math.max(6, (c.w - 120) / n)) : 0;
     const flach = []; for (const z of m.zeilen) z.k.forEach((k, j) => flach.push([j === 0 ? z.b : "", k[0], k[1]]));
     const kid = Array.from({ length: n }, () => ({ inhalt: [W.p("")] }));
     rows = [form === "kind" ? [{ inhalt: kopf("Bereich") }, { inhalt: kopf(m.kind ? "Was muss ich beachten?" : "Kriterium") }, ...(zeigeP ? [{ inhalt: kopf("Punkte") }] : [])] : [{ inhalt: kopf("Name") }, { inhalt: [W.p("")] }, ...(zeigeP ? [{ inhalt: [W.p("")] }] : []), ...kid],
       ...flach.map(([b, t, p]) => [{ inhalt: kopf(b) }, { inhalt: zl(t) }, ...(zeigeP ? [{ inhalt: [W.p("/ " + p, { align: "rechts" })] }] : []), ...kid]),
       [{ inhalt: [W.p("")] }, { inhalt: kopf(form === "klasse" ? "Gesamtpunktzahl" : "Summe") }, ...(zeigeP ? [{ inhalt: [W.p("/ " + m.ges, { align: "rechts" })] }] : []), ...kid]];
-    const lab = c.w - n * kw, p = zeigeP ? 14 : 0, b = Math.min(lab * .36, 54); spalten = [b, lab - b - p, ...(p ? [p] : []), ...Array(n).fill(kw)];
+    const lab = c.w - n * kw, p = zeigeP ? 14 : 0, b = Math.min(lab * .3, 46); spalten = [b, lab - b - p, ...(p ? [p] : []), ...Array(n).fill(kw)];
   }
   out.push(W.tab(rows, { breite: c.w, spalten, rahmen: true, linien: true, zeilenH: 8 }));
   return out;
