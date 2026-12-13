@@ -106,5 +106,58 @@
  "5.4": {
   "titel": "Vitamin-C-Gehalte verändern sich",
   "bild": "bilder/material/lkbm-5.4.png"
+ },
+ "3.1": {
+  "titel": "Wildnis unter unseren Füßen – Tiere im Boden",
+  "bild": "bilder/material/lkbm-3.1-1.png",
+  "bilder": [
+   "bilder/material/lkbm-3.1-1.png",
+   "bilder/material/lkbm-3.1-2.png",
+   "bilder/material/lkbm-3.1-3.png"
+  ]
+ },
+ "3.2": {
+  "titel": "Geräte zum Fangen und zur Untersuchung kleiner Tiere",
+  "bild": "bilder/material/lkbm-3.2-1.png",
+  "bilder": [
+   "bilder/material/lkbm-3.2-1.png",
+   "bilder/material/lkbm-3.2-2.png"
+  ]
+ },
+ "3.3": {
+  "titel": "Wer lebt an der Stockrose?",
+  "bild": "bilder/material/lkbm-3.3.png"
+ },
+ "3.4": {
+  "titel": "Bau eines Insekten-Keschers",
+  "bild": "bilder/material/lkbm-3.4-1.png",
+  "bilder": [
+   "bilder/material/lkbm-3.4-1.png",
+   "bilder/material/lkbm-3.4-2.png"
+  ]
+ },
+ "3.7": {
+  "titel": "Einfache Nisthilfen aus Holz",
+  "bild": "bilder/material/lkbm-3.7.png"
+ },
+ "3.8": {
+  "titel": "Ein Haus für Wildbienen",
+  "bild": "bilder/material/lkbm-3.8.png"
+ },
+ "3.9": {
+  "titel": "Die Beobachtungskiste",
+  "bild": "bilder/material/lkbm-3.9.png"
+ },
+ "3.10": {
+  "titel": "Wir beobachten Wildbienen an ihrem Nest",
+  "bild": "bilder/material/lkbm-3.10.png"
+ },
+ "3.11": {
+  "titel": "Markieren einzelner Wildbienen",
+  "bild": "bilder/material/lkbm-3.11.png"
+ },
+ "3.12": {
+  "titel": "Wildbienen kann man dressieren",
+  "bild": "bilder/material/lkbm-3.12.png"
  }
 }
