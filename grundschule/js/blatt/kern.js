@@ -483,8 +483,9 @@ const KAT = [
 function baustein(typ, def) { B[typ] = { typ, ...def }; }
 
 /* Ränder/Spalten-Hilfe: n Elemente gleichmäßig in Zeilen verteilen */
-function raster(n, w, zelleW, abstand = 6) {
-  const sp = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + abstand) / (zelleW + abstand))));
+function raster(n, w, zelleW, abstand = 6, gleich = false) {
+  let sp = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + abstand) / (zelleW + abstand))));
+  if (gleich && n > sp) sp = Math.ceil(n / Math.ceil(n / sp));   // Reihen gleichmäßig füllen (4 → 2 + 2 statt 3 + 1)
   const zw = sp > 1 ? (w - (sp - 1) * abstand) / sp : w;
   if (TX && !TX.rst && Array.isArray(TX.b?.items) && n === TX.b.items.length) TX.rst = { n, sp, zw, abstand, zeilen: Math.ceil(n / sp) };
   return { sp, zw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (zw + abstand), z: Math.floor(i / sp) }) };
