@@ -2239,6 +2239,9 @@ function binden() {
   };
   $("#abA4").oncontextmenu = e => { if (!e.target.closest('[data-z="echt"]')) return; e.preventDefault(); kalibrieren(() => echtUmschalten(true)); };
   $("#abMitte").addEventListener("scroll", seitenAktiv, { passive: true });
+  // Zoomen ohne Leiste: Strg + Mausrad (auch Zwei-Finger-Zoom am Trackpad), Strg + Plus/Minus, Strg + 0 = Seitenbreite
+  $("#abMitte").addEventListener("wheel", e => { if (!e.ctrlKey) return; e.preventDefault(); bandAktion("zoom:" + (e.deltaY < 0 ? "+" : "-")); }, { passive: false });
+  document.addEventListener("keydown", e => { if (!(e.ctrlKey || e.metaKey) || !$("#abMitte")) return; const k = e.key === "+" || e.key === "=" ? "+" : e.key === "-" ? "-" : e.key === "0" ? "0" : null; if (!k) return; e.preventDefault(); bandAktion("zoom:" + k); });
   seiten.addEventListener("pointerdown", e => {
     if (geteilt) return;
     const wz = e.target.closest(".ab-bs-wz button");
