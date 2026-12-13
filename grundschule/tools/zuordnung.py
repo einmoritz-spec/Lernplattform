@@ -575,6 +575,31 @@ for _k, _v in {"konsum-werbung": ["pr-sowi-dah4"], "berufe": ["pr-sowi-dah4", "p
                "frueher-heute": ["pr-hist-tb4"], "ortsgeschichte": ["pr-hist-tb4"], "motor-getriebe": ["pr-te-dah2"], "foerdertechnik": ["pr-te-dah2"], "hebel": ["pr-te-dah2"]}.items():
     PR[_k] = PR.get(_k, []) + [x for x in _v if x not in PR.get(_k, [])]
 
+# KMK-Bildungsstandards Primarbereich (Mathe: kmk-m-…, Deutsch: kmk-d-…); Kürzel = Knoten-id ohne Präfix
+KMK_M = {
+"brueche-komma": "gm1 gm2", "daten-diagramme": "dz1 p5", "division": "zo2", "ebene-figuren": "rf2", "einmaleins": "zo2", "einspluseins": "zo2",
+"geld": "gm1 gm2 gm3", "geodreieck-zirkel": "rf2 p6", "gewichte": "gm1 gm2 gm3", "halbschriftlich": "zo2", "hohlmasse": "gm1 gm2",
+"koerper": "rf2", "koerpernetze": "rf1 rf2", "kombinatorik": "dz1 p3", "laengen": "gm1 gm2 gm3", "muster-folgen": "ms1 p3",
+"orientierung-raum": "rf1", "programmieren": "ms1 p6", "rechengesetze": "zo2 ms1 p1", "rechnen-bis-100": "zo2", "roemische-zahlen": "zo1",
+"sachaufgaben": "zo3 gm3 p2 p4", "schriftliche-addition": "zo2", "schriftliche-division": "zo2", "schriftliche-multiplikation": "zo2",
+"schriftliche-subtraktion": "zo2", "symmetrie": "rf3", "teilbarkeit": "ms1", "umfang-flaeche": "rf2 gm2", "vergroessern-parkette": "rf3",
+"wuerfelgebaeude": "rf1", "zahlen-bis-20": "zo1", "zahlenmauern": "ms1 p2 p3", "zahlenraum-100": "zo1", "zahlenraum-1000": "zo1",
+"zahlenraum-million": "zo1 zo3", "zahlzerlegung": "zo1 zo2", "zeit-uhr": "gm1 gm2 gm3", "zufall": "dz2", "zuordnungen": "ms2 p5",
+}
+KMK_D = {
+"adjektive": "su2 a1", "anlaute": "sc2 le1 a1", "beschreiben": "sc5 sz1", "brief": "sc5", "comics": "tm1 tm3 le3",
+"digital-schreiben": "sc1 sc4 sc5 sc6 tm4", "doppelkonsonant-dehnung": "sc2 su2", "erzaehlen": "sz1", "erzaehlung-schreiben": "sc4 sc5 sc6",
+"fabeln-sagen": "tm1 tm3", "gedichte": "tm1 tm3 tm5", "gespraechsregeln": "sz2 sz3", "grossschreibung": "sc2 su2", "handschrift": "sc1",
+"kinderbuch": "tm1 tm2 tm5", "kreatives-schreiben": "sc3 sc5", "lesen-lernen": "le1 le2", "lesestrategien": "le3 le4", "maerchen": "tm1 tm3",
+"medien": "tm2 tm3 tm4", "nomen": "su2 a1", "pronomen": "su2 a1", "rechtschreibstrategien": "sc2 su2", "s-laute": "sc2", "sachtexte": "tm1 tm3 le2 le3",
+"satzarten": "su2 a1", "satzglieder": "su2 a1", "satzzeichen": "sc2 su2 a1", "schreibprozess": "sc3 sc4 sc5 sc6", "sprachvielfalt": "su1",
+"szenisches-spiel": "sz4 tm5", "verben": "su2 a1", "vorlesen": "le1 sz4 tm5", "vortragen": "sz4 tm5", "woerterbuch": "sc2 su2",
+"wortfamilien": "su2 sc2 a1", "zuhoeren": "sz2 sz3",
+}
+for _d, _p in ((KMK_M, "kmk-m-"), (KMK_D, "kmk-d-")):
+    for _k, _v in _d.items():
+        PR[_k] = PR.get(_k, []) + [_p + x for x in _v.split()]
+
 def main(Z=Z):
     for p in (ROOT / "inhalte").glob("*/*.md"):
         if p.stem not in Z and p.stem not in PR: continue

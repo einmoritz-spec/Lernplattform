@@ -3,7 +3,7 @@ titel: Hohlmaße – Liter und Milliliter
 bereich: groessen
 klassen: 4
 kurz: Rauminhalte von Gefäßen vergleichen, messen und umrechnen.
-lehrplan: lsa-m34-groessen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11
+lehrplan: lsa-m34-groessen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2
 bild: mathe/messbecher.svg
 schlagworte: Liter, Milliliter, Hohlmaß, Messbecher, umfüllen, Volumen, Rauminhalt, Flüssigkeit
 ---
