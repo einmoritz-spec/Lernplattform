@@ -233,7 +233,7 @@ function zweiSpalten(d, c, l, kopf, korr) {
     const tt = satz(t, { w: tw, ...o, x0: 0, y0: 0 }), rh = Math.max(10, tt.h + 4) + (korr ? 8 : 0), my = y + (Math.max(10, tt.h + 4)) / 2;
     svg += hit(i, y, rh, c.w) + `<g transform="translate(0 ${r2(y + (Math.max(10, tt.h + 4) - tt.h) / 2)})">${tt.svg}</g>`;
     [sp0, sp1].forEach((x, q) => { svg += kasten(x, my - s / 2, s); if (c.loes && a === q) svg += kreuz(x + s / 2, my, s * 1.3); });
-    if (korr) { const ly = y + Math.max(10, tt.h + 4) + 5.5, w0 = txtBreite("Berichtigung:", { ...os }); svg += txt(0, ly - 1, "Berichtigung:", { ...os, farbe: FARBE.grau }) + linie0(w0 + 2, ly, c.w); if (c.loes && a === 1 && k) svg += txt(w0 + 3.5, ly - 1.2, k, { ...os, farbe: L }); }
+    if (korr) { const ly = y + Math.max(10, tt.h + 4) + 5.5, w0 = txtBreite("Berichtigung:", { ...os }); svg += txt(0, ly - 1, "Berichtigung:", { ...os, farbe: FARBE.grau }) + linie0(w0 + 2, ly, c.w); if (c.loes && a === 1 && k) { const av = c.w - w0 - 4, tb = txtBreite(k, os); svg += txt(w0 + 3.5, ly - 1.2, k, { ...os, size: tb > av ? os.size * av / tb : os.size, farbe: L }); } }
     svg += S.linie(0, y + rh, c.w, y + rh, { farbe: FARBE.hell, d: .25 }); y += rh; br.push(y);
   });
   return { h: y, svg, br };

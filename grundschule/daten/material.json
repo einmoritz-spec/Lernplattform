@@ -82,5 +82,29 @@
  "5.5": {
   "titel": "Früchte ohne Bestäuber?",
   "bild": "bilder/material/lkbm-5.5.png"
+ },
+ "4.18": {
+  "titel": "Apfelringe herstellen",
+  "bild": "bilder/material/lkbm-4.18.png"
+ },
+ "4.19": {
+  "titel": "Apfelkompott kochen",
+  "bild": "bilder/material/lkbm-4.19.png"
+ },
+ "4.20": {
+  "titel": "Im Holzbackofen backen",
+  "bild": "bilder/material/lkbm-4.20.png"
+ },
+ "4.21": {
+  "titel": "Einfaches Flammkuchenrezept",
+  "bild": "bilder/material/lkbm-4.21.png"
+ },
+ "4.22": {
+  "titel": "Schnelle Brötchen mit Vollkorn",
+  "bild": "bilder/material/lkbm-4.22.png"
+ },
+ "5.4": {
+  "titel": "Vitamin-C-Gehalte verändern sich",
+  "bild": "bilder/material/lkbm-5.4.png"
  }
 }

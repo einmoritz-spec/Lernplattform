@@ -2,105 +2,180 @@
 titel: Ernten, Lagern und Verarbeiten
 bereich: ernte
 klassen: 1, 2, 3, 4
-kurz: Richtig ernten, haltbar machen und aus der Ernte gesunde Speisen und Gartenprodukte herstellen.
+kurz: Richtig ernten, lagern, trocknen und aus der Ernte Speisen zubereiten.
 lehrplan: th26-sg-6, th10-sg-2
 bild: schulgarten/ernte.svg
 laender: th
-schlagworte: Ernte, Erntezeit, lagern, haltbar machen, trocknen, einkochen, Marmelade, Saft, Kräutersalz, Kräuterquark, Salat, Hygiene, Saisonkalender, regional, Erntedank, Lebensmittelverschwendung
+buch: lkb 47–50 | mat 4.18, 4.19, 4.20, 4.21, 4.22, 5.4
+schlagworte: Ernte, Erntezeit, Erntetermin, lagern, überwintern, trocknen, Apfelringe, Apfelkompott, einkochen, Flammkuchen, Holzbackofen, Brötchen, Vitamin C, Solanin, Saisonkalender, nachhaltig, Gemüse waschen
 ---
 ## Sachinfo
-### Richtig ernten
-- **Reif?** Farbe, Größe, Duft, Festigkeit prüfen: Radieschen nicht zu lange stehen lassen (sonst holzig), Salat vor dem Schossen, Tomaten rot und weich, Kürbis mit hartem Stiel.
-- **Morgens** ernten ist günstig; sauberes Werkzeug, vorsichtig arbeiten, Schale schonen.
-- Blätter von Pflücksalat und Mangold von außen ernten, das Herz wächst weiter.
-- Kräuter vor der Blüte ernten, dann sind sie am aromatischsten.
-- **Vollreifes** Obst gleich verwerten.
-- Erntezeiten und -mengen notieren – das ist die **Ernteliste**.
+### Ernten will gelernt sein [[lkb 47]]
+Ein häufiger Ablauf: Alle freuen sich auf die erste Ernte und rennen los. Am Ende des Gartentages sehen die Radieschen welk aus, Salat und Kresse sind schlapp und voller Erde, und selbst nach dreimaligem Waschen knirscht der Salat noch. Richtiges Ernten muss **gelernt und geplant** werden. Am besten bespricht man alle Schritte zuerst gemeinsam.
+- **Ziel:** möglichst **frische, saubere und hochwertige** Gartenprodukte in der **richtigen Menge**.
+- Wird mehr geerntet, als sofort verbraucht wird, muss die **richtige Lagerung** gesichert sein.
+- Vorher an **Eimer, Körbe, Schüsseln und Tüten** zum Ernten und Transportieren denken.
 
-### Lagern und haltbar machen
-| Methode | Beispiele |
-|---|---|
-| kühl, dunkel und trocken lagern | Kartoffeln, Zwiebeln, Kürbis, Äpfel, Möhren in Sand |
-| trocknen | Kräuter, Apfelringe, Bohnenkerne |
-| einkochen / einmachen | Marmelade, Apfelmus, Gurken |
-| einlegen in Essig | Gurken, Rote Bete |
-| milchsauer vergären | Sauerkraut |
-| einfrieren | Beeren, Erbsen |
-| entsaften | Äpfel, Johannisbeeren |
+### Der richtige Zeitpunkt [[lkb 47]]
+- Gemüse und Obst erntet man am besten **direkt vor dem Verzehr oder der Zubereitung**. Durch Lagerung werden die Produkte unansehnlich und verlieren Qualität. Der **Vitamin-C-Gehalt** von Kohlrabi sinkt z. B. im Licht und in warmer Umgebung recht schnell (Versuch Mat. 5.4).
+- Im Schulgarten wird meist nur einmal pro Woche gearbeitet. Den Erntetermin zu treffen ist für Anfänger nicht einfach. Wartet man eine weitere Woche, kann der Termin schon überschritten sein: **Der Salat schießt, die Zucchini sind riesig und geschmacklos, die Radieschen pelzig und geplatzt.**
+- Das Buch empfiehlt, **Blatt- und Sprossgemüse lieber etwas früher** zu ernten. Ein **Anbaukalender** mit der Dauer der Kulturen hilft bei der Orientierung (siehe Gemüse anbauen).
 
-**Hygiene**: Gläser sauber, Deckel dicht.
+### Wurzel- und Sprossgemüse [[lkb 47–48]]
+Gemeint sind Rettich, Radieschen, Sellerie, Karotten u. a.
+- Die **Grabegabel** hilft beim Lockern, danach lässt sich das Gemüse leicht aus der Erde ziehen. Den Wurzeln haftet immer Erde an.
+- Im **Garteneimer** einsammeln und darin zum ersten Mal waschen. Das Wasser mit den Erdresten kommt zurück ins Beet oder auf den Kompost.
+- Das Grüne wird **abgeschnitten, besser abgerissen oder abgedreht**, ohne die Knollen oder Rüben zu verletzen; dann ist das Gemüse küchenfertig.
+- Auf dem Wochenmarkt gibt es oft Möhren und Radieschen mit Kraut. Das hat nur verkaufstechnische Gründe (Bund, sieht frisch aus), die Ware **welkt dadurch schneller**.
 
-### Verarbeiten
-Kräuterquark, Gemüsesticks mit Dip, Salat, Suppe, Smoothie, Pesto, **Pizza mit Gartengemüse**, Kräutersalz, Apfelmus, Marmelade, Pfefferminztee. Kinder lernen Grundtechniken (waschen, schneiden, würzen); die **Rezepte** der Klasse werden zum Kochbuch. Dabei gilt **Hygiene**: Hände waschen, Obst und Gemüse waschen, saubere Arbeitsflächen, sicherer Umgang mit Messern.
+### Blattgemüse [[lkb 48]]
+Kopfsalat, Feldsalat, Spinat, Rucola, Kresse (ähnlich auch Weißkohl, Rotkohl, Kohlrabi).
+- So ernten, dass **möglichst wenig Erde** anhaftet: mit scharfem Messer oder Schere **über der Erde abschneiden**.
+- Welke, zerfressene oder schmutzige Blätter sofort entfernen, die geputzten Pflanzen in ein **sauberes Gefäß** legen. Abfall auf den **Kompost**; dicke Strünke werden nach der Ernte ausgegraben und ebenfalls kompostiert.
+- Für kräftige Strünke (Kohl, Kohlrabi) besser **Garten- oder Astschere** nehmen.
+- Blattgemüse wird **direkt vor der Zubereitung** gewaschen.
 
-### Regional und saisonal
-Ein **Saisonkalender** zeigt, wann welches Obst und Gemüse **bei uns** reif ist. Obst und Gemüse aus der Region zur passenden Jahreszeit hat kurze Transportwege, schont das Klima und unterstützt Landwirte. Weniger **Lebensmittelverschwendung** gehört dazu. **Erntedank** ist ein Fest im Herbst, bei dem für die Ernte gedankt wird.
+### Waschen oder nicht? [[lkb 48]]
+Gewaschenes Wurzelgemüse sieht appetitlich aus und macht in der Küche weniger Arbeit. Soll das Gemüse **gelagert** werden, wäscht man es **nicht**: Oberflächliche Verletzungen führen leicht zu **Fäulnis**.
 
-### Wertschätzung
-**Erntedank** und **Erntefest** (Tradition): Dank für Nahrung. Gemeinsames Essen stärkt Gemeinschaft.
+### Fruchtgemüse [[lkb 48]]
+Es kommt auf den richtigen Reifezustand an. Die Früchte werden nacheinander reif, deshalb wird **mehrfach** mit **sauberen Gefäßen** geerntet.
+- Meist **pflücken** (mit der anderen Hand die Pflanze festhalten); bei Zucchini, Zuckermais, Paprika und Aubergine die **Gartenschere**.
+- **Tomaten, Paprika, Auberginen** sollen richtig **reif** sein: viel Aroma, wenig **Solanin**.
+- **Zuckererbsen, Bohnen, Gurken, Zucchini** erntet man **unreif und fleischig**, solange die Samen noch klein sind. Zucchini sind etwa **einen Tag nach der Blüte** am besten und werden dann schnell größer und weniger lecker.
+- Regelmäßiges Ernten unreifer Früchte regt neue **Blüten und weitere Früchte** an.
+
+### Samen ernten [[lkb 48–49]]
+- Auf die **unreifen, noch weichen Samen** kommt es bei Zuckermais, Feuerbohnen, Puffbohnen und Schal- oder Markerbsen an; sie werden mit **sauberen Händen „gepuhlt“**.
+- **Reife Samen** erntet man für die Aussaat im nächsten Jahr, was nur bei **samenfesten Sorten** sinnvoll ist (siehe Saatgut und Vermehrung).
+
+### Späte Ernte [[lkb 49]]
+- **Tomaten** kann man noch im Spätsommer ernten und im Klassenzimmer **nachreifen** lassen; sie sind dann nicht mehr so aromatisch.
+- **Zwiebeln und Knoblauch** schmücken zusammengeflochten und regengeschützt die Gartenhütte.
+- **Kürbisse, Karotten, Sellerie und Rote Bete** müssen **vor dem ersten Frost** geerntet werden.
+- **Feldsalat, Pastinaken, Lauch und Rosenkohl** sind **winterhart** und bleiben im Beet; bei Bedarf an frostfreien Tagen ernten.
+- Wer Möglichkeiten zum Lagern hat, kann im Winter auf eigene Produkte zurückgreifen. Vorräte anzulegen war früher selbstverständlich; im Sinne der **Bildung für nachhaltige Entwicklung** ist die Verwendung **saisonaler Produkte** ein wichtiges Thema.
+
+### Lagern [[lkb 49–50]]
+- **Wurzelgemüse** überwintert in **Eimern in feuchtem Sand** an einem **kühlen, frostfreien Ort**, ideal ist ein **ungeheizter Keller**. Dort lassen sich auch **Kohlköpfe an den Strünken aufhängen**.
+- **Kartoffeln** müssen **dunkel** lagern, sonst werden sie grün und durch **Solanin giftig**.
+- Überwintertes Gemüse wie Karotten und Kartoffeln kann im Frühling wieder ins Beet gepflanzt und zum **Blühen** gebracht werden.
+- Gelagert wird nur **unverletztes, einwandfreies** Gemüse. Die Vorräte regelmäßig kontrollieren und **faulige Stücke sofort aussortieren**, damit sie anderes nicht anstecken.
+- **Scharfe Paprika** lassen sich zu Ketten auffädeln und **luftig trocknen**; **Kürbisse** sind dekorativ und lagern gut.
+
+### Apfelringe herstellen [[mat 4.18]]
+Überschüsse und Äpfel mit kleinen Faulstellen (großzügig ausschneiden) werden zu Apfelringen. **Trocken gelagert mindestens ein Jahr haltbar.**
+- Schälen, angefaulte Stellen entfernen, Kerngehäuse ausstechen, **etwa 5 mm dicke Ringe** schneiden und in **Zitronensaft** tauchen. Dicht an dicht auf Backpapier legen.
+- Im Backofen bei **80 °C Heißluft etwa 90 Minuten** dörren, zwischendurch wenden, **Tür einen Spalt offen** lassen, damit die Feuchtigkeit abzieht.
+- Vor dem Verpacken prüfen: Die Ringe sollen **fest und kross** sein. Erst bei einem Wassergehalt **deutlich unter 50 %** haben Pilze und Bakterien keine Chance. In **dicht schließende Dosen oder Gläser** füllen (Vorratsschädlinge wie Mehlmotten).
+- Anregungen: verschiedene Apfelsorten vergleichen (z. B. „Schöner aus Boskoop“), ohne Zitronensaft, mit Schale, auch Zwetschgen und Birnen trocknen.
+
+### Apfelkompott kochen [[mat 4.19]]
+Für angeschlagene, nicht lagerfähige Äpfel. Zutaten für 1 kg Äpfel: 25 g Butter, 100 g Zucker, 250 ml Wasser, 1 Zimtstange, 1 Sternanis.
+- Äpfel schälen, vierteln, entkernen, klein schneiden. Butter schmelzen, Zucker **goldbraun anrösten**, nach dem Abkühlen Wasser zugeben und rühren, bis sich der Karamell löst. Äpfel zugeben und **10–15 Minuten weich kochen**; Zimt und Sternanis entfernen.
+- **Einkochen:** sehr heiß in mit kochendem Wasser ausgespülte Schraubgläser füllen, Deckel (ebenfalls ausgespült) fest zuschrauben, **5–10 Minuten auf den Kopf** stellen (Vorsicht heiß, Topflappen), danach umdrehen, auskühlen lassen, **beschriften**. So etwa **ein Jahr haltbar**. Ob der Inhalt in Ordnung ist, erkennt man daran, dass sich der Deckel mit einem „Plopp“ öffnet.
+- Durch ein Sieb passiert wird daraus **Apfelmus**.
+
+### Im Holzbackofen backen [[mat 4.20]]
+Ein Kuppelofen wird mit einem **Holzfeuer** aufgeheizt (nach ca. 2 Stunden etwa **400 °C**). Dann wird die Glut ausgeräumt und die Tür geschlossen; die gespeicherte Wärme reicht der Reihe nach für **Flammkuchen oder Pizza**, bei etwa **240 °C** für **Brot und Brötchen**, danach für **Kuchen** und mit der Restwärme zum **Dörren von Apfelringen**. Bei Versuchen werden Holzmenge und Temperaturen (Backfläche, Decke, Wand) alle 15 Minuten gemessen und im Diagramm dargestellt.
+
+### Flammkuchen [[mat 4.21]]
+Teig pro Portion: 100 g Mehl, 50 ml Wasser, 1 EL Öl, 1 TL Salz. Belag: kleine Zwiebel in Ringen, 50 g Speckwürfel (alternativ Zucchini, Paprika oder anderes Gemüse), 50 g Crème fraîche oder Schmand, Salz, Pfeffer, Muskat. Sehr dünn ausrollen, auf dem Sperrholzbrett belegen, mit dem Brotschieber in den Ofen „einschießen“. Bei 400 °C dauert das Backen nur wenige Minuten.
+
+### Schnelle Vollkornbrötchen [[mat 4.22]]
+Für 20 Brötchen: 300 g Weizenvollkornmehl, 300 g Weizenmehl Type 550, 1 EL Sirup oder Honig, 1 Würfel Hefe, 375 ml Wasser, 2 gestrichene TL Salz, 3 EL Öl, zum Bestreuen Sonnenblumenkerne, Mohn, Sesam, Kürbiskerne oder Kräuter mit grobem Salz. Hefe in ca. 40 °C warmem Wasser lösen, Sirup und Mehl zugeben, 10 Minuten gehen lassen, Salz und Öl einkneten, Brötchen formen, jeder bestreut sein eigenes, 15 Minuten zugedeckt gehen lassen, etwa 25 Minuten backen (abfallend, beginnend bei ca. 220 °C).
+
+### Weitere Möglichkeiten [[ohne Beleg]]
+Einfrieren (Beeren, Erbsen), Einlegen in Essig, Entsaften, milchsaures Vergären (Sauerkraut), Kräuter trocknen oder zu Kräutersalz, Kräuterquark und Pesto verarbeiten. Beim Verarbeiten gilt Hygiene: Hände und Gemüse waschen, saubere Arbeitsflächen, sicherer Umgang mit Messern.
 
 ## Typische Fehler
-- Kartoffeln hell lagern – sie werden grün und enthalten dann giftiges Solanin.
-- Gemüse ungewaschen essen.
+- Ernten, „was das Zeug hält“, ohne Gefäße und Plan: Das Gemüse welkt und ist voller Erde.
+- Zu lange auf die „richtige Größe“ warten: Salat schießt, Zucchini werden riesig, Radieschen pelzig und geplatzt.
+- Wurzelgemüse zum Lagern waschen: Verletzungen führen zu Fäulnis.
+- Kartoffeln hell lagern: Sie werden grün und enthalten giftiges Solanin.
+- Faulige Stücke im Vorrat lassen: Sie stecken anderes Gemüse an.
+- Unreife Tomaten, Paprika oder Auberginen essen (viel Solanin, wenig Aroma).
+- Apfelringe nicht richtig durchtrocknen (weich und „labberig“): Pilze und Bakterien haben leichtes Spiel.
+- Gemüse ungewaschen essen. [[ohne Beleg]]
 
 ## Für Kinder
-Wir ernten, wenn Obst und Gemüse **reif** sind. Vor dem Essen waschen wir es. Aus Äpfeln machen wir Apfelmus, aus Kräutern Kräuterquark.
+Beim **Ernten** nehmen wir Eimer und saubere Schüsseln mit. **Radieschen** ziehen wir aus der Erde, **Salat** schneiden wir über der Erde ab. **Zucchini** ernten wir früh, wenn sie klein sind. **Kartoffeln** lagern wir **dunkel**, sonst werden sie grün und giftig. Aus Äpfeln machen wir **Apfelringe** und **Apfelkompott**.
 
 ## Bilder
-![Erntekorb](schulgarten/ernte.svg)
+![Frisch geerntete Radieschen](schulgarten/buch/radieschen-ernte-lkb48.png)
+![Scharfe Paprika und Lavendel trocknen](schulgarten/buch/paprika-lavendel-trocknen-lkb49.png)
+![Kürbisse](schulgarten/buch/kuerbisse-lkb49.png)
 
 ## Aufgaben
-- ★ Woran erkennst du, dass eine Tomate reif ist? => Sie ist rot und gibt leicht nach.
-- ★ Was machen wir vor dem Essen mit dem Gemüse? => waschen
-- ★ Nenne etwas, das man aus Äpfeln machen kann. => z. B. Apfelmus, Saft, Apfelringe, Kuchen
-- ★★ Wie kann man Kräuter haltbar machen? => trocknen oder einfrieren
-- ★★ Warum lagert man Kartoffeln dunkel? => Im Licht werden sie grün und giftig.
-- ★★ Wir ernten 3 kg Äpfel. Für ein Glas Apfelmus braucht man 500 g. Wie viele Gläser werden es? => 6 Gläser
-- ★★★ Warum ist regionales Obst und Gemüse gut für die Umwelt? => kurze Wege, weniger Transport und Verpackung
-- ★★★ Schreibe ein Rezept für Kräuterquark in Schritten. => Quark in eine Schüssel, Kräuter waschen und klein schneiden, unterrühren, mit Salz würzen
-- ★★★ Ein Kilogramm frische Kräuter ergibt etwa 200 g getrocknete. Wie viel Wasser ist verdunstet? => 800 g
+- ★ Was nimmst du mit in den Garten, wenn du ernten willst? => Eimer, Körbe, Schüsseln oder Tüten, Schere oder Messer
+- ★ Wie lagerst du Kartoffeln? => dunkel
+- ★ Was machst du mit dem Abfall bei der Ernte? => Er kommt auf den Kompost.
+- ★ Wann erntest du Gemüse am besten? => direkt vor dem Essen oder Zubereiten
+- ★★ Warum lagert man Kartoffeln dunkel? => Im Licht werden sie grün und durch Solanin giftig.
+- ★★ Wie erntest du Salat? => mit scharfem Messer oder Schere über der Erde abschneiden, damit wenig Erde anhaftet
+- ★★ Was passiert, wenn man Radieschen zu lange im Beet lässt? => Sie werden pelzig und platzen.
+- ★★ Wann sind Zucchini am besten? => etwa einen Tag nach der Blüte, wenn sie noch klein sind
+- ★★ Warum erntet man Zucchini und Gurken regelmäßig? => Die Pflanze bildet dann neue Blüten und weitere Früchte.
+- ★★ Welche Gemüse bleiben im Winter im Beet? => Feldsalat, Pastinaken, Lauch, Rosenkohl
+- ★★ Welche Gemüse müssen vor dem ersten Frost geerntet werden? => Kürbisse, Karotten, Sellerie, Rote Bete
+- ★★ Wo und wie überwintert Wurzelgemüse? => in Eimern mit feuchtem Sand an einem kühlen, frostfreien Ort, z. B. im ungeheizten Keller
+- ★★ Wie lange sind Apfelringe haltbar, wenn sie trocken gelagert werden? => mindestens ein Jahr
+- ★★★ Warum wäscht man Wurzelgemüse nicht, wenn man es lagern will? => Durch Verletzungen der Oberfläche kann es faulen.
+- ★★★ Warum liest man in Vorräten faulige Stücke sofort heraus? => Sonst stecken sie anderes Gemüse an.
+- ★★★ Warum sollen Apfelringe fest und kross sein? => Nur bei einem Wassergehalt deutlich unter 50 % können Pilze und Bakterien nichts anrichten.
+- ★★★ Aus 1 kg Äpfeln wird Kompott mit 100 g Zucker. Wie viel Zucker braucht man für 3 kg? => 300 g
+- ★★★ Für 20 Brötchen braucht man 375 ml Wasser. Wie viel für 40 Brötchen? => 750 ml
+- ★★★ Warum ist die Verwendung saisonaler Produkte ein Thema der nachhaltigen Entwicklung? => Man isst, was bei uns gerade wächst, und kann Vorräte aus eigener Ernte anlegen. [[ohne Beleg]]
 
 ## Versuche
-### Apfelringe trocknen
-Äpfel in dünne Ringe schneiden und auf eine Schnur fädeln (auch Kräuter oder Chilis aufhängen), an einem warmen, luftigen Ort trocknen. Vorher und nachher wiegen: Das Wasser verdunstet.
+### Vitamin-C-Gehalt verändern [[mat 5.4]]
+Wodurch verändert sich der Vitamin-C-Gehalt von Gartenprodukten? Mit Vitamin-C-Teststäbchen auf der feuchten Schnittfläche (oder im Presssaft) messen und nach einer Minute die Färbung mit der Skala vergleichen. Kinder planen selbst: z. B. Kohlrabi hell oder dunkel, kühl oder warm, roh oder gekocht lagern. Material: helles Gemüse (Kohlrabi, gelbe Paprika) oder helle Früchte, Teststäbchen, ggf. Knoblauchpresse, Topf, Kühlschrank mit Gefrierfach, Schilder.
 
-### Braune Äpfel
+### Apfelringe trocknen [[mat 4.18]]
+5 mm dicke Ringe mit und ohne Zitronensaft, geschält und ungeschält, verschiedene Sorten: Farbe und Geschmack vergleichen. Bei 80 °C und Heißluft etwa 90 Minuten dörren.
+
+### Temperaturen im Holzbackofen messen [[mat 4.20]]
+Holzmenge abwiegen, Temperaturen von Backfläche, Decke und Wand alle 15 Minuten mit dem Infrarot-Thermometer messen, in einer Tabelle notieren und im Diagramm darstellen.
+
+### Braune Äpfel [[ohne Beleg]]
 Drei Apfelscheiben: eine mit Zitronensaft beträufeln, eine in Wasser legen, eine so lassen. Nach einer Stunde vergleichen.
 
-### Milchsäuregärung
-Weißkohl hobeln, mit Salz stampfen, in Glas pressen, bei Raumtemperatur gären lassen (nur mit Aufsicht und Hygieneregeln).
+### Trocknen und wiegen [[ohne Beleg]]
+Apfelringe oder Kräuter vor und nach dem Trocknen wiegen: Das Wasser ist verdunstet.
 
 ## Unterrichtsideen
-- **Erntefest** oder Erntedank in der Schule.
-- **Schulgarten-Kochbuch** mit Rezepten der Klasse.
-- **Marktstand**: Ernte und Gartenprodukte (Kräutersalz, Tee) verkaufen – mit Preisschildern rechnen.
-- **Marktstand auf dem Schulfest.**
-- **Suppentag mit Gartengemüse.**
-- **Kräuterbutter, Pesto und Marmelade herstellen.**
-- **Saisonkalender gestalten.**
-- **Kartoffelfest:** Ernte, Kochen, Spielen.
-- **Gemüse-Detektive:** Woher kommt unser Mittagessen?
+- **Ernte besprechen und planen:** Schritte, Gefäße, Werkzeuge, Menge. [[lkb 47]]
+- **Anbaukalender** als Orientierung für den Erntetermin. [[lkb 47]]
+- **Winterlager** im Keller: Möhren in Sand, Kohl aufhängen, Vorräte kontrollieren. [[lkb 49]]
+- **Paprika und Kräuter** trocknen, Zwiebel- oder Knoblauchzöpfe flechten. [[lkb 49]]
+- **Apfelringe und Apfelkompott** herstellen. [[mat 4.18]]
+- **Backtag** im Holzbackofen: Flammkuchen, Brötchen. [[mat 4.20]]
+- **Erntefest** oder Erntedank in der Schule. [[ohne Beleg]]
+- **Schulgarten-Kochbuch** mit Rezepten der Klasse. [[ohne Beleg]]
+- **Marktstand** auf dem Schulfest mit Preisschildern. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Erntespiel:** Gemüse sammeln und sortieren.
-- **Memory: Saison.**
-- **Wer bin ich?**
-- **Koch-Quiz.**
-- **Marktstand-Rollenspiel.**
+- **Erntespiel:** Wurzel-, Blatt- und Fruchtgemüse sortieren und richtig „ernten“. [[ohne Beleg]]
+- **Memory: Saison.** [[ohne Beleg]]
+- **Wer bin ich?** [[ohne Beleg]]
+- **Marktstand-Rollenspiel.** [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Rezeptkarten mit Bildern, Hilfen bei Schneidetechniken.
-- **Fördern:** Waschen, Schälen, einfache Schritte.
-- **Fordern:** Rezepte anpassen, Mengen umrechnen, Haltbarmachung begründen.
-- **Sicherheit:** Hygiene, Messer, Hitze, Allergien, Hände waschen, Sauberkeit.
+- **Hilfen:** Rezeptkarten mit Bildern, Gefäße und Werkzeuge vorbereitet.
+- **Fördern:** Waschen, einfache Schnitte, Eimer und Gefäße richtig einsetzen.
+- **Fordern:** Mengen umrechnen, Haltbarmachung begründen, Vitamin-C-Versuch selbst planen.
+- **Sicherheit:** Hygiene, Messer, Hitze und Backofen (Topflappen), Allergien, Hände waschen.
 
 ## Wortschatz
-- reif: fertig gewachsen und genießbar
-- haltbar machen: so behandeln, dass es nicht schnell verdirbt
+- ernten: reife Früchte und Gemüse einbringen
+- Wurzelgemüse: Gemüse, von dem man die Wurzel isst
+- Blattgemüse: Gemüse, von dem man die Blätter isst
+- Fruchtgemüse: Gemüse, von dem man die Frucht isst
+- schießen: Der Salat bildet einen Blütenstängel.
+- winterhart: Die Pflanze übersteht Frost im Beet.
+- Solanin: Giftstoff in grünen Kartoffeln und unreifen Tomaten
+- Vitamin C: lebenswichtiger Stoff in Obst und Gemüse
+- dörren: durch Wärme trocknen
+- einkochen: Lebensmittel heiß in Gläser füllen und so haltbar machen
 - saisonal: zur passenden Jahreszeit
-- regional: aus der Gegend
-- ernten: Reife Früchte einbringen
-- einkochen: Lebensmittel durch Erhitzen haltbar machen
-- Saisonkalender: Wann was reif ist
-- Erntedank: Dankfest für die Ernte
-
+- Vorrat: gelagerte Ernte für den Winter
