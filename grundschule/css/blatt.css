@@ -1034,3 +1034,7 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-platzpop .ab-schnell-el:hover{background:var(--flaeche)!important}
 .ab-platzpop .ab-schnell-el span{display:none}
 .ab-platzpop .ab-schnell-el svg{width:18px!important;height:18px!important}
+/* Schnellzugriff: grau und unscheinbar, blau nur beim Darüberfahren */
+.ab-bib .ab-schnell-el svg,.ab-platzpop .ab-schnell-el svg{color:var(--hell)!important}
+.ab-bib .ab-schnell-el:hover svg,.ab-platzpop .ab-schnell-el:hover svg{color:var(--akzent)!important}
+.ab-bib .ab-schnell-el{background:none;border-color:#ebe7e0}
