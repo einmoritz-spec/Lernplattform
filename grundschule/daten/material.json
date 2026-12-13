@@ -70,5 +70,17 @@
  "4.23": {
   "titel": "Ein Bohnentipi bauen",
   "bild": "bilder/material/lkbm-4.23.png"
+ },
+ "1.13": {
+  "titel": "Schnittmuster für eine Samentüte",
+  "bild": "bilder/material/lkbm-1.13.png"
+ },
+ "2.2": {
+  "titel": "Kartoffeln im Eimer",
+  "bild": "bilder/material/lkbm-2.2.png"
+ },
+ "5.5": {
+  "titel": "Früchte ohne Bestäuber?",
+  "bild": "bilder/material/lkbm-5.5.png"
  }
 }
