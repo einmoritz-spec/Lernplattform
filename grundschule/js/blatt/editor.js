@@ -710,7 +710,7 @@ function eckeZiehen(ev, id, seite) {
     const schnapp = RASTER.find(v => Math.abs(v - f) < .02); if (schnapp) { f = schnapp; s = f / f0; }
     const sk = Math.round(sk0 * s * 100) / 100;
     if (Math.abs(sk - 1) < .005) delete b.sk; else b.sk = sk;
-    if (f > .999) { delete b.bf; b.br = "1"; } else { b.bf = Math.round(f * 1000) / 1000; delete b.br; if (voll) b.pos = seite === "r" ? "links" : "rechts"; }
+    if (f > .999 || (voll && b.items?.length > 1)) { delete b.bf; b.br = "1"; } else { b.bf = Math.round(f * 1000) / 1000; delete b.br; if (voll) b.pos = seite === "r" ? "links" : "rechts"; }
     label.textContent = (schnapp && schnapp < 1 ? ({ .75: "¾", .5: "½", .25: "¼" }[schnapp] || (schnapp > .6 ? "⅔" : "⅓")) + " · " : "") + Math.round(sk * 100) + " %";
     label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
     planeRender();
