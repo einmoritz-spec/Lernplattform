@@ -76,6 +76,14 @@ function anweisung(b, c, nr) {
 }
 
 /* einen Baustein rendern (mit Zwischenspeicher) */
+/* Inhalt eines Bausteins gleichmäßig skalieren: für eine breitere bzw. schmalere Fläche setzen und dann verkleinern bzw. vergrößern,
+   so ordnen sich die Inhalte passend neu an (z. B. mehr Zahlenmauern nebeneinander) und alle Abstände wachsen und schrumpfen mit */
+const skFaktor = b => { const v = +b.sk; return v > 0 && Math.abs(v - 1) > .005 ? Math.round(Math.max(.3, Math.min(2, v)) * 1000) / 1000 : 1; };
+function skaliert(b, c, fn) {
+  const sk = skFaktor(b); if (sk === 1) return fn(c);
+  const r = fn({ ...c, w: c.w / sk }), sc = z => ({ ...z, x: (z.x || 0) * sk, y: (z.y || 0) * sk, w: (z.w || 0) * sk, h: (z.h || 0) * sk });
+  return { ...r, h: r.h * sk, svg: `<g transform="scale(${sk})">${r.svg}</g>`, br: (r.br || []).map(y => y * sk), zonen: (r.zonen || []).map(sc), zieh: r.zieh ? { ...r.zieh, schritt: r.zieh.schritt * sk } : r.zieh };
+}
 function rendere(b, c, nr) {
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
   const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + "|" + nr + "|" + JSON.stringify(lhB) + JSON.stringify(lhA);
@@ -83,12 +91,15 @@ function rendere(b, c, nr) {
   const def = B[b.typ];
   let r, tx = null;
   try {
-    let body, a;
+    let body, a, nBody = 0;
     AB.txStart(b, def);
     try {
-      body = def ? AB.mitLesehilfe(lhB, () => def.render(b, c)) : { h: 8, svg: "" };
+      body = def ? AB.mitLesehilfe(lhB, () => skaliert(b, c, cc => def.render(b, cc))) : { h: 8, svg: "" };
+      nBody = AB.txN();
       a = def ? AB.mitLesehilfe(lhA, () => anweisung(b, c, nr)) : null;
     } finally { tx = AB.txEnde(); }
+    // verkleinerte Inhalte: Schriftgröße der Texte für das Bearbeiten mitskalieren
+    const sk = skFaktor(b); if (sk !== 1 && tx) for (let i = 0; i < nBody; i++) if (tx.info[i]) tx.info[i].size *= sk;
     // Klick irgendwo auf den Baustein → passendes Feld in der Seitenleiste
     const haupt = def && (def.haupt || ((def.f || []).find(f => ["lang", "raster", "text"].includes(f.t) && f.k && (!f.wenn || f.wenn(b))) || (def.f || []).find(f => f.k && f.t !== "wuerfel" && (!f.wenn || f.wenn(b))))?.k);
     const feld = haupt && body.h ? { t: "feld", k: haupt, x: 0, y: 0, w: c.w, h: body.h } : null;
@@ -201,5 +212,5 @@ function seiteSvg(L, p, doc, o = {}) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="#fff"/>${svg}</svg>`;
 }
 
-Object.assign(AB, { ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
+Object.assign(AB, { skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();
