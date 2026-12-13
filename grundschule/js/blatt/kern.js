@@ -216,7 +216,7 @@ function lhWort(s, xx, bl, sz, farbe, d) {
    Änderungen stehen im Baustein unter b.tx[nr] = {o: Originaltext, t, b, i, u, m, farbe} und gelten nur,
    solange der Originaltext noch passt (nach „Neu würfeln“ verfallen sie von selbst). */
 let TX = null;
-const txStart = (b, def) => { TX = { b, def, ov: b.tx || {}, n: 0, li: 0, info: [], meta: null, g: 0, grp: null, gr: {} }; };
+const txStart = (b, def) => { TX = { b, def, ov: b.tx || {}, n: 0, li: 0, rst: null, info: [], meta: null, g: 0, grp: null, gr: {} }; };
 const txEnde = () => { const t = TX; TX = null; return t ? { info: t.info, gr: t.gr } : null; };
 /* Textgruppen: alles, was ein satz()- oder txt()-Aufruf schreibt (Satz, Absatz, Beschriftung), lässt sich als Ganzes bearbeiten.
    Änderung steht in b.tx["s<nr>"] = {o: Originaltext, t: neuer Text} und wird vor dem Setzen eingesetzt (Zeilen brechen neu um). */
@@ -486,7 +486,17 @@ function baustein(typ, def) { B[typ] = { typ, ...def }; }
 function raster(n, w, zelleW, abstand = 6) {
   const sp = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + abstand) / (zelleW + abstand))));
   const zw = sp > 1 ? (w - (sp - 1) * abstand) / sp : w;
+  if (TX && !TX.rst && Array.isArray(TX.b?.items) && n === TX.b.items.length) TX.rst = { n, sp, zw, abstand, zeilen: Math.ceil(n / sp) };
   return { sp, zw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (zw + abstand), z: Math.floor(i / sp) }) };
+}
+/* unsichtbare Trefferflächen je Element (Pyramide, Haus, Quadrat …) für Rechtsklick → entfernen */
+function elementFlaechen(r) {
+  const R = TX?.rst; if (!R || !r || !(r.h > 0) || R.n < 2) return r;
+  const hz = r.br && r.br[0] > 0 ? r.br[0] : null, zeile = R.zeilen > 1 ? (hz != null ? hz + R.abstand : (r.h + R.abstand) / R.zeilen) : null;
+  const ih = R.zeilen > 1 ? zeile - R.abstand : (hz != null ? Math.min(hz, r.h) : r.h);
+  let sv = "";
+  for (let i = 0; i < R.n; i++) { const x0 = (i % R.sp) * (R.zw + R.abstand), z = Math.floor(i / R.sp); sv += `<rect data-item="${i}" x="${r2(x0)}" y="${r2(z * (zeile || 0))}" width="${r2(R.zw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0"/>`; }
+  return { ...r, svg: sv + r.svg };
 }
 /* sichere Berechnung einfacher Rechenausdrücke (für eigene Päckchen) */
 function rechne(a) {
@@ -496,6 +506,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+return { elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
 })();
