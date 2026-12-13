@@ -6,7 +6,7 @@ kurz: Obstbäume pflanzen, schneiden und ernten, Beerenobst anbauen, Sorten verk
 lehrplan: th26-sg-4, th10-sg-2
 bild: schulgarten/apfelbaum.svg
 laender: th
-buch: lkb 97–105 | mat 4.15, 4.16, 4.17, 4.18
+buch: lkb 97–105 | mat 4.15, 4.16, 4.17, 4.18, 4.25
 schlagworte: Obst, Apfel, Birne, Kirsche, Obstbaum, Hochstamm, Spindel, Unterlage, Veredelungsstelle, Pflanzschnitt, Erziehungsschnitt, Befruchtersorte, Fremdbestäubung, Sortenverkostung, Erdbeere, Himbeere, Brombeere, Johannisbeere, Stachelbeere, Beerenobst, Vitamin C, Streuobst, Obstbaumschnitt
 ---
 ## Sachinfo
@@ -101,7 +101,7 @@ Alltagssprachlich sind Beeren kleine, saftige, meist intensiv gefärbte Früchte
 ### Himbeeren und Brombeeren [[lkb 103–104]]
 - **Himbeeren** sind Wald(rand)pflanzen. Sie brauchen ständige Bodenbedeckung mit Mulch, einen sonnigen bis halbschattigen Standort und eine **Rankhilfe** (Drahtspalier). Pflanzen kauft man oder gewinnt sie durch Ausläufer. Pflanzzeit Herbst oder zeitiges Frühjahr, Abstand **1,5 m** zwischen den Reihen und **0,4 m** zwischen den Pflanzen. Die jungen Ruten werden auf vier bis fünf Augen zurückgeschnitten, später bleiben vier junge Ruten pro Pflanze, die angebunden werden.
 - **Sorten und Ferien:** Frühtragende Sorten wie „Meeker“, „Willamette“ oder „Tulameen“ kann man in günstigen Lagen ab Anfang Juli ernten. Beginnen die Sommerferien nicht regelmäßig im August, sind **herbsttragende Sorten** wie „Autumn Bliss“ besser: Sie wachsen ohne Stütze, brauchen weniger Pflege und bekommen keine Rutenkrankheit, denn die Ruten tragen noch im selben Jahr und werden nach der letzten Ernte Ende Oktober bodennah abgeschnitten. Sie schmecken aber nicht so aromatisch.
-- **Brombeeren** stellen ähnliche Standortansprüche, der Abstand zwischen den Pflanzen beträgt mindestens 1 m. Sie tragen an den **zweijährigen Trieben**. Pro Pflanze bleiben zwei (höchstens vier) neue Triebe, die am Rankgerüst mehrfach befestigt werden. Im Herbst werden sie auf etwa 3 m gekürzt, die Seitentriebe auf zwei Knospen. Alte, abgetragene Triebe werden nach der Ernte bodennah abgeschnitten. Jungpflanzen gibt es im Container, oder man vermehrt sie durch Absenker. Empfehlenswert sind „Theodor Reimers“ (Ernte Ende Juli bis Mitte September) und die späte stachellose „Oregon Thornless“ (August bis Oktober).
+- **Brombeeren** stellen ähnliche Standortansprüche, der Abstand zwischen den Pflanzen beträgt mindestens 1 m. Sie tragen an den **zweijährigen Trieben**. Pro Pflanze bleiben zwei (höchstens vier) neue Triebe, die am Rankgerüst mehrfach befestigt werden. [[mat 4.25]] Im Herbst werden sie auf etwa 3 m gekürzt, die Seitentriebe auf zwei Knospen. Alte, abgetragene Triebe werden nach der Ernte bodennah abgeschnitten. Jungpflanzen gibt es im Container, oder man vermehrt sie durch Absenker. Empfehlenswert sind „Theodor Reimers“ (Ernte Ende Juli bis Mitte September) und die späte stachellose „Oregon Thornless“ (August bis Oktober).
 
 ### Johannisbeeren, Stachelbeeren und Jostabeeren [[lkb 104]]
 Die Beeren reifen etwa zum Johannistag (24. Juni), im Norden und in höheren Lagen zwei bis drei Wochen später. Wegen der Sommerferien pflanzt man dort besser späte Sorten.
@@ -133,6 +133,7 @@ Im Frühling blüht der Apfelbaum. **Bienen** tragen den Blütenstaub weiter. Da
 ![Einen Ast absägen](schulgarten/obst/schnitt-absaegen.png)
 ![Pflanzschnitt: vorher](schulgarten/obst/pflanzschnitt-vorher.png)
 ![Pflanzschnitt: nachher](schulgarten/obst/pflanzschnitt-danach.png)
+![Erziehungsschnitt: Schnittstellen 1 bis 3 und Ergebnis](schulgarten/obst/erziehungsschnitt.png)
 ![Himbeere](schulgarten/obst/himbeere.png)
 ![Brombeerblüte mit Biene](schulgarten/obst/brombeerbluete.png)
 ![Rote Johannisbeere](schulgarten/obst/rote-johannisbeere.png)
@@ -179,6 +180,9 @@ Spindelbäumchen im Herbst bis zum Austrieb pflanzen: Loch 50 × 50 cm, Pfahl, P
 
 ### Eine Apfel-Spindel schneiden [[mat 4.17]]
 Pflanz-, Erziehungs- und Erhaltungsschnitt an der Spindel üben. Einjährige und zweijährige Zweige an der Rinde und den „Ringelchen“ unterscheiden.
+
+### Ein Rankgerüst für Himbeeren und Brombeeren bauen [[mat 4.25]]
+Spalier von 2 m Länge aus zwei Pfosten in Bodenhülsen und einer Latte mit Draht bauen. Die Hölzer sollen keinen dauerhaften Kontakt mit der Erde haben, damit sie nicht faulen.
 
 ### Apfelringe herstellen [[mat 4.18]]
 Äpfel in Ringe schneiden und trocknen.
