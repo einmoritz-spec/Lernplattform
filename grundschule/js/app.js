@@ -969,7 +969,12 @@ function binden() {
     }
     if (e.key === "ArrowDown" || e.key === "ArrowUp") {
       const es = $$("#leiste .eintrag"); if (!es.length) return;
-      e.preventDefault(); const i = es.findIndex(a => a.classList.contains("aktiv")), n = Math.max(0, Math.min(es.length - 1, i + (e.key === "ArrowDown" ? 1 : -1)));
+      e.preventDefault();
+      // eigene Position merken: die Hervorhebung beim Scrollen kommt verzögert (oder gar nicht), sonst bleibt man hängen
+      const aktiv = es.findIndex(a => a.classList.contains("aktiv")), frisch = leisteTaste.hash === location.hash && Date.now() - leisteTaste.t < 2500;
+      const i = frisch ? leisteTaste.i : Math.max(0, aktiv), n = Math.max(0, Math.min(es.length - 1, i + (e.key === "ArrowDown" ? 1 : -1)));
+      leisteTaste = { hash: location.hash, i: n, t: Date.now() };
+      es.forEach((a, k) => a.classList.toggle("aktiv", k === n)); es[n].scrollIntoView({ block: "nearest" });
       document.getElementById(es[n].dataset.ziel)?.scrollIntoView({ behavior: "smooth" }); return;
     }
     if (e.key === "f") { e.preventDefault(); sucheAuf(); }
@@ -979,6 +984,7 @@ function binden() {
   });
 }
 
+let leisteTaste = { hash: "", i: 0, t: 0 };
 /* ---------- Start ---------- */
 (async () => {
   binden();
