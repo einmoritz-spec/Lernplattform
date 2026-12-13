@@ -332,6 +332,7 @@ baustein("schriftlich", {
       for (const l of o.linien) svg += S.linie((gx + l.von) * k + .3, (gy + l.r) * k, (gx + l.bis) * k - .3, (gy + l.r) * k, { d: .45, farbe: l.farbe || FARBE.tinte });
     });
     const br = []; for (let i = 1; i <= zeilen; i++) br.push(i * rows * k + (i === zeilen ? k : 0));
+    svg += `<rect data-bsp="1" x="${k}" y="${k}" width="${(cols - 2) * k}" height="${(rows - 1) * k}" fill="none" stroke="none"/>`;
     return { h: H, svg, br, zieh: { k: "plusZ", min: 0, max: 40, schritt: k, name: "Zusätzliche Kästchenreihen" } };
   },
 });

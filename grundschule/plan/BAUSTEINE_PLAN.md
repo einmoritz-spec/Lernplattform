@@ -23,6 +23,8 @@ Screenshots schicken. Was schon existiert, ist unten als „vorhanden“ vermerk
   - Antwortlinien nie an Rändern/Rahmen kollidieren lassen.
   - Zusammenhängende Grafiken nie über eine Seite umbrechen (nicht in `TEILBAR` in `layout.js` aufnehmen); Text-artige mit `br` (Bruchstellen) nur, wenn die Abschnitte unabhängig sind.
   - Text immer über `txt`/`satz`/`textEl` aus `kern.js` setzen – dann funktionieren Lesehilfe (Silbenbögen, farbig), direktes Bearbeiten auf dem Blatt und Formatierung automatisch.
+- **„Erstes als Beispiel ausfüllen“ muss bei jedem Baustein mit Lösung funktionieren** (Schalter erscheint automatisch unter „Aufgabenstellung“, Feld `bsp`). Allgemein übernimmt `layout.js` die erste Lösung (Lösungsfarbe `FARBE.loes`) in Leserichtung. Passt das nicht, legt der Baustein den Beispielbereich selbst fest: `<rect data-bsp="1" x y width height fill="none" stroke="none"/>` im SVG (z. B. ganze erste Sachaufgabe, erste schriftliche Rechnung) – oder `beispiel: true` im Baustein und im `render` selbst mit `c.beispiel` zeichnen (z. B. Forscherbogen: erste Zeile mit Vermutung und Beobachtung). Immer im Screenshot prüfen.
+- **Ankreuzen in Tabellen:** die Zellen sind die Felder – keine zusätzlichen Kästchen hineinzeichnen; Lösung/Beispiel als Kreuz mittig in der Zelle.
 - **Bausteine mit Anzahl** heißen das Feld `n` (Label „Anzahl“) – dann geht das Ziehen am oberen/unteren Griff automatisch (mehr/weniger Elemente, vorhandene bleiben).
 - **Bilder:** nur aus der Galerie (`bilder/`) oder Hochladen; keine erfundenen Abbildungen; keine Fotos von Personen.
 - **Git:** Autor `einmoritz-spec`, **nie** Zeilen „Co-Authored-By“ oder Claude-Attribution. Keine Test-/Mockup-Dateien im Repo lassen (außer `tools/test/`).
@@ -52,7 +54,7 @@ Screenshots schicken. Was schon existiert, ist unten als „vorhanden“ vermerk
 1. Server: `cd /home/claude/Lernplattform && (setsid python3 -m http.server 8765 >/dev/null 2>&1 &)` (stirbt zwischendurch – vor jedem Test neu starten, falls „connection refused“).
 2. `python3 grundschule/tools/test/baustein_shot.py <typ> '{"modus":"…"}' /tmp/b-<typ>` → Screenshots ganz, ½ Breite, Lösung, Lesehilfe, Panel; meldet JS-Fehler. **Jeden Modus** einmal durchlaufen und die Bilder ansehen.
 3. `python3 grundschule/tools/test/pruef_alle.py /tmp/pruef.json` → alle Bausteine × 5 Breiten auf Überstand/Überlappung/zerhackte Wörter; neue Bausteine dürfen keine Probleme bei ≥ ½ Breite haben; Mindestbreite sinnvoll.
-4. Checkliste: Lösung korrekt · Lesehilfe sichtbar · Schmalziehen sauber · keine Kollision · Panel übersichtlich (≤ 8 Felder sichtbar, Rest unter „Weitere Einstellungen“) · Klasse 1–4 sinnvoll voreingestellt · Neu würfeln · Ziehen oben/unten (wenn `n`) · Word/PDF-Export öffnen.
+4. Checkliste: Lösung korrekt · Beispiel (`{"bsp":true}`) sinnvoll · Lesehilfe sichtbar · Schmalziehen sauber · keine Kollision · Panel übersichtlich (≤ 8 Felder sichtbar, Rest unter „Weitere Einstellungen“) · Klasse 1–4 sinnvoll voreingestellt · Neu würfeln · Ziehen oben/unten (wenn `n`) · Word/PDF-Export öffnen.
 
 ---
 
@@ -135,7 +137,10 @@ Größte Lücke (bisher nur Forscherbogen, Steckbrief). Allgemein gehaltene Form
 
 ---
 
-## 5. Nach jeder Etappe
+## 5. Bekannte Kleinigkeiten
+- Wörtersuchsel: Kringel-Rechtecke bekommen bei sehr schmaler Breite negative Höhe/`rx` (nur Konsolenmeldung) – bei Gelegenheit begrenzen.
+
+## 6. Nach jeder Etappe
 - Plan abhaken, `ARBEITSBLATT_PLAN.md` → „Weitere Bausteine“ kurz nachtragen.
 - `pruef_alle.py` ohne neue Probleme, Screenshots der neuen Bausteine an Moritz.
 - Commit (Autor einmoritz-spec, ohne Attribution) und Push.
