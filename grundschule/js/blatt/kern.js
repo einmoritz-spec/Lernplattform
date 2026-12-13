@@ -367,7 +367,7 @@ function stern(cx, cy, r, fill, stroke = fill) {
 /* ---------- Zeichenhilfen ---------- */
 const S = {
   linie: (x1, y1, x2, y2, o = {}) => `<line x1="${r2(x1)}" y1="${r2(y1)}" x2="${r2(x2)}" y2="${r2(y2)}" stroke="${o.farbe || FARBE.linie}" stroke-width="${o.d || .3}"${o.strich ? ` stroke-dasharray="${o.strich}"` : ""}${o.rund ? ' stroke-linecap="round"' : ""}/>`,
-  rect: (xx, y, w, h, o = {}) => `<rect x="${r2(xx)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" fill="${o.fill || "none"}"${o.farbe !== "none" ? ` stroke="${o.farbe || FARBE.linie}" stroke-width="${o.d || .3}"` : ""}${o.rx ? ` rx="${o.rx}"` : ""}${o.strich ? ` stroke-dasharray="${o.strich}"` : ""}/>`,
+  rect: (xx, y, w, h, o = {}) => `<rect x="${r2(xx)}" y="${r2(y)}" width="${r2(Math.max(0, w))}" height="${r2(Math.max(0, h))}" fill="${o.fill || "none"}"${o.farbe !== "none" ? ` stroke="${o.farbe || FARBE.linie}" stroke-width="${o.d || .3}"` : ""}${o.rx ? ` rx="${o.rx}"` : ""}${o.strich ? ` stroke-dasharray="${o.strich}"` : ""}/>`,
   kreis: (cx, cy, r, o = {}) => `<circle cx="${r2(cx)}" cy="${r2(cy)}" r="${r2(r)}" fill="${o.fill || "none"}"${o.farbe !== "none" ? ` stroke="${o.farbe || FARBE.linie}" stroke-width="${o.d || .3}"` : ""}/>`,
   pfad: (d, o = {}) => `<path d="${d}" fill="${o.fill || "none"}" stroke="${o.farbe || FARBE.linie}" stroke-width="${o.d || .3}" stroke-linecap="round" stroke-linejoin="round"${o.strich ? ` stroke-dasharray="${o.strich}"` : ""}/>`,
   bild: (src, xx, y, w, h) => `<image href="${x(src)}" x="${r2(xx)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" preserveAspectRatio="xMidYMid meet"/>`,

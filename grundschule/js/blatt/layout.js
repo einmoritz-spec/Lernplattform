@@ -99,6 +99,53 @@ function ueberstand(svg, w) {
   if (!bb || !bb.width) return 0;
   return Math.max(0, bb.x + bb.width - w) + Math.max(0, -bb.x);
 }
+/* „Erstes als Beispiel ausfüllen“: aus der Lösungsfassung nur den Bereich des ersten Elements übernehmen.
+   Bereich = erstes Element des Rasters (data-item="0") oder – allgemein – die erste Lösung in Leserichtung samt allem,
+   was in derselben Zeile direkt daran anschließt (mehrstellige Zahl, ganzes Wort, Haken einer Tabellenzeile).
+   Ein Baustein kann den Bereich selbst festlegen: <rect data-bsp x y width height fill="none"/> im SVG. */
+const BSP_FARBE = FARBE.tinte;
+function beispielOverlay(bodySvg, loesSvg) {
+  if (typeof document === "undefined" || !loesSvg) return "";
+  if (!messSvg) ueberstand("<g/>", 1);
+  messSvg.setAttribute("viewBox", "0 0 100 100"); messSvg.setAttribute("width", "1000"); messSvg.setAttribute("height", "1000");
+  const L = FARBE.loes.toLowerCase();
+  const istRot = el => { const f = (el.getAttribute("fill") || "").toLowerCase(), st = (el.getAttribute("stroke") || "").toLowerCase(), sy = (el.getAttribute("style") || "").toLowerCase(); return f === L || st === L || sy.includes(L); };
+  const kasten = el => { const o = messSvg.getBoundingClientRect(), q = el.getBoundingClientRect(); return { el, l: (q.left - o.left) / 10, o: (q.top - o.top) / 10, r: (q.right - o.left) / 10, u: (q.bottom - o.top) / 10 }; };
+  // Lösungs-Elemente: oberste rote Elemente (ein roter Text mit roten tspans zählt einmal)
+  const rot = () => [...messSvg.querySelectorAll("*")].filter(el => istRot(el) && !(el.parentElement && el.parentElement.closest("*") && [...ahnen(el)].some(istRot))).map(kasten).filter(k => k.r - k.l > .05 || k.u - k.o > .05);
+  function* ahnen(el) { let a = el.parentElement; while (a && a !== messSvg) { yield a; a = a.parentElement; } }
+  let region = null, schon = [];
+  try {
+    messSvg.innerHTML = bodySvg;
+    const eig = messSvg.querySelector("[data-bsp]"), it = messSvg.querySelector('[data-item="0"]');
+    schon = rot().map(({ el, ...k }) => k);
+    if (eig) region = kasten(eig); else if (it && messSvg.querySelector('[data-item="1"]')) region = kasten(it);
+    messSvg.innerHTML = loesSvg;
+    const gleich = (a, b) => Math.abs(a.l - b.l) < .2 && Math.abs(a.o - b.o) < .2 && Math.abs(a.r - b.r) < .2;
+    const K = rot().filter(k => !schon.some(z => gleich(z, k))).sort((a, b) => (a.o - b.o) || (a.l - b.l));
+    let g = [];
+    if (region) g = K.filter(k => { const mx = (k.l + k.r) / 2, my = (k.o + k.u) / 2; return mx >= region.l && mx <= region.r && my >= region.o && my <= region.u; });
+    else if (K.length) {
+      // erste Lösung: oberste Zeile, darin die linke, plus direkt anschließende Teile derselben Zeile
+      const z0 = K[0];
+      if (z0.u - z0.o > 4) g = [z0]; // Verbindungslinie, Kringel um ein senkrechtes Wort: nur das erste
+      else {
+      const zeile = K.filter(k => k.u - k.o <= Math.max(4, 2 * (z0.u - z0.o))).filter(k => Math.min(k.u, z0.u) - Math.max(k.o, z0.o) > Math.min(k.u - k.o, z0.u - z0.o) * .4).sort((a, b) => a.l - b.l);
+      g = [zeile[0]]; let ende = zeile[0].r;
+      for (const k of zeile.slice(1)) { if (k.l - ende <= 3) { g.push(k); ende = Math.max(ende, k.r); } else break; }
+      const l = Math.min(...g.map(k => k.l)), r = Math.max(...g.map(k => k.r)), o = Math.min(...g.map(k => k.o)), u = Math.max(...g.map(k => k.u));
+      for (const k of K) if (!g.includes(k) && k.l >= l - .5 && k.r <= r + .5 && (Math.abs(k.u - o) < 2 || Math.abs(k.o - u) < 2)) g.push(k);
+      }
+    }
+    if (!g.length) return "";
+    // nur die gewählten Lösungs-Elemente behalten (mit ihren Gruppen/Transformationen), alles andere entfernen
+    const behalten = new Set(); for (const k of g) { behalten.add(k.el); for (const a of ahnen(k.el)) behalten.add(a); }
+    const innen = el => g.some(k => k.el.contains(el));
+    for (const el of [...messSvg.querySelectorAll("*")].reverse()) if (!behalten.has(el) && !innen(el) && el.isConnected) el.remove();
+    return `<g data-beispiel="1">${messSvg.innerHTML.split(FARBE.loes).join(BSP_FARBE).split(FARBE.loes.toUpperCase()).join(BSP_FARBE)}</g>`;
+  } catch (e) { return ""; }
+  finally { messSvg.innerHTML = ""; messSvg.setAttribute("width", "10"); messSvg.setAttribute("height", "10"); messSvg.removeAttribute("viewBox"); }
+}
 /* Inhalt eines Bausteins gleichmäßig skalieren: für eine breitere bzw. schmalere Fläche setzen und dann verkleinern bzw. vergrößern,
    so ordnen sich die Inhalte passend neu an (z. B. mehr Zahlenmauern nebeneinander) und alle Abstände wachsen und schrumpfen mit */
 const skFaktor = b => { const v = +b.sk; return v > 0 && Math.abs(v - 1) > .005 ? Math.round(Math.max(.3, Math.min(2, v)) * 1000) / 1000 : 1; };
@@ -108,13 +155,14 @@ function skaliert(b, c, fn) {
   return { ...r, h: r.h * sk, svg: `<g transform="scale(${sk})">${r.svg}</g>`, br: (r.br || []).map(y => y * sk), zonen: (r.zonen || []).map(sc), zieh: r.zieh ? { ...r.zieh, schritt: r.zieh.schritt * sk } : r.zieh };
 }
 function rendere(b, c, nr) {
+  if (b.bsp && B[b.typ]?.beispiel) c = { ...c, beispiel: true };
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
   const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + "|" + nr + "|" + JSON.stringify(lhB) + JSON.stringify(lhA);
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
   let r, tx = null;
   try {
-    let body, a, nBody = 0, eng = false;
+    let body, a, nBody = 0, eng = false, restF = 0;
     AB.txStart(b, def);
     try {
       let z0 = AB.zerhackt();
@@ -137,8 +185,17 @@ function rendere(b, c, nr) {
       eng = !!def && (zh || ueberlappt(body.svg));
       { // Rest: ohne neues Anordnen exakt passend verkleinern
         const ueber = def ? mitLoes({ ...b, sk: skEff }, body.svg, true) : 0;
-        if (ueber >= .8) { const f = c.w / (c.w + ueber), sc = z => ({ ...z, x: (z.x || 0) * f, y: (z.y || 0) * f, w: (z.w || 0) * f, h: (z.h || 0) * f });
+        if (ueber >= .8) { const f = c.w / (c.w + ueber); restF = f; const sc = z => ({ ...z, x: (z.x || 0) * f, y: (z.y || 0) * f, w: (z.w || 0) * f, h: (z.h || 0) * f });
           body = { ...body, h: body.h * f, svg: `<g transform="scale(${r2(f * 1e4) / 1e4})">${body.svg}</g>`, br: (body.br || []).map(y => y * f), zonen: (body.zonen || []).map(sc), autoSk: skEff * f }; }
+      }
+      // erstes Element als Beispiel ausgefüllt (allgemein über die Lösungsfassung)
+      if (def && b.bsp && !c.loes && !def.beispiel && body.h) {
+        try {
+          const bb = { ...b, sk: skEff };
+          const lo = AB.txPause(() => AB.mitLesehilfe(lhB, () => skaliert(bb, { ...c, loes: true }, cc => def.render(JSON.parse(JSON.stringify(bb)), cc))));
+          const ov = beispielOverlay(body.svg, restF ? `<g transform="scale(${r2(restF * 1e4) / 1e4})">${lo.svg}</g>` : lo.svg);
+          if (ov) body = { ...body, svg: body.svg + ov };
+        } catch (e) { console.warn(e); }
       }
       nBody = AB.txN();
       a = def ? AB.mitLesehilfe(lhA, () => anweisung(b, c, nr)) : null;
