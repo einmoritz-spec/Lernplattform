@@ -3,7 +3,7 @@ titel: Gärtnern ohne Garten
 bereich: anbau
 klassen: 1, 2, 3, 4
 kurz: Pflanzgefäße von XS bis XL, Hochbeete, Kartoffeln im Eimer, Kübelpflanzen und richtiges Gießen: Gärtnern auch ohne Beet.
-lehrplan: 
+lehrplan: th26-sg-2, th26-sg-4, th10-sg-6
 bild: schulgarten/gemuesebeet.svg
 laender: th
 buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5

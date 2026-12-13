@@ -153,7 +153,7 @@ Ein **Teich** ist ein Lebensraum für viele kleine Tiere. Mit dem Kescher fangen
 ![Mückenlarve](schulgarten/teich/muecklarve.png)
 ![Wasserwanzen](schulgarten/teich/wasserwanzen.png)
 ![Wasserkäfer](schulgarten/teich/wasserkaefer.png)
-![Wasserassel](schulgarten/teich/wasserrassel.png)
+![Wasserassel](schulgarten/teich/wasserassel.png)
 ![Fliegenlarve](schulgarten/teich/fliegenlarve.png)
 
 ## Aufgaben
