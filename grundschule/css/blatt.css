@@ -772,11 +772,10 @@ body.ab-geteilt .ab-a4{display:flex}
 .ab-kalib-knoepfe{display:flex;justify-content:flex-end;gap:8px}
 
 /* freie Plätze auf dem Blatt */
-.ab-platz{position:absolute;display:grid;place-items:center;padding:0;margin:0;border:0;background:none;cursor:pointer;z-index:2;border-radius:6px;opacity:.28;transition:opacity .15s,background .15s}
-.ab-platz span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--akzent,#2d6cdf);color:var(--akzent,#2d6cdf);background:rgba(255,255,255,.85)}
-.ab-platz span svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
-.ab-platz:hover,.ab-platz.aktiv{opacity:1;background:rgba(45,108,223,.05);outline:1.5px dashed rgba(45,108,223,.45);outline-offset:-2px}
-.ab-platz.aktiv span{background:var(--akzent,#2d6cdf);color:#fff}
+.ab-platz{position:absolute;display:grid;place-items:center;padding:0;margin:0;border:0;background:none;z-index:2;pointer-events:none;opacity:.35;transition:opacity .12s}
+.ab-platz span{display:grid;place-items:center;width:40px;height:34px;pointer-events:auto;cursor:pointer;color:#8a8f98;background:none;border:0;border-radius:0}
+.ab-platz span svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.ab-platz:hover,.ab-platz.aktiv,.ab-platz:has(span:hover){opacity:.9}
 body.ab-zieht-ecke .ab-platz,body.ab-zieht-breite .ab-platz{display:none}
 @media print{.ab-platz{display:none}}
 /* ganzen Satz direkt bearbeiten */
@@ -786,3 +785,5 @@ body.ab-zieht-ecke .ab-platz,body.ab-zieht-breite .ab-platz{display:none}
 .ab-haus-reihe span{font-size:13px;font-weight:800;margin-right:4px}
 .ab-haus-reihe button{display:block;width:auto;flex:1;text-align:center;padding:6px 8px;font-size:13px}
 .ab-haus-reihe button.an{background:var(--akzent);color:#fff}
+.ab-platz:not(.neben){align-items:start}
+.ab-platz:not(.neben) span{margin-top:4px}
