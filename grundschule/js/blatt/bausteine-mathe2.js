@@ -207,8 +207,10 @@ baustein("sachaufgabe", {
       }
       const zeilen = d.schema === false ? [["", 3]] : (d.modus === "frage" ? [["F:", 1, t.frage(v)], ["R:", 1, rechnung(t, v)], ["A:", 1, t.antw(v)]] : [["F:", 0], ["R:", 1, rechnung(t, v)], ["A:", 1, t.antw(v)]]).filter(z0 => z0[1]);
       for (const [l, n, loes] of zeilen) {
-        const lw = l ? 7 : 0, Lz = linien(c, n, wT - lw);
-        svg += (l ? txt(xT, y + Lz.grund[0] + .2, l, lab) : "") + g(y, Lz.svg + (c.loes && loes ? AB.loesAufLinien(loes, Lz, c.lin, { ...c, w: wT - lw }) : ""), xT + lw);
+        /* Rechnung: Rechenfläche kariert (oben), Antwort und Frage liniert (darunter) */
+        const lw = l ? 7 : 0, karo = l === "R:" && !AB.LINEATUR[c.lin]?.karo, art = karo ? (c.lin === "1" || c.lin === "2" ? "k7" : "k5") : c.lin;
+        const Lz = lineatur(art, wT - lw, karo ? (art === "k7" ? 3 : 4) * n : Math.max(1, n));
+        svg += (l ? txt(xT, y + Lz.grund[0] + .2, l, lab) : "") + g(y, Lz.svg + (c.loes && loes ? AB.loesAufLinien(loes, Lz, art, { ...c, w: wT - lw }) : ""), xT + lw);
         y += Lz.h + 1;
       }
       y += 3; br.push(y - 1);
