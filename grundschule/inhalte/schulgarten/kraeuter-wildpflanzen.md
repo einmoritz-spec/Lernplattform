@@ -6,7 +6,7 @@ kurz: Küchenkräuter anbauen, Kräuterspirale und Kräuterturm bauen, Düfte er
 lehrplan: th26-sg-4, th26-sg-6, th10-sg-2
 bild: schulgarten/kraeuter.svg
 laender: th
-buch: lkb 90–98, 115–119 | mat 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12
+buch: lkb 90–98, 115–119 | mat 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.14
 schlagworte: Kräuter, Schnittlauch, Petersilie, Pfefferminze, Zitronenmelisse, Thymian, Salbei, Rosmarin, Lavendel, Basilikum, Dill, Pesto, ätherisches Öl, Öldrüsen, Kräuterspirale, Kräuterturm, Mittelmeerkräuter, Wildpflanzen, Unkraut, Zeigerpflanzen, Giersch, Vogelmiere, Bärlauch, Giftpflanzen, Duft, Tee
 ---
 ## Sachinfo
@@ -196,6 +196,9 @@ Pesto alla Genovese aus Basilikum, Olivenöl, Pinienkernen, Knoblauch und Salz h
 
 ### Vom Samen zum Samen [[mat 4.7]]
 Eine Pflanze vom Samen bis zur Frucht beobachten und in einem Protokoll sieben Stadien zeichnen.
+
+### Gebackene Brennnessel-Chips [[mat 4.14]]
+Nur den oberen Teil großer Brennnesseln an der Spitze anfassen, die Blätter zwischen Küchenkrepp mit dem Nudelholz überrollen, damit die Brennhaare abbrechen, und nur frische, grüne Blätter ohne Tierspuren nehmen. Durch dünnen Teig aus 100 g Mehl und 250 ml Wasser ziehen, in heißem Öl knusprig braun backen (Vorsicht, Öl kann spritzen) oder ohne Öl bei 200 °C etwa 10 Minuten im Ofen backen. Das Material steht im Materialband ohne Verweis im Handbuch.
 
 ### Samenbank im Boden [[lkb 118–119]]
 Bodenproben aus dem Garten in Töpfe füllen, regelmäßig, aber nicht zu stark gießen und anfangs mit einer Plastiktüte abdecken. Beobachten, welche Wildpflanzen keimen.
