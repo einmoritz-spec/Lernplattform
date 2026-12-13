@@ -41,7 +41,18 @@ def inline(t):
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?!\w)", r"<em>\1</em>", t)
     t = re.sub(r"`(.+?)`", r"<code>\1</code>", t)
     t = re.sub(r"\[(.+?)\]\((https?://[^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', t)
+    t = re.sub(r"\[\[ohne Beleg\]\]", '<span class="ohnebeleg" data-tip="Im Fachbuch nicht belegt">ohne Beleg</span>', t)
+    t = re.sub(r"\[\[(lkb|mat)\s+([^\]]+)\]\]", quelle, t)
     return t
+
+
+def quelle(m):
+    """[[lkb 23]] / [[lkb 58–59]] = Handbuch S., [[mat 1.2]] = Material im Materialband."""
+    art, ref = m.group(1), m.group(2).strip()
+    if art == "mat":
+        return f'<a class="quelle" href="#" data-buch="lkbm|{ref}" data-tip="Materialband">Mat. {ref}</a>'
+    erste = re.match(r"\d+", ref).group(0)
+    return f'<a class="quelle" href="#" data-buch="lkb|{erste}" data-tip="Handbuch">S. {ref}</a>'
 
 
 def md(text):
@@ -111,6 +122,7 @@ def md(text):
 
 def plain(text):
     t = re.sub(r"!\[.*?\]\(.*?\)", "", text)
+    t = re.sub(r"\[\[.*?\]\]", "", t)
     t = re.sub(r"[*#>`★=]", " ", t)
     return re.sub(r"\s+", " ", t).strip()
 
@@ -154,6 +166,19 @@ def pruefe_doppelt(pfad, titel, inhalt):
     absaetze = [a.strip() for a in re.split(r"\n\s*\n", inhalt) if a.strip() and not a.strip().startswith(("-", "#", "|", ">"))]
     for a in {x for x in absaetze if absaetze.count(x) > 1}:
         FEHLER.append(f"{pfad.name} / {titel}: Absatz doppelt – „{a[:50]}“")
+
+
+def buchRefs(v):
+    """buch: lkb 23–28, 58–61 | mat 1.1–1.8  ->  [{id, text, seite}]"""
+    out = []
+    for teil in [x.strip() for x in v.split("|") if x.strip()]:
+        m = re.match(r"^(lkb|mat)\s+(.+)$", teil)
+        if not m:
+            FEHLER.append(f"buch: unverständlich „{teil}“"); continue
+        art, rest = m.groups()
+        erste = re.match(r"[\d.]+", rest).group(0)
+        out.append({"id": "lkb" if art == "lkb" else "lkbm", "text": rest if art == "mat" else rest, "ref": erste, "mat": art == "mat"})
+    return out
 
 
 def baue_thema(pfad, fach):
@@ -211,6 +236,8 @@ def baue_thema(pfad, fach):
         "werkzeuge": werkzeuge, "abschnitte": abschnitte, "aufgaben": aufgaben,
         "wortschatz": wortschatz, "bilder": bilder,
     }
+    if kopf.get("buch"):
+        thema["buch"] = buchRefs(kopf["buch"])
     text = " ".join([thema["titel"], thema["kurz"], kopf.get("schlagworte", "")] + volltext
                     + [w["wort"] for w in wortschatz])
     meta = {k: thema[k] for k in ("id", "fach", "titel", "bereich", "klassen", "kurz", "lehrplan", "bild", "laender")}

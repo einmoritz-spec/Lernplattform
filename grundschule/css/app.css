@@ -589,3 +589,14 @@ body.start:not(.gescrollt) .blatt-chip:hover{background:rgba(255,255,255,.28)}
 body.start:not(.gescrollt) .blatt-chip b{background:#fff;color:var(--akzent)}
 body.ab-modus .blatt-chip{display:none}
 .knoepfe{align-items:center}
+
+/* Fachliteratur */
+.quelle{color:var(--hell);font-size:.72em;font-weight:700;text-decoration:none;white-space:nowrap;margin-left:2px;vertical-align:.12em;opacity:.85}
+.quelle:hover{color:var(--akzent);text-decoration:underline;opacity:1}
+.ohnebeleg{font-size:.68em;font-weight:700;color:#b07a2a;background:#f6ecd8;border-radius:5px;padding:1px 6px;margin-left:3px;white-space:nowrap;vertical-align:.1em}
+.im-buch{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--grau);text-decoration:none;padding:2px 9px;border-radius:999px;background:var(--akzent-hell)}
+.im-buch:hover{color:var(--akzent)}
+.thema-kopf .meta{flex-wrap:wrap}
+.lit{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:8px 0;border-top:1px solid #0001}
+.lit small{display:block;color:var(--grau);font-size:12px;margin-top:2px}
+.lit .knopf{white-space:nowrap;flex:none}
