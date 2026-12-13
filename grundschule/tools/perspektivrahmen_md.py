@@ -1,3 +1,4 @@
+import re
 """Perspektivrahmen: Absatzliste (tools/perspektivrahmen.py) -> lehrplaene/pr-sachunterricht.md
 Aufruf: python3 tools/perspektivrahmen_md.py <blocks.json> lehrplaene/pr-sachunterricht.md"""
 import json, re, sys
@@ -144,6 +145,79 @@ def uebersicht(t):
     out += ["- " + x for x in teile[1:]]
     return out
 
+KASTEN = re.compile(r"(?:((?:\w+ Perspektive)(?:: [^:]*?)?) ?)?(Perspektivenbezogene Denk-, Arbeits- und Handlungsweisen):\s*(DAH [A-Z]+ 1:.*)$")
+
+def kasten(z):
+    """Übersichtskasten am Ende eines Absatzes/Spiegelstrichs herauslösen und zeilenweise setzen."""
+    m = KASTEN.search(z)
+    if not m: return None
+    vor = z[:m.start()].rstrip()
+    out = [vor] if vor else []
+    out += ([m.group(1)] if m.group(1) else []) + ["[" + m.group(2) + "]"]
+    for t in re.split(r"\s(?=(?:DAH|TB) [A-Z]+ \d:)", m.group(3)):
+        k = re.match(r"^(.*?) (Perspektivenbezogene Themenbereiche):$", t)
+        if k:
+            out += ["- " + k.group(1), "[" + k.group(2) + "]"]
+        elif t.endswith("Perspektivenbezogene Themenbereiche:"):
+            out += ["- " + t[:-len("Perspektivenbezogene Themenbereiche:")].strip(), "[Perspektivenbezogene Themenbereiche]"]
+        else: out.append("- " + t)
+    return out
+
+ABB = re.compile(r"^Abb\. ?(\d+):")
+NR = re.compile(r"(?<=[.!?:)\u201c\u201d]) (\d{1,2})\. (?=[A-ZÄÖÜ\u201e])")
+
+def nachbearbeiten(zeilen, ls):
+    """Abbildungen als Bildzeile; in Lernsituationen nummerierte Aufgaben auf eigene Zeilen."""
+    out, offen = [], []
+    zl = []
+    for z in zeilen:
+        zl += kasten(z) or [z]
+    zl2 = []
+    for z in zl:
+        m = re.match(r"^(.*?Perspektive(?:: [^\[]*?)?) (Perspektivenbezogene (?:Denk-, Arbeits- und Handlungsweisen|Themenbereiche)):$", z)
+        if m and not z.startswith("- "):
+            zl2 += [m.group(1), "[" + m.group(2) + "]"]; continue
+        if z.startswith("- ") and z.endswith(" Perspektivenbezogene Themenbereiche:"):
+            zl2 += [z[:-len(" Perspektivenbezogene Themenbereiche:")], "[Perspektivenbezogene Themenbereiche]"]; continue
+        m = re.match(r"^(.+?) (\w+ Perspektive)$", z)
+        if m and zl2 is not None and False: pass
+        zl2.append(z)
+    # Titel „… Perspektive“ am Ende des vorigen Absatzes, Kasten folgt in der nächsten Zeile
+    zl = []
+    for i, z in enumerate(zl2):
+        nxt = zl2[i + 1] if i + 1 < len(zl2) else ""
+        m = re.match(r"^(.+?) (\w+ Perspektive)$", z)
+        if m and nxt.startswith(("Perspektivenbezogene Denk-", "[Perspektivenbezogene Denk-")):
+            zl += [m.group(1), m.group(2)]
+        else: zl.append(z)
+    for z in zl:
+        if offen and not z.startswith(("- ", "[", "!", "#")) and z[:1].islower() and out and not out[-1].startswith(("[", "!")):
+            # Satz läuft nach dem Bild weiter: erst den Satz schließen, dann das Bild setzen
+            out[-1] = (out[-1][:-1] + z) if out[-1].endswith("-") else out[-1] + " " + z
+            out += offen; offen = []; continue
+        out += offen; offen = []
+        if out and out[-1].endswith("-") and not out[-1].endswith(" -") and z[:1].islower() and not z.startswith(("- ", "[", "!")):
+            out[-1] = out[-1][:-1] + z; continue
+        m = ABB.match(z)
+        if m:
+            bild = f"![{z}](pr/abb{m.group(1)}.webp)"
+            if out and not out[-1].startswith(("[", "!", "#")) and not out[-1].rstrip().endswith((".", "!", "?", ":", ")", "\u201c")):
+                offen.append(bild)
+            else: out.append(bild)
+            continue
+        if ls and not z.startswith(("- ", "[", "![")):
+            m0 = re.match(r"^(\d{1,2})\. ", z)
+            nxt = int(m0.group(1)) + 1 if m0 else 1
+            teile, pos = [], 0
+            for mm in NR.finditer(z):
+                if int(mm.group(1)) == nxt and (nxt > 1 or True):
+                    teile.append(z[pos:mm.start()]); pos = mm.start() + 1; nxt += 1
+            if teile:
+                teile.append(z[pos:])
+                out += [t.strip() for t in teile if t.strip()]; continue
+        out.append(z)
+    return out + offen
+
 def schreiben(knoten, pfad):
     out = ["# Perspektivrahmen Sachunterricht", "land: pr", "fach: sachunterricht",
            "stand: Gesellschaft für Didaktik des Sachunterrichts (GDSU, Hrsg.): Perspektivrahmen Sachunterricht. Vollständig überarbeitete und erweiterte Ausgabe. Bad Heilbrunn: Klinkhardt 2013", ""]
@@ -154,7 +228,7 @@ def schreiben(knoten, pfad):
         if k["b"] != b:
             b = k["b"]; out.append(f"### {b}")
         out.append(f"#### {k['id']} | {k['t']} | {k['s']}")
-        out += k["z"]
+        out += nachbearbeiten(k["z"], k["id"].startswith("pr-ls-"))
     open(pfad, "w", encoding="utf-8").write("\n".join(out) + "\n")
 
 if __name__ == "__main__":

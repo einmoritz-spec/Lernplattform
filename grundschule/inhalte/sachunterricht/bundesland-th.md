@@ -4,7 +4,7 @@ bereich: raum
 klassen: 3, 4
 kurz: Das grüne Herz Deutschlands: Landkreise, Städte, Flüsse, Thüringer Wald und Kultur.
 laender: th
-lehrplan: th15-s-18, pr-geo-tb3, pr-geo-tb4
+lehrplan: th15-s-18, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-th.svg
 schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise
 ---
