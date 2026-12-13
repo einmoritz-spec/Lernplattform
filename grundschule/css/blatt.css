@@ -812,3 +812,10 @@ body.ab-zieht-ecke .ab-platz,body.ab-zieht-breite .ab-platz{display:none}
 .ab-band .ab-schieber label{white-space:nowrap;margin:0;font-size:12.5px}
 .ab-band .ab-range{min-width:64px;width:84px;flex:none}
 .ab-band .ab-sl input[type=number]{width:44px;font-size:12.5px;padding:3px 2px}
+
+/* Ziehgriff unter jeder Lineatur-Fläche */
+.ab-lgriff{position:absolute;width:34px;height:10px;z-index:4;cursor:ns-resize;touch-action:none;display:grid;place-items:center}
+.ab-lgriff::after{content:"";width:22px;height:3px;border-radius:3px;background:var(--akzent);opacity:.45;transition:opacity .12s,width .12s}
+.ab-lgriff:hover::after,.ab-lgriff:active::after{opacity:1;width:30px}
+@media (pointer:coarse){.ab-lgriff{width:56px;height:26px;margin-left:-11px}.ab-lgriff::after{width:30px;height:4px;opacity:.6}}
+@media print{.ab-lgriff{display:none}}
