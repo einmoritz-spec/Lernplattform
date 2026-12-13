@@ -16,7 +16,7 @@ const WORTTHEMEN = {
   "sachunterricht/fruehblueher": ["fruehling", "blumen"], "sachunterricht/pflanzen-wachstum": ["pflanzenteile"], "sachunterricht/fotosynthese": ["pflanzenteile"],
   "sachunterricht/nutzpflanzen": ["gemuese", "obst"], "sachunterricht/erste-hilfe": ["gesundheit"], "sachunterricht/nahrungskette": ["wald", "wiese"],
   "sachunterricht/klassengemeinschaft": ["gefuehle"], "sachunterricht/stoffe": ["kueche"], "sachunterricht/energie": ["strom"],
-  "schulgarten/gemueseanbau": ["gemuese"], "schulgarten/obst-beeren": ["obst"], "schulgarten/blumen-zierpflanzen": ["blumen"],
+  "schulgarten/gemueseanbau": ["gemuese", "beetpflege"], "schulgarten/obst-beeren": ["obst"], "schulgarten/blumen-zierpflanzen": ["blumen"],
   "schulgarten/kraeuter-wildpflanzen": ["garten", "blumen"], "schulgarten/gartengeraete": ["gartengeraete", "garten"], "schulgarten/schulgarten-gestalten": ["garten"],
   "schulgarten/nuetzlinge": ["wiese"], "schulgarten/aussaat-keimung": ["pflanzenteile", "garten"], "schulgarten/ernte-verwertung": ["gemuese", "obst"],
   "schulgarten/gartenjahr-klima": ["fruehling", "sommer", "herbst", "winter"], "schulgarten/boden-kompost": ["garten", "umwelt"],

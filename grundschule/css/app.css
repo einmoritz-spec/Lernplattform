@@ -386,6 +386,7 @@ figure.bild figcaption{font-size:13px;color:var(--grau);margin-top:8px;text-alig
 .text table.tab{border-collapse:collapse;width:100%;margin:6px 0 14px;font-size:14.5px;break-inside:avoid;background:var(--karte);border-radius:10px;overflow:hidden;box-shadow:var(--schatten)}
 .text table.tab th{background:var(--akzent-hell);color:var(--akzent);text-align:left;font-weight:800;padding:7px 12px}
 .text table.tab td{padding:6px 12px;border-top:1px solid var(--flaeche);vertical-align:top}
+.text.spalten table.tab:has(th:nth-child(5)),.text.spalten table.tab:has(tr:nth-child(9)){column-span:all;margin:14px 0 18px}
 
 
 /* ---------- Zeitschriften ---------- */
