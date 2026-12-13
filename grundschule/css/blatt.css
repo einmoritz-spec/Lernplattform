@@ -791,3 +791,24 @@ body.ab-zieht-ecke .ab-platz,body.ab-zieht-breite .ab-platz{display:none}
 .ab-platz span svg{width:24px;height:24px}
 .ab-platz.neuseite{overflow:visible}
 .ab-platz.neuseite span{position:absolute;top:6px;left:50%;transform:translateX(-50%)}
+
+/* Schieber für Maße (mm) */
+.ab-schieber{display:flex;flex-direction:column;gap:5px}
+.ab-sl{display:flex;align-items:center;gap:10px}
+.ab-sl input[type=number]{width:54px;flex:none;border:1px solid var(--linie);border-radius:8px;background:var(--karte);padding:5px 4px;text-align:center;font:700 13px Nunito;outline:0;-moz-appearance:textfield}
+.ab-sl input[type=number]::-webkit-inner-spin-button{display:none}
+.ab-sl input[type=number]:focus{border-color:var(--akzent)}
+.ab-range{-webkit-appearance:none;appearance:none;flex:1;min-width:70px;height:26px;background:none;margin:0;cursor:pointer;touch-action:pan-y}
+.ab-range::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(to right,var(--akzent) var(--p,0%),var(--linie) var(--p,0%))}
+.ab-range::-moz-range-track{height:4px;border-radius:4px;background:var(--linie)}
+.ab-range::-moz-range-progress{height:4px;border-radius:4px;background:var(--akzent)}
+.ab-range::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-7px;border-radius:50%;background:#fff;border:2px solid var(--akzent);box-shadow:0 1px 4px rgba(0,0,0,.2);transition:transform .1s}
+.ab-range::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--akzent);box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.ab-range:active::-webkit-slider-thumb{transform:scale(1.15)}
+.ab-range:focus{outline:0}
+.ab-range:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px rgba(45,108,223,.25)}
+@media (pointer:coarse){.ab-range{height:34px}.ab-range::-webkit-slider-thumb{width:24px;height:24px;margin-top:-10px}}
+.ab-band .ab-schieber{flex-direction:row;align-items:center;gap:8px}
+.ab-band .ab-schieber label{white-space:nowrap;margin:0;font-size:12.5px}
+.ab-band .ab-range{min-width:64px;width:84px;flex:none}
+.ab-band .ab-sl input[type=number]{width:44px;font-size:12.5px;padding:3px 2px}

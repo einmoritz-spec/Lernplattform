@@ -386,6 +386,13 @@ function auswahlFelder() {
 }
 /* Was passt kompakt ins Menüband? Alles andere klappt rechts auf. */
 const BAND_EXTRA = new Set(["anw", "stufe", "wuerfel", "breite"]);
+/* Zahlenfeld: Maße (mm) als Schieber mit Zahlfeld, sonst Plus/Minus */
+function zahlFeld(f, id, wert, lab) {
+  const v = wert ?? f.std ?? f.min ?? "", mm = f.schieber ?? (/\(mm\)/.test(f.l || "") && f.max != null && f.min != null && f.max - f.min <= 400);
+  if (!mm) return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${v}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
+  const p = Math.max(0, Math.min(100, ((+v || 0) - f.min) / (f.max - f.min) * 100));
+  return `<div class="ab-f ab-schieber">${lab}<div class="ab-sl"><input type="range" data-sl class="ab-range" min="${f.min}" max="${f.max}" step="${f.step || 1}" value="${v}" style="--p:${p}%" aria-label="${esc(f.l || "")}"><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min}" max="${f.max}" step="${f.step || 1}" value="${v}"></div></div>`;
+}
 const imBand = f => ["zahl", "an", "wahl", "katwahl", "text", "knopf", "bild"].includes(f.t) || (f.t === "mehr" && f.o.length <= 4);
 
 function baueBand() {
@@ -933,7 +940,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
       case "text": return `<div class="ab-f">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.platzhalter ? `placeholder="${esc(f.platzhalter)}"` : ""} value="${esc(wert ?? "")}"></div>`;
       case "lang": if (f.rich) return `<div class="ab-f">${lab}${richFeld(f.k, wert, f.zeilen || 4, f.gen)}</div>`;
         return `<div class="ab-f">${lab}<textarea id="${id}" data-k="${f.k}" rows="${f.zeilen || 4}" ${f.gen ? "data-gen" : ""}>${esc(wert ?? "")}</textarea></div>`;
-      case "zahl": return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${wert ?? f.std ?? f.min ?? ""}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
+      case "zahl": return zahlFeld(f, id, wert, lab);
       case "an": return `<label class="ab-f ab-schalter"><input type="checkbox" data-k="${f.k}" ${f.gen ? "data-gen" : ""} ${(f.standard ? wert !== false : wert) ? "checked" : ""}><span></span><em>${esc(lt)}${lh ? `<small>${esc(lh)}</small>` : ""}</em></label>`;
       case "wahl": {
         const akt = String(wert ?? f.std), lang = Math.max(...f.o.map(o => o[1].length));
@@ -1463,6 +1470,12 @@ function bindeFelder(box, d, istBaustein) {
     if (/^lm/.test(k)) { AB.setzeLinEigen(doc.s); $$(".ab-lin button", box).forEach(bt => { const sv = bt.querySelector("svg"); if (sv) sv.outerHTML = linBild(bt.dataset.v || doc.s.lin || "2"); }); } if (k === "name" && el.dataset.ziel === "doc") { const n = $("#abName"); if (n) n.value = v; } if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); geaendert(!!panelNeu); if (!panelNeu) liveNeu(box, d); };
   $$("input[type=text][data-k], textarea[data-k]", box).forEach(el => el.oninput = () => setze(el, el.dataset.k, el.value, true, false));
   $$("input[type=number][data-k]", box).forEach(el => el.onchange = el.oninput = () => { const v = parseFloat(el.value); if (isNaN(v)) return; setze(el, el.dataset.k, Math.max(+el.min || -1e9, Math.min(+el.max || 1e9, v)), true, false); });
+  $$("input[data-sl]", box).forEach(sl => {
+    const num = sl.parentElement.querySelector("input[type=number]");
+    const fuell = () => sl.style.setProperty("--p", ((+sl.value - +sl.min) / (+sl.max - +sl.min) * 100) + "%");
+    sl.oninput = () => { num.value = sl.value; fuell(); num.oninput(); };
+    num.addEventListener("input", () => { sl.value = num.value; fuell(); });
+  });
   $$("[data-schritt]", box).forEach(bt => bt.onclick = () => { const inp = bt.parentElement.querySelector("input"); const st = +inp.step || 1; inp.value = Math.max(+inp.min || -1e9, Math.min(+inp.max || 1e9, (parseFloat(inp.value) || 0) + st * +bt.dataset.schritt)); inp.oninput(); });
   $$("input[type=checkbox][data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.checked, false, true));
   $$("select[data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.value, false, true));
