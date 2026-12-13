@@ -7,7 +7,7 @@ const OPT = () => { const g = new Map([["Eigene Aufgabe", [["eigen", "Eigener Te
 const RECHNEN = [["auto", "wie in der Vorlage"], ["karo", "Karokästchen"], ["linien", "Linien"], ["pfeil", "Pfeilbild"], ["keine", "kein Rechenfeld"]];
 
 function pfeil(w, h, c) {
-  let svg = "", n = 4, bw = Math.min(28, w / 6), by = h - 11, g = (w - n * bw) / (n - 1);
+  let svg = "", n = Math.max(2, Math.min(6, c.kaesten || 4)), bw = Math.min(28, w / 6), by = h - 11, g = (w - n * bw) / (n - 1);
   for (let i = 0; i < n; i++) svg += S.rect(i * (bw + g), by, bw, 9, { d: .35, rx: 1.5 });
   for (let i = 0; i < n - 1; i++) {
     const x1 = i * (bw + g) + bw + 1.5, x2 = (i + 1) * (bw + g) - 1.5, xm = (x1 + x2) / 2;
@@ -17,16 +17,19 @@ function pfeil(w, h, c) {
   return svg;
 }
 
+AB.taPfeil = pfeil;
+
 baustein("textaufgabe", {
   name: "Textaufgabe", kat: "mathe", ic: "M5 4h14v16H5zM8 8h8M8 11h8M8 14h4M13 16h3",
   such: "textaufgabe textaufgaben sachaufgabe sachaufgaben duden rechnung antwort antwortsatz überschlag pfeilbild kapitänsaufgabe geld längen gewichte rauminhalte zeit abschlusstest",
-  neu: () => ({ aufgabe: "s06-1", rechnen: "auto", hoehe: 0, bild: true, antwort: true, nr: "" }),
+  neu: () => ({ aufgabe: "s06-1", rechnen: "auto", hoehe: 0, kaesten: 4, bild: true, antwort: true, nr: "" }),
   f: [
     { t: "katwahl", k: "aufgabe", l: "Aufgabe", o: OPT },
     { t: "lang", k: "text", l: "Aufgabentext (leer = Original)", zeilen: 4 },
     { t: "text", k: "nr", l: "Nummer (z. B. 1)" },
     { t: "wahl", k: "rechnen", l: "Rechenfeld", o: RECHNEN },
     { t: "zahl", k: "hoehe", l: "Höhe Rechenfeld (mm, 0 = Vorlage)", min: 0, max: 120, step: 2, wenn: d => d.rechnen !== "keine" },
+    { t: "zahl", k: "kaesten", l: "Kästchen im Pfeilbild", min: 2, max: 6, step: 1, wenn: d => d.rechnen === "pfeil" || ((d.rechnen === "auto" || !d.rechnen) && (DATA().find(x => x[0] === d.aufgabe) || [])[4] === "pfeil") },
     { t: "an", k: "bild", l: "Illustration zeigen", wenn: d => { const t = DATA().find(x => x[0] === d.aufgabe); return !!(t && t[7]); } },
     { t: "an", k: "antwort", l: "Antwortzeile" },
   ],
@@ -53,7 +56,7 @@ baustein("textaufgabe", {
       y += size * .5 + 2;
       if (art === "karo") svg += S.karo(0, y, c.w, h, 5, { farbe: "#c9d2db", d: .18 }) + S.rect(0, y, c.w, h, { d: .25, farbe: "#c9d2db" });
       else if (art === "linien") for (let i = 1; i <= Math.floor(h / 8); i++) svg += S.linie(0, y + i * 8, c.w, y + i * 8, { farbe: FARBE.hell, d: .3 });
-      else svg += S.g(0, y, pfeil(c.w, h, c));
+      else svg += S.g(0, y, pfeil(c.w, h, { ...c, kaesten: d.kaesten }));
       y += h + 3;
     }
     if (d.antwort !== false) {
@@ -95,7 +98,7 @@ AB.B.textaufgabe.word = async (d, c, W) => {
     let svg;
     if (art === "karo") svg = AB.S.karo(0, 0, w, h, 5, { farbe: "#c9d2db", d: .18 }) + AB.S.rect(0, 0, w, h, { d: .25, farbe: "#c9d2db" });
     else if (art === "linien") { svg = ""; for (let i = 1; i <= Math.floor(h / 8); i++) svg += AB.S.linie(0, i * 8, w, i * 8, { farbe: FARBE.hell, d: .3 }); }
-    else svg = AB.S.g(0, 0, pfeil(w, h, c));
+    else svg = AB.S.g(0, 0, pfeil(w, h, { ...c, kaesten: d.kaesten }));
     out.push(await W.bild(svg, w, h));
   }
   if (d.antwort !== false) {
