@@ -222,22 +222,24 @@ const R = {
     const ww = Math.max(...l.map(it => txtBreite(W(it, d), { fam: c.fam, size: gs })));
     let y = 0, svg = ""; const br = [];
     if (d.speicher !== false) { const sp = speicher(d, c, l); svg += sp.svg; y = sp.h; }
-    const minW = neben ? g + 4 + ww + 10 + hx : Math.max(g + 6, ww + 10 + hx);
-    const G = gitter(l.length, c.w, minW, neben ? 8 : 8, d.spalten || (neben ? 1 : 0));
-    const lw = neben ? G.zw - g - 4 : G.zw, gg = Math.min(g, neben ? G.zw * .45 : G.zw - 2);
-    const Lz = lineatur(art, neben ? G.zw - gg - 4 : G.zw, z);
+    /* Die Lösung steht immer in der Größe der Lineatur: Linien müssen lang genug für das längste Wort sein.
+       Passen nicht so viele Bilder in eine Zeile wie gewählt, werden es entsprechend weniger. */
+    const gap = 8, linMin = ww + 6 + hx, minW = neben ? Math.min(g, 18) + 4 + linMin : Math.max(g * .6 + 4, linMin);
+    const maxSp = Math.max(1, Math.floor((c.w + gap) / (minW + gap)));
+    const G = gitter(l.length, c.w, minW, gap, Math.min(+d.spalten || (neben ? 1 : 0) || maxSp, maxSp) || 0);
+    const gg = neben ? Math.max(12, Math.min(g, G.zw - linMin - 4)) : Math.min(g, G.zw - 2);
+    const Lz = lineatur(art, neben ? G.zw - gg - 4 : G.zw, z), x0 = Lz.x0 || 0, lw = (neben ? G.zw - gg - 4 : G.zw);
     const zh = neben ? Math.max(gg, Lz.h) : gg + 2 + Lz.h;
-    const frei = (neben ? G.zw - gg - 4 : G.zw) - hx - 3, fit = t => Math.min(gs, frei / Math.max(1, txtBreite(t, { fam: c.fam, size: 1 })));
     l.forEach((it, i) => {
       const p = G.pos(i), x = p.x, yy = y + p.z * (zh + 6);
       svg += hit(i, x, yy, G.zw, zh);
       if (neben) {
         const ly = yy + (zh - Lz.h) / 2;
         svg += bild(src(it), x, yy + (zh - gg) / 2, gg) + `<g transform="translate(${r2(x + gg + 4)} ${r2(ly)})">${Lz.svg}</g>`;
-        if (c.loes) svg += txt(x + gg + 4 + hx + 1.5, ly + Lz.grund[0], W(it, d), { fam: c.fam, size: fit(W(it, d)), farbe: L });
+        if (c.loes) svg += txt(x + gg + 4 + x0 + 1.5, ly + Lz.grund[0], W(it, d), { fam: c.fam, size: gs, farbe: L });
       } else {
         svg += bild(src(it), x + (G.zw - gg) / 2, yy, gg) + `<g transform="translate(${r2(x)} ${r2(yy + gg + 2)})">${Lz.svg}</g>`;
-        if (c.loes) svg += txt(x + hx + (G.zw - hx) / 2, yy + gg + 2 + Lz.grund[0], W(it, d), { fam: c.fam, size: fit(W(it, d)), farbe: L, anchor: "mitte" });
+        if (c.loes) svg += txt(x + x0 + (lw - x0) / 2, yy + gg + 2 + Lz.grund[0], W(it, d), { fam: c.fam, size: gs, farbe: L, anchor: "mitte" });
       }
     });
     for (let r = 0; r < G.zeilen; r++) br.push(y + r * (zh + 6) + zh);
