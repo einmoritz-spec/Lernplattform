@@ -34,5 +34,25 @@
  "1.9": {
   "titel": "Für jede Arbeit das richtige Werkzeug",
   "bild": "bilder/material/lkbm-1.9.png"
+ },
+ "1.10": {
+  "titel": "Ein Keimungskarussell",
+  "bild": "bilder/material/lkbm-1.10.png"
+ },
+ "1.11": {
+  "titel": "Samen am laufenden Band",
+  "bild": "bilder/material/lkbm-1.11.png"
+ },
+ "5.1": {
+  "titel": "Tipps zum Experimentieren",
+  "bild": "bilder/material/lkbm-5.1.png"
+ },
+ "5.2": {
+  "titel": "Wie tief soll gesät werden?",
+  "bild": "bilder/material/lkbm-5.2.png"
+ },
+ "5.3": {
+  "titel": "Der richtige Abstand",
+  "bild": "bilder/material/lkbm-5.3.png"
  }
 }

@@ -6,90 +6,111 @@ kurz: Was ein Samen zum Keimen braucht, wie man richtig sät und Pflanzen vorzie
 lehrplan: th26-sg-4, th10-sg-2
 bild: schulgarten/keimung.svg
 laender: th
+buch: lkb 32–36 | mat 1.10–1.11, 5.1–5.3
 schlagworte: Samen, Saatgut, Keimung, Keimling, Keimblätter, Aussaat, Saattiefe, Reihensaat, Breitsaat, Vorziehen, Pikieren, Lichtkeimer, Dunkelkeimer, Kresse, Bohne
 ---
 ## Sachinfo
+### Einjährige und Aussaatzeit [[lkb 32]]
+Viele Sommerblumen und Gemüsearten sind **einjährig**: Sie durchlaufen in einer Gartensaison den ganzen Weg vom Samen über Blüte und Frucht zum reifen Samen und werden jedes Jahr neu ausgesät. Den Aussaatzeitpunkt wählt man nach dem gewünschten Blüh- oder Erntezeitpunkt; die Kulturdauer steht auf der **Samentüte**. Meist beginnt man im Februar und März, damit vor den Sommerferien geerntet werden kann.
+
+### Keimung [[lkb 32–33]]
+Der trockene Samen enthält den pflanzlichen Embryo im Zustand ruhenden Lebens. Für die meisten Pflanzen braucht er zum Keimen **Wasser**, eine bestimmte **Temperatur** und **Luftsauerstoff**. Es gibt **Wärme- und Kältekeimer** sowie **Licht- und Dunkelkeimer**. Lichtkeimer wie Basilikum, Sellerie oder Männertreu bleiben unbedeckt, alle anderen werden etwa fingerdick mit Erde bedeckt, größere Samen noch etwas tiefer. Aus dem Nährstoffvorrat im Samen bilden sich zuerst die Grundorgane: **Wurzel**, dann **Sprossachse**, dann **Blätter**. Erst danach ernährt sich die Pflanze selbst durch Fotosynthese. Samen haben ein „Verfallsdatum“, das selten mit dem Aufdruck auf der Tüte übereinstimmt.
+
+### Keimprobe [[lkb 33]]
+10 Samen in ein mit Zellstoff ausgelegtes Schälchen legen, beschriften (Datum, Art), den Zellstoff gut befeuchten (Samen liegen im, nicht unter Wasser). Dunkelkeimer ins Dunkle, sonst an einen mäßig hellen Ort bei Zimmertemperatur. Nach ein bis zwei Wochen das Ergebnis notieren, z. B. 9/10. Keimt das Saatgut schlecht, wird dichter gesät oder neues besorgt.
+
+### Vorkultur im Klassenzimmer [[lkb 33–35]]
+Im Klassenzimmer lassen sich Keimung und Wachstum direkt beobachten; außerdem blühen und reifen die Pflanzen früher. Man braucht Aussaaterde, Gefäße (auch Eierkartons, vorsichtig gießen), Schilder, Bleistift und Saatgut.
+- **Aussaaterde:** torffreie Erde bevorzugen. Sie ist mineralstoffarm, damit die Keimlinge kräftige Wurzeln bilden. Möglich ist auch mit Sand gemischter, vorher gedämpfter Kompost (zum Hygienisieren eine Stunde erhitzen).
+- **Aussäen:** Erde einfüllen, leicht andrücken (0,5 cm Gießrand), nicht zu dicht säen. Sehr kleine Samen mit Sand mischen. Mit der Sprühflasche befeuchten, damit nichts verschwemmt. Ein Schild pro Topf: Pflanze, Datum, eigener Name.
+- **Kleinklima:** Gefäße in ein Kleingewächshaus stellen oder mit Folie abdecken. Fensterbank so hell wie möglich; Nordfenster sind ungünstig. Im Zimmer werden die Stängel oft lang und instabil.
+- **Wochenende:** Wassernachschub mit Dochten, die in ein Gefäß mit Wasser reichen.
+- **Pikieren:** Im Vier-Blatt-Stadium (Keimblätter plus erste Laubblätter) die Pflanzen einzeln in größere Gefäße setzen. Anfassen darf man sie nur am **Keimblatt**, nie am Stängel. Danach direkt am Stängel angießen.
+- **Abhärten:** vier bis acht Wochen vor dem Auspflanzen (ab 15. Mai) an einen frostfreien, vor direkter Sonne geschützten Ort stellen.
+
+### Aussaat im Freiland [[lkb 35–36]]
+Kälteunempfindliche Pflanzen wie Radieschen können schon im März direkt ins Freiland, frostempfindliche erst ab 15. Mai (Eisheilige). Mit Frühbeet, Gewächshaus, Vlies oder Folie geht es früher. Größere Samen deckt man mit so viel Erde zu, wie sie dick sind; kleinere sät man 1–2 cm tief. Angießen mit der Brause, danach ein **wetterfestes Schild** mit Datum – so erkennt man die Aussaat und kann sie gießen. Beschriften mit mittelhartem Bleistift vom stumpfen Ende her; der Stift lässt sich wieder wegradieren.
+
+| Technik | So geht es |
+|---|---|
+| Reihensaat | Rille entlang einer Pflanzschnur ziehen, große Samen einzeln hineinlegen, kleine aus der Tüte streuen |
+| Lochsaat | große Samen einzeln mit dem Daumen etwa doppelt so tief wie dick eindrücken, Loch schließen |
+| Horstsaat | 3–4 Samen in ein Pflanzloch, z. B. Bohnen, Gurken |
+| Breitsaat | breit ausstreuen und leicht untergraben; v. a. für Gründüngung und Gras |
+
+### Auspflanzen [[lkb 36]]
+Loch in der Größe des Wurzelballens graben, Jungpflanze so einsetzen, dass der Ballen bündig mit der Beetfläche abschließt, Erde von allen Seiten andrücken. Ohne Ballen die Wurzeln nicht verletzen, am besten mit dem Erdklumpen versetzen. Nur wenige Arten wie Lauch, Tomaten oder Gurken setzt man tiefer als in der Vorkultur.
+
 ### Aufbau eines Samens
-Samenschale, Keimling (Würzelchen, Sprossknospe) und Nährgewebe bzw. dicke **Keimblätter** mit Vorrat. Aus dem Würzelchen wird die Wurzel, die zuerst wächst.
-
-### Aussaatzeiten
-Frühling: **Radieschen, Salat, Spinat, Möhren, Erbsen** ab März/April, **Bohnen, Kürbis, Zucchini, Mais** nach den **Eisheiligen** (Mitte Mai). Gesät wird direkt ins Beet (**Direktsaat**) oder es wird **vorgezogen**: Wärmebedürftige Pflanzen (Tomate, Paprika, Kürbis, Sonnenblume) wachsen im Frühjahr drinnen auf der Fensterbank in Töpfen heran und kommen nach den Eisheiligen ins Beet. Auf der **Samentüte** stehen Aussaat- und Erntezeit, Saattiefe und Abstand.
-
-### Aussaattechnik
-- **Saattiefe:** etwa zwei- bis dreimal so tief, wie der Samen dick ist; Lichtkeimer nur andrücken oder ganz leicht abdecken
-- **Reihensaat:** Rille ziehen, Samen hineinlegen, zudecken, **andrücken**, mit feiner Brause **angießen**; **Reihenabstand** beachten
-- Reihen beschriften (Stecketikett)
-- Erde feucht halten, bis die Keimlinge da sind
-- **Vereinzeln:** zu dicht stehende Pflanzen ausdünnen
-- **Pikieren:** Sämlinge einzeln in größere Töpfe umsetzen
-
-### Keimung
-Zum **Keimen** brauchen Samen **Wasser**, **Wärme** und **Luft** (Sauerstoff). Licht brauchen die meisten erst, wenn die ersten Blätter da sind. Manche Samen sind **Lichtkeimer** (z. B. Salat, Kresse) und werden nur angedrückt, **Dunkelkeimer** (z. B. Bohne, Erbse) brauchen Erde darüber.
-
-Ablauf: Der Samen **quillt** → das Würzelchen bricht durch und wächst zuerst → die **Keimblätter** erscheinen → dann die ersten echten **Laubblätter**. Die Keimdauer ist verschieden (Radieschen 3–5 Tage, Möhren 2–3 Wochen).
-
-### Probleme und Lösungen
-Samen **faulen** (zu nass), **keimen nicht** (zu kalt, zu alt), **Jungpflanzen fallen um** (Keimlingskrankheit), **Schnecken**, **Vögel**. Lösungen: Saatgut-Test, Saatgutkorn nicht zu tief, Schneckenschutz, Vogelnetz.
-
-### Saatgutqualität
-**Keimprobe** mit feuchtem Küchenpapier: Wie viele von 10 Samen keimen? **Alte Samen** keimen schlechter. **Samenfest** oder **Hybrid**: Samenfeste Sorten kann man nachbauen.
+Samenschale, Keimling (Würzelchen, Sprossknospe) und Nährgewebe oder dicke Keimblätter mit Vorrat. [[ohne Beleg]]
 
 ## Typische Fehler
-- Samen zu tief säen – sie erreichen die Oberfläche nicht.
-- Pflanzen brauchen zum Keimen unbedingt Licht.
+- Samen zu tief säen – die Keimpflanze schafft es nicht bis zur Oberfläche; zu flach gesät trocknet sie leicht aus [[mat 5.2]].
+- Aussaaten nicht beschriften – man erkennt sie später nicht und vergisst das Gießen.
+- Zu dicht säen – die Keimlinge behindern sich und lassen sich schlecht vereinzeln.
+- Stängel beim Pikieren anfassen – ein geknickter Stängel bedeutet den Tod der Pflanze.
 
 ## Für Kinder
-Ein Samen braucht **Wasser**, **Wärme** und **Luft**, dann keimt er. Zuerst wächst die **Wurzel**, dann kommen die ersten Blätter.
+Ein Samen braucht **Wasser**, **Wärme** und **Luft**, dann keimt er. Zuerst wächst die **Wurzel**, dann kommen der Stängel und die ersten Blätter. Beim Umsetzen fassen wir die kleinen Pflanzen nur am Blatt an, nie am Stängel.
 
 ## Bilder
 ![Keimende Bohne](schulgarten/keimung.svg)
 
 ## Aufgaben
-- ★ Was braucht ein Samen zum Keimen? => Wasser, Wärme, Luft
+- ★ Was braucht ein Samen zum Keimen? => Wasser, die richtige Temperatur und Luft (Sauerstoff)
 - ★ Was wächst beim Keimen zuerst? => die Wurzel
-- ★ Warum beschriften wir die Saatreihen? => damit wir wissen, was wo wächst
-- ★★ Ein Samen ist 1 cm dick. Wie tief säst du ihn ungefähr? => 2 bis 3 cm
-- ★★ Was bedeutet „vorziehen“? => Pflanzen drinnen in Töpfen anziehen und später ins Beet setzen
-- ★★ Warum pflanzt man Tomaten erst nach Mitte Mai aus? => Vorher kann es noch Frost geben.
-- ★★★ Plane einen Versuch: Braucht Kresse Wasser zum Keimen? => zwei Schalen, gleich viele Samen, eine gießen, eine trocken lassen, beobachten
-- ★★★ Was ist ein Dunkelkeimer? Nenne ein Beispiel. => Samen, der mit Erde bedeckt sein muss, z. B. Bohne
-- ★★★ Warum müssen zu dicht stehende Pflanzen vereinzelt werden? => Sie nehmen sich gegenseitig Licht, Wasser und Nährstoffe weg.
+- ★ Warum beschriften wir die Saatreihen? => damit wir wissen, was wo wächst, und die Aussaat nicht vergessen zu gießen
+- ★ Woran fasst du eine junge Pflanze beim Umsetzen an? => am Keimblatt, nie am Stängel
+- ★★ Ein Samen ist 1 cm dick. Wie tief säst du ihn? => ungefähr so tief, wie er dick ist (1 cm); kleinere Samen 1–2 cm
+- ★★ Was bedeutet „pikieren“? => junge Pflanzen im Vier-Blatt-Stadium einzeln in größere Töpfe setzen
+- ★★ Warum pflanzt man frostempfindliche Pflanzen erst ab 15. Mai aus? => Vorher kann es noch Frost geben (Eisheilige).
+- ★★ Was ist ein Lichtkeimer? Nenne ein Beispiel. => Samen, der nicht mit Erde bedeckt wird, z. B. Basilikum, Sellerie oder Männertreu
+- ★★★ Wie führst du eine Keimprobe durch? => 10 Samen auf feuchten Zellstoff, beschriften, warm stellen, nach 1–2 Wochen zählen (z. B. 9/10)
+- ★★★ Warum ist Aussaaterde mineralstoffarm? => Die Pflanzen bilden bei wenig Mineralstoffen mehr Wurzeln und werden kräftiger und standfester.
+- ★★★ Welche Aussaattechnik passt zu Bohnen? Warum? => Horstsaat: 3–4 Samen in ein Pflanzloch
+- ★★★ Warum sind Pflanzen im Klassenzimmer oft lang und instabil? => Es ist wärmer als draußen, und es fehlt das UV-Licht, das das Längenwachstum bremst.
 
 ## Versuche
+### Keimungskarussell [[mat 1.10]]
+Samen (z. B. Radieschen, Kapuzinerkresse, Bohnen) in einem Marmeladenglas zwischen Küchenkrepp und Glaswand beobachten und so die Keimung sichtbar machen.
+
+### Saatband [[mat 1.11]]
+Ein Saatband aus Toilettenpapier legt die Abstände der Samen im Beet fest.
+
+### Wie tief soll gesät werden? [[mat 5.2]]
+Kinder planen einen Versuch zur Saattiefe, z. B. Erbsen: Oft steht auf dem Päckchen 5 cm.
+
+### Der richtige Abstand [[mat 5.3]]
+Kinder erforschen, was das Vereinzeln von Radieschen bringt (ca. alle 4 cm ein Pflänzchen).
+
+### Tipps zum Experimentieren [[mat 5.1]]
+Kontrollexperiment und faire Versuche: Alle Bedingungen außer einer bleiben gleich.
+
 ### Was braucht der Samen?
-Vier Schalen mit Kresse: (1) feucht und warm, (2) trocken, (3) feucht im Kühlschrank, (4) unter Wasser. Täglich beobachten und notieren. Nur in Schale 1 keimt die Kresse gut.
+Vier Schalen mit Kresse: (1) feucht und warm, (2) trocken, (3) feucht im Kühlschrank, (4) unter Wasser. Täglich beobachten und notieren. [[ohne Beleg]]
 
 ### Bohne im Glas
-Löschpapier an die Innenwand eines Glases legen, eine Bohne zwischen Papier und Glas stecken, unten etwas Wasser. So sieht man Wurzel und Spross wachsen. Ein Keimtagebuch führen.
-
-### Keimprobe
-10 Samen auf feuchtes Küchenpapier legen, zudecken, warm stellen. Nach einigen Tagen auszählen: Keimrate in Prozent.
-
-### Licht- und Dunkelkeimer
-Kresse und andere Samen mit und ohne Abdeckung keimen lassen; vergleichen.
+Löschpapier an die Innenwand eines Glases legen, eine Bohne dazwischen stecken, unten etwas Wasser. So sieht man Wurzel und Spross wachsen; ein Keimtagebuch führen. [[ohne Beleg]]
 
 ## Unterrichtsideen
-- **Keimtagebuch mit Zeichnungen und Messungen (Höhe, Datum).**
-- **Samen sortieren**: Größe, Form, Farbe – Bohne, Kürbis, Sonnenblume, Möhre.
-- **Eierkarton-Gärtnerei.**
-- **Kressebild:** Kressesamen auf Watte in Form.
-- **Aussaatkalender zeichnen.**
-- **Mini-Gewächshaus aus Joghurtbecher und Folie.**
-- **Sonnenblumen-Wettwachsen.**
-- **Saatgutbänder oder Saatscheiben selbst machen.**
+### Anzucht im Klassenzimmer [[lkb 33–35]]
+- **Vorkultur** mit Aussaaterde, Schildern und eigenem Namen am Topf.
+- **Keimprobe** und Keimtagebuch mit Datum, Höhe und Zeichnung.
+- **Eierkarton-Gärtnerei:** vorsichtig gießen; zum Auspflanzen die Mulden einzeln in größere Töpfe setzen.
+- **Wochenendbewässerung** mit Dochten bauen.
+### Weitere Ideen
+- **Samen sortieren:** Größe, Form, Farbe. [[ohne Beleg]]
+- **Kressebild:** Kressesamen auf Watte in Form. [[ohne Beleg]]
+- **Aussaatkalender** zeichnen. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Samen-Memory.**
-- **Samen-Raten (Fühl- und Riechkiste).**
-- **Wer keimt zuerst? (Wetten).**
-- **Aussaat-Würfelspiel:** Welche Saat in welchem Monat?
-- **Pantomime Wachstum.**
+- **Samen-Memory** und **Samen-Raten** (Fühlkiste). [[ohne Beleg]]
+- **Aussaat-Würfelspiel:** Welche Saat in welchem Monat? [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Saatkarten mit Bildern, Lineal als Hilfe, Anleitung.
+- **Hilfen:** Saatkarten mit Bildern, Lineal, Schritt-für-Schritt-Anleitung.
 - **Fördern:** Säen und gießen, Keimung beobachten.
-- **Fordern:** Keimprozente berechnen, Versuche planen, Aussaatkalender.
-- **Sicherheit:** Gebeizte Samen nicht in den Mund; Hände waschen.
+- **Fordern:** Keimprozente berechnen, Versuche planen und Kontrollen einbauen [[mat 5.1]].
 
 ## Wortschatz
 - keimen: aus dem Samen wächst eine neue Pflanze
