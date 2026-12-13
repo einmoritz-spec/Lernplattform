@@ -47,8 +47,13 @@ Bei allen Mathe-Bausteinen einstellbar statt nur Zufall (Grundlage: Wittmann & M
 - [x] Klassenstufe je Blatt: Lineatur 1–4 und Schriftgröße, neue Bausteine mit Zahlenraum der Klasse (1: bis 20, 2: bis 100, 3: bis 1 000, 4: bis 1 Mio.) und passenden Einstellungen; auf alle Bausteine anwendbar
 - [x] Alle Blätter: Übersicht mit Vorschau der ersten Seite, Suche, Filter Klasse/Fach, Sortierung, Ordner als Gruppen, Duplizieren/Löschen; jetzt unter Datei → Meine Blätter, zuletzt geöffnete Blätter über den Pfeil am Blattnamen
 
+- [x] Fassungen leicht/mittel/knifflig: Differenzierung → Fassungen, je Stufe ein eigenes Blatt im selben Ordner (Bausteine mit Stufen passen sich an)
+- [x] Mehrfachauswahl: Umschalt/Strg+Klick auf Wörter/Zahlen/Bausteine, Strg+A, Knopf „Mehrere markieren“ (Tablet); Formatierung wirkt auf alles Markierte
+- [x] Spalten: Baustein an den linken/rechten Rand eines anderen ziehen → gleich breit nebeneinander (max. 4), herausziehen → wieder ganze Breite
+- [x] Meine Bausteine (Rechtsklick → speichern, Bibliothek oben) und Meine Vorlagen (Datei → Als Vorlage speichern, Datei → Neu)
+- [x] Geteilte Links: Knopf „Bearbeiten“ öffnet die eigene Kopie im Editor
+- [x] Word: Rechentabelle, Hundertertafel, Richtig/falsch, Wörter sortieren, Größen als echte Tabellen; direkt formatierte Wörter bleiben Text
+- [x] Neue Bausteine: Satzglieder (trennen, Umstellprobe, bestimmen), Bildergeschichte (Bilder, ordnen, Stichwörter, malen), Bruchteile (nur ½, ¼, ¾ – Lehrplan Sachsen-Anhalt 2026: Brüche nur als ¼, ½, ¾ bei Größen)
+
 ## Ideen für später
-- Text direkt auf dem Blatt bearbeiten
-- Differenzierte Fassungen (★/★★/★★★) aus einem Blatt erzeugen
-- Weitere Bausteine: Wortarten sortieren, Rechengeschichten, Bruchstreifen, Würfelbauten, Tabellen/Diagramme
-- Eigene Bausteine/Vorlagen speichern
+- Rechtschreibprüfung beim direkten Bearbeiten
