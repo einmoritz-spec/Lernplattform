@@ -1364,7 +1364,7 @@ baustein("rechenquadrat", {
     k = Math.max(k, noetig * 2 / zl / .92);
     const r0 = Math.min(zl * k / 2 * .92, Math.max(k * .8, noetig, zl > 2 ? k * 1.2 : 0)), rz = Math.max(k * .62, (zw / 2 + 1.2) / .5);
     const oben = d.zsumme ? rz + 1 : 0, pruefH = d.aufbau === "pruefen" ? 9 : d.items.some(q => q.label) ? 8 : 0;
-    const ww = 2 * k + 2 * r0 + 2, hh = oben + zl * k + pruefH, gap = 9, R = raster(d.items.length, c.w, ww, gap, true);
+    const ww = 2 * k + 2 * r0 + 2, hh = oben + zl * k + pruefH, gap = 9, R = raster(d.items.length, c.w, ww, gap);
     let svg = "";
     d.items.forEach((q, i) => {
       const p = R.pos(i), ox = p.x + (R.zw - ww) / 2 + r0 + 1, oy = p.z * (hh + gap) + oben, my = oy + zl * k / 2;
