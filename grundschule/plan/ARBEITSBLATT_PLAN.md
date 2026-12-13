@@ -31,6 +31,7 @@ Bei allen Mathe-Bausteinen einstellbar statt nur Zufall (Grundlage: Wittmann & M
 - [x] Lesespur: nummerierte Abschnitte, falsche Antworten führen in Sackgassen zurück zur letzten richtigen Stelle, Lesespur-Code; drei eigene Geschichten (Kl. 1/2, 2/3, 3/4) und eigene Texte
 
 ## Weitere Bausteine (Recherche Dez. 2026, Reihenfolge)
+→ Fortsetzung und ausführliche Liste je Fach: **BAUSTEINE_PLAN.md** (Sachunterricht, Mathe, Deutsch, Rätsel, Gestaltung, Schreiben, Schulgarten, Werken)
 1. Schaubild beschriften (Bild aus der Galerie, Beschriftungspunkte ziehen)
 2. [x] Zauberdreieck (3 oder 4 Kreise je Seite, Zahlenreihe wählbar), Zauberquadrat (ergänzen, alle Zahlen wachsen, prüfen), Rechenschlange (vorwärts, rückwärts, Rechenschritte finden), Ziffernkarten, Zahlenrätsel „Wer bin ich?“; bei „Zielzahl treffen“ stehen die Lösungen im Lösungsblatt direkt in den Figuren
 3. [x] Geometrie und Größen: Würfelnetze (Faltprüfung, alle 11 Netze möglich; Netz oder nicht, Gegenüber finden, Spielwürfel-Augen), Ansichten von Würfelgebäuden (vorne/rechts/oben), Wege im Gitter (Pfeilwege, Weg beschreiben, Koordinaten), Geobrett (nachspannen, Fläche in Kästchen, erfinden), Größen umwandeln (Längen, Gewichte, Zeit, Hohlmaße, Geld; einfach, zwei Einheiten, Komma – nie bei Zeit –, Brüche, Vergleichen)
