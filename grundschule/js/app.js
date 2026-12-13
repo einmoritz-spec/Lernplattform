@@ -498,8 +498,20 @@ async function skripteLaden(liste, lader, bis = 1) {
 
 /* Arbeitsblatt-Editor (wird bei Bedarf nachgeladen) */
 const geladen = {};
+let skriptKette = Promise.resolve();
 function ladeSkript(src) {
-  return geladen[src] ||= new Promise((ok, fehl) => { const el = document.createElement("script"); el.src = src; el.async = false; el.onload = ok; el.onerror = () => { delete geladen[src]; el.remove(); fehl(new Error(src)); }; document.head.appendChild(el); });
+  if (geladen[src]) return geladen[src];
+  /* immer beim Server nachfragen, damit nie alte und neue Dateien gemischt werden (Browser-Zwischenspeicher); Ausführung bleibt in Reihenfolge */
+  const hol = fetch(src, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(src); return r.blob(); }).catch(() => null);
+  const p = skriptKette = skriptKette.then(() => hol).then(bl => new Promise((ok, fehl) => {
+    const u = bl ? URL.createObjectURL(new Blob([bl], { type: "text/javascript" })) : src, el = document.createElement("script");
+    el.src = u; el.async = false;
+    el.onload = () => { if (bl) URL.revokeObjectURL(u); ok(); };
+    el.onerror = () => { if (bl) URL.revokeObjectURL(u); el.remove(); delete geladen[src]; fehl(new Error(src)); };
+    document.head.appendChild(el);
+  }));
+  p.catch(() => { skriptKette = Promise.resolve(); });
+  return geladen[src] = p;
 }
 let aufgabenCache = null;
 const blattApi = {
