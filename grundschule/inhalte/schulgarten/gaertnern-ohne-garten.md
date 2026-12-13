@@ -1,0 +1,184 @@
+---
+titel: Gärtnern ohne Garten
+bereich: anbau
+klassen: 1, 2, 3, 4
+kurz: Pflanzgefäße von XS bis XL, Hochbeete, Kartoffeln im Eimer, Kübelpflanzen und richtiges Gießen: Gärtnern auch ohne Beet.
+lehrplan: 
+bild: schulgarten/gemuesebeet.svg
+laender: th
+buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5
+schlagworte: Urban Gardening, Pflanzgefäße, Hochbeet, Kistengarten, Kübelpflanzen, Kartoffel im Eimer, Autoreifen, Pflanzquadrate, Square Gardening, Container, Gießen, Bewässerung, Staunässe, Drainage, Fensterbank, Gurke, Radieschen, Mini-Hochbeet
+---
+## Sachinfo
+### Gärtnern ohne Garten [[lkb 69]]
+„Urban Gardening“ liegt im Trend: Blühende Gärten entstehen an eher lebensfeindlichen Orten, zum Beispiel auf einem ehemaligen Autoschrottplatz mit verseuchter Erde. Die **Prinzessinnengärten in Berlin-Kreuzberg** zeigen, was typisch ist: Vieles ist experimentell, **Ausgedientes wird wiederverwendet**, nichts ist auf Dauer angelegt, das meiste ist **transportierbar**.
+- Gärtnern ohne Garten ist im Prinzip **an jeder Schule** möglich.
+- Es kann auf der **Fensterbank im Klassenzimmer** beginnen, zum Beispiel mit Basilikum, Bohnen oder Gurken. [[mat 2.1]]
+- Draußen lassen sich **Pflanzgefäße in jeder Form und Größe** bepflanzen, zum Beispiel eine Radieschenkiste. [[mat 2.3]]
+- Im hellen Treppenhaus können mediterrane Pflanzen wie Olive, Oleander oder Lorbeer **kühl, aber frostfrei** überwintern.
+- Auch **Kartoffeln im Container** sind möglich. [[mat 2.2]]
+- Immer muss das **Gießen** bedacht werden.
+
+### Pflanzgefäße von XS bis XL [[lkb 70]]
+Die Einteilung nach Größe stammt von Tamara Humpfer. Tab. 11 im Buch zeigt Beispiele und passende Bepflanzungen:
+| Größe | Inhalt (Liter) | Beispiele | Bepflanzungsalternativen |
+|---|---|---|---|
+| XS | unter 3 | Milchtüte, Dose, Getränkekarton, (Gummi-)Stiefel, Pflanztopf | 2 Radieschen, 1 Kohlrabi, 1 Basilikum, 1 Tagetes, 1 Buschbohne |
+| S | 3–20 | Schulranzen, Topf, Eimer, kleine Obstkiste, Balkonkasten | 1 Brokkoli, 1 Sonnenblume; 1 Paprika, 1 Kopfsalat, 10 Radieschen, 3 Buschbohnen |
+| M | 20–100 | große Obst- oder Brotkiste, Reissack, Abfalleimer, Mörtelkübel, Pflanzkübel | 1 Zucchini, 1 Kartoffel; 1 Tomate, 20 Erbsen |
+| L | 100–500 | Gitterbox, Paletten-Frachtbox, Kombination aus 8 Brotkisten | 1 Kürbis, 12 Kopfsalate, 2 Zucchini, 4 Gurken |
+| XL | über 500 | Hochbeet, zum Beispiel 2,4 × 0,8 m | 32 Stangenbohnen, 4 Zucchini |
+
+### Bepflanzung eines Gefäßes [[lkb 74]]
+- Zuerst prüfen, ob das Gefäß am Boden **genug Öffnungen für den Wasserablauf** hat. Die meisten Pflanzen vertragen keine **Staunässe**, sondern brauchen gute Belüftung der Wurzeln.
+- Bei **Gitterboxen** verhindert man stattdessen das Herausrieseln der Erde mit Zuschnitten aus Pappe. Einzelne Löcher deckt man mit einer **Tonscherbe** ab, so fließt Wasser ab, aber keine Erde heraus.
+- Unten in den Topf kommt zur **Drainage** und Durchlüftung eine Schicht wasserdurchlässiges Material, zum Beispiel Holzhäcksel. Darauf kommt so viel Pflanzsubstrat, dass der Ballen oben mit dem Topfrand abschließt.
+- Rundum Substrat auffüllen, leicht festdrücken und **ausgiebig wässern, bis unten Wasser herausläuft**.
+
+### Hochbeete [[lkb 70–72]]
+Hochbeete sind die **größten Elemente (XL)** für das Gärtnern ohne Garten und gehören seit vielen Jahren zu den „Standardobjekten“ im Schulgarten.
+- **Vorteile:** Sie können auf **versiegelten Flächen** stehen und sind auch für **Menschen im Rollstuhl** und Senioren gut zugänglich. Die Pflanzen wachsen in **Sicht- und Arbeitshöhe**: für Erwachsene 0,8–1 m, für Grundschulkinder etwa **0,6 m**, für Kindergartenkinder etwa 0,5 m. Bei vergleichbarer Pflege wachsen die Pflanzen besser als direkt auf dem Boden.
+- **Aufwand:** Der Bau verlangt einen mehrstündigen Arbeitseinsatz mit mehreren Erwachsenen. Die Bauaktion mit Eltern, Freunden und Förderern stärkt das Gemeinschaftsgefühl. Die Kosten liegen unter 50 €, wenn Materialien wiederverwendet werden, und können über 500 € steigen. Ein Holzhochbeet hält etwa **5 bis 10 Jahre**. Auch an den Rückbau sollte man denken, denn Bauruinen sind „Motivationskiller“.
+- **Material:** Betonringe vom Bauhof (Rücknahme vorher klären), Palisaden für runde Beete, aufgesetzte ausgediente Betonsteine mit Holzrahmen, Bretter mit Winkeln an den Ecken oder an Pfosten. Für Menschen im Rollstuhl gibt es unterfahrbare Hochbeete.
+- **Druck der Erde:** Die Erde drückt gewaltig auf die Seitenwände, sie biegen sich nach außen. Dagegen spannt man vor dem Einfüllen in verschiedenen Höhen **stabile Drähte** zwischen die Wände.
+- **Schutz:** Steht das Hochbeet auf der Erde, kommt unten **enger Maschendraht** gegen Mäuse hinein. Ein **Vlies** von innen hält die Erde zurück und kleine Eindringlinge draußen. Gegen **Schnecken** hilft ein Schneckenzaun.
+- **Schichtaufbau:** Ein Hochbeet ist wie ein Hügelbeet eine Kombination aus **Kompost und Beet**. Unten **grober Gehölzschnitt** mit Holzhäcksel, feinem Schnitt oder Laub, in der Mitte **grobe Gartenabfälle mit Rohkompost**, oben eine **Mischung aus Gartenerde und Reifkompost** oder torffreies Pflanzsubstrat.
+- Beim Abbau im Kompost entstehen **Pflanzennährstoffe, Kohlenstoffdioxid und Wärme**, alle drei fördern das Wachstum. Der Platz wird doppelt genutzt.
+- **Preiswertes Palettenbeet:** 6 Europaletten werden so bearbeitet, dass es keine Abstände mehr zwischen den Brettern der Oberseite gibt, und an den Ecken sowie mit Lochband zusammengeschraubt. Innenmaße 2,4 m × 0,9 m, Höhe 80 cm. Oben schließen rundum Bretter ab.
+- Hochbeete lassen sich gut mit Schülern bauen. [[mat 2.4]]
+
+### Mini-Hochbeet und Pflanzquadrate [[mat 2.4]] [[mat 2.5]]
+Wenn für einen richtigen Garten kein Platz ist, baut man ein **Mini-Hochbeet** aus Brettern und Vierkanthölzern. Beim **Beet wie ein Schachbrett** teilt man die Fläche mit Schnur in Felder von 25 cm Kantenlänge: Ein Mini-Hochbeet von 50 cm hat **4 Felder**, ein Beet von 1 m Kantenlänge hat **16 Felder**.
+| Pflanzen pro Feld | Beispiele |
+|---|---|
+| 16 | Radieschen, Möhren, Zwiebeln, Rucola |
+| 9 | Rettich, Spinat, Buschbohnen, Erbsen, Dill, Petersilie |
+| 4 | Rote Bete, Mairübchen, Knoblauch, Basilikum, Salat |
+| 1 | Tomate, Aubergine, Paprika, Brokkoli, Fenchel, Kartoffel, Rotkohl, Sellerie, Mangold, Gurke |
+Für vier Felder nennt das Material als Beispiel Zucchini, Kürbis, Weißkohl und Artischocke. Zum Planen zeichnet man ein, was in jedem Feld wächst, und rechnet aus, wie viele Samen oder Pflanzen gebraucht werden.
+
+### Kübelpflanzen und mehr [[lkb 72–73]]
+Klassische Kübelpflanzen stammen aus wärmeren Regionen, in denen Frost die Ausnahme ist. Sie müssen bei uns **frostfrei, aber hell** überwintern: früher in Orangerien, heute in Gärtnereien im Kalthaus. Hilfreich ist ein helles, wenig geheiztes Treppenhaus oder ein Gewächshaus mit Frostwächter. Auch das **Transportproblem** muss geklärt sein.
+| Kübelpflanze | Themen im Unterricht | Besonderheiten |
+|---|---|---|
+| Echte Feige | Bestäubungsbiologie, Beispiel für Fruchtstände, Bibelpflanze | braucht relativ viel Wasser, Laubabwurf im Oktober, frosthart bis −5 °C |
+| Granatapfel | Früchte und Samen (Beere), Bibelpflanze, Frucht in der Symbolik | verliert im Herbst die Blätter und sieht dann oft abgestorben aus, dekorative Blüten und Früchte |
+| Oleander | xeromorpher Blattaufbau | sonniger Standort, giftig, viele Sorten |
+| Olive | Bibelpflanze (Ölbaum), xeromorpher Blattaufbau, Beispiel für eine Steinfrucht | sonniger Standort, kühler Überwinterungsort, frosthart bis −5 °C |
+| Zitrone | Öldrüsen, ätherische Öle, von der Blüte zur Frucht, vegetative und generative Vermehrung | Blüten und Früchte gleichzeitig, kalkfreies Wasser und Substrat, Spezialdünger mit Eisenkomplexen |
+| Europäische Zwergpalme, Kanarische Dattelpalme | Blattaufbau, Stamm (kein sekundäres Dickenwachstum), Palmen als Bibelpflanzen | auch im Winter dekorativ, im Sommer reichlich wässern (im Untersetzer darf Wasser stehen), frosthart bis −5 °C |
+
+### Der Garten im Container [[lkb 72]]
+Auch **einheimische Gehölze** lassen sich in Kübeln halten: Obstbäume, Beerenobst, Wein und Nadelgehölze. Sie bleiben im Winter draußen, der **Wurzelbereich** wird aber mit Vlies oder Laub vor strengem Frost geschützt. Geeignet sind Gefäße der Größe M, die zu zweit mit einer stabilen Sackkarre zu bewegen sind. Kräuter und einjährige Gemüse- oder Zierpflanzen können in Gefäßen jeder Form wachsen. Für die Anzahl pro Fläche gelten ähnliche Überlegungen wie beim Square Gardening. [[mat 2.5]]
+
+### Kartoffel im Eimer, im Sack oder im Autoreifen [[lkb 74–75]]
+Im Beet pflanzt man Kartoffeln mit etwa 70 cm Reihenabstand und 30 cm Abstand in der Reihe, 10 cm tief, und **häufelt** sie an: Erde wird über den Pflanzen angehäuft, damit sich mehr Knollen bilden und kein **Licht** an sie kommt. Licht macht Knollen **grün und giftig**. In Gefäßen ab 10 l geht es auch:
+1. 15 cm hoch gut gedüngte Erde einfüllen, mittig die **Setzkartoffel** pflanzen, Erde feucht halten.
+2. Wenn der Trieb etwa **10 cm** hoch ist (nach etwa drei Wochen), am endgültigen Standort mit **mindestens halbem Tag Sonne** Erde auffüllen, bis die obersten Blätter gerade herausschauen.
+3. Noch einmal Erde nachfüllen, bis fingerbreit unter den Gefäßrand, wenn die Triebe über den Rand wachsen.
+- **Reissack:** Der Rand wird nach außen umgekrempelt, bis der Sack nur noch etwa 15 cm hoch ist, und mit Pflanzsubstrat befüllt. Später wird der Rand bis in Höhe der Blätter hochgerollt und Erde aufgefüllt, bis zu zweimal. In den Prinzessinnengärten gibt es sogar eine eigene Sorte „Kreuzberger Sack“.
+- **Autoreifen:** Ein Reifen liegt direkt am endgültigen Standort, wird mit Erde gefüllt und mit bis zu drei Kartoffeln bepflanzt. Ein weiterer Reifen darauf schafft Platz für mehr Erde.
+- **Tipps für den Unterricht:** Im März frühe Pflanzkartoffeln mit etwa 90 Tagen Kulturdauer besorgen, zum Beispiel Erstling, Christa oder Gloria. Die Kinder zeichnen die Kartoffel mit Augen und Trieben, beschriften ein Schild mit Namen, Datum und Sorte und lassen die Kartoffeln auf der Fensterbank bis zum Pflanztermin im April **vortreiben**. Geerntet wird vor den Sommerferien. [[mat 2.2]]
+- **Varianten:** bis zu drei Kartoffeln pro Gefäß, verschiedene Sorten, eine späte Sorte im Mai pflanzen und nach den Sommerferien ernten. Der **PotatoPot®** lässt die Knollen beim Wachsen „zusehen“.
+
+### Containerpflanzen gießen [[lkb 75–76]]
+An einem heißen Sommertag braucht eine **Feige im 70-Liter-Kübel rund zehn Liter Wasser**. Dann ist der Wasservorrat nahezu verbraucht. Das gilt auch für große Zucchini und große Kübel mit Feuerbohnen.
+- Es muss **regelmäßig und ausreichend** gegossen werden, **auch am Wochenende und in den Ferien**. Dazu organisiert man einen **Gießdienst** (Eltern, Großeltern, Schüler in der Nähe, Nachbarn, Hausmeister, Senioren) oder installiert und testet ein **Bewässerungssystem** (Tröpfchenbewässerung mit Zeitschaltuhr, eventuell Feuchtigkeitsfühler).
+- Auch nach **Regen** muss man gießen, weil die kleine Oberfläche des Gefäßes wenig abbekommt.
+- Töpfe in große Schalen mit Wasser zu stellen hilft nicht: Die meisten Pflanzen bekommen **Sauerstoffmangel im Wurzelbereich** und einen **Wurzelschaden**, sie welken, obwohl sie im Wasser stehen. Das gilt auch bei **Untersetzern** bei langem Regen. Besser **keine Untersetzer** und richtig gießen.
+- **Richtig gießen:** Erster Durchgang, bis unten Wasser herausläuft. Nach **10 Minuten** ein zweites Mal, eventuell nach weiteren 10 Minuten ein drittes Mal.
+- War der Wurzelballen **vollständig ausgetrocknet**, läuft das Wasser einfach durch. Dann hilft es, den Topf **1–2 Stunden (nicht länger)** ins Wasser zu stellen, damit sich der Ballen vollsaugt.
+
+### Eine Gurke im Klassenzimmer [[mat 2.1]]
+Ab März lassen sich Gurken auf einer sonnigen Fensterbank ziehen. Sie brauchen **Sonne, Wärme, viel Wasser, Dünger** und zum Klettern ein Gerüst oder einen Stab. Der Samen keimt im warmen Zimmer innerhalb einer Woche, nach etwa drei Wochen kommt die Jungpflanze in ein großes Gefäß von etwa 10 Litern.
+
+### Radieschen in der Kiste [[mat 2.3]]
+Ab März lassen sich Radieschen in einer Kiste oder einem Blumenkasten ziehen. Sie heißen auch **„Monatsrettiche“**, weil sie etwa einen Monat zum Wachsen brauchen. Die Kiste wird mit Folie ausgeschlagen und mit Löchern für den Wasserablauf versehen. 12 Samen werden etwa 1 cm tief gesteckt.
+
+## Typische Fehler
+- Pflanzen in Töpfen brauchten nach Regen kein Wasser. Die kleine Oberfläche bekommt wenig ab, man muss gießen. [[lkb 75]]
+- Ein Topf im Wasser sei gut für die Pflanze. Die Wurzeln bekommen Sauerstoffmangel und nehmen Schaden. [[lkb 75–76]]
+- Ein Topf ohne Abflussloch sei in Ordnung. Staunässe schadet den meisten Pflanzen. [[lkb 74]]
+- Kartoffeln im Eimer brauchten keine Erde zum Auffüllen. Die Pflanzen werden angehäufelt, damit sich Knollen bilden und kein Licht an sie kommt. [[lkb 74]]
+- Grüne Kartoffeln seien besonders gesund. Sie sind giftig. [[lkb 74]]
+- Ein Hochbeet halte ewig. Holz hält etwa 5 bis 10 Jahre. [[lkb 71]]
+
+## Für Kinder
+Auch ohne Garten kann man **gärtnern**: in Kisten, Eimern, Säcken, alten Autoreifen und im **Hochbeet**. Wichtig ist, dass im Boden des Gefäßes **Löcher** sind, damit das Wasser abfließen kann. Pflanzen in Töpfen müssen **oft gegossen werden**, auch nach Regen. **Kartoffeln** wachsen sogar im Eimer: Wir füllen Erde nach, wenn der Trieb gewachsen ist. Grüne Kartoffeln essen wir nicht, denn sie sind **giftig**.
+
+## Bilder
+![Kistengärten in den Prinzessinnengärten Berlin](schulgarten/ohnegarten/kistengaerten.png)
+![Bepflanztes Hochbeet](schulgarten/ohnegarten/hochbeet.png)
+![Schichtaufbau eines Hochbeetes](schulgarten/ohnegarten/hochbeet-schichten.png)
+![Pflanzen in Getränkeverpackungen](schulgarten/ohnegarten/getraenkepackungen.png)
+![Die Kartoffel im Eimer beim Pflanzen und nach dem ersten und zweiten Auffüllen](schulgarten/ohnegarten/kartoffel-eimer.png)
+![Kartoffeln im Autoreifen](schulgarten/ohnegarten/kartoffel-autoreifen.png)
+
+## Aufgaben
+- ★ Wozu braucht ein Pflanzgefäß Löcher im Boden? => Das Wasser soll abfließen, sonst entsteht Staunässe.
+- ★ Nenne drei Dinge, in denen man Pflanzen ziehen kann. => z. B. Milchtüte, Eimer, Obstkiste, Reissack, Autoreifen
+- ★ Warum soll man Kartoffeln im Eimer anhäufeln? => Es bilden sich mehr Knollen, und die Knollen bekommen kein Licht.
+- ★★ Warum werden Kartoffeln im Licht grün? Was bedeuten grüne Knollen? => Sie werden giftig.
+- ★★ Welche Vorteile hat ein Hochbeet? => auch auf versiegelten Flächen, gut erreichbar auch im Rollstuhl, Pflanzen in Arbeitshöhe, Pflanzen wachsen besser
+- ★★ Wie hoch sollte ein Hochbeet für Grundschulkinder sein? => etwa 0,6 m
+- ★★ Wie viel Wasser braucht eine Feige im 70-Liter-Kübel an einem heißen Tag? => etwa zehn Liter
+- ★★ Wie gießt man eine Topfpflanze richtig? => gießen, bis unten Wasser herausläuft, nach 10 Minuten wiederholen, eventuell ein drittes Mal
+- ★★ Was macht man mit einem ganz ausgetrockneten Wurzelballen? => 1–2 Stunden (nicht länger) in Wasser stellen
+- ★★ Wie viele Felder hat ein Beet mit 1 m Kantenlänge, wenn jedes Feld 25 cm breit ist? => 16 Felder
+- ★★ Wie viele Radieschen passen in ein Pflanzquadrat? => 16
+- ★★★ Warum schadet es den meisten Pflanzen, wenn der Topf im Wasser steht? => Sauerstoffmangel im Wurzelbereich, Wurzelschaden, die Pflanze welkt
+- ★★★ Warum muss man Topfpflanzen auch nach Regen gießen? => Die kleine Oberfläche des Gefäßes bekommt nicht viel Regen ab.
+- ★★★ Wie sorgt man dafür, dass Container auch in den Ferien Wasser bekommen? => Gießdienst organisieren oder ein getestetes Bewässerungssystem installieren
+- ★★★ Aus welchen Schichten besteht ein Hochbeet von unten nach oben? => grober Gehölzschnitt, grobe Gartenabfälle mit Rohkompost, Mischung aus Gartenerde und Reifkompost
+- ★★★ Warum erwärmt sich ein Hochbeet und wachsen die Pflanzen gut? => Im Kompost entstehen Nährstoffe, Kohlenstoffdioxid und Wärme.
+
+## Versuche
+### Eine Gurke im Klassenzimmer ziehen [[mat 2.1]]
+Einen Samen einer Gewächshausgurke in feuchte Aussaaterde legen, in eine Plastiktüte stellen, nach der Keimung umsetzen und an einem Stab festbinden. Beobachten: Wachstum, Ranken, weibliche Blüten mit „Minigurken“.
+
+### Radieschen in der Kiste [[mat 2.3]]
+12 Samen säen und zählen, wie viele keimen. Zur Ernte messen: dickstes und dünnstes Radieschen, Tage von der Aussaat bis zur Ernte, „Schmecksperiment“ mit anderen Sorten.
+
+### Kartoffel im Eimer [[lkb 74]]
+Setzkartoffel pflanzen und die Erde in zwei Schritten auffüllen, wenn der Trieb 10 cm hoch ist und wenn die Triebe über den Rand wachsen. [[mat 2.2]]
+
+### Kartoffeln vortreiben und zeichnen [[mat 2.2]]
+Pflanzkartoffel mit Augen und Trieben zeichnen, Schild mit Name, Datum und Sorte beschriften und die Kartoffel auf der Fensterbank vortreiben.
+
+### Pflanzquadrate planen [[mat 2.5]]
+Ein Beet in Felder teilen, einzeichnen, was in jedem Feld wächst, und ausrechnen, wie viele Samen oder Pflanzen gebraucht werden.
+
+## Unterrichtsideen
+- **Fensterbankgarten** im Klassenzimmer mit Basilikum, Bohnen oder Gurken. [[lkb 69]]
+- **Kistengarten** aus Brot- und Obstkisten. [[lkb 70]]
+- **Mini-Hochbeet** bauen und befüllen. [[mat 2.4]]
+- **Hochbeet** gemeinsam mit Eltern und Förderern bauen. [[lkb 70]]
+- **Kartoffelversuch** im Eimer, Sack und Autoreifen mit verschiedenen Sorten. [[lkb 75]]
+- **Pflanzen in Getränkeverpackungen** ziehen. [[lkb 73]]
+- **Gießplan** für Wochenenden und Ferien. [[lkb 75]]
+- **Mediterrane Kübelpflanzen** im Treppenhaus überwintern und im Unterricht nutzen. [[lkb 72]]
+
+## Spiele und Methoden
+- **Pflanzgefäße-Rallye:** Was lässt sich als Gefäß verwenden? Größe XS bis XL schätzen. [[lkb 70]]
+- **Gießprotokoll** führen. [[ohne Beleg]]
+
+## Differenzierung
+- **Hilfen:** Bildkarten der Pflanzgefäße, Pflanzquadrat-Tabelle, Wörterkasten.
+- **Fördern:** Radieschen oder Gurke ziehen, Schild beschriften.
+- **Fordern:** Pflanzen pro Feld berechnen, Gießbedarf schätzen, Hochbeet-Schichten erklären.
+- **Sicherheit:** Beim Bau von Hochbeeten und Rankhilfen helfen Erwachsene, Holz und Werkzeug gehören nicht in Kinderhände. [[ohne Beleg]]
+
+## Wortschatz
+- Urban Gardening: Gärtnern in der Stadt, oft in Kisten und Behältern
+- Pflanzgefäß: Behälter, in dem eine Pflanze wächst
+- Hochbeet: erhöhtes Beet mit Holz- oder Steinwänden
+- Staunässe: Wasser, das nicht abfließen kann
+- Drainage: wasserdurchlässige Schicht am Topfboden
+- Substrat: Erde zum Pflanzen
+- Setzkartoffel: Kartoffel, die zum Pflanzen gedacht ist
+- Anhäufeln: Erde um die Pflanze aufhäufen
+- vortreiben: Triebe an einem warmen, hellen Ort wachsen lassen
+- Kübelpflanze: Pflanze aus warmen Ländern, die im Topf wächst und frostfrei überwintert
+- Pflanzquadrat: Feld in einem Beet mit festgelegter Zahl von Pflanzen
+- Untersetzer: Schale unter dem Topf
+- Gießdienst: Gruppe, die in den Ferien gießt
