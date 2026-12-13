@@ -1342,7 +1342,7 @@ function rqGen(d) {
 }
 baustein("rechenquadrat", {
   name: "Rechenquadrat mit Ohren", kat: "mathe", such: "rechenquadrate ohren zeilensumme spaltensumme pikas", ic: "M8 5h8v14H8zM8 12h8M12 5v14M8 12a3 3.5 0 1 1 0-.01M16 12a3 3.5 0 1 0 0-.01",
-  neu: () => ({ anw: RQ_ANW.innen, aufbau: "innen", zeilen: 2, max: 20, n: 4, zsumme: false, veraendern: "links", schritt: "1", frage: false, fz: 2 }),
+  neu: () => ({ anw: RQ_ANW.innen, aufbau: "innen", zeilen: 2, max: 20, n: 3, zsumme: false, veraendern: "links", schritt: "1", frage: false, fz: 2 }),
   anw: RQ_ANW.innen,
   f: [{ t: "katwahl", k: "aufbau", l: "Aufgabe", o: [["Aufgabentypen", [["innen", "Ohren ausrechnen"], ["teil", "Fehlende Zahlen ergänzen"], ["ohren", "Innenzahlen zu den Ohren finden"], ["pruefen", "Prüfen: ja oder nein?"], ["entdecken", "Operativ verändern"], ["leer", "Selbst erfinden"]]], ["Forschen", [["gleich", "Beide Ohren gleich"], ["folge", "Aufeinanderfolgende Zahlen legen"], ["gesamt", "Summe aller Innenzahlen gegeben"]]]], gen: true },
     { t: "zahl", k: "gesamt", l: "Summe aller Innenzahlen (gerade)", min: 4, max: 10000, step: 2, gen: true, wenn: d => d.aufbau === "gesamt" },
