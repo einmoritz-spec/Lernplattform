@@ -6,7 +6,7 @@ kurz: Arbeiten im Jahreslauf, Wetter beobachten, Wasser sparen und Folgen des Kl
 lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, th10-sg-4
 bild: schulgarten/gartenjahr.svg
 laender: th
-buch: lkb 159–162 | mat 6.1, 4.7
+buch: lkb 147, 159–162, 183–188 | mat 6.1, 4.7
 schlagworte: Gartenjahr, Jahreszeiten, Frühling, Sommer, Herbst, Winter, Arbeitskalender, Frost, Eisheilige, Wetter, Regenmesser, Gießen, Regenwasser, Wasser sparen, Mulchen, Klimawandel, Trockenheit, Hitze
 ---
 ## Sachinfo
@@ -38,7 +38,20 @@ Das Material 6.1 hat für jeden Monat Spalten für **Beobachtungen** und **Arbei
 - 4.–20. Juni: **Schafskälte** (Kälteeinbruch Anfang Juni)
 - 24. Juni: Johannistag, 1. Sonntag im Oktober: Erntedankfest, 31. Oktober: Halloween, 1. November: Allerheiligen, 4. Dezember: Barbaratag
 
-### Phänologische Jahreszeiten [[mat 6.1]]
+### Gärtnern zwischen den Ferien [[lkb 183–185]]
+In der Schule bestimmt auch das **Schuljahr** den Gartenkalender. Aussaat, Pflanzung und Ernte müssen zu den **Ferien** passen. Deshalb lohnt sich schon im Jahr davor ein **Arbeitsplan** mit Ferien, Feiertagen, Aussaat-, Pflanz- und Ernteterminen und Festen. Die **Sommerferien** unterbrechen die Gartenzeit für sechs Wochen, ohne Gießdienst vertrocknen auch in Pfingstferien schnell Aussaaten. Wer erst nach den Osterferien beginnt, muss Gehölzschnitt und Nistkastenreinigung schon im **Februar** erledigen, Spinat, dicke Bohnen und Schalerbsen kommen Anfang **März** in den Boden.
+| Gartensaison | Was passt? |
+|---|---|
+| Nach den Osterferien bis vor den Sommerferien | Schnittsalat, Gartenkresse, Rucola und Radieschen bis Mai säen; Kohlrabi, Kopfsalat, Brokkoli oder Fenchel als Jungpflanzen im April setzen; Zwiebeln und Frühkartoffeln Mitte April pflanzen; als Nachkultur Gründüngung wie Phacelia; größere Bereiche mit ausdauernden Kräutern und Erdbeeren |
+| März bis vor den Sommerferien | wenn der Boden abgetrocknet und auf etwa 15 °C erwärmt ist: frühe Möhren, dicke Bohnen, Schalerbsen, Spinat, Steckzwiebeln; die Kinder erleben den ganzen Frühling mit Kaulquappen, Vogelbrut und Obstblüte |
+| März bis vor den Herbstferien | zusätzlich späte Kartoffeln, Kürbisse, Möhren, Pastinaken, Mangold, Rote Bete, Zuckermais, Bohnen, Kohl; mit Gartenpaten in den Ferien auch Tomaten, Paprika, Zucchini und Gurken; Nachkulturen mit Spinat, Radieschen, Feldsalat ab August |
+| Nach den Osterferien bis vor den Herbstferien | Jungpflanzen aus der Gärtnerei direkt nach den Osterferien pflanzen, möglichst bald säen |
+| Nach den Sommerferien | im August **Erdbeeren** pflanzen, dazwischen **Knoblauch** stecken (Ernte vor den nächsten Sommerferien); Spinat, Radieschen, Rettich, Feldsalat säen; im September Roggen, Winterweizen und winterharte Zwiebeln, Kohl und Salat |
+
+### Den Gartenkalender an die eigene Region anpassen [[lkb 185]]
+Gartenkalender gelten meist für ein durchschnittliches Jahr in einer **warmen Region** wie der Rheinebene. In nördlichen Ländern oder Mittelgebirgslagen kann sich der Beginn des Gartenjahres um **bis zu vier Wochen** verschieben. Deshalb orientiert man sich am aktuellen Wetter und an den **phänologischen Erscheinungen** wie Austrieb und Blüte bestimmter Bäume. Rat geben Kleingartenvereine, Gartenbaubetriebe, Obst- und Gartenbauvereine und Gartenfachberater. Der Gartenkalender des Buches (S. 186–188) stimmt in den Hauptterminen mit dem Lerngartenkalender überein, zum Beispiel Gehölzschnitt im Februar, frühe Kartoffeln im April und Tomaten in der zweiten Maihälfte. [[lkb 186–188]]
+
+### Phänologische Jahreszeiten [[mat 6.1]] [[lkb 147]]
 Das Jahr lässt sich auch an **Zeigerpflanzen** ablesen: Beginn des **Vorfrühlings** mit der Blüte von Haselnuss und Zaubernuss, **Erstfrühling** mit der Forsythie, **Vollfrühling** mit der Blüte von Apfel und Quitte, **Frühsommer** mit Pfingstrose, Rose und Holunder, **Hochsommer** mit Sonnenblume, Wegwarte, Wilder Möhre und Linden, **Spätsommer** mit reifen Frühäpfeln und Felsenbirne, **Frühherbst** mit der Herbstzeitlose, **Vollherbst** mit Blattverfärbung und reifen Kastanien, **Spätherbst** mit kahlen Bäumen, **Winter** mit dem Laubfall aller Bäume und Sträucher.
 
 ### Entwicklungszyklen [[lkb 160]]
@@ -79,6 +92,8 @@ Im **Frühling** säen wir, im **Sommer** gießen und ernten wir, im **Herbst** 
 ![Entwicklungszyklus des Asiatischen Marienkäfers](schulgarten/jahr/marienkaefer-zyklus.png)
 ![Der Kreislauf des Wassers](schulgarten/jahr/wasserkreislauf.png)
 ![Zwei Marienkäfer bei der Begattung](schulgarten/jahr/marienkaefer-paarung.png)
+![Die Jahresuhr der phänologischen Jahreszeiten](schulgarten/jahr/phaenologische-jahresuhr.png)
+![Gartenkalender mit fünf Kulturen und den Schulferien](schulgarten/jahr/gartenkalender-ferien.png)
 
 ## Aufgaben
 - ★ In welcher Himmelsrichtung geht die Sonne auf? => im Osten
@@ -91,6 +106,8 @@ Im **Frühling** säen wir, im **Sommer** gießen und ernten wir, im **Herbst** 
 - ★★ Ein Beet ist 4 m² groß und braucht 5 l Wasser pro m². Wie viel Liter brauchst du? => 20 Liter
 - ★★ Wie lange dauert die Entwicklung des Marienkäfers vom Ei bis zur fertigen Puppe? => 2–7 Tage Ei, 21 Tage Larve, 7 Tage Puppe
 - ★★★ Nenne drei Wege, im Garten Wasser zu sparen. => Tropfbewässerung statt Sprenger, morgens gießen, hacken, mulchen, Regenwasser sammeln
+- ★★ Was pflanzt man im August, damit vor den Sommerferien geerntet werden kann? => Erdbeeren, dazwischen Knoblauch
+- ★★★ Warum muss man die Sommerferien bei der Gartenplanung bedenken? => Sechs Wochen lang ist niemand da zum Gießen und Pflegen, ohne Gießdienst vertrocknen Pflanzen.
 - ★★★ Warum entstehen die Jahreszeiten? => Die Erde umkreist die Sonne mit geneigter Achse.
 - ★★★ Warum bleibt im Garten der Stoffkreislauf nahezu geschlossen, wenn man kompostiert? => Pflanzenreste werden wieder zu Komposterde, Nährstoffe und Humus bleiben im Garten.
 - ★★★ Wie hängen Verdunstung, Wolken und Grundwasser zusammen? => Wasser verdunstet, bildet Wolken, fällt als Niederschlag, versickert und wird Grundwasser

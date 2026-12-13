@@ -6,7 +6,7 @@ kurz: Nutzungsräume des Schulgeländes, Planung in fünf Schritten, Standort un
 lehrplan: th26-sg-2, th10-sg-6
 bild: schulgarten/beetplan.svg
 laender: th
-buch: lkb 18–22, 69–72
+buch: lkb 18–22, 69–72, 189–190
 schlagworte: Schulgarten planen, Nutzungsräume, Spielräume, Naturräume, Handlungsräume, Sinnesräume, Standort, Sonne, Boden, Wasser, Sicherheit, Gefahren, giftige Pflanzen, Teich, Gartengeräte, Barrierefreiheit, Beetplan, Gartenplan
 ---
 ## Sachinfo
@@ -51,6 +51,13 @@ Für das Pflanzenwachstum zählen **Licht, Boden und Wasser**.
 - **Große Geräte** wie Mäher oder Häcksler bedienen nur eingewiesene Erwachsene mit Sicherheitsschuhen, gegebenenfalls Gehörschutz und Schutzbrille.
 - Regelmäßig **Gefährdungsbeurteilungen** und **Sicherheitsunterweisungen**. Elektrische Anlagen und Kabel müssen regelmäßig überprüft werden. Die **Schulgartenordnung** soll auf den sicheren Umgang mit Werkzeugen verweisen.
 
+### Schulgarten und Öffentlichkeit [[lkb 189–190]]
+Der Schulgarten öffnet die Schule nach außen und holt Hilfe herein:
+- **Unterstützung:** Eltern und Großeltern betreuen AGs, Experten aus Gartenbauvereinen und -betrieben beraten, Eltern, Senioren oder Nachbarn übernehmen die **Ferienbetreuung**, Bauhof oder Feuerwehr helfen bei Gestaltungsmaßnahmen.
+- **Zeigen, was geleistet wurde:** Schulfest, Tag der offenen Tür, Basar, Bericht auf der Schulhomepage. Feste sind ein guter Anlass, Sponsoren und Helfern zu danken.
+- **Produkte vermarkten:** Jungpflanzen auf dem Basar oder Wochenmarkt, Honig auf dem Schulbasar, Obst als kostenlose Pausenäpfel, Marmelade auf dem Flohmarkt. Daraus kann eine **Schülerfirma** entstehen.
+- **Netzwerke und Wettbewerbe:** Regionale Schulgartennetzwerke, Lehrerfortbildungen und Wettbewerbe unterstützen die Arbeit, Kontakte über die Bundesarbeitsgemeinschaft Schulgarten.
+
 ### Hochbeete und Pflanzbehälter [[lkb 70–72]]
 Hochbeete sind die größten Pflanzgefäße (Größe XL). Sie sind auch für Menschen im Rollstuhl erreichbar, stehen auf versiegelten Flächen und bringen die Pflanzen in Arbeitshöhe (Grundschulkinder etwa 0,6 m). Mehr dazu im Thema „Gärtnern ohne Garten“.
 
@@ -91,7 +98,8 @@ Bevor wir einen Garten anlegen, **planen** wir: Wo scheint die Sonne mindestens 
 - **Schulgartenordnung** gemeinsam aufstellen, Werkzeuge sicher ablegen. [[lkb 22]]
 - **Kleine Pflanzaktion** als erster Schritt. [[lkb 18]]
 - **Beet abstecken** mit Schnur und Stöcken (Längen und Flächen in Mathematik). [[ohne Beleg]]
-- **Gartenpaten** für die Ferienpflege organisieren. [[ohne Beleg]]
+- **Gartenpaten** für die Ferienpflege organisieren. [[lkb 189]]
+- **Basar** mit Jungpflanzen, Marmelade oder Pausenäpfeln. [[lkb 190]]
 
 ## Differenzierung
 - **Hilfen:** Vorgezeichneter Plan, Symbole, Materialkarten. [[ohne Beleg]]
