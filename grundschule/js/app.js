@@ -489,7 +489,7 @@ async function buchOeffne(id, ref) {
 /* Originalseite des Materials als Pop-up: nur diese Seite, als PDF speichern oder drucken */
 function matBlatt(ref) {
   const m = Z.mat?.[ref]; if (!m) return;
-  const pdf = m.bild.replace(/\.png$/, ".pdf"), name = `Material ${ref} – ${m.titel}.pdf`.replace(/[?:"*<>|\/]/g, "");
+  const pdf = m.bild.replace(/\.(png|webp)$/, ".pdf"), name = `Material ${ref} – ${m.titel}.pdf`.replace(/[?:"*<>|\/]/g, "");
   $("#matPop")?.remove();
   const el = document.createElement("div"); el.className = "mat-pop"; el.id = "matPop";
   el.innerHTML = `<div class="mat-box"><div class="mat-kopf"><b>Material ${esc(ref)} · ${esc(m.titel)}</b>

@@ -29,3 +29,9 @@ Gilt für alle weiteren Fachbücher, auch für Bücher zu nur einem Thema (z. B.
 
 ## Offener Punkt für das nächste Buch
 `daten/material.json` ist bisher nur nach Materialnummer geordnet (für das Schulgarten-Buch, Kürzel `lkbm`). Für ein zweites Buch mit eigenen Materialnummern braucht es ein Buchkürzel im Schlüssel (z. B. `gew-1.1`), sonst überschneiden sich die Nummern. Die Skripte in `tools/fachbuch/` sind dafür noch anzupassen.
+
+## Bilder als WebP
+
+Neue Bilder (aus PDFs ausgeschnitten oder einzeln hochgeladen) immer als WebP ablegen: `cd grundschule && python3 tools/webp.py bilder/…/datei.png` wandelt um (verlustfrei oder visuell verlustfrei, je nachdem was kleiner ist) und passt die Verweise an. Original-PDFs bleiben unverändert.
+
+Stand 13.12.2026: Geld komplett, Material 64 von 82 umgewandelt; Rest (Material 18, Schulgarten-Ordner) folgt mit `python3 tools/webp.py` ohne Pfad. Achtung: Bausteine hängen in den Schulgarten-Ordnern `".png"` per Code an (`BD + b[1] + ".png"`, `bausteine-bild.js`) – diese Stellen beim Umwandeln eines ganzen Ordners mit auf `.webp` stellen.

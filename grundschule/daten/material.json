@@ -1,47 +1,47 @@
 {
  "1.1": {
   "titel": "Wir bestimmen die Bodenart",
-  "bild": "bilder/material/lkbm-1.1.png"
+  "bild": "bilder/material/lkbm-1.1.webp"
  },
  "1.2": {
   "titel": "Schlämmprobe",
-  "bild": "bilder/material/lkbm-1.2.png"
+  "bild": "bilder/material/lkbm-1.2.webp"
  },
  "1.3": {
   "titel": "Bodenwassergehalt",
-  "bild": "bilder/material/lkbm-1.3.png"
+  "bild": "bilder/material/lkbm-1.3.webp"
  },
  "1.4": {
   "titel": "Humusgehalt und Humusform",
-  "bild": "bilder/material/lkbm-1.4.png"
+  "bild": "bilder/material/lkbm-1.4.webp"
  },
  "1.5": {
   "titel": "Krümelstabilität",
-  "bild": "bilder/material/lkbm-1.5.png"
+  "bild": "bilder/material/lkbm-1.5.webp"
  },
  "1.16": {
   "titel": "Biologisch abbaubar?",
-  "bild": "bilder/material/lkbm-1.16.png"
+  "bild": "bilder/material/lkbm-1.16.webp"
  },
  "1.17": {
   "titel": "Was machen Asseln im Kompost?",
-  "bild": "bilder/material/lkbm-1.17.png"
+  "bild": "bilder/material/lkbm-1.17.webp"
  },
  "1.18": {
   "titel": "Recyclingspezialisten bei der Arbeit",
-  "bild": "bilder/material/lkbm-1.18.png"
+  "bild": "bilder/material/lkbm-1.18.webp"
  },
  "1.9": {
   "titel": "Für jede Arbeit das richtige Werkzeug",
-  "bild": "bilder/material/lkbm-1.9.png"
+  "bild": "bilder/material/lkbm-1.9.webp"
  },
  "1.10": {
   "titel": "Ein Keimungskarussell",
-  "bild": "bilder/material/lkbm-1.10.png"
+  "bild": "bilder/material/lkbm-1.10.webp"
  },
  "1.11": {
   "titel": "Samen am laufenden Band",
-  "bild": "bilder/material/lkbm-1.11.png"
+  "bild": "bilder/material/lkbm-1.11.webp"
  },
  "5.1": {
   "titel": "Tipps zum Experimentieren",
@@ -57,27 +57,27 @@
  },
  "1.12": {
   "titel": "Pflegeplan",
-  "bild": "bilder/material/lkbm-1.12.png"
+  "bild": "bilder/material/lkbm-1.12.webp"
  },
  "1.14": {
   "titel": "Beet im Frühjahr vorbereiten",
-  "bild": "bilder/material/lkbm-1.14.png"
+  "bild": "bilder/material/lkbm-1.14.webp"
  },
  "1.15": {
   "titel": "Plan für ein Gemüsebeet erstellen",
-  "bild": "bilder/material/lkbm-1.15.png"
+  "bild": "bilder/material/lkbm-1.15.webp"
  },
  "4.23": {
   "titel": "Ein Bohnentipi bauen",
-  "bild": "bilder/material/lkbm-4.23.png"
+  "bild": "bilder/material/lkbm-4.23.webp"
  },
  "1.13": {
   "titel": "Schnittmuster für eine Samentüte",
-  "bild": "bilder/material/lkbm-1.13.png"
+  "bild": "bilder/material/lkbm-1.13.webp"
  },
  "2.2": {
   "titel": "Kartoffeln im Eimer",
-  "bild": "bilder/material/lkbm-2.2.png"
+  "bild": "bilder/material/lkbm-2.2.webp"
  },
  "5.5": {
   "titel": "Früchte ohne Bestäuber?",
@@ -85,23 +85,23 @@
  },
  "4.18": {
   "titel": "Apfelringe herstellen",
-  "bild": "bilder/material/lkbm-4.18.png"
+  "bild": "bilder/material/lkbm-4.18.webp"
  },
  "4.19": {
   "titel": "Apfelkompott kochen",
-  "bild": "bilder/material/lkbm-4.19.png"
+  "bild": "bilder/material/lkbm-4.19.webp"
  },
  "4.20": {
   "titel": "Im Holzbackofen backen",
-  "bild": "bilder/material/lkbm-4.20.png"
+  "bild": "bilder/material/lkbm-4.20.webp"
  },
  "4.21": {
   "titel": "Einfaches Flammkuchenrezept",
-  "bild": "bilder/material/lkbm-4.21.png"
+  "bild": "bilder/material/lkbm-4.21.webp"
  },
  "4.22": {
   "titel": "Schnelle Brötchen mit Vollkorn",
-  "bild": "bilder/material/lkbm-4.22.png"
+  "bild": "bilder/material/lkbm-4.22.webp"
  },
  "5.4": {
   "titel": "Vitamin-C-Gehalte verändern sich",
@@ -109,56 +109,56 @@
  },
  "3.1": {
   "titel": "Wildnis unter unseren Füßen – Tiere im Boden",
-  "bild": "bilder/material/lkbm-3.1-1.png",
+  "bild": "bilder/material/lkbm-3.1-1.webp",
   "bilder": [
-   "bilder/material/lkbm-3.1-1.png",
-   "bilder/material/lkbm-3.1-2.png",
-   "bilder/material/lkbm-3.1-3.png"
+   "bilder/material/lkbm-3.1-1.webp",
+   "bilder/material/lkbm-3.1-2.webp",
+   "bilder/material/lkbm-3.1-3.webp"
   ]
  },
  "3.2": {
   "titel": "Geräte zum Fangen und zur Untersuchung kleiner Tiere",
-  "bild": "bilder/material/lkbm-3.2-1.png",
+  "bild": "bilder/material/lkbm-3.2-1.webp",
   "bilder": [
-   "bilder/material/lkbm-3.2-1.png",
-   "bilder/material/lkbm-3.2-2.png"
+   "bilder/material/lkbm-3.2-1.webp",
+   "bilder/material/lkbm-3.2-2.webp"
   ]
  },
  "3.3": {
   "titel": "Wer lebt an der Stockrose?",
-  "bild": "bilder/material/lkbm-3.3.png"
+  "bild": "bilder/material/lkbm-3.3.webp"
  },
  "3.4": {
   "titel": "Bau eines Insekten-Keschers",
-  "bild": "bilder/material/lkbm-3.4-1.png",
+  "bild": "bilder/material/lkbm-3.4-1.webp",
   "bilder": [
-   "bilder/material/lkbm-3.4-1.png",
-   "bilder/material/lkbm-3.4-2.png"
+   "bilder/material/lkbm-3.4-1.webp",
+   "bilder/material/lkbm-3.4-2.webp"
   ]
  },
  "3.7": {
   "titel": "Einfache Nisthilfen aus Holz",
-  "bild": "bilder/material/lkbm-3.7.png"
+  "bild": "bilder/material/lkbm-3.7.webp"
  },
  "3.8": {
   "titel": "Ein Haus für Wildbienen",
-  "bild": "bilder/material/lkbm-3.8.png"
+  "bild": "bilder/material/lkbm-3.8.webp"
  },
  "3.9": {
   "titel": "Die Beobachtungskiste",
-  "bild": "bilder/material/lkbm-3.9.png"
+  "bild": "bilder/material/lkbm-3.9.webp"
  },
  "3.10": {
   "titel": "Wir beobachten Wildbienen an ihrem Nest",
-  "bild": "bilder/material/lkbm-3.10.png"
+  "bild": "bilder/material/lkbm-3.10.webp"
  },
  "3.11": {
   "titel": "Markieren einzelner Wildbienen",
-  "bild": "bilder/material/lkbm-3.11.png"
+  "bild": "bilder/material/lkbm-3.11.webp"
  },
  "3.12": {
   "titel": "Wildbienen kann man dressieren",
-  "bild": "bilder/material/lkbm-3.12.png"
+  "bild": "bilder/material/lkbm-3.12.webp"
  },
  "4.6": {
   "titel": "Süß ist nicht gleich süß",
@@ -174,15 +174,15 @@
  },
  "4.10": {
   "titel": "Alles Zitrone? – Teetest mit Kräutern",
-  "bild": "bilder/material/lkbm-4.10.png"
+  "bild": "bilder/material/lkbm-4.10.webp"
  },
  "4.11": {
   "titel": "Vom Kräutergarten in die Schulküche",
-  "bild": "bilder/material/lkbm-4.11.png"
+  "bild": "bilder/material/lkbm-4.11.webp"
  },
  "4.12": {
   "titel": "Woher kommt der Duft?",
-  "bild": "bilder/material/lkbm-4.12.png"
+  "bild": "bilder/material/lkbm-4.12.webp"
  },
  "4.7": {
   "titel": "Vom Samen zum Samen",
@@ -195,75 +195,75 @@
  },
  "4.15": {
   "titel": "Mein Lieblingsapfel",
-  "bild": "bilder/material/lkbm-4.15.png"
+  "bild": "bilder/material/lkbm-4.15.webp"
  },
  "4.16": {
   "titel": "Eine Obstspindel pflanzen",
-  "bild": "bilder/material/lkbm-4.16.png"
+  "bild": "bilder/material/lkbm-4.16.webp"
  },
  "4.17": {
   "titel": "Eine Apfel-Spindel schneiden",
-  "bild": "bilder/material/lkbm-4.17-1.png",
+  "bild": "bilder/material/lkbm-4.17-1.webp",
   "bilder": [
-   "bilder/material/lkbm-4.17-1.png",
-   "bilder/material/lkbm-4.17-2.png"
+   "bilder/material/lkbm-4.17-1.webp",
+   "bilder/material/lkbm-4.17-2.webp"
   ]
  },
  "4.13": {
   "titel": "Radieschen-Schnee",
-  "bild": "bilder/material/lkbm-4.13.png"
+  "bild": "bilder/material/lkbm-4.13.webp"
  },
  "4.14": {
   "titel": "Gebackene Brennnessel-Chips",
-  "bild": "bilder/material/lkbm-4.14.png"
+  "bild": "bilder/material/lkbm-4.14.webp"
  },
  "4.24": {
   "titel": "Einen Rosenbogen bauen",
-  "bild": "bilder/material/lkbm-4.24.png"
+  "bild": "bilder/material/lkbm-4.24.webp"
  },
  "4.25": {
   "titel": "Ein Rankgerüst für Himbeeren oder Brombeeren",
-  "bild": "bilder/material/lkbm-4.25.png"
+  "bild": "bilder/material/lkbm-4.25.webp"
  },
  "4.26": {
   "titel": "Garten-Kunst – was du alles machen kannst",
-  "bild": "bilder/material/lkbm-4.26-1.png",
+  "bild": "bilder/material/lkbm-4.26-1.webp",
   "bilder": [
-   "bilder/material/lkbm-4.26-1.png",
-   "bilder/material/lkbm-4.26-2.png"
+   "bilder/material/lkbm-4.26-1.webp",
+   "bilder/material/lkbm-4.26-2.webp"
   ]
  },
  "4.27": {
   "titel": "Fasern aus Brennnesseln",
-  "bild": "bilder/material/lkbm-4.27.png"
+  "bild": "bilder/material/lkbm-4.27.webp"
  },
  "4.28": {
   "titel": "Ein Suppenprojekt",
-  "bild": "bilder/material/lkbm-4.28.png"
+  "bild": "bilder/material/lkbm-4.28.webp"
  },
  "3.5": {
   "titel": "Tiere im Teich",
-  "bild": "bilder/material/lkbm-3.5.png"
+  "bild": "bilder/material/lkbm-3.5.webp"
  },
  "3.6": {
   "titel": "Exuvien am Teich",
-  "bild": "bilder/material/lkbm-3.6.png"
+  "bild": "bilder/material/lkbm-3.6.webp"
  },
  "2.1": {
   "titel": "Eine Gurke im Klassenzimmer",
-  "bild": "bilder/material/lkbm-2.1.png"
+  "bild": "bilder/material/lkbm-2.1.webp"
  },
  "2.3": {
   "titel": "Radieschen in der Kiste",
-  "bild": "bilder/material/lkbm-2.3.png"
+  "bild": "bilder/material/lkbm-2.3.webp"
  },
  "2.4": {
   "titel": "Mini-Hochbeet",
-  "bild": "bilder/material/lkbm-2.4.png"
+  "bild": "bilder/material/lkbm-2.4.webp"
  },
  "2.5": {
   "titel": "Pflanzquadrate",
-  "bild": "bilder/material/lkbm-2.5.png"
+  "bild": "bilder/material/lkbm-2.5.webp"
  },
  "6.1": {
   "titel": "Lerngartenkalender",
@@ -279,31 +279,31 @@
  },
  "1.6": {
   "titel": "Bodendichte und Boden-pH-Wert",
-  "bild": "bilder/material/lkbm-1.6.png"
+  "bild": "bilder/material/lkbm-1.6.webp"
  },
  "1.8": {
   "titel": "Bodenluft",
-  "bild": "bilder/material/lkbm-1.8.png"
+  "bild": "bilder/material/lkbm-1.8.webp"
  },
  "1.7": {
   "titel": "Bodendichte und Boden-pH-Wert",
-  "bild": "bilder/material/lkbm-1.7.png"
+  "bild": "bilder/material/lkbm-1.7.webp"
  },
  "4.1": {
   "titel": "Tipps zur Beschilderung",
-  "bild": "bilder/material/lkbm-4.1.png"
+  "bild": "bilder/material/lkbm-4.1.webp"
  },
  "4.2": {
   "titel": "Einen Schatz suchen – Vielfalt im Garten",
-  "bild": "bilder/material/lkbm-4.2.png"
+  "bild": "bilder/material/lkbm-4.2.webp"
  },
  "4.3": {
   "titel": "Natur-Galerie",
-  "bild": "bilder/material/lkbm-4.3.png"
+  "bild": "bilder/material/lkbm-4.3.webp"
  },
  "4.4": {
   "titel": "Natur-Memory",
-  "bild": "bilder/material/lkbm-4.4.png"
+  "bild": "bilder/material/lkbm-4.4.webp"
  },
  "4.5": {
   "titel": "Vögel auf Futtersuche",

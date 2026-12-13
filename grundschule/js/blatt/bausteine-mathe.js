@@ -930,15 +930,15 @@ baustein("uhr", {
    Münzen (Durchmesser mm): 1 ct 16,25 · 2 ct 18,75 · 5 ct 21,25 · 10 ct 19,75 · 20 ct 22,25 · 50 ct 24,25 · 1 € 23,25 · 2 € 25,75
    Scheine (Europa-Serie, mm): 5 € 120×62 · 10 € 127×67 · 20 € 133×72 · 50 € 140×77 · 100 € 147×77 · 200 € 153×77 */
 const GELD = [
-  [20000, "200", "s", { bild: "bilder/geld/200euro.jpg", ratio: 0.508, w: 153, h: 77, f: "#f3dd99", a: "#8a5a1e", b: "#e2c46f" }],
-  [10000, "100", "s", { bild: "bilder/geld/100euro.jpg", ratio: 0.523, w: 147, h: 77, f: "#cfe39a", a: "#4f7a25", b: "#b4d176" }],
-  [5000, "50", "s", { bild: "bilder/geld/50euro.jpg", ratio: 0.562, w: 140, h: 77, f: "#f6c08d", a: "#b5571f", b: "#eea56c" }],
-  [2000, "20", "s", { bild: "bilder/geld/20euro.jpg", ratio: 0.537, w: 133, h: 72, f: "#bcd0ef", a: "#2f4f9a", b: "#9fb8e4" }],
-  [1000, "10", "s", { bild: "bilder/geld/10euro.jpg", ratio: 0.522, w: 127, h: 67, f: "#f2b6ae", a: "#a8342c", b: "#e99a91" }],
-  [500, "5", "s", { bild: "bilder/geld/5euro.jpg", ratio: 0.517, w: 120, h: 62, f: "#cfd6cf", a: "#56655d", b: "#b7c2b9" }],
-  [200, "2", "m2", { bild: "bilder/geld/2euro.png", d: 25.75 }], [100, "1", "m1", { bild: "bilder/geld/1euro.png", d: 23.25 }],
-  [50, "50", "g", { bild: "bilder/geld/50ct.png", d: 24.25 }], [20, "20", "g", { bild: "bilder/geld/20ct.png", d: 22.25, blume: true }], [10, "10", "g", { bild: "bilder/geld/10ct.png", d: 19.75 }],
-  [5, "5", "k", { bild: "bilder/geld/5ct.png", d: 21.25 }], [2, "2", "k", { bild: "bilder/geld/2ct.png", d: 18.75 }], [1, "1", "k", { bild: "bilder/geld/1ct.png", d: 16.25 }],
+  [20000, "200", "s", { bild: "bilder/geld/200euro.webp", ratio: 0.508, w: 153, h: 77, f: "#f3dd99", a: "#8a5a1e", b: "#e2c46f" }],
+  [10000, "100", "s", { bild: "bilder/geld/100euro.webp", ratio: 0.523, w: 147, h: 77, f: "#cfe39a", a: "#4f7a25", b: "#b4d176" }],
+  [5000, "50", "s", { bild: "bilder/geld/50euro.webp", ratio: 0.562, w: 140, h: 77, f: "#f6c08d", a: "#b5571f", b: "#eea56c" }],
+  [2000, "20", "s", { bild: "bilder/geld/20euro.webp", ratio: 0.537, w: 133, h: 72, f: "#bcd0ef", a: "#2f4f9a", b: "#9fb8e4" }],
+  [1000, "10", "s", { bild: "bilder/geld/10euro.webp", ratio: 0.522, w: 127, h: 67, f: "#f2b6ae", a: "#a8342c", b: "#e99a91" }],
+  [500, "5", "s", { bild: "bilder/geld/5euro.webp", ratio: 0.517, w: 120, h: 62, f: "#cfd6cf", a: "#56655d", b: "#b7c2b9" }],
+  [200, "2", "m2", { bild: "bilder/geld/2euro.webp", d: 25.75 }], [100, "1", "m1", { bild: "bilder/geld/1euro.webp", d: 23.25 }],
+  [50, "50", "g", { bild: "bilder/geld/50ct.webp", d: 24.25 }], [20, "20", "g", { bild: "bilder/geld/20ct.webp", d: 22.25, blume: true }], [10, "10", "g", { bild: "bilder/geld/10ct.webp", d: 19.75 }],
+  [5, "5", "k", { bild: "bilder/geld/5ct.webp", d: 21.25 }], [2, "2", "k", { bild: "bilder/geld/2ct.webp", d: 18.75 }], [1, "1", "k", { bild: "bilder/geld/1ct.webp", d: 16.25 }],
 ];
 function zerlege(betrag, ohne = []) {
   const out = []; let r = betrag;
