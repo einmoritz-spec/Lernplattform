@@ -1013,12 +1013,22 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-platzpop .ab-bib-el[hidden],.ab-platzpop .ab-kat[hidden]{display:none}
 /* links: Hinweis, wofür gerade gewählt wird */
 .ab-bib.zielt{box-shadow:inset -2px 0 0 var(--akzent)}
-.ab-bib-ziel{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0 8px 10px 12px;padding:7px 8px 7px 10px;border-radius:10px;background:var(--akzent);color:#fff;font-size:12.5px;font-weight:800}
-.ab-bib-ziel span{display:flex;align-items:center;gap:6px}
+.ab-bib.blink{animation:abBibBlink 1s ease 1}
+@keyframes abBibBlink{0%,100%{background:var(--papier)}35%{background:#e8f0fd}}
+.ab-rahmen:not(.schmal) .ab-platz.aktiv::before{display:none}
+.ab-rahmen:not(.schmal) .ab-platz.aktiv{align-items:inherit!important}
+.ab-rahmen:not(.schmal) .ab-platz.aktiv:not(.neben){align-items:start!important}
+.ab-rahmen:not(.schmal) .ab-platz.aktiv span{position:static;transform:none;width:30px!important;height:30px!important;margin-top:7px!important}
+.ab-rahmen:not(.schmal) .ab-platz.aktiv.neben span{margin-top:0!important}
+.ab-rahmen:not(.schmal) .ab-platz.aktiv span svg{width:16px!important;height:16px!important}
+.ab-bib-ziel{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0 8px 8px 12px;padding:2px 2px 2px 4px;font-size:12.5px;font-weight:800;color:var(--akzent)}
+.ab-bib-ziel span{display:flex;align-items:center;gap:4px}
+.ab-bib-ziel i{display:grid;place-items:center;width:17px;height:17px;border-radius:50%;background:var(--akzent);color:#fff}
+.ab-bib-ziel i svg{width:11px!important;height:11px!important;stroke-width:2.8}
 .ab-bib-ziel svg{width:15px;height:15px;flex:none}
-.ab-bib-ziel button{display:grid;place-items:center;color:#fff;opacity:.85;width:24px;height:24px;border-radius:6px;flex:none}
+.ab-bib-ziel button{display:grid;place-items:center;color:var(--grau);width:24px;height:24px;border-radius:6px;flex:none}
 .ab-bib-ziel button svg{width:14px;height:14px}
-.ab-bib-ziel button:hover{opacity:1;background:rgba(255,255,255,.18)}
+.ab-bib-ziel button:hover{background:var(--flaeche);color:var(--tinte)}
 .ab-platzpop .ab-schnell{grid-template-columns:repeat(8,1fr);gap:2px}
 .ab-platzpop .ab-schnell-el{height:34px!important;border:0!important;background:none!important;border-radius:8px!important}
 .ab-platzpop .ab-schnell-el:hover{background:var(--flaeche)!important}
