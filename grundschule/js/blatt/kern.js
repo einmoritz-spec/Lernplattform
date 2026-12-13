@@ -483,12 +483,14 @@ const KAT = [
 function baustein(typ, def) { B[typ] = { typ, ...def }; }
 
 /* Ränder/Spalten-Hilfe: n Elemente gleichmäßig in Zeilen verteilen */
-function raster(n, w, zelleW, abstand = 6, gleich = false) {
-  let sp = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + abstand) / (zelleW + abstand))));
-  if (gleich && n > sp) sp = Math.ceil(n / Math.ceil(n / sp));   // Reihen gleichmäßig füllen (4 → 2 + 2 statt 3 + 1)
-  const zw = sp > 1 ? (w - (sp - 1) * abstand) / sp : w;
-  if (TX && !TX.rst && Array.isArray(TX.b?.items) && n === TX.b.items.length) TX.rst = { n, sp, zw, abstand, zeilen: Math.ceil(n / sp) };
-  return { sp, zw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (zw + abstand), z: Math.floor(i / sp) }) };
+function raster(n, w, zelleW, abstand = 6) {
+  /* Erst rücken die Elemente enger zusammen (bis ein Mindestabstand), erst dann kommt eine Spalte weniger */
+  const mind = Math.max(1.5, abstand * .35);
+  const sp = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + mind) / (zelleW + mind))));
+  const ae = sp > 1 ? Math.max(0, Math.min(abstand, (w - sp * zelleW) / (sp - 1))) : abstand;
+  const zw = sp > 1 ? (w - (sp - 1) * ae) / sp : w;
+  if (TX && !TX.rst && Array.isArray(TX.b?.items) && n === TX.b.items.length) TX.rst = { n, sp, zw, abstand, ax: ae, zeilen: Math.ceil(n / sp) };
+  return { sp, zw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (zw + ae), z: Math.floor(i / sp) }) };
 }
 /* unsichtbare Trefferflächen je Element (Pyramide, Haus, Quadrat …) für Rechtsklick → entfernen */
 function elementFlaechen(r) {
@@ -496,7 +498,7 @@ function elementFlaechen(r) {
   const hz = r.br && r.br[0] > 0 ? r.br[0] : null, zeile = R.zeilen > 1 ? (hz != null ? hz + R.abstand : (r.h + R.abstand) / R.zeilen) : null;
   const ih = R.zeilen > 1 ? zeile - R.abstand : (hz != null ? Math.min(hz, r.h) : r.h);
   let sv = "";
-  for (let i = 0; i < R.n; i++) { const x0 = (i % R.sp) * (R.zw + R.abstand), z = Math.floor(i / R.sp); sv += `<rect data-item="${i}" x="${r2(x0)}" y="${r2(z * (zeile || 0))}" width="${r2(R.zw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0"/>`; }
+  for (let i = 0; i < R.n; i++) { const x0 = (i % R.sp) * (R.zw + (R.ax ?? R.abstand)), z = Math.floor(i / R.sp); sv += `<rect data-item="${i}" x="${r2(x0)}" y="${r2(z * (zeile || 0))}" width="${r2(R.zw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0"/>`; }
   return { ...r, svg: sv + r.svg };
 }
 /* Selbst eintragen: eigene Zahlen setzen, der Rest wird aus den Regeln ergänzt (Regel = Funktion, die aus bekannten Werten neue ableitet) */
