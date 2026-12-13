@@ -95,6 +95,8 @@ const MODI = [
   ["begriffe", "Begriffe erklären", "Was passt zusammen? Schreibe den Buchstaben in das Kästchen.", "verbinden", "M4 7h6M14 17h6M10 7c4 0 0 10 4 10"],
   ["beobachten", "Beobachtungsbogen: Tiere an einer Pflanze", "Suche an der Pflanze nach Tieren. Trage ein, was du findest.", "beobachten", "M4 5h16v14H4zM4 10h16M10 5v14"],
 ];
+/* nicht mehr auswählbar (für Grundschulkinder wenig ergiebig), alte Blätter zeigen sie weiter an */
+const ENTFERNT = ["womit"];
 const MODUS = Object.fromEntries(MODI.map(m => [m[0], m]));
 const SYMS = MODI.map(m => m[3]);
 const ANWS = MODI.map(m => m[2]);
@@ -110,7 +112,7 @@ baustein("nuetzlinge", {
   neu: () => ({ anw: ANWS[0], sym: [SYMS[0]], modus: "hilfe", n: 5, items: [], fest: false, was: "nisthilfe", pro: 3, gruppe: "nisthilfen", korr: false, speicher: true, pflanze: "stockrose", zeilen: 2, loesText: true }),
   anw: ANWS[0],
   f: [
-    { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.map(m => [m[0], m[1]]), gen: true },
+    { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.filter(m => !ENTFERNT.includes(m[0])).map(m => [m[0], m[1]]), gen: true },
     { t: "wahl", k: "was", l: "Thema", o: Object.entries(REIHEN).map(([k, v]) => [k, v[0]]), gen: true, wenn: ist("reihe") },
     { t: "wahl", k: "pflanze", l: "Pflanze", o: Object.entries(PFLANZEN), wenn: ist("beobachten") },
     { t: "zahl", k: "zeilen", l: "Zeilen pro Pflanzenteil", min: 1, max: 4, wenn: ist("beobachten") },
@@ -313,7 +315,6 @@ const EIN = [
   bei("bild", "Winzige Bodentiere beschriften", { n: 6, pro: 3, gruppe: "mikro" }),
   bei("bild", "Fanggeräte beschriften", { n: 6, pro: 3, gruppe: "geraete" }),
   bei("geraetbild", "Gerät und Aufgabe verbinden", { n: 5 }),
-  bei("womit", "Womit erkennst du das Tier?", { n: 8 }),
   bei("ernaehrung", "Wovon leben die Bodentiere?", { n: 6 }),
   bei("richtig", "Richtig oder falsch?", { n: STD_N.richtig }),
   bei("reihe", "Der Ameisenlöwe: Reihenfolge", { was: "ameisenloewe" }),

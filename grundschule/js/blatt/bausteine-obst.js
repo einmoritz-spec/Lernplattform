@@ -61,6 +61,8 @@ const MODI = [
   ["vitamin", "Vitamin C berechnen", "Wie viel Vitamin C steckt in der Menge? Rechne.", "rechnen", "M5 6h14M5 12h14M5 18h14"],
   ["richtig", "Richtig oder falsch?", "Kreuze an: Ist die Aussage richtig oder falsch?", "ankreuzen", "M4 12l5 5 11-11"],
 ];
+/* nicht mehr auswählbar (für Grundschulkinder wenig ergiebig), alte Blätter zeigen sie weiter an */
+const ENTFERNT = ["schnitt"];
 const MODUS = Object.fromEntries(MODI.map(m => [m[0], m]));
 const SYMS = MODI.map(m => m[3]);
 const ANWS = MODI.map(m => m[2]);
@@ -76,7 +78,7 @@ baustein("obst", {
   neu: () => ({ anw: ANWS[0], sym: [SYMS[0]], modus: "baum", n: 8, items: [], fest: false, speicher: true, korr: false, erste: false, loesText: true }),
   anw: ANWS[0],
   f: [
-    { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.map(m => [m[0], m[1]]), gen: true },
+    { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.filter(m => !ENTFERNT.includes(m[0])).map(m => [m[0], m[1]]), gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 14, gen: true, wenn: d => MIT_AUSWAHL.includes(d.modus) && d.modus !== "schnitt" },
     { t: "an", k: "genau", l: "Genaue Werte mit Komma", wenn: ist("vitamin") },
     { t: "wuerfel", l: "Neu mischen", wenn: d => MIT_AUSWAHL.includes(d.modus) || d.modus === "pflanzen" },
@@ -271,7 +273,6 @@ AB.themenBausteine.push({ fach: "schulgarten", fachName: "Schulgarten", thema: "
   bei("baum", "Obstbaum beschriften"),
   bei("vergleich", "Spindelbusch oder Hochstamm?", { n: STD_N.vergleich }),
   bei("pflanzen", "Obstbaum pflanzen: Reihenfolge"),
-  bei("schnitt", "Schnitttechniken zuordnen", { n: 3 }),
   bei("beere", "Beeren beschriften", { n: 5 }),
   bei("form", "Welche Fruchtform ist das?", { n: STD_N.form }),
   bei("vitamin", "Vitamin C berechnen", { n: STD_N.vitamin }),
