@@ -787,3 +787,5 @@ body.ab-zieht-ecke .ab-platz,body.ab-zieht-breite .ab-platz{display:none}
 .ab-haus-reihe button.an{background:var(--akzent);color:#fff}
 .ab-platz:not(.neben){align-items:start}
 .ab-platz:not(.neben) span{margin-top:4px}
+.ab-platz span{width:52px;height:44px}
+.ab-platz span svg{width:24px;height:24px}
