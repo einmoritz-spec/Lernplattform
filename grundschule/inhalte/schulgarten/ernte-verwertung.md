@@ -6,7 +6,7 @@ kurz: Richtig ernten, lagern, trocknen und aus der Ernte Speisen zubereiten.
 lehrplan: th26-sg-6, th10-sg-2
 bild: schulgarten/ernte.svg
 laender: th
-buch: lkb 47–50 | mat 4.18, 4.19, 4.20, 4.21, 4.22, 5.4
+buch: lkb 47–50, 166–168 | mat 4.6, 4.10, 4.11, 4.13, 4.18, 4.19, 4.20, 4.21, 4.22, 4.28, 5.4
 schlagworte: Ernte, Erntezeit, Erntetermin, lagern, überwintern, trocknen, Apfelringe, Apfelkompott, einkochen, Flammkuchen, Holzbackofen, Brötchen, Vitamin C, Solanin, Saisonkalender, nachhaltig, Gemüse waschen
 ---
 ## Sachinfo
@@ -85,8 +85,47 @@ Teig pro Portion: 100 g Mehl, 50 ml Wasser, 1 EL Öl, 1 TL Salz. Belag: kleine Z
 ### Schnelle Vollkornbrötchen [[mat 4.22]]
 Für 20 Brötchen: 300 g Weizenvollkornmehl, 300 g Weizenmehl Type 550, 1 EL Sirup oder Honig, 1 Würfel Hefe, 375 ml Wasser, 2 gestrichene TL Salz, 3 EL Öl, zum Bestreuen Sonnenblumenkerne, Mohn, Sesam, Kürbiskerne oder Kräuter mit grobem Salz. Hefe in ca. 40 °C warmem Wasser lösen, Sirup und Mehl zugeben, 10 Minuten gehen lassen, Salz und Öl einkneten, Brötchen formen, jeder bestreut sein eigenes, 15 Minuten zugedeckt gehen lassen, etwa 25 Minuten backen (abfallend, beginnend bei ca. 220 °C).
 
-### Weitere Möglichkeiten [[ohne Beleg]]
-Einfrieren (Beeren, Erbsen), Einlegen in Essig, Entsaften, milchsaures Vergären (Sauerkraut), Kräuter trocknen oder zu Kräutersalz, Kräuterquark und Pesto verarbeiten. Beim Verarbeiten gilt Hygiene: Hände und Gemüse waschen, saubere Arbeitsflächen, sicherer Umgang mit Messern.
+### Warum die eigene Ernte verarbeiten? [[lkb 166]]
+Viele Supermarktprodukte sind aufbereitet und gewürzt, der Geschmack bleibt immer gleich. Wenn Schüler die eigene Ernte **putzen, schälen, schneiden und zubereiten**, üben sie Techniken der Nahrungszubereitung und Konservierung, lernen **Inhaltsstoffe** und die **Geschmacksvielfalt von Kultursorten** kennen. Wird die Schulküche beliefert, geht es auch um **Regionalität, Saisonalität und Ökonomie** und um Wertschätzung für die Arbeit in der Landwirtschaft. Das Thema verbindet Biologie, Deutsch (Rezepte lesen und schreiben), Mathematik (Mengen berechnen), Ernährungslehre, Geografie, Geschichte und Fremdsprachen.
+Beispiel: Das **Goethe-Projekt** einer Thüringer Grundschule. Die Kinder zogen historische Pflanzen aus der Goethezeit (Spargelerbsen, Erdbeerspinat, Gewürztagetes) und bereiteten sie nach Originalrezepten von Goethes Frau Christiane zu: „Goethes Kartoffelsalat“, „Radieschen-Schnee“ [[mat 4.13]] und „Himbeer-Minze-Joghurt“. In Deutsch entstanden Rezeptbücher, in Kunst Kalender.
+
+### Salat mit Kräutern [[lkb 166–167]]
+Erntefrischer Salat lässt sich mit **Essig, Öl und frischen Kräutern** aus Kräuterspirale oder -garten vor Ort zubereiten. Radieschen-, Kapuzinerkresse- oder Schnittlauchblüten sind **essbare Verzierung**. Kinder, die zu Hause keinen Salat mögen, essen ihn im Garten eher, weil er selbst angebaut und gemeinsam zubereitet ist. Mit Kartoffelsorten mit gefärbten Knollen („Blauer Schwede“, „Rote Emma“) gibt es einen **bunten Kartoffelsalat**.
+
+### Essig und Öl mit Kräutern aromatisieren [[lkb 167]]
+- Nur **hochwertiges Öl bzw. Essig** verwenden.
+- Pflanzenteile in eine Glasflasche geben, mit Öl oder Essig **vollständig bedecken** und fest verschließen. **Unbedeckte Teile schimmeln.**
+- Etwa **zwei bis drei Wochen** auf der sonnigen Fensterbank stehen lassen. Kräuter in Öl **täglich einmal kräftig schütteln**, in Essig nur ab und zu.
+- Im **Essig** bleiben die Pflanzenteile (sieht dekorativ aus). Aus dem **Öl** werden alle Teile herausgefiltert, das Öl kommt in **lichtdichte Flaschen** und wird **kühl und dunkel** aufbewahrt.
+
+### Gemüsesuppen [[lkb 167]] [[mat 4.28]]
+Aus Möhren, Sellerie, Lauch, Blumenkohl oder Kürbis lässt sich einfach eine Suppe kochen. Gemeinsames Kleinschneiden, Kochen und Essen fördert das **Gemeinschaftserleben**. Bei genug Suppe können Parallelklasse oder Eltern eingeladen werden. Der Tisch wird mit **Schnittblumen** aus dem Garten dekoriert.
+
+### Tee aus Kräutern [[lkb 167–168]] [[mat 4.6]] [[mat 4.10]]
+- Kräuter wie **Pfefferminze, Salbei oder Zitronenmelisse** werden frisch mit heißem Wasser überbrüht oder **zu Sträußen gebunden kopfüber an einem luftigen Ort** getrocknet.
+- Im Backofen darf die Temperatur **30 °C nicht überschreiten**, sonst verflüchtigen sich die Inhaltsstoffe.
+- **Lichtdichte Schraubgläser oder Dosen**, gut verschlossen, erhalten das Aroma länger.
+- Auch **Kamille, Fenchel** sowie Erdbeer-, Himbeer- oder Brombeerblätter eignen sich. Jeder kann seinen eigenen Tee in Teefiltern mit Schnur und Schild zusammenstellen. Evtl. mit etwas Honig oder einem Blättchen Stevia gesüßt, ist er eine gesunde Alternative zu überzuckerten Getränken.
+
+### Brotaufstriche, Dips und Pesto [[lkb 167]] [[mat 4.13]] [[mat 4.11]]
+- Kräuter mit **Joghurt, Quark oder streichfähiger Butter** zu Aufstrichen oder Dips verarbeiten. Butter lässt sich selbst aus Sahne herstellen.
+- Butterbrote mit **Radieschen, Kresse, Schnittlauch und Kapuzinerkresse** belegen. Die Brote können in der großen Pause verkauft werden, vom Geld kauft man neues Saatgut.
+- Aus **Basilikum** lässt sich **Pesto** kochen, bei ausreichender Menge liefert man es an die Schulküche. Ein Rezept steht in Material 4.11.
+
+### Apfelmus, Apfelsaft und mehr [[lkb 168]]
+- **Apfelsaft** mit einer Saftpresse keltern. Frisch gepresster Saft schmeckt aromatisch und süß, darf aber **nur in Maßen** getrunken werden, weil er **abführend** wirkt.
+- **Apfelmus:** Äpfel schälen, klein schneiden und verkochen, evtl. mit Zimt und Honig. [[mat 4.19]]
+- **Apfelringe:** Äpfel schälen, Kerngehäuse entfernen, in **0,5 cm dicke Scheiben** schneiden und an einem warmen, trockenen Ort oder im Backofen bei etwa 80 °C und leicht geöffneter Tür **zwei Stunden** trocknen. [[mat 4.18]]
+- Aus Beeren **Marmelade oder Gelee** kochen, mit einem Mixer **Smoothies** aus Obst oder Gemüse (zum Beispiel aus frischen Erdbeeren) herstellen. Man kann alle Geschmacksrichtungen kombinieren und probiert so auch Ungewohntes.
+
+### Frisches aus dem Ofen [[lkb 168]] [[mat 4.21]] [[mat 4.22]]
+Mit einem Backofen lassen sich **Brot, Flammkuchen und Pizza** backen, auch mit Zucchinischeiben. Der Teig kann aus verschiedenen Getreidesorten und **Ausmahlungsgraden** bestehen, mit Kräutern, Körnern und Nüssen. Brote aus anderen Kulturkreisen: **Fladenbrot** mit Schwarzkümmel, **Ciabatta** mit Olivenöl, Kartoffelbrot oder **Smida** (marokkanisches Brot aus Maismehl). Brot ist weltweit ein Grundnahrungsmittel.
+
+### Die Schulküche beliefern [[lkb 168]] [[mat 4.11]]
+Die Köche sprechen mit dem Schulgarten-Team ab, **welche Pflanzen in welcher Menge** gebraucht werden. Reicht die Ernte nicht, wird zugekauft. So gelangen die Produkte direkt vom Garten in die Küche. Die Schüler lernen dabei unternehmerische Tätigkeiten kennen.
+
+### Hygiene beim Verarbeiten [[ohne Beleg]]
+Hände und Gemüse waschen, saubere Arbeitsflächen, sicherer Umgang mit Messern.
 
 ## Typische Fehler
 - Ernten, „was das Zeug hält“, ohne Gefäße und Plan: Das Gemüse welkt und ist voller Erde.
@@ -105,6 +144,9 @@ Beim **Ernten** nehmen wir Eimer und saubere Schüsseln mit. **Radieschen** zieh
 ![Frisch geerntete Radieschen](schulgarten/buch/radieschen-ernte-lkb48.png)
 ![Scharfe Paprika und Lavendel trocknen](schulgarten/buch/paprika-lavendel-trocknen-lkb49.png)
 ![Kürbisse](schulgarten/buch/kuerbisse-lkb49.png)
+![Himbeer-Minze-Joghurt, Kräuter und essbare Blüten](schulgarten/verwerten/goethe-joghurt-essbare-blueten.png)
+![Getrocknete Teekräuter](schulgarten/verwerten/teekraeuter-getrocknet.png)
+![Pizza mit frisch geernteter Zucchini](schulgarten/verwerten/pizza-zucchini.png)
 
 ## Aufgaben
 - ★ Was nimmst du mit in den Garten, wenn du ernten willst? => Eimer, Körbe, Schüsseln oder Tüten, Schere oder Messer
@@ -126,6 +168,13 @@ Beim **Ernten** nehmen wir Eimer und saubere Schüsseln mit. **Radieschen** zieh
 - ★★★ Aus 1 kg Äpfeln wird Kompott mit 100 g Zucker. Wie viel Zucker braucht man für 3 kg? => 300 g
 - ★★★ Für 20 Brötchen braucht man 375 ml Wasser. Wie viel für 40 Brötchen? => 750 ml
 - ★★★ Warum ist die Verwendung saisonaler Produkte ein Thema der nachhaltigen Entwicklung? => Man isst, was bei uns gerade wächst, und kann Vorräte aus eigener Ernte anlegen. [[ohne Beleg]]
+- ★ Wie trocknet man Teekräuter? => zu Sträußen gebunden kopfüber an einem luftigen Ort aufhängen
+- ★★ Warum müssen die Kräuter im Essig oder Öl ganz bedeckt sein? => Unbedeckte Pflanzenteile schimmeln.
+- ★★ Wie lange steht Kräuteröl oder Kräuteressig auf der Fensterbank? => etwa zwei bis drei Wochen
+- ★★ Wie bewahrt man Kräuteröl auf? => kühl und dunkel in lichtdichten Flaschen
+- ★★ Wie warm darf der Backofen zum Trocknen von Teekräutern höchstens sein? => 30 °C, sonst verflüchtigen sich die Inhaltsstoffe
+- ★★★ Warum darf man Apfelsaft nur in Maßen trinken? => Er wirkt abführend.
+- ★★★ Wie lagert man getrocknete Teekräuter, damit das Aroma lange bleibt? => in lichtdichten, gut verschlossenen Schraubgläsern oder Dosen
 
 ## Versuche
 ### Vitamin-C-Gehalt verändern [[mat 5.4]]
@@ -150,6 +199,11 @@ Apfelringe oder Kräuter vor und nach dem Trocknen wiegen: Das Wasser ist verdun
 - **Paprika und Kräuter** trocknen, Zwiebel- oder Knoblauchzöpfe flechten. [[lkb 49]]
 - **Apfelringe und Apfelkompott** herstellen. [[mat 4.18]]
 - **Backtag** im Holzbackofen: Flammkuchen, Brötchen. [[mat 4.20]]
+- **Kräuteressig und Kräuteröl** ansetzen. [[lkb 167]]
+- **Eigene Teemischung** zusammenstellen, mit Schild. [[lkb 168]]
+- **Gemüsesuppe** kochen und Eltern oder Parallelklasse einladen. [[lkb 167]] [[mat 4.28]]
+- **Kräuterbrote verkaufen**, vom Erlös Saatgut kaufen. [[lkb 167]]
+- **Goethe-Rezepte** nachkochen (Radieschen-Schnee, Himbeer-Minze-Joghurt). [[lkb 166]] [[mat 4.13]]
 - **Erntefest** oder Erntedank in der Schule. [[ohne Beleg]]
 - **Schulgarten-Kochbuch** mit Rezepten der Klasse. [[ohne Beleg]]
 - **Marktstand** auf dem Schulfest mit Preisschildern. [[ohne Beleg]]
