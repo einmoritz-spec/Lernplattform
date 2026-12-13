@@ -79,9 +79,13 @@ Materialien für Sek I (laut didaktischem Kommentar) nur übernehmen, wenn sie f
 3. Neue Themen nur nach Freigabe.
 4. Zum Schluss: Gesamtliste „ohne Beleg“ und alle Korrekturen als Bericht.
 
-## Offene Entscheidungen
+## Entscheidungen (13. Dez. 2026)
 
-- Repo privat stellen? (Dann ginge mehr wörtlicher Text – aber GitHub Pages braucht bei privaten Repos ein kostenpflichtiges Konto.) Empfehlung: öffentlich lassen, Buch nur lokal.
-- Zwei neue Themen („Gärtnern ohne Garten“, „Lebensräume im Garten“) anlegen oder in bestehende einordnen?
-- Aussagen ohne Beleg: markieren oder streichen?
+- **Repo wird privat gestellt** (macht Moritz selbst; GitHub Pages bei privaten Repos braucht GitHub Pro). Erst danach werden Buchtext und Buchbilder gepusht – dann wie bei Friedrich: Bilder als Dateien im Repo, wörtliche Kernsätze erlaubt, trotzdem verdichtet.
+- „Buch lokal laden“ bleibt als Zusatz für die S.-Links aufs Original.
+- Aussagen ohne Beleg: **dezent markieren** (bleiben stehen, kleine graue Marke „ohne Beleg“).
+- **Neue Themen:** „Gärtnern ohne Garten“ (LKB 3, Material 2.1–2.5) und „Lebensräume im Garten“ (LKB 4.1, Material 3.5–3.6).
+
+## Noch offen
+
 - Drive-Links der beiden PDFs (liefert Moritz).
