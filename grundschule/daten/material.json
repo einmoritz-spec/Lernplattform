@@ -159,5 +159,38 @@
  "3.12": {
   "titel": "Wildbienen kann man dressieren",
   "bild": "bilder/material/lkbm-3.12.png"
+ },
+ "4.6": {
+  "titel": "Süß ist nicht gleich süß",
+  "bild": "bilder/material/lkbm-4.6.png"
+ },
+ "4.8": {
+  "titel": "Duftwelt des Mittelmeers",
+  "bild": "bilder/material/lkbm-4.8.png"
+ },
+ "4.9": {
+  "titel": "Minze ist nicht gleich Minze",
+  "bild": "bilder/material/lkbm-4.9.png"
+ },
+ "4.10": {
+  "titel": "Alles Zitrone? – Teetest mit Kräutern",
+  "bild": "bilder/material/lkbm-4.10.png"
+ },
+ "4.11": {
+  "titel": "Vom Kräutergarten in die Schulküche",
+  "bild": "bilder/material/lkbm-4.11.png"
+ },
+ "4.12": {
+  "titel": "Woher kommt der Duft?",
+  "bild": "bilder/material/lkbm-4.12.png"
+ },
+ "4.7": {
+  "titel": "Vom Samen zum Samen",
+  "bild": "bilder/material/lkbm-4.7-1.png",
+  "bilder": [
+   "bilder/material/lkbm-4.7-1.png",
+   "bilder/material/lkbm-4.7-2.png",
+   "bilder/material/lkbm-4.7-3.png"
+  ]
  }
 }
