@@ -44,13 +44,13 @@ body.ab-modus #kopf{display:none}
 .ab-zuklapp svg,.ab-aufklapp svg{width:16px;height:16px}
 .ab-aufklapp{display:none}
 .ab-bib-liste{padding:0 6px 20px}
-.ab-kat-kopf{display:flex;align-items:center;gap:4px;width:100%;padding:7px 6px;font-size:13px;font-weight:800;color:var(--grau);border-radius:8px}
+.ab-kat-kopf{display:flex;align-items:center;gap:4px;width:100%;text-align:left;line-height:1.3;padding:7px 6px;font-size:13px;font-weight:800;color:var(--grau);border-radius:8px}
 .ab-kat-kopf:hover{color:var(--tinte)}
-.ab-kat-kopf svg{width:14px;height:14px;transform:rotate(-90deg);transition:transform .15s}
+.ab-kat-kopf svg{flex:none;width:14px;height:14px;transform:rotate(-90deg);transition:transform .15s}
 .ab-kat-kopf span{margin-left:auto;font-size:11px;color:var(--hell);font-weight:700}
-.ab-kat.offen .ab-kat-kopf svg,.ab-kat.treffer .ab-kat-kopf svg{transform:none}
+.ab-kat.offen>.ab-kat-kopf svg,.ab-kat.treffer>.ab-kat-kopf svg{transform:none}
 .ab-kat-inhalt{display:none;padding:0 0 6px}
-.ab-kat.offen .ab-kat-inhalt,.ab-kat.treffer .ab-kat-inhalt{display:block}
+.ab-kat.offen>.ab-kat-inhalt,.ab-kat.treffer>.ab-kat-inhalt{display:block}
 .ab-bib-el{display:flex;align-items:center;gap:9px;width:100%;padding:6px 8px 6px 10px;border-radius:8px;font-size:13.5px;font-weight:600;text-align:left;cursor:grab;touch-action:pan-y;user-select:none}
 .ab-bib-el:hover{background:var(--karte);box-shadow:var(--schatten)}
 .ab-bib-el svg{width:17px;height:17px;color:var(--akzent);flex:none}
