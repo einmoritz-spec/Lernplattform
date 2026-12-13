@@ -207,7 +207,7 @@ function rendere(b, c, nr) {
     const feld = haupt && body.h ? { t: "feld", k: haupt, x: 0, y: 0, w: c.w, h: body.h } : null;
     if (a) {
       const off = a.h + (body.h ? 2 : 0);
-      r = { autoSk: body.autoSk, eng, h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off, zieh: body.zieh,
+      r = { autoSk: body.autoSk, eng, kopfSvg: a.svg, bodySvg: body.svg, h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off, zieh: body.zieh,
         zonen: [a.zone, ...(feld ? [{ ...feld, y: off }] : []), ...(body.zonen || []).map(z => ({ ...z, y: z.y + off }))] };
     } else r = { ...body, eng, br: body.br || [], kopfH: 0, zonen: [...(feld ? [feld] : []), ...(body.zonen || [])] };
     r.tx = tx;
@@ -254,6 +254,16 @@ function layout(doc, o = {}) {
       t.nr = hatNr ? ++nr : 0;
       t.x = xx; t.w = z.teile.length === 1 && t.f < 1 ? w : w; t.r = rendere(t.b, ctxBaustein(c0, t.b, w), t.nr);
       xx += w + ABSTAND;
+    }
+    // nebeneinander stehende Bausteine: Inhalte beginnen auf gleicher Höhe (unterschiedlich lange Anweisungen ausgleichen)
+    if (z.teile.length > 1) {
+      const mk = Math.max(...z.teile.map(t => t.r.kopfH || 0));
+      z.teile.forEach(t => {
+        const r = t.r, pad = mk - (r.kopfH || 0); if (pad < .5 || !r.h) return;
+        const kh = r.kopfH || 0;
+        t.r = { ...r, h: r.h + pad, kopfH: mk, br: (r.br || []).map(y => y + pad), zonen: (r.zonen || []).map(zz => (zz.y >= kh - .01 && !(kh && zz.k === "anw")) ? { ...zz, y: zz.y + pad } : zz),
+          svg: r.kopfSvg !== undefined ? r.kopfSvg + `<g transform="translate(0 ${r2(kh + pad)})">${r.bodySvg}</g>` : `<g transform="translate(0 ${r2(pad)})">${r.svg}</g>` };
+      });
     }
     z.h = Math.max(...z.teile.map(t => t.r.h));
   }
