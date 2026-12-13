@@ -374,7 +374,7 @@ function schreibhaus(hw, yo, ym, yg, yu) {
   let s = "";
   // Keller: unter der Erde (Grundlinie bis Unterlinie), eine Treppe führt vom Erdgeschoss hinunter
   s += `<rect x="${r2(wl)}" y="${r2(yg)}" width="${r2(wr - wl)}" height="${r2(yu - yg)}" fill="#d9c3a3"/>`;
-  const st3 = 3, tb = (wr - wl) * .72 / st3, th = (yu - yg) / st3, tx = wl + (wr - wl) * .14;
+  const st3 = 3, tb = (wr - wl) * .8 / st3, th = (yu - yg) / st3, tx = wl;
   let tr = `M${r2(tx)} ${r2(yg)}`;
   for (let i = 0; i < st3; i++) tr += `H${r2(tx + (i + 1) * tb)}V${r2(yg + (i + 1) * th)}`;
   s += `<path d="${tr}H${r2(tx)}Z" fill="#a57a4f" stroke="${st}" stroke-width=".18" stroke-linejoin="round"/>`;
