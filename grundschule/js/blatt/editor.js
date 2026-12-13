@@ -69,7 +69,7 @@ let bibZu = lsGet("abBibZu", false), eigZu = lsGet("abEigZu", false);
 let reiter = lsGet("abReiter", "start"), kontextReiter = false, dateiSeite = null, zoom = lsGet("abZoom", 0);
 let restFelder = [], bandPop = null;
 /* Tablet/Handy: Bausteine und Optionen als Schubladen, Menüband am Handy als aufklappendes Feld */
-let bibAuf = false, eigAuf = false, bandAuf = false;
+let bibAuf = false, eigAuf = false, bandAuf = false, menueT = 0;
 /* Touch-Geräte: Suchfelder in Auswahllisten nicht automatisch fokussieren, sonst springt die Tastatur auf */
 const beruehrung = () => matchMedia("(hover: none), (pointer: coarse)").matches;
 const istSchmal = () => innerWidth <= 1100, istHandy = () => innerWidth <= 700;
@@ -87,12 +87,12 @@ function layoutKlassen() {
   const r = $("#abRahmen"); r?.classList.toggle("schmal", schmal); r?.classList.toggle("handy", handy); r?.classList.toggle("band-auf", handy && bandAuf);
 }
 function bibUmschalten(an = undefined) {
-  if (istSchmal()) { bibAuf = an ?? !bibAuf; if (bibAuf) eigAuf = false; }
+  if (istSchmal()) { bibAuf = an ?? !bibAuf; if (bibAuf) { eigAuf = false; menueT = Date.now(); } }
   else { bibZu = an === undefined ? !bibZu : !an; lsSet("abBibZu", bibZu); }
   layoutKlassen(); planeRender();
 }
 function eigUmschalten(an = undefined) {
-  if (istSchmal()) { eigAuf = an ?? !eigAuf; if (eigAuf) { bibAuf = false; bandAuf = false; } }
+  if (istSchmal()) { eigAuf = an ?? !eigAuf; if (eigAuf) { bibAuf = false; bandAuf = false; menueT = Date.now(); } }
   else { eigZu = an === undefined ? !eigZu : !an; lsSet("abEigZu", eigZu); }
   layoutKlassen(); baueBand(); planeRender();
 }
@@ -1783,7 +1783,7 @@ function binden() {
     }
   };
   $("#abFab")?.addEventListener("click", () => { bandAuf = false; bibUmschalten(); });
-  $("#abSchleier").onclick = () => { bibAuf = false; eigAuf = false; layoutKlassen(); baueBand(); planeRender(); };
+  $("#abSchleier").onclick = () => { if (Date.now() - menueT < 500) return; bibAuf = false; eigAuf = false; layoutKlassen(); baueBand(); planeRender(); };
   // Handy: Tippen aufs Blatt klappt das Menüband wieder zu
   $("#abEditor").addEventListener("pointerdown", e => { if (bandAuf) { e.preventDefault(); e.stopPropagation(); bandAuf = false; layoutKlassen(); baueReiter(); } }, true);
   const seiten = $("#abSeiten");
