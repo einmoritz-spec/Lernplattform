@@ -56,6 +56,24 @@ Spargel = Stangen, die unter der Erde wachsen
 Fenchel = Knolle, schmeckt nach Anis
 Kohl = großer Kopf aus vielen Blättern
 ` },
+{ id: "beetpflege", name: "Beetpflege", w: `
+jäten = wild gewachsene Pflanzen entfernen
+hacken = den Boden lockern
+gießen = Pflanzen mit Wasser versorgen
+mulchen = den Boden mit Pflanzenresten bedecken
+düngen = den Pflanzen Nährstoffe geben
+ausgeizen = Seitentriebe der Tomate entfernen
+Beet = Fläche für Pflanzen
+Pflanzreihe = Pflanzen in gerader Linie
+Fruchtfolge = Vorkultur, Hauptkultur, Nachkultur
+Mischkultur = verschiedene Pflanzen nebeneinander
+Starkzehrer = braucht viele Nährstoffe
+Schwachzehrer = braucht wenige Nährstoffe
+Gießkanne = damit gießt man
+Tropfbewässerung = Wasser tropft an die Wurzel
+Regentonne = fängt Regenwasser auf
+Schnecke = frisst gern junge Salatpflanzen
+` },
 { id: "baeume", name: "Bäume", w: `
 Eiche = Laubbaum mit gelappten Blättern
 Buche = Laubbaum mit glatter grauer Rinde
