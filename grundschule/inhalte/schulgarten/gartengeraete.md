@@ -58,8 +58,8 @@ Alle giftigen Pflanzen zu entfernen ist wenig sinnvoll. Besser lernen die Kinder
 - **Bei Verdacht:** Ruhe bewahren, kein Salzwasser zum Erbrechen und keine Milch geben. Nach Haut- oder Augenkontakt reichlich mit Wasser spülen.
 - **Giftnotruf:** Die Lehrkraft notiert sich vorab die Nummer der nächsten Giftnotrufzentrale. Wichtig sind: Wer (Alter, Gewicht), was, wann, welche Menge, was wurde getan, wie geht es dem Kind.
 
-### Pflege der Geräte
-Nach Gebrauch Erde abbürsten und die Geräte trocken lagern; jedes Gerät hat einen festen Platz, z. B. an einer Gerätewand mit Umrissen. [[ohne Beleg]]
+### Aufbewahren und pflegen [[lkb 32]]
+Mit Wort und Bild beschilderte Aufhängevorrichtungen (Piktogramme) halten die Ordnung auch mit großen Gruppen. Nach Gebrauch gründlich reinigen; Bürste und Handfeger liegen bereit. Zum Saisonende im Oktober die Geräte mit einem leicht mit Speiseöl getränkten Tuch abreiben, das verhindert Rost. Scherenklingen einmal jährlich abschrauben, schärfen und fetten.
 
 ## Typische Fehler
 - Die Harke liegt mit den Zinken nach oben – Verletzungsgefahr.
