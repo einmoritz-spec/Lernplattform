@@ -192,5 +192,21 @@
    "bilder/material/lkbm-4.7-2.png",
    "bilder/material/lkbm-4.7-3.png"
   ]
+ },
+ "4.15": {
+  "titel": "Mein Lieblingsapfel",
+  "bild": "bilder/material/lkbm-4.15.png"
+ },
+ "4.16": {
+  "titel": "Eine Obstspindel pflanzen",
+  "bild": "bilder/material/lkbm-4.16.png"
+ },
+ "4.17": {
+  "titel": "Eine Apfel-Spindel schneiden",
+  "bild": "bilder/material/lkbm-4.17-1.png",
+  "bilder": [
+   "bilder/material/lkbm-4.17-1.png",
+   "bilder/material/lkbm-4.17-2.png"
+  ]
  }
 }
