@@ -956,9 +956,11 @@ body.ab-zieht-hoehe .ab-lgriff::before{display:none}
 .ab-bs-wz.seitlich button svg{width:16px;height:16px}
 .ab-mitte:has(.ab-inline) .ab-bs-wz,.ab-mitte:has(.ab-elinline) .ab-bs-wz{opacity:0;pointer-events:none}
 /* Zoom und Seiten unten rechts */
-.ab-zoom{position:fixed;z-index:19;display:flex;align-items:center;gap:0;height:28px;padding:0 2px;border:0;border-radius:8px;background:transparent;box-shadow:none;font:700 11px/1 Nunito,sans-serif;color:var(--hell);opacity:.55;transition:opacity .15s,background .15s}
-/* unaufdringlich: erst beim Überfahren deutlich */
-.ab-zoom:hover,.ab-zoom:focus-within{opacity:1;background:rgba(255,255,255,.92);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.ab-zoom{position:fixed;z-index:19;display:flex;align-items:center;height:24px;padding:0;border:0;background:none;box-shadow:none;font:700 11px/1 Nunito,sans-serif;color:var(--grau)}
+/* nur noch der 1:1-Knopf (Originalgröße); Zoomen über Strg + Mausrad bzw. Strg +/− */
+.ab-zoom>[data-z="-"],.ab-zoom>[data-z="+"],.ab-zoom>.ab-zoomwert,.ab-zoom>.ab-trenn{display:none!important}
+.ab-zoom .ab-z-echt{border:1px solid var(--linie);background:#fff;border-radius:6px;opacity:.8}
+.ab-zoom .ab-z-echt:hover{opacity:1}
 .ab-zoom>button{position:relative;height:24px;min-width:24px;display:grid;place-items:center;border-radius:6px;padding:0 4px;color:inherit}
 .ab-zoom>button:hover{background:var(--flaeche);color:var(--tinte)}
 .ab-zoom>button svg{width:14px;height:14px}
