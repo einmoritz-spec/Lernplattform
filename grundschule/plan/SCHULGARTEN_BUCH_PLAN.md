@@ -89,3 +89,7 @@ Materialien für Sek I (laut didaktischem Kommentar) nur übernehmen, wenn sie f
 ## Noch offen
 
 - Drive-Links der beiden PDFs (liefert Moritz).
+
+## Nachtrag 13.12.
+- Seitenangaben gebündelt: eine kleine Marke hinter Überschrift/Zwischenüberschrift statt je Aussage (nur „ohne Beleg“ bleibt im Text).
+- Keine Drive-Links: alles in der App. Materialien aus dem Materialband liegen als bearbeitbare Bausteine in `daten/material.json` (Schlüssel = Materialnummer); Knopf „Im Arbeitsblatt öffnen“ an den Versuchskarten legt ein neues Arbeitsblatt an. Pilot: Mat. 1.1–1.5, 1.16–1.18.
