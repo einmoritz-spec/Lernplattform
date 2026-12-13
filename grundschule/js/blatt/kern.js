@@ -30,7 +30,7 @@ function cssFont(fam, b, i) {
 }
 function mess(t, fam, size, b, i) {   // Breite in mm, size in pt
   if (!t) return 0;
-  const k = fam + (b ? "b" : "") + (i ? "i" : "") + t;
+  const k = fam + "|" + (b ? 1 : 0) + (i ? 1 : 0) + "|" + t;
   let w = messCache.get(k);
   if (w == null) { cv.font = cssFont(fam, b, i); w = cv.measureText(t).width / 100; messCache.set(k, w); if (messCache.size > 20000) messCache.clear(); }
   return w * size * PT * (b && fam !== "Andika" ? 1.02 : 1);
@@ -103,6 +103,17 @@ const sonderBreite = (size, art) => size * PT * (art === "malpunkt" ? .5 : .82);
 let LESEHILFE = null;
 const setzeLesehilfe = lh => { LESEHILFE = lh || null; };
 const mitLesehilfe = (lh, fn) => { const alt = LESEHILFE; LESEHILFE = lh || null; try { return fn(); } finally { LESEHILFE = alt; } };
+/* Trennstellen eines langen Wortes: nach vorhandenen Bindestrichen und an Silbengrenzen */
+function trennStellen(wort) {
+  const out = [];
+  for (const teil of wort.split(/(?<=-)/)) {
+    const m = /^([^A-Za-zÄÖÜäöüß]*)([A-Za-zÄÖÜäöüß]+)(.*)$/.exec(teil);
+    if (!m || !AB.silben || m[2].length < 5) { out.push(teil); continue; }
+    const sil = AB.silben(m[2]);
+    sil.forEach((x, k) => out.push((k ? "" : m[1]) + x + (k === sil.length - 1 ? m[3] : "")));
+  }
+  return out;
+}
 function satz(inhalt, o) { return mitGruppe(inhalt, o, i => satzRoh(i, o)); }
 function satzRoh(inhalt, o) {
   let runs = typeof inhalt === "string" ? parse(inhalt) : inhalt;
@@ -138,14 +149,27 @@ function satzRoh(inhalt, o) {
       const neu = z.woerter.length ? z.w + sp + wo.w : wo.w;
       if (neu > breite() + .01 && z.woerter.length) { zeilen.push(z); z = { woerter: [], w: 0, einzug }; }
       if (wo.w > breite() && wo.teile.length === 1 && wo.teile[0].t && !wo.teile[0].f.startsWith("#")) {
-        // überlanges Wort zeichenweise trennen
-        let rest = wo.teile[0].t;
-        while (rest) {
-          let n = rest.length; while (n > 1 && mess(rest.slice(0, n), wo.teile[0].f, size, wo.teile[0].b, wo.teile[0].i) > breite() - z.w) n--;
-          const t = rest.slice(0, n); rest = rest.slice(n);
-          const st = { ...wo.teile[0], t, w: mess(t, wo.teile[0].f, size, wo.teile[0].b, wo.teile[0].i) };
+        // überlanges Wort trennen: an Bindestrichen und Silbengrenzen (mit Trennstrich), nur notfalls zeichenweise
+        const t0 = wo.teile[0], tm = t => mess(t, t0.f, size, t0.b, t0.i), stuecke = trennStellen(t0.t);
+        let i = 0;
+        while (i < stuecke.length) {
+          const frei = breite() - (z.woerter.length ? z.w + sp : 0);
+          // möglichst viele Silben in diese Zeile
+          let j = i, best = -1;
+          while (j < stuecke.length) { const t = stuecke.slice(i, j + 1).join("") + (j < stuecke.length - 1 && !/-$/.test(stuecke[j]) ? "-" : ""); if (tm(t) <= frei + .01) best = j; else break; j++; }
+          if (best < 0 && z.woerter.length) { zeilen.push(z); z = { woerter: [], w: 0, einzug }; continue; }
+          let t;
+          if (best < 0) {
+            // selbst eine Silbe passt nicht: zeichenweise
+            if (AB._diag) AB._diag.push(stuecke[i]);
+            ZERHACK++;
+            const r = stuecke[i]; let n = r.length; while (n > 1 && tm(r.slice(0, n)) > frei) n--;
+            t = r.slice(0, n); if (n < r.length) stuecke[i] = r.slice(n); else i++;
+          } else { t = stuecke.slice(i, best + 1).join("") + (best < stuecke.length - 1 && !/-$/.test(stuecke[best]) ? "-" : ""); i = best + 1; }
+          const st = { ...t0, t, w: tm(t) };
+          if (z.woerter.length) z.w += sp;
           z.woerter.push({ teile: [st], w: st.w }); z.w += st.w;
-          if (rest) { zeilen.push(z); z = { woerter: [], w: 0, einzug }; }
+          if (i < stuecke.length) { zeilen.push(z); z = { woerter: [], w: 0, einzug }; }
         }
         continue;
       }
@@ -215,8 +239,10 @@ function lhWort(s, xx, bl, sz, farbe, d) {
 /* ---------- Direkt bearbeiten: jedes Textelement eines Bausteins bekommt eine Nummer ----------
    Änderungen stehen im Baustein unter b.tx[nr] = {o: Originaltext, t, b, i, u, m, farbe} und gelten nur,
    solange der Originaltext noch passt (nach „Neu würfeln“ verfallen sie von selbst). */
-let TX = null;
+let TX = null, ZERHACK = 0;
+const zerhackt = () => ZERHACK;
 const txStart = (b, def) => { TX = { b, def, ov: b.tx || {}, n: 0, li: 0, rst: null, info: [], meta: null, g: 0, grp: null, gr: {} }; };
+const txPause = fn => { const t = TX; TX = null; try { return fn(); } finally { TX = t; } };
 const txEnde = () => { const t = TX; TX = null; return t ? { info: t.info, gr: t.gr } : null; };
 /* Textgruppen: alles, was ein satz()- oder txt()-Aufruf schreibt (Satz, Absatz, Beschriftung), lässt sich als Ganzes bearbeiten.
    Änderung steht in b.tx["s<nr>"] = {o: Originaltext, t: neuer Text} und wird vor dem Setzen eingesetzt (Zeilen brechen neu um). */
@@ -294,6 +320,14 @@ function loeseAufgabe(t) {
 /* einzeilige Beschriftung mit Schriftwechsel für fehlende Zeichen */
 function txt(xx, y, t, o = {}) { return mitGruppe(String(t), o, tt => txtRoh(xx, y, tt, o)); }
 function txtRoh(xx, y, t, o = {}) {
+  // Lesehilfe (Silbenbögen, Silbenfarben, Vokale) auch für einzeilige Texte – in allen Bausteinen, nicht nur im Fließtext
+  if (LESEHILFE && AB.lesehilfeRuns && !o.ohneHilfe && o.farbe !== FARBE.loes && /[A-Za-zÄÖÜäöüß]{2}/.test(String(t))) {
+    const size = o.size || 14, fam = o.fam || "GS", d = size * PT, lhF = LESEHILFE.boegen || LESEHILFE.vokale === "punkt" ? 1.75 : 1;
+    const breite = txtBreite(String(t), { fam, size, b: o.b, i: o.i });
+    if (o.anchor === "mitte") xx -= breite / 2; else if (o.anchor === "rechts") xx -= breite;
+    const off = (size * PT * lhF - d) / 2 + d * .8;
+    return satzRoh([{ t: String(t), b: o.b, i: o.i, farbe: o.farbe }], { w: 1e5, size, fam, lh: lhF, farbe: o.farbe, x0: xx, y0: y - off }).svg;
+  }
   const fam = o.fam || "GS", teile = teileNachSchrift(String(t), fam), size = o.size || 14;
   const breite = teile.reduce((s, p) => s + (p.f.startsWith("#") ? sonderBreite(size, p.f.slice(1)) : mess(p.t, p.f, size, o.b, o.i)), 0);
   if (o.anchor === "mitte") xx -= breite / 2; else if (o.anchor === "rechts") xx -= breite;
@@ -474,6 +508,97 @@ function smiley(cx, cy, r, art, farbe = FARBE.linie) {
   return S.kreis(cx, cy, r, { farbe, d: .35 }) + S.kreis(cx - r * .35, cy - r * .25, r * .08, { fill: farbe, farbe }) + S.kreis(cx + r * .35, cy - r * .25, r * .08, { fill: farbe, farbe }) + S.pfad(m, { farbe, d: .35 });
 }
 
+/* Ankreuz-Tabelle: Aussage links, Ankreuzspalten rechts. Wird es schmal, rücken erst die Spalten zusammen
+   und ihre Köpfe brechen um (zweizeilig), die Aussage behält genug Platz; erst ganz zuletzt wird die Schrift kleiner. */
+function kreuzTabelle(c, zeilen, kopf, o = {}) {
+  const ot = { fam: c.fam, size: c.size }, hs0 = c.size * .85, s = 5, g = 3, n = kopf.length;
+  const wortMax = (t, oo) => Math.max(0, ...String(t).split(/\s+/).map(w => txtBreite(w, oo)));
+  const nat = hs => kopf.map(t => Math.max(s + 2, txtBreite(t, { fam: c.fam, size: hs }) + 2));
+  const wmin = hs => kopf.map(t => Math.max(s + 2, wortMax(t, { fam: c.fam, size: hs }) + 2));
+  const sum = a => a.reduce((x, y) => x + y, 0) + g * (n - 1);
+  const langWort = Math.max(...zeilen.map(z => wortMax(z[0], ot)));
+  const textMin = Math.min(Math.max(c.w * .3, Math.min(langWort, c.w * .45)), c.w * .5);
+  // Platz für die Aussagen zuerst (bis etwa zur Hälfte). Reihenfolge beim Schmalerwerden:
+  // Spalten rücken zusammen → Köpfe etwas kleiner → Köpfe an Silben getrennt → erst dann wird die Aussage schmaler
+  const textNat = Math.max(...zeilen.map(z => txtBreite(String(z[0]), ot))), twZiel = Math.max(textMin, Math.min(textNat, c.w * .55));
+  const silMin = hs => kopf.map(t => Math.max(s + 2, ...String(t).split(/\s+/).flatMap(w => trennStellen(w).map(x => txtBreite(x + "-", { fam: c.fam, size: hs }) + 1))));
+  const verteile = tw => {
+    const A = c.w - tw - 4;
+    for (const f of [1, .88, .75]) { const h = hs0 * f, mn = wmin(h); if (sum(mn) <= A) { const nt = nat(h), extra = A - sum(mn), bed = nt.reduce((q, v, k) => q + v - mn[k], 0); return [h, mn.map((m, k) => m + (bed > 0 ? Math.min(1, extra / bed) * (nt[k] - m) : 0))]; } }
+    for (const f of [.88, .75]) { const h = hs0 * f, mn = silMin(h); if (sum(mn) <= A) { const je = Math.max(...mn, (A - g * (n - 1)) / n); if (je * n + g * (n - 1) <= A + .01) return [h, kopf.map(() => je)]; return [h, mn]; } }
+    return null;
+  };
+  let hs = hs0, bw = nat(hs);
+  if (c.w - sum(bw) < twZiel + 4) {
+    const r = verteile(twZiel) || verteile((twZiel + textMin) / 2) || verteile(textMin) || (ZERHACK++, [hs0 * .75, silMin(hs0 * .75)]); // passt nicht: Mindestbreite greift
+    hs = r[0]; bw = r[1];
+  }
+  const xs = []; let x = c.w - sum(bw); bw.forEach((w, k) => { xs.push(x); x += w + g; });
+  const tw = Math.max(8, xs[0] - 4);
+  // Aussagen: nur wenn ein einzelnes Wort nicht passt, etwas kleiner (höchstens auf 85 %)
+  const tsz = langWort > tw ? Math.max(c.size * .85, c.size * tw / langWort) : c.size, oz = { fam: c.fam, size: tsz };
+  let y = 0, svg = ""; const br = [];
+  if (o.hinweis) { const t = satz([{ t: o.hinweis, b: true }], { w: c.w, fam: c.fam, size: hs0, farbe: FARBE.grau, x0: 0, y0: 0 }); svg += t.svg; y = t.h + 1; }
+  const kt = kopf.map((t, k) => satz(t, { w: bw[k], fam: c.fam, size: hs, lh: 1.15, align: "mitte", farbe: FARBE.grau, x0: xs[k], y0: 0 }));
+  const kh = Math.max(...kt.map(t => t.h)); kt.forEach(t => svg += `<g transform="translate(0 ${r2(y + kh - t.h)})">${t.svg}</g>`);
+  y += kh + 2;
+  const box = (x0, y0) => S.rect(x0, y0, s, s, { farbe: FARBE.tinte, d: .35, rx: .8 });
+  const kreuz = (cx, cy, q) => S.linie(cx - q * .35, cy - q * .35, cx + q * .35, cy + q * .35, { farbe: FARBE.loes, d: .6 }) + S.linie(cx + q * .35, cy - q * .35, cx - q * .35, cy + q * .35, { farbe: FARBE.loes, d: .6 });
+  const os = { fam: c.fam, size: hs0 };
+  zeilen.forEach(([t, a, k], i) => {
+    const tt = satz(t, { w: tw, ...oz, x0: 0, y0: 0 }), h0 = Math.max(o.zeile || 10, tt.h + 4), rh = h0 + (o.korr ? 8 : 0), my = y + h0 / 2;
+    svg += `<rect data-item="${i}" x="0" y="${r2(y)}" width="${r2(c.w)}" height="${r2(rh)}" fill="#fff" fill-opacity="0"/>` + `<g transform="translate(0 ${r2(y + (h0 - tt.h) / 2)})">${tt.svg}</g>`;
+    xs.forEach((x0, q) => { const cx = x0 + bw[q] / 2; svg += box(cx - s / 2, my - s / 2); if (c.loes && a === q) svg += kreuz(cx, my, s * 1.3); });
+    if (o.korr) {
+      const ly = y + h0 + 5.5, w0 = txtBreite("Berichtigung:", os);
+      svg += txt(0, ly - 1, "Berichtigung:", { ...os, farbe: FARBE.grau }) + S.linie(w0 + 2, ly, c.w, ly, { farbe: FARBE.linie, d: .3 });
+      if (c.loes && a === 1 && k) { const av = c.w - w0 - 4, tb = txtBreite(k, os); svg += txt(w0 + 3.5, ly - 1.2, k, { ...os, size: tb > av ? os.size * av / tb : os.size, farbe: FARBE.loes }); }
+    }
+    svg += S.linie(0, y + rh, c.w, y + rh, { farbe: FARBE.hell, d: .25 }); y += rh; br.push(y);
+  });
+  return { h: y, svg, br };
+}
+
+/* Buchstaben-Zuordnung: links Begriff oder Bild mit Kästchen, rechts „A) Beschreibung“.
+   Wird es so schmal, dass die Beschreibungen kaum Platz hätten, stehen die Begriffe mit Kästchen oben
+   (nebeneinander, soweit es passt) und die Beschreibungen darunter über die volle Breite. */
+function buchstabenTabelle(c, n, o) {
+  const ot = { fam: c.fam, size: c.size }, d = c.size * PT, s = Math.min(8, d * 2), BU = "ABCDEFGHIJKLMNOP";
+  const box = (x0, y0) => S.rect(x0, y0, s, s, { farbe: FARBE.tinte, d: .35, rx: .8 });
+  const loesT = (cx, cy, i) => c.loes ? txt(cx, cy + d * .36, o.loes(i), { ...ot, anchor: "mitte", b: true, farbe: FARBE.loes }) : "";
+  const bild = o.bild, lw0 = bild ? bild.w : Math.max(...Array.from({ length: n }, (_, i) => txtBreite(o.links(i), ot)));
+  const lw = Math.min(lw0, c.w * .45), bx = lw + 4, rx = bx + s + 6, rw = c.w - rx;
+  const hit = (i, x0, y0, w, h) => `<rect data-item="${i}" x="${r2(x0)}" y="${r2(y0)}" width="${r2(w)}" height="${r2(h)}" fill="#fff" fill-opacity="0"/>`;
+  const links = (i, x0, y0, h) => bild ? S.bild(bild.src(i), x0, y0 + (h - bild.h) / 2, bild.w, bild.h)
+    : (() => { const t = satz(o.links(i), { w: lw, ...ot, x0, y0: 0 }); return `<g transform="translate(0 ${r2(y0 + (h - t.h) / 2)})">${t.svg}</g>`; })();
+  const lh = i => bild ? bild.h : satz(o.links(i), { w: lw, ...ot }).h;
+  let y = 0, svg = ""; const br = [];
+  if (rw >= Math.max(c.w * .42, 32)) {
+    for (let i = 0; i < n; i++) {
+      const t = satz(`${BU[i]})  ${o.rechts(i)}`, { w: rw, ...ot, x0: 0, y0: 0 }), rh = Math.max(s + 4, lh(i) + 4, t.h + 4);
+      svg += hit(i, 0, y, c.w, rh) + links(i, 0, y, rh) + box(bx, y + (rh - s) / 2) + loesT(bx + s / 2, y + rh / 2, i);
+      svg += `<g transform="translate(${r2(rx)} ${r2(y + (rh - t.h) / 2)})">${t.svg}</g>` + S.linie(0, y + rh, c.w, y + rh, { farbe: FARBE.hell, d: .25 });
+      y += rh; br.push(y);
+    }
+    return { h: y, svg, br };
+  }
+  // gestapelt: Begriffe mit Kästchen im Raster, darunter die Beschreibungen
+  const zw = lw + 4 + s, R = raster(n, c.w, zw, 8);
+  const hz = Math.max(s + 4, ...Array.from({ length: n }, (_, i) => lh(i) + 4));
+  for (let i = 0; i < n; i++) {
+    const p = R.pos(i), x0 = p.x + (R.zw - zw) / 2, y0 = p.z * hz;
+    svg += hit(i, p.x, y0, R.zw, hz) + links(i, x0, y0, hz) + box(x0 + lw + 4, y0 + (hz - s) / 2) + loesT(x0 + lw + 4 + s / 2, y0 + hz / 2, i);
+    if (i % R.sp === R.sp - 1 || i === n - 1) br.push(y0 + hz);
+  }
+  y = R.zeilen * hz + 3;
+  svg += S.linie(0, y - 1.5, c.w, y - 1.5, { farbe: FARBE.hell, d: .25 });
+  for (let i = 0; i < n; i++) {
+    const t = satz(`${BU[i]})  ${o.rechts(i)}`, { w: c.w, ...ot, x0: 0, y0: 0, einzug: 0 });
+    svg += `<g transform="translate(0 ${r2(y + 1)})">${t.svg}</g>`; y += t.h + 2; br.push(y);
+  }
+  return { h: y, svg, br };
+}
+
 /* ---------- Baustein-Register ---------- */
 const B = {};
 const KAT = [
@@ -531,6 +656,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+return { zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
 })();

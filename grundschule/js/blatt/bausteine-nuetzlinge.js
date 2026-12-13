@@ -198,18 +198,8 @@ const R = {
     return { h: y, svg, br };
   },
   begriffe(d, c) {
-    const l = d.items, o = { fam: c.fam, size: c.size }, s = Math.min(8, fsz(c) * 2), lw = Math.max(...l.map(p => txtBreite(p, o))) + s + 8, rx = lw + 8, rw = c.w - rx;
-    const sh = d.perm2.slice(0, l.length), pos = k => sh.indexOf(k);
-    let y = 0, svg = ""; const br = [];
-    l.forEach((p, i) => {
-      const j = sh[i], ej = BEGRIFFE.find(b => b[0] === l[j]);
-      const t = satz(`${BUCH[i]})  ${ej[1]}`, { w: rw, ...o, x0: 0, y0: 0 }), rh = Math.max(s + 4, t.h + 4);
-      svg += hit(i, y, rh, c.w) + txt(0, y + rh / 2 + fsz(c) * .35, p, o) + kasten(lw - s, y + (rh - s) / 2, s);
-      if (c.loes) svg += txt(lw - s / 2, y + rh / 2 + fsz(c) * .36, BUCH[pos(i)], { ...o, anchor: "mitte", b: true, farbe: L });
-      svg += `<g transform="translate(${r2(rx)} ${r2(y + (rh - t.h) / 2)})">${t.svg}</g>` + S.linie(0, y + rh, c.w, y + rh, { farbe: FARBE.hell, d: .25 });
-      y += rh; br.push(y);
-    });
-    return { h: y, svg, br };
+    const l = d.items, sh = d.perm2.slice(0, l.length);
+    return AB.buchstabenTabelle(c, l.length, { links: i => l[i], rechts: i => BEGRIFFE.find(b => b[0] === l[sh[i]])[1], loes: i => "ABCDEFGHIJKLMNOP"[sh.indexOf(i)] });
   },
   bild(d, c) {
     const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.min(c.size, 11) }, l = d.items.map(n => BILD(n));
@@ -231,17 +221,8 @@ const R = {
   womit(d, c) { return bildTabelle(d, c, d.items.map(n => [n, WOMIT.find(x => x[0] === n)[1]]), WOMITT); },
   ernaehrung(d, c) { return bildTabelle(d, c, d.items.map(n => [n, ERN.find(x => x[0] === n)[1]]), ERNT); },
   geraetbild(d, c) {
-    const l = d.items, o = { fam: c.fam, size: c.size }, s = Math.min(8, fsz(c) * 2), iw = 46, ih = 26, bx = iw + 6, rx = bx + s + 10, rw = c.w - rx;
-    const sh = d.perm2.slice(0, l.length), pos = k => sh.indexOf(k);
-    let y = 0, svg = ""; const br = [];
-    l.forEach((p, i) => {
-      const j = sh[i], t = satz(`${BUCH[i]})  ${GAUFG[l[j]]}`, { w: rw, ...o, x0: 0, y0: 0 }), rh = Math.max(ih + 4, t.h + 4);
-      svg += hit(i, y, rh, c.w) + S.bild(BD + BILD(p)[1] + ".png", 0, y + (rh - ih) / 2, iw, ih) + kasten(bx, y + (rh - s) / 2, s);
-      if (c.loes) svg += txt(bx + s / 2, y + rh / 2 + fsz(c) * .36, BUCH[pos(i)], { ...o, anchor: "mitte", b: true, farbe: L });
-      svg += `<g transform="translate(${r2(rx)} ${r2(y + (rh - t.h) / 2)})">${t.svg}</g>` + S.linie(0, y + rh, c.w, y + rh, { farbe: FARBE.hell, d: .25 });
-      y += rh; br.push(y);
-    });
-    return { h: y, svg, br };
+    const l = d.items, sh = d.perm2.slice(0, l.length);
+    return AB.buchstabenTabelle(c, l.length, { bild: { w: 46, h: 26, src: i => BD + BILD(l[i])[1] + ".png" }, rechts: i => GAUFG[l[sh[i]]], loes: i => "ABCDEFGHIJKLMNOP"[sh.indexOf(i)] });
   },
   beobachten(d, c) {
     const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.min(c.size, 11) }, teile = ["Blatt", "Stängel", "Blüte", "Frucht / Same"], z = Math.max(1, Math.min(4, +d.zeilen || 2)), rh = 9.5;
@@ -283,25 +264,7 @@ function bildTabelle(d, c, l, kopf) {
 }
 
 /* gemeinsames Layout: Aussage links, zwei Ankreuzspalten rechts */
-function zweiSpalten(d, c, l, kopf, korr) {
-  const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: c.size * .85 }, s = 5;
-  const bw = kopf.map(t => txtBreite(t, os) + s + 4), sp1 = c.w - bw[1], sp0 = sp1 - bw[0] - 4, tw = sp0 - 5;
-  let y = 0, svg = ""; const br = [];
-  kopf.forEach((t, k) => { const x = k ? sp1 : sp0; svg += txt(x, 4, t, { ...os, farbe: FARBE.grau }); });
-  y = 8;
-  l.forEach(([t, a, k], i) => {
-    const tt = satz(t, { w: tw, ...o, x0: 0, y0: 0 }), rh = Math.max(10, tt.h + 4) + (korr ? 8 : 0), my = y + (Math.max(10, tt.h + 4)) / 2;
-    svg += hit(i, y, rh, c.w) + `<g transform="translate(0 ${r2(y + (Math.max(10, tt.h + 4) - tt.h) / 2)})">${tt.svg}</g>`;
-    [sp0, sp1].forEach((x, q) => { svg += kasten(x, my - s / 2, s); if (c.loes && a === q) svg += kreuz(x + s / 2, my, s * 1.3); });
-    if (korr) {
-      const ly = y + Math.max(10, tt.h + 4) + 5.5, w0 = txtBreite("Berichtigung:", { ...os });
-      svg += txt(0, ly - 1, "Berichtigung:", { ...os, farbe: FARBE.grau }) + linie0(w0 + 2, ly, c.w);
-      if (c.loes && a === 1 && k) { const av = c.w - w0 - 4, sz = Math.min(c.size, av / Math.max(1, txtBreite(k, { ...o, size: 1 }))); svg += txt(w0 + 3, ly - 1.2, k, { ...o, size: sz, farbe: L }); }
-    }
-    svg += S.linie(0, y + rh, c.w, y + rh, { farbe: FARBE.hell, d: .25 }); y += rh; br.push(y);
-  });
-  return { h: y, svg, br };
-}
+function zweiSpalten(d, c, l, kopf, korr) { return AB.kreuzTabelle(c, l, kopf, { korr }); }
 
 /* ---------- Bausteine nach Fach und Thema ---------- */
 AB.themenBausteine ||= [];

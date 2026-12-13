@@ -476,7 +476,7 @@ const OKU = [["Juli", "Ein Auge der Edelsorte wird unter die Rinde einer Unterla
   ["November", "Die Unterlage wird 10 cm über der Veredlung abgeschnitten und mit Baumwachs verstrichen."], ["Mai", "Der aus der Knospe wachsende Trieb wird am Stummel der Unterlage angebunden (Windbruchgefahr!)."],
   ["Herbst", "Der Stummel der Unterlage wird weggeschnitten und die Wunde mit Baumwachs verstrichen."]];
 function okulieren(box) {
-  const bild = i => `bilder/schulgarten/buch/okulieren-${i + 1}-lkb57.png`;
+  const bild = i => `bilder/schulgarten/buch/okulieren-${i + 1}-lkb57.svg`;
   let modus = "schritte", i = 0, folge = [], mix = [];
   const [d, inh] = rahmen(box, "Okulieren in fünf Schritten", '<button class="knopf" data-m="schritte">Schritt für Schritt</button><button class="knopf" data-m="ordnen">Reihenfolge üben</button>');
   const neu = () => { mix = [0, 1, 2, 3, 4].sort(() => Math.random() - .5); folge = []; };

@@ -780,13 +780,25 @@ function eckeZiehen(ev, id, seite) {
   document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
 }
 const RASTER = [1, .75, 2 / 3, .5, 1 / 3, .25];
+/* Mindestbreite: so schmal, wie der Baustein noch sinnvoll umbricht, ohne stark verkleinert zu werden (wie in Word) */
+const MIN_SK = .8, minCache = new Map();
+function minBruch(b) {
+  const key = JSON.stringify({ ...b, bf: 0, br: 0, pos: 0, nz: 0 }) + "|" + L.cw + (doc.s.schrift || "") + (doc.s.groesse || "");
+  if (minCache.has(key)) return minCache.get(key);
+  const c0 = AB.ctxBasis(doc, false), eigen = AB.skFaktor(b);
+  const gut = f => { const w = (L.cw + ABSTAND) * f - ABSTAND, bb = { ...b, bf: f }; delete bb.br; const r = AB.rendere(bb, AB.ctxBaustein(c0, bb, w), 1); return !r.eng && (!r.autoSk || r.autoSk / eigen >= MIN_SK - .001); };
+  let f = .15;
+  if (!gut(.15)) { let lo = .15, hi = 1; if (!gut(1)) hi = 1; else { for (let i = 0; i < 7; i++) { const m = (lo + hi) / 2; if (gut(m)) hi = m; else lo = m; } } f = Math.ceil(hi * 100) / 100; }
+  if (minCache.size > 300) minCache.clear();
+  minCache.set(key, f); return f;
+}
 function randZiehen(ev, id, seite) {
   ev.preventDefault(); ev.stopPropagation();
   const b = doc.bs.find(x => x.id === id); if (!b) return;
   const bsEl = ev.target.closest(".ab-bs"), seiteEl = ev.target.closest(".ab-seite");
   const sr = seiteEl.getBoundingClientRect(), mm = sr.width / L.W, r = bsEl.getBoundingClientRect();
   const links = (r.left - sr.left) / mm + 1.5, rechts = (r.right - sr.left) / mm - 1.5, mitte = (links + rechts) / 2;
-  const pos0 = b.pos || "links", voll = bruch(b) > .999;
+  const pos0 = b.pos || "links", voll = bruch(b) > .999, fMin = minBruch(b);
   merken();
   const label = document.createElement("div"); label.className = "ab-geist"; document.body.appendChild(label);
   document.body.classList.add("ab-zieht-breite");
@@ -801,8 +813,9 @@ function randZiehen(ev, id, seite) {
     const schnapp = RASTER.find(s => Math.abs(s - f) < .018);
     if (schnapp) f = schnapp;
     f = Math.max(.15, Math.min(1, f));
+    const zuSchmal = f < fMin; if (zuSchmal) f = fMin;
     b.bf = Math.round(f * 1000) / 1000; delete b.br;
-    label.textContent = schnapp ? ({ 1: "ganz", .75: "¾", .5: "½", .25: "¼" }[schnapp] || (schnapp > .6 ? "⅔" : "⅓")) : Math.round(f * 100) + " %";
+    label.textContent = zuSchmal ? "Schmaler geht nicht sinnvoll" : schnapp ? ({ 1: "ganz", .75: "¾", .5: "½", .25: "¼" }[schnapp] || (schnapp > .6 ? "⅔" : "⅓")) : Math.round(f * 100) + " %";
     label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
     planeRender();
   };
@@ -1033,14 +1046,14 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
       case "lin": {
         const reihe = ["1", "2", "3", "4", "5", "k7", "k5", "0"].filter(v => LINEATUR[v]);
         const kachel = (v, name, tip, an, blatt) => `<button data-v="${v}" class="${an ? "an" : ""}${blatt ? " blatt" : ""}" data-tip="${esc(tip)}">${linBild(blatt ? (doc.s.lin || "2") : v)}<span>${esc(name)}</span></button>`;
-        return `<div class="ab-f">${lab}<div class="ab-lin" data-k="${f.k}" style="--sp:${f.ohneBlatt ? 4 : 5}">${f.ohneBlatt ? "" : kachel("", "Blatt", "wie das Blatt", !wert, true)}${reihe.map(v => kachel(v, LIN_KURZ[v] || LINEATUR[v].kurz, LINEATUR[v].name, (wert || "") === v)).join("")}</div></div>`;
+        return `<div class="ab-f">${lab}<div class="ab-lin" data-k="${f.k}" style="--sp:${f.ohneBlatt ? 4 : 5}">${f.ohneBlatt ? "" : kachel("", "Blatt", "wie das Blatt", !wert, true)}${reihe.map(v => kachel(v, LIN_KURZ[v] || LINEATUR[v].kurz, LINEATUR[v].name, (wert || "") === v)).join("")}</div>${d?.typ && f.k ? `<button class="ab-link" data-a="linAbst" data-k="${f.k}">Abstände einstellen</button>` : ""}</div>`;
       }
       case "wuerfel": return `<div class="ab-f"><button class="knopf ab-wuerfel" data-a="wuerfel">${IC.wuerfel}${esc(f.l || "Neu würfeln")}</button></div>`;
       case "knopf": return `<div class="ab-f"><button class="knopf ${f.gefahr ? "gefahr" : ""}" data-a="${f.a}">${esc(f.l)}</button></div>`;
       case "bild": return `<div class="ab-f ab-bildwahl">${d.src ? `<img src="${esc(d.src)}" alt="">` : ""}<div class="reihe"><button class="knopf" data-a="hochladen">${IC.laden}Hochladen</button><button class="knopf" data-a="galerie">Aus der Galerie</button></div></div>`;
       case "breite": {
         const f = bruch(d);
-        return `<div class="ab-f"><label>Breite <small>${Math.round(f * 100)} %</small></label><div class="ab-seg" data-breite>${Object.entries(BRUCH).map(([v, n]) => `<button data-v="${n}" class="${Math.abs(f - n) < .005 ? "an" : ""}">${v === "1" ? "ganz" : v.replace("/", "⁄")}</button>`).join("")}</div></div>`
+        return `<div class="ab-f"><label>Breite <small>${Math.round(f * 100)} %</small></label><div class="ab-seg" data-breite>${Object.entries(BRUCH).map(([v, n]) => `<button data-v="${n}" class="${Math.abs(f - n) < .005 ? "an" : ""}${d?.typ && L && n < minBruch(d) - .005 ? " zuschmal" : ""}"${d?.typ && L && n < minBruch(d) - .005 ? ' data-tip="Zu schmal für diesen Baustein"' : ""}>${v === "1" ? "ganz" : v.replace("/", "⁄")}</button>`).join("")}</div></div>`
           + (f < .999 ? `<div class="ab-f"><label>Position</label><div class="ab-seg" data-k="pos">${[["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"]].map(([v, n]) => `<button data-v="${v}" class="${(d.pos || "links") === v ? "an" : ""}">${n}</button>`).join("")}</div></div>` : "");
       }
       case "anw": {
@@ -1518,6 +1531,9 @@ function linPop(b, key, pt) {
   const reihe = ["1", "2", "3", "4", "5", "k7", "k5", "0"].filter(v => LINEATUR[v]);
   const kachel = (v, name, tip, blatt) => `<button data-v="${v}" class="${(wert || "") === v ? "an" : ""}${blatt ? " blatt" : ""}" data-tip="${esc(tip)}">${linBild(blatt ? (doc.s.lin || "2") : v)}<span>${esc(name)}</span></button>`;
   pop.innerHTML = `<div class="ab-lin" style="--sp:5">${kachel("", "Blatt", "wie das Blatt", true)}${reihe.map(v => kachel(v, LIN_KURZ[v], LINEATUR[v].name)).join("")}</div><div class="ab-haus-reihe"><span>Haus</span>${[["", "Standard"], ["an", "An"], ["aus", "Aus"]].map(([v, n]) => `<button data-h="${v}" class="${(b.haus || "") === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
+  // Abstände der gewählten Lineatur (wie unter Start → Lineatur; gelten für diese Lineatur auf dem ganzen Blatt)
+  const art = wert || doc.s.lin || "2", massF = linMassFelder({ ...doc.s, lin: art });
+  if (massF.length) { pop.insertAdjacentHTML("beforeend", `<div class="ab-felder ab-linmass">${felder(massF, doc.s, "s", "lpb")}</div>`); bindeFelder(pop.querySelector(".ab-linmass"), doc.s, false); }
   document.body.appendChild(pop);
   const w = pop.offsetWidth, h = pop.offsetHeight;
   pop.style.left = Math.max(8, Math.min(innerWidth - w - 8, pt.x - w / 2)) + "px";
@@ -1526,7 +1542,9 @@ function linPop(b, key, pt) {
   const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
   const aussen = e => { if (!pop.contains(e.target)) zu(); };
   const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
-  pop.onclick = e => { const hb = e.target.closest("button[data-h]"); if (hb) { merken(); if (hb.dataset.h) b.haus = hb.dataset.h; else delete b.haus; geaendert(true); zu(); return; } const bt = e.target.closest("button[data-v]"); if (!bt) return; merken(); b[key] = bt.dataset.v; geaendert(true); zu(); };
+  pop.onclick = e => { const ls = e.target.closest('[data-a="linStandard"]'); if (ls) { merken(); for (const x of ["ob", "mi", "un", "ab"]) delete doc.s["lm" + art + x]; AB.setzeLinEigen(doc.s); geaendert(true); zu(); return; }
+    if (e.target.closest(".ab-linmass")) return;
+    const hb = e.target.closest("button[data-h]"); if (hb) { merken(); if (hb.dataset.h) b.haus = hb.dataset.h; else delete b.haus; geaendert(true); zu(); return; } const bt = e.target.closest("button[data-v]"); if (!bt) return; merken(); b[key] = bt.dataset.v; geaendert(true); zu(); };
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
 }
 /* Kleine Ziehgriffe unter jeder Lineatur-/Karo-Fläche des gewählten Bausteins: einzeln verlängern */
@@ -1638,7 +1656,7 @@ function bindeFelder(box, d, istBaustein) {
     merken(); const v = bt.dataset.v; Object.assign(d, JSON.parse(JSON.stringify(def.stufen[v]))); d.stufe = v; d.niveau = { leicht: 1, mittel: 2, knifflig: 3 }[v];
     if (def.gen) def.gen(d); geaendert(true);
   });
-  $$(".ab-seg[data-breite]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d.bf = +bt.dataset.v; delete d.br; geaendert(true); });
+  $$(".ab-seg[data-breite]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); const fm = minBruch(d), v = +bt.dataset.v; d.bf = Math.max(v, fm); delete d.br; if (v < fm) meldung("Schmaler geht dieser Baustein nicht sinnvoll"); geaendert(true); });
   $$(".ab-seg[data-mehr]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d[seg.dataset.mehr] = { ...(d[seg.dataset.mehr] || {}), [bt.dataset.v]: !d[seg.dataset.mehr]?.[bt.dataset.v] }; geaendert(true); });
   $$(".ab-sym [data-sym]", box).forEach(bt => bt.onclick = () => { merken(); const s = new Set(d.sym || []); s.has(bt.dataset.sym) ? s.delete(bt.dataset.sym) : s.add(bt.dataset.sym); d.sym = [...s]; geaendert(true); });
   $$(".ab-sterne [data-niveau]", box).forEach(bt => bt.onclick = () => { merken(); const n = +bt.dataset.niveau; d.niveau = d.niveau === n ? n - 1 : n; geaendert(true); });
@@ -1711,6 +1729,7 @@ function bindeFelder(box, d, istBaustein) {
       if (!n.s.lhVokale || n.s.lhVokale === "aus") n.s.lhVokale = "punkt";
       const d2 = await ABSpeicher.neu(n); wahl = null; location.hash = "#/arbeitsblatt/" + d2.id;
     }
+    else if (a === "linAbst") { const r = bt.getBoundingClientRect(); linPop(d, bt.dataset.k || "lin", { x: r.left + r.width / 2, y: r.bottom }); }
     else if (a === "linStandard") { merken(); for (const x of ["ob", "mi", "un", "ab"]) delete doc.s["lm" + (doc.s.lin || "2") + x]; geaendert(true); }
     else if (def?.aktion?.[a]) { merken(); def.aktion[a](d); geaendert(true); }
   }
@@ -1718,7 +1737,12 @@ function bindeFelder(box, d, istBaustein) {
 }
 
 /* Mehrfachauswahl der Themen: Gruppen einklappbar (zu), Suche über alles */
+/* zweiter Klick auf denselben Knopf schließt das Menü (statt es gleich wieder zu öffnen) */
+let popZuKnopf = { el: null, t: 0 };
+const geradeZu = k => !!k && popZuKnopf.el === k && Date.now() - popZuKnopf.t < 450;
+const zuDurch = (e, k) => { if (k && (e.target === k || k.contains(e.target))) popZuKnopf = { el: k, t: Date.now() }; };
 function themenPopup(knopf, auswahl, aenderung) {
+  if (geradeZu(knopf)) return;
   $(".ab-pop")?.remove();
   let sel = new Set(auswahl);
   const pop = document.createElement("div"); pop.className = "ab-pop ab-katpop ab-themenpop";
@@ -1734,7 +1758,7 @@ function themenPopup(knopf, auswahl, aenderung) {
   const platz = () => { const r = knopf.isConnected ? knopf.getBoundingClientRect() : pop.getBoundingClientRect(), ph = Math.min(pop.offsetHeight, innerHeight - 16); pop.style.top = (r.bottom + 4 + ph <= innerHeight - 8 ? r.bottom + 4 : Math.max(8, innerHeight - ph - 8)) + "px"; pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.right - pop.offsetWidth)) + "px"; };
   platz();
   const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
-  const aussen = e => { if (!e.target.closest(".ab-pop")) zu(); };
+  const aussen = e => { if (!e.target.closest(".ab-pop")) { zuDurch(e, knopf); zu(); } };
   const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
   pop.onclick = e => {
@@ -1748,6 +1772,7 @@ function themenPopup(knopf, auswahl, aenderung) {
   if (!beruehrung()) $("input", pop).focus();
 }
 function katPopup(knopf, gruppen, aktuell, fertig, o = {}) {
+  if (geradeZu(knopf)) return;
   $(".ab-pop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-pop ab-katpop" + (o.flach ? " flach" : "");
   const alle = gruppen.flatMap(g => g[1]), suche = !o.flach || alle.length > 10;
@@ -1760,7 +1785,7 @@ function katPopup(knopf, gruppen, aktuell, fertig, o = {}) {
   const inp = $("input", pop);
   if (inp) inp.oninput = () => { const q = inp.value.trim().toLowerCase(); $$(".ab-kat-el", pop).forEach(el => el.hidden = q && !el.dataset.such.includes(q)); $$(".ab-kat", pop).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-kat-el:not([hidden])", k).length; }); };
   const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
-  const aussen = e => { if (!e.target.closest(".ab-pop")) zu(); };
+  const aussen = e => { if (!e.target.closest(".ab-pop")) { zuDurch(e, knopf); zu(); } };
   const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
   pop.onclick = e => {
@@ -1868,13 +1893,14 @@ function meldung(t) { const m = document.createElement("div"); m.className = "ab
 
 /* ---------- Ausgabe-Auswahl (Blatt / mit Lösungen / nur Lösungen) ---------- */
 function ausgabeMenue(knopf, fn) {
+  if (geradeZu(knopf)) return;
   $(".ab-pop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-pop";
   pop.innerHTML = [["blatt", "Arbeitsblatt"], ["beide", "Mit Lösungsblatt"], ["loes", "Nur Lösungen"]].map(([v, n]) => `<button data-v="${v}">${n}</button>`).join("");
   document.body.appendChild(pop);
   const r = knopf.getBoundingClientRect(); pop.style.top = r.bottom + 6 + "px"; pop.style.left = Math.min(innerWidth - 200, r.left - 60) + "px";
   const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); };
-  const aussen = e => { if (!e.target.closest(".ab-pop")) zu(); };
+  const aussen = e => { if (!e.target.closest(".ab-pop")) { zuDurch(e, knopf); zu(); } };
   setTimeout(() => document.addEventListener("pointerdown", aussen, true));
   pop.onclick = e => { const b = e.target.closest("[data-v]"); if (!b) return; zu(); fn(b.dataset.v); };
 }
