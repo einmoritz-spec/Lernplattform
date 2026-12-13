@@ -120,6 +120,7 @@ const SPEZIAL = {
   "schulgarten/kraeuter-wildpflanzen": [["lesetext", { text: "loewenzahn" }], ["steckbrief", { art: "pflanze" }]],
   "schulgarten/blumen-zierpflanzen": [["steckbrief", { art: "pflanze" }]], "schulgarten/obst-beeren": [["steckbrief", { art: "pflanze" }]],
   "schulgarten/nuetzlinge": [["nuetzlinge", { modus: "hilfe" }, "Wer wird gefördert?"], ["nuetzlinge", { modus: "geraet" }, "Welches Gerät?"], ["nuetzlinge", { modus: "bild", pro: 2, items: ["Hornissenkasten", "Hohle Stängel in Blechdose", "Ziegel-Nisthilfe", "Wildbienenhotel"], n: 4 }, "Nisthilfen beschriften"],
+    ["nuetzlinge", { modus: "bild", gruppe: "boden", n: 6, pro: 3 }, "Bodentiere beschriften"], ["nuetzlinge", { modus: "womit" }, "Womit erkennst du das Tier?"], ["nuetzlinge", { modus: "ernaehrung" }, "Wovon leben sie?"], ["nuetzlinge", { modus: "geraetbild" }, "Gerät und Aufgabe"],
     ["nuetzlinge", { modus: "richtig" }, "Richtig oder falsch?"], ["nuetzlinge", { modus: "reihe", was: "ameisenloewe" }, "Ameisenlöwe ordnen"], ["nuetzlinge", { modus: "begriffe" }, "Begriffe erklären"], ["nuetzlinge", { modus: "beobachten" }, "Beobachtungsbogen"], ["steckbrief", { art: "tier" }]],
   // Werken
   "werken/praesentieren-bewerten": [["selbst", { text: "So gut ist mein Werkstück gelungen:", art: "sterne" }]],
