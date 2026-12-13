@@ -11,7 +11,7 @@ const VERW = [
   ["Basilikum", "Soßen und Pizza"], ["Schnittlauch", "Frischkäse"], ["Pfefferminze", "Tee"], ["Lavendel", "Duftkissen und Bäder"],
   ["Liebstöckel", "Suppenwürze"], ["Dill", "Gurken und Fisch"], ["Majoran", "Fleisch und Wurst"], ["Gartenkerbel", "Frankfurter Grüne Soße"],
 ];
-/* Lebensdauer (Sprachecke S. 92): Name -> Spalte */
+/* Gruppen nach Wuchs und Lebensdauer (Sprachecke S. 92): Name -> Spalte */
 const LEBEN = [["Borretsch", 0], ["Dill", 0], ["Gartenkresse", 0], ["Petersilie", 1], ["Kümmel", 1], ["Fenchel", 1], ["Liebstöckel", 2], ["Estragon", 2], ["Meerrettich", 2], ["Rosmarin", 3], ["Thymian", 3], ["Salbei", 3], ["Lavendel", 3]];
 const LEBENT = ["einjährig", "zweijährig", "Staude", "Zwergstrauch"];
 /* Platz in der Kräuterspirale (S. 96, Abb. 54): Mittelmeer = Südseite, gemäßigt = Nordseite, Teich */
@@ -68,7 +68,7 @@ const PESTO = [["Basilikum", 200, "g"], ["Olivenöl", 200, "ml"], ["Pinienkerne"
 
 const MODI = [
   ["verwendung", "Wofür nimmt man das Kraut?", "Wofür verwendet man das Kraut? Schreibe die Verwendung dazu.", "schreiben", "M12 21v-7M12 14c-3 0-5-2-5-5 3 0 5 2 5 5zM12 14c3 0 5-2 5-5-3 0-5 2-5 5z"],
-  ["lebensdauer", "Wie lange lebt das Kraut?", "Kreuze an: Wie lange lebt das Kraut?", "ankreuzen", "M4 12h16M12 4v16"],
+  ["lebensdauer", "Zu welcher Gruppe gehört das Kraut?", "Kreuze an: Zu welcher Gruppe gehört das Kraut?", "ankreuzen", "M4 12h16M12 4v16"],
   ["spirale", "Wohin in die Kräuterspirale?", "Kreuze an: Wohin pflanzt du das Kraut in der Kräuterspirale?", "ankreuzen", "M12 12m-1 0a1 1 0 1 0 2 0M12 12c0-3 4-3 4 0s-6 4-6-1 8-6 9 0"],
   ["spiralebild", "Kräuterspirale beschriften", "Welches Kraut steht wo? Schreibe die Namen zu den Nummern.", "schreiben", "M12 12m-1 0a1 1 0 1 0 2 0M12 12c0-3 4-3 4 0s-6 4-6-1 8-6 9 0"],
   ["bild", "Mittelmeerkräuter beschriften", "Wie heißt das Kraut? Schreibe den Namen unter das Bild.", "schreiben", "M4 4h7v7H4zM4 16h16M4 20h16M14 6h6M14 9h4"],
@@ -296,7 +296,7 @@ AB.themenBausteine ||= [];
 const bei = (k, name, extra = {}) => ({ name, typ: "kraeuter", ic: MODUS[k][4], d: { modus: k, ...extra } });
 const EIN = [
   bei("verwendung", "Wofür nimmt man das Kraut?", { n: STD_N.verwendung }),
-  bei("lebensdauer", "Wie lange lebt das Kraut?", { n: STD_N.lebensdauer }),
+  bei("lebensdauer", "Zu welcher Gruppe gehört das Kraut?", { n: STD_N.lebensdauer }),
   bei("spirale", "Wohin in die Kräuterspirale?", { n: STD_N.spirale }),
   bei("spiralebild", "Kräuterspirale beschriften", { n: 8 }),
   bei("bild", "Mittelmeerkräuter beschriften", { n: 6, pro: 3, items: BILDER.map(b => b[0]) }),
