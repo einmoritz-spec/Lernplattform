@@ -256,6 +256,11 @@ const flaeche = p => Math.abs(p.reduce((s, a, i) => { const b = p[(i + 1) % p.le
 const halb = v => (Math.floor(v) ? Math.floor(v) : "") + (v % 1 ? "½" : "") || "0";
 function gbGen(d) {
   const auf = d.aufbau || "nachspannen", n = +d.brett || 5; standards(d, GB_ANW, GB_FRAGE, auf);
+  { // kombinierte Aufgaben: Anweisung aus den gewählten Teilen zusammensetzen
+    const teile = [auf === "nachspannen" ? GB_ANW.nachspannen : null, (auf === "ecken" || (d.zEcken && auf !== "erfinden")) ? GB_ANW.ecken : null, (auf === "flaeche" || (d.zFlaeche && auf !== "erfinden")) ? GB_ANW.flaeche : null].filter(Boolean);
+    const komb = auf === "erfinden" ? GB_ANW.erfinden : teile.length > 1 ? teile.join(" ") : GB_ANW[auf];
+    if (!d.anw || d._auto === d.anw || Object.values(GB_ANW).includes(d.anw)) d.anw = komb; d._auto = komb;
+  }
   d.items = Array.from({ length: d.n || 3 }, () => {
     if (auf === "erfinden") return { poly: null, ziel: +d.ziel || 4 };
     if (d.stufe === "knifflig") {
@@ -285,7 +290,9 @@ baustein("geobrett", {
   f: [{ t: "wahl", k: "aufbau", l: "Aufgabe", o: [["nachspannen", "Nachspannen"], ["flaeche", "Fläche bestimmen"], ["ecken", "Ecken und Kanten zählen"], ["erfinden", "Figuren erfinden"]], gen: true },
     { t: "wahl", k: "brett", l: "Geobrett", o: [["3", "3 × 3"], ["4", "4 × 4"], ["5", "5 × 5"]], gen: true },
     { t: "wahl", k: "stufe", l: "Figuren", o: [["leicht", "Gerade Kanten"], ["mittel", "Auch schräge Kanten"], ["knifflig", "Mit Einbuchtungen"]], gen: true, wenn: d => d.aufbau !== "erfinden" },
-    { t: "an", k: "nameFrage", l: "Nach dem Namen der Figur fragen", wenn: d => d.aufbau === "ecken" },
+    { t: "an", k: "zEcken", l: "Zusätzlich: Ecken und Kanten zählen", gen: true, wenn: d => d.aufbau === "nachspannen" || d.aufbau === "flaeche" },
+    { t: "an", k: "zFlaeche", l: "Zusätzlich: Fläche bestimmen", gen: true, wenn: d => d.aufbau === "nachspannen" || d.aufbau === "ecken" },
+    { t: "an", k: "nameFrage", l: "Nach dem Namen der Figur fragen", wenn: d => d.aufbau === "ecken" || (d.zEcken && d.aufbau !== "erfinden") },
     // Differenzierung: weniger Nägel auf dem Brett, auf dem gearbeitet wird = schwieriger; Hilfen = leichter
     { t: "wahl", k: "punkte", l: "Nägel auf dem Arbeitsbrett", o: [["alle", "Alle"], ["rand", "Nur Rand"], ["ecken", "Nur Ecken"], ["keine", "Keine"]], std: "alle" },
     { t: "an", k: "start", l: "Startpunkt vorgeben", wenn: d => d.aufbau === "nachspannen" },
@@ -295,14 +302,14 @@ baustein("geobrett", {
   gen: gbGen,
   render(d, c) {
     if (!d.items) gbGen(d);
-    const n = +d.brett || 5, k = 7, bw = (n - 1) * k + 6, doppelt = d.aufbau === "nachspannen", iw = doppelt ? 2 * bw + 6 : bw, gap = 8;
-    const o = { fam: c.fam, size: c.size * .8 }, zh = c.size * PT * 1.7;
-    const unten = d.aufbau === "nachspannen" ? 0 : d.aufbau === "ecken" ? 5 + zh * (d.nameFrage ? 3 : 2) : 9;
-    const R = raster(d.items.length, c.w, Math.max(iw, d.aufbau === "ecken" ? 44 : 0), gap), ih = bw + unten;
+    const n = +d.brett || 5, k = 7, bw = (n - 1) * k + 6, doppelt = d.aufbau === "nachspannen", er = d.aufbau !== "erfinden" && (d.aufbau === "ecken" || d.zEcken), fl = d.aufbau !== "erfinden" && (d.aufbau === "flaeche" || d.zFlaeche), gap = 8;
+    const o = { fam: c.fam, size: c.size * .8 }, zh = c.size * PT * 1.7, nZeilen = (er ? 2 + (d.nameFrage ? 1 : 0) : 0) + (fl ? 1 : 0), lw = Math.max(doppelt ? 2 * bw + 6 : bw, nZeilen ? 44 : 0), iw = lw;
+    const unten = d.aufbau === "erfinden" ? 9 : nZeilen ? 5 + zh * nZeilen : 0;
+    const R = raster(d.items.length, c.w, iw, gap), ih = bw + unten;
     // arbeit = das Brett, auf dem die Kinder arbeiten: dort gelten „Nägel ausblenden“, Startpunkt und Kästchenhilfe
     const brett = (x, y, poly, farbe, arbeit, start) => {
       let s = S.rect(x, y, bw, bw, { d: .35, rx: 1.5, fill: "#f7f4ee", farbe: "#c8b99a" });
-      if (arbeit && d.gitter) for (let i = 1; i < n - 1; i++) s += S.linie(x + 3 + i * k, y + 3, x + 3 + i * k, y + 3 + (n - 1) * k, { d: .2, farbe: "#b9a98e" }) + S.linie(x + 3, y + 3 + i * k, x + 3 + (n - 1) * k, y + 3 + i * k, { d: .2, farbe: "#b9a98e" });
+      if (arbeit && d.gitter && (d.aufbau === "flaeche" || d.aufbau === "erfinden")) for (let i = 1; i < n - 1; i++) s += S.linie(x + 3 + i * k, y + 3, x + 3 + i * k, y + 3 + (n - 1) * k, { d: .2, farbe: "#b9a98e" }) + S.linie(x + 3, y + 3 + i * k, x + 3 + (n - 1) * k, y + 3 + i * k, { d: .2, farbe: "#b9a98e" });
       if (poly) s += `<path d="M${poly.map(p => r2(x + 3 + p[0] * k) + " " + r2(y + 3 + p[1] * k)).join("L")}Z" fill="${farbe}" fill-opacity=".25" stroke="${farbe}" stroke-width=".6" stroke-linejoin="round"/>`;
       const art = arbeit ? d.punkte || "alle" : "alle";
       for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
@@ -317,16 +324,13 @@ baustein("geobrett", {
     let svg = "";
     d.items.forEach((it, i) => {
       const p = R.pos(i), ox = p.x + (R.zw - iw) / 2, oy = p.z * (ih + gap);
-      if (d.aufbau === "nachspannen") svg += brett(ox, oy, it.poly, "#2d6cdf", false) + brett(ox + bw + 6, oy, c.loes ? it.poly : null, L, true, d.start && it.poly ? it.poly[0] : null);
-      else if (d.aufbau === "flaeche") { svg += brett(ox, oy, it.poly, "#2d6cdf", true); const t = "Fläche:", tw = txtBreite(t, o); svg += txt(ox, oy + bw + 6, t, o) + S.linie(ox + tw + 1.5, oy + bw + 6.8, ox + bw, oy + bw + 6.8, { d: .3 }) + (c.loes ? txt(ox + tw + 3, oy + bw + 6, halb(it.a) + " Kästchen", { ...o, farbe: L }) : ""); }
-      else if (d.aufbau === "ecken") {
-        // Nägel, die nicht Ecke der Figur sind, bleiben auf dem Arbeitsbrett wie eingestellt; Ecken der Figur sind immer zu sehen
-        svg += brett(ox, oy, it.poly, "#2d6cdf", true);
-        const y1 = oy + bw + 6, W = Math.max(bw, Math.min(R.zw, 44)), bx = ox + (bw - W) / 2;
-        svg += linie(bx, y1, "Ecken:", bx + W, it.poly.length) + linie(bx, y1 + zh, "Kanten:", bx + W, it.poly.length);
-        if (d.nameFrage) svg += linie(bx, y1 + 2 * zh, "Das ist ein", bx + W, eckName(it.poly));
-      }
-      else { svg += brett(ox, oy, null, null, true) + txt(ox + bw / 2, oy + bw + 6, `Fläche: ${it.ziel} Kästchen`, { ...o, anchor: "mitte" }); }
+      if (d.aufbau === "erfinden") { svg += brett(ox, oy, null, null, true) + txt(ox + bw / 2, oy + bw + 6, `Fläche: ${it.ziel} Kästchen`, { ...o, anchor: "mitte" }); return; }
+      const bx0 = ox + (iw - (doppelt ? 2 * bw + 6 : bw)) / 2;
+      if (doppelt) svg += brett(bx0, oy, it.poly, "#2d6cdf", false) + brett(bx0 + bw + 6, oy, c.loes ? it.poly : null, L, true, d.start && it.poly ? it.poly[0] : null);
+      else svg += brett(bx0, oy, it.poly, "#2d6cdf", true);
+      let y1 = oy + bw + 6; const W = Math.min(iw, 44), bx = ox + (iw - W) / 2;
+      if (er) { svg += linie(bx, y1, "Ecken:", bx + W, it.poly.length) + linie(bx, y1 + zh, "Kanten:", bx + W, it.poly.length); y1 += 2 * zh; if (d.nameFrage) { svg += linie(bx, y1, "Das ist ein", bx + W, eckName(it.poly)); y1 += zh; } }
+      if (fl) svg += linie(bx, y1, "Fläche:", bx + W, halb(it.a) + " Kästchen");
     });
     return { h: R.zeilen * (ih + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (ih + gap) - gap) };
   },
