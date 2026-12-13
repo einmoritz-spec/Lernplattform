@@ -470,7 +470,7 @@ function auswahlFelder() {
   if (def.stufen) vorne.push({ t: "stufe" });
   if (hatBeispiel(b)) vorne.push({ t: "an", k: "bsp", l: "Erstes als Beispiel ausfüllen" });
   const hinten = def.umbruch ? [] : [{ t: "breite" }];
-  if (def.anw !== undefined) hinten.push({ t: "anw" });
+  if (def.anw !== undefined && (def.anw !== "" || b.anw)) hinten.push({ t: "anw" });
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
   // Bausteine mit Schreiblinien, aber ohne eigenes Lineatur-Feld: Feld ergänzen
@@ -2086,11 +2086,12 @@ function bildHochladen() {
     inp.click();
   });
 }
-function galerie(fertig) {
+function galerie(fertig, mitHochladen) {
   const bilder = app.bilderListe();
-  const ov = document.createElement("div"); ov.className = "overlay ab-galerie"; ov.innerHTML = `<div class="ab-gal-box"><div class="ab-gal-kopf">${IC.suche}<input type="search" placeholder="Bilder suchen"></div><div class="ab-gal-raster"></div></div>`;
+  const ov = document.createElement("div"); ov.className = "overlay ab-galerie"; ov.innerHTML = `<div class="ab-gal-box"><div class="ab-gal-kopf">${IC.suche}<input type="search" placeholder="Bilder suchen">${mitHochladen ? `<button class="knopf ab-gal-hoch">${IC.laden}Eigenes Bild hochladen</button>` : ""}</div><div class="ab-gal-raster"></div></div>`;
   document.body.appendChild(ov);
   const raster = $(".ab-gal-raster", ov), inp = $("input", ov);
+  const hoch = $(".ab-gal-hoch", ov); if (hoch) hoch.onclick = async () => { const r = await bildHochladen(); if (r) { zu(); fertig(r); } };
   const zeigeListe = () => {
     const q = inp.value.trim().toLowerCase();
     const l = bilder.filter(b => !q || b.such.includes(q)).slice(0, 300);
@@ -2256,6 +2257,10 @@ function binden() {
     if (lg) { linGriffZiehen(e, lg); return; }
     const unten = e.target.closest(".ab-unten, .ab-oben");
     if (unten) { untenZiehen(e, unten.closest(".ab-bs").dataset.id, unten.classList.contains("ab-oben") ? -1 : 1); return; }
+    // leere Bildfläche antippen: Fenster zum Hochladen oder Auswählen (Ziehen bleibt Ziehen)
+    const bwEl = e.button === 0 && document.elementsFromPoint(e.clientX, e.clientY).find(x => x.hasAttribute?.("data-bildwahl"));
+    const bwB = bwEl && doc.bs.find(x => x.id === e.target.closest(".ab-bs")?.dataset.id);
+    if (bwB) { if (wahl !== bwB.id) { wahl = bwB.id; wahlFrei = null; zeichne(); zeigeEig(); } const sx = e.clientX, sy = e.clientY, up = u => { document.removeEventListener("pointerup", up, true); if (Math.hypot(u.clientX - sx, u.clientY - sy) < 8) setTimeout(() => galerie(r => { merken(); Object.assign(bwB, r); geaendert(true); }, true), 0); }; document.addEventListener("pointerup", up, true); e.preventDefault(); return; }
     const bs = e.target.closest(".ab-bs");
     if (bs) {
       const id = bs.dataset.id, zEl = e.target.closest(".ab-zone"), zi = zEl ? +zEl.dataset.zi : -1, pt = { x: e.clientX, y: e.clientY };

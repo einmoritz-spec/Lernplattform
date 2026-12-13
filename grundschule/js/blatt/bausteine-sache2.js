@@ -529,7 +529,7 @@ baustein("beschriften", {
     let svg = "";
     if (!eigen) svg += g(ix, 0, PFLANZE(iw, ih));
     else if (d.src) svg += S.bild(d.src, ix, 0, iw, ih);
-    else svg += S.rect(ix, 0, iw, ih, { d: .35, strich: "1.4 1", rx: 2 }) + txt(ix + iw / 2, ih / 2, "Bild wählen", { ...o, anchor: "mitte", farbe: "#b6bcc4" });
+    else svg += S.rect(ix, 0, iw, ih, { d: .35, strich: "1.4 1", rx: 2 }) + AB.txPause(() => txt(ix + iw / 2, ih / 2, "Bild wählen", { ...o, anchor: "mitte", farbe: "#b6bcc4" })) + `<rect data-bildwahl="src" x="${r2(ix)}" y="0" width="${r2(iw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0" style="cursor:pointer"/>`;
     const pts = P.map(p => ({ ...p, px: ix + p.x / 100 * iw, py: p.y / 100 * ih })); let tie = 0;
     pts.forEach(p => p.seite = Math.abs(p.x - 50) < .5 ? (tie++ % 2 ? 0 : 1) : (p.x < 50 ? 0 : 1));
     const sz = Math.min(c.size, AB.lineaturGroesse(art, c.fam, c.size));
