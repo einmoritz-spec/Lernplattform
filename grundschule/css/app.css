@@ -603,3 +603,11 @@ body.ab-modus .blatt-chip{display:none}
 h4 .quelle{font-size:.62em;margin-left:8px;font-weight:600}
 .versuch .mat-blatt{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font:inherit;font-size:12.5px;font-weight:700;color:var(--akzent);background:var(--akzent-hell);border:0;border-radius:999px;padding:5px 12px;cursor:pointer}
 .versuch .mat-blatt svg{width:14px;height:14px}
+.mat-pop{position:fixed;inset:0;z-index:200;background:rgba(20,24,30,.55);display:grid;place-items:center;padding:20px}
+.mat-box{background:var(--karte);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.35);width:min(860px,100%);max-height:100%;display:flex;flex-direction:column;overflow:hidden}
+.mat-kopf{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--linie)}
+.mat-kopf b{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+.mat-kopf .knopf{text-decoration:none;white-space:nowrap}
+.mat-zu{border:0;background:none;font-size:26px;line-height:1;color:var(--grau);cursor:pointer;padding:0 4px}
+.mat-seite{overflow:auto;background:var(--flaeche);padding:16px}
+.mat-seite img{display:block;width:100%;height:auto;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.15)}
