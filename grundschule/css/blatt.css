@@ -229,6 +229,8 @@ body.ab-zieht-breite,body.ab-zieht-breite *{cursor:ew-resize!important;user-sele
 .ab-zone.aktiv{pointer-events:none}
 .ab-unten{position:absolute;left:50%;bottom:-5px;width:38px;height:8px;transform:translateX(-50%);background:#fff;border:2px solid var(--akzent);border-radius:5px;cursor:ns-resize;z-index:4;touch-action:none}
 .ab-unten:hover{background:var(--akzent)}
+.ab-oben{position:absolute;left:50%;top:-5px;width:38px;height:8px;transform:translateX(-50%);background:#fff;border:2px solid var(--akzent);border-radius:5px;cursor:ns-resize;z-index:4;touch-action:none}
+.ab-oben:hover{background:var(--akzent)}
 body.ab-zieht-hoehe,body.ab-zieht-hoehe *{cursor:ns-resize!important;user-select:none}
 .ab-inline{position:absolute;z-index:20}
 .ab-inline-ce{margin:0;padding:0;border:0;border-radius:2px;outline:2px solid var(--akzent);outline-offset:3px;max-height:none;overflow:visible;white-space:pre-wrap;font-weight:400;cursor:text}
@@ -511,6 +513,7 @@ a.ab-alle:hover{color:var(--tinte);background:rgba(255,255,255,.7)}
   .ab-rand{width:14px;height:46px}
   .ab-rand.links{left:-8px}.ab-rand.rechts{right:-8px}
   .ab-unten{width:60px;height:14px;bottom:-8px}
+  .ab-oben{width:60px;height:14px;top:-8px}
   .ab-rahmen .ab-ik{width:40px;height:40px}
   .ab-rahmen input,.ab-rahmen textarea,.ab-rahmen select,.ab-rahmen .ab-ce,.ab-pop input{font-size:16px!important}
   .ab-pop button{padding:10px 12px}
