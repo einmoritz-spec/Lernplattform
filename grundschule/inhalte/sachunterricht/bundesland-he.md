@@ -4,7 +4,7 @@ bereich: raum
 klassen: 3, 4
 kurz: Landkreise, Städte, Flüsse, Mittelgebirge und Besonderheiten Hessens.
 laender: he
-lehrplan: he-s-raum, he-s-zeit, pr-geo-tb3, pr-geo-tb4
+lehrplan: he-s-raum, he-s-zeit, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-he.svg
 schlagworte: Hessen, Wiesbaden, Frankfurt, Kassel, Darmstadt, Main, Rhein, Lahn, Fulda, Rhön, Wasserkuppe, Vogelsberg, Taunus, Odenwald, Nationalpark Kellerwald-Edersee, Grube Messel, Brüder Grimm, Landkreise
 ---

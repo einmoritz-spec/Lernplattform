@@ -278,11 +278,25 @@ def baue_lehrplan(pfad):
             else:
                 if block is None:
                     block = {"t": "", "p": [], "l": []}; knoten["bloecke"].append(block)
-                if s.startswith("- "):
+                mi = re.match(r"^!\[(.*?)\]\((.+?)\)$", s)
+                mo = re.match(r"^(\d{1,2})\. (.+)$", s)
+                if mi:
+                    if block["l"] or block.get("o"):
+                        block = {"t": "", "p": [], "l": []}; knoten["bloecke"].append(block)
+                    if not (ROOT / "bilder" / mi.group(2)).exists():
+                        FEHLER.append(f"{pfad.name}: Bild fehlt: {mi.group(2)}")
+                    block.setdefault("i", []).append({"t": mi.group(1), "src": "bilder/" + mi.group(2)})
+                elif mo:
+                    if block["l"] or block.get("i"):
+                        block = {"t": "", "p": [], "l": []}; knoten["bloecke"].append(block)
+                    block.setdefault("o", []).append([int(mo.group(1)), mo.group(2)])
+                elif s.startswith("- "):
+                    if block.get("o"):
+                        block = {"t": "", "p": [], "l": []}; knoten["bloecke"].append(block)
                     eintrag = re.sub(r"(\bd\. ?h|\bz\. ?B|\bu\. ?a|\bbzw|\busw|\betc)$", r"\1.", s[2:])
                     block["l"].append("\t" * min(ebene, 3) + eintrag)
                 else:
-                    if block["l"]:
+                    if block["l"] or block.get("o"):
                         block = {"t": "", "p": [], "l": []}; knoten["bloecke"].append(block)
                     block["p"].append(s)
         elif bereich is not None:
