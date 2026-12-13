@@ -190,7 +190,8 @@ async function zeige(a, teil) {
     <div class="ab-mitte" id="abMitte"><div class="ab-seiten" id="abSeiten"></div></div>
     <aside class="ab-eig" id="abEig"></aside>
     <div class="ab-schleier" id="abSchleier"></div>
-    ${geteilt ? "" : `<button class="ab-fab" id="abFab" aria-label="Bausteine">${IC.plus}</button>`}</div>
+    ${geteilt ? "" : `<button class="ab-fab" id="abFab" aria-label="Bausteine">${IC.plus}</button>`}
+    <button class="ab-a4 ${echt ? "an" : ""}" id="abA4" data-tip="${echt ? "Zurück zur normalen Ansicht" : "Blatt in echter Größe"}"><svg viewBox="0 0 24 24"><path d="M3 8h18v8H3zM7 8v3M11 8v4M15 8v3M19 8v4"/></svg><span>1:1</span></button></div>
     <div class="ab-datei" id="abDatei" hidden></div></div>`;
   layoutKlassen();
   baueKopf(); baueBib(); zeigeEig(); zeichne();
@@ -204,7 +205,49 @@ function weg() {
   viewport(false);
 }
 let groesseVorher = "";
+/* Echte Größe: der Browser kennt die tatsächliche Pixeldichte nicht, deshalb einmal pro Gerät mit einer Karte einstellen */
+let echt = false, vorEcht = 0;
+const KARTE = [85.6, 53.98]; // Bankkarte / Ausweis (ISO/IEC 7810 ID-1)
+const mmPxEcht = () => { const e = lsGet("abMmEcht", null); return e?.p ? e.p / (devicePixelRatio || 1) : null; };
+function echtUmschalten(an = !echt) {
+  if (an && !mmPxEcht()) { kalibrieren(() => echtUmschalten(true)); return; }
+  if (an) { if (!echt) vorEcht = zoom; echt = true; zoom = mmPxEcht() / MM_PX; }
+  else { echt = false; zoom = vorEcht; }
+  zeichne(); a4Knopf(); if (reiter === "ansicht" && !kontextReiter) baueBand();
+  if (an) $("#abMitte")?.scrollTo({ left: 0 });
+}
+function a4Knopf() {
+  const b = $("#abA4"); if (!b) return;
+  b.classList.toggle("an", echt); b.dataset.tip = echt ? "Zurück zur normalen Ansicht" : "Blatt in echter Größe";
+  const m = $("#abMitte"), r = m?.getBoundingClientRect(); if (!r) return;
+  const frei = m.offsetWidth - m.clientWidth; // Scrollleiste
+  b.style.right = Math.max(12, innerWidth - r.right + frei + 16) + "px"; b.style.bottom = Math.max(12, innerHeight - r.bottom + 16) + "px";
+}
+function kalibrieren(fertig) {
+  $(".ab-kalib")?.remove();
+  let p = mmPxEcht() || MM_PX;
+  const ov = document.createElement("div"); ov.className = "overlay ab-kalib";
+  ov.innerHTML = `<div class="ab-kalib-box"><b>Bildschirm einstellen</b><p>Halte eine Bankkarte oder deinen Ausweis an den Bildschirm. Stell die Größe so ein, dass die Karte genau in den Rahmen passt.</p>
+    <div class="ab-kalib-karte"><div></div></div>
+    <div class="ab-kalib-regler"><button data-k="-">−</button><input type="range" min="2" max="12" step=".01"><button data-k="+">+</button></div>
+    <div class="ab-kalib-knoepfe"><button class="knopf" data-k="zu">Abbrechen</button><button class="knopf ab-fass-los" data-k="ok">Fertig</button></div></div>`;
+  document.body.appendChild(ov);
+  const kt = $(".ab-kalib-karte div", ov), inp = $("input", ov);
+  const male = () => { kt.style.width = KARTE[0] * p + "px"; kt.style.height = KARTE[1] * p + "px"; kt.style.borderRadius = 3.18 * p + "px"; inp.value = p; };
+  male();
+  inp.oninput = () => { p = +inp.value; male(); };
+  const zu = () => { ov.remove(); document.removeEventListener("keydown", taste, true); };
+  const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
+  document.addEventListener("keydown", taste, true);
+  ov.onclick = e => {
+    const k = e.target.closest("[data-k]")?.dataset.k; if (e.target === ov) return zu(); if (!k) return;
+    if (k === "-" || k === "+") { p = Math.max(2, Math.min(12, p + (k === "+" ? .02 : -.02))); male(); }
+    else if (k === "zu") zu();
+    else { lsSet("abMmEcht", { p: p * (devicePixelRatio || 1) }); zu(); if (echt) { zoom = p / MM_PX; zeichne(); } fertig?.(); }
+  };
+}
 function groesse() {
+  if (echt && mmPxEcht()) zoom = mmPxEcht() / MM_PX;
   const art = istHandy() ? "h" : istSchmal() ? "s" : "d";
   if (art !== groesseVorher) { groesseVorher = art; layoutKlassen(); }
   planeRender(); if (!geteilt) zeigeEig();
@@ -335,7 +378,7 @@ function baueBand() {
   } else if (reiter === "ansicht") {
     const pz = Math.round(kBerechnen() / MM_PX * 100);
     h = G("Zoom", `<button class="ab-ik" data-band="zoom:-" data-tip="Verkleinern">${IC.lupeKlein}</button><span class="ab-zoomwert">${pz} %</span><button class="ab-ik" data-band="zoom:+" data-tip="Vergrößern">${IC.lupe}</button>`
-        + gross(`data-band="zoom:0"`, IC.breite, "Seitenbreite", !zoom) + gross(`data-band="zoom:1"`, IC.hochf, "100 %", zoom === 1))
+        + gross(`data-band="zoom:0"`, IC.breite, "Seitenbreite", !zoom) + gross(`data-band="zoom:1"`, IC.hochf, "100 %", zoom === 1 && !echt) + `<div class="ab-spalte">${gross(`data-band="echt"`, '<svg viewBox="0 0 24 24"><path d="M3 8h18v8H3zM7 8v3M11 8v4M15 8v3M19 8v4"/></svg>', "Echte Größe", echt)}</div>` + `<button class="ab-link ab-kalib-link" data-band="kalib">Bildschirm einstellen</button>`)
       + G("Leisten", schalt(`data-band="bib"`, IC.leiste, "Bausteine", istSchmal() ? bibAuf : !bibZu))
       + G("Lösungen", schalt(`data-band="loes"`, IC.auge, "Lösungen zeigen", zeigeLoes));
   }
@@ -451,7 +494,10 @@ function bandAktion(a, el) {
   else if (a.startsWith("format:")) setzeS("format", a.slice(7));
   else if (a === "bib") { if (istHandy()) bandAuf = false; bibUmschalten(); baueBand(); }
   else if (a === "optionen") eigUmschalten();
+  else if (a === "echt") echtUmschalten();
+  else if (a === "kalib") kalibrieren(() => echtUmschalten(true));
   else if (a.startsWith("zoom:")) {
+    echt = false;
     const v = a.slice(5), jetzt = kBerechnen() / MM_PX;
     zoom = v === "+" ? Math.min(3, Math.round(jetzt * 10 + 1) / 10) : v === "-" ? Math.max(.4, Math.round(jetzt * 10 - 1) / 10) : +v;
     lsSet("abZoom", zoom); zeichne(); baueBand();
@@ -532,7 +578,7 @@ function zeichne() {
     }).join("")}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
-  inlinePos(); elPos(); mehrMarken();
+  inlinePos(); elPos(); mehrMarken(); a4Knopf();
   fmtZustand();
 }
 /* Formatknöpfe im Menüband an die aktuelle Auswahl anpassen (ohne das Band neu zu bauen) */
@@ -1605,6 +1651,8 @@ function binden() {
   // Handy: Tippen aufs Blatt klappt das Menüband wieder zu
   $("#abEditor").addEventListener("pointerdown", e => { if (bandAuf) { e.preventDefault(); e.stopPropagation(); bandAuf = false; layoutKlassen(); baueReiter(); } }, true);
   const seiten = $("#abSeiten");
+  $("#abA4").onclick = () => echtUmschalten();
+  $("#abA4").oncontextmenu = e => { e.preventDefault(); kalibrieren(() => echtUmschalten(true)); };
   seiten.addEventListener("pointerdown", e => {
     if (geteilt) return;
     const wz = e.target.closest(".ab-bs-wz button");
