@@ -49,7 +49,6 @@ const RF = [
   ["Giersch kann aus kleinsten unterirdischen Rhizomen neu austreiben.", 1],
   ["Bei der Bestäubung gelangt Pollen auf die Narbe.", 1],
   ["Pollen wird nur vom Wind übertragen.", 0, "Auch Tiere, z. B. Bienen, tragen Pollen von Blüte zu Blüte."],
-  ["Fast alle alten Sorten dürfen frei im Handel verkauft werden.", 0, "Nicht mehr zugelassene Sorten dürfen nicht mehr gehandelt werden."],
   ["Beim Okulieren darf man die Schnittflächen mit den Fingern berühren.", 0, "Nein, sonst droht eine Pilzinfektion."],
   ["Im Frühling blühende Stauden teilt man im Herbst.", 1],
   ["Steckhölzer der Johannisbeere schneidet man im Spätherbst.", 1],
@@ -57,6 +56,8 @@ const RF = [
   ["Aus den Kernen eines Apfels wächst immer derselbe Apfel.", 0, "Es entsteht ein Zufallssämling mit neu gemischten Eigenschaften."],
 ];
 const RFT = ["richtig", "falsch"];
+const waehle = (d, pool, n) => { if (d.modus !== "richtig") return mischen(pool).slice(0, n); const r = mischen(RF.filter(x => x[1]).map(x => x[0])), f = mischen(RF.filter(x => !x[1]).map(x => x[0])); const nf = Math.min(f.length, Math.round(n / 2)), nr = Math.min(r.length, n - nf); return mischen([...r.slice(0, nr), ...f.slice(0, n - nr)]); };
+
 
 const BEGRIFFE = [
   ["Ausläufer", "läuft unter- oder oberirdisch und bildet weit entfernt Tochterpflanzen"], ["Ableger", "legt sich auf den Boden ab und bewurzelt sich"],
@@ -64,7 +65,7 @@ const BEGRIFFE = [
   ["Steckholz", "ähnlich wie ein Steckling, stammt aber von einer holzigen Pflanze"], ["Brutzwiebel", "kleine Tochterzwiebel"],
   ["Unterlage", "unterer Teil eines veredelten Baums"], ["Edelsorte", "oberer Teil eines veredelten Baums"],
   ["Kallus", "Wundgewebe, aus dem Wurzeln entstehen"], ["Staude", "mehrjährige Pflanze mit Überwinterungsknospen"],
-  ["Samenfest", "aus den Samen wachsen wieder Pflanzen mit den Sorteneigenschaften"], ["Befruchtung", "ein Spermakern verschmilzt mit der Eizelle"]];
+  ["Samenfest", "aus den Samen wachsen wieder Pflanzen mit den Sorteneigenschaften"], ["Befruchtung", "der Kern aus dem Pollen verschmilzt mit der Eizelle"]];
 
 const TUETEN = [["Erbse", "Kleine Rheinländerin"], ["Gartenbohne", "Saxa"], ["Kürbis", "Hokkaido"], ["Zuckermais", "Bantam-Mais"]];
 
@@ -112,7 +113,7 @@ baustein("saatgut", {
     const nmax = NMAX[d.modus] || 14, n = Math.max(2, Math.min(nmax, +d.n || STD_N[d.modus] || 6));
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
-      if (!l.length || (nochmal && !d.fest)) l = mischen(pool).slice(0, n);
+      if (!l.length || (nochmal && !d.fest)) l = waehle(d, pool, n);
       else if (nochmal) l = mischen(l);
       else if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
       d.items = l; d.n = l.length;

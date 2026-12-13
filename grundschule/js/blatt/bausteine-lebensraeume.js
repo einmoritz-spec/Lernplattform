@@ -18,9 +18,7 @@ const TIER = n => TIERE.find(b => b[0] === n);
 const PROFIL = "bilder/schulgarten/lebensraeume/teichprofil-leer.png", PW = 1875, PH = 432;
 const ZONEN = [["Sumpfzone", .178], ["Flachwasserzone", .39], ["Tiefwasserzone", .60]];
 const RF = [
-  ["Ein Schulteich sollte mindestens 30 m² groß sein.", 1],
   ["Ein Schulteich braucht eine Mindesttiefe von 70 cm, damit auch im Winter unter dem Eis Platz für die Tiere bleibt.", 1],
-  ["Ein Schulteich sollte aus Sicherheitsgründen nicht tiefer als 100 cm sein.", 1],
   ["Der Teich sollte mindestens den halben Tag in der Sonne liegen.", 1],
   ["Ein Teich im tiefen Schatten unter Bäumen ist ideal.", 0, "Bäume werfen Schatten, stören mit Wurzeln und verlieren Laub. Der Teich braucht Sonne."],
   ["Goldfische gehören in einen naturnahen Schulteich.", 0, "Sie verdrängen wildlebende Tiere, fressen Wasserpflanzen und wühlen den Grund auf."],
@@ -28,9 +26,6 @@ const RF = [
   ["Für die Bepflanzung verwendet man einheimische Arten.", 1],
   ["Wasserpflanzen darf man in der Natur ausgraben.", 0, "Viele sind selten und geschützt. Pflanzen bekommt man von Nachbarn, Tauschbörsen oder aus dem Handel."],
   ["Auf die Teichfolie kommt gedüngte Gartenerde.", 0, "Es kommt Sand, Kies oder Rohboden darauf. Gedüngte Erde führt zur Algenblüte."],
-  ["Wasser wird erst nach dem Einsetzen der Pflanzen eingefüllt.", 1],
-  ["Die Hälfte der Biomasse sollte man jährlich aus dem Teich entfernen.", 1],
-  ["Ein Totholzstapel darf nicht höher als einen Meter sein.", 1],
   ["Über 1000 Käferarten sind auf Totholz angewiesen.", 1],
   ["Für eine Blumenwiese genügt es, nicht mehr zu mähen.", 0, "Der Boden muss abgemagert werden, zum Beispiel durch zweimal Mähen im Jahr und Entfernen des Heus."],
   ["Thuja und Kirschlorbeer sind gute Heckenpflanzen für den Schulgarten.", 0, "Nicht einheimische Arten sollte man vermeiden."],
@@ -41,6 +36,8 @@ const RF = [
   ["Ein Kalkschotterbeet braucht viel Dünger.", 0, "Wenig Nährstoffe lassen konkurrenzschwache Magerarten wachsen."],
 ];
 const RFT = ["richtig", "falsch"];
+const waehle = (d, pool, n) => { if (d.modus !== "richtig") return mischen(pool).slice(0, n); const r = mischen(RF.filter(x => x[1]).map(x => x[0])), f = mischen(RF.filter(x => !x[1]).map(x => x[0])); const nf = Math.min(f.length, Math.round(n / 2)), nr = Math.min(r.length, n - nf); return mischen([...r.slice(0, nr), ...f.slice(0, n - nr)]); };
+
 
 const MODI = [
   ["teichtiere", "Teichtiere benennen", "Wie heißt das Tier? Schreibe den Namen unter die Zeichnung.", "schreiben", "M4 12c4-6 12-6 16 0-4 6-12 6-16 0zM16 12h4"],
@@ -80,7 +77,7 @@ baustein("lebensraum", {
     const nmax = MIT_AUSWAHL.includes(d.modus) ? pool.length : 14, n = Math.max(2, Math.min(nmax, +d.n || STD_N[d.modus] || 6));
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
-      if (!l.length || (nochmal && !d.fest)) l = mischen(pool).slice(0, n);
+      if (!l.length || (nochmal && !d.fest)) l = waehle(d, pool, n);
       else if (nochmal) l = mischen(l);
       else if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
       d.items = l; d.n = l.length;

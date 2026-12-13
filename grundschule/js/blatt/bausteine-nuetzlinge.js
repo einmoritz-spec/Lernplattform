@@ -50,12 +50,13 @@ const RF = [
   ["Florfliegenkästen mit Holzwolle bieten ein Winterquartier.", 1],
 ];
 const RFT = ["richtig", "falsch"];
+const waehle = (d, pool, n) => { if (d.modus !== "richtig") return mischen(pool).slice(0, n); const r = mischen(RF.filter(x => x[1]).map(x => x[0])), f = mischen(RF.filter(x => !x[1]).map(x => x[0])); const nf = Math.min(f.length, Math.round(n / 2)), nr = Math.min(r.length, n - nf); return mischen([...r.slice(0, nr), ...f.slice(0, n - nr)]); };
+
 const BEGRIFFE = [
   ["Nützling", "Tier, das dem Gärtner hilft"], ["Biozid", "Mittel gegen Schädlinge, Pilze und Bakterien"],
   ["Ameisenlöwe", "Larve der Ameisenjungfer"], ["Neozoon", "Tier, das der Mensch bei uns eingeführt hat"],
-  ["Imago", "erwachsenes Insekt"], ["Exhaustor", "Gerät, mit dem man kleine Tiere einsaugt"],
-  ["Phytophag", "pflanzenfressend"], ["Strukturvielfalt", "viele verschiedene Verstecke und Nistplätze"],
-  ["Biotop", "Lebensraum von Tieren und Pflanzen"], ["Mesofauna", "Tiere bis 2 mm Körpergröße"]];
+  ["Exhaustor", "Gerät, mit dem man kleine Tiere einsaugt"], ["Biotop", "Lebensraum von Tieren und Pflanzen"],
+  ["Nisthilfe", "Ort, an dem Tiere wie Wildbienen oder Vögel ihr Nest bauen können"], ["Barberfalle", "Becher im Boden, der am Boden lebende Tiere fängt"]];
 /* Bilder: [Name, Datei, Breite/Höhe, Gruppe] – Fotos aus dem Handbuch S. 66, 121, 124; Zeichnungen aus Material 3.1 und 3.2 */
 const BD = "bilder/schulgarten/nuetzlinge/";
 const GRUPPEN = { nisthilfen: "Nisthilfen", neozoen: "Neue Tiere im Garten", ameisen: "Ameisenlöwe und Ameisenjungfer", boden: "Bodentiere: mit bloßem Auge", lupe: "Bodentiere: mit der Lupe", mikro: "Bodentiere: mit dem Mikroskop", geraete: "Geräte zum Fangen und Untersuchen" };
@@ -131,7 +132,7 @@ baustein("nuetzlinge", {
     const nmax = MIT_AUSWAHL.includes(d.modus) ? pool.length : 14, n = Math.max(2, Math.min(nmax, +d.n || STD_N[d.modus] || 6));
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
-      if (!l.length || (nochmal && !d.fest)) l = mischen(pool).slice(0, n);
+      if (!l.length || (nochmal && !d.fest)) l = waehle(d, pool, n);
       else if (nochmal) l = mischen(l);
       else if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
       d.items = l; d.n = l.length;

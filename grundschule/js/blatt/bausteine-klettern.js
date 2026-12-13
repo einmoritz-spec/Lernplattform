@@ -27,7 +27,6 @@ const BILD = n => BILDER.find(b => b[0] === n);
 const TIPI = ["Die Stangen am dünnen Ende durchbohren.", "Den Draht durch die Löcher führen und zu einem Ring verbinden.", "Die Stangen im Kreis aufstellen und die Stellen mit Hölzchen markieren.", "Das Gestell zur Seite stellen.", "An den Markierungen etwa 20 cm tiefe Löcher graben.", "Die Stangen in die Löcher stellen und die Löcher mit Erde füllen.", "Um jede Stange etwa 6 Bohnensamen 2 cm tief legen."];
 const RF = [
   ["Kletterpflanzen sind „Lichtjäger“.", 1],
-  ["Kletterpflanzen bilden deutlich weniger Festigungsgewebe als Gehölze.", 1],
   ["Alle Kletterpflanzen halten sich mit Ranken fest.", 0, "Es gibt Winder, Ranker, Haftkletterer, Spreizklimmer und Spaltenkletterer."],
   ["Eine Kürbisranke rollt sich nach einer Berührung nach etwa 10 Minuten ein.", 1],
   ["Efeu hält sich mit Haftwurzeln fest.", 1],
@@ -38,10 +37,15 @@ const RF = [
   ["Beim Bohnentipi legt man die Bohnensamen 20 cm tief.", 0, "Die Samen liegen etwa 2 cm tief, die Löcher für die Stangen sind etwa 20 cm tief."],
   ["Hölzer für einen Rosenbogen dürfen dauerhaft in der Erde stehen.", 0, "Sie sollen keinen dauerhaften Erdkontakt haben, sonst faulen sie."],
   ["Himbeeren und Brombeeren müssen angebunden werden.", 1],
-  ["Die Temperatur an einer bewachsenen und einer unbewachsenen Wand lässt sich vergleichen.", 1],
   ["Wandbegrünungen sind auch Lebensräume für Tiere.", 1],
+  ["Efeu klettert mit Ranken.", 0, "Efeu hält sich mit Haftwurzeln fest."],
+  ["Die Jungfernrebe hält sich mit Stacheln fest.", 0, "Sie klettert mit Haftscheiben."],
+  ["Die Stangenbohne braucht keine Kletterhilfe.", 0, "Sie windet sich an Stangen hoch, zum Beispiel am Bohnentipi."],
+  ["Kletterpflanzen wachsen vom Licht weg.", 0, "Sie sind „Lichtjäger“ und wachsen zum Licht."],
 ];
 const RFT = ["richtig", "falsch"];
+const waehle = (d, pool, n) => { if (d.modus !== "richtig") return mischen(pool).slice(0, n); const r = mischen(RF.filter(x => x[1]).map(x => x[0])), f = mischen(RF.filter(x => !x[1]).map(x => x[0])); const nf = Math.min(f.length, Math.round(n / 2)), nr = Math.min(r.length, n - nf); return mischen([...r.slice(0, nr), ...f.slice(0, n - nr)]); };
+
 
 const MODI = [
   ["strategie", "Wie klettert die Pflanze?", "Kreuze an: Wie klettert die Pflanze?", "ankreuzen", "M12 21V8M12 8c-3 0-5-2-5-5M12 14c3 0 5-2 5-5"],
@@ -83,7 +87,7 @@ baustein("klettern", {
     const nmax = MIT_AUSWAHL.includes(d.modus) ? pool.length : 14, n = Math.max(2, Math.min(nmax, +d.n || STD_N[d.modus] || 6));
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
-      if (!l.length || (nochmal && !d.fest)) l = mischen(pool).slice(0, n);
+      if (!l.length || (nochmal && !d.fest)) l = waehle(d, pool, n);
       else if (nochmal) l = mischen(l);
       else if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
       d.items = l; d.n = l.length;
