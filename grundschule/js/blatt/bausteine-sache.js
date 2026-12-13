@@ -5,7 +5,7 @@ const { satz, txt, txtBreite, S, FARBE, PT, r2, baustein, lineatur, LINEATUR } =
 const L = FARBE.loes;
 const g = (y, inner, x = 0) => `<g transform="translate(${r2(x)} ${r2(y)})">${inner}</g>`;
 const linArt = (d, c) => d.lin && LINEATUR[d.lin] ? d.lin : c.lin;
-const haken = (x, y) => `<path d="M${r2(x + .7)} ${r2(y + 2)}l1.1 1.2 2-2.6" fill="none" stroke="${L}" stroke-width=".5"/>`;
+const haken = (x, y, f = L) => `<path d="M${r2(x + .7)} ${r2(y + 2)}l1.1 1.2 2-2.6" fill="none" stroke="${f}" stroke-width=".5"/>`;
 const chip = (x, y, t, f, o) => { const w = txtBreite(t, o) + 5; return { svg: S.rect(x, y, w, 6.2, { fill: f, farbe: "none", rx: 3.1 }) + txt(x + 2.5, y + 4.4, t, { ...o, farbe: "#fff" }), w }; };
 
 /* =====================================================================
@@ -32,7 +32,7 @@ const VERSUCHE = {
 const TEILE = [["frage", "Frage", "#2d6cdf"], ["vermutung", "Vermutung", "#8b5cf6"], ["material", "Material", "#0e9384"], ["durchfuehrung", "Durchführung", "#d97706"], ["beobachtung", "Beobachtung", "#e5484d"], ["ergebnis", "Ergebnis", "#22a35a"]];
 const SATZ = { vermutung: "Ich vermute, dass …", beobachtung: "Ich sehe / Ich beobachte, dass …", ergebnis: "Ich habe herausgefunden, dass …" };
 baustein("forscherbogen", {
-  name: "Forscherbogen", kat: "sache", such: "versuch experiment protokoll vermutung beobachtung forscherkreislauf sachunterricht",
+  name: "Forscherbogen", kat: "sache", beispiel: true, such: "versuch experiment protokoll vermutung beobachtung forscherkreislauf sachunterricht",
   ic: "M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7 15h10",
   neu: () => ({ anw: "Forsche und schreibe auf.", versuch: "schwimmen", modus: "tabelle", teile: TEILE.map(t => t[0]), hilfen: true, wortspeicher: true, kreislauf: true, frageEigen: "", materialEigen: "" }),
   anw: "Forsche und schreibe auf.",
@@ -65,12 +65,18 @@ baustein("forscherbogen", {
       svg += S.rect(0, y, dw, 2 * zh, { fill: "#eef1f4", d: .3 }) + txt(2, y + zh + 2, "Gegenstand", { ...o, size: c.size * .85, b: true });
       [["Vermutung", "#8b5cf6"], ["Beobachtung", "#e5484d"]].forEach(([n, f], k) => { const x0 = dw + k * 2 * sw; svg += S.rect(x0, y, 2 * sw, zh, { fill: "#eef1f4", d: .3 }) + txt(x0 + sw, y + 5.6, n, { ...o, size: c.size * .8, b: true, anchor: "mitte", farbe: f }); v.spalten.forEach((s, j) => { svg += S.rect(x0 + j * sw, y + zh, sw, zh, { fill: "#f6f8fa", d: .3 }) + txt(x0 + j * sw + sw / 2, y + zh + 5.4, s, { ...o, size: c.size * .7, anchor: "mitte" }); }); });
       y += 2 * zh;
-      v.dinge.forEach(([n, l]) => {
+      // Kreuzchen direkt in die Felder – keine zusätzlichen Kästchen; „Beispiel“: erste Zeile mit Vermutung und Beobachtung ausgefüllt
+      v.dinge.forEach(([n, l], i) => {
         svg += S.rect(0, y, dw, zh, { d: .3 }) + txt(2, y + 5.6, n, { ...o, size: c.size * .9 });
-        for (let k = 0; k < 4; k++) { svg += S.rect(dw + k * sw, y, sw, zh, { d: .3 }) + S.rect(dw + k * sw + sw / 2 - 2, y + 2, 4, 4, { d: .3, rx: .5 }); if (c.loes && k >= 2 && k - 2 === l) svg += haken(dw + k * sw + sw / 2 - 2, y + 2); }
+        for (let k = 0; k < 4; k++) {
+          svg += S.rect(dw + k * sw, y, sw, zh, { d: .3 });
+          const mx = dw + k * sw + sw / 2, my = y + zh / 2, kreuz = f => `<path d="M${r2(mx - 1.6)} ${r2(my - 1.6)}l3.2 3.2m0 -3.2l-3.2 3.2" fill="none" stroke="${f}" stroke-width=".55" stroke-linecap="round"/>`;
+          if (c.beispiel && i === 0 && (k === l || k - 2 === l)) svg += kreuz(FARBE.tinte);
+          else if (c.loes && k >= 2 && k - 2 === l) svg += kreuz(L);
+        }
         y += zh;
       });
-      for (let k = 0; k < 2; k++) { svg += S.rect(0, y, dw, zh, { d: .3 }); for (let j = 0; j < 4; j++) svg += S.rect(dw + j * sw, y, sw, zh, { d: .3 }) + S.rect(dw + j * sw + sw / 2 - 2, y + 2, 4, 4, { d: .3, rx: .5 }); y += zh; }
+      for (let k = 0; k < 2; k++) { svg += S.rect(0, y, dw, zh, { d: .3 }); for (let j = 0; j < 4; j++) svg += S.rect(dw + j * sw, y, sw, zh, { d: .3 }); y += zh; }
       y += 5; br.push(y - 1);
       kopf("ergebnis"); lin(2, SATZ.ergebnis, v.ergebnis); br.push(y - 1);
     } else {

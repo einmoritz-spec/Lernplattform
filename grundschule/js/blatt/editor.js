@@ -468,12 +468,21 @@ function auswahlFelder() {
   const def = B[b.typ];
   const vorne = def.anw !== undefined ? [{ t: "anw" }] : [];
   if (def.stufen) vorne.push({ t: "stufe" });
+  if (hatBeispiel(b)) vorne.push({ t: "an", k: "bsp", l: "Erstes als Beispiel ausfüllen" });
   const hinten = def.umbruch ? [] : [{ t: "breite" }];
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
   // Bausteine mit Schreiblinien, aber ohne eigenes Lineatur-Feld: Feld ergänzen
   if (!def.f.some(f => f.t === "lin") && L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes(`data-lin="${b.id}"`)))) hinten.unshift({ t: "lin", k: "lin", l: "Lineatur" });
   return { d: b, istB: true, titel: def.name, def, alle: [...vorne, ...def.f.filter(f => !f.t || f.t !== "suche" || app.aufgabenListe), ...hinten] };
+}
+/* Gibt es eine Lösung, die als Beispiel dienen kann? (Lösungsfassung zeichnet etwas in Lösungsfarbe) */
+const bspCache = new Map();
+function hatBeispiel(b) {
+  const def = B[b.typ]; if (!def || def.umbruch) return false; if (def.beispiel) return true;
+  const { bsp, id, ...rest } = b, key = JSON.stringify(rest);
+  if (!bspCache.has(key)) { let ja = false; try { const Lx = layout({ ...doc, bs: [{ ...rest, id: "bsp" }], frei: [] }, { loes: true }); ja = Lx.seiten.some(p => p.stuecke.some(st => (st.r.svg || "").toLowerCase().includes(AB.FARBE.loes.toLowerCase()))); } catch {} if (bspCache.size > 200) bspCache.clear(); bspCache.set(key, ja); }
+  return bspCache.get(key);
 }
 /* Zahlenfeld: Maße (mm) als Schieber mit Zahlfeld, sonst Plus/Minus */
 function zahlFeld(f, id, wert, lab) {
@@ -586,7 +595,7 @@ function panelZeigen() {
   if (!def) h = eigKopf(A.frei ? IC.bild : IC.ueberschrift, A.titel, A.frei ? "frei auf der Seite" : "oben auf dem Blatt") + `<div class="ab-eig-inhalt">${abschn("", felder(A.alle, d, "b"))}</div>`
     + (A.frei ? `<div class="ab-eig-fuss"><span></span><button class="ab-ik" data-a="freiweg" data-tip="Löschen (Entf)">${IC.muell}</button></div>` : "");
   else {
-    const aufg = A.alle.filter(f => f.t === "anw" || f.t === "stufe");
+    const aufg = A.alle.filter(f => f.t === "anw" || f.t === "stufe" || f.k === "bsp");
     const darst = A.alle.filter(f => DARST_T.has(f.t) || f.k === "lhAus" || f.a === "freiMachen");
     const inhalt = A.alle.filter(f => !aufg.includes(f) && !darst.includes(f) && f.t !== "wuerfel");
     const vis = inhalt.filter(sicht), offen = panelMehr.has(d.typ);

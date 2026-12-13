@@ -215,6 +215,7 @@ baustein("sachaufgabe", {
       }
       y += 3; br.push(y - 1);
     });
+    if (br.length > 1) svg += `<rect data-bsp="1" x="0" y="0" width="${r2(c.w)}" height="${r2(br[0])}" fill="none" stroke="none"/>`; // Beispiel = ganze erste Sachaufgabe
     return { h: Math.max(0, y - 3), svg, br };
   },
 });
