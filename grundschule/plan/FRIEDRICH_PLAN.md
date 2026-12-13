@@ -6,7 +6,7 @@ Bisher je Beitrag nur Zusammenfassung, Material, Themen (`daten/zeitschriften.js
 ## Entscheidungen
 
 - Inhalte werden extrahiert und in der App gebaut und dargestellt, wie beim Spielleitertool (kein Paket-Import, keine Anmeldung).
-- Voraussetzung: Repo privat, bevor Volltexte/Bilder gepusht werden.
+- Pushen ist ausdrücklich erlaubt, auch wenn das Repo öffentlich ist.
 - PDFs lädt Moritz in Schüben im Chat hoch.
 - Reihenfolge: Pilot GM 79 „Legen mit Köpfchen“ → Grundschule Mathematik komplett → danach GD, GS, FM.
 
@@ -62,7 +62,6 @@ Mehrere Hefte parallel mit Sonnet-Agents, danach Prüfung jedes Hefts.
 
 ## Schritte
 
-- [ ] 0. Repo privat (Moritz) – Inhalte werden erst danach gepusht
 - [x] 1. App: Artikel-Pop-up mit Volltext, Kästen, Bildern, Lupe, ←/→ durchs Heft, Volltextsuche (Galerie offen)
 - [x] 2. Pilot GM 70 → Screenshots an Moritz
 - [ ] 3. GM 70–90 in Schüben (3–5 Hefte)
