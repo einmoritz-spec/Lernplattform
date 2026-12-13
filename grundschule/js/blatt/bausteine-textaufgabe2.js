@@ -34,6 +34,12 @@ baustein("wissen", {
       if (d.rechnung !== false) {
         const rr = [];
         K[5].forEach((z, i) => { if (i) rr.push({ nl: true }); else rr.push({ t: "Rechnung: ", b: true }); rr.push({ t: z }); });
+        if (K[7]) {
+          inner += txt(ix + pad, y + h + 1.5 + size * .38, "Pfeilbild:", { fam, size, b: true });
+          const pb = AB.taPfeil(K[7].art, iw2, { ...K[7], size: size * .95, fam, zeigen: true });
+          inner += S.g(ix + pad, y + h + 3 + size * .45, pb.svg); h += size * .45 + 3 + pb.h;
+          rr.splice(0, rr.length); K[5].forEach((z, i) => { if (i) rr.push({ nl: true }); rr.push({ t: z }); });
+        }
         if (K[5].length) { const r = satz(rr, { w: iw2, size, fam, align: "links", x0: ix + pad, y0: y + h + 1.5 }); inner += r.svg; h += r.h + 1.5; }
         const an = satz([{ t: "Antwort: ", b: true }, { t: K[6] }], { w: iw2, size, fam, align: "links", x0: ix + pad, y0: y + h + 1.5 });
         inner += an.svg; h += an.h + 1.5;
@@ -76,6 +82,20 @@ baustein("fit", {
         const z = satz((rich ? "✓ " : "☐ ") + o, { w: w - 6, size, fam, align: "links", x0: x0 + 4, y0: y, farbe: rich ? FARBE.loes : undefined });
         svg += z.svg; y += z.h + .8;
       });
+      if (art === "kreuzkette") opt.forEach(([werte, ops], k) => {
+        const rich = c.loes && ok.includes(k), kw = w - 9;
+        const pb = AB.taPfeil("kette", kw, { n: werte.length, werte, ops, size: size * .9, fam, zeigen: true });
+        svg += S.g(x0 + 9, y, pb.svg);
+        const by = y + pb.mitte;
+        svg += S.rect(x0, by - 3, 6, 6, { d: .35, farbe: FARBE.tinte, rx: .5 });
+        if (rich) svg += `<path d="M${x0 + 1.1} ${by}l1.7 1.9 3.3-4.2" fill="none" stroke="${FARBE.loes}" stroke-width=".7" stroke-linecap="round"/>`;
+        y += pb.h + 1.5;
+      });
+      if (art === "strahl") {
+        const pb = AB.taPfeil("strahl", w, { ...opt, size, fam, loes: c.loes });
+        svg += txt(x0, y + size * .38 + 1, "Pfeilbild:", { fam, size: size * .9 }); y += size * .5 + 3;
+        svg += S.g(x0, y, pb.svg); y += pb.h + 1;
+      }
       if (art === "zuordnung") opt.forEach((o, k) => {
         const z = satz(o, { w: w - 22, size, fam, align: "links", x0: x0 + 4, y0: y });
         svg += z.svg + S.rect(c.w - 12, y + .4, 9, Math.max(7, z.h - .8), { d: .3, rx: 1 });
@@ -84,13 +104,12 @@ baustein("fit", {
       });
       if (art === "info" && c.loes && loes) { const z = satz(loes, { w: w - 4, size: size * .9, fam, align: "links", x0: x0 + 4, y0: y, farbe: FARBE.loes }); svg += z.svg; y += z.h + 1; }
       if (art === "kreuz" && c.loes && loes) { const z = satz(loes, { w: w - 4, size: size * .9, fam, align: "links", x0: x0 + 4, y0: y, farbe: FARBE.loes }); svg += z.svg; y += z.h + 1; }
-      if (art === "feld" || art === "pfeil") {
+      if (art === "feld") {
         if (d.rechenfelder === false && art === "feld") { y += 1; return; }
         let h = hoehe || 30, sol = null;
         y += 1;
         if (c.loes && loes) { sol = satz(zeilen(loes.replace(/ \| /g, "\n")), { w: c.w - x0 - 6, size: size * .9, fam, align: "links", x0: x0 + 3, y0: y + 2.5, farbe: FARBE.loes }); h = Math.max(h, sol.h + 6); }
-        if (art === "feld") svg += S.karo(x0, y, c.w - x0, h, 5, { farbe: "#c9d2db", d: .18 }) + S.rect(x0, y, c.w - x0, h, { d: .25, farbe: "#c9d2db" });
-        else svg += S.g(x0, y, AB.taPfeil(c.w - x0, h, { kaesten: 4 }));
+        svg += S.karo(x0, y, c.w - x0, h, 5, { farbe: "#c9d2db", d: .18 }) + S.rect(x0, y, c.w - x0, h, { d: .25, farbe: "#c9d2db" });
         if (sol) svg += sol.svg;
         y += h + 2;
       }
@@ -125,7 +144,8 @@ AB.B.wissen.word = async (d, c, W) => {
   if (d.beispiel !== false) {
     inh.push(W.p([{ t: "Beispiel: ", b: true }, { t: K[4] }], { vor: 2 }));
     if (d.rechnung !== false) {
-      K[5].forEach((z, i) => inh.push(W.p(i ? [{ t: z }] : [{ t: "Rechnung: ", b: true }, { t: z }])));
+      if (K[7]) { const pb = AB.taPfeil(K[7].art, c.w - 12, { ...K[7], size: c.size * .95, fam: c.fam, zeigen: true }); inh.push(W.p([{ t: "Pfeilbild:", b: true }], { vor: 1 }), await W.bild(pb.svg, c.w - 12, pb.h)); }
+      K[5].forEach((z, i) => inh.push(W.p(i || K[7] ? [{ t: z }] : [{ t: "Rechnung: ", b: true }, { t: z }])));
       inh.push(W.p([{ t: "Antwort: ", b: true }, { t: K[6] }]));
     }
   }
@@ -140,11 +160,16 @@ AB.B.fit.word = async (d, c, W) => {
     if (art === "kreuz") opt.forEach((o, k) => { const r = c.loes && ok.includes(k); out.push(W.p([{ t: r ? "☑ " : "☐ ", font: "Segoe UI Symbol", farbe: r ? FARBE.loes : undefined }, { t: o, loes: r ? "1" : undefined }], { einzug: 6 })); });
     if (art === "zuordnung") opt.forEach((o, k) => out.push(W.p([{ t: o + "   [ " }, { t: c.loes && ok[k] ? ok[k] : "   ", loes: c.loes && ok[k] ? "1" : undefined }, { t: " ]" }], { einzug: 6 })));
     if ((art === "info" || art === "kreuz") && c.loes && loes) out.push(W.p([{ t: loes, loes: "1" }], { einzug: 6 }));
-    if (art === "feld" || art === "pfeil") {
+    if (art === "kreuzkette") for (const [k, [werte, ops]] of opt.entries()) {
+      const r = c.loes && ok.includes(k), kw = c.w - 14, pb = AB.taPfeil("kette", kw, { n: werte.length, werte, ops, size: c.size * .9, fam: c.fam, zeigen: true });
+      out.push(W.tab([[{ inhalt: [W.p([{ t: r ? "☑" : "☐", font: "Segoe UI Symbol", farbe: r ? FARBE.loes : undefined }])] }, { inhalt: [await W.bild(pb.svg, kw, pb.h)] }]], { breite: c.w, spalten: [12, c.w - 12] }));
+    }
+    if (art === "strahl") { const pb = AB.taPfeil("strahl", c.w - 6, { ...opt, size: c.size, fam: c.fam, loes: c.loes }); out.push(W.p("Pfeilbild:", { einzug: 6 }), await W.bild(pb.svg, c.w - 6, pb.h)); }
+    if (art === "feld") {
       if (c.loes && loes) loes.split(" | ").forEach(z => out.push(W.p([{ t: z, loes: "1" }], { einzug: 6 })));
-      if (d.rechenfelder !== false || art === "pfeil") {
+      if (d.rechenfelder !== false) {
         const h = hoehe || 30, w = c.w;
-        const svg = art === "feld" ? S.karo(0, 0, w, h, 5, { farbe: "#c9d2db", d: .18 }) + S.rect(0, 0, w, h, { d: .25, farbe: "#c9d2db" }) : S.g(0, 0, AB.taPfeil(w, h, { kaesten: 4 }));
+        const svg = S.karo(0, 0, w, h, 5, { farbe: "#c9d2db", d: .18 }) + S.rect(0, 0, w, h, { d: .25, farbe: "#c9d2db" });
         out.push(await W.bild(svg, w, h));
       }
     }
