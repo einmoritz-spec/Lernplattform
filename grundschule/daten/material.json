@@ -1,0 +1,34 @@
+{
+ "1.1": {
+  "titel": "Wir bestimmen die Bodenart",
+  "bild": "bilder/material/lkbm-1.1.png"
+ },
+ "1.2": {
+  "titel": "Schlämmprobe",
+  "bild": "bilder/material/lkbm-1.2.png"
+ },
+ "1.3": {
+  "titel": "Bodenwassergehalt",
+  "bild": "bilder/material/lkbm-1.3.png"
+ },
+ "1.4": {
+  "titel": "Humusgehalt und Humusform",
+  "bild": "bilder/material/lkbm-1.4.png"
+ },
+ "1.5": {
+  "titel": "Krümelstabilität",
+  "bild": "bilder/material/lkbm-1.5.png"
+ },
+ "1.16": {
+  "titel": "Biologisch abbaubar?",
+  "bild": "bilder/material/lkbm-1.16.png"
+ },
+ "1.17": {
+  "titel": "Was machen Asseln im Kompost?",
+  "bild": "bilder/material/lkbm-1.17.png"
+ },
+ "1.18": {
+  "titel": "Recyclingspezialisten bei der Arbeit",
+  "bild": "bilder/material/lkbm-1.18.png"
+ }
+}

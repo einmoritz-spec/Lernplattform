@@ -90,6 +90,7 @@ async function laden() {
         text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l])].join(" ") };
   }
   for (const t of idx) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
+  try { Z.mat = await fetch("daten/material.json").then(r => r.json()); } catch { Z.mat = {}; }
   try { Z.lit = await fetch("daten/literatur.json").then(r => r.json()); } catch { Z.lit = []; }
   try { Z.hefte = await fetch("daten/zeitschriften.json").then(r => r.json()); } catch { Z.hefte = []; }
   for (const h of Z.hefte) for (const a of h.artikel) { a.heft = h; for (const t of a.themen) (Z.zsThema[t] ||= []).push(a); }
@@ -264,6 +265,13 @@ async function zeigeThema(fach, id) {
       (k || karten).appendChild(n);
     });
     box.replaceWith(karten);
+  });
+  $$('.abschnitt[data-key="versuche"] .versuch').forEach(k => {
+    const ref = k.querySelector('.quelle[data-buch^="lkbm|"]')?.dataset.buch.split("|")[1];
+    if (!ref || !Z.mat?.[ref]) return;
+    const b = document.createElement("button"); b.className = "mat-blatt"; b.dataset.matblatt = ref;
+    b.innerHTML = ICON.blatt + "Original im Arbeitsblatt"; b.dataset.tip = "Originalseite unverändert als Arbeitsblatt öffnen";
+    k.appendChild(b);
   });
   $$(".bilder figure").forEach(f => {
     f.onclick = () => lupe(f.querySelector("img").src, f.querySelector("figcaption")?.textContent);
@@ -475,6 +483,22 @@ async function buchOeffne(id, ref) {
   if (datei) { window.open(URL.createObjectURL(datei) + "#page=" + buchSeite(b, ref), "_blank"); return; }
   if (b.drive) { window.open(`https://drive.google.com/file/d/${b.drive}/view`, "_blank", "noopener"); return; }
   infoAuf(); $("#infoInhalt").querySelector("#literatur")?.scrollIntoView();
+}
+/* Originalseite des Materials unverändert (300 dpi) als einseitiges Arbeitsblatt */
+async function matBlatt(ref, knopf) {
+  const m = Z.mat?.[ref]; if (!m) return;
+  if (knopf) knopf.disabled = true;
+  try {
+    await blattKern();
+    const blob = await fetch(m.bild).then(r => r.blob());
+    const src = await new Promise(ok => { const f = new FileReader(); f.onload = () => ok(f.result); f.readAsDataURL(blob); });
+    const dim = await new Promise(ok => { const i = new Image(); i.onload = () => ok(i.naturalHeight / i.naturalWidth); i.src = src; });
+    const doc = ABSpeicher.leer(m.titel);
+    Object.assign(doc.s, { titel: "", kopf: { name: false, datum: false, klasse: false, nr: false }, rand: 4, nummern: false, seitenzahl: false });
+    doc.bs = [{ id: Math.random().toString(36).slice(2, 10), typ: "bild", src, ratio: dim, breite: 100, align: "mitte", rahmen: false, unter: "" }];
+    const d = await ABSpeicher.neu(doc);
+    location.hash = "#/arbeitsblatt/" + d.id;
+  } catch (e) { console.error(e); if (knopf) knopf.disabled = false; }
 }
 function literaturHtml() {
   const l = (Z.lit || []);
@@ -887,6 +911,8 @@ function binden() {
     if (zh) { e.preventDefault(); e.stopPropagation(); const [hid, sei] = zh.dataset.zsheft.split("|"); zsOeffne(hid, sei); return; }
     const zs = e.target.closest("[data-zs]");
     if (zs && (!e.target.closest("a") || e.target.closest("a").dataset.zs)) { $("#suche").hidden = true; e.preventDefault(); const [hid, sei] = zs.dataset.zs.split("|"); zsZeige(hid, sei); return; }
+    const mb = e.target.closest("[data-matblatt]");
+    if (mb) { e.preventDefault(); e.stopPropagation(); matBlatt(mb.dataset.matblatt, mb); return; }
     const bu = e.target.closest("[data-buch]");
     if (bu) { e.preventDefault(); e.stopPropagation(); const [bid, ref] = bu.dataset.buch.split("|"); buchOeffne(bid, ref); return; }
     const pdf = e.target.closest("[data-pdf]");
