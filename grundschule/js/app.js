@@ -270,7 +270,7 @@ async function zeigeThema(fach, id) {
     const ref = k.querySelector('.quelle[data-buch^="lkbm|"]')?.dataset.buch.split("|")[1];
     if (!ref || !Z.mat?.[ref]) return;
     const b = document.createElement("button"); b.className = "mat-blatt"; b.dataset.matblatt = ref;
-    b.innerHTML = ICON.blatt + "Original im Arbeitsblatt"; b.dataset.tip = "Originalseite unverändert als Arbeitsblatt öffnen";
+    b.innerHTML = ICON.blatt + "Original öffnen"; b.dataset.tip = "Originalseite als Pop-up, PDF speichern";
     k.appendChild(b);
   });
   $$(".bilder figure").forEach(f => {
@@ -484,21 +484,26 @@ async function buchOeffne(id, ref) {
   if (b.drive) { window.open(`https://drive.google.com/file/d/${b.drive}/view`, "_blank", "noopener"); return; }
   infoAuf(); $("#infoInhalt").querySelector("#literatur")?.scrollIntoView();
 }
-/* Originalseite des Materials unverändert (300 dpi) als einseitiges Arbeitsblatt */
-async function matBlatt(ref, knopf) {
+/* Originalseite des Materials als Pop-up: nur diese Seite, als PDF speichern oder drucken */
+function matBlatt(ref) {
   const m = Z.mat?.[ref]; if (!m) return;
-  if (knopf) knopf.disabled = true;
-  try {
-    await blattKern();
-    const blob = await fetch(m.bild).then(r => r.blob());
-    const src = await new Promise(ok => { const f = new FileReader(); f.onload = () => ok(f.result); f.readAsDataURL(blob); });
-    const dim = await new Promise(ok => { const i = new Image(); i.onload = () => ok(i.naturalHeight / i.naturalWidth); i.src = src; });
-    const doc = ABSpeicher.leer(m.titel);
-    Object.assign(doc.s, { titel: "", kopf: { name: false, datum: false, klasse: false, nr: false }, rand: 4, nummern: false, seitenzahl: false });
-    doc.bs = [{ id: Math.random().toString(36).slice(2, 10), typ: "bild", src, ratio: dim, breite: 100, align: "mitte", rahmen: false, unter: "" }];
-    const d = await ABSpeicher.neu(doc);
-    location.hash = "#/arbeitsblatt/" + d.id;
-  } catch (e) { console.error(e); if (knopf) knopf.disabled = false; }
+  const pdf = m.bild.replace(/\.png$/, ".pdf"), name = `Material ${ref} – ${m.titel}.pdf`.replace(/[?:"*<>|\/]/g, "");
+  $("#matPop")?.remove();
+  const el = document.createElement("div"); el.className = "mat-pop"; el.id = "matPop";
+  el.innerHTML = `<div class="mat-box"><div class="mat-kopf"><b>Material ${esc(ref)} · ${esc(m.titel)}</b>
+    <a class="knopf" href="${esc(pdf)}" download="${esc(name)}">${ICON.runter || ""}PDF speichern</a>
+    <button class="knopf" id="matDruck">${ICON.blatt}Drucken</button><button class="mat-zu" aria-label="Schließen">×</button></div>
+    <div class="mat-seite"><img src="${esc(m.bild)}" alt="${esc(m.titel)}"></div></div>`;
+  document.body.appendChild(el);
+  const zu = () => { el.remove(); document.removeEventListener("keydown", esc_, true); };
+  const esc_ = e => { if (e.key === "Escape") { e.stopPropagation(); zu(); } };
+  document.addEventListener("keydown", esc_, true);
+  el.onclick = e => { if (e.target === el || e.target.closest(".mat-zu")) zu(); };
+  $("#matDruck", el).onclick = () => {
+    const f = document.createElement("iframe"); f.style.cssText = "position:fixed;width:0;height:0;border:0;right:0;bottom:0";
+    f.src = pdf; f.onload = () => { try { f.contentWindow.focus(); f.contentWindow.print(); } catch { window.open(pdf, "_blank"); } setTimeout(() => f.remove(), 60000); };
+    document.body.appendChild(f);
+  };
 }
 function literaturHtml() {
   const l = (Z.lit || []);
@@ -912,7 +917,7 @@ function binden() {
     const zs = e.target.closest("[data-zs]");
     if (zs && (!e.target.closest("a") || e.target.closest("a").dataset.zs)) { $("#suche").hidden = true; e.preventDefault(); const [hid, sei] = zs.dataset.zs.split("|"); zsZeige(hid, sei); return; }
     const mb = e.target.closest("[data-matblatt]");
-    if (mb) { e.preventDefault(); e.stopPropagation(); matBlatt(mb.dataset.matblatt, mb); return; }
+    if (mb) { e.preventDefault(); e.stopPropagation(); matBlatt(mb.dataset.matblatt); return; }
     const bu = e.target.closest("[data-buch]");
     if (bu) { e.preventDefault(); e.stopPropagation(); const [bid, ref] = bu.dataset.buch.split("|"); buchOeffne(bid, ref); return; }
     const pdf = e.target.closest("[data-pdf]");
