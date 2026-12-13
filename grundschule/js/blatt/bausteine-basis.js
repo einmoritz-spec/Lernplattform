@@ -251,6 +251,14 @@ baustein("richtigfalsch", {
   },
 });
 
+AB.B.richtigfalsch.word = (d, c, W) => {
+  const items = zeilen(d.text).map(z => { const m = /^(.*?)\s*=\s*([rf])\s*$/i.exec(z); return m ? { t: m[1], r: m[2].toLowerCase() === "r" } : { t: z, r: null }; });
+  const kb = an => [W.p([{ t: c.loes && an ? "☒" : "☐", font: "Segoe UI Symbol", size: c.size * 1.15, farbe: c.loes && an ? FARBE.loes : undefined }], { align: "mitte" })];
+  const klein = t => [W.p([{ t, grau: true, size: c.size * .75 }], { align: "mitte" })];
+  return [W.tab([[{ inhalt: [W.p("")] }, { inhalt: klein("richtig") }, { inhalt: klein("falsch") }], ...items.map(it => [{ inhalt: W.text(it.t) }, { inhalt: kb(it.r === true) }, { inhalt: kb(it.r === false) }])],
+    { breite: c.w, spalten: [c.w - 36, 18, 18], linien: true, zeilenH: 8 })];
+};
+
 /* ---------- Ankreuzen (Auswahl) ---------- */
 baustein("auswahl", {
   name: "Ankreuzen", kat: "quiz", ic: "M4 5h4v4H4zM4 15h4v4H4zM11 7h9M11 17h9M5 16l2 2",
