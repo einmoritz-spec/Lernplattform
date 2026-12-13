@@ -571,7 +571,31 @@ const r2 = n => Math.round(n * 100) / 100;
 function griffe(b) {
   const pos = b.pos || "links", f = bruch(b);
   const l = pos === "rechts" || pos === "mitte" || f > .999, r = pos !== "rechts" || f > .999;
-  return (l ? `<span class="ab-rand links" data-rand="l"></span>` : "") + (r ? `<span class="ab-rand rechts" data-rand="r"></span>` : "");
+  const sk = AB.skFaktor(b), tip = `Ziehen: Inhalt größer oder kleiner${sk !== 1 ? " · Doppelklick: 100 %" : ""}`;
+  return (l ? `<span class="ab-rand links" data-rand="l"></span>` : "") + (r ? `<span class="ab-rand rechts" data-rand="r"></span>` : "")
+    + `<span class="ab-ecke links" data-ecke="l" data-tip="${tip}"></span><span class="ab-ecke rechts" data-ecke="r" data-tip="${tip}"></span>${sk !== 1 ? `<span class="ab-sk-wert">${Math.round(sk * 100)} %</span>` : ""}`;
+}
+/* Ecke ziehen: Inhalt gleichmäßig skalieren (Abstände wachsen und schrumpfen mit, die Anordnung passt sich an) */
+function eckeZiehen(ev, id, seite) {
+  ev.preventDefault(); ev.stopPropagation();
+  const b = doc.bs.find(x => x.id === id); if (!b) return;
+  const r = ev.target.closest(".ab-bs").getBoundingClientRect(), sk0 = AB.skFaktor(b), x0 = ev.clientX, y0 = ev.clientY;
+  merken();
+  const label = document.createElement("div"); label.className = "ab-geist"; document.body.appendChild(label);
+  document.body.classList.add("ab-zieht-ecke");
+  const mv = m => {
+    const dx = (m.clientX - x0) * (seite === "r" ? 1 : -1), dy = m.clientY - y0;
+    let sk = sk0 * (1 + (dx / r.width + dy / Math.max(40, r.height)) / 2);
+    sk = Math.max(.3, Math.min(2, sk));
+    const schnapp = [1, .75, .5].find(v => Math.abs(v - sk) < .025); if (schnapp) sk = schnapp;
+    sk = Math.round(sk * 100) / 100;
+    if (sk === 1) delete b.sk; else b.sk = sk;
+    label.textContent = Math.round(sk * 100) + " %";
+    label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
+    planeRender();
+  };
+  const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); label.remove(); document.body.classList.remove("ab-zieht-ecke"); geaendert(true); };
+  document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
 }
 const RASTER = [1, .75, 2 / 3, .5, 1 / 3, .25];
 function randZiehen(ev, id, seite) {
@@ -1587,6 +1611,8 @@ function binden() {
     if (wz) return;
     const fr = e.target.closest(".ab-frei");
     if (fr) { const f = doc.frei.find(x => x.id === fr.dataset.frei); if (wahlFrei !== f.id) { wahlFrei = f.id; wahl = null; zeigeEig(); $$(".ab-frei").forEach(el => el.classList.toggle("gewaehlt", el.dataset.frei === f.id)); $$(".ab-bs.gewaehlt").forEach(el => el.classList.remove("gewaehlt")); } freiZiehen(e, f, e.target.closest(".ab-griff") ? "groesse" : "ort"); return; }
+    const ecke = e.target.closest(".ab-ecke");
+    if (ecke) { eckeZiehen(e, ecke.closest(".ab-bs").dataset.id, ecke.dataset.ecke); return; }
     const rand = e.target.closest(".ab-rand");
     if (rand) { randZiehen(e, rand.closest(".ab-bs").dataset.id, rand.dataset.rand); return; }
     if (e.target.closest(".ab-kopfwahl")) { if (!e.target.closest(".ab-bs-wz")) { if (wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } setTimeout(() => feldFokus("titel")); } return; }
@@ -1630,7 +1656,9 @@ function binden() {
     const id = bt.closest(".ab-bs").dataset.id, a = bt.dataset.a;
     if (a === "hoch") verschiebe(id, -1); else if (a === "runter") verschiebe(id, 1); else if (a === "kopie") dupliziere(id); else if (a === "weg") entferne(id);
   });
-  seiten.addEventListener("dblclick", e => { const bs = e.target.closest(".ab-bs"); if (!bs) return; const f = $("#abEig .ab-ce, #abEig textarea, #abEig input[type=text]"); f?.focus(); if (f?.select) f.select(); else if (f) { const r = document.createRange(); r.selectNodeContents(f); getSelection().removeAllRanges(); getSelection().addRange(r); } });
+  seiten.addEventListener("dblclick", e => {
+    const ecke = e.target.closest(".ab-ecke");
+    if (ecke) { const b = doc.bs.find(x => x.id === ecke.closest(".ab-bs").dataset.id); if (b?.sk) { merken(); delete b.sk; geaendert(true); } return; } const bs = e.target.closest(".ab-bs"); if (!bs) return; const f = $("#abEig .ab-ce, #abEig textarea, #abEig input[type=text]"); f?.focus(); if (f?.select) f.select(); else if (f) { const r = document.createRange(); r.selectNodeContents(f); getSelection().removeAllRanges(); getSelection().addRange(r); } });
   $("#abMitte").addEventListener("pointerdown", e => { if (e.target.id === "abMitte" && (wahl || wahlFrei)) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } });
   if (!tastenAn) { document.addEventListener("keydown", tasten, true); window.addEventListener("resize", groesse); tastenAn = true; }
 }

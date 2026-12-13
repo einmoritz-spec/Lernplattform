@@ -218,6 +218,7 @@ let TX = null;
 const txStart = (b, def) => { TX = { b, def, ov: b.tx || {}, n: 0, info: [], meta: null }; };
 const txEnde = () => { const t = TX; TX = null; return t ? { info: t.info } : null; };
 const txMeta = m => { if (TX) TX.meta = m; };
+const txN = () => TX ? TX.n : 0;
 // Zahlen, die zusammenhängen oder aus einem Muster kommen, dürfen nicht einzeln geändert werden
 const ZUSAMMEN = new Set(["zahlenmauer", "rechendreieck", "zahlenhaus", "zauberdreieck", "zauberquadrat", "rechenquadrat", "malplushaus", "zahlenkette", "rechenschlange", "zahlengitter", "rechentabelle", "hundertertafel", "stellenwert", "schriftlich", "ziffernkarten", "werbinich", "zahlenstrahl", "rechenstrich", "zwanzigerfeld", "geld", "uhr", "groessen", "sachaufgabe", "daten"]);
 const RAETSEL = new Set(["suchsel", "kreuzwort", "buchstabensalat", "lesespur", "silben", "abc", "satzbau"]);
@@ -430,7 +431,7 @@ function baustein(typ, def) { B[typ] = { typ, ...def }; }
 
 /* Ränder/Spalten-Hilfe: n Elemente gleichmäßig in Zeilen verteilen */
 function raster(n, w, zelleW, abstand = 6) {
-  const sp = Math.max(1, Math.floor((w + abstand) / (zelleW + abstand)));
+  const sp = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + abstand) / (zelleW + abstand))));
   const zw = sp > 1 ? (w - (sp - 1) * abstand) / sp : w;
   return { sp, zw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (zw + abstand), z: Math.floor(i / sp) }) };
 }
@@ -442,6 +443,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { txStart, txEnde, txMeta, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+return { txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
 })();

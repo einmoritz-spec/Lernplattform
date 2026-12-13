@@ -302,7 +302,7 @@ AB.exportWord = async (doc, art) => {
       // mit Lesehilfe als Bild, damit Bögen und Farben auch in Word erhalten bleiben
       // direkt auf dem Blatt geänderte Texte: als Bild, damit die Änderungen sicher übernommen werden
       let nativ = null;
-      if (def.word && !AB.lesehilfeVon?.(doc, b)) {
+      if (def.word && !AB.lesehilfeVon?.(doc, b) && AB.skFaktor(b) === 1) {
         // direkt geänderte Wörter: nach ihrem ursprünglichen Text zuordnen
         if (direkt) {
           W.ov = new Map();
@@ -314,7 +314,7 @@ AB.exportWord = async (doc, art) => {
       if (nativ) out.push(...nativ);
       else {
         AB.txStart(b, def); let r;
-        try { r = AB.mitLesehilfe(AB.lesehilfeVon?.(doc, b), () => def.render(b, c)); } finally { AB.txEnde(); }
+        try { r = AB.mitLesehilfe(AB.lesehilfeVon?.(doc, b), () => AB.skaliert(b, c, cc => def.render(b, cc))); } finally { AB.txEnde(); }
         if (r.h > 0) {
           // Texte herauslösen (bleiben in Word bearbeitbar), die Grafik wird zum Bild
           const { svg: grafik, texte } = textAuszug(r.svg, w, r.h);
