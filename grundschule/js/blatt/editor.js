@@ -466,10 +466,11 @@ function auswahlFelder() {
     { t: "zahl", k: "kopfAbstand", l: "Abstand (mm)", min: 0, max: 60 }] };
   const b = doc.bs.find(x => x.id === wahl); if (!b) return null;
   const def = B[b.typ];
-  const vorne = def.anw !== undefined ? [{ t: "anw" }] : [];
+  const vorne = [];
   if (def.stufen) vorne.push({ t: "stufe" });
   if (hatBeispiel(b)) vorne.push({ t: "an", k: "bsp", l: "Erstes als Beispiel ausfüllen" });
   const hinten = def.umbruch ? [] : [{ t: "breite" }];
+  if (def.anw !== undefined) hinten.push({ t: "anw" });
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
   // Bausteine mit Schreiblinien, aber ohne eigenes Lineatur-Feld: Feld ergänzen
@@ -484,12 +485,20 @@ function hatBeispiel(b) {
   if (!bspCache.has(key)) { let ja = false; try { const Lx = layout({ ...doc, bs: [{ ...rest, id: "bsp" }], frei: [] }, { loes: true }); ja = Lx.seiten.some(p => p.stuecke.some(st => (st.r.svg || "").toLowerCase().includes(AB.FARBE.loes.toLowerCase()))); } catch {} if (bspCache.size > 200) bspCache.clear(); bspCache.set(key, ja); }
   return bspCache.get(key);
 }
-/* Zahlenfeld: Maße (mm) als Schieber mit Zahlfeld, sonst Plus/Minus */
+/* Zahlenfeld: begrenzte Zahlen als schmaler Schieber in einer Zeile (Name · Schieber · Wert), sonst Plus/Minus */
 function zahlFeld(f, id, wert, lab) {
-  const v = wert ?? f.std ?? f.min ?? "", mm = f.schieber ?? (/\(mm\)/.test(f.l || "") && f.max != null && f.min != null && f.max - f.min <= 400);
-  if (!mm) return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${v}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
-  const p = Math.max(0, Math.min(100, ((+v || 0) - f.min) / (f.max - f.min) * 100));
-  return `<div class="ab-f ab-schieber">${lab}<div class="ab-sl"><input type="range" data-sl class="ab-range" min="${f.min}" max="${f.max}" step="${f.step || 1}" value="${v}" style="--p:${p}%" aria-label="${esc(f.l || "")}"><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min}" max="${f.max}" step="${f.step || 1}" value="${v}"></div></div>`;
+  const v = wert ?? f.std ?? f.min ?? "";
+  // große Zahlenräume (z. B. „Zahlen bis“ 10 … 1 000 000): Schieber rastet auf runden Werten ein (10, 20, 50, 100, …)
+  if (f.max != null && f.min > 0 && f.max / f.min >= 50) {
+    const st = []; for (let e = 0; e < 8; e++) for (const m of [1, 2, 5]) { const x = m * 10 ** e; if (x >= f.min && x <= f.max) st.push(x); }
+    if (!st.includes(+v) && +v) { st.push(+v); st.sort((a, b) => a - b); }
+    const i = Math.max(0, st.indexOf(+v)), p = st.length > 1 ? i / (st.length - 1) * 100 : 0, name = esc(f.l || "");
+    return `<div class="ab-f ab-schieber"><label for="${id}">${name}</label><input type="range" data-sl data-stops="${st.join(",")}" class="ab-range" min="0" max="${st.length - 1}" step="1" value="${i}" style="--p:${p}%" aria-label="${name}"><span class="ab-slw"><input type="number" class="breit" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min}" max="${f.max}" step="1" value="${v}"></span></div>`;
+  }
+  const sl = f.schieber ?? (f.max != null && f.min != null && f.max > f.min && (f.max - f.min) / (f.step || 1) <= 2000);
+  if (!sl) return `<div class="ab-f reihe">${lab}<div class="ab-zahl"><button data-schritt="-1" data-k="${f.k}">−</button><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${v}"><button data-schritt="1" data-k="${f.k}">+</button></div></div>`;
+  const p = Math.max(0, Math.min(100, ((+v || 0) - f.min) / (f.max - f.min) * 100)), name = esc((f.l || "").replace(/\s*\(mm\)/, "")), mm = /\(mm\)/.test(f.l || "");
+  return `<div class="ab-f ab-schieber"><label for="${id}">${name}</label><input type="range" data-sl class="ab-range" min="${f.min}" max="${f.max}" step="${f.step || 1}" value="${v}" style="--p:${p}%" aria-label="${name}"><span class="ab-slw"><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min}" max="${f.max}" step="${f.step || 1}" value="${v}">${mm ? "<small>mm</small>" : ""}</span></div>`;
 }
 
 /* Obere Leiste: Schrift, Format, Lineatur, Klasse, Blatt, Lesehilfe, Fassung, Lösungen */
@@ -595,8 +604,8 @@ function panelZeigen() {
   if (!def) h = eigKopf(A.frei ? IC.bild : IC.ueberschrift, A.titel, A.frei ? "frei auf der Seite" : "oben auf dem Blatt") + `<div class="ab-eig-inhalt">${abschn("", felder(A.alle, d, "b"))}</div>`
     + (A.frei ? `<div class="ab-eig-fuss"><span></span><button class="ab-ik" data-a="freiweg" data-tip="Löschen (Entf)">${IC.muell}</button></div>` : "");
   else {
-    const aufg = A.alle.filter(f => f.t === "anw" || f.t === "stufe" || f.k === "bsp");
-    const darst = A.alle.filter(f => DARST_T.has(f.t) || f.k === "lhAus" || f.a === "freiMachen");
+    const aufg = A.alle.filter(f => f.t === "stufe" || f.k === "bsp");
+    const darst = A.alle.filter(f => DARST_T.has(f.t) || f.t === "anw" || f.k === "lhAus" || f.a === "freiMachen");
     const inhalt = A.alle.filter(f => !aufg.includes(f) && !darst.includes(f) && f.t !== "wuerfel");
     const vis = inhalt.filter(sicht), offen = panelMehr.has(d.typ);
     const viele = vis.length > 8, vorn = viele ? vis.slice(0, 6) : vis, hintenF = viele ? vis.slice(6) : [];
@@ -606,12 +615,9 @@ function panelZeigen() {
     h = eigKopf(`<svg viewBox="0 0 24 24"><path d="${def.ic || "M5 5h14v14H5z"}"/></svg>`, def.name, kat)
       + `<div class="ab-eig-inhalt">`
       + (hw.length ? `<div class="ab-hinweise">${hw.map(t => `<p>${IC.info}<span>${esc(t)}</span></p>`).join("")}</div>` : "")
-      + abschn(def.anwLang ? "Aufgabe" : "Aufgabenstellung", felder(aufg, d, "b", "ba"))
-      + abschn(aufg.length ? "Inhalt" : "", felder(vorn, d, "b", "bi") + (hintenF.length ? `<button class="ab-mehr-knopf ${offen ? "offen" : ""}" data-p="mehrFelder">${IC.pfeil}${offen ? "Weniger" : `Weitere Einstellungen <small>${hintenF.length}</small>`}</button>${offen ? felder(hintenF, d, "b", "bj") : ""}` : ""))
+      + abschn("Inhalt", felder(aufg, d, "b", "ba") + felder(vorn, d, "b", "bi") + (hintenF.length ? `<button class="ab-mehr-knopf ${offen ? "offen" : ""}" data-p="mehrFelder">${IC.pfeil}${offen ? "Weniger" : `Weitere Einstellungen <small>${hintenF.length}</small>`}</button>${offen ? felder(hintenF, d, "b", "bj") : ""}` : ""))
       + abschn(`Darstellung${abw.length ? ' <i class="ab-punkt" data-tip="Weicht vom Blatt ab"></i>' : ""}`,
         (abw.length ? `<div class="ab-abw">${abw.map(([k, t, alle]) => `<div class="ab-abw-z"><span>${esc(t)}</span><button class="ab-ik klein" data-p="abw:zurueck:${k}" data-tip="Wieder wie das Blatt">${IC.leeren}</button>${alle ? `<button class="ab-abw-alle" data-p="abw:alle:${k}" data-tip="Für das ganze Blatt übernehmen">Fürs Blatt</button>` : ""}</div>`).join("")}</div>` : "")
-        + (def.umbruch ? "" : felder([{ t: "wahl", k: "fam", l: "Schrift", o: [["", "Wie das Blatt"], ...Object.entries(FAM_NAME)], std: "" }], d, "b", "bf")
-          + `<div class="ab-f reihe"><label>Größe (pt)</label><div class="ab-zahl"><button data-p="gr:-">−</button><input type="number" id="abBausteinGr" value="${gr}" step=".5" min="6" max="40"><button data-p="gr:+">+</button></div></div>`)
         + felder(darst, d, "b", "bd"))
       + `</div>`
       + `<div class="ab-eig-fuss">${hatW ? `<button class="knopf ab-fuss-haupt" data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}Neu würfeln</button><button class="ab-ik ${d.fest ? "an" : ""}" data-p="fest" data-tip="${d.fest ? "Gesperrt – bleibt beim Alles-neu-Würfeln" : "Sperren – bleibt beim Alles-neu-Würfeln"}">${d.fest ? IC.schloss : IC.schlossAuf}</button>` : "<span></span>"}<button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button class="ab-ik" data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button></div>`;
@@ -646,9 +652,7 @@ function mehrPanel(box, ed) {
   box.innerHTML = eigKopf(IC.mehrfach, bs.length + " Bausteine", "Gemeinsame Einstellungen") + `<div class="ab-eig-inhalt">`
     + abschn("Gemeinsam", felder(gemein, prox, "b", "mg"))
     + abschn("Für alle", (alleStufen ? `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg" data-mstufe>${FASS.map(([v, n]) => `<button data-v="${v}" class="${gleicheStufe && st0 === v ? "an" : ""}">${n}</button>`).join("")}</div></div>` : "")
-      + (alleBreite ? `<div class="ab-f"><label>Breite</label><div class="ab-seg" data-mbreite>${Object.entries(BRUCH).map(([v, n]) => `<button data-v="${n}" class="${gleicheBreite && Math.abs(bf0 - n) < .005 ? "an" : ""}">${v === "1" ? "ganz" : v.replace("/", "⁄")}</button>`).join("")}</div></div>` : "")
-      + felder([{ t: "wahl", k: "fam", l: "Schrift", o: [["", "Wie das Blatt"], ...Object.entries(FAM_NAME)], std: "" }], prox, "b", "mf")
-      + `<div class="ab-f reihe"><label>Größe</label><div class="ab-seg" data-mgr><button data-v="-">kleiner</button><button data-v="0">wie das Blatt</button><button data-v="+">größer</button></div></div>`)
+)
     + `</div><div class="ab-eig-fuss">${nW ? `<button class="knopf ab-fuss-haupt" data-p="mwuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}${nW} neu würfeln</button>` : "<span></span>"}<button class="ab-ik" data-p="mweg" data-tip="Alle löschen (Entf)">${IC.muell}</button></div>`;
   box.dataset.fuer = "";
   bindeFelder(box, prox, false);
@@ -1194,7 +1198,7 @@ function linMassFelder(s) {
     { t: "zahl", k: k("ob"), l: "Oberlänge (mm)", min: 1, max: 12, step: .5, std: m.ob },
     { t: "zahl", k: k("mi"), l: "Mittelband (mm)", min: 2, max: 14, step: .5, std: m.mi },
     { t: "zahl", k: k("un"), l: "Unterlänge (mm)", min: 1, max: 12, step: .5, std: m.un },
-    { t: "zahl", k: k("ab"), l: "Abstand zwischen den Zeilen (mm)", min: 0, max: 20, step: .5, std: m.ab },
+    { t: "zahl", k: k("ab"), l: "Zeilenabstand (mm)", min: 0, max: 20, step: .5, std: m.ab },
   ] : [{ t: "zahl", k: k("ab"), l: "Linienabstand (mm)", min: 4, max: 25, step: .5, std: m.ab }];
   return [...f, { t: "knopf", a: "linStandard", l: "Standardabstände" }];
 }
@@ -1217,7 +1221,7 @@ function linBild(v) {
     const [ob, mi, un] = l.sys, luft = (l.raster - ob - mi - un) / 2, mitte = luft + ob + mi / 2;
     for (let y0 = H / 2 - mitte - l.raster * 2; y0 < H; y0 += l.raster) {
       const yo = y0 + luft, ym = yo + ob, yg = ym + mi, yu = yg + un;
-      g += `<rect x="0" y="${r(ym)}" width="${W}" height="${mi}" fill="#fdf1c7"/>` + ln(yo, "#b4bec8", 1) + ln(ym, "#b4bec8", 1) + ln(yg, "#2f3a46", 1.5) + ln(yu, "#a9b4bf", 1);
+      g += `<rect x="0" y="${r(ym)}" width="${W}" height="${mi}" fill="#fdf1c7"/>` + (l.zwei ? "" : ln(yo, "#b4bec8", 1)) + ln(ym, l.zwei ? "#55606c" : "#b4bec8", 1) + ln(yg, "#2f3a46", 1.5) + (l.zwei ? "" : ln(yu, "#a9b4bf", 1));
     }
   }
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice">${g}</svg>`;
@@ -1269,15 +1273,11 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
       case "bild": return `<div class="ab-f ab-bildwahl">${d.src ? `<img src="${esc(d.src)}" alt="">` : ""}<div class="reihe"><button class="knopf" data-a="hochladen">${IC.laden}Hochladen</button><button class="knopf" data-a="galerie">Aus der Galerie</button></div></div>`;
       case "breite": {
         const f = bruch(d);
-        return `<div class="ab-f"><label>Breite <small>${Math.round(f * 100)} %</small></label><div class="ab-seg" data-breite>${Object.entries(BRUCH).map(([v, n]) => `<button data-v="${n}" class="${Math.abs(f - n) < .005 ? "an" : ""}${d?.typ && L && n < minBruch(d) - .005 ? " zuschmal" : ""}"${d?.typ && L && n < minBruch(d) - .005 ? ' data-tip="Zu schmal für diesen Baustein"' : ""}>${v === "1" ? "ganz" : v.replace("/", "⁄")}</button>`).join("")}</div></div>`
-          + (f < .999 ? `<div class="ab-f"><label>Position</label><div class="ab-seg" data-k="pos">${[["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"]].map(([v, n]) => `<button data-v="${v}" class="${(d.pos || "links") === v ? "an" : ""}">${n}</button>`).join("")}</div></div>` : "");
+        return f < .999 ? `<div class="ab-f"><label>Position</label><div class="ab-seg" data-k="pos">${[["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"]].map(([v, n]) => `<button data-v="${v}" class="${(d.pos || "links") === v ? "an" : ""}">${n}</button>`).join("")}</div></div>` : "";
       }
-      case "anw": {
-        const def = B[d.typ];
-        return `<div class="ab-f">${`<label>${def.anwLang ? "Aufgabe" : "Arbeitsanweisung"}</label>`}${richFeld("anw", d.anw, def.anwLang ? 3 : 2)}
-          <div class="ab-anw-reihe"><div class="ab-sym">${Object.entries(SYM).map(([k, s]) => `<button data-sym="${k}" class="${(d.sym || []).includes(k) ? "an" : ""}" data-tip="${esc(s[0])}"><svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="stroke-width:${s[2] ? 1.55 : .65}"><path d="${s[1]}"/></svg></button>`).join("")}</div>
+      case "anw": // Text und Format der Anweisung werden direkt auf dem Blatt bearbeitet; hier nur Symbole und Niveau
+        return `<div class="ab-f"><label>Symbole</label><div class="ab-anw-reihe"><div class="ab-sym">${Object.entries(SYM).map(([k, s]) => `<button data-sym="${k}" class="${(d.sym || []).includes(k) ? "an" : ""}" data-tip="${esc(s[0])}"><svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="stroke-width:${s[2] ? 1.55 : .65}"><path d="${s[1]}"/></svg></button>`).join("")}</div>
           <div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div></div>`;
-      }
       case "raster": return rasterFeld(d, f);
       case "stufe": return `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg" data-stufe>${[["leicht", "Leicht", "★"], ["mittel", "Mittel", "★★"], ["knifflig", "Knifflig", "★★★"]].map(([v, n, st]) => `<button data-v="${v}" data-tip="${n}" class="${d.stufe === v ? "an" : ""}"><span class="n">${n}</span><small>${st}</small></button>`).join("")}</div></div>`;
       case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}"><span>${esc(n)}</span>${IC.pfeil}</button></div>`; }
@@ -1882,9 +1882,9 @@ function bindeFelder(box, d, istBaustein) {
   $$("input[type=number][data-k]", box).forEach(el => el.onchange = el.oninput = () => { const v = parseFloat(el.value); if (isNaN(v)) return; setze(el, el.dataset.k, Math.max(+el.min || -1e9, Math.min(+el.max || 1e9, v)), true, false); });
   $$("input[data-sl]", box).forEach(sl => {
     const num = sl.parentElement.querySelector("input[type=number]");
-    const fuell = () => sl.style.setProperty("--p", ((+sl.value - +sl.min) / (+sl.max - +sl.min) * 100) + "%");
-    sl.oninput = () => { num.value = sl.value; fuell(); num.oninput(); };
-    num.addEventListener("input", () => { sl.value = num.value; fuell(); });
+    const fuell = () => sl.style.setProperty("--p", ((+sl.value - +sl.min) / (+sl.max - +sl.min) * 100) + "%"), stops = sl.dataset.stops ? sl.dataset.stops.split(",").map(Number) : null;
+    sl.oninput = () => { num.value = stops ? stops[+sl.value] : sl.value; fuell(); num.oninput(); };
+    num.addEventListener("input", () => { const x = +num.value; sl.value = stops ? stops.reduce((b, s0, i) => Math.abs(s0 - x) < Math.abs(stops[b] - x) ? i : b, 0) : num.value; fuell(); });
     /* Klick neben den Griff (auch Rechtsklick): nur ein kleiner Schritt in diese Richtung statt Sprung zur Klickstelle */
     const schritt = e => {
       const r = sl.getBoundingClientRect(), anteil = (+sl.value - +sl.min) / (+sl.max - +sl.min), gx = r.left + 9 + (r.width - 18) * anteil;
