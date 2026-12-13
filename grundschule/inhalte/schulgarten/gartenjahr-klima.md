@@ -6,77 +6,113 @@ kurz: Arbeiten im Jahreslauf, Wetter beobachten, Wasser sparen und Folgen des Kl
 lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, th10-sg-4
 bild: schulgarten/gartenjahr.svg
 laender: th
+buch: lkb 159–162 | mat 6.1, 4.7
 schlagworte: Gartenjahr, Jahreszeiten, Frühling, Sommer, Herbst, Winter, Arbeitskalender, Frost, Eisheilige, Wetter, Regenmesser, Gießen, Regenwasser, Wasser sparen, Mulchen, Klimawandel, Trockenheit, Hitze
 ---
 ## Sachinfo
-### Arbeiten im Jahreslauf
-| Zeit | Gartenarbeiten |
-|---|---|
-| Frühling | Boden und Beete vorbereiten, säen, vorziehen, Kartoffeln legen; nach den Eisheiligen (Mitte Mai) Tomaten, Kürbis auspflanzen |
-| Sommer | gießen, hacken, jäten, mulchen, ernten (Radieschen, Salat, Beeren), Ferienpflege organisieren |
-| Herbst | ernten (Kartoffeln, Äpfel, Kürbis), Blumenzwiebeln stecken, Laub auf Beete, mulchen, Kompost umsetzen |
-| Winter | Gartenplan fürs nächste Jahr, Saatgut sortieren und bestellen, Vögel beobachten und füttern, Geräte pflegen |
+### Tag und Jahr: zeitliche Rhythmen [[lkb 159–160]]
+Als Bewohner der Nordhalbkugel erleben wir den **Sonnenaufgang im Osten**, den Höchststand der Sonne mittags im **Süden** und den Sonnenuntergang im **Westen**. Der **Tageslauf** entsteht durch die **Drehung der Erde um die eigene Achse**: Auf der sonnenzugewandten Seite ist Tag, auf der abgewandten Nacht. Im Garten gibt es Tagesrhythmen, zum Beispiel im Gesang der Vögel (Vogeluhr), bei Blättern (Schlafbewegungen) und Blüten (Blumenuhr) sowie im Pollen- und Nektarangebot und bei den Blütenbesuchern.
+Der **Jahreslauf** entsteht, weil die Erde eine **Kreisbahn um die Sonne** beschreibt und dabei etwa **365-mal** um ihre eigene, **geneigte Achse** rotiert. Mittags steht die Sonne bei uns zur **Sommersonnenwende am 21. Juni** am höchsten und zur **Wintersonnenwende am 21. Dezember** am niedrigsten. Dann steht die Sonne nur sehr flach und wenige Stunden am Himmel. Nach einem vollen Umlauf beginnt ein neues Jahr mit Frühling, Sommer, Herbst und Winter und den wiederkehrenden Tätigkeiten im Garten. Der Schulgarten ist ein sehr guter Ort, um zeitliche Zyklen bewusst wahrzunehmen.
 
-### Wetter beobachten
-**Temperatur, Niederschlag, Wind und Sonne** wirken auf Pflanzen. Eine **Wetterstation** mit **Thermometer**, **Regenmesser** und Hygrometer misst das Gartenwetter. Ein Liter Wasser pro Quadratmeter entspricht 1 mm Niederschlag. Frost unter 0 °C schadet empfindlichen Pflanzen: Die **Eisheiligen** (11.–15. Mai) gelten als Spätfrostgrenze, im Juni folgt oft die **Schafskälte**. **Bauernregeln** sammeln und prüfen.
+### Der Lerngartenkalender: Jahreslauf im Garten [[mat 6.1]]
+Das Material 6.1 hat für jeden Monat Spalten für **Beobachtungen** und **Arbeiten im Garten**, jeweils mit Platz für eigene Eintragungen.
+| Monat | Beobachtungen | Arbeiten im Garten |
+|---|---|---|
+| Januar | Spuren im Schnee, Eiskristalle, Reif; Vögel an Futterstellen; in milden Wintern blühen Christrose, Winterjasmin, Haselnuss und Zaubernuss (Beginn des Vorfrühlings) | Gartenjahr planen, Samen sortieren und auf Keimfähigkeit prüfen, Kataloge studieren, Saatgut bestellen, Gartengeräte prüfen, Nisthilfen für Insekten und Nistkästen für Vögel bauen |
+| Februar | Schneeglöckchen und Winterling blühen; Gras- und Springfrösche suchen Laichgewässer auf; erste Zugvögel (Star, Singdrossel) kehren zurück | Nisthilfen reinigen und aufhängen, bei frostfreiem Wetter Bäume, Sträucher und Stauden pflanzen, Hecken und Obstbäume schneiden, Kompost sieben, Pflanztöpfe reinigen, erste Sommerblumen, Gemüse und Kräuter im Zimmer aussäen |
+| März | Salweide, Krokus, Veilchen, Märzenbecher, Buschwindröschen, Scharbockskraut, Blausterne und Schlüsselblume blühen; mit der Forsythie beginnt der Erstfrühling; Amsel, Kohlmeise und Blaumeise beginnen zu brüten; die Erdkröte laicht | im Zimmer Tomaten, Kräuter und Sommerblumen vorziehen, Kartoffeln vorkeimen, Salat und Kohlrabi im Frühbeet säen, Schneckenzäune eingraben, Beete vorbereiten, Kompost ausbringen, Zwiebeln stecken, Spinat, Möhren, Schalerbsen, Radieschen, Gartenkresse und Rucola direkt ins Beet säen |
+| April | Narzissen, Tulpen und Obstbäume blühen: zuerst Mandel und Pfirsich, dann Pflaume und Birne, zuletzt Apfel und Quitte (Beginn des Vollfrühlings); Erd-, Johannis- und Stachelbeeren blühen; Schwalben kehren zurück; die Rosskastanie blüht | Kartoffeln pflanzen, Miniteich anlegen, Erde lockern, vorgezogene Pflanzen vereinzeln, Zucchini, Gurken und Kürbis im Zimmer säen, Zuckermais, Zuckererbsen, Rote Bete, Salat, Kohlrabi, Sonnenblumen und Sommerblumen direkt ins Freiland säen |
+| Mai | späte Tulpen und Milchsterne blühen; Apfelbäume verblühen; als letzte Zugvögel erscheinen die Mauersegler | Radieschen und Gartenkresse ernten; ab Mitte Mai Tomaten, Paprika, Kürbis, Bohnen usw. säen oder auspflanzen; jäten, lockern, bei Trockenheit regelmäßig gießen |
+| Juni | Pfingstrosen, Rosen und Holunder blühen (Beginn des Frühsommers); Kirschen werden reif | jäten, lockern, gießen; Erdbeeren, Johannisbeeren, Himbeeren, Kirschen ernten; Holundersirup herstellen, Holunderpfannkuchen backen; Fenchel, Endivien und zweijährige Blumen säen |
+| Juli | Sonnenblume, Wegwarte, Wilde Möhre und Linden beginnen zu blühen, Johannisbeeren reifen (Beginn des Hochsommers); der Weizen wird gelb | Kartoffeln und Wintergetreide ernten, Brot backen; Pfefferminze, Salbei und Thymian für Tee schneiden und trocknen; Kräuteressig herstellen; Zwiebeln, Knoblauch, Erbsen, Tomaten, Zucchini ernten; Wiese mähen |
+| August | Frühäpfel, Felsenbirne und frühe Zwetschgen werden reif (Beginn des Spätsommers); die Goldrute blüht; die Mauersegler ziehen weg | Brombeeren, Mirabellen, Pfirsiche ernten; Erdbeeren pflanzen, dazwischen Knoblauch stecken; Bäume, Sträucher und Stauden düngen; Samen fürs nächste Jahr sammeln |
+| September | die Herbstzeitlose blüht (Beginn des Frühherbstes); Zwetschgen, Birnen und mittelfrühe Äpfel werden reif | Äpfel, Birnen, Zwetschgen ernten; Sonnenblumenkerne ernten; Zwiebeln und Knollen der Frühblüher pflanzen; Wintergetreide (Roggen, Winterweizen), Spinat und Feldsalat säen; auf leere Beete Gründünger säen; Komposthaufen umsetzen |
+| Oktober | Rosskastanien, Esskastanien, Eicheln und Walnüsse werden reif; die Blätter verfärben sich (Beginn des Vollherbstes) | Kürbis, Rote Bete, Sellerie, Lauch ernten; Beete abernten und abräumen; leere Beete mulchen; empfindliche Kübelpflanzen, Duftpflanzen und frostempfindliche Kräuter ins Haus holen; Bäume und Sträucher pflanzen |
+| November | Bäume und Sträucher werden kahl (Beginn des Spätherbstes); Misteln und bunte Früchte der Sträucher lassen sich gut erkennen | Wasser abstellen, Wassertonnen entleeren; Geräte reinigen und einölen; Winterschutz für Rosen und empfindliche Stauden ausbringen, Feige einpacken; Laub-, Reisighaufen und Totholz aufschichten |
+| Dezember | alle Bäume und Sträucher haben ihr Laub verloren (Beginn des Winters); Efeufrüchte werden reif; Hagebutten leuchten | Barbarazweige schneiden (4. Dezember), Kräutersäckchen herstellen, Advents- und Weihnachtsschmuck basteln, Vögel füttern |
 
-### Wasser sparen
-- **Regenwasser** sammeln (Tonne)
-- **morgens oder abends** und **unten** an der Wurzel gießen
-- **mulchen** und **hacken**
-- trockenheitsverträgliche, **wassersparende Pflanzen** wählen (Kräuter wie Thymian, Lavendel)
-- **Beete mit Humus** speichern Wasser
-- Gießplan für die Klasse und die Ferien organisieren (Patenschaften, Tropfbewässerung)
+### Kalendarische Ereignisse und Eisheilige [[mat 6.1]]
+- 1. März bis 30. September: **Schutzzeit** für Hecken, Wallhecken, Gebüsche, Röhricht und Schilf
+- 20. März: Frühlingsanfang, 21. Juni: Sommeranfang, 22./23. September: Herbstanfang, 21./22. Dezember: Winteranfang
+- **Eisheilige:** 11. Mai Mamertus, 12. Mai Pankratius, 13. Mai Servatius, 14. Mai Bonifatius, 15. Mai Kalte Sophie. Merksatz: **Pflanze nie vor der Kalten Sophie!** Ab Mitte Mai können alle Pflanzen, die keinen Frost vertragen, gesät oder ausgepflanzt werden.
+- 4.–20. Juni: **Schafskälte** (Kälteeinbruch Anfang Juni)
+- 24. Juni: Johannistag, 1. Sonntag im Oktober: Erntedankfest, 31. Oktober: Halloween, 1. November: Allerheiligen, 4. Dezember: Barbaratag
 
-### Klimawandel im Garten
-Längere Hitze- und Trockenperioden, Starkregen, mildere Winter, Spätfröste nach früher Blüte und neue Schädlinge werden häufiger. Der **Wasserbedarf steigt**. Gärtnerinnen und Gärtner reagieren mit Wasserspeichern, Mulch, **Gründüngung**, **Schattenplätzen**, **Hecken** als Windschutz, angepassten Pflanzen und Sorten (z. B. Mittelmeerkräuter) und humusreichem Boden, der Wasser wie ein Schwamm hält. Gärten können das **Klima verbessern**: Humus speichert Kohlenstoff, Pflanzen kühlen.
+### Phänologische Jahreszeiten [[mat 6.1]]
+Das Jahr lässt sich auch an **Zeigerpflanzen** ablesen: Beginn des **Vorfrühlings** mit der Blüte von Haselnuss und Zaubernuss, **Erstfrühling** mit der Forsythie, **Vollfrühling** mit der Blüte von Apfel und Quitte, **Frühsommer** mit Pfingstrose, Rose und Holunder, **Hochsommer** mit Sonnenblume, Wegwarte, Wilder Möhre und Linden, **Spätsommer** mit reifen Frühäpfeln und Felsenbirne, **Frühherbst** mit der Herbstzeitlose, **Vollherbst** mit Blattverfärbung und reifen Kastanien, **Spätherbst** mit kahlen Bäumen, **Winter** mit dem Laubfall aller Bäume und Sträucher.
 
-### Phänologie
-**Phänologischer Kalender**: Zeigerpflanzen (Schneeglöckchen = Vorfrühling, Forsythie = Erstfrühling, Apfelblüte = Vollfrühling, Holunderblüte = Frühsommer, Linde, Herbst). Kinder können **Beobachtungen** an Wetterdienst melden (DWD).
+### Entwicklungszyklen [[lkb 160]]
+Der Jahreskreis beruht auf der Kreisbewegung der Erde um die Sonne. Bei Pflanzen und Tieren wird der Kreislauf **modellhaft** verwendet: der **Entwicklungszyklus** (life cycle).
+- **Pflanzen:** Man beginnt beim **Samen**. Er keimt, die Keimpflanze wächst heran, die Pflanze bildet Blüten mit männlichen und/oder weiblichen Organen. Durch **Befruchtung** entstehen wieder Samen, eingeschlossen in einer **Frucht**. Nach dem Freisetzen beginnt der Kreislauf von vorn. [[mat 4.7]]
+- **Insekten:** Auch die vollständige Entwicklung von Bienen, Hummeln, Käfern oder Schmetterlingen ist ein Kreislauf. Beispiel **Asiatischer Marienkäfer**: Ei (2–7 Tage), Larve (21 Tage), Puppe (7 Tage), erwachsener Käfer. Die Larve frisst, wächst, häutet sich mehrfach und verpuppt sich. In der Puppe verwandelt sich das Insekt in das erwachsene Tier. Nach der Begattung legt das Weibchen wieder Eier.
+- Genau genommen sind Entwicklungszyklen **Spiralen**: Beim nächsten Durchlauf ist es nicht dasselbe Tier, sondern die nächste Generation.
+- Im Garten kann man das Verständnis fördern: **Samen für die nächste Aussaat sammeln**, Futterpflanzen für die Raupen von Schmetterlingen schonen oder gezielt anbauen, Nützlinge und Bestäuber fördern.
+
+### Kreislauf des Wassers [[lkb 161]]
+Wasser **verdunstet** über offenen Wasserflächen und feuchten Böden (**Evaporation**). Auch die Pflanzen geben Feuchtigkeit ab (**Transpiration**). Kühlt die feuchte Luft ab, bilden sich **Wolken und Niederschläge**. Oberflächenwasser wird im Boden gespeichert und gelangt langsam ins **Grundwasser** oder fließt oberflächlich schnell ab. Bei uns wird Trinkwasser vorwiegend aus Grundwasser gewonnen. Dem Grundwasser sollte möglichst viel zugeführt und wenig entnommen werden.
+
+### Wasser sparen im Schulgarten [[lkb 161–162]]
+Es gibt drei Bereiche, in denen man den Wasserkreislauf positiv beeinflussen kann:
+- **Verdunstung mindern:** Tropfbewässerung statt Sprenger, nur am Morgen und nicht bei praller Sonne gießen, hacken, mulchen.
+- **Regenwasser sammeln** (Sicherheitshinweise beachten): Gartenhütte mit Dachrinne und Tonne, Fallrohr des Schulgebäudes mit einem „Wasserdieb“, Zisterne und Gartenwassersystem.
+- **Versiegelung vermeiden:** Wege mit wassergebundenem Belag, Versickerungsflächen schaffen, Dachflächen begrünen.
+
+### Stoffkreisläufe im Garten [[lkb 162]]
+Nachhaltigkeit kann auch heißen, **mit möglichst wenig auszukommen** (Suffizienz) und **Kreisläufe klein und geschlossen** zu halten. Bleiben alle Biomaterialien im Garten, werden kompostiert und wieder zu Komposterde, bleibt die **Bodenfruchtbarkeit** erhalten und es muss nur wenig Dünger gekauft werden. Wird das Material über die Biotonne entsorgt, gehen **Stickstoff-, Phosphat- und Kaliumverbindungen** sowie **Humus** für den Garten verloren. Humus ist für die Wasserspeicherung und die Bodenfruchtbarkeit wichtig.
+
+### Wetter beobachten [[ohne Beleg]]
+Temperatur, Niederschlag, Wind und Sonne wirken auf Pflanzen. Eine Wetterstation mit Thermometer und Regenmesser misst das Gartenwetter. Ein Liter Wasser pro Quadratmeter entspricht 1 mm Niederschlag.
+
+### Klimawandel im Garten [[ohne Beleg]]
+Längere Hitze- und Trockenperioden, Starkregen, mildere Winter und Spätfröste nach früher Blüte werden häufiger. Der Wasserbedarf steigt. Mulch, Wasserspeicher, Schattenplätze, Hecken als Windschutz, angepasste Pflanzen und humusreicher Boden helfen.
 
 ## Typische Fehler
-- Im Winter gebe es im Garten nichts zu tun.
-- Viel gießen in der Mittagshitze helfe am meisten.
+- Im Winter gebe es im Garten nichts zu tun. Man plant, sortiert Saatgut, pflegt Geräte und baut Nisthilfen. [[mat 6.1]]
+- Man dürfe Tomaten schon im April ins Freie pflanzen. Frostempfindliche Pflanzen kommen erst nach der Kalten Sophie ins Freiland. [[mat 6.1]]
+- Gießen in der Mittagshitze sei am besten. Man gießt am Morgen und nicht bei praller Sonne. [[lkb 161]]
+- Die Jahreszeiten entstehen, weil die Erde der Sonne mal näher und mal ferner ist. Sie entstehen durch die geneigte Erdachse auf der Kreisbahn um die Sonne. [[lkb 159–160]]
 
 ## Für Kinder
-Im **Frühling** säen wir, im **Sommer** gießen und pflegen wir, im **Herbst** ernten wir, im **Winter** planen wir den neuen Garten. Regenwasser aus der Tonne ist gut zum Gießen.
+Im **Frühling** säen wir, im **Sommer** gießen und ernten wir, im **Herbst** ernten wir und räumen die Beete ab, im **Winter** planen wir den neuen Garten und füttern die Vögel. Gegossen wird **morgens**. **Pflanze nie vor der Kalten Sophie!** Das heißt: Frostempfindliche Pflanzen kommen erst nach Mitte Mai ins Beet. Regenwasser aus der Tonne ist gut zum Gießen.
 
 ## Bilder
-![Gartenjahr](schulgarten/gartenjahr.svg)
+![Entwicklungszyklus des Asiatischen Marienkäfers](schulgarten/jahr/marienkaefer-zyklus.png)
+![Der Kreislauf des Wassers](schulgarten/jahr/wasserkreislauf.png)
+![Zwei Marienkäfer bei der Begattung](schulgarten/jahr/marienkaefer-paarung.png)
 
 ## Aufgaben
-- ★ Wann säen wir die meisten Pflanzen? => im Frühling
-- ★ Wann werden Kartoffeln geerntet? => im Spätsommer und Herbst
+- ★ In welcher Himmelsrichtung geht die Sonne auf? => im Osten
+- ★ Wann säen wir die meisten Pflanzen? => im Frühjahr, ab März
 - ★ Woher bekommen wir Wasser zum Gießen, ohne die Leitung zu nutzen? => aus der Regentonne
-- ★★ Was macht man im Winter im Schulgarten? => planen, Saatgut sortieren, Geräte pflegen, Vögel beobachten
+- ★ Was heißt „Pflanze nie vor der Kalten Sophie“? => Frostempfindliche Pflanzen erst nach dem 15. Mai pflanzen
+- ★★ Ordne die Stadien des Marienkäfers: Larve, Ei, erwachsener Käfer, Puppe. => Ei, Larve, Puppe, erwachsener Käfer
+- ★★ Was macht man im Winter im Schulgarten? => planen, Saatgut sortieren, Geräte prüfen, Vögel füttern, Nisthilfen und Nistkästen bauen
 - ★★ Der Regenmesser zeigt 12 mm. Wie viel Liter fielen auf 1 m²? => 12 Liter
 - ★★ Ein Beet ist 4 m² groß und braucht 5 l Wasser pro m². Wie viel Liter brauchst du? => 20 Liter
-- ★★★ Nenne drei Wege, im Garten Wasser zu sparen. => Regenwasser sammeln, mulchen, morgens/abends gießen, hacken
-- ★★★ Wie verändert der Klimawandel die Gartenarbeit? => mehr Trockenheit und Hitze: mehr gießen, Wasser speichern, angepasste Pflanzen
-- ★★★ Warum pflanzt man Tomaten erst nach den Eisheiligen aus? => Bis Mitte Mai kann es Nachtfrost geben.
+- ★★ Wie lange dauert die Entwicklung des Marienkäfers vom Ei bis zur fertigen Puppe? => 2–7 Tage Ei, 21 Tage Larve, 7 Tage Puppe
+- ★★★ Nenne drei Wege, im Garten Wasser zu sparen. => Tropfbewässerung statt Sprenger, morgens gießen, hacken, mulchen, Regenwasser sammeln
+- ★★★ Warum entstehen die Jahreszeiten? => Die Erde umkreist die Sonne mit geneigter Achse.
+- ★★★ Warum bleibt im Garten der Stoffkreislauf nahezu geschlossen, wenn man kompostiert? => Pflanzenreste werden wieder zu Komposterde, Nährstoffe und Humus bleiben im Garten.
+- ★★★ Wie hängen Verdunstung, Wolken und Grundwasser zusammen? => Wasser verdunstet, bildet Wolken, fällt als Niederschlag, versickert und wird Grundwasser
 
 ## Versuche
-### Regenmesser bauen
+### Vom Samen zum Samen beobachten [[mat 4.7]]
+Eine Pflanze vom ausgesäten Samen bis zur Frucht mit neuen Samen beobachten, mit Datum, Wachstum und Zeichnungen (Samen, zwei Blätter, vier Blätter, Knospe, Blüte, Frucht, Samen aus der Frucht) im Beobachtungsprotokoll festhalten.
+### Lerngartenkalender führen [[mat 6.1]]
+Pro Monat Beobachtungen mit Datum eintragen und aufschreiben, was im Garten getan wurde.
+### Regenmesser bauen [[ohne Beleg]]
 Eine Plastikflasche mit geraden Wänden oben abschneiden, umgedreht als Trichter einsetzen, mit Lineal eine mm-Skala aufkleben. Täglich ablesen und eine Tabelle führen.
-### Mulch oder nicht?
+### Mulch oder nicht? [[ohne Beleg]]
 Zwei Töpfe mit gleicher Erde gleich gießen, einen mit Rasenschnitt abdecken. Nach drei Tagen Feuchtigkeit vergleichen oder wiegen.
 
 ## Unterrichtsideen
-- **Garten-Jahreskalender** für das Klassenzimmer.
-- **Wetterstation** im Schulgarten mit Wetterprotokoll.
-- **Gießplan** für die Klasse, Ferienbetreuung organisieren.
-- **Phänologischer Kalender:** Zeigerpflanzen beobachten.
-- **Regentonne aufstellen und Wasserverbrauch messen.**
-- **Bauernregeln prüfen.**
-- **Gartenjahr als Wandbild.**
-- **Klimawandel-Beobachtung:** Wann blühte die Forsythie früher?
-
-## Spiele und Methoden
-- **Jahreszeiten-Memory.**
-- **Garten-Quartett: Arbeiten im Jahr.**
-- **Wetter-Würfel.**
-- **Gartenarbeit-Pantomime.**
-- **Quiz: Wann wird was gemacht?**
+- **Lerngartenkalender** über das ganze Jahr führen. [[mat 6.1]]
+- **Vogeluhr und Blumenuhr:** Tagesrhythmen im Garten beobachten. [[lkb 159]]
+- **Lebenskreislauf einer Pflanze** vom Samen zum Samen zeichnen. [[mat 4.7]]
+- **Samen sammeln** für die nächste Aussaat, Futterpflanzen für Raupen schonen. [[lkb 160]]
+- **Wasser sparen:** Gießen am Morgen, Mulchen, Regenwasser sammeln. [[lkb 161]]
+- **Regentonne aufstellen und Wasserverbrauch messen.** [[ohne Beleg]]
+- **Wetterstation** im Schulgarten mit Wetterprotokoll. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Kalendervorlage, Symbole, Wetterprotokoll mit Ankreuzen.
