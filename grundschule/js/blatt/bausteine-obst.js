@@ -20,7 +20,7 @@ const FORM = [["Johannisbeere", 0], ["Stachelbeere", 0], ["Heidelbeere", 0], ["T
 const FORMT = ["Beere", "Sammelsteinfrucht", "Sammelnussfrucht"];
 /* Vitamin C in mg pro 100 g (Tab. 19, S. 102) */
 const VITC = [["Apfel", 4.6], ["Birne", 4.3], ["Brombeere", 27.7], ["Erdbeere", 58.8], ["Himbeere", 26.2], ["Rote Johannisbeere", 41], ["Schwarze Johannisbeere", 181], ["Kirsche", 7], ["Weintraube", 5.4]];
-const MENGEN = [50, 100, 200, 250, 500];
+const MENGEN = [50, 100, 200, 250, 500], MENGEN_RUND = [100, 200, 300, 500];
 /* Fotos S. 103–104 */
 const BEEREN = [["Himbeere", "himbeere", 241 / 320], ["Rote Johannisbeere", "rote-johannisbeere", 262 / 202], ["Schwarze Johannisbeere", "schwarze-johannisbeere", 262 / 202], ["Weiße Johannisbeere", "weisse-johannisbeere", 268 / 305], ["Stachelbeere", "stachelbeere", 268 / 305]];
 const BEERE = n => BEEREN.find(b => b[0] === n);
@@ -35,19 +35,21 @@ const RF = [
   ["Äpfel brauchen Pollen von einer anderen Sorte, damit Früchte wachsen.", 1],
   ["Obstbäume pflanzt man am besten im Herbst.", 1],
   ["Die Veredelungsstelle liegt tief unter der Erde.", 0, "Sie liegt etwa eine Handbreit über dem Boden."],
-  ["Der Baumpfahl wird 15 cm vom Stamm entfernt eingeschlagen.", 1],
   ["Ein Hochstamm trägt schon nach zwei bis drei Jahren.", 0, "Ein Hochstamm trägt frühestens nach 10 Jahren."],
   ["Beeren enthalten mehr Vitamin C als Äpfel.", 1],
   ["Äpfel pflückt man, indem man sie nach unten abreißt.", 0, "Man drückt sie zur Seite oder nach oben, die andere Hand hält den Zweig."],
   ["Faule Äpfel im Lager sollte man herauslesen.", 1],
   ["Die Erdbeere ist botanisch eine Sammelnussfrucht.", 1],
-  ["Brombeeren tragen an den zweijährigen Trieben.", 1],
   ["Erdbeeren pflanzt man im August oder September.", 1],
   ["Himbeeren und Brombeeren brauchen eine Rankhilfe.", 1],
-  ["Schwarze Johannisbeeren tragen an einjährigem Holz.", 1],
+  ["Beim Spindelbusch braucht man zum Ernten eine hohe Leiter.", 0, "Spindelbüsche erntet man einfach vom Boden aus."],
+  ["Die Johannisbeere ist botanisch eine Nuss.", 0, "Sie ist botanisch eine Beere."],
+  ["Die Banane ist botanisch keine Beere.", 0, "Botanisch ist die Banane eine Beere."],
   ["Im Schulgarten sollen alle Obstsorten im Juli reif sein.", 0, "Die Ernte sollte nicht in die Sommerferien fallen, sonst kann niemand ernten."],
 ];
 const RFT = ["richtig", "falsch"];
+const waehle = (d, pool, n) => { if (d.modus !== "richtig") return mischen(pool).slice(0, n); const r = mischen(RF.filter(x => x[1]).map(x => x[0])), f = mischen(RF.filter(x => !x[1]).map(x => x[0])); const nf = Math.min(f.length, Math.round(n / 2)), nr = Math.min(r.length, n - nf); return mischen([...r.slice(0, nr), ...f.slice(0, n - nr)]); };
+
 
 const MODI = [
   ["baum", "Obstbaum beschriften", "Wie heißen die Teile? Schreibe die Namen zu den Nummern.", "schreiben", "M12 21v-8M12 13c-4 0-7-3-7-7a7 7 0 0 1 14 0c0 4-3 7-7 7z"],
@@ -76,6 +78,7 @@ baustein("obst", {
   f: [
     { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.map(m => [m[0], m[1]]), gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 14, gen: true, wenn: d => MIT_AUSWAHL.includes(d.modus) && d.modus !== "schnitt" },
+    { t: "an", k: "genau", l: "Genaue Werte mit Komma", wenn: ist("vitamin") },
     { t: "wuerfel", l: "Neu mischen", wenn: d => MIT_AUSWAHL.includes(d.modus) || d.modus === "pflanzen" },
     { t: "eigen", k: "items", l: "Auswahl", wenn: d => MIT_AUSWAHL.includes(d.modus), html: d => { const an = new Set(d.items || []);
       return `<div class="ab-seg mehr raster" style="--sp:${["beere", "form", "vitamin"].includes(d.modus) ? 2 : 1}" data-mehrliste="items">${poolVon(d).map(p => `<button data-v="${p.replace(/"/g, "&quot;")}" class="${an.has(p) ? "an" : ""}">${p}</button>`).join("")}</div>`; } },
@@ -91,7 +94,7 @@ baustein("obst", {
     const nmax = MIT_AUSWAHL.includes(d.modus) ? pool.length : 14, n = Math.max(2, Math.min(nmax, +d.n || STD_N[d.modus] || 6));
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
-      if (!l.length || (nochmal && !d.fest)) l = mischen(pool).slice(0, n);
+      if (!l.length || (nochmal && !d.fest)) l = waehle(d, pool, n);
       else if (nochmal) l = mischen(l);
       else if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
       d.items = l; d.n = l.length;
@@ -227,9 +230,9 @@ const R = {
     svg += S.linie(.2, rh, c.w - .2, rh, { farbe: FARBE.tinte, d: .35 });
     const br = [];
     d.items.forEach((nm, i) => {
-      const v = VITC.find(a => a[0] === nm)[1], g = MENGEN[Math.floor((d.mix[i] || 0) * MENGEN.length) % MENGEN.length], yy = rh * (i + 1), mid = yy + rh / 2 + fsz(c) * .33;
+      const MG = d.genau ? MENGEN : MENGEN_RUND, v0 = VITC.find(a => a[0] === nm)[1], v = d.genau ? v0 : Math.round(v0), g = MG[Math.floor((d.mix[i] || 0) * MG.length) % MG.length], yy = rh * (i + 1), mid = yy + rh / 2 + fsz(c) * .33;
       svg += hit(i, yy, rh, c.w) + txt(3, mid, nm, { ...o, size: Math.min(c.size, (cols[0][1] - 5) / Math.max(1, txtBreite(nm, { ...o, size: 1 }))) });
-      svg += txt(cols[0][1] + cols[1][1] / 2, mid, `${zahl(v)} mg`, { ...o, anchor: "mitte" }) + txt(cols[0][1] + cols[1][1] + cols[2][1] / 2, mid, `${g} g`, { ...o, anchor: "mitte" });
+      svg += txt(cols[0][1] + cols[1][1] / 2, mid, `${d.genau || v === v0 ? "" : "etwa "}${zahl(v)} mg`, { ...o, anchor: "mitte" }) + txt(cols[0][1] + cols[1][1] + cols[2][1] / 2, mid, `${g} g`, { ...o, anchor: "mitte" });
       if (c.loes) svg += txt(cols[0][1] + cols[1][1] + cols[2][1] + cols[3][1] / 2, mid, `${zahl(v * g / 100)} mg`, { ...o, anchor: "mitte", farbe: L });
       if (i < n - 1) svg += S.linie(.2, yy + rh, c.w - .2, yy + rh, { farbe: FARBE.hell, d: .25 });
       br.push(yy + rh);

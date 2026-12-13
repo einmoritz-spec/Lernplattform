@@ -32,14 +32,11 @@ const SPNAMEN = Object.keys(SLOTS);
 const RF = [
   ["Kräuter sind botanisch nicht oder nur wenig verholzte Pflanzen.", 1],
   ["Rosmarin ist ein einjähriges Kraut.", 0, "Rosmarin ist ein Zwergstrauch (Halbstrauch) und mehrjährig."],
-  ["Eine Kräuterspirale soll mindestens 70 cm hoch sein.", 1],
   ["Wärmebedürftige Mittelmeerkräuter pflanzt man auf die Nordseite der Spirale.", 0, "Sie kommen auf die sonnige, warme Südseite."],
   ["Brunnenkresse und Wasserminze wachsen im Teich der Kräuterspirale.", 1],
   ["Eine Rettungsrampe im Teich verhindert, dass Tiere ertrinken.", 1],
   ["Der Duft der Kräuter entsteht in den Öldrüsen der Blätter.", 1],
-  ["Die Pfefferminze ist wahrscheinlich aus drei anderen Minzearten entstanden.", 1],
   ["Petersilie sät man jedes Jahr an dieselbe Stelle.", 0, "Man sät Petersilie nicht mehrfach an derselben Stelle aus."],
-  ["Im Kräuterturm bleibt in jeder Etage ein Pflanzstreifen von mindestens 8 cm.", 1],
   ["In der Natur gibt es kein Unkraut.", 1],
   ["Wildpflanzen konkurrieren mit Nutzpflanzen um Wasser, Mineralstoffe und Licht.", 1],
   ["Die Garten-Wolfsmilch ist ein gutes Wildgemüse.", 0, "Die Garten-Wolfsmilch ist stark giftig und reizt die Haut."],
@@ -50,6 +47,8 @@ const RF = [
   ["Man isst im Garten nur Pflanzen, die man sicher kennt.", 1],
 ];
 const RFT = ["richtig", "falsch"];
+const waehle = (d, pool, n) => { if (d.modus !== "richtig") return mischen(pool).slice(0, n); const r = mischen(RF.filter(x => x[1]).map(x => x[0])), f = mischen(RF.filter(x => !x[1]).map(x => x[0])); const nf = Math.min(f.length, Math.round(n / 2)), nr = Math.min(r.length, n - nf); return mischen([...r.slice(0, nr), ...f.slice(0, n - nr)]); };
+
 const BEGRIFFE = [
   ["Kraut", "Pflanze, die man zum Würzen oder für Tee nutzt"], ["Ätherisches Öl", "Duftstoff aus den Öldrüsen der Blätter"],
   ["Öldrüse", "winzige Stelle im Blatt, die Duftöl bildet"], ["Kräuterspirale", "schneckenförmig gewendeltes Kräuterbeet aus Steinen"],
@@ -113,7 +112,7 @@ baustein("kraeuter", {
     const nmax = MIT_AUSWAHL.includes(d.modus) ? pool.length : 14, n = Math.max(2, Math.min(nmax, +d.n || STD_N[d.modus] || 6));
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
-      if (!l.length || (nochmal && !d.fest)) l = mischen(pool).slice(0, n);
+      if (!l.length || (nochmal && !d.fest)) l = waehle(d, pool, n);
       else if (nochmal) l = mischen(l);
       else if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
       d.items = l; d.n = l.length;

@@ -230,11 +230,12 @@ const R = {
     const aufg = [];
     const bm = [2, 3, 4, 5, 6, 8, 10, 12], dm = [2, 3, 4, 5, 6, 8, 10];
     const platz = mischen(PLATZ);
-    for (let i = 0; i < n; i++) {
+    const push0 = aufg.push.bind(aufg); aufg.push = x => aufg.some(y => y[0] === x[0]) ? aufg.length : push0(x);
+    for (let i = 0, k = 0; aufg.length < n && k < n * 8; k++, i = k) {
       const art = arten[i % arten.length], z = d.mix[(i * 3) % 60], z2 = d.mix[(i * 3 + 1) % 60];
       if (art === "giessen") { const a = bm[Math.floor(z * bm.length)]; aufg.push([`Ein Beet ist ${a} m² groß. Pro m² braucht es mindestens 10 Liter Wasser. Wie viel Wasser braucht das Beet mindestens?`, `${a * 10} Liter`]); }
       else if (art === "regen") { const a = dm[Math.floor(z2 * dm.length)]; aufg.push([`Ein Dach hat ${a} m². Im Sommerhalbjahr kommen pro m² etwa 300 Liter Regenwasser zusammen. Wie viel Regenwasser ist das?`, `${a * 300} Liter`]); }
-      else { const p = platz[i % platz.length], rn = Math.floor(100 / p[1]), pr = Math.floor(100 / p[2]); aufg.push([`${p[0]} brauchen ${p[1]} cm Abstand zwischen den Reihen und ${p[2]} cm in der Reihe. Wie viele Pflanzen passen in ein Beet, das 1 m lang und 1 m breit ist? (nur ganze Reihen und Pflanzen)`, `${rn} Reihen · ${pr} Pflanzen je Reihe = ${rn * pr} Pflanzen`]); }
+      else { const p = platz[i % platz.length], rn = Math.floor(100 / p[1]), pr = Math.floor(100 / p[2]); aufg.push([`Für ${p[0]} rechnet man ${p[1]} cm Abstand zwischen den Reihen und ${p[2]} cm in der Reihe. Wie viele Pflanzen passen in ein Beet, das 1 m lang und 1 m breit ist? (nur ganze Reihen und Pflanzen)`, `${rn} Reihen · ${pr} Pflanzen je Reihe = ${rn * pr} Pflanzen`]); }
     }
     let y = 0, svg = "";
     aufg.forEach(([q, a], i) => {

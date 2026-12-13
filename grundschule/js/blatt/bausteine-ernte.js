@@ -38,6 +38,8 @@ const RF = [
   ["Der Vitamin-C-Gehalt von Kohlrabi sinkt im Licht und in der Wärme schnell.", 1],
 ];
 const RFT = ["richtig", "falsch"];
+const waehle = (d, pool, n) => { if (d.modus !== "richtig") return mischen(pool).slice(0, n); const r = mischen(RF.filter(x => x[1]).map(x => x[0])), f = mischen(RF.filter(x => !x[1]).map(x => x[0])); const nf = Math.min(f.length, Math.round(n / 2)), nr = Math.min(r.length, n - nf); return mischen([...r.slice(0, nr), ...f.slice(0, n - nr)]); };
+
 
 const REIHEN = {
   wurzel: ["Wurzelgemüse ernten", ["Mit der Grabegabel den Boden lockern.", "Das Gemüse aus der Erde ziehen.", "Im Garteneimer einsammeln und waschen.", "Das Wasser mit den Erdresten zurück ins Beet gießen.", "Das Grüne abdrehen oder abschneiden."]],
@@ -99,7 +101,7 @@ baustein("ernte", {
     const nmax = NMAX[d.modus] || 14, n = Math.max(2, Math.min(nmax, +d.n || STD_N[d.modus] || 6));
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
-      if (!l.length || (nochmal && !d.fest)) l = mischen(pool).slice(0, n);
+      if (!l.length || (nochmal && !d.fest)) l = waehle(d, pool, n);
       else if (nochmal) l = mischen(l);
       else if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
       d.items = l; d.n = l.length;
@@ -190,7 +192,8 @@ const R = {
   rechnen(d, c) {
     const n = Math.max(2, Math.min(8, +d.n || 4)), o = { fam: c.fam, size: c.size }, br = [];
     const arten = d.art === "gemischt" || !d.art ? ["kompott", "broetchen", "flamm"] : [d.art], aufg = [];
-    for (let i = 0; i < n; i++) {
+    const push0 = aufg.push.bind(aufg); aufg.push = x => aufg.some(y => y[0] === x[0]) ? aufg.length : push0(x);
+    for (let i = 0, k = 0; aufg.length < n && k < n * 8; k++, i = k) {
       const art = arten[i % arten.length], z = d.mix[(i * 2) % 30];
       if (art === "kompott") { const k = [2, 3, 4, 5][Math.floor(z * 4)], w = ["Zucker", "Butter", "Wasser"][Math.floor(d.mix[(i * 2 + 1) % 30] * 3)], f = { Zucker: [100, "g"], Butter: [25, "g"], Wasser: [250, "ml"] }[w];
         aufg.push([`Für 1 kg Äpfel braucht man ${f[0]} ${f[1]} ${w === "Zucker" ? "Zucker" : w === "Butter" ? "Butter" : "Wasser"} für Apfelkompott. Wie viel ${w === "Wasser" ? "Wasser" : w} braucht man für ${k} kg Äpfel?`, `${k * f[0]} ${f[1]}`]); }
