@@ -663,3 +663,10 @@ figure.pr-abb figcaption{font-size:12.5px;color:var(--grau);margin-top:5px;line-
 .lp-bl.pr{display:block;columns:2 420px;column-gap:36px}
 .lp-bl.pr>.lp-b{break-inside:avoid-column;margin-bottom:8px}
 .lp-bl.pr.pr1{display:grid;columns:auto}
+
+/* KMK: Einleitung über die volle Breite, Listen dürfen umbrechen – keine Leerspalten */
+.lp-bl.kmk>.lp-b{break-inside:auto}
+.lp-bl.kmk .lp-b li,.lp-bl.kmk .lp-b p{break-inside:avoid}
+.lp-bl.kmk>.lp-b:has(>p):not(:has(>ul)):not(:has(>ol)){column-span:all;max-width:1000px}
+.lp-bl.kmk>.lp-b:has(>.lp-bt):not(:has(>ul)){column-span:all}
+.lp-bl.kmk .lp-bt,.lp-bl.kmk .lp-b>p:has(+ul),.lp-bl.kmk .lp-b>.lp-bt+p{break-after:avoid}

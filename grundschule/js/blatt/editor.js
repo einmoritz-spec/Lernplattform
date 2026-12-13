@@ -109,7 +109,15 @@ function rueck() { const h = H(); if (!h.u.length) return; h.r.push(JSON.stringi
 function vor() { const h = H(); if (!h.r.length) return; h.u.push(JSON.stringify(doc)); ersetze(JSON.parse(h.r.pop())); }
 function ersetze(neu) { Object.keys(doc).forEach(k => delete doc[k]); Object.assign(doc, neu); if (wahl && !doc.bs.find(b => b.id === wahl)) wahl = null; geaendert(true); }
 
+/* Klassenübersicht braucht Querformat: allein auf dem Blatt wird es automatisch gesetzt (und zurückgenommen), sonst ein Hinweis */
+function bewertungFormat() {
+  const bw = doc.bs.filter(b => b.typ === "bewertung"); if (!bw.length || geteilt) return;
+  const quer = bw.some(b => b.form === "klasse"), allein = doc.bs.every(b => b.typ === "bewertung" || b.typ === "umbruch");
+  if (quer && doc.s.format !== "quer") { if (allein) { doc.s.format = "quer"; doc.s.querAuto = true; } else if (!doc.s.querHinweis) { doc.s.querHinweis = true; meldung("Klassenübersicht: besser Seite → Querformat"); } }
+  else if (!quer && doc.s.querAuto && doc.s.format === "quer") { doc.s.format = "hoch"; delete doc.s.querAuto; }
+}
 function geaendert(panel) {
+  bewertungFormat();
   ABSpeicher.speichere(doc); gespeichert();
   app.zaehler?.();
   planeRender();
