@@ -56,19 +56,39 @@ const BEGRIFFE = [
   ["Imago", "erwachsenes Insekt"], ["Exhaustor", "Gerät, mit dem man kleine Tiere einsaugt"],
   ["Phytophag", "pflanzenfressend"], ["Strukturvielfalt", "viele verschiedene Verstecke und Nistplätze"],
   ["Biotop", "Lebensraum von Tieren und Pflanzen"], ["Mesofauna", "Tiere bis 2 mm Körpergröße"]];
-/* Bilder: [Name, Datei, Seitenverhältnis Breite/Höhe] */
+/* Bilder: [Name, Datei, Breite/Höhe, Gruppe] – Fotos aus dem Handbuch S. 66, 121, 124; Zeichnungen aus Material 3.1 und 3.2 */
 const BD = "bilder/schulgarten/nuetzlinge/";
+const GRUPPEN = { nisthilfen: "Nisthilfen", neozoen: "Neue Tiere im Garten", ameisen: "Ameisenlöwe und Ameisenjungfer", boden: "Bodentiere: mit bloßem Auge", lupe: "Bodentiere: mit der Lupe", mikro: "Bodentiere: mit dem Mikroskop", geraete: "Geräte zum Fangen und Untersuchen" };
 const BILDER = [
-  ["Hornissenkasten", "hornissenkasten", 200 / 299], ["Hohle Stängel in Blechdose", "pflanzenstaengel-dose", 200 / 296], ["Ziegel-Nisthilfe", "ziegel-nisthilfe", 205 / 303], ["Wildbienenhotel", "wildbienenhotel", 630 / 486],
-  ["Ameisenlöwe", "ameisenloewe", 208 / 299], ["Ameisenjungfer", "ameisenjungfer", 434 / 297],
-  ["Asiatischer Marienkäfer", "asiatischer-marienkaefer", 203 / 177], ["Büffelzikade", "buffelzikade", 203 / 173], ["Kartoffelkäfer", "kartoffelkaefer", 203 / 173]];
-const BNAMEN = BILDER.map(b => b[0]);
+  ["Hornissenkasten", "hornissenkasten", 200 / 299, "nisthilfen"], ["Hohle Stängel in Blechdose", "pflanzenstaengel-dose", 200 / 296, "nisthilfen"], ["Ziegel-Nisthilfe", "ziegel-nisthilfe", 205 / 303, "nisthilfen"], ["Wildbienenhotel", "wildbienenhotel", 630 / 486, "nisthilfen"],
+  ["Ameisenlöwe", "ameisenloewe", 208 / 299, "ameisen"], ["Ameisenjungfer", "ameisenjungfer", 434 / 297, "ameisen"],
+  ["Asiatischer Marienkäfer", "asiatischer-marienkaefer", 203 / 177, "neozoen"], ["Büffelzikade", "buffelzikade", 203 / 173, "neozoen"], ["Kartoffelkäfer", "kartoffelkaefer", 203 / 173, "neozoen"],
+  ["Steinkriecher", "steinkriecher", 306 / 917, "boden"], ["Erdläufer", "erdlaeufer", 438 / 834, "boden"], ["Bandfüßer", "bandfuesser", 196 / 728, "boden"], ["Saftkugler", "saftkugler", 448 / 422, "boden"],
+  ["Kugelassel", "kugelassel", 468 / 439, "boden"], ["Schnurfüßer", "schnurfuesser", 1153 / 288, "boden"], ["Regenwurm", "regenwurm", 1053 / 293, "boden"],
+  ["Raubmilbe", "raubmilbe", 528 / 936, "lupe"], ["Hornmilbe", "hornmilbe", 432 / 588, "lupe"], ["Modermilbe", "modermilbe", 417 / 591, "lupe"], ["Schildkrötenmilbe", "schildkroetenmilbe", 381 / 388, "lupe"], ["Springschwanz", "springschwanz", 1000 / 681, "lupe"],
+  ["Rädertierchen", "raedertierchen", 380 / 348, "mikro"], ["Milbe", "milbe-mikro", 398 / 286, "mikro"], ["Fadenwurm", "fadenwurm", 438 / 256, "mikro"], ["Ruderfußkrebs", "ruderfusskrebs", 362 / 395, "mikro"],
+  ["Uhrglastierchen", "uhrglastierchen", 341 / 306, "mikro"], ["Schmelztierchen", "schmelztierchen", 408 / 314, "mikro"], ["Bärtierchen", "baertierchen", 367 / 294, "mikro"],
+  ["Pinzette", "pinzette", 477 / 349, "geraete"], ["Lupe", "lupe", 464 / 411, "geraete"], ["Beobachtungsdose", "dosen", 223 / 396, "geraete"], ["Barberfalle", "barberfalle", 454 / 564, "geraete"],
+  ["Kescher", "kescher", 565 / 462, "geraete"], ["Klopfschirm", "klopfschirm", 542 / 298, "geraete"], ["Wanne", "wanne", 530 / 313, "geraete"], ["Exhaustor", "exhaustor", 398 / 469, "geraete"], ["Lichtfalle", "lichtfalle", 197 / 582, "geraete"]];
+const BILD = n => BILDER.find(b => b[0] === n);
+const BGRUPPE = g => BILDER.filter(b => b[3] === g).map(b => b[0]);
+/* Bodentiere: womit sieht man sie? (Material 3.1) und wovon leben sie? (Material 3.1, Text auf Blatt 3) */
+const WOMIT = [...BGRUPPE("boden").map(n => [n, 0]), ...BGRUPPE("lupe").map(n => [n, 1]), ...BGRUPPE("mikro").map(n => [n, 2])];
+const WOMITT = ["bloßes Auge", "Lupe", "Mikroskop"];
+const ERN = [["Kugelassel", 0], ["Springschwanz", 1], ["Modermilbe", 1], ["Fadenwurm", 1], ["Erdläufer", 2], ["Raubmilbe", 2]];
+const ERNT = ["Pflanzenabfall", "Bakterien und Pilze", "andere Tiere"];
+/* Geräte mit eindeutiger Aufgabe (Buch S. 121, 127) */
+const GBILD = ["Barberfalle", "Kescher", "Klopfschirm", "Lichtfalle", "Exhaustor"];
+const GAUFG = { Barberfalle: "fängt am Boden lebende Tiere, z. B. Laufkäfer", Kescher: "fängt Fluginsekten an krautigen Pflanzen", Klopfschirm: "fängt Käfer und Wanzen von Sträuchern und Bäumen", Lichtfalle: "lockt nachtaktive Insekten an", Exhaustor: "saugt Spinnen und andere kleine Tiere ein" };
 const PFLANZEN = { stockrose: "Stockrose", brennnessel: "Brennnessel", distel: "Distel", frei: "Eigene Pflanze" };
 
 const MODI = [
   ["hilfe", "Wer wird gefördert?", "Welche Tiere helfen wir damit? Schreibe die Tiere dazu.", "schreiben", "M12 21v-7M12 14c-3 0-5-2-5-5 3 0 5 2 5 5zM12 14c3 0 5-2 5-5-3 0-5 2-5 5z"],
   ["geraet", "Welches Gerät fängt wen?", "Welches Gerät passt? Schreibe das Gerät dazu.", "schreiben", "M12 3a6 6 0 1 0 0 12 6 6 0 0 0 0-12M12 15v6"],
   ["bild", "Bilder beschriften", "Wie heißt das? Schreibe den Namen unter das Bild.", "schreiben", "M4 4h7v7H4zM4 16h16M4 20h16M14 6h6M14 9h4"],
+  ["geraetbild", "Gerät und Aufgabe verbinden", "Welches Gerät passt zu welcher Aufgabe? Schreibe den Buchstaben in das Kästchen.", "verbinden", "M4 7h6M14 17h6M10 7c4 0 0 10 4 10"],
+  ["womit", "Womit erkennst du das Tier?", "Kreuze an: Womit kannst du das Tier erkennen?", "ankreuzen", "M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12M14.5 14.5L20 20"],
+  ["ernaehrung", "Wovon leben die Bodentiere?", "Kreuze an: Wovon lebt das Tier?", "ankreuzen", "M4 12h16M12 4v16"],
   ["richtig", "Richtig oder falsch?", "Kreuze an: Ist die Aussage richtig oder falsch?", "ankreuzen", "M4 12l5 5 11-11"],
   ["reihe", "Reihenfolge ordnen", "Bringe die Schritte in die richtige Reihenfolge. Schreibe die Zahlen davor.", "nummerieren", "M5 6h2M5 12h2M5 18h2M10 6h9M10 12h9M10 18h9"],
   ["begriffe", "Begriffe erklären", "Was passt zusammen? Schreibe den Buchstaben in das Kästchen.", "verbinden", "M4 7h6M14 17h6M10 7c4 0 0 10 4 10"],
@@ -78,27 +98,27 @@ const MODUS = Object.fromEntries(MODI.map(m => [m[0], m]));
 const SYMS = MODI.map(m => m[3]);
 const ANWS = MODI.map(m => m[2]);
 const ist = (...m) => d => m.includes(d.modus);
-const MIT_AUSWAHL = ["hilfe", "geraet", "bild", "richtig", "begriffe"];
-const STD_N = { hilfe: 5, geraet: 5, bild: 4, richtig: 8, begriffe: 6 };
-const NMAX = { hilfe: HILFE.length, geraet: GERAETE.length, bild: BILDER.length, richtig: RF.length, begriffe: BEGRIFFE.length };
-const poolVon = d => d.modus === "hilfe" ? HILFE.map(x => x[0]) : d.modus === "geraet" ? GERAETE.map(x => x[0]) : d.modus === "bild" ? BNAMEN : d.modus === "richtig" ? RF.map(x => x[0]) : d.modus === "begriffe" ? BEGRIFFE.map(x => x[0]) : [];
-const sigVon = d => JSON.stringify([d.items, d.modus, +d.n, !!d.fest, d.was]);
+const MIT_AUSWAHL = ["hilfe", "geraet", "bild", "geraetbild", "womit", "ernaehrung", "richtig", "begriffe"];
+const STD_N = { hilfe: 5, geraet: 5, bild: 4, geraetbild: 5, womit: 8, ernaehrung: 6, richtig: 8, begriffe: 6 };
+const poolVon = d => d.modus === "hilfe" ? HILFE.map(x => x[0]) : d.modus === "geraet" ? GERAETE.map(x => x[0]) : d.modus === "bild" ? BGRUPPE(d.gruppe || "nisthilfen") : d.modus === "geraetbild" ? GBILD : d.modus === "womit" ? WOMIT.map(x => x[0]) : d.modus === "ernaehrung" ? ERN.map(x => x[0]) : d.modus === "richtig" ? RF.map(x => x[0]) : d.modus === "begriffe" ? BEGRIFFE.map(x => x[0]) : [];
+const sigVon = d => JSON.stringify([d.items, d.modus, +d.n, !!d.fest, d.was, d.gruppe]);
 
 baustein("nuetzlinge", {
   name: "Nützlinge und Tiere im Garten", kat: "sache", versteckt: true, such: "nützlinge nützling schädling tiere garten insekten wildbienen nisthilfe insektenhotel ohrwurm florfliege marienkäfer blattlaus kescher barberfalle neozoen ameisenlöwe biotop artenschutz stockrose schulgarten",
   ic: "M12 21v-7M12 14c-3 0-5-2-5-5 3 0 5 2 5 5zM12 14c3 0 5-2 5-5-3 0-5 2-5 5z",
-  neu: () => ({ anw: ANWS[0], sym: [SYMS[0]], modus: "hilfe", n: 5, items: [], fest: false, was: "nisthilfe", pro: 3, korr: false, speicher: true, pflanze: "stockrose", zeilen: 2, loesText: true }),
+  neu: () => ({ anw: ANWS[0], sym: [SYMS[0]], modus: "hilfe", n: 5, items: [], fest: false, was: "nisthilfe", pro: 3, gruppe: "nisthilfen", korr: false, speicher: true, pflanze: "stockrose", zeilen: 2, loesText: true }),
   anw: ANWS[0],
   f: [
     { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.map(m => [m[0], m[1]]), gen: true },
     { t: "wahl", k: "was", l: "Thema", o: Object.entries(REIHEN).map(([k, v]) => [k, v[0]]), gen: true, wenn: ist("reihe") },
     { t: "wahl", k: "pflanze", l: "Pflanze", o: Object.entries(PFLANZEN), wenn: ist("beobachten") },
     { t: "zahl", k: "zeilen", l: "Zeilen pro Pflanzenteil", min: 1, max: 4, wenn: ist("beobachten") },
+    { t: "wahl", k: "gruppe", l: "Bilder", o: Object.entries(GRUPPEN), gen: true, wenn: ist("bild") },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 16, gen: true, wenn: d => MIT_AUSWAHL.includes(d.modus) },
     { t: "zahl", k: "pro", l: "Bilder pro Zeile", min: 2, max: 4, wenn: ist("bild") },
     { t: "wuerfel", l: "Neu mischen", wenn: d => d.modus !== "beobachten" },
     { t: "eigen", k: "items", l: "Auswahl", wenn: d => MIT_AUSWAHL.includes(d.modus), html: d => { const an = new Set(d.items || []);
-      return `<div class="ab-seg mehr raster" style="--sp:${d.modus === "bild" ? 2 : 1}" data-mehrliste="items">${poolVon(d).map(p => `<button data-v="${p.replace(/"/g, "&quot;")}" class="${an.has(p) ? "an" : ""}">${p}</button>`).join("")}</div>`; } },
+      return `<div class="ab-seg mehr raster" style="--sp:${["bild", "womit"].includes(d.modus) ? 2 : 1}" data-mehrliste="items">${poolVon(d).map(p => `<button data-v="${p.replace(/"/g, "&quot;")}" class="${an.has(p) ? "an" : ""}">${p}</button>`).join("")}</div>`; } },
     { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => MIT_AUSWAHL.includes(d.modus) },
     { t: "an", k: "erste", l: "Schritt 1 vorgeben", wenn: ist("reihe") },
     { t: "an", k: "speicher", l: "Wörter vorgeben", wenn: ist("hilfe", "geraet", "bild") },
@@ -108,7 +128,7 @@ baustein("nuetzlinge", {
     const m = MODUS[d.modus] || MODI[0], pool = poolVon(d);
     const nochmal = sigVon(d) === d._sig;
     if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) d.fest = true;
-    const nmax = NMAX[d.modus] || 14, n = Math.max(2, Math.min(nmax, +d.n || STD_N[d.modus] || 6));
+    const nmax = MIT_AUSWAHL.includes(d.modus) ? pool.length : 14, n = Math.max(2, Math.min(nmax, +d.n || STD_N[d.modus] || 6));
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
       if (!l.length || (nochmal && !d.fest)) l = mischen(pool).slice(0, n);
@@ -189,12 +209,13 @@ const R = {
     return { h: y, svg, br };
   },
   bild(d, c) {
-    const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.min(c.size, 11) }, l = d.items.map(n => BILDER.find(b => b[0] === n));
-    const pro = Math.max(2, Math.min(4, +d.pro || 3)), gap = 5, cw = (c.w - gap * (pro - 1)) / pro, ih = Math.min(cw * 1.05, 70), lh = Math.max(10, fsz(c) * 2.4);
+    const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.min(c.size, 11) }, l = d.items.map(n => BILD(n));
+    const pro = Math.max(2, Math.min(4, +d.pro || 3)), gap = 5, cw = (c.w - gap * (pro - 1)) / pro, lh = Math.max(10, fsz(c) * 2.4);
     let y = 0, svg = ""; const br = [];
     if (d.speicher !== false) { const k = woerter(c, l.map(b => b[0]), os); svg += k.svg; y += k.h; }
     for (let z = 0; z * pro < l.length; z++) {
-      l.slice(z * pro, z * pro + pro).forEach((b, k) => {
+      const reihe = l.slice(z * pro, z * pro + pro), ih = Math.max(30, Math.min(70, Math.max(...reihe.map(b => cw / b[2]))));
+      reihe.forEach((b, k) => {
         const i = z * pro + k, x = k * (cw + gap);
         svg += `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(ih + lh)}" fill="#fff" fill-opacity="0"/>`;
         svg += S.bild(BD + b[1] + ".png", x, y, cw, ih) + linie0(x, y + ih + lh - 2.4, x + cw);
@@ -203,6 +224,21 @@ const R = {
       y += ih + lh + 4; br.push(y);
     }
     return { h: y - 4, svg, br };
+  },
+  womit(d, c) { return bildTabelle(d, c, d.items.map(n => [n, WOMIT.find(x => x[0] === n)[1]]), WOMITT); },
+  ernaehrung(d, c) { return bildTabelle(d, c, d.items.map(n => [n, ERN.find(x => x[0] === n)[1]]), ERNT); },
+  geraetbild(d, c) {
+    const l = d.items, o = { fam: c.fam, size: c.size }, s = Math.min(8, fsz(c) * 2), iw = 46, ih = 26, bx = iw + 6, rx = bx + s + 10, rw = c.w - rx;
+    const sh = d.perm2.slice(0, l.length), pos = k => sh.indexOf(k);
+    let y = 0, svg = ""; const br = [];
+    l.forEach((p, i) => {
+      const j = sh[i], t = satz(`${BUCH[i]})  ${GAUFG[l[j]]}`, { w: rw, ...o, x0: 0, y0: 0 }), rh = Math.max(ih + 4, t.h + 4);
+      svg += hit(i, y, rh, c.w) + S.bild(BD + BILD(p)[1] + ".png", 0, y + (rh - ih) / 2, iw, ih) + kasten(bx, y + (rh - s) / 2, s);
+      if (c.loes) svg += txt(bx + s / 2, y + rh / 2 + fsz(c) * .36, BUCH[pos(i)], { ...o, anchor: "mitte", b: true, farbe: L });
+      svg += `<g transform="translate(${r2(rx)} ${r2(y + (rh - t.h) / 2)})">${t.svg}</g>` + S.linie(0, y + rh, c.w, y + rh, { farbe: FARBE.hell, d: .25 });
+      y += rh; br.push(y);
+    });
+    return { h: y, svg, br };
   },
   beobachten(d, c) {
     const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.min(c.size, 11) }, teile = ["Blatt", "Stängel", "Blüte", "Frucht / Same"], z = Math.max(1, Math.min(4, +d.zeilen || 2)), rh = 9.5;
@@ -225,6 +261,23 @@ const R = {
     return { h: y + th, svg, br: [y, ...br.slice(1)].filter(v => v > y) };
   },
 };
+
+/* Bild und Name links, Ankreuzspalten rechts */
+function bildTabelle(d, c, l, kopf) {
+  const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.max(7, c.size * .8) }, s = 5, iw = 44, ih = 24;
+  const bw = kopf.map(t => Math.max(txtBreite(t, os), s) + 4), tot = bw.reduce((a, b) => a + b, 0) + 3 * kopf.length;
+  const xs = []; let x = c.w - tot; kopf.forEach((t, k) => { xs.push(x); x += bw[k] + 3; });
+  let y = 0, svg = ""; const br = [];
+  kopf.forEach((t, k) => { svg += txt(xs[k] + bw[k] / 2, 4, t, { ...os, anchor: "mitte", farbe: FARBE.grau }); });
+  y = 8;
+  l.forEach(([n, a], i) => {
+    const b = BILD(n), rh = ih + 5, my = y + rh / 2;
+    svg += hit(i, y, rh, c.w) + S.bild(BD + b[1] + ".png", 0, y + 2.5, iw, ih) + txt(iw + 5, my + fsz(c) * .35, n, o);
+    xs.forEach((x0, q) => { const cx = x0 + bw[q] / 2 - s / 2; svg += kasten(cx, my - s / 2, s); if (c.loes && a === q) svg += kreuz(cx + s / 2, my, s * 1.3); });
+    svg += S.linie(0, y + rh, c.w, y + rh, { farbe: FARBE.hell, d: .25 }); y += rh; br.push(y);
+  });
+  return { h: y, svg, br };
+}
 
 /* gemeinsames Layout: Aussage links, zwei Ankreuzspalten rechts */
 function zweiSpalten(d, c, l, kopf, korr) {
@@ -253,8 +306,14 @@ const bei = (k, name, extra = {}) => ({ name, typ: "nuetzlinge", ic: MODUS[k][4]
 const EIN = [
   bei("hilfe", "Wer wird gefördert?", { n: STD_N.hilfe }),
   bei("geraet", "Welches Gerät fängt wen?", { n: STD_N.geraet }),
-  bei("bild", "Nisthilfen beschriften", { n: 4, pro: 2, items: BNAMEN.slice(0, 4) }),
-  bei("bild", "Neue Tiere im Garten beschriften", { n: 3, pro: 3, items: BNAMEN.slice(6) }),
+  bei("bild", "Nisthilfen beschriften", { n: 4, pro: 2, items: BGRUPPE("nisthilfen"), gruppe: "nisthilfen" }),
+  bei("bild", "Neue Tiere im Garten beschriften", { n: 3, pro: 3, items: BGRUPPE("neozoen"), gruppe: "neozoen" }),
+  bei("bild", "Bodentiere im Kompost beschriften", { n: 6, pro: 3, gruppe: "boden" }),
+  bei("bild", "Winzige Bodentiere beschriften", { n: 6, pro: 3, gruppe: "mikro" }),
+  bei("bild", "Fanggeräte beschriften", { n: 6, pro: 3, gruppe: "geraete" }),
+  bei("geraetbild", "Gerät und Aufgabe verbinden", { n: 5 }),
+  bei("womit", "Womit erkennst du das Tier?", { n: 8 }),
+  bei("ernaehrung", "Wovon leben die Bodentiere?", { n: 6 }),
   bei("richtig", "Richtig oder falsch?", { n: STD_N.richtig }),
   bei("reihe", "Der Ameisenlöwe: Reihenfolge", { was: "ameisenloewe" }),
   bei("reihe", "Nisthilfe bauen: Reihenfolge", { was: "nisthilfe" }),

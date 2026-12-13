@@ -145,6 +145,25 @@ Im Garten leben viele Tiere. Manche fressen die Blattläuse von unseren Pflanzen
 ![Asiatischer Marienkäfer](schulgarten/nuetzlinge/asiatischer-marienkaefer.png)
 ![Büffelzikade](schulgarten/nuetzlinge/buffelzikade.png)
 ![Kartoffelkäfer](schulgarten/nuetzlinge/kartoffelkaefer.png)
+![Steinkriecher](schulgarten/nuetzlinge/steinkriecher.png)
+![Erdläufer](schulgarten/nuetzlinge/erdlaeufer.png)
+![Bandfüßer](schulgarten/nuetzlinge/bandfuesser.png)
+![Saftkugler](schulgarten/nuetzlinge/saftkugler.png)
+![Kugelassel](schulgarten/nuetzlinge/kugelassel.png)
+![Schnurfüßer](schulgarten/nuetzlinge/schnurfuesser.png)
+![Regenwurm](schulgarten/nuetzlinge/regenwurm.png)
+![Raubmilbe](schulgarten/nuetzlinge/raubmilbe.png)
+![Hornmilbe](schulgarten/nuetzlinge/hornmilbe.png)
+![Modermilbe](schulgarten/nuetzlinge/modermilbe.png)
+![Schildkrötenmilbe](schulgarten/nuetzlinge/schildkroetenmilbe.png)
+![Springschwanz](schulgarten/nuetzlinge/springschwanz.png)
+![Rädertierchen](schulgarten/nuetzlinge/raedertierchen.png)
+![Milbe](schulgarten/nuetzlinge/milbe-mikro.png)
+![Fadenwurm](schulgarten/nuetzlinge/fadenwurm.png)
+![Ruderfußkrebs](schulgarten/nuetzlinge/ruderfusskrebs.png)
+![Uhrglastierchen](schulgarten/nuetzlinge/uhrglastierchen.png)
+![Schmelztierchen](schulgarten/nuetzlinge/schmelztierchen.png)
+![Bärtierchen](schulgarten/nuetzlinge/baertierchen.png)
 
 ## Aufgaben
 - ★ Wie nennt man Tiere, die dem Gärtner helfen? => Nützlinge
@@ -162,6 +181,11 @@ Im Garten leben viele Tiere. Manche fressen die Blattläuse von unseren Pflanzen
 - ★★ Warum ist die Einteilung in Nützlinge und Schädlinge einseitig? => Ohne Blattläuse gäbe es keine Marienkäfer und ohne Raupen keine Meisen.
 - ★★ Warum sind Ameisen nicht einfach Nützlinge? => Sie beschützen Blattlauskolonien als ihre „Nutztiere“.
 - ★★ Was sind Neozoen? => Tiere, die erst durch den Menschen bei uns eingeführt oder eingeschleppt wurden
+- ★ Womit erkennst du einen Regenwurm im Kompost? => mit bloßem Auge
+- ★★ Womit erkennst du Rädertierchen und Bärtierchen? => nur mit dem Mikroskop
+- ★★ Wovon leben Springschwänze, Modermilben und Fadenwürmer? => Sie weiden Bakterien und Pilze im Boden ab.
+- ★★ Was fressen Asseln, Dungwürmer und Engerlinge? => pflanzlichen Abfall
+- ★★ Nenne zwei räuberische Tiere im Kompost. => z. B. Erdläufer, Steinläufer, Raubmilbe, Weberknecht, Spinne
 - ★★ Nenne ein Neozoon im Garten. => z. B. Kirschessigfliege, Asiatischer Marienkäfer, Büffelzikade, Kartoffelkäfer
 - ★★★ Warum schadet Gift auch den Nützlingen? => Es trifft auch Räuber und Bestäuber, reichert sich in der Nahrungskette an und stört Bodenpilze und Destruenten.
 - ★★★ Was ist ein Lebensraum aus zweiter Hand? => ein Biotop im Garten als Ersatz für natürliche Lebensräume, die der Mensch zerstört hat
