@@ -1,20 +1,20 @@
 /* Arbeitsblatt – Speicher (IndexedDB), immer geladen */
 window.ABSpeicher = (() => {
 "use strict";
-const DB = "gsp-arbeitsblatt", ST = "blaetter";
-let db = null, docs = [], aktuellId = null, bereit = null;
+const DB = "gsp-arbeitsblatt", ST = "blaetter", EIG = "eigene";
+let db = null, docs = [], eigene = [], aktuellId = null, bereit = null;
 const lsGet = (k, d) => { try { const v = localStorage.getItem("gsp." + k); return v == null ? d : JSON.parse(v); } catch { return d; } };
 const lsSet = (k, v) => { try { localStorage.setItem("gsp." + k, JSON.stringify(v)); } catch {} };
 const uid = () => Math.random().toString(36).slice(2, 10);
 
 function oeffnen() {
   return new Promise((ok, fehl) => {
-    const r = indexedDB.open(DB, 1);
-    r.onupgradeneeded = () => r.result.createObjectStore(ST, { keyPath: "id" });
+    const r = indexedDB.open(DB, 2);
+    r.onupgradeneeded = () => { for (const n of [ST, EIG]) if (!r.result.objectStoreNames.contains(n)) r.result.createObjectStore(n, { keyPath: "id" }); };
     r.onsuccess = () => ok(r.result); r.onerror = () => fehl(r.error);
   });
 }
-const tx = (modus, fn) => new Promise((ok, fehl) => { const t = db.transaction(ST, modus); const s = t.objectStore(ST); const r = fn(s); t.oncomplete = () => ok(r?.result); t.onerror = () => fehl(t.error); });
+const tx = (modus, fn, st = ST) => new Promise((ok, fehl) => { const t = db.transaction(st, modus); const s = t.objectStore(st); const r = fn(s); t.oncomplete = () => ok(r?.result); t.onerror = () => fehl(t.error); });
 
 function leer(name = "Arbeitsblatt") {
   return {
@@ -26,8 +26,9 @@ function leer(name = "Arbeitsblatt") {
 async function init() {
   if (bereit) return bereit;
   bereit = (async () => {
-    try { db = await oeffnen(); docs = await tx("readonly", s => s.getAll()) || []; }
-    catch { db = null; docs = lsGet("abNotfall", []); }
+    try { db = await oeffnen(); docs = await tx("readonly", s => s.getAll()) || []; eigene = await tx("readonly", s => s.getAll(), EIG) || []; }
+    catch { db = null; docs = lsGet("abNotfall", []); eigene = lsGet("abEigene", []); }
+    eigene.sort((a, b) => (a.erstellt || 0) - (b.erstellt || 0));
     docs.sort((a, b) => (a.erstellt || 0) - (b.erstellt || 0));
     aktuellId = lsGet("abAktuell", null);
     if (!docs.length) { const d = leer(); docs.push(d); await speichereSofort(d); }
@@ -56,6 +57,10 @@ return {
   setze(id) { if (docs.find(d => d.id === id)) { aktuellId = id; lsSet("abAktuell", id); } },
   async neu(doc) { const d = doc || leer(); if (!d.id || docs.some(x => x.id === d.id)) d.id = uid(); d.erstellt = Date.now(); docs.push(d); await speichereSofort(d); this.setze(d.id); return d; },
   speichere,
+  /* eigene Vorlagen (art "blatt") und Bausteine (art "baustein") */
+  eigene: art => eigene.filter(e => !art || e.art === art),
+  async eigenesSpeichern(e) { e.id ||= uid(); e.erstellt ||= Date.now(); eigene = eigene.filter(x => x.id !== e.id).concat(e); if (db) await tx("readwrite", s => s.put(e), EIG).catch(() => {}); else lsSet("abEigene", eigene); return e; },
+  async eigenesLoeschen(id) { eigene = eigene.filter(x => x.id !== id); if (db) await tx("readwrite", s => s.delete(id), EIG).catch(() => {}); else lsSet("abEigene", eigene); },
   async loesche(id) {
     docs = docs.filter(d => d.id !== id);
     if (db) await tx("readwrite", s => s.delete(id)).catch(() => {}); else lsSet("abNotfall", docs);

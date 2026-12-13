@@ -11,6 +11,7 @@
 .ab-editor.bib-zu.eig-zu{grid-template-columns:28px 1fr 28px}
 /* Blatt bleibt beim Auswählen an derselben Stelle: ohne rechte Leiste wird deren Platz freigehalten */
 .ab-editor.eig-weg:not(.schmal) .ab-mitte{padding-right:328px}
+body.ab-geteilt .ab-editor.eig-weg .ab-mitte{padding-right:0}
 .ab-editor.eig-weg{grid-template-columns:232px 1fr 0px}
 .ab-editor.eig-weg.bib-zu{grid-template-columns:28px 1fr 0px}
 .ab-editor.eig-weg .ab-eig{border-left:0;overflow:hidden}
@@ -718,3 +719,16 @@ body.ab-modus,html:has(body.ab-modus){overflow:hidden;overscroll-behavior:none}
 .ab-rahmen:not(.handy) .ab-band .ab-seg[data-stufe]{flex-direction:column;align-items:stretch;width:auto}
 .ab-rahmen:not(.handy) .ab-band .ab-seg[data-stufe] button{height:19px;padding:0 9px;justify-content:flex-start;align-items:center}
 .ab-rahmen:not(.handy) .ab-band .ab-seg[data-stufe] button{display:flex;text-align:left;width:100%}
+.ab-marke.senk{right:auto;width:3px}
+/* Meine Bausteine in der Bibliothek */
+.ab-bib-eigen{display:flex;align-items:center;position:relative}
+.ab-bib-eigen .ab-bib-el span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.ab-bib-eigen .ab-bib-el{padding-right:28px;min-width:0}
+.ab-bib-weg{position:absolute;right:4px;width:22px;height:22px;display:grid;place-items:center;border-radius:6px;color:var(--hell);opacity:0;border:0;background:none;cursor:pointer}
+.ab-bib-weg svg{width:13px;height:13px}
+.ab-bib-eigen:hover .ab-bib-weg{opacity:1}
+.ab-bib-weg:hover{background:#e9e5dc;color:var(--tinte)}
+.ab-editor.schmal .ab-bib-weg{opacity:1}
+.ab-bearbeiten{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 14px 0 11px;border:0;border-radius:9px;background:var(--akzent);color:#fff;font:inherit;font-size:14px;font-weight:800;cursor:pointer;margin-right:2px}
+.ab-bearbeiten svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+.ab-bearbeiten:hover{background:#2459bd}
