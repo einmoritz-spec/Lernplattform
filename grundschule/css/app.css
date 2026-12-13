@@ -611,3 +611,5 @@ h4 .quelle{font-size:.62em;margin-left:8px;font-weight:600}
 .mat-zu{border:0;background:none;font-size:26px;line-height:1;color:var(--grau);cursor:pointer;padding:0 4px}
 .mat-seite{overflow:auto;background:var(--flaeche);padding:16px}
 .mat-seite img{display:block;width:100%;height:auto;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.15)}
+.bilder figure.bild.gross{flex:1 1 100%;max-width:880px}
+.bilder figure.bild.gross img{height:auto;max-height:680px}

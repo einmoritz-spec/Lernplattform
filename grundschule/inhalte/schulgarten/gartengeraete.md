@@ -4,86 +4,107 @@ bereich: gestalten
 klassen: 1, 2, 3, 4
 kurz: Werkzeuge kennen, richtig benutzen, pflegen – und Regeln für die Sicherheit.
 lehrplan: th26-sg-4, th10-sg-2
-bild: schulgarten/geraete.svg
+bild: schulgarten/buch/geraete-lkb29.png
 laender: th
+buch: lkb 22, 29–31, 115–116 | mat 1.9
 schlagworte: Gartengeräte, Spaten, Grabegabel, Harke, Rechen, Hacke, Pflanzkelle, Gießkanne, Schubkarre, Gartenschere, Sicherheit, Handschuhe, Giftpflanzen, Unfall
 ---
 ## Sachinfo
-### Wichtige Geräte im Überblick
-| Gerät | Verwendung |
-|---|---|
-| Spaten | Boden umgraben, Löcher stechen |
-| Grabegabel | Boden lockern, Kartoffeln ernten |
-| Harke (Rechen) | Boden glätten, Steine entfernen, Laub zusammenrechen |
-| Hacke, Krail | Boden lockern, Unkraut entfernen |
-| Pflanzkelle (Handschaufel) | kleine Pflanzlöcher graben |
-| Pflanzholz | Löcher für Setzlinge stechen |
-| Gießkanne | gießen (mit Brause für Saaten) |
-| Schubkarre | Erde, Kompost, Laub transportieren |
-| Gartenschere | Zweige, Kräuter, Blumen schneiden |
+### Geräte auswählen [[lkb 29–31]]
+Für die Auswahl zählen das Alter der Kinder, die Größe und Struktur der Pflanzflächen und die Art der Arbeiten. **Kleingeräte** wie Handhacke und Handgrubber eignen sich besonders für Anfänger und kleinräumige Arbeiten, etwa auf Hochbeeten. Haben die Kinder damit Erfahrung und Sicherheit gewonnen, sind für größere Beete **Geräte mit Stiel** besser: Man arbeitet schneller und schont den Rücken. Die Stiellänge richtet sich nach dem Alter der Kinder. Damit alle praktisch arbeiten können, braucht es genügend Geräte. Die Tabelle gilt für eine Gruppe von 25 Kindern.
 
-Dazu: **Handschuhe**, **Saatrille**, **Maßband**.
+| Gerät | Einsatz | Anzahl |
+|---|---|---|
+| Spaten | Grabearbeiten, Gehölzpflanzung; bei schwerem Boden nur kleine Erdmengen abstechen | 6–8 |
+| Schaufel | Umschichten von lockerem Material, Kompost aufbringen | 4 |
+| Grabegabel | Boden lockern, gröberes Material umschichten; schont Regenwürmer | 6–8 |
+| Mistgabel | unreifen Kompost umsetzen, Heu aufnehmen | 1 |
+| Rechen (Harke) | Beet vorbereiten, Boden fein krümeln, krautiges Material aufnehmen | 6 |
+| Grubber | Boden oberflächlich lockern | 2–4 |
+| Kleiner Krail | Universalgerät zum Lockern und Beetvorbereiten; schont Regenwürmer | 2–4 |
+| Sauzahn | tiefe Lockerung ohne Umschichten; schont die Bodentiere | 2 |
+| Bügelhacke | Jäten, Wegepflege | 1–2 |
+| Hacke | Jäten, fest verwurzelte Pflanzen entfernen | 1–2 |
+| Laubbesen | Laub zusammenfegen (nur leichtes Material) | 2 |
+| Pflanzschaufel | Pflanzen setzen (nur in gut gelockertem Boden) | 6–10 |
+| Handhacke | kleinräumig jäten; besonders für Hochbeete | 2–4 |
+| Handgrubber | kleinräumig lockern und jäten; besonders für Hochbeete | 6–10 |
+| Pflanzschnur mit Pflöcken | Beete und Beetreihen anlegen; nach Gebrauch gleich aufwickeln | 5 |
+| Pflanzholz | Pflanzen setzen, besonders Zwiebeln | 2–4 |
+| Gartenschere | feine Schnittarbeiten; 0,5 cm oberhalb einer Knospe schräg ansetzen | 6–10 |
+| Astschere, Astsäge | grobe Schnittarbeiten | je 1 |
 
-### Sicherheitsregeln
-- Geräte senkrecht mit Stiel bzw. Spitze nach unten **tragen**, nicht laufen, nicht herumschwingen, nicht werfen.
-- Geräte **nie** mit den Zinken oder der Schneide nach oben ablegen (Rechen mit Zinken nach unten – sonst Verletzung!).
-- **Abstand halten** beim Graben und Hacken.
-- Scharfe Geräte nur nach **Einweisung** benutzen.
-- Feste Schuhe; Handschuhe bei Dornen und Brennnesseln.
-- **Giftige Pflanzen** nicht essen (z. B. Eibe, Goldregen, Maiglöckchen, Herbstzeitlose). Nur essen, was die Lehrkraft freigibt.
-- Nach der Arbeit Geräte wegräumen und Hände waschen.
+### Weitere Ausstattung [[lkb 31]]
+- **Eimer** zum Transportieren; alte Farbeimer reichen. Einige bleiben sauber und werden nur für die **Ernte** benutzt.
+- **Gießkannen:** Für Grundschulkinder wegen des Gewichts kleine Kannen mit etwa 2,5–5 Litern, für Ältere 10 Liter.
+- **Arbeitshandschuhe** schützen; nasse Handschuhe vor dem Wegräumen trocknen.
+- **Schubkarre** am besten mit Vollgummireifen („unplattbar“).
+- **Großgeräte** (Häcksler, Rasenmäher) nur durch eingewiesene Erwachsene, meist Hausmeister oder Bauhof.
+- Neue Gärten bekommen ihre Geräte nach und nach, z. B. durch Elternspenden oder Sponsoring örtlicher Gartenbaubetriebe.
+
+### Richtig arbeiten [[lkb 31]]
+Der Gebrauch der Geräte wird mit den Kindern erarbeitet und geübt. Geräte müssen robust sein, und doch überschätzen viele ihre Stabilität: Schon zahlreiche Spaten sind beim Hebeln zerbrochen. Den Spaten setzt man vor allem in schweren Böden so an, dass nur eine **kleine Bodenmenge** bewegt wird; dann verkantet er nicht.
+
+### Sicherheit im Garten [[lkb 22]]
+Die wichtigsten Gefahrenquellen sind **offene Wasserflächen**, **giftige Pflanzen** und der **unsachgemäße Umgang mit Geräten**.
+- **Kleidung:** stabile Schuhe und robuste Kleidung; Flipflops und sehr leichte Kleidung gehören nicht in den Garten.
+- **Geräte** so benutzen, tragen und ablegen, dass sie niemanden verletzen. Beispiel aus dem Buch: Eine liegen gelassene Harke, auf die jemand tritt, schlägt mit dem Stiel an den Kopf.
+- Bei Unfällen in Gartenberufen stehen Handgeräte wie Gartenschere, Messer, Hammer und Spaten an der Spitze.
+- Die **Schulgartenordnung** soll auf den sicheren Umgang verweisen. Die Lehrkraft beurteilt Gefahren regelmäßig und unterweist die Kinder.
+- **Teiche** liegen abseits von Wegen und Spielbereichen und werden am Ufer gesichert.
+
+### Giftpflanzen [[lkb 115–116]]
+Alle giftigen Pflanzen zu entfernen ist wenig sinnvoll. Besser lernen die Kinder sie kennen, um Gefahren realistisch einzuschätzen. In Spielbereichen verzichtet man auf stark giftige Arten wie Pfaffenhütchen, Stechpalme, Seidelbast und Goldregen. Tödliche Vergiftungen entstehen eher durch **Verwechslungen**, etwa von Herbstzeitlose oder Maiglöckchen mit Bärlauch. Auch rohe Bohnen, Kartoffelbeeren und grün gewordene Kartoffeln sind giftig. Die Regel: **Nur essen, was man sicher kennt** – für den Rest gilt „Nur schauen, nicht kauen!“
+- **Bei Verdacht:** Ruhe bewahren, kein Salzwasser zum Erbrechen und keine Milch geben. Nach Haut- oder Augenkontakt reichlich mit Wasser spülen.
+- **Giftnotruf:** Die Lehrkraft notiert sich vorab die Nummer der nächsten Giftnotrufzentrale. Wichtig sind: Wer (Alter, Gewicht), was, wann, welche Menge, was wurde getan, wie geht es dem Kind.
 
 ### Pflege der Geräte
-Nach Gebrauch **Erde abbürsten**, trocknen und **trocken lagern**, **Stiele** ölen (Leinöl), Metallteile leicht einfetten. Jedes Gerät kommt zurück an seinen Platz – **Ordnung** schafft eine Gerätewand mit Umrissen. Verbogenes oder defektes Gerät melden.
-
-### Das richtige Gerät
-Kinder lernen, **Aufgabe und Gerät** zuzuordnen: Wer Kartoffeln erntet, nimmt die Grabegabel (Spaten würde sie durchstechen). Kindgerechte Geräte (kürzere Stiele) erleichtern die Arbeit.
-
-### Körperhaltung
-**Aus den Knien** arbeiten, nicht mit krummem Rücken; **Pausen**, abwechseln (graben/harken). Trinken und Sonnenschutz.
+Nach Gebrauch Erde abbürsten und die Geräte trocken lagern; jedes Gerät hat einen festen Platz, z. B. an einer Gerätewand mit Umrissen. [[ohne Beleg]]
 
 ## Typische Fehler
-- Harke liegt mit den Zinken nach oben – Verletzungsgefahr beim Drauftreten.
-- Beeren und Blätter einfach probieren.
+- Die Harke liegt mit den Zinken nach oben – Verletzungsgefahr.
+- Mit dem Spaten wird gehebelt – er kann zerbrechen.
+- Beeren und Blätter werden einfach probiert – vieles im Garten ist giftig.
 
 ## Für Kinder
-Mit dem **Spaten** graben wir um. Mit der **Harke** machen wir die Erde glatt. Werkzeuge legen wir immer mit den Spitzen **nach unten** hin.
+Mit dem **Spaten** graben wir um, mit der **Harke** machen wir die Erde glatt. Wir tragen Werkzeuge vorsichtig und legen sie nie mit den Spitzen nach oben hin. Wir essen nur, was die Lehrerin oder der Lehrer erlaubt.
 
 ## Bilder
-![Gartengeräte](schulgarten/geraete.svg)
+![Gartengeräte {ganz}](schulgarten/buch/geraete-lkb29.png)
 
 ## Aufgaben
 - ★ Womit gräbst du die Erde um? => mit dem Spaten
 - ★ Womit machst du die Erde glatt? => mit der Harke (dem Rechen)
-- ★ Wie legst du eine Harke ab? => mit den Zinken nach unten
-- ★★ Ordne zu: Gießkanne, Schubkarre, Gartenschere – transportieren, schneiden, gießen. => Gießkanne – gießen, Schubkarre – transportieren, Gartenschere – schneiden
-- ★★ Warum waschen wir nach der Gartenarbeit die Hände? => In der Erde sind Keime; manche Pflanzen sind giftig.
-- ★★ Nenne eine giftige Gartenpflanze. => z. B. Eibe, Goldregen, Maiglöckchen
-- ★★★ Schreibe drei Regeln für die sichere Gartenarbeit. => z. B. Spitzen nach unten, nicht rennen mit Geräten, Abstand halten
-- ★★★ Warum sollen Geräte nach der Arbeit gesäubert werden? => damit sie nicht rosten, lange halten und keine Krankheiten übertragen
+- ★ Womit schneidest du dünne Zweige? => mit der Gartenschere
+- ★ Wie legst du eine Harke ab? => mit den Zinken nach unten, nie mit den Spitzen nach oben
+- ★★ Welches Gerät nimmst du zum Jäten auf einem Hochbeet? => eine Handhacke
+- ★★ Wofür verwendest du einen Eimer, den du sauber hältst? => nur für die Ernte
+- ★★ Wie groß sollten Gießkannen für Grundschulkinder sein? => klein, etwa 2,5 bis 5 Liter, damit sie nicht zu schwer sind
+- ★★ Warum trägt man im Garten feste Schuhe? => Flipflops und leichte Kleidung schützen nicht vor Verletzungen.
+- ★★★ Was ist die wichtigste Regel für Pflanzen im Garten? => Nur essen, was man sicher kennt – sonst nur schauen, nicht kauen.
+- ★★★ Warum sind Verwechslungen gefährlich? => Herbstzeitlose und Maiglöckchen sehen Bärlauch ähnlich, aber sie sind giftig.
+- ★★★ Warum bewegt man mit dem Spaten nur kleine Erdmengen? => Er verkantet sonst und kann zerbrechen.
+- ★★★ Schreibe drei Regeln für sicheres Arbeiten im Garten. => z. B. Geräte nicht herumschwingen, Zinken nach unten ablegen, stabile Schuhe tragen
 
 ## Unterrichtsideen
-- **Geräte-Führerschein**: Geräte benennen, richtig tragen, ablegen, säubern. Sicherheitsregeln lernen, Prüfung abnehmen.
-- **Gerätewand** mit Umrissen malen, damit jedes Gerät seinen Platz hat.
-- **Geräte-Steckbriefe:** Name, Aufgabe, Pflege.
-- **Gartenwerkstatt:** Stiele ölen, Geräte reinigen.
-- **Alte und neue Geräte vergleichen (Museum, Großeltern).**
-- **Werkzeug-Rallye im Garten.**
-- **Eigene Pflanzholz oder Beetschilder bauen.**
-- **Geräte-Lied zum Wegräumen.**
+### Geräte erarbeiten [[lkb 31]]
+- **Geräte-Führerschein:** Geräte benennen, richtig tragen, ablegen; erst nach der Einweisung arbeiten.
+- **Geräte und Arbeiten zuordnen:** Karten mit Gerät und Arbeit, in der Klasse foliert und ausgeschnitten [[mat 1.9]].
+- **Kleingeräte zuerst:** Erfahrungen mit Handhacke und Handgrubber sammeln, später Stielgeräte.
+### Weitere Ideen
+- **Gerätewand** mit Umrissen malen, damit jedes Gerät seinen Platz hat. [[ohne Beleg]]
+- **Geräte-Steckbriefe:** Name, Aufgabe, Pflege. [[ohne Beleg]]
+- **Giftpflanzengarten** klar begrenzt und beschildert anlegen (Giftpflanzen kennenlernen).
 
 ## Spiele und Methoden
-- **Geräte-Memory:** Bild und Name.
-- **Fühlsack:** Gerät ertasten.
-- **Wer bin ich? (Ich habe Zinken ...).**
-- **Aufgaben-Zuordnung:** Welches Gerät für welche Arbeit?
-- **Pantomime Geräte.**
+- **Geräte-Memory:** Bild und Name (Bildvorlage: die Gerätetafel aus dem Buch). [[ohne Beleg]]
+- **Fühlsack:** Gerät ertasten. [[ohne Beleg]]
+- **Wer bin ich?** Ich habe Zinken … [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Bildkarten, Umrisswand, Sicherheitskarten.
+- **Hilfen:** Bildkarten mit den Gerätenamen, Umrisswand.
 - **Fördern:** Drei Geräte kennen und richtig tragen.
-- **Fordern:** Auswahl nach Aufgabe, Pflegeplan, Einweisung für Jüngere.
-- **Sicherheit:** Gruppen kleinhalten, Aufsicht, Schutzkleidung, Erste-Hilfe-Set.
+- **Fordern:** Gerät nach Aufgabe auswählen, Einweisung für Jüngere geben.
 
 ## Wortschatz
 - Zinken: spitze Zähne von Harke und Gabel

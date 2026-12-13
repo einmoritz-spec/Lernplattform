@@ -94,8 +94,9 @@ def md(text):
             flush_para(); flush_liste(); continue
         if m_img:
             flush_para(); flush_liste()
-            bilder.append({"titel": m_img.group(1), "src": "bilder/" + m_img.group(2)})
-            out.append(f'<figure class="bild"><img src="bilder/{html.escape(m_img.group(2))}" alt="{html.escape(m_img.group(1))}" loading="lazy"><figcaption>{inline(m_img.group(1))}</figcaption></figure>')
+            titel_b = m_img.group(1); gross = titel_b.endswith("{ganz}"); titel_b = titel_b.replace("{ganz}", "").strip()
+            bilder.append({"titel": titel_b, "src": "bilder/" + m_img.group(2)})
+            out.append(f'<figure class="bild{" gross" if gross else ""}"><img src="bilder/{html.escape(m_img.group(2))}" alt="{html.escape(titel_b)}" loading="lazy"><figcaption>{inline(titel_b)}</figcaption></figure>')
             continue
         if s.startswith("### "):
             flush_para(); flush_liste()
