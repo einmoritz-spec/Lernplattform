@@ -2072,6 +2072,7 @@ function tasten(e) {
   if (strg && !imFeld && (e.key.toLowerCase() === "y" || (e.key.toLowerCase() === "z" && e.shiftKey))) { e.preventDefault(); e.stopImmediatePropagation(); vor(); return; }
   if (e.key === "Escape") { if (imFeld) { e.target.blur(); e.stopImmediatePropagation(); return; } if (mehr) { e.stopImmediatePropagation(); mehrAus(); return; } if (wahl || wahlFrei) { e.stopImmediatePropagation(); wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } return; }
   if (imFeld) return;
+  if ((e.key === "<" || e.key === ">") && !strg) { e.preventDefault(); e.stopImmediatePropagation(); bibUmschalten(); return; }
   if (wahl === "#kopf") {
     if (e.key === "Delete" || e.key === "Backspace") { e.preventDefault(); e.stopImmediatePropagation(); kopfAktion("weg"); return; }
     if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); e.stopImmediatePropagation(); kopfAktion(e.key === "ArrowDown" ? "runter" : "hoch", e.shiftKey ? 5 : 1); return; }
