@@ -456,7 +456,7 @@ function baueBand() {
 }
 /* Kontext-Reiter: Einstellungen des gewählten Bausteins */
 function kontextBand(band, A) {
-  const d = A.d, sicht = A.alle.filter(f => !f.wenn || f.wenn(d));
+  const d = A.d, sicht = artTrennen(A.alle, d).filter(f => !f.wenn || f.wenn(d));
   const schnell = sicht.filter(f => !BAND_EXTRA.has(f.t) && imBand(f));
   const hat = t => sicht.some(f => f.t === t);
   const G = (name, inhalt, kl = "") => `<div class="ab-gruppe ${kl}"><div class="ab-gruppe-inhalt">${inhalt}</div><div class="ab-gruppe-name">${name}</div></div>`;
@@ -932,7 +932,23 @@ function linBild(v) {
   }
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice">${g}</svg>`;
 }
+/* „Aufgabe“ und „Entdeckung“ nicht in einer Auswahl: eigener Umschalter, darunter nur die passenden Aufbauten */
+const istEnt = v => /^entdeck/.test(String(v));
+function artTrennen(liste, d) {
+  const out = [];
+  for (const f of liste) {
+    if (f.k !== "aufbau" || (f.t !== "wahl" && f.t !== "katwahl") || (f.wenn && !f.wenn(d))) { out.push(f); continue; }
+    const o = typeof f.o === "function" ? f.o(d) : f.o, alle = f.t === "katwahl" ? o.flatMap(g => g[1]) : o;
+    const ent = alle.filter(x => istEnt(x[0])), auf = alle.filter(x => !istEnt(x[0]));
+    if (!ent.length || !auf.length) { out.push(f); continue; }
+    const e = istEnt(d.aufbau), liste2 = e ? ent : auf;
+    out.push({ t: "wahl", k: "aufbau", l: "Art", o: [[auf[0][0], "Aufgabe"], [ent[0][0], "Entdecken"]], gen: f.gen, akt: () => e ? ent[0][0] : auf[0][0] });
+    if (liste2.length > 1) out.push({ ...f, o: f.t === "katwahl" ? o.map(g => [g[0], g[1].filter(x => e === istEnt(x[0]))]).filter(g => g[1].length) : liste2, l: e ? "Entdeckung" : f.l });
+  }
+  return out;
+}
 function felder(liste, d, ziel, pre = "abf", kompakt = false) {
+  liste = artTrennen(liste, d);
   return liste.filter(f => !f.wenn || f.wenn(d)).map((f, i) => {
     const id = pre + i, [lt, lh] = teileLabel(f.l), lab = f.l ? `<label for="${id}">${esc(lt)}${lh ? `<small class="ab-hint">${esc(lh)}</small>` : ""}</label>` : "";
     const wert = f.ziel === "doc" ? doc[f.k] : d[f.k];
@@ -943,7 +959,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
       case "zahl": return zahlFeld(f, id, wert, lab);
       case "an": return `<label class="ab-f ab-schalter"><input type="checkbox" data-k="${f.k}" ${f.gen ? "data-gen" : ""} ${(f.standard ? wert !== false : wert) ? "checked" : ""}><span></span><em>${esc(lt)}${lh ? `<small>${esc(lh)}</small>` : ""}</em></label>`;
       case "wahl": {
-        const akt = String(wert ?? f.std), lang = Math.max(...f.o.map(o => o[1].length));
+        const akt = String(f.akt ? f.akt() : wert ?? f.std), lang = Math.max(...f.o.map(o => o[1].length));
         const breite = f.o.reduce((a, o) => a + o[1].length * 7 + 18, 0);
         if (kompakt ? f.o.length <= 5 && breite <= 250 && lang <= 9 : f.o.length <= SEG_MAX && lang <= 17) {
           const sp = kompakt || breite <= 262 ? 0 : lang > 10 || f.o.length === 4 ? 2 : 3;
@@ -1573,7 +1589,7 @@ function bindeFelder(box, d, istBaustein) {
   });
   // Auswahl mit Kategorien und Suche
   $$("[data-katwahl]", box).forEach(bt => bt.onclick = () => {
-    const f = (def?.f || []).find(x => x.k === bt.dataset.katwahl); if (!f) return;
+    const f = artTrennen(def?.f || [], d).find(x => x.k === bt.dataset.katwahl && x.t === "katwahl"); if (!f) return;
     katPopup(bt, typeof f.o === "function" ? f.o(d) : f.o, d[f.k], v => { merken(); d[f.k] = v; if (f.gen && def.gen) def.gen(d); geaendert(true); });
   });
   // Tabellenraster
