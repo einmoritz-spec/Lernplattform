@@ -649,7 +649,7 @@ function zeichne() {
     ${platzHtml(p)}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
-  inlinePos(); elPos(); mehrMarken(); a4Knopf();
+  inlinePos(); elPos(); mehrMarken(); a4Knopf(); linGriffe();
   fmtZustand();
 }
 /* Formatknöpfe im Menüband an die aktuelle Auswahl anpassen (ohne das Band neu zu bauen) */
@@ -1437,6 +1437,35 @@ function linPop(b, key, pt) {
   pop.onclick = e => { const hb = e.target.closest("button[data-h]"); if (hb) { merken(); if (hb.dataset.h) b.haus = hb.dataset.h; else delete b.haus; geaendert(true); zu(); return; } const bt = e.target.closest("button[data-v]"); if (!bt) return; merken(); b[key] = bt.dataset.v; geaendert(true); zu(); };
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
 }
+/* Kleine Ziehgriffe unter jeder Lineatur-/Karo-Fläche des gewählten Bausteins: einzeln verlängern */
+function linGriffe() {
+  $$(".ab-lgriff").forEach(e => e.remove());
+  if (!wahl || geteilt) return;
+  const st = stueckVon(wahl); if (!st || st.r.zieh) return;
+  const ban = $(`.ab-bs[data-id="${CSS.escape(wahl)}"]`); if (!ban) return;
+  const br = ban.getBoundingClientRect();
+  $$(`#abSeiten rect[data-lin="${CSS.escape(wahl)}"][data-lk]`).forEach(r => {
+    const q = r.getBoundingClientRect(); if (q.width < 4) return;
+    const g = document.createElement("span"); g.className = "ab-lgriff"; g.dataset.lk = r.dataset.lk; g.dataset.lr = r.dataset.lr;
+    g.dataset.tip = "Ziehen: Zeilen dazu oder weg";
+    Object.assign(g.style, { left: q.left - br.left + q.width / 2 - 17 + "px", top: q.bottom - br.top - 3 + "px" });
+    ban.appendChild(g);
+  });
+}
+function linGriffZiehen(ev, g) {
+  ev.preventDefault(); ev.stopPropagation();
+  const b = doc.bs.find(x => x.id === wahl); if (!b) return;
+  const lk = +g.dataset.lk, raster = +g.dataset.lr || 8, sy = ev.clientY, start = +b.zlm?.[lk] || 0;
+  merken(); document.body.classList.add("ab-zieht-hoehe");
+  const label = document.createElement("div"); label.className = "ab-geist"; document.body.appendChild(label);
+  const mv = m => {
+    const n = Math.max(0, Math.min(40, start + Math.round((m.clientY - sy) / k / raster)));
+    if (n !== (+b.zlm?.[lk] || 0)) { b.zlm = { ...(b.zlm || {}), [lk]: n }; if (!n) delete b.zlm[lk]; planeRender(); }
+    label.textContent = `Zusätzliche Zeilen: ${n}`; label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
+  };
+  const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); label.remove(); document.body.classList.remove("ab-zieht-hoehe"); if (b.zlm && !Object.keys(b.zlm).length) delete b.zlm; geaendert(true); };
+  document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
+}
 function untenZiehen(ev, id) {
   ev.preventDefault(); ev.stopPropagation();
   const b = doc.bs.find(x => x.id === id); if (!b) return;
@@ -1829,6 +1858,8 @@ function binden() {
     const rand = e.target.closest(".ab-rand");
     if (rand) { randZiehen(e, rand.closest(".ab-bs").dataset.id, rand.dataset.rand); return; }
     if (e.target.closest(".ab-kopfwahl")) { if (!e.target.closest(".ab-bs-wz")) { if (wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } setTimeout(() => feldFokus("titel")); } return; }
+    const lg = e.target.closest(".ab-lgriff");
+    if (lg) { linGriffZiehen(e, lg); return; }
     const unten = e.target.closest(".ab-unten");
     if (unten) { untenZiehen(e, unten.closest(".ab-bs").dataset.id); return; }
     const bs = e.target.closest(".ab-bs");

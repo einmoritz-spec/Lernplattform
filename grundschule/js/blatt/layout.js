@@ -88,12 +88,6 @@ function rendere(b, c, nr) {
     AB.txStart(b, def);
     try {
       body = def ? AB.mitLesehilfe(lhB, () => skaliert(b, c, cc => def.render(b, cc))) : { h: 8, svg: "" };
-      /* überall, wo Lineatur oder Karo dabei ist: Bereich nach unten verlängerbar (zusätzliche Zeilen) */
-      if (def && !body.zieh && body.svg && body.svg.includes(`data-lin="${b.id}"`)) {
-        const art = c.lin, raster = AB.LINEATUR[art]?.raster || 8, n = Math.max(0, Math.min(40, +b.zl || 0));
-        if (n) { const E = AB.lineatur(art, c.w, n, { ohneHaus: true }), y0 = body.h + 2; body = { ...body, svg: body.svg + `<g transform="translate(0 ${r2(y0)})">${E.svg}</g>`, br: [...(body.br || []), ...Array.from({ length: n }, (_, i) => y0 + (i + 1) * raster)], h: y0 + E.h }; }
-        body.zieh = { k: "zl", min: 0, max: 40, schritt: raster, name: "Zusätzliche Zeilen" };
-      }
       nBody = AB.txN();
       a = def ? AB.mitLesehilfe(lhA, () => anweisung(b, c, nr)) : null;
     } finally { tx = AB.txEnde(); }
