@@ -50,7 +50,7 @@ def quelle(m):
     """[[lkb 23]] / [[lkb 58–59]] = Handbuch S., [[mat 1.2]] = Material im Materialband."""
     art, ref = m.group(1), m.group(2).strip()
     if art == "mat":
-        return f'<a class="quelle" href="#" data-buch="lkbm|{ref}" data-tip="Materialband">Mat. {ref}</a>'
+        return f'<a class="quelle" href="#" data-buch="lkbm|{re.match(r"[\d.]+", ref).group(0)}" data-tip="Materialband">Mat. {ref}</a>'
     erste = re.match(r"\d+", ref).group(0)
     return f'<a class="quelle" href="#" data-buch="lkb|{erste}" data-tip="Handbuch">S. {ref}</a>'
 
