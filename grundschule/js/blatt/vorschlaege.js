@@ -221,7 +221,9 @@ function vorschauSvg(b, doc) {
   };
   for (const [k, kap] of Object.entries(TK)) {
     const l = (AB.TEXTAUFGABEN || []).filter(t => kap.includes(t[1])).map(t => ["textaufgabe", { aufgabe: t[0] }, "Textaufgabe: " + t[2]]);
-    SPEZIAL[k] = [...l, ...(SPEZIAL[k] || [])];
+    const wk = (AB.TA_WISSEN || []).filter(t => kap.includes(t[1])).map(t => ["wissen", { karte: t[0] }, "Wissen: " + t[2]]);
+    const ft = (AB.TA_FIT || []).filter(t => kap.includes(t[1])).map(t => ["fit", { test: t[0] }, t[2]]);
+    SPEZIAL[k] = [...wk, ...l, ...ft, ...(SPEZIAL[k] || [])];
   }
 }
 Object.assign(AB, { vorschlaege, vorschlagBaustein, vorschauSvg });
