@@ -90,6 +90,7 @@ async function laden() {
         text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l])].join(" ") };
   }
   for (const t of idx) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
+  try { Z.lit = await fetch("daten/literatur.json").then(r => r.json()); } catch { Z.lit = []; }
   try { Z.hefte = await fetch("daten/zeitschriften.json").then(r => r.json()); } catch { Z.hefte = []; }
   for (const h of Z.hefte) for (const a of h.artikel) { a.heft = h; for (const t of a.themen) (Z.zsThema[t] ||= []).push(a); }
 }
@@ -120,6 +121,9 @@ function fachUnterleiste(fach, bereich) {
 }
 
 /* ---------- Karten ---------- */
+function buchChips(t) {
+  return (t.buch || []).map(r => { const b = buchFinde(r.id); return b ? `<a class="im-buch" href="#" data-buch="${r.id}|${r.ref}" data-tip="${esc(b.titel)}"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>${b.kurz}${r.mat ? " " : " S. "}${esc(r.text)}</a>` : ""; }).join("");
+}
 function klChips(kl) { return `<span class="kl">${[1, 2, 3, 4].map(k => `<i class="${kl.includes(k) ? "an" : ""}">${k}</i>`).join("")}</span>`; }
 function karte(t) {
   const gemerkt = Z.merk.includes(themaKey(t));
@@ -221,7 +225,7 @@ async function zeigeThema(fach, id) {
     <div class="thema-kopf" id="themaKopf">
       <div class="tbild">${t.bild ? `<img src="${esc(t.bild)}" alt="">` : ""}</div>
       <div><h1>${esc(t.titel)}</h1><div class="kurz">${esc(t.kurz)}</div>
-        <div class="meta">${klChips(t.klassen)}</div></div>
+        <div class="meta">${klChips(t.klassen)}${buchChips(t)}</div></div>
       <div class="aktionen">
         <button data-tip="Notiz" id="notizKnopf" class="${notiz ? "an" : ""}">${ICON.stift}</button>
         <button data-tip="${gemerkt ? "Gemerkt" : "Merken"}" id="merkKnopf" class="${gemerkt ? "an" : ""}">${ICON.merk}</button>
@@ -462,6 +466,29 @@ async function oeffneSeite(land, fach, seite) {
   if (url) window.open(url + (url.endsWith(".pdf") || url.includes(".pdf?") ? "#page=" + n : ""), "_blank");
 }
 
+/* Fachliteratur: Bücher lokal hinterlegen, S.-Links öffnen die Stelle */
+const buchFinde = id => (Z.lit || []).find(b => b.id === id);
+function buchSeite(b, ref) { const n = b.material?.[ref] ?? ((parseInt(ref, 10) || 1) + (b.versatz || 0)); return Math.max(1, n); }
+async function buchOeffne(id, ref) {
+  const b = buchFinde(id); if (!b) return;
+  const datei = await pdfHole("buch", id);
+  if (datei) { window.open(URL.createObjectURL(datei) + "#page=" + buchSeite(b, ref), "_blank"); return; }
+  if (b.drive) { window.open(`https://drive.google.com/file/d/${b.drive}/view`, "_blank", "noopener"); return; }
+  infoAuf(); $("#infoInhalt").querySelector("#literatur")?.scrollIntoView();
+}
+function literaturHtml() {
+  const l = (Z.lit || []);
+  if (!l.length) return "";
+  return `<h3 id="literatur">Literatur</h3>` + l.map(b => `<div class="lit"><div><b>${esc(b.titel)}</b><small>${esc(b.autoren)} · ${esc(b.verlag)} ${esc(b.jahr)}${b.isbn ? " · ISBN " + esc(b.isbn) : ""}</small></div>
+    <button class="knopf" data-litpdf="${b.id}">Buch hinterlegen</button></div>`).join("");
+}
+function literaturBinden() {
+  $$("#infoInhalt [data-litpdf]").forEach(k => {
+    pdfHat("buch", k.dataset.litpdf).then(h => { if (h) { k.textContent = "Buch hinterlegt – ersetzen"; k.classList.add("an"); } });
+    k.onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern("buch", k.dataset.litpdf, f.files[0]); k.textContent = "Buch hinterlegt – ersetzen"; k.classList.add("an"); } f.value = ""; }; f.click(); };
+  });
+}
+
 /* ---------- Merkliste, Arbeitsblatt, Galerie ---------- */
 function zeigeMerkliste() {
   kopf(""); unterleiste("");
@@ -652,9 +679,11 @@ function infoAuf() {
     <tr><td><kbd>Strg</kbd>+<kbd>Z</kbd> / <kbd>Y</kbd></td><td>Rückgängig / Wiederholen</td></tr><tr><td><kbd>Strg</kbd>+<kbd>P</kbd></td><td>Drucken</td></tr>
     <tr><td><code>**fett**</code> <code>*kursiv*</code></td><td><code>__unterstrichen__</code> <code>==markiert==</code></td></tr></table>
     <h3>Lehrpläne</h3><ul>${quellen}</ul>
+    ${literaturHtml()}
     <h3>Lizenz</h3><p style="margin:0">Lehrplantexte Sachsen-Anhalt: LISA, CC BY-SA 4.0. Hessen und Thüringen sind sinngemäß zusammengefasst.</p>
     <p style="margin:6px 0 0">Grundschrift: © 2011 Grundschulverband e.V. und Wissenschaftliche Einrichtung der Laborschule Bielefeld – Nutzung nur für nicht kommerzielle Zwecke. Andika: SIL Open Font License.</p>`;
   $("#info").hidden = false;
+  literaturBinden();
 }
 
 
@@ -858,6 +887,8 @@ function binden() {
     if (zh) { e.preventDefault(); e.stopPropagation(); const [hid, sei] = zh.dataset.zsheft.split("|"); zsOeffne(hid, sei); return; }
     const zs = e.target.closest("[data-zs]");
     if (zs && (!e.target.closest("a") || e.target.closest("a").dataset.zs)) { $("#suche").hidden = true; e.preventDefault(); const [hid, sei] = zs.dataset.zs.split("|"); zsZeige(hid, sei); return; }
+    const bu = e.target.closest("[data-buch]");
+    if (bu) { e.preventDefault(); e.stopPropagation(); const [bid, ref] = bu.dataset.buch.split("|"); buchOeffne(bid, ref); return; }
     const pdf = e.target.closest("[data-pdf]");
     if (pdf) { e.preventDefault(); const [l, f, s] = pdf.dataset.pdf.split("|"); oeffneSeite(l, f, s); }
   });
