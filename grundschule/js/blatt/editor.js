@@ -255,6 +255,7 @@ async function zeige(a, teil) {
     <div class="ab-datei" id="abDatei" hidden></div></div>`;
   layoutKlassen();
   baueKopf(); baueBib(); zeigeEig(); zeichne();
+  { const ed = $("#abEditor"); if (ed) ed.addEventListener("scroll", () => { if (ed.scrollLeft) ed.scrollLeft = 0; }, { passive: true }); }
   binden();
   if (dateiSeite) dateiZeigen(dateiSeite);
 }
@@ -993,7 +994,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
       }
       case "raster": return rasterFeld(d, f);
       case "stufe": return `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg" data-stufe>${[["leicht", "Leicht", "★"], ["mittel", "Mittel", "★★"], ["knifflig", "Knifflig", "★★★"]].map(([v, n, st]) => `<button data-v="${v}" data-tip="${n}" class="${d.stufe === v ? "an" : ""}"><span class="n">${n}</span><small>${st}</small></button>`).join("")}</div></div>`;
-      case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}">${esc(n)}${IC.pfeil}</button></div>`; }
+      case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}"><span>${esc(n)}</span>${IC.pfeil}</button></div>`; }
       case "suche": return `<div class="ab-f ab-suche-f"><label>${esc(f.l)}</label><input type="search" data-suche placeholder="Aufgaben im Portal suchen"><div class="ab-suchliste"></div></div>`;
       case "eigen": return `<div class="ab-f">${lab}${f.html(d)}</div>`;
       case "info": { const lid = f.live ? (LIVE.set(++liveNr, f.html), liveNr) : 0; return `<div class="ab-f ab-info" ${lid ? `data-live="${lid}"` : ""}>${f.html ? f.html(d) : esc(f.l)}</div>`; }
@@ -1084,7 +1085,11 @@ function feldFokusIn(box, key) {
   const el = $(`.ab-ce[data-k="${key}"], textarea[data-k="${key}"], input[data-k="${key}"]:not([type=checkbox]), [data-katwahl="${key}"], [data-wahl][data-k="${key}"], .ab-seg[data-k="${key}"], [data-mehrliste="${key}"], .ab-lin[data-k="${key}"], input[type=checkbox][data-k="${key}"], .ab-raster [data-zelle]`, box)
     || (key === "zellen" ? $(".ab-raster [data-zelle]", box) : null);
   const f = el?.closest(".ab-f, .ab-band-anw"); if (!f) return false;
-  if (box.id === "abEig") f.scrollIntoView({ block: "center", behavior: "smooth" });
+  if (box.id === "abEig") {
+    // nur im Panel nach oben/unten scrollen – scrollIntoView würde auf dem Handy den ganzen Editor seitwärts schieben
+    let sc = f.parentElement; while (sc && sc !== document.body && !(sc.scrollHeight > sc.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(sc).overflowY))) sc = sc.parentElement;
+    if (sc && sc !== document.body) { const r = f.getBoundingClientRect(), b = sc.getBoundingClientRect(); sc.scrollTo({ top: sc.scrollTop + r.top - b.top - (b.height - r.height) / 2, behavior: "smooth" }); }
+  }
   f.classList.remove("ab-blink"); void f.offsetWidth; f.classList.add("ab-blink");
   setTimeout(() => f.classList.remove("ab-blink"), 1300);
   if (!beruehrung() && el.matches("textarea, input[type=text], input[type=number], .ab-ce, .ab-raster input")) {
