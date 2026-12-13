@@ -414,7 +414,64 @@ function roboter(box) {
   neu();
 }
 
-const REGISTER = { zwanzigerfeld, hundertertafel, stellenwerttafel, uhr, zahlenmauer, zahlenstrahl, wuerfel, einmaleins, wortarten, abc, reihe, massstab, stromkreis, riemen, roboter };
+/* ---------- Nachbarschaftstabelle (Gemüse): Tabelle, Auswahl prüfen, als PDF quer drucken ---------- */
+const NB_ZEICHEN = { g: "✓", r: "✕" };
+function nachbarnTabelle(D, cls = "nb") {
+  const N = D.namen, M = D.m;
+  const kopf = N.map((x, c) => `<th class="nb-k" data-c="${c}"><span>${x}</span></th>`).join("");
+  const zeilen = N.map((x, r) => `<tr data-r="${r}"><th class="nb-z" data-r="${r}">${x}</th>${N.map((_, c) => {
+    const v = M[r][c];
+    return r === c ? `<td class="nb-x" data-r="${r}" data-c="${c}"></td>` : `<td class="nb-${v === "." ? "0" : v}" data-r="${r}" data-c="${c}">${NB_ZEICHEN[v] || ""}</td>`;
+  }).join("")}</tr>`).join("");
+  return `<table class="${cls}"><thead><tr><th class="nb-e"></th>${kopf}</tr></thead><tbody>${zeilen}</tbody></table>`;
+}
+function nachbarnDruck(D) {
+  const css = `@page{size:A4 landscape;margin:7mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:Nunito,Arial,sans-serif;color:#1e2633}
+h1{font-size:14pt;margin:0 0 .5mm}.leg{font-size:8.5pt;margin:0 0 2.5mm;display:flex;gap:6mm;align-items:center;color:#444}
+.leg i{display:inline-block;width:4.2mm;height:4.2mm;vertical-align:-1mm;margin-right:1.5mm;text-align:center;font-style:normal;font-weight:800;font-size:8pt;line-height:4.2mm;color:#fff}
+table{border-collapse:collapse;width:calc(100% - 16mm);table-layout:fixed}th,td{border:.25mm solid #222;padding:0}
+th.nb-e{border:0;width:26mm}th.nb-k{height:30mm;border:0;position:relative;vertical-align:bottom}
+th.nb-k span{display:block;position:absolute;left:50%;bottom:1mm;transform-origin:0 100%;transform:rotate(-55deg) translateX(1mm);white-space:nowrap;font-size:7.6pt;font-weight:600}
+th.nb-z{text-align:left;font-size:7.4pt;line-height:4.6mm;font-weight:600;padding:0 1.2mm;white-space:nowrap;overflow:hidden;background:#fff}
+td{height:4.75mm;text-align:center;font-size:8pt;font-weight:800;color:#fff}td.nb-g{background:#6fbf2a}td.nb-r{background:#e24a1f}td.nb-x{background:#d9dde2}
+.fuss{font-size:7pt;color:#666;margin-top:2mm}`;
+  return `<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Gute und schlechte Nachbarn im Gemüsebeet</title><style>${css}</style></head><body>
+<h1>Gute und schlechte Nachbarn im Gemüsebeet</h1><div class="leg"><span><i style="background:#6fbf2a">✓</i>gute Nachbarn</span><span><i style="background:#e24a1f">✕</i>schlechte Nachbarn</span><span><i style="background:#fff;border:.25mm solid #222;color:#222"></i>keine Angabe</span></div>
+${nachbarnTabelle(D, "")}<div class="fuss">Nach Lehnert / Köhler / Benkowitz (2016): Schulgärten anlegen, pflegen, nutzen, Tab. 6 (S. 42 f.), mit einer ergänzenden Nachbarschaftstabelle abgeglichen. Die Angaben gelten nicht für jeden Standort gleich.</div></body></html>`;
+}
+function nachbarn(box) {
+  const D = window.NACHBARN; if (!D) return;
+  const N = D.namen, M = D.m, wahl = new Set();
+  const [d, inh] = rahmen(box, "Gute und schlechte Nachbarn", '<button class="knopf" data-druck><svg viewBox="0 0 24 24"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/></svg>PDF / Drucken (A4 quer)</button>');
+  inh.innerHTML = `<div class="nb-hinweis"><span class="nb-g">✓</span> gute Nachbarn <span class="nb-r">✕</span> schlechte Nachbarn · Namen anklicken, um Pflanzen zu vergleichen</div><div class="nb-wrap">${nachbarnTabelle(D)}</div><div class="nb-info"></div>`;
+  const tab = inh.querySelector("table"), info = inh.querySelector(".nb-info");
+  const alle = (sel) => [...tab.querySelectorAll(sel)];
+  const zeige = () => {
+    alle(".sel").forEach(e => e.classList.remove("sel"));
+    wahl.forEach(i => { alle(`[data-r="${i}"]`).forEach(e => e.classList.add("sel")); alle(`th[data-c="${i}"]`).forEach(e => e.classList.add("sel")); });
+    const w = [...wahl];
+    if (!w.length) { info.innerHTML = ""; return; }
+    if (w.length === 1) {
+      const i = w[0], g = N.filter((_, j) => M[i][j] === "g"), r = N.filter((_, j) => M[i][j] === "r");
+      info.innerHTML = `<b>${N[i]}</b><div><span class="nb-g">✓</span> ${g.join(", ") || "–"}</div><div><span class="nb-r">✕</span> ${r.join(", ") || "–"}</div>`;
+    } else {
+      const z = []; for (let a = 0; a < w.length; a++) for (let b = a + 1; b < w.length; b++) { const v = M[w[a]][w[b]]; z.push(`<span class="nb-paar ${v === "g" ? "g" : v === "r" ? "r" : ""}">${v === "g" ? "✓" : v === "r" ? "✕" : "–"} ${N[w[a]]} + ${N[w[b]]}</span>`); }
+      info.innerHTML = z.join("");
+    }
+  };
+  tab.addEventListener("click", e => { const h = e.target.closest("th.nb-z, th.nb-k"); if (!h) return; const i = +(h.dataset.r ?? h.dataset.c); wahl.has(i) ? wahl.delete(i) : wahl.add(i); zeige(); });
+  tab.addEventListener("mouseover", e => { const c = e.target.closest("td"); alle(".hl").forEach(x => x.classList.remove("hl")); if (!c) return;
+    alle(`[data-r="${c.dataset.r}"]`).forEach(x => x.classList.add("hl")); alle(`[data-c="${c.dataset.c}"]`).forEach(x => x.classList.add("hl")); });
+  tab.addEventListener("mouseleave", () => alle(".hl").forEach(x => x.classList.remove("hl")));
+  d.querySelector("[data-druck]").onclick = () => {
+    const f = document.createElement("iframe"); f.style.cssText = "position:fixed;width:0;height:0;border:0;right:0;bottom:0"; f.srcdoc = nachbarnDruck(D);
+    f.onload = () => { try { f.contentWindow.focus(); f.contentWindow.print(); } catch { /* Druck nicht möglich */ } setTimeout(() => f.remove(), 60000); };
+    document.body.appendChild(f);
+  };
+}
+
+const REGISTER = { nachbarn, zwanzigerfeld, hundertertafel, stellenwerttafel, uhr, zahlenmauer, zahlenstrahl, wuerfel, einmaleins, wortarten, abc, reihe, massstab, stromkreis, riemen, roboter };
 return {
   zeige(name, box) {
     const [n, arg] = name.split(":");

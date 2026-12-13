@@ -180,6 +180,9 @@ Fünf Liter aus der Gießkanne, gleichmäßig auf 1 m² trockenen Boden verteilt
 | Frucht | Tomate, Gurke, Kürbis, Zucchini, Paprika |
 | Samen | Erbse, Bohnenkerne, Mais |
 
+## Werkzeug
+nachbarn
+
 ## Typische Fehler
 - Ein Beet für die ganze Klasse anlegen: Niemand fühlt sich zuständig, und die Kinder behindern sich.
 - Lehmigen Boden umgraben statt tiefgründig lockern.
