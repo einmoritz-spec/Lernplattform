@@ -485,7 +485,7 @@ function baustein(typ, def) { B[typ] = { typ, ...def }; }
 /* Ränder/Spalten-Hilfe: n Elemente gleichmäßig in Zeilen verteilen */
 function raster(n, w, zelleW, abstand = 6) {
   /* Erst rücken die Elemente enger zusammen (bis ein Mindestabstand), erst dann kommt eine Spalte weniger */
-  const mind = Math.max(1.5, abstand * .35);
+  const mind = Math.max(2, abstand * .6);
   const sp = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + mind) / (zelleW + mind))));
   const ae = sp > 1 ? Math.max(0, Math.min(abstand, (w - sp * zelleW) / (sp - 1))) : abstand;
   const zw = sp > 1 ? (w - (sp - 1) * ae) / sp : w;
