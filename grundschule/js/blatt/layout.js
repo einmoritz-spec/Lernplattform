@@ -214,7 +214,7 @@ function layout(doc, o = {}) {
     // Zusammenhängende Bausteine (Tafeln, Tabellen-Grafiken, Rätsel …) nie über eine Seite teilen: lieber auf der nächsten Seite beginnen.
     // Nur Text-artige Bausteine mit unabhängigen Abschnitten dürfen umbrechen – oder wenn der Baustein größer als eine ganze Seite ist.
     const ganzePassen = z.h <= unten - oben(seite.nr + 1) + .01;
-    if (ganzePassen && y > oben(seite.nr) + .01 && !(z.teile.length === 1 && TEILBAR.has(z.teile[0].b.typ))) { seite = neueSeite(); y = oben(seite.nr); z.teile.forEach(t => setze(t, 0, t.r.h)); y += z.h + ABSTAND; continue; }
+    if (ganzePassen && y > oben(seite.nr) + .01 && !(z.teile.length === 1 && TEILBAR.has(z.teile[0].b.typ))) { seite = neueSeite(); y = oben(seite.nr); z.teile.forEach(t => setze(t, 0, t.r.h)); seite.stuecke.slice(-z.teile.length).forEach(st => st.neuSeite = true); y += z.h + ABSTAND; continue; }
     if (z.teile.length === 1 && z.teile[0].r.br.length) {
       const t = z.teile[0]; let off = 0;
       while (true) {
