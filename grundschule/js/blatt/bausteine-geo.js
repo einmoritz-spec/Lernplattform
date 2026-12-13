@@ -333,6 +333,14 @@ baustein("groessen", {
   },
 });
 
+AB.B.groessen.word = (d, c, W) => {
+  if (!d.items) groessenGen(d);
+  const o = { fam: c.fam, size: c.size, loes: c.loes, kasten: false, minW: c.size * PT * 3 }, its = d.items, sp = Math.max(1, Math.min(d.sp || 2, its.length)), proSp = Math.ceil(its.length / sp), zeilen = [];
+  const runs = it => it ? AB.aufgabeRuns(it, o).map(r => r.kreis ? { kreis: true, loes: r.loes } : r) : [];
+  for (let i = 0; i < proSp; i++) zeilen.push(Array.from({ length: sp }, (_, s) => ({ inhalt: [W.p(runs(its[s * proSp + i]), { loes: c.loes, nach: 4 })] })));
+  return [W.tab(zeilen, { breite: c.w }), ...W.frage(d)];
+};
+
 /* Forscherfrage und Schwierigkeitsstufen */
 for (const typ of ["wuerfelnetz", "ansichten", "geobrett", "groessen"]) {
   const def = AB.B[typ], orig = def.render;

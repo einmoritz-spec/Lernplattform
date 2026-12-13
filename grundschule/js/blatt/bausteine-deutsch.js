@@ -765,6 +765,15 @@ baustein("sortieren", {
   },
 });
 
+AB.B.sortieren.word = (d, c, W) => {
+  if (!d.kat) sortierGen(d);
+  const n = Math.max(...d.kat.map(k => k[1].length));
+  return [W.kasten([W.p(d.mix.join("     "), { zeilenabstand: 1.6 })], { strich: true }), W.leer(3),
+    W.tab([d.kat.map(([name]) => ({ inhalt: [W.p([{ t: name, b: true }], { align: "mitte" })], fill: "EEF1F4" })),
+      ...Array.from({ length: n }, (_, j) => d.kat.map(([, ws]) => ({ inhalt: [W.p(c.loes && ws[j] ? [{ t: ws[j], farbe: L }] : "")] })))],
+    { rahmen: true, breite: c.w, zeilenH: c.size * PT * 2.2 })];
+};
+
 /* ---------- Fehlertext: Fehler finden und verbessern ---------- */
 function fehlerRuns(text) {
   const runs = []; let last = 0; const re = /\{([^|}]*)\|([^}]*)\}/g; let m;
