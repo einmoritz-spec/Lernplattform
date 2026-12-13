@@ -1048,3 +1048,28 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-bib .ab-schnell-el svg,.ab-platzpop .ab-schnell-el svg{color:var(--hell)!important}
 .ab-bib .ab-schnell-el:hover svg,.ab-platzpop .ab-schnell-el:hover svg{color:var(--akzent)!important}
 .ab-bib .ab-schnell-el{background:none;border-color:#ebe7e0}
+
+/* Baustein-Verzeichnis */
+.ab-bb-intro{margin:-6px 0 16px;color:var(--grau);font-size:14px;max-width:640px}
+.ab-bb-gruppe{margin:0 0 22px}
+.ab-bb-gruppe h3{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--grau)}
+.ab-bb-gruppe h3 span{font-weight:600;color:var(--hell)}
+.ab-bb-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.ab-bbk{display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 8px 8px 10px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(20,30,40,.08),0 0 0 1px rgba(20,30,40,.06);transition:box-shadow .15s,opacity .15s}
+.ab-bbk:hover{box-shadow:0 6px 18px rgba(20,30,40,.1),0 0 0 1px rgba(20,30,40,.06)}
+.ab-bbk-ic{flex:none;width:32px;height:32px;border-radius:9px;background:var(--flaeche);display:grid;place-items:center}
+.ab-bbk-ic svg{width:18px;height:18px;fill:none;stroke:var(--akzent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ab-bbk b{flex:1;min-width:0;font-size:14px;font-weight:600;line-height:1.25}
+.ab-bbk-wz{flex:none;display:flex;gap:2px;align-items:center}
+.ab-bbk-auge,.ab-bbk-muell{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:var(--hell)}
+.ab-bbk-auge svg,.ab-bbk-muell svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ab-bbk-auge.an{color:var(--akzent)}
+.ab-bbk-auge:hover,.ab-bbk-muell:hover{background:var(--flaeche)}
+.ab-bbk-muell:hover{color:#d22f27}
+.ab-bbk.aus{opacity:.62;background:#f7f8fa}
+.ab-bbk.aus b{text-decoration:line-through;text-decoration-color:rgba(0,0,0,.25)}
+.ab-bbk.weg{opacity:.8;background:#fbf4f3}
+.ab-bbk-knopf{height:32px;padding:0 12px;border-radius:9px;background:var(--flaeche);font-size:13px;font-weight:700}
+.ab-bbk-knopf:hover{background:#e3e8ee}
+.ab-bb-leer{color:var(--grau)}
+.ab-bib-el:hover{background:var(--flaeche)}
