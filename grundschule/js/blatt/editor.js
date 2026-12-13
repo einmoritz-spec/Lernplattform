@@ -741,6 +741,14 @@ function randZiehen(ev, id, seite) {
 
 /* ---------- Ziehen (Bibliothek → Blatt, Bausteine umsortieren, freie Bilder) ---------- */
 let zieh = null, geistKlick = 0;
+/* Touch: erst beim Loslassen ausführen und nur, wenn nicht gewischt wurde – sonst baut sich die Seite mitten im Scrollen neu auf */
+function nachTipp(e, fn) {
+  if (e.pointerType !== "touch") { fn(); return; }
+  const sx = e.clientX, sy = e.clientY;
+  const ab = () => { document.removeEventListener("pointerup", up, true); document.removeEventListener("pointercancel", ab, true); };
+  const up = u => { ab(); if (Math.hypot(u.clientX - sx, u.clientY - sy) < 10) fn(); };
+  document.addEventListener("pointerup", up, true); document.addEventListener("pointercancel", ab, true);
+}
 function ziehStart(ev, info) {
   if (ev.button > 0) return;
   const sx = ev.clientX, sy = ev.clientY;
@@ -1779,8 +1787,8 @@ function binden() {
     const wz = e.target.closest(".ab-bs-wz button");
     if (wz) return;
     const pl = e.target.closest(".ab-platz");
-    if (pl) { e.preventDefault(); platzWaehlen(+pl.dataset.platz); return; }
-    if (platzZiel && !e.target.closest(".ab-bs")) { platzZiel = null; zeichne(); }
+    if (pl) { e.preventDefault(); nachTipp(e, () => platzWaehlen(+pl.dataset.platz)); return; }
+    if (platzZiel && !e.target.closest(".ab-bs")) nachTipp(e, () => { platzZiel = null; zeichne(); });
     const fr = e.target.closest(".ab-frei");
     if (fr) { const f = doc.frei.find(x => x.id === fr.dataset.frei); if (wahlFrei !== f.id) { wahlFrei = f.id; wahl = null; zeigeEig(); $$(".ab-frei").forEach(el => el.classList.toggle("gewaehlt", el.dataset.frei === f.id)); $$(".ab-bs.gewaehlt").forEach(el => el.classList.remove("gewaehlt")); } freiZiehen(e, f, e.target.closest(".ab-griff") ? "groesse" : "ort"); return; }
     const ecke = e.target.closest(".ab-ecke");
@@ -1818,7 +1826,7 @@ function binden() {
       } });
       return;
     }
-    if (e.target.closest(".ab-seite") || e.target === seiten || e.target.id === "abMitte") { mehrAus(); if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }
+    if (e.target.closest(".ab-seite") || e.target === seiten || e.target.id === "abMitte") nachTipp(e, () => { mehrAus(); if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } });
   });
   seiten.addEventListener("contextmenu", kontextMenue);
   $("#abEditor").addEventListener("transitionend", e => { if (e.target.id === "abEditor") { inlinePos(); elPos(); } });
