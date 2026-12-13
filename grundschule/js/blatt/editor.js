@@ -839,10 +839,10 @@ const UNTER = {
   ],
   deutsch: [
     ["Lesen und Schreiben lernen", ["anlaut", "silben", "reime", "buchstabensalat"]],
-    ["Lesen", ["lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen"]],
-    ["Texte schreiben", ["schreibplan", "bildergeschichte"]],
-    ["Rechtschreiben", ["rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat"]],
-    ["Sprache untersuchen", ["wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld"]],
+    ["Lesen", ["lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],
+    ["Texte schreiben", ["schreibplan", "bildergeschichte", "comic"]],
+    ["Rechtschreiben", ["rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
+    ["Sprache untersuchen", ["wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld", "nomen", "steigern", "konjugieren", "satzzeichen"]],
   ],
 };
 function unterGruppen(k, ds) {
