@@ -11,7 +11,7 @@ const BD = "bilder/schulgarten/teich/";
 const TIERE = [
   ["Strudelwürmer", "strudelwuermer", 266 / 342], ["Würmer", "wuermer", 282 / 379], ["Egel", "egel", 332 / 151], ["Wasserschnecken", "wasserschnecken", 290 / 346], ["Muscheln", "muscheln", 167 / 274],
   ["Rückenschwimmer", "rueckenschwimmer", 1], ["Eintagsfliegenlarven", "eintagsfliegenlarven", 286 / 131], ["Libellenlarven", "libellenlarven", 335 / 384], ["Schlammfliegenlarve", "schlammfliegenlarve", 323 / 152], ["Köcherfliegenlarve", "koecherfliegenlarve", 259 / 413],
-  ["Mückenlarve", "muecklarve", 306 / 371], ["Wasserwanzen", "wasserwanzen", 268 / 414], ["Wasserkäfer", "wasserkaefer", 307 / 395], ["Wasserassel", "wasserrassel", 305 / 219], ["Fliegenlarve", "fliegenlarve", 328 / 372],
+  ["Mückenlarve", "muecklarve", 306 / 371], ["Wasserwanzen", "wasserwanzen", 268 / 414], ["Wasserkäfer", "wasserkaefer", 307 / 395], ["Wasserassel", "wasserassel", 305 / 219], ["Fliegenlarve", "fliegenlarve", 328 / 372],
 ];
 const TIER = n => TIERE.find(b => b[0] === n);
 /* Teichprofil Abb. 45 (S. 80) ohne die Zonenbeschriftung; Zonenmitte als Anteil der Bildbreite */

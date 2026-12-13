@@ -3,7 +3,7 @@ titel: Forschen, Pflanzen kennen und Schilder
 bereich: natur
 klassen: 1, 2, 3, 4
 kurz: Wie Kinder im Garten forschen, Pflanzen kennenlernen und den Garten mit Schildern lesbar machen.
-lehrplan: 
+lehrplan: th26-sg-4, th26-sg-8, th10-sg-2
 bild: schulgarten/keimung.svg
 laender: th
 buch: lkb 139–150 | mat 4.1, 5.1
