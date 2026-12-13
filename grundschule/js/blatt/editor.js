@@ -212,7 +212,7 @@ function platzPicker() {
   $$(".ab-kat", kopie).forEach(k => { k.classList.remove("offen", "treffer"); k.hidden = false; });
   $$(".ab-bib-el", kopie).forEach(el => el.hidden = false);
   $$("[data-eigenweg]", kopie).forEach(el => el.remove());
-  pop.innerHTML = `<div class="ab-pp-kopf"><b>${platzZiel.neben ? "Baustein daneben einfügen" : "Baustein hier einfügen"}</b><button class="ab-ik klein" data-pp="zu" data-tip="Abbrechen (Esc)">${IC.zu}</button></div>${istSchmal() ? "" : `<small class="ab-pp-info">Hier auswählen oder links aus der Liste</small>`}<div class="ab-bib-suche">${IC.suche}<input type="search" placeholder="Baustein suchen"></div>`;
+  pop.innerHTML = `<div class="ab-pp-kopf"><div class="ab-bib-suche">${IC.suche}<input type="search" placeholder="Baustein suchen"></div><button class="ab-ik klein" data-pp="zu" data-tip="Abbrechen (Esc)">${IC.zu}</button></div>`;
   if (schnell) { $$(".ab-bib-el", schnell).forEach(el => el.hidden = false); pop.appendChild(schnell); }
   kopie.className = "ab-pp-liste"; pop.appendChild(kopie);
   document.body.appendChild(pop);
@@ -221,7 +221,7 @@ function platzPicker() {
   if (seite && mitte && Math.min(innerWidth, mitte.right) - seite.right >= pw + 24) {
     // rechts neben dem Blatt ist Platz: dort, auf Höhe des markierten Platzes – verdeckt nichts
     pop.style.left = seite.right + 16 + "px";
-    const top = Math.max(mitte.top + 8, Math.min(innerHeight - Math.max(ph, 520) - 8, r.top - 10));
+    const top = Math.max(mitte.top + 8, Math.min(innerHeight - Math.max(ph, 300) - 8, r.top - 24));
     pop.style.top = top + "px"; pop.style.maxHeight = innerHeight - top - 8 + "px";
   } else {
     pop.style.left = Math.max(8, Math.min(innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) + "px";
@@ -252,9 +252,7 @@ function bibZiel() {
   bib.classList.toggle("zielt", !!platzZiel);
   let z = $(".ab-bib-ziel", bib);
   if (!platzZiel) { z?.remove(); return; }
-  if (!z) { z = document.createElement("div"); z.className = "ab-bib-ziel"; $(".ab-bib-kopf", bib)?.after(z); }
-  z.innerHTML = `<span>${IC.plus}Für den markierten Platz</span><button data-bz="zu" data-tip="Abbrechen (Esc)">${IC.zu}</button>`;
-  z.onclick = e => { if (e.target.closest('[data-bz="zu"]')) { platzZiel = null; $(".ab-platzpop")?.remove(); zeichne(); } };
+  z?.remove();
 }
 /* Anzahl der Aufgaben so wählen, dass der Baustein in den freien Platz passt (daneben: bis zur Höhe der Nachbarn auffüllen) */
 function anPlatzAnpassen(b, pz) {
