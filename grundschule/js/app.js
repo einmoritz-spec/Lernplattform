@@ -479,6 +479,7 @@ const buchFinde = id => (Z.lit || []).find(b => b.id === id);
 function buchSeite(b, ref) { const n = b.material?.[ref] ?? ((parseInt(ref, 10) || 1) + (b.versatz || 0)); return Math.max(1, n); }
 async function buchOeffne(id, ref) {
   const b = buchFinde(id); if (!b) return;
+  if (id === "lkbm" && Z.mat?.[ref]) { matBlatt(ref); return; }
   const datei = await pdfHole("buch", id);
   if (datei) { window.open(URL.createObjectURL(datei) + "#page=" + buchSeite(b, ref), "_blank"); return; }
   if (b.drive) { window.open(`https://drive.google.com/file/d/${b.drive}/view`, "_blank", "noopener"); return; }
