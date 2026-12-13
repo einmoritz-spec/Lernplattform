@@ -388,15 +388,13 @@ baustein("zufall", {
     const bild = 48;
     if (d.modus === "rad") { const felder = mischen(d.farben.flatMap((f, i) => Array(d.anz[i]).fill(f))); if (!d.felder || d.felder.length !== felder.length) d.felder = felder; svg += radSvg(bild / 2, 30, 21, d.felder); }
     else svg += kugelnSvg(bild / 2, 18, d.farben, d.anz);
-    const aus = zufAussagen(d), x0 = bild + 6, sw = 17, tw = c.w - x0 - 3 * sw, zh = 8.2;
-    ["sicher", "möglich", "unmöglich"].forEach((n, i) => { svg += txt(x0 + tw + sw * (i + .5), 5, n, { ...o, size: c.size * .72, b: true, anchor: "mitte" }); });
-    aus.forEach(([a, l], i) => {
-      const yy = 7 + i * zh;
-      svg += S.linie(x0, yy, c.w, yy, { d: .2, farbe: "#c4ccd4" });
-      const s = satz(a, { w: tw - 2, size: c.size * .88, fam: c.fam, x0, y0: yy + .4, lh: 1.15 }); svg += s.svg;
-      ["sicher", "möglich", "unmöglich"].forEach((n, k) => { const bx = x0 + tw + sw * (k + .5) - 2; svg += S.rect(bx, yy + 2.1, 4, 4, { d: .3, rx: .5 }); if (c.loes && n === l) svg += `<path d="M${r2(bx + .7)} ${r2(yy + 4.1)}l1.1 1.2 2-2.6" fill="none" stroke="${L}" stroke-width=".5"/>`; });
-    });
-    y = Math.max(d.modus === "rad" ? 56 : 50, 7 + aus.length * zh + 3);
+    // Tabelle „sicher – möglich – unmöglich“: neben dem Bild, wenn genug Platz ist, sonst darunter
+    const aus = zufAussagen(d), ST = ["sicher", "möglich", "unmöglich"], bildH = d.modus === "rad" ? 56 : 50;
+    const neben = c.w - bild - 6 >= 85, x0 = neben ? bild + 6 : 0, tw = c.w - x0;
+    const T = AB.kreuzTabelle({ ...c, w: tw, size: c.size * .88 }, aus.map(([a, l]) => [a, ST.indexOf(l)]), ST, { zeile: 8 });
+    const ty = neben ? 0 : bildH + 2;
+    svg += `<g transform="translate(${r2(x0)} ${r2(ty)})">${T.svg.replace(/data-item="\d+"/g, "")}</g>`;
+    y = neben ? Math.max(bildH, T.h + 3) : ty + T.h + 3;
     const fx = d.farben[d.anz.indexOf(Math.max(...d.anz))];
     const s2 = satz(`Welche Farbe ${d.modus === "rad" ? "kommt" : "ziehst du"} am wahrscheinlichsten? Begründe.`, { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += s2.svg; y += s2.h;
     const L2 = linien(c, 2); svg += g(y, L2.svg + (c.loes ? AB.loesAufLinien(d.modus === "rad" ? `${gross(FARBEN[fx][1])}, weil es die meisten Felder hat.` : `${gross(FARBEN[fx][1])}, weil es davon die meisten Kugeln gibt.`, L2, c.lin, c) : "")); y += L2.h;
