@@ -100,6 +100,7 @@ const VERBEN = [
   ["backen", "backt", "backte", "hat", "gebacken", 0], ["waschen", "wäscht", "wusch", "hat", "gewaschen", 0],
 ];
 const V = Object.fromEntries(VERBEN.map(v => [v[0], v]));
+AB.VERBEN = VERBEN;
 // Satzbausteine: Subjekt, Verb (Infinitiv), Rest
 const ZF_SAETZE = [["Lena", "spielen", "im Garten"], ["Tim", "lesen", "ein spannendes Buch"], ["Oma", "backen", "einen Kuchen"], ["Der Hund", "laufen", "über die Wiese"], ["Paul", "schreiben", "einen Brief"],
   ["Mia", "trinken", "ein Glas Wasser"], ["Die Katze", "schlafen", "auf dem Sofa"], ["Ben", "fahren", "mit dem Fahrrad zur Schule"], ["Opa", "bauen", "ein Vogelhaus"], ["Emma", "singen", "ein Lied"],
