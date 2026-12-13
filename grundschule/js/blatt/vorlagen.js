@@ -51,4 +51,14 @@ AB.VORLAGEN = [
   { name: "Rätselblatt", kurz: "Suchsel und Kreuzworträtsel", bs: () => [
     { typ: "suchsel" },
     { typ: "kreuzwort" }] },
+  { name: "Checkliste Buchvorstellung", kurz: "Bewertung · Kinder, zweimal zum Ausschneiden", titel: "", s: { kopf: {} }, bs: () => [{ typ: "bewertung", thema: "buch", form: "check", doppelt: true, name: false }] },
+  { name: "Bewertung Buchvorstellung", kurz: "Bewertung · Klassenübersicht (quer)", titel: "", s: { kopf: {}, format: "quer" }, bs: () => [{ typ: "bewertung", thema: "buch", form: "klasse" }] },
+  { name: "Checkliste Gedicht aufsagen", kurz: "Bewertung · Kinder, zweimal zum Ausschneiden", titel: "", s: { kopf: {} }, bs: () => [{ typ: "bewertung", thema: "gedicht", form: "check", doppelt: true, name: false }] },
+  { name: "Bewertung Gedicht aufsagen", kurz: "Bewertung · Klassenübersicht (quer)", titel: "", s: { kopf: {}, format: "quer" }, bs: () => [{ typ: "bewertung", thema: "gedicht", form: "klasse" }] },
+  { name: "Checkliste Plakat", kurz: "Bewertung · Kinder, zweimal zum Ausschneiden", titel: "", s: { kopf: {} }, bs: () => [{ typ: "bewertung", thema: "plakat", form: "check", doppelt: true, name: false }] },
+  { name: "Bewertung Plakat", kurz: "Bewertung · Klassenübersicht (quer)", titel: "", s: { kopf: {}, format: "quer" }, bs: () => [{ typ: "bewertung", thema: "plakat", form: "klasse" }] },
+  { name: "Checkliste Präsentation", kurz: "Bewertung · Kinder, zweimal zum Ausschneiden", titel: "", s: { kopf: {} }, bs: () => [{ typ: "bewertung", thema: "praesentation", form: "check", doppelt: true, name: false }] },
+  { name: "Bewertung Präsentation", kurz: "Bewertung · Klassenübersicht (quer)", titel: "", s: { kopf: {}, format: "quer" }, bs: () => [{ typ: "bewertung", thema: "praesentation", form: "klasse" }] },
+  { name: "Bewertung Geschichten", kurz: "Bewertung · Kurs 3/4 mit Punkten", titel: "", s: { kopf: {} }, bs: () => [{ typ: "bewertung", thema: "geschichte34", form: "kind" }] },
+  { name: "Bewertung Geschichten (Kurs 1/2)", kurz: "Bewertung · mit Punkten", titel: "", s: { kopf: {} }, bs: () => [{ typ: "bewertung", thema: "geschichte12", form: "kind" }] },
 ];

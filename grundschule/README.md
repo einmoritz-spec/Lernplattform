@@ -123,3 +123,7 @@ material: …
 ```
 
 Arten: Grundlagen, Unterrichtsidee, Leistung & Beurteilung, Eltern, Knobelei. `versatz` im Kopf = PDF-Seite minus Heftseite. Die Beiträge erscheinen auf jeder zugeordneten Themenseite unter „Aus Zeitschriften“ und gesammelt unter Menü → Zeitschriften; das Heft-PDF lässt sich dort lokal hinterlegen, „S.“-Links öffnen dann die richtige Seite.
+
+## Bewertungsbögen (Arbeitsblatt-Tool)
+
+Bereich „Bewertung und Checklisten“ → „Bewertungsbogen“: Buchvorstellung, Gedicht aufsagen, Plakat, Präsentation, Geschichten (Kurs 1/2, 3/4) oder eigene Kriterien, als Checkliste, Smiley-Bogen, Bewertung je Kind oder Klassenübersicht (wechselt automatisch auf Querformat). Immer eine Seite, nie Seitenumbruch. Daten: `js/blatt/bewertung-daten.js`, Baustein: `js/blatt/bausteine-bewertung.js`, Vorlagen und Themenvorschläge ebenfalls vorhanden. Plan: `plan/BEWERTUNG_PLAN.md`.
