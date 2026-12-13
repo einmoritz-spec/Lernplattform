@@ -83,7 +83,7 @@ function paeckchenGen(d) {
 function aufgabeRuns(it, o) {
   const runs = []; let li = 0;
   String(it.t).split(/(\{o?\})/).forEach(p => {
-    if (p === "{}") { const l = String(it.l[li++] ?? ""); const w = Math.max(o.minW, txtBreite(l, { fam: o.fam, size: o.size }) + 4); runs.push(o.kasten || it.kasten ? { box: w, loes: l } : { luecke: w, loes: l }); }
+    if (p === "{}") { const l = String(it.l[li++] ?? ""); const w = Math.max(o.minW, txtBreite(l, { fam: o.fam, size: o.size }) + (o.knapp ? 1.5 : 4)); runs.push(o.kasten || it.kasten ? { box: w, loes: l } : { luecke: w, loes: l }); }
     else if (p === "{o}") { const l = String(it.l[li++] ?? ""); runs.push({ t: " ", }, { kreis: true, loes: l }, { t: " " }); }
     else if (p) runs.push({ t: p });
   });
@@ -149,10 +149,15 @@ baustein("paeckchen", {
     const lh = c.size * PT * 2;
     let svg = "", h; const br = [];
     if (d.packs && d.aufbau !== "zufall") {
-      const sp = d.packs.length, cw = (c.w - gap * (sp - 1)) / sp, n = Math.max(...d.packs.map(p => p.length)), pad = 2.5;
+      // Antwortlinie darf kürzer werden, damit sie nie an den Rahmen stößt; erst wenn sie nicht mehr reicht, rutschen Päckchen in die nächste Reihe
+      const oKurz = { ...o, minW: Math.min(o.minW, c.size * PT * 1.2), knapp: true };
+      const bPk = Math.max(10, ...d.packs.flat().map(it => breiteAufgabe(it, oKurz))) + 8;
+      const sp = Math.max(1, Math.min(d.packs.length, Math.floor((c.w + gap) / (bPk + gap)))), cw = (c.w - gap * (sp - 1)) / sp, n = Math.max(...d.packs.map(p => p.length)), pad = 2.5;
       const bedText = d.aufbau === "erfinden" ? (d.bedingung || "") : "", bedH = bedText ? c.size * PT * 1.5 : 0, jnH = d.aufbau === "janein" ? 8 : 0;
-      d.packs.forEach((pk, s) => {
-        const x0 = s * (cw + gap);
+      const reiheH = (bedH + n * lh + 2 * pad + jnH) + gap;
+      d.packs.forEach((pk, s0) => {
+        const s = s0 % sp, ry = Math.floor(s0 / sp) * reiheH, x0 = s * (cw + gap);
+        svg += `<g transform="translate(0 ${r2(ry)})">`;
         svg += S.rect(x0, 0, cw, bedH + n * lh + 2 * pad + jnH, { farbe: "#c9ced4", d: .3, rx: 2 });
         if (bedText && pk.bedingung !== undefined) svg += satz(bedText, { w: cw - 6, size: c.size * .7, fam: c.fam, x0: x0 + 3, y0: pad, farbe: FARBE.grau, lh: 1.15 }).svg;
         if (jnH) {
@@ -164,20 +169,24 @@ baustein("paeckchen", {
           });
         }
         pk.forEach((it, i) => {
-          const off = pk.bedingung !== undefined ? bedH : 0, bl = off + pad + i * lh + lh * .68, r = zeichneAufgabe(it, x0 + 3, bl, o);
+          const frei = cw - 6, wI = breiteAufgabe(it, o), oI = wI > frei ? { ...o, knapp: true, minW: Math.max(oKurz.minW, o.minW - (wI - frei)) } : o;
+          const off = pk.bedingung !== undefined ? bedH : 0, bl = off + pad + i * lh + lh * .68, r = zeichneAufgabe(it, x0 + 3, bl, oI);
           svg += r.svg;
           if (c.loes && it.stoer) {
             svg += S.rect(x0 + 1.2, off + pad + i * lh + 1, Math.min(cw - 2.4, r.w + 4), lh - 1.5, { farbe: L, d: .45, rx: 1.5 });
             if (cw - r.w - 8 > txtBreite(it.richtig, { fam: c.fam, size: c.size * .7 })) svg += txt(x0 + cw - 2, bl, it.richtig, { fam: c.fam, size: c.size * .7, farbe: L, anchor: "rechts" });
           }
         });
+        svg += "</g>";
       });
-      h = bedH + n * lh + 2 * pad + jnH;
-      for (let i = 1; i <= n; i++) br.push(i * lh + 2 * pad);
-      br.length = 0; br.push(h);
+      const reihen = Math.ceil(d.packs.length / sp);
+      h = reihen * reiheH - gap;
+      for (let r = 1; r <= reihen; r++) br.push(r * reiheH - gap);
     } else {
       if (!d.items) paeckchenGen(d);
-      const its = d.items, sp = Math.max(1, Math.min(d.sp || 3, its.length || 1)), cw = (c.w - gap * (sp - 1)) / sp;
+      // so viele Spalten wie eingestellt, aber nur so viele, wie bei dieser Breite ohne Verkleinern nebeneinanderpassen
+      const its = d.items, bAuf = Math.max(10, ...its.map(it => breiteAufgabe(it, o) + c.size * PT * .8)), spPasst = Math.max(1, Math.floor((c.w + gap) / (bAuf + gap)));
+      const sp = Math.max(1, Math.min(d.sp || 3, its.length || 1, spPasst)), cw = (c.w - gap * (sp - 1)) / sp;
       const proSp = Math.ceil(its.length / sp);
       // Gemischte Päckchen: Aufgaben direkt auf dem Blatt änderbar, die Lösung rechnet sich neu
       for (let s = 0; s < sp; s++) its.slice(s * proSp, (s + 1) * proSp).forEach((it, i) => {
@@ -1182,9 +1191,25 @@ function zufallsZug(lang, kurz, stufe) {
   pk.push([0, ps[ps.length - 1]]);
   const zuege = [pk];
   if (extra) {
-    // zusätzlich ein Dreieck, das die Achse und den Linienzug nicht berührt
-    const q0 = z(qmax + 3, kurz - 1), p0 = z(1, lang - 3);
-    zuege.push([[q0, p0], [Math.max(1, q0 - 2), p0 + 2], [q0, p0 + 2], [q0, p0]]);
+    // zusätzlich ein oder zwei Teilfiguren, die Achse und Linienzug nicht berühren – in wechselnden Formen und Lagen
+    const FORMEN = [
+      [[0, 0], [2, 0], [0, 2], [0, 0]], [[0, 0], [2, 2], [0, 2], [0, 0]], [[0, 0], [3, 0], [0, 2], [0, 0]], [[0, 0], [2, 0], [1, 2], [0, 0]],
+      [[0, 0], [2, 0], [2, 1], [0, 1], [0, 0]], [[0, 0], [1, 0], [1, 3], [0, 3], [0, 0]], [[0, 0], [2, 0], [2, 2], [0, 2], [0, 0]],
+      [[1, 0], [2, 1], [1, 2], [0, 1], [1, 0]], [[0, 0], [2, 0], [3, 2], [1, 2], [0, 0]], [[0, 0], [1, 0], [1, 2], [2, 2], [2, 3], [0, 3], [0, 0]],
+      [[0, 0], [0, 3], [2, 2], [0, 1]], [[0, 1], [1, 0], [2, 1], [1, 3], [0, 1]],
+    ];
+    const frei = [qmax + 2, kurz - 2], belegt = [];
+    const anzahl = lang >= 10 && Math.random() < .5 ? 2 : 1;
+    for (let t = 0; t < 40 && belegt.length < anzahl; t++) {
+      let f = wahl(FORMEN).map(p => [...p]);
+      const w = Math.max(...f.map(p => p[0])), h = Math.max(...f.map(p => p[1]));
+      if (Math.random() < .5) f = f.map(([q, p]) => [w - q, p]);
+      if (Math.random() < .5) f = f.map(([q, p]) => [q, h - p]);
+      if (frei[1] - w < frei[0] || lang - 1 - h < 1) continue;
+      const q0 = z(frei[0], frei[1] - w), p0 = z(1, lang - 1 - h);
+      if (belegt.some(([a, b]) => p0 <= b + 1 && p0 + h >= a - 1)) continue;
+      belegt.push([p0, p0 + h]); zuege.push(f.map(([q, p]) => [q0 + q, p0 + p]));
+    }
   }
   return zuege;
 }
@@ -1194,6 +1219,12 @@ function spiegelGen(d) {
   if (!d.anw || ["Zeichne das Spiegelbild.", "Zeichne die Spiegelachse ein.", "Spiegle an beiden Achsen."].includes(d.anw)) d.anw = d.modus === "finden" && d.achse !== "zwei" ? "Zeichne die Spiegelachse ein." : d.achse === "zwei" ? "Spiegle an beiden Achsen." : "Zeichne das Spiegelbild.";
   d.motivName = "";
   if (d.achse === "keine") { d.figur = []; return; }
+  // welche Hälfte (bzw. welches Viertel) ist vorgegeben: ergänzt wird auf der anderen Seite
+  const sw = d.seite || "zufall";
+  if (d.achse === "zwei") {
+    const alle = [[1, 1], [-1, 1], [1, -1], [-1, -1]], [sx, sy] = sw === "a" ? alle[0] : sw === "b" ? wahl(alle.slice(1)) : wahl(alle);
+    d.sx = sx; d.sy = sy;
+  } else { d.sx = sw === "a" ? 1 : sw === "b" ? -1 : (Math.random() < .5 ? 1 : -1); d.sy = 1; }
   const zwei = d.achse === "zwei";
   if (d.figurArt === "motiv") {
     const liste = d.motiv && (zwei ? MOTIVE2 : MOTIVE)[d.motiv] ? [[d.motiv, (zwei ? MOTIVE2 : MOTIVE)[d.motiv]]] : motivListe(zwei, stufe);
@@ -1239,6 +1270,9 @@ baustein("punktfeld", {
     { t: "wahl", k: "modus", l: "Aufgabe", o: [["spiegeln", "Spiegelbild zeichnen"], ["finden", "Achse finden"]], gen: true, wenn: d => d.achse === "senkrecht" || d.achse === "waagerecht" },
     { t: "wahl", k: "figurArt", l: "Figur", o: [["motiv", "Gegenstand"], ["zufall", "Zufällige Linien"]], gen: true, wenn: d => d.achse !== "keine" },
     { t: "katwahl", k: "motiv", l: "Gegenstand", o: d => [["Zufällig", [["", "Passend zur Schwierigkeit"]]], ...[["leicht", "Leicht (nur Kästchenlinien)"], ["mittel", "Mittel (auch schräge Linien)"], ["knifflig", "Knifflig (viele Ecken, Teile ohne Achse)"]].map(([st, n]) => [n, motivListe(d.achse === "zwei", st).map(([k, m]) => [k, m.name])])], gen: true, wenn: d => d.achse !== "keine" && d.figurArt === "motiv" },
+    { t: "wahl", k: "seite", l: "Vorgegeben ist", o: [["zufall", "Abwechselnd"], ["a", "Links"], ["b", "Rechts"]], std: "zufall", gen: true, wenn: d => d.achse === "senkrecht" && d.modus !== "finden" },
+    { t: "wahl", k: "seite", l: "Vorgegeben ist", o: [["zufall", "Abwechselnd"], ["a", "Oben"], ["b", "Unten"]], std: "zufall", gen: true, wenn: d => d.achse === "waagerecht" && d.modus !== "finden" },
+    { t: "wahl", k: "seite", l: "Vorgegeben ist", o: [["zufall", "Abwechselnd"], ["a", "Oben links"], ["b", "Anderes Viertel"]], std: "zufall", gen: true, wenn: d => d.achse === "zwei" },
     { t: "zahl", k: "breite", l: "Breite (Kästchen)", min: 4, max: 40, step: 2, gen: true }, { t: "zahl", k: "hoehe", l: "Höhe (Kästchen)", min: 2, max: 40, step: 2, gen: true },
     { t: "wahl", k: "k", l: "Kästchen", o: [["5", "5 mm"], ["7", "7 mm"], ["10", "10 mm"]] }, { t: "wuerfel", wenn: d => d.achse !== "keine" }],
   gen: spiegelGen,
@@ -1252,15 +1286,16 @@ baustein("punktfeld", {
       const ax = ox + Math.floor(bw / 2) * k, ay = Math.floor(d.hoehe / 2) * k;
       svg += S.linie(ax, -2, ax, H + 2, { d: .7, farbe: "#2d6cdf" }) + S.linie(ox - 2, ay, ox + W + 2, ay, { d: .7, farbe: "#2d6cdf" });
       const zug = (sx, sy, farbe) => zuegeVon(d.figur).map(zz => S.pfad(zz.map(([q, p], i) => (i ? "L" : "M") + r2(ax + sx * q * k) + " " + r2(ay + sy * p * k)).join(""), { farbe, d: .6 })).join("");
-      svg += zug(-1, -1, FARBE.tinte);
-      if (c.loes) svg += zug(1, -1, L) + zug(-1, 1, L) + zug(1, 1, L);
+      const vx = -(d.sx || 1), vy = -(d.sy || 1);
+      svg += zug(vx, vy, FARBE.tinte);
+      if (c.loes) svg += [[1, 1], [1, -1], [-1, 1], [-1, -1]].filter(([a, b]) => a !== vx || b !== vy).map(([a, b]) => zug(a, b, L)).join("");
       return { h: H, svg, zieh: { k: "hoehe", min: 2, max: 40, schritt: 2 * k, stufe: 2, genKleiner: true, name: "Höhe (Kästchen)" } };
     }
     if (d.achse !== "keine") {
       const ax = ox + Math.floor(bw / 2) * k, ay = Math.floor(d.hoehe / 2) * k, finden = d.modus === "finden";
       const achse = farbe => d.achse === "senkrecht" ? S.linie(ax, -2, ax, H + 2, { d: .7, farbe, strich: finden ? "2 1" : null }) : S.linie(ox - 2, ay, ox + W + 2, ay, { d: .7, farbe, strich: finden ? "2 1" : null });
       if (!finden) svg += achse("#2d6cdf"); else if (c.loes) svg += achse(L);
-      const punkt = ([q, p], sp) => d.achse === "senkrecht" ? [ax + (sp ? q : -q) * k, p * k] : [ox + p * k, ay + (sp ? q : -q) * k];
+      const sg = finden ? 1 : (d.sx || 1), punkt = ([q, p], sp) => d.achse === "senkrecht" ? [ax + (sp ? q : -q) * sg * k, p * k] : [ox + p * k, ay + (sp ? q : -q) * sg * k];
       const zug = (sp, farbe) => zuegeVon(d.figur).map(zz => S.pfad(zz.map((pt, i) => { const [xx, yy] = punkt(pt, sp); return (i ? "L" : "M") + r2(xx) + " " + r2(yy); }).join(""), { farbe, d: .6 })).join("");
       svg += zug(false, FARBE.tinte);
       if (finden) svg += zug(true, FARBE.tinte); else if (c.loes) svg += zug(true, L);

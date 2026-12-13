@@ -145,12 +145,17 @@ baustein("zeitformen", {
     // Tabelle: Infinitiv | gewählte Zeitformen (er/sie/es)
     const sp = d.spalten || ["inf", ...(d.formen || [])], cw = c.w / sp.length, zh = c.size * PT * 1.9;
     const kopf = { inf: "Grundform", praesens: "Präsens", praeteritum: "Präteritum", perfekt: "Perfekt", futur: "Futur" };
-    sp.forEach((k, i) => { svg += S.rect(i * cw, 0, cw, zh, { fill: "#eef1f4", d: .35 }) + txt(i * cw + cw / 2, zh * .68, kopf[k] + (k === "inf" ? "" : " (er)"), { ...o, b: true, anchor: "mitte" }); });
-    y = zh;
+    // Köpfe umbrechen statt ineinanderlaufen; Zellen: lange Formen etwas kleiner, notfalls zweizeilig
+    const oh = { ...o, size: c.size * .85, b: true }, kt = sp.map((k, i) => satz([{ t: kopf[k] + (k === "inf" ? "" : " (er)"), b: true }], { w: cw - 2, size: oh.size, fam: c.fam, lh: 1.1, align: "mitte", x0: i * cw + 1, y0: 0 }));
+    const kh = Math.max(zh, ...kt.map(t => t.h + 2.4));
+    sp.forEach((k, i) => { svg += S.rect(i * cw, 0, cw, kh, { fill: "#eef1f4", d: .35 }) + `<g transform="translate(0 ${r2((kh - kt[i].h) / 2)})">${kt[i].svg}</g>`; });
+    y = kh;
     d.items.forEach(it => {
       const v = V[it.v], form = { inf: v[0], praesens: "er " + v[1], praeteritum: "er " + v[2], perfekt: `er ${v[3]} ${v[4]}`, futur: `er wird ${v[0]}` };
-      sp.forEach((k, i) => { const vis = it.sicht[i]; svg += S.rect(i * cw, y, cw, zh, { d: .3 }); if (vis || c.loes) svg += txt(i * cw + 2.5, y + zh * .68, form[k], { ...o, farbe: vis ? FARBE.tinte : L }); });
-      y += zh; br.push(y);
+      const zellen = sp.map((k, i) => { const t = form[k], tb = txtBreite(t, o), sz = tb > cw - 4 ? Math.max(o.size * .8, o.size * (cw - 4) / tb) : o.size; return satz(t, { w: cw - 4, size: sz, fam: c.fam, lh: 1.1, x0: i * cw + 2, y0: 0, farbe: it.sicht[i] ? undefined : L }); });
+      const rh = Math.max(zh, ...zellen.map(t => t.h + 2.4));
+      sp.forEach((k, i) => { const vis = it.sicht[i]; svg += S.rect(i * cw, y, cw, rh, { d: .3 }); if (vis || c.loes) svg += `<g transform="translate(0 ${r2(y + (rh - zellen[i].h) / 2)})">${zellen[i].svg}</g>`; });
+      y += rh; br.push(y);
     });
     return { h: y, svg, br };
   },

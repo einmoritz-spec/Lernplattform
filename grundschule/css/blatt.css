@@ -108,6 +108,7 @@ body.ab-zieht,body.ab-zieht *{cursor:grabbing!important;user-select:none}
 .ab-seg button{position:relative;flex:1 0 auto;padding:4px 8px;border-radius:7px;font-size:12.5px;font-weight:700;color:var(--grau)}
 .ab-seg button:hover{color:var(--tinte)}
 .ab-seg button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.ab-seg button.zuschmal{color:var(--hell);opacity:.5}
 .ab-lin{display:grid;grid-template-columns:repeat(var(--sp,4),1fr);gap:6px}
 .ab-lin button{position:relative;display:flex;flex-direction:column;align-items:stretch;gap:3px;padding:0;border-radius:8px;color:var(--grau);font-size:11px;font-weight:700;line-height:1.1}
 .ab-lin svg{stroke:none;stroke-width:0;stroke-linecap:butt;display:block;width:100%;aspect-ratio:4/3;background:#fff;border:1px solid var(--linie);border-radius:7px;transition:border-color .12s,box-shadow .12s}
@@ -828,3 +829,4 @@ body.ab-zieht-hoehe .ab-lgriff::before{display:none}
 @media print{.ab-lgriff,.ab-lfl{display:none}}
 .ab-unterkat{margin-left:10px}
 .ab-unterkat>.ab-kat-kopf{font-weight:700;font-size:12.5px;padding:5px 6px}
+.ab-linpop .ab-linmass{padding:8px 0 0;margin:0}.ab-linpop .ab-linmass .ab-f:last-child{margin-bottom:0}

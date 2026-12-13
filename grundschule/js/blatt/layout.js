@@ -72,6 +72,33 @@ function anweisung(b, c, nr) {
 }
 
 /* einen Baustein rendern (mit Zwischenspeicher) */
+/* wie weit ragt eine Zeichnung seitlich über 0 … w hinaus (im Browser gemessen) */
+let messSvg = null;
+/* laufen Texte ineinander? (z. B. Spaltenköpfe, die zu schmal sind) – Werte in mm */
+function ueberlappt(svg) {
+  if (typeof document === "undefined" || !svg) return false;
+  if (!messSvg) ueberstand("<g/>", 1);
+  messSvg.setAttribute("viewBox", "0 0 100 100"); messSvg.setAttribute("width", "1000"); messSvg.setAttribute("height", "1000");
+  messSvg.innerHTML = svg;
+  try {
+    const T = [...messSvg.querySelectorAll("text")].map(el => { const q = el.getBoundingClientRect(); return { t: el.textContent, l: q.left / 10, r: q.right / 10, o: q.top / 10, u: q.bottom / 10 }; }).filter(q => q.t.trim().length > 1 && q.r - q.l > .8);
+    for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) {
+      const a = T[i], b = T[j], ix = Math.min(a.r, b.r) - Math.max(a.l, b.l), iy = Math.min(a.u, b.u) - Math.max(a.o, b.o);
+      if (iy < Math.min(a.u - a.o, b.u - b.o) * .5) continue;
+      if (Math.abs(a.l - b.l) < .3 && Math.abs(a.o - b.o) < .3) continue; // bewusst übereinander (Lösung o. Ä.)
+      if (ix > Math.max(.8, .25 * Math.min(a.r - a.l, b.r - b.l))) return true;
+    }
+    return false;
+  } finally { messSvg.innerHTML = ""; messSvg.setAttribute("width", "10"); messSvg.setAttribute("height", "10"); messSvg.removeAttribute("viewBox"); }
+}
+function ueberstand(svg, w) {
+  if (typeof document === "undefined" || !svg) return 0;
+  if (!messSvg) { messSvg = document.createElementNS("http://www.w3.org/2000/svg", "svg"); messSvg.setAttribute("width", "10"); messSvg.setAttribute("height", "10"); messSvg.style.cssText = "position:absolute;left:-9999px;top:0;visibility:hidden;pointer-events:none"; document.body.appendChild(messSvg); }
+  messSvg.innerHTML = svg;
+  let bb; try { bb = messSvg.getBBox(); } catch { return 0; } finally { messSvg.innerHTML = ""; }
+  if (!bb || !bb.width) return 0;
+  return Math.max(0, bb.x + bb.width - w) + Math.max(0, -bb.x);
+}
 /* Inhalt eines Bausteins gleichmäßig skalieren: für eine breitere bzw. schmalere Fläche setzen und dann verkleinern bzw. vergrößern,
    so ordnen sich die Inhalte passend neu an (z. B. mehr Zahlenmauern nebeneinander) und alle Abstände wachsen und schrumpfen mit */
 const skFaktor = b => { const v = +b.sk; return v > 0 && Math.abs(v - 1) > .005 ? Math.round(Math.max(.3, Math.min(2, v)) * 1000) / 1000 : 1; };
@@ -87,23 +114,45 @@ function rendere(b, c, nr) {
   const def = B[b.typ];
   let r, tx = null;
   try {
-    let body, a, nBody = 0;
+    let body, a, nBody = 0, eng = false;
     AB.txStart(b, def);
     try {
+      let z0 = AB.zerhackt();
       body = def ? AB.mitLesehilfe(lhB, () => skaliert(b, c, cc => AB.elementFlaechen(def.render(b, cc)))) : { h: 8, svg: "" };
+      let zh = AB.zerhackt() > z0;
+      // Sicherheitsnetz: ragt der Inhalt über die Breite hinaus, für eine passende größere Breite anordnen und verkleinern
+      let skEff = skFaktor(b);
+      // Aufgaben- und Lösungsfassung gleich behandeln: immer auch die jeweils andere Fassung messen
+      const mitLoes = (bb, sv, nurRand) => { if (!def) return 0; let u = ueberstand(sv, c.w); if (!nurRand && u < .8 && (zh || ueberlappt(sv))) u = c.w * .1; try { const andere = AB.txPause(() => AB.mitLesehilfe(lhB, () => skaliert(bb, { ...c, loes: !c.loes }, cc => def.render(JSON.parse(JSON.stringify(bb)), cc)))); u = Math.max(u, ueberstand(andere.svg, c.w)); } catch {} return u; };
+      for (let n = 0; def && n < 6; n++) {
+        const ueber = mitLoes(n ? { ...b, sk: skEff } : b, body.svg); if (ueber < .8) break;
+        skEff = skEff * c.w / (c.w + ueber);
+        AB.txEnde(); AB.txStart(b, def);
+        const bb = { ...b, sk: skEff };
+        z0 = AB.zerhackt();
+        body = AB.mitLesehilfe(lhB, () => skaliert(bb, c, cc => AB.elementFlaechen(def.render(bb, cc))));
+        zh = AB.zerhackt() > z0;
+        body.autoSk = skEff;
+      }
+      eng = !!def && (zh || ueberlappt(body.svg));
+      { // Rest: ohne neues Anordnen exakt passend verkleinern
+        const ueber = def ? mitLoes({ ...b, sk: skEff }, body.svg, true) : 0;
+        if (ueber >= .8) { const f = c.w / (c.w + ueber), sc = z => ({ ...z, x: (z.x || 0) * f, y: (z.y || 0) * f, w: (z.w || 0) * f, h: (z.h || 0) * f });
+          body = { ...body, h: body.h * f, svg: `<g transform="scale(${r2(f * 1e4) / 1e4})">${body.svg}</g>`, br: (body.br || []).map(y => y * f), zonen: (body.zonen || []).map(sc), autoSk: skEff * f }; }
+      }
       nBody = AB.txN();
       a = def ? AB.mitLesehilfe(lhA, () => anweisung(b, c, nr)) : null;
     } finally { tx = AB.txEnde(); }
     // verkleinerte Inhalte: Schriftgröße der Texte für das Bearbeiten mitskalieren
-    const sk = skFaktor(b); if (sk !== 1 && tx) for (let i = 0; i < nBody; i++) if (tx.info[i]) tx.info[i].size *= sk;
+    const sk = body?.autoSk || skFaktor(b); if (sk !== 1 && tx) for (let i = 0; i < nBody; i++) if (tx.info[i]) tx.info[i].size *= sk;
     // Klick irgendwo auf den Baustein → passendes Feld in der Seitenleiste
     const haupt = def && (def.haupt || ((def.f || []).find(f => ["lang", "raster", "text"].includes(f.t) && f.k && (!f.wenn || f.wenn(b))) || (def.f || []).find(f => f.k && f.t !== "wuerfel" && (!f.wenn || f.wenn(b))))?.k);
     const feld = haupt && body.h ? { t: "feld", k: haupt, x: 0, y: 0, w: c.w, h: body.h } : null;
     if (a) {
       const off = a.h + (body.h ? 2 : 0);
-      r = { h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off, zieh: body.zieh,
+      r = { autoSk: body.autoSk, eng, h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off, zieh: body.zieh,
         zonen: [a.zone, ...(feld ? [{ ...feld, y: off }] : []), ...(body.zonen || []).map(z => ({ ...z, y: z.y + off }))] };
-    } else r = { ...body, br: body.br || [], kopfH: 0, zonen: [...(feld ? [feld] : []), ...(body.zonen || [])] };
+    } else r = { ...body, eng, br: body.br || [], kopfH: 0, zonen: [...(feld ? [feld] : []), ...(body.zonen || [])] };
     r.tx = tx;
   } catch (e) {
     console.error(e);
@@ -114,6 +163,8 @@ function rendere(b, c, nr) {
   return r;
 }
 
+/* Bausteine, die zwischen ihren Abschnitten über eine Seite umbrechen dürfen (Fließtext, Schreiblinien, Aufgabenlisten) */
+const TEILBAR = new Set(["text", "linien", "lesetext", "sachaufgabe", "aufgabe", "kasten", "tabelle", "fehlertext", "schreibplan", "lueckentext", "dosendiktat"]);
 /* ganzes Dokument auf Seiten verteilen */
 function layout(doc, o = {}) {
   const s = doc.s, { W, H } = masse(s), m = s.rand ?? 14;
@@ -160,6 +211,10 @@ function layout(doc, o = {}) {
     if (z.umbruch) { seite.stuecke.push({ b: z.b, x: m, y, w: cw, off: 0, h: 0, ganz: 0, r: { svg: "" }, umbruch: true }); seite = neueSeite(); y = oben(seite.nr); continue; }
     if (z.h === 0 && z.teile.every(t => !t.r.h)) { z.teile.forEach(t => setze(t, 0, 0)); continue; }
     if (y + z.h <= unten + .01) { z.teile.forEach(t => setze(t, 0, t.r.h)); y += z.h + ABSTAND; continue; }
+    // Zusammenhängende Bausteine (Tafeln, Tabellen-Grafiken, Rätsel …) nie über eine Seite teilen: lieber auf der nächsten Seite beginnen.
+    // Nur Text-artige Bausteine mit unabhängigen Abschnitten dürfen umbrechen – oder wenn der Baustein größer als eine ganze Seite ist.
+    const ganzePassen = z.h <= unten - oben(seite.nr + 1) + .01;
+    if (ganzePassen && y > oben(seite.nr) + .01 && !(z.teile.length === 1 && TEILBAR.has(z.teile[0].b.typ))) { seite = neueSeite(); y = oben(seite.nr); z.teile.forEach(t => setze(t, 0, t.r.h)); y += z.h + ABSTAND; continue; }
     if (z.teile.length === 1 && z.teile[0].r.br.length) {
       const t = z.teile[0]; let off = 0;
       while (true) {
@@ -208,5 +263,5 @@ function seiteSvg(L, p, doc, o = {}) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="#fff"/>${svg}</svg>`;
 }
 
-Object.assign(AB, { skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
+Object.assign(AB, { ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();

@@ -6,7 +6,7 @@ const { txt, txtBreite, satz, S, FARBE, PT, r2, mischen, baustein } = AB;
 const L = FARBE.loes;
 
 /* ---------- Daten ---------- */
-const BILD = i => `bilder/schulgarten/buch/okulieren-${i}-lkb57.png`;
+const BILD = i => `bilder/schulgarten/buch/okulieren-${i}-lkb57.svg`;
 const OKU = [["Juli", "Ein Auge der Edelsorte wird unter die Rinde der Unterlage geschoben."], ["August", "Das Rindenstück ist angewachsen. Der Blattstielrest löst sich ab."],
   ["November", "Die Unterlage wird 10 cm über der Veredlung abgeschnitten und mit Baumwachs verstrichen."], ["Mai", "Der Trieb aus der Knospe wird am Stummel der Unterlage angebunden."],
   ["Herbst", "Der Stummel wird weggeschnitten und die Wunde mit Baumwachs verstrichen."]];
@@ -191,19 +191,8 @@ const R = {
   gv(d, c) { return zweiSpalten(d, c, d.items.map(t => [t, GV.find(x => x[0] === t)[1]]), GVT); },
   richtig(d, c) { return zweiSpalten(d, c, d.items.map(t => { const x = RF.find(r => r[0] === t); return [t, x[1] ? 0 : 1, x[2]]; }), RFT, d.korr); },
   begriffe(d, c) {
-    const l = d.items, o = { fam: c.fam, size: c.size }, s = Math.min(8, fsz(c) * 2), lw = Math.max(...l.map(p => txtBreite(p, o))) + s + 8, rx = lw + 8, rw = c.w - rx;
-    const sh = d.perm2.slice(0, l.length), pos = k => sh.indexOf(k);
-    let y = 0, svg = ""; const br = [];
-    l.forEach((p, i) => {
-      const e = BEGRIFFE.find(b => b[0] === p), j = sh[i], ej = BEGRIFFE.find(b => b[0] === l[j]);
-      void e;
-      const t = satz(`${BUCH[i]})  ${ej[1]}`, { w: rw, ...o, x0: 0, y0: 0 }), rh = Math.max(s + 4, t.h + 4);
-      svg += hit(i, y, rh, c.w) + txt(0, y + rh / 2 + fsz(c) * .35, p, o) + kasten(lw - s, y + (rh - s) / 2, s);
-      if (c.loes) svg += txt(lw - s / 2, y + rh / 2 + fsz(c) * .36, BUCH[pos(i)], { ...o, anchor: "mitte", b: true, farbe: L });
-      svg += `<g transform="translate(${r2(rx)} ${r2(y + (rh - t.h) / 2)})">${t.svg}</g>` + S.linie(0, y + rh, c.w, y + rh, { farbe: FARBE.hell, d: .25 });
-      y += rh; br.push(y);
-    });
-    return { h: y, svg, br };
+    const l = d.items, sh = d.perm2.slice(0, l.length);
+    return AB.buchstabenTabelle(c, l.length, { links: i => l[i], rechts: i => BEGRIFFE.find(b => b[0] === l[sh[i]])[1], loes: i => "ABCDEFGHIJKLMNOP"[sh.indexOf(i)] });
   },
   tuete(d, c) {
     const n = Math.max(1, Math.min(4, +d.n || 2)), o = { fam: c.fam, size: Math.min(c.size, 12) }, gap = 8, sp = n === 1 ? 1 : 2, w = Math.min(86, (c.w - gap * (sp - 1)) / sp), h = 66, rows = Math.ceil(n / sp);
@@ -224,21 +213,7 @@ const R = {
 };
 
 /* gemeinsames Layout: Aussage links, zwei Ankreuzspalten rechts */
-function zweiSpalten(d, c, l, kopf, korr) {
-  const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: c.size * .85 }, s = 5;
-  const bw = kopf.map(t => txtBreite(t, os) + s + 4), sp1 = c.w - bw[1], sp0 = sp1 - bw[0] - 4, tw = sp0 - 5;
-  let y = 0, svg = ""; const br = [];
-  kopf.forEach((t, k) => { const x = k ? sp1 : sp0; svg += txt(x, 4, t, { ...os, farbe: FARBE.grau }); });
-  y = 8;
-  l.forEach(([t, a, k], i) => {
-    const tt = satz(t, { w: tw, ...o, x0: 0, y0: 0 }), rh = Math.max(10, tt.h + 4) + (korr ? 8 : 0), my = y + (Math.max(10, tt.h + 4)) / 2;
-    svg += hit(i, y, rh, c.w) + `<g transform="translate(0 ${r2(y + (Math.max(10, tt.h + 4) - tt.h) / 2)})">${tt.svg}</g>`;
-    [sp0, sp1].forEach((x, q) => { svg += kasten(x, my - s / 2, s); if (c.loes && a === q) svg += kreuz(x + s / 2, my, s * 1.3); });
-    if (korr) { const ly = y + Math.max(10, tt.h + 4) + 5.5, w0 = txtBreite("Berichtigung:", { ...os }); svg += txt(0, ly - 1, "Berichtigung:", { ...os, farbe: FARBE.grau }) + linie0(w0 + 2, ly, c.w); if (c.loes && a === 1 && k) { const av = c.w - w0 - 4, tb = txtBreite(k, os); svg += txt(w0 + 3.5, ly - 1.2, k, { ...os, size: tb > av ? os.size * av / tb : os.size, farbe: L }); } }
-    svg += S.linie(0, y + rh, c.w, y + rh, { farbe: FARBE.hell, d: .25 }); y += rh; br.push(y);
-  });
-  return { h: y, svg, br };
-}
+function zweiSpalten(d, c, l, kopf, korr) { return AB.kreuzTabelle(c, l, kopf, { korr }); }
 
 /* ---------- Bausteine nach Fach und Thema ---------- */
 AB.themenBausteine ||= [];

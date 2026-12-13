@@ -127,7 +127,7 @@ Pflanzen bekommen **Kinder** auf zwei Wegen. Entweder bilden sie nach der Blüte
 ![Fruchtkapsel einer Tulpe](schulgarten/buch/tulpenkapsel-lkb54.png)
 ![Lavendelstecklinge](schulgarten/buch/lavendel-stecklinge-lkb55.png)
 ![Steckhölzer](schulgarten/buch/steckholz-lkb56.png)
-![Okulieren in fünf Schritten](schulgarten/buch/okulieren-lkb57.png)
+![Okulieren in fünf Schritten](schulgarten/buch/okulieren-lkb57.svg)
 
 ## Aufgaben
 - ★ Wo stecken die Samen einer Sonnenblume? => in der Mitte des Blütenkorbs (Fruchtstand)

@@ -96,7 +96,8 @@ baustein("wuerfelnetz", {
 /* =====================================================================
    Ansichten von Würfelgebäuden: von vorne, von rechts, von oben
    ===================================================================== */
-const AN_ANW = "Wie sieht das Würfelgebäude von vorne, von rechts und von oben aus? Male die Kästchen an.";
+const AN_ANW = "Wie sieht das Würfelgebäude von vorne, von rechts und von oben aus?\nMale die Kästchen an.";
+const AN_ANW_ALT = "Wie sieht das Würfelgebäude von vorne, von rechts und von oben aus? Male die Kästchen an.";
 function ansichtGen(d) { d.items = Array.from({ length: d.n || 2 }, () => AB.wuerfelGen({ feld: d.feld || "3", stufe: d.stufe || "mittel" })); }
 baustein("ansichten", {
   name: "Ansichten", kat: "mathe", such: "ansicht vorne oben rechts seitenansicht draufsicht würfelgebäude raumvorstellung geometrie",
@@ -110,23 +111,32 @@ baustein("ansichten", {
   render(d, c) {
     if (!d.items) ansichtGen(d);
     const k = 5.5, gk = 5, o = { fam: c.fam, size: c.size * .75 };
-    let svg = "", y = 0; const br = [];
-    d.items.forEach(h => {
+    if (d.anw === AN_ANW_ALT) d.anw = AN_ANW; // alte Blätter: zweiter Satz in eine neue Zeile
+    // jedes Gebäude mit seinen drei Ansichten als Einheit; so viele Einheiten nebeneinander, wie hineinpassen
+    const teile = d.items.map(h => {
       const n = h.length, hm = Math.max(1, ...h.flat()), sb = AB.wuerfelSvg(h, k);
-      svg += `<g transform="translate(0 ${r2(y - sb.y0)})">${sb.svg}</g>`;
+      let s = `<g transform="translate(0 ${r2(-sb.y0)})">${sb.svg}</g>`;
       // Ansichten: vorne = Spalten (max über Reihen), rechts = Reihen von vorne nach hinten (max über Spalten), oben = belegte Felder
-      const vorne = Array.from({ length: n }, (_, s) => Math.max(...h.map(r => r[s])));
+      const vorne = Array.from({ length: n }, (_, sp) => Math.max(...h.map(r => r[sp])));
       const rechts = Array.from({ length: n }, (_, j) => Math.max(...h[n - 1 - j]));
-      const ans = [["von vorne", n, hm, (s, zz) => vorne[s] > hm - 1 - zz], ["von rechts", n, hm, (j, zz) => rechts[j] > hm - 1 - zz], ["von oben", n, n, (s, r) => h[r][s] > 0]];
-      let x = sb.w + 10; const hoch = Math.max(hm, n) * gk;
+      const ans = [["von vorne", n, hm, (sp, zz) => vorne[sp] > hm - 1 - zz], ["von rechts", n, hm, (j, zz) => rechts[j] > hm - 1 - zz], ["von oben", n, n, (sp, r) => h[r][sp] > 0]];
+      let x = sb.w + 6; const hoch = Math.max(hm, n) * gk;
       ans.forEach(([t, bw, bh, voll]) => {
-        const oy = y + 5 + (hoch - bh * gk);
-        svg += txt(x + bw * gk / 2, y + 3, t, { ...o, anchor: "mitte", farbe: FARBE.grau });
-        for (let a = 0; a < bw; a++) for (let b = 0; b < bh; b++) svg += S.rect(x + a * gk, oy + b * gk, gk, gk, { d: .25, farbe: "#9fb0bf", fill: c.loes && voll(a, b) ? "#f7c0bd" : "#fff" });
-        x += bw * gk + 9;
+        const oy = 5 + (hoch - bh * gk), tw = AB.txtBreite(t, o), mitte = x + Math.max(bw * gk, tw) / 2;
+        s += txt(mitte, 3, t, { ...o, anchor: "mitte", farbe: FARBE.grau });
+        for (let a = 0; a < bw; a++) for (let b = 0; b < bh; b++) s += S.rect(mitte - bw * gk / 2 + a * gk, oy + b * gk, gk, gk, { d: .25, farbe: "#9fb0bf", fill: c.loes && voll(a, b) ? "#f7c0bd" : "#fff" });
+        x += Math.max(bw * gk, tw) + 4;
       });
-      y += Math.max(sb.h - sb.y0 * 0 + 2, hoch + 7) + 8; br.push(y - 8);
+      return { svg: s, w: x - 4, h: Math.max(sb.h + 2, hoch + 7) };
     });
+    const iw = Math.max(...teile.map(t => t.w)), sp = Math.max(1, Math.min(teile.length, Math.floor((c.w + 8) / (iw + 8))));
+    const ab = sp > 1 ? (c.w - sp * iw) / (sp - 1) : 0;
+    let svg = "", y = 0; const br = [];
+    for (let i = 0; i < teile.length; i += sp) {
+      const reihe = teile.slice(i, i + sp), rh = Math.max(...reihe.map(t => t.h));
+      reihe.forEach((t, j) => { svg += `<g transform="translate(${r2(j * (iw + ab))} ${r2(y)})">${t.svg}</g>`; });
+      y += rh + 8; br.push(y - 8);
+    }
     return { h: Math.max(0, y - 8), svg, br };
   },
 });
