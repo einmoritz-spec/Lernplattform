@@ -139,7 +139,7 @@ baustein("bewertung", {
 /* Word: echte Tabelle (Punkte und Kästchen als Text) */
 AB.B.bewertung.word = (d, c, W) => {
   const m = modell(d), form = d.form || "check", zeigeP = d.punkte !== false;
-  const kopf = t => [W.p([{ t, b: true }])], zl = t => W.text(String(t || ""));
+  const klein = m.zeilen.reduce((a, z) => a + z.k.length, 0) > 14 ? c.size * .8 : null, kopf = t => [W.p([{ t, b: true }], klein ? { size: klein, zeilenabstand: 1 } : {})], zl = t => W.text(String(t || ""), klein ? { size: klein, zeilenabstand: 1 } : {});
   const tit = m.kind ? m.titel : ({ check: "Checkliste – ", smiley: "Auswertungsbogen – ", kind: "Leistungsbewertung – ", klasse: "Übersicht Klasse – " }[form] + m.name);
   const out = [W.p([{ t: tit, b: true, size: c.size * 1.3 }])];
   if (m.unter && form !== "check" && form !== "smiley") out.push(W.p([{ t: m.unter, grau: true }]));
@@ -152,11 +152,11 @@ AB.B.bewertung.word = (d, c, W) => {
     const flach = []; for (const z of m.zeilen) z.k.forEach((k, j) => flach.push([j === 0 ? z.b : "", k[0], k[1]]));
     const kid = Array.from({ length: n }, () => ({ inhalt: [W.p("")] }));
     rows = [form === "kind" ? [{ inhalt: kopf("Bereich") }, { inhalt: kopf(m.kind ? "Was muss ich beachten?" : "Kriterium") }, ...(zeigeP ? [{ inhalt: kopf("Punkte") }] : [])] : [{ inhalt: kopf("Name") }, { inhalt: [W.p("")] }, ...(zeigeP ? [{ inhalt: [W.p("")] }] : []), ...kid],
-      ...flach.map(([b, t, p]) => [{ inhalt: kopf(b) }, { inhalt: zl(t) }, ...(zeigeP ? [{ inhalt: [W.p("/ " + p, { align: "rechts" })] }] : []), ...kid]),
-      [{ inhalt: [W.p("")] }, { inhalt: kopf(form === "klasse" ? "Gesamtpunktzahl" : "Summe") }, ...(zeigeP ? [{ inhalt: [W.p("/ " + m.ges, { align: "rechts" })] }] : []), ...kid]];
-    const lab = c.w - n * kw, p = zeigeP ? 14 : 0, b = Math.min(lab * .3, 46); spalten = [b, lab - b - p, ...(p ? [p] : []), ...Array(n).fill(kw)];
+      ...flach.map(([b, t, p]) => [{ inhalt: kopf(b) }, { inhalt: zl(t) }, ...(zeigeP ? [{ inhalt: [W.p("/ " + p, { align: "rechts", ...(klein ? { size: klein } : {}) })] }] : []), ...kid]),
+      [{ inhalt: [W.p("")] }, { inhalt: kopf(form === "klasse" ? "Gesamtpunktzahl" : "Summe") }, ...(zeigeP ? [{ inhalt: [W.p("/ " + m.ges, { align: "rechts", ...(klein ? { size: klein } : {}) })] }] : []), ...kid]];
+    const lab = c.w - n * kw, p = zeigeP ? 14 : 0, lw = Math.max(...m.zeilen.map(z => Math.max(0, ...String(z.b || '').split(/[\s\/-]+/).map(x => x.length)))), b = Math.min(lab * .4, Math.max(46, lw * 3.3 + 6)); spalten = [b, lab - b - p, ...(p ? [p] : []), ...Array(n).fill(kw)];
   }
-  out.push(W.tab(rows, { breite: c.w, spalten, rahmen: true, linien: true, zeilenH: 8 }));
+  out.push(W.tab(rows, { breite: c.w, spalten, rahmen: true, linien: true, zeilenH: klein ? 4.5 : 8 }));
   return out;
 };
 })();
