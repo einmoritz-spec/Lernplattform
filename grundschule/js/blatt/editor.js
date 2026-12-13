@@ -1475,6 +1475,16 @@ function bindeFelder(box, d, istBaustein) {
     const fuell = () => sl.style.setProperty("--p", ((+sl.value - +sl.min) / (+sl.max - +sl.min) * 100) + "%");
     sl.oninput = () => { num.value = sl.value; fuell(); num.oninput(); };
     num.addEventListener("input", () => { sl.value = num.value; fuell(); });
+    /* Klick neben den Griff (auch Rechtsklick): nur ein kleiner Schritt in diese Richtung statt Sprung zur Klickstelle */
+    const schritt = e => {
+      const r = sl.getBoundingClientRect(), anteil = (+sl.value - +sl.min) / (+sl.max - +sl.min), gx = r.left + 9 + (r.width - 18) * anteil;
+      if (Math.abs(e.clientX - gx) <= 14) return false;
+      e.preventDefault();
+      const st = +sl.step || 1; sl.value = Math.max(+sl.min, Math.min(+sl.max, +sl.value + (e.clientX > gx ? st : -st)));
+      sl.oninput(); return true;
+    };
+    sl.addEventListener("pointerdown", e => { if (e.button === 0 && schritt(e)) e.stopPropagation(); });
+    sl.addEventListener("contextmenu", e => { if (!schritt(e)) e.preventDefault(); });
   });
   $$("[data-schritt]", box).forEach(bt => bt.onclick = () => { const inp = bt.parentElement.querySelector("input"); const st = +inp.step || 1; inp.value = Math.max(+inp.min || -1e9, Math.min(+inp.max || 1e9, (parseFloat(inp.value) || 0) + st * +bt.dataset.schritt)); inp.oninput(); });
   $$("input[type=checkbox][data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.checked, false, true));
