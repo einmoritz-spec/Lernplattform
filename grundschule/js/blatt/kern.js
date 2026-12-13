@@ -103,7 +103,8 @@ const sonderBreite = (size, art) => size * PT * (art === "malpunkt" ? .5 : .82);
 let LESEHILFE = null;
 const setzeLesehilfe = lh => { LESEHILFE = lh || null; };
 const mitLesehilfe = (lh, fn) => { const alt = LESEHILFE; LESEHILFE = lh || null; try { return fn(); } finally { LESEHILFE = alt; } };
-function satz(inhalt, o) {
+function satz(inhalt, o) { return mitGruppe(inhalt, o, i => satzRoh(i, o)); }
+function satzRoh(inhalt, o) {
   let runs = typeof inhalt === "string" ? parse(inhalt) : inhalt;
   const lh = !o.ohneHilfe && LESEHILFE && AB.lesehilfeRuns ? LESEHILFE : null;
   if (lh) runs = AB.lesehilfeRuns(runs, lh);
@@ -215,8 +216,18 @@ function lhWort(s, xx, bl, sz, farbe, d) {
    Änderungen stehen im Baustein unter b.tx[nr] = {o: Originaltext, t, b, i, u, m, farbe} und gelten nur,
    solange der Originaltext noch passt (nach „Neu würfeln“ verfallen sie von selbst). */
 let TX = null;
-const txStart = (b, def) => { TX = { b, def, ov: b.tx || {}, n: 0, info: [], meta: null }; };
-const txEnde = () => { const t = TX; TX = null; return t ? { info: t.info } : null; };
+const txStart = (b, def) => { TX = { b, def, ov: b.tx || {}, n: 0, info: [], meta: null, g: 0, grp: null, gr: {} }; };
+const txEnde = () => { const t = TX; TX = null; return t ? { info: t.info, gr: t.gr } : null; };
+/* Textgruppen: alles, was ein satz()- oder txt()-Aufruf schreibt (Satz, Absatz, Beschriftung), lässt sich als Ganzes bearbeiten.
+   Änderung steht in b.tx["s<nr>"] = {o: Originaltext, t: neuer Text} und wird vor dem Setzen eingesetzt (Zeilen brechen neu um). */
+function mitGruppe(inhalt, o, fn) {
+  if (!TX || TX.grp || o.ohneTx || o.farbe === FARBE.loes) return fn(inhalt);
+  const k = "s" + TX.g++, fest = typeof inhalt !== "string" && (inhalt || []).some(r => r.luecke != null || r.box);
+  const quelle = typeof inhalt === "string" ? inhalt : (inhalt || []).map(r => r.nl ? "\n" : r.t ?? "").join("");
+  const v = TX.ov[k]; if (v && v.o === quelle && v.t != null && !fest) inhalt = v.t;
+  TX.gr[k] = { o: quelle, fest }; TX.grp = k;
+  try { return fn(inhalt); } finally { TX.grp = null; }
+}
 const txMeta = m => { if (TX) TX.meta = m; };
 const txN = () => TX ? TX.n : 0;
 // Zahlen, die zusammenhängen oder aus einem Muster kommen, dürfen nicht einzeln geändert werden
@@ -240,7 +251,7 @@ function textEl(xx, y, t, o) {
     n = TX.n++;
     const v = TX.ov[n], orig = t;
     if (v && v.o === t) { ov = v; if (v.t != null) t = v.t; o = { ...o, b: v.b ?? o.b, i: v.i ?? o.i, farbe: v.farbe || o.farbe }; }
-    TX.info[n] = { t: orig, fam: o.fam || "GS", size: o.size || 14, b: !!o.b, i: !!o.i, u: !!ov?.u, m: !!ov?.m, farbe: o.farbe || FARBE.tinte, sperre: sperrGrund(TX, orig), meta: TX.meta };
+    TX.info[n] = { t: orig, fam: o.fam || "GS", size: o.size || 14, b: !!o.b, i: !!o.i, u: !!ov?.u, m: !!ov?.m, farbe: o.farbe || FARBE.tinte, sperre: sperrGrund(TX, orig), meta: TX.meta, g: TX.grp };
   }
   const el = textElRoh(xx, y, t, o, n >= 0 ? ` data-b="${x(TX.b.id)}" data-ti="${n}"` : "");
   if (!ov || !(ov.u || ov.m) || !el) return el;
@@ -280,7 +291,8 @@ function loeseAufgabe(t) {
   return null;
 }
 /* einzeilige Beschriftung mit Schriftwechsel für fehlende Zeichen */
-function txt(xx, y, t, o = {}) {
+function txt(xx, y, t, o = {}) { return mitGruppe(String(t), o, tt => txtRoh(xx, y, tt, o)); }
+function txtRoh(xx, y, t, o = {}) {
   const fam = o.fam || "GS", teile = teileNachSchrift(String(t), fam), size = o.size || 14;
   const breite = teile.reduce((s, p) => s + (p.f.startsWith("#") ? sonderBreite(size, p.f.slice(1)) : mess(p.t, p.f, size, o.b, o.i)), 0);
   if (o.anchor === "mitte") xx -= breite / 2; else if (o.anchor === "rechts") xx -= breite;
@@ -400,7 +412,7 @@ function lineatur(art, w, z, o = {}) {
     for (let i = 0; i < z; i++) grund.push((i + 1) * l.raster - l.raster * .2);
     return { svg, h, grund, l, x0: 0 };
   }
-  const haus = l.sys && !o.ohneHaus && hausAn(art) && w >= 45;
+  const bh = TX.b?.haus, haus = l.sys && !o.ohneHaus && (bh === "an" ? true : bh === "aus" ? false : hausAn(art)) && w >= 45;
   const hw = haus ? r2(l.sys[1] * 1.5) : 0, xs = haus ? hw + 1.2 : 0;
   svg += hit(z * l.raster);
   for (let i = 0; i < z; i++) {

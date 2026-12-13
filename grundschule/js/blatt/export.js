@@ -306,7 +306,8 @@ AB.exportWord = async (doc, art) => {
       // mit Lesehilfe als Bild, damit Bögen und Farben auch in Word erhalten bleiben
       // direkt auf dem Blatt geänderte Texte: als Bild, damit die Änderungen sicher übernommen werden
       let nativ = null;
-      if (def.word && !AB.lesehilfeVon?.(doc, b) && AB.skFaktor(b) === 1) {
+      // ganze Sätze direkt geändert: über das Bild mit Textfeldern, dort sind die Änderungen sicher drin
+      if (def.word && !AB.lesehilfeVon?.(doc, b) && AB.skFaktor(b) === 1 && !Object.keys(b.tx || {}).some(k => k[0] === "s")) {
         // direkt geänderte Wörter: nach ihrem ursprünglichen Text zuordnen
         if (direkt) {
           W.ov = new Map();
