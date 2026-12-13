@@ -1322,6 +1322,9 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "suchselRi") { merken(); d.ri = [...bt.dataset.v]; def.gen(d); geaendert(true); }
     else if (a === "suchselGroesse") { merken(); d.groesse = +bt.dataset.v; def.gen(d); geaendert(true); }
     else if (a === "hochladen") { const r = await bildHochladen(); if (r) { merken(); Object.assign(d, r); geaendert(true); } }
+    else if (a === "bgHoch") { const r = await bildHochladen(); if (r) { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = r; geaendert(true); } }
+    else if (a === "bgGalerie") galerie(r => { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = r; geaendert(true); });
+    else if (a === "bgWeg") { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = null; geaendert(true); }
     else if (a === "galerie") galerie(r => { merken(); Object.assign(d, r); geaendert(true); });
     else if (a === "blattWeg") { if (confirm(`„${doc.name}“ wirklich löschen? Das lässt sich nicht rückgängig machen.`)) { await ABSpeicher.loesche(doc.id); location.hash = "#/arbeitsblatt/" + ABSpeicher.aktuell().id; } }
     else if (a === "freiMachen") {

@@ -732,3 +732,16 @@ body.ab-modus,html:has(body.ab-modus){overflow:hidden;overscroll-behavior:none}
 .ab-bearbeiten{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 14px 0 11px;border:0;border-radius:9px;background:var(--akzent);color:#fff;font:inherit;font-size:14px;font-weight:800;cursor:pointer;margin-right:2px}
 .ab-bearbeiten svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
 .ab-bearbeiten:hover{background:#2459bd}
+/* Bildergeschichte: Bildfelder im Optionsbereich */
+.ab-bg-bilder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.ab-bg-slot{position:relative;height:54px;min-width:0;border:1.5px dashed #c9cfd6;border-radius:8px;display:grid;place-items:center;overflow:hidden;background:#fbfaf6}
+.ab-bg-slot img{width:100%;height:100%;object-fit:cover}
+.ab-bg-slot>span{font-weight:800;color:var(--hell);font-size:13px}
+.ab-bg-wz{position:absolute;inset:auto 0 0 0;display:flex;justify-content:center;gap:2px;padding:2px;background:rgba(255,255,255,.88);opacity:0;transition:opacity .15s}
+.ab-bg-slot:hover .ab-bg-wz,.ab-bg-slot.leer .ab-bg-wz,.ab-editor.schmal .ab-bg-wz{opacity:1}
+.ab-bg-slot.leer .ab-bg-wz{background:none}
+.ab-bg-slot.leer>span{transform:translateY(-8px)}
+.ab-bg-wz button{width:20px;height:20px;display:grid;place-items:center;border:0;border-radius:6px;background:none;color:var(--grau);cursor:pointer;padding:0}
+.ab-bg-wz button:hover{background:var(--flaeche);color:var(--tinte)}
+.ab-bg-wz svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ab-felder .ab-bg-bilder .ab-bg-slot{height:54px;min-height:0;padding:0}
