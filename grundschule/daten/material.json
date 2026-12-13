@@ -208,5 +208,37 @@
    "bilder/material/lkbm-4.17-1.png",
    "bilder/material/lkbm-4.17-2.png"
   ]
+ },
+ "4.13": {
+  "titel": "Radieschen-Schnee",
+  "bild": "bilder/material/lkbm-4.13.png"
+ },
+ "4.14": {
+  "titel": "Gebackene Brennnessel-Chips",
+  "bild": "bilder/material/lkbm-4.14.png"
+ },
+ "4.24": {
+  "titel": "Einen Rosenbogen bauen",
+  "bild": "bilder/material/lkbm-4.24.png"
+ },
+ "4.25": {
+  "titel": "Ein Rankgerüst für Himbeeren oder Brombeeren",
+  "bild": "bilder/material/lkbm-4.25.png"
+ },
+ "4.26": {
+  "titel": "Garten-Kunst – was du alles machen kannst",
+  "bild": "bilder/material/lkbm-4.26-1.png",
+  "bilder": [
+   "bilder/material/lkbm-4.26-1.png",
+   "bilder/material/lkbm-4.26-2.png"
+  ]
+ },
+ "4.27": {
+  "titel": "Fasern aus Brennnesseln",
+  "bild": "bilder/material/lkbm-4.27.png"
+ },
+ "4.28": {
+  "titel": "Ein Suppenprojekt",
+  "bild": "bilder/material/lkbm-4.28.png"
  }
 }
