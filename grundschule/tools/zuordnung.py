@@ -568,6 +568,13 @@ PR = {
 ]
 }
 
+# Nachträge nach Textprüfung (Knoten ohne Thema)
+for _k, _v in {"konsum-werbung": ["pr-sowi-dah4"], "berufe": ["pr-sowi-dah4", "pr-te-dah2"], "muell": ["pr-nawi-dah4"], "energie": ["pr-nawi-dah4"],
+               "forschen-im-garten": ["pr-nawi-dah5"], "plaene-karten": ["pr-geo-dah1"], "sonnensystem": ["pr-geo-dah1"], "schulweg": ["pr-geo-dah1"],
+               "bundesland-he": ["pr-geo-dah4"], "bundesland-th": ["pr-geo-dah4"], "bundesland-lsa": ["pr-geo-dah4"], "schulgarten-gestalten": ["pr-geo-dah4"],
+               "frueher-heute": ["pr-hist-tb4"], "ortsgeschichte": ["pr-hist-tb4"], "motor-getriebe": ["pr-te-dah2"], "foerdertechnik": ["pr-te-dah2"], "hebel": ["pr-te-dah2"]}.items():
+    PR[_k] = PR.get(_k, []) + [x for x in _v if x not in PR.get(_k, [])]
+
 def main(Z=Z):
     for p in (ROOT / "inhalte").glob("*/*.md"):
         if p.stem not in Z and p.stem not in PR: continue

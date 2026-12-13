@@ -655,3 +655,11 @@ table.nb tr .sel:not(th){outline:2px solid var(--akzent);outline-offset:-2px}
 .oku-k.falsch{border-color:#e2513b;animation:okuw .4s}
 .oku-n{position:absolute;top:6px;left:6px;background:#23935a;color:#fff;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;font-weight:800}
 @keyframes okuw{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+
+.pr-nr{margin:6px 0;padding-left:26px;font-size:15px;line-height:1.5}.pr-nr li{margin:0 0 7px;padding-left:4px}.pr-nr li::marker{font-weight:700;color:var(--akzent)}
+figure.pr-abb{margin:12px 0;max-width:min(100%,640px)}figure.pr-abb img{display:block;max-width:100%;height:auto;border-radius:8px;background:#fff}
+figure.pr-abb figcaption{font-size:12.5px;color:var(--grau);margin-top:5px;line-height:1.4}
+.lp-bl.pr.pr1{grid-template-columns:minmax(0,860px)}
+.lp-bl.pr{display:block;columns:2 420px;column-gap:36px}
+.lp-bl.pr>.lp-b{break-inside:avoid-column;margin-bottom:8px}
+.lp-bl.pr.pr1{display:grid;columns:auto}

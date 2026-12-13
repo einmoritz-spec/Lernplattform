@@ -3,7 +3,7 @@ titel: Fördertechnik – Rolle, Seil und Kran
 bereich: modelle
 klassen: 3, 4
 kurz: Fördermittel, feste Rolle und Seilwinde, Kran und Bauaufzug bauen, Lasten mit einer Sperrvorrichtung sichern.
-lehrplan: th26-we-10, th26-we-11, th26-we-12, th10-we-21, th10-we-22, th10-we-23, th10-we-24, pr-te-tb2
+lehrplan: th26-we-10, th26-we-11, th26-we-12, th10-we-21, th10-we-22, th10-we-23, th10-we-24, pr-te-tb2, pr-te-dah2
 bild: werken/kran.svg
 laender: th
 schlagworte: Fördertechnik, Fördermittel, Kran, Turmdrehkran, Ausleger, Gegengewicht, Laufkatze, Haken, Seil, Rolle, Umlenkrolle, Seilwinde, Kurbel, Trommel, Bauaufzug, Seilbahn, Sperrrad, Sperrklinke, Sperrvorrichtung, Baustelle, Sicherheit, Flaschenzug

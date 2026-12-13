@@ -98,7 +98,7 @@ async function laden() {
     const plan = lp[land][key], fach = key.split("~")[0];
     for (const g of plan.gruppen) for (const b of g.bereiche) for (const k of b.knoten)
       Z.knoten[k.id] = { land, fach, key, stufe: g.stufe, bereich: b.titel.split(" | ").pop(), kurz: b.titel.split(" | ")[0], k, plan,
-        text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l])].join(" ") };
+        text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l, ...(x.o || []).map(o => o[1])])].join(" ") };
   }
   for (const t of idx) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
   try { Z.mat = await fetch("daten/material.json").then(r => r.json()); } catch { Z.mat = {}; }
@@ -429,7 +429,7 @@ function prKopf(titel) {
 }
 function blockHtml(x) {
   const t = x.t.replace(/ · Schuleingangsphase und Klassenstufe 4$/, "");
-  return `<div class="lp-b ${blockSpalte(x.t)}">${t ? `<div class="lp-bt">${esc(t)}</div>` : ""}${x.p.map(t => `<p>${prLinks(fakText(t))}</p>`).join("")}${x.l.length ? prLinks(listeHtml(x.l)) : ""}</div>`;
+  return `<div class="lp-b ${blockSpalte(x.t)}">${t ? `<div class="lp-bt">${esc(t)}</div>` : ""}${x.p.map(t => `<p>${prLinks(fakText(t))}</p>`).join("")}${x.o ? `<ol class="pr-nr">${x.o.map(([n, t]) => `<li value="${n}">${prLinks(fakText(t))}</li>`).join("")}</ol>` : ""}${x.l.length ? prLinks(listeHtml(x.l)) : ""}${(x.i || []).map(b => `<figure class="pr-abb"><img src="${esc(b.src)}" alt="" loading="lazy"><figcaption>${esc(b.t)}</figcaption></figure>`).join("")}</div>`;
 }
 async function zeigeLehrplan(key, land, ziel) {
   key ||= "mathe";
@@ -460,7 +460,7 @@ async function zeigeLehrplan(key, land, ziel) {
         const ohne = istPr ? !/^pr-(\w+-)?(dah|tb)\d$|^pr-(mob|ne|ges|med)$|^pr-ls-/.test(k.id) : grund || /Selbst- und Sozial|Methoden-, Selbst|Lernausgangslage|Zum Aufbau|^Kompetenzentwicklung$/.test(k.titel);
         const themen = ohne && !ts.length ? "" : `<div class="themen">${ts.length ? ts.map(t => `<a href="#/thema/${t.fach}/${t.id}">${esc(t.titel)}</a>`).join("") : `<span class="keins">Noch kein Thema verknüpft</span>`}</div>`;
         return `<div class="lp-k" id="k-${k.id}"><h4>${istPr ? prKopf(k.titel) : esc(k.titel)}${k.seite ? seitenLink(land, key, k.seite) : ""}</h4>
-          <div class="lp-bl ${istPr ? "pr" : k.bloecke.some(b => /Schuleingangsphase|Klassenstufe 4/.test(b.t)) ? "zwei" : "n" + Math.min(k.bloecke.length, 4)}">${k.bloecke.map(blockHtml).join("")}</div>${themen}</div>`;
+          <div class="lp-bl ${istPr ? "pr" + (k.bloecke.some(x => x.i) ? " pr1" : "") : k.bloecke.some(b => /Schuleingangsphase|Klassenstufe 4/.test(b.t)) ? "zwei" : "n" + Math.min(k.bloecke.length, 4)}">${k.bloecke.map(blockHtml).join("")}</div>${themen}</div>`;
       }).join("")}</div></div>`;
     });
   });

@@ -3,7 +3,7 @@ titel: Kindheit früher und heute
 bereich: zeit
 klassen: 1, 2, 3, 4
 kurz: Spielen, Schule, Wohnen und Kleidung zur Zeit der Großeltern – Zeitzeugen befragen.
-lehrplan: lsa-s12-kindheit, lsa-s34-erfindungen, he-s-zeit, th15-s-15, he-s-beurteilen, pr-hist-tb2, pr-hist-tb3, pr-hist-dah2, pr-ls-hist12
+lehrplan: lsa-s12-kindheit, lsa-s34-erfindungen, he-s-zeit, th15-s-15, he-s-beurteilen, pr-hist-tb2, pr-hist-tb3, pr-hist-dah2, pr-ls-hist12, pr-hist-tb4
 bild: sachunterricht/frueher.svg
 schlagworte: früher, heute, Kindheit, Großeltern, Zeitzeugen, Interview, Spielzeug, Schule früher, Schiefertafel, Wohnen, Waschtag, Kleidung, Quellen, Museum, DDR, Wandel
 ---

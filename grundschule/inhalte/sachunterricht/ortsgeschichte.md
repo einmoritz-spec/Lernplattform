@@ -3,7 +3,7 @@ titel: Spuren der Vergangenheit – Ortsgeschichte
 bereich: zeit
 klassen: 3, 4
 kurz: Denkmäler, alte Gebäude, Straßennamen und Gedenkorte im eigenen Ort erforschen.
-lehrplan: lsa-s34-region, he-s-zeit, th15-s-18, pr-hist-tb3, pr-hist-dah1, pr-hist-dah2, pr-geo-tb4, pr-ls-hist34
+lehrplan: lsa-s34-region, he-s-zeit, th15-s-18, pr-hist-tb3, pr-hist-dah1, pr-hist-dah2, pr-geo-tb4, pr-ls-hist34, pr-hist-tb4
 bild: sachunterricht/burg.svg
 schlagworte: Ortsgeschichte, Heimat, Denkmal, Burg, Kirche, Stadtmauer, Straßennamen, Wappen, Chronik, Archiv, Museum, Gedenkstätte, Stolpersteine, Erinnerungskultur, Mittelalter
 ---
