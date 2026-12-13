@@ -458,7 +458,7 @@ baustein("wuerfelbau", {
   gen(d) { d.geb = Array.from({ length: d.n }, () => wgGen(d)); if (!d.anw || Object.values(WG_ANW).includes(d.anw)) d.anw = WG_ANW[d.modus] || WG_ANW.bauplan; },
   render(d, c) {
     if (!d.geb || d.geb.length !== d.n || d.geb[0].length !== (+d.feld || 3)) this.gen(d);
-    const k = 7.5, n = +d.feld || 3, zw = Math.max(n * k * 1.74 + 4, n * 9 + 4), R = AB.raster(d.geb.length, c.w, zw, 6), pro = R.sp, sp = R.zw, ga = c.w > sp * pro ? (c.w - sp * pro) / Math.max(1, pro - 1) : 6;
+    const k = 7.5, n = +d.feld || 3, zw = Math.max(n * k * 1.42, n * 9) + 4, R = AB.raster(d.geb.length, c.w, zw, 6), pro = R.sp, sp = R.zw, ga = c.w > sp * pro ? (c.w - sp * pro) / Math.max(1, pro - 1) : 6;
     let svg = "", y = 0; const br = [];
     for (let i = 0; i < d.geb.length; i += pro) {
       let hz = 0;

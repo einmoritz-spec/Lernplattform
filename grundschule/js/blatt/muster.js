@@ -137,11 +137,12 @@ function paeckchen(d) {
 /* Forscherfrage mit Schreiblinien unter einem Baustein */
 function forscher(d, c, y0) {
   if (!d.frage) return { h: 0, svg: "" };
-  const t = AB.satz(d.frageText || "Was fällt dir auf? Beschreibe und begründe.", { w: c.w, size: c.size, fam: c.fam, x0: 0, y0: y0 + 3 });
+  const ab = Math.max(0, +(d.fa ?? 8)); // Abstand zwischen Aufgaben und Frage (mm), einstellbar
+  const t = AB.satz(d.frageText || "Was fällt dir auf? Beschreibe und begründe.", { w: c.w, size: c.size, fam: c.fam, x0: 0, y0: y0 + ab });
   const art = c.lin, L = AB.lineatur(art, c.w, Math.max(1, d.fz ?? 2));
-  return { h: 3 + t.h + 1 + L.h, svg: t.svg + `<g transform="translate(0 ${AB.r2(y0 + 4 + t.h)})">${L.svg}</g>`, br: [y0 + 3 + t.h + 1 + L.h] };
+  return { h: ab + t.h + 1 + L.h, svg: t.svg + `<g transform="translate(0 ${AB.r2(y0 + ab + 1 + t.h)})">${L.svg}</g>`, br: [y0 + ab + t.h + 1 + L.h] };
 }
-const FRAGE_FELDER = (text) => [{ t: "an", k: "frage", l: "Forscherfrage" }, { t: "text", k: "frageText", l: "Frage", wenn: d => d.frage, platzhalter: text }, { t: "zahl", k: "fz", l: "Zeilen für die Antwort", min: 1, max: 10, wenn: d => d.frage }];
+const FRAGE_FELDER = (text) => [{ t: "an", k: "frage", l: "Forscherfrage" }, { t: "text", k: "frageText", l: "Frage", wenn: d => d.frage, platzhalter: text }, { t: "zahl", k: "fz", l: "Zeilen für die Antwort", min: 1, max: 10, wenn: d => d.frage }, { t: "zahl", k: "fa", l: "Abstand zur Frage (mm)", min: 0, max: 30, std: 8, wenn: d => d.frage }];
 
 AB.MUSTER = M;
 AB.musterListe = op => (M[op] || M["+"]).map(([k, n]) => [k, n]);
