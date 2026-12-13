@@ -471,7 +471,35 @@ function nachbarn(box) {
   };
 }
 
-const REGISTER = { nachbarn, zwanzigerfeld, hundertertafel, stellenwerttafel, uhr, zahlenmauer, zahlenstrahl, wuerfel, einmaleins, wortarten, abc, reihe, massstab, stromkreis, riemen, roboter };
+/* ---------- Okulieren in fünf Schritten (LKB 2016, Abb. 29, S. 57) ---------- */
+const OKU = [["Juli", "Ein Auge der Edelsorte wird unter die Rinde einer Unterlage geschoben."], ["August", "Das Rindenstück wächst an, erkennbar am Ablösen des Blattstielrests."],
+  ["November", "Die Unterlage wird 10 cm über der Veredlung abgeschnitten und mit Baumwachs verstrichen."], ["Mai", "Der aus der Knospe wachsende Trieb wird am Stummel der Unterlage angebunden (Windbruchgefahr!)."],
+  ["Herbst", "Der Stummel der Unterlage wird weggeschnitten und die Wunde mit Baumwachs verstrichen."]];
+function okulieren(box) {
+  const bild = i => `bilder/schulgarten/buch/okulieren-${i + 1}-lkb57.png`;
+  let modus = "schritte", i = 0, folge = [], mix = [];
+  const [d, inh] = rahmen(box, "Okulieren in fünf Schritten", '<button class="knopf" data-m="schritte">Schritt für Schritt</button><button class="knopf" data-m="ordnen">Reihenfolge üben</button>');
+  const neu = () => { mix = [0, 1, 2, 3, 4].sort(() => Math.random() - .5); folge = []; };
+  const zeig = () => {
+    d.querySelectorAll("[data-m]").forEach(b => b.classList.toggle("an", b.dataset.m === modus));
+    if (modus === "schritte") {
+      inh.innerHTML = `<div class="oku-nav">${OKU.map((o, k) => `<button class="knopf${k === i ? " an" : ""}" data-k="${k}">${k + 1} · ${o[0]}</button>`).join("")}</div>
+        <div class="oku-gross"><img src="${bild(i)}" alt="" draggable="false"></div><p class="oku-text"><b>${OKU[i][0]}:</b> ${OKU[i][1]}</p>`;
+      inh.querySelectorAll("[data-k]").forEach(b => b.onclick = () => { i = +b.dataset.k; zeig(); });
+    } else {
+      const fertig = folge.length === 5;
+      inh.innerHTML = `<p class="oku-text" style="margin:0 0 8px">Tippe die Bilder in der richtigen Reihenfolge an.</p><div class="oku-reihe">${mix.map(k => { const pos = folge.indexOf(k);
+        return `<button class="oku-k${pos >= 0 ? " ok" : ""}" data-k="${k}"><img src="${bild(k)}" alt="" draggable="false">${pos >= 0 ? `<span class="oku-n">${pos + 1}</span>` : ""}</button>`; }).join("")}</div>
+        <p class="oku-text" style="font-weight:800;color:#23935a">${fertig ? "Richtig! Juli → August → November → Mai → Herbst" : ""}</p>`;
+      inh.querySelectorAll("[data-k]").forEach(b => b.onclick = () => { const k = +b.dataset.k; if (folge.includes(k)) return;
+        if (k === folge.length) { folge.push(k); zeig(); } else { b.classList.add("falsch"); setTimeout(() => b.classList.remove("falsch"), 500); } });
+    }
+  };
+  d.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { modus = b.dataset.m; if (modus === "ordnen") neu(); zeig(); });
+  neu(); zeig();
+}
+
+const REGISTER = { okulieren, nachbarn, zwanzigerfeld, hundertertafel, stellenwerttafel, uhr, zahlenmauer, zahlenstrahl, wuerfel, einmaleins, wortarten, abc, reihe, massstab, stromkreis, riemen, roboter };
 return {
   zeige(name, box) {
     const [n, arg] = name.split(":");
