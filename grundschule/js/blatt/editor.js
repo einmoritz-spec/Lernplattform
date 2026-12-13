@@ -1344,6 +1344,7 @@ function formatAnwenden(cmd, wert) {
   geaendert(true);
 }
 /* Rechtsklick: Menü wie in Word */
+let itemZiel = null;
 function kontextMenue(ev) {
   const bsEl = ev.target.closest(".ab-bs[data-id]"), inl = ev.target.closest(".ab-inline");
   if (!bsEl && !inl) return;
@@ -1353,6 +1354,8 @@ function kontextMenue(ev) {
     const zEl = document.elementsFromPoint(ev.clientX, ev.clientY).find(x => x.classList?.contains("ab-zone") && x.closest(".ab-bs")?.dataset.id === id);
     const z = zEl ? stueckMitZone(id, +zEl.dataset.zi)?.z : null;
     const tr = z?.t === "text" ? null : textBei(id, ev.clientX, ev.clientY);
+    const ie = document.elementsFromPoint(ev.clientX, ev.clientY).find(x => x.hasAttribute?.("data-item") && x.closest(".ab-seite")), bI = doc.bs.find(x => x.id === id);
+    itemZiel = ie && Array.isArray(bI?.items) && bI.items.length > 1 ? { id, i: +ie.getAttribute("data-item") } : null;
     if (mehr && (mehr.bs.has(id) || (tr && mehr.tx.has(id + ":" + tr.n)))) { menueOeffnen(ev.clientX, ev.clientY, null, null, false, true); return; }
     mehrAus();
     if (wahl !== id) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); }
@@ -1374,6 +1377,7 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
       ${tr ? (tr.info.sperre ? `<button disabled>${IC.text}<span>Text bearbeiten<small>${esc(tr.info.sperre)}</small></span></button>` : `<button data-km="bearbeiten">${IC.text}<span>Text bearbeiten</span></button>`) : zone != null ? `<button data-km="zone">${IC.text}<span>Text bearbeiten</span></button>` : ""}
       <button data-km="weg">${IC.leeren}<span>Formatierung zurücksetzen</span></button>
       ${tr || zone != null ? `<button data-km="ganz">${IC.kategorie}<span>Ganzen Baustein markieren</span></button>` : ""}<button data-km="alles">${IC.alle}<span>Alles markieren</span><kbd>Strg+A</kbd></button>
+      ${itemZiel ? `<button data-km="item" class="gefahr">${IC.muell}<span>Dieses Element entfernen</span></button><hr>` : ""}
       ${b?.tx && Object.values(b.tx).some(v => v.t != null) ? `<button data-km="texte">${IC.rueck}<span>Geänderte Texte zurücksetzen</span></button>` : ""}
       <hr><button data-km="merken">${IC.sichern}<span>Als eigenen Baustein speichern</span></button><button data-km="kopie">${IC.kopie}<span>Duplizieren</span><kbd>Strg+D</kbd></button><button data-km="hoch">${IC.hoch}<span>Nach oben</span><kbd>Alt+↑</kbd></button><button data-km="runter">${IC.runter}<span>Nach unten</span><kbd>Alt+↓</kbd></button><button data-km="loeschen" class="gefahr">${IC.muell}<span>Löschen</span><kbd>Entf</kbd></button></div>`}`;
   document.body.appendChild(pop);
@@ -1397,6 +1401,13 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
     else if (km === "alles") allesMarkieren();
     else if (km === "merken") bausteinMerken(id);
     else if (km === "mloeschen") entferneMehr();
+    else if (km === "item" && itemZiel) {
+      const bb = doc.bs.find(x => x.id === itemZiel.id); if (bb?.items?.length > 1) {
+        merken(); bb.items.splice(itemZiel.i, 1);
+        const fn = (B[bb.typ]?.f || []).find(f => f.t === "zahl" && ["n", "anzahl"].includes(f.k)); if (fn) bb[fn.k] = bb.items.length;
+        geaendert(true); zeigeEig();
+      }
+    }
     else if (km === "texte") { merken(); for (const v of Object.values(b.tx)) delete v.t; txAufraeumen(b); geaendert(true); }
     else if (km === "kopie") dupliziere(id); else if (km === "hoch") verschiebe(id, -1); else if (km === "runter") verschiebe(id, 1); else if (km === "loeschen") entferne(id);
   };
@@ -1439,24 +1450,40 @@ function linPop(b, key, pt) {
 }
 /* Kleine Ziehgriffe unter jeder Lineatur-/Karo-Fläche des gewählten Bausteins: einzeln verlängern */
 function linGriffe() {
-  $$(".ab-lgriff").forEach(e => e.remove());
+  $$(".ab-lgriff, .ab-lfl").forEach(e => e.remove());
   if (!wahl || geteilt) return;
   const st = stueckVon(wahl); if (!st || st.r.zieh) return;
   const ban = $(`.ab-bs[data-id="${CSS.escape(wahl)}"]`); if (!ban) return;
   const br = ban.getBoundingClientRect();
   $$(`#abSeiten rect[data-lin="${CSS.escape(wahl)}"][data-lk]`).forEach(r => {
     const q = r.getBoundingClientRect(); if (q.width < 4) return;
-    const g = document.createElement("span"); g.className = "ab-lgriff"; g.dataset.lk = r.dataset.lk; g.dataset.lr = r.dataset.lr;
-    g.dataset.tip = "Ziehen: Zeilen dazu oder weg";
-    Object.assign(g.style, { left: q.left - br.left + q.width / 2 - 17 + "px", top: q.bottom - br.top - 3 + "px" });
-    ban.appendChild(g);
+    const g = document.createElement("span"); g.className = "ab-lgriff" + (linAktiv === r.dataset.lk ? " aktiv" : ""); g.dataset.lk = r.dataset.lk; g.dataset.lr = r.dataset.lr;
+    g.dataset.zl = (doc.bs.find(x => x.id === wahl)?.zlm?.[r.dataset.lk]) || 0;
+    Object.assign(g.style, { left: q.left - br.left + q.width / 2 - 20 + "px", top: q.bottom - br.top - 4 + "px" });
+    const fl = document.createElement("span"); fl.className = "ab-lfl";
+    Object.assign(fl.style, { left: q.left - br.left + "px", top: q.top - br.top + "px", width: q.width + "px", height: q.height + "px" });
+    ban.appendChild(g); ban.appendChild(fl);
+  });
+}
+/* nur der Griff der Fläche unter dem Zeiger (bzw. zuletzt angetippten) ist sichtbar */
+let linAktiv = null, linPlan = false;
+function linAktivSetzen(ev) {
+  if (linPlan || !wahl || geteilt) return; linPlan = true;
+  requestAnimationFrame(() => {
+    linPlan = false;
+    if (ev.target.closest?.(".ab-lgriff")) return;
+    const hit = document.elementsFromPoint(ev.clientX, ev.clientY).find(el => el.getAttribute?.("data-lin") === wahl && el.hasAttribute("data-lk"));
+    const lk = hit ? hit.getAttribute("data-lk") : null;
+    if (lk === null && ev.pointerType === "touch") return;
+    if (lk === linAktiv) return;
+    linAktiv = lk; $$(".ab-lgriff").forEach(g => g.classList.toggle("aktiv", g.dataset.lk === lk));
   });
 }
 function linGriffZiehen(ev, g) {
   ev.preventDefault(); ev.stopPropagation();
   const b = doc.bs.find(x => x.id === wahl); if (!b) return;
   const lk = +g.dataset.lk, raster = +g.dataset.lr || 8, sy = ev.clientY, start = +b.zlm?.[lk] || 0;
-  merken(); document.body.classList.add("ab-zieht-hoehe");
+  merken(); document.body.classList.add("ab-zieht-hoehe"); linAktiv = String(lk);
   const label = document.createElement("div"); label.className = "ab-geist"; document.body.appendChild(label);
   const mv = m => {
     const n = Math.max(0, Math.min(40, start + Math.round((m.clientY - sy) / k / raster)));
@@ -1896,6 +1923,7 @@ function binden() {
   $("#abEditor").addEventListener("transitionend", e => { if (e.target.id === "abEditor") { inlinePos(); elPos(); } });
   $("#abMitte").addEventListener("contextmenu", e => { if (e.target.closest(".ab-inline")) kontextMenue(e); });
   seiten.addEventListener("mousemove", zeigerPruefen);
+  seiten.addEventListener("pointermove", linAktivSetzen); seiten.addEventListener("pointerdown", linAktivSetzen);
   seiten.addEventListener("click", e => {
     const kb = e.target.closest(".ab-kopfwahl .ab-bs-wz button");
     if (kb) { kopfAktion(kb.dataset.k); return; }

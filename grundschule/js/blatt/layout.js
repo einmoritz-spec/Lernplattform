@@ -87,7 +87,7 @@ function rendere(b, c, nr) {
     let body, a, nBody = 0;
     AB.txStart(b, def);
     try {
-      body = def ? AB.mitLesehilfe(lhB, () => skaliert(b, c, cc => def.render(b, cc))) : { h: 8, svg: "" };
+      body = def ? AB.mitLesehilfe(lhB, () => skaliert(b, c, cc => AB.elementFlaechen(def.render(b, cc)))) : { h: 8, svg: "" };
       nBody = AB.txN();
       a = def ? AB.mitLesehilfe(lhA, () => anweisung(b, c, nr)) : null;
     } finally { tx = AB.txEnde(); }
