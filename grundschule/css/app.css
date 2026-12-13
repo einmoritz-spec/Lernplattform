@@ -634,3 +634,17 @@ table.nb tr .sel:not(th){outline:2px solid var(--akzent);outline-offset:-2px}
 .nb-info{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:12px;font-size:14px}
 .nb-info>b{flex:1 0 100%}.nb-info>div{flex:1 0 100%}
 .nb-paar{background:#f0f2f5;border-radius:8px;padding:3px 10px}.nb-paar.g{background:#e6f5d6}.nb-paar.r{background:#fde3dc}
+
+/* Okulieren-Werkzeug */
+.oku-nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.oku-nav .knopf.an,.werkzeug h3 .knopf.an{background:var(--akzent,#2f7d32);color:#fff}
+.oku-gross{display:flex;justify-content:center;background:#fff;border-radius:12px;padding:10px;min-height:240px;align-items:flex-end}
+.oku-gross img{max-height:340px;max-width:100%;object-fit:contain}
+.oku-text{margin:10px 0 0;font-size:15px;line-height:1.45}
+.oku-reihe{display:flex;gap:10px;flex-wrap:wrap}
+.oku-k{position:relative;flex:1 1 120px;max-width:190px;height:210px;background:#fff;border:2px solid #d8e0d0;border-radius:12px;padding:6px;cursor:pointer;display:flex;align-items:flex-end;justify-content:center}
+.oku-k img{max-width:100%;max-height:100%;object-fit:contain}
+.oku-k.ok{border-color:#23935a;background:#f1fbf4}
+.oku-k.falsch{border-color:#e2513b;animation:okuw .4s}
+.oku-n{position:absolute;top:6px;left:6px;background:#23935a;color:#fff;border-radius:50%;width:26px;height:26px;display:grid;place-items:center;font-weight:800}
+@keyframes okuw{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
