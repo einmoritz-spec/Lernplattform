@@ -372,9 +372,12 @@ function setzeLinEigen(s = {}) {
 function schreibhaus(hw, yo, ym, yg, yu) {
   const wl = .5, wr = hw - .5, m = (wl + wr) / 2, st = "#5d4a36", sw = .3;
   let s = "";
-  // Keller: Wände von der Grundlinie bis zur Unterlinie, braun, kleines Kellerfenster
-  s += `<rect x="${r2(wl)}" y="${r2(yg)}" width="${r2(wr - wl)}" height="${r2(yu - yg)}" fill="#e3cfb4"/>`;
-  s += `<rect x="${r2(m - (yu - yg) * .32)}" y="${r2(yg + (yu - yg) * .3)}" width="${r2((yu - yg) * .64)}" height="${r2((yu - yg) * .36)}" fill="#fff" stroke="${st}" stroke-width=".18"/>`;
+  // Keller: unter der Erde (Grundlinie bis Unterlinie), eine Treppe führt vom Erdgeschoss hinunter
+  s += `<rect x="${r2(wl)}" y="${r2(yg)}" width="${r2(wr - wl)}" height="${r2(yu - yg)}" fill="#d9c3a3"/>`;
+  const st3 = 3, tb = (wr - wl) * .72 / st3, th = (yu - yg) / st3, tx = wl + (wr - wl) * .14;
+  let tr = `M${r2(tx)} ${r2(yg)}`;
+  for (let i = 0; i < st3; i++) tr += `H${r2(tx + (i + 1) * tb)}V${r2(yg + (i + 1) * th)}`;
+  s += `<path d="${tr}H${r2(tx)}Z" fill="#a57a4f" stroke="${st}" stroke-width=".18" stroke-linejoin="round"/>`;
   // Erdgeschoss: Wände zwischen Mittel- und Grundlinie (gelb wie das Mittelband), Tür und Fenster
   s += `<rect x="${r2(wl)}" y="${r2(ym)}" width="${r2(wr - wl)}" height="${r2(yg - ym)}" fill="#fbe39a"/>`;
   const mh = yg - ym, ww = wr - wl;
