@@ -779,3 +779,10 @@ body.ab-geteilt .ab-a4{display:flex}
 .ab-platz.aktiv span{background:var(--akzent,#2d6cdf);color:#fff}
 body.ab-zieht-ecke .ab-platz,body.ab-zieht-breite .ab-platz{display:none}
 @media print{.ab-platz{display:none}}
+/* ganzen Satz direkt bearbeiten */
+.ab-grinline{display:block}
+.ab-grinline div{min-height:1em;padding:1px 4px;background:#fff;border-radius:3px;outline:2px solid var(--akzent,#2d6cdf);outline-offset:1px;box-shadow:0 4px 16px rgba(45,108,223,.18);cursor:text;word-break:break-word}
+.ab-haus-reihe{display:flex;align-items:center;gap:6px;padding:6px 6px 4px;border-top:1px solid var(--linie);margin-top:6px}
+.ab-haus-reihe span{font-size:13px;font-weight:800;margin-right:4px}
+.ab-haus-reihe button{display:block;width:auto;flex:1;text-align:center;padding:6px 8px;font-size:13px}
+.ab-haus-reihe button.an{background:var(--akzent);color:#fff}
