@@ -3,7 +3,7 @@ titel: Stromkreis im Modell
 bereich: strom
 klassen: 3, 4
 kurz: Schaltzeichen und Schaltplan, Leiter und Nichtleiter, Reihen- und Parallelschaltung, Fehlersuche, Licht und Motor einbauen.
-lehrplan: th26-we-13, th26-we-14, th26-we-15, th10-we-25, th10-we-26, th10-we-27, th10-we-28
+lehrplan: th26-we-13, th26-we-14, th26-we-15, th10-we-25, th10-we-26, th10-we-27, th10-we-28, pr-te-tb4, pr-nawi-tb3
 bild: werken/schaltzeichen.svg
 werkzeug: stromkreis
 laender: th

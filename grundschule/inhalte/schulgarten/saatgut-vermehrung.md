@@ -3,7 +3,7 @@ titel: Saatgut gewinnen und Pflanzen vermehren
 bereich: ernte
 klassen: 3, 4
 kurz: Samen ernten und aufbewahren, Sorten, Stecklinge, Ableger, Ausläufer, Teilung und Okulieren.
-lehrplan: th26-sg-4, th26-sg-6, th10-sg-2
+lehrplan: th26-sg-4, th26-sg-6, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5
 bild: schulgarten/samentuete.svg
 laender: th
 buch: lkb 50–58 | mat 1.13, 2.2, 5.5

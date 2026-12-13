@@ -3,7 +3,7 @@ titel: Energie – Sonne, Wind und Wasser
 bereich: phaenomene
 klassen: 3, 4
 kurz: Energieformen, Energieumwandlung, erneuerbare Energien und Energie sparen.
-lehrplan: lsa-s34-energie, lsa-s34-konsum, he-s-technik, he-s-natur, th15-s-12
+lehrplan: lsa-s34-energie, lsa-s34-konsum, he-s-technik, he-s-natur, th15-s-12, pr-te-tb4, pr-nawi-tb2, pr-nawi-tb3, pr-ne
 bild: sachunterricht/windrad.svg
 schlagworte: Energie, Energieformen, Energieumwandlung, Sonnenenergie, Solaranlage, Windkraft, Windrad, Wasserkraft, Kohle, Öl, Gas, erneuerbar, Klimaschutz, Energie sparen
 ---

@@ -3,7 +3,7 @@ titel: Kleisterpapier und Papierschöpfen
 bereich: papier
 klassen: 1, 2, 3, 4
 kurz: Bunte Muster mit Kleister und Farbe herstellen, aus Altpapier neues Papier schöpfen.
-lehrplan: th26-we-1, th26-we-2, th26-we-3, th10-we-2, th10-we-4
+lehrplan: th26-we-1, th26-we-2, th26-we-3, th10-we-2, th10-we-4, pr-te-dah1, pr-te-tb5, pr-nawi-tb1
 bild: werken/kleisterpapier.svg
 laender: th
 schlagworte: Kleisterpapier, Kleister, Tapetenkleister, Mustern, Kamm, Bezugspapier, Papierschöpfen, Schöpfrahmen, Schöpfsieb, Deckel, Gautschen, Pulpe, Altpapier, Recycling, Büttenpapier

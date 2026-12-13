@@ -3,7 +3,7 @@ titel: Mein Körper gehört mir – Gefühle und Grenzen
 bereich: mensch
 klassen: 1, 2, 3, 4
 kurz: Gefühle wahrnehmen, Nein sagen, gute und schlechte Geheimnisse, Hilfe holen.
-lehrplan: lsa-s12-koerper, he-s-natur, th15-s-2
+lehrplan: lsa-s12-koerper, he-s-natur, th15-s-2, pr-nawi-tb4, pr-ges
 bild: sachunterricht/stopp.svg
 schlagworte: Prävention, Gefühle, Nein sagen, Grenzen, gute Geheimnisse, schlechte Geheimnisse, Hilfe holen, Vertrauensperson, Nummer gegen Kummer, Selbstbestimmung
 ---

@@ -3,7 +3,7 @@ titel: Fasern, Fäden und Stoffe
 bereich: textil
 klassen: 1, 2, 3, 4
 kurz: Wolle und Baumwolle, vom Fasern zum Faden, Fäden und Stoffe untersuchen, Gewebe, Gestrick und Filz.
-lehrplan: th26-we-4, th26-we-5, th26-we-6, th10-we-5, th10-we-6, th10-we-7, th10-we-8
+lehrplan: th26-we-4, th26-we-5, th26-we-6, th10-we-5, th10-we-6, th10-we-7, th10-we-8, pr-nawi-tb1, pr-te-tb3, pr-ls-ne
 bild: werken/faden.svg
 laender: th
 schlagworte: Faser, Faden, Garn, Wolle, Schaf, Schur, Kardieren, Spinnen, Baumwolle, Kapsel, Entkörnen, Kunstfaser, Polyester, Gewebe, Gestrick, Filz, Vliesstoff, Kette, Schuss, Reißprobe, Lupe

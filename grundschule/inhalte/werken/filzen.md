@@ -3,7 +3,7 @@ titel: Filzen
 bereich: textil
 klassen: 1, 2, 3, 4
 kurz: Nass- und Trockenfilzen – wie aus loser Wolle mit Wasser, Seife und Reibung ein fester Stoff wird.
-lehrplan: th26-we-5, th10-we-5, th10-we-6, th10-we-8
+lehrplan: th26-we-5, th10-we-5, th10-we-6, th10-we-8, pr-te-dah1, pr-nawi-tb1
 bild: werken/filzen.svg
 laender: th
 schlagworte: Filzen, Nassfilzen, Trockenfilzen, Filznadel, Wolle, Märchenwolle, Kammzug, Schuppen, Seife, warmes Wasser, Walken, Filzkugel, Filzbild, Noppenfolie, schrumpfen

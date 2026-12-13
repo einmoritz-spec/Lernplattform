@@ -3,7 +3,7 @@ titel: Erste Hilfe und Notruf
 bereich: mensch
 klassen: 1, 2, 3, 4
 kurz: Notruf 112 und 110, W-Fragen, kleine Wunden versorgen, Ruhe bewahren, Hilfe holen.
-lehrplan: lsa-s34-mensch, he-s-natur, th15-s-2, th15-s-22
+lehrplan: lsa-s34-mensch, he-s-natur, th15-s-2, th15-s-22, pr-ges
 bild: sachunterricht/erste-hilfe.svg
 schlagworte: Erste Hilfe, Notruf, 112, 110, W-Fragen, Pflaster, Wunde, Kühlen, stabile Seitenlage, Trösten, Rettungsdienst, Unfall, Juniorhelfer
 ---

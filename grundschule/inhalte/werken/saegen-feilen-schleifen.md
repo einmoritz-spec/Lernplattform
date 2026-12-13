@@ -3,7 +3,7 @@ titel: Sägen, Raspeln, Feilen, Schleifen
 bereich: holz
 klassen: 3, 4
 kurz: Feinsäge mit Sägelade, Laubsäge mit Laubsägetischchen, Raspel und Feile, Schleifpapier und Körnung.
-lehrplan: th26-we-8, th26-we-9, th10-we-10, th10-we-12
+lehrplan: th26-we-8, th26-we-9, th10-we-10, th10-we-12, pr-te-tb2, pr-ls-te12
 bild: werken/saegen.svg
 laender: th
 schlagworte: Sägen, Feinsäge, Rückensäge, Sägelade, Gehrungslade, Laubsäge, Laubsägeblatt, Laubsägetischchen, Zwinge, Stoß, Zug, Raspel, Feile, Hieb, Schleifen, Schleifpapier, Körnung, Schleifklotz, Faserrichtung, Schraubstock

@@ -3,7 +3,7 @@ titel: Haustiere und Nutztiere
 bereich: natur
 klassen: 1, 2, 3, 4
 kurz: Haustiere richtig pflegen, Nutztiere auf dem Bauernhof, Haltungsformen vergleichen.
-lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4
+lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/bauernhof.svg
 schlagworte: Haustier, Nutztier, Hund, Katze, Kaninchen, Meerschweinchen, Huhn, Kuh, Schwein, Schaf, Bauernhof, Haltungsform, Tierschutz, artgerecht, Bio, Eierkennzeichnung
 ---

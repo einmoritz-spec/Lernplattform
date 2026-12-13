@@ -3,7 +3,7 @@ titel: Unser Körper und die Sinne
 bereich: mensch
 klassen: 1, 2
 kurz: Körperteile benennen, mit vielen Sinnen die Welt wahrnehmen und Sinnesorgane schützen.
-lehrplan: lsa-s12-koerper, he-s-natur, th15-s-2
+lehrplan: lsa-s12-koerper, he-s-natur, th15-s-2, pr-nawi-tb4
 bild: sachunterricht/sinne-karte.svg
 schlagworte: Körper, Körperteile, Sinne, Temperatursinn, Schmerz, Gleichgewicht, Körpersinn, Hunger, Durst, sehen, hören, riechen, schmecken, tasten, Auge, Ohr, Nase, Zunge, Haut, Sinnesorgane schützen, Brille, Blindenschrift
 ---

@@ -3,7 +3,7 @@ titel: Planen mit Orientierungshilfen
 bereich: werkraum
 klassen: 1, 2, 3, 4
 kurz: Methodische Reihe, Arbeitsablaufplan, Piktogramme, technische Skizze und Stückliste lesen und nutzen.
-lehrplan: th26-we-2, th26-we-5, th26-we-8, th26-we-11, th10-we-2, th10-we-3, th10-we-6, th10-we-10, th10-we-11, th10-we-14
+lehrplan: th26-we-2, th26-we-5, th26-we-8, th26-we-11, th10-we-2, th10-we-3, th10-we-6, th10-we-10, th10-we-11, th10-we-14, pr-te-dah1, pr-te-dah5
 bild: werken/methodische-reihe.svg
 werkzeug: reihe
 laender: th

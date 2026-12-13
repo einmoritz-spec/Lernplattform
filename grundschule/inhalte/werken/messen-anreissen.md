@@ -3,7 +3,7 @@ titel: Messen und Anreißen
 bereich: werkraum
 klassen: 1, 2, 3, 4
 kurz: Mit Schablone, Stahlmaßstab, Geodreieck und Anschlagwinkel genau anzeichnen und prüfen.
-lehrplan: th26-we-2, th26-we-5, th26-we-8, th10-we-2, th10-we-6, th10-we-10
+lehrplan: th26-we-2, th26-we-5, th26-we-8, th10-we-2, th10-we-6, th10-we-10, pr-te-dah1, pr-te-tb2
 bild: werken/messen.svg
 werkzeug: massstab
 laender: th

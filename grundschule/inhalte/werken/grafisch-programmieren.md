@@ -3,7 +3,7 @@ titel: Grafisch programmieren
 bereich: programmieren
 klassen: 3, 4
 kurz: Blockbasierte Programmierumgebungen und Minicomputer nutzen, Programme planen, testen und verbessern.
-lehrplan: th26-we-16, th26-we-17, th26-we-18, th26-we-g4
+lehrplan: th26-we-16, th26-we-17, th26-we-18, th26-we-g4, pr-med, pr-te-dah3
 bild: werken/programmieren.svg
 laender: th
 schlagworte: Programmieren, grafische Programmierung, Blöcke, Blockprogrammierung, Programmierumgebung, Scratch, ScratchJr, Open Roberta, Calliope mini, Minicomputer, Mikrocontroller, LED, Sensor, Taster, Schleife, Bedingung, Variable, Fehlersuche, Datenschutz

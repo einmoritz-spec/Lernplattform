@@ -3,7 +3,7 @@ titel: Tiere im Winter
 bereich: natur
 klassen: 1, 2
 kurz: Winterschlaf, Winterruhe, Winterstarre und Winteraktivität – wie Tiere den Winter überstehen.
-lehrplan: lsa-s12-tiere, he-s-natur, th15-s-4
+lehrplan: lsa-s12-tiere, he-s-natur, th15-s-4, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb1
 bild: sachunterricht/igel.svg
 schlagworte: Winterschlaf, Winterruhe, Winterstarre, Igel, Siebenschläfer, Fledermaus, Eichhörnchen, Dachs, Frosch, Eidechse, Zugvögel, Fell, Vorrat
 ---

@@ -3,7 +3,7 @@ titel: Gemüse anbauen und pflegen
 bereich: anbau
 klassen: 2, 3, 4
 kurz: Beete anlegen, Mischkultur und Fruchtfolge planen, Gemüse pflegen und richtig gießen.
-lehrplan: th26-sg-4, th10-sg-2
+lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5, pr-ges
 bild: schulgarten/gemuesebeet.svg
 laender: th
 buch: lkb 37–47, 67–68 | mat 1.12, 1.14, 1.15, 4.23

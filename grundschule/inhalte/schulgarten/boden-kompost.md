@@ -3,7 +3,7 @@ titel: Boden und Kompost
 bereich: anbau
 klassen: 2, 3, 4
 kurz: Woraus Gartenerde besteht, warum Regenwürmer wichtig sind und wie Kompost entsteht.
-lehrplan: th26-sg-4, th26-sg-8, th10-sg-2
+lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, pr-nawi-tb5, pr-geo-tb1, pr-ne
 bild: schulgarten/kompost.svg
 laender: th
 buch: lkb 23–28, 58–62 | mat 1.1–1.8, 1.16–1.18

@@ -3,7 +3,7 @@ titel: Motor und Getriebe
 bereich: strom
 klassen: 3, 4
 kurz: Elektromotor als Antrieb, direkter und indirekter Antrieb, Riemenscheiben, Drehzahl und Drehrichtung, Schutzvorrichtungen.
-lehrplan: th26-we-13, th26-we-14, th10-we-25, th10-we-26, th10-we-27
+lehrplan: th26-we-13, th26-we-14, th10-we-25, th10-we-26, th10-we-27, pr-te-tb2, pr-te-tb4
 bild: werken/riemengetriebe.svg
 werkzeug: riemen
 laender: th

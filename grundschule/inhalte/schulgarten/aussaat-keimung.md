@@ -3,7 +3,7 @@ titel: Säen und Keimen
 bereich: anbau
 klassen: 1, 2, 3, 4
 kurz: Was ein Samen zum Keimen braucht, wie man richtig sät und Pflanzen vorzieht.
-lehrplan: th26-sg-4, th10-sg-2
+lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5, pr-nawi-dah2
 bild: schulgarten/keimung.svg
 laender: th
 buch: lkb 32–36 | mat 1.10–1.11, 5.1–5.3

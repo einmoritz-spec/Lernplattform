@@ -3,7 +3,7 @@ titel: Roboterspiel und Algorithmen
 bereich: programmieren
 klassen: 1, 2, 3, 4
 kurz: Ohne Computer programmieren – Befehle, Algorithmen, Schleifen, wenn-dann, EVA-Prinzip und Flussdiagramme.
-lehrplan: th26-we-16, th26-we-17, th26-we-18, th26-we-g4
+lehrplan: th26-we-16, th26-we-17, th26-we-18, th26-we-g4, pr-med, pr-te-dah3
 bild: werken/roboterspiel.svg
 werkzeug: roboter
 laender: th

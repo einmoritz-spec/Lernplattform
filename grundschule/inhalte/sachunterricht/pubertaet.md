@@ -3,7 +3,7 @@ titel: Wachsen und Entwicklung – Pubertät
 bereich: mensch
 klassen: 3, 4
 kurz: Vom Baby zum Erwachsenen, körperliche und seelische Veränderungen, Hygiene und Körperbilder.
-lehrplan: lsa-s34-mensch, he-s-natur, th15-s-2
+lehrplan: lsa-s34-mensch, he-s-natur, th15-s-2, pr-sowi-tb6
 bild: sachunterricht/entwicklung.svg
 schlagworte: Pubertät, Entwicklung, Wachstum, Baby, Kind, Jugendlicher, Erwachsener, Körper verändert sich, Gefühle, Hygiene, Körperbilder, Rollenbilder, Sexualerziehung, Fortpflanzung
 ---
