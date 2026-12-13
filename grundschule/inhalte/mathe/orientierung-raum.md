@@ -3,7 +3,7 @@ titel: Orientierung im Raum und Lagebeziehungen
 bereich: raum
 klassen: 1, 2
 kurz: Oben, unten, links, rechts – Lage beschreiben, Wege gehen und Perspektiven einnehmen.
-lehrplan: lsa-m12-raum, lsa-m34-raum, he-m-raum, th26-m-16, th10-m-14
+lehrplan: lsa-m12-raum, lsa-m34-raum, he-m-raum, th26-m-16, th10-m-14, kmk-m-rf1
 bild: mathe/lage.svg
 schlagworte: Lagebegriffe, links, rechts, oben, unten, vor, hinter, neben, zwischen, Wege beschreiben, Perspektive, Pläne
 ---

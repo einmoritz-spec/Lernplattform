@@ -3,7 +3,7 @@ titel: Verben und Zeitformen
 bereich: sprache
 klassen: 2, 3, 4
 kurz: Tunwörter erkennen, Grundform und Personalform, Präsens, Präteritum, Perfekt und Futur.
-lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, he-d-sprachformen, he-d-strukturen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10
+lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, he-d-sprachformen, he-d-strukturen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/verben.svg
 werkzeug: wortarten
 schlagworte: Verb, Tunwort, Zeitwort, Grundform, Infinitiv, Personalform, Präsens, Präteritum, Perfekt, Futur, Zeitformprobe, starke Verben

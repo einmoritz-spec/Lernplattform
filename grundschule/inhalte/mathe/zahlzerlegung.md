@@ -3,7 +3,7 @@ titel: Zahlzerlegung und Zahlbeziehungen
 bereich: zahl
 klassen: 1
 kurz: Zahlen in Teile zerlegen, Zahlenhäuser, verdoppeln und halbieren.
-lehrplan: lsa-m12-zahl, lsa-m12-rechnen, he-m-zahl, th26-m-2, th26-m-3, th10-m-2, th10-m-4
+lehrplan: lsa-m12-zahl, lsa-m12-rechnen, he-m-zahl, th26-m-2, th26-m-3, th10-m-2, th10-m-4, kmk-m-zo1, kmk-m-zo2
 bild: mathe/zerlegung.svg
 werkzeug: zwanzigerfeld, rechnen:verdoppeln
 schlagworte: Zahlenhaus, Schüttelbox, Teile-Ganzes, Doppelte, Hälfte, Zerlegung bis 10

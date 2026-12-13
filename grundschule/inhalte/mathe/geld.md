@@ -3,7 +3,7 @@ titel: Geld
 bereich: groessen
 klassen: 1, 2
 kurz: Münzen und Scheine kennen, Beträge legen, bezahlen und Wechselgeld berechnen.
-lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11
+lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/geld.svg
 werkzeug: rechnen:geld
 schlagworte: Euro, Cent, Münzen, Scheine, bezahlen, Wechselgeld, Kommaschreibweise, einkaufen

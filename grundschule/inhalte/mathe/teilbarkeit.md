@@ -3,7 +3,7 @@ titel: Teiler, Vielfache und Teilbarkeit
 bereich: zahl
 klassen: 4
 kurz: Teilbarkeitsregeln, Teiler und Vielfache, Primzahlen und Quersumme.
-lehrplan: lsa-m34-zahl, he-m-zahl, th26-m-2, th10-m-2
+lehrplan: lsa-m34-zahl, he-m-zahl, th26-m-2, th10-m-2, kmk-m-ms1
 bild: mathe/teiler.svg
 werkzeug: hundertertafel
 schlagworte: Teiler, Vielfache, Primzahl, Quersumme, teilbar durch 2, 3, 5, 10, Sieb des Eratosthenes

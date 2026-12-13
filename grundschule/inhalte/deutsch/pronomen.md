@@ -3,7 +3,7 @@ titel: Pronomen
 bereich: sprache
 klassen: 3, 4
 kurz: Fürwörter ersetzen Nomen und vermeiden Wiederholungen.
-lehrplan: lsa-d34-strukturen, he-d-sprachformen, th26-d-fachwortschatz, th10-d-10
+lehrplan: lsa-d34-strukturen, he-d-sprachformen, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/pronomen.svg
 werkzeug: wortarten
 schlagworte: Pronomen, Fürwort, Personalpronomen, Possessivpronomen, ich du er sie es, mein dein sein, Wiederholungen vermeiden, Ersatzprobe

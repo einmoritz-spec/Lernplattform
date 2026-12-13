@@ -3,7 +3,7 @@ titel: Wörterbuch und Alphabet
 bereich: rechtschreibung
 klassen: 2, 3, 4
 kurz: Nach dem Abc ordnen, Wörter nachschlagen, Grundformen finden, digitale Wörterbücher nutzen.
-lehrplan: lsa-d12-strukturen, lsa-d34-rs, lsa-d34-strukturen, he-d-schreibnormen, th26-d-11, th26-d-betrachten, th10-d-8
+lehrplan: lsa-d12-strukturen, lsa-d34-rs, lsa-d34-strukturen, he-d-schreibnormen, th26-d-11, th26-d-betrachten, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/woerterbuch.svg
 werkzeug: abc
 schlagworte: Alphabet, Abc, nachschlagen, Wörterbuch, Grundform, Leitwort, alphabetisch ordnen, Wörterliste, Duden

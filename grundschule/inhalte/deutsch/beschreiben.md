@@ -3,7 +3,7 @@ titel: Beschreiben – Gegenstände, Wege, Vorgänge
 bereich: schreiben
 klassen: 2, 3, 4
 kurz: Sachlich und genau beschreiben: Tiere, Personen, Gegenstände, Wege und Anleitungen.
-lehrplan: lsa-d12-texte, lsa-d34-texte, he-d-schreibformen, th26-d-10, th10-d-8
+lehrplan: lsa-d12-texte, lsa-d34-texte, he-d-schreibformen, th26-d-10, th10-d-8, kmk-d-sc5, kmk-d-sz1
 bild: deutsch/beschreiben.svg
 schlagworte: Beschreibung, Gegenstandsbeschreibung, Personenbeschreibung, Wegbeschreibung, Vorgangsbeschreibung, Anleitung, Rezept, sachlich, Präsens
 ---

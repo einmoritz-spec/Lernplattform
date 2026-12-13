@@ -3,7 +3,7 @@ titel: Erzählungen schreiben
 bereich: schreiben
 klassen: 2, 3, 4
 kurz: Erlebnis- und Fantasieerzählungen mit Einleitung, Höhepunkt und Schluss.
-lehrplan: lsa-d12-texte, lsa-d34-texte, he-d-schreiben-texte, he-d-schreibformen, th26-d-10, th10-d-8
+lehrplan: lsa-d12-texte, lsa-d34-texte, he-d-schreiben-texte, he-d-schreibformen, th26-d-10, th10-d-8, kmk-d-sc4, kmk-d-sc5, kmk-d-sc6
 bild: deutsch/geschichte.svg
 schlagworte: Erlebniserzählung, Fantasiegeschichte, Bildergeschichte, Einleitung, Hauptteil, Höhepunkt, Schluss, wörtliche Rede, Spannung, Präteritum
 ---

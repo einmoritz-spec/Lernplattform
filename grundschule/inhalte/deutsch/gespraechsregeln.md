@@ -3,7 +3,7 @@ titel: Gespräche führen und Gesprächsregeln
 bereich: sprechen
 klassen: 1, 2, 3, 4
 kurz: Zuhören, ausreden lassen, sich melden, aufeinander eingehen und Konflikte besprechen.
-lehrplan: lsa-d12-sprechen-mit, lsa-d34-sprechen-mit, lsa-d12-verstaendigung, he-d-gespraeche, he-d-gespraechskonventionen, th26-d-3, th10-d-4
+lehrplan: lsa-d12-sprechen-mit, lsa-d34-sprechen-mit, lsa-d12-verstaendigung, he-d-gespraeche, he-d-gespraechskonventionen, th26-d-3, th10-d-4, kmk-d-sz2, kmk-d-sz3
 bild: deutsch/sprechblasen.svg
 schlagworte: Gesprächsregeln, Klassenrat, Sitzkreis, Feedback, Ich-Botschaft, Konflikt, diskutieren, moderieren, Redekette
 ---

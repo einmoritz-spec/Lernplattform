@@ -3,7 +3,7 @@ titel: Schriftliche Addition
 bereich: zahl
 klassen: 3
 kurz: Untereinander addieren mit Übertrag – Verfahren verstehen und sicher anwenden.
-lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6
+lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6, kmk-m-zo2
 bild: mathe/schriftlich-plus.svg
 werkzeug: rechnen:schriftlich-plus
 schlagworte: schriftlich addieren, Übertrag, stellengerecht, Überschlag, Summand, Summe

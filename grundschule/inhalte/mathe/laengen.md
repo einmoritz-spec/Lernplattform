@@ -3,7 +3,7 @@ titel: Längen messen
 bereich: groessen
 klassen: 2, 3
 kurz: Längen schätzen, mit Körpermaßen und Lineal messen, mm, cm, m und km.
-lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-groessen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11
+lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-groessen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/laengen.svg
 werkzeug: rechnen:laengen
 schlagworte: Länge, messen, Lineal, Zollstock, Maßband, Millimeter, Zentimeter, Meter, Kilometer, schätzen, Stützpunktvorstellung

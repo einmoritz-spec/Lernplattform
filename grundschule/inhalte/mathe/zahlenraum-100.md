@@ -3,7 +3,7 @@ titel: Zahlenraum bis 100
 bereich: zahl
 klassen: 2
 kurz: Zehner und Einer, Hundertertafel, Zahlenstrahl und Stellenwerte bis 100.
-lehrplan: lsa-m12-zahl, he-m-zahl, th26-m-2, th10-m-2
+lehrplan: lsa-m12-zahl, he-m-zahl, th26-m-2, th10-m-2, kmk-m-zo1
 bild: mathe/hundertertafel.svg
 werkzeug: hundertertafel, zahlenstrahl:100
 schlagworte: Zehner, Einer, Stellenwert, Hundertertafel, Hunderterfeld, Nachbarzehner, gerade, ungerade, bündeln

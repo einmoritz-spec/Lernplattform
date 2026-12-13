@@ -3,7 +3,7 @@ titel: Halbschriftliches Rechnen
 bereich: zahl
 klassen: 3, 4
 kurz: Rechenwege notieren und flexibel wählen – bei allen vier Rechenarten.
-lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-5
+lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-5, kmk-m-zo2
 bild: mathe/rechenstrich.svg
 werkzeug: rechnen:halbschriftlich, rechnen:plusminus1000
 schlagworte: Rechenwege, Zerlegen, Hilfsaufgabe, Rechenstrich, Malkreuz, Zwischenergebnisse, Strategien

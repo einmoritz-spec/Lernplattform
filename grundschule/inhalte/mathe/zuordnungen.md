@@ -3,7 +3,7 @@ titel: Zuordnungen und Proportionalität
 bereich: muster
 klassen: 3, 4
 kurz: „Je mehr, desto mehr“ – Tabellen, Preise, Mengen und Weg-Zeit-Beziehungen.
-lehrplan: lsa-m12-funk, lsa-m34-funk, he-m-muster, th26-m-8, th10-m-7
+lehrplan: lsa-m12-funk, lsa-m34-funk, he-m-muster, th26-m-8, th10-m-7, kmk-m-ms2, kmk-m-p5
 bild: mathe/zuordnung.svg
 schlagworte: Zuordnung, Tabelle, proportional, je mehr desto mehr, Dreisatz, Preis, Menge, Rezept
 ---

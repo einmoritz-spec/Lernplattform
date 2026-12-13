@@ -3,7 +3,7 @@ titel: Kreatives Schreiben
 bereich: schreiben
 klassen: 2, 3, 4
 kurz: Elfchen, Akrostichon, Rondell, Fantasiewörter und Schreibspiele.
-lehrplan: lsa-d12-texte, lsa-d34-texte, he-d-schreibformen, he-d-produktiv, th26-d-10, th26-d-experimentieren, th10-d-8
+lehrplan: lsa-d12-texte, lsa-d34-texte, he-d-schreibformen, he-d-produktiv, th26-d-10, th26-d-experimentieren, th10-d-8, kmk-d-sc3, kmk-d-sc5
 bild: deutsch/elfchen.svg
 schlagworte: Elfchen, Akrostichon, Rondell, Haiku, Schreibspiel, Fantasie, Cluster, Schreibimpuls, Gedicht schreiben
 ---

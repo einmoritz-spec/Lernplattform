@@ -3,7 +3,7 @@ titel: Satzglieder und Proben
 bereich: sprache
 klassen: 3, 4
 kurz: Subjekt, Prädikat, Objekte und Ortsangaben – mit Umstell-, Frage- und Ersatzprobe.
-lehrplan: lsa-d34-strukturen, he-d-sprachformen, he-d-analyse, th26-d-betrachten, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10
+lehrplan: lsa-d34-strukturen, he-d-sprachformen, he-d-analyse, th26-d-betrachten, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/satzglieder.svg
 schlagworte: Satzglieder, Subjekt, Prädikat, Satzkern, Objekt, Dativobjekt, Akkusativobjekt, Umstellprobe, Weglassprobe, Erweiterungsprobe, Ersatzprobe, Ortsangabe, Zeitangabe
 ---

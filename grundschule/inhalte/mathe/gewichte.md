@@ -3,7 +3,7 @@ titel: Gewichte – Gramm, Kilogramm, Tonne
 bereich: groessen
 klassen: 3, 4
 kurz: Massen vergleichen, wiegen, schätzen und umrechnen.
-lehrplan: lsa-m34-groessen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11
+lehrplan: lsa-m34-groessen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/waage.svg
 werkzeug: rechnen:gewicht
 schlagworte: Gewicht, Masse, wiegen, Waage, Gramm, Kilogramm, Tonne, Balkenwaage, Küchenwaage, schätzen

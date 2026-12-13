@@ -3,7 +3,7 @@ titel: Algorithmen und erstes Programmieren
 bereich: muster
 klassen: 3, 4
 kurz: Anweisungen in genauer Reihenfolge – analog, mit Bildsprache und mit kleinen Robotern.
-lehrplan: lsa-m34-muster, he-m-muster, th26-m-7
+lehrplan: lsa-m34-muster, he-m-muster, th26-m-7, kmk-m-ms1, kmk-m-p6
 bild: mathe/programmieren.svg
 schlagworte: Algorithmus, programmieren, Befehle, Schleife, Bedingung, Bee-Bot, Scratch Jr, Ozobot, Calliope, informatische Bildung
 ---

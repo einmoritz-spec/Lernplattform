@@ -3,7 +3,7 @@ titel: Groß- und Kleinschreibung
 bereich: rechtschreibung
 klassen: 1, 2, 3, 4
 kurz: Satzanfänge, Namen, Nomen und Nominalisierungen großschreiben.
-lehrplan: lsa-d12-rs, lsa-d34-rs, he-d-schreibnormen, th26-d-11, th10-d-8
+lehrplan: lsa-d12-rs, lsa-d34-rs, he-d-schreibnormen, th26-d-11, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/gross.svg
 schlagworte: Großschreibung, Kleinschreibung, Nomen, Artikelprobe, Satzanfang, Namen, Nominalgruppe, Nominalisierung, Begleiter
 ---

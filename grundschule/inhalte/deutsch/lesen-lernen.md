@@ -3,7 +3,7 @@ titel: Lesen lernen – Silben und Erlesen
 bereich: lesen
 klassen: 1
 kurz: Buchstaben zusammenschleifen, Silben lesen, erste Wörter und Sätze verstehen.
-lehrplan: lsa-d12-lesen-basal, lsa-d12-strukturen, he-d-rezipieren, he-d-12-1, th26-d-14, th10-d-6
+lehrplan: lsa-d12-lesen-basal, lsa-d12-strukturen, he-d-rezipieren, he-d-12-1, th26-d-14, th10-d-6, kmk-d-le1, kmk-d-le2
 bild: deutsch/silben.svg
 schlagworte: Lesen lernen, Silben, zusammenschleifen, Erlesen, Silbenbögen, Silbenmethode, Fibel, Sichtwortschatz, Leseanfänger
 ---

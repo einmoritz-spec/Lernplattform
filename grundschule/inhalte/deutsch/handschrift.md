@@ -3,7 +3,7 @@ titel: Handschrift – von der Druckschrift zur eigenen Schrift
 bereich: schreiben
 klassen: 1, 2, 3, 4
 kurz: Grundschrift, verbundene Schrift, Stifthaltung, Lineatur und flüssiges, leserliches Schreiben.
-lehrplan: lsa-d12-schrift, lsa-d34-schrift, he-d-schreiben-texte, th26-d-9, th10-d-8
+lehrplan: lsa-d12-schrift, lsa-d34-schrift, he-d-schreiben-texte, th26-d-9, th10-d-8, kmk-d-sc1
 bild: deutsch/schrift.svg
 schlagworte: Grundschrift, Schulausgangsschrift, Lateinische Ausgangsschrift, vereinfachte Ausgangsschrift, Stifthaltung, Lineatur, Schreibmotorik, Handschrift
 ---

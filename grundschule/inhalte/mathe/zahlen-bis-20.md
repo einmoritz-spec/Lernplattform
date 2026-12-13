@@ -3,7 +3,7 @@ titel: Zahlen bis 20
 bereich: zahl
 klassen: 1
 kurz: Zählen, Anzahlen erfassen und Zahlen bis 20 darstellen.
-lehrplan: lsa-m12-zahl, he-m-zahl, th26-m-2, th10-m-2
+lehrplan: lsa-m12-zahl, he-m-zahl, th26-m-2, th10-m-2, kmk-m-zo1
 bild: mathe/zahlen-20.svg
 werkzeug: zwanzigerfeld, zahlenstrahl:20
 schlagworte: zählen, Ziffern, Menge, Anzahl, Simultanerfassung, Fünferstruktur, Ordnungszahl

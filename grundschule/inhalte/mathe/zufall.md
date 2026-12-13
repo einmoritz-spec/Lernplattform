@@ -3,7 +3,7 @@ titel: Zufall und Wahrscheinlichkeit
 bereich: daten
 klassen: 2, 3, 4
 kurz: Sicher, möglich, unmöglich – Zufallsexperimente durchführen und Chancen vergleichen.
-lehrplan: lsa-m12-zufall, lsa-m34-zufall, he-m-daten, th26-m-22, th10-m-7
+lehrplan: lsa-m12-zufall, lsa-m34-zufall, he-m-daten, th26-m-22, th10-m-7, kmk-m-dz2
 bild: mathe/wuerfel.svg
 werkzeug: wuerfel
 schlagworte: Zufall, Wahrscheinlichkeit, sicher, möglich, unmöglich, Würfel, Münze, Glücksrad, Gewinnchance, fair, Experiment

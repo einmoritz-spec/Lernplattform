@@ -3,7 +3,7 @@ titel: Rechengesetze und Rechenvorteile
 bereich: zahl
 klassen: 2, 3, 4
 kurz: Tauschen, Zusammenfassen, Verteilen, Punkt vor Strich und Klammern.
-lehrplan: lsa-m12-rechnen, lsa-m34-rechnen, he-m-zahl, he-m-muster, th26-m-3, th26-m-7, th10-m-3
+lehrplan: lsa-m12-rechnen, lsa-m34-rechnen, he-m-zahl, he-m-muster, th26-m-3, th26-m-7, th10-m-3, kmk-m-zo2, kmk-m-ms1, kmk-m-p1
 bild: mathe/rechengesetze.svg
 schlagworte: Kommutativgesetz, Assoziativgesetz, Distributivgesetz, Tauschaufgabe, Punkt vor Strich, Klammern, geschickt rechnen
 ---

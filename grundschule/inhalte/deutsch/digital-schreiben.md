@@ -3,7 +3,7 @@ titel: Digital schreiben und gestalten
 bereich: schreiben
 klassen: 3, 4
 kurz: Tastatur, Textverarbeitung, speichern, korrigieren und Texte digital gestalten.
-lehrplan: lsa-d34-schrift, lsa-d34-texte, he-d-schreiben-texte, th26-d-10, th26-d-12, th10-d-8
+lehrplan: lsa-d34-schrift, lsa-d34-texte, he-d-schreiben-texte, th26-d-10, th26-d-12, th10-d-8, kmk-d-sc1, kmk-d-sc4, kmk-d-sc5, kmk-d-sc6, kmk-d-tm4
 bild: deutsch/tastatur.svg
 schlagworte: Tastatur, Textverarbeitung, tippen, speichern, kopieren, einfügen, Rechtschreibprüfung, Schriftart, digitale Medien
 ---

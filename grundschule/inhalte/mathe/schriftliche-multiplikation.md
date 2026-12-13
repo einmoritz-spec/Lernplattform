@@ -3,7 +3,7 @@ titel: Schriftliche Multiplikation
 bereich: zahl
 klassen: 4
 kurz: Mehrstellige Zahlen schriftlich multiplizieren – mit einstelligen und zweistelligen Faktoren.
-lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6
+lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6, kmk-m-zo2
 bild: mathe/schriftlich-mal.svg
 werkzeug: rechnen:schriftlich-mal, rechnen:halbschriftlich
 schlagworte: schriftlich multiplizieren, Teilprodukte, Stellenwert, Übertrag, Faktor, Produkt

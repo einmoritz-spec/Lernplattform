@@ -3,7 +3,7 @@ titel: s, ss oder ß
 bereich: rechtschreibung
 klassen: 3, 4
 kurz: Stimmhaftes und stimmloses s, ss nach kurzem Vokal, ß nach langem Vokal oder Doppellaut.
-lehrplan: lsa-d34-rs, he-d-schreibnormen, th26-d-11, th10-d-8
+lehrplan: lsa-d34-rs, he-d-schreibnormen, th26-d-11, th10-d-8, kmk-d-sc2
 bild: deutsch/s-laute.svg
 schlagworte: s-Laute, ß, ss, stimmhaft, stimmlos, Eszett, das, dass, Verlängern
 ---

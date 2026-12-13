@@ -3,7 +3,7 @@ titel: Wortbildung und Wortfamilien
 bereich: sprache
 klassen: 2, 3, 4
 kurz: Wortstamm, Vorsilben, Nachsilben, Zusammensetzungen und Wortfamilien.
-lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, lsa-d34-rs, he-d-sprachmittel, he-d-analyse, th26-d-betrachten, th26-d-einsichten, th10-d-10
+lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, lsa-d34-rs, he-d-sprachmittel, he-d-analyse, th26-d-betrachten, th26-d-einsichten, th10-d-10, kmk-d-su2, kmk-d-sc2, kmk-d-a1
 bild: deutsch/wortfamilie.svg
 schlagworte: Wortfamilie, Wortstamm, Vorsilbe, Präfix, Nachsilbe, Suffix, Ableitung, Zusammensetzung, Wortbaustein, Morphem, Stammprinzip
 ---

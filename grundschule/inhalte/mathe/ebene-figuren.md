@@ -3,7 +3,7 @@ titel: Ebene Figuren
 bereich: raum
 klassen: 1, 2
 kurz: Dreieck, Viereck, Rechteck, Quadrat und Kreis erkennen, sortieren und legen.
-lehrplan: lsa-m12-figuren, lsa-m34-figuren, he-m-raum, th26-m-17, th10-m-16
+lehrplan: lsa-m12-figuren, lsa-m34-figuren, he-m-raum, th26-m-17, th10-m-16, kmk-m-rf2
 bild: mathe/figuren.svg
 schlagworte: Dreieck, Viereck, Rechteck, Quadrat, Kreis, Ecke, Seite, Formen, Tangram, legen, falten
 ---
