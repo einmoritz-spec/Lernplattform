@@ -54,5 +54,21 @@
  "5.3": {
   "titel": "Der richtige Abstand",
   "bild": "bilder/material/lkbm-5.3.png"
+ },
+ "1.12": {
+  "titel": "Pflegeplan",
+  "bild": "bilder/material/lkbm-1.12.png"
+ },
+ "1.14": {
+  "titel": "Beet im Frühjahr vorbereiten",
+  "bild": "bilder/material/lkbm-1.14.png"
+ },
+ "1.15": {
+  "titel": "Plan für ein Gemüsebeet erstellen",
+  "bild": "bilder/material/lkbm-1.15.png"
+ },
+ "4.23": {
+  "titel": "Ein Bohnentipi bauen",
+  "bild": "bilder/material/lkbm-4.23.png"
  }
 }
