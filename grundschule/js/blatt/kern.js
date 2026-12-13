@@ -216,7 +216,7 @@ function lhWort(s, xx, bl, sz, farbe, d) {
    Änderungen stehen im Baustein unter b.tx[nr] = {o: Originaltext, t, b, i, u, m, farbe} und gelten nur,
    solange der Originaltext noch passt (nach „Neu würfeln“ verfallen sie von selbst). */
 let TX = null;
-const txStart = (b, def) => { TX = { b, def, ov: b.tx || {}, n: 0, info: [], meta: null, g: 0, grp: null, gr: {} }; };
+const txStart = (b, def) => { TX = { b, def, ov: b.tx || {}, n: 0, li: 0, info: [], meta: null, g: 0, grp: null, gr: {} }; };
 const txEnde = () => { const t = TX; TX = null; return t ? { info: t.info, gr: t.gr } : null; };
 /* Textgruppen: alles, was ein satz()- oder txt()-Aufruf schreibt (Satz, Absatz, Beschriftung), lässt sich als Ganzes bearbeiten.
    Änderung steht in b.tx["s<nr>"] = {o: Originaltext, t: neuer Text} und wird vor dem Setzen eingesetzt (Zeilen brechen neu um). */
@@ -406,14 +406,17 @@ function schreibhaus(hw, yo, ym, yg, yu) {
    Die ganze Fläche ist auf dem Blatt anklickbar (data-lin), um die Lineatur zu wechseln. */
 function lineatur(art, w, z, o = {}) {
   const l = LINEATUR[art] || LINEATUR["2"];
-  const hit = h => `<rect data-lin="${TX ? x(TX.b.id) : 1}" x="0" y="0" width="${r2(w)}" height="${r2(h)}" fill="#fff" fill-opacity="0"/>`;
+  /* jede Lineatur-Fläche eines Bausteins lässt sich einzeln nach unten verlängern (b.zlm[Nummer] = zusätzliche Zeilen) */
+  const lk = TX && TX.b && !o.ohneErweiterung ? TX.li++ : -1;
+  if (lk >= 0) z += Math.max(0, Math.min(40, +TX.b.zlm?.[lk] || 0));
+  const hit = h => `<rect data-lin="${TX ? x(TX.b.id) : 1}"${lk >= 0 ? ` data-lk="${lk}" data-lr="${r2(l.raster)}"` : ""} x="0" y="0" width="${r2(w)}" height="${r2(h)}" fill="#fff" fill-opacity="0"/>`;
   let svg = "", grund = [];
   if (l.karo) {
     const h = z * l.raster; svg += hit(h) + S.karo(0, 0, w - (w % l.karo), h, l.karo);
     for (let i = 0; i < z; i++) grund.push((i + 1) * l.raster - l.raster * .2);
     return { svg, h, grund, l, x0: 0 };
   }
-  const bh = TX.b?.haus, haus = l.sys && !o.ohneHaus && (bh === "an" ? true : bh === "aus" ? false : hausAn(art)) && w >= 45;
+  const bh = TX?.b?.haus, haus = l.sys && !o.ohneHaus && (bh === "an" ? true : bh === "aus" ? false : hausAn(art)) && w >= 45;
   const hw = haus ? r2(l.sys[1] * 1.5) : 0, xs = haus ? hw + 1.2 : 0;
   svg += hit(z * l.raster);
   for (let i = 0; i < z; i++) {
