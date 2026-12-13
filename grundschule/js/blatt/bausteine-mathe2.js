@@ -459,12 +459,12 @@ baustein("wuerfelbau", {
   gen(d) { d.geb = Array.from({ length: d.n }, () => wgGen(d)); if (!d.anw || Object.values(WG_ANW).includes(d.anw)) d.anw = WG_ANW[d.modus] || WG_ANW.bauplan; },
   render(d, c) {
     if (!d.geb || d.geb.length !== d.n || d.geb[0].length !== (+d.feld || 3)) this.gen(d);
-    const k = 7.5, n = +d.feld || 3, zw = Math.max(n * k * 1.74 + 4, n * 9 + 4), pro = Math.max(1, Math.floor((c.w + 6) / (zw + 6))), sp = (c.w - (pro - 1) * 6) / pro;
+    const k = 7.5, n = +d.feld || 3, zw = Math.max(n * k * 1.74 + 4, n * 9 + 4), R = AB.raster(d.geb.length, c.w, zw, 6), pro = R.sp, sp = R.zw, ga = c.w > sp * pro ? (c.w - sp * pro) / Math.max(1, pro - 1) : 6;
     let svg = "", y = 0; const br = [];
     for (let i = 0; i < d.geb.length; i += pro) {
       let hz = 0;
       d.geb.slice(i, i + pro).forEach((h, j) => {
-        const x0 = j * (sp + 6), sum = h.flat().reduce((a, b) => a + b, 0);
+        const x0 = j * (sp + ga), sum = h.flat().reduce((a, b) => a + b, 0);
         svg += nrKreis(x0 + 2.6, y + 2.8, i + j + 1, { size: c.size });
         let yy = y + 6;
         const zeigGeb = d.modus !== "bauen" || c.loes;

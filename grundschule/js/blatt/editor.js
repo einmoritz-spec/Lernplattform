@@ -63,7 +63,7 @@ let app = null, doc = null, wahl = null, wahlFrei = null, zeigeLoes = false, get
 let L = null, k = 3.2;
 const hist = new Map();
 let letzterPush = 0, renderGeplant = false, tastenAn = false;
-const bibOffen = new Set(lsGet("abBibOffen", []));
+const bibOffen = new Set(lsGet("abBibOffen2", []).slice(0, 1));
 let bibZu = lsGet("abBibZu", false), eigZu = lsGet("abEigZu", false);
 /* Menüband: aktiver Reiter, Datei-Ansicht, Zoom (0 = Seitenbreite) */
 let reiter = lsGet("abReiter", "start"), kontextReiter = false, dateiSeite = null, zoom = lsGet("abZoom", 0);
@@ -87,7 +87,7 @@ function layoutKlassen() {
   const r = $("#abRahmen"); r?.classList.toggle("schmal", schmal); r?.classList.toggle("handy", handy); r?.classList.toggle("band-auf", handy && bandAuf);
 }
 function bibUmschalten(an = undefined) {
-  if (istSchmal()) { bibAuf = an ?? !bibAuf; if (bibAuf) { eigAuf = false; menueT = Date.now(); } }
+  if (istSchmal()) { bibAuf = an ?? !bibAuf; if (bibAuf) { eigAuf = false; menueT = Date.now(); bibKatSync(); } }
   else { bibZu = an === undefined ? !bibZu : !an; lsSet("abBibZu", bibZu); }
   layoutKlassen(); planeRender();
 }
@@ -130,7 +130,10 @@ function neuerBaustein(typ) {
   return b;
 }
 /* eigene Bausteine: gespeicherte Kopie mit neuer Kennung einsetzen */
+function bibKatSync() { $$("#abBib .ab-kat").forEach(k => k.classList.toggle("offen", bibOffen.has(k.dataset.kat))); const s = $("#abBibSuche"); if (s?.value) { s.value = ""; s.oninput?.({ target: s }); } $("#abBib .ab-bib-liste")?.scrollTo(0, 0); }
 function ausInfo(info) {
+  // zuletzt genutzte Kategorie beim nächsten Öffnen aufgeklappt lassen, alle anderen zu
+  if (info.el) { const kat = info.el.closest(".ab-kat")?.dataset.kat; if (kat) { bibOffen.clear(); bibOffen.add(kat); lsSet("abBibOffen2", [kat]); } }
   const e = info.eigen && ABSpeicher.eigene("baustein").find(x => x.id === info.eigen);
   if (!e) return neuerBaustein(info.neu);
   const b = JSON.parse(JSON.stringify(e.daten)); b.id = uid(); delete b.nz; return b;
@@ -141,7 +144,7 @@ async function bausteinMerken(id) {
   const daten = JSON.parse(JSON.stringify(b)); delete daten.id; delete daten.nz; delete daten.ref;
   const name = (def?.name || "Baustein") + (anw ? " – " + (anw.length > 34 ? anw.slice(0, 32) + "…" : anw) : "");
   await ABSpeicher.eigenesSpeichern({ art: "baustein", name, typ: b.typ, daten });
-  bibOffen.add("eigene"); lsSet("abBibOffen", [...bibOffen]); baueBib(); meldung("Unter „Meine Bausteine“ gespeichert");
+  bibOffen.add("eigene"); lsSet("abBibOffen2", [...bibOffen]); baueBib(); meldung("Unter „Meine Bausteine“ gespeichert");
 }
 async function blattAlsVorlage() {
   const daten = JSON.parse(JSON.stringify(doc)); for (const k of ["id", "erstellt", "geaendert", "geoeffnet", "quelle"]) delete daten[k]; delete daten.s.ordner;
@@ -196,7 +199,7 @@ function platzWaehlen(i) {
   if (platzZiel && platzZiel.nr === i) { platzZiel = null; zeichne(); return; }
   platzZiel = { ...q, nr: i };
   wahl = null; wahlFrei = null; zeigeEig(); zeichne();
-  if (istSchmal()) bibUmschalten(true); else if (bibZu) bibUmschalten(true);
+  if (istSchmal()) bibUmschalten(true); else { if (bibZu) bibUmschalten(true); bibKatSync(); }
   meldung(q.neben ? "Baustein wählen – er kommt daneben" : "Baustein wählen – er kommt hierhin");
 }
 /* Anzahl der Aufgaben so wählen, dass der Baustein in den freien Platz passt (daneben: bis zur Höhe der Nachbarn auffüllen) */
@@ -616,7 +619,7 @@ function baueBib() {
   bib.onclick = e => {
     if (Date.now() - geistKlick < 600) return; // nachlaufender Klick nach dem Einfügen per Finger
     const kk = e.target.closest(".ab-kat-kopf");
-    if (kk) { const kat = kk.parentElement; kat.classList.toggle("offen"); kat.classList.contains("offen") ? bibOffen.add(kat.dataset.kat) : bibOffen.delete(kat.dataset.kat); lsSet("abBibOffen", [...bibOffen]); return; }
+    if (kk) { const kat = kk.parentElement; kat.classList.toggle("offen"); kat.classList.contains("offen") ? bibOffen.add(kat.dataset.kat) : bibOffen.delete(kat.dataset.kat); lsSet("abBibOffen2", [...bibOffen]); return; }
     if (e.target.closest(".ab-zuklapp, .ab-aufklapp")) bibUmschalten();
     const w = e.target.closest("[data-eigenweg]");
     if (w) { const eg = ABSpeicher.eigene().find(x => x.id === w.dataset.eigenweg); if (eg && confirm(`„${eg.name}“ aus „Meine Bausteine“ entfernen?`)) ABSpeicher.eigenesLoeschen(eg.id).then(baueBib); }
