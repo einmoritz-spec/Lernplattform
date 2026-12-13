@@ -122,6 +122,9 @@ Beispiele: Wilde Möhre, Karthäuser-Nelke, Gewöhnlicher Natternkopf, Wiesen-Sa
 Die Gefahr, sich an Pflanzen zu vergiften, sollte man **weder über- noch unterschätzen**. Kleine Kinder stecken alles in den Mund, ältere naschen aus Neugier. **Tödliche Vergiftungen entstehen eher durch Verwechslungen**, z. B. wenn **Herbstzeitlose oder Maiglöckchen mit Bärlauch** verwechselt und in großer Menge gegessen werden.
 - Alle giftigen Pflanzen aus dem Schulgarten zu entfernen, ist wenig sinnvoll. Die Kinder sollen sie **kennenlernen**, um Gefahren realistisch einzuschätzen.
 - Man isst nur, was man **sicher kennt**. Für den Rest gilt: **Nur schauen, nicht kauen!**
+- Die Aussage von Paracelsus, dass **allein die Dosis das Gift macht**, weist auf den fließenden Übergang von der Heil- zur Giftpflanze hin.
+- Beispiel **Gewöhnliche Kornrade** (Agrostemma githago): Ihre giftigen Samen wurden früher mit dem Getreide geerntet und gemahlen, das führte zu Massenvergiftungen durch verunreinigtes Brotmehl. Durch bessere Saatgutreinigung verschwanden die Vergiftungsfälle und die Kornrade selbst fast.
+- Ein **klar begrenzter, gut beschilderter Giftpflanzengarten** kann sinnvoll sein, um heimische Giftpflanzen und ihre tatsächlichen Gefahren kennenzulernen.
 - Auch rohe Bohnenkerne, Beeren von Kartoffelpflanzen und grün gewordene Kartoffeln sind giftig.
 - Bei Augen- oder Hautkontakt reichlich mit Wasser spülen. Bei Vergiftung ruhig bleiben, kein Erbrechen mit Salzwasser herbeiführen und **keine Milch** geben. Die Telefonnummer der nächsten Giftnotrufzentrale vorab notieren.
 - Für die Beratung wichtig: Wer (Alter, Gewicht), was (Name der Pflanze), wann, welche Menge, was wurde unternommen, wie geht es dem Kind, Rückrufnummer.

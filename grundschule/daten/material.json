@@ -240,5 +240,13 @@
  "4.28": {
   "titel": "Ein Suppenprojekt",
   "bild": "bilder/material/lkbm-4.28.png"
+ },
+ "3.5": {
+  "titel": "Tiere im Teich",
+  "bild": "bilder/material/lkbm-3.5.png"
+ },
+ "3.6": {
+  "titel": "Exuvien am Teich",
+  "bild": "bilder/material/lkbm-3.6.png"
  }
 }
