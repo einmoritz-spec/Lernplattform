@@ -77,6 +77,8 @@ const MODI = [
   ["begriffe", "Begriffe erklären", "Was passt zusammen? Schreibe den Buchstaben in das Kästchen.", "verbinden", "M4 7h6M14 17h6M10 7c4 0 0 10 4 10"],
   ["pesto", "Pesto-Rezept umrechnen", "Rechne das Rezept für die angegebene Zahl der Personen um.", "rechnen", "M5 6h14M5 12h14M5 18h14"],
 ];
+/* nicht mehr auswählbar (für Grundschulkinder wenig ergiebig), alte Blätter zeigen sie weiter an */
+const ENTFERNT = ["wild"];
 const MODUS = Object.fromEntries(MODI.map(m => [m[0], m]));
 const SYMS = MODI.map(m => m[3]);
 const ANWS = MODI.map(m => m[2]);
@@ -92,7 +94,7 @@ baustein("kraeuter", {
   neu: () => ({ anw: ANWS[0], sym: [SYMS[0]], modus: "verwendung", n: 6, items: [], fest: false, was: "spirale", pro: 3, personen: 10, korr: false, speicher: true, loesText: true }),
   anw: ANWS[0],
   f: [
-    { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.map(m => [m[0], m[1]]), gen: true },
+    { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.filter(m => !ENTFERNT.includes(m[0])).map(m => [m[0], m[1]]), gen: true },
     { t: "wahl", k: "was", l: "Thema", o: Object.entries(REIHEN).map(([k, v]) => [k, v[0]]), gen: true, wenn: ist("reihe") },
     { t: "zahl", k: "personen", l: "Personen", min: 2, max: 40, wenn: ist("pesto") },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 16, gen: true, wenn: d => MIT_AUSWAHL.includes(d.modus) },
@@ -299,7 +301,6 @@ const EIN = [
   bei("spirale", "Wohin in die Kräuterspirale?", { n: STD_N.spirale }),
   bei("spiralebild", "Kräuterspirale beschriften", { n: 8 }),
   bei("bild", "Mittelmeerkräuter beschriften", { n: 6, pro: 3, items: BILDER.map(b => b[0]) }),
-  bei("wild", "Essbar oder giftig?", { n: STD_N.wild }),
   bei("richtig", "Richtig oder falsch?", { n: STD_N.richtig }),
   bei("reihe", "Kräuterspirale bauen: Reihenfolge", { was: "spirale" }),
   bei("reihe", "Kräuterturm bauen: Reihenfolge", { was: "turm" }),
