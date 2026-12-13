@@ -3,7 +3,7 @@ titel: Weben
 bereich: textil
 klassen: 3, 4
 kurz: Kette spannen, Schuss einweben, Leinwandbindung, Muster und Verknoten am Webrahmen.
-lehrplan: th26-we-5, th10-we-5, th10-we-6
+lehrplan: th26-we-5, th10-we-5, th10-we-6, pr-te-tb2, pr-te-dah1, pr-hist-tb3
 bild: werken/weben.svg
 laender: th
 schlagworte: Weben, Webrahmen, Kette, Kettfaden, Schuss, Schussfaden, Webnadel, Webkamm, Leinwandbindung, Stopfweben, Fach, Webstuhl, Muster, Streifen, Kartonwebrahmen

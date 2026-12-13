@@ -3,7 +3,7 @@ titel: Blumen und Zierpflanzen
 bereich: gestalten
 klassen: 1, 2, 3, 4
 kurz: Blumenbeete und Rabatten planen: Sommerblumen, Zweijährige, Stauden und Zwiebelpflanzen für Insekten und Schule.
-lehrplan: th26-sg-2, th26-sg-4, th10-sg-6
+lehrplan: th26-sg-2, th26-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/blumen.svg
 laender: th
 buch: lkb 54, 109–115 | mat 1.13

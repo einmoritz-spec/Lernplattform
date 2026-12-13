@@ -3,7 +3,7 @@ titel: Bohren, Nageln, Schrauben, Leimen
 bereich: holz
 klassen: 3, 4
 kurz: Drillbohrer und Tischbohrmaschine, Nagel und Hammer, Schrauben mit Vorbohren, Holzverbindungen mit Leim.
-lehrplan: th26-we-8, th26-we-9, th10-we-10, th10-we-12
+lehrplan: th26-we-8, th26-we-9, th10-we-10, th10-we-12, pr-te-tb2, pr-te-dah1, pr-ls-te12
 bild: werken/bohren.svg
 laender: th
 schlagworte: Bohren, Drillbohrer, Handbohrer, Nagelbohrer, Spitzbohrer, Vorstechen, Tischbohrmaschine, Maschinenschraubstock, Schutzbrille, Nageln, Hammer, Nagel, Nagellänge, Schrauben, Schraubendreher, Schlitz, Kreuzschlitz, Holzleim, Weißleim, Zwinge, Holzverbindung

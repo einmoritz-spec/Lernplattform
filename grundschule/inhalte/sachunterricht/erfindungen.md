@@ -3,7 +3,7 @@ titel: Erfindungen und Zeitleiste
 bereich: zeit
 klassen: 3, 4
 kurz: Rad, Buchdruck, Glühbirne, Telefon, Computer – wie Erfindungen das Leben verändern.
-lehrplan: lsa-s34-erfindungen, he-s-technik, he-s-zeit, th15-s-12, he-s-planen
+lehrplan: lsa-s34-erfindungen, he-s-technik, he-s-zeit, th15-s-12, he-s-planen, pr-te-tb5, pr-hist-tb3
 bild: sachunterricht/gluehbirne.svg
 schlagworte: Erfindungen, Zeitleiste, Jahrhundert, Jahrtausend, Rad, Buchdruck, Gutenberg, Glühbirne, Telefon, Auto, Fahrrad, Computer, Internet, Erfinder, Folgen, Technikgeschichte
 ---

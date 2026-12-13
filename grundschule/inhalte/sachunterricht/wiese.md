@@ -3,7 +3,7 @@ titel: Lebensraum Wiese
 bereich: natur
 klassen: 1, 2
 kurz: Gräser, Wiesenblumen, Insekten und Kleintiere – die Wiese als Lebensgemeinschaft.
-lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6
+lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/wiese.svg
 schlagworte: Wiese, Gräser, Löwenzahn, Gänseblümchen, Klee, Margerite, Insekten, Heuschrecke, Schmetterling, Regenwurm, Mähen, Blühwiese, Becherlupe
 ---

@@ -3,7 +3,7 @@ titel: Wasser – Zustandsformen und Wasserkreislauf
 bereich: phaenomene
 klassen: 1, 2, 3, 4
 kurz: Eis, Wasser, Wasserdampf; verdunsten, kondensieren; Trinkwasser und Wasser sparen.
-lehrplan: lsa-s12-natur, he-s-natur, th15-s-9, he-s-erkunden
+lehrplan: lsa-s12-natur, he-s-natur, th15-s-9, he-s-erkunden, pr-nawi-tb1, pr-nawi-tb3, pr-geo-tb1, pr-ne
 bild: sachunterricht/wasserkreislauf.svg
 schlagworte: Wasser, Eis, Wasserdampf, fest, flüssig, gasförmig, schmelzen, gefrieren, verdunsten, kondensieren, Wasserkreislauf, Trinkwasser, Kläranlage, Talsperre, Wasser sparen
 ---

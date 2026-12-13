@@ -3,7 +3,7 @@ titel: Ernten, Lagern und Verarbeiten
 bereich: ernte
 klassen: 1, 2, 3, 4
 kurz: Richtig ernten, lagern, trocknen und aus der Ernte Speisen zubereiten.
-lehrplan: th26-sg-6, th10-sg-2
+lehrplan: th26-sg-6, th10-sg-2, pr-ges, pr-ne, pr-nawi-tb5
 bild: schulgarten/ernte.svg
 laender: th
 buch: lkb 47–50, 166–168 | mat 4.6, 4.10, 4.11, 4.13, 4.18, 4.19, 4.20, 4.21, 4.22, 4.28, 5.4

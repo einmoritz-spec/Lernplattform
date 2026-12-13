@@ -3,7 +3,7 @@ titel: Fahrzeugbau
 bereich: modelle
 klassen: 1, 2
 kurz: Rad und Achse, Rollfähigkeit an der schiefen Ebene prüfen, Räder sichern, eine einfache Lenkung bauen.
-lehrplan: th26-we-10, th26-we-11, th10-we-17, th10-we-18, th10-we-19, th10-we-20
+lehrplan: th26-we-10, th26-we-11, th10-we-17, th10-we-18, th10-we-19, th10-we-20, pr-te-dah1, pr-te-tb2, pr-mob, pr-ls-te12
 bild: werken/fahrzeug.svg
 laender: th
 schlagworte: Fahrzeug, Fahrzeugmodell, Rad, Achse, Radlager, Fahrgestell, Rahmen, Karosserie, Aufbau, Lenkung, Drehschemellenkung, Deichsel, schiefe Ebene, Rollfähigkeit, Reibung, Kontern, Geschichte des Rades, Seifenkiste, Handwagen

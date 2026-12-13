@@ -3,7 +3,7 @@ titel: Internet sicher nutzen
 bereich: medien
 klassen: 3, 4
 kurz: Hardware und Software, suchen im Netz, sichere Passwörter, Daten schützen, Cybermobbing.
-lehrplan: lsa-s34-digital, he-s-technik, th15-s-23
+lehrplan: lsa-s34-digital, he-s-technik, th15-s-23, pr-med, pr-ls-med
 bild: sachunterricht/internet.svg
 schlagworte: Internet, Computer, Hardware, Software, Browser, Suchmaschine, Kindersuchmaschine, Passwort, Datenschutz, persönliche Daten, Recht am eigenen Bild, Cybermobbing, Chat, Schadsoftware, Datei, Ordner
 ---

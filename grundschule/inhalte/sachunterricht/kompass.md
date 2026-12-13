@@ -3,7 +3,7 @@ titel: Himmelsrichtungen und Kompass
 bereich: raum
 klassen: 3, 4
 kurz: Norden, Osten, Süden, Westen – mit Sonne, Kompass und Karte orientieren.
-lehrplan: lsa-s34-bundesland, he-s-raum, th15-s-15, th15-s-18
+lehrplan: lsa-s34-bundesland, he-s-raum, th15-s-15, th15-s-18, pr-geo-dah3
 bild: sachunterricht/kompass.svg
 schlagworte: Himmelsrichtungen, Norden, Osten, Süden, Westen, Kompass, Windrose, Sonnenstand, Mittagssonne, Karte einnorden, Orientierung
 ---

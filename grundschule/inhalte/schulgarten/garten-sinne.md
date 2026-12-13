@@ -3,7 +3,7 @@ titel: Ein Garten für die Sinne
 bereich: natur
 klassen: 1, 2, 3, 4
 kurz: Sehen, Hören, Riechen, Schmecken und Tasten im Schulgarten, dazu Kunst und Sprache im Garten.
-lehrplan: th26-sg-8, th26-sg-6, th10-sg-4, th10-sg-6
+lehrplan: th26-sg-8, th26-sg-6, th10-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/blumen.svg
 laender: th
 buch: lkb 150–155, 176–183 | mat 4.2, 4.3, 4.4, 4.5, 4.6, 4.8, 4.9, 4.10, 4.12, 4.26

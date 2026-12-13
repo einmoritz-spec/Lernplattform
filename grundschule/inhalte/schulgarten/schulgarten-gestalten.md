@@ -3,7 +3,7 @@ titel: Den Schulgarten planen und gestalten
 bereich: gestalten
 klassen: 1, 2, 3, 4
 kurz: Nutzungsräume des Schulgeländes, Planung in fünf Schritten, Standort und Sicherheit im Garten.
-lehrplan: th26-sg-2, th10-sg-6
+lehrplan: th26-sg-2, th10-sg-6, pr-geo-tb2, pr-sowi-dah6
 bild: schulgarten/beetplan.svg
 laender: th
 buch: lkb 18–22, 69–72, 189–190

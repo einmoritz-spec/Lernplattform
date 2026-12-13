@@ -3,7 +3,7 @@ titel: Papier – Herstellung, Sorten, Eigenschaften
 bereich: papier
 klassen: 1, 2, 3, 4
 kurz: Vom Baum zum Papier, Papier, Karton und Pappe unterscheiden, Eigenschaften und Laufrichtung erforschen.
-lehrplan: th26-we-1, th26-we-2, th26-we-3, th10-we-1, th10-we-2, th10-we-3, th10-we-4
+lehrplan: th26-we-1, th26-we-2, th26-we-3, th10-we-1, th10-we-2, th10-we-3, th10-we-4, pr-nawi-tb1, pr-te-tb5
 bild: werken/papiersorten.svg
 laender: th
 schlagworte: Papier, Karton, Pappe, Papiersorten, Grammatur, g/m², Papierherstellung, Zellstoff, Holzschliff, Altpapier, Recycling, Laufrichtung, Saugfähigkeit, Reißfestigkeit, Lichtdurchlässigkeit, Klangprobe, Biegeprobe, Blauer Engel

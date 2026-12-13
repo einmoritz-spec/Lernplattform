@@ -3,7 +3,7 @@ titel: Präsentieren und Bewerten
 bereich: werkraum
 klassen: 1, 2, 3, 4
 kurz: Werkstücke vorstellen, vergleichen und nach produkt- und prozessbezogenen Kriterien einschätzen.
-lehrplan: th26-we-2, th26-we-5, th26-we-11, th26-we-l1, th26-we-l2, th26-we-l3, th10-we-2, th10-we-14, th10-we-l1, th10-we-l2
+lehrplan: th26-we-2, th26-we-5, th26-we-11, th26-we-l1, th26-we-l2, th26-we-l3, th10-we-2, th10-we-14, th10-we-l1, th10-we-l2, pr-te-dah4, pr-te-dah5
 bild: werken/bewerten.svg
 laender: th
 schlagworte: Präsentieren, Bewerten, Beurteilen, Kriterien, Selbsteinschätzung, Fremdeinschätzung, Leistungseinschätzung, Ausstellung, Galerie, produktbezogen, prozessbezogen, Note, Feedback

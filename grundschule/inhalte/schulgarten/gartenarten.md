@@ -3,7 +3,7 @@ titel: Schulgärten sind vielfältig
 bereich: gestalten
 klassen: 1, 2, 3, 4
 kurz: Wozu ein Schulgarten dienen kann: Erholung, Erfahrung, Lernen, Arbeiten, Ertrag und Lebensräume.
-lehrplan: th26-sg-2, th10-sg-6
+lehrplan: th26-sg-2, th10-sg-6, pr-geo-tb2, pr-hist-tb3
 bild: schulgarten/gartenarten.svg
 laender: th
 buch: lkb 11–19

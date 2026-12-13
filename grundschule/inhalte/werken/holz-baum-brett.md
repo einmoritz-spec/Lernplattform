@@ -3,7 +3,7 @@ titel: Holz – vom Baum zum Brett
 bereich: holz
 klassen: 3, 4
 kurz: Holzgewinnung, Hart- und Weichholz, Sperrholz und andere Holzwerkstoffe, Handelsformen, Holzberufe.
-lehrplan: th26-we-7, th26-we-8, th26-we-9, th10-we-9, th10-we-10, th10-we-11, th10-we-12
+lehrplan: th26-we-7, th26-we-8, th26-we-9, th10-we-9, th10-we-10, th10-we-11, th10-we-12, pr-nawi-tb1, pr-te-tb2
 bild: werken/baum-brett.svg
 laender: th
 schlagworte: Holz, Baum, Wald, Förster, Forstwirt, Sägewerk, Brett, Leiste, Vierkantstab, Rundstab, Kantholz, Vollholz, Hartholz, Weichholz, Nadelholz, Laubholz, Sperrholz, Furnier, Spanplatte, Faserplatte, MDF, Jahresringe, Maserung, Ast, Quellen, Schwinden, Tischler, Zimmerer

@@ -3,7 +3,7 @@ titel: Kräuter und Wildpflanzen
 bereich: anbau
 klassen: 1, 2, 3, 4
 kurz: Küchenkräuter anbauen, Kräuterspirale und Kräuterturm bauen, Düfte erforschen, Wildpflanzen kennen und Giftpflanzen sicher unterscheiden.
-lehrplan: th26-sg-4, th26-sg-6, th10-sg-2
+lehrplan: th26-sg-4, th26-sg-6, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5
 bild: schulgarten/kraeuter.svg
 laender: th
 buch: lkb 90–98, 115–119 | mat 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.14

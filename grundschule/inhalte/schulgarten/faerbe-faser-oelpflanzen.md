@@ -3,7 +3,7 @@ titel: Färbe-, Faser- und Ölpflanzen
 bereich: anbau
 klassen: 3, 4
 kurz: Mit Pflanzen färben, Fasern aus Brennnesseln gewinnen und Öl aus Samen: Nutzpflanzen für den Schulgarten.
-lehrplan: th26-sg-4, th10-sg-2
+lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb5, pr-ne
 bild: schulgarten/faerben.svg
 laender: th
 buch: lkb 105–107 | mat 4.27

@@ -3,7 +3,7 @@ titel: Gesunde Ernährung
 bereich: mensch
 klassen: 1, 2, 3, 4
 kurz: Ernährungskreis, ausgewogene Mahlzeiten, Trinken, Lebensmittel und Nachhaltigkeit.
-lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th15-s-2, he-s-beurteilen
+lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th15-s-2, he-s-beurteilen, pr-ges, pr-sowi-tb4, pr-ls-ges
 bild: sachunterricht/ernaehrung.svg
 schlagworte: Ernährung, Ernährungskreis, Ernährungspyramide, Obst, Gemüse, Getreide, Milch, Wasser, Zucker, Pausenbrot, Frühstück, saisonal, regional, Lebensmittelverschwendung
 ---
