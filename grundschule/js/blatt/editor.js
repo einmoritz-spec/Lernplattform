@@ -129,6 +129,25 @@ function neuerBaustein(typ) {
   if (def.gen) def.gen(b);
   return b;
 }
+/* eigene Bausteine: gespeicherte Kopie mit neuer Kennung einsetzen */
+function ausInfo(info) {
+  const e = info.eigen && ABSpeicher.eigene("baustein").find(x => x.id === info.eigen);
+  if (!e) return neuerBaustein(info.neu);
+  const b = JSON.parse(JSON.stringify(e.daten)); b.id = uid(); delete b.nz; return b;
+}
+async function bausteinMerken(id) {
+  const b = doc.bs.find(x => x.id === id); if (!b) return;
+  const def = B[b.typ], anw = AB.ausHtml?.(b.anw || "")?.trim() || "";
+  const daten = JSON.parse(JSON.stringify(b)); delete daten.id; delete daten.nz; delete daten.ref;
+  const name = (def?.name || "Baustein") + (anw ? " – " + (anw.length > 34 ? anw.slice(0, 32) + "…" : anw) : "");
+  await ABSpeicher.eigenesSpeichern({ art: "baustein", name, typ: b.typ, daten });
+  bibOffen.add("eigene"); lsSet("abBibOffen", [...bibOffen]); baueBib(); meldung("Unter „Meine Bausteine“ gespeichert");
+}
+async function blattAlsVorlage() {
+  const daten = JSON.parse(JSON.stringify(doc)); for (const k of ["id", "erstellt", "geaendert", "geoeffnet", "quelle"]) delete daten[k]; delete daten.s.ordner;
+  await ABSpeicher.eigenesSpeichern({ art: "blatt", name: doc.name || "Vorlage", daten });
+  meldung("Als Vorlage gespeichert");
+}
 function einfuegen(b, index) {
   merken();
   if (index == null) { const i = doc.bs.findIndex(x => x.id === wahl); index = i < 0 ? doc.bs.length : i + 1; }
@@ -206,6 +225,7 @@ function baueKopf() {
     <div class="ab-titel-rechts">
       ${geteilt ? "" : ik("abRueck", IC.rueck, "Rückgängig (Strg+Z)") + ik("abVor", IC.vor, "Wiederholen (Strg+Y)") + `<span class="ab-trenn"></span>` + `<button class="ab-ik ab-nur-handy" id="abDateiKnopf" aria-label="Datei">${IC.ordner}</button>`}
       ${ik("abLoes", IC.auge, "Lösungen zeigen")}
+      ${geteilt ? `<button class="ab-bearbeiten" id="abBearbeiten">${IC.text}<span>Bearbeiten</span></button><span class="ab-trenn"></span>` : ""}
       ${geteilt ? ik("abSichern", IC.sichern, "Als Datei sichern") + ik("abWord", IC.word, "Word") + ik("abPdf", IC.pdf, "PDF") : ik("abTeilen", IC.teilen, "Link teilen")}
       ${ik("abDruck", IC.druck, "Drucken (Strg+P)")}
       ${geteilt ? "" : `<span class="ab-trenn"></span>` + ik("abSchliessen", IC.zu, "Schließen")}
@@ -298,6 +318,7 @@ function baueBand() {
     const KIC = { schreiben: IC.linien, mathe: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>', deutsch: '<svg viewBox="0 0 24 24"><path d="M5 19L10.5 5h1L17 19M7.3 14h8.4"/></svg>', sache: '<svg viewBox="0 0 24 24"><path d="M12 21c-5-3-7-7-7-11a7 7 0 0 1 14 0c0 4-2 8-7 11z"/><path d="M12 21V10"/></svg>', quiz: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.6v.6M12 17v.5"/></svg>', portal: IC.alle };
     h = G("Text und Gestaltung", typ("ueberschrift", IC.ueberschrift, "Überschrift") + typ("text", IC.text, "Text") + typ("kasten", IC.kategorie, "Merkkasten") + typ("tabelle", IC.tabelle, "Tabelle") + gross(`data-band="kat:text"`, IC.alle, "Mehr", false, true))
       + G("Bilder", typ("bild", IC.bild, "Bild"))
+      + (ABSpeicher.eigene("baustein").length ? G("Eigene", gross(`data-band="meine"`, IC.sichern, "Meine Bausteine", false, true)) : "")
       + G("Bausteine", kats.map(([k, n, ds]) => gross(`data-band="kat:${k}"`, KIC[k] || IC.kategorie, esc(n.replace("Rätsel und Quiz", "Rätsel").replace("Sachunterricht", "Sache")), false, true)).join(""))
       + G("Gliedern", typ("linie", '<svg viewBox="0 0 24 24"><path d="M3 12h18"/></svg>', "Trennlinie") + typ("abstand", '<svg viewBox="0 0 24 24"><path d="M12 4v16M8 8l4-4 4 4M8 16l4 4 4-4"/></svg>', "Abstand") + typ("umbruch", IC.umbruch, "Seitenumbruch"), "ab-g-export");
   } else if (reiter === "seite") {
@@ -340,7 +361,6 @@ function kontextBand(band, A) {
       + (n ? G("Einstellungen", `<div class="ab-band-felder">${felder(schnell.slice(0, n), d, "b", "bq", true)}</div>`) : "")
       + (hat("wuerfel") ? G("Erzeugen", `<button class="ab-gross" data-a="wuerfel">${IC.wuerfel}<span>Neu würfeln</span></button>`) : "")
       + (hat("breite") ? G("Breite", `<button class="ab-gross" data-band="breite">${IC.breite}<span>${brName}${bf < .999 ? " · " + ({ links: "links", mitte: "Mitte", rechts: "rechts" }[d.pos || "links"]) : ""}${IC.pfeil}</span></button>`) : "")
-      + (A.istB && !A.frei ? G("Anordnen", `<div class="ab-ik-raster"><button class="ab-ik" data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button class="ab-ik" data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button class="ab-ik" data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button></div>`) : "")
       + (A.frei ? G("Anordnen", `<button class="ab-gross" data-a="freiweg">${IC.muell}<span>Löschen</span></button>`) : "")
       + (restFelder.length ? G("Optionen", `<button class="ab-gross ${(istSchmal() ? eigAuf : !eigZu) ? "an" : ""}" data-band="optionen">${IC.optionen}<span>Weitere Optionen</span></button>`) : "");
   };
@@ -423,6 +443,7 @@ function bandAktion(a, el) {
   else if (a === "pdf") ausgabeMenue(el, art => exportieren("pdf", art));
   else if (a === "word") ausgabeMenue(el, art => exportieren("word", art));
   else if (a === "druck") ausgabeMenue(el, drucken);
+  else if (a === "meine") katPopup(el, [["Meine Bausteine", ABSpeicher.eigene("baustein").map(e => [e.id, e.name])]], "", id => einfuegen(ausInfo({ eigen: id })), { flach: true, links: true });
   else if (a === "alles") allesMarkieren();
   else if (a === "mehrfach") { mehrModus = !mehrModus; el.classList.toggle("an", mehrModus); if (!mehrModus) mehrAus(); else if (!istHandy()) meldung("Antippen markiert mehrere"); }
   else if (a === "loes") { zeigeLoes = !zeigeLoes; leisteZustand(); zeichne(); }
@@ -470,11 +491,13 @@ function baueBib() {
   const gruppen = KAT.map(([k, n]) => [k, n, Object.values(B).filter(d => d.kat === k && !d.versteckt)]).filter(g => g[2].length);
   bib.innerHTML = `<div class="ab-bib-kopf"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBibSuche" placeholder="Baustein suchen"></div><button class="ab-zuklapp" data-tip="Einklappen">${IC.links}</button></div>
     <button class="ab-aufklapp" data-tip="Bausteine">${IC.rechts}</button>
-    <div class="ab-bib-liste">${gruppen.map(([k, n, ds]) => `<div class="ab-kat ${bibOffen.has(k) ? "offen" : ""}" data-kat="${k}"><button class="ab-kat-kopf">${IC.pfeil}${esc(n)}<span>${ds.length}</span></button>
+    <div class="ab-bib-liste">${(() => { const eg = ABSpeicher.eigene("baustein"); return eg.length ? `<div class="ab-kat ab-kat-eigen ${bibOffen.has("eigene") ? "offen" : ""}" data-kat="eigene"><button class="ab-kat-kopf">${IC.pfeil}Meine Bausteine<span>${eg.length}</span></button>
+      <div class="ab-kat-inhalt">${eg.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${B[e.typ]?.ic || "M5 5h14v14H5z"}"/></svg><span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div></div>` : ""; })()}${gruppen.map(([k, n, ds]) => `<div class="ab-kat ${bibOffen.has(k) ? "offen" : ""}" data-kat="${k}"><button class="ab-kat-kopf">${IC.pfeil}${esc(n)}<span>${ds.length}</span></button>
       <div class="ab-kat-inhalt">${ds.map(d => `<button class="ab-bib-el" data-typ="${d.typ}" data-such="${esc((d.name + " " + (d.such || "")).toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg>${esc(d.name)}</button>`).join("")}</div></div>`).join("")}</div>`;
   $("#abBibSuche").oninput = e => {
     const q = e.target.value.trim().toLowerCase();
     $$(".ab-bib-el", bib).forEach(el => el.hidden = q && !el.dataset.such.includes(q));
+    $$(".ab-bib-eigen", bib).forEach(w => w.hidden = w.firstElementChild.hidden);
     $$(".ab-kat", bib).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-bib-el:not([hidden])", k).length; });
   };
   bib.onclick = e => {
@@ -482,8 +505,10 @@ function baueBib() {
     const kk = e.target.closest(".ab-kat-kopf");
     if (kk) { const kat = kk.parentElement; kat.classList.toggle("offen"); kat.classList.contains("offen") ? bibOffen.add(kat.dataset.kat) : bibOffen.delete(kat.dataset.kat); lsSet("abBibOffen", [...bibOffen]); return; }
     if (e.target.closest(".ab-zuklapp, .ab-aufklapp")) bibUmschalten();
+    const w = e.target.closest("[data-eigenweg]");
+    if (w) { const eg = ABSpeicher.eigene().find(x => x.id === w.dataset.eigenweg); if (eg && confirm(`„${eg.name}“ aus „Meine Bausteine“ entfernen?`)) ABSpeicher.eigenesLoeschen(eg.id).then(baueBib); }
   };
-  $$(".ab-bib-el", bib).forEach(el => el.onpointerdown = ev => ziehStart(ev, { neu: el.dataset.typ, el }));
+  $$(".ab-bib-el", bib).forEach(el => el.onpointerdown = ev => ziehStart(ev, { neu: el.dataset.typ, eigen: el.dataset.eigen, el }));
 }
 
 /* ---------- Seiten zeichnen ---------- */
@@ -591,31 +616,80 @@ function ziehStart(ev, info) {
       if (m.pointerType === "touch") return;
       aktiv = true; zieh = info;
       geist = document.createElement("div"); geist.className = "ab-geist";
-      geist.textContent = info.neu ? B[info.neu].name : (B[doc.bs.find(b => b.id === info.id)?.typ]?.name || "");
+      geist.textContent = info.eigen ? ABSpeicher.eigene().find(e => e.id === info.eigen)?.name || "" : info.neu ? B[info.neu].name : (B[doc.bs.find(b => b.id === info.id)?.typ]?.name || "");
       document.body.appendChild(geist); document.body.classList.add("ab-zieht");
       marke = document.createElement("div"); marke.className = "ab-marke";
     }
     m.preventDefault();
     geist.style.left = m.clientX + 12 + "px"; geist.style.top = m.clientY + 10 + "px";
-    ziel = zielBei(m.clientX, m.clientY);
-    if (ziel) { ziel.seite.querySelector(".ab-treffer").appendChild(marke); marke.style.top = ziel.y + "px"; marke.hidden = false; }
+    ziel = nebenBei(m.clientX, m.clientY, info) || zielBei(m.clientX, m.clientY);
+    if (ziel) {
+      ziel.seite.querySelector(".ab-treffer").appendChild(marke); marke.hidden = false;
+      marke.classList.toggle("senk", !!ziel.neben);
+      Object.assign(marke.style, ziel.neben ? { top: ziel.y + "px", left: ziel.x + "px", height: ziel.h + "px" } : { top: ziel.y + "px", left: "", height: "" });
+    }
     else marke.hidden = true;
   };
   const ende = ev => {
     document.removeEventListener("pointermove", bewegen); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
     geist?.remove(); marke?.remove(); document.body.classList.remove("ab-zieht"); zieh = null;
     if (ev?.type === "pointercancel" || (!aktiv && Math.hypot(ev.clientX - sx, ev.clientY - sy) > 10)) return; // gescrollt
-    if (!aktiv) { info.klick?.(); if (info.neu) { geistKlick = Date.now(); einfuegen(neuerBaustein(info.neu)); if (istSchmal()) bibUmschalten(false); } return; }
+    if (!aktiv) { info.klick?.(); if (info.neu) { geistKlick = Date.now(); einfuegen(ausInfo(info)); if (istSchmal()) bibUmschalten(false); } return; }
     if (!ziel) return;
-    if (info.neu) einfuegen(neuerBaustein(info.neu), ziel.index);
+    if (ziel.neben) { nebenAblegen(info, ziel); return; }
+    if (info.neu) einfuegen(ausInfo(info), ziel.index);
     else {
       const i = idx(info.id); if (i < 0) return;
       let j = ziel.index; if (j > i) j--;
       if (j === i) return;
-      merken(); const [b] = doc.bs.splice(i, 1); doc.bs.splice(j, 0, b); geaendert(false);
+      const alt = reiheVon(info.id).filter(x => x !== info.id);
+      merken(); const [b] = doc.bs.splice(i, 1); doc.bs.splice(j, 0, b);
+      // aus einer Spaltenreihe herausgezogen: wieder ganze Breite, ein allein übrig gebliebener Nachbar ebenso
+      if (alt.length) {
+        const f0 = bruch(b); delete b.bf; delete b.nz; b.br = "1";
+        const rest = alt.map(x => doc.bs.find(y => y.id === x)).filter(Boolean);
+        if (rest.every(n => Math.abs(bruch(n) - f0) < .01)) { // gleich aufgeteilt: Rest neu aufteilen
+          const f = Math.floor(1000 / rest.length) / 1000;
+          rest.forEach(n => { if (rest.length === 1) { delete n.bf; delete n.nz; n.br = "1"; } else { n.bf = f; delete n.br; } });
+        }
+        if (rest.length > 1) rest[0].nz = true;
+      }
+      geaendert(true);
     }
   };
   document.addEventListener("pointermove", bewegen); document.addEventListener("pointerup", ende); document.addEventListener("pointercancel", ende);
+}
+/* Ziehen an den linken oder rechten Rand eines Bausteins: daneben stellen (Spalten) */
+function nebenBei(cx, cy, info) {
+  for (const el of $$(".ab-bs[data-id]:not(.umbruch):not(.fortsetzung)")) {
+    if (el.dataset.id === info.id) continue;
+    const r = el.getBoundingClientRect(); if (cy < r.top || cy > r.bottom || cx < r.left - 14 || cx > r.right + 14) continue;
+    const rand = Math.min(70, r.width * .22), seite = cx < r.left + rand ? "links" : cx > r.right - rand ? "rechts" : null;
+    if (!seite) return null;
+    const sEl = el.closest(".ab-seite"), sr = sEl.getBoundingClientRect();
+    return { neben: seite, id: el.dataset.id, seite: sEl, x: (seite === "links" ? r.left - 5 : r.right + 2) - sr.left, y: r.top - sr.top, h: r.height };
+  }
+  return null;
+}
+function reiheVon(id) {
+  for (const p of L.seiten) {
+    const st = p.stuecke.find(x => x.b.id === id && !x.off); if (!st) continue;
+    return p.stuecke.filter(x => !x.off && !x.umbruch && Math.abs(x.y - st.y) < .01).sort((a, b) => a.x - b.x).map(x => x.b.id);
+  }
+  return [id];
+}
+function nebenAblegen(info, ziel) {
+  const reihe = reiheVon(ziel.id).filter(x => x !== info.id);
+  if (reihe.length >= 4) { meldung("Höchstens vier nebeneinander"); return; }
+  merken();
+  let b;
+  if (info.neu) b = ausInfo(info);
+  else { const i = idx(info.id); if (i < 0) return; [b] = doc.bs.splice(i, 1); }
+  const t = idx(ziel.id); doc.bs.splice(ziel.neben === "links" ? t : t + 1, 0, b);
+  // gleich breit aufteilen
+  const f = Math.floor(1000 / (reihe.length + 1)) / 1000, ids = new Set([...reihe, b.id]);
+  doc.bs.filter(y => ids.has(y.id)).forEach((bb, i) => { bb.bf = f; delete bb.br; if (i === 0) bb.nz = true; else delete bb.nz; });
+  wahl = b.id; wahlFrei = null; geaendert(true); zeigeEig();
 }
 function zielBei(cx, cy) {
   const seiten = $$(".ab-seite");
@@ -1090,7 +1164,7 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
       <button data-km="weg">${IC.leeren}<span>Formatierung zurücksetzen</span></button>
       ${tr || zone != null ? `<button data-km="ganz">${IC.kategorie}<span>Ganzen Baustein markieren</span></button>` : ""}<button data-km="alles">${IC.alle}<span>Alles markieren</span><kbd>Strg+A</kbd></button>
       ${b?.tx && Object.values(b.tx).some(v => v.t != null) ? `<button data-km="texte">${IC.rueck}<span>Geänderte Texte zurücksetzen</span></button>` : ""}
-      <hr><button data-km="kopie">${IC.kopie}<span>Duplizieren</span><kbd>Strg+D</kbd></button><button data-km="hoch">${IC.hoch}<span>Nach oben</span><kbd>Alt+↑</kbd></button><button data-km="runter">${IC.runter}<span>Nach unten</span><kbd>Alt+↓</kbd></button><button data-km="loeschen" class="gefahr">${IC.muell}<span>Löschen</span><kbd>Entf</kbd></button></div>`}`;
+      <hr><button data-km="merken">${IC.sichern}<span>Als eigenen Baustein speichern</span></button><button data-km="kopie">${IC.kopie}<span>Duplizieren</span><kbd>Strg+D</kbd></button><button data-km="hoch">${IC.hoch}<span>Nach oben</span><kbd>Alt+↑</kbd></button><button data-km="runter">${IC.runter}<span>Nach unten</span><kbd>Alt+↓</kbd></button><button data-km="loeschen" class="gefahr">${IC.muell}<span>Löschen</span><kbd>Entf</kbd></button></div>`}`;
   document.body.appendChild(pop);
   pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, x)) + "px";
   pop.style.top = Math.max(8, Math.min(innerHeight - pop.offsetHeight - 8, y)) + "px";
@@ -1110,6 +1184,7 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
     else if (km === "weg") formatAnwenden("weg");
     else if (km === "ganz") { textZiel = null; mehr = { bs: new Set([id]), tx: new Map() }; mehrMarken(); fmtZustand(); }
     else if (km === "alles") allesMarkieren();
+    else if (km === "merken") bausteinMerken(id);
     else if (km === "mloeschen") entferneMehr();
     else if (km === "texte") { merken(); for (const v of Object.values(b.tx)) delete v.t; txAufraeumen(b); geaendert(true); }
     else if (km === "kopie") dupliziere(id); else if (km === "hoch") verschiebe(id, -1); else if (km === "runter") verschiebe(id, 1); else if (km === "loeschen") entferne(id);
@@ -1491,6 +1566,7 @@ function binden() {
       case "abLoes": zeigeLoes = !zeigeLoes; leisteZustand(); zeichne(); break;
       case "abTeilen": teilen(); break;
       case "abSichern": sichern(); break;
+      case "abBearbeiten": geteilt = false; location.hash = "#/arbeitsblatt/" + doc.id; break;
       case "abDruck": ausgabeMenue(b, drucken); break;
       case "abPdf": ausgabeMenue(b, art => exportieren("pdf", art)); break;
       case "abWord": ausgabeMenue(b, art => exportieren("word", art)); break;
@@ -1630,13 +1706,13 @@ function dateiZeigen(seite) {
     box.innerHTML = `<div class="ab-datei-leiste"><button data-dseite="menue" aria-label="Zurück">${IC.links}</button><b>${TITEL[seite] || ""}</b><button data-daktion="zu" aria-label="Schließen">${IC.zu}</button></div><div class="ab-datei-inhalt" id="abDateiInhalt"></div>`;
   } else box.innerHTML = `<nav class="ab-datei-nav">${handy ? `<div class="ab-datei-leiste"><span></span><b>Datei</b><button data-daktion="zu" aria-label="Schließen">${IC.zu}</button></div>` : `<button class="ab-datei-zurueck" data-daktion="zu">${IC.links}Zurück</button>`}
     ${p("blaetter", IC.ordner, "Meine Blätter")}${p("neu", IC.plus, "Neu")}${p("info", IC.info, "Informationen")}<span class="ab-datei-trenn"></span>
-    ${ak("laden", IC.laden, "Datei laden")}${ak("sichern", IC.sichern, "Als Datei sichern")}${ak("teilen", IC.teilen, "Link teilen")}<span class="ab-datei-trenn"></span>
+    ${ak("laden", IC.laden, "Datei laden")}${ak("sichern", IC.sichern, "Als Datei sichern")}${ak("teilen", IC.teilen, "Link teilen")}${ak("vorlage", IC.vorlage, "Als Vorlage speichern")}<span class="ab-datei-trenn"></span>
     ${p("export", IC.pdf, "Exportieren")}${p("drucken", IC.druck, "Drucken")}</nav>${handy ? "" : `<div class="ab-datei-inhalt" id="abDateiInhalt"></div>`}`;
   box.onclick = e => {
     const b = e.target.closest("[data-dseite], [data-daktion]"); if (!b) return;
     if (b.dataset.dseite) return dateiZeigen(b.dataset.dseite);
     const a = b.dataset.daktion;
-    if (a === "zu") dateiZu(); else if (a === "laden") laden(); else if (a === "sichern") sichern(); else if (a === "teilen") teilen();
+    if (a === "zu") dateiZu(); else if (a === "laden") laden(); else if (a === "sichern") sichern(); else if (a === "teilen") teilen(); else if (a === "vorlage") blattAlsVorlage().then(() => { if (dateiSeite === "neu") dateiZeigen("neu"); });
   };
   const inh = $("#abDateiInhalt"); if (!inh) return;
   if (seite === "blaetter") browserIn(inh);
@@ -1695,13 +1771,23 @@ function browserIn(h) {
   };
 }
 function neuIn(h) {
-  const vl = AB.VORLAGEN || [];
-  h.innerHTML = `<h2>Neu</h2><div class="ab-alle-raster">
+  const vl = AB.VORLAGEN || [], mv = ABSpeicher.eigene("blatt");
+  h.innerHTML = `<h2>Neu</h2>${mv.length ? `<h3 class="ab-alle-ordner">Meine Vorlagen<small>${mv.length}</small></h3><div class="ab-alle-raster">${mv.map(v => `<div class="ab-karte" data-mv="${v.id}"><div class="ab-karte-bild" data-mvb="${v.id}"></div><div class="ab-karte-text"><b>${esc(v.name)}</b><span>${esc([v.daten.s?.klasse ? "Klasse " + v.daten.s.klasse : "", datum(v.erstellt)].filter(Boolean).join(" · "))}</span></div><div class="ab-karte-wz"><button class="ab-ik klein" data-a="mvweg" data-tip="Vorlage löschen">${IC.muell}</button></div></div>`).join("")}</div><h3 class="ab-alle-ordner">Vorlagen</h3>` : ""}<div class="ab-alle-raster">
     <div class="ab-karte ab-karte-neu" data-v="-1"><div class="ab-karte-bild">${IC.plus}</div><div class="ab-karte-text"><b>Leeres Blatt</b><span>${doc.s.klasse ? "Klasse " + doc.s.klasse : "Grundschrift · Lineatur 2"}</span></div></div>
     ${vl.map((v, i) => `<div class="ab-karte" data-v="${i}"><div class="ab-karte-bild" data-vl="${i}"></div><div class="ab-karte-text"><b>${esc(v.name)}</b><span>${esc(v.kurz || "")}</span></div></div>`).join("")}</div>`;
   const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target); const i = +e.target.dataset.vl; try { e.target.innerHTML = vorschau(vorlageDoc(i), "vorlage" + i); } catch (err) { console.error(err); } }), { root: h, rootMargin: "200px" });
   $$("[data-vl]", h).forEach(el => io.observe(el));
-  h.onclick = e => { const k = e.target.closest(".ab-karte[data-v]"); if (k) neuesBlatt(+k.dataset.v); };
+  $$("[data-mvb]", h).forEach(el => { const v = mv.find(x => x.id === el.dataset.mvb); try { const d = { ...JSON.parse(JSON.stringify(v.daten)), id: "mv" + v.id }; migrieren(d); el.innerHTML = vorschau(d, "mv" + v.id); } catch (err) { console.error(err); } });
+  h.onclick = async e => {
+    const m = e.target.closest(".ab-karte[data-mv]");
+    if (m) {
+      const v = mv.find(x => x.id === m.dataset.mv); if (!v) return;
+      if (e.target.closest('[data-a="mvweg"]')) { if (confirm(`Vorlage „${v.name}“ löschen?`)) { await ABSpeicher.eigenesLoeschen(v.id); neuIn(h); } return; }
+      const n = JSON.parse(JSON.stringify(v.daten)); n.name = v.name; n.frei ||= []; for (const b of n.bs) b.id = uid();
+      const d = await ABSpeicher.neu(n); wahl = null; location.hash = "#/arbeitsblatt/" + d.id; return;
+    }
+    const k = e.target.closest(".ab-karte[data-v]"); if (k) neuesBlatt(+k.dataset.v);
+  };
 }
 function infoIn(h) {
   const Lx = layout(doc, { loes: false });

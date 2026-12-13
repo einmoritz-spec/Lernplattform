@@ -122,7 +122,7 @@ function layout(doc, o = {}) {
     const def = B[b.typ]; if (!def) continue;
     if (def.umbruch) { zeilen.push({ umbruch: true, b }); zeile = null; continue; }
     const f = bruch(b);
-    if (!zeile || summe + f > 1.001 || f > .999) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
+    if (!zeile || summe + f > 1.001 || f > .999 || b.nz) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
     zeile.teile.push({ b, f }); summe += f;
     if (f > .999) zeile = null;
   }
