@@ -53,6 +53,8 @@ const IC = {
   kategorie: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>',
   lesehilfe: '<svg viewBox="0 0 24 24"><path d="M3 9h18"/><path d="M4 13c1.5 3 5.5 3 7 0M13 13c1.5 3 5.5 3 7 0"/></svg>',
   vorlage: '<svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h5"/></svg>',
+  sterne: '<svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>',
+  mehrfach: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="7" rx="1.5"/><path d="M5 15.5l2 2 3.5-4M14.5 6.5l2 2 3.5-4"/></svg>',
   schrift: '<svg viewBox="0 0 24 24"><path d="M4 19L9.5 5h1L16 19M6.3 14h7.4M17 19v-6.5a2.3 2.3 0 0 1 4.5 0V19M17 16h4.5"/></svg>',
 };
 const LOGO = '<svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#2d6cdf"/><g transform="rotate(45 16 16)"><rect x="13" y="5" width="6" height="16" rx="1" fill="#fff"/><rect x="13" y="5" width="6" height="3.2" rx="1" fill="#f6c445"/><path d="M13 21h6l-3 5.5z" fill="#fff"/><path d="M15 24.2h2l-1 1.9z" fill="#0f172a"/></g></svg>';
@@ -136,6 +138,10 @@ function einfuegen(b, index) {
 }
 const idx = id => doc.bs.findIndex(b => b.id === id);
 function verschiebe(id, d) { const i = idx(id), j = i + d; if (i < 0 || j < 0 || j >= doc.bs.length) return; merken(); [doc.bs[i], doc.bs[j]] = [doc.bs[j], doc.bs[i]]; geaendert(false); }
+function entferneMehr() {
+  if (!mehr?.bs.size) return; merken();
+  doc.bs = doc.bs.filter(b => !mehr.bs.has(b.id)); if (mehr.bs.has(wahl)) wahl = null; mehr = null; textZiel = null; geaendert(true); zeigeEig();
+}
 function dupliziere(id) { const i = idx(id); if (i < 0) return; const b = JSON.parse(JSON.stringify(doc.bs[i])); b.id = uid(); delete b.ref; einfuegen(b, i + 1); }
 function entferne(id) { const i = idx(id); if (i < 0) return; merken(); doc.bs.splice(i, 1); wahl = doc.bs[Math.min(i, doc.bs.length - 1)]?.id || null; geaendert(true); }
 
@@ -280,12 +286,12 @@ function baueBand() {
         ? `<div class="ab-f reihe"><label>Größe (pt)</label><div class="ab-zahl"><button data-band="gr:-">−</button><input type="number" id="abBausteinGr" value="${gr}" step=".5" min="6" max="40"><button data-band="gr:+">+</button></div></div>`
         : F([{ t: "zahl", k: "groesse", l: "Größe (pt)", min: 9, max: 28, step: .5 }], "bs")}</div>`)
       + G("Format", `<div class="ab-spalte"><div class="ab-fmt">${fk("b", "Fett (Strg+B)", "<b>F</b>")}${fk("i", "Kursiv (Strg+I)", "<i>K</i>")}${fk("u", "Unterstrichen (Strg+U)", "<u>U</u>")}${fk("m", "Markieren", '<span class="mk">M</span>')}</div>
-        <div class="ab-fmt"><button class="ab-farbknopf ${aus}" data-band="farbe" data-tip="Schriftfarbe"><span style="--f:${st.farbe || "#16202b"}">A</span>${IC.pfeil}</button><button class="ab-fk ${aus}" data-fmt="weg" data-tip="Formatierung zurücksetzen">${IC.leeren}</button></div></div>`)
+        <div class="ab-fmt"><button class="ab-farbknopf ${aus}" data-band="farbe" data-tip="Schriftfarbe"><span style="--f:${st.farbe || "#16202b"}">A</span>${IC.pfeil}</button><button class="ab-fk ${aus}" data-fmt="weg" data-tip="Formatierung zurücksetzen">${IC.leeren}</button><span class="ab-fmt-trenn"></span><button class="ab-fk" data-band="alles" data-tip="Alles markieren (Strg+A)">${IC.alle}</button><button class="ab-fk ${mehrModus ? "an" : ""}" data-band="mehrfach" data-tip="Mehrere markieren (Umschalt+Klick)">${IC.mehrfach}</button></div></div>`)
       + G("Lineatur", `<button class="ab-gross ab-lin-gross" data-band="lineatur">${linBild(s.lin || "2")}<span>${/^\d$/.test(s.lin || "2") ? "Lineatur " : ""}${esc(LIN_KURZ[s.lin || "2"] || "")}${IC.pfeil}</span></button><div class="ab-lin-info">${linMassText(s)}</div>`)
       + G("Kopf", `<div class="ab-spalte ab-kopf-gruppe">${F([{ t: "text", k: "titel", platzhalter: "Überschrift" }, { t: "mehr", k: "kopf", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] }], "bk")}</div>`)
       + G("Klassenstufe", `<div class="ab-spalte">${F([{ t: "wahl", k: "klasse", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" }], "bc")}${s.klasse ? `<button class="ab-link" data-a="klasseAlle">Auf alle Bausteine anwenden</button>` : ""}</div>`)
       + G("Aufgaben", `<div class="ab-spalte">${schalt(`data-band="nummern"`, IC.nummer, "Nummerieren", s.nummern)}${schalt(`data-band="loes"`, IC.auge, "Lösungen zeigen", zeigeLoes)}</div>`)
-      + G("Exportieren", gross(`data-band="pdf"`, IC.pdf, "PDF", false, true) + gross(`data-band="word"`, IC.word, "Word", false, true) + gross(`data-band="druck"`, IC.druck, "Drucken", false, true));
+      + G("Exportieren", gross(`data-band="pdf"`, IC.pdf, "PDF", false, true) + gross(`data-band="word"`, IC.word, "Word", false, true) + gross(`data-band="druck"`, IC.druck, "Drucken", false, true), "ab-g-export");
   } else if (reiter === "einfuegen") {
     const typ = (t, ic, l) => B[t] ? `<button class="ab-gross" data-typ="${t}">${ic}<span>${l}</span></button>` : "";
     const kats = KAT.map(([k, n]) => [k, n, Object.values(B).filter(d => d.kat === k && !d.versteckt)]).filter(g => g[2].length && g[0] !== "text");
@@ -293,7 +299,7 @@ function baueBand() {
     h = G("Text und Gestaltung", typ("ueberschrift", IC.ueberschrift, "Überschrift") + typ("text", IC.text, "Text") + typ("kasten", IC.kategorie, "Merkkasten") + typ("tabelle", IC.tabelle, "Tabelle") + gross(`data-band="kat:text"`, IC.alle, "Mehr", false, true))
       + G("Bilder", typ("bild", IC.bild, "Bild"))
       + G("Bausteine", kats.map(([k, n, ds]) => gross(`data-band="kat:${k}"`, KIC[k] || IC.kategorie, esc(n.replace("Rätsel und Quiz", "Rätsel").replace("Sachunterricht", "Sache")), false, true)).join(""))
-      + G("Gliedern", typ("linie", '<svg viewBox="0 0 24 24"><path d="M3 12h18"/></svg>', "Trennlinie") + typ("abstand", '<svg viewBox="0 0 24 24"><path d="M12 4v16M8 8l4-4 4 4M8 16l4 4 4-4"/></svg>', "Abstand") + typ("umbruch", IC.umbruch, "Seitenumbruch"));
+      + G("Gliedern", typ("linie", '<svg viewBox="0 0 24 24"><path d="M3 12h18"/></svg>', "Trennlinie") + typ("abstand", '<svg viewBox="0 0 24 24"><path d="M12 4v16M8 8l4-4 4 4M8 16l4 4 4-4"/></svg>', "Abstand") + typ("umbruch", IC.umbruch, "Seitenumbruch"), "ab-g-export");
   } else if (reiter === "seite") {
     h = G("Format", gross(`data-band="format:hoch"`, IC.hochf, "Hoch", (s.format || "hoch") === "hoch") + gross(`data-band="format:quer"`, IC.querf, "Quer", s.format === "quer"))
       + G("Seitenrand", `<div class="ab-spalte">${F([{ t: "zahl", k: "rand", l: "Rand (mm)", min: 6, max: 30 }], "br")}${schalt(`data-band="seitenzahl"`, IC.seitenzahl, "Seitenzahlen", s.seitenzahl)}</div>`)
@@ -304,7 +310,7 @@ function baueBand() {
     h = G("Silbenhilfe", `<div class="ab-spalte">${F([{ t: "mehr", k: "lh", o: [["boegen", "Silbenbögen"], ["farbe", "Silben farbig"], ["trenn", "Silbenpunkte"]] }], "bl")}${lhAn ? F([{ t: "wahl", k: "lhAb", l: "Ab", o: [["1", "1 Silbe"], ["2", "2 Silben"], ["3", "3 Silben"]], std: "2" }], "ba") : ""}</div>`)
       + G("Vokale", F([{ t: "wahl", k: "lhVokale", o: [["aus", "Aus"], ["punkt", "Punkt"], ["rot", "Rot"], ["rotblau", "Rot/blau"]], std: "aus" }], "bv"))
       + G("Gilt für", F([{ t: "mehr", k: "lh", o: [["anw", "Auch Anweisungen"]] }], "bw"))
-      + G("Fassung", `<button class="ab-gross" data-a="lhKopie">${IC.kopie}<span>Mit Lesehilfe als neues Blatt</span></button>`);
+      + G("Fassungen", `<button class="ab-gross" data-band="fassungen">${IC.sterne}<span>Leicht · Mittel · Knifflig${IC.pfeil}</span></button><button class="ab-gross" data-a="lhKopie">${IC.kopie}<span>Mit Lesehilfe als neues Blatt</span></button>`);
   } else if (reiter === "ansicht") {
     const pz = Math.round(kBerechnen() / MM_PX * 100);
     h = G("Zoom", `<button class="ab-ik" data-band="zoom:-" data-tip="Verkleinern">${IC.lupeKlein}</button><span class="ab-zoomwert">${pz} %</span><button class="ab-ik" data-band="zoom:+" data-tip="Vergrößern">${IC.lupe}</button>`
@@ -313,6 +319,9 @@ function baueBand() {
       + G("Lösungen", schalt(`data-band="loes"`, IC.auge, "Lösungen zeigen", zeigeLoes));
   }
   band.innerHTML = h;
+  // zu schmal: erst Zusatzinfos, dann Breiten, dann Doppeltes (Export steht auch unter Datei) ausblenden – nie seitlich scrollen
+  band.classList.remove("e1", "e2", "e3", "e4");
+  if (!istHandy()) for (const e of ["e1", "e2", "e3", "e4"]) { if (band.scrollWidth <= band.clientWidth + 1) break; band.classList.add(e); }
   bindeFelder(band, s, false);
 }
 /* Kontext-Reiter: Einstellungen des gewählten Bausteins */
@@ -399,9 +408,23 @@ function bandAktion(a, el) {
     const k = a.slice(4), n = KAT.find(x => x[0] === k)?.[1] || "";
     katPopup(el, [[n, Object.values(B).filter(d => d.kat === k && !d.versteckt).map(d => [d.typ, d.name])]], "", typ => einfuegen(neuerBaustein(typ)), { flach: true, links: true });
   }
+  else if (a === "fassungen") {
+    const mit = doc.bs.filter(b => B[b.typ]?.stufen).length, wahlF = new Set(["leicht", "mittel", "knifflig"]);
+    const ST = [["leicht", 1, "Leicht"], ["mittel", 2, "Mittel"], ["knifflig", 3, "Knifflig"]];
+    bandPopup(el, a, () => mit ? `<div class="ab-fass">${ST.map(([v, n, l]) => `<button class="ab-fass-z ${wahlF.has(v) ? "an" : ""}" data-v="${v}"><i></i><span class="ab-fass-st">${"★".repeat(n)}</span>${l}</button>`).join("")}
+        <div class="ab-fass-info">${mit} von ${doc.bs.length} Bausteinen passen sich an</div><button class="knopf ab-fass-los" ${wahlF.size ? "" : "disabled"}>${wahlF.size === 1 ? "Blatt" : wahlF.size + " Blätter"} erstellen</button></div>`
+      : `<div class="ab-fass"><div class="ab-fass-info">Auf diesem Blatt hat kein Baustein Schwierigkeitsstufen.</div></div>`,
+      pop => pop.onclick = async e => {
+        const z = e.target.closest(".ab-fass-z"); if (z) { wahlF.has(z.dataset.v) ? wahlF.delete(z.dataset.v) : wahlF.add(z.dataset.v); bandPop?.neu(); return; }
+        if (!e.target.closest(".ab-fass-los") || !wahlF.size) return;
+        bandPop?.zu(); const n = await fassungen(ST.map(x => x[0]).filter(v => wahlF.has(v))); meldung(n === 1 ? "Fassung angelegt" : n + " Fassungen angelegt"); dateiZeigen("blaetter");
+      }, "ab-fasspop");
+  }
   else if (a === "pdf") ausgabeMenue(el, art => exportieren("pdf", art));
   else if (a === "word") ausgabeMenue(el, art => exportieren("word", art));
   else if (a === "druck") ausgabeMenue(el, drucken);
+  else if (a === "alles") allesMarkieren();
+  else if (a === "mehrfach") { mehrModus = !mehrModus; el.classList.toggle("an", mehrModus); if (!mehrModus) mehrAus(); else if (!istHandy()) meldung("Antippen markiert mehrere"); }
   else if (a === "loes") { zeigeLoes = !zeigeLoes; leisteZustand(); zeichne(); }
   else if (a === "nummern" || a === "seitenzahl" || a === "loch") setzeS(a, !s[a]);
   else if (a.startsWith("format:")) setzeS("format", a.slice(7));
@@ -412,6 +435,25 @@ function bandAktion(a, el) {
     zoom = v === "+" ? Math.min(3, Math.round(jetzt * 10 + 1) / 10) : v === "-" ? Math.max(.4, Math.round(jetzt * 10 - 1) / 10) : +v;
     lsSet("abZoom", zoom); zeichne(); baueBand();
   }
+}
+/* Differenzierte Fassungen: jede Stufe als eigenes Blatt im selben Ordner */
+async function fassungen(stufen) {
+  const basis = (doc.name || "Arbeitsblatt").replace(/\s*\((leicht|mittel|knifflig)\)$/i, ""), ordner = (doc.s.ordner || "").trim() || basis;
+  const NAME = { leicht: "leicht", mittel: "mittel", knifflig: "knifflig" }, NIV = { leicht: 1, mittel: 2, knifflig: 3 };
+  for (const v of stufen) {
+    const n = JSON.parse(JSON.stringify(doc)); delete n.id; delete n.quelle;
+    n.name = `${basis} (${NAME[v]})`; n.s.ordner = ordner; n.s.fassung = v;
+    for (const b of n.bs) {
+      const def = B[b.typ]; b.id = uid();
+      if (!def?.stufen?.[v]) continue;
+      Object.assign(b, JSON.parse(JSON.stringify(def.stufen[v]))); b.stufe = v; b.niveau = NIV[v]; delete b.tx;
+      def.gen?.(b);
+    }
+    await ABSpeicher.neu(n);
+  }
+  if (!(doc.s.ordner || "").trim()) { doc.s.ordner = ordner; ABSpeicher.speichere(doc); }
+  ABSpeicher.setze(doc.id);
+  return stufen.length;
 }
 /* Blätter-Auswahl am Namen */
 function blaetterMenue(knopf) {
@@ -465,7 +507,7 @@ function zeichne() {
     }).join("")}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
-  inlinePos(); elPos();
+  inlinePos(); elPos(); mehrMarken();
   fmtZustand();
 }
 /* Formatknöpfe im Menüband an die aktuelle Auswahl anpassen (ohne das Band neu zu bauen) */
@@ -704,7 +746,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
           <div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div></div>`;
       }
       case "raster": return rasterFeld(d, f);
-      case "stufe": return `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg" data-stufe>${[["leicht", "Leicht", "★"], ["mittel", "Mittel", "★★"], ["knifflig", "Knifflig", "★★★"]].map(([v, n, st]) => `<button data-v="${v}" class="${d.stufe === v ? "an" : ""}">${n}<small>${st}</small></button>`).join("")}</div></div>`;
+      case "stufe": return `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg" data-stufe>${[["leicht", "Leicht", "★"], ["mittel", "Mittel", "★★"], ["knifflig", "Knifflig", "★★★"]].map(([v, n, st]) => `<button data-v="${v}" data-tip="${n}" class="${d.stufe === v ? "an" : ""}"><span class="n">${n}</span><small>${st}</small></button>`).join("")}</div></div>`;
       case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}">${esc(n)}${IC.pfeil}</button></div>`; }
       case "suche": return `<div class="ab-f ab-suche-f"><label>${esc(f.l)}</label><input type="search" data-suche placeholder="Aufgaben im Portal suchen"><div class="ab-suchliste"></div></div>`;
       case "eigen": return `<div class="ab-f">${lab}${f.html(d)}</div>`;
@@ -923,7 +965,61 @@ function txAufraeumen(b) {
   if (b.tx && !Object.keys(b.tx).length) delete b.tx;
 }
 /* Ziele für die Formatierung: Wort, ganze Textzone oder alle Texte des Bausteins */
+/* Mehrfachauswahl: Umschalt/Strg+Klick sammelt Wörter, Zahlen oder ganze Bausteine; Strg+A nimmt alles */
+let mehr = null, mehrModus = false;
+const mehrLeer = () => !mehr || (!mehr.bs.size && !mehr.tx.size);
+function mehrStart() {
+  if (mehr) return;
+  mehr = { bs: new Set(), tx: new Map() };
+  if (textZiel?.n != null) mehr.tx.set(textZiel.id + ":" + textZiel.n, { id: textZiel.id, n: textZiel.n });
+  else if (textZiel?.zone == null && wahl && wahl !== "#kopf") mehr.bs.add(wahl);
+}
+function mehrUmschalten(id, n) {
+  mehrStart();
+  if (n == null) { mehr.bs.has(id) ? mehr.bs.delete(id) : mehr.bs.add(id); for (const k of [...mehr.tx.keys()]) if (k.startsWith(id + ":")) mehr.tx.delete(k); }
+  else if (mehr.bs.has(id)) { // aus einem ganz gewählten Baustein ein Element herausnehmen
+    mehr.bs.delete(id); const st = stueckVon(id);
+    (st?.r.tx.info || []).forEach((x, i) => { if (x && i !== n) mehr.tx.set(id + ":" + i, { id, n: i }); });
+  } else { const k = id + ":" + n; mehr.tx.has(k) ? mehr.tx.delete(k) : mehr.tx.set(k, { id, n }); }
+  if (mehrLeer()) mehr = null;
+  textZiel = null; mehrMarken(); fmtZustand();
+}
+function mehrAus() { if (!mehr) return; mehr = null; mehrMarken(); fmtZustand(); }
+function allesMarkieren() {
+  inlineZu(); elementZu(true); textZiel = null;
+  mehr = { bs: new Set(doc.bs.filter(b => stueckVon(b.id)).map(b => b.id)), tx: new Map() };
+  if (mehrLeer()) { mehr = null; return; }
+  if (reiter !== "start" || kontextReiter) reiterWechseln("start"); else baueBand();
+  mehrMarken(); fmtZustand();
+}
+function mehrMarken() {
+  $$(".ab-mehr").forEach(x => x.remove());
+  $$(".ab-bs.mit").forEach(x => x.classList.remove("mit"));
+  if (!mehr) return;
+  for (const id of mehr.bs) $$(`.ab-bs[data-id="${CSS.escape(id)}"]`).forEach(el => el.classList.add("mit"));
+  const m = $("#abMitte");
+  for (const [key, t] of mehr.tx) {
+    const el = $(`#abSeiten text[data-b="${CSS.escape(t.id)}"][data-ti="${t.n}"]`);
+    if (!el) { mehr.tx.delete(key); continue; }
+    const p = rechteckIn(el.getBoundingClientRect()), d = document.createElement("div");
+    d.className = "ab-mehr"; Object.assign(d.style, { left: p.left - 2 + "px", top: p.top - 1 + "px", width: p.width + 4 + "px", height: p.height + 2 + "px" });
+    m.appendChild(d);
+  }
+}
 function formatZiele() {
+  if (mehr) {
+    const gr = new Map();
+    for (const id of mehr.bs) { const st = stueckVon(id), b = doc.bs.find(x => x.id === id); if (st && b) gr.set(id, { b, info: st.r.tx.info, ns: st.r.tx.info.map((x, n) => x ? n : -1).filter(n => n >= 0) }); }
+    for (const { id, n } of mehr.tx.values()) {
+      if (mehr.bs.has(id)) continue;
+      const st = stueckVon(id), b = doc.bs.find(x => x.id === id); if (!st || !b || !st.r.tx.info[n]) continue;
+      if (!gr.has(id)) gr.set(id, { b, info: st.r.tx.info, ns: [] }); gr.get(id).ns.push(n);
+    }
+    const l = [...gr.values()].filter(g => g.ns.length); return l.length ? l : null;
+  }
+  const z = formatZiel1(); return z && z.ns.length ? [z] : null;
+}
+function formatZiel1() {
   const id = textZiel?.id || (wahl && wahl !== "#kopf" ? wahl : null); if (!id) return null;
   const b = doc.bs.find(x => x.id === id), st = stueckVon(id); if (!b || !st) return null;
   const info = st.r.tx.info; let ns;
@@ -936,26 +1032,30 @@ function formatZiele() {
 }
 const FARBEN = [["", "Automatisch", "#16202b"], ["#d22f27", "Rot", "#d22f27"], ["#2d6cdf", "Blau", "#2d6cdf"], ["#23935a", "Grün", "#23935a"], ["#e07b00", "Orange", "#e07b00"], ["#8a5cc7", "Lila", "#8a5cc7"], ["#8a939d", "Grau", "#8a939d"]];
 function formatStatus() {
-  const z = formatZiele(); if (!z || !z.ns.length) return null;
-  const alle = k => z.ns.every(n => z.info[n][k]);
-  const f = z.ns.map(n => z.info[n].farbe); return { b: alle("b"), i: alle("i"), u: alle("u"), m: alle("m"), farbe: f.every(x => x === f[0]) ? f[0] : null };
+  const zs = formatZiele(); if (!zs) return null;
+  const el = zs.flatMap(z => z.ns.map(n => z.info[n]));
+  const alle = k => el.every(x => x[k]);
+  const f = el.map(x => x.farbe); return { b: alle("b"), i: alle("i"), u: alle("u"), m: alle("m"), farbe: f.every(x => x === f[0]) ? f[0] : null };
 }
 function formatAnwenden(cmd, wert) {
   // in einem offenen Textfeld wirkt Fett/Kursiv/… auf die markierte Stelle
   const ce = document.activeElement?.closest?.(".ab-inline .ab-ce");
   if (ce && ["b", "i", "u", "m"].includes(cmd) && !getSelection().isCollapsed) { richBefehl(cmd); richZustand(); ce.dispatchEvent(new Event("input")); return; }
   elementZu(true);
-  const z = formatZiele(); if (!z || !z.ns.length) return;
-  merken(); z.b.tx ||= {};
+  const zs = formatZiele(); if (!zs) return;
+  merken();
   const st = formatStatus();
-  for (const n of z.ns) {
-    const orig = z.info[n].t, v = z.b.tx[n]?.o === orig ? { ...z.b.tx[n] } : { o: orig };
-    if (cmd === "weg") { for (const k of ["b", "i", "u", "m", "farbe"]) delete v[k]; }
-    else if (cmd === "farbe") { if (wert) v.farbe = wert; else delete v.farbe; }
-    else v[cmd] = !st[cmd];
-    z.b.tx[n] = v;
+  for (const z of zs) {
+    z.b.tx ||= {};
+    for (const n of z.ns) {
+      const orig = z.info[n].t, v = z.b.tx[n]?.o === orig ? { ...z.b.tx[n] } : { o: orig };
+      if (cmd === "weg") { for (const k of ["b", "i", "u", "m", "farbe"]) delete v[k]; }
+      else if (cmd === "farbe") { if (wert) v.farbe = wert; else delete v.farbe; }
+      else v[cmd] = !st[cmd];
+      z.b.tx[n] = v;
+    }
+    txAufraeumen(z.b);
   }
-  txAufraeumen(z.b);
   geaendert(true);
 }
 /* Rechtsklick: Menü wie in Word */
@@ -968,21 +1068,27 @@ function kontextMenue(ev) {
     const zEl = document.elementsFromPoint(ev.clientX, ev.clientY).find(x => x.classList?.contains("ab-zone") && x.closest(".ab-bs")?.dataset.id === id);
     const z = zEl ? stueckMitZone(id, +zEl.dataset.zi)?.z : null;
     const tr = z?.t === "text" ? null : textBei(id, ev.clientX, ev.clientY);
+    if (mehr && (mehr.bs.has(id) || (tr && mehr.tx.has(id + ":" + tr.n)))) { menueOeffnen(ev.clientX, ev.clientY, null, null, false, true); return; }
+    mehrAus();
     if (wahl !== id) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); }
     textZiel = z?.t === "text" ? { id, zone: +zEl.dataset.zi } : tr ? { id, n: tr.n } : { id };
     menueOeffnen(ev.clientX, ev.clientY, tr, z?.t === "text" ? +zEl.dataset.zi : null);
   } else menueOeffnen(ev.clientX, ev.clientY, null, null, true);
 }
-function menueOeffnen(x, y, tr, zone, imText) {
+function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
   $(".ab-pop")?.remove(); bandPop?.zu();
+  const nMehr = mehrfach ? (mehr.bs.size + [...mehr.tx.values()].filter(t => !mehr.bs.has(t.id)).length) : 0;
   const b = doc.bs.find(z => z.id === (textZiel?.id || wahl)), st = formatStatus() || {};
   const pop = document.createElement("div"); pop.className = "ab-pop ab-kmenue";
   const fk = (c, l, ic) => `<button class="fk ${st[c] ? "an" : ""}" data-fmt="${c}" data-tip="${l}">${ic}</button>`;
   pop.innerHTML = `<div class="ab-km-leiste">${fk("b", "Fett (Strg+B)", "<b>F</b>")}${fk("i", "Kursiv (Strg+I)", "<i>K</i>")}${fk("u", "Unterstrichen (Strg+U)", "<u>U</u>")}${fk("m", "Markieren", '<span class="mk">M</span>')}<span class="ab-km-trenn"></span>
       ${FARBEN.map(([v, n, c]) => `<button class="ab-km-farbe ${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" data-tip="${n}" style="--f:${c}"></button>`).join("")}</div>
-    ${imText ? "" : `<div class="ab-km-liste">
+    ${imText ? "" : mehrfach ? `<div class="ab-km-liste"><div class="ab-km-titel">${nMehr} ${mehr.bs.size && !mehr.tx.size ? (nMehr === 1 ? "Baustein" : "Bausteine") : "markiert"}</div>
+      <button data-km="weg">${IC.leeren}<span>Formatierung zurücksetzen</span></button><button data-km="alles">${IC.alle}<span>Alles markieren</span><kbd>Strg+A</kbd></button>
+      ${mehr.bs.size ? `<hr><button data-km="mloeschen" class="gefahr">${IC.muell}<span>${mehr.bs.size === 1 ? "Baustein" : mehr.bs.size + " Bausteine"} löschen</span><kbd>Entf</kbd></button>` : ""}</div>` : `<div class="ab-km-liste">
       ${tr ? (tr.info.sperre ? `<button disabled>${IC.text}<span>Text bearbeiten<small>${esc(tr.info.sperre)}</small></span></button>` : `<button data-km="bearbeiten">${IC.text}<span>Text bearbeiten</span></button>`) : zone != null ? `<button data-km="zone">${IC.text}<span>Text bearbeiten</span></button>` : ""}
       <button data-km="weg">${IC.leeren}<span>Formatierung zurücksetzen</span></button>
+      ${tr || zone != null ? `<button data-km="ganz">${IC.kategorie}<span>Ganzen Baustein markieren</span></button>` : ""}<button data-km="alles">${IC.alle}<span>Alles markieren</span><kbd>Strg+A</kbd></button>
       ${b?.tx && Object.values(b.tx).some(v => v.t != null) ? `<button data-km="texte">${IC.rueck}<span>Geänderte Texte zurücksetzen</span></button>` : ""}
       <hr><button data-km="kopie">${IC.kopie}<span>Duplizieren</span><kbd>Strg+D</kbd></button><button data-km="hoch">${IC.hoch}<span>Nach oben</span><kbd>Alt+↑</kbd></button><button data-km="runter">${IC.runter}<span>Nach unten</span><kbd>Alt+↓</kbd></button><button data-km="loeschen" class="gefahr">${IC.muell}<span>Löschen</span><kbd>Entf</kbd></button></div>`}`;
   document.body.appendChild(pop);
@@ -1002,6 +1108,9 @@ function menueOeffnen(x, y, tr, zone, imText) {
     if (km === "bearbeiten" && tr) { const neu = textBei(id, tr.rect.left + tr.rect.width / 2, tr.rect.top + tr.rect.height / 2) || tr; elementDirekt(id, neu); }
     else if (km === "zone") zoneOeffnen(id, zone, { x, y });
     else if (km === "weg") formatAnwenden("weg");
+    else if (km === "ganz") { textZiel = null; mehr = { bs: new Set([id]), tx: new Map() }; mehrMarken(); fmtZustand(); }
+    else if (km === "alles") allesMarkieren();
+    else if (km === "mloeschen") entferneMehr();
     else if (km === "texte") { merken(); for (const v of Object.values(b.tx)) delete v.t; txAufraeumen(b); geaendert(true); }
     else if (km === "kopie") dupliziere(id); else if (km === "hoch") verschiebe(id, -1); else if (km === "runter") verschiebe(id, 1); else if (km === "loeschen") entferne(id);
   };
@@ -1407,6 +1516,15 @@ function binden() {
     const bs = e.target.closest(".ab-bs");
     if (bs) {
       const id = bs.dataset.id, zEl = e.target.closest(".ab-zone"), zi = zEl ? +zEl.dataset.zi : -1, pt = { x: e.clientX, y: e.clientY };
+      if ((e.shiftKey || e.ctrlKey || e.metaKey || mehrModus) && e.button === 0 && !bs.classList.contains("umbruch")) {
+        e.preventDefault(); inlineZu(); elementZu(true);
+        const z = zi >= 0 ? stueckMitZone(id, zi)?.z : null, tr = z && z.t !== "feld" ? null : textBei(id, pt.x, pt.y);
+        mehrStart();
+        if (wahl !== id || wahlFrei) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); }
+        if (reiter !== "start" || kontextReiter) reiterWechseln("start");
+        mehrUmschalten(id, tr ? tr.n : null); return;
+      }
+      if (e.button === 0) mehrAus();
       ziehStart(e, { id, klick: () => {
         // Treffer bestimmen, bevor sich durch die Auswahl das Layout verschiebt
         const z = zi >= 0 ? stueckMitZone(id, zi)?.z : null;
@@ -1420,7 +1538,7 @@ function binden() {
       } });
       return;
     }
-    if (e.target.closest(".ab-seite") || e.target === seiten || e.target.id === "abMitte") { if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }
+    if (e.target.closest(".ab-seite") || e.target === seiten || e.target.id === "abMitte") { mehrAus(); if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }
   });
   seiten.addEventListener("contextmenu", kontextMenue);
   $("#abEditor").addEventListener("transitionend", e => { if (e.target.id === "abEditor") { inlinePos(); elPos(); } });
@@ -1462,12 +1580,14 @@ function tasten(e) {
   }
   if (strg && !imFeld && (e.key.toLowerCase() === "z" && !e.shiftKey)) { e.preventDefault(); e.stopImmediatePropagation(); rueck(); return; }
   if (strg && !imFeld && (e.key.toLowerCase() === "y" || (e.key.toLowerCase() === "z" && e.shiftKey))) { e.preventDefault(); e.stopImmediatePropagation(); vor(); return; }
-  if (e.key === "Escape") { if (imFeld) { e.target.blur(); e.stopImmediatePropagation(); return; } if (wahl || wahlFrei) { e.stopImmediatePropagation(); wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } return; }
+  if (e.key === "Escape") { if (imFeld) { e.target.blur(); e.stopImmediatePropagation(); return; } if (mehr) { e.stopImmediatePropagation(); mehrAus(); return; } if (wahl || wahlFrei) { e.stopImmediatePropagation(); wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } return; }
   if (imFeld) return;
   if (wahl === "#kopf") {
     if (e.key === "Delete" || e.key === "Backspace") { e.preventDefault(); e.stopImmediatePropagation(); kopfAktion("weg"); return; }
     if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); e.stopImmediatePropagation(); kopfAktion(e.key === "ArrowDown" ? "runter" : "hoch", e.shiftKey ? 5 : 1); return; }
   }
+  if (strg && e.key.toLowerCase() === "a" && !e.altKey) { e.preventDefault(); e.stopImmediatePropagation(); allesMarkieren(); return; }
+  if ((e.key === "Delete" || e.key === "Backspace") && mehr?.bs.size) { e.preventDefault(); e.stopImmediatePropagation(); entferneMehr(); return; }
   if ((e.key === "Delete" || e.key === "Backspace") && (wahl || wahlFrei)) { e.preventDefault(); e.stopImmediatePropagation(); if (wahl) entferne(wahl); else { merken(); doc.frei = doc.frei.filter(x => x.id !== wahlFrei); wahlFrei = null; geaendert(true); } return; }
   if (strg && !e.altKey && { b: 1, i: 1, u: 1 }[e.key.toLowerCase()] && formatZiele()) { e.preventDefault(); e.stopImmediatePropagation(); formatAnwenden(e.key.toLowerCase()); return; }
   if (strg && e.key.toLowerCase() === "d" && wahl) { e.preventDefault(); e.stopImmediatePropagation(); dupliziere(wahl); return; }
