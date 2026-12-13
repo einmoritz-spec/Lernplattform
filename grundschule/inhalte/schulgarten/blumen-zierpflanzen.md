@@ -2,87 +2,144 @@
 titel: Blumen und Zierpflanzen
 bereich: gestalten
 klassen: 1, 2, 3, 4
-kurz: Sommerblumen, Zwiebelblumen, Stauden und Zimmerpflanzen – schön und nützlich.
+kurz: Blumenbeete und Rabatten planen: Sommerblumen, Zweijährige, Stauden und Zwiebelpflanzen für Insekten und Schule.
 lehrplan: th26-sg-2, th26-sg-4, th10-sg-6
 bild: schulgarten/blumen.svg
 laender: th
-schlagworte: Blumen, Zierpflanzen, Sommerblumen, einjährig, zweijährig, Staude, Zwiebel, Tulpe, Narzisse, Krokus, Sonnenblume, Ringelblume, Kapuzinerkresse, Zimmerpflanzen, Blumenzwiebeln stecken, Blühstreifen
+buch: lkb 54, 109–115 | mat 1.13
+schlagworte: Blumen, Zierpflanzen, Rabatte, Sommerblumen, einjährig, zweijährig, Staude, Zwiebel, Knolle, Tulpe, Narzisse, Krokus, Dahlie, Sonnenblume, Ringelblume, Kapuzinerkresse, Löwenmäulchen, Tastpflanze, Duftpflanze, Trockenblume, Schnittblume, ungefüllt, Vorkultur, Samentüte
 ---
 ## Sachinfo
-### Lebensdauer
-- **Einjährige Sommerblumen** keimen, blühen und sterben in einem Jahr: Sonnenblume, Ringelblume, Kapuzinerkresse, Kornblume, Tagetes, Zinnie, Löwenmäulchen.
-- **Zweijährige** bilden im ersten Jahr Blätter, im zweiten Jahr Blüten: Stiefmütterchen, Vergissmeinnicht, Stockrose, Fingerhut (giftig!).
-- **Stauden** (mehrjährig) treiben jedes Jahr aus der Wurzel neu aus: Lavendel, Katzenminze, Sonnenhut, Phlox, Rittersporn, Margerite.
-- **Zwiebel- und Knollenblumen** speichern Nährstoffe in der Zwiebel: Tulpe, Narzisse, Krokus, Hyazinthe, Schneeglöckchen. Sie werden im **Herbst** gesteckt und blühen im Frühling.
-- **Sträucher:** Flieder, Forsythie, Rose.
+### Blumenbeete und Rabatten [[lkb 109]]
+Wie in alten Bauerngärten blühen im Schulgarten vielgestaltige **Sommerblumen und Stauden** die ganze Saison hindurch. Sie stehen in Zierpflanzenbeeten oder umranden als **Rabatten** die Nutzpflanzenbeete.
+- Die Vielfalt der Pflanzen lockt eine Vielfalt von Tieren an: Blüten sind **Nahrungsquelle für Bestäuber**.
+- Rabattenpflanzen, die bestimmte Schädlinge anlocken, **lenken** diese von den Nutzpflanzenbeeten **ab**.
+- Bei der Bepflanzung berücksichtigt man **Blütenfarbe, Blütezeit, Wuchshöhe** und die **Lebensdauer** der Pflanzen, denn manche müssen jedes Jahr neu ausgesät werden.
 
-### Blüten und Insekten
-Gefüllte Blüten (viele Blütenblätter) bieten **kaum Nektar oder Pollen**; **ungefüllte** (einfache) Blüten sind für Bienen und Schmetterlinge wertvoll. Gute Pflanzen: Lavendel, Borretsch, Phacelia, Malve, Sonnenhut, Kornblume, Natternkopf, Wilde Möhre.
+### Ungefüllt und besonders [[lkb 111]]
+Im naturnahen Garten bevorzugt man **ungefüllte Sorten**, da **gefüllte keinen Pollen** für Insekten bereithalten. Für den Schulgarten zählen auch Auffälligkeiten und Besonderheiten:
+- **Maskenblumen** wie das Löwenmäulchen: Beim seitlichen Zusammendrücken öffnet es sein „Mäulchen“.
+- **Essbare Blüten** wie die Kapuzinerkresse.
+- **Blüten für Salben** und Ähnliches, z. B. Ringelblumen.
+- **Trockenblumen** für dekorative Sträuße, z. B. Strandflieder oder Strohblumen.
+- **Tast- oder Duftpflanzen**, z. B. Woll-Ziest und Muskateller-Salbei.
+- Pflanzen mit **interessanten Namen** wie „Jungfer im Grünen“ oder Indianernessel.
 
-### Essbare und giftige Blumen
-**Essbare Blüten:** Kapuzinerkresse, Ringelblume, Borretsch, Gänseblümchen, Veilchen – nur sicher bestimmte, nicht gespritzte Pflanzen. **Giftig:** Fingerhut, Eisenhut, Rittersporn, Maiglöckchen, Goldregen, Eibe – **nicht essen**, nach Kontakt Hände waschen.
+### Einjährige Sommerblumen [[lkb 111–113]]
+Sie durchlaufen **Keimung, Blüte und Samenbildung innerhalb eines Gartenjahres** und sterben dann ab. Sie müssen jedes Jahr neu ausgesät werden, es sei denn, sie vermehren sich selbst wie die Ringelblumen.
+- Im Jahreslauf kann man den **Entwicklungszyklus** verfolgen, im Herbst Samen sammeln, trocknen und im Frühjahr wieder aussäen. Übrige Samen kann man in **selbst gestalteten Samentüten** aufbewahren, verkaufen oder verschenken. [[mat 1.13]]
+- Viele sind **kälteempfindlich** und stammen aus wärmeren Regionen: Im **März** legt man eine **Vorkultur** im Gewächshaus oder auf der sonnigen Fensterbank an. **Mitte Mai** kommen sie ins Beet und blühen noch vor den Sommerferien.
+- Sie bevorzugen meist einen sonnigen, nährstoffreichen Standort. Werden **abgeblühte Teile entfernt**, bilden sie neue Blüten.
 
-### Zimmerpflanzen
-Auch drinnen lässt sich gärtnern: Grünlilie (bildet Kindel), Efeutute, Zimmerlinde, Usambaraveilchen, Geldbaum, Aloe, Kakteen. Pflege: **Licht**, **Wasser nach Bedarf (Fingerprobe)** – nicht zu viel gießen, Staunässe lässt Wurzeln faulen –, Blätter abstauben, **umtopfen**. Pflanzen verbessern das Raumklima, ersetzen aber nicht das Lüften.
+### Zweijährige [[lkb 113]]
+Sie werden **im Sommer ausgesät** und überwintern als **Rosette**. Erst im **zweiten Jahr** entwickelt sich der Blütenstand. Nach der Samenreife sterben sie ab. Sät man sie jährlich aus, hat man immer Pflanzen im Rosetten- und im blühenden Stadium. Entfernt man abgeblühte Teile, bilden sie neue Blüten.
 
-### Schnittblumen und Sträuße
-Wasserwechsel, Stiele schräg anschneiden, Blätter unter Wasser entfernen. Blumen verbinden mit **Festen** (Muttertag, Ostern, Erntedank), **Farben** und **Bedeutungen**.
+### Stauden [[lkb 113]]
+Stauden wachsen **jahrelang am gleichen Standort**. Auch hier regt das Entfernen verwelkter Blüten eine Nachblüte an.
+- Viele kann man im Winter **handbreit über dem Boden zurückschneiden**, sie treiben im Frühjahr neu aus. Im naturnahen Garten lässt man **einige als Überwinterungsort für Insekten** stehen und schneidet sie erst im Frühjahr.
+- Lässt die Wuchskraft nach, wechselt man den Standort. Gelegentlich kann man Stauden **teilen**, das fördert den Wuchs.
+
+### Zwiebeln und Knollen [[lkb 113–114]]
+Manche Pflanzen besitzen **Speicherorgane** wie Zwiebeln oder Knollen, mit denen sie im Boden überwintern. Damit die **Frühblüher** früh blühen und eine erste Nahrungsquelle für Insekten darstellen, werden sie schon **im Herbst** in die Erde gesteckt.
+- **Sommerblühende** Zwiebel- oder Knollenpflanzen wie **Dahlien** überstehen den Winter im Freiland nicht. Sie werden **Anfang Mai gepflanzt**, vorher einige Stunden in Wasser gelegt, nach dem Abblühen im Herbst **ausgegraben** und an einem kühlen, aber frostfreien Ort aufbewahrt. Dahlien sind hervorragende Schnittblumen.
+- Winterharte Zwiebelpflanzen mit Pflanzzeit September bis Dezember: Armenische Traubenhyazinthe, Märzenbecher, Kaiserkrone, Frühlings-Krokus, Gelbe Narzisse (Osterglocke), Kleines Schneeglöckchen und Gesners Tulpe (Tab. 24).
+
+### Frühblüher vermehren [[lkb 54]]
+Die meisten Frühblüher wie Tulpen, Narzissen oder Traubenhyazinthen lassen sich vermehren: Nach der Blüte, wenn die Blätter gelblich oder welk sind, werden die Pflanzen ausgegraben. Man findet große **Ersatzzwiebeln** und kleine **Brutzwiebeln**. Am besten pflanzt man sie gleich wieder in verbesserte, mit Kompost versetzte und gedüngte Erde, oder hebt sie bis zum Herbst auf. Aus kleinen Brutzwiebeln werden meist erst nach mehr als 3 Jahren wieder große blühende Pflanzen. Nur Tulpen aus Brut- oder Tochterzwiebeln haben die gleichen Eigenschaften wie die Mutterpflanze, aus Samen entstehen sehr unterschiedlich blühende Pflanzen.
+
+### Auswahl für den Schulgarten [[lkb 112–114]]
+Die Tabellen des Buches nennen für jede Gruppe geeignete Arten mit Farbe, Blühzeit, Höhe und Verwendung (Schnittblume, Duft-, Tast- oder Trockenblume).
+| Gruppe | Beispiele aus den Tabellen |
+|---|---|
+| Einjährig | Sonnenblume, Garten-Ringelblume, Kornblume, Zinnie, Garten-Löwenmaul, Große Kapuzinerkresse, Jungfer im Grünen |
+| Zweijährig | Bart-Nelke, Goldlack, Gewöhnliche Nachtkerze, Wald-Vergissmeinnicht, Muskateller-Salbei |
+| Staude | Gewöhnliche Akelei, Weicher Frauenmantel, Karthäuser-Nelke, Magerwiesen-Margerite, Roter Scheinsonnenhut, Woll-Ziest |
+| Zwiebel oder Knolle | Frühlings-Krokus, Gelbe Narzisse, Gesners Tulpe, Kleines Schneeglöckchen, Dahlie (sommerblühend) |
+Einige Stauden der Tabelle sind als **giftig** gekennzeichnet. Rosen und Zwergsträucher behandelt das Buch an dieser Stelle nicht.
 
 ## Typische Fehler
-- Tulpen im Frühling säen (die Zwiebeln werden im Herbst gesteckt).
-- Alle Blumen seien gut für Bienen.
+- Alle Sommerblumen seien winterhart. Viele sind kälteempfindlich und werden im März vorgezogen. [[lkb 112]]
+- Gefüllte Blüten seien besonders gut für Bienen. Sie haben keinen Pollen. [[lkb 111]]
+- Zweijährige blühten schon im ersten Jahr. [[lkb 113]]
+- Tulpen im Frühling stecken. Frühblüher kommen im Herbst in die Erde. [[lkb 113]]
+- Dahlienknollen könnten im Beet überwintern. [[lkb 114]]
+- Verblühte Blumen sollten am besten dranbleiben. Abgeblühte Teile entfernen, damit neue Blüten kommen. [[lkb 112–113]]
+- Alle Blumen seien gut für Bienen. [[ohne Beleg]]
 
 ## Für Kinder
-**Tulpenzwiebeln** stecken wir im Herbst in die Erde. Im Frühling blühen sie. **Sonnenblumen** säen wir im Frühling – im Sommer sind sie größer als wir!
+**Tulpenzwiebeln** stecken wir im Herbst in die Erde. Im Frühling blühen sie, und die Bienen finden dort als Erste Futter. **Sonnenblumen, Ringelblumen und Kornblumen** säen wir, im Sommer blühen sie, und im Herbst sammeln wir ihre **Samen** für das nächste Jahr. Blumen mit **einfachen Blüten** sind gut für Bienen. Manche Blüten kann man essen, andere sind giftig. **Wir essen nur, was ein Erwachsener sicher kennt.**
 
 ## Bilder
-![Sonnenblume und Tulpen](schulgarten/blumen.svg)
+![Blumen-Rabatte im Frühling](schulgarten/blumen/rabatte.png)
 
 ## Aufgaben
-- ★ Wann steckt man Tulpenzwiebeln? => im Herbst
-- ★ Nenne drei Frühlingsblumen. => z. B. Tulpe, Narzisse, Krokus, Schneeglöckchen
-- ★ Was ist in einer Blumenzwiebel gespeichert? => Nährstoffe (Vorrat) für das Austreiben
-- ★★ Was ist eine Staude? => Pflanze, die jedes Jahr aus der Wurzel neu wächst
-- ★★ Welche Blüten kann man essen? => z. B. Kapuzinerkresse, Ringelblume, Gänseblümchen
-- ★★ Eine Sonnenblume wächst in 10 Wochen von 5 cm auf 205 cm. Wie viel ist das pro Woche? => 20 cm pro Woche
-- ★★★ Warum sind ungefüllte Blüten besser für Bienen? => Sie haben Pollen und Nektar und sind leicht erreichbar.
-- ★★★ Warum faulen Zimmerpflanzen bei zu viel Wasser? => Die Wurzeln bekommen keine Luft (Staunässe).
+- ★ Wann steckt man Frühblüher wie Tulpen in die Erde? => im Herbst
+- ★ Nenne drei Sommerblumen. => z. B. Sonnenblume, Ringelblume, Kornblume, Zinnie
+- ★ Wann blühen Tulpen, die im Herbst gesteckt wurden? => im Frühling
+- ★★ Was ist eine einjährige Sommerblume? => Sie keimt, blüht und bildet Samen in einem Jahr und stirbt dann.
+- ★★ Was ist eine Staude? => Pflanze, die jahrelang am gleichen Standort wächst
+- ★★ Wie überwintern Zweijährige? => Sie bilden im ersten Jahr eine Rosette und blühen erst im zweiten Jahr.
+- ★★ Warum sind ungefüllte Blüten besser für Insekten? => Gefüllte Sorten haben keinen Pollen.
+- ★★ Wann zieht man Sommerblumen vor und wann pflanzt man sie ins Beet? => im März im Gewächshaus oder auf der Fensterbank, Mitte Mai ins Beet
+- ★★ Wie bekommt man bei Sommerblumen neue Blüten? => abgeblühte Teile entfernen
+- ★★ Welche Blume öffnet beim Zusammendrücken ihr „Mäulchen“? => das Löwenmäulchen
+- ★★ Welche Blüten kann man essen? => z. B. Kapuzinerkresse
+- ★★ Was macht man im Herbst mit Dahlienknollen? => ausgraben und kühl, aber frostfrei aufbewahren
+- ★★★ Warum lässt man einige Stauden im Winter stehen? => Insekten überwintern darin.
+- ★★★ Warum pflanzt man Zwiebelblumen schon im Herbst? => Sie blühen dann früh im Jahr und sind eine erste Nahrungsquelle für Insekten.
+- ★★★ Was sind Ersatz- und Brutzwiebeln? => große Zwiebeln und kleine Zwiebeln, die man beim Ausgraben findet und zum Vermehren pflanzt
+- ★★★ Welchen Nutzen haben Blumenrabatten um die Nutzpflanzenbeete? => Sie locken Bestäuber an und lenken manche Schädlinge von den Nutzpflanzen ab.
 
 ## Versuche
-### Wettwachsen der Sonnenblumen
-Jedes Kind sät eine Sonnenblume. Jede Woche messen und in eine Tabelle eintragen, am Ende ein Diagramm zeichnen.
-### Blumenzwiebel im Glas
-Eine Hyazinthenzwiebel auf ein Glas mit Wasser setzen (Zwiebel berührt das Wasser nicht), dunkel stellen, bis Wurzeln wachsen. Dann hell stellen und Blüte beobachten.
+### Samen sammeln und Samentüten gestalten [[mat 1.13]]
+Im Herbst Samen von Sommerblumen sammeln, trocknen und in selbst gestalteten Samentüten aufbewahren. Das Schnittmuster steht im Materialband.
+
+### Vom Samen zur Blüte beobachten [[lkb 112]]
+Den Entwicklungszyklus einer Sommerblume im Jahreslauf verfolgen: Vorkultur im März, Auspflanzen Mitte Mai, Blüte, Samenbildung, Samen sammeln.
+
+### Löwenmäulchen öffnen [[lkb 111]]
+Die Blüte seitlich zusammendrücken und beobachten, wie sich das „Mäulchen“ öffnet.
+
+### Wettwachsen der Sonnenblumen [[ohne Beleg]]
+Jedes Kind sät eine Sonnenblume. Jede Woche messen und in einer Tabelle eintragen, am Ende ein Diagramm zeichnen.
+
+### Blumenzwiebel im Glas [[ohne Beleg]]
+Eine Hyazinthenzwiebel auf ein Glas mit Wasser setzen, dunkel stellen, bis Wurzeln wachsen, dann hell stellen und die Blüte beobachten.
 
 ## Unterrichtsideen
-- **Zwiebelblumen-Aktion** im Herbst: Muster oder Schullogo aus Zwiebeln stecken.
-- **Blühstreifen** für Insekten anlegen.
-- **Pflanzenverkauf** von vorgezogenen Sommerblumen beim Schulfest.
-- **Zwiebelblumen-Aktion im Herbst:** Tulpen, Narzissen, Krokusse pflanzen.
-- **Blumenpressen und Herbarium.**
-- **Duftgarten:** Lavendel, Minze, Thymian, Rosen.
-- **Farbkreis-Beet:** Blumen nach Farben.
-- **Sonnenblumen-Wettbewerb:** Wer wird am höchsten?
-- **Blumenstrauß binden zum Muttertag oder Tag der Lehrkräfte.**
+- **Blumenbeet oder Rabatte planen:** Farbe, Blütezeit, Wuchshöhe und Lebensdauer berücksichtigen. [[lkb 109]]
+- **Sommerblumen im Jahreslauf** vom Vorziehen bis zur Samenernte begleiten. [[lkb 112]]
+- **Besondere Blumen sammeln:** Maskenblumen, essbare Blüten, Trockenblumen, Tast- und Duftpflanzen, Pflanzen mit interessanten Namen. [[lkb 111]]
+- **Frühblüher im Herbst stecken** und später vermehren. [[lkb 113]]
+- **Dahlien** für Schnittblumen anbauen und die Knollen aufbewahren. [[lkb 114]]
+- **Samentüten** herstellen und verkaufen oder verschenken. [[mat 1.13]]
+- **Zwiebelblumen-Aktion:** Muster oder Schullogo aus Zwiebeln stecken. [[ohne Beleg]]
+- **Duftgarten** mit Duft- und Tastpflanzen. [[lkb 111]]
+- **Blumen pressen und Herbarium.** [[ohne Beleg]]
+- **Sonnenblumen-Wettbewerb.** [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Blumen-Memory.**
-- **Blüte ertasten und riechen:** Fühl- und Riechspiel.
-- **Wer bin ich? (Blume).**
-- **Blumen-Quiz: essbar oder giftig?**
-- **Blumen-Bingo im Garten.**
+- **Blumen-Memory** mit Blüte und Namen. [[ohne Beleg]]
+- **Fühl- und Riechspiel** mit Tast- und Duftpflanzen. [[lkb 111]]
+- **Wer bin ich? (Blume).** [[ohne Beleg]]
+- **Blumen-Bingo im Garten.** [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Bildkarten, Pflanzenschilder, Bestimmungskarten.
-- **Fördern:** Drei Blumen sicher kennen, Pflege lernen.
-- **Fordern:** Lebensdauer unterscheiden, Insektenpflanzen auswählen, Blütenaufbau.
-- **Sicherheit:** Giftpflanzen besprechen; Allergien (Pollen, Kontaktallergien) beachten.
+- **Hilfen:** Bildkarten, Pflanzenschilder, Wörterkasten.
+- **Fördern:** Drei Blumen sicher kennen, Zwiebeln stecken, Samen sammeln.
+- **Fordern:** Lebensdauer unterscheiden, eine Rabatte planen, Insektenpflanzen auswählen.
+- **Sicherheit:** Giftige Arten besprechen, nur sicher bekannte Blüten essen, Pollenallergien beachten.
 
 ## Wortschatz
-- einjährig: lebt nur ein Jahr
-- Staude: Pflanze, die jedes Jahr neu austreibt
-- Zwiebel: Speicherorgan unter der Erde
-- Nektar: Süßer Saft der Blüte
-- gefüllt: Blüte mit vielen Blütenblättern
-- Herbarium: Sammlung gepresster Pflanzen
-
+- Rabatte: Blumenbeet am Rand eines Beetes oder Weges
+- einjährig: blüht und stirbt im ersten Jahr
+- zweijährig: blüht erst im zweiten Jahr
+- Staude: mehrjährige Pflanze, die jahrelang am gleichen Standort wächst
+- Zwiebelpflanze: Pflanze mit Vorratsorgan in der Erde
+- Knolle: verdickter Speicher in der Erde
+- Vorkultur: Anzucht im Haus oder Gewächshaus vor dem Auspflanzen
+- ungefüllt: Blüte mit Pollen und wenigen Blütenblättern
+- Maskenblume: Blüte, die ein „Mäulchen“ öffnen lässt
+- Frühblüher: Pflanze, die früh im Jahr blüht
+- Brutzwiebel: kleine Tochterzwiebel zum Vermehren
+- Schnittblume: Blume für den Strauß
