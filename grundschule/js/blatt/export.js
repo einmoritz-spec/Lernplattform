@@ -106,6 +106,46 @@ async function svgPng(inhalt, w, h) {
   } finally { URL.revokeObjectURL(url); }
 }
 
+/* ---------- Word: Texte aus der Grafik lösen, damit sie in Word bearbeitbar bleiben ----------
+   Linien, Kästen und Zeichen bleiben ein Bild; jedes Wort und jede Zahl liegt als Textfeld genau darüber. */
+const OBERLAENGE = { GS: 1806 / 2048, GSL: 1806 / 2048, Andika: 2500 / 2048 };
+function textAuszug(inhalt, w, h) {
+  const box = document.createElement("div"); box.style.cssText = "position:fixed;left:-10000px;top:0;visibility:hidden";
+  box.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">${inhalt}</svg>`;
+  document.body.appendChild(box);
+  const svg = box.firstElementChild, texte = [];
+  try {
+    const wurzel = svg.getScreenCTM()?.inverse(); if (!wurzel) return { svg: inhalt, texte };
+    for (const el of [...svg.querySelectorAll("text")]) {
+      if (el.closest("defs, clipPath, mask, pattern, symbol")) continue;
+      const fam = el.getAttribute("font-family") || "GS"; if (!OBERLAENGE[fam]) continue;   // Bildzeichen bleiben im Bild
+      if (el.querySelector("tspan")) continue;                                              // farbige Silben (Lesehilfe) bleiben im Bild
+      const t = el.textContent.replace(/\s+/g, " ").trim(); if (!t) continue;
+      const m = wurzel.multiply(el.getScreenCTM());
+      if (Math.abs(m.b) > .01 || m.a <= 0 || m.d <= 0) continue;                           // gedrehte Schrift bleibt im Bild
+      const gr = parseFloat(el.getAttribute("font-size")) * m.d; if (!gr) continue;
+      const p = new DOMPoint(parseFloat(el.getAttribute("x") || 0), parseFloat(el.getAttribute("y") || 0)).matrixTransform(m);
+      const sizePt = gr / PT, strich = el.getAttribute("stroke");
+      const fett = el.getAttribute("font-weight") === "bold" || (!!strich && strich !== "none");
+      const kursiv = el.getAttribute("font-style") === "italic" || Math.abs(m.c / m.d) > .05;
+      const breite = mess(t, fam, sizePt, fett, kursiv), anker = el.getAttribute("text-anchor");
+      const links = p.x - (anker === "middle" ? breite / 2 : anker === "end" ? breite : 0);
+      texte.push({ t, fam, sizePt, fett, kursiv, farbe: el.getAttribute("fill") || FARBE.tinte, links, grund: p.y, breite });
+      el.remove();
+    }
+    return { svg: svg.innerHTML, texte };
+  } finally { box.remove(); }
+}
+const xmlEsc = t => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+let textfeldNr = 0, typDa = false;
+function textfeldXml(tx, dy, mitTyp) {
+  const pt = mm => (mm / 25.4 * 72).toFixed(2) + "pt";
+  const oben = tx.grund - dy - OBERLAENGE[tx.fam] * tx.sizePt * PT;
+  const font = xmlEsc(WORD_FONT[tx.fam] || "Grundschrift"), sz = Math.round(tx.sizePt * 2), farbe = (tx.farbe || FARBE.tinte).replace("#", "").toUpperCase();
+  const typ = mitTyp ? `<v:shapetype id="_x0000_t202" coordsize="21600,21600" o:spt="202" path="m,l,21600r21600,l21600,xe"><v:stroke joinstyle="miter"/><v:path gradientshapeok="t" o:connecttype="rect"/></v:shapetype>` : "";
+  return `<w:r><w:pict>${typ}<v:shape id="abText${++textfeldNr}" type="#_x0000_t202" filled="f" stroked="f" style="position:absolute;margin-left:${pt(tx.links)};margin-top:${pt(oben)};width:${pt(tx.breite * 1.04 + 1.2)};height:${pt(tx.sizePt * PT * 1.3)};z-index:${2000 + textfeldNr};mso-wrap-style:none;mso-position-horizontal-relative:text;mso-position-vertical-relative:text"><v:textbox inset="0,0,0,0" style="mso-fit-shape-to-text:t"><w:txbxContent><w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto"/><w:ind w:left="0" w:right="0" w:firstLine="0"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="${font}" w:hAnsi="${font}" w:cs="${font}" w:eastAsia="${font}"/>${tx.fett ? "<w:b/>" : ""}${tx.kursiv ? "<w:i/>" : ""}<w:color w:val="${farbe}"/><w:sz w:val="${sz}"/><w:szCs w:val="${sz}"/></w:rPr><w:t xml:space="preserve">${xmlEsc(tx.t)}</w:t></w:r></w:p></w:txbxContent></v:textbox></v:shape></w:pict></w:r>`;
+}
+
 AB.exportWord = async (doc, art) => {
   await lade(lib("gemeinsam/lib/docx.iife.js"));
   const D = window.docx;
@@ -113,6 +153,7 @@ AB.exportWord = async (doc, art) => {
   const TW = mm => Math.round(mm * 56.6929), PX = mm => Math.round(mm / 25.4 * 96), EMU = mm => Math.round(mm * 36000);
   const hex = f => (f || FARBE.tinte).replace("#", "").toUpperCase();
 
+  typDa = false; textfeldNr = 0;
   async function abschnitt(loes) {
     const c0 = ctxBasis(doc, loes), font = WORD_FONT[c0.fam] || "Grundschrift";
     const runFont = f => WORD_FONT[f] || font;
@@ -170,6 +211,14 @@ AB.exportWord = async (doc, art) => {
           rows: [new D.TableRow({ cantSplit: true, children: [new D.TableCell({ width: { size: TW(o.breite || cw), type: D.WidthType.DXA }, shading: o.fill && o.fill !== "none" ? { type: D.ShadingType.CLEAR, fill: hex(o.fill), color: "auto" } : undefined, margins: { top: 120, bottom: 120, left: 160, right: 160 }, children: kinder })] })] });
       },
       leer: h => new D.Paragraph({ spacing: { before: 0, after: 0, line: Math.max(20, TW(h)), lineRule: D.LineRuleType.EXACT }, children: [] }),
+      /* Grafik als Bild, Texte als bearbeitbare Textfelder darüber (texte: aus textAuszug, dy: Versatz des Ausschnitts) */
+      async bildMitText(inhalt, w, h, texte, dy = 0) {
+        const data = await svgPng(inhalt, w, h);
+        const kinder = [new D.ImageRun({ type: data.typ || "png", data, transformation: { width: PX(w), height: PX(h) } })];
+        texte.filter(t => t.grund >= dy && t.grund < dy + h + .5).forEach((t, i) => kinder.push(D.ImportedXmlComponent.fromXmlString(textfeldXml(t, dy, i === 0 && !typDa)).root[0]));
+        if (texte.length) typDa = true;
+        return new D.Paragraph({ alignment: D.AlignmentType.LEFT, keepLines: true, spacing: { before: 0 }, children: kinder });
+      },
       async bild(inhalt, w, h, o = {}) {
         const data = await svgPng(inhalt, w, h);
         return new D.Paragraph({ alignment: o.align === "mitte" ? D.AlignmentType.CENTER : D.AlignmentType.LEFT, keepLines: true, children: [new D.ImageRun({ type: data.typ || "png", data, transformation: { width: PX(w), height: PX(h) } })] });
@@ -243,14 +292,16 @@ AB.exportWord = async (doc, art) => {
         AB.txStart(b, def); let r;
         try { r = AB.mitLesehilfe(AB.lesehilfeVon?.(doc, b), () => def.render(b, c)); } finally { AB.txEnde(); }
         if (r.h > 0) {
+          // Texte herauslösen (bleiben in Word bearbeitbar), die Grafik wird zum Bild
+          const { svg: grafik, texte } = textAuszug(r.svg, w, r.h);
           // sehr hohe Bausteine an den Umbruchstellen in Teile schneiden
           const max = Hp - 2 * m - 30;
-          if (r.h <= max || !(r.br || []).length) out.push(await W.bild(r.svg, w, Math.min(r.h, Hp - 2 * m - 10)));
+          if (r.h <= max || !(r.br || []).length) out.push(await W.bildMitText(grafik, w, Math.min(r.h, Hp - 2 * m - 10), texte));
           else {
             let off = 0;
             while (off < r.h - .5) {
               const bis = [...r.br].reverse().find(p => p > off + 10 && p - off <= max) ?? Math.min(r.h, off + max);
-              out.push(await W.bild(`<defs><clipPath id="k"><rect x="-2" y="0" width="${w + 4}" height="${bis - off + .4}"/></clipPath></defs><g clip-path="url(#k)"><g transform="translate(0 ${-off})">${r.svg}</g></g>`, w, bis - off + .4));
+              out.push(await W.bildMitText(`<defs><clipPath id="k"><rect x="-2" y="0" width="${w + 4}" height="${bis - off + .4}"/></clipPath></defs><g clip-path="url(#k)"><g transform="translate(0 ${-off})">${grafik}</g></g>`, w, bis - off + .4, texte, off));
               off = bis;
             }
           }
