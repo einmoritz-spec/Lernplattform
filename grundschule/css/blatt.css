@@ -753,3 +753,20 @@ body.ab-modus,html:has(body.ab-modus){overflow:hidden;overscroll-behavior:none}
 body.ab-zieht-ecke,body.ab-zieht-ecke *{cursor:nwse-resize!important;user-select:none}
 .ab-sk-wert{position:absolute;right:10px;bottom:-9px;font:800 10.5px/1 Nunito,sans-serif;color:var(--akzent);background:#fff;border:1px solid #cfdcf3;border-radius:6px;padding:2px 5px;pointer-events:none;z-index:5}
 @media (hover:none),(pointer:coarse){.ab-ecke{width:18px;height:18px;bottom:-9px}.ab-ecke.links{left:-9px}.ab-ecke.rechts{right:-9px}}
+/* Echte Größe (1:1) */
+.ab-a4{position:fixed;z-index:19;display:flex;align-items:center;gap:6px;height:36px;padding:0 12px 0 10px;border:1px solid var(--linie);border-radius:18px;background:#fff;color:var(--grau);font:800 13px/1 Nunito,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.12);cursor:pointer}
+.ab-a4 svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.ab-a4:hover{color:var(--tinte)}
+.ab-a4.an{background:var(--akzent);border-color:var(--akzent);color:#fff}
+body.ab-geteilt .ab-a4{display:flex}
+.ab-kalib-link{align-self:flex-end;margin:0 0 2px 4px;font-size:12px}
+.ab-kalib{display:grid;place-items:center;background:rgba(22,32,43,.45);z-index:300;position:fixed;inset:0}
+.ab-kalib-box{background:#fff;border-radius:16px;padding:22px 24px;max-width:min(560px,94vw);box-shadow:0 20px 60px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:12px}
+.ab-kalib-box b{font-size:18px}
+.ab-kalib-box p{margin:0;color:var(--grau);font-size:14px;line-height:1.45}
+.ab-kalib-karte{display:grid;place-items:center;min-height:120px;overflow:hidden;padding:6px 0}
+.ab-kalib-karte div{border:2px solid var(--akzent);border-radius:3.2mm;background:repeating-linear-gradient(45deg,#eef4fd 0 8px,#fff 8px 16px);max-width:90vw}
+.ab-kalib-regler{display:flex;align-items:center;gap:8px}
+.ab-kalib-regler input{flex:1}
+.ab-kalib-regler button{width:34px;height:34px;border-radius:9px;border:0;background:var(--flaeche);font-size:18px;font-weight:800;cursor:pointer}
+.ab-kalib-knoepfe{display:flex;justify-content:flex-end;gap:8px}
