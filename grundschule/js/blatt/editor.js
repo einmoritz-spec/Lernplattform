@@ -200,8 +200,61 @@ function platzWaehlen(i) {
   if (platzZiel && platzZiel.nr === i) { platzZiel = null; zeichne(); return; }
   platzZiel = { ...q, nr: i };
   wahl = null; wahlFrei = null; zeigeEig(); zeichne();
-  if (istSchmal()) bibUmschalten(true); else { if (bibZu) bibUmschalten(true); bibKatSync(); }
-  meldung(q.neben ? "Baustein wählen – er kommt daneben" : "Baustein wählen – er kommt hierhin");
+  if (!istSchmal() && !bibZu) bibKatSync();
+  platzPicker();
+}
+/* Auswahl direkt am + : Schnellzugriff, Suche und alle Bausteine (Kategorien zugeklappt) – links geht es genauso */
+function platzPicker() {
+  $(".ab-platzpop")?.remove();
+  const ziel = $(".ab-platz.aktiv span"), liste = $("#abBib .ab-bib-liste"); if (!ziel || !platzZiel || !liste) return;
+  const pop = document.createElement("div"); pop.className = "ab-pop ab-platzpop";
+  const schnell = $("#abBib .ab-schnell")?.cloneNode(true), kopie = liste.cloneNode(true);
+  $$(".ab-kat", kopie).forEach(k => { k.classList.remove("offen", "treffer"); k.hidden = false; });
+  $$(".ab-bib-el", kopie).forEach(el => el.hidden = false);
+  $$("[data-eigenweg]", kopie).forEach(el => el.remove());
+  pop.innerHTML = `<div class="ab-pp-kopf"><b>${platzZiel.neben ? "Baustein daneben einfügen" : "Baustein hier einfügen"}</b><button class="ab-ik klein" data-pp="zu" data-tip="Abbrechen (Esc)">${IC.zu}</button></div>${istSchmal() ? "" : `<small class="ab-pp-info">Hier auswählen oder links aus der Liste</small>`}<div class="ab-bib-suche">${IC.suche}<input type="search" placeholder="Baustein suchen"></div>`;
+  if (schnell) { $$(".ab-bib-el", schnell).forEach(el => el.hidden = false); pop.appendChild(schnell); }
+  kopie.className = "ab-pp-liste"; pop.appendChild(kopie);
+  document.body.appendChild(pop);
+  const r = ziel.getBoundingClientRect(), ph = pop.offsetHeight, pw = pop.offsetWidth;
+  const seite = ziel.closest(".ab-seite")?.getBoundingClientRect(), mitte = $("#abMitte")?.getBoundingClientRect();
+  if (seite && mitte && Math.min(innerWidth, mitte.right) - seite.right >= pw + 24) {
+    // rechts neben dem Blatt ist Platz: dort, auf Höhe des markierten Platzes – verdeckt nichts
+    pop.style.left = seite.right + 16 + "px";
+    const top = Math.max(mitte.top + 8, Math.min(innerHeight - Math.max(ph, 520) - 8, r.top - 10));
+    pop.style.top = top + "px"; pop.style.maxHeight = innerHeight - top - 8 + "px";
+  } else {
+    pop.style.left = Math.max(8, Math.min(innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) + "px";
+    pop.style.top = (r.bottom + 6 + ph <= innerHeight - 8 ? r.bottom + 6 : r.top - ph - 6 >= 8 ? r.top - ph - 6 : Math.max(8, innerHeight - ph - 8)) + "px";
+  }
+  const inp = $("input", pop);
+  inp.oninput = () => {
+    const q = inp.value.trim().toLowerCase();
+    $$(".ab-pp-liste .ab-bib-el", pop).forEach(el => el.hidden = q && !el.dataset.such.includes(q));
+    $$(".ab-pp-liste .ab-kat", pop).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-bib-el:not([hidden])", k).length; });
+    const sn = $(".ab-schnell", pop); if (sn) sn.hidden = !!q;
+  };
+  const zu = (abbruch) => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); if (abbruch && platzZiel) { platzZiel = null; zeichne(); } };
+  const aussen = e => { if (!e.target.closest(".ab-platzpop")) zu(e.target.closest(".ab-mitte") && !e.target.closest(".ab-platz")); };
+  const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(true); } };
+  setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
+  pop.onclick = e => {
+    if (e.target.closest('[data-pp="zu"]')) return zu(true);
+    const kk = e.target.closest(".ab-kat-kopf"); if (kk) { kk.parentElement.classList.toggle("offen"); return; }
+    const el = e.target.closest(".ab-bib-el"); if (!el) return;
+    zu(false); einfuegen(ausInfo({ neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset }));
+  };
+  if (!beruehrung()) inp.focus({ preventScroll: true });
+}
+/* Links zeigen, dass gerade für einen markierten Platz gewählt wird */
+function bibZiel() {
+  const bib = $("#abBib"); if (!bib) return;
+  bib.classList.toggle("zielt", !!platzZiel);
+  let z = $(".ab-bib-ziel", bib);
+  if (!platzZiel) { z?.remove(); return; }
+  if (!z) { z = document.createElement("div"); z.className = "ab-bib-ziel"; $(".ab-bib-kopf", bib)?.after(z); }
+  z.innerHTML = `<span>${IC.plus}Für den markierten Platz</span><button data-bz="zu" data-tip="Abbrechen (Esc)">${IC.zu}</button>`;
+  z.onclick = e => { if (e.target.closest('[data-bz="zu"]')) { platzZiel = null; $(".ab-platzpop")?.remove(); zeichne(); } };
 }
 /* Anzahl der Aufgaben so wählen, dass der Baustein in den freien Platz passt (daneben: bis zur Höhe der Nachbarn auffüllen) */
 function anPlatzAnpassen(b, pz) {
@@ -846,7 +899,7 @@ function zeichne() {
     ${platzHtml(p)}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
-  inlinePos(); elPos(); mehrMarken(); a4Knopf(); linGriffe();
+  inlinePos(); elPos(); mehrMarken(); a4Knopf(); linGriffe(); bibZiel();
   fmtZustand();
 }
 /* Werkzeuge am gewählten Baustein: senkrecht neben dem Blatt, damit nichts verdeckt wird; nur wenn dort kein Platz ist, oberhalb */
