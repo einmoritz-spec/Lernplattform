@@ -243,6 +243,11 @@ function malPlusGen(d) {
     return { h, sicht: auf === "luecken" ? luecken(6, H_BEZ, 3) : [0, 1, 2] };
   });
 }
+const hausRegeln = [
+  w => w[0] != null && w[1] != null ? [[3, w[0] * w[1]]] : w[3] != null && w[0] > 0 && w[3] % w[0] === 0 ? [[1, w[3] / w[0]]] : w[3] != null && w[1] > 0 && w[3] % w[1] === 0 ? [[0, w[3] / w[1]]] : null,
+  w => w[1] != null && w[2] != null ? [[4, w[1] * w[2]]] : w[4] != null && w[2] > 0 && w[4] % w[2] === 0 ? [[1, w[4] / w[2]]] : w[4] != null && w[1] > 0 && w[4] % w[1] === 0 ? [[2, w[4] / w[1]]] : null,
+  w => w[3] != null && w[4] != null ? [[5, w[3] + w[4]]] : w[5] != null && w[3] != null ? [[4, w[5] - w[3]]] : w[5] != null && w[4] != null ? [[3, w[5] - w[4]]] : null,
+];
 baustein("malplushaus", {
   name: "Mal-Plus-Haus", kat: "mathe", such: "mal plus haus malplushaus keller wohnung dach einmaleins pikas substanziell",
   ic: "M12 3l8 6H4zM4 9h16v5H4zM12 9v5M4 14h16v6H4zM9.3 14v6M14.7 14v6",
@@ -252,12 +257,22 @@ baustein("malplushaus", {
     { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["3", "3"]], gen: true, wenn: d => ["links", "rechts", "aussen", "gegen", "mitte"].includes(d.aufbau) },
     { t: "wahl", k: "keller", l: "Kellerzahlen bis", o: [["5", "5"], ["9", "9"], ["10", "10"], ["20", "20"]], gen: true },
     { t: "zahl", k: "ziel", l: "Dachzahl", min: 2, max: 1000, gen: true, wenn: d => d.aufbau === "ziel" },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, { t: "wuerfel" }],
-  gen: malPlusGen,
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true },
+    { t: "knopf", a: "leeren", l: "Alle Felder leeren – selbst eintragen" }, { t: "knopf", a: "restZufall", l: "Rest ergänzen (Zufall)", wenn: d => d.eigen }, { t: "wuerfel" }],
+  gen: d => { delete d.eigen; malPlusGen(d); },
   /* Zahl im Haus ändern: die übrigen Zahlen rechnen sich mit; bei Entdeckermustern bleibt es gesperrt */
-  zahlSperre: d => !["rechnen", "luecken", "mittedach"].includes(d.aufbau || "rechnen"),
+  zahlSperre: d => !d.eigen && !["rechnen", "luecken", "mittedach"].includes(d.aufbau || "rechnen"),
+  aktion: {
+    leeren(d) { if (!d.items) malPlusGen(d); d.eigen = true; d.aufbau = "rechnen"; d.items.forEach(it => { it.eig = {}; delete it.zus; }); },
+    restZufall(d) {
+      const k = +d.keller || 9;
+      d.items?.forEach(it => { if (!it.eig) return; const ex = AB.ergaenzeZufall(hausRegeln, it.eig, [0, 1, 2], 1, k, [0, 1, 2, 3, 4, 5], w => w[0] <= k && w[1] <= k && w[2] <= k); if (ex) it.zus = ex; });
+    },
+  },
   zahlEdit(d, [i, k], v) {
-    const it = d.items?.[i]; if (!it || !Number.isFinite(v) || v < 1 || it.h.some(x => x == null)) return false;
+    const it = d.items?.[i];
+    if (it?.eig) { const neu = { ...it.eig, [k]: v }; if (!Number.isInteger(v) || v < 1 || AB.propagiere(hausRegeln, { ...neu, ...(it.zus || {}) }).konflikt) return false; it.eig = neu; return true; }
+    if (!it || !Number.isFinite(v) || v < 1 || it.h.some(x => x == null)) return false;
     let [a, b, cc] = it.h; const ok = (x, m = 1) => Number.isInteger(x) && x >= m;
     if (k === 0) a = v; else if (k === 1) b = v; else if (k === 2) cc = v;
     else if (k === 3) { if (ok(v / a)) b = v / a; else if (ok(v / b)) a = v / b; else return false; }
@@ -272,14 +287,20 @@ baustein("malplushaus", {
     const ih = dachH + 2 * bh, R = raster(d.items.length, c.w, hw + 4, gap);
     let svg = "";
     d.items.forEach((it, i) => {
-      const p = R.pos(i), ox = p.x + (R.zw - hw) / 2, oy = p.z * (ih + gap), [a, b, cc, w1, w2, dach] = it.h, s = k => it.sicht.includes(k);
+      const p = R.pos(i), ox = p.x + (R.zw - hw) / 2, oy = p.z * (ih + gap);
+      const E = it.eig ? AB.propagiere(hausRegeln, { ...it.eig, ...(it.zus || {}) }) : null, hv = E ? [0, 1, 2, 3, 4, 5].map(k => E.werte[k] ?? null) : it.h;
+      const [a, b, cc, w1, w2, dach] = hv, s = k => E ? it.eig[k] != null : it.sicht.includes(k);
       svg += S.pfad(`M${r2(ox - 2)} ${r2(oy + dachH)}L${r2(ox + hw / 2)} ${r2(oy + .5)}L${r2(ox + hw + 2)} ${r2(oy + dachH)}Z`, { d: .45, fill: "#fff" });
       const dw = Math.max(kw, stellen * 3 + 5);
-      const tm = k => AB.txMeta({ z: [i, k] });
-      tm(5); svg += feld(ox + hw / 2 - dw / 2, oy + dachH - bh - .6, dw, bh - .4, dach, s(5), c.loes, fs, c.fam);
-      tm(3); svg += feld(ox, oy + dachH, hw / 2, bh, w1, s(3), c.loes, fs, c.fam); tm(4); svg += feld(ox + hw / 2, oy + dachH, hw / 2, bh, w2, s(4), c.loes, fs, c.fam);
-      [a, b, cc].forEach((v, k) => { tm(k); svg += feld(ox + k * kw, oy + dachH + bh, kw, bh, v, s(k), c.loes, fs, c.fam, { fill: KELLER }); });
-      AB.txMeta(null);
+      /* Zelle zeichnen; im Eintrage-Modus zusätzlich unsichtbarer Platzhalter zum Anklicken */
+      const zelle = (k, x, y, wz, hz, v, o) => {
+        AB.txMeta({ z: [i, k] }); let r_ = feld(x, y, wz, hz, v, s(k), c.loes, fs, c.fam, o);
+        if (E && !s(k) && !(c.loes && v != null)) { AB.txMeta({ z: [i, k], leer: true }); r_ += txt(x + wz / 2, y + hz / 2 + fs * PT * .35, "0", { fam: c.fam, size: fs, anchor: "mitte", farbe: "transparent" }); }
+        AB.txMeta(null); return r_;
+      };
+      svg += zelle(5, ox + hw / 2 - dw / 2, oy + dachH - bh - .6, dw, bh - .4, dach);
+      svg += zelle(3, ox, oy + dachH, hw / 2, bh, w1) + zelle(4, ox + hw / 2, oy + dachH, hw / 2, bh, w2);
+      [a, b, cc].forEach((v, k) => { svg += zelle(k, ox + k * kw, oy + dachH + bh, kw, bh, v, { fill: KELLER }); });
     });
     const h = R.zeilen * (ih + gap) - gap, l = loesListe(d.loesungen || [], c, h, "Weitere Kellerzahlen (auch gespiegelt): ");
     return { h: h + l.h, svg: svg + l.svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (ih + gap) - gap) };

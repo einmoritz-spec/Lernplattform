@@ -1178,7 +1178,7 @@ function elementDirekt(id, tr) {
   inlineZu(); elementZu(false);
   const g = gruppeVon(id, tr); if (g) { gruppeDirekt(id, g, tr); return; }
   const b = doc.bs.find(x => x.id === id); if (!b) return;
-  const info = tr.info, alt = b.tx?.[tr.n]?.o === info.t ? b.tx[tr.n].t ?? info.t : info.t;
+  const info = tr.info.meta?.leer ? { ...tr.info, farbe: "#16202b" } : tr.info, alt = tr.info.meta?.leer ? "" : b.tx?.[tr.n]?.o === info.t ? b.tx[tr.n].t ?? info.t : info.t;
   const p = rechteckIn(tr.rect), box = document.createElement("div");
   box.className = "ab-elinline";
   const fs = info.size * AB.PT * k;
