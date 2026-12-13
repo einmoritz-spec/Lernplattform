@@ -1946,6 +1946,7 @@ function kopfAktion(a, schritt = 1) {
   else s.kopfAbstand = Math.max(0, Math.min(60, (+s.kopfAbstand || 0) + (a === "runter" ? schritt : -schritt)));
   geaendert(true);
 }
+let zwischen = [];
 function tasten(e) {
   if (!$("#abEditor")) return;
   if (e.key === "Escape" && $(".ab-pop")) return; // Aufklappfenster schließen sich selbst
@@ -1972,6 +1973,22 @@ function tasten(e) {
   if ((e.key === "Delete" || e.key === "Backspace") && mehr?.bs.size) { e.preventDefault(); e.stopImmediatePropagation(); entferneMehr(); return; }
   if ((e.key === "Delete" || e.key === "Backspace") && (wahl || wahlFrei)) { e.preventDefault(); e.stopImmediatePropagation(); if (wahl) entferne(wahl); else { merken(); doc.frei = doc.frei.filter(x => x.id !== wahlFrei); wahlFrei = null; geaendert(true); } return; }
   if (strg && !e.altKey && { b: 1, i: 1, u: 1 }[e.key.toLowerCase()] && formatZiele()) { e.preventDefault(); e.stopImmediatePropagation(); formatAnwenden(e.key.toLowerCase()); return; }
+  if (strg && !e.altKey && "cxv".includes(e.key.toLowerCase()) && e.key.length === 1) {
+    const k = e.key.toLowerCase();
+    const ids = mehr?.bs.size ? doc.bs.filter(b => mehr.bs.has(b.id)).map(b => b.id) : wahl ? [wahl] : [];
+    if (k === "v") {
+      if (!zwischen.length) return;
+      e.preventDefault(); e.stopImmediatePropagation();
+      let i = ids.length ? Math.max(...ids.map(idx)) + 1 : doc.bs.length;
+      zwischen.forEach(j => { const b = JSON.parse(j); b.id = uid(); delete b.ref; einfuegen(b, i++); });
+      return;
+    }
+    if (!ids.length) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    zwischen = ids.map(id => JSON.stringify(doc.bs[idx(id)]));
+    if (k === "x") { if (mehr?.bs.size) entferneMehr(); else entferne(ids[0]); }
+    return;
+  }
   if (strg && e.key.toLowerCase() === "d" && wahl) { e.preventDefault(); e.stopImmediatePropagation(); dupliziere(wahl); return; }
   if ((e.key === "ArrowUp" || e.key === "ArrowDown") && !strg) {
     e.preventDefault(); e.stopImmediatePropagation();
