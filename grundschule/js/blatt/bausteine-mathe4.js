@@ -79,7 +79,8 @@ baustein("zauberdreieck", {
     if (!d.items || !d.zahlen) zauberdreieckGen(d);
     const k = d.k, n = d.zahlen.length, stellen = String(Math.max(...d.zahlen)).length, fs = Math.min(c.size, 5.4 / PT);
     const r = Math.max(4.4, stellen * 1.7 + 2.2), sd = (k - 1) * r * 3.4, hd = sd * Math.sqrt(3) / 2, iw = sd + 2 * r, ih = hd + 2 * r + 7, gap = 8;
-    const R = raster(d.items.length, c.w, iw, gap);
+    const lbW = txtBreite("Zaubersumme " + zahl(Math.max(...d.items.map(it => it.summe ?? it.loesSumme ?? 0))), { fam: c.fam, size: c.size * .8 }) + 14;
+    const R = raster(d.items.length, c.w, Math.max(iw, lbW), gap);
     const ecke = [[sd / 2, 0], [0, hd], [sd, hd]], pos = Array(n);
     ecke.forEach((e, i) => pos[i] = e);
     zdSeiten(k).forEach(sd2 => { const [a, b] = [ecke[sd2[0]], ecke[sd2[sd2.length - 1]]]; sd2.slice(1, -1).forEach((p, j) => { const t = (j + 1) / (k - 1); pos[p] = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]; }); });
@@ -157,7 +158,8 @@ baustein("zauberquadrat", {
     if (!d.items) zqGen(d);
     const stellen = String(Math.max(...d.items.flatMap(it => it.q))).length, fs = Math.min(c.size, 5.6 / PT);
     const k = Math.max(9.5, stellen * 3.3 + 4.5), qw = 3 * k, unten = 9, gap = 8, ih = qw + unten;
-    const R = raster(d.items.length, c.w, qw, gap);
+    const lbW = txtBreite("Zaubersumme " + zahl(Math.max(...d.items.map(it => it.summe || 0))), { fam: c.fam, size: c.size * .8 }) + 2;
+    const R = raster(d.items.length, c.w, Math.max(qw, lbW), gap);
     let svg = "";
     d.items.forEach((it, i) => {
       const p = R.pos(i), ox = p.x + (R.zw - qw) / 2, oy = p.z * (ih + gap);
