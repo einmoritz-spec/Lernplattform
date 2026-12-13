@@ -3,7 +3,7 @@ titel: Nützlinge und naturnaher Garten
 bereich: natur
 klassen: 1, 2, 3, 4
 kurz: Biologischer Pflanzenschutz, Nützlinge fördern, Wildbienen, Insekten erforschen und Artenschutz im Schulgarten.
-lehrplan: th26-sg-8, th10-sg-4
+lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
 bild: schulgarten/nuetzlinge.svg
 laender: th
 buch: lkb 64–67, 120–127 | mat 3.1, 3.2, 3.3, 3.4, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 5.5

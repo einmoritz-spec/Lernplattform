@@ -3,7 +3,7 @@ titel: Gartengeräte und sicheres Arbeiten
 bereich: gestalten
 klassen: 1, 2, 3, 4
 kurz: Werkzeuge kennen, richtig benutzen, pflegen – und Regeln für die Sicherheit.
-lehrplan: th26-sg-4, th10-sg-2
+lehrplan: th26-sg-4, th10-sg-2, pr-te-tb2
 bild: schulgarten/buch/geraete-lkb29.png
 laender: th
 buch: lkb 22, 29–31, 115–116 | mat 1.9

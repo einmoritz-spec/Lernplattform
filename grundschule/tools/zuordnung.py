@@ -137,11 +137,447 @@ Z = {
 "medien-nutzung": "lsa-s34-digital he-s-gesellschaft th15-s-23 he-s-beurteilen",
 "internet": "lsa-s34-digital he-s-technik th15-s-23",
 }
+# Perspektivrahmen Sachunterricht (GDSU): zusätzliche Verweise, werden an die vorhandene `lehrplan:`-Zeile angehängt
+PR = {
+"pflanzen-wachstum": [
+"pr-nawi-tb4",
+"pr-nawi-tb5",
+"pr-nawi-dah2",
+"pr-ls-nawi12"
+],
+"fruehblueher": [
+"pr-nawi-tb4",
+"pr-nawi-tb5"
+],
+"baeume": [
+"pr-nawi-tb4",
+"pr-nawi-tb5",
+"pr-ls-nawi12"
+],
+"tiere-winter": [
+"pr-nawi-tb4",
+"pr-nawi-tb5",
+"pr-geo-tb1"
+],
+"voegel": [
+"pr-nawi-tb4",
+"pr-nawi-tb5"
+],
+"haus-nutztiere": [
+"pr-nawi-tb4",
+"pr-nawi-tb5"
+],
+"wiese": [
+"pr-nawi-tb4",
+"pr-nawi-tb5"
+],
+"insekten-bienen": [
+"pr-nawi-tb4",
+"pr-nawi-tb5"
+],
+"wald": [
+"pr-nawi-tb4",
+"pr-nawi-tb5",
+"pr-geo-tb2"
+],
+"gewaesser": [
+"pr-nawi-tb4",
+"pr-nawi-tb5",
+"pr-geo-tb2",
+"pr-ls-nawi34"
+],
+"nahrungskette": [
+"pr-nawi-tb5",
+"pr-nawi-dah3"
+],
+"nutzpflanzen": [
+"pr-nawi-tb4",
+"pr-nawi-tb5",
+"pr-ne"
+],
+"koerper-sinne": [
+"pr-nawi-tb4"
+],
+"zaehne": [
+"pr-ges"
+],
+"ernaehrung": [
+"pr-ges",
+"pr-sowi-tb4",
+"pr-ls-ges"
+],
+"mein-koerper": [
+"pr-nawi-tb4",
+"pr-ges"
+],
+"erste-hilfe": [
+"pr-ges"
+],
+"skelett-bewegung": [
+"pr-nawi-tb4",
+"pr-ges"
+],
+"pubertaet": [
+"pr-sowi-tb6"
+],
+"wetter": [
+"pr-geo-tb1",
+"pr-nawi-tb3",
+"pr-nawi-dah2"
+],
+"wasser": [
+"pr-nawi-tb1",
+"pr-nawi-tb3",
+"pr-geo-tb1",
+"pr-ne"
+],
+"luft": [
+"pr-nawi-tb1",
+"pr-nawi-tb3"
+],
+"schwimmen-sinken": [
+"pr-nawi-tb1",
+"pr-nawi-tb3",
+"pr-nawi-dah2"
+],
+"magnetismus": [
+"pr-nawi-tb1",
+"pr-nawi-tb3"
+],
+"stoffe": [
+"pr-nawi-tb1",
+"pr-nawi-dah1"
+],
+"schall": [
+"pr-nawi-tb3"
+],
+"muell": [
+"pr-ne",
+"pr-geo-tb2",
+"pr-sowi-tb3",
+"pr-sowi-tb4"
+],
+"sonnensystem": [
+"pr-nawi-tb3",
+"pr-geo-tb1",
+"pr-ls-geo34"
+],
+"feuer": [
+"pr-nawi-tb2",
+"pr-nawi-tb1"
+],
+"strom": [
+"pr-te-tb4",
+"pr-nawi-tb1",
+"pr-nawi-tb3",
+"pr-te-dah1"
+],
+"energie": [
+"pr-te-tb4",
+"pr-nawi-tb2",
+"pr-nawi-tb3",
+"pr-ne"
+],
+"hebel": [
+"pr-te-tb1",
+"pr-te-tb2",
+"pr-nawi-tb3"
+],
+"schulweg": [
+"pr-mob",
+"pr-geo-dah2",
+"pr-geo-dah3",
+"pr-ls-geo12",
+"pr-ls-mob"
+],
+"plaene-karten": [
+"pr-geo-dah3",
+"pr-geo-tb3",
+"pr-ls-geo12"
+],
+"fahrrad": [
+"pr-mob",
+"pr-te-tb2"
+],
+"kompass": [
+"pr-geo-dah3"
+],
+"bundesland-he": [
+"pr-geo-tb3",
+"pr-geo-tb4"
+],
+"bundesland-th": [
+"pr-geo-tb3",
+"pr-geo-tb4"
+],
+"bundesland-lsa": [
+"pr-geo-tb3",
+"pr-geo-tb4"
+],
+"zeit-kalender": [
+"pr-hist-tb1"
+],
+"lebensgeschichte": [
+"pr-hist-tb1",
+"pr-hist-tb3",
+"pr-hist-dah3"
+],
+"frueher-heute": [
+"pr-hist-tb2",
+"pr-hist-tb3",
+"pr-hist-dah2",
+"pr-ls-hist12"
+],
+"ortsgeschichte": [
+"pr-hist-tb3",
+"pr-hist-dah1",
+"pr-hist-dah2",
+"pr-geo-tb4",
+"pr-ls-hist34"
+],
+"erfindungen": [
+"pr-te-tb5",
+"pr-hist-tb3"
+],
+"klassengemeinschaft": [
+"pr-sowi-tb3",
+"pr-sowi-dah1",
+"pr-sowi-dah2"
+],
+"kinderrechte": [
+"pr-sowi-tb1",
+"pr-sowi-tb3"
+],
+"berufe": [
+"pr-te-tb3",
+"pr-sowi-tb5"
+],
+"hilfe-institutionen": [
+"pr-sowi-tb1",
+"pr-sowi-tb3",
+"pr-sowi-tb5"
+],
+"konsum-werbung": [
+"pr-sowi-tb4",
+"pr-med",
+"pr-ne"
+],
+"vielfalt": [
+"pr-sowi-tb6",
+"pr-sowi-dah5",
+"pr-hist-tb2"
+],
+"demokratie": [
+"pr-sowi-tb1",
+"pr-sowi-tb2",
+"pr-sowi-dah1",
+"pr-sowi-dah3",
+"pr-ls-sowi12",
+"pr-ls-sowi34"
+],
+"medien-nutzung": [
+"pr-med",
+"pr-sowi-tb4"
+],
+"internet": [
+"pr-med",
+"pr-ls-med"
+],
+"aussaat-keimung": [
+"pr-nawi-tb4",
+"pr-nawi-tb5",
+"pr-nawi-dah2"
+],
+"blumen-zierpflanzen": [
+"pr-nawi-tb4"
+],
+"boden-kompost": [
+"pr-nawi-tb5",
+"pr-geo-tb1",
+"pr-ne"
+],
+"ernte-verwertung": [
+"pr-ges",
+"pr-ne",
+"pr-nawi-tb5"
+],
+"faerbe-faser-oelpflanzen": [
+"pr-nawi-tb5",
+"pr-ne"
+],
+"forschen-im-garten": [
+"pr-nawi-dah1",
+"pr-nawi-dah2"
+],
+"gaertnern-ohne-garten": [
+"pr-nawi-tb4"
+],
+"garten-sinne": [
+"pr-nawi-tb4"
+],
+"gartenarten": [
+"pr-geo-tb2",
+"pr-hist-tb3"
+],
+"gartengeraete": [
+"pr-te-tb2"
+],
+"gartenjahr-klima": [
+"pr-geo-tb1",
+"pr-nawi-tb5"
+],
+"gemueseanbau": [
+"pr-nawi-tb4",
+"pr-nawi-tb5",
+"pr-ges"
+],
+"kletterpflanzen": [
+"pr-nawi-tb4",
+"pr-nawi-tb5"
+],
+"kraeuter-wildpflanzen": [
+"pr-nawi-tb4",
+"pr-nawi-tb5"
+],
+"lebensraeume-biotope": [
+"pr-nawi-tb5"
+],
+"nuetzlinge": [
+"pr-nawi-tb5"
+],
+"obst-beeren": [
+"pr-nawi-tb4",
+"pr-ges"
+],
+"saatgut-vermehrung": [
+"pr-nawi-tb4",
+"pr-nawi-tb5"
+],
+"schulgarten-gestalten": [
+"pr-geo-tb2",
+"pr-sowi-dah6"
+],
+"bohren-nageln-leimen": [
+"pr-te-tb2",
+"pr-te-dah1",
+"pr-ls-te12"
+],
+"buchbinden": [
+"pr-te-dah1",
+"pr-te-tb2"
+],
+"energie-kraftwerk": [
+"pr-te-tb4",
+"pr-ne"
+],
+"fahrzeugbau": [
+"pr-te-dah1",
+"pr-te-tb2",
+"pr-mob",
+"pr-ls-te12"
+],
+"falten-falzen": [
+"pr-te-tb1",
+"pr-te-dah1"
+],
+"fasern-faeden": [
+"pr-nawi-tb1",
+"pr-te-tb3",
+"pr-ls-ne"
+],
+"filzen": [
+"pr-te-dah1",
+"pr-nawi-tb1"
+],
+"foerdertechnik": [
+"pr-te-tb2"
+],
+"grafisch-programmieren": [
+"pr-med",
+"pr-te-dah3"
+],
+"holz-baum-brett": [
+"pr-nawi-tb1",
+"pr-te-tb2"
+],
+"kleisterpapier-schoepfen": [
+"pr-te-dah1",
+"pr-te-tb5",
+"pr-nawi-tb1"
+],
+"knoten-flechten": [
+"pr-te-dah1"
+],
+"konstruktionen": [
+"pr-te-tb1",
+"pr-ls-te34"
+],
+"messen-anreissen": [
+"pr-te-dah1",
+"pr-te-tb2"
+],
+"motor-getriebe": [
+"pr-te-tb2",
+"pr-te-tb4"
+],
+"naehen-sticken": [
+"pr-te-dah1",
+"pr-te-tb2"
+],
+"oberflaechen": [
+"pr-nawi-tb1",
+"pr-te-dah1"
+],
+"papier-sorten": [
+"pr-nawi-tb1",
+"pr-te-tb5"
+],
+"planen-orientierungshilfen": [
+"pr-te-dah1",
+"pr-te-dah5"
+],
+"praesentieren-bewerten": [
+"pr-te-dah4",
+"pr-te-dah5"
+],
+"roboterspiel-algorithmen": [
+"pr-med",
+"pr-te-dah3"
+],
+"saegen-feilen-schleifen": [
+"pr-te-tb2",
+"pr-ls-te12"
+],
+"schneiden-kleben": [
+"pr-te-tb2",
+"pr-te-dah1"
+],
+"stromkreis-modell": [
+"pr-te-tb4",
+"pr-nawi-tb3"
+],
+"weben": [
+"pr-te-tb2",
+"pr-te-dah1",
+"pr-hist-tb3"
+],
+"werkraum-sicherheit": [
+"pr-te-dah3",
+"pr-te-tb2",
+"pr-ls-te12"
+]
+}
+
 def main(Z=Z):
     for p in (ROOT / "inhalte").glob("*/*.md"):
-        if p.stem not in Z: continue
+        if p.stem not in Z and p.stem not in PR: continue
         t = p.read_text(encoding="utf-8")
-        neu = re.sub(r"^lehrplan:.*$", "lehrplan: " + ", ".join(Z[p.stem].split()), t, count=1, flags=re.M)
+        if p.stem in Z: alt = Z[p.stem].split()
+        else:
+            m = re.search(r"^lehrplan:(.*)$", t, flags=re.M)
+            alt = [x for x in re.split(r"[,\s]+", m.group(1)) if x and not x.startswith("pr-")] if m else []
+        ids = alt + [x for x in PR.get(p.stem, []) if x not in alt]
+        neu = re.sub(r"^lehrplan:.*$", "lehrplan: " + ", ".join(ids), t, count=1, flags=re.M)
         if neu != t: p.write_text(neu, encoding="utf-8")
 if __name__ == "__main__":
     main()

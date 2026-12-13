@@ -3,7 +3,7 @@ titel: Knoten, Kordel, Zopf und Fadenlegen
 bereich: textil
 klassen: 1, 2
 kurz: Überhandknoten und Schleife, Kordel drehen, Dreier-Zopf flechten, Bilder aus Fäden legen.
-lehrplan: th26-we-5, th10-we-6
+lehrplan: th26-we-5, th10-we-6, pr-te-dah1
 bild: werken/knoten.svg
 laender: th
 schlagworte: Knoten, Überhandknoten, Schuhbindeknoten, Schleife, Kordel, drehen, Flechten, Dreier-Zopf, Fadenlegen, Freundschaftsband, Schlüsselanhänger, Wolle, Feinmotorik

@@ -3,7 +3,7 @@ titel: Sicherer Schulweg und Verkehrsregeln
 bereich: raum
 klassen: 1, 2
 kurz: Als Fußgänger sicher unterwegs: Ampel, Zebrastreifen, Sichtbarkeit und Verkehrszeichen.
-lehrplan: lsa-s12-umgebung, lsa-s12-verkehr, he-s-raum, th15-s-17
+lehrplan: lsa-s12-umgebung, lsa-s12-verkehr, he-s-raum, th15-s-17, pr-mob, pr-geo-dah2, pr-geo-dah3, pr-ls-geo12, pr-ls-mob
 bild: sachunterricht/ampel.svg
 schlagworte: Schulweg, Verkehrserziehung, Fußgänger, Ampel, Zebrastreifen, Bordsteinkante, links rechts links, Sichtbarkeit, Reflektoren, Verkehrszeichen, Schulbus, Bahnübergang, Ablenkung, Handy
 ---

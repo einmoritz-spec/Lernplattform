@@ -3,7 +3,7 @@ titel: Obstgehölze und Beeren
 bereich: anbau
 klassen: 2, 3, 4
 kurz: Obstbäume pflanzen, schneiden und ernten, Beerenobst anbauen, Sorten verkosten und Vitamin C vergleichen.
-lehrplan: th26-sg-4, th10-sg-2
+lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-ges
 bild: schulgarten/apfelbaum.svg
 laender: th
 buch: lkb 97–105 | mat 4.15, 4.16, 4.17, 4.18, 4.25

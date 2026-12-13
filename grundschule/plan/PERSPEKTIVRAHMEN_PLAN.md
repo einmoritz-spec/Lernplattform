@@ -1,3 +1,5 @@
+**Status: umgesetzt.** Zusätzliche ids gegenüber dem Plan: `pr-ue-0`, `pr-<persp>-dah-e`/`-tb-e` (Einführungen), `pr-4`, `pr-5`, `pr-6`, `pr-7`, `pr-8`.
+
 # Perspektivrahmen Sachunterricht – Plan für den Einbau
 
 Stand 13.12.2026: Plan (Opus). Umsetzung mit Sonnet, Schritt für Schritt.

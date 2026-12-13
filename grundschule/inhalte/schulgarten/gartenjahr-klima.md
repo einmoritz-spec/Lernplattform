@@ -3,7 +3,7 @@ titel: Das Gartenjahr, Wetter und Wasser
 bereich: natur
 klassen: 1, 2, 3, 4
 kurz: Arbeiten im Jahreslauf, Wetter beobachten, Wasser sparen und Folgen des Klimawandels im Garten.
-lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, th10-sg-4
+lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, th10-sg-4, pr-geo-tb1, pr-nawi-tb5
 bild: schulgarten/gartenjahr.svg
 laender: th
 buch: lkb 147, 159–162, 183–188 | mat 6.1, 4.7

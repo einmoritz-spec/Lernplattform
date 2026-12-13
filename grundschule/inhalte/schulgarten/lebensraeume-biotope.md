@@ -3,7 +3,7 @@ titel: Lebensräume im Garten: Biotope
 bereich: natur
 klassen: 3, 4
 kurz: Totholz, Teich, Hecke, Trockenmauer und Kalkschotterbeet: Lebensräume anlegen, pflegen und erkunden.
-lehrplan: th26-sg-8, th10-sg-4
+lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
 bild: schulgarten/lebensraeume.svg
 laender: th
 buch: lkb 78–90 | mat 3.5, 3.6

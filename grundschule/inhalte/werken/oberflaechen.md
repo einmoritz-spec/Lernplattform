@@ -3,7 +3,7 @@ titel: Oberflächen schützen und gestalten
 bereich: holz
 klassen: 3, 4
 kurz: Ölen, Wachsen, Beizen, Lasieren und Lackieren – warum Holz geschützt wird und was beim Arbeiten wichtig ist.
-lehrplan: th26-we-7, th26-we-8, th10-we-9, th10-we-10
+lehrplan: th26-we-7, th26-we-8, th10-we-9, th10-we-10, pr-nawi-tb1, pr-te-dah1
 bild: werken/oberflaechen.svg
 laender: th
 schlagworte: Oberfläche, Holzschutz, Ölen, Leinöl, Wachsen, Bienenwachs, Beizen, Lasieren, Lasur, Lackieren, Lack, Wasserbasis, Pinsel, Maserung, Selbstentzündung, Lappen, Lüften, Schleifen

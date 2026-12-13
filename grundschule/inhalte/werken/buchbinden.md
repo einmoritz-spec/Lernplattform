@@ -3,7 +3,7 @@ titel: Buchbinden
 bereich: papier
 klassen: 2, 3, 4
 kurz: Pappe beziehen, Gelenkverbindung mit Buchbinderleinen, Leinenecken – eine Mappe entsteht.
-lehrplan: th26-we-1, th26-we-2, th10-we-1, th10-we-2
+lehrplan: th26-we-1, th26-we-2, th10-we-1, th10-we-2, pr-te-dah1, pr-te-tb2
 bild: werken/buchbinden.svg
 laender: th
 schlagworte: Buchbinden, Buchbinderei, Pappe beziehen, Bezugspapier, Einschlag, Buchbinderleinen, Gelenk, Rücken, Leinenecken, Mappe, Notizbuch, Leim, Kleister, Laufrichtung, Falzbein

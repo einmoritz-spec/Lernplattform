@@ -26,6 +26,9 @@ python3 tools/build.py
 
 Das Skript prüft auch, ob jeder Lehrplan-Verweis existiert – und bricht ab, wenn in einem Abschnitt eine Zwischenüberschrift, ein Listenpunkt oder ein Absatz doppelt vorkommt. Neue Inhalte immer in die vorhandenen Unterpunkte einarbeiten, nie unten anhängen.
 
+### Perspektivrahmen Sachunterricht
+`lehrplaene/pr-sachunterricht.md` (`land: pr`) wird wie ein Lehrplan angezeigt (vierter Punkt in der Unterleiste, unabhängig vom Bundesland). Erzeugt aus dem PDF mit `tools/perspektivrahmen.py` (Textblöcke) und `tools/perspektivrahmen_md.py` (Markdown). Verweise von Themen: Kürzel `pr-…` in `tools/zuordnung.py` (Dict `PR`), Abschnitt „Perspektivrahmen“ auf der Themenseite. Plan: `plan/PERSPEKTIVRAHMEN_PLAN.md`.
+
 ### Aufbau einer Lehrplandatei
 
 ```
@@ -99,6 +102,8 @@ Schriften: Grundschrift (© Grundschulverband e. V. / Laborschule Bielefeld, nur
 ←/→ Unterleiste · ↑/↓ Seitenleiste · Strg+←/→ Fach · Esc zurück · f Suche · h Kopfzeile · m Merkliste · a Arbeitsblatt
 
 ## Quellen
+
+- GDSU (Hrsg.): Perspektivrahmen Sachunterricht, vollständig überarbeitete und erweiterte Ausgabe, Bad Heilbrunn: Klinkhardt 2013.
 
 Lehrplantexte Sachsen-Anhalt: LISA, CC BY-SA 4.0. Hessen: Kerncurricula 2011 (Deutsch, Sachunterricht vollständig; Mathematik noch zusammengefasst). Thüringen: Lehrpläne Mathematik, Deutsch, Schulgarten und Werken 2026 und 2010, Heimat- und Sachkunde 2015. Fakultative Inhalte (im Original grau) sind im Lehrplanformat mit `- ~ ` (ganzer Punkt) bzw. `{{…}}` (Teil) markiert. Seitenangaben sind PDF-Seiten des jeweiligen Originals.
 

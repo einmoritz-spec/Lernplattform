@@ -3,7 +3,7 @@ titel: Schneiden, Lochen und Kleben
 bereich: papier
 klassen: 1, 2, 3, 4
 kurz: Schere sicher führen, gerade und kurvige Risse schneiden, Handhebelschere, Lochzange, passende Klebstoffe.
-lehrplan: th26-we-2, th26-we-3, th10-we-2
+lehrplan: th26-we-2, th26-we-3, th10-we-2, pr-te-tb2, pr-te-dah1
 bild: werken/schneiden.svg
 laender: th
 schlagworte: Schneiden, Schere, Linkshänderschere, Handhebelschere, Papierschneidemaschine, Lochzange, Locheisen, Kleben, Klebestift, Flüssigkleber, Weißleim, Kleister, Zacken, Kurve, Riss, Schneidlinie

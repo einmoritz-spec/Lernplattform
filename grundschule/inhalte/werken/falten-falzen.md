@@ -3,7 +3,7 @@ titel: Falten und Falzen
 bereich: papier
 klassen: 1, 2, 3, 4
 kurz: Grundfaltformen, Falzbein richtig benutzen, Faltarbeiten und Origami.
-lehrplan: th26-we-1, th26-we-2, th10-we-2
+lehrplan: th26-we-1, th26-we-2, th10-we-2, pr-te-tb1, pr-te-dah1
 bild: werken/falten.svg
 laender: th
 schlagworte: Falten, Falzen, Falzbein, Grundfaltformen, Kante auf Kante, Ecke auf Ecke, Talfalte, Bergfalte, Origami, Faltschachtel, Papierschiff, Laufrichtung, Karton, Rillen

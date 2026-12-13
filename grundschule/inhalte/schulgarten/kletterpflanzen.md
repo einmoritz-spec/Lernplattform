@@ -3,7 +3,7 @@ titel: Kletterpflanzen
 bereich: gestalten
 klassen: 2, 3, 4
 kurz: Wie Pflanzen nach oben kommen: Kletterstrategien, Wandbegrünung, Bohnentipi, Rosenbogen und Rankgerüst.
-lehrplan: th26-sg-2, th26-sg-4
+lehrplan: th26-sg-2, th26-sg-4, pr-nawi-tb4, pr-nawi-tb5
 bild: schulgarten/klettern.svg
 laender: th
 buch: lkb 107–110 | mat 4.23, 4.24, 4.25

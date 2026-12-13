@@ -3,7 +3,7 @@ titel: Nähen und Sticken
 bereich: textil
 klassen: 3, 4
 kurz: Faden vorbereiten, Vor-, Stepp-, Überwendlich-, Langetten- und Kreuzstich, Knopf annähen, Applikation.
-lehrplan: th26-we-4, th26-we-5, th26-we-6, th10-we-6, th10-we-7, th10-we-8
+lehrplan: th26-we-4, th26-we-5, th26-we-6, th10-we-6, th10-we-7, th10-we-8, pr-te-dah1, pr-te-tb2
 bild: werken/stiche.svg
 laender: th
 schlagworte: Nähen, Sticken, Nadel, Faden, einfädeln, Einfädler, Endknoten, Vorstich, Steppstich, Überwendlichstich, Langettenstich, Kreuzstich, Knopf, Applikation, Stecknadel, Heften, Schnittmuster, Schablone, Filz, Aida, Stramin, Vernähen
