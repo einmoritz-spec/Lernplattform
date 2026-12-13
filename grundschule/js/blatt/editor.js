@@ -253,7 +253,7 @@ function bibZiel() {
   let z = $(".ab-bib-ziel", bib);
   if (!platzZiel || istSchmal()) { z?.remove(); return; }
   if (!z) { z = document.createElement("div"); z.className = "ab-bib-ziel"; $(".ab-bib-kopf", bib)?.after(z); }
-  z.innerHTML = `<span>Baustein für das <i>${IC.plus}</i> wählen</span><button data-bz="zu" data-tip="Abbrechen (Esc)">${IC.zu}</button>`;
+  z.innerHTML = `<span>Baustein wählen</span><button data-bz="zu" data-tip="Abbrechen (Esc)">${IC.zu}</button>`;
   z.onclick = e => { if (e.target.closest('[data-bz="zu"]')) { platzZiel = null; zeichne(); } };
 }
 /* Anzahl der Aufgaben so wählen, dass der Baustein in den freien Platz passt (daneben: bis zur Höhe der Nachbarn auffüllen) */
