@@ -809,6 +809,54 @@ function blaetterMenue(knopf) {
 }
 const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: "numeric" }) : "";
 
+/* ---------- Baustein-Verzeichnis: ausblenden (nur dort wieder einblenden) und endgültig löschen (nur dort) ---------- */
+let bbZ = lsGet("abBausteine", { aus: [], weg: [] });
+const bbSpeichern = () => lsSet("abBausteine", bbZ);
+const bbAus = t => bbZ.aus.includes(t) || bbZ.weg.includes(t);
+const bbWeg = t => bbZ.weg.includes(t);
+function bbSetze(t, status) { // "an" | "aus" | "weg"
+  bbZ.aus = bbZ.aus.filter(x => x !== t); bbZ.weg = bbZ.weg.filter(x => x !== t);
+  if (status === "aus") bbZ.aus.push(t); else if (status === "weg") bbZ.weg.push(t);
+  bbSpeichern();
+}
+/* Rechtsklick auf einen Baustein in der Bibliothek: erst nur ausblenden */
+function bibMenue(ev, el) {
+  const typ = el.dataset.typ; if (!typ || el.dataset.eigen || el.dataset.preset || el.classList.contains("ab-schnell-el")) return;
+  ev.preventDefault(); $(".ab-pop")?.remove();
+  const pop = document.createElement("div"); pop.className = "ab-pop ab-kmenue";
+  pop.innerHTML = `<button data-bm="aus">${IC.muell}<span>Löschen</span><small>blendet aus, wiederherstellen im Verzeichnis</small></button><button data-bm="verz">${IC.kategorie}<span>Baustein-Verzeichnis öffnen</span></button>`;
+  document.body.appendChild(pop);
+  pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, ev.clientX)) + "px"; pop.style.top = Math.max(8, Math.min(innerHeight - pop.offsetHeight - 8, ev.clientY)) + "px";
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
+  const aussen = e => { if (!pop.contains(e.target)) zu(); }, taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
+  setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
+  pop.onclick = e => { const a = e.target.closest("[data-bm]")?.dataset.bm; if (!a) return; zu();
+    if (a === "aus") { bbSetze(typ, "aus"); baueBib(); meldung(`„${B[typ]?.name || typ}“ ausgeblendet – im Baustein-Verzeichnis wieder einblendbar`); } else dateiZeigen("bausteine"); };
+}
+function bausteineIn(h) {
+  const alle = Object.values(B).filter(d => !d.versteckt && d.name), q = (bbQ || "").toLowerCase();
+  const stat = d => bbWeg(d.typ) ? "weg" : bbAus(d.typ) ? "aus" : "an", n = { an: 0, aus: 0, weg: 0 }; alle.forEach(d => n[stat(d)]++);
+  const treffer = d => (bbF === "alle" ? stat(d) !== "weg" : stat(d) === bbF) && (!q || (d.name + " " + (d.such || "")).toLowerCase().includes(q));
+  const karte = d => { const st = stat(d); return `<div class="ab-bbk ${st}" data-typ="${d.typ}"><span class="ab-bbk-ic"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg></span><b>${esc(d.name)}</b>
+      <span class="ab-bbk-wz">${st === "weg" ? `<button data-bb="an" class="ab-bbk-knopf">Wiederherstellen</button>` : `<button data-bb="${st === "an" ? "aus" : "an"}" class="ab-bbk-auge ${st === "an" ? "an" : ""}" data-tip="${st === "an" ? "Im Editor sichtbar – ausblenden" : "Ausgeblendet – einblenden"}">${IC.auge}</button>${st === "aus" ? `<button data-bb="weg" class="ab-bbk-muell" data-tip="Endgültig löschen">${IC.muell}</button>` : ""}`}</span></div>`; };
+  const gruppen = KAT.map(([k, nm]) => [k, nm, alle.filter(d => d.kat === k && treffer(d))]).filter(g => g[2].length);
+  h.innerHTML = `<h2>Baustein-Verzeichnis</h2><p class="ab-bb-intro">Alle Bausteine des Editors. Was du dort löschst, wird hier zuerst nur ausgeblendet. Endgültig löschen kannst du ausgeblendete Bausteine nur hier.</p>
+    <div class="ab-alle-leiste"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBbSuche" placeholder="Baustein suchen" value="${esc(bbQ || "")}"></div>
+    <div class="ab-seg klein" data-bbf>${[["alle", "Alle"], ["an", `Sichtbar ${n.an}`], ["aus", `Ausgeblendet ${n.aus}`], ["weg", `Gelöscht ${n.weg}`]].map(([v, t]) => `<button data-v="${v}" class="${bbF === v ? "an" : ""}">${t}</button>`).join("")}</div>
+    ${n.aus ? `<button class="ab-bbk-knopf" data-bb-alle="an">Alle einblenden</button>` : ""}</div>
+    ${gruppen.length ? gruppen.map(([k, nm, ds]) => `<section class="ab-bb-gruppe"><h3>${nm}<span>${ds.length}</span></h3><div class="ab-bb-raster">${ds.map(karte).join("")}</div></section>`).join("") : `<p class="ab-bb-leer">Nichts gefunden.</p>`}`;
+  const neu = () => { const sy = h.scrollTop; bausteineIn(h); baueBib(); h.scrollTop = sy; };
+  $("#abBbSuche", h).oninput = e => { bbQ = e.target.value; const pos = e.target.selectionStart; bausteineIn(h); const i = $("#abBbSuche", h); i.focus(); i.setSelectionRange(pos, pos); };
+  h.onclick = e => {
+    const f = e.target.closest("[data-bbf] button"); if (f) { bbF = f.dataset.v; return bausteineIn(h); }
+    if (e.target.closest("[data-bb-alle]")) { bbZ.aus = []; bbSpeichern(); return neu(); }
+    const b = e.target.closest("[data-bb]"), t = e.target.closest(".ab-bbk")?.dataset.typ; if (!b || !t) return;
+    if (b.dataset.bb === "weg" && !confirm(`„${B[t].name}“ endgültig löschen? Bereits benutzte Blätter bleiben unverändert.`)) return;
+    bbSetze(t, b.dataset.bb); neu();
+  };
+}
+let bbQ = "", bbF = "alle";
+
 /* ---------- Bibliothek ---------- */
 /* Bausteine nach Fach → Thema (AB.themenBausteine), z. B. Schulgarten → Gartengeräte */
 function themenFaecher() {
@@ -868,7 +916,7 @@ function themenBib() {
 }
 function baueBib() {
   const bib = $("#abBib");
-  const gruppen = KAT.map(([k, n]) => [k, n, Object.values(B).filter(d => d.kat === k && !d.versteckt)]).filter(g => g[2].length);
+  const gruppen = KAT.map(([k, n]) => [k, n, Object.values(B).filter(d => d.kat === k && !d.versteckt && !bbAus(d.typ))]).filter(g => g[2].length);
   bib.innerHTML = `<div class="ab-bib-kopf"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBibSuche" placeholder="Baustein suchen"></div><button class="ab-zuklapp" data-tip="Einklappen">${IC.links}</button></div>
     <button class="ab-aufklapp" data-tip="Bausteine">${IC.rechts}</button>
     <div class="ab-schnell">${[["ueberschrift", IC.ueberschrift, "Titel"], ["text", IC.text, "Text"], ["bild", IC.bild, "Bild"], ["kasten", IC.kategorie, "Kasten"], ["tabelle", IC.tabelle, "Tabelle"], ["linien", IC.linien, "Linien"], ["linie", IC.trenner, "Trenner"], ["umbruch", IC.umbruch, "Umbruch"]].filter(([t]) => B[t]).map(([t, ic, n]) => `<button class="ab-bib-el ab-schnell-el" data-typ="${t}" data-such="" data-tip="${esc(B[t].name)} einfügen">${ic}<span>${n}</span></button>`).join("")}</div>
@@ -889,7 +937,7 @@ function baueBib() {
     const w = e.target.closest("[data-eigenweg]");
     if (w) { const eg = ABSpeicher.eigene().find(x => x.id === w.dataset.eigenweg); if (eg && confirm(`„${eg.name}“ aus „Meine Bausteine“ entfernen?`)) ABSpeicher.eigenesLoeschen(eg.id).then(baueBib); }
   };
-  $$(".ab-bib-el", bib).forEach(el => el.onpointerdown = ev => ziehStart(ev, { neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, el }));
+  $$(".ab-bib-el", bib).forEach(el => { el.onpointerdown = ev => { if (ev.button === 0) ziehStart(ev, { neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, el }); }; el.oncontextmenu = ev => bibMenue(ev, el); });
 }
 
 /* ---------- Seiten zeichnen ---------- */
@@ -1249,7 +1297,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
     switch (f.t) {
       case "text": return `<div class="ab-f">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.platzhalter ? `placeholder="${esc(f.platzhalter)}"` : ""} value="${esc(wert ?? "")}"></div>`;
       case "lang": if (f.rich) return `<div class="ab-f">${lab}${richFeld(f.k, wert, f.zeilen || 4, f.gen)}</div>`;
-        return `<div class="ab-f">${lab}<textarea id="${id}" data-k="${f.k}" rows="${f.zeilen || 4}" ${f.gen ? "data-gen" : ""}>${esc(wert ?? "")}</textarea></div>`;
+        return `<div class="ab-f">${lab}<textarea id="${id}" data-k="${f.k}" rows="${f.zeilen || 4}" ${f.gen ? "data-gen" : ""} ${f.platzhalter ? `placeholder="${esc(f.platzhalter)}"` : ""} spellcheck="false">${esc(wert ?? "")}</textarea></div>`;
       case "zahl": return zahlFeld(f, id, wert, lab);
       case "an": return `<label class="ab-f ab-schalter"><input type="checkbox" data-k="${f.k}" ${f.gen ? "data-gen" : ""} ${(f.standard ? wert !== false : wert) ? "checked" : ""}><span></span><em>${esc(lt)}${lh ? `<small>${esc(lh)}</small>` : ""}</em></label>`;
       case "wahl": {
@@ -2407,14 +2455,14 @@ function dateiZeigen(seite) {
   box.hidden = false;
   const handy = istHandy();
   if (!handy && seite === "menue") seite = dateiSeite = "blaetter";
-  const TITEL = { blaetter: "Meine Blätter", neu: "Neu", info: "Informationen", export: "Exportieren", drucken: "Drucken" };
+  const TITEL = { blaetter: "Meine Blätter", bausteine: "Bausteine", neu: "Neu", info: "Informationen", export: "Exportieren", drucken: "Drucken" };
   const p = (v, ic, n) => `<button data-dseite="${v}" class="${seite === v ? "an" : ""}">${ic}<span>${n}</span>${handy ? IC.rechts : ""}</button>`;
   const ak = (v, ic, n) => `<button data-daktion="${v}">${ic}<span>${n}</span></button>`;
   box.classList.toggle("menue", handy && seite === "menue");
   if (handy && seite !== "menue") {
     box.innerHTML = `<div class="ab-datei-leiste"><button data-dseite="menue" aria-label="Zurück">${IC.links}</button><b>${TITEL[seite] || ""}</b><button data-daktion="zu" aria-label="Schließen">${IC.zu}</button></div><div class="ab-datei-inhalt" id="abDateiInhalt"></div>`;
   } else box.innerHTML = `<nav class="ab-datei-nav">${handy ? `<div class="ab-datei-leiste"><span></span><b>Datei</b><button data-daktion="zu" aria-label="Schließen">${IC.zu}</button></div>` : `<button class="ab-datei-zurueck" data-daktion="zu">${IC.links}Zurück</button>`}
-    ${p("blaetter", IC.ordner, "Meine Blätter")}${p("neu", IC.plus, "Neu")}${p("info", IC.info, "Informationen")}<span class="ab-datei-trenn"></span>
+    ${p("blaetter", IC.ordner, "Meine Blätter")}${p("bausteine", IC.kategorie, "Bausteine")}${p("neu", IC.plus, "Neu")}${p("info", IC.info, "Informationen")}<span class="ab-datei-trenn"></span>
     ${ak("laden", IC.laden, "Datei laden")}${ak("sichern", IC.sichern, "Als Datei sichern")}${ak("teilen", IC.teilen, "Link teilen")}${ak("vorlage", IC.vorlage, "Als Vorlage speichern")}<span class="ab-datei-trenn"></span>
     ${p("export", IC.pdf, "Exportieren")}${p("drucken", IC.druck, "Drucken")}</nav>${handy ? "" : `<div class="ab-datei-inhalt" id="abDateiInhalt"></div>`}`;
   box.onclick = e => {
@@ -2425,6 +2473,7 @@ function dateiZeigen(seite) {
   };
   const inh = $("#abDateiInhalt"); if (!inh) return;
   if (seite === "blaetter") browserIn(inh);
+  else if (seite === "bausteine") bausteineIn(inh);
   else if (seite === "neu") neuIn(inh);
   else if (seite === "info") infoIn(inh);
   else if (seite === "export" || seite === "drucken") ausgabeIn(inh, seite);

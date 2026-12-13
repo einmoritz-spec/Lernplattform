@@ -107,7 +107,15 @@ const ZF_SAETZE = [["Lena", "spielen", "im Garten"], ["Tim", "lesen", "ein spann
   ["Der Vogel", "fliegen", "auf den Baum"], ["Jonas", "finden", "einen Stein"], ["Lisa", "malen", "ein Bild"], ["Der Frosch", "springen", "in den Teich"], ["Mama", "kaufen", "Äpfel"],
   ["Leon", "essen", "eine Banane"], ["Anna", "helfen", "ihrer Freundin"], ["Das Baby", "lachen", "laut"], ["Max", "werfen", "den Ball"], ["Sara", "gehen", "in den Park"]];
 const ZF = { praesens: "Präsens", praeteritum: "Präteritum", perfekt: "Perfekt", futur: "Futur" };
-const zfSatz = ([s, inf, rest], zf) => { const v = V[inf]; return zf === "praesens" ? `${s} ${v[1]} ${rest}.` : zf === "praeteritum" ? `${s} ${v[2]} ${rest}.` : zf === "perfekt" ? `${s} ${v[3]} ${rest} ${v[4]}.` : `${s} wird ${rest} ${inf}.`; };
+const zfSatz = ([s, inf, rest], zf, ev) => { const v = ev?.[inf] || V[inf]; return (zf === "praesens" ? `${s} ${v[1]} ${rest}.` : zf === "praeteritum" ? `${s} ${v[2]} ${rest}.` : zf === "perfekt" ? `${s} ${v[3]} ${rest} ${v[4]}.` : `${s} wird ${rest} ${inf}.`).replace(/ +/g, " ").replace(" .", "."); };
+/* eigene Verben: bekannte aus der Liste, sonst regelmäßig gebildet oder mit angegebenen Formen („laufen, läuft, lief, ist gelaufen“) */
+function zfVerb(z) {
+  const q = z.split(/\s*[,;]\s*/).filter(Boolean), inf = q[0];
+  if (!/^[a-zäöüß]{3,}en$|^[a-zäöüß]{2,}(eln|ern)$/i.test(inf || "")) return null;
+  if (q.length === 1) { if (V[inf]) return V[inf]; const st = inf.replace(/e?n$/, ""), et = /(?:[dt]|(?:ch|[bdfgkpt])[nm])$/.test(st), ge = /^(be|ge|er|ver|zer|ent|emp|miss)|ieren$/.test(inf) ? "" : "ge"; return [inf, st + (et ? "et" : "t"), st + (et ? "ete" : "te"), "hat", ge + st + (et ? "et" : "t"), 1]; }
+  if (q.length < 4) return null;
+  const pz = q[3].split(/\s+/), ptz = pz.pop(); return [inf, q[1], q[2], pz[0] || "hat", ptz, 0];
+}
 const ZF_ANW = { tabelle: "Ergänze die Tabelle.", saetze: "Schreibe den Satz in der neuen Zeitform." };
 function zfGen(d) {
   standards(d, ZF_ANW, d.modus || "tabelle");
@@ -129,6 +137,19 @@ baustein("zeitformen", {
     { t: "wahl", k: "von", l: "Von", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" }, { t: "wahl", k: "nach", l: "Nach", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" },
     { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "saetze" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 20, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    ohne: ["n", "verben"],
+    felder: [{ k: "eigenVB", l: "Verben (je Zeile eins)", z: 6, modi: ["tabelle"], platzhalter: "spielen", beispiel: "spielen\nlaufen\nlesen\nmalen" },
+      { k: "eigenSZ", l: "Sätze: Verb in [ ] (je Zeile einer)", z: 6, modi: ["saetze"], platzhalter: "Lena [spielen] im Garten.", beispiel: "Lena [spielen] im Garten.\nTim [lesen] ein spannendes Buch.\nDer Hund [laufen] über die Wiese." }],
+    hinweis: d => d.modus === "saetze" ? "Das Verb steht in [ ] als Grundform; der Satz handelt von einer Person (er/sie/es)." : "Bekannte Verben genügen als Grundform. Sonst: „laufen, läuft, lief, ist gelaufen“.",
+    apply(d) {
+      d.ev = {}; const fehl = [], sp = d.spalten || ["inf", ...(d.formen || ["praesens", "praeteritum", "perfekt"])];
+      if (d.modus === "saetze") { d.items = zeilen(d.eigenSZ).map(z => { const m = /^(.+?)\s*\[([^\]]+)\]\s*(.*?)\.?$/.exec(z), v = m && zfVerb(m[2].trim()); if (!v) { fehl.push(z); return null; } d.ev[v[0]] = v; return { s: [m[1].trim(), v[0], m[3].trim()], von: d.von || "praesens", nach: d.nach || "praeteritum" }; }).filter(Boolean); return fehl; }
+      d.spalten = sp; let n = 0;
+      d.items = zeilen(d.eigenVB).map(z => { const v = zfVerb(z); if (!v) { fehl.push(z); return null; } d.ev[v[0]] = v; const k = n++; return { v: v[0], sicht: sp.map((_, i) => i === 0 || (!!d.gemischt && (k + i) % 3 === 0)) }; }).filter(Boolean);
+      return fehl;
+    },
+  },
   gen: zfGen,
   render(d, c) {
     if (!d.items) zfGen(d);
@@ -137,9 +158,9 @@ baustein("zeitformen", {
     if (d.modus === "saetze") {
       const art = linArt(d, c);
       d.items.forEach((it, i) => {
-        const s = satz([{ t: `${i + 1}. `, b: true }, { t: zfSatz(it.s, it.von) }, { t: `  → ${ZF[it.nach]}`, grau: true }], { w: c.w, size: c.size, fam: c.fam, y0: y });
+        const s = satz([{ t: `${i + 1}. `, b: true }, { t: zfSatz(it.s, it.von, d.ev) }, { t: `  → ${ZF[it.nach]}`, grau: true }], { w: c.w, size: c.size, fam: c.fam, y0: y });
         svg += s.svg; y += s.h + 1;
-        const Lz = lineatur(art, c.w, 1); svg += gT(y, Lz.svg + (c.loes ? AB.loesAufLinien(zfSatz(it.s, it.nach), Lz, art, c) : "")); y += Lz.h + 3; br.push(y);
+        const Lz = lineatur(art, c.w, 1); svg += gT(y, Lz.svg + (c.loes ? AB.loesAufLinien(zfSatz(it.s, it.nach, d.ev), Lz, art, c) : "")); y += Lz.h + 3; br.push(y);
       });
       return { h: y - 3, svg, br };
     }
@@ -152,7 +173,7 @@ baustein("zeitformen", {
     sp.forEach((k, i) => { svg += S.rect(i * cw, 0, cw, kh, { fill: "#eef1f4", d: .35 }) + `<g transform="translate(0 ${r2((kh - kt[i].h) / 2)})">${kt[i].svg}</g>`; });
     y = kh;
     d.items.forEach(it => {
-      const v = V[it.v], form = { inf: v[0], praesens: "er " + v[1], praeteritum: "er " + v[2], perfekt: `er ${v[3]} ${v[4]}`, futur: `er wird ${v[0]}` };
+      const v = d.ev?.[it.v] || V[it.v], form = { inf: v[0], praesens: "er " + v[1], praeteritum: "er " + v[2], perfekt: `er ${v[3]} ${v[4]}`, futur: `er wird ${v[0]}` };
       const zellen = sp.map((k, i) => { const t = form[k], tb = txtBreite(t, o), sz = tb > cw - 4 ? Math.max(o.size * .8, o.size * (cw - 4) / tb) : o.size; return satz(t, { w: cw - 4, size: sz, fam: c.fam, lh: 1.1, x0: i * cw + 2, y0: 0, farbe: it.sicht[i] ? undefined : L }); });
       const rh = Math.max(zh, ...zellen.map(t => t.h + 2.4));
       sp.forEach((k, i) => { const vis = it.sicht[i]; svg += S.rect(i * cw, y, cw, rh, { d: .3 }); if (vis || c.loes) svg += `<g transform="translate(0 ${r2(y + (rh - zellen[i].h) / 2)})">${zellen[i].svg}</g>`; });
@@ -182,6 +203,20 @@ baustein("rede", {
     { t: "wahl", k: "stellung", l: "Begleitsatz", o: [["vorne", "Vorne"], ["hinten", "Hinten"], ["gemischt", "Gemischt"]], gen: true, wenn: d => d.modus === "zeichen" },
     { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "umstellen" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 15, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    ohne: ["n", "stellung"],
+    felder: [{ k: "eigenRD", l: "Sätze mit wörtlicher Rede (je Zeile einer)", z: 6, platzhalter: "Mia sagt: „Ich komme gleich.“", beispiel: "Mia sagt: „Ich komme gleich.“\n„Kommst du mit?“, fragt Tim.\nOma ruft: „Pass auf!“" }],
+    hinweis: "Schreibe die Sätze fertig, mit Anführungszeichen und Satzzeichen. Vorangestellter und nachgestellter Begleitsatz werden erkannt.",
+    apply(d) {
+      const fehl = [], art = w => /^(der|die|das|ein|eine)\s/i.test(w) ? w[0].toLowerCase() + w.slice(1) : w;
+      d.items = zeilen(d.eigenRD).map(z => {
+        let m = /^(.+?)\s+(\S+):\s*[„"“](.+?)([.!?]?)[“"”]\s*$/.exec(z), vorn = true;
+        if (!m) { const h = /^[„"“](.+?)([.!?]?)[“"”],?\s+(\S+)\s+(.+?)\.?\s*$/.exec(z); if (h) { m = [0, h[4], h[3], h[1], h[2]]; vorn = false; } }
+        if (!m) { fehl.push(z); return null; }
+        return { r: [art(m[1].trim()), m[2], m[3].trim(), m[4] || "."], vorn };
+      }).filter(Boolean); return fehl;
+    },
+  },
   gen: redeGen,
   render(d, c) {
     if (!d.items) redeGen(d);
@@ -223,12 +258,19 @@ baustein("wortfeld", {
   anw: "Finde Wörter, die besser passen.",
   f: [{ t: "wahl", k: "wort", l: "Wortfeld", o: Object.keys(WORTFELDER).map(k => [k, k]), gen: true },
     { t: "zahl", k: "strahlen", l: "Strahlen", min: 4, max: 12, gen: true }, { t: "an", k: "vorgeben", l: "Wörter zur Auswahl zeigen" }, { t: "wuerfel" }],
+  eigen: {
+    ohne: ["wort", "strahlen"],
+    felder: [{ k: "eigenWF", l: "Wort in der Mitte, darunter die Wörter (je Zeile eins)", z: 8, platzhalter: "sagen", beispiel: "sagen\nrufen\nflüstern\nfragen\nantworten\nschreien\nerzählen\nmurmeln" }],
+    hinweis: "Die erste Zeile steht in der Mitte, die übrigen werden die Strahlen (höchstens zwölf).",
+    apply(d) { const z = zeilen(d.eigenWF); d.wortE = z[0] || "Wort"; d.wahl = z.slice(1, 13); return []; },
+  },
   gen: wortfeldGen,
   render(d, c) {
     if (!d.wahl) wortfeldGen(d);
+    const wort = d.eigenAn && d.wortE ? d.wortE : d.wort;
     const n = d.wahl.length, rx = Math.max(20, Math.min(70, c.w / 2 - 38)), H = 78, cx = c.w / 2, cy = H / 2, o = { fam: c.fam, size: c.size };
     let svg = "";
-    const ew = txtBreite(d.wort, { ...o, b: true }) + 10;
+    const ew = txtBreite(wort, { ...o, b: true }) + 10;
     for (let i = 0; i < n; i++) {
       const a = -Math.PI / 2 + i * 2 * Math.PI / n, ex = cx + Math.cos(a) * rx, ey = cy + Math.sin(a) * (H / 2 - 5);
       svg += S.linie(cx + Math.cos(a) * ew / 2, cy + Math.sin(a) * 7, ex - Math.cos(a) * 2, ey - Math.sin(a) * 2, { d: .35 });
@@ -236,9 +278,9 @@ baustein("wortfeld", {
       svg += S.linie(lx, ey + 1, lx + 34, ey + 1, { d: .3 });
       if (c.loes) svg += txt(lx + 17, ey, d.wahl[i], { ...o, size: c.size * .85, anchor: "mitte", farbe: L });
     }
-    svg += `<ellipse cx="${r2(cx)}" cy="${r2(cy)}" rx="${r2(ew / 2)}" ry="7" fill="#fff8de" stroke="#e0a400" stroke-width=".5"/>` + txt(cx, cy + 1.8, d.wort, { ...o, b: true, anchor: "mitte" });
+    svg += `<ellipse cx="${r2(cx)}" cy="${r2(cy)}" rx="${r2(ew / 2)}" ry="7" fill="#fff8de" stroke="#e0a400" stroke-width=".5"/>` + txt(cx, cy + 1.8, wort, { ...o, b: true, anchor: "mitte" });
     let h = H + 4;
-    if (d.vorgeben) { const andere = mischen(Object.entries(WORTFELDER).filter(([k]) => k !== d.wort).flatMap(([, w]) => w)).slice(0, 3); const kk = kaertchen(mischen([...d.wahl, ...andere]), h + 1, c); svg += kk.svg; h += kk.h + 1; }
+    if (d.vorgeben) { const andere = mischen(Object.entries(WORTFELDER).filter(([k]) => k !== wort).flatMap(([, w]) => w)).slice(0, 3); const kk = kaertchen(mischen([...d.wahl, ...andere]), h + 1, c); svg += kk.svg; h += kk.h + 1; }
     return { h, svg, br: [h] };
   },
 });
@@ -258,6 +300,15 @@ baustein("reime", {
   anw: RM_ANW.verbinden,
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["verbinden", "Verbinden"], ["ergaenzen", "Ergänzen"], ["finden", "Frei finden"]], gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 12, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    mischt: true,
+    felder: [{ k: "eigenRM", l: "Reimpaare (je Zeile ein Paar)", z: 7, platzhalter: "Maus - Haus", beispiel: "Maus - Haus\nHund - Mund\nKind - Wind\nTasche - Flasche" }],
+    hinweis: "Je Zeile zwei Reimwörter, getrennt durch Strich oder Komma. Beim Verbinden steht die rechte Spalte durchmischt.",
+    apply(d) {
+      const fehl = []; d.paare = zeilen(d.eigenRM).map(z => { const q = z.split(/\s*(?:,|;|–|-|=)\s*/).filter(Boolean); if (q.length !== 2) { fehl.push(z); return null; } return q; }).filter(Boolean);
+      let r; do r = mischen(d.paare.map(p => p[1])); while (d.paare.length > 2 && r.every((w, i) => w === d.paare[i][1])); d.rechts = r; return fehl;
+    },
+  },
   gen: reimGen,
   render(d, c) {
     if (!d.paare) reimGen(d);
