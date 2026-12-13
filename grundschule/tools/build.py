@@ -309,6 +309,7 @@ REIHEN = {
     "gd": ("Grundschule Deutsch", "deutsch"),
     "gs": ("Grundschule Sachunterricht", "sachunterricht"),
     "fm": ("Fördermagazin Grundschule", "foerder"),
+    "pg": ("Praxis Grundschule", "fach"),
 }
 ARTEN = {"Grundlagen", "Unterrichtsidee", "Leistung & Beurteilung", "Eltern", "Knobelei", "Magazin"}
 
