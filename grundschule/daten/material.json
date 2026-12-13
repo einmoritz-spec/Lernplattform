@@ -248,5 +248,21 @@
  "3.6": {
   "titel": "Exuvien am Teich",
   "bild": "bilder/material/lkbm-3.6.png"
+ },
+ "2.1": {
+  "titel": "Eine Gurke im Klassenzimmer",
+  "bild": "bilder/material/lkbm-2.1.png"
+ },
+ "2.3": {
+  "titel": "Radieschen in der Kiste",
+  "bild": "bilder/material/lkbm-2.3.png"
+ },
+ "2.4": {
+  "titel": "Mini-Hochbeet",
+  "bild": "bilder/material/lkbm-2.4.png"
+ },
+ "2.5": {
+  "titel": "Pflanzquadrate",
+  "bild": "bilder/material/lkbm-2.5.png"
  }
 }
