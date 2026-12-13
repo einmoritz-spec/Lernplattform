@@ -188,5 +188,21 @@ function vorschauSvg(b, doc) {
   const r = AB.rendere(b, { ...AB.ctxBasis(doc, false), w }, 1);
   return { h: r.h, w, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 ${w + 4} ${r.h + 4}" style="fill:#16202b;stroke:none;stroke-width:0">${r.svg}</svg>` };
 }
+/* Materialblätter (Praxis Grundschule 4/2025) als Vorschläge auf den Themenseiten */
+{
+  const MT = {
+    "sachunterricht/klassengemeinschaft": ["m01", "m02", "m03", "m04", "m05", "m06"],
+    "sachunterricht/lebensgeschichte": ["m03", "m04", "m05", "m06"],
+    "mathe/zahlen-bis-20": ["m07", "m08", "m09", "m10", "m11", "m12", "m13"],
+    "deutsch/handschrift": ["m33", "m34", "m35", "m36", "m17"],
+    "deutsch/lesen-lernen": ["m14", "m15", "m16"], "deutsch/kinderbuch": ["m14", "m15", "m16"],
+    "deutsch/sprachvielfalt": ["m18", "m19", "m20", "m21", "m22", "m23"], "deutsch/zuhoeren": ["m18", "m19", "m20", "m21", "m22", "m23"],
+    "sachunterricht/muell": ["m24", "m25", "m26", "m27", "m28", "m29", "m30", "m31", "m32", "m37"],
+  };
+  const NAME = id => (AB.MATERIAL || []).find(m => m[0] === id);
+  for (const [k, ids] of Object.entries(MT)) {
+    SPEZIAL[k] = [...(SPEZIAL[k] || []), ...ids.map(id => ["material", { blatt: id }, (NAME(id) || [])[2] ? "Material: " + NAME(id)[2] : "Materialblatt"])];
+  }
+}
 Object.assign(AB, { vorschlaege, vorschlagBaustein, vorschauSvg });
 })();
