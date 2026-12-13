@@ -789,3 +789,5 @@ body.ab-zieht-ecke .ab-platz,body.ab-zieht-breite .ab-platz{display:none}
 .ab-platz:not(.neben) span{margin-top:4px}
 .ab-platz span{width:52px;height:44px}
 .ab-platz span svg{width:24px;height:24px}
+.ab-platz.neuseite{overflow:visible}
+.ab-platz.neuseite span{position:absolute;top:6px;left:50%;transform:translateX(-50%)}
