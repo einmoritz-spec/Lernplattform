@@ -107,6 +107,9 @@ function step(list, current, dir){
   return list[Math.max(0, Math.min(list.length - 1, (i < 0 ? (dir > 0 ? -1 : list.length) : i) + dir))];
 }
 function onKey(e){
+  if((e.key === '<' || e.key === '>') && !typing(e) && !e.ctrlKey && !e.metaKey && !e.altKey && document.querySelector('.side-collapse')){
+    e.preventDefault(); store.set('sideCollapsed', !store.settings().sideCollapsed); applyCollapse(); return;
+  }
   if(e.key === 'Escape'){
     if($('.top-menu')){ closeMenu(); return; }
     if(!$('#popover').hidden){ $('#popover').hidden = true; return; }

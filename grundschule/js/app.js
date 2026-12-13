@@ -977,6 +977,7 @@ function binden() {
       es.forEach((a, k) => a.classList.toggle("aktiv", k === n)); es[n].scrollIntoView({ block: "nearest" });
       document.getElementById(es[n].dataset.ziel)?.scrollIntoView({ behavior: "smooth" }); return;
     }
+    if (e.key === "<" || e.key === ">") { const k = $("#mitLeiste .einklapp:not([hidden])") && ($("#mitLeiste").classList.contains("zu") ? $("#leiste .aufklapp") : $("#leiste .zuklapp")); if (k) { e.preventDefault(); k.click(); } return; }
     if (e.key === "f") { e.preventDefault(); sucheAuf(); }
     else if (e.key === "h") document.body.classList.toggle("kopf-weg");
     else if (e.key === "m") location.hash = "#/merkliste";
