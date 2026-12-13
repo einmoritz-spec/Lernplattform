@@ -154,6 +154,7 @@ function einfuegen(b, index) {
   const pz = index == null && !wahl ? platzZiel : null; platzZiel = null;
   if (pz) { index = Math.min(pz.index, doc.bs.length); if (pz.bf < .999) { b.bf = pz.bf; delete b.br; delete b.pos; } anPlatzAnpassen(b, pz); }
   if (index == null) { const i = doc.bs.findIndex(x => x.id === wahl); index = i < 0 ? doc.bs.length : i + 1; }
+  if (pz?.neuSeite) { doc.bs.splice(index, 0, neuerBaustein("umbruch")); index++; }
   doc.bs.splice(index, 0, b); wahl = b.id; wahlFrei = null;
   geaendert(true);
   requestAnimationFrame(() => requestAnimationFrame(() => $(`.ab-bs[data-id="${b.id}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" })));
@@ -161,7 +162,8 @@ function einfuegen(b, index) {
 /* ---------- Freie Plätze: dezentes + unter dem letzten Baustein einer Seite und rechts neben schmalen Bausteinen ---------- */
 let platzZiel = null, PLAETZE = [];
 function plaetzeFinden() {
-  const out = []; if (!doc.bs.length || geteilt) return out;
+  const out = []; if (geteilt) return out;
+  let lastIdx = -1;
   const MIN_W = L.cw * .2, MIN_H = 22;
   for (const p of L.seiten) {
     const st = p.stuecke.filter(x => !x.umbruch), x0 = L.m + (p.dx || 0), y0 = L.m + (p.dy || 0), rechts = x0 + L.cw;
@@ -177,17 +179,18 @@ function plaetzeFinden() {
       const letzter = z.reduce((a, x) => idx(x.b.id) > idx(a.b.id) ? x : a);
       out.push({ seite: p.nr, x: ende + ABSTAND, y: z[0].y, w: frei, h, bf: Math.round(bf * 1000) / 1000, index: idx(letzter.b.id) + 1, neben: true });
     }
-    // unten auf der Seite
+    // unten auf der Seite (auch auf leeren Seiten)
     const unten = L.unten + (p.dy || 0), boden = st.length ? Math.max(...st.map(x => x.y + x.h)) : y0 + (p.nr === 0 && L.kopf.h ? L.kopf.h + 5 : 0);
     const frei = unten - boden - ABSTAND;
-    if (frei >= MIN_H && st.length) {
-      const letzter = st.reduce((a, x) => idx(x.b.id) > idx(a.b.id) ? x : a);
-      out.push({ seite: p.nr, x: x0, y: boden + ABSTAND, w: L.cw, h: frei, bf: 1, index: idx(letzter.b.id) + 1, neben: false });
-    }
+    const letzter = st.length ? st.reduce((a, x) => idx(x.b.id) > idx(a.b.id) ? x : a) : null;
+    if (letzter) lastIdx = Math.max(lastIdx, idx(letzter.b.id));
+    if (frei >= MIN_H) out.push({ seite: p.nr, x: x0, y: boden + ABSTAND, w: L.cw, h: frei, bf: 1, index: letzter ? idx(letzter.b.id) + 1 : Math.min(lastIdx + 1, doc.bs.length), neben: false });
+    // unter der letzten Seite: neue Seite beginnen
+    if (p === L.seiten[L.seiten.length - 1] && st.length) out.push({ seite: p.nr, x: x0, y: L.H, w: L.cw, h: 0, bf: 1, index: doc.bs.length, neben: false, neuSeite: true });
   }
   return out;
 }
-const platzHtml = p => PLAETZE.map((q, i) => q.seite !== p.nr ? "" : `<button class="ab-platz${platzZiel && platzZiel.nr === i ? " aktiv" : ""}${q.neben ? " neben" : ""}" data-platz="${i}" aria-label="Baustein hier einfügen" data-tip="${q.neben ? "Baustein daneben einfügen" : "Baustein hier einfügen"}" style="left:${q.x / L.W * 100}%;top:${q.y / L.H * 100}%;width:${q.w / L.W * 100}%;height:${Math.min(q.h, q.neben ? q.h : 60) / L.H * 100}%"><span>${IC.plus}</span></button>`).join("");
+const platzHtml = p => PLAETZE.map((q, i) => q.seite !== p.nr ? "" : `<button class="ab-platz${platzZiel && platzZiel.nr === i ? " aktiv" : ""}${q.neben ? " neben" : ""}${q.neuSeite ? " neuseite" : ""}" data-platz="${i}" aria-label="Baustein hier einfügen" data-tip="${q.neben ? "Baustein daneben einfügen" : "Baustein hier einfügen"}" style="left:${q.x / L.W * 100}%;top:${q.y / L.H * 100}%;width:${q.w / L.W * 100}%;height:${(q.neuSeite ? 0 : Math.min(q.h, q.neben ? q.h : 60)) / L.H * 100}%"><span>${IC.plus}</span></button>`).join("");
 function platzWaehlen(i) {
   const q = PLAETZE[i]; if (!q) return;
   if (platzZiel && platzZiel.nr === i) { platzZiel = null; zeichne(); return; }
