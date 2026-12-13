@@ -419,6 +419,21 @@ baustein("zahlenmauer", {
     { t: "zahl", k: "ziel", l: "Deckstein", min: 3, max: 10000, gen: true, wenn: d => d.aufbau === "ziel" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
   gen: mauerGen,
+  zahlSperre: d => !!d.aufbau && d.aufbau !== "zufall",
+  /* Stein ändern: ein Grundstein darunter gleicht die Differenz aus, alles darüber rechnet sich neu */
+  zahlEdit(d, [i, ri, ci], v) {
+    const m = d.items?.[i]; if (!m || !Number.isInteger(v) || v < 0) return false;
+    const st = m.reihen[0].length, unten = [...m.reihen[0]], delta = v - m.reihen[ri][ci];
+    if (ri === 0) unten[ci] = v;
+    else {
+      const idx = Array.from({ length: ri + 1 }, (_, j) => ci + j), koef = j => binom(ri, j);
+      const kand = idx.map((u, j) => [u, koef(j)]).filter(([u, kf]) => Number.isInteger(delta / kf) && unten[u] + delta / kf >= 0);
+      if (!kand.length) return false;
+      const [u, kf] = kand[0]; unten[u] += delta / kf;
+    }
+    if (unten.length !== st) return false;
+    m.reihen = mauerAus(unten); return true;
+  },
   render(d, c) {
     if (!d.items) mauerGen(d);
     const st = d.stufen, stellen = String(d.max).length;
@@ -431,7 +446,9 @@ baustein("zahlenmauer", {
         const xx = ox + ci * bw + ri * bw / 2, yy = oy + mh - (ri + 1) * bh;
         svg += S.rect(xx, yy, bw, bh, { d: .35 });
         const zeig = m.sicht.includes(`${ri},${ci}`);
+        AB.txMeta({ z: [i, ri, ci] });
         if (zeig || c.loes) svg += txt(xx + bw / 2, yy + bh * .7, zahl(v), { fam: c.fam, size: Math.min(c.size, bh * .62 / PT), anchor: "mitte", farbe: zeig ? FARBE.tinte : L });
+        AB.txMeta(null);
       }));
     });
     const br = []; for (let i = 1; i <= R.zeilen; i++) br.push(i * (mh + gap) - gap);

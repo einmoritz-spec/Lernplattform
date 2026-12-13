@@ -1214,6 +1214,13 @@ function elementZu(speichern) {
   const neu = e.ce.textContent.replace(/\s+/g, " ").trim();
   if (neu === e.alt) return;
   const b = doc.bs.find(x => x.id === e.id); if (!b) return;
+  // Zahl in einem Baustein mit Zusammenhang (Mauer, Haus …): die übrigen Zahlen rechnen sich mit
+  if (e.info.meta?.z && B[b.typ]?.zahlEdit) {
+    const v = +neu.replace(",", ".");
+    merken();
+    if (B[b.typ].zahlEdit(b, e.info.meta.z, v)) { b.tx && txAufraeumen(b); geaendert(true); return; }
+    gesperrt({ rect: e.rect, info: e.info }, "So passt es nicht zu den anderen Zahlen – andere Zahl wählen"); return;
+  }
   // Rechenaufgabe: Zahl ändern und die Lösung neu ausrechnen
   if (e.info.meta?.aufgabe != null && b.items?.[e.info.meta.aufgabe]) {
     const it = b.items[e.info.meta.aufgabe], teil = e.info.t.trim();

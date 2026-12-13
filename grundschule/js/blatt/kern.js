@@ -238,6 +238,7 @@ function sperrGrund(T, t) {
   const s = String(t).trim(); if (!s) return "";
   if (!/\p{L}/u.test(s)) {
     if (def.kat !== "mathe" && !/\d/.test(s)) return "";
+    if (def.zahlEdit && T.meta?.z && !(def.zahlSperre?.(b))) return "";
     if (b.aufbau && b.aufbau !== "zufall") return "Teil des Musters – über die Einstellungen ändern";
     if (ZUSAMMEN.has(b.typ)) return "Hängt mit den anderen Zahlen zusammen – über die Einstellungen ändern oder neu würfeln";
     return "Wird aus den Einstellungen erzeugt – dort ändern oder neu würfeln";
