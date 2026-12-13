@@ -3,7 +3,7 @@ titel: Szenisches Spiel und Theater
 bereich: sprechen
 klassen: 1, 2, 3, 4
 kurz: Rollen spielen, Standbilder bauen, kleine Szenen und Theaterstücke aufführen.
-lehrplan: lsa-d12-sprechen-vor, lsa-d34-sprechen-vor, lsa-d34-verstaendigung, he-d-produktiv, th26-d-2, th26-d-praesentieren, th10-d-4
+lehrplan: lsa-d12-sprechen-vor, lsa-d34-sprechen-vor, lsa-d34-verstaendigung, he-d-produktiv, th26-d-2, th26-d-praesentieren, th10-d-4, kmk-d-sz4, kmk-d-tm5
 bild: deutsch/theater.svg
 schlagworte: Theater, Rollenspiel, Standbild, Pantomime, szenisches Lesen, Requisite, Kulisse, Dialog, Improvisation
 ---

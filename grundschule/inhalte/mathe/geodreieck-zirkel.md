@@ -3,7 +3,7 @@ titel: Zeichnen mit Geodreieck und Zirkel
 bereich: raum
 klassen: 3, 4
 kurz: Rechte Winkel, parallele und senkrechte Linien, Kreise und Vierecke genau zeichnen.
-lehrplan: lsa-m34-figuren, he-m-raum, th26-m-17, th10-m-18
+lehrplan: lsa-m34-figuren, he-m-raum, th26-m-17, th10-m-18, kmk-m-rf2, kmk-m-p6
 bild: mathe/zeichnen.svg
 schlagworte: Geodreieck, Zirkel, rechter Winkel, parallel, senkrecht, Radius, Durchmesser, Mittelpunkt, Vierecke, Raute, Trapez, Parallelogramm
 ---

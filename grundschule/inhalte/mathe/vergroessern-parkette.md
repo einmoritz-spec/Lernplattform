@@ -3,7 +3,7 @@ titel: Vergrößern, Verkleinern, Parkette und Bandornamente
 bereich: raum
 klassen: 4
 kurz: Figuren maßstäblich verändern, Muster aus Figuren legen und fortsetzen.
-lehrplan: lsa-m34-abb, he-m-raum, he-m-muster, th26-m-18, th10-m-17
+lehrplan: lsa-m34-abb, he-m-raum, he-m-muster, th26-m-18, th10-m-17, kmk-m-rf3
 bild: mathe/parkett.svg
 schlagworte: vergrößern, verkleinern, Maßstab, Parkett, Bandornament, Muster, Verschiebung, Drehung, Pentomino
 ---

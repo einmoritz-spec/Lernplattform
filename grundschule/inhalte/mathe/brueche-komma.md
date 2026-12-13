@@ -3,7 +3,7 @@ titel: Brüche und Kommazahlen bei Größen
 bereich: groessen
 klassen: 4
 kurz: Halbe, Viertel und Dreiviertel in Größenangaben; Kommaschreibweise bei Geld, Länge und Gewicht.
-lehrplan: lsa-m34-groessen, lsa-m34-gkontext, he-m-groessen, th26-m-11, th26-m-12, th10-m-11
+lehrplan: lsa-m34-groessen, lsa-m34-gkontext, he-m-groessen, th26-m-11, th26-m-12, th10-m-11, kmk-m-gm1, kmk-m-gm2
 bild: mathe/brueche.svg
 schlagworte: Bruch, halb, Viertel, Dreiviertel, Kommaschreibweise, Dezimalzahl, Größenangaben, Pizza
 ---

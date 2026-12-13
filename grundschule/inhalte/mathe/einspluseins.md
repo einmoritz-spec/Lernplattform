@@ -3,7 +3,7 @@ titel: Einspluseins – Plus und Minus bis 20
 bereich: zahl
 klassen: 1
 kurz: Additions- und Subtraktionsaufgaben bis 20 verstehen, ableiten und automatisieren.
-lehrplan: lsa-m12-rechnen, he-m-zahl, th26-m-3, th10-m-3, th10-m-4
+lehrplan: lsa-m12-rechnen, he-m-zahl, th26-m-3, th10-m-3, th10-m-4, kmk-m-zo2
 bild: mathe/zwanzigerfeld.svg
 werkzeug: rechnen:plus20, rechnen:minus20, zwanzigerfeld
 schlagworte: Addition, Subtraktion, Zehnerübergang, Tauschaufgabe, Umkehraufgabe, Nachbaraufgabe, Kernaufgaben

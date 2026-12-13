@@ -3,7 +3,7 @@ titel: Adjektive und Vergleichsstufen
 bereich: sprache
 klassen: 2, 3, 4
 kurz: Wiewörter erkennen, steigern und gezielt zum Beschreiben einsetzen.
-lehrplan: lsa-d34-strukturen, he-d-sprachformen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10
+lehrplan: lsa-d34-strukturen, he-d-sprachformen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/adjektive.svg
 werkzeug: wortarten
 schlagworte: Adjektiv, Wiewort, Eigenschaftswort, steigern, Grundstufe, Vergleichsstufe, Höchststufe, Komparativ, Superlativ, Gegenteil, Wortfeld

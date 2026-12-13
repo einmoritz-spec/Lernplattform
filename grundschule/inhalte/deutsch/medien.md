@@ -3,7 +3,7 @@ titel: Medien: Hörspiel, Film und Internetrecherche
 bereich: texte
 klassen: 2, 3, 4
 kurz: Medien nutzen, vergleichen und kritisch prüfen – von der Kindersuchmaschine bis zur Falschmeldung.
-lehrplan: lsa-d12-medien, lsa-d34-medien, lsa-d34-erschliessen, he-d-textformen, he-d-produktiv, th26-d-medienangebot, th26-d-mediennutzen, th10-d-2, th10-d-6
+lehrplan: lsa-d12-medien, lsa-d34-medien, lsa-d34-erschliessen, he-d-textformen, he-d-produktiv, th26-d-medienangebot, th26-d-mediennutzen, th10-d-2, th10-d-6, kmk-d-tm2, kmk-d-tm3, kmk-d-tm4
 bild: deutsch/medien.svg
 schlagworte: Medien, Hörspiel, Film, Kinderfilm, Internetrecherche, Kindersuchmaschine, Fake News, Quelle, Podcast, Erklärvideo, Urheberrecht
 ---

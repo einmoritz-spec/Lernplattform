@@ -3,7 +3,7 @@ titel: Kinderbücher und Ganzschriften
 bereich: texte
 klassen: 1, 2, 3, 4
 kurz: Kinderbücher auswählen, lesen, besprechen und vorstellen – literarisches Gespräch und Lesetagebuch.
-lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, lsa-d34-medien, he-d-lese-erwartung, he-d-rezipieren, th26-d-mediennutzen, th26-d-praesentieren, th10-d-6
+lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, lsa-d34-medien, he-d-lese-erwartung, he-d-rezipieren, th26-d-mediennutzen, th26-d-praesentieren, th10-d-6, kmk-d-tm1, kmk-d-tm2, kmk-d-tm5
 bild: deutsch/kinderbuch.svg
 schlagworte: Kinderbuch, Ganzschrift, Klassenlektüre, Lesetagebuch, literarisches Gespräch, Figuren, Autor, Klappentext, Bücherei, Antolin
 ---

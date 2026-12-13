@@ -29,6 +29,9 @@ Das Skript prüft auch, ob jeder Lehrplan-Verweis existiert – und bricht ab, w
 ### Perspektivrahmen Sachunterricht
 `lehrplaene/pr-sachunterricht.md` (`land: pr`) wird wie ein Lehrplan angezeigt (vierter Punkt in der Unterleiste, unabhängig vom Bundesland). Erzeugt aus dem PDF mit `tools/perspektivrahmen.py` (Textblöcke) und `tools/perspektivrahmen_md.py` (Markdown). Verweise von Themen: Kürzel `pr-…` in `tools/zuordnung.py` (Dict `PR`), Abschnitt „Perspektivrahmen“ auf der Themenseite. Plan: `plan/PERSPEKTIVRAHMEN_PLAN.md`.
 
+### KMK-Bildungsstandards Primarbereich
+`lehrplaene/kmk-mathe.md` und `lehrplaene/kmk-deutsch.md` (`land: kmk`) erscheinen als letzter Punkt der Unterleiste in Mathematik und Deutsch, unabhängig vom Bundesland. Erzeugt aus den PDFs mit `tools/kmk.py`. Verweise von Themen: Kürzel `kmk-m-…`/`kmk-d-…` in `tools/zuordnung.py` (Dicts `KMK_M`, `KMK_D`), Abschnitt „Bildungsstandards“ auf der Themenseite.
+
 ### Aufbau einer Lehrplandatei
 
 ```
@@ -104,6 +107,7 @@ Schriften: Grundschrift (© Grundschulverband e. V. / Laborschule Bielefeld, nur
 ## Quellen
 
 - GDSU (Hrsg.): Perspektivrahmen Sachunterricht, vollständig überarbeitete und erweiterte Ausgabe, Bad Heilbrunn: Klinkhardt 2013.
+- KMK: Bildungsstandards im Fach Deutsch bzw. Mathematik für den Primarbereich (Beschluss vom 15.10.2004, i. d. F. vom 23.06.2022).
 
 Lehrplantexte Sachsen-Anhalt: LISA, CC BY-SA 4.0. Hessen: Kerncurricula 2011 (Deutsch, Sachunterricht vollständig; Mathematik noch zusammengefasst). Thüringen: Lehrpläne Mathematik, Deutsch, Schulgarten und Werken 2026 und 2010, Heimat- und Sachkunde 2015. Fakultative Inhalte (im Original grau) sind im Lehrplanformat mit `- ~ ` (ganzer Punkt) bzw. `{{…}}` (Teil) markiert. Seitenangaben sind PDF-Seiten des jeweiligen Originals.
 

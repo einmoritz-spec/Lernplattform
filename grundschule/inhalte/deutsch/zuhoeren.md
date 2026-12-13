@@ -3,7 +3,7 @@ titel: Zuhören und Hörverstehen
 bereich: sprechen
 klassen: 1, 2, 3, 4
 kurz: Aufmerksam zuhören, Gehörtes wiedergeben, Hörtexte und Hörspiele verstehen.
-lehrplan: lsa-d12-zuhoeren, lsa-d34-zuhoeren, he-d-zuhoeren, th26-d-6, th10-d-2
+lehrplan: lsa-d12-zuhoeren, lsa-d34-zuhoeren, he-d-zuhoeren, th26-d-6, th10-d-2, kmk-d-sz2, kmk-d-sz3
 bild: deutsch/ohr.svg
 schlagworte: zuhören, Hörverstehen, Hörspiel, Hörstrategien, Hörauftrag, Geräusche, Hörbuch, Podcast
 ---

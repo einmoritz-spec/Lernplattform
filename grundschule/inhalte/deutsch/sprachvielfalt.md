@@ -3,7 +3,7 @@ titel: Sprachvielfalt – Dialekt, Mehrsprachigkeit, Gebärdensprache
 bereich: sprache
 klassen: 1, 2, 3, 4
 kurz: Sprachen und Schriften der Klasse, Mundarten der Region, Standardsprache und Gebärdensprache.
-lehrplan: lsa-d12-verstaendigung, lsa-d34-verstaendigung, he-d-sprachmittel, he-d-sprachnormen, th26-d-5, th26-d-7, th10-d-10
+lehrplan: lsa-d12-verstaendigung, lsa-d34-verstaendigung, he-d-sprachmittel, he-d-sprachnormen, th26-d-5, th26-d-7, th10-d-10, kmk-d-su1
 bild: deutsch/sprachen.svg
 schlagworte: Mehrsprachigkeit, Herkunftssprachen, Dialekt, Mundart, Standardsprache, Hochdeutsch, Gebärdensprache, DGS, Schriftsysteme, Sprachvergleich, Jugendsprache
 ---

@@ -3,7 +3,7 @@ titel: Zahlenraum bis 1 Million und Runden
 bereich: zahl
 klassen: 4
 kurz: Große Zahlen lesen, schreiben, ordnen, runden und vorstellen.
-lehrplan: lsa-m34-zahl, he-m-zahl, th26-m-2, th10-m-2
+lehrplan: lsa-m34-zahl, he-m-zahl, th26-m-2, th10-m-2, kmk-m-zo1, kmk-m-zo3
 bild: mathe/stellenwerttafel.svg
 werkzeug: stellenwerttafel, rechnen:runden
 schlagworte: Million, Stellenwerttafel, Zehntausender, Hunderttausender, runden, Überschlag, große Zahlen, Stützpunktvorstellung

@@ -3,7 +3,7 @@ titel: Zahlen- und Figurenmuster
 bereich: muster
 klassen: 1, 2, 3, 4
 kurz: Gesetzmäßigkeiten in Zahlenfolgen und Figurenmustern erkennen, beschreiben und fortsetzen.
-lehrplan: lsa-m12-muster, lsa-m34-muster, he-m-muster, th26-m-7, th10-m-2, th10-m-5
+lehrplan: lsa-m12-muster, lsa-m34-muster, he-m-muster, th26-m-7, th10-m-2, th10-m-5, kmk-m-ms1, kmk-m-p3
 bild: mathe/muster.svg
 werkzeug: hundertertafel
 schlagworte: Muster, Zahlenfolge, Figurenfolge, Regel, fortsetzen, Plättchenmuster, Quadratzahlen, Dreieckszahlen

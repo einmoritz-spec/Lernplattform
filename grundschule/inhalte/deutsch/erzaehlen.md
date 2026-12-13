@@ -3,7 +3,7 @@ titel: Erzählen
 bereich: sprechen
 klassen: 1, 2
 kurz: Erlebnisse und ausgedachte Geschichten verständlich und lebendig erzählen.
-lehrplan: lsa-d12-sprechen-zu, lsa-d12-sprechen-vor, lsa-d34-sprechen-zu, he-d-gespraeche, he-d-gespraechsformen, th26-d-2, th10-d-4
+lehrplan: lsa-d12-sprechen-zu, lsa-d12-sprechen-vor, lsa-d34-sprechen-zu, he-d-gespraeche, he-d-gespraechsformen, th26-d-2, th10-d-4, kmk-d-sz1
 bild: deutsch/erzaehlen.svg
 schlagworte: mündlich erzählen, Erzählkreis, Bildergeschichte, Erzählstein, Reihenfolge, Erzählfaden, Erlebnisse
 ---

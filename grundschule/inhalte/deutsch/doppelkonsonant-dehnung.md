@@ -3,7 +3,7 @@ titel: Kurze und lange Vokale – Doppelkonsonanten, ie, Dehnungs-h
 bereich: rechtschreibung
 klassen: 2, 3, 4
 kurz: Nach kurzem Vokal oft Doppelkonsonant, ck oder tz; langes i meist ie.
-lehrplan: lsa-d34-rs, he-d-schreibnormen, th26-d-11, th26-d-betrachten, th10-d-8
+lehrplan: lsa-d34-rs, he-d-schreibnormen, th26-d-11, th26-d-betrachten, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/doppel.svg
 schlagworte: Doppelkonsonant, Schärfung, ck, tz, langer Vokal, kurzer Vokal, ie, Dehnungs-h, Silbe, offene Silbe, geschlossene Silbe
 ---

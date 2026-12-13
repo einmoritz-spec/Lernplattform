@@ -21,8 +21,8 @@ const FAECHER = {
 const LAENDER = { alle: ["Alle Länder", "Alle"], he: ["Hessen", "HE"], th: ["Thüringen", "TH"], lsa: ["Sachsen-Anhalt", "LSA"] };
 const LAND_REIHE = ["he", "th", "lsa"];
 // Perspektivrahmen Sachunterricht (GDSU) steht wie ein Lehrplan im Lehrplan-Werkzeug, ist aber kein Bundesland
-const RAHMEN = { pr: ["Perspektivrahmen", "PR"] };
-const LP_REIHE = [...LAND_REIHE, "pr"];
+const RAHMEN = { pr: ["Perspektivrahmen", "PR"], kmk: ["KMK-Bildungsstandards", "KMK"] };
+const LP_REIHE = [...LAND_REIHE, "pr", "kmk"];
 const lpName = l => LAENDER[l] || RAHMEN[l];
 const prRang = id => /-tb\d$/.test(id) ? 0 : /^pr-(mob|ne|ges|med)$/.test(id) ? 1 : /-dah\d$/.test(id) ? 2 : /^pr-ls-/.test(id) ? 3 : 4;
 const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
@@ -31,9 +31,9 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   if (/^pr-ls-/.test(id)) return "Lernsituation";
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
-const ABSCHNITT_REIHE = ["sachinfo", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen"];
+const ABSCHNITT_REIHE = ["sachinfo", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards"];
 const ABSCHNITT_NAME = { sachinfo: "Sachinfo", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
-  aufgaben: "Aufgaben", versuche: "Versuche", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen" };
+  aufgaben: "Aufgaben", versuche: "Versuche", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards" };
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -212,8 +212,9 @@ async function zeigeThema(fach, id) {
   const landOk = a => !a.land || Z.land === "alle" || a.land === Z.land;
   const abschnitte = t.abschnitte.filter(landOk);
   const aufgaben = t.aufgaben.map((a, i) => ({ ...a, i })).filter(landOk);
-  const lpRefs = t.lehrplan.map(id => Z.knoten[id]).filter(Boolean).filter(r => r.land !== "pr" && (Z.land === "alle" || r.land === Z.land))
+  const lpRefs = t.lehrplan.map(id => Z.knoten[id]).filter(Boolean).filter(r => !RAHMEN[r.land] && (Z.land === "alle" || r.land === Z.land))
     .sort((a, b) => LAND_REIHE.indexOf(a.land) - LAND_REIHE.indexOf(b.land));
+  const kmkRefs = t.lehrplan.map(id => Z.knoten[id]).filter(r => r && r.land === "kmk");
   const prRefs = t.lehrplan.map(id => Z.knoten[id]).filter(r => r && r.land === "pr").sort((a, b) => prRang(a.k.id) - prRang(b.k.id));
 
   const teile = [];
@@ -226,6 +227,9 @@ async function zeigeThema(fach, id) {
     else if (key === "lehrplan" && lpRefs.length) teile.push({ key, html: `<div class="lehrplan-bezug">${lpRefs.map(r => `
         <a class="lp-ref" href="#/lehrplan/${r.key}/${r.land}/${r.k.id}"><span class="lk">${LAENDER[r.land][1]}${r.plan.fassung ? " " + esc(r.plan.fassung) : ""}</span>
         <span><b>${esc(r.k.titel)}</b><small>${esc(r.stufe)} · ${esc(r.bereich)}${r.k.seite ? ` · S. ${esc(r.k.seite)}` : ""}</small></span></a>`).join("")}</div>` });
+    else if (key === "bildungsstandards" && kmkRefs.length) teile.push({ key, html: `<div class="lehrplan-bezug">${kmkRefs.map(r => `
+        <a class="lp-ref" href="#/lehrplan/${r.key}/kmk/${r.k.id}"><span class="lk">KMK</span>
+        <span><b>${esc(r.k.titel)}</b><small>${esc(r.kurz)} · S. ${esc(r.k.seite)}</small></span></a>`).join("")}</div>` });
     else if (key === "perspektivrahmen" && prRefs.length) teile.push({ key, html: `<div class="lehrplan-bezug">${prRefs.map(r => `
         <a class="lp-ref" href="#/lehrplan/${r.key}/pr/${r.k.id}"><span class="lk">${esc(prKurz(r))}</span>
         <span><b>${esc(prTitel(r))}</b><small>${esc(r.kurz)} · S. ${esc(r.k.seite)}</small></span></a>`).join("")}</div>` });
@@ -438,13 +442,13 @@ async function zeigeLehrplan(key, land, ziel) {
   if (FAECHER[fach]?.nur) land = FAECHER[fach].nur[0];
   kopf(fach);
   const laender = LP_REIHE.filter(l => Object.keys(Z.lp[l] || {}).some(k => k.split("~")[0] === fach));
-  unterleiste(laender.map(l => `<a href="#/lehrplan/${fach}/${l}" class="ul-l ${l === land ? "aktiv" : ""} ${l === "pr" ? "ul-pr" : ""}">${lpName(l)[0]}</a>`).join(""));
+  unterleiste(laender.map(l => `<a href="#/lehrplan/${fach}/${l}" class="ul-l ${l === land ? "aktiv" : ""} ${RAHMEN[l] ? "ul-pr" : ""}">${lpName(l)[0]}</a>`).join(""));
   if (!Z.lp[land]?.[key]) key = fach;
   const plan = Z.lp[land]?.[key];
   if (!plan) { haupt().innerHTML = `<div class="seite leer">Kein Lehrplan hinterlegt.</div>`; return; }
   const varianten = Object.keys(Z.lp[land]).filter(k => k.split("~")[0] === fach).sort((a, b) => a.length - b.length);
   const hatPdf = await pdfHat(land, key);
-  const istPr = land === "pr"; lpPr = istPr;
+  const istPr = !!RAHMEN[land]; lpPr = land === "pr";
   const eintraege = [];
   let html = "";
   plan.gruppen.forEach((g, gi) => {
@@ -457,7 +461,7 @@ async function zeigeLehrplan(key, land, ziel) {
       eintraege.push({ id, name: kurz, stufe: g.stufe });
       html += `<div class="lp-bereich" id="${id}"><h3>${esc(lang)}</h3>${b.text.map(t => `<p class="lp-intro">${esc(t)}</p>`).join("")}<div class="lp-knoten ${grund && !istPr ? "" : "breit"}">${b.knoten.map(k => {
         const ts = (Z.rueck[k.id] || []).filter(passtLand);
-        const ohne = istPr ? !/^pr-(\w+-)?(dah|tb)\d$|^pr-(mob|ne|ges|med)$|^pr-ls-/.test(k.id) : grund || /Selbst- und Sozial|Methoden-, Selbst|Lernausgangslage|Zum Aufbau|^Kompetenzentwicklung$/.test(k.titel);
+        const ohne = istPr ? !/^pr-(\w+-)?(dah|tb)\d$|^pr-(mob|ne|ges|med)$|^pr-ls-|^kmk-[md]-(p[1-6]|zo\d|gm\d|ms\d|rf\d|dz\d|sz\d|sc\d|le\d|tm\d|su\d|a\d)$/.test(k.id) : grund || /Selbst- und Sozial|Methoden-, Selbst|Lernausgangslage|Zum Aufbau|^Kompetenzentwicklung$/.test(k.titel);
         const themen = ohne && !ts.length ? "" : `<div class="themen">${ts.length ? ts.map(t => `<a href="#/thema/${t.fach}/${t.id}">${esc(t.titel)}</a>`).join("") : `<span class="keins">Noch kein Thema verknüpft</span>`}</div>`;
         return `<div class="lp-k" id="k-${k.id}"><h4>${istPr ? prKopf(k.titel) : esc(k.titel)}${k.seite ? seitenLink(land, key, k.seite) : ""}</h4>
           <div class="lp-bl ${istPr ? "pr" + (k.bloecke.some(x => x.i) ? " pr1" : "") : k.bloecke.some(b => /Schuleingangsphase|Klassenstufe 4/.test(b.t)) ? "zwei" : "n" + Math.min(k.bloecke.length, 4)}">${k.bloecke.map(blockHtml).join("")}</div>${themen}</div>`;
@@ -673,7 +677,7 @@ function suchen(q) {
   const lpErg = [];
   if (w.length) for (const id in Z.knoten) {
     const r = Z.knoten[id];
-    if (Z.land !== "alle" && r.land !== Z.land && r.land !== "pr") continue;
+    if (Z.land !== "alle" && r.land !== Z.land && !RAHMEN[r.land]) continue;
     const ti = norm(r.k.titel), tx = norm(r.text);
     let s = 0, ok = true;
     for (const x of w) { if (ti.includes(x)) s += 5; else if (tx.includes(x)) s += 1; else { ok = false; break; } }

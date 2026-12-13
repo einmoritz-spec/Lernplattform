@@ -3,7 +3,7 @@ titel: Daten erheben und Diagramme
 bereich: daten
 klassen: 1, 2, 3, 4
 kurz: Befragen, Strichlisten, Tabellen und Säulendiagramme erstellen und lesen.
-lehrplan: lsa-m12-daten, lsa-m34-daten, he-m-daten, th26-m-21, th10-m-7
+lehrplan: lsa-m12-daten, lsa-m34-daten, he-m-daten, th26-m-21, th10-m-7, kmk-m-dz1, kmk-m-p5
 bild: mathe/diagramm.svg
 schlagworte: Strichliste, Tabelle, Säulendiagramm, Balkendiagramm, Bilddiagramm, Umfrage, Häufigkeit, Daten auswerten
 ---

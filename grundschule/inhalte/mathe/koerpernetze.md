@@ -3,7 +3,7 @@ titel: Körpernetze
 bereich: raum
 klassen: 3, 4
 kurz: Netze von Würfel und Quader finden, prüfen und falten.
-lehrplan: lsa-m34-raum, lsa-m34-figuren, he-m-raum, th26-m-17, th10-m-15
+lehrplan: lsa-m34-raum, lsa-m34-figuren, he-m-raum, th26-m-17, th10-m-15, kmk-m-rf1, kmk-m-rf2
 bild: mathe/wuerfelnetz.svg
 schlagworte: Würfelnetz, Quadernetz, falten, aufklappen, 11 Würfelnetze, gegenüberliegende Flächen
 ---

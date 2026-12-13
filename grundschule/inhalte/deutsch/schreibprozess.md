@@ -3,7 +3,7 @@ titel: Texte planen, schreiben und überarbeiten
 bereich: schreiben
 klassen: 2, 3, 4
 kurz: Der Schreibprozess: Ideen sammeln, Entwurf, Schreibkonferenz, Überarbeitung, Reinschrift.
-lehrplan: lsa-d12-texte, lsa-d34-texte, he-d-schreiben-texte, he-d-schreibstrategien, th26-d-10, th10-d-8, he-d-schreiben-lernen
+lehrplan: lsa-d12-texte, lsa-d34-texte, he-d-schreiben-texte, he-d-schreibstrategien, th26-d-10, th10-d-8, he-d-schreiben-lernen, kmk-d-sc3, kmk-d-sc4, kmk-d-sc5, kmk-d-sc6
 bild: deutsch/schreibprozess.svg
 schlagworte: Schreibprozess, Schreibplan, Cluster, Mindmap, Schreibkonferenz, Textlupe, überarbeiten, Checkliste, Reinschrift
 ---

@@ -3,7 +3,7 @@ titel: Würfelgebäude, Baupläne und Ansichten
 bereich: raum
 klassen: 3, 4
 kurz: Gebäude nach Plan bauen, Baupläne zeichnen und Ansichten zuordnen.
-lehrplan: lsa-m12-raum, lsa-m34-raum, he-m-raum, th26-m-16, th26-m-17, th10-m-14, th10-m-15
+lehrplan: lsa-m12-raum, lsa-m34-raum, he-m-raum, th26-m-16, th26-m-17, th10-m-14, th10-m-15, kmk-m-rf1
 bild: mathe/wuerfelgebaeude.svg
 schlagworte: Bauplan, Würfelgebäude, Ansicht von vorne, von oben, von der Seite, Kopfgeometrie, Raumvorstellung
 ---

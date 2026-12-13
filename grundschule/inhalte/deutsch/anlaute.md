@@ -3,7 +3,7 @@ titel: Laute und Buchstaben – Schriftspracherwerb
 bereich: schreiben
 klassen: 1
 kurz: Laute hören, Buchstaben zuordnen, mit der Anlauttabelle schreiben.
-lehrplan: lsa-d12-strukturen, lsa-d12-rs, lsa-d12-lesen-basal, th26-d-5, th26-d-14, th26-d-betrachten, th10-d-2, th10-d-6
+lehrplan: lsa-d12-strukturen, lsa-d12-rs, lsa-d12-lesen-basal, th26-d-5, th26-d-14, th26-d-betrachten, th10-d-2, th10-d-6, kmk-d-sc2, kmk-d-le1, kmk-d-a1
 bild: deutsch/anlaute.svg
 schlagworte: Anlaut, Anlauttabelle, Laut, Buchstabe, phonologische Bewusstheit, Lautieren, Schreiben nach Gehör, Silbe, Alphabet
 ---

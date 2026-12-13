@@ -3,7 +3,7 @@ titel: Kombinatorik
 bereich: daten
 klassen: 2, 3, 4
 kurz: Alle Möglichkeiten systematisch finden – Kleidung, Eiskugeln, Zahlenschlösser.
-lehrplan: lsa-m12-kombi, lsa-m34-kombi, he-m-daten, th26-m-21, th10-m-7
+lehrplan: lsa-m12-kombi, lsa-m34-kombi, he-m-daten, th26-m-21, th10-m-7, kmk-m-dz1, kmk-m-p3
 bild: mathe/kombinatorik.svg
 schlagworte: Kombinatorik, alle Möglichkeiten, systematisch, Baumdiagramm, Tabelle, Anordnungen, Eiskugeln, Handschlag
 ---

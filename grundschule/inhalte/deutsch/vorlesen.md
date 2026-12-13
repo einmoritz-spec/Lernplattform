@@ -3,7 +3,7 @@ titel: Leseflüssigkeit und Vorlesen
 bereich: lesen
 klassen: 1, 2, 3, 4
 kurz: Genau, schnell und betont lesen – Lautleseverfahren, Vorlesen mit Ausdruck.
-lehrplan: lsa-d12-lesen-basal, lsa-d34-lesen-basal, he-d-redebeitraege, th26-d-14, th26-d-praesentieren, th10-d-6
+lehrplan: lsa-d12-lesen-basal, lsa-d34-lesen-basal, he-d-redebeitraege, th26-d-14, th26-d-praesentieren, th10-d-6, kmk-d-le1, kmk-d-sz4, kmk-d-tm5
 bild: deutsch/vorlesen.svg
 schlagworte: Leseflüssigkeit, Lautlesen, Lautleseverfahren, Lesetandem, Lesegeschwindigkeit, betont vorlesen, Intonation, Vorlesewettbewerb
 ---

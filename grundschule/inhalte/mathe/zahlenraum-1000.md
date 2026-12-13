@@ -3,7 +3,7 @@ titel: Zahlenraum bis 1000
 bereich: zahl
 klassen: 3
 kurz: Hunderter, Zehner, Einer – Zahlen bis 1000 darstellen, ordnen und vergleichen.
-lehrplan: lsa-m34-zahl, he-m-zahl, th26-m-2, th10-m-2
+lehrplan: lsa-m34-zahl, he-m-zahl, th26-m-2, th10-m-2, kmk-m-zo1
 bild: mathe/tausenderbuch.svg
 werkzeug: stellenwerttafel, zahlenstrahl:1000, rechnen:plusminus1000
 schlagworte: Hunderter, Tausenderbuch, Zahlenstrahl, Stellenwerttafel, Nachbarhunderter, Dienes, bündeln
