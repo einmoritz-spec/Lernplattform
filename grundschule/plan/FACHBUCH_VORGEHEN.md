@@ -7,6 +7,7 @@ Gilt für alle weiteren Fachbücher, auch für Bücher zu nur einem Thema (z. B.
 - Inhalte gründlich aus dem Buch, nichts erfinden, nichts vereinfacht Falsches. Eigene Zusätze mit `[[ohne Beleg]]` markieren.
 - Belege gebündelt hinter `###`-Überschriften (`[[lkb 23]]`, `[[mat 4.18]]`), nicht hinter jeder Aussage.
 - Buchmaterial nie nachbauen: Original-Seite als Pop-up in voller Qualität, mit „PDF speichern“ und „Drucken“.
+- Buchabbildungen (Zeichnungen) nie als unscharfes Pixelbild übernehmen: aus dem PDF mit `tools/fachbuch/abbildung_svg.py` als SVG (Vektoren 1:1, eingebettete Pixelbilder samt Masken nachgezeichnet). Nur wenn kein PDF da ist, `tools/vektorisieren.py` auf ein Pixelbild (schlechter).
 - Bilder aus Buch und Material sauber ausschneiden (ohne Rahmen, Bildunterschrift, Textreste), sinnvoll benennen. Keine Fotos, auf denen Personen erkennbar sind.
 - Keine Drive-Links. Repo bleibt privat: vor jedem Push `gh api repos/einmoritz-spec/Lernplattform --jq .private` muss `true` sein.
 - E-Book-Kennzeichnung auf den Materialseiten nicht entfernen.

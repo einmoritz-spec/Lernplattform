@@ -8,7 +8,7 @@ for src in sys.argv[1:]:
     w, h = im.size; f = max(2, min(6, round(1500 / w)))
     im = im.resize((w * f, h * f), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=3, percent=120, threshold=2))
     buf = io.BytesIO(); im.save(buf, "png")
-    cfg = vtracer.Config(filter_speckle=8, color_precision=7, layer_difference=12, corner_threshold=60, length_threshold=5.0, splice_threshold=45, path_precision=0)
+    cfg = vtracer.Config(filter_speckle=int(sys.argv[0] and __import__("os").environ.get("SPECKLE", "8")), color_precision=7, layer_difference=12, corner_threshold=60, length_threshold=5.0, splice_threshold=45, path_precision=0)
     s = cfg.convert_bytes(buf.getvalue(), "png")
     s = re.sub(r'<svg([^>]*)width="(\d+)" height="(\d+)"', lambda m: f'<svg{m.group(1)}viewBox="0 0 {m.group(2)} {m.group(3)}"', s, count=1)
     paths = [p for p in re.findall(r'<path[^>]*/>', s) if not re.search(r'fill="#(F[A-F0-9]){3}"', p, re.I)]
