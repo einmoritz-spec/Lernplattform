@@ -112,6 +112,25 @@ Kamille = Heilpflanze für Tee
 Dahlie = große Blüte im Spätsommer
 Stiefmütterchen = bunte Blüte mit einem „Gesicht“
 ` },
+{ id: "gartengeraete", name: "Gartengeräte", w: `
+Spaten = damit gräbt man die Erde um
+Schaufel = damit schichtet man lockere Erde und Kompost um
+Grabegabel = damit lockert man den Boden
+Mistgabel = damit nimmt man Heu auf
+Harke = damit krümelt man die Erde fein
+Grubber = lockert den Boden oben
+Krail = lockert und zerkrümelt den Boden
+Sauzahn = lockert den Boden tief
+Bügelhacke = damit jätet man
+Hacke = damit entfernt man fest verwurzelte Pflanzen
+Laubbesen = damit fegt man Laub zusammen
+Pflanzschaufel = damit setzt man Pflanzen
+Pflanzschnur = damit legt man gerade Reihen an
+Gießkanne = damit gießt man Pflanzen
+Gartenschere = damit schneidet man dünne Zweige
+Astschere = damit schneidet man dicke Äste
+Baumsäge = damit sägt man dicke Äste
+` },
 { id: "garten", name: "Garten und Schulgarten", w: `
 Beet = Stück Erde, in dem Pflanzen wachsen
 Spaten = damit gräbt man um
@@ -120,7 +139,7 @@ Schaufel = damit hebt man Erde
 Gießkanne = damit gießt man Pflanzen
 Schubkarre = Karre mit einem Rad
 Gartenschere = damit schneidet man Zweige
-Hacke = lockert den Boden
+Hacke = damit entfernt man fest verwurzelte Pflanzen
 Kompost = aus Gartenabfällen wird neue Erde
 Samen = daraus wächst eine Pflanze
 Saat = ausgesäte Samen

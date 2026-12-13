@@ -285,7 +285,7 @@ async function zeigeThema(fach, id) {
 }
 
 /* Passende Arbeitsblatt-Bausteine zum Thema: Vorschau, neu würfeln, aufs Blatt legen */
-const BLATT_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-mathe5", "silben", "lesehilfe", "klassen", "layout", "vorschlaege"];
+const BLATT_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-bild", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-mathe5", "silben", "lesehilfe", "klassen", "layout", "vorschlaege"];
 async function blattKern() { await skripteLaden(BLATT_SKRIPTE); await ABSpeicher.init(); await AB.schriftenLaden(); }
 const WUERFEL_IC = '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3.5"/><g style="fill:currentColor;stroke:none"><circle cx="9" cy="9" r="1.4"/><circle cx="15" cy="9" r="1.4"/><circle cx="9" cy="15" r="1.4"/><circle cx="15" cy="15" r="1.4"/></g></svg>';
 async function vorschlaegeZeigen(t, key) {
@@ -585,10 +585,11 @@ const blattApi = {
   bilderListe() {
     const out = [], gesehen = new Set();
     for (const t of Z.index.filter(passtLand)) for (const b of [{ src: t.bild, titel: t.titel }, ...t.bilder]) if (b.src && !gesehen.has(b.src)) { gesehen.add(b.src); out.push({ ...b, such: (b.titel + " " + t.titel).toLowerCase() }); }
+    for (const b of window.AB?.bildsatzBilder?.() || []) if (!gesehen.has(b.src)) { gesehen.add(b.src); out.push(b); }
     return out;
   },
 };
-const EDITOR_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-mathe5", "silben", "lesehilfe", "klassen", "layout", "vorschlaege", "vorlagen", "editor"];
+const EDITOR_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-bild", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-mathe5", "silben", "lesehilfe", "klassen", "layout", "vorschlaege", "vorlagen", "editor"];
 async function zeigeBlatt(teil) {
   if (!window.ABEditor) { kopf(""); unterleiste(""); }
   const lader = window.ABEditor ? null : zeigeLader("Arbeitsblatt wird geladen …");
