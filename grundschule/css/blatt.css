@@ -796,26 +796,30 @@ body.ab-zieht-ecke .ab-platz,body.ab-zieht-breite .ab-platz{display:none}
 .ab-platz.neuseite{overflow:visible}
 .ab-platz.neuseite span{position:absolute;top:6px;left:50%;transform:translateX(-50%)}
 
-/* Schieber für Maße (mm) */
-.ab-schieber{display:flex;flex-direction:column;gap:5px}
-.ab-sl{display:flex;align-items:center;gap:10px}
-.ab-sl input[type=number]{width:54px;flex:none;border:1px solid var(--linie);border-radius:8px;background:var(--karte);padding:5px 4px;text-align:center;font:700 13px Nunito;outline:0;-moz-appearance:textfield}
-.ab-sl input[type=number]::-webkit-inner-spin-button{display:none}
-.ab-sl input[type=number]:focus{border-color:var(--akzent)}
-.ab-range{-webkit-appearance:none;appearance:none;flex:1;min-width:70px;height:26px;background:none;margin:0;cursor:pointer;touch-action:pan-y}
-.ab-range::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(to right,var(--akzent) var(--p,0%),var(--linie) var(--p,0%))}
+/* Schieber: eine Zeile – Name · Schieber · Wert */
+.ab-f.ab-schieber{display:grid;grid-template-columns:minmax(0,38%) 1fr auto;align-items:center;gap:10px;min-height:28px}
+.ab-schieber>label{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ab-slw{display:flex;align-items:baseline;gap:2px;min-width:54px;justify-content:flex-end}
+.ab-slw input[type=number]{width:34px;border:0;border-bottom:1px solid transparent;background:none;padding:2px 0;text-align:right;font:800 13px Nunito;color:var(--tinte);outline:0;-moz-appearance:textfield}
+.ab-slw input[type=number]::-webkit-inner-spin-button{display:none}
+.ab-slw input[type=number]:hover{border-bottom-color:var(--linie)}
+.ab-slw input[type=number]:focus{border-bottom-color:var(--akzent)}
+.ab-slw input.breit{width:54px}
+.ab-slw small{font:700 10px Nunito;color:var(--grau)}
+.ab-range{-webkit-appearance:none;appearance:none;width:100%;min-width:50px;height:22px;background:none;margin:0;cursor:pointer;touch-action:pan-y}
+.ab-range::-webkit-slider-runnable-track{height:3px;border-radius:4px;background:linear-gradient(to right,var(--akzent) var(--p,0%),var(--linie) var(--p,0%))}
 .ab-range::-moz-range-track{height:4px;border-radius:4px;background:var(--linie)}
 .ab-range::-moz-range-progress{height:4px;border-radius:4px;background:var(--akzent)}
-.ab-range::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-7px;border-radius:50%;background:#fff;border:2px solid var(--akzent);box-shadow:0 1px 4px rgba(0,0,0,.2);transition:transform .1s}
-.ab-range::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--akzent);box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.ab-range::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;margin-top:-5px;border-radius:50%;background:var(--akzent);border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.2);transition:transform .1s}
+.ab-range::-moz-range-thumb{width:11px;height:11px;border-radius:50%;background:var(--akzent);border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.2)}
 .ab-range:active::-webkit-slider-thumb{transform:scale(1.15)}
 .ab-range:focus{outline:0}
 .ab-range:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px rgba(45,108,223,.25)}
-@media (pointer:coarse){.ab-range{height:34px}.ab-range::-webkit-slider-thumb{width:24px;height:24px;margin-top:-10px}}
-.ab-band .ab-schieber{flex-direction:row;align-items:center;gap:8px}
+@media (pointer:coarse){.ab-range{height:32px}.ab-range::-webkit-slider-thumb{width:20px;height:20px;margin-top:-8.5px}}
+.ab-band .ab-schieber{grid-template-columns:auto 110px auto;gap:8px}
 .ab-band .ab-schieber label{white-space:nowrap;margin:0;font-size:12.5px}
 .ab-band .ab-range{min-width:64px;width:84px;flex:none}
-.ab-band .ab-sl input[type=number]{width:44px;font-size:12.5px;padding:3px 2px}
+.ab-band .ab-slw input[type=number]{font-size:12.5px}
 
 /* Ziehgriff unter einer Lineatur-/Karo-Fläche: nur bei der Fläche unter dem Zeiger sichtbar; beim Darüberfahren wird die Fläche markiert */
 .ab-lgriff{position:absolute;width:40px;height:14px;z-index:5;cursor:ns-resize;touch-action:none;display:grid;place-items:center;opacity:0;transition:opacity .12s}

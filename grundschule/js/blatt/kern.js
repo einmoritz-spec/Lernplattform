@@ -386,8 +386,10 @@ const LINEATUR = {
   // Vierliniensystem (Ober-, Mittel-, Unterband) wie in den Schulheften; dazwischen ein deutlicher Zwischenraum, damit man die Zeilen klar trennt
   "1": { name: "Lineatur 1", kurz: "1", raster: 24, sys: [5, 5, 5] },
   "2": { name: "Lineatur 2", kurz: "2", raster: 20, sys: [4, 4, 4] },
-  "3": { name: "Lineatur 3", kurz: "3", raster: 16, sys: [3.5, 3.5, 3.5] },
-  "4": { name: "Lineatur 4", kurz: "4", raster: 10, einfach: true },
+  // Lineatur 3 (Heft Kl. 3): nur zwei Linien um das 3,5 mm hohe Mittelband, 21 Systeme auf A4 (≈ 13 mm je Zeile); Ober- und Unterlängen ohne eigene Linie
+  "3": { name: "Lineatur 3", kurz: "3", raster: 13, sys: [4.5, 3.5, 4.5], zwei: true },
+  // Lineatur 4 (Heft Kl. 4): einfache Linien im Abstand von 9 mm
+  "4": { name: "Lineatur 4", kurz: "4", raster: 9, einfach: true },
   "5": { name: "Linien 8 mm", kurz: "5", raster: 8, einfach: true },
   "k7": { name: "Karo 7 mm", kurz: "▦7", raster: 7, karo: 7 },
   "k5": { name: "Karo 5 mm", kurz: "▦5", raster: 5, karo: 5 },
@@ -462,7 +464,7 @@ function lineatur(art, w, z, o = {}) {
     if (!o.ohneBand) svg += `<rect x="0" y="${r2(ym)}" width="${r2(w)}" height="${mi}" fill="#fdf1c7"/>`;
     if (haus) svg += schreibhaus(hw, yo, ym, yg, yu);
     // Linien über die volle Breite – beim Schreibhaus bilden sie dessen Stockwerke
-    svg += S.linie(0, yo, w, yo, { farbe: "#aeb8c2", d: .2 }) + S.linie(0, ym, w, ym, { farbe: "#8c97a3", d: .22 }) + S.linie(0, yg, w, yg, { farbe: "#2f3a46", d: .4 }) + S.linie(0, yu, w, yu, { farbe: "#aeb8c2", d: .2 });
+    svg += (l.zwei && !haus ? "" : S.linie(0, yo, w, yo, { farbe: "#aeb8c2", d: .2 })) + S.linie(0, ym, w, ym, { farbe: l.zwei ? "#2f3a46" : "#8c97a3", d: l.zwei ? .3 : .22 }) + S.linie(0, yg, w, yg, { farbe: "#2f3a46", d: .4 }) + (l.zwei && !haus ? "" : S.linie(0, yu, w, yu, { farbe: "#aeb8c2", d: .2 }));
     if (haus) svg += `<path d="M${r2(.5 - .5)} ${r2(ym)}L${r2(hw / 2)} ${r2(yo)}L${r2(hw)} ${r2(ym)}" fill="none" stroke="#8f3a2f" stroke-width=".3" stroke-linejoin="round"/>`;
     grund.push(yg);
   }

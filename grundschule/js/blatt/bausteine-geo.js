@@ -34,7 +34,7 @@ function sechsling() {
 function netz(gueltig) {
   for (let t = 0; t < 4000; t++) {
     const zs = sechsling(), w = Math.max(...zs.map(p => p[0])) + 1, h = Math.max(...zs.map(p => p[1])) + 1;
-    if (w > 5 || h > 5 || (w > 4 && h > 2) || (h > 4 && w > 2)) continue;
+    if (w > 4 || h > 4) continue;
     if (falten(zs).ok === gueltig) return zs;
   }
   return [[1, 0], [0, 1], [1, 1], [2, 1], [3, 1], [1, 2]];
@@ -71,18 +71,19 @@ baustein("wuerfelnetz", {
   gen: wnGen,
   render(d, c) {
     if (!d.items) wnGen(d);
-    const k = d.aufbau === "augen" ? 8 : 6.5, iw = 5 * k, ih = 5 * k + (d.aufbau === "erkennen" ? 7 : 2), gap = 7;
+    const k = 8, iw = 4 * k + 2, ih = 4 * k + (d.aufbau === "erkennen" ? 7 : 2), gap = 7;
     const R = raster(d.items.length, c.w, iw, gap);
     const zeilenH = R.zeilen ? Array.from({ length: R.zeilen }, (_, zi) => Math.max(...d.items.filter((_, i) => R.pos(i).z === zi).map(it => (Math.max(...it.zs.map(p => p[1])) + 1) * k)) + (d.aufbau === "erkennen" ? 8 : 2)) : [];
     let svg = ""; const br = []; let y = 0;
     for (let zi = 0; zi < R.zeilen; zi++) {
       d.items.forEach((it, i) => {
         const p = R.pos(i); if (p.z !== zi) return;
-        const w = (Math.max(...it.zs.map(q => q[0])) + 1) * k, ox = p.x + (R.zw - w) / 2;
+        const w = (Math.max(...it.zs.map(q => q[0])) + 1) * k, hN = (Math.max(...it.zs.map(q => q[1])) + 1) * k, ox = p.x + (R.zw - w) / 2;
+        const yN = y + (zeilenH[zi] - (d.aufbau === "erkennen" ? 8 : 2)) - hN; // Netze einer Reihe stehen auf gemeinsamer Grundlinie
         it.zs.forEach(([x, yy], j) => {
           const fill = d.aufbau === "gegenueber" ? (j === it.mark ? "#f6c945" : c.loes && it.loes.includes(j) ? "#f7c0bd" : "#fff") : "#fff";
-          svg += S.rect(ox + x * k, y + yy * k, k, k, { d: .4, fill });
-          if (d.aufbau === "augen" && (it.sicht.includes(j) || c.loes)) svg += augen(ox + x * k, y + yy * k, k, it.aug[j], it.sicht.includes(j) ? FARBE.tinte : L);
+          svg += S.rect(ox + x * k, yN + yy * k, k, k, { d: .4, fill });
+          if (d.aufbau === "augen" && (it.sicht.includes(j) || c.loes)) svg += augen(ox + x * k, yN + yy * k, k, it.aug[j], it.sicht.includes(j) ? FARBE.tinte : L);
         });
         if (d.aufbau === "erkennen") svg += janein(p.x + (R.zw - 33) / 2, y + zeilenH[zi] - 2, it.ok, c);
       });
