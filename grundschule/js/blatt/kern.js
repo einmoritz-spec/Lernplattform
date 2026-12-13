@@ -605,7 +605,7 @@ function buchstabenTabelle(c, n, o) {
 const B = {};
 const KAT = [
   ["text", "Text und Gestaltung"], ["schreiben", "Schreiben"], ["mathe", "Mathematik"], ["deutsch", "Deutsch"], ["sache", "Sachunterricht"],
-  ["quiz", "Rätsel und Quiz"], ["bewertung", "Bewertung und Checklisten"], ["portal", "Aus dem Portal"],
+  ["quiz", "Rätsel und Quiz"], ["bewertung", "Bewertung und Checklisten"], ["material", "Materialblätter (Praxis Grundschule)"], ["portal", "Aus dem Portal"],
 ];
 function baustein(typ, def) { if (def.eigen) def = mitEigenen(def); B[typ] = { typ, ...def }; }
 /* Eigene Einträge: Jeder Baustein kann mit def.eigen die Option „Eigene Einträge“ bekommen.

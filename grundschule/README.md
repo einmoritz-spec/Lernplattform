@@ -127,3 +127,7 @@ Arten: Grundlagen, Unterrichtsidee, Leistung & Beurteilung, Eltern, Knobelei. `v
 ## Bewertungsbögen (Arbeitsblatt-Tool)
 
 Bereich „Bewertung und Checklisten“ → „Bewertungsbogen“: Buchvorstellung, Gedicht aufsagen, Plakat, Präsentation, Geschichten (Kurs 1/2, 3/4) oder eigene Kriterien, als Checkliste, Smiley-Bogen, Bewertung je Kind oder Klassenübersicht (wechselt automatisch auf Querformat). Immer eine Seite, nie Seitenumbruch. Daten: `js/blatt/bewertung-daten.js`, Baustein: `js/blatt/bausteine-bewertung.js`, Vorlagen und Themenvorschläge ebenfalls vorhanden. Plan: `plan/BEWERTUNG_PLAN.md`.
+
+## Praxis Grundschule 4/2025
+
+Heft „Anfangsunterricht“ als Reihe `pg` (`zeitschriften/pg-2025-4.md`, `versatz: -1`). Die 37 Materialblätter (Das bin ich, Zählprinzipien, Schrifterwerb, Ohne Sprache sprechen, Nachhaltig, Zauberhafter Schulstart) liegen als WebP in `bilder/praxis/`, Liste in `js/blatt/material-daten.js`. Im Arbeitsblatt-Tool: Bereich „Materialblätter“ → Baustein „Materialblatt“ (ganze Seite, Breite einstellbar, quer/hoch); außerdem als Vorschläge auf den passenden Themenseiten. Plan: `plan/PRAXIS_GS_PLAN.md`.
