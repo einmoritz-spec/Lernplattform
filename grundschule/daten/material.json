@@ -276,5 +276,37 @@
    "bilder/material/lkbm-6.1-5.png",
    "bilder/material/lkbm-6.1-6.png"
   ]
+ },
+ "1.6": {
+  "titel": "Bodendichte und Boden-pH-Wert",
+  "bild": "bilder/material/lkbm-1.6.png"
+ },
+ "1.8": {
+  "titel": "Bodenluft",
+  "bild": "bilder/material/lkbm-1.8.png"
+ },
+ "1.7": {
+  "titel": "Bodendichte und Boden-pH-Wert",
+  "bild": "bilder/material/lkbm-1.7.png"
+ },
+ "4.1": {
+  "titel": "Tipps zur Beschilderung",
+  "bild": "bilder/material/lkbm-4.1.png"
+ },
+ "4.2": {
+  "titel": "Einen Schatz suchen – Vielfalt im Garten",
+  "bild": "bilder/material/lkbm-4.2.png"
+ },
+ "4.3": {
+  "titel": "Natur-Galerie",
+  "bild": "bilder/material/lkbm-4.3.png"
+ },
+ "4.4": {
+  "titel": "Natur-Memory",
+  "bild": "bilder/material/lkbm-4.4.png"
+ },
+ "4.5": {
+  "titel": "Vögel auf Futtersuche",
+  "bild": "bilder/material/lkbm-4.5.png"
  }
 }

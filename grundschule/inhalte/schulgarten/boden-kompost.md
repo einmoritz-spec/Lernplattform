@@ -99,6 +99,15 @@ Je dunkler der Boden, desto mehr Humus; dunkelbrauner Humus ist reifer und beson
 ### Krümelstabilität [[mat 1.5]]
 Wenige Bodenkrümel auf einen weißen Teller legen und langsam Wasser zugeben. Zerfallen die Krümel und trübt sich das Wasser, ist der Boden wenig stabil. Dauer etwa 5 Minuten.
 
+### Bodendichte mit dem Unkrautstecher [[mat 1.6]]
+Einen Unkrautstecher in den Boden drücken: Gibt der Boden sehr leicht nach und zerfällt, ist er locker. Braucht es etwas Kraft, ist er mäßig dicht. Lässt sich das Werkzeug nur schwer wenige Zentimeter eindrücken, ist er dicht, nur mit größter Kraft ein wenig: sehr dicht.
+
+### Boden-pH-Wert [[mat 1.7]]
+Mit einem Schnelltest (Hellige Pehameter®) eine Bodenprobe aus etwa 10 cm Tiefe mit Indikatorflüssigkeit tränken, zwei Minuten warten und die Farbe mit der Skala vergleichen. Ein pH-neutraler bis leicht basischer Boden gilt als ideal. In der Grundschule eher als Vorführversuch.
+
+### Bodenluft [[mat 1.8]]
+Ein gut durchlüfteter Boden enthält etwa ein Viertel seines Volumens an Luft. Eine Dose mit gelöchertem Boden wird vorsichtig in den Boden gedrückt und mit der Probe ausgegraben. In einem Eimer Wasser zeigt der sinkende Wasserstand, wie viel Luft aus der Probe entweicht. Die fehlende Wassermenge wird mit dem Messzylinder gemessen: Fehlen bei einer 480-ml-Dose 120 ml, enthielt der Boden ein Viertel Luft. In der Grundschule eher als Vorführversuch.
+
 ### Biologisch abbaubar? [[mat 1.16]]
 Teststreifen (etwa 1,5 × 5 cm) aus Laub, Papier, Baumwolle, Folie und weiteren Materialien kreuzweise auf gesiebten, feuchten Kompost in Petrischalen legen und die Veränderungen beobachten. Langzeitversuch von 2 Wochen bis etwa einem Vierteljahr. Briefpapier verrottet in etwa 3 Wochen, Kunststoffe bleiben sehr lange unverändert.
 
