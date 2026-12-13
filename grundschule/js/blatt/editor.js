@@ -839,7 +839,8 @@ function zeichne() {
         ${!st.umbruch && !geteilt ? zonenHtml(st) : ""}
         ${!geteilt && !st.off && def?.warnung?.(st.b) ? `<span class="ab-bs-warn">${esc(def.warnung(st.b))}</span>` : ""}
         ${st.b.id === wahl && !st.umbruch && !geteilt ? griffe(st.b) : ""}
-        ${st.b.id === wahl && !geteilt && st.r.zieh && st.off + st.h >= st.ganz - .01 ? `<span class="ab-unten" data-tip="Ziehen für mehr oder weniger Zeilen"></span>` : ""}
+        ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && st.off + st.h >= st.ganz - .01 ? `<span class="ab-unten" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
+        ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && !st.off ? `<span class="ab-oben" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
         ${st.b.id === wahl && !st.off && !geteilt ? wzHtml(st, seitlich) : ""}</div>`;
     }).join("")}
     ${platzHtml(p)}
@@ -1659,7 +1660,7 @@ function zeigerPruefen(ev) {
     zeigerPlan = false;
     const bs = ev.target.closest?.(".ab-bs[data-id]");
     $$(".ab-bs.tx-text, .ab-bs.tx-sperre").forEach(x => { if (x !== bs) x.classList.remove("tx-text", "tx-sperre"); });
-    if (!bs || ev.target.closest(".ab-zone.text, .ab-bs-wz, .ab-rand, .ab-unten")) { bs?.classList.remove("tx-text", "tx-sperre"); return; }
+    if (!bs || ev.target.closest(".ab-zone.text, .ab-bs-wz, .ab-rand, .ab-unten, .ab-oben")) { bs?.classList.remove("tx-text", "tx-sperre"); return; }
     const tr = textBei(bs.dataset.id, ev.clientX, ev.clientY);
     bs.classList.toggle("tx-text", !!tr && !tr.info.sperre); bs.classList.toggle("tx-sperre", !!tr?.info.sperre);
   });
@@ -1737,17 +1738,57 @@ function linGriffZiehen(ev, g) {
   const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); label.remove(); document.body.classList.remove("ab-zieht-hoehe"); if (b.zlm && !Object.keys(b.zlm).length) delete b.zlm; geaendert(true); };
   document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
 }
-function untenZiehen(ev, id) {
+/* Ziehen am oberen oder unteren Rand: Bausteine mit einer Anzahl (Aufgaben, Pyramiden, Figuren …) bekommen mehr oder weniger davon */
+const ANZAHL_K = ["n", "pk", "reihen", "zeilen", "z", "stockwerke"];
+function anzahlFeld(b) {
+  const def = B[b.typ]; if (!def?.f) return null;
+  for (const k of ANZAHL_K) { const f = def.f.find(x => x.t === "zahl" && x.k === k && (!x.wenn || x.wenn(b))); if (f) return f; }
+  return null;
+}
+function hoeheTipp(st) { const f = st.r.zieh ? null : anzahlFeld(st.b); return `Ziehen: ${(st.r.zieh?.name || f?.l || "Anzahl")} mehr oder weniger`; }
+function anzahlZiehen(ev, b, f, richtung) {
+  const def = B[b.typ], b0 = JSON.parse(JSON.stringify(b)), n0 = +b0[f.k] || f.std || f.min || 1;
+  const min = f.min ?? 1, max = f.max ?? 99, schritt = f.step || 1;
+  // vorhandene Aufgaben behalten, nur neue dazu bzw. hinten weg
+  const fassung = n => {
+    if (n === n0) return b0;
+    const c = JSON.parse(JSON.stringify(b0)); c[f.k] = n; delete c.zugSig; def.gen?.(c);
+    for (const key of Object.keys(c)) { const a = c[key], alt = b0[key]; if (!Array.isArray(a) || !Array.isArray(alt) || alt.length !== n0 || a.length !== n) continue; c[key] = n > n0 ? [...alt.map(x => JSON.parse(JSON.stringify(x))), ...a.slice(n0)] : alt.slice(0, n); }
+    return c;
+  };
+  const cache = new Map(), hoehe = n => {
+    if (!cache.has(n)) { const c = fassung(n); let h = 0; try { const Lx = layout({ ...doc, bs: [{ ...c, id: "zz" }] }, { loes: false }); h = Math.max(0, ...Lx.seiten.flatMap(p => p.stuecke).filter(x => x.b.id === "zz").map(x => x.ganz || 0)); } catch (e) {} cache.set(n, { c, h }); }
+    return cache.get(n);
+  };
+  const h0 = hoehe(n0).h, sy = ev.clientY;
+  merken();
+  const label = document.createElement("div"); label.className = "ab-geist"; document.body.appendChild(label);
+  document.body.classList.add("ab-zieht-hoehe");
+  let n = n0;
+  const setze = m => { const c = hoehe(m).c; for (const key of Object.keys(b)) if (key !== "id") delete b[key]; Object.assign(b, JSON.parse(JSON.stringify(c)), { id: b.id }); planeRender(); };
+  const mv = m => {
+    const ziel = h0 + (m.clientY - sy) * richtung / k;
+    let neu = n;
+    while (neu + schritt <= max && hoehe(neu + schritt).h <= ziel + 2) neu += schritt;
+    while (neu - schritt >= min && hoehe(neu).h > ziel + 2) neu -= schritt;
+    if (neu !== n) { n = neu; setze(n); }
+    label.textContent = `${f.l}: ${n}`; label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
+  };
+  const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); label.remove(); document.body.classList.remove("ab-zieht-hoehe"); geaendert(true); };
+  document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
+}
+function untenZiehen(ev, id, richtung = 1) {
   ev.preventDefault(); ev.stopPropagation();
   const b = doc.bs.find(x => x.id === id); if (!b) return;
-  const st = L.seiten.flatMap(p => p.stuecke).find(s => s.b.id === id); const zz = st?.r.zieh; if (!zz) return;
+  const st = L.seiten.flatMap(p => p.stuecke).find(s => s.b.id === id); const zz = st?.r.zieh;
+  if (!zz) { const f = anzahlFeld(b); if (f) anzahlZiehen(ev, b, f, richtung); return; }
   const lies = () => zz.wert ? zz.wert(b) : +b[zz.k] || 0, schreib = n => zz.setze ? zz.setze(b, n) : (b[zz.k] = n);
   const sy = ev.clientY, start = lies(), stufe = zz.stufe || 1;
   merken();
   const label = document.createElement("div"); label.className = "ab-geist"; document.body.appendChild(label);
   document.body.classList.add("ab-zieht-hoehe");
   const mv = m => {
-    const n = Math.max(zz.min, Math.min(zz.max, start + Math.round((m.clientY - sy) / k / zz.schritt) * stufe));
+    const n = Math.max(zz.min, Math.min(zz.max, start + Math.round((m.clientY - sy) * richtung / k / zz.schritt) * stufe));
     if (n !== lies()) { schreib(n); planeRender(); }
     label.textContent = `${zz.name}: ${n}`; label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
   };
@@ -2144,8 +2185,8 @@ function binden() {
     if (e.target.closest(".ab-kopfwahl")) { if (!e.target.closest(".ab-bs-wz")) { if (wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } setTimeout(() => feldFokus("titel")); } return; }
     const lg = e.target.closest(".ab-lgriff");
     if (lg) { linGriffZiehen(e, lg); return; }
-    const unten = e.target.closest(".ab-unten");
-    if (unten) { untenZiehen(e, unten.closest(".ab-bs").dataset.id); return; }
+    const unten = e.target.closest(".ab-unten, .ab-oben");
+    if (unten) { untenZiehen(e, unten.closest(".ab-bs").dataset.id, unten.classList.contains("ab-oben") ? -1 : 1); return; }
     const bs = e.target.closest(".ab-bs");
     if (bs) {
       const id = bs.dataset.id, zEl = e.target.closest(".ab-zone"), zi = zEl ? +zEl.dataset.zi : -1, pt = { x: e.clientX, y: e.clientY };
