@@ -76,6 +76,17 @@ baustein("lesemal", {
   ic: "M4 20l4-1 11-11-3-3L5 16zM14 6l3 3",
   neu: () => ({ anw: "Lies den Satz. Male ein Bild dazu.", modus: "malen", n: 2, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["malen", "Satz lesen und Bild malen"], ["farben", "Farbwörter lesen und ausmalen"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 10, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    felder: [{ k: "eigenMalen", l: "Sätze (je Zeile einer)", z: 5, modi: ["malen"], beispiel: "Der Hase sitzt auf der Wiese.\nDie Sonne scheint über dem Haus.", platzhalter: "Ein Satz pro Zeile" },
+      { k: "eigenFarben", l: "Sätze mit Farbwort (je Zeile einer)", z: 6, modi: ["farben"], beispiel: "Die Sonne ist gelb.\nDer Frosch ist grün.\nDas Meer ist blau.", platzhalter: "Das Farbwort im Satz wird erkannt" }],
+    hinweis: d => d.modus === "farben" ? "Das Farbwort im Satz (rot, blau, gelb, grün …) bestimmt das Kästchen. Sonst: „Satz = Farbe“." : "Jede Zeile wird ein Satz mit Malfeld.",
+    apply(d) {
+      const fehl = [];
+      if (d.modus === "farben") d.items = zeilen(d.eigenFarben).map(z => { const [sz, fw] = z.split(/\s*=\s*/), f = Object.keys(FARBEN).find(k => (fw ? fw.toLowerCase() === k : new RegExp("\\b" + k + "\\b", "i").test(sz))); if (!f) fehl.push(z); return f ? [sz, f] : null; }).filter(Boolean);
+      else d.items = zeilen(d.eigenMalen);
+      return fehl;
+    },
+  },
   gen: lmGen,
   render(d, c) {
     if (!d.items) lmGen(d);
@@ -104,9 +115,24 @@ baustein("sachtext", {
   ic: "M5 4h14v16H5zM8 8h8M8 12h8M8 16h5",
   neu: () => ({ anw: SA_ANW.markieren, text: "igel", modus: "markieren", lin: "" }),
   f: [{ t: "wahl", k: "text", l: "Text", o: Object.entries(SACHTEXTE).map(([k, v]) => [k, v.name]), gen: true }, { t: "wahl", k: "modus", l: "Aufgabe", o: [["markieren", "Wichtige Wörter markieren"], ["ueberschrift", "Überschriften zuordnen"], ["richtigfalsch", "Richtig oder falsch"], ["fragen", "Fragen beantworten"]], gen: true }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "fragen" }, { t: "wuerfel" }],
+  eigen: {
+    ohne: ["n", "text"],
+    felder: [{ k: "eigenSach", l: "Text (1. Zeile Titel, dann je Zeile ein Absatz „Überschrift: Text“)", z: 9, platzhalter: "Wichtige Wörter in [eckigen Klammern]",
+      beispiel: "Der Igel\nNahrung: Der Igel ist ein [Insektenfresser]. Er frisst [Käfer], [Würmer] und [Schnecken].\nStacheln: Auf dem Rücken hat der Igel etwa 6 000 [Stacheln]. Bei Gefahr [rollt] er sich zu einer Kugel zusammen.\nWinterschlaf: Im Winter hält der Igel einen [Winterschlaf] in einem Haufen aus Laub." },
+      { k: "eigenRF", l: "Sätze: „Satz = richtig“ oder „= falsch“", z: 5, modi: ["richtigfalsch"], beispiel: "Der Igel frisst am liebsten Nüsse. = falsch\nEin Igel hat etwa 6 000 Stacheln. = richtig" },
+      { k: "eigenFr", l: "Fragen: „Frage = Antwort“", z: 5, modi: ["fragen"], beispiel: "Was frisst der Igel? = Käfer, Würmer und Schnecken.\nWas macht der Igel bei Gefahr? = Er rollt sich zu einer Kugel zusammen." }],
+    hinweis: "Schlüsselwörter in [ ] werden beim Markieren in der Lösung hervorgehoben. Überschriften zum Zuordnen stehen vor dem Doppelpunkt.",
+    apply(d) {
+      const z = zeilen(d.eigenSach), fehl = [], abs = z.slice(1).map((l, i) => { const m = /^([^:\[\]]{1,40}):\s*(.+)$/.exec(l); return m ? [m[1].trim(), m[2].trim()] : ["Absatz " + (i + 1), l]; });
+      const paar = t => zeilen(t).map(l => { const q = l.split(/\s*=\s*/); if (q.length < 2 || !q[1]) { fehl.push(l); return null; } return [q[0].trim(), q.slice(1).join("=").trim()]; }).filter(Boolean);
+      d.eigenSachtext = { name: z[0] || "Text", abs, rf: paar(d.eigenRF).map(([sz, a]) => [sz, /^(f|falsch|nein)/i.test(a) ? 1 : 0]), fr: paar(d.eigenFr) };
+      let r; do r = mischen(abs.map((_, i) => i)); while (abs.length > 2 && r.every((v, i) => v === i)); d.reihe = r;
+      return fehl;
+    },
+  },
   gen(d) { standards(d, SA_ANW, d.modus || "markieren"); d.reihe = mischen([0, 1, 2]); },
   render(d, c) {
-    const T0 = SACHTEXTE[d.text] || SACHTEXTE.igel, o = { fam: c.fam, size: c.size }; let svg = txt(0, 5, T0.name, { ...o, b: true, size: c.size * 1.1 }), y = 9;
+    const T0 = d.eigenAn && d.eigenSachtext ? d.eigenSachtext : SACHTEXTE[d.text] || SACHTEXTE.igel, o = { fam: c.fam, size: c.size }; let svg = txt(0, 5, T0.name, { ...o, b: true, size: c.size * 1.1 }), y = 9;
     const ueb = d.modus === "ueberschrift", reihe = d.reihe || [0, 1, 2];
     if (ueb) { let x = 0; reihe.forEach((ai, q) => { const t = `${String.fromCharCode(65 + q)}  ${T0.abs[ai][0]}`, w = txtBreite(t, o) + 6; svg += S.rect(x, y, w, K(c) * 1.2 + 2, { d: .3, rx: 1.5, fill: "#fbfaf6" }) + txt(x + 3, y + K(c) * .95 + .8, t, o); x += w + 3; }); y += K(c) * 1.2 + 6; }
     T0.abs.forEach(([h, t], i) => {
@@ -170,6 +196,16 @@ baustein("strategien", {
   ic: "M5 7h5M5 12h5M5 17h5M14 7l5 5-5 5",
   neu: () => ({ anw: "Welche Strategie hilft? Kreuze an.", modus: "kreuzen", n: 8, umfang: "alle", items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["kreuzen", "Strategie ankreuzen"], ["sortieren", "Wörter in Spalten schreiben"]], gen: true }, { t: "wahl", k: "umfang", l: "Strategien", o: [["alle", "Alle vier"], ["drei", "Ohne Schwingen"]], gen: true }, { t: "zahl", k: "n", l: "Wörter", min: 3, max: 16, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    ohne: ["n", "umfang"],
+    felder: [{ k: "eigenWoerter", l: "Wörter: „Wort = Strategie“ (je Zeile eins)", z: 8, platzhalter: "Hund = Verlängern", beispiel: "Sonne = Schwingen\nHund = Verlängern\nHände = Ableiten\nVogel = Merken" }],
+    hinweis: "Strategie: Schwingen, Verlängern, Ableiten oder Merken (der Anfangsbuchstabe genügt).",
+    apply(d) {
+      const fehl = [];
+      d.items = zeilen(d.eigenWoerter).map(z => { const q = z.split(/\s*[=:,]\s*/), w = q[0], k = (q[1] || "").toLowerCase(), i = k ? STRAT.findIndex(s => s[0].toLowerCase().startsWith(k)) : -1; if (!w || i < 0) { fehl.push(z); return null; } return [w, i]; }).filter(Boolean);
+      d.umfang = d.items.some(t => t[1] === 0) ? "alle" : "drei"; d.anw = d.modus === "sortieren" ? "Sortiere die Wörter nach der Strategie." : "Welche Strategie hilft? Kreuze an."; return fehl;
+    },
+  },
   gen(d) {
     const st = STRAT.map((s, i) => [s, i]).filter(([s, i]) => d.umfang !== "drei" || i > 0), pool = []; st.forEach(([s, i]) => s[1].forEach(w => pool.push([w, i])));
     d.items = wahlN(pool, d.n || 8); d.anw = d.modus === "sortieren" ? "Sortiere die Wörter nach der Strategie." : "Welche Strategie hilft? Kreuze an.";
@@ -228,6 +264,17 @@ baustein("woerterbuch", {
   ic: "M5 4h12a2 2 0 012 2v14H7a2 2 0 01-2-2zM9 8h6",
   neu: () => ({ anw: WB_ANW.seite, modus: "seite", n: 6, items: [], seiten: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["seite", "Steht das Wort auf der Seite?"], ["finden", "Auf welcher Seite steht es?"]], gen: true }, { t: "zahl", k: "n", l: "Wörter", min: 2, max: 10, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    ohne: ["n"],
+    felder: [{ k: "eigenWoerter", l: "Wörter (je Zeile eins)", z: 6, platzhalter: "Ein Wort pro Zeile", beispiel: "Hund\nApfel\nSonne\nFisch\nIgel\nZahn" }],
+    hinweis: d => d.modus === "finden" ? "Die Seiten teilen das Wörterbuch alphabetisch in drei Teile; die Lösung wird automatisch bestimmt." : "Die Seite wird passend zu deinen Wörtern gewählt; „ja“ oder „nein“ steht in der Lösung.",
+    apply(d) {
+      const ws = zeilen(d.eigenWoerter), cmp = (a, b) => a.localeCompare(b, "de"), N = WBP.length;
+      if (d.modus === "finden") { const cut = [0, Math.round(N / 3), Math.round(2 * N / 3), N]; d.seiten = [0, 1, 2].map(i => [cut[i], cut[i + 1] - 1]); d.items = ws.map(w => { let p = 0; d.seiten.forEach((q, i) => { if (cmp(w, WBP[q[0]]) >= 0) p = i; }); return [w, p]; }); return []; }
+      const m = [...ws].sort(cmp)[Math.floor(ws.length / 2)] || "M", idx = Math.max(0, WBP.findIndex(w => cmp(w, m) >= 0)), a = Math.max(0, Math.min(N - 10, (idx < 0 ? N - 10 : idx) - 4));
+      d.seiten = [[a, a + 9]]; d.items = ws.map(w => [w, cmp(w, WBP[a]) >= 0 && cmp(w, WBP[a + 9]) <= 0 ? 0 : 1]); return [];
+    },
+  },
   gen: wbGen,
   render(d, c) {
     if (!d.items || !d.seiten || !d.seiten.length) wbGen(d);
@@ -253,6 +300,19 @@ baustein("nomen", {
   ic: "M5 18V6l8 12V6M17 6h2v12",
   neu: () => ({ anw: NO_ANW.mehrzahl, modus: "mehrzahl", n: 8, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["mehrzahl", "Einzahl und Mehrzahl"], ["artikel", "Artikel"], ["zusammen", "Zusammengesetzte Nomen"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 16, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    felder: [{ k: "eigenMZ", l: "Nomen: „Einzahl, Mehrzahl“ (je Zeile)", z: 6, modi: ["mehrzahl"], platzhalter: "Hund, Hunde", beispiel: "Hund, Hunde\nHaus, Häuser\nKind, Kinder\nBlume, Blumen" },
+      { k: "eigenART", l: "Nomen mit Artikel (je Zeile)", z: 6, modi: ["artikel"], platzhalter: "der Hund", beispiel: "der Hund\ndie Katze\ndas Haus\ndie Sonne" },
+      { k: "eigenZN", l: "Zusammensetzung: „Haus + Tür“ (je Zeile)", z: 6, modi: ["zusammen"], platzhalter: "Haus + Tür", beispiel: "Haus + Tür\nApfel + Baum\nZahn + Bürste" }],
+    hinweis: d => d.modus === "zusammen" ? "Der Artikel richtet sich nach dem letzten Nomen und wird, wenn er bekannt ist, ergänzt. Sonst: „Haus + Tür = die“." : d.modus === "artikel" ? "Je Zeile ein Nomen mit seinem Artikel." : "Aus Zeilen wie „Hund, Hunde“ wird die Tabelle; jede vierte Zeile wird umgekehrt gefragt.",
+    apply(d) {
+      const fehl = [], art = w => (ART.find(a => a[0].toLowerCase() === w.toLowerCase()) || [])[1], ohneArt = t => t.replace(/^(der|die|das)\s+/i, "").trim();
+      if (d.modus === "artikel") d.items = zeilen(d.eigenART).map(z => { const a = /^(der|die|das)\s+(.+)$/i.exec(z), b = /^(.+?)\s*[,;–-]\s*(der|die|das)$/i.exec(z); if (a) return [a[2].trim(), a[1].toLowerCase()]; if (b) return [b[1].trim(), b[2].toLowerCase()]; fehl.push(z); return null; }).filter(Boolean);
+      else if (d.modus === "zusammen") d.items = zeilen(d.eigenZN).map(z => { const m = /^(.+?)\s*\+\s*([^=,;\s]+)\s*(?:[=,;]\s*(.*))?$/.exec(z); if (!m) { fehl.push(z); return null; } const a = ohneArt(m[1]), b = m[2], ar = ((m[3] || "").match(/\b(der|die|das)\b/i) || [])[1] || art(b) || (ZN.find(q => q[1].toLowerCase() === b.toLowerCase()) || [])[2]; if (!ar) { fehl.push(z + " (Artikel fehlt)"); return null; } return [a, b, ar.toLowerCase()]; }).filter(Boolean);
+      else { let n = 0; d.items = zeilen(d.eigenMZ).map(z => { const q = z.split(/\s*[,;–\/-]\s*/).map(ohneArt).filter(Boolean); if (q.length < 2) { fehl.push(z); return null; } return [q[0], q[1], n++ % 4 === 3 ? 1 : 0]; }).filter(Boolean); }
+      return fehl;
+    },
+  },
   gen(d) { standards(d, NO_ANW, d.modus || "mehrzahl"); d.items = wahlN(d.modus === "artikel" ? ART : d.modus === "zusammen" ? ZN : MZ, d.n || 8).map((r, i) => d.modus === "mehrzahl" ? [r[0], r[1], i % 4 === 3 ? 1 : 0] : r); },
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, bh = K(c) * 1.2 + 2.5, it = d.items || [];
@@ -271,11 +331,32 @@ baustein("nomen", {
 const ADJ = [["schnell", "schneller", "schnellsten"], ["groß", "größer", "größten"], ["klein", "kleiner", "kleinsten"], ["alt", "älter", "ältesten"], ["jung", "jünger", "jüngsten"], ["lang", "länger", "längsten"], ["kurz", "kürzer", "kürzesten"], ["stark", "stärker", "stärksten"], ["warm", "wärmer", "wärmsten"], ["kalt", "kälter", "kältesten"], ["hoch", "höher", "höchsten"], ["nah", "näher", "nächsten"], ["gut", "besser", "besten"], ["gern", "lieber", "liebsten"], ["schön", "schöner", "schönsten"], ["leicht", "leichter", "leichtesten"], ["hell", "heller", "hellsten"], ["laut", "lauter", "lautesten"], ["hart", "härter", "härtesten"], ["klug", "klüger", "klügsten"]];
 const GEGEN = [["groß", "klein"], ["alt", "jung"], ["schnell", "langsam"], ["hell", "dunkel"], ["warm", "kalt"], ["laut", "leise"], ["dick", "dünn"], ["lang", "kurz"], ["hart", "weich"], ["schwer", "leicht"], ["nass", "trocken"], ["stark", "schwach"], ["hoch", "niedrig"], ["reich", "arm"]];
 const SG_ANW = { tabelle: "Steigere die Adjektive.", gegensatz: "Schreibe das Gegenteil auf." };
+const UMLADJ = new Set(["alt", "jung", "lang", "kurz", "stark", "schwach", "warm", "kalt", "hart", "klug", "arm", "dumm", "scharf", "krank", "grob", "fromm"]);
+const SPEZADJ = { gut: ["besser", "besten"], gern: ["lieber", "liebsten"], viel: ["mehr", "meisten"], nah: ["näher", "nächsten"], hoch: ["höher", "höchsten"], groß: ["größer", "größten"] };
+/* Steigerung eines Adjektivs: bekannte Formen aus der Liste, sonst nach den Regeln (Umlaut bei den üblichen Wörtern, -est nach d/t/s/ß/x/z/sch) */
+function steigerung(w) {
+  const l = w.toLowerCase(), bek = ADJ.find(a => a[0].toLowerCase() === l); if (bek) return [...bek];
+  if (SPEZADJ[l]) return [w, ...SPEZADJ[l]];
+  const st = UMLADJ.has(l) ? l.replace(/([aou])([^aou]*)$/, (m, v, r) => ({ a: "ä", o: "ö", u: "ü" }[v]) + r) : l;
+  const komp = /el$/.test(st) ? st.slice(0, -2) + "ler" : /eu(er)$/.test(st) ? st.slice(0, -2) + "rer" : st + "er";
+  return [w, komp, st + (/(?:[dtsßxz]|sch)$/.test(st) ? "esten" : "sten")];
+}
 baustein("steigern", {
   name: "Adjektive steigern", kat: "deutsch", such: "adjektive steigern grundform komparativ superlativ vergleichsstufe höchststufe gegensatz gegenteil eigenschaftswörter",
   ic: "M4 19l5-5 4 3 7-10M15 7h5v5",
   neu: () => ({ anw: SG_ANW.tabelle, modus: "tabelle", n: 6, items: [], gemischt: false }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tabelle", "Steigerung"], ["gegensatz", "Gegensätze"]], gen: true }, { t: "an", k: "gemischt", l: "Auch andere Formen vorgeben", gen: true, wenn: d => d.modus === "tabelle" }, { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 14, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    felder: [{ k: "eigenST", l: "Adjektive (je Zeile eins, Formen werden ergänzt)", z: 7, modi: ["tabelle"], platzhalter: "schnell", beispiel: "schnell\ngroß\nalt\nkalt" },
+      { k: "eigenGG", l: "Gegensätze: „groß, klein“ (je Zeile)", z: 7, modi: ["gegensatz"], platzhalter: "groß, klein", beispiel: "groß, klein\nalt, jung\nhell, dunkel" }],
+    hinweis: d => d.modus === "gegensatz" ? "Je Zeile zwei Wörter, getrennt durch Komma oder Strich." : "Ein Adjektiv genügt, die Formen werden ergänzt. Für Sonderfälle alle drei Formen schreiben: „gut, besser, besten“.",
+    apply(d) {
+      const fehl = [], teile = z => z.split(/\s*(?:,|;|→|–|-|\/)\s*/).filter(Boolean);
+      if (d.modus === "gegensatz") d.items = zeilen(d.eigenGG).map(z => { const q = teile(z); if (q.length !== 2) { fehl.push(z); return null; } return [q[0], q[1], 0]; }).filter(Boolean);
+      else { let n = 0; d.items = zeilen(d.eigenST).map(z => { const q = teile(z); let f; if (q.length === 1) f = steigerung(q[0]); else if (q.length === 3) f = [q[0], q[1], q[2].replace(/^am\s+/i, "")]; else { fehl.push(z); return null; } return [...f, d.gemischt ? 1 + n++ % 2 : 0]; }).filter(Boolean); }
+      return fehl;
+    },
+  },
   gen(d) { standards(d, SG_ANW, d.modus || "tabelle"); d.items = wahlN(d.modus === "gegensatz" ? GEGEN : ADJ, d.n || 6).map(r => d.modus === "gegensatz" ? [r[0], r[1], zufall(0, 1)] : [...r, d.gemischt ? zufall(1, 2) : 0]); },
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, it = d.items || [], bh = K(c) * 1.2 + 2.5;
@@ -292,6 +373,8 @@ baustein("steigern", {
 const PERS = ["ich", "du", "er/sie/es", "wir", "ihr", "sie"];
 function konj(v) {
   const inf = v[0], er = v[1];
+  if (/eln$/.test(inf) && er === inf.slice(0, -1) + "t") { const b = inf.slice(0, -1); return [b.slice(0, -2) + "le", b + "st", b + "t", inf, b + "t", inf]; }
+  if (/ern$/.test(inf) && er === inf.slice(0, -1) + "t") { const b = inf.slice(0, -1); return [b + "e", b + "st", b + "t", inf, b + "t", inf]; }
   if (inf === "basteln") return ["bastle", "bastelst", "bastelt", "basteln", "bastelt", "basteln"];
   if (inf === "klettern") return ["klettere", "kletterst", "klettert", "klettern", "klettert", "klettern"];
   const stamm = inf.slice(0, -2), reg = er === stamm + "t" || er === stamm + "et";
@@ -300,6 +383,12 @@ function konj(v) {
   return [stamm + "e", du, er, inf, ihr, inf];
 }
 const KJ_ANW = { tabelle: "Schreibe die Verbformen auf.", grundform: "Schreibe die Grundform auf." };
+/* eigene Verben: bekannte aus der Liste, sonst regelmäßig gebildet oder mit angegebener er/sie/es-Form */
+function eigenVerb(inf, er) {
+  const bek = (AB.VERBEN || []).find(v => v[0] === inf); if (bek && !er) return bek;
+  const st = inf.replace(/e?n$/, ""), et = /(?:[dt]|(?:ch|[bdfgkpt])[nm])$/.test(st), reg = st + (et ? "et" : "t");
+  return [inf, er || reg, "", "hat", "", (er || reg) === reg ? 1 : 0];
+}
 baustein("konjugieren", {
   name: "Verben konjugieren", kat: "deutsch", such: "verben konjugieren personalformen ich du er sie es wir ihr grundform infinitiv beugen verbformen",
   ic: "M5 5h6M5 10h6M5 15h6M5 20h6M14 5l5 7-5 7",
@@ -309,8 +398,17 @@ baustein("konjugieren", {
     standards(d, KJ_ANW, d.modus || "tabelle"); const pool = (AB.VERBEN || []).filter(v => d.verben === "regel" ? v[5] : d.verben === "unregel" ? !v[5] : true);
     d.items = wahlN(pool, d.modus === "grundform" ? (d.n || 6) : Math.min(d.n || 3, 5)).map(v => [v[0], zufall(0, 5), v[1], v[5]]);
   },
+  eigen: {
+    felder: [{ k: "eigenVB", l: "Verben (je Zeile eins)", z: 6, platzhalter: "spielen", beispiel: "spielen\nlaufen\nlesen\nmalen" }],
+    hinweis: "Die Formen werden ergänzt. Unregelmäßige Verben, die nicht bekannt sind, so schreiben: „fangen, fängt“ (Infinitiv, er/sie/es).",
+    apply(d) {
+      d.ev = {}; const P = [1, 3, 2, 4, 0, 5], fehl = [];
+      d.items = zeilen(d.eigenVB).map((z, i) => { const [inf, er] = z.split(/\s*[,;]\s*/); if (!/^[a-zäöüß]{3,}en$|^[a-zäöüß]{2,}(eln|ern)$/i.test(inf || "")) { fehl.push(z); return null; } const v = eigenVerb(inf, er); d.ev[inf] = v; return [inf, P[i % 6], v[1], v[5]]; }).filter(Boolean);
+      return fehl;
+    },
+  },
   render(d, c) {
-    const o = { fam: c.fam, size: c.size }, it = d.items || [], V = Object.fromEntries((AB.VERBEN || []).map(v => [v[0], v])), bh = K(c) * 1.2 + 2.5;
+    const o = { fam: c.fam, size: c.size }, it = d.items || [], V = { ...Object.fromEntries((AB.VERBEN || []).map(v => [v[0], v])), ...(d.eigenAn ? d.ev : {}) }, bh = K(c) * 1.2 + 2.5;
     if (d.modus === "grundform") return zellen(c, it, 80, ([inf, p]) => { const f = konj(V[inf])[p], t = `${["ich", "du", "er", "wir", "ihr", "sie"][p]} ${f} →`, tw = txtBreite(t, o); return { svg: txt(0, bh / 2 + K(c) * .35, t, o) + kasten(tw + 3, 0, 34, bh, inf, c), h: bh }; }, 6, 3);
     const lw = 24, cw = Math.min(40, (c.w - lw) / Math.max(1, it.length)), hh = K(c) * 1.2 + 3; let svg = "";
     it.forEach(([inf, p], q) => { const x = lw + q * cw; svg += S.rect(x, 0, cw, hh, { fill: "#eef1f4", d: .35 }) + txt(x + cw / 2, hh * .7, inf, { ...o, b: true, size: c.size * .85, anchor: "mitte" }); });
@@ -324,23 +422,34 @@ baustein("konjugieren", {
    ===================================================================== */
 const SZ = { ".": ["Der Hund läuft durch den Garten", "Wir fahren morgen zu Oma", "Die Sonne scheint", "Mia liest ein Buch", "Es regnet seit Stunden", "Ich esse einen Apfel"], "?": ["Wo ist mein Stift", "Kommst du mit", "Wie alt bist du", "Hast du Hunger", "Wann beginnt der Film", "Was machst du heute"], "!": ["Pass auf", "Komm sofort her", "Hilf mir bitte", "Das ist ja toll", "Hör auf damit", "Mach das Fenster zu"] };
 const KOMMA = [["Im Korb liegen Äpfel", "Birnen", "Pflaumen", "und Kirschen"], ["Tim", "Lena", "Ali", "und Mia spielen im Garten"], ["Ich brauche Stifte", "Hefte", "Papier", "und ein Lineal"], ["Wir sehen Kühe", "Pferde", "Schafe", "und Ziegen auf der Weide"], ["Im Zoo gibt es Löwen", "Elefanten", "Affen", "und Giraffen"], ["Der Kuchen ist süß", "lecker", "und warm"], ["Am Montag", "am Dienstag", "oder am Freitag hat Tim Sport"]];
-const SZ_ANW = { einsetzen: "Setze das richtige Satzzeichen ein.", satzart: "Welche Satzart ist es? Kreuze an.", komma: "Wo steht ein Komma? Schreibe es in das Kästchen." };
+const SZ_ANW = { einsetzen: "Setze das richtige Satzzeichen ein.", satzart: "Welche Satzart ist es? Kreuze an.", komma: "Setze die fehlenden Kommas." };
 baustein("satzzeichen", {
   name: "Satzarten und Satzzeichen", kat: "deutsch", such: "satzzeichen satzarten punkt fragezeichen ausrufezeichen aussagesatz fragesatz aufforderungssatz komma aufzählung",
   ic: "M8 18a1 1 0 100-2 1 1 0 000 2zM16 6v7M16 17v1M5 6c0-2 5-2 5 1s-3 3-3 6",
   neu: () => ({ anw: SZ_ANW.einsetzen, modus: "einsetzen", n: 6, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["einsetzen", "Satzzeichen einsetzen"], ["satzart", "Satzart bestimmen"], ["komma", "Kommas bei Aufzählungen"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 12, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    felder: [{ k: "eigenSatz", l: "Sätze (je Zeile einer, Satzzeichen am Ende)", z: 6, modi: ["einsetzen", "satzart"], platzhalter: "Wo ist mein Stift?", beispiel: "Der Hund läuft durch den Garten.\nWo ist mein Stift?\nPass auf!\nMia liest ein Buch." },
+      { k: "eigenKomma", l: "Sätze mit Kommas (je Zeile einer)", z: 6, modi: ["komma"], platzhalter: "Im Zoo gibt es Löwen, Elefanten und Affen.", beispiel: "Im Zoo gibt es Löwen, Elefanten, Affen und Giraffen.\nAm Montag, am Dienstag oder am Freitag hat Tim Sport.\nIch bleibe zu Hause, weil es regnet." }],
+    hinweis: d => d.modus === "komma" ? "Schreibe die Sätze richtig mit Kommas. Auf dem Blatt stehen sie ohne Kommas, die Lösung setzt sie rot ein." : "Das Satzzeichen am Ende wird zum Kästchen (ohne Satzzeichen gilt ein Punkt).",
+    apply(d) {
+      if (d.modus === "komma") { d.items = zeilen(d.eigenKomma).map(z => z.replace(/\s*[.!?]\s*$/, "").split(/\s*,\s*/).filter(Boolean)); return []; }
+      d.items = zeilen(d.eigenSatz).map(z => { const m = /^(.*?)\s*([.!?])?$/.exec(z); return [m[1], m[2] || "."]; }); return [];
+    },
+  },
   gen(d) { standards(d, SZ_ANW, d.modus || "einsetzen"); d.items = d.modus === "komma" ? wahlN(KOMMA, Math.min(d.n || 5, 7)) : wahlN(Object.entries(SZ).flatMap(([z, a]) => a.map(s => [s, z])), d.n || 6); },
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, it = d.items || [], bh = K(c) * 1.2 + 2.5;
     if (d.modus === "satzart") { const tb = AB.kreuzTabelle(c, it.map(([s, z]) => [s + z, "?!.".indexOf(z) < 0 ? 0 : [".", "?", "!"].indexOf(z)]), ["Aussage", "Frage", "Aufforderung"], { zeile: 9 }); return { h: tb.h, svg: tb.svg, br: [] }; }
     if (d.modus === "komma") {
       let svg = "", y = 0;
-      it.forEach((parts, i) => { let x = 0, line = 0; const bw = 5, lhh = bh + 3;
-        parts.forEach((p, q) => { p.split(" ").forEach((w, k) => { const ww = txtBreite(w + " ", o); if (x + ww > c.w - 6) { x = 0; line++; } svg += txt(x, y + line * lhh + bh / 2 + K(c) * .33, w, o); x += ww; });
-          if (q < parts.length - 1) { const nxt = parts[q + 1], kein = /^(und|oder) /.test(nxt); if (x + bw + 2 > c.w) { x = 0; line++; } svg += kasten(x, y + line * lhh + 1, bw, bh - 2, kein ? "" : ",", c); x += bw + 2.5; } });
-        svg += txt(x - 1, y + line * lhh + bh / 2 + K(c) * .33, ".", o); svg += hit(i, 0, y, c.w, (line + 1) * lhh); y += (line + 1) * lhh + 4; });
-      return { h: Math.max(10, y - 4), svg, br: [] };
+      it.forEach((parts, i) => {
+        const runs = [];
+        parts.forEach((t, q) => { runs.push({ t }); if (q < parts.length - 1) { if (c.loes && !/^(und|oder) /.test(parts[q + 1])) runs.push({ t: ",", b: true, farbe: L }); runs.push({ t: " " }); } });
+        runs.push({ t: "." });
+        const r = satz(runs, { w: c.w, size: c.size, fam: c.fam, y0: y, lh: 1.7 }); svg += hit(i, 0, y, c.w, r.h) + r.svg; y += r.h + 5;
+      });
+      return { h: Math.max(10, y - 5), svg, br: [] };
     }
     return zellen(c, it, 82, ([s, z]) => { const tw = txtBreite(s, o); return { svg: txt(0, bh / 2 + K(c) * .35, s, o) + kasten(tw + 2, 0, 8, bh, z, c), h: bh }; }, 6, 4);
   },

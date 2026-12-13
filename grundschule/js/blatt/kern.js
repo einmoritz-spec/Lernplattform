@@ -607,7 +607,30 @@ const KAT = [
   ["text", "Text und Gestaltung"], ["schreiben", "Schreiben"], ["mathe", "Mathematik"], ["deutsch", "Deutsch"], ["sache", "Sachunterricht"],
   ["quiz", "Rätsel und Quiz"], ["portal", "Aus dem Portal"],
 ];
-function baustein(typ, def) { B[typ] = { typ, ...def }; }
+function baustein(typ, def) { if (def.eigen) def = mitEigenen(def); B[typ] = { typ, ...def }; }
+/* Eigene Einträge: Jeder Baustein kann mit def.eigen die Option „Eigene Einträge“ bekommen.
+   eigen: { felder: [{ k, l, z, modi?, beispiel, platzhalter? }], apply(d) → Liste nicht erkannter Zeilen, hinweis?, ohne?: ["n"], mischt?: bool, modusK?: "modus" }
+   Die Eingabefelder erscheinen direkt unter der Aufgabe; Zufalls-Einstellungen (Anzahl …) verschwinden, solange eigene Einträge an sind. */
+const zeilenVon = t => String(t || "").split("\n").map(s => s.trim()).filter(Boolean);
+function mitEigenen(def) {
+  const E = def.eigen, modusK = E.modusK || "modus", std = def.neu ? def.neu()[modusK] : undefined, ohne = new Set(E.ohne || ["n"]);
+  const modus = d => d[modusK] || std, an = d => !!d.eigenAn, aktiv = (fd, d) => !fd.modi || fd.modi.includes(modus(d));
+  const verb = f => (ohne.has(f.k) || (f.t === "wuerfel" && !E.mischt)) ? { ...f, wenn: d => !an(d) && (!f.wenn || f.wenn(d)) } : f;
+  const neuF = [{ t: "an", k: "eigenAn", l: "Eigene Einträge schreiben", gen: true },
+    ...E.felder.map(fd => ({ t: "lang", k: fd.k, l: fd.l, zeilen: fd.z || 6, gen: true, platzhalter: fd.platzhalter, wenn: d => an(d) && aktiv(fd, d) })),
+    ...(E.extra || []).map(f => ({ ...f, wenn: d => an(d) && (!f.wenn || f.wenn(d)) })),
+    { t: "info", live: true, wenn: an, html: d => { const h = typeof E.hinweis === "function" ? E.hinweis(d) : E.hinweis || "", fehl = d.eigenFehl || [];
+      return `<small>${x(h)}${fehl.length ? `<br><b>Nicht erkannt:</b> ${fehl.slice(0, 4).map(z => x(z)).join(" · ")}${fehl.length > 4 ? " …" : ""}` : ""}</small>`; } }];
+  const f = def.f.map(verb), i = f.findIndex(q => q.k === modusK);
+  f.splice(i < 0 ? 0 : i + 1, 0, ...neuF);
+  const gen0 = def.gen;
+  return { ...def, f, gen(d) {
+    if (gen0) gen0.call(this, d);
+    if (!d.eigenAn) return;
+    for (const fd of E.felder) if (aktiv(fd, d) && d[fd.k] === undefined) d[fd.k] = typeof fd.beispiel === "function" ? fd.beispiel(d) : fd.beispiel;
+    d.eigenFehl = E.apply(d) || [];
+  } };
+}
 
 /* Ränder/Spalten-Hilfe: n Elemente gleichmäßig in Zeilen verteilen */
 function raster(n, w, zelleW, abstand = 6) {
@@ -659,5 +682,5 @@ function rechne(a) {
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
 return { zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
-  S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl };
+  S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl, zeilenVon };
 })();
