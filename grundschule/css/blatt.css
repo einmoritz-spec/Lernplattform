@@ -988,15 +988,17 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-fassung button{padding:0 6px}
 .ab-leiste.k2 .ab-fassung button{padding:0 7px}
 .ab-titel{gap:2px}
-/* markierter Platz für den nächsten Baustein */
-.ab-platz.aktiv{opacity:1;border:2px dashed var(--akzent);border-radius:8px;background:rgba(45,108,223,.06);min-height:52px;align-items:start!important;padding-top:8px}
-.ab-platz.aktiv span{width:auto!important;height:32px!important;margin:0!important;padding:0 12px;gap:6px;display:flex!important;align-items:center;border-radius:16px;background:var(--akzent);color:#fff;font:800 13px Nunito,sans-serif;box-shadow:0 3px 10px rgba(45,108,223,.3)}
-.ab-platz.aktiv span svg{width:16px!important;height:16px!important}
-.ab-platz.aktiv span::after{content:"Hier einfügen"}
-.ab-platz.aktiv.neuseite span{position:static;transform:none}
+/* markierter Platz für den nächsten Baustein: nur eine feine Einfügelinie */
+.ab-platz.aktiv{opacity:1;align-items:start!important}
+.ab-platz.aktiv::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;border-radius:2px;background:var(--akzent)}
+.ab-platz.aktiv.neben::before{right:auto;bottom:0;width:2px;height:auto}
+.ab-platz.aktiv span{position:absolute;top:-11px;left:50%;transform:translateX(-50%);width:22px!important;height:22px!important;margin:0!important;border-radius:50%;background:var(--akzent);color:#fff;box-shadow:0 2px 6px rgba(45,108,223,.35)}
+.ab-platz.aktiv.neben span{top:50%;left:-10px;transform:translateY(-50%)}
+.ab-platz.aktiv span svg{width:13px!important;height:13px!important;stroke-width:2.6}
 /* Auswahl am + */
 .ab-platzpop{width:310px;padding:10px;display:flex;flex-direction:column;max-height:min(520px,calc(100vh - 16px))}
-.ab-pp-kopf{display:flex;align-items:center;justify-content:space-between;padding:0 0 0 4px}
+.ab-pp-kopf{display:flex;align-items:center;gap:4px;margin-bottom:8px}
+.ab-pp-kopf .ab-bib-suche{flex:1;margin:0!important}
 .ab-pp-kopf b{font-size:14.5px;font-weight:800}
 .ab-pp-info{display:block;padding:0 4px 8px;font-size:12px;font-weight:600;color:var(--hell)}
 .ab-platzpop .ab-bib-suche{flex:none;margin-bottom:8px}
@@ -1010,10 +1012,15 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-platzpop .ab-bib-el svg{width:17px;height:17px;color:var(--akzent);flex:none}
 .ab-platzpop .ab-bib-el[hidden],.ab-platzpop .ab-kat[hidden]{display:none}
 /* links: Hinweis, wofür gerade gewählt wird */
-.ab-bib.zielt{box-shadow:inset 0 0 0 2px var(--akzent)}
+.ab-bib.zielt{box-shadow:inset -2px 0 0 var(--akzent)}
 .ab-bib-ziel{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0 8px 10px 12px;padding:7px 8px 7px 10px;border-radius:10px;background:var(--akzent);color:#fff;font-size:12.5px;font-weight:800}
 .ab-bib-ziel span{display:flex;align-items:center;gap:6px}
 .ab-bib-ziel svg{width:15px;height:15px;flex:none}
 .ab-bib-ziel button{display:grid;place-items:center;color:#fff;opacity:.85;width:24px;height:24px;border-radius:6px;flex:none}
 .ab-bib-ziel button svg{width:14px;height:14px}
 .ab-bib-ziel button:hover{opacity:1;background:rgba(255,255,255,.18)}
+.ab-platzpop .ab-schnell{grid-template-columns:repeat(8,1fr);gap:2px}
+.ab-platzpop .ab-schnell-el{height:34px!important;border:0!important;background:none!important;border-radius:8px!important}
+.ab-platzpop .ab-schnell-el:hover{background:var(--flaeche)!important}
+.ab-platzpop .ab-schnell-el span{display:none}
+.ab-platzpop .ab-schnell-el svg{width:18px!important;height:18px!important}
