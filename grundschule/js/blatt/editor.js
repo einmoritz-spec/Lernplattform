@@ -200,8 +200,8 @@ function platzWaehlen(i) {
   if (platzZiel && platzZiel.nr === i) { platzZiel = null; zeichne(); return; }
   platzZiel = { ...q, nr: i };
   wahl = null; wahlFrei = null; zeigeEig(); zeichne();
-  if (!istSchmal() && !bibZu) bibKatSync();
-  platzPicker();
+  if (istSchmal()) platzPicker();
+  else { if (bibZu) bibUmschalten(true); bibKatSync(); const b = $("#abBib"); b?.classList.remove("blink"); void b?.offsetWidth; b?.classList.add("blink"); }
 }
 /* Auswahl direkt am + : Schnellzugriff, Suche und alle Bausteine (Kategorien zugeklappt) – links geht es genauso */
 function platzPicker() {
@@ -251,8 +251,10 @@ function bibZiel() {
   const bib = $("#abBib"); if (!bib) return;
   bib.classList.toggle("zielt", !!platzZiel);
   let z = $(".ab-bib-ziel", bib);
-  if (!platzZiel) { z?.remove(); return; }
-  z?.remove();
+  if (!platzZiel || istSchmal()) { z?.remove(); return; }
+  if (!z) { z = document.createElement("div"); z.className = "ab-bib-ziel"; $(".ab-bib-kopf", bib)?.after(z); }
+  z.innerHTML = `<span>Baustein für das <i>${IC.plus}</i> wählen</span><button data-bz="zu" data-tip="Abbrechen (Esc)">${IC.zu}</button>`;
+  z.onclick = e => { if (e.target.closest('[data-bz="zu"]')) { platzZiel = null; zeichne(); } };
 }
 /* Anzahl der Aufgaben so wählen, dass der Baustein in den freien Platz passt (daneben: bis zur Höhe der Nachbarn auffüllen) */
 function anPlatzAnpassen(b, pz) {
@@ -2309,7 +2311,7 @@ function tasten(e) {
   if (dateiSeite) { if (e.key === "Escape" && !imFeld) { e.preventDefault(); e.stopImmediatePropagation(); dateiZu(); } return; }
   if (strg && !imFeld && (e.key.toLowerCase() === "z" && !e.shiftKey)) { e.preventDefault(); e.stopImmediatePropagation(); rueck(); return; }
   if (strg && !imFeld && (e.key.toLowerCase() === "y" || (e.key.toLowerCase() === "z" && e.shiftKey))) { e.preventDefault(); e.stopImmediatePropagation(); vor(); return; }
-  if (e.key === "Escape") { if (imFeld) { e.target.blur(); e.stopImmediatePropagation(); return; } if (mehr) { e.stopImmediatePropagation(); mehrAus(); return; } if (wahl || wahlFrei) { e.stopImmediatePropagation(); wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } return; }
+  if (e.key === "Escape") { if (imFeld) { e.target.blur(); e.stopImmediatePropagation(); return; } if (platzZiel) { e.stopImmediatePropagation(); platzZiel = null; zeichne(); return; } if (mehr) { e.stopImmediatePropagation(); mehrAus(); return; } if (wahl || wahlFrei) { e.stopImmediatePropagation(); wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } return; }
   if (imFeld) return;
   if ((e.key === "<" || e.key === ">") && !strg) { e.preventDefault(); e.stopImmediatePropagation(); bibUmschalten(); return; }
   if (wahl === "#kopf") {
