@@ -244,10 +244,14 @@ AB.exportWord = async (doc, art) => {
     const k = s.kopf || {};
     const felder = [["name", "Name", 13], ["klasse", "Klasse", 5], ["datum", "Datum", 8], ["nr", "Nr.", 3]].filter(f => k[f[0]]);
     if (s.titel || felder.length) {
-      const rechts = [];
-      felder.forEach(([, l, n], i) => { rechts.push(new D.TextRun({ text: (i ? "   " : "") + l + ": ", font, size: Math.round(c0.size * .72 * 2) }), new D.TextRun({ text: "_".repeat(n * 2), font: "Andika", size: Math.round(c0.size * .72 * 2), color: "6B7680" })); });
-      kinder.push(new D.Paragraph({ tabStops: [{ type: D.TabStopType.RIGHT, position: TW(cw) }], border: s.kopfLinie === false ? undefined : { bottom: { style: D.BorderStyle.SINGLE, size: 10, color: "16202B", space: Math.min(31, Math.round(3 + (+s.kopfAbstand || 0) * 2.83)) } }, spacing: { after: 240 + TW(+s.kopfAbstand || 0) * (s.kopfLinie === false ? 1 : 0) },
-        children: [new D.TextRun({ text: s.titel || "", font, bold: true, size: Math.round(c0.size * 1.45 * 2) }), new D.TextRun({ text: "\t" }), ...rechts] }));
+      const kfs = Math.round(c0.size * .6 * 2), rand = s.kopfLinie === false ? undefined : { bottom: { style: D.BorderStyle.SINGLE, size: 10, color: "16202B", space: Math.min(31, Math.round(3 + (+s.kopfAbstand || 0) * 2.83)) } };
+      if (felder.length) {
+        // Felder klein in einer Zeile oben, über die ganze Breite
+        const reihe = [];
+        felder.forEach(([, l, n], i) => { reihe.push(new D.TextRun({ text: (i ? "    " : "") + l + ": ", font, size: kfs, color: "444444" }), new D.TextRun({ text: "_".repeat(Math.round(n * (l === "Name" ? 3 : 2.2))), font: "Andika", size: kfs, color: "6B7680" })); });
+        kinder.push(new D.Paragraph({ spacing: { after: 80 }, children: reihe, ...(s.titel ? {} : { border: rand }) }));
+      }
+      if (s.titel) kinder.push(new D.Paragraph({ border: rand, spacing: { after: 240 + TW(+s.kopfAbstand || 0) * (s.kopfLinie === false ? 1 : 0) }, children: [new D.TextRun({ text: s.titel, font, bold: true, size: Math.round(c0.size * 1.45 * 2) })] }));
     }
     if (loes) kinder.push(new D.Paragraph({ alignment: D.AlignmentType.RIGHT, children: [new D.TextRun({ text: "Lösung", bold: true, color: hex(FARBE.loes), font: "Andika", size: 18 })] }));
 

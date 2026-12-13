@@ -150,10 +150,64 @@ async function blattAlsVorlage() {
 }
 function einfuegen(b, index) {
   merken();
+  // freier Platz (+ auf dem Blatt) gewählt: dort einsetzen, passend breit, Aufgabenzahl an den Platz anpassen
+  const pz = index == null && !wahl ? platzZiel : null; platzZiel = null;
+  if (pz) { index = Math.min(pz.index, doc.bs.length); if (pz.bf < .999) { b.bf = pz.bf; delete b.br; delete b.pos; } anPlatzAnpassen(b, pz); }
   if (index == null) { const i = doc.bs.findIndex(x => x.id === wahl); index = i < 0 ? doc.bs.length : i + 1; }
   doc.bs.splice(index, 0, b); wahl = b.id; wahlFrei = null;
   geaendert(true);
   requestAnimationFrame(() => requestAnimationFrame(() => $(`.ab-bs[data-id="${b.id}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" })));
+}
+/* ---------- Freie Plätze: dezentes + unter dem letzten Baustein einer Seite und rechts neben schmalen Bausteinen ---------- */
+let platzZiel = null, PLAETZE = [];
+function plaetzeFinden() {
+  const out = []; if (!doc.bs.length || geteilt) return out;
+  const MIN_W = L.cw * .2, MIN_H = 22;
+  for (const p of L.seiten) {
+    const st = p.stuecke.filter(x => !x.umbruch), x0 = L.m + (p.dx || 0), y0 = L.m + (p.dy || 0), rechts = x0 + L.cw;
+    // Zeilen dieser Seite (gleiche Oberkante)
+    const zeilen = new Map();
+    for (const x of st) { const key = Math.round(x.y * 10); if (!zeilen.has(key)) zeilen.set(key, []); zeilen.get(key).push(x); }
+    for (const z of zeilen.values()) {
+      if (z.some(x => x.off > 0 || x.h < x.ganz - .01)) continue;
+      const pos = z[0].b.pos || "links"; if (pos !== "links") continue;
+      const ende = Math.max(...z.map(x => x.x + x.w)), frei = rechts - ende - ABSTAND, h = Math.max(...z.map(x => x.h));
+      if (frei < MIN_W || h < 12) continue;
+      let bf = (frei + ABSTAND) / (L.cw + ABSTAND); const r = [.75, 2 / 3, .5, 1 / 3, .25].find(v => v <= bf + .005); if (r) bf = r;
+      const letzter = z.reduce((a, x) => idx(x.b.id) > idx(a.b.id) ? x : a);
+      out.push({ seite: p.nr, x: ende + ABSTAND, y: z[0].y, w: frei, h, bf: Math.round(bf * 1000) / 1000, index: idx(letzter.b.id) + 1, neben: true });
+    }
+    // unten auf der Seite
+    const unten = L.unten + (p.dy || 0), boden = st.length ? Math.max(...st.map(x => x.y + x.h)) : y0 + (p.nr === 0 && L.kopf.h ? L.kopf.h + 5 : 0);
+    const frei = unten - boden - ABSTAND;
+    if (frei >= MIN_H && st.length) {
+      const letzter = st.reduce((a, x) => idx(x.b.id) > idx(a.b.id) ? x : a);
+      out.push({ seite: p.nr, x: x0, y: boden + ABSTAND, w: L.cw, h: frei, bf: 1, index: idx(letzter.b.id) + 1, neben: false });
+    }
+  }
+  return out;
+}
+const platzHtml = p => PLAETZE.map((q, i) => q.seite !== p.nr ? "" : `<button class="ab-platz${platzZiel && platzZiel.nr === i ? " aktiv" : ""}${q.neben ? " neben" : ""}" data-platz="${i}" aria-label="Baustein hier einfügen" data-tip="${q.neben ? "Baustein daneben einfügen" : "Baustein hier einfügen"}" style="left:${q.x / L.W * 100}%;top:${q.y / L.H * 100}%;width:${q.w / L.W * 100}%;height:${Math.min(q.h, q.neben ? q.h : 60) / L.H * 100}%"><span>${IC.plus}</span></button>`).join("");
+function platzWaehlen(i) {
+  const q = PLAETZE[i]; if (!q) return;
+  if (platzZiel && platzZiel.nr === i) { platzZiel = null; zeichne(); return; }
+  platzZiel = { ...q, nr: i };
+  wahl = null; wahlFrei = null; zeigeEig(); zeichne();
+  if (istSchmal()) bibUmschalten(true); else if (bibZu) bibUmschalten(true);
+  meldung(q.neben ? "Baustein wählen – er kommt daneben" : "Baustein wählen – er kommt hierhin");
+}
+/* Anzahl der Aufgaben so wählen, dass der Baustein in den freien Platz passt (daneben: bis zur Höhe der Nachbarn auffüllen) */
+function anPlatzAnpassen(b, pz) {
+  const def = B[b.typ]; if (!def?.f) return;
+  const f = def.f.find(x => x.t === "zahl" && ["n", "anzahl"].includes(x.k) && (!x.wenn || x.wenn(b))) || def.f.find(x => x.t === "zahl" && ["z", "zeilen"].includes(x.k) && (!x.wenn || x.wenn(b)));
+  if (!f) return;
+  const w = pz.bf * (L.cw + ABSTAND) - ABSTAND, c0 = AB.ctxBasis(doc), min = f.min ?? 1, n0 = +b[f.k] || min;
+  const max = Math.min(f.max ?? 40, pz.neben ? Math.max(n0 * 2, n0 + 4) : n0);
+  const hoehe = n => { b[f.k] = n; if (f.gen && def.gen) def.gen(b); return AB.rendere(b, AB.ctxBaustein(c0, b, w), 1).h; };
+  let n = n0;
+  if (hoehe(n) > pz.h) { while (n > min && hoehe(n - 1) > pz.h) n--; if (n > min) n--; }
+  else if (pz.neben) while (n < max && hoehe(n + 1) <= pz.h) n++;
+  hoehe(n);
 }
 const idx = id => doc.bs.findIndex(b => b.id === id);
 function verschiebe(id, d) { const i = idx(id), j = i + d; if (i < 0 || j < 0 || j >= doc.bs.length) return; merken(); [doc.bs[i], doc.bs[j]] = [doc.bs[j], doc.bs[i]]; geaendert(false); }
@@ -323,6 +377,8 @@ function auswahlFelder() {
   const hinten = def.umbruch ? [] : [{ t: "breite" }];
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
+  // Bausteine mit Schreiblinien, aber ohne eigenes Lineatur-Feld: Feld ergänzen
+  if (!def.f.some(f => f.t === "lin") && L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes(`data-lin="${b.id}"`)))) hinten.unshift({ t: "lin", k: "lin", l: "Lineatur" });
   return { d: b, istB: true, titel: def.name, def, alle: [...vorne, ...def.f.filter(f => !f.t || f.t !== "suche" || app.aufgabenListe), ...hinten] };
 }
 /* Was passt kompakt ins Menüband? Alles andere klappt rechts auf. */
@@ -464,7 +520,7 @@ function bandAktion(a, el) {
   else if (a === "farbe") { if (!formatZiele()) return; const st = formatStatus() || {}; bandPopup(el, a, () => `<div class="ab-farbraster">${FARBEN.map(([v, n, c]) => `<button class="${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" style="--f:${c}"><i></i>${n}</button>`).join("")}</div>`,
     pop => { pop.onmousedown = e => e.preventDefault(); pop.onclick = e => { const b = e.target.closest("[data-farbe]"); if (!b) return; bandPop?.zu(); formatAnwenden("farbe", b.dataset.farbe); }; }, "ab-farbpop"); }
   else if (a.startsWith("gr:")) { const b = selBaustein(); if (!b) return; const cur = (s.groesse || 15) * (b.fs || 1), neu = Math.max(6, Math.min(40, cur + (a.endsWith("+") ? .5 : -.5))); merken(); b.fs = Math.round(neu / (s.groesse || 15) * 1000) / 1000; if (Math.abs(b.fs - 1) < .001) delete b.fs; geaendert(true); }
-  else if (a === "lineatur") bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "lin", k: "lin", ohneBlatt: true }, ...linMassFelder(doc.s)], doc.s, "s", "lp")}</div>`, pop => bindeFelder(pop, doc.s, false), "ab-linbandpop");
+  else if (a === "lineatur") bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "lin", k: "lin", ohneBlatt: true }, { t: "wahl", k: "haus", l: "Schreibhaus am Zeilenanfang", o: [["", "Bei Lineatur 1 und 2"], ["an", "Immer"], ["aus", "Aus"]], std: "" }, ...linMassFelder(doc.s)], doc.s, "s", "lp")}</div>`, pop => bindeFelder(pop, doc.s, false), "ab-linbandpop");
   else if (a === "breite") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "breite" }], A.d, "b", "bb")}</div>`, pop => bindeFelder(pop, A.d, true), "ab-breitepop"); }
   else if (a === "symbole") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => symRaster(A.d), pop => bindeFelder(pop, A.d, true), "ab-sympop"); }
   else if (a.startsWith("kat:")) {
@@ -562,6 +618,9 @@ function zeichne() {
   if (!doc || !$("#abSeiten")) return;
   L = layout(doc, { loes: zeigeLoes });
   k = kBerechnen();
+  PLAETZE = plaetzeFinden();
+  if (platzZiel && !PLAETZE.some(q => q.index === platzZiel.index && q.seite === platzZiel.seite && q.neben === platzZiel.neben)) platzZiel = null;
+  else if (platzZiel) platzZiel.nr = PLAETZE.findIndex(q => q.index === platzZiel.index && q.seite === platzZiel.seite && q.neben === platzZiel.neben);
   const box = $("#abSeiten");
   box.style.setProperty("--k", k);
   const pct = (v, g) => (v / g * 100) + "%";
@@ -576,6 +635,7 @@ function zeichne() {
         ${st.b.id === wahl && !geteilt && st.r.zieh && st.off + st.h >= st.ganz - .01 ? `<span class="ab-unten" data-tip="Ziehen für mehr oder weniger Zeilen"></span>` : ""}
         ${st.b.id === wahl && !st.off && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">${esc(def?.name || "")}</span><button data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button></div>` : ""}</div>`;
     }).join("")}
+    ${platzHtml(p)}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
   inlinePos(); elPos(); mehrMarken(); a4Knopf();
@@ -617,26 +677,30 @@ const r2 = n => Math.round(n * 100) / 100;
 function griffe(b) {
   const pos = b.pos || "links", f = bruch(b);
   const l = pos === "rechts" || pos === "mitte" || f > .999, r = pos !== "rechts" || f > .999;
-  const sk = AB.skFaktor(b), tip = `Ziehen: Inhalt größer oder kleiner${sk !== 1 ? " · Doppelklick: 100 %" : ""}`;
+  const sk = AB.skFaktor(b), tip = `Ziehen: Baustein größer oder kleiner${sk !== 1 || f < .999 ? " · Doppelklick: volle Größe" : ""}`;
   return (l ? `<span class="ab-rand links" data-rand="l"></span>` : "") + (r ? `<span class="ab-rand rechts" data-rand="r"></span>` : "")
     + `<span class="ab-ecke links" data-ecke="l" data-tip="${tip}"></span><span class="ab-ecke rechts" data-ecke="r" data-tip="${tip}"></span>${sk !== 1 ? `<span class="ab-sk-wert">${Math.round(sk * 100)} %</span>` : ""}`;
 }
-/* Ecke ziehen: Inhalt gleichmäßig skalieren (Abstände wachsen und schrumpfen mit, die Anordnung passt sich an) */
+/* Ecke ziehen wie in Word: der ganze Baustein wird proportional kleiner oder größer – Breite des Rahmens und Inhalt zusammen,
+   die Anordnung bleibt gleich. Danach passt ein weiterer Baustein daneben. (Die Seitengriffe ändern nur die Breite, der Inhalt ordnet sich neu.) */
 function eckeZiehen(ev, id, seite) {
   ev.preventDefault(); ev.stopPropagation();
   const b = doc.bs.find(x => x.id === id); if (!b) return;
-  const r = ev.target.closest(".ab-bs").getBoundingClientRect(), sk0 = AB.skFaktor(b), x0 = ev.clientX, y0 = ev.clientY;
+  const r = ev.target.closest(".ab-bs").getBoundingClientRect(), sk0 = AB.skFaktor(b), f0 = bruch(b), x0 = ev.clientX, y0 = ev.clientY;
+  const voll = f0 > .999;
   merken();
   const label = document.createElement("div"); label.className = "ab-geist"; document.body.appendChild(label);
   document.body.classList.add("ab-zieht-ecke");
   const mv = m => {
     const dx = (m.clientX - x0) * (seite === "r" ? 1 : -1), dy = m.clientY - y0;
-    let sk = sk0 * (1 + (dx / r.width + dy / Math.max(40, r.height)) / 2);
-    sk = Math.max(.3, Math.min(2, sk));
-    const schnapp = [1, .75, .5].find(v => Math.abs(v - sk) < .025); if (schnapp) sk = schnapp;
-    sk = Math.round(sk * 100) / 100;
-    if (sk === 1) delete b.sk; else b.sk = sk;
-    label.textContent = Math.round(sk * 100) + " %";
+    let s = 1 + (dx / r.width + dy / Math.max(40, r.height)) / 2;
+    s = Math.max(.15 / f0, Math.min(1 / f0, Math.max(.3 / sk0, Math.min(2 / sk0, s))));
+    let f = f0 * s;
+    const schnapp = RASTER.find(v => Math.abs(v - f) < .02); if (schnapp) { f = schnapp; s = f / f0; }
+    const sk = Math.round(sk0 * s * 100) / 100;
+    if (Math.abs(sk - 1) < .005) delete b.sk; else b.sk = sk;
+    if (f > .999) { delete b.bf; b.br = "1"; } else { b.bf = Math.round(f * 1000) / 1000; delete b.br; if (voll) b.pos = seite === "r" ? "links" : "rechts"; }
+    label.textContent = (schnapp && schnapp < 1 ? ({ .75: "¾", .5: "½", .25: "¼" }[schnapp] || (schnapp > .6 ? "⅔" : "⅓")) + " · " : "") + Math.round(sk * 100) + " %";
     label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
     planeRender();
   };
@@ -1274,6 +1338,10 @@ function zeigerPruefen(ev) {
   });
 }
 
+/* liegt unter dem Zeiger eine Lineatur dieses Bausteins? (jede mit lineatur() gezeichnete Fläche trägt data-lin) */
+function linTreffer(id, cx, cy) {
+  return document.elementsFromPoint(cx, cy).some(el => el.getAttribute?.("data-lin") === id);
+}
 function linPop(b, key, pt) {
   $(".ab-pop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-pop ab-linpop";
@@ -1657,6 +1725,9 @@ function binden() {
     if (geteilt) return;
     const wz = e.target.closest(".ab-bs-wz button");
     if (wz) return;
+    const pl = e.target.closest(".ab-platz");
+    if (pl) { e.preventDefault(); platzWaehlen(+pl.dataset.platz); return; }
+    if (platzZiel && !e.target.closest(".ab-bs")) { platzZiel = null; zeichne(); }
     const fr = e.target.closest(".ab-frei");
     if (fr) { const f = doc.frei.find(x => x.id === fr.dataset.frei); if (wahlFrei !== f.id) { wahlFrei = f.id; wahl = null; zeigeEig(); $$(".ab-frei").forEach(el => el.classList.toggle("gewaehlt", el.dataset.frei === f.id)); $$(".ab-bs.gewaehlt").forEach(el => el.classList.remove("gewaehlt")); } freiZiehen(e, f, e.target.closest(".ab-griff") ? "groesse" : "ort"); return; }
     const ecke = e.target.closest(".ab-ecke");
@@ -1682,11 +1753,14 @@ function binden() {
         // Treffer bestimmen, bevor sich durch die Auswahl das Layout verschiebt
         const z = zi >= 0 ? stueckMitZone(id, zi)?.z : null;
         const tr = z && z.t !== "feld" ? null : textBei(id, pt.x, pt.y);
+        const aufLin = !tr && (!z || z.t === "feld") && linTreffer(id, pt.x, pt.y);
         if (wahl !== id || wahlFrei) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); }
         // Textzonen (Anweisung, Texte) zuerst, sonst das angeklickte Wort bzw. die Zahl direkt bearbeiten
         if (z && z.t !== "feld") { textZiel = { id, zone: zi }; zoneOeffnen(id, zi, pt); return; }
         if (tr) { textZiel = { id, n: tr.n }; if (reiter === "start" && !kontextReiter) baueBand(); if (tr.info.sperre) gesperrt({ ...tr, el: null, id }); else elementDirekt(id, tr); return; }
         textZiel = null;
+        // Klick auf Schreiblinien (in jedem Baustein): Lineatur direkt wechseln
+        if (aufLin) { const b = doc.bs.find(x => x.id === id); if (b) { linPop(b, "lin", pt); return; } }
         if (zi >= 0) zoneOeffnen(id, zi, pt);
       } });
       return;
@@ -1706,7 +1780,7 @@ function binden() {
   });
   seiten.addEventListener("dblclick", e => {
     const ecke = e.target.closest(".ab-ecke");
-    if (ecke) { const b = doc.bs.find(x => x.id === ecke.closest(".ab-bs").dataset.id); if (b?.sk) { merken(); delete b.sk; geaendert(true); } return; } const bs = e.target.closest(".ab-bs"); if (!bs) return; const f = $("#abEig .ab-ce, #abEig textarea, #abEig input[type=text]"); f?.focus(); if (f?.select) f.select(); else if (f) { const r = document.createRange(); r.selectNodeContents(f); getSelection().removeAllRanges(); getSelection().addRange(r); } });
+    if (ecke) { const b = doc.bs.find(x => x.id === ecke.closest(".ab-bs").dataset.id); if (b && (b.sk || bruch(b) < .999)) { merken(); delete b.sk; delete b.bf; delete b.pos; b.br = "1"; geaendert(true); } return; } const bs = e.target.closest(".ab-bs"); if (!bs) return; const f = $("#abEig .ab-ce, #abEig textarea, #abEig input[type=text]"); f?.focus(); if (f?.select) f.select(); else if (f) { const r = document.createRange(); r.selectNodeContents(f); getSelection().removeAllRanges(); getSelection().addRange(r); } });
   $("#abMitte").addEventListener("pointerdown", e => { if (e.target.id === "abMitte" && (wahl || wahlFrei)) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } });
   if (!tastenAn) { document.addEventListener("keydown", tasten, true); window.addEventListener("resize", groesse); tastenAn = true; }
 }

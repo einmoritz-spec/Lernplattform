@@ -118,8 +118,8 @@ baustein("satzglieder", {
             // Lösung in der Lineatur: Schriftgröße passend zum Mittelband, auf der Grundlinie, bei Bedarf in die nächste Zeile
             const u = umgestellt(p), lo = { fam: c.fam, size: AB.lineaturGroesse(art, c.fam, c.size), farbe: L };
             let zeile = "", zi = 0;
-            const raus = () => { if (zeile && zi < Lz.grund.length) svg += txt(1, y + 1 + Lz.grund[zi], zeile, lo); zi++; zeile = ""; };
-            for (const w of u.split(" ")) { const neu = zeile ? zeile + " " + w : w; if (zeile && txtBreite(neu, lo) > c.w - 2) { raus(); zeile = w; } else zeile = neu; }
+            const raus = () => { if (zeile && zi < Lz.grund.length) svg += txt(1 + (Lz.x0 || 0), y + 1 + Lz.grund[zi], zeile, lo); zi++; zeile = ""; };
+            for (const w of u.split(" ")) { const neu = zeile ? zeile + " " + w : w; if (zeile && txtBreite(neu, lo) > c.w - 2 - (Lz.x0 || 0)) { raus(); zeile = w; } else zeile = neu; }
             raus();
           }
           y += Lz.h + 1;
