@@ -16,9 +16,10 @@ const RF = [
   ["Baumwolle besteht aus Eiweiß.", 0, "Baumwolle besteht aus Zellulosefasern. Wolle und Seide bestehen aus Eiweiß."],
   ["Wolle und Seide sind Fasern tierischen Ursprungs.", 1],
   ["Stoffe werden vor dem Färben meist gebeizt, damit die Färbung von Dauer ist.", 1],
-  ["Färbepflanzen haben sehr unterschiedliche Bodenansprüche.", 1],
   ["Die Färberröte kann man schon im ersten Jahr ernten.", 0, "Sie muss drei Jahre wachsen und die Wurzeln lagern ein Jahr."],
   ["Das „Blaumachen“ stammt aus der Waidfärberei.", 1],
+  ["Wolle stammt von Pflanzen.", 0, "Wolle stammt vom Schaf, sie ist eine tierische Faser."],
+  ["Leinen wird aus Baumwolle gemacht.", 0, "Leinen wird aus den Fasern des Saat-Leins gemacht."],
   ["Baumwolle kann man bei uns im Schulgarten anbauen.", 0, "Baumwolle kann bei uns nicht angebaut werden."],
   ["Aus der Fasernessel wird noch heute Nesselgewebe hergestellt.", 1],
   ["Saat-Lein ist leicht zu verarbeiten.", 0, "Er ist schwierig zu verarbeiten und im Schulgarten vor allem ein Blickfang."],
@@ -28,6 +29,8 @@ const RF = [
   ["Färbepflanzen kann man alle in dasselbe Beet pflanzen.", 0, "Die Bodenansprüche sind sehr unterschiedlich."],
 ];
 const RFT = ["richtig", "falsch"];
+const waehle = (d, pool, n) => { if (d.modus !== "richtig") return mischen(pool).slice(0, n); const r = mischen(RF.filter(x => x[1]).map(x => x[0])), f = mischen(RF.filter(x => !x[1]).map(x => x[0])); const nf = Math.min(f.length, Math.round(n / 2)), nr = Math.min(r.length, n - nf); return mischen([...r.slice(0, nr), ...f.slice(0, n - nr)]); };
+
 
 const MODI = [
   ["stoffe", "Pflanzlich oder tierisch?", "Kreuze an: Woraus besteht der Stoff?", "ankreuzen", "M4 12h16M12 4v16"],
@@ -66,7 +69,7 @@ baustein("faerben", {
     const nmax = MIT_AUSWAHL.includes(d.modus) ? pool.length : 14, n = Math.max(2, Math.min(nmax, +d.n || STD_N[d.modus] || 6));
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
-      if (!l.length || (nochmal && !d.fest)) l = mischen(pool).slice(0, n);
+      if (!l.length || (nochmal && !d.fest)) l = waehle(d, pool, n);
       else if (nochmal) l = mischen(l);
       else if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
       d.items = l; d.n = l.length;
