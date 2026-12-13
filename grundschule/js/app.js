@@ -288,6 +288,7 @@ async function zeigeThema(fach, id) {
 const BLATT_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "nachbarn-daten", "bausteine-bild", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-mathe5", "silben", "lesehilfe", "klassen", "layout", "vorschlaege"];
 async function blattKern() { await skripteLaden(BLATT_SKRIPTE); await ABSpeicher.init(); await AB.schriftenLaden(); }
 const WUERFEL_IC = '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3.5"/><g style="fill:currentColor;stroke:none"><circle cx="9" cy="9" r="1.4"/><circle cx="15" cy="9" r="1.4"/><circle cx="9" cy="15" r="1.4"/><circle cx="15" cy="15" r="1.4"/></g></svg>';
+const blattTitel = t => { const d = ABSpeicher.aktuell(); if (d && t?.titel && d.name === "Arbeitsblatt" && (d.s?.titel || "Arbeitsblatt") === "Arbeitsblatt") { d.name = t.titel; d.s.titel = t.titel; } };
 async function vorschlaegeZeigen(t, key) {
   const box = $("#vorschlaege"); if (!box) return;
   try { await blattKern(); } catch (e) { console.error(e); box.remove(); return; }
@@ -311,7 +312,7 @@ async function vorschlaegeZeigen(t, key) {
     const el = e.target.closest(".vk"); if (!el) return;
     const i = +el.dataset.i, v = liste[i];
     if (e.target.closest(".vk-plus")) {
-      const da = imBlatt(v);
+      const da = imBlatt(v); if (!da) blattTitel(t);
       if (da) doc.bs = doc.bs.filter(b => b !== da);
       else { v.b = { ...JSON.parse(JSON.stringify(v.b)), id: AB.uid(), vref: v.ref }; doc.bs.push(v.b); }
       ABSpeicher.speichere(doc); zaehler(); zeichne(i);
@@ -344,7 +345,7 @@ function aufgabenBinden(t, key) {
     $$(".aufgabe", box).forEach(a => a.hidden = !niveaus.has(+a.dataset.niveau));
   });
   const setze = (el, an) => {
-    const i = +el.dataset.i;
+    const i = +el.dataset.i; if (an) blattTitel(t);
     ABSpeicher.aufgabeUmschalten(key + "|" + i, an, t.aufgaben[i] || {});
     el.classList.toggle("gewaehlt", an);
     const k = $(".ankreuz", el); k.innerHTML = an ? ICON.haken : ICON.plus; k.dataset.tip = an ? "Auf dem Arbeitsblatt" : "Aufs Arbeitsblatt";
