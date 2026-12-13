@@ -64,10 +64,10 @@ let L = null, k = 3.2;
 const hist = new Map();
 let letzterPush = 0, renderGeplant = false, tastenAn = false;
 const bibOffen = new Set(lsGet("abBibZuletzt", [])); // nur die zuletzt genutzte Kategorie (mit Oberkategorien) bleibt offen
-let bibZu = lsGet("abBibZu", false), eigZu = lsGet("abEigZu", false);
+let bibZu = lsGet("abBibZu", false), eigZu = false;
 /* Menüband: aktiver Reiter, Datei-Ansicht, Zoom (0 = Seitenbreite) */
 let reiter = lsGet("abReiter", "start"), kontextReiter = false, dateiSeite = null, zoom = lsGet("abZoom", 0);
-let restFelder = [], bandPop = null;
+let restFelder = [], bandPop = null, expArt = lsGet("abExpArt", "blatt");
 /* Tablet/Handy: Bausteine und Optionen als Schubladen, Menüband am Handy als aufklappendes Feld */
 let bibAuf = false, eigAuf = false, bandAuf = false, menueT = 0;
 /* Touch-Geräte: Suchfelder in Auswahllisten nicht automatisch fokussieren, sonst springt die Tastatur auf */
@@ -110,7 +110,7 @@ function vor() { const h = H(); if (!h.r.length) return; h.u.push(JSON.stringify
 function ersetze(neu) { Object.keys(doc).forEach(k => delete doc[k]); Object.assign(doc, neu); if (wahl && !doc.bs.find(b => b.id === wahl)) wahl = null; geaendert(true); }
 
 function geaendert(panel) {
-  ABSpeicher.speichere(doc);
+  ABSpeicher.speichere(doc); gespeichert();
   app.zaehler?.();
   planeRender();
   if (panel) { zeigeEig(); bandPop?.neu(); }
@@ -252,12 +252,13 @@ async function zeige(a, teil) {
     <aside class="ab-eig" id="abEig"></aside>
     <div class="ab-schleier" id="abSchleier"></div>
     ${geteilt ? "" : `<button class="ab-fab" id="abFab" aria-label="Bausteine">${IC.plus}</button>`}
-    <button class="ab-a4 ${echt ? "an" : ""}" id="abA4" data-tip="${echt ? "Zurück zur normalen Ansicht" : "Blatt in echter Größe"}"><svg viewBox="0 0 24 24"><path d="M3 8h18v8H3zM7 8v3M11 8v4M15 8v3M19 8v4"/></svg><span>1:1</span></button></div>
+    <div class="ab-zoom" id="abA4"><div class="ab-seitenliste" id="abSeitenListe"></div><button data-z="-" data-tip="Verkleinern">${IC.lupeKlein}</button><button data-z="0" class="ab-zoomwert" data-tip="Auf Seitenbreite">100 %</button><button data-z="+" data-tip="Vergrößern">${IC.lupe}</button><span class="ab-trenn"></span><button data-z="echt" class="ab-z-echt ${echt ? "an" : ""}" data-tip="Blatt in echter Größe (Rechtsklick: Bildschirm einstellen)"><svg viewBox="0 0 24 24"><path d="M3 8h18v8H3zM7 8v3M11 8v4M15 8v3M19 8v4"/></svg>1:1</button></div></div>
     <div class="ab-datei" id="abDatei" hidden></div></div>`;
   layoutKlassen();
   baueKopf(); baueBib(); zeigeEig(); zeichne();
   { const ed = $("#abEditor"); if (ed) ed.addEventListener("scroll", () => { if (ed.scrollLeft) ed.scrollLeft = 0; }, { passive: true }); }
   binden();
+  if (window.ResizeObserver) new ResizeObserver(() => a4Knopf()).observe($("#abMitte"));
   if (dateiSeite) dateiZeigen(dateiSeite);
 }
 function weg() {
@@ -278,9 +279,28 @@ function echtUmschalten(an = !echt) {
   zeichne(); a4Knopf(); if (reiter === "ansicht" && !kontextReiter) baueBand();
   if (an) $("#abMitte")?.scrollTo({ left: 0 });
 }
+/* Seitenübersicht unten beim Zoom (ab zwei Seiten) */
+function seitenListe() {
+  const box = $("#abSeitenListe"); if (!box || !L) return;
+  const n = L.seiten.length;
+  box.hidden = n < 2;
+  if (n < 2) { box.innerHTML = ""; return; }
+  const quer = L.W > L.H;
+  if (box.childElementCount !== n || box.dataset.quer !== String(quer)) box.innerHTML = L.seiten.map((p, i) => `<button data-sp="${i}" data-tip="Seite ${i + 1}" class="${quer ? "quer" : ""}">${i + 1}</button>`).join("");
+  box.dataset.quer = String(quer);
+  seitenAktiv();
+}
+function seitenAktiv() {
+  const box = $("#abSeitenListe"), m = $("#abMitte"); if (!box || box.hidden || !m) return;
+  const mitte = m.getBoundingClientRect().top + m.clientHeight / 2; let akt = 0;
+  $$(".ab-seite").forEach((el, i) => { if (el.getBoundingClientRect().top < mitte) akt = i; });
+  $$("button", box).forEach((b, i) => b.classList.toggle("an", i === akt));
+}
 function a4Knopf() {
   const b = $("#abA4"); if (!b) return;
-  b.classList.toggle("an", echt); b.dataset.tip = echt ? "Zurück zur normalen Ansicht" : "Blatt in echter Größe";
+  const e = $('[data-z="echt"]', b); if (e) { e.classList.toggle("an", echt); e.dataset.tip = echt ? "Zurück zur normalen Ansicht" : "Blatt in echter Größe (Rechtsklick: Bildschirm einstellen)"; }
+  const w = $(".ab-zoomwert", b); if (w) { w.textContent = Math.round(k / MM_PX * 100) + " %"; w.classList.toggle("an", !zoom && !echt); }
+  seitenListe();
   const m = $("#abMitte"), r = m?.getBoundingClientRect(); if (!r) return;
   const frei = m.offsetWidth - m.clientWidth; // Scrollleiste
   b.style.right = Math.max(12, innerWidth - r.right + frei + 16) + "px"; b.style.bottom = Math.max(12, innerHeight - r.bottom + 16) + "px";
@@ -319,28 +339,43 @@ function migrieren(d) { // ältere Einträge (z, Lineatur „Blatt“) bleiben g
   for (const b of d.bs) if (!b.id) b.id = uid();
 }
 
-/* ---------- Kopf des Editors: Titelzeile, Reiter, Menüband ---------- */
-const REITER = [["start", "Start"], ["einfuegen", "Einfügen"], ["seite", "Seite"], ["diff", "Differenzierung"], ["ansicht", "Ansicht"]];
+/* ---------- Kopf des Editors: eine Leiste fürs ganze Blatt, rechts nur der gewählte Baustein ---------- */
+Object.assign(IC, {
+  schloss: '<svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>',
+  schlossAuf: '<svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.6-1.7"/></svg>',
+  klasse: '<svg viewBox="0 0 24 24"><path d="M2 9.5L12 5l10 4.5L12 14z"/><path d="M6 11.5v4.5c3.5 2.6 8.5 2.6 12 0v-4.5M22 9.5v5"/></svg>',
+  blatt: '<svg viewBox="0 0 24 24"><path d="M6 2.5h8.5l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h5M9 12h7M9 16h5"/></svg>',
+  regler: '<svg viewBox="0 0 24 24"><path d="M4 20v-6M4 10V4M12 20v-8M12 8V4M20 20v-4M20 12V4M2 14h4M10 8h4M18 16h4"/></svg>',
+  haken: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  export: '<svg viewBox="0 0 24 24"><path d="M12 14V3M7.5 7.5L12 3l4.5 4.5"/><path d="M5 12v8h14v-8"/></svg>',
+  trenner: '<svg viewBox="0 0 24 24"><path d="M3 12h18"/></svg>',
+});
+const REITER = [];
 function baueKopf() {
   const kopf = $("#abKopf"); if (!kopf) return;
   const ik = (id, ic, tip) => `<button class="ab-ik" id="${id}" data-tip="${tip}">${ic}</button>`;
   kopf.innerHTML = `<div class="ab-titel">
     <a href="#/" class="ab-logo" data-tip="Startseite">${LOGO}</a>
-    <div class="ab-name"><input id="abName" value="${esc(doc.name || "")}" spellcheck="false" ${geteilt ? "readonly" : ""} aria-label="Name des Blatts">${geteilt ? "" : `<button class="ab-name-pfeil" id="abBlaetter" data-tip="Blätter">${IC.pfeil}</button>`}</div>
+    <div class="ab-name"><input id="abName" value="${esc(doc.name || "")}" spellcheck="false" ${geteilt ? "readonly" : ""} aria-label="Name des Blatts">${geteilt ? "" : `<button class="ab-name-pfeil" id="abBlaetter" data-tip="Blätter und Datei">${IC.pfeil}</button>`}</div>
+    ${geteilt ? "" : `<span class="ab-gesp" id="abGesp" data-tip="Gespeichert – alles wird automatisch gesichert">${IC.haken}</span><div class="ab-leiste" id="abBand"></div>`}
     <div class="ab-titel-rechts">
-      ${geteilt ? "" : ik("abRueck", IC.rueck, "Rückgängig (Strg+Z)") + ik("abVor", IC.vor, "Wiederholen (Strg+Y)") + `<span class="ab-trenn"></span>` + `<button class="ab-ik ab-nur-handy" id="abDateiKnopf" aria-label="Datei">${IC.ordner}</button>`}
-      ${ik("abLoes", IC.auge, "Lösungen zeigen")}
-      ${geteilt ? `<button class="ab-bearbeiten" id="abBearbeiten">${IC.text}<span>Bearbeiten</span></button><span class="ab-trenn"></span>` : ""}
-      ${geteilt ? ik("abSichern", IC.sichern, "Als Datei sichern") + ik("abWord", IC.word, "Word") + ik("abPdf", IC.pdf, "PDF") : ik("abTeilen", IC.teilen, "Link teilen")}
-      ${ik("abDruck", IC.druck, "Drucken (Strg+P)")}
-      ${geteilt ? "" : `<span class="ab-trenn"></span>` + ik("abSchliessen", IC.zu, "Schließen")}
-    </div></div>` + (geteilt ? "" : `<nav class="ab-reiter" id="abReiter"></nav><div class="ab-band" id="abBand"></div>`);
+      ${geteilt ? ik("abLoes", IC.auge, "Lösungen zeigen") + `<button class="ab-bearbeiten" id="abBearbeiten">${IC.text}<span>Bearbeiten</span></button><span class="ab-trenn"></span>` + ik("abSichern", IC.sichern, "Als Datei sichern") + ik("abWord", IC.word, "Word") + ik("abPdf", IC.pdf, "PDF") + ik("abDruck", IC.druck, "Drucken (Strg+P)")
+        : ik("abRueck", IC.rueck, "Rückgängig (Strg+Z)") + ik("abVor", IC.vor, "Wiederholen (Strg+Y)") + ik("abWuerfelAlle", IC.wuerfel, "Alle Aufgaben neu würfeln (Umschalt+R)")
+          + `<button class="ab-export" data-band="export" data-tip="Exportieren, drucken, teilen">${IC.export}<span>Exportieren</span>${IC.pfeil}</button>` + ik("abSchliessen", IC.zu, "Schließen")}
+    </div></div>`;
   const name = $("#abName");
   const breite = () => name.size = Math.max(4, Math.min(40, (name.value || "").length + 1));
   breite();
-  name.oninput = () => { breite(); doc.name = name.value; ABSpeicher.speichere(doc); const f = $('#abDatei input[data-k="name"]'); if (f) f.value = name.value; };
+  name.oninput = () => { breite(); doc.name = name.value; ABSpeicher.speichere(doc); gespeichert(); const f = $('#abDatei input[data-k="name"]'); if (f) f.value = name.value; };
   name.onkeydown = e => { if (e.key === "Enter" || e.key === "Escape") { e.preventDefault(); e.stopPropagation(); name.blur(); } };
+  baueBand();
   leisteZustand();
+}
+let gespT = 0;
+function gespeichert() {
+  const g = $("#abGesp"); if (!g) return;
+  g.classList.remove("blink"); void g.offsetWidth; g.classList.add("blink");
+  clearTimeout(gespT); gespT = setTimeout(() => g.classList.remove("blink"), 1300);
 }
 function leisteZustand() {
   const h = doc && hist.get(doc.id);
@@ -348,23 +383,21 @@ function leisteZustand() {
   $("#abVor")?.classList.toggle("aus", !h?.r.length);
   $("#abLoes")?.classList.toggle("an", zeigeLoes);
   $$('[data-band="loes"]').forEach(b => b.classList.toggle("an", zeigeLoes));
+  $("#abWuerfelAlle")?.classList.toggle("aus", !doc?.bs.some(b => !b.fest && kannWuerfeln(b)));
 }
 const selBaustein = () => wahl && wahl !== "#kopf" && !wahlFrei ? doc.bs.find(x => x.id === wahl) || null : null;
-const kontextName = () => wahlFrei ? "Bild" : wahl === "#kopf" ? "Kopf" : (wahl && B[doc.bs.find(b => b.id === wahl)?.typ]?.name) || "";
-function baueReiter() {
-  const r = $("#abReiter"); if (!r) return;
-  const kn = kontextName();
-  if (!kn) kontextReiter = false;
-  const an = v => (!istHandy() || bandAuf) && (v === "kontext" ? kontextReiter : !kontextReiter && reiter === v);
-  r.innerHTML = `<button class="ab-reiter-datei" data-reiter="datei">Datei</button>` + REITER.map(([v, n]) => `<button data-reiter="${v}" class="${an(v) ? "an" : ""}">${n}</button>`).join("")
-    + (kn ? `<button data-reiter="kontext" class="kontext ${an("kontext") ? "an" : ""}">${esc(kn)}</button>` : "");
-}
-function reiterWechseln(v, tippen) {
-  bandPop?.zu();
-  if (istHandy() && tippen) { const jetzt = kontextReiter ? "kontext" : reiter; bandAuf = !(bandAuf && jetzt === v); layoutKlassen(); }
-  if (v === "kontext") kontextReiter = true;
-  else { reiter = v; kontextReiter = false; lsSet("abReiter", v); }
-  baueReiter(); baueBand(); panelZeigen(); planeRender();
+const kontextName = () => "";
+function baueReiter() {}
+function reiterWechseln() { bandPop?.zu(); baueBand(); panelZeigen(); }
+const kannWuerfeln = b => !!(B[b.typ]?.gen && B[b.typ].f?.some(f => f.t === "wuerfel"));
+function wuerfeln(b) { if (!kannWuerfeln(b)) return false; delete b.zugSig; delete b.tx; B[b.typ].gen(b); return true; }
+function alleWuerfeln(nurIds) {
+  const liste = nurIds ? doc.bs.filter(b => nurIds.has(b.id)) : doc.bs.filter(b => !b.fest);
+  if (!liste.some(kannWuerfeln)) { meldung(nurIds ? "Hier gibt es nichts zu würfeln" : "Keine Aufgaben zum Würfeln"); return; }
+  merken(); let n = 0; for (const b of liste) if (wuerfeln(b)) n++;
+  geaendert(true);
+  const fest = nurIds ? 0 : doc.bs.filter(b => b.fest && kannWuerfeln(b)).length;
+  meldung(`${n} ${n === 1 ? "Baustein" : "Bausteine"} neu gewürfelt${fest ? ` · ${fest} gesperrt` : ""}`);
 }
 
 /* Felder der aktuellen Auswahl (Baustein, Kopf oder freies Bild) */
@@ -373,7 +406,7 @@ function auswahlFelder() {
     const f = doc.frei.find(x => x.id === wahlFrei); if (!f) return null;
     return { d: f, istB: true, titel: "Freies Bild", frei: true, alle: [{ t: "bild", k: "src" }, { t: "zahl", k: "w", l: "Breite (mm)", min: 10, max: 280 }, { t: "an", k: "rahmen", l: "Rahmen" }, { t: "knopf", a: "freiZurueck", l: "In den Textfluss setzen" }] };
   }
-  if (wahl === "#kopf") return { d: doc.s, istB: false, titel: "Kopf", alle: [
+  if (wahl === "#kopf") return { d: doc.s, istB: false, titel: "Kopf", kopf: true, alle: [
     { t: "text", k: "titel", l: "Überschrift" },
     { t: "mehr", k: "kopf", l: "Felder", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] },
     { t: "an", k: "kopfLinie", l: "Trennlinie", standard: true },
@@ -389,8 +422,6 @@ function auswahlFelder() {
   if (!def.f.some(f => f.t === "lin") && L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes(`data-lin="${b.id}"`)))) hinten.unshift({ t: "lin", k: "lin", l: "Lineatur" });
   return { d: b, istB: true, titel: def.name, def, alle: [...vorne, ...def.f.filter(f => !f.t || f.t !== "suche" || app.aufgabenListe), ...hinten] };
 }
-/* Was passt kompakt ins Menüband? Alles andere klappt rechts auf. */
-const BAND_EXTRA = new Set(["anw", "stufe", "wuerfel", "breite"]);
 /* Zahlenfeld: Maße (mm) als Schieber mit Zahlfeld, sonst Plus/Minus */
 function zahlFeld(f, id, wert, lab) {
   const v = wert ?? f.std ?? f.min ?? "", mm = f.schieber ?? (/\(mm\)/.test(f.l || "") && f.max != null && f.min != null && f.max - f.min <= 400);
@@ -398,114 +429,178 @@ function zahlFeld(f, id, wert, lab) {
   const p = Math.max(0, Math.min(100, ((+v || 0) - f.min) / (f.max - f.min) * 100));
   return `<div class="ab-f ab-schieber">${lab}<div class="ab-sl"><input type="range" data-sl class="ab-range" min="${f.min}" max="${f.max}" step="${f.step || 1}" value="${v}" style="--p:${p}%" aria-label="${esc(f.l || "")}"><input type="number" id="${id}" data-k="${f.k}" ${f.gen ? "data-gen" : ""} min="${f.min}" max="${f.max}" step="${f.step || 1}" value="${v}"></div></div>`;
 }
-const imBand = f => ["zahl", "an", "wahl", "katwahl", "text", "knopf", "bild"].includes(f.t) || (f.t === "mehr" && f.o.length <= 4);
 
+/* Obere Leiste: Schrift, Format, Lineatur, Klasse, Blatt, Lesehilfe, Fassung, Lösungen */
+const lhAktiv = s => !!(s.lh?.boegen || s.lh?.farbe || s.lh?.trenn || (s.lhVokale && s.lhVokale !== "aus"));
 function baueBand() {
   const band = $("#abBand"); if (!band) return;
-  restFelder = [];
-  const A = auswahlFelder();
-  if (!A) kontextReiter = false;
-  band.classList.toggle("kontext", kontextReiter);
-  if (kontextReiter) return kontextBand(band, A);
-  const s = doc.s, F = (liste, pre) => felder(liste, s, "s", pre, true);
-  const G = (name, inhalt, kl = "") => `<div class="ab-gruppe ${kl}"><div class="ab-gruppe-inhalt">${inhalt}</div><div class="ab-gruppe-name">${name}</div></div>`;
-  const gross = (attr, ic, l, an, pfeil) => `<button class="ab-gross ${an ? "an" : ""}" ${attr}>${ic}<span>${l}${pfeil ? IC.pfeil : ""}</span></button>`;
-  const schalt = (attr, ic, l, an) => `<button class="ab-schalt ${an ? "an" : ""}" ${attr}>${ic}<span>${l}</span></button>`;
-  let h = "";
-  if (reiter === "start") {
-    const bSel = selBaustein(), fam = bSel?.fam || s.schrift, gr = Math.round((s.groesse || 15) * (bSel?.fs || 1) * 2) / 2;
-    const st = formatStatus() || {}, aus = !formatZiele() ? "aus" : "";
-    const fk = (c, l, ic) => `<button class="ab-fk ${st[c] ? "an" : ""} ${aus}" data-fmt="${c}" data-tip="${l}">${ic}</button>`;
-    h = G(bSel ? "Schrift des Bausteins" : "Schrift", `<div class="ab-spalte"><button class="ab-dd" data-band="schrift" style="font-family:${AB.FAM[fam] || "GS"},Andika">${esc(FAM_NAME[fam] || "Grundschrift")}${IC.pfeil}</button>${bSel
-        ? `<div class="ab-f reihe"><label>Größe (pt)</label><div class="ab-zahl"><button data-band="gr:-">−</button><input type="number" id="abBausteinGr" value="${gr}" step=".5" min="6" max="40"><button data-band="gr:+">+</button></div></div>`
-        : F([{ t: "zahl", k: "groesse", l: "Größe (pt)", min: 9, max: 28, step: .5 }], "bs")}</div>`)
-      + G("Format", `<div class="ab-spalte"><div class="ab-fmt">${fk("b", "Fett (Strg+B)", "<b>F</b>")}${fk("i", "Kursiv (Strg+I)", "<i>K</i>")}${fk("u", "Unterstrichen (Strg+U)", "<u>U</u>")}${fk("m", "Markieren", '<span class="mk">M</span>')}</div>
-        <div class="ab-fmt"><button class="ab-farbknopf ${aus}" data-band="farbe" data-tip="Schriftfarbe"><span style="--f:${st.farbe || "#16202b"}">A</span>${IC.pfeil}</button><button class="ab-fk ${aus}" data-fmt="weg" data-tip="Formatierung zurücksetzen">${IC.leeren}</button><span class="ab-fmt-trenn"></span><button class="ab-fk" data-band="alles" data-tip="Alles markieren (Strg+A)">${IC.alle}</button><button class="ab-fk ${mehrModus ? "an" : ""}" data-band="mehrfach" data-tip="Mehrere markieren (Umschalt+Klick)">${IC.mehrfach}</button></div></div>`)
-      + G("Lineatur", `<button class="ab-gross ab-lin-gross" data-band="lineatur">${linBild(s.lin || "2")}<span>${/^\d$/.test(s.lin || "2") ? "Lineatur " : ""}${esc(LIN_KURZ[s.lin || "2"] || "")}${IC.pfeil}</span></button><div class="ab-lin-info">${linMassText(s)}</div>`)
-      + G("Kopf", `<div class="ab-spalte ab-kopf-gruppe">${F([{ t: "text", k: "titel", platzhalter: "Überschrift" }, { t: "mehr", k: "kopf", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] }], "bk")}</div>`)
-      + G("Klassenstufe", `<div class="ab-spalte">${F([{ t: "wahl", k: "klasse", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" }], "bc")}${s.klasse ? `<button class="ab-link" data-a="klasseAlle">Auf alle Bausteine anwenden</button>` : ""}</div>`)
-      + G("Aufgaben", `<div class="ab-spalte">${schalt(`data-band="nummern"`, IC.nummer, "Nummerieren", s.nummern)}${schalt(`data-band="loes"`, IC.auge, "Lösungen zeigen", zeigeLoes)}</div>`)
-      + G("Exportieren", gross(`data-band="pdf"`, IC.pdf, "PDF", false, true) + gross(`data-band="word"`, IC.word, "Word", false, true) + gross(`data-band="druck"`, IC.druck, "Drucken", false, true), "ab-g-export");
-  } else if (reiter === "einfuegen") {
-    const typ = (t, ic, l) => B[t] ? `<button class="ab-gross" data-typ="${t}">${ic}<span>${l}</span></button>` : "";
-    const kats = KAT.map(([k, n]) => [k, n, Object.values(B).filter(d => d.kat === k && !d.versteckt)]).filter(g => g[2].length && g[0] !== "text");
-    const KIC = { schreiben: IC.linien, mathe: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>', deutsch: '<svg viewBox="0 0 24 24"><path d="M5 19L10.5 5h1L17 19M7.3 14h8.4"/></svg>', sache: '<svg viewBox="0 0 24 24"><path d="M12 21c-5-3-7-7-7-11a7 7 0 0 1 14 0c0 4-2 8-7 11z"/><path d="M12 21V10"/></svg>', quiz: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.6v.6M12 17v.5"/></svg>', portal: IC.alle };
-    h = G("Text und Gestaltung", typ("ueberschrift", IC.ueberschrift, "Überschrift") + typ("text", IC.text, "Text") + typ("kasten", IC.kategorie, "Merkkasten") + typ("tabelle", IC.tabelle, "Tabelle") + gross(`data-band="kat:text"`, IC.alle, "Mehr", false, true))
-      + G("Bilder", typ("bild", IC.bild, "Bild"))
-      + (ABSpeicher.eigene("baustein").length ? G("Eigene", gross(`data-band="meine"`, IC.sichern, "Meine Bausteine", false, true)) : "")
-      + G("Bausteine", kats.map(([k, n, ds]) => gross(`data-band="kat:${k}"`, KIC[k] || IC.kategorie, esc(n.replace("Rätsel und Quiz", "Rätsel").replace("Sachunterricht", "Sache")), false, true)).join("")
-        + [...themenFaecher()].map(([fk, f]) => gross(`data-band="fach:${fk}"`, KIC.sache || IC.kategorie, esc(f.name), false, true)).join(""))
-      + G("Gliedern", typ("linie", '<svg viewBox="0 0 24 24"><path d="M3 12h18"/></svg>', "Trennlinie") + typ("abstand", '<svg viewBox="0 0 24 24"><path d="M12 4v16M8 8l4-4 4 4M8 16l4 4 4-4"/></svg>', "Abstand") + typ("umbruch", IC.umbruch, "Seitenumbruch"), "ab-g-export");
-  } else if (reiter === "seite") {
-    h = G("Format", gross(`data-band="format:hoch"`, IC.hochf, "Hoch", (s.format || "hoch") === "hoch") + gross(`data-band="format:quer"`, IC.querf, "Quer", s.format === "quer"))
-      + G("Seitenrand", `<div class="ab-spalte">${F([{ t: "zahl", k: "rand", l: "Rand (mm)", min: 6, max: 30 }], "br")}${schalt(`data-band="seitenzahl"`, IC.seitenzahl, "Seitenzahlen", s.seitenzahl)}</div>`)
-      + G("Abheften", `<div class="ab-band-felder">${schalt(`data-band="loch"`, IC.loch, "Lochrand", s.loch)}${s.loch ? F([{ t: "wahl", k: "lochSeite", l: "Lochung", o: [["links", "Links"], ["oben", "Oben"]], std: "links" }, { t: "zahl", k: "heft", l: "Breite (mm)", min: 18, max: 40, std: 25 }, { t: "an", k: "duplex", l: "Beidseitig drucken" }], "bh") : ""}</div>`)
-      + G("Umbruch", `<button class="ab-gross" data-typ="umbruch">${IC.umbruch}<span>Seitenumbruch</span></button>`);
-  } else if (reiter === "diff") {
-    const lhAn = s.lh?.boegen || s.lh?.farbe || s.lh?.trenn;
-    h = G("Silbenhilfe", `<div class="ab-spalte">${F([{ t: "mehr", k: "lh", o: [["boegen", "Silbenbögen"], ["farbe", "Silben farbig"], ["trenn", "Silbenpunkte"]] }], "bl")}${lhAn ? F([{ t: "wahl", k: "lhAb", l: "Ab", o: [["1", "1 Silbe"], ["2", "2 Silben"], ["3", "3 Silben"]], std: "2" }], "ba") : ""}</div>`)
-      + G("Vokale", F([{ t: "wahl", k: "lhVokale", o: [["aus", "Aus"], ["punkt", "Punkt"], ["rot", "Rot"], ["rotblau", "Rot/blau"]], std: "aus" }], "bv"))
-      + G("Gilt für", F([{ t: "mehr", k: "lh", o: [["anw", "Auch Anweisungen"]] }], "bw"))
-      + G("Fassungen", `<button class="ab-gross" data-band="fassungen">${IC.sterne}<span>Leicht · Mittel · Knifflig${IC.pfeil}</span></button><button class="ab-gross" data-a="lhKopie">${IC.kopie}<span>Mit Lesehilfe als neues Blatt</span></button>`);
-  } else if (reiter === "ansicht") {
-    const pz = Math.round(kBerechnen() / MM_PX * 100);
-    h = G("Zoom", `<button class="ab-ik" data-band="zoom:-" data-tip="Verkleinern">${IC.lupeKlein}</button><span class="ab-zoomwert">${pz} %</span><button class="ab-ik" data-band="zoom:+" data-tip="Vergrößern">${IC.lupe}</button>`
-        + gross(`data-band="zoom:0"`, IC.breite, "Seitenbreite", !zoom) + gross(`data-band="zoom:1"`, IC.hochf, "100 %", zoom === 1 && !echt) + `<div class="ab-spalte">${gross(`data-band="echt"`, '<svg viewBox="0 0 24 24"><path d="M3 8h18v8H3zM7 8v3M11 8v4M15 8v3M19 8v4"/></svg>', "Echte Größe", echt)}</div>` + `<button class="ab-link ab-kalib-link" data-band="kalib">Bildschirm einstellen</button>`)
-      + G("Leisten", schalt(`data-band="bib"`, IC.leiste, "Bausteine", istSchmal() ? bibAuf : !bibZu))
-      + G("Lösungen", schalt(`data-band="loes"`, IC.auge, "Lösungen zeigen", zeigeLoes));
-  }
-  band.innerHTML = h;
-  // zu schmal: erst Zusatzinfos, dann Breiten, dann Doppeltes (Export steht auch unter Datei) ausblenden – nie seitlich scrollen
-  band.classList.remove("e1", "e2", "e3", "e4");
-  if (!istHandy()) for (const e of ["e1", "e2", "e3", "e4"]) { if (band.scrollWidth <= band.clientWidth + 1) break; band.classList.add(e); }
-  bindeFelder(band, s, false);
+  const s = doc.s, lin = s.lin || "2";
+  const st = formatStatus() || {}, aus = !formatZiele() ? "aus" : "";
+  const fk = (c, l, ic) => `<button class="ab-fk ${st[c] ? "an" : ""} ${aus}" data-fmt="${c}" data-tip="${l}">${ic}</button>`;
+  const kn = (key, ic, l, tip, an, kl = "") => `<button class="ab-k ${an ? "an" : ""} ${kl}" data-band="${key}" data-tip="${tip}">${ic}<span class="ab-k-l">${l}</span>${IC.pfeil}</button>`;
+  band.innerHTML = `<span class="ab-trenn"></span>
+    <button class="ab-k ab-k-schrift" data-band="schrift" data-tip="Schrift des Blatts">${IC.schrift}<span class="ab-k-l" style="font-family:${AB.FAM[s.schrift] || "GS"},Andika">${esc(FAM_NAME[s.schrift] || "Grundschrift")}</span>${IC.pfeil}</button>
+    <button class="ab-k ab-k-gr" data-band="groesse" data-tip="Schriftgröße des Blatts">${String(s.groesse || 15).replace(".", ",")}${IC.pfeil}</button>
+    <div class="ab-fmt">${fk("b", "Fett (Strg+B)", "<b>F</b>")}${fk("i", "Kursiv (Strg+I)", "<i>K</i>")}${fk("u", "Unterstrichen (Strg+U)", "<u>U</u>")}${fk("m", "Markieren", '<span class="mk">M</span>')}<button class="ab-farbknopf ${aus}" data-band="farbe" data-tip="Schriftfarbe"><span style="--f:${st.farbe || "#16202b"}">A</span></button>${beruehrung() ? `<button class="ab-fk ${mehrModus ? "an" : ""}" data-band="mehrfach" data-tip="Mehrere markieren">${IC.mehrfach}</button>` : ""}</div>
+    <span class="ab-trenn"></span>
+    ${kn("lineatur", `<span class="ab-k-lin">${linBild(lin)}</span>`, (/^\d$/.test(lin) ? "Lineatur " : "") + esc(LIN_KURZ[lin] || ""), "Lineatur des Blatts", false, "ab-k-linb")}
+    ${kn("klasse", IC.klasse, s.klasse ? `Klasse</span><span class="ab-k-n">${s.klasse}` : "Klasse", "Klassenstufe")}
+    ${kn("blatt", IC.blatt, "Blatt", "Format, Kopf, Rand, Seitenzahlen, Lochrand")}
+    ${kn("lesehilfe", IC.lesehilfe, "Lesehilfe", "Silbenbögen, Silben farbig, Vokale", lhAktiv(s))}
+    <span class="ab-trenn"></span>
+    ${fassungHtml()}
+    <button class="ab-schalt2 ${zeigeLoes ? "an" : ""}" data-band="loes" data-tip="Lösungen auf dem Blatt zeigen"><i></i><span class="ab-k-l">Lösungen</span></button>`;
+  // zu schmal: erst die Beschriftungen, dann auch den Schriftnamen nur noch als Symbol – nie seitlich scrollen
+  const titel = band.parentElement, K = ["k1", "k2", "kn", "kl", "k3", "k4"], passt = () => band.scrollWidth <= band.clientWidth + 1;
+  band.classList.remove(...K); titel.classList.remove("zweizeilig");
+  if (istHandy()) return;
+  const stufen = () => { for (const c of K) { if (passt()) break; band.classList.add(c); } };
+  stufen();
+  // reicht es immer noch nicht: Leiste in eine eigene zweite Zeile
+  if (!passt()) { band.classList.remove(...K); titel.classList.add("zweizeilig"); stufen(); }
 }
-/* Kontext-Reiter: Einstellungen des gewählten Bausteins */
-function kontextBand(band, A) {
-  const d = A.d, sicht = artTrennen(A.alle, d).filter(f => !f.wenn || f.wenn(d));
-  const schnell = sicht.filter(f => !BAND_EXTRA.has(f.t) && imBand(f));
-  const hat = t => sicht.some(f => f.t === t);
-  const G = (name, inhalt, kl = "") => `<div class="ab-gruppe ${kl}"><div class="ab-gruppe-inhalt">${inhalt}</div><div class="ab-gruppe-name">${name}</div></div>`;
-  const bf = bruch(d), BR = { 1: "ganz", .75: "¾", .5: "½", .25: "¼" };
-  const brName = bf > .999 ? "ganz" : BR[bf] || (Math.abs(bf - 2 / 3) < .01 ? "⅔" : Math.abs(bf - 1 / 3) < .01 ? "⅓" : Math.round(bf * 100) + " %");
-  const male = n => {
-    const drin = new Set(schnell.slice(0, n));
-    restFelder = sicht.filter(f => !BAND_EXTRA.has(f.t) && !drin.has(f));
-    band.innerHTML = (hat("anw") ? G(A.def?.anwLang ? "Aufgabe" : "Arbeitsanweisung", anwBand(d), "ab-g-anw") : "")
-      + (hat("stufe") ? G("Schwierigkeit", felder([{ t: "stufe" }], d, "b", "bt")) : "")
-      + (n ? G("Einstellungen", `<div class="ab-band-felder">${felder(schnell.slice(0, n), d, "b", "bq", true)}</div>`) : "")
-      + (hat("wuerfel") ? G("Erzeugen", `<button class="ab-gross" data-a="wuerfel">${IC.wuerfel}<span>Neu würfeln</span></button>`) : "")
-      + (hat("breite") ? G("Breite", `<button class="ab-gross" data-band="breite">${IC.breite}<span>${brName}${bf < .999 ? " · " + ({ links: "links", mitte: "Mitte", rechts: "rechts" }[d.pos || "links"]) : ""}${IC.pfeil}</span></button>`) : "")
-      + (A.frei ? G("Anordnen", `<button class="ab-gross" data-a="freiweg">${IC.muell}<span>Löschen</span></button>`) : "")
-      + (restFelder.length ? G("Optionen", `<button class="ab-gross ${(istSchmal() ? eigAuf : !eigZu) ? "an" : ""}" data-band="optionen">${IC.optionen}<span>Weitere Optionen</span></button>`) : "");
-  };
-  let n = schnell.length;
-  male(n);
-  if (!istHandy()) while (n > 0 && band.scrollWidth > band.clientWidth + 1) male(--n);
-  bindeFelder(band, d, A.istB);
+const FASS = [["leicht", "Leicht"], ["mittel", "Mittel"], ["knifflig", "Knifflig"]];
+const basisName = n => (n || "").replace(/\s*\((leicht|mittel|knifflig)\)$/i, "");
+function fassungGeschwister() {
+  const o = (doc.s.ordner || "").trim(), b = basisName(doc.name), r = {};
+  for (const d of ABSpeicher.liste()) if (d.s?.fassung && (d.s.ordner || "").trim() === o && basisName(d.name) === b) r[d.s.fassung] = d.id;
+  return r;
 }
-const anwBand = d => `<div class="ab-richbox ab-band-anw"><div class="ab-ce" contenteditable="true" spellcheck="true" data-k="anw">${zuRichHtml(d.anw)}</div>
-  <div class="ab-band-anw-unten"><div class="ab-rich">${RICH.map(([c, n, t, ic]) => `<button data-rich="${c}" data-tip="${n} · ${t}" tabindex="-1">${ic}</button>`).join("")}</div>
-  <button class="ab-symwahl" data-band="symbole" data-tip="Symbole">${(d.sym || []).length ? (d.sym || []).slice(0, 3).map(symSvg).join("") : symSvg("schreiben")}${IC.pfeil}</button>
-  <div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div></div>`;
-const symSvg = k => { const s = SYM[k]; return s ? `<svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="stroke-width:${s[2] ? 1.55 : .65}"><path d="${s[1]}"/></svg>` : ""; };
-const symRaster = d => `<div class="ab-sym ab-sym-raster">${Object.entries(SYM).map(([k, s]) => `<button data-sym="${k}" class="${(d.sym || []).includes(k) ? "an" : ""}">${symSvg(k)}<span>${esc(s[0])}</span></button>`).join("")}</div>`;
-function linMassText(s) {
-  const art = s.lin || "2", m = AB.linStd(art); if (!m) return "";
-  const v = x => s["lm" + art + x] ?? m[x];
-  return m.ob != null ? `<span>Ober ${v("ob")} · Mittel ${v("mi")} · Unter ${v("un")}</span><span>Zeilenabstand ${v("ab")} mm</span>` : `<span>Linienabstand ${v("ab")} mm</span>`;
+function fassungHtml() {
+  const f = doc.s.fassung;
+  if (!f) return `<button class="ab-k ab-k-fass" data-band="fassungen" data-tip="Leicht, mittel und knifflig als eigene Blätter">${IC.sterne}<span class="ab-k-l">Fassungen</span>${IC.pfeil}</button>`;
+  const g = fassungGeschwister();
+  return `<div class="ab-fassung">${FASS.map(([v, n], i) => `<button data-band="fassung:${v}" class="${f === v ? "an" : ""} ${g[v] ? "" : "fehlt"}" data-tip="${f === v ? "Du bearbeitest: " + n : g[v] ? "Zur Fassung „" + n + "“" : "Fassung „" + n + "“ anlegen"}"><span class="ab-st">${"★".repeat(i + 1)}</span><span class="ab-k-l">${n}</span></button>`).join("")}</div>`;
+}
+async function fassungWechseln(v) {
+  const g = fassungGeschwister();
+  if (g[v]) { if (g[v] !== doc.id) location.hash = "#/arbeitsblatt/" + g[v]; return; }
+  await fassungen([v]);
+  const n = fassungGeschwister()[v]; if (n) location.hash = "#/arbeitsblatt/" + n;
+}
+/* Vorschau der Lesehilfe an einem Beispielwort */
+function lhVorschau() {
+  const s = doc.s, lh = AB.lesehilfeVon?.(doc, {}), fam = s.schrift || "GS";
+  let svg = "";
+  try { svg = AB.mitLesehilfe(lh, () => AB.txt(40, 12, "Schmetterling", { fam, size: 20, anchor: "mitte" })); } catch (e) { svg = ""; }
+  return `<svg viewBox="0 0 80 19" class="ab-lh-bild">${svg}</svg>`;
 }
 
-/* Rechte Leiste: nur, was nicht ins Menüband passt */
+/* Rechte Spalte: nur der gewählte Baustein */
+const DARST_T = new Set(["lin", "breite"]);
+let panelMehr = new Set(lsGet("abPanelMehr", []));
+function hinweiseVon(b) {
+  const out = [], def = B[b.typ];
+  const w = def?.warnung?.(b); if (w) out.push(w);
+  const sts = L?.seiten.flatMap(p => p.stuecke.filter(st => st.b.id === b.id)) || [];
+  if (sts.some(st => st.neuSeite)) out.push("Passt nicht mehr auf die Seite und beginnt deshalb auf der nächsten.");
+  if (sts.length > 1) out.push("Geht über " + sts.length + " Seiten.");
+  const r = sts[0]?.r;
+  if (r?.eng) out.push("Schmaler geht dieser Baustein nicht sinnvoll – mach ihn breiter.");
+  else if (r?.autoSk && r.autoSk < .97) out.push(`Wird auf ${Math.round(r.autoSk * 100)} % verkleinert, damit alles hineinpasst.`);
+  return out;
+}
+function abweichungen(b) {
+  const s = doc.s, out = [];
+  if (b.fam && b.fam !== s.schrift) out.push(["fam", "Schrift: " + (FAM_NAME[b.fam] || b.fam), true]);
+  if (b.fs && Math.abs(b.fs - 1) > .001) out.push(["fs", "Größe: " + String(Math.round((s.groesse || 15) * b.fs * 2) / 2).replace(".", ",") + " pt", true]);
+  if (b.lin && b.lin !== (s.lin || "2") && B[b.typ]?.f.some(f => f.t === "lin" && f.k === "lin")) out.push(["lin", "Lineatur: " + (LIN_KURZ[b.lin] || b.lin), true]);
+  if (b.lhAus) out.push(["lhAus", "Ohne Lesehilfe", false]);
+  return out;
+}
+function abwAktion(art, k, b) {
+  const s = doc.s; merken();
+  if (art === "alle") {
+    if (k === "fam") { s.schrift = b.fam; doc.bs.forEach(x => { if (x.fam === b.fam) delete x.fam; }); }
+    else if (k === "fs") { const g = Math.round((s.groesse || 15) * b.fs * 2) / 2, alt = s.groesse || 15; s.groesse = g; doc.bs.forEach(x => { if (x.fs) { x.fs = Math.round(x.fs * alt / g * 1000) / 1000; if (Math.abs(x.fs - 1) < .002) delete x.fs; } }); delete b.fs; }
+    else if (k === "lin") { s.lin = b.lin; doc.bs.forEach(x => { if (x.lin === b.lin) x.lin = ""; }); }
+  } else { if (k === "lin") b.lin = ""; else delete b[k]; }
+  geaendert(true);
+}
+const abschn = (t, inh, kl = "") => inh && inh.trim() ? `<section class="ab-abschn ${kl}">${t ? `<h4>${t}</h4>` : ""}${inh}</section>` : "";
+function eigKopf(ic, titel, unter) {
+  return `<div class="ab-eig-kopf"><span class="ab-eig-ic">${ic}</span><div class="ab-eig-titel"><h3>${esc(titel)}</h3>${unter ? `<small>${esc(unter)}</small>` : ""}</div><button class="ab-ik klein" data-p="abwahl" data-tip="Schließen (Esc)">${IC.zu}</button></div>`;
+}
 function panelZeigen() {
   const box = $("#abEig"), ed = $("#abEditor"); if (!box || !ed) return;
+  if (!geteilt && mehr?.bs.size > 1) return mehrPanel(box, ed);
   const A = auswahlFelder();
-  const rest = A ? (kontextReiter ? restFelder : A.alle) : [];
-  ed.classList.toggle("eig-weg", !rest.length || geteilt);
-  if (!rest.length || geteilt) { box.innerHTML = ""; return; }
-  box.innerHTML = `<div class="ab-eig-kopf"><button class="ab-zuklapp" data-tip="Einklappen">${IC.rechts}</button><h3>${esc(A.titel)}</h3>${kontextReiter ? "" : A.istB && !A.frei ? `<button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button>` : ""}</div><button class="ab-aufklapp" data-tip="Optionen">${IC.links}</button>`
-    + `<div class="ab-felder">${felder(rest, A.d, "b")}</div>`;
-  bindeFelder(box, A.d, A.istB);
+  ed.classList.toggle("eig-weg", !A || geteilt);
+  if (!A || geteilt) { box.innerHTML = ""; return; }
+  const d = A.d, def = A.def, s = doc.s;
+  const sicht = f => !f.wenn || f.wenn(d);
+  let h;
+  if (!def) h = eigKopf(A.frei ? IC.bild : IC.ueberschrift, A.titel, A.frei ? "frei auf der Seite" : "oben auf dem Blatt") + `<div class="ab-eig-inhalt">${abschn("", felder(A.alle, d, "b"))}</div>`
+    + (A.frei ? `<div class="ab-eig-fuss"><span></span><button class="ab-ik" data-a="freiweg" data-tip="Löschen (Entf)">${IC.muell}</button></div>` : "");
+  else {
+    const aufg = A.alle.filter(f => f.t === "anw" || f.t === "stufe");
+    const darst = A.alle.filter(f => DARST_T.has(f.t) || f.k === "lhAus" || f.a === "freiMachen");
+    const inhalt = A.alle.filter(f => !aufg.includes(f) && !darst.includes(f) && f.t !== "wuerfel");
+    const vis = inhalt.filter(sicht), offen = panelMehr.has(d.typ);
+    const viele = vis.length > 8, vorn = viele ? vis.slice(0, 6) : vis, hintenF = viele ? vis.slice(6) : [];
+    const hw = hinweiseVon(d), abw = abweichungen(d), gr = Math.round((s.groesse || 15) * (d.fs || 1) * 2) / 2;
+    const kat = KAT.find(x => x[0] === def.kat)?.[1] || "";
+    const hatW = kannWuerfeln(d);
+    h = eigKopf(`<svg viewBox="0 0 24 24"><path d="${def.ic || "M5 5h14v14H5z"}"/></svg>`, def.name, kat)
+      + `<div class="ab-eig-inhalt">`
+      + (hw.length ? `<div class="ab-hinweise">${hw.map(t => `<p>${IC.info}<span>${esc(t)}</span></p>`).join("")}</div>` : "")
+      + abschn(def.anwLang ? "Aufgabe" : "Aufgabenstellung", felder(aufg, d, "b", "ba"))
+      + abschn(aufg.length ? "Inhalt" : "", felder(vorn, d, "b", "bi") + (hintenF.length ? `<button class="ab-mehr-knopf ${offen ? "offen" : ""}" data-p="mehrFelder">${IC.pfeil}${offen ? "Weniger" : `Weitere Einstellungen <small>${hintenF.length}</small>`}</button>${offen ? felder(hintenF, d, "b", "bj") : ""}` : ""))
+      + abschn(`Darstellung${abw.length ? ' <i class="ab-punkt" data-tip="Weicht vom Blatt ab"></i>' : ""}`,
+        (abw.length ? `<div class="ab-abw">${abw.map(([k, t, alle]) => `<div class="ab-abw-z"><span>${esc(t)}</span><button class="ab-ik klein" data-p="abw:zurueck:${k}" data-tip="Wieder wie das Blatt">${IC.leeren}</button>${alle ? `<button class="ab-abw-alle" data-p="abw:alle:${k}" data-tip="Für das ganze Blatt übernehmen">Fürs Blatt</button>` : ""}</div>`).join("")}</div>` : "")
+        + (def.umbruch ? "" : felder([{ t: "wahl", k: "fam", l: "Schrift", o: [["", "Wie das Blatt"], ...Object.entries(FAM_NAME)], std: "" }], d, "b", "bf")
+          + `<div class="ab-f reihe"><label>Größe (pt)</label><div class="ab-zahl"><button data-p="gr:-">−</button><input type="number" id="abBausteinGr" value="${gr}" step=".5" min="6" max="40"><button data-p="gr:+">+</button></div></div>`)
+        + felder(darst, d, "b", "bd"))
+      + `</div>`
+      + `<div class="ab-eig-fuss">${hatW ? `<button class="knopf ab-fuss-haupt" data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}Neu würfeln</button><button class="ab-ik ${d.fest ? "an" : ""}" data-p="fest" data-tip="${d.fest ? "Gesperrt – bleibt beim Alles-neu-Würfeln" : "Sperren – bleibt beim Alles-neu-Würfeln"}">${d.fest ? IC.schloss : IC.schlossAuf}</button>` : "<span></span>"}<button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button class="ab-ik" data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button></div>`;
+  }
+  const scroll = $(".ab-eig-inhalt", box)?.scrollTop || 0, gleich = box.dataset.fuer === (wahlFrei || wahl);
+  box.innerHTML = h; box.dataset.fuer = wahlFrei || wahl || "";
+  if (gleich) { const i = $(".ab-eig-inhalt", box); if (i) i.scrollTop = scroll; }
+  bindeFelder(box, d, A.istB);
+  box.onclick = e => {
+    const p = e.target.closest("[data-p]")?.dataset.p; if (!p) return;
+    if (p === "abwahl") { if (istSchmal()) eigUmschalten(false); else { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }
+    else if (p === "mehrFelder") { panelMehr.has(d.typ) ? panelMehr.delete(d.typ) : panelMehr.add(d.typ); lsSet("abPanelMehr", [...panelMehr]); panelZeigen(); }
+    else if (p === "fest") { merken(); d.fest = !d.fest; if (!d.fest) delete d.fest; geaendert(true); }
+    else if (p.startsWith("gr:")) bandAktion(p, null);
+    else if (p.startsWith("abw:")) { const [, art, k] = p.split(":"); abwAktion(art, k, d); }
+  };
+  box.onchange = e => { if (e.target.id !== "abBausteinGr") return; const b = selBaustein(), v = parseFloat(e.target.value); if (!b || isNaN(v)) return; merken(); b.fs = Math.round(Math.max(6, Math.min(40, v)) / (s.groesse || 15) * 1000) / 1000; if (Math.abs(b.fs - 1) < .001) delete b.fs; geaendert(true); };
+}
+/* Mehrere Bausteine gewählt: nur, was alle gemeinsam haben */
+function mehrPanel(box, ed) {
+  const bs = doc.bs.filter(b => mehr.bs.has(b.id)); if (!bs.length) return;
+  ed.classList.remove("eig-weg");
+  const sig = f => f.t + "|" + f.k + "|" + (typeof f.o === "function" ? "" : JSON.stringify(f.o || null)) + "|" + (f.min ?? "") + "|" + (f.max ?? "");
+  const listen = bs.map(b => B[b.typ]?.f || []);
+  const gemein = (listen[0] || []).filter(f => f.k && ["wahl", "an", "zahl", "lin"].includes(f.t) && !f.wenn && typeof f.o !== "function" && listen.every(l => l.some(g => sig(g) === sig(f))));
+  const genK = new Set(gemein.filter(f => f.gen).map(f => f.k));
+  const prox = new Proxy(bs[0], { set: (t, k, v) => { for (const b of bs) { b[k] = v; if (genK.has(k)) B[b.typ].gen?.(b); } return true; } });
+  const alleStufen = bs.every(b => B[b.typ]?.stufen), alleBreite = bs.every(b => !B[b.typ]?.umbruch);
+  const bf0 = bruch(bs[0]), gleicheBreite = bs.every(b => Math.abs(bruch(b) - bf0) < .005);
+  const st0 = bs[0].stufe, gleicheStufe = bs.every(b => b.stufe === st0);
+  const nW = bs.filter(kannWuerfeln).length;
+  box.innerHTML = eigKopf(IC.mehrfach, bs.length + " Bausteine", "Gemeinsame Einstellungen") + `<div class="ab-eig-inhalt">`
+    + abschn("Gemeinsam", felder(gemein, prox, "b", "mg"))
+    + abschn("Für alle", (alleStufen ? `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg" data-mstufe>${FASS.map(([v, n]) => `<button data-v="${v}" class="${gleicheStufe && st0 === v ? "an" : ""}">${n}</button>`).join("")}</div></div>` : "")
+      + (alleBreite ? `<div class="ab-f"><label>Breite</label><div class="ab-seg" data-mbreite>${Object.entries(BRUCH).map(([v, n]) => `<button data-v="${n}" class="${gleicheBreite && Math.abs(bf0 - n) < .005 ? "an" : ""}">${v === "1" ? "ganz" : v.replace("/", "⁄")}</button>`).join("")}</div></div>` : "")
+      + felder([{ t: "wahl", k: "fam", l: "Schrift", o: [["", "Wie das Blatt"], ...Object.entries(FAM_NAME)], std: "" }], prox, "b", "mf")
+      + `<div class="ab-f reihe"><label>Größe</label><div class="ab-seg" data-mgr><button data-v="-">kleiner</button><button data-v="0">wie das Blatt</button><button data-v="+">größer</button></div></div>`)
+    + `</div><div class="ab-eig-fuss">${nW ? `<button class="knopf ab-fuss-haupt" data-p="mwuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}${nW} neu würfeln</button>` : "<span></span>"}<button class="ab-ik" data-p="mweg" data-tip="Alle löschen (Entf)">${IC.muell}</button></div>`;
+  box.dataset.fuer = "";
+  bindeFelder(box, prox, false);
+  box.onchange = null;
+  box.onclick = e => {
+    const p = e.target.closest("[data-p]")?.dataset.p;
+    if (p === "abwahl") { mehrAus(); panelZeigen(); return; }
+    if (p === "mwuerfel") { alleWuerfeln(new Set(bs.map(b => b.id))); return; }
+    if (p === "mweg") { entferneMehr(); return; }
+    const bt = e.target.closest("button"); if (!bt) return;
+    if (bt.closest("[data-mstufe]")) { merken(); const v = bt.dataset.v; for (const b of bs) { const def = B[b.typ]; Object.assign(b, JSON.parse(JSON.stringify(def.stufen[v]))); b.stufe = v; b.niveau = { leicht: 1, mittel: 2, knifflig: 3 }[v]; def.gen?.(b); } geaendert(true); }
+    else if (bt.closest("[data-mbreite]")) { merken(); const v = +bt.dataset.v; let zu = 0; for (const b of bs) { const fm = minBruch(b); b.bf = Math.max(v, fm); delete b.br; if (v < fm) zu++; } if (zu) meldung(zu + (zu === 1 ? " Baustein geht" : " Bausteine gehen") + " nicht so schmal"); geaendert(true); }
+    else if (bt.closest("[data-mgr]")) { merken(); const v = bt.dataset.v; for (const b of bs) { if (v === "0") delete b.fs; else { b.fs = Math.round(Math.max(.4, Math.min(2.6, (b.fs || 1) + (v === "+" ? 1 : -1) / ((doc.s.groesse || 15) * 2))) * 1000) / 1000; if (Math.abs(b.fs - 1) < .001) delete b.fs; } } geaendert(true); }
+  };
 }
 
 /* Aufklappfenster am Menüband (bleibt offen, bis man daneben klickt) */
@@ -531,10 +626,48 @@ function bandPopup(knopf, key, render, binde, kl = "") {
 function bandAktion(a, el) {
   const s = doc.s;
   const setzeS = (k, v) => { merken(); s[k] = v; geaendert(true); };
+  if (a === "groesse") return bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "zahl", k: "groesse", l: "Schriftgröße (pt)", min: 9, max: 28, step: .5 }], s, "s", "pg")}</div>`, pop => bindeFelder(pop, s, false), "ab-grpop");
+  if (a === "klasse") return bandPopup(el, a, () => {
+    const n = s.klasse && AB.klassenVorgabe ? doc.bs.filter(b => AB.klassenVorgabe(b.typ, s.klasse)).length : 0;
+    return `<div class="ab-felder">${felder([{ t: "wahl", k: "klasse", l: "Klassenstufe", o: [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], std: "" }], s, "s", "pk")}
+      ${n ? `<div class="ab-frage"><p>${n === 1 ? "Ein Baustein" : n + " Bausteine"} auf dem Blatt ${n === 1 ? "hat" : "haben"} Vorgaben für Klasse ${s.klasse}. Sollen ${n === 1 ? "er" : "sie"} angepasst werden?</p><button class="knopf ab-fass-los" data-a="klasseAlle">Aufgaben anpassen</button></div>` : ""}</div>`;
+  }, pop => bindeFelder(pop, s, false), "ab-klassepop");
+  if (a === "blatt") return bandPopup(el, a, () => {
+    const F = (l, p) => felder(l, s, "s", p);
+    return `<div class="ab-felder ab-blattpop-in">
+      <section><h5>Format</h5><div class="ab-kacheln">${[["hoch", IC.hochf, "Hochformat"], ["quer", IC.querf, "Querformat"]].map(([v, ic, n]) => `<button data-format="${v}" class="${(s.format || "hoch") === v ? "an" : ""}">${ic}<span>${n}</span></button>`).join("")}</div></section>
+      <section><h5>Kopf</h5>${F([{ t: "text", k: "titel", l: "Überschrift", platzhalter: "Überschrift" }, { t: "mehr", k: "kopf", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] }, { t: "an", k: "kopfLinie", l: "Trennlinie unter dem Kopf", standard: true }], "pbk")}</section>
+      <section><h5>Seite</h5>${F([{ t: "zahl", k: "rand", l: "Seitenrand (mm)", min: 6, max: 30, std: 14 }, { t: "an", k: "nummern", l: "Aufgaben nummerieren", standard: true }], "pbs")}
+        <div class="ab-f"><label>Seitenzahlen</label><div class="ab-seg" data-sz>${[["", "Aus"], ["l", "Links"], ["m", "Mitte"], ["r", "Rechts"]].map(([v, n]) => `<button data-v="${v}" class="${(v ? s.seitenzahl && (s.szPos || "m") === v : !s.seitenzahl) ? "an" : ""}">${n}</button>`).join("")}</div></div></section>
+      <section><h5>Abheften</h5>${F([{ t: "an", k: "loch", l: "Lochrand" }, ...(s.loch ? [{ t: "wahl", k: "lochSeite", l: "Lochung", o: [["links", "Links"], ["oben", "Oben"]], std: "links" }, { t: "zahl", k: "heft", l: "Breite (mm)", min: 18, max: 40, std: 25 }, { t: "an", k: "duplex", l: "Beidseitig drucken" }] : [])], "pbh")}</section></div>`;
+  }, pop => { bindeFelder(pop, s, false); pop.onclick = e => {
+    const f = e.target.closest("[data-format]"); if (f) { if ((s.format || "hoch") !== f.dataset.format) setzeS("format", f.dataset.format); return; }
+    const z = e.target.closest("[data-sz] button"); if (z) { merken(); const v = z.dataset.v; s.seitenzahl = !!v; if (v) s.szPos = v; geaendert(true); }
+  }; }, "ab-blattpop");
+  if (a === "lesehilfe") return bandPopup(el, a, () => `<div class="ab-lh-vorschau">${lhVorschau()}</div><div class="ab-felder">${felder([
+      { t: "mehr", k: "lh", l: "Silben", o: [["boegen", "Silbenbögen"], ["farbe", "Silben farbig"], ["trenn", "Silbenpunkte"]] },
+      ...(s.lh?.boegen || s.lh?.farbe || s.lh?.trenn ? [{ t: "wahl", k: "lhAb", l: "Erst ab Wörtern mit", o: [["1", "1 Silbe"], ["2", "2 Silben"], ["3", "3 Silben"]], std: "2" }] : []),
+      { t: "wahl", k: "lhVokale", l: "Vokale", o: [["aus", "Aus"], ["punkt", "Punkt"], ["rot", "Rot"], ["rotblau", "Rot/blau"]], std: "aus" },
+      { t: "mehr", k: "lh", l: "Gilt auch für", o: [["anw", "Aufgabenstellungen"]] }], s, "s", "pl")}
+      <button class="ab-link" data-a="lhKopie">Mit Lesehilfe als neues Blatt anlegen</button></div>`, pop => bindeFelder(pop, s, false), "ab-lhpop");
+  if (a === "export") return bandPopup(el, a, () => `<div class="ab-exp-art">${[["blatt", "Arbeitsblatt"], ["beide", "Mit Lösungen"], ["loes", "Nur Lösungen"]].map(([v, n]) => `<button data-art="${v}" class="${expArt === v ? "an" : ""}">${n}</button>`).join("")}</div>
+      <button data-ex="pdf">${IC.pdf}<span>PDF<small>zum Drucken und Verschicken</small></span></button>
+      <button data-ex="word">${IC.word}<span>Word<small>zum Weiterbearbeiten</small></span></button>
+      <button data-ex="druck">${IC.druck}<span>Drucken<small>Strg+P</small></span></button><hr>
+      <button data-ex="teilen">${IC.teilen}<span>Link teilen</span></button>
+      <button data-ex="sichern">${IC.sichern}<span>Als Datei sichern</span></button>
+      <button data-ex="vorlage">${IC.vorlage}<span>Als Vorlage speichern</span></button>`,
+    pop => pop.onclick = e => {
+      const ar = e.target.closest("[data-art]"); if (ar) { expArt = ar.dataset.art; lsSet("abExpArt", expArt); bandPop?.neu(); return; }
+      const x = e.target.closest("[data-ex]")?.dataset.ex; if (!x) return; bandPop?.zu();
+      if (x === "pdf" || x === "word") exportieren(x, expArt); else if (x === "druck") drucken(expArt);
+      else if (x === "teilen") teilen(); else if (x === "sichern") sichern(); else if (x === "vorlage") blattAlsVorlage();
+    }, "ab-exppop");
+  if (a.startsWith("fassung:")) return fassungWechseln(a.slice(8));
   if (a === "schrift") bandPopup(el, a, () => Object.entries(FAM_NAME).map(([k, n]) => `<button data-v="${k}" class="${(selBaustein()?.fam || s.schrift) === k ? "an" : ""}" style="font-family:${AB.FAM[k]},Andika;font-weight:400;font-size:17px">${esc(n)}</button>`).join(""),
     pop => pop.onclick = e => { const b = e.target.closest("[data-v]"); if (!b) return; bandPop?.zu(); const bs = selBaustein(); if (bs) { merken(); if (b.dataset.v === s.schrift) delete bs.fam; else bs.fam = b.dataset.v; geaendert(true); } else setzeS("schrift", b.dataset.v); }, "ab-schriftpop");
-  else if (a === "farbe") { if (!formatZiele()) return; const st = formatStatus() || {}; bandPopup(el, a, () => `<div class="ab-farbraster">${FARBEN.map(([v, n, c]) => `<button class="${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" style="--f:${c}"><i></i>${n}</button>`).join("")}</div>`,
-    pop => { pop.onmousedown = e => e.preventDefault(); pop.onclick = e => { const b = e.target.closest("[data-farbe]"); if (!b) return; bandPop?.zu(); formatAnwenden("farbe", b.dataset.farbe); }; }, "ab-farbpop"); }
+  else if (a === "farbe") { if (!formatZiele()) return; const st = formatStatus() || {}; bandPopup(el, a, () => `<div class="ab-farbraster">${FARBEN.map(([v, n, c]) => `<button class="${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" style="--f:${c}"><i></i>${n}</button>`).join("")}</div><button class="ab-farb-weg" data-fmtweg>${IC.leeren}Formatierung entfernen</button>`,
+    pop => { pop.onmousedown = e => e.preventDefault(); pop.onclick = e => { if (e.target.closest("[data-fmtweg]")) { bandPop?.zu(); formatAnwenden("weg"); return; } const b = e.target.closest("[data-farbe]"); if (!b) return; bandPop?.zu(); formatAnwenden("farbe", b.dataset.farbe); }; }, "ab-farbpop"); }
   else if (a.startsWith("gr:")) { const b = selBaustein(); if (!b) return; const cur = (s.groesse || 15) * (b.fs || 1), neu = Math.max(6, Math.min(40, cur + (a.endsWith("+") ? .5 : -.5))); merken(); b.fs = Math.round(neu / (s.groesse || 15) * 1000) / 1000; if (Math.abs(b.fs - 1) < .001) delete b.fs; geaendert(true); }
   else if (a === "lineatur") bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "lin", k: "lin", ohneBlatt: true }, { t: "wahl", k: "haus", l: "Schreibhaus am Zeilenanfang", o: [["", "Bei Lineatur 1 und 2"], ["an", "Immer"], ["aus", "Aus"]], std: "" }, ...linMassFelder(doc.s)], doc.s, "s", "lp")}</div>`, pop => bindeFelder(pop, doc.s, false), "ab-linbandpop");
   else if (a === "breite") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "breite" }], A.d, "b", "bb")}</div>`, pop => bindeFelder(pop, A.d, true), "ab-breitepop"); }
@@ -605,8 +738,8 @@ async function fassungen(stufen) {
 function blaetterMenue(knopf) {
   const zuletzt = ABSpeicher.liste().filter(d => d.id !== doc.id).sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, 8);
   bandPopup(knopf, "blaetter", () => (zuletzt.length ? `<div class="ab-pop-titel">Zuletzt geöffnet</div>` + zuletzt.map(d => `<button data-id="${d.id}">${esc(d.name || "Arbeitsblatt")}<small>${datum(d.geoeffnet || d.geaendert)}</small></button>`).join("") + `<hr>` : "")
-    + `<button data-seite="blaetter">${IC.ordner}Alle Blätter</button><button data-seite="neu">${IC.plus}Neues Blatt</button>`,
-    pop => pop.onclick = e => { const b = e.target.closest("button"); if (!b) return; bandPop?.zu(); if (b.dataset.id) location.hash = "#/arbeitsblatt/" + b.dataset.id; else dateiZeigen(b.dataset.seite); }, "ab-blaetterpop");
+    + `<button data-seite="blaetter">${IC.ordner}Alle Blätter</button><button data-seite="neu">${IC.plus}Neues Blatt</button><button data-seite="info">${IC.info}Informationen</button><hr><button data-akt="laden">${IC.laden}Datei laden</button><button data-akt="sichern">${IC.sichern}Als Datei sichern</button>`,
+    pop => pop.onclick = e => { const b = e.target.closest("button"); if (!b) return; bandPop?.zu(); if (b.dataset.id) location.hash = "#/arbeitsblatt/" + b.dataset.id; else if (b.dataset.akt === "laden") laden(); else if (b.dataset.akt === "sichern") sichern(); else dateiZeigen(b.dataset.seite); }, "ab-blaetterpop");
 }
 const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: "numeric" }) : "";
 
@@ -665,6 +798,7 @@ function baueBib() {
   const gruppen = KAT.map(([k, n]) => [k, n, Object.values(B).filter(d => d.kat === k && !d.versteckt)]).filter(g => g[2].length);
   bib.innerHTML = `<div class="ab-bib-kopf"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBibSuche" placeholder="Baustein suchen"></div><button class="ab-zuklapp" data-tip="Einklappen">${IC.links}</button></div>
     <button class="ab-aufklapp" data-tip="Bausteine">${IC.rechts}</button>
+    <div class="ab-schnell">${[["ueberschrift", IC.ueberschrift, "Titel"], ["text", IC.text, "Text"], ["bild", IC.bild, "Bild"], ["kasten", IC.kategorie, "Kasten"], ["tabelle", IC.tabelle, "Tabelle"], ["linien", IC.linien, "Linien"], ["linie", IC.trenner, "Trenner"], ["umbruch", IC.umbruch, "Umbruch"]].filter(([t]) => B[t]).map(([t, ic, n]) => `<button class="ab-bib-el ab-schnell-el" data-typ="${t}" data-such="" data-tip="${esc(B[t].name)} einfügen">${ic}<span>${n}</span></button>`).join("")}</div>
     <div class="ab-bib-liste">${(() => { const eg = ABSpeicher.eigene("baustein"); return eg.length ? `<div class="ab-kat ab-kat-eigen ${bibOffen.has("eigene") ? "offen" : ""}" data-kat="eigene"><button class="ab-kat-kopf">${IC.pfeil}Meine Bausteine<span>${eg.length}</span></button>
       <div class="ab-kat-inhalt">${eg.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${B[e.typ]?.ic || "M5 5h14v14H5z"}"/></svg><span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div></div>` : ""; })()}${gruppen.map(([k, n, ds]) => `<div class="ab-kat ${bibOffen.has(k) ? "offen" : ""}" data-kat="${k}"><button class="ab-kat-kopf">${IC.pfeil}${esc(n)}<span>${ds.length}</span></button>
       <div class="ab-kat-inhalt">${katInhalt(k, ds)}</div></div>${k === "sache" ? themenBib() : ""}`).join("")}</div>`;
@@ -696,6 +830,7 @@ function zeichne() {
   const box = $("#abSeiten");
   box.style.setProperty("--k", k);
   const pct = (v, g) => (v / g * 100) + "%";
+  const seitlich = wzSeitlich();
   box.innerHTML = L.seiten.map(p => `<div class="ab-seite" data-seite="${p.nr}" style="width:${L.W * k}px;height:${L.H * k}px">${seiteSvg(L, p, doc, { id: "e" })}
     ${lochMarken(p)}<div class="ab-treffer">${p.nr === 0 && L.kopf.h ? `<div class="ab-bs ab-kopfwahl ${wahl === "#kopf" ? "gewaehlt" : ""}" data-kopf="1" style="left:${pct(L.m + p.dx, L.W)};top:${pct(L.m + p.dy, L.H)};width:${pct(L.cw, L.W)};height:${pct(L.kopf.h + .5, L.H)}">${wahl === "#kopf" && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">Kopf</span><button data-k="hoch" data-tip="Linie höher (↑)">${IC.hoch}</button><button data-k="runter" data-tip="Linie tiefer (↓)">${IC.runter}</button><button data-k="linie" data-tip="${doc.s.kopfLinie === false ? "Linie zeigen" : "Linie entfernen (Entf)"}">${doc.s.kopfLinie === false ? IC.plus : IC.muell}</button></div>` : ""}</div>` : ""}${p.stuecke.map(st => {
       const def = B[st.b.typ];
@@ -705,13 +840,24 @@ function zeichne() {
         ${!geteilt && !st.off && def?.warnung?.(st.b) ? `<span class="ab-bs-warn">${esc(def.warnung(st.b))}</span>` : ""}
         ${st.b.id === wahl && !st.umbruch && !geteilt ? griffe(st.b) : ""}
         ${st.b.id === wahl && !geteilt && st.r.zieh && st.off + st.h >= st.ganz - .01 ? `<span class="ab-unten" data-tip="Ziehen für mehr oder weniger Zeilen"></span>` : ""}
-        ${st.b.id === wahl && !st.off && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">${esc(def?.name || "")}</span><button data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button></div>` : ""}</div>`;
+        ${st.b.id === wahl && !st.off && !geteilt ? wzHtml(st, seitlich) : ""}</div>`;
     }).join("")}
     ${platzHtml(p)}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
   inlinePos(); elPos(); mehrMarken(); a4Knopf(); linGriffe();
   fmtZustand();
+}
+/* Werkzeuge am gewählten Baustein: senkrecht neben dem Blatt, damit nichts verdeckt wird; nur wenn dort kein Platz ist, oberhalb */
+function wzSeitlich() {
+  const m = $("#abMitte"); if (!m || !L) return false;
+  const cs = getComputedStyle(m), pl = parseFloat(cs.paddingLeft) || 0, rechts = istSchmal() ? parseFloat(cs.paddingRight) || 0 : 28;
+  const inhalt = m.clientWidth - pl - (parseFloat(cs.paddingRight) || 0);
+  return (inhalt - L.W * k) / 2 + rechts >= 50;
+}
+function wzHtml(st, seitlich) {
+  const b = st.b, abst = (L.W - st.x - st.w) * k + 12;
+  return `<div class="ab-bs-wz ${seitlich ? "seitlich" : ""}" ${seitlich ? `style="left:calc(100% + ${Math.round(abst)}px)"` : ""}>${seitlich ? "" : `<span class="ab-bs-name">${esc(B[b.typ]?.name || "")}</span>`}${kannWuerfeln(b) ? `<button data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}</button>` : ""}<button data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button>${istSchmal() ? `<button data-a="einst" data-tip="Einstellungen">${IC.regler}</button>` : ""}</div>`;
 }
 /* Formatknöpfe im Menüband an die aktuelle Auswahl anpassen (ohne das Band neu zu bauen) */
 function fmtZustand() {
@@ -727,7 +873,7 @@ function kBerechnen() {
   if (zoom) return zoom * MM_PX;
   const ed = $("#abEditor"), W = L?.W || (doc?.s?.format === "quer" ? 297 : 210);
   if (istSchmal()) return Math.max(1, Math.min(4.3, ((ed?.clientWidth || innerWidth) - (istHandy() ? 20 : 48)) / W));
-  const frei = (ed?.clientWidth || innerWidth) - (geteilt ? 0 : (bibZu ? 28 : 232) + 300) - 56;
+  const frei = (ed?.clientWidth || innerWidth) - (geteilt ? 0 : (bibZu ? 28 : 232) + 300) - (geteilt ? 56 : 100);
   return Math.max(1.5, Math.min(4.3, frei / W));
 }
 /* Lochung und Heftrand nur am Bildschirm andeuten (DIN ISO 838: Lochmitte 12 mm vom Rand, 80 mm Abstand) */
@@ -965,9 +1111,9 @@ let letzteWahl = null;
 function zeigeEig() {
   if (!$("#abEig")) return;
   const sel = wahlFrei ? "f:" + wahlFrei : wahl;
-  if (sel !== letzteWahl) { letzteWahl = sel; kontextReiter = !!sel; bandPop?.zu(); if (textZiel && textZiel.id !== sel) textZiel = null; if (eigAuf) { eigAuf = false; layoutKlassen(); } }
+  if (sel !== letzteWahl) { letzteWahl = sel; kontextReiter = false; bandPop?.zu(); if (textZiel && textZiel.id !== sel) textZiel = null; if (eigAuf) { eigAuf = false; layoutKlassen(); } }
   if (geteilt) { $("#abEditor").classList.add("eig-weg"); return; }
-  baueReiter(); baueBand(); panelZeigen();
+  baueReiter(); baueBand(); panelZeigen(); a4Knopf();
 }
 
 /* Eigene Linienabstände für die gewählte Lineatur des Blatts */
@@ -1361,15 +1507,14 @@ function mehrUmschalten(id, n) {
     (st?.r.tx.info || []).forEach((x, i) => { if (x && i !== n) mehr.tx.set(id + ":" + i, { id, n: i }); });
   } else { const k = id + ":" + n; mehr.tx.has(k) ? mehr.tx.delete(k) : mehr.tx.set(k, { id, n }); }
   if (mehrLeer()) mehr = null;
-  textZiel = null; mehrMarken(); fmtZustand();
+  textZiel = null; mehrMarken(); fmtZustand(); panelZeigen();
 }
-function mehrAus() { if (!mehr) return; mehr = null; mehrMarken(); fmtZustand(); }
+function mehrAus() { if (!mehr) return; mehr = null; mehrMarken(); fmtZustand(); panelZeigen(); }
 function allesMarkieren() {
   inlineZu(); elementZu(true); textZiel = null;
   mehr = { bs: new Set(doc.bs.filter(b => stueckVon(b.id)).map(b => b.id)), tx: new Map() };
   if (mehrLeer()) { mehr = null; return; }
-  if (reiter !== "start" || kontextReiter) reiterWechseln("start"); else baueBand();
-  mehrMarken(); fmtZustand();
+  baueBand(); mehrMarken(); fmtZustand(); panelZeigen();
 }
 function mehrMarken() {
   $$(".ab-mehr").forEach(x => x.remove());
@@ -1960,6 +2105,7 @@ function binden() {
       case "abBlaetter": blaetterMenue(b); break;
       case "abDateiKnopf": dateiZeigen("menue"); break;
       case "abRueck": rueck(); break;
+      case "abWuerfelAlle": alleWuerfeln(); break;
       case "abVor": vor(); break;
       case "abLoes": zeigeLoes = !zeigeLoes; leisteZustand(); zeichne(); break;
       case "abTeilen": teilen(); break;
@@ -1976,8 +2122,12 @@ function binden() {
   // Handy: Tippen aufs Blatt klappt das Menüband wieder zu
   $("#abEditor").addEventListener("pointerdown", e => { if (bandAuf) { e.preventDefault(); e.stopPropagation(); bandAuf = false; layoutKlassen(); baueReiter(); } }, true);
   const seiten = $("#abSeiten");
-  $("#abA4").onclick = () => echtUmschalten();
-  $("#abA4").oncontextmenu = e => { e.preventDefault(); kalibrieren(() => echtUmschalten(true)); };
+  $("#abA4").onclick = e => {
+    const z = e.target.closest("[data-z]"); if (z) { if (z.dataset.z === "echt") echtUmschalten(); else bandAktion("zoom:" + z.dataset.z, z); return; }
+    const sp = e.target.closest("[data-sp]"); if (sp) $$(".ab-seite")[+sp.dataset.sp]?.scrollIntoView({ block: "start", behavior: "smooth" });
+  };
+  $("#abA4").oncontextmenu = e => { if (!e.target.closest('[data-z="echt"]')) return; e.preventDefault(); kalibrieren(() => echtUmschalten(true)); };
+  $("#abMitte").addEventListener("scroll", seitenAktiv, { passive: true });
   seiten.addEventListener("pointerdown", e => {
     if (geteilt) return;
     const wz = e.target.closest(".ab-bs-wz button");
@@ -2037,6 +2187,8 @@ function binden() {
     const bt = e.target.closest(".ab-bs-wz button"); if (!bt) return;
     const id = bt.closest(".ab-bs").dataset.id, a = bt.dataset.a;
     if (a === "hoch") verschiebe(id, -1); else if (a === "runter") verschiebe(id, 1); else if (a === "kopie") dupliziere(id); else if (a === "weg") entferne(id);
+    else if (a === "wuerfel") { const b = doc.bs.find(x => x.id === id); if (b) { merken(); wuerfeln(b); geaendert(true); } }
+    else if (a === "einst") eigUmschalten(true);
   });
   seiten.addEventListener("dblclick", e => {
     const ecke = e.target.closest(".ab-ecke");
@@ -2063,11 +2215,6 @@ function tasten(e) {
   if (strg && e.key.toLowerCase() === "p") { e.preventDefault(); e.stopImmediatePropagation(); drucken("blatt"); return; }
   if (geteilt) return;
   if (dateiSeite) { if (e.key === "Escape" && !imFeld) { e.preventDefault(); e.stopImmediatePropagation(); dateiZu(); } return; }
-  if (strg && !imFeld && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
-    e.preventDefault(); e.stopImmediatePropagation();
-    const r = REITER.map(x => x[0]).concat(kontextName() ? ["kontext"] : []), i = r.indexOf(kontextReiter ? "kontext" : reiter);
-    reiterWechseln(r[(i + (e.key === "ArrowRight" ? 1 : -1) + r.length) % r.length]); return;
-  }
   if (strg && !imFeld && (e.key.toLowerCase() === "z" && !e.shiftKey)) { e.preventDefault(); e.stopImmediatePropagation(); rueck(); return; }
   if (strg && !imFeld && (e.key.toLowerCase() === "y" || (e.key.toLowerCase() === "z" && e.shiftKey))) { e.preventDefault(); e.stopImmediatePropagation(); vor(); return; }
   if (e.key === "Escape") { if (imFeld) { e.target.blur(); e.stopImmediatePropagation(); return; } if (mehr) { e.stopImmediatePropagation(); mehrAus(); return; } if (wahl || wahlFrei) { e.stopImmediatePropagation(); wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } return; }
@@ -2096,6 +2243,19 @@ function tasten(e) {
     zwischen = ids.map(id => JSON.stringify(doc.bs[idx(id)]));
     if (k === "x") { if (mehr?.bs.size) entferneMehr(); else entferne(ids[0]); }
     return;
+  }
+  if (!strg && !e.altKey && e.key.toLowerCase() === "r") {
+    e.preventDefault(); e.stopImmediatePropagation();
+    if (e.shiftKey) { alleWuerfeln(); return; }
+    if (mehr?.bs.size) { alleWuerfeln(new Set(mehr.bs)); return; }
+    const b = selBaustein(); if (b && kannWuerfeln(b)) { merken(); wuerfeln(b); geaendert(true); } return;
+  }
+  if (e.key === "Tab" && !strg && !e.altKey && doc.bs.length) {
+    e.preventDefault(); e.stopImmediatePropagation();
+    const i = idx(wahl), n = doc.bs.length, d = e.shiftKey ? -1 : 1;
+    const j = i < 0 ? (d > 0 ? 0 : n - 1) : (i + d + n) % n;
+    mehrAus(); wahl = doc.bs[j].id; wahlFrei = null; zeichne(); zeigeEig();
+    $(`.ab-bs[data-id="${wahl}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" }); return;
   }
   if (strg && e.key.toLowerCase() === "d" && wahl) { e.preventDefault(); e.stopImmediatePropagation(); dupliziere(wahl); return; }
   if ((e.key === "ArrowUp" || e.key === "ArrowDown") && !strg) {
