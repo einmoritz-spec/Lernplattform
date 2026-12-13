@@ -546,7 +546,8 @@ function bandAktion(a, el) {
   else if (a === "alles") allesMarkieren();
   else if (a === "mehrfach") { mehrModus = !mehrModus; el.classList.toggle("an", mehrModus); if (!mehrModus) mehrAus(); else if (!istHandy()) meldung("Antippen markiert mehrere"); }
   else if (a === "loes") { zeigeLoes = !zeigeLoes; leisteZustand(); zeichne(); }
-  else if (a === "nummern" || a === "seitenzahl" || a === "loch") setzeS(a, !s[a]);
+  else if (a === "seitenzahl") bandPopup(el, a, () => `<div class="ab-haus-reihe" style="border:0;margin:0">${[["", "Aus"], ["l", "Links"], ["m", "Mitte"], ["r", "Rechts"]].map(([v, n]) => `<button data-sz="${v}" class="${(v ? s.seitenzahl && (s.szPos || "m") === v : !s.seitenzahl) ? "an" : ""}">${n}</button>`).join("")}</div>`, pop => pop.onclick = e => { const bt = e.target.closest("[data-sz]"); if (!bt) return; merken(); const v = bt.dataset.sz; s.seitenzahl = !!v; if (v) s.szPos = v; geaendert(true); bandPop?.neu(); });
+  else if (a === "nummern" || a === "loch") setzeS(a, !s[a]);
   else if (a.startsWith("format:")) setzeS("format", a.slice(7));
   else if (a === "bib") { if (istHandy()) bandAuf = false; bibUmschalten(); baueBand(); }
   else if (a === "optionen") eigUmschalten();
@@ -1117,8 +1118,47 @@ function gesperrt(tr, grund) {
 }
 /* Wort oder Zahl direkt an Ort und Stelle bearbeiten */
 let elInline = null;
+/* Gehört das Wort zu einem Satz/Absatz/einer Beschriftung, die sich als Ganzes bearbeiten lässt? */
+function gruppeVon(id, tr) {
+  const st = stueckVon(id), k = tr?.info?.g; if (!st || !k) return null;
+  const gi = st.r.tx.gr?.[k]; if (!gi || gi.fest) return null;
+  const ns = st.r.tx.info.map((x, n) => x?.g === k ? n : -1).filter(n => n >= 0);
+  if (ns.length < 2 || !/\p{L}/u.test(gi.o)) return null;
+  if (ns.some(n => st.r.tx.info[n].meta?.aufgabe != null)) return null;
+  return { k, ns, o: gi.o };
+}
+const gruppeRect = (id, ns) => {
+  const rs = ns.map(n => $(`#abSeiten text[data-b="${CSS.escape(id)}"][data-ti="${n}"]`)?.getBoundingClientRect()).filter(Boolean);
+  if (!rs.length) return null;
+  const l = Math.min(...rs.map(r => r.left)), t = Math.min(...rs.map(r => r.top)), r = Math.max(...rs.map(r => r.right)), u = Math.max(...rs.map(r => r.bottom));
+  return { left: l, top: t, right: r, bottom: u, width: r - l, height: u - t };
+};
+/* ganzen Satz bzw. Absatz an Ort und Stelle bearbeiten (wie die Überschrift) */
+function gruppeDirekt(id, g, tr) {
+  const b = doc.bs.find(x => x.id === id); if (!b) return;
+  const v = b.tx?.[g.k], alt = AB.ohneAuszeichnung(v?.o === g.o && v.t != null ? v.t : g.o).trim();
+  const rr = gruppeRect(id, g.ns) || tr.rect, bsR = $(`.ab-bs[data-id="${CSS.escape(id)}"]`)?.getBoundingClientRect();
+  const info = tr.info, fs = info.size * AB.PT * k, p = rechteckIn(rr), box = document.createElement("div");
+  box.className = "ab-elinline ab-grinline";
+  const breite = Math.max(rr.width + 8, Math.min(bsR ? bsR.right - rr.left : rr.width, rr.width + 60));
+  Object.assign(box.style, { left: p.left - 4 + "px", top: p.top - fs * .25 + "px", width: breite + "px" });
+  box.innerHTML = `<div contenteditable="true" spellcheck="true" style="font-family:${info.fam},Andika;font-size:${fs}px;line-height:1.45;color:${info.farbe};white-space:pre-wrap">${esc(alt)}</div>`;
+  $("#abMitte").appendChild(box);
+  const ce = box.firstElementChild;
+  elInline = { id, n: tr.n, info, box, ce, alt, rect: rr, gruppe: g };
+  ce.focus();
+  const r = document.createRange(); r.selectNodeContents(ce); getSelection().removeAllRanges(); getSelection().addRange(r);
+  ce.onkeydown = e => {
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); elementZu(true); }
+    else if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); elementZu(false); }
+    e.stopPropagation();
+  };
+  ce.onpaste = e => { e.preventDefault(); document.execCommand("insertText", false, e.clipboardData.getData("text/plain") || ""); };
+  ce.addEventListener("blur", () => setTimeout(() => { if (elInline?.ce === ce && document.activeElement !== ce) elementZu(true); }));
+}
 function elementDirekt(id, tr) {
   inlineZu(); elementZu(false);
+  const g = gruppeVon(id, tr); if (g) { gruppeDirekt(id, g, tr); return; }
   const b = doc.bs.find(x => x.id === id); if (!b) return;
   const info = tr.info, alt = b.tx?.[tr.n]?.o === info.t ? b.tx[tr.n].t ?? info.t : info.t;
   const p = rechteckIn(tr.rect), box = document.createElement("div");
@@ -1142,6 +1182,7 @@ function elementDirekt(id, tr) {
 }
 function elPos() {
   if (!elInline) return;
+  if (elInline.gruppe) { const rr = gruppeRect(elInline.id, elInline.gruppe.ns); if (rr) { const p = rechteckIn(rr), fs = elInline.info.size * AB.PT * k; Object.assign(elInline.box.style, { left: p.left - 4 + "px", top: p.top - fs * .25 + "px" }); } return; }
   const el = $(`#abSeiten text[data-b="${CSS.escape(elInline.id)}"][data-ti="${elInline.n}"]`); if (!el) return;
   const r = el.getBoundingClientRect(), p = rechteckIn(r), fs = elInline.info.size * AB.PT * k;
   Object.assign(elInline.box.style, { left: p.left - 3 + "px", top: p.top + p.height / 2 - fs * .72 + "px", minWidth: p.width + 6 + "px" });
@@ -1151,6 +1192,17 @@ function elementZu(speichern) {
   if (!elInline) return;
   const e = elInline; elInline = null; e.box.remove();
   if (!speichern) return;
+  if (e.gruppe) {
+    // ganzer Satz: Feld des Bausteins ändern, wenn der Text genau daraus stammt, sonst als Änderung am Satz merken
+    const neu = e.ce.innerText.replace(/[ \t]+/g, " ").replace(/ *\n */g, "\n").trim();
+    if (neu === e.alt) return;
+    const b = doc.bs.find(x => x.id === e.id); if (!b) return;
+    merken();
+    const feld = (B[b.typ]?.f || []).find(f => f.k && typeof b[f.k] === "string" && b[f.k] === e.gruppe.o && ["text", "lang"].includes(f.t));
+    if (feld) b[feld.k] = neu;
+    else { b.tx ||= {}; if (neu === AB.ohneAuszeichnung(e.gruppe.o).trim()) delete b.tx[e.gruppe.k]; else b.tx[e.gruppe.k] = { o: e.gruppe.o, t: neu || " " }; txAufraeumen(b); }
+    geaendert(true); zeigeEig(); return;
+  }
   const neu = e.ce.textContent.replace(/\s+/g, " ").trim();
   if (neu === e.alt) return;
   const b = doc.bs.find(x => x.id === e.id); if (!b) return;
@@ -1348,15 +1400,16 @@ function linPop(b, key, pt) {
   const wert = b[key] || "";
   const reihe = ["1", "2", "3", "4", "5", "k7", "k5", "0"].filter(v => LINEATUR[v]);
   const kachel = (v, name, tip, blatt) => `<button data-v="${v}" class="${(wert || "") === v ? "an" : ""}${blatt ? " blatt" : ""}" data-tip="${esc(tip)}">${linBild(blatt ? (doc.s.lin || "2") : v)}<span>${esc(name)}</span></button>`;
-  pop.innerHTML = `<div class="ab-lin" style="--sp:5">${kachel("", "Blatt", "wie das Blatt", true)}${reihe.map(v => kachel(v, LIN_KURZ[v], LINEATUR[v].name)).join("")}</div>`;
+  pop.innerHTML = `<div class="ab-lin" style="--sp:5">${kachel("", "Blatt", "wie das Blatt", true)}${reihe.map(v => kachel(v, LIN_KURZ[v], LINEATUR[v].name)).join("")}</div><div class="ab-haus-reihe"><span>Haus</span>${[["", "Standard"], ["an", "An"], ["aus", "Aus"]].map(([v, n]) => `<button data-h="${v}" class="${(b.haus || "") === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
   document.body.appendChild(pop);
   const w = pop.offsetWidth, h = pop.offsetHeight;
   pop.style.left = Math.max(8, Math.min(innerWidth - w - 8, pt.x - w / 2)) + "px";
   pop.style.top = (pt.y + 14 + h < innerHeight - 8 ? pt.y + 14 : Math.max(8, pt.y - h - 14)) + "px";
+  if (beruehrung()) { pop.style.left = "8px"; pop.style.right = "8px"; pop.style.top = "auto"; pop.style.bottom = "8px"; }
   const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
   const aussen = e => { if (!pop.contains(e.target)) zu(); };
   const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
-  pop.onclick = e => { const bt = e.target.closest("button[data-v]"); if (!bt) return; merken(); b[key] = bt.dataset.v; geaendert(true); zu(); };
+  pop.onclick = e => { const hb = e.target.closest("button[data-h]"); if (hb) { merken(); if (hb.dataset.h) b.haus = hb.dataset.h; else delete b.haus; geaendert(true); zu(); return; } const bt = e.target.closest("button[data-v]"); if (!bt) return; merken(); b[key] = bt.dataset.v; geaendert(true); zu(); };
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
 }
 function untenZiehen(ev, id) {
