@@ -618,6 +618,8 @@ function themenFaecher() {
 const presetVon = id => { const [fach, thema, i] = String(id).split("|"); return (AB.themenBausteine || []).find(t => t.fach === fach && t.thema === thema)?.eintraege[+i]; };
 function presetBaustein(id) {
   const e = presetVon(id); if (!e) return null;
+  const [fach, thema] = String(id).split("|"), tn = (AB.themenBausteine || []).find(t => t.fach === fach && t.thema === thema)?.themaName;
+  if (tn && doc && doc.name === "Arbeitsblatt" && (doc.s.titel || "Arbeitsblatt") === "Arbeitsblatt") { doc.name = tn; doc.s.titel = tn; }
   const b = neuerBaustein(e.typ); Object.assign(b, JSON.parse(JSON.stringify(e.d || {}))); if (B[e.typ].gen) B[e.typ].gen(b); return b;
 }
 function themenBib() {
