@@ -112,11 +112,12 @@ const SPEZIAL = {
   "sachunterricht/lebensgeschichte": [["steckbrief", { art: "ich" }]],
   "sachunterricht/zeit-kalender": [["uhr", { modus: "ablesen" }]],
   "schulgarten/aussaat-keimung": [["forscherbogen", { versuch: "keimen" }]],
+  "schulgarten/gemueseanbau": [["gemuese", { modus: "zehrer" }, "Zehrer zuordnen"], ["gemuese", { modus: "paare" }, "Gute oder schlechte Nachbarn?"], ["gemuese", { modus: "beet" }, "Wer darf daneben wachsen?"], ["gemuese", { modus: "tabelle", n: 7 }, "Nachbarschaftstabelle"], ["gemuese", { modus: "folge" }, "Fruchtfolge"], ["gemuese", { modus: "beetplan" }, "Beetplan zeichnen"], ["gemuese", { modus: "rechnen" }, "Rechnen im Beet"], ["steckbrief", { art: "pflanze" }]],
   "schulgarten/gartengeraete": [["bildwort", { modus: "verbinden" }, "Bild und Wort"], ["bildwort", { modus: "beschriften", lin: "" }, "Beschriften"], ["bildwort", { modus: "zeichnen", n: 4 }, "Zum Wort zeichnen"],
     ["bildwort", { modus: "wofuer", n: 5 }, "Wofür?"], ["bildwort", { modus: "bildwahl" }, "Bild einkreisen"], ["bildwort", { modus: "luecke" }, "Lückenwörter"], ["bildwort", { modus: "karten", kart: "paare", n: 6 }, "Memory"]],
   "schulgarten/kraeuter-wildpflanzen": [["lesetext", { text: "loewenzahn" }], ["steckbrief", { art: "pflanze" }]],
   "schulgarten/blumen-zierpflanzen": [["steckbrief", { art: "pflanze" }]], "schulgarten/obst-beeren": [["steckbrief", { art: "pflanze" }]],
-  "schulgarten/gemueseanbau": [["steckbrief", { art: "pflanze" }]], "schulgarten/nuetzlinge": [["steckbrief", { art: "tier" }]],
+  "schulgarten/nuetzlinge": [["steckbrief", { art: "tier" }]],
   // Werken
   "werken/praesentieren-bewerten": [["selbst", { text: "So gut ist mein Werkstück gelungen:", art: "sterne" }]],
 };
