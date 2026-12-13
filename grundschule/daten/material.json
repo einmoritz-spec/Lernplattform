@@ -1,0 +1,694 @@
+{
+ "1.1": {
+  "titel": "Wir bestimmen die Bodenart",
+  "kurz": "Fingerprobe",
+  "dauer": "ca. 10 Minuten",
+  "bs": [
+   {
+    "typ": "ueberschrift",
+    "text": "Wir bestimmen die Bodenart",
+    "stufe": "1",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "Welche Pflanzen in deinem Gartenboden gut wachsen und wie du den Boden am besten vorbereitest, hängt davon ab, woraus der Boden in deinem Beet besteht. Hier kannst du die Bodenart bestimmen.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "kasten",
+    "titel": "Das brauchst du",
+    "text": "• 1 Pflanzschaufel\n• Eine gleichmäßig leicht feuchte Bodenprobe",
+    "stil": "info",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "**So gehst du vor:** Untersuche deine Bodenprobe nach der Tabelle. Folge der Tabelle zeilenweise und springe jeweils in die rechts angegebene Zeile, bis du bei der Bezeichnung deines Bodens angekommen bist.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "kasten",
+    "titel": "Der Boden kann aus unterschiedlich großen Körnern bestehen",
+    "text": "• **Sand** – Körner deutlich fühlbar\n• **Schluff** – sehr feine Körner, mehlartig, aber noch fühlbar\n• **Ton** – extrem feine Körner, befeuchtet glatt und butterartig\n• **Lehm** – eine Mischung aus unterschiedlichen Anteilen von Sand, Schluff und Ton",
+    "stil": "merk",
+    "align": "links"
+   },
+   {
+    "typ": "tabelle",
+    "zellen": [
+     [
+      "Was tust du? Was beobachtest du?",
+      "Weiter"
+     ],
+     [
+      "1  Nimm eine walnussgroße Menge Boden auf die Hand.",
+      "Gehe zu 2"
+     ],
+     [
+      "2  Forme daraus eine Kugel und versuche, sie halb so dick wie einen Bleistift auszurollen. – Zerbröselt, überwiegend rau",
+      "Gehe zu 3"
+     ],
+     [
+      "– Lässt sich ausrollen",
+      "Gehe zu 4"
+     ],
+     [
+      "3  Zerreibe die Bodenprobe zwischen den Fingern. – Es sind raue Körner fühlbar",
+      "**Sandboden**"
+     ],
+     [
+      "– Die Probe fühlt sich neben dem Sandanteil mehlig an, es sind feine Körner fühlbar, in den Fingerrillen bleibt Feinmaterial hängen",
+      "**Lehmiger bzw. schluffiger Sand**"
+     ],
+     [
+      "4  Ausrollen schwierig – Bricht beim Ausrollen",
+      "**Sandiger Lehm** mit geringem Tonanteil"
+     ],
+     [
+      "Gut ausrollbar: Oberfläche matt, nicht glänzend, Knirschen beim Reiben am Ohr zeigt Sandanteile – Rissig",
+      "**Sandiger bis toniger Schluff**"
+     ],
+     [
+      "– Schmierig, seifig",
+      "**Toniger Lehm**"
+     ],
+     [
+      "Oberfläche glänzend, am Ohr kein Knirschen beim Reiben hörbar – Klebrig, gut formbar",
+      "**Lehmiger Ton**"
+     ]
+    ],
+    "kopf": true,
+    "zh": 10,
+    "align": "links"
+   },
+   {
+    "typ": "ueberschrift",
+    "text": "Meine Bodenart",
+    "stufe": "3",
+    "align": "links"
+   },
+   {
+    "typ": "linien",
+    "z": 2,
+    "lin": "",
+    "modus": "leer",
+    "text": ""
+   }
+  ]
+ },
+ "1.2": {
+  "titel": "Schlämmprobe",
+  "kurz": "Bestandteile sichtbar machen",
+  "dauer": "5 Minuten, Auswertung nach 1 Stunde",
+  "bs": [
+   {
+    "typ": "ueberschrift",
+    "text": "Schlämmprobe",
+    "stufe": "1",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "Welche Bestandteile in deinem Boden vorhanden sind, kannst du mit einer Schlämmprobe sichtbar machen.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "kasten",
+    "titel": "Das brauchst du",
+    "text": "• Standzylinder (am besten aus Kunststoff, 250 ml)\n• ca. 100 ml Erde\n• Wasser zum Auffüllen des Zylinders",
+    "stil": "info",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "**So gehst du vor:** Fülle so viel frische Erde vom Beet in den Standzylinder, dass er knapp bis zur Hälfte gefüllt ist (ca. 100 ml). Fülle den Zylinder bis kurz unterhalb des oberen Randes mit Wasser auf.\nHalte den Zylinder so zwischen deinen Handflächen, dass er oben gut verschlossen ist und beim Schütteln nichts herauslaufen kann. Schüttle den Zylinder eine Minute lang gut durch und wende ihn dabei mehrmals. Stelle ihn nach einer Minute schnell auf eine ebene Unterlage.\nBeobachte, wie sich die Bodenteilchen absetzen, und warte, bis sich alles abgesetzt hat. Ordne die einzelnen Schichten den Korngrößen (Sand, Schluff, Ton) zu und schätze ihre Anteile.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "tabelle",
+    "zellen": [
+     [
+      "Schicht (von oben nach unten)",
+      "Das sehe ich"
+     ],
+     [
+      "Humus- und Pflanzenteile (schwimmend)",
+      ""
+     ],
+     [
+      "Wasserüberstand",
+      ""
+     ],
+     [
+      "tonige Schicht",
+      ""
+     ],
+     [
+      "Schluff",
+      ""
+     ],
+     [
+      "Sand",
+      ""
+     ]
+    ],
+    "kopf": true,
+    "zh": 10,
+    "align": "links"
+   },
+   {
+    "typ": "linien",
+    "z": 2,
+    "lin": "",
+    "modus": "leer",
+    "text": ""
+   }
+  ]
+ },
+ "1.3": {
+  "titel": "Bodenwassergehalt",
+  "kurz": "Optische Prüfung und Gießprobe",
+  "dauer": "ca. 5 Minuten",
+  "bs": [
+   {
+    "typ": "ueberschrift",
+    "text": "Bodenwassergehalt: Optische Prüfung und Gießprobe",
+    "stufe": "1",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "Mit einer einfachen Methode kannst du feststellen, ob der Boden noch genügend Wasser enthält, um Pflanzen gut zu versorgen.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "kasten",
+    "titel": "Das brauchst du",
+    "text": "• Pflanzschaufel\n• Zwei Bodenproben: eine von der Oberfläche und eine aus 15 cm Tiefe\n• Spritzflasche mit Leitungswasser",
+    "stil": "info",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "**So gehst du vor:**\n1. Zerdrücke einen größeren Bodenkrümel zwischen den Fingern.\n2. Forme aus dem Boden eine Kugel zwischen den Händen.\n3. Feuchte deine Bodenprobe an.\nDie Zeile in der Tabelle, die deinen Boden am besten beschreibt, zeigt in der rechten Spalte den aktuellen Bodenwassergehalt an.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "tabelle",
+    "zellen": [
+     [
+      "Zerdrücken",
+      "Formen",
+      "Anfeuchten",
+      "Bodenwassergehalt"
+     ],
+     [
+      "zerbricht, staubt",
+      "hält nicht zusammen",
+      "wird deutlich dunkler",
+      "dürr"
+     ],
+     [
+      "zerfällt, staubt nicht",
+      "hält nicht zusammen",
+      "wird etwas dunkler",
+      "trocken"
+     ],
+     [
+      "zerfällt, staubt nicht",
+      "hält zusammen",
+      "keine Farbänderung",
+      "frisch"
+     ],
+     [
+      "haftet an den Fingern",
+      "Wasseraustritt beim Formen",
+      "keine Farbänderung",
+      "feucht"
+     ],
+     [
+      "tropft",
+      "zerfließt",
+      "keine Farbänderung",
+      "nass"
+     ]
+    ],
+    "kopf": true,
+    "zh": 8,
+    "align": "links"
+   },
+   {
+    "typ": "kasten",
+    "titel": "Auswertung",
+    "text": "In einem feuchten bis trockenen Boden ist noch Wasser vorhanden, das die Pflanzen aufnehmen können. Gießen solltest du einen trockenen bzw. dürren Boden. Einen frischen bis nassen Boden sollte man nicht gießen.\nVergleiche die Messung an der Oberfläche und in 15 cm Tiefe: Oft ist der Boden oben schon trocken, während in 15 cm Tiefe noch genügend Wasser vorhanden ist. Umgekehrt kann ein frisch gegossener Boden oben genügend Wasser anzeigen, die gegossene Menge reicht aber nicht für die tieferen Schichten.",
+    "stil": "tipp",
+    "align": "links"
+   },
+   {
+    "typ": "tabelle",
+    "zellen": [
+     [
+      "",
+      "Oberfläche",
+      "15 cm Tiefe"
+     ],
+     [
+      "Bodenwassergehalt",
+      "",
+      ""
+     ],
+     [
+      "Gießen?",
+      "",
+      ""
+     ]
+    ],
+    "kopf": true,
+    "zh": 10,
+    "align": "links"
+   }
+  ]
+ },
+ "1.4": {
+  "titel": "Humusgehalt und Humusform",
+  "kurz": "Humus an der Bodenfarbe abschätzen",
+  "dauer": "ca. 10 Minuten",
+  "bs": [
+   {
+    "typ": "ueberschrift",
+    "text": "Humusgehalt und Humusform",
+    "stufe": "1",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "Humus ist ein wichtiger Bestandteil des Bodens für das Pflanzenwachstum. Wie viel Humus ein Boden enthält und wie stark er zersetzt ist, kannst du an der Bodenfarbe gut abschätzen.\nSand- und Lehmböden wirken oft grau. Hier verrät die Dunkelfärbung, wie viel Humus vorhanden ist. Im Garten sind die Böden häufig bräunlich gefärbt, da Kompost zugegeben wird. Hier kannst du an der Färbung abschätzen, wie stark der Humus zersetzt ist.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "tabelle",
+    "zellen": [
+     [
+      "Humusform",
+      "Zersetzungsgrad",
+      "Farbe"
+     ],
+     [
+      "Rohhumus",
+      "unzersetzt",
+      "eher braun"
+     ],
+     [
+      "Moder",
+      "unvollständig, faserig",
+      ""
+     ],
+     [
+      "Mull",
+      "vollständig",
+      "schwarz"
+     ]
+    ],
+    "kopf": true,
+    "zh": 9,
+    "align": "links"
+   },
+   {
+    "typ": "kasten",
+    "titel": "Auswertung",
+    "text": "Je dunkler der Boden ist, umso mehr Humus enthält er. Je dunkelbrauner er gefärbt ist, umso reifer ist der Humus und umso günstiger ist er für das Pflanzenwachstum, da er Mineralstoffe und Wasser besonders gut speichern kann und als langfristige Düngung wirkt.",
+    "stil": "tipp",
+    "align": "links"
+   },
+   {
+    "typ": "tabelle",
+    "zellen": [
+     [
+      "Bodenprobe",
+      "Farbe",
+      "Humusgehalt"
+     ],
+     [
+      "1",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      ""
+     ]
+    ],
+    "kopf": true,
+    "zh": 10,
+    "align": "links"
+   }
+  ]
+ },
+ "1.5": {
+  "titel": "Krümelstabilität",
+  "kurz": "Wie stabil sind die Bodenkrümel?",
+  "dauer": "ca. 5 Minuten",
+  "bs": [
+   {
+    "typ": "ueberschrift",
+    "text": "Krümelstabilität",
+    "stufe": "1",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "Ein biologisch aktiver Boden mit vielen Bodenlebewesen entwickelt eine lockere und stabile Struktur mit nicht in Wasser auflösbaren Krümeln und viel Bodenluft. Böden mit nur wenigen Lebewesen neigen dazu, nach einem Regen oberflächlich zu verkrusten und beim Trocknen Risse zu bilden. Solche Böden sind für die Pflanzen schwerer zu durchwurzeln. Mit einem einfachen Test kannst du die Krümelstabilität deines Bodens testen.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "kasten",
+    "titel": "Das brauchst du",
+    "text": "• Eine kleine Menge Boden\n• Einen Löffel\n• Einen weißen Teller\n• Etwas Wasser",
+    "stil": "info",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "**So gehst du vor:** Gib einige wenige Bodenkrümel, die du vorsichtig mit der Löffelspitze aufgenommen hast, auf den Teller. Fülle etwas Wasser langsam in den Teller und beobachte, was passiert.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "tabelle",
+    "zellen": [
+     [
+      "Das beobachtest du",
+      "Das bedeutet"
+     ],
+     [
+      "Die Krümel zerfallen völlig, das Wasser trübt sich",
+      "sehr geringe Krümelstabilität"
+     ],
+     [
+      "Die Krümel zerfallen teilweise, das Wasser trübt sich",
+      "geringe Krümelstabilität"
+     ],
+     [
+      "Kleine und große Bruchstücke, kaum Trübung",
+      "mittlere Krümelstabilität"
+     ],
+     [
+      "Überwiegend große Bruchstücke, keine Trübung",
+      "große Krümelstabilität"
+     ],
+     [
+      "Keinerlei Zerfall, nur große Bruchstücke",
+      "sehr große Krümelstabilität"
+     ]
+    ],
+    "kopf": true,
+    "zh": 9,
+    "align": "links"
+   },
+   {
+    "typ": "linien",
+    "z": 2,
+    "lin": "",
+    "modus": "leer",
+    "text": ""
+   }
+  ]
+ },
+ "1.16": {
+  "titel": "Biologisch abbaubar?",
+  "kurz": "Kompostierbarkeit testen",
+  "dauer": "Langzeitversuch, 2 Wochen bis ein Vierteljahr",
+  "bs": [
+   {
+    "typ": "ueberschrift",
+    "text": "Biologisch abbaubar?",
+    "stufe": "1",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "Eigentlich erstaunlich: Wir bringen unterschiedlichste Abfälle auf den Kompost und am Ende wird Erde daraus. Manche Stoffe sind jedoch nicht kompostierbar. Das liegt an ihrer biologischen Abbaubarkeit. Welche Materialien durch Lebewesen im Kompost abgebaut werden können und welche nicht, kannst du mit diesem Experiment erkunden.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "kasten",
+    "titel": "Das brauchst du",
+    "text": "• Verschiedene Ausgangsmaterialien, z. B. Laubblätter, Holzspäne, Papier, Baumwolle, Viskose, Wollstoff, Seide, Jute, Zellophan, Kunststofffolie aus Stärke, Latexfolie, Polyethylen- (PE) und Polypropylenfolie (PP) – alles in möglichst dünner Schicht\n• Ein feines Kompost- oder Bodensieb (2 mm Maschenweite)\n• Eimer mit Komposterde\n• Spritzflasche mit Wasser\n• Kunststoff- oder Glaspetrischalen",
+    "stil": "info",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "**So gehst du vor:** Siebe den Kompost fein durch und fülle damit jede untere Petrischalenhälfte ca. 5 mm hoch. Befeuchte den Kompost so, dass die Oberfläche glänzt, aber noch kein freies Wasser übersteht.\nSchneide von deinen Materialien Teststreifen von ca. 1,5 × 5 cm. Lege sie kreuzweise in die Petrischalen und decke diese mit den Deckelhälften ab.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "tabelle",
+    "zellen": [
+     [
+      "Material",
+      "Tag 1",
+      "Tag 7",
+      "Tag 14",
+      "Tag 21",
+      "abbaubar?"
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ],
+    "kopf": true,
+    "zh": 10,
+    "align": "links"
+   },
+   {
+    "typ": "kasten",
+    "titel": "Das beobachtest du",
+    "text": "• Verfärbung, Veränderung, Verflüssigung, Auflösung\n• Welche Unterschiede kannst du bei den Materialien feststellen?\n• Woraus bestehen die Materialien?\n• Welche sind biologisch abbaubar, welche nicht?",
+    "stil": "tipp",
+    "align": "links"
+   },
+   {
+    "typ": "linien",
+    "z": 3,
+    "lin": "",
+    "modus": "leer",
+    "text": ""
+   }
+  ]
+ },
+ "1.17": {
+  "titel": "Was machen Asseln im Kompost?",
+  "kurz": "Detritusfresser erkunden",
+  "dauer": "Langzeitversuch, ca. 2–3 Wochen",
+  "bs": [
+   {
+    "typ": "ueberschrift",
+    "text": "Was machen Asseln im Kompost?",
+    "stufe": "1",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "Nachdem der Kompost seine heiße Phase beendet hat, besiedelt er sich mit vielen Tieren. Wie leben diese Tiere dort? Welche Bedeutung haben sie im Kompost? Am Beispiel der Asseln kannst du erkunden, wovon sie sich ernähren und welchen Einfluss sie auf die Entstehung von Komposterde haben.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "kasten",
+    "titel": "Das brauchst du",
+    "text": "• Ein feines Kompost- oder Bodensieb (2 mm Maschenweite)\n• Topf mit Komposterde\n• Spritzflasche mit Wasser\n• 4 Kunststoff- oder Glaspetrischalen, ersatzweise verschließbare Frischkäsedosen\n• 4 braune, noch nicht zersetzte (Herbst-)Blätter\n• Ca. 10 Asseln",
+    "stil": "info",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "**So gehst du vor:** Siebe den Kompost fein durch und fülle damit jede untere Petrischalenhälfte ca. 5 mm hoch. Befeuchte ihn so, dass die Oberfläche glänzt, aber noch kein freies Wasser übersteht. Gib in jede Schale ein Blatt; es sollte glatt auf dem feuchten Kompost aufliegen.\nGib in zwei der Schalen je 5 Asseln. Die beiden anderen bleiben ohne Asseln und dienen als Kontrolle. Decke alle Schalen ab.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "tabelle",
+    "zellen": [
+     [
+      "",
+      "Mit Asseln",
+      "Ohne Asseln (Kontrolle)"
+     ],
+     [
+      "Nach 1 Woche",
+      "",
+      ""
+     ],
+     [
+      "Nach 2 Wochen",
+      "",
+      ""
+     ],
+     [
+      "Nach 3 Wochen",
+      "",
+      ""
+     ]
+    ],
+    "kopf": true,
+    "zh": 10,
+    "align": "links"
+   },
+   {
+    "typ": "kasten",
+    "titel": "Das fragst du dich",
+    "text": "• Kontrolliere in den nächsten Tagen die Veränderung der Blätter. Gibt es Unterschiede in den Ansätzen mit und ohne Asseln?\n• Was kannst du aus deinen Beobachtungen im Hinblick auf die Tätigkeit der Asseln schließen?",
+    "stil": "tipp",
+    "align": "links"
+   },
+   {
+    "typ": "kasten",
+    "titel": "Variante",
+    "text": "Biete den Asseln in den Petrischalen ausgeschnittene Streifen unterschiedlicher Blätter an (z. B. Buche, Birke, Hainbuche, Eiche, Walnussbaum). Welche Blätter werden gern angenommen, welche nicht?",
+    "stil": "info",
+    "align": "links"
+   },
+   {
+    "typ": "linien",
+    "z": 3,
+    "lin": "",
+    "modus": "leer",
+    "text": ""
+   }
+  ]
+ },
+ "1.18": {
+  "titel": "Recyclingspezialisten bei der Arbeit",
+  "kurz": "Regenwurmküvette",
+  "dauer": "Bau und Beobachtung über mehrere Tage",
+  "bs": [
+   {
+    "typ": "ueberschrift",
+    "text": "Recyclingspezialisten bei der Arbeit",
+    "stufe": "1",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "Regenwürmer lockern den Boden und verarbeiten pflanzliche Abfälle. Wusstest du, dass es verschiedene Regenwürmer gibt? In „Regenwurmküvetten“ kannst du ihre Lebensweise beobachten.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "kasten",
+    "titel": "Das brauchst du",
+    "text": "• 4 Holzleisten 2 × 2 cm, 25 cm lang, und 2 Holzleisten 2 × 2 cm, 21 cm lang\n• Holzbohrer 3 mm und 5 mm zum Vorbohren\n• 4 Holzschrauben 4 × 50 mm\n• 4 Plexiglasscheiben 25 × 25 cm\n• 4 Einmachgummis\n• Kleine Eimer mit halb verrottetem Kompost, mit Gartenerde vom Beet und mit Sand\n• 10 Dungwürmer (Eisenia foetida): kleine, rötliche Regenwürmer mit gelblichen Segmentgrenzen\n• 10 Tauwürmer (Lumbricus terrestris), z. B. aus dem Anglergeschäft\n• Schwarzer Tonkarton, Tesafilm\n• Zwei Blumenuntersetzer, ca. 30 cm",
+    "stil": "info",
+    "align": "links"
+   },
+   {
+    "typ": "text",
+    "text": "**So gehst du vor:** Setze aus je zwei 25 cm langen Leisten (Seitenteile) und je einer 21 cm langen Leiste (zwischen die längeren gesetzt) einen Rahmen zusammen und schraube die Leisten zusammen, sodass zwei 25 × 25 cm große, oben offene Rahmen entstehen. Spanne auf beide Seiten mit den Einmachgummis je eine Plexiglasscheibe.\nIn eine Küvette kommt halb verrottetes, gemischtes Kompostmaterial in ca. 5 cm hoher Schicht, leicht angedrückt. Darauf kommt eine ca. 1 cm hohe Sandschicht, dann wieder Kompostmaterial und so weiter, bis die Küvette ca. 5 cm unter dem oberen Rand gefüllt ist.\nDie andere Küvette wird entsprechend gefüllt, aber mit Gartenerde statt Kompost. Auf die Gartenerde kommen welke, angefeuchtete Blätter.\nIn die Küvette mit Gartenerde setzt du die Tauwürmer, in die mit Kompost die Dungwürmer. Hülle beide mit schwarzer Pappe ein und stelle sie an einen schattigen Ort.\nAlle zwei bis vier Tage kannst du beobachten, wo die Würmer sind, ob und wo sie Gänge gegraben haben und wie die Erd- und Sandschichten vermischt werden. Befeuchte den Inhalt ab und zu und lege beim Ansatz mit den Tauwürmern Blätter nach, wenn diese verarbeitet sind.",
+    "align": "links",
+    "gr": "normal",
+    "zeilenNr": false
+   },
+   {
+    "typ": "tabelle",
+    "zellen": [
+     [
+      "Tag",
+      "Tauwürmer (Gartenerde)",
+      "Dungwürmer (Kompost)"
+     ],
+     [
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      ""
+     ]
+    ],
+    "kopf": true,
+    "zh": 10,
+    "align": "links"
+   },
+   {
+    "typ": "linien",
+    "z": 3,
+    "lin": "",
+    "modus": "leer",
+    "text": ""
+   }
+  ]
+ }
+}
