@@ -1269,6 +1269,28 @@ baustein("rechentabelle", {
   },
 });
 
+/* Word: Tabellen als echte Word-Tabellen (bearbeitbar, Zeilen und Spalten lassen sich ändern) */
+AB.B.rechentabelle.word = (d, c, W) => {
+  if (!d.oben || d.maxL == null) tabGen(d);
+  const erg = (v, o) => d.op === "+" ? v + o : v * o, grau = "EEF1F4";
+  const zelle = (t, o = {}) => ({ inhalt: [W.p(t === "" ? "" : [{ t, b: o.b, farbe: o.farbe }], { align: "mitte" })], fill: o.fill });
+  const breit = Math.max(...[...d.oben, ...d.links, erg(Math.max(...d.links), Math.max(...d.oben))].map(v => zahl(v).length)), k = Math.max(14, breit * 2.6 + 6);
+  const zeilen = [[zelle(d.op, { b: true, fill: grau }), ...d.oben.map(v => zelle(zahl(v), { b: true, fill: grau }))],
+    ...d.links.map(v => [zelle(zahl(v), { b: true, fill: grau }), ...d.oben.map(o => zelle(c.loes ? zahl(erg(v, o)) : "", { farbe: L }))])];
+  return [W.tab(zeilen, { rahmen: true, mitte: true, breite: Math.min(c.w, k * (d.oben.length + 1)), zeilenH: Math.max(9, c.size * PT * 2) }), ...W.frage(d)];
+};
+AB.B.hundertertafel.word = (d, c, W) => {
+  if (d.modus === "ausschnitt") return null; // Kreuze aus Feldern bleiben ein Bild
+  if (!d.items) tafelGen(d);
+  const versteckt = new Set(d.modus === "leer" ? [...Array(d.zeilen * d.spalten).keys()] : d.modus === "reihe" ? [] : d.items);
+  const stellen = String(d.start + d.zeilen * d.spalten).length, k = Math.min(c.w / d.spalten, Math.max(9, stellen * 3 + 3), 15);
+  const fs = Math.min(c.size, k * .5 / PT * (stellen > 3 ? .8 : 1)), zeilen = [];
+  for (let r = 0; r < d.zeilen; r++) zeilen.push(Array.from({ length: d.spalten }, (_, s) => {
+    const i = r * d.spalten + s, v = d.start + i, weg = versteckt.has(i);
+    return { inhalt: [W.p(!weg || c.loes ? [{ t: zahl(v), farbe: weg ? L : undefined }] : "", { align: "mitte", size: fs })], fill: d.modus === "reihe" && c.loes && v % (d.reihe || 3) === 0 ? "FBD3CF" : undefined };
+  }));
+  return [W.tab(zeilen, { rahmen: true, mitte: true, breite: k * d.spalten, zeilenH: k }), ...W.frage(d)];
+};
 for (const typ of ["zahlenmauer", "rechendreieck", "zahlenhaus", "hundertertafel", "rechentabelle", "rechenquadrat", "schriftlich", "zahlenstrahl", "stellenwert", "uhr", "geld", "zwanzigerfeld", "punktfeld"]) {
   const def = AB.B[typ], orig = def.render;
   if (!def.f.some(f => f.k === "frage")) { const w = def.f.findIndex(f => f.t === "wuerfel"); def.f.splice(w < 0 ? def.f.length : w, 0, ...AB.FRAGE_FELDER()); }

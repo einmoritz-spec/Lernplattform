@@ -177,7 +177,17 @@ AB.exportWord = async (doc, art) => {
           }
           if (r.kreis) { out.push(new D.TextRun({ text: (o.loes ?? c0.loes) && r.loes ? ` ${r.loes} ` : "   ", font, size, color: hex(FARBE.loes), border: { style: D.BorderStyle.SINGLE, size: 4, color: "2F3A46", space: 1 } })); continue; }
           if (r.t == null) continue;
-          out.push(new D.TextRun({ text: r.t, font: runFont(r.fam), size: r.size ? Math.round(r.size * 2) : size, bold: !!r.b, italics: !!r.i, underline: r.u ? {} : undefined, highlight: r.m ? "yellow" : undefined, color: hex(r.loes != null ? FARBE.loes : r.grau ? FARBE.grau : r.farbe || o.farbe) }));
+          if (W.ov) { // direkt auf dem Blatt formatierte oder geänderte Wörter übernehmen
+            const teile = W.ov.has(r.t.trim()) ? [r.t] : r.t.split(/(\s+)/);
+            for (const p of teile) {
+              if (!p) continue;
+              const v = p.trim() ? W.ovNimm(p.trim()) : null;
+              const tt = v?.t != null ? p.replace(p.trim(), v.t.trim()) : p;
+              out.push(new D.TextRun({ text: tt, font: runFont(r.fam), size: r.size ? Math.round(r.size * 2) : size, bold: !!(v?.b ?? r.b), italics: !!(v?.i ?? r.i), underline: (v?.u || r.u) ? {} : undefined, highlight: (v?.m || r.m) ? "yellow" : undefined, color: hex(v?.farbe || (r.loes != null ? FARBE.loes : r.grau ? FARBE.grau : r.farbe || o.farbe)) }));
+            }
+            continue;
+          }
+          out.push(new D.TextRun({ text: r.t, font: r.font || runFont(r.fam), size: r.size ? Math.round(r.size * 2) : size, bold: !!r.b, italics: !!r.i, underline: r.u ? {} : undefined, highlight: r.m ? "yellow" : undefined, color: hex(r.loes != null ? FARBE.loes : r.grau ? FARBE.grau : r.farbe || o.farbe) }));
         }
         return out;
       },
@@ -195,13 +205,15 @@ AB.exportWord = async (doc, art) => {
         });
       },
       tab(zeilen, o = {}) {
-        const sp = Math.max(...zeilen.map(z => z.length)), breite = o.breite || cw, colW = TW(breite / sp);
+        const sp = Math.max(...zeilen.map(z => z.length)), breite = o.breite || cw;
+        const spW = (o.spalten || Array(sp).fill(breite / sp)).map(TW);
         const rand = o.rahmen ? { style: D.BorderStyle.SINGLE, size: 4, color: "2F3A46" } : { style: D.BorderStyle.NONE, size: 0, color: "FFFFFF" };
+        const hell = { style: D.BorderStyle.SINGLE, size: 2, color: "DDE2E7" };
         return new D.Table({
-          width: { size: TW(breite), type: D.WidthType.DXA }, columnWidths: Array(sp).fill(colW), layout: D.TableLayoutType.FIXED,
-          borders: { top: rand, bottom: rand, left: rand, right: rand, insideHorizontal: rand, insideVertical: rand },
+          width: { size: spW.reduce((a, b) => a + b, 0), type: D.WidthType.DXA }, columnWidths: spW, layout: D.TableLayoutType.FIXED, alignment: o.mitte ? D.AlignmentType.CENTER : undefined,
+          borders: o.linien ? { top: rand, bottom: hell, left: rand, right: rand, insideHorizontal: hell, insideVertical: rand } : { top: rand, bottom: rand, left: rand, right: rand, insideHorizontal: rand, insideVertical: rand },
           rows: zeilen.map(z => new D.TableRow({ cantSplit: true, height: o.zeilenH ? { value: TW(o.zeilenH), rule: D.HeightRule.ATLEAST } : undefined,
-            children: z.map(zelle => new D.TableCell({ width: { size: colW, type: D.WidthType.DXA }, verticalAlign: D.VerticalAlign.CENTER, shading: zelle.fill ? { type: D.ShadingType.CLEAR, fill: zelle.fill, color: "auto" } : undefined,
+            children: z.map((zelle, si) => new D.TableCell({ width: { size: spW[si], type: D.WidthType.DXA }, verticalAlign: D.VerticalAlign.CENTER, shading: zelle.fill ? { type: D.ShadingType.CLEAR, fill: zelle.fill, color: "auto" } : undefined,
               margins: { top: 40, bottom: 40, left: 80, right: 80 }, children: zelle.inhalt?.length ? zelle.inhalt : [new D.Paragraph("")] })) })),
         });
       },
@@ -210,6 +222,8 @@ AB.exportWord = async (doc, art) => {
         return new D.Table({ width: { size: TW(o.breite || cw), type: D.WidthType.DXA }, columnWidths: [TW(o.breite || cw)], borders: { top: r, bottom: r, left: r, right: r, insideHorizontal: r, insideVertical: r },
           rows: [new D.TableRow({ cantSplit: true, children: [new D.TableCell({ width: { size: TW(o.breite || cw), type: D.WidthType.DXA }, shading: o.fill && o.fill !== "none" ? { type: D.ShadingType.CLEAR, fill: hex(o.fill), color: "auto" } : undefined, margins: { top: 120, bottom: 120, left: 160, right: 160 }, children: kinder })] })] });
       },
+      /* Forscherfrage unter dem Baustein */
+      frage(d) { return d.frage ? [W.p(d.frageText || "Was fällt dir auf? Beschreibe und begründe.", { vor: 4 }), ...Array.from({ length: d.fz ?? 2 }, () => W.p("_".repeat(60), { farbe: "#9AA3AD" }))] : []; },
       leer: h => new D.Paragraph({ spacing: { before: 0, after: 0, line: Math.max(20, TW(h)), lineRule: D.LineRuleType.EXACT }, children: [] }),
       /* Grafik als Bild, Texte als bearbeitbare Textfelder darüber (texte: aus textAuszug, dy: Versatz des Ausschnitts) */
       async bildMitText(inhalt, w, h, texte, dy = 0) {
@@ -287,7 +301,17 @@ AB.exportWord = async (doc, art) => {
       }
       // mit Lesehilfe als Bild, damit Bögen und Farben auch in Word erhalten bleiben
       // direkt auf dem Blatt geänderte Texte: als Bild, damit die Änderungen sicher übernommen werden
-      if (def.word && !AB.lesehilfeVon?.(doc, b) && !direkt) out.push(...await def.word(b, c, W));
+      let nativ = null;
+      if (def.word && !AB.lesehilfeVon?.(doc, b)) {
+        // direkt geänderte Wörter: nach ihrem ursprünglichen Text zuordnen
+        if (direkt) {
+          W.ov = new Map();
+          for (const [, v] of Object.entries(b.tx).sort((x, y) => x[0] - y[0])) { if (!v.o?.trim()) continue; const k = v.o.trim(); if (!W.ov.has(k)) W.ov.set(k, []); W.ov.get(k).push(v); }
+          W.ovNimm = k => { const l = W.ov.get(k); return !l ? null : l.length > 1 ? l.shift() : l[0]; };
+        }
+        try { nativ = await def.word(b, c, W); } finally { W.ov = null; }
+      }
+      if (nativ) out.push(...nativ);
       else {
         AB.txStart(b, def); let r;
         try { r = AB.mitLesehilfe(AB.lesehilfeVon?.(doc, b), () => def.render(b, c)); } finally { AB.txEnde(); }
