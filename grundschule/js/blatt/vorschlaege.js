@@ -211,5 +211,18 @@ function vorschauSvg(b, doc) {
     SPEZIAL[k] = [...(SPEZIAL[k] || []), ...ids.map(id => ["material", { blatt: id }, (NAME(id) || [])[2] ? "Material: " + NAME(id)[2] : "Materialblatt"])];
   }
 }
+/* Textaufgaben (Duden) als echte Bausteine auf den Themenseiten */
+{
+  const TK = {
+    "mathe/sachaufgaben": ["Lösungshilfen", "Zahlenrätsel und Anzahlen", "Vermischte Aufgaben", "Abschlusstest"],
+    "mathe/geld": ["Geld"], "mathe/laengen": ["Längen"], "mathe/gewichte": ["Gewichte"],
+    "mathe/hohlmasse": ["Rauminhalte"], "mathe/zeit-uhr": ["Zeit"],
+    "mathe/schriftliche-multiplikation": ["Zahlenrätsel und Anzahlen", "Geld"], "mathe/schriftliche-division": ["Zahlenrätsel und Anzahlen", "Geld"],
+  };
+  for (const [k, kap] of Object.entries(TK)) {
+    const l = (AB.TEXTAUFGABEN || []).filter(t => kap.includes(t[1])).map(t => ["textaufgabe", { aufgabe: t[0] }, "Textaufgabe: " + t[2]]);
+    SPEZIAL[k] = [...l, ...(SPEZIAL[k] || [])];
+  }
+}
 Object.assign(AB, { vorschlaege, vorschlagBaustein, vorschauSvg });
 })();
