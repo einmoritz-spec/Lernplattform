@@ -63,7 +63,7 @@ let app = null, doc = null, wahl = null, wahlFrei = null, zeigeLoes = false, get
 let L = null, k = 3.2;
 const hist = new Map();
 let letzterPush = 0, renderGeplant = false, tastenAn = false;
-const bibOffen = new Set(lsGet("abBibOffen2", []).slice(0, 1));
+const bibOffen = new Set(lsGet("abBibZuletzt", [])); // nur die zuletzt genutzte Kategorie (mit Oberkategorien) bleibt offen
 let bibZu = lsGet("abBibZu", false), eigZu = lsGet("abEigZu", false);
 /* Menüband: aktiver Reiter, Datei-Ansicht, Zoom (0 = Seitenbreite) */
 let reiter = lsGet("abReiter", "start"), kontextReiter = false, dateiSeite = null, zoom = lsGet("abZoom", 0);
@@ -133,7 +133,7 @@ function neuerBaustein(typ) {
 function bibKatSync() { $$("#abBib .ab-kat").forEach(k => k.classList.toggle("offen", bibOffen.has(k.dataset.kat))); const s = $("#abBibSuche"); if (s?.value) { s.value = ""; s.oninput?.({ target: s }); } $("#abBib .ab-bib-liste")?.scrollTo(0, 0); }
 function ausInfo(info) {
   // zuletzt genutzte Kategorie beim nächsten Öffnen aufgeklappt lassen, alle anderen zu
-  if (info.el) { const kats = []; let k = info.el.closest(".ab-kat"); while (k) { kats.push(k.dataset.kat); k = k.parentElement.closest(".ab-kat"); } if (kats.length) { bibOffen.clear(); kats.forEach(x => bibOffen.add(x)); lsSet("abBibOffen2", kats); } }
+  if (info.el) { const kats = []; let k = info.el.closest(".ab-kat"); while (k) { kats.push(k.dataset.kat); k = k.parentElement.closest(".ab-kat"); } if (kats.length) { bibOffen.clear(); kats.forEach(x => bibOffen.add(x)); lsSet("abBibZuletzt", kats); } }
   if (info.preset) { const pb = presetBaustein(info.preset); if (pb) return pb; }
   const e = info.eigen && ABSpeicher.eigene("baustein").find(x => x.id === info.eigen);
   if (!e) return neuerBaustein(info.neu);
@@ -145,7 +145,7 @@ async function bausteinMerken(id) {
   const daten = JSON.parse(JSON.stringify(b)); delete daten.id; delete daten.nz; delete daten.ref;
   const name = (def?.name || "Baustein") + (anw ? " – " + (anw.length > 34 ? anw.slice(0, 32) + "…" : anw) : "");
   await ABSpeicher.eigenesSpeichern({ art: "baustein", name, typ: b.typ, daten });
-  bibOffen.add("eigene"); lsSet("abBibOffen2", [...bibOffen]); baueBib(); meldung("Unter „Meine Bausteine“ gespeichert");
+  bibOffen.add("eigene"); baueBib(); meldung("Unter „Meine Bausteine“ gespeichert");
 }
 async function blattAlsVorlage() {
   const daten = JSON.parse(JSON.stringify(doc)); for (const k of ["id", "erstellt", "geaendert", "geoeffnet", "quelle"]) delete daten[k]; delete daten.s.ordner;
@@ -545,7 +545,9 @@ function bandAktion(a, el) {
   }
   else if (a.startsWith("kat:")) {
     const k = a.slice(4), n = KAT.find(x => x[0] === k)?.[1] || "";
-    katPopup(el, [[n, Object.values(B).filter(d => d.kat === k && !d.versteckt).map(d => [d.typ, d.name])]], "", typ => einfuegen(neuerBaustein(typ)), { flach: true, links: true });
+    const ds = Object.values(B).filter(d => d.kat === k && !d.versteckt), gr = unterGruppen(k, ds);
+    if (gr) katPopup(el, gr.map(([g, el]) => [g, el.map(d => [d.typ, d.name])]), "", typ => einfuegen(neuerBaustein(typ)), { links: true });
+    else katPopup(el, [[n, ds.map(d => [d.typ, d.name])]], "", typ => einfuegen(neuerBaustein(typ)), { flach: true, links: true });
   }
   else if (a === "fassungen") {
     const mit = doc.bs.filter(b => B[b.typ]?.stufen).length, wahlF = new Set(["leicht", "mittel", "knifflig"]);
@@ -622,6 +624,36 @@ function presetBaustein(id) {
   if (tn && doc && doc.name === "Arbeitsblatt" && (doc.s.titel || "Arbeitsblatt") === "Arbeitsblatt") { doc.name = tn; doc.s.titel = tn; }
   const b = neuerBaustein(e.typ); Object.assign(b, JSON.parse(JSON.stringify(e.d || {}))); if (B[e.typ].gen) B[e.typ].gen(b); return b;
 }
+/* Unterthemen je Fach (Kompetenzbereiche nach den Bildungsstandards bzw. Lehrplänen); nicht Zugeordnetes landet unter „Weitere“ */
+const UNTER = {
+  mathe: [
+    ["Zahlen", ["zahlenstrahl", "hundertertafel", "zwanzigerfeld", "stellenwert", "ziffernkarten", "werbinich", "bruchteile"]],
+    ["Rechnen", ["paeckchen", "rechenstrich", "rechentabelle", "schriftlich"]],
+    ["Rechenformate", ["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "malplushaus", "zauberdreieck", "zauberquadrat", "rechenschlange", "zahlengitter", "zahlenkette"]],
+    ["Muster und Strukturen", ["muster"]],
+    ["Raum und Form", ["punktfeld", "geobrett", "wuerfelbau", "wuerfelnetz", "ansichten", "wege"]],
+    ["Größen und Messen", ["uhr", "geld", "groessen", "sachaufgabe"]],
+    ["Daten und Zufall", ["daten", "zufall"]],
+  ],
+  deutsch: [
+    ["Lesen und Schreiben lernen", ["anlaut", "silben", "reime", "buchstabensalat"]],
+    ["Lesen", ["lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen"]],
+    ["Texte schreiben", ["schreibplan", "bildergeschichte"]],
+    ["Rechtschreiben", ["rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat"]],
+    ["Sprache untersuchen", ["wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld"]],
+  ],
+};
+function unterGruppen(k, ds) {
+  const U = UNTER[k]; if (!U) return null;
+  const rest = new Set(ds), gr = U.map(([n, ts]) => [n, ts.map(t => ds.find(d => d.typ === t)).filter(d => d && rest.delete(d))]).filter(g => g[1].length);
+  if (rest.size) gr.push(["Weitere", [...rest]]);
+  return gr;
+}
+const bibEl = d => `<button class="ab-bib-el" data-typ="${d.typ}" data-such="${esc((d.name + " " + (d.such || "")).toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg>${esc(d.name)}</button>`;
+function katInhalt(k, ds) {
+  const gr = unterGruppen(k, ds); if (!gr) return ds.map(bibEl).join("");
+  return gr.map(([n, el]) => { const id = k + "/" + n; return `<div class="ab-kat ab-unterkat ${bibOffen.has(id) ? "offen" : ""}" data-kat="${esc(id)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(n)}<span>${el.length}</span></button><div class="ab-kat-inhalt">${el.map(bibEl).join("")}</div></div>`; }).join("");
+}
 function themenBib() {
   return [...themenFaecher()].map(([fk, f]) => {
     const n = f.themen.reduce((a, t) => a + t.eintraege.length, 0);
@@ -635,7 +667,7 @@ function baueBib() {
     <button class="ab-aufklapp" data-tip="Bausteine">${IC.rechts}</button>
     <div class="ab-bib-liste">${(() => { const eg = ABSpeicher.eigene("baustein"); return eg.length ? `<div class="ab-kat ab-kat-eigen ${bibOffen.has("eigene") ? "offen" : ""}" data-kat="eigene"><button class="ab-kat-kopf">${IC.pfeil}Meine Bausteine<span>${eg.length}</span></button>
       <div class="ab-kat-inhalt">${eg.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${B[e.typ]?.ic || "M5 5h14v14H5z"}"/></svg><span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div></div>` : ""; })()}${gruppen.map(([k, n, ds]) => `<div class="ab-kat ${bibOffen.has(k) ? "offen" : ""}" data-kat="${k}"><button class="ab-kat-kopf">${IC.pfeil}${esc(n)}<span>${ds.length}</span></button>
-      <div class="ab-kat-inhalt">${ds.map(d => `<button class="ab-bib-el" data-typ="${d.typ}" data-such="${esc((d.name + " " + (d.such || "")).toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg>${esc(d.name)}</button>`).join("")}</div></div>${k === "sache" ? themenBib() : ""}`).join("")}</div>`;
+      <div class="ab-kat-inhalt">${katInhalt(k, ds)}</div></div>${k === "sache" ? themenBib() : ""}`).join("")}</div>`;
   $("#abBibSuche").oninput = e => {
     const q = e.target.value.trim().toLowerCase();
     $$(".ab-bib-el", bib).forEach(el => el.hidden = q && !el.dataset.such.includes(q));
@@ -645,7 +677,7 @@ function baueBib() {
   bib.onclick = e => {
     if (Date.now() - geistKlick < 600) return; // nachlaufender Klick nach dem Einfügen per Finger
     const kk = e.target.closest(".ab-kat-kopf");
-    if (kk) { const kat = kk.parentElement; kat.classList.toggle("offen"); kat.classList.contains("offen") ? bibOffen.add(kat.dataset.kat) : bibOffen.delete(kat.dataset.kat); lsSet("abBibOffen2", [...bibOffen]); return; }
+    if (kk) { const kat = kk.parentElement; kat.classList.toggle("offen"); kat.classList.contains("offen") ? bibOffen.add(kat.dataset.kat) : bibOffen.delete(kat.dataset.kat); return; }
     if (e.target.closest(".ab-zuklapp, .ab-aufklapp")) bibUmschalten();
     const w = e.target.closest("[data-eigenweg]");
     if (w) { const eg = ABSpeicher.eigene().find(x => x.id === w.dataset.eigenweg); if (eg && confirm(`„${eg.name}“ aus „Meine Bausteine“ entfernen?`)) ABSpeicher.eigenesLoeschen(eg.id).then(baueBib); }
