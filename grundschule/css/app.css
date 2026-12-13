@@ -173,7 +173,7 @@ body.kopf-weg .thema-kopf{top:0}
 .notiz textarea{width:100%;min-height:90px;border:1px solid var(--linie);border-radius:12px;padding:12px 14px;font:15px/1.5 Nunito;background:#fffdf6;resize:vertical}
 
 .mit-leiste{display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px;padding:8px 40px 100px 16px;max-width:1640px;transition:grid-template-columns .2s}
-.mit-leiste.zu{grid-template-columns:18px minmax(0,1fr)}
+.mit-leiste.zu{grid-template-columns:20px minmax(0,1fr)}
 .seitenleiste{--lt:88px;position:sticky;top:calc(var(--kopf) + var(--unter) + var(--lt));align-self:start;max-height:calc(100vh - var(--kopf) - var(--unter) - var(--lt) - 14px);overflow:auto;font-size:14.5px}
 body.kopf-weg .seitenleiste{top:var(--lt);max-height:calc(100vh - var(--lt) - 14px)}
 .seitenleiste .eintrag{display:block;padding:6px 12px;border-radius:9px;color:var(--grau);text-decoration:none;font-weight:700;line-height:1.3}
@@ -184,11 +184,11 @@ body.kopf-weg .seitenleiste{top:var(--lt);max-height:calc(100vh - var(--lt) - 14
 .seitenleiste .unter a:hover{color:var(--grau)}
 .seitenleiste .erste{display:flex;align-items:center}
 .seitenleiste .erste .eintrag{flex:1}
-.einklapp{width:22px;height:28px;display:grid;place-items:center;color:var(--hell);border-radius:6px;flex:none}
+.einklapp{width:28px;height:30px;display:grid;place-items:center;color:var(--grau);border-radius:8px;flex:none;margin-left:4px}
 .einklapp:hover{color:var(--tinte);background:var(--flaeche)}
-.einklapp svg{width:16px;height:16px}
+.einklapp svg{width:19px;height:19px;stroke-width:2.4}
 .mit-leiste.zu .seitenleiste>*:not(.aufklapp){display:none}
-.aufklapp{display:none}
+.aufklapp{display:none;width:20px!important;margin:0!important}
 .mit-leiste.zu .aufklapp{display:grid}
 
 .inhalt{min-width:0}
