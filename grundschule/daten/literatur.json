@@ -1,0 +1,32 @@
+[
+  {
+    "id": "lkb",
+    "kurz": "Handbuch",
+    "titel": "Schulgärten anlegen, pflegen, nutzen",
+    "autoren": "Lehnert, H.-J.; Köhler, K.; Benkowitz, D. (Hrsg.)",
+    "verlag": "Ulmer, Stuttgart",
+    "jahr": "2016",
+    "isbn": "978-3-8001-1258-6",
+    "fach": "schulgarten",
+    "seiten": 200,
+    "versatz": -1,
+    "drive": ""
+  },
+  {
+    "id": "lkbm",
+    "kurz": "Materialband",
+    "titel": "Schulgärten anlegen, pflegen, nutzen – Unterrichtsmaterialien",
+    "autoren": "Lehnert, H.-J.; Köhler, K.; Benkowitz, D. (Hrsg.)",
+    "verlag": "Ulmer, Stuttgart",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 106,
+    "versatz": 0,
+    "drive": "",
+    "material": {
+      "1.1": 24, "1.2": 25, "1.3": 26, "1.4": 27, "1.5": 28, "1.6": 29, "1.7": 29, "1.8": 30,
+      "1.16": 38, "1.17": 39, "1.18": 40
+    }
+  }
+]
