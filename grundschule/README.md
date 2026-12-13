@@ -131,3 +131,5 @@ Bereich „Bewertung und Checklisten“ → „Bewertungsbogen“: Buchvorstellu
 ## Praxis Grundschule 4/2025
 
 Heft „Anfangsunterricht“ als Reihe `pg` (`zeitschriften/pg-2025-4.md`, `versatz: -1`). Die 37 Materialblätter (Das bin ich, Zählprinzipien, Schrifterwerb, Ohne Sprache sprechen, Nachhaltig, Zauberhafter Schulstart) liegen als WebP in `bilder/praxis/`, Liste in `js/blatt/material-daten.js`. Im Arbeitsblatt-Tool: Bereich „Materialblätter“ → Baustein „Materialblatt“ (ganze Seite, Breite einstellbar, quer/hoch); außerdem als Vorschläge auf den passenden Themenseiten. Plan: `plan/PRAXIS_GS_PLAN.md`.
+
+Zusätzlich im Materialbereich: Duden „Textaufgaben 4. Klasse“ (Übungsseiten und Lösungen, nach Kapiteln gruppiert, Vorschläge bei Sachaufgaben, Geld, Längen, Gewichte, Hohlmaße, Zeit) und die Meter-Lineal-Vorlage (GG Verlag, bei Längen). Die Reflexionskarten (28 Satzanfänge, nach unterricht2go) sind ein eigener, bearbeitbarer Baustein „Reflexionskarten“ im Bereich „Bewertung und Checklisten“ (Farbe, Kartenzahl, Höhe, Schreiblinien, eigene Satzanfänge).

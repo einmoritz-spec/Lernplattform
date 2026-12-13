@@ -88,7 +88,7 @@ const SPEZIAL = {
   "deutsch/maerchen": [["lesetext", { text: "hase" }]], "deutsch/fabeln-sagen": [["lesetext", { text: "hase" }]],
   "deutsch/erzaehlung-schreiben": [["schreibplan", { art: "wfragen" }], ["bewertung", { thema: "geschichte34", form: "kind" }, "Bewertung Geschichten (Kurs 3/4)"], ["bewertung", { thema: "geschichte12", form: "kind" }, "Bewertung Geschichten (Kurs 1/2)"]], "deutsch/erzaehlen": [["schreibplan", { art: "wfragen" }]],
   "deutsch/kreatives-schreiben": [["schreibplan", { art: "elfchen" }], ["schreibplan", { art: "akrostichon" }, "Akrostichon"], ["bewertung", { thema: "geschichte34", form: "kind" }, "Bewertung Geschichten (Kurs 3/4)"]],
-  "deutsch/vortragen": [["bewertung", { thema: "praesentation", form: "check" }, "Checkliste Präsentation"], ["bewertung", { thema: "praesentation", form: "klasse" }, "Bewertung Präsentation (Klasse)"], ["bewertung", { thema: "plakat", form: "check" }, "Checkliste Plakat"], ["bewertung", { thema: "plakat", form: "klasse" }, "Bewertung Plakat (Klasse)"], ["bewertung", { thema: "gedicht", form: "smiley" }, "Auswertungsbogen Gedichtvortrag"]],
+  "deutsch/vortragen": [["reflexion", {}, "Reflexionskarten"], ["bewertung", { thema: "praesentation", form: "check" }, "Checkliste Präsentation"], ["bewertung", { thema: "praesentation", form: "klasse" }, "Bewertung Präsentation (Klasse)"], ["bewertung", { thema: "plakat", form: "check" }, "Checkliste Plakat"], ["bewertung", { thema: "plakat", form: "klasse" }, "Bewertung Plakat (Klasse)"], ["bewertung", { thema: "gedicht", form: "smiley" }, "Auswertungsbogen Gedichtvortrag"]],
   "deutsch/gedichte": [["schreibplan", { art: "elfchen" }], ["schreibplan", { art: "akrostichon" }, "Akrostichon"], ["bewertung", { thema: "gedicht", form: "check" }, "Checkliste Gedicht aufsagen"], ["bewertung", { thema: "gedicht", form: "klasse" }, "Bewertung Gedicht (Klasse)"]],
   "deutsch/brief": [["schreibplan", { art: "brief" }]], "deutsch/schreibprozess": [["schreibplan", { art: "textlupe" }, "Textlupe"], ["bewertung", { thema: "geschichte34", form: "kind" }, "Bewertung Geschichten (Kurs 3/4)"]],
   // Sachunterricht und Schulgarten
@@ -112,7 +112,7 @@ const SPEZIAL = {
   "sachunterricht/ernaehrung": [["daten", { thema: "obst", modus: "diagramm" }, "Lieblingsobst"]],
   "sachunterricht/klassengemeinschaft": [["lesetext", { text: "neu" }], ["steckbrief", { art: "ich" }]],
   "sachunterricht/vielfalt": [["lesetext", { text: "neu" }], ["steckbrief", { art: "ich" }]],
-  "sachunterricht/lebensgeschichte": [["steckbrief", { art: "ich" }]],
+  "sachunterricht/lebensgeschichte": [["steckbrief", { art: "ich" }], ["reflexion", {}, "Reflexionskarten"]],
   "sachunterricht/zeit-kalender": [["uhr", { modus: "ablesen" }]],
   "schulgarten/aussaat-keimung": [["forscherbogen", { versuch: "keimen" }]],
   "schulgarten/forschen-im-garten": [["forscherbogen", {}], ["steckbrief", { art: "pflanze" }]],
@@ -195,9 +195,16 @@ function vorschauSvg(b, doc) {
     "sachunterricht/lebensgeschichte": ["m03", "m04", "m05", "m06"],
     "mathe/zahlen-bis-20": ["m07", "m08", "m09", "m10", "m11", "m12", "m13"],
     "deutsch/handschrift": ["m33", "m34", "m35", "m36", "m17"],
+    "mathe/schriftliche-multiplikation": ["m48", "m49", "m54", "m55", "m56", "m64", "m65"], "mathe/schriftliche-division": ["m50", "m51", "m57", "m58", "m59", "m66", "m67"],
     "deutsch/lesen-lernen": ["m14", "m15", "m16"], "deutsch/kinderbuch": ["m14", "m15", "m16"],
     "deutsch/sprachvielfalt": ["m18", "m19", "m20", "m21", "m22", "m23"], "deutsch/zuhoeren": ["m18", "m19", "m20", "m21", "m22", "m23"],
     "sachunterricht/muell": ["m24", "m25", "m26", "m27", "m28", "m29", "m30", "m31", "m32", "m37"],
+    "mathe/sachaufgaben": ["m40", "m41", "m42", "m43", "m44", "m45", "m46", "m47", "m80", "m81", "m82", "m83", "m84", "m85", "m86", "m87"],
+    "mathe/geld": ["m48", "m49", "m50", "m51", "m52", "m53"],
+    "mathe/laengen": ["m38", "m39", "m54", "m55", "m56", "m57", "m58", "m59", "m60", "m61", "m62", "m63"],
+    "mathe/gewichte": ["m64", "m65", "m66", "m67", "m68", "m69", "m70", "m71"],
+    "mathe/hohlmasse": ["m72", "m73", "m74", "m75"],
+    "mathe/zeit-uhr": ["m76", "m77", "m78", "m79"],
   };
   const NAME = id => (AB.MATERIAL || []).find(m => m[0] === id);
   for (const [k, ids] of Object.entries(MT)) {
