@@ -10,7 +10,7 @@ Stand 13. Dez. 2026 · Entwurf, offene Entscheidungen unten.
 | **LKB-M** | dies. (Hrsg.): *Schulgärten anlegen, pflegen, nutzen – Unterrichtsmaterialien.* Stuttgart: Ulmer | 106 S., Material 1.1–5.x mit didaktischen Kommentaren |
 
 Beide E-Books: „ausschließlich zum persönlichen Gebrauch“, öffentliche Zugänglichmachung untersagt.
-Das Repo ist **öffentlich** und läuft über GitHub Pages → Buchtext und Buchbilder dürfen nicht ins Repo.
+Das Repo ist **privat** (vor jedem Push mit `gh api repos/einmoritz-spec/Lernplattform --jq .private` prüfen, Ergebnis muss `true` sein). GitHub Pages läuft darüber nur, solange das Repo privat bleibt; Buchtext und Buchbilder dürfen nie in ein öffentliches Repo.
 
 ## Grundsatz: fachlich belegt statt KI-generiert
 
