@@ -68,6 +68,8 @@ let reiter = lsGet("abReiter", "start"), kontextReiter = false, dateiSeite = nul
 let restFelder = [], bandPop = null;
 /* Tablet/Handy: Bausteine und Optionen als Schubladen, Menüband am Handy als aufklappendes Feld */
 let bibAuf = false, eigAuf = false, bandAuf = false;
+/* Touch-Geräte: Suchfelder in Auswahllisten nicht automatisch fokussieren, sonst springt die Tastatur auf */
+const beruehrung = () => matchMedia("(hover: none), (pointer: coarse)").matches;
 const istSchmal = () => innerWidth <= 1100, istHandy = () => innerWidth <= 700;
 /* Auf Touch-Geräten bekommt der Editor die echte Gerätebreite (sonst Desktop-Ansicht mit 1280 px) */
 const VP_ALT = "width=1280", VP_MOBIL = "width=device-width, initial-scale=1, viewport-fit=cover";
@@ -797,7 +799,7 @@ function feldFokusIn(box, key) {
   if (box.id === "abEig") f.scrollIntoView({ block: "center", behavior: "smooth" });
   f.classList.remove("ab-blink"); void f.offsetWidth; f.classList.add("ab-blink");
   setTimeout(() => f.classList.remove("ab-blink"), 1300);
-  if (el.matches("textarea, input[type=text], input[type=number], .ab-ce, .ab-raster input")) {
+  if (!beruehrung() && el.matches("textarea, input[type=text], input[type=number], .ab-ce, .ab-raster input")) {
     el.focus({ preventScroll: true });
     if (el.matches(".ab-ce")) { const r = document.createRange(); r.selectNodeContents(el); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); }
     else if (el.setSelectionRange && el.type !== "number") { const n = el.value.length; el.setSelectionRange(n, n); }
@@ -1187,7 +1189,7 @@ function themenPopup(knopf, auswahl, aenderung) {
     const inp = male(); $$(".ab-kat", pop).forEach((k, i) => k.classList.toggle("offen", offen.has(i) || k.classList.contains("offen"))); inp.value = q; inp.oninput();
     aenderung([...sel]);
   };
-  $("input", pop).focus();
+  if (!beruehrung()) $("input", pop).focus();
 }
 function katPopup(knopf, gruppen, aktuell, fertig, o = {}) {
   $(".ab-pop")?.remove();
@@ -1209,7 +1211,7 @@ function katPopup(knopf, gruppen, aktuell, fertig, o = {}) {
     const kk = e.target.closest(".ab-kat-kopf"); if (kk) { kk.parentElement.classList.toggle("offen"); return; }
     const el = e.target.closest(".ab-kat-el"); if (el) { zu(); fertig(el.dataset.v); }
   };
-  if (inp) inp.focus(); $(".ab-kat-el.an", pop)?.scrollIntoView({ block: "nearest" });
+  if (inp && !beruehrung()) inp.focus(); $(".ab-kat-el.an", pop)?.scrollIntoView({ block: "nearest" });
 }
 
 /* ---------- Bilder ---------- */
@@ -1263,7 +1265,7 @@ function galerie(fertig) {
   const esc2 = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
   document.addEventListener("keydown", esc2, true);
   ov.onclick = e => { if (e.target === ov) zu(); };
-  inp.oninput = zeigeListe; zeigeListe(); inp.focus();
+  inp.oninput = zeigeListe; zeigeListe(); if (!beruehrung()) inp.focus();
 }
 
 /* ---------- Teilen, Sichern, Laden ---------- */
