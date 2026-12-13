@@ -813,9 +813,16 @@ body.ab-zieht-ecke .ab-platz,body.ab-zieht-breite .ab-platz{display:none}
 .ab-band .ab-range{min-width:64px;width:84px;flex:none}
 .ab-band .ab-sl input[type=number]{width:44px;font-size:12.5px;padding:3px 2px}
 
-/* Ziehgriff unter jeder Lineatur-Fläche */
-.ab-lgriff{position:absolute;width:34px;height:10px;z-index:4;cursor:ns-resize;touch-action:none;display:grid;place-items:center}
-.ab-lgriff::after{content:"";width:22px;height:3px;border-radius:3px;background:var(--akzent);opacity:.45;transition:opacity .12s,width .12s}
-.ab-lgriff:hover::after,.ab-lgriff:active::after{opacity:1;width:30px}
-@media (pointer:coarse){.ab-lgriff{width:56px;height:26px;margin-left:-11px}.ab-lgriff::after{width:30px;height:4px;opacity:.6}}
-@media print{.ab-lgriff{display:none}}
+/* Ziehgriff unter einer Lineatur-/Karo-Fläche: nur bei der Fläche unter dem Zeiger sichtbar; beim Darüberfahren wird die Fläche markiert */
+.ab-lgriff{position:absolute;width:40px;height:14px;z-index:5;cursor:ns-resize;touch-action:none;display:grid;place-items:center;opacity:0;transition:opacity .12s}
+.ab-lgriff::after{content:"";width:26px;height:4px;border-radius:4px;background:#9aa4b2;transition:background .12s,width .12s}
+.ab-lgriff.aktiv{opacity:1}
+.ab-lgriff:hover,.ab-lgriff:active{opacity:1}
+.ab-lgriff:hover::after,.ab-lgriff:active::after{background:var(--akzent);width:34px}
+.ab-lgriff::before{content:"Fläche verlängern: ziehen";position:absolute;top:16px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#1d2733;color:#fff;font:700 11.5px Nunito;padding:4px 9px;border-radius:7px;opacity:0;pointer-events:none;transition:opacity .12s;z-index:6}
+.ab-lgriff:hover::before{opacity:1}
+body.ab-zieht-hoehe .ab-lgriff::before{display:none}
+.ab-lfl{position:absolute;z-index:3;pointer-events:none;border-radius:4px;background:rgba(45,108,223,.10);outline:1.5px dashed rgba(45,108,223,.65);outline-offset:-1px;opacity:0;transition:opacity .12s}
+.ab-lgriff:hover + .ab-lfl,.ab-lgriff:active + .ab-lfl{opacity:1}
+@media (pointer:coarse){.ab-lgriff{width:64px;height:30px;margin-top:-8px}.ab-lgriff::after{width:34px;height:5px}.ab-lgriff.aktiv::before{display:none}}
+@media print{.ab-lgriff,.ab-lfl{display:none}}
