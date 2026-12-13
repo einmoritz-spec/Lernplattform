@@ -1362,19 +1362,19 @@ baustein("rechenquadrat", {
     const zw = txtBreite(String(maxOhr), { fam: c.fam, size: fs }), noetig = (zw / 2 + 1.4) / .44;
     // Ohr nie höher als das Quadrat: lieber die Kästchen etwas größer machen
     k = Math.max(k, noetig * 2 / zl / .92);
-    const r0 = Math.min(zl * k / 2 * .92, Math.max(k * .8, noetig, zl > 2 ? k * 1.2 : 0)), rz = Math.max(k * .62, (zw / 2 + 1.2) / .5);
+    const r0 = Math.max(k * .78, noetig), rz = Math.max(k * .62, (zw / 2 + 1.2) / .5);
     const oben = d.zsumme ? rz + 1 : 0, pruefH = d.aufbau === "pruefen" ? 9 : d.items.some(q => q.label) ? 8 : 0;
     const ww = 2 * k + 2 * r0 + 2, hh = oben + zl * k + pruefH, gap = 9, R = raster(d.items.length, c.w, ww, gap);
     let svg = "";
     d.items.forEach((q, i) => {
       const p = R.pos(i), ox = p.x + (R.zw - ww) / 2 + r0 + 1, oy = p.z * (hh + gap) + oben, my = oy + zl * k / 2;
       const zeige = (key, v, cx, cy) => { const g = q.sicht.includes(key); if (g || (c.loes && d.aufbau !== "leer")) svg += txt(cx, cy + fs * PT * .35, zahl(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: g ? FARBE.tinte : L }); };
-      const halb = (dpath) => { svg += `<path d="${dpath}" fill="#fff" stroke="${FARBE.linie}" stroke-width=".4" stroke-linejoin="round"/>`; };
+      const halb = (dpath) => { svg += `<path d="${dpath}" fill="#eef1f5" stroke="${FARBE.linie}" stroke-width=".45" stroke-linejoin="round"/>`; }, hy = zl * k / 2;
       const sp = [0, 1].map(j => q.z.reduce((a, rr) => a + rr[j], 0));
-      halb(`M${r2(ox)} ${r2(my - r0)}A${r2(r0)} ${r2(r0)} 0 0 0 ${r2(ox)} ${r2(my + r0)}Z`);
-      halb(`M${r2(ox + 2 * k)} ${r2(my - r0)}A${r2(r0)} ${r2(r0)} 0 0 1 ${r2(ox + 2 * k)} ${r2(my + r0)}Z`);
-      zeige("o0", sp[0], ox - r0 * .44, my); zeige("o1", sp[1], ox + 2 * k + r0 * .44, my);
-      if (d.zsumme) { halb(`M${r2(ox + k - rz)} ${r2(oy)}A${r2(rz)} ${r2(rz)} 0 0 1 ${r2(ox + k + rz)} ${r2(oy)}Z`); zeige("s", q.z[0][0] + q.z[0][1], ox + k, oy - rz * .42); }
+      halb(`M${r2(ox)} ${r2(oy)}A${r2(r0)} ${r2(hy)} 0 0 0 ${r2(ox)} ${r2(oy + zl * k)}Z`);
+      halb(`M${r2(ox + 2 * k)} ${r2(oy)}A${r2(r0)} ${r2(hy)} 0 0 1 ${r2(ox + 2 * k)} ${r2(oy + zl * k)}Z`);
+      zeige("o0", sp[0], ox - r0 * .5, my); zeige("o1", sp[1], ox + 2 * k + r0 * .5, my);
+      if (d.zsumme) { halb(`M${r2(ox)} ${r2(oy)}A${r2(k)} ${r2(rz)} 0 0 1 ${r2(ox + 2 * k)} ${r2(oy)}Z`); zeige("s", q.z[0][0] + q.z[0][1], ox + k, oy - rz * .5); }
       svg += S.rect(ox, oy, 2 * k, zl * k, { d: .45, fill: "#fff" }) + S.linie(ox + k, oy, ox + k, oy + zl * k, { d: .35 });
       for (let r = 1; r < zl; r++) svg += S.linie(ox, oy + r * k, ox + 2 * k, oy + r * k, { d: .35 });
       q.z.forEach((row, r) => row.forEach((v, j) => zeige("i" + (r * 2 + j), v, ox + j * k + k / 2, oy + r * k + k / 2)));
