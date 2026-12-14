@@ -588,7 +588,7 @@ const SYM = {
   hoeren: ["Hören", "M4 15.5v-3.5a8 8 0 0 1 16 0v3.5M4 15.5a2 2 0 0 1 2-2h1.5v6.5H6a2 2 0 0 1-2-2zM20 15.5a2 2 0 0 0-2-2h-1.5v6.5H18a2 2 0 0 0 2-2z", 24, "Hör genau zu."],
   sprechen: ["Sprechen", "M5 4.5h14a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-7.5L7 20.5V17H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2zM8 10.8h.01M12 10.8h.01M16 10.8h.01", 24, "Erzähle oder sprecht darüber."],
   fragen: ["Fragen", KR(12, 12, 9) + "M9.3 9.4a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.3-2.7 4.1M12 17.6h.01", 24, "Stelle Fragen oder finde Antworten."],
-  denkblase: ["Denkblase", "M8 15.6C5.6 15.6 3.8 14 3.8 12c0-1.7 1.3-3.1 3-3.5.4-2.6 2.6-4.5 5.3-4.5 2.1 0 3.9 1.1 4.8 2.8 2.5.1 4.4 2 4.4 4.4 0 2.5-2 4.4-4.5 4.4zM4.75 19.4a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0-3.5 0M3.3 22.3h.01", 24, "Überlege im Kopf, bevor du schreibst."],
+  denkblase: ["Denkblase", "M8 15.6C5.6 15.6 3.8 14 3.8 12c0-1.7 1.3-3.1 3-3.5.4-2.6 2.6-4.5 5.3-4.5 2.1 0 3.9 1.1 4.8 2.8 2.5.1 4.4 2 4.4 4.4 0 2.5-2 4.4-4.5 4.4z", 24, "Überlege im Kopf, bevor du schreibst.", false, "M5.8 18.8a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0-2.6 0M3.7499999999999996 21a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0-1.7 0M2.2 22.7a0.5 0.5 0 1 0 1.0 0a0.5 0.5 0 1 0-1.0 0"],
   denken: ["Nachdenken", "M9.2 17v-.9c0-1.2-.5-2.1-1.4-3A5.6 5.6 0 0 1 12 3.5a5.6 5.6 0 0 1 4.2 9.6c-.9.9-1.4 1.8-1.4 3v.9zM9.6 20h4.8M10.8 22.6h2.4M10.4 11.6 12 13.4l1.6-1.8M12 13.4V17", 24, "Denke nach, erkläre oder begründe."],
   merken: ["Merken", "M7 3.5h10a1 1 0 0 1 1 1V21l-6-4-6 4V4.5a1 1 0 0 1 1-1z", 24, "Merke dir das."],
   // Bearbeiten auf dem Blatt
@@ -617,7 +617,7 @@ function symbol(name, xx, y, g = 6, farbe = FARBE.linie) {
   const raster = s[2] || 10, k = g / raster;
   // gefüllte Symbole (Schere): Fläche statt Linie
   if (s[4]) return `<g transform="translate(${r2(xx)} ${r2(y)}) scale(${r2(k * 1000) / 1000})"><path d="${s[1]}" fill="${farbe}" fill-rule="evenodd" stroke="none"/></g>`;
-  return `<g transform="translate(${r2(xx)} ${r2(y)}) scale(${r2(k * 1000) / 1000})"><path d="${s[1]}" fill="none" stroke="${farbe}" stroke-width="${r2(1.55 * raster / 24)}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+  return `<g transform="translate(${r2(xx)} ${r2(y)}) scale(${r2(k * 1000) / 1000})"><path d="${s[1]}" fill="none" stroke="${farbe}" stroke-width="${r2(1.55 * raster / 24)}" stroke-linecap="round" stroke-linejoin="round"/>${s[5] ? `<path d="${s[5]}" fill="none" stroke="${farbe}" stroke-width="${r2(.75 * raster / 24)}"/>` : ""}</g>`;
 }
 /* Smileys für die Selbsteinschätzung */
 function smiley(cx, cy, r, art, farbe = FARBE.linie) {
