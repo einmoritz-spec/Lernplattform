@@ -10,7 +10,8 @@ variante: 2010
 ### Kompetenzentwicklung im Fach
 #### th10-sg-g1 | Lernkompetenzen | 5
 Alle Unterrichtsfächer der Grundschule zielen auf die Entwicklung von Lernkompetenzen , die zentrale Bedeutung für die erfolgreiche Bewältigung von Anforderungen in der Schule haben. Lernkompetenzen umfassen Methoden-, Selbst- und Sozialkompetenz, die in jedem Unterrichtsfach fachspezifisch ausgeprägt werden und daher von der Sachkompetenz nicht zu lösen sind. In ihrer grundsätzlichen Funktion sind die Lernkompetenzen fachunabhängig und stellen ein gemeinsames (überfachliches) Anliegen aller Unterrichtsfächer der Grundschule dar. In der Grundschule werden Lernkompetenzen an konkreten Inhalten und Themen von greifbarer aktueller Bedeutsamkeit für den Schüler und mit Hilfe von Erfahrungen in seinem realen Umfeld erworben.
-Für die Entwicklung von Lernkompetenzen ist die fachspezifische Ausdifferenzierung der Schülertätigkeiten bedeutsam, die durch Aufgaben unter Verwendung geeigneter Operatoren angeregt werden. 4 Im Fach Schulgarten erfahren die Lernkompetenzen die nachfolgende fachspezifische Ausprägung:
+Für die Entwicklung von Lernkompetenzen ist die fachspezifische Ausdifferenzierung der Schülertätigkeiten bedeutsam, die durch Aufgaben unter Verwendung geeigneter Operatoren angeregt werden.
+Im Fach Schulgarten erfahren die Lernkompetenzen die nachfolgende fachspezifische Ausprägung:
 Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz, indem er:
 - Aufgabenstellungen sachgerecht analysiert,
 - Arbeitsschritte für das Gärtnern plant und umsetzt,
