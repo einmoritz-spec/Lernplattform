@@ -478,7 +478,7 @@ function baueKopf() {
     <div class="ab-titel-rechts">
       ${geteilt ? ik("abLoes", IC.auge, "Lösungen zeigen") + `<button class="ab-bearbeiten" id="abBearbeiten">${IC.text}<span>Bearbeiten</span></button><span class="ab-trenn"></span>` + ik("abSichern", IC.sichern, "Als Datei sichern") + ik("abWord", IC.word, "Word") + ik("abPdf", IC.pdf, "PDF") + ik("abDruck", IC.druck, "Drucken (Strg+P)")
         : ik("abRueck", IC.rueck, "Rückgängig (Strg+Z)") + ik("abVor", IC.vor, "Wiederholen (Strg+Y)") + ik("abWuerfelAlle", IC.wuerfel, "Alle Aufgaben neu würfeln (Umschalt+R)")
-          + `<button class="ab-export" data-band="export" data-tip="Exportieren, drucken, teilen">${IC.export}<span>Exportieren</span>${IC.pfeil}</button>` + ik("abSchliessen", IC.zu, "Schließen")}
+          + `<button class="ab-export" data-band="export" data-tip="Exportieren, drucken, teilen">${IC.export}<span>Exportieren</span>${IC.pfeil}</button>` + (document.body.classList.contains("nur-ab") ? "" : ik("abSchliessen", IC.zu, "Schließen"))}
     </div></div>`;
   const name = $("#abName");
   const breite = () => name.size = Math.max(4, Math.min(40, (name.value || "").length + 1));
