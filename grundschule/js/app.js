@@ -31,8 +31,8 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   if (/^pr-ls-/.test(id)) return "Lernsituation";
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
-const ABSCHNITT_REIHE = ["sachinfo", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards"];
-const ABSCHNITT_NAME = { sachinfo: "Sachinfo", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
+const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards"];
+const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
   aufgaben: "Aufgaben", versuche: "Versuche", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards" };
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -286,7 +286,7 @@ async function zeigeThema(fach, id) {
     box.replaceWith(karten);
   });
   $$('.abschnitt[data-key="versuche"] .versuch').forEach(k => {
-    const ref = k.querySelector('.quelle[data-buch^="lkbm|"]')?.dataset.buch.split("|")[1];
+    const ref = [...k.querySelectorAll(".quelle[data-buch]")].map(q => q.dataset.buch.split("|")).find(([id, r]) => (id === "lkbm" || r.includes(":")) && Z.mat?.[r])?.[1];
     if (!ref || !Z.mat?.[ref]) return;
     const b = document.createElement("button"); b.className = "mat-blatt"; b.dataset.matblatt = ref;
     b.innerHTML = ICON.blatt + "Original öffnen"; b.dataset.tip = "Originalseite als Pop-up, PDF speichern";
@@ -653,19 +653,20 @@ const buchFinde = id => (Z.lit || []).find(b => b.id === id);
 function buchSeite(b, ref) { const n = b.material?.[ref] ?? ((parseInt(ref, 10) || 1) + (b.versatz || 0)); return Math.max(1, n); }
 async function buchOeffne(id, ref) {
   const b = buchFinde(id); if (!b) return;
-  if (id === "lkbm" && Z.mat?.[ref]) { matBlatt(ref); return; }
+  if ((id === "lkbm" || ref.includes(":")) && Z.mat?.[ref]) { matBlatt(ref); return; }
   const datei = await pdfHole("buch", id);
   if (datei) { window.open(URL.createObjectURL(datei) + "#page=" + buchSeite(b, ref), "_blank"); return; }
+  if (b.pdf) { window.open(b.pdf + "#page=" + buchSeite(b, ref), "_blank"); return; }
   if (b.drive) { window.open(`https://drive.google.com/file/d/${b.drive}/view`, "_blank", "noopener"); return; }
   infoAuf(); $("#infoInhalt").querySelector("#literatur")?.scrollIntoView();
 }
 /* Originalseite des Materials als Pop-up: nur diese Seite, als PDF speichern oder drucken */
 function matBlatt(ref) {
   const m = Z.mat?.[ref]; if (!m) return;
-  const pdf = m.bild.replace(/\.(png|webp)$/, ".pdf"), name = `Material ${ref} – ${m.titel}.pdf`.replace(/[?:"*<>|\/]/g, "");
+  const pdf = m.pdf || (m.bilder ? m.bild.replace(/-1\.(png|webp)$/, ".pdf") : m.bild.replace(/\.(png|webp)$/, ".pdf")), neu = ref.includes(":"), name = (neu ? `${m.titel}.pdf` : `Material ${ref} – ${m.titel}.pdf`).replace(/[?:"*<>|\/]/g, "");
   $("#matPop")?.remove();
   const el = document.createElement("div"); el.className = "mat-pop"; el.id = "matPop";
-  el.innerHTML = `<div class="mat-box"><div class="mat-kopf"><b>Material ${esc(ref)} · ${esc(m.titel)}</b>
+  el.innerHTML = `<div class="mat-box"><div class="mat-kopf"><b>${neu ? "" : `Material ${esc(ref)} · `}${esc(m.titel)}</b>
     <a class="knopf" href="${esc(pdf)}" download="${esc(name)}">${ICON.runter || ""}PDF speichern</a>
     <button class="knopf" id="matDruck">${ICON.blatt}Drucken</button><button class="mat-zu" aria-label="Schließen">×</button></div>
     <div class="mat-seite">${(m.bilder || [m.bild]).map(b => `<img src="${esc(b)}" alt="${esc(m.titel)}">`).join("")}</div></div>`;
@@ -683,8 +684,13 @@ function matBlatt(ref) {
 function literaturHtml() {
   const l = (Z.lit || []);
   if (!l.length) return "";
-  return `<h3 id="literatur">Literatur</h3>` + l.map(b => `<div class="lit"><div><b>${esc(b.titel)}</b><small>${esc(b.autoren)} · ${esc(b.verlag)} ${esc(b.jahr)}${b.isbn ? " · ISBN " + esc(b.isbn) : ""}</small></div>
-    <button class="knopf" data-litpdf="${b.id}">Buch hinterlegen</button></div>`).join("");
+  const zeile = b => b.pdf
+    ? `<div class="lit"><div><b>${esc(b.titel)}</b><small>${esc(b.verlag)}${b.jahr ? " " + esc(b.jahr) : ""}</small></div><a class="knopf" href="${esc(b.pdf)}" target="_blank" rel="noopener">Öffnen</a></div>`
+    : `<div class="lit"><div><b>${esc(b.titel)}</b><small>${esc(b.autoren)} · ${esc(b.verlag)} ${esc(b.jahr)}${b.isbn ? " · ISBN " + esc(b.isbn) : ""}</small></div>
+    <button class="knopf" data-litpdf="${b.id}">Buch hinterlegen</button></div>`;
+  const bm = l.filter(b => b.reihe === "bmleh");
+  return `<h3 id="literatur">Literatur</h3>` + l.filter(b => b.reihe !== "bmleh").map(zeile).join("")
+    + (bm.length ? `<h4 class="lit-reihe">Broschüren des Bundeslandwirtschaftsministeriums</h4>` + bm.map(zeile).join("") : "");
 }
 function literaturBinden() {
   $$("#infoInhalt [data-litpdf]").forEach(k => {

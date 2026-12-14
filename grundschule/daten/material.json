@@ -308,5 +308,144 @@
  "4.5": {
   "titel": "Vögel auf Futtersuche",
   "bild": "bilder/material/lkbm-4.5.png"
+ },
+ "wkk:1": {
+  "titel": "Klammerkarten: Bäume, Tiere und Pflanzen im Wald",
+  "bild": "bilder/material/wkk-1-1.webp",
+  "bilder": [
+   "bilder/material/wkk-1-1.webp",
+   "bilder/material/wkk-1-2.webp",
+   "bilder/material/wkk-1-3.webp",
+   "bilder/material/wkk-1-4.webp",
+   "bilder/material/wkk-1-5.webp",
+   "bilder/material/wkk-1-6.webp"
+  ]
+ },
+ "wdo:1": {
+  "titel": "Wald-Domino",
+  "bild": "bilder/material/wdo-1-1.webp",
+  "bilder": [
+   "bilder/material/wdo-1-1.webp",
+   "bilder/material/wdo-1-2.webp",
+   "bilder/material/wdo-1-3.webp",
+   "bilder/material/wdo-1-4.webp",
+   "bilder/material/wdo-1-5.webp",
+   "bilder/material/wdo-1-6.webp",
+   "bilder/material/wdo-1-7.webp",
+   "bilder/material/wdo-1-8.webp"
+  ]
+ },
+ "whb:1": {
+  "titel": "Mein Blattalbum (Wald-Herbarium)",
+  "bild": "bilder/material/whb-1-1.webp",
+  "bilder": [
+   "bilder/material/whb-1-1.webp",
+   "bilder/material/whb-1-2.webp",
+   "bilder/material/whb-1-3.webp",
+   "bilder/material/whb-1-4.webp",
+   "bilder/material/whb-1-5.webp",
+   "bilder/material/whb-1-6.webp"
+  ]
+ },
+ "wbp:1": {
+  "titel": "Poster Eiche",
+  "bild": "bilder/material/wbp-1.webp"
+ },
+ "wbp:2": {
+  "titel": "Poster Kiefer",
+  "bild": "bilder/material/wbp-2.webp"
+ },
+ "wbp:3": {
+  "titel": "Poster Fichte",
+  "bild": "bilder/material/wbp-3.webp"
+ },
+ "wbp:4": {
+  "titel": "Poster Buche",
+  "bild": "bilder/material/wbp-4.webp"
+ },
+ "wbp:5": {
+  "titel": "Poster Tanne",
+  "bild": "bilder/material/wbp-5.webp"
+ },
+ "wbp:6": {
+  "titel": "Poster Kirsche",
+  "bild": "bilder/material/wbp-6.webp"
+ },
+ "wbp:7": {
+  "titel": "Poster Stockwerke des Waldes",
+  "bild": "bilder/material/wbp-7.webp"
+ },
+ "htp:1": {
+  "titel": "Tierfibel-Poster Hund",
+  "bild": "bilder/material/htp-1.webp"
+ },
+ "htp:2": {
+  "titel": "Tierfibel-Poster Katze",
+  "bild": "bilder/material/htp-2.webp"
+ },
+ "hta:1": {
+  "titel": "Arbeitsblatt 1: Der Hund",
+  "bild": "bilder/material/hta-1.webp"
+ },
+ "hta:2": {
+  "titel": "Arbeitsblatt 2: Die Katze",
+  "bild": "bilder/material/hta-2.webp"
+ },
+ "hta:3": {
+  "titel": "Arbeitsblatt 3: Meerschweinchen, Ratte und Co.",
+  "bild": "bilder/material/hta-3.webp"
+ },
+ "hta:4": {
+  "titel": "Arbeitsblatt 4: Fische und Vögel",
+  "bild": "bilder/material/hta-4.webp"
+ },
+ "zgtab:1": {
+  "titel": "Arbeitsblatt Thema 1: Warum werfen wir Lebensmittel weg?",
+  "bild": "bilder/material/zgtab-1.webp"
+ },
+ "zgtab:2": {
+  "titel": "Arbeitsblätter Thema 2: Was sind Lebensmittel wert?",
+  "bild": "bilder/material/zgtab-2-1.webp",
+  "bilder": [
+   "bilder/material/zgtab-2-1.webp",
+   "bilder/material/zgtab-2-2.webp"
+  ]
+ },
+ "zgtab:3": {
+  "titel": "Arbeitsblätter Thema 3: Wie lagern wir Lebensmittel richtig? (mit Material zu 3B)",
+  "bild": "bilder/material/zgtab-3-1.webp",
+  "bilder": [
+   "bilder/material/zgtab-3-1.webp",
+   "bilder/material/zgtab-3-2.webp",
+   "bilder/material/zgtab-3-3.webp"
+  ]
+ },
+ "zgtab:4": {
+  "titel": "Zusatzarbeitsblatt: Wie rettest du Lebensmittel?",
+  "bild": "bilder/material/zgtab-4.webp"
+ },
+ "zgtab:5": {
+  "titel": "Plakat: Zu gut für die Tonne",
+  "bild": "bilder/material/zgtab-5.webp"
+ },
+ "zgtas:1": {
+  "titel": "Ausschneidebogen",
+  "bild": "bilder/material/zgtas-1.webp"
+ },
+ "zgtbb:1": {
+  "titel": "Bastelbogen: Was gehört wohin?",
+  "bild": "bilder/material/zgtbb-1-1.webp",
+  "bilder": [
+   "bilder/material/zgtbb-1-1.webp",
+   "bilder/material/zgtbb-1-2.webp"
+  ]
+ },
+ "tiw:1": {
+  "titel": "Spiele für kleine Entdecker",
+  "bild": "bilder/material/tiw-1-1.webp",
+  "bilder": [
+   "bilder/material/tiw-1-1.webp",
+   "bilder/material/tiw-1-2.webp"
+  ]
  }
 }

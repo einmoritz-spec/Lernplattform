@@ -27,8 +27,11 @@ Gilt für alle weiteren Fachbücher, auch für Bücher zu nur einem Thema (z. B.
 7. Prüfen: jeden Modus mit und ohne Lösung rendern (`tools/fachbuch/baustein_pruefen.py <typ> /tmp/x.png`), Portal-Abschnitte fotografieren (`abschnitt_foto.py <thema> <abschnitt> out.png 1400`), Screenshots an Moritz schicken.
 8. Zum Schluss: Liste der „ohne Beleg“-Stellen und Unsicherheiten, Abgleich, ob alle Kapitel und alle Materialien eingebaut sind.
 
-## Offener Punkt für das nächste Buch
-`daten/material.json` ist bisher nur nach Materialnummer geordnet (für das Schulgarten-Buch, Kürzel `lkbm`). Für ein zweites Buch mit eigenen Materialnummern braucht es ein Buchkürzel im Schlüssel (z. B. `gew-1.1`), sonst überschneiden sich die Nummern. Die Skripte in `tools/fachbuch/` sind dafür noch anzupassen.
+## Quellen mit Kürzel (seit 14.12.2026)
+- Jedes Werk steht in `daten/literatur.json` (`id` = Kürzel). Belege im Text: `[[<id> S]]` (z. B. `[[wf 12–13]]`, `[[lkb 23]]`), Material: `[[mat <id>:<nr>]]` (z. B. `[[mat wkk:1]]`); `[[mat 1.2]]` bleibt der Schulgarten-Materialband.
+- `buch:`-Zeile im Kopf des Themas: `buch: wf 6–11, 76–89 | mat wkk:1, wdo:1`.
+- Hat ein Werk `"pdf"` in `literatur.json` (BMLEH-Broschüren unter `literatur/bmleh/`), öffnet „S.“ das PDF aus dem Repo an der Seite, ohne dass Moritz es hinterlegen muss. Bücher ohne `pdf` (Verlagswerke) werden weiter lokal hinterlegt.
+- Material-Pop-ups: `python3 tools/fachbuch/material_seite.py <id> <nr> <pdf> <seite|von-bis|s1,s2> "<Titel>"` (ersetzt die alten Skripte `material_mehrseitig.py`).
 
 ## Bilder als WebP
 
