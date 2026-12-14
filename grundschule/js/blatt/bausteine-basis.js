@@ -44,6 +44,7 @@ const KASTEN = {
   merk: { name: "Merke", farbe: "#e0a400", fill: "#fff8de" },
   info: { name: "Info", farbe: "#2d6cdf", fill: "#eef4fd" },
   tipp: { name: "Tipp", farbe: "#23935a", fill: "#eaf6ef" },
+  idee: { name: "Idee", farbe: "#d99a00", fill: "#fffaea", ecke: "idee" },
   rahmen: { name: "Rahmen", farbe: FARBE.linie, fill: "none" },
   strich: { name: "Gestrichelt", farbe: FARBE.grau, fill: "none", strich: "1.6 1.2" },
 };
@@ -53,14 +54,16 @@ baustein("kasten", {
   f: [{ t: "text", k: "titel", l: "Titel" }, { t: "lang", k: "text", l: "Text", rich: true, zeilen: 5 },
     { t: "wahl", k: "stil", l: "Stil", o: Object.entries(KASTEN).map(([k, v]) => [k, v.name]) }, AUSRICHT],
   render(d, c) {
-    const st = KASTEN[d.stil] || KASTEN.merk, pad = 4;
+    const st = KASTEN[d.stil] || KASTEN.merk, pad = 4, eg = st.ecke ? Math.max(8, c.size * PT * 1.7) : 0, rp = eg ? eg + 3 : 0;
     let y = pad, svg = "";
     const bg = st.fill === "none" ? "#fff" : st.fill, tf = st.farbe === FARBE.linie ? FARBE.tinte : st.farbe, zonen = [];
-    if (d.titel) { const t = satz([{ t: d.titel, b: true, farbe: tf }], { w: c.w - 2 * pad, size: c.size * 1.05, fam: c.fam, lh: 1.25, x0: pad, y0: y }); svg += t.svg; zonen.push({ t: "text", k: "titel", plain: true, einzeilig: true, b: true, farbe: tf, bg, x: pad, y, w: c.w - 2 * pad, h: t.h, size: c.size * 1.05, lh: 1.25 }); y += t.h + 1; }
-    const s = satz(d.text || "", { w: c.w - 2 * pad, size: c.size, fam: c.fam, lh: c.lh, x0: pad, y0: y, align: d.align });
-    zonen.push({ t: "text", k: "text", bg, x: pad, y, w: c.w - 2 * pad, h: Math.max(s.h, c.size * PT * c.lh), size: c.size, lh: c.lh, align: d.align });
+    if (d.titel) { const t = satz([{ t: d.titel, b: true, farbe: tf }], { w: c.w - 2 * pad - rp, size: c.size * 1.05, fam: c.fam, lh: 1.25, x0: pad, y0: y }); svg += t.svg; zonen.push({ t: "text", k: "titel", plain: true, einzeilig: true, b: true, farbe: tf, bg, x: pad, y, w: c.w - 2 * pad, h: t.h, size: c.size * 1.05, lh: 1.25 }); y += t.h + 1; }
+    const s = satz(d.text || "", { w: c.w - 2 * pad - rp, size: c.size, fam: c.fam, lh: c.lh, x0: pad, y0: y, align: d.align });
+    zonen.push({ t: "text", k: "text", bg, x: pad, y, w: c.w - 2 * pad - rp, h: Math.max(s.h, c.size * PT * c.lh), size: c.size, lh: c.lh, align: d.align });
     y += s.h + pad;
-    return { h: y, svg: S.rect(.2, .2, c.w - .4, y - .4, { farbe: st.farbe, fill: st.fill, d: st.stil === "rahmen" ? .35 : .5, rx: 2.5, strich: st.strich }) + svg + s.svg, zonen };
+    if (eg) y = Math.max(y, eg + 5);
+    const ecke = eg ? AB.symbol(st.ecke, c.w - eg - 2.5, 2.5, eg, st.farbe) : "";
+    return { h: y, svg: S.rect(.2, .2, c.w - .4, y - .4, { farbe: st.farbe, fill: st.fill, d: st.stil === "rahmen" ? .35 : .5, rx: 2.5, strich: st.strich }) + ecke + svg + s.svg, zonen };
   },
   word: (d, c, W) => {
     const st = KASTEN[d.stil] || KASTEN.merk;

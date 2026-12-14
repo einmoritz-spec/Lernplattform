@@ -1364,7 +1364,7 @@ function zielBei(cx, cy) {
    Plätze: vorne an der Aufgabe (wo die Nummer steht bzw. dahinter) und an jedem Teil (wo a), b) … steht bzw. dahinter) */
 const symIc = k => { const s = AB.SYM[k]; if (s[4]) return `<svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="${s[1]}" fill-rule="evenodd"/></svg>`; return `<svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="fill:none;stroke:currentColor;stroke-width:${s[2] ? 1.65 : .7};stroke-linecap:round;stroke-linejoin:round"><path d="${s[1]}"/>${s[5] ? `<path d="${s[5]}" style="stroke-width:.75"/>` : ""}</svg>`; };
 /* Symbol-Raster: nach Art gruppiert; beim Überfahren steht unten, wofür das Symbol gedacht ist */
-const SYM_GRUPPEN = [["allein", "partner", "gruppe"], ["schreiben", "heft", "lesen", "hoeren", "sprechen", "fragen", "denken", "denkblase", "merken"], ["ankreuzen", "einkreisen", "unterstreichen", "markieren", "verbinden", "nummerieren", "rechnen", "zeichnen", "malen", "schneiden", "kleben"], ["beobachten", "forschen", "material", "spielen", "zeit", "pruefen", "digital"]];
+const SYM_GRUPPEN = [["allein", "partner", "gruppe"], ["schreiben", "heft", "lesen", "hoeren", "sprechen", "fragen", "denken", "denkblase", "idee", "merken"], ["ankreuzen", "einkreisen", "unterstreichen", "markieren", "verbinden", "nummerieren", "rechnen", "zeichnen", "malen", "schneiden", "kleben"], ["beobachten", "forschen", "material", "spielen", "puzzle", "zeit", "pruefen", "digital"]];
 const symRasterHtml = akt => `<div class="ab-symraster">${SYM_GRUPPEN.map(g => `<div class="ab-symgr">${g.filter(k => AB.SYM[k]).map(k => `<button data-sym="${k}" class="${k === akt ? "an" : ""}" aria-label="${esc(AB.SYM[k][0])}">${symIc(k)}</button>`).join("")}</div>`).join("")}<div class="ab-symhinweis"><b>${akt ? esc(AB.SYM[akt][0]) : "&nbsp;"}</b><span>${akt ? esc(AB.SYM[akt][3] || "") : ""}</span></div></div>`;
 const symHinweis = (box, akt) => {
   const h = box.querySelector(".ab-symhinweis"); if (!h) return;
@@ -1382,7 +1382,7 @@ function symPlaetze() {
     const dy = st.y - st.off;
     if (st.off === 0 && def.anw !== undefined) {
       const m = symMass(b), z = (st.r.zonen || []).find(z => z.t === "text" && z.k === "anw");
-      const n = (b.sym || []).length, x = z ? z.x - (n ? .6 : 0) : 0;
+      const n = (b.sym || []).length, x = n * m.schritt;
       out.push({ seite: p.nr, b, art: "nr", x: st.x + x, y: st.y + m.d * .07, g: m.g });
     }
     if (!(b.teile || AB.teilSymAn(b)) && !teileMoeglich(b)) return;
@@ -1403,7 +1403,7 @@ function symGriffe(p, Lp) {
     if (st.umbruch) continue; const b = st.b;
     if (st.off === 0 && (b.sym || []).length) {
       const m = symMass(b), z = (st.r.zonen || []).find(z => z.t === "text" && z.k === "anw"); if (z) {
-        const n = b.sym.length, x0 = z.x - .6 - n * m.schritt;
+        const x0 = 0;
         b.sym.forEach((k, j) => h += `<div class="ab-symgriff" data-id="${b.id}" data-art="nr" data-j="${j}" style="left:${pct(st.x + x0 + j * m.schritt, Lp.W)};top:${pct(st.y + m.d * .07, Lp.H)};width:${pct(m.g, Lp.W)};height:${pct(m.g, Lp.H)}"></div>`);
       }
     }
