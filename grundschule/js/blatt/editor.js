@@ -1206,11 +1206,36 @@ function bibElAn(wurzel) {
   $$(".ab-bib-el[data-satz], .ab-bib-el[data-samml]", wurzel).forEach(el => { el.onclick = ev => { ev.stopPropagation(); sammlungOeffnen(el); }; el.oncontextmenu = ev => bibMenue(ev, el); });
   $$(".ab-bib-el:not([data-sympop]):not([data-satz]):not([data-samml])", wurzel).forEach(el => { el.onpointerdown = ev => { if (ev.button === 0) ziehStart(ev, { neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, vor: el.dataset.vor, el }); }; el.oncontextmenu = ev => bibMenue(ev, el); });
 }
+/* Lange Namen in der zweispaltigen Bausteinliste: passt ein Name nicht sauber in eine halbe Spalte
+   (ein Wort müsste mitten drin brechen oder es würden mehr als zwei Zeilen), bekommt er die ganze Breite. */
+function bibBreiten(wurzel = $("#abBib .ab-bib-liste")) {
+  if (!wurzel) return;
+  const grids = $$(".ab-ber>.ab-kat-inhalt, .ab-ber-flat, .ab-var-grp", wurzel).filter(g => g.offsetWidth);
+  for (const g of grids) for (const kind of g.children) {
+    const el = kind.matches(".ab-bib-el") ? kind : kind.querySelector(":scope>.ab-var-zeile>.ab-bib-el, :scope>.ab-bib-el"); if (!el || !el.offsetWidth) continue;
+    kind.classList.remove("ab-bib-lang");
+    const n = el.querySelector(".ab-bib-name") || el, lh = parseFloat(getComputedStyle(el).lineHeight) || 15;
+    const zuEng = el.scrollWidth > el.clientWidth + 1 || n.scrollWidth > n.clientWidth + 1 || n.getBoundingClientRect().height > lh * 2.4;
+    if (zuEng) kind.classList.add("ab-bib-lang");
+  }
+  /* zweizeiliger Name allein in seiner Reihe: daneben ist ohnehin frei → einzeilig über die volle Breite */
+  for (const g of grids) {
+    const kinder = [...g.children].filter(k => k.offsetWidth && !k.classList.contains("ab-bib-lang") && !k.matches(".ab-var-zw"));
+    for (const kind of kinder) {
+      const el = kind.matches(".ab-bib-el") ? kind : kind.querySelector(":scope>.ab-var-zeile>.ab-bib-el"); if (!el) continue;
+      const n = el.querySelector(".ab-bib-name") || el, lh = parseFloat(getComputedStyle(el).lineHeight) || 15;
+      const allein = !kinder.some(k => k !== kind && Math.abs(k.offsetTop - kind.offsetTop) < 2);
+      if (allein && n.getBoundingClientRect().height > lh * 1.4) kind.classList.add("ab-bib-lang");
+    }
+  }
+}
+let bibBreitenRO = null;
 function fachWaehlen(k) {
   if (!istSchmal() && !bibZu && k === bibFach) { bibUmschalten(false); return; }
   bibFach = k; lsSet("abBibFach", k);
   $$("#abBib .ab-rail [data-rail]").forEach(b => b.classList.toggle("an", b.dataset.rail === k));
   $$("#abBib .ab-fach").forEach(s => s.classList.toggle("an", s.dataset.fach === k));
+  requestAnimationFrame(() => bibBreiten());
   const s = $("#abBibSuche"); if (s?.value) { s.value = ""; s.oninput({ target: s }); }
   $("#abBib .ab-bib-panel")?.scrollTo(0, 0);
   if (!istSchmal() && bibZu) bibUmschalten(true);
@@ -1237,6 +1262,7 @@ function baueBib() {
     $$(".ab-ber-flat", liste).forEach(f => f.hidden = q && !$$(".ab-bib-el:not([hidden])", f).length);
     varSuche(liste, q);
     $(".ab-schnell", bib).hidden = !!q;
+    requestAnimationFrame(() => bibBreiten(liste));
   };
   bib.onclick = e => {
     if (Date.now() - geistKlick < 600) return; // nachlaufender Klick nach dem Einfügen per Finger
@@ -1250,6 +1276,10 @@ function baueBib() {
   };
   $$("[data-sympop]", bib).forEach(el => el.onclick = e => { e.stopPropagation(); symbolWahl(el); });
   bibElAn(bib);
+  /* Breite der Liste ändert sich (Fachwechsel, Einklappen, Fenstergröße) → lange Namen neu verteilen */
+  bibBreitenRO?.disconnect(); let bbT = 0;
+  bibBreitenRO = new ResizeObserver(() => { cancelAnimationFrame(bbT); bbT = requestAnimationFrame(() => bibBreiten(liste)); });
+  bibBreitenRO.observe(liste); requestAnimationFrame(() => bibBreiten(liste));
 }
 
 /* ---------- Auswahl-Pop-up für fertiges Material ----------
