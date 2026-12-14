@@ -861,7 +861,7 @@ function bandAktion(a, el) {
   else if (a === "farbe") { if (!formatZiele()) return; const st = formatStatus() || {}; bandPopup(el, a, () => `<div class="ab-farbraster">${FARBEN.map(([v, n, c]) => `<button class="${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" style="--f:${c}"><i></i>${n}</button>`).join("")}</div><button class="ab-farb-weg" data-fmtweg>${IC.leeren}Formatierung entfernen</button>`,
     pop => { pop.onmousedown = e => e.preventDefault(); pop.onclick = e => { if (e.target.closest("[data-fmtweg]")) { bandPop?.zu(); formatAnwenden("weg"); return; } const b = e.target.closest("[data-farbe]"); if (!b) return; bandPop?.zu(); formatAnwenden("farbe", b.dataset.farbe); }; }, "ab-farbpop"); }
   else if (a.startsWith("gr:")) { const b = selBaustein(); if (!b) return; const cur = (s.groesse || 15) * (b.fs || 1), neu = Math.max(6, Math.min(40, cur + (a.endsWith("+") ? .5 : -.5))); merken(); b.fs = Math.round(neu / (s.groesse || 15) * 1000) / 1000; if (Math.abs(b.fs - 1) < .001) delete b.fs; geaendert(true); }
-  else if (a === "lineatur") bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "lin", k: "lin", ohneBlatt: true }, { t: "wahl", k: "haus", l: "Schreibhaus am Zeilenanfang", o: [["", "Bei Lineatur 1 und 2"], ["an", "Immer"], ["aus", "Aus"]], std: "" }, ...linMassFelder(doc.s)], doc.s, "s", "lp")}</div>`, pop => bindeFelder(pop, doc.s, false), "ab-linbandpop");
+  else if (a === "lineatur") bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "lin", k: "lin", ohneBlatt: true }, { t: "wahl", k: "haus", l: "Schreibhaus am Zeilenanfang", o: [["", "Bei Lineatur 1 und 2"], ["an", "Immer"], ["aus", "Aus"]], std: "" }, { t: "wahl", k: "band", l: "Mittelband", o: [["", "Farbig"], ["aus", "Ohne Farbe"]], std: "" }, ...linMassFelder(doc.s)], doc.s, "s", "lp")}</div>`, pop => bindeFelder(pop, doc.s, false), "ab-linbandpop");
   else if (a === "breite") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "breite" }], A.d, "b", "bb")}</div>`, pop => bindeFelder(pop, A.d, true), "ab-breitepop"); }
   else if (a === "symbole") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => symRaster(A.d), pop => bindeFelder(pop, A.d, true), "ab-sympop"); }
   else if (a.startsWith("fach:")) {
@@ -2483,7 +2483,7 @@ function linPop(b, key, pt) {
   const wert = b[key] || "";
   const reihe = ["1", "2", "3", "4", "5", "k7", "k5", "0"].filter(v => LINEATUR[v]);
   const kachel = (v, name, tip, blatt) => `<button data-v="${v}" class="${(wert || "") === v ? "an" : ""}${blatt ? " blatt" : ""}" data-tip="${esc(tip)}">${linBild(blatt ? (doc.s.lin || "2") : v)}<span>${esc(name)}</span></button>`;
-  pop.innerHTML = `<div class="ab-lin" style="--sp:5">${kachel("", "Blatt", "wie das Blatt", true)}${reihe.map(v => kachel(v, LIN_KURZ[v], LINEATUR[v].name)).join("")}</div><div class="ab-haus-reihe"><span>Haus</span>${[["", "Standard"], ["an", "An"], ["aus", "Aus"]].map(([v, n]) => `<button data-h="${v}" class="${(b.haus || "") === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
+  pop.innerHTML = `<div class="ab-lin" style="--sp:5">${kachel("", "Blatt", "wie das Blatt", true)}${reihe.map(v => kachel(v, LIN_KURZ[v], LINEATUR[v].name)).join("")}</div><div class="ab-haus-reihe"><span>Haus</span>${[["", "Standard"], ["an", "An"], ["aus", "Aus"]].map(([v, n]) => `<button data-h="${v}" class="${(b.haus || "") === v ? "an" : ""}">${n}</button>`).join("")}</div><div class="ab-haus-reihe"><span>Band</span>${[["", "Standard"], ["an", "Farbig"], ["aus", "Ohne"]].map(([v, n]) => `<button data-bd="${v}" class="${(b.band || "") === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
   // Abstände der gewählten Lineatur (wie unter Start → Lineatur; gelten für diese Lineatur auf dem ganzen Blatt)
   const art = wert || doc.s.lin || "2", massF = linMassFelder({ ...doc.s, lin: art });
   if (massF.length) { pop.insertAdjacentHTML("beforeend", `<div class="ab-felder ab-linmass">${felder(massF, doc.s, "s", "lpb")}</div>`); bindeFelder(pop.querySelector(".ab-linmass"), doc.s, false); }
@@ -2497,6 +2497,7 @@ function linPop(b, key, pt) {
   const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
   pop.onclick = e => { const ls = e.target.closest('[data-a="linStandard"]'); if (ls) { merken(); for (const x of ["ob", "mi", "un", "ab"]) delete doc.s["lm" + art + x]; AB.setzeLinEigen(doc.s); geaendert(true); zu(); return; }
     if (e.target.closest(".ab-linmass")) return;
+    const bd = e.target.closest("button[data-bd]"); if (bd) { merken(); if (bd.dataset.bd) b.band = bd.dataset.bd; else delete b.band; geaendert(true); zu(); return; }
     const hb = e.target.closest("button[data-h]"); if (hb) { merken(); if (hb.dataset.h) b.haus = hb.dataset.h; else delete b.haus; geaendert(true); zu(); return; } const bt = e.target.closest("button[data-v]"); if (!bt) return; merken(); b[key] = bt.dataset.v; geaendert(true); zu(); };
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
 }
