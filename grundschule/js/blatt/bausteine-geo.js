@@ -286,7 +286,7 @@ function gbGen(d) {
 baustein("geobrett", {
   name: "Geobrett", kat: "mathe", such: "geobrett punktraster figuren spannen fläche flächeninhalt kästchen zählen geometrie",
   ic: "M5 5h.01M12 5h.01M19 5h.01M5 12h.01M12 12h.01M19 12h.01M5 19h.01M12 19h.01M19 19h.01M5 5l7 14 7-7z",
-  neu: () => ({ anw: GB_ANW.nachspannen, aufbau: "nachspannen", brett: "5", stufe: "mittel", ziel: 4, n: 3, frage: false, fz: 2 }),
+  neu: () => ({ anw: GB_ANW.nachspannen, aufbau: "nachspannen", brett: "5", stufe: "mittel", ziel: 4, n: 4, frage: false, fz: 2 }),
   anw: GB_ANW.nachspannen,
   f: [{ t: "wahl", k: "aufbau", l: "Aufgabe", o: [["nachspannen", "Nachspannen"], ["flaeche", "Fläche bestimmen"], ["ecken", "Ecken und Kanten zählen"], ["erfinden", "Figuren erfinden"]], gen: true },
     { t: "wahl", k: "brett", l: "Geobrett", o: [["3", "3 × 3"], ["4", "4 × 4"], ["5", "5 × 5"]], gen: true },

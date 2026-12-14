@@ -393,7 +393,7 @@ function eigenVerb(inf, er) {
 baustein("konjugieren", {
   name: "Verben konjugieren", kat: "deutsch", such: "verben konjugieren personalformen ich du er sie es wir ihr grundform infinitiv beugen verbformen",
   ic: "M5 5h6M5 10h6M5 15h6M5 20h6M14 5l5 7-5 7",
-  neu: () => ({ anw: KJ_ANW.tabelle, modus: "tabelle", verben: "alle", n: 3, items: [] }),
+  neu: () => ({ anw: KJ_ANW.tabelle, modus: "tabelle", verben: "alle", n: 4, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tabelle", "Personalformen"], ["grundform", "Grundform finden"]], gen: true }, { t: "wahl", k: "verben", l: "Verben", o: [["alle", "Gemischt"], ["regel", "Regelmäßig"], ["unregel", "Unregelmäßig"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 14, gen: true }, { t: "wuerfel" }],
   gen(d) {
     standards(d, KJ_ANW, d.modus || "tabelle"); const pool = (AB.VERBEN || []).filter(v => d.verben === "regel" ? v[5] : d.verben === "unregel" ? !v[5] : true);
