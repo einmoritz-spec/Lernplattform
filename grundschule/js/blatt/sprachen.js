@@ -43,7 +43,7 @@ const norm = s => s.replace(/\s+/g, " ").trim();
 function woerterbuch() {
   if (WB) return WB; WB = new Map();
   const reihe = [];
-  for (const z of (AB.UEB_ROH || "").split("\n")) { const t = z.split("|"); if (t.length !== 9 || /^Reihenfolge/.test(t[0])) continue; const k = norm(t[0]); reihe.push(k); WB.set(k, Object.fromEntries(ALT.map((c, i) => [c, t[i + 1]]))); }
+  for (const z of (AB.UEB_ROH || "").split("\n")) { const t = z.split("|"); if (t.length !== 9 || /^\s*Reihenfolge/.test(t[0])) continue; const k = norm(t[0]); reihe.push(k); WB.set(k, Object.fromEntries(ALT.map((c, i) => [c, t[i + 1]]))); }
   for (const [c, roh] of Object.entries(AB.UEB_SPR || {})) roh.replace(/^\n+|\n+$/g, "").split("\n").forEach((z, i) => { if (reihe[i] && z.trim()) WB.get(reihe[i])[c] = z.trim(); });
   for (const z of (AB.UEB_NEU || "").split("\n")) { const t = z.split("|"); if (t.length !== 13) continue; const k = norm(t[0]); WB.set(k, { ...(WB.get(k) || {}), ...Object.fromEntries(NEU.map((c, i) => [c, t[i + 1].trim()])) }); }
   return WB;
@@ -63,8 +63,9 @@ AB.uebersetze = (text, code) => {
 /* Sprache des Blatts aus dem Zeichen-Kontext */
 AB.blattSprache = c => { const s = c?.doc?.s; return s?.sprache && SP[s.sprache] ? { code: s.sprache, nur: !!(s.spracheNur || s.spracheArt === "nur") } : null; };
 /* beliebigen festen Text setzen – mit Übersetzung je nach Einstellung (darunter klein oder statt des deutschen Texts) */
-AB.satzSprache = (text, o, c) => {
-  const L = AB.blattSprache(c), u = L && text ? AB.uebersetze(text, L.code) : null;
+AB.satzSprache = (text, o, c, x = {}) => {
+  const L = AB.blattSprache(c); let u = L && text ? AB.uebersetze(x.schluessel || text, L.code) : null;
+  if (u && x.form) u = { ...u, t: x.form(u.t) };
   if (!u) return AB.satz(text, o);
   const d = o.size * PT;
   if (L.nur) { const t = AB.uebersetzungSvg(u, { x0: o.x0 || 0, y0: o.y0 || 0, w: o.w, size: o.size, farbe: o.farbe || FARBE.tinte, code: L.code, mitte: o.align === "mitte" }); return { ...t, h: Math.max(t.h, d * 1.3) }; }

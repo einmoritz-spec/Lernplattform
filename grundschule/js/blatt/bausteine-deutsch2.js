@@ -135,7 +135,7 @@ baustein("schreibplan", {
       WFRAGEN.forEach(([f, hilfe]) => {
         const Lz = lineatur(art, c.w - lw - 2, 2);
         svg += S.rect(0, y, lw, Lz.h, { fill: "#eef4fd", farbe: "none", rx: 2 }) + txt(3, y + 6, f, { ...o, b: true, farbe: "#2d6cdf" });
-        if (d.hilfen !== false) { const s = satz(hilfe, { w: lw - 5, size: c.size * .58, fam: AB.bs(), x0: 3, y0: y + 8, lh: 1.15, farbe: FARBE.grau }); svg += s.svg; }
+        if (d.hilfen !== false) { const s = (AB.satzSprache || ((x, oo) => satz(x, oo)))(hilfe, { w: lw - 5, size: c.size * .58, fam: AB.bs(), x0: 3, y0: y + 8, lh: 1.15, farbe: FARBE.grau }, c); svg += s.svg; }
         svg += g(y, Lz.svg, lw + 2); y += Lz.h + 2.5; br.push(y - 1);
       });
       speicher();

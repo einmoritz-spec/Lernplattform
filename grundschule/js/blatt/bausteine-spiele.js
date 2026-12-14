@@ -46,8 +46,16 @@ const maxPaare = art => ({ plus10: 9, minus10: 9, plus20: 16, minus20: 18, pm20:
 
 /* ---------- gemeinsame Felder ---------- */
 const PAARE = [["aufgabe", "Aufgabe – Ergebnis"], ["bildwort", "Bild – Wort"], ["bildbild", "Bild – Bild"], ["eigen", "Selbst eingeben"]];
-const istBild = d => ["bildwort", "bildbild", "bildbildwort", "beidewort", "bildzwei", "zweiwort"].includes(d.paare);
-const zweiArt = d => d.paare === "bildzwei" || d.paare === "zweiwort";
+const istBild = d => d.typ === "memory" || ["bildwort", "bildbild", "bildbildwort", "beidewort", "bildzwei", "zweiwort"].includes(d.paare);
+/* Memory: jede Karte des Paars einzeln einstellbar – Bild, zweites Bild (z. B. Blatt statt Baum) oder Wort, Bild auf Wunsch mit Wort */
+const SEITE_ALT = { bildwort: ["bild", "wort", 0, 0], bildbild: ["bild", "bild", 0, 0], bildbildwort: ["bild", "bild", 0, 1], beidewort: ["bild", "bild", 1, 1], bildzwei: ["bild", "bild2", 0, 0], zweiwort: ["bild", "bild2", 1, 1] };
+function memSeiten(d) {
+  if (!d.s1) { const a = SEITE_ALT[d.paare] || SEITE_ALT.bildwort; d.s1 = a[0]; d.s2 = a[1]; d.w1 = !!a[2]; d.w2 = !!a[3]; }
+  if (!hatZwei(d)) { if (d.s1 === "bild2") d.s1 = "bild"; if (d.s2 === "bild2") d.s2 = "bild"; }
+  if (d.s1 === "wort" && d.s2 === "wort") d.s2 = "bild";
+  return [[d.s1, d.w1], [d.s2, d.w2]];
+}
+const zweiArt = d => d.typ === "memory" ? hatZwei(d) && (d.s1 === "bild2" || d.s2 === "bild2") : (d.paare === "bildzwei" || d.paare === "zweiwort");
 /* Memory: nur Arten mit Bildern; „Baum und Blatt“ nur bei Sätzen mit zweitem Bild */
 const MEMORY_PAARE = [["bildwort", "Bild – Wort"], ["bildbild", "Bild – gleiches Bild"], ["bildbildwort", "Bild – Bild mit Wort"], ["beidewort", "Beide mit Bild und Wort"]];
 const hatZwei = d => satzVon(d).items.some(it => it.f2);
@@ -72,7 +80,7 @@ const felder = (o = {}) => [
 function erzeuge(d) {
   if (d.paare === "aufgabe") d.p = rechenPaare(d.rechnen || "plus20", Math.min(+d.n || 8, maxPaare(d.rechnen)));
   else if (d.paare === "eigen") d.p = eigenePaare(d);
-  else { if (zweiArt(d) && !satzVon(d).items.some(it => it.f2)) d.paare = "bildwort"; const l = bilderVon(d); d.bilder = l; d._satz = d.satz; d.p = mischen(l).map(f => ({ f })); }
+  else { if (d.typ !== "memory" && zweiArt(d) && !satzVon(d).items.some(it => it.f2)) d.paare = "bildwort"; const l = bilderVon(d); d.bilder = l; d._satz = d.satz; d.p = mischen(l).map(f => ({ f })); }
   if (d.paare === "aufgabe") d.n = d.p.length;
   d.mix = Array.from({ length: 2 * d.p.length + 2 }, () => Math.random());
 }
@@ -104,6 +112,7 @@ function inhalt(d, c, x, y, w, h, teil) {
 function seiten(d, p) {
   if (d.paare === "aufgabe" || d.paare === "eigen") return [{ t: p.a }, { t: p.e }];
   const it = itemVon(d, p.f); if (!it) return [{ t: "?" }, { t: "?" }];
+  if (d.typ === "memory") return memSeiten(d).map(([art, w]) => art === "wort" ? { t: wortVon(d, it) } : { bild: it, zwei: art === "bild2" && !!it.f2, ...(w ? { t: wortVon(d, it) } : {}) });
   if (d.paare === "bildbild") return [{ bild: it }, { bild: it }];
   if (d.paare === "bildbildwort") return [{ bild: it }, { bild: it, t: wortVon(d, it) }];
   if (d.paare === "beidewort") return [{ bild: it, t: wortVon(d, it) }, { bild: it, t: wortVon(d, it) }];
@@ -126,9 +135,20 @@ function kartenRaster(n, sp, kw, kh, x0) {
 baustein("memory", {
   name: "Memory", kat: "quiz", ohneBeispiel: true, such: "memory paare kärtchen karten ausschneiden spiel aufgabe ergebnis bild wort einmaleins",
   ic: "M3 4h8v8H3zM13 4h8v8h-8zM3 14h8v6H3zM13 14h8v6h-8zM6 7.5h2M16 8h2",
-  neu: () => ({ anw: "Schneide die Karten aus. Spielt Memory: Findet die Paare.", sym: ["schneiden"], paare: "bildzwei", satz: "sb-baeume-laubbaeume", gr: 32 }),
+  neu: () => ({ anw: "Schneide die Karten aus. Spielt Memory: Findet die Paare.", sym: ["schneiden"], paare: "bild", s1: "bild", s2: "bild2", w1: false, w2: false, satz: "sb-baeume-laubbaeume", gr: 32 }),
   anw: "Schneide die Karten aus. Spielt Memory: Findet die Paare.",
-  f: felder({ paare: MEMORY_PAARE, extra: [{ t: "zahl", k: "gr", l: "Kartengröße (mm)", min: 20, max: 60, step: 2 }] }),
+  f: [
+    satzFeld,
+    ...[1, 2].flatMap(n => {
+      const l = n === 1 ? "Karte oben" : "Karte unten", o = [["bild", "Bild"], ["wort", "Wort"]], o2 = [["bild", "Bild"], ["bild2", "Zweites Bild (z. B. Blatt)"], ["wort", "Wort"]];
+      return [{ t: "wahl", k: "s" + n, l, o, gen: true, wenn: d => (memSeiten(d), !hatZwei(d)) }, { t: "wahl", k: "s" + n, l, o: o2, gen: true, wenn: d => (memSeiten(d), hatZwei(d)) },
+        { t: "an", k: "w" + n, l: "Wort unter dem Bild", wenn: d => d["s" + n] !== "wort" }];
+    }),
+    bilderFeld,
+    { t: "an", k: "artikel", l: "Mit Artikel (der, die, das)" },
+    { t: "zahl", k: "gr", l: "Kartengröße (mm)", min: 20, max: 60, step: 2 },
+    { t: "wuerfel", l: "Neu mischen" },
+  ],
   gen: erzeuge,
   /* jedes Paar steht senkrecht zusammen: oben die Aufgabe bzw. das Bild, direkt darunter die Antwort */
   render(d, c) {
