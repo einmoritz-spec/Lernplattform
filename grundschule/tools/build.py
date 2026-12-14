@@ -17,6 +17,7 @@ ABSCHNITTE = {
     "werkzeug": "Werkzeug",
     "aufgaben": "Aufgaben",
     "versuche": "Versuche",
+    "rezepte": "Rezepte",
     "ideen": "Unterrichtsideen",
     "spiele": "Spiele und Methoden",
     "differenzierung": "Differenzierung",
@@ -27,6 +28,10 @@ TITEL_ZU_KEY = {v.lower(): k for k, v in ABSCHNITTE.items()}
 TITEL_ZU_KEY.update({"typische fehlvorstellungen": "fehler", "experimente": "versuche"})
 
 FEHLER = []
+REZEPTE = []          # alle :::rezept-Blöcke des Portals (für die Rezeptübersicht)
+AKTUELL = {}          # Thema, das gerade gebaut wird
+REZEPT_GRUPPEN = ["Getränke", "Frühstück und Müsli", "Aufstriche und Dips", "Salate", "Gemüse und Obst", "Warme Gerichte", "Backen", "Süße Speisen"]
+REZEPT_UEBERSICHT = '<div class="rezept-alle"></div>'
 REIHE = {
     "werken": "werkraum-sicherheit planen-orientierungshilfen messen-anreissen praesentieren-bewerten papier-sorten falten-falzen schneiden-kleben kleisterpapier-schoepfen buchbinden fasern-faeden knoten-flechten filzen naehen-sticken weben holz-baum-brett saegen-feilen-schleifen bohren-nageln-leimen oberflaechen konstruktionen fahrzeugbau foerdertechnik stromkreis-modell energie-kraftwerk motor-getriebe roboterspiel-algorithmen grafisch-programmieren",
     "schulgarten": "gartenarten schulgarten-gestalten gartengeraete gaertnern-ohne-garten blumen-zierpflanzen kletterpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren faerbe-faser-oelpflanzen ernte-verwertung saatgut-vermehrung nuetzlinge lebensraeume-biotope garten-sinne forschen-im-garten gartenjahr-klima",
@@ -69,6 +74,93 @@ def quelle(m):
     return f'<a class="quelle" href="#" data-buch="{art}|{erste}" data-tip="{html.escape(tip)}">S. {ref}</a>'
 
 
+def rezept_daten(kopf, zeilen):
+    """:::rezept Name [[mat mog:11]] [[mat mfj:31]] + Felder portionen, herd, jahreszeit, gruppe, zeit."""
+    m = re.match(r"^(.*?)\s*((?:\[\[.+?\]\]\s*)*)$", kopf)
+    name, belege = m.group(1).strip(), re.findall(r"\[\[mat\s+([a-z]+):([^\]\s]+)\]\]", m.group(2))
+    if not belege:
+        return None
+    r = {"name": name, "quellen": [f"{w}:{n}" for w, n in belege], "gruppe": "", "portionen": "", "herd": "", "jahreszeit": "", "zeit": ""}
+    for z in zeilen:
+        mz = re.match(r"^(portionen|herd|jahreszeit|gruppe|zeit):\s*(.*)$", z.strip())
+        if mz:
+            r[mz.group(1)] = mz.group(2).strip()
+        elif z.strip():
+            FEHLER.append(f"{AKTUELL.get('id', '?')}: Rezept „{name}“: unbekannte Zeile {z.strip()[:30]}")
+    if r["gruppe"] and r["gruppe"] not in REZEPT_GRUPPEN:
+        FEHLER.append(f"{AKTUELL.get('id', '?')}: Rezept „{name}“: unbekannte Gruppe {r['gruppe']}")
+    return r
+
+
+def rezept_schluessel(name):
+    n = name.lower().replace("der jahreszeit", "").replace("der saison", "")
+    return re.sub(r"[^a-zäöüß]", "", n)
+
+
+HERD_SVG = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M4 13h16M8 5v1.5M12 4v2.5M16 5v1.5"/></svg>'
+PORTION_SVG = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="7"/><path d="M12 6v-2M3 13h2M19 13h2"/></svg>'
+
+
+def rezept_karte(r, themen=None):
+    erste = r["quellen"][0]; wid = erste.split(":")[0]
+    werke = _werke()
+    chips = []
+    if r.get("herd"):
+        ohne = r["herd"].lower() in ("nein", "ohne", "ohne herd")
+        chips.append(f'<span class="rz-chip{" rz-ohne" if ohne else ""}">{HERD_SVG}{"ohne Herd" if ohne else html.escape(r["herd"])}</span>')
+    if r.get("portionen"):
+        chips.append(f'<span class="rz-chip">{PORTION_SVG}{html.escape(r["portionen"])}</span>')
+    if r.get("zeit"):
+        chips.append(f'<span class="rz-chip">{html.escape(r["zeit"])}</span>')
+    quellen = "".join(f'<a class="quelle" href="#" data-buch="{q.split(":")[0]}|{q}" data-tip="{html.escape(werke.get(q.split(":")[0], {}).get("titel", ""))}">{html.escape(werke.get(q.split(":")[0], {}).get("kurz", q))}</a>' for q in r["quellen"])
+    th = ""
+    if themen:
+        th = "".join(f'<a class="rz-thema" href="#/thema/{f}/{t}">{html.escape(n)}</a>' for f, t, n in themen)
+    jz = f'<small>{html.escape(r["jahreszeit"])}</small>' if r.get("jahreszeit") else ""
+    ohne = ' data-ohne="1"' if r.get("herd", "").lower() in ("nein", "ohne", "ohne herd") else ""
+    return (f'<div class="rezept" data-buch="{wid}|{erste}" data-gruppe="{html.escape(r.get("gruppe", ""))}"{ohne}>'
+            f'<b>{html.escape(r["name"])}</b>{jz}{f"<div class=rz-chips>{chr(10).join(chips)}</div>" if chips else ""}'
+            f'<div class="rz-quellen">{quellen}{th}</div></div>')
+
+
+def rezept_raster(paare):
+    reihenfolge = []
+    for g, h in paare:
+        if g not in [x[0] for x in reihenfolge]:
+            reihenfolge.append((g, []))
+        [x for x in reihenfolge if x[0] == g][0][1].append(h)
+    out = ""
+    for g, hs in reihenfolge:
+        if g and len(reihenfolge) > 1:
+            out += f'<h4 class="steck-gruppe">{html.escape(g)}</h4>'
+        out += '<div class="rezept-raster">' + "".join(hs) + "</div>"
+    return out
+
+
+def rezept_uebersicht():
+    """Alle Rezepte des Portals, gleiche Namen zusammengeführt, nach Gruppe geordnet, mit Filtern."""
+    sammlung = {}
+    for r in REZEPTE:
+        k = rezept_schluessel(r["name"])
+        if k not in sammlung:
+            sammlung[k] = dict(r, quellen=list(r["quellen"]), themen=[])
+        else:
+            for q in r["quellen"]:
+                if q not in sammlung[k]["quellen"]:
+                    sammlung[k]["quellen"].append(q)
+            for f in ("herd", "portionen", "jahreszeit", "zeit", "gruppe"):
+                sammlung[k][f] = sammlung[k][f] or r[f]
+        t = (r["fach"], r["thema"], r["titelThema"])
+        if r["thema"] and t not in sammlung[k]["themen"]:
+            sammlung[k]["themen"].append(t)
+    liste_ = sorted(sammlung.values(), key=lambda r: (REZEPT_GRUPPEN.index(r["gruppe"]) if r["gruppe"] in REZEPT_GRUPPEN else 99, r["name"].lower()))
+    gruppen = [g for g in REZEPT_GRUPPEN if any(r["gruppe"] == g for r in liste_)]
+    filter_ = ('<div class="rezept-filter"><button class="rz-f" data-f="ohne">ohne Herd</button>'
+               + "".join(f'<button class="rz-f" data-f="g:{html.escape(g)}">{html.escape(g)}</button>' for g in gruppen) + "</div>")
+    karten = rezept_raster([(r["gruppe"], rezept_karte(r, [t for t in r["themen"] if t[1] != "kochen"])) for r in liste_])
+    return filter_ + karten, liste_
+
+
 def md(text):
     """Kleines Markdown: Absätze, Listen, Zwischenüberschriften, Merkkästen, Bilder."""
     out, liste, para = [], None, []
@@ -89,6 +181,21 @@ def md(text):
     tabelle = []
     steck_puffer = []   # [(gruppe, html)] aufeinanderfolgende Steckbriefe
     steck_zeilen = None
+    rezept_puffer = []  # [(gruppe, html)] aufeinanderfolgende Rezeptkarten
+    rezept_zeilen = None
+
+    def rezept(kopf, zeilen):
+        r = rezept_daten(kopf, zeilen)
+        if not r:
+            FEHLER.append(f"{AKTUELL.get('id', '?')}: Rezept ohne Material-Verweis: {kopf[:40]}"); return
+        r.update({"thema": AKTUELL.get("id", ""), "fach": AKTUELL.get("fach", ""), "titelThema": AKTUELL.get("titel", "")})
+        REZEPTE.append(r)
+        rezept_puffer.append((r["gruppe"], rezept_karte(r)))
+
+    def flush_rezept():
+        if not rezept_puffer:
+            return
+        out.append(rezept_raster(rezept_puffer)); rezept_puffer.clear()
 
     def steckbrief(kopf, zeilen):
         m = re.match(r"^(.*?)\s*((?:\[\[.+?\]\]\s*)*)$", kopf)
@@ -150,6 +257,20 @@ def md(text):
             else:
                 steck_zeilen[1].append(s)
             continue
+        if rezept_zeilen is not None:
+            if s == ":::":
+                rezept(*rezept_zeilen); rezept_zeilen = None
+            else:
+                rezept_zeilen[1].append(s)
+            continue
+        if s == ":::rezeptuebersicht":
+            flush_para(); flush_liste(); flush_tabelle(); flush_rezept()
+            out.append(REZEPT_UEBERSICHT); continue
+        if s.startswith(":::rezept"):
+            flush_para(); flush_liste(); flush_tabelle(); flush_steck()
+            rezept_zeilen = (s[len(":::rezept"):].strip(), []); continue
+        if s and rezept_puffer:
+            flush_rezept()
         if s.startswith(":::steckbrief"):
             flush_para(); flush_liste(); flush_tabelle()
             steck_zeilen = (s[len(":::steckbrief"):].strip(), []); continue
@@ -186,7 +307,9 @@ def md(text):
         if liste and raw.startswith("  "):
             liste[1][-1] += " " + s; continue
         flush_liste(); para.append(s)
-    flush_para(); flush_liste(); flush_tabelle(); flush_steck()
+    flush_para(); flush_liste(); flush_tabelle(); flush_steck(); flush_rezept()
+    if rezept_zeilen is not None:
+        FEHLER.append("Rezept ohne Abschluss „:::“: " + rezept_zeilen[0])
     if steck_zeilen is not None:
         FEHLER.append("Steckbrief ohne Abschluss „:::“: " + steck_zeilen[0])
     return "".join(out), bilder
@@ -264,6 +387,7 @@ def baue_thema(pfad, fach):
     src = pfad.read_text(encoding="utf-8")
     kopf, rumpf = frontmatter(src, pfad)
     tid = pfad.stem
+    AKTUELL.clear(); AKTUELL.update({"id": tid, "fach": fach, "titel": kopf.get("titel", tid)})
     teile = re.split(r"^## (.+)$", rumpf, flags=re.M)
     abschnitte, aufgaben, wortschatz, bilder, volltext = [], [], [], [], []
     werkzeuge = liste(kopf.get("werkzeug", ""))
@@ -448,6 +572,16 @@ def main():
             thema, meta = baue_thema(p, fach)
             (ziel / f"{p.stem}.json").write_text(json.dumps(thema, ensure_ascii=False), encoding="utf-8")
             index.append(meta)
+    if REZEPTE:
+        uebersicht, liste_ = rezept_uebersicht()
+        for pf in (daten / "themen").glob("*/*.json"):
+            txt = pf.read_text(encoding="utf-8")
+            if json.dumps(REZEPT_UEBERSICHT)[1:-1] in txt:
+                t = json.loads(txt)
+                for a in t["abschnitte"]:
+                    a["html"] = a["html"].replace(REZEPT_UEBERSICHT, '<div class="rezept-alle">' + uebersicht + "</div>")
+                pf.write_text(json.dumps(t, ensure_ascii=False), encoding="utf-8")
+        (daten / "rezepte.json").write_text(json.dumps(liste_, ensure_ascii=False), encoding="utf-8")
     lehrplaene = {}
     alle_ids = set()
     for p in sorted((ROOT / "lehrplaene").glob("*.md")):

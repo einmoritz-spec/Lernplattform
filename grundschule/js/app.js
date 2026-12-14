@@ -285,6 +285,15 @@ async function zeigeThema(fach, id) {
     });
     box.replaceWith(karten);
   });
+  $$(".rezept-alle").forEach(box => {
+    const an = new Set();
+    const filtern = () => {
+      const g = [...an].filter(f => f.startsWith("g:")).map(f => f.slice(2)), ohne = an.has("ohne");
+      $$(".rezept", box).forEach(r => r.classList.toggle("versteckt", (ohne && !r.dataset.ohne) || (g.length > 0 && !g.includes(r.dataset.gruppe))));
+      $$(".rezept-raster", box).forEach(r => { const leer = !r.querySelector(".rezept:not(.versteckt)"); r.classList.toggle("versteckt", leer); const h = r.previousElementSibling; if (h?.classList.contains("steck-gruppe")) h.classList.toggle("versteckt", leer); });
+    };
+    $$(".rz-f", box).forEach(b => b.onclick = e => { e.stopPropagation(); const f = b.dataset.f; an.has(f) ? an.delete(f) : an.add(f); b.classList.toggle("an", an.has(f)); filtern(); });
+  });
   $$('.abschnitt[data-key="versuche"] .versuch').forEach(k => {
     const ref = [...k.querySelectorAll(".quelle[data-buch]")].map(q => q.dataset.buch.split("|")).find(([id, r]) => (id === "lkbm" || r.includes(":")) && Z.mat?.[r])?.[1];
     if (!ref || !Z.mat?.[ref]) return;
