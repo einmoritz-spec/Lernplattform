@@ -82,13 +82,13 @@ const pfeilbild = (art, w, o) => art === "strahl" ? strahl(w, o) : kette(w, o);
 AB.taPfeil = pfeilbild;
 
 baustein("textaufgabe", {
-  name: "Textaufgabe", kat: "mathe", ic: "M5 4h14v16H5zM8 8h8M8 11h8M8 14h4M13 16h3",
+  name: "Textaufgabe", kat: "mathe", nummer: true, ic: "M5 4h14v16H5zM8 8h8M8 11h8M8 14h4M13 16h3",
   such: "textaufgabe textaufgaben sachaufgabe sachaufgaben duden rechnung antwort antwortsatz überschlag pfeilbild kapitänsaufgabe geld längen gewichte rauminhalte zeit abschlusstest",
   neu: () => ({ aufgabe: "s06-1", rechnen: "auto", hoehe: 0, kaesten: 0, umkehr: true, neben: "auto", bild: true, antwort: true, nr: "" }),
   f: [
     { t: "katwahl", k: "aufgabe", l: "Aufgabe", o: OPT },
     { t: "lang", k: "text", l: "Aufgabentext (leer = Original)", zeilen: 4 },
-    { t: "text", k: "nr", l: "Nummer (z. B. 1)" },
+    { t: "text", k: "nr", l: "Eigene Nummer (leer = automatisch)" },
     { t: "wahl", k: "rechnen", l: "Rechenfeld", o: RECHNEN },
     { t: "zahl", k: "hoehe", l: "Höhe Rechenfeld (mm, 0 = Vorlage)", min: 0, max: 120, step: 2, wenn: d => { const a = artVon(d, DATA().find(x => x[0] === d.aufgabe)); return a !== "keine" && (!istPfeil(a) || nebenAn(d)); } },
     { t: "zahl", k: "kaesten", l: "Felder im Pfeilbild (0 = Vorlage)", min: 0, max: 6, step: 1, wenn: d => istPfeil(artVon(d, DATA().find(x => x[0] === d.aufgabe))) },
@@ -104,12 +104,15 @@ baustein("textaufgabe", {
     const bildOk = T && T[7] && d.bild !== false;
     let bw = 0, bh = 0;
     if (bildOk) { const r = T[8] || .75; bw = Math.min(c.w * .3, 48); bh = bw * r; if (bh > 42) { bh = 42; bw = bh / r; } }
-    const tw = c.w - (bw ? bw + 5 : 0) - (d.nr ? 8 : 0);
-    const tx0 = d.nr ? 8 : 0;
+    // Nummer wie bei allen Aufgaben: automatisch fortlaufend (aus mit „Aufgaben nummerieren“), eigene Nummer überschreibt
+    const nr = c.nr ? (String(d.nr || "").trim() || c.nr) : "";
+    const dm = size * .3528, rr = dm * .56;
+    const tx0 = nr ? 2 * rr + 2.2 : 0;
+    const tw = c.w - (bw ? bw + 5 : 0) - tx0;
     const runs = text;
     const s = satz(runs, { w: tw, size, fam, align: "links", x0: tx0, y0: 0 });
     let svg = s.svg;
-    if (d.nr) svg += S.kreis(3.2, size * .35 + .8, 3.2, { d: .4 }) + txt(3.2, size * .35 + 2.4, String(d.nr), { fam, size: size * .85, anchor: "mitte", fett: true });
+    if (nr) svg += S.kreis(rr, dm * .62, rr, { d: .35 }) + txt(rr, dm * .62 + dm * .3, String(nr), { fam: "Andika", size: size * .78, b: true, anchor: "mitte" });
     let y = Math.max(s.h, bh);
     if (bildOk) svg += S.bild("bilder/textaufgaben/" + T[7] + ".webp", c.w - bw, Math.max(0, (y - bh) / 2), bw, bh);
     y += 3;
@@ -163,7 +166,8 @@ AB.B.textaufgabe.word = async (d, c, W) => {
   const out = [];
   let bw = 0, bh = 0;
   if (bildOk) { const r = T[8] || .75; bw = Math.min(c.w * .3, 48); bh = bw * r; if (bh > 42) { bh = 42; bw = bh / r; } }
-  const abs = W.text((d.nr ? d.nr + ")  " : "") + text, {});
+  const nr = c.nr ? (String(d.nr || "").trim() || c.nr) : "";
+  const abs = W.text((nr ? nr + ")  " : "") + text, {});
   if (bildOk) {
     const img = await W.bild(AB.S.bild("bilder/textaufgaben/" + T[7] + ".webp", 0, 0, bw, bh), bw, bh, { align: "rechts" });
     out.push(W.tab([[{ inhalt: abs }, { inhalt: [img] }]], { breite: c.w, spalten: [c.w - bw - 6, bw + 6] }));

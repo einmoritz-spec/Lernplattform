@@ -160,6 +160,7 @@ function rendere(b, c, nr) {
   const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + "|" + nr + "|" + JSON.stringify(lhB) + JSON.stringify(lhA);
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
+  if (def?.nummer) c = { ...c, nr: nr || 0 };
   let r, tx = null;
   try {
     let body, a, nBody = 0, eng = false, restF = 0;
@@ -252,7 +253,7 @@ function layout(doc, o = {}) {
     for (const t of z.teile) {
       const w = t.f * (cw + ABSTAND) - ABSTAND;
       const def = B[t.b.typ];
-      const hatNr = s.nummern !== false && def.anw !== undefined && (t.b.anw || "").trim() && t.b.nr !== false;
+      const hatNr = s.nummern !== false && t.b.nr !== false && (def.nummer || (def.anw !== undefined && (t.b.anw || "").trim()));
       t.nr = hatNr ? ++nr : 0;
       t.x = xx; t.w = z.teile.length === 1 && t.f < 1 ? w : w; t.r = rendere(t.b, ctxBaustein(c0, t.b, w), t.nr);
       xx += w + ABSTAND;
