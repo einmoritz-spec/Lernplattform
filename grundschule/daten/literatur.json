@@ -108,7 +108,7 @@
   "seiten": 96,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/wf.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Waldfibel.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -123,7 +123,7 @@
   "seiten": 56,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/wfe.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Waldfibel-LeichteSprache.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -138,7 +138,7 @@
   "seiten": 96,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/wb.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/UnsereWaldbaeume.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -153,7 +153,7 @@
   "seiten": 7,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/wbp.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/UnsereWaldbaeumePoster.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -168,7 +168,7 @@
   "seiten": 32,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/tiw.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Ein-Tag-im-Wald.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -183,7 +183,7 @@
   "seiten": 6,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/wkk.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/WaldKlammerkarten.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -198,7 +198,7 @@
   "seiten": 8,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/wdo.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/WaldDominospiel.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -213,7 +213,7 @@
   "seiten": 6,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/whb.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/WaldHerbarium.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -228,7 +228,7 @@
   "seiten": 92,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/gwf.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Gewaesserfibel.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -243,7 +243,7 @@
   "seiten": 80,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/gaf.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Gartenfibel.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -273,7 +273,7 @@
   "seiten": 96,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/laf.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Landfibel.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -288,7 +288,7 @@
   "seiten": 64,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/lef.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Leckerfibel.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -303,7 +303,7 @@
   "seiten": 60,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/htf.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Haustierfibel.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -318,7 +318,7 @@
   "seiten": 8,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/hta.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Arbeitsheft-Haustiere.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -348,7 +348,7 @@
   "seiten": 16,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/zgt.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/zgfdT_Lehrkraefte_3-6.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
@@ -363,7 +363,7 @@
   "seiten": 9,
   "versatz": 0,
   "drive": "",
-  "pdf": "literatur/bmleh/zgtab.pdf",
+  "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/zgfdT_Arbeitsblattheft_3-6.pdf?__blob=publicationFile",
   "reihe": "bmleh"
  },
  {
