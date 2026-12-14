@@ -37,7 +37,7 @@ bilder = []
 with tempfile.TemporaryDirectory() as td:
     for i, pg in enumerate(pgs, 1):
         base = Path(td) / "s"
-        subprocess.run(["pdftoppm", "-f", str(pg), "-l", str(pg), "-r", "220", "-png", "-singlefile", str(pdf), str(base)], check=True)
+        subprocess.run(["pdftoppm", "-f", str(pg), "-l", str(pg), "-scale-to", "2600", "-png", "-singlefile", str(pdf), str(base)], check=True)
         name = f"{stem}.webp" if len(pgs) == 1 else f"{stem}-{i}.webp"
         Image.open(str(base) + ".png").convert("RGB").save(out / name, "WEBP", quality=88, method=6)
         bilder.append(f"bilder/material/{name}")

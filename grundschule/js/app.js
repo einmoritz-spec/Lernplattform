@@ -663,10 +663,10 @@ async function buchOeffne(id, ref) {
 /* Originalseite des Materials als Pop-up: nur diese Seite, als PDF speichern oder drucken */
 function matBlatt(ref) {
   const m = Z.mat?.[ref]; if (!m) return;
-  const pdf = m.bild.replace(/\.(png|webp)$/, ".pdf"), name = `Material ${ref} – ${m.titel}.pdf`.replace(/[?:"*<>|\/]/g, "");
+  const pdf = m.bild.replace(/\.(png|webp)$/, ".pdf"), neu = ref.includes(":"), name = (neu ? `${m.titel}.pdf` : `Material ${ref} – ${m.titel}.pdf`).replace(/[?:"*<>|\/]/g, "");
   $("#matPop")?.remove();
   const el = document.createElement("div"); el.className = "mat-pop"; el.id = "matPop";
-  el.innerHTML = `<div class="mat-box"><div class="mat-kopf"><b>Material ${esc(ref)} · ${esc(m.titel)}</b>
+  el.innerHTML = `<div class="mat-box"><div class="mat-kopf"><b>${neu ? "" : `Material ${esc(ref)} · `}${esc(m.titel)}</b>
     <a class="knopf" href="${esc(pdf)}" download="${esc(name)}">${ICON.runter || ""}PDF speichern</a>
     <button class="knopf" id="matDruck">${ICON.blatt}Drucken</button><button class="mat-zu" aria-label="Schließen">×</button></div>
     <div class="mat-seite">${(m.bilder || [m.bild]).map(b => `<img src="${esc(b)}" alt="${esc(m.titel)}">`).join("")}</div></div>`;
