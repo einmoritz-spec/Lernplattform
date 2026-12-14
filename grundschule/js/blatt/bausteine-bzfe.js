@@ -5,15 +5,15 @@
 const Z = "bilder/sachunterricht/obst-gemuese/zeichnungen/";
 const it = s => s.split(";").map(e => { const [f, w, a] = e.split(","); return { f, w, a }; });
 AB.bildsatz("obst-zeichnungen", {
-  name: "Obst", ordner: Z, endung: ".webp", quelle: "Zeichnungen: BZfE, Mein Obst- und Gemüsetag, CC BY-NC-SA 4.0",
+  name: "Obst", kat: "Obst, Gemüse und Getreide", ordner: Z, endung: ".webp", quelle: "Zeichnungen: BZfE, Mein Obst- und Gemüsetag, CC BY-NC-SA 4.0",
   items: it("apfel,Apfel,der;banane,Banane,die;kiwi,Kiwi,die;blaubeeren,Blaubeeren,die;grapefruit,Grapefruit,die;mirabelle,Mirabelle,die;wassermelone,Wassermelone,die;apfelsine,Apfelsine,die;traube,Traube,die;johannisbeeren,Johannisbeeren,die;birne,Birne,die;kirschen,Kirschen,die;aprikose,Aprikose,die;pflaume,Pflaume,die;erdbeere,Erdbeere,die;walnuss,Walnuss,die;zitrone,Zitrone,die;haselnuss,Haselnuss,die;himbeere,Himbeere,die;ananas,Ananas,die;mandarine,Mandarine,die;pfirsich,Pfirsich,der;brombeere,Brombeere,die;feige,Feige,die"),
 });
 AB.bildsatz("gemuese-zeichnungen", {
-  name: "Gemüse", ordner: Z, endung: ".webp", quelle: "Zeichnungen: BZfE, Mein Obst- und Gemüsetag, CC BY-NC-SA 4.0",
+  name: "Gemüse", kat: "Obst, Gemüse und Getreide", ordner: Z, endung: ".webp", quelle: "Zeichnungen: BZfE, Mein Obst- und Gemüsetag, CC BY-NC-SA 4.0",
   items: it("tomate,Tomate,die;paprika,Paprika,der;zwiebel,Zwiebel,die;kuerbis,Kürbis,der;chinakohl,Chinakohl,der;zuckermais,Zuckermais,der;radieschen,Radieschen,das;kohlrabi,Kohlrabi,der;feldsalat,Feldsalat,der;lauch,Lauch,der;zucchini,Zucchini,die;brokkoli,Brokkoli,der;kohl,Kohl,der;fenchel,Fenchel,der;aubergine,Aubergine,die;spinat,Spinat,der;pilz,Pilz,der;blumenkohl,Blumenkohl,der;gurke,Gurke,die;moehre,Möhre,die;salat,Salat,der;erbsen,Erbsen,die;sellerie,Sellerie,der;bohnen,Bohnen,die"),
 });
 AB.bildsatz("getreideprodukte", {
-  name: "Getreideprodukte", ordner: "bilder/sachunterricht/getreide-brot/", endung: ".webp", quelle: "Fotos: BZfE, Mein Getreidetag, CC BY-NC-SA 4.0",
+  name: "Getreideprodukte", kat: "Obst, Gemüse und Getreide", ordner: "bilder/sachunterricht/getreide-brot/", endung: ".webp", quelle: "Fotos: BZfE, Mein Getreidetag, CC BY-NC-SA 4.0",
   items: it("baguette,Baguette,das;broetchen,Brötchen,das;croissant,Croissant,das;fladenbrot,Fladenbrot,das;haferflocken,Haferflocken,die;knaeckebrot,Knäckebrot,das;laugengebaeck,Laugengebäck,das;maisflocken,Maisflocken,die;mischbrot,Mischbrot,das;nudeln,Nudeln,die;popcorn,Popcorn,das;reis,Reis,der;semmelknoedel,Semmelknödel,der;toastbrot,Toastbrot,das;vollkornbroetchen,Vollkornbrötchen,das;vollkornbrot-grob,Vollkornbrot,das;vollkornnudeln,Vollkornnudeln,die;vollkornreis,Vollkornreis,der;weissbrot,Weißbrot,das"),
 });
 

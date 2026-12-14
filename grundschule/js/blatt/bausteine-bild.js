@@ -9,7 +9,7 @@ const L = FARBE.loes;
 const SAETZE = AB.bildsaetze = AB.bildsaetze || {};
 AB.bildsatz = (id, def) => { SAETZE[id] = def; };
 AB.bildsatz("gartengeraete", {
-  name: "Gartengeräte", ordner: "bilder/schulgarten/geraete/", quelle: "Abb. nach Lehnert u. a. 2016, S. 29",
+  name: "Gartengeräte", kat: "Schulgarten", ordner: "bilder/schulgarten/geraete/", quelle: "Abb. nach Lehnert u. a. 2016, S. 29",
   items: [
     { f: "spaten", w: "Spaten", a: "der", z: "Erde umgraben" },
     { f: "schaufel", w: "Schaufel", a: "die", z: "lockere Erde und Kompost umschichten" },
@@ -31,6 +31,20 @@ AB.bildsatz("gartengeraete", {
     { f: "handrechen", w: "Handrechen", a: "der" },
   ],
 });
+/* Text an Leerzeichen oder Bindestrich in 2 oder 3 Zeilen teilen; je Zeilenzahl die Teilung mit der kürzesten längsten Zeile */
+const zeilenTeilen = t => {
+  const st = []; for (let i = 1; i < t.length - 1; i++) if (t[i] === " " || t[i - 1] === "-") st.push(i);
+  const breit = z => Math.max(...z.map(x => txtBreite(x, { size: 1 })));
+  const cut = (pos) => { const z = []; let a = 0; for (const p of pos) { z.push(t.slice(a, p).trim()); a = p; } z.push(t.slice(a).trim()); return z; };
+  const out = [];
+  for (const n of [2, 3]) {
+    let best = null;
+    const probe = pos => { const z = cut(pos), m = breit(z); if (!best || m < best.m) best = { z, m }; };
+    if (n === 2) st.forEach(p => probe([p])); else st.forEach((p, a) => st.slice(a + 1).forEach(q => probe([p, q])));
+    if (best) out.push(best.z);
+  }
+  return out;
+};
 const satzVon = d => SAETZE[d.satz] || Object.values(SAETZE)[0];
 const quelle = (s, it) => s.ordner + it.f + (s.endung || ".png");
 AB.bildsatzBilder = () => Object.values(SAETZE).flatMap(s => s.items.map(it => ({ src: quelle(s, it), titel: it.w, such: (it.w + " " + s.name).toLowerCase() })));
@@ -111,7 +125,7 @@ baustein("bildwort", {
     spalten: "0", anordnung: "oben", lage: "unter", zeilen: 1, wahlen: 3, wortPos: "unten", rahmen: true, name: true }),
   anw: ANW[0],
   f: [
-    { t: "wahl", k: "satz", l: "Bilder", get o() { return Object.entries(SAETZE).map(([k, v]) => [k, v.name]); }, gen: true, wenn: () => Object.keys(SAETZE).length > 1 },
+    { t: "katwahl", k: "satz", l: "Bilder", get o() { const g = {}; for (const [k, v] of Object.entries(SAETZE)) (g[v.kat || "Weitere"] ||= []).push([k, v.name]); return Object.entries(g); }, gen: true, wenn: () => Object.keys(SAETZE).length > 1 },
     { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.map(m => [m[0], m[1]]), gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 18, gen: true },
     { t: "wuerfel", l: "Neu mischen" },
@@ -327,7 +341,14 @@ const R = {
       const x = x0 + (n % sp) * k, y = Math.floor(n / sp) * k, t = W(ka.it, d);
       svg += hit(ka.i, x, y, k, k);
       if (ka.bild) { const bg = ka.mit ? k * .62 : k * .78; svg += bild(src(ka.it), x + (k - bg) / 2, y + (ka.mit ? k * .08 : (k - bg) / 2), bg); if (ka.mit) svg += txt(x + k / 2, y + k * .9, t, { ...o, size: passend(t, 8), anchor: "mitte" }); }
-      else { const sz = passend(t, 9); svg += txt(x + k / 2, y + k / 2 + sz * PT * .35, t, { ...o, size: sz, anchor: "mitte" }); }
+      else {
+        /* lange Namen (z. B. „Gestreifte Guatemala-Vogelspinne“) lieber auf zwei Zeilen als winzig */
+        const sz = passend(t, 9);
+        let wahl = { z: [t], g: sz };
+        if (sz < o.size * .75) for (const z of zeilenTeilen(t)) { const g = Math.min(...z.map(x => passend(x, 9)), (k - 8) / ((z.length * 1.2 + .1) * PT)); if (g > wahl.g * 1.1) wahl = { z, g }; }
+        const zh = wahl.g * PT * 1.2, y0 = y + k / 2 - (wahl.z.length - 1) * zh / 2 + wahl.g * PT * .35;
+        wahl.z.forEach((z, j) => { svg += txt(x + k / 2, y0 + j * zh, z, { ...o, size: wahl.g, anchor: "mitte" }); });
+      }
     });
     const n = karten.length, voll = n % sp || sp, st = { strich: "1.5 1", d: .3, farbe: FARBE.grau };
     for (let z = 0; z <= zeilen; z++) { const bisSp = z === zeilen ? voll : z === 0 ? Math.min(sp, n) : sp; svg += S.linie(x0, z * k, x0 + bisSp * k, z * k, st); }

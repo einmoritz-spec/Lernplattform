@@ -232,5 +232,19 @@ function vorschauSvg(b, doc) {
     SPEZIAL[k] = [...wk, ...l, ...ft, ...(SPEZIAL[k] || [])];
   }
 }
+/* Bildersätze aus den Fibel-Steckbriefen (bausteine-steckbrief.js) als Vorschläge auf den Themenseiten */
+{
+  const proThema = {};
+  for (const [id, s] of Object.entries(AB.bildsaetze || {})) if (s.thema && id.startsWith("sb-")) (proThema[s.thema] ||= []).push([id, s]);
+  for (const [k, l] of Object.entries(proThema)) {
+    const alle = l.find(([id]) => id.endsWith("-alle")) || l.slice().sort((a, b) => b[1].items.length - a[1].items.length)[0];
+    const v = [["bildwort", { satz: alle[0], modus: "verbinden" }, "Zeichnungen: Bild und Wort"], ["bildwort", { satz: alle[0], modus: "karten" }, "Zeichnungen: Kärtchen"]];
+    for (const [id, s] of l) {
+      if (id.endsWith("-blaetter")) v.push(["bildwort", { satz: id, modus: "beschriften", lin: "" }, "Blätter und Früchte beschriften"]);
+      if (/koerpersprache/.test(id)) v.push(["bildwort", { satz: id, modus: "verbinden" }, s.name + ": Bild und Stimmung"]);
+    }
+    SPEZIAL[k] = [...(SPEZIAL[k] || []), ...v];
+  }
+}
 Object.assign(AB, { vorschlaege, vorschlagBaustein, vorschauSvg });
 })();
