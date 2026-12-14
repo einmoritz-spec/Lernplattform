@@ -29,3 +29,9 @@ def test_buchzeile():
     assert {"id": "wkk", "text": "1", "ref": "wkk:1", "mat": True} in r
     assert {"id": "wdo", "text": "1", "ref": "wdo:1", "mat": True} in r
     assert r[-1]["id"] == "lkbm" and r[-1]["ref"] == "4.15"
+
+
+def test_bzfe_kuerzel():
+    assert 'data-buch="mwt|11"' in inline("[[mwt 11]]")
+    assert 'data-buch="mog|mog:3"' in inline("[[mat mog:3]]")
+    assert 'data-buch="mfj|23"' in inline("[[mfj 23]]")

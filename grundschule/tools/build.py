@@ -104,11 +104,14 @@ def md(text):
             elif k == "gruppe": gruppe = v
             elif k == "Text": absatz = v
             elif v: daten.append((k, v))
-        img = ""
-        if bild:
-            bilder.append({"titel": name, "src": "bilder/" + bild})
-            img = f'<img class="steck-bild" src="bilder/{html.escape(bild)}" alt="{html.escape(name)}" loading="lazy">'
-        kl = img.replace('class="steck-bild"', 'class="steck-klein"') if img else ""
+        img = kl = ""
+        for i, b_ in enumerate([x.strip() for x in bild.split(",") if x.strip()]):
+            bilder.append({"titel": name, "src": "bilder/" + b_})
+            img += f'<img class="steck-bild" src="bilder/{html.escape(b_)}" alt="{html.escape(name)}" loading="lazy">'
+            if i == 0:
+                kl = f'<img class="steck-klein" src="bilder/{html.escape(b_)}" alt="{html.escape(name)}" loading="lazy">'
+        if img.count("<img") > 1:
+            img = f'<div class="steck-bilder">{img}</div>'
         dl = "<dl>" + "".join(f"<dt>{html.escape(k)}</dt><dd>{inline(v)}</dd>" for k, v in daten) + "</dl>" if daten else ""
         p_ = f"<p>{inline(absatz)}</p>" if absatz else ""
         h = (f'<details class="steckbrief"><summary>{kl}<b>{inline(name)}</b>{inline(beleg)}</summary>'
