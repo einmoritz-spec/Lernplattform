@@ -78,12 +78,12 @@ Ablage-Quelle: `/mnt/user-data/uploads/<präfix>-<dateiname>.pdf` (ist der Uploa
 
 **Dateien:** `literatur/bzfe/*.pdf` (nur die 13 CC-Hefte), `daten/literatur.json`, `js/app.js` (Gruppenüberschrift), `tools/test/test_quellen.py`
 
-- [ ] **Schritt 1: Test ergänzen** in `test_quellen.py`: `inline("[[mwt 11]]")` enthält `data-buch="mwt|11"`; `inline("[[mat mog:3]]")` enthält `data-buch="mog|mog:3"`; `inline("[[mfj 23]]")` enthält `data-buch="mfj|23"`.
-- [ ] **Schritt 2:** pytest → FAIL (Kürzel fehlen).
-- [ ] **Schritt 3:** 18 Einträge in `literatur.json` nach der Tabelle: `id`, `titel`, `kurz`, `jahr`, `hrsg` („Bundesanstalt für Landwirtschaft und Ernährung (BLE) / Bundeszentrum für Ernährung“), `fach: "sachunterricht"`, `reihe: "bzfe"`, bei CC zusätzlich `pdf` und `lizenz` („CC BY-NC-SA 4.0, Text: …, Illustration: …“ aus dem Impressum). Lokale Werke ohne `pdf`.
-- [ ] **Schritt 4:** In `literaturHtml()` die Reihe `bzfe` unter der Zwischenüberschrift „Bundeszentrum für Ernährung (BZfE)“ gruppieren (wie „Broschüren des Bundeslandwirtschaftsministeriums“); Lizenzzeile klein und grau unter dem Titel.
-- [ ] **Schritt 5:** pytest → PASS. Info-Fenster → Literatur fotografieren; Prüfpunkt 1 testen.
-- [ ] **Schritt 6: Commit + Push** `Quellen: BZfE-Hefte zur Ernährungsbildung`.
+- [x] **Schritt 1: Test ergänzen** in `test_quellen.py`: `inline("[[mwt 11]]")` enthält `data-buch="mwt|11"`; `inline("[[mat mog:3]]")` enthält `data-buch="mog|mog:3"`; `inline("[[mfj 23]]")` enthält `data-buch="mfj|23"`.
+- [x] **Schritt 2:** pytest → FAIL (Kürzel fehlen).
+- [x] **Schritt 3:** 18 Einträge in `literatur.json` nach der Tabelle: `id`, `titel`, `kurz`, `jahr`, `hrsg` („Bundesanstalt für Landwirtschaft und Ernährung (BLE) / Bundeszentrum für Ernährung“), `fach: "sachunterricht"`, `reihe: "bzfe"`, bei CC zusätzlich `pdf` und `lizenz` („CC BY-NC-SA 4.0, Text: …, Illustration: …“ aus dem Impressum). Lokale Werke ohne `pdf`.
+- [x] **Schritt 4:** In `literaturHtml()` die Reihe `bzfe` unter der Zwischenüberschrift „Bundeszentrum für Ernährung (BZfE)“ gruppieren (wie „Broschüren des Bundeslandwirtschaftsministeriums“); Lizenzzeile klein und grau unter dem Titel.
+- [x] **Schritt 5:** pytest → PASS. Info-Fenster → Literatur fotografieren; Prüfpunkt 1 testen.
+- [x] **Schritt 6: Commit + Push** `Quellen: BZfE-Hefte zur Ernährungsbildung`.
 
 ## Aufgabe 2: Rezeptkarten und Rezeptübersicht
 
