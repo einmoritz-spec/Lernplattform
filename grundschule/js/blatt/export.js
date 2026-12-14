@@ -10,6 +10,7 @@ const lade = src => geladen[src] ||= new Promise((ok, fehl) => { const s = docum
 const SCHRIFTEN = [
   ["GS", "normal", "fonts/grundschrift.ttf"], ["GSL", "normal", "fonts/grundschrift-grundlinie.ttf"], ["GSB", "normal", "fonts/grundschrift-bilder.ttf"],
   ["Andika", "normal", "fonts/andika-400-normal.ttf"], ["Andika", "bold", "fonts/andika-700-normal.ttf"], ["Andika", "italic", "fonts/andika-400-italic.ttf"], ["Andika", "bolditalic", "fonts/andika-700-italic.ttf"],
+  ["Times", "normal", "fonts/times-400-normal.ttf"], ["Times", "bold", "fonts/times-700-normal.ttf"], ["Times", "italic", "fonts/times-400-italic.ttf"], ["Times", "bolditalic", "fonts/times-700-italic.ttf"],
 ];
 const b64Cache = {};
 async function b64(url) {
@@ -83,6 +84,10 @@ async function svgFontStil(svg) {
     css += `@font-face{font-family:Andika;font-weight:400;src:url(data:font/ttf;base64,${await b64(pfad("fonts/andika-400-normal.ttf"))})}`;
     if (svg.includes('font-weight="bold"')) css += `@font-face{font-family:Andika;font-weight:700;src:url(data:font/ttf;base64,${await b64(pfad("fonts/andika-700-normal.ttf"))})}`;
   }
+  if (svg.includes('font-family="Times"')) {
+    const st = [["400", "normal", "400-normal"], ["700", "normal", "700-normal"], ["400", "italic", "400-italic"], ["700", "italic", "700-italic"]];
+    for (const [w, i, d] of st) if ((w === "400" || svg.includes('font-weight="bold"')) && (i === "normal" || svg.includes('font-style="italic"'))) css += `@font-face{font-family:Times;font-weight:${w};font-style:${i};src:url(data:font/ttf;base64,${await b64(pfad("fonts/times-" + d + ".ttf"))})}`;
+  }
   return css;
 }
 void fontStil;
@@ -110,7 +115,7 @@ async function svgPng(inhalt, w, h) {
 
 /* ---------- Word: Texte aus der Grafik lösen, damit sie in Word bearbeitbar bleiben ----------
    Linien, Kästen und Zeichen bleiben ein Bild; jedes Wort und jede Zahl liegt als Textfeld genau darüber. */
-const OBERLAENGE = { GS: 1806 / 2048, GSL: 1806 / 2048, Andika: 2500 / 2048 };
+const OBERLAENGE = { GS: 1806 / 2048, GSL: 1806 / 2048, Andika: 2500 / 2048, Times: 1825 / 2048 };
 function textAuszug(inhalt, w, h) {
   const box = document.createElement("div"); box.style.cssText = "position:fixed;left:-10000px;top:0;visibility:hidden";
   box.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">${inhalt}</svg>`;
