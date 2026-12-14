@@ -117,7 +117,7 @@ function kopf(fach) {
   document.body.dataset.fach = fach || "";
   $("#reiter").innerHTML = faecherSichtbar().map(f =>
     `<a href="#/${f}" class="${f === fach ? "aktiv" : ""}" data-fach="${f}">${fachName(f)}</a>`).join("")
-    + `<a href="#/gestalten" class="${fach === "gestalten" ? "aktiv" : ""}" data-fach="gestalten">Unterricht gestalten</a>`;
+    + `<a href="#/gestalten" class="${fach === "gestalten" ? "aktiv" : ""}" data-fach="gestalten"><span class="lang-r">Unterricht gestalten</span><span class="kurz-r">Gestalten</span></a>`;
   $("#landKurz").textContent = LAENDER[Z.land][1];
   $("#landMenue").innerHTML = Object.entries(LAENDER).map(([k, v]) =>
     `<button data-land="${k}" class="${k === Z.land ? "aktiv" : ""}">${v[0]}${k === "alle" ? "" : `<small>${v[1]}</small>`}</button>`).join("");
