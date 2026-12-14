@@ -53,7 +53,8 @@ function kopf(doc, w) {
 /* Arbeitsanweisung über einem Baustein */
 /* Aufgabennummer in der gewählten Darstellung (Blatt → Nummern); nicht als Text bearbeitbar, Klick öffnet die Auswahl.
    Liefert { svg, w } – w = Platz bis zum Text; Mittellinie wie die erste Textzeile */
-const NR_STILE = [["kreis", "Kreis"], ["voll", "Kreis gefüllt"], ["kasten", "Kasten"], ["bogen", "Mit Bogen"], ["punkt", "1."], ["klammer", "1)"], ["fett", "Nur Zahl"]];
+const NR_STILE = [["kreis", "Kreis"], ["voll", "Kreis gefüllt"], ["kasten", "Kasten"], ["bogen", "Mit Bogen"], ["punkt", "1."], ["klammer", "1)"], ["fett", "Nur Zahl"], ["roemisch", "Römisch"]];
+const roemisch = n => { let r = "", x = +n; if (!(x > 0)) return String(n); for (const [w, z] of [[1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]]) while (x >= w) { r += z; x -= w; } return r; };
 function nummer(nr, c, d = c.size * PT) {
   const stil = c.nrStil || "kreis", r = d * .56, cy = d * .62, by = cy + d * .3, fs = c.size * .78, t = String(nr);
   const o = { fam: "Andika", size: fs, b: true, anchor: "mitte", ohneTx: true };
@@ -61,7 +62,7 @@ function nummer(nr, c, d = c.size * PT) {
   if (stil === "voll") return { svg: S.kreis(r, cy, r, { fill: "#2f3a46", farbe: "#2f3a46" }) + txt(r, by, t, { ...o, farbe: "#fff" }), w: 2 * r + 2.2 };
   if (stil === "kasten") { const w = Math.max(2 * r, tw + 1.6); return { svg: S.rect(0, cy - r, w, 2 * r, { d: .35, rx: .6 }) + txt(w / 2, by, t, o), w: w + 2.2 }; }
   if (stil === "bogen") { const w = tw + .8, h = r * 1.15; return { svg: txt(w / 2 - .2, by, t, o) + `<path d="M${(w + .6).toFixed(2)} ${(cy - h).toFixed(2)} Q${(w + 2.4).toFixed(2)} ${cy.toFixed(2)} ${(w + .6).toFixed(2)} ${(cy + h).toFixed(2)}" fill="none" stroke="#2f3a46" stroke-width=".35" stroke-linecap="round"/>`, w: w + 4 }; }
-  if (stil === "punkt" || stil === "klammer" || stil === "fett") { const tt = t + (stil === "punkt" ? "." : stil === "klammer" ? ")" : ""), w = AB.txtBreite(tt, { fam: "Andika", size: fs, b: true }); return { svg: txt(0, by, tt, { ...o, anchor: "links" }), w: w + 2.2 }; }
+  if (stil === "punkt" || stil === "klammer" || stil === "fett" || stil === "roemisch") { const tt = stil === "roemisch" ? roemisch(t) + "." : t + (stil === "punkt" ? "." : stil === "klammer" ? ")" : ""), w = AB.txtBreite(tt, { fam: "Andika", size: fs, b: true }); return { svg: txt(0, by, tt, { ...o, anchor: "links" }), w: w + 2.2 }; }
   return { svg: S.kreis(r, cy, r, { d: .35 }) + txt(r, by, t, o), w: 2 * r + 2.2 };
 }
 function anweisung(b, c, nr) {

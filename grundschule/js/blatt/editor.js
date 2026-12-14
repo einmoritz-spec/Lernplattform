@@ -507,6 +507,8 @@ function auswahlFelder() {
   if (def.anw !== undefined && (def.anw !== "" || b.anw)) hinten.push({ t: "anw" });
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
+  // mehrere Teile (Häuser, Quadrate, Mauern …): Teilaufgaben a), b), c) einschaltbar
+  if (def.teile || L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes('data-item="1"')))) hinten.push({ t: "an", k: "teile", l: "Teilaufgaben a), b), c)" });
   // Bausteine mit Schreiblinien, aber ohne eigenes Lineatur-Feld: Feld ergänzen
   if (!def.f.some(f => f.t === "lin") && L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes(`data-lin="${b.id}"`)))) hinten.unshift({ t: "lin", k: "lin", l: "Lineatur" });
   return { d: b, istB: true, titel: def.name, def, alle: [...vorne, ...def.f.filter(f => !f.t || f.t !== "suche" || app.aufgabenListe), ...hinten] };
