@@ -166,13 +166,32 @@ baustein("zerlegen", {
 /* =====================================================================
    Figuren und Körper
    ===================================================================== */
+function regelEcken(n) { return Array.from({ length: n }, (_, i) => { const a = -Math.PI / 2 + (i + (n % 2 ? 0 : .5)) * 2 * Math.PI / n; return [Math.cos(a) * .44, Math.sin(a) * .44]; }); }
+function vieleck(x, y, s, pts, f, fill) { return S.pfad("M" + pts.map(p => `${r2(x + p[0] * s)} ${r2(y + p[1] * s)}`).join("L") + "z", { farbe: f, d: .5, fill }); }
 const EBENEN = {
   Dreieck: (x, y, s, f) => S.pfad(`M${r2(x)} ${r2(y - s * .42)}L${r2(x + s * .48)} ${r2(y + s * .38)}L${r2(x - s * .48)} ${r2(y + s * .38)}z`, { farbe: f, d: .5, fill: "#eaf2fd" }),
   Quadrat: (x, y, s, f) => S.rect(x - s * .36, y - s * .36, s * .72, s * .72, { farbe: f, d: .5, fill: "#fdf1e0" }),
   Rechteck: (x, y, s, f) => S.rect(x - s * .48, y - s * .27, s * .96, s * .54, { farbe: f, d: .5, fill: "#e8f6ec" }),
   Kreis: (x, y, s, f) => S.kreis(x, y, s * .4, { farbe: f, d: .5, fill: "#fbe9ee" }),
   Viereck: (x, y, s, f) => S.pfad(`M${r2(x - s * .42)} ${r2(y - s * .3)}L${r2(x + s * .3)} ${r2(y - s * .38)}L${r2(x + s * .44)} ${r2(y + s * .34)}L${r2(x - s * .3)} ${r2(y + s * .26)}z`, { farbe: f, d: .5, fill: "#f1ebfa" }),
+  Raute: (x, y, s, f) => vieleck(x, y, s, [[0, -.44], [.3, 0], [0, .44], [-.3, 0]], f, "#e6f4f7"),
+  Trapez: (x, y, s, f) => vieleck(x, y, s, [[-.26, -.26], [.26, -.26], [.48, .26], [-.48, .26]], f, "#fdf1e0"),
+  Parallelogramm: (x, y, s, f) => vieleck(x, y, s, [[-.3, -.26], [.48, -.26], [.3, .26], [-.48, .26]], f, "#e8f6ec"),
+  Fünfeck: (x, y, s, f) => vieleck(x, y, s, regelEcken(5), f, "#eaf2fd"),
+  Sechseck: (x, y, s, f) => vieleck(x, y, s, regelEcken(6), f, "#fbe9ee"),
+  Achteck: (x, y, s, f) => vieleck(x, y, s, regelEcken(8), f, "#f1ebfa"),
+  Halbkreis: (x, y, s, f) => S.pfad(`M${r2(x - s * .44)} ${r2(y + s * .2)}A${r2(s * .44)} ${r2(s * .44)} 0 0 1 ${r2(x + s * .44)} ${r2(y + s * .2)}z`, { farbe: f, d: .5, fill: "#fdf1e0" }),
 };
+/* Wiederholte Figuren werden gedreht (ebene) bzw. anders proportioniert (Körper),
+   damit mehr Aufgaben als Figuren möglich sind und die Kinder die Form auch in anderer Lage erkennen */
+const DREH = [0, 180, 90, 45, 270, 135];
+const STRECK = [[1, 1], [.78, 1.2], [1.2, .8], [.7, .7], [.9, 1.3]];
+function figurVariante(svg, x, y, v, eben, name) {
+  if (!v) return svg;
+  if (eben) { const a = name === "Kreis" ? 0 : DREH[v % DREH.length] || 90; return name === "Kreis" ? `<g transform="translate(${r2(x)} ${r2(y)}) scale(.75) translate(${r2(-x)} ${r2(-y)})">${svg}</g>` : `<g transform="rotate(${a} ${r2(x)} ${r2(y)})">${svg}</g>`; }
+  const [sx, sy] = name === "Würfel" || name === "Kugel" ? [.75, .75] : STRECK[v % STRECK.length];
+  return `<g transform="translate(${r2(x)} ${r2(y)}) scale(${sx} ${sy}) translate(${r2(-x)} ${r2(-y)})">${svg}</g>`;
+}
 /* Körper sauber in Schrägbild (Kavalierprojektion, Tiefe nach rechts oben, halb verkürzt):
    sichtbare Flächen hell gefüllt, sichtbare Kanten durchgezogen, verdeckte Kanten gestrichelt */
 const SCHRAEG = (cx, cy, sk) => (p) => [cx + (p[0] + p[2] * .35) * sk, cy - (p[1] + p[2] * .35) * sk];
@@ -213,12 +232,12 @@ baustein("koerper", {
   ic: "M12 3l7 4v8l-7 4-7-4V7zM5 7l7 4 7-4M12 11v8",
   neu: () => ({ anw: "Wie heißt die Figur? Schreibe den Namen.", modus: "ebenen", n: 4, items: [], wortspeicher: true, lin: "" }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["ebenen", "Ebene Figuren benennen"], ["koerper", "Körper benennen"], ["zaehlen", "Ecken, Kanten, Flächen zählen"]], gen: true },
-    // Maximum = Zahl der vorhandenen Figuren bzw. Körper (jede kommt einmal vor)
-    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: Object.keys(EBENEN).length, fest: true, gen: true, wenn: d => d.modus === "ebenen" },
-    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: Object.keys(KOERPER).length, fest: true, gen: true, wenn: d => d.modus === "koerper" }, { t: "wuerfel", wenn: d => d.modus !== "zaehlen" },
+    // mehr Aufgaben als Figuren: erst jede einmal, dann Wiederholungen in anderer Lage bzw. Form
+    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 24, gen: true, wenn: d => d.modus !== "zaehlen" }, { t: "wuerfel", wenn: d => d.modus !== "zaehlen" },
     { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "zaehlen" }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus !== "zaehlen" }],
   gen(d) {
-    const pool = d.modus === "ebenen" ? Object.keys(EBENEN) : Object.keys(KOERPER); const n = Math.min(d.n || 4, pool.length); d.n = n; d.items = mischen(pool).slice(0, n);
+    const pool = d.modus === "ebenen" ? Object.keys(EBENEN) : Object.keys(KOERPER); const n = Math.max(2, d.n || 4); d.n = n; const it = [];
+    while (it.length < n) { const m = mischen(pool); if (it.length && m[0] === it[it.length - 1]) m.push(m.shift()); it.push(...m); } d.items = it.slice(0, n);
     // Aufgabenstellung passend zur Aufgabe (eigene Formulierungen bleiben)
     const STD = { ebenen: "Wie heißt die Figur? Schreibe den Namen.", koerper: "Wie heißt der Körper? Schreibe den Namen.", zaehlen: "Zähle die Ecken, Kanten und Flächen." };
     if (!d.anw || Object.values(STD).includes(d.anw)) d.anw = STD[d.modus] || STD.ebenen;
@@ -232,9 +251,9 @@ baustein("koerper", {
       return { h: kh + ks.length * rh, svg, br: [] };
     }
     const items = d.items || [], F = d.modus === "ebenen" ? EBENEN : KOERPER, Lz = lineatur(art, 36, 1), sz = Math.min(c.size, AB.lineaturGroesse(art, c.fam, c.size));
-    const r = zellen(c, items, 38, (k, i, w) => { let svg = S.rect(0, 0, w, 24, { d: .3, rx: 1.5 }) + F[k](w / 2, 12, 20, FARBE.tinte); const Lw = lineatur(art, w, 1); svg += g(0, 26, Lw.svg); if (c.loes) svg += txt((Lw.x0 || 0) + 1.5, 26 + (Lw.grund[0] ?? 0), k, { fam: c.fam, size: sz, farbe: L }); return { svg, h: 26 + Lw.h }; });
+    const r = zellen(c, items, 38, (k, i, w) => { if (!F[k]) return { svg: "", h: 0 }; const v = items.slice(0, i).filter(x => x === k).length; let svg = S.rect(0, 0, w, 24, { d: .3, rx: 1.5 }) + figurVariante(F[k](w / 2, 12, 20, FARBE.tinte), w / 2, 12, v, F === EBENEN, k); const Lw = lineatur(art, w, 1); svg += g(0, 26, Lw.svg); if (c.loes) svg += txt((Lw.x0 || 0) + 1.5, 26 + (Lw.grund[0] ?? 0), k, { fam: c.fam, size: sz, farbe: L }); return { svg, h: 26 + Lw.h }; });
     let svg = r.svg, h = r.h;
-    if (d.wortspeicher !== false) { const ws = satz([{ t: "Wortspeicher: ", b: true }, { t: [...items].sort((a, b) => a.localeCompare(b)).join(" · ") }], { w: c.w - 6, size: c.size * .9, fam: c.fam, x0: 3, y0: h + 6.5 }); svg += S.rect(0, h + 4, c.w, ws.h + 5, { fill: "#fff8de", farbe: "#e0a400", d: .35, rx: 2 }) + ws.svg; h += ws.h + 9; }
+    if (d.wortspeicher !== false) { const ws = satz([{ t: "Wortspeicher: ", b: true }, { t: [...new Set(items)].sort((a, b) => a.localeCompare(b)).join(" · ") }], { w: c.w - 6, size: c.size * .9, fam: c.fam, x0: 3, y0: h + 6.5 }); svg += S.rect(0, h + 4, c.w, ws.h + 5, { fill: "#fff8de", farbe: "#e0a400", d: .35, rx: 2 }) + ws.svg; h += ws.h + 9; }
     return { h, svg, br: [] };
   },
 });
