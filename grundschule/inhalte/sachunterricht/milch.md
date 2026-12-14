@@ -10,7 +10,7 @@ schlagworte: Milch, Milchprodukte, Joghurt, Quark, Käse, Butter, Buttermilch, M
 ---
 ## Sachinfo
 ### Milch in der Ernährung [[mfj 15–16, 19]] [[mfj 44]]
-Milch ist **kein Durstlöscher**: Sie liefert Eiweiß (für Muskeln und Wachstum), Kalzium (für Knochen), Vitamine, Fett (Geschmack) und Milchzucker (Energie). In der Ernährungspyramide hat sie deshalb eine eigene Gruppe. Eine Milchportion kann beim Frühstück (zum Beispiel über das EU-Schulprogramm) erfolgen, eine beim Mittagessen, eine abends oder zwischendurch. Ideale „Milchverstecke“ sind Kräuterquark, selbst gemachter Obstquark, Obstjoghurt, Ayran und Lassi.
+Milch ist **kein Durstlöscher**: Sie liefert Eiweiß (für Muskeln und Wachstum), Kalzium (für Knochen), Vitamine, Fett (Geschmack) und Milchzucker (Energie). In der Ernährungspyramide hat sie deshalb eine eigene Gruppe. Das Heft rechnet mit drei Milchportionen am Tag (Frühstück, zum Beispiel über das EU-Schulprogramm, Mittagessen, abends oder zwischendurch); die aktuelle Ernährungspyramide des BZfE zeigt zwei Milchbausteine. Ideale „Milchverstecke“ sind Kräuterquark, selbst gemachter Obstquark, Obstjoghurt, Ayran und Lassi.
 - **Nur eine süße Milchportion am Tag:** Kakao, Milchmischgetränke, Milchreis und Pudding liefern viel Milch, aber auch Zucker.
 - **Keine Milchportion, sondern Süßigkeiten:** Speiseeis, Schokowaffeln, Milchsnacks und Milchschokolade – wenig Milch, viel Zucker und Fett. Milchdesserts speziell für Kinder sind oft süßer, fetter und teurer.
 
