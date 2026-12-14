@@ -173,14 +173,39 @@ const EBENEN = {
   Kreis: (x, y, s, f) => S.kreis(x, y, s * .4, { farbe: f, d: .5, fill: "#fbe9ee" }),
   Viereck: (x, y, s, f) => S.pfad(`M${r2(x - s * .42)} ${r2(y - s * .3)}L${r2(x + s * .3)} ${r2(y - s * .38)}L${r2(x + s * .44)} ${r2(y + s * .34)}L${r2(x - s * .3)} ${r2(y + s * .26)}z`, { farbe: f, d: .5, fill: "#f1ebfa" }),
 };
+/* Körper sauber in Schrägbild (Kavalierprojektion, Tiefe nach rechts oben, halb verkürzt):
+   sichtbare Flächen hell gefüllt, sichtbare Kanten durchgezogen, verdeckte Kanten gestrichelt */
+const SCHRAEG = (cx, cy, sk) => (p) => [cx + (p[0] + p[2] * .35) * sk, cy - (p[1] + p[2] * .35) * sk];
+const kante = (a, b, f, verdeckt) => `<line x1="${r2(a[0])}" y1="${r2(a[1])}" x2="${r2(b[0])}" y2="${r2(b[1])}" stroke="${f}" stroke-width="${verdeckt ? .3 : .5}"${verdeckt ? ' stroke-dasharray="1 .8"' : ""} stroke-linecap="round"/>`;
+const flaeche = (pts, fill) => `<path d="M${pts.map(q => `${r2(q[0])} ${r2(q[1])}`).join("L")}z" fill="${fill}" stroke="none"/>`;
+function polyeder(x, y, s, f, ecken, sichtbar, kanten, verdeckt, fill) {
+  // Ecken in Körperkoordinaten (x rechts, y oben, z Tiefe); zentriert und auf die Zellgröße skaliert
+  const pr0 = SCHRAEG(0, 0, 1), q = ecken.map(pr0), minX = Math.min(...q.map(v => v[0])), maxX = Math.max(...q.map(v => v[0])), minY = Math.min(...q.map(v => v[1])), maxY = Math.max(...q.map(v => v[1]));
+  const sk = s * .78 / Math.max(maxX - minX, maxY - minY), pr = SCHRAEG(x - (minX + maxX) / 2 * sk, y - (minY + maxY) / 2 * sk, sk), P = ecken.map(pr);
+  return sichtbar.map(fl => flaeche(fl.map(i => P[i]), fill)).join("") + verdeckt.map(([a, b]) => kante(P[a], P[b], f, true)).join("") + kanten.map(([a, b]) => kante(P[a], P[b], f, false)).join("");
+}
+const ellipse = (cx, cy, rx, ry, f, teil) => teil === "vorn" ? `<path d="M${r2(cx - rx)} ${r2(cy)}A${r2(rx)} ${r2(ry)} 0 0 0 ${r2(cx + rx)} ${r2(cy)}" fill="none" stroke="${f}" stroke-width=".5"/>`
+  : teil === "hinten" ? `<path d="M${r2(cx - rx)} ${r2(cy)}A${r2(rx)} ${r2(ry)} 0 0 1 ${r2(cx + rx)} ${r2(cy)}" fill="none" stroke="${f}" stroke-width=".3" stroke-dasharray="1 .8"/>`
+  : `<ellipse cx="${r2(cx)}" cy="${r2(cy)}" rx="${r2(rx)}" ry="${r2(ry)}" fill="none" stroke="${f}" stroke-width=".5"/>`;
 const KOERPER = {
-  Würfel: (x, y, s, f) => { const a = s * .5, b = s * .2; return S.pfad(`M${r2(x - a / 2 - b / 2)} ${r2(y - a / 2 + b / 2)}h${r2(a)}v${r2(a)}h${r2(-a)}z`, { farbe: f, d: .5, fill: "#eaf2fd" }) + S.pfad(`M${r2(x - a / 2 - b / 2)} ${r2(y - a / 2 + b / 2)}l${r2(b)} ${r2(-b)}h${r2(a)}l${r2(-b)} ${r2(b)}M${r2(x + a / 2 - b / 2)} ${r2(y - a / 2 + b / 2)}l${r2(b)} ${r2(-b)}v${r2(a)}l${r2(-b)} ${r2(b)}`, { farbe: f, d: .5, fill: "#d8e6f9" }); },
-  Quader: (x, y, s, f) => { const a = s * .7, h = s * .38, b = s * .2; return S.pfad(`M${r2(x - a / 2 - b / 2)} ${r2(y - h / 2 + b / 2)}h${r2(a)}v${r2(h)}h${r2(-a)}z`, { farbe: f, d: .5, fill: "#eaf2fd" }) + S.pfad(`M${r2(x - a / 2 - b / 2)} ${r2(y - h / 2 + b / 2)}l${r2(b)} ${r2(-b)}h${r2(a)}l${r2(-b)} ${r2(b)}M${r2(x + a / 2 - b / 2)} ${r2(y - h / 2 + b / 2)}l${r2(b)} ${r2(-b)}v${r2(h)}l${r2(-b)} ${r2(b)}`, { farbe: f, d: .5, fill: "#d8e6f9" }); },
-  Kugel: (x, y, s, f) => S.kreis(x, y, s * .4, { farbe: f, d: .5, fill: "#fbe9ee" }) + `<ellipse cx="${r2(x)}" cy="${r2(y)}" rx="${r2(s * .4)}" ry="${r2(s * .12)}" fill="none" stroke="${f}" stroke-width=".25" stroke-dasharray="1 .8"/>`,
-  Zylinder: (x, y, s, f) => { const w = s * .32, h = s * .6, ry = s * .1; return `<path d="M${r2(x - w)} ${r2(y - h / 2)}v${r2(h)}a${r2(w)} ${r2(ry)} 0 0 0 ${r2(2 * w)} 0v${r2(-h)}" fill="#e8f6ec" stroke="${f}" stroke-width=".5"/><ellipse cx="${r2(x)}" cy="${r2(y - h / 2)}" rx="${r2(w)}" ry="${r2(ry)}" fill="#f4fbf6" stroke="${f}" stroke-width=".5"/>`; },
-  Kegel: (x, y, s, f) => { const w = s * .34, ry = s * .1; return `<path d="M${r2(x - w)} ${r2(y + s * .3)}L${r2(x)} ${r2(y - s * .42)}L${r2(x + w)} ${r2(y + s * .3)}a${r2(w)} ${r2(ry)} 0 0 1 ${r2(-2 * w)} 0z" fill="#fdf1e0" stroke="${f}" stroke-width=".5"/>`; },
-  Pyramide: (x, y, s, f) => { const a = s * .56, b = s * .16, bx = x - a / 2 - b / 2, by = y + s * .26; return S.pfad(`M${r2(bx)} ${r2(by)}h${r2(a)}l${r2(b)} ${r2(-b)}h${r2(-a)}z`, { farbe: f, d: .5, fill: "#f1ebfa" }) + S.pfad(`M${r2(bx)} ${r2(by)}L${r2(x)} ${r2(y - s * .4)}L${r2(bx + a)} ${r2(by)}M${r2(bx + a + b)} ${r2(by - b)}L${r2(x)} ${r2(y - s * .4)}`, { farbe: f, d: .5 }); },
-  Prisma: (x, y, s, f) => { const a = s * .5, h = s * .42, b = s * .2, bx = x - a / 2 - b / 2, by = y + h / 2; return S.pfad(`M${r2(bx)} ${r2(by)}h${r2(a)}L${r2(bx + a / 2)} ${r2(by - h)}z`, { farbe: f, d: .5, fill: "#eaf2fd" }) + S.pfad(`M${r2(bx + a / 2)} ${r2(by - h)}l${r2(b)} ${r2(-b)}L${r2(bx + a + b)} ${r2(by - b)}L${r2(bx + a)} ${r2(by)}M${r2(bx + a + b)} ${r2(by - b)}`, { farbe: f, d: .5, fill: "#d8e6f9" }); },
+  // Ecken: 0–3 vorne (unten links, unten rechts, oben rechts, oben links), 4–7 hinten
+  Würfel: (x, y, s, f) => polyeder(x, y, s, f, [[0, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 0], [0, 0, 1], [1, 0, 1], [1, 1, 1], [0, 1, 1]],
+    [[0, 1, 2, 3], [3, 2, 6, 7], [1, 5, 6, 2]], [[0, 1], [1, 2], [2, 3], [3, 0], [3, 7], [2, 6], [1, 5], [7, 6], [6, 5]], [[0, 4], [4, 5], [4, 7]], "#eaf2fd"),
+  Quader: (x, y, s, f) => polyeder(x, y, s, f, [[0, 0, 0], [1.6, 0, 0], [1.6, .8, 0], [0, .8, 0], [0, 0, 1], [1.6, 0, 1], [1.6, .8, 1], [0, .8, 1]],
+    [[0, 1, 2, 3], [3, 2, 6, 7], [1, 5, 6, 2]], [[0, 1], [1, 2], [2, 3], [3, 0], [3, 7], [2, 6], [1, 5], [7, 6], [6, 5]], [[0, 4], [4, 5], [4, 7]], "#eaf2fd"),
+  // quadratische Grundfläche 0–3 (vorn links, vorn rechts, hinten rechts, hinten links), Spitze 4 mittig darüber
+  Pyramide: (x, y, s, f) => polyeder(x, y, s, f, [[0, 0, 0], [1, 0, 0], [1, 0, 1], [0, 0, 1], [.5, 1.1, .5]],
+    [[0, 1, 4], [1, 2, 4]], [[0, 1], [1, 2], [0, 4], [1, 4], [2, 4]], [[2, 3], [3, 0], [3, 4]], "#f1ebfa"),
+  // liegendes Dreiecksprisma: vorn 0–2, hinten 3–5
+  Prisma: (x, y, s, f) => polyeder(x, y, s, f, [[0, 0, 0], [1.2, 0, 0], [.6, .9, 0], [0, 0, 1], [1.2, 0, 1], [.6, .9, 1]],
+    [[0, 1, 2], [1, 4, 5, 2]], [[0, 1], [1, 2], [2, 0], [1, 4], [2, 5], [4, 5]], [[0, 3], [3, 4], [3, 5]], "#eaf2fd"),
+  Kugel: (x, y, s, f) => { const r = s * .38; return S.kreis(x, y, r, { farbe: f, d: .5, fill: "#fbe9ee" }) + ellipse(x, y, r, r * .28, f, "vorn") + ellipse(x, y, r, r * .28, f, "hinten"); },
+  Zylinder: (x, y, s, f) => { const w = s * .3, h = s * .56, ry = w * .32, top = y - h / 2, bot = y + h / 2;
+    return `<path d="M${r2(x - w)} ${r2(top)}V${r2(bot)}A${r2(w)} ${r2(ry)} 0 0 0 ${r2(x + w)} ${r2(bot)}V${r2(top)}z" fill="#e8f6ec" stroke="none"/>` + ellipse(x, top, w, ry, f) + ellipse(x, bot, w, ry, f, "vorn") + ellipse(x, bot, w, ry, f, "hinten")
+      + kante([x - w, top], [x - w, bot], f) + kante([x + w, top], [x + w, bot], f); },
+  Kegel: (x, y, s, f) => { const w = s * .32, ry = w * .32, bot = y + s * .3, sp = y - s * .38;
+    return `<path d="M${r2(x - w)} ${r2(bot)}L${r2(x)} ${r2(sp)}L${r2(x + w)} ${r2(bot)}A${r2(w)} ${r2(ry)} 0 0 1 ${r2(x - w)} ${r2(bot)}z" fill="#fdf1e0" stroke="none"/>` + ellipse(x, bot, w, ry, f, "vorn") + ellipse(x, bot, w, ry, f, "hinten")
+      + kante([x - w, bot], [x, sp], f) + kante([x + w, bot], [x, sp], f); },
 };
 const FKANTEN = { Würfel: [8, 12, 6], Quader: [8, 12, 6], Pyramide: [5, 8, 5], Prisma: [6, 9, 5] }, KNAME = { Prisma: "Dreiecksprisma", Pyramide: "Pyramide (Quadratgrund)" };
 baustein("koerper", {
@@ -190,7 +215,12 @@ baustein("koerper", {
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["ebenen", "Ebene Figuren benennen"], ["koerper", "Körper benennen"], ["zaehlen", "Ecken, Kanten, Flächen zählen"]], gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 8, gen: true, wenn: d => d.modus !== "zaehlen" }, { t: "wuerfel", wenn: d => d.modus !== "zaehlen" },
     { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "zaehlen" }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus !== "zaehlen" }],
-  gen(d) { const pool = d.modus === "ebenen" ? Object.keys(EBENEN) : Object.keys(KOERPER); const n = Math.min(d.n || 5, pool.length); d.items = mischen(pool).slice(0, n); },
+  gen(d) {
+    const pool = d.modus === "ebenen" ? Object.keys(EBENEN) : Object.keys(KOERPER); const n = Math.min(d.n || 5, pool.length); d.items = mischen(pool).slice(0, n);
+    // Aufgabenstellung passend zur Aufgabe (eigene Formulierungen bleiben)
+    const STD = { ebenen: "Wie heißt die Figur? Schreibe den Namen.", koerper: "Wie heißt der Körper? Schreibe den Namen.", zaehlen: "Zähle die Ecken, Kanten und Flächen." };
+    if (!d.anw || Object.values(STD).includes(d.anw)) d.anw = STD[d.modus] || STD.ebenen;
+  },
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, art = d.lin && LINEATUR[d.lin] ? d.lin : c.lin;
     if (d.modus === "zaehlen") {
@@ -562,29 +592,38 @@ baustein("vergroessern", {
       return { pts, mx, my, rows: hoch + 2, cols: 1 + mx * sL + 3 + platzR + 1 };
     }).filter(Boolean);
     if (!teile.length) return { h: 12, svg: txt(0, 7, "Zeichne rechts eine geschlossene Figur.", { fam: c.fam, size: c.size * .8, farbe: G }), br: [] };
-    // jedes Karofeld nutzt die ganze Blattbreite (rechts daneben könnte man ohnehin nichts anderes setzen)
-    const LW = d.teile && teile.length > 1 ? AB.TEIL_W : 0, maxCols = Math.floor((c.w - LW + .01) / cs);
-    teile.forEach(t => { t.cols = maxCols; });
+    // Karopapier über die ganze Blattbreite; passen mehrere Aufgaben nebeneinander, teilen sie sich ein Karofeld
+    // (durch eine kräftigere Linie getrennt). Teilaufgaben a), b) … stehen oben links im jeweiligen Bereich.
+    const maxCols = Math.floor((c.w + .01) / cs), mitTeil = d.teile && teile.length > 1, art = d.teileArt || "teil";
+    teile.forEach(t => { t.cols = Math.min(t.cols, maxCols); });
+    const streifen = []; let belegt = 0;
+    teile.forEach((t, i) => { if (!streifen.length || belegt + 1 + t.cols > maxCols) { streifen.push([]); belegt = 0; } else belegt += 1; streifen[streifen.length - 1].push(i); t.x0 = belegt; belegt += t.cols; });
     const zeichne = (t, rows) => {
-      const { pts, mx } = t, H = rows * cs, xR = 1 + mx * sL + 3;
+      const { pts, mx } = t, xR = t.x0 + 1 + mx * sL + 3;
       const pt = (p, s, x0) => [(x0 + p[0] * s) * cs, (rows - 1 - p[1] * s) * cs];
       const poly = (s, x0, col) => S.pfad("M" + pts.map(p => pt(p, s, x0).map(r2).join(" ")).join("L") + "z", { farbe: col, d: .6, fill: "none" });
-      let b = S.karo(0, 0, t.cols * cs, H, cs, { farbe: "#b9c9de", d: .18 }) + poly(sL, 1, T);
+      let b = poly(sL, t.x0 + 1, T);
       const st = pt(pts[0], sR, xR);
       if (d.start !== false) b += S.kreis(st[0], st[1], .8, { fill: T, farbe: T });
       if (c.loes) b += poly(sR, xR, L);
       return b;
     };
-    // nebeneinander, solange die Breite reicht (Reihen gleich hoch), sonst nächste Reihe
-    const reihen = []; let rx = 0;
-    teile.forEach((t, i) => { if (!reihen.length || rx + t.cols * cs + LW > c.w + .01) { reihen.push([]); rx = 0; } reihen[reihen.length - 1].push(i); rx += t.cols * cs + cs + LW; });
-    let svg = "", y = 0;
-    reihen.forEach((r, ri) => {
-      const rows = Math.max(...r.map(i => teile[i].rows)), H = rows * cs; let x = 0;
-      r.forEach(i => { const t = teile[i]; svg += hit(i, x, y, t.cols * cs + LW, H) + g(x + LW, y, zeichne(t, rows)); x += t.cols * cs + cs + LW; });
-      y += H + (ri < reihen.length - 1 ? 5 : 0);
+    let svg = "", y = 0, nr = 0;
+    streifen.forEach((r, ri) => {
+      const rows = Math.max(...r.map(i => teile[i].rows)) + (mitTeil ? 1 : 0), H = rows * cs;
+      let b = S.karo(0, 0, maxCols * cs, H, cs, { farbe: "#b9c9de", d: .18 });
+      r.forEach((i, k) => {
+        const t = teile[i];
+        if (k > 0) b += S.linie(t.x0 * cs - cs / 2, 0, t.x0 * cs - cs / 2, H, { farbe: "#7f93ab", d: .35 });
+        b += zeichne(t, rows);
+        if (mitTeil && (art !== "reihe" || k === 0)) b += txt(t.x0 * cs + 1, cs * .8, AB.teilName(art === "reihe" ? ri : nr), { fam: "Andika", size: 11, b: true, ohneTx: true });
+        nr++;
+        svg += hit(i, t.x0 * cs, y, t.cols * cs, H);
+      });
+      svg += g(0, y, b); y += H + (ri < streifen.length - 1 ? 5 : 0);
     });
-    return { h: Math.max(10, y), svg, br: [], teilLw: LW };
+    if (mitTeil) svg += `<desc data-teile-r="${streifen.length}" data-teile-s="1"></desc>`;
+    return { h: Math.max(10, y), svg, br: [] };
   },
 });
 

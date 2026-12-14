@@ -768,19 +768,30 @@ function elementFlaechen(r) {
 let teilSvg = null;
 function teilBeschriften(r) {
   const lw = r.teilLw; if (!lw || !r.svg || typeof document === "undefined") return r;
+  const art = TX?.b?.teileArt || r.teilStd || "teil";
   if (!teilSvg) { teilSvg = document.createElementNS("http://www.w3.org/2000/svg", "svg"); teilSvg.setAttribute("width", "10"); teilSvg.setAttribute("height", "10"); teilSvg.style.cssText = "position:absolute;left:-9999px;top:0;overflow:visible"; document.body.appendChild(teilSvg); }
   teilSvg.innerHTML = r.svg;
-  const o = teilSvg.getBoundingClientRect(), flaechen = new Map(), box = el => { const q = el.getBoundingClientRect(); return { x: q.left - o.left, y: q.top - o.top, w: q.width, h: q.height }; };
-  for (const el of teilSvg.querySelectorAll("rect[data-item]")) flaechen.set(el.getAttribute("data-item"), box(el));
+  const o = teilSvg.getBoundingClientRect(), box = el => { const q = el.getBoundingClientRect(); return { x: q.left - o.left, y: q.top - o.top, w: q.width, h: q.height }; };
+  // Teile: eigene Teil-Flächen (data-teil, z. B. Päckchen-Aufgaben) oder die Element-Flächen (data-item)
+  const sel = teilSvg.querySelector("rect[data-teil]") ? "rect[data-teil]" : "rect[data-item]", flaechen = new Map();
+  for (const el of teilSvg.querySelectorAll(sel)) flaechen.set(el.getAttribute(sel.includes("teil") ? "data-teil" : "data-item"), box(el));
   const texte = [...teilSvg.querySelectorAll("text")].map(el => ({ ...box(el), fs: parseFloat(el.getAttribute("font-size")) || 0 })).filter(t => t.w > .3);
-  const formen = [...teilSvg.querySelectorAll("text,line,path,rect:not([data-item]),circle,ellipse,polygon,polyline,image")].map(box).filter(b => b.w > .2 || b.h > .2);
+  const formen = [...teilSvg.querySelectorAll("text,line,path,rect:not([data-item]):not([data-teil]),circle,ellipse,polygon,polyline,image")].map(box).filter(b => b.w > .2 || b.h > .2);
   teilSvg.innerHTML = "";
+  // Reihen und Spalten erkennen (gleiche Oberkante bzw. gleiche linke Kante)
+  const liste = [...flaechen.entries()].filter(([k]) => +k >= 0).map(([k, f]) => ({ k: +k, ...f }));
+  const gruppen = (schl) => { const g = []; for (const f of [...liste].sort((a, b) => schl(a) - schl(b))) { const h = g.find(x => Math.abs(schl(x[0]) - schl(f)) < 2); if (h) h.push(f); else g.push([f]); } return g; };
+  const reihen = gruppen(f => f.y), spalten = gruppen(f => f.x);
+  const marke = `<desc data-teile-r="${reihen.length}" data-teile-s="${spalten.length}"></desc>`;
+  // welche Fläche bekommt welchen Buchstaben
+  const ziele = art === "reihe" && reihen.length > 1 ? reihen.map((g, n) => [n, g.sort((a, b) => a.x - b.x)[0]])
+    : art === "spalte" && spalten.length > 1 ? spalten.map((g, n) => [n, g.sort((a, b) => a.y - b.y)[0]])
+    : liste.sort((a, b) => a.k - b.k).map(f => [f.k, f]);
   let sv = "", stoert = false;
-  for (const [k, f] of flaechen) {
-    const i = +k; if (!(i >= 0)) continue;
-    const imTeil = b => b.x + b.w / 2 >= f.x && b.x + b.w / 2 <= f.x + f.w && b.y + b.h / 2 >= f.y && b.y + b.h / 2 <= f.y + f.h;
+  for (const [i, f] of ziele) {
     // Beschriftung oben links am Teil: steht oben eine Textzeile (Rechenausdruck), auf deren Grundlinie,
     // sonst (Pyramide, Haus, Feld …) mit der Oberkante bündig
+    const imTeil = b => b.x + b.w / 2 >= f.x && b.x + b.w / 2 <= f.x + f.w && b.y + b.h / 2 >= f.y && b.y + b.h / 2 <= f.y + f.h;
     const inhalt = formen.filter(imTeil), oben = Math.min(...inhalt.map(b => b.y), f.y + f.h), links = Math.min(...inhalt.map(b => b.x), f.x + f.w);
     const drin = texte.filter(imTeil).filter(t => t.y <= oben + 1.6).sort((a, b) => a.y - b.y || a.x - b.x)[0];
     const fs = drin ? Math.min(14, Math.max(9.5, drin.fs / PT * .95)) : 11, tw = txtBreite(teilName(i), { fam: "Andika", size: fs, b: true });
@@ -790,7 +801,7 @@ function teilBeschriften(r) {
     if (formen.some(b => b.x < lb.x + lb.w && b.x + b.w > lb.x && b.y < lb.y + lb.h && b.y + b.h > lb.y && !(b.w > f.w * .9 && b.h > f.h * .9))) { stoert = true; break; }
     sv += txt(x, base, teilName(i), { fam: "Andika", size: fs, b: true, ohneTx: true });
   }
-  return stoert ? { ...r, svg: r.svg + `<desc data-teile-nein="1"></desc>` } : { ...r, svg: r.svg + sv };
+  return stoert ? { ...r, svg: r.svg + marke + `<desc data-teile-nein="1"></desc>` } : { ...r, svg: r.svg + sv + marke };
 }
 /* Selbst eintragen: eigene Zahlen setzen, der Rest wird aus den Regeln ergänzt (Regel = Funktion, die aus bekannten Werten neue ableitet) */
 function propagiere(regeln, eig) {
