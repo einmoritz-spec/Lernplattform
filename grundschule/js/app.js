@@ -98,7 +98,7 @@ async function laden() {
     const plan = lp[land][key], fach = key.split("~")[0];
     for (const g of plan.gruppen) for (const b of g.bereiche) for (const k of b.knoten)
       Z.knoten[k.id] = { land, fach, key, stufe: g.stufe, bereich: b.titel.split(" | ").pop(), kurz: b.titel.split(" | ")[0], k, plan,
-        text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l, ...(x.o || []).map(o => o[1])])].join(" ") };
+        text: [k.titel, ...k.bloecke.flatMap(x => [x.t, ...x.p, ...x.l, ...(x.o || []).map(o => o[1])])].join(" ").replace(/\*/g, "") };
   }
   for (const t of idx) for (const id of t.lehrplan) (Z.rueck[id] ||= []).push(t);
   try { Z.mat = await fetch("daten/material.json").then(r => r.json()); } catch { Z.mat = {}; }
@@ -418,7 +418,7 @@ function blockSpalte(t) {
   return "s0";
 }
 // Fakultative Inhalte (im Lehrplan grau): ganze Punkte mit „~ “, Teile in {{…}}
-const fakText = t => esc(t).replace(/\{\{(.+?)\}\}/g, '<span class="fak">$1</span>');
+const fakText = t => esc(t).replace(/\{\{(.+?)\}\}/g, '<span class="fak">$1</span>').replace(/(^|[\s(„])\*([^*\s][^*]*?)\*(?=[\s,.;:)“]|$)/g, '$1<em>$2</em>');
 const punkte = h => { const t = h.split(/\s+•\s+/); return t.length < 2 ? h : `${t[0]}<ul class="lp-pu">${t.slice(1).map(x => `<li>${x}</li>`).join("")}</ul>`; };
 function listeHtml(l, kl = "") {
   return `<ul class="${kl}">${l.map(i => { const e = i.length - i.replace(/^\t+/, "").length, t = i.replace(/^\t+/, ""), fak = t.startsWith("~ ");
