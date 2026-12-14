@@ -6,9 +6,18 @@
 const { txt, txtBreite, S, FARBE, PT, r2, mischen, baustein } = AB;
 const L = FARBE.loes, SCHNITT = { strich: "1.5 1", d: .3, farbe: FARBE.grau };
 
-const SAETZE = () => AB.bildsaetze || {};
+/* Bildersätze aus „Bild und Wort“ und den Steckbriefen (Fibeln); fürs Memory nur Sätze mit genug Bildern.
+   Steckbriefe mit zweitem Bild (z. B. Baum und Blatt) bekommen es als f2 dazu. */
+const MIN_BILDER = 8;
+let ZWEI = false;
+function zweitBilder() {
+  if (ZWEI || !AB.STECKBRIEFE) return; ZWEI = true;
+  const nach = new Map(AB.STECKBRIEFE.filter(x => x.bilder?.length > 1).map(x => [x.bilder[0].replace(/\.webp$/, ""), x.bilder[1].replace(/\.webp$/, "")]));
+  for (const v of Object.values(AB.bildsaetze || {})) for (const it of v.items) if (nach.has(it.f) && it.f !== nach.get(it.f)) it.f2 = nach.get(it.f);
+}
+const SAETZE = () => { zweitBilder(); return Object.fromEntries(Object.entries(AB.bildsaetze || {}).filter(([, v]) => v.items.length >= MIN_BILDER)); };
 const satzVon = d => SAETZE()[d.satz] || SAETZE().gartengeraete || Object.values(SAETZE())[0];
-const quelle = (s, it) => s.ordner + it.f + (s.endung || ".png");
+const quelle = (s, it, zwei) => s.ordner + (zwei ? it.f2 : it.f) + (s.endung ?? ".png");
 const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
 
 /* ---------- Rechenaufgaben ---------- */
@@ -37,27 +46,33 @@ const maxPaare = art => ({ plus10: 9, minus10: 9, plus20: 16, minus20: 18, pm20:
 
 /* ---------- gemeinsame Felder ---------- */
 const PAARE = [["aufgabe", "Aufgabe – Ergebnis"], ["bildwort", "Bild – Wort"], ["bildbild", "Bild – Bild"], ["eigen", "Selbst eingeben"]];
-const istBild = d => d.paare === "bildwort" || d.paare === "bildbild";
+const istBild = d => ["bildwort", "bildbild", "bildbildwort", "beidewort", "bildzwei", "zweiwort"].includes(d.paare);
+const zweiArt = d => d.paare === "bildzwei" || d.paare === "zweiwort";
+/* Memory: nur Arten mit Bildern; „Baum und Blatt“ nur bei Sätzen mit zweitem Bild */
+const MEMORY_PAARE = [["bildwort", "Bild – Wort"], ["bildbild", "Bild – gleiches Bild"], ["bildbildwort", "Bild – Bild mit Wort"], ["beidewort", "Beide mit Bild und Wort"]];
+const hatZwei = d => satzVon(d).items.some(it => it.f2);
 const satzFeld = { t: "katwahl", k: "satz", l: "Bilder", get o() { const g = {}; for (const [k, v] of Object.entries(SAETZE())) (g[v.kat || "Weitere"] ||= []).push([k, v.name]); return Object.entries(g); }, gen: true, wenn: istBild };
 /* im Satz stehen immer alle Bilder; einzelne lassen sich ausblenden (mindestens eines bleibt) */
 const bilderFeld = { t: "eigen", k: "bilder", l: "Bilder", wenn: istBild, html: d => { const s = satzVon(d), an = new Set(bilderVon(d));
-  return `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="bilder">${s.items.map(it => `<button data-v="${it.f}" class="${an.has(it.f) ? "an" : ""}">${it.w}</button>`).join("")}</div>`; } };
-const bilderVon = d => { const s = satzVon(d), alle = s.items.map(it => it.f); if (d._satz !== d.satz || !Array.isArray(d.bilder)) return alle; const l = d.bilder.filter(f => alle.includes(f)); return l.length ? l : alle; };
+  return `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="bilder">${s.items.filter(it => !zweiArt(d) || it.f2).map(it => `<button data-v="${it.f}" class="${an.has(it.f) ? "an" : ""}">${it.w}</button>`).join("")}</div>`; } };
+const bilderVon = d => { const s = satzVon(d), alle = s.items.filter(it => !zweiArt(d) || it.f2).map(it => it.f); if (d._satz !== d.satz || !Array.isArray(d.bilder)) return alle; const l = d.bilder.filter(f => alle.includes(f)); return l.length ? l : alle; };
 const eigenePaare = d => String(d.text || "").split("\n").map(z => z.trim()).filter(Boolean).map(z => { const i = z.indexOf("="); return i < 0 ? { a: z, e: "" } : { a: z.slice(0, i).trim(), e: z.slice(i + 1).trim() }; });
 const felder = (o = {}) => [
-  { t: "wahl", k: "paare", l: o.paareL || "Paare", o: PAARE, gen: true },
+  ...(o.paare ? [{ t: "wahl", k: "paare", l: "Paare", o: o.paare, gen: true, wenn: d => !hatZwei(d) },
+    { t: "wahl", k: "paare", l: "Paare", o: [...o.paare, ["bildzwei", "Zwei Bilder (z. B. Baum – Blatt)"], ["zweiwort", "Zwei Bilder, beide mit Wort"]], gen: true, wenn: hatZwei }]
+    : [{ t: "wahl", k: "paare", l: o.paareL || "Paare", o: PAARE, gen: true }]),
   { t: "wahl", k: "rechnen", l: "Aufgaben", o: RECHNEN, gen: true, wenn: d => d.paare === "aufgabe" },
   { t: "zahl", k: "n", l: o.nL || "Anzahl Paare", min: 3, max: 24, gen: true, wenn: d => d.paare === "aufgabe" },
   { t: "lang", k: "text", l: o.textL || "Paare (Aufgabe = Antwort)", zeilen: 8, gen: true, wenn: d => d.paare === "eigen" },
   satzFeld, bilderFeld,
   ...(o.extra || []),
-  { t: "an", k: "artikel", l: "Mit Artikel (der, die, das)", wenn: d => d.paare === "bildwort" },
+  { t: "an", k: "artikel", l: "Mit Artikel (der, die, das)", wenn: d => ["bildwort", "bildbildwort", "beidewort", "zweiwort"].includes(d.paare) },
   { t: "wuerfel", l: "Neu mischen" },
 ];
 function erzeuge(d) {
   if (d.paare === "aufgabe") d.p = rechenPaare(d.rechnen || "plus20", Math.min(+d.n || 8, maxPaare(d.rechnen)));
   else if (d.paare === "eigen") d.p = eigenePaare(d);
-  else { const l = bilderVon(d); d.bilder = l; d._satz = d.satz; d.p = mischen(l).map(f => ({ f })); }
+  else { if (zweiArt(d) && !satzVon(d).items.some(it => it.f2)) d.paare = "bildwort"; const l = bilderVon(d); d.bilder = l; d._satz = d.satz; d.p = mischen(l).map(f => ({ f })); }
   if (d.paare === "aufgabe") d.n = d.p.length;
   d.mix = Array.from({ length: 2 * d.p.length + 2 }, () => Math.random());
 }
@@ -75,7 +90,13 @@ function einheitlich(teile, w, h, c) {
 function inhalt(d, c, x, y, w, h, teil) {
   if (!teil) return "";
   if (teil.leer) return txt(x + w / 2, y + h / 2 + c.size * PT * .3, teil.leer, { fam: c.fam, size: Math.min(c.size, h * .32 / PT), anchor: "mitte", b: true, farbe: FARBE.grau });
-  if (teil.bild) { const g = Math.min(w, h) * .8, s = satzVon(d); return S.bild(quelle(s, teil.bild), x + (w - g) / 2, y + (h - g) / 2, g, g); }
+  if (teil.bild && teil.t) {
+    /* Bild mit Wort darunter */
+    const th = Math.min(h * .24, Math.max(4, (teil.sz || c.size) * PT * 1.5)), g = Math.min(w * .85, h - th - 1.5), s = satzVon(d);
+    const sz = Math.min(passt(teil.t, w, th / .42, c), teil.sz || 99);
+    return S.bild(quelle(s, teil.bild, teil.zwei), x + (w - g) / 2, y + 1, g, g) + txt(x + w / 2, y + h - th * .35, teil.t, { fam: c.fam, size: sz, anchor: "mitte" });
+  }
+  if (teil.bild) { const g = Math.min(w, h) * .82, s = satzVon(d); return S.bild(quelle(s, teil.bild, teil.zwei), x + (w - g) / 2, y + (h - g) / 2, g, g); }
   const t = teil.t, sz = Math.min(passt(t, w, h, c), teil.sz || 99);
   return txt(x + w / 2, y + h / 2 + sz * PT * .35, t, { fam: c.fam, size: sz, anchor: "mitte" });
 }
@@ -83,7 +104,12 @@ function inhalt(d, c, x, y, w, h, teil) {
 function seiten(d, p) {
   if (d.paare === "aufgabe" || d.paare === "eigen") return [{ t: p.a }, { t: p.e }];
   const it = itemVon(d, p.f); if (!it) return [{ t: "?" }, { t: "?" }];
-  return d.paare === "bildbild" ? [{ bild: it }, { bild: it }] : [{ bild: it }, { t: wortVon(d, it) }];
+  if (d.paare === "bildbild") return [{ bild: it }, { bild: it }];
+  if (d.paare === "bildbildwort") return [{ bild: it }, { bild: it, t: wortVon(d, it) }];
+  if (d.paare === "beidewort") return [{ bild: it, t: wortVon(d, it) }, { bild: it, t: wortVon(d, it) }];
+  if (d.paare === "bildzwei" && it.f2) return [{ bild: it }, { bild: it, zwei: true }];
+  if (d.paare === "zweiwort" && it.f2) return [{ bild: it, t: wortVon(d, it) }, { bild: it, zwei: true, t: wortVon(d, it) }];
+  return [{ bild: it }, { t: wortVon(d, it) }];
 }
 const nachMix = (arr, mix) => arr.map((x, i) => [x, mix?.[i] ?? Math.random()]).sort((a, b) => a[1] - b[1]).map(x => x[0]);
 const rotNr = (x, y, n, c) => txt(x, y, String(n), { fam: c.fam, size: Math.max(6, c.size * .55), anchor: "rechts", farbe: L });
@@ -100,9 +126,9 @@ function kartenRaster(n, sp, kw, kh, x0) {
 baustein("memory", {
   name: "Memory", kat: "quiz", ohneBeispiel: true, such: "memory paare kärtchen karten ausschneiden spiel aufgabe ergebnis bild wort einmaleins",
   ic: "M3 4h8v8H3zM13 4h8v8h-8zM3 14h8v6H3zM13 14h8v6h-8zM6 7.5h2M16 8h2",
-  neu: () => ({ anw: "Schneide die Karten aus. Spielt Memory: Findet die Paare.", sym: ["schneiden"], paare: "aufgabe", rechnen: "plus20", satz: "gartengeraete", n: 8, gr: 30, text: "Hund = bellt\nKatze = miaut\nKuh = muht\nEnte = quakt\nSchaf = blökt\nHahn = kräht" }),
+  neu: () => ({ anw: "Schneide die Karten aus. Spielt Memory: Findet die Paare.", sym: ["schneiden"], paare: "bildzwei", satz: "sb-baeume-laubbaeume", gr: 32 }),
   anw: "Schneide die Karten aus. Spielt Memory: Findet die Paare.",
-  f: felder({ extra: [{ t: "zahl", k: "gr", l: "Kartengröße (mm)", min: 20, max: 60, step: 2 }] }),
+  f: felder({ paare: MEMORY_PAARE, extra: [{ t: "zahl", k: "gr", l: "Kartengröße (mm)", min: 20, max: 60, step: 2 }] }),
   gen: erzeuge,
   /* jedes Paar steht senkrecht zusammen: oben die Aufgabe bzw. das Bild, direkt darunter die Antwort */
   render(d, c) {
