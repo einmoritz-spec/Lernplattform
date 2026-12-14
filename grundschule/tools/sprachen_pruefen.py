@@ -36,5 +36,41 @@ for t in sorted(texte):
     for s in saetze(t):
         weg = [c for c in NEU if c not in wb.get(s, set())]
         if weg: fehlt[s] = weg
+# Zusätzlich im Browser: alle Bausteine, jede Auswahl (Aufbau usw.) und alle Themen-Bausteine wirklich erzeugen
+# und deren Aufgabenstellungen prüfen – so fällt auch auf, was erst beim Erzeugen entsteht.
+try:
+    import subprocess, time, asyncio
+    from playwright.async_api import async_playwright
+    srv = subprocess.Popen(["python3", "-m", "http.server", "8799"], cwd="..", stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); time.sleep(1.5)
+    JS = r"""()=>{
+ const out=new Set(); const add=t=>{ if(typeof t==='string'&&t.trim()) out.add(t.trim()); };
+ const B=AB.B;
+ const probe=(typ,b)=>{ try{ const def=B[typ]; if(def.gen) def.gen(b); add(b.anw); add(b.frageText); if(def.anw!==undefined && typeof def.anw==='string') add(def.anw);}catch(e){} };
+ for(const [typ,def] of Object.entries(B)){
+   let basis; try{ basis={typ,...(def.neu?def.neu():{})}; }catch{continue}
+   probe(typ, JSON.parse(JSON.stringify(basis)));
+   for(const f of def.f||[]){
+     if(!['wahl','katwahl'].includes(f.t)||!f.k) continue;
+     let o; try{ o=typeof f.o==='function'?f.o(basis):f.o; }catch{continue}
+     const werte = f.t==='katwahl' ? (o||[]).flatMap(g=>g[1]||[]) : (o||[]);
+     for(const [v] of werte.slice(0,60)){ const b=JSON.parse(JSON.stringify(basis)); b[f.k]=v; delete b.anw; probe(typ,b); const b2=JSON.parse(JSON.stringify(basis)); b2[f.k]=v; probe(typ,b2); }
+   }
+   if(def.stufen) for(const st of Object.values(def.stufen)){ const b={...JSON.parse(JSON.stringify(basis)),...JSON.parse(JSON.stringify(st))}; delete b.anw; probe(typ,b); }
+ }
+ for(const t of AB.themenBausteine||[]) for(const e of (Array.isArray(t.eintraege)?t.eintraege:(typeof t.eintraege==='function'?t.eintraege():[]))){ const def=B[e.typ]; if(!def) continue; let b; try{ b={typ:e.typ,...(def.neu?def.neu():{}),...JSON.parse(JSON.stringify(e.d||{}))}; }catch{continue} add(b.anw); probe(e.typ,b); }
+ for(const v of AB.VORLAGEN||[]){ let l=v.doc?.bs||v.bs; try{ if(typeof l==='function') l=l(); }catch{l=[]} for(const b of (Array.isArray(l)?l:[])) add(b.anw); }
+ return [...out];
+}"""
+    async def lauf():
+        async with async_playwright() as p:
+            b = await p.chromium.launch(); pg = await b.new_page()
+            await pg.goto("http://localhost:8799/grundschule/index.html#/arbeitsblatt"); await pg.wait_for_timeout(3000)
+            texte = await pg.evaluate(JS)
+            r = await pg.evaluate("""(T)=>{ const out={}; for(const t of T){ if(/^Lea hat/.test(t)) continue; for(const s of t.replace(/\\s+/g,' ').trim().split(/(?<=[.?!])\\s+/)){ const w=AB.SPRACHEN.map(x=>x[0]).filter(c=>{const u=AB.uebersetze(s,c); return !u||!u.voll;}); if(w.length) out[s]=w; } } return out; }""", texte)
+            await b.close(); return r
+    for s, w in asyncio.run(lauf()).items(): fehlt.setdefault(s, w)
+    srv.terminate()
+except ImportError:
+    print("(Playwright fehlt – nur die Prüfung im Quelltext)")
 for s, w in fehlt.items(): print(f"{s}  → fehlt: {', '.join(w)}")
 print(f"{len(fehlt)} Sätze unvollständig" if fehlt else "Alles übersetzt.")
