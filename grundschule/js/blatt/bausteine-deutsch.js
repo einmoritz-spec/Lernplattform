@@ -592,40 +592,53 @@ function kwLoesung(d) {
   d.kw.loes = wort ? { wort, zellen } : null;
 }
 const kwLwWarnung = d => d.lw !== false && d.kw?.loes && !d.kw.loes.zellen ? `Das Lösungswort „${d.kw.loes.wort}“ passt nicht: Nicht alle Buchstaben kommen oft genug im Rätsel vor (Kreuzungsfelder zählen nicht).${d.kw.loes.wort.length > kwMaxLw(d) ? ` Höchstens ${kwMaxLw(d)} Buchstaben.` : ""}` : "";
+/* Lösungswort an/aus oder eigenes Wort: Rätsel bleibt gleich, bekannte Lösungswörter werden wiederverwendet */
+function kwLwPruefen(d) {
+  const sig = (d.lw !== false) + "|" + wNorm(d.lwort || "");
+  if (d.kw.loes !== undefined && d.kw.lwSig === sig) return;
+  const cache = d.kw.lwCache ||= {};
+  if (d.lw === false) { kwNummern(d); d.kw.loes = null; }
+  else if (cache[sig] !== undefined) { kwNummern(d); d.kw.loes = cache[sig]; }
+  else { kwLoesung(d); cache[sig] = d.kw.loes; }
+  d.kw.lwSig = sig;
+}
 baustein("kreuzwort", {
   name: "Kreuzworträtsel", kat: "quiz", such: "kreuzwort rätsel", ic: "M4 9h5v5H4zM9 9h5v5H9zM14 9h5v5h-5zM9 4h5v5H9zM9 14h5v5H9z",
   neu: () => ({ anw: "Löse das Kreuzworträtsel.", lw: true, lwort: "", quelle: "themen", themen: ["wald"], anzahl: 8, laenge: "alle", text: "Igel = hat Stacheln\nFuchs = hat einen buschigen Schwanz\nEule = fliegt nachts\nHase = hat lange Ohren\nSpecht = klopft an Bäume\nDachs = lebt in einem Bau" }),
   anw: "Löse das Kreuzworträtsel.",
   f: [...THEMEN_FELDER, { t: "lang", k: "text", l: "Wort = Hinweis (je Zeile)", zeilen: 7, gen: true },
-    { t: "an", k: "lw", l: "Lösungswort", standard: true, gen: true }, { t: "text", k: "lwort", l: "Eigenes Lösungswort (leer = automatisch)", gen: true, wenn: d => d.lw !== false },
+    { t: "an", k: "lw", l: "Lösungswort", standard: true }, { t: "text", k: "lwort", l: "Eigenes Lösungswort (leer = automatisch)", wenn: d => d.lw !== false },
     { t: "info", live: true, html: d => { const lw = kwLwWarnung(d); if (lw) return `<div class="ab-warn"><b>${AB.x(lw)}</b><small>Anderes Wort wählen oder neu würfeln.</small></div>`; const f = kwFehlt(d); return f.length ? `<div class="ab-warn"><b>${f.length === 1 ? "Ein Wort passt" : f.length + " Wörter passen"} nicht ins Rätsel</b><span>${f.map(AB.x).join(", ")}</span><small>Neu würfeln oder andere Wörter wählen.</small></div>` : ""; } }, { t: "wuerfel", l: "Neu würfeln" }],
   warnung: d => { if (kwLwWarnung(d)) return "Lösungswort passt nicht"; const n = kwFehlt(d).length; return n ? (n === 1 ? "1 Wort passt nicht ins Rätsel" : n + " Wörter passen nicht ins Rätsel") : ""; },
-  gen(d) { kwGen(d); kwLoesung(d); },
+  gen(d) { kwGen(d); kwLwPruefen(d); },
   render(d, c) {
     if (!d.kw) { kwGen(d); }
-    if (d.kw.loes === undefined) kwLoesung(d);
-    const { w, h, woerter } = d.kw, k = Math.min(8, c.w / w), ox = (c.w - w * k) / 2;
+    kwLwPruefen(d);
+    const { w, h, woerter } = d.kw, fz = c.size * PT, k = Math.min(Math.max(8, fz * 1.6), c.w / w), ox = (c.w - w * k) / 2;
     let svg = ""; const zellen = new Map(); const nrBei = new Map();
     for (const q of woerter) { for (let i = 0; i < q.w.length; i++) zellen.set((q.x + (q.q ? i : 0)) + "," + (q.y + (q.q ? 0 : i)), q.w[i]); nrBei.set(q.x + "," + q.y, q.nr); }
     const lz = d.lw !== false && d.kw.loes?.zellen ? d.kw.loes.zellen : [];
     for (const [key, ch] of zellen) {
       const [x, y] = key.split(",").map(Number), li = lz.indexOf(key);
       svg += S.rect(ox + x * k, y * k, k, k, { d: .4, fill: li >= 0 ? "#e3e8ee" : "#fff" });
-      if (li >= 0) svg += txt(ox + x * k + k - 1.4, y * k + k - 1, String(li + 1), { fam: AB.bs(), size: 4.6, anchor: "mitte", farbe: FARBE.grau });
+      if (li >= 0) svg += txt(ox + x * k + k - k * .17, y * k + k - k * .12, String(li + 1), { fam: AB.bs(), size: k * .2 / PT, anchor: "mitte", farbe: FARBE.grau });
       if (c.loes) svg += txt(ox + x * k + k / 2, y * k + k * .74, ch, { fam: AB.bs(), size: k * .55 / PT, anchor: "mitte", farbe: L });
     }
-    for (const [key, nr] of nrBei) { const [x, y] = key.split(",").map(Number); svg += txt(ox + x * k + .6, y * k + 2.2, String(nr), { fam: AB.bs(), size: 6, farbe: FARBE.grau }); }
-    let y = h * k + 6;
+    for (const [key, nr] of nrBei) { const [x, y] = key.split(",").map(Number); svg += txt(ox + x * k + k * .08, y * k + k * .28, String(nr), { fam: AB.bs(), size: k * .26 / PT, farbe: FARBE.grau }); }
+    let y = h * k + Math.max(6, fz * 1.2);
     const o = { fam: c.fam, size: c.size * .9 };
     if (lz.length) {
-      const wort = d.kw.loes.wort, n = wort.length, kb = Math.min(8, (c.w - 34) / n), lab = txt(0, y + kb * .7, "Lösungswort:", { ...o, b: true });
-      const x0 = Math.min(34, c.w - n * kb);
-      svg += lab;
+      const wort = d.kw.loes.wort, n = wort.length, lw = txtBreite("Lösungswort:", { ...o, b: true }) + 3;
+      // passt das Wort nicht neben die Beschriftung, kommen die Kästchen in eine eigene Zeile darunter
+      const kz = Math.min(k, Math.max(8, fz * 1.6)), daneben = (c.w - lw) / n >= kz * .75, kb = Math.min(kz, daneben ? (c.w - lw) / n : c.w / n), x0 = daneben ? lw : 0;
+      const zh = o.size * PT, ly = daneben ? y + kb / 2 + zh * .35 : y + zh;
+      svg += txt(0, ly, "Lösungswort:", { ...o, b: true });
+      if (!daneben) y += zh * 1.6;
       for (let i = 0; i < n; i++) {
-        svg += S.rect(x0 + i * kb, y, kb, kb, { d: .45, fill: "#e3e8ee" }) + txt(x0 + i * kb + kb - 1.4, y + kb - 1, String(i + 1), { fam: AB.bs(), size: 4.6, anchor: "mitte", farbe: FARBE.grau });
+        svg += S.rect(x0 + i * kb, y, kb, kb, { d: .45, fill: "#e3e8ee" }) + txt(x0 + i * kb + kb - kb * .17, y + kb - kb * .12, String(i + 1), { fam: AB.bs(), size: kb * .2 / PT, anchor: "mitte", farbe: FARBE.grau });
         if (c.loes) svg += txt(x0 + i * kb + kb / 2, y + kb * .74, wort[i], { fam: AB.bs(), size: kb * .55 / PT, anchor: "mitte", farbe: L });
       }
-      y += kb + 7;
+      y += kb + Math.max(7, fz * 1.5);
     }
     const spalte = (titel, ws, xx, breite) => {
       let yy = y, s = txt(xx, yy + 4, titel, { ...o, b: true }); yy += 7;
