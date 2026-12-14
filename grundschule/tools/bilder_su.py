@@ -346,3 +346,7 @@ B["getreide-brot"] = svg(ell(110, 134, 96, 12, C["grauh"]) + path("M30 130 q-8 -
                          "".join(g("".join(g(path("M0 0 q-8 -10 0 -20 q8 10 0 20z", C["gelb"], INK, 1.8), f"translate({(-6 if i % 2 else 6)} {-i * 13}) rotate({-28 if i % 2 else 28})") for i in range(6)) +
                                    path("M0 18 V-70", "none", C["gelbd"], 3) + path("M0 -70 l-5 -16 M0 -70 l5 -16 M0 -70 v-18", "none", C["gelbd"], 1.5), f"translate({x} 110) rotate({r})")
                                  for x, r in ((178, -8), (204, 10))))
+B["milch"] = svg(ell(120, 134, 96, 12, C["grauh"]) + path("M70 50 h36 v14 l10 14 v56 q0 6 -6 6 h-48 q-6 0 -6 -6 v-56 l10 -14z", C["weiss"], INK, 2.5) +
+                 rect(70, 42, 36, 10, C["blau"], 3, INK, 2) + path("M60 92 h56 v26 h-56z", C["blauh"]) + T("Milch", 88, 110, 13, C["blaud"]) +
+                 path("M60 78 v56 q0 6 6 6 h48 q6 0 6 -6 v-56", "none", INK, 2.5) +
+                 path("M134 132 l70 0 l-12 -40 z", C["gelb"], INK, 2.5) + circ(176, 122, 5, "#e6b02e") + circ(189, 112, 3.5, "#e6b02e") + circ(160, 127, 3, "#e6b02e"))
