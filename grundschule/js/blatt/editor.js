@@ -1045,11 +1045,11 @@ const UNTER = {
     ["Sachrechnen", ["sachaufgabe", "textaufgabe"]],
   ],
   deutsch: [
-    ["Lesen und Schreiben lernen", ["anlaut", "silben", "reime", "buchstabensalat"]],
-    ["Lesen", ["lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],
+    ["Lesen und Schreiben lernen", ["silbenraetsel", "anlaut", "silben", "reime", "buchstabensalat"]],
+    ["Lesen", ["geheimschrift", "lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],
     ["Texte schreiben", ["umschreiben", "schreibplan", "bildergeschichte", "comic"]],
-    ["Rechtschreiben", ["rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
-    ["Sprache untersuchen", ["markieren", "wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld", "nomen", "steigern", "konjugieren", "satzzeichen"]],
+    ["Rechtschreiben", ["woerterschlange", "umrisse", "rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
+    ["Sprache untersuchen", ["markieren", "wortbausteine", "wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld", "nomen", "steigern", "konjugieren", "satzzeichen"]],
     ["Sprechen und Zuhören", []],
   ],
 };
