@@ -151,14 +151,14 @@ baustein("paeckchen", {
     if (d.packs && d.aufbau !== "zufall") {
       // Antwortlinie darf kürzer werden, damit sie nie an den Rahmen stößt; erst wenn sie nicht mehr reicht, rutschen Päckchen in die nächste Reihe
       const oKurz = { ...o, minW: Math.min(o.minW, c.size * PT * 1.2), knapp: true };
-      const LW = d.teile && d.packs.length > 1 ? AB.TEIL_W : 0;
+      const LW = AB.teilBreite(d, d.packs.length);
       const bPk = Math.max(10, ...d.packs.flat().map(it => breiteAufgabe(it, oKurz))) + 8 + LW;
       const sp = Math.max(1, Math.min(d.packs.length, Math.floor((c.w + gap) / (bPk + gap)))), cw = (c.w - gap * (sp - 1)) / sp - LW, n = Math.max(...d.packs.map(p => p.length)), pad = 2.5;
       const bedText = d.aufbau === "erfinden" ? (d.bedingung || "") : "", bedH = bedText ? c.size * PT * 1.5 : 0, jnH = d.aufbau === "janein" ? 8 : 0;
       const reiheH = (bedH + n * lh + 2 * pad + jnH) + gap;
       d.packs.forEach((pk, s0) => {
         const s = s0 % sp, ry = Math.floor(s0 / sp) * reiheH, x0 = s * (cw + LW + gap) + LW;
-        if (LW) teilFl += `<rect data-teil="${s0}" x="${r2(x0 - LW)}" y="${r2(ry)}" width="${r2(cw + LW)}" height="${r2(reiheH - gap)}" fill="none" stroke="none"/>`;
+        teilFl += `<rect data-teil="${s0}" x="${r2(x0 - LW)}" y="${r2(ry)}" width="${r2(cw + LW)}" height="${r2(reiheH - gap)}" fill="none" stroke="none"/>`;
         svg += `<g transform="translate(0 ${r2(ry)})">`;
         svg += S.rect(x0, 0, cw, bedH + n * lh + 2 * pad + jnH, { farbe: "#c9ced4", d: .3, rx: 2 });
         if (bedText && pk.bedingung !== undefined) svg += satz(bedText, { w: cw - 6, size: c.size * .7, fam: c.fam, x0: x0 + 3, y0: pad, farbe: FARBE.grau, lh: 1.15 }).svg;
@@ -187,7 +187,7 @@ baustein("paeckchen", {
     } else {
       if (!d.items) paeckchenGen(d);
       // so viele Spalten wie eingestellt, aber nur so viele, wie bei dieser Breite ohne Verkleinern nebeneinanderpassen
-      const LW = d.teile && (d.items || []).length > 1 ? AB.TEIL_W : 0;
+      const LW = AB.teilBreite(d, (d.items || []).length);
       const its = d.items, bAuf = Math.max(10, ...its.map(it => breiteAufgabe(it, o) + c.size * PT * .8)) + LW, spPasst = Math.max(1, Math.floor((c.w + gap) / (bAuf + gap)));
       const sp = Math.max(1, Math.min(d.sp || 3, its.length || 1, spPasst)), cw = (c.w - gap * (sp - 1)) / sp;
       const proSp = Math.ceil(its.length / sp);
@@ -195,7 +195,7 @@ baustein("paeckchen", {
       for (let s = 0; s < sp; s++) its.slice(s * proSp, (s + 1) * proSp).forEach((it, i) => {
         AB.txMeta(AB.loeseAufgabe(it.t) != null ? { frei: true, aufgabe: s * proSp + i } : null);
         svg += zeichneAufgabe(it, s * (cw + gap) + LW, i * lh + lh * .68, o).svg;
-        if (LW) teilFl += `<rect data-teil="${s * proSp + i}" x="${r2(s * (cw + gap))}" y="${r2(i * lh)}" width="${r2(cw)}" height="${r2(lh)}" fill="none" stroke="none"/>`;
+        teilFl += `<rect data-teil="${s * proSp + i}" x="${r2(s * (cw + gap))}" y="${r2(i * lh)}" width="${r2(cw)}" height="${r2(lh)}" fill="none" stroke="none"/>`;
       });
       teilLw = LW; teilStd = "spalte";
       AB.txMeta(null);

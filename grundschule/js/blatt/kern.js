@@ -734,8 +734,12 @@ function mitEigenen(def) {
 /* Ränder/Spalten-Hilfe: n Elemente gleichmäßig in Zeilen verteilen */
 /* Teilaufgaben a), b), c) …: Platz links neben jedem Element (Schalter „teile“ am Baustein) */
 const TEIL_W = 6.5, teilName = i => { let s = "", n = i; do { s = String.fromCharCode(97 + n % 26) + s; n = Math.floor(n / 26) - 1; } while (n >= 0); return s + ")"; };
+/* Platz links an jedem Teil: Buchstabe a), b) … und/oder ein Symbol */
+const SYM_W = 5.8;
+const teilSymAn = b => !!(b?.teilSym && Object.values(b.teilSym).some(Boolean));
+const teilBreite = (b, n) => n < 2 || !b ? 0 : (b.teile ? TEIL_W : 0) + (teilSymAn(b) ? SYM_W + (b.teile ? .4 : 1.4) : 0);
 function raster(n, w, zelleW, abstand = 6) {
-  const LW = TX && TX.b?.teile && n > 1 ? TEIL_W : 0;
+  const LW = TX ? teilBreite(TX.b, n) : 0;
   if (LW) {
     // gleiche Spaltenzahl wie ohne Buchstaben, solange der Inhalt daneben noch fast so breit bleibt
     const r1 = raster0(n, w, zelleW, abstand), r = r1.zw - LW >= zelleW * .85 ? r1 : raster0(n, w, zelleW + LW, abstand);
@@ -787,21 +791,28 @@ function teilBeschriften(r) {
   const ziele = art === "reihe" && reihen.length > 1 ? reihen.map((g, n) => [n, g.sort((a, b) => a.x - b.x)[0]])
     : art === "spalte" && spalten.length > 1 ? spalten.map((g, n) => [n, g.sort((a, b) => a.y - b.y)[0]])
     : liste.sort((a, b) => a.k - b.k).map(f => [f.k, f]);
-  let sv = "", stoert = false;
+  let sv = "", stoert = false, slots = "";
+  const mitBuchst = !!TX?.b?.teile, syms = TX?.b?.teilSym || {};
   for (const [i, f] of ziele) {
     // Beschriftung oben links am Teil: steht oben eine Textzeile (Rechenausdruck), auf deren Grundlinie,
     // sonst (Pyramide, Haus, Feld …) mit der Oberkante bündig
     const imTeil = b => b.x + b.w / 2 >= f.x && b.x + b.w / 2 <= f.x + f.w && b.y + b.h / 2 >= f.y && b.y + b.h / 2 <= f.y + f.h;
     const inhalt = formen.filter(imTeil), oben = Math.min(...inhalt.map(b => b.y), f.y + f.h), links = Math.min(...inhalt.map(b => b.x), f.x + f.w);
     const drin = texte.filter(imTeil).filter(t => t.y <= oben + 1.6).sort((a, b) => a.y - b.y || a.x - b.x)[0];
-    const fs = drin ? Math.min(14, Math.max(9.5, drin.fs / PT * .95)) : 11, tw = txtBreite(teilName(i), { fam: "Andika", size: fs, b: true });
-    const x = Math.max(f.x, links - tw - 1.6), base = drin ? drin.y + drin.h * .78 : oben + fs * PT * .72;
+    const fs = drin ? Math.min(14, Math.max(9.5, drin.fs / PT * .95)) : 11, tw = mitBuchst ? txtBreite(teilName(i), { fam: "Andika", size: fs, b: true }) : 0;
+    const sw = syms[i] || teilSymAn(TX?.b) ? SYM_W + (mitBuchst ? .4 : 0) : 0, ges = tw + (syms[i] ? sw : 0);
+    // Beschriftung bleibt mit etwas Abstand links oben am Teil; die Oberkante nie über dem Teil (sonst ragt sie in die Aufgabenstellung)
+    const base = drin ? drin.y + drin.h * .78 : oben + fs * PT * .82, x = Math.max(f.x, links - ges - 1.6);
+    const sx = x + (mitBuchst ? tw + .4 : 0), sy = base - fs * PT * .72 - (SYM_W - fs * PT * .72) / 2;
+    slots += `<desc data-tslot="${i}" data-x="${r2(sx)}" data-y="${r2(sy)}"></desc>`;
+    if (!ges) continue;
     // passt die Beschriftung nicht sauber daneben, lieber gar keine (das Design darf nicht leiden)
-    const lb = { x: x - .2, y: base - fs * PT * .78, w: tw + .4, h: fs * PT * .95 };
+    const lb = { x: x - .2, y: Math.min(base - fs * PT * .78, sy), w: ges + .4, h: Math.max(fs * PT * .95, syms[i] ? SYM_W : 0) };
     if (formen.some(b => b.x < lb.x + lb.w && b.x + b.w > lb.x && b.y < lb.y + lb.h && b.y + b.h > lb.y && !(b.w > f.w * .9 && b.h > f.h * .9))) { stoert = true; break; }
-    sv += txt(x, base, teilName(i), { fam: "Andika", size: fs, b: true, ohneTx: true });
+    if (mitBuchst) sv += txt(x, base, teilName(i), { fam: "Andika", size: fs, b: true, ohneTx: true });
+    if (syms[i]) sv += symbol(syms[i], sx, sy, SYM_W);
   }
-  return stoert ? { ...r, svg: r.svg + marke + `<desc data-teile-nein="1"></desc>` } : { ...r, svg: r.svg + sv + marke };
+  return stoert ? { ...r, svg: r.svg + marke + `<desc data-teile-nein="1"></desc>` } : { ...r, svg: r.svg + sv + marke + slots };
 }
 /* Selbst eintragen: eigene Zahlen setzen, der Rest wird aus den Regeln ergänzt (Regel = Funktion, die aus bekannten Werten neue ableitet) */
 function propagiere(regeln, eig) {
@@ -833,6 +844,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { teilName, TEIL_W, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+return { teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl, zeilenVon };
 })();
