@@ -107,10 +107,10 @@ gruppe: Aufstriche und Dips
 - Darstellung im Thema: kleine Karten im Raster (zeilenweise), Kopf = Name + dezente Symbole (Herd/kein Herd, Portionen). Klick öffnet das erste Material, weitere Quellen als kleine Links in der Karte.
 - Rezeptübersicht: Abschnitt `## Rezepte` im neuen Thema `kochen` zeigt automatisch **alle** Rezepte des Portals (aus `rezepte.json`), Filter als kleine Umschalter: „ohne Herd“, Gruppe, Thema. Auch vorhandene Rezepte aus dem Schulgarten (`ernte-verwertung`, Apfelringe, Kompott, Brötchen …) dort einbinden, wenn sie als Material vorliegen.
 
-- [ ] **Schritt 1: Tests:** (a) Block → Karte mit `data-buch="mog|mog:11"`; (b) zwei Blöcke „Hummus“ in verschiedenen Themen → ein Eintrag in `rezepte.json` mit zwei Quellen; (c) fehlendes Feld → keine leere Zeile.
-- [ ] **Schritt 2:** pytest → FAIL. **Schritt 3:** umsetzen. **Schritt 4:** pytest → PASS.
-- [ ] **Schritt 5:** Testseite fotografieren (Desktop, Handy, eingeklappt), Testinhalt entfernen.
-- [ ] **Schritt 6: Commit + Push** `Themen: Rezeptkarten und Rezeptübersicht`.
+- [x] **Schritt 1: Tests:** (a) Block → Karte mit `data-buch="mog|mog:11"`; (b) zwei Blöcke „Hummus“ in verschiedenen Themen → ein Eintrag in `rezepte.json` mit zwei Quellen; (c) fehlendes Feld → keine leere Zeile.
+- [x] **Schritt 2:** pytest → FAIL. **Schritt 3:** umsetzen. **Schritt 4:** pytest → PASS.
+- [x] **Schritt 5:** Testseite fotografieren (Desktop, Handy, eingeklappt), Testinhalt entfernen.
+- [x] **Schritt 6: Commit + Push** `Themen: Rezeptkarten und Rezeptübersicht`.
 
 ## Aufgabe 3: Material-Pop-ups
 
@@ -137,9 +137,9 @@ Mit `material_seite.py <id> <nr> <pdf> <seiten> "<Titel>"`. Titel wie im Heft (i
 | `sas` | 9 Ernährungspyramide zum Ausmalen · 18 Geschichte „Ein Getreidekorn erzählt“ · 23 Fantasiegeschichte „Schokoladen-Insel“ · 26 und 27 Bewegungsgeschichten · 29 Ausmalbilder-Übersicht |
 | `epp` | 1 Poster (A1, Vorschau groß genug zum Lesen) |
 
-- [ ] **Schritt 1:** Alle Pop-ups anlegen, `material.json` ergänzen.
-- [ ] **Schritt 2:** Stichprobe je Werk öffnen und fotografieren (Druck + PDF-Speichern, mehrseitige vollständig, A1-Poster lesbar).
-- [ ] **Schritt 3: Commit + Push** `Material: BZfE-Kopiervorlagen und Rezepte als Pop-up`.
+- [x] **Schritt 1:** Alle Pop-ups anlegen, `material.json` ergänzen.
+- [x] **Schritt 2:** Stichprobe je Werk öffnen und fotografieren (Druck + PDF-Speichern, mehrseitige vollständig, A1-Poster lesbar).
+- [x] **Schritt 3: Commit + Push** `Material: BZfE-Kopiervorlagen und Rezepte als Pop-up`.
 
 ## Aufgaben 4–10: Themen
 
