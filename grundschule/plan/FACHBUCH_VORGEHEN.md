@@ -30,7 +30,7 @@ Gilt für alle weiteren Fachbücher, auch für Bücher zu nur einem Thema (z. B.
 ## Quellen mit Kürzel (seit 14.12.2026)
 - Jedes Werk steht in `daten/literatur.json` (`id` = Kürzel). Belege im Text: `[[<id> S]]` (z. B. `[[wf 12–13]]`, `[[lkb 23]]`), Material: `[[mat <id>:<nr>]]` (z. B. `[[mat wkk:1]]`); `[[mat 1.2]]` bleibt der Schulgarten-Materialband.
 - `buch:`-Zeile im Kopf des Themas: `buch: wf 6–11, 76–89 | mat wkk:1, wdo:1`.
-- Hat ein Werk `"pdf"` in `literatur.json` (BMLEH-Broschüren unter `literatur/bmleh/`), öffnet „S.“ das PDF aus dem Repo an der Seite, ohne dass Moritz es hinterlegen muss. Bücher ohne `pdf` (Verlagswerke) werden weiter lokal hinterlegt.
+- Hat ein Werk `"pdf"` in `literatur.json` (BMLEH-Broschüren: Link auf das Original-PDF bei bmleh.de; nur bfp, htp, zgtas, zgtbb liegen noch unter `literatur/bmleh/`, weil es sie online nicht in dieser Fassung gibt), öffnet „S.“ das PDF aus dem Repo an der Seite, ohne dass Moritz es hinterlegen muss. Bücher ohne `pdf` (Verlagswerke) werden weiter lokal hinterlegt.
 - Material-Pop-ups: `python3 tools/fachbuch/material_seite.py <id> <nr> <pdf> <seite|von-bis|s1,s2> "<Titel>"` (ersetzt die alten Skripte `material_mehrseitig.py`).
 
 ## Bilder als WebP

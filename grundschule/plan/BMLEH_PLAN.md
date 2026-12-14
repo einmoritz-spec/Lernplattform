@@ -20,7 +20,7 @@
 
 ## Quellen und Kürzel
 
-Seitenzahl im Heft = PDF-Seite (Versatz 0, bei allen Fibeln geprüft). Ablage: `grundschule/literatur/bmleh/<kürzel>.pdf` (Quelle: `/mnt/user-data/uploads/<präfix>-<name>.pdf`; ist der Upload weg, Moritz um erneutes Hochladen bitten).
+Seitenzahl im Heft = PDF-Seite (Versatz 0, bei allen Fibeln geprüft). Ablage: Link auf das Original bei bmleh.de (`https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/<Name>.pdf?__blob=publicationFile`, Seiten geprüft identisch); im Repo nur noch bfp, htp, zgtas, zgtbb unter `grundschule/literatur/bmleh/<kürzel>.pdf`. Zum Bearbeiten mit den Tools das PDF von dort herunterladen. Früher: `grundschule/literatur/bmleh/<kürzel>.pdf` (Quelle: `/mnt/user-data/uploads/<präfix>-<name>.pdf`; ist der Upload weg, Moritz um erneutes Hochladen bitten).
 
 | Kürzel | Werk | S. | Ziel im Portal |
 |---|---|---|---|
