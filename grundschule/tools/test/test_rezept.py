@@ -18,7 +18,7 @@ def setup_function():
 def test_karte():
     AKTUELL.update({"id": "obst-gemuese", "fach": "sachunterricht", "titel": "Obst"})
     h, _ = md(BLOCK)
-    assert 'class="rezept"' in h and 'data-buch="mog|mog:11"' in h and "ohne Herd" in h and "4" in h
+    assert 'class="rezept"' in h and 'data-buch="mog|mog:11"' in h and 'data-ohne="1"' in h and "4" in h
 
 
 def test_doppelt_zusammengefuehrt():
