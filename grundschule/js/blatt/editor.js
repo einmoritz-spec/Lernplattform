@@ -566,7 +566,7 @@ const bspCache = new Map();
 function hatBeispiel(b) {
   const def = B[b.typ]; if (!def || def.umbruch) return false; if (def.beispiel) return true;
   const { bsp, id, ...rest } = b, key = JSON.stringify(rest);
-  if (!bspCache.has(key)) { let ja = false; try { const Lx = layout({ ...doc, bs: [{ ...rest, id: "bsp" }], frei: [] }, { loes: true }); ja = Lx.seiten.some(p => p.stuecke.some(st => (st.r.svg || "").toLowerCase().includes(AB.FARBE.loes.toLowerCase()))); } catch {} if (bspCache.size > 200) bspCache.clear(); bspCache.set(key, ja); }
+  if (!bspCache.has(key)) { let ja = false; try { const Lx = layout({ ...doc, bs: [{ ...rest, id: "bsp" }], frei: [] }, { loes: true }); ja = Lx.seiten.some(p => p.stuecke.some(st => ((st.r.svg || "").toLowerCase().includes(AB.FARBE.loes.toLowerCase()) || (st.r.svg || "").includes("data-loes")))); } catch {} if (bspCache.size > 200) bspCache.clear(); bspCache.set(key, ja); }
   return bspCache.get(key);
 }
 /* Zahlenfeld: begrenzte Zahlen als schmaler Schieber in einer Zeile (Name · Schieber · Wert), sonst Plus/Minus */
