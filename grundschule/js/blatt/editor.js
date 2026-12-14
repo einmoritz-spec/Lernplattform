@@ -1324,9 +1324,9 @@ function zielBei(cx, cy) {
 }
 /* ---------- Symbole: frei verschiebbar, rasten an festen Plätzen ein ----------
    Plätze: vorne an der Aufgabe (wo die Nummer steht bzw. dahinter) und an jedem Teil (wo a), b) … steht bzw. dahinter) */
-const symIc = k => { const s = AB.SYM[k]; if (s[4]) return `<svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="${s[1]}"/></svg>`; return `<svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="fill:none;stroke:currentColor;stroke-width:${s[2] ? 1.65 : .7};stroke-linecap:round;stroke-linejoin:round"><path d="${s[1]}"/></svg>`; };
+const symIc = k => { const s = AB.SYM[k]; if (s[4]) return `<svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="${s[1]}" fill-rule="evenodd"/></svg>`; return `<svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="fill:none;stroke:currentColor;stroke-width:${s[2] ? 1.65 : .7};stroke-linecap:round;stroke-linejoin:round"><path d="${s[1]}"/></svg>`; };
 /* Symbol-Raster: nach Art gruppiert; beim Überfahren steht unten, wofür das Symbol gedacht ist */
-const SYM_GRUPPEN = [["allein", "partner", "gruppe"], ["schreiben", "heft", "lesen", "hoeren", "sprechen", "fragen", "denken", "merken"], ["ankreuzen", "einkreisen", "unterstreichen", "markieren", "verbinden", "nummerieren", "rechnen", "zeichnen", "malen", "schneiden", "kleben"], ["beobachten", "forschen", "material", "spielen", "zeit", "pruefen", "digital"]];
+const SYM_GRUPPEN = [["allein", "partner", "gruppe"], ["schreiben", "heft", "lesen", "hoeren", "sprechen", "fragen", "denken", "denkblase", "merken"], ["ankreuzen", "einkreisen", "unterstreichen", "markieren", "verbinden", "nummerieren", "rechnen", "zeichnen", "malen", "schneiden", "kleben"], ["beobachten", "forschen", "material", "spielen", "zeit", "pruefen", "digital"]];
 const symRasterHtml = akt => `<div class="ab-symraster">${SYM_GRUPPEN.map(g => `<div class="ab-symgr">${g.filter(k => AB.SYM[k]).map(k => `<button data-sym="${k}" class="${k === akt ? "an" : ""}" aria-label="${esc(AB.SYM[k][0])}">${symIc(k)}</button>`).join("")}</div>`).join("")}<div class="ab-symhinweis"><b>${akt ? esc(AB.SYM[akt][0]) : "&nbsp;"}</b><span>${akt ? esc(AB.SYM[akt][3] || "") : ""}</span></div></div>`;
 const symHinweis = (box, akt) => {
   const h = box.querySelector(".ab-symhinweis"); if (!h) return;
