@@ -379,6 +379,11 @@ const S = {
     for (let j = 0; j <= Math.round(h / k); j++) s += S.linie(xx, y + j * k, xx + w, y + j * k, { farbe: f, d });
     return s;
   },
+  // Rechenkästchen wie die Karo-Lineatur: nur ganze 5-mm-Kästchen, ohne Rahmen; Zeilenzahl aus der gewünschten Höhe → { svg, h }
+  rechenKaro: (xx, y, w, h) => {
+    const k = 5, z = Math.max(1, Math.round(h / k)), bw = Math.floor((w + .01) / k) * k;
+    return { svg: S.karo(xx, y, bw, z * k, k), h: z * k };
+  },
 };
 
 /* ---------- Lineaturen ---------- */

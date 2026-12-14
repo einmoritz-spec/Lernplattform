@@ -121,7 +121,7 @@ baustein("textaufgabe", {
       const h = d.hoehe > 0 ? d.hoehe : (T ? T[5] : 30);
       svg += txt(0, y + size * .38, istPfeil(art) ? "Pfeilbild:" : "Rechnung:", { fam, size: size * .9 });
       y += size * .5 + 2;
-      if (art === "karo") { svg += S.karo(0, y, c.w, h, 5, { farbe: "#c9d2db", d: .18 }) + S.rect(0, y, c.w, h, { d: .25, farbe: "#c9d2db" }); y += h + 3; }
+      if (art === "karo") { const k = S.rechenKaro(0, y, c.w, h); svg += k.svg; y += k.h + 3; }
       else if (art === "linien") { for (let i = 1; i <= Math.floor(h / 8); i++) svg += S.linie(0, y + i * 8, c.w, y + i * 8, { farbe: FARBE.hell, d: .3 }); y += h + 3; }
       else {
         const pb = pfeilbild(art, c.w, pfeilOpt(d, T, art, c));
@@ -129,7 +129,7 @@ baustein("textaufgabe", {
         if (nebenAn(d)) {
           const nh = d.hoehe > 0 ? d.hoehe : (SPEZ(d.aufgabe).nh || 20);
           svg += txt(0, y + size * .38, "Nebenrechnung:", { fam, size: size * .9 }); y += size * .5 + 2;
-          svg += S.karo(0, y, c.w, nh, 5, { farbe: "#c9d2db", d: .18 }) + S.rect(0, y, c.w, nh, { d: .25, farbe: "#c9d2db" }); y += nh + 3;
+          const k = S.rechenKaro(0, y, c.w, nh); svg += k.svg; y += k.h + 3;
         }
       }
     }
@@ -176,13 +176,13 @@ AB.B.textaufgabe.word = async (d, c, W) => {
   if (art !== "keine") {
     const h = d.hoehe > 0 ? d.hoehe : (T ? T[5] : 30), w = c.w;
     out.push(W.p(istPfeil(art) ? "Pfeilbild:" : "Rechnung:", { vor: 3, size: c.size * .9 }));
-    const karo = hh => AB.S.karo(0, 0, w, hh, 5, { farbe: "#c9d2db", d: .18 }) + AB.S.rect(0, 0, w, hh, { d: .25, farbe: "#c9d2db" });
-    if (art === "karo") out.push(await W.bild(karo(h), w, h));
+    const karo = async hh => { const k = AB.S.rechenKaro(0, 0, w, hh); return W.bild(k.svg, w, k.h); };
+    if (art === "karo") out.push(await karo(h));
     else if (art === "linien") { let svg = ""; for (let i = 1; i <= Math.floor(h / 8); i++) svg += AB.S.linie(0, i * 8, w, i * 8, { farbe: FARBE.hell, d: .3 }); out.push(await W.bild(svg, w, h)); }
     else {
       const pb = pfeilbild(art, w, pfeilOpt(d, T, art, c));
       out.push(await W.bild(pb.svg, w, pb.h));
-      if (nebenAn(d)) { const nh = d.hoehe > 0 ? d.hoehe : (SPEZ(d.aufgabe).nh || 20); out.push(W.p("Nebenrechnung:", { vor: 2, size: c.size * .9 }), await W.bild(karo(nh), w, nh)); }
+      if (nebenAn(d)) { const nh = d.hoehe > 0 ? d.hoehe : (SPEZ(d.aufgabe).nh || 20); out.push(W.p("Nebenrechnung:", { vor: 2, size: c.size * .9 }), await karo(nh)); }
     }
   }
   if (d.antwort !== false) {
