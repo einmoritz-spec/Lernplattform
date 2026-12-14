@@ -205,7 +205,7 @@ baustein("abstand", {
 });
 baustein("umbruch", {
   name: "Seitenumbruch", kat: "text", ic: "M5 3v6h14V3M5 21v-6h14v6M3 12h3M9 12h2M14 12h2M19 12h2",
-  neu: () => ({}), f: [], umbruch: true,
+  neu: () => ({}), f: [{ t: "wahl", k: "fmt", l: "Folgende Seiten", o: [["", "wie bisher"], ["hoch", "Hochformat"], ["quer", "Querformat"]] }], umbruch: true,
   render: () => ({ h: 0, svg: "" }),
 });
 

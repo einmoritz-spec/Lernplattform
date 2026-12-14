@@ -46,10 +46,11 @@ async function bilderVorbereiten(el) {
 }
 
 /* ---------- PDF ---------- */
-AB.exportPdf = async (doc, { svgs, W, H }) => {
+AB.exportPdf = async (doc, { svgs, dims, W, H }) => {
+  const d = i => dims?.[i] || [W, H];
   await lade(lib("gemeinsam/lib/jspdf.umd.min.js")); await lade(lib("gemeinsam/lib/svg2pdf.umd.min.js"));
   const { jsPDF } = window.jspdf;
-  const pdf = new jsPDF({ unit: "mm", format: "a4", orientation: W > H ? "landscape" : "portrait", compress: true });
+  const pdf = new jsPDF({ unit: "mm", format: "a4", orientation: d(0)[0] > d(0)[1] ? "landscape" : "portrait", compress: true });
   const alle = svgs.join("");
   for (const [fam, stil, datei] of SCHRIFTEN) {
     if (!alle.includes(`font-family="${fam}"`)) continue;
@@ -64,8 +65,9 @@ AB.exportPdf = async (doc, { svgs, W, H }) => {
       box.innerHTML = svgs[i];
       const el = box.firstElementChild;
       await bilderVorbereiten(el);
-      if (i) pdf.addPage("a4", W > H ? "landscape" : "portrait");
-      await pdf.svg(el, { x: 0, y: 0, width: W, height: H });
+      const [w, h] = d(i);
+      if (i) pdf.addPage("a4", w > h ? "landscape" : "portrait");
+      await pdf.svg(el, { x: 0, y: 0, width: w, height: h });
     }
   } finally { box.remove(); }
   return pdf.output("blob");
@@ -149,7 +151,11 @@ function textfeldXml(tx, dy, mitTyp) {
 AB.exportWord = async (doc, art) => {
   await lade(lib("gemeinsam/lib/docx.iife.js"));
   const D = window.docx;
-  const s = doc.s, quer = s.format === "quer", Wp = quer ? 297 : 210, Hp = quer ? 210 : 297, m = s.rand ?? 14, heft = s.loch ? Math.max(0, (s.heft ?? 25) - m) : 0, heftOben = s.lochSeite === "oben", cw = Wp - 2 * m - (heftOben ? 0 : heft);
+  const s = doc.s, m = s.rand ?? 14, heft = s.loch ? Math.max(0, (s.heft ?? 25) - m) : 0, heftOben = s.lochSeite === "oben";
+  // Hoch-/Querformat je Abschnitt (Seitenumbruch mit „Folgende Seiten“) → eigener Word-Abschnitt
+  let quer, Wp, Hp, cw;
+  const setzeFormat = f => { quer = f === "quer"; Wp = quer ? 297 : 210; Hp = quer ? 210 : 297; cw = Wp - 2 * m - (heftOben ? 0 : heft); };
+  setzeFormat(s.format);
   const TW = mm => Math.round(mm * 56.6929), PX = mm => Math.round(mm / 25.4 * 96), EMU = mm => Math.round(mm * 36000);
   const hex = f => (f || FARBE.tinte).replace("#", "").toUpperCase();
 
@@ -259,7 +265,7 @@ AB.exportWord = async (doc, art) => {
     const zeilen = []; let zeile = null, summe = 0, nr = 0;
     for (const b of doc.bs) {
       const def = B[b.typ]; if (!def) continue;
-      if (def.umbruch) { zeilen.push({ umbruch: true }); zeile = null; continue; }
+      if (def.umbruch) { zeilen.push({ umbruch: true, b }); zeile = null; continue; }
       const f = bruch(b);
       if (!zeile || summe + f > 1.001 || f > .999) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
       const hatNr = s.nummern !== false && def.anw !== undefined && (b.anw || "").trim() && b.nr !== false;
@@ -339,8 +345,16 @@ AB.exportWord = async (doc, art) => {
       return out;
     }
 
+    setzeFormat(s.format);
+    const teile = [];
+    const props = () => ({ page: { size: { width: TW(210), height: TW(297), orientation: quer ? D.PageOrientation.LANDSCAPE : D.PageOrientation.PORTRAIT }, margin: { top: TW(m), bottom: TW(m), left: TW(m), right: TW(m), gutter: TW(heft) } } });
     for (const z of zeilen) {
-      if (z.umbruch) { kinder.push(new D.Paragraph({ children: [new D.PageBreak()] })); continue; }
+      if (z.umbruch) {
+        const f = z.b?.fmt;
+        if ((f === "hoch" || f === "quer") && (f === "quer") !== quer) { teile.push({ properties: props(), children: kinder.splice(0) }); setzeFormat(f); }
+        else kinder.push(new D.Paragraph({ children: [new D.PageBreak()] }));
+        continue;
+      }
       if (z.teile.length === 1 && z.teile[0].f > .999) kinder.push(...await baustein(z.teile[0], cw));
       else {
         const breiten = z.teile.map(t => t.f * (cw + ABSTAND) - ABSTAND), rest = cw - breiten.reduce((a, b) => a + b, 0) - ABSTAND * (z.teile.length - 1);
@@ -356,15 +370,13 @@ AB.exportWord = async (doc, art) => {
       kinder.push(W.leer(4));
     }
     if (freiVor.has("_ende")) kinder.push(await freiAbsatz(freiVor.get("_ende")));
-    return {
-      properties: { page: { size: { width: TW(210), height: TW(297), orientation: quer ? D.PageOrientation.LANDSCAPE : D.PageOrientation.PORTRAIT }, margin: { top: TW(m), bottom: TW(m), left: TW(m), right: TW(m), gutter: TW(heft) } } },
-      children: kinder,
-    };
+    teile.push({ properties: props(), children: kinder });
+    return teile;
   }
 
   const abschnitte = [];
-  if (art !== "loes") abschnitte.push(await abschnitt(false));
-  if (art !== "blatt") abschnitte.push(await abschnitt(true));
+  if (art !== "loes") abschnitte.push(...await abschnitt(false));
+  if (art !== "blatt") abschnitte.push(...await abschnitt(true));
   const dokument = new D.Document({
     creator: "Grundschulportal", title: s.titel || doc.name || "Arbeitsblatt",
     styles: { default: { document: { run: { font: WORD_FONT[AB.FAM[s.schrift]] || "Grundschrift", size: Math.round((s.groesse || 15) * 2) } } } },
