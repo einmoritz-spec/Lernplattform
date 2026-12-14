@@ -185,7 +185,7 @@ baustein("bildergeschichte", {
           svg += S.bild(b.src, x0 + (cw - w) / 2, y0 + (bh - h) / 2, w, h);
         }
         svg += S.rect(x0, y0, cw, bh, { d: .4, rx: 1.5 });
-        if (!b?.src && d.modus !== "malen") svg += txt(x0 + cw / 2, y0 + bh / 2 + 1.5, "Bild " + (bildNr + 1), { fam: "Andika", size: 10, farbe: FARBE.hell, anchor: "mitte" });
+        if (!b?.src && d.modus !== "malen") svg += txt(x0 + cw / 2, y0 + bh / 2 + 1.5, "Bild " + (bildNr + 1), { fam: AB.bs(), size: 10, farbe: FARBE.hell, anchor: "mitte" });
         // Nummer: vorgegeben oder (beim Ordnen) leeres Kästchen
         const kb = fs * 1.5;
         svg += S.rect(x0 + 1.5, y0 + 1.5, kb, kb, { d: .35, rx: kb / 2, fill: "#fff" });

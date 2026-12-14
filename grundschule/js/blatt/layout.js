@@ -57,12 +57,12 @@ const NR_STILE = [["kreis", "Kreis"], ["voll", "Kreis gefüllt"], ["kasten", "Ka
 const roemisch = n => { let r = "", x = +n; if (!(x > 0)) return String(n); for (const [w, z] of [[1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]]) while (x >= w) { r += z; x -= w; } return r; };
 function nummer(nr, c, d = c.size * PT) {
   const stil = c.nrStil || "kreis", r = d * .56, cy = d * .62, by = cy + d * .3, fs = c.size * .78, t = String(nr);
-  const o = { fam: "Andika", size: fs, b: true, anchor: "mitte", ohneTx: true };
-  const tw = AB.txtBreite(t, { fam: "Andika", size: fs, b: true });
+  const o = { fam: c.fam, size: fs, b: true, anchor: "mitte", ohneTx: true };
+  const tw = AB.txtBreite(t, { fam: c.fam, size: fs, b: true });
   if (stil === "voll") return { svg: S.kreis(r, cy, r, { fill: "#2f3a46", farbe: "#2f3a46" }) + txt(r, by, t, { ...o, farbe: "#fff" }), w: 2 * r + 2.2 };
   if (stil === "kasten") { const w = Math.max(2 * r, tw + 1.6); return { svg: S.rect(0, cy - r, w, 2 * r, { d: .35, rx: .6 }) + txt(w / 2, by, t, o), w: w + 2.2 }; }
   if (stil === "bogen") { const w = tw + .8, h = r * 1.15; return { svg: txt(w / 2 - .2, by, t, o) + `<path d="M${(w + .6).toFixed(2)} ${(cy - h).toFixed(2)} Q${(w + 2.4).toFixed(2)} ${cy.toFixed(2)} ${(w + .6).toFixed(2)} ${(cy + h).toFixed(2)}" fill="none" stroke="#2f3a46" stroke-width=".35" stroke-linecap="round"/>`, w: w + 4 }; }
-  if (stil === "punkt" || stil === "klammer" || stil === "fett" || stil === "roemisch") { const tt = stil === "roemisch" ? roemisch(t) + "." : t + (stil === "punkt" ? "." : stil === "klammer" ? ")" : ""), w = AB.txtBreite(tt, { fam: "Andika", size: fs, b: true }); return { svg: txt(0, by, tt, { ...o, anchor: "links" }), w: w + 2.2 }; }
+  if (stil === "punkt" || stil === "klammer" || stil === "fett" || stil === "roemisch") { const tt = stil === "roemisch" ? roemisch(t) + "." : t + (stil === "punkt" ? "." : stil === "klammer" ? ")" : ""), w = AB.txtBreite(tt, { fam: c.fam, size: fs, b: true }); return { svg: txt(0, by, tt, { ...o, anchor: "links" }), w: w + 2.2 }; }
   return { svg: S.kreis(r, cy, r, { d: .35 }) + txt(r, by, t, o), w: 2 * r + 2.2 };
 }
 function anweisung(b, c, nr) {
@@ -166,7 +166,8 @@ function skaliert(b, c, fn) {
   const r = fn({ ...c, w: c.w / sk }), sc = z => ({ ...z, x: (z.x || 0) * sk, y: (z.y || 0) * sk, w: (z.w || 0) * sk, h: (z.h || 0) * sk });
   return { ...r, h: r.h * sk, svg: `<g transform="scale(${sk})">${r.svg}</g>`, br: (r.br || []).map(y => y * sk), zonen: (r.zonen || []).map(sc), zieh: r.zieh ? { ...r.zieh, schritt: r.zieh.schritt * sk } : r.zieh };
 }
-function rendere(b, c, nr) {
+function rendere(b, c, nr) { return AB.mitBs(c.fam, () => rendereInnen(b, c, nr)); }
+function rendereInnen(b, c, nr) {
   if (b.bsp && B[b.typ]?.beispiel) c = { ...c, beispiel: true };
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
   const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA);
@@ -344,7 +345,7 @@ function seiteSvg(L0, p, doc, o = {}) {
   });
   for (const f of doc.frei || []) if ((f.seite || 0) === p.nr && f.sym) svg += `<g data-frei-sym="${f.id}" transform="translate(${r2(f.x)} ${r2(f.y)}) scale(1)">${AB.symbol(f.sym, 0, 0, f.w)}</g>`;
   for (const f of doc.frei || []) if ((f.seite || 0) === p.nr && f.src) svg += S.bild(f.src, f.x, f.y, f.w, f.w * (f.ratio || .75)) + (f.rahmen ? S.rect(f.x, f.y, f.w, f.w * (f.ratio || .75), { d: .35 }) : "");
-  if (doc.s.seitenzahl && L.seiten.length > 1) { const sp = doc.s.szPos || "m", x0 = L.m + (p.dx || 0); svg += txt(sp === "l" ? x0 : sp === "r" ? x0 + L.cw : x0 + L.cw / 2, L.H - L.m - (p.heftSeite === "unten" ? L.heft : 0) + 3, `${p.nr + 1}`, { fam: "Andika", size: 8, farbe: FARBE.grau, anchor: sp === "l" ? "links" : sp === "r" ? "rechts" : "mitte" }); }
+  if (doc.s.seitenzahl && L.seiten.length > 1) { const sp = doc.s.szPos || "m", x0 = L.m + (p.dx || 0); svg += txt(sp === "l" ? x0 : sp === "r" ? x0 + L.cw : x0 + L.cw / 2, L.H - L.m - (p.heftSeite === "unten" ? L.heft : 0) + 3, `${p.nr + 1}`, { fam: FAM[doc.s.schrift] || "GS", size: 8, farbe: FARBE.grau, anchor: sp === "l" ? "links" : sp === "r" ? "rechts" : "mitte" }); }
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="#fff"/>${svg}</svg>`;
 }
 

@@ -196,8 +196,8 @@ baustein("wege", {
     for (let i = 0; i <= B; i++) svg += S.linie(gx + i * k, gy, gx + i * k, gy + H * k, { d: .25, farbe: "#9fb0bf" });
     for (let j = 0; j <= H; j++) svg += S.linie(gx, gy + j * k, gx + B * k, gy + j * k, { d: .25, farbe: "#9fb0bf" });
     svg += S.rect(gx, gy, B * k, H * k, { d: .45 });
-    if (kx) { for (let i = 0; i < B; i++) svg += txt(gx + i * k + k / 2, gy - 1.3, BUCH[i], { fam: "Andika", size: 7, anchor: "mitte", farbe: FARBE.grau }); for (let j = 0; j < H; j++) svg += txt(gx - 2.5, gy + j * k + k * .62, String(j + 1), { fam: "Andika", size: 7, anchor: "mitte", farbe: FARBE.grau }); }
-    else { const [sx, sy] = d.start; svg += S.kreis(gx + sx * k + k / 2, gy + sy * k + k / 2, k * .36, { fill: "#22a35a", farbe: "none" }) + txt(gx + sx * k + k / 2, gy + sy * k + k / 2 + 1.1, "S", { fam: "Andika", size: k * .95, anchor: "mitte", b: true, farbe: "#fff" }); }
+    if (kx) { for (let i = 0; i < B; i++) svg += txt(gx + i * k + k / 2, gy - 1.3, BUCH[i], { fam: AB.bs(), size: 7, anchor: "mitte", farbe: FARBE.grau }); for (let j = 0; j < H; j++) svg += txt(gx - 2.5, gy + j * k + k * .62, String(j + 1), { fam: AB.bs(), size: 7, anchor: "mitte", farbe: FARBE.grau }); }
+    else { const [sx, sy] = d.start; svg += S.kreis(gx + sx * k + k / 2, gy + sy * k + k / 2, k * .36, { fill: "#22a35a", farbe: "none" }) + txt(gx + sx * k + k / 2, gy + sy * k + k / 2 + 1.1, "S", { fam: AB.bs(), size: k * .95, anchor: "mitte", b: true, farbe: "#fff" }); }
     const farbe = Object.fromEntries(FIG);
     d.figuren.forEach(f => { svg += figur(f.name, gx + f.p[0] * k + k / 2, gy + f.p[1] * k + k / 2, k * .36, farbe[f.name]); });
     // Fragen rechts neben dem Gitter

@@ -43,7 +43,7 @@ baustein("forscherbogen", {
     { t: "eigen", k: "teile", l: "Abschnitte", wenn: d => d.modus !== "tabelle" || !VERSUCHE[d.versuch]?.dinge, html: d => `<div class="ab-seg mehr raster" style="--sp:3" data-mehrliste="teile">${TEILE.map(([v, n]) => `<button data-v="${v}" class="${(d.teile || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
     { t: "an", k: "kreislauf", l: "Forscherkreislauf oben zeigen" }, { t: "an", k: "hilfen", l: "Satzanfänge vorgeben" }, { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => (VERSUCHE[d.versuch]?.woerter || []).length }, { t: "lin", k: "lin", l: "Lineatur" }],
   render(d, c) {
-    const v = VERSUCHE[d.versuch] || VERSUCHE.schwimmen, o = { fam: c.fam, size: c.size }, art = linArt(d, c), co = { fam: "Andika", size: c.size * .7, b: true };
+    const v = VERSUCHE[d.versuch] || VERSUCHE.schwimmen, o = { fam: c.fam, size: c.size }, art = linArt(d, c), co = { fam: AB.bs(), size: c.size * .7, b: true };
     const frage = d.versuch === "eigen" ? d.frageEigen : v.frage, material = d.versuch === "eigen" ? String(d.materialEigen || "").split(",").map(s => s.trim()).filter(Boolean) : v.material;
     let y = 0, svg = ""; const br = [];
     if (d.kreislauf !== false) {
@@ -89,7 +89,7 @@ baustein("forscherbogen", {
           if (material.length) { const s = satz(material.map(m => "• " + m).join("    "), { w: c.w, size: c.size * .95, fam: c.fam, y0: y, lh: 1.5 }); svg += s.svg; y += s.h + 3; } else lin(2);
         } else if (id === "durchfuehrung") {
           if (v.schritte && d.versuch !== "eigen") { const s = satz(v.schritte, { w: c.w, size: c.size * .95, fam: c.fam, y0: y }); svg += s.svg; y += s.h + 2; }
-          svg += S.rect(0, y, c.w, 42, { d: .3, strich: "1.4 1", rx: 2 }) + txt(3, y + 4.5, "So sieht mein Versuch aus (Zeichnung):", { fam: "Andika", size: c.size * .62, farbe: FARBE.grau }); y += 45;
+          svg += S.rect(0, y, c.w, 42, { d: .3, strich: "1.4 1", rx: 2 }) + txt(3, y + 4.5, "So sieht mein Versuch aus (Zeichnung):", { fam: AB.bs(), size: c.size * .62, farbe: FARBE.grau }); y += 45;
         } else if (id === "beobachtung") lin(2, SATZ.beobachtung);
         else if (id === "ergebnis") lin(2, SATZ.ergebnis, v.ergebnis);
         br.push(y - 1);
@@ -122,7 +122,7 @@ baustein("steckbrief", {
     let y = 0, svg = "";
     svg += txt(0, y + 6, s.titel, { ...o, size: c.size * 1.25, b: true }); y += 10;
     const y0 = y;
-    if (bw) svg += S.rect(0, y0, bw, bh, { d: .35, strich: "1.4 1", rx: 2 }) + txt(bw / 2, y0 + bh / 2 + 1, d.art === "ich" ? "Hier ist mein Bild" : "Bild", { fam: "Andika", size: 8, farbe: "#b6bcc4", anchor: "mitte" });
+    if (bw) svg += S.rect(0, y0, bw, bh, { d: .35, strich: "1.4 1", rx: 2 }) + txt(bw / 2, y0 + bh / 2 + 1, d.art === "ich" ? "Hier ist mein Bild" : "Bild", { fam: AB.bs(), size: 8, farbe: "#b6bcc4", anchor: "mitte" });
     s.felder.forEach(([f, n], i) => {
       const daneben = bw && y < y0 + bh - 4; if (bw && !daneben) y = Math.max(y, y0 + bh + 3);
       const x0 = daneben ? bw + 5 : 0, w = c.w - x0;

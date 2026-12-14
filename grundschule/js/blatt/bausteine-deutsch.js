@@ -431,7 +431,7 @@ baustein("suchsel", {
     for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) {
       svg += S.rect(x * k, y * k, k, k, { d: .22, farbe: "#9aa6b2", fill: starts.has(x + "," + y) ? "#fff1b8" : "none" });
       const ch = d.gitter[y][x];
-      svg += txt(x * k + k / 2, y * k + k * .72, klein ? ch.toLowerCase() : ch, { fam: "Andika", size: fs, anchor: "mitte" });
+      svg += txt(x * k + k / 2, y * k + k * .72, klein ? ch.toLowerCase() : ch, { fam: AB.bs(), size: fs, anchor: "mitte" });
     }
     svg += S.rect(0, 0, n * k, n * k, { d: .45 });
     if (c.loes) for (const l of d.lage) {
@@ -611,10 +611,10 @@ baustein("kreuzwort", {
     for (const [key, ch] of zellen) {
       const [x, y] = key.split(",").map(Number), li = lz.indexOf(key);
       svg += S.rect(ox + x * k, y * k, k, k, { d: .4, fill: li >= 0 ? "#e3e8ee" : "#fff" });
-      if (li >= 0) svg += txt(ox + x * k + k - 1.4, y * k + k - 1, String(li + 1), { fam: "Andika", size: 4.6, anchor: "mitte", farbe: FARBE.grau });
-      if (c.loes) svg += txt(ox + x * k + k / 2, y * k + k * .74, ch, { fam: "Andika", size: k * .55 / PT, anchor: "mitte", farbe: L });
+      if (li >= 0) svg += txt(ox + x * k + k - 1.4, y * k + k - 1, String(li + 1), { fam: AB.bs(), size: 4.6, anchor: "mitte", farbe: FARBE.grau });
+      if (c.loes) svg += txt(ox + x * k + k / 2, y * k + k * .74, ch, { fam: AB.bs(), size: k * .55 / PT, anchor: "mitte", farbe: L });
     }
-    for (const [key, nr] of nrBei) { const [x, y] = key.split(",").map(Number); svg += txt(ox + x * k + .6, y * k + 2.2, String(nr), { fam: "Andika", size: 6, farbe: FARBE.grau }); }
+    for (const [key, nr] of nrBei) { const [x, y] = key.split(",").map(Number); svg += txt(ox + x * k + .6, y * k + 2.2, String(nr), { fam: AB.bs(), size: 6, farbe: FARBE.grau }); }
     let y = h * k + 6;
     const o = { fam: c.fam, size: c.size * .9 };
     if (lz.length) {
@@ -622,8 +622,8 @@ baustein("kreuzwort", {
       const x0 = Math.min(34, c.w - n * kb);
       svg += lab;
       for (let i = 0; i < n; i++) {
-        svg += S.rect(x0 + i * kb, y, kb, kb, { d: .45, fill: "#e3e8ee" }) + txt(x0 + i * kb + kb - 1.4, y + kb - 1, String(i + 1), { fam: "Andika", size: 4.6, anchor: "mitte", farbe: FARBE.grau });
-        if (c.loes) svg += txt(x0 + i * kb + kb / 2, y + kb * .74, wort[i], { fam: "Andika", size: kb * .55 / PT, anchor: "mitte", farbe: L });
+        svg += S.rect(x0 + i * kb, y, kb, kb, { d: .45, fill: "#e3e8ee" }) + txt(x0 + i * kb + kb - 1.4, y + kb - 1, String(i + 1), { fam: AB.bs(), size: 4.6, anchor: "mitte", farbe: FARBE.grau });
+        if (c.loes) svg += txt(x0 + i * kb + kb / 2, y + kb * .74, wort[i], { fam: AB.bs(), size: kb * .55 / PT, anchor: "mitte", farbe: L });
       }
       y += kb + 7;
     }

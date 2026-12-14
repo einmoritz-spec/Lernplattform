@@ -8,7 +8,7 @@ const L = FARBE.loes;
 const zahl = n => { const s = Math.abs(n).toString(); return (n < 0 ? "−" : "") + (s.length > 4 ? s.replace(/\B(?=(\d{3})+(?!\d))/g, " ") : s); };
 const linien = (c, n, w = c.w) => lineatur(c.lin, w, Math.max(1, n));
 const g = (y, inner, x = 0) => `<g transform="translate(${r2(x)} ${r2(y)})">${inner}</g>`;
-const nrKreis = (x, y, n, c) => txt(x - 2.4, y + 1.4, "abcdefghijklmnop"[n - 1] + ")", { fam: "Andika", size: c.size * .78, b: true, farbe: "#3b4652" });
+const nrKreis = (x, y, n, c) => txt(x - 2.4, y + 1.4, "abcdefghijklmnop"[n - 1] + ")", { fam: AB.bs(), size: c.size * .78, b: true, farbe: "#3b4652" });
 /* Antwortlinie mit optionaler Lösung */
 const antwort = (x, y, w, loes, c) => S.linie(x, y, x + w, y, { d: .3, farbe: "#6f7b87" }) + (c.loes && loes != null ? txt(x + w / 2, y - 1.2, String(loes), { fam: c.fam, size: c.size * .95, farbe: L, anchor: "mitte" }) : "");
 const pfeilKopf = (x, y, ang, farbe, d = .35) => { const s = 1.6, a1 = ang + 2.6, a2 = ang - 2.6; return `<path d="M${r2(x + Math.cos(a1) * s)} ${r2(y + Math.sin(a1) * s)}L${r2(x)} ${r2(y)}L${r2(x + Math.cos(a2) * s)} ${r2(y + Math.sin(a2) * s)}" fill="none" stroke="${farbe}" stroke-width="${d}" stroke-linecap="round" stroke-linejoin="round"/>`; };
@@ -243,7 +243,7 @@ function diagrammSvg(c, kat, werte, o) {
   const max = Math.max(o.skalaMax || 0, ...werte.map(v => v || 0)), schritt = max > 12 ? 2 : 1, top = Math.ceil(max / schritt) * schritt + (o.leer ? schritt : 0);
   const links = 9, unten = 12, hoch = o.h || 58, breite = Math.min(c.w - links - 2, kat.length * 22), ky = hoch / top, sw = breite / kat.length;
   let svg = "";
-  for (let v = 0; v <= top; v += schritt) { const yy = hoch - v * ky; svg += S.linie(links, yy, links + breite, yy, { d: v ? .15 : .4, farbe: v ? "#c4ccd4" : FARBE.tinte }) + txt(links - 1.6, yy + 1.2, String(v), { fam: "Andika", size: 7.5, anchor: "rechts", farbe: FARBE.grau }); }
+  for (let v = 0; v <= top; v += schritt) { const yy = hoch - v * ky; svg += S.linie(links, yy, links + breite, yy, { d: v ? .15 : .4, farbe: v ? "#c4ccd4" : FARBE.tinte }) + txt(links - 1.6, yy + 1.2, String(v), { fam: AB.bs(), size: 7.5, anchor: "rechts", farbe: FARBE.grau }); }
   svg += S.linie(links, 0, links, hoch, { d: .4, farbe: FARBE.tinte });
   kat.forEach((k, i) => {
     const xm = links + sw * (i + .5);
@@ -445,7 +445,7 @@ function bauplanSvg(h, k, o) {
     svg += S.rect(s * k, r * k, k, k, { d: .35, farbe: FARBE.tinte });
     if (o.zeige || o.loes) { const v = h[r][s]; if (o.zeige || v) svg += txt(s * k + k / 2, r * k + k * .68, String(v), { fam: o.fam, size: k * .55 / PT, anchor: "mitte", farbe: o.zeige ? FARBE.tinte : L }); }
   }
-  return svg + txt(n * k / 2, n * k + 4.2, "vorne", { fam: "Andika", size: 8, anchor: "mitte", farbe: FARBE.grau });
+  return svg + txt(n * k / 2, n * k + 4.2, "vorne", { fam: AB.bs(), size: 8, anchor: "mitte", farbe: FARBE.grau });
 }
 baustein("wuerfelbau", {
   name: "Würfelgebäude", kat: "mathe", such: "würfel bauplan schrägbild raumvorstellung geometrie bauen",

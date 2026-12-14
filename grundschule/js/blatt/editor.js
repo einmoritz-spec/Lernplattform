@@ -2549,7 +2549,7 @@ function seitenFuer(art) {
   const L1 = layout(doc, { loes: false }), L2 = art !== "blatt" ? layout(doc, { loes: true }) : null;
   const dims = [];
   if (art !== "loes") L1.seiten.forEach(p => { out.push(seiteSvg(L1, p, doc, { id: "a" })); dims.push([p.W, p.H]); });
-  if (L2) L2.seiten.forEach(p => { dims.push([p.W, p.H]); out.push(seiteSvg(L2, p, doc, { id: "l" }).replace("</svg>", `${AB.txt(p.W - L2.m, L2.m - 4, "Lösung", { fam: "Andika", size: 9, b: true, farbe: AB.FARBE.loes, anchor: "rechts" })}</svg>`)); });
+  if (L2) L2.seiten.forEach(p => { dims.push([p.W, p.H]); out.push(seiteSvg(L2, p, doc, { id: "l" }).replace("</svg>", `${AB.txt(p.W - L2.m, L2.m - 4, "Lösung", { fam: AB.FAM[doc.s.schrift] || "GS", size: 9, b: true, farbe: AB.FARBE.loes, anchor: "rechts" })}</svg>`)); });
   return { svgs: out, dims, W: L1.W, H: L1.H };
 }
 function drucken(art) {

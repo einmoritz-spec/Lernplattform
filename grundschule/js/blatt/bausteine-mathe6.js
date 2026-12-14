@@ -301,7 +301,7 @@ baustein("messen", {
 });
 
 /* ---------- gemeinsame Helfer für Zahlen ---------- */
-const bw = n => Math.max(9, txtBreite(fmt(n), { fam: "Andika", size: 15 }) + 5);
+const bw = n => Math.max(9, txtBreite(fmt(n), { fam: AB.bs(), size: 15 }) + 5);
 const nz = (a, b) => zufall(a, b);
 
 /* =====================================================================
@@ -686,9 +686,9 @@ baustein("vergroessern", {
         b += zeichne(t, rows);
         const ti = art === "reihe" ? ri : nr;
         if (art !== "reihe" || k === 0) {
-          const bw = mitBu ? AB.txtBreite(AB.teilName(ti), { fam: "Andika", size: 11, b: true }) + .8 : 0, sx = t.x0 * cs + 1 + bw, sy = cs * .8 - 4.1;
+          const bw = mitBu ? AB.txtBreite(AB.teilName(ti), { fam: AB.bs(), size: 11, b: true }) + .8 : 0, sx = t.x0 * cs + 1 + bw, sy = cs * .8 - 4.1;
           // Buchstabe auf weißem Grund, damit er sich vom Karo abhebt
-          if (mitBu) b += S.rect(t.x0 * cs + .5, .3, bw + 1, Math.max(cs * .8 + 1, 4.6), { fill: "#fff", farbe: "none" }) + txt(t.x0 * cs + 1, Math.max(cs * .8, 3.9), AB.teilName(ti), { fam: "Andika", size: 11, b: true, ohneTx: true });
+          if (mitBu) b += S.rect(t.x0 * cs + .5, .3, bw + 1, Math.max(cs * .8 + 1, 4.6), { fill: "#fff", farbe: "none" }) + txt(t.x0 * cs + 1, Math.max(cs * .8, 3.9), AB.teilName(ti), { fam: AB.bs(), size: 11, b: true, ohneTx: true });
           if (d.teilSym?.[ti]) b += AB.symbol(d.teilSym[ti], sx, sy, 4.4);
           svg += `<desc data-tslot="${ti}" data-x="${(sx).toFixed(2)}" data-y="${(y + sy).toFixed(2)}"></desc>`;
         }

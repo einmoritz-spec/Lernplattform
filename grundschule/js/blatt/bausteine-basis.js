@@ -33,7 +33,7 @@ baustein("text", {
     const lh = 1.3, leer = !String(d.text || "").trim();
     const s = satz(leer ? (c.editor ? "Text eingeben …" : "") : d.text, { w: c.w - nr, size: c.size * (GR[d.gr] || 1), fam: c.fam, lh, align: d.align, x0: nr, ...(leer ? { farbe: "#a7b0ba", ohneTx: true } : {}) });
     let svg = s.svg;
-    if (nr) s.zeilen.forEach((z, i) => { if ((i + 1) % 5 === 0) svg += txt(0, z.grund, String(i + 1), { fam: "Andika", size: c.size * .6, farbe: FARBE.grau }); });
+    if (nr) s.zeilen.forEach((z, i) => { if ((i + 1) % 5 === 0) svg += txt(0, z.grund, String(i + 1), { fam: AB.bs(), size: c.size * .6, farbe: FARBE.grau }); });
     return { h: s.h, svg, br: s.zeilen.map(z => z.y1), zonen: [{ t: "text", k: "text", x: nr, y: 0, w: c.w - nr, h: Math.max(s.h, c.size * PT * lh), size: c.size * (GR[d.gr] || 1), lh, align: d.align }] };
   },
   word: (d, c, W) => W.text(d.text, { size: c.size * (GR[d.gr] || 1), align: d.align }),
@@ -130,7 +130,7 @@ baustein("bild", {
   render(d, c) {
     const w = c.w * Math.min(100, d.breite || 60) / 100, h = w * (d.ratio || .75);
     const xx = d.align === "links" ? 0 : d.align === "rechts" ? c.w - w : (c.w - w) / 2;
-    let svg = d.src ? S.bild(d.src, xx, 0, w, h) : S.rect(xx, 0, w, h, { farbe: FARBE.hell, strich: "2 1.5", fill: "#f7f8fa" }) + AB.txPause(() => txt(xx + w / 2, h / 2 + 2, "Bild wählen", { fam: "Andika", size: 11, farbe: FARBE.grau, anchor: "mitte" })) + `<rect data-bildwahl="src" x="${r2(xx)}" y="0" width="${r2(w)}" height="${r2(h)}" fill="#fff" fill-opacity="0" style="cursor:pointer"/>`;
+    let svg = d.src ? S.bild(d.src, xx, 0, w, h) : S.rect(xx, 0, w, h, { farbe: FARBE.hell, strich: "2 1.5", fill: "#f7f8fa" }) + AB.txPause(() => txt(xx + w / 2, h / 2 + 2, "Bild wählen", { fam: AB.bs(), size: 11, farbe: FARBE.grau, anchor: "mitte" })) + `<rect data-bildwahl="src" x="${r2(xx)}" y="0" width="${r2(w)}" height="${r2(h)}" fill="#fff" fill-opacity="0" style="cursor:pointer"/>`;
     if (d.rahmen) svg += S.rect(xx, 0, w, h, { d: .35 });
     let hh = h;
     if (d.unter) { const s = satz(d.unter, { w, size: c.size * .8, fam: c.fam, align: "mitte", x0: xx, y0: h + 1 }); svg += s.svg; hh += s.h + 1; }
