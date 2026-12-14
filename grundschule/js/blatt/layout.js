@@ -122,7 +122,7 @@ function beispielOverlay(bodySvg, loesSvg) {
   if (!messSvg) ueberstand("<g/>", 1);
   messSvg.setAttribute("viewBox", "0 0 100 100"); messSvg.setAttribute("width", "1000"); messSvg.setAttribute("height", "1000");
   const L = FARBE.loes.toLowerCase();
-  const istRot = el => { const f = (el.getAttribute("fill") || "").toLowerCase(), st = (el.getAttribute("stroke") || "").toLowerCase(), sy = (el.getAttribute("style") || "").toLowerCase(); return f === L || st === L || sy.includes(L); };
+  const istRot = el => { const f = (el.getAttribute("fill") || "").toLowerCase(), st = (el.getAttribute("stroke") || "").toLowerCase(), sy = (el.getAttribute("style") || "").toLowerCase(); return f === L || st === L || sy.includes(L) || el.hasAttribute("data-loes"); };
   const kasten = el => { const o = messSvg.getBoundingClientRect(), q = el.getBoundingClientRect(); return { el, l: (q.left - o.left) / 10, o: (q.top - o.top) / 10, r: (q.right - o.left) / 10, u: (q.bottom - o.top) / 10 }; };
   // Lösungs-Elemente: oberste rote Elemente (ein roter Text mit roten tspans zählt einmal)
   const rot = () => [...messSvg.querySelectorAll("*")].filter(el => istRot(el) && !(el.parentElement && el.parentElement.closest("*") && [...ahnen(el)].some(istRot))).map(kasten).filter(k => k.r - k.l > .05 || k.u - k.o > .05);

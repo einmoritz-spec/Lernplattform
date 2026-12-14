@@ -762,10 +762,10 @@ function stwGen(d) {
   }
   d.items = Array.from({ length: anz }, () => z(10 ** (n - 1), 10 ** n - 1));
 }
-/* Farben je Stelle: Montessori (Einer grün, Zehner blau, Hunderter rot, dann wieder von vorn) oder selbst gewählt */
+/* Farben je Stelle: Ziffern in der Farbe ihrer Stelle (Standard Einer grün, Zehner blau, Hunderter rot …), je Stelle änderbar */
 const STW_PALETTE = [["#2e9e4f", "Grün"], ["#2d6cdf", "Blau"], ["#d23c3c", "Rot"], ["#e0a400", "Gelb"], ["#8b5cf6", "Lila"], ["#f08a24", "Orange"], ["#8a939d", "Grau"]];
-const STW_MONT = { E: "#2e9e4f", Z: "#2d6cdf", H: "#d23c3c", T: "#2e9e4f", ZT: "#2d6cdf", HT: "#d23c3c" };
-const stwFarbe = (d, x) => d.farben === "eigen" ? (d["f" + x] || STW_MONT[x]) : d.farben === "montessori" ? STW_MONT[x] : null;
+const STW_STD = { E: "#2e9e4f", Z: "#2d6cdf", H: "#d23c3c", T: "#2e9e4f", ZT: "#2d6cdf", HT: "#d23c3c" };
+const stwFarbe = (d, x) => d.farben && d.farben !== "aus" ? (d["f" + x] || STW_STD[x]) : null;
 const hell = (hex, a = .13) => { const n = parseInt(hex.slice(1), 16), r = n >> 16, g = n >> 8 & 255, b = n & 255, m = v => Math.round(255 - (255 - v) * a); return `rgb(${m(r)},${m(g)},${m(b)})`; };
 baustein("stellenwert", {
   name: "Stellenwerttafel", kat: "mathe", such: "stellentafel hunderter zehner einer plättchen", ic: "M3 6h18v12H3zM3 10h18M9 6v12M15 6v12",
@@ -778,8 +778,8 @@ baustein("stellenwert", {
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 15, gen: true },
     { t: "wahl", k: "zahlPos", l: "Zahl", o: [["rechts", "Rechts"], ["links", "Links"]] },
     { t: "wahl", k: "plus", l: "Plus zwischen den Stellen", o: [["aus", "Aus"], ["erste", "Erste Zeile"], ["alle", "Alle Zeilen"]] },
-    { t: "wahl", k: "farben", l: "Farben je Stelle", o: [["aus", "Aus"], ["montessori", "Montessori"], ["eigen", "Eigene"]] },
-    { t: "eigen", k: "stwFarben", l: "Farbe je Stelle", wenn: d => d.farben === "eigen", html: d => (STELLEN[d.stellen] || STELLEN.HZE).map(x => `<div class="ab-f reihe"><label style="min-width:28px">${x}</label><div class="ab-seg ab-farbseg" data-k="f${x}">${STW_PALETTE.map(([v, n]) => `<button data-v="${v}" data-tip="${n}" class="${stwFarbe(d, x) === v ? "an" : ""}" style="--f:${v}"></button>`).join("")}</div></div>`).join("") },
+    { t: "wahl", k: "farben", l: "Farben je Stelle", o: [["aus", "Aus"], ["an", "An"]] },
+    { t: "eigen", k: "stwFarben", l: "Farbe je Stelle", wenn: d => d.farben && d.farben !== "aus", html: d => (STELLEN[d.stellen] || STELLEN.HZE).map(x => `<div class="ab-f reihe"><label style="min-width:28px">${x}</label><div class="ab-seg ab-farbseg" data-k="f${x}">${STW_PALETTE.map(([v, n]) => `<button data-v="${v}" data-tip="${n}" class="${stwFarbe(d, x) === v ? "an" : ""}" style="--f:${v}"></button>`).join("")}</div></div>`).join("") },
     { t: "wuerfel" }],
   gen: stwGen,
   render(d, c) {
@@ -794,7 +794,8 @@ baustein("stellenwert", {
     const links = d.zahlPos === "links", sx = links ? ox + zahlW : ox, zx = links ? ox : ox + n * zw;
     const fb = st.map(x => stwFarbe(d, x)), Hges = kh + d.items.length * rh;
     let svg = S.rect(ox, 0, W, kh, { fill: "#eef1f4", farbe: "none" });
-    fb.forEach((f, i) => { if (f) svg += S.rect(sx + i * zw, 0, zw, kh, { fill: hell(f, .28), farbe: "none" }) + S.rect(sx + i * zw, kh, zw, Hges - kh, { fill: hell(f, .1), farbe: "none" }); });
+    fb.forEach((f, i) => { if (f) svg += S.rect(sx + i * zw, 0, zw, kh, { fill: hell(f, .22), farbe: "none" }); });
+    void Hges;
     st.forEach((x, i) => { svg += txt(sx + i * zw + zw / 2, kh * .7, x, { fam: c.fam, size: fs, b: true, anchor: "mitte", farbe: fb[i] || FARBE.tinte }); });
     svg += txt(zx + zahlW / 2, kh * .7, "Zahl", { fam: c.fam, size: fs, b: true, anchor: "mitte" });
     const punkte = (cx, y, k, farbe) => { let o = ""; for (let j = 0; j < k; j++) o += S.kreis(cx - (Math.min(5, k) - 1) * 1.35 + (j % 5) * 2.7, y + rh / 2 + (k > 5 ? (j < 5 ? -1.5 : 1.5) : 0), 1.15, { fill: farbe, farbe: "none" }); return o; };
@@ -802,11 +803,23 @@ baustein("stellenwert", {
       const y = kh + r * rh, dg = String(v).padStart(n, " ").split("");
       dg.forEach((ch, i) => {
         if (ch === " ") return;
-        const cx = sx + i * zw + zw / 2, art = tafel !== "leer" ? tafel : c.loes ? loesTafel : null, farbe = tafel !== "leer" ? (fb[i] || FARBE.linie) : L;
-        if (art === "punkte") svg += punkte(cx, y, +ch, farbe);
-        else if (art === "ziffern") svg += txt(cx, y + rh * .7, ch, { fam: c.fam, size: fs, anchor: "mitte", farbe });
+        const cx = sx + i * zw + zw / 2, art = tafel !== "leer" ? tafel : c.loes ? loesTafel : null, farbe = fb[i] || (tafel !== "leer" ? FARBE.linie : L);
+        // farbige Lösungen als Lösung markieren (für „Erstes als Beispiel“)
+        const lo = tafel === "leer" && fb[i] ? ' data-loes="1"' : "";
+        if (art === "punkte") svg += lo ? `<g${lo}>${punkte(cx, y, +ch, farbe)}</g>` : punkte(cx, y, +ch, farbe);
+        else if (art === "ziffern") svg += lo ? `<g${lo}>${txt(cx, y + rh * .7, ch, { fam: c.fam, size: fs, anchor: "mitte", farbe })}</g>` : txt(cx, y + rh * .7, ch, { fam: c.fam, size: fs, anchor: "mitte", farbe });
       });
-      if (zahlDa || c.loes) svg += txt(zx + zahlW / 2, y + rh * .68, zahl(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: zahlDa ? FARBE.tinte : L });
+      if (zahlDa || c.loes) {
+        const t = zahl(v), grund = zahlDa ? FARBE.tinte : L;
+        if (!fb.some(Boolean)) svg += txt(zx + zahlW / 2, y + rh * .68, t, { fam: c.fam, size: fs, anchor: "mitte", farbe: grund });
+        else {
+          // Ziffern in der Farbe ihrer Stelle (von rechts gezählt), Leerzeichen bleiben
+          let x = zx + zahlW / 2 - txtBreite(t, { fam: c.fam, size: fs }) / 2, stelle = [...t].filter(ch => /\d/.test(ch)).length;
+          let zs = "";
+          for (const ch of t) { const w = txtBreite(ch, { fam: c.fam, size: fs }); if (/\d/.test(ch)) { stelle--; zs += txt(x, y + rh * .68, ch, { fam: c.fam, size: fs, farbe: fb[n - 1 - stelle] || grund }); } x += w; }
+          svg += zahlDa ? zs : `<g data-loes="1">${zs}</g>`;
+        }
+      }
     });
     let H = kh + d.items.length * rh;
     // erste Zeile als Beispiel: die ganze Zeile (alle Stellen und die Zahl)
