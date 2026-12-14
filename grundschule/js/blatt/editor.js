@@ -218,6 +218,9 @@ function einfuegen(b, index) {
   merken();
   // freier Platz (+ auf dem Blatt) gewählt: dort einsetzen, passend breit, Aufgabenzahl an den Platz anpassen
   const pz = index == null && !wahl ? platzZiel : null; platzZiel = null;
+  // gleicher Baustein neben einen vorhandenen: zusammenführen statt zweiter Aufgabe mit eigener Aufgabenstellung
+  const nb = pz?.nachbar && doc.bs.find(x => x.id === pz.nachbar);
+  if (nb && nb.typ === b.typ && !nb.fest && zusammenfuehren(nb, b, pz)) { platzZiel = null; wahl = nb.id; wahlFrei = null; geaendert(true); return; }
   if (pz) { index = Math.min(pz.index, doc.bs.length); if (pz.bf < .999) { b.bf = pz.bf; delete b.br; delete b.pos; } anPlatzAnpassen(b, pz); }
   if (index == null) { const i = doc.bs.findIndex(x => x.id === wahl); index = i < 0 ? doc.bs.length : i + 1; }
   if (pz?.neuSeite) { doc.bs.splice(index, 0, neuerBaustein("umbruch")); index++; }
@@ -225,6 +228,18 @@ function einfuegen(b, index) {
   kopfFuerBogen(b);
   geaendert(true);
   requestAnimationFrame(() => requestAnimationFrame(() => $(`.ab-bs[data-id="${b.id}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" })));
+}
+/* Zwei gleiche Bausteine zu einem: die Elemente des neuen kommen hinten an, der Baustein wird um den freien Platz breiter.
+   Geht nur bei Bausteinen mit einer Liste von Elementen (items); sonst wird normal eingefügt. */
+function zusammenfuehren(nb, b, pz) {
+  const def = B[b.typ];
+  try { if (def.gen && !Array.isArray(b.items)) def.gen(b); } catch { return false; }
+  if (!Array.isArray(nb.items) || !Array.isArray(b.items) || !b.items.length) return false;
+  nb.items = [...nb.items, ...JSON.parse(JSON.stringify(b.items))];
+  if (typeof nb.n === "number" || /^\d+$/.test(nb.n ?? "")) nb.n = nb.items.length;
+  if (Array.isArray(nb.sicht) && Array.isArray(b.sicht)) nb.sicht = [...nb.sicht, ...b.sicht];
+  const bf = Math.min(1, (nb.bf || 1) + pz.bf + .02); if (bf >= .99) delete nb.bf; else nb.bf = Math.round(bf * 1000) / 1000;
+  return true;
 }
 /* ---------- Freie Plätze: dezentes + unter dem letzten Baustein einer Seite und rechts neben schmalen Bausteinen ---------- */
 let platzZiel = null, PLAETZE = [];
@@ -245,8 +260,9 @@ function plaetzeFinden() {
       if (frei < MIN_W || h < 12) continue;
       let bf = (frei + ABSTAND) / (L.cw + ABSTAND); const r = [.75, 2 / 3, .5, 1 / 3, .25].find(v => v <= bf + .005); if (r) bf = r;
       const letzter = z.reduce((a, x) => idx(x.b.id) > idx(a.b.id) ? x : a);
-      out.push({ seite: p.nr, x: ende + ABSTAND, y: z[0].y, w: frei, h, bf: Math.round(bf * 1000) / 1000, index: idx(letzter.b.id) + 1, neben: true });
+      out.push({ seite: p.nr, x: ende + ABSTAND, y: z[0].y, w: frei, h, bf: Math.round(bf * 1000) / 1000, index: idx(letzter.b.id) + 1, neben: true, nachbar: letzter.b.id });
     }
+    continue;   // kein + auf leeren Flächen unter den Bausteinen – nur neben Bausteinen, wo Platz frei ist
     // unten auf der Seite (auch auf leeren Seiten)
     const unten = L.unten + (p.dy || 0), boden = st.length ? Math.max(...st.map(x => x.y + x.h)) : y0 + (p.nr === 0 && L.kopf.h ? L.kopf.h + 5 : 0);
     const frei = unten - boden - ABSTAND;
