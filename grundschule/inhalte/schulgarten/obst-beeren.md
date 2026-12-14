@@ -320,6 +320,8 @@ Vier Sorten mit je sechs Pflanzen anbauen und im nächsten Jahr nach Geschmack, 
 - **Fordern:** Anbau planen, Vitamin-C-Werte vergleichen und rechnen, Obstbaum pflanzen und schneiden.
 - **Sicherheit:** Pfahl einschlagen und Baum schneiden nur mit Erwachsenen. Beim Schneiden scharfe Schere und Säge sicher führen.
 
+- **Weiter im Sachunterricht:** Obstkalender und Saison im Thema [Saison, Region und Klima](#/thema/sachunterricht/saison-region), einen Apfel untersuchen und unperfektes Obst in [Obst und Gemüse entdecken](#/thema/sachunterricht/obst-gemuese). [[akl 15]] [[oss 3]]
+
 ## Wortschatz
 - Obstbaum: Baum, an dem essbare Früchte wachsen
 - Unterlage: Wurzel, auf die die Edelsorte gesetzt wird

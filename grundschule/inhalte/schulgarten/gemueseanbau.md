@@ -331,6 +331,8 @@ Boden mit Grabegabel oder Sauzahn lockern, mit Harke zerkrümeln und glattziehen
 - **Fordern:** Fruchtfolge und Mischkultur selbst planen und begründen, Gießmenge berechnen.
 - **Sicherheit:** Gemüse vor dem Essen waschen; Allergien beachten.
 
+- **Weiter im Sachunterricht:** Gemüsekalender, Pflanzenteile und Rätsel „Wer bin ich?“ in [Obst und Gemüse entdecken](#/thema/sachunterricht/obst-gemuese) und [Saison, Region und Klima](#/thema/sachunterricht/saison-region); Experiment „Wie bleiben Radieschen knackig?“ [[mat mes:10]]
+
 ## Wortschatz
 - jäten: wild gewachsene Pflanzen entfernen
 - hacken: den Boden lockern

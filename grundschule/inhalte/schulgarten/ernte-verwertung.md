@@ -220,6 +220,8 @@ Apfelringe oder Kräuter vor und nach dem Trocknen wiegen: Das Wasser ist verdun
 - **Fordern:** Mengen umrechnen, Haltbarmachung begründen, Vitamin-C-Versuch selbst planen.
 - **Sicherheit:** Hygiene, Messer, Hitze und Backofen (Topflappen), Allergien, Hände waschen.
 
+- **Weiter im Sachunterricht:** Alle Rezepte des Portals mit Filter „ohne Herd“ im Thema [Kochen in der Schule](#/thema/sachunterricht/kochen).
+
 ## Wortschatz
 - ernten: reife Früchte und Gemüse einbringen
 - Wurzelgemüse: Gemüse, von dem man die Wurzel isst
