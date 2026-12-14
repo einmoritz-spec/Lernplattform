@@ -3,7 +3,7 @@
 
 Aufruf:  python3 tools/build.py
 """
-import html, json, re, sys
+import functools, html, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -42,17 +42,30 @@ def inline(t):
     t = re.sub(r"`(.+?)`", r"<code>\1</code>", t)
     t = re.sub(r"\[(.+?)\]\((https?://[^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', t)
     t = re.sub(r"\[\[ohne Beleg\]\]", '<span class="ohnebeleg" data-tip="Im Fachbuch nicht belegt">ohne Beleg</span>', t)
-    t = re.sub(r"\[\[(lkb|mat)\s+([^\]]+)\]\]", quelle, t)
+    t = re.sub(r"\[\[(" + "|".join(["lkb", "mat"] + [k for k in _werke() if k not in ("lkb", "lkbm")]) + r")\s+([^\]]+)\]\]", quelle, t)
     return t
 
 
+@functools.lru_cache(maxsize=1)
+def _werke():
+    try:
+        return {b["id"]: b for b in json.load(open(ROOT / "daten" / "literatur.json", encoding="utf-8"))}
+    except OSError:
+        return {}
+
+
 def quelle(m):
-    """[[lkb 23]] / [[lkb 58–59]] = Handbuch S., [[mat 1.2]] = Material im Materialband."""
+    """[[lkb 23]] / [[wf 12–13]] = Buch S., [[mat 1.2]] = Material im Materialband, [[mat wkk:1]] = Material eines anderen Werks."""
     art, ref = m.group(1), m.group(2).strip()
+    werke = _werke()
     if art == "mat":
+        if ":" in ref:
+            wid, nr = ref.split(":", 1)
+            return f'<a class="quelle" href="#" data-buch="{wid}|{wid}:{nr}" data-tip="{html.escape(werke.get(wid, {}).get("kurz", wid))}">Mat. {nr}</a>'
         return f'<a class="quelle" href="#" data-buch="lkbm|{re.match(r"[\d.]+", ref).group(0)}" data-tip="Materialband">Mat. {ref}</a>'
     erste = re.match(r"\d+", ref).group(0)
-    return f'<a class="quelle" href="#" data-buch="lkb|{erste}" data-tip="Handbuch">S. {ref}</a>'
+    tip = "Handbuch" if art == "lkb" else werke.get(art, {}).get("kurz", art)
+    return f'<a class="quelle" href="#" data-buch="{art}|{erste}" data-tip="{html.escape(tip)}">S. {ref}</a>'
 
 
 def md(text):
@@ -170,15 +183,22 @@ def pruefe_doppelt(pfad, titel, inhalt):
 
 
 def buchRefs(v):
-    """buch: lkb 23–28, 58–61 | mat 1.1–1.8  ->  [{id, text, seite}]"""
-    out = []
+    """buch: lkb 23–28 | wf 12–13 | mat 1.1–1.8 | mat wkk:1  ->  [{id, text, ref, mat}]"""
+    out, werke = [], _werke()
     for teil in [x.strip() for x in v.split("|") if x.strip()]:
-        m = re.match(r"^(lkb|mat)\s+(.+)$", teil)
-        if not m:
+        m = re.match(r"^(\w+)\s+(.+)$", teil)
+        if not m or (m.group(1) != "mat" and m.group(1) not in werke):
             FEHLER.append(f"buch: unverständlich „{teil}“"); continue
         art, rest = m.groups()
-        erste = re.match(r"[\d.]+", rest).group(0)
-        out.append({"id": "lkb" if art == "lkb" else "lkbm", "text": rest if art == "mat" else rest, "ref": erste, "mat": art == "mat"})
+        if art == "mat":
+            for r in [x.strip() for x in rest.split(",")] if ":" in rest else [rest]:
+                if ":" in r:
+                    wid, nr = r.split(":", 1)
+                    out.append({"id": wid, "text": nr, "ref": r, "mat": True})
+                else:
+                    out.append({"id": "lkbm", "text": r, "ref": re.match(r"[\d.]+", r).group(0), "mat": True})
+        else:
+            out.append({"id": art, "text": rest, "ref": re.match(r"\d+", rest).group(0), "mat": False})
     return out
 
 
