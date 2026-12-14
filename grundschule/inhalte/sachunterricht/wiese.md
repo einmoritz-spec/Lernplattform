@@ -5,6 +5,7 @@ klassen: 1, 2
 kurz: Gräser, Wiesenblumen, Insekten und Kleintiere – die Wiese als Lebensgemeinschaft.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/wiese.svg
+buch: bfp 15
 schlagworte: Wiese, Gräser, Löwenzahn, Gänseblümchen, Klee, Margerite, Insekten, Heuschrecke, Schmetterling, Regenwurm, Mähen, Blühwiese, Becherlupe
 ---
 ## Sachinfo
@@ -28,6 +29,9 @@ Wiesen sind Futter für Nutztiere, Lebensraum für **Insekten** und Vögel, spei
 Beim Erkunden Pflanzen und Tiere **nicht unnötig stören**: auf den Wegen bleiben, Pflanzen nicht ausreißen, Tiere nur kurz in Becherlupen beobachten und wieder freilassen. Im Frühjahr nicht in Wiesen gehen, in denen **Wildtiere** brüten. **Zecken beachten** (lange Kleidung, danach absuchen) und Kinder mit **Allergien** schützen.
 
 > Ein Löwenzahn ist eigentlich viele kleine Blüten in einem Körbchen.
+
+### Blühender Rasen und artenreiche Wiese [[bfp 15]]
+Ein Rasen mit Krokussen, Gänseblümchen, Klee und Löwenzahn ernährt Bienen; noch besser ist eine artenreiche Wiese mit Flockenblume, Schafgarbe und Wilder Möhre – vorausgesetzt, sie wird selten und nicht auf einmal gemäht.
 
 ## Typische Fehler
 - Gräser werden nicht als Blütenpflanzen erkannt.

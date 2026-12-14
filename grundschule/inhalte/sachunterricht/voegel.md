@@ -5,6 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Körperbau, Federn, Nestbau, heimische Vögel, Zugvögel und Vogelschutz.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/vogel.svg
+buch: gaf 64–65, 72–73, 78–79
 schlagworte: Vögel, Federn, Schnabel, Nest, Ei, Amsel, Meise, Spatz, Rotkehlchen, Buntspecht, Zugvögel, Standvögel, Vogelschutz, Nistkasten, Vogelzug
 ---
 ## Sachinfo
@@ -39,6 +40,72 @@ Vögel sind **gleichwarme Wirbeltiere** mit **Federn**, **Schnabel** und **Flüg
 Viele Arten gehen zurück: durch **Lebensraumverlust**, **Insektensterben**, **Gifte**, **Glasflächen** und **Katzen**. Hilfen: **Nistkästen**, naturnahe Gärten, heimische Hecken, kein Gift, Glasflächen markieren, Katzen beaufsichtigen, **Vogeltränke**, in der Brutzeit genug Insekten durch blühende Pflanzen, Winterfütterung nach Fachempfehlung (nur Körner-/Fettfutter, ohne Salz, sauber).
 
 > Viele Vogelarten sind gesetzlich geschützt – Nester dürfen nicht gestört werden.
+
+### Vögel im Garten füttern [[gaf 51]] [[gaf 73]]
+Finken und Spatzen fressen Körner, Amsel und Rotkehlchen lieber Weiches wie Haferflocken und Rosinen. Abgeblühte Stauden im Herbst stehen lassen – ihre Samen sind Winterfutter. Eine Wassertränke nutzen Rotkehlchen gern zum Baden.
+
+## Steckbriefe
+:::steckbrief Amsel [[gaf 64–65]]
+Art: Die
+Latein: Turdus merula
+bild: schulgarten/fibel/amsel.webp
+gruppe: Gartenvögel
+Größe: 24 bis 29 cm [[ohne Beleg]]
+Alter: bis zu 6 Jahre
+Nahrung: Beeren, Schnecken, Spinnen, Würmer
+Text: Das Männchen ist schwarz mit gelbem Schnabel, das Weibchen braun. Sie variiert ihren Gesang besonders erfinderisch und frisst gern Schnecken.
+:::
+
+:::steckbrief Rotkehlchen [[gaf 72–73]]
+Art: Das
+Latein: Erithacus rubecula
+bild: schulgarten/fibel/rotkehlchen.webp
+gruppe: Gartenvögel
+Größe: bis zu 15 cm
+Alter: bis zu 6 Jahre
+Nahrung: Regenwürmer, Käfer, Spinnen
+Text: Männchen und Weibchen sehen gleich aus; Jungvögel bekommen die rote Kehle erst nach und nach. Am Rotkehlchen wurde der Magnetsinn der Vögel nachgewiesen.
+:::
+
+:::steckbrief Blaumeise [[gaf 78–79]]
+Latein: Cyanistes caeruleus (früher Parus caeruleus)
+bild: schulgarten/fibel/blaumeise.webp
+gruppe: Gartenvögel
+Größe: 10 bis 12 cm
+Merkmale: blauer Kopf mit mehr Weiß als bei der größeren Kohlmeise
+:::
+
+:::steckbrief Kohlmeise [[gaf 78–79]]
+Latein: Parus major
+bild: schulgarten/fibel/kohlmeise.webp
+gruppe: Gartenvögel
+Größe: 15 cm
+Merkmale: schwarzer Kopf mit weißen Wangen, gelbe Unterseite
+:::
+
+:::steckbrief Tannenmeise [[gaf 78–79]]
+Latein: Periparus ater (früher Parus ater)
+bild: schulgarten/fibel/tannenmeise.webp
+gruppe: Gartenvögel
+Größe: 11 cm
+Merkmale: schwarz-weißer Kopf, blaugrauer Rücken und Flügel, beige Unterseite
+:::
+
+:::steckbrief Weidenmeise [[gaf 78–79]]
+Latein: Poecile montanus (früher Parus montanus)
+bild: schulgarten/fibel/weidenmeise.webp
+gruppe: Gartenvögel
+Größe: 12 cm
+Merkmale: braune Grundfarbe, schwarze Kopfoberseite und schwarzer Kinnfleck
+:::
+
+:::steckbrief Schwanzmeise [[gaf 78–79]]
+Latein: Aegithalos caudatus
+bild: schulgarten/fibel/schwanzmeise.webp
+gruppe: Gartenvögel
+Größe: 15 cm
+Merkmale: keine echte Meise; langer Schwanz, weiß mit schwarzen Streifen, oft etwas rötlich braun
+:::
 
 ## Typische Fehler
 - Fledermäuse werden zu den Vögeln gezählt (sie sind Säugetiere).

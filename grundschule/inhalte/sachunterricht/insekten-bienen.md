@@ -5,6 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Körperbau der Insekten, das Bienenvolk, Bestäubung und Insektenschutz.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/biene.svg
+buch: bfp 4–19
 schlagworte: Insekten, sechs Beine, Kopf Brust Hinterleib, Honigbiene, Wildbiene, Hummel, Bienenvolk, Königin, Drohne, Arbeiterin, Bestäubung, Honig, Insektensterben, Insektenhotel, Schmetterling, Metamorphose
 ---
 ## Sachinfo
@@ -28,6 +29,15 @@ Schmetterlinge durchlaufen eine **vollständige Verwandlung**: Ei – Raupe – 
 Insektenbestände sind stark zurückgegangen. Gründe: weniger Lebensraum und Blühflächen, Monokulturen, **Pestizide**, Licht in der Nacht. Hilfen: **Blühwiesen** und **Wildblumen** säen, weniger mähen, **Totholz** und Laub liegen lassen, **Insektenhotels** (richtig gebaut!), kein Torf, auf Gifte verzichten.
 
 > Spinnen (8 Beine) und Asseln sind keine Insekten.
+
+### Bestäuber im Überblick [[bfp 4–9]]
+Weltweit gibt es mehr als 20.000 Bienenarten, in Deutschland fast 600 Wildbienenarten. **Honigbienen** leben in mehrjährigen Staaten, die meisten Wildbienen allein. Bienen ernähren sich nur von Pollen und Nektar – im Gegensatz zu Wespen. Neben Bienen bestäuben auch **Hummeln** (41 Arten, eigentlich Wildbienen), **Schwebfliegen** (Zweiflügler, die Bienen oder Wespen nachahmen), **Schmetterlinge** und manche **Käfer**.
+
+### Warum Bienen wichtig sind [[bfp 10–11]]
+Rund 80 Prozent der Pflanzenarten, die uns Nahrung liefern, sind auf Bestäubung durch Insekten angewiesen. Etwa die Hälfte der heimischen Wildbienenarten ist bedroht – es fehlen Blühflächen, und Pflanzenschutzmittel setzen ihnen zu. Die Honigbiene gilt nach Schwein und Rind als drittwichtigstes Nutztier.
+
+### Pollen sammeln und Honig [[bfp 18–19]]
+Bienen saugen Nektar mit dem Rüssel; die Rüssellänge reicht von etwa 1 mm (Maskenbienen) bis 21 mm (Pelzbienen). Pollen tragen sie in Bürsten oder „Körbchen“ an den Beinen. Honigbienen geben den Nektar im Stock „von Rüssel zu Rüssel“ weiter und machen daraus Honig als Wintervorrat. Wildbienenweibchen legen in jede Brutzelle ein Pollenpaket mit einem Ei.
 
 ## Typische Fehler
 - Alle Bienen machen Honig (nur Honigbienen).

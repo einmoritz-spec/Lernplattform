@@ -6,7 +6,7 @@ kurz: Woraus Gartenerde besteht, warum Regenwürmer wichtig sind und wie Kompost
 lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, pr-nawi-tb5, pr-geo-tb1, pr-ne
 bild: schulgarten/kompost.svg
 laender: th
-buch: lkb 23–28, 58–62 | mat 1.1–1.8, 1.16–1.18
+buch: lkb 23–28, 58–62 | mat 1.1–1.8, 1.16–1.18 | gaf 44–47
 schlagworte: Boden, Erde, Humus, Sand, Lehm, Ton, Regenwurm, Kompost, Bodenlebewesen, Zersetzung, Mulch, Nährstoffe, Kreislauf
 ---
 ## Sachinfo
@@ -54,6 +54,12 @@ Käufliche Blumenerde besteht meist aus **Torf**. Er stammt aus Hochmooren, die 
 
 ### Boden untersuchen [[mat 1.1–1.5]]
 Mit einfachen Feldmethoden lassen sich Bodeneigenschaften erkunden. Für Kinder der Grundschule eignen sich besonders die **Fingerprobe**, die **Schlämmprobe**, die **Gießprobe** zum Wassergehalt, das Abschätzen von **Humus** an der Farbe und die **Krümelstabilität**. Das „Bodenlabor“ ist im Buch für die Sekundarstufe I gedacht; die pH-Messung (Testset) und die Bodenluft-Messung lassen sich in der Grundschule höchstens vorführen.
+
+### Gärtnern ohne Torf [[gaf 44–45]]
+In Deutschland werden jedes Jahr schätzungsweise zehn Millionen Kubikmeter Torf für den Gartenbau verbraucht. Beim Abbau werden viele Klimagase frei, und Moore als Lebensraum gehen verloren. Moore bedecken nur drei Prozent der Erde, speichern aber doppelt so viel Kohlenstoff wie alle Wälder zusammen. Besser: eigener Kompost oder torffreie Erde (aus Grünschnitt-Kompost, Rindenhumus, Holz- und Kokosfasern).
+
+### Kompost Schicht für Schicht [[gaf 46–47]]
+Unten etwa 30 cm klein geschnittene Gartenabfälle, darauf 10 cm Gartenerde zum „Impfen“ mit Mikroorganismen. Dann trockene und feuchte Lagen abwechseln: Laub, Rasen-, Hecken- und Baumschnitt, Obst- und Gemüsereste, Kaffee- und Teesatz. **Keine Fleischreste.** Ist der Haufen auf ein Drittel geschrumpft, wird er umgesetzt. Nach etwa einem Dreivierteljahr ist der Kompost reif, krümelig und riecht nach Walderde; vor dem Ausbringen sieben.
 
 ## Typische Fehler
 - Erde sei „nur Dreck“ – sie ist die Lebensgrundlage und voller Leben.

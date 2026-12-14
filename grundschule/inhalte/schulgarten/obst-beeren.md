@@ -6,7 +6,7 @@ kurz: Obstbäume pflanzen, schneiden und ernten, Beerenobst anbauen, Sorten verk
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-ges
 bild: schulgarten/apfelbaum.svg
 laender: th
-buch: lkb 97–105 | mat 4.15, 4.16, 4.17, 4.18, 4.25
+buch: lkb 97–105 | mat 4.15, 4.16, 4.17, 4.18, 4.25 | gaf 20–23, 34–37
 schlagworte: Obst, Apfel, Birne, Kirsche, Obstbaum, Hochstamm, Spindel, Unterlage, Veredelungsstelle, Pflanzschnitt, Erziehungsschnitt, Befruchtersorte, Fremdbestäubung, Sortenverkostung, Erdbeere, Himbeere, Brombeere, Johannisbeere, Stachelbeere, Beerenobst, Vitamin C, Streuobst, Obstbaumschnitt
 ---
 ## Sachinfo
@@ -111,6 +111,110 @@ Die Beeren reifen etwa zum Johannistag (24. Juni), im Norden und in höheren Lag
 - **Jostabeeren** sind eine stark wachsende Kreuzung aus Schwarzer Johannisbeere und Stachelbeere, bis zwei Meter hoch.
 - Das Buch hält **Sträucher** für schulgartengeeigneter als Stämmchen: preiswerter, robuster, ohne Anbinden. Vermehrung meist durch Steckhölzer oder Absenker.
 - Empfohlene Sorten: Johannisbeeren „Jonkheer van Tets“ (rot, früh), „Junifer“ (rot, spät), „Rosalinn“ (rosa) und „Weiße Versailler“ (weiß). Bei Stachelbeeren sind mehltauunempfindliche Sorten wie „Invicta“, „Hinnonmäki“ oder „Redeva“ eine gute Wahl.
+
+### Erdbeere: keine echte Beere [[gaf 23]]
+Botanisch ist die Erdbeere eine **Sammelnussfrucht**: Die kleinen gelben Punkte sind die eigentlichen Früchte (Nüsschen). Das rote Fruchtfleisch ist eine **Scheinfrucht**. Erdbeeren gehören zu den Rosengewächsen.
+
+### Echter Mehltau [[gaf 21]]
+Weißer, später bräunlicher Belag zeigt die Pilzkrankheit, die auch Johannisbeeren befällt. Befallene Teile zurückschneiden und nicht auf den Kompost geben; beim Neukauf mehltauresistente Sorten wählen.
+
+### Säulenobst und Wildobst [[gaf 35]] [[gaf 37]]
+Säulenobst wächst schlank ohne Krone und passt in kleine Gärten oder Kübel. Wildobst wie Felsenbirne oder Apfelbeere ist Nahrung für Wildbienen und im Winter für Vögel.
+
+## Steckbriefe
+:::steckbrief Johannisbeere [[gaf 20–21]]
+Art: Die Rote
+Latein: Ribes rubrum
+bild: schulgarten/fibel/rote-johannisbeere.webp
+gruppe: Beerenobst
+Erntezeit: ab etwa dem Johannistag (24. Juni) bis August, je nach Sorte [[ohne Beleg]]
+Standort: hell, verträgt aber auch Schatten
+Boden: locker, tiefgründig
+Text: Sie ist reich an Vitamin C; die Schwarze Johannisbeere enthält noch mehr. Ihren Namen hat sie vom Johannistag, ab dem die Beeren reif werden.
+:::
+
+:::steckbrief Zwetschge [[gaf 34–35]]
+Art: Die
+Latein: Prunus domestica subsp. domestica
+bild: schulgarten/fibel/zwetschge.webp
+gruppe: Baumobst
+Höhe: 4 bis 10 Meter
+Blütezeit: März bis Mai
+Erntezeit: Mitte Juli bis Oktober (je nach Sorte)
+Text: Zwetschgen sind länglich mit deutlicher Bauchnaht, Pflaumen eher rund. Auch Mirabelle und Reneklode gehören zu den Pflaumen.
+:::
+
+:::steckbrief Stachelbeere [[gaf 22]]
+Latein: Ribes uva-crispa
+bild: schulgarten/fibel/stachelbeere.webp
+gruppe: Beerenobst
+Höhe: 60 bis 120 cm
+Standort: Sonne bis Halbschatten
+Erntezeit: Juli bis August
+:::
+
+:::steckbrief Himbeere [[gaf 22]]
+Latein: Rubus idaeus
+bild: schulgarten/fibel/himbeere.webp
+gruppe: Beerenobst
+Höhe: 120 bis 180 cm
+Standort: Sonne bis Halbschatten
+Erntezeit: Juli bis Oktober
+:::
+
+:::steckbrief Brombeere [[gaf 22]]
+Latein: Rubus sectio Rubus
+bild: schulgarten/fibel/brombeere.webp
+gruppe: Beerenobst
+Höhe: 100 bis 150 cm
+Standort: Sonne bis Halbschatten
+Erntezeit: Juli bis Oktober
+:::
+
+:::steckbrief Heidelbeere [[gaf 23]]
+Latein: Vaccinium myrtillus
+bild: schulgarten/fibel/heidelbeere.webp
+gruppe: Beerenobst
+Höhe: 60 bis 120 cm
+Standort: Halbschatten
+Erntezeit: Juli bis August
+:::
+
+:::steckbrief Kulturheidelbeere [[gaf 23]]
+Latein: Vaccinium corymbosum
+bild: schulgarten/fibel/kulturheidelbeere.webp
+gruppe: Beerenobst
+Höhe: 80 bis 120 cm
+Standort: Halbschatten
+Erntezeit: Juni bis August
+:::
+
+:::steckbrief Kirsche [[gaf 36]]
+Latein: Prunus
+bild: schulgarten/fibel/kirsche.webp
+gruppe: Baumobst
+Sorten: 500 (Süß-, Sauer-, Wildkirsche)
+Erntezeit: Mai bis August (je nach Sorte)
+Wissenswert: In Japan wird die Kirschblüte mit dem Fest Hanami gefeiert.
+:::
+
+:::steckbrief Birne [[gaf 36]]
+Latein: Pyrus
+bild: schulgarten/fibel/birne.webp
+gruppe: Baumobst
+Sorten: etwa 1.500
+Erntezeit: August bis Oktober (je nach Sorte)
+Wissenswert: Im alten Babylon wurde der Birnbaum als heiliger Baum verehrt.
+:::
+
+:::steckbrief Apfel [[gaf 37]]
+Latein: Malus
+bild: schulgarten/fibel/apfel.webp
+gruppe: Baumobst
+Sorten: etwa 20.000
+Erntezeit: Juli bis Oktober (je nach Sorte)
+Wissenswert: Rund 20 Kilo isst jede Person in Deutschland im Jahr – kein Obst ist beliebter.
+:::
 
 ## Typische Fehler
 - Ein einzelner Apfelbaum trage allein Früchte. Äpfel brauchen Fremdbestäubung. [[lkb 98–99]]
