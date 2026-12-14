@@ -36,7 +36,7 @@ function mess(t, fam, size, b, i) {   // Breite in mm, size in pt
   return w * size * PT * (b && fam !== "Andika" ? 1.02 : 1);
 }
 async function schriftenLaden() {
-  await Promise.all(["400 10px GS", "400 10px GSL", "400 10px GSB", "400 10px Andika", "700 10px Andika", "italic 400 10px Andika", "italic 700 10px Andika"].map(f => document.fonts.load(f).catch(() => {})));
+  await Promise.all(["400 10px GS", "400 10px GSL", "400 10px GSB", "400 10px Andika", "700 10px Andika", "italic 400 10px Andika", "italic 700 10px Andika", "400 10px Serif4"].map(f => document.fonts.load(f).catch(() => {})));
   messCache.clear();
 }
 

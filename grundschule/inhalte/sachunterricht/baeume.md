@@ -47,159 +47,191 @@ Trockenjahre, Hitze und Schädlinge (Borkenkäfer) setzen Fichten und Buchen zu.
 ## Steckbriefe
 
 :::steckbrief Ahorn [[wf 12–13]]
+Art: Der
+Latein: Acer spec.
 bild: sachunterricht/baeume/ahorn.webp, sachunterricht/baeume/ahorn-blatt.webp
 gruppe: Laubbäume
 Lebensalter: bis 600 Jahre
-Höhe: 30–35 m (Feldahorn nur 15 m)
+Höhe: 30 bis 35 m, Feldahorn nur 15 m
 Anteil am deutschen Wald: 2,3 % (Bergahorn 1,9 %)
-Standorte: sonnige, niederschlagsreiche Gebirgslagen
+Typische Standorte: sonnige, niederschlagsreiche Gebirgslagen
 Text: Die Früchte erinnern an Propeller.
 :::
 
 :::steckbrief Birke [[wf 14–15]]
+Art: Die
+Latein: Betula spec.
 bild: sachunterricht/baeume/birke.webp, sachunterricht/baeume/birke-blatt.webp
 gruppe: Laubbäume
 Lebensalter: bis 120 Jahre
-Höhe: 10–30 m
+Höhe: 10 bis 30 m
 Anteil am deutschen Wald: 5 %
-Standorte: Moore, Heiden, Brachflächen
+Typische Standorte: Moore, Heiden, Brachflächen
 Text: Die Blätter sind vier bis sieben Zentimeter groß; die Früchte sind kleine geflügelte Nüsse.
 :::
 
-:::steckbrief Rotbuche [[wf 16–17]]
+:::steckbrief Buche [[wf 16–17]]
+Art: Die
+Latein: Fagus sylvatica
 bild: sachunterricht/baeume/buche.webp, sachunterricht/baeume/buche-blatt.webp
 gruppe: Laubbäume
 Lebensalter: bis 300 Jahre
-Höhe: 30–45 m
+Höhe: 30 bis 45 m
 Anteil am deutschen Wald: 15,8 %
-Standorte: Tiefland, Mittelgebirge
-Text: Die Früchte sind die Bucheckern, sie sitzen in einem Fruchtstand, der aufplatzt.
+Typische Standorte: Tiefland, Mittelgebirge
+Text: Die Früchte der Rotbuche sind die Bucheckern; der Fruchtstand platzt auf.
 :::
 
 :::steckbrief Eberesche [[wf 20–21]]
+Art: Die
+Latein: Sorbus aucuparia
 bild: sachunterricht/baeume/eberesche.webp, sachunterricht/baeume/eberesche-blatt.webp
 gruppe: Laubbäume
-Lebensalter: 80–120 Jahre
+Lebensalter: 80 bis 120 Jahre
 Höhe: ca. 17 m
 Anteil am deutschen Wald: 0,6 %
-Standorte: Waldränder, Lichtungen, Brachflächen
+Typische Standorte: Waldränder, Lichtungen, Brachflächen
 Text: Im August und September trägt sie Früchte.
 :::
 
 :::steckbrief Esche [[wf 22–23]]
+Art: Die
+Latein: Fraxinus excelsior
 bild: sachunterricht/baeume/esche.webp, sachunterricht/baeume/esche-blatt.webp
 gruppe: Laubbäume
 Lebensalter: bis 200 Jahre
-Höhe: 35–40 m
+Höhe: 35 bis 40 m
 Anteil am deutschen Wald: 2,4 %
-Standorte: Steilhänge, Täler, Auen
+Typische Standorte: Steilhänge, Täler, Auen
 Text: Die Blätter sind mindestens neunfach gefiedert.
 :::
 
 :::steckbrief Eiche [[wf 24–25]]
+Art: Die
+Latein: Quercus spec.
 bild: sachunterricht/baeume/eiche.webp, sachunterricht/baeume/eiche-blatt.webp
 gruppe: Laubbäume
-Lebensalter: bis 800 Jahre, einzelne über 1.000
-Höhe: 30–40 m
+Lebensalter: bis 800 Jahre, einzelne Exemplare über 1.000 Jahre
+Höhe: 30 bis 40 m
 Anteil am deutschen Wald: 10,1 %
-Standorte: Auen, Tiefland, Vorbergland
+Typische Standorte: Auen, Tiefland, Vorbergland
 :::
 
 :::steckbrief Erle [[wf 26–27]]
+Art: Die
+Latein: Alnus spec.
 bild: sachunterricht/baeume/erle-blatt.webp
 gruppe: Laubbäume
 Lebensalter: bis 120 Jahre
-Höhe: 25–30 m
+Höhe: 25 bis 30 m
 Anteil am deutschen Wald: 2,4 % (Schwarzerle 2,2 %)
-Standorte: Bachläufe, Seeufer, Auen
+Typische Standorte: Bachläufe, Seeufer, Auen
 Text: Blätter ohne Spitze sind typisch für die Schwarzerle.
 :::
 
 :::steckbrief Hainbuche [[wf 30–31]]
+Art: Die
+Latein: Carpinus betulus
 bild: sachunterricht/baeume/hainbuche.webp, sachunterricht/baeume/hainbuche-blatt.webp
 gruppe: Laubbäume
 Lebensalter: bis 100 Jahre
 Höhe: bis 25 m
 Anteil am deutschen Wald: 1,2 %
-Standorte: Tiefland, Auwälder, Hügelland
+Typische Standorte: Tiefland, Auwälder, Hügelland
 Text: Die Blätter sind auffällig gefaltet.
 :::
 
 :::steckbrief Haselnuss [[wf 32–33]]
+Art: Die
+Latein: Corylus avellana
 bild: sachunterricht/baeume/haselnuss.webp, sachunterricht/baeume/haselnuss-blatt.webp
 gruppe: Laubbäume
 Lebensalter: bis 100 Jahre
-Höhe: 2–6 m (Strauch)
+Höhe: 2 bis 6 m
 Anteil am deutschen Wald: nicht erfasst
-Standorte: Waldränder, Hecken
-Text: Sie trägt Blütenkätzchen; die Nüsse enthalten Vitamine, Magnesium und Eisen.
+Typische Standorte: Waldränder, Hecken
+Text: Die Nüsse enthalten Vitamine, Magnesium und Eisen.
 :::
 
-:::steckbrief Kirsche (Vogelkirsche) [[wf 36–37]]
+:::steckbrief Kirsche [[wf 36–37]]
+Art: Die
+Latein: Prunus avium
 bild: sachunterricht/baeume/kirsche.webp, sachunterricht/baeume/kirsche-blatt.webp
 gruppe: Laubbäume
 Lebensalter: ca. 90 Jahre
 Höhe: ca. 20 m
 Anteil am deutschen Wald: 0,5 %
-Standorte: sonnige Lagen im Hügelland, Waldränder
+Typische Standorte: sonnige Lagen im Hügelland, Waldränder
 :::
 
 :::steckbrief Linde [[wf 40–41]]
+Art: Die
+Latein: Tilia spec.
 bild: sachunterricht/baeume/linde.webp, sachunterricht/baeume/linde-blatt.webp
 gruppe: Laubbäume
-Lebensalter: bis 800 Jahre, einzelne über 1.000
-Höhe: 25–35 m
+Lebensalter: bis 800 Jahre, einzelne Exemplare über 1.000 Jahre
+Höhe: 25 bis 35 m
 Anteil am deutschen Wald: 0,5 %
-Standorte: sonnige Hänge, mittlere Gebirgslagen
+Typische Standorte: sonnige Hänge, mittlere Gebirgslagen
 :::
 
 :::steckbrief Douglasie [[wf 18–19]]
+Art: Die
+Latein: Pseudotsuga menziesii
 bild: sachunterricht/baeume/douglasie.webp, sachunterricht/baeume/douglasie-blatt.webp
 gruppe: Nadelbäume
 Lebensalter: bis 700 Jahre
-Höhe: 40–60 m
+Höhe: 40 bis 60 m
 Anteil am deutschen Wald: 2,0 %
-Standorte: Tiefland, Mittelgebirge
+Typische Standorte: Tiefland, Mittelgebirge
 Text: Die Nadeln sind drei bis vier Zentimeter lang.
 :::
 
 :::steckbrief Fichte [[wf 28–29]]
+Art: Die
+Latein: Picea abies
 bild: sachunterricht/baeume/fichte.webp, sachunterricht/baeume/fichte-blatt.webp
 gruppe: Nadelbäume
 Lebensalter: bis 300 Jahre
-Höhe: 30–50 m
+Höhe: 30 bis 50 m
 Anteil am deutschen Wald: 25,7 %
-Standorte: feuchte und kühle Gebirgslagen
+Typische Standorte: feuchte und kühle Gebirgslagen
 Text: Hängen die Zapfen nach unten, ist es eine Fichte.
 :::
 
 :::steckbrief Kiefer [[wf 34–35]]
+Art: Die
+Latein: Pinus sylvestris
 bild: sachunterricht/baeume/kiefer.webp, sachunterricht/baeume/kiefer-blatt.webp
 gruppe: Nadelbäume
 Lebensalter: bis 600 Jahre
-Höhe: 15–45 m
+Höhe: 15 bis 45 m
 Anteil am deutschen Wald: 22,5 %
-Standorte: Moore, Sandböden, exponierte Gebirgslagen
+Typische Standorte: Moore, Sandböden, exponierte Gebirgslagen
 Text: Die Nadeln wachsen paarweise. Die Zapfen öffnen und schließen sich je nach Witterung.
 :::
 
 :::steckbrief Lärche [[wf 38–39]]
+Art: Die
+Latein: Larix decidua
 bild: sachunterricht/baeume/laerche.webp, sachunterricht/baeume/laerche-blatt.webp
 gruppe: Nadelbäume
 Lebensalter: bis 600 Jahre
-Höhe: 30–50 m
+Höhe: 30 bis 50 m
 Anteil am deutschen Wald: 2,1 %
-Standorte: sonnige Hänge, Gebirgslagen
+Typische Standorte: sonnige Hänge, Gebirgslagen
 Text: Die Zapfen sind nur ein bis zwei Zentimeter groß.
 :::
 
-:::steckbrief Tanne (Weißtanne) [[wf 42–43]]
+:::steckbrief Tanne [[wf 42–43]]
+Art: Die
+Latein: Abies alba
 bild: sachunterricht/baeume/tanne.webp, sachunterricht/baeume/tanne-blatt.webp
 gruppe: Nadelbäume
 Lebensalter: bis 600 Jahre
-Höhe: 30–60 m
+Höhe: 30 bis 60 m
 Anteil am deutschen Wald: 1,6 %
-Standorte: mittlere bis höhere Gebirgslagen
+Typische Standorte: mittlere bis höhere Gebirgslagen
 Text: Tannenzapfen wachsen aufrecht am Zweig.
 :::
 
