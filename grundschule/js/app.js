@@ -924,7 +924,7 @@ function infoAuf() {
     <h3>Lehrpläne</h3><ul>${quellen}</ul>
     ${literaturHtml()}
     <h3>Lizenz</h3><p style="margin:0">Lehrplantexte Sachsen-Anhalt: LISA, CC BY-SA 4.0. Hessen und Thüringen sind sinngemäß zusammengefasst.</p>
-    <p style="margin:6px 0 0">Grundschrift: © 2011 Grundschulverband e.V. und Wissenschaftliche Einrichtung der Laborschule Bielefeld – Nutzung nur für nicht kommerzielle Zwecke. Andika: SIL Open Font License.</p>`;
+    <p style="margin:6px 0 0">Grundschrift: © 2011 Grundschulverband e.V. und Wissenschaftliche Einrichtung der Laborschule Bielefeld – Nutzung nur für nicht kommerzielle Zwecke. Andika und Times (Liberation Serif): SIL Open Font License.</p>`;
   $("#info").hidden = false;
   literaturBinden();
 }

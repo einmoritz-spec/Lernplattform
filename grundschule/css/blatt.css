@@ -3,6 +3,10 @@
 @font-face{font-family:GS;src:url(../fonts/grundschrift.ttf) format("truetype")}
 @font-face{font-family:GSL;src:url(../fonts/grundschrift-grundlinie.ttf) format("truetype")}
 @font-face{font-family:GSB;src:url(../fonts/grundschrift-bilder.ttf) format("truetype")}
+@font-face{font-family:Times;font-style:normal;font-weight:400;src:url(../fonts/times-400-normal.ttf) format("truetype")}
+@font-face{font-family:Times;font-style:normal;font-weight:700;src:url(../fonts/times-700-normal.ttf) format("truetype")}
+@font-face{font-family:Times;font-style:italic;font-weight:400;src:url(../fonts/times-400-italic.ttf) format("truetype")}
+@font-face{font-family:Times;font-style:italic;font-weight:700;src:url(../fonts/times-700-italic.ttf) format("truetype")}
 @font-face{font-family:Andika;font-style:italic;font-weight:400;src:url(../fonts/andika-400-italic.ttf) format("truetype")}
 @font-face{font-family:Andika;font-style:italic;font-weight:700;src:url(../fonts/andika-700-italic.ttf) format("truetype")}
 

@@ -1874,7 +1874,7 @@ function elementDirekt(id, tr) {
   box.className = "ab-elinline";
   const fs = info.size * AB.PT * k;
   Object.assign(box.style, { left: p.left - 3 + "px", top: p.top + p.height / 2 - fs * .72 + "px", minWidth: p.width + 6 + "px" });
-  box.innerHTML = `<span contenteditable="true" spellcheck="true" style="font-family:${info.fam},Andika;font-size:${fs}px;color:${info.farbe};${info.b ? (info.fam === "Andika" ? "font-weight:700;" : "-webkit-text-stroke:" + (fs * .045) + "px " + info.farbe + ";") : ""}${info.i ? "font-style:italic;" : ""}${info.u ? "text-decoration:underline;" : ""}${info.m ? "background:#fff0a0;" : ""}">${esc(alt.trim())}</span>`;
+  box.innerHTML = `<span contenteditable="true" spellcheck="true" style="font-family:${info.fam},Andika;font-size:${fs}px;color:${info.farbe};${info.b ? (AB.ECHT(info.fam) ? "font-weight:700;" : "-webkit-text-stroke:" + (fs * .045) + "px " + info.farbe + ";") : ""}${info.i ? "font-style:italic;" : ""}${info.u ? "text-decoration:underline;" : ""}${info.m ? "background:#fff0a0;" : ""}">${esc(alt.trim())}</span>`;
   $("#abMitte").appendChild(box);
   const ce = box.firstElementChild;
   elInline = { id, n: tr.n, info, box, ce, alt: alt.trim(), rect: tr.rect };

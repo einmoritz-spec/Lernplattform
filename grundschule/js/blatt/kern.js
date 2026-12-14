@@ -2,14 +2,17 @@
 window.AB = (() => {
 "use strict";
 const PT = 0.3528;                       // 1 pt in mm
-const FAM = { grundschrift: "GS", grundlinie: "GSL", andika: "Andika" };
-const FAM_NAME = { grundschrift: "Grundschrift", grundlinie: "Grundschrift mit Grundlinie", andika: "Andika" };
-const WORD_FONT = { GS: "Grundschrift", GSL: "Grundschrift Grundlinie", Andika: "Andika", GSB: "Grundschrift Illustrationen" };
+const FAM = { grundschrift: "GS", grundlinie: "GSL", andika: "Andika", times: "Times" };
+const FAM_NAME = { grundschrift: "Grundschrift", grundlinie: "Grundschrift mit Grundlinie", andika: "Andika", times: "Times" };
+const WORD_FONT = { GS: "Grundschrift", GSL: "Grundschrift Grundlinie", Andika: "Andika", Times: "Times New Roman", GSB: "Grundschrift Illustrationen" };
 // Maße relativ zur Schriftgröße
-const METRIK = { GS: { xh: .451, cap: .768, desc: .28 }, GSL: { xh: .451, cap: .768, desc: .28 }, Andika: { xh: .5, cap: .71, desc: .23 } };
+const METRIK = { GS: { xh: .451, cap: .768, desc: .28 }, GSL: { xh: .451, cap: .768, desc: .28 }, Andika: { xh: .5, cap: .71, desc: .23 }, Times: { xh: .459, cap: .655, desc: .216 } };
+// Schriften mit echtem Fett/Kursiv (Grundschrift: Kontur bzw. Schrägstellung)
+const ECHT = f => f === "Andika" || f === "Times";
 const ZEICHEN = {
   GS: new Set(" !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]_abcdefghijklmnopqrstuvwxyz{|}¢£§«°¶·»ÄÖÜßäöü‘’‚“”„•‹›€−∕∙≤≥"),
   Andika: null,
+  Times: null,
 };
 const FARBE = { tinte: "#16202b", loes: "#d22f27", grau: "#8a939d", hell: "#c9ced4", linie: "#2f3a46", flaeche: "#eef1f4", mark: "#fff0a0" };
 const SONDER = { "·": "malpunkt", "☐": "box", "□": "box", "★": "stern", "☆": "sternleer", "✓": "haken", "✔": "haken", "○": "kreis", "◯": "kreis" };
@@ -25,18 +28,17 @@ const wahl = a => a[Math.floor(Math.random() * a.length)];
 const cv = document.createElement("canvas").getContext("2d");
 const messCache = new Map();
 function cssFont(fam, b, i) {
-  const f = fam === "Andika" ? "Andika" : fam;
-  return `${i && fam === "Andika" ? "italic " : ""}${b && fam === "Andika" ? "700 " : "400 "}100px ${f}`;
+  return `${i && ECHT(fam) ? "italic " : ""}${b && ECHT(fam) ? "700 " : "400 "}100px ${fam}`;
 }
 function mess(t, fam, size, b, i) {   // Breite in mm, size in pt
   if (!t) return 0;
   const k = fam + "|" + (b ? 1 : 0) + (i ? 1 : 0) + "|" + t;
   let w = messCache.get(k);
   if (w == null) { cv.font = cssFont(fam, b, i); w = cv.measureText(t).width / 100; messCache.set(k, w); if (messCache.size > 20000) messCache.clear(); }
-  return w * size * PT * (b && fam !== "Andika" ? 1.02 : 1);
+  return w * size * PT * (b && !ECHT(fam) ? 1.02 : 1);
 }
 async function schriftenLaden() {
-  await Promise.all(["400 10px GS", "400 10px GSL", "400 10px GSB", "400 10px Andika", "700 10px Andika", "italic 400 10px Andika", "italic 700 10px Andika", "400 10px Serif4"].map(f => document.fonts.load(f).catch(() => {})));
+  await Promise.all(["400 10px GS", "400 10px GSL", "400 10px GSB", "400 10px Andika", "700 10px Andika", "italic 400 10px Andika", "italic 700 10px Andika", "400 10px Times", "700 10px Times", "italic 400 10px Times", "italic 700 10px Times", "400 10px Serif4"].map(f => document.fonts.load(f).catch(() => {})));
   messCache.clear();
 }
 
@@ -88,7 +90,7 @@ function teileNachSchrift(t, fam) {
   for (const ch of t) {
     let f = fam;
     if (SONDER[ch]) f = "#" + SONDER[ch];
-    else if (fam !== "Andika" && !ZEICHEN.GS.has(ch)) f = "Andika";
+    else if (!ECHT(fam) && !ZEICHEN.GS.has(ch)) f = "Andika";
     if (f.startsWith("#")) { out.push({ t: ch, f }); cur = null; continue; }
     if (cur && cur.f === f) cur.t += ch; else { cur = { t: ch, f }; out.push(cur); }
   }
@@ -310,7 +312,7 @@ function lhWort(s, xx, bl, sz, farbe, d) {
   for (const g of s.lh) { const a = mess(vor, s.f, sz, s.b, s.i); vor += g.t; pos.push([a, mess(vor, s.f, sz, s.b, s.i)]); }
   const k = s.w / (pos.length ? pos[pos.length - 1][1] || 1 : 1);
   const el = textEl(xx, bl, s.t, { fam: s.f, size: sz, b: s.b, i: s.i, farbe });
-  const spans = s.lh.map(g => g.farbe ? `<tspan fill="${g.farbe}"${!/Andika/.test(s.f) && s.b ? ` stroke="${g.farbe}"` : ""}>${x(g.t)}</tspan>` : x(g.t)).join("");
+  const spans = s.lh.map(g => g.farbe ? `<tspan fill="${g.farbe}"${!ECHT(s.f) && s.b ? ` stroke="${g.farbe}"` : ""}>${x(g.t)}</tspan>` : x(g.t)).join("");
   // Einzelne Buchstaben farbig: Ligaturen ausschalten, sonst färbt der Browser ganze Buchstabengruppen
   const einzeln = s.lh.some(g => g.t.length === 1 && g.farbe);
   let out = el.replace(/>([^<]*)<\/text>/, `${einzeln ? ' style="font-variant-ligatures:none;font-feature-settings:&apos;liga&apos; 0,&apos;clig&apos; 0,&apos;calt&apos; 0"' : ""}>${spans}</text>`);
@@ -384,7 +386,7 @@ function textElRoh(xx, y, t, o, attrZusatz = "") {
   if (o.anchor === "mitte" || o.anchor === "rechts") { w = mess(t, fam, o.size || 14, o.b, o.i); xx -= o.anchor === "mitte" ? w / 2 : w; }
   const vorn = /^ +/.exec(t); if (vorn) { xx += mess(vorn[0], fam, o.size || 14, o.b, o.i); t = t.slice(vorn[0].length); }
   t = t.replace(/ +$/, ""); if (!t) return "";
-  const andika = fam === "Andika";
+  const andika = ECHT(fam);
   const attr = `font-family="${fam}" font-size="${r2(size)}" fill="${farbe}"${andika && o.b ? ' font-weight="bold"' : ""}${andika && o.i ? ' font-style="italic"' : ""}${!andika && o.b ? ` stroke="${farbe}" stroke-width="${r2(size * .045)}" stroke-linejoin="round"` : ""}`;
   if (!andika && o.i) return `<g transform="translate(${r2(xx)} ${r2(y)}) skewX(-11)"><text x="0" y="0" ${attr}${attrZusatz}>${x(t)}</text></g>`;
   return `<text x="${r2(xx)}" y="${r2(y)}" ${attr}${attrZusatz}>${x(t)}</text>`;
@@ -939,6 +941,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
+return { ECHT, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();
