@@ -1096,8 +1096,9 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 /* Untermenüs je Baustein in der Bausteinliste */
 .ab-var-zeile{display:flex;align-items:center}
 .ab-var-zeile>.ab-bib-el{flex:1;min-width:0}
-.ab-var-auf{position:relative;width:28px!important;height:28px;flex:none;padding:0!important;justify-content:center;color:var(--hell)}
-.ab-var-auf:hover{background:var(--flaeche);color:var(--tinte)}
+.ab-var-auf{position:relative;width:24px!important;height:28px;flex:none;padding:0!important;justify-content:center;color:var(--hell);background:none!important;border-radius:0}
+.ab-var-auf:hover{background:none!important;color:var(--tinte)}
+.ab-var-auf::after{display:none!important}
 .ab-var-auf svg{transform:rotate(-90deg)!important}
 .ab-var.offen>.ab-var-zeile>.ab-var-auf svg,.ab-var.treffer>.ab-var-zeile>.ab-var-auf svg{transform:none!important}
 .ab-var-liste{margin:0 0 4px 26px;padding:0 0 0 6px!important;border-left:2px solid var(--linie)}
