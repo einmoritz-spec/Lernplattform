@@ -29,7 +29,7 @@ img{max-width:100%}
 /* ---------- Kopfzeile ---------- */
 #kopf{position:sticky;top:0;z-index:50;background:var(--papier);transition:transform .25s,background .25s}
 body.kopf-weg #kopf{transform:translateY(-100%)}
-.kopf-zeile{position:relative;height:var(--kopf);display:flex;align-items:center;gap:28px;padding:0 24px}
+.kopf-zeile{position:relative;height:var(--kopf);display:flex;align-items:center;gap:clamp(10px,2.2vw,28px);padding:0 clamp(12px,1.9vw,24px)}
 .logo-wahl{position:relative;display:flex;align-items:center;gap:2px;flex:none}
 .logo svg{width:30px;height:30px}
 .logo span{color:var(--tinte)}
@@ -41,10 +41,15 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 .land-menue button:hover{background:var(--flaeche)}
 .land-menue button.aktiv{color:var(--akzent);font-weight:700}
 .land-menue small{margin-left:auto;color:var(--hell);font-size:12px}
-.reiter{display:flex;align-self:stretch;gap:4px;flex:1}
-.reiter a{display:flex;align-items:center;padding:0 16px;margin-top:8px;border-radius:12px 12px 0 0;text-decoration:none;font-weight:700;color:var(--grau);transition:color .15s}
+.reiter{display:flex;align-content:flex-end;align-self:stretch;gap:clamp(0px,.3vw,4px);flex:1;min-width:0}
+.reiter a{min-height:calc(var(--kopf) - 8px)}
+@media (max-width:900px){.logo-wahl .logo span{display:none}}
+@media (max-width:799px){.kopf-zeile{height:auto;min-height:var(--kopf)}.reiter{flex-wrap:wrap}.reiter a{min-height:40px}}
+.reiter a{display:flex;align-items:center;white-space:nowrap;font-size:clamp(13.5px,1.35vw,16px);padding:0 clamp(6px,1.1vw,16px);margin-top:8px;border-radius:12px 12px 0 0;text-decoration:none;font-weight:700;color:var(--grau);transition:color .15s}
 .reiter a:hover{color:var(--tinte)}
 .reiter a.aktiv{background:var(--akzent-hell);color:var(--akzent)}
+.reiter .kurz-r{display:none}
+@media (max-width:1060px){.reiter .lang-r{display:none}.reiter .kurz-r{display:inline}}
 .knoepfe{display:flex;gap:4px;flex:none}
 .knoepfe button{position:relative;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:var(--grau)}
 .knoepfe button:hover{background:var(--flaeche);color:var(--tinte)}
@@ -64,7 +69,7 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 
 .unterleiste{height:var(--unter);background:var(--akzent-hell);display:flex;align-items:stretch;padding:0 24px;gap:2px}
 .unterleiste:empty{display:none}
-.unterleiste a,.unterleiste button.ul{position:relative;display:flex;align-items:center;padding:0 14px;font-size:14.5px;font-weight:600;color:var(--grau);text-decoration:none;white-space:nowrap}
+.unterleiste a,.unterleiste button.ul{position:relative;display:flex;align-items:center;padding:0 clamp(8px,1.1vw,14px);font-size:14.5px;font-weight:600;color:var(--grau);text-decoration:none;white-space:nowrap}
 .unterleiste a:hover,.unterleiste button.ul:hover{color:var(--tinte)}
 .unterleiste .aktiv{color:var(--akzent)!important;font-weight:800}
 .unterleiste .aktiv::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--akzent)}
@@ -174,7 +179,8 @@ body.kopf-weg .thema-kopf{top:0}
 
 .mit-leiste{display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px;padding:8px 40px 100px 16px;max-width:1640px;transition:grid-template-columns .2s}
 .mit-leiste.zu{grid-template-columns:20px minmax(0,1fr)}
-.seitenleiste{--lt:88px;position:sticky;top:calc(var(--kopf) + var(--unter) + var(--lt));align-self:start;max-height:calc(100vh - var(--kopf) - var(--unter) - var(--lt) - 14px);overflow:auto;font-size:14.5px}
+.seitenleiste{--lt:88px;position:sticky;top:calc(var(--kopf) + var(--unter) + var(--lt));align-self:start;max-height:calc(100vh - var(--kopf) - var(--unter) - var(--lt) - 14px);overflow:auto;scrollbar-width:none;font-size:14.5px}
+.seitenleiste::-webkit-scrollbar{display:none}
 body.kopf-weg .seitenleiste{top:var(--lt);max-height:calc(100vh - var(--lt) - 14px)}
 .seitenleiste .eintrag{display:block;padding:6px 12px;border-radius:9px;color:var(--grau);text-decoration:none;font-weight:700;line-height:1.3}
 .seitenleiste .eintrag:hover{color:var(--tinte);background:var(--flaeche)}
@@ -379,7 +385,7 @@ a.pr-ver{color:var(--akzent);font-weight:700;text-decoration:none}a.pr-ver:hover
 #suchTreffer a.lp-tr .lk{flex:none;font-size:11px;font-weight:800;padding:2px 7px;border-radius:6px;background:var(--flaeche);color:var(--grau);align-self:flex-start;margin-top:2px}
 .baum{font-size:14px}
 .baum .st{font-size:11.5px;font-weight:800;color:var(--hell);letter-spacing:.06em;text-transform:uppercase;margin:14px 0 4px 12px}
-.baum .st:first-child{margin-top:0}
+.baum .st:first-child,.baum .aufklapp+.st{margin-top:0}
 
 /* ---------- Merkliste / Arbeitsblatt / Galerie ---------- */
 .galerie{columns:5 220px;column-gap:16px}

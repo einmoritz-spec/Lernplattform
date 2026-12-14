@@ -224,26 +224,28 @@ function rendere(b, c, nr) {
 const TEILBAR = new Set(["text", "linien", "lesetext", "sachaufgabe", "aufgabe", "kasten", "tabelle", "fehlertext", "schreibplan", "lueckentext", "dosendiktat"]);
 /* ganzes Dokument auf Seiten verteilen */
 function layout(doc, o = {}) {
-  const s = doc.s, { W, H } = masse(s), m = s.rand ?? 14;
+  const s = doc.s, m = s.rand ?? 14;
   // Lochrand: zusätzlicher Platz an der Heftkante; beidseitig wandert er auf geraden Seiten auf die Gegenseite
   const heft = s.loch ? Math.max(0, (s.heft ?? 25) - m) : 0, heftOben = s.lochSeite === "oben";
-  const cw = W - 2 * m - (heftOben ? 0 : heft);
+  // Hoch- oder Querformat je Abschnitt: ein Seitenumbruch kann das Format der folgenden Seiten festlegen
+  const geo = fmt => { const { W, H } = masse({ format: fmt }); return { fmt, W, H, cw: W - 2 * m - (heftOben ? 0 : heft), unten: H - m - (s.seitenzahl ? 4 : 0) - (heftOben ? heft : 0) }; };
+  const G0 = geo(s.format === "quer" ? "quer" : "hoch"), { W, H, cw, unten } = G0;
   const c0 = ctxBasis(doc, o.loes);
   const k = kopf(doc, cw);
-  const unten = H - m - (s.seitenzahl ? 4 : 0) - (heftOben ? heft : 0);
   // Zeilen bilden
-  const zeilen = []; let zeile = null, summe = 0, nr = 0;
+  const zeilen = []; let zeile = null, summe = 0, nr = 0, G = G0;
   for (const b of doc.bs) {
     const def = B[b.typ]; if (!def) continue;
-    if (def.umbruch) { zeilen.push({ umbruch: true, b }); zeile = null; continue; }
+    if (def.umbruch) { if (b.fmt === "hoch" || b.fmt === "quer") G = geo(b.fmt); zeilen.push({ umbruch: true, b, G }); zeile = null; continue; }
     const f = bruch(b);
-    if (!zeile || summe + f > 1.001 || f > .999 || b.nz) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
+    if (!zeile || summe + f > 1.001 || f > .999 || b.nz) { zeile = { teile: [], G }; zeilen.push(zeile); summe = 0; }
     zeile.teile.push({ b, f }); summe += f;
     if (f > .999) zeile = null;
   }
   // rendern
   for (const z of zeilen) {
     if (z.umbruch) continue;
+    const cw = z.G.cw;
     // Position der Zeile (links, mittig, rechts) nach dem ersten Baustein
     const belegt = z.teile.reduce((a, t) => a + t.f * (cw + ABSTAND), 0) - ABSTAND, frei = Math.max(0, cw - belegt), pos = z.teile[0].b.pos;
     let xx = pos === "mitte" ? frei / 2 : pos === "rechts" ? frei : 0;
@@ -269,13 +271,14 @@ function layout(doc, o = {}) {
   }
   // verteilen
   const seiten = [];
-  const neueSeite = () => { const p = { stuecke: [], nr: seiten.length }; seiten.push(p); return p; };
-  let seite = neueSeite();
+  const neueSeite = (g = seite?.G || G0, sek = seite?.sek ?? null) => { const p = { stuecke: [], nr: seiten.length, sek, G: g, fmt: g.fmt, W: g.W, H: g.H, cw: g.cw, unten: g.unten }; seiten.push(p); return p; };
+  let seite; seite = neueSeite(G0);
   const oben = i => m + (i === 0 && k.h ? k.h + 5 : 0);
   let y = oben(0);
-  const setze = (t, off, h) => seite.stuecke.push({ b: t.b, x: m + t.x, y, w: t.w, off, h, ganz: t.r.h, r: t.r, nr: t.nr });
+  const setze = (t, off, h) => seite.stuecke.push({ b: t.b, x: m + t.x, y, w: t.w, off, h, ganz: t.r.h, r: t.r, nr: t.nr, sp: seite });
   for (const z of zeilen) {
-    if (z.umbruch) { seite.stuecke.push({ b: z.b, x: m, y, w: cw, off: 0, h: 0, ganz: 0, r: { svg: "" }, umbruch: true }); seite = neueSeite(); y = oben(seite.nr); continue; }
+    if (z.umbruch) { seite.stuecke.push({ b: z.b, x: m, y, w: seite.cw, off: 0, h: 0, ganz: 0, r: { svg: "" }, umbruch: true }); seite = neueSeite(z.G, z.b.id); y = oben(seite.nr); continue; }
+    const unten = seite.unten;
     if (z.h === 0 && z.teile.every(t => !t.r.h)) { z.teile.forEach(t => setze(t, 0, 0)); continue; }
     if (y + z.h <= unten + .01) { z.teile.forEach(t => setze(t, 0, t.r.h)); y += z.h + ABSTAND; continue; }
     // Zusammenhängende Bausteine (Tafeln, Tabellen-Grafiken, Rätsel …) nie über eine Seite teilen: lieber auf der nächsten Seite beginnen.
@@ -312,7 +315,8 @@ function layout(doc, o = {}) {
 }
 
 /* SVG einer Seite */
-function seiteSvg(L, p, doc, o = {}) {
+function seiteSvg(L0, p, doc, o = {}) {
+  const L = { ...L0, W: p.W || L0.W, H: p.H || L0.H, cw: p.cw || L0.cw };
   let svg = "", defs = "";
   if (p.nr === 0 && L.kopf.h) svg += `<g transform="translate(${L.m + (p.dx || 0)} ${L.m + (p.dy || 0)})">${L.kopf.svg}</g>`;
   p.stuecke.forEach((st, i) => {
