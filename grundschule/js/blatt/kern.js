@@ -132,8 +132,8 @@ const BINDE = [
 function binde(t) {
   if (!t || t.length < 3) return t;
   for (const [re, z] of BINDE) t = t.replace(re, z);
-  // kein einzelnes kurzes Wort allein in der letzten Zeile (Absatz mit mindestens 6 Wörtern)
-  return t.split("\n").map(a => { const ws = a.trim().split(/ +/); if (ws.length < 6) return a; const i = a.lastIndexOf(" "), last = a.slice(i + 1); return i > 0 && last.replace(/[^\p{L}\d]/gu, "").length <= 6 ? a.slice(0, i) + "\u00a0" + last : a; }).join("\n");
+  // kein einzelnes Wort allein in der letzten Zeile (Absatz mit mindestens 5 Wörtern)
+  return t.split("\n").map(a => { const ws = a.trim().split(/ +/); if (ws.length < 5) return a; const i = a.lastIndexOf(" "), last = a.slice(i + 1); return i > 0 && last.replace(/[^\p{L}\d]/gu, "").length <= 9 ? a.slice(0, i) + "\u00a0" + last : a; }).join("\n");
 }
 /* ---------- Umbruch nach Sinneinheiten ---------- */
 // nach diesen Wörtern nicht umbrechen: sie gehören zum folgenden Wort (Artikel, Präpositionen, Begleiter)
