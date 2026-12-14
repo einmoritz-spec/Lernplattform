@@ -516,8 +516,8 @@ function auswahlFelder() {
     let sv = ""; if (st) try { const { tx, ...rest } = b; sv = AB.rendere({ ...rest, id: "teiltest2" }, AB.ctxBaustein(AB.ctxBasis(doc), b, st.w), 1).svg; } catch { }
     const m = sv.match(/data-teile-r="(\d+)" data-teile-s="(\d+)"/);
     if (m) {
-      const o = [["teil", "Jedes Teil"], ...(+m[1] > 1 ? [["reihe", "Jede Reihe"]] : []), ...(+m[2] > 1 ? [["spalte", "Jede Spalte"]] : [])];
-      if (o.length > 1) hinten.push({ t: "wahl", k: "teileArt", l: "Buchstaben für", o, std: b.typ === "paeckchen" ? "spalte" : "teil" });
+      const o = [["teil", "Teil"], ...(+m[1] > 1 ? [["reihe", "Reihe"]] : []), ...(+m[2] > 1 ? [["spalte", "Spalte"]] : [])];
+      if (o.length > 1) hinten.push({ t: "wahl", k: "teileArt", l: "Buchstabe je", kompakt: true, reihe: true, o, std: b.typ === "paeckchen" ? "spalte" : "teil" });
     }
   }
   // Bausteine mit Schreiblinien, aber ohne eigenes Lineatur-Feld: Feld ergänzen
@@ -1418,7 +1418,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
         const breite = f.o.reduce((a, o) => a + o[1].length * 7 + 18, 0);
         if (kompakt ? f.o.length <= 5 && breite <= 250 && lang <= 9 : f.o.length <= SEG_MAX && lang <= 17) {
           const sp = kompakt || breite <= 262 ? 0 : lang > 10 || f.o.length === 4 ? 2 : 3;
-          return `<div class="ab-f">${lab}<div class="ab-seg${sp ? " raster" : ""}" ${sp ? `style="--sp:${sp}"` : ""} data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n]) => `<button data-v="${esc(v)}" class="${akt === String(v) ? "an" : ""}">${esc(n)}</button>`).join("")}</div></div>`;
+          return `<div class="ab-f${f.reihe ? " reihe" : ""}">${lab}<div class="ab-seg${sp ? " raster" : ""}" ${sp ? `style="--sp:${sp}"` : ""} data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n]) => `<button data-v="${esc(v)}" class="${akt === String(v) ? "an" : ""}">${esc(n)}</button>`).join("")}</div></div>`;
         }
         const wid = (WAHL.set(++wahlNr, f), wahlNr), n = f.o.find(o => String(o[0]) === akt)?.[1] ?? "–";
         return `<div class="ab-f">${lab}<button class="ab-katwahl" id="${id}" data-wahl="${wid}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.gen ? "data-gen" : ""}><span>${esc(n)}</span>${IC.pfeil}</button></div>`;
