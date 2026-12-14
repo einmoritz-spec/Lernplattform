@@ -1341,7 +1341,6 @@ body.ab-dunkel .ab-bro-stern{background:rgba(40,40,40,.9)}
 @media screen{body.ab-dunkel .ab-inline-ce,body.ab-dunkel .ab-elinline span,body.ab-dunkel .ab-grinline div{filter:invert(1) hue-rotate(180deg) contrast(.78) brightness(1.36)}}
 
 /* Material: lange Blattnamen – eine Spalte */
-.ab-bib .ab-fach[data-fach="material"] .ab-ber>.ab-kat-inhalt{grid-template-columns:1fr}
 /* Klassenstufe hinter dem Bausteinnamen: klein, grau, unaufdringlich */
 .ab-kl{font-size:.78em;font-weight:500;color:var(--hell);white-space:nowrap;letter-spacing:.01em}
 
@@ -1369,16 +1368,19 @@ body.ab-dunkel .ab-bro-stern{background:rgba(40,40,40,.9)}
 .ab-satz-kopf{display:flex;align-items:center;gap:10px;padding:12px 12px 12px 18px;border-bottom:1px solid var(--linie);flex-wrap:wrap}
 .ab-satz-ic{width:30px;height:30px;border-radius:8px;background:var(--akzent-hell);color:var(--akzent);display:grid;place-items:center;flex:none}
 .ab-satz-ic svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
-.ab-satz-kopf>b{flex:1;font-size:16.5px;min-width:120px}
+.ab-satz-titel{flex:1;min-width:120px;display:flex;flex-direction:column;line-height:1.2}
+.ab-satz-titel b{font-size:16.5px}
+.ab-satz-titel small{font-size:12px;color:var(--grau);font-weight:600;margin-top:1px}
 .ab-satz-opt{display:flex;gap:8px;flex-wrap:wrap}
 .ab-satz-opt .ab-seg.klein button{font-size:12.5px;padding:0 10px}
-.ab-satz-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px;padding:16px 18px 18px;overflow:auto;align-items:start}
+.ab-satz-inhalt{overflow:auto;padding:6px 18px 18px;min-height:120px}
+.ab-satz-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px;padding-top:10px;align-items:start}
 .ab-satz-k{position:relative;display:flex;flex-direction:column;gap:3px;padding:8px 8px 10px;border-radius:12px;text-align:left;background:none;border:2px solid transparent;cursor:pointer;transition:background .12s,border-color .12s}
 .ab-satz-k:hover{background:var(--flaeche)}
 .ab-satz-k.an{border-color:var(--akzent);background:var(--akzent-hell)}
 .ab-satz-bild{display:block;width:100%;border-radius:6px;overflow:hidden;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.14);margin-bottom:5px}
 .ab-satz-bild img{display:block;width:100%;height:100%;object-fit:contain}
-.ab-satz-k:not(.an) .ab-satz-bild{opacity:.55;filter:saturate(.6)}
+.ab-satz.vorwahl .ab-satz-k:not(.an) .ab-satz-bild{opacity:.55;filter:saturate(.6)}
 .ab-satz-k b{font-size:13px;line-height:1.25}
 .ab-satz-k small{font-size:11.5px;line-height:1.3;color:var(--grau)}
 .ab-satz-haken{position:absolute;top:2px;right:2px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--karte,#fff);border:2px solid var(--linie);box-shadow:0 1px 3px rgba(0,0,0,.15)}
@@ -1391,4 +1393,50 @@ body.ab-dunkel .ab-bro-stern{background:rgba(40,40,40,.9)}
 .ab-satz-fuss .knopf.haupt{height:36px;padding:0 16px;background:var(--akzent);color:#fff}
 .ab-satz-fuss .knopf.haupt svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2}
 .ab-satz-fuss .knopf.haupt:disabled{opacity:.45;cursor:default}
-@media (max-width:600px){.ab-satz-bg{padding:10px}.ab-satz-raster{grid-template-columns:repeat(2,1fr);gap:10px;padding:12px}}
+@media (max-width:600px){.ab-satz-bg{padding:10px}.ab-satz-raster{grid-template-columns:repeat(2,1fr);gap:10px}}
+
+/* Fertiges Material in der Bausteinliste: Sätze und Sammlungen über die ganze Breite */
+.ab-bib .ab-ber>.ab-kat-kopf em{font-style:normal}
+.ab-bib-liste .ab-satz-el,.ab-bib-liste .ab-mat-el,.ab-bib-liste .ab-smg{grid-column:1/-1}
+.ab-bib-liste .ab-smg{cursor:pointer!important;align-items:center;margin-top:5px;padding:7px 9px 7px 10px;border:1px solid var(--linie);border-radius:10px;background:var(--karte)}
+.ab-bib-liste .ab-smg:hover{border-color:var(--akzent);box-shadow:none}
+.ab-bib-liste .ab-smg+.ab-smg{margin-top:4px}
+.ab-smg .ab-bib-name{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.ab-smg .ab-bib-name b{font-weight:700}
+.ab-smg-th{font-size:11.5px;font-weight:500;color:var(--grau);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ab-smg:hover .ab-satz-n,.ab-satz-n.treffer{background:var(--akzent-hell);color:var(--akzent)}
+.ab-satz-n{white-space:nowrap;font-style:normal}
+/* Auswahl-Pop-up: große Sammlungen, Filterzeile, Gruppen, Marken */
+.ab-satz.gross{width:min(1060px,100%);height:calc(100vh - 48px)}
+.ab-satz.gross .ab-satz-inhalt{flex:1}
+.ab-satz-suche{width:210px;flex:none}
+.ab-satz-filter{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;padding:10px 18px 4px}
+.ab-satz-filter[hidden]{display:none}
+.ab-satz-filter>:first-child{flex:1;min-width:0}
+.ab-satz-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ab-satz-chips button{height:28px;padding:0 11px;border-radius:14px;border:1px solid var(--linie);background:none;font-size:12.5px;font-weight:600;color:var(--grau);white-space:nowrap}
+.ab-satz-chips button:hover{color:var(--tinte);border-color:var(--hell)}
+.ab-satz-chips button.an{background:var(--akzent-hell);border-color:transparent;color:var(--akzent)}
+.ab-satz-filter .ab-seg.klein button{font-size:12.5px;padding:0 10px}
+.ab-satz-inhalt h3{display:flex;align-items:baseline;gap:7px;margin:18px 0 0;font-size:13.5px;font-weight:800}
+.ab-satz-inhalt h3:first-child{margin-top:10px}
+.ab-satz-inhalt h3 span{font-size:11.5px;font-weight:600;color:var(--hell)}
+.ab-satz-bild.vs{aspect-ratio:3/2;padding:6px 6px 0}
+.ab-satz-bild.vs svg{width:100%;height:100%;display:block}
+.ab-satz-bild.vs text{stroke:none}
+.ab-satz-tag{display:inline-block;margin-right:5px;padding:1px 6px;border-radius:5px;font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.02em;vertical-align:1px;background:var(--flaeche);color:var(--grau)}
+.ab-satz-tag.wissen{background:var(--akzent-hell);color:var(--akzent)}
+.ab-satz-tag.test{background:#fdf0d5;color:#9a6700}
+.ab-satz-tag.lösung{background:#e3f4e8;color:#1f7a3d}
+body.ab-dunkel .ab-satz-tag.test{background:#4a3c17;color:#f0c75e}
+body.ab-dunkel .ab-satz-tag.lösung{background:#1f3d2a;color:#7fd39a}
+body.ab-dunkel .ab-satz-bild.vs{background:#262626}
+body.ab-dunkel .ab-satz-bild.vs svg{filter:invert(1) hue-rotate(180deg) contrast(.78) brightness(1.36)}
+/* Baustein-Browser: Karten für Sätze und Sammlungen */
+.ab-bro-karte.stapel{cursor:pointer}
+.ab-bro-karte b>span{flex:1;min-width:0}
+.ab-bro-karte b small.th{display:block;font-size:11px;font-weight:500;color:var(--grau);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ab-bro-karte b .ab-satz-n{font-weight:700}
+@media (max-width:600px){.ab-satz.gross{height:calc(100vh - 20px)}.ab-satz-suche{width:100%;order:5}.ab-satz-inhalt{padding:4px 12px 12px}.ab-satz-filter{padding:8px 12px 2px}}
+.ab-satz-k.zeile{grid-column-start:1}
+@media (max-width:600px){.ab-satz-filter>:first-child{flex-basis:100%}}

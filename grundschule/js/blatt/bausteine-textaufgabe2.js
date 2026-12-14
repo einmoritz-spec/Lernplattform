@@ -13,7 +13,7 @@ const nummer = (n, size, fam) => S.kreis(3.2, size * .35 + .8, 3.2, { d: .4 }) +
 
 /* ---------- Wissen-Karte ---------- */
 baustein("wissen", {
-  name: "Wissen-Karte (Textaufgaben)", klasse: "4", kat: "mathe", ic: "M5 4h14v16H5zM8 8h8M8 11h8M8 14h5",
+  name: "Wissen-Karte (Textaufgaben)", klasse: "4", kat: "mathe", nurSammlung: true, ic: "M5 4h14v16H5zM8 8h8M8 11h8M8 14h5",
   such: "wissen karte merkkasten regel lösungshilfe textaufgabe duden beispiel rechenweg kapitänsaufgabe zahlenrätsel pfeilbild bruchteile",
   neu: () => ({ karte: "w01", regel: true, beispiel: true, rechnung: true }),
   f: [
@@ -57,7 +57,7 @@ baustein("wissen", {
 
 /* ---------- Bist du fit? ---------- */
 baustein("fit", {
-  name: "Bist du fit? (Textaufgaben-Test)", klasse: "4", kat: "mathe", ic: "M5 4h14v16H5zM8 9l2 2 3-4M8 15h8",
+  name: "Bist du fit? (Textaufgaben-Test)", klasse: "4", kat: "mathe", nurSammlung: true, ic: "M5 4h14v16H5zM8 9l2 2 3-4M8 15h8",
   such: "bist du fit test testen überprüfen textaufgabe duden fragen ankreuzen unterstreichen überschlag antwortsatz kapitel",
   neu: () => ({ test: "f1", text: true, rechenfelder: true }),
   f: [

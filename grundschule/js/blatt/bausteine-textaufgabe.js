@@ -86,7 +86,7 @@ const pfeilbild = (art, w, o) => art === "strahl" ? strahl(w, o) : kette(w, o);
 AB.taPfeil = pfeilbild;
 
 baustein("textaufgabe", {
-  name: "Textaufgabe", klasse: "4", kat: "mathe", nummer: true, ic: "M5 4h14v16H5zM8 8h8M8 11h8M8 14h4M13 16h3",
+  name: "Textaufgabe", klasse: "4", kat: "mathe", nummer: true, liste: { name: "Eigene Textaufgabe", vor: { aufgabe: "eigen" } }, ic: "M5 4h14v16H5zM8 8h8M8 11h8M8 14h4M13 16h3",
   such: "textaufgabe textaufgaben sachaufgabe sachaufgaben duden rechnung antwort antwortsatz überschlag pfeilbild kapitänsaufgabe geld längen gewichte rauminhalte zeit abschlusstest",
   neu: () => ({ lin: klassenLin(), aufgabe: "s06-1", rechnen: "auto", hoehe: 0, kaesten: 0, umkehr: true, neben: "auto", bild: true, antwort: true, nr: "" }),
   f: [

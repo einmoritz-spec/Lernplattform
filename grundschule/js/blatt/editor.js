@@ -326,6 +326,7 @@ function platzPicker() {
     const kk = e.target.closest(".ab-kat-kopf"); if (kk) { katKlapp(kk.closest(".ab-kat")); return; }
     const el = e.target.closest(".ab-bib-el"); if (!el) return;
     if (el.dataset.sympop) { zu(false); symbolWahl(null); return; }
+    if (el.dataset.samml || el.dataset.satz) { zu(false); sammlungOeffnen(el, inp.value); return; }
     zu(false); einfuegen(ausInfo({ neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, vor: el.dataset.vor }));
   };
   if (!beruehrung()) inp.focus({ preventScroll: true });
@@ -727,7 +728,8 @@ function panelZeigen() {
     const vis = inhalt.filter(sicht), offen = panelMehr.has(d.typ);
     const viele = vis.length > 8, vorn = viele ? vis.slice(0, 6) : vis, hintenF = viele ? vis.slice(6) : [];
     const hw = hinweiseVon(d), abw = abweichungen(d), gr = Math.round((s.groesse || 15) * (d.fs || 1) * 2) / 2;
-    const kat = KAT.find(x => x[0] === def.kat)?.[1] || "";
+    const mo = d.typ === "material" && AB.materialSatz?.(d.blatt)?.ort, FACHNAME = { mathe: "Mathematik", deutsch: "Deutsch", sache: "Sachunterricht", bewertung: "Bewertung" };
+    const kat = mo ? [FACHNAME[mo.fach], mo.ta ? "Textaufgaben" : mo.bereich].filter(Boolean).join(" · ") || "Kopiervorlage" : KAT.find(x => x[0] === def.kat)?.[1] || "";
     const hatW = kannWuerfeln(d);
     h = eigKopf(`<svg viewBox="0 0 24 24"><path d="${def.ic || "M5 5h14v14H5z"}"/></svg>`, def.name, kat)
       + `<div class="ab-eig-inhalt">`
@@ -940,15 +942,16 @@ let bbZ = lsGet("abBausteine", { aus: [], weg: [] });
 const bbSpeichern = () => lsSet("abBausteine", bbZ);
 const bbAus = t => bbZ.aus.includes(t) || bbZ.weg.includes(t);
 const bbWeg = t => bbZ.weg.includes(t);
+AB.bausteinAus = bbAus;
 function bbSetze(t, status) { // "an" | "aus" | "weg"
   bbZ.aus = bbZ.aus.filter(x => x !== t); bbZ.weg = bbZ.weg.filter(x => x !== t);
   if (status === "aus") bbZ.aus.push(t); else if (status === "weg") bbZ.weg.push(t);
-  bbSpeichern();
+  bbSpeichern(); AB.sammlungLeeren?.();
 }
 /* Rechtsklick auf einen Baustein in der Bibliothek: erst nur ausblenden */
 function bibMenue(ev, el) {
   const typ = el.dataset.typ; if (!typ || el.dataset.eigen || el.classList.contains("ab-schnell-el")) return;
-  const rec = recVon({ neu: typ, preset: el.dataset.preset, vor: el.dataset.vor, el }), einfach = !el.dataset.preset && !el.dataset.vor;
+  const rec = el.dataset.samml ? sammlRec(el.dataset.samml) : recVon({ neu: typ, preset: el.dataset.preset, vor: el.dataset.vor, el }), einfach = !el.dataset.preset && !el.dataset.vor;
   ev.preventDefault(); $(".ab-pop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-pop ab-kmenue";
   pop.innerHTML = `<div class="ab-km-liste">` + (rec ? `<button data-bm="fav">${svgP(RAIL_EXTRA.fav[1])}<span>${istFav(rec) ? "Aus Favoriten entfernen" : "Zu Favoriten"}</span></button>` : "") + (einfach ? `<button data-bm="aus">${IC.augeZu}<span>Ausblenden</span></button><button data-bm="verz">${IC.kategorie}<span>Baustein-Verzeichnis öffnen</span></button>` : "") + `</div>`;
@@ -977,7 +980,7 @@ function bausteineIn(h) {
   $("#abBbSuche", h).oninput = e => { bbQ = e.target.value; const pos = e.target.selectionStart; bausteineIn(h); const i = $("#abBbSuche", h); i.focus(); i.setSelectionRange(pos, pos); };
   h.onclick = e => {
     const f = e.target.closest("[data-bbf] button"); if (f) { bbF = f.dataset.v; return bausteineIn(h); }
-    if (e.target.closest("[data-bb-alle]")) { bbZ.aus = []; bbSpeichern(); return neu(); }
+    if (e.target.closest("[data-bb-alle]")) { bbZ.aus = []; bbSpeichern(); AB.sammlungLeeren?.(); return neu(); }
     const b = e.target.closest("[data-bb]"), t = e.target.closest(".ab-bbk")?.dataset.typ; if (!t) return;
     if (!b) return bbVorschau(t);
     if (b.dataset.bb === "weg" && !confirm(`„${B[t].name}“ endgültig löschen? Bereits benutzte Blätter bleiben unverändert.`)) return;
@@ -1036,9 +1039,9 @@ const UNTER = {
     ["Rechenformate", ["zahlenmauer", "rechendreieck", "zahlenhaus", "rechenquadrat", "malplushaus", "zauberdreieck", "zauberquadrat", "rechenschlange", "zahlengitter", "zahlenkette", "familie"]],
     ["Muster und Strukturen", ["muster", "ornament", "zuordnung"]],
     ["Raum und Form", ["punktfeld", "geobrett", "wuerfelbau", "wuerfelnetz", "ansichten", "wege", "koerper", "lage", "vergroessern"]],
-    ["Größen und Messen", ["uhr", "geld", "groessen", "messen", "ablesen", "kalender", "sachaufgabe"]],
+    ["Größen und Messen", ["uhr", "geld", "groessen", "messen", "ablesen", "kalender"]],
     ["Daten und Zufall", ["daten", "zufall", "kombinatorik"]],
-    ["Textaufgaben", ["textaufgabe", "fit", "wissen"]],
+    ["Sachrechnen", ["sachaufgabe", "textaufgabe"]],
   ],
   deutsch: [
     ["Lesen und Schreiben lernen", ["anlaut", "silben", "reime", "buchstabensalat"]],
@@ -1046,6 +1049,7 @@ const UNTER = {
     ["Texte schreiben", ["schreibplan", "bildergeschichte", "comic"]],
     ["Rechtschreiben", ["rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
     ["Sprache untersuchen", ["wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld", "nomen", "steigern", "konjugieren", "satzzeichen"]],
+    ["Sprechen und Zuhören", []],
   ],
 };
 function unterGruppen(k, ds) {
@@ -1076,6 +1080,7 @@ function varianten(d) {
   return n >= 3 ? { k: f.k, gruppen, n } : null;
 }
 function bibEl(d) {
+  if (d.liste) return `<button class="ab-bib-el" data-typ="${d.typ}" data-vor="${esc(JSON.stringify(d.liste.vor))}" data-such="${esc((d.liste.name + " " + d.name + " " + (d.such || "")).toLowerCase())}">${svgP(d.ic)}<span class="ab-bib-name">${esc(d.liste.name)}</span></button>`;
   const v = varianten(d); if (!v) return bibElNur(d);
   const id = "v:" + d.typ;
   const el = ([wert, name]) => `<button class="ab-bib-el ab-var-el" data-typ="${d.typ}" data-vor="${esc(JSON.stringify({ [v.k]: wert }))}" data-such="${esc((String(name) + " " + d.name).toLowerCase())}"><span class="ab-bib-name">${klName(String(name).replace(/<[^>]+>/g, ""))}</span></button>`;
@@ -1107,7 +1112,7 @@ const RAIL = {
   "f:schulgarten": ["SG", null, "M12 21v-9M12 12c0-4 3-7 8-7 0 5-3 7-8 7zM12 15c0-3-2-5-7-5 0 4 3 5 7 5"],
   quiz: ["Rätsel", null, "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.7M12 16.6v.4"],
   bewertung: ["Bewerten", null, "M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M11 6h9M11 12h9M11 18h9"],
-  material: ["Material", null, "M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"],
+  material: ["Klasse", null, "M4 20v-1a4 4 0 0 1 4-4h0a4 4 0 0 1 4 4v1M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM14 20v-1a4 4 0 0 0-1.2-2.8M15 15a4 4 0 0 1 5 4v1M16 11a3 3 0 1 0-1.5-5.6"],
   portal: ["Portal", null, "M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"],
 };
 const RAIL_EXTRA = {
@@ -1120,12 +1125,24 @@ let bibFach = lsGet("abBibFach", "mathe");
 const SCHNELL_TYPEN = ["ueberschrift", "text", "bild", "kasten", "tabelle", "linien", "linie", "umbruch"];
 /* Favoriten und Zuletzt: Einträge mit allem, was zum Einfügen und Anzeigen nötig ist */
 let bibFav = lsGet("abFav", []), bibZul = lsGet("abZuletzt", []);
-const recKey = r => [r.typ, r.preset || "", r.vor || ""].join("|");
-const recEl = r => `<button class="ab-bib-el" data-typ="${r.typ}"${r.preset ? ` data-preset="${esc(r.preset)}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""} data-such="${esc((r.name + klSuch(B[r.typ]?.klasse)).toLowerCase())}">${svgP(r.ic)}<span class="ab-bib-name">${klName(r.name, B[r.typ]?.klasse)}</span></button>`;
+const recKey = r => [r.typ, r.preset || "", r.vor || "", r.samml || ""].join("|");
+/* Einträge für fertiges Material: einzelnes Blatt bzw. Satz (mehrere Blätter) und Sammlung (eine Zeile, Auswahl im Pop-up) */
+const blattRec = e => ({ typ: "material", vor: JSON.stringify({ blatt: e.key }), name: e.ort?.name || e.name, kl: e.ort?.kl || "", ic: B.material?.ic, satz: e.seiten.length > 1 ? e.key : undefined, n: e.seiten.length,
+  such: (e.name + " " + e.seiten.map(x => x.label + " " + (x.sub || "")).join(" ") + " material kopiervorlage").toLowerCase() });
+const sammlRec = id => { const c = AB.sammlung?.(id), it = c?.ansichten[0].gruppen.flatMap(g => g.items), x = it?.find(y => y.typ === "textaufgabe") || it?.[0]; return c ? { typ: x.typ, vor: JSON.stringify(x.d), samml: id, name: c.name, kl: c.kl, unter: c.bereich, n: c.n, themen: c.themen, ic: B[x.typ]?.ic, such: c.such } : null; };
+const satzVon = r => r.satz || (r.typ === "material" && r.vor && !r.samml ? (() => { try { const d = JSON.parse(r.vor); return d.seite == null && AB.materialSatz?.(d.blatt)?.seiten.length > 1 ? d.blatt : ""; } catch { return ""; } })() : "");
+/* Knopf eines Eintrags in der Liste; mitOrt: bei Favoriten/Zuletzt den Bereich der Sammlung dazuschreiben */
+function recKnopf(r, mitOrt) {
+  const kl = r.kl || B[r.typ]?.klasse, satz = satzVon(r);
+  if (r.samml) return `<button class="ab-bib-el ab-smg" data-typ="${r.typ}" data-samml="${esc(r.samml)}" data-such="${esc((r.such || r.name) + klSuch(kl))}">${satzIc}<span class="ab-bib-name"><b>${klName(r.name, kl)}</b>${r.themen ? `<small class="ab-smg-th">${esc((mitOrt && r.unter ? r.unter + ": " : "") + r.themen)}</small>` : ""}</span><small class="ab-satz-n" data-n="${r.n}">${r.n}</small></button>`;
+  return `<button class="ab-bib-el${satz ? " ab-satz-el" : ""}${r.typ === "material" ? " ab-mat-el" : ""}" data-typ="${r.typ}"${r.preset ? ` data-preset="${esc(r.preset)}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""}${satz ? ` data-satz="${esc(satz)}"` : ""} data-such="${esc(((r.such || r.name) + klSuch(kl)).toLowerCase())}">${satz ? satzIc : svgP(r.ic)}<span class="ab-bib-name">${klName(r.name, kl)}</span>${satz && r.n ? `<small class="ab-satz-n">${r.n}</small>` : ""}</button>`;
+}
+const satzIc = `<svg viewBox="0 0 24 24"><path d="M8 3h11v14H8zM5 6v15h11"/></svg>`;
+const recEl = r => recKnopf(r, true);
 function recVon(info) {
   const typ = info.neu; if (!typ || !B[typ]) return null;
   if (info.preset) { const e = presetVon(info.preset); return e ? { typ, preset: info.preset, name: e.name, ic: e.ic || B[typ].ic } : null; }
-  const txt = info.el?.textContent.trim();
+  const txt = (info.el?.querySelector?.(".ab-bib-name") || info.el)?.textContent.trim();
   return { typ, vor: info.vor || undefined, name: info.vor ? `${B[typ].name}: ${txt || ""}`.replace(/: $/, "") : B[typ].name, ic: B[typ].ic };
 }
 const istFav = r => bibFav.some(x => recKey(x) === recKey(r));
@@ -1135,7 +1152,7 @@ function favUmschalten(r) {
 }
 function zuletztMerken(info) {
   if (info.eigen || SCHNELL_TYPEN.includes(info.neu)) return;
-  const r = recVon(info); if (!r) return;
+  const r = info.rec || recVon(info); if (!r) return;
   bibZul = [r, ...bibZul.filter(x => recKey(x) !== recKey(r))].slice(0, 14); lsSet("abZuletzt", bibZul);
   setTimeout(bibExtraNeu);
 }
@@ -1154,38 +1171,40 @@ function bibDaten() {
   const eg = ABSpeicher.eigene("baustein");
   if (eg.length) out.push({ key: "eigene", name: "Meine Bausteine", eigene: eg, bereiche: [] });
   for (const [k, n] of KAT) {
-    const ds = Object.values(B).filter(d => d.kat === k && !d.versteckt && !bbAus(d.typ));
+    const ds = Object.values(B).filter(d => d.kat === k && !d.versteckt && !d.nurSammlung && !bbAus(d.typ));
     const gr = unterGruppen(k, ds);
-    if (k === "material" && AB.materialBereiche && ds.some(d => d.typ === "material")) {
-      const ic = B.material.ic, rest = ds.filter(d => d.typ !== "material");
-      const bereiche = AB.materialBereiche().map(([bn, el]) => ({ name: bn, id: "material/" + bn,
-        recs: el.map(e => ({ typ: "material", vor: JSON.stringify({ blatt: e.key }), name: e.name, ic, satz: e.seiten.length > 1 ? e.key : undefined, n: e.seiten.length,
-          such: (e.name + " " + e.seiten.map(x => x.label + " " + (x.sub || "")).join(" ") + " " + bn + " material").toLowerCase() })) }));
-      if (rest.length) bereiche.push({ name: "Weitere", id: "material/weitere", ds: rest });
-      out.push({ key: k, name: n, bereiche }); continue;
-    }
     const bereiche = gr ? gr.map(([gn, el]) => ({ name: gn, id: k + "/" + gn, ds: el })) : ds.length ? [{ name: "", id: k, ds }] : [];
     if (k === "sache" && tf.get(SACHE_FACH)) bereiche.push(...thBer(SACHE_FACH, tf.get(SACHE_FACH)));
+    // fertiges Material (Sammlungen, Kopiervorlagen) in seinen Bereich; fehlt der Bereich, an der Stelle aus UNTER bzw. am Ende anlegen
+    const reihe = (UNTER[k] || []).map(u => u[0]);
+    for (const x of AB.bibExtra ? AB.bibExtra(k) : []) {
+      let b = bereiche.find(y => y.name === x.bereich);
+      if (!b) {
+        b = { name: x.bereich, id: k + "/" + x.bereich, ds: [], kl: x.kl };
+        const i = reihe.indexOf(x.bereich), vor = i < 0 ? -1 : bereiche.findIndex(y => reihe.indexOf(y.name) > i || reihe.indexOf(y.name) < 0);
+        vor < 0 ? bereiche.push(b) : bereiche.splice(vor, 0, b);
+      }
+      b.extra = x.zeilen.map(z => z.art === "sammlung" ? sammlRec(z.id) : blattRec(z.e)).filter(Boolean).map(r => b.kl && r.kl === b.kl ? { ...r, kl: "" } : r);
+    }
     if (bereiche.length) out.push({ key: k, name: n, bereiche });
     if (k === "sache") for (const [fk, f] of tf) if (fk !== SACHE_FACH) out.push({ key: "f:" + fk, name: f.name, bereiche: thBer(fk, f) });
   }
-  out.forEach(f => f.n = f.eigene ? f.eigene.length : f.bereiche.reduce((a, b) => a + (b.ds || b.recs).length, 0));
+  out.forEach(f => f.n = f.eigene ? f.eigene.length : f.bereiche.reduce((a, b) => a + berN(b), 0));
   return out;
 }
-const berEls = b => b.ds ? b.ds.map(bibEl).join("") : b.recs.map(r => `<button class="ab-bib-el${r.satz ? " ab-satz-el" : ""}" data-typ="${r.typ}"${r.preset ? ` data-preset="${r.preset}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""}${r.satz ? ` data-satz="${esc(r.satz)}"` : ""} data-such="${esc(r.such + klSuch(B[r.typ]?.klasse))}">${r.satz ? satzIc : svgP(r.ic)}<span class="ab-bib-name">${klName(r.name, B[r.typ]?.klasse)}</span>${r.satz ? `<small class="ab-satz-n">${r.n}</small>` : ""}</button>`).join("");
-/* Satz zusammengehöriger Blätter: Stapel-Symbol, Klick öffnet die Auswahl */
-const satzIc = `<svg viewBox="0 0 24 24"><path d="M8 3h11v14H8zM5 6v15h11"/></svg>`;
+const berN = b => (b.ds || b.recs).length + (b.extra?.length || 0);
+const berEls = b => (b.ds ? b.ds.map(bibEl).join("") : b.recs.map(r => recKnopf(r)).join("")) + (b.extra || []).map(r => recKnopf(r)).join("");
 function fachHtml(f) {
   let inhalt;
   if (f.eigene) inhalt = `<div class="ab-ber-flat">${f.eigene.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}">${svgP(B[e.typ]?.ic)}<span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div>`;
   else inhalt = f.bereiche.map(b => b.name
-    ? `<div class="ab-kat ab-unterkat ab-ber" data-kat="${esc(b.id)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(b.name)}<span>${(b.ds || b.recs).length}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
+    ? `<div class="ab-kat ab-unterkat ab-ber" data-kat="${esc(b.id)}"><button class="ab-kat-kopf">${IC.pfeil}<em>${klName(b.name, b.kl)}</em><span>${berN(b)}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
     : `<div class="ab-ber-flat">${berEls(b)}</div>`).join("");
   return `<div class="ab-kat ab-fach${f.key === bibFach ? " an" : ""}" data-kat="${esc(f.key)}" data-fach="${esc(f.key)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(f.name)}<span>${f.n}</span></button><div class="ab-kat-inhalt ab-fach-inhalt">${inhalt}</div></div>`;
 }
 function bibElAn(wurzel) {
-  $$(".ab-bib-el[data-satz]", wurzel).forEach(el => { el.onclick = ev => { ev.stopPropagation(); satzPopup(el.dataset.satz); }; el.oncontextmenu = ev => bibMenue(ev, el); });
-  $$(".ab-bib-el:not([data-sympop]):not([data-satz])", wurzel).forEach(el => { el.onpointerdown = ev => { if (ev.button === 0) ziehStart(ev, { neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, vor: el.dataset.vor, el }); }; el.oncontextmenu = ev => bibMenue(ev, el); });
+  $$(".ab-bib-el[data-satz], .ab-bib-el[data-samml]", wurzel).forEach(el => { el.onclick = ev => { ev.stopPropagation(); sammlungOeffnen(el); }; el.oncontextmenu = ev => bibMenue(ev, el); });
+  $$(".ab-bib-el:not([data-sympop]):not([data-satz]):not([data-samml])", wurzel).forEach(el => { el.onpointerdown = ev => { if (ev.button === 0) ziehStart(ev, { neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, vor: el.dataset.vor, el }); }; el.oncontextmenu = ev => bibMenue(ev, el); });
 }
 function fachWaehlen(k) {
   if (!istSchmal() && !bibZu && k === bibFach) { bibUmschalten(false); return; }
@@ -1212,6 +1231,7 @@ function baueBib() {
     const q = e.target.value.trim().toLowerCase();
     liste.classList.toggle("sucht", !!q);
     $$(".ab-bib-el", liste).forEach(el => el.hidden = q && !el.dataset.such.includes(q));
+    $$(".ab-smg", liste).forEach(el => { const n = q ? AB.sammlungTreffer(el.dataset.samml, q) : 0, z = el.querySelector(".ab-satz-n"); if (q) el.hidden = !n && !el.dataset.such.includes(q); z.textContent = n ? n + " Treffer" : z.dataset.n; z.classList.toggle("treffer", !!n); });
     $$(".ab-bib-eigen", liste).forEach(w => w.hidden = w.firstElementChild.hidden);
     $$(".ab-kat", liste).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-bib-el:not([hidden])", k).length; });
     $$(".ab-ber-flat", liste).forEach(f => f.hidden = q && !$$(".ab-bib-el:not([hidden])", f).length);
@@ -1232,44 +1252,90 @@ function baueBib() {
   bibElAn(bib);
 }
 
-/* ---------- Satz-Auswahl: welche Blätter eines Satzes (Reflexionskarten, Repräsentationswechsel …) aufs Blatt kommen ---------- */
-function satzPopup(key) {
-  const e = AB.materialSatz?.(key); if (!e) return;
+/* ---------- Auswahl-Pop-up für fertiges Material ----------
+   Satz (zusammengehörige Blätter, z. B. Reflexionskarten): alle vorgewählt.
+   Sammlung (Textaufgaben, Kopiervorlagen eines Bereichs): Gruppen als Chips, Suche, Mehrfachauswahl. */
+const satzCfg = key => { const e = AB.materialSatz?.(key); return e ? { id: "satz:" + key, name: e.ort?.name || e.name, bereich: "", kl: e.ort?.kl || "", quelle: e.ort?.quelle || "", ref: e.ref, vorwahl: true, zul: blattRec(e),
+  ansichten: [{ name: "", gruppen: [{ name: "", items: e.seiten.map((x, i) => ({ id: x.id, name: x.label, sub: x.sub || "", typ: "material", d: { blatt: key, seite: i, seiteVon: key }, r: x.r, such: (x.label + " " + (x.sub || "")).toLowerCase() })) }] }] } : null; };
+function sammlungOeffnen(el, q) {
+  const s = $("#abBibSuche"), frage = (q ?? (el.closest("#abBib .ab-bib-liste") ? s?.value : "") ?? "").trim();
+  if (el.dataset.samml) { const c = AB.sammlung(el.dataset.samml); if (c) sammlungPopup({ ...c, zul: sammlRec(c.id) }, { q: frage && AB.sammlungTreffer(c.id, frage.toLowerCase()) ? frage : "" }); }
+  else { const c = satzCfg(el.dataset.satz); if (c) sammlungPopup(c); }
+}
+function sammlungPopup(cfg, o = {}) {
   $(".ab-satz-bg")?.remove();
+  const w = AB.masse(doc?.s || {}).W - 2 * (doc?.s?.rand ?? 14);
   let rv = lsGet("abRefVar", "1"), rf = lsGet("abRefFarbe", "beige");
-  const gew = new Set(e.seiten.map((_, i) => i));
+  let ans = 0, chip = "", kl = "", q = (o.q || "").trim().toLowerCase();
+  if (q) ans = Math.max(0, cfg.ansichten.findIndex(a => a.gruppen.some(g => g.items.some(x => (x.such + " " + g.name.toLowerCase()).includes(q)))));
+  const alleItems = () => cfg.ansichten.flatMap(a => a.gruppen.flatMap(g => g.items));
+  const gew = new Set(cfg.vorwahl ? alleItems().map(x => x.id) : []);
+  const kls = [...new Set(cfg.ansichten.flatMap(a => a.gruppen.map(g => g.kl).filter(Boolean)))].sort();
+  if (kls.length > 1 && kls.includes(String(doc?.s?.klasse || ""))) kl = String(doc.s.klasse);
+  const viele = alleItems().length > 8;
   const ov = document.createElement("div"); ov.className = "ab-satz-bg";
-  const seg = (k, opts, akt) => `<div class="ab-seg klein" data-sk="${k}">${opts.map(([v, n]) => `<button data-v="${v}" class="${akt === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
-  const kachel = (s, i) => `<button class="ab-satz-k${gew.has(i) ? " an" : ""}" data-i="${i}"><span class="ab-satz-bild" style="aspect-ratio:1/${s.r}"><img src="${AB.materialBild(AB.materialBlatt(e, i, rv, rf))}" alt="" loading="lazy" draggable="false"></span><i class="ab-satz-haken"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>${esc(s.label)}</b>${s.sub ? `<small>${esc(s.sub)}</small>` : ""}</button>`;
-  const zeige = () => {
-    const n = gew.size, alle = n === e.seiten.length;
-    ov.innerHTML = `<div class="ab-satz" role="dialog" aria-label="${esc(e.name)}">
-      <div class="ab-satz-kopf"><span class="ab-satz-ic">${satzIc}</span><b>${esc(e.name)}</b>${e.ref ? `<div class="ab-satz-opt">${seg("rv", [["1", "Variante 1"], ["2", "Variante 2"]], rv)}${seg("rf", [["beige", "Beige"], ["blau", "Blau"]], rf)}</div>` : ""}<button class="ab-ik" data-sa="zu" data-tip="Schließen (Esc)">${IC.zu}</button></div>
-      <div class="ab-satz-raster">${e.seiten.map(kachel).join("")}</div>
-      <div class="ab-satz-fuss"><button class="ab-satz-alle" data-sa="alle">${alle ? "Keine auswählen" : "Alle auswählen"}</button><span></span>
-        <button class="knopf haupt" data-sa="ein" ${n ? "" : "disabled"}>${IC.plus}${n === 1 ? "1 Blatt einfügen" : n + " Blätter einfügen"}</button></div></div>`;
+  const seg = (k, opts, akt) => `<div class="ab-seg klein" data-sk="${k}">${opts.map(([v, n]) => `<button data-v="${esc(v)}" class="${akt === v ? "an" : ""}">${esc(n)}</button>`).join("")}</div>`;
+  const unter = [cfg.bereich, cfg.kl ? "Kl. " + cfg.kl : "", cfg.quelle].filter(Boolean).join(" · ");
+  ov.innerHTML = `<div class="ab-satz${viele ? " gross" : ""}${cfg.vorwahl ? " vorwahl" : ""}" role="dialog" aria-label="${esc(cfg.name)}">
+    <div class="ab-satz-kopf"><span class="ab-satz-ic">${satzIc}</span><div class="ab-satz-titel"><b>${esc(cfg.name)}</b>${unter ? `<small>${esc(unter)}</small>` : ""}</div><div class="ab-satz-opt"></div>
+      ${viele ? `<div class="ab-bib-suche ab-satz-suche">${IC.suche}<input type="search" placeholder="Suchen" value="${esc(o.q || "")}"></div>` : ""}<button class="ab-ik" data-sa="zu" data-tip="Schließen (Esc)">${IC.zu}</button></div>
+    <div class="ab-satz-filter"></div><div class="ab-satz-inhalt"></div>
+    <div class="ab-satz-fuss"><button class="ab-satz-alle" data-sa="alle"></button><span></span><button class="knopf haupt" data-sa="ein"></button></div></div>`;
+  const optEl = $(".ab-satz-opt", ov), filterEl = $(".ab-satz-filter", ov), inhalt = $(".ab-satz-inhalt", ov), inp = $(".ab-satz-suche input", ov);
+  const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) return; io.unobserve(en.target); const x = sicht().find(y => y.id === en.target.dataset.vs); if (x) en.target.innerHTML = vorschauSvg({ typ: x.typ, vor: JSON.stringify(x.d) }, w); }), { root: inhalt, rootMargin: "300px" });
+  const gruppen = () => cfg.ansichten[ans].gruppen.filter(g => (!chip || g.name === chip) && (!kl || !g.kl || g.kl === kl))
+    .map(g => ({ ...g, items: q ? g.items.filter(x => (x.such + " " + g.name.toLowerCase()).includes(q)) : g.items })).filter(g => g.items.length);
+  const sicht = () => gruppen().flatMap(g => g.items);
+  const bildVon = x => { const e = cfg.ref && AB.materialSatz(x.d.blatt); return AB.materialBild(e ? AB.materialBlatt(e, x.d.seite, rv, rf) : x.id); };
+  const karte = x => `<button class="ab-satz-k${gew.has(x.id) ? " an" : ""}${x.tag === "Wissen" ? " zeile" : ""}" data-id="${esc(x.id)}">${x.typ === "material"
+      ? `<span class="ab-satz-bild" style="aspect-ratio:1/${x.r}"><img src="${bildVon(x)}" alt="" loading="lazy" draggable="false"></span>`
+      : `<span class="ab-satz-bild vs" data-vs="${esc(x.id)}"></span>`}<i class="ab-satz-haken"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>${x.tag ? `<em class="ab-satz-tag ${esc(x.tag.toLowerCase().replace(/[^a-zäöü]/g, ""))}">${esc(x.tag)}</em>` : ""}${esc(x.name)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ""}</button>`;
+  const fuss = () => {
+    const n = gew.size, vis = sicht(), alle = vis.length && vis.every(x => gew.has(x.id)), mat = alleItems().filter(x => gew.has(x.id)).every(x => x.typ === "material");
+    const al = $('[data-sa="alle"]', ov), weg = alle || (!cfg.vorwahl && n > 0 && vis.length > 12);
+    al.textContent = weg ? (cfg.vorwahl ? "Keine auswählen" : "Auswahl aufheben") : "Alle auswählen"; al.dataset.weg = weg ? "1" : ""; al.hidden = !vis.length || (!weg && !cfg.vorwahl && vis.length > 12);
+    const kn = $('[data-sa="ein"]', ov); kn.disabled = !n; kn.innerHTML = IC.plus + (n ? `${n} ${mat ? (n === 1 ? "Blatt" : "Blätter") : n === 1 ? "Baustein" : "Bausteine"} einfügen` : "Einfügen");
   };
-  const zu = () => { ov.remove(); document.removeEventListener("keydown", taste, true); };
-  const ein = () => {
-    const sel = [...gew].sort((a, b) => a - b); if (!sel.length) return;
-    zu(); if (e.ref) { lsSet("abRefVar", rv); lsSet("abRefFarbe", rf); }
-    zuletztMerken({ neu: "material", vor: JSON.stringify({ blatt: key }), el: { textContent: e.name } });
-    const bs = sel.map(i => { const b = neuerBaustein("material"); Object.assign(b, { blatt: key, seite: i, seiteVon: key }, e.ref ? { rv, rf } : {}); return b; });
+  const zeigeInhalt = () => {
+    const gs = gruppen();
+    inhalt.innerHTML = gs.length ? gs.map(g => `${g.name && !chip ? `<h3>${esc(g.name)}<span>${g.items.length}</span></h3>` : ""}<div class="ab-satz-raster">${g.items.map(karte).join("")}</div>`).join("") : `<p class="ab-bib-leer">Nichts gefunden.</p>`;
+    inhalt.scrollTop = 0; $$("[data-vs]", inhalt).forEach(v => io.observe(v)); fuss();
+  };
+  const zeigeFilter = () => {
+    const a = cfg.ansichten[ans], namen = a.gruppen.filter(g => !kl || !g.kl || g.kl === kl).map(g => g.name).filter(Boolean);
+    if (chip && !namen.includes(chip)) chip = "";
+    optEl.innerHTML = cfg.ref ? seg("rv", [["1", "Variante 1"], ["2", "Variante 2"]], rv) + seg("rf", [["beige", "Beige"], ["blau", "Blau"]], rf) : "";
+    filterEl.innerHTML = (namen.length > 1 ? `<div class="ab-satz-chips">${[["", "Alle"], ...namen.map(n => [n, n])].map(([v, t]) => `<button data-chip="${esc(v)}" class="${chip === v ? "an" : ""}">${esc(t)}</button>`).join("")}</div>` : "<span></span>")
+      + (kls.length > 1 ? seg("kl", [["", "Alle Klassen"], ...kls.map(k => [k, "Kl. " + k])], kl) : "")
+      + (cfg.ansichten.length > 1 ? seg("ans", cfg.ansichten.map((x, i) => [String(i), x.name]), String(ans)) : "");
+    filterEl.hidden = !filterEl.textContent.trim();
+  };
+  const zu = () => { io.disconnect(); ov.remove(); document.removeEventListener("keydown", taste, true); };
+  const ein = nur => {
+    const sel = nur ? [nur] : alleItems().filter((x, i, l) => gew.has(x.id) && l.findIndex(y => y.id === x.id) === i); if (!sel.length) return;
+    zu(); if (cfg.ref) { lsSet("abRefVar", rv); lsSet("abRefFarbe", rf); }
+    if (cfg.zul) zuletztMerken({ neu: cfg.zul.typ, rec: cfg.zul });
+    const bs = sel.map(x => { const b = neuerBaustein(x.typ); Object.assign(b, JSON.parse(JSON.stringify(x.d)), cfg.ref ? { rv, rf } : {}); B[x.typ].gen?.(b); return b; });
     einfuegen(bs[0]);
     if (bs.length > 1) { for (const b of bs.slice(1)) { const i = doc.bs.findIndex(x => x.id === wahl); doc.bs.splice(i + 1, 0, b); wahl = b.id; } geaendert(true); }
     if (istSchmal()) bibUmschalten(false);
   };
-  const taste = ev => { if (ev.key === "Escape") { ev.stopImmediatePropagation(); zu(); } else if (ev.key === "Enter") { ev.preventDefault(); ev.stopImmediatePropagation(); ein(); } };
+  const taste = ev => { if (ev.key === "Escape") { ev.stopImmediatePropagation(); if (inp && inp.value) { inp.value = ""; q = ""; zeigeInhalt(); } else zu(); }
+    else if (ev.key === "Enter" && ev.target !== inp) { ev.preventDefault(); ev.stopImmediatePropagation(); ein(); } };
+  if (inp) inp.oninput = () => { q = inp.value.trim().toLowerCase(); zeigeInhalt(); };
   ov.onclick = ev => {
     if (ev.target === ov) return zu();
-    const k = ev.target.closest(".ab-satz-k"); if (k) { const i = +k.dataset.i; gew.has(i) ? gew.delete(i) : gew.add(i); return zeige(); }
-    const sb = ev.target.closest("[data-sk] button"); if (sb) { if (sb.parentElement.dataset.sk === "rv") rv = sb.dataset.v; else rf = sb.dataset.v; return zeige(); }
+    const k = ev.target.closest(".ab-satz-k"); if (k) { const id = k.dataset.id; gew.has(id) ? gew.delete(id) : gew.add(id); $$(".ab-satz-k", inhalt).forEach(el => el.dataset.id === id && el.classList.toggle("an", gew.has(id))); return fuss(); }
+    const c = ev.target.closest("[data-chip]"); if (c) { chip = c.dataset.chip; zeigeFilter(); return zeigeInhalt(); }
+    const sb = ev.target.closest("[data-sk] button"); if (sb) { const sk = sb.parentElement.dataset.sk, v = sb.dataset.v;
+      if (sk === "rv") rv = v; else if (sk === "rf") rf = v; else if (sk === "kl") kl = v; else if (sk === "ans") ans = +v;
+      zeigeFilter(); return zeigeInhalt(); }
     const a = ev.target.closest("[data-sa]")?.dataset.sa;
     if (a === "zu") zu(); else if (a === "ein") ein();
-    else if (a === "alle") { if (gew.size === e.seiten.length) gew.clear(); else e.seiten.forEach((_, i) => gew.add(i)); zeige(); }
+    else if (a === "alle") { const vis = sicht(), alle = !!ev.target.closest("[data-sa]").dataset.weg; if (alle) gew.clear(); else vis.forEach(x => gew.add(x.id)); $$(".ab-satz-k", inhalt).forEach(el => el.classList.toggle("an", gew.has(el.dataset.id))); fuss(); }
   };
-  ov.ondblclick = ev => { const k = ev.target.closest(".ab-satz-k"); if (k) { gew.clear(); gew.add(+k.dataset.i); ein(); } };
-  zeige(); document.body.appendChild(ov); document.addEventListener("keydown", taste, true);
+  ov.ondblclick = ev => { const k = ev.target.closest(".ab-satz-k"), x = k && alleItems().find(y => y.id === k.dataset.id); if (x) ein(x); };
+  document.body.appendChild(ov); zeigeFilter(); zeigeInhalt(); document.addEventListener("keydown", taste, true);
 }
 
 /* ---------- Baustein-Browser: alle Bausteine mit echter Vorschau ---------- */
@@ -1291,7 +1357,7 @@ function bausteinBrowser() {
   $(".ab-bro-bg")?.remove();
   const daten = bibDaten().filter(f => !f.eigene);
   const w = AB.masse(doc?.s || {}).W - 2 * (doc?.s?.rand ?? 14);
-  const recsVon = b => b.recs || b.ds.map(d => ({ typ: d.typ, name: d.name, ic: d.ic, such: (d.name + " " + (d.such || "")).toLowerCase() }));
+  const recsVon = b => [...(b.recs || b.ds.map(d => d.liste ? { typ: d.typ, vor: JSON.stringify(d.liste.vor), name: d.liste.name, ic: d.ic, such: (d.liste.name + " " + d.name + " " + (d.such || "")).toLowerCase() } : { typ: d.typ, name: d.name, ic: d.ic, such: (d.name + " " + (d.such || "")).toLowerCase() })), ...(b.extra || [])];
   let fach = ["fav", "zul"].includes(bibFach) || !daten.some(f => f.key === bibFach) ? (daten.find(f => f.key === "mathe") || daten[0]).key : bibFach, ber = null, q = "";
   const ov = document.createElement("div"); ov.className = "ab-bro-bg";
   const navKn = (k, name, n, ic) => `<button data-bf="${esc(k)}">${svgP(ic)}<span>${esc(name)}</span>${n != null ? `<small>${n}</small>` : ""}</button>`;
@@ -1302,12 +1368,12 @@ function bausteinBrowser() {
   document.body.appendChild(ov);
   const chips = $(".ab-bro-chips", ov), raster = $(".ab-bro-raster", ov), inp = $("input", ov), inEl = $(".ab-bro-in", ov);
   const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) return; io.unobserve(en.target); const r = JSON.parse(en.target.dataset.rec); en.target.innerHTML = vorschauSvg(r, w); }), { root: inEl, rootMargin: "300px" });
-  const karte = r => `<div class="ab-bro-karte" data-rec="${esc(JSON.stringify({ typ: r.typ, preset: r.preset, vor: r.vor, name: r.name, ic: r.ic, satz: r.satz }))}"><div class="ab-bro-vs" data-rec="${esc(JSON.stringify(r))}"></div><b>${svgP(r.ic)}<span>${esc(r.name)}</span></b><button class="ab-bro-stern${istFav(r) ? " an" : ""}" data-tip="Favorit">${svgP(RAIL_EXTRA.fav[1])}</button></div>`;
+  const karte = r => `<div class="ab-bro-karte${r.samml || satzVon(r) ? " stapel" : ""}" data-rec="${esc(JSON.stringify({ typ: r.typ, preset: r.preset, vor: r.vor, name: r.name, ic: r.ic, satz: satzVon(r) || undefined, samml: r.samml, kl: r.kl, unter: r.unter, n: r.n, themen: r.themen }))}"><div class="ab-bro-vs" data-rec="${esc(JSON.stringify({ typ: r.typ, preset: r.preset, vor: r.vor }))}"></div><b>${r.samml || satzVon(r) ? satzIc : svgP(r.ic)}<span>${klName(r.name, r.kl || B[r.typ]?.klasse)}${r.themen ? `<small class="th">${esc((q || fach === "fav" || fach === "zul") && r.unter ? r.unter : r.themen)}</small>` : ""}</span>${(r.samml || satzVon(r)) && r.n ? `<i class="ab-satz-n${q && r.samml ? " treffer" : ""}">${q && r.samml ? (AB.sammlungTreffer(r.samml, q) || r.n) + " Treffer" : r.n}</i>` : ""}</b><button class="ab-bro-stern${istFav(r) ? " an" : ""}" data-tip="Favorit">${svgP(RAIL_EXTRA.fav[1])}</button></div>`;
   const zeige = () => {
     $$("[data-bf]", ov).forEach(b => b.classList.toggle("an", !q && b.dataset.bf === fach));
     let gruppen;
     if (q) {
-      const tr = r => (r.such || r.name.toLowerCase()).includes(q);
+      const tr = r => (r.such || r.name.toLowerCase()).includes(q) || (r.samml && AB.sammlungTreffer(r.samml, q) > 0);
       gruppen = daten.map(f => [f.name, f.bereiche.flatMap(recsVon).filter(tr)]).filter(g => g[1].length);
       chips.innerHTML = "";
     } else if (fach === "fav" || fach === "zul") {
@@ -1331,12 +1397,13 @@ function bausteinBrowser() {
     if (e.target === ov || e.target.closest('[data-bro="zu"]')) return zu();
     const bf = e.target.closest("[data-bf]"); if (bf) { fach = bf.dataset.bf; ber = null; q = ""; inp.value = ""; return zeige(); }
     const bc = e.target.closest("[data-bc]"); if (bc) { ber = bc.dataset.bc || null; return zeige(); }
-    const st = e.target.closest(".ab-bro-stern"); if (st) { const r = JSON.parse(st.closest(".ab-bro-karte").dataset.rec); favUmschalten(r); st.classList.toggle("an", istFav(r)); const n = $('[data-bf="fav"] small', ov); if (n) n.textContent = bibFav.length; }
+    const st = e.target.closest(".ab-bro-stern"); if (st) { const r = JSON.parse(st.closest(".ab-bro-karte").dataset.rec); favUmschalten(r); st.classList.toggle("an", istFav(r)); const n = $('[data-bf="fav"] small', ov); if (n) n.textContent = bibFav.length; return; }
+    const sk = e.target.closest(".ab-bro-karte.stapel"); if (sk) { const r = JSON.parse(sk.dataset.rec), frage = q; zu(); sammlungOeffnen({ dataset: { samml: r.samml, satz: r.satz }, closest: () => null }, frage); }
   };
   ov.onpointerdown = e => {
     const k = e.target.closest(".ab-bro-karte"); if (!k || e.target.closest(".ab-bro-stern") || e.button > 0) return;
     const r = JSON.parse(k.dataset.rec), sx = e.clientX, sy = e.clientY;
-    if (r.satz) { e.preventDefault(); zu(); satzPopup(r.satz); return; }
+    if (r.satz || r.samml) return; // Sätze und Sammlungen: Klick öffnet die Auswahl
     const weg = m => { if (Math.hypot(m.clientX - sx, m.clientY - sy) > 6) { ov.classList.add("zieht"); document.removeEventListener("pointermove", weg); } };
     const ende = () => { document.removeEventListener("pointermove", weg); document.removeEventListener("pointerup", ende); if (ov.classList.contains("zieht")) zu(); };
     document.addEventListener("pointermove", weg); document.addEventListener("pointerup", ende);
