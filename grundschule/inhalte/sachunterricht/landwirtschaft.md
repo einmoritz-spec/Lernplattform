@@ -589,11 +589,13 @@ Weizen- oder Gerstenkörner auf feuchter Watte keimen lassen und täglich beobac
 - **Bio-Siegel suchen:** Verpackungen mitbringen und nach EU-Bio-Logo und deutschem Bio-Siegel sortieren.
 - **Landwirtschaft in Zahlen:** Diagramme zur Flächennutzung zeichnen.
 - **Milchprodukte-Werkstatt:** Butter, Quark, Joghurt herstellen.
+- **Tiere im Dorf:** Welche Nutztiere gibt es in der Umgebung?
 
 ## Spiele und Methoden
 - **Tier-Memory:** Tier und Produkt.
 - **Bauernhof-Bingo:** Tiere, Produkte, Maschinen.
 - **Wer bin ich?** Getreide oder Tiere nach Steckbrief raten.
+- **Tierstimmen-Raten** und **Pantomime:** Nutztiere erkennen und darstellen.
 
 ## Differenzierung
 - **Hilfen:** Bildkarten, Steckbriefe, Wortspeicher.

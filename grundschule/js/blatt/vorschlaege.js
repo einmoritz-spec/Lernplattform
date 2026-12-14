@@ -6,7 +6,7 @@ const { B, mischen } = AB;
 /* Wortschätze (js/blatt/woerter) zu Themen des Portals */
 const WORTTHEMEN = {
   "sachunterricht/voegel": ["voegel"], "sachunterricht/wald": ["wald", "baeume"], "sachunterricht/baeume": ["baeume"],
-  "sachunterricht/wiese": ["wiese", "blumen"], "sachunterricht/insekten-bienen": ["wiese"], "sachunterricht/haus-nutztiere": ["haustiere", "bauernhof"],
+  "sachunterricht/wiese": ["wiese", "blumen"], "sachunterricht/insekten-bienen": ["wiese"], "sachunterricht/haustiere": ["haustiere"], "sachunterricht/landwirtschaft": ["bauernhof"],
   "sachunterricht/tiere-winter": ["winter", "wald"], "sachunterricht/gewaesser": ["teich"], "sachunterricht/wasser": ["wasser"],
   "sachunterricht/wetter": ["wetter"], "sachunterricht/sonnensystem": ["weltall"], "sachunterricht/feuer": ["feuer"],
   "sachunterricht/strom": ["strom"], "sachunterricht/magnetismus": ["strom"], "sachunterricht/muell": ["umwelt"],
@@ -97,7 +97,7 @@ const SPEZIAL = {
   "sachunterricht/baeume": [["steckbrief", { art: "fibel:Laubbäume", items: ["baeume-eiche", "baeume-buche"] }, "Steckbriefe Laubbäume"], ["steckbrief", { art: "fibel:Nadelbäume", items: ["baeume-fichte", "baeume-kiefer"] }, "Steckbriefe Nadelbäume"], ["steckbrief", { modus: "ausfuellen", art: "fibel:Laubbäume", items: ["baeume-ahorn", "baeume-linde"] }, "Steckbriefe Bäume zum Ausfüllen"], ["steckbrief", { art: "pflanze" }, "Baum"]],
   "sachunterricht/wiese": [["lesetext", { text: "loewenzahn" }], ["lesetext", { text: "maulwurf" }], ["steckbrief", { art: "pflanze" }]],
   "sachunterricht/insekten-bienen": [["lesetext", { text: "bienen" }], ["steckbrief", { art: "tier" }]],
-  "sachunterricht/haus-nutztiere": [["steckbrief", { art: "tier" }], ["daten", { thema: "tier", modus: "diagramm" }, "Lieblingstiere"]],
+  "sachunterricht/haustiere": [["steckbrief", { art: "fibel:Körpersprache Hund" }, "Was will der Hund mir sagen?"], ["steckbrief", { art: "tier" }], ["daten", { thema: "tier", modus: "diagramm" }, "Lieblingstiere"]],
   "sachunterricht/tiere-winter": [["lesetext", { text: "igel" }], ["steckbrief", { art: "tier" }]],
   "sachunterricht/gewaesser": [["lesetext", { text: "teich" }], ["steckbrief", { art: "tier" }]],
   "sachunterricht/wasser": [["lesetext", { text: "wasser" }], ["forscherbogen", { versuch: "verdunsten" }], ["forscherbogen", { versuch: "loesen" }, "Was löst sich?"]],

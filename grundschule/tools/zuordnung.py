@@ -88,7 +88,7 @@ Z = {
 "baeume": "lsa-s12-tiere he-s-natur th15-s-5",
 "tiere-winter": "lsa-s12-tiere he-s-natur th15-s-4",
 "voegel": "lsa-s12-tiere lsa-s34-vielfalt he-s-natur th15-s-4",
-"haus-nutztiere": "lsa-s12-tiere lsa-s34-vielfalt he-s-natur th15-s-4",
+"haustiere": "lsa-s12-tiere lsa-s34-vielfalt he-s-natur th15-s-4",
 "wiese": "lsa-s34-vielfalt he-s-natur th15-s-6",
 "insekten-bienen": "lsa-s34-vielfalt he-s-natur th15-s-4 th15-s-6",
 "wald": "lsa-s34-vielfalt he-s-natur th15-s-5 th15-s-6",
@@ -163,7 +163,7 @@ PR = {
 "pr-nawi-tb4",
 "pr-nawi-tb5"
 ],
-"haus-nutztiere": [
+"haustiere": [
 "pr-nawi-tb4",
 "pr-nawi-tb5"
 ],

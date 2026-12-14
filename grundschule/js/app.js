@@ -56,12 +56,20 @@ const ICON = {
   auge: '<svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
 };
 
+/* ---------- Umbenannte Themen: alte Links, Merkliste, Zuletzt und Notizen zeigen auf die neue ID ---------- */
+const UMBENANNT = { "sachunterricht/haus-nutztiere": "sachunterricht/haustiere" };
+const neuKey = k => UMBENANNT[k] || k;
+for (const [alt, neu] of Object.entries(UMBENANNT)) {
+  const n = ls.get("notiz." + alt, null);
+  if (n != null) { if (!ls.get("notiz." + neu, "")) ls.set("notiz." + neu, n); try { localStorage.removeItem("gsp.notiz." + alt); } catch {} }
+}
+
 /* ---------- Zustand ---------- */
 const Z = {
   land: ls.get("land", "alle"),
   klassen: new Set(ls.get("klassen", [])),
-  merk: ls.get("merk", []),
-  zuletzt: ls.get("zuletzt", []),
+  merk: [...new Set(ls.get("merk", []).map(neuKey))],
+  zuletzt: [...new Set(ls.get("zuletzt", []).map(neuKey))],
   leisteZu: ls.get("leisteZu", false),
   index: [], lp: {}, knoten: {}, rueck: {}, themaCache: {}, hefte: [], zsThema: {}, voll: {},
 };
@@ -1079,6 +1087,7 @@ function eltern() {
 }
 async function route() {
   const p = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
+  if (p[0] === "thema" && UMBENANNT[p[1] + "/" + p[2]]) { location.replace("#/thema/" + [UMBENANNT[p[1] + "/" + p[2]], ...p.slice(3)].join("/")); return; }
   document.body.classList.remove("start", "gescrollt");
   $$(".overlay").forEach(o => o.hidden = true);
   window.scrollTo(0, 0);

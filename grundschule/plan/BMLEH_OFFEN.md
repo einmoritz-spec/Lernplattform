@@ -16,6 +16,11 @@ Laufende Liste (wird bis Aufgabe 11 ergänzt). Seitenangaben = gedruckte Seite =
 | Landfibel | S. 44, Perlhuhn | Gattungsname „Numidida“ | Numida meleagris |
 | Landfibel | S. 49, Honigbiene | „80 % der Nutz- und Wildpflanzen auf Honigbienen angewiesen“ – gemeint sind Insekten allgemein (vgl. bfp S. 10) | nicht übernommen; Bestäubung allgemein |
 | Leckerfibel (lef) | S. 11, Müsli | Bircher-Benner „Anfang des 19. Jahrhunderts“ – richtig: um 1900 | nicht übernommen |
+| Haustierfibel (htf) | S. 38, Goldfisch | „das älteste bekannte Haustier“ – widerspricht S. 19 (Hund); gemeint ist: ältestes Haustier ohne wirtschaftlichen Nutzen | „eines der ältesten Haustiere, die nur zur Freude gehalten werden“, ohne Beleg |
+| Haustierfibel | S. 39, Goldfisch | „aus dem Karpfen gezüchtet … über 2.500 Jahre“ – Stammform ist der Giebel; goldene Tiere seit der Jin-Dynastie (265–420) belegt, gezielte Zucht seit über 1.000 Jahren | nicht übernommen |
+| Haustierfibel | S. 19, Hund | „vor mindestens 15.000, vielleicht sogar 100.000 Jahren“ – 100.000 ist veraltet | nur „mindestens 15.000 Jahre“ |
+| Haustierfibel | S. 22, Geruchssinn | Mensch unterscheide „nur 10.000“ Gerüche – veraltete Zahl | nicht übernommen |
+| Haustierfibel | S. 31, Welpen | Acht-Wochen-Regel gilt gesetzlich nur für Hunde (Tierschutz-Hundeverordnung § 2 Abs. 4) | ergänzt, ohne Beleg |
 | Gewässerfibel (gwf) | S. 43, Springtide | nur „bei Vollmond“ genannt | Voll- und Neumond, ohne Beleg; Gezeitenwechsel ≈ 12 h 25 min, ohne Beleg |
 
 ## Im Portal ergänzt, ohne Beleg in den Broschüren
@@ -30,3 +35,5 @@ Laufende Liste (wird bis Aufgabe 11 ergänzt). Seitenangaben = gedruckte Seite =
 - Haustierfibel-Arbeitsheft (hta) verweist auf Seiten der alten Tierfibel; Zuordnung nach Inhalt (Aufgabe 8).
 - Bienenlexikon (bfp): Topf-Symbol aus Vektorgrafik erkannt, stichprobenartig geprüft (S. 21, 24).
 - Landfibel S. 64: Eissalat/Kopfsalat-Zeichnung über die Lage neben der Beschriftung zugeordnet (beide Lactuca sativa var. capitata).
+- Arbeitsheft Haustiere (hta, Stand 2016): Die Lösungsseiten beziehen sich auf die alte Tierfibel. Zuordnung zur Fibel 2025 über den Inhalt: AB 1 A1 22/23 → S. 24–25, A2 17 → S. 18–19, A3 21 → S. 23, Grübelfrage 8/9, 16–27 → S. 10–11, 18–29; AB 2 A1 48 → S. 50–51, A2 39 → S. 40–41, A3 8/9 → S. 10–11, Grübelfrage 42/43 → S. 42–45; AB 3 A1 10/11 → S. 12–13, A2 7 → S. 8–9, A3 4/5, 12–15 → S. 15 und 17, Grübelfrage 57 → S. 59; AB 4 A1 30–37 → S. 32–39, A1c 35 → S. 37, A2 55 → S. 57, Grübelfrage 29 → S. 30–31. AB 3 A2b verweist auf „Seite 7“ (Ratte) – heute S. 8–9.
+- Haustierfibel: Fotos auf den ungeraden Seiten (AdobeStock, teils mit Menschen) nicht übernommen, nur Zeichnungen von Johann Brandstetter.
