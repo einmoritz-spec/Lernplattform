@@ -817,11 +817,8 @@ async function blattUebernehmen() {
 }
 function zeigeGalerie() {
   kopf(""); unterleiste("");
-  const bilder = [], gesehen = new Set();
-  for (const t of Z.index.filter(passtLand)) for (const b of t.bilder) if (!gesehen.has(b.src)) { gesehen.add(b.src); bilder.push({ ...b, t }); }
-  haupt().innerHTML = `<div class="seite"><div class="galerie">${bilder.map((b, i) =>
-    `<figure data-i="${i}"><img src="${esc(b.src)}" alt="" loading="lazy"><figcaption>${esc(b.titel)}</figcaption></figure>`).join("")}</div></div>`;
-  $$(".galerie figure").forEach(f => f.onclick = () => { const b = bilder[+f.dataset.i]; lupe(b.src, b.titel, b.t); });
+  haupt().innerHTML = `<div class="bb-seite"></div>`;
+  Bildbrowser.einbetten($(".bb-seite"));
 }
 function lupe(src, titel, t) {
   $("#lupeBild").innerHTML = `<img src="${esc(src)}" alt=""><figcaption>${esc(titel || "")}${t ? ` · <a href="#/thema/${t.fach}/${t.id}">${esc(t.titel)}</a>` : ""}</figcaption>`;

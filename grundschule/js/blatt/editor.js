@@ -2470,22 +2470,23 @@ function bildHochladen() {
   });
 }
 function galerie(fertig, mitHochladen) {
-  const bilder = app.bilderListe();
-  const ov = document.createElement("div"); ov.className = "overlay ab-galerie"; ov.innerHTML = `<div class="ab-gal-box"><div class="ab-gal-kopf">${IC.suche}<input type="search" placeholder="Bilder suchen">${mitHochladen ? `<button class="knopf ab-gal-hoch">${IC.laden}Eigenes Bild hochladen</button>` : ""}</div><div class="ab-gal-raster"></div></div>`;
-  document.body.appendChild(ov);
-  const raster = $(".ab-gal-raster", ov), inp = $("input", ov);
-  const hoch = $(".ab-gal-hoch", ov); if (hoch) hoch.onclick = async () => { const r = await bildHochladen(); if (r) { zu(); fertig(r); } };
-  const zeigeListe = () => {
-    const q = inp.value.trim().toLowerCase();
-    const l = bilder.filter(b => !q || b.such.includes(q)).slice(0, 300);
-    raster.innerHTML = l.map((b, i) => `<figure data-i="${i}"><img src="${esc(b.src)}" loading="lazy" alt=""><figcaption>${esc(b.titel)}</figcaption></figure>`).join("");
-    raster.onclick = async e => { const fg = e.target.closest("figure"); if (!fg) return; const b = l[+fg.dataset.i]; zu(); fertig({ src: b.src, ratio: await bildMasse(b.src) }); };
+  /* eigene (hochgeladene) Bilder aus allen gespeicherten Blättern */
+  const eigene = () => {
+    const out = [], gesehen = new Set();
+    const rein = (src, titel) => { if (src && src.startsWith("data:") && !gesehen.has(src)) { gesehen.add(src); out.push({ src, titel }); } };
+    for (const dd of [doc, ...ABSpeicher.liste()]) {
+      if (!dd) continue;
+      const n = dd.name || "Arbeitsblatt";
+      for (const b of dd.bs || []) { rein(b.src, n); for (const x of b.bilder || []) rein(x?.src, n); }
+      for (const f of dd.frei || []) rein(f.src, n);
+    }
+    return out;
   };
-  const zu = () => { ov.remove(); document.removeEventListener("keydown", esc2, true); };
-  const esc2 = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
-  document.addEventListener("keydown", esc2, true);
-  ov.onclick = e => { if (e.target === ov) zu(); };
-  inp.oninput = zeigeListe; zeigeListe(); if (!beruehrung()) inp.focus();
+  Bildbrowser.oeffnen({
+    eigene,
+    hochladen: mitHochladen ? bildHochladen : null,
+    waehlen: async (b, hochgeladen) => fertig(hochgeladen ? b : { src: b.src, ratio: await bildMasse(b.src) }),
+  });
 }
 
 /* ---------- Teilen, Sichern, Laden ---------- */

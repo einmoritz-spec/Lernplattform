@@ -183,18 +183,6 @@ body.ab-zieht,body.ab-zieht *{cursor:grabbing!important;user-select:none}
 .ab-pop button{display:block;width:100%;text-align:left;padding:7px 12px;border-radius:8px;font-size:14px;font-weight:700}
 .ab-pop button small{display:block;font-size:11.5px;font-weight:600;color:var(--hell)}
 .ab-pop button:hover{background:var(--flaeche)}
-.ab-galerie{align-items:center;padding:0}
-.ab-gal-box{width:min(1100px,92vw);height:84vh;background:var(--karte);border-radius:18px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.25)}
-.ab-gal-kopf{display:flex;align-items:center;gap:10px;padding:0 18px;height:56px;border-bottom:1px solid var(--linie)}
-.ab-gal-kopf svg{width:20px;height:20px;color:var(--hell)}
-.ab-gal-hoch{flex:none;display:flex;align-items:center;gap:6px;font-size:14px}
-.ab-gal-hoch svg{width:17px;height:17px;color:inherit}
-.ab-gal-kopf input{flex:1;min-width:0;border:0;outline:0;font:600 18px Nunito}
-.ab-gal-raster{flex:1;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;padding:16px;align-content:start}
-.ab-gal-raster figure{margin:0;padding:8px;border-radius:10px;cursor:pointer;background:var(--papier)}
-.ab-gal-raster figure:hover{box-shadow:0 0 0 2px var(--akzent)}
-.ab-gal-raster img{display:block;width:100%;height:110px;object-fit:contain}
-.ab-gal-raster figcaption{font-size:11.5px;color:var(--grau);margin-top:4px;line-height:1.3}
 .ab-meldung{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:var(--tinte);color:#fff;padding:9px 18px;border-radius:10px;font-weight:700;font-size:14px;z-index:300;transition:opacity .4s}
 .ab-meldung.weg{opacity:0}
 
