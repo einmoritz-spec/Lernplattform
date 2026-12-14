@@ -250,7 +250,7 @@ function plaetzeFinden() {
   const MIN_W = L.cw * .2, MIN_H = 22;
   for (const p of L.seiten) {
     const L = seiteL(p);
-    const st = p.stuecke.filter(x => !x.umbruch), x0 = L.m + (p.dx || 0), y0 = L.m + (p.dy || 0), rechts = x0 + L.cw;
+    const st = p.stuecke.filter(x => !x.umbruch && !x.frei), x0 = L.m + (p.dx || 0), y0 = L.m + (p.dy || 0), rechts = x0 + L.cw;
     // Zeilen dieser Seite (gleiche Oberkante)
     const zeilen = new Map();
     for (const x of st) { const key = Math.round(x.y * 10); if (!zeilen.has(key)) zeilen.set(key, []); zeilen.get(key).push(x); }
@@ -562,6 +562,7 @@ function auswahlFelder() {
   const hinten = def.umbruch ? [] : [{ t: "breite" }];
   if (def.anw !== undefined && (def.anw !== "" || b.anw)) hinten.push({ t: "anw" });
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
+  if (b.frei) hinten.push({ t: "knopf", a: "ablauf", l: "Zurück in den Ablauf" });
   if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
   // mehrere Teile (Häuser, Quadrate, Mauern …): Teilaufgaben a), b), c) einschaltbar
   // Ein Feld in einer Zeile: „a), b), c)“ Aus | Teil | Reihe | Spalte
@@ -719,7 +720,7 @@ function panelZeigen() {
     // Reihenfolge im Panel: 1. Inhalt (was wird geübt, wie schwer, wie viel) – 2. Gliederung und Hilfen (Teilaufgaben,
     // Beispiel, Vorgaben, Forscherfrage) – 3. Darstellung (Breite, Lineatur, Niveau, Lesehilfe)
     const aufg = A.alle.filter(f => f.t === "stufe");
-    const darst = A.alle.filter(f => DARST_T.has(f.t) || f.t === "anw" || f.k === "lhAus" || f.a === "freiMachen");
+    const darst = A.alle.filter(f => DARST_T.has(f.t) || f.t === "anw" || f.k === "lhAus" || f.a === "freiMachen" || f.a === "ablauf");
     const hilf = A.alle.filter(f => !darst.includes(f) && istHilfe(f));
     const inhalt = A.alle.filter(f => !aufg.includes(f) && !darst.includes(f) && !hilf.includes(f) && f.t !== "wuerfel");
     const vis = inhalt.filter(sicht), offen = panelMehr.has(d.typ);
@@ -1299,10 +1300,10 @@ function zeichne() {
     ${lochMarken(p)}<div class="ab-treffer">${p.nr === 0 && !geteilt ? `<div class="ab-kopfrand" style="left:0;top:0;width:100%;height:${pct(Math.max(6, L.m + p.dy), L.H)}"></div>` : ""}${p.nr === 0 && L.kopf.h ? `<div class="ab-bs ab-kopfwahl ${wahl === "#kopf" ? "gewaehlt" : ""}" data-kopf="1" style="left:${pct(L.m + p.dx, L.W)};top:${pct(L.m + p.dy, L.H)};width:${pct(L.cw, L.W)};height:${pct(L.kopf.h + .5, L.H)}">${wahl === "#kopf" && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">Kopf</span><button data-k="hoch" data-tip="Linie höher (↑)">${IC.hoch}</button><button data-k="runter" data-tip="Linie tiefer (↓)">${IC.runter}</button><button data-k="linie" data-tip="${doc.s.kopfLinie === false ? "Linie zeigen" : "Linie entfernen (Entf)"}">${doc.s.kopfLinie === false ? IC.plus : IC.muell}</button></div>` : ""}</div>` : ""}${p.stuecke.map(st => {
       const def = B[st.b.typ];
       const h = st.umbruch ? 0 : Math.max(st.h, 4);
-      return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""}" data-id="${st.b.id}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
+      return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""} ${st.frei ? "frei" : ""}" data-id="${st.b.id}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
         ${!st.umbruch && !geteilt ? zonenHtml(st) : ""}
         ${!geteilt && !st.off && def?.warnung?.(st.b) ? `<span class="ab-bs-warn">${esc(def.warnung(st.b))}</span>` : ""}
-        ${st.b.id === wahl && !st.umbruch && !geteilt ? griffe(st.b) : ""}
+        ${st.b.id === wahl && !st.umbruch && !st.frei && !geteilt ? griffe(st.b) : ""}
         ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && st.off + st.h >= st.ganz - .01 ? `<span class="ab-unten" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
         ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && !st.off ? `<span class="ab-oben" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
         ${st.b.id === wahl && !st.off && !geteilt ? wzHtml(st, seitlich) : ""}</div>`;
@@ -1518,8 +1519,61 @@ function ziehStart(ev, info) {
   document.addEventListener("pointermove", bewegen); document.addEventListener("pointerup", ende); document.addEventListener("pointercancel", ende);
 }
 /* Ziehen an den linken oder rechten Rand eines Bausteins: daneben stellen (Spalten) */
+/* ---------- Textfelder frei verschieben: rasten an Kanten und im Abstand einer Aufgabenstellung ein ---------- */
+function textFreiZiehen(ev, id, klick) {
+  if (ev.button > 0) return;
+  const b = doc.bs.find(x => x.id === id); if (!b) return;
+  const sx = ev.clientX, sy = ev.clientY, bsR = ev.target.closest(".ab-bs").getBoundingClientRect();
+  let aktiv = false, linien = [];
+  const stVon = () => L.seiten.flatMap(p => p.stuecke).find(s => s.b.id === id && !s.off);
+  const linienWeg = () => { linien.forEach(l => l.remove()); linien = []; };
+  const linie = (sEl, senk, wert) => {
+    const m = $("#abMitte"), mr = m.getBoundingClientRect(), r = sEl.getBoundingClientRect(), l = document.createElement("div");
+    l.className = "ab-rastlinie" + (senk ? " senk" : "");
+    Object.assign(l.style, senk ? { left: r.left - mr.left + m.scrollLeft + wert * k + "px", top: r.top - mr.top + m.scrollTop + "px", height: r.height + "px" }
+      : { left: r.left - mr.left + m.scrollLeft + "px", top: r.top - mr.top + m.scrollTop + wert * k + "px", width: r.width + "px" });
+    m.appendChild(l); linien.push(l);
+  };
+  const gx = Math.min((sx - bsR.left) / k, 12), gy = (sy - bsR.top) / k;
+  const bewegen = m => {
+    if (!aktiv) {
+      if (Math.hypot(m.clientX - sx, m.clientY - sy) < 6 || m.pointerType === "touch") return;
+      aktiv = true; merken(); inlineZu(); document.body.classList.add("ab-zieht");
+      const st0 = stVon();
+      if (!b.frei && st0) b.frei = { seite: L.seiten.find(p => p.stuecke.includes(st0))?.nr || 0, x: st0.x, y: st0.y };
+      if (wahl !== id) { wahl = id; wahlFrei = null; zeigeEig(); }
+    }
+    m.preventDefault();
+    const sEl = document.elementsFromPoint(m.clientX, m.clientY).map(x => x.closest?.(".ab-seite")).find(Boolean); if (!sEl) return;
+    const p = L.seiten[+sEl.dataset.seite]; if (!p || p.lhTeil) return;
+    const r = sEl.getBoundingClientRect(), st = stVon(), w = st?.w || 40, h = st?.h || 8, RAST = 9 / k;
+    let x = (m.clientX - r.left) / k - gx, y = (m.clientY - r.top) / k - gy;
+    // Rastpunkte: Seitenrand und Kanten der Aufgaben; über einer Aufgabe im Abstand der Aufgabenstellung, darunter im Bausteinabstand
+    const Lp = seiteL(p), x0 = Lp.m + (p.dx || 0), y0 = Lp.m + (p.dy || 0) + (p.nr === 0 && L.kopf.h ? L.kopf.h + 5 : 0);
+    const xs = [[x0, x0], [x0 + Lp.cw - w, x0 + Lp.cw]], ys = [[y0, y0]];
+    for (const s of p.stuecke) {
+      if (s.frei || s.umbruch || !s.h || s.b.id === id) continue;
+      xs.push([s.x, s.x], [s.x + s.w - w, s.x + s.w]);
+      ys.push([s.y - 2 - h, s.y - 2], [s.y + s.h + ABSTAND, s.y + s.h + ABSTAND], [s.y, s.y]);
+    }
+    const naechst = (v, l) => { let best = null; for (const [z, lin] of l) { const d = Math.abs(v - z); if (d <= RAST && (!best || d < best.d)) best = { d, z, lin }; } return best; };
+    const bx = naechst(x, xs), by = naechst(y, ys);
+    if (bx) x = bx.z; if (by) y = by.z;
+    x = Math.max(0, Math.min(p.W - 10, x)); y = Math.max(0, Math.min(p.H - 4, y));
+    b.frei = { seite: p.orig ?? p.nr, x: Math.round(x * 100) / 100, y: Math.round(y * 100) / 100 };
+    zeichne();
+    linienWeg(); if (bx) linie(sEl.isConnected ? sEl : $(`.ab-seite[data-seite="${p.nr}"]`), true, bx.lin); if (by) linie(sEl.isConnected ? sEl : $(`.ab-seite[data-seite="${p.nr}"]`), false, by.lin);
+  };
+  const ende = e => {
+    document.removeEventListener("pointermove", bewegen); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
+    linienWeg(); document.body.classList.remove("ab-zieht");
+    if (!aktiv) { if (e?.type !== "pointercancel" && Math.hypot(e.clientX - sx, e.clientY - sy) <= 10) klick(); return; }
+    geaendert(true);
+  };
+  document.addEventListener("pointermove", bewegen); document.addEventListener("pointerup", ende); document.addEventListener("pointercancel", ende);
+}
 function nebenBei(cx, cy, info) {
-  for (const el of $$(".ab-bs[data-id]:not(.umbruch):not(.fortsetzung)")) {
+  for (const el of $$(".ab-bs[data-id]:not(.umbruch):not(.fortsetzung):not(.frei)")) {
     if (el.dataset.id === info.id) continue;
     const r = el.getBoundingClientRect(); if (cy < r.top || cy > r.bottom || cx < r.left - 14 || cx > r.right + 14) continue;
     const rand = Math.min(70, r.width * .22), seite = cx < r.left + rand ? "links" : cx > r.right - rand ? "rechts" : null;
@@ -1532,7 +1586,8 @@ function nebenBei(cx, cy, info) {
 function reiheVon(id) {
   for (const p of L.seiten) {
     const st = p.stuecke.find(x => x.b.id === id && !x.off); if (!st) continue;
-    return p.stuecke.filter(x => !x.off && !x.umbruch && Math.abs(x.y - st.y) < .01).sort((a, b) => a.x - b.x).map(x => x.b.id);
+    if (st.frei) return [id];
+    return p.stuecke.filter(x => !x.off && !x.umbruch && !x.frei && Math.abs(x.y - st.y) < .01).sort((a, b) => a.x - b.x).map(x => x.b.id);
   }
   return [id];
 }
@@ -1555,7 +1610,7 @@ function zielBei(cx, cy) {
   for (const s of seiten) {
     const r = s.getBoundingClientRect();
     if (cx < r.left - 80 || cx > r.right + 80 || cy < r.top - 30 || cy > r.bottom + 30) continue;
-    const bs = $$(".ab-bs", s).filter(el => !el.classList.contains("fortsetzung"));
+    const bs = $$(".ab-bs", s).filter(el => !el.classList.contains("fortsetzung") && !el.classList.contains("frei"));
     // Einfügen vor dem ersten Baustein, dessen Mitte unter dem Zeiger liegt
     for (const el of bs) {
       const er = el.getBoundingClientRect();
@@ -1566,7 +1621,7 @@ function zielBei(cx, cy) {
     else best = { seite: s, index: doc.bs.length, y: (L.m + (L.seiten[+s.dataset.seite]?.dy || 0) + (s.dataset.seite === "0" && L.kopf.h ? L.kopf.h + 5 : 0)) * k };
     // nach dem letzten Baustein dieser Seite, falls auf der nächsten Seite noch etwas folgt
     const naechste = seiten[seiten.indexOf(s) + 1];
-    if (naechste) { const n = $$(".ab-bs", naechste).find(el => !el.classList.contains("fortsetzung")); if (n) best.index = idx(n.dataset.id); }
+    if (naechste) { const n = $$(".ab-bs", naechste).find(el => !el.classList.contains("fortsetzung") && !el.classList.contains("frei")); if (n) best.index = idx(n.dataset.id); }
     return best;
   }
   return null;
@@ -2024,7 +2079,11 @@ function inlinePos() {
   const f = stueckMitZone(inline.id, inline.zi), zEl = $(`.ab-bs[data-id="${inline.id}"] .ab-zone[data-zi="${inline.zi}"]`);
   if (!f || !zEl) { inlineZu(); return; }
   const mitte = $("#abMitte"), mr = mitte.getBoundingClientRect(), r = zEl.getBoundingClientRect(), z = f.z, el = inline.el;
-  Object.assign(el.style, { left: r.left - mr.left + mitte.scrollLeft + "px", top: r.top - mr.top + mitte.scrollTop + "px", width: r.width + "px" });
+  const st = f.st, wFrei = st.frei ? Math.max(r.width, ((st.sp?.W || L.W) - st.x - (z.x || 0) - 3) * k) : r.width;
+  Object.assign(el.style, { left: r.left - mr.left + mitte.scrollLeft + "px", top: r.top - mr.top + mitte.scrollTop + "px", width: wFrei + "px" });
+  // Eingabekasten nur so breit wie der Text (linksbündig), sonst wie das Feld
+  const eng = z.t === "text" && !z.tab && (!z.align || z.align === "links");
+  Object.assign(inline.ce.style, eng ? { width: "fit-content", minWidth: Math.min(r.width, 3 * z.size * AB.PT * k) + "px", maxWidth: "100%" } : { width: "", minWidth: "", maxWidth: "" });
   Object.assign(inline.ce.style, { fontSize: z.size * AB.PT * k + "px", lineHeight: z.lh || 1.45, minHeight: (z.size * AB.PT * (z.lh || 1.45)) * k + "px", textAlign: { mitte: "center", rechts: "right", block: "justify" }[z.align] || "left" });
 }
 function textDirekt(b, z, zi) {
@@ -2032,7 +2091,7 @@ function textDirekt(b, z, zi) {
   const el = document.createElement("div"); el.className = "ab-inline";
   const fam = AB.FAM[doc.s.schrift] || "GS";
   el.innerHTML = (z.plain ? "" : `<div class="ab-rich ab-inline-leiste">${RICH.map(([c, n, t, ic]) => `<button data-rich="${c}" data-tip="${n} · ${t}" tabindex="-1">${ic}</button>`).join("")}</div>`)
-    + `<div class="ab-ce ab-inline-ce" contenteditable="true" spellcheck="true" style="font-family:${fam},Andika;color:${z.farbe || formatStatus()?.farbe || "#16202b"};background:${z.bg || "#fff"};${z.b ? "font-weight:700;" : ""}">${z.plain ? esc((z.lies ? z.lies(b) : b[z.k]) || "") : zuRichHtml(z.lies ? z.lies(b) : b[z.k])}</div>`;
+    + `<div class="ab-ce ab-inline-ce" contenteditable="true" spellcheck="true" style="font-family:${fam},Andika;color:${z.farbe || (String((z.lies ? z.lies(b) : b[z.k]) || "").trim() ? formatStatus()?.farbe : "") || "#16202b"};background:${z.bg || "#fff"};${z.b ? "font-weight:700;" : ""}">${z.plain ? esc((z.lies ? z.lies(b) : b[z.k]) || "") : zuRichHtml(z.lies ? z.lies(b) : b[z.k])}</div>`;
   $("#abMitte").appendChild(el);
   const ce = $(".ab-ce", el);
   inline = { id: b.id, zi, el, ce };
@@ -2627,6 +2686,7 @@ function bindeFelder(box, d, istBaustein) {
       const f = { id: uid(), src: d.src, ratio: d.ratio, w, x: st ? st.x + (st.w - w) / 2 : 30, y: st ? st.y : 40, seite: st ? st.seite : 0, rahmen: d.rahmen };
       doc.frei.push(f); doc.bs.splice(idx(d.id), 1); wahl = null; wahlFrei = f.id; geaendert(true);
     }
+    else if (a === "ablauf") { merken(); delete d.frei; delete d.fw; geaendert(true); }
     else if (a === "freiZurueck") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); const b = { ...neuerBaustein("bild"), src: d.src, ratio: d.ratio, rahmen: d.rahmen }; doc.bs.push(b); wahlFrei = null; wahl = b.id; geaendert(true); }
     else if (a === "freiweg") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); wahlFrei = null; geaendert(true); }
     else if (a === "klasseAlle") { merken(); for (const b of doc.bs) { const kv = AB.klassenVorgabe?.(b.typ, doc.s.klasse); if (kv) { Object.assign(b, kv); B[b.typ].gen?.(b); } } geaendert(true); }
@@ -2935,7 +2995,7 @@ function binden() {
         mehrUmschalten(id, tr ? tr.n : null); return;
       }
       if (e.button === 0) mehrAus();
-      ziehStart(e, { id, klick: () => {
+      const klick = () => {
         // Klick aufs Blatt: Eingabefelder der Seitenleiste verlassen, damit Entf den Baustein löscht
         if (document.activeElement?.closest?.("#abEig, #abBand")) document.activeElement.blur();
         // Treffer bestimmen, bevor sich durch die Auswahl das Layout verschiebt
@@ -2950,7 +3010,10 @@ function binden() {
         // Klick auf Schreiblinien (in jedem Baustein): Lineatur direkt wechseln
         if (aufLin) { const b = doc.bs.find(x => x.id === id); if (b) { linPop(b, "lin", pt); return; } }
         if (zi >= 0) zoneOeffnen(id, zi, pt);
-      } });
+      };
+      const bb = doc.bs.find(x => x.id === id);
+      if (bb?.typ === "text" && !bb.fest && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand")) textFreiZiehen(e, id, klick);
+      else ziehStart(e, { id, klick });
       return;
     }
     if (e.target.closest(".ab-seite") || e.target === seiten || e.target.id === "abMitte") nachTipp(e, () => { mehrAus(); if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } });

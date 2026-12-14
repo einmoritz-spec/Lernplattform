@@ -1329,3 +1329,10 @@ body.ab-dunkel .ab-rail button.an,body.ab-dunkel .ab-bro-nav button.an,body.ab-d
 body.ab-dunkel .ab-bro-vs{background:#262626}
 body.ab-dunkel .ab-bro-vs svg{filter:invert(1) hue-rotate(180deg) contrast(.78) brightness(1.36)}
 body.ab-dunkel .ab-bro-stern{background:rgba(40,40,40,.9)}
+/* Freie Textfelder: Rastlinien beim Ziehen */
+.ab-rastlinie{position:absolute;z-index:25;height:0;border-top:1px dashed #e0457b;pointer-events:none}
+.ab-rastlinie.senk{width:0;height:auto;border-top:0;border-left:1px dashed #e0457b}
+.ab-bs.frei{cursor:move}
+.ab-bs.frei .ab-zone.text{cursor:text}
+/* Eingabefelder auf dem Blatt im dunklen Modus wie das Blatt selbst */
+@media screen{body.ab-dunkel .ab-inline-ce,body.ab-dunkel .ab-elinline span,body.ab-dunkel .ab-grinline div{filter:invert(1) hue-rotate(180deg) contrast(.78) brightness(1.36)}}
