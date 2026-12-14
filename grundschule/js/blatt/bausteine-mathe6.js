@@ -594,7 +594,7 @@ baustein("vergroessern", {
     if (!teile.length) return { h: 12, svg: txt(0, 7, "Zeichne rechts eine geschlossene Figur.", { fam: c.fam, size: c.size * .8, farbe: G }), br: [] };
     // Karopapier über die ganze Blattbreite; passen mehrere Aufgaben nebeneinander, teilen sie sich ein Karofeld
     // (durch eine kräftigere Linie getrennt). Teilaufgaben a), b) … stehen oben links im jeweiligen Bereich.
-    const maxCols = Math.floor((c.w + .01) / cs), mitTeil = d.teile && teile.length > 1, art = d.teileArt || "teil";
+    const maxCols = Math.floor((c.w + .01) / cs), mitBu = d.teile && teile.length > 1, mitTeil = mitBu || (AB.teilSymAn(d) && teile.length > 1), art = d.teileArt || "teil";
     teile.forEach(t => { t.cols = Math.min(t.cols, maxCols); });
     const streifen = []; let belegt = 0;
     teile.forEach((t, i) => { if (!streifen.length || belegt + 1 + t.cols > maxCols) { streifen.push([]); belegt = 0; } else belegt += 1; streifen[streifen.length - 1].push(i); t.x0 = belegt; belegt += t.cols; });
@@ -616,7 +616,13 @@ baustein("vergroessern", {
         const t = teile[i];
         if (k > 0) b += S.linie(t.x0 * cs - cs / 2, 0, t.x0 * cs - cs / 2, H, { farbe: "#7f93ab", d: .35 });
         b += zeichne(t, rows);
-        if (mitTeil && (art !== "reihe" || k === 0)) b += txt(t.x0 * cs + 1, cs * .8, AB.teilName(art === "reihe" ? ri : nr), { fam: "Andika", size: 11, b: true, ohneTx: true });
+        const ti = art === "reihe" ? ri : nr;
+        if (art !== "reihe" || k === 0) {
+          const bw = mitBu ? AB.txtBreite(AB.teilName(ti), { fam: "Andika", size: 11, b: true }) + .8 : 0, sx = t.x0 * cs + 1 + bw, sy = cs * .8 - 4.1;
+          if (mitBu) b += txt(t.x0 * cs + 1, cs * .8, AB.teilName(ti), { fam: "Andika", size: 11, b: true, ohneTx: true });
+          if (d.teilSym?.[ti]) b += AB.symbol(d.teilSym[ti], sx, sy, 4.4);
+          svg += `<desc data-tslot="${ti}" data-x="${(sx).toFixed(2)}" data-y="${(y + sy).toFixed(2)}"></desc>`;
+        }
         nr++;
         svg += hit(i, t.x0 * cs, y, t.cols * cs, H);
       });
