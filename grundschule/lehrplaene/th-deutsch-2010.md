@@ -22,8 +22,7 @@ Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz
 - Fragen stellt,
 - Verfahren erprobt,
 - Entscheidungen begründet,
-- Lernergebnisse verständlich, aufgaben- und adressatenadäquat präsentiert (mündlich, schrift-
-lich und medial unterstützt),
+- Lernergebnisse verständlich, aufgaben- und adressatenadäquat präsentiert (mündlich, schriftlich und medial unterstützt),
 - Kommunikationstechniken und -strategien situationsadäquat anwendet,
 - sprachliches Vorwissen und sein Weltwissen einbezieht und nutzt.
 Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er
@@ -42,7 +41,7 @@ Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen Der Sch
 #### th10-d-g2 | Fachspezifische Kompetenzen | 6
 Der Deutschunterricht entwickelt Sprechen, Zuhören und Verstehen, Lesen, Schreiben, Einsichten in die kulturelle und interkulturelle Bedeutung der Sprache und Einsichten in Sprachstrukturen. Dabei werden das Lese- und Schreibinteresse der Kinder, der Erwerb grundlegender Lese- und Schreibfähigkeiten und die Anwendung der geschriebenen Sprache situationsangemessen, sachgemäß, partnerbezogen und zielgerichtet in lebensnahen Situationen gefördert.
 In Verbindung mit Fremdsprachen sowie Erst- und Familiensprachen der Kinder wird die Entwicklung von Sprachkompetenz als Schlüsselqualifikation verstanden, um Sprachen lebenslang zu lernen. Dabei sollen Synergien zwischen Muttersprache und Fremdsprache entdeckt und genutzt werden.
-Die fachspezifischen Kompetenzen (vgl. Kapitel 2) sind Ausdruck des Fachprofils des Deutschunterrichts. Sie orientieren sich am Thüringer Bildungsplan für Kinder bis 10 Jahre und an den Nationalen Bildungsstandards Deutsch für den Primarbereich 4 . Zudem bilden sie den aktuellen fachdidaktischen Stand der Diskussion zu kompetenzorientierten Zielen des Deutschunterrichts in der Grundschule ab.
+Die fachspezifischen Kompetenzen (vgl. Kapitel 2) sind Ausdruck des Fachprofils des Deutschunterrichts. Sie orientieren sich am Thüringer Bildungsplan für Kinder bis 10 Jahre und an den Nationalen Bildungsstandards Deutsch für den Primarbereich. Zudem bilden sie den aktuellen fachdidaktischen Stand der Diskussion zu kompetenzorientierten Zielen des Deutschunterrichts in der Grundschule ab.
 Der Schüler erwirbt fachspezifische Kompetenzen in den Lernbereichen:
 - Hör-/Hör-Sehverstehen
 - Sprechen
@@ -54,9 +53,8 @@ In diesem Kontext erhalten die Lernkompetenzen eine fachspezifische Ausprägung.
 ## Kompetenzen bis Klassenstufe 4
 ### Hör-/Hör-Sehverstehen
 #### th10-d-1 | Lernausgangslage und Ziel | 7
-Die erste Kontaktaufnahme mit der Umwelt erfolgt nach der Geburt vor allem über das Hören und Sehen. Das Kind erschließt besonders über diese beiden Sinne seine Umwelt und nimmt an ihr teil. In der Kontaktaufnahme mit Erwachsenen kann es Mimik, Gestik, Sprechbewegungen und stimmliche Gestaltung gut beobachten und lernt diese im Zuhören und Zusehen zu deuten 5 .
+Die erste Kontaktaufnahme mit der Umwelt erfolgt nach der Geburt vor allem über das Hören und Sehen. Das Kind erschließt besonders über diese beiden Sinne seine Umwelt und nimmt an ihr teil. In der Kontaktaufnahme mit Erwachsenen kann es Mimik, Gestik, Sprechbewegungen und stimmliche Gestaltung gut beobachten und lernt diese im Zuhören und Zusehen zu deuten.
 Mit Beginn der Grundschulzeit entwickelt der Schüler sein bis dahin erworbenes Hörverstehen weiter. Dabei trainiert er die Fähigkeit zur Konzentration und Steuerung seiner Aufmerksamkeit. Er nutzt verschiedene Hörsituationen, um sich im aufmerksamen, genauen und verstehenden Zuhören zu üben, indem er sich auf sein Gegenüber einstellt, gehörte Inhalte aufnimmt und sich mit diesen auseinandersetzt. Der Schüler lernt, sich beim Zuhören auf das Wesentliche zu konzentrieren und nutzt unterstützende Arbeitsmethoden, um auf Gehörtes zu reagieren.
-das netz, 2008 Bildungsstandards im Fach Deutsch für den Primarbereich; Beschluss vom 15.10.2004. München, Neuwied: Luchterhand, 2005, S. 17
 #### th10-d-2 | Kompetenzen | 8
 [Schuleingangsphase]
 - akustisch und rhythmisch wahrnehmen, z. B
@@ -74,14 +72,10 @@ das netz, 2008 Bildungsstandards im Fach Deutsch für den Primarbereich; Beschlu
 - Texten verstehend zuhören: Hör- bzw. Hör-Sehtexten, z. B. Hörspiele, • Videos
   - vorgelesenen literarischen und nicht literarischen Texten
 - zentrale Aussagen von Redebeiträgen verstehen
-- durch aktives Zuhören und auch Sehen aus unterschiedlichen Textsorten gezielt Informa-
-[Schuleingangsphase und Klassenstufe 4]
-- zuhören und
-[Klassenstufe 4]
-tionen aufnehmen, z. B. Reime, Gedichte, Lieder, Märchen, Geschichten, Fantastisches, Interviews, Beschreibungen, Berichte, Spielanleitungen, Filme, Filmausschnitte,
+- durch aktives Zuhören und auch Sehen aus unterschiedlichen Textsorten gezielt Informationen aufnehmen, z. B. Reime, Gedichte, Lieder, Märchen, Geschichten, Fantastisches, Interviews, Beschreibungen, Berichte, Spielanleitungen, Filme, Filmausschnitte,
 - andere Sprachen erkennen
 [Schuleingangsphase]
-diese verstehen, z. B. Gespräche und kurze Geschichten, Reime, Lieder, Märchen, Beschreibungen und Spielanleitungen,
+- zuhören und diese verstehen, z. B. Gespräche und kurze Geschichten, Reime, Lieder, Märchen, Beschreibungen und Spielanleitungen,
 - neben der eigenen auch andere Sprachen wahrnehmen
 [Methodenkompetenz · Schuleingangsphase]
 - Laute in vorgesprochenen Wörtern erfassen, z. B
@@ -199,7 +193,7 @@ Dialogisches Sprechen
 - seine Kompetenzentwicklung einschätzen
 ### Leseverstehen
 #### th10-d-5 | Lernausgangslage und Ziel | 11
-Das Kind beginnt schon frühzeitig, Erwachsene beim Lesen zu beobachten und das Lesen nachzuahmen. Es kann Kinderbücher handhaben und lässt sich diese gern vorlesen. Dabei entwickelt es eine Vorstellung davon, dass Lesen ein Mittel der Verständigung mit sich selbst und der Welt ist 7 .
+Das Kind beginnt schon frühzeitig, Erwachsene beim Lesen zu beobachten und das Lesen nachzuahmen. Es kann Kinderbücher handhaben und lässt sich diese gern vorlesen. Dabei entwickelt es eine Vorstellung davon, dass Lesen ein Mittel der Verständigung mit sich selbst und der Welt ist.
 Zu Beginn der Grundschulzeit verfügt der Schüler bereits über individuelle Zugänge zu Symbolen und Schriftzeichen. Ebenso besitzt er Erfahrungen mit altersgemäßer Kinderliteratur. Der Anfangsunterricht im Lesen und Schreiben orientiert sich an den individuellen Unterschieden der Kinder sowie an den Erkenntnissen der Sprach- und Leseforschung.
 Im Mittelpunkt dieses Lernbereiches steht das sinnverstehende Lesen literarischer und nicht literarischer Texte.
 Außerdem entwickelt der Schüler Fähigkeiten im Umgang mit nonverbalen Zeichensystemen. Er erweitert seine Vorstellungen und sein Wissen über die Welt und entwickelt dabei Leseinteresse, Lesefreude und Lesegewohnheiten. Dadurch erhält er auch Zugänge zu den Erfahrungen und Gefühlswelten anderer Menschen.
@@ -313,7 +307,7 @@ Der Schüler lernt die bewusste Anwendung von Lesestrategien und Lesetechniken, 
 - seine Kompetenzentwicklung einschätzen, z. B. mit Hilfe eines Portfolios
 ### Schreiben
 #### th10-d-7 | Lernausgangslage und Ziel | 14
-Bereits vor Schulbeginn hat das Kind ein ausgeprägtes Interesse an Zeichen, Symbolen und Schrift, schreibt Kritzelbriefe und hinterlässt auf unterschiedlichen Materialien selbst produzierte Spuren. Es entwickelt im Dialog mit erwachsenen Bezugspersonen und anderen Kindern seinen individuellen Wortschatz 8 .
+Bereits vor Schulbeginn hat das Kind ein ausgeprägtes Interesse an Zeichen, Symbolen und Schrift, schreibt Kritzelbriefe und hinterlässt auf unterschiedlichen Materialien selbst produzierte Spuren. Es entwickelt im Dialog mit erwachsenen Bezugspersonen und anderen Kindern seinen individuellen Wortschatz.
 Mit Beginn der Grundschulzeit gewinnt der Schüler aufbauend auf seinen Vorkenntnissen, in der Auseinandersetzung mit Geschriebenem Einsichten in den Aufbau und die Struktur der Sprache. Der Schüler eignet sich in einem Schreiblehrgang die Druckschrift an.
 Zu altersgemäßen Schreibanlässen kann er sich offen und gebunden äußern. Er entwickelt eigene Schreibideen und kann diese unter Verwendung verschiedener sprachlicher Mittel umsetzen. Darstellungsarten werden unter Beachtung von Absicht, Adressat und Verwendungszweck genutzt. Der Schüler nutzt den individuellen, den Klassen- und Schreibwortschatz. Diese festigt er in vielfältigen selbstständigen und angeleiteten Übungssituationen. Dabei erfährt er die Bedeutung des richtigen Schreibens im Sinne der Entwicklung von Rechtschreibbewusstsein und Fehlersensibilität. Er lernt Überarbeitungsmöglichkeiten kennen. Im handlungsorientierten Umgang entdeckt der Schüler, dass der Schriftsprache Regelmäßigkeiten zugrunde liegen. Er lernt Strategien und Arbeitstechniken kennen und nutzt individuelle Lernwege.
 #### th10-d-8 | Kompetenzen | 14
@@ -351,8 +345,8 @@ Zu altersgemäßen Schreibanlässen kann er sich offen und gebunden äußern. Er
 - Wörter mit rechtschriftlichen Besonderheiten
 - Satzzeichen richtig setzen
 [Schuleingangsphase und Klassenstufe 4]
-- – Zeichen der wörtlichen Rede richtig verwenAusrufezeichen
-- den
+- Zeichen der wörtlichen Rede richtig verwenden
+- Ausrufezeichen
 [Schuleingangsphase]
 - Fragezeichen
 [Schuleingangsphase und Klassenstufe 4]
@@ -437,7 +431,7 @@ Zu altersgemäßen Schreibanlässen kann er sich offen und gebunden äußern. Er
 - seine Kompetenzentwicklung einschätzen, z. B. mit Hilfe eines Portfolios
 ### Über Sprache, Sprachverwendung und Sprachenlernen reflektieren
 #### th10-d-9 | Lernausgangslage und Ziel | 17
-Wenn das Kind in die Schule kommt, verfügt es bereits über individuelle Spracherfahrungen, ein Grundwissen an grammatischen Strukturen sowie einen unterschiedlich ausgeprägten Wortschatz. Es ist an Sprache als Gegenstand des Nachdenkens interessiert 9 .
+Wenn das Kind in die Schule kommt, verfügt es bereits über individuelle Spracherfahrungen, ein Grundwissen an grammatischen Strukturen sowie einen unterschiedlich ausgeprägten Wortschatz. Es ist an Sprache als Gegenstand des Nachdenkens interessiert.
 Während der Grundschulzeit lernt der Schüler Arbeitsverfahren kennen, mit deren Hilfe Sprache untersucht werden kann. Auf dieser Basis kann er in geeigneten lebensnahen Sprachhandlungssituationen seine individuellen Vorstellungen von Sprache systematisch weiterentwickeln, Entdeckungen an Sprache machen und darüber reflektieren. Unterricht muss daher von Anfang an die Möglichkeit zum Entdecken, Experimentieren, Ermitteln und Erproben schaffen. Dabei gewinnt der Schüler Einsichten und Erkenntnisse über sprachliche Mittel und kann Fachbegriffe sicher verwenden. Der Schüler entwickelt Toleranz und Offenheit gegenüber Herkunfts- und Fremdsprachen.
 #### th10-d-10 | Kompetenzen | 17
 [Schuleingangsphase]
@@ -554,7 +548,7 @@ Während der Grundschulzeit lernt der Schüler Arbeitsverfahren kennen, mit dere
 #### th10-d-l0 | Leistungseinschätzung | 20
 Bis zur Veröffentlichung einer fachlichen Empfehlung des Thüringer Ministeriums für Bildung, Wissenschaft und Kultur gelten folgende Ausführungen.
 #### th10-d-l1 | Grundsätze | 20
-Für die Leistungseinschätzung ergeben sich die Anforderungen aus den Lernzielen des Lehrplans und werden entsprechend der Klassensituation und den im Unterrichtsprozess bearbeiteten Inhalten unter Berücksichtigung der drei Anforderungsbereiche konkretisiert 10 . Alle Lernbereiche des Faches Deutsch sind bei der Leistungseinschätzung zu berücksichtigen.
+Für die Leistungseinschätzung ergeben sich die Anforderungen aus den Lernzielen des Lehrplans und werden entsprechend der Klassensituation und den im Unterrichtsprozess bearbeiteten Inhalten unter Berücksichtigung der drei Anforderungsbereiche konkretisiert. Alle Lernbereiche des Faches Deutsch sind bei der Leistungseinschätzung zu berücksichtigen.
 Die der Bewertung zugrunde liegenden Kriterien sollten nachvollziehbar sein und dem Schüler bekannt gegeben werden. Diese werden aus der Zielbeschreibung für die Sach-, Methoden- sowie Selbst- und Sozialkompetenz hergeleitet und für die Lernbereiche konkretisiert.
 Die Verwendung eines individuellen Bezugssystems ermöglicht es, individuelle Lern- und Leistungsprofile zu entwickeln und bietet deshalb günstige Voraussetzungen für differenzierte Maßnahmen hinsichtlich der Entwicklung von Sprachkompetenzen.
 Zur Leistungsbewertung im Deutschunterricht der Grundschule dienen neben schriftlichen und mündlichen Formen auch integrative Lernzielkontrollen. Integrative Lernzielkontrollen beinhalten Aufgaben aus mehreren Lernbereichen. Dabei werden auch Rechtschreibleistungen in Abhängigkeit vom Ziel der jeweiligen Aufgabenstellung bewertet. Die Leistungsfeststellung und Bewertung im Bereich der Rechtschreibung erfordern eigenständige Aufgabenformate und Bewertungskriterien.
@@ -564,7 +558,6 @@ Anders als bei der Bewertung schriftlicher Leistungen stellt die Bewertung münd
 In vorgegebenen Sprachhandlungssituationen ist eine isolierte Kenntnisüberprüfung nicht Gegenstand der Leistungsbewertung. Ebenso sollte das Vorlesen unbekannter Texte nicht bewertet werden.
 #### th10-d-l2 | Kriterien | 20
 Die Kriterien der Leistungseinschätzung ergeben sich aus den Zielbeschreibungen der Kompetenzbereiche im vorliegenden Lehrplan und können sich auf die Qualität des zu erwartenden Produktes, des Lernprozesses und auch auf die Präsentation des Arbeitsergebnisses beziehen. Nicht alle nachfolgenden Kriterien müssen zwingend in jede Form der Leistungsbewertung einfließen. Für Aussagen über die Angemessenheit, Qualität und Komplexität der Anforderungen stellen die Anforderungsbereiche einen Orientierungsrahmen dar, in dem sich die Leistungen von Schülern erfahrungsgemäß bewegen.
-verwiesen.
 Die nachfolgend aufgeführten möglichen Kriterien treffen auf alle Lernbereiche zu und sollten entsprechend der Aufgabenstellung in die Leistungseinschätzung einbezogen werden.
 Produktbezogene Kriterien
 - sprachliche Korrektheit

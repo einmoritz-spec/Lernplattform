@@ -56,15 +56,12 @@ Die Lernbereiche im Fach Heimat- und Sachkunde selbst weisen eine hohe Komplexit
 #### th15-s-g2 | Fachspezifische Kompetenzen | 8
 Die fachspezifischen Kompetenzen (vgl. 2.1 - 2.4) im Fach Heimat- und Sachkunde konkretisieren verschiedene Perspektiven auf die Welt und zielen auf eine Orientierung in der Welt. Der Schüler kann
 - Lebewesen und Lebensräume verstehen, d. h.
-- Merkmale von Lebewesen beschreiben (Ernährung, Atmung, Wachstum, Bewegung, Fort-
-pflanzung),
+- Merkmale von Lebewesen beschreiben (Ernährung, Atmung, Wachstum, Bewegung, Fortpflanzung),
 - verantwortlich mit der Natur umgehen,
 - natürliche Lebensräume als Wirkungszusammenhänge wahrnehmen,
 - Natur und Technik verstehen, d. h.
-- Phänomene wahrnehmen, beobachten und sachorientiert beschreiben, vergleichen und Ver-
-allgemeinerungen ableiten,
-- Fragen und Probleme themenbezogen formulieren, Erklärungen suchen und Lösungen ent-
-werfen,
+- Phänomene wahrnehmen, beobachten und sachorientiert beschreiben, vergleichen und Verallgemeinerungen ableiten,
+- Fragen und Probleme themenbezogen formulieren, Erklärungen suchen und Lösungen entwerfen,
 - einfache Funktionen technischer Geräte nutzen,
 - das Verhältnis von Natur und Technik in seiner Entwicklung und Problematik erläutern,
 - die unbelebt scheinende Natur als Resultat von natürlichen Veränderungen während großer
@@ -76,16 +73,13 @@ Zeiträume verstehen,
 - öffentliche und private Räume charakterisieren und ihre gesellschaftlichen bzw. individuellen
 Funktionen erfassen,
 - die Veränderungen von Räumen auf natürliche oder anthropogene Ursachen beziehen,
-- die Geschichte eines Lebensraumes als Wechsel von Erschließung, Gestaltung und Nut-
-zung durch den Menschen begreifen,
-- den Zusammenhang von Erforschung, Gestaltung und Nutzung der Natur durch den Men-
-schen erläutern,
+- die Geschichte eines Lebensraumes als Wechsel von Erschließung, Gestaltung und Nutzung durch den Menschen begreifen,
+- den Zusammenhang von Erforschung, Gestaltung und Nutzung der Natur durch den Menschen erläutern,
 - Gesellschaften mit den Individuen in ihren vielfältigen Relationen verstehen, d. h.
 - sich mit politisch-sozialen Problemen auseinandersetzen,
 - ökonomische, ökologische und soziale Grundlagen des Zusammenlebens erschließen,
 - Riten, Bräuche und Lebensweisen für die Sinn- und Wertorientierung erforschen,
-- die Entstehung von Konflikten analysieren und Möglichkeiten zu ihrer Vermeidung erkennen
-und anwenden,
+- die Entstehung von Konflikten analysieren und Möglichkeiten zu ihrer Vermeidung erkennen und anwenden,
 - Institutionen als notwendige Strukturen von Gesellschaften verstehen,
 - Migration als zeitloses Problem begreifen,
 - Kooperation oder Konfrontation zwischen Kulturen in Ansätzen verstehen.
@@ -637,7 +631,7 @@ notwendige Schutzmaßnahmen ableiten.
 #### th15-s-l0 | Leistungseinschätzung | 25
 Bis zur Veröffentlichung einer fachlichen Empfehlung des Thüringer Ministeriums für Bildung, Wissenschaft und Kultur gelten folgende Ausführungen.
 #### th15-s-l1 | Grundsätze | 26
-Im Fach Heimat- und Sachkunde stehen die Perspektiven einer komplexen Welt in ihren vielfältigen Relationen im Mittelpunkt, deshalb erfolgt die Einschätzung der Kompetenzentwicklung des Schülers ganzheitlich und bezieht alle Lernkompetenzen ein. Um die gesamte Lernentwicklung des Schülers zu erfassen und zu reflektieren wird vorausgesetzt, dass die individuelle Leistung mit Hilfe geeigneter Instrumente beobachtet, analysiert und eingeschätzt wird 9 .
+Im Fach Heimat- und Sachkunde stehen die Perspektiven einer komplexen Welt in ihren vielfältigen Relationen im Mittelpunkt, deshalb erfolgt die Einschätzung der Kompetenzentwicklung des Schülers ganzheitlich und bezieht alle Lernkompetenzen ein. Um die gesamte Lernentwicklung des Schülers zu erfassen und zu reflektieren wird vorausgesetzt, dass die individuelle Leistung mit Hilfe geeigneter Instrumente beobachtet, analysiert und eingeschätzt wird.
 Die Anforderungen an die Leistungseinschätzung werden entsprechend der Klassensituation und den im Unterrichtsprozess bearbeiteten Inhalten unter Berücksichtigung der verschiedenen Anforderungsbereiche konkretisiert. Die Aufgabenstellungen sind so zu formulieren, dass alle Kompetenzen angemessen berücksichtigt werden. Der zu erreichende Stand der fachspezifischen Kompetenzen im Fach Heimat- und Sachkunde ist im Lehrplan für Sach-, Methoden-, Sozial- und Selbstkompetenz ausgewiesen.
 Zur Leistungseinschätzung können auch Beobachtungen bei Experimenten, bei Präsentationen, beim Umgang mit Materialien, Geräten und mit Lebewesen, beim Verhalten in Diskussionen einbezogen werden.
 Im Fach Heimat- und Sachkunde gibt es Lernkompetenzen, die sich einer Leistungseinschätzung entziehen, jedoch als Elemente der Persönlichkeitsentwicklung beschrieben werden können. So ist aus ethischen und weltanschaulichen Gründen bei den Themen zur Sexualerziehung von einer Bewertung abzusehen.
@@ -655,7 +649,6 @@ Prozessbezogene Kriterien
 - Qualität und Quantität der Erfüllung von Erkundungsaufträgen
 - Qualität der Selbsteinschätzung von Arbeitsergebnissen
 - Grad der kooperativen Arbeit
-verwiesen.
 - Qualität der Planung, Durchführung und Auswertung von Experimenten
 - Grad der Selbstständigkeit bei der Erfüllung von Aufgaben in der Klasse
 Präsentationsbezogene Kriterien
@@ -666,8 +659,7 @@ Die nachfolgend aufgeführten möglichen Kriterien haben lernbereichsspezifische
 Lebewesen und Lebensräume
 - Qualität der Blätter- und Früchtesammlung (Vollständigkeit, Sauberkeit, Sorgfalt, korrektes
 Beschriften)
-- Qualität der Präsentation von Erkundungsergebnissen (Vollständigkeit, Sauberkeit, Sorgfalt,
-angemessene Visualisierung) Natur und Technik
+- Qualität der Präsentation von Erkundungsergebnissen (Vollständigkeit, Sauberkeit, Sorgfalt, angemessene Visualisierung)
 - Qualität von Langzeitbeobachtungen des Wetters
 - Qualität der Durchführung einfacher Versuche
 - Grad der Sicherheit in der Handhabung einfacher technischer Geräte beim Experimentieren
