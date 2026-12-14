@@ -12,7 +12,7 @@ function masse(s) { return s.format === "quer" ? { W: 297, H: 210 } : { W: 210, 
 function ctxBasis(doc, loes) {
   const s = doc.s;
   const linK = AB.setzeLinEigen(s);
-  return { fam: FAM[s.schrift] || "GS", size: s.groesse || 15, lh: 1.45, lin: s.lin || "2", linK, loes: !!loes, doc };
+  return { fam: FAM[s.schrift] || "GS", size: s.groesse || 15, lh: 1.45, lin: s.lin || "2", linK, loes: !!loes, nrStil: s.nrStil || "kreis", doc };
 }
 
 /* Schriftart und -größe können je Baustein abweichen (Start → Schrift bei gewähltem Baustein) */
@@ -51,16 +51,27 @@ function kopf(doc, w) {
 }
 
 /* Arbeitsanweisung über einem Baustein */
+/* Aufgabennummer in der gewählten Darstellung (Blatt → Nummern); nicht als Text bearbeitbar, Klick öffnet die Auswahl.
+   Liefert { svg, w } – w = Platz bis zum Text; Mittellinie wie die erste Textzeile */
+const NR_STILE = [["kreis", "Kreis"], ["voll", "Kreis gefüllt"], ["kasten", "Kasten"], ["bogen", "Mit Bogen"], ["punkt", "1."], ["klammer", "1)"], ["fett", "Nur Zahl"]];
+function nummer(nr, c, d = c.size * PT) {
+  const stil = c.nrStil || "kreis", r = d * .56, cy = d * .62, by = cy + d * .3, fs = c.size * .78, t = String(nr);
+  const o = { fam: "Andika", size: fs, b: true, anchor: "mitte", ohneTx: true };
+  const tw = AB.txtBreite(t, { fam: "Andika", size: fs, b: true });
+  if (stil === "voll") return { svg: S.kreis(r, cy, r, { fill: "#2f3a46", farbe: "#2f3a46" }) + txt(r, by, t, { ...o, farbe: "#fff" }), w: 2 * r + 2.2 };
+  if (stil === "kasten") { const w = Math.max(2 * r, tw + 1.6); return { svg: S.rect(0, cy - r, w, 2 * r, { d: .35, rx: .6 }) + txt(w / 2, by, t, o), w: w + 2.2 }; }
+  if (stil === "bogen") { const w = tw + .8, h = r * 1.15; return { svg: txt(w / 2 - .2, by, t, o) + `<path d="M${(w + .6).toFixed(2)} ${(cy - h).toFixed(2)} Q${(w + 2.4).toFixed(2)} ${cy.toFixed(2)} ${(w + .6).toFixed(2)} ${(cy + h).toFixed(2)}" fill="none" stroke="#2f3a46" stroke-width=".35" stroke-linecap="round"/>`, w: w + 4 }; }
+  if (stil === "punkt" || stil === "klammer" || stil === "fett") { const tt = t + (stil === "punkt" ? "." : stil === "klammer" ? ")" : ""), w = AB.txtBreite(tt, { fam: "Andika", size: fs, b: true }); return { svg: txt(0, by, tt, { ...o, anchor: "links" }), w: w + 2.2 }; }
+  return { svg: S.kreis(r, cy, r, { d: .35 }) + txt(r, by, t, o), w: 2 * r + 2.2 };
+}
 function anweisung(b, c, nr) {
   const def = B[b.typ]; if (def.anw === undefined) return null;
   const text = (b.anw || "").trim();
   if (!text && !nr && !(b.sym || []).length && !b.niveau) return null;
   const d = c.size * PT, r = d * .56;
   let xx = 0, svg = "";
-  if (nr) {
-    svg += S.kreis(r, d * .62, r, { d: .35 }) + txt(r, d * .62 + d * .3, String(nr), { fam: "Andika", size: c.size * .78, b: true, anchor: "mitte" });
-    xx = 2 * r + 2.2;
-  }
+  let nrZone = null;
+  if (nr) { const n = nummer(nr, c, d); svg += n.svg; xx = n.w; nrZone = { t: "nr", x: -.5, y: 0, w: n.w - 1, h: d * 1.25 }; }
   for (const sy of b.sym || []) { svg += symbol(sy, xx, d * .62 - d * .55, d * 1.1); xx += d * 1.1 + 1.6; }
   if ((b.sym || []).length) xx += .6;
   const sternW = b.niveau ? b.niveau * d * .62 + 2 : 0;
@@ -68,7 +79,7 @@ function anweisung(b, c, nr) {
   svg += t.svg;
   for (let i = 0; i < (b.niveau || 0); i++) svg += stern(c.w - (b.niveau - i) * d * .62 + d * .28, d * .55, d * .26, "#e0a400", "#c38b00");
   const h = Math.max(t.h, d * 1.3);
-  return { h, svg, zone: { t: "text", k: "anw", x: xx, y: 0, w: c.w - xx - sternW, h, size: c.size, lh: 1.3 } };
+  return { h, svg, nrZone, zone: { t: "text", k: "anw", x: xx, y: 0, w: c.w - xx - sternW, h, size: c.size, lh: 1.3 } };
 }
 
 /* einen Baustein rendern (mit Zwischenspeicher) */
@@ -157,7 +168,7 @@ function skaliert(b, c, fn) {
 function rendere(b, c, nr) {
   if (b.bsp && B[b.typ]?.beispiel) c = { ...c, beispiel: true };
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
-  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + "|" + nr + "|" + JSON.stringify(lhB) + JSON.stringify(lhA);
+  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA);
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
   if (def?.nummer) c = { ...c, nr: nr || 0 };
@@ -209,7 +220,7 @@ function rendere(b, c, nr) {
     if (a) {
       const off = a.h + (body.h ? 2 : 0);
       r = { autoSk: body.autoSk, eng, kopfSvg: a.svg, bodySvg: body.svg, h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off, zieh: body.zieh,
-        zonen: [a.zone, ...(feld ? [{ ...feld, y: off }] : []), ...(body.zonen || []).map(z => ({ ...z, y: z.y + off }))] };
+        zonen: [a.zone, ...(a.nrZone ? [a.nrZone] : []), ...(feld ? [{ ...feld, y: off }] : []), ...(body.zonen || []).map(z => ({ ...z, y: z.y + off }))] };
     } else r = { ...body, eng, br: body.br || [], kopfH: 0, zonen: [...(feld ? [feld] : []), ...(body.zonen || [])] };
     r.tx = tx;
   } catch (e) {
@@ -335,5 +346,5 @@ function seiteSvg(L0, p, doc, o = {}) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="#fff"/>${svg}</svg>`;
 }
 
-Object.assign(AB, { ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
+Object.assign(AB, { nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();
