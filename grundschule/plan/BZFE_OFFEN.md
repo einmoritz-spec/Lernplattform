@@ -3,7 +3,7 @@
 Stand 14.12.2026, nach Umsetzung von `BZFE_PLAN.md`.
 
 ## Fehlt noch
-- **Lebensmittel wertschätzen** (`mlr`, 8 Material-Pop-ups liegen bereit): wartet auf BMLEH Aufgabe 9, die das Thema `lebensmittel-wertschaetzen` anlegt. Dann dort einen Abschnitt „Lebensmittel retten“ mit `[[mlr …]]` und `[[mat mlr:1–8]]` ergänzen.
+- **Lebensmittel wertschätzen:** angelegt mit `mlr`. Das Grundwissen aus dem BMLEH-Lehrkräfteheft `zgt` ergänzt BMLEH Aufgabe 9 (Vermerk dort).
 - **Ernährungsführerschein**: der Lehrkräfte-Ordner und die Download-Materialien liegen nur hinter dem Voucher-Zugang (nicht im Repo). Im Portal steht nur, was im Heft selbst steht.
 - **Schmecken mit allen Sinnen**: das Zusatzmaterial (Download) fehlt ebenfalls – nur Heft-Inhalte eingearbeitet.
 - Filmfragen („Wie kommt die Möhre auf den Teller?“, Hülsenfrüchte-Kurzfilme): Antworten stehen nicht im Material, deshalb keine Aufgaben dazu.
@@ -16,6 +16,7 @@ Stand 14.12.2026, nach Umsetzung von `BZFE_PLAN.md`.
 - `cdl`: Nummerierung der Arbeitsblätter auf S. 2 passt nicht zu den Blättern; Pop-up-Titel nach den Blättern selbst.
 
 ## Ohne Beleg
+- `lebensmittel-wertschaetzen`: Verbrauchsdatum (Hackfleisch, Fisch), Hinweis auf Allergien beim Probieren.
 - `ernaehrung`: Nährstoffgruppen (Energie, Baustoffe, Schutzstoffe), Lebensmittelkennzeichnung, Hinweis zu Allergien/Unverträglichkeiten in „So gelingt Ernährungsbildung“ – älterer Bestand, markiert.
 - Baustein „Zucker in Getränken“: „1 Zuckerwürfel ≈ 3 g“ ist eine übliche Faustregel, im Heft steht nur „mit Zuckerwürfeln darstellen“. Wert im Baustein einstellbar, Gramm-Werte trägt die Lehrkraft vom Etikett ein (außer Leitungswasser = 0).
 
@@ -29,8 +30,8 @@ Stand 14.12.2026, nach Umsetzung von `BZFE_PLAN.md`.
 - `ernaehrung` hat (BMLEH) einen Abschnitt „Was steckt in Getränken?“ – passt zu `trinken`, Querverweis möglich.
 
 ## Vollständigkeitsabgleich (Material-Pop-ups)
-Alle 176 Pop-ups der 18 Hefte sind in Themen verlinkt – außer `mlr:1–8` (wartet auf `lebensmittel-wertschaetzen`).
+Alle 176 Pop-ups der 18 Hefte sind in Themen verlinkt.
 
 ## Sonstiges
 - `oss` S. 11 trägt die Fußzeile eines anderen Hefts (Druckfehler im Original), Inhalt passt zu `oss`.
-- Titel `nutzpflanzen`: bleibt „Nutzpflanzen“, obwohl jetzt auch Hülsenfrüchte drinstehen – auf Wunsch umbenennen (z. B. „Nutzpflanzen und Hülsenfrüchte“).
+- Titel `nutzpflanzen`: bleibt „Nutzpflanzen“ – Hülsenfrüchte sind Nutzpflanzen, und über die Schlagwörter findet die Suche sie.
