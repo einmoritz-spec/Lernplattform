@@ -1120,3 +1120,15 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-nrpop-aus{display:flex;align-items:center;gap:8px;margin:10px 2px 0;font-size:13px;font-weight:600}
 .ab-nrpop-raster svg{fill:#16202b;stroke:none;stroke-width:0}
 .ab-bbk b{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
+/* Vergrößern: eigene Figur auf Gitterpunkten zeichnen */
+.ab-fig-ed{position:relative;margin:6px 0 4px}
+.ab-fig-ed svg{position:absolute;inset:0;overflow:visible}
+.ab-fig-pkt{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;padding:0;background:transparent;cursor:pointer}
+.ab-fig-pkt::after{content:"";position:absolute;inset:5px;border-radius:50%;background:#9fb0c3}
+.ab-fig-pkt:hover::after{inset:3px;background:var(--akzent)}
+.ab-fig-pkt.an::after{inset:3.5px;background:#1d2733}
+.ab-fig-pkt.start::after{inset:2px;background:var(--akzent)}
+.ab-fig-status{font-size:12.5px;color:#b4531a;margin:4px 0 6px}
+.ab-fig-status.ok{color:#2e7d4f}
+.ab-fig-knoepfe{display:flex;gap:6px;flex-wrap:wrap}
+.ab-fig-knoepfe .knopf{font-size:12.5px;padding:5px 10px}
