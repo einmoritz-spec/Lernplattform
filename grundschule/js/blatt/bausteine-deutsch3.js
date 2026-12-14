@@ -116,6 +116,38 @@ function zfVerb(z) {
   if (q.length < 4) return null;
   const pz = q[3].split(/\s+/), ptz = pz.pop(); return [inf, q[1], q[2], pz[0] || "hat", ptz, 0];
 }
+/* Personen: 0 ich, 1 du, 2 er/sie/es, 3 wir, 4 ihr, 5 sie */
+const PERS = ["1s", "2s", "3s", "1p", "2p", "3p"], PRON = ["ich", "du", "er", "wir", "ihr", "sie"], PRON_ZEIGE = ["ich", "du", "er/sie/es", "wir", "ihr", "sie"];
+const PERS_KOPF = ["1. Pers. Sg.", "2. Pers. Sg.", "3. Pers. Sg.", "1. Pers. Pl.", "2. Pers. Pl.", "3. Pers. Pl."];
+const HABEN = ["habe", "hast", "hat", "haben", "habt", "haben"], SEIN = ["bin", "bist", "ist", "sind", "seid", "sind"], WERDEN = ["werde", "wirst", "wird", "werden", "werdet", "werden"];
+/* Präsens aller Personen aus Grundform und er-Form (starke Verben: du wie er mit -st, z. B. läufst, liest, isst) */
+function zfPraesens(v) {
+  const inf = v[0], er = v[1];
+  if (/eln$/.test(inf)) { const b = inf.slice(0, -1); return [b.slice(0, -2) + "le", b + "st", er, inf, b + "t", inf]; }
+  if (/ern$/.test(inf)) { const b = inf.slice(0, -1); return [b + "e", b + "st", er, inf, b + "t", inf]; }
+  const st = inf.slice(0, -2), reg = er === st + "t" || er === st + "et";
+  const du = reg ? (/[sßxz]$/.test(st) ? st + "t" : /[dt]$|(?:ch|[bdfgkpt])[nm]$/.test(st) ? st + "est" : st + "st") : (/[sßxz]t$/.test(er) ? er : /[dt]et$/.test(er) ? er.slice(0, -1) + "st" : er.replace(/t$/, "") + "st");
+  const ihr = /[dt]$|(?:ch|[bdfgkpt])[nm]$/.test(st) ? st + "et" : st + "t";
+  return [st + "e", du, er, inf, ihr, inf];
+}
+/* Präteritum aller Personen: schwach (spielte → spieltest, spielten) oder stark (lief → liefst, liefen; las → lasest) */
+function zfPraeteritum(v) {
+  const p = v[2]; if (!p) return Array(6).fill("");
+  if (/e$/.test(p)) return [p, p + "st", p, p + "n", p + "t", p + "n"];
+  const du = /[sßxz]$|[dt]$/.test(p) ? p + "est" : p + "st", ihr = /[dt]$/.test(p) ? p + "et" : p + "t";
+  return [p, du, p, p + "en", ihr, p + "en"];
+}
+/* alle Formen einer Person mit Pronomen */
+function zfFormen(v, pi) {
+  const pr = PRON[pi], hilf = v[3] === "ist" ? SEIN : HABEN;
+  return { inf: v[0], praesens: `${pr} ${zfPraesens(v)[pi]}`, praeteritum: `${pr} ${zfPraeteritum(v)[pi]}`, perfekt: `${pr} ${hilf[pi]} ${v[4]}`, futur: `${pr} ${WERDEN[pi]} ${v[0]}` };
+}
+/* Person je Zeile: gewählte Personen der Reihe nach (aufbauend: ich, du, er …) oder zufällig gemischt */
+function zfPersonen(d, n) {
+  const wahl = PERS.map((k, i) => [k, i]).filter(([k]) => (d.personen || ["3s"]).includes(k)).map(([, i]) => i);
+  const l = wahl.length ? wahl : [2];
+  return Array.from({ length: n }, (_, k) => d.folge === "zufall" ? l[Math.floor(Math.random() * l.length)] : l[k % l.length]);
+}
 const ZF_ANW = { tabelle: "Ergänze die Tabelle.", saetze: "Schreibe den Satz in der neuen Zeitform." };
 function zfGen(d) {
   standards(d, ZF_ANW, d.modus || "tabelle");
@@ -123,16 +155,20 @@ function zfGen(d) {
   if (d.modus === "saetze") { const sp = ZF_SAETZE.filter(s => pool.some(v => v[0] === s[1])); d.items = mischen(sp.length ? sp : ZF_SAETZE).slice(0, d.n || 5).map(s => ({ s, von: d.von || "praesens", nach: d.nach || "praeteritum" })); return; }
   const spalten = ["inf", ...(d.formen || ["praesens", "praeteritum", "perfekt"])];
   d.items = mischen(pool).slice(0, d.n || 6).map(v => ({ v: v[0], sicht: spalten.map((_, i) => i === 0 || (d.gemischt && Math.random() < .3)) }));
+  const ps = zfPersonen(d, d.items.length); d.items.forEach((it, k) => it.p = ps[k]);
   d.spalten = spalten;
 }
 baustein("zeitformen", {
   name: "Zeitformen", kat: "deutsch", such: "zeitformen präsens präteritum perfekt futur gegenwart vergangenheit zukunft verben grammatik",
   ic: "M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 8v4l3 2M3 12h2M19 12h2",
-  neu: () => ({ anw: ZF_ANW.tabelle, modus: "tabelle", verben: "alle", formen: ["praesens", "praeteritum", "perfekt"], gemischt: false, von: "praesens", nach: "praeteritum", n: 6 }),
+  neu: () => ({ anw: ZF_ANW.tabelle, modus: "tabelle", verben: "alle", formen: ["praesens", "praeteritum", "perfekt"], personen: ["3s"], folge: "reihe", gemischt: false, von: "praesens", nach: "praeteritum", n: 6 }),
   anw: ZF_ANW.tabelle,
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tabelle", "Verbtabelle"], ["saetze", "Sätze umformen"]], gen: true },
     { t: "wahl", k: "verben", l: "Verben", o: [["alle", "Gemischt"], ["regel", "Regelmäßig"], ["unregel", "Unregelmäßig"]], gen: true },
     { t: "eigen", k: "formen", l: "Zeitformen", wenn: d => d.modus !== "saetze", html: d => `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="formen">${Object.entries(ZF).map(([v, n]) => `<button data-v="${v}" class="${(d.formen || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
+    { t: "eigen", k: "personen", l: "Personen", wenn: d => d.modus !== "saetze", html: d => `<div class="ab-seg mehr raster" style="--sp:3" data-mehrliste="personen">${PERS.map((v, i) => `<button data-v="${v}" class="${(d.personen || ["3s"]).includes(v) ? "an" : ""}" title="${PERS_KOPF[i]}">${PRON_ZEIGE[i]}</button>`).join("")}</div>
+      <div class="ab-seg" style="margin-top:6px">${[["Singular", ["1s", "2s", "3s"]], ["Plural", ["1p", "2p", "3p"]], ["Alle", PERS]].map(([n, l]) => `<button data-a="zfPers" data-l="${l.join(",")}">${n}</button>`).join("")}</div>` },
+    { t: "wahl", k: "folge", l: "Reihenfolge der Personen", o: [["reihe", "Aufeinander aufbauend (ich, du, er …)"], ["zufall", "Gemischt"]], gen: true, wenn: d => d.modus !== "saetze" && (d.personen || ["3s"]).length > 1 },
     { t: "an", k: "gemischt", l: "Auch andere Formen vorgeben", gen: true, wenn: d => d.modus !== "saetze" },
     { t: "wahl", k: "von", l: "Von", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" }, { t: "wahl", k: "nach", l: "Nach", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" },
     { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "saetze" },
@@ -147,9 +183,11 @@ baustein("zeitformen", {
       if (d.modus === "saetze") { d.items = zeilen(d.eigenSZ).map(z => { const m = /^(.+?)\s*\[([^\]]+)\]\s*(.*?)\.?$/.exec(z), v = m && zfVerb(m[2].trim()); if (!v) { fehl.push(z); return null; } d.ev[v[0]] = v; return { s: [m[1].trim(), v[0], m[3].trim()], von: d.von || "praesens", nach: d.nach || "praeteritum" }; }).filter(Boolean); return fehl; }
       d.spalten = sp; let n = 0;
       d.items = zeilen(d.eigenVB).map(z => { const v = zfVerb(z); if (!v) { fehl.push(z); return null; } d.ev[v[0]] = v; const k = n++; return { v: v[0], sicht: sp.map((_, i) => i === 0 || (!!d.gemischt && (k + i) % 3 === 0)) }; }).filter(Boolean);
+      const ps = zfPersonen(d, d.items.length); d.items.forEach((it, k) => it.p = ps[k]);
       return fehl;
     },
   },
+  aktion: { zfPers(d, ds) { d.personen = ds.l.split(","); AB.B.zeitformen.gen(d); } },
   gen: zfGen,
   render(d, c) {
     if (!d.items) zfGen(d);
@@ -164,19 +202,24 @@ baustein("zeitformen", {
       });
       return { h: y - 3, svg, br };
     }
-    // Tabelle: Infinitiv | gewählte Zeitformen (er/sie/es)
-    const sp = d.spalten || ["inf", ...(d.formen || [])], cw = c.w / sp.length, zh = c.size * PT * 1.9;
-    const kopf = { inf: "Grundform", praesens: "Präsens", praeteritum: "Präteritum", perfekt: "Perfekt", futur: "Futur" };
+    // Tabelle: Grundform | (Person) | gewählte Zeitformen. Haben alle Zeilen dieselbe Person, steht sie im Kopf („3. Pers. Sg. Präsens“),
+    // sonst gibt es eine schmale Spalte „Person“ mit dem Pronomen.
+    const sp = d.spalten || ["inf", ...(d.formen || [])], pers = d.items.map(it => it.p ?? 2), eine = pers.every(q => q === pers[0]);
+    const spalten = eine ? sp.map((k, i) => ({ k, i })) : [{ k: "inf", i: 0 }, { k: "pers", i: -1 }, ...sp.slice(1).map((k, i) => ({ k, i: i + 1 }))];
+    const gew = spalten.map(s0 => s0.k === "pers" ? .62 : 1), sum = gew.reduce((a, b) => a + b, 0), cws = gew.map(g0 => c.w * g0 / sum), xs = cws.map((_, i) => cws.slice(0, i).reduce((a, b) => a + b, 0));
+    const zh = c.size * PT * 1.9;
+    const kopf = { inf: "Grundform", pers: "Person", praesens: "Präsens", praeteritum: "Präteritum", perfekt: "Perfekt", futur: "Futur" };
+    const kopfText = k => k === "inf" || k === "pers" || !eine ? kopf[k] : `${PERS_KOPF[pers[0]]} ${kopf[k]}`;
     // Köpfe umbrechen statt ineinanderlaufen; Zellen: lange Formen etwas kleiner, notfalls zweizeilig
-    const oh = { ...o, size: c.size * .85, b: true }, kt = sp.map((k, i) => satz([{ t: kopf[k] + (k === "inf" ? "" : " (er)"), b: true }], { w: cw - 2, size: oh.size, fam: c.fam, lh: 1.1, align: "mitte", x0: i * cw + 1, y0: 0 }));
+    const oh = { ...o, size: c.size * .85, b: true }, kt = spalten.map((s0, i) => satz([{ t: kopfText(s0.k), b: true }], { w: cws[i] - 2, size: oh.size, fam: c.fam, lh: 1.1, align: "mitte", x0: xs[i] + 1, y0: 0 }));
     const kh = Math.max(zh, ...kt.map(t => t.h + 2.4));
-    sp.forEach((k, i) => { svg += S.rect(i * cw, 0, cw, kh, { fill: "#eef1f4", d: .35 }) + `<g transform="translate(0 ${r2((kh - kt[i].h) / 2)})">${kt[i].svg}</g>`; });
+    spalten.forEach((_, i) => { svg += S.rect(xs[i], 0, cws[i], kh, { fill: "#eef1f4", d: .35 }) + `<g transform="translate(0 ${r2((kh - kt[i].h) / 2)})">${kt[i].svg}</g>`; });
     y = kh;
-    d.items.forEach(it => {
-      const v = d.ev?.[it.v] || V[it.v], form = { inf: v[0], praesens: "er " + v[1], praeteritum: "er " + v[2], perfekt: `er ${v[3]} ${v[4]}`, futur: `er wird ${v[0]}` };
-      const zellen = sp.map((k, i) => { const t = form[k], tb = txtBreite(t, o), sz = tb > cw - 4 ? Math.max(o.size * .8, o.size * (cw - 4) / tb) : o.size; return satz(t, { w: cw - 4, size: sz, fam: c.fam, lh: 1.1, x0: i * cw + 2, y0: 0, farbe: it.sicht[i] ? undefined : L }); });
+    d.items.forEach((it, r) => {
+      const v = d.ev?.[it.v] || V[it.v], form = { ...zfFormen(v, pers[r]), pers: PRON_ZEIGE[pers[r]] };
+      const zellen = spalten.map((s0, i) => { const t = form[s0.k], cw = cws[i], tb = txtBreite(t, o), sz = tb > cw - 4 ? Math.max(o.size * .8, o.size * (cw - 4) / tb) : o.size; return satz(t, { w: cw - 4, size: sz, fam: c.fam, lh: 1.1, x0: xs[i] + 2, y0: 0, farbe: s0.i < 0 || it.sicht[s0.i] ? undefined : L }); });
       const rh = Math.max(zh, ...zellen.map(t => t.h + 2.4));
-      sp.forEach((k, i) => { const vis = it.sicht[i]; svg += S.rect(i * cw, y, cw, rh, { d: .3 }); if (vis || c.loes) svg += `<g transform="translate(0 ${r2(y + (rh - zellen[i].h) / 2)})">${zellen[i].svg}</g>`; });
+      spalten.forEach((s0, i) => { const vis = s0.i < 0 || it.sicht[s0.i]; svg += S.rect(xs[i], y, cws[i], rh, { d: .3 }); if (vis || c.loes) svg += `<g transform="translate(0 ${r2(y + (rh - zellen[i].h) / 2)})">${zellen[i].svg}</g>`; });
       y += rh; br.push(y);
     });
     return { h: y, svg, br };
