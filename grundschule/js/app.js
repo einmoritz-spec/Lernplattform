@@ -663,23 +663,42 @@ async function buchOeffne(id, ref) {
 /* Originalseite des Materials als Pop-up: nur diese Seite, als PDF speichern oder drucken */
 function matBlatt(ref) {
   const m = Z.mat?.[ref]; if (!m) return;
-  const pdf = m.pdf || (m.bilder ? m.bild.replace(/-1\.(png|webp)$/, ".pdf") : m.bild.replace(/\.(png|webp)$/, ".pdf")), neu = ref.includes(":"), name = (neu ? `${m.titel}.pdf` : `Material ${ref} – ${m.titel}.pdf`).replace(/[?:"*<>|\/]/g, "");
+  const neu = ref.includes(":"), seiten = m.bilder || [m.bild], name = (neu ? m.titel : `Material ${ref} – ${m.titel}`).replace(/[?:"*<>|\/]/g, "");
   $("#matPop")?.remove();
   const el = document.createElement("div"); el.className = "mat-pop"; el.id = "matPop";
   el.innerHTML = `<div class="mat-box"><div class="mat-kopf"><b>${neu ? "" : `Material ${esc(ref)} · `}${esc(m.titel)}</b>
-    <a class="knopf" href="${esc(pdf)}" download="${esc(name)}">${ICON.runter || ""}PDF speichern</a>
+    <button class="knopf" id="matPdf" data-tip="Im Druckfenster als Ziel „Als PDF speichern“ wählen">${ICON.runter || ""}PDF speichern</button>
     <button class="knopf" id="matDruck">${ICON.blatt}Drucken</button><button class="mat-zu" aria-label="Schließen">×</button></div>
-    <div class="mat-seite">${(m.bilder || [m.bild]).map(b => `<img src="${esc(b)}" alt="${esc(m.titel)}">`).join("")}</div></div>`;
+    <div class="mat-seite">${seiten.map(b => `<img src="${esc(b)}" alt="${esc(m.titel)}">`).join("")}</div></div>`;
   document.body.appendChild(el);
   const zu = () => { el.remove(); document.removeEventListener("keydown", esc_, true); };
   const esc_ = e => { if (e.key === "Escape") { e.stopPropagation(); zu(); } };
   document.addEventListener("keydown", esc_, true);
   el.onclick = e => { if (e.target === el || e.target.closest(".mat-zu")) zu(); };
-  $("#matDruck", el).onclick = () => {
-    const f = document.createElement("iframe"); f.style.cssText = "position:fixed;width:0;height:0;border:0;right:0;bottom:0";
-    f.src = pdf; f.onload = () => { try { f.contentWindow.focus(); f.contentWindow.print(); } catch { window.open(pdf, "_blank"); } setTimeout(() => f.remove(), 60000); };
-    document.body.appendChild(f);
+  // Gedruckt (oder über den Druckdialog als PDF gespeichert) werden die Seitenbilder in Druckqualität, je Bild eine Seite
+  const drucken = () => matDrucken(seiten, name);
+  $("#matDruck", el).onclick = drucken; $("#matPdf", el).onclick = drucken;
+}
+function matDrucken(seiten, titel) {
+  const f = document.createElement("iframe"); f.style.cssText = "position:fixed;width:0;height:0;border:0;right:0;bottom:0";
+  const basis = new URL(".", location.href).href;
+  f.srcdoc = `<!DOCTYPE html><html><head><base href="${esc(basis)}"><title>${esc(titel)}</title><style>
+    @page{margin:0}html,body{margin:0}
+    .s{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;break-after:page;page-break-after:always;overflow:hidden}
+    .s:last-child{break-after:auto;page-break-after:auto}
+    img{max-width:100%;max-height:100%;object-fit:contain}
+  </style><style id="lage"></style></head><body>${seiten.map(b => `<div class="s"><img src="${esc(b)}"></div>`).join("")}</body></html>`;
+  f.onload = async () => {
+    const w = f.contentWindow, d = f.contentDocument, imgs = [...d.images];
+    await Promise.all(imgs.map(i => i.complete ? 0 : new Promise(ok => { i.onload = i.onerror = ok; })));
+    // Querformat, wenn alle Seiten breiter als hoch sind (z. B. Poster)
+    if (imgs.length && imgs.every(i => i.naturalWidth > i.naturalHeight)) d.getElementById("lage").textContent = "@page{size:A4 landscape;margin:0}";
+    else d.getElementById("lage").textContent = "@page{size:A4 portrait;margin:0}";
+    const alt = document.title; document.title = titel;  // Vorschlag für den Dateinamen beim Speichern als PDF
+    try { w.focus(); w.print(); } finally { document.title = alt; }
+    setTimeout(() => f.remove(), 60000);
   };
+  document.body.appendChild(f);
 }
 function literaturHtml() {
   const l = (Z.lit || []);
