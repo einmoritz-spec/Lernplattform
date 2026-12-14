@@ -350,3 +350,7 @@ B["milch"] = svg(ell(120, 134, 96, 12, C["grauh"]) + path("M70 50 h36 v14 l10 14
                  rect(70, 42, 36, 10, C["blau"], 3, INK, 2) + path("M60 92 h56 v26 h-56z", C["blauh"]) + T("Milch", 88, 110, 13, C["blaud"]) +
                  path("M60 78 v56 q0 6 6 6 h48 q6 0 6 -6 v-56", "none", INK, 2.5) +
                  path("M134 132 l70 0 l-12 -40 z", C["gelb"], INK, 2.5) + circ(176, 122, 5, "#e6b02e") + circ(189, 112, 3.5, "#e6b02e") + circ(160, 127, 3, "#e6b02e"))
+B["kochen"] = svg(ell(120, 136, 96, 10, C["grauh"]) + path("M58 84 h96 v38 q0 14 -14 14 h-68 q-14 0 -14 -14z", "#9aa3ad", INK, 2.5) +
+                  rect(50, 76, 112, 10, "#b8c0c8", 4, INK, 2.5) + path("M162 80 h22", "none", INK, 4) + path("M58 98 h-10 M154 98 h10", "none", INK, 4) +
+                  path("M80 66 q-6 -10 0 -20 q6 -10 0 -20 M106 66 q-6 -10 0 -20 q6 -10 0 -20 M132 66 q-6 -10 0 -20 q6 -10 0 -20", "none", C["grau"], 2.5) +
+                  g(rect(-3, 0, 6, 40, C["braun"], 3, INK, 2) + ell(0, -10, 10, 14, C["braunh"], INK, 2), "translate(196 74) rotate(20)"))
