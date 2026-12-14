@@ -979,7 +979,7 @@ function bibEl(d) {
   const el = ([wert, name]) => `<button class="ab-bib-el ab-var-el" data-typ="${d.typ}" data-vor="${esc(JSON.stringify({ [v.k]: wert }))}" data-such="${esc((String(name) + " " + d.name).toLowerCase())}">${esc(String(name).replace(/<[^>]+>/g, ""))}</button>`;
   const inhalt = v.gruppen.length === 1 ? v.gruppen[0][1].map(el).join("")
     : v.gruppen.map(([g, os]) => `<div class="ab-kat ab-unterkat ab-var-gr ${bibOffen.has(id + "/" + g) ? "offen" : ""}" data-kat="${esc(id + "/" + g)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(g)}<span>${os.length}</span></button><div class="ab-kat-inhalt">${os.map(el).join("")}</div></div>`).join("");
-  return `<div class="ab-kat ab-var ${bibOffen.has(id) ? "offen" : ""}" data-kat="${id}"><div class="ab-var-zeile">${bibElNur(d)}<button class="ab-kat-kopf ab-var-auf" data-tip="Auswahl">${IC.pfeil}</button></div><div class="ab-kat-inhalt ab-var-liste">${inhalt}</div></div>`;
+  return `<div class="ab-kat ab-var ${bibOffen.has(id) ? "offen" : ""}" data-kat="${id}"><div class="ab-var-zeile">${bibElNur(d)}<button class="ab-kat-kopf ab-var-auf" aria-label="Auswahl">${IC.pfeil}</button></div><div class="ab-kat-inhalt ab-var-liste">${inhalt}</div></div>`;
 }
 /* Suche: Untermenüs nur aufklappen, wenn eine Auswahl darin passt; der Baustein selbst bleibt dann sichtbar */
 function varSuche(wurzel, q) {

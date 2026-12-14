@@ -123,6 +123,9 @@ const BINDE = [
   [/(^|[\s(])(z|d|u|o|S|Nr|Kl|ca|bzw|Abb|Bsp|vgl)\. (?=[0-9A-Za-zÄÖÜäöü])/g, "$1$2.\u00a0"],
   [/(\S) ([–—-]) /g, "$1\u00a0$2 "],
   [/(€|Euro) (?=\d)/g, "$1\u00a0"],
+  // Zahl + Nomen (108 000 Personen, 83 Schulanfänger) und Rechenausdrücke (1 : 200) zusammenhalten
+  [/(\d) (?=\p{Lu}\p{Ll})/gu, "$1\u00a0"],
+  [/(\d) ([:+−=×·]) (?=\d)/g, "$1\u00a0$2\u00a0"],
   // ganz kurze Stücke mit Satzzeichen („t)“, „l.“) nicht allein an den Zeilenanfang
   [/ (?=[^\s]{1,2}[).,;:!?](?:\s|$))/g, "\u00a0"],
 ];
@@ -145,17 +148,20 @@ function sinnUmbruch(woerter, W, sp) {
     if (/[,;:]["“)]?$/.test(t)) return -500;
     if (/[–—-]$/.test(t)) return -200;
     if (KONJ.test(nx)) return -250;
-    if (BINDEWORT.test(t)) return 2500;
-    if (/^[\d½¼¾.,]+$/.test(t)) return 1500;          // Zahl gehört zum folgenden Nomen
+    if (BINDEWORT.test(t)) return 30000;
     if (/^\p{Lu}/u.test(nx) && /^\p{Ll}+$/u.test(t) && t.length <= 4) return 300; // kurzes Wort vor Nomen
     return 0;
   };
   // kleinste Zeilenzahl (einfacher Umbruch)
   let gl = 1, x = 0; for (let i = 0; i < n; i++) { const neu = x ? x + sp + ws[i] : ws[i]; if (neu > W + .01 && x) { gl++; x = ws[i]; } else x = neu; }
   if (gl < 2 || gl > 30) return null;
+  const breite = (a, b) => { let s = 0; for (let i = a; i <= b; i++) s += ws[i]; return s + sp * (b - a); };
+  // eine Zeile mehr nur, wenn sich damit eine zerrissene Wortgruppe vermeiden lässt
+  const A = sinnDP(gl), B2 = gl + 1 <= n ? sinnDP(gl + 1) : null;
+  return B2 && B2.kosten + 2200 < A.kosten ? B2.br : A.br;
+  function sinnDP(gl) {
   // dp[k][j]: beste Kosten, wenn Zeile k mit Wort j endet
   const INF = 1e12, dp = Array.from({ length: gl }, () => new Float64Array(n).fill(INF)), von = Array.from({ length: gl }, () => new Int32Array(n).fill(-1));
-  const breite = (a, b) => { let s = 0; for (let i = a; i <= b; i++) s += ws[i]; return s + sp * (b - a); };
   for (let j = 0; j < n; j++) { const w = breite(0, j); if (w > W + .01) break; dp[0][j] = (gl > 1 ? (W - w) ** 2 + strafe(j) : 0); }
   for (let k = 1; k < gl; k++) for (let j = k; j < n; j++) {
     for (let i = j; i >= k; i--) { // Zeile k = Wörter i..j
@@ -165,10 +171,11 @@ function sinnUmbruch(woerter, W, sp) {
       if (c < dp[k][j]) { dp[k][j] = c; von[k][j] = i; }
     }
   }
-  if (dp[gl - 1][n - 1] >= INF) return null;
+  if (dp[gl - 1][n - 1] >= INF) return { kosten: INF, br: null };
   const br = []; let j = n - 1;
   for (let k = gl - 1; k >= 0; k--) { br.unshift(j); j = k ? von[k][j] - 1 : -1; }
-  return br;
+  return { kosten: dp[gl - 1][n - 1], br };
+  }
 }
 function satz(inhalt, o) { return mitGruppe(inhalt, o, i => satzRoh(i, o)); }
 function satzRoh(inhalt, o) {
