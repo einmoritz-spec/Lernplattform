@@ -275,6 +275,7 @@ function platzPicker() {
     if (e.target.closest('[data-pp="zu"]')) return zu(true);
     const kk = e.target.closest(".ab-kat-kopf"); if (kk) { kk.closest(".ab-kat").classList.toggle("offen"); return; }
     const el = e.target.closest(".ab-bib-el"); if (!el) return;
+    if (el.dataset.sympop) { zu(false); symbolWahl(null); return; }
     zu(false); einfuegen(ausInfo({ neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, vor: el.dataset.vor }));
   };
   if (!beruehrung()) inp.focus({ preventScroll: true });
@@ -490,6 +491,7 @@ function alleWuerfeln(nurIds) {
 function auswahlFelder() {
   if (wahlFrei) {
     const f = doc.frei.find(x => x.id === wahlFrei); if (!f) return null;
+    if (f.sym) return { d: f, istB: true, titel: "Symbol", frei: true, alle: [{ t: "wahl", k: "sym", l: "Symbol", o: Object.entries(AB.SYM).map(([k, v]) => [k, v[0]]) }] };
     return { d: f, istB: true, titel: "Freies Bild", frei: true, alle: [{ t: "bild", k: "src" }, { t: "zahl", k: "w", l: "Breite (mm)", min: 10, max: 280 }, { t: "an", k: "rahmen", l: "Rahmen" }, { t: "knopf", a: "freiZurueck", l: "In den Textfluss setzen" }] };
   }
   if (wahl === "#kopf") return { d: doc.s, istB: false, titel: "Kopf", kopf: true, alle: [
@@ -1023,7 +1025,7 @@ function baueBib() {
   const gruppen = KAT.map(([k, n]) => [k, n, Object.values(B).filter(d => d.kat === k && !d.versteckt && !bbAus(d.typ))]).filter(g => g[2].length);
   bib.innerHTML = `<div class="ab-bib-kopf"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBibSuche" placeholder="Baustein suchen"></div><button class="ab-zuklapp" data-tip="Einklappen">${IC.links}</button></div>
     <button class="ab-aufklapp" data-tip="Bausteine">${IC.rechts}</button>
-    <div class="ab-schnell">${[["ueberschrift", IC.ueberschrift, "Titel"], ["text", IC.text, "Text"], ["bild", IC.bild, "Bild"], ["kasten", IC.kategorie, "Kasten"], ["tabelle", IC.tabelle, "Tabelle"], ["linien", IC.linien, "Linien"], ["linie", IC.trenner, "Trenner"], ["umbruch", IC.umbruch, "Umbruch"]].filter(([t]) => B[t]).map(([t, ic, n]) => `<button class="ab-bib-el ab-schnell-el" data-typ="${t}" data-such="" data-tip="${esc(B[t].name)} einfügen">${ic}<span>${n}</span></button>`).join("")}</div>
+    <div class="ab-schnell">${[["ueberschrift", IC.ueberschrift, "Titel"], ["text", IC.text, "Text"], ["bild", IC.bild, "Bild"], ["kasten", IC.kategorie, "Kasten"], ["tabelle", IC.tabelle, "Tabelle"], ["linien", IC.linien, "Linien"], ["linie", IC.trenner, "Trenner"], ["umbruch", IC.umbruch, "Umbruch"]].filter(([t]) => B[t]).map(([t, ic, n]) => `<button class="ab-bib-el ab-schnell-el" data-typ="${t}" data-such="" data-tip="${esc(B[t].name)} einfügen">${ic}<span>${n}</span></button>`).join("")}<button class="ab-bib-el ab-schnell-el" data-sympop="1" data-such="" data-tip="Symbol einfügen">${symIc("schreiben")}<span>Symbol</span></button></div>
     <div class="ab-bib-liste">${(() => { const eg = ABSpeicher.eigene("baustein"); return eg.length ? `<div class="ab-kat ab-kat-eigen ${bibOffen.has("eigene") ? "offen" : ""}" data-kat="eigene"><button class="ab-kat-kopf">${IC.pfeil}Meine Bausteine<span>${eg.length}</span></button>
       <div class="ab-kat-inhalt">${eg.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${B[e.typ]?.ic || "M5 5h14v14H5z"}"/></svg><span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div></div>` : ""; })()}${gruppen.map(([k, n, ds]) => `<div class="ab-kat ${bibOffen.has(k) ? "offen" : ""}" data-kat="${k}"><button class="ab-kat-kopf">${IC.pfeil}${esc(n)}<span>${ds.length}</span></button>
       <div class="ab-kat-inhalt">${katInhalt(k, ds)}</div></div>${k === "sache" ? themenBib() : ""}`).join("")}</div>`;
@@ -1042,7 +1044,8 @@ function baueBib() {
     const w = e.target.closest("[data-eigenweg]");
     if (w) { const eg = ABSpeicher.eigene().find(x => x.id === w.dataset.eigenweg); if (eg && confirm(`„${eg.name}“ aus „Meine Bausteine“ entfernen?`)) ABSpeicher.eigenesLoeschen(eg.id).then(baueBib); }
   };
-  $$(".ab-bib-el", bib).forEach(el => { el.onpointerdown = ev => { if (ev.button === 0) ziehStart(ev, { neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, vor: el.dataset.vor, el }); }; el.oncontextmenu = ev => bibMenue(ev, el); });
+  $$("[data-sympop]", bib).forEach(el => el.onclick = e => { e.stopPropagation(); symbolWahl(el); });
+  $$(".ab-bib-el:not([data-sympop])", bib).forEach(el => { el.onpointerdown = ev => { if (ev.button === 0) ziehStart(ev, { neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, vor: el.dataset.vor, el }); }; el.oncontextmenu = ev => bibMenue(ev, el); });
 }
 
 /* ---------- Seiten zeichnen ---------- */
@@ -1071,7 +1074,8 @@ function zeichne() {
         ${st.b.id === wahl && !st.off && !geteilt ? wzHtml(st, seitlich) : ""}</div>`;
     }).join("")}
     ${platzHtml(p)}
-    ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
+    ${geteilt ? "" : symGriffe(p, L)}
+    ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.sym ? "sym" : ""} ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`; }).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
   $$(".ab-fmt", box).forEach(b => { b.onpointerdown = e => e.stopPropagation(); b.onclick = e => { e.stopPropagation(); seiteFormat(+b.dataset.fmtseite); }; });
   inlinePos(); elPos(); mehrMarken(); a4Knopf(); linGriffe(); bibZiel();
@@ -1318,12 +1322,143 @@ function zielBei(cx, cy) {
   }
   return null;
 }
+/* ---------- Symbole: frei verschiebbar, rasten an festen Plätzen ein ----------
+   Plätze: vorne an der Aufgabe (wo die Nummer steht bzw. dahinter) und an jedem Teil (wo a), b) … steht bzw. dahinter) */
+const symIc = k => { const s = AB.SYM[k]; return `<svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="fill:none;stroke:currentColor;stroke-width:${s[2] ? 1.6 : .7};stroke-linecap:round;stroke-linejoin:round"><path d="${s[1]}"/></svg>`; };
+const symMass = b => { const c = AB.ctxBaustein(AB.ctxBasis(doc), b, 100), d = c.size * AB.PT; return { d, g: d * 1.1, schritt: d * 1.1 + 1.6 }; };
+const freiSymW = () => { const d = AB.ctxBasis(doc).size * AB.PT; return d * 1.1; };
+/* alle Plätze auf allen Seiten, Koordinaten in mm auf der Seite */
+function symPlaetze() {
+  const out = [];
+  L0Seiten().forEach(p => p.stuecke.forEach(st => {
+    if (st.umbruch) return; const b = st.b, def = B[b.typ]; if (!def) return;
+    const dy = st.y - st.off;
+    if (st.off === 0 && def.anw !== undefined) {
+      const m = symMass(b), z = (st.r.zonen || []).find(z => z.t === "text" && z.k === "anw");
+      const n = (b.sym || []).length, x = z ? z.x - (n ? .6 : 0) : 0;
+      out.push({ seite: p.nr, b, art: "nr", x: st.x + x, y: st.y + m.d * .07, g: m.g });
+    }
+    if (!(b.teile || AB.teilSymAn(b)) && !teileMoeglich(b)) return;
+    // Inhalt ohne Aufgabenstellung (die steht oben drüber, kopfH)
+    const sv = st.r.bodySvg ?? st.r.svg ?? "", ko = st.r.kopfH || 0, gef = [...sv.matchAll(/data-tslot="(\d+)" data-x="([\d.-]+)" data-y="([\d.-]+)"/g)];
+    const art = /<rect data-teil=/.test(sv) ? "teil" : "item";
+    const roh = (gef.length ? gef.map(m => [+m[1], +m[2], +m[3]]) : [...sv.matchAll(new RegExp(`<rect data-${art}="(\\d+)" x="([\\d.-]+)" y="([\\d.-]+)"`, "g"))].map(m => [+m[1], +m[2] + .6, +m[3] + .6])).map(([i, x, y]) => [i, x, y + ko]);
+    const ges = new Set();
+    for (const [i, x, y] of roh) { if (ges.has(i) || y < st.off - 1 || y > st.off + st.h) continue; ges.add(i); out.push({ seite: p.nr, b, art: "teil", i, x: st.x + x, y: dy + y, g: AB.SYM_W }); }
+  }));
+  return out;
+}
+/* Griffe über den angehängten Symbolen, damit man sie wieder herausziehen kann */
+function symGriffe(p, Lp) {
+  const pct = (v, g) => (v / g * 100) + "%";
+  let h = "";
+  for (const st of p.stuecke) {
+    if (st.umbruch) continue; const b = st.b;
+    if (st.off === 0 && (b.sym || []).length) {
+      const m = symMass(b), z = (st.r.zonen || []).find(z => z.t === "text" && z.k === "anw"); if (z) {
+        const n = b.sym.length, x0 = z.x - .6 - n * m.schritt;
+        b.sym.forEach((k, j) => h += `<div class="ab-symgriff" data-id="${b.id}" data-art="nr" data-j="${j}" style="left:${pct(st.x + x0 + j * m.schritt, Lp.W)};top:${pct(st.y + m.d * .07, Lp.H)};width:${pct(m.g, Lp.W)};height:${pct(m.g, Lp.H)}"></div>`);
+      }
+    }
+    if (AB.teilSymAn(b)) for (const mm of (st.r.bodySvg ?? st.r.svg ?? "").matchAll(/data-tslot="(\d+)" data-x="([\d.-]+)" data-y="([\d.-]+)"/g)) {
+      const i = +mm[1], yy = +mm[3] + (st.r.kopfH || 0); if (!b.teilSym?.[i]) continue; const y = st.y - st.off + yy; if (yy < st.off - 1 || yy > st.off + st.h) continue;
+      h += `<div class="ab-symgriff" data-id="${b.id}" data-art="teil" data-j="${i}" style="left:${pct(st.x + +mm[2], Lp.W)};top:${pct(y, Lp.H)};width:${pct(AB.SYM_W, Lp.W)};height:${pct(AB.SYM_W, Lp.H)}"></div>`;
+    }
+  }
+  return h;
+}
+/* Symbol an einem Platz befestigen bzw. lösen */
+function symAnhaengen(pl, key) {
+  const b = pl.b;
+  if (pl.art === "nr") b.sym = [...(b.sym || []), key];
+  else b.teilSym = { ...(b.teilSym || {}), [pl.i]: key };
+}
+function symLoesen(ev, el) {
+  ev.preventDefault(); ev.stopPropagation();
+  const b = doc.bs.find(x => x.id === el.dataset.id); if (!b) return;
+  const seite = el.closest(".ab-seite"), r = seite.getBoundingClientRect(), Lp = seiteL(L0Seiten()[+seite.dataset.seite]), mm = r.width / Lp.W;
+  const sx = ev.clientX, sy = ev.clientY; let los = false;
+  const mv = m => {
+    if (los || Math.hypot(m.clientX - sx, m.clientY - sy) / mm < 1.2) return; los = true;
+    document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up);
+    merken();
+    const j = +el.dataset.j, key = el.dataset.art === "nr" ? b.sym[j] : b.teilSym[j];
+    if (el.dataset.art === "nr") b.sym = b.sym.filter((_, q) => q !== j); else { const t = { ...b.teilSym }; delete t[j]; b.teilSym = t; }
+    const er = el.getBoundingClientRect(), g = freiSymW();
+    const f = { id: uid(), sym: key, ratio: 1, w: g, seite: +seite.dataset.seite, x: (er.left - r.left) / mm, y: (er.top - r.top) / mm };
+    doc.frei.push(f); wahl = null; wahlFrei = f.id;
+    zeichne(); zeigeEig();
+    symZiehen(m, f, $(`.ab-seite[data-seite="${f.seite}"]`), { schonGemerkt: true, sx, sy, x0: f.x, y0: f.y });
+  };
+  const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); if (!los) { wahl = b.id; wahlFrei = null; zeigeEig(); zeichne(); } };
+  document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
+}
+/* freies Symbol ziehen: in der Nähe eines Platzes rastet es dort ein */
+function symZiehen(ev, f, seite, o = {}) {
+  ev.preventDefault?.(); ev.stopPropagation?.();
+  const r = seite.getBoundingClientRect(), Lp = seiteL(L0Seiten()[+seite.dataset.seite]), mm = r.width / Lp.W;
+  const sx = o.sx ?? ev.clientX, sy = o.sy ?? ev.clientY, x0 = o.x0 ?? f.x, y0 = o.y0 ?? f.y;
+  let bewegt = !!o.schonGemerkt, ziel = null;
+  const plaetze = symPlaetze().filter(pl => pl.seite === +seite.dataset.seite);
+  const RAST = 7;
+  // Plätze sichtbar machen
+  const marken = plaetze.map(pl => { const d = document.createElement("div"); d.className = "ab-symplatz"; Object.assign(d.style, { left: pl.x / Lp.W * 100 + "%", top: pl.y / Lp.H * 100 + "%", width: pl.g / Lp.W * 100 + "%", height: pl.g / Lp.H * 100 + "%" }); seite.querySelector(".ab-treffer")?.appendChild(d); return d; });
+  const setze = (x, y, g) => {
+    const el = seite.querySelector(`.ab-frei[data-frei="${f.id}"]`), gr = seite.querySelector(`svg [data-frei-sym="${f.id}"]`);
+    if (el) Object.assign(el.style, { left: x / Lp.W * 100 + "%", top: y / Lp.H * 100 + "%", width: g / Lp.W * 100 + "%", height: g / Lp.H * 100 + "%" });
+    if (gr) gr.setAttribute("transform", `translate(${x} ${y}) scale(${g / f.w})`);
+  };
+  const mv = m => {
+    const dx = (m.clientX - sx) / mm, dy = (m.clientY - sy) / mm;
+    if (!bewegt && Math.hypot(dx, dy) < 1) return;
+    if (!bewegt) { merken(); bewegt = true; }
+    f.x = Math.max(0, Math.min(Lp.W - f.w, x0 + dx)); f.y = Math.max(0, Math.min(Lp.H - f.w, y0 + dy));
+    const cx = f.x + f.w / 2, cy = f.y + f.w / 2;
+    let best = null, bd = RAST;
+    for (const pl of plaetze) { const dd = Math.hypot(pl.x + pl.g / 2 - cx, pl.y + pl.g / 2 - cy); if (dd < bd) { bd = dd; best = pl; } }
+    ziel = best;
+    marken.forEach((d, q) => d.classList.toggle("an", plaetze[q] === best));
+    if (best) setze(best.x, best.y, best.g); else setze(f.x, f.y, f.w);
+  };
+  const up = () => {
+    document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up);
+    marken.forEach(d => d.remove());
+    if (ziel) { doc.frei = doc.frei.filter(x => x.id !== f.id); symAnhaengen(ziel, f.sym); wahlFrei = null; wahl = ziel.b.id; zeigeEig(); geaendert(true); return; }
+    if (bewegt) geaendert(false);
+  };
+  document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
+}
+/* Auswahl der Symbole (Knopf „Symbol“ links oben) */
+function symbolWahl(anker) {
+  $(".ab-sympop")?.remove();
+  const pop = document.createElement("div"); pop.className = "ab-sympop";
+  pop.innerHTML = `<div class="ab-sym">${Object.entries(AB.SYM).map(([k, v]) => `<button data-sym="${k}" data-tip="${esc(v[0])}">${symIc(k)}</button>`).join("")}</div>`;
+  document.body.appendChild(pop);
+  const q = (anker || $("[data-sympop]"))?.getBoundingClientRect();
+  if (q) { pop.style.left = Math.min(innerWidth - pop.offsetWidth - 8, q.left) + "px"; pop.style.top = (q.bottom + 6) + "px"; }
+  const weg = e => { if (!pop.contains(e.target)) { pop.remove(); document.removeEventListener("pointerdown", weg, true); } };
+  setTimeout(() => document.addEventListener("pointerdown", weg, true));
+  pop.onclick = e => {
+    const bt = e.target.closest("[data-sym]"); if (!bt) return;
+    pop.remove(); document.removeEventListener("pointerdown", weg, true);
+    merken();
+    const b = wahl && doc.bs.find(x => x.id === wahl);
+    if (b && B[b.typ]?.anw !== undefined) { b.sym = [...(b.sym || []), bt.dataset.sym]; geaendert(true); return; }
+    // sonst frei auf die gerade sichtbare Seite, rechts oben am Rand – von dort an einen Platz ziehen
+    const seiten = $$(".ab-seite"), sicht = seiten.find(el => { const r = el.getBoundingClientRect(); return r.bottom > innerHeight * .3; }) || seiten[0];
+    const nr = sicht ? +sicht.dataset.seite : 0, Lp = seiteL(L0Seiten()[nr]), g = freiSymW();
+    const r = sicht?.getBoundingClientRect(), yv = r ? Math.max(Lp.m, (Math.max(0, 120 - r.top)) / (r.height / Lp.H)) : Lp.m;
+    const f = { id: uid(), sym: bt.dataset.sym, ratio: 1, w: g, seite: nr, x: Lp.W - Lp.m / 2 - g / 2, y: Math.min(Lp.H - Lp.m - g, yv) };
+    doc.frei.push(f); wahl = null; wahlFrei = f.id; geaendert(true);
+  };
+}
 function freiZiehen(ev, f, modus) {
   ev.preventDefault(); ev.stopPropagation();
   const seite = ev.target.closest(".ab-seite"), L = seiteL(L0Seiten()[+seite.dataset.seite]), r = seite.getBoundingClientRect(), mm = r.width / L.W;
   const sx = ev.clientX, sy = ev.clientY, x0 = f.x, y0 = f.y, w0 = f.w;
   let bewegt = false;
   const el = ev.target.closest(".ab-frei");
+  if (f.sym && modus !== "groesse") return symZiehen(ev, f, seite, { schonGemerkt: false });
   const mv = m => {
     const dx = (m.clientX - sx) / mm, dy = (m.clientY - sy) / mm;
     if (!bewegt && Math.hypot(dx, dy) < 1) return;
@@ -1405,7 +1540,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
     const id = pre + i, [lt, lh] = teileLabel(f.l), lab = f.l ? `<label for="${id}">${esc(lt)}${lh ? `<small class="ab-hint">${esc(lh)}</small>` : ""}</label>` : "";
     const wert = f.ziel === "doc" ? doc[f.k] : d[f.k];
     switch (f.t) {
-      case "text": return `<div class="ab-f">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.platzhalter ? `placeholder="${esc(f.platzhalter)}"` : ""} value="${esc(wert ?? "")}"></div>`;
+      case "text": return `<div class="ab-f${f.reihe ? " reihe" : ""}">${lab}<input type="text" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.platzhalter ? `placeholder="${esc(f.platzhalter)}"` : ""} value="${esc(wert ?? "")}"></div>`;
       case "lang": if (f.rich) return `<div class="ab-f">${lab}${richFeld(f.k, wert, f.zeilen || 4, f.gen)}</div>`;
         return `<div class="ab-f">${lab}<textarea id="${id}" data-k="${f.k}" rows="${f.zeilen || 4}" ${f.gen ? "data-gen" : ""} ${f.platzhalter ? `placeholder="${esc(f.platzhalter)}"` : ""} spellcheck="false">${esc(wert ?? "")}</textarea></div>`;
       case "zahl": return zahlFeld(f, id, wert, lab);
@@ -1415,7 +1550,9 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
         const breite = f.o.reduce((a, o) => a + o[1].length * 7 + 18, 0);
         if (kompakt ? f.o.length <= 5 && breite <= 250 && lang <= 9 : f.o.length <= SEG_MAX && lang <= 17) {
           const sp = kompakt || breite <= 262 ? 0 : lang > 10 || f.o.length === 4 ? 2 : 3;
-          return `<div class="ab-f${f.reihe ? " reihe" : ""}">${lab}<div class="ab-seg${sp ? " raster" : ""}" ${sp ? `style="--sp:${sp}"` : ""} data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n, tip]) => `<button data-v="${esc(v)}" class="${akt === String(v) ? "an" : ""}"${tip ? ` title="${esc(tip)}"` : ""}>${esc(n)}</button>`).join("")}</div></div>`;
+          // kurze Auswahl: Beschriftung und Knöpfe in einer Zeile, wenn beides nebeneinander passt
+          const reihe = f.reihe || (!sp && !lh && !kompakt && lt && lt.length * 6.8 + 14 + f.o.reduce((a, o) => a + o[1].length * 6.9 + 18, 6) <= 258);
+          return `<div class="ab-f${reihe ? " reihe" : ""}">${lab}<div class="ab-seg${sp ? " raster" : ""}" ${sp ? `style="--sp:${sp}"` : ""} data-k="${f.k}" ${f.gen ? "data-gen" : ""}>${f.o.map(([v, n, tip]) => `<button data-v="${esc(v)}" class="${akt === String(v) ? "an" : ""}"${tip ? ` title="${esc(tip)}"` : ""}>${esc(n)}</button>`).join("")}</div></div>`;
         }
         const wid = (WAHL.set(++wahlNr, f), wahlNr), n = f.o.find(o => String(o[0]) === akt)?.[1] ?? "–";
         return `<div class="ab-f">${lab}<button class="ab-katwahl" id="${id}" data-wahl="${wid}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.gen ? "data-gen" : ""}><span>${esc(n)}</span>${IC.pfeil}</button></div>`;
@@ -1433,9 +1570,8 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
         const f = bruch(d);
         return f < .999 ? `<div class="ab-f"><label>Position</label><div class="ab-seg" data-k="pos">${[["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"]].map(([v, n]) => `<button data-v="${v}" class="${(d.pos || "links") === v ? "an" : ""}">${n}</button>`).join("")}</div></div>` : "";
       }
-      case "anw": // Text und Format der Anweisung werden direkt auf dem Blatt bearbeitet; hier nur Symbole und Niveau
-        return `<div class="ab-f"><label>Symbole</label><div class="ab-anw-reihe"><div class="ab-sym">${Object.entries(SYM).map(([k, s]) => `<button data-sym="${k}" class="${(d.sym || []).includes(k) ? "an" : ""}" data-tip="${esc(s[0])}"><svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="stroke-width:${s[2] ? 1.55 : .65}"><path d="${s[1]}"/></svg></button>`).join("")}</div>
-          <div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div></div>`;
+      case "anw": // Text und Format der Anweisung werden direkt auf dem Blatt bearbeitet; Symbole kommen über die Leiste links
+        return `<div class="ab-f reihe"><label>Niveau</label><div class="ab-sterne" data-tip="Niveau">${[1, 2, 3].map(n => `<button data-niveau="${n}" class="${(d.niveau || 0) >= n ? "an" : ""}">★</button>`).join("")}</div></div>`;
       case "raster": return rasterFeld(d, f);
       case "stufe": return `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg" data-stufe>${[["leicht", "Leicht", "★"], ["mittel", "Mittel", "★★"], ["knifflig", "Knifflig", "★★★"]].map(([v, n, st]) => `<button data-v="${v}" data-tip="${n}" class="${d.stufe === v ? "an" : ""}"><span class="n">${n}</span><small>${st}</small></button>`).join("")}</div></div>`;
       case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}"><span>${esc(n)}</span>${IC.pfeil}</button></div>`; }
@@ -2428,6 +2564,8 @@ function binden() {
     const pl = e.target.closest(".ab-platz");
     if (pl) { e.preventDefault(); nachTipp(e, () => platzWaehlen(+pl.dataset.platz)); return; }
     if (platzZiel && !e.target.closest(".ab-bs")) nachTipp(e, () => { platzZiel = null; zeichne(); });
+    const sg = e.target.closest(".ab-symgriff");
+    if (sg) { symLoesen(e, sg); return; }
     const fr = e.target.closest(".ab-frei");
     if (fr) { const f = doc.frei.find(x => x.id === fr.dataset.frei); if (wahlFrei !== f.id) { wahlFrei = f.id; wahl = null; zeigeEig(); $$(".ab-frei").forEach(el => el.classList.toggle("gewaehlt", el.dataset.frei === f.id)); $$(".ab-bs.gewaehlt").forEach(el => el.classList.remove("gewaehlt")); } freiZiehen(e, f, e.target.closest(".ab-griff") ? "groesse" : "ort"); return; }
     const ecke = e.target.closest(".ab-ecke");

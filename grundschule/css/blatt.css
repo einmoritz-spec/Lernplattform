@@ -1137,3 +1137,18 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-f.reihe>.ab-seg>button{padding-left:10px;padding-right:10px}
 .ab-f.reihe:has(>.ab-seg)>label{flex:none;white-space:nowrap}
 .ab-f.reihe>.ab-seg>button{padding-left:8px;padding-right:8px}
+.ab-f.reihe>input[type=text]{flex:none;width:96px}
+.ab-f.reihe>.ab-seg{flex:0 1 auto;min-width:0;flex-wrap:nowrap}
+.ab-f.reihe>.ab-seg>button{flex:0 1 auto;padding:4px 7px}
+
+/* Symbole: frei verschiebbar, rasten an Plätzen ein */
+.ab-frei.sym{border-radius:4px}
+.ab-frei.sym .ab-griff{display:none!important}
+.ab-symgriff{position:absolute;cursor:grab;border-radius:4px;touch-action:none;z-index:3}
+.ab-symgriff:hover{outline:1.5px dashed rgba(45,108,223,.55)}
+.ab-symplatz{position:absolute;border:1.5px dashed rgba(45,108,223,.45);border-radius:5px;pointer-events:none;transition:background .12s,border-color .12s}
+.ab-symplatz.an{border-color:var(--akzent);background:rgba(45,108,223,.12)}
+.ab-sympop{position:fixed;z-index:60;background:var(--karte);border-radius:12px;box-shadow:0 8px 28px rgba(20,30,45,.18);padding:8px;width:230px}
+.ab-sympop .ab-sym{gap:3px}
+.ab-sympop .ab-sym button{width:30px;height:30px}
+.ab-sympop .ab-sym button svg{width:20px;height:20px}
