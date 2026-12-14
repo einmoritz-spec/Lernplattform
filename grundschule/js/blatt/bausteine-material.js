@@ -19,6 +19,31 @@ AB.ohneSeite = ohneSeite;
   /* Name → [Grundname, Teil]: „Repräsentationswechsel – Karten 3–6“, „Meter-Lineal: Streifen 3–5“, „… multiplizieren 2“ */
   const teile = n => { let m = n.match(/^(.+?)(?:\s+–|:)\s+(.+)$/); if (m) return [m[1], m[2]];
     m = n.match(/^(.*\D)\s+(\d+)$/); return m ? [m[1], "Blatt " + m[2]] : [n, null]; };
+  /* Kurz, was auf dem Blatt ist (aus den Blättern selbst): bei „Blatt n“ ersetzt es die Nummer, sonst steht es klein darunter */
+  const INHALT = {
+    m08: "Anleitung; Turm ertasten → nachbauen, malen", m09: "Ertasten → Zahl; Turm sehen → finden, malen, Zahl",
+    m10: "Klopfen hören → Turm, Bild, Zahl; Punktbild → Turm", m11: "Punktbild → malen, Zahl; Ziffer → Turm, Punktbild",
+    m12: "Ziffer vorlesen; Zahl hören → Turm, Bild, Zahl",
+    m14: "I, U, N, M, E, Ei, Eu, D, O, A", m15: "Ä/Ö/Ü, R, S, L, T, H, C, Ch/Sch, B", m16: "K, W, F, P, Sp, G, J, Z, V, Qu, X, Y/ß",
+    m18: "sprechen, zuhören, schreiben, lesen, malen …",
+    m19: "verbinden, ankreuzen, unterstreichen, kleben …",
+    m25: "Apfelrest, Joghurtbecher, Karton, Socke …",
+    m26: "Plastiktüte, Milchtüte, Tasse, Zeitung …",
+    m45: "Beispiel Kino · Einkaufstüten, Stühle", m46: "Stuhlreihen, Brötchen, Erlebnisbad",
+    m48: "Beispiel Klassenfahrt · Sparschwein", m49: "Marionettentheater, Reifen, Bäume",
+    m50: "Beispiel Museumsschiff · Laptops", m51: "Slacklines, Bilderrahmen, Sportwagen",
+    m54: "Beispiel Slalomlauf · Seemeilen", m55: "Schwimmtraining, Zimmerplan, Skirennen", m56: "Menschenkette, Arbeitsweg",
+    m57: "Beispiel Schulweg · Handpuppen-Stoff", m58: "Holzplatten, DIN-A4-Blatt, Schnitzeljagd", m59: "Strickleiter",
+    m61: "Beispiel Schlittschuh · Hürdenlauf", m62: "Reiten, Fahrräder",
+    m64: "Beispiel Clementinen", m65: "Konservendosen, Mantelaffe, Krokodile",
+    m66: "Beispiel Elefant · Bratäpfel", m67: "Aufzug, Plätzchenrezept",
+    m69: "Beispiel Kleinlaster · Flugzeugkoffer", m70: "Zug, Blumenerde",
+    m73: "Beispiel Getränkedosen · Trinkflaschen, Saftschorle", m74: "Pudding, Apfelsaft",
+    m76: "Beispiel Fußballspiel · Fernsehsendung", m77: "Urlaub, Hausaufgaben, Zugfahrt",
+    m80: "Beispiel Einkauf · Streusalz", m81: "Benzin", m82: "Hundefutter, Taxifahrt",
+    m84: "Anleitung, Aufgabe 1", m85: "Aufgaben 2–4", m86: "Aufgaben 5–7", m87: "Aufgaben 8–9, Auswertung",
+    m91: "Längen multiplizieren", m92: "Längen dividieren und rechnen",
+  };
   const roh = new Map(); // Bereich → Einträge
   MAT.forEach((m, i) => {
     if (istRefGr(m[1]) && i >= refErste + 8) return; // Sätze 2–4 der Reflexionskarten nur über Variante/Farbe
@@ -30,8 +55,10 @@ AB.ohneSeite = ohneSeite;
       e.seiten.push({ id: m[0], label: lab, sub: sub || "", r: m[3] }); return;
     }
     const [grund, teil] = teile(name), vor = liste[liste.length - 1];
-    if (teil && vor && vor.grund === grund) vor.seiten.push({ id: m[0], label: teil, r: m[3] });
-    else liste.push({ key: m[0], name, grund: teil ? grund : null, seiten: [{ id: m[0], label: teil || name, r: m[3] }] });
+    const seite = { id: m[0], label: teil || name, r: m[3] }, inh = INHALT[m[0]];
+    if (inh) { if (/^Blatt \d+$/.test(seite.label)) seite.label = inh; else seite.sub = inh; }
+    if (teil && vor && vor.grund === grund) vor.seiten.push(seite);
+    else liste.push({ key: m[0], name, grund: teil ? grund : null, seiten: [seite] });
   });
   for (const l of roh.values()) l.forEach(e => { if (e.seiten.length > 1 && e.grund) e.name = e.grund; delete e.grund; });
   /* Bereiche mit nur einem Eintrag nicht als eigene Überschrift, sondern gesammelt unter „Weitere Vorlagen“ */
