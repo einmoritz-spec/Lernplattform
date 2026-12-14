@@ -196,6 +196,7 @@ function knapp(setze, size) {
   if (n >= 2) for (const f of [.96, .93, .9]) if (probe(size * f).zeilen.length < n) return setze(size * f);
   return setze(size);
 }
+const t0 = z => z.slice(2).trim();
 /* Rechenweg in Kästchenschrift: ein Zeichen je 5-mm-Kästchen, schriftliche Rechnungen untereinander (Ergebnis berechnet) */
 const KS = 5;
 function rechenweg(zeilen, w, verfuegbar, fam) {
@@ -205,9 +206,11 @@ function rechenweg(zeilen, w, verfuegbar, fam) {
   // Blöcke bilden: { breite (Kästchen), zeilen, zeichne(c0, r0) }
   const bloecke = zeilen.map(z => {
     if (/^T:/.test(z)) {
-      const t = z.slice(2).trim(), o = { w: (cols - 2) * KS, size: 9.5, fam, farbe: F, lh: 1.45 }, sz = satz(t, o);
-      const n = sz.zeilen.length;
-      return { breite: cols - 1, zeilen: n, abstand: true, zeichne: (c0, r0) => S.g(c0 * KS + KS * .2, r0 * KS + (KS - sz.LH) / 2, satz(t, { ...o, x0: 0, y0: 0, lh: KS / (9.5 * .3528) }).svg) };
+      // Text wie ins Heft geschrieben: jede Zeile steht auf einer Kästchenlinie
+      const ts = 11.5, dd = ts * .3528, o = { w: (cols - 3) * KS, size: ts, fam, farbe: F, lh: KS / dd, ohneTx: true };
+      const n = AB.txPause ? AB.txPause(() => satz(t0(z), o).zeilen.length) : satz(t0(z), o).zeilen.length;
+      const auf = KS - ((KS - dd) / 2 + dd * .8) - .35;   // Grundlinie knapp über der Kästchenlinie
+      return { breite: cols - 2, zeilen: n, abstand: true, zeichne: (c0, r0) => satz(t0(z), { ...o, x0: c0 * KS + .6, y0: r0 * KS + auf }).svg };
     }
     if (/^[+-] /.test(z)) {
       const op = z[0], ns = z.slice(2).split("|").map(x => x.trim().replace(/\s/g, ""));
@@ -230,19 +233,21 @@ function rechenweg(zeilen, w, verfuegbar, fam) {
       } };
     }
     const t = z.replace(/(\d) (?=\d{3}(?!\d))/g, "$1").replace(/\s+/g, " ").replace(/-/g, "−");
-    return { breite: t.length + 1, zeilen: 1, zeichne: (c0, r0) => [...t].map((ch, j) => zeichen(ch, c0 + j, r0)).join("") };
+    const gl = t.indexOf("=");
+    const b = { breite: t.length + 1, zeilen: 1, gl, t, zeichne: (c0, r0) => [...b.t].map((ch, j) => zeichen(ch, c0 + j, r0)).join("") };
+    return b;
   });
   // anordnen: einspaltig; reicht der Platz nicht, zweispaltig (wenn die Blöcke in eine halbe Breite passen)
   const lauf = (spalten) => {
-    const sb = Math.floor(cols / spalten), pos = []; let sp = 0, r = 0, max = 0;
+    const sb = Math.floor(cols / spalten), pos = []; let sp = 0, r = 1, max = 0;   // oben eine Zeile, links eine Spalte frei
     const hoehe = bloecke.reduce((a, b) => a + b.zeilen + (b.vor || 0), 0), ziel = Math.ceil(hoehe / spalten);
     bloecke.forEach((b, i) => { b.vor = i > 0 && (b.abstand || bloecke[i - 1].abstand) ? 1 : 0; });
     for (const b of bloecke) {
-      if (r > 0) r += b.vor;
-      if (spalten > 1 && sp < spalten - 1 && r > 0 && r + b.zeilen > Math.max(ziel, verfuegbar)) { sp++; r = 0; }
+      if (r > 1) r += b.vor;
+      if (spalten > 1 && sp < spalten - 1 && r > 1 && r + b.zeilen > Math.max(ziel + 1, verfuegbar)) { sp++; r = 1; }
       pos.push([sp * sb + 1, r]); r += b.zeilen; max = Math.max(max, r);
     }
-    return { pos, max, passt: bloecke.every(b => b.breite <= sb - 1) };
+    return { pos, max: max + 1, passt: bloecke.every(b => b.breite <= sb - 2) };   // unten ebenfalls eine Zeile Luft
   };
   let L = lauf(1);
   if (L.max > verfuegbar) { const L2 = lauf(2); if (L2.passt && L2.max < L.max) L = L2; }
