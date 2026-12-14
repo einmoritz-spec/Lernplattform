@@ -301,6 +301,7 @@ baustein("malplushaus", {
       svg += zelle(5, ox + hw / 2 - dw / 2, oy + dachH - bh - .6, dw, bh - .4, dach);
       svg += zelle(3, ox, oy + dachH, hw / 2, bh, w1) + zelle(4, ox + hw / 2, oy + dachH, hw / 2, bh, w2);
       [a, b, cc].forEach((v, k) => { svg += zelle(k, ox + k * kw, oy + dachH + bh, kw, bh, v, { fill: KELLER }); });
+      if (i === 0 && d.erkl === "element" && AB.erklEl) svg += AB.erklEl("malplushaus", { ox, oy, kw, hw, bh, dachH, fam: c.fam });
     });
     const h = R.zeilen * (ih + gap) - gap, l = loesListe(d.loesungen || [], c, h, "Weitere Kellerzahlen (auch gespiegelt): ");
     return { h: h + l.h, svg: svg + l.svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (ih + gap) - gap) };

@@ -1053,12 +1053,16 @@ function katInhalt(k, ds) {
   const gr = unterGruppen(k, ds); if (!gr) return ds.map(bibEl).join("");
   return gr.map(([n, el]) => { const id = k + "/" + n; return `<div class="ab-kat ab-unterkat ${bibOffen.has(id) ? "offen" : ""}" data-kat="${esc(id)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(n)}<span>${el.length}</span></button><div class="ab-kat-inhalt">${el.map(bibEl).join("")}</div></div>`; }).join("");
 }
+/* Themen eines Fachs als Unterkategorien; Sachunterricht-Themen hängen direkt in der Kategorie „Sachunterricht“ */
+const themaKat = (fk, f, t) => `<div class="ab-kat ab-unterkat ${bibOffen.has("f:" + fk + "/" + t.thema) ? "offen" : ""}" data-kat="f:${fk}/${t.thema}"><button class="ab-kat-kopf">${IC.pfeil}${esc(t.themaName)}<span>${t.eintraege.length}</span></button><div class="ab-kat-inhalt">${t.eintraege.map((e, i) => `<button class="ab-bib-el" data-typ="${e.typ}" data-preset="${fk}|${t.thema}|${i}" data-such="${esc((e.name + " " + f.name + " " + t.themaName).toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${e.ic || B[e.typ]?.ic || "M5 5h14v14H5z"}"/></svg>${esc(e.name)}</button>`).join("")}</div></div>`;
+const SACHE_FACH = "sachunterricht";
 function themenBib() {
-  return [...themenFaecher()].map(([fk, f]) => {
+  return [...themenFaecher()].filter(([fk]) => fk !== SACHE_FACH).map(([fk, f]) => {
     const n = f.themen.reduce((a, t) => a + t.eintraege.length, 0);
-    return `<div class="ab-kat ${bibOffen.has("f:" + fk) ? "offen" : ""}" data-kat="f:${fk}"><button class="ab-kat-kopf">${IC.pfeil}${esc(f.name)}<span>${n}</span></button><div class="ab-kat-inhalt">${f.themen.map(t => `<div class="ab-kat ab-unterkat ${bibOffen.has("f:" + fk + "/" + t.thema) ? "offen" : ""}" data-kat="f:${fk}/${t.thema}"><button class="ab-kat-kopf">${IC.pfeil}${esc(t.themaName)}<span>${t.eintraege.length}</span></button><div class="ab-kat-inhalt">${t.eintraege.map((e, i) => `<button class="ab-bib-el" data-typ="${e.typ}" data-preset="${fk}|${t.thema}|${i}" data-such="${esc((e.name + " " + f.name + " " + t.themaName).toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${e.ic || B[e.typ]?.ic || "M5 5h14v14H5z"}"/></svg>${esc(e.name)}</button>`).join("")}</div></div>`).join("")}</div></div>`;
+    return `<div class="ab-kat ${bibOffen.has("f:" + fk) ? "offen" : ""}" data-kat="f:${fk}"><button class="ab-kat-kopf">${IC.pfeil}${esc(f.name)}<span>${n}</span></button><div class="ab-kat-inhalt">${f.themen.map(t => themaKat(fk, f, t)).join("")}</div></div>`;
   }).join("");
 }
+const sacheThemen = () => { const f = themenFaecher().get(SACHE_FACH); return f ? { n: f.themen.reduce((a, t) => a + t.eintraege.length, 0), html: f.themen.map(t => themaKat(SACHE_FACH, f, t)).join("") } : { n: 0, html: "" }; };
 function baueBib() {
   const bib = $("#abBib");
   const gruppen = KAT.map(([k, n]) => [k, n, Object.values(B).filter(d => d.kat === k && !d.versteckt && !bbAus(d.typ))]).filter(g => g[2].length);
@@ -1066,8 +1070,8 @@ function baueBib() {
     <button class="ab-aufklapp" data-tip="Bausteine">${IC.rechts}</button>
     <div class="ab-schnell">${[["ueberschrift", IC.ueberschrift, "Titel"], ["text", IC.text, "Text"], ["bild", IC.bild, "Bild"], ["kasten", IC.kategorie, "Kasten"], ["tabelle", IC.tabelle, "Tabelle"], ["linien", IC.linien, "Linien"], ["linie", IC.trenner, "Trenner"], ["umbruch", IC.umbruch, "Umbruch"]].filter(([t]) => B[t]).map(([t, ic, n]) => `<button class="ab-bib-el ab-schnell-el" data-typ="${t}" data-such="" data-tip="${esc(B[t].name)} einfügen">${ic}<span>${n}</span></button>`).join("")}<button class="ab-bib-el ab-schnell-el" data-sympop="1" data-such="" data-tip="Symbol einfügen">${symIc("schreiben")}<span>Symbol</span></button></div>
     <div class="ab-bib-liste">${(() => { const eg = ABSpeicher.eigene("baustein"); return eg.length ? `<div class="ab-kat ab-kat-eigen ${bibOffen.has("eigene") ? "offen" : ""}" data-kat="eigene"><button class="ab-kat-kopf">${IC.pfeil}Meine Bausteine<span>${eg.length}</span></button>
-      <div class="ab-kat-inhalt">${eg.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${B[e.typ]?.ic || "M5 5h14v14H5z"}"/></svg><span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div></div>` : ""; })()}${gruppen.map(([k, n, ds]) => `<div class="ab-kat ${bibOffen.has(k) ? "offen" : ""}" data-kat="${k}"><button class="ab-kat-kopf">${IC.pfeil}${esc(n)}<span>${ds.length}</span></button>
-      <div class="ab-kat-inhalt">${katInhalt(k, ds)}</div></div>${k === "sache" ? themenBib() : ""}`).join("")}</div>`;
+      <div class="ab-kat-inhalt">${eg.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${B[e.typ]?.ic || "M5 5h14v14H5z"}"/></svg><span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div></div>` : ""; })()}${gruppen.map(([k, n, ds]) => { const st = k === "sache" ? sacheThemen() : { n: 0, html: "" }; return `<div class="ab-kat ${bibOffen.has(k) ? "offen" : ""}" data-kat="${k}"><button class="ab-kat-kopf">${IC.pfeil}${esc(n)}<span>${ds.length + st.n}</span></button>
+      <div class="ab-kat-inhalt">${katInhalt(k, ds)}${st.html}</div></div>${k === "sache" ? themenBib() : ""}`; }).join("")}</div>`;
   $("#abBibSuche").oninput = e => {
     const q = e.target.value.trim().toLowerCase();
     $$(".ab-bib-el", bib).forEach(el => el.hidden = q && !el.dataset.such.includes(q));
