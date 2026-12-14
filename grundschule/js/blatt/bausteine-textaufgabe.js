@@ -88,6 +88,7 @@ baustein("textaufgabe", {
   f: [
     { t: "katwahl", k: "aufgabe", l: "Aufgabe", o: OPT },
     { t: "lang", k: "text", l: "Aufgabentext (leer = Original)", zeilen: 4 },
+    { t: "wahl", k: "layout", l: "Gestaltung", o: [["frage", "Infos und Frage getrennt"], ["liste", "Infos als Liste, Frage getrennt"], ["fliess", "Alles als ein Text"]] },
     { t: "wahl", k: "gliederung", l: "Zeilen", o: [["satz", "Jeder Satz in neuer Zeile"], ["frage", "Nur die Frage in neuer Zeile"], ["fliess", "Fließtext"]] },
     { t: "text", k: "nr", l: "Eigene Nummer (leer = automatisch)" },
     { t: "wahl", k: "rechnen", l: "Rechenfeld", o: RECHNEN },
@@ -114,13 +115,29 @@ baustein("textaufgabe", {
     const tx0 = nr ? 2 * rr + 2.2 : 0;
     // Text fließt um das Bild: daneben schmaler, darunter über die volle Breite
     const tw = c.w - tx0, umfluss = bw ? { h: bh + 1, w: c.w - tx0 - bw - 5 } : null;
-    const runs = text;
-    const s = satz(runs, { w: tw, umfluss, size, fam, align: "links", x0: tx0, y0: 0 });
-    let svg = s.svg;
+    const lay = d.layout || "frage";
+    let s, svg = "", yText;
+    if (lay === "fliess") { s = satz(text, { w: tw, umfluss, size, fam, align: "links", x0: tx0, y0: 0 }); svg = s.svg; yText = s.h; }
+    else {
+      // Infos und Frage getrennt: Infos (als Text oder Liste) um das Bild, die Frage hervorgehoben darunter
+      const [info, frage] = infoFrage(text0);
+      const infoT = lay === "liste" ? saetzeUntereinander(info).split("\n").filter(Boolean).map(z => "- " + z).join("\n") : gliedere(d, info);
+      let yy = 0;
+      if (info) { s = satz(infoT, { w: tw, umfluss, size, fam, align: "links", x0: tx0, y0: 0 }); svg += s.svg; yy = s.h + 2.5; }
+      if (frage) {
+        const pad = 1.6, ic = dm * 1.15, neben = bildOk && yy < bh + 1, wq = (neben ? c.w - bw - 5 : c.w) - tx0;
+        const fx = tx0 + ic + 2.6, f = satz([{ t: frage, b: true }], { w: wq - (fx - tx0) - pad, size, fam, align: "links", x0: fx, y0: yy + pad });
+        const hq = f.h + 2 * pad;
+        svg += S.rect(tx0 - pad, yy, wq + pad, hq, { fill: "#eef3f9", farbe: "none", rx: 2 });
+        svg += S.kreis(tx0 + ic / 2 + .4, yy + pad + dm * .62, ic / 2, { fill: "#2d6cdf", farbe: "#2d6cdf" }) + txt(tx0 + ic / 2 + .4, yy + pad + dm * .62 + dm * .32, "?", { fam: "Andika", size: size * .8, b: true, anchor: "mitte", farbe: "#fff" });
+        svg += f.svg; yy += hq;
+      }
+      yText = yy;
+    }
     if (nr) svg += S.kreis(rr, dm * .62, rr, { d: .35 }) + txt(rr, dm * .62 + dm * .3, String(nr), { fam: "Andika", size: size * .78, b: true, anchor: "mitte" });
     // Bild klein oben rechts neben dem Text; Rechenfeld darunter über die ganze Breite
     if (bildOk) svg += S.bild("bilder/textaufgaben/" + T[7] + ".webp", c.w - bw, 0, bw, bh);
-    let y = Math.max(s.h, bh) + 2;
+    let y = Math.max(yText, bh) + 2;
     const art = artVon(d, T), wF = c.w;
     if (art !== "keine") {
       const h = d.hoehe > 0 ? d.hoehe : (T ? T[5] : 30);
@@ -160,6 +177,11 @@ function saetzeUntereinander(t) {
   })).join("\n");
 }
 const gliedere = (d, t) => { const g = d.gliederung || (d.frage === false ? "fliess" : "satz"); return g === "satz" ? saetzeUntereinander(t) : g === "frage" ? frageAbsetzen(t) : t; };
+/* Text in Informationen und Frage/Auftrag teilen */
+function infoFrage(t) {
+  const a = frageAbsetzen(t), i = a.indexOf("\n");
+  return a === t || i < 0 ? (/[?]\s*$/.test(t) && !/[.!] /.test(t) ? ["", t] : [t, ""]) : [a.slice(0, i), a.slice(i + 1)];
+}
 function frageAbsetzen(t) {
   // Frage (…?) oder, wenn es keine gibt, der Arbeitsauftrag (Berechne …, Gib … an)
   let q = t.indexOf("?");
