@@ -97,13 +97,17 @@ if (ST) {
     if (!l.length) return { h: 10, svg: "" };
     const e = { ...d, bild: d.bilder || "alle", gr: d.gr || 70 };
     const gap = 12, sp = +d.spalten || (l.length === 1 ? 1 : (c.w >= 150 ? 2 : 1)), w = (c.w - (sp - 1) * gap) / sp;
-    const st = c.doc?.s || {}, M = AB.masse ? AB.masse(st) : { W: 210, H: 297 }, rand = (st.rand ?? 14) + (st.loch ? 6 : 0);
-    const kopfH = c.doc && AB.kopfRender ? AB.kopfRender(c.doc, c.w).h : 0, frei = M.H - 2 * rand - kopfH - (d.quelle !== false ? 12 : 6);
+    const st = c.doc?.s || {}, M = AB.masse ? AB.masse(st) : { W: 210, H: 297 };
+    /* nutzbare Höhe einer Seite wie im Layout: Rand oben/unten, Seitenzahl, Heftrand oben; Blattkopf nur auf Seite 1 */
+    const kopfH = c.doc && AB.kopfRender ? AB.kopfRender(c.doc, c.w).h + 5 : 0;
+    const seiteH = M.H - 2 * (st.rand ?? 14) - (st.seitenzahl ? 4 : 0) - (st.loch && st.lochSeite === "oben" ? Math.max(0, (st.heft ?? 25) - (st.rand ?? 14)) : 0) - 1.5;
+    const reihen = Math.ceil(l.length / sp), qH = d.quelle !== false ? 6.5 : 0;
+    const frei = z => seiteH - (z === 0 ? kopfH : 7) - (z === reihen - 1 ? qH : 0);
     let svg = "", y = 0; const br = [];
     for (let z = 0; z * sp < l.length; z++) {
       const teil = l.slice(z * sp, z * sp + sp);
       let reihe = teil.map((s, k) => steckbrief(s, e, c, w, z * sp + k)), h = Math.max(...reihe.map(r => r.h));
-      if (h > frei) { const g = Math.max(25, e.gr - (h - frei)); reihe = teil.map((s, k) => steckbrief(s, e, c, w, z * sp + k, g)); h = Math.max(...reihe.map(r => r.h)); }
+      if (h > frei(z)) { const g = Math.max(25, e.gr - (h - frei(z))); reihe = teil.map((s, k) => steckbrief(s, e, c, w, z * sp + k, g)); h = Math.max(...reihe.map(r => r.h)); }
       reihe.forEach((r, k) => { svg += `<g transform="translate(${r2(k * (w + gap))} ${r2(y)})">${r.svg}</g>`; });
       y += h; br.push(y); y += 7;
     }
