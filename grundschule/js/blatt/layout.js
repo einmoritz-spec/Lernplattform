@@ -263,9 +263,11 @@ function layoutEinfach(doc, o = {}) {
   const c0 = { ...ctxBasis(doc, o.loes), editor: !!o.editor };
   const k = kopf(doc, cw);
   // Zeilen bilden
-  const zeilen = []; let zeile = null, summe = 0, nr = 0, G = G0;
+  const zeilen = [], freie = []; let zeile = null, summe = 0, nr = 0, G = G0;
   for (const b of doc.bs) {
     const def = B[b.typ]; if (!def) continue;
+    // frei platzierte Textfelder: nicht im Ablauf, liegen an ihrer Stelle auf der Seite
+    if (b.frei && !def.umbruch) { freie.push(b); continue; }
     if (def.umbruch) { if (b.fmt === "hoch" || b.fmt === "quer") G = geo(b.fmt); zeilen.push({ umbruch: true, b, G }); zeile = null; continue; }
     const f = bruch(b);
     if (!zeile || summe + f > 1.001 || f > .999 || b.nz) { zeile = { teile: [], G }; zeilen.push(zeile); summe = 0; }
@@ -340,6 +342,16 @@ function layoutEinfach(doc, o = {}) {
     p.dx = !heftOben && vorn ? heft : 0; p.dy = heftOben && vorn ? heft : 0;
     p.heftSeite = !heft ? null : heftOben ? (vorn ? "oben" : "unten") : (vorn ? "links" : "rechts");
     for (const st of p.stuecke) { st.x += p.dx; st.y += p.dy; }
+  }
+  for (const b of freie) {
+    const p = seiten[Math.max(0, Math.min(seiten.length - 1, b.frei.seite || 0))], x0 = m + (p.dx || 0);
+    const x = Math.max(0, Math.min(p.W - 10, +b.frei.x || x0)), y = Math.max(0, Math.min(p.H - 5, +b.frei.y || m));
+    const wMax = Math.max(20, Math.min(b.fw || p.cw, p.W - x - 3));
+    let r = rendere(b, ctxBaustein(c0, b, wMax), 0);
+    // so breit wie der Text, höchstens bis zum Seitenrand
+    const w = b.fw ? wMax : Math.max(12, Math.min(wMax, (r.nw || wMax) + .6));
+    if (w < wMax - .01) r = rendere(b, ctxBaustein(c0, b, w), 0);
+    p.stuecke.push({ b, x, y, w, off: 0, h: r.h, ganz: r.h, r, nr: 0, sp: p, frei: true });
   }
   return { W, H, m, cw, kopf: k, seiten, unten, heft, heftMass: s.loch ? Math.max(m, s.heft ?? 25) : 0 };
 }

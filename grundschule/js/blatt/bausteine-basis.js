@@ -34,7 +34,7 @@ baustein("text", {
     const s = satz(leer ? (c.editor ? "Text eingeben …" : "") : d.text, { w: c.w - nr, size: c.size * (GR[d.gr] || 1), fam: c.fam, lh, align: d.align, x0: nr, ...(leer ? { farbe: "#a7b0ba", ohneTx: true } : {}) });
     let svg = s.svg;
     if (nr) s.zeilen.forEach((z, i) => { if ((i + 1) % 5 === 0) svg += txt(0, z.grund, String(i + 1), { fam: AB.bs(), size: c.size * .6, farbe: FARBE.grau }); });
-    return { h: s.h, svg, br: s.zeilen.map(z => z.y1), zonen: [{ t: "text", k: "text", x: nr, y: 0, w: c.w - nr, h: Math.max(s.h, c.size * PT * lh), size: c.size * (GR[d.gr] || 1), lh, align: d.align }] };
+    return { h: s.h, svg, nw: s.breite + nr, br: s.zeilen.map(z => z.y1), zonen: [{ t: "text", k: "text", x: nr, y: 0, w: c.w - nr, h: Math.max(s.h, c.size * PT * lh), size: c.size * (GR[d.gr] || 1), lh, align: d.align }] };
   },
   word: (d, c, W) => W.text(d.text, { size: c.size * (GR[d.gr] || 1), align: d.align }),
 });
