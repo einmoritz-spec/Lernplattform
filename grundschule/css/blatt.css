@@ -1276,10 +1276,12 @@ body.ab-dunkel .ab-karte.offen{box-shadow:0 0 0 2px var(--akzent)}
 .ab-bib .ab-ber>.ab-kat-kopf{pointer-events:none;font-size:11.5px!important;font-weight:800!important;color:var(--hell);padding:12px 2px 4px!important;gap:5px}
 .ab-bib .ab-ber>.ab-kat-kopf span{margin-left:0;font-size:11px}
 .ab-bib .ab-fach>.ab-kat-inhalt>.ab-ber:first-child>.ab-kat-kopf{padding-top:4px!important}
-.ab-bib .ab-ber>.ab-kat-inhalt,.ab-bib .ab-ber-flat{display:grid;grid-template-columns:1fr 1fr;gap:1px 2px;padding:0}
+.ab-bib .ab-ber>.ab-kat-inhalt,.ab-bib .ab-ber-flat{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:row dense;gap:1px 2px;padding:0}
 .ab-bib .ab-ber-flat[hidden]{display:none}
 .ab-bib .ab-ber-flat{margin-top:4px}
-.ab-bib-liste .ab-bib-el{gap:7px;padding:5px 6px;font-size:12.5px;line-height:1.2;min-width:0;overflow-wrap:anywhere;hyphens:auto}
+.ab-bib-liste .ab-bib-el{gap:7px;padding:5px 6px;font-size:12.5px;line-height:1.2;min-width:0;overflow-wrap:normal;hyphens:manual}
+/* lange Namen (per bibBreiten erkannt) über beide Spalten statt mitten im Wort zu brechen */
+.ab-bib-liste .ab-bib-lang{grid-column:1/-1}
 .ab-bib-liste .ab-bib-el svg{width:16px;height:16px}
 .ab-bib-liste .ab-var{min-width:0}
 .ab-bib-liste .ab-var.offen,.ab-bib-liste .ab-var.treffer,.ab-bib .ab-bib-eigen{grid-column:1/-1}
