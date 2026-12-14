@@ -1085,8 +1085,15 @@ function eltern() {
   if (p[0] === "zeitschriften" && p[1]) { const h = Z.hefte.find(x => x.id === p[1]); return h ? `#/zeitschriften/${h.reihe}` : "#/zeitschriften"; }
   return "#/";
 }
+/* Geteilte Arbeitsblätter: Empfänger bleiben im Arbeitsblatt-Tool (für diesen Tab), der Rest des Portals ist nicht erreichbar */
+const NUR_AB = "gsp.nurArbeitsblatt";
+const nurAB = () => { try { return sessionStorage.getItem(NUR_AB) === "1"; } catch { return false; } };
 async function route() {
   const p = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
+  if (p[0] === "arbeitsblatt" && p[1] === "teilen") { try { sessionStorage.setItem(NUR_AB, "1"); } catch { } }
+  document.body.classList.toggle("nur-ab", nurAB());
+  if (nurAB() && p[0] !== "arbeitsblatt") { let z = "#/arbeitsblatt"; try { z = sessionStorage.getItem(NUR_AB + ".ziel") || z; } catch { } location.replace(z); return; }
+  if (nurAB() && p[0] === "arbeitsblatt") { try { sessionStorage.setItem(NUR_AB + ".ziel", location.hash); } catch { } }
   if (p[0] === "thema" && UMBENANNT[p[1] + "/" + p[2]]) { location.replace("#/thema/" + [UMBENANNT[p[1] + "/" + p[2]], ...p.slice(3)].join("/")); return; }
   document.body.classList.remove("start", "gescrollt");
   $$(".overlay").forEach(o => o.hidden = true);
