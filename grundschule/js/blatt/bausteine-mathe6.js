@@ -538,50 +538,72 @@ function figurPruefen(p, zu) {
   return "";
 }
 const EG = { w: 10, h: 8 };   // Zeichenfläche für eigene Figuren (Kästchen)
+/* eigene Figuren: d.eigene = [{ p: [[x, y] …], zu }], d.eigIdx = gerade bearbeitete Figur.
+   Ältere Blätter mit „Figur: Eigene Figur zeichnen“ (eigenFig/eigenZu) werden übernommen. */
+function eigeneVon(d) {
+  if (d.figur === "eigen") { d.eigeneAn = true; d.figur = "mix"; if (!d.eigene && d.eigenFig) d.eigene = [{ p: d.eigenFig, zu: !!d.eigenZu }]; delete d.eigenFig; delete d.eigenZu; }
+  if (!Array.isArray(d.eigene) || !d.eigene.length) d.eigene = [{ p: [], zu: false }];
+  d.eigIdx = Math.max(0, Math.min(d.eigene.length - 1, +d.eigIdx || 0));
+  return d.eigene;
+}
+const eigeneFertig = d => eigeneVon(d).map((e, i) => [e, i]).filter(([e]) => e.zu && !figurPruefen(e.p, true)).map(([, i]) => i);
+const KAESTCHEN = [["5", "5 mm (wie im Heft)"], ["4", "4 mm"], ["3", "3 mm"]];
 baustein("vergroessern", {
   name: "Vergrößern und Verkleinern", kat: "mathe", such: "vergrößern verkleinern gitter maßstab abzeichnen figur doppelt halb dreimal drittel geometrie karo eigene figur",
   ic: "M4 4h8v8H4zM12 12h8v8h-8z",
-  neu: () => ({ anw: "Zeichne die Figur doppelt so groß. Beginne am Punkt.", faktor: "2", figur: "mix", n: 2, start: true, items: [] }),
+  neu: () => ({ anw: "Zeichne die Figur doppelt so groß. Beginne am Punkt.", faktor: "2", figur: "mix", n: 2, start: true, items: [], anordnung: "auto", kaestchen: "5" }),
   f: [{ t: "wahl", k: "faktor", l: "Aufgabe", o: FAKTOR, gen: true },
-    { t: "wahl", k: "figur", l: "Figur", o: [["mix", "gemischt"], ...Object.entries(FIG).map(([k, v]) => [k, v[0]]), ["eigen", "Eigene Figur zeichnen"]], gen: true },
-    { t: "eigen", k: "eigenFig", l: "Eigene Figur", wenn: d => d.figur === "eigen", html: d => {
-      const p = d.eigenFig || [], zu = !!d.eigenZu, cs = 22, W = EG.w * cs, H = EG.h * cs, fehler = figurPruefen(p, zu);
+    { t: "an", k: "eigeneAn", l: "Eigene Figuren zeichnen", gen: true },
+    { t: "wahl", k: "figur", l: "Figur", o: [["mix", "gemischt"], ...Object.entries(FIG).map(([k, v]) => [k, v[0]])], gen: true, wenn: d => !d.eigeneAn },
+    { t: "eigen", k: "eigene", l: "Eigene Figuren", wenn: d => !!d.eigeneAn, html: d => {
+      const alle = eigeneVon(d), ix = d.eigIdx, akt = alle[ix], p = akt.p || [], zu = !!akt.zu, cs = 22, W = EG.w * cs, H = EG.h * cs, fehler = figurPruefen(p, zu);
+      const reiter = alle.map((e, i) => { const okE = e.zu && !figurPruefen(e.p, true); return `<button class="knopf ab-fig-reiter${i === ix ? " an" : ""}${okE ? "" : " offen"}" data-a="figWahl" data-i="${i}" title="${okE ? "fertig" : "noch nicht geschlossen"}">Figur ${i + 1}</button>`; }).join("");
       const pfad = p.length ? `<path d="M${p.map(q => `${q[0] * cs} ${q[1] * cs}`).join("L")}${zu ? "z" : ""}" fill="${zu && !fehler ? "rgba(45,108,223,.08)" : "none"}" stroke="#1d2733" stroke-width="2" stroke-linejoin="round"/>` : "";
       let pk = ""; for (let y = 0; y <= EG.h; y++) for (let x = 0; x <= EG.w; x++) { const i = p.findIndex(q => q[0] === x && q[1] === y); pk += `<button class="ab-fig-pkt${i === 0 ? " start" : i > 0 ? " an" : ""}" data-a="figPunkt" data-x="${x}" data-y="${y}" style="left:${x * cs}px;top:${y * cs}px" aria-label="Punkt ${x}|${y}"></button>`; }
       let gitter = ""; for (let x = 0; x <= EG.w; x++) gitter += `<line x1="${x * cs}" y1="0" x2="${x * cs}" y2="${H}"/>`; for (let y = 0; y <= EG.h; y++) gitter += `<line x1="0" y1="${y * cs}" x2="${W}" y2="${y * cs}"/>`;
       const ok = zu && !fehler;
-      return `<div class="ab-fig-ed" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><g stroke="#c8d3e0" stroke-width="1">${gitter}</g>${pfad}</svg>${pk}</div>
-        <div class="ab-fig-status ${ok ? "ok" : ""}">${ok ? "Die Figur ist geschlossen und passt." : esc(fehler)}</div>
-        <div class="ab-fig-knoepfe"><button class="knopf" data-a="figZurueck" ${p.length ? "" : "disabled"}>Letzten Punkt weg</button><button class="knopf" data-a="figNeu" ${p.length ? "" : "disabled"}>Neu zeichnen</button></div>`;
+      return `<div class="ab-fig-knoepfe ab-fig-reihe">${reiter}<button class="knopf" data-a="figPlus" title="Weitere Figur zeichnen">+ Figur</button></div>
+        <div class="ab-fig-ed" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><g stroke="#c8d3e0" stroke-width="1">${gitter}</g>${pfad}</svg>${pk}</div>
+        <div class="ab-fig-status ${ok ? "ok" : ""}">${ok ? `Figur ${ix + 1} ist geschlossen und passt.` : esc(fehler)}</div>
+        <div class="ab-fig-knoepfe"><button class="knopf" data-a="figZurueck" ${p.length ? "" : "disabled"}>Letzten Punkt weg</button><button class="knopf" data-a="figNeu" ${p.length ? "" : "disabled"}>Neu zeichnen</button>${alle.length > 1 ? `<button class="knopf" data-a="figWeg">Figur ${ix + 1} löschen</button>` : ""}</div>`;
     } },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 4, gen: true, wenn: d => d.figur !== "eigen" },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 4, gen: true, wenn: d => !d.eigeneAn },
     { t: "an", k: "start", l: "Startpunkt vorgeben", standard: true },
-    { t: "wuerfel", wenn: d => d.figur !== "eigen" }],
+    { t: "wahl", k: "anordnung", l: "Nebeneinander", o: [["auto", "Wenn Platz ist"], ["paar", "Immer zwei nebeneinander"], ["einzeln", "Jede Aufgabe einzeln"]] },
+    { t: "wahl", k: "kaestchen", l: "Kästchengröße", o: KAESTCHEN },
+    { t: "wuerfel", wenn: d => !d.eigeneAn }],
   aktion: {
     figPunkt(d, ds) {
-      const x = +ds.x, y = +ds.y, p = d.eigenFig = [...(d.eigenFig || [])];
-      if (d.eigenZu) { d.eigenFig = [[x, y]]; d.eigenZu = false; return; }
-      if (p.length >= 3 && p[0][0] === x && p[0][1] === y) { d.eigenZu = true; return; }
+      const e = eigeneVon(d)[d.eigIdx], x = +ds.x, y = +ds.y, p = e.p = [...(e.p || [])];
+      if (e.zu) { e.p = [[x, y]]; e.zu = false; return; }
+      if (p.length >= 3 && p[0][0] === x && p[0][1] === y) { e.zu = true; return; }
       if (p.some(q => q[0] === x && q[1] === y)) return;
       p.push([x, y]);
     },
-    figZurueck(d) { if (d.eigenZu) d.eigenZu = false; else d.eigenFig = (d.eigenFig || []).slice(0, -1); },
-    figNeu(d) { d.eigenFig = []; d.eigenZu = false; },
+    figZurueck(d) { const e = eigeneVon(d)[d.eigIdx]; if (e.zu) e.zu = false; else e.p = (e.p || []).slice(0, -1); },
+    figNeu(d) { const e = eigeneVon(d)[d.eigIdx]; e.p = []; e.zu = false; },
+    figWahl(d, ds) { eigeneVon(d); d.eigIdx = Math.max(0, Math.min(d.eigene.length - 1, +ds.i || 0)); },
+    figPlus(d) { const alle = eigeneVon(d); alle.push({ p: [], zu: false }); d.eigIdx = alle.length - 1; },
+    figWeg(d) { const alle = eigeneVon(d); if (alle.length > 1) { alle.splice(d.eigIdx, 1); d.eigIdx = Math.max(0, d.eigIdx - 1); } },
   },
   gen(d) {
-    const keys = Object.keys(FIG), n = d.figur === "eigen" ? 1 : d.n || 2, sel = d.figur && d.figur !== "mix" ? [d.figur] : mischen(keys);
-    d.items = Array.from({ length: n }, (_, i) => [sel[i % sel.length]]);
-    const { f } = faktorVon(d), st = d.start !== false ? " Beginne am Punkt." : "";
-    d.anw = f === "1" ? "Zeichne die Figur genau ab." + st : `Zeichne die Figur ${FAKTOR_TXT[f]}.` + st;
+    if (d.figur === "eigen" || d.eigeneAn) eigeneVon(d);
+    if (d.eigeneAn) d.items = eigeneFertig(d).map(i => ["eigen:" + i]);
+    else {
+      const keys = Object.keys(FIG), n = d.n || 2, sel = d.figur && d.figur !== "mix" ? [d.figur] : mischen(keys);
+      d.items = Array.from({ length: n }, (_, i) => [sel[i % sel.length]]);
+    }
+    const { f } = faktorVon(d), st = d.start !== false ? " Beginne am Punkt." : "", mehr = d.items.length > 1;
+    d.anw = f === "1" ? `Zeichne ${mehr ? "die Figuren" : "die Figur"} genau ab.` + st : `Zeichne ${mehr ? "die Figuren" : "die Figur"} ${FAKTOR_TXT[f]}.` + st;
   },
-  warnung(d) { return d.figur === "eigen" ? figurPruefen(d.eigenFig, d.eigenZu) || null : null; },
+  warnung(d) { if (!d.eigeneAn) return null; const alle = eigeneVon(d), off = alle.map((e, i) => figurPruefen(e.p, e.zu) ? i + 1 : 0).filter(Boolean); return off.length ? (alle.length === 1 ? figurPruefen(alle[0].p, alle[0].zu) : `Figur ${off.join(", ")} ist noch nicht fertig.`) : null; },
   render(d, c) {
     // Karopapier wie im Heft (5-mm-Kästchen): links die Figur, rechts Platz zum Zeichnen – bewusst großzügiger als nötig,
     // damit der Platz die Lösung nicht verrät. Der erste Eckpunkt ist auf Wunsch als Startpunkt vorgegeben.
-    const { n: sR, m: sL } = faktorVon(d), cs = 5;
+    const { n: sR, m: sL } = faktorVon(d); let cs = +d.kaestchen || 5;
     const figVon = k => {
-      if (k === "eigen") {
-        const p = d.eigenFig || []; if (!d.eigenZu || figurPruefen(p, true)) return null;
+      if (String(k).startsWith("eigen")) {
+        const e = d.eigene?.[+String(k).split(":")[1] || 0] || { p: d.eigenFig, zu: d.eigenZu }, p = e.p || []; if (!e.zu || figurPruefen(p, true)) return null;
         const my0 = Math.max(...p.map(q => q[1])); return p.map(q => [q[0], my0 - q[1]]);
       }
       return (FIG[k] || FIG.haus)[1];
@@ -594,12 +616,18 @@ baustein("vergroessern", {
       return { pts, mx, my, rows: hoch + 2, cols: 1 + mx * sL + 3 + platzR + 1 };
     }).filter(Boolean);
     if (!teile.length) return { h: 12, svg: txt(0, 7, "Zeichne rechts eine geschlossene Figur.", { fam: c.fam, size: c.size * .8, farbe: G }), br: [] };
+    // „Immer zwei nebeneinander“: passen zwei Aufgaben nicht auf eine Breite, werden die Kästchen kleiner (in 0,5-mm-Schritten, mindestens 2,5 mm)
+    const anord = d.anordnung || "auto";
+    if (anord === "paar") for (let i = 0; i + 1 < teile.length; i += 2) { const bed = teile[i].cols + 1 + teile[i + 1].cols; cs = Math.min(cs, Math.max(2.5, Math.floor(c.w / bed * 2) / 2)); }
     // Karopapier über die ganze Blattbreite; passen mehrere Aufgaben nebeneinander, teilen sie sich ein Karofeld
     // (durch eine kräftigere Linie getrennt). Teilaufgaben a), b) … stehen oben links im jeweiligen Bereich.
     const maxCols = Math.floor((c.w + .01) / cs), mitBu = d.teile && teile.length > 1, mitTeil = mitBu || (AB.teilSymAn(d) && teile.length > 1), art = d.teileArt || "teil";
     teile.forEach(t => { t.cols = Math.min(t.cols, maxCols); });
     const streifen = []; let belegt = 0;
-    teile.forEach((t, i) => { if (!streifen.length || belegt + 1 + t.cols > maxCols) { streifen.push([]); belegt = 0; } else belegt += 1; streifen[streifen.length - 1].push(i); t.x0 = belegt; belegt += t.cols; });
+    teile.forEach((t, i) => {
+      const voll = !streifen.length || belegt + 1 + t.cols > maxCols || anord === "einzeln" || (anord === "paar" && streifen[streifen.length - 1].length >= 2);
+      if (voll) { streifen.push([]); belegt = 0; } else belegt += 1; streifen[streifen.length - 1].push(i); t.x0 = belegt; belegt += t.cols;
+    });
     const zeichne = (t, rows) => {
       const { pts, mx } = t, xR = t.x0 + 1 + mx * sL + 3;
       const pt = (p, s, x0) => [(x0 + p[0] * s) * cs, (rows - 1 - p[1] * s) * cs];
