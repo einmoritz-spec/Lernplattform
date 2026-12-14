@@ -694,6 +694,9 @@ def main():
     print("Themen:", zahl, "Aufgaben:", sum(t["n"] for t in index))
     for f in FEHLER:
         print("  !", f)
+    # Bilderindex für den Bildbrowser (Galerie, Bild einfügen) gleich mit erneuern
+    import bildindex
+    bildindex.main()
     return 1 if FEHLER else 0
 
 
