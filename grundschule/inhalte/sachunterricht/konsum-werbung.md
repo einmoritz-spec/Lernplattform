@@ -5,7 +5,8 @@ klassen: 1, 2, 3, 4
 kurz: Wünsche und Bedürfnisse, Taschengeld, Werbung durchschauen und nachhaltig einkaufen.
 lehrplan: lsa-s12-arbeit, lsa-s34-konsum, he-s-gesellschaft, th15-s-23, he-s-beurteilen, pr-sowi-tb4, pr-med, pr-ne, pr-sowi-dah4
 bild: sachunterricht/einkauf.svg
-schlagworte: Konsum, Bedürfnis, Wunsch, Taschengeld, sparen, Werbung, Influencer, Produktkette, Lieferkette, nachhaltig einkaufen, fairer Handel, ökologischer Fußabdruck, Siegel
+buch: mle 2, 5–8 | mfj 32–33
+schlagworte: Konsum, Bedürfnis, Wunsch, Taschengeld, sparen, Werbung, Influencer, Produktkette, Lieferkette, nachhaltig einkaufen, fairer Handel, ökologischer Fußabdruck, Siegel, Lebensmittel einkaufen, Kassenzone, Quengelzone, Platzierung, Fruchtjoghurt, Zutatenliste, Unverpackt, Hofladen, Wochenmarkt, Nudging
 ---
 ## Sachinfo
 ### Bedürfnisse und Wünsche
@@ -16,6 +17,14 @@ schlagworte: Konsum, Bedürfnis, Wunsch, Taschengeld, sparen, Werbung, Influence
 
 ### Werbung
 Werbung will, dass wir etwas **kaufen** – in Fernsehen, Internet, Zeitschriften, auf Plakaten, in Spielen und durch **Influencer**. Sie nutzt Tricks: Bilder, Musik, bekannte Figuren und Gesichter, Sonderangebote, Gewinnspiele, „nur heute“. Werbung muss gekennzeichnet sein („Anzeige“, „Werbung“). Kinder lernen, sie zu **erkennen** und ihre **Absicht** zu durchschauen.
+
+### Lebensmittel einkaufen [[mle 2, 5–8]]
+Kinder entscheiden beim Einkauf mit und haben oft eigenes Geld. Werbung für Kinder – im Fernsehen oder über Social Media – zeigt überwiegend Lebensmittel mit viel Zucker und Fett, bunt verpackt, mit Spielzeugbeilagen oder Sammelkarten.
+- **Fertigprodukte prüfen:** In Fruchtjoghurts machen oft Aromen, Zucker und Farbstoffe den Geschmack, weniger die Frucht – der Fruchtanteil liegt häufig bei nur **5 bis 15 g pro 100 g Joghurt**. Die Zutatenliste verrät es.
+- **Geschickt platziert:** Süßigkeiten, Kaugummi, Schokoriegel und Getränke stehen in der Abteilung und zusätzlich in der **Kassenzone** („Quengelzone“), auf Sondertischen und mit Plakaten.
+- **Regional einkaufen:** Regionale Lebensmittel sind gut für Klima und Umwelt (weniger Transport-Treibhausgase) und unterstützen Betriebe vor Ort – zum Beispiel über Hofläden, Wochenmärkte, Milchtankstellen, Eierautomaten, Abo-Kisten oder die Herkunftsangabe im Supermarkt.
+- **Verpackung sparen:** Viele Lebensmittel lassen sich unverpackt kaufen; dafür eigene Beutel und Dosen mitnehmen.
+- **Werben für Gutes:** Mit denselben Mitteln (bunte Etiketten, lustige Namen, gute Platzierung) lässt sich auch für Schulmilch, Obst oder Wasser werben – das nennt man **Nudging** (siehe [Milch und Milchprodukte](#/thema/sachunterricht/milch)). [[mfj 32–33]]
 
 ### Nachhaltiger Konsum
 Fragen vor dem Kauf: Brauche ich das? Wie und wo wird es hergestellt? Welche Verpackung? **Produktionsketten** (z. B. vom Kakao zur Schokolade, von der Baumwolle zum T-Shirt) zeigen lange Wege und Arbeitsbedingungen. Alternativen: **Regional**, **Second-Hand**, **Reparieren**, **Teilen**. Siegel helfen: **Fairtrade**, **Bio**, **Blauer Engel**. Der **ökologische Fußabdruck** zeigt, wie viele Ressourcen wir verbrauchen.
@@ -50,6 +59,13 @@ Ein **Bedürfnis** brauchst du zum Leben, zum Beispiel Essen. Ein **Wunsch** wä
 - ★★★ Erfinde eine Werbung für ein Pausenbrot und erkläre deine Tricks. => individuell
 - ★★★ Was kannst du tun, um weniger zu verbrauchen? => leihen, tauschen, reparieren, gebraucht kaufen
 
+## Rezepte
+:::rezept Fruchtiger Milchreis [[mat mle:4]]
+portionen: 4 Portionen
+herd: Herd
+gruppe: Süße Speisen
+:::
+
 ## Unterrichtsideen
 - **Werbedetektive:** Werbespots, Anzeigen und andere Werbung sammeln und untersuchen.
 - **Tauschbörse** in der Klasse.
@@ -59,6 +75,8 @@ Ein **Bedürfnis** brauchst du zum Leben, zum Beispiel Essen. Ein **Wunsch** wä
 - **Eigene Werbung gestalten und analysieren.**
 - **Fairtrade-Frühstück.**
 - **Flohmarkt für Spielzeug und Bücher.**
+- **Projekttag Mission Lebensmittel einkaufen:** Einkaufs-Bingo [[mat mle:3]], Wer kennt sich aus? [[mat mle:2]], gekauften und selbst gekochten Milchreis vergleichen [[mat mle:4]] [[mat mle:5]], Fruchtjoghurt-Test, Unverpackt-Einkauf planen und Beutel bedrucken [[mat mle:6]], Herkunft und Entfernung ordnen, Rollenspiel „Ärger in der Kassenzone“, Duell der Einkaufsorte (Markt, Hofladen, Supermarkt), Interview hinter den Kulissen, Erkundungsgang „Geschickt platziert“ [[mat mle:7]]. Einladung: [[mat mle:1]] [[mle 5–8]]
+- **Werbung mit Wackelbildern:** Bunte Kindermilchprodukte mit „blassem“ Naturjoghurt vergleichen und eigene Werbung für die Schulmilch entwerfen. [[mat mfj:29]]
 
 ## Spiele und Methoden
 - **Verkaufsspiel (Kaufmannsladen).**

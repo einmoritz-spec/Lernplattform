@@ -5,7 +5,8 @@ klassen: 1, 2, 3, 4
 kurz: Welche Tonne für welchen Müll? Recycling verstehen und Müll vermeiden.
 lehrplan: lsa-s12-stoffe, lsa-s34-konsum, he-s-natur, he-s-gesellschaft, th15-s-12, he-s-beurteilen, pr-ne, pr-geo-tb2, pr-sowi-tb3, pr-sowi-tb4, pr-nawi-dah4
 bild: sachunterricht/muell.svg
-schlagworte: Müll, Abfall, Mülltrennung, gelbe Tonne, blaue Tonne, Biotonne, Restmüll, Glascontainer, Recycling, Pfand, Müll vermeiden, Plastik, Mehrweg, Kompost
+buch: mwt 15 | mle 6 | akl 4
+schlagworte: Müll, Abfall, Mülltrennung, gelbe Tonne, blaue Tonne, Biotonne, Restmüll, Glascontainer, Recycling, Pfand, Müll vermeiden, Plastik, Mehrweg, Kompost, Getränkeverpackung, Mehrweg, Einweg, Trinkflasche, unverpackt einkaufen
 ---
 ## Sachinfo
 ### Müll und Mülltrennung
@@ -24,6 +25,12 @@ Wertstoffe werden **sortiert**, **zerkleinert**, **eingeschmolzen** und zu neuen
 
 ### Vermeiden ist am besten
 Die **5 R**: Refuse (ablehnen), Reduce (reduzieren), Reuse (wiederverwenden), Repair (reparieren), Recycle. Beispiele: Brotdose statt Alufolie, Trinkflasche und Leitungswasser statt Einwegflaschen, Stoffbeutel, Mehrweg und **Pfand**, reparieren statt wegwerfen (Reparatur-Café), Second-Hand.
+
+### Getränke- und Lebensmittelverpackungen [[mwt 15]] [[mle 6]] [[akl 4]]
+- **Trinkflaschen** haben ein langes Leben und sind mit Leitungswasser befüllt die beste Wahl; **Mehrwegflaschen** können häufig wieder befüllt werden (Glas ist besser als Kunststoff, am besten aus der Region).
+- **Getränkekartons** (Karton, Kunststoff, Aluminium) sind aufwendig zu recyceln; **Einwegflaschen** aus Kunststoff können nur einmal befüllt werden und ihre Herstellung kostet viel Energie; **Dosen** aus Aluminium belasten die Umwelt sehr.
+- Viele Lebensmittel lassen sich **unverpackt** kaufen – mit eigenem Beutel, Netz oder Dose. Unverpackte Möhren aus der Nähe sind besser fürs Klima als verpackte.
+- Mehr: [Trinken](#/thema/sachunterricht/trinken), [Saison, Region und Klima](#/thema/sachunterricht/saison-region).
 
 ### Müll und Umwelt
 Müll in der Natur (Plastik, Zigaretten) braucht **sehr lange**, bis er zerfällt (Plastikflasche Jahrhunderte). **Meeresplastik** gefährdet Tiere. **Mikroplastik** gelangt in die Nahrungskette.

@@ -57,7 +57,7 @@ Putz deine Zähne **zweimal am Tag** nach **KAI**: Kauflächen, Außenflächen, 
 
 ## Versuche
 ### Zahnschmelz und Säure (Ei-Versuch) [[mat mes:16]]
-Eierschale besteht aus Kalk, ähnlich wie Zahnschmelz. Ein hartgekochtes Ei über Nacht in Cola legen, ein zweites in Essig, ein drittes in Wasser (Vergleich). Am nächsten Tag vergleichen: verfärbt, angegriffen? Im Essig löst sich die Schale auf. Ergebnis: Säure greift Kalk an – und schadet dem Zahnschmelz.
+Eierschale besteht aus Kalk, ähnlich wie Zahnschmelz. Ein hartgekochtes Ei über Nacht in Cola legen, ein zweites in Essig, ein drittes in Wasser (Vergleich). Am nächsten Tag vergleichen: verfärbt, angegriffen? Im Essig löst sich die Schale auf. Ergebnis: Säure greift Kalk an – und schadet dem Zahnschmelz. **Variante mit Zahnpasta:** Ein rohes Ei zur Hälfte mit Fluorid-Zahnpasta einreiben, 15 Minuten warten, die Zahnpasta abwaschen und das Ei in ein Glas mit Essig legen. Vorher vermuten (verfärbt sich, Bläschen, nichts), dann beobachten und erklären. [[mes 18]]
 
 ### Plaque sichtbar machen
 Mit Plaque-Färbetabletten (Apotheke, mit Zahnarztfreigabe) zeigen sich Beläge an den Zähnen. Anschließend gründlich putzen.
