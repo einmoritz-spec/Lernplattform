@@ -544,12 +544,15 @@ function linStd(art) { const l = LIN_STD[art]; if (!l) return null; if (l.sys) {
 /* Schreibhaus (Schreiblernhaus) am Zeilenanfang: Dach = Oberband, Erdgeschoss = Mittelband, Keller = Unterband.
    doc.s.haus: undefined = bei Lineatur 1 und 2 an, true = bei allen Vierliniensystemen, false = aus */
 let HAUS = null;
+/* Mittelband farbig (Standard) oder weiß: doc.s.band = "aus" → weiß; je Baustein b.band = "an"/"aus" */
+let BAND = true;
 /* Mindestlänge einer Schreibzeile (mm), ab der das Schreibhaus davor steht – reicht auch für 4 Aufgaben nebeneinander */
 const HAUS_MIN = 30;
 const hausAn = art => HAUS === true ? !!LINEATUR[art]?.sys : HAUS === false ? false : art === "1" || art === "2";
 function setzeLinEigen(s = {}) {
   HAUS = s.haus === true || s.haus === "an" ? true : s.haus === false || s.haus === "aus" ? false : null;
-  let sig = "h" + (HAUS === null ? "s" : +HAUS) + ";";
+  BAND = s.band !== "aus";
+  let sig = "h" + (HAUS === null ? "s" : +HAUS) + ";b" + (+BAND) + ";";
   for (const art of Object.keys(LIN_STD)) {
     const std = LIN_STD[art], l = LINEATUR[art], m = linStd(art);
     if (!m) continue;
@@ -599,6 +602,7 @@ function lineatur(art, w, z, o = {}) {
   }
   const bh = TX?.b?.haus, haus = l.sys && !o.ohneHaus && (bh === "an" ? true : bh === "aus" ? false : hausAn(art)) && w >= HAUS_MIN;
   const hw = haus ? r2(l.sys[1] * 1.5) : 0, xs = haus ? hw + 1.2 : 0;
+  const bb = TX?.b?.band, band = !o.ohneBand && (bb === "an" ? true : bb === "aus" ? false : BAND);
   svg += hit(z * l.raster);
   for (let i = 0; i < z; i++) {
     const y0 = i * l.raster;
@@ -606,10 +610,12 @@ function lineatur(art, w, z, o = {}) {
     if (!l.sys) { grund.push(y0 + l.raster * .7); continue; }
     const [ob, mi, un] = l.sys, luft = (l.raster - ob - mi - un) / 2;
     const yo = y0 + luft, ym = yo + ob, yg = ym + mi, yu = yg + un;
-    if (!o.ohneBand) svg += `<rect x="0" y="${r2(ym)}" width="${r2(w)}" height="${mi}" fill="#fdf1c7"/>`;
+    if (band) svg += `<rect x="0" y="${r2(ym)}" width="${r2(w)}" height="${mi}" fill="#fdf1c7"/>`;
     if (haus) svg += schreibhaus(hw, yo, ym, yg, yu);
     // Linien über die volle Breite – beim Schreibhaus bilden sie dessen Stockwerke
     svg += (l.zwei && !haus ? "" : S.linie(0, yo, w, yo, { farbe: "#aeb8c2", d: .2 })) + S.linie(0, ym, w, ym, { farbe: l.zwei ? "#2f3a46" : "#8c97a3", d: l.zwei ? .3 : .22 }) + S.linie(0, yg, w, yg, { farbe: "#2f3a46", d: .4 }) + (l.zwei && !haus ? "" : S.linie(0, yu, w, yu, { farbe: "#aeb8c2", d: .2 }));
+    // Lineatur 3: die beiden Linien links und rechts geschlossen – ein langes Rechteck um das Mittelband
+    if (l.zwei && !haus) svg += S.linie(.2, ym, .2, yg, { farbe: "#2f3a46", d: .3 }) + S.linie(w - .2, ym, w - .2, yg, { farbe: "#2f3a46", d: .3 });
     if (haus) svg += `<path d="M${r2(.5 - .5)} ${r2(ym)}L${r2(hw / 2)} ${r2(yo)}L${r2(hw)} ${r2(ym)}" fill="none" stroke="#8f3a2f" stroke-width=".3" stroke-linejoin="round"/>`;
     grund.push(yg);
   }
