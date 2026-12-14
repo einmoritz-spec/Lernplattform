@@ -508,17 +508,14 @@ function auswahlFelder() {
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
   // mehrere Teile (Häuser, Quadrate, Mauern …): Teilaufgaben a), b), c) einschaltbar
+  // Ein Feld in einer Zeile: „a), b), c)“ Aus | Teil | Reihe | Spalte
   if (teileMoeglich(b)) {
-    hinten.push({ t: "an", k: "teile", l: "Teilaufgaben a), b), c)" });
-    // gibt es mehrere Reihen bzw. Spalten, lässt sich auch je Reihe oder je Spalte zählen
-    // Probe-Rendern mit dem aktuellen Stand (das Blatt wird erst nach dem Panel neu gezeichnet)
-    const st = b.teile && L?.seiten.flatMap(p => p.stuecke).find(x => x.b.id === b.id);
-    let sv = ""; if (st) try { const { tx, ...rest } = b; sv = AB.rendere({ ...rest, id: "teiltest2" }, AB.ctxBaustein(AB.ctxBasis(doc), b, st.w), 1).svg; } catch { }
-    const m = sv.match(/data-teile-r="(\d+)" data-teile-s="(\d+)"/);
-    if (m) {
-      const o = [["teil", "Teil"], ...(+m[1] > 1 ? [["reihe", "Reihe"]] : []), ...(+m[2] > 1 ? [["spalte", "Spalte"]] : [])];
-      if (o.length > 1) hinten.push({ t: "wahl", k: "teileArt", l: "Buchstabe je", kompakt: true, reihe: true, o, std: b.typ === "paeckchen" ? "spalte" : "teil" });
-    }
+    const st = L?.seiten.flatMap(p => p.stuecke).find(x => x.b.id === b.id);
+    let sv = ""; if (st) try { const { tx, ...rest } = b; sv = AB.rendere({ ...rest, id: "teiltest2", teile: true, teileArt: "teil" }, AB.ctxBaustein(AB.ctxBasis(doc), b, st.w), 1).svg; } catch { }
+    const m = sv.match(/data-teile-r="(\d+)" data-teile-s="(\d+)"/) || [0, 1, 1];
+    const std = b.typ === "paeckchen" ? "spalte" : "teil";
+    const o = [["aus", "Aus"], ["teil", +m[1] > 1 || +m[2] > 1 ? "Teil" : "An"], ...(+m[1] > 1 ? [["reihe", "Reihe"]] : []), ...(+m[2] > 1 ? [["spalte", "Spalte"]] : [])];
+    hinten.push({ t: "wahl", k: "teileWahl", l: "a) b) c)", kompakt: true, reihe: true, o, akt: () => b.teile ? (b.teileArt || std) : "aus" });
   }
   // Bausteine mit Schreiblinien, aber ohne eigenes Lineatur-Feld: Feld ergänzen
   if (!def.f.some(f => f.t === "lin") && L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes(`data-lin="${b.id}"`)))) hinten.unshift({ t: "lin", k: "lin", l: "Lineatur" });
@@ -2055,7 +2052,8 @@ function bindeFelder(box, d, istBaustein) {
   const def = istBaustein && !wahlFrei ? B[d.typ] : null;
   const ziel = el => el.dataset.ziel === "doc" ? doc : d;
   const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) def.gen(d); };
-  const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen); ziel(el)[k] = v;
+  const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen);
+    if (k === "teileWahl") { const z = ziel(el); z.teile = v !== "aus"; if (v !== "aus") z.teileArt = v; } else ziel(el)[k] = v;
     if (k === "klasse" && !istBaustein && AB.KLASSE_BLATT?.[v]) { Object.assign(doc.s, AB.KLASSE_BLATT[v]); AB.setzeLinEigen(doc.s); }
     if (/^lm/.test(k)) { AB.setzeLinEigen(doc.s); $$(".ab-lin button", box).forEach(bt => { const sv = bt.querySelector("svg"); if (sv) sv.outerHTML = linBild(bt.dataset.v || doc.s.lin || "2"); }); } if (k === "name" && el.dataset.ziel === "doc") { const n = $("#abName"); if (n) n.value = v; } if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); geaendert(!!panelNeu); if (!panelNeu) liveNeu(box, d); };
   $$("input[type=text][data-k], textarea[data-k]", box).forEach(el => el.oninput = () => setze(el, el.dataset.k, el.value, true, false));
