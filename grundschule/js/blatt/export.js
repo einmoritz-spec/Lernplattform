@@ -249,7 +249,7 @@ AB.exportWord = async (doc, art) => {
     const kinder = [];
     const k = s.kopf || {};
     const felder = [["name", "Name", 13], ["klasse", "Klasse", 5], ["datum", "Datum", 8], ["nr", "Nr.", 3]].filter(f => k[f[0]]);
-    if (s.titel || felder.length) {
+    if (s.kopfAn !== false && (s.titel || felder.length)) {
       const kfs = Math.round(c0.size * .6 * 2), rand = s.kopfLinie === false ? undefined : { bottom: { style: D.BorderStyle.SINGLE, size: 10, color: "16202B", space: Math.min(31, Math.round(3 + (+s.kopfAbstand || 0) * 2.83)) } };
       if (felder.length) {
         // Felder klein in einer Zeile oben, über die ganze Breite

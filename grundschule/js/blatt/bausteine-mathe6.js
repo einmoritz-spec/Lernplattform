@@ -3,6 +3,7 @@
 (() => {
 "use strict";
 const { txt, txtBreite, satz, S, FARBE, PT, r2, baustein, lineatur, LINEATUR, mischen, zufall, umbrechen } = AB;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" })[ch]);
 const L = FARBE.loes, G = FARBE.grau, T = FARBE.tinte;
 const K = c => c.size * PT; // Schrifthöhe in mm
 const g = (x, y, inner) => `<g transform="translate(${r2(x)} ${r2(y)})">${inner}</g>`;
@@ -476,38 +477,110 @@ baustein("ornament", {
 /* =====================================================================
    Vergrößern und Verkleinern auf dem Gitter
    ===================================================================== */
-const FIG = { haus: ["Haus", [[0, 0], [4, 0], [4, 3], [2, 5], [0, 3]]], pfeil: ["Pfeil", [[0, 1], [3, 1], [3, 0], [5, 2], [3, 4], [3, 3], [0, 3]]], treppe: ["Treppe", [[0, 0], [4, 0], [4, 1], [3, 1], [3, 2], [2, 2], [2, 3], [1, 3], [1, 4], [0, 4]]], fisch: ["Fisch", [[0, 1], [1, 0], [3, 0], [4, 1], [5, 0], [5, 3], [4, 2], [3, 3], [1, 3], [0, 2]]] };
+/* Figuren auf Gitterpunkten (x nach rechts, y nach oben), alle Ecken auf Kästchenecken */
+const FIG = {
+  haus: ["Haus", [[0, 0], [4, 0], [4, 3], [2, 5], [0, 3]]],
+  pfeil: ["Pfeil", [[0, 1], [3, 1], [3, 0], [5, 2], [3, 4], [3, 3], [0, 3]]],
+  treppe: ["Treppe", [[0, 0], [4, 0], [4, 1], [3, 1], [3, 2], [2, 2], [2, 3], [1, 3], [1, 4], [0, 4]]],
+  fisch: ["Fisch", [[0, 1], [1, 0], [3, 0], [4, 1], [5, 0], [5, 3], [4, 2], [3, 3], [1, 3], [0, 2]]],
+  kreuz: ["Kreuz", [[1, 0], [2, 0], [2, 1], [3, 1], [3, 2], [2, 2], [2, 3], [1, 3], [1, 2], [0, 2], [0, 1], [1, 1]]],
+  boot: ["Segelboot", [[1, 0], [4, 0], [5, 1], [3, 1], [3, 4], [1, 1], [0, 1]]],
+  baum: ["Tanne", [[2, 0], [4, 0], [4, 1], [6, 1], [4, 3], [5, 3], [3, 5], [1, 3], [2, 3], [0, 1], [2, 1]]],
+  rakete: ["Rakete", [[0, 0], [1, 1], [1, 4], [2, 6], [3, 4], [3, 1], [4, 0]]],
+  winkel: ["Winkel", [[0, 0], [3, 0], [3, 1], [1, 1], [1, 4], [0, 4]]],
+  krone: ["Krone", [[0, 0], [6, 0], [6, 4], [5, 2], [4, 4], [3, 2], [2, 4], [1, 2], [0, 4]]],
+};
+// Faktor „n/m“: links steht die Figur m-fach, gezeichnet wird sie n-fach
+const FAKTOR = [["2", "Doppelt so groß"], ["3", "Dreimal so groß"], ["1/2", "Halb so groß"], ["1/3", "Ein Drittel so groß"], ["1", "Genau abzeichnen"]];
+const faktorVon = d => { const f = d.faktor || (d.modus === "halb" ? "1/2" : "2"); const [n, m = 1] = f.split("/").map(Number); return { f, n, m }; };
+const FAKTOR_TXT = { "2": "doppelt so groß", "3": "dreimal so groß", "1/2": "halb so groß", "1/3": "ein Drittel so groß", "1": "genau ab" };
+/* eigene Figur prüfen: geschlossen, mindestens drei Ecken, keine sich kreuzenden Seiten, Fläche > 0 */
+function figurPruefen(p, zu) {
+  if (!p || p.length < 3) return "Setze mindestens drei Eckpunkte.";
+  if (!zu) return "Klicke zum Schließen wieder auf den ersten Punkt.";
+  const n = p.length, kreuz = (a, b, c2, d2) => { const o = (p1, p2, p3) => Math.sign((p2[0] - p1[0]) * (p3[1] - p1[1]) - (p2[1] - p1[1]) * (p3[0] - p1[0])); return o(a, b, c2) * o(a, b, d2) < 0 && o(c2, d2, a) * o(c2, d2, b) < 0; };
+  for (let i = 0; i < n; i++) for (let j = i + 2; j < n; j++) { if (i === 0 && j === n - 1) continue; if (kreuz(p[i], p[(i + 1) % n], p[j], p[(j + 1) % n])) return "Zwei Seiten kreuzen sich."; }
+  let a = 0; for (let i = 0; i < n; i++) { const q = p[i], r = p[(i + 1) % n]; a += q[0] * r[1] - r[0] * q[1]; }
+  if (Math.abs(a) < .5) return "Die Figur hat keine Fläche.";
+  return "";
+}
+const EG = { w: 10, h: 8 };   // Zeichenfläche für eigene Figuren (Kästchen)
 baustein("vergroessern", {
-  name: "Vergrößern und Verkleinern", kat: "mathe", such: "vergrößern verkleinern gitter maßstab abzeichnen figur doppelt halb geometrie karo",
+  name: "Vergrößern und Verkleinern", kat: "mathe", such: "vergrößern verkleinern gitter maßstab abzeichnen figur doppelt halb dreimal drittel geometrie karo eigene figur",
   ic: "M4 4h8v8H4zM12 12h8v8h-8z",
-  neu: () => ({ anw: "Zeichne die Figur doppelt so groß. Beginne am Punkt.", modus: "doppelt", figur: "mix", n: 2, items: [] }),
-  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["doppelt", "Doppelt so groß"], ["halb", "Halb so groß"]], gen: true }, { t: "wahl", k: "figur", l: "Figur", o: [["mix", "gemischt"], ...Object.entries(FIG).map(([k, v]) => [k, v[0]])], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 4, gen: true }, { t: "wuerfel" }],
-  gen(d) { const keys = Object.keys(FIG), n = d.n || 2, sel = d.figur && d.figur !== "mix" ? [d.figur] : mischen(keys); d.items = Array.from({ length: n }, (_, i) => [sel[i % sel.length]]); d.anw = d.modus === "halb" ? "Zeichne die Figur halb so groß. Beginne am Punkt." : "Zeichne die Figur doppelt so groß. Beginne am Punkt."; },
+  neu: () => ({ anw: "Zeichne die Figur doppelt so groß. Beginne am Punkt.", faktor: "2", figur: "mix", n: 2, start: true, items: [] }),
+  f: [{ t: "wahl", k: "faktor", l: "Aufgabe", o: FAKTOR, gen: true },
+    { t: "wahl", k: "figur", l: "Figur", o: [["mix", "gemischt"], ...Object.entries(FIG).map(([k, v]) => [k, v[0]]), ["eigen", "Eigene Figur zeichnen"]], gen: true },
+    { t: "eigen", k: "eigenFig", l: "Eigene Figur", wenn: d => d.figur === "eigen", html: d => {
+      const p = d.eigenFig || [], zu = !!d.eigenZu, cs = 22, W = EG.w * cs, H = EG.h * cs, fehler = figurPruefen(p, zu);
+      const pfad = p.length ? `<path d="M${p.map(q => `${q[0] * cs} ${q[1] * cs}`).join("L")}${zu ? "z" : ""}" fill="${zu && !fehler ? "rgba(45,108,223,.08)" : "none"}" stroke="#1d2733" stroke-width="2" stroke-linejoin="round"/>` : "";
+      let pk = ""; for (let y = 0; y <= EG.h; y++) for (let x = 0; x <= EG.w; x++) { const i = p.findIndex(q => q[0] === x && q[1] === y); pk += `<button class="ab-fig-pkt${i === 0 ? " start" : i > 0 ? " an" : ""}" data-a="figPunkt" data-x="${x}" data-y="${y}" style="left:${x * cs}px;top:${y * cs}px" aria-label="Punkt ${x}|${y}"></button>`; }
+      let gitter = ""; for (let x = 0; x <= EG.w; x++) gitter += `<line x1="${x * cs}" y1="0" x2="${x * cs}" y2="${H}"/>`; for (let y = 0; y <= EG.h; y++) gitter += `<line x1="0" y1="${y * cs}" x2="${W}" y2="${y * cs}"/>`;
+      const ok = zu && !fehler;
+      return `<div class="ab-fig-ed" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><g stroke="#c8d3e0" stroke-width="1">${gitter}</g>${pfad}</svg>${pk}</div>
+        <div class="ab-fig-status ${ok ? "ok" : ""}">${ok ? "Die Figur ist geschlossen und passt." : esc(fehler)}</div>
+        <div class="ab-fig-knoepfe"><button class="knopf" data-a="figZurueck" ${p.length ? "" : "disabled"}>Letzten Punkt weg</button><button class="knopf" data-a="figNeu" ${p.length ? "" : "disabled"}>Neu zeichnen</button></div>`;
+    } },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 4, gen: true, wenn: d => d.figur !== "eigen" },
+    { t: "an", k: "start", l: "Startpunkt vorgeben", standard: true },
+    { t: "wuerfel", wenn: d => d.figur !== "eigen" }],
+  aktion: {
+    figPunkt(d, ds) {
+      const x = +ds.x, y = +ds.y, p = d.eigenFig = [...(d.eigenFig || [])];
+      if (d.eigenZu) { d.eigenFig = [[x, y]]; d.eigenZu = false; return; }
+      if (p.length >= 3 && p[0][0] === x && p[0][1] === y) { d.eigenZu = true; return; }
+      if (p.some(q => q[0] === x && q[1] === y)) return;
+      p.push([x, y]);
+    },
+    figZurueck(d) { if (d.eigenZu) d.eigenZu = false; else d.eigenFig = (d.eigenFig || []).slice(0, -1); },
+    figNeu(d) { d.eigenFig = []; d.eigenZu = false; },
+  },
+  gen(d) {
+    const keys = Object.keys(FIG), n = d.figur === "eigen" ? 1 : d.n || 2, sel = d.figur && d.figur !== "mix" ? [d.figur] : mischen(keys);
+    d.items = Array.from({ length: n }, (_, i) => [sel[i % sel.length]]);
+    const { f } = faktorVon(d), st = d.start !== false ? " Beginne am Punkt." : "";
+    d.anw = f === "1" ? "Zeichne die Figur genau ab." + st : `Zeichne die Figur ${FAKTOR_TXT[f]}.` + st;
+  },
+  warnung(d) { return d.figur === "eigen" ? figurPruefen(d.eigenFig, d.eigenZu) || null : null; },
   render(d, c) {
-    // Karopapier wie im Heft (5-mm-Kästchen): links die Figur, rechts genau so viel Platz, wie die neue Figur braucht.
-    // Der erste Eckpunkt der neuen Figur ist als Startpunkt vorgegeben. Passen zwei nebeneinander, stehen sie nebeneinander.
-    const items = d.items || [], halb = d.modus === "halb", cs = 5, sL = halb ? 2 : 1, sR = halb ? 1 : 2;
-    const mass = k => { const pts = (FIG[k] || FIG.haus)[1]; return { pts, mx: Math.max(...pts.map(p => p[0])), my: Math.max(...pts.map(p => p[1])) }; };
-    const breite = k => { const m = mass(k); return (1 + m.mx * sL + 2 + m.mx * sR + 1) * cs; };
-    const teile = items.map(([k]) => { const m = mass(k); return { k, ...m, rows: m.my * Math.max(sL, sR) + 2, cols: Math.round(breite(k) / cs) }; });
+    // Karopapier wie im Heft (5-mm-Kästchen): links die Figur, rechts Platz zum Zeichnen – bewusst großzügiger als nötig,
+    // damit der Platz die Lösung nicht verrät. Der erste Eckpunkt ist auf Wunsch als Startpunkt vorgegeben.
+    const { n: sR, m: sL } = faktorVon(d), cs = 5;
+    const figVon = k => {
+      if (k === "eigen") {
+        const p = d.eigenFig || []; if (!d.eigenZu || figurPruefen(p, true)) return null;
+        const my0 = Math.max(...p.map(q => q[1])); return p.map(q => [q[0], my0 - q[1]]);
+      }
+      return (FIG[k] || FIG.haus)[1];
+    };
+    const teile = (d.items || []).map(([k]) => {
+      const roh = figVon(k); if (!roh) return null;
+      const x0 = Math.min(...roh.map(q => q[0])), y0 = Math.min(...roh.map(q => q[1])), pts = roh.map(q => [q[0] - x0, q[1] - y0]);
+      const mx = Math.max(...pts.map(q => q[0])), my = Math.max(...pts.map(q => q[1]));
+      const platzR = mx * sR + Math.max(3, Math.ceil(mx * sR * .5)), hoch = Math.max(my * sL, Math.ceil(my * sR * 1.3) + 1);
+      return { pts, mx, my, rows: hoch + 2, cols: 1 + mx * sL + 3 + platzR + 1 };
+    }).filter(Boolean);
+    if (!teile.length) return { h: 12, svg: txt(0, 7, "Zeichne rechts eine geschlossene Figur.", { fam: c.fam, size: c.size * .8, farbe: G }), br: [] };
+    const maxCols = Math.floor((c.w + .01) / cs);
+    teile.forEach(t => { t.cols = Math.min(t.cols, maxCols); });
     const zeichne = (t, rows) => {
-      const { pts, mx } = t, H = rows * cs, xR = 1 + mx * sL + 2;
+      const { pts, mx } = t, H = rows * cs, xR = 1 + mx * sL + 3;
       const pt = (p, s, x0) => [(x0 + p[0] * s) * cs, (rows - 1 - p[1] * s) * cs];
       const poly = (s, x0, col) => S.pfad("M" + pts.map(p => pt(p, s, x0).map(r2).join(" ")).join("L") + "z", { farbe: col, d: .6, fill: "none" });
       let b = S.karo(0, 0, t.cols * cs, H, cs, { farbe: "#b9c9de", d: .18 }) + poly(sL, 1, T);
       const st = pt(pts[0], sR, xR);
-      b += S.kreis(st[0], st[1], .8, { fill: T, farbe: T });
+      if (d.start !== false) b += S.kreis(st[0], st[1], .8, { fill: T, farbe: T });
       if (c.loes) b += poly(sR, xR, L);
       return b;
     };
-    // nebeneinander, solange die Breite reicht (jede Figur so breit wie nötig, Reihen gleich hoch), sonst nächste Reihe
+    // nebeneinander, solange die Breite reicht (Reihen gleich hoch), sonst nächste Reihe
     const reihen = []; let rx = 0;
     teile.forEach((t, i) => { if (!reihen.length || rx + t.cols * cs > c.w + .01) { reihen.push([]); rx = 0; } reihen[reihen.length - 1].push(i); rx += t.cols * cs + cs; });
-    let svg = "", y = 0, zh = 0;
+    let svg = "", y = 0;
     reihen.forEach((r, ri) => {
       const rows = Math.max(...r.map(i => teile[i].rows)), H = rows * cs; let x = 0;
       r.forEach(i => { const t = teile[i]; svg += hit(i, x, y, t.cols * cs, H) + g(x, y, zeichne(t, rows)); x += t.cols * cs + cs; });
-      y += H + (ri < reihen.length - 1 ? 5 : 0); zh = 0;
+      y += H + (ri < reihen.length - 1 ? 5 : 0);
     });
     return { h: Math.max(10, y), svg, br: [] };
   },
