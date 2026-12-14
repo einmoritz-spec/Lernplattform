@@ -77,10 +77,19 @@ function anweisung(b, c, nr) {
   if ((b.sym || []).length && !nr) xx += .6;
   if (nr) { const n = nummer(nr, c, d); svg += xx ? `<g transform="translate(${xx.toFixed(2)} 0)">${n.svg}</g>` : n.svg; nrZone = { t: "nr", x: xx - .5, y: 0, w: n.w - 1, h: d * 1.25 }; xx += n.w; }
   const sternW = b.niveau ? b.niveau * d * .62 + 2 : 0;
-  const t = satz(text, { w: c.w - xx - sternW, size: c.size, fam: c.fam, lh: 1.3, x0: xx });
+  const tw = c.w - xx - sternW, spr = c.doc?.s?.sprache, u = spr && text && AB.uebersetze ? AB.uebersetze(text, spr) : null;
+  let t, hU = 0;
+  if (u && c.doc.s.spracheArt === "nur") {
+    // nur die Übersetzung: in normaler Größe und Tintenfarbe statt des deutschen Texts
+    t = AB.uebersetzungSvg(u, { x0: xx, y0: d * .02, w: tw, size: c.size, farbe: FARBE.tinte, code: spr });
+    t.h = Math.max(t.h, d * 1.3);
+  } else {
+    t = satz(text, { w: tw, size: c.size, fam: c.fam, lh: 1.3, x0: xx });
+    if (u) { const k = AB.uebersetzungSvg(u, { x0: xx, y0: t.h + d * .02, w: tw, size: c.size * .72, code: spr }); t = { ...t, svg: t.svg + k.svg }; hU = k.h + d * .12; }
+  }
   svg += t.svg;
   for (let i = 0; i < (b.niveau || 0); i++) svg += stern(c.w - (b.niveau - i) * d * .62 + d * .28, d * .55, d * .26, "#e0a400", "#c38b00");
-  const h = Math.max(t.h, d * 1.3);
+  const h = Math.max(t.h + hU, d * 1.3);
   return { h, svg, nrZone, zone: { t: "text", k: "anw", x: xx, y: 0, w: c.w - xx - sternW, h, size: c.size, lh: 1.3 } };
 }
 
@@ -171,7 +180,7 @@ function rendere(b, c, nr) { return AB.mitBs(c.fam, () => rendereInnen(b, c, nr)
 function rendereInnen(b, c, nr) {
   if (b.bsp && B[b.typ]?.beispiel) c = { ...c, beispiel: true };
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
-  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA);
+  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") : "");
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
   if (def?.nummer) c = { ...c, nr: nr || 0 };

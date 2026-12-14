@@ -10,6 +10,7 @@ const lade = src => geladen[src] ||= new Promise((ok, fehl) => { const s = docum
 const SCHRIFTEN = [
   ["GS", "normal", "fonts/grundschrift.ttf"], ["GSL", "normal", "fonts/grundschrift-grundlinie.ttf"], ["GSB", "normal", "fonts/grundschrift-bilder.ttf"],
   ["Andika", "normal", "fonts/andika-400-normal.ttf"], ["Andika", "bold", "fonts/andika-700-normal.ttf"], ["Andika", "italic", "fonts/andika-400-italic.ttf"], ["Andika", "bolditalic", "fonts/andika-700-italic.ttf"],
+  ["Noto", "normal", "fonts/noto-sans-400-normal.ttf"], ["NotoAr", "normal", "fonts/noto-sans-arabic-400-normal.ttf"],
   ["Times", "normal", "fonts/times-400-normal.ttf"], ["Times", "bold", "fonts/times-700-normal.ttf"], ["Times", "italic", "fonts/times-400-italic.ttf"], ["Times", "bolditalic", "fonts/times-700-italic.ttf"],
 ];
 const b64Cache = {};
@@ -66,6 +67,8 @@ AB.exportPdf = async (doc, { svgs, dims, W, H }) => {
       box.innerHTML = svgs[i];
       const el = box.firstElementChild;
       await bilderVorbereiten(el);
+      // Richtungszeichen nur für die Anzeige im Browser; die PDF-Ausgabe ordnet Arabisch/Persisch selbst
+      for (const t of el.querySelectorAll("text")) if (t.textContent.includes("\u061c")) t.textContent = t.textContent.replace(/\u061c/g, "").replace(/^(.*?)([.!:]+)$/, "$2$1");
       const [w, h] = d(i);
       if (i) pdf.addPage("a4", w > h ? "landscape" : "portrait");
       await pdf.svg(el, { x: 0, y: 0, width: w, height: h });
@@ -310,9 +313,12 @@ AB.exportWord = async (doc, art) => {
           const data = await svgPng(`<g transform="translate(.3 .3)">${a.svg}</g>`, breite + 1, d0 * 1.3 + .6);
           kids.push(new D.ImageRun({ type: data.typ || "png", data, transformation: { width: PX(breite + 1), height: PX(d0 * 1.3 + .6) } }), new D.TextRun({ text: " " }));
         }
-        kids.push(...W.runs(text));
+        const u = doc.s.sprache && AB.uebersetze ? AB.uebersetze(text, doc.s.sprache) : null, nur = u && doc.s.spracheArt === "nur";
+        const uRun = (gr, farbe) => new D.TextRun({ text: u.t, font: u.rtl ? "Noto Sans Arabic" : "Noto Sans", size: Math.round(gr * 2), color: farbe, rightToLeft: u.rtl });
+        if (nur) kids.push(uRun(c.size, "16202B")); else kids.push(...W.runs(text));
         if (b.niveau) kids.push(new D.TextRun({ text: "  " + "★".repeat(b.niveau), color: "E0A400", size: Math.round(c.size * 1.4) }));
-        out.push(new D.Paragraph({ children: kids, keepNext: true, spacing: { after: 100 } }));
+        out.push(new D.Paragraph({ children: kids, keepNext: true, spacing: { after: u && !nur ? 0 : 100 }, ...(nur && u.rtl ? { bidirectional: true } : {}) }));
+        if (u && !nur) out.push(new D.Paragraph({ children: [uRun(c.size * .72, "6B7785")], keepNext: true, spacing: { after: 100 }, ...(u.rtl ? { bidirectional: true } : {}) }));
       }
       // mit Lesehilfe als Bild, damit Bögen und Farben auch in Word erhalten bleiben
       // direkt auf dem Blatt geänderte Texte: als Bild, damit die Änderungen sicher übernommen werden

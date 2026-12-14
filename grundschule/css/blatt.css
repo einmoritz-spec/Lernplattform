@@ -3,6 +3,8 @@
 @font-face{font-family:GS;src:url(../fonts/grundschrift.ttf) format("truetype")}
 @font-face{font-family:GSL;src:url(../fonts/grundschrift-grundlinie.ttf) format("truetype")}
 @font-face{font-family:GSB;src:url(../fonts/grundschrift-bilder.ttf) format("truetype")}
+@font-face{font-family:Noto;font-weight:400;src:url(../fonts/noto-sans-400-normal.ttf) format("truetype")}
+@font-face{font-family:NotoAr;font-weight:400;src:url(../fonts/noto-sans-arabic-400-normal.ttf) format("truetype")}
 @font-face{font-family:Times;font-style:normal;font-weight:400;src:url(../fonts/times-400-normal.ttf) format("truetype")}
 @font-face{font-family:Times;font-style:normal;font-weight:700;src:url(../fonts/times-700-normal.ttf) format("truetype")}
 @font-face{font-family:Times;font-style:italic;font-weight:400;src:url(../fonts/times-400-italic.ttf) format("truetype")}
@@ -1174,3 +1176,15 @@ body.ab-sym-setzen .ab-seite{cursor:crosshair}
 .ab-seg.ab-farbseg{gap:4px;padding:3px;flex-wrap:nowrap}
 .ab-seg.ab-farbseg button{flex:0 0 auto;width:22px;height:22px;padding:0;border-radius:50%;background:var(--f);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
 .ab-seg.ab-farbseg button.an{background:var(--f);box-shadow:0 0 0 2px var(--tinte),inset 0 0 0 2px #fff}
+
+/* Sprache der Aufgabenstellungen */
+.ab-flagge{width:20px;height:13.3px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex:none;display:block}
+.ab-k .ab-flagge{width:18px;height:12px}
+.ab-sprpop{width:330px}
+.ab-spr-liste{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:10px}
+.ab-spr-liste button{display:flex;align-items:center;gap:9px;padding:7px 9px;border:1px solid transparent;border-radius:8px;background:none;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.ab-spr-liste button:hover{background:#f2f4f7}
+.ab-spr-liste button.an{background:#eaf1fd;border-color:#b9cff5}
+.ab-spr-liste .ab-spr-n{display:flex;flex-direction:column;line-height:1.15;font-size:13px;font-weight:600}
+.ab-spr-liste .ab-spr-e{font-size:11.5px;font-weight:400;color:#7b8594;font-family:Noto,NotoAr,sans-serif}
+.ab-spr-liste .ab-spr-aus{grid-column:1/-1}
