@@ -6,7 +6,7 @@ kurz: Arbeiten im Jahreslauf, Wetter beobachten, Wasser sparen und Folgen des Kl
 lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, th10-sg-4, pr-geo-tb1, pr-nawi-tb5
 bild: schulgarten/gartenjahr.svg
 laender: th
-buch: lkb 147, 159–162, 183–188 | mat 6.1, 4.7
+buch: lkb 147, 159–162, 183–188 | mat 6.1, 4.7 | gaf 40–43, 48–51
 schlagworte: Gartenjahr, Jahreszeiten, Frühling, Sommer, Herbst, Winter, Arbeitskalender, Frost, Eisheilige, Wetter, Regenmesser, Gießen, Regenwasser, Wasser sparen, Mulchen, Klimawandel, Trockenheit, Hitze
 ---
 ## Sachinfo
@@ -78,6 +78,12 @@ Temperatur, Niederschlag, Wind und Sonne wirken auf Pflanzen. Eine Wetterstation
 
 ### Klimawandel im Garten [[ohne Beleg]]
 Längere Hitze- und Trockenperioden, Starkregen, mildere Winter und Spätfröste nach früher Blüte werden häufiger. Der Wasserbedarf steigt. Mulch, Wasserspeicher, Schattenplätze, Hecken als Windschutz, angepasste Pflanzen und humusreicher Boden helfen.
+
+### Gartenarbeit im Jahreslauf [[gaf 40–43]] [[gaf 48–51]]
+- **Winter:** Beete planen (Fruchtfolge, Nachbarn), Gehölze im Februar und März schneiden – danach brüten die Vögel. Ab März Kompost umsetzen, Anzucht von Tomaten und Zucchini auf der Fensterbank, Nistkästen reinigen.
+- **Frühling:** Rosen schneiden, sobald die Forsythien blühen; nach dem letzten Frost Tomaten, Gurken, Kürbis und Salat pflanzen; Wildkräuter im Gemüsebeet jäten.
+- **Sommer:** morgens gießen, nicht in der Mittagssonne; mit Rasenschnitt mulchen; ernten, nachpflanzen oder Gründünger wie Phacelia säen; Stecklinge vermehren.
+- **Herbst:** Wintergemüse wie Grünkohl, Rosenkohl und Feldsalat; Regentonnen leeren, Werkzeug reinigen, empfindliche Pflanzen ins Winterquartier; Laub als Winterschutz verteilen, Stauden für Vögel und Insekten stehen lassen.
 
 ## Typische Fehler
 - Im Winter gebe es im Garten nichts zu tun. Man plant, sortiert Saatgut, pflegt Geräte und baut Nisthilfen. [[mat 6.1]]

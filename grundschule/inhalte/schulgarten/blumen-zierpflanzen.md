@@ -6,7 +6,7 @@ kurz: Blumenbeete und Rabatten planen: Sommerblumen, Zweijährige, Stauden und Z
 lehrplan: th26-sg-2, th26-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/blumen.svg
 laender: th
-buch: lkb 54, 109–115 | mat 1.13
+buch: lkb 54, 109–115 | mat 1.13 | gaf 10–13, 30–33
 schlagworte: Blumen, Zierpflanzen, Rabatte, Sommerblumen, einjährig, zweijährig, Staude, Zwiebel, Knolle, Tulpe, Narzisse, Krokus, Dahlie, Sonnenblume, Ringelblume, Kapuzinerkresse, Löwenmäulchen, Tastpflanze, Duftpflanze, Trockenblume, Schnittblume, ungefüllt, Vorkultur, Samentüte
 ---
 ## Sachinfo
@@ -56,6 +56,116 @@ Die Tabellen des Buches nennen für jede Gruppe geeignete Arten mit Farbe, Blüh
 | Staude | Gewöhnliche Akelei, Weicher Frauenmantel, Karthäuser-Nelke, Magerwiesen-Margerite, Roter Scheinsonnenhut, Woll-Ziest |
 | Zwiebel oder Knolle | Frühlings-Krokus, Gelbe Narzisse, Gesners Tulpe, Kleines Schneeglöckchen, Dahlie (sommerblühend) |
 Einige Stauden der Tabelle sind als **giftig** gekennzeichnet. Rosen und Zwergsträucher behandelt das Buch an dieser Stelle nicht.
+
+### Wandernde Sommerblumen [[gaf 13]]
+Lässt man die Samenstände ein- und zweijähriger Blumen ausreifen, säen sie sich selbst aus und „wandern“ durch den Garten. Das spart Arbeit und bietet Wildbienen und Hummeln eine feste Nahrungsquelle.
+
+### Stauden richtig düngen [[gaf 32–33]]
+Stauden sind mehrjährige, winterharte Pflanzen, die kaum verholzen und jedes Jahr aus Zwiebel, Wurzelstock oder einem anderen Speicher neu austreiben. Im Frühling freuen sie sich über organischen Langzeitdünger wie Kompost oder Hornspäne; mineralischer Dünger wird leicht überdosiert und macht Pflanzen krankheitsanfällig.
+
+## Steckbriefe
+:::steckbrief Stiefmütterchen [[gaf 10–11]]
+Art: Das
+Latein: Viola wittrockiana
+bild: schulgarten/fibel/stiefmuetterchen.webp
+gruppe: Gartenblumen
+Blütezeit: Frühjahr bis Herbst
+Standort: sonnig bis halbschattig
+Bodenart: sandig bis lehmig
+Text: Die Blütenblätter sind essbar. Es gilt als Symbol des Andenkens und der Erinnerung.
+:::
+
+:::steckbrief Pfingstrose [[gaf 30–31]]
+Art: Die
+Latein: Paeonia
+bild: schulgarten/fibel/pfingstrose.webp
+gruppe: Gartenblumen
+Blühzeit: Mai bis Juni
+Standort: sonnig
+Boden: humusreich, lehmhaltig, nicht zu trocken
+Text: Eine Blüte der ungefüllten Sorten bildet etwa 3,6 Millionen Pollenkörner – beliebt bei Insekten. Mit Rosen ist sie nicht verwandt; sie zieht ungern um.
+:::
+
+:::steckbrief Kornblume [[gaf 12]]
+Latein: Centaurea cyanus
+bild: schulgarten/fibel/kornblume.webp
+gruppe: Sommerblumen
+Höhe: 50 bis 70 cm
+Aussaat: März bis Juni (einjährig)
+Blütezeit: Juni bis Oktober
+:::
+
+:::steckbrief Ringelblume [[gaf 12]]
+Latein: Calendula officinalis
+bild: schulgarten/fibel/ringelblume.webp
+gruppe: Sommerblumen
+Höhe: 30 bis 40 cm
+Aussaat: ab März (einjährig)
+Blütezeit: Mai bis Oktober
+:::
+
+:::steckbrief Bartnelke [[gaf 12]]
+Latein: Dianthus barbatus
+bild: schulgarten/fibel/bartnelke.webp
+gruppe: Sommerblumen
+Höhe: 30 bis 40 cm
+Aussaat: ab März (zweijährig)
+Blütezeit: Mai bis Juni
+:::
+
+:::steckbrief Natternkopf [[gaf 13]]
+Latein: Echium vulgare
+bild: schulgarten/fibel/natternkopf.webp
+gruppe: Sommerblumen
+Höhe: 60 bis 80 cm
+Aussaat: Februar/März oder September/Oktober (zweijährig)
+Blütezeit: Mai bis Oktober
+:::
+
+:::steckbrief Schmuckkörbchen [[gaf 13]]
+Latein: Cosmos bipinnatus
+bild: schulgarten/fibel/schmuckkoerbchen.webp
+gruppe: Sommerblumen
+Höhe: 100 bis 120 cm
+Aussaat: Anfang Mai (einjährig)
+Blütezeit: Juli bis September
+:::
+
+:::steckbrief Akelei [[gaf 32]]
+Latein: Aquilegia vulgaris
+bild: schulgarten/fibel/akelei.webp
+gruppe: Stauden
+Höhe: 50 bis 60 cm
+Blütezeit: Mai bis Juni
+Wissenswert: Dürer malte sie, Hildegard von Bingen beschrieb ihre heilende Wirkung.
+:::
+
+:::steckbrief Buschwindröschen [[gaf 32]]
+Latein: Anemone nemorosa
+bild: schulgarten/fibel/buschwindroeschen.webp
+gruppe: Stauden
+Höhe: 15 cm
+Blütezeit: März bis April
+Wissenswert: Füllt gut kahle Stellen im Garten.
+:::
+
+:::steckbrief Schafgarbe [[gaf 33]]
+Latein: Achillea millefolium
+bild: schulgarten/fibel/schafgarbe.webp
+gruppe: Stauden
+Höhe: 30 bis 60 cm
+Blütezeit: Juni bis Juli, September
+Wissenswert: Unverwechselbar ist der süßliche Geruch.
+:::
+
+:::steckbrief Purpurdost [[gaf 33]]
+Latein: Eupatorium fistulosum
+bild: schulgarten/fibel/purpurdost.webp
+gruppe: Stauden
+Höhe: 150 bis 200 cm
+Blütezeit: Juli bis September
+Wissenswert: Bienen lieben die lange Blütezeit.
+:::
 
 ## Typische Fehler
 - Alle Sommerblumen seien winterhart. Viele sind kälteempfindlich und werden im März vorgezogen. [[lkb 112]]

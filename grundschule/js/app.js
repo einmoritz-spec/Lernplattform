@@ -31,8 +31,8 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   if (/^pr-ls-/.test(id)) return "Lernsituation";
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
-const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards"];
-const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
+const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards"];
+const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
   aufgaben: "Aufgaben", versuche: "Versuche", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards" };
 
 const $ = (s, el = document) => el.querySelector(s);

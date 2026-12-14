@@ -6,7 +6,7 @@ kurz: Wozu ein Schulgarten dienen kann: Erholung, Erfahrung, Lernen, Arbeiten, E
 lehrplan: th26-sg-2, th10-sg-6, pr-geo-tb2, pr-hist-tb3
 bild: schulgarten/gartenarten.svg
 laender: th
-buch: lkb 11–19
+buch: lkb 11–19 | gaf 6–7
 schlagworte: Schulgarten, Arbeitsgarten, Ertragsgarten, Liefergarten, Lehrgarten, Erholungsraum, Erfahrungsraum, Schulbiotop, Schulgartenbewegung, Lerngarten, Kleingarten, Nutzgarten, Ziergarten, Gartenarten
 ---
 ## Sachinfo
@@ -66,6 +66,9 @@ Der Ökologische Lerngarten der Pädagogischen Hochschule Karlsruhe ist ein **Mo
 | Park | öffentlicher Garten zur Erholung |
 | Klostergarten | Heil- und Küchenkräuter |
 
+### Welcher Gartentyp soll es sein? [[gaf 6–7]]
+Die Gartenfibel stellt sechs Gartentypen vor: **Schrebergarten und Nutzgarten**, **Gemeinschaftsgarten und Urban Gardening**, **Kräutergarten**, **Balkon- und Dachgarten** sowie **Hausgarten und Bauerngarten**. Rund 35 Millionen Menschen in Deutschland haben einen eigenen Garten. [[gaf 8]]
+
 ## Typische Fehler
 - Ein Schulgarten sei nur ein Gemüsegarten. Er kann auch Erholungsraum, Lehrgarten, Lebensraum und Ertragsgarten sein. [[lkb 11–18]]
 - Ohne eigene Fläche gehe kein Schulgarten. Es gibt Zentralschulgärten, geliehene Flächen und auch Beete bei den Kindern zu Hause. [[lkb 11–12]]
@@ -75,6 +78,8 @@ Der Ökologische Lerngarten der Pädagogischen Hochschule Karlsruhe ist ein **Mo
 Ein Schulgarten kann vieles sein: ein Ort zum **Erholen**, ein Ort zum **Lernen**, zum **Gärtnern** und **Ernten**, und ein **Lebensraum** für Tiere. Im Garten gibt es Bereiche, in denen wir **etwas tun** (gärtnern) und Bereiche, in denen wir **nichts tun** (Wildnis).
 
 ## Bilder
+![Gartentypen: Schrebergarten, Gemeinschaftsgarten](schulgarten/fibel/gartentypen-1.webp)
+![Gartentypen: Kräutergarten, Balkon- und Dachgarten, Bauerngarten](schulgarten/fibel/gartentypen-2.webp)
 ![Modell für einen Schulgarten: der Lerngarten der Pädagogischen Hochschule Karlsruhe](schulgarten/plan/lerngarten-karlsruhe.png)
 
 ## Aufgaben

@@ -6,7 +6,7 @@ kurz: Beete anlegen, Mischkultur und Fruchtfolge planen, Gemüse pflegen und ric
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5, pr-ges
 bild: schulgarten/gemuesebeet.svg
 laender: th
-buch: lkb 37–47, 67–68 | mat 1.12, 1.14, 1.15, 4.23
+buch: lkb 37–47, 67–68 | mat 1.12, 1.14, 1.15, 4.23 | gaf 14–19
 schlagworte: Gemüse, Beet, Beetplan, Radieschen, Möhre, Salat, Kohlrabi, Bohne, Erbse, Kartoffel, Tomate, Kürbis, Zucchini, gießen, hacken, jäten, mulchen, Mischkultur, Fruchtfolge, Starkzehrer, Mittelzehrer, Schwachzehrer, ausgeizen, Schnecken, Pflegeplan, Tropfbewässerung, Regenwasser
 ---
 ## Sachinfo
@@ -180,8 +180,81 @@ Fünf Liter aus der Gießkanne, gleichmäßig auf 1 m² trockenen Boden verteilt
 | Frucht | Tomate, Gurke, Kürbis, Zucchini, Paprika |
 | Samen | Erbse, Bohnenkerne, Mais |
 
+### Frühbeet, Hochbeet, Gewächshaus [[gaf 18–19]]
+- **Frühbeet:** verlängert das Gartenjahr; Aussaat schon ab Februar oder März.
+- **Hochbeet:** durch die Schichten besonders nährstoffreich, höhere Erträge, weniger Schnecken, rückenschonend.
+- **Gewächshaus:** Schutz vor Wind, Regen und Schnee; Platz zum Überwintern und für wärmeliebende Pflanzen.
+
+### Sechs Tipps für das Gemüsebeet [[gaf 19]]
+1. Gesunden Boden selten oder gar nicht umgraben – sonst fließt Wasser schneller ab oder verdunstet.
+2. Einen Gießrand (Senke oder Erdring) um die Pflanze anlegen, damit das Wasser an den Wurzeln bleibt.
+3. Genug Abstand lassen, sonst konkurrieren die Pflanzen um Wasser und Nährstoffe.
+4. Arten mischen: In Monokulturen breiten sich Krankheiten schneller aus.
+5. Arten kombinieren, die sich helfen: Mais ist Rankhilfe für Bohnen, Kürbisblätter beschatten den Boden.
+6. In den Wurzeln von Hülsenfrüchten leben Bakterien, die natürlichen Dünger bilden.
+
+### Nachbarn laut Gartenfibel [[gaf 17]]
+Bohnen vertragen Kartoffeln, Sellerie und Tomaten, aber nicht Zwiebeln, Lauch oder Fenchel. Erdbeeren mögen Salat, Knoblauch und Radieschen, aber keinen Kohl. Kartoffeln passen zu Spinat und Kohlrabi, weniger zu Tomaten und Gurken.
+
 ## Werkzeug
 nachbarn
+
+## Steckbriefe
+:::steckbrief Kürbis [[gaf 14–15]]
+Art: Der
+Latein: Cucurbita
+bild: schulgarten/fibel/kuerbis.webp
+gruppe: Gemüse
+Erntezeit: Mitte August bis Oktober (je nach Sorte)
+Standort: hell, sonnig, nicht zu trocken
+Boden: frisch, nährstoffreich
+Text: Weltweit gibt es über 800 Sorten. Ausgepflanzt wird ab Mai nach dem Frost. Bitter schmeckende Kürbisse, Zucchini oder Gurken nicht essen (giftiges Cucurbitacin).
+:::
+
+:::steckbrief Feldsalat [[gaf 16]]
+Latein: Valerianella locusta
+bild: schulgarten/fibel/feldsalat.webp
+gruppe: Gemüse
+Standort: hell, sonnig, nicht zu trocken
+Pflanzzeit: Juli bis September
+Ernte: September bis März (je nach Sorte)
+:::
+
+:::steckbrief Gartenbohne [[gaf 16]]
+Latein: Phaseolus vulgaris
+bild: schulgarten/fibel/gartenbohne.webp
+gruppe: Gemüse
+Standort: hell, sonnig
+Pflanzzeit: ab Mai
+Ernte: Juni bis Oktober (je nach Sorte)
+:::
+
+:::steckbrief Kartoffel [[gaf 16]]
+Latein: Solanum tuberosum
+bild: schulgarten/fibel/kartoffel.webp
+gruppe: Gemüse
+Standort: hell, sonnig
+Pflanzzeit: ab Mai
+Ernte: Juni bis Oktober (je nach Sorte)
+:::
+
+:::steckbrief Tomate [[gaf 17]]
+Latein: Solanum lycopersicum
+bild: schulgarten/fibel/tomate.webp
+gruppe: Gemüse
+Standort: sonnig und geschützt
+Pflanzzeit: ab Mai
+Ernte: Juni bis September (je nach Sorte)
+:::
+
+:::steckbrief Schalotte [[gaf 17]]
+Latein: Allium cepa var. aggregatum
+bild: schulgarten/fibel/schalotte.webp
+gruppe: Gemüse
+Standort: sonnig
+Pflanzzeit: Februar bis April
+Ernte: Juli bis September
+:::
 
 ## Typische Fehler
 - Ein Beet für die ganze Klasse anlegen: Niemand fühlt sich zuständig, und die Kinder behindern sich.
@@ -197,6 +270,9 @@ nachbarn
 Von der **Möhre** essen wir die Wurzel, vom **Salat** die Blätter, von der **Tomate** die Frucht. Jedes Kind hat ein eigenes Beet. Wir **hacken** (das spart Gießen), **jäten**, **gießen früh morgens** und sammeln Schnecken ein. Manche Pflanzen sind **gute Nachbarn** und wachsen am liebsten zusammen.
 
 ## Bilder
+![Frühbeet](schulgarten/fibel/fruehbeet.webp)
+![Hochbeet](schulgarten/fibel/hochbeet.webp)
+![Gewächshaus](schulgarten/fibel/gewaechshaus.webp)
 ![Schülerbeete](schulgarten/buch/schuelerbeete-lkb38.png)
 ![Beetplan mit Vor-, Haupt- und Nachkultur](schulgarten/buch/beetplan-mischkultur-lkb41.png)
 ![Schnecke](schulgarten/buch/schnecke-lkb45.png)

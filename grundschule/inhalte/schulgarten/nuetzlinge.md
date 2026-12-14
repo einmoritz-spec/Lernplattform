@@ -6,7 +6,7 @@ kurz: Biologischer Pflanzenschutz, Nützlinge fördern, Wildbienen, Insekten erf
 lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
 bild: schulgarten/nuetzlinge.svg
 laender: th
-buch: lkb 64–67, 120–127 | mat 3.1, 3.2, 3.3, 3.4, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 5.5
+buch: lkb 64–67, 120–127 | mat 3.1, 3.2, 3.3, 3.4, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 5.5 | gaf 52–61, 66–79
 schlagworte: Nützlinge, Schädlinge, biologischer Pflanzenschutz, Marienkäfer, Blattlaus, Florfliege, Ohrwurm, Spinnen, Wildbienen, Nisthilfe, Insektenhotel, Ameisenlöwe, Kescher, Barberfalle, Neozoen, Honigbiene, Artenschutz, Strukturvielfalt, Blühstreifen, Biotop, Totholz, Nistkasten, Gleichgewicht
 ---
 ## Sachinfo
@@ -126,6 +126,210 @@ Eine Nisthilfe aus **Hartholz** (Klotz ca. 30 × 15 × 10 cm oder Baumscheibe 8�
 ### Hilfsmittel: Insektenkescher [[mat 3.4]]
 Ein Kescher entsteht aus Aluband (kreisrund gebogen), Besenstiel, Schlauchschelle und einem Beutel aus Gardinenstoff mit Klettband. Tipps zum Keschern: zügig in Zickzack an den Pflanzen entlang, besonders viele Tiere an blühenden Pflanzen, den Kescher schnell umschlagen, Beutel zum Licht und Öffnung zum Schatten drehen, **Tiere nicht direkt anfassen**.
 
+### Mehr Artenvielfalt im Garten [[gaf 70–71]]
+- **Nistkasten:** Wohnraum für Meisen, Hausrotschwanz oder Spatz
+- **Bienenweide:** Nahrung für Bienen und Schmetterlinge
+- **Laubhaufen:** Winterquartier für Igel und Co.
+- **Reisighaufen:** Brutrevier für Insekten, Versteck für Jungvögel
+- **Insektenhotel:** Lebensraum für viele Insekten
+- **Teich:** Vogeltränke, Zuhause von Fröschen und Libellen
+- **Steinhaufen:** für Wildbienen, Eidechsen und Spinnen
+
+### Blattläuse und Ameisen [[gaf 76–77]]
+In Europa gibt es etwa 800 Blattlausarten. Sie saugen den zuckerhaltigen Pflanzensaft und scheiden den Überschuss als **Honigtau** aus. Ameisen „melken“ die Läuse und schützen sie dafür vor Fressfeinden – eine **Symbiose**. Natürliche Feinde der Blattlaus sind Marienkäfer, Florfliegen, Schwebfliegen und Schlupfwespen.
+
+### Wespennest – was tun? [[gaf 69]]
+Ein Nest wird nur eine Saison bewohnt; meist ist ein friedliches Nebeneinander möglich. Muss es weg, helfen Fachleute beim Umsiedeln. Im Winter verlassene Nester kann man gefahrlos entfernen.
+
+## Steckbriefe
+:::steckbrief Schnecke [[gaf 54–55]]
+Art: Die
+Latein: Gastropoda
+bild: schulgarten/fibel/schnecke.webp
+gruppe: Gartentiere
+Verbreitung: weltweit mehr als 100.000 Arten
+Existenz: seit mehr als 500 Millionen Jahren
+Text: Schnecken sind Zwitter. Die Spanische Wegschnecke stammt nicht aus Spanien, sondern ist in Mitteleuropa heimisch; sie frisst gern junge Salatpflanzen, trägt aber zur Humusbildung bei. Die Weinbergschnecke steht unter Schutz.
+:::
+
+:::steckbrief Maulwurf [[gaf 58–59]]
+Art: Der
+Latein: Talpa europaea
+bild: schulgarten/fibel/maulwurf.webp
+gruppe: Gartentiere
+Alter: bis zu 5 Jahre
+Nahrung: Insekten, Regenwürmer
+Natürliche Feinde: Eule, Greifvögel, Fuchs, Wildschwein
+Text: Er frisst keine Wurzeln, sondern Tiere wie Engerlinge und lockert den Boden. Er steht unter Naturschutz. Maulwurfshügel sind hoch und rund, Wühlmaushügel flach und länglich.
+:::
+
+:::steckbrief Wespe [[gaf 68–69]]
+Art: Die
+Latein: Vespinae
+bild: schulgarten/fibel/wespe.webp
+gruppe: Gartentiere
+Alter: bis zu 1 Jahr
+Nahrung: Nektar und Insekten
+Lebensweise: Staaten bildend, in Erdnestern oder hängenden Nestern
+Text: Nester aus zerkautem Holz werden nur ein Jahr bewohnt. Ein Wespenstaat erbeutet bis zu ein halbes Kilogramm Insekten am Tag. Essen abdecken statt wedeln – Wespen finden ihr Ziel über den Geruch.
+:::
+
+:::steckbrief Ameise [[gaf 56]]
+Latein: Formicidae
+bild: schulgarten/fibel/ameise.webp
+gruppe: Kleine Tierchen im Garten
+Wissenswert: Sie halten Fressfeinde von Blattläusen ab, lockern aber auch den Boden und tragen Samen weiter.
+:::
+
+:::steckbrief Ohrwurm [[gaf 56]]
+Latein: Dermaptera
+bild: schulgarten/fibel/ohrwurm.webp
+gruppe: Kleine Tierchen im Garten
+Wissenswert: Frisst gern Blattläuse, Milben und Pilzgeflechte, knabbert aber auch an süßem Obst und zarten Pflanzen. Dass er in Ohren kriecht, ist ein Mythos.
+:::
+
+:::steckbrief Springschwanz [[gaf 56]]
+Latein: Collembola
+bild: schulgarten/fibel/springschwanz.webp
+gruppe: Kleine Tierchen im Garten
+Wissenswert: Frisst abgestorbene Pflanzenteile, nur bei starker Vermehrung auch zarte Wurzeln.
+:::
+
+:::steckbrief Spinne [[gaf 57]]
+Latein: Arachnida
+bild: schulgarten/fibel/spinne.webp
+gruppe: Kleine Tierchen im Garten
+Wissenswert: Etwa 46.000 Arten weltweit; sie fangen große Mengen lästiger Insekten.
+:::
+
+:::steckbrief Assel [[gaf 57]]
+Latein: Isopoda
+bild: schulgarten/fibel/assel.webp
+gruppe: Kleine Tierchen im Garten
+Wissenswert: Frisst modernde Pflanzenteile und ist deshalb im Kompost sehr nützlich.
+:::
+
+:::steckbrief Regenwurm [[gaf 57]]
+Latein: Lumbricidae
+bild: schulgarten/fibel/regenwurm.webp
+gruppe: Kleine Tierchen im Garten
+Wissenswert: Taub und blind, atmet durch die Haut; macht die Erde locker und nährstoffreich.
+:::
+
+:::steckbrief Igel [[gaf 60]]
+Latein: Erinaceus europaeus
+bild: schulgarten/fibel/igel.webp
+gruppe: Kleine Vierbeiner
+Wissenswert: Bis zu 8.000 Stacheln, innen hohl und einzeln aufrichtbar.
+:::
+
+:::steckbrief Feldmaus [[gaf 60]]
+Latein: Microtus arvalis
+bild: schulgarten/fibel/feldmaus.webp
+gruppe: Kleine Vierbeiner
+Wissenswert: Ihr bewegliches Skelett lässt sie durch kleinste Spalten schlüpfen.
+:::
+
+:::steckbrief Gartenschläfer [[gaf 60]]
+Latein: Eliomys quercinus
+bild: schulgarten/fibel/gartenschlaefer.webp
+gruppe: Kleine Vierbeiner
+Wissenswert: Ein Allesfresser: Er frisst Tiere, Obst und Gemüse.
+:::
+
+:::steckbrief Grasfrosch [[gaf 61]]
+Latein: Rana temporaria
+bild: schulgarten/fibel/grasfrosch.webp
+gruppe: Kleine Vierbeiner
+Wissenswert: Frisst Insekten, gelegentlich auch Artgenossen.
+:::
+
+:::steckbrief Eichhörnchen [[gaf 61]]
+Latein: Sciurus vulgaris
+bild: schulgarten/fibel/eichhoernchen.webp
+gruppe: Kleine Vierbeiner
+Wissenswert: Plündert auch Vogelnester und frisst Eier und Nestlinge.
+:::
+
+:::steckbrief Schwalbenschwanz [[gaf 74]]
+Latein: Papilio machaon
+bild: schulgarten/fibel/schwalbenschwanz.webp
+gruppe: Schmetterlinge
+Spannweite: 6,5 bis 8,5 cm
+Merkmale: weiß-gelb, schwarz, blau und rot; vom Aussterben bedroht
+:::
+
+:::steckbrief Tagpfauenauge [[gaf 74]]
+Latein: Aglais io
+bild: schulgarten/fibel/tagpfauenauge.webp
+gruppe: Schmetterlinge
+Spannweite: 5 cm
+Merkmale: braunrot bis orange mit schwarz, blau und gelb gefärbten Augenflecken
+:::
+
+:::steckbrief Kleiner Kohlweißling [[gaf 74]]
+Latein: Pieris rapae
+bild: schulgarten/fibel/kleiner-kohlweissling.webp
+gruppe: Schmetterlinge
+Spannweite: 4 bis 5 cm
+Merkmale: weiße Flügel mit grauen Rändern; Männchen mit einem, Weibchen mit zwei grauen Flecken je Flügel
+:::
+
+:::steckbrief Hauhechel-Bläuling [[gaf 75]]
+Latein: Polyommatus icarus
+bild: schulgarten/fibel/hauhechel-blaeuling.webp
+gruppe: Schmetterlinge
+Spannweite: 2 bis 4 cm
+Merkmale: Männchen blauviolett, Weibchen braun mit orangefarbenen Flecken
+:::
+
+:::steckbrief Kleiner Fuchs [[gaf 75]]
+Latein: Aglais urticae
+bild: schulgarten/fibel/kleiner-fuchs.webp
+gruppe: Schmetterlinge
+Spannweite: 4 bis 6 cm
+Merkmale: orange, Flügelränder dunkelbraun mit weiß-blauen Flecken
+:::
+
+:::steckbrief Zitronenfalter [[gaf 75]]
+Latein: Gonepteryx rhamni
+bild: schulgarten/fibel/zitronenfalter.webp
+gruppe: Schmetterlinge
+Spannweite: 5 cm
+Merkmale: gelb bis hellgrün mit kleinen orangefarbenen Flecken
+:::
+
+:::steckbrief Schlupfwespe [[gaf 76]]
+Latein: Blattlaus-Schlupfwespen
+bild: schulgarten/fibel/schlupfwespe.webp
+gruppe: Feinde der Blattlaus
+Wissenswert: Sie legt ihr Ei in eine Blattlaus; die Larve frisst die Laus von innen auf.
+:::
+
+:::steckbrief Schwebfliege [[gaf 76]]
+Latein: Syrphidae
+bild: schulgarten/fibel/schwebfliege.webp
+gruppe: Feinde der Blattlaus
+Spannweite: 5 bis 15 mm
+Wissenswert: Die Larven fressen nur Blattläuse; die Eier werden nahe bei Blattlauskolonien abgelegt.
+:::
+
+:::steckbrief Marienkäfer [[gaf 77]]
+Latein: Coccinellidae
+bild: schulgarten/fibel/marienkaefer.webp
+gruppe: Feinde der Blattlaus
+Größe: 5 bis 8 mm
+Wissenswert: Ein Käfer frisst im Durchschnitt 50 Blattläuse am Tag.
+:::
+
+:::steckbrief Florfliege [[gaf 77]]
+Latein: Chrysoperla carnea s. l.
+bild: schulgarten/fibel/florfliege.webp
+gruppe: Feinde der Blattlaus
+Spannweite: 15 mm
+Wissenswert: Auch ihre Larven saugen Blattläuse aus.
+:::
+
 ## Typische Fehler
 - Alle Insekten im Garten seien schädlich. [[ohne Beleg]]
 - Gift sei die einzige Hilfe gegen Blattläuse. [[ohne Beleg]]
@@ -136,6 +340,8 @@ Ein Kescher entsteht aus Aluband (kreisrund gebogen), Besenstiel, Schlauchschell
 Im Garten leben viele Tiere. Manche fressen die Blattläuse von unseren Pflanzen, andere bestäuben die Blüten. Aber kein Tier ist „böse“: Ohne Blattläuse gäbe es keine Marienkäfer. Wir helfen den Tieren mit Laubhaufen, Totholz, Blumen und Nisthilfen. Wir benutzen **kein Gift**.
 
 ## Bilder
+![Mehr Artenvielfalt im Garten](schulgarten/fibel/artenvielfalt-1.webp)
+![Insektenhotel, Teich und Steinhaufen](schulgarten/fibel/artenvielfalt-2.webp)
 ![Hornissenkasten](schulgarten/nuetzlinge/hornissenkasten.png)
 ![Hohle Pflanzenstängel in einer Blechdose](schulgarten/nuetzlinge/pflanzenstaengel-dose.png)
 ![Ziegel-Nisthilfe](schulgarten/nuetzlinge/ziegel-nisthilfe.png)

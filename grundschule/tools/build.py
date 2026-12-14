@@ -11,6 +11,7 @@ FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken"]
 ABSCHNITTE = {
     "sachinfo": "Sachinfo",
     "steckbriefe": "Steckbriefe",
+    "lexikon": "Pflanzenlexikon",
     "fehler": "Typische Fehler",
     "kinder": "Für Kinder",
     "bilder": "Bilder",
@@ -34,7 +35,7 @@ REZEPT_GRUPPEN = ["Getränke", "Frühstück und Müsli", "Aufstriche und Dips", 
 REZEPT_UEBERSICHT = '<div class="rezept-alle"></div>'
 REIHE = {
     "werken": "werkraum-sicherheit planen-orientierungshilfen messen-anreissen praesentieren-bewerten papier-sorten falten-falzen schneiden-kleben kleisterpapier-schoepfen buchbinden fasern-faeden knoten-flechten filzen naehen-sticken weben holz-baum-brett saegen-feilen-schleifen bohren-nageln-leimen oberflaechen konstruktionen fahrzeugbau foerdertechnik stromkreis-modell energie-kraftwerk motor-getriebe roboterspiel-algorithmen grafisch-programmieren",
-    "schulgarten": "gartenarten schulgarten-gestalten gartengeraete gaertnern-ohne-garten blumen-zierpflanzen kletterpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren faerbe-faser-oelpflanzen ernte-verwertung saatgut-vermehrung nuetzlinge lebensraeume-biotope garten-sinne forschen-im-garten gartenjahr-klima",
+    "schulgarten": "gartenarten schulgarten-gestalten gartengeraete gaertnern-ohne-garten blumen-zierpflanzen kletterpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren faerbe-faser-oelpflanzen ernte-verwertung saatgut-vermehrung nuetzlinge bienenfreundlich lebensraeume-biotope garten-sinne forschen-im-garten gartenjahr-klima",
     "mathe": "zahlen-bis-20 zahlzerlegung einspluseins zahlenraum-100 rechnen-bis-100 einmaleins division rechengesetze zahlenraum-1000 halbschriftlich schriftliche-addition schriftliche-subtraktion roemische-zahlen zahlenraum-million schriftliche-multiplikation schriftliche-division teilbarkeit sachaufgaben orientierung-raum ebene-figuren koerper symmetrie wuerfelgebaeude koerpernetze geodreieck-zirkel umfang-flaeche vergroessern-parkette geld zeit-uhr laengen gewichte hohlmasse brueche-komma muster-folgen zahlenmauern zuordnungen programmieren daten-diagramme kombinatorik zufall",
     "deutsch": "gespraechsregeln erzaehlen zuhoeren szenisches-spiel vortragen anlaute handschrift schreibprozess erzaehlung-schreiben beschreiben brief kreatives-schreiben digital-schreiben rechtschreibstrategien grossschreibung doppelkonsonant-dehnung woerterbuch satzzeichen s-laute lesen-lernen vorlesen lesestrategien maerchen gedichte kinderbuch comics sachtexte fabeln-sagen medien nomen satzarten verben adjektive wortfamilien pronomen satzglieder sprachvielfalt",
     "sachunterricht": "pflanzen-wachstum fotosynthese fruehblueher baeume tiere-winter voegel haus-nutztiere wiese insekten-bienen wald gewaesser meer-kueste nahrungskette nutzpflanzen koerper-sinne zaehne ernaehrung trinken obst-gemuese saison-region getreide-brot milch kochen mein-koerper erste-hilfe skelett-bewegung pubertaet wetter wasser luft schwimmen-sinken magnetismus stoffe schall muell sonnensystem feuer strom energie hebel schulweg plaene-karten fahrrad kompass bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung vielfalt demokratie medien-nutzung internet",
@@ -290,7 +291,7 @@ def md(text):
         mq = re.search(r"\[\[(\w+) ([^\]]+)\]\]", beleg)
         STECK_AKT.append({"name": name, "art": art, "latein": latein, "gruppe": gruppe,
                           "bilder": [x.strip() for x in bild.split(",") if x.strip()],
-                          "felder": [[k, v] for k, v in daten], "text": absatz,
+                          "felder": [[k, re.sub(r"\s*\[\[[^\]]*\]\]", "", v)] for k, v in daten], "text": re.sub(r"\s*\[\[[^\]]*\]\]", "", absatz),
                           "quelle": (_werke().get(mq.group(1), {}).get("kurz", mq.group(1)) + " S. " + mq.group(2)) if mq else ""})
         steck_puffer.append((gruppe, h))
 

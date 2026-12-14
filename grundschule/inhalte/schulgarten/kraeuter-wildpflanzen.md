@@ -6,7 +6,7 @@ kurz: Küchenkräuter anbauen, Kräuterspirale und Kräuterturm bauen, Düfte er
 lehrplan: th26-sg-4, th26-sg-6, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5
 bild: schulgarten/kraeuter.svg
 laender: th
-buch: lkb 90–98, 115–119 | mat 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.14
+buch: lkb 90–98, 115–119 | mat 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.14 | gaf 24–29, 38–39
 schlagworte: Kräuter, Schnittlauch, Petersilie, Pfefferminze, Zitronenmelisse, Thymian, Salbei, Rosmarin, Lavendel, Basilikum, Dill, Pesto, ätherisches Öl, Öldrüsen, Kräuterspirale, Kräuterturm, Mittelmeerkräuter, Wildpflanzen, Unkraut, Zeigerpflanzen, Giersch, Vogelmiere, Bärlauch, Giftpflanzen, Duft, Tee
 ---
 ## Sachinfo
@@ -128,6 +128,144 @@ Die Gefahr, sich an Pflanzen zu vergiften, sollte man **weder über- noch unters
 - Auch rohe Bohnenkerne, Beeren von Kartoffelpflanzen und grün gewordene Kartoffeln sind giftig.
 - Bei Augen- oder Hautkontakt reichlich mit Wasser spülen. Bei Vergiftung ruhig bleiben, kein Erbrechen mit Salzwasser herbeiführen und **keine Milch** geben. Die Telefonnummer der nächsten Giftnotrufzentrale vorab notieren.
 - Für die Beratung wichtig: Wer (Alter, Gewicht), was (Name der Pflanze), wann, welche Menge, was wurde unternommen, wie geht es dem Kind, Rückrufnummer.
+
+### Erste Hilfe bei Vergiftung [[gaf 25]]
+Sofort Giftinformationszentrale oder ärztlichen Notdienst anrufen, Ruhe bewahren, Pflanzenreste aus dem Mund entfernen und die Pflanze zur Untersuchung mitnehmen. Wasser trinken lassen, **keine Milch**. Das Bundesinstitut für Risikobewertung bietet die App „Vergiftungsunfälle bei Kindern“.
+
+### Kräuter auf dem Balkon [[gaf 29]]
+Rosmarin, Thymian und Lavendel brauchen viel Sonne. Auf schattigen Balkonen gedeihen eher Farn, Fuchsie oder Fleißiges Lieschen.
+
+## Steckbriefe
+:::steckbrief Pfefferminze [[gaf 26–27]]
+Art: Die
+Latein: Mentha x piperita
+bild: schulgarten/fibel/pfefferminze.webp
+gruppe: Küchenkräuter
+Ernte: laufend vom Frühjahr bis in den Herbst [[ohne Beleg]]
+Standort: hell, sonnig bis Halbschatten
+Boden: sandig
+Text: Wichtigster Inhaltsstoff ist Menthol, vor allem in älteren Blättern. Minze breitet sich stark aus – am besten mit Wurzelsperre oder im Topf.
+:::
+
+:::steckbrief Basilikum [[gaf 28]]
+Latein: Ocimum basilicum
+bild: schulgarten/fibel/basilikum.webp
+gruppe: Küchenkräuter
+Standort: warm und sonnig
+Wissenswert: Wird auch Königskraut genannt (griechisch „Basileus“ = König).
+:::
+
+:::steckbrief Petersilie [[gaf 28]]
+Latein: Petroselinum crispum
+bild: schulgarten/fibel/petersilie.webp
+gruppe: Küchenkräuter
+Standort: Halbschatten oder Schatten
+Wissenswert: Sobald sie blüht, die Blätter nicht mehr essen: Das ätherische Öl Apiol ist dann giftig.
+:::
+
+:::steckbrief Rosmarin [[gaf 28]]
+Latein: Rosmarinus officinalis
+bild: schulgarten/fibel/rosmarin.webp
+gruppe: Küchenkräuter
+Standort: volle Sonne
+Wissenswert: Im alten Griechenland trugen Studenten Rosmarinkränze, um ihr Gedächtnis zu stärken.
+:::
+
+:::steckbrief Salbei [[gaf 29]]
+Latein: Salvia officinalis
+bild: schulgarten/fibel/salbei.webp
+gruppe: Küchenkräuter
+Standort: warm und sonnig
+Wissenswert: Wirkt entzündungshemmend und antibakteriell.
+:::
+
+:::steckbrief Schnittlauch [[gaf 29]]
+Latein: Allium schoenoprasum
+bild: schulgarten/fibel/schnittlauch.webp
+gruppe: Küchenkräuter
+Standort: bevorzugt Halbschatten
+Wissenswert: Auch blühender Schnittlauch kann gegessen werden.
+:::
+
+:::steckbrief Thymian [[gaf 29]]
+Latein: Thymus vulgaris
+bild: schulgarten/fibel/thymian.webp
+gruppe: Küchenkräuter
+Standort: Wärme und Sonne
+Wissenswert: Heißt auch Bienenkraut, Immenkraut oder Kuddelkraut.
+:::
+
+:::steckbrief Giersch [[gaf 38]]
+Latein: Aegopodium podagraria
+bild: schulgarten/fibel/giersch.webp
+gruppe: Wildkräuter
+Geschmack: entfernt nach Petersilie, gekocht nach Spinat; essbar sind junge Blätter, Blattstiele und Stängel
+Verwendung: Salat, Spinat-Ersatz, Suppe, Pesto, Smoothies
+:::
+
+:::steckbrief Löwenzahn [[gaf 38]]
+Latein: Taraxacum sect. Ruderalia
+bild: schulgarten/fibel/loewenzahn.webp
+gruppe: Wildkräuter
+Geschmack: würzig-herb bis leicht bitter; essbar sind junge Blätter, Stiele und Blüten
+Verwendung: Salat, Kräuterquark und -butter, Gemüsesuppe, Eintopf
+:::
+
+:::steckbrief Brennnessel [[gaf 39]]
+Latein: Urtica dioica, Urtica urens
+bild: schulgarten/fibel/brennnessel.webp
+gruppe: Wildkräuter
+Geschmack: würzig, nussig; vor allem junge Blätter und grüne Samen
+Verwendung: Tee, Suppe, Spinat-Ersatz, Pesto, Eintopf
+:::
+
+:::steckbrief Wilde Möhre [[gaf 39]]
+Latein: Daucus carota subsp. carota
+bild: schulgarten/fibel/wilde-moehre.webp
+gruppe: Wildkräuter
+Geschmack: Wurzel wie Karotte, Blätter und Samen petersilien- bis anisartig
+Verwendung: Wurzel wie Karotten; Blätter, Blüten und Samen in Wildkräutergerichten
+:::
+
+:::steckbrief Herbstzeitlose [[gaf 24]]
+Latein: Colchicum autumnale
+bild: schulgarten/fibel/herbstzeitlose.webp
+gruppe: Giftpflanzen im Garten
+Wissenswert: sehr giftig, ähnelt Bärlauch
+Symptome: u. a. Brennen im Mund, Schluckbeschwerden, Übelkeit, Atemlähmung
+:::
+
+:::steckbrief Maiglöckchen [[gaf 24]]
+Latein: Convallaria majalis
+bild: schulgarten/fibel/maigloeckchen.webp
+gruppe: Giftpflanzen im Garten
+Wissenswert: sehr giftig, ähnelt Bärlauch
+Symptome: u. a. Übelkeit, Durchfall, Herzrhythmusstörungen, Schwindel, Herzstillstand
+:::
+
+:::steckbrief Eisenhut [[gaf 24]]
+Latein: Aconitum napellus
+bild: schulgarten/fibel/eisenhut.webp
+gruppe: Giftpflanzen im Garten
+Wissenswert: sehr giftig
+Symptome: u. a. Unterkühlung, Krämpfe, Atemlähmung, Herzversagen
+:::
+
+:::steckbrief Goldregen [[gaf 25]]
+Latein: Laburnum anagyroides
+bild: schulgarten/fibel/goldregen.webp
+gruppe: Giftpflanzen im Garten
+Wissenswert: giftig bis sehr giftig
+Symptome: u. a. Herzrasen, Schweißausbrüche, Erbrechen, Lähmung, Atemstillstand
+:::
+
+:::steckbrief Roter Fingerhut [[gaf 25]]
+Latein: Digitalis purpurea
+bild: schulgarten/fibel/roter-fingerhut.webp
+gruppe: Giftpflanzen im Garten
+Wissenswert: sehr giftig
+Symptome: u. a. Herzrhythmusstörungen, Übelkeit, Sehstörungen, Halluzinationen, Herzstillstand
+:::
 
 ## Typische Fehler
 - Alle grünen Blätter mit gutem Duft seien essbar. [[ohne Beleg]]
