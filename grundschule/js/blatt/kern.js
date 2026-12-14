@@ -779,10 +779,12 @@ function teilBeschriften(r) {
   for (const [k, f] of flaechen) {
     const i = +k; if (!(i >= 0)) continue;
     const imTeil = b => b.x + b.w / 2 >= f.x && b.x + b.w / 2 <= f.x + f.w && b.y + b.h / 2 >= f.y && b.y + b.h / 2 <= f.y + f.h;
-    const drin = texte.filter(imTeil).sort((a, b) => a.y - b.y || a.x - b.x)[0];
+    // Beschriftung oben links am Teil: steht oben eine Textzeile (Rechenausdruck), auf deren Grundlinie,
+    // sonst (Pyramide, Haus, Feld …) mit der Oberkante bündig
+    const inhalt = formen.filter(imTeil), oben = Math.min(...inhalt.map(b => b.y), f.y + f.h), links = Math.min(...inhalt.map(b => b.x), f.x + f.w);
+    const drin = texte.filter(imTeil).filter(t => t.y <= oben + 1.6).sort((a, b) => a.y - b.y || a.x - b.x)[0];
     const fs = drin ? Math.min(14, Math.max(9.5, drin.fs / PT * .95)) : 11, tw = txtBreite(teilName(i), { fam: "Andika", size: fs, b: true });
-    const inhaltLinks = Math.min(...formen.filter(imTeil).map(b => b.x), f.x + f.w);
-    const x = Math.max(f.x, inhaltLinks - tw - 1.6), base = drin ? drin.y + drin.h * .78 : f.y + 4.2;
+    const x = Math.max(f.x, links - tw - 1.6), base = drin ? drin.y + drin.h * .78 : oben + fs * PT * .72;
     // passt die Beschriftung nicht sauber daneben, lieber gar keine (das Design darf nicht leiden)
     const lb = { x: x - .2, y: base - fs * PT * .78, w: tw + .4, h: fs * PT * .95 };
     if (formen.some(b => b.x < lb.x + lb.w && b.x + b.w > lb.x && b.y < lb.y + lb.h && b.y + b.h > lb.y && !(b.w > f.w * .9 && b.h > f.h * .9))) { stoert = true; break; }
