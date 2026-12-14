@@ -38,14 +38,14 @@ baustein("lesetext", {
     let y = 0, svg = ""; const br = [];
     // Überschrift
     if (t.titel) { const s = satz([{ t: t.titel, b: true }], { w: c.w, size: c.size * 1.2, fam: c.fam, lh: 1.25 }); svg += s.svg; y += s.h; }
-    if (t.art || t.quelle) { svg += txt(0, y + 3, [t.art, t.quelle].filter(Boolean).join(" · "), { fam: "Andika", size: 7.5, farbe: FARBE.grau }); y += 5; }
+    if (t.art || t.quelle) { svg += txt(0, y + 3, [t.art, t.quelle].filter(Boolean).join(" · "), { fam: AB.bs(), size: 7.5, farbe: FARBE.grau }); y += 5; }
     y += 1.5;
     // Text mit Zeilennummern (alle 5 Zeilen) zum Belegen
     let zeile = 0;
     for (const abs of String(t.text || "").trim().split(/\n\s*\n/)) {
       const s = satz(abs.replace(/\s*\n\s*/g, " "), { w: c.w - nrW, size: c.size, fam: c.fam, lh: 1.55, x0: nrW, y0: y });
       svg += s.svg;
-      for (const zl of s.zeilen) { zeile++; if (nrW && zeile % 5 === 0) svg += txt(0, zl.grund, String(zeile), { fam: "Andika", size: 7, farbe: FARBE.grau }); }
+      for (const zl of s.zeilen) { zeile++; if (nrW && zeile % 5 === 0) svg += txt(0, zl.grund, String(zeile), { fam: AB.bs(), size: 7, farbe: FARBE.grau }); }
       y += s.h + 2.5; br.push(y - 1);
     }
     y += 2;
@@ -100,7 +100,7 @@ baustein("schreibplan", {
     { t: "lin", k: "lin", l: "Lineatur" }],
   gen(d) { if (!d.anw || Object.values(SP_ANW).includes(d.anw)) d.anw = SP_ANW[d.art] || SP_ANW.elfchen; },
   render(d, c) {
-    const o = { fam: c.fam, size: c.size }, art = linArt(d, c), klein = { fam: "Andika", size: c.size * .62, farbe: FARBE.grau };
+    const o = { fam: c.fam, size: c.size }, art = linArt(d, c), klein = { fam: AB.bs(), size: c.size * .62, farbe: FARBE.grau };
     let y = 0, svg = ""; const br = [];
     const thema = (lab, wert) => { svg += txt(0, y + 5, lab, { ...o, b: true }); const x0 = txtBreite(lab, { ...o, b: true }) + 3; if (wert) svg += txt(x0, y + 5, wert, o); else svg += S.linie(x0, y + 5.6, Math.min(c.w, x0 + 80), y + 5.6, { d: .3, farbe: "#6f7b87" }); y += 10; };
     const speicher = () => {
@@ -135,7 +135,7 @@ baustein("schreibplan", {
       WFRAGEN.forEach(([f, hilfe]) => {
         const Lz = lineatur(art, c.w - lw - 2, 2);
         svg += S.rect(0, y, lw, Lz.h, { fill: "#eef4fd", farbe: "none", rx: 2 }) + txt(3, y + 6, f, { ...o, b: true, farbe: "#2d6cdf" });
-        if (d.hilfen !== false) { const s = satz(hilfe, { w: lw - 5, size: c.size * .58, fam: "Andika", x0: 3, y0: y + 8, lh: 1.15, farbe: FARBE.grau }); svg += s.svg; }
+        if (d.hilfen !== false) { const s = satz(hilfe, { w: lw - 5, size: c.size * .58, fam: AB.bs(), x0: 3, y0: y + 8, lh: 1.15, farbe: FARBE.grau }); svg += s.svg; }
         svg += g(y, Lz.svg, lw + 2); y += Lz.h + 2.5; br.push(y - 1);
       });
       speicher();

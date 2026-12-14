@@ -9,6 +9,10 @@ const WORD_FONT = { GS: "Grundschrift", GSL: "Grundschrift Grundlinie", Andika: 
 const METRIK = { GS: { xh: .451, cap: .768, desc: .28 }, GSL: { xh: .451, cap: .768, desc: .28 }, Andika: { xh: .5, cap: .71, desc: .23 }, Times: { xh: .459, cap: .655, desc: .216 } };
 // Schriften mit echtem Fett/Kursiv (Grundschrift: Kontur bzw. Schrägstellung)
 const ECHT = f => f === "Andika" || f === "Times";
+// Beschriftungsschrift (Nummern, Hilfstexte, Zeilenzahlen …): immer die Schrift des gerade gesetzten Bausteins bzw. Blatts
+let BSF = null;
+const bs = () => BSF || "Andika";
+function mitBs(f, fn) { const alt = BSF; BSF = f || alt; try { return fn(); } finally { BSF = alt; } }
 const ZEICHEN = {
   GS: new Set(" !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]_abcdefghijklmnopqrstuvwxyz{|}¢£§«°¶·»ÄÖÜßäöü‘’‚“”„•‹›€−∕∙≤≥"),
   Andika: null,
@@ -896,7 +900,7 @@ function teilBeschriften(r) {
     const imTeil = b => b.x + b.w / 2 >= f.x && b.x + b.w / 2 <= f.x + f.w && b.y + b.h / 2 >= f.y && b.y + b.h / 2 <= f.y + f.h;
     const inhalt = formen.filter(imTeil), oben = Math.min(...inhalt.map(b => b.y), f.y + f.h), links = Math.min(...inhalt.map(b => b.x), f.x + f.w);
     const drin = texte.filter(imTeil).filter(t => t.y <= oben + 1.6).sort((a, b) => a.y - b.y || a.x - b.x)[0];
-    const fs = drin ? Math.min(14, Math.max(9.5, drin.fs / PT * .95)) : 11, tw = mitBuchst ? txtBreite(teilName(i), { fam: "Andika", size: fs, b: true }) : 0;
+    const fs = drin ? Math.min(14, Math.max(9.5, drin.fs / PT * .95)) : 11, tw = mitBuchst ? txtBreite(teilName(i), { fam: bs(), size: fs, b: true }) : 0;
     const sw = syms[i] || teilSymAn(TX?.b) ? SYM_W + (mitBuchst ? .4 : 0) : 0, ges = tw + (syms[i] ? sw : 0);
     // Beschriftung bleibt mit etwas Abstand links oben am Teil; die Oberkante nie über dem Teil (sonst ragt sie in die Aufgabenstellung)
     const base = drin ? drin.y + drin.h * .78 : oben + fs * PT * .82, x = Math.max(f.x, links - ges - 1.6);
@@ -906,7 +910,7 @@ function teilBeschriften(r) {
     // passt die Beschriftung nicht sauber daneben, lieber gar keine (das Design darf nicht leiden)
     const lb = { x: x - .2, y: Math.min(base - fs * PT * .78, sy), w: ges + .4, h: Math.max(fs * PT * .95, syms[i] ? SYM_W : 0) };
     if (formen.some(b => b.x < lb.x + lb.w && b.x + b.w > lb.x && b.y < lb.y + lb.h && b.y + b.h > lb.y && !(b.w > f.w * .9 && b.h > f.h * .9))) { stoert = true; break; }
-    if (mitBuchst) sv += txt(x, base, teilName(i), { fam: "Andika", size: fs, b: true, ohneTx: true });
+    if (mitBuchst) sv += txt(x, base, teilName(i), { fam: bs(), size: fs, b: true, ohneTx: true });
     if (syms[i]) sv += symbol(syms[i], sx, sy, SYM_W);
   }
   return stoert ? { ...r, svg: r.svg + marke + `<desc data-teile-nein="1"></desc>` } : { ...r, svg: r.svg + sv + marke + slots };
@@ -941,6 +945,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { ECHT, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
+return { ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();

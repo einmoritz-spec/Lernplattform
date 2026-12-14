@@ -159,18 +159,18 @@ baustein("lesespur", {
       s += t.svg; yy += t.h;
       if (a.frage) { const f = satz([{ t: a.frage, b: true }], { w: iw, size: o.size, fam: c.fam, x0: ix, y0: yy + 1.2, lh: 1.3 }); s += f.svg; yy += f.h + 1.2; }
       a.ant.forEach(x => {
-        const nr = `→ ${x.nr}`, nb = AB.txtBreite(nr, { fam: "Andika", size: o.size * .9 }) + 1;
+        const nr = `→ ${x.nr}`, nb = AB.txtBreite(nr, { fam: AB.bs(), size: o.size * .9 }) + 1;
         const f = satz([{ t: "○ " }, { t: x.t }], { w: iw - nb - 3, size: o.size * .95, fam: c.fam, x0: ix, y0: yy + .6, lh: 1.3 });
-        s += f.svg + txt(ix + iw, f.zeilen[0].grund, nr, { fam: "Andika", size: o.size * .9, anchor: "rechts", farbe: FARBE.grau, b: true });
+        s += f.svg + txt(ix + iw, f.zeilen[0].grund, nr, { fam: AB.bs(), size: o.size * .9, anchor: "rechts", farbe: FARBE.grau, b: true });
         if (c.loes && x.r) s += S.kreis(ix + o.size * PT * .33, f.zeilen[0].grund - o.size * PT * .3, o.size * PT * .38, { farbe: L, d: .5 });
         yy += f.h + .6;
       });
-      if (a === d.ls.abschnitte[0]) s += txt(x0 + pad + kr, y0 + pad + 2 * kr + 3.4, "Start", { fam: "Andika", size: 6.5, anchor: "mitte", b: true, farbe: "#2d6cdf" });
+      if (a === d.ls.abschnitte[0]) s += txt(x0 + pad + kr, y0 + pad + 2 * kr + 3.4, "Start", { fam: AB.bs(), size: 6.5, anchor: "mitte", b: true, farbe: "#2d6cdf" });
       const h = Math.max(yy - y0 + pad, 2 * kr + 2 * pad + (a === d.ls.abschnitte[0] ? 4 : 0));
       // Sackgassen sehen aus wie alle anderen Abschnitte – erst beim Lesen merkt man, dass man falsch ist
       s = S.rect(x0, y0, bw, h, { d: .35, rx: 2, fill: "#fff" })
         + S.kreis(x0 + pad + kr, y0 + pad + kr, kr, { fill: "#2d6cdf", farbe: "none" })
-        + txt(x0 + pad + kr, y0 + pad + kr + 1.35, String(a.nr), { fam: "Andika", size: 8.5, anchor: "mitte", b: true, farbe: "#fff" }) + s;
+        + txt(x0 + pad + kr, y0 + pad + kr + 1.35, String(a.nr), { fam: AB.bs(), size: 8.5, anchor: "mitte", b: true, farbe: "#fff" }) + s;
       return { s, h };
     };
     // erst die Geschichte (Start zuerst), dann die kleineren Sackgassen in einem engeren Raster
@@ -191,9 +191,9 @@ baustein("lesespur", {
     const code = d.ls.code, kb = Math.min(9, (c.w - lw) / (code.length * 1.8)), schr = kb * .8;
     code.forEach((n, i) => {
       const x = lw + i * (kb + schr);
-      if (i) svg += txt(x - schr / 2, y + kb * .66, "→", { fam: "Andika", size: kb * 1.6, anchor: "mitte", farbe: FARBE.grau });
+      if (i) svg += txt(x - schr / 2, y + kb * .66, "→", { fam: AB.bs(), size: kb * 1.6, anchor: "mitte", farbe: FARBE.grau });
       svg += S.rect(x, y, kb, kb, { d: .45, fill: i ? "#fff" : "#eef1f4" });
-      if (i === 0 || c.loes) svg += txt(x + kb / 2, y + kb * .72, String(n), { fam: "Andika", size: kb * .55 / PT, anchor: "mitte", farbe: i === 0 ? FARBE.tinte : L });
+      if (i === 0 || c.loes) svg += txt(x + kb / 2, y + kb * .72, String(n), { fam: AB.bs(), size: kb * .55 / PT, anchor: "mitte", farbe: i === 0 ? FARBE.tinte : L });
     });
     y += kb;
     return { h: y, svg, br };
