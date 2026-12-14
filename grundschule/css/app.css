@@ -700,7 +700,8 @@ figure.pr-abb figcaption{font-size:12.5px;color:var(--grau);margin-top:5px;line-
 .lit small.lit-lizenz{font-size:11px;opacity:.8}
 /* Steckbrief-Karten (Fibeln): zugeklappt klein im Raster, aufgeklappt über die ganze Zeile */
 .steck-gruppe{margin:18px 0 8px;font-size:14px;color:var(--grau);font-weight:600;letter-spacing:.02em}
-.steck-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:6px 0 16px;align-items:start}
+.steck-raster{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 16px;align-items:start;grid-auto-flow:row dense;grid-auto-rows:2px;row-gap:0}
+.steck-raster>.steckbrief{margin-bottom:10px}
 .steckbrief{background:var(--karte);border-radius:12px;box-shadow:var(--schatten);border-top:3px solid var(--akzent);overflow:hidden}
 .steckbrief>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:8px 10px;min-height:56px}
 .steckbrief>summary::-webkit-details-marker{display:none}
@@ -709,11 +710,11 @@ figure.pr-abb figcaption{font-size:12.5px;color:var(--grau);margin-top:5px;line-
 .steck-art,.steck-latein{display:none}
 .steckbrief>summary:hover{background:var(--akzent-hell)}
 .steck-klein{width:48px;height:48px;object-fit:contain;flex:none;background:#fff;border-radius:8px}
-.steckbrief[open]{grid-column:1/-1;border-top:0}
+.steckbrief[open]{grid-column:span 2;border-top:0}
 .steckbrief[open]>summary{background:#0f5a3c;color:#fff;align-items:flex-end;padding:14px 18px 12px;min-height:0}
 .steckbrief[open]>summary .steck-klein{display:none}
 .steckbrief[open] .steck-kopf{align-items:baseline;gap:6px 14px}
-.steckbrief[open] .steck-kopf b{font-family:Serif4,Georgia,serif;font-weight:400;font-size:34px;line-height:1.1}
+.steckbrief[open] .steck-kopf b{font-family:Serif4,Georgia,serif;font-weight:400;font-size:30px;line-height:1.1}
 .steckbrief[open] .steck-art{display:block;flex-basis:100%;font-family:Serif4,Georgia,serif;font-size:19px;margin-bottom:-4px}
 .steckbrief[open] .steck-latein{display:inline;font-family:Serif4,Georgia,serif;font-size:15px;letter-spacing:.2em;opacity:.9}
 .steckbrief[open]>summary .quelle{background:rgba(255,255,255,.18);color:#fff}
@@ -722,14 +723,16 @@ figure.pr-abb figcaption{font-size:12.5px;color:var(--grau);margin-top:5px;line-
 .steck-schild{display:inline-block;background:#bfe0b5;color:#0f5a3c;font-weight:700;font-size:12px;letter-spacing:.22em;text-transform:uppercase;padding:3px 14px;margin:0 0 0 0}
 .steck-inhalt dl{display:grid;grid-template-columns:max-content 1fr;margin:0;border-top:2px solid #222}
 .steck-inhalt dt,.steck-inhalt dd{margin:0;padding:5px 0;border-bottom:1.5px solid #222}
-.steck-inhalt dt{font-weight:700;padding-right:8px}
+.steck-inhalt dt{font-weight:700;padding-right:8px;font-size:14px}
+.steck-inhalt dd{font-size:14px}
 .steck-inhalt dt::after{content:":"}
-.steck-unten{display:flex;gap:20px;align-items:flex-start;margin-top:16px}
-.steck-unten>p{flex:1;margin:0;font-size:14px;color:var(--grau);align-self:flex-end}
-.steck-bild{max-width:260px;max-height:300px;object-fit:contain;flex:none}
-.steck-bilder{display:flex;gap:16px;flex:none;align-items:flex-end}
-.steck-bilder .steck-bild{max-width:240px;max-height:300px}
-@media (max-width:640px){.steck-raster{grid-template-columns:repeat(2,1fr)}.steck-unten{flex-direction:column}.steck-bilder{max-width:100%;justify-content:center;flex-wrap:wrap}.steckbrief[open] .steck-kopf b{font-size:26px}}
+.steck-unten{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;margin-top:14px}
+.steck-unten>p{flex:1 1 100%;margin:0;font-size:14px;color:var(--grau)}
+.steck-bild{max-width:100%;max-height:260px;object-fit:contain;flex:none}
+.steck-bilder{display:flex;gap:12px;flex:1 1 100%;align-items:flex-end;justify-content:space-around;min-width:0}
+.steck-bilder .steck-bild{max-width:48%;max-height:240px}
+@media (max-width:900px){.steck-raster{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.steck-unten{flex-direction:column}.steck-bilder{max-width:100%;justify-content:center;flex-wrap:wrap}.steckbrief[open] .steck-kopf b{font-size:26px}}
 /* Rezeptkarten (BZfE u. a.): Eckdaten, Klick öffnet die Originalseite */
 .rezept-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:6px 0 16px;align-items:stretch}
 .rezept{background:var(--karte);border-radius:12px;box-shadow:var(--schatten);border-left:3px solid var(--akzent);padding:10px 12px;cursor:pointer;display:flex;flex-direction:column;gap:4px;transition:transform .12s}

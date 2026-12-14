@@ -1203,3 +1203,14 @@ let leisteTaste = { hash: "", i: 0, t: 0 };
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("../sw.js", { scope: "../" }).catch(() => {});
 })();
 })();
+
+/* Steckbrief-Raster: jede Karte belegt so viele 2-px-Zeilen, wie sie hoch ist – zugeklappte Karten rücken neben offene nach */
+function steckRaster(root = document) {
+  for (const r of root.querySelectorAll(".steck-raster")) for (const k of r.children)
+    k.style.gridRowEnd = "span " + Math.ceil((k.getBoundingClientRect().height + 10) / 2);
+}
+document.addEventListener("toggle", e => { if (e.target.classList?.contains("steckbrief")) steckRaster(); }, true);
+new ResizeObserver(() => steckRaster()).observe(document.documentElement);
+new MutationObserver(m => { if (m.some(x => [...x.addedNodes].some(n => n.querySelector?.(".steck-raster")))) { steckRaster(); setTimeout(steckRaster, 400); } }).observe(document.body, { childList: true, subtree: true });
+document.addEventListener("load", e => { if (e.target.closest?.(".steckbrief")) steckRaster(); }, true);
+
