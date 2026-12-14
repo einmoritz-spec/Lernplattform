@@ -112,9 +112,10 @@ baustein("textaufgabe", {
     const nr = c.nr ? (String(d.nr || "").trim() || c.nr) : "";
     const dm = size * .3528, rr = dm * .56;
     const tx0 = nr ? 2 * rr + 2.2 : 0;
-    const tw = c.w - (bw ? bw + 5 : 0) - tx0;
+    // Text fließt um das Bild: daneben schmaler, darunter über die volle Breite
+    const tw = c.w - tx0, umfluss = bw ? { h: bh + 1, w: c.w - tx0 - bw - 5 } : null;
     const runs = text;
-    const s = satz(runs, { w: tw, size, fam, align: "links", x0: tx0, y0: 0 });
+    const s = satz(runs, { w: tw, umfluss, size, fam, align: "links", x0: tx0, y0: 0 });
     let svg = s.svg;
     if (nr) svg += S.kreis(rr, dm * .62, rr, { d: .35 }) + txt(rr, dm * .62 + dm * .3, String(nr), { fam: "Andika", size: size * .78, b: true, anchor: "mitte" });
     // Bild klein oben rechts neben dem Text; Rechenfeld darunter über die ganze Breite
