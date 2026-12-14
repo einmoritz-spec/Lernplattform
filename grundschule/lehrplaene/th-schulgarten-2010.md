@@ -15,36 +15,25 @@ Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz
 - Aufgabenstellungen sachgerecht analysiert,
 - Arbeitsschritte für das Gärtnern plant und umsetzt,
 - Gestaltungsaufgaben mit Pflanzen löst,
-- Informationen zur Pflanzen- und Tierwelt aus Bildern, Darstellungen und Texten von Print- und
-elektronischen Medien zielgerichtet beschafft, entnimmt und nutzt,
+- Informationen zur Pflanzen- und Tierwelt aus Bildern, Darstellungen und Texten von Print- und elektronischen Medien zielgerichtet beschafft, entnimmt und nutzt,
 - gärtnerische Arbeitsmittel sachgerecht auswählt und nutzt,
 - Ergebnisse und Lösungswege verständlich präsentiert.
 Selbst- und Sozialkompetenz - selbstregulierend und miteinander lernen Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er:
 - ehrgeizig und ausdauernd Arbeits- und Verhaltensziele im Schulgarten setzt und erfüllt,
-- sachgerecht und sorgfältig die gärtnerische Arbeit unter Beachtung der vorgesehenen Lern-
-zeit gestaltet,
-- eigene Lernfortschritte bezogen auf das Lernergebnis und den Lernprozess sowie das eigene
-Verhalten einschätzt (wie Mitarbeit, Fleiß, Disziplin, Kooperation, Selbstständigkeit, Anstrengungsbereitschaft, Gründlichkeit),
+- sachgerecht und sorgfältig die gärtnerische Arbeit unter Beachtung der vorgesehenen Lernzeit gestaltet,
+- eigene Lernfortschritte bezogen auf das Lernergebnis und den Lernprozess sowie das eigene Verhalten einschätzt (wie Mitarbeit, Fleiß, Disziplin, Kooperation, Selbstständigkeit, Anstrengungsbereitschaft, Gründlichkeit),
 - gärtnerische Tätigkeiten in kooperativen Arbeitsformen plant und löst,
-- Regeln und Vereinbarungen für kooperatives Arbeiten im Schulgarten einhält (wie zuhören,
-andere aussprechen lassen, eigene Meinung äußern), Lehrplanentwicklung und Medien [Hrsg]. Reihe Materialien, Heft 113, 2005
-- mit Konflikten und Kritik bei der Gartenarbeit umgeht (wie andere Vorgehensweisen akzeptie-
-ren, argumentieren, Konsens finden) und
-- die erreichten Ergebnisse kommuniziert und den gemeinsamen Arbeitsprozess ein- und wert-
-schätzt.
+- Regeln und Vereinbarungen für kooperatives Arbeiten im Schulgarten einhält (wie zuhören, andere aussprechen lassen, eigene Meinung äußern)
+- mit Konflikten und Kritik bei der Gartenarbeit umgeht (wie andere Vorgehensweisen akzeptieren, argumentieren, Konsens finden) und
+- die erreichten Ergebnisse kommuniziert und den gemeinsamen Arbeitsprozess ein- und wertschätzt.
 #### th10-sg-g2 | Fachspezifische Kompetenzen | 6
 Fachspezifische Kompetenzen beschreiben die Anwendung erworbenen Wissens sowie gewonnener Einsichten in fachspezifischen Handlungszusammenhängen. Sie werden für jedes Unterrichtsfach unter Berücksichtigung des kumulativen Kompetenzerwerbs fachspezifisch konkretisiert.
 Der Schüler kann:
-- ausgewählte Kultur- und Wildpflanzen und Tiere, deren Merkmale in Bau und Funktion und
-ihre Lebensweise betrachten, bestimmen und benennen,
-- Naturvorgänge (z. B. Wachstum und Entwicklung von Pflanzen und Tieren) beobachten und
-beschreiben,
-- Versuche (z. B. zu Keimungs- und Wachstumsbedingungen von Pflanzen, zur Wasserhaltefä-
-higkeit des Bodens und zum Bodenzustand) planen, durchführen und auswerten,
-- Gartenarbeiten unter besonderen Gesichtspunkten (z. B. artspezifische, standortspezifische,
-jahreszeitliche, kulturbezogene) planen, durchführen und auswerten,
-- im Umgang mit der Natur und bei der Gestaltung mit Naturmaterialien Arbeitstechniken und
--verfahren benennen und anwenden,
+- ausgewählte Kultur- und Wildpflanzen und Tiere, deren Merkmale in Bau und Funktion und ihre Lebensweise betrachten, bestimmen und benennen,
+- Naturvorgänge (z. B. Wachstum und Entwicklung von Pflanzen und Tieren) beobachten und beschreiben,
+- Versuche (z. B. zu Keimungs- und Wachstumsbedingungen von Pflanzen, zur Wasserhaltefähigkeit des Bodens und zum Bodenzustand) planen, durchführen und auswerten,
+- Gartenarbeiten unter besonderen Gesichtspunkten (z. B. artspezifische, standortspezifische, jahreszeitliche, kulturbezogene) planen, durchführen und auswerten,
+- im Umgang mit der Natur und bei der Gestaltung mit Naturmaterialien Arbeitstechniken und -verfahren benennen und anwenden,
 - im Schulgarten Lebensräume für Pflanzen und Tiere schaffen und pflegen,
 - Räume zum Arbeiten, Lernen, Spielen und Erholen kreativ gestalten und nutzen,
 - unter Beachtung nachhaltiger Kriterien und ressourcenschonender Kulturführung gärtnern,
@@ -155,56 +144,39 @@ Bis zur Veröffentlichung einer fachlichen Empfehlung des Thüringer Ministerium
 In den Leitgedanken für die Grundschule (Kapitel 4) sind grundsätzliche Positionen zur Leistungseinschätzung enthalten.
 Darüber hinaus gilt im Fach Schulgarten:
 - Die Leistungsfeststellungen erstrecken sich auf alle Lernbereiche des Faches.
-- Die Leistungsfeststellungen und -bewertungen finden während und nach einem Lernprozess
-und nach entsprechenden Erprobungs- und Übungsphasen statt.
-- Die Leistungsbewertungen berücksichtigen jeweils das schulgärtnerische Wissen, den Pro-
-zess der praktischen Tätigkeit und die fachliche Auseinandersetzung mit ökologischen Sachverhalten.
-- Schriftliche Leistungsfeststellungen finden in diesem Kontext nur im Zusammenhang mit der
-Bearbeitung komplexer Fragestellungen statt.
-- Die Leistungsbewertung berücksichtigt die individuelle Leistung des Schülers als Beitrag zur
-Lösung einer gemeinsamen Aufgabe.
-- Transparente Kriterien der Leistungsbewertung, abgeleitet aus dem jeweiligen Lernzusam-
-menhang, sind den Schülern vor Erbringung der Leistung bekannt zu geben.
+- Die Leistungsfeststellungen und -bewertungen finden während und nach einem Lernprozess und nach entsprechenden Erprobungs- und Übungsphasen statt.
+- Die Leistungsbewertungen berücksichtigen jeweils das schulgärtnerische Wissen, den Prozess der praktischen Tätigkeit und die fachliche Auseinandersetzung mit ökologischen Sachverhalten.
+- Schriftliche Leistungsfeststellungen finden in diesem Kontext nur im Zusammenhang mit der Bearbeitung komplexer Fragestellungen statt.
+- Die Leistungsbewertung berücksichtigt die individuelle Leistung des Schülers als Beitrag zur Lösung einer gemeinsamen Aufgabe.
+- Transparente Kriterien der Leistungsbewertung, abgeleitet aus dem jeweiligen Lernzusammenhang, sind den Schülern vor Erbringung der Leistung bekannt zu geben.
 #### th10-sg-l2 | Kriterien | 10
 Neben den in den Leitgedanken für die Grundschule formulierten Kriterien sind im Schulgartenunterricht zu berücksichtigen:
 Im Lernbereich „Anbauen und Pflegen von einheimischen Kulturpflanzen“ bezieht sich eine ergebnis- und prozessorientierte Bewertung auf Kriterien wie
-- die Kenntnisse über Kultur- und Wildpflanzen im Schulgarten und ihrer Anwendung im Ar-
-beitsablauf,
+- die Kenntnisse über Kultur- und Wildpflanzen im Schulgarten und ihrer Anwendung im Arbeitsablauf,
 - die Analyse des Ausgangszustandes (z. B. Pflegezustand von Boden und Pflanze),
-- die Planung und Ausführung der Arbeitsschritte und -techniken im Rahmen praktischer Hand-
-lungen (z. B. Umgraben), Handlungsfolge (z. B. Jungpflanzenanzucht) und Abläufe (z. B. Gewinnung, Aufbereitung und Aufbewahrung von Saatgut),
-- das Präsentieren, Beurteilen und Bewerten der praktischen Handlungen, Handlungsfolgen
-und Abläufe,
-- das Einbringen eigener Gestaltungsvorschläge als Ausdruck des Einfallsreichtums, der Krea-
-tivität und Originalität,
+- die Planung und Ausführung der Arbeitsschritte und -techniken im Rahmen praktischer Handlungen (z. B. Umgraben), Handlungsfolge (z. B. Jungpflanzenanzucht) und Abläufe (z. B. Gewinnung, Aufbereitung und Aufbewahrung von Saatgut),
+- das Präsentieren, Beurteilen und Bewerten der praktischen Handlungen, Handlungsfolgen und Abläufe,
+- das Einbringen eigener Gestaltungsvorschläge als Ausdruck des Einfallsreichtums, der Kreativität und Originalität,
 - das Reflektieren der eigenen Arbeitsweise sowie der gemeinschaftlichen Tätigkeit,
 - dem Planen, Durchführen, Protokollieren und Auswerten von Versuchen,
 - das Nutzen von Orientierungshilfen aus verschiedenen Medien (z. B. Lexika, Gartenbücher,
 Internet),
-- das Lesen und Interpretieren von Sachtexten, Bildern, Skizzen, Pflege- und Kulturanleitungen
-und Anbauplänen,
-- die sachgerechte Auswahl und den Umgang mit Gartengeräten und Werkzeugen im Hinblick
-auf den Verwendungszweck,
+- das Lesen und Interpretieren von Sachtexten, Bildern, Skizzen, Pflege- und Kulturanleitungen und Anbauplänen,
+- die sachgerechte Auswahl und den Umgang mit Gartengeräten und Werkzeugen im Hinblick auf den Verwendungszweck,
 - das Einhalten der Maßnahmen des Arbeitsschutzes und der Unfallverhütung.
 Im Lernbereich „Erleben und Schützen der Natur“ bezieht sich eine ergebnis- und prozessorientierte Bewertung auf Kriterien wie
 - die Kenntnisse über schützenswerte Pflanzen und Tiere im Schulgarten,
-- die Maßnahmen zur Pflege einzelner Tiere und Pflanzen und zum Erhalt der natürlichen Viel-
-falt,
+- die Maßnahmen zur Pflege einzelner Tiere und Pflanzen und zum Erhalt der natürlichen Vielfalt,
 - die Kenntnisse zur Wirkung von Umweltfaktoren und ihre gezielte Beeinflussung,
-- das Erkennen und das Beschreiben von ökologischen Sachverhalten und Zusammenhängen
-im Garten (z. B. Bodenfruchtbarkeit, Nützlingsförderung und Schädlingsbekämpfung),
-- das Übernehmen von Verantwortung für sich, andere und die Pflanzen und Tiere im Schulgar-
-ten.
+- das Erkennen und das Beschreiben von ökologischen Sachverhalten und Zusammenhängen im Garten (z. B. Bodenfruchtbarkeit, Nützlingsförderung und Schädlingsbekämpfung),
+- das Übernehmen von Verantwortung für sich, andere und die Pflanzen und Tiere im Schulgarten.
 Im Lernbereich „Gärtnerisches Gestalten“ bezieht sich eine ergebnis- und prozessorientierte Bewertung auf Kriterien wie
 - das Entwickeln von Ideen für eine Gestaltungsaufgabe,
 - das Erarbeiten von Vorstellungen und Lösungsvarianten für ihre Bewältigung,
-- die Auswahl geeigneter Pflanzen (z. B. hinsichtlich Farbe und Größe, Standortanspruch und
-Kulturdauer), Materialien, Werkzeuge und Arbeitsformen,
+- die Auswahl geeigneter Pflanzen (z. B. hinsichtlich Farbe und Größe, Standortanspruch und Kulturdauer), Materialien, Werkzeuge und Arbeitsformen,
 - die Kenntnisse von Gestaltungskriterien,
 - das Anfertigen und den Gebrauch von Planungshilfen,
-- das Treffen und Einhalten von Absprachen und die sinnvolle Arbeitsteilung bei Partner- und
-Gruppenarbeit,
+- das Treffen und Einhalten von Absprachen und die sinnvolle Arbeitsteilung bei Partner- und Gruppenarbeit,
 - das Beherrschen der Arbeitstechniken,
 - das Präsentieren der Gestaltungsvariante,
-- das Einschätzen des Gestaltungsergebnisses (z. B. Auswahl und gärtnerisch-ästhetische An-
-ordnung der Pflanzen) und das Optimieren von Handlungsfolgen und Abläufen.
+- das Einschätzen des Gestaltungsergebnisses (z. B. Auswahl und gärtnerisch-ästhetische Anordnung der Pflanzen) und das Optimieren von Handlungsfolgen und Abläufen.
