@@ -163,6 +163,8 @@ async function blattAlsVorlage() {
 }
 /* Checklisten und Bewertungsbögen bringen Titel und Namenszeile selbst mit: Blattkopf ausblenden, sonst doppelt */
 function kopfFuerBogen(b) {
+  /* Steckbriefe: auf einem sonst leeren Blatt Querformat ohne Blattkopf (zwei Steckbriefe pro Seite) */
+  const bl = B[b.typ]?.blatt?.(b); if (bl && doc.bs.every(x => x === b || x.typ === "umbruch")) { Object.assign(doc.s, bl); return; }
   if (b.typ !== "bewertung" || !(doc.s.titel || Object.values(doc.s.kopf || {}).some(Boolean))) return;
   doc.s.titel = ""; doc.s.kopf = {}; meldung("Blattkopf ausgeblendet – der Bogen hat einen eigenen");
 }
@@ -2309,7 +2311,7 @@ function bindeFelder(box, d, istBaustein) {
   // Auswahl mit Kategorien und Suche
   $$("[data-katwahl]", box).forEach(bt => bt.onclick = () => {
     const f = artTrennen(def?.f || [], d).find(x => x.k === bt.dataset.katwahl && x.t === "katwahl"); if (!f) return;
-    katPopup(bt, typeof f.o === "function" ? f.o(d) : f.o, d[f.k], v => { merken(); d[f.k] = v; if (f.gen && def.gen) def.gen(d); geaendert(true); });
+    katPopup(bt, typeof f.o === "function" ? f.o(d) : f.o, d[f.k], v => { merken(); d[f.k] = v; if (f.gen && def.gen) def.gen(d); if (istBaustein && d.typ) kopfFuerBogen(d); geaendert(true); });
   });
   // Tabellenraster
   $$("[data-zelle]", box).forEach(inp => inp.oninput = () => { const [r, c] = inp.dataset.zelle.split(",").map(Number); merken(true); d.zellen[r][c] = inp.value; geaendert(false); });

@@ -159,6 +159,8 @@ def rezept_uebersicht():
                + "".join(f'<button class="rz-f" data-f="g:{html.escape(g)}">{html.escape(g)}</button>' for g in gruppen) + "</div>")
     karten = rezept_raster([(r["gruppe"], rezept_karte(r, [t for t in r["themen"] if t[1] != "kochen"])) for r in liste_])
     return filter_ + karten, liste_
+STECK_AKT = []
+STECK_ALLE = []
 
 
 def md(text):
@@ -200,7 +202,7 @@ def md(text):
     def steckbrief(kopf, zeilen):
         m = re.match(r"^(.*?)\s*((?:\[\[.+?\]\]\s*)*)$", kopf)
         name, beleg = m.group(1).strip(), m.group(2).strip()
-        bild = gruppe = ""
+        bild = gruppe = art = latein = ""
         daten, absatz = [], ""
         for z in zeilen:
             mz = re.match(r"^([^:]{1,40}):\s*(.*)$", z.strip())
@@ -210,6 +212,8 @@ def md(text):
             if k == "bild": bild = v
             elif k == "gruppe": gruppe = v
             elif k == "Text": absatz = v
+            elif k == "Art": art = v
+            elif k == "Latein": latein = v
             elif v: daten.append((k, v))
         img = kl = ""
         for i, b_ in enumerate([x.strip() for x in bild.split(",") if x.strip()]):
@@ -221,8 +225,15 @@ def md(text):
             img = f'<div class="steck-bilder">{img}</div>'
         dl = "<dl>" + "".join(f"<dt>{html.escape(k)}</dt><dd>{inline(v)}</dd>" for k, v in daten) + "</dl>" if daten else ""
         p_ = f"<p>{inline(absatz)}</p>" if absatz else ""
-        h = (f'<details class="steckbrief"><summary>{kl}<b>{inline(name)}</b>{inline(beleg)}</summary>'
-             f'<div class="steck-inhalt">{img}<div class="steck-text">{dl}{p_}</div></div></details>')
+        kopf_h = ((f'<span class="steck-art">{html.escape(art)}</span>' if art else "") + f'<b>{inline(name)}</b>'
+                  + (f'<i class="steck-latein">{html.escape(latein)}</i>' if latein else ""))
+        h = (f'<details class="steckbrief"><summary>{kl}<span class="steck-kopf">{kopf_h}</span>{inline(beleg)}</summary>'
+             f'<div class="steck-inhalt"><div class="steck-schild">Steckbrief</div>{dl}<div class="steck-unten">{img}{p_}</div></div></details>')
+        mq = re.search(r"\[\[(\w+) ([^\]]+)\]\]", beleg)
+        STECK_AKT.append({"name": name, "art": art, "latein": latein, "gruppe": gruppe,
+                          "bilder": [x.strip() for x in bild.split(",") if x.strip()],
+                          "felder": [[k, v] for k, v in daten], "text": absatz,
+                          "quelle": (_werke().get(mq.group(1), {}).get("kurz", mq.group(1)) + " S. " + mq.group(2)) if mq else ""})
         steck_puffer.append((gruppe, h))
 
     def flush_steck():
@@ -423,7 +434,10 @@ def baue_thema(pfad, fach):
         if key == "werkzeug":
             werkzeuge += [w for w in liste(inhalt.replace("\n", ",")) if w not in werkzeuge]
             continue
+        STECK_AKT.clear()
         h, b = md(inhalt)
+        for st in STECK_AKT:
+            STECK_ALLE.append({"id": f"{tid}-" + re.sub(r"[^a-z0-9]+", "-", st["name"].lower().translate(str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"}))).strip("-"), "thema": tid, "themaTitel": kopf.get("titel", tid), "fach": fach, **st})
         bilder += b
         abschnitte.append({"key": key, "titel": ABSCHNITTE[key], "land": land, "html": h})
     if not kopf.get("titel"):
@@ -601,6 +615,8 @@ def main():
         if t["id"] not in pos[t["fach"]]:
             FEHLER.append(f"{t['id']}: fehlt in REIHE")
     index.sort(key=lambda t: (FAECHER.index(t["fach"]), pos[t["fach"]].get(t["id"], 999)))
+    (ROOT / "js" / "blatt" / "steckbrief-daten.js").write_text(
+        "/* erzeugt von tools/build.py – nicht von Hand ändern */\nAB.STECKBRIEFE = " + json.dumps(STECK_ALLE, ensure_ascii=False) + ";\n", encoding="utf-8")
     (daten / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")
     themen_ids = {t["id"] for t in index}
     hefte = baue_zeitschriften(themen_ids)

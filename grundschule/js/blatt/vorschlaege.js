@@ -93,8 +93,8 @@ const SPEZIAL = {
   "deutsch/brief": [["schreibplan", { art: "brief" }]], "deutsch/schreibprozess": [["schreibplan", { art: "textlupe" }, "Textlupe"], ["bewertung", { thema: "geschichte34", form: "kind" }, "Bewertung Geschichten (Kurs 3/4)"]],
   // Sachunterricht und Schulgarten
   "sachunterricht/voegel": [["steckbrief", { art: "tier" }], ["daten", { thema: "vogel", modus: "strichliste" }, "Vögel zählen"], ["schreibplan", { art: "elfchen", thema: "Vogel", wort: "VOGEL" }, "Vogel-Elfchen"]],
-  "sachunterricht/wald": [["steckbrief", { art: "tier" }], ["steckbrief", { art: "pflanze", name: "" }, "Baum"]],
-  "sachunterricht/baeume": [["steckbrief", { art: "pflanze" }, "Baum"]],
+  "sachunterricht/wald": [["steckbrief", { art: "fibel:Tiere des Waldes", items: ["wald-eichhoernchen", "wald-luchs"] }, "Steckbriefe Waldtiere"], ["steckbrief", { modus: "ausfuellen", art: "fibel:Tiere des Waldes", items: ["wald-reh", "wald-rotfuchs"] }, "Steckbriefe Waldtiere zum Ausfüllen"], ["steckbrief", { art: "fibel:Pilze des Waldes", items: ["wald-steinpilz", "wald-fliegenpilz"] }, "Steckbriefe Pilze"], ["steckbrief", { art: "tier" }], ["steckbrief", { art: "pflanze", name: "" }, "Baum"]],
+  "sachunterricht/baeume": [["steckbrief", { art: "fibel:Laubbäume", items: ["baeume-eiche", "baeume-buche"] }, "Steckbriefe Laubbäume"], ["steckbrief", { art: "fibel:Nadelbäume", items: ["baeume-fichte", "baeume-kiefer"] }, "Steckbriefe Nadelbäume"], ["steckbrief", { modus: "ausfuellen", art: "fibel:Laubbäume", items: ["baeume-ahorn", "baeume-linde"] }, "Steckbriefe Bäume zum Ausfüllen"], ["steckbrief", { art: "pflanze" }, "Baum"]],
   "sachunterricht/wiese": [["lesetext", { text: "loewenzahn" }], ["lesetext", { text: "maulwurf" }], ["steckbrief", { art: "pflanze" }]],
   "sachunterricht/insekten-bienen": [["lesetext", { text: "bienen" }], ["steckbrief", { art: "tier" }]],
   "sachunterricht/haus-nutztiere": [["steckbrief", { art: "tier" }], ["daten", { thema: "tier", modus: "diagramm" }, "Lieblingstiere"]],

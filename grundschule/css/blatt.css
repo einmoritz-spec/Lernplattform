@@ -1,4 +1,5 @@
 /* ---------- Arbeitsblatt-Editor ---------- */
+@font-face{font-family:Serif4;font-weight:400;font-display:swap;src:url(../fonts/source-serif-4-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:GS;src:url(../fonts/grundschrift.ttf) format("truetype")}
 @font-face{font-family:GSL;src:url(../fonts/grundschrift-grundlinie.ttf) format("truetype")}
 @font-face{font-family:GSB;src:url(../fonts/grundschrift-bilder.ttf) format("truetype")}

@@ -50,109 +50,159 @@ Für den eigenen Bedarf dürfen Blumen, Kräuter, Beeren und Pilze in geringen M
 ## Steckbriefe
 
 :::steckbrief Buntspecht [[wf 52–53]]
+Art: Der
+Latein: Dendrocopos major
 bild: sachunterricht/wald/buntspecht.webp
 gruppe: Tiere des Waldes
 Lebensalter: bis 8 Jahre
 Größe: ca. 23 cm
-Text: Er hämmert Höhlen in Stämme und dicke Äste; viele andere Tiere nutzen sie später als Unterschlupf. Das schnelle Klopfen ist Verständigung, keine Arbeit.
+Lebensraum: alle Wälder mit Alt- und Totholzbestand
+Vorkommen: deutschlandweit
+Text: Er hämmert Höhlen in Stämme und dicke Äste; viele andere Tiere nutzen sie später als Unterschlupf. Das schnelle Klopfen ist Verständigung.
 :::
 
 :::steckbrief Dachs [[wf 54–55]]
+Art: Der
+Latein: Meles meles
 bild: sachunterricht/wald/dachs.webp
 gruppe: Tiere des Waldes
 Lebensalter: bis 18 Jahre
-Größe: 70–90 cm
-Text: Er ist nachts unterwegs und frisst fast alles. Dachse leben in Familien in unterirdischen Bauten; oft wohnen auch Füchse und Wildkaninchen darin.
+Größe: 70 bis 90 cm Körperlänge
+Lebensraum: Laub- und Mischwälder
+Vorkommen: deutschlandweit
+Text: Er ist nachts unterwegs und frisst fast alles. Dachse legen ausgedehnte Baue an, die Dachsburg; oft wohnen auch Füchse und Wildkaninchen darin.
 :::
 
 :::steckbrief Eichhörnchen [[wf 56–57]]
+Art: Das
+Latein: Sciurus vulgaris
 bild: sachunterricht/wald/eichhoernchen.webp
 gruppe: Tiere des Waldes
 Lebensalter: bis 7 Jahre
-Größe: 20–25 cm
-Text: Der Schwanz dient als Steuerruder und Balancierhilfe. Sein Nest heißt Kobel. Im Herbst vergräbt es Samen und Nüsse als Vorrat und pflanzt so unbeabsichtigt neue Bäume.
+Größe: 20 bis 25 cm Körperlänge (ohne Schwanz)
+Lebensraum: Nadelwälder, Mischwälder, Parks
+Vorkommen: deutschlandweit
+Text: Der Schwanz dient als Steuerruder und Balancierhilfe. Das Nest heißt Kobel. Im Herbst vergräbt es Samen und Nüsse als Vorrat.
 :::
 
 :::steckbrief Erdkröte [[wf 58–59]]
+Art: Die
+Latein: Bufo bufo
 bild: sachunterricht/wald/erdkroete.webp
 gruppe: Tiere des Waldes
-Lebensalter: 10–12 Jahre
-Größe: bis 9 cm (Weibchen bis 11 cm)
-Text: Die Kaulquappe atmet mit Kiemen und wird nach drei bis vier Monaten zur Kröte mit Lunge. Ein warziger Rücken verrät die Kröte.
+Lebensalter: 10 bis 12 Jahre
+Größe: bis zu 9 cm (Männchen) bzw. 11 cm (Weibchen)
+Lebensraum: krautreiche Wälder, Wiesen
+Vorkommen: deutschlandweit
+Text: Drei bis vier Monate dauert die Verwandlung von der Kaulquappe zur Kröte. Ein warziger Rücken verrät die Kröte.
 :::
 
 :::steckbrief Luchs [[wf 60–61]]
+Art: Der
+Latein: Lynx lynx
 bild: sachunterricht/wald/luchs.webp
 gruppe: Tiere des Waldes
 Lebensalter: bis 15 Jahre
-Größe: 80–110 cm
-Text: Er jagt in der Dämmerung und nachts, am liebsten Rehe. Als Einzelgänger braucht er Reviere von 100 bis 300 Quadratkilometern. In Deutschland ist er noch selten.
+Größe: 80 bis 110 cm Körperlänge
+Lebensraum: große Waldareale
+Vorkommen: v. a. Bayerischer Wald, Harz
+Text: Er jagt in der Dämmerung und nachts, am liebsten Rehe. Als Einzelgänger braucht er Reviere von 100 bis 300 Quadratkilometern.
 :::
 
 :::steckbrief Reh [[wf 62–63]]
+Art: Das
+Latein: Capreolus capreolus
 bild: sachunterricht/wald/reh.webp
 gruppe: Tiere des Waldes
-Lebensalter: 10–12 Jahre
-Schulterhöhe: 60–90 cm
-Text: Im Mai kommen meist ein bis zwei Kitze zur Welt. Allein im Versteck liegende Kitze nie berühren: Die Mutter kehrt sonst nicht zurück.
+Lebensalter: 10 bis 12 Jahre
+Größe: 60 bis 90 cm Schulterhöhe
+Lebensraum: lichte Wälder, Waldränder
+Vorkommen: deutschlandweit
+Text: Im Mai kommen meist ein bis zwei Kitze zur Welt. Allein im Versteck liegende Kitze nie berühren.
 :::
 
 :::steckbrief Rotfuchs [[wf 64–65]]
+Art: Der
+Latein: Vulpes vulpes
 bild: sachunterricht/wald/rotfuchs.webp
 gruppe: Tiere des Waldes
-Lebensalter: 10–12 Jahre
-Größe: 60–80 cm
-Text: Füchse leben fast überall und fressen Mäuse, Kaninchen, Regenwürmer und Früchte. Die Welpen kommen zwischen März und Mai zur Welt.
+Lebensalter: 10 bis 12 Jahre
+Größe: 60 bis 80 cm Körperlänge (ohne Schwanz)
+Lebensraum: Wälder, Felder, Parks, Siedlungen
+Vorkommen: deutschlandweit
+Text: Füchse fressen Mäuse, Kaninchen, Regenwürmer und Früchte. Die Welpen kommen zwischen März und Mai zur Welt.
 :::
 
 :::steckbrief Rothirsch [[wf 66–67]]
+Art: Der
+Latein: Cervus elaphus
 bild: sachunterricht/wald/rothirsch.webp
 gruppe: Tiere des Waldes
-Lebensalter: 18–20 Jahre
-Schulterhöhe: 150 cm
-Text: Er ist das größte heimische Säugetier. Im September ist in der Brunft das Röhren der Hirsche zu hören. Ursprünglich lebt er in offener Landschaft, erst der Mensch hat ihn in die Wälder verdrängt.
+Lebensalter: 18 bis 20 Jahre
+Größe: 150 cm Schulterhöhe
+Lebensraum: tiefe, abgeschiedene Wälder
+Vorkommen: Alpenraum, Mittelgebirge
+Text: Er ist das größte heimische Säugetier. Im September ist in der Brunft das Röhren zu hören.
 :::
 
 :::steckbrief Waldameise [[wf 68–69]]
+Art: Die
+Latein: Formica rufa
 bild: sachunterricht/wald/waldameise.webp
 gruppe: Tiere des Waldes
-Lebensalter: ca. 3 Jahre (Königin bis 15 Jahre)
-Größe: 4–9 mm
-Text: In einem Hügel leben bis zu zwei Millionen Tiere mit Arbeitsteilung. Sie verteilen Samen und fressen Schädlinge. Hügel nie aufstören.
+Lebensalter: ca. 3 Jahre, Königinnen bis 15 Jahre
+Größe: 4 bis 9 mm, Königinnen 9 bis 11 mm
+Lebensraum: bevorzugt sonnige Waldränder
+Vorkommen: deutschlandweit
+Text: In einem Hügel leben bis zu zwei Millionen Tiere mit Arbeitsteilung. Hügel nie aufstören.
 :::
 
 :::steckbrief Waldkauz [[wf 70–71]]
+Art: Der
+Latein: Strix aluco
 bild: sachunterricht/wald/waldkauz.webp
 gruppe: Tiere des Waldes
 Lebensalter: bis 18 Jahre
 Größe: ca. 40 cm
-Text: Er fliegt fast lautlos und hört und sieht auch nachts sehr gut. Seinen Ruf stoßen nur die Männchen aus. Tagsüber ruht er in Baumhöhlen.
+Lebensraum: Laub- und Mischwälder, auch urbane Räume
+Vorkommen: deutschlandweit
+Text: Er fliegt fast lautlos und hört und sieht auch nachts sehr gut. Seinen Ruf stoßen nur die Männchen aus.
 :::
 
 :::steckbrief Wildkatze [[wf 72–73]]
+Art: Die
+Latein: Felis silvestris silvestris
 bild: sachunterricht/wald/wildkatze.webp
 gruppe: Tiere des Waldes
-Lebensalter: 7–10 Jahre
-Größe: 60–80 cm
-Text: Sie jagt vor allem Mäuse und braucht abwechslungsreiche Wälder mit alten Baumhöhlen. Hauskatzen stammen nicht von ihr ab, sondern von der afrikanischen Falbkatze.
+Lebensalter: 7 bis 10 Jahre
+Größe: 60 bis 80 cm Körperlänge
+Lebensraum: naturnahe Laub- und Mischwälder
+Vorkommen: Eifel, Hunsrück, Pfälzerwald, Taunus, Harz
+Text: Sie jagt vor allem Mäuse. Hauskatzen stammen nicht von ihr ab, sondern von der afrikanischen Falbkatze.
 :::
 
 :::steckbrief Wildschwein [[wf 74–75]]
+Art: Das
+Latein: Sus scrofa
 bild: sachunterricht/wald/wildschwein.webp
 gruppe: Tiere des Waldes
-Lebensalter: 5–7 Jahre
-Größe: 139–180 cm
-Text: Die Tiere leben in Gruppen (Rotten) unter Führung der Leitbache. Begegnung mit einer Rotte: ruhig stehen bleiben und sich langsam zurückziehen.
+Lebensalter: 5 bis 7 Jahre
+Größe: 139 bis 180 cm Körperlänge
+Lebensraum: Laub- und Mischwälder mit dichtem Unterholz
+Vorkommen: deutschlandweit
+Text: Das Männchen heißt Keiler, das Weibchen Bache, die Jungen sind Frischlinge. Die Tiere leben in Gruppen (Rotten).
 :::
 
 :::steckbrief Wolliger Hahnenfuß [[wf 44]]
+Latein: Ranunculus lanuginosus
 bild: sachunterricht/wald/wolliger-hahnenfuss.webp
 gruppe: Blumen des Waldes
 Blüte: Mai bis Juli
-Höhe: 30–70 cm
+Höhe: 30 bis 70 cm
 :::
 
 :::steckbrief Buschwindröschen [[wf 44]]
+Latein: Anemone nemorosa
 bild: sachunterricht/wald/buschwindroeschen.webp
 gruppe: Blumen des Waldes
 Blüte: März bis Mai
@@ -160,20 +210,23 @@ Höhe: ca. 10 cm
 :::
 
 :::steckbrief Waldweidenröschen [[wf 44]]
+Latein: Epilobium angustifolium
 bild: sachunterricht/wald/waldweidenroeschen.webp
 gruppe: Blumen des Waldes
 Blüte: Juni bis August
-Höhe: 50–120 cm
+Höhe: 50 bis 120 cm
 :::
 
 :::steckbrief Großes Springkraut [[wf 45]]
+Latein: Impatiens noli-tangere
 bild: sachunterricht/wald/springkraut.webp
 gruppe: Blumen des Waldes
 Blüte: Juni bis September
-Höhe: 60–90 cm
+Höhe: 60 bis 90 cm
 :::
 
 :::steckbrief Waldveilchen [[wf 45]]
+Latein: Viola reichenbachiana
 bild: sachunterricht/wald/waldveilchen.webp
 gruppe: Blumen des Waldes
 Blüte: April bis Mai
@@ -181,143 +234,160 @@ Höhe: ca. 10 cm
 :::
 
 :::steckbrief Waldmeister [[wf 45]]
+Latein: Galium odoratum
 bild: sachunterricht/wald/waldmeister.webp
 gruppe: Blumen des Waldes
 Blüte: April bis Mai
-Höhe: 20–30 cm
+Höhe: 20 bis 30 cm
 :::
 
 :::steckbrief Himbeere [[wf 46]]
+Latein: Rubus idaeus
 bild: sachunterricht/wald/himbeere.webp
 gruppe: Beeren des Waldes
 Reife: Mai bis August
 Vorkommen: halbschattige Plätze
-Essbar: ja
+Verzehr: Essbar
 :::
 
 :::steckbrief Walderdbeere [[wf 46]]
+Latein: Fragaria vesca
 bild: sachunterricht/wald/walderdbeere.webp
 gruppe: Beeren des Waldes
 Reife: Mai bis Juni
 Vorkommen: Waldränder, Lichtungen
-Essbar: ja
+Verzehr: Essbar
 :::
 
 :::steckbrief Heidelbeere [[wf 46]]
+Latein: Vaccinium myrtillus
 bild: sachunterricht/wald/heidelbeere.webp
 gruppe: Beeren des Waldes
 Reife: Juli bis September
 Vorkommen: halbschattige Plätze
-Essbar: ja
+Verzehr: Essbar
 :::
 
 :::steckbrief Brombeere [[wf 47]]
+Latein: Rubus fruticosus
 bild: sachunterricht/wald/brombeere.webp
 gruppe: Beeren des Waldes
 Reife: September bis Oktober
 Vorkommen: Waldränder, Lichtungen
-Essbar: ja
+Verzehr: Essbar
 :::
 
 :::steckbrief Preiselbeere [[wf 47]]
+Latein: Vaccinium vitis-idaea
 bild: sachunterricht/wald/preiselbeere.webp
 gruppe: Beeren des Waldes
 Reife: August bis September
 Vorkommen: saure Nadelwälder
-Essbar: ja
+Verzehr: Essbar
 :::
 
 :::steckbrief Holunderbeere [[wf 47]]
+Latein: Sambucus nigra
 bild: sachunterricht/wald/holunderbeere.webp
 gruppe: Beeren des Waldes
 Reife: August bis September
 Vorkommen: Waldränder
-Essbar: nur nach Erhitzen genießbar!
+Verzehr: Nur nach Erhitzen genießbar!
 :::
 
 :::steckbrief Steinpilz [[wf 48]]
+Latein: Boletus edulis
 bild: sachunterricht/wald/steinpilz.webp
 gruppe: Pilze des Waldes
 Reife: Juli bis November
 Vorkommen: Laub- und Nadelwälder
-Essbar: ja
+Verzehr: Essbar
 :::
 
 :::steckbrief Maronenröhrling [[wf 48]]
+Latein: Boletus badius
 bild: sachunterricht/wald/maronenroehrling.webp
 gruppe: Pilze des Waldes
 Reife: Juli bis November
 Vorkommen: bevorzugt Fichten- und Kiefernwälder
-Essbar: ja
+Verzehr: Essbar
 :::
 
 :::steckbrief Pfifferling [[wf 49]]
+Latein: Cantharellus cibarius
 bild: sachunterricht/wald/pfifferling.webp
 gruppe: Pilze des Waldes
 Reife: Juni bis Oktober
 Vorkommen: Laub- und Nadelwälder, moosige Böden
-Essbar: ja
+Verzehr: Essbar
 :::
 
 :::steckbrief Waldchampignon [[wf 49]]
+Latein: Agaricus silvaticus
 bild: sachunterricht/wald/waldchampignon.webp
 gruppe: Pilze des Waldes
 Reife: Juli bis Oktober
 Vorkommen: Nadelwälder, bevorzugt Fichtenwälder
-Essbar: ja
+Verzehr: Essbar
 :::
 
 :::steckbrief Fliegenpilz [[wf 49]]
+Latein: Amanita muscaria var. muscaria
 bild: sachunterricht/wald/fliegenpilz.webp
 gruppe: Pilze des Waldes
 Reife: Juli bis Oktober
 Vorkommen: Laub- und Nadelwälder, oft bei Fichten oder Birken
-Giftig: ja!
+Verzehr: Giftig!
 :::
 
 :::steckbrief Knollenblätterpilz [[wf 48]]
+Latein: Amanita phalloides
 bild: sachunterricht/wald/knollenblaetterpilz.webp
 gruppe: Pilze des Waldes
 Reife: Juli bis Oktober
 Vorkommen: Laubwälder
-Giftig: tödlich giftig!
+Verzehr: Tödlich giftig!
 :::
 
 :::steckbrief Hirschzungenfarn [[wf 50]]
+Latein: Asplenium scolopendrium
 bild: sachunterricht/wald/hirschzungenfarn.webp
 gruppe: Ureinwohner des Waldes
-Höhe: 15–45 cm
+Höhe: 15 bis 45 cm
 Vorkommen: Steilhänge, Schluchten
 :::
 
 :::steckbrief Gemeines Weißmoos [[wf 50]]
+Latein: Leucobryum glaucum
 bild: sachunterricht/wald/weissmoos.webp
 gruppe: Ureinwohner des Waldes
-Höhe: 10–20 cm
+Höhe: 10 bis 20 cm
 Vorkommen: feuchte Wälder, Moore
 :::
 
 :::steckbrief Keulenbärlapp [[wf 50]]
+Latein: Lycopodium clavatum
 bild: sachunterricht/wald/keulenbaerlapp.webp
 gruppe: Ureinwohner des Waldes
-Länge: Sprosse bis 4 m, am Boden kriechend
+Höhe: bis zu 4 m lange, am Boden kriechende Sprosse
 Vorkommen: karge Nadelwälder, Heiden
 :::
 
 :::steckbrief Wald-Schachtelhalm [[wf 51]]
+Latein: Equisetum sylvaticum L.
 bild: sachunterricht/wald/waldschachtelhalm.webp
 gruppe: Ureinwohner des Waldes
-Höhe: 15–50 cm
+Höhe: 15 bis 50 cm
 Vorkommen: schattige, feuchte Wälder
 :::
 
 :::steckbrief Adlerfarn [[wf 51]]
+Latein: Pteridium aquilinum
 bild: sachunterricht/wald/adlerfarn.webp
 gruppe: Ureinwohner des Waldes
-Höhe: 50–200 cm
+Höhe: 50 bis 200 cm
 Vorkommen: lichte Wälder, häufig Kiefernwälder
 :::
-
 
 ## Typische Fehler
 - Pilze werden für Pflanzen gehalten (sie sind eigene Lebewesen).
