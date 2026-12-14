@@ -26,7 +26,8 @@ function zellen(c, items, zw, draw, abst = 6, vgap = 5) {
   const r = AB.raster(items.length, c.w, zw, abst), cells = items.map((it, i) => draw(it, i, r.zw)), rows = [];
   cells.forEach((cl, i) => { const z = r.pos(i).z; rows[z] = Math.max(rows[z] || 0, cl.h); });
   const ys = []; let y = 0; rows.forEach((h, z) => { ys[z] = y; y += h + vgap; });
-  let svg = ""; cells.forEach((cl, i) => { const p = r.pos(i); svg += hit(i, p.x, ys[p.z], r.zw, rows[p.z]) + g(p.x, ys[p.z], cl.svg); });
+  let svg = ""; cells.forEach((cl, i) => { const p = r.pos(i); svg += hit(i, p.x, ys[p.z], r.zw, rows[p.z]) + (r.lw ? AB.teilLabel(i, p.x - r.lw, ys[p.z]) : "") + g(p.x, ys[p.z], cl.svg); });
+  if (r.lw) AB.teileSelbst();
   return { h: y - vgap, svg, br: [] };
 }
 const klassenFelder = (arr) => arr;
@@ -561,8 +562,9 @@ baustein("vergroessern", {
       return { pts, mx, my, rows: hoch + 2, cols: 1 + mx * sL + 3 + platzR + 1 };
     }).filter(Boolean);
     if (!teile.length) return { h: 12, svg: txt(0, 7, "Zeichne rechts eine geschlossene Figur.", { fam: c.fam, size: c.size * .8, farbe: G }), br: [] };
-    const maxCols = Math.floor((c.w + .01) / cs);
-    teile.forEach(t => { t.cols = Math.min(t.cols, maxCols); });
+    // jedes Karofeld nutzt die ganze Blattbreite (rechts daneben könnte man ohnehin nichts anderes setzen)
+    const LW = d.teile && teile.length > 1 ? AB.TEIL_W : 0, maxCols = Math.floor((c.w - LW + .01) / cs);
+    teile.forEach(t => { t.cols = maxCols; });
     const zeichne = (t, rows) => {
       const { pts, mx } = t, H = rows * cs, xR = 1 + mx * sL + 3;
       const pt = (p, s, x0) => [(x0 + p[0] * s) * cs, (rows - 1 - p[1] * s) * cs];
@@ -575,11 +577,11 @@ baustein("vergroessern", {
     };
     // nebeneinander, solange die Breite reicht (Reihen gleich hoch), sonst nächste Reihe
     const reihen = []; let rx = 0;
-    teile.forEach((t, i) => { if (!reihen.length || rx + t.cols * cs > c.w + .01) { reihen.push([]); rx = 0; } reihen[reihen.length - 1].push(i); rx += t.cols * cs + cs; });
+    teile.forEach((t, i) => { if (!reihen.length || rx + t.cols * cs + LW > c.w + .01) { reihen.push([]); rx = 0; } reihen[reihen.length - 1].push(i); rx += t.cols * cs + cs + LW; });
     let svg = "", y = 0;
     reihen.forEach((r, ri) => {
       const rows = Math.max(...r.map(i => teile[i].rows)), H = rows * cs; let x = 0;
-      r.forEach(i => { const t = teile[i]; svg += hit(i, x, y, t.cols * cs, H) + g(x, y, zeichne(t, rows)); x += t.cols * cs + cs; });
+      r.forEach(i => { const t = teile[i]; svg += hit(i, x, y, t.cols * cs + LW, H) + (LW ? AB.teilLabel(i, x, y) : "") + g(x + LW, y, zeichne(t, rows)); x += t.cols * cs + cs + LW; });
       y += H + (ri < reihen.length - 1 ? 5 : 0);
     });
     return { h: Math.max(10, y), svg, br: [] };

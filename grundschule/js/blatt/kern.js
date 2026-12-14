@@ -732,7 +732,18 @@ function mitEigenen(def) {
 }
 
 /* Ränder/Spalten-Hilfe: n Elemente gleichmäßig in Zeilen verteilen */
+/* Teilaufgaben a), b), c) …: Platz links neben jedem Element (Schalter „teile“ am Baustein) */
+const TEIL_W = 6.5, teilName = i => { let s = "", n = i; do { s = String.fromCharCode(97 + n % 26) + s; n = Math.floor(n / 26) - 1; } while (n >= 0); return s + ")"; };
 function raster(n, w, zelleW, abstand = 6) {
+  const LW = TX && TX.b?.teile && n > 1 ? TEIL_W : 0;
+  if (LW) {
+    const r = raster0(n, w, zelleW + LW, abstand);
+    if (TX.rst) TX.rst.lw = LW;
+    return { ...r, lw: LW, zw: r.zw - LW, pos: i => { const p = r.pos(i); return { ...p, x: p.x + LW }; } };
+  }
+  return raster0(n, w, zelleW, abstand);
+}
+function raster0(n, w, zelleW, abstand = 6) {
   /* Erst rücken die Elemente enger zusammen (bis ein Mindestabstand), erst dann kommt eine Spalte weniger */
   const mind = Math.max(2, abstand * .6);
   const sp = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + mind) / (zelleW + mind))));
@@ -747,7 +758,9 @@ function elementFlaechen(r) {
   const hz = r.br && r.br[0] > 0 ? r.br[0] : null, zeile = R.zeilen > 1 ? (hz != null ? hz + R.abstand : (r.h + R.abstand) / R.zeilen) : null;
   const ih = R.zeilen > 1 ? zeile - R.abstand : (hz != null ? Math.min(hz, r.h) : r.h);
   let sv = "";
-  for (let i = 0; i < R.n; i++) { const x0 = (i % R.sp) * (R.zw + (R.ax ?? R.abstand)), z = Math.floor(i / R.sp); sv += `<rect data-item="${i}" x="${r2(x0)}" y="${r2(z * (zeile || 0))}" width="${r2(R.zw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0"/>`; }
+  for (let i = 0; i < R.n; i++) { const x0 = (i % R.sp) * (R.zw + (R.ax ?? R.abstand)), z = Math.floor(i / R.sp);
+    if (R.lw) sv += txt(x0, z * (zeile || 0) + 4.2, teilName(i), { fam: "Andika", size: 11, b: true, ohneTx: true });
+    sv += `<rect data-item="${i}" x="${r2(x0)}" y="${r2(z * (zeile || 0))}" width="${r2(R.zw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0"/>`; }
   return { ...r, svg: sv + r.svg };
 }
 /* Selbst eintragen: eigene Zahlen setzen, der Rest wird aus den Regeln ergänzt (Regel = Funktion, die aus bekannten Werten neue ableitet) */
@@ -780,6 +793,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+return { teilName, TEIL_W, teileSelbst: () => { if (TX?.rst) TX.rst.lw = 0; }, teilLabel: (i, x, y) => txt(x, y + 4.2, teilName(i), { fam: "Andika", size: 11, b: true, ohneTx: true }), binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl, zeilenVon };
 })();
