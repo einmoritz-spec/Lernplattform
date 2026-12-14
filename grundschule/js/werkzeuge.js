@@ -430,7 +430,7 @@ function nachbarnTabelle(D, cls = "nb", sp = null) {
     const v = M[r][c], hl = sp && sp.zellen.has(`${r},${c}`) ? (sp.r === r && sp.c === c ? " hl hl-ziel" : " hl") : "";
     return r === c ? `<td class="nb-x" data-r="${r}" data-c="${c}"></td>` : `<td class="nb-${v === "." ? "0" : v}${hl}" data-r="${r}" data-c="${c}"></td>`;
   }).join("")}</tr>`).join("");
-  return `<table class="${cls}"><thead><tr><th class="nb-e"></th>${kopf}</tr></thead><tbody>${zeilen}</tbody></table>`;
+  return `<table class="${cls}${sp ? " fokus" : ""}"><thead><tr><th class="nb-e"></th>${kopf}</tr></thead><tbody>${zeilen}</tbody></table>`;
 }
 function nachbarnDruck(D, sp = null) {
   const css = `@page{size:A4 landscape;margin:7mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -442,7 +442,7 @@ th.nb-e{border:0;width:26mm}th.nb-k{height:30mm;border:0;position:relative;verti
 th.nb-k span{display:block;position:absolute;left:50%;bottom:1mm;transform-origin:0 100%;transform:rotate(-55deg) translateX(1mm);white-space:nowrap;font-size:7.6pt;font-weight:600}
 th.nb-z{text-align:left;font-size:7.4pt;line-height:4.6mm;font-weight:600;padding:0 1.2mm;white-space:nowrap;overflow:hidden;background:#fff}
 td{height:4.75mm}td.nb-g{background:#6fbf2a}td.nb-r{background:#e24a1f}td.nb-x{background:#d9dde2}
-td.hl{box-shadow:inset 0 0 0 .55mm #8a939d}td.hl.nb-0{background:#e9ecef}td.hl-ziel{box-shadow:inset 0 0 0 .7mm #4a5562}
+table.fokus td:not(.hl){opacity:.28}td.hl.nb-0{background:#e3e7ec}td.hl-ziel{box-shadow:inset 0 0 0 .6mm #3b4652}
 th.nb-ng,th.nb-nr,th.nb-nn{font-weight:800}th.nb-ng{color:#3d8c12}th.nb-nr{color:#d23c12}th.nb-nn{color:#4a5562}
 .fuss{font-size:7pt;color:#666;margin-top:2mm}`;
   return `<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Gute und schlechte Nachbarn im Gemüsebeet</title><style>${css}</style></head><body>
@@ -469,7 +469,7 @@ function nachbarn(box) {
       info.innerHTML = z.join("");
     }
   };
-  const loesche = () => { alle(".hl, .hl-ziel").forEach(x => x.classList.remove("hl", "hl-ziel")); alle(".nb-ng, .nb-nr, .nb-nn").forEach(x => x.classList.remove("nb-ng", "nb-nr", "nb-nn")); };
+  const loesche = () => { tab.classList.remove("fokus"); alle(".hl, .hl-ziel").forEach(x => x.classList.remove("hl", "hl-ziel")); alle(".nb-ng, .nb-nr, .nb-nn").forEach(x => x.classList.remove("nb-ng", "nb-nr", "nb-nn")); };
   const drucke = (sp = null) => {
     const f = document.createElement("iframe"); f.style.cssText = "position:fixed;width:0;height:0;border:0;right:0;bottom:0"; f.srcdoc = nachbarnDruck(D, sp);
     f.onload = () => { try { f.contentWindow.focus(); f.contentWindow.print(); } catch { /* Druck nicht möglich */ } setTimeout(() => f.remove(), 60000); };
@@ -484,7 +484,7 @@ function nachbarn(box) {
     const c = e.target.closest("td"); loesche(); if (!c) return;
     const sp = nbSpur(D, +c.dataset.r, +c.dataset.c); if (!sp) return;
     sp.zellen.forEach(k => { const [r, q] = k.split(","); tab.querySelector(`td[data-r="${r}"][data-c="${q}"]`)?.classList.add("hl"); });
-    c.classList.add("hl-ziel");
+    c.classList.add("hl-ziel"); tab.classList.add("fokus");
     tab.querySelector(`th.nb-z[data-r="${sp.r}"]`)?.classList.add(sp.nameKl); tab.querySelector(`th.nb-k[data-c="${sp.c}"]`)?.classList.add(sp.nameKl);
   });
   tab.addEventListener("mouseleave", loesche);
