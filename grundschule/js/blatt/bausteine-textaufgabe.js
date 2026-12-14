@@ -107,33 +107,39 @@ baustein("textaufgabe", {
     const text = gliedere(d, text0);
     const size = c.size, fam = c.fam;
     const bildOk = T && T[7] && d.bild !== false;
-    let bw = 0, bh = 0;
-    if (bildOk) { const r = T[8] || .75; bw = Math.min(c.w * .22, 36); bh = bw * r; if (bh > 30) { bh = 30; bw = bh / r; } }
     // Nummer wie bei allen Aufgaben: automatisch fortlaufend (aus mit „Aufgaben nummerieren“), eigene Nummer überschreibt
     const nr = c.nr ? (String(d.nr || "").trim() || c.nr) : "";
     const dm = size * .3528, rr = dm * .56;
-    const tx0 = nr ? 2 * rr + 2.2 : 0;
-    // Text fließt um das Bild: daneben schmaler, darunter über die volle Breite
-    const tw = c.w - tx0, umfluss = bw ? { h: bh + 1, w: c.w - tx0 - bw - 5 } : null;
+    const tx0 = nr ? 2 * rr + 2.2 : 0, tw = c.w - tx0;
     const lay = d.layout || "frage";
-    let s, svg = "", yText;
-    if (lay === "fliess") { s = satz(text, { w: tw, umfluss, size, fam, align: "links", x0: tx0, y0: 0 }); svg = s.svg; yText = s.h; }
-    else {
-      // Infos und Frage getrennt: Infos (als Text oder Liste) um das Bild, die Frage hervorgehoben darunter
-      const [info, frage] = infoFrage(text0);
-      const infoT = lay === "liste" ? saetzeUntereinander(info).split("\n").filter(Boolean).map(z => "- " + z).join("\n") : gliedere(d, info);
-      let yy = 0;
-      if (info) { s = satz(infoT, { w: tw, umfluss, size, fam, align: "links", x0: tx0, y0: 0 }); svg += s.svg; yy = s.h + 2.5; }
+    const [info, frage] = lay === "fliess" ? [text, ""] : infoFrage(text0);
+    const infoT = lay === "liste" ? saetzeUntereinander(info).split("\n").filter(Boolean).map(z => "- " + z).join("\n") : lay === "fliess" ? text : gliedere(d, info);
+    // Kopf (Infos, Frage) für eine Bildgröße setzen; Text fließt um das Bild: daneben schmaler, darunter volle Breite
+    const kopf = (bw, bh) => {
+      const umfluss = bw ? { h: bh + 1, w: c.w - tx0 - bw - 5 } : null;
+      let svg = "", yy = 0;
+      if (info) { const s = satz(infoT, { w: tw, umfluss, size, fam, align: "links", x0: tx0, y0: 0 }); svg += s.svg; yy = s.h + (frage ? 2.5 : 0); }
       if (frage) {
-        const pad = 1.6, ic = dm * 1.15, neben = bildOk && yy < bh + 1, wq = (neben ? c.w - bw - 5 : c.w) - tx0;
-        const fx = tx0 + ic + 2.6, f = satz([{ t: frage, b: true }], { w: wq - (fx - tx0) - pad, size, fam, align: "links", x0: fx, y0: yy + pad });
+        // Frage hervorgehoben: heller Kasten, fett
+        const pad = 1.6, neben = bw && yy < bh - .5, wq = (neben ? c.w - bw - 5 : c.w) - tx0;
+        const f = satz([{ t: frage, b: true }], { w: wq - 2 * pad, size, fam, align: "links", x0: tx0 + pad, y0: yy + pad });
         const hq = f.h + 2 * pad;
-        svg += S.rect(tx0 - pad, yy, wq + pad, hq, { fill: "#eef3f9", farbe: "none", rx: 2 });
-        svg += S.kreis(tx0 + ic / 2 + .4, yy + pad + dm * .62, ic / 2, { fill: "#2d6cdf", farbe: "#2d6cdf" }) + txt(tx0 + ic / 2 + .4, yy + pad + dm * .62 + dm * .32, "?", { fam: "Andika", size: size * .8, b: true, anchor: "mitte", farbe: "#fff" });
-        svg += f.svg; yy += hq;
+        svg += S.rect(tx0 - pad, yy, wq + 2 * pad, hq, { fill: "#eef3f9", farbe: "none", rx: 2 }) + f.svg; yy += hq;
       }
-      yText = yy;
+      return { svg, yText: yy };
+    };
+    // Bildgröße je Aufgabe: möglichst groß, solange der Aufgabenkopf dadurch kaum höher wird
+    let bw = 0, bh = 0;
+    if (bildOk) {
+      const r = T[8] || .75, maxW = Math.min(c.w * .34, 62, 48 / r), minW = Math.min(24, maxW);
+      // alle Größen durchprobieren: kleinste Gesamthöhe zählt, das größte Bild, das höchstens 3 mm mehr Höhe kostet, gewinnt
+      const kand = [];
+      for (let w = maxW; w >= minW - .01; w -= 2) { const h = w * r, k = AB.txPause ? AB.txPause(() => kopf(w, h)) : kopf(w, h); kand.push({ w, h, ges: Math.max(k.yText, h) }); }
+      const minG = Math.min(...kand.map(k => k.ges)), best = kand.find(k => k.ges <= minG + 3);
+      bw = best.w; bh = best.h;
     }
+    const kk = kopf(bw, bh);
+    let svg = kk.svg, yText = kk.yText;
     if (nr) svg += S.kreis(rr, dm * .62, rr, { d: .35 }) + txt(rr, dm * .62 + dm * .3, String(nr), { fam: "Andika", size: size * .78, b: true, anchor: "mitte" });
     // Bild klein oben rechts neben dem Text; Rechenfeld darunter über die ganze Breite
     if (bildOk) svg += S.bild("bilder/textaufgaben/" + T[7] + ".webp", c.w - bw, 0, bw, bh);
@@ -209,9 +215,11 @@ AB.B.textaufgabe.word = async (d, c, W) => {
   const bildOk = T && T[7] && d.bild !== false;
   const out = [];
   let bw = 0, bh = 0;
-  if (bildOk) { const r = T[8] || .75; bw = Math.min(c.w * .22, 36); bh = bw * r; if (bh > 30) { bh = 30; bw = bh / r; } }
+  if (bildOk) { const r = T[8] || .75; bw = Math.min(c.w * .3, 50); bh = bw * r; if (bh > 40) { bh = 40; bw = bh / r; } }
   const nr = c.nr ? (String(d.nr || "").trim() || c.nr) : "";
-  const abs = W.text((nr ? nr + ")  " : "") + text, {});
+  const lay = d.layout || "frage", [info, frage] = lay === "fliess" ? [text, ""] : infoFrage(text0);
+  const infoT = lay === "liste" ? saetzeUntereinander(info).split("\n").filter(Boolean).map(z => "• " + z).join("\n") : lay === "fliess" ? text : gliedere(d, info);
+  const abs = [...(info ? W.text((nr ? nr + ")  " : "") + infoT, {}) : []), ...(frage ? [W.p([{ t: (!info && nr ? nr + ")  " : "") + frage, b: true }], { vor: 2 })] : [])];
   if (bildOk) {
     const img = await W.bild(AB.S.bild("bilder/textaufgaben/" + T[7] + ".webp", 0, 0, bw, bh), bw, bh, { align: "rechts" });
     out.push(W.tab([[{ inhalt: abs }, { inhalt: [img] }]], { breite: c.w, spalten: [c.w - bw - 6, bw + 6] }));
