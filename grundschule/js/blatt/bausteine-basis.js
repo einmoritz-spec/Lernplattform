@@ -214,19 +214,64 @@ baustein("umbruch", {
   render: () => ({ h: 0, svg: "" }),
 });
 
-/* ---------- Selbsteinschätzung ---------- */
+/* ---------- Feedback (früher Selbsteinschätzung) ----------
+   Growth Mindset: vom Samen zur Blüte – „noch nicht“ ist ein Anfang, kein Scheitern. Die Kinder kreuzen ihre Stufe an. */
+const BLUME_STUFEN = [["Samen", "Ich fange an."], ["Keimling", "Ich übe noch."], ["Knospe", "Fast geschafft!"], ["Blüte", "Ich kann es!"]];
+function blumeStufe(i, cx, boden, g) {
+  // g = Höhe der Zeichnung in mm; Boden als flacher Hügel, darüber die Pflanze in der jeweiligen Stufe
+  const ERDE = "#8b6a4a", ERDE_H = "#efe4d6", STIEL = "#3f8f3f", BLATT = "#7cc25a", r2l = v => r2(v);
+  let o = `<path d="M${r2l(cx - g * .42)} ${r2l(boden)}Q${r2l(cx)} ${r2l(boden - g * .16)} ${r2l(cx + g * .42)} ${r2l(boden)}Z" fill="${ERDE_H}" stroke="${ERDE}" stroke-width=".35"/>`;
+  const stiel = h => `<path d="M${r2l(cx)} ${r2l(boden - g * .07)}C${r2l(cx - g * .03)} ${r2l(boden - h * .5)} ${r2l(cx + g * .03)} ${r2l(boden - h * .7)} ${r2l(cx)} ${r2l(boden - h)}" fill="none" stroke="${STIEL}" stroke-width=".6" stroke-linecap="round"/>`;
+  const blatt = (y, s, seite) => { const x2 = cx + seite * g * .2 * s, yy = y - g * .08 * s; return `<path d="M${r2l(cx)} ${r2l(y)}Q${r2l(cx + seite * g * .04 * s)} ${r2l(yy - g * .09 * s)} ${r2l(x2)} ${r2l(yy)}Q${r2l(cx + seite * g * .12 * s)} ${r2l(y + g * .03 * s)} ${r2l(cx)} ${r2l(y)}Z" fill="${BLATT}" stroke="${STIEL}" stroke-width=".3"/>`; };
+  if (i === 0) {
+    // Samen in der Erde
+    o += `<ellipse cx="${r2l(cx)}" cy="${r2l(boden - g * .045)}" rx="${r2l(g * .07)}" ry="${r2l(g * .045)}" fill="#a0703c" stroke="#6b4a26" stroke-width=".3" transform="rotate(-20 ${r2l(cx)} ${r2l(boden - g * .045)})"/>`;
+  } else if (i === 1) {
+    o += stiel(g * .32) + blatt(boden - g * .3, .9, -1) + blatt(boden - g * .3, .9, 1);
+  } else if (i === 2) {
+    const h = g * .72;
+    o += stiel(h) + blatt(boden - g * .28, 1.1, -1) + blatt(boden - g * .45, 1, 1);
+    o += `<path d="M${r2l(cx)} ${r2l(boden - h - g * .2)}C${r2l(cx + g * .1)} ${r2l(boden - h - g * .1)} ${r2l(cx + g * .08)} ${r2l(boden - h + g * .02)} ${r2l(cx)} ${r2l(boden - h + g * .02)}C${r2l(cx - g * .08)} ${r2l(boden - h + g * .02)} ${r2l(cx - g * .1)} ${r2l(boden - h - g * .1)} ${r2l(cx)} ${r2l(boden - h - g * .2)}Z" fill="#f2a7bd" stroke="#c45d7c" stroke-width=".35"/>`;
+    o += `<path d="M${r2l(cx - g * .06)} ${r2l(boden - h + g * .01)}Q${r2l(cx)} ${r2l(boden - h - g * .08)} ${r2l(cx + g * .06)} ${r2l(boden - h + g * .01)}" fill="${BLATT}" stroke="${STIEL}" stroke-width=".3"/>`;
+  } else {
+    const h = g * .7, fy = boden - h - g * .08;
+    o += stiel(h) + blatt(boden - g * .26, 1.1, -1) + blatt(boden - g * .42, 1, 1);
+    for (let k = 0; k < 8; k++) { const w = k * Math.PI / 4, px = cx + Math.cos(w) * g * .12, py = fy + Math.sin(w) * g * .12; o += `<ellipse cx="${r2l(px)}" cy="${r2l(py)}" rx="${r2l(g * .085)}" ry="${r2l(g * .05)}" transform="rotate(${r2l(w * 180 / Math.PI)} ${r2l(px)} ${r2l(py)})" fill="#ffd34d" stroke="#d99a00" stroke-width=".3"/>`; }
+    o += S.kreis(cx, fy, g * .075, { fill: "#f08a24", farbe: "#c0661a", d: .3 });
+  }
+  return o;
+}
 baustein("selbst", {
-  name: "Selbsteinschätzung", kat: "text", ic: "M12 3a9 9 0 1 0 .01 0M9 10h.01M15 10h.01M8.5 14.5c2 2 5 2 7 0",
-  neu: () => ({ text: "So gut konnte ich das:", art: "smileys" }),
-  f: [{ t: "text", k: "text", l: "Text" }, { t: "wahl", k: "art", l: "Darstellung", o: [["smileys", "Smileys"], ["sterne", "Sterne"], ["ampel", "Ampel"]] }],
+  name: "Feedback", kat: "text", such: "selbsteinschätzung feedback rückmeldung growth mindset blume samen smileys ampel sterne", ic: "M12 21v-7M12 14c-3 0-4-2-4-4 2 0 4 1 4 4zM12 14c3 0 4-2 4-4-2 0-4 1-4 4zM12 10a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM7 21h10",
+  neu: () => ({ text: "So gut konnte ich das:", art: "blumen" }),
+  f: [{ t: "wahl", k: "art", l: "Darstellung", o: [["blumen", "Samen bis Blüte"], ["smileys", "Smileys"], ["sterne", "Sterne"], ["ampel", "Ampel"]] },
+    { t: "an", k: "saetze", l: "Sätze unter den Blumen", standard: true, wenn: d => (d.art || "smileys") === "blumen" }],
   render(d, c) {
+    const fz = c.size * PT;
+    if (d.art === "blumen") {
+      const t = satz(d.text || "", { w: c.w, size: c.size * .95, fam: c.fam, y0: 0 });
+      const zonen = [{ t: "text", k: "text", plain: true, einzeilig: true, x: 0, y: 0, w: c.w, h: Math.max(t.h, fz * 1.3), size: c.size * .95, lh: 1.45 }];
+      const g = Math.max(24, fz * 4.6), sw = Math.min(c.w / 4, g * 1.6), x0 = (c.w - sw * 4) / 2, y0 = t.h + 2, boden = y0 + g, cs = c.size * .7;
+      let svg = t.svg, y = boden;
+      BLUME_STUFEN.forEach(([name, satzT], i) => {
+        const cx = x0 + sw * i + sw / 2;
+        svg += blumeStufe(i, cx, boden, g);
+        // Ankreuzkreis unter der Pflanze, darunter klein der Satz
+        svg += S.kreis(cx, boden + 4, 1.8, { d: .35 });
+        if (d.saetze !== false) svg += txt(cx, boden + 8 + cs * PT * .4, satzT, { fam: c.fam, size: cs, anchor: "mitte", farbe: FARBE.grau });
+        void name;
+      });
+      y = boden + 6 + (d.saetze !== false ? cs * PT * 1.6 + 2 : 0);
+      return { h: y, svg, zonen };
+    }
     const h = 12, cy = h / 2;
     const s = satz(d.text || "", { w: c.w - 45, size: c.size * .95, fam: c.fam });
     let svg = `<g transform="translate(0 ${r2(cy - s.h / 2)})">${s.svg}</g>`, xx = Math.min(s.breite + 6, c.w - 40);
-    if (d.art === "smileys") ["gut", "mittel", "schlecht"].forEach((a, i) => { svg += smiley(xx + 5 + i * 12, cy, 4.5, a); });
+    const zonen = [{ t: "text", k: "text", plain: true, einzeilig: true, x: 0, y: cy - s.h / 2, w: Math.max(10, xx - 4), h: s.h, size: c.size * .95, lh: 1.45 }];
+    if (d.art === "smileys" || !d.art) ["gut", "mittel", "schlecht"].forEach((a, i) => { svg += smiley(xx + 5 + i * 12, cy, 4.5, a); });
     else if (d.art === "sterne") for (let i = 0; i < 3; i++) svg += stern(xx + 5 + i * 11, cy, 4.6, "none", FARBE.linie);
     else ["#e74c3c", "#f1c40f", "#2ecc71"].forEach((f, i) => { svg += S.kreis(xx + 5 + i * 11, cy, 4.2, { d: .35 }) + S.kreis(xx + 5 + i * 11, cy, 3, { farbe: f, d: .5 }); });
-    return { h, svg };
+    return { h, svg, zonen };
   },
 });
 

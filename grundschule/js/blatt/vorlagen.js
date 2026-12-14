@@ -42,7 +42,7 @@ AB.VORLAGEN = [
     { typ: "aufgabe", anw: "Was frisst der Igel?", loesung: "Käfer, Würmer und Schnecken", z: 2 },
     { typ: "aufgabe", anw: "Woraus baut der Igel sein Nest?", loesung: "aus Laub", z: 1 },
     { typ: "richtigfalsch", text: "Der Igel schläft im Winter. = r\nDer Igel frisst Äpfel. = f\nSein Herz schlägt im Winterschlaf schnell. = f" }] },
-  { name: "Lernzielkontrolle", kurz: "mit Punkten und Selbsteinschätzung", s: { kopf: { name: true, datum: true, klasse: true } }, bs: () => [
+  { name: "Lernzielkontrolle", kurz: "mit Punkten und Feedback", s: { kopf: { name: true, datum: true, klasse: true } }, bs: () => [
     { typ: "paeckchen", art: "pm100", n: 6, sp: 3, niveau: 1 },
     { typ: "zahlenmauer", stufen: 3, max: 100, n: 3, modus: "gemischt", niveau: 2 },
     { typ: "aufgabe", anw: "Lea hat 45 €. Sie kauft ein Buch für 18 €. Wie viel Geld hat sie noch?", loesung: "45 € − 18 € = 27 €. Sie hat noch 27 €.", z: 3, niveau: 3 },
