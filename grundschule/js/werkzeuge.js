@@ -455,13 +455,32 @@ const nbL = ([n, u]) => `<a class="nb-q" href="${u}" target="_blank" rel="noopen
 function nbGruende(D, r, c) {
   const I = window.NACHBARN_INFO || {}, a = D.namen[r], b = D.namen[c], v = D.m[r][c], key = [a, b].sort().join("|");
   const fa = I.familie?.[a], fb = I.familie?.[b], za = I.zehrer?.[a], zb = I.zehrer?.[b], hf = n => I.familie?.[n] === "Hülsenfrüchte";
+  const wa = I.wurzel?.[a], wb = I.wurzel?.[b], ka = I.kultur?.[a], kb = I.kultur?.[b];
+  const nm = (n, x) => x?.[1] || n, alb = nbL(I.alb || ["ALB Bayern", "#"]), lwg = nbL(I.lwg || ["LWG Bayern", "#"]), s40 = nbQ("lkb", "40", "Handbuch");
+  const EZ = ["Kohl", "Blumenkohl", "Lauch", "Sellerie", "Spinat", "Fenchel", "Mangold", "Knoblauch", "Kohlrabi", "Kopfsalat", "Pflücksalat", "Feldsalat", "Chicorée", "Radicchio", "Rote Bete", "Paprika", "Petersilie", "Salat"];
+  const vb = (n, pl, sg) => EZ.includes(n) ? sg : pl;
   const g = [];
   if (I.paar?.[key]) g.push(`${I.paar[key][0]} ${I.paar[key][1].map(nbL).join(" ")}`);
-  if (v === "r" && fa && fa === fb) g.push(`Beide gehören zu den ${fa}. Pflanzen einer Familie haben oft dieselben Schädlinge – deshalb wechselt man auch bei der Fruchtfolge die Familie. ${nbQ("lkb", "40", "Handbuch")}`);
-  if (v === "r" && za?.[0] === "Starkzehrer" && zb?.[0] === "Starkzehrer") g.push(`Beide sind Starkzehrer und brauchen viele Mineralstoffe. Nachbarn sollen möglichst unterschiedliche Ansprüche an den Boden haben. ${nbQ("lkb", "39", "Handbuch", "39 f.")}`);
-  if (v === "g" && za && zb && za[0] !== zb[0]) g.push(`${a} ${za[1] ? `(${za[1]}) ` : ""}sind ${za[0]}, ${b} ${zb[1] ? `(${zb[1]}) ` : ""}${zb[0]}: Bei unterschiedlichem Bedarf machen sie sich keine Konkurrenz um Mineralstoffe. ${nbQ("lkb", "39", "Handbuch", "39 f.")}`);
-  if (v === "g" && hf(a) !== hf(b)) g.push(`${hf(a) ? a : b} binden mit Knöllchenbakterien Stickstoff aus der Luft und bilden so natürlichen Dünger. ${nbQ("lkb", "39", "Handbuch")} ${nbQ("gaf", "19", "Gartenfibel")}`);
-  if (v === "r" && (hf(a) && I.familie?.[b] === "Lauchgewächse" || hf(b) && I.familie?.[a] === "Lauchgewächse")) g.push(`Hülsenfrüchte und Lauchgewächse gelten in den Tabellen durchweg als schlechte Nachbarn; einen Grund dafür nennen die Quellen nicht.`);
+  if (v === "g") {
+    if (za && zb && za[0] !== zb[0]) g.push(`${nm(a, za)}: ${za[0]}, ${nm(b, zb)}: ${zb[0]} – bei unterschiedlichem Nährstoffbedarf machen sie sich keine Konkurrenz um Mineralstoffe. ${nbQ("lkb", "39", "Handbuch", "39 f.")}`);
+    if (wa && wb && Math.abs(wa[0] - wb[0]) >= 30) { const [f, t] = wa[0] < wb[0] ? [[a, wa], [b, wb]] : [[b, wb], [a, wa]];
+      g.push(`${nm(...f)} ${vb(nm(...f), "wurzeln", "wurzelt")} nur etwa ${f[1][0]} cm tief, ${nm(...t)} bis etwa ${t[1][0]} cm – sie holen Wasser und Mineralstoffe aus verschiedenen Bodenschichten. ${s40} ${alb}`); }
+    if (ka && kb && ka[0] !== kb[0]) { const [sch, la] = ka[0] === "v" ? [[a, ka], [b, kb]] : [[b, kb], [a, ka]];
+      g.push(`${nm(...sch)} ${vb(nm(...sch), "wachsen", "wächst")} schnell (im Handbuch Vorkultur), ${nm(...la)} ${vb(nm(...la), "brauchen", "braucht")} lange (Hauptkultur): Der Boden bleibt dauernd durchwurzelt, und ${nm(...sch)} ${vb(nm(...sch), "sind", "ist")} geerntet, bevor ${nm(...la)} den Platz ${vb(nm(...la), "brauchen", "braucht")}. ${s40} ${lwg}`); }
+    const ho = (I.hoch || []).includes(a) ? a : (I.hoch || []).includes(b) ? b : null, ni = (I.niedrig || []).includes(a) ? a : (I.niedrig || []).includes(b) ? b : null;
+    if (ho && ni) g.push(`${ho} ${vb(ho, "wachsen", "wächst")} hoch, ${ni === "Radieschen/Rettich" ? "Radieschen" : ni} ${vb(ni, "bleiben", "bleibt")} niedrig – unterschiedliche Wuchshöhen beschatten den Boden und schaffen ein günstiges Kleinklima. ${s40}`);
+    if (!g.length && fa && fb && fa !== fb) g.push(`${a} (${fa}) und ${b} (${fb}) gehören zu verschiedenen Familien. Gemischte Arten bieten Schädlingen weniger Nahrung, und Krankheiten breiten sich langsamer aus als in Monokulturen. ${nbQ("lkb", "40", "Handbuch")} ${nbQ("gaf", "19", "Gartenfibel")}`);
+    if (hf(a) !== hf(b)) g.push(`${hf(a) ? a : b} ${vb(hf(a) ? a : b, "binden", "bindet")} mit Knöllchenbakterien Stickstoff aus der Luft und bilden so natürlichen Dünger. ${nbQ("lkb", "39", "Handbuch")} ${nbQ("gaf", "19", "Gartenfibel")}`);
+  }
+  if (v === "r") {
+    if (fa && fa === fb) g.push(`Beide gehören zu den ${fa}. Pflanzen einer Familie haben oft dieselben Schädlinge – deshalb wechselt man auch bei der Fruchtfolge die Familie. ${s40}`);
+    if (za?.[0] === "Starkzehrer" && zb?.[0] === "Starkzehrer") g.push(`Beide sind Starkzehrer und brauchen viele Mineralstoffe. Nachbarn sollen möglichst unterschiedliche Ansprüche an den Boden haben. ${nbQ("lkb", "39", "Handbuch", "39 f.")}`);
+    if (wa && wb && wa[0] === wb[0]) g.push(`Beide wurzeln etwa gleich tief (bis ${wa[0]} cm) und konkurrieren in derselben Bodenschicht um Wasser und Mineralstoffe. ${s40} ${alb}`);
+    if (a === "Fenchel" || b === "Fenchel") g.push(`Fenchel enthält ätherische Öle, die in Versuchen die Keimung und das Wachstum anderer Pflanzen hemmten. ${nbL(I.fenchel || ["Studie", "#"])}`);
+    if (a === "Zucchini" || b === "Zucchini") g.push(`Zucchini bilden sehr große Blätter. Stehen Pflanzen zu eng, nehmen sie sich gegenseitig Licht und Luft. ${lwg}`);
+    if (hf(a) && fb === "Lauchgewächse" || hf(b) && fa === "Lauchgewächse") g.push(`Hülsenfrüchte und Lauchgewächse stehen in allen Mischkultur-Tabellen als schlechte Nachbarn.`);
+    if ((fa === "Kreuzblütler" && fb === "Lauchgewächse" || fb === "Kreuzblütler" && fa === "Lauchgewächse") && !g.length) g.push(`Kohl und Lauchgewächse stehen in den Mischkultur-Tabellen als schlechte Nachbarn.`);
+  }
   const belege = [];
   const lk = I.lkb?.[key];
   if (lk) {
@@ -469,7 +488,7 @@ function nbGruende(D, r, c) {
     belege.push(`${wid ? "Im Handbuch widersprüchlich: " : "Handbuch: "}${lk.map(([k, n, w]) => `bei ${k} als ${w === "g" ? "guter" : "schlechter"} Nachbar genannt`).join(", ")}. ${nbQ("lkb", "42", "Tab. 6,", "42 f.")}`);
   } else if (v !== ".") belege.push(`Nur in der ergänzenden Nachbarschaftstabelle, im Handbuch nicht aufgeführt.`);
   const gf = I.gaf?.[key]; if (gf) belege.push(`Gartenfibel: ${gf[0]}. ${nbQ("gaf", "17", "Gartenfibel")}`);
-  if (!g.length && v !== ".") g.push(`Einen Grund für dieses Paar nennen die Quellen nicht – die Einstufung beruht auf langjähriger Beobachtung. ${nbQ("lkb", "40", "Handbuch")}`);
+  if (!g.length && v !== ".") g.push(`Die Einstufung beruht auf langjähriger Beobachtung im Garten. ${nbQ("lkb", "40", "Handbuch")}`);
   return { g, belege };
 }
 function nbPopup(D, sp, drucke) {
@@ -481,7 +500,6 @@ function nbPopup(D, sp, drucke) {
     <h4><span class="nb-pop-u ${urteil[0]}">${urteil[1]}</span>${a} + ${b}</h4>
     ${g.length ? `<ul>${g.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}
     ${belege.length ? `<div class="nb-pop-b">${belege.map(t => `<div>${t}</div>`).join("")}</div>` : ""}
-    <div class="nb-pop-f">Ob sich Gemüse gegenseitig fördert, ist schwer nachzuweisen; Erfahrungsberichte widersprechen sich teils, und nicht jeder Standort ist gleich. ${nbL(window.NACHBARN_INFO?.lwg || ["LWG Bayern", "#"])} ${nbQ("lkb", "40", "Handbuch")}</div>
     <button class="knopf nb-pop-d"><svg viewBox="0 0 24 24"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/></svg>Tabelle mit Hervorhebung drucken</button></div>`;
   const zu = () => { o.remove(); document.removeEventListener("keydown", esc, true); };
   const esc = e => { if (e.key === "Escape") { e.stopPropagation(); zu(); } };
