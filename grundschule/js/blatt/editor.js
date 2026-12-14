@@ -517,7 +517,7 @@ function auswahlFelder() {
     const m = sv.match(/data-teile-r="(\d+)" data-teile-s="(\d+)"/) || [0, 1, 1];
     const std = b.typ === "paeckchen" ? "spalte" : "teil";
     const o = [["aus", "Aus", "Ohne a), b), c)"], ["teil", +m[1] > 1 || +m[2] > 1 ? "Teil" : "An", "a), b), c) für jedes Teil"], ...(+m[1] > 1 ? [["reihe", "Reihe", "a), b), c) für jede Reihe"]] : []), ...(+m[2] > 1 ? [["spalte", "Spalte", "a), b), c) für jede Spalte"]] : [])];
-    hinten.push({ t: "wahl", k: "teileWahl", l: "Teilaufgaben", kompakt: true, reihe: true, o, akt: () => b.teile ? (b.teileArt || std) : "aus" });
+    vorne.unshift({ t: "wahl", k: "teileWahl", l: "Teilaufgaben", kompakt: true, reihe: true, o, akt: () => b.teile ? (b.teileArt || std) : "aus" });
   }
   // Bausteine mit Schreiblinien, aber ohne eigenes Lineatur-Feld: Feld ergänzen
   if (!def.f.some(f => f.t === "lin") && L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes(`data-lin="${b.id}"`)))) hinten.unshift({ t: "lin", k: "lin", l: "Lineatur" });
@@ -613,6 +613,10 @@ function lhVorschau() {
 
 /* Rechte Spalte: nur der gewählte Baustein */
 const DARST_T = new Set(["lin", "breite"]);
+/* Schalter, die die Aufgabe gliedern oder Hilfen geben – eigener Abschnitt unter „Inhalt“ */
+const HILF_AN = new Set(["bsp", "beispiel", "erste", "hilfe", "hilfen", "schema", "speicher", "start", "gitter", "wortspeicher", "frage"]);
+const HILF_K = new Set(["teileWahl", "nr", "frageText", "fz", "fa"]);
+const istHilfe = f => HILF_K.has(f.k) || (f.t === "an" && HILF_AN.has(f.k));
 let panelMehr = new Set(lsGet("abPanelMehr", []));
 function hinweiseVon(b) {
   const out = [], def = B[b.typ];
@@ -658,9 +662,12 @@ function panelZeigen() {
   if (!def) h = eigKopf(A.frei ? IC.bild : IC.ueberschrift, A.titel, A.frei ? "frei auf der Seite" : "oben auf dem Blatt") + `<div class="ab-eig-inhalt">${abschn("", felder(A.alle, d, "b"))}</div>`
     + (A.frei ? `<div class="ab-eig-fuss"><span></span><button class="ab-ik" data-a="freiweg" data-tip="Löschen (Entf)">${IC.muell}</button></div>` : "");
   else {
-    const aufg = A.alle.filter(f => f.t === "stufe" || f.k === "bsp");
+    // Reihenfolge im Panel: 1. Inhalt (was wird geübt, wie schwer, wie viel) – 2. Gliederung und Hilfen (Teilaufgaben,
+    // Beispiel, Vorgaben, Forscherfrage) – 3. Darstellung (Breite, Lineatur, Niveau, Lesehilfe)
+    const aufg = A.alle.filter(f => f.t === "stufe");
     const darst = A.alle.filter(f => DARST_T.has(f.t) || f.t === "anw" || f.k === "lhAus" || f.a === "freiMachen");
-    const inhalt = A.alle.filter(f => !aufg.includes(f) && !darst.includes(f) && f.t !== "wuerfel");
+    const hilf = A.alle.filter(f => !darst.includes(f) && istHilfe(f));
+    const inhalt = A.alle.filter(f => !aufg.includes(f) && !darst.includes(f) && !hilf.includes(f) && f.t !== "wuerfel");
     const vis = inhalt.filter(sicht), offen = panelMehr.has(d.typ);
     const viele = vis.length > 8, vorn = viele ? vis.slice(0, 6) : vis, hintenF = viele ? vis.slice(6) : [];
     const hw = hinweiseVon(d), abw = abweichungen(d), gr = Math.round((s.groesse || 15) * (d.fs || 1) * 2) / 2;
@@ -670,6 +677,7 @@ function panelZeigen() {
       + `<div class="ab-eig-inhalt">`
       + (hw.length ? `<div class="ab-hinweise">${hw.map(t => `<p>${IC.info}<span>${esc(t)}</span></p>`).join("")}</div>` : "")
       + abschn("Inhalt", felder(aufg, d, "b", "ba") + felder(vorn, d, "b", "bi") + (hintenF.length ? `<button class="ab-mehr-knopf ${offen ? "offen" : ""}" data-p="mehrFelder">${IC.pfeil}${offen ? "Weniger" : `Weitere Einstellungen <small>${hintenF.length}</small>`}</button>${offen ? felder(hintenF, d, "b", "bj") : ""}` : ""))
+      + (hilf.some(sicht) ? abschn("Gliederung und Hilfen", felder(hilf, d, "b", "bh")) : "")
       + abschn(`Darstellung${abw.length ? ' <i class="ab-punkt" data-tip="Weicht vom Blatt ab"></i>' : ""}`,
         (abw.length ? `<div class="ab-abw">${abw.map(([k, t, alle]) => `<div class="ab-abw-z"><span>${esc(t)}</span><button class="ab-ik klein" data-p="abw:zurueck:${k}" data-tip="Wieder wie das Blatt">${IC.leeren}</button>${alle ? `<button class="ab-abw-alle" data-p="abw:alle:${k}" data-tip="Für das ganze Blatt übernehmen">Fürs Blatt</button>` : ""}</div>`).join("")}</div>` : "")
         + felder(darst, d, "b", "bd"))
