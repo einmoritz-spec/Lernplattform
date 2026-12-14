@@ -88,7 +88,7 @@ baustein("textaufgabe", {
   f: [
     { t: "katwahl", k: "aufgabe", l: "Aufgabe", o: OPT },
     { t: "lang", k: "text", l: "Aufgabentext (leer = Original)", zeilen: 4 },
-    { t: "an", k: "frage", l: "Frage in neuer Zeile", standard: true },
+    { t: "wahl", k: "gliederung", l: "Zeilen", o: [["satz", "Jeder Satz in neuer Zeile"], ["frage", "Nur die Frage in neuer Zeile"], ["fliess", "Fließtext"]] },
     { t: "text", k: "nr", l: "Eigene Nummer (leer = automatisch)" },
     { t: "wahl", k: "rechnen", l: "Rechenfeld", o: RECHNEN },
     { t: "zahl", k: "hoehe", l: "Höhe Rechenfeld (mm, 0 = Vorlage)", min: 0, max: 120, step: 2, wenn: d => { const a = artVon(d, DATA().find(x => x[0] === d.aufgabe)); return a !== "keine" && (!istPfeil(a) || nebenAn(d)); } },
@@ -103,7 +103,7 @@ baustein("textaufgabe", {
   render(d, c) {
     const T = DATA().find(x => x[0] === d.aufgabe) || null, eigen = !T;
     const text0 = (d.text && d.text.trim()) || (T ? T[3] : "Hier steht deine Aufgabe …");
-    const text = d.frage !== false ? frageAbsetzen(text0) : text0;
+    const text = gliedere(d, text0);
     const size = c.size, fam = c.fam;
     const bildOk = T && T[7] && d.bild !== false;
     let bw = 0, bh = 0;
@@ -150,6 +150,15 @@ baustein("textaufgabe", {
 });
 const txtLabel = size => size * 1.5;
 /* Frage bzw. Arbeitsauftrag in eine eigene Zeile: Kinder finden sie so schneller (Lösungshilfe „Frage finden“) */
+/* jeder Satz in einer neuen Zeile (Sinnschritt-Gliederung, gut lesbar für Kinder) */
+function saetzeUntereinander(t) {
+  // Satzende: . ! ? vor einem Großbuchstaben/Zahl – nicht bei Abkürzungen (z. B., S.) und Ordnungszahlen (3. Mai)
+  return t.split("\n").map(a => a.replace(/([.!?]["“)]?) (?=[A-ZÄÖÜ„(\d])/g, (m, p, i) => {
+    const vor = a.slice(0, i + 1);
+    return /(^|[\s(])([A-Za-zÄÖÜäöü]|ca|bzw|usw|etc|Nr|Std|Min|vgl|Mio|Mrd|Tsd|evtl|Hbf)\.$/.test(vor) || /(^|\s)\d{1,2}\.$/.test(vor) ? m : p + "\n";
+  })).join("\n");
+}
+const gliedere = (d, t) => { const g = d.gliederung || (d.frage === false ? "fliess" : "satz"); return g === "satz" ? saetzeUntereinander(t) : g === "frage" ? frageAbsetzen(t) : t; };
 function frageAbsetzen(t) {
   // Frage (…?) oder, wenn es keine gibt, der Arbeitsauftrag (Berechne …, Gib … an)
   let q = t.indexOf("?");
@@ -173,7 +182,7 @@ function pfeilOpt(d, T, art, c) {
 AB.B.textaufgabe.word = async (d, c, W) => {
   const T = DATA().find(x => x[0] === d.aufgabe) || null;
   const text0 = (d.text && d.text.trim()) || (T ? T[3] : "Hier steht deine Aufgabe …");
-  const text = d.frage !== false ? frageAbsetzen(text0) : text0;
+  const text = gliedere(d, text0);
   const bildOk = T && T[7] && d.bild !== false;
   const out = [];
   let bw = 0, bh = 0;
