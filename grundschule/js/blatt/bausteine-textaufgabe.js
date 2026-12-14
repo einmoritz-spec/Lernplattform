@@ -203,6 +203,8 @@ const KS = 5;
 function rechenweg(zeilen, w, verfuegbar, fam) {
   const cols = Math.floor((w + .01) / KS), F = FARBE.loes, fs = 12.5;
   const zeichen = (ch, col, row) => ch === " " ? "" : txt(col * KS + KS / 2, row * KS + KS * .76, ch, { fam, size: fs, farbe: F, anchor: "mitte", ohneTx: true });
+  // Komma ohne eigenes Kästchen: auf der Linie zwischen zwei Ziffern (an der Kästchengrenze)
+  const komma = (col, row) => txt(col * KS, row * KS + KS * .9, ",", { fam, size: fs, farbe: F, anchor: "mitte", ohneTx: true });
   const zahl = t => parseFloat(String(t).replace(/\s/g, "").replace(",", "."));
   // Blöcke bilden: { breite (Kästchen), zeilen, zeichne(c0, r0) }
   const bloecke = zeilen.map(z => {
@@ -219,13 +221,13 @@ function rechenweg(zeilen, w, verfuegbar, fam) {
       let r = ns.map(zahl); r = op === "+" ? r.reduce((a, b) => a + b) : r.slice(1).reduce((a, b) => a - b, r[0]);
       const erg = r.toFixed(dez).replace(".", ",");
       const alle = [...ns, erg], ganz = Math.max(...alle.map(n => n.split(",")[0].length));
-      const breite = 1 + ganz + (dez ? 1 + dez : 0) + 1;
+      const breite = 1 + ganz + dez + 1;
       return { art: "schriftlich", breite, zeilen: ns.length + 1, abstand: true, zeichne: (c0, r0) => {
         let o = "";
         alle.forEach((n, i) => {
           const [g, d0 = ""] = n.split(","), start = c0 + 1 + ganz - g.length;
           [...g].forEach((ch, j) => { o += zeichen(ch, start + j, r0 + i); });
-          if (dez && (d0 || i === alle.length - 1)) { o += zeichen(",", c0 + 1 + ganz, r0 + i); [...d0].forEach((ch, j) => { o += zeichen(ch, c0 + 2 + ganz + j, r0 + i); }); }
+          if (dez && d0) { o += komma(c0 + 1 + ganz, r0 + i); [...d0].forEach((ch, j) => { o += zeichen(ch, c0 + 1 + ganz + j, r0 + i); }); }
           if (i === ns.length - 1) o += zeichen(op === "-" ? "−" : "+", c0, r0 + i);
         });
         const yl = (r0 + ns.length) * KS;
@@ -235,23 +237,24 @@ function rechenweg(zeilen, w, verfuegbar, fam) {
     }
     // Kästchenschrift ohne Lücken: Zahl, Rechenzeichen und Einheit direkt nebeneinander (nur „R“ für Rest bekommt Abstand)
     const t = z.replace(/^Ü:\s*/, "Ü:\u0002").replace(/ R /g, "\u0001").replace(/\s+/g, "").replace(/\u0001/g, " R ").replace(/\u0002/g, " ").replace(/-/g, "−");
-    const b = { art: "zeile", breite: t.length, zeilen: 1, t, zeichne: (c0, r0) => [...b.t].map((ch, j) => zeichen(ch, c0 + j, r0)).join("") };
+    const b = { art: "zeile", breite: t.replace(/,(?=\d)/g, "").length, zeilen: 1, t, zeichne: (c0, r0) => {
+      let o = "", col = c0;
+      [...b.t].forEach((ch, j) => { if (ch === "," && /\d/.test(b.t[j - 1] || "") && /\d/.test(b.t[j + 1] || "")) o += komma(col, r0); else { o += zeichen(ch, col, r0); col++; } });
+      return o;
+    } };
     return b;
   });
-  // anordnen wie im Heft: oben eine Zeile und links eine Spalte frei; Rechenzeilen untereinander,
-  // schriftliche Rechnungen rechts daneben, solange der Platz reicht – das spart Höhe
+  // anordnen wie im Heft, in der Reihenfolge des Lösungswegs: oben eine Zeile und links eine Spalte frei;
+  // Rechenzeilen untereinander, schriftliche Rechnungen darunter (mehrere nebeneinander, wenn Platz ist), dann weiter darunter
   const pos = [], frei = cols - 1;
-  let regal = null, r = 1, max = 1;
-  bloecke.forEach((b, i) => {
-    const vorher = bloecke[i - 1], art = b.art;
-    if (regal && art === "zeile" && regal.nurZeilen) { pos.push([1, regal.top + regal.h]); regal.h += 1; regal.x = Math.max(regal.x, 1 + b.breite); }
-    else if (regal && art === "schriftlich" && regal.x + 2 + b.breite <= frei) { pos.push([regal.x + 2, regal.top]); regal.x += 2 + b.breite; regal.h = Math.max(regal.h, b.zeilen); regal.nurZeilen = false; }
+  let regal = null, max = 1;
+  bloecke.forEach(b => {
+    if (regal && b.art === "zeile" && regal.art === "zeile") { pos.push([1, regal.top + regal.h]); regal.h += 1; }
+    else if (regal && b.art === "schriftlich" && regal.art === "schriftlich" && regal.x + 2 + b.breite <= frei) { pos.push([regal.x + 2, regal.top]); regal.x += 2 + b.breite; regal.h = Math.max(regal.h, b.zeilen); }
     else {
-      const top = regal ? regal.top + regal.h + (b.abstand || vorher?.abstand || !regal.nurZeilen ? 1 : 0) : 1;
-      // schriftliche Rechnung, die rechts nicht mehr passt: direkt unter die vorige schriftliche Rechnung (gleiche Spalte)
-      const x0 = art === "schriftlich" && vorher?.art === "schriftlich" ? pos[i - 1][0] : 1;
-      regal = { top, h: b.zeilen, x: x0 + b.breite, nurZeilen: art === "zeile" };
-      pos.push([x0, top]);
+      const top = regal ? regal.top + regal.h + 1 : 1;
+      regal = { art: b.art, top, h: b.zeilen, x: 1 + b.breite };
+      pos.push([1, top]);
     }
     max = Math.max(max, regal.top + regal.h);
   });
