@@ -118,11 +118,11 @@ baustein("textaufgabe", {
     const kopf = (bw, bh) => {
       const umfluss = bw ? { h: bh + 1, w: c.w - tx0 - bw - 5 } : null;
       let svg = "", yy = 0;
-      if (info) { const s = satz(infoT, { w: tw, umfluss, size, fam, align: "links", x0: tx0, y0: 0 }); svg += s.svg; yy = s.h + (frage ? 2.5 : 0); }
+      if (info) { const s = knapp(sz => satz(infoT, { w: tw, umfluss, size: sz, fam, align: "links", x0: tx0, y0: 0 }), size); svg += s.svg; yy = s.h + (frage ? 2.5 : 0); }
       if (frage) {
         // Frage hervorgehoben: heller Kasten, fett
         const pad = 1.6, neben = bw && yy < bh - .5, wq = (neben ? c.w - bw - 5 : c.w) - tx0;
-        const f = satz([{ t: frage, b: true }], { w: wq - 2 * pad, size, fam, align: "links", x0: tx0 + pad, y0: yy + pad });
+        const f = knapp(sz => satz([{ t: frage, b: true }], { w: wq - 2 * pad, size: sz, fam, align: "links", x0: tx0 + pad, y0: yy + pad }), size);
         const hq = f.h + 2 * pad;
         svg += S.rect(tx0 - pad, yy, wq + 2 * pad, hq, { fill: "#eef3f9", farbe: "none", rx: 2 }) + f.svg; yy += hq;
       }
@@ -149,7 +149,11 @@ baustein("textaufgabe", {
       const h = d.hoehe > 0 ? d.hoehe : (T ? T[5] : 30);
       svg += txt(0, y + size * .38, istPfeil(art) ? "Pfeilbild:" : "Rechnung:", { fam, size: size * .9 });
       y += size * .5 + 1.5;
-      if (art === "karo") { const k = S.rechenKaro(0, y, wF, h); svg += k.svg; y += k.h + 3; }
+      if (art === "karo") {
+        // Lösungsblatt: Rechenweg in die Kästchen (bei Bedarf in zwei Spalten, notfalls mehr Zeilen)
+        const rw = c.loes && AB.TA_RECHNUNG?.[d.aufgabe] ? rechenweg(AB.TA_RECHNUNG[d.aufgabe], wF, Math.max(1, Math.round(h / 5)), fam) : null;
+        const k = S.rechenKaro(0, y, wF, rw ? Math.max(h, rw.zeilen * 5) : h); svg += k.svg + (rw ? S.g(0, y, rw.svg) : ""); y += k.h + 3;
+      }
       else if (art === "linien") { const la = antwortLin(c, d), Lr = lineatur(la, wF, Math.max(1, Math.round(h / AB.LINEATUR[la].raster)), { ohneHaus: true }); svg += S.g(0, y, Lr.svg); y += Lr.h + 3; }
       else {
         const pb = pfeilbild(art, wF, pfeilOpt(d, T, art, c));
@@ -164,7 +168,9 @@ baustein("textaufgabe", {
     if (d.antwort !== false) {
       // Antwortsatz auf der Lineatur des Blatts (Schreibhaus, Bänder) – zum richtigen Schreiben; bei Karo-Blättern Lineatur 4
       const art = antwortLin(c, d), lw = txtBreite("Antwort:", { fam, size: size * .9 }) + 3;
-      const Lz = lineatur(art, c.w - lw, Math.max(1, Math.min(6, +d.az || 2)), { ohneHaus: true });
+      // im Lösungsblatt so viele Zeilen, wie der Antwortsatz braucht
+      const azL = c.loes && T && T[6] ? AB.umbrechen(T[6], c.w - lw - 3, { fam, size: Math.min(size, AB.lineaturGroesse ? AB.lineaturGroesse(art, fam, size) : size) }).length : 0;
+      const Lz = lineatur(art, c.w - lw, Math.max(1, Math.min(6, Math.max(+d.az || 2, azL))), { ohneHaus: true });
       svg += txt(0, y + Lz.grund[0], "Antwort:", { fam, size: size * .9 });
       svg += S.g(lw, y, Lz.svg + (c.loes && T && T[6] ? AB.loesAufLinien(T[6], Lz, art, { ...c, w: c.w - lw }) : ""));
       y += Lz.h + 2;
@@ -183,6 +189,65 @@ function saetzeUntereinander(t) {
   })).join("\n");
 }
 const gliedere = (d, t) => { const g = d.gliederung || (d.frage === false ? "fliess" : "satz"); return g === "satz" ? saetzeUntereinander(t) : g === "frage" ? frageAbsetzen(t) : t; };
+/* Schrift minimal verkleinern (bis 90 %), wenn der Text dadurch eine Zeile weniger braucht – z. B. Frage in einer Zeile */
+function knapp(setze, size) {
+  const probe = sz => AB.txPause ? AB.txPause(() => setze(sz)) : setze(sz);
+  const n = probe(size).zeilen.length;
+  if (n >= 2) for (const f of [.96, .93, .9]) if (probe(size * f).zeilen.length < n) return setze(size * f);
+  return setze(size);
+}
+/* Rechenweg in Kästchenschrift: ein Zeichen je 5-mm-Kästchen, schriftliche Rechnungen untereinander (Ergebnis berechnet) */
+const KS = 5;
+function rechenweg(zeilen, w, verfuegbar, fam) {
+  const cols = Math.floor((w + .01) / KS), F = FARBE.loes, fs = 12.5;
+  const zeichen = (ch, col, row) => ch === " " ? "" : txt(col * KS + KS / 2, row * KS + KS * .76, ch, { fam, size: fs, farbe: F, anchor: "mitte", ohneTx: true });
+  const zahl = t => parseFloat(String(t).replace(/\s/g, "").replace(",", "."));
+  // Blöcke bilden: { breite (Kästchen), zeilen, zeichne(c0, r0) }
+  const bloecke = zeilen.map(z => {
+    if (/^T:/.test(z)) {
+      const t = z.slice(2).trim(), o = { w: (cols - 2) * KS, size: 9.5, fam, farbe: F, lh: 1.45 }, sz = satz(t, o);
+      const n = sz.zeilen.length;
+      return { breite: cols - 1, zeilen: n, abstand: true, zeichne: (c0, r0) => S.g(c0 * KS + KS * .2, r0 * KS + (KS - sz.LH) / 2, satz(t, { ...o, x0: 0, y0: 0, lh: KS / (9.5 * .3528) }).svg) };
+    }
+    if (/^[+-] /.test(z)) {
+      const op = z[0], ns = z.slice(2).split("|").map(x => x.trim().replace(/\s/g, ""));
+      const dez = Math.max(...ns.map(n => (n.split(",")[1] || "").length));
+      let r = ns.map(zahl); r = op === "+" ? r.reduce((a, b) => a + b) : r.slice(1).reduce((a, b) => a - b, r[0]);
+      const erg = r.toFixed(dez).replace(".", ",");
+      const alle = [...ns, erg], ganz = Math.max(...alle.map(n => n.split(",")[0].length));
+      const breite = 1 + ganz + (dez ? 1 + dez : 0) + 1;
+      return { breite, zeilen: ns.length + 1, abstand: true, zeichne: (c0, r0) => {
+        let o = "";
+        alle.forEach((n, i) => {
+          const [g, d0 = ""] = n.split(","), start = c0 + 1 + ganz - g.length;
+          [...g].forEach((ch, j) => { o += zeichen(ch, start + j, r0 + i); });
+          if (dez && (d0 || i === alle.length - 1)) { o += zeichen(",", c0 + 1 + ganz, r0 + i); [...d0].forEach((ch, j) => { o += zeichen(ch, c0 + 2 + ganz + j, r0 + i); }); }
+          if (i === ns.length - 1) o += zeichen(op === "-" ? "−" : "+", c0, r0 + i);
+        });
+        const yl = (r0 + ns.length) * KS;
+        o += S.linie(c0 * KS + .5, yl, (c0 + breite - 1) * KS - .3, yl, { farbe: F, d: .45 });
+        return o;
+      } };
+    }
+    const t = z.replace(/(\d) (?=\d{3}(?!\d))/g, "$1").replace(/\s+/g, " ").replace(/-/g, "−");
+    return { breite: t.length + 1, zeilen: 1, zeichne: (c0, r0) => [...t].map((ch, j) => zeichen(ch, c0 + j, r0)).join("") };
+  });
+  // anordnen: einspaltig; reicht der Platz nicht, zweispaltig (wenn die Blöcke in eine halbe Breite passen)
+  const lauf = (spalten) => {
+    const sb = Math.floor(cols / spalten), pos = []; let sp = 0, r = 0, max = 0;
+    const hoehe = bloecke.reduce((a, b) => a + b.zeilen + (b.vor || 0), 0), ziel = Math.ceil(hoehe / spalten);
+    bloecke.forEach((b, i) => { b.vor = i > 0 && (b.abstand || bloecke[i - 1].abstand) ? 1 : 0; });
+    for (const b of bloecke) {
+      if (r > 0) r += b.vor;
+      if (spalten > 1 && sp < spalten - 1 && r > 0 && r + b.zeilen > Math.max(ziel, verfuegbar)) { sp++; r = 0; }
+      pos.push([sp * sb + 1, r]); r += b.zeilen; max = Math.max(max, r);
+    }
+    return { pos, max, passt: bloecke.every(b => b.breite <= sb - 1) };
+  };
+  let L = lauf(1);
+  if (L.max > verfuegbar) { const L2 = lauf(2); if (L2.passt && L2.max < L.max) L = L2; }
+  return { svg: bloecke.map((b, i) => b.zeichne(L.pos[i][0], L.pos[i][1])).join(""), zeilen: L.max };
+}
 /* Text in Informationen und Frage/Auftrag teilen */
 function infoFrage(t) {
   const a = frageAbsetzen(t), i = a.indexOf("\n");
