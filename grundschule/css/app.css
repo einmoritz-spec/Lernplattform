@@ -696,3 +696,23 @@ figure.pr-abb figcaption{font-size:12.5px;color:var(--grau);margin-top:5px;line-
 
 
 .lit-reihe{margin:18px 0 2px;font-size:13px;color:var(--grau);font-weight:600}
+/* Steckbrief-Karten (Fibeln): zugeklappt klein im Raster, aufgeklappt über die ganze Zeile */
+.steck-gruppe{margin:18px 0 8px;font-size:14px;color:var(--grau);font-weight:600;letter-spacing:.02em}
+.steck-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:6px 0 16px;align-items:start}
+.steckbrief{background:var(--karte);border-radius:12px;box-shadow:var(--schatten);border-top:3px solid var(--akzent);overflow:hidden}
+.steckbrief>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:8px 10px;min-height:56px}
+.steckbrief>summary::-webkit-details-marker{display:none}
+.steckbrief>summary b{font-size:15px;line-height:1.25;flex:1;min-width:0}
+.steckbrief>summary:hover{background:var(--akzent-hell)}
+.steck-klein{width:48px;height:48px;object-fit:contain;flex:none;background:var(--akzent-hell);border-radius:8px}
+.steckbrief[open]{grid-column:1/-1}
+.steckbrief[open]>summary .steck-klein{display:none}
+.steck-inhalt{display:flex;gap:20px;align-items:flex-start;padding:4px 16px 16px;font-size:15px;line-height:1.55}
+.steck-bild{max-width:240px;max-height:300px;object-fit:contain;flex:none}
+.steckbrief:not([open]) .steck-inhalt{display:none}
+.steck-text{flex:1;min-width:0}
+.steck-text dl{display:grid;grid-template-columns:max-content 1fr;gap:3px 14px;margin:0 0 8px}
+.steck-text dt{color:var(--grau);font-size:13px;padding-top:2px}
+.steck-text dd{margin:0}
+.steck-text p{margin:6px 0 0}
+@media (max-width:640px){.steck-raster{grid-template-columns:repeat(2,1fr)}.steck-inhalt{flex-direction:column}.steck-bild{max-width:100%;max-height:220px;align-self:center}}
