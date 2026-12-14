@@ -661,6 +661,8 @@ const SYM = {
   spielen: ["Spielen", RR(4, 4, 16, 16, 3) + "M8.5 8.5h.01M12 12h.01M15.5 15.5h.01M15.5 8.5h.01M8.5 15.5h.01", 24, "Spielt zusammen."],
   zeit: ["Zeit", KR(12, 13.5, 7.5) + "M12 9.5v4l2.6 1.8M10 2.5h4M12 2.5v3.5", 24, "Achte auf die Zeit."],
   pruefen: ["Kontrollieren", KR(12, 12, 9) + "M8 12.4l2.8 2.8L16.3 9.6", 24, "Kontrolliere dein Ergebnis."],
+  puzzle: ["Puzzle", "M2.5 7.5h4.6a2.7 2.7 0 1 1 5.4 0h4.6v4.6a2.7 2.7 0 1 1 0 5.4v4.6h-4.6a2.7 2.7 0 1 0-5.4 0H2.5v-4.6a2.7 2.7 0 1 0 0-5.4z", 24, "Lege das Puzzle zusammen."],
+  idee: ["Idee", "M9.4 18v-1c0-1.3-.6-2.3-1.5-3.2A5.4 5.4 0 0 1 12 4.8a5.4 5.4 0 0 1 4.1 9c-.9.9-1.5 1.9-1.5 3.2v1zM9.8 20.6h4.4M10.9 23h2.2M12 .8v1.6M4.4 4l1.1 1.1M19.6 4l-1.1 1.1M2.2 10.6h1.6M20.2 10.6h1.6", 24, "Hier ist eine Idee."],
   digital: ["Tablet", RR(5, 2.5, 14, 19, 2) + "M10.5 18.5h3", 24, "Arbeite am Tablet oder Computer."],
 };
 function symbol(name, xx, y, g = 6, farbe = FARBE.linie) {
@@ -904,13 +906,14 @@ function teilBeschriften(r) {
     const sw = syms[i] || teilSymAn(TX?.b) ? SYM_W + (mitBuchst ? .4 : 0) : 0, ges = tw + (syms[i] ? sw : 0);
     // Beschriftung bleibt mit etwas Abstand links oben am Teil; die Oberkante nie über dem Teil (sonst ragt sie in die Aufgabenstellung)
     const base = drin ? drin.y + drin.h * .78 : oben + fs * PT * .82, x = Math.max(f.x, links - ges - 1.6);
-    const sx = x + (mitBuchst ? tw + .4 : 0), sy = base - fs * PT * .72 - (SYM_W - fs * PT * .72) / 2;
+    // Symbol steht vor dem Buchstaben: [Symbol] a)
+    const sx = x, sy = base - fs * PT * .72 - (SYM_W - fs * PT * .72) / 2, bx = x + (syms[i] ? sw : 0);
     slots += `<desc data-tslot="${i}" data-x="${r2(sx)}" data-y="${r2(sy)}"></desc>`;
     if (!ges) continue;
     // passt die Beschriftung nicht sauber daneben, lieber gar keine (das Design darf nicht leiden)
     const lb = { x: x - .2, y: Math.min(base - fs * PT * .78, sy), w: ges + .4, h: Math.max(fs * PT * .95, syms[i] ? SYM_W : 0) };
     if (formen.some(b => b.x < lb.x + lb.w && b.x + b.w > lb.x && b.y < lb.y + lb.h && b.y + b.h > lb.y && !(b.w > f.w * .9 && b.h > f.h * .9))) { stoert = true; break; }
-    if (mitBuchst) sv += txt(x, base, teilName(i), { fam: bs(), size: fs, b: true, ohneTx: true });
+    if (mitBuchst) sv += txt(bx, base, teilName(i), { fam: bs(), size: fs, b: true, ohneTx: true });
     if (syms[i]) sv += symbol(syms[i], sx, sy, SYM_W);
   }
   return stoert ? { ...r, svg: r.svg + marke + `<desc data-teile-nein="1"></desc>` } : { ...r, svg: r.svg + sv + marke + slots };

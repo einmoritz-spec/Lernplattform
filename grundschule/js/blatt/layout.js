@@ -72,9 +72,10 @@ function anweisung(b, c, nr) {
   const d = c.size * PT, r = d * .56;
   let xx = 0, svg = "";
   let nrZone = null;
-  if (nr) { const n = nummer(nr, c, d); svg += n.svg; xx = n.w; nrZone = { t: "nr", x: -.5, y: 0, w: n.w - 1, h: d * 1.25 }; }
+  // Symbole stehen vor der Nummer: [Symbol] 1) Aufgabe
   for (const sy of b.sym || []) { svg += symbol(sy, xx, d * .62 - d * .55, d * 1.1); xx += d * 1.1 + 1.6; }
-  if ((b.sym || []).length) xx += .6;
+  if ((b.sym || []).length && !nr) xx += .6;
+  if (nr) { const n = nummer(nr, c, d); svg += xx ? `<g transform="translate(${xx.toFixed(2)} 0)">${n.svg}</g>` : n.svg; nrZone = { t: "nr", x: xx - .5, y: 0, w: n.w - 1, h: d * 1.25 }; xx += n.w; }
   const sternW = b.niveau ? b.niveau * d * .62 + 2 : 0;
   const t = satz(text, { w: c.w - xx - sternW, size: c.size, fam: c.fam, lh: 1.3, x0: xx });
   svg += t.svg;
