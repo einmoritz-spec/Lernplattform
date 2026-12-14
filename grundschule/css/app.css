@@ -754,3 +754,8 @@ figure.pr-abb figcaption{font-size:12.5px;color:var(--grau);margin-top:5px;line-
 .quellen-oben{float:right;margin:-4px 0 4px 12px;font-size:15px}
 .quellen-oben .quelle{margin-left:6px}
 h4 .quelle+.quelle{margin-left:5px}
+/* viele Bilder (z. B. Artengalerien): kleinere Kacheln, ruhiges Raster */
+.bilder:has(>figure.bild:nth-of-type(9)){display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.bilder:has(>figure.bild:nth-of-type(9)) figure.bild{max-width:none;padding:8px}
+.bilder:has(>figure.bild:nth-of-type(9)) figure.bild img{height:110px;max-height:110px}
+.bilder:has(>figure.bild:nth-of-type(9)) figcaption{margin-top:4px;font-size:12px}
