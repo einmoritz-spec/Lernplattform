@@ -589,7 +589,7 @@ const SYM = {
   sprechen: ["Sprechen", "M5 4.5h14a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-7.5L7 20.5V17H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2zM8 10.8h.01M12 10.8h.01M16 10.8h.01", 24, "Erzähle oder sprecht darüber."],
   fragen: ["Fragen", KR(12, 12, 9) + "M9.3 9.4a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.3-2.7 4.1M12 17.6h.01", 24, "Stelle Fragen oder finde Antworten."],
   denkblase: ["Denkblase", "M8 15.6C5.6 15.6 3.8 14 3.8 12c0-1.7 1.3-3.1 3-3.5.4-2.6 2.6-4.5 5.3-4.5 2.1 0 3.9 1.1 4.8 2.8 2.5.1 4.4 2 4.4 4.4 0 2.5-2 4.4-4.5 4.4zM4.75 19.4a1.75 1.75 0 1 0 3.5 0a1.75 1.75 0 1 0-3.5 0M3.3 22.3h.01", 24, "Überlege im Kopf, bevor du schreibst."],
-  denken: ["Nachdenken", "M9.5 17v-1c0-1.3-.6-2.2-1.6-3.2A5.5 5.5 0 1 1 16.1 12.8c-1 1-1.6 1.9-1.6 3.2v1zM9.5 20.2h5M11 22.8h2M12 .9V2M3.6 4.5l.9.9M20.4 4.5l-.9.9", 24, "Denke nach, erkläre oder begründe."],
+  denken: ["Nachdenken", "M9.2 17v-.9c0-1.2-.5-2.1-1.4-3A5.6 5.6 0 0 1 12 3.5a5.6 5.6 0 0 1 4.2 9.6c-.9.9-1.4 1.8-1.4 3v.9zM9.6 20h4.8M10.8 22.6h2.4M10.4 11.6 12 13.4l1.6-1.8M12 13.4V17", 24, "Denke nach, erkläre oder begründe."],
   merken: ["Merken", "M7 3.5h10a1 1 0 0 1 1 1V21l-6-4-6 4V4.5a1 1 0 0 1 1-1z", 24, "Merke dir das."],
   // Bearbeiten auf dem Blatt
   ankreuzen: ["Ankreuzen", RR(4, 4, 16, 16, 2.5) + "M8.5 8.5l7 7M15.5 8.5l-7 7", 24, "Kreuze an."],
