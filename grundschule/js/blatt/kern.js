@@ -775,7 +775,7 @@ function buchstabenTabelle(c, n, o) {
 const B = {};
 const KAT = [
   ["text", "Text und Gestaltung"], ["schreiben", "Schreiben"], ["mathe", "Mathematik"], ["deutsch", "Deutsch"], ["sache", "Sachunterricht"],
-  ["quiz", "Rätsel und Quiz"], ["bewertung", "Bewertung und Checklisten"], ["material", "Materialblätter (Praxis Grundschule)"], ["portal", "Aus dem Portal"],
+  ["quiz", "Rätsel und Quiz"], ["bewertung", "Bewertung und Checklisten"], ["material", "Materialblätter"], ["portal", "Aus dem Portal"],
 ];
 /* Anzahl-Felder: Bausteine mit einer Aufgabenliste (items) sind nicht auf wenige Aufgaben begrenzt.
    Gibt der Generator weniger her (kleiner Vorrat), springt die Anzahl auf das echte Maximum zurück. */
