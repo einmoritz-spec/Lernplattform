@@ -286,7 +286,7 @@ async function zeigeThema(fach, id) {
     box.replaceWith(karten);
   });
   $$('.abschnitt[data-key="versuche"] .versuch').forEach(k => {
-    const ref = k.querySelector('.quelle[data-buch^="lkbm|"]')?.dataset.buch.split("|")[1];
+    const ref = [...k.querySelectorAll(".quelle[data-buch]")].map(q => q.dataset.buch.split("|")).find(([id, r]) => (id === "lkbm" || r.includes(":")) && Z.mat?.[r])?.[1];
     if (!ref || !Z.mat?.[ref]) return;
     const b = document.createElement("button"); b.className = "mat-blatt"; b.dataset.matblatt = ref;
     b.innerHTML = ICON.blatt + "Original öffnen"; b.dataset.tip = "Originalseite als Pop-up, PDF speichern";
@@ -653,9 +653,10 @@ const buchFinde = id => (Z.lit || []).find(b => b.id === id);
 function buchSeite(b, ref) { const n = b.material?.[ref] ?? ((parseInt(ref, 10) || 1) + (b.versatz || 0)); return Math.max(1, n); }
 async function buchOeffne(id, ref) {
   const b = buchFinde(id); if (!b) return;
-  if (id === "lkbm" && Z.mat?.[ref]) { matBlatt(ref); return; }
+  if ((id === "lkbm" || ref.includes(":")) && Z.mat?.[ref]) { matBlatt(ref); return; }
   const datei = await pdfHole("buch", id);
   if (datei) { window.open(URL.createObjectURL(datei) + "#page=" + buchSeite(b, ref), "_blank"); return; }
+  if (b.pdf) { window.open(b.pdf + "#page=" + buchSeite(b, ref), "_blank"); return; }
   if (b.drive) { window.open(`https://drive.google.com/file/d/${b.drive}/view`, "_blank", "noopener"); return; }
   infoAuf(); $("#infoInhalt").querySelector("#literatur")?.scrollIntoView();
 }
@@ -683,8 +684,13 @@ function matBlatt(ref) {
 function literaturHtml() {
   const l = (Z.lit || []);
   if (!l.length) return "";
-  return `<h3 id="literatur">Literatur</h3>` + l.map(b => `<div class="lit"><div><b>${esc(b.titel)}</b><small>${esc(b.autoren)} · ${esc(b.verlag)} ${esc(b.jahr)}${b.isbn ? " · ISBN " + esc(b.isbn) : ""}</small></div>
-    <button class="knopf" data-litpdf="${b.id}">Buch hinterlegen</button></div>`).join("");
+  const zeile = b => b.pdf
+    ? `<div class="lit"><div><b>${esc(b.titel)}</b><small>${esc(b.verlag)}${b.jahr ? " " + esc(b.jahr) : ""}</small></div><a class="knopf" href="${esc(b.pdf)}" target="_blank" rel="noopener">Öffnen</a></div>`
+    : `<div class="lit"><div><b>${esc(b.titel)}</b><small>${esc(b.autoren)} · ${esc(b.verlag)} ${esc(b.jahr)}${b.isbn ? " · ISBN " + esc(b.isbn) : ""}</small></div>
+    <button class="knopf" data-litpdf="${b.id}">Buch hinterlegen</button></div>`;
+  const bm = l.filter(b => b.reihe === "bmleh");
+  return `<h3 id="literatur">Literatur</h3>` + l.filter(b => b.reihe !== "bmleh").map(zeile).join("")
+    + (bm.length ? `<h4 class="lit-reihe">Broschüren des Bundeslandwirtschaftsministeriums</h4>` + bm.map(zeile).join("") : "");
 }
 function literaturBinden() {
   $$("#infoInhalt [data-litpdf]").forEach(k => {

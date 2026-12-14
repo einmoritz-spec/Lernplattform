@@ -308,5 +308,17 @@
  "4.5": {
   "titel": "Vögel auf Futtersuche",
   "bild": "bilder/material/lkbm-4.5.png"
+ },
+ "wkk:1": {
+  "titel": "Klammerkarten: Bäume, Tiere und Pflanzen im Wald",
+  "bild": "bilder/material/wkk-1-1.webp",
+  "bilder": [
+   "bilder/material/wkk-1-1.webp",
+   "bilder/material/wkk-1-2.webp",
+   "bilder/material/wkk-1-3.webp",
+   "bilder/material/wkk-1-4.webp",
+   "bilder/material/wkk-1-5.webp",
+   "bilder/material/wkk-1-6.webp"
+  ]
  }
 }
