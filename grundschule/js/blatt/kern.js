@@ -495,6 +495,8 @@ function linStd(art) { const l = LIN_STD[art]; if (!l) return null; if (l.sys) {
 /* Schreibhaus (Schreiblernhaus) am Zeilenanfang: Dach = Oberband, Erdgeschoss = Mittelband, Keller = Unterband.
    doc.s.haus: undefined = bei Lineatur 1 und 2 an, true = bei allen Vierliniensystemen, false = aus */
 let HAUS = null;
+/* Mindestlänge einer Schreibzeile (mm), ab der das Schreibhaus davor steht – reicht auch für 4 Aufgaben nebeneinander */
+const HAUS_MIN = 30;
 const hausAn = art => HAUS === true ? !!LINEATUR[art]?.sys : HAUS === false ? false : art === "1" || art === "2";
 function setzeLinEigen(s = {}) {
   HAUS = s.haus === true || s.haus === "an" ? true : s.haus === false || s.haus === "aus" ? false : null;
@@ -546,7 +548,7 @@ function lineatur(art, w, z, o = {}) {
     for (let i = 0; i < z; i++) grund.push((i + 1) * l.raster - l.raster * .2);
     return { svg, h, grund, l, x0: 0 };
   }
-  const bh = TX?.b?.haus, haus = l.sys && !o.ohneHaus && (bh === "an" ? true : bh === "aus" ? false : hausAn(art)) && w >= 45;
+  const bh = TX?.b?.haus, haus = l.sys && !o.ohneHaus && (bh === "an" ? true : bh === "aus" ? false : hausAn(art)) && w >= HAUS_MIN;
   const hw = haus ? r2(l.sys[1] * 1.5) : 0, xs = haus ? hw + 1.2 : 0;
   svg += hit(z * l.raster);
   for (let i = 0; i < z; i++) {
@@ -895,5 +897,5 @@ function rechne(a) {
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
 return { teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
-  S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
+  S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();
