@@ -339,3 +339,5 @@ B["obst-gemuese"] = svg(ell(120, 128, 96, 14, C["grauh"]) + apfel(70, 96, 26, C[
                           path("M9 -2 q-10 -18 -4 -26 M9 -2 q2 -20 10 -24 M9 -2 q12 -14 20 -12", "none", C["gruen"], 3), "translate(108 60) rotate(-12)") +
                         path("M176 72 q-14 4 -16 30 q0 26 22 26 q22 0 22 -26 q-2 -26 -16 -30 q4 -16 -6 -22 q-10 6 -6 22z", "#c8d94a", INK, 2.5) +
                         path("M180 52 q2 -8 8 -10", "none", C["braun"], 2.5) + blatt(186, 48, 18, 6, -20, C["gruen"], False))
+B["saison-region"] = svg(kalender(40, 30) + apfel(178, 104, 24, C["gruen"]) + circ(196, 36, 16, C["gelb"], C["gelbd"], 2) +
+                         "".join(line(196 + 24 * math.cos(a), 36 + 24 * math.sin(a), 196 + 30 * math.cos(a), 36 + 30 * math.sin(a), C["gelbd"], 2.5) for a in [i * math.pi / 4 for i in range(8)]))

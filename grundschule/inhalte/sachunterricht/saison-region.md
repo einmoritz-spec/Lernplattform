@@ -1,0 +1,125 @@
+---
+titel: Saison, Region und Klima
+bereich: mensch
+klassen: 3, 4
+kurz: Obst und Gemüse der Saison, Obst- und Gemüsekalender, regional einkaufen, Transportwege und CO₂, lose oder verpackt, fair und bio.
+lehrplan: lsa-s34-mensch, he-s-natur, he-s-beurteilen, th15-s-2, pr-ges, pr-sowi-tb4, pr-ne
+bild: sachunterricht/saison-region.svg
+buch: ods 1–2, 7–8 | akl 2–6, 15–16 | mes 10–11, 15 | sas 15
+schlagworte: Saison, saisonal, regional, Region, Obstkalender, Gemüsekalender, Saisonkalender, Freiland, Gewächshaus, Folientunnel, Lagerobst, Import, Transport, CO2, Kohlendioxid, Treibhausgase, Klima, Hofladen, Wochenmarkt, lose, unverpackt, fair, Fairtrade, bio, Südfrüchte, Wetteräpfel
+---
+## Sachinfo
+### Was heißt Saison? [[ods 4, 8]]
+Obst wächst bei uns nicht das ganze Jahr über. Im April blühen die ersten Erdbeeren, im Mai werden sie geerntet; danach wird ein Obst nach dem anderen reif: Himbeeren, Kirschen, Brombeeren, Pflaumen, Äpfel, Birnen. Jedes Obst hat seine eigene Erntezeit – das ist seine **Saison**. Sie hängt mit unserem Klima zusammen: Wird es im Herbst kalt, fehlen Insekten zum Bestäuben und Sonne zum Reifen. Obst wächst bei uns etwa **von Mai bis Oktober**. [[ods 1]]
+
+Im Geschäft merkt man die Saison kaum, weil fast das ganze Jahr über Erdbeeren, Himbeeren, Äpfel oder Heidelbeeren angeboten werden. Wächst hier nichts, kommen sie zum Beispiel aus Südafrika, Chile, Marokko oder China. [[akl 4]]
+
+### Fachwörter [[ods 8]] [[akl 11–14]]
+| Begriff | Bedeutung |
+|---|---|
+| **Freiland** | Obst und Gemüse wachsen unter freiem Himmel, nicht im warmen Gewächshaus. |
+| **Gewächshaus** | Haus für Pflanzen, dessen Dach und Wände Licht durchlassen; drinnen ist es wärmer, die Ernte beginnt früher und dauert länger. Fast so klimafreundlich wie Freiland nur, wenn es mit Sonne oder Windenergie beheizt wird. |
+| **Folientunnel** | Über junge Pflanzen gespannte Folien schützen vor Regen, Hagel und Kälte; so gibt es Erdbeeren schon im April und Tomaten bis in den Herbst. |
+| **Lagerobst** | Äpfel und Birnen, die über Winter bis ins Frühjahr so gelagert werden, dass sie nicht verderben. |
+| **Aus der Region** | In der Nähe geerntet – nicht unbedingt um die Ecke, aber nicht Tausende Kilometer entfernt. |
+| **Erzeuger** | Landwirtin oder Landwirt, die das Lebensmittel anbauen und ernten; zu kaufen im Hofladen, auf dem Markt oder im Supermarkt. |
+| **Ursprung** | Land, in dem das Obst geerntet wurde – daran lässt sich abschätzen, wie weit es gereist ist. |
+| **Treibhausgase** | Dazu zählt Kohlendioxid (CO₂), das die Erde erwärmt; zu viel schadet dem Klima. |
+| **Südfrüchte** | Bananen, Mandarinen, Melonen wachsen nur im warmen Süden; viele kommen mit dem Schiff. Mangos verderben schnell und werden geflogen – schlecht fürs Klima. |
+| **Fair** | Fairer Handel: Arbeiterinnen und Arbeiter auf den Plantagen werden gerechter behandelt und bezahlt; das Zeichen gibt es bei Bananen, Schokolade, Kaffee und Tee. |
+| **Bio** | Besonders umweltfreundlich erzeugt, ohne künstlichen Dünger – gut für Boden, Insekten und andere Tiere. |
+
+### Der Obst- und Gemüsekalender [[akl 3, 15]]
+Der Kalender zeigt, wie groß das **Angebot an heimischem Obst und Gemüse** in jedem Monat ist (sehr großes, großes, mittleres, kleines Angebot). Er gibt Orientierung und lässt Kompromisse zu. Von Oktober bis Mai beschränkt sich heimisches Obst auf **gelagerte Äpfel und Birnen** – davon gibt es aber viele Sorten. Im Winter sind Bananen und Apfelsinen eine willkommene Abwechslung; sie kommen mit dem Schiff und sind damit klimafreundlicher als geflogene Mangos oder Ananas. Auch ungesalzene Nüsse zählen als Obst; eine Nussportion ist mit 25 g aber viel kleiner als eine Apfelportion. [[ods 1]] [[akl 4]]
+![Der Obstkalender für unser heimisches Obst (Grafik: Arnout van Son, Illustration: Dorothea Tust, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/saison/obstkalender.webp)
+![Der Gemüsekalender für heimisches Gemüse (Grafik: Arnout van Son, Illustration: Dorothea Tust, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/saison/gemuesekalender.webp)
+
+### Regional ist die gute Wahl [[akl 2, 4]]
+**Regional** heißt: Erzeugung, Verarbeitung und Verbrauch liegen nah beieinander. Weite, klimaschädliche Transporte entfallen, und die lokale Wirtschaft wird gestärkt. Wer sieht, wie Lebensmittel wachsen und was Trockenheit, Hitze, Hagel oder Sturm für Erzeugerinnen und Erzeuger bedeuten, schätzt auch kleine, unperfekte Äpfel.
+- Deutschland **importiert etwa 80 Prozent** seines Gemüses und Obstes; nur etwa 20 Prozent des Obstangebots stammt von hier. [[ods 1]] Selbst im Sommer kommen Erdbeeren, Tomaten und Bohnen oft von weit her, obwohl sie hier wachsen.
+- Jeder Transportkilometer verbraucht Energie und erzeugt Abgase. **Flugzeuge** stoßen besonders viel CO₂ aus, aber auch **LKW** quer durch Deutschland – und die **Sonderfahrt mit dem Auto** für drei Äpfel.
+- Regionale Produkte sind nicht leicht zu erkennen. Hofladen, Wochenmarkt und Erzeugerbetrieb helfen; im Supermarkt liegen regionale und importierte Möhren oft nebeneinander – genau hinschauen oder nachfragen.
+- **Faustregel:** Esst, was in der Nähe wächst, und fragt nach regionalem Obst und Gemüse.
+
+### Lose, unperfekt, bio, fair – jeder Schritt zählt [[akl 2, 4]] [[sas 15]]
+Möglichst regional und saisonal, unverpackt, bio und ohne Auto nach Hause transportiert – alles auf einmal geht oft nicht, aber jeder kleine Schritt zählt. Unverpackte Möhren aus der Nähe sind besser fürs Klima; sie müssen nicht Handelsklasse I sein. Einkaufsbeutel, Gemüsenetz und Frühstücksdose ersetzen Plastiktüten und Folien; eine Gurke hat eine Schale und braucht keine Folie. Faire Bananen sind eine gute Wahl. Druckstellen sind kein Grund zum Wegwerfen – das Obst schmeckt noch im Obstsalat oder in der Bananenmilch.
+
+### Saisonale Obstsalate [[ods 7]]
+- **Frühling:** Äpfel, Erdbeeren
+- **Sommer:** Beeren, Kirschen, Mirabellen, Pflaumen
+- **Herbst:** Birnen, Äpfel, Pflaumen
+- **Winter:** Birnen, Äpfel, Nüsse, Zitrusfrüchte (möglichst faire Bio-Bananen)
+
+### Was brauchen Pflanzen zum Wachsen? [[ods 7]]
+Der Einstieg ins Thema Saison ist ein Kresseversuch: Samen nehmen Wasser auf, die Stärke quillt, die Samenschale reißt auf, der Keimling wächst. Am Fenster werden die Blättchen nach zwei Tagen grün, im dunklen Karton bleiben sie gelb mit dünnen, langen Sprossen, ungegossene Samen keimen nicht. Zum Keimen brauchen Samen **Wasser, Licht, Wärme (Zimmertemperatur, etwa 18 bis 20 °C) und Luft**. Daraus folgt die Frage: Können Erdbeeren im Winter bei uns wachsen? – Nein, es fehlen Sonne und Wärme.
+
+## Typische Fehler
+- „Was im Supermarkt liegt, hat gerade Saison.“ – Vieles ist importiert oder aus dem Gewächshaus. [[akl 4]]
+- „Im Winter darf man nur Äpfel essen.“ – Der Kalender lässt Kompromisse zu; Südfrüchte per Schiff sind im Winter eine gute Abwechslung. [[ods 1]]
+- „Regional heißt: irgendwo in Deutschland.“ – Regional heißt: in deiner Nähe geerntet. [[akl 16]]
+- „Gewächshaus ist immer genauso gut wie Freiland.“ – Nur, wenn es mit Sonne oder Windenergie beheizt wird. [[ods 8]]
+
+## Für Kinder
+Jedes Obst hat seine **Saison**: Erdbeeren gibt es bei uns im Frühsommer, Pflaumen im Herbst. Im Winter wachsen hier keine Früchte – dann gibt es **Lageräpfel** und **Lagerbirnen**.
+
+Obst und Gemüse aus deiner **Nähe** hat einen kurzen Weg. Das ist gut fürs Klima und für die Bauern hier.
+
+## Aufgaben
+- ★ Was bedeutet „Saison“? => Die Zeit, in der ein Obst oder Gemüse bei uns reif ist und geerntet wird.
+- ★ Welches Obst wächst bei uns: Mirabellen, Ananas, Birnen, Mangos? => Mirabellen und Birnen
+- ★ Wie trägst du Äpfel umweltfreundlich nach Hause? => in einem Stoffbeutel oder Gemüsenetz
+- ★★ Lies im Obstkalender: In welchen Monaten gibt es bei uns besonders viele Kirschen? => im Juli (süße und saure Kirschen), saure Kirschen auch im August
+- ★★ Was ist Lagerobst? => Äpfel und Birnen, die über Winter gelagert werden, damit wir sie bis ins Frühjahr essen können
+- ★★ Welches Verkehrsmittel ist am besten fürs Klima: Fahrrad, Auto oder Flugzeug? => das Fahrrad
+- ★★ Was ist besser fürs Klima: lose Möhren aus Deutschland oder Bio-Möhren im Plastikbeutel aus Frankreich? => lose Möhren aus Deutschland
+- ★★★ Warum werden Mangos oft mit dem Flugzeug transportiert, Bananen aber mit dem Schiff? => Mangos verderben schnell; Flugzeuge stoßen besonders viel CO₂ aus.
+- ★★★ Stelle einen Obstsalat für den Winter aus heimischem Obst und Südfrüchten zusammen und begründe. => z. B. Lageräpfel, Lagerbirnen, Nüsse, faire Bananen, Mandarinen
+
+## Versuche
+### Was brauchen Samen zum Wachsen? [[mat ods:1]]
+Kresse auf drei Tellern: am Fenster und jeden Tag gießen, im dunklen Karton und gießen, am Fenster ohne Gießen. Eine Woche beobachten, malen oder fotografieren. Auch arbeitsteilig: eine Klassenhälfte Versuch 1, die andere Versuch 2, die Lehrkraft Versuch 3. [[ods 7]]
+
+### Wer schmeckt den Unterschied? [[mat ods:7]]
+Blinde Kostproben mit verschiedenen Sorten, Größen oder unperfekten Früchten (ideal: „Wetteräpfel“ aus dem Hofladen); auch zu Hause mit Eltern oder Geschwistern. [[ods 7]]
+
+## Unterrichtsideen
+### Was ist Obst der Saison? (3–6 Stunden, Klasse 3–4) [[ods 1–2, 7]]
+- **Leitfrage:** Warum gibt es im November keine Quarkspeise mit frischen Erdbeeren?
+- **Einstieg:** Je nach Jahreszeit Obstblüte, unreife Frucht oder kahlen Zweig zeigen: Wie wächst daraus ein Apfel?
+- **Erarbeitung 1:** Kresseversuch [[mat ods:1]], nach einer Woche sichern: Pflanzen brauchen Licht, Wärme und Wasser.
+- **Erarbeitung 2:** Was heißt Saison? Am Beispiel Erdbeeren Argumente sammeln (Geschmack, kurze Wege, weniger Verpackung, Erhalt der Landwirtschaft) [[mat ods:2]]; Fachwortschatz [[mat ods:5]] und Forscherfragen [[mat ods:8]] zur Differenzierung. Erweiterung: Ist es richtig, knappes spanisches Wasser für unseren Erdbeerhunger zu verbrauchen?
+- **Transfer:** Obstkalender lesen [[mat ods:3]], Jahreskreis füllen und Winter-Obstsalat planen [[mat ods:4]], Quizrunde im Tandem [[mat ods:6]], Feinschmecker-Übung [[mat ods:7]].
+- **Auch interessant:** Obstbaubetrieb, Kleingärten oder Selbsterntegarten besuchen.
+
+### Was hat mein Apfel mit dem Klima zu tun? (2 Stunden, ab Klasse 3) [[akl 2–3, 6]]
+- **Einstieg:** Woher kommen unsere Äpfel? Apfelfotos [[mat akl:3]] oder mitgebrachte Äpfel aus der Umgebung; Aussehen, Verpackung und Aufdruck provozieren Fragen zu Herkunft und Transport. Beiträge auf Plakaten sammeln.
+- **Erarbeitung:** Lesetext im Tandem (Think-Pair-Share) [[mat akl:1]], zur Differenzierung der kürzere Text [[mat akl:2]], Fachbegriffe als Hilfekarten [[mat akl:4]].
+- **Anwendung:** Obstkalender lesen [[mat akl:5]] – am Beispiel Erdbeeren und Äpfel; ideal: Erkundung von Markt, Hofladen oder Supermarkt (Welches regionale Obst gibt es? Wie ist es verpackt?). Verschiedene Apfelsorten kosten und Beschreibungen sammeln (mehlig, saftig, säuerlich, süß, knackig).
+- **Abschluss:** Bewegungsquiz in drei Ecken [[mat akl:6]]; Transfer zu Gemüse: saisonale Rohkost zur Pause mitbringen. Weitere Fotokarten: lose oder verpackt, Tomaten, Bananen [[mat akl:7]], Klimafrühstück [[mat akl:8]].
+
+## Spiele und Methoden
+- **Bewegungsquiz 1, 2, 3:** Drei Ecken im Raum, Frage und Antworten vorlesen, Kinder laufen zur passenden Ecke und begründen. [[akl 16]]
+- **Tandem-Quizrunde:** Partner A und B fragen sich gegenseitig die Fachbegriffe ab und kontrollieren selbst. [[ods 7]]
+- **Jahreskreis:** Obst und Gemüse in die Jahreszeitenuhr schreiben oder malen. [[mat mog:7]] [[mat ods:4]]
+- **Rätsel im Jahreskreis:** Wann sind Gemüse und Obst bei uns reif? [[mat mes:8]] [[mat mes:9]]
+
+## Differenzierung
+- **Hilfen:** Fachwortschatz am Pult auslegen, daraus ein Zuordnungsblatt „Wort und Erklärung verbinden“ machen. [[ods 7]]
+- **Fördern:** kürzerer Lesetext statt des langen Textes. [[akl 3]]
+- **Fordern:** Pro- und Contra-Argumente für regionale Produkte gegenüberstellen; Forscherfragen zu Hause bearbeiten. [[akl 3]] [[ods 7]]
+
+## Wortschatz
+- Saison: Zeit, in der ein Obst oder Gemüse bei uns reif ist
+- regional: in der Nähe erzeugt und verkauft
+- Freiland: Anbau unter freiem Himmel
+- Gewächshaus: beheiztes oder sonnenwarmes Haus für Pflanzen
+- Folientunnel: Folie über den Pflanzen als Schutz vor Regen und Kälte
+- Lagerobst: über Winter gelagerte Äpfel und Birnen
+- Ursprung: Land, in dem das Obst geerntet wurde
+- Kohlendioxid (CO₂): Gas, das die Erde erwärmt
+- fair: gerecht gehandelt
+- lose: ohne Verpackung
+
+## Bücher und Medien
+- BZfE: *Was ist Obst der Saison?* und *Was hat mein Apfel mit dem Klima zu tun?* – siehe Literatur
+- BZfE-Saisonkalender (kostenlose App) – im Feinschmeckerkurs *Schmecken mit allen Sinnen* genannt
