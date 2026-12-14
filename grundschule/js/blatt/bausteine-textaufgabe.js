@@ -88,7 +88,6 @@ baustein("textaufgabe", {
   f: [
     { t: "katwahl", k: "aufgabe", l: "Aufgabe", o: OPT },
     { t: "lang", k: "text", l: "Aufgabentext", zeilen: 4, wenn: d => !DATA().some(x => x[0] === d.aufgabe) },
-    { t: "wahl", k: "layout", l: "Gestaltung", o: [["frage", "Infos und Frage getrennt"], ["liste", "Infos als Liste, Frage getrennt"], ["fliess", "Alles als ein Text"]] },
     { t: "wahl", k: "gliederung", l: "Zeilen", o: [["satz", "Jeder Satz in neuer Zeile"], ["frage", "Nur die Frage in neuer Zeile"], ["fliess", "Fließtext"]] },
     { t: "text", k: "nr", l: "Eigene Nummer (leer = automatisch)" },
     { t: "wahl", k: "rechnen", l: "Rechenfeld", o: RECHNEN },
@@ -111,7 +110,7 @@ baustein("textaufgabe", {
     const nr = c.nr ? (String(d.nr || "").trim() || c.nr) : "";
     const nn = nr ? AB.nummer(nr, c) : null;
     const tx0 = nn ? nn.w : 0, tw = c.w - tx0;
-    const lay = d.layout || "frage";
+    const lay = "frage";
     const [info, frage] = lay === "fliess" ? [text, ""] : infoFrage(text0);
     const infoT = lay === "liste" ? saetzeUntereinander(info).split("\n").filter(Boolean).map(z => "- " + z).join("\n") : lay === "fliess" ? text : gliedere(d, info);
     // Kopf (Infos, Frage) für eine Bildgröße setzen; Text fließt um das Bild: daneben schmaler, darunter volle Breite
@@ -295,7 +294,7 @@ AB.B.textaufgabe.word = async (d, c, W) => {
   let bw = 0, bh = 0;
   if (bildOk) { const r = T[8] || .75; bw = Math.min(c.w * .3, 50); bh = bw * r; if (bh > 40) { bh = 40; bw = bh / r; } }
   const nr = c.nr ? (String(d.nr || "").trim() || c.nr) : "";
-  const lay = d.layout || "frage", [info, frage] = lay === "fliess" ? [text, ""] : infoFrage(text0);
+  const lay = "frage", [info, frage] = lay === "fliess" ? [text, ""] : infoFrage(text0);
   const infoT = lay === "liste" ? saetzeUntereinander(info).split("\n").filter(Boolean).map(z => "• " + z).join("\n") : lay === "fliess" ? text : gliedere(d, info);
   const abs = [...(info ? W.text((nr ? nr + ")  " : "") + infoT, {}) : []), ...(frage ? [W.p([{ t: (!info && nr ? nr + ")  " : "") + frage, b: true }], { vor: 2 })] : [])];
   if (bildOk) {
