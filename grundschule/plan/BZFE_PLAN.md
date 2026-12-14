@@ -199,7 +199,7 @@ Ablauf je Thema wie in BMLEH („Aufgaben 4–9“, Punkte 1–7): lesen, vorhan
 - **muell**: Verpackungen sparen (`mle` 14), Getränkeverpackungen (`mwt` 15), lose oder verpackt (`akl` M6).
 - **lebensmittel-wertschaetzen** (erst nach BMLEH Aufgabe 9): `mlr` ganz (MHD, Mit den Sinnen prüfen, Resteküche, Rettertagebuch, Umfrage, Tafel-Exkursion, Mensa-Müll), Wochenplan `ptg` 5. Zahlen aus `mlr` 2 mit Jahr 2026 gegen die `zgt`-Zahlen abgleichen (Widerspruch → Liste).
 - **Schulgarten**: obst-beeren (Obstkalender `akl`, Apfel untersuchen `oss`), ernte-verwertung (Rezepte in die Übersicht), gemueseanbau („Wer bin ich?“ `mog` 14, „Wie entsteht ein Radieschen?“ `mes` 12), garten-sinne (Sinnesparcours) – nur Querverweise und belegte Ergänzungen, nichts doppeln.
-- [ ] Commit + Push je Thema.
+- [x] Commit + Push je Thema. (lebensmittel-wertschaetzen wartet auf BMLEH Aufgabe 9)
 
 ## Aufgabe 11: Arbeitsblatt-Bausteine
 
