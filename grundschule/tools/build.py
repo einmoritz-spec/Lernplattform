@@ -37,7 +37,7 @@ REIHE = {
     "schulgarten": "gartenarten schulgarten-gestalten gartengeraete gaertnern-ohne-garten blumen-zierpflanzen kletterpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren faerbe-faser-oelpflanzen ernte-verwertung saatgut-vermehrung nuetzlinge lebensraeume-biotope garten-sinne forschen-im-garten gartenjahr-klima",
     "mathe": "zahlen-bis-20 zahlzerlegung einspluseins zahlenraum-100 rechnen-bis-100 einmaleins division rechengesetze zahlenraum-1000 halbschriftlich schriftliche-addition schriftliche-subtraktion roemische-zahlen zahlenraum-million schriftliche-multiplikation schriftliche-division teilbarkeit sachaufgaben orientierung-raum ebene-figuren koerper symmetrie wuerfelgebaeude koerpernetze geodreieck-zirkel umfang-flaeche vergroessern-parkette geld zeit-uhr laengen gewichte hohlmasse brueche-komma muster-folgen zahlenmauern zuordnungen programmieren daten-diagramme kombinatorik zufall",
     "deutsch": "gespraechsregeln erzaehlen zuhoeren szenisches-spiel vortragen anlaute handschrift schreibprozess erzaehlung-schreiben beschreiben brief kreatives-schreiben digital-schreiben rechtschreibstrategien grossschreibung doppelkonsonant-dehnung woerterbuch satzzeichen s-laute lesen-lernen vorlesen lesestrategien maerchen gedichte kinderbuch comics sachtexte fabeln-sagen medien nomen satzarten verben adjektive wortfamilien pronomen satzglieder sprachvielfalt",
-    "sachunterricht": "pflanzen-wachstum fotosynthese fruehblueher baeume tiere-winter voegel haus-nutztiere wiese insekten-bienen wald gewaesser meer-kueste nahrungskette nutzpflanzen koerper-sinne zaehne ernaehrung trinken obst-gemuese saison-region getreide-brot milch mein-koerper erste-hilfe skelett-bewegung pubertaet wetter wasser luft schwimmen-sinken magnetismus stoffe schall muell sonnensystem feuer strom energie hebel schulweg plaene-karten fahrrad kompass bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung vielfalt demokratie medien-nutzung internet",
+    "sachunterricht": "pflanzen-wachstum fotosynthese fruehblueher baeume tiere-winter voegel haus-nutztiere wiese insekten-bienen wald gewaesser meer-kueste nahrungskette nutzpflanzen koerper-sinne zaehne ernaehrung trinken obst-gemuese saison-region getreide-brot milch kochen mein-koerper erste-hilfe skelett-bewegung pubertaet wetter wasser luft schwimmen-sinken magnetismus stoffe schall muell sonnensystem feuer strom energie hebel schulweg plaene-karten fahrrad kompass bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung vielfalt demokratie medien-nutzung internet",
 }
 
 
@@ -231,6 +231,7 @@ def md(text):
     steck_puffer = []   # [(gruppe, html)] aufeinanderfolgende Steckbriefe
     steck_zeilen = None
     rezept_puffer = []  # [(gruppe, html)] aufeinanderfolgende Rezeptkarten
+    nur_register = [False]
     rezept_zeilen = None
 
     def rezept(kopf, zeilen):
@@ -239,7 +240,8 @@ def md(text):
             FEHLER.append(f"{AKTUELL.get('id', '?')}: Rezept ohne Material-Verweis: {kopf[:40]}"); return
         r.update({"thema": AKTUELL.get("id", ""), "fach": AKTUELL.get("fach", ""), "titelThema": AKTUELL.get("titel", "")})
         REZEPTE.append(r)
-        rezept_puffer.append((r["gruppe"], rezept_karte(r)))
+        if not nur_register[0]:   # nach :::rezeptuebersicht nur registrieren (stehen schon in der Übersicht)
+            rezept_puffer.append((r["gruppe"], rezept_karte(r)))
 
     def flush_rezept():
         if not rezept_puffer:
@@ -332,7 +334,7 @@ def md(text):
             continue
         if s == ":::rezeptuebersicht":
             flush_para(); flush_liste(); flush_tabelle(); flush_rezept()
-            out.append(REZEPT_UEBERSICHT); continue
+            out.append(REZEPT_UEBERSICHT); nur_register[0] = True; continue
         if s.startswith(":::rezept"):
             flush_para(); flush_liste(); flush_tabelle(); flush_steck()
             rezept_zeilen = (s[len(":::rezept"):].strip(), []); continue
