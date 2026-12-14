@@ -26,9 +26,9 @@ function zellen(c, items, zw, draw, abst = 6, vgap = 5) {
   const r = AB.raster(items.length, c.w, zw, abst), cells = items.map((it, i) => draw(it, i, r.zw)), rows = [];
   cells.forEach((cl, i) => { const z = r.pos(i).z; rows[z] = Math.max(rows[z] || 0, cl.h); });
   const ys = []; let y = 0; rows.forEach((h, z) => { ys[z] = y; y += h + vgap; });
-  let svg = ""; cells.forEach((cl, i) => { const p = r.pos(i); svg += hit(i, p.x, ys[p.z], r.zw, rows[p.z]) + (r.lw ? AB.teilLabel(i, p.x - r.lw, ys[p.z]) : "") + g(p.x, ys[p.z], cl.svg); });
-  if (r.lw) AB.teileSelbst();
-  return { h: y - vgap, svg, br: [] };
+  const lw = r.lw || 0;
+  let svg = ""; cells.forEach((cl, i) => { const p = r.pos(i); svg += hit(i, p.x - lw, ys[p.z], r.zw + lw, rows[p.z]) + g(p.x, ys[p.z], cl.svg); });
+  return { h: y - vgap, svg, br: [], teilLw: lw };
 }
 const klassenFelder = (arr) => arr;
 
@@ -581,10 +581,10 @@ baustein("vergroessern", {
     let svg = "", y = 0;
     reihen.forEach((r, ri) => {
       const rows = Math.max(...r.map(i => teile[i].rows)), H = rows * cs; let x = 0;
-      r.forEach(i => { const t = teile[i]; svg += hit(i, x, y, t.cols * cs + LW, H) + (LW ? AB.teilLabel(i, x, y) : "") + g(x + LW, y, zeichne(t, rows)); x += t.cols * cs + cs + LW; });
+      r.forEach(i => { const t = teile[i]; svg += hit(i, x, y, t.cols * cs + LW, H) + g(x + LW, y, zeichne(t, rows)); x += t.cols * cs + cs + LW; });
       y += H + (ri < reihen.length - 1 ? 5 : 0);
     });
-    return { h: Math.max(10, y), svg, br: [] };
+    return { h: Math.max(10, y), svg, br: [], teilLw: LW };
   },
 });
 

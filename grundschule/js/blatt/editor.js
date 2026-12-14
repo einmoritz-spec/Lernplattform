@@ -508,10 +508,18 @@ function auswahlFelder() {
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
   // mehrere Teile (Häuser, Quadrate, Mauern …): Teilaufgaben a), b), c) einschaltbar
-  if (def.teile || L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes('data-item="1"')))) hinten.push({ t: "an", k: "teile", l: "Teilaufgaben a), b), c)" });
+  if (teileMoeglich(b)) hinten.push({ t: "an", k: "teile", l: "Teilaufgaben a), b), c)" });
   // Bausteine mit Schreiblinien, aber ohne eigenes Lineatur-Feld: Feld ergänzen
   if (!def.f.some(f => f.t === "lin") && L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes(`data-lin="${b.id}"`)))) hinten.unshift({ t: "lin", k: "lin", l: "Lineatur" });
   return { d: b, istB: true, titel: def.name, def, alle: [...vorne, ...def.f.filter(f => !f.t || f.t !== "suche" || app.aufgabenListe), ...hinten] };
+}
+/* Teilaufgaben a), b), c) nur anbieten, wenn der Baustein mehrere Teile hat und die Buchstaben sauber daneben passen */
+const teileCache = new Map();
+function teileMoeglich(b) {
+  const st = L?.seiten.flatMap(p => p.stuecke).find(x => x.b.id === b.id); if (!st || !st.r.svg?.includes('data-item="1"')) return false;
+  const { tx, id, ...rest } = b, key = JSON.stringify(rest) + "|" + st.w;
+  if (!teileCache.has(key)) { let ja = false; try { const r = AB.rendere({ ...rest, id: "teiltest", teile: true }, AB.ctxBaustein(AB.ctxBasis(doc), b, st.w), 1); ja = !r.svg.includes("data-teile-nein"); } catch { } teileCache.set(key, ja); if (teileCache.size > 200) teileCache.clear(); }
+  return teileCache.get(key);
 }
 /* Gibt es eine Lösung, die als Beispiel dienen kann? (Lösungsfassung zeichnet etwas in Lösungsfarbe) */
 const bspCache = new Map();
