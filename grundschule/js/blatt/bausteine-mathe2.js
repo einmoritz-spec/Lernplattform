@@ -463,7 +463,7 @@ baustein("wuerfelbau", {
     for (let i = 0; i < d.geb.length; i += pro) {
       let hz = 0;
       d.geb.slice(i, i + pro).forEach((h, j) => {
-        const x0 = j * (sp + ga), sum = h.flat().reduce((a, b) => a + b, 0);
+        const x0 = j * (sp + ga) + AB.restVersatz(d.geb.length, pro, i + j, sp + ga), sum = h.flat().reduce((a, b) => a + b, 0);
         svg += nrKreis(x0 + 2.6, y + 2.8, i + j + 1, { size: c.size });
         let yy = y + 6;
         const zeigGeb = d.modus !== "bauen" || c.loes;

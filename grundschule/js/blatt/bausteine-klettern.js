@@ -154,13 +154,13 @@ const R = {
   },
   bild(d, c) {
     const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.min(c.size, 11) }, l = d.items.map(n => BILD(n));
-    const pro = Math.max(2, Math.min(4, +d.pro || 3)), gap = 5, cw = (c.w - gap * (pro - 1)) / pro, nh = Math.max(7, fsz(c) * 1.6), lh = nh + Math.max(10, fsz(c) * 2.2);
+    const pro = AB.gleichVerteilt(l.length, Math.max(2, Math.min(4, +d.pro || 3))), gap = 5, cw = (c.w - gap * (pro - 1)) / pro, nh = Math.max(7, fsz(c) * 1.6), lh = nh + Math.max(10, fsz(c) * 2.2);
     let y = 0, svg = ""; const br = [];
     if (d.speicher !== false) { const k = woerter(c, [...new Set(l.map(b => b[3]))], os); svg += k.svg; y += k.h; }
     for (let z = 0; z * pro < l.length; z++) {
       const reihe = l.slice(z * pro, z * pro + pro), ih = Math.max(30, Math.min(58, Math.max(...reihe.map(b => cw * b[2]))));
       reihe.forEach((b, k) => {
-        const i = z * pro + k, x = k * (cw + gap), ly = y + ih + lh;
+        const i = z * pro + k, x = k * (cw + gap) + AB.restVersatz(l.length, pro, i, cw + gap), ly = y + ih + lh;
         svg += `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(ih + lh)}" fill="#fff" fill-opacity="0"/>`;
         svg += S.bild(BD + b[1] + ".png", x, y, cw, ih);
         svg += txt(x + cw / 2, y + ih + fsz(c) * 1.1 + 1, b[0], { ...os, anchor: "mitte", farbe: FARBE.grau }) + linie0(x, ly - 2.4, x + cw);
