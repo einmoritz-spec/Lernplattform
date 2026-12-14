@@ -132,6 +132,44 @@ function binde(t) {
   // kein einzelnes kurzes Wort allein in der letzten Zeile (Absatz mit mindestens 6 Wörtern)
   return t.split("\n").map(a => { const ws = a.trim().split(/ +/); if (ws.length < 6) return a; const i = a.lastIndexOf(" "), last = a.slice(i + 1); return i > 0 && last.replace(/[^\p{L}\d]/gu, "").length <= 6 ? a.slice(0, i) + "\u00a0" + last : a; }).join("\n");
 }
+/* ---------- Umbruch nach Sinneinheiten ---------- */
+// nach diesen Wörtern nicht umbrechen: sie gehören zum folgenden Wort (Artikel, Präpositionen, Begleiter)
+const BINDEWORT = new RegExp("^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|eines|kein\\p{L}*|mein\\p{L}*|dein\\p{L}*|sein|seine|seinen|seinem|seiner|seines|ihr|ihre|ihren|ihrem|ihrer|ihres|unser\\p{L}*|euer|eure\\p{L}*|jede|jeden|jedem|jeder|jedes|diese|diesen|diesem|dieser|dieses|alle|allen|beide|beiden|viele|vielen|wie|wie viel|an|am|auf|aus|bei|beim|bis|durch|für|gegen|hinter|in|im|ins|mit|nach|neben|ohne|seit|über|um|unter|von|vom|vor|zu|zum|zur|zwischen|je|pro|ca\\.|etwa|rund|fast|genau|insgesamt|noch|nur|sehr|zu|Frau|Herr|Familie)$", "iu");
+const KONJ = /^(und|oder|aber|weil|dass|wenn|denn|damit|sodass|als|ob|während|nachdem|bevor|wo|was|wer|wie|welche\p{L}*|bis)$/iu;
+function sinnUmbruch(woerter, W, sp) {
+  const n = woerter.length, tx = woerter.map(wo => wo.teile.map(t => t.t || "").join("")), ws = woerter.map(wo => wo.w);
+  // Strafe für einen Umbruch nach Wort i (negativ = guter Umbruch)
+  const strafe = i => {
+    const t = tx[i], nx = tx[i + 1] || "";
+    if (/[.!?]["“)]?$/.test(t)) return -900;
+    if (/[,;:]["“)]?$/.test(t)) return -500;
+    if (/[–—-]$/.test(t)) return -200;
+    if (KONJ.test(nx)) return -250;
+    if (BINDEWORT.test(t)) return 2500;
+    if (/^[\d½¼¾.,]+$/.test(t)) return 1500;          // Zahl gehört zum folgenden Nomen
+    if (/^\p{Lu}/u.test(nx) && /^\p{Ll}+$/u.test(t) && t.length <= 4) return 300; // kurzes Wort vor Nomen
+    return 0;
+  };
+  // kleinste Zeilenzahl (einfacher Umbruch)
+  let gl = 1, x = 0; for (let i = 0; i < n; i++) { const neu = x ? x + sp + ws[i] : ws[i]; if (neu > W + .01 && x) { gl++; x = ws[i]; } else x = neu; }
+  if (gl < 2 || gl > 30) return null;
+  // dp[k][j]: beste Kosten, wenn Zeile k mit Wort j endet
+  const INF = 1e12, dp = Array.from({ length: gl }, () => new Float64Array(n).fill(INF)), von = Array.from({ length: gl }, () => new Int32Array(n).fill(-1));
+  const breite = (a, b) => { let s = 0; for (let i = a; i <= b; i++) s += ws[i]; return s + sp * (b - a); };
+  for (let j = 0; j < n; j++) { const w = breite(0, j); if (w > W + .01) break; dp[0][j] = (gl > 1 ? (W - w) ** 2 + strafe(j) : 0); }
+  for (let k = 1; k < gl; k++) for (let j = k; j < n; j++) {
+    for (let i = j; i >= k; i--) { // Zeile k = Wörter i..j
+      const w = breite(i, j); if (w > W + .01) break;
+      if (dp[k - 1][i - 1] >= INF) continue;
+      const letzte = k === gl - 1, c = dp[k - 1][i - 1] + (letzte ? (w < W * .3 ? (W * .3 - w) ** 2 : 0) : (W - w) ** 2 + strafe(j));
+      if (c < dp[k][j]) { dp[k][j] = c; von[k][j] = i; }
+    }
+  }
+  if (dp[gl - 1][n - 1] >= INF) return null;
+  const br = []; let j = n - 1;
+  for (let k = gl - 1; k >= 0; k--) { br.unshift(j); j = k ? von[k][j] - 1 : -1; }
+  return br;
+}
 function satz(inhalt, o) { return mitGruppe(inhalt, o, i => satzRoh(i, o)); }
 function satzRoh(inhalt, o) {
   let runs = typeof inhalt === "string" ? parse(inhalt) : inhalt;
@@ -173,6 +211,16 @@ function satzRoh(inhalt, o) {
       woerter.splice(i, 1, ...neu);
     }
     if (!woerter.length) { zeilen.push({ woerter: [], w: 0, leer: true, einzug: 0 }); continue; }
+    // Umbruch nach Sinneinheiten: gleiche Zeilenzahl wie beim einfachen Umbruch, aber die Trennstellen so gewählt,
+    // dass Wortgruppen zusammenbleiben (in ihr Sparschwein, jeden Monat) und lieber nach Satzzeichen umbrochen wird
+    if (!o.einfach && woerter.length > 3 && woerter.every(wo => wo.w <= o.w - einzug + .01)) {
+      const br = sinnUmbruch(woerter, o.w - einzug, sp);
+      if (br) {
+        let a0 = 0;
+        br.forEach((e, li) => { const ws = woerter.slice(a0, e + 1); zeilen.push({ woerter: ws, w: ws.reduce((x, wo) => x + wo.w, 0) + sp * (ws.length - 1), einzug, ...(li === 0 ? { punkt } : {}) }); a0 = e + 1; });
+        continue;
+      }
+    }
     let z = { woerter: [], w: 0, einzug, punkt };
     const breite = () => o.w - z.einzug;
     for (const wo of woerter) {
