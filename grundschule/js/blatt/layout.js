@@ -287,6 +287,11 @@ function layoutEinfach(doc, o = {}) {
       const hatNr = s.nummern !== false && t.b.nr !== false && (def.nummer || (def.anw !== undefined && (t.b.anw || "").trim()));
       t.nr = hatNr ? ++nr : 0;
       t.x = xx; t.w = z.teile.length === 1 && t.f < 1 ? w : w; t.r = rendere(t.b, ctxBaustein(c0, t.b, w), t.nr);
+      // Text ohne eigene Breite: Rahmen nur so breit wie der Text (Ausrichtung bleibt erhalten)
+      if (t.b.typ === "text" && t.f > .999 && t.r.nw && !t.r.kopfH && t.b.align !== "block" && t.r.nw + .6 < w - .01) {
+        const nw = Math.max(12, t.r.nw + .6);
+        t.x += t.b.align === "mitte" ? (w - nw) / 2 : t.b.align === "rechts" ? w - nw : 0; t.w = nw; t.r = rendere(t.b, ctxBaustein(c0, t.b, nw), t.nr);
+      }
       xx += w + ABSTAND;
     }
     // nebeneinander stehende Bausteine: Inhalte beginnen auf gleicher Höhe (unterschiedlich lange Anweisungen ausgleichen)
