@@ -109,8 +109,8 @@ baustein("textaufgabe", {
     const bildOk = T && T[7] && d.bild !== false;
     // Nummer wie bei allen Aufgaben: automatisch fortlaufend (aus mit „Aufgaben nummerieren“), eigene Nummer überschreibt
     const nr = c.nr ? (String(d.nr || "").trim() || c.nr) : "";
-    const dm = size * .3528, rr = dm * .56;
-    const tx0 = nr ? 2 * rr + 2.2 : 0, tw = c.w - tx0;
+    const nn = nr ? AB.nummer(nr, c) : null;
+    const tx0 = nn ? nn.w : 0, tw = c.w - tx0;
     const lay = d.layout || "frage";
     const [info, frage] = lay === "fliess" ? [text, ""] : infoFrage(text0);
     const infoT = lay === "liste" ? saetzeUntereinander(info).split("\n").filter(Boolean).map(z => "- " + z).join("\n") : lay === "fliess" ? text : gliedere(d, info);
@@ -140,7 +140,7 @@ baustein("textaufgabe", {
     }
     const kk = kopf(bw, bh);
     let svg = kk.svg, yText = kk.yText;
-    if (nr) svg += S.kreis(rr, dm * .62, rr, { d: .35 }) + txt(rr, dm * .62 + dm * .3, String(nr), { fam: "Andika", size: size * .78, b: true, anchor: "mitte" });
+    if (nn) svg += nn.svg;
     // Bild klein oben rechts neben dem Text; Rechenfeld darunter über die ganze Breite
     if (bildOk) svg += S.bild("bilder/textaufgaben/" + T[7] + ".webp", c.w - bw, 0, bw, bh);
     let y = Math.max(yText, bh) + 2;
@@ -169,7 +169,7 @@ baustein("textaufgabe", {
       svg += S.g(lw, y, Lz.svg + (c.loes && T && T[6] ? AB.loesAufLinien(T[6], Lz, art, { ...c, w: c.w - lw }) : ""));
       y += Lz.h + 2;
     }
-    return { h: y, svg };
+    return { h: y, svg, zonen: nn ? [{ t: "nr", x: -.5, y: 0, w: nn.w - 1, h: size * .3528 * 1.25 }] : [] };
   },
 });
 const txtLabel = size => size * 1.5;
