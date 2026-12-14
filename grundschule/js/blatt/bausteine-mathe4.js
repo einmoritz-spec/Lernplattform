@@ -290,7 +290,7 @@ baustein("ziffernkarten", {
     y = kh + 5; br.push(y - 2);
     const n = d.ziffern.length, fragen = ZK_FRAGEN.filter(([k]) => (d.fragen || []).includes(k) && !(k === "alle" && n > 3) && (d.loes[k] || []).length);
     fragen.forEach(([k, t], i) => {
-      const s = satz(`${i + 1}. ${t.replace("{z}", zahl(d.ziel))}`, { w: c.w * .58, size: o.size, fam: c.fam, y0: y });
+      const s = (AB.satzSprache || ((x, oo) => satz(x, oo)))(`${i + 1}. ${t.replace("{z}", zahl(d.ziel))}`, { w: c.w * .58, size: o.size, fam: c.fam, y0: y }, c, { schluessel: t, form: u => `${i + 1}. ${u.replace("{z}", zahl(d.ziel))}` });
       svg += s.svg;
       const lsg = d.loes[k], x0 = c.w * .6;
       if (k === "alle") {
