@@ -1270,6 +1270,12 @@ function spiegelGen(d) {
     d.sx = sx; d.sy = sy;
   } else { d.sx = sw === "a" ? 1 : sw === "b" ? -1 : (Math.random() < .5 ? 1 : -1); d.sy = 1; }
   const zwei = d.achse === "zwei";
+  if (d.figurArt === "eigen") {
+    // selbst gezeichnete halbe Figur (bzw. Viertel): Abstand von der Achse q, Zeile p
+    const o = spiegelEdOpt(d), zs = AB.figEd.fertig(d, "eigLinien", true).map(e => e.zu ? [...e.p, e.p[0]] : e.p);
+    d.figur = zs.map(zz => zz.map(([x, y]) => d.achse === "senkrecht" ? [o.w - x, y] : d.achse === "waagerecht" ? [o.h - y, x] : [o.w - x, o.h - y]));
+    return;
+  }
   if (d.figurArt === "motiv") {
     const liste = d.motiv && (zwei ? MOTIVE2 : MOTIVE)[d.motiv] ? [[d.motiv, (zwei ? MOTIVE2 : MOTIVE)[d.motiv]]] : motivListe(zwei, stufe);
     const [, m] = wahl(liste.length ? liste : motivListe(zwei));
@@ -1306,13 +1312,21 @@ function spiegelGen(d) {
   const lang = d.achse === "senkrecht" ? d.hoehe : d.breite, kurz = d.achse === "senkrecht" ? hw : Math.floor(d.hoehe / 2);
   d.figur = zufallsZug(lang, kurz, stufe);
 }
+/* Zeichenfläche für eigene Spiegelfiguren: senkrecht = linke Hälfte (Achse rechts), waagerecht = obere Hälfte (Achse unten), zwei = Viertel oben links */
+const spiegelEdOpt = d => {
+  const hw = Math.floor((+d.breite || 16) / 2), hh = Math.floor((+d.hoehe || 12) / 2);
+  return d.achse === "senkrecht" ? { w: hw, h: +d.hoehe || 12, offen: true, achsen: { rechts: true }, wort: "Linie" }
+    : d.achse === "waagerecht" ? { w: +d.breite || 16, h: hh, offen: true, achsen: { unten: true }, wort: "Linie" }
+    : { w: hw, h: hh, offen: true, achsen: { rechts: true, unten: true }, wort: "Linie" };
+};
 baustein("punktfeld", {
   name: "Spiegeln und Zeichnen", kat: "mathe", such: "punktefeld geobrett karo symmetrie achse geometrie", ic: "M12 3v18M5 7h.01M5 12h.01M5 17h.01M8 9.5h.01M16 9.5h.01M19 7h.01M19 12h.01M19 17h.01",
   neu: () => ({ anw: "Zeichne das Spiegelbild.", art: "karo", breite: 16, hoehe: 12, achse: "senkrecht", k: 5, modus: "spiegeln", figurArt: "motiv", motiv: "", stufe: "mittel" }),
   anw: "Zeichne das Spiegelbild.",
   f: [{ t: "wahl", k: "art", l: "Raster", o: [["karo", "Karo"], ["punkte", "Punkte"]] }, { t: "wahl", k: "achse", l: "Spiegelachse", o: [["senkrecht", "Senkrecht"], ["waagerecht", "Waagerecht"], ["zwei", "Zwei Achsen"], ["keine", "Keine"]], gen: true },
     { t: "wahl", k: "modus", l: "Aufgabe", o: [["spiegeln", "Spiegelbild zeichnen"], ["finden", "Achse finden"]], gen: true, wenn: d => d.achse === "senkrecht" || d.achse === "waagerecht" },
-    { t: "wahl", k: "figurArt", l: "Figur", o: [["motiv", "Gegenstand"], ["zufall", "Zufällige Linien"]], gen: true, wenn: d => d.achse !== "keine" },
+    { t: "wahl", k: "figurArt", l: "Figur", o: [["motiv", "Gegenstand"], ["zufall", "Zufällige Linien"], ["eigen", "Selbst zeichnen"]], gen: true, wenn: d => d.achse !== "keine" },
+    { t: "eigen", k: "eigLinien", l: "Halbe Figur an der Achse zeichnen", wenn: d => d.achse !== "keine" && d.figurArt === "eigen", html: d => AB.figEd.html(d, "eigLinien", spiegelEdOpt(d)) },
     { t: "katwahl", k: "motiv", l: "Gegenstand", o: d => [["Zufällig", [["", "Passend zur Schwierigkeit"]]], ...[["leicht", "Leicht (nur Kästchenlinien)"], ["mittel", "Mittel (auch schräge Linien)"], ["knifflig", "Knifflig (viele Ecken, Teile ohne Achse)"]].map(([st, n]) => [n, motivListe(d.achse === "zwei", st).map(([k, m]) => [k, m.name])])], gen: true, wenn: d => d.achse !== "keine" && d.figurArt === "motiv" },
     { t: "wahl", k: "seite", l: "Vorgegeben ist", o: [["zufall", "Abwechselnd"], ["a", "Links"], ["b", "Rechts"]], std: "zufall", gen: true, wenn: d => d.achse === "senkrecht" && d.modus !== "finden" },
     { t: "wahl", k: "seite", l: "Vorgegeben ist", o: [["zufall", "Abwechselnd"], ["a", "Oben"], ["b", "Unten"]], std: "zufall", gen: true, wenn: d => d.achse === "waagerecht" && d.modus !== "finden" },
@@ -1320,6 +1334,7 @@ baustein("punktfeld", {
     { t: "zahl", k: "breite", l: "Breite (Kästchen)", min: 4, max: 40, step: 2, gen: true }, { t: "zahl", k: "hoehe", l: "Höhe (Kästchen)", min: 2, max: 40, step: 2, gen: true },
     { t: "wahl", k: "k", l: "Kästchen", o: [["5", "5 mm"], ["7", "7 mm"], ["10", "10 mm"]] }, { t: "wuerfel", wenn: d => d.achse !== "keine" }],
   gen: spiegelGen,
+  aktion: AB.figEd.aktion,
   render(d, c) {
     if (!d.figur) spiegelGen(d);
     const k = +d.k || 5, bw = Math.min(d.breite, Math.floor(c.w / k)), W = bw * k, H = d.hoehe * k, ox = (c.w - W) / 2;

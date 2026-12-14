@@ -793,6 +793,54 @@ function anzahlOffen(def) {
     if (Array.isArray(d.items) && d.items.length) for (const f of fs) if ((!f.wenn || f.wenn(d)) && +d[f.k] > d.items.length) d[f.k] = d.items.length;
   } };
 }
+
+/* ---------- Figuren-Editor in der Seitenleiste (eigene Figuren zeichnen) ----------
+   Speichert in d[key] = [{ p: [[x, y] …], zu }] und d[key + "Idx"]. o = { w, h, offen (Linien dürfen offen bleiben), achsen: { rechts, unten }, wort: "Figur" | "Linie" } */
+const figEd = (() => {
+  const liste = (d, key) => { if (!Array.isArray(d[key]) || !d[key].length) d[key] = [{ p: [], zu: false }]; d[key + "Idx"] = Math.max(0, Math.min(d[key].length - 1, +d[key + "Idx"] || 0)); return d[key]; };
+  function pruefe(p, zu, offen) {
+    if (offen) return !p || p.length < 2 ? "Setze mindestens zwei Punkte." : "";
+    if (!p || p.length < 3) return "Setze mindestens drei Eckpunkte.";
+    if (!zu) return "Klicke zum Schließen wieder auf den ersten Punkt.";
+    const n = p.length, o = (a, b, c2) => Math.sign((b[0] - a[0]) * (c2[1] - a[1]) - (b[1] - a[1]) * (c2[0] - a[0]));
+    const kreuz = (a, b, c2, d2) => o(a, b, c2) * o(a, b, d2) < 0 && o(c2, d2, a) * o(c2, d2, b) < 0;
+    for (let i = 0; i < n; i++) for (let j = i + 2; j < n; j++) { if (i === 0 && j === n - 1) continue; if (kreuz(p[i], p[(i + 1) % n], p[j], p[(j + 1) % n])) return "Zwei Seiten kreuzen sich."; }
+    let a = 0; for (let i = 0; i < n; i++) { const q = p[i], r = p[(i + 1) % n]; a += q[0] * r[1] - r[0] * q[1]; }
+    return Math.abs(a) < .5 ? "Die Figur hat keine Fläche." : "";
+  }
+  const fertig = (d, key, offen) => liste(d, key).filter(e => !pruefe(e.p, e.zu, offen));
+  function html(d, key, o) {
+    const alle = liste(d, key), ix = d[key + "Idx"], akt = alle[ix], p = akt.p || [], zu = !!akt.zu, wort = o.wort || "Figur";
+    const cs = Math.max(12, Math.min(22, Math.floor(250 / Math.max(o.w, 1)))), W = o.w * cs, H = o.h * cs, fehler = pruefe(p, zu, o.offen);
+    const reiter = alle.map((e, i) => `<button class="knopf ab-fig-reiter${i === ix ? " an" : ""}${pruefe(e.p, e.zu, o.offen) ? " offen" : ""}" data-a="figEgWahl" data-key="${key}" data-i="${i}">${wort} ${i + 1}</button>`).join("");
+    const pfad = p.length ? `<path d="M${p.map(q => `${q[0] * cs} ${q[1] * cs}`).join("L")}${zu ? "z" : ""}" fill="${zu && !fehler && !o.offen ? "rgba(45,108,223,.08)" : "none"}" stroke="#1d2733" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>` : "";
+    const andere = alle.map((e, i) => i === ix || !(e.p || []).length ? "" : `<path d="M${e.p.map(q => `${q[0] * cs} ${q[1] * cs}`).join("L")}${e.zu ? "z" : ""}" fill="none" stroke="#9fb0c3" stroke-width="1.6" stroke-linejoin="round"/>`).join("");
+    let gitter = ""; for (let x = 0; x <= o.w; x++) gitter += `<line x1="${x * cs}" y1="0" x2="${x * cs}" y2="${H}"/>`; for (let y = 0; y <= o.h; y++) gitter += `<line x1="0" y1="${y * cs}" x2="${W}" y2="${y * cs}"/>`;
+    const ach = (o.achsen?.rechts ? `<line x1="${W}" y1="-6" x2="${W}" y2="${H + 6}"/>` : "") + (o.achsen?.unten ? `<line x1="-6" y1="${H}" x2="${W + 6}" y2="${H}"/>` : "");
+    let pk = ""; for (let y = 0; y <= o.h; y++) for (let x = 0; x <= o.w; x++) { const i = p.findIndex(q => q[0] === x && q[1] === y); pk += `<button class="ab-fig-pkt${i === 0 ? " start" : i > 0 ? " an" : ""}" data-a="figEgPunkt" data-key="${key}" data-offen="${o.offen ? 1 : ""}" data-x="${x}" data-y="${y}" style="left:${x * cs}px;top:${y * cs}px"></button>`; }
+    const ok = !fehler;
+    return `<div class="ab-fig-knoepfe ab-fig-reihe">${reiter}<button class="knopf" data-a="figEgPlus" data-key="${key}">+ ${wort}</button></div>
+      <div class="ab-fig-ed" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><g stroke="#c8d3e0" stroke-width="1">${gitter}</g><g stroke="#2d6cdf" stroke-width="2.4">${ach}</g>${andere}${pfad}</svg>${pk}</div>
+      <div class="ab-fig-status ${ok ? "ok" : ""}">${ok ? `${wort} ${ix + 1} passt.` : x(fehler)}</div>
+      <div class="ab-fig-knoepfe"><button class="knopf" data-a="figEgZurueck" data-key="${key}" ${p.length ? "" : "disabled"}>Letzten Punkt weg</button><button class="knopf" data-a="figEgNeu" data-key="${key}" ${p.length ? "" : "disabled"}>Neu zeichnen</button>${alle.length > 1 ? `<button class="knopf" data-a="figEgWeg" data-key="${key}">${wort} ${ix + 1} löschen</button>` : ""}</div>`;
+  }
+  const aktion = {
+    figEgPunkt(d, ds) {
+      const key = ds.key, e = liste(d, key)[d[key + "Idx"]], x0 = +ds.x, y0 = +ds.y, p = e.p = [...(e.p || [])], offen = !!ds.offen;
+      if (e.zu) { e.p = [[x0, y0]]; e.zu = false; return; }
+      if (p.length >= (offen ? 2 : 3) && p[0][0] === x0 && p[0][1] === y0) { e.zu = true; return; }
+      if (!offen && p.some(q => q[0] === x0 && q[1] === y0)) return;
+      const l = p[p.length - 1]; if (l && l[0] === x0 && l[1] === y0) return;
+      p.push([x0, y0]);
+    },
+    figEgZurueck(d, ds) { const key = ds.key, e = liste(d, key)[d[key + "Idx"]]; if (e.zu) e.zu = false; else e.p = (e.p || []).slice(0, -1); },
+    figEgNeu(d, ds) { const key = ds.key, e = liste(d, key)[d[key + "Idx"]]; e.p = []; e.zu = false; },
+    figEgWahl(d, ds) { const key = ds.key; liste(d, key); d[key + "Idx"] = Math.max(0, Math.min(d[key].length - 1, +ds.i || 0)); },
+    figEgPlus(d, ds) { const key = ds.key, a = liste(d, key); a.push({ p: [], zu: false }); d[key + "Idx"] = a.length - 1; },
+    figEgWeg(d, ds) { const key = ds.key, a = liste(d, key); if (a.length > 1) { a.splice(d[key + "Idx"], 1); d[key + "Idx"] = Math.max(0, d[key + "Idx"] - 1); } },
+  };
+  return { html, aktion, fertig, pruefe, liste };
+})();
 /* Zufall: nie dieselbe Aufgabe direkt neben (oder kurz nach) derselben – sonst neu würfeln, beste Variante behalten */
 const doppelNah = d => {
   if (!Array.isArray(d.items) || d.items.length < 2 || d.eigenAn) return 0;
@@ -965,6 +1013,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
+return { figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();
