@@ -481,7 +481,7 @@ function baueKopf() {
   kopf.innerHTML = `<div class="ab-titel">
     <a href="#/" class="ab-logo" data-tip="Startseite">${LOGO}</a>
     <div class="ab-name"><input id="abName" value="${esc(doc.name || "")}" spellcheck="false" ${geteilt ? "readonly" : ""} aria-label="Name des Blatts">${geteilt ? "" : `<button class="ab-name-pfeil" id="abBlaetter" data-tip="Blätter und Datei">${IC.pfeil}</button>`}</div>
-    ${geteilt ? "" : `<span class="ab-gesp" id="abGesp" data-tip="Gespeichert – alles wird automatisch gesichert">${IC.haken}</span><div class="ab-leiste" id="abBand"></div>`}
+    ${geteilt ? "" : `<div class="ab-leiste" id="abBand"></div>`}
     <div class="ab-titel-rechts">
       ${geteilt ? dunkelKnopf() + ik("abLoes", IC.auge, "Lösungen zeigen") + `<button class="ab-bearbeiten" id="abBearbeiten">${IC.text}<span>Bearbeiten</span></button><span class="ab-trenn"></span>` + ik("abSichern", IC.sichern, "Als Datei sichern") + ik("abWord", IC.word, "Word") + ik("abPdf", IC.pdf, "PDF") + ik("abDruck", IC.druck, "Drucken (Strg+P)")
         : ik("abRueck", IC.rueck, "Rückgängig (Strg+Z)") + ik("abVor", IC.vor, "Wiederholen (Strg+Y)") + ik("abWuerfelAlle", IC.wuerfel, "Alle Aufgaben neu würfeln (Umschalt+R)") + dunkelKnopf()
@@ -1119,7 +1119,7 @@ function zeichne() {
   const seitlich = wzSeitlich();
   const L0 = L;
   box.innerHTML = L0.seiten.map(p => { const L = seiteL(p); return `<div class="ab-seite ${p.fmt === "quer" ? "quer" : "hoch"}" data-seite="${p.nr}" style="width:${L.W * k}px;height:${L.H * k}px">${seiteSvg(L0, p, doc, { id: "e" })}${formatKnopf(p)}
-    ${lochMarken(p)}<div class="ab-treffer">${p.nr === 0 && L.kopf.h ? `<div class="ab-bs ab-kopfwahl ${wahl === "#kopf" ? "gewaehlt" : ""}" data-kopf="1" style="left:${pct(L.m + p.dx, L.W)};top:${pct(L.m + p.dy, L.H)};width:${pct(L.cw, L.W)};height:${pct(L.kopf.h + .5, L.H)}">${wahl === "#kopf" && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">Kopf</span><button data-k="hoch" data-tip="Linie höher (↑)">${IC.hoch}</button><button data-k="runter" data-tip="Linie tiefer (↓)">${IC.runter}</button><button data-k="linie" data-tip="${doc.s.kopfLinie === false ? "Linie zeigen" : "Linie entfernen (Entf)"}">${doc.s.kopfLinie === false ? IC.plus : IC.muell}</button></div>` : ""}</div>` : ""}${p.stuecke.map(st => {
+    ${lochMarken(p)}<div class="ab-treffer">${p.nr === 0 && !geteilt ? `<div class="ab-kopfrand" style="left:0;top:0;width:100%;height:${pct(Math.max(6, L.m + p.dy), L.H)}"></div>` : ""}${p.nr === 0 && L.kopf.h ? `<div class="ab-bs ab-kopfwahl ${wahl === "#kopf" ? "gewaehlt" : ""}" data-kopf="1" style="left:${pct(L.m + p.dx, L.W)};top:${pct(L.m + p.dy, L.H)};width:${pct(L.cw, L.W)};height:${pct(L.kopf.h + .5, L.H)}">${wahl === "#kopf" && !geteilt ? `<div class="ab-bs-wz"><span class="ab-bs-name">Kopf</span><button data-k="hoch" data-tip="Linie höher (↑)">${IC.hoch}</button><button data-k="runter" data-tip="Linie tiefer (↓)">${IC.runter}</button><button data-k="linie" data-tip="${doc.s.kopfLinie === false ? "Linie zeigen" : "Linie entfernen (Entf)"}">${doc.s.kopfLinie === false ? IC.plus : IC.muell}</button></div>` : ""}</div>` : ""}${p.stuecke.map(st => {
       const def = B[st.b.typ];
       const h = st.umbruch ? 0 : Math.max(st.h, 4);
       return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""}" data-id="${st.b.id}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
@@ -1135,8 +1135,23 @@ function zeichne() {
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.sym ? "sym" : ""} ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`; }).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
   $$(".ab-fmt", box).forEach(b => { b.onpointerdown = e => e.stopPropagation(); b.onclick = e => { e.stopPropagation(); if (b.dataset.seiteweg != null) seiteLoeschen(+b.dataset.seiteweg); else seiteFormat(+b.dataset.fmtseite); }; });
+  zonenEngen(box);
   inlinePos(); elPos(); mehrMarken(); a4Knopf(); linGriffe(); bibZiel();
   fmtZustand();
+}
+/* Klickflächen für Texte nur so breit wie der Text selbst (nicht über die ganze Zeile) */
+function zonenEngen(box) {
+  for (const seite of $$(".ab-seite", box)) {
+    const zonen = $$(".ab-zone.text:not(.aktiv)", seite); if (!zonen.length) continue;
+    const texte = [...seite.querySelectorAll(":scope > svg text")].map(t => t.getBoundingClientRect()).filter(r => r.width > 1);
+    for (const z of zonen) {
+      const r = z.getBoundingClientRect();
+      const drin = texte.filter(t => t.left >= r.left - 2 && t.left < r.right && t.top + t.height / 2 > r.top && t.top + t.height / 2 < r.bottom);
+      if (!drin.length) continue;                       // leeres Feld: ganze Breite bleibt anklickbar
+      const rechts = Math.max(...drin.map(t => t.right)), w = Math.min(r.width, Math.max(24, rechts - r.left + 6));
+      z.style.width = w + "px";
+    }
+  }
 }
 /* Werkzeuge am gewählten Baustein: senkrecht neben dem Blatt, damit nichts verdeckt wird; nur wenn dort kein Platz ist, oberhalb */
 function wzSeitlich() {
@@ -2713,6 +2728,8 @@ function binden() {
     if (ecke) { eckeZiehen(e, ecke.closest(".ab-bs").dataset.id, ecke.dataset.ecke); return; }
     const rand = e.target.closest(".ab-rand");
     if (rand) { randZiehen(e, rand.closest(".ab-bs").dataset.id, rand.dataset.rand); return; }
+    // Klick oben aufs Blatt (Rand über dem Kopf, auch wenn der Kopf aus ist): Kopf-Einstellungen
+    if (e.target.closest(".ab-kopfrand") && e.button === 0) { e.preventDefault(); if (wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } return; }
     if (e.target.closest(".ab-kopfwahl")) { if (!e.target.closest(".ab-bs-wz")) { if (wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } if (document.activeElement?.closest?.("#abEig, #abBand")) document.activeElement.blur(); setTimeout(() => feldFokus("titel", true)); } return; }
     const lg = e.target.closest(".ab-lgriff");
     if (lg) { linGriffZiehen(e, lg); return; }
@@ -2896,6 +2913,7 @@ function dateiZu() {
   if (/^#\/arbeitsblatt\/(alle|neu)/.test(location.hash)) { history.replaceState(null, "", "#/arbeitsblatt/" + doc.id); doc.geoeffnet = Date.now(); ABSpeicher.speichere(doc); }
   baueKopf(); zeigeEig(); planeRender();
 }
+const bAuswahl = new Set();
 let bAnsicht = lsGet("abAlle", { sort: "geaendert", klasse: "", fach: "", q: "" });
 function browserIn(h) {
   const docs = ABSpeicher.liste();
@@ -2917,7 +2935,8 @@ function browserIn(h) {
     // nach Ordnern gruppieren; Blätter ohne Ordner zuletzt
     const gruppen = new Map(); for (const d of ds) { const o = (d.s.ordner || "").trim(); if (!gruppen.has(o)) gruppen.set(o, []); gruppen.get(o).push(d); }
     const namen = [...gruppen.keys()].sort((a, b) => !a ? 1 : !b ? -1 : a.localeCompare(b, "de"));
-    const karte = d => { const f = fachVon(d); return `<div class="ab-karte ${d.id === doc.id ? "offen" : ""}" data-id="${d.id}"><div class="ab-karte-bild" data-vorschau="${d.id}"></div>
+    reihe = namen.flatMap(n => gruppen.get(n).map(d => d.id));
+    const karte = d => { const f = fachVon(d); return `<div class="ab-karte ${d.id === doc.id ? "offen" : ""} ${bAuswahl.has(d.id) ? "gewaehlt" : ""}" data-id="${d.id}"><div class="ab-karte-bild" data-vorschau="${d.id}"></div>
       <div class="ab-karte-text"><b>${esc(d.name || "Arbeitsblatt")}</b><span>${[d.s.klasse ? "Klasse " + d.s.klasse : "", FACH[f] || (f === "gemischt" ? "Gemischt" : ""), datum(d.geaendert)].filter(Boolean).map(esc).join(" · ")}</span></div>
       <div class="ab-karte-wz"><button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button></div></div>`; };
     $("#abAlleListe").innerHTML = ds.length ? namen.map(n => `${gruppen.size > 1 || n ? `<h3 class="ab-alle-ordner">${esc(n || "Ohne Ordner")}<small>${gruppen.get(n).length}</small></h3>` : ""}<div class="ab-alle-raster">${gruppen.get(n).map(karte).join("")}</div>`).join("")
@@ -2925,8 +2944,30 @@ function browserIn(h) {
     // Vorschauen erst zeichnen, wenn sie sichtbar werden
     const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target); const d = ABSpeicher.holen(e.target.dataset.vorschau); if (d) { migrieren(d); e.target.innerHTML = vorschau(d); } }), { root: h, rootMargin: "200px" });
     $$("[data-vorschau]", h).forEach(el => io.observe(el));
+    auswahlLeiste();
+  };
+  /* Mehrfachauswahl wie im Explorer: Strg/⌘ einzeln, Umschalt einen Bereich */
+  let reihe = [], anker = null;
+  const auswahlLeiste = () => {
+    let l = $("#abAlleWahl");
+    if (!bAuswahl.size) { l?.remove(); return; }
+    if (!l) { l = document.createElement("div"); l.id = "abAlleWahl"; l.className = "ab-alle-wahl"; h.appendChild(l); }
+    l.innerHTML = `<b>${bAuswahl.size} ausgewählt</b><button data-w="kopie">${IC.kopie}<span>Duplizieren</span></button><button data-w="weg">${IC.muell}<span>Löschen</span></button><button data-w="zu" class="ab-ik klein" data-tip="Auswahl aufheben (Esc)">${IC.zu}</button>`;
+    l.onclick = async e => {
+      const w = e.target.closest("[data-w]")?.dataset.w; if (!w) return;
+      if (w === "zu") { bAuswahl.clear(); liste(); return; }
+      const ids = reihe.filter(id => bAuswahl.has(id));
+      if (w === "weg") {
+        if (!confirm(`${ids.length === 1 ? "Das Blatt" : ids.length + " Blätter"} wirklich löschen? Das lässt sich nicht rückgängig machen.`)) return;
+        const war = ids.includes(doc.id); for (const id of ids) await ABSpeicher.loesche(id); bAuswahl.clear();
+        if (war) location.hash = "#/arbeitsblatt/alle/" + Date.now(); else browserIn(h); return;
+      }
+      if (w === "kopie") { for (const id of ids) { const d = ABSpeicher.holen(id); if (!d) continue; const n = JSON.parse(JSON.stringify(d)); n.name = (d.name || "Arbeitsblatt") + " (Kopie)"; await ABSpeicher.neu(n); } ABSpeicher.setze(doc.id); bAuswahl.clear(); browserIn(h); }
+    };
   };
   liste();
+  h.onkeydown = e => { if (e.key === "Escape" && bAuswahl.size) { e.stopPropagation(); bAuswahl.clear(); liste(); } };
+  if (!h.hasAttribute("tabindex")) h.setAttribute("tabindex", "-1");
   const merke = () => lsSet("abAlle", bAnsicht);
   $("#abAlleSuche").oninput = e => { bAnsicht.q = e.target.value; merke(); liste(); };
   $("#abAlleSort").onchange = e => { bAnsicht.sort = e.target.value; merke(); liste(); };
@@ -2935,6 +2976,13 @@ function browserIn(h) {
   $("#abAlleListe").onclick = async e => {
     const k = e.target.closest(".ab-karte"); if (!k) return;
     const d = ABSpeicher.holen(k.dataset.id), a = e.target.closest("[data-a]")?.dataset.a;
+    if (!a && (e.ctrlKey || e.metaKey || e.shiftKey)) {
+      e.preventDefault(); h.focus({ preventScroll: true });
+      if (e.shiftKey && anker && reihe.includes(anker)) { const i = reihe.indexOf(anker), j = reihe.indexOf(d.id); if (!(e.ctrlKey || e.metaKey)) bAuswahl.clear(); reihe.slice(Math.min(i, j), Math.max(i, j) + 1).forEach(id => bAuswahl.add(id)); }
+      else { bAuswahl.has(d.id) ? bAuswahl.delete(d.id) : bAuswahl.add(d.id); anker = d.id; }
+      $$(".ab-karte[data-id]", h).forEach(x => x.classList.toggle("gewaehlt", bAuswahl.has(x.dataset.id))); auswahlLeiste(); return;
+    }
+    if (!a && bAuswahl.size) { bAuswahl.clear(); }
     if (a === "weg") { if (confirm(`„${d.name}“ wirklich löschen? Das lässt sich nicht rückgängig machen.`)) { const war = d.id === doc.id; await ABSpeicher.loesche(d.id); if (war) location.hash = "#/arbeitsblatt/alle/" + Date.now(); else browserIn(h); } return; }
     if (a === "kopie") { const n = JSON.parse(JSON.stringify(d)); n.name = (d.name || "Arbeitsblatt") + " (Kopie)"; await ABSpeicher.neu(n); ABSpeicher.setze(doc.id); browserIn(h); return; }
     if (d.id === doc.id) dateiZu(); else location.hash = "#/arbeitsblatt/" + d.id;
