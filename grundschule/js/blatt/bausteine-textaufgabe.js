@@ -152,7 +152,8 @@ baustein("textaufgabe", {
       if (art === "karo") {
         // Lösungsblatt: Rechenweg in die Kästchen (bei Bedarf in zwei Spalten, notfalls mehr Zeilen)
         const rw = c.loes && AB.TA_RECHNUNG?.[d.aufgabe] ? rechenweg(AB.TA_RECHNUNG[d.aufgabe], wF, Math.max(1, Math.round(h / 5)), fam) : null;
-        const k = S.rechenKaro(0, y, wF, rw ? Math.max(h, rw.zeilen * 5) : h); svg += k.svg + (rw ? S.g(0, y, rw.svg) : ""); y += k.h + 3;
+        // Lösungsblatt: nur so viele Kästchen wie nötig
+        const k = S.rechenKaro(0, y, wF, rw ? rw.zeilen * 5 : h); svg += k.svg + (rw ? S.g(0, y, rw.svg) : ""); y += k.h + 3;
       }
       else if (art === "linien") { const la = antwortLin(c, d), Lr = lineatur(la, wF, Math.max(1, Math.round(h / AB.LINEATUR[la].raster)), { ohneHaus: true }); svg += S.g(0, y, Lr.svg); y += Lr.h + 3; }
       else {
@@ -210,7 +211,7 @@ function rechenweg(zeilen, w, verfuegbar, fam) {
       const ts = 11.5, dd = ts * .3528, o = { w: (cols - 3) * KS, size: ts, fam, farbe: F, lh: KS / dd, ohneTx: true };
       const n = AB.txPause ? AB.txPause(() => satz(t0(z), o).zeilen.length) : satz(t0(z), o).zeilen.length;
       const auf = KS - ((KS - dd) / 2 + dd * .8) - .35;   // Grundlinie knapp über der Kästchenlinie
-      return { breite: cols - 2, zeilen: n, abstand: true, zeichne: (c0, r0) => satz(t0(z), { ...o, x0: c0 * KS + .6, y0: r0 * KS + auf }).svg };
+      return { art: "text", breite: cols - 2, zeilen: n, abstand: true, zeichne: (c0, r0) => satz(t0(z), { ...o, x0: c0 * KS + .6, y0: r0 * KS + auf }).svg };
     }
     if (/^[+-] /.test(z)) {
       const op = z[0], ns = z.slice(2).split("|").map(x => x.trim().replace(/\s/g, ""));
@@ -219,7 +220,7 @@ function rechenweg(zeilen, w, verfuegbar, fam) {
       const erg = r.toFixed(dez).replace(".", ",");
       const alle = [...ns, erg], ganz = Math.max(...alle.map(n => n.split(",")[0].length));
       const breite = 1 + ganz + (dez ? 1 + dez : 0) + 1;
-      return { breite, zeilen: ns.length + 1, abstand: true, zeichne: (c0, r0) => {
+      return { art: "schriftlich", breite, zeilen: ns.length + 1, abstand: true, zeichne: (c0, r0) => {
         let o = "";
         alle.forEach((n, i) => {
           const [g, d0 = ""] = n.split(","), start = c0 + 1 + ganz - g.length;
@@ -232,26 +233,29 @@ function rechenweg(zeilen, w, verfuegbar, fam) {
         return o;
       } };
     }
-    const t = z.replace(/(\d) (?=\d{3}(?!\d))/g, "$1").replace(/\s+/g, " ").replace(/-/g, "−");
-    const gl = t.indexOf("=");
-    const b = { breite: t.length + 1, zeilen: 1, gl, t, zeichne: (c0, r0) => [...b.t].map((ch, j) => zeichen(ch, c0 + j, r0)).join("") };
+    // Kästchenschrift ohne Lücken: Zahl, Rechenzeichen und Einheit direkt nebeneinander (nur „R“ für Rest bekommt Abstand)
+    const t = z.replace(/^Ü:\s*/, "Ü:\u0002").replace(/ R /g, "\u0001").replace(/\s+/g, "").replace(/\u0001/g, " R ").replace(/\u0002/g, " ").replace(/-/g, "−");
+    const b = { art: "zeile", breite: t.length, zeilen: 1, t, zeichne: (c0, r0) => [...b.t].map((ch, j) => zeichen(ch, c0 + j, r0)).join("") };
     return b;
   });
-  // anordnen: einspaltig; reicht der Platz nicht, zweispaltig (wenn die Blöcke in eine halbe Breite passen)
-  const lauf = (spalten) => {
-    const sb = Math.floor(cols / spalten), pos = []; let sp = 0, r = 1, max = 0;   // oben eine Zeile, links eine Spalte frei
-    const hoehe = bloecke.reduce((a, b) => a + b.zeilen + (b.vor || 0), 0), ziel = Math.ceil(hoehe / spalten);
-    bloecke.forEach((b, i) => { b.vor = i > 0 && (b.abstand || bloecke[i - 1].abstand) ? 1 : 0; });
-    for (const b of bloecke) {
-      if (r > 1) r += b.vor;
-      if (spalten > 1 && sp < spalten - 1 && r > 1 && r + b.zeilen > Math.max(ziel + 1, verfuegbar)) { sp++; r = 1; }
-      pos.push([sp * sb + 1, r]); r += b.zeilen; max = Math.max(max, r);
+  // anordnen wie im Heft: oben eine Zeile und links eine Spalte frei; Rechenzeilen untereinander,
+  // schriftliche Rechnungen rechts daneben, solange der Platz reicht – das spart Höhe
+  const pos = [], frei = cols - 1;
+  let regal = null, r = 1, max = 1;
+  bloecke.forEach((b, i) => {
+    const vorher = bloecke[i - 1], art = b.art;
+    if (regal && art === "zeile" && regal.nurZeilen) { pos.push([1, regal.top + regal.h]); regal.h += 1; regal.x = Math.max(regal.x, 1 + b.breite); }
+    else if (regal && art === "schriftlich" && regal.x + 2 + b.breite <= frei) { pos.push([regal.x + 2, regal.top]); regal.x += 2 + b.breite; regal.h = Math.max(regal.h, b.zeilen); regal.nurZeilen = false; }
+    else {
+      const top = regal ? regal.top + regal.h + (b.abstand || vorher?.abstand || !regal.nurZeilen ? 1 : 0) : 1;
+      // schriftliche Rechnung, die rechts nicht mehr passt: direkt unter die vorige schriftliche Rechnung (gleiche Spalte)
+      const x0 = art === "schriftlich" && vorher?.art === "schriftlich" ? pos[i - 1][0] : 1;
+      regal = { top, h: b.zeilen, x: x0 + b.breite, nurZeilen: art === "zeile" };
+      pos.push([x0, top]);
     }
-    return { pos, max: max + 1, passt: bloecke.every(b => b.breite <= sb - 2) };   // unten ebenfalls eine Zeile Luft
-  };
-  let L = lauf(1);
-  if (L.max > verfuegbar) { const L2 = lauf(2); if (L2.passt && L2.max < L.max) L = L2; }
-  return { svg: bloecke.map((b, i) => b.zeichne(L.pos[i][0], L.pos[i][1])).join(""), zeilen: L.max };
+    max = Math.max(max, regal.top + regal.h);
+  });
+  return { svg: bloecke.map((b, k) => b.zeichne(pos[k][0], pos[k][1])).join(""), zeilen: max + 1 };   // unten eine Zeile frei
 }
 /* Text in Informationen und Frage/Auftrag teilen */
 function infoFrage(t) {
