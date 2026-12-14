@@ -44,5 +44,21 @@ Object.assign(window.NACHBARN_INFO, {
     "Möhren|Zwiebeln": ["Oft heißt es, der Duft halte Möhren- und Zwiebelfliege fern. Laut Bayerischer Gartenakademie klappt diese Abwehr nur in wenigen Fällen, und die Nährstoff- und Wasseransprüche passen nicht zusammen – sie empfiehlt die Kombination nicht.",
       [["LWG Bayern", "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf"]]],
   },
+  /* Max. Durchwurzelungstiefe in cm (Hauptentnahme): ALB Bayern, Beratungsblatt fgb2 „Beachtung der Durchwurzelungstiefe bei der Bewässerung“, Tab. 3, Stand 05/2025 – [cm, Begriff im Blatt] */
+  wurzel: {
+    Blumenkohl: [60], Buschbohnen: [60], Chicorée: [60], Erbsen: [60], Feldsalat: [15], Fenchel: [60], Gurken: [40], Kohlrabi: [30], Kohl: [60],
+    Möhren: [60], Kopfsalat: [30], "Rote Bete": [60], Sellerie: [60], Stangenbohnen: [60], Spinat: [60], Zucchini: [60], Erdbeeren: [30],
+    Kartoffeln: [60], Lauch: [60], "Radieschen/Rettich": [15, "Radieschen"], Zwiebeln: [60, "Sommerzwiebeln"],
+  },
+  /* Tab. 5 (S. 40): v = Vorkultur (wächst schnell), h = Hauptkultur – [Art, Begriff im Buch] */
+  kultur: {
+    Kohlrabi: ["v"], Kopfsalat: ["v"], Möhren: ["v"], "Radieschen/Rettich": ["v", "Radieschen"], Spinat: ["v"],
+    Erbsen: ["h"], Buschbohnen: ["h", "Bohnen"], Stangenbohnen: ["h", "Bohnen"], Kartoffeln: ["h"], Kohl: ["h", "Kohlarten"], Zucchini: ["h"],
+    Lauch: ["h"], Zwiebeln: ["h"], Tomaten: ["h"], Paprika: ["h"],
+  },
+  hoch: ["Stangenbohnen", "Tomaten"],
+  niedrig: ["Kopfsalat", "Pflücksalat", "Feldsalat", "Radieschen/Rettich", "Erdbeeren", "Spinat"],
+  alb: ["ALB Bayern", "https://www.dlg.org/fileadmin/downloads/Postitionspapier/Durchwurzelungstiefen.pdf"],
+  fenchel: ["Khammassi u. a. 2022", "https://doi.org/10.1007/s42250-022-00571-6"],
   lwg: ["LWG Bayern", "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf"],
 });
