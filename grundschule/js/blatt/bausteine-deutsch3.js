@@ -289,12 +289,18 @@ baustein("zeitformen", {
     const bsum = bedarf.reduce((a, b) => a + b, 0), rest = c.w - bsum;
     const cws = rest >= 0 ? bedarf.map(b0 => b0 + rest / bedarf.length) : bedarf.map(b0 => b0 * c.w / bsum), xs = cws.map((_, i) => cws.slice(0, i).reduce((a, b) => a + b, 0));
     // Köpfe umbrechen statt ineinanderlaufen; Zellen: lange Formen etwas kleiner, notfalls zweizeilig
-    const oh = { ...o, size: c.size * .85, b: true }, kt = spalten.map((s0, i) => satz([{ t: kopfText(s0.k), b: true }], { w: cws[i] - 2, size: oh.size, fam: c.fam, lh: 1.1, align: "mitte", x0: xs[i] + 1, y0: 0 }));
+    const oh = { ...o, size: c.size * .85, b: true }, kt = spalten.map((s0, i) => {
+      /* Kopf: umbrechen, an Silben trennen, notfalls verkleinern – nie buchstabenweise zerhacken */
+      const k = AB.kopfZeilen(kopfText(s0.k), cws[i] - 2, oh, 4), lh = k.size * PT * 1.15;
+      return { h: k.z.length * lh, svg: k.z.map((t, j) => txt(xs[i] + cws[i] / 2, j * lh + k.size * PT * .8, t, { ...oh, size: k.size, anchor: "mitte" })).join("") };
+    });
     const kh = Math.max(zh, ...kt.map(t => t.h + 2.4));
     spalten.forEach((_, i) => { svg += S.rect(xs[i], 0, cws[i], kh, { fill: "#eef1f4", d: .35 }) + `<g transform="translate(0 ${r2((kh - kt[i].h) / 2)})">${kt[i].svg}</g>`; });
     y = kh;
     // eine Schriftgröße je Spalte: lange Formen machen die ganze Spalte etwas kleiner (nicht nur einzelne Zellen)
-    const spGr = spalten.map((s0, i) => Math.min(o.size, ...formen.map(f => { const tb = txtBreite(f[s0.k] || "", o); return tb > cws[i] - 4 ? Math.max(o.size * .8, o.size * (cws[i] - 4) / tb) : o.size; })));
+    const spGr = spalten.map((s0, i) => Math.min(o.size, ...formen.map(f => { const tb = txtBreite(f[s0.k] || "", o); return tb > cws[i] - 4 ? Math.max(o.size * .8, o.size * (cws[i] - 4) / tb) : o.size; }),
+      /* jedes einzelne Wort (z. B. „schreibt“) muss ungetrennt passen – dafür notfalls bis zur halben Größe */
+      ...formen.flatMap(f => String(f[s0.k] || "").split(/\s+/).filter(Boolean).map(w => { const tb = txtBreite(w, o); return tb > cws[i] - 4 ? Math.max(o.size * .5, o.size * (cws[i] - 4) / tb) : o.size; }))));
     d.items.forEach((it, r) => {
       const form = formen[r];
       const zellen = spalten.map((s0, i) => { const t = form[s0.k], cw = cws[i], sz = spGr[i]; return satz(t, { w: cw - 4, size: sz, fam: c.fam, lh: 1.1, x0: xs[i] + 2, y0: 0, farbe: s0.i < 0 || it.sicht[s0.i] ? undefined : L }); });

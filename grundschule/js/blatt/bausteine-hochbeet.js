@@ -149,17 +149,22 @@ const R = {
     const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.min(c.size, 11) }, ob = { ...os, b: true }, nf = +d.felder === 16 ? 4 : 2;
     let y = 0, svg = ""; const br = [];
     if (d.tabelle !== false) { const t = tabelle(c, 0); svg += t.svg; y = t.y; br.push(y); }
-    const g = Math.min(c.w * (nf === 4 ? .62 : .5), nf === 4 ? 110 : 80), z = g / nf;
-    for (let i = 0; i < nf; i++) for (let k = 0; k < nf; k++) svg += S.rect(k * z, y + i * z, z, z, { farbe: FARBE.tinte, d: .35 });
-    svg += S.rect(0, y, g, g, { farbe: FARBE.tinte, d: .7 });
-    svg += txt(g / 2, y + g + 4.5, nf === 4 ? "1 m × 1 m: 16 Felder" : "50 cm × 50 cm: 4 Felder", { ...os, anchor: "mitte", farbe: FARBE.grau });
-    const tx = g + 6, tw = c.w - tx, cols = [["Pflanze", .4], ["Felder", .17], ["pro Feld", .2], ["Pflanzen", .23]].map(([t, f]) => [t, f * tw]), rh = 9, rows = nf === 4 ? 6 : 4;
-    let x = tx; cols.forEach(([t, w], i) => { svg += txt(x + w / 2, y + rh / 2 + os.size * PT * .33, t, { ...ob, anchor: "mitte" }); if (i) svg += S.linie(x, y, x, y + rh * (rows + 1), { farbe: FARBE.tinte, d: .3 }); x += w; });
-    for (let r = 1; r <= rows; r++) svg += S.linie(tx, y + r * rh, c.w, y + r * rh, { farbe: r === 1 ? FARBE.tinte : FARBE.hell, d: r === 1 ? .35 : .25 });
-    svg += S.rect(tx, y, tw, rh * (rows + 1), { farbe: FARBE.tinte, d: .35, rx: 1.2 });
-    const ty = y + rh * (rows + 1) + 7;
+    /* Raster links, Rechentabelle rechts daneben – reicht der Platz nicht (unter 55 mm), steht die Tabelle unter dem Raster */
+    const neben = c.w - Math.min(c.w * (nf === 4 ? .62 : .5), nf === 4 ? 110 : 80) - 6 >= 55;
+    const g = neben ? Math.min(c.w * (nf === 4 ? .62 : .5), nf === 4 ? 110 : 80) : Math.min(c.w, nf === 4 ? 80 : 60), z = g / nf, gx = neben ? 0 : (c.w - g) / 2;
+    for (let i = 0; i < nf; i++) for (let k = 0; k < nf; k++) svg += S.rect(gx + k * z, y + i * z, z, z, { farbe: FARBE.tinte, d: .35 });
+    svg += S.rect(gx, y, g, g, { farbe: FARBE.tinte, d: .7 });
+    const lab = nf === 4 ? "1 m × 1 m: 16 Felder" : "50 cm × 50 cm: 4 Felder";
+    svg += txt(gx + g / 2, y + g + 4.5, lab, { ...os, size: Math.min(os.size, g / Math.max(1, txtBreite(lab, { ...os, size: 1 }))), anchor: "mitte", farbe: FARBE.grau });
+    if (!neben) { y += g + 9; br.push(y); }
+    const tx = neben ? g + 6 : 0, tw = c.w - tx, cols = [["Pflanze", .4], ["Felder", .17], ["pro Feld", .2], ["Pflanzen", .23]].map(([t, f]) => [t, f * tw]), rh = 9, rows = nf === 4 ? 6 : 4;
+    const kh = AB.kopfHoehe(cols, ob, rh), TH = kh + rh * rows;
+    let x = tx; cols.forEach(([t, w], i) => { svg += AB.kopfZelle(x, y, w, kh, t, ob); if (i) svg += S.linie(x, y, x, y + TH, { farbe: FARBE.tinte, d: .3 }); x += w; });
+    for (let r = 0; r < rows; r++) svg += S.linie(tx, y + kh + r * rh, c.w, y + kh + r * rh, { farbe: r === 0 ? FARBE.tinte : FARBE.hell, d: r === 0 ? .35 : .25 });
+    svg += S.rect(tx, y, tw, TH, { farbe: FARBE.tinte, d: .35, rx: 1.2 });
+    const ty = y + TH + 7;
     svg += txt(tx, ty, "Insgesamt:", { ...o, farbe: FARBE.grau }) + linie0(tx + txtBreite("Insgesamt:", o) + 2, ty + 1.2, c.w);
-    y += Math.max(g + 7, ty - y + 4); br.push(y);
+    y += neben ? Math.max(g + 7, ty - y + 4) : ty - y + 4; br.push(y);
     return { h: y, svg, br };
   },
 };

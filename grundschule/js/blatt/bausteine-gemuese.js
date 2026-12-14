@@ -133,6 +133,23 @@ const R = {
     const l = d.paarListe, o = { fam: c.fam, size: c.size }, rh = Math.max(10, fsz(c) * 2.5), s = 5, fl = txtBreite("schlechte Nachbarn", { ...o, size: c.size * .85 });
     const sp1 = c.w - fl - s - 6, sp0 = sp1 - txtBreite("gute Nachbarn", { ...o, size: c.size * .85 }) - s - 9;
     let svg = "", y = 0; const br = [];
+    /* Schmalform: passt das längste Paar nicht vor die Ankreuzfelder, steht das Paar oben und die Felder darunter */
+    const ok = { ...o, size: c.size * .85 }, gl = txtBreite("gute Nachbarn", ok), pw = Math.max(...l.map(p => txtBreite(`${p[0]} + ${p[1]}`, o)));
+    if (pw + 3 > sp0) {
+      const nebeneinander = s + 2 + gl + 6 + s + 2 + fl <= c.w, zr = 7.5;
+      l.forEach((p, i) => {
+        const k = AB.kopfZeilen(`${p[0]} + ${p[1]}`, c.w, o, 2), lh = k.size * PT * 1.15, th = k.z.length * lh + 3, ih = th + (nebeneinander ? 1 : 2) * zr + 1.5;
+        svg += `<rect data-item="${i}" x="0" y="${r2(y)}" width="${r2(c.w)}" height="${r2(ih)}" fill="#fff" fill-opacity="0"/>`;
+        k.z.forEach((t, j) => { svg += txt(0, y + 1.5 + j * lh + k.size * PT * .85, t, { ...o, size: k.size }); });
+        [["gute Nachbarn", "g"], ["schlechte Nachbarn", "r"]].forEach(([t, kk], j) => {
+          const x = nebeneinander && j ? s + 2 + gl + 6 : 0, yy = y + th + (nebeneinander ? 0 : j * zr);
+          svg += kasten(x, yy + (zr - s) / 2, s) + txt(x + s + 2, yy + zr / 2 + fsz(c) * .3, t, ok);
+          if (c.loes && p[2] === kk) svg += haken(x + s / 2, yy + zr / 2, s * 1.3);
+        });
+        y += ih; svg += S.linie(0, y, c.w, y, { farbe: FARBE.hell, d: .25 }); br.push(y);
+      });
+      return { h: y, svg, br };
+    }
     l.forEach((p, i) => {
       svg += `<rect data-item="${i}" x="0" y="${r2(y)}" width="${r2(c.w)}" height="${r2(rh)}" fill="#fff" fill-opacity="0"/>`;
       svg += txt(0, y + rh / 2 + fsz(c) * .35, `${p[0]} + ${p[1]}`, o);
@@ -188,8 +205,27 @@ const R = {
       const t = satz(wm, { w: c.w - 8, ...os, x0: 4, y0: 3, align: "mitte" });
       svg += S.rect(.2, .2, c.w - .4, t.h + 6, { farbe: FARBE.hell, rx: 2.5, d: .35 }) + t.svg; y += t.h + 11;
     }
-    const y1 = y, br = [];
-    FOLGE_K.forEach((t, i) => { svg += S.rect(i * cw + .5, y1, cw - 1, kh, { fill: ["#e6f5d6", "#fde9c8", "#dbe8fb"][i], farbe: "none", rx: 2 }) + txt(i * cw + cw / 2, y1 + kh / 2 + fsz(c) * .35, t, { ...os, anchor: "mitte", b: true }); });
+    const y1 = y, br = [], FARBEN = ["#e6f5d6", "#fde9c8", "#dbe8fb"];
+    /* Schmalform: passen Köpfe oder Pflanzen nicht in ein Drittel, wird jede Folge ein Block mit drei Zeilen (Schild links, Pflanze rechts) */
+    const zuEng = [...FOLGE_K.map(t => txtBreite(t, { ...os, b: true }) + 3), ...zeilen.flatMap(z => FOLGE[z].map(w => txtBreite(w, o) * .85 + 3))].some(b0 => b0 > cw);
+    if (zuEng) {
+      const sw = Math.min(c.w * .45, Math.max(...FOLGE_K.map(t => txtBreite(t, { ...os, b: true }))) + 4), vx = sw + 2, vw = c.w - vx, zr = Math.max(8, fsz(c) * 2);
+      /* einheitliche Schriftgröße je Spalte: Schilder gleich groß, Pflanzennamen gleich groß */
+      const ks = { ...os, b: true, size: Math.min(...FOLGE_K.map(t => AB.kopfZeilen(t, sw - 2, { ...os, b: true }, 1).size)) };
+      const vo = { ...o, size: Math.min(...zeilen.flatMap(z => FOLGE[z].map(w => AB.kopfZeilen(w, vw - 3, o, 2, zr - 1.5).size))) };
+      zeilen.forEach((z, i) => {
+        svg += `<rect data-item="${i}" x="0" y="${r2(y)}" width="${r2(c.w)}" height="${r2(3 * zr)}" fill="#fff" fill-opacity="0"/>`;
+        FOLGE[z].forEach((w, j) => {
+          const yy = y + j * zr;
+          svg += S.rect(0, yy + .6, sw, zr - 1.2, { fill: FARBEN[j], farbe: "none", rx: 1.5 }) + AB.kopfZelle(0, yy, sw, zr, FOLGE_K[j], ks, 1);
+          if (j === luecken[i]) { svg += linie0(vx, yy + zr - 2, c.w); if (c.loes) svg += AB.kopfZelle(vx, yy - 1, vw, zr, w, { ...vo, anchor: "links", farbe: L }, 2); }
+          else svg += AB.kopfZelle(vx, yy, vw, zr, w, { ...vo, anchor: "links" }, 2);
+        });
+        y += 3 * zr + 3; br.push(y - 1.5);
+      });
+      return { h: y - 3, svg, br };
+    }
+    FOLGE_K.forEach((t, i) => { svg += S.rect(i * cw + .5, y1, cw - 1, kh, { fill: FARBEN[i], farbe: "none", rx: 2 }) + txt(i * cw + cw / 2, y1 + kh / 2 + fsz(c) * .35, t, { ...os, anchor: "mitte", b: true }); });
     y += kh + 2;
     zeilen.forEach((z, i) => {
       svg += `<rect data-item="${i}" x="0" y="${r2(y)}" width="${r2(c.w)}" height="${r2(rh)}" fill="#fff" fill-opacity="0"/>`;

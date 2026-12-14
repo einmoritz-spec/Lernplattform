@@ -90,18 +90,22 @@ baustein("zucker", {
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, K = c.size * PT, z = zuckerZeilen(d), gw = +d.wuerfel || 3;
     if (!z.length) return { h: 10, svg: txt(0, 6, "Getränke eintragen.", { ...o, farbe: FARBE.grau }), br: [] };
-    const nw = Math.min(c.w * .3, Math.max(txtBreite("Getränk", { ...o, b: true }), ...z.map(e => txtBreite(e.n, o))) + 4), gwid = 24, ww = 18, mw = c.w - nw - gwid - ww;
-    const kh = K * 1.6 + 3, zh = Math.max(14, K * 1.3 + 6), kopf = ["Getränk", "Zucker in 100 ml", "Würfel", "So viele Zuckerwürfel"];
+    /* Spalten: feste Breiten, bei schmalem Baustein anteilig (die Würfel-Spalte braucht Platz zum Malen) */
+    let nw = Math.min(c.w * .3, Math.max(txtBreite("Getränk", { ...o, b: true }), ...z.map(e => txtBreite(e.n, o))) + 4), gwid = 24, ww = 18, mw = c.w - nw - gwid - ww;
+    if (mw < c.w * .3) { nw = c.w * .3; gwid = c.w * .2; ww = c.w * .16; mw = c.w - nw - gwid - ww; }
+    const ko = { ...o, size: c.size * .7, b: true }, kopf = ["Getränk", "Zucker in 100 ml", "Würfel", "So viele Zuckerwürfel"];
     const xs = [0, nw, nw + gwid, nw + gwid + ww], bs = [nw, gwid, ww, mw];
+    const kh = AB.kopfHoehe(kopf.map((t, i) => [t, bs[i]]), ko, K * 1.6 + 3), zh = Math.max(14, K * 1.3 + 6);
     let svg = "", y = 0;
-    kopf.forEach((t, i) => { svg += S.rect(xs[i], 0, bs[i], kh, { fill: "#eef1f4", d: .3 }); umbrechen(t, bs[i] - 2, { ...o, size: c.size * .7, b: true }).slice(0, 2).forEach((s, j, a) => svg += txt(xs[i] + bs[i] / 2, kh / 2 + K * .25 - (a.length - 1) * K * .36 + j * K * .72, s, { ...o, size: c.size * .7, b: true, anchor: "mitte" })); });
+    kopf.forEach((t, i) => { svg += S.rect(xs[i], 0, bs[i], kh, { fill: "#eef1f4", d: .3 }) + AB.kopfZelle(xs[i], 0, bs[i], kh, t, ko); });
     y = kh;
     z.forEach(e => {
       bs.forEach((b, i) => svg += S.rect(xs[i], y, b, zh, { d: .3 }));
-      svg += txt(2, y + zh / 2 + K * .33, e.n, o);
+      const fit = (t, w) => ({ ...o, size: Math.min(o.size, (w - 3) / Math.max(1, txtBreite(t, { ...o, size: 1 }))) });
+      svg += AB.kopfZelle(0, y, nw, zh, e.n, { ...o, anchor: "links" }, 2);
       const gText = e.g == null ? "" : String(e.g).replace(".", ",") + " g";
-      if (e.g != null && d.angabe !== false) svg += txt(nw + gwid / 2, y + zh / 2 + K * .33, gText, { ...o, anchor: "mitte" });
-      else if (c.loes && e.g != null) svg += txt(nw + gwid / 2, y + zh / 2 + K * .33, gText, { ...o, anchor: "mitte", farbe: FARBE.loes });
+      if (e.g != null && d.angabe !== false) svg += txt(nw + gwid / 2, y + zh / 2 + K * .33, gText, { ...fit(gText, gwid), anchor: "mitte" });
+      else if (c.loes && e.g != null) svg += txt(nw + gwid / 2, y + zh / 2 + K * .33, gText, { ...fit(gText, gwid), anchor: "mitte", farbe: FARBE.loes });
       if (c.loes && e.g != null) {
         const n = Math.round(e.g / gw), s = Math.min(5, (zh - 4)), proZ = Math.max(1, Math.floor((mw - 3) / (s + 1.2)));
         svg += txt(nw + gwid + ww / 2, y + zh / 2 + K * .33, "≈ " + n, { ...o, anchor: "mitte", farbe: FARBE.loes });
