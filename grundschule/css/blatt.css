@@ -1119,3 +1119,4 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-nrpop-raster button span{font-size:11px;font-weight:700;color:var(--grau);white-space:nowrap}
 .ab-nrpop-aus{display:flex;align-items:center;gap:8px;margin:10px 2px 0;font-size:13px;font-weight:600}
 .ab-nrpop-raster svg{fill:#16202b;stroke:none;stroke-width:0}
+.ab-bbk b{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
