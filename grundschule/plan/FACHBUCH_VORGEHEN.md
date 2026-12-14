@@ -49,3 +49,12 @@ Stand 13.12.2026: Geld komplett, Material 64 von 82 umgewandelt; Rest (Material 
 - Rezepte als Block: `:::rezept Name` mit Zeilen `portionen:`, `herd: nein|ja|Backofen`, `jahreszeit:`, `gruppe:` (eine aus `REZEPT_GRUPPEN` in `build.py`), `zeit:`, danach Zutaten (`- …`) und Schritte (`1. …`), Abschluss `:::`. Sie landen im Abschnitt „Rezepte“ und automatisch in der Rezeptübersicht (`:::rezeptuebersicht` in `kochen.md`, Filter nach Gruppe und „ohne Herd“).
 - Verweis auf ein anderes Thema: `[Text](#/thema/<fach>/<id>)`.
 - Bildersätze für „Bild und Wort“: `AB.bildsatz(id, { name, ordner, endung: ".webp", quelle, items: [{ f, w, a, z? }] })` – `z` (wofür?) nur mit Beleg; Beispiel `js/blatt/bausteine-bzfe.js`.
+
+## Broschüren und Steckbriefe (seit BMLEH, Dezember 2026)
+- Frei verteilbare Broschüren (BMLEH-Fibeln u. ä.) bekommen ein Kürzel in `literatur.json` mit `"pdf"` (Link aufs Original oder Datei unter `literatur/<reihe>/`) und `"reihe"`. Seitenversatz prüfen: Weicht die gedruckte Seite von der PDF-Seite ab, `versatz` setzen (z. B. `zgt`: +2) und im Text die gedruckten Seiten angeben.
+- Steckbriefe aus einer Broschüre als Block `:::steckbrief Name [[kürzel seiten]]` mit `Art:`, `Latein:` (nur wenn im Original), `bild:` (mehrere durch Komma), `gruppe:`, Feldern wie im Original und `Text:`; optional `bildtitel:` für den Galerietitel. Daraus entstehen automatisch: Karten im Thema, Unterkategorien im Arbeitsblatt-Baustein „Steckbrief“, Galeriebilder und Bildsätze für „Bild und Wort“ (je Thema, Gruppen ab vier Bildern).
+- Zeichnungen mit `tools/fachbuch/bild_holen.py --liste` als WebP holen; vorher Kontaktbogen sichten, keine Fotos mit Menschen.
+- Seitenangaben je `###`-Abschnitt in einer einzigen Angabe bündeln (`[[wb 8–9, 17–18, 23]]`); Material-Verweise `[[mat …]]` bleiben im Text an der Stelle, wo das Material gebraucht wird.
+- Zahlen aus älteren Heften mit Jahr nennen und mit aktuellen amtlichen Zahlen abgleichen (Beispiel: Baumartenanteile BWI 2012 → BWI 2022); Abweichungen und Fehler der Hefte in `plan/BMLEH_OFFEN.md` (bzw. einer eigenen Liste je Reihe) festhalten.
+- Wertungen eines Herausgebers (z. B. Sicht der Forstwirtschaft) als solche kennzeichnen und die Gegenposition in einem Satz nennen.
+

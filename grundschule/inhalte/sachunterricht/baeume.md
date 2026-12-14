@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Laub- und Nadelbäume erkennen, Blätter und Früchte sammeln, Bäume im Jahreslauf.
 lehrplan: lsa-s12-tiere, he-s-natur, th15-s-5, pr-nawi-tb4, pr-nawi-tb5, pr-ls-nawi12
 bild: sachunterricht/baum.svg
-buch: wf 12–43, 31, 80–81 | wb 3–5, 6, 10, 14, 16, 33, 66 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6
+buch: wf 12–43, 31, 80–81 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6
 schlagworte: Laubbaum, Nadelbaum, Strauch, Eiche, Buche, Ahorn, Linde, Kastanie, Fichte, Kiefer, Tanne, Lärche, Blätter, Früchte, Jahreslauf, Herbarium, Baumbestimmung
 ---
 ## Sachinfo
@@ -15,8 +15,12 @@ Ein **Baum** hat einen **Stamm**, der sich oben zur **Krone** verzweigt. Ein **S
 - **Laubbäume** haben breite Blätter, die sie meist im Herbst abwerfen: Eiche, Buche, Ahorn, Linde, Birke, Rosskastanie.
 - **Nadelbäume** haben schmale Nadeln und sind meist **immergrün**: Fichte, Kiefer, Tanne. Ausnahme: Die **Lärche** wirft im Herbst ihre Nadeln ab.
 
-### Bäume im Jahreslauf
-Frühling: Knospen und Blüten; Sommer: Laub und Früchte; Herbst: Laubfärbung und Laubfall – der Baum schützt sich so vor Wasserverlust im Winter; Winter: Knospen für das nächste Jahr sind schon da.
+### Bäume im Jahreslauf [[wb 12–13, 38, 51]]
+Frühling: Knospen und Blüten; Sommer: Laub und Früchte; Herbst: Laubfärbung und Laubfall; Winter: Knospen für das nächste Jahr sind schon da.
+- **Warum Laubbäume ihre Blätter abwerfen:** Über die Blätter verdunstet viel Wasser. Ist der Boden gefroren, können die Wurzeln nichts nachliefern – der Baum würde vertrocknen. Vor dem Laubfall holt er Nährstoffe aus den Blättern in Stamm und Wurzeln zurück; das Blattgrün wird abgebaut, die Herbstfärbung erscheint, ein Trenngewebe am Blattstiel schließt die Leitungsbahnen, dann fällt das Blatt.
+- **Warum Nadelbäume grün bleiben:** Ihre Nadeln haben einen dicken Wachsüberzug, eine feste Haut und versenkte Spaltöffnungen und verlieren kaum Wasser. Fichtennadeln bleiben meist vier bis sieben Jahre am Baum, Kiefernnadeln zwei bis drei, Tannennadeln bis zu elf Jahre.
+- **Knospen** werden schon im Spätsommer angelegt; im Frühjahr pumpt der Baum nur noch Wasser hinein.
+- **Frühblüher** wie Buschwindröschen, Scharbockskraut, Lerchensporn und Bärlauch nutzen das Licht im Buchenwald, bevor sich das Laubdach im Mai schließt; danach ziehen sie sich in ihre Speicherorgane zurück. Mehr bei [Frühblüher](#/thema/sachunterricht/fruehblueher).
 
 ### Bäume bestimmen
 Zur Bestimmung nutzt man **Blätter, Früchte, Rinde, Knospen und Wuchsform**:
@@ -26,9 +30,9 @@ Zur Bestimmung nutzt man **Blätter, Früchte, Rinde, Knospen und Wuchsform**:
 
 Ein **Bestimmungsschlüssel** führt über Ja-Nein-Fragen zum Ergebnis: Hat der Baum Blätter oder Nadeln? Sind die Blätter gelappt, gefingert, gefiedert oder ganzrandig? Das schult genaues Beobachten und logisches Denken.
 
-### Heimische Bäume im Porträt
+### Heimische Bäume im Porträt [[wb 17–18, 51]]
 - **Stieleiche:** gebuchtete Blätter, Eicheln, rissige Rinde; wird bis zu 800 Jahre alt, einzelne Bäume über 1.000 Jahre [[wf 24–25]]; Lebensraum für über 1.000 Tier- und Pflanzenarten [[wf 24–25]].
-- **Rotbuche:** glatte graue Rinde, ganzrandige Blätter, Bucheckern (essbar nur in kleinen Mengen, roh leicht giftig).
+- **Rotbuche:** glatte graue Rinde, ganzrandige Blätter, Bucheckern (roh leicht giftig).
 - **Bergahorn:** handförmige Blätter, Flügelfrüchte („Nasen“).
 - **Linde:** herzförmige Blätter, duftende Blüten, beliebt bei Bienen.
 - **Birke:** weiße Rinde, vier bis sieben Zentimeter große Blätter [[wf 14–15]].
@@ -36,11 +40,32 @@ Ein **Bestimmungsschlüssel** führt über Ja-Nein-Fragen zum Ergebnis: Hat der 
 - **Eberesche (Vogelbeere):** gefiederte Blätter, rote Beeren für Vögel.
 - **Fichte und Kiefer:** Nadelbäume mit Zapfen; die Kiefer hat Nadelpaare.
 
+### Die Posterbäume genauer [[wb 7–78]]
+Das Begleitheft zur Posterserie „Unsere Waldbäume“ (Stand 2019) beschreibt sechs Baumarten ausführlich; die Poster gibt es als Material [[mat wbp:1]] [[mat wbp:2]] [[mat wbp:3]] [[mat wbp:4]] [[mat wbp:5]] [[mat wbp:6]].
+- **Rotbuche – „Mutter des Waldes“:** Ihr dichtes Kronendach hält den Boden feucht und schattig; ihr Laub verrottet leicht und düngt den Boden. Steil nach oben gerichtete Äste leiten Regenwasser wie ein Trichter am glatten Stamm zu den Wurzeln. Ohne den Menschen wäre der größte Teil Deutschlands mit Buchen- und Buchenmischwäldern bedeckt. Im Buchenwald leben etwa 7.000 Tierarten. Die dünne Rinde bekommt leicht Sonnenbrand. Bucheckern gibt es reichlich nur in **Mastjahren**, alle sechs bis zehn Jahre.
+- **Eiche – Lichtbaumart:** Sie wächst nur, wo sie genug Licht bekommt, treibt im Frühjahr als letzte aus und mag es warm. Der **Eichelhäher** versteckt Eicheln im Boden und „pflanzt“ so neue Eichen. Früher trieb man Schweine zur Eichelmast in den Wald („Hutewald“), aus Eichenrinde (Lohe) wurde Gerbstoff für Leder gewonnen.
+- **Fichte – „Brotbaum“ der Forstwirtschaft:** wächst schnell, liefert ausgezeichnetes Bauholz und kann auf Freiflächen anwachsen. Auf nassen Böden bildet sie flache Tellerwurzeln und wird leicht vom Sturm geworfen. Die Zapfen hängen; bei Trockenheit öffnen sie sich, bei Regen schließen sie sich.
+- **Waldkiefer – Pionierbaum:** kommt mit Hitze, Trockenheit, Frost und armen Sandböden zurecht und reicht mit ihrer Pfahlwurzel tief in den Boden. Sie hat das größte natürliche Verbreitungsgebiet aller heimischen Bäume (von Spanien bis Sibirien); in Brandenburg wachsen auf rund 72 % der Waldfläche Kiefern. Ihre harzreichen Nadeln brennen bei Hitze leicht.
+- **Weißtanne – Schattenkünstlerin:** kann bis zu 100 Jahre im Schatten älterer Bäume ausharren („Schattenschlaf“) und wächst los, sobald Licht kommt. Rehe fressen gern ihre Knospen (**Wildverbiss**), deshalb ist sie selten geworden. Die Zapfen stehen aufrecht, die Nadeln pieksen nicht. Ihre Empfindlichkeit für Luftschadstoffe löste in den 1970er- und 80er-Jahren die Diskussion um das „Waldsterben“ aus.
+- **Vogelkirsche – „Mutter aller Süßkirschen“:** quergestreifte Rinde, weiße Blüten im April vor dem Laubaustrieb (ein großer Baum hatte rund eine Million Blüten), gelb-orangefarbenes Herbstlaub. Vögel verbreiten die Kerne. Saftdrüsen am Blattstiel locken Ameisen an, die den Baum von Raupen freihalten. Sie ist selten (0,4 % der Waldfläche).
+
+### Holz und was daraus wird [[wb 20–21, 26–27, 38–39, 48, 65]]
+- **Buche:** hart und zäh, für Möbel, Parkett, Paletten, Brennholz und sogar die Textilfaser „Modal“; mit rund 250 Verwendungen das vielseitigste heimische Holz. Gedämpft lässt es sich biegen (Wiener Kaffeehausstuhl).
+- **Eiche:** fest und dauerhaft, für Fachwerk, Schiffe und Fässer für Wein und Whisky.
+- **Fichte:** „das“ Bauholz für Balken, Bretter und Dachstühle; astreines Holz mit engen Jahresringen für Geigen und Gitarren; Rohstoff für Papier.
+- **Kiefer:** Bau- und Möbelholz; als „Grubenholz“ warnte es Bergleute, weil es knackt, bevor es bricht.
+- **Tanne:** ähnlich wie Fichte, aber harzfrei.
+
+**Jahresringe als Kalender:** Weil jedes Jahr ein Ring dazukommt und breite und schmale Ringe sich mit dem Wetter abwechseln, lässt sich mit Ringfolgen alter Hölzer bestimmen, wann ein Holz gewachsen ist (**Dendrochronologie**).
+
 ### Wuchs und Leben
 Ein Baum wächst **jährlich** in Länge und Dicke. Im Frühjahr bildet er helles, großes **Frühholz**, zum Herbst hin dunkles, schmales **Spätholz**: Ein **Jahresring** zeigt ein Jahr. Breite Ringe bedeuten ein gutes Wachstumsjahr [[wf 31]]. Bäume geben durch **Fotosynthese** **Sauerstoff** ab, binden **Kohlenstoffdioxid**, spenden Schatten und sind Lebensraum.
 
+### Wie alt werden Bäume? [[wb 80–81]]
+Sehr alte Bäume sind Ausnahmen: Der älteste Baum Deutschlands soll die Tanzlinde in Schenklengsfeld (Hessen) mit rund 1.120 Jahren sein. Im Wirtschaftswald werden die meisten Bäume geerntet, lange bevor sie an Altersschwäche sterben. Schon als Keimling ist die Konkurrenz groß: In einer Buchen-Naturverjüngung überleben im Durchschnitt nur drei von 10.000 Sämlingen die ersten 50 Jahre.
+
 ### Bäume im Klimawandel
-Trockenjahre, Hitze und Schädlinge (Borkenkäfer) setzen Fichten und Buchen zu. **Mischwälder** gelten als robuster als reine Fichtenwälder [[wf 80–81]].
+Trockenjahre, Hitze und Schädlinge (Borkenkäfer) setzen Fichten und Buchen zu. **Mischwälder** gelten als robuster als reine Fichtenwälder [[wf 80–81]]. Die Broschüren nennen noch die Fichte als häufigsten Baum (Bundeswaldinventur 2012). Nach der Bundeswaldinventur 2022 ist es inzwischen die Kiefer (22 %), vor Fichte (21 %), Buche (17 %) und Eiche (12 %); die Fichte hat seit 2012 rund 460.000 Hektar verloren. [[ohne Beleg]]
 
 > Merkhilfe Fichte/Tanne: „Die Fichte sticht, die Tanne nicht.“ Fichtenzapfen hängen, Tannenzapfen stehen.
 
@@ -262,7 +287,7 @@ Die **Eiche** hat Eicheln, die **Buche** Bucheckern und der **Ahorn** Flügelfr�
 Papier an den Stamm halten und mit Wachsmalkreide darüberreiben. Vergleiche die Muster verschiedener Bäume.
 
 ### Blätter pressen und durchrubbeln
-Blätter zwischen Zeitungspapier in dicke Bücher legen. Nach 1–2 Wochen sind sie trocken und können aufgeklebt werden. Oder Papier über ein Blatt legen und mit Wachsmalkreide durchrubbeln. Verschiedene Blätter vergleichen und ordnen.
+Blätter zwischen Zeitungspapier in dicke Bücher legen. Nach 1–2 Wochen sind sie trocken und können aufgeklebt werden – zum Beispiel in das Blattalbum zum Ausdrucken [[mat whb:1]]. Oder Papier über ein Blatt legen und mit Wachsmalkreide durchrubbeln. Verschiedene Blätter vergleichen und ordnen.
 
 ### Wasserverdunstung am Baum
 Eine Plastiktüte über einen belaubten Zweig stülpen und zubinden (am Baum oder abgeschnittener Zweig im Wasserglas). Nach einigen Stunden sind Tröpfchen zu sehen: Blätter geben Wasser ab.
@@ -272,7 +297,9 @@ Eine Plastiktüte über einen belaubten Zweig stülpen und zubinden (am Baum ode
 - **Waldtag mit Förster oder Försterin:** Erkundung im Wald.
 - **Bestimmungsschlüssel zum Ausklappen:** Mit Blättern selbst gestalten.
 - **Baumfreund-Spiel:** Mit verbundenen Augen einen Baum ertasten und wiederfinden.
-- **Baumscheibe untersuchen:** Jahresringe zählen, besondere Jahre erkennen (Trockenheit, Frost).
+- **Baumscheibe untersuchen:** Jahresringe zählen, besondere Jahre erkennen (Trockenheit, Frost); Holzproben von Buche, Eiche, Fichte und Kiefer vergleichen (Härte, Gewicht, Harz).
+- **Posterbäume:** Je Gruppe ein Poster der Serie „Unsere Waldbäume“ [[mat wbp:1]] [[mat wbp:4]] [[mat wbp:3]] [[mat wbp:2]] [[mat wbp:5]] [[mat wbp:6]]; die Bildlupen auf dem Poster mit dem Begleitheft erklären und der Klasse vorstellen.
+- **Mastjahr-Detektive:** Im Herbst Bucheckern und Eicheln zählen und mit dem Vorjahr vergleichen.
 - **Rindenmuseum:** Rindenstücke sammeln, Abdrücke machen.
 - **Baumkalender:** Austrieb, Blüte, Früchte, Laubfall notieren.
 - **Mein Baumname:** Warum heißt ein Baum so? Ortsnamen und Familiennamen (Eichhorn, Buchholz).
@@ -286,7 +313,7 @@ Eine Plastiktüte über einen belaubten Zweig stülpen und zubinden (am Baum ode
 - **Waldmemory:** Naturmaterialien paarweise suchen.
 
 ## Differenzierung
-- **Hilfen:** Bestimmungskarten mit Bildern, Zeichnungen, Partner-Suche.
+- **Hilfen:** Bestimmungskarten mit Bildern, Zeichnungen, Partner-Suche; Baum-Steckbriefe in einfacher Sprache: Ahorn [[wfe 8]], Birke [[wfe 10]], Buche [[wfe 14]], Eberesche [[wfe 18]], Eiche [[wfe 19]], Erle [[wfe 22]], Fichte [[wfe 23]], Kiefer [[wfe 33]], Lärche [[wfe 35]], Tanne [[wfe 44]].
 - **Fördern:** Laub- und Nadelbäume trennen, drei bis vier Arten sicher kennen.
 - **Fordern:** Bestimmungsschlüssel selbst entwickeln, Baumarten vergleichen, Klimawandel und Wald diskutieren.
 - **Sicherheit:** Giftige Früchte (Eibe, Goldregen, Kastanie), nicht in den Mund nehmen; Zecken beachten.
