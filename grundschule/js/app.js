@@ -408,7 +408,9 @@ function baueLeiste(eintraege) {
   if (eintraege[0]) markiere(eintraege[0].id);
 }
 
-/* ---------- Lehrplan ---------- */
+/* ---------- Lehrplan ----------
+   Eine Seite je Bereich (Seitenleisten-Eintrag); Knoten flach untereinander in einem Blatt.
+   Bausteine eines Knotens: Text links, Kompetenzliste rechts; benannte Listen als Raster; Stufen (Schuleingangsphase/Kl. 4) als zwei Spalten. */
 function blockSpalte(t) {
   if (/Schuleingangsphase und Klassenstufe/.test(t)) return "s0";
   if (/Schuleingangsphase$/.test(t)) return "s1";
@@ -417,9 +419,10 @@ function blockSpalte(t) {
 }
 // Fakultative Inhalte (im Lehrplan grau): ganze Punkte mit „~ “, Teile in {{…}}
 const fakText = t => esc(t).replace(/\{\{(.+?)\}\}/g, '<span class="fak">$1</span>');
-function listeHtml(l) {
-  return `<ul>${l.map(i => { const e = i.length - i.replace(/^\t+/, "").length, t = i.replace(/^\t+/, ""), fak = t.startsWith("~ ");
-    return `<li class="${e ? "e" + e : ""}${fak ? " fak" : ""}">${fakText(fak ? t.slice(2) : t)}</li>`; }).join("")}</ul>`;
+const punkte = h => { const t = h.split(/\s+•\s+/); return t.length < 2 ? h : `${t[0]}<ul class="lp-pu">${t.slice(1).map(x => `<li>${x}</li>`).join("")}</ul>`; };
+function listeHtml(l, kl = "") {
+  return `<ul class="${kl}">${l.map(i => { const e = i.length - i.replace(/^\t+/, "").length, t = i.replace(/^\t+/, ""), fak = t.startsWith("~ ");
+    return `<li class="${e ? "e" + e : ""}${fak ? " fak" : ""}">${punkte(fakText(fak ? t.slice(2) : t))}</li>`; }).join("")}</ul>`;
 }
 let lpPr = false;
 // „DAH SOWI 2“ / „TB NAWI 4“ im Perspektivrahmen verlinken
@@ -429,11 +432,124 @@ function prKopf(titel) {
   const i = titel.indexOf(" · ");
   if (i < 0) return esc(titel);
   const kz = titel.slice(0, i), kl = /^DAH/.test(kz) ? "dah" : /^TB/.test(kz) ? "tb" : "ls";
-  return `<span class="kz ${kl}">${esc(kz)}</span> ${esc(titel.slice(i + 3))}`;
+  return `<span class="kz ${kl}">${esc(kz)}</span>${esc(titel.slice(i + 3))}`;
 }
-function blockHtml(x) {
-  const t = x.t.replace(/ · Schuleingangsphase und Klassenstufe 4$/, "");
-  return `<div class="lp-b ${blockSpalte(x.t)}">${t ? `<div class="lp-bt">${esc(t)}</div>` : ""}${x.p.map(t => `<p>${prLinks(fakText(t))}</p>`).join("")}${x.o ? `<ol class="pr-nr">${x.o.map(([n, t]) => `<li value="${n}">${prLinks(fakText(t))}</li>`).join("")}</ol>` : ""}${x.l.length ? prLinks(listeHtml(x.l)) : ""}${(x.i || []).map(b => `<figure class="pr-abb"><img src="${esc(b.src)}" alt="" loading="lazy"><figcaption>${esc(b.t)}</figcaption></figure>`).join("")}</div>`;
+const lpLaenge = x => x.p.join(" ").length + x.l.join(" ").length + (x.o || []).reduce((a, [, t]) => a + t.length, 0);
+// kurze Einleitung vor einer Liste („Die Schülerinnen und Schüler können“) gehört zur Liste
+const istLeit = t => (t.length < 70 && !/[.!?]$/.test(t.trim())) || (t.length < 240 && /:\s*$/.test(t));
+const absatz = t => { const h = punkte(prLinks(fakText(t))); return h.includes("<ul") ? `<div class="lp-p">${h.replace(/^([^<]*)/, "<p>$1</p>")}</div>` : `<p>${h}</p>`; };
+function listeBox(x, mitTitel = true) {
+  const p = x.p.slice(), lead = p.length && istLeit(p[p.length - 1]) && x.l.length ? p.pop() : "";
+  const lang = x.l.length >= 6 && x.l.every(t => t.length < 95);
+  return `${mitTitel && x.t ? `<div class="lp-bt">${esc(x.t)}</div>` : ""}${p.map(absatz).join("")}${lead ? `<div class="lp-leit">${prLinks(fakText(lead))}</div>` : ""}${x.l.length ? prLinks(listeHtml(x.l, lang ? "lp-sp" : "")) : ""}`;
+}
+// ein Lauf unbenannter Blöcke: in Abschnitte mit je höchstens einer Liste teilen (jede Liste behält ihre Einleitung)
+function laufHtml(bs) {
+  const seg = []; let cur = [];
+  bs.forEach(x => {
+    if (x.l.length && cur.some(y => y.l.length)) {
+      // Einleitungsabsätze am Ende des alten Abschnitts gehören zur neuen Liste
+      const mit = []; while (cur.length && !cur[cur.length - 1].l.length && cur[cur.length - 1].p.some(istLeit)) mit.unshift(cur.pop());
+      seg.push(cur); cur = [...mit, x];
+    } else cur.push(x);
+  });
+  if (cur.length) seg.push(cur);
+  return seg.map(abschnittHtml).join("");
+}
+function abschnittHtml(bs) {
+  const ps = [], ls = []; let lead = "";
+  bs.forEach(x => { const p = x.p.slice(); if (x.l.length && p.length && istLeit(p[p.length - 1])) lead = p.pop(); ps.push(...p); ls.push(...x.l); });
+  const pl = ps.join(" ").length, lc = ls.join(" ").length + ls.length * 45;
+  if (pl > 260 && ls.length >= 3 && pl < lc * 2.1 && lc < pl * 2.4)
+    return `<div class="lp-tl"><div class="lp-text">${ps.map(absatz).join("")}</div><div class="lp-liste">${lead ? `<div class="lp-leit">${prLinks(fakText(lead))}</div>` : ""}${prLinks(listeHtml(ls, ls.length >= 4 ? "lp-sp" : ""))}</div></div>`;
+  return bs.map(x => `<div class="lp-b">${listeBox(x)}</div>`).join("");
+}
+function figurHtml(b) { return `<figure class="pr-abb"><img src="${esc(b.src)}" alt="" loading="lazy"><figcaption>${esc(b.t)}</figcaption></figure>`; }
+function knotenInhalt(k) {
+  let B = k.bloecke;
+  // Stufenspalten (Schuleingangsphase | Klassenstufe 4)
+  if (B.some(x => /Schuleingangsphase$|Klassenstufe 4$|Klassenstufen 3\/4$/.test(x.t)) && !B.some(x => /·/.test(x.t)) && !B.some(x => (x.i || []).length || x.o)) {
+    const sp = B.map(x => ({ x, s: blockSpalte(x.t) }));
+    const hatS1 = sp.some(v => v.s === "s1"), hatS2 = sp.some(v => v.s === "s2");
+    return `<div class="lp-zwei">${hatS1 && hatS2 ? `<div class="lp-zk s1">Schuleingangsphase</div><div class="lp-zk s2">${esc((sp.find(v => v.s === "s2").x.t.match(/Klassenstufen? [\d/]+$/) || ["Klassenstufe 4"])[0])}</div>` : ""}${sp.map(({ x, s }) => `<div class="lp-b ${hatS1 && hatS2 ? s : "s0"}">${listeBox({ ...x, t: !(hatS1 && hatS2) ? x.t : s === "s0" ? x.t.replace(/ ?· ?Schuleingangsphase und Klassenstufe 4$|^Schuleingangsphase und Klassenstufe 4$/, "") : "" })}</div>`).join("")}</div>`;
+  }
+  // Lernsituationen u. Ä. (Abbildungen, nummerierte Aufträge): Fluss mit Zwischenüberschriften, Bilder schweben rechts
+  if (B.some(x => (x.i || []).length || x.o)) {
+    return `<div class="lp-fluss">${B.map(x => `${x.t ? `<div class="lp-bt">${esc(x.t)}</div>` : ""}${(x.i || []).map(figurHtml).join("")}${x.p.map(absatz).join("")}${x.o ? `<ol class="pr-nr">${x.o.map(([n, t]) => `<li value="${n}">${prLinks(fakText(t))}</li>`).join("")}</ol>` : ""}${x.l.length ? prLinks(listeHtml(x.l)) : ""}`).join("")}</div>`;
+  }
+  // sonst: Läufe unbenannter Blöcke (Text/Liste) und Gruppen benannter Blöcke (Raster)
+  let html = "", lauf = [], raster = [];
+  const B0 = B; B = B0.map(x => ({ ...x }));
+  // „Bereich · Schuleingangsphase / Klassenstufe 4“: aufeinanderfolgende Blöcke desselben Bereichs als Stufenspalten
+  const STUFE = / · (Schuleingangsphase und Klassenstufe 4|Schuleingangsphase|Klassenstufe 4)?$/;
+  const B1 = [];
+  B.forEach(x => {
+    const m = x.t && (x.t.match(STUFE) || (B.some(y => STUFE.test(y.t)) && x.t.match(/^()(Schuleingangsphase und Klassenstufe 4|Schuleingangsphase|Klassenstufe 4)$/)));
+    if (!m) { B1.push(x); return; }
+    const pre = m[0] === x.t ? "" : x.t.replace(STUFE, ""), letzt = B1[B1.length - 1];
+    const stf = m[m.length - 1] || m[1];
+    const st = { x: { ...x, t: "" }, s: stf === "Schuleingangsphase" ? "s1" : stf === "Klassenstufe 4" ? "s2" : "s0" };
+    if (letzt && letzt.stufen && letzt.pre === pre) letzt.stufen.push(st); else B1.push({ pre, stufen: [st], t: pre, p: [], l: [] });
+  });
+  B = B1;
+  const stufenHtml = g => {
+    const s1 = g.stufen.some(v => v.s === "s1"), s2 = g.stufen.some(v => v.s === "s2"), beide = s1 && s2;
+    const kopf = !g.pre ? "" : `<div class="lp-bt">${esc(g.pre)}${!beide && (s1 || s2) ? ` <span class="lp-stf">${s1 ? "Schuleingangsphase" : "Klassenstufe 4"}</span>` : ""}</div>`;
+    return `<div class="lp-stufen">${kopf}<div class="lp-zwei">${beide ? `<div class="lp-zk s1">Schuleingangsphase</div><div class="lp-zk s2">Klassenstufe 4</div>` : ""}${g.stufen.map(({ x, s }) => `<div class="lp-b ${beide ? s : "s0"}">${listeBox(x)}</div>`).join("")}</div></div>`;
+  };
+  const raus = () => {
+    if (lauf.length) { html += laufHtml(lauf); lauf = []; }
+    if (raster.length) {
+      const n = raster.length, cls = n === 1 ? "n1" : n === 2 ? "n2" : n === 4 ? "n4" : "n3";
+      html += `<div class="lp-raster ${cls}">${raster.map(x => `<div class="lp-b">${listeBox(x)}${(x.fort || []).map(y => listeBox(y)).join("")}</div>`).join("")}</div>`; raster = [];
+    }
+  };
+  const nurListe = x => x.l.length && !x.p.some(t => !istLeit(t));
+  B.forEach((x, i) => {
+    if (x.stufen) { raus(); html += stufenHtml(x); return; }
+    if (!x.t && i && raster.length && B.slice(0, i).some(y => y.t) && (x.p.some(t => /^\d\)/.test(t)) || raster[raster.length - 1].fort || B.some(y => /^(Lernsituation|Aufgaben und Auftr)/.test(y.t)))) {
+      const r = raster[raster.length - 1]; r.fort = [...(r.fort || []), x]; return;
+    }
+    if (x.t) {
+      if (lauf.length && lauf.every(nurListe) && !raster.length) { raster.push(...lauf); lauf = []; }
+      else if (lauf.length) { html += laufHtml(lauf); lauf = []; }
+      raster.push(x);
+    } else if (raster.length && nurListe(x)) raster.push(x);
+    else { if (raster.length) raus(); lauf.push(x); }
+  });
+  raus();
+  return html;
+}
+// Text|Liste: Spaltenverhältnis so wählen, dass beide Seiten etwa gleich hoch sind; sonst Liste unter den Text
+const LP_VERH = [[1.8, 1], [1.5, 1], [1.25, 1], [1, 1], [1, 1.25], [1, 1.5]].map(([a, b]) => `minmax(0,${a}fr) minmax(0,${b}fr)`);
+function lpAusgleich() {
+  $$(".lp-tl").forEach(g => {
+    g.classList.remove("gestapelt");
+    const [t, l] = g.children; let best = null;
+    for (const v of LP_VERH) {
+      g.style.gridTemplateColumns = v;
+      const d = Math.abs(t.offsetHeight - l.offsetHeight);
+      if (!best || d < best.d) best = { v, d };
+    }
+    g.style.gridTemplateColumns = best.v;
+    if (best.d > Math.max(160, .3 * Math.max(t.offsetHeight, l.offsetHeight))) { g.style.gridTemplateColumns = ""; g.classList.add("gestapelt"); }
+  });
+  // zwei benannte Blöcke sehr ungleich lang: untereinander statt halbleerer Spalte
+  $$(".lp-raster:not(.n1)").forEach(g => {
+    g.classList.remove("gestapelt");
+    const hs = [...g.children].map(c => c.offsetHeight), mx = Math.max(...hs), mn = Math.min(...hs);
+    if (mx - mn > 220 && mx > mn * 2.2) g.classList.add("gestapelt");
+  });
+}
+let lpResize; window.addEventListener("resize", () => { clearTimeout(lpResize); lpResize = setTimeout(() => $(".lp-tl") && lpAusgleich(), 150); });
+function lpSeiten(knoten) {
+  const ns = knoten.map(k => parseInt(k.seite, 10)).filter(n => n > 0);
+  if (!ns.length) return null;
+  const a = Math.min(...ns), b = Math.max(...ns);
+  return { a, txt: a === b ? String(a) : a + "–" + b };
+}
+function bereichKompakt(b) {
+  return b.knoten.length >= 2 && b.knoten.every(k => k.bloecke.length <= 2 && !k.bloecke.some(x => x.t || (x.i || []).length || x.o) && k.bloecke.reduce((a, x) => a + lpLaenge(x), 0) < 900);
 }
 async function zeigeLehrplan(key, land, ziel) {
   key ||= "mathe";
@@ -449,44 +565,71 @@ async function zeigeLehrplan(key, land, ziel) {
   const varianten = Object.keys(Z.lp[land]).filter(k => k.split("~")[0] === fach).sort((a, b) => a.length - b.length);
   const hatPdf = await pdfHat(land, key);
   const istPr = !!RAHMEN[land]; lpPr = land === "pr";
-  const eintraege = [];
-  let html = "";
-  plan.gruppen.forEach((g, gi) => {
-    const grund = g.stufe === "Grundlagen" || g.stufe === "Leistungseinschätzung";
-    html += `<div class="lp-stufe">${esc(g.stufe)}</div>`;
-    g.bereiche.forEach((b, bi) => {
-      const id = `lp-${gi}-${bi}`;
-      // „Kurz | Langer Titel“: Seitenleiste kurz, Überschrift lang
-      const [kurz, lang] = b.titel.includes(" | ") ? b.titel.split(" | ") : [b.titel, b.titel];
-      eintraege.push({ id, name: kurz, stufe: g.stufe });
-      html += `<div class="lp-bereich" id="${id}"><h3>${esc(lang)}</h3>${b.text.map(t => `<p class="lp-intro">${esc(t)}</p>`).join("")}<div class="lp-knoten ${grund && !istPr ? "" : "breit"}">${b.knoten.map(k => {
-        const ts = (Z.rueck[k.id] || []).filter(passtLand);
-        const ohne = istPr ? !/^pr-(\w+-)?(dah|tb)\d$|^pr-(mob|ne|ges|med)$|^pr-ls-|^kmk-[md]-(p[1-6]|zo\d|gm\d|ms\d|rf\d|dz\d|sz\d|sc\d|le\d|tm\d|su\d|a\d)$/.test(k.id) : grund || /Selbst- und Sozial|Methoden-, Selbst|Lernausgangslage|Zum Aufbau|^Kompetenzentwicklung$/.test(k.titel);
-        const themen = ohne && !ts.length ? "" : `<div class="themen">${ts.length ? ts.map(t => `<a href="#/thema/${t.fach}/${t.id}">${esc(t.titel)}</a>`).join("") : `<span class="keins">Noch kein Thema verknüpft</span>`}</div>`;
-        return `<div class="lp-k" id="k-${k.id}"><h4>${istPr ? prKopf(k.titel) : esc(k.titel)}${k.seite ? seitenLink(land, key, k.seite) : ""}</h4>
-          <div class="lp-bl ${istPr ? "pr" + (land === "kmk" ? " kmk" : "") + (k.bloecke.some(x => x.i) ? " pr1" : "") : k.bloecke.some(b => /Schuleingangsphase|Klassenstufe 4/.test(b.t)) ? "zwei" : "n" + Math.min(k.bloecke.length, 4)}">${k.bloecke.map(blockHtml).join("")}</div>${themen}</div>`;
-      }).join("")}</div></div>`;
-    });
+  // alle Bereiche flach, mit Stufe
+  const alle = [];
+  plan.gruppen.forEach((g, gi) => g.bereiche.forEach((b, bi) => {
+    if (!b.knoten.some(k => k.bloecke.some(x => x.p.length || x.l.length || x.o || (x.i || []).length)) && !b.text.length) return;
+    const [kurz, lang] = b.titel.includes(" | ") ? b.titel.split(" | ") : [b.titel, b.titel];
+    alle.push({ id: `b${gi}-${bi}`, g, b, kurz, lang });
+  }));
+  let akt = alle.find(e => e.id === ziel) || (ziel && alle.find(e => e.b.knoten.some(k => k.id === ziel))) || alle[0];
+  const basis = `#/lehrplan/${key}/${land}/`;
+  const { b, g } = akt;
+  const seiten = lpSeiten(b.knoten);
+  const knotenHtml = b.knoten.map(k => {
+    const ts = (Z.rueck[k.id] || []).filter(passtLand);
+    const themen = ts.length ? `<div class="themen">${ts.map(t => `<a href="#/thema/${t.fach}/${t.id}">${esc(t.titel)}</a>`).join("")}</div>` : "";
+    const titel = istPr ? prKopf(k.titel) : esc(k.titel);
+    const gleich = b.knoten.length === 1 && (k.titel === akt.kurz || k.titel === akt.lang || akt.lang.endsWith(k.titel));
+    return `<section class="lp-k" id="k-${k.id}">${gleich ? "" : `<h3>${titel}</h3>`}${knotenInhalt(k)}${themen}</section>`;
+  }).join("");
+  const unter = k => { const t = k.titel.includes(" · ") ? k.titel.split(" · ") : null; return t ? `<span class="uk">${esc(t[0].replace(/ (SOWI|NAWI|GEO|HIST|TE)/, ""))}</span> ${esc(t[1])}` : esc(k.titel.split(":")[0]); };
+  let leiste = `<button class="einklapp aufklapp" data-tip="Seitenleiste">${ICON.rechts}</button>`, vorher = null;
+  alle.forEach((e, i) => {
+    if (e.g !== vorher) { leiste += `<div class="st">${esc(e.g.stufe)}</div>`; vorher = e.g; }
+    const a = `<a href="${basis}${e.id}" class="eintrag ${e === akt ? "aktiv" : ""}" data-seite="1">${esc(e.kurz)}</a>`;
+    leiste += i === 0 ? `<div class="erste">${a}<button class="einklapp zuklapp" data-tip="Einklappen">${ICON.links}</button></div>` : a;
+    if (e === akt && e.b.knoten.length > 1) leiste += `<div class="unter lp-unter">${e.b.knoten.map(k => `<a href="#" data-ziel="k-${k.id}">${unter(k)}</a>`).join("")}</div>`;
   });
   haupt().innerHTML = `
-    <div class="mit-leiste ${Z.leisteZu ? "zu" : ""}" id="mitLeiste" style="padding-top:28px">
-      <nav class="seitenleiste baum" id="leiste" style="--lt:28px"></nav>
+    <div class="mit-leiste lp-seite ${Z.leisteZu ? "zu" : ""}" id="mitLeiste" style="padding-top:22px">
+      <nav class="seitenleiste baum" id="leiste" style="--lt:22px">${leiste}</nav>
       <div class="inhalt">
-        <div class="lp-kopf"><h1>${esc(plan.titel)}</h1>
-          ${varianten.length > 1 ? `<div class="lp-var">${varianten.map(v => `<a href="#/lehrplan/${v}/${land}" class="${v === key ? "aktiv" : ""}">${esc(Z.lp[land][v].fassung || v)}</a>`).join("")}</div>` : ""}
+        <div class="lp-kopf">
+          <div class="lp-titel"><div class="lp-ober">${esc(g.stufe)}</div>
+            <h1>${esc(akt.lang)}${seiten ? `<a class="seite-link" href="#" data-pdf="${land}|${key}|${seiten.a}">S. ${seiten.txt}</a>` : ""}</h1></div>
           <div class="rechts">
-          <button class="knopf" id="pdfLaden" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "Lehrplan-PDF hochladen"}">${hatPdf ? ICON.haken + "PDF hinterlegt" : ICON.hoch + "PDF hochladen"}</button>
-          ${plan.url ? `<a class="knopf" href="${esc(plan.url)}" target="_blank" rel="noopener">Original</a>` : ""}</div></div>
-        <div class="lp-stand">${esc(plan.stand)}${plan.lizenz ? " · " + esc(plan.lizenz) : ""}</div>
-        ${html}
+            ${varianten.length > 1 ? `<div class="lp-var">${varianten.map(v => `<a href="#/lehrplan/${v}/${land}" class="${v === key ? "aktiv" : ""}">${esc(Z.lp[land][v].fassung || v)}</a>`).join("")}</div>` : ""}
+            <button class="kk" id="pdfLaden" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "Lehrplan-PDF hochladen"}">${hatPdf ? ICON.haken : ICON.hoch}</button>
+            ${plan.url ? `<a class="kk" href="${esc(plan.url)}" target="_blank" rel="noopener" data-tip="Original öffnen"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>` : ""}
+          </div></div>
+        ${b.text.map(t => `<p class="lp-intro">${esc(t)}</p>`).join("")}
+        <div class="lp-blatt ${bereichKompakt(b) ? "kompakt" : ""}">${knotenHtml}</div>
+        <div class="lp-fuss">${esc(plan.titel)} · ${esc(plan.stand)}${plan.lizenz ? " · " + esc(plan.lizenz) : ""}</div>
       </div></div>`;
-  baueLeiste(eintraege);
-  $$(".seitenleiste .eintrag").forEach((a, i) => {
-    if (i === 0 || eintraege[i].stufe !== eintraege[i - 1].stufe) a.insertAdjacentHTML("beforebegin", `<div class="st">${esc(eintraege[i].stufe)}</div>`);
-  });
-  const erste = $(".seitenleiste .erste"); if (erste) { erste.before($(".seitenleiste .st")); }
-  $("#pdfLaden").onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern(land, key, f.files[0]); zeigeLehrplan(key, land); } f.value = ""; }; f.click(); };
-  if (ziel) { const el = document.getElementById("k-" + ziel); if (el) { setTimeout(() => { el.scrollIntoView({ block: "start" }); el.classList.add("blink"); }, 60); } }
+  const wrap = $("#mitLeiste"), lst = $("#leiste");
+  lst.onclick = ev => {
+    const z = ev.target.closest("[data-ziel]");
+    if (z) { ev.preventDefault(); document.getElementById(z.dataset.ziel)?.scrollIntoView({ behavior: "smooth" }); return; }
+    if (ev.target.closest(".zuklapp, .aufklapp")) { Z.leisteZu = !wrap.classList.contains("zu"); wrap.classList.toggle("zu", Z.leisteZu); ls.set("leisteZu", Z.leisteZu); setTimeout(lpAusgleich, 260); }
+  };
+  lpAusgleich(); document.fonts?.ready.then(lpAusgleich);
+  // Unterpunkt des sichtbaren Knotens hervorheben
+  const ua = $$(".lp-unter a", lst);
+  if (ua.length) {
+    beobachter?.disconnect();
+    const sicht = new Map();
+    beobachter = new IntersectionObserver(es => {
+      es.forEach(e => sicht.set(e.target.id, e.isIntersecting));
+      const erst = b.knoten.map(k => "k-" + k.id).find(id => sicht.get(id));
+      ua.forEach(a => a.classList.toggle("aktiv", a.dataset.ziel === erst));
+    }, { rootMargin: "-185px 0px -55% 0px" });
+    b.knoten.forEach(k => { const el = document.getElementById("k-" + k.id); if (el) beobachter.observe(el); });
+  }
+  $("#pdfLaden").onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern(land, key, f.files[0]); zeigeLehrplan(key, land, akt.id); } f.value = ""; }; f.click(); };
+  if (ziel && ziel !== akt.id) { const el = document.getElementById("k-" + ziel); if (el) { el.classList.add("blink"); const hin = () => el.scrollIntoView({ block: "start" }); setTimeout(hin, 60);
+    // Bilder oberhalb laden nach: Position halten
+    $$(".lp-blatt img").forEach(i => { if (!i.complete && (i.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING)) { i.loading = "eager"; i.addEventListener("load", hin, { once: true }); } }); document.fonts?.ready.then(() => setTimeout(() => { lpAusgleich(); hin(); }, 80)); } }
 }
 function seitenLink(land, fach, seite) { return `<a class="seite-link" href="#" data-pdf="${land}|${fach}|${esc(seite)}">S. ${esc(seite)}</a>`; }
 
@@ -1004,6 +1147,7 @@ function binden() {
       const aktiv = es.findIndex(a => a.classList.contains("aktiv")), frisch = leisteTaste.hash === location.hash && Date.now() - leisteTaste.t < 2500;
       const i = frisch ? leisteTaste.i : Math.max(0, aktiv), n = Math.max(0, Math.min(es.length - 1, i + (e.key === "ArrowDown" ? 1 : -1)));
       leisteTaste = { hash: location.hash, i: n, t: Date.now() };
+      if (es[n].dataset.seite) { if (n !== aktiv) location.hash = es[n].getAttribute("href"); return; }
       es.forEach((a, k) => a.classList.toggle("aktiv", k === n)); es[n].scrollIntoView({ block: "nearest" });
       document.getElementById(es[n].dataset.ziel)?.scrollIntoView({ behavior: "smooth" }); return;
     }

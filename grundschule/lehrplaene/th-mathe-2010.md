@@ -15,33 +15,24 @@ Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz
 - mathematische Aufgabenstellungen sachgerecht analysiert,
 - Arbeitsschritte und Lösungsstrategien plant und umsetzt,
 - Informationen aus Bildern, Darstellungen und Texten von Print- und elektronischen Medien
-- Ergebnisse und Lösungswege beim Bearbeiten mathematischer Aufgaben angemessen dar-
-stellt,
-- lösungsunterstützend die handelnde, bildhafte und symbolische Darstellungsebene auswählt
-und nutzt,
+- Ergebnisse und Lösungswege beim Bearbeiten mathematischer Aufgaben angemessen darstellt,
+- lösungsunterstützend die handelnde, bildhafte und symbolische Darstellungsebene auswählt und nutzt,
 - Lern-, Veranschaulichungs- und Arbeitsmittel sachgerecht auswählt und nutzt (wie Lernspiele,
 Software, Mess- und Zeichengeräte),
-- Arbeitsergebnisse und Lösungswege nach vereinbarten Regeln präsentiert (wie Verständlich-
-keit, Anschaulichkeit).
+- Arbeitsergebnisse und Lösungswege nach vereinbarten Regeln präsentiert (wie Verständlichkeit, Anschaulichkeit).
 Selbst- und Sozialkompetenz - selbstregulierend und miteinander lernen Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er
 - sich zielstrebig Arbeits- und Verhaltensziele setzt und diese ausdauernd erfüllt,
-- eigene Lernfortschritte bezogen auf das Lernergebnis und den Lernprozess sowie das eigene
-Verhalten einschätzt (wie Richtigkeit, Effektivität des Herangehens, Selbstständigkeit, Sorgfalt, Zielstrebigkeit, Anstrengungsbereitschaft, Fleiß, Disziplin, Mitarbeit, Kooperation),
+- eigene Lernfortschritte bezogen auf das Lernergebnis und den Lernprozess sowie das eigene Verhalten einschätzt (wie Richtigkeit, Effektivität des Herangehens, Selbstständigkeit, Sorgfalt, Zielstrebigkeit, Anstrengungsbereitschaft, Fleiß, Disziplin, Mitarbeit, Kooperation),
 - seine Arbeiten kontrolliert, korrigiert und bewertet,
 - selbstständig Lösungsverfahren und Lösungsstrategien anwendet,
 - die Notwendigkeit des Fragens einschätzt und Fragen angemessen formuliert,
-- eigene Vorgehensweisen vorausschauend zu einer Aufgabenbearbeitung beschreibt und auf
-andere Vorschläge eingeht,
+- eigene Vorgehensweisen vorausschauend zu einer Aufgabenbearbeitung beschreibt und auf andere Vorschläge eingeht,
 - sachgerecht, sorgfältig und unter Beachtung der vorgesehenen Lernzeit arbeitet,
-- mit Konflikten und Kritik umgeht (wie Lösungswege und Vorgehensweisen von anderen ak-
-zeptiert bzw. konstruktiv hinterfragt, eigene Lösungen begründet, Kritik annimmt sowie einen Konsens findet),
-- mathematische Aufgaben in kooperativen Arbeitsformen löst und Verantwortung für den ge-
-meinsamen Arbeitsprozess übernimmt,
-- Regeln und Vereinbarungen für kooperatives Arbeiten einhält (wie zuhören, andere ausspre-
-chen lassen, eigene Meinung äußern),
+- mit Konflikten und Kritik umgeht (wie Lösungswege und Vorgehensweisen von anderen akzeptiert bzw. konstruktiv hinterfragt, eigene Lösungen begründet, Kritik annimmt sowie einen Konsens findet),
+- mathematische Aufgaben in kooperativen Arbeitsformen löst und Verantwortung für den gemeinsamen Arbeitsprozess übernimmt,
+- Regeln und Vereinbarungen für kooperatives Arbeiten einhält (wie zuhören, andere aussprechen lassen, eigene Meinung äußern),
 - Lösungsimpulse gibt und annimmt,
-- die erreichten Ergebnisse und Wege gemeinsamer Arbeitsprozesse sowie die eigene Leis-
-tung bzw. die Leistung des Einzelnen in der Gruppe ein- und wertschätzt,
+- die erreichten Ergebnisse und Wege gemeinsamer Arbeitsprozesse sowie die eigene Leistung bzw. die Leistung des Einzelnen in der Gruppe ein- und wertschätzt,
 - der Situation angemessen mathematisch kommuniziert und argumentiert.
 Methoden-, Selbst- und Sozialkompetenz sind wegen ihrer fachspezifischen Ausprägung nicht von der Sachkompetenz zu lösen, weisen aber in ihrer grundsätzlichen Funktion über das einzelne Fach hinaus.
 Für den Mathematikunterricht erfolgen die Zielformulierungen für alle Kompetenzen in den Lernbereichen
@@ -51,66 +42,53 @@ Für den Mathematikunterricht erfolgen die Zielformulierungen für alle Kompeten
 In diese Lernbereiche sind die fünf mathematischen Leitideen der Nationalen Bildungsstandards eingegangen. Die Leitidee „Daten, Häufigkeit und Wahrscheinlichkeit“ ist der Arithmetik zugeordnet, die Leitidee „Muster und Strukturen“ ist in allen Lernbereichen erfasst.
 In diesem Zusammenhang erfahren Methoden-, Selbst- und Sozialkompetenz ihre mathematikspezifische Ausprägung.
 #### th10-m-g2 | Allgemeine mathematische Kompetenzen | 5
-Der Erwerb allgemeiner mathematischer Kompetenzen durch den Schüler als ein Ziel des Mathematikunterrichts ist bei jeglichem mathematischen Arbeiten von Bedeutung. Die allgemeinen mathematischen Kompetenzen gelten unter Beachtung der Altersspezifik in allen Doppelklassenstufen. Sie sind an den Bildungsstandards im Fach Mathematik für den Primarbereich orientiert 5 .
+Der Erwerb allgemeiner mathematischer Kompetenzen durch den Schüler als ein Ziel des Mathematikunterrichts ist bei jeglichem mathematischen Arbeiten von Bedeutung. Die allgemeinen mathematischen Kompetenzen gelten unter Beachtung der Altersspezifik in allen Doppelklassenstufen. Sie sind an den Bildungsstandards im Fach Mathematik für den Primarbereich orientiert.
 Der Schüler kann Probleme lösen.
 Dazu gehört:
-- relevante Informationen aus Problemstellungen entnehmen und mit eigenen Worten wieder-
-geben,
+- relevante Informationen aus Problemstellungen entnehmen und mit eigenen Worten wiedergeben,
 - vorgegebene und selbst erkannte Probleme bearbeiten,
 - geeignete heuristische Arbeitsweisen zum Lösen von Problemen auswählen und anwenden,
 - Zusammenhänge erkennen und auf ähnliche Sachverhalte übertragen.
 Der Schüler kann kommunizieren.
 Dazu gehört:
 - eigene Vorgehensweisen und Erkenntnisse beschreiben und präsentieren,
-- Vorgehensweisen und Erkenntnisse anderer sowie Texte oder mündliche Beschreibungen zu
-mathematischen Inhalten verstehen und darüber reflektieren,
+- Vorgehensweisen und Erkenntnisse anderer sowie Texte oder mündliche Beschreibungen zu mathematischen Inhalten verstehen und darüber reflektieren,
 - mathematische Fachbegriffe und Zeichen sachgerecht verwenden.
 Der Schüler kann argumentieren.
 Dazu gehört:
-- zu mathematischen Sachverhalten einfache Fragen stellen (wie „Gibt es …?“, „Ist das immer
-so …?“) und Vermutungen begründet äußern (wie „Was passiert, wenn …? Warum?“),
+- zu mathematischen Sachverhalten einfache Fragen stellen (wie „Gibt es …?“, „Ist das immer so …?“) und Vermutungen begründet äußern (wie „Was passiert, wenn …? Warum?“),
 - mathematische Zusammenhänge oder Auffälligkeiten erkennen und begründet äußern,
 - Vermutungen mit Beispielen belegen oder widerlegen,
 - Begründungen nachvollziehen und selbst formulieren.
 Der Schüler kann mathematisch modellieren.
 Dazu gehört:
 - aus Sachkontexten relevante Informationen entnehmen,
-- Sachkontexte in die Sprache der Mathematik übersetzen (wie in Rechenaufgaben, Terme,
-Gleichungen, Zeichnungen), zugeordnete Aufgaben lösen und die Lösungen auf die Ausgangssituationen beziehen,
+- Sachkontexte in die Sprache der Mathematik übersetzen (wie in Rechenaufgaben, Terme, Gleichungen, Zeichnungen), zugeordnete Aufgaben lösen und die Lösungen auf die Ausgangssituationen beziehen,
 - zu Termen, Gleichungen und bildlichen Darstellungen Sachkontexte formulieren,
 - Ergebnisse hinsichtlich der Plausibilität überprüfen.
 Der Schüler kann mathematische Inhalte darstellen.
 Dazu gehört:
-mathematischen Kompetenzen erklärt und in die Standards für die inhaltsbezogenen mathematischen Kompetenzen integriert.
-- für das Bearbeiten mathematischer Aufgaben verschiedene Darstellungsebenen (die handeln-
-de, bildhafte und symbolische Ebene) auswählen und nutzen, eigene Darstellungen entwicklen sowie innerhalb und zwischen den Darstellungsebenen wechseln,
+- für das Bearbeiten mathematischer Aufgaben verschiedene Darstellungsebenen (die handelnde, bildhafte und symbolische Ebene) auswählen und nutzen, eigene Darstellungen entwicklen sowie innerhalb und zwischen den Darstellungsebenen wechseln,
 - Beziehungen zwischen Darstellungsformen erkennen,
 - eigene Vorgehensweisen und Lösungswege dokumentieren,
 - Darstellungen nach Situation und Zweck miteinander vergleichen und bewerten.
 Der Schüler kann Zahlen, Symbole und Hilfsmittel der Mathematik sicher anwenden. Dazu gehört:
-- Zahlen, Symbole und mathematische Hilfsmittel beim Rechnen sowie beim Vergleichen, Ord-
-nen und bei weiteren mathematischen Tätigkeiten sicher anwenden,
+- Zahlen, Symbole und mathematische Hilfsmittel beim Rechnen sowie beim Vergleichen, Ordnen und bei weiteren mathematischen Tätigkeiten sicher anwenden,
 - Lösungs- und Kontrollverfahren sicher ausführen,
-- symbolische und formale Sprache in Alltagssprache übersetzen und umgekehrt (wie „7 + 7 +
-7“ als „drei mal sieben“ oder „das Dreifache von sieben“ interpretieren, „Eine Strecke A, B ist
+- symbolische und formale Sprache in Alltagssprache übersetzen und umgekehrt (wie „7 + 7 + 7“ als „drei mal sieben“ oder „das Dreifache von sieben“ interpretieren, „Eine Strecke A, B ist
 - geometrische Hilfsmittel (wie Zirkel, Geodreieck) sicher anwenden.
 Für die Schuleingangsphase und die Klassenstufen 3/4 6 sind die allgemeinen mathematischen Kompetenzen implizit in den Zielbeschreibungen für die Sach- und Lernkompetenzen enthalten und bezogen auf jeden Lernbereich ausgewiesen.
 Bei der Auseinandersetzung mit mathematischen Inhalten im Unterricht sind alle allgemeinen mathematischen Kompetenzen im Verbund anzuwenden und zu entwickeln. Dafür ist es entscheidend, dass der Schüler Gelegenheit hat, selbst problemhaltige Aufgaben zu erschließen, Sachverhalte, Vorgänge und Strukturen mit Hilfe der Mathematik aktiv zu bearbeiten, über mathematische Inhalte zu sprechen, Texte mit mathematischen Bezügen zu lesen, Fragen zu stellen, mit anderen zusammen zu arbeiten, sich Informationen auch unter Einbeziehung verschiedener Medien zu beschaffen u. v. m. Dabei zeigt sich, inwieweit der Schüler Lernkompetenzen und allgemeine mathematische Kompetenzen auf den betreffenden Inhalt bezogen anwenden kann bzw. wo sein selbstständiges Handeln zu unterstützen ist. Freude an Mathematik, am Entdecken mathematischer Zusammenhänge, am Gewinnen von Erkenntnissen und am bewussten Erleben des Lerngewinns prägen die Arbeit im Unterricht.
 Die standardorientierte Ausrichtung des Lehrplans gibt dem Lehrer Freiraum, optimale Ziele für jeden einzelnen Schüler zu bestimmen. Bei einem Schüler, dem der Erwerb mathematischer Kompetenzen leicht fällt, sind die Ziele anzureichern. Für einen Schüler, der Schwierigkeiten beim Erwerb mathematischer Kompetenzen hat, sind für ihn erreichbare Ziele zu bestimmen. Bereits vor dem Eintritt in die Schule werden beim Kind Sach-, Methoden-, Selbst- und Sozialkompetenz gefördert. Im Zusammenhang mit den Lernkompetenzen hat es dabei differenzierte mathematische Einsichten, Kenntnisse und Fähigkeiten erworben. Es verfügt über Erfahrungen mit Zahlen, Formen, Mustern, Größen, Zeit und Raum als Grundlage für den Kompetenzerwerb im Mathematikunterricht. Die individuellen Voraussetzungen eines jeden Kindes führen dabei zu qualitativen Unterschieden. Aufgabe mathematischer wie schulischer Bildung insgesamt ist es, an diese individuellen Erfahrungen und Lernvoraussetzungen anzuknüpfen und für das einzelne Kind einen optimalen Lernzuwachs während der gesamten Schulzeit zu ermöglichen.
 Für den Beginn der Grundschulzeit bietet der Thüringer Bildungsplan für Kinder bis 10 Jahre eine Orientierung bei der Feststellung des individuellen Entwicklungsstandes des Kindes (Lernausgangslage) in den verschiedenen Bildungsbereichen. Mathematische Erfahrungen eines Kindes zeigen sich im Umgang mit Mengen, Zahlen und Formen in spielerischen Situationen. Dabei hat das Kind Alltagshandlungen mit mathematischen Bezügen spielerisch erprobt, mathematische Fragen gestellt und arithmetische bzw. geometrische Beziehungen in verschiedenen Umgebungen erkundet. Es hat erfahren, wie ihm die Auseinandersetzung mit diesen Anforderungen gelingt. Das spiegelt sich in seinem Selbstbild wider. Durch die Übernahme verschiedener Aufgaben in der Gruppe hat sich das Kind darin geübt, sich selbst und andere einzuschätzen. Es ist in der Lage, seine Wahrnehmungen und Beobachtungen in sprachlichen Äußerungen, in der Kommunikation mit anderen Kindern und mit Erwachsenen auszudrücken. Beim Übergang in die Grundschule werden die unterschiedlichen Voraussetzungen eines jeden Kindes bei der Planung und Gestaltung des weiteren Lernprozesses beachtet. Auf der Grundlage von Beobachtungen des individuellen Lernprozesses und der Lernergebnisse erfolgen differenzierte Lernangebote. Sie dienen der individuellen Förderung, die auch eine Befähigung zur Reflexion des eigenen Lernfortschritts einschließt. Dies betrifft insbesondere das
-- Klassifizieren von Objekten nach selbst gewählten oder vorgegebenen Merkmalen und das
-Herstellen des Zusammenhangs zwischen Menge und Zahl,
-- Zählen, Strukturieren und Vergleichen der Elemente von Mengen und das Feststellen von Un-
-terschieden zwischen Mengen,
-- Hinzufügen oder Wegnehmen von Elementen zu bzw. von Mengen sowie das Vervielfachen
-oder Teilen von Mengen,
-- Nutzen von Zähl- und Vergleichsstrategien zum praktischen Lösen kindgemäßer Alltagspro-
-bleme,
+- Klassifizieren von Objekten nach selbst gewählten oder vorgegebenen Merkmalen und das Herstellen des Zusammenhangs zwischen Menge und Zahl,
+- Zählen, Strukturieren und Vergleichen der Elemente von Mengen und das Feststellen von Unterschieden zwischen Mengen,
+- Hinzufügen oder Wegnehmen von Elementen zu bzw. von Mengen sowie das Vervielfachen oder Teilen von Mengen,
+- Nutzen von Zähl- und Vergleichsstrategien zum praktischen Lösen kindgemäßer Alltagsprobleme,
 - Erkunden von Objekteigenschaften beim Umgang mit Körpern und Flächen,
 - Erfassen, Erforschen, Verändern und Neugestalten arithmetischer und geometrischer Muster,
 - Erfassen von Größenverhältnissen in handlungsbezogenen Kontexten,
-- handelnde, bildhafte, symbolische oder sprachliche Darstellen von Erkenntnissen, Beobach-
-tungen und Ergebnissen mathematischen Arbeitens.
+- handelnde, bildhafte, symbolische oder sprachliche Darstellen von Erkenntnissen, Beobachtungen und Ergebnissen mathematischen Arbeitens.
 
 ## Kompetenzen bis Klassenstufe 4
 ### Lernbereich Arithmetik - mit Zahlen und Symbolen umgehen
@@ -149,7 +127,10 @@ Er ist in der Lage, Muster und Strukturen (Zusammenhänge) nach vorgegebenen ode
 - das Doppelte/die Hälfte
 - das Fünffache, das Zehnfache
 [Klassenstufe 4]
- das Dreifache/der dritte Teil,  das Vierfache/der vierte Teil/ein Viertel,  drei Viertel,  Vielfache/Teiler,
+- das Dreifache/der dritte Teil
+- das Vierfache/der vierte Teil/ein Viertel
+- drei Viertel
+- Vielfache/Teiler
 [Schuleingangsphase und Klassenstufe 4]
 - Strukturen in/mit Veranschaulichungen
   - erzeugen (wie durch Bündeln, Strichliste)
@@ -302,9 +283,9 @@ Er ist in der Lage, Muster und Strukturen (Zusammenhänge) nach vorgegebenen ode
 - sich zielstrebig mit arithmetischen Inhalten auseinandersetzen
 - eigene Lösungswege auswählen und anwenden
 - Lösungswege und Ergebnisse kontrollieren (richtig – falsch)
-### Lernbereich Größen - Größenvorstellungen nutzen und mit Größen
+### Lernbereich Größen - Größenvorstellungen nutzen und mit Größen umgehen
 #### th10-m-9 | Lernausgangslage und Ziel | 13
-umgehen Der Schüler kann häufig vorkommende Einheiten zu den Größenbereichen Geld, Länge, Zeit, Masse (Gewicht) und Volumen (Hohlmaß) benennen und kennt wichtige Repräsentanten zu ihren Einheiten.
+Der Schüler kann häufig vorkommende Einheiten zu den Größenbereichen Geld, Länge, Zeit, Masse (Gewicht) und Volumen (Hohlmaß) benennen und kennt wichtige Repräsentanten zu ihren Einheiten.
 Er ist in der Lage, Größenangaben zu vergleichen und das Vergleichsergebnis zu begründen. Darüber hinaus kann er Größenangaben umrechnen und sein Vorgehen erklären.
 Er bestimmt beim Messen Maßzahl und Maßeinheit einer Größe und kann dazu ein Messgerät sachgerecht auswählen, gebrauchen und das Messergebnis entsprechend angeben.
 #### th10-m-10 | Größenvorstellungen nutzen | 13
