@@ -1,13 +1,54 @@
-import sys,json,subprocess
-# mats.py ref pdfseite "Titel"
-ref,pg,titel=sys.argv[1],sys.argv[2],sys.argv[3]
-R="/home/claude/Lernplattform/grundschule/"
-subprocess.run(["pdfseparate","-f",pg,"-l",pg,"mat.pdf",R+f"bilder/material/lkbm-{ref}.pdf"],stderr=subprocess.DEVNULL)
-subprocess.run(["pdftoppm","-f",pg,"-l",pg,"-r","300","-png","-singlefile","mat.pdf",R+f"bilder/material/lkbm-{ref}"])
-m=json.load(open(R+"daten/material.json",encoding="utf-8")); m[ref]={"titel":titel,"bild":f"bilder/material/lkbm-{ref}.png"}
-json.dump(m,open(R+"daten/material.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
-l=json.load(open(R+"daten/literatur.json",encoding="utf-8"))
+#!/usr/bin/env python3
+"""Material (eine oder mehrere Seiten) als Pop-up-Blatt anlegen: Einzel-PDF + WebP-Vorschau, Eintrag in daten/material.json.
+
+Aufruf (aus beliebigem Ordner):
+  material_seite.py <buch-id> <nr> <pdf> <seite|von-bis|s1,s2,…> "<titel>"
+Beispiele:
+  material_seite.py wkk 1 literatur/bmleh/wkk.pdf 1-6 "Klammerkarten: Bäume, Tiere und Pflanzen im Wald"
+  material_seite.py lkbm 1.1 /pfad/mat.pdf 24 "Wir bestimmen die Bodenart"      (Schulgarten-Materialband, Schlüssel ohne Kürzel)
+Schlüssel in material.json: „<buch-id>:<nr>“ (nur für lkbm ohne Kürzel). Dateien: bilder/material/<buch-id>-<nr>.pdf und -<nr>-<i>.webp.
+Verweis im Thema: [[mat <buch-id>:<nr>]]
+"""
+import json, subprocess, sys, tempfile
+from pathlib import Path
+from PIL import Image
+
+R = Path(__file__).resolve().parent.parent.parent
+bid, nr, pdf, seiten, titel = sys.argv[1:6]
+
+
+def seitenliste(t):
+    out = []
+    for teil in t.split(","):
+        if "-" in teil:
+            a, b = teil.split("-"); out += range(int(a), int(b) + 1)
+        else:
+            out.append(int(teil))
+    return out
+
+
+pdf = Path(pdf) if Path(pdf).is_absolute() else (Path.cwd() / pdf)
+pgs = seitenliste(seiten)
+key = nr if bid == "lkbm" else f"{bid}:{nr}"
+stem = f"{bid}-{nr}"
+out = R / "bilder" / "material"; out.mkdir(parents=True, exist_ok=True)
+subprocess.run(["qpdf", "--empty", "--pages", str(pdf), ",".join(map(str, pgs)), "--", str(out / f"{stem}.pdf")], check=True)
+bilder = []
+with tempfile.TemporaryDirectory() as td:
+    for i, pg in enumerate(pgs, 1):
+        base = Path(td) / "s"
+        subprocess.run(["pdftoppm", "-f", str(pg), "-l", str(pg), "-scale-to", "2600", "-png", "-singlefile", str(pdf), str(base)], check=True)
+        name = f"{stem}.webp" if len(pgs) == 1 else f"{stem}-{i}.webp"
+        Image.open(str(base) + ".png").convert("RGB").save(out / name, "WEBP", quality=88, method=6)
+        bilder.append(f"bilder/material/{name}")
+mp = R / "daten" / "material.json"
+m = json.load(open(mp, encoding="utf-8"))
+m[key] = {"titel": titel, "bild": bilder[0]}
+if len(bilder) > 1: m[key]["bilder"] = bilder
+json.dump(m, open(mp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+lp = R / "daten" / "literatur.json"
+l = json.load(open(lp, encoding="utf-8"))
 for b in l:
-    if b["id"]=="lkbm": b["material"][ref]=int(pg)
-json.dump(l,open(R+"daten/literatur.json","w",encoding="utf-8"),ensure_ascii=False,indent=2)
-print(ref,"ok")
+    if b["id"] == bid and bid == "lkbm": b.setdefault("material", {})[nr] = pgs[0]
+json.dump(l, open(lp, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+print(key, "ok", len(pgs), "Seite(n)")

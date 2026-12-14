@@ -3,13 +3,14 @@
 
 Aufruf:  python3 tools/build.py
 """
-import html, json, re, sys
+import functools, html, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken"]
 ABSCHNITTE = {
     "sachinfo": "Sachinfo",
+    "steckbriefe": "Steckbriefe",
     "fehler": "Typische Fehler",
     "kinder": "Für Kinder",
     "bilder": "Bilder",
@@ -42,17 +43,30 @@ def inline(t):
     t = re.sub(r"`(.+?)`", r"<code>\1</code>", t)
     t = re.sub(r"\[(.+?)\]\((https?://[^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', t)
     t = re.sub(r"\[\[ohne Beleg\]\]", '<span class="ohnebeleg" data-tip="Im Fachbuch nicht belegt">ohne Beleg</span>', t)
-    t = re.sub(r"\[\[(lkb|mat)\s+([^\]]+)\]\]", quelle, t)
+    t = re.sub(r"\[\[(" + "|".join(["lkb", "mat"] + [k for k in _werke() if k not in ("lkb", "lkbm")]) + r")\s+([^\]]+)\]\]", quelle, t)
     return t
 
 
+@functools.lru_cache(maxsize=1)
+def _werke():
+    try:
+        return {b["id"]: b for b in json.load(open(ROOT / "daten" / "literatur.json", encoding="utf-8"))}
+    except OSError:
+        return {}
+
+
 def quelle(m):
-    """[[lkb 23]] / [[lkb 58–59]] = Handbuch S., [[mat 1.2]] = Material im Materialband."""
+    """[[lkb 23]] / [[wf 12–13]] = Buch S., [[mat 1.2]] = Material im Materialband, [[mat wkk:1]] = Material eines anderen Werks."""
     art, ref = m.group(1), m.group(2).strip()
+    werke = _werke()
     if art == "mat":
+        if ":" in ref:
+            wid, nr = ref.split(":", 1)
+            return f'<a class="quelle" href="#" data-buch="{wid}|{wid}:{nr}" data-tip="{html.escape(werke.get(wid, {}).get("kurz", wid))}">Mat. {nr}</a>'
         return f'<a class="quelle" href="#" data-buch="lkbm|{re.match(r"[\d.]+", ref).group(0)}" data-tip="Materialband">Mat. {ref}</a>'
     erste = re.match(r"\d+", ref).group(0)
-    return f'<a class="quelle" href="#" data-buch="lkb|{erste}" data-tip="Handbuch">S. {ref}</a>'
+    tip = "Handbuch" if art == "lkb" else werke.get(art, {}).get("kurz", art)
+    return f'<a class="quelle" href="#" data-buch="{art}|{erste}" data-tip="{html.escape(tip)}">S. {ref}</a>'
 
 
 def md(text):
@@ -73,6 +87,47 @@ def md(text):
 
     bilder = []
     tabelle = []
+    steck_puffer = []   # [(gruppe, html)] aufeinanderfolgende Steckbriefe
+    steck_zeilen = None
+
+    def steckbrief(kopf, zeilen):
+        m = re.match(r"^(.*?)\s*((?:\[\[.+?\]\]\s*)*)$", kopf)
+        name, beleg = m.group(1).strip(), m.group(2).strip()
+        bild = gruppe = ""
+        daten, absatz = [], ""
+        for z in zeilen:
+            mz = re.match(r"^([^:]{1,40}):\s*(.*)$", z.strip())
+            if not mz:
+                continue
+            k, v = mz.group(1).strip(), mz.group(2).strip()
+            if k == "bild": bild = v
+            elif k == "gruppe": gruppe = v
+            elif k == "Text": absatz = v
+            elif v: daten.append((k, v))
+        img = ""
+        if bild:
+            bilder.append({"titel": name, "src": "bilder/" + bild})
+            img = f'<img class="steck-bild" src="bilder/{html.escape(bild)}" alt="{html.escape(name)}" loading="lazy">'
+        kl = img.replace('class="steck-bild"', 'class="steck-klein"') if img else ""
+        dl = "<dl>" + "".join(f"<dt>{html.escape(k)}</dt><dd>{inline(v)}</dd>" for k, v in daten) + "</dl>" if daten else ""
+        p_ = f"<p>{inline(absatz)}</p>" if absatz else ""
+        h = (f'<details class="steckbrief"><summary>{kl}<b>{inline(name)}</b>{inline(beleg)}</summary>'
+             f'<div class="steck-inhalt">{img}<div class="steck-text">{dl}{p_}</div></div></details>')
+        steck_puffer.append((gruppe, h))
+
+    def flush_steck():
+        if not steck_puffer:
+            return
+        reihenfolge = []
+        for g, h in steck_puffer:
+            if g not in [x[0] for x in reihenfolge]:
+                reihenfolge.append((g, []))
+            [x for x in reihenfolge if x[0] == g][0][1].append(h)
+        for g, hs in reihenfolge:
+            if g:
+                out.append(f'<h4 class="steck-gruppe">{html.escape(g)}</h4>')
+            out.append('<div class="steck-raster">' + "".join(hs) + "</div>")
+        steck_puffer.clear()
 
     def flush_tabelle():
         if not tabelle:
@@ -86,6 +141,17 @@ def md(text):
     for raw in text.split("\n"):
         line = raw.rstrip()
         s = line.strip()
+        if steck_zeilen is not None:
+            if s == ":::":
+                steckbrief(*steck_zeilen); steck_zeilen = None
+            else:
+                steck_zeilen[1].append(s)
+            continue
+        if s.startswith(":::steckbrief"):
+            flush_para(); flush_liste(); flush_tabelle()
+            steck_zeilen = (s[len(":::steckbrief"):].strip(), []); continue
+        if s and steck_puffer:
+            flush_steck()
         if s.startswith("|"):
             flush_para(); flush_liste(); tabelle.append(s); continue
         flush_tabelle()
@@ -117,7 +183,9 @@ def md(text):
         if liste and raw.startswith("  "):
             liste[1][-1] += " " + s; continue
         flush_liste(); para.append(s)
-    flush_para(); flush_liste(); flush_tabelle()
+    flush_para(); flush_liste(); flush_tabelle(); flush_steck()
+    if steck_zeilen is not None:
+        FEHLER.append("Steckbrief ohne Abschluss „:::“: " + steck_zeilen[0])
     return "".join(out), bilder
 
 
@@ -170,15 +238,22 @@ def pruefe_doppelt(pfad, titel, inhalt):
 
 
 def buchRefs(v):
-    """buch: lkb 23–28, 58–61 | mat 1.1–1.8  ->  [{id, text, seite}]"""
-    out = []
+    """buch: lkb 23–28 | wf 12–13 | mat 1.1–1.8 | mat wkk:1  ->  [{id, text, ref, mat}]"""
+    out, werke = [], _werke()
     for teil in [x.strip() for x in v.split("|") if x.strip()]:
-        m = re.match(r"^(lkb|mat)\s+(.+)$", teil)
-        if not m:
+        m = re.match(r"^(\w+)\s+(.+)$", teil)
+        if not m or (m.group(1) != "mat" and m.group(1) not in werke):
             FEHLER.append(f"buch: unverständlich „{teil}“"); continue
         art, rest = m.groups()
-        erste = re.match(r"[\d.]+", rest).group(0)
-        out.append({"id": "lkb" if art == "lkb" else "lkbm", "text": rest if art == "mat" else rest, "ref": erste, "mat": art == "mat"})
+        if art == "mat":
+            for r in [x.strip() for x in rest.split(",")] if ":" in rest else [rest]:
+                if ":" in r:
+                    wid, nr = r.split(":", 1)
+                    out.append({"id": wid, "text": nr, "ref": r, "mat": True})
+                else:
+                    out.append({"id": "lkbm", "text": r, "ref": re.match(r"[\d.]+", r).group(0), "mat": True})
+        else:
+            out.append({"id": art, "text": rest, "ref": re.match(r"\d+", rest).group(0), "mat": False})
     return out
 
 
