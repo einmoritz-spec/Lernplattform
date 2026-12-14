@@ -238,7 +238,13 @@ function rendereInnen(b, c, nr) {
 /* Bausteine, die zwischen ihren Abschnitten über eine Seite umbrechen dürfen (Fließtext, Schreiblinien, Aufgabenlisten) */
 const TEILBAR = new Set(["text", "linien", "lesetext", "sachaufgabe", "aufgabe", "kasten", "tabelle", "fehlertext", "schreibplan", "lueckentext", "dosendiktat"]);
 /* ganzes Dokument auf Seiten verteilen */
+/* Lesehilfe als zusätzliche Seiten: vorne das Blatt ohne, hinten dasselbe Blatt mit Lesehilfe */
 function layout(doc, o = {}) {
+  if (!doc.s?.lhSeiten || !AB.lesehilfeVon?.(doc, {})) return layoutEinfach(doc, o);
+  const L1 = layoutEinfach({ ...doc, s: { ...doc.s, lh: null, lhVokale: "aus" } }, o), L2 = layoutEinfach(doc, o), n = L1.seiten.length;
+  return { ...L1, seiten: [...L1.seiten, ...L2.seiten.map(p => Object.assign(p, { orig: p.nr, nr: p.nr + n, lhTeil: true }))] };
+}
+function layoutEinfach(doc, o = {}) {
   const s = doc.s, m = s.rand ?? 14;
   // Lochrand: zusätzlicher Platz an der Heftkante; beidseitig wandert er auf geraden Seiten auf die Gegenseite
   const heft = s.loch ? Math.max(0, (s.heft ?? 25) - m) : 0, heftOben = s.lochSeite === "oben";
@@ -333,7 +339,7 @@ function layout(doc, o = {}) {
 function seiteSvg(L0, p, doc, o = {}) {
   const L = { ...L0, W: p.W || L0.W, H: p.H || L0.H, cw: p.cw || L0.cw };
   let svg = "", defs = "";
-  if (p.nr === 0 && L.kopf.h) svg += `<g transform="translate(${L.m + (p.dx || 0)} ${L.m + (p.dy || 0)})">${L.kopf.svg}</g>`;
+  if ((p.orig ?? p.nr) === 0 && L.kopf.h) svg += `<g transform="translate(${L.m + (p.dx || 0)} ${L.m + (p.dy || 0)})">${L.kopf.svg}</g>`;
   p.stuecke.forEach((st, i) => {
     if (!st.h && !st.r.svg) return;
     if (st.off === 0 && st.h >= st.ganz - .01) svg += `<g transform="translate(${r2(st.x)} ${r2(st.y)})">${st.r.svg}</g>`;
@@ -344,8 +350,8 @@ function seiteSvg(L0, p, doc, o = {}) {
       svg += `<g clip-path="url(#${id})"><g transform="translate(${r2(st.x)} ${r2(st.y - st.off)})">${st.r.svg}</g></g>`;
     }
   });
-  for (const f of doc.frei || []) if ((f.seite || 0) === p.nr && f.sym) svg += `<g data-frei-sym="${f.id}" transform="translate(${r2(f.x)} ${r2(f.y)}) scale(1)">${AB.symbol(f.sym, 0, 0, f.w)}</g>`;
-  for (const f of doc.frei || []) if ((f.seite || 0) === p.nr && f.src) svg += S.bild(f.src, f.x, f.y, f.w, f.w * (f.ratio || .75)) + (f.rahmen ? S.rect(f.x, f.y, f.w, f.w * (f.ratio || .75), { d: .35 }) : "");
+  for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.sym) svg += `<g data-frei-sym="${f.id}" transform="translate(${r2(f.x)} ${r2(f.y)}) scale(1)">${AB.symbol(f.sym, 0, 0, f.w)}</g>`;
+  for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.src) svg += S.bild(f.src, f.x, f.y, f.w, f.w * (f.ratio || .75)) + (f.rahmen ? S.rect(f.x, f.y, f.w, f.w * (f.ratio || .75), { d: .35 }) : "");
   if (doc.s.seitenzahl && L.seiten.length > 1) { const sp = doc.s.szPos || "m", x0 = L.m + (p.dx || 0); svg += txt(sp === "l" ? x0 : sp === "r" ? x0 + L.cw : x0 + L.cw / 2, L.H - L.m - (p.heftSeite === "unten" ? L.heft : 0) + 3, `${p.nr + 1}`, { fam: FAM[doc.s.schrift] || "GS", size: 8, farbe: FARBE.grau, anchor: sp === "l" ? "links" : sp === "r" ? "rechts" : "mitte" }); }
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="#fff"/>${svg}</svg>`;
 }

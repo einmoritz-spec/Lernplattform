@@ -177,7 +177,7 @@ function kopfFuerBogen(b) {
 /* Maße einer einzelnen Seite (Hoch- oder Querformat je Abschnitt) */
 function L0Seiten() { return L.seiten; }
 /* Hoch-/Querformat einer einzelnen Seite (bzw. ihres Abschnitts bis zum nächsten Seitenumbruch) umschalten */
-const formatKnopf = p => geteilt ? "" : `<button class="ab-fmt" data-fmtseite="${p.nr}" data-tip="${p.fmt === "quer" ? "Hochformat" : "Querformat"}">${p.fmt === "quer" ? IC.hochf : IC.querf}</button>`
+const formatKnopf = p => geteilt || p.lhTeil ? "" : `<button class="ab-fmt" data-fmtseite="${p.nr}" data-tip="${p.fmt === "quer" ? "Hochformat" : "Querformat"}">${p.fmt === "quer" ? IC.hochf : IC.querf}</button>`
   + (L.seiten.length > 1 ? `<button class="ab-fmt ab-seite-weg" data-seiteweg="${p.nr}" data-tip="Seite löschen">${IC.muell}</button>` : "");
 /* ganze Seite löschen: Bausteine, die auf dieser Seite beginnen, freie Elemente der Seite und ein Seitenumbruch */
 function seiteLoeschen(nr) {
@@ -806,7 +806,8 @@ function bandAktion(a, el) {
       { t: "mehr", k: "lh", l: "Silben", o: [["boegen", "Silbenbögen"], ["farbe", "Silben farbig"], ["trenn", "Silbenpunkte"]] },
       ...(s.lh?.boegen || s.lh?.farbe || s.lh?.trenn ? [{ t: "wahl", k: "lhAb", l: "Erst ab Wörtern mit", o: [["1", "1 Silbe"], ["2", "2 Silben"], ["3", "3 Silben"]], std: "2" }] : []),
       { t: "wahl", k: "lhVokale", l: "Vokale", o: [["aus", "Aus"], ["punkt", "Punkt"], ["rot", "Rot"], ["rotblau", "Rot/blau"]], std: "aus" },
-      { t: "mehr", k: "lh", l: "Gilt auch für", o: [["anw", "Aufgabenstellungen"]] }], s, "s", "pl")}
+      { t: "mehr", k: "lh", l: "Gilt auch für", o: [["anw", "Aufgabenstellungen"]] },
+      { t: "an", k: "lhSeiten", l: "Zusätzlich als eigene Seiten (vorne ohne, hinten mit Lesehilfe)" }], s, "s", "pl")}
       <button class="ab-link" data-a="lhKopie">Mit Lesehilfe als neues Blatt anlegen</button></div>`, pop => bindeFelder(pop, s, false), "ab-lhpop");
   if (a === "export") return bandPopup(el, a, () => `<div class="ab-exp-art">${[["blatt", "Arbeitsblatt"], ["beide", "Mit Lösungen"], ["loes", "Nur Lösungen"]].map(([v, n]) => `<button data-art="${v}" class="${expArt === v ? "an" : ""}">${n}</button>`).join("")}</div>
       <button data-ex="pdf">${IC.pdf}<span>PDF<small>zum Drucken und Verschicken</small></span></button>
