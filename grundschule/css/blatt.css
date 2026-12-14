@@ -1135,3 +1135,5 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 
 .ab-f.reihe>.ab-seg{flex:none;width:auto}
 .ab-f.reihe>.ab-seg>button{padding-left:10px;padding-right:10px}
+.ab-f.reihe:has(>.ab-seg)>label{flex:none;white-space:nowrap}
+.ab-f.reihe>.ab-seg>button{padding-left:8px;padding-right:8px}
