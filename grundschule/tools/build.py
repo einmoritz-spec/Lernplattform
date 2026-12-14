@@ -159,6 +159,46 @@ def rezept_uebersicht():
                + "".join(f'<button class="rz-f" data-f="g:{html.escape(g)}">{html.escape(g)}</button>' for g in gruppen) + "</div>")
     karten = rezept_raster([(r["gruppe"], rezept_karte(r, [t for t in r["themen"] if t[1] != "kochen"])) for r in liste_])
     return filter_ + karten, liste_
+QUELLE_RE = re.compile(r'(?:\s*[,;]|\s+und)?\s?<a class="quelle" href="#" data-buch="([^"|]+)\|([^"]+)"[^>]*>[^<]*</a>')
+TEXT_TEILE = ("<p>", "<ul>", "<ol>", '<div class="merke">', '<table class="tab">', '<figure class="bild')
+
+
+def belege_oben(out):
+    """Seitenangaben nicht hinter jeder Aussage: je Abschnitt (bis zur nächsten Zwischenüberschrift) sammeln
+    und einmal klein hinter die Überschrift setzen; vor der ersten Überschrift oben rechts. „ohne Beleg“ bleibt im Text."""
+    segs, akt = [], [None, []]
+    for i, h in enumerate(out):
+        if h.startswith("<h4>"):
+            segs.append(akt); akt = [i, []]
+        akt[1].append(i)
+    segs.append(akt)
+    oben = None
+    for kopf, idx in segs:
+        gesammelt = []
+        for i in idx:
+            if not out[i].startswith(TEXT_TEILE):
+                continue
+            for m in QUELLE_RE.finditer(out[i]):
+                a = re.sub(r'^(?:\s*[,;]|\s+und)?\s*', '', m.group(0))
+                if a not in gesammelt:
+                    gesammelt.append(a)
+            out[i] = QUELLE_RE.sub("", out[i])
+        if not gesammelt:
+            continue
+        def schluessel(a):
+            m = QUELLE_RE.search(a); w, r = m.group(1), m.group(2)
+            z = re.match(r"\d+", r.split(":")[-1])
+            return (w, int(z.group(0)) if z else 0)
+        gesammelt.sort(key=schluessel)
+        refs = "".join(gesammelt)
+        if kopf is None:
+            oben = f'<div class="quellen-oben">{refs}</div>'
+        else:
+            out[kopf] = out[kopf][:-5] + refs + "</h4>"
+    if oben:
+        out.insert(0, oben)
+
+
 STECK_AKT = []
 STECK_ALLE = []
 
@@ -323,6 +363,7 @@ def md(text):
         FEHLER.append("Rezept ohne Abschluss „:::“: " + rezept_zeilen[0])
     if steck_zeilen is not None:
         FEHLER.append("Steckbrief ohne Abschluss „:::“: " + steck_zeilen[0])
+    belege_oben(out)
     return "".join(out), bilder
 
 
