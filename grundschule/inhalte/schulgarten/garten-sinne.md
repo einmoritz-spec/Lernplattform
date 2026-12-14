@@ -127,6 +127,8 @@ Mit geschlossenen Augen an einem Blatt oder einer Blüte riechen und die Pflanze
 - **Fordern:** Elfchen und Naturgedichte schreiben, Duftnoten beschreiben. [[lkb 151]]
 - **Sicherheit:** Nur sicher essbare Pflanzen probieren, Allergien beachten. [[ohne Beleg]]
 
+- **Weiter im Sachunterricht:** Feinschmeckerprinzip in [Unser Körper und die Sinne](#/thema/sachunterricht/koerper-sinne), Sinnesparcours mit Obst und Gemüse in [Obst und Gemüse entdecken](#/thema/sachunterricht/obst-gemuese).
+
 ## Wortschatz
 - Sinne: Sehen, Hören, Riechen, Schmecken und Tasten
 - Duftbeet: Beet mit duftenden Pflanzen
