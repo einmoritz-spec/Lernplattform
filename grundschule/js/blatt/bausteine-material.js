@@ -1,4 +1,5 @@
 /* Materialblätter (Praxis Grundschule 4/2025 u. a.): fertige Kopiervorlagen als ganze Seite oder Teilbreite.
+   Wo ein Blatt in der Bausteinliste steht, legt ORT fest (Fach → Bereich, nie nach Quelle) – Regeln: plan/ORDNUNG_BAUSTEINE.md.
    Zusammengehörige Blätter (Karten 1–4, 5–8 …, Teil 1/2) bilden einen Satz: in der Bausteinliste ein Eintrag,
    die Blätter wählt man im Pop-up aus. Baustein-Daten: blatt = Schlüssel des Eintrags, seite = Blatt im Satz,
    rv/rf = Variante/Farbe (nur Reflexionskarten). */
@@ -13,9 +14,28 @@ AB.ohneSeite = ohneSeite;
   const istRefGr = g => /^Reflexionskarten/.test(g);
   const REF_SAETZE = [["1", "beige"], ["2", "beige"], ["1", "blau"], ["2", "blau"]];
   const refErste = MAT.findIndex(m => istRefGr(m[1]));
-  const bereichVon = g => /^Textaufgaben .*Lösungen$/.test(g) ? "Textaufgaben (Duden): Lösungen (Kl. 4)"
-    : /^Textaufgaben /.test(g) ? "Textaufgaben (Duden) (Kl. 4)"
-    : istRefGr(g) ? "Reflexionskarten" : g === "Lineal-Vorlage" ? "Meter-Lineal" : g;
+  /* Gruppe der Daten → Ort in der Bausteinliste. fach = Kategorie des Editors, bereich = Zwischentitel dort.
+     thema: in Fächern mit Kompetenzbereichen (Mathe, Deutsch) liegen die Blätter gesammelt hinter „Kopiervorlagen“, thema ist dort die Gruppe.
+     ohne thema: die Einträge stehen direkt im Bereich. satz: alle Blätter der Gruppe sind ein Eintrag. */
+  const PG = "Praxis Grundschule 4/2025";
+  const ORT = {
+    "Zauberhafter Schulstart": { fach: "material", bereich: "Schulstart", neu: true, kl: "1", quelle: PG },
+    "Das bin ich": { fach: "sache", bereich: "Zusammen leben", kl: "1", satz: "Das bin ich", quelle: PG },
+    "Zählprinzipien": { fach: "mathe", bereich: "Zahlen", thema: "Zählprinzipien", kl: "1", quelle: PG },
+    "Schrifterwerb": { fach: "deutsch", bereich: "Lesen und Schreiben lernen", thema: "Schrifterwerb", kl: "1", quelle: PG },
+    "Ohne Sprache sprechen": { fach: "deutsch", bereich: "Sprechen und Zuhören", thema: "Ohne Sprache sprechen", kl: "1", quelle: PG },
+    "Nachhaltig von Anfang an": { fach: "sache", bereich: "Müll und Umwelt", neu: true, kl: "1", quelle: PG },
+    "Lineal-Vorlage": { fach: "mathe", bereich: "Größen und Messen", thema: "Längen", quelle: "GG Verlag" },
+    "Reflexionskarten": { fach: "bewertung", bereich: "", name: "Reflexionskarten (Bildkarten)", quelle: "unterricht2go" },
+  };
+  /* Duden „Textaufgaben 4. Klasse“: Originalseiten gehören zu den Textaufgaben in Mathe (Kapitel wie bei AB.TEXTAUFGABEN) */
+  const TA_KAP = { "Lösungshilfen": "Lösungshilfen", "ohne Größen": "Zahlenrätsel und Anzahlen", "mit Geld": "Geld", "mit Längen": "Längen", "mit Gewichten": "Gewichte",
+    "mit Rauminhalten": "Rauminhalte", "mit Zeitangaben": "Zeit", "mit verschiedenen Maßeinheiten": "Vermischte Aufgaben", "Abschlusstest": "Abschlusstest", "Lösungen": "Lösungen" };
+  const TA_LOES = { m88: ["Lösungshilfen"], m89: ["Zahlenrätsel und Anzahlen", "Geld"], m90: ["Geld"], m91: ["Längen"], m92: ["Längen"], m93: ["Gewichte"], m94: ["Gewichte", "Rauminhalte"],
+    m95: ["Rauminhalte", "Zeit"], m96: ["Vermischte Aufgaben"], m97: ["Abschlusstest"] };
+  const taKap = g => { const m = g.match(/^Textaufgaben [^:]*:\s*(.+)$/); return m ? TA_KAP[m[1]] || m[1] : null; };
+  const ortVon = g => istRefGr(g) ? ORT.Reflexionskarten : taKap(g) ? { fach: "mathe", ta: taKap(g), kl: "4", quelle: "Duden – Textaufgaben 4. Klasse" } : ORT[g] || { fach: "material", bereich: g };
+  const bereichVon = g => istRefGr(g) ? "Reflexionskarten" : g;
   /* Name → [Grundname, Teil]: „Repräsentationswechsel – Karten 3–6“, „Meter-Lineal: Streifen 3–5“, „… multiplizieren 2“ */
   const teile = n => { let m = n.match(/^(.+?)(?:\s+–|:)\s+(.+)$/); if (m) return [m[1], m[2]];
     m = n.match(/^(.*\D)\s+(\d+)$/); return m ? [m[1], "Blatt " + m[2]] : [n, null]; };
@@ -51,22 +71,19 @@ AB.ohneSeite = ohneSeite;
     const liste = roh.get(ber), name = ohneSeite(m[2]);
     if (istRefGr(m[1])) { // alle 8 Blätter ein Satz; „Karten 1–4: leicht/schwer …“ → Beschriftung + Unterzeile
       const [lab, sub] = name.split(/:\s*/);
-      let e = liste[0]; if (!e) liste.push(e = { key: m[0], name: "Reflexionskarten", ref: true, seiten: [] });
+      let e = liste[0]; if (!e) liste.push(e = { key: m[0], name: ORT.Reflexionskarten.name, ref: true, ort: ORT.Reflexionskarten, seiten: [] });
       e.seiten.push({ id: m[0], label: lab, sub: sub || "", r: m[3] }); return;
     }
+    const ort = ortVon(m[1]);
+    if (ort.satz) { let e = liste[0]; if (!e) liste.push(e = { key: m[0], name: ort.satz, ort, seiten: [] }); e.seiten.push({ id: m[0], label: name, r: m[3] }); return; }
     const [grund, teil] = teile(name), vor = liste[liste.length - 1];
     const seite = { id: m[0], label: teil || name, r: m[3] }, inh = INHALT[m[0]];
     if (inh) { if (/^Blatt \d+$/.test(seite.label)) seite.label = inh; else seite.sub = inh; }
     if (teil && vor && vor.grund === grund) vor.seiten.push(seite);
-    else liste.push({ key: m[0], name, grund: teil ? grund : null, seiten: [seite] });
+    else liste.push({ key: m[0], name, grund: teil ? grund : null, ort, seiten: [seite] });
   });
   for (const l of roh.values()) l.forEach(e => { if (e.seiten.length > 1 && e.grund) e.name = e.grund; delete e.grund; });
-  /* Bereiche mit nur einem Eintrag nicht als eigene Überschrift, sondern gesammelt unter „Weitere Vorlagen“ */
-  const REIHE = ["Zauberhafter Schulstart", "Das bin ich", "Zählprinzipien", "Textaufgaben (Duden) (Kl. 4)", "Textaufgaben (Duden): Lösungen (Kl. 4)", "Schrifterwerb", "Ohne Sprache sprechen", "Nachhaltig von Anfang an"];
-  const weitere = [], BEREICHE = [];
-  [...roh].sort((a, b) => (REIHE.indexOf(a[0]) + 1 || 99) - (REIHE.indexOf(b[0]) + 1 || 99))
-    .forEach(([b, l]) => l.length > 1 ? BEREICHE.push([b, l]) : weitere.push(...l));
-  if (weitere.length) BEREICHE.push(["Weitere Vorlagen", weitere]);
+  const BEREICHE = [...roh];
   const EINTRAG = new Map(), SEITE_VON = new Map(); // Blatt-id → [Eintrag, Index, Satz]
   BEREICHE.forEach(([, l]) => l.forEach(e => { EINTRAG.set(e.key, e); e.seiten.forEach((s, i) => SEITE_VON.set(s.id, [e, i, 0])); }));
   MAT.forEach((m, i) => { if (istRefGr(m[1]) && i >= refErste + 8) { const k = i - refErste, e = EINTRAG.get(MAT[refErste][0]); SEITE_VON.set(m[0], [e, k % 8, Math.floor(k / 8)]); } });
@@ -74,6 +91,8 @@ AB.ohneSeite = ohneSeite;
     if (!e.ref) return s.id; const satz = Math.max(0, REF_SAETZE.findIndex(([v, f]) => v === (rv || "1") && f === (rf || "beige")));
     return MAT[MAT.findIndex(m => m[0] === s.id) + satz * 8]?.[0] || s.id; };
   AB.materialBereiche = () => BEREICHE;
+  AB.materialEintraege = () => BEREICHE.flatMap(([, l]) => l);
+  AB.materialLoes = id => TA_LOES[id] || [];
   AB.materialSatz = k => EINTRAG.get(k);
   AB.materialBlatt = blattId;
   AB.materialBild = id => "bilder/praxis/" + id + ".webp";
@@ -88,10 +107,12 @@ AB.ohneSeite = ohneSeite;
   BEREICHE.forEach(([, l]) => l.filter(e => e.seiten.length > 1).forEach(e => seitenFelder.push(
     { t: "wahl", k: "seite", l: e.ref ? "Karten" : "Blatt", o: e.seiten.map((s, i) => [String(i), s.label]), wenn: d => norm(d) === e })));
   baustein("material", {
-    name: "Materialblatt", kat: "material", ic: "M5 3h14v18H5zM8 8h8M8 12h8M8 16h5",
+    name: "Materialblatt", kat: "material", nurSammlung: true, ic: "M5 3h14v18H5zM8 8h8M8 12h8M8 16h5",
     such: "material kopiervorlage praxis grundschule duden textaufgaben lineal meterlineal das bin ich zählprinzipien schrifterwerb müll mülltagebuch bingo memory sprechen tätigkeitskarten kennenlernspiele sitzpositionen elternbrief meisenfutter selbsteinschätzung beobachtung dokumentation kindermeilen wasser sparen reflexionskarten",
     neu: () => ({ blatt: MAT[0]?.[0] || "m01", breite: 100 }),
-    f: [{ t: "katwahl", k: "blatt", l: "Materialblatt", o: () => BEREICHE.map(([b, l]) => [b, l.map(e => [e.key, e.name])]) },
+    f: [{ t: "katwahl", k: "blatt", l: "Materialblatt", o: () => { const g = new Map(), FN = { mathe: "Mathe", deutsch: "Deutsch", sache: "Sachunterricht", bewertung: "Bewerten", material: "Klasse" };
+        AB.materialEintraege().forEach(e => { const o = e.ort, n = FN[o.fach] + (o.ta ? " · Textaufgaben: " + o.ta : o.thema || o.bereich ? " · " + (o.thema || o.bereich) : ""); if (!g.has(n)) g.set(n, []); g.get(n).push([e.key, e.name]); });
+        const R = Object.values(FN); return [...g].sort((x, y) => R.findIndex(n => x[0].startsWith(n)) - R.findIndex(n => y[0].startsWith(n))); } },
       ...seitenFelder,
       { t: "wahl", k: "rv", l: "Variante", o: [["1", "Variante 1"], ["2", "Variante 2"]], wenn: d => !!norm(d)?.ref },
       { t: "wahl", k: "rf", l: "Farbe", o: [["beige", "Beige"], ["blau", "Blau"]], wenn: d => !!norm(d)?.ref },

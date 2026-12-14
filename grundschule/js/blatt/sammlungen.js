@@ -1,0 +1,85 @@
+/* Sammlungen: fertiges Material in der Bausteinliste – immer beim Fach und Bereich, nie nach Quelle (Regeln: plan/ORDNUNG_BAUSTEINE.md).
+   Eine Sammlung ist EINE Zeile im Bereich („Textaufgaben“, „Kopiervorlagen“); der Inhalt wird im Pop-up gewählt.
+   So bleibt die Liste gleich lang, egal wie viel Material dazukommt.
+   AB.bibExtra(fach)  → [{ bereich, kl, neu, zeilen: [{ art: "blatt", e } | { art: "sammlung", id }] }]
+   AB.sammlung(id)    → { id, name, bereich, kl, quelle, n, themen, such, ansichten: [{ name, gruppen: [{ name, kl, items }] }] }
+   item: { id, name, sub, tag, typ, d, such, r (Seitenverhältnis bei Materialblättern) } */
+(() => {
+"use strict";
+const ohneSeite = t => AB.ohneSeite ? AB.ohneSeite(t) : t;
+const seiteVon = t => +(String(t).match(/^S\.\s*(\d+)/) || [])[1] || 0;
+/* „Sportwagen (Kapitänsaufgabe)“ → Name + Marke */
+const marke = n => { const m = String(n).match(/^(.*?)\s*\(([^)]+)\)$/); return m ? [m[1], m[2]] : [n, ""]; };
+const matItem = (e, i) => { const s = e.seiten[i], einzeln = e.seiten.length === 1;
+  return { id: s.id, name: einzeln ? e.name : e.name === s.label ? s.label : e.name + ": " + s.label, sub: s.sub || "", typ: "material", d: { blatt: e.key, seite: i, seiteVon: e.key }, r: s.r,
+    such: (e.name + " " + s.label + " " + (s.sub || "")).toLowerCase() }; };
+
+/* ---------- Textaufgaben (Duden, Kl. 4): Kapitel → Bereich in Mathe ---------- */
+const TA = [
+  { id: "ta:rechnen", bereich: "Rechnen", kap: ["Zahlenrätsel und Anzahlen"] },
+  { id: "ta:groessen", bereich: "Größen und Messen", kap: ["Geld", "Längen", "Gewichte", "Rauminhalte", "Zeit", "Vermischte Aufgaben"] },
+  { id: "ta:sachrechnen", bereich: "Sachrechnen", kap: ["Lösungshilfen", "Abschlusstest"] },
+];
+const KURZ = { "Vermischte Aufgaben": "Vermischtes", "Zahlenrätsel und Anzahlen": "Zahlenrätsel und Anzahlen" };
+function taSammlung(def) {
+  const seiten = (AB.materialEintraege?.() || []).filter(e => e.ort?.ta);
+  const wissenSeite = t => { for (const e of seiten) if (e.name === t || e.name.startsWith(t)) { const m = (AB.MATERIAL || []).find(x => x[0] === e.key); if (m) return seiteVon(m[2]); } return 0; };
+  const einzeln = [], ganz = [];
+  for (const kap of def.kap) {
+    const items = [];
+    (AB.TA_WISSEN || []).filter(w => w[1] === kap).forEach(w => items.push({ s: wissenSeite(w[2]), o: 0, id: "w:" + w[0], name: w[2], tag: "Wissen", typ: "wissen", d: { karte: w[0] }, such: ("wissen " + w[2] + " " + w[3]).toLowerCase() }));
+    (AB.TEXTAUFGABEN || []).filter(t => t[1] === kap).forEach((t, i) => { const [n, mk] = marke(ohneSeite(t[2]));
+      items.push({ s: seiteVon(t[2]) || 900 + i, o: 1, id: "a:" + t[0], name: n.replace(/^Abschlusstest (\d+): /, "$1 · "), tag: mk, typ: "textaufgabe", d: { aufgabe: t[0] }, such: (t[2] + " " + t[3]).toLowerCase() }); });
+    (AB.TA_FIT || []).filter(f => f[1] === kap).forEach(f => items.push({ s: 999, o: 2, id: "f:" + f[0], name: "Bist du fit?", tag: "Test", typ: "fit", d: { test: f[0] }, such: ("bist du fit test " + f[2] + " " + f[3]).toLowerCase() }));
+    items.sort((a, b) => a.s - b.s || a.o - b.o);
+    const name = KURZ[kap] || kap;
+    einzeln.push({ name, kl: "4", items: items.filter(x => !AB.bausteinAus?.(x.typ)) });
+    const gs = seiten.filter(e => e.ort.ta === kap).flatMap(e => e.seiten.map((_, i) => matItem(e, i)));
+    const ls = seiten.filter(e => e.ort.ta === "Lösungen").flatMap(e => e.seiten.map((_, i) => matItem(e, i))).filter(x => (AB.materialLoes?.(x.id) || []).includes(kap)).map(x => ({ ...x, name: "Lösungen: " + x.name, tag: "Lösung" }));
+    ganz.push({ name, kl: "4", items: AB.bausteinAus?.("material") ? [] : [...gs, ...ls] });
+  }
+  const ansichten = [{ name: "Einzeln", gruppen: einzeln.filter(g => g.items.length) }, { name: "Ganze Seiten", gruppen: ganz.filter(g => g.items.length) }].filter(a => a.gruppen.length);
+  if (!ansichten.length) return null;
+  const n = einzeln.reduce((a, g) => a + g.items.filter(x => x.typ === "textaufgabe").length, 0) || ansichten[0].gruppen.reduce((a, g) => a + g.items.length, 0);
+  return { id: def.id, name: "Textaufgaben", fach: "mathe", bereich: def.bereich, kl: "4", quelle: "Duden", n, themen: def.kap.map(k => KURZ[k] || k).join(", "), ansichten };
+}
+
+/* ---------- Kopiervorlagen: Materialblätter mit thema, je Fach und Bereich gesammelt ---------- */
+function kvGruppen() {
+  const g = new Map(); // "fach/bereich" → Einträge
+  if (AB.bausteinAus?.("material")) return g;
+  for (const e of AB.materialEintraege?.() || []) { const o = e.ort; if (!o || o.ta || !o.thema) continue; const k = o.fach + "/" + o.bereich; if (!g.has(k)) g.set(k, []); g.get(k).push(e); }
+  return g;
+}
+function kvSammlung(id) {
+  const es = kvGruppen().get(id.slice(3)); if (!es || es.length < 2) return null;
+  const th = new Map(); es.forEach(e => { const t = e.ort.thema; if (!th.has(t)) th.set(t, { name: t, kl: e.ort.kl || "", items: [] }); e.seiten.forEach((_, i) => th.get(t).items.push(matItem(e, i))); });
+  const gruppen = [...th.values()], kls = [...new Set(gruppen.map(x => x.kl).filter(Boolean))].sort(), qu = [...new Set(es.map(e => e.ort.quelle).filter(Boolean))];
+  return { id, name: "Kopiervorlagen", fach: es[0].ort.fach, bereich: es[0].ort.bereich, kl: kls.length > 1 ? kls[0] + "–" + kls[kls.length - 1] : kls[0] || "", quelle: qu.length === 1 ? qu[0] : "",
+    n: gruppen.reduce((a, x) => a + x.items.length, 0), themen: gruppen.map(x => x.name).join(", "), ansichten: [{ name: "", gruppen }] };
+}
+
+const cache = new Map();
+AB.sammlungLeeren = () => cache.clear();
+AB.sammlung = id => {
+  if (cache.has(id)) return cache.get(id);
+  const c = id.startsWith("ta:") ? (TA.find(x => x.id === id) ? taSammlung(TA.find(x => x.id === id)) : null) : id.startsWith("kv:") ? kvSammlung(id) : null;
+  if (c) c.such = (c.name + " " + c.themen + " " + c.ansichten.flatMap(a => a.gruppen.flatMap(g => g.items.map(x => x.name + " " + (x.sub || "") + " " + (x.tag || "")))).join(" ")).toLowerCase();
+  cache.set(id, c); return c;
+};
+/* Treffer einer Suche in einer Sammlung (Namen, Unterzeilen, Aufgabentexte) – gezählt in der ersten Ansicht, die etwas findet */
+AB.sammlungTreffer = (id, q) => { const c = AB.sammlung(id); if (!c) return 0;
+  for (const a of c.ansichten) { const s = new Set(); a.gruppen.forEach(g => g.items.forEach(x => { if ((x.such + " " + g.name.toLowerCase()).includes(q)) s.add(x.id); })); if (s.size) return s.size; }
+  return 0; };
+
+/* Zusätzliche Zeilen je Fach für die Bausteinliste */
+AB.bibExtra = fach => {
+  const ber = new Map();
+  const zu = (b, o = {}) => { if (!ber.has(b)) ber.set(b, { bereich: b, kl: o.kl || "", neu: !!o.neu, zeilen: [] }); return ber.get(b); };
+  if (fach === "mathe") for (const t of TA) if (AB.sammlung(t.id)) zu(t.bereich).zeilen.push({ art: "sammlung", id: t.id });
+  for (const [k, es] of kvGruppen()) { if (!k.startsWith(fach + "/")) continue;
+    if (es.length >= 2) zu(es[0].ort.bereich).zeilen.push({ art: "sammlung", id: "kv:" + k }); else zu(es[0].ort.bereich).zeilen.push({ art: "blatt", e: es[0] }); }
+  if (!AB.bausteinAus?.("material")) for (const e of AB.materialEintraege?.() || []) { const o = e.ort; if (!o || o.ta || o.thema || o.fach !== fach) continue; zu(o.bereich, o.neu ? o : {}).zeilen.push({ art: "blatt", e }); }
+  return [...ber.values()];
+};
+})();
