@@ -572,29 +572,49 @@ function lineaturGroesse(art, fam, fallback) {
 }
 
 /* ---------- Arbeitsanweisungs-Symbole (10 × 10) ---------- */
+/* Arbeitsanweisungs-Symbole: einheitlich auf einem 24er-Raster, nur Linien mit runden Enden.
+   [Name, Pfad, Raster, wofür] – „wofür“ erscheint beim Überfahren in der Auswahl */
+const RR = (x, y, w, h, r = 2) => `M${x + r} ${y}h${w - 2 * r}a${r} ${r} 0 0 1 ${r} ${r}v${h - 2 * r}a${r} ${r} 0 0 1-${r} ${r}h-${w - 2 * r}a${r} ${r} 0 0 1-${r}-${r}v-${h - 2 * r}a${r} ${r} 0 0 1 ${r}-${r}z`;
+const KR = (x, y, r) => `M${x - r} ${y}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0-${2 * r} 0`;
 const SYM = {
-  schreiben: ["Schreiben", "M2 8.5l1-3 5-5 2 2-5 5zM6.5 1.5l2 2"],
-  lesen: ["Lesen", "M5 2.5C3.5 1.5 2 1.5 .8 2v6c1.2-.5 2.7-.5 4.2.5 1.5-1 3-1 4.2-.5V2C8 1.5 6.5 1.5 5 2.5zM5 2.5v6"],
-  rechnen: ["Rechnen", "M1 1h8v8H1zM2.5 3.5h2M3.5 2.5v2M5.5 3.5h2M2.5 6.5h2M5.5 6h2M5.5 7h2"],
-  malen: ["Malen", "M18.37 2.63 14 7l-1.59-1.59a2 2 0 0 0-2.82 0L8 7l9 9 1.59-1.59a2 2 0 0 0 0-2.82L17 10l4.37-4.37a2.12 2.12 0 1 0-3-3ZM9 8c-2 3-4 3.5-7 4l8 10c2-1 6-5 6-7M14.5 17.5 4.5 15", 24],
-  ankreuzen: ["Ankreuzen", "M1.5 1.5h7v7h-7zM3 3l4 4M7 3L3 7"],
-  verbinden: ["Verbinden", "M5 4.6a1.4 1.4 0 1 0 .01 0M19 16.6a1.4 1.4 0 1 0 .01 0M7.2 7.1C10.5 8.8 14 14 16.8 16", 24],
-  einkreisen: ["Einkreisen", "M5 1.8c2.6 0 4.2 1.4 4.2 3.2S7.6 8.2 5 8.2.8 6.8.8 5 2.4 1.8 5 1.8zM3 5.3c.45-.9.9-.9 1.3 0s.85.9 1.3 0 .85-.9 1.3 0"],
-  unterstreichen: ["Unterstreichen", "M1.5 6.5c.5-3 2-4.5 2.5-4.5s1 1.5 1.5 4.5M2.4 4.8h2.4M6.5 2v4.5c1.5 0 2.5-.5 2.5-1.5S8 3.5 6.5 4M1 8.5h8"],
-  schneiden: ["Ausschneiden", "M6 3a3 3 0 1 0 .01 0M6 15a3 3 0 1 0 .01 0M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12", 24],
-  kleben: ["Kleben", "M3.5 4h3v5h-3zM4 4V2.2h2V4M4.2 1.2h1.6"],
-  partner: ["Partnerarbeit", "M3.2 2.2a1.2 1.2 0 1 1-.01 0M6.8 2.2a1.2 1.2 0 1 1-.01 0M1 8c0-2 1-3 2.2-3s2.2 1 2.2 3M4.6 8c0-2 1-3 2.2-3S9 6 9 8"],
-  gruppe: ["Gruppenarbeit", "M5 1.3a1 1 0 1 1-.01 0M2 3.5a1 1 0 1 1-.01 0M8 3.5a1 1 0 1 1-.01 0M3.3 6.5c0-2 .8-3 1.7-3s1.7 1 1.7 3M.4 8.5c0-1.8.7-2.8 1.6-2.8s1.6 1 1.6 2.8M6.4 8.5c0-1.8.7-2.8 1.6-2.8s1.6 1 1.6 2.8"],
-  hoeren: ["Hören", "M3 4c0-2 1.2-3 2.8-3S8.5 2 8.5 3.8c0 2-2 2.2-2 4C6.5 8.8 5.8 9.3 5 9.3M4.8 4c0-.8.4-1.3 1-1.3s1 .5 1 1.2"],
-  sprechen: ["Sprechen", "M1 2h8v5H4.5L2.5 9V7H1z"],
-  denken: ["Nachdenken", "M5 1a3 3 0 0 1 1.8 5.4V7.8H3.2V6.4A3 3 0 0 1 5 1zM3.6 9h2.8"],
-  heft: ["Ins Heft", "M2 1h6v8H2zM3.5 1v8M4.5 3.5h2.5"],
-  fragen: ["Fragen", "M3.2 3.3c0-1.2.8-2 1.9-2s1.9.8 1.9 1.8c0 1.4-1.9 1.5-1.9 3M5.1 8.3v.1"],
+  // Arbeitsform
+  allein: ["Einzelarbeit", KR(12, 7.5, 3.5) + "M5 20.5c0-3.9 3.1-6.5 7-6.5s7 2.6 7 6.5", 24, "Arbeite allein."],
+  partner: ["Partnerarbeit", KR(8.5, 8, 3) + KR(16, 8, 3) + "M2.5 20c0-3.4 2.7-5.6 6-5.6s6 2.2 6 5.6M14.3 14.6c.5-.1 1.1-.2 1.7-.2 3.3 0 5.5 2.2 5.5 5.6", 24, "Arbeitet zu zweit."],
+  gruppe: ["Gruppenarbeit", KR(12, 7.5, 2.8) + KR(5.5, 9.5, 2.2) + KR(18.5, 9.5, 2.2) + "M7 20c0-3.1 2.2-5.2 5-5.2s5 2.1 5 5.2M2 18.5c0-2.3 1.3-3.9 3.5-3.9 1 0 1.8.3 2.4.8M22 18.5c0-2.3-1.3-3.9-3.5-3.9-1 0-1.8.3-2.4.8", 24, "Arbeitet in der Gruppe."],
+  // Schreiben, Lesen, Sprechen
+  schreiben: ["Schreiben", "M16.2 3.8a2 2 0 0 1 2.8 0l1.2 1.2a2 2 0 0 1 0 2.8L8.5 19.5 3.5 20.5l1-5zM14 6l4 4", 24, "Schreibe auf."],
+  heft: ["Ins Heft", RR(5, 3, 14, 18, 1.8) + "M8.5 3v18M11.5 8h4.5M11.5 11.5h4.5", 24, "Schreibe in dein Heft."],
+  lesen: ["Lesen", "M12 6.5C10.3 5.2 7.6 4.6 3 5v13.5c4.6-.4 7.3.2 9 1.5 1.7-1.3 4.4-1.9 9-1.5V5c-4.6-.4-7.3.2-9 1.5zM12 6.5V20", 24, "Lies den Text."],
+  hoeren: ["Hören", "M4 15.5v-3.5a8 8 0 0 1 16 0v3.5M4 15.5a2 2 0 0 1 2-2h1.5v6.5H6a2 2 0 0 1-2-2zM20 15.5a2 2 0 0 0-2-2h-1.5v6.5H18a2 2 0 0 0 2-2z", 24, "Hör genau zu."],
+  sprechen: ["Sprechen", "M5 4.5h14a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-7.5L7 20.5V17H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2zM8 10.8h.01M12 10.8h.01M16 10.8h.01", 24, "Erzähle oder sprecht darüber."],
+  fragen: ["Fragen", KR(12, 12, 9) + "M9.3 9.4a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.3-2.7 4.1M12 17.6h.01", 24, "Stelle Fragen oder finde Antworten."],
+  denken: ["Nachdenken", "M9 17.5h6M10 20.8h4M12 3a6.2 6.2 0 0 0-3.7 11.2c.5.4.7.9.7 1.5v1.8h6v-1.8c0-.6.2-1.1.7-1.5A6.2 6.2 0 0 0 12 3z", 24, "Denke nach, erkläre oder begründe."],
+  merken: ["Merken", "M7 3.5h10a1 1 0 0 1 1 1V21l-6-4-6 4V4.5a1 1 0 0 1 1-1z", 24, "Merke dir das."],
+  // Bearbeiten auf dem Blatt
+  ankreuzen: ["Ankreuzen", RR(4, 4, 16, 16, 2.5) + "M8.5 8.5l7 7M15.5 8.5l-7 7", 24, "Kreuze an."],
+  einkreisen: ["Einkreisen", "M15.5 5.6C19 6.6 21 8.9 21 11.8 21 15.8 17 19 12 19s-9-3.2-9-7.2C3 7.8 7 4.6 12 4.6c1 0 1.9.1 2.8.3M7.5 12.6c1-1.6 2-1.6 3 0s2 1.6 3 0 2-1.6 3 0", 24, "Kreise ein."],
+  unterstreichen: ["Unterstreichen", "M7.5 15.5 11 5.5h2l3.5 10M8.8 12h6.4M4 19.5h16", 24, "Unterstreiche."],
+  markieren: ["Markieren", "M14.5 4.2l5.3 5.3-8.6 8.6H6.3v-4.9zM11.8 6.9l5.3 5.3M4 20.5h16", 24, "Markiere mit dem Textmarker."],
+  verbinden: ["Verbinden", KR(5.5, 7, 2) + KR(18.5, 17, 2) + "M7.4 7.8c3.6 1.3 5.6 3 7 5.6.6 1.1 1.4 1.9 2.4 2.5", 24, "Verbinde, was zusammengehört."],
+  nummerieren: ["Ordnen", "M10.5 6h9.5M10.5 12h9.5M10.5 18h9.5M4 4.5l1.5-1v5M4 14.2a1.5 1.5 0 0 1 3 .2c0 1-1 1.6-3 3.6h3", 24, "Nummeriere oder bringe in die richtige Reihenfolge."],
+  rechnen: ["Rechnen", RR(3.5, 3.5, 17, 17, 2.5) + "M7 8.5h4M9 6.5v4M13.5 8.5h3.5M7.4 14l3.2 3.2M10.6 14l-3.2 3.2M13.5 14.6h3.5M13.5 17h3.5", 24, "Rechne."],
+  zeichnen: ["Zeichnen", "M2.5 18.5h19L12 7.5zM9.4 18.5a2.6 2.6 0 0 1 5.2 0M12 13.2v1.3", 24, "Zeichne mit Lineal oder Geodreieck."],
+  malen: ["Malen", "M20 3.5c-1 3.1-5 8-8.2 10.5l-2.3-2.3C12 8.5 16.9 4.5 20 3.5zM9.2 12.3c-2.2 0-3.7 1.5-3.7 3.5 0 1.4-.8 2.6-2.1 3.2 3.4 1.1 8.1-.1 8.1-4.4", 24, "Male aus."],
+  schneiden: ["Ausschneiden", KR(6.5, 6.5, 2.8) + KR(6.5, 17.5, 2.8) + "M8.6 8.4 20.5 17M8.6 15.6 20.5 7", 24, "Schneide aus."],
+  kleben: ["Kleben", "M4 15.3 11.1 8.3 15.7 12.9 8.7 20zM11.7 8.9 14.2 6.4C15.5 5.1 18.9 8.5 17.6 9.8L15.1 12.3M7.9 11.4 12.6 16.1M15 20.5h5.5", 24, "Klebe auf."],
+  // Erkunden und Üben
+  beobachten: ["Beobachten", "M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" + KR(12, 12, 3), 24, "Beobachte genau."],
+  forschen: ["Forschen", KR(10.5, 10.5, 6.5) + "M15.2 15.2 20.5 20.5", 24, "Probiere aus und finde es heraus."],
+  material: ["Material", KR(7.5, 7.5, 3) + KR(16.5, 7.5, 3) + KR(7.5, 16.5, 3) + RR(13.5, 13.5, 6, 6, 1), 24, "Lege mit Material."],
+  spielen: ["Spielen", RR(4, 4, 16, 16, 3) + "M8.5 8.5h.01M12 12h.01M15.5 15.5h.01M15.5 8.5h.01M8.5 15.5h.01", 24, "Spielt zusammen."],
+  zeit: ["Zeit", KR(12, 13.5, 7.5) + "M12 9.5v4l2.6 1.8M10 2.5h4M12 2.5v3.5", 24, "Achte auf die Zeit."],
+  pruefen: ["Kontrollieren", KR(12, 12, 9) + "M8 12.4l2.8 2.8L16.3 9.6", 24, "Kontrolliere dein Ergebnis."],
+  digital: ["Tablet", RR(5, 2.5, 14, 19, 2) + "M10.5 18.5h3", 24, "Arbeite am Tablet oder Computer."],
 };
 function symbol(name, xx, y, g = 6, farbe = FARBE.linie) {
   const s = SYM[name]; if (!s) return "";
   const raster = s[2] || 10, k = g / raster;
-  return `<g transform="translate(${r2(xx)} ${r2(y)}) scale(${r2(k * 1000) / 1000})"><path d="${s[1]}" fill="none" stroke="${farbe}" stroke-width="${r2(.55 * raster / 10)}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+  return `<g transform="translate(${r2(xx)} ${r2(y)}) scale(${r2(k * 1000) / 1000})"><path d="${s[1]}" fill="none" stroke="${farbe}" stroke-width="${r2(1.55 * raster / 24)}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
 }
 /* Smileys für die Selbsteinschätzung */
 function smiley(cx, cy, r, art, farbe = FARBE.linie) {

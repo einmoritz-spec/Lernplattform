@@ -491,7 +491,7 @@ function alleWuerfeln(nurIds) {
 function auswahlFelder() {
   if (wahlFrei) {
     const f = doc.frei.find(x => x.id === wahlFrei); if (!f) return null;
-    if (f.sym) return { d: f, istB: true, titel: "Symbol", frei: true, alle: [{ t: "wahl", k: "sym", l: "Symbol", o: Object.entries(AB.SYM).map(([k, v]) => [k, v[0]]) }] };
+    if (f.sym) return { d: f, istB: true, titel: "Symbol", frei: true, alle: [{ t: "eigen", k: "sym", l: "", html: d => symRasterHtml(d.sym) }] };
     return { d: f, istB: true, titel: "Freies Bild", frei: true, alle: [{ t: "bild", k: "src" }, { t: "zahl", k: "w", l: "Breite (mm)", min: 10, max: 280 }, { t: "an", k: "rahmen", l: "Rahmen" }, { t: "knopf", a: "freiZurueck", l: "In den Textfluss setzen" }] };
   }
   if (wahl === "#kopf") return { d: doc.s, istB: false, titel: "Kopf", kopf: true, alle: [
@@ -1324,7 +1324,16 @@ function zielBei(cx, cy) {
 }
 /* ---------- Symbole: frei verschiebbar, rasten an festen Plätzen ein ----------
    Plätze: vorne an der Aufgabe (wo die Nummer steht bzw. dahinter) und an jedem Teil (wo a), b) … steht bzw. dahinter) */
-const symIc = k => { const s = AB.SYM[k]; return `<svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="fill:none;stroke:currentColor;stroke-width:${s[2] ? 1.6 : .7};stroke-linecap:round;stroke-linejoin:round"><path d="${s[1]}"/></svg>`; };
+const symIc = k => { const s = AB.SYM[k]; return `<svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="fill:none;stroke:currentColor;stroke-width:${s[2] ? 1.65 : .7};stroke-linecap:round;stroke-linejoin:round"><path d="${s[1]}"/></svg>`; };
+/* Symbol-Raster: nach Art gruppiert; beim Überfahren steht unten, wofür das Symbol gedacht ist */
+const SYM_GRUPPEN = [["allein", "partner", "gruppe"], ["schreiben", "heft", "lesen", "hoeren", "sprechen", "fragen", "denken", "merken"], ["ankreuzen", "einkreisen", "unterstreichen", "markieren", "verbinden", "nummerieren", "rechnen", "zeichnen", "malen", "schneiden", "kleben"], ["beobachten", "forschen", "material", "spielen", "zeit", "pruefen", "digital"]];
+const symRasterHtml = akt => `<div class="ab-symraster">${SYM_GRUPPEN.map(g => `<div class="ab-symgr">${g.filter(k => AB.SYM[k]).map(k => `<button data-sym="${k}" class="${k === akt ? "an" : ""}" aria-label="${esc(AB.SYM[k][0])}">${symIc(k)}</button>`).join("")}</div>`).join("")}<div class="ab-symhinweis"><b>${akt ? esc(AB.SYM[akt][0]) : "&nbsp;"}</b><span>${akt ? esc(AB.SYM[akt][3] || "") : ""}</span></div></div>`;
+const symHinweis = (box, akt) => {
+  const h = box.querySelector(".ab-symhinweis"); if (!h) return;
+  const zeig = k => { h.querySelector("b").textContent = k ? AB.SYM[k][0] : "\u00a0"; h.querySelector("span").textContent = k ? AB.SYM[k][3] || "" : ""; };
+  box.addEventListener("pointerover", e => { const bt = e.target.closest("[data-sym]"); if (bt) zeig(bt.dataset.sym); });
+  box.addEventListener("pointerleave", () => zeig(akt));
+};
 const symMass = b => { const c = AB.ctxBaustein(AB.ctxBasis(doc), b, 100), d = c.size * AB.PT; return { d, g: d * 1.1, schritt: d * 1.1 + 1.6 }; };
 const freiSymW = () => { const d = AB.ctxBasis(doc).size * AB.PT; return d * 1.1; };
 /* alle Plätze auf allen Seiten, Koordinaten in mm auf der Seite */
@@ -1432,8 +1441,8 @@ function symZiehen(ev, f, seite, o = {}) {
 function symbolWahl(anker) {
   $(".ab-sympop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-sympop";
-  pop.innerHTML = `<div class="ab-sym">${Object.entries(AB.SYM).map(([k, v]) => `<button data-sym="${k}" data-tip="${esc(v[0])}">${symIc(k)}</button>`).join("")}</div>`;
-  document.body.appendChild(pop);
+  pop.innerHTML = symRasterHtml(null);
+  document.body.appendChild(pop); symHinweis(pop, null);
   const q = (anker || $("[data-sympop]"))?.getBoundingClientRect();
   if (q) { pop.style.left = Math.min(innerWidth - pop.offsetWidth - 8, q.left) + "px"; pop.style.top = (q.bottom + 6) + "px"; }
   const weg = e => { if (!pop.contains(e.target)) { pop.remove(); document.removeEventListener("pointerdown", weg, true); } };
@@ -2227,6 +2236,7 @@ function bindeFelder(box, d, istBaustein) {
   });
   $$(".ab-seg[data-breite]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); const fm = minBruch(d), v = +bt.dataset.v; d.bf = Math.max(v, fm); delete d.br; if (v < fm) meldung("Schmaler geht dieser Baustein nicht sinnvoll"); geaendert(true); });
   $$(".ab-seg[data-mehr]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d[seg.dataset.mehr] = { ...(d[seg.dataset.mehr] || {}), [bt.dataset.v]: !d[seg.dataset.mehr]?.[bt.dataset.v] }; geaendert(true); });
+  $$(".ab-symraster", box).forEach(w => { if (w.closest(".ab-sympop")) return; symHinweis(w, d.sym); $$("[data-sym]", w).forEach(bt => bt.onclick = () => { merken(); d.sym = bt.dataset.sym; geaendert(true); }); });
   $$(".ab-sym [data-sym]", box).forEach(bt => bt.onclick = () => { merken(); const s = new Set(d.sym || []); s.has(bt.dataset.sym) ? s.delete(bt.dataset.sym) : s.add(bt.dataset.sym); d.sym = [...s]; geaendert(true); });
   $$(".ab-sterne [data-niveau]", box).forEach(bt => bt.onclick = () => { merken(); const n = +bt.dataset.niveau; d.niveau = d.niveau === n ? n - 1 : n; geaendert(true); });
   $$(".ab-richbox", box).forEach(rb => { const ce = $(".ab-ce", rb); bindeRich(ce, $(".ab-rich", rb), () => setze(ce, ce.dataset.k, ausRich(ce), true, false)); });
