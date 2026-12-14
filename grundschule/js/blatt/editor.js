@@ -1142,7 +1142,7 @@ function zeichne() {
 /* Klickflächen für Texte nur so breit wie der Text selbst (nicht über die ganze Zeile) */
 function zonenEngen(box) {
   for (const seite of $$(".ab-seite", box)) {
-    const zonen = $$(".ab-zone.text:not(.aktiv)", seite); if (!zonen.length) continue;
+    const zonen = $$(".ab-zone.text:not(.aktiv):not(.voll)", seite); if (!zonen.length) continue;
     const texte = [...seite.querySelectorAll(":scope > svg text")].map(t => t.getBoundingClientRect()).filter(r => r.width > 1);
     for (const z of zonen) {
       const r = z.getBoundingClientRect();
@@ -1193,7 +1193,7 @@ function lochMarken(p) {
 const zonenHtml = st => (st.r.zonen || []).map((z, i) => {
   const y0 = Math.max(z.y, st.off), y1 = Math.min(z.y + z.h, st.off + st.h);
   if (!(y1 > y0)) return "";
-  return `<div class="ab-zone ${z.t}${inline && inline.id === st.b.id && inline.zi === i ? " aktiv" : ""}" data-zi="${i}" style="left:calc(1.5mm + ${r2(z.x * k)}px);top:calc(1.5mm + ${r2((y0 - st.off) * k)}px);width:${r2(z.w * k)}px;height:${r2((y1 - y0) * k)}px"></div>`;
+  return `<div class="ab-zone ${z.t}${z.voll ? " voll" : ""}${inline && inline.id === st.b.id && inline.zi === i ? " aktiv" : ""}" data-zi="${i}" style="left:calc(1.5mm + ${r2(z.x * k)}px);top:calc(1.5mm + ${r2((y0 - st.off) * k)}px);width:${r2(z.w * k)}px;height:${r2((y1 - y0) * k)}px"></div>`;
 }).join("");
 const r2 = n => Math.round(n * 100) / 100;
 
@@ -1855,16 +1855,23 @@ function textDirekt(b, z, zi) {
   const el = document.createElement("div"); el.className = "ab-inline";
   const fam = AB.FAM[doc.s.schrift] || "GS";
   el.innerHTML = (z.plain ? "" : `<div class="ab-rich ab-inline-leiste">${RICH.map(([c, n, t, ic]) => `<button data-rich="${c}" data-tip="${n} · ${t}" tabindex="-1">${ic}</button>`).join("")}</div>`)
-    + `<div class="ab-ce ab-inline-ce" contenteditable="true" spellcheck="true" style="font-family:${fam},Andika;color:${z.farbe || formatStatus()?.farbe || "#16202b"};background:${z.bg || "#fff"};${z.b ? "font-weight:700;" : ""}">${z.plain ? esc(b[z.k] || "") : zuRichHtml(b[z.k])}</div>`;
+    + `<div class="ab-ce ab-inline-ce" contenteditable="true" spellcheck="true" style="font-family:${fam},Andika;color:${z.farbe || formatStatus()?.farbe || "#16202b"};background:${z.bg || "#fff"};${z.b ? "font-weight:700;" : ""}">${z.plain ? esc((z.lies ? z.lies(b) : b[z.k]) || "") : zuRichHtml(z.lies ? z.lies(b) : b[z.k])}</div>`;
   $("#abMitte").appendChild(el);
   const ce = $(".ab-ce", el);
   inline = { id: b.id, zi, el, ce };
   inlinePos();
-  bindeRich(ce, $(".ab-rich", el), () => { merken(true); b[z.k] = z.plain ? plainText(ce).replace(z.einzeilig ? /\n/g : /$^/, " ") : ausRich(ce); geaendert(false);
+  bindeRich(ce, $(".ab-rich", el), () => { merken(true); const v = z.plain ? plainText(ce).replace(z.einzeilig ? /\n/g : /$^/, " ") : ausRich(ce); if (z.schreib) z.schreib(b, v); else b[z.k] = v; geaendert(false);
     $$(`#abEig [data-k="${z.k}"], #abBand [data-k="${z.k}"]`).forEach(pf => { if (pf !== document.activeElement) { if (pf.classList.contains("ab-ce")) pf.innerHTML = zuRichHtml(b[z.k]); else pf.value = b[z.k]; } }); }, { plain: z.plain, einzeilig: z.einzeilig, fertig: true });
   ce.addEventListener("blur", () => setTimeout(() => { if (inline?.ce === ce && document.activeElement !== ce) inlineZu(); }));
+  // Tabellen: Tab / Umschalt+Tab springt ins nächste bzw. vorige Feld
+  if (z.tab) ce.addEventListener("keydown", e => {
+    if (e.key !== "Tab") return; e.preventDefault();
+    const n = (L.seiten.flatMap(p => p.stuecke).find(st => st.b.id === b.id)?.r.zonen || []).length;
+    const ziel = zi + (e.shiftKey ? -1 : 1); if (ziel < 0 || ziel >= n) return;
+    const id = b.id; letzterKlick = null; inlineZu(); zoneOeffnen(id, ziel);
+  });
   ce.focus();
-  cursorAnKlick(ce);
+  if (z.tab && !letzterKlick) { const r = document.createRange(); r.selectNodeContents(ce); getSelection().removeAllRanges(); getSelection().addRange(r); } else cursorAnKlick(ce);
   richZustand();
 }
 /* ---------- Direkt bearbeiten: einzelne Wörter und Zahlen, Formatierung wie in Word ---------- */

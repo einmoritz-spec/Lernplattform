@@ -149,39 +149,79 @@ const zellText = t => { // [x] = Lücke mit Lösung
   if (last < rest.length) runs.push(...parse(rest.slice(last)));
   return runs;
 };
+/* Tabelle: Zellen direkt auf dem Blatt bearbeiten (Tab springt weiter), Zeilen passen sich dem Inhalt an */
+const TAB_FARBEN = { grau: ["#eef1f4", "EEF1F4", "#f6f8f9"], blau: ["#e3edfb", "E3EDFB", "#f0f5fd"], gruen: ["#e4f3e9", "E4F3E9", "#f1f9f3"], gelb: ["#fdf3d6", "FDF3D6", "#fef9ea"], rot: ["#fbe6e3", "FBE6E3", "#fdf2f0"] };
+const tabMass = (b, n, m) => { const Z = (b.zellen || [[""]]).map(r => [...r]); const sp = Math.max(1, m ?? Math.max(...Z.map(r => r.length))), zl = Math.max(1, n ?? Z.length);
+  while (Z.length < zl) Z.push([]); Z.length = zl; b.zellen = Z.map(r => { const x = r.slice(0, sp); while (x.length < sp) x.push(""); return x; }); };
 baustein("tabelle", {
   name: "Tabelle", kat: "text", ic: "M4 5h16v14H4zM4 10h16M4 15h16M10 5v14M15 5v14",
-  neu: () => ({ zellen: [["Wort", "Einzahl", "Mehrzahl"], ["", "", ""], ["", "", ""]], kopf: true, zh: 11, align: "links" }),
+  neu: () => ({ zellen: [["Wort", "Einzahl", "Mehrzahl"], ["", "", ""], ["", "", ""]], zl: 3, sp: 3, kopf: true, zh: 0, align: "links", breiten: "gleich", linien: "alle", farbe: "grau" }),
   anw: "",
-  f: [{ t: "raster", k: "zellen", l: "Inhalt" }, { t: "an", k: "kopf", l: "Kopfzeile hervorheben" }, { t: "zahl", k: "zh", l: "Zeilenhöhe (mm)", min: 6, max: 40 }, AUSRICHT],
+  f: [
+    { t: "zahl", k: "zl", l: "Zeilen", min: 1, max: 40 },
+    { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 10 },
+    { t: "an", k: "kopf", l: "Kopfzeile hervorheben" },
+    { t: "an", k: "kopfSp", l: "Erste Spalte hervorheben" },
+    { t: "wahl", k: "farbe", l: "Farbe", o: [["grau", "Grau"], ["blau", "Blau"], ["gruen", "Grün"], ["gelb", "Gelb"], ["rot", "Rot"]], wenn: d => d.kopf || d.kopfSp || d.zebra },
+    { t: "an", k: "zebra", l: "Zeilen abwechselnd getönt" },
+    { t: "wahl", k: "breiten", l: "Spaltenbreite", o: [["gleich", "Gleich breit"], ["inhalt", "Nach Inhalt"]] },
+    { t: "wahl", k: "linien", l: "Linien", o: [["alle", "Alle"], ["waag", "Waagerecht"], ["innen", "Nur innen"]] },
+    AUSRICHT,
+    { t: "wahl", k: "senk", l: "Senkrecht", o: [["mitte", "Mitte"], ["oben", "Oben"]] },
+    { t: "zahl", k: "zh", l: "Mindesthöhe (mm)", min: 0, max: 40 },
+  ],
   render(d, c) {
-    const Z = d.zellen || [[""]], sp = Math.max(...Z.map(r => r.length)), cw = c.w / sp, pad = 1.8;
-    let y = 0, svg = "";
-    const zeilenH = [];
+    if (!Array.isArray(d.zellen) || !d.zellen.length) d.zellen = [[""]];
+    tabMass(d, +d.zl || null, +d.sp || null); d.zl = d.zellen.length; d.sp = d.zellen[0].length;
+    const Z = d.zellen, sp = Math.max(...Z.map(r => r.length)), pad = 1.8, size = c.size * .95, d0 = size * PT;
+    const [farbe, , hell] = TAB_FARBEN[d.farbe] || TAB_FARBEN.grau, kopfZ = ri => d.kopf && ri === 0, kopfS = ci => d.kopfSp && ci === 0;
+    const runsVon = (t, ri, ci) => zellText(t ?? "").map(r => r.leer ? { t: c.loes ? r.loes : "", farbe: FARBE.loes } : (kopfZ(ri) || kopfS(ci) ? { ...r, b: true } : r)).filter(r => r.nl || r.t);
+    /* Spaltenbreiten: gleich oder nach dem längsten Inhalt (mindestens 12 mm), auf die volle Breite verteilt */
+    let bw = Array(sp).fill(c.w / sp);
+    if (d.breiten === "inhalt") {
+      /* je Spalte: längstes Wort (darf nie umbrechen) und Wunschbreite (ganze Zeile, höchstens gut die halbe Tabelle) */
+      const rein = t => String(t ?? "").replace(/\*\*|__|==|\[|\]/g, ""), mb = (t, ri, ci) => txtBreite(t, { fam: c.fam, size, b: kopfZ(ri) || kopfS(ci) });
+      const minW = Array.from({ length: sp }, (_, ci) => Math.max(12, Math.max(...Z.map((r, ri) => Math.max(0, ...rein(r[ci]).split(/\s+/).map(w => mb(w, ri, ci))))) + 2 * pad + 1));
+      const nat = minW.map((m, ci) => Math.max(m, Math.min(c.w * .55, Math.max(0, ...Z.map((r, ri) => Math.max(0, ...rein(r[ci]).split("\n").map(z => mb(z, ri, ci))))) + 2 * pad + 1)));
+      const sMin = minW.reduce((a, x) => a + x, 0), sNat = nat.reduce((a, x) => a + x, 0);
+      if (sNat <= c.w) bw = nat.map(x => x * c.w / sNat);
+      else if (sMin >= c.w) bw = minW.map(x => x * c.w / sMin);
+      else { const rest = c.w - sMin, ueber = sNat - sMin; bw = minW.map((m, ci) => m + (nat[ci] - m) * rest / ueber); }
+    }
+    const xs = [0]; bw.forEach(w => xs.push(xs[xs.length - 1] + w));
+    let y = 0, svg = ""; const zeilenH = [], zonen = [];
     Z.forEach((row, ri) => {
-      let h = d.zh || 10; const inhalte = [];
+      const inhalte = []; let h = Math.max(+d.zh || 0, d0 * 1.45 + 2 * pad);
       for (let ci = 0; ci < sp; ci++) {
-        const runs = zellText(row[ci] ?? "").map(r => r.leer ? { t: c.loes ? r.loes : "", farbe: FARBE.loes } : (d.kopf && ri === 0 ? { ...r, b: true } : r)).filter(r => r.nl || r.t);
-        const s = satz(runs, { w: cw - 2 * pad, size: c.size * .95, fam: c.fam, align: d.kopf && ri === 0 ? "mitte" : d.align, x0: ci * cw + pad, y0: 0 });
-        inhalte.push(s); h = Math.max(h, s.h + 2 * pad);
+        const sz = satz(runsVon(row[ci], ri, ci), { w: bw[ci] - 2 * pad, size, fam: c.fam, align: kopfZ(ri) ? "mitte" : d.align, x0: xs[ci] + pad, y0: 0 });
+        inhalte.push(sz); h = Math.max(h, sz.h + 2 * pad);
       }
-      if (d.kopf && ri === 0) svg += S.rect(0, y, c.w, h, { fill: "#eef1f4", farbe: "none" });
-      inhalte.forEach(s => { svg += `<g transform="translate(0 ${r2(y + (h - s.h) / 2)})">${s.svg}</g>`; });
+      if (!row.some(t => String(t ?? "").trim()) && !(+d.zh)) h = Math.max(h, 9);       // leere Zeile: Platz zum Schreiben
+      if (kopfZ(ri)) svg += S.rect(0, y, c.w, h, { fill: farbe, farbe: "none" });
+      else if (d.zebra && ri % 2 === (d.kopf ? 0 : 1)) svg += S.rect(0, y, c.w, h, { fill: hell, farbe: "none" });
+      if (d.kopfSp && !kopfZ(ri)) svg += S.rect(0, y, bw[0], h, { fill: farbe, farbe: "none" });
+      inhalte.forEach((sz, ci) => {
+        const oy = d.senk === "oben" ? pad : (h - sz.h) / 2;
+        svg += `<g transform="translate(0 ${r2(y + oy)})">${sz.svg}</g>`;
+        zonen.push({ t: "text", k: "zellen", plain: true, voll: true, tab: true, x: xs[ci] + .3, y: y + .3, w: bw[ci] - .6, h: h - .6, size, lh: 1.45, align: kopfZ(ri) ? "mitte" : d.align,
+          b: kopfZ(ri) || kopfS(ci), lies: b => b.zellen?.[ri]?.[ci] ?? "", schreib: (b, v) => { tabMass(b); b.zellen[ri][ci] = v; } });
+      });
       zeilenH.push(h); y += h;
     });
-    let yy = 0; for (const h of zeilenH) { svg += S.linie(0, yy, c.w, yy, { d: .3 }); yy += h; }
-    svg += S.linie(0, y, c.w, y, { d: .3 });
-    for (let i = 0; i <= sp; i++) svg += S.linie(i * cw, 0, i * cw, y, { d: .3 });
+    const L = { d: .3 }, aussen = d.linien !== "innen";
+    let yy = 0; zeilenH.forEach((h, i) => { if (i || aussen) svg += S.linie(0, yy, c.w, yy, L); yy += h; });
+    if (aussen) svg += S.linie(0, y, c.w, y, L);
+    if (d.linien !== "waag") xs.forEach((x, i) => { if (aussen || (i > 0 && i < xs.length - 1)) svg += S.linie(x, 0, x, y, L); });
     let acc = 0;
-    return { h: y, svg, br: zeilenH.map(h => (acc += h)), zieh: { name: "Zeilen", min: 1, max: 60, schritt: d.zh || 10, wert: b => (b.zellen || [[""]]).length,
-      setze: (b, n) => { const Zs = b.zellen || [[""]], spn = Math.max(...Zs.map(r => r.length)); while (Zs.length < n) Zs.push(Array(spn).fill("")); while (Zs.length > n && Zs.length > 1) Zs.pop(); b.zellen = Zs; } } };
+    return { h: y, svg, zonen, br: zeilenH.map(h => (acc += h)), zieh: { name: "Zeilen", min: 1, max: 60, schritt: Math.max(+d.zh || 0, 9), wert: b => (b.zellen || [[""]]).length, setze: (b, n) => { tabMass(b, n); b.zl = n; } } };
   },
   word: (d, c, W) => {
-    const Z = d.zellen || [[""]], sp = Math.max(...Z.map(r => r.length));
+    const Z = d.zellen || [[""]], sp = Math.max(...Z.map(r => r.length)), [, wf] = TAB_FARBEN[d.farbe] || TAB_FARBEN.grau;
     return [W.tab(Z.map((row, ri) => Array.from({ length: sp }, (_, ci) => {
-      const runs = zellText(row[ci] ?? "").map(r => r.leer ? { t: c.loes ? r.loes : "", farbe: FARBE.loes } : (d.kopf && ri === 0 ? { ...r, b: true } : r)).filter(r => r.nl || r.t);
-      return { inhalt: [W.p(runs, { align: d.kopf && ri === 0 ? "mitte" : d.align, size: c.size * .95 })], fill: d.kopf && ri === 0 ? "EEF1F4" : null };
-    })), { zeilenH: d.zh, rahmen: true, breite: c.w })];
+      const kz = d.kopf && ri === 0, ks = d.kopfSp && ci === 0;
+      const runs = zellText(row[ci] ?? "").map(r => r.leer ? { t: c.loes ? r.loes : "", farbe: FARBE.loes } : (kz || ks ? { ...r, b: true } : r)).filter(r => r.nl || r.t);
+      return { inhalt: [W.p(runs, { align: kz ? "mitte" : d.align, size: c.size * .95 })], fill: kz || ks || (d.zebra && ri % 2 === (d.kopf ? 0 : 1)) ? wf : null };
+    })), { zeilenH: +d.zh || undefined, rahmen: true, breite: c.w })];
   },
 });
 
