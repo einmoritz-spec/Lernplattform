@@ -2168,7 +2168,7 @@ function anzahlZiehen(ev, b, f, richtung) {
   const mv = m => {
     const ziel = h0 + (m.clientY - sy) * richtung / k;
     let neu = n;
-    while (neu + schritt <= max && hoehe(neu + schritt).h <= ziel + 2) neu += schritt;
+    while (neu + schritt <= max && hoehe(neu + schritt).h <= ziel + 2 && hoehe(neu + schritt).c[f.k] === neu + schritt) neu += schritt;
     while (neu - schritt >= min && hoehe(neu).h > ziel + 2) neu -= schritt;
     if (neu !== n) { n = neu; setze(n); }
     label.textContent = `${f.l}: ${n}`; label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";

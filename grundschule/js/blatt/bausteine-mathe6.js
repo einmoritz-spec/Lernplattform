@@ -211,12 +211,14 @@ const FKANTEN = { Würfel: [8, 12, 6], Quader: [8, 12, 6], Pyramide: [5, 8, 5], 
 baustein("koerper", {
   name: "Figuren und Körper", kat: "mathe", such: "körper figuren würfel quader kugel zylinder kegel pyramide dreieck viereck kreis ecken kanten flächen benennen geometrie",
   ic: "M12 3l7 4v8l-7 4-7-4V7zM5 7l7 4 7-4M12 11v8",
-  neu: () => ({ anw: "Wie heißt die Figur? Schreibe den Namen.", modus: "ebenen", n: 5, items: [], wortspeicher: true, lin: "" }),
+  neu: () => ({ anw: "Wie heißt die Figur? Schreibe den Namen.", modus: "ebenen", n: 4, items: [], wortspeicher: true, lin: "" }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["ebenen", "Ebene Figuren benennen"], ["koerper", "Körper benennen"], ["zaehlen", "Ecken, Kanten, Flächen zählen"]], gen: true },
-    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 8, gen: true, wenn: d => d.modus !== "zaehlen" }, { t: "wuerfel", wenn: d => d.modus !== "zaehlen" },
+    // Maximum = Zahl der vorhandenen Figuren bzw. Körper (jede kommt einmal vor)
+    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: Object.keys(EBENEN).length, fest: true, gen: true, wenn: d => d.modus === "ebenen" },
+    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: Object.keys(KOERPER).length, fest: true, gen: true, wenn: d => d.modus === "koerper" }, { t: "wuerfel", wenn: d => d.modus !== "zaehlen" },
     { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "zaehlen" }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus !== "zaehlen" }],
   gen(d) {
-    const pool = d.modus === "ebenen" ? Object.keys(EBENEN) : Object.keys(KOERPER); const n = Math.min(d.n || 5, pool.length); d.items = mischen(pool).slice(0, n);
+    const pool = d.modus === "ebenen" ? Object.keys(EBENEN) : Object.keys(KOERPER); const n = Math.min(d.n || 4, pool.length); d.n = n; d.items = mischen(pool).slice(0, n);
     // Aufgabenstellung passend zur Aufgabe (eigene Formulierungen bleiben)
     const STD = { ebenen: "Wie heißt die Figur? Schreibe den Namen.", koerper: "Wie heißt der Körper? Schreibe den Namen.", zaehlen: "Zähle die Ecken, Kanten und Flächen." };
     if (!d.anw || Object.values(STD).includes(d.anw)) d.anw = STD[d.modus] || STD.ebenen;
@@ -369,7 +371,7 @@ const rund = (x, st) => Math.floor(x / st + .5) * st;
 baustein("vergleichen", {
   name: "Zahlen vergleichen und ordnen", kat: "mathe", such: "vergleichen ordnen kleiner größer zeichen vorgänger nachfolger nachbarzehner nachbarhunderter runden zahlen",
   ic: "M5 7l6 5-6 5M19 7l-6 5 6 5",
-  neu: () => ({ anw: "Setze <, > oder = ein.", modus: "zeichen", bis: "100", schritt: "10", richtung: "auf", n: 8, items: [] }),
+  neu: () => ({ anw: "Setze <, > oder = ein.", modus: "zeichen", bis: "100", schritt: "10", richtung: "auf", n: 6, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["zeichen", "<, > oder ="], ["ordnen", "Der Größe nach ordnen"], ["nachbar", "Vorgänger und Nachfolger"], ["nachbarzehner", "Nachbarzehner / -hunderter"], ["runden", "Runden"]], gen: true },
     { t: "wahl", k: "bis", l: "Zahlenraum", o: [["20", "bis 20"], ["100", "bis 100"], ["1000", "bis 1 000"], ["10000", "bis 10 000"], ["1000000", "bis 1 Million"]], gen: true },
     { t: "wahl", k: "schritt", l: "Auf …", o: [["10", "Zehner"], ["100", "Hunderter"], ["1000", "Tausender"]], gen: true, wenn: d => ["nachbarzehner", "runden"].includes(d.modus) },
@@ -747,7 +749,7 @@ const toRom = n => { let r = ""; [[1000, "M"], [900, "CM"], [500, "D"], [400, "C
 baustein("roemisch", {
   name: "Römische Zahlen", kat: "mathe", such: "römische zahlen römisch ziffern I V X L C D M umwandeln zahlsystem",
   ic: "M5 5v14M10 5l4 14M14 5l-4 14M19 5v14",
-  neu: () => ({ anw: "Schreibe als römische Zahl.", modus: "zuRoemisch", bis: "20", n: 8, items: [] }),
+  neu: () => ({ anw: "Schreibe als römische Zahl.", modus: "zuRoemisch", bis: "20", n: 6, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["zuRoemisch", "In römische Zahlen"], ["zuArabisch", "In unsere Zahlen"], ["gemischt", "Gemischt"]], gen: true }, { t: "wahl", k: "bis", l: "Zahlenraum", o: [["20", "bis 20"], ["100", "bis 100"], ["1000", "bis 1 000"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "wuerfel" }],
   gen(d) {
     const mx = +d.bis || 20, n = d.n || 8, st = new Set(); let gd = 0; while (st.size < n && gd++ < 300) st.add(mx === 20 ? zufall(2, 20) : mx === 100 ? zufall(6, 99) : zufall(21, 999));
