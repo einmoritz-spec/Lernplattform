@@ -5,6 +5,7 @@ klassen: 1, 2
 kurz: Milchzähne, Zahnwechsel, Zahnarten und richtiges Zähneputzen.
 lehrplan: lsa-s12-koerper, he-s-natur, th15-s-2, pr-ges
 bild: sachunterricht/zahn.svg
+buch: mes 18
 schlagworte: Zähne, Milchzähne, bleibende Zähne, Zahnwechsel, Schneidezahn, Eckzahn, Backenzahn, Karies, Zähneputzen, KAI-Methode, Zahnarzt, Zucker
 ---
 ## Sachinfo
@@ -26,6 +27,8 @@ Ab etwa 6 Jahren beginnt der **Zahnwechsel**: Die Wurzeln der Milchzähne lösen
 
 ### Ernährung und Zähne
 **Zuckerhaltige Getränke** (Limo, Saft) und **häufiges Naschen** schaden. Wasser, Milch, Obst und Gemüse sind gut. **Zahngesund essen** bedeutet: Zucker nur zu Mahlzeiten, nicht nebenbei.
+
+Zähne wollen kauen und beißen – knackiges Obst und Gemüse und Vollkornbrot halten sie fit; Milch und Käse machen Knochen und Zähne stark, Wasser spült die Zähne sauber. Zähne brauchen **Esspausen**, und vor dem Einschlafen wird kein Bonbon mehr gelutscht. Auch Essen enthält Säuren, süße Sachen besonders viele. [[mes 18]]
 
 > Gesunde Milchzähne sind wichtig – sie halten den Platz für die bleibenden Zähne frei.
 
@@ -53,7 +56,7 @@ Putz deine Zähne **zweimal am Tag** nach **KAI**: Kauflächen, Außenflächen, 
 - ★★★ Plane ein zahngesundes Frühstück. => z. B. Vollkornbrot, Käse, Gemüse, Wasser
 
 ## Versuche
-### Zahnschmelz und Säure (Ei-Versuch)
+### Zahnschmelz und Säure (Ei-Versuch) [[mat mes:16]]
 Eierschale besteht aus Kalk, ähnlich wie Zahnschmelz. Ein hartgekochtes Ei über Nacht in Cola legen, ein zweites in Essig, ein drittes in Wasser (Vergleich). Am nächsten Tag vergleichen: verfärbt, angegriffen? Im Essig löst sich die Schale auf. Ergebnis: Säure greift Kalk an – und schadet dem Zahnschmelz.
 
 ### Plaque sichtbar machen

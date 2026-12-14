@@ -5,7 +5,8 @@ klassen: 1, 2
 kurz: Körperteile benennen, mit vielen Sinnen die Welt wahrnehmen und Sinnesorgane schützen.
 lehrplan: lsa-s12-koerper, he-s-natur, th15-s-2, pr-nawi-tb4
 bild: sachunterricht/sinne-karte.svg
-schlagworte: Körper, Körperteile, Sinne, Temperatursinn, Schmerz, Gleichgewicht, Körpersinn, Hunger, Durst, sehen, hören, riechen, schmecken, tasten, Auge, Ohr, Nase, Zunge, Haut, Sinnesorgane schützen, Brille, Blindenschrift
+buch: sas 7 | mog 6 | mot 17
+schlagworte: Körper, Körperteile, Sinne, Temperatursinn, Schmerz, Gleichgewicht, Körpersinn, Hunger, Durst, sehen, hören, riechen, schmecken, tasten, Auge, Ohr, Nase, Zunge, Haut, Sinnesorgane schützen, Brille, Blindenschrift, Feinschmecker, SinnExperiment, Geschmack beschreiben
 ---
 ## Sachinfo
 Seit Aristoteles spricht man von **fünf Sinnen**. Das ist eine starke Vereinfachung: Der Mensch hat deutlich mehr Sinne. Wie viele es genau sind, hängt davon ab, wie man zählt (je nach Einteilung 8 bis über 20).
@@ -25,6 +26,16 @@ Seit Aristoteles spricht man von **fünf Sinnen**. Das ist eine starke Vereinfac
 - **Wahrnehmung des Körperinneren (Interozeption)** – z. B. Hunger, Durst, Herzschlag, Atmung, Harndrang
 
 Sinne arbeiten oft zusammen: Wer die Nase zuhält, schmeckt weniger – Geschmack hängt stark vom **Geruch** ab (bei Schnupfen schmeckt vieles fad). Für das Gleichgewicht arbeiten Innenohr, Augen und Körpersinn zusammen.
+
+### Schmecken lernen: das Feinschmeckerprinzip [[sas 7]] [[mot 17]]
+Kinder können ihren Geschmackssinn erweitern, wenn sie Lebensmittel bewusst und in Ruhe mit allen Sinnen kosten – möglichst unverarbeitet, denn wenig verarbeitete Produkte bieten mehr für die Geschmacksnerven als geschmacklich standardisierte. Die Spielregeln:
+- Wir sind leise und kosten in Ruhe.
+- Wir setzen alle Sinne ein, in dieser Reihenfolge: **1 sehen, 2 riechen, 3 hören, 4 fühlen (auch mit der Zunge), 5 schmecken**.
+- Wir beschreiben unsere Sinneseindrücke (zum Beispiel Wasser: spritzig, klar, kitzelt; Apfel: mehlig, fest, saftig, knackig, süß, säuerlich; Brot: knusprig, grob, fein, körnig, locker, würzig).
+- Niemand verrät seine Ergebnisse vorab, abfällige Bemerkungen sind nicht erlaubt.
+- Erst wenn alle Eindrücke wahrgenommen sind, entscheidet jedes Kind, wie es ihm schmeckt: **Jedes Kind hat seinen eigenen Geschmack.**
+
+Ein Sinnesparcours mit Obst und Gemüse hat für jeden Sinn eine Station – siehe [Obst und Gemüse entdecken](#/thema/sachunterricht/obst-gemuese).
 
 ### Wahrnehmung im Gehirn
 Sinneszellen leiten **Reize** über **Nerven** zum **Gehirn**; dort entsteht die **Wahrnehmung**. Das Gehirn kann „getäuscht“ werden (optische Täuschungen, Tastsinn-Täuschungen).
@@ -92,6 +103,8 @@ Mit zugehaltener Nase Apfel, Kartoffel, Zwiebel probieren: Der Unterschied ist s
 - **Gebärdensprache:** Erste Gebärden lernen.
 - **Optische Täuschungen:** Sammlung und Erklärung.
 - **Sinnestagebuch:** Was habe ich heute gehört, gesehen, gerochen?
+- **Feinschmeckerstunden:** Wasser, Gemüse, Obst, Brot und Joghurt nach dem Feinschmeckerprinzip probieren (Kita, Klasse 1–2) – siehe [Gesunde Ernährung](#/thema/sachunterricht/ernaehrung). [[sas 3–8]]
+- **Sinnesparcours Obst und Gemüse:** Stationen Auge, Nase, Ohr, Hand, Zunge mit Aufstellern und Laufzettel. [[mat mog:13]] [[mat mog:14]]
 
 ## Spiele und Methoden
 - **Riechmemory:** Döschen mit Duftstoffen (Zimt, Zitrone, Kaffee).
