@@ -109,9 +109,9 @@ baustein("fit", {
         let h = hoehe || 30, sol = null;
         y += 1;
         if (c.loes && loes) { sol = satz(zeilen(loes.replace(/ \| /g, "\n")), { w: c.w - x0 - 6, size: size * .9, fam, align: "links", x0: x0 + 3, y0: y + 2.5, farbe: FARBE.loes }); h = Math.max(h, sol.h + 6); }
-        svg += S.karo(x0, y, c.w - x0, h, 5, { farbe: "#c9d2db", d: .18 }) + S.rect(x0, y, c.w - x0, h, { d: .25, farbe: "#c9d2db" });
+        const kr = S.rechenKaro(x0, y, c.w - x0, h); svg += kr.svg;
         if (sol) svg += sol.svg;
-        y += h + 2;
+        y += kr.h + 2;
       }
       if (art === "frage") {
         svg += txt(x0, y + size * .38 + 3, "Frage:", { fam, size: size * .9 });
@@ -169,8 +169,8 @@ AB.B.fit.word = async (d, c, W) => {
       if (c.loes && loes) loes.split(" | ").forEach(z => out.push(W.p([{ t: z, loes: "1" }], { einzug: 6 })));
       if (d.rechenfelder !== false) {
         const h = hoehe || 30, w = c.w;
-        const svg = S.karo(0, 0, w, h, 5, { farbe: "#c9d2db", d: .18 }) + S.rect(0, 0, w, h, { d: .25, farbe: "#c9d2db" });
-        out.push(await W.bild(svg, w, h));
+        const kr = S.rechenKaro(0, 0, w, h);
+        out.push(await W.bild(kr.svg, w, kr.h));
       }
     }
     if (art === "frage") out.push(W.p(c.loes && loes ? [{ t: "Frage: " }, { t: loes, loes: "1" }] : [{ t: "Frage: " }, { luecke: c.w - 20 }], { einzug: 6 }));
