@@ -59,7 +59,8 @@ function themenZu(woerter, min = 1) {
 }
 AB.themenZu = themenZu; AB.wNorm = wNorm;
 /* Wortspeicher: Lückenwörter plus zusätzliche Wörter (Ablenker) */
-const speicherWoerter = d => [...lueckenWoerter(d.text), ...(d.speicher && d.extra ? liste(d.extraText) : [])];
+/* „Jede Lösung nur einmal“ (z. B. Buchstaben ä/e, s/ss/ß): der Speicher zeigt die Auswahl ohne Wiederholungen */
+const speicherWoerter = d => { const l = [...lueckenWoerter(d.text), ...(d.speicher && d.extra ? liste(d.extraText) : [])]; return d.einmal ? [...new Set(l)] : l; };
 const istNomen = w => /^[A-ZÄÖÜ]/.test(w);
 function ablenker(d) {
   const luecken = lueckenWoerter(d.text), ln = new Set(luecken.map(wNorm)), anz = d.extraAnz || 3;
@@ -87,6 +88,7 @@ baustein("lueckentext", {
   neu: () => ({ anw: "Setze die passenden Wörter ein.", text: "Im [Herbst] fallen die bunten [Blätter] von den Bäumen. Der [Igel] sucht sich ein warmes [Versteck] für den Winter.", speicher: true, laenge: "gleich", reihe: [], extra: false, extraAnz: 3, extraText: "" }),
   anw: "Setze die passenden Wörter ein.",
   f: [{ t: "lang", k: "text", l: "Text ([Wort] wird zur Lücke)", rich: true, zeilen: 7, gen: true }, { t: "an", k: "speicher", l: "Wortspeicher" },
+    { t: "an", k: "einmal", l: "Jede Lösung nur einmal im Speicher", gen: true, wenn: d => d.speicher },
     { t: "an", k: "extra", l: "Zusätzliche Wörter im Wortspeicher", gen: true, wenn: d => d.speicher },
     { t: "zahl", k: "extraAnz", l: "Anzahl zusätzlicher Wörter", min: 1, max: 12, gen: true, wenn: d => d.speicher && d.extra },
     { t: "lang", k: "extraText", l: "Zusätzliche Wörter (anpassbar, mit Komma getrennt)", zeilen: 2, gen: true, wenn: d => d.speicher && d.extra },

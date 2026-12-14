@@ -541,9 +541,21 @@ baustein("dosendiktat", {
   ic: "M4 6h16M4 12h16M4 18h16M6 4l2 4M6 8l2-4",
   neu: () => ({ anw: "Schneide die Sätze aus. Lies einen Satz, merke ihn dir und lege ihn in die Dose. Schreibe ihn dann auswendig auf.", text: "Im Herbst werden die Blätter bunt.\nDer Wind weht sie von den Bäumen.\nDie Kinder sammeln Kastanien.\nSie basteln lustige Tiere daraus.", nummern: true }),
   anw: "Schneide die Sätze aus. Lies einen Satz, merke ihn dir und lege ihn in die Dose. Schreibe ihn dann auswendig auf.",
-  f: [{ t: "lang", k: "text", l: "Sätze (je Zeile ein Streifen)", zeilen: 8 }, { t: "an", k: "nummern", l: "Streifen nummerieren" }],
+  f: [{ t: "lang", k: "text", l: "Sätze (je Zeile ein Streifen)", zeilen: 8 }, { t: "an", k: "nummern", l: "Streifen nummerieren" },
+    { t: "an", k: "wuerfel", l: "Würfeldiktat (Würfelaugen statt Nummern, höchstens 6 Sätze)" }],
   render(d, c) {
     const zs = zeilen(d.text);
+    // Würfeldiktat: vor jedem Streifen ein Würfel mit 1 bis 6 Augen
+    const AUGEN = [[[.5, .5]], [[.25, .25], [.75, .75]], [[.25, .25], [.5, .5], [.75, .75]], [[.25, .25], [.75, .25], [.25, .75], [.75, .75]], [[.25, .25], [.75, .25], [.5, .5], [.25, .75], [.75, .75]], [[.25, .22], [.75, .22], [.25, .5], [.75, .5], [.25, .78], [.75, .78]]];
+    const wue = (x, y, n, g) => S.rect(x, y, g, g, { d: .4, rx: g * .18 }) + (AUGEN[n] || []).map(([a, b]) => S.kreis(x + a * g, y + b * g, g * .09, { fill: "#222", farbe: "none" })).join("");
+    if (d.wuerfel) {
+      let svg = "", y = 0; const br = [], g = c.size * PT * 1.5;
+      const schnitt = yy => S.linie(0, yy, c.w, yy, { d: .3, farbe: "#8a939d", strich: "1.6 1.2" });
+      svg += schnitt(0);
+      zs.slice(0, 6).forEach((zl, i) => { const s = satz(zl, { w: c.w - g - 9, size: c.size * 1.1, fam: c.fam, x0: g + 6, y0: y + 3, lh: 1.5 });
+        svg += wue(2, y + 3 + Math.max(0, (s.h - g) / 2), i, g) + s.svg; y += Math.max(s.h, g) + 6; svg += schnitt(y); br.push(y); });
+      return { h: y, svg, br };
+    }
     let svg = "", y = 0; const br = [];
     const schnitt = yy => S.linie(0, yy, c.w, yy, { d: .3, farbe: "#8a939d", strich: "1.6 1.2" }) + `<g transform="translate(${r2(c.w - 6)} ${r2(yy - 2.2)}) scale(.18)" fill="none" stroke="#8a939d" stroke-width="2"><circle cx="5" cy="6" r="4"/><circle cx="5" cy="19" r="4"/><path d="M8 9l16 9M8 16l16-9"/></g>`;
     svg += schnitt(0);

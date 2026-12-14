@@ -158,6 +158,63 @@ blatt({ nr: 74, titel: "Wortfelder", klasse: "3", bereich: B, gruppe: "Wortfelde
     eigenItems: "seufzen = 1\nschreien = 1\nverhaspeln = 1\nwispern = 1\nstottern = 1\njammern = 1\nentgegnen = 1\nflüstern = 1\nstammeln = 1\nerzählen = 1\nfragen = 1\nerwidern = 1\nwandern = 2\nspurten = 2\nsausen = 2\nhumpeln = 2\nstapfen = 2\nschleichen = 2\nschlendern = 2\ntrampeln = 2\ntaumeln = 2\nstolpern = 2\nrennen = 2\nschlurfen = 2\nbetrachten = 3\ngucken = 3\nbesichtigen = 3\nbegaffen = 3\nfixieren = 3\nblicken = 3\nbeobachten = 3\nmustern = 3\nerspähen = 3\nbeäugen = 3\nanstarren = 3\nschauen = 3" } },
 ] });
 
+
+/* ---------- Wortbausteine ---------- */
+blatt({ nr: 4, titel: "Wortbausteine", klasse: "1/2", bereich: B, gruppe: "Wortbausteine", thema: "wortfamilien", aufgaben: [
+  { name: "Wörter bauen", typ: "wortbausteine", d: { anw: "Baue mit diesen Wortbausteinen möglichst viele sinnvolle Wörter. Findest du noch mehr passende Wortbausteine?", modus: "kasten",
+    vorne: "auf, ein, an, ab, be, ent, weg, aus", stamm: "bauen, geben, fahren, nehmen", hinten: "", zeilen: 6,
+    loesung: "abbauen, aufbauen, einbauen, anbauen, bebauen, ausbauen, aufgeben, eingeben, angeben, abgeben, weggeben, ausgeben, begeben, anfahren, auffahren, ausfahren, einfahren, abfahren, befahren, wegfahren, annehmen, aufnehmen, ausnehmen, einnehmen, abnehmen, benehmen, entnehmen, wegnehmen" } },
+] });
+
+blatt({ nr: 5, titel: "Wortbausteine und Wortstamm", klasse: "3", bereich: B, gruppe: "Wortbausteine", thema: "wortfamilien", aufgaben: [
+  { name: "Wörter bilden", typ: "wortbausteine", d: { anw: "Bilde aus den Wortbausteinen möglichst viele Wörter. Schreibe sie auf. Achte auf die Groß- und Kleinschreibung.", modus: "kasten",
+    vorne: "zer, um, be, ver, vor, un", stamm: "fahr, schreib, teil, freund", hinten: "en, ung, keit, er, bar, lich", zeilen: 6,
+    loesung: "umfahren, befahrbar, befahren, verfahren, vorfahren, der Fahrer, fahrbar, fahren, die Umschreibung, umschreiben, die Beschreibung, beschreibbar, beschreiben, verschreiben, vorschreiben, der Schreiber, schreiben, die Schreibung, die Zerteilung, zerteilen, die Verteilung, der Verteiler, verteilen, unteilbar, der Vorteil, die Teilung, der Teiler, teilbar, teilen, freundlich, unfreundlich, die Freundlichkeit, befreunden" } },
+  { name: "Klassenfest", typ: "lueckentext", d: { anw: "Die Kinder der Klasse 4a beraten sich über ihr Klassenfest. Setze einen passenden Wortbaustein ein.", speicher: true, einmal: true, laenge: "passend",
+    text: "Ich kann ein Gedicht [vor]tragen.\nLasst uns unser Klassenlied [vor]singen.\nWollen wir unsere Lernplakate [ver]losen?\nWir sollten das Programm mit einer Rede [er]öffnen.\nMax soll sich als Moderator [ver]kleiden.\nDann muss ich von meinem Vater eine Krawatte [aus]leihen.\nWir würden gerne Waffeln [ver]kaufen." } },
+] });
+
+blatt({ nr: 15, titel: "Adjektive", klasse: "1/2", bereich: B, gruppe: "Adjektive", thema: "adjektive", aufgaben: [
+  { name: "Adjektive finden", typ: "markieren", d: { anw: "Erkennst du alle Adjektive? Kreise sie ein.", art: "kreis", liste: true,
+    text: "geben, dann, hinter, warten, [mutig], über, mit, rennen, [froh], [neu], jetzt, unter, [jünger], [frech], [herzlich], bauen, auf, [komisch], neben, [sauber], oben, bohren, [hässlich], mein, wegen" } },
+  { name: "-ig und -lich", typ: "wortbausteine", d: { anw: "Bilde selbst Adjektive mit -ig und -lich.", modus: "umbilden", sp: 3,
+    paare: "der Mut = mutig\ndas Glück = glücklich\nder Schmerz = schmerzlich\nder Hunger = hungrig\nder Tag = täglich\ndie Farbe = farbig\ndas Gold = goldig\ndas Haar = haarig\ndie Liebe = lieblich\nder Ärger = ärgerlich\nder Rost = rostig\ndie Lust = lustig" } },
+  { name: "Nomen in Adjektiven", typ: "wortbausteine", d: { anw: "Welche Nomen stecken in diesen Adjektiven?", modus: "umbilden", sp: 2,
+    paare: "fleißig = der Fleiß\nschrecklich = der Schrecken\nwitzig = der Witz\ntraurig = die Trauer\nabenteuerlich = das Abenteuer\nfreundlich = der Freund\nfürchterlich = die Furcht\nschädlich = der Schaden" } },
+] });
+
+blatt({ nr: 16, titel: "Zusammengesetzte Adjektive", klasse: "3", bereich: B, gruppe: "Adjektive", thema: "adjektive", aufgaben: [
+  { name: "Was passt zusammen?", typ: "wortbausteine", d: { anw: "Was passt zusammen? Schreibe so: so schwarz wie ein Rabe = rabenschwarz.", modus: "umbilden", sp: 1,
+    paare: "so schwarz wie ein Rabe = rabenschwarz\nso weich wie Butter = butterweich\nso hart wie ein Stein = steinhart\nso gelb wie die Sonne = sonnengelb\nso trocken wie Staub = staubtrocken\nso blau wie der Himmel = himmelblau" } },
+  { name: "Eigene Vergleiche", typ: "lueckentext", d: { anw: "Suche selbst passende Vergleiche.", speicher: false, laenge: "gleich",
+    text: "Maria rennt so schnell wie ein [Blitz]. Sie rennt [blitzschnell].\nDas Waschmittel wäscht weiß wie [Schnee]. Es wäscht [schneeweiß].\nDie Nuss ist hart wie ein [Stein]. Sie ist [steinhart].\nDas Badewasser ist kalt wie [Eis]. Es ist [eiskalt].\nPapa ist stark wie ein [Bär]. Er ist [bärenstark]." } },
+] });
+
+blatt({ nr: 43, titel: "-ung, -heit, -keit, -nis", klasse: "4", bereich: B, gruppe: "Wortbausteine", thema: "wortfamilien", aufgaben: [
+  { name: "Nomen bilden", typ: "wortbausteine", d: { anw: "Aus diesen Verben und Adjektiven kannst du Nomen bilden. Schreibe sie mit Artikel auf.", modus: "umbilden", sp: 2,
+    paare: "prüfen = die Prüfung\nlangsam = die Langsamkeit\nentscheiden = die Entscheidung\nhässlich = die Hässlichkeit\nerinnern = die Erinnerung\nherrlich = die Herrlichkeit\nuntersuchen = die Untersuchung\ntraurig = die Traurigkeit\nkrank = die Krankheit\nkennen = die Kenntnis\nfrei = die Freiheit\nerleben = das Erlebnis\nfaul = die Faulheit\nversäumen = das Versäumnis\ndumm = die Dummheit\nfinster = die Finsternis" } },
+  { name: "Wörter für die Lücken", typ: "kasten", d: { titel: "", stil: "strich", align: "mitte", text: "Schülerin · Geheimnis · Lehrerin · Kenntnis · Erlebnis · Ergebnis · Freundin" } },
+  { name: "Mehrzahl einsetzen", typ: "lueckentext", d: { anw: "Setze das passende Nomen in der Mehrzahl ein. Unterstreiche den doppelten Konsonanten.", speicher: false, laenge: "passend",
+    text: "Sina erzählt: An unserer Schule werden 120 [Schülerinnen] und 115 Schüler von elf [Lehrerinnen] unterrichtet. Über unsere [Erlebnisse] im Schullandheim müssen wir morgen einen Aufsatz schreiben und nächste Woche möchte Frau Müller unsere [Kenntnisse] im Dividieren abprüfen. Ich habe aber keine Angst, denn beim letzten Test hatte ich fast alle [Ergebnisse] richtig. Mit meinen [Freundinnen] teile ich viele [Geheimnisse]." } },
+] });
+
+blatt({ nr: 44, titel: "Wortbausteine von Adjektiven", klasse: "4", bereich: B, gruppe: "Wortbausteine", thema: "adjektive", aufgaben: [
+  { name: "Adjektive finden", typ: "woerterschlange", d: { anw: "Findest du alle 12 Adjektive? Trenne die Wörter durch Striche.", modus: "trennen", schrift: "gross", form: "zeile",
+    text: "dauerhaft kennen mit eklig freundlich Auto wunderbar\nRede kindisch furchtbar Hocker sagenhaft einsam bellen\nHaut empfindsam Eis Kerl frostig komisch Torf fröhlich" } },
+  { name: "Adjektive aufschreiben", typ: "aufgabe", d: { anw: "Schreibe die 12 Adjektive auf und unterstreiche den nachgestellten Wortbaustein (-haft, -ig, -lich, -bar, -isch, -sam).", z: 3,
+    loesung: "dauerhaft, eklig, freundlich, wunderbar, kindisch, furchtbar, sagenhaft, einsam, empfindsam, frostig, komisch, fröhlich" } },
+  { name: "Selbst Adjektive bilden", typ: "wortbausteine", d: { anw: "Welcher nachgestellte Wortbaustein passt? Bilde selbst Adjektive. Manchmal gibt es mehrere Möglichkeiten.", modus: "umbilden", sp: 2,
+    paare: "die Laune = launisch\nder Beruf = beruflich\nbedeuten = bedeutsam\nbewegen = beweglich\nessen = essbar\ndie Ruhe = ruhig\nder Fleiß = fleißig\ndie Schrift = schriftlich\nder Fehler = fehlerhaft\nvergessen = vergesslich\nder Dank = dankbar\nder Schmerz = schmerzhaft" } },
+] });
+
+blatt({ nr: 45, titel: "Vorangestellte Wortbausteine", klasse: "4", bereich: B, gruppe: "Wortbausteine", thema: "verben", aufgaben: [
+  { name: "Wortbausteine und Verben", typ: "wortbausteine", d: { anw: "Welche Wortbausteine kannst du mit den Verben verbinden? Notiere alle Möglichkeiten.", modus: "kasten",
+    vorne: "ver, vor, ent, ab, weg", stamm: "laufen, sprechen, schreiben, legen, tragen, nehmen, stehen, lassen, bringen", hinten: "", zeilen: 7,
+    loesung: "verlaufen, versprechen, verschreiben, verlegen, vertragen, vernehmen, verstehen, verlassen, verbringen, vorlaufen, vorsprechen, vorschreiben, vorlegen, vortragen, vornehmen, vorstehen, vorlassen, vorbringen, entlaufen, entsprechen, entnehmen, entstehen, entlassen, ablaufen, absprechen, abschreiben, ablegen, abtragen, abnehmen, ablassen, abbringen, weglaufen, weglegen, wegtragen, wegnehmen, weglassen, wegbringen" } },
+  { name: "Verben einsetzen", typ: "lueckentext", d: { anw: "Füge passende Verben von Aufgabe 1 in der richtigen Personalform ein.", speicher: false, laenge: "gleich",
+    text: "Nach einem Streit [vertragen] sich Paul und Anna wieder.\nBeim letzten Diktat hat Clara von Leon [abgeschrieben].\nFrau Meiers Kater ist [weggelaufen].\nSabine [nimmt] sich [vor], ihre Hausaufgaben immer gleich zu erledigen.\nEs ist toll, wenn man sich auf seine Freunde [verlassen] kann.\nUnsere Ferien [verbringen] wir dieses Jahr in Italien.\nDer Kommissar [vernimmt] einen Verdächtigen." } },
+] });
+
 /* ---------- Bilder für „Bild und Wort“ ---------- */
 const it = s => s.split(";").map(e => { const [f, w, a] = e.split(","); return { f, w, a }; });
 AB.bildsatz?.("bwgs-zusammen", {
