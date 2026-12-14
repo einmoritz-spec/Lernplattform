@@ -618,8 +618,9 @@ baustein("vergroessern", {
       const roh = figVon(k); if (!roh) return null;
       const x0 = Math.min(...roh.map(q => q[0])), y0 = Math.min(...roh.map(q => q[1])), pts = roh.map(q => [q[0] - x0, q[1] - y0]);
       const mx = Math.max(...pts.map(q => q[0])), my = Math.max(...pts.map(q => q[1]));
-      const platzR = mx * sR + Math.max(3, Math.ceil(mx * sR * .5)), hoch = Math.max(my * sL, Math.ceil(my * sR * 1.3) + 1);
-      return { pts, mx, my, rows: hoch + 2, cols: 1 + mx * sL + 3 + platzR + 1 };
+      // Höhe: so hoch wie die größere Figur (Vorlage oder gezeichnete), darüber 2 Kästchenreihen Luft, darunter 1
+      const platzR = mx * sR + Math.max(3, Math.ceil(mx * sR * .5)), hoch = Math.max(my * sL, my * sR);
+      return { pts, mx, my, rows: Math.ceil(hoch) + 3, cols: 1 + mx * sL + 3 + platzR + 1 };
     }).filter(Boolean);
     if (!teile.length) return { h: 12, svg: txt(0, 7, "Zeichne rechts eine geschlossene Figur.", { fam: c.fam, size: c.size * .8, farbe: G }), br: [] };
     // „Immer zwei nebeneinander“: passen zwei Aufgaben nicht auf eine Breite, werden die Kästchen kleiner (in 0,5-mm-Schritten, mindestens 2,5 mm)
@@ -651,7 +652,7 @@ baustein("vergroessern", {
     };
     let svg = "", y = 0, nr = 0;
     streifen.forEach((r, ri) => {
-      const rows = Math.max(...r.map(i => teile[i].rows)) + (mitTeil ? 1 : 0), H = rows * cs;
+      const rows = Math.max(...r.map(i => teile[i].rows)), H = rows * cs;   // a), b) stehen in der freien Reihe oben
       let b = S.karo(0, 0, maxCols * cs, H, cs, { farbe: "#b9c9de", d: .18 });
       r.forEach((i, k) => {
         const t = teile[i];
