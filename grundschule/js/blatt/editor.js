@@ -1500,6 +1500,25 @@ function zoneOeffnen(id, zi, pt) {
   if (f.z.t === "lin") linPop(b, f.z.k, pt);
   else if (f.z.t === "text") textDirekt(b, f.z, zi);
   else if (f.z.t === "feld") feldFokus(f.z.k);
+  else if (f.z.t === "nr") nrPop(pt);
+}
+/* Klick auf eine Aufgabennummer: Darstellung der Nummern für das ganze Blatt wählen */
+function nrPop(pt) {
+  $(".ab-pop")?.remove();
+  const pop = document.createElement("div"); pop.className = "ab-pop ab-nrpop";
+  const akt = doc.s.nrStil || "kreis", c = { ...AB.ctxBasis(doc), size: 15 };
+  pop.innerHTML = `<div class="ab-nrpop-titel">Aufgabennummern</div><div class="ab-nrpop-raster">${AB.NR_STILE.map(([v, n]) => { const z = AB.nummer(2, { ...c, nrStil: v }); return `<button data-v="${v}" class="${v === akt ? "an" : ""}"><svg viewBox="-1 -1 ${(z.w + 1).toFixed(1)} 8" style="width:${((z.w + 1) * 4.2).toFixed(0)}px;height:34px" fill="#16202b">${z.svg}</svg><span>${esc(n)}</span></button>`; }).join("")}</div>
+    <label class="ab-nrpop-aus"><input type="checkbox" ${doc.s.nummern === false ? "" : "checked"}> Aufgaben nummerieren</label>`;
+  document.body.appendChild(pop);
+  const w = pop.offsetWidth, h = pop.offsetHeight;
+  pop.style.left = Math.max(8, Math.min(innerWidth - w - 8, pt.x - 20)) + "px";
+  pop.style.top = (pt.y + 14 + h < innerHeight - 8 ? pt.y + 14 : Math.max(8, pt.y - h - 14)) + "px";
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
+  const aussen = e => { if (!pop.contains(e.target)) zu(); };
+  const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
+  pop.onchange = e => { if (e.target.type === "checkbox") { merken(); doc.s.nummern = e.target.checked; geaendert(true); zu(); } };
+  pop.onclick = e => { const bt = e.target.closest("button[data-v]"); if (!bt) return; merken(); doc.s.nrStil = bt.dataset.v; geaendert(true); zu(); };
+  setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
 }
 /* Feld in der Seitenleiste anspringen, kurz aufleuchten lassen, Textfelder gleich bearbeitbar */
 function feldFokus(key) {
