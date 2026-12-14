@@ -7,7 +7,13 @@ const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const lsGet = (k, d) => { try { const v = localStorage.getItem("gsp." + k); return v == null ? d : JSON.parse(v); } catch { return d; } };
 const lsSet = (k, v) => { try { localStorage.setItem("gsp." + k, JSON.stringify(v)); } catch {} };
 
+/* Dunkler Modus: nur die Oberfläche (dunkelgrau, Blatt grau); Druck, PDF und Word bleiben weiß */
+const istDunkel = () => { try { return localStorage.getItem("gsp.dunkel") === "1"; } catch { return false; } };
+const setzeDunkel = an => { try { localStorage.setItem("gsp.dunkel", an ? "1" : "0"); } catch {} document.body.classList.toggle("ab-dunkel", an); };
+document.body.classList.toggle("ab-dunkel", istDunkel());
 const IC = {
+  sonne: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>',
+  mond: '<svg viewBox="0 0 24 24"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>',
   rueck: '<svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>',
   vor: '<svg viewBox="0 0 24 24"><path d="M15 14l5-5-5-5"/><path d="M20 9H9a5 5 0 0 0 0 10h3"/></svg>',
   auge: '<svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
@@ -471,13 +477,14 @@ const REITER = [];
 function baueKopf() {
   const kopf = $("#abKopf"); if (!kopf) return;
   const ik = (id, ic, tip) => `<button class="ab-ik" id="${id}" data-tip="${tip}">${ic}</button>`;
+  const dunkelKnopf = () => ik("abDunkel", istDunkel() ? IC.mond : IC.sonne, istDunkel() ? "Heller Modus" : "Dunkler Modus");
   kopf.innerHTML = `<div class="ab-titel">
     <a href="#/" class="ab-logo" data-tip="Startseite">${LOGO}</a>
     <div class="ab-name"><input id="abName" value="${esc(doc.name || "")}" spellcheck="false" ${geteilt ? "readonly" : ""} aria-label="Name des Blatts">${geteilt ? "" : `<button class="ab-name-pfeil" id="abBlaetter" data-tip="Blätter und Datei">${IC.pfeil}</button>`}</div>
     ${geteilt ? "" : `<span class="ab-gesp" id="abGesp" data-tip="Gespeichert – alles wird automatisch gesichert">${IC.haken}</span><div class="ab-leiste" id="abBand"></div>`}
     <div class="ab-titel-rechts">
-      ${geteilt ? ik("abLoes", IC.auge, "Lösungen zeigen") + `<button class="ab-bearbeiten" id="abBearbeiten">${IC.text}<span>Bearbeiten</span></button><span class="ab-trenn"></span>` + ik("abSichern", IC.sichern, "Als Datei sichern") + ik("abWord", IC.word, "Word") + ik("abPdf", IC.pdf, "PDF") + ik("abDruck", IC.druck, "Drucken (Strg+P)")
-        : ik("abRueck", IC.rueck, "Rückgängig (Strg+Z)") + ik("abVor", IC.vor, "Wiederholen (Strg+Y)") + ik("abWuerfelAlle", IC.wuerfel, "Alle Aufgaben neu würfeln (Umschalt+R)")
+      ${geteilt ? dunkelKnopf() + ik("abLoes", IC.auge, "Lösungen zeigen") + `<button class="ab-bearbeiten" id="abBearbeiten">${IC.text}<span>Bearbeiten</span></button><span class="ab-trenn"></span>` + ik("abSichern", IC.sichern, "Als Datei sichern") + ik("abWord", IC.word, "Word") + ik("abPdf", IC.pdf, "PDF") + ik("abDruck", IC.druck, "Drucken (Strg+P)")
+        : ik("abRueck", IC.rueck, "Rückgängig (Strg+Z)") + ik("abVor", IC.vor, "Wiederholen (Strg+Y)") + ik("abWuerfelAlle", IC.wuerfel, "Alle Aufgaben neu würfeln (Umschalt+R)") + dunkelKnopf()
           + `<button class="ab-export" data-band="export" data-tip="Exportieren, drucken, teilen">${IC.export}<span>Exportieren</span>${IC.pfeil}</button>` + (document.body.classList.contains("nur-ab") ? "" : ik("abSchliessen", IC.zu, "Schließen"))}
     </div></div>`;
   const name = $("#abName");
@@ -2665,6 +2672,7 @@ function binden() {
       case "abDateiKnopf": dateiZeigen("menue"); break;
       case "abRueck": rueck(); break;
       case "abWuerfelAlle": alleWuerfeln(); break;
+      case "abDunkel": { const an = !istDunkel(); setzeDunkel(an); const k = $("#abDunkel"); k.innerHTML = an ? IC.mond : IC.sonne; k.dataset.tip = an ? "Heller Modus" : "Dunkler Modus"; break; }
       case "abVor": vor(); break;
       case "abLoes": zeigeLoes = !zeigeLoes; leisteZustand(); zeichne(); break;
       case "abTeilen": teilen(); break;
