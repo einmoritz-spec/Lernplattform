@@ -776,6 +776,7 @@ baustein("stellenwert", {
     { t: "zahl", k: "plaettchen", l: "Plättchen", min: 1, max: 9, gen: true, wenn: d => d.modus === "summe" },
     { t: "eigen", k: "spalte", l: "Stelle", html: d => `<div class="ab-seg" data-k="spalte" data-gen>${(STELLEN[d.stellen] || STELLEN.HZE).slice(d.modus === "verschieben" ? 1 : 0).map(x => `<button data-v="${x}" class="${(d.spalte || "E") === x ? "an" : ""}">${x}</button>`).join("")}</div>`, wenn: d => d.modus === "dazu" || d.modus === "verschieben" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 15, gen: true },
+    { t: "wahl", k: "zahlPos", l: "Zahl", o: [["rechts", "Rechts"], ["links", "Links"]] },
     { t: "wahl", k: "plus", l: "Plus zwischen den Stellen", o: [["aus", "Aus"], ["erste", "Erste Zeile"], ["alle", "Alle Zeilen"]] },
     { t: "wahl", k: "farben", l: "Farben je Stelle", o: [["aus", "Aus"], ["montessori", "Montessori"], ["eigen", "Eigene"]] },
     { t: "eigen", k: "stwFarben", l: "Farbe je Stelle", wenn: d => d.farben === "eigen", html: d => (STELLEN[d.stellen] || STELLEN.HZE).map(x => `<div class="ab-f reihe"><label style="min-width:28px">${x}</label><div class="ab-seg ab-farbseg" data-k="f${x}">${STW_PALETTE.map(([v, n]) => `<button data-v="${v}" data-tip="${n}" class="${stwFarbe(d, x) === v ? "an" : ""}" style="--f:${v}"></button>`).join("")}</div></div>`).join("") },
@@ -789,32 +790,35 @@ baustein("stellenwert", {
     const pk = tafel === "punkte" || loesTafel === "punkte" && c.loes;
     const zw = Math.min(30, (c.w * .62) / n), zahlW = Math.min(45, c.w - n * zw), rh = pk ? 12 : 9, kh = 8;
     const W = n * zw + zahlW, ox = (c.w - W) / 2, fs = Math.min(c.size, 5.4 / PT);
+    // Zahl-Spalte rechts (Standard) oder links
+    const links = d.zahlPos === "links", sx = links ? ox + zahlW : ox, zx = links ? ox : ox + n * zw;
     const fb = st.map(x => stwFarbe(d, x)), Hges = kh + d.items.length * rh;
     let svg = S.rect(ox, 0, W, kh, { fill: "#eef1f4", farbe: "none" });
-    fb.forEach((f, i) => { if (f) svg += S.rect(ox + i * zw, 0, zw, kh, { fill: hell(f, .28), farbe: "none" }) + S.rect(ox + i * zw, kh, zw, Hges - kh, { fill: hell(f, .1), farbe: "none" }); });
-    st.forEach((x, i) => { svg += txt(ox + i * zw + zw / 2, kh * .7, x, { fam: c.fam, size: fs, b: true, anchor: "mitte", farbe: fb[i] || FARBE.tinte }); });
-    svg += txt(ox + n * zw + zahlW / 2, kh * .7, "Zahl", { fam: c.fam, size: fs, b: true, anchor: "mitte" });
+    fb.forEach((f, i) => { if (f) svg += S.rect(sx + i * zw, 0, zw, kh, { fill: hell(f, .28), farbe: "none" }) + S.rect(sx + i * zw, kh, zw, Hges - kh, { fill: hell(f, .1), farbe: "none" }); });
+    st.forEach((x, i) => { svg += txt(sx + i * zw + zw / 2, kh * .7, x, { fam: c.fam, size: fs, b: true, anchor: "mitte", farbe: fb[i] || FARBE.tinte }); });
+    svg += txt(zx + zahlW / 2, kh * .7, "Zahl", { fam: c.fam, size: fs, b: true, anchor: "mitte" });
     const punkte = (cx, y, k, farbe) => { let o = ""; for (let j = 0; j < k; j++) o += S.kreis(cx - (Math.min(5, k) - 1) * 1.35 + (j % 5) * 2.7, y + rh / 2 + (k > 5 ? (j < 5 ? -1.5 : 1.5) : 0), 1.15, { fill: farbe, farbe: "none" }); return o; };
     d.items.forEach((v, r) => {
       const y = kh + r * rh, dg = String(v).padStart(n, " ").split("");
       dg.forEach((ch, i) => {
         if (ch === " ") return;
-        const cx = ox + i * zw + zw / 2, art = tafel !== "leer" ? tafel : c.loes ? loesTafel : null, farbe = tafel !== "leer" ? (fb[i] || FARBE.linie) : L;
+        const cx = sx + i * zw + zw / 2, art = tafel !== "leer" ? tafel : c.loes ? loesTafel : null, farbe = tafel !== "leer" ? (fb[i] || FARBE.linie) : L;
         if (art === "punkte") svg += punkte(cx, y, +ch, farbe);
         else if (art === "ziffern") svg += txt(cx, y + rh * .7, ch, { fam: c.fam, size: fs, anchor: "mitte", farbe });
       });
-      if (zahlDa || c.loes) svg += txt(ox + n * zw + zahlW / 2, y + rh * .68, zahl(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: zahlDa ? FARBE.tinte : L });
+      if (zahlDa || c.loes) svg += txt(zx + zahlW / 2, y + rh * .68, zahl(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: zahlDa ? FARBE.tinte : L });
     });
     let H = kh + d.items.length * rh;
     // erste Zeile als Beispiel: die ganze Zeile (alle Stellen und die Zahl)
     if (d.items.length) svg += `<rect data-bsp="1" x="${ox.toFixed(2)}" y="${kh.toFixed(2)}" width="${W.toFixed(2)}" height="${rh.toFixed(2)}" fill="#fff" fill-opacity="0"/>`;
     for (let r = 0; r <= d.items.length + 1; r++) { const y = r === 0 ? 0 : kh + (r - 1) * rh; svg += S.linie(ox, y, ox + W, y, { d: r <= 1 ? .45 : .3 }); }
-    for (let i = 0; i <= n + 1; i++) { const xx = i <= n ? ox + i * zw : ox + W; svg += S.linie(xx, 0, xx, H, { d: i === n || i === 0 || i === n + 1 ? .45 : .3 }); }
+    svg += S.linie(ox, 0, ox, H, { d: .45 }) + S.linie(ox + W, 0, ox + W, H, { d: .45 });
+    for (let i = 0; i <= n; i++) { const xx = sx + i * zw; if (Math.abs(xx - ox) > .01 && Math.abs(xx - ox - W) > .01) svg += S.linie(xx, 0, xx, H, { d: (links ? i === 0 : i === n) ? .45 : .3 }); }
     // Plus auf den Linien zwischen den Stellen: 3 + 4 + 5 – zeigt, dass die Zahl aus T + H + Z + E besteht
     if (d.plus && d.plus !== "aus") {
       const zeilen = d.plus === "erste" ? 1 : d.items.length, rp = Math.min(2.1, zw * .14);
       for (let r = 0; r < zeilen; r++) for (let i = 1; i < n; i++) {
-        const x = ox + i * zw, y = kh + r * rh + rh / 2;
+        const x = sx + i * zw, y = kh + r * rh + rh / 2;
         svg += S.kreis(x, y, rp, { fill: "#fff", farbe: FARBE.linie, d: .3 }) + S.linie(x - rp * .55, y, x + rp * .55, y, { d: .35 }) + S.linie(x, y - rp * .55, x, y + rp * .55, { d: .35 });
       }
     }
