@@ -3,7 +3,11 @@
 "use strict";
 const { satz, txt, txtBreite, S, FARBE, baustein, lineatur } = AB;
 const DATA = () => AB.TEXTAUFGABEN || [];
-const OPT = () => { const g = new Map([["Eigene Aufgabe", [["eigen", "Eigener Text"]]]]); DATA().forEach(t => { if (!g.has(t[1])) g.set(t[1], []); g.get(t[1]).push([t[0], t[2]]); }); return [...g]; };
+const ohneSeite = t => String(t).replace(/^S\.\s*\d+(\s*[–-]\s*\d+)?\s+/, "");
+AB.taOhneSeite = ohneSeite;
+const QUELLE = "Quelle: Duden – Textaufgaben 4. Klasse";
+AB.TA_QUELLE = QUELLE;
+const OPT = () => { const g = new Map([["Eigene Aufgabe", [["eigen", "Eigener Text"]]]]); DATA().forEach(t => { if (!g.has(t[1])) g.set(t[1], []); g.get(t[1]).push([t[0], ohneSeite(t[2])]); }); return [...g]; };
 const nebenAn = d => !d.neben || d.neben === "auto" ? !!SPEZ(d.aufgabe).neben : d.neben === "ja";
 const RECHNEN = [["auto", "wie in der Vorlage"], ["karo", "Karokästchen"], ["linien", "Linien"], ["kette", "Pfeilbild (Zahlenrätsel)"], ["strahl", "Pfeilbild (Zeitstrahl)"], ["keine", "kein Rechenfeld"]];
 const SPEZ = id => (AB.TA_PFEIL || {})[id] || {};
@@ -99,6 +103,7 @@ baustein("textaufgabe", {
     { t: "an", k: "antwort", l: "Antwortzeilen" },
     { t: "zahl", k: "az", l: "Anzahl", min: 1, max: 6, std: 2, wenn: d => d.antwort !== false },
     { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.antwort !== false || artVon(d, DATA().find(x => x[0] === d.aufgabe)) === "linien" },
+    { t: "an", k: "quelle", l: "Quelle angeben", wenn: d => DATA().some(x => x[0] === d.aufgabe) },
   ],
   render(d, c) {
     const T = DATA().find(x => x[0] === d.aufgabe) || null, eigen = !T;
@@ -144,6 +149,11 @@ baustein("textaufgabe", {
     if (bildOk) svg += S.bild("bilder/textaufgaben/" + T[7] + ".webp", c.w - bw, 0, bw, bh);
     let y = Math.max(yText, bh) + 2;
     const art = artVon(d, T), wF = c.w;
+    // Rechenfeld (Kästchen bzw. Linien) am unteren Rand größer und kleiner ziehen
+    const hStd = T ? T[5] : 30, hAkt = () => d.hoehe > 0 ? d.hoehe : (istPfeil(art) ? (SPEZ(d.aufgabe).nh || 20) : hStd);
+    let zieh = null;
+    if (art === "karo" || (istPfeil(art) && nebenAn(d))) zieh = { name: "Rechenfeld (Kästchen)", min: 1, max: 24, schritt: 5, wert: () => Math.max(1, Math.round(hAkt() / 5)), setze: (b, n) => { b.hoehe = n * 5; } };
+    else if (art === "linien") { const ra = AB.LINEATUR[antwortLin(c, d)].raster; zieh = { name: "Rechenfeld (Zeilen)", min: 1, max: 20, schritt: ra, wert: () => Math.max(1, Math.round(hAkt() / ra)), setze: (b, n) => { b.hoehe = Math.round(n * ra); } }; }
     if (art !== "keine") {
       const h = d.hoehe > 0 ? d.hoehe : (T ? T[5] : 30);
       svg += txt(0, y + size * .38, istPfeil(art) ? "Pfeilbild:" : "Rechnung:", { fam, size: size * .9 });
@@ -175,7 +185,8 @@ baustein("textaufgabe", {
       svg += S.g(lw, y, Lz.svg + (c.loes && T && T[6] ? AB.loesAufLinien(T[6], Lz, art, { ...c, w: c.w - lw }) : ""));
       y += Lz.h + 2;
     }
-    return { h: y, svg, zonen: nn ? [{ t: "nr", x: -.5, y: 0, w: nn.w - 1, h: size * .3528 * 1.25 }] : [] };
+    if (d.quelle && T) { svg += txt(0, y + size * .3528 * .7, QUELLE, { fam, size: size * .62, farbe: FARBE.grau }); y += size * .3528 * 1.1; }
+    return { h: y, svg, zieh, zonen: nn ? [{ t: "nr", x: -.5, y: 0, w: nn.w - 1, h: size * .3528 * 1.25 }] : [] };
   },
 });
 const txtLabel = size => size * 1.5;
@@ -204,10 +215,14 @@ function rechenweg(zeilen, w, verfuegbar, fam) {
   // Ziffern mittig im Kästchen (Grundlinie etwas unter der Mitte, wie im Heft)
   const zeichen = (ch, col, row) => ch === " " ? "" : txt(col * KS + KS / 2, row * KS + KS * .86, ch, { fam, size: fs, farbe: F, anchor: "mitte", ohneTx: true });
   // Komma ohne eigenes Kästchen: auf der Linie zwischen zwei Ziffern (an der Kästchengrenze)
-  const komma = (col, row) => txt(col * KS, row * KS + KS * .86, ",", { fam, size: fs * 1.35, b: true, farbe: F, anchor: "mitte", ohneTx: true });
+  const komma = (col, row) => { const x = col * KS, y = row * KS + KS * .86; return `<path d="M${(x + .12).toFixed(2)} ${(y - .5).toFixed(2)}c.28.32.22.98-.55 1.45" fill="none" stroke="${F}" stroke-width=".55" stroke-linecap="round"/>`; };
   const zahl = t => parseFloat(String(t).replace(/\s/g, "").replace(",", "."));
+  // Rechenzeilen, die man nicht im Kopf rechnet, werden schriftlich gerechnet (Addition, Subtraktion, Multiplikation, Division)
+  zeilen = zeilen.flatMap(z => schriftlichAus(z));
   // Blöcke bilden: { breite (Kästchen), zeilen, zeichne(c0, r0) }
   const bloecke = zeilen.map(z => {
+    if (/^\* /.test(z)) return malBlock(z.slice(2), zeichen, komma, F);
+    if (/^: /.test(z)) return teilBlock(z.slice(2), zeichen, komma, F);
     if (/^T:/.test(z)) {
       // Text wie ins Heft geschrieben: jede Zeile steht auf einer Kästchenlinie
       const ts = 11.5, dd = ts * .3528, o = { w: (cols - 3) * KS, size: ts, fam, farbe: F, lh: KS / dd, ohneTx: true };
@@ -259,6 +274,110 @@ function rechenweg(zeilen, w, verfuegbar, fam) {
     max = Math.max(max, regal.top + regal.h);
   });
   return { svg: bloecke.map((b, k) => b.zeichne(pos[k][0], pos[k][1])).join(""), zeilen: max + 1 };   // unten eine Zeile frei
+}
+
+/* ---------- schriftliche Rechenverfahren in Kästchenschrift ---------- */
+const ohneEinheit = t => String(t).replace(/[^\d,]/g, "");
+const dezVon = t => (String(t).split(",")[1] || "").length;
+const sig = t => String(t).replace(/,/g, "").replace(/^0+/, "").replace(/0+$/, "").length || 1;
+/* „A op B = C“ → schriftlicher Block, wenn man es nicht im Kopf rechnet */
+function schriftlichAus(z) {
+  if (/^(T:|[+\-*:] )/.test(z)) return [z];
+  const m = /^\s*([\d\s.,]+?)\s*([a-zA-Z€²³]*)\s*([+\-−·:])\s*([\d\s.,]+?)\s*([a-zA-Z€²³]*)\s*=\s*([\d\s.,]+)\s*([a-zA-Z€²³]*)/.exec(z);
+  if (!m) return [z];
+  const e7 = m[7] === "R" ? "" : m[7];   // „12 R 9“: R ist der Rest, keine Einheit
+  const a = ohneEinheit(m[1]), op = m[3], b = ohneEinheit(m[4]), c = ohneEinheit(m[6]), einheit = e7 || m[5] || m[2] || "";
+  if (!a || !b || !c) return [z];
+  const sa = sig(a), sb = sig(b);
+  if (op === "+" || op === "-" || op === "−") { if (Math.max(sa, sb) <= 2) return [z]; return [(op === "+" ? "+ " : "- ") + a + " | " + b]; }
+  if (op === "·") {
+    if (Math.min(sa, sb) === 1 && Math.max(sa, sb) <= 2) return [z];
+    // oben die Zahl mit mehr Ziffern, als zweiter Faktor die kürzere
+    let [g, k] = sig(a) >= sig(b) ? [a, b] : [b, a];
+    if (dezVon(k) && !dezVon(g)) [g, k] = [k, g];   // Kommazahl oben, ganze Zahl als zweiter Faktor
+    if (dezVon(k)) return [z];   // beide mit Komma: in Klasse 4 nicht schriftlich
+    return [`* ${g} | ${k} | ${einheit}`];
+  }
+  if (op === ":") {
+    if (dezVon(b) || (sb === 1 && sa <= 2)) return [z];
+    return [`: ${a} | ${b} | ${dezVon(c)} | ${einheit}`];
+  }
+  return [z];
+}
+/* Ziffernfolge mit Komma in Kästchen schreiben: rechtsbündig bis Spalte ende; Komma auf der Kästchengrenze */
+function schreibZahl(n, ende, row, zeichen, komma) {
+  const [g, d = ""] = String(n).split(","), alle = g + d;
+  const start = ende - alle.length + 1; let o = "";
+  [...alle].forEach((ch, j) => { o += zeichen(ch, start + j, row); });
+  if (d) o += komma(start + g.length, row);
+  return { o, start };
+}
+/* schriftliche Multiplikation: oben „a · b“, darunter die Teilprodukte (je Ziffer von b eine Stelle weiter rechts), Strich, Ergebnis */
+function malBlock(arg, zeichen, komma, F) {
+  const [a, b, einheit = ""] = arg.split("|").map(x => x.trim());
+  const da = dezVon(a), A = BigInt(a.replace(",", "")), bs = [...b];
+  const teile = bs.map(z => (A * BigInt(z)).toString());
+  const ges = (A * BigInt(b)).toString(), dez = da;
+  const mitKomma = t => dez ? (t.padStart(dez + 1, "0").slice(0, -dez) + "," + t.padStart(dez + 1, "0").slice(-dez)) : t;
+  const erg = mitKomma(ges);
+  const la = a.replace(",", "").length, endeA = 1 + la - 1;   // a beginnt in Spalte 1 (Spalte 0 für Rechenzeichen)
+  const ende = endeA + bs.length - 1;
+  const breite = Math.max(ende + 1, endeA + 2 + b.length + 1) + (einheit ? einheit.length : 0) + 1;
+  const zeilen = 1 + (bs.length > 1 ? bs.length + 1 : 1);
+  return { art: "schriftlich", breite, zeilen, abstand: true, zeichne: (c0, r0) => {
+    let o = schreibZahl(a, c0 + endeA, r0, zeichen, komma).o;
+    o += zeichen("·", c0 + endeA + 1, r0);
+    [...b].forEach((ch, j) => { o += zeichen(ch, c0 + endeA + 2 + j, r0); });
+    o += S.linie((c0 + 1) * KS - .2, (r0 + 1) * KS, (c0 + endeA + 3 + b.length) * KS - .3, (r0 + 1) * KS, { farbe: F, d: .45 });
+    if (bs.length === 1) { const e = schreibZahl(erg, c0 + endeA, r0 + 1, zeichen, komma); o += e.o; if (einheit) [...einheit].forEach((ch, j) => { o += zeichen(ch, c0 + endeA + 2 + j, r0 + 1); }); return o; }
+    const st = teile.map((t, i) => schreibZahl(t, c0 + endeA + i, r0 + 1 + i, zeichen, komma));
+    st.forEach(x => { o += x.o; });
+    o += zeichen("+", Math.min(...st.map(x => x.start)) - 1, r0 + teile.length);
+    const yl = (r0 + 1 + teile.length) * KS;
+    o += S.linie((c0 + 1) * KS - .2, yl, (c0 + ende + 1) * KS - .3, yl, { farbe: F, d: .45 });
+    o += schreibZahl(erg, c0 + ende, r0 + 1 + teile.length, zeichen, komma).o;
+    if (einheit) [...einheit].forEach((ch, j) => { o += zeichen(ch, c0 + ende + 2 + j, r0 + 1 + teile.length); });
+    return o;
+  } };
+}
+/* schriftliche Division: oben „a : b = q“, darunter je Stelle abziehen, Strich, Rest mit heruntergeholter Ziffer */
+function teilBlock(arg, zeichen, komma, F) {
+  const [a, b, qd = "0", einheit = ""] = arg.split("|").map(x => x.trim());
+  const d = +b, [ag, ad0 = ""] = a.split(","), dez = Math.max(+qd || 0, ad0.length), ad = ad0.padEnd(dez, "0");
+  const ziff = [...(ag + ad)].map(Number), n = ziff.length, kommaNach = ag.length;
+  // erste Teilzahl: so viele Ziffern, bis sie mindestens so groß wie der Teiler ist
+  let i0 = 0, cur = ziff[0];
+  while (cur < d && i0 < n - 1) { i0++; cur = cur * 10 + ziff[i0]; }
+  const schritte = [];
+  for (let i = i0; i < n; i++) {
+    const qz = Math.floor(cur / d), prod = qz * d, rest = cur - prod;
+    schritte.push({ i, cur, qz, prod, rest });
+    if (i < n - 1) cur = rest * 10 + ziff[i + 1];
+  }
+  let qd2 = schritte.map(x => x.qz).join("");
+  if (qd2.length <= dez) qd2 = "0".repeat(dez - qd2.length + 1) + qd2;
+  const q = dez ? qd2.slice(0, -dez) + "," + qd2.slice(-dez) : qd2;
+  const rest = schritte.length ? schritte[schritte.length - 1].rest : 0;
+  const oben = `:${b}=${q}` + (rest && !dez ? ` R ${rest}` : "");
+  const breite = 1 + n + oben.replace(/,/g, "").length + (einheit ? einheit.length + 1 : 0) + 1;
+  return { art: "schriftlich", breite, zeilen: 1 + schritte.length * 2, abstand: true, zeichne: (c0, r0) => {
+    let o = "";
+    ziff.forEach((zf, j) => { o += zeichen(String(zf), c0 + 1 + j, r0); });
+    if (n > kommaNach) o += komma(c0 + 1 + kommaNach, r0);
+    let col = c0 + 1 + n;
+    [...oben].forEach((ch, j) => { if (ch === "," && /\d/.test(oben[j - 1] || "")) o += komma(col, r0); else { o += zeichen(ch, col, r0); col++; } });
+    if (einheit) { col++; [...einheit].forEach(ch => { o += zeichen(ch, col++, r0); }); }
+    schritte.forEach((st, k) => {
+      const r = r0 + 1 + k * 2, e = c0 + 1 + st.i, p = String(st.prod), ps = e - p.length + 1;
+      o += zeichen("−", ps - 1, r) + [...p].map((ch, j) => zeichen(ch, ps + j, r)).join("");
+      o += S.linie((ps - 1) * KS + .4, (r + 1) * KS, (e + 1) * KS - .4, (r + 1) * KS, { farbe: F, d: .4 });
+      // Rest, beim nächsten Schritt mit der heruntergeholten Ziffer dahinter
+      const weiter = k < schritte.length - 1, t = weiter ? String(st.rest) + ziff[st.i + 1] : String(st.rest), te = weiter ? e + 1 : e;
+      const tt = weiter && st.rest === 0 ? String(ziff[st.i + 1]) : t;
+      [...tt].forEach((ch, j) => { o += zeichen(ch, te - tt.length + 1 + j, r + 1); });
+    });
+    return o;
+  } };
 }
 /* Text in Informationen und Frage/Auftrag teilen */
 function infoFrage(t) {

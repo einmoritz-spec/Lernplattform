@@ -3,7 +3,10 @@
 "use strict";
 const { satz, txt, S, FARBE, baustein } = AB;
 const WISSEN = () => AB.TA_WISSEN || [], FIT = () => AB.TA_FIT || [];
-const grup = L => { const g = new Map(); L.forEach(t => { if (!g.has(t[1])) g.set(t[1], []); g.get(t[1]).push([t[0], t[2]]); }); return [...g]; };
+const ohneS = t => AB.taOhneSeite ? AB.taOhneSeite(t) : t;
+const grup = L => { const g = new Map(); L.forEach(t => { if (!g.has(t[1])) g.set(t[1], []); g.get(t[1]).push([t[0], ohneS(t[2])]); }); return [...g]; };
+const quelleF = { t: "an", k: "quelle", l: "Quelle angeben" };
+const quelleSvg = (d, c, y) => d.quelle ? { svg: txt(0, y + c.size * .3528 * 1.3, AB.TA_QUELLE || "Quelle: Duden – Textaufgaben 4. Klasse", { fam: c.fam, size: c.size * .62, farbe: FARBE.grau }), h: c.size * .3528 * 1.7 } : { svg: "", h: 0 };
 const zeilen = (t, extra = []) => { const r = []; String(t).split("\n").forEach((z, i) => { if (i) r.push({ nl: true }); r.push({ t: z, ...extra }); }); return r; };
 const FUELL = "#f1f6fb", RAND = "#9fb3c8";
 const nummer = (n, size, fam) => S.kreis(3.2, size * .35 + .8, 3.2, { d: .4 }) + txt(3.2, size * .35 + 2.4, String(n), { fam, size: size * .85, anchor: "mitte", fett: true });
@@ -17,7 +20,7 @@ baustein("wissen", {
     { t: "katwahl", k: "karte", l: "Wissen", o: () => grup(WISSEN()) },
     { t: "an", k: "regel", l: "Erklärung zeigen" },
     { t: "an", k: "beispiel", l: "Beispielaufgabe zeigen" },
-    { t: "an", k: "rechnung", l: "Rechenweg und Antwort zeigen", wenn: d => d.beispiel !== false },
+    { t: "an", k: "rechnung", l: "Rechenweg und Antwort zeigen", wenn: d => d.beispiel !== false }, quelleF,
   ],
   render(d, c) {
     const K = WISSEN().find(x => x[0] === d.karte) || WISSEN()[0]; if (!K) return { h: 10, svg: "" };
@@ -47,7 +50,8 @@ baustein("wissen", {
       h += pad;
       body += S.rect(ix, y, iw - 0, h, { d: .3, fill: "#fff", farbe: RAND, rx: 2 }) + inner; y += h + pad;
     } else y += 1;
-    return { h: y, svg: S.rect(0, 0, c.w, y, { d: .4, fill: FUELL, farbe: RAND, rx: 3 }) + body };
+    const q = quelleSvg(d, c, y);
+    return { h: y + q.h, svg: S.rect(0, 0, c.w, y, { d: .4, fill: FUELL, farbe: RAND, rx: 3 }) + body + q.svg };
   },
 });
 
@@ -59,7 +63,7 @@ baustein("fit", {
   f: [
     { t: "katwahl", k: "test", l: "Test", o: () => grup(FIT()) },
     { t: "an", k: "text", l: "Aufgabentext zeigen" },
-    { t: "an", k: "rechenfelder", l: "Rechenfelder (kariert) zeigen" },
+    { t: "an", k: "rechenfelder", l: "Rechenfelder (kariert) zeigen" }, quelleF,
   ],
   render(d, c) {
     const T = FIT().find(x => x[0] === d.test) || FIT()[0]; if (!T) return { h: 10, svg: "" };
@@ -131,7 +135,8 @@ baustein("fit", {
       }
       y += 3;
     });
-    return { h: y, svg, br };
+    const q = quelleSvg(d, c, y);
+    return { h: y + q.h, svg: svg + q.svg, br };
   },
 });
 
