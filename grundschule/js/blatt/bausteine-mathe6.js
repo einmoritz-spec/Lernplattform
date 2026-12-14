@@ -554,7 +554,8 @@ baustein("vergroessern", {
   neu: () => ({ anw: "Zeichne die Figur doppelt so groß. Beginne am Punkt.", faktor: "2", figur: "mix", n: 2, start: true, items: [], anordnung: "auto", kaestchen: "5" }),
   f: [{ t: "wahl", k: "faktor", l: "Aufgabe", o: FAKTOR, gen: true },
     { t: "an", k: "eigeneAn", l: "Eigene Figuren zeichnen", gen: true },
-    { t: "wahl", k: "figur", l: "Figur", o: [["mix", "gemischt"], ...Object.entries(FIG).map(([k, v]) => [k, v[0]])], gen: true, wenn: d => !d.eigeneAn },
+    { t: "wahl", k: "figur", l: "Figuren", o: [["mix", "Zufällig gemischt"], ["auswahl", "Selbst auswählen"]], gen: true, wenn: d => !d.eigeneAn },
+    { t: "eigen", k: "figuren", l: "Welche Figuren?", wenn: d => !d.eigeneAn && d.figur === "auswahl", html: d => `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="figuren">${Object.entries(FIG).map(([k, v]) => `<button data-v="${k}" class="${(d.figuren || []).includes(k) ? "an" : ""}">${v[0]}</button>`).join("")}</div>` },
     { t: "eigen", k: "eigene", l: "Eigene Figuren", wenn: d => !!d.eigeneAn, html: d => {
       const alle = eigeneVon(d), ix = d.eigIdx, akt = alle[ix], p = akt.p || [], zu = !!akt.zu, cs = 22, W = EG.w * cs, H = EG.h * cs, fehler = figurPruefen(p, zu);
       const reiter = alle.map((e, i) => { const okE = e.zu && !figurPruefen(e.p, true); return `<button class="knopf ab-fig-reiter${i === ix ? " an" : ""}${okE ? "" : " offen"}" data-a="figWahl" data-i="${i}" title="${okE ? "fertig" : "noch nicht geschlossen"}">Figur ${i + 1}</button>`; }).join("");
@@ -567,7 +568,8 @@ baustein("vergroessern", {
         <div class="ab-fig-status ${ok ? "ok" : ""}">${ok ? `Figur ${ix + 1} ist geschlossen und passt.` : esc(fehler)}</div>
         <div class="ab-fig-knoepfe"><button class="knopf" data-a="figZurueck" ${p.length ? "" : "disabled"}>Letzten Punkt weg</button><button class="knopf" data-a="figNeu" ${p.length ? "" : "disabled"}>Neu zeichnen</button>${alle.length > 1 ? `<button class="knopf" data-a="figWeg">Figur ${ix + 1} löschen</button>` : ""}</div>`;
     } },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 4, gen: true, wenn: d => !d.eigeneAn },
+    // jede Figur höchstens einmal: Maximum = Zahl der vorhandenen Figuren
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: Object.keys(FIG).length, fest: true, gen: true, wenn: d => !d.eigeneAn && d.figur !== "auswahl" },
     { t: "an", k: "start", l: "Startpunkt vorgeben", standard: true },
     { t: "wahl", k: "anordnung", l: "Nebeneinander", o: [["auto", "Wenn Platz ist"], ["paar", "Immer zwei nebeneinander"], ["einzeln", "Jede Aufgabe einzeln"]] },
     { t: "wahl", k: "kaestchen", l: "Kästchengröße", o: KAESTCHEN },
@@ -588,10 +590,14 @@ baustein("vergroessern", {
   },
   gen(d) {
     if (d.figur === "eigen" || d.eigeneAn) eigeneVon(d);
+    // ältere Blätter: eine einzelne gewählte Figur wird zur Auswahl mit dieser Figur
+    if (FIG[d.figur]) { d.figuren = [d.figur]; d.figur = "auswahl"; }
+    if (d.figur === "auswahl" && !(d.figuren || []).some(k => FIG[k])) d.figuren = ["haus"];
     if (d.eigeneAn) d.items = eigeneFertig(d).map(i => ["eigen:" + i]);
     else {
-      const keys = Object.keys(FIG), n = d.n || 2, sel = d.figur && d.figur !== "mix" ? [d.figur] : mischen(keys);
-      d.items = Array.from({ length: n }, (_, i) => [sel[i % sel.length]]);
+      const keys = Object.keys(FIG);
+      if (d.figur === "auswahl") d.items = keys.filter(k => d.figuren.includes(k)).map(k => [k]);
+      else { const n = Math.max(1, Math.min(keys.length, d.n || 2)); d.n = n; d.items = mischen(keys).slice(0, n).map(k => [k]); }
     }
     const { f } = faktorVon(d), st = d.start !== false ? " Beginne am Punkt." : "", mehr = d.items.length > 1;
     d.anw = f === "1" ? `Zeichne ${mehr ? "die Figuren" : "die Figur"} genau ab.` + st : `Zeichne ${mehr ? "die Figuren" : "die Figur"} ${FAKTOR_TXT[f]}.` + st;
