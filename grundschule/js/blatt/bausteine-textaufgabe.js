@@ -205,7 +205,7 @@ function rechenweg(zeilen, w, verfuegbar, fam) {
   // Ziffern mittig im Kästchen (Grundlinie etwas unter der Mitte, wie im Heft)
   const zeichen = (ch, col, row) => ch === " " ? "" : txt(col * KS + KS / 2, row * KS + KS * .86, ch, { fam, size: fs, farbe: F, anchor: "mitte", ohneTx: true });
   // Komma ohne eigenes Kästchen: auf der Linie zwischen zwei Ziffern (an der Kästchengrenze)
-  const komma = (col, row) => { const x = col * KS, y = row * KS + KS * .86; return `<circle cx="${x.toFixed(2)}" cy="${(y - .2).toFixed(2)}" r=".42" fill="${F}"/><path d="M${(x + .38).toFixed(2)} ${(y - .2).toFixed(2)}Q${(x + .4).toFixed(2)} ${(y + .7).toFixed(2)} ${(x - .35).toFixed(2)} ${(y + 1.15).toFixed(2)}" fill="none" stroke="${F}" stroke-width=".42" stroke-linecap="round"/>`; };
+  const komma = (col, row) => txt(col * KS, row * KS + KS * .86, ",", { fam, size: fs * 1.35, b: true, farbe: F, anchor: "mitte", ohneTx: true });
   const zahl = t => parseFloat(String(t).replace(/\s/g, "").replace(",", "."));
   // Blöcke bilden: { breite (Kästchen), zeilen, zeichne(c0, r0) }
   const bloecke = zeilen.map(z => {

@@ -480,19 +480,36 @@ const FIG = { haus: ["Haus", [[0, 0], [4, 0], [4, 3], [2, 5], [0, 3]]], pfeil: [
 baustein("vergroessern", {
   name: "Vergrößern und Verkleinern", kat: "mathe", such: "vergrößern verkleinern gitter maßstab abzeichnen figur doppelt halb geometrie karo",
   ic: "M4 4h8v8H4zM12 12h8v8h-8z",
-  neu: () => ({ anw: "Zeichne die Figur im rechten Gitter doppelt so groß.", modus: "doppelt", figur: "mix", n: 2, items: [] }),
+  neu: () => ({ anw: "Zeichne die Figur doppelt so groß. Beginne am Punkt.", modus: "doppelt", figur: "mix", n: 2, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["doppelt", "Doppelt so groß"], ["halb", "Halb so groß"]], gen: true }, { t: "wahl", k: "figur", l: "Figur", o: [["mix", "gemischt"], ...Object.entries(FIG).map(([k, v]) => [k, v[0]])], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 4, gen: true }, { t: "wuerfel" }],
-  gen(d) { const keys = Object.keys(FIG), n = d.n || 2, sel = d.figur && d.figur !== "mix" ? [d.figur] : mischen(keys); d.items = Array.from({ length: n }, (_, i) => [sel[i % sel.length]]); d.anw = d.modus === "halb" ? "Zeichne die Figur im rechten Gitter halb so groß." : "Zeichne die Figur im rechten Gitter doppelt so groß."; },
+  gen(d) { const keys = Object.keys(FIG), n = d.n || 2, sel = d.figur && d.figur !== "mix" ? [d.figur] : mischen(keys); d.items = Array.from({ length: n }, (_, i) => [sel[i % sel.length]]); d.anw = d.modus === "halb" ? "Zeichne die Figur halb so groß. Beginne am Punkt." : "Zeichne die Figur doppelt so groß. Beginne am Punkt."; },
   render(d, c) {
-    const items = d.items || [], big = 8, small = 4, halb = d.modus === "halb";
-    return zellen(c, items, 2 * 48 + 12, ([k], i) => {
-      const pts = FIG[k][1], gw = Math.max(...pts.map(p => p[0])) + 2, gh = Math.max(...pts.map(p => p[1])) + 2, cl = halb ? big : small, cr = halb ? small : big;
-      const grid = (cs, ox) => { let b = ""; for (let r = 0; r <= gh; r++) b += S.linie(ox, r * cs, ox + gw * cs, r * cs, { farbe: "#b9c9de", d: .2 }); for (let q = 0; q <= gw; q++) b += S.linie(ox + q * cs, 0, ox + q * cs, gh * cs, { farbe: "#b9c9de", d: .2 }); return b; };
-      const poly = (cs, ox, col) => S.pfad("M" + pts.map(p => `${r2(ox + (p[0] + 1) * cs)} ${r2((gh - 1 - p[1]) * cs)}`).join("L") + "z", { farbe: col, d: .6, fill: "none" });
-      const ox2 = gw * cl + 10; let svg = grid(cl, 0) + poly(cl, 0, T) + grid(cr, ox2) + (c.loes ? poly(cr, ox2, L) : "");
-      svg += txt(gw * cl + 5, gh * Math.max(cl, cr) / 2 + 1, "→", { fam: c.fam, size: c.size, anchor: "mitte", farbe: G });
-      return { svg, h: gh * Math.max(cl, cr) };
-    }, 8, 8);
+    // Karopapier wie im Heft (5-mm-Kästchen): links die Figur, rechts genau so viel Platz, wie die neue Figur braucht.
+    // Der erste Eckpunkt der neuen Figur ist als Startpunkt vorgegeben. Passen zwei nebeneinander, stehen sie nebeneinander.
+    const items = d.items || [], halb = d.modus === "halb", cs = 5, sL = halb ? 2 : 1, sR = halb ? 1 : 2;
+    const mass = k => { const pts = (FIG[k] || FIG.haus)[1]; return { pts, mx: Math.max(...pts.map(p => p[0])), my: Math.max(...pts.map(p => p[1])) }; };
+    const breite = k => { const m = mass(k); return (1 + m.mx * sL + 2 + m.mx * sR + 1) * cs; };
+    const teile = items.map(([k]) => { const m = mass(k); return { k, ...m, rows: m.my * Math.max(sL, sR) + 2, cols: Math.round(breite(k) / cs) }; });
+    const zeichne = (t, rows) => {
+      const { pts, mx } = t, H = rows * cs, xR = 1 + mx * sL + 2;
+      const pt = (p, s, x0) => [(x0 + p[0] * s) * cs, (rows - 1 - p[1] * s) * cs];
+      const poly = (s, x0, col) => S.pfad("M" + pts.map(p => pt(p, s, x0).map(r2).join(" ")).join("L") + "z", { farbe: col, d: .6, fill: "none" });
+      let b = S.karo(0, 0, t.cols * cs, H, cs, { farbe: "#b9c9de", d: .18 }) + poly(sL, 1, T);
+      const st = pt(pts[0], sR, xR);
+      b += S.kreis(st[0], st[1], .8, { fill: T, farbe: T });
+      if (c.loes) b += poly(sR, xR, L);
+      return b;
+    };
+    // nebeneinander, solange die Breite reicht (jede Figur so breit wie nötig, Reihen gleich hoch), sonst nächste Reihe
+    const reihen = []; let rx = 0;
+    teile.forEach((t, i) => { if (!reihen.length || rx + t.cols * cs > c.w + .01) { reihen.push([]); rx = 0; } reihen[reihen.length - 1].push(i); rx += t.cols * cs + cs; });
+    let svg = "", y = 0, zh = 0;
+    reihen.forEach((r, ri) => {
+      const rows = Math.max(...r.map(i => teile[i].rows)), H = rows * cs; let x = 0;
+      r.forEach(i => { const t = teile[i]; svg += hit(i, x, y, t.cols * cs, H) + g(x, y, zeichne(t, rows)); x += t.cols * cs + cs; });
+      y += H + (ri < reihen.length - 1 ? 5 : 0); zh = 0;
+    });
+    return { h: Math.max(10, y), svg, br: [] };
   },
 });
 
