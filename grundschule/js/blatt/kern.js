@@ -724,8 +724,25 @@ const KAT = [
   ["text", "Text und Gestaltung"], ["schreiben", "Schreiben"], ["mathe", "Mathematik"], ["deutsch", "Deutsch"], ["sache", "Sachunterricht"],
   ["quiz", "Rätsel und Quiz"], ["bewertung", "Bewertung und Checklisten"], ["material", "Materialblätter (Praxis Grundschule)"], ["portal", "Aus dem Portal"],
 ];
+/* Anzahl-Felder: Bausteine mit einer Aufgabenliste (items) sind nicht auf wenige Aufgaben begrenzt.
+   Gibt der Generator weniger her (kleiner Vorrat), springt die Anzahl auf das echte Maximum zurück. */
+const ANZAHL_MAX = 40, ANZAHL_FELD = ["n", "anzahl"];
+function anzahlOffen(def) {
+  if (!def.f || !def.neu) return def;
+  const fs = def.f.filter(f => f.t === "zahl" && ANZAHL_FELD.includes(f.k) && f.max != null && f.max < ANZAHL_MAX && !f.fest);
+  if (!fs.length) return def;
+  // Nur Bausteine, deren Generator wirklich eine Aufgabenliste (items) zur Anzahl liefert, werden freigegeben
+  let liste = false; try { const t = def.neu(); t[fs[0].k] = ANZAHL_MAX; def.gen?.call(def, t); liste = Array.isArray(t.items) && t.items.length > 0; } catch { }
+  if (!liste) return def;
+  const gen0 = def.gen;
+  return { ...def, f: def.f.map(f => fs.includes(f) ? { ...f, max: ANZAHL_MAX } : f), gen: gen0 && function (d) {
+    gen0.call(this, d);
+    if (Array.isArray(d.items) && d.items.length) for (const f of fs) if ((!f.wenn || f.wenn(d)) && +d[f.k] > d.items.length) d[f.k] = d.items.length;
+  } };
+}
 function baustein(typ, def) {
   if (def.eigen) def = mitEigenen(def);
+  def = anzahlOffen(def);
   // Bausteine mit Aufgabenstellung (anw in den Startwerten) zeigen sie auch an – sonst fehlt sie auf dem Blatt
   if (def.anw === undefined && def.neu) { try { if (def.neu().anw !== undefined) def = { ...def, anw: "" }; } catch { } }
   B[typ] = { typ, ...def };
@@ -774,7 +791,10 @@ function raster(n, w, zelleW, abstand = 6) {
 function raster0(n, w, zelleW, abstand = 6) {
   /* Erst rücken die Elemente enger zusammen (bis ein Mindestabstand), erst dann kommt eine Spalte weniger */
   const mind = Math.max(2, abstand * .6);
-  const sp = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + mind) / (zelleW + mind))));
+  const spMax = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + mind) / (zelleW + mind))));
+  /* Sauberer Umbruch: gleich viele Zeilen wie bisher, aber die Spalten gleichmäßig verteilen
+     (6 bei 4 Spalten → 3 + 3 statt 4 + 2, 9 → 3 × 3 statt 4 + 4 + 1); nie mehr Zeilen als vorher */
+  const sp = Math.ceil(n / Math.ceil(n / spMax)) || 1;
   const ae = sp > 1 ? Math.max(0, Math.min(abstand, (w - sp * zelleW) / (sp - 1))) : abstand;
   const zw = sp > 1 ? (w - (sp - 1) * ae) / sp : w;
   if (TX && !TX.rst && Array.isArray(TX.b?.items) && n === TX.b.items.length) TX.rst = { n, sp, zw, abstand, ax: ae, zeilen: Math.ceil(n / sp) };

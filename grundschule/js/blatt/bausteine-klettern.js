@@ -66,7 +66,7 @@ const FIX = { tipi: TIPI };
 baustein("klettern", {
   name: "Kletterpflanzen", kat: "sache", versteckt: true, such: "kletterpflanzen klettern efeu bohne bohnentipi rosenbogen ranke haftwurzel wandbegrünung hopfen spalier schulgarten",
   ic: "M12 21V8M12 8c-3 0-5-2-5-5M12 14c3 0 5-2 5-5",
-  neu: () => ({ anw: ANWS[0], sym: [SYMS[0]], modus: "strategie", n: 8, items: [], fest: false, pro: 3, speicher: true, korr: false, erste: false, loesText: true }),
+  neu: () => ({ anw: ANWS[0], sym: [SYMS[0]], modus: "strategie", n: 6, items: [], fest: false, pro: 3, speicher: true, korr: false, erste: false, loesText: true }),
   anw: ANWS[0],
   f: [
     { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.map(m => [m[0], m[1]]), gen: true },

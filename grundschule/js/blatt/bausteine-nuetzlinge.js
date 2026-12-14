@@ -109,7 +109,7 @@ const sigVon = d => JSON.stringify([d.items, d.modus, +d.n, !!d.fest, d.was, d.g
 baustein("nuetzlinge", {
   name: "Nützlinge und Tiere im Garten", kat: "sache", versteckt: true, such: "nützlinge nützling schädling tiere garten insekten wildbienen nisthilfe insektenhotel ohrwurm florfliege marienkäfer blattlaus kescher barberfalle neozoen ameisenlöwe biotop artenschutz stockrose schulgarten",
   ic: "M12 21v-7M12 14c-3 0-5-2-5-5 3 0 5 2 5 5zM12 14c3 0 5-2 5-5-3 0-5 2-5 5z",
-  neu: () => ({ anw: ANWS[0], sym: [SYMS[0]], modus: "hilfe", n: 5, items: [], fest: false, was: "nisthilfe", pro: 3, gruppe: "nisthilfen", korr: false, speicher: true, pflanze: "stockrose", zeilen: 2, loesText: true }),
+  neu: () => ({ anw: ANWS[0], sym: [SYMS[0]], modus: "hilfe", n: 6, items: [], fest: false, was: "nisthilfe", pro: 3, gruppe: "nisthilfen", korr: false, speicher: true, pflanze: "stockrose", zeilen: 2, loesText: true }),
   anw: ANWS[0],
   f: [
     { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.filter(m => !ENTFERNT.includes(m[0])).map(m => [m[0], m[1]]), gen: true },
