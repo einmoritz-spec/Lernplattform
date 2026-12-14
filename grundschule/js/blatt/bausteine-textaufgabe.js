@@ -87,7 +87,7 @@ baustein("textaufgabe", {
   neu: () => ({ lin: klassenLin(), aufgabe: "s06-1", rechnen: "auto", hoehe: 0, kaesten: 0, umkehr: true, neben: "auto", bild: true, antwort: true, nr: "" }),
   f: [
     { t: "katwahl", k: "aufgabe", l: "Aufgabe", o: OPT },
-    { t: "lang", k: "text", l: "Aufgabentext (leer = Original)", zeilen: 4 },
+    { t: "lang", k: "text", l: "Aufgabentext", zeilen: 4, wenn: d => !DATA().some(x => x[0] === d.aufgabe) },
     { t: "wahl", k: "layout", l: "Gestaltung", o: [["frage", "Infos und Frage getrennt"], ["liste", "Infos als Liste, Frage getrennt"], ["fliess", "Alles als ein Text"]] },
     { t: "wahl", k: "gliederung", l: "Zeilen", o: [["satz", "Jeder Satz in neuer Zeile"], ["frage", "Nur die Frage in neuer Zeile"], ["fliess", "Fließtext"]] },
     { t: "text", k: "nr", l: "Eigene Nummer (leer = automatisch)" },

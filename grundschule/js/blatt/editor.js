@@ -1499,7 +1499,7 @@ function zoneOeffnen(id, zi, pt) {
   const b = doc.bs.find(x => x.id === id), f = stueckMitZone(id, zi); if (!b || !f) return;
   if (f.z.t === "lin") linPop(b, f.z.k, pt);
   else if (f.z.t === "text") textDirekt(b, f.z, zi);
-  else if (f.z.t === "feld") feldFokus(f.z.k);
+  else if (f.z.t === "feld") feldFokus(f.z.k, true);   // nur zeigen, nicht hineinschreiben – Entf löscht dann den Baustein
   else if (f.z.t === "nr") nrPop(pt);
 }
 /* Klick auf eine Aufgabennummer: Darstellung der Nummern für das ganze Blatt wählen */
@@ -1521,11 +1521,11 @@ function nrPop(pt) {
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
 }
 /* Feld in der Seitenleiste anspringen, kurz aufleuchten lassen, Textfelder gleich bearbeitbar */
-function feldFokus(key) {
+function feldFokus(key, nurZeigen) {
   if (!key) return;
-  for (const box of [$("#abEig"), $("#abBand")]) if (box && feldFokusIn(box, key)) return;
+  for (const box of [$("#abEig"), $("#abBand")]) if (box && feldFokusIn(box, key, nurZeigen)) return;
 }
-function feldFokusIn(box, key) {
+function feldFokusIn(box, key, nurZeigen) {
   const el = $(`.ab-ce[data-k="${key}"], textarea[data-k="${key}"], input[data-k="${key}"]:not([type=checkbox]), [data-katwahl="${key}"], [data-wahl][data-k="${key}"], .ab-seg[data-k="${key}"], [data-mehrliste="${key}"], .ab-lin[data-k="${key}"], input[type=checkbox][data-k="${key}"], .ab-raster [data-zelle]`, box)
     || (key === "zellen" ? $(".ab-raster [data-zelle]", box) : null);
   const f = el?.closest(".ab-f, .ab-band-anw"); if (!f) return false;
@@ -1536,7 +1536,7 @@ function feldFokusIn(box, key) {
   }
   f.classList.remove("ab-blink"); void f.offsetWidth; f.classList.add("ab-blink");
   setTimeout(() => f.classList.remove("ab-blink"), 1300);
-  if (!beruehrung() && el.matches("textarea, input[type=text], input[type=number], .ab-ce, .ab-raster input")) {
+  if (!nurZeigen && !beruehrung() && el.matches("textarea, input[type=text], input[type=number], .ab-ce, .ab-raster input")) {
     el.focus({ preventScroll: true });
     if (el.matches(".ab-ce")) { const r = document.createRange(); r.selectNodeContents(el); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); }
     else if (el.setSelectionRange && el.type !== "number") { const n = el.value.length; el.setSelectionRange(n, n); }
@@ -2436,6 +2436,8 @@ function binden() {
       }
       if (e.button === 0) mehrAus();
       ziehStart(e, { id, klick: () => {
+        // Klick aufs Blatt: Eingabefelder der Seitenleiste verlassen, damit Entf den Baustein löscht
+        if (document.activeElement?.closest?.("#abEig, #abBand")) document.activeElement.blur();
         // Treffer bestimmen, bevor sich durch die Auswahl das Layout verschiebt
         const z = zi >= 0 ? stueckMitZone(id, zi)?.z : null;
         const tr = z && z.t !== "feld" ? null : textBei(id, pt.x, pt.y);
