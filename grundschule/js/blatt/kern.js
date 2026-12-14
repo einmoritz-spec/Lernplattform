@@ -701,7 +701,12 @@ const KAT = [
   ["text", "Text und Gestaltung"], ["schreiben", "Schreiben"], ["mathe", "Mathematik"], ["deutsch", "Deutsch"], ["sache", "Sachunterricht"],
   ["quiz", "Rätsel und Quiz"], ["bewertung", "Bewertung und Checklisten"], ["material", "Materialblätter (Praxis Grundschule)"], ["portal", "Aus dem Portal"],
 ];
-function baustein(typ, def) { if (def.eigen) def = mitEigenen(def); B[typ] = { typ, ...def }; }
+function baustein(typ, def) {
+  if (def.eigen) def = mitEigenen(def);
+  // Bausteine mit Aufgabenstellung (anw in den Startwerten) zeigen sie auch an – sonst fehlt sie auf dem Blatt
+  if (def.anw === undefined && def.neu) { try { if (def.neu().anw !== undefined) def = { ...def, anw: "" }; } catch { } }
+  B[typ] = { typ, ...def };
+}
 /* Eigene Einträge: Jeder Baustein kann mit def.eigen die Option „Eigene Einträge“ bekommen.
    eigen: { felder: [{ k, l, z, modi?, beispiel, platzhalter? }], apply(d) → Liste nicht erkannter Zeilen, hinweis?, ohne?: ["n"], mischt?: bool, modusK?: "modus" }
    Die Eingabefelder erscheinen direkt unter der Aufgabe; Zufalls-Einstellungen (Anzahl …) verschwinden, solange eigene Einträge an sind. */
