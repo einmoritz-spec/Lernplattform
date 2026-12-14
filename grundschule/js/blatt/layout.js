@@ -231,7 +231,7 @@ function rendereInnen(b, c, nr) {
     const feld = haupt && body.h ? { t: "feld", k: haupt, x: 0, y: 0, w: c.w, h: body.h } : null;
     if (a) {
       const off = a.h + (body.h ? 2 : 0);
-      r = { autoSk: body.autoSk, eng, kopfSvg: a.svg, bodySvg: body.svg, h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off, zieh: body.zieh,
+      r = { autoSk: body.autoSk, eng, kopfSvg: a.svg, bodySvg: body.svg, h: off + body.h, svg: a.svg + `<g transform="translate(0 ${r2(off)})">${body.svg}</g>`, br: (body.br || []).map(y => y + off), kopfH: off, zieh: body.zieh, kante: body.kante,
         zonen: [a.zone, ...(a.nrZone ? [a.nrZone] : []), ...(feld ? [{ ...feld, y: off }] : []), ...(body.zonen || []).map(z => ({ ...z, y: z.y + off }))] };
     } else r = { ...body, eng, br: body.br || [], kopfH: 0, zonen: [...(feld ? [feld] : []), ...(body.zonen || [])] };
     r.tx = tx;
@@ -371,7 +371,8 @@ function seiteSvg(L0, p, doc, o = {}) {
     if (st.off === 0 && st.h >= st.ganz - .01) svg += `<g transform="translate(${r2(st.x)} ${r2(st.y)})">${st.r.svg}</g>`;
     else {
       const id = `c${p.nr}_${i}_${o.id || ""}`;
-      const y0 = st.off > 0 ? st.y + .3 : st.y - .4, y1 = st.y + st.h + .4;
+      /* Ausschneide-Karten (r.kante): Schnittlinie an der Umbruchkante auch oben auf der neuen Seite zeichnen */
+      const y0 = st.off > 0 && !st.r.kante ? st.y + .3 : st.y - .4, y1 = st.y + st.h + .4;
       defs += `<clipPath id="${id}"><rect x="${r2(st.x - 3)}" y="${r2(y0)}" width="${r2(st.w + 6)}" height="${r2(y1 - y0)}"/></clipPath>`;
       svg += `<g clip-path="url(#${id})"><g transform="translate(${r2(st.x)} ${r2(st.y - st.off)})">${st.r.svg}</g></g>`;
     }

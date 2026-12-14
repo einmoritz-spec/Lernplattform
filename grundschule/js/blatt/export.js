@@ -347,7 +347,8 @@ AB.exportWord = async (doc, art) => {
             let off = 0;
             while (off < r.h - .5) {
               const bis = [...r.br].reverse().find(p => p > off + 10 && p - off <= max) ?? Math.min(r.h, off + max);
-              out.push(await W.bildMitText(`<defs><clipPath id="k"><rect x="-2" y="0" width="${w + 4}" height="${bis - off + .4}"/></clipPath></defs><g clip-path="url(#k)"><g transform="translate(0 ${-off})">${grafik}</g></g>`, w, bis - off + .4, texte, off));
+              const ob = off > 0 && r.kante ? .4 : 0; /* Ausschneide-Karten: obere Schnittlinie mitnehmen */
+              out.push(await W.bildMitText(`<defs><clipPath id="k"><rect x="-2" y="0" width="${w + 4}" height="${bis - off + .4 + ob}"/></clipPath></defs><g clip-path="url(#k)"><g transform="translate(0 ${ob - off})">${grafik}</g></g>`, w, bis - off + .4 + ob, texte, off - ob));
               off = bis;
             }
           }

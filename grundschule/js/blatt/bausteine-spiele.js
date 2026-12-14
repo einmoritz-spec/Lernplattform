@@ -189,7 +189,7 @@ baustein("memory", {
       const m = Math.min(sp, paare.length - bl * sp), R = kartenRaster(2 * m, m, k, k, x0);
       svg += `<g transform="translate(0 ${r2(bl * 2 * k)})">${R.svg}</g>`;
     }
-    return { h: bloecke * 2 * k, svg, br: Array.from({ length: bloecke }, (_, z) => (z + 1) * 2 * k) };
+    return { h: bloecke * 2 * k, svg, kante: true, br: Array.from({ length: bloecke }, (_, z) => (z + 1) * 2 * k) };
   },
 });
 
@@ -224,7 +224,7 @@ baustein("domino", {
       if (c.loes) svg += rotNr(x + kw - 1.5, y + 4, ka.i + 1, c);
     });
     const R = kartenRaster(reihe.length, sp, kw, kh, x0);
-    return { h: R.zeilen * kh, svg: svg + R.svg, br: Array.from({ length: R.zeilen }, (_, z) => (z + 1) * kh) };
+    return { h: R.zeilen * kh, svg: svg + R.svg, kante: true, br: Array.from({ length: R.zeilen }, (_, z) => (z + 1) * kh) };
   },
 });
 })();
