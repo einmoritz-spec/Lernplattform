@@ -508,7 +508,18 @@ function auswahlFelder() {
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
   // mehrere Teile (Häuser, Quadrate, Mauern …): Teilaufgaben a), b), c) einschaltbar
-  if (teileMoeglich(b)) hinten.push({ t: "an", k: "teile", l: "Teilaufgaben a), b), c)" });
+  if (teileMoeglich(b)) {
+    hinten.push({ t: "an", k: "teile", l: "Teilaufgaben a), b), c)" });
+    // gibt es mehrere Reihen bzw. Spalten, lässt sich auch je Reihe oder je Spalte zählen
+    // Probe-Rendern mit dem aktuellen Stand (das Blatt wird erst nach dem Panel neu gezeichnet)
+    const st = b.teile && L?.seiten.flatMap(p => p.stuecke).find(x => x.b.id === b.id);
+    let sv = ""; if (st) try { const { tx, ...rest } = b; sv = AB.rendere({ ...rest, id: "teiltest2" }, AB.ctxBaustein(AB.ctxBasis(doc), b, st.w), 1).svg; } catch { }
+    const m = sv.match(/data-teile-r="(\d+)" data-teile-s="(\d+)"/);
+    if (m) {
+      const o = [["teil", "Jedes Teil"], ...(+m[1] > 1 ? [["reihe", "Jede Reihe"]] : []), ...(+m[2] > 1 ? [["spalte", "Jede Spalte"]] : [])];
+      if (o.length > 1) hinten.push({ t: "wahl", k: "teileArt", l: "Buchstaben für", o, std: b.typ === "paeckchen" ? "spalte" : "teil" });
+    }
+  }
   // Bausteine mit Schreiblinien, aber ohne eigenes Lineatur-Feld: Feld ergänzen
   if (!def.f.some(f => f.t === "lin") && L?.seiten.some(p => p.stuecke.some(st => st.b.id === b.id && st.r.svg?.includes(`data-lin="${b.id}"`)))) hinten.unshift({ t: "lin", k: "lin", l: "Lineatur" });
   return { d: b, istB: true, titel: def.name, def, alle: [...vorne, ...def.f.filter(f => !f.t || f.t !== "suche" || app.aufgabenListe), ...hinten] };
@@ -516,9 +527,9 @@ function auswahlFelder() {
 /* Teilaufgaben a), b), c) nur anbieten, wenn der Baustein mehrere Teile hat und die Buchstaben sauber daneben passen */
 const teileCache = new Map();
 function teileMoeglich(b) {
-  const st = L?.seiten.flatMap(p => p.stuecke).find(x => x.b.id === b.id); if (!st || !st.r.svg?.includes('data-item="1"')) return false;
+  const st = L?.seiten.flatMap(p => p.stuecke).find(x => x.b.id === b.id); if (!st) return false;
   const { tx, id, ...rest } = b, key = JSON.stringify(rest) + "|" + st.w;
-  if (!teileCache.has(key)) { let ja = false; try { const r = AB.rendere({ ...rest, id: "teiltest", teile: true }, AB.ctxBaustein(AB.ctxBasis(doc), b, st.w), 1); ja = !r.svg.includes("data-teile-nein"); } catch { } teileCache.set(key, ja); if (teileCache.size > 200) teileCache.clear(); }
+  if (!teileCache.has(key)) { let ja = false; try { const r = AB.rendere({ ...rest, id: "teiltest", teile: true }, AB.ctxBaustein(AB.ctxBasis(doc), b, st.w), 1); ja = /data-teil="1"|data-item="1"/.test(r.svg) && !r.svg.includes("data-teile-nein"); } catch { } teileCache.set(key, ja); if (teileCache.size > 200) teileCache.clear(); }
   return teileCache.get(key);
 }
 /* Gibt es eine Lösung, die als Beispiel dienen kann? (Lösungsfassung zeichnet etwas in Lösungsfarbe) */
@@ -1040,7 +1051,7 @@ function baueBib() {
 /* ---------- Seiten zeichnen ---------- */
 function zeichne() {
   if (!doc || !$("#abSeiten")) return;
-  L = layout(doc, { loes: zeigeLoes });
+  L = layout(doc, { loes: zeigeLoes, editor: true });
   k = kBerechnen();
   PLAETZE = plaetzeFinden();
   if (platzZiel && !PLAETZE.some(q => q.index === platzZiel.index && q.seite === platzZiel.seite && q.neben === platzZiel.neben)) platzZiel = null;

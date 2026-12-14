@@ -169,7 +169,7 @@ function skaliert(b, c, fn) {
 function rendere(b, c, nr) {
   if (b.bsp && B[b.typ]?.beispiel) c = { ...c, beispiel: true };
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
-  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA);
+  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA);
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
   if (def?.nummer) c = { ...c, nr: nr || 0 };
@@ -243,7 +243,7 @@ function layout(doc, o = {}) {
   // Hoch- oder Querformat je Abschnitt: ein Seitenumbruch kann das Format der folgenden Seiten festlegen
   const geo = fmt => { const { W, H } = masse({ format: fmt }); return { fmt, W, H, cw: W - 2 * m - (heftOben ? 0 : heft), unten: H - m - (s.seitenzahl ? 4 : 0) - (heftOben ? heft : 0) }; };
   const G0 = geo(s.format === "quer" ? "quer" : "hoch"), { W, H, cw, unten } = G0;
-  const c0 = ctxBasis(doc, o.loes);
+  const c0 = { ...ctxBasis(doc, o.loes), editor: !!o.editor };
   const k = kopf(doc, cw);
   // Zeilen bilden
   const zeilen = []; let zeile = null, summe = 0, nr = 0, G = G0;

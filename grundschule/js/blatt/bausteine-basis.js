@@ -24,15 +24,17 @@ baustein("ueberschrift", {
 const GR = { klein: .85, normal: 1, gross: 1.2, riesig: 1.5 };
 baustein("text", {
   name: "Text", kat: "text", ic: "M5 6h14M5 10h14M5 14h14M5 18h9",
-  neu: () => ({ text: "Hier steht dein Text. **Fett**, *kursiv*, __unterstrichen__ oder ==markiert==.", align: "links", gr: "normal", zeilenNr: false }),
+  neu: () => ({ text: "", align: "links", gr: "normal", zeilenNr: false }),
   anw: "",
   f: [{ t: "lang", k: "text", l: "Text", rich: true, zeilen: 7 }, AUSRICHT, { t: "wahl", k: "gr", l: "Schriftgröße", o: [["klein", "Klein"], ["normal", "Normal"], ["gross", "Groß"], ["riesig", "Sehr groß"]] }, { t: "an", k: "zeilenNr", l: "Zeilennummern" }],
   render(d, c) {
     const nr = d.zeilenNr ? 7 : 0;
-    const s = satz(d.text || "", { w: c.w - nr, size: c.size * (GR[d.gr] || 1), fam: c.fam, lh: c.lh, align: d.align, x0: nr });
+    // Zeilenabstand wie bei der Aufgabenstellung; leer: im Editor ein grauer Platzhalter zum Hineinklicken, im Ausdruck nichts
+    const lh = 1.3, leer = !String(d.text || "").trim();
+    const s = satz(leer ? (c.editor ? "Text eingeben …" : "") : d.text, { w: c.w - nr, size: c.size * (GR[d.gr] || 1), fam: c.fam, lh, align: d.align, x0: nr, ...(leer ? { farbe: "#a7b0ba", ohneTx: true } : {}) });
     let svg = s.svg;
     if (nr) s.zeilen.forEach((z, i) => { if ((i + 1) % 5 === 0) svg += txt(0, z.grund, String(i + 1), { fam: "Andika", size: c.size * .6, farbe: FARBE.grau }); });
-    return { h: s.h, svg, br: s.zeilen.map(z => z.y1), zonen: [{ t: "text", k: "text", x: nr, y: 0, w: c.w - nr, h: Math.max(s.h, c.size * PT * c.lh), size: c.size * (GR[d.gr] || 1), lh: c.lh, align: d.align }] };
+    return { h: s.h, svg, br: s.zeilen.map(z => z.y1), zonen: [{ t: "text", k: "text", x: nr, y: 0, w: c.w - nr, h: Math.max(s.h, c.size * PT * lh), size: c.size * (GR[d.gr] || 1), lh, align: d.align }] };
   },
   word: (d, c, W) => W.text(d.text, { size: c.size * (GR[d.gr] || 1), align: d.align }),
 });
