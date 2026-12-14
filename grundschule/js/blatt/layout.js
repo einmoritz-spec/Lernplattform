@@ -24,7 +24,7 @@ function kopf(doc, w) {
   const s = doc.s, k = s.kopf || {}, c = ctxBasis(doc), fam = c.fam;
   /* Anteile: Name braucht am meisten Platz (Vor- und Nachname in Kinderschrift), Datum mittel, Klasse und Nr. schmal */
   const felder = [["name", "Name", 56], ["klasse", "Klasse", 13], ["datum", "Datum", 27], ["nr", "Nr.", 9]].filter(f => k[f[0]]);
-  if (!s.titel && !felder.length) return { h: 0, svg: "" };
+  if (s.kopfAn === false || (!s.titel && !felder.length)) return { h: 0, svg: "" };
   /* Schreibraum über der Linie: Kinder schreiben groß – Klasse 1/2 etwa 10 mm, sonst 8 mm */
   const kl = +s.klasse || 0, schreib = kl && kl <= 2 ? 10 : 8;
   const fs = Math.min(11.5, Math.max(9.5, c.size * .72)), fo = { fam, size: fs, farbe: "#46515c" }, abst = 7;

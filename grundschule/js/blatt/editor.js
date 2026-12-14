@@ -493,6 +493,7 @@ function auswahlFelder() {
     return { d: f, istB: true, titel: "Freies Bild", frei: true, alle: [{ t: "bild", k: "src" }, { t: "zahl", k: "w", l: "Breite (mm)", min: 10, max: 280 }, { t: "an", k: "rahmen", l: "Rahmen" }, { t: "knopf", a: "freiZurueck", l: "In den Textfluss setzen" }] };
   }
   if (wahl === "#kopf") return { d: doc.s, istB: false, titel: "Kopf", kopf: true, alle: [
+    { t: "an", k: "kopfAn", l: "Kopf anzeigen", standard: true },
     { t: "text", k: "titel", l: "Überschrift" },
     { t: "mehr", k: "kopf", l: "Felder", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] },
     { t: "an", k: "kopfLinie", l: "Trennlinie", standard: true },
@@ -735,7 +736,7 @@ function bandAktion(a, el) {
     const F = (l, p) => felder(l, s, "s", p);
     return `<div class="ab-felder ab-blattpop-in">
       <section><h5>Format</h5><div class="ab-kacheln">${[["hoch", IC.hochf, "Hochformat"], ["quer", IC.querf, "Querformat"]].map(([v, ic, n]) => `<button data-format="${v}" class="${(s.format || "hoch") === v ? "an" : ""}">${ic}<span>${n}</span></button>`).join("")}</div></section>
-      <section><h5>Kopf</h5>${F([{ t: "text", k: "titel", l: "Überschrift", platzhalter: "Überschrift" }, { t: "mehr", k: "kopf", o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] }, { t: "an", k: "kopfLinie", l: "Trennlinie unter dem Kopf", standard: true }], "pbk")}</section>
+      <section><h5>Kopf</h5>${F([{ t: "an", k: "kopfAn", l: "Kopf anzeigen", standard: true }, { t: "text", k: "titel", l: "Überschrift", platzhalter: "Überschrift", wenn: s => s.kopfAn !== false }, { t: "mehr", k: "kopf", wenn: s => s.kopfAn !== false, o: [["name", "Name"], ["datum", "Datum"], ["klasse", "Klasse"], ["nr", "Nr."]] }, { t: "an", k: "kopfLinie", l: "Trennlinie unter dem Kopf", standard: true, wenn: s => s.kopfAn !== false }], "pbk")}</section>
       <section><h5>Seite</h5>${F([{ t: "zahl", k: "rand", l: "Seitenrand (mm)", min: 6, max: 30, std: 14 }, { t: "an", k: "nummern", l: "Aufgaben nummerieren", standard: true }], "pbs")}
         <div class="ab-f"><label>Seitenzahlen</label><div class="ab-seg" data-sz>${[["", "Aus"], ["l", "Links"], ["m", "Mitte"], ["r", "Rechts"]].map(([v, n]) => `<button data-v="${v}" class="${(v ? s.seitenzahl && (s.szPos || "m") === v : !s.seitenzahl) ? "an" : ""}">${n}</button>`).join("")}</div></div></section>
       <section><h5>Abheften</h5>${F([{ t: "an", k: "loch", l: "Lochrand" }, ...(s.loch ? [{ t: "wahl", k: "lochSeite", l: "Lochung", o: [["links", "Links"], ["oben", "Oben"]], std: "links" }, { t: "zahl", k: "heft", l: "Breite (mm)", min: 18, max: 40, std: 25 }, { t: "an", k: "duplex", l: "Beidseitig drucken" }] : [])], "pbh")}</section></div>`;
@@ -2144,7 +2145,7 @@ function bindeFelder(box, d, istBaustein) {
     }
     else if (a === "linAbst") { const r = bt.getBoundingClientRect(); linPop(d, bt.dataset.k || "lin", { x: r.left + r.width / 2, y: r.bottom }); }
     else if (a === "linStandard") { merken(); for (const x of ["ob", "mi", "un", "ab"]) delete doc.s["lm" + (doc.s.lin || "2") + x]; geaendert(true); }
-    else if (def?.aktion?.[a]) { merken(); def.aktion[a](d); geaendert(true); }
+    else if (def?.aktion?.[a]) { merken(); def.aktion[a](d, bt.dataset); def.gen && a.startsWith("fig") && def.gen(d); geaendert(true); }
   }
   $$(".ab-zuklapp, .ab-aufklapp", box).forEach(bt => bt.onclick = () => eigUmschalten());
 }
@@ -2414,7 +2415,7 @@ function binden() {
     if (ecke) { eckeZiehen(e, ecke.closest(".ab-bs").dataset.id, ecke.dataset.ecke); return; }
     const rand = e.target.closest(".ab-rand");
     if (rand) { randZiehen(e, rand.closest(".ab-bs").dataset.id, rand.dataset.rand); return; }
-    if (e.target.closest(".ab-kopfwahl")) { if (!e.target.closest(".ab-bs-wz")) { if (wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } setTimeout(() => feldFokus("titel")); } return; }
+    if (e.target.closest(".ab-kopfwahl")) { if (!e.target.closest(".ab-bs-wz")) { if (wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } if (document.activeElement?.closest?.("#abEig, #abBand")) document.activeElement.blur(); setTimeout(() => feldFokus("titel", true)); } return; }
     const lg = e.target.closest(".ab-lgriff");
     if (lg) { linGriffZiehen(e, lg); return; }
     const unten = e.target.closest(".ab-unten, .ab-oben");
@@ -2480,7 +2481,7 @@ function kopfAktion(a, schritt = 1) {
   merken(a !== "linie");
   const s = doc.s;
   if (a === "linie") s.kopfLinie = s.kopfLinie === false;
-  else if (a === "weg") s.kopfLinie = false;
+  else if (a === "weg") { s.kopfAn = false; wahl = null; meldung("Kopf ausgeblendet – unter Blatt → Kopf wieder einschalten"); }
   else s.kopfAbstand = Math.max(0, Math.min(60, (+s.kopfAbstand || 0) + (a === "runter" ? schritt : -schritt)));
   geaendert(true);
 }

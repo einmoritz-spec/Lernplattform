@@ -117,16 +117,16 @@ baustein("textaufgabe", {
     // Kopf (Infos, Frage) für eine Bildgröße setzen; Text fließt um das Bild: daneben schmaler, darunter volle Breite
     const kopf = (bw, bh) => {
       const umfluss = bw ? { h: bh + 1, w: c.w - tx0 - bw - 5 } : null;
-      let svg = "", yy = 0;
+      let svg = "", yy = 0, frageNeben = false;
       if (info) { const s = knapp(sz => satz(infoT, { w: tw, umfluss, size: sz, fam, align: "links", x0: tx0, y0: 0 }), size); svg += s.svg; yy = s.h + (frage ? 2.5 : 0); }
       if (frage) {
         // Frage hervorgehoben: heller Kasten, fett
-        const pad = 1.6, neben = bw && yy < bh - .5, wq = (neben ? c.w - bw - 5 : c.w) - tx0;
+        const pad = 1.6, neben = bw && yy < bh - .5; frageNeben = !!neben; const wq = (neben ? c.w - bw - 5 : c.w) - tx0;
         const f = knapp(sz => satz([{ t: frage, b: true }], { w: wq - 2 * pad, size: sz, fam, align: "links", x0: tx0 + pad, y0: yy + pad }), size);
         const hq = f.h + 2 * pad;
         svg += S.rect(tx0 - pad, yy, wq + 2 * pad, hq, { fill: "#eef3f9", farbe: "none", rx: 2 }) + f.svg; yy += hq;
       }
-      return { svg, yText: yy };
+      return { svg, yText: yy, frageNeben };
     };
     // Bildgröße je Aufgabe: möglichst groß, solange der Aufgabenkopf dadurch kaum höher wird
     let bw = 0, bh = 0;
@@ -134,8 +134,8 @@ baustein("textaufgabe", {
       const r = T[8] || .75, maxW = Math.min(c.w * .34, 62, 48 / r), minW = Math.min(24, maxW);
       // alle Größen durchprobieren: kleinste Gesamthöhe zählt, das größte Bild, das höchstens 3 mm mehr Höhe kostet, gewinnt
       const kand = [];
-      for (let w = maxW; w >= minW - .01; w -= 2) { const h = w * r, k = AB.txPause ? AB.txPause(() => kopf(w, h)) : kopf(w, h); kand.push({ w, h, ges: Math.max(k.yText, h) }); }
-      const minG = Math.min(...kand.map(k => k.ges)), best = kand.find(k => k.ges <= minG + 3);
+      for (let w = maxW; w >= minW - .01; w -= 2) { const h = w * r, k = AB.txPause ? AB.txPause(() => kopf(w, h)) : kopf(w, h); kand.push({ w, h, ges: Math.max(k.yText, h), neben: k.frageNeben }); }
+      const minG = Math.min(...kand.map(k => k.ges)), best = kand.find(k => k.ges <= minG + 3 && !k.neben) || kand.find(k => k.ges <= minG + 3);   // Frage-Kasten möglichst über die volle Breite unter dem Bild
       bw = best.w; bh = best.h;
     }
     const kk = kopf(bw, bh);
