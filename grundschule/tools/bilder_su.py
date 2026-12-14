@@ -341,3 +341,8 @@ B["obst-gemuese"] = svg(ell(120, 128, 96, 14, C["grauh"]) + apfel(70, 96, 26, C[
                         path("M180 52 q2 -8 8 -10", "none", C["braun"], 2.5) + blatt(186, 48, 18, 6, -20, C["gruen"], False))
 B["saison-region"] = svg(kalender(40, 30) + apfel(178, 104, 24, C["gruen"]) + circ(196, 36, 16, C["gelb"], C["gelbd"], 2) +
                          "".join(line(196 + 24 * math.cos(a), 36 + 24 * math.sin(a), 196 + 30 * math.cos(a), 36 + 30 * math.sin(a), C["gelbd"], 2.5) for a in [i * math.pi / 4 for i in range(8)]))
+B["getreide-brot"] = svg(ell(110, 134, 96, 12, C["grauh"]) + path("M30 130 q-8 -56 52 -66 q54 -6 66 40 q6 26 -8 26z", "#d9a066", INK, 2.5) +
+                         path("M54 96 q12 -10 24 0 M70 112 q12 -10 24 0 M92 90 q12 -10 24 0", "none", "#a8723f", 2.5) +
+                         "".join(g("".join(g(path("M0 0 q-8 -10 0 -20 q8 10 0 20z", C["gelb"], INK, 1.8), f"translate({(-6 if i % 2 else 6)} {-i * 13}) rotate({-28 if i % 2 else 28})") for i in range(6)) +
+                                   path("M0 18 V-70", "none", C["gelbd"], 3) + path("M0 -70 l-5 -16 M0 -70 l5 -16 M0 -70 v-18", "none", C["gelbd"], 1.5), f"translate({x} 110) rotate({r})")
+                                 for x, r in ((178, -8), (204, 10))))
