@@ -138,6 +138,12 @@ function neuerBaustein(typ) {
   return b;
 }
 /* eigene Bausteine: gespeicherte Kopie mit neuer Kennung einsetzen */
+/* Kategorie auf-/zuklappen; beim Zuklappen schließen sich auch alle Unterkategorien */
+function katKlapp(kat, merke) {
+  const auf = kat.classList.toggle("offen");
+  if (!auf) $$(".ab-kat.offen", kat).forEach(u => { u.classList.remove("offen"); if (merke) merke.delete(u.dataset.kat); });
+  if (merke) auf ? merke.add(kat.dataset.kat) : merke.delete(kat.dataset.kat);
+}
 function bibKatSync() { $$("#abBib .ab-kat").forEach(k => k.classList.toggle("offen", bibOffen.has(k.dataset.kat))); const s = $("#abBibSuche"); if (s?.value) { s.value = ""; s.oninput?.({ target: s }); } $("#abBib .ab-bib-liste")?.scrollTo(0, 0); }
 function ausInfo(info) {
   // zuletzt genutzte Kategorie beim nächsten Öffnen aufgeklappt lassen, alle anderen zu
@@ -171,7 +177,25 @@ function kopfFuerBogen(b) {
 /* Maße einer einzelnen Seite (Hoch- oder Querformat je Abschnitt) */
 function L0Seiten() { return L.seiten; }
 /* Hoch-/Querformat einer einzelnen Seite (bzw. ihres Abschnitts bis zum nächsten Seitenumbruch) umschalten */
-const formatKnopf = p => geteilt ? "" : `<button class="ab-fmt" data-fmtseite="${p.nr}" data-tip="${p.fmt === "quer" ? "Hochformat" : "Querformat"}">${p.fmt === "quer" ? IC.hochf : IC.querf}</button>`;
+const formatKnopf = p => geteilt ? "" : `<button class="ab-fmt" data-fmtseite="${p.nr}" data-tip="${p.fmt === "quer" ? "Hochformat" : "Querformat"}">${p.fmt === "quer" ? IC.hochf : IC.querf}</button>`
+  + (L.seiten.length > 1 ? `<button class="ab-fmt ab-seite-weg" data-seiteweg="${p.nr}" data-tip="Seite löschen">${IC.muell}</button>` : "");
+/* ganze Seite löschen: Bausteine, die auf dieser Seite beginnen, freie Elemente der Seite und ein Seitenumbruch */
+function seiteLoeschen(nr) {
+  const p = L.seiten[nr]; if (!p || L.seiten.length < 2) return;
+  const frueher = new Set(L.seiten.slice(0, nr).flatMap(q => q.stuecke.map(st => st.b.id)));
+  const weg = new Set(), fest = [];
+  for (const st of p.stuecke) { if (st.umbruch || frueher.has(st.b.id)) continue; if (st.b.fest) fest.push(st.b.id); else weg.add(st.b.id); }
+  const umEnde = p.stuecke.find(st => st.umbruch), umStart = p.sek && B[doc.bs.find(b => b.id === p.sek)?.typ]?.umbruch ? p.sek : null;
+  if (umEnde) weg.add(umEnde.b.id); else if (umStart) weg.add(umStart);
+  const freiWeg = (doc.frei || []).filter(f => (f.seite || 0) === nr);
+  if (!weg.size && !freiWeg.length) { if (fest.length) meldung("Gesperrte Bausteine – zum Löschen erst entsperren"); return; }
+  merken();
+  doc.bs = doc.bs.filter(b => !weg.has(b.id));
+  if (doc.frei) doc.frei = doc.frei.filter(f => (f.seite || 0) !== nr).map(f => (f.seite || 0) > nr ? { ...f, seite: f.seite - 1 } : f);
+  if (weg.has(wahl)) wahl = null;
+  geaendert(true); zeigeEig();
+  meldung(fest.length ? `Seite gelöscht · ${fest.length} gesperrt${fest.length === 1 ? "er Baustein bleibt" : "e Bausteine bleiben"}` : "Seite gelöscht – Strg+Z macht es rückgängig");
+}
 function seiteFormat(nr) {
   const p = L.seiten[nr]; if (!p) return;
   const alt = p.fmt || "hoch", neu = alt === "quer" ? "hoch" : "quer";
@@ -275,7 +299,7 @@ function platzPicker() {
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
   pop.onclick = e => {
     if (e.target.closest('[data-pp="zu"]')) return zu(true);
-    const kk = e.target.closest(".ab-kat-kopf"); if (kk) { kk.closest(".ab-kat").classList.toggle("offen"); return; }
+    const kk = e.target.closest(".ab-kat-kopf"); if (kk) { katKlapp(kk.closest(".ab-kat")); return; }
     const el = e.target.closest(".ab-bib-el"); if (!el) return;
     if (el.dataset.sympop) { zu(false); symbolWahl(null); return; }
     zu(false); einfuegen(ausInfo({ neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, vor: el.dataset.vor }));
@@ -308,11 +332,15 @@ function anPlatzAnpassen(b, pz) {
 const idx = id => doc.bs.findIndex(b => b.id === id);
 function verschiebe(id, d) { const i = idx(id), j = i + d; if (i < 0 || j < 0 || j >= doc.bs.length) return; merken(); [doc.bs[i], doc.bs[j]] = [doc.bs[j], doc.bs[i]]; geaendert(false); }
 function entferneMehr() {
-  if (!mehr?.bs.size) return; merken();
-  doc.bs = doc.bs.filter(b => !mehr.bs.has(b.id)); if (mehr.bs.has(wahl)) wahl = null; mehr = null; textZiel = null; geaendert(true); zeigeEig();
+  if (!mehr?.bs.size) return;
+  const fest = doc.bs.filter(b => mehr.bs.has(b.id) && b.fest).length;
+  if (fest === mehr.bs.size) { meldung(fest === 1 ? "Gesperrt – zum Löschen erst entsperren" : "Alle gesperrt – zum Löschen erst entsperren"); return; }
+  merken();
+  if (fest) meldung(`${fest} gesperrte${fest === 1 ? "r Baustein bleibt" : " Bausteine bleiben"}`);
+  doc.bs = doc.bs.filter(b => !mehr.bs.has(b.id) || b.fest); if (mehr.bs.has(wahl)) wahl = null; mehr = null; textZiel = null; geaendert(true); zeigeEig();
 }
 function dupliziere(id) { const i = idx(id); if (i < 0) return; const b = JSON.parse(JSON.stringify(doc.bs[i])); b.id = uid(); delete b.ref; einfuegen(b, i + 1); }
-function entferne(id) { const i = idx(id); if (i < 0) return; merken(); doc.bs.splice(i, 1); wahl = doc.bs[Math.min(i, doc.bs.length - 1)]?.id || null; geaendert(true); }
+function entferne(id) { const i = idx(id); if (i < 0) return; if (doc.bs[i].fest) { meldung("Gesperrt – zum Löschen erst entsperren"); return; } merken(); doc.bs.splice(i, 1); wahl = doc.bs[Math.min(i, doc.bs.length - 1)]?.id || null; geaendert(true); }
 
 /* ---------- Grundgerüst ---------- */
 async function zeige(a, teil) {
@@ -684,7 +712,7 @@ function panelZeigen() {
         (abw.length ? `<div class="ab-abw">${abw.map(([k, t, alle]) => `<div class="ab-abw-z"><span>${esc(t)}</span><button class="ab-ik klein" data-p="abw:zurueck:${k}" data-tip="Wieder wie das Blatt">${IC.leeren}</button>${alle ? `<button class="ab-abw-alle" data-p="abw:alle:${k}" data-tip="Für das ganze Blatt übernehmen">Fürs Blatt</button>` : ""}</div>`).join("")}</div>` : "")
         + felder(darst, d, "b", "bd"))
       + `</div>`
-      + `<div class="ab-eig-fuss">${hatW ? `<button class="knopf ab-fuss-haupt" data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}Neu würfeln</button><button class="ab-ik ${d.fest ? "an" : ""}" data-p="fest" data-tip="${d.fest ? "Gesperrt – bleibt beim Alles-neu-Würfeln" : "Sperren – bleibt beim Alles-neu-Würfeln"}">${d.fest ? IC.schloss : IC.schlossAuf}</button>` : "<span></span>"}<button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button class="ab-ik" data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button></div>`;
+      + `<div class="ab-eig-fuss">${hatW ? `<button class="knopf ab-fuss-haupt" data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}Neu würfeln</button>` : "<span></span>"}<button class="ab-ik ${d.fest ? "an" : ""}" data-p="fest" data-tip="${d.fest ? "Gesperrt – nicht löschbar, bleibt beim Neu-Würfeln" : "Sperren – nicht löschbar, bleibt beim Neu-Würfeln"}">${d.fest ? IC.schloss : IC.schlossAuf}</button><button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button class="ab-ik ${d.fest ? "aus" : ""}" data-a="weg" data-tip="${d.fest ? "Gesperrt" : "Löschen (Entf)"}">${IC.muell}</button></div>`;
   }
   const scroll = $(".ab-eig-inhalt", box)?.scrollTop || 0, gleich = box.dataset.fuer === (wahlFrei || wahl);
   box.innerHTML = h; box.dataset.fuer = wahlFrei || wahl || "";
@@ -1049,7 +1077,7 @@ function baueBib() {
   bib.onclick = e => {
     if (Date.now() - geistKlick < 600) return; // nachlaufender Klick nach dem Einfügen per Finger
     const kk = e.target.closest(".ab-kat-kopf");
-    if (kk) { const kat = kk.closest(".ab-kat"); kat.classList.toggle("offen"); kat.classList.contains("offen") ? bibOffen.add(kat.dataset.kat) : bibOffen.delete(kat.dataset.kat); return; }
+    if (kk) { katKlapp(kk.closest(".ab-kat"), bibOffen); return; }
     if (e.target.closest(".ab-zuklapp, .ab-aufklapp")) bibUmschalten();
     const w = e.target.closest("[data-eigenweg]");
     if (w) { const eg = ABSpeicher.eigene().find(x => x.id === w.dataset.eigenweg); if (eg && confirm(`„${eg.name}“ aus „Meine Bausteine“ entfernen?`)) ABSpeicher.eigenesLoeschen(eg.id).then(baueBib); }
@@ -1087,7 +1115,7 @@ function zeichne() {
     ${geteilt ? "" : symGriffe(p, L)}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.sym ? "sym" : ""} ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
     </div></div>`; }).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
-  $$(".ab-fmt", box).forEach(b => { b.onpointerdown = e => e.stopPropagation(); b.onclick = e => { e.stopPropagation(); seiteFormat(+b.dataset.fmtseite); }; });
+  $$(".ab-fmt", box).forEach(b => { b.onpointerdown = e => e.stopPropagation(); b.onclick = e => { e.stopPropagation(); if (b.dataset.seiteweg != null) seiteLoeschen(+b.dataset.seiteweg); else seiteFormat(+b.dataset.fmtseite); }; });
   inlinePos(); elPos(); mehrMarken(); a4Knopf(); linGriffe(); bibZiel();
   fmtZustand();
 }
@@ -1793,11 +1821,25 @@ function textDirekt(b, z, zi) {
     $$(`#abEig [data-k="${z.k}"], #abBand [data-k="${z.k}"]`).forEach(pf => { if (pf !== document.activeElement) { if (pf.classList.contains("ab-ce")) pf.innerHTML = zuRichHtml(b[z.k]); else pf.value = b[z.k]; } }); }, { plain: z.plain, einzeilig: z.einzeilig, fertig: true });
   ce.addEventListener("blur", () => setTimeout(() => { if (inline?.ce === ce && document.activeElement !== ce) inlineZu(); }));
   ce.focus();
-  const sel = getSelection(), r = document.createRange(); r.selectNodeContents(ce); r.collapse(false); sel.removeAllRanges(); sel.addRange(r);
+  cursorAnKlick(ce);
   richZustand();
 }
 /* ---------- Direkt bearbeiten: einzelne Wörter und Zahlen, Formatierung wie in Word ---------- */
 let textZiel = null;
+/* Cursor dorthin setzen, wo angeklickt wurde (sonst ans Ende) */
+let letzterKlick = null;
+document.addEventListener("pointerdown", e => { letzterKlick = { x: e.clientX, y: e.clientY, t: Date.now() }; }, true);
+function cursorAnKlick(ce, sonst = "ende") {
+  const sel = getSelection(), k0 = letzterKlick && Date.now() - letzterKlick.t < 1500 ? letzterKlick : null;
+  let r = null;
+  if (k0) {
+    if (document.caretRangeFromPoint) r = document.caretRangeFromPoint(k0.x, k0.y);
+    else if (document.caretPositionFromPoint) { const p = document.caretPositionFromPoint(k0.x, k0.y); if (p) { r = document.createRange(); r.setStart(p.offsetNode, p.offset); r.collapse(true); } }
+    if (r && !ce.contains(r.startContainer)) r = null;
+  }
+  if (!r) { r = document.createRange(); r.selectNodeContents(ce); if (sonst === "ende") r.collapse(false); }
+  sel.removeAllRanges(); sel.addRange(r);
+}
 const stueckVon = id => L?.seiten.flatMap(p => p.stuecke).find(s => s.b.id === id && s.r?.tx);
 /* Textelement eines Bausteins unter dem Zeiger (kleinstes, das den Punkt enthält) */
 function textBei(id, cx, cy) {
@@ -1856,7 +1898,7 @@ function gruppeDirekt(id, g, tr) {
   const ce = box.firstElementChild;
   elInline = { id, n: tr.n, info, box, ce, alt, rect: rr, gruppe: g };
   ce.focus();
-  const r = document.createRange(); r.selectNodeContents(ce); getSelection().removeAllRanges(); getSelection().addRange(r);
+  cursorAnKlick(ce);
   ce.onkeydown = e => {
     if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); elementZu(true); }
     else if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); elementZu(false); }
@@ -1880,7 +1922,7 @@ function elementDirekt(id, tr) {
   elInline = { id, n: tr.n, info, box, ce, alt: alt.trim(), rect: tr.rect };
   elPos();
   ce.focus();
-  const r = document.createRange(); r.selectNodeContents(ce); getSelection().removeAllRanges(); getSelection().addRange(r);
+  cursorAnKlick(ce);
   ce.onkeydown = e => {
     if (e.key === "Enter") { e.preventDefault(); elementZu(true); }
     else if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); elementZu(false); }
@@ -2400,7 +2442,7 @@ function themenPopup(knopf, auswahl, aenderung) {
   const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
   pop.onclick = e => {
-    const kk = e.target.closest(".ab-kat-kopf"); if (kk) { kk.parentElement.classList.toggle("offen"); return; }
+    const kk = e.target.closest(".ab-kat-kopf"); if (kk) { katKlapp(kk.parentElement); return; }
     const offen = new Set($$(".ab-kat", pop).map((k, i) => k.classList.contains("offen") ? i : -1)), q = $("input", pop).value;
     if (e.target.closest("[data-leer]")) sel = new Set();
     else { const el = e.target.closest(".ab-thema"); if (!el) return; sel.has(el.dataset.id) ? sel.delete(el.dataset.id) : sel.add(el.dataset.id); }
@@ -2427,7 +2469,7 @@ function katPopup(knopf, gruppen, aktuell, fertig, o = {}) {
   const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
   pop.onclick = e => {
-    const kk = e.target.closest(".ab-kat-kopf"); if (kk) { kk.parentElement.classList.toggle("offen"); return; }
+    const kk = e.target.closest(".ab-kat-kopf"); if (kk) { katKlapp(kk.parentElement); return; }
     const el = e.target.closest(".ab-kat-el"); if (el) { zu(); fertig(el.dataset.v); }
   };
   if (inp && !beruehrung()) inp.focus(); $(".ab-kat-el.an", pop)?.scrollIntoView({ block: "nearest" });
