@@ -1168,3 +1168,10 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-symhinweis b{font-weight:700;color:var(--tinte)}
 .ab-symhinweis span{color:var(--grau)}
 .ab-sympop{width:328px;max-width:none;padding:10px;background:#fff}
+
+/* Symbol setzen: Vorschau folgt dem Zeiger, Hinweis unten */
+.ab-symgeist{position:fixed;z-index:80;pointer-events:none;color:#16202b;opacity:.85;filter:drop-shadow(0 2px 4px rgba(20,30,45,.25))}
+.ab-symgeist svg{width:100%;height:100%;display:block}
+.ab-symgeist.aussen{opacity:.45}
+body.ab-sym-setzen .ab-seite{cursor:crosshair}
+.ab-symtipp{position:fixed;z-index:80;left:50%;bottom:22px;transform:translateX(-50%);background:#1d2733;color:#fff;font-size:13px;padding:8px 14px;border-radius:9px;box-shadow:0 6px 20px rgba(20,30,45,.25);pointer-events:none}
