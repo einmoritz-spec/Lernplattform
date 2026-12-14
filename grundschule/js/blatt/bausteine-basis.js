@@ -252,16 +252,23 @@ baustein("selbst", {
       const t = satz(d.text || "", { w: c.w, size: c.size * .95, fam: c.fam, y0: 0 });
       const zonen = [{ t: "text", k: "text", plain: true, einzeilig: true, x: 0, y: 0, w: c.w, h: Math.max(t.h, fz * 1.3), size: c.size * .95, lh: 1.45 }];
       const g = Math.max(24, fz * 4.6), sw = Math.min(c.w / 4, g * 1.6), x0 = (c.w - sw * 4) / 2, y0 = t.h + 2, boden = y0 + g, cs = c.size * .7;
-      let svg = t.svg, y = boden;
+      let svg = t.svg, y = boden, extra = 0;
       BLUME_STUFEN.forEach(([name, satzT], i) => {
         const cx = x0 + sw * i + sw / 2;
         svg += blumeStufe(i, cx, boden, g);
         // Ankreuzkreis unter der Pflanze, darunter klein der Satz
         svg += S.kreis(cx, boden + 4, 1.8, { d: .35 });
-        if (d.saetze !== false) svg += txt(cx, boden + 8 + cs * PT * .4, satzT, { fam: c.fam, size: cs, anchor: "mitte", farbe: FARBE.grau });
+        if (d.saetze !== false) {
+          const L = AB.blattSprache?.(c), u = L ? AB.uebersetze(satzT, L.code) : null;
+          if (u && L.nur) svg += AB.uebersetzungSvg(u, { x0: cx - sw / 2 + 1, y0: boden + 8 - cs * PT * .55, w: sw - 2, size: cs, farbe: FARBE.grau, code: L.code, mitte: true }).svg;
+          else {
+            svg += txt(cx, boden + 8 + cs * PT * .4, satzT, { fam: c.fam, size: cs, anchor: "mitte", farbe: FARBE.grau });
+            if (u) { const k = AB.uebersetzungSvg(u, { x0: cx - sw / 2 + 1, y0: boden + 8 + cs * PT * .75, w: sw - 2, size: cs * .85, code: L.code, mitte: true }); svg += k.svg; extra = Math.max(extra, k.h); }
+          }
+        }
         void name;
       });
-      y = boden + 6 + (d.saetze !== false ? cs * PT * 1.6 + 2 : 0);
+      y = boden + 6 + (d.saetze !== false ? cs * PT * 1.6 + 2 + extra : 0);
       return { h: y, svg, zonen };
     }
     const h = 12, cy = h / 2;

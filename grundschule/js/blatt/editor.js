@@ -812,7 +812,7 @@ function bandAktion(a, el) {
       <button class="ab-link" data-a="lhKopie">Mit Lesehilfe als neues Blatt anlegen</button></div>
       <div class="ab-spr ${sprOffen || s.sprache ? "offen" : ""}"><button class="ab-spr-kopf" data-sprauf>${IC.pfeil}<span>Sprache der Aufgabenstellungen</span><span class="ab-spr-akt">${s.sprache && AB.SP?.[s.sprache] ? AB.flagge(s.sprache) + esc(AB.SP[s.sprache].n.replace(/ \(.*\)/, "")) : "Deutsch"}</span></button>
       <div class="ab-spr-inhalt"><div class="ab-spr-liste">${[["", "Nur Deutsch", "Ohne Übersetzung"], ...AB.SPRACHEN.map(([c2, n, e2]) => [c2, n, e2])].map(([c2, n, e2]) => `<button data-spr="${c2}" class="${(s.sprache || "") === c2 ? "an" : ""}${c2 ? "" : " ab-spr-aus"}">${c2 ? AB.flagge(c2) : ""}<span class="ab-spr-n">${esc(n)}<span class="ab-spr-e">${esc(e2)}</span></span></button>`).join("")}</div>
-      ${s.sprache ? `<div class="ab-felder">${felder([{ t: "wahl", k: "spracheArt", l: "Anzeige", o: [["zusatz", "Deutsch und Übersetzung"], ["nur", "Nur Übersetzung"]], std: "zusatz" }], s, "s", "spa")}</div>` : ""}</div></div>`,
+      ${s.sprache ? `<div class="ab-felder">${felder([{ t: "an", k: "spracheNur", l: "Nur Übersetzung (ohne Deutsch)" }], s, "s", "spa")}</div>` : ""}</div></div>`,
     pop => { bindeFelder(pop, s, false); pop.addEventListener("click", e => {
       if (e.target.closest("[data-sprauf]")) { sprOffen = !pop.querySelector(".ab-spr").classList.toggle("offen") ? false : true; return; }
       const k = e.target.closest("[data-spr]"); if (!k) return; merken(); if (k.dataset.spr) s.sprache = k.dataset.spr; else delete s.sprache; sprOffen = true; geaendert(true); bandPop?.neu?.(); }); }, "ab-lhpop");
@@ -1432,6 +1432,15 @@ function symAnhaengen(pl, key) {
   if (pl.art === "nr") b.sym = [...(b.sym || []), key];
   else b.teilSym = { ...(b.teilSym || {}), [pl.i]: key };
 }
+/* befestigen und prüfen, ob das Symbol danach wirklich gezeichnet wird – sonst bleibt es frei an der Stelle (verschwindet nie) */
+function symBefestigen(pl, key, frei) {
+  symAnhaengen(pl, key); wahlFrei = null; wahl = pl.b.id; zeigeEig(); geaendert(true); zeichne();
+  const j = pl.art === "nr" ? (pl.b.sym.length - 1) : pl.i;
+  if (document.querySelector(`.ab-symgriff[data-id="${pl.b.id}"][data-art="${pl.art}"][data-j="${j}"]`)) return;
+  if (pl.art === "nr") pl.b.sym = pl.b.sym.slice(0, -1); else { const t = { ...pl.b.teilSym }; delete t[pl.i]; pl.b.teilSym = t; }
+  const f = { id: uid(), sym: key, ratio: 1, w: freiSymW(), ...frei };
+  doc.frei.push(f); wahl = null; wahlFrei = f.id; zeigeEig(); geaendert(true);
+}
 function symLoesen(ev, el) {
   ev.preventDefault(); ev.stopPropagation();
   const b = doc.bs.find(x => x.id === el.dataset.id); if (!b) return;
@@ -1482,7 +1491,7 @@ function symZiehen(ev, f, seite, o = {}) {
   const up = () => {
     document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up);
     marken.forEach(d => d.remove());
-    if (ziel) { doc.frei = doc.frei.filter(x => x.id !== f.id); symAnhaengen(ziel, f.sym); wahlFrei = null; wahl = ziel.b.id; zeigeEig(); geaendert(true); return; }
+    if (ziel) { doc.frei = doc.frei.filter(x => x.id !== f.id); symBefestigen(ziel, f.sym, { seite: f.seite, x: f.x, y: f.y }); return; }
     if (bewegt) geaendert(false);
   };
   document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
@@ -1547,7 +1556,7 @@ function symSetzen(key, ev, gezogen) {
   const setze = (cx, cy) => {
     const o = ort(cx, cy); if (!o) return;
     merken();
-    if (o.platz) { symAnhaengen(o.platz, key); wahlFrei = null; wahl = o.platz.b.id; zeigeEig(); geaendert(true); return; }
+    if (o.platz) { symBefestigen(o.platz, key, { seite: o.nr, x: o.x, y: o.y }); return; }
     const f = { id: uid(), sym: key, ratio: 1, w: g, seite: o.nr, x: o.x, y: o.y };
     doc.frei.push(f); wahl = null; wahlFrei = f.id; zeigeEig(); geaendert(true);
   };

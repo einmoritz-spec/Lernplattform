@@ -3,13 +3,16 @@
    Übersetzt werden die festen Aufgabenstellungen Satz für Satz (sprachen-1.js, sprachen-2.js); selbst geschriebene Texte bleiben deutsch. */
 (() => {
 "use strict";
-const { PT, r2 } = AB;
+const { PT, r2, FARBE } = AB;
 /* Code, deutscher Name, Eigenname, Schrift, rechts nach links */
 const SPRACHEN = [
   ["en", "Englisch", "English", "Noto", false], ["uk", "Ukrainisch", "Українська", "Noto", false], ["ar", "Arabisch", "العربية", "NotoAr", true],
   ["tr", "Türkisch", "Türkçe", "Noto", false], ["ru", "Russisch", "Русский", "Noto", false], ["fa", "Persisch (Dari/Farsi)", "فارسی / دری", "NotoAr", true],
-  ["pl", "Polnisch", "Polski", "Noto", false], ["ro", "Rumänisch", "Română", "Noto", false],
+  ["ps", "Paschto", "پښتو", "NotoAr", true], ["ckb", "Kurdisch (Sorani)", "کوردی", "NotoAr", true], ["kmr", "Kurdisch (Kurmandschi)", "Kurmancî", "Noto", false],
+  ["ur", "Urdu", "اردو", "NotoAr", true], ["pl", "Polnisch", "Polski", "Noto", false], ["ro", "Rumänisch", "Română", "Noto", false],
 ];
+/* Spaltenreihenfolge der Übersetzungsdaten: sprachen-1/2.js (8 Sprachen), sprachen-neu.js (alle 12) */
+const ALT = ["en", "uk", "ar", "tr", "ru", "fa", "pl", "ro"], NEU = ["en", "uk", "ar", "tr", "ru", "fa", "pl", "ro", "ps", "ckb", "kmr", "ur"];
 const SP = Object.fromEntries(SPRACHEN.map(([c, n, e, f, rtl]) => [c, { c, n, e, f, rtl }]));
 AB.SPRACHEN = SPRACHEN; AB.SP = SP;
 
@@ -23,31 +26,51 @@ const FLAGGE = {
   ro: `<rect width="10" height="20" fill="#002b7f"/><rect x="10" width="10" height="20" fill="#fcd116"/><rect x="20" width="10" height="20" fill="#ce1126"/>`,
   ar: `<rect width="30" height="20" rx="2" fill="#2f7d5b"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff" font-family="NotoAr,sans-serif">ع</text>`,
   fa: `<rect width="30" height="20" rx="2" fill="#7a5aa8"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff" font-family="NotoAr,sans-serif">ف</text>`,
+  ps: `<rect width="30" height="20" rx="2" fill="#a8613a"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff" font-family="NotoAr,sans-serif">پ</text>`,
+  ckb: `<rect width="30" height="20" rx="2" fill="#c0392b"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff" font-family="NotoAr,sans-serif">ک</text>`,
+  kmr: `<rect width="30" height="20" rx="2" fill="#d4a017"/><text x="15" y="14.5" font-size="11" text-anchor="middle" fill="#fff" font-family="Noto,sans-serif" font-weight="700">Ku</text>`,
+  ur: `<rect width="30" height="20" rx="2" fill="#2e6e9e"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff" font-family="NotoAr,sans-serif">ا</text>`,
   de: `<rect width="30" height="7" fill="#000"/><rect y="6.67" width="30" height="6.67" fill="#dd0000"/><rect y="13.33" width="30" height="6.67" fill="#ffce00"/>`,
 };
 AB.flagge = c => `<svg class="ab-flagge" viewBox="0 0 30 20" aria-hidden="true">${FLAGGE[c] || FLAGGE.de}</svg>`;
 
-/* Wörterbuch aus den Rohdaten aufbauen (Deutsch → [en, uk, ar, tr, ru, fa, pl, ro]) */
+/* Wörterbuch: Deutsch → {Sprachcode: Übersetzung}
+   - sprachen-1/2.js: „Deutsch|en|uk|ar|tr|ru|fa|pl|ro“
+   - sprachen-ps/ckb/kmr/ur.js: je Sprache eine Zeile pro Satz in der Reihenfolge von sprachen-1/2.js
+   - sprachen-neu.js: „Deutsch|“ + alle zwölf Sprachen (für alles, was neu dazukommt) */
 let WB = null;
 const norm = s => s.replace(/\s+/g, " ").trim();
 function woerterbuch() {
   if (WB) return WB; WB = new Map();
-  for (const z of (AB.UEB_ROH || "").split("\n")) { const t = z.split("|"); if (t.length === 9) WB.set(norm(t[0]), t.slice(1)); }
+  const reihe = [];
+  for (const z of (AB.UEB_ROH || "").split("\n")) { const t = z.split("|"); if (t.length !== 9 || /^Reihenfolge/.test(t[0])) continue; const k = norm(t[0]); reihe.push(k); WB.set(k, Object.fromEntries(ALT.map((c, i) => [c, t[i + 1]]))); }
+  for (const [c, roh] of Object.entries(AB.UEB_SPR || {})) roh.replace(/^\n+|\n+$/g, "").split("\n").forEach((z, i) => { if (reihe[i] && z.trim()) WB.get(reihe[i])[c] = z.trim(); });
+  for (const z of (AB.UEB_NEU || "").split("\n")) { const t = z.split("|"); if (t.length !== 13) continue; const k = norm(t[0]); WB.set(k, { ...(WB.get(k) || {}), ...Object.fromEntries(NEU.map((c, i) => [c, t[i + 1].trim()])) }); }
   return WB;
 }
-const IDX = { en: 0, uk: 1, ar: 2, tr: 3, ru: 4, fa: 5, pl: 6, ro: 7 };
 /* Text in Sätze teilen (Fragezeichen, Punkt, Ausrufezeichen; Zeilenumbrüche) */
 const saetze = t => norm(t.replace(/\*\*|__|==|\\/g, "")).split(/(?<=[.?!])\s+/).filter(Boolean);
 /* liefert {t, fam, rtl, voll} oder null, wenn nichts davon übersetzt werden kann */
 AB.uebersetze = (text, code) => {
   const sp = SP[code]; if (!sp || !text) return null;
   const W = woerterbuch(), ganz = W.get(norm(text));
-  if (ganz) return { t: ganz[IDX[code]], fam: sp.f, rtl: sp.rtl, voll: true };
-  const teile = saetze(text).map(s => W.get(s)?.[IDX[code]] || null);
+  if (ganz?.[code]) return { t: ganz[code], fam: sp.f, rtl: sp.rtl, voll: true };
+  const teile = saetze(text).map(s => W.get(s)?.[code] || null);
   if (!teile.some(Boolean)) return null;
   return { t: teile.filter(Boolean).join(" "), fam: sp.f, rtl: sp.rtl, voll: teile.every(Boolean) };
 };
 
+/* Sprache des Blatts aus dem Zeichen-Kontext */
+AB.blattSprache = c => { const s = c?.doc?.s; return s?.sprache && SP[s.sprache] ? { code: s.sprache, nur: !!(s.spracheNur || s.spracheArt === "nur") } : null; };
+/* beliebigen festen Text setzen – mit Übersetzung je nach Einstellung (darunter klein oder statt des deutschen Texts) */
+AB.satzSprache = (text, o, c) => {
+  const L = AB.blattSprache(c), u = L && text ? AB.uebersetze(text, L.code) : null;
+  if (!u) return AB.satz(text, o);
+  const d = o.size * PT;
+  if (L.nur) { const t = AB.uebersetzungSvg(u, { x0: o.x0 || 0, y0: o.y0 || 0, w: o.w, size: o.size, farbe: o.farbe || FARBE.tinte, code: L.code, mitte: o.align === "mitte" }); return { ...t, h: Math.max(t.h, d * 1.3) }; }
+  const t = AB.satz(text, o), k = AB.uebersetzungSvg(u, { x0: o.x0 || 0, y0: (o.y0 || 0) + t.h + d * .02, w: o.w, size: o.size * .72, code: L.code, mitte: o.align === "mitte" });
+  return { ...t, svg: t.svg + k.svg, h: t.h + k.h + d * .12 };
+};
 /* Übersetzung zeichnen: umbrechen auf Breite w, links (bzw. bei Arabisch/Persisch rechts) bündig */
 AB.uebersetzungSvg = (u, o) => {
   const { x0 = 0, y0 = 0, w, size, farbe = "#6b7785" } = o, d = size * PT, lh = d * 1.32;
@@ -60,6 +83,7 @@ AB.uebersetzungSvg = (u, o) => {
     const y = y0 + d * .9 + i * lh;
     /* rechtsbündig über die gemessene Breite (ohne direction-Attribut, das die PDF-Ausgabe nicht kennt);
        das arabische Buchstabenzeichen U+061C an beiden Enden hält Satzzeichen auf der richtigen Seite */
+    if (o.mitte) { svg += `<text x="${r2(x0 + (w - AB.mess(t, u.fam, size)) / 2)}" y="${r2(y)}" font-family="${u.fam}" font-size="${r2(d)}" fill="${farbe}">${esc(u.rtl ? "\u061c" + t + "\u061c" : t)}</text>`; return; }
     svg += u.rtl
       ? `<text x="${r2(x0 + w - AB.mess(t, u.fam, size))}" y="${r2(y)}" font-family="${u.fam}" font-size="${r2(d)}" fill="${farbe}">${esc("\u061c" + t + "\u061c")}</text>`
       : `<text x="${r2(x0)}" y="${r2(y)}" font-family="${u.fam}" font-size="${r2(d)}" fill="${farbe}">${esc(t)}</text>`;

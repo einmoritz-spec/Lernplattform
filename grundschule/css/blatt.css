@@ -1144,7 +1144,7 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 /* Symbole: frei verschiebbar, rasten an Plätzen ein */
 .ab-frei.sym{border-radius:4px}
 .ab-frei.sym .ab-griff{display:none!important}
-.ab-symgriff{position:absolute;cursor:grab;border-radius:4px;touch-action:none;z-index:3}
+.ab-symgriff{position:absolute;cursor:grab;border-radius:4px;touch-action:none;z-index:24}
 .ab-symgriff:hover{outline:1.5px dashed rgba(45,108,223,.55)}
 .ab-symplatz{position:absolute;border:1.5px dashed rgba(45,108,223,.45);border-radius:5px;pointer-events:none;transition:background .12s,border-color .12s}
 .ab-symplatz.an{border-color:var(--akzent);background:rgba(45,108,223,.12)}
