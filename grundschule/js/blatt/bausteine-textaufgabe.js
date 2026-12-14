@@ -88,6 +88,7 @@ baustein("textaufgabe", {
   f: [
     { t: "katwahl", k: "aufgabe", l: "Aufgabe", o: OPT },
     { t: "lang", k: "text", l: "Aufgabentext (leer = Original)", zeilen: 4 },
+    { t: "an", k: "frage", l: "Frage in neuer Zeile", standard: true },
     { t: "text", k: "nr", l: "Eigene Nummer (leer = automatisch)" },
     { t: "wahl", k: "rechnen", l: "Rechenfeld", o: RECHNEN },
     { t: "zahl", k: "hoehe", l: "Höhe Rechenfeld (mm, 0 = Vorlage)", min: 0, max: 120, step: 2, wenn: d => { const a = artVon(d, DATA().find(x => x[0] === d.aufgabe)); return a !== "keine" && (!istPfeil(a) || nebenAn(d)); } },
@@ -101,7 +102,8 @@ baustein("textaufgabe", {
   ],
   render(d, c) {
     const T = DATA().find(x => x[0] === d.aufgabe) || null, eigen = !T;
-    const text = (d.text && d.text.trim()) || (T ? T[3] : "Hier steht deine Aufgabe …");
+    const text0 = (d.text && d.text.trim()) || (T ? T[3] : "Hier steht deine Aufgabe …");
+    const text = d.frage !== false ? frageAbsetzen(text0) : text0;
     const size = c.size, fam = c.fam;
     const bildOk = T && T[7] && d.bild !== false;
     let bw = 0, bh = 0;
@@ -115,26 +117,30 @@ baustein("textaufgabe", {
     const s = satz(runs, { w: tw, size, fam, align: "links", x0: tx0, y0: 0 });
     let svg = s.svg;
     if (nr) svg += S.kreis(rr, dm * .62, rr, { d: .35 }) + txt(rr, dm * .62 + dm * .3, String(nr), { fam: "Andika", size: size * .78, b: true, anchor: "mitte" });
-    let y = Math.max(s.h, bh);
-    if (bildOk) svg += S.bild("bilder/textaufgaben/" + T[7] + ".webp", c.w - bw, Math.max(0, (y - bh) / 2), bw, bh);
-    y += 3;
+    // Bild oben rechts; Rechnung beginnt direkt unter dem Text und läuft schmaler neben dem Bild, statt Leerraum zu lassen
+    if (bildOk) svg += S.bild("bilder/textaufgaben/" + T[7] + ".webp", c.w - bw, 0, bw, bh);
+    let y = s.h + 2;
     const art = artVon(d, T);
+    const neben = bildOk && bh > y + 4 && art !== "keine", wR = neben ? c.w - bw - 5 : c.w;
+    if (neben && wR < c.w * .55) y = bh + 2;
+    const wF = neben && wR >= c.w * .55 ? wR : c.w;
     if (art !== "keine") {
       const h = d.hoehe > 0 ? d.hoehe : (T ? T[5] : 30);
       svg += txt(0, y + size * .38, istPfeil(art) ? "Pfeilbild:" : "Rechnung:", { fam, size: size * .9 });
-      y += size * .5 + 2;
-      if (art === "karo") { const k = S.rechenKaro(0, y, c.w, h); svg += k.svg; y += k.h + 3; }
-      else if (art === "linien") { const la = antwortLin(c, d), Lr = lineatur(la, c.w, Math.max(1, Math.round(h / AB.LINEATUR[la].raster)), { ohneHaus: true }); svg += S.g(0, y, Lr.svg); y += Lr.h + 3; }
+      y += size * .5 + 1.5;
+      if (art === "karo") { const k = S.rechenKaro(0, y, wF, h); svg += k.svg; y += k.h + 3; }
+      else if (art === "linien") { const la = antwortLin(c, d), Lr = lineatur(la, wF, Math.max(1, Math.round(h / AB.LINEATUR[la].raster)), { ohneHaus: true }); svg += S.g(0, y, Lr.svg); y += Lr.h + 3; }
       else {
-        const pb = pfeilbild(art, c.w, pfeilOpt(d, T, art, c));
+        const pb = pfeilbild(art, wF, pfeilOpt(d, T, art, c));
         svg += S.g(0, y + 1, pb.svg); y += pb.h + 4;
         if (nebenAn(d)) {
           const nh = d.hoehe > 0 ? d.hoehe : (SPEZ(d.aufgabe).nh || 20);
           svg += txt(0, y + size * .38, "Nebenrechnung:", { fam, size: size * .9 }); y += size * .5 + 2;
-          const k = S.rechenKaro(0, y, c.w, nh); svg += k.svg; y += k.h + 3;
+          const k = S.rechenKaro(0, y, y < bh + 1 && bildOk ? wF : c.w, nh); svg += k.svg; y += k.h + 3;
         }
       }
     }
+    if (bildOk) y = Math.max(y, bh + 3);
     if (d.antwort !== false) {
       // Antwortsatz auf der Lineatur des Blatts (Schreibhaus, Bänder) – zum richtigen Schreiben; bei Karo-Blättern Lineatur 4
       const art = antwortLin(c, d), lw = txtBreite("Antwort:", { fam, size: size * .9 }) + 3;
@@ -147,6 +153,15 @@ baustein("textaufgabe", {
   },
 });
 const txtLabel = size => size * 1.5;
+/* Frage bzw. Arbeitsauftrag in eine eigene Zeile: Kinder finden sie so schneller (Lösungshilfe „Frage finden“) */
+function frageAbsetzen(t) {
+  // Frage (…?) oder, wenn es keine gibt, der Arbeitsauftrag (Berechne …, Gib … an)
+  let q = t.indexOf("?");
+  if (q < 0) { const m = /[.!:] (Berechne|Gib|Rechne|Wandle|Bestimme|Finde|Ermittle|Überlege|Prüfe|Schreibe|Trage|Zeichne|Vergleiche|Runde)\b/.exec(t); if (!m) return t; q = m.index + 2; }
+  let ab = -1; const re = /[.!:] (?=[A-ZÄÖÜ„(])/g; let m;
+  while ((m = re.exec(t)) && m.index < q) { if (!/(^|[\s(])[A-Za-zÄÖÜäöü]$/.test(t.slice(0, m.index))) ab = m.index + 2; }
+  return ab > 0 ? t.slice(0, ab - 1) + "\n" + t.slice(ab) : t;
+}
 /* Lineatur der Schreibzeilen: Standard nach der Klassenstufe der Aufgaben (Duden „Textaufgaben 4. Klasse“ → Lineatur 4),
    „Blatt“ übernimmt die Lineatur des Blatts (bei Karo-Blättern Lineatur 4) */
 const TA_KLASSE = 4;
@@ -161,7 +176,8 @@ function pfeilOpt(d, T, art, c) {
 
 AB.B.textaufgabe.word = async (d, c, W) => {
   const T = DATA().find(x => x[0] === d.aufgabe) || null;
-  const text = (d.text && d.text.trim()) || (T ? T[3] : "Hier steht deine Aufgabe …");
+  const text0 = (d.text && d.text.trim()) || (T ? T[3] : "Hier steht deine Aufgabe …");
+  const text = d.frage !== false ? frageAbsetzen(text0) : text0;
   const bildOk = T && T[7] && d.bild !== false;
   const out = [];
   let bw = 0, bh = 0;
