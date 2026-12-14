@@ -794,11 +794,18 @@ function raster0(n, w, zelleW, abstand = 6) {
   const spMax = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + mind) / (zelleW + mind))));
   /* Sauberer Umbruch: gleich viele Zeilen wie bisher, aber die Spalten gleichmäßig verteilen
      (6 bei 4 Spalten → 3 + 3 statt 4 + 2, 9 → 3 × 3 statt 4 + 4 + 1); nie mehr Zeilen als vorher */
-  const sp = Math.ceil(n / Math.ceil(n / spMax)) || 1;
+  const sp = gleichVerteilt(n, spMax);
   const ae = sp > 1 ? Math.max(0, Math.min(abstand, (w - sp * zelleW) / (sp - 1))) : abstand;
   const zw = sp > 1 ? (w - (sp - 1) * ae) / sp : w;
   if (TX && !TX.rst && Array.isArray(TX.b?.items) && n === TX.b.items.length) TX.rst = { n, sp, zw, abstand, ax: ae, zeilen: Math.ceil(n / sp) };
-  return { sp, zw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (zw + ae), z: Math.floor(i / sp) }) };
+  return { sp, zw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (zw + ae) + restVersatz(n, sp, i, zw + ae), z: Math.floor(i / sp) }) };
+}
+/* höchstens max je Zeile, aber gleichmäßig verteilt (5 bei max 4 → 3 je Zeile), ohne zusätzliche Zeile */
+const gleichVerteilt = (n, max) => Math.max(1, Math.ceil(n / Math.ceil(n / Math.max(1, max)))) || 1;
+/* Unvollständige letzte Zeile mittig setzen (5 bei 3 Spalten → die unteren 2 stehen in der Mitte) */
+function restVersatz(n, sp, i, schritt) {
+  const z = Math.floor(i / sp), rest = n - z * sp;
+  return z > 0 && rest < sp ? (sp - rest) * schritt / 2 : 0;
 }
 /* unsichtbare Trefferflächen je Element (Pyramide, Haus, Quadrat …) für Rechtsklick → entfernen */
 function elementFlaechen(r) {
@@ -806,7 +813,7 @@ function elementFlaechen(r) {
   const hz = r.br && r.br[0] > 0 ? r.br[0] : null, zeile = R.zeilen > 1 ? (hz != null ? hz + R.abstand : (r.h + R.abstand) / R.zeilen) : null;
   const ih = R.zeilen > 1 ? zeile - R.abstand : (hz != null ? Math.min(hz, r.h) : r.h);
   let sv = "";
-  for (let i = 0; i < R.n; i++) { const x0 = (i % R.sp) * (R.zw + (R.ax ?? R.abstand)), z = Math.floor(i / R.sp);
+  for (let i = 0; i < R.n; i++) { const st = R.zw + (R.ax ?? R.abstand), x0 = (i % R.sp) * st + restVersatz(R.n, R.sp, i, st), z = Math.floor(i / R.sp);
     sv += `<rect data-item="${i}" x="${r2(x0)}" y="${r2(z * (zeile || 0))}" width="${r2(R.zw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0"/>`; }
   return teilBeschriften({ ...r, svg: sv + r.svg, teilLw: R.lw || r.teilLw });
 }
@@ -888,5 +895,5 @@ function rechne(a) {
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
 return { teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
-  S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl, zeilenVon };
+  S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();
