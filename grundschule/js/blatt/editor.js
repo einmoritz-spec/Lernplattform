@@ -601,8 +601,7 @@ function baueBand() {
     ${kn("lineatur", `<span class="ab-k-lin">${linBild(lin)}</span>`, (/^\d$/.test(lin) ? "Lineatur " : "") + esc(LIN_KURZ[lin] || ""), "Lineatur des Blatts", false, "ab-k-linb")}
     ${kn("klasse", IC.klasse, s.klasse ? `Klasse</span><span class="ab-k-n">${s.klasse}` : "Klasse", "Klassenstufe")}
     ${kn("blatt", IC.blatt, "Blatt", "Format, Kopf, Rand, Seitenzahlen, Lochrand")}
-    ${kn("lesehilfe", IC.lesehilfe, "Lesehilfe", "Silbenbögen, Silben farbig, Vokale", lhAktiv(s))}
-    ${kn("sprache", AB.flagge(s.sprache || "de"), s.sprache && AB.SP?.[s.sprache] ? esc(AB.SP[s.sprache].n.replace(/ \(.*\)/, "")) : "Sprache", "Aufgabenstellungen in einer anderen Sprache", !!s.sprache)}
+    ${kn("lesehilfe", IC.lesehilfe, "Lesehilfe" + (s.sprache && AB.SP?.[s.sprache] ? `</span>${AB.flagge(s.sprache)}<span>` : ""), "Silbenbögen, Silben farbig, Vokale, Sprache", lhAktiv(s) || !!s.sprache)}
     <span class="ab-trenn"></span>
     ${fassungHtml()}
     <button class="ab-schalt2 ${zeigeLoes ? "an" : ""}" data-band="loes" data-tip="Lösungen auf dem Blatt zeigen"><i></i><span class="ab-k-l">Lösungen</span></button>`;
@@ -782,6 +781,7 @@ function bandPopup(knopf, key, render, binde, kl = "") {
   bandPop = { pop, key, neu: () => { neu(); $$(`[data-band="${key}"]`).forEach(b => b.classList.add("offen")); }, zu };
   knopf.classList.add("offen");
 }
+let sprOffen = false;
 function bandAktion(a, el) {
   const s = doc.s;
   const setzeS = (k, v) => { merken(); s[k] = v; geaendert(true); };
@@ -803,16 +803,19 @@ function bandAktion(a, el) {
     const f = e.target.closest("[data-format]"); if (f) { if ((s.format || "hoch") !== f.dataset.format) setzeS("format", f.dataset.format); return; }
     const z = e.target.closest("[data-sz] button"); if (z) { merken(); const v = z.dataset.v; s.seitenzahl = !!v; if (v) s.szPos = v; geaendert(true); }
   }; }, "ab-blattpop");
-  if (a === "sprache") return bandPopup(el, a, () => `<div class="ab-spr-liste">${[["", "Nur Deutsch", "Ohne Übersetzung"], ...AB.SPRACHEN.map(([c2, n, e2]) => [c2, n, e2])].map(([c2, n, e2]) => `<button data-spr="${c2}" class="${(s.sprache || "") === c2 ? "an" : ""}${c2 ? "" : " ab-spr-aus"}">${AB.flagge(c2 || "de")}<span class="ab-spr-n">${esc(n)}<span class="ab-spr-e">${esc(e2)}</span></span></button>`).join("")}</div>
-      ${s.sprache ? `<div class="ab-felder">${felder([{ t: "wahl", k: "spracheArt", l: "Anzeige", o: [["zusatz", "Deutsch und Übersetzung"], ["nur", "Nur Übersetzung"]], std: "zusatz" }], s, "s", "spa")}</div>` : ""}`,
-    pop => { bindeFelder(pop, s, false); pop.addEventListener("click", e => { const k = e.target.closest("[data-spr]"); if (!k) return; merken(); if (k.dataset.spr) s.sprache = k.dataset.spr; else delete s.sprache; geaendert(true); bandPop?.neu?.(); }); }, "ab-sprpop");
   if (a === "lesehilfe") return bandPopup(el, a, () => `<div class="ab-lh-vorschau">${lhVorschau()}</div><div class="ab-felder">${felder([
       { t: "mehr", k: "lh", l: "Silben", o: [["boegen", "Silbenbögen"], ["farbe", "Silben farbig"], ["trenn", "Silbenpunkte"]] },
       ...(s.lh?.boegen || s.lh?.farbe || s.lh?.trenn ? [{ t: "wahl", k: "lhAb", l: "Erst ab Wörtern mit", o: [["1", "1 Silbe"], ["2", "2 Silben"], ["3", "3 Silben"]], std: "2" }] : []),
       { t: "wahl", k: "lhVokale", l: "Vokale", o: [["aus", "Aus"], ["punkt", "Punkt"], ["rot", "Rot"], ["rotblau", "Rot/blau"]], std: "aus" },
       { t: "mehr", k: "lh", l: "Gilt auch für", o: [["anw", "Aufgabenstellungen"]] },
       { t: "an", k: "lhSeiten", l: "Zusätzlich als eigene Seiten (vorne ohne, hinten mit Lesehilfe)" }], s, "s", "pl")}
-      <button class="ab-link" data-a="lhKopie">Mit Lesehilfe als neues Blatt anlegen</button></div>`, pop => bindeFelder(pop, s, false), "ab-lhpop");
+      <button class="ab-link" data-a="lhKopie">Mit Lesehilfe als neues Blatt anlegen</button></div>
+      <div class="ab-spr ${sprOffen || s.sprache ? "offen" : ""}"><button class="ab-spr-kopf" data-sprauf>${IC.pfeil}<span>Sprache der Aufgabenstellungen</span><span class="ab-spr-akt">${s.sprache && AB.SP?.[s.sprache] ? AB.flagge(s.sprache) + esc(AB.SP[s.sprache].n.replace(/ \(.*\)/, "")) : "Deutsch"}</span></button>
+      <div class="ab-spr-inhalt"><div class="ab-spr-liste">${[["", "Nur Deutsch", "Ohne Übersetzung"], ...AB.SPRACHEN.map(([c2, n, e2]) => [c2, n, e2])].map(([c2, n, e2]) => `<button data-spr="${c2}" class="${(s.sprache || "") === c2 ? "an" : ""}${c2 ? "" : " ab-spr-aus"}">${c2 ? AB.flagge(c2) : ""}<span class="ab-spr-n">${esc(n)}<span class="ab-spr-e">${esc(e2)}</span></span></button>`).join("")}</div>
+      ${s.sprache ? `<div class="ab-felder">${felder([{ t: "wahl", k: "spracheArt", l: "Anzeige", o: [["zusatz", "Deutsch und Übersetzung"], ["nur", "Nur Übersetzung"]], std: "zusatz" }], s, "s", "spa")}</div>` : ""}</div></div>`,
+    pop => { bindeFelder(pop, s, false); pop.addEventListener("click", e => {
+      if (e.target.closest("[data-sprauf]")) { sprOffen = !pop.querySelector(".ab-spr").classList.toggle("offen") ? false : true; return; }
+      const k = e.target.closest("[data-spr]"); if (!k) return; merken(); if (k.dataset.spr) s.sprache = k.dataset.spr; else delete s.sprache; sprOffen = true; geaendert(true); bandPop?.neu?.(); }); }, "ab-lhpop");
   if (a === "export") return bandPopup(el, a, () => `<div class="ab-exp-art">${[["blatt", "Arbeitsblatt"], ["beide", "Mit Lösungen"], ["loes", "Nur Lösungen"]].map(([v, n]) => `<button data-art="${v}" class="${expArt === v ? "an" : ""}">${n}</button>`).join("")}</div>
       <button data-ex="pdf">${IC.pdf}<span>PDF<small>zum Drucken und Verschicken</small></span></button>
       <button data-ex="word">${IC.word}<span>Word<small>zum Weiterbearbeiten</small></span></button>

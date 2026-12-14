@@ -36,21 +36,29 @@ function rechenPaare(art, n) {
 const maxPaare = art => ({ plus10: 9, minus10: 9, plus20: 16, minus20: 18, pm20: 18 }[art] || 24);
 
 /* ---------- gemeinsame Felder ---------- */
-const PAARE = [["aufgabe", "Aufgabe – Ergebnis"], ["bildwort", "Bild – Wort"], ["bildbild", "Bild – Bild"]];
-const satzFeld = { t: "katwahl", k: "satz", l: "Bilder", get o() { const g = {}; for (const [k, v] of Object.entries(SAETZE())) (g[v.kat || "Weitere"] ||= []).push([k, v.name]); return Object.entries(g); }, gen: true, wenn: d => d.paare !== "aufgabe" };
-const felder = (extra = []) => [
-  { t: "wahl", k: "paare", l: "Paare", o: PAARE, gen: true },
+const PAARE = [["aufgabe", "Aufgabe – Ergebnis"], ["bildwort", "Bild – Wort"], ["bildbild", "Bild – Bild"], ["eigen", "Selbst eingeben"]];
+const istBild = d => d.paare === "bildwort" || d.paare === "bildbild";
+const satzFeld = { t: "katwahl", k: "satz", l: "Bilder", get o() { const g = {}; for (const [k, v] of Object.entries(SAETZE())) (g[v.kat || "Weitere"] ||= []).push([k, v.name]); return Object.entries(g); }, gen: true, wenn: istBild };
+/* im Satz stehen immer alle Bilder; einzelne lassen sich ausblenden (mindestens eines bleibt) */
+const bilderFeld = { t: "eigen", k: "bilder", l: "Bilder", wenn: istBild, html: d => { const s = satzVon(d), an = new Set(bilderVon(d));
+  return `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="bilder">${s.items.map(it => `<button data-v="${it.f}" class="${an.has(it.f) ? "an" : ""}">${it.w}</button>`).join("")}</div>`; } };
+const bilderVon = d => { const s = satzVon(d), alle = s.items.map(it => it.f); if (d._satz !== d.satz || !Array.isArray(d.bilder)) return alle; const l = d.bilder.filter(f => alle.includes(f)); return l.length ? l : alle; };
+const eigenePaare = d => String(d.text || "").split("\n").map(z => z.trim()).filter(Boolean).map(z => { const i = z.indexOf("="); return i < 0 ? { a: z, e: "" } : { a: z.slice(0, i).trim(), e: z.slice(i + 1).trim() }; });
+const felder = (o = {}) => [
+  { t: "wahl", k: "paare", l: o.paareL || "Paare", o: PAARE, gen: true },
   { t: "wahl", k: "rechnen", l: "Aufgaben", o: RECHNEN, gen: true, wenn: d => d.paare === "aufgabe" },
-  satzFeld,
-  { t: "zahl", k: "n", l: "Anzahl Paare", min: 3, max: 24, gen: true },
-  ...extra,
+  { t: "zahl", k: "n", l: o.nL || "Anzahl Paare", min: 3, max: 24, gen: true, wenn: d => d.paare === "aufgabe" },
+  { t: "lang", k: "text", l: o.textL || "Paare (Aufgabe = Antwort)", zeilen: 8, gen: true, wenn: d => d.paare === "eigen" },
+  satzFeld, bilderFeld,
+  ...(o.extra || []),
   { t: "an", k: "artikel", l: "Mit Artikel (der, die, das)", wenn: d => d.paare === "bildwort" },
   { t: "wuerfel", l: "Neu mischen" },
 ];
 function erzeuge(d) {
-  if (d.paare === "aufgabe") { d.p = rechenPaare(d.rechnen || "plus20", Math.min(+d.n || 8, maxPaare(d.rechnen))); }
-  else { const s = satzVon(d); d.p = mischen(s.items).slice(0, Math.min(+d.n || 8, s.items.length)).map(it => ({ f: it.f })); }
-  d.n = d.p.length;
+  if (d.paare === "aufgabe") d.p = rechenPaare(d.rechnen || "plus20", Math.min(+d.n || 8, maxPaare(d.rechnen)));
+  else if (d.paare === "eigen") d.p = eigenePaare(d);
+  else { const l = bilderVon(d); d.bilder = l; d._satz = d.satz; d.p = mischen(l).map(f => ({ f })); }
+  if (d.paare === "aufgabe") d.n = d.p.length;
   d.mix = Array.from({ length: 2 * d.p.length + 2 }, () => Math.random());
 }
 const itemVon = (d, f) => satzVon(d).items.find(it => it.f === f);
@@ -73,7 +81,7 @@ function inhalt(d, c, x, y, w, h, teil) {
 }
 /* beide Seiten eines Paares */
 function seiten(d, p) {
-  if (d.paare === "aufgabe") return [{ t: p.a }, { t: p.e }];
+  if (d.paare === "aufgabe" || d.paare === "eigen") return [{ t: p.a }, { t: p.e }];
   const it = itemVon(d, p.f); if (!it) return [{ t: "?" }, { t: "?" }];
   return d.paare === "bildbild" ? [{ bild: it }, { bild: it }] : [{ bild: it }, { t: wortVon(d, it) }];
 }
@@ -92,23 +100,26 @@ function kartenRaster(n, sp, kw, kh, x0) {
 baustein("memory", {
   name: "Memory", kat: "quiz", ohneBeispiel: true, such: "memory paare kärtchen karten ausschneiden spiel aufgabe ergebnis bild wort einmaleins",
   ic: "M3 4h8v8H3zM13 4h8v8h-8zM3 14h8v6H3zM13 14h8v6h-8zM6 7.5h2M16 8h2",
-  neu: () => ({ anw: "Schneide die Karten aus. Spielt Memory: Findet die Paare.", sym: ["schneiden"], paare: "aufgabe", rechnen: "plus20", satz: "gartengeraete", n: 8, gr: 30 }),
+  neu: () => ({ anw: "Schneide die Karten aus. Spielt Memory: Findet die Paare.", sym: ["schneiden"], paare: "aufgabe", rechnen: "plus20", satz: "gartengeraete", n: 8, gr: 30, text: "Hund = bellt\nKatze = miaut\nKuh = muht\nEnte = quakt\nSchaf = blökt\nHahn = kräht" }),
   anw: "Schneide die Karten aus. Spielt Memory: Findet die Paare.",
-  f: felder([{ t: "zahl", k: "gr", l: "Kartengröße (mm)", min: 20, max: 60, step: 2 }]),
+  f: felder({ extra: [{ t: "zahl", k: "gr", l: "Kartengröße (mm)", min: 20, max: 60, step: 2 }] }),
   gen: erzeuge,
+  /* jedes Paar steht senkrecht zusammen: oben die Aufgabe bzw. das Bild, direkt darunter die Antwort */
   render(d, c) {
     if (!d.p) erzeuge(d);
     const g = Math.max(20, +d.gr || 30), sp = Math.max(1, Math.floor(c.w / g)), k = Math.min(g, c.w / sp), x0 = (c.w - sp * k) / 2;
-    const karten = nachMix(d.p.flatMap((p, i) => seiten(d, p).map(s => ({ s, i }))), d.mix);
-    einheitlich(karten.map(ka => ka.s), k - 2, k - 2, c);
+    const paare = d.p.map(p => seiten(d, p)), bloecke = Math.ceil(paare.length / sp);
+    einheitlich(paare.flat(), k - 2, k - 2, c);
     let svg = "";
-    karten.forEach((ka, n) => {
-      const x = x0 + (n % sp) * k, y = Math.floor(n / sp) * k;
-      svg += inhalt(d, c, x + 1, y + 1, k - 2, k - 2, ka.s);
-      if (c.loes) svg += rotNr(x + k - 1.5, y + 4, ka.i + 1, c);
+    paare.forEach(([a, b], i) => {
+      const x = x0 + (i % sp) * k, y = Math.floor(i / sp) * 2 * k;
+      svg += inhalt(d, c, x + 1, y + 1, k - 2, k - 2, a) + inhalt(d, c, x + 1, y + k + 1, k - 2, k - 2, b);
     });
-    const R = kartenRaster(karten.length, sp, k, k, x0);
-    return { h: R.zeilen * k, svg: svg + R.svg, br: Array.from({ length: R.zeilen }, (_, z) => (z + 1) * k) };
+    for (let bl = 0; bl < bloecke; bl++) {
+      const m = Math.min(sp, paare.length - bl * sp), R = kartenRaster(2 * m, m, k, k, x0);
+      svg += `<g transform="translate(0 ${r2(bl * 2 * k)})">${R.svg}</g>`;
+    }
+    return { h: bloecke * 2 * k, svg, br: Array.from({ length: bloecke }, (_, z) => (z + 1) * 2 * k) };
   },
 });
 
@@ -116,9 +127,10 @@ baustein("memory", {
 baustein("domino", {
   name: "Domino", kat: "quiz", ohneBeispiel: true, such: "domino ringdomino kärtchen karten ausschneiden spiel aufgabe ergebnis bild wort legen",
   ic: "M2 8h20v8H2zM12 8v8M5.5 11h3M15 10.5l2 3M17 10.5l-2 3",
-  neu: () => ({ anw: "Schneide die Dominokarten aus. Lege sie so aneinander, dass immer zwei Seiten zusammenpassen.", sym: ["schneiden"], paare: "aufgabe", rechnen: "plus20", satz: "gartengeraete", n: 10, form: "ring", gr: 22 }),
+  neu: () => ({ anw: "Schneide die Dominokarten aus. Lege sie so aneinander, dass immer zwei Seiten zusammenpassen.", sym: ["schneiden"], paare: "aufgabe", rechnen: "plus20", satz: "gartengeraete", n: 10, form: "ring", gr: 22, gemischt: true,
+    text: "3 + 4 = 7\n8 + 5 = 13\n9 − 6 = 3\n2 · 6 = 12\n15 − 7 = 8\n4 · 5 = 20" }),
   anw: "Schneide die Dominokarten aus. Lege sie so aneinander, dass immer zwei Seiten zusammenpassen.",
-  f: felder([{ t: "wahl", k: "form", l: "Form", o: [["ring", "Ring"], ["start", "Mit Start und Ziel"]], std: "ring" }, { t: "zahl", k: "gr", l: "Kartenhöhe (mm)", min: 16, max: 40, step: 2 }]),
+  f: felder({ paareL: "Steine", nL: "Anzahl Steine", textL: "Steine (Aufgabe = Antwort) – die Antwort beginnt den nächsten Stein", extra: [{ t: "wahl", k: "form", l: "Form", o: [["ring", "Ring"], ["start", "Mit Start und Ziel"]], std: "ring" }, { t: "an", k: "gemischt", l: "Steine gemischt anordnen", standard: true }, { t: "zahl", k: "gr", l: "Kartenhöhe (mm)", min: 16, max: 40, step: 2 }] }),
   gen: erzeuge,
   render(d, c) {
     if (!d.p) erzeuge(d);
@@ -127,7 +139,7 @@ baustein("domino", {
     const karten = [];
     for (let i = 0; i < n; i++) karten.push({ i, l: i ? S2[i - 1][1] : ring ? S2[n - 1][1] : { leer: "Start" }, r: S2[i][0] });
     if (!ring) karten.push({ i: n, l: S2[n - 1][1], r: { leer: "Ziel" } });
-    const reihe = nachMix(karten, d.mix);
+    const reihe = d.gemischt === false ? karten : nachMix(karten, d.mix);
     const kh = Math.max(16, +d.gr || 22), texte = reihe.flatMap(ka => [ka.l, ka.r]).filter(t => t?.t);
     const noetig = Math.max(0, ...texte.map(t => txtBreite(t.t, { fam: c.fam, size: c.size }))) + 6, kw0 = Math.min(c.w, Math.max(kh * 2, noetig * 2)), sp = Math.max(1, Math.floor(c.w / kw0)), kw = Math.min(kw0 * 1.25, c.w / sp), x0 = (c.w - sp * kw) / 2;
     reihe.forEach(ka => { ka.l = ka.l && { ...ka.l }; ka.r = ka.r && { ...ka.r }; });
