@@ -91,11 +91,28 @@ const itemVon = (d, f) => satzVon(d).items.find(it => it.f === f);
 const wortVon = (d, it) => (d.artikel && it.a ? it.a + " " : "") + it.w;
 
 const passt = (t, w, h, c) => Math.min(c.size * 1.3, h * .42 / PT, (w - 4) / Math.max(1, txtBreite(t, { fam: c.fam, size: 1 })));
+/* lange Namen (z. B. „Gestreifte Guatemala-Vogelspinne“) dürfen auf zwei Zeilen umbrechen – an Leerzeichen oder Bindestrich, möglichst gleich lang */
+function umbruch(t, c) {
+  const br = x => txtBreite(x, { fam: c.fam, size: 1 }); let best = null;
+  for (let i = 1; i < t.length - 1; i++) {
+    if (t[i] !== " " && t[i] !== "-") continue;
+    const a = t.slice(0, t[i] === "-" ? i + 1 : i).trim(), b = t.slice(i + 1).trim(), m = Math.max(br(a), br(b));
+    if (a && b && (!best || m < best.m)) best = { z: [a, b], m };
+  }
+  return best;
+}
+/* Schriftgröße für einen Text, bei Bedarf zweizeilig (teil.z) */
+function groesse(teil, w, h, c) {
+  const s1 = passt(teil.t, w, h, c); if (!teil.wrap || s1 >= c.size * .95) return { s: s1 };
+  const u = umbruch(teil.t, c); if (!u) return { s: s1 };
+  const s2 = Math.min(c.size * 1.3, h * .8 / (2.3 * PT), (w - 4) / Math.max(1, u.m));
+  return s2 > s1 ? { s: s2, z: u.z } : { s: s1 };
+}
 /* alle Texte möglichst gleich groß; nur Ausreißer (sehr lange Wörter) werden kleiner */
 function einheitlich(teile, w, h, c) {
   const ts = teile.filter(t => t && t.t); if (!ts.length) return;
-  const g = Math.max(Math.min(...ts.map(t => passt(t.t, w, h, c))), c.size * .95);
-  ts.forEach(t => { t.sz = g; });
+  const gs = ts.map(t => groesse(t, w, h, c)), g = Math.max(Math.min(...gs.map(x => x.s)), c.size * .95);
+  ts.forEach((t, i) => { t.sz = g; if (gs[i].z) { t.z = gs[i].z; t.zs = gs[i].s; } });
 }
 /* Inhalt einer Kartenhälfte zeichnen: {t: Text} oder {bild: item} */
 function inhalt(d, c, x, y, w, h, teil) {
@@ -103,12 +120,16 @@ function inhalt(d, c, x, y, w, h, teil) {
   if (teil.leer) return txt(x + w / 2, y + h / 2 + c.size * PT * .3, teil.leer, { fam: c.fam, size: Math.min(c.size, h * .32 / PT), anchor: "mitte", b: true, farbe: FARBE.grau });
   if (teil.bild && teil.t) {
     /* Bild mit Wort darunter */
-    const th = Math.min(h * .24, Math.max(4, (teil.sz || c.size) * PT * 1.5)), g = Math.min(w * .85, h - th - 1.5), s = satzVon(d);
+    const th = Math.min(h * .24, Math.max(4, (teil.sz || c.size) * PT * 1.5)), gw = w * .9, gh = h - th - 1.5, s = satzVon(d);
     const sz = Math.min(passt(teil.t, w, th / .42, c), teil.sz || 99);
-    return S.bild(quelle(s, teil.bild, teil.zwei), x + (w - g) / 2, y + 1, g, g) + txt(x + w / 2, y + h - th * .35, teil.t, { fam: c.fam, size: sz, anchor: "mitte" });
+    return S.bild(quelle(s, teil.bild, teil.zwei), x + (w - gw) / 2, y + 1, gw, gh) + txt(x + w / 2, y + h - th * .35, teil.t, { fam: c.fam, size: sz, anchor: "mitte" });
   }
-  if (teil.bild) { const g = Math.min(w, h) * .82, s = satzVon(d); return S.bild(quelle(s, teil.bild, teil.zwei), x + (w - g) / 2, y + (h - g) / 2, g, g); }
-  const t = teil.t, sz = Math.min(passt(t, w, h, c), teil.sz || 99);
+  /* Bild füllt die ganze Kartenhälfte (Seitenverhältnis bleibt) – breite Tiere werden sonst zu schmalen Streifen */
+  if (teil.bild) { const bw = w * .9, bh = h * .84, s = satzVon(d); return S.bild(quelle(s, teil.bild, teil.zwei), x + (w - bw) / 2, y + (h - bh) / 2, bw, bh); }
+  const t = teil.t;
+  if (teil.z) { const sz = Math.min(teil.sz || c.size, teil.zs || 99), zh = sz * PT * 1.15, y0 = y + h / 2 - zh / 2 + sz * PT * .35;
+    return teil.z.map((z, i) => txt(x + w / 2, y0 + i * zh, z, { fam: c.fam, size: sz, anchor: "mitte" })).join(""); }
+  const sz = Math.min(passt(t, w, h, c), teil.sz || 99);
   return txt(x + w / 2, y + h / 2 + sz * PT * .35, t, { fam: c.fam, size: sz, anchor: "mitte" });
 }
 /* beide Seiten eines Paares */
@@ -189,9 +210,11 @@ baustein("domino", {
     for (let i = 0; i < n; i++) karten.push({ i, l: i ? S2[i - 1][1] : ring ? S2[n - 1][1] : { leer: "Start" }, r: S2[i][0] });
     if (!ring) karten.push({ i: n, l: S2[n - 1][1], r: { leer: "Ziel" } });
     const reihe = d.gemischt === false ? karten : nachMix(karten, d.mix);
-    const kh = Math.max(16, +d.gr || 22), texte = reihe.flatMap(ka => [ka.l, ka.r]).filter(t => t?.t);
-    const noetig = Math.max(0, ...texte.map(t => txtBreite(t.t, { fam: c.fam, size: c.size }))) + 6, kw0 = Math.min(c.w, Math.max(kh * 2, noetig * 2)), sp = Math.max(1, Math.floor(c.w / kw0)), kw = Math.min(kw0 * 1.25, c.w / sp), x0 = (c.w - sp * kw) / 2;
-    reihe.forEach(ka => { ka.l = ka.l && { ...ka.l }; ka.r = ka.r && { ...ka.r }; });
+    const kh = Math.max(16, +d.gr || 22), wrap = istBild(d);
+    reihe.forEach(ka => { ka.l = ka.l && { ...ka.l, wrap }; ka.r = ka.r && { ...ka.r, wrap }; });
+    const texte = reihe.flatMap(ka => [ka.l, ka.r]).filter(t => t?.t);
+    const breiteVon = t => { const voll = txtBreite(t.t, { fam: c.fam, size: c.size }), u = wrap && !t.bild && umbruch(t.t, c); return u ? Math.min(voll, u.m * c.size) : voll; };
+    const noetig = Math.max(0, ...texte.map(breiteVon)) + 6, kw0 = Math.min(wrap && !texte.some(t => t.bild) ? c.w / 2 : c.w, Math.max(kh * 2, noetig * 2)), sp = Math.max(1, Math.floor(c.w / kw0)), kw = Math.min(kw0 * 1.25, c.w / sp), x0 = (c.w - sp * kw) / 2;
     einheitlich(reihe.flatMap(ka => [ka.l, ka.r]), kw / 2 - 2, kh - 2, c);
     let svg = "";
     reihe.forEach((ka, m) => {
