@@ -262,6 +262,8 @@ function gbGen(d) {
     const komb = auf === "erfinden" ? GB_ANW.erfinden : teile.length > 1 ? teile.join(" ") : GB_ANW[auf];
     if (!d.anw || d._auto === d.anw || Object.values(GB_ANW).includes(d.anw)) d.anw = komb; d._auto = komb;
   }
+  // eigene Figuren auf dem Nagelraster gespannt
+  if (d.eigeneAn && auf !== "erfinden") { d.items = AB.figEd.fertig(d, "gbFig", false).map(e => ({ poly: e.p.map(q => [...q]), a: flaeche(e.p) })); return; }
   d.items = Array.from({ length: d.n || 3 }, () => {
     if (auf === "erfinden") return { poly: null, ziel: +d.ziel || 4 };
     if (d.stufe === "knifflig") {
@@ -290,7 +292,9 @@ baustein("geobrett", {
   anw: GB_ANW.nachspannen,
   f: [{ t: "wahl", k: "aufbau", l: "Aufgabe", o: [["nachspannen", "Nachspannen"], ["flaeche", "Fläche bestimmen"], ["ecken", "Ecken und Kanten zählen"], ["erfinden", "Figuren erfinden"]], gen: true },
     { t: "wahl", k: "brett", l: "Geobrett", o: [["3", "3 × 3"], ["4", "4 × 4"], ["5", "5 × 5"]], gen: true },
-    { t: "wahl", k: "stufe", l: "Figuren", o: [["leicht", "Gerade Kanten"], ["mittel", "Auch schräge Kanten"], ["knifflig", "Mit Einbuchtungen"]], gen: true, wenn: d => d.aufbau !== "erfinden" },
+    { t: "an", k: "eigeneAn", l: "Eigene Figuren spannen", gen: true, wenn: d => d.aufbau !== "erfinden" },
+    { t: "eigen", k: "gbFig", l: "Figuren auf dem Geobrett", wenn: d => d.aufbau !== "erfinden" && !!d.eigeneAn, html: d => AB.figEd.html(d, "gbFig", { w: (+d.brett || 5) - 1, h: (+d.brett || 5) - 1, wort: "Figur" }) },
+    { t: "wahl", k: "stufe", l: "Figuren", o: [["leicht", "Gerade Kanten"], ["mittel", "Auch schräge Kanten"], ["knifflig", "Mit Einbuchtungen"]], gen: true, wenn: d => d.aufbau !== "erfinden" && !d.eigeneAn },
     { t: "an", k: "zEcken", l: "Zusätzlich: Ecken und Kanten zählen", gen: true, wenn: d => d.aufbau === "nachspannen" || d.aufbau === "flaeche" },
     { t: "an", k: "zFlaeche", l: "Zusätzlich: Fläche bestimmen", gen: true, wenn: d => d.aufbau === "nachspannen" || d.aufbau === "ecken" },
     { t: "an", k: "nameFrage", l: "Nach dem Namen der Figur fragen", wenn: d => d.aufbau === "ecken" || (d.zEcken && d.aufbau !== "erfinden") },
@@ -299,10 +303,12 @@ baustein("geobrett", {
     { t: "an", k: "start", l: "Startpunkt vorgeben", wenn: d => d.aufbau === "nachspannen" },
     { t: "an", k: "gitter", l: "Kästchen als Hilfe einzeichnen", wenn: d => d.aufbau === "flaeche" || d.aufbau === "erfinden" },
     { t: "zahl", k: "ziel", l: "Fläche (Kästchen)", min: 1, max: 16, gen: true, wenn: d => d.aufbau === "erfinden" },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 9, gen: true }, { t: "wuerfel" }],
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 9, gen: true, wenn: d => !d.eigeneAn || d.aufbau === "erfinden" }, { t: "wuerfel", wenn: d => !d.eigeneAn || d.aufbau === "erfinden" }],
   gen: gbGen,
+  aktion: AB.figEd.aktion,
   render(d, c) {
     if (!d.items) gbGen(d);
+    if (!d.items.length) return { h: 8, svg: txt(0, 5, "Spanne rechts eine Figur auf dem Geobrett.", { fam: c.fam, size: c.size * .75, farbe: FARBE.grau }) };
     const n = +d.brett || 5, k = 7, bw = (n - 1) * k + 6, doppelt = d.aufbau === "nachspannen", er = d.aufbau !== "erfinden" && (d.aufbau === "ecken" || d.zEcken), fl = d.aufbau !== "erfinden" && (d.aufbau === "flaeche" || d.zFlaeche), gap = 8;
     const o = { fam: c.fam, size: c.size * .8 }, zh = c.size * PT * 1.7, nZeilen = (er ? 2 + (d.nameFrage ? 1 : 0) : 0) + (fl ? 1 : 0), lw = Math.max(doppelt ? 2 * bw + 6 : bw, nZeilen ? 44 : 0), iw = lw;
     const unten = d.aufbau === "erfinden" ? 9 : nZeilen ? 5 + zh * nZeilen : 0;
