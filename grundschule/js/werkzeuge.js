@@ -442,7 +442,7 @@ th.nb-e{border:0;width:26mm}th.nb-k{height:30mm;border:0;position:relative;verti
 th.nb-k span{display:block;position:absolute;left:50%;bottom:1mm;transform-origin:0 100%;transform:rotate(-55deg) translateX(1mm);white-space:nowrap;font-size:7.6pt;font-weight:600}
 th.nb-z{text-align:left;font-size:7.4pt;line-height:4.6mm;font-weight:600;padding:0 1.2mm;white-space:nowrap;overflow:hidden;background:#fff}
 td{height:4.75mm}td.nb-g{background:#6fbf2a}td.nb-r{background:#e24a1f}td.nb-x{background:#d9dde2}
-table.fokus td:not(.hl){opacity:.28}td.hl.nb-0{background:#e3e7ec}td.hl-ziel{box-shadow:inset 0 0 0 .6mm #3b4652}
+table.fokus td.nb-g{background:#d6edc3}table.fokus td.nb-r{background:#f8cdbf}table.fokus td.nb-x{background:#f3f4f6}table.fokus td.hl.nb-0{background:#dde1e6}table.fokus td.hl.nb-g{background:#bcd6a6}table.fokus td.hl.nb-r{background:#e6b6a6}table.fokus td.hl-ziel.nb-g{background:#6fbf2a}table.fokus td.hl-ziel.nb-r{background:#e24a1f}td.hl-ziel{box-shadow:inset 0 0 0 .6mm #3b4652}
 th.nb-ng,th.nb-nr,th.nb-nn{font-weight:800}th.nb-ng{color:#3d8c12}th.nb-nr{color:#d23c12}th.nb-nn{color:#4a5562}
 .fuss{font-size:7pt;color:#666;margin-top:2mm}`;
   return `<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Gute und schlechte Nachbarn im Gemüsebeet</title><style>${css}</style></head><body>
