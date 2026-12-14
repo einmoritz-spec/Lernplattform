@@ -144,7 +144,7 @@ function kasten(b, c) {
   const bild = { w: roh.w * sc, h: roh.h * sc, svg: `<g transform="scale(${r2(sc * 1e3) / 1e3})">${roh.svg}</g>` };
   const neben = c.w - bild.w - 3 * pad >= 50;
   const tw = neben ? c.w - bild.w - 3 * pad : c.w - 2 * pad;
-  const t = satz(text, { w: tw, size: c.size * .85, fam, lh: 1.3, x0: 0, y0: 0 });
+  const t = (AB.satzSprache || ((x, o) => satz(x, o)))(text, { w: tw, size: c.size * .85, fam, lh: 1.3, x0: 0, y0: 0 }, c);
   const h = neben ? Math.max(bild.h, t.h) + 2 * pad : bild.h + t.h + 3 * pad;
   let svg = S.rect(.2, .2, c.w - .4, h - .4, { fill: HELL, farbe: RAND, d: .35, rx: 2.5 });
   if (neben) { svg += `<g transform="translate(${r2(pad)} ${r2(pad + (h - 2 * pad - bild.h) / 2)})">${bild.svg}</g><g transform="translate(${r2(2 * pad + bild.w)} ${r2(pad + (h - 2 * pad - t.h) / 2)})">${t.svg}</g>`; }

@@ -138,7 +138,7 @@ function paeckchen(d) {
 function forscher(d, c, y0) {
   if (!d.frage) return { h: 0, svg: "" };
   const ab = Math.max(0, +(d.fa ?? 8)); // Abstand zwischen Aufgaben und Frage (mm), einstellbar
-  const t = AB.satz(d.frageText || "Was fällt dir auf? Beschreibe und begründe.", { w: c.w, size: c.size, fam: c.fam, x0: 0, y0: y0 + ab });
+  const t = (AB.satzSprache || ((x, o) => AB.satz(x, o)))(d.frageText || "Was fällt dir auf? Beschreibe und begründe.", { w: c.w, size: c.size, fam: c.fam, x0: 0, y0: y0 + ab }, c);
   const art = c.lin, L = AB.lineatur(art, c.w, Math.max(1, d.fz ?? 2));
   return { h: ab + t.h + 1 + L.h, svg: t.svg + `<g transform="translate(0 ${AB.r2(y0 + ab + 1 + t.h)})">${L.svg}</g>`, br: [y0 + ab + t.h + 1 + L.h] };
 }

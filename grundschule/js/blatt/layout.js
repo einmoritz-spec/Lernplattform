@@ -79,7 +79,7 @@ function anweisung(b, c, nr) {
   const sternW = b.niveau ? b.niveau * d * .62 + 2 : 0;
   const tw = c.w - xx - sternW, spr = c.doc?.s?.sprache, u = spr && text && AB.uebersetze ? AB.uebersetze(text, spr) : null;
   let t, hU = 0;
-  if (u && c.doc.s.spracheArt === "nur") {
+  if (u && AB.blattSprache(c)?.nur) {
     // nur die Übersetzung: in normaler Größe und Tintenfarbe statt des deutschen Texts
     t = AB.uebersetzungSvg(u, { x0: xx, y0: d * .02, w: tw, size: c.size, farbe: FARBE.tinte, code: spr });
     t.h = Math.max(t.h, d * 1.3);
@@ -180,7 +180,7 @@ function rendere(b, c, nr) { return AB.mitBs(c.fam, () => rendereInnen(b, c, nr)
 function rendereInnen(b, c, nr) {
   if (b.bsp && B[b.typ]?.beispiel) c = { ...c, beispiel: true };
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
-  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") : "");
+  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") + (c.doc.s.spracheNur ? "n" : "") : "");
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
   if (def?.nummer) c = { ...c, nr: nr || 0 };
