@@ -221,6 +221,12 @@ function rendereInnen(b, c, nr) {
           if (ov) body = { ...body, svg: body.svg + ov };
         } catch (e) { console.warn(e); }
       }
+      // Herkunft (z. B. Duden-Arbeitsblätter): kleine graue Quellenzeile unter dem Inhalt, abschaltbar
+      if (b.herkunft && !b.herkunftAus && body.h) {
+        const qh = c.size * PT * 1.25, qs = AB.txPause(() => txt(0, body.h + qh * .9, b.herkunft, { fam: c.fam, size: c.size * .58, farbe: FARBE.grau }));
+        // die Quellenzeile bleibt beim letzten Abschnitt (kein Umbruch direkt davor)
+        body = { ...body, h: body.h + qh, svg: body.svg + qs, br: (body.br || []).filter(y => y < body.h - .5) };
+      }
       nBody = AB.txN();
       a = def ? AB.mitLesehilfe(lhA, () => anweisung(b, c, nr)) : null;
     } finally { tx = AB.txEnde(); }
@@ -245,7 +251,7 @@ function rendereInnen(b, c, nr) {
 }
 
 /* Bausteine, die zwischen ihren Abschnitten über eine Seite umbrechen dürfen (Fließtext, Schreiblinien, Aufgabenlisten) */
-const TEILBAR = new Set(["text", "linien", "lesetext", "sachaufgabe", "aufgabe", "kasten", "tabelle", "fehlertext", "schreibplan", "lueckentext", "dosendiktat"]);
+const TEILBAR = new Set(["umschreiben", "markieren", "text", "linien", "lesetext", "sachaufgabe", "aufgabe", "kasten", "tabelle", "fehlertext", "schreibplan", "lueckentext", "dosendiktat"]);
 /* ganzes Dokument auf Seiten verteilen */
 /* Lesehilfe als zusätzliche Seiten: vorne das Blatt ohne, hinten dasselbe Blatt mit Lesehilfe */
 function layout(doc, o = {}) {

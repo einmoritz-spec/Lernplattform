@@ -392,15 +392,17 @@ baustein("auswahl", {
 });
 
 /* ---------- Zuordnen / Verbinden ---------- */
+const zuRechts = t => [...new Set(zeilen(t).map(z => z.split("=").slice(1).join("=").trim()))];
 baustein("zuordnen", {
   name: "Verbinden", kat: "quiz", ic: "M4 6h5M4 12h5M4 18h5M15 6h5M15 12h5M15 18h5M9 6l6 12M9 18l6-6M9 12l6-6",
   neu: () => ({ anw: "Verbinde, was zusammengehört.", text: "Hund = bellen\nKatze = miauen\nKuh = muhen\nEnte = quaken", reihe: [] }),
   anw: "Verbinde, was zusammengehört.",
   f: [{ t: "lang", k: "text", l: "Paare (links = rechts)", zeilen: 6, gen: true }, { t: "wuerfel", l: "Rechts neu mischen" }],
-  gen(d) { const n = zeilen(d.text).length; let r = mischen([...Array(n).keys()]); if (n > 2) for (let k = 0; k < 10 && r.some((v, i) => v === i); k++) r = mischen(r); d.reihe = r; },
+  /* gleiche Begriffe rechts stehen nur einmal da (mehrere Linien führen hin): reihe mischt die verschiedenen rechten Begriffe */
+  gen(d) { const n = zuRechts(d.text).length; let r = mischen([...Array(n).keys()]); if (n > 2) for (let k = 0; k < 10 && r.some((v, i) => v === i); k++) r = mischen(r); d.reihe = r; },
   render(d, c) {
-    const paare = zeilen(d.text).map(z => { const [a, ...b] = z.split("="); return [a.trim(), b.join("=").trim()]; });
-    if (!d.reihe || d.reihe.length !== paare.length) this.gen(d);
+    const paare = zeilen(d.text).map(z => { const [a, ...b] = z.split("="); return [a.trim(), b.join("=").trim()]; }), rechts = zuRechts(d.text);
+    if (!d.reihe || d.reihe.length !== rechts.length) this.gen(d);
     // Spalten nach der Textlänge; reicht der Platz nicht, wird die Schrift kleiner
     let size = c.size, lw, rw;
     for (let k = 0; k < 8; k++) {
@@ -411,14 +413,11 @@ baustein("zuordnen", {
     const lh = Math.max(9, size * PT * 1.9), luecke = Math.max(22, Math.min(55, c.w - lw - rw - 8));
     const start = Math.max(0, (c.w - (lw + rw + 8 + luecke)) / 2), sw = start + lw + 4, rx = sw + luecke;
     let svg = "";
-    paare.forEach((p, i) => {
-      const y = i * lh + lh / 2;
-      svg += txt(sw - 4, y + size * PT * .3, p[0], { fam: c.fam, size, anchor: "rechts" }) + S.kreis(sw, y, 1, { fill: FARBE.linie, farbe: "none" });
-      const rp = paare[d.reihe[i]];
-      svg += S.kreis(rx, y, 1, { fill: FARBE.linie, farbe: "none" }) + txt(rx + 4, y + size * PT * .3, rp ? rp[1] : "", { fam: c.fam, size });
-    });
-    if (c.loes) paare.forEach((_, i) => { const j = d.reihe.indexOf(i); svg += S.linie(sw + 1.5, i * lh + lh / 2, rx - 1.5, j * lh + lh / 2, { farbe: FARBE.loes, d: .45 }); });
-    return { h: paare.length * lh, svg };
+    const H = paare.length * lh, rh = H / Math.max(1, rechts.length), ry = j => rechts.length === paare.length ? j * lh + lh / 2 : j * rh + rh / 2;
+    paare.forEach((p, i) => { const y = i * lh + lh / 2; svg += txt(sw - 4, y + size * PT * .3, p[0], { fam: c.fam, size, anchor: "rechts" }) + S.kreis(sw, y, 1, { fill: FARBE.linie, farbe: "none" }); });
+    rechts.forEach((_, j) => { const y = ry(j), rp = rechts[d.reihe[j]]; svg += S.kreis(rx, y, 1, { fill: FARBE.linie, farbe: "none" }) + txt(rx + 4, y + size * PT * .3, rp ?? "", { fam: c.fam, size }); });
+    if (c.loes) paare.forEach((p, i) => { const j = d.reihe.indexOf(rechts.indexOf(p[1])); svg += S.linie(sw + 1.5, i * lh + lh / 2, rx - 1.5, ry(j), { farbe: FARBE.loes, d: .45 }); });
+    return { h: H, svg };
   },
 });
 })();

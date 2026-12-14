@@ -22,7 +22,7 @@ for f in glob.glob("js/blatt/sprachen-neu*.js"):
         if len(t) == 13: wb.setdefault(norm(t[0]), set()).update(NEU)
 saetze = lambda x: [s for s in ([x] if "{" in x else []) + re.split(r"(?<=[.?!])\s+", norm(x.replace("\\n", " "))) if s]
 texte = set()
-for f in glob.glob("js/blatt/*.js"):
+for f in glob.glob("js/blatt/*.js") + glob.glob("js/blatt/bwgs/*.js"):
     if "sprachen" in f: continue
     s = open(f, encoding="utf8").read()
     texte.update(re.findall(r'anw:\s*"([^"]+)"', s))

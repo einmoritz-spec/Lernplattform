@@ -1425,6 +1425,7 @@ body.ab-dunkel .ab-bro-stern{background:rgba(40,40,40,.9)}
 .ab-satz-inhalt h3 span{font-size:11.5px;font-weight:600;color:var(--hell)}
 .ab-satz-bild.vs{aspect-ratio:3/2;padding:6px 6px 0}
 .ab-satz-bild.vs svg{width:100%;height:100%;display:block}
+.ab-satz-bild.vs.seite{aspect-ratio:210/297;padding:0}
 .ab-satz-bild.vs text{stroke:none}
 .ab-satz-tag{display:inline-block;margin-right:5px;padding:1px 6px;border-radius:5px;font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.02em;vertical-align:1px;background:var(--flaeche);color:var(--grau)}
 .ab-satz-tag.wissen{background:var(--akzent-hell);color:var(--akzent)}

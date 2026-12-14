@@ -59,11 +59,31 @@ function kvSammlung(id) {
     n: gruppen.reduce((a, x) => a + x.items.length, 0), themen: gruppen.map(x => x.name).join(", "), ansichten: [{ name: "", gruppen }] };
 }
 
+/* ---------- Arbeitsblätter (Duden Basiswissen Deutsch): fertige Blätter aus mehreren Bausteinen, je Bereich ---------- */
+const KL_REIHE = ["1/2", "1", "2", "3", "4"];
+const klSort = l => [...new Set(l.filter(Boolean))].sort((a, b) => KL_REIHE.indexOf(a) - KL_REIHE.indexOf(b));
+const abBlaetter = (fach, bereich) => fach !== "deutsch" ? [] : (AB.BWGS || []).filter(x => x.bereich === bereich)
+  .map(x => ({ ...x, aufgaben: x.aufgaben.filter(a => !AB.bausteinAus?.(a.typ)) })).filter(x => x.aufgaben.length);
+function abSammlung(id) {
+  const [fach, bereich] = id.slice(3).split("/"), bl = abBlaetter(fach, bereich); if (!bl.length) return null;
+  const grNamen = [...new Set(bl.map(x => x.gruppe))];
+  const suchA = a => (a.name + " " + (a.d.anw || "") + " " + JSON.stringify(a.d).replace(/[{}"\[\]:,]+/g, " ")).toLowerCase();
+  const blatt = x => ({ id: "b" + x.nr, name: x.titel, sub: x.aufgaben.length === 1 ? "1 Aufgabe" : x.aufgaben.length + " Aufgaben", kl: x.klasse, tag: x.test ? "Test" : "",
+    typ: x.aufgaben[0].typ, d: x.aufgaben[0].d, bs: x.aufgaben.map(a => ({ typ: a.typ, d: a.d })), titel: x.titel,
+    such: (x.titel + " " + x.gruppe + " " + x.aufgaben.map(suchA).join(" ")).toLowerCase() });
+  const einzeln = x => x.aufgaben.map((a, i) => ({ id: "a" + x.nr + "." + i, name: a.name, sub: x.titel, kl: x.klasse, tag: x.test ? "Test" : "", typ: a.typ, d: a.d, such: (suchA(a) + " " + x.titel).toLowerCase() }));
+  const gruppen = f => grNamen.map(g => ({ name: g, items: bl.filter(x => x.gruppe === g).flatMap(f) }));
+  const kls = klSort(bl.map(x => x.klasse));
+  return { id, name: "Arbeitsblätter", fach, bereich, kl: kls.length > 1 ? kls[0] + "–" + kls[kls.length - 1] : kls[0] || "", quelle: "Duden", n: bl.length,
+    themen: grNamen.join(", "), blaetter: true,
+    ansichten: [{ name: "Blätter", gruppen: gruppen(x => [blatt(x)]) }, { name: "Einzelne Aufgaben", gruppen: gruppen(einzeln) }] };
+}
+
 const cache = new Map();
 AB.sammlungLeeren = () => cache.clear();
 AB.sammlung = id => {
   if (cache.has(id)) return cache.get(id);
-  const c = id.startsWith("ta:") ? (TA.find(x => x.id === id) ? taSammlung(TA.find(x => x.id === id)) : null) : id.startsWith("kv:") ? kvSammlung(id) : null;
+  const c = id.startsWith("ta:") ? (TA.find(x => x.id === id) ? taSammlung(TA.find(x => x.id === id)) : null) : id.startsWith("kv:") ? kvSammlung(id) : id.startsWith("ab:") ? abSammlung(id) : null;
   if (c) c.such = (c.name + " " + c.themen + " " + c.ansichten.flatMap(a => a.gruppen.flatMap(g => g.items.map(x => x.name + " " + (x.sub || "") + " " + (x.tag || "")))).join(" ")).toLowerCase();
   cache.set(id, c); return c;
 };
@@ -76,6 +96,7 @@ AB.sammlungTreffer = (id, q) => { const c = AB.sammlung(id); if (!c) return 0;
 AB.bibExtra = fach => {
   const ber = new Map();
   const zu = (b, o = {}) => { if (!ber.has(b)) ber.set(b, { bereich: b, kl: o.kl || "", neu: !!o.neu, zeilen: [] }); return ber.get(b); };
+  for (const b of [...new Set((AB.BWGS || []).map(x => x.bereich))]) if (AB.sammlung("ab:" + fach + "/" + b)) zu(b).zeilen.push({ art: "sammlung", id: "ab:" + fach + "/" + b });
   if (fach === "mathe") for (const t of TA) if (AB.sammlung(t.id)) zu(t.bereich).zeilen.push({ art: "sammlung", id: t.id });
   for (const [k, es] of kvGruppen()) { if (!k.startsWith(fach + "/")) continue;
     if (es.length >= 2) zu(es[0].ort.bereich).zeilen.push({ art: "sammlung", id: "kv:" + k }); else zu(es[0].ort.bereich).zeilen.push({ art: "blatt", e: es[0] }); }

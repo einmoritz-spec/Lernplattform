@@ -310,7 +310,7 @@ baustein("nomen", {
       const fehl = [], art = w => (ART.find(a => a[0].toLowerCase() === w.toLowerCase()) || [])[1], ohneArt = t => t.replace(/^(der|die|das)\s+/i, "").trim();
       if (d.modus === "artikel") d.items = zeilen(d.eigenART).map(z => { const a = /^(der|die|das)\s+(.+)$/i.exec(z), b = /^(.+?)\s*[,;–-]\s*(der|die|das)$/i.exec(z); if (a) return [a[2].trim(), a[1].toLowerCase()]; if (b) return [b[1].trim(), b[2].toLowerCase()]; fehl.push(z); return null; }).filter(Boolean);
       else if (d.modus === "zusammen") d.items = zeilen(d.eigenZN).map(z => { const m = /^(.+?)\s*\+\s*([^=,;\s]+)\s*(?:[=,;]\s*(.*))?$/.exec(z); if (!m) { fehl.push(z); return null; } const a = ohneArt(m[1]), b = m[2], ar = ((m[3] || "").match(/\b(der|die|das)\b/i) || [])[1] || art(b) || (ZN.find(q => q[1].toLowerCase() === b.toLowerCase()) || [])[2]; if (!ar) { fehl.push(z + " (Artikel fehlt)"); return null; } return [a, b, ar.toLowerCase()]; }).filter(Boolean);
-      else { let n = 0; d.items = zeilen(d.eigenMZ).map(z => { const q = z.split(/\s*[,;–\/-]\s*/).map(ohneArt).filter(Boolean); if (q.length < 2) { fehl.push(z); return null; } return [q[0], q[1], n++ % 4 === 3 ? 1 : 0]; }).filter(Boolean); }
+      else { let n = 0; d.items = zeilen(d.eigenMZ).map(z => { const q = z.split(/\s*[,;–\/]\s*|\s+-\s+/).map(t => t.trim()).filter(Boolean); if (q.length < 2) { fehl.push(z); return null; } return [q[0], q[1], n++ % 4 === 3 ? 1 : 0]; }).filter(Boolean); }
       return fehl;
     },
   },
@@ -459,7 +459,14 @@ baustein("satzzeichen", {
       });
       return { h: Math.max(10, y - 5), svg, br: [] };
     }
-    return zellen(c, it, 82, ([s, z]) => { const tw = txtBreite(s, o); return { svg: txt(0, bh / 2 + K(c) * .35, s, o) + kasten(tw + 2, 0, 8, bh, z, c), h: bh }; }, 6, 4);
+    // Zellen so breit wie der längste Satz; passt er nicht in eine Zeile, stehen die Sätze untereinander und brechen um
+    const zw = Math.max(40, ...it.map(([s]) => txtBreite(s, o) + 12));
+    if (zw > c.w) {
+      let svg = "", y = 0; const br = [];
+      it.forEach(([s, z], i) => { const r = satz([{ t: s + " " }, { box: 8, loes: z }], { w: c.w, size: c.size, fam: c.fam, y0: y, lh: 1.7, loes: c.loes }); svg += hit(i, 0, y, c.w, r.h) + r.svg; y += r.h + 3; br.push(y - 3); });
+      return { h: Math.max(10, y - 3), svg, br };
+    }
+    return zellen(c, it, Math.min(c.w, zw), ([s, z]) => { const tw = txtBreite(s, o); return { svg: txt(0, bh / 2 + K(c) * .35, s, o) + kasten(tw + 2, 0, 8, bh, z, c), h: bh }; }, 6, 4);
   },
 });
 })();
