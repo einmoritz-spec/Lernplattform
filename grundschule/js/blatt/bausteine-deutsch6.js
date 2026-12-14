@@ -36,11 +36,13 @@ baustein("markieren", {
     const teile = mkTeile(d.text), art = d.art || "unter";
     if (d.liste) {
       // Wortliste: Wörter mit Abstand in einem Raster (Komma oder Zeile trennt)
-      const ws = []; for (const t of teile) { const st = t.f ? [t.t] : t.t.split(/[,\n;]+/); st.forEach(w => { w = w.trim(); if (w) ws.push({ t: w, f: t.f }); }); }
+      /* erst an Komma/Zeile trennen, dann je Eintrag die Markierungen – so geht auch ein Teil eines Wortes (T[r]isch) */
+      const ws = String(d.text || "").split(/[,\n;]+/).map(x => x.trim()).filter(Boolean).map(x => ({ teile: mkTeile(x), t: mkTeile(x).map(q => q.t).join("") }));
       const o = { fam: c.fam, size: c.size }, bw = Math.max(16, ...ws.map(w => txtBreite(w.t, o))) + 6, lh = c.size * PT * 2.1, R = raster(ws.length, c.w, bw, 4);
       let svg = "", d0 = c.size * PT;
-      ws.forEach((w, i) => { const p = R.pos(i), x = p.x + (R.zw - txtBreite(w.t, o)) / 2, bl = p.z * lh + lh * .62;
-        svg += txt(x, bl, w.t, o); if (c.loes && w.f) svg += mkZeichen(art, x, bl, txtBreite(w.t, o), d0, w.f); });
+      ws.forEach((w, i) => { const p = R.pos(i), bl = p.z * lh + lh * .62; let x = p.x + (R.zw - txtBreite(w.t, o)) / 2;
+        svg += txt(x, bl, w.t, o);
+        if (c.loes) for (const q of w.teile) { const qw = txtBreite(q.t, o); if (q.f) svg += mkZeichen(art, x, bl, qw, d0, q.f); x += qw; } });
       return { h: R.zeilen * lh, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * lh) };
     }
     // mehrere markierte Wörter: Unterstreichen/Durchstreichen läuft über die Leerzeichen hinweg
@@ -107,7 +109,7 @@ baustein("woerterschlange", {
     const size = c.size * 1.05, o = { fam: c.fam, size, b: true }, sp = c.size * .045, H = size * PT * 2.1;
     let y = 0, svg = ""; const br = [];
     items.forEach(z => {
-      const woerter = z.split(/\s+/).filter(Boolean).map(w => wsSchreib(w, sch)), kette = woerter.join("");
+      const woerter = z.split(/\s+/).map(w => w.replace(/[.,!?;:]+/g, "")).filter(Boolean).map(w => wsSchreib(w, sch)), kette = woerter.join("");
       const zeichen = [...kette], breiten = zeichen.map(ch => txtBreite(ch, o) + sp);
       // in Reihen aufteilen (lange Schlangen brechen an Wortgrenzen um)
       const kopf = d.form === "zeile" ? 0 : H * 1.3, schwanz = d.form === "zeile" ? 0 : H * .9, frei = c.w - kopf - schwanz - 4;
@@ -179,8 +181,22 @@ baustein("geheimschrift", {
     let y = 0, svg = ""; const br = [];
     if (d.schluessel !== false && ["vokale", "schieben", "zahlen"].includes(art)) {
       const paare = art === "vokale" ? Object.entries(VOK).map(([a, b]) => [b.toUpperCase(), a.toUpperCase()]) : art === "schieben" ? ABC.slice(0, 4).map(a => [ABC[(ABC.indexOf(a) + n) % 26], a]) : ABC.slice(0, 4).map((a, i) => [String(i + 1), a]);
-      const t = paare.map(([g, k]) => `${g} → ${k}`).join("   ") + (art !== "vokale" ? "   …" : "");
+      const t = paare.map(([g, k]) => `${g} → ${k}`).join("  ·  ") + (art !== "vokale" ? "  ·  …" : "");
       svg += S.rect(0, 0, c.w, c.size * PT * 2, { d: .3, rx: 1.5, fill: "#f6f7f9" }) + txt(3, c.size * PT * 1.35, t, { ...o, size: c.size * .9 }); y = c.size * PT * 2 + 3;
+    }
+    /* lauter Einzelwörter (Rückwärts, Spiegel, Selbstlaute …): als Raster mit kurzer Schreiblinie daneben */
+    if (art !== "zahlen" && items.length > 2 && items.every(t => !/\s/.test(t))) {
+      const sp = 3, gap = 5, cw = (c.w - gap * (sp - 1)) / sp, codes = items.map(t => gsCode(t, art, n)), ww = Math.max(...codes.map(t => txtBreite(t, o))) + 3;
+      const Lt = AB.lineatur(la, Math.max(10, cw - ww), 1), zh = Math.max(Lt.h, c.size * PT * 1.6) + 3;
+      items.forEach((t, i) => {
+        const x = (i % sp) * (cw + gap), yy = y + Math.floor(i / sp) * zh, bl = yy + (Lt.grund?.[0] ?? Lt.h * .7);
+        if (art === "spiegel") { const tw = txtBreite(codes[i], o); svg += `<g transform="translate(${r2(x + tw)} 0) scale(-1 1)">${txt(0, bl, codes[i], o)}</g>`; }
+        else svg += AB.txPause(() => txt(x, bl, codes[i], o));
+        svg += `<g transform="translate(${r2(x + ww)} ${r2(yy)})">${Lt.svg}${c.loes ? AB.loesAufLinien(t, Lt, la, { ...c, w: cw - ww }) : ""}</g>`;
+        if (i % sp === sp - 1 || i === items.length - 1) br.push(yy + zh - 3);
+      });
+      y += Math.ceil(items.length / sp) * zh + 1;
+      return { h: Math.max(8, y - 4), svg, br };
     }
     items.forEach(t => {
       if (art === "zahlen") {
