@@ -600,7 +600,7 @@ const SYM = {
   rechnen: ["Rechnen", RR(3.5, 3.5, 17, 17, 2.5) + "M7 8.5h4M9 6.5v4M13.5 8.5h3.5M7.4 14l3.2 3.2M10.6 14l-3.2 3.2M13.5 14.6h3.5M13.5 17h3.5", 24, "Rechne."],
   zeichnen: ["Zeichnen", "M2.5 18.5h19L12 7.5zM9.4 18.5a2.6 2.6 0 0 1 5.2 0M12 13.2v1.3", 24, "Zeichne mit Lineal oder Geodreieck."],
   malen: ["Malen", "M20 3.5c-1 3.1-5 8-8.2 10.5l-2.3-2.3C12 8.5 16.9 4.5 20 3.5zM9.2 12.3c-2.2 0-3.7 1.5-3.7 3.5 0 1.4-.8 2.6-2.1 3.2 3.4 1.1 8.1-.1 8.1-4.4", 24, "Male aus."],
-  schneiden: ["Ausschneiden", KR(5.8, 6.5, 2.8) + KR(5.8, 17.5, 2.8) + "M8.2 8.1 21 17c-3 .6-6.6-.4-9-2.6M8.2 15.9 21 7c-3-.6-6.6.4-9 2.6", 24, "Schneide aus."],
+  schneiden: ["Ausschneiden", "M1.7 8a2.9 2.9 0 1 1 5.8 0a2.9 2.9 0 1 1 -5.8 0zM2.9 8a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0zM6.87 7.98L21.68 15.7A0.66 0.66 0 0 1 21.12 16.9L5.73 10.42zM1.7 16a2.9 2.9 0 1 1 5.8 0a2.9 2.9 0 1 1 -5.8 0zM2.9 16a1.7 1.7 0 1 0 3.4 0a1.7 1.7 0 1 0 -3.4 0zM5.73 13.58L21.12 7.1A0.66 0.66 0 0 1 21.68 8.3L6.87 16.02zM11.63 12a0.62 0.62 0 1 0 1.24 0a0.62 0.62 0 1 0 -1.24 0zM11.63 12a0.62 0.62 0 1 0 1.24 0a0.62 0.62 0 1 0 -1.24 0z", 24, "Schneide aus.", true],
   kleben: ["Kleben", "M4 15.3 11.1 8.3 15.7 12.9 8.7 20zM11.7 8.9 14.2 6.4C15.5 5.1 18.9 8.5 17.6 9.8L15.1 12.3M7.9 11.4 12.6 16.1M15 20.5h5.5", 24, "Klebe auf."],
   // Erkunden und Üben
   beobachten: ["Beobachten", "M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" + KR(12, 12, 3), 24, "Beobachte genau."],
@@ -614,6 +614,8 @@ const SYM = {
 function symbol(name, xx, y, g = 6, farbe = FARBE.linie) {
   const s = SYM[name]; if (!s) return "";
   const raster = s[2] || 10, k = g / raster;
+  // gefüllte Symbole (Schere): Fläche statt Linie
+  if (s[4]) return `<g transform="translate(${r2(xx)} ${r2(y)}) scale(${r2(k * 1000) / 1000})"><path d="${s[1]}" fill="${farbe}" stroke="none"/></g>`;
   return `<g transform="translate(${r2(xx)} ${r2(y)}) scale(${r2(k * 1000) / 1000})"><path d="${s[1]}" fill="none" stroke="${farbe}" stroke-width="${r2(1.55 * raster / 24)}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
 }
 /* Smileys für die Selbsteinschätzung */
