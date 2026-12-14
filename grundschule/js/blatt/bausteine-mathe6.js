@@ -184,11 +184,12 @@ const EBENEN = {
 };
 /* Wiederholte Figuren werden gedreht (ebene) bzw. anders proportioniert (Körper),
    damit mehr Aufgaben als Figuren möglich sind und die Kinder die Form auch in anderer Lage erkennen */
-const DREH = [0, 180, 90, 45, 270, 135];
+const DREH = [180, 90, 45, 30, 135, 270];
+const SYMM = { Quadrat: 90, Rechteck: 180, Raute: 180, Parallelogramm: 180, Sechseck: 60, Achteck: 45 };  // Drehung, nach der die Figur gleich aussieht
 const STRECK = [[1, 1], [.78, 1.2], [1.2, .8], [.7, .7], [.9, 1.3]];
 function figurVariante(svg, x, y, v, eben, name) {
   if (!v) return svg;
-  if (eben) { const a = name === "Kreis" ? 0 : DREH[v % DREH.length] || 90; return name === "Kreis" ? `<g transform="translate(${r2(x)} ${r2(y)}) scale(.75) translate(${r2(-x)} ${r2(-y)})">${svg}</g>` : `<g transform="rotate(${a} ${r2(x)} ${r2(y)})">${svg}</g>`; }
+  if (eben) { const sym = SYMM[name] || 360, wege = DREH.filter(a => a % sym), a = wege.length ? wege[(v - 1) % wege.length] : 0; return name === "Kreis" ? `<g transform="translate(${r2(x)} ${r2(y)}) scale(.75) translate(${r2(-x)} ${r2(-y)})">${svg}</g>` : `<g transform="rotate(${a} ${r2(x)} ${r2(y)})">${svg}</g>`; }
   const [sx, sy] = name === "Würfel" || name === "Kugel" ? [.75, .75] : STRECK[v % STRECK.length];
   return `<g transform="translate(${r2(x)} ${r2(y)}) scale(${sx} ${sy}) translate(${r2(-x)} ${r2(-y)})">${svg}</g>`;
 }
@@ -227,16 +228,22 @@ const KOERPER = {
       + kante([x - w, bot], [x, sp], f) + kante([x + w, bot], [x, sp], f); },
 };
 const FKANTEN = { Würfel: [8, 12, 6], Quader: [8, 12, 6], Pyramide: [5, 8, 5], Prisma: [6, 9, 5] }, KNAME = { Prisma: "Dreiecksprisma", Pyramide: "Pyramide (Quadratgrund)" };
+const koeWahlHtml = (k, keys, d) => `<div class="ab-seg mehr raster" style="--sp:${k === "ebenenWahl" ? 2 : 3}" data-mehrliste="${k}">${keys.map(x => `<button data-v="${x}" class="${(d[k] || []).includes(x) ? "an" : ""}">${KNAME[x] && x === "Pyramide" ? x : KNAME[x] || x}</button>`).join("")}</div>`;
 baustein("koerper", {
   name: "Figuren und Körper", kat: "mathe", such: "körper figuren würfel quader kugel zylinder kegel pyramide dreieck viereck kreis ecken kanten flächen benennen geometrie",
   ic: "M12 3l7 4v8l-7 4-7-4V7zM5 7l7 4 7-4M12 11v8",
-  neu: () => ({ anw: "Wie heißt die Figur? Schreibe den Namen.", modus: "ebenen", n: 4, items: [], wortspeicher: true, lin: "" }),
+  neu: () => ({ anw: "Wie heißt die Figur? Schreibe den Namen.", modus: "ebenen", wahl: "alle", n: 4, items: [], wortspeicher: true, lin: "" }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["ebenen", "Ebene Figuren benennen"], ["koerper", "Körper benennen"], ["zaehlen", "Ecken, Kanten, Flächen zählen"]], gen: true },
     // mehr Aufgaben als Figuren: erst jede einmal, dann Wiederholungen in anderer Lage bzw. Form
+    { t: "wahl", k: "wahl", l: "Welche Figuren?", o: [["alle", "Alle gemischt"], ["selbst", "Selbst auswählen"]], gen: true, wenn: d => d.modus !== "zaehlen" },
+    { t: "eigen", k: "ebenenWahl", l: "", wenn: d => d.modus === "ebenen" && d.wahl === "selbst", html: d => koeWahlHtml("ebenenWahl", Object.keys(EBENEN), d) },
+    { t: "eigen", k: "koerperWahl", l: "", wenn: d => d.modus === "koerper" && d.wahl === "selbst", html: d => koeWahlHtml("koerperWahl", Object.keys(KOERPER), d) },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 24, gen: true, wenn: d => d.modus !== "zaehlen" }, { t: "wuerfel", wenn: d => d.modus !== "zaehlen" },
     { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "zaehlen" }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus !== "zaehlen" }],
   gen(d) {
-    const pool = d.modus === "ebenen" ? Object.keys(EBENEN) : Object.keys(KOERPER); const n = Math.max(2, d.n || 4); d.n = n; const it = [];
+    const alle = d.modus === "ebenen" ? Object.keys(EBENEN) : Object.keys(KOERPER), wk = d.modus === "ebenen" ? "ebenenWahl" : "koerperWahl";
+    if (d.wahl === "selbst" && !(d[wk] || []).some(k => alle.includes(k))) d[wk] = alle.slice(0, 4);
+    const pool = d.wahl === "selbst" ? alle.filter(k => d[wk].includes(k)) : alle; const n = Math.max(2, d.n || 4); d.n = n; const it = [];
     while (it.length < n) { const m = mischen(pool); if (it.length && m[0] === it[it.length - 1]) m.push(m.shift()); it.push(...m); } d.items = it.slice(0, n);
     // Aufgabenstellung passend zur Aufgabe (eigene Formulierungen bleiben)
     const STD = { ebenen: "Wie heißt die Figur? Schreibe den Namen.", koerper: "Wie heißt der Körper? Schreibe den Namen.", zaehlen: "Zähle die Ecken, Kanten und Flächen." };
