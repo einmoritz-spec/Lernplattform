@@ -1202,8 +1202,10 @@ body.ab-sym-setzen .ab-seite{cursor:crosshair}
 @media screen {
 body.ab-dunkel:has(.ab-rahmen){--papier:#26292d;--karte:#2e3237;--tinte:#e4e7eb;--grau:#a2a9b3;--hell:#7f8792;--linie:#41464d;--flaeche:#373b41;--akzent-hell:#2b3b55;background:#1d1f22;color-scheme:dark}
 body.ab-dunkel .ab-mitte{background:#1d1f22}
-body.ab-dunkel .ab-seite{background:#a9adb2;box-shadow:0 2px 18px rgba(0,0,0,.55)}
-body.ab-dunkel .ab-seite>svg{filter:brightness(.7) contrast(1.08)}
+body.ab-dunkel .ab-seite{background:#2b2e33;box-shadow:0 2px 18px rgba(0,0,0,.6)}
+/* Blatt dunkel, Schrift hell: Zeichnung umkehren (Farben bleiben durch die Farbdrehung erhalten), Bilder wieder zurück */
+body.ab-dunkel .ab-seite>svg{filter:invert(.9) hue-rotate(180deg)}
+body.ab-dunkel .ab-seite>svg image{filter:invert(1) hue-rotate(180deg) brightness(.86)}
 body.ab-dunkel .ab-kopf,body.ab-dunkel .ab-bib,body.ab-dunkel .ab-eig,body.ab-dunkel .ab-pop,body.ab-dunkel .ab-sympop,body.ab-dunkel .ab-bandpop{background:var(--karte);color:var(--tinte);border-color:var(--linie)}
 body.ab-dunkel .ab-rahmen input,body.ab-dunkel .ab-rahmen textarea,body.ab-dunkel .ab-rahmen select,body.ab-dunkel .ab-pop input,body.ab-dunkel .ab-pop textarea{background:#24272b;color:var(--tinte);border-color:var(--linie)}
 body.ab-dunkel .ab-seg,body.ab-dunkel .ab-schnell button,body.ab-dunkel .ab-bib-suche{background:#24272b;border-color:var(--linie)}
