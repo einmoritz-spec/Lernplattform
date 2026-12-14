@@ -17,6 +17,7 @@ const IC = {
   rueck: '<svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>',
   vor: '<svg viewBox="0 0 24 24"><path d="M15 14l5-5-5-5"/><path d="M20 9H9a5 5 0 0 0 0 10h3"/></svg>',
   auge: '<svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+  augeZu: '<svg viewBox="0 0 24 24"><path d="M3 12s1.4-2.4 4-4.4M10.3 5.2c.6-.1 1.1-.2 1.7-.2 6 0 10 7 10 7s-.9 1.6-2.7 3.4M17.2 17.3C15.7 18.3 14 19 12 19c-6 0-10-7-10-7"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2M3 3l18 18"/></svg>',
   teilen: '<svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>',
   sichern: '<svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
   laden: '<svg viewBox="0 0 24 24"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg>',
@@ -950,7 +951,7 @@ function bibMenue(ev, el) {
   const rec = recVon({ neu: typ, preset: el.dataset.preset, vor: el.dataset.vor, el }), einfach = !el.dataset.preset && !el.dataset.vor;
   ev.preventDefault(); $(".ab-pop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-pop ab-kmenue";
-  pop.innerHTML = `<div class="ab-km-liste">` + (rec ? `<button data-bm="fav">${svgP(RAIL_EXTRA.fav[1])}<span>${istFav(rec) ? "Aus Favoriten entfernen" : "Zu Favoriten"}</span></button>` : "") + (einfach ? `<button data-bm="aus">${IC.muell}<span>Löschen</span><small>blendet aus, wiederherstellen im Verzeichnis</small></button><button data-bm="verz">${IC.kategorie}<span>Baustein-Verzeichnis öffnen</span></button>` : "") + `</div>`;
+  pop.innerHTML = `<div class="ab-km-liste">` + (rec ? `<button data-bm="fav">${svgP(RAIL_EXTRA.fav[1])}<span>${istFav(rec) ? "Aus Favoriten entfernen" : "Zu Favoriten"}</span></button>` : "") + (einfach ? `<button data-bm="aus">${IC.augeZu}<span>Ausblenden</span></button><button data-bm="verz">${IC.kategorie}<span>Baustein-Verzeichnis öffnen</span></button>` : "") + `</div>`;
   document.body.appendChild(pop);
   pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, ev.clientX)) + "px"; pop.style.top = Math.max(8, Math.min(innerHeight - pop.offsetHeight - 8, ev.clientY)) + "px";
   const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
@@ -965,9 +966,9 @@ function bausteineIn(h) {
   const stat = d => bbWeg(d.typ) ? "weg" : bbAus(d.typ) ? "aus" : "an", n = { an: 0, aus: 0, weg: 0 }; alle.forEach(d => n[stat(d)]++);
   const treffer = d => (bbF === "alle" ? stat(d) !== "weg" : stat(d) === bbF) && (!q || (d.name + " " + (d.such || "")).toLowerCase().includes(q));
   const karte = d => { const st = stat(d); return `<div class="ab-bbk ${st}" data-typ="${d.typ}"><span class="ab-bbk-ic"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg></span><b>${esc(d.name)}</b>
-      <span class="ab-bbk-wz">${st === "weg" ? `<button data-bb="an" class="ab-bbk-knopf">Wiederherstellen</button>` : `<button data-bb="${st === "an" ? "aus" : "an"}" class="ab-bbk-auge ${st === "an" ? "an" : ""}" data-tip="${st === "an" ? "Im Editor sichtbar – ausblenden" : "Ausgeblendet – einblenden"}">${IC.auge}</button>${st === "aus" ? `<button data-bb="weg" class="ab-bbk-muell" data-tip="Endgültig löschen">${IC.muell}</button>` : ""}`}</span></div>`; };
+      <span class="ab-bbk-wz">${st === "weg" ? `<button data-bb="an" class="ab-bbk-knopf">Wiederherstellen</button>` : `<button data-bb="${st === "an" ? "aus" : "an"}" class="ab-bbk-auge ${st === "an" ? "an" : ""}" data-tip="${st === "an" ? "Ausblenden" : "Einblenden"}">${st === "an" ? IC.auge : IC.augeZu}</button>${st === "aus" ? `<button data-bb="weg" class="ab-bbk-muell" data-tip="Endgültig löschen">${IC.muell}</button>` : ""}`}</span></div>`; };
   const gruppen = KAT.map(([k, nm]) => [k, nm, alle.filter(d => d.kat === k && treffer(d))]).filter(g => g[2].length);
-  h.innerHTML = `<h2>Baustein-Verzeichnis</h2><p class="ab-bb-intro">Alle Bausteine des Editors. Was du dort löschst, wird hier zuerst nur ausgeblendet. Endgültig löschen kannst du ausgeblendete Bausteine nur hier.</p>
+  h.innerHTML = `<h2>Baustein-Verzeichnis</h2>
     <div class="ab-alle-leiste"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBbSuche" placeholder="Baustein suchen" value="${esc(bbQ || "")}"></div>
     <div class="ab-seg klein" data-bbf>${[["alle", "Alle"], ["an", `Sichtbar ${n.an}`], ["aus", `Ausgeblendet ${n.aus}`], ["weg", `Gelöscht ${n.weg}`]].map(([v, t]) => `<button data-v="${v}" class="${bbF === v ? "an" : ""}">${t}</button>`).join("")}</div>
     ${n.aus ? `<button class="ab-bbk-knopf" data-bb-alle="an">Alle einblenden</button>` : ""}</div>
@@ -1071,8 +1072,10 @@ function bibEl(d) {
   const v = varianten(d); if (!v) return bibElNur(d);
   const id = "v:" + d.typ;
   const el = ([wert, name]) => `<button class="ab-bib-el ab-var-el" data-typ="${d.typ}" data-vor="${esc(JSON.stringify({ [v.k]: wert }))}" data-such="${esc((String(name) + " " + d.name).toLowerCase())}">${esc(String(name).replace(/<[^>]+>/g, ""))}</button>`;
-  const inhalt = v.gruppen.length === 1 ? v.gruppen[0][1].map(el).join("")
-    : v.gruppen.map(([g, os]) => `<div class="ab-kat ab-unterkat ab-var-gr ${bibOffen.has(id + "/" + g) ? "offen" : ""}" data-kat="${esc(id + "/" + g)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(g)}<span>${os.length}</span></button><div class="ab-kat-inhalt">${os.map(el).join("")}</div></div>`).join("");
+  // Untergruppen nie als weitere Klappmenüs: kleine Zwischentitel; bei Gruppen mit je nur einem Eintrag ganz flach
+  const flach = v.gruppen.length === 1 || v.n < v.gruppen.length * 2;
+  const inhalt = flach ? v.gruppen.flatMap(g => g[1]).map(el).join("")
+    : v.gruppen.map(([g, os]) => `<div class="ab-var-grp"><div class="ab-var-zw">${esc(g)}</div>${os.map(el).join("")}</div>`).join("");
   return `<div class="ab-kat ab-var ${bibOffen.has(id) ? "offen" : ""}" data-kat="${id}"><div class="ab-var-zeile">${bibElNur(d)}<button class="ab-kat-kopf ab-var-auf" aria-label="Auswahl">${IC.pfeil}</button></div><div class="ab-kat-inhalt ab-var-liste">${inhalt}</div></div>`;
 }
 /* Suche: Untermenüs nur aufklappen, wenn eine Auswahl darin passt; der Baustein selbst bleibt dann sichtbar */
@@ -1081,6 +1084,7 @@ function varSuche(wurzel, q) {
     const tr = !!q && $$(".ab-var-el:not([hidden])", v).length > 0;
     v.classList.toggle("treffer", tr);
     if (tr) { v.querySelector(".ab-var-zeile>.ab-bib-el").hidden = false; v.hidden = false; }
+    $$(".ab-var-grp", v).forEach(g => g.hidden = !!q && !$$(".ab-var-el:not([hidden])", g).length);
   });
 }
 /* ---------- Bausteine links: Fächerleiste (Rail) + flache Liste des gewählten Fachs ----------
@@ -1145,6 +1149,13 @@ function bibDaten() {
   for (const [k, n] of KAT) {
     const ds = Object.values(B).filter(d => d.kat === k && !d.versteckt && !bbAus(d.typ));
     const gr = unterGruppen(k, ds);
+    if (k === "material" && AB.materialBereiche && ds.some(d => d.typ === "material")) {
+      const ic = B.material.ic, rest = ds.filter(d => d.typ !== "material");
+      const bereiche = AB.materialBereiche().map(([bn, el]) => ({ name: bn, id: "material/" + bn,
+        recs: el.map(([id, nm]) => ({ typ: "material", vor: JSON.stringify({ blatt: id }), name: nm, ic, such: (nm + " " + bn + " material").toLowerCase() })) }));
+      if (rest.length) bereiche.push({ name: "Weitere", id: "material/weitere", ds: rest });
+      out.push({ key: k, name: n, bereiche }); continue;
+    }
     const bereiche = gr ? gr.map(([gn, el]) => ({ name: gn, id: k + "/" + gn, ds: el })) : ds.length ? [{ name: "", id: k, ds }] : [];
     if (k === "sache" && tf.get(SACHE_FACH)) bereiche.push(...thBer(SACHE_FACH, tf.get(SACHE_FACH)));
     if (bereiche.length) out.push({ key: k, name: n, bereiche });
@@ -1153,7 +1164,7 @@ function bibDaten() {
   out.forEach(f => f.n = f.eigene ? f.eigene.length : f.bereiche.reduce((a, b) => a + (b.ds || b.recs).length, 0));
   return out;
 }
-const berEls = b => b.ds ? b.ds.map(bibEl).join("") : b.recs.map(r => `<button class="ab-bib-el" data-typ="${r.typ}" data-preset="${r.preset}" data-such="${esc(r.such)}">${svgP(r.ic)}${esc(r.name)}</button>`).join("");
+const berEls = b => b.ds ? b.ds.map(bibEl).join("") : b.recs.map(r => `<button class="ab-bib-el" data-typ="${r.typ}"${r.preset ? ` data-preset="${r.preset}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""} data-such="${esc(r.such)}">${svgP(r.ic)}${esc(r.name)}</button>`).join("");
 function fachHtml(f) {
   let inhalt;
   if (f.eigene) inhalt = `<div class="ab-ber-flat">${f.eigene.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}">${svgP(B[e.typ]?.ic)}<span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div>`;

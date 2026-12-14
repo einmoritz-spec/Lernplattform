@@ -1103,6 +1103,9 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-var-gr{margin-left:0!important}
 .ab-var-gr>.ab-kat-kopf{font-size:11.5px!important;padding:4px 6px!important}
 .ab-var-gr>.ab-kat-inhalt{padding-left:10px}
+.ab-var-grp[hidden]{display:none}
+.ab-var-zw{font-size:10.5px;font-weight:800;letter-spacing:.02em;color:var(--hell);padding:8px 8px 2px;line-height:1.25}
+.ab-var-grp:first-child>.ab-var-zw{padding-top:3px}
 /* Aufgabennummern: Klick öffnet die Darstellungswahl */
 .ab-zone.nr{cursor:pointer;border-radius:50%}
 .ab-zone.nr:hover{background:rgba(45,108,223,.12)}
@@ -1336,3 +1339,6 @@ body.ab-dunkel .ab-bro-stern{background:rgba(40,40,40,.9)}
 .ab-bs.frei .ab-zone.text{cursor:text}
 /* Eingabefelder auf dem Blatt im dunklen Modus wie das Blatt selbst */
 @media screen{body.ab-dunkel .ab-inline-ce,body.ab-dunkel .ab-elinline span,body.ab-dunkel .ab-grinline div{filter:invert(1) hue-rotate(180deg) contrast(.78) brightness(1.36)}}
+
+/* Material: lange Blattnamen – eine Spalte */
+.ab-bib .ab-fach[data-fach="material"] .ab-ber>.ab-kat-inhalt{grid-template-columns:1fr}
