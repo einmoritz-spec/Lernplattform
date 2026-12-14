@@ -211,12 +211,15 @@ baustein("buchstabensalat", {
 });
 
 /* ---------- Sätze ordnen ---------- */
-function satzGen(d) { d.mix = String(d.saetze || "").split("\n").map(s => s.trim()).filter(Boolean).map(s => { const w = s.split(/\s+/); let m = w; for (let i = 0; i < 20 && m.join(" ") === w.join(" ") && w.length > 1; i++) m = mischen(w); return m; }); }
+/* Satz mit „|“: Satzglieder als Blöcke (die schüler der 3b | besuchen | heute | den zoo) – Lösung mit großem Anfang und Punkt */
+const satzTeile = s => s.includes("|") ? s.replace(/[.!?]\s*$/, "").split("|").map(t => t.trim()).filter(Boolean) : s.split(/\s+/);
+const satzLoes = s => { if (!s.includes("|")) return s; const z = (s.match(/[.!?]\s*$/) || ["."])[0].trim(), t = satzTeile(s).join(" "); return t.charAt(0).toUpperCase() + t.slice(1) + z; };
+function satzGen(d) { d.mix = String(d.saetze || "").split("\n").map(s => s.trim()).filter(Boolean).map(s => { const w = satzTeile(s); let m = w; for (let i = 0; i < 20 && m.join(" ") === w.join(" ") && w.length > 1; i++) m = mischen(w); return m; }); }
 baustein("satzbau", {
   name: "Sätze ordnen", kat: "deutsch", such: "satzbau wörter ordnen satz", ic: "M3 6h5v4H3zM10 6h4v4h-4zM16 6h5v4h-5zM3 16h18",
   neu: () => ({ anw: "Ordne die Wörter zu einem Satz.", saetze: "Der Hund spielt im Garten.\nIm Herbst fallen die Blätter.\nWir lesen ein spannendes Buch.", lin: "", plus: 0 }),
   anw: "Ordne die Wörter zu einem Satz.",
-  f: [{ t: "lang", k: "saetze", l: "Sätze (je Zeile einer)", zeilen: 5, gen: true }, { t: "lin", k: "lin", l: "Lineatur" }, { t: "zahl", k: "plus", l: "Zusätzliche Zeilen je Satz", min: 0, max: 6 }, { t: "wuerfel" }],
+  f: [{ t: "lang", k: "saetze", l: "Sätze (je Zeile einer; Satzglieder als Blöcke mit | trennen)", zeilen: 5, gen: true }, { t: "lin", k: "lin", l: "Lineatur" }, { t: "zahl", k: "plus", l: "Zusätzliche Zeilen je Satz", min: 0, max: 6 }, { t: "wuerfel" }],
   gen: satzGen,
   render(d, c) {
     const ss = String(d.saetze || "").split("\n").map(s => s.trim()).filter(Boolean);
@@ -227,8 +230,8 @@ baustein("satzbau", {
       let xx = 0, zy = y; const bh = c.size * PT * 1.5;
       for (const w of d.mix[i]) { const bw = txtBreite(w, o) + 4; if (xx + bw > c.w) { xx = 0; zy += bh + 2; } svg += S.rect(xx, zy, bw, bh, { d: .3, rx: 1 }) + txt(xx + 2, zy + bh * .72, w, o); xx += bw + 2.5; }
       y = zy + bh + 2;
-      const Lt = AB.lineatur(art, c.w, Math.max(1, Math.ceil(txtBreite(s, { fam: c.fam, size: AB.lineaturGroesse(art, c.fam, c.size) }) / c.w)) + (+d.plus || 0));
-      svg += `<g transform="translate(0 ${r2(y)})">${Lt.svg}${c.loes ? AB.loesAufLinien(s, Lt, art, c) : ""}</g>`;
+      const sl = satzLoes(s), Lt = AB.lineatur(art, c.w, Math.max(1, Math.ceil(txtBreite(sl, { fam: c.fam, size: AB.lineaturGroesse(art, c.fam, c.size) }) / c.w)) + (+d.plus || 0));
+      svg += `<g transform="translate(0 ${r2(y)})">${Lt.svg}${c.loes ? AB.loesAufLinien(sl, Lt, art, c) : ""}</g>`;
       zonen.push({ t: "lin", k: "lin", x: 0, y, w: c.w, h: Lt.h });
       y += Lt.h + 5; br.push(y - 5);
     });

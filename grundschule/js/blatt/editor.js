@@ -566,6 +566,7 @@ function auswahlFelder() {
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
   if (b.frei) hinten.push({ t: "knopf", a: "ablauf", l: "Zurück in den Ablauf" });
   if (AB.lesehilfeVon?.(doc, {})) hinten.push({ t: "an", k: "lhAus", l: "Ohne Lesehilfe" });
+  if (b.herkunft) hinten.push({ t: "an", k: "herkunftAus", l: "Ohne Quellenangabe" });
   // mehrere Teile (Häuser, Quadrate, Mauern …): Teilaufgaben a), b), c) einschaltbar
   // Ein Feld in einer Zeile: „a), b), c)“ Aus | Teil | Reihe | Spalte
   if (teileMoeglich(b)) {
@@ -1046,9 +1047,9 @@ const UNTER = {
   deutsch: [
     ["Lesen und Schreiben lernen", ["anlaut", "silben", "reime", "buchstabensalat"]],
     ["Lesen", ["lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],
-    ["Texte schreiben", ["schreibplan", "bildergeschichte", "comic"]],
+    ["Texte schreiben", ["umschreiben", "schreibplan", "bildergeschichte", "comic"]],
     ["Rechtschreiben", ["rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
-    ["Sprache untersuchen", ["wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld", "nomen", "steigern", "konjugieren", "satzzeichen"]],
+    ["Sprache untersuchen", ["markieren", "wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld", "nomen", "steigern", "konjugieren", "satzzeichen"]],
     ["Sprechen und Zuhören", []],
   ],
 };
@@ -1292,6 +1293,17 @@ function sammlungOeffnen(el, q) {
   if (el.dataset.samml) { const c = AB.sammlung(el.dataset.samml); if (c) sammlungPopup({ ...c, zul: sammlRec(c.id) }, { q: frage && AB.sammlungTreffer(c.id, frage.toLowerCase()) ? frage : "" }); }
   else { const c = satzCfg(el.dataset.satz); if (c) sammlungPopup(c); }
 }
+/* Vorschau eines fertigen Blatts (mehrere Bausteine): erste Seite, wie sie eingefügt aussehen würde */
+function blattVorschau(x) {
+  const key = "bv:" + x.id + ":" + (doc?.s?.klasse || "") + (doc?.s?.lin || "");
+  if (vorschauCache.has(key)) return vorschauCache.get(key);
+  try {
+    const t = { ...JSON.parse(JSON.stringify(doc)), id: "bv", name: x.titel || x.name, frei: [] };
+    t.s.titel = x.titel || x.name;
+    t.bs = x.bs.map((y, i) => { const b = neuerBaustein(y.typ); Object.assign(b, JSON.parse(JSON.stringify(y.d))); if (i < x.bs.length - 1) delete b.herkunft; B[y.typ].gen?.(b); return b; });
+    return vorschau(t, key);
+  } catch (e) { console.warn(e); return ""; }
+}
 function sammlungPopup(cfg, o = {}) {
   $(".ab-satz-bg")?.remove();
   const w = AB.masse(doc?.s || {}).W - 2 * (doc?.s?.rand ?? 14);
@@ -1300,8 +1312,11 @@ function sammlungPopup(cfg, o = {}) {
   if (q) ans = Math.max(0, cfg.ansichten.findIndex(a => a.gruppen.some(g => g.items.some(x => (x.such + " " + g.name.toLowerCase()).includes(q)))));
   const alleItems = () => cfg.ansichten.flatMap(a => a.gruppen.flatMap(g => g.items));
   const gew = new Set(cfg.vorwahl ? alleItems().map(x => x.id) : []);
-  const kls = [...new Set(cfg.ansichten.flatMap(a => a.gruppen.map(g => g.kl).filter(Boolean)))].sort();
-  if (kls.length > 1 && kls.includes(String(doc?.s?.klasse || ""))) kl = String(doc.s.klasse);
+  const KLR = ["1/2", "1", "2", "3", "4"];
+  const kls = [...new Set(cfg.ansichten.flatMap(a => a.gruppen.flatMap(g => [g.kl, ...g.items.map(x => x.kl)]).filter(Boolean)))].sort((a, b) => KLR.indexOf(a) - KLR.indexOf(b));
+  /* „1/2“ passt zu Blattklasse 1 und 2 */
+  const klPasst = (x, k) => !k || !x || x === k || x.split("/").includes(k) || k.split("/").includes(x);
+  { const bk = String(doc?.s?.klasse || ""); if (kls.length > 1 && bk) kl = kls.find(k => k === bk) || kls.find(k => klPasst(k, bk)) || ""; }
   const viele = alleItems().length > 8;
   const ov = document.createElement("div"); ov.className = "ab-satz-bg";
   const seg = (k, opts, akt) => `<div class="ab-seg klein" data-sk="${k}">${opts.map(([v, n]) => `<button data-v="${esc(v)}" class="${akt === v ? "an" : ""}">${esc(n)}</button>`).join("")}</div>`;
@@ -1312,16 +1327,16 @@ function sammlungPopup(cfg, o = {}) {
     <div class="ab-satz-filter"></div><div class="ab-satz-inhalt"></div>
     <div class="ab-satz-fuss"><button class="ab-satz-alle" data-sa="alle"></button><span></span><button class="knopf haupt" data-sa="ein"></button></div></div>`;
   const optEl = $(".ab-satz-opt", ov), filterEl = $(".ab-satz-filter", ov), inhalt = $(".ab-satz-inhalt", ov), inp = $(".ab-satz-suche input", ov);
-  const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) return; io.unobserve(en.target); const x = sicht().find(y => y.id === en.target.dataset.vs); if (x) en.target.innerHTML = vorschauSvg({ typ: x.typ, vor: JSON.stringify(x.d) }, w); }), { root: inhalt, rootMargin: "300px" });
-  const gruppen = () => cfg.ansichten[ans].gruppen.filter(g => (!chip || g.name === chip) && (!kl || !g.kl || g.kl === kl))
-    .map(g => ({ ...g, items: q ? g.items.filter(x => (x.such + " " + g.name.toLowerCase()).includes(q)) : g.items })).filter(g => g.items.length);
+  const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) return; io.unobserve(en.target); const x = sicht().find(y => y.id === en.target.dataset.vs); if (x) en.target.innerHTML = x.bs ? blattVorschau(x) : vorschauSvg({ typ: x.typ, vor: JSON.stringify(x.d) }, w); }), { root: inhalt, rootMargin: "300px" });
+  const gruppen = () => cfg.ansichten[ans].gruppen.filter(g => (!chip || g.name === chip) && (q || klPasst(g.kl, kl)))
+    .map(g => ({ ...g, items: g.items.filter(x => q ? (x.such + " " + g.name.toLowerCase()).includes(q) : klPasst(x.kl, kl)) })).filter(g => g.items.length);
   const sicht = () => gruppen().flatMap(g => g.items);
   const bildVon = x => { const e = cfg.ref && AB.materialSatz(x.d.blatt); return AB.materialBild(e ? AB.materialBlatt(e, x.d.seite, rv, rf) : x.id); };
   const karte = x => `<button class="ab-satz-k${gew.has(x.id) ? " an" : ""}${x.tag === "Wissen" ? " zeile" : ""}" data-id="${esc(x.id)}">${x.typ === "material"
       ? `<span class="ab-satz-bild" style="aspect-ratio:1/${x.r}"><img src="${bildVon(x)}" alt="" loading="lazy" draggable="false"></span>`
-      : `<span class="ab-satz-bild vs" data-vs="${esc(x.id)}"></span>`}<i class="ab-satz-haken"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>${x.tag ? `<em class="ab-satz-tag ${esc(x.tag.toLowerCase().replace(/[^a-zäöü]/g, ""))}">${esc(x.tag)}</em>` : ""}${esc(x.name)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ""}</button>`;
+      : `<span class="ab-satz-bild vs${x.bs ? " seite" : ""}" data-vs="${esc(x.id)}"></span>`}<i class="ab-satz-haken"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>${x.tag ? `<em class="ab-satz-tag ${esc(x.tag.toLowerCase().replace(/[^a-zäöü]/g, ""))}">${esc(x.tag)}</em>` : ""}${esc(x.name)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ""}</button>`;
   const fuss = () => {
-    const n = gew.size, vis = sicht(), alle = vis.length && vis.every(x => gew.has(x.id)), mat = alleItems().filter(x => gew.has(x.id)).every(x => x.typ === "material");
+    const n = gew.size, vis = sicht(), alle = vis.length && vis.every(x => gew.has(x.id)), mat = alleItems().filter(x => gew.has(x.id)).every(x => x.typ === "material" || x.bs);
     const al = $('[data-sa="alle"]', ov), weg = alle || (!cfg.vorwahl && n > 0 && vis.length > 12);
     al.textContent = weg ? (cfg.vorwahl ? "Keine auswählen" : "Auswahl aufheben") : "Alle auswählen"; al.dataset.weg = weg ? "1" : ""; al.hidden = !vis.length || (!weg && !cfg.vorwahl && vis.length > 12);
     const kn = $('[data-sa="ein"]', ov); kn.disabled = !n; kn.innerHTML = IC.plus + (n ? `${n} ${mat ? (n === 1 ? "Blatt" : "Blätter") : n === 1 ? "Baustein" : "Bausteine"} einfügen` : "Einfügen");
@@ -1332,7 +1347,7 @@ function sammlungPopup(cfg, o = {}) {
     inhalt.scrollTop = 0; $$("[data-vs]", inhalt).forEach(v => io.observe(v)); fuss();
   };
   const zeigeFilter = () => {
-    const a = cfg.ansichten[ans], namen = a.gruppen.filter(g => !kl || !g.kl || g.kl === kl).map(g => g.name).filter(Boolean);
+    const a = cfg.ansichten[ans], namen = a.gruppen.filter(g => klPasst(g.kl, kl) && g.items.some(x => klPasst(x.kl, kl))).map(g => g.name).filter(Boolean);
     if (chip && !namen.includes(chip)) chip = "";
     optEl.innerHTML = cfg.ref ? seg("rv", [["1", "Variante 1"], ["2", "Variante 2"]], rv) + seg("rf", [["beige", "Beige"], ["blau", "Blau"]], rf) : "";
     filterEl.innerHTML = (namen.length > 1 ? `<div class="ab-satz-chips">${[["", "Alle"], ...namen.map(n => [n, n])].map(([v, t]) => `<button data-chip="${esc(v)}" class="${chip === v ? "an" : ""}">${esc(t)}</button>`).join("")}</div>` : "<span></span>")
@@ -1345,7 +1360,13 @@ function sammlungPopup(cfg, o = {}) {
     const sel = nur ? [nur] : alleItems().filter((x, i, l) => gew.has(x.id) && l.findIndex(y => y.id === x.id) === i); if (!sel.length) return;
     zu(); if (cfg.ref) { lsSet("abRefVar", rv); lsSet("abRefFarbe", rf); }
     if (cfg.zul) zuletztMerken({ neu: cfg.zul.typ, rec: cfg.zul });
-    const bs = sel.map(x => { const b = neuerBaustein(x.typ); Object.assign(b, JSON.parse(JSON.stringify(x.d)), cfg.ref ? { rv, rf } : {}); B[x.typ].gen?.(b); return b; });
+    // fertige Blätter (mehrere Bausteine): alle Aufgaben einzeln, eigene Nummern, nicht mit Nachbarn zusammenführen
+    // Quellenangabe nur einmal je Blatt (an der letzten Aufgabe)
+    const teile = sel.flatMap(x => x.bs ? x.bs.map((y, i) => i < x.bs.length - 1 && y.d.herkunft ? { ...y, d: { ...y.d, herkunft: undefined } } : y) : [x]), mehr = sel.some(x => x.bs);
+    const bs = teile.map(x => { const b = neuerBaustein(x.typ); Object.assign(b, JSON.parse(JSON.stringify(x.d)), cfg.ref ? { rv, rf } : {}); B[x.typ].gen?.(b); return b; });
+    const leer = !doc.bs.some(b => !B[b.typ]?.umbruch);
+    if (mehr && platzZiel) platzZiel.nachbar = null;
+    if (mehr && leer && sel.length === 1 && sel[0].titel && (doc.s.titel || "Arbeitsblatt") === "Arbeitsblatt") { doc.s.titel = sel[0].titel; if (/^Arbeitsblatt( \d+)?$/.test(doc.name || "Arbeitsblatt")) doc.name = sel[0].titel; }
     einfuegen(bs[0]);
     if (bs.length > 1) { for (const b of bs.slice(1)) { const i = doc.bs.findIndex(x => x.id === wahl); doc.bs.splice(i + 1, 0, b); wahl = b.id; } geaendert(true); }
     if (istSchmal()) bibUmschalten(false);
