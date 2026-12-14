@@ -139,7 +139,8 @@ function binde(t) {
 // nach diesen Wörtern nicht umbrechen: sie gehören zum folgenden Wort (Artikel, Präpositionen, Begleiter)
 const BINDEWORT = new RegExp("^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|eines|kein\\p{L}*|mein\\p{L}*|dein\\p{L}*|sein|seine|seinen|seinem|seiner|seines|ihr|ihre|ihren|ihrem|ihrer|ihres|unser\\p{L}*|euer|eure\\p{L}*|jede|jeden|jedem|jeder|jedes|diese|diesen|diesem|dieser|dieses|alle|allen|beide|beiden|viele|vielen|wie|wie viel|an|am|auf|aus|bei|beim|bis|durch|für|gegen|hinter|in|im|ins|mit|nach|neben|ohne|seit|über|um|unter|von|vom|vor|zu|zum|zur|zwischen|je|pro|ca\\.|etwa|rund|fast|genau|insgesamt|noch|nur|sehr|zu|Frau|Herr|Familie)$", "iu");
 const KONJ = /^(und|oder|aber|weil|dass|wenn|denn|damit|sodass|als|ob|während|nachdem|bevor|wo|was|wer|wie|welche\p{L}*|bis)$/iu;
-function sinnUmbruch(woerter, W, sp) {
+function sinnUmbruch(woerter, W0, sp) {
+  const Wk = typeof W0 === "function" ? W0 : () => W0;
   const n = woerter.length, tx = woerter.map(wo => wo.teile.map(t => t.t || "").join("")), ws = woerter.map(wo => wo.w);
   // Strafe für einen Umbruch nach Wort i (negativ = guter Umbruch)
   const strafe = i => {
@@ -153,7 +154,7 @@ function sinnUmbruch(woerter, W, sp) {
     return 0;
   };
   // kleinste Zeilenzahl (einfacher Umbruch)
-  let gl = 1, x = 0; for (let i = 0; i < n; i++) { const neu = x ? x + sp + ws[i] : ws[i]; if (neu > W + .01 && x) { gl++; x = ws[i]; } else x = neu; }
+  let gl = 1, x = 0; for (let i = 0; i < n; i++) { const neu = x ? x + sp + ws[i] : ws[i]; if (neu > Wk(gl - 1) + .01 && x) { gl++; x = ws[i]; } else x = neu; }
   if (gl < 2 || gl > 30) return null;
   const breite = (a, b) => { let s = 0; for (let i = a; i <= b; i++) s += ws[i]; return s + sp * (b - a); };
   // eine Zeile mehr nur, wenn sich damit eine zerrissene Wortgruppe vermeiden lässt
@@ -162,10 +163,10 @@ function sinnUmbruch(woerter, W, sp) {
   function sinnDP(gl) {
   // dp[k][j]: beste Kosten, wenn Zeile k mit Wort j endet
   const INF = 1e12, dp = Array.from({ length: gl }, () => new Float64Array(n).fill(INF)), von = Array.from({ length: gl }, () => new Int32Array(n).fill(-1));
-  for (let j = 0; j < n; j++) { const w = breite(0, j); if (w > W + .01) break; dp[0][j] = (gl > 1 ? (W - w) ** 2 + strafe(j) : 0); }
+  for (let j = 0; j < n; j++) { const W = Wk(0), w = breite(0, j); if (w > W + .01) break; dp[0][j] = (gl > 1 ? (W - w) ** 2 + strafe(j) : 0); }
   for (let k = 1; k < gl; k++) for (let j = k; j < n; j++) {
     for (let i = j; i >= k; i--) { // Zeile k = Wörter i..j
-      const w = breite(i, j); if (w > W + .01) break;
+      const W = Wk(k), w = breite(i, j); if (w > W + .01) break;
       if (dp[k - 1][i - 1] >= INF) continue;
       const letzte = k === gl - 1, c = dp[k - 1][i - 1] + (letzte ? (w < W * .3 ? (W * .3 - w) ** 2 : 0) : (W - w) ** 2 + strafe(j));
       if (c < dp[k][j]) { dp[k][j] = c; von[k][j] = i; }
@@ -203,6 +204,8 @@ function satzRoh(inhalt, o) {
     }
   }
   const zeilen = [];
+  // Umfluss: Zeilen neben einem Bild (oben) sind schmaler, darunter volle Breite
+  const WZ = zi => o.umfluss && zi * LH < o.umfluss.h - .01 ? o.umfluss.w : o.w, wMin = o.umfluss ? Math.min(o.w, o.umfluss.w) : o.w;
   for (const abs of absaetze) {
     // Aufzählung
     let einzug = 0, punkt = false;
@@ -212,7 +215,7 @@ function satzRoh(inhalt, o) {
     for (const s of abs) { if (s.sp) { w = null; continue; } if (!w) { w = { teile: [], w: 0 }; woerter.push(w); } w.teile.push(s); w.w += s.w; }
     // geschützte Leerzeichen nur, solange das Stück in die Zeile passt (schmale Spalten)
     for (let i = woerter.length - 1; i >= 0; i--) {
-      const wo = woerter[i]; if (wo.w <= o.w - einzug + .01 || !wo.teile.some(t => t.kleb)) continue;
+      const wo = woerter[i]; if (wo.w <= wMin - einzug + .01 || !wo.teile.some(t => t.kleb)) continue;
       const neu = []; let cur = null;
       for (const t of wo.teile) { if (t.kleb) { cur = null; continue; } if (!cur) { cur = { teile: [], w: 0 }; neu.push(cur); } cur.teile.push(t); cur.w += t.w; }
       woerter.splice(i, 1, ...neu);
@@ -220,8 +223,8 @@ function satzRoh(inhalt, o) {
     if (!woerter.length) { zeilen.push({ woerter: [], w: 0, leer: true, einzug: 0 }); continue; }
     // Umbruch nach Sinneinheiten: gleiche Zeilenzahl wie beim einfachen Umbruch, aber die Trennstellen so gewählt,
     // dass Wortgruppen zusammenbleiben (in ihr Sparschwein, jeden Monat) und lieber nach Satzzeichen umbrochen wird
-    if (!o.einfach && woerter.length > 3 && woerter.every(wo => wo.w <= o.w - einzug + .01)) {
-      const br = sinnUmbruch(woerter, o.w - einzug, sp);
+    if (!o.einfach && woerter.length > 3 && woerter.every(wo => wo.w <= wMin - einzug + .01)) {
+      const z0 = zeilen.length, br = sinnUmbruch(woerter, k => WZ(z0 + k) - einzug, sp);
       if (br) {
         let a0 = 0;
         br.forEach((e, li) => { const ws = woerter.slice(a0, e + 1); zeilen.push({ woerter: ws, w: ws.reduce((x, wo) => x + wo.w, 0) + sp * (ws.length - 1), einzug, ...(li === 0 ? { punkt } : {}) }); a0 = e + 1; });
@@ -229,7 +232,7 @@ function satzRoh(inhalt, o) {
       }
     }
     let z = { woerter: [], w: 0, einzug, punkt };
-    const breite = () => o.w - z.einzug;
+    const breite = () => WZ(zeilen.length) - z.einzug;
     for (const wo of woerter) {
       const neu = z.woerter.length ? z.w + sp + wo.w : wo.w;
       if (neu > breite() + .01 && z.woerter.length) { zeilen.push(z); z = { woerter: [], w: 0, einzug }; }
