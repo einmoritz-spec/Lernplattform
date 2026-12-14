@@ -42,7 +42,9 @@ function rechenPaare(art, n) {
   for (let t = 0; out.length < n && t < 3000; t++) { const [a, e] = aufgabe(art); if (ergs.has(e) || auf.has(a)) continue; ergs.add(e); auf.add(a); out.push({ a, e: String(e) }); }
   return out;
 }
-const maxPaare = art => ({ plus10: 9, minus10: 9, plus20: 16, minus20: 18, pm20: 18 }[art] || 24);
+/* höchstens so viele Paare, wie es verschiedene Ergebnisse gibt (z. B. Plus bis 20: 4 … 20) */
+const MAX_PAARE = { plus10: 9, minus10: 9, plus20: 17, minus20: 19, pm20: 20, geteilt: 9 };
+const maxPaare = art => MAX_PAARE[art] || 24;
 
 /* ---------- gemeinsame Felder ---------- */
 const PAARE = [["aufgabe", "Aufgabe – Ergebnis"], ["bildwort", "Bild – Wort"], ["bildbild", "Bild – Bild"], ["eigen", "Selbst eingeben"]];
@@ -70,7 +72,8 @@ const felder = (o = {}) => [
     { t: "wahl", k: "paare", l: "Paare", o: [...o.paare, ["bildzwei", "Zwei Bilder (z. B. Baum – Blatt)"], ["zweiwort", "Zwei Bilder, beide mit Wort"]], gen: true, wenn: hatZwei }]
     : [{ t: "wahl", k: "paare", l: o.paareL || "Paare", o: PAARE, gen: true }]),
   { t: "wahl", k: "rechnen", l: "Aufgaben", o: RECHNEN, gen: true, wenn: d => d.paare === "aufgabe" },
-  { t: "zahl", k: "n", l: o.nL || "Anzahl Paare", min: 3, max: 24, gen: true, wenn: d => d.paare === "aufgabe" },
+  /* Schieberegler endet dort, wo die gewählte Rechenart keine weiteren eindeutigen Paare mehr hergibt */
+  ...[...new Set([...Object.values(MAX_PAARE), 24])].map(max => ({ t: "zahl", k: "n", l: o.nL || "Anzahl Paare", min: 3, max, gen: true, wenn: d => d.paare === "aufgabe" && maxPaare(d.rechnen || "plus20") === max })),
   { t: "lang", k: "text", l: o.textL || "Paare (Aufgabe = Antwort)", zeilen: 8, gen: true, wenn: d => d.paare === "eigen" },
   satzFeld, bilderFeld,
   ...(o.extra || []),
