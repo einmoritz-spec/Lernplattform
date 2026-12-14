@@ -382,8 +382,9 @@ baustein("auswahl", {
         const bl = zeileY + lh * .72;
         svg += S.rect(xx, bl - kb * .95, kb, kb, { d: .35, rx: .5 });
         if (c.loes && a.r) svg += S.pfad(`M${r2(xx + .8)} ${r2(bl - kb * .95 + .8)}l${r2(kb - 1.6)} ${r2(kb - 1.6)}M${r2(xx + kb - .8)} ${r2(bl - kb * .95 + .8)}l${r2(-(kb - 1.6))} ${r2(kb - 1.6)}`, { farbe: FARBE.loes, d: .55 });
-        svg += txt(xx + kb + 2, bl, a.t, { fam: c.fam, size: c.size });
-        if (d.nebeneinander) xx += tw + 8; else zeileY += lh;
+        if (d.nebeneinander) { svg += txt(xx + kb + 2, bl, a.t, { fam: c.fam, size: c.size }); xx += tw + 8; }
+        else { /* lange Antworten umbrechen statt das ganze Blatt zu verkleinern */
+          const s = satz(a.t, { w: c.w - xx - kb - 2, size: c.size, fam: c.fam, x0: xx + kb + 2, y0: zeileY + lh * .72 - c.size * PT * .95 }); svg += s.svg; zeileY += Math.max(lh, s.h + lh * .3); }
       }
       y = (d.nebeneinander ? zeileY + lh : zeileY) + 2.5; br.push(y);
     }

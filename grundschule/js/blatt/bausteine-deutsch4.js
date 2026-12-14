@@ -157,7 +157,9 @@ baustein("bildergeschichte", {
   aktion: {},
   render(d, c) {
     if (!d.reihe || d.reihe.length !== (d.anzahl || 4)) bgGen(d);
-    const n = d.anzahl || 4, sp = Math.max(1, Math.min(d.sp || 2, n)), gap = 6, cw = (c.w - gap * (sp - 1)) / sp, bh = cw * .68;
+    const n = d.anzahl || 4, sp = Math.max(1, Math.min(d.sp || 2, n)), gap = 6, cw = (c.w - gap * (sp - 1)) / sp;
+    /* Feldhöhe nach den Bildern: Hochformat-Bilder bekommen höhere Felder (höchstens quadratisch), statt winzig im Querformat zu stehen */
+    const ras = (d.bilder || []).slice(0, n).map(b => b?.src && b.ratio).filter(Boolean), bh = cw * (ras.length ? Math.min(1, Math.max(.68, Math.min(...ras) * .95)) : .68);
     const o = { fam: c.fam, size: c.size }, fs = c.size * PT;
     let y = 0, svg = ""; const br = [];
     if (d.ueber) {

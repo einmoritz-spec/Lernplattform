@@ -195,7 +195,7 @@ function satzRoh(inhalt, o) {
   for (const r of runs) {
     if (r.nl) { absaetze.push([]); continue; }
     if (r.luecke != null || r.box) { absaetze[absaetze.length - 1].push({ ...r, w: r.luecke ?? r.box }); continue; }
-    const st = { b: r.b, i: r.i, u: r.u, m: r.m, farbe: r.farbe, bogen: r.bogen, bogenFarbe: r.bogenFarbe, grau: r.grau, size: r.size, extra: r.extra };
+    const st = { b: r.b, i: r.i, u: r.u, m: r.m, farbe: r.farbe, bogen: r.bogen, bogenFarbe: r.bogenFarbe, grau: r.grau, size: r.size, extra: r.extra, strich: r.strich };
     // Lesehilfe: ganzes Wort als ein Stück mit Abschnitten
     if (r.lh) { const f0 = r.fam || fam; absaetze[absaetze.length - 1].push({ ...st, t: r.t, f: f0, lh: r.lh, w: mess(r.t, f0, st.size || size, st.b, st.i) }); continue; }
     for (const teil0 of binde(r.t).split(/( )/)) {
@@ -298,6 +298,7 @@ function satzRoh(inhalt, o) {
         else if (s.f.startsWith("#")) svg += sonder(s.f.slice(1), xx, bl, sz, f);
         else svg += textEl(xx, bl, s.t, { fam: s.f, size: sz, b: s.b, i: s.i, farbe: f });
         if (s.u) svg += `<line x1="${r2(xx)}" x2="${r2(xx + s.w)}" y1="${r2(bl + d * .14)}" y2="${r2(bl + d * .14)}" stroke="${f}" stroke-width="${r2(d * .055)}"/>`;
+        if (s.strich && o.loes) svg += `<line x1="${r2(xx - .4)}" x2="${r2(xx + s.w + .4)}" y1="${r2(bl - d * .3)}" y2="${r2(bl - d * .3)}" stroke="${FARBE.loes}" stroke-width="${r2(d * .07)}"/>`;
         if (s.bogen) svg += `<path d="M${r2(xx + .3)} ${r2(bl + d * .2)} Q${r2(xx + s.w / 2)} ${r2(bl + d * .2 + Math.min(d * .5, s.w * .35))} ${r2(xx + s.w - .3)} ${r2(bl + d * .2)}" fill="none" stroke="${s.bogenFarbe || FARBE.linie}" stroke-width=".35"/>`;
         if (o.nachStueck) svg += o.nachStueck(s, xx, bl, d) || "";
         xx += s.w;
