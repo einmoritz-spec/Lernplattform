@@ -125,4 +125,26 @@ if (ST) {
     return { h: y, svg, br };
   };
 }
+
+/* ---------- Bildersätze aus den Steckbrief-Zeichnungen ----------
+   Je Thema eine Kategorie: jede Gruppe ab vier Bildern, dazu „Alle – Thema“ und bei Bäumen „Blätter und Früchte“.
+   Im Sammelsatz keine Einträge wie „Der Hund ist / spielbereit“ (Körpersprache). */
+if (AB.bildsatz) {
+  const slug = t => t.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const artikel = a => /^(der|die|das)$/i.test(a || "") ? a.toLowerCase() : "";
+  const item = (s, b) => ({ f: b.replace(/\.webp$/, ""), w: s.name, a: artikel(s.art) });
+  const quelle = l => "Zeichnungen: " + [...new Set(l.map(s => (s.quelle || "").replace(/ S\. .*/, "")).filter(Boolean))].join(", ") + " (Bundesministerium für Landwirtschaft, Ernährung und Heimat)";
+  const satz = (id, name, kat, l, bild = s => s.bilder[0]) => AB.bildsatz(id, { name, kat, thema: l[0].fach + "/" + l[0].thema, ordner: "bilder/", endung: ".webp", quelle: quelle(l), items: l.map(s => item(s, bild(s))) });
+  const themen = {};
+  for (const s of ALLE()) if (s.bilder?.length) (themen[s.thema] ||= { titel: s.themaTitel, l: [] }).l.push(s);
+  for (const [tid, t] of Object.entries(themen)) {
+    const gr = {};
+    for (const s of t.l) (gr[s.gruppe || ""] ||= []).push(s);
+    for (const [g, l] of Object.entries(gr)) if (g && l.length >= 4) satz(`sb-${tid}-${slug(g)}`, g, t.titel, l);
+    const nomen = t.l.filter(s => !s.art || artikel(s.art));
+    if (Object.keys(gr).length > 1 && nomen.length >= 4) satz(`sb-${tid}-alle`, "Alle – " + t.titel, t.titel, nomen);
+    const blatt = t.l.filter(s => s.bilder.some(b => /-blatt\.webp$/.test(b)));
+    if (blatt.length >= 4) satz(`sb-${tid}-blaetter`, "Blätter und Früchte", t.titel, blatt, s => s.bilder.find(b => /-blatt\.webp$/.test(b)));
+  }
+}
 })();
