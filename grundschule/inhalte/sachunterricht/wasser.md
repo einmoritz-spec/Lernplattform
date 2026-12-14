@@ -23,7 +23,7 @@ Wasser **gefriert bei 0 °C** und dehnt sich dabei aus; es **siedet bei 100 °C*
 Sonne erwärmt Wasser: **Verdunsten** → Wasserdampf steigt auf → **Kondensieren** zu Wolken → **Niederschlag** (Regen, Schnee) → Versickern, Flüsse, Meer. Kreislauf: Das Wasser auf der Erde bleibt zum großen Teil im Kreislauf.
 
 ### Trinkwasser
-**Trinkwasser** kommt aus **Grundwasser, Quellwasser** oder **Talsperren** (z. B. Rappbodetalsperre im Harz, Ohratalsperre in Thüringen) und wird im **Wasserwerk** aufbereitet und **streng kontrolliert**. Abwasser fließt über die **Kanalisation** in die **Kläranlage** und wird dort gereinigt. Wasser ist kostbar: Ein Mensch in Deutschland verbraucht etwa 125 Liter pro Tag. **Wasser sparen**: Hahn zudrehen, Dusche statt Wanne, Regenwasser nutzen.
+**Trinkwasser** kommt aus **Grundwasser, Quellwasser** oder **Talsperren** (z. B. Rappbodetalsperre im Harz, Ohratalsperre in Thüringen) und wird im **Wasserwerk** aufbereitet und **streng kontrolliert**. Abwasser fließt über die **Kanalisation** in die **Kläranlage** und wird dort gereinigt. Wasser ist kostbar: Ein Mensch in Deutschland verbraucht etwa 125 Liter pro Tag. **Wasser sparen**: Hahn zudrehen, Dusche statt Wanne, Regenwasser nutzen. Woher Trink- und Mineralwasser kommen und warum Wasser der beste Durstlöscher ist, zeigt das Thema [Trinken – clevere Durstlöscher](#/thema/sachunterricht/trinken).
 
 ### Wasser weltweit
 Nicht überall gibt es sauberes Wasser. Etwa **2 Milliarden Menschen** haben keinen sicheren Zugang zu Trinkwasser. Die UN hat den Zugang zu Wasser als Menschenrecht anerkannt. Thema: **Wasserverbrauch**, **virtuelles Wasser** (wie viel Wasser steckt in einem T-Shirt?).
