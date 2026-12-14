@@ -1,4 +1,7 @@
-/* Materialblätter (Praxis Grundschule 4/2025 u. a.): fertige Kopiervorlagen als ganze Seite oder Teilbreite */
+/* Materialblätter (Praxis Grundschule 4/2025 u. a.): fertige Kopiervorlagen als ganze Seite oder Teilbreite.
+   Zusammengehörige Blätter (Karten 1–4, 5–8 …, Teil 1/2) bilden einen Satz: in der Bausteinliste ein Eintrag,
+   die Blätter wählt man im Pop-up aus. Baustein-Daten: blatt = Schlüssel des Eintrags, seite = Blatt im Satz,
+   rv/rf = Variante/Farbe (nur Reflexionskarten). */
 (() => {
 "use strict";
 const { S, baustein } = AB;
@@ -6,45 +9,75 @@ const { S, baustein } = AB;
 const ohneSeite = t => String(t).replace(/^S\.\s*\d+(\s*[–-]\s*\d+)?\s+/, "").replace(/\s*[(,]\s*S\.\s*\d+(\s*[–-]\s*\d+)?\)?/g, "").trim();
 AB.ohneSeite = ohneSeite;
 {
-  const MAT = () => AB.MATERIAL || [];
-  /* Reflexionskarten: 4 Sätze (Variante 1/2, beige/blau) mit je 8 gleichen Seiten – in der Auswahl nur einmal, Variante und Farbe als Einstellung */
+  const MAT = AB.MATERIAL || [];
+  const istRefGr = g => /^Reflexionskarten/.test(g);
   const REF_SAETZE = [["1", "beige"], ["2", "beige"], ["1", "blau"], ["2", "blau"]];
-  const refInfo = id => { const i = MAT().findIndex(m => m[0] === id), m = MAT()[i]; if (!m || !/^Reflexionskarten/.test(m[1])) return null;
-    const erste = MAT().findIndex(x => /^Reflexionskarten/.test(x[1])), k = i - erste; return { erste, seite: k % 8, satz: Math.floor(k / 8) }; };
-  /* Gruppen der Daten → Bereiche: Duden-Textaufgaben in einen Bereich (plus Lösungen), Reflexionskarten nur Satz 1 */
-  const bereichVon = g => /^Textaufgaben .*Lösungen$/.test(g) ? "Textaufgaben Kl. 4 (Duden): Lösungen"
-    : /^Textaufgaben /.test(g) ? "Textaufgaben Kl. 4 (Duden)"
-    : /^Reflexionskarten/.test(g) ? "Reflexionskarten"
-    : g === "Lineal-Vorlage" ? "Meter-Lineal" : g;
-  const REIHE = ["Zauberhafter Schulstart", "Das bin ich", "Reflexionskarten", "Zählprinzipien", "Meter-Lineal", "Textaufgaben Kl. 4 (Duden)", "Textaufgaben Kl. 4 (Duden): Lösungen", "Schrifterwerb", "Ohne Sprache sprechen", "Nachhaltig von Anfang an"];
-  AB.materialBereiche = () => {
-    const g = new Map();
-    MAT().forEach(m => { const r = refInfo(m[0]); if (r && r.satz) return; const b = bereichVon(m[1]); if (!g.has(b)) g.set(b, []); g.get(b).push([m[0], r ? m[2].replace(/:.*/, "") : ohneSeite(m[2])]); });
-    return [...g].sort((a, b) => (REIHE.indexOf(a[0]) + 1 || 99) - (REIHE.indexOf(b[0]) + 1 || 99));
+  const refErste = MAT.findIndex(m => istRefGr(m[1]));
+  const bereichVon = g => /^Textaufgaben .*Lösungen$/.test(g) ? "Textaufgaben (Duden): Lösungen (Kl. 4)"
+    : /^Textaufgaben /.test(g) ? "Textaufgaben (Duden) (Kl. 4)"
+    : istRefGr(g) ? "Reflexionskarten" : g === "Lineal-Vorlage" ? "Meter-Lineal" : g;
+  /* Name → [Grundname, Teil]: „Repräsentationswechsel – Karten 3–6“, „Meter-Lineal: Streifen 3–5“, „… multiplizieren 2“ */
+  const teile = n => { let m = n.match(/^(.+?)(?:\s+–|:)\s+(.+)$/); if (m) return [m[1], m[2]];
+    m = n.match(/^(.*\D)\s+(\d+)$/); return m ? [m[1], "Blatt " + m[2]] : [n, null]; };
+  const roh = new Map(); // Bereich → Einträge
+  MAT.forEach((m, i) => {
+    if (istRefGr(m[1]) && i >= refErste + 8) return; // Sätze 2–4 der Reflexionskarten nur über Variante/Farbe
+    const ber = bereichVon(m[1]); if (!roh.has(ber)) roh.set(ber, []);
+    const liste = roh.get(ber), name = ohneSeite(m[2]);
+    if (istRefGr(m[1])) { // alle 8 Blätter ein Satz; „Karten 1–4: leicht/schwer …“ → Beschriftung + Unterzeile
+      const [lab, sub] = name.split(/:\s*/);
+      let e = liste[0]; if (!e) liste.push(e = { key: m[0], name: "Reflexionskarten", ref: true, seiten: [] });
+      e.seiten.push({ id: m[0], label: lab, sub: sub || "", r: m[3] }); return;
+    }
+    const [grund, teil] = teile(name), vor = liste[liste.length - 1];
+    if (teil && vor && vor.grund === grund) vor.seiten.push({ id: m[0], label: teil, r: m[3] });
+    else liste.push({ key: m[0], name, grund: teil ? grund : null, seiten: [{ id: m[0], label: teil || name, r: m[3] }] });
+  });
+  for (const l of roh.values()) l.forEach(e => { if (e.seiten.length > 1 && e.grund) e.name = e.grund; delete e.grund; });
+  /* Bereiche mit nur einem Eintrag nicht als eigene Überschrift, sondern gesammelt unter „Weitere Vorlagen“ */
+  const REIHE = ["Zauberhafter Schulstart", "Das bin ich", "Zählprinzipien", "Textaufgaben (Duden) (Kl. 4)", "Textaufgaben (Duden): Lösungen (Kl. 4)", "Schrifterwerb", "Ohne Sprache sprechen", "Nachhaltig von Anfang an"];
+  const weitere = [], BEREICHE = [];
+  [...roh].sort((a, b) => (REIHE.indexOf(a[0]) + 1 || 99) - (REIHE.indexOf(b[0]) + 1 || 99))
+    .forEach(([b, l]) => l.length > 1 ? BEREICHE.push([b, l]) : weitere.push(...l));
+  if (weitere.length) BEREICHE.push(["Weitere Vorlagen", weitere]);
+  const EINTRAG = new Map(), SEITE_VON = new Map(); // Blatt-id → [Eintrag, Index, Satz]
+  BEREICHE.forEach(([, l]) => l.forEach(e => { EINTRAG.set(e.key, e); e.seiten.forEach((s, i) => SEITE_VON.set(s.id, [e, i, 0])); }));
+  MAT.forEach((m, i) => { if (istRefGr(m[1]) && i >= refErste + 8) { const k = i - refErste, e = EINTRAG.get(MAT[refErste][0]); SEITE_VON.set(m[0], [e, k % 8, Math.floor(k / 8)]); } });
+  const blattId = (e, i, rv, rf) => { const s = e.seiten[Math.min(Math.max(0, +i || 0), e.seiten.length - 1)];
+    if (!e.ref) return s.id; const satz = Math.max(0, REF_SAETZE.findIndex(([v, f]) => v === (rv || "1") && f === (rf || "beige")));
+    return MAT[MAT.findIndex(m => m[0] === s.id) + satz * 8]?.[0] || s.id; };
+  AB.materialBereiche = () => BEREICHE;
+  AB.materialSatz = k => EINTRAG.get(k);
+  AB.materialBlatt = blattId;
+  AB.materialBild = id => "bilder/praxis/" + id + ".webp";
+  /* ältere Blätter (blatt = einzelne Seiten-id) auf Eintrag + Seite umstellen; Seite zurücksetzen, wenn ein anderer Eintrag gewählt wurde */
+  const norm = d => {
+    if (!EINTRAG.has(d.blatt)) { const sv = SEITE_VON.get(d.blatt); if (sv) { const [e, i, satz] = sv; d.blatt = e.key; d.seite = i; if (e.ref) [d.rv, d.rf] = REF_SAETZE[satz]; d.seiteVon = e.key; } }
+    if (d.seiteVon !== d.blatt) { d.seite = 0; d.seiteVon = d.blatt; }
+    const e = EINTRAG.get(d.blatt); if (e?.ref) { d.rv ??= "1"; d.rf ??= "beige"; }
+    return e;
   };
-  /* ältere Blätter mit Satz 2–4 auf Seite + Variante/Farbe umstellen */
-  const norm = d => { const r = refInfo(d.blatt); if (!r) return; if (!r.satz) { d.rv ??= "1"; d.rf ??= "beige"; return; } const [v, f] = REF_SAETZE[r.satz]; d.rv ??= v; d.rf ??= f; d.blatt = MAT()[r.erste + r.seite][0]; };
-  const istRef = d => { norm(d); return !!refInfo(d.blatt); };
-  const echtesBlatt = d => { const r = refInfo(d.blatt); if (!r) return d.blatt;
-    const s = Math.max(0, REF_SAETZE.findIndex(([v, f]) => v === (d.rv || "1") && f === (d.rf || "beige")));
-    return MAT()[r.erste + s * 8 + r.seite]?.[0] || d.blatt; };
+  const seitenFelder = [];
+  BEREICHE.forEach(([, l]) => l.filter(e => e.seiten.length > 1).forEach(e => seitenFelder.push(
+    { t: "wahl", k: "seite", l: e.ref ? "Karten" : "Blatt", o: e.seiten.map((s, i) => [String(i), s.label]), wenn: d => norm(d) === e })));
   baustein("material", {
     name: "Materialblatt", kat: "material", ic: "M5 3h14v18H5zM8 8h8M8 12h8M8 16h5",
     such: "material kopiervorlage praxis grundschule duden textaufgaben lineal meterlineal das bin ich zählprinzipien schrifterwerb müll mülltagebuch bingo memory sprechen tätigkeitskarten kennenlernspiele sitzpositionen elternbrief meisenfutter selbsteinschätzung beobachtung dokumentation kindermeilen wasser sparen reflexionskarten",
-    neu: () => ({ blatt: "m01", breite: 100 }),
-    f: [{ t: "katwahl", k: "blatt", l: "Materialblatt", o: () => AB.materialBereiche() },
-      { t: "wahl", k: "rv", l: "Variante", o: [["1", "Variante 1"], ["2", "Variante 2"]], wenn: istRef },
-      { t: "wahl", k: "rf", l: "Farbe", o: [["beige", "Beige"], ["blau", "Blau"]], wenn: istRef },
+    neu: () => ({ blatt: MAT[0]?.[0] || "m01", breite: 100 }),
+    f: [{ t: "katwahl", k: "blatt", l: "Materialblatt", o: () => BEREICHE.map(([b, l]) => [b, l.map(e => [e.key, e.name])]) },
+      ...seitenFelder,
+      { t: "wahl", k: "rv", l: "Variante", o: [["1", "Variante 1"], ["2", "Variante 2"]], wenn: d => !!norm(d)?.ref },
+      { t: "wahl", k: "rf", l: "Farbe", o: [["beige", "Beige"], ["blau", "Blau"]], wenn: d => !!norm(d)?.ref },
       { t: "zahl", k: "breite", l: "Breite (%)", min: 20, max: 100, step: 5 }],
     render(d, c) {
-      norm(d);
-      const id = echtesBlatt(d), m = MAT().find(x => x[0] === id) || MAT()[0]; if (!m) return { h: 10, svg: "" };
+      const e = norm(d); if (!e) return { h: 10, svg: "" };
+      const id = blattId(e, d.seite, d.rv, d.rf), m = MAT.find(x => x[0] === id) || MAT[0];
       const s = c.doc?.s || {}, M = AB.masse ? AB.masse(s) : { W: 210, H: 297 }, rand = (s.rand ?? 14) + (s.loch ? 6 : 0);
       const kopfH = c.doc && AB.kopfRender ? AB.kopfRender(c.doc, c.w).h : 0;
       const frei = M.H - 2 * rand - kopfH - 4;
       let w = c.w * Math.min(100, d.breite || 100) / 100, h = w * m[3];
       if (h > frei) { h = frei; w = h / m[3]; }
-      return { h, svg: S.bild("bilder/praxis/" + m[0] + ".webp", (c.w - w) / 2, 0, w, h) };
+      return { h, svg: S.bild(AB.materialBild(m[0]), (c.w - w) / 2, 0, w, h) };
     },
   });
 }
