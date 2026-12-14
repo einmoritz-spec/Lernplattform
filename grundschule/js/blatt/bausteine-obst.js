@@ -202,20 +202,22 @@ const R = {
   vitamin(d, c) {
     const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.max(7, c.size * .8) }, rh = 11, zahl = v => String(Math.round(v * 100) / 100).replace(".", ",");
     const cols = [["Frucht", .36], ["Vitamin C pro 100 g", .24], ["Menge", .16], ["Vitamin C", .24]].map(([t, f]) => [t, f * c.w]);
-    const n = d.items.length; let svg = "";
-    svg += S.rect(.2, .2, c.w - .4, rh * (n + 1) - .4, { farbe: FARBE.tinte, d: .35, rx: 1.5 });
-    let x = 0; cols.forEach(([t, w], i) => { svg += txt(x + w / 2, rh / 2 + fsz(c) * .3, t, { ...os, anchor: "mitte", b: true }); if (i) svg += S.linie(x, 0, x, rh * (n + 1), { farbe: FARBE.tinte, d: .3 }); x += w; });
-    svg += S.linie(.2, rh, c.w - .2, rh, { farbe: FARBE.tinte, d: .35 });
+    const n = d.items.length, ob = { ...os, b: true }, kh = AB.kopfHoehe(cols, ob, rh), H = kh + rh * n; let svg = "";
+    svg += S.rect(.2, .2, c.w - .4, H - .4, { farbe: FARBE.tinte, d: .35, rx: 1.5 });
+    let x = 0; cols.forEach(([t, w], i) => { svg += AB.kopfZelle(x, 0, w, kh, t, ob); if (i) svg += S.linie(x, 0, x, H, { farbe: FARBE.tinte, d: .3 }); x += w; });
+    svg += S.linie(.2, kh, c.w - .2, kh, { farbe: FARBE.tinte, d: .35 });
     const br = [];
     d.items.forEach((nm, i) => {
-      const MG = d.genau ? MENGEN : MENGEN_RUND, v0 = VITC.find(a => a[0] === nm)[1], v = d.genau ? v0 : Math.round(v0), g = MG[Math.floor((d.mix[i] || 0) * MG.length) % MG.length], yy = rh * (i + 1), mid = yy + rh / 2 + fsz(c) * .33;
-      svg += hit(i, yy, rh, c.w) + txt(3, mid, nm, { ...o, size: Math.min(c.size, (cols[0][1] - 5) / Math.max(1, txtBreite(nm, { ...o, size: 1 }))) });
-      svg += txt(cols[0][1] + cols[1][1] / 2, mid, `${d.genau || v === v0 ? "" : "etwa "}${zahl(v)} mg`, { ...o, anchor: "mitte" }) + txt(cols[0][1] + cols[1][1] + cols[2][1] / 2, mid, `${g} g`, { ...o, anchor: "mitte" });
-      if (c.loes) svg += txt(cols[0][1] + cols[1][1] + cols[2][1] + cols[3][1] / 2, mid, `${zahl(v * g / 100)} mg`, { ...o, anchor: "mitte", farbe: L });
+      const MG = d.genau ? MENGEN : MENGEN_RUND, v0 = VITC.find(a => a[0] === nm)[1], v = d.genau ? v0 : Math.round(v0), g = MG[Math.floor((d.mix[i] || 0) * MG.length) % MG.length], yy = kh + rh * i, mid = yy + rh / 2 + fsz(c) * .33;
+      svg += hit(i, yy, rh, c.w) + AB.kopfZelle(0, yy, cols[0][1], rh, nm, { ...o, anchor: "links" }, 2);
+      const passt = (t, w) => ({ ...o, size: Math.min(o.size, (w - 2.5) / Math.max(1, txtBreite(t, { ...o, size: 1 }))), anchor: "mitte" });
+      const tV = `${d.genau || v === v0 ? "" : "etwa "}${zahl(v)} mg`, tG = `${g} g`, tL = `${zahl(v * g / 100)} mg`;
+      svg += txt(cols[0][1] + cols[1][1] / 2, mid, tV, passt(tV, cols[1][1])) + txt(cols[0][1] + cols[1][1] + cols[2][1] / 2, mid, tG, passt(tG, cols[2][1]));
+      if (c.loes) svg += txt(cols[0][1] + cols[1][1] + cols[2][1] + cols[3][1] / 2, mid, tL, { ...passt(tL, cols[3][1]), farbe: L });
       if (i < n - 1) svg += S.linie(.2, yy + rh, c.w - .2, yy + rh, { farbe: FARBE.hell, d: .25 });
       br.push(yy + rh);
     });
-    return { h: rh * (n + 1), svg, br };
+    return { h: H, svg, br };
   },
 };
 

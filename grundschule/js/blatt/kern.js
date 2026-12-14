@@ -437,6 +437,49 @@ function umbrechen(text, w, o = {}) {
   }
   return out.map(z => z.replace(/\u00a0/g, " "));
 }
+/* Umbruch mit Silbentrennung: Wörter, die allein nicht in die Breite passen, an Silbengrenzen mit „-“ teilen */
+function umbrechenGetrennt(text, w, o) {
+  const out = []; let z = "";
+  const passt = t => txtBreite(t, o) <= w;
+  for (const wo of String(text || "").split(/\s+/).filter(Boolean)) {
+    const t = z ? z + " " + wo : wo;
+    if (passt(t)) { z = t; continue; }
+    if (z) { out.push(z); z = ""; }
+    if (passt(wo) || !AB.silben) { z = wo; continue; }
+    let rest = AB.silben(wo), teil = "";
+    /* Trennung: am Wortanfang mindestens zwei, am Wortende mindestens drei Buchstaben („An-zahl“, nicht „Brombee-re“) */
+    while (rest.length > 1 && rest[rest.length - 1].replace(/[^\p{L}]/gu, "").length < 3) rest = [...rest.slice(0, -2), rest[rest.length - 2] + rest[rest.length - 1]];
+    while (rest.length > 1 && rest[0].replace(/[^\p{L}]/gu, "").length < 2) rest = [rest[0] + rest[1], ...rest.slice(2)];
+    while (rest.length) {
+      const s0 = rest[0];
+      if (teil && !passt(teil + s0 + (rest.length > 1 ? "-" : ""))) { out.push(teil + "-"); teil = ""; }
+      teil += s0; rest = rest.slice(1);
+    }
+    z = teil;
+  }
+  if (z) out.push(z);
+  return out;
+}
+/* Text für eine Tabellenzelle: 1. normal umbrechen, 2. mit Silbentrennung, 3. erst dann verkleinern (Höhe hMax beachten) */
+function kopfZeilen(t, w, o, max = 3, hMax = Infinity) {
+  let size = o.size || 14;
+  const ok = (z, sz) => z.length <= max && z.every(s => txtBreite(s, { ...o, size: sz }) <= w) && z.length * sz * PT * 1.15 <= hMax;
+  /* zuerst ohne Trennung bis auf 80 % verkleinern, dann mit Silbentrennung von voller Größe abwärts */
+  for (let sz = size; sz >= size * .8 - .01; sz *= .95) { const z = umbrechen(t, w, { ...o, size: sz }); if (ok(z, sz)) return { z, size: sz }; }
+  for (let k = 0, sz = size; k < 16; k++, sz *= .93) {
+    let z = umbrechenGetrennt(t, w, { ...o, size: sz }); if (ok(z, sz)) return { z, size: sz };
+    z = umbrechen(t, w, { ...o, size: sz }); if (ok(z, sz)) return { z, size: sz };
+  }
+  const sz = size * Math.pow(.93, 16);
+  return { z: umbrechenGetrennt(t, w, { ...o, size: sz }), size: sz };
+}
+/* Höhe eines Kopfes mit diesen Zellen [text, breite] */
+const kopfHoehe = (zellen, o, min = 0) => Math.max(min, ...zellen.map(([t, w]) => { const k = kopfZeilen(t, w - 2, o); return k.z.length * k.size * PT * 1.15 + 3; }));
+/* Zelle: Text mittig (oder mit anchor "links" ab x + 2) in [x, x+w] × [y, y+h], höchstens max Zeilen */
+function kopfZelle(x, y, w, h, t, o, max = 3) {
+  const links = o.anchor === "links", k = kopfZeilen(t, w - (links ? 3 : 2), o, max, h - 1.5), lh = k.size * PT * 1.15, y0 = y + h / 2 - (k.z.length - 1) * lh / 2 + k.size * PT * .33;
+  return k.z.map((s, j) => textEl(links ? x + 2 : x + w / 2, y0 + j * lh, s, { ...o, size: k.size, anchor: links ? null : "mitte" })).join("");
+}
 const txtBreite = (t, o = {}) => teileNachSchrift(String(t), o.fam || "GS").reduce((s, p) => s + (p.f.startsWith("#") ? sonderBreite(o.size || 14, p.f.slice(1)) : mess(p.t, p.f, o.size || 14, o.b, o.i)), 0);
 
 function sonder(art, xx, bl, size, farbe) {
@@ -896,6 +939,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+return { teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();

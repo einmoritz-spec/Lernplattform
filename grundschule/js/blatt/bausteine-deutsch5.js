@@ -411,10 +411,17 @@ baustein("konjugieren", {
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, it = d.items || [], V = { ...Object.fromEntries((AB.VERBEN || []).map(v => [v[0], v])), ...(d.eigenAn ? d.ev : {}) }, bh = K(c) * 1.2 + 2.5;
     if (d.modus === "grundform") return zellen(c, it, 80, ([inf, p]) => { const f = konj(V[inf])[p], t = `${["ich", "du", "er", "wir", "ihr", "sie"][p]} ${f} →`, tw = txtBreite(t, o); return { svg: txt(0, bh / 2 + K(c) * .35, t, o) + kasten(tw + 3, 0, 34, bh, inf, c), h: bh }; }, 6, 3);
-    const lw = 24, cw = Math.min(40, (c.w - lw) / Math.max(1, it.length)), hh = K(c) * 1.2 + 3; let svg = "";
-    it.forEach(([inf, p], q) => { const x = lw + q * cw; svg += S.rect(x, 0, cw, hh, { fill: "#eef1f4", d: .35 }) + txt(x + cw / 2, hh * .7, inf, { ...o, b: true, size: c.size * .85, anchor: "mitte" }); });
-    PERS.forEach((pn, r) => { const y = hh + r * hh; svg += S.rect(0, y, lw, hh, { fill: "#f6f7f9", d: .3 }) + txt(2, y + hh * .7, pn, { ...o, size: c.size * .8, farbe: G }); it.forEach(([inf, p], q) => { const x = lw + q * cw, f = konj(V[inf])[r], vor = r === p; svg += S.rect(x, y, cw, hh, { d: .3 }) + (vor ? txt(x + cw / 2, y + hh * .7, f, { ...o, anchor: "mitte" }) : c.loes ? txt(x + cw / 2, y + hh * .7, f, { ...o, anchor: "mitte", farbe: L }) : ""); }); });
-    return { h: hh * 7, svg, br: [] };
+    /* Pronomenspalte nur so breit wie nötig; Verbspalten mindestens 16 mm – sonst Tabelle in Blöcke untereinander teilen */
+    const op = { ...o, size: c.size * .8 }, lw = Math.min(24, Math.max(...PERS.map(pn => txtBreite(pn, op))) + 4), hh = K(c) * 1.2 + 3;
+    const proBlock = Math.max(1, Math.min(it.length, Math.floor((c.w - lw) / 16))), cw = Math.min(40, (c.w - lw) / proBlock), gap = 5;
+    let svg = ""; const br = [];
+    for (let b0 = 0; b0 < it.length; b0 += proBlock) {
+      const y0 = (b0 / proBlock) * (hh * 7 + gap), teil = it.slice(b0, b0 + proBlock);
+      teil.forEach(([inf], q) => { const x = lw + q * cw; svg += S.rect(x, y0, cw, hh, { fill: "#eef1f4", d: .35 }) + AB.kopfZelle(x, y0, cw, hh, inf, { ...o, b: true, size: c.size * .85 }, 1); });
+      PERS.forEach((pn, r) => { const y = y0 + hh + r * hh; svg += S.rect(0, y, lw, hh, { fill: "#f6f7f9", d: .3 }) + txt(2, y + hh * .7, pn, { ...op, farbe: G }); teil.forEach(([inf, p], q) => { const x = lw + q * cw, f = konj(V[inf])[r], vor = r === p; svg += S.rect(x, y, cw, hh, { d: .3 }) + (vor ? AB.kopfZelle(x, y, cw, hh, f, o, 1) : c.loes ? AB.kopfZelle(x, y, cw, hh, f, { ...o, farbe: L }, 1) : ""); }); });
+      if (b0 + proBlock < it.length) br.push(y0 + hh * 7 + gap / 2);
+    }
+    return { h: Math.ceil(it.length / proBlock) * (hh * 7 + gap) - gap, svg, br };
   },
 });
 

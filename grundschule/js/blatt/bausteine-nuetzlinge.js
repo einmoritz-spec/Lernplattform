@@ -229,16 +229,18 @@ const R = {
     const cols = [["Pflanzenteil", .22], ["Tierart", .38], ["Anzahl", .14], ["Larve / Imago", .26]].map(([t, f]) => [t, f * c.w]);
     let y = 0, svg = ""; const br = [];
     const kopf = [["Pflanze", PFLANZEN[d.pflanze] && d.pflanze !== "frei" ? PFLANZEN[d.pflanze] : ""], ["Ort", ""], ["Datum", ""], ["Wetter", ""]];
-    const kw = (c.w - 9) / 4;
-    kopf.forEach(([l, e], i) => { const x = i * (kw + 3), w0 = txtBreite(l + ":", os); svg += txt(x, 8, l + ":", { ...os, farbe: FARBE.grau }) + linie0(x + w0 + 2, 9.2, x + kw); if (e) svg += txt(x + w0 + 3, 7.6, e, { ...os, farbe: FARBE.tinte }); });
-    y = 15; br.push(y);
-    const n = teile.length * z, th = rh + n * rh;
+    /* Kopffelder: vier nebeneinander, bei wenig Platz zwei pro Reihe (Eintrag darf nicht über das Feld ragen) */
+    const breitGenug = sp => { const kw = (c.w - 3 * (sp - 1)) / sp; return kopf.every(([l, e]) => txtBreite(l + ":", os) + 3 + (e ? txtBreite(e, os) : 10) <= kw); };
+    const sp = breitGenug(4) ? 4 : breitGenug(2) ? 2 : 1, kw = (c.w - 3 * (sp - 1)) / sp;
+    kopf.forEach(([l, e], i) => { const x = (i % sp) * (kw + 3), yy = Math.floor(i / sp) * 8.5, w0 = txtBreite(l + ":", os); svg += txt(x, 8 + yy, l + ":", { ...os, farbe: FARBE.grau }) + linie0(x + w0 + 2, 9.2 + yy, x + kw); if (e) svg += txt(x + w0 + 3, 7.6 + yy, e, { ...os, farbe: FARBE.tinte }); });
+    y = 15 + (Math.ceil(4 / sp) - 1) * 8.5; br.push(y);
+    const ob = { ...os, b: true }, kh = AB.kopfHoehe(cols, ob, rh), n = teile.length * z, th = kh + n * rh;
     svg += S.rect(.2, y + .2, c.w - .4, th - .4, { farbe: FARBE.tinte, d: .35, rx: 1.5 });
-    let x = 0; cols.forEach(([t, w], i) => { svg += txt(x + w / 2, y + rh / 2 + fsz(c) * .3, t, { ...os, anchor: "mitte", b: true }); if (i) svg += S.linie(x, y, x, y + th, { farbe: FARBE.tinte, d: .3 }); x += w; });
-    svg += S.linie(.2, y + rh, c.w - .2, y + rh, { farbe: FARBE.tinte, d: .35 });
+    let x = 0; cols.forEach(([t, w], i) => { svg += AB.kopfZelle(x, y, w, kh, t, ob); if (i) svg += S.linie(x, y, x, y + th, { farbe: FARBE.tinte, d: .3 }); x += w; });
+    svg += S.linie(.2, y + kh, c.w - .2, y + kh, { farbe: FARBE.tinte, d: .35 });
     teile.forEach((t, k) => {
-      const yy = y + rh + k * z * rh;
-      svg += txt(3, yy + rh / 2 + fsz(c) * .3, t, { ...o, size: Math.min(c.size, (cols[0][1] - 4) / Math.max(1, txtBreite(t, { ...o, size: 1 }))) });
+      const yy = y + kh + k * z * rh;
+      svg += AB.kopfZelle(0, yy, cols[0][1], z * rh, t, { ...o, anchor: "links" }, 3);
       for (let j = 0; j < z; j++) { const ly = yy + (j + 1) * rh; if (k < teile.length - 1 || j < z - 1) svg += S.linie(j === z - 1 ? .2 : cols[0][1], ly, c.w - .2, ly, { farbe: j === z - 1 ? FARBE.tinte : FARBE.hell, d: j === z - 1 ? .3 : .25 }); }
       br.push(yy + z * rh);
     });
