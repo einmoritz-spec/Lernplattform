@@ -255,7 +255,7 @@ function plaetzeFinden() {
     const zeilen = new Map();
     for (const x of st) { const key = Math.round(x.y * 10); if (!zeilen.has(key)) zeilen.set(key, []); zeilen.get(key).push(x); }
     for (const z of zeilen.values()) {
-      if (z.some(x => x.off > 0 || x.h < x.ganz - .01)) continue;
+      if (z.some(x => x.off > 0 || x.h < x.ganz - .01 || bruch(x.b) > .999)) continue;
       const pos = z[0].b.pos || "links"; if (pos !== "links") continue;
       const ende = Math.max(...z.map(x => x.x + x.w)), frei = rechts - ende - ABSTAND, h = Math.max(...z.map(x => x.h));
       if (frei < MIN_W || h < 12) continue;
@@ -1303,7 +1303,7 @@ function zeichne() {
       return `<div class="ab-bs ${st.b.id === wahl ? "gewaehlt" : ""} ${st.umbruch ? "umbruch" : ""} ${st.off > 0 ? "fortsetzung" : ""} ${st.frei ? "frei" : ""}" data-id="${st.b.id}" style="left:${pct(st.x, L.W)};top:${pct(st.y, L.H)};width:${pct(st.w, L.W)};height:${st.umbruch ? "0" : pct(h, L.H)}">${st.umbruch ? `<span class="ab-umbruch">Seitenumbruch</span>` : ""}
         ${!st.umbruch && !geteilt ? zonenHtml(st) : ""}
         ${!geteilt && !st.off && def?.warnung?.(st.b) ? `<span class="ab-bs-warn">${esc(def.warnung(st.b))}</span>` : ""}
-        ${st.b.id === wahl && !st.umbruch && !st.frei && !geteilt ? griffe(st.b) : ""}
+        ${st.b.id === wahl && !st.umbruch && !geteilt ? (st.frei ? `<span class="ab-rand links" data-rand="l"></span><span class="ab-rand rechts" data-rand="r"></span>` : griffe(st.b)) : ""}
         ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && st.off + st.h >= st.ganz - .01 ? `<span class="ab-unten" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
         ${st.b.id === wahl && !geteilt && (st.r.zieh || anzahlFeld(st.b)) && !st.off ? `<span class="ab-oben" data-tip="${esc(hoeheTipp(st))}"></span>` : ""}
         ${st.b.id === wahl && !st.off && !geteilt ? wzHtml(st, seitlich) : ""}</div>`;
@@ -1430,6 +1430,16 @@ function randZiehen(ev, id, seite) {
   const bsEl = ev.target.closest(".ab-bs"), seiteEl = ev.target.closest(".ab-seite");
   const P = seiteL(L.seiten[+seiteEl.dataset.seite]), sr = seiteEl.getBoundingClientRect(), mm = sr.width / P.W, r = bsEl.getBoundingClientRect();
   const links = (r.left - sr.left) / mm + 1.5, rechts = (r.right - sr.left) / mm - 1.5, mitte = (links + rechts) / 2;
+  if (b.frei) {
+    const st = L.seiten.flatMap(p => p.stuecke).find(s => s.b.id === id); if (!st) return;
+    const l0 = st.x, r0 = st.x + st.w; merken(); document.body.classList.add("ab-zieht-breite");
+    const mvF = m => { const x = (m.clientX - sr.left) / mm;
+      if (seite === "r") b.fw = Math.round(Math.max(15, Math.min(P.W - l0 - 3, x - l0)) * 10) / 10;
+      else { const nx = Math.max(0, Math.min(r0 - 15, x)); b.fw = Math.round((r0 - nx) * 10) / 10; b.frei = { ...b.frei, x: Math.round(nx * 100) / 100 }; }
+      planeRender(); };
+    const upF = () => { document.removeEventListener("pointermove", mvF); document.removeEventListener("pointerup", upF); document.body.classList.remove("ab-zieht-breite"); geaendert(true); };
+    document.addEventListener("pointermove", mvF); document.addEventListener("pointerup", upF); return;
+  }
   const pos0 = b.pos || "links", voll = bruch(b) > .999, fMin = minBruch(b);
   merken();
   const label = document.createElement("div"); label.className = "ab-geist"; document.body.appendChild(label);
@@ -2079,7 +2089,8 @@ function inlinePos() {
   const f = stueckMitZone(inline.id, inline.zi), zEl = $(`.ab-bs[data-id="${inline.id}"] .ab-zone[data-zi="${inline.zi}"]`);
   if (!f || !zEl) { inlineZu(); return; }
   const mitte = $("#abMitte"), mr = mitte.getBoundingClientRect(), r = zEl.getBoundingClientRect(), z = f.z, el = inline.el;
-  const st = f.st, wFrei = st.frei ? Math.max(r.width, ((st.sp?.W || L.W) - st.x - (z.x || 0) - 3) * k) : r.width;
+  const st = f.st, P = seiteL(st.sp), grenze = st.frei ? (st.sp?.W || L.W) - 3 : P.m + (st.sp?.dx || 0) + P.cw;
+  const wFrei = st.b.typ === "text" && (!z.align || z.align === "links") ? Math.max(r.width, (grenze - st.x - (z.x || 0)) * k) : r.width;
   Object.assign(el.style, { left: r.left - mr.left + mitte.scrollLeft + "px", top: r.top - mr.top + mitte.scrollTop + "px", width: wFrei + "px" });
   // Eingabekasten nur so breit wie der Text (linksbündig), sonst wie das Feld
   const eng = z.t === "text" && !z.tab && (!z.align || z.align === "links");
