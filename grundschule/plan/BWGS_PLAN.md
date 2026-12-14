@@ -1,6 +1,6 @@
 # Duden „Basiswissen Grundschule Deutsch“ – Aufgaben als echte Bausteine
 
-> **Für die Umsetzung (Sonnet):** Aufgabe für Aufgabe abarbeiten, Häkchen `- [ ]` → `- [x]` setzen, nach jeder Aufgabe committen und pushen (ohne Co-Author-/Claude-Zeilen). Vorher lesen: diese Datei ganz, `plan/FACHBUCH_VORGEHEN.md` (Bilder, WebP, Prüfwerkzeuge) und die Editor-Vorgaben im Kopf von `plan/BAUSTEINE_PLAN.md`. Bei Unklarheiten Moritz fragen, nichts erfinden.
+> **Für die Umsetzung (Sonnet):** Aufgabe für Aufgabe abarbeiten, Häkchen `- [ ]` → `- [x]` setzen, nach jeder Aufgabe committen und pushen (ohne Co-Author-/Claude-Zeilen). Vorher lesen: diese Datei ganz, `plan/ORDNUNG_BAUSTEINE.md` (wo Material in der Bausteinliste steht – gilt hier verbindlich), `plan/FACHBUCH_VORGEHEN.md` (Bilder, WebP, Prüfwerkzeuge) und die Editor-Vorgaben im Kopf von `plan/BAUSTEINE_PLAN.md`. Bei Unklarheiten Moritz fragen, nichts erfinden.
 
 ## Ziel (Moritz, 14.12.2026)
 
@@ -30,21 +30,30 @@ Kein Seitenbild, kein Ausschnitt. Jede Aufgabe eines Duden-Blatts wird mit dem *
 - Danach ist alles ein ganz normaler Baustein: neu würfeln, eigene Wörter, Anzahl ändern, Lesehilfe usw. Nichts „Duden-Besonderes“ im Baustein außer der Quellenzeile.
 - Unter jedem Duden-Baustein klein „Quelle: Duden – Basiswissen Grundschule Deutsch“ (abschaltbar, wie `AB.TA_QUELLE` bei den Textaufgaben). Den Copyright-Text der Blätter nicht übernehmen.
 
-## Einbau in Bausteinliste und Browser (nicht überladen)
+## Einbau in Bausteinliste und Browser (nach `ORDNUNG_BAUSTEINE.md`)
 
-- [ ] **Ein** neuer Eintrag in der Fächerleiste: **„Duden Deutsch“** (wie „Material“, eigenes Symbol). Nicht unter „Deutsch“, damit dessen Liste der Baustein-Typen unverändert schlank bleibt.
-- [ ] Bereiche (= Zwischentitel in der Liste, Chips im Browser): *Sprache untersuchen · Rechtschreiben · Texte schreiben · Lesen · Überprüfe dein Wissen · Merken und Planen*. Einträge = **Blätter** (nicht Aufgaben), Name = Duden-Titel, Klasse klein und grau dahinter (vorhandenes `klName`).
-- [ ] Hat das Blatt eine Klassenstufe, zeigt „Duden Deutsch“ nur die Blätter dieser Klasse; kleiner Umschalter „alle Klassen“ oben in Liste und Browser. Die Suche findet immer alle.
-- [ ] Einzelne Aufgaben über das vorhandene **Untermenü je Eintrag** (`varianten()`-Mechanik): Pfeil am Blatt-Eintrag klappt „1 Welchen Laut hörst du? · 2 Schreibe die Wörter auf …“ auf. Klick auf das Blatt = alle Aufgaben.
-- [ ] Browser-Karte: echte Vorschau des zusammengesetzten Blatts (wie jetzt bei Bausteinen). Ziehen/Klicken fügt das ganze Blatt ein.
-- [ ] Ein ganzes Duden-Blatt einfügen ist **ein** Rückgängig-Schritt (Strg+Z).
+Stand 14.12.2026 (ersetzt den früheren Entwurf mit eigenem Eintrag „Duden Deutsch“): **kein eigener Eintrag in der Fächerleiste.** Die Blätter stehen beim Fach **Deutsch** im passenden Bereich – hinter **einer** Zeile „Arbeitsblätter“ je Bereich (Sammlung wie „Textaufgaben“ in Mathe). Die Liste der Baustein-Typen bleibt dadurch so schlank wie jetzt; die Quelle steht nur im Untertitel des Pop-ups („… · Duden“).
+
+- [ ] **Neue Sammlungsart „Arbeitsblätter“** (`ab:deutsch/<Bereich>` in `js/blatt/sammlungen.js`): fertige Blätter aus mehreren Bausteinen. Zeile im Bereich: Stapel-Symbol, „Arbeitsblätter“, Klassen klein und grau, Themen in der Unterzeile, Anzahl der Blätter.
+- [ ] **Bereich je Blatt** = Duden-Kapitel, abgebildet auf die vorhandenen Bereiche in `UNTER.deutsch`: *Sprache untersuchen · Rechtschreiben · Texte schreiben · Lesen*; Blätter zum Lesen- und Schreibenlernen (Laute, Anlaute, Silben; Kl. 1/2) → *Lesen und Schreiben lernen*. Kein neuer Bereich.
+- [ ] **Im Pop-up:** eine Karte je **Blatt** (echte Vorschau des zusammengesetzten Blatts, Name = Duden-Titel, Klasse klein dahinter). Chips = Unterthemen des Bereichs (z. B. Nomen, Verben, Adjektive, Satzglieder; Großschreibung, s-Laute, Wörterbuch …). **Klassen-Umschalter** (1/2 · 3 · 4), die Klasse des Blatts ist vorgewählt; die Suche findet immer alle Klassen und durchsucht auch die Aufgabenstellungen.
+- [ ] **Einzelne Aufgaben:** Umschalter „Blätter | Einzelne Aufgaben“ im Pop-up (wie „Einzeln | Ganze Seiten“ bei den Textaufgaben). Kein Untermenü in der Liste.
+- [ ] Mehrfachauswahl wie überall; ein ganzes Blatt (oder mehrere) einfügen ist **ein** Rückgängig-Schritt (Strg+Z).
+- [ ] **Tests** („Überprüfe dein Wissen“): die einzelnen Testaufgaben mit der Marke „Test“ in der Sammlung ihres Bereichs (wie „Bist du fit?“ bei den Textaufgaben); die ganzen Tests zusätzlich unter **Bewerten** als Sammlung „Tests“ (Gruppe „Deutsch“).
+- [ ] **Merkblätter** (Wortarten, Fachbegriffe, Satzglieder) → Sammlung in *Sprache untersuchen*, Gruppe „Merkblätter“. **Lerntagebuch, Wochenplan, Übungsliste, Urkunde** → Fächerleiste „Klasse“, Bereich „Lernen planen“.
+- [ ] Baustein-Browser, Suche in der Liste (Trefferzahl an der Zeile, Pop-up öffnet gefiltert), Favoriten/Zuletzt, „+“ auf dem Blatt: laufen über `bibDaten()`/`sammlRec()` automatisch mit – prüfen, nicht neu bauen.
 - [ ] **Keine** Duden-Vorlagen unter „Neu“ und keine Duden-Einträge in den Untermenüs der normalen Deutsch-Bausteine.
-- [ ] Themenseiten: Die Blätter erscheinen über `AB.themenBausteine` automatisch im vorhandenen Arbeitsblatt-Vorschlag des passenden Deutsch-Themas (Zuordnung s. Tabelle, Spalte „Thema“). Keine weiteren Portal-Abschnitte.
+- [ ] Themenseiten: Die Blätter erscheinen über `AB.themenBausteine` automatisch im vorhandenen Arbeitsblatt-Vorschlag des passenden Deutsch-Themas (Zuordnung s. Tabelle, Spalte „Thema“). Keine weiteren Portal-Abschnitte. **Achtung:** `AB.themenBausteine` darf dafür keine neuen Zwischentitel/Fächer in der Bausteinliste erzeugen (nur Themenseiten).
 
 ## Etappe A – Grundlage
 
-- [ ] **A1 Datenformat und Dateien:** Je Bereich eine Datei `js/blatt/bwgs/<bereich>.js`, registriert über `AB.bwgsBlatt({ nr, titel, klasse, thema, bereich, aufgaben: [{ name, typ, d }] })`. `d` = normale Bausteindaten (inkl. `anw`). In `BLATT_SKRIPTE`/`EDITOR_SKRIPTE` (`js/app.js`) eintragen.
-- [ ] **A2 Einfüge-Logik** im Editor (Fach „Duden Deutsch“, Mehrfach-Einfügen, Untermenü, Klassenfilter, Browser-Karte) wie oben. Die Zusammenführen-Regel des Editors (gleicher Baustein nebeneinander) beim Einfügen eines Duden-Blatts **nicht** auslösen – jede Aufgabe bleibt eigener Baustein mit eigener Nummer.
+- [ ] **A1 Datenformat und Dateien:** Je Bereich eine Datei `js/blatt/bwgs/<bereich>.js`, registriert über `AB.bwgsBlatt({ nr, titel, klasse, thema, bereich, gruppe, aufgaben: [{ name, typ, d }] })`. `bereich` = Name aus `UNTER.deutsch`, `gruppe` = Unterthema (Chip im Pop-up), `klasse` = "1/2" | "3" | "4", `d` = normale Bausteindaten (inkl. `anw`). In `BLATT_SKRIPTE`/`EDITOR_SKRIPTE` (`js/app.js`) vor `sammlungen` eintragen.
+- [ ] **A2 Sammlung „Arbeitsblätter“** in `sammlungen.js` und im Auswahl-Pop-up (`sammlungPopup` in `editor.js`) – nur diese Erweiterungen, der Rest ist vorhanden:
+  - Eintrag mit **mehreren Bausteinen**: `item.bs = [{ typ, d }, …]` neben dem bisherigen `item.typ/item.d`; Einfügen setzt alle nacheinander ein (ein Rückgängig-Schritt). Ist das Blatt leer, übernimmt es den Duden-Titel.
+  - **Vorschau** eines solchen Eintrags: die Bausteine untereinander gerendert (Hilfsfunktion neben `vorschauSvg`), im Pop-up und auf der Browser-Karte.
+  - **Klasse je Eintrag** (`item.kl`, bisher nur je Gruppe): Klassen-Umschalter und Vorwahl darauf umstellen; „1/2“ passt zu Blattklasse 1 und 2. (Der Umschalter ist eingebaut, aber bisher ungetestet – hier erstmals mit echten Daten prüfen.)
+  - Zweite Ansicht „Einzelne Aufgaben“ (jede Aufgabe ein Eintrag, Unterzeile = Blatt-Titel).
+  - Die Zusammenführen-Regel des Editors (gleicher Baustein nebeneinander) beim Einfügen eines Blatts **nicht** auslösen – jede Aufgabe bleibt eigener Baustein mit eigener Nummer.
 - [ ] **A3 Bilder ausschneiden:** `tools/fachbuch/bild_holen.py --liste` bzw. `pdfimages` auf die Einzel-PDFs; nur Illustrationen, die eine Aufgabe tragen (Wortbilder, Bildergeschichten-Bilder, Szenenbilder). Sauber ohne Rahmen, Text, Hintergrundreste; WebP nach `bilder/deutsch/bwgs/`, Dateiname = das Wort bzw. `bg-<blatt>-<n>` (Bildergeschichten). Keine Eule (Maskottchen), keine Deko. Kontaktbogen ansehen, bevor sie eingebaut werden.
 - [ ] **A4 Bildsätze:** Wortbilder zusätzlich als Bildsätze für „Bild und Wort“, „Anlautbilder“ und Memory registrieren (`AB.bildsatz`, Gruppe „Duden: …“, z. B. Lebensmittel (1), Tiere im Meer (6), Pf-Wörter (34), ks-Wörter (40), Anlaute b/p d/t g/k (36)) – so sind sie auch mit allen anderen Formaten nutzbar. In die Galerie aufnehmen.
 - [ ] **A5 Übersetzung:** Alle Duden-Aufgabenstellungen in `sprachen-neu*.js` (alle 12 Sprachen) eintragen. `tools/sprachen_pruefen.py` muss vor jedem Push grün sein.
@@ -122,9 +131,9 @@ Reihenfolge nach Bereich; nach jedem Bereich pushen und Screenshots an Moritz.
 | 88–93 | sachtext *markieren/Überschriften/Fragen* · lesetext · richtigfalsch · auswahl | lesestrategien / sachtexte |
 | 96, 98, 99 | lesetext · zuordnen · wortarten *markieren* | maerchen / fabeln-sagen |
 | 100 | **entfällt** (Liedtext, nie abschreiben) | – |
-| Test 1/2 | wie oben, Bereich „Überprüfe dein Wissen“ | – |
+| Test 1/2 | wie oben; Aufgaben mit Marke „Test“ im jeweiligen Bereich, ganze Tests unter Bewerten | – |
 
-## Etappe D – Merken und Planen (klein halten)
+## Etappe D – Merkblätter und Lernen planen (klein halten)
 
 - [ ] Merkblätter Wortarten, Fachbegriffe, Satzglieder als `tabelle`-Bausteine (echte Tabellen, bearbeitbar).
 - [ ] Lerntagebuch als Zusammenstellung (`kasten` + Symbole + `linien`), Wochenplan als `tabelle`.
@@ -134,10 +143,10 @@ Reihenfolge nach Bereich; nach jedem Bereich pushen und Screenshots an Moritz.
 ## Etappe E – Prüfen und Abschluss
 
 - [ ] Für jedes Blatt: einfügen, mit/ohne Lösung rendern, schmal gezogen, dunkler Modus, Lesehilfe an, eine Fremdsprache an; Word-Export je Baustein-Typ stichprobenartig öffnen. `tools/fachbuch/baustein_pruefen.py` für jeden neuen Typ.
-- [ ] Bausteinliste und Browser fotografieren (Desktop, Tablet, Handy 390 px): „Duden Deutsch“ zugeklappt, aufgeklappt, Untermenü eines Blatts, Klassenfilter. Prüfen, dass „Deutsch“ unverändert aussieht.
+- [ ] Bausteinliste, Browser und Pop-up fotografieren (Desktop, Tablet, Handy 390 px): Deutsch-Liste (je Bereich höchstens **eine** Zeile „Arbeitsblätter“ dazu, sonst unverändert), Pop-up mit Chips, Klassen-Umschalter, „Einzelne Aufgaben“, Suche aus der Liste heraus.
 - [ ] Liste an Moritz: nicht übernommene Aufgaben mit Grund, Abweichungen Baustein ↔ Duden-Lösung, Druckfehler, Blätter ohne Thema (17, 21 – Thema „Kleine Wortarten“ anlegen?).
 - [ ] README (Grundschule) kurz ergänzen.
 
 ## Reihenfolge
 
-A (Grundlage, Bilder, Fach „Duden Deutsch“) → zuerst die Blätter, die nur vorhandene Bausteine brauchen (sofort nutzbar) → B1–B5 und Ergänzungen, jeweils direkt mit ihren Blättern → D → E.
+A (Grundlage, Bilder, Sammlung „Arbeitsblätter“) → zuerst die Blätter, die nur vorhandene Bausteine brauchen (sofort nutzbar) → B1–B5 und Ergänzungen, jeweils direkt mit ihren Blättern → D → E.
