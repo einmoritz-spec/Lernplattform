@@ -18,7 +18,8 @@ const chip = (x, y, w, h, t, f, o) => S.rect(x, y, w, h, { fill: f, farbe: "none
 /* Spalten mit Kopf und Schreiblinien; Lösung schreibt die Begriffe der Spalte untereinander */
 function spalten(y0, c, namen, items, d, art, optionen = {}) {
   const k = namen.length, ab = 4, o = { fam: c.fam, size: c.size };
-  const stapel = (c.w - (k - 1) * ab) / k < 40, cw = stapel ? c.w : (c.w - (k - 1) * ab) / k;
+  /* Zu viele Gruppen für eine Zeile: als Raster in mehreren Reihen (nicht alle untereinander über die volle Breite) */
+  const stapel = (c.w - (k - 1) * ab) / k < 40, rsp = stapel ? Math.max(1, Math.min(k, Math.floor((c.w + ab) / (48 + ab)))) : k, cw = (c.w - (rsp - 1) * ab) / rsp;
   let y = y0, svg = "", max = 0;
   const je = namen.map((_, i) => items.filter(it => it[1] === i));
   je.forEach(a => max = Math.max(max, a.length));
@@ -30,7 +31,7 @@ function spalten(y0, c, namen, items, d, art, optionen = {}) {
     if (c.loes) je[i].forEach((it, j) => { if (Lz.grund[j] != null) s += txt(x + (Lz.x0 || 0) + 1.5, yy + hh + 1 + Lz.grund[j], it[0], { fam: c.fam, size: Math.min(c.size, AB.lineaturGroesse(art, c.fam, c.size)), farbe: L }); });
     return { s, h: hh + 1 + Lz.h };
   };
-  if (stapel) { namen.forEach((_, i) => { const b = block(i, 0, y); svg += b.s; y += b.h + 4; }); y -= 4; }
+  if (stapel) { for (let r = 0; r < k; r += rsp) { let hmax = 0; for (let i = r; i < Math.min(k, r + rsp); i++) { const b = block(i, (i - r) * (cw + ab), y); svg += b.s; hmax = Math.max(hmax, b.h); } y += hmax + 5; } y -= 5; }
   else { let hmax = 0; namen.forEach((_, i) => { const b = block(i, i * (cw + ab), y); svg += b.s; hmax = Math.max(hmax, b.h); }); y += hmax; }
   return { svg, h: y - y0 };
 }

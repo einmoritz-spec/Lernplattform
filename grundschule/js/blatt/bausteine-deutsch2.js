@@ -81,7 +81,7 @@ baustein("lesetext", {
 /* =====================================================================
    Schreibplan – Elfchen, Akrostichon, W-Fragen, Brief, Textlupe
    ===================================================================== */
-const SP_ANW = { elfchen: "Schreibe ein Elfchen.", akrostichon: "Schreibe zu jedem Buchstaben ein Wort oder einen Satz.", wfragen: "Plane deine Geschichte. Schreibe Stichwörter auf.", brief: "Schreibe einen Brief.", textlupe: "Überprüfe deinen Text mit der Textlupe." };
+const SP_ANW = { elfchen: "Schreibe ein Elfchen.", akrostichon: "Schreibe zu jedem Buchstaben ein Wort oder einen Satz.", wfragen: "Plane deine Geschichte. Schreibe Stichwörter auf.", brief: "Schreibe einen Brief.", haiku: "Schreibe ein Haiku.", rondell: "Schreibe ein Rondell.", cluster: "Sammle deine Ideen in einem Cluster.", textlupe: "Überprüfe deinen Text mit der Textlupe." };
 const ELFCHEN = [[1, "ein Wort: eine Farbe oder Eigenschaft"], [2, "zwei Wörter: Wer oder was ist so?"], [3, "drei Wörter: Wo oder wie ist es?"], [4, "vier Wörter: Was denkst oder fühlst du? (Ich …)"], [1, "ein Wort: ein Schlusswort"]];
 const WFRAGEN = [["Wer?", "Wer kommt in der Geschichte vor?"], ["Wo?", "Wo spielt die Geschichte?"], ["Wann?", "Wann passiert es?"], ["Was passiert?", "Was ist das Problem oder das Abenteuer?"], ["Wie endet es?", "Wie geht die Geschichte aus?"]];
 const LUPE = [["ueberschrift", "Mein Text hat eine passende Überschrift."], ["anfaenge", "Ich habe verschiedene Satzanfänge benutzt."], ["reihenfolge", "Die Reihenfolge stimmt: Anfang, Mitte, Schluss."], ["woerter", "Ich habe treffende Wörter benutzt (Verben, Adjektive)."], ["zeichen", "Am Satzende steht ein Satzzeichen."], ["gross", "Nomen und Satzanfänge schreibe ich groß."], ["gelesen", "Ich habe meinen Text noch einmal laut gelesen."]];
@@ -90,8 +90,13 @@ baustein("schreibplan", {
   ic: "M4 20h4L19 9l-4-4L4 16zM13 7l4 4",
   neu: () => ({ anw: SP_ANW.elfchen, art: "elfchen", thema: "", wort: "HERBST", zeilen: 8, hilfen: true, lupe: LUPE.map(l => l[0]), wortspeicher: "" }),
   anw: SP_ANW.elfchen,
-  f: [{ t: "wahl", k: "art", l: "Art", o: [["elfchen", "Elfchen"], ["akrostichon", "Akrostichon"], ["wfragen", "W-Fragen-Plan"], ["brief", "Brief"], ["textlupe", "Textlupe"]], gen: true },
-    { t: "text", k: "thema", l: "Thema (frei lassen = selbst wählen)", wenn: d => d.art === "elfchen" || d.art === "wfragen" },
+  f: [{ t: "wahl", k: "art", l: "Art", o: [["elfchen", "Elfchen"], ["akrostichon", "Akrostichon"], ["wfragen", "W-Fragen-Plan"], ["brief", "Brief"], ["haiku", "Haiku"], ["rondell", "Rondell"], ["cluster", "Cluster / Reizwörter"], ["textlupe", "Textlupe"]], gen: true },
+    { t: "text", k: "kehr", l: "Kehrzeile (Zeile 1, 4 und 7)", wenn: d => d.art === "rondell" },
+    { t: "text", k: "mitte", l: "Mitte (mehrere mit Komma; [Wort] = Schüler tragen ein)", wenn: d => d.art === "cluster" },
+    { t: "lang", k: "aeste", l: "Vorgegebene Ideen (je Zeile eine)", zeilen: 3, wenn: d => d.art === "cluster" },
+    { t: "zahl", k: "blasen", l: "Ideenblasen je Mitte", min: 3, max: 10, wenn: d => d.art === "cluster" },
+    { t: "lang", k: "beispiel", l: "Beispiel für die Lösung (Überschrift, dann je Zeile eine)", zeilen: 4, wenn: d => d.art === "rondell" || d.art === "haiku" },
+    { t: "text", k: "thema", l: "Thema (frei lassen = selbst wählen)", wenn: d => d.art === "elfchen" || d.art === "wfragen" || d.art === "haiku" || d.art === "rondell" },
     { t: "text", k: "wort", l: "Wort", wenn: d => d.art === "akrostichon" },
     { t: "an", k: "hilfen", l: "Hilfen anzeigen", wenn: d => d.art === "elfchen" || d.art === "wfragen" },
     { t: "text", k: "wortspeicher", l: "Wortspeicher (Wörter mit Komma)", wenn: d => d.art === "wfragen" || d.art === "brief" || d.art === "elfchen" },
@@ -149,6 +154,55 @@ baustein("schreibplan", {
       speicher();
       const Lt = lineatur(art, c.w, d.zeilen || 8); svg += g(y, Lt.svg); y += Lt.h + 3; br.push(y - 1);
       const Lg = lineatur(art, 70, 2); svg += g(y, Lg.svg) + txt(0, y + Lg.h + 2.5, "Gruß und Name", klein); y += Lg.h + 4;
+      return { h: y, svg, br };
+    }
+    if (d.art === "haiku" || d.art === "rondell") {
+      const bsp = String(d.beispiel || "").split("\n").map(z => z.trim()), L = c.loes && bsp.some(Boolean);
+      const rondell = d.art === "rondell", kehr = String(d.kehr || "").trim();
+      const titel = L && bsp[0] ? bsp[0] : (d.thema || "");
+      svg += txt(0, y + 5, "Überschrift:", { ...o, b: true }); { const x0 = txtBreite("Überschrift:", { ...o, b: true }) + 3; if (titel) svg += txt(x0, y + 5, titel, { ...o, farbe: L && bsp[0] && !d.thema ? FARBE.loes : undefined }); else svg += S.linie(x0, y + 5.6, Math.min(c.w, x0 + 80), y + 5.6, { d: .3, farbe: "#6f7b87" }); }
+      y += 10;
+      const zeilen = rondell ? 8 : 3, silben = [5, 7, 5], lw = rondell ? 16 : 30;
+      for (let i = 0; i < zeilen; i++) {
+        const Lz = lineatur(art, c.w - lw, 1);
+        svg += txt(0, (Lz.grund?.[0] ?? Lz.h * .7) + y, rondell ? `${i + 1}. Zeile` : `${i + 1}. Zeile`, { ...o, size: c.size * .8, farbe: FARBE.grau });
+        if (!rondell) svg += txt(0, (Lz.grund?.[0] ?? Lz.h * .7) + y + 4, `${silben[i]} Silben`, klein);
+        let inhalt = "";
+        if (rondell && kehr && (i === 0 || i === 3 || i === 6)) inhalt = txt((Lz.x0 || 0) + 1.5, Lz.grund?.[0] ?? Lz.h * .7, kehr, { fam: c.fam, size: Math.min(c.size, AB.lineaturGroesse(art, c.fam, c.size)) });
+        else if (L && bsp[i + 1]) inhalt = AB.loesAufLinien(bsp[i + 1], Lz, art, { ...c, w: c.w - lw });
+        svg += g(y, Lz.svg + inhalt, lw); y += Lz.h + 1.5; br.push(y - 1);
+      }
+      return { h: y, svg, br };
+    }
+    if (d.art === "cluster") {
+      const mitten = String(d.mitte || "").split(",").map(s => s.trim()).filter(Boolean); if (!mitten.length) mitten.push("");
+      const aeste = String(d.aeste || "").split("\n").map(s => s.trim()).filter(Boolean);
+      const n = Math.max(3, Math.min(10, +d.blasen || (mitten.length > 1 ? 4 : 8))), k = mitten.length;
+      const H = k > 1 ? 70 : 80, cwid = c.w / k, bw = Math.min(36, cwid * (k > 1 ? .36 : .22)), bh = k > 1 ? 10 : 12;
+      const ko = { fam: c.fam, size: c.size * (k > 1 ? .78 : .85) };
+      const blase = (cx, cy, w, h, text, farbe, fill) => {
+        let s = S.ellipse ? S.ellipse(cx, cy, w / 2, h / 2, { d: .4, farbe, fill }) : `<ellipse cx="${r2(cx)}" cy="${r2(cy)}" rx="${r2(w / 2)}" ry="${r2(h / 2)}" fill="${fill || "none"}" stroke="${farbe}" stroke-width=".4"/>`;
+        if (text) { const zl = AB.umbrechen(text, w - 4, ko).slice(0, 2); zl.forEach((t, i) => { s += txt(cx, cy + (i - (zl.length - 1) / 2) * ko.size * PT * 1.1 + ko.size * PT * .32, t, { ...ko, anchor: "mitte", farbe: text.loes ? FARBE.loes : undefined }); }); }
+        return s;
+      };
+      mitten.forEach((m, mi) => {
+        const cx = cwid * (mi + .5), cy = y + H / 2, rx = cwid / 2 - bw / 2 - 1, ry = H / 2 - bh / 2 - .5;
+        const leer = /^\[.*\]$/.test(m), wort = m.replace(/^\[|\]$/g, ""), mw = Math.min(cwid * (k > 1 ? .42 : .6), Math.max(k > 1 ? 22 : 26, txtBreite(wort || "Mitte", { ...o, b: true }) + 8)), mh = k > 1 ? 12 : 15;
+        for (let i = 0; i < n; i++) {
+          /* Blasen oben und unten im Bogen (30°–150°), nie seitlich neben der Mitte – so überlappt nichts */
+          const oben = Math.ceil(n / 2), unten = n - oben, j = i < oben ? i : i - oben, m2 = i < oben ? oben : unten, w0 = m2 > 1 ? Math.PI / 6 + j * (2 * Math.PI / 3) / (m2 - 1) : Math.PI / 2;
+          const a = i < oben ? -w0 : w0, bx = cx + Math.cos(a) * rx, by = cy + Math.sin(a) * ry;
+          const t = k === 1 ? aeste[i] : (aeste[mi * n + i] || "");
+          const dx = bx - cx, dy = by - cy, l = Math.hypot(dx, dy) || 1;
+          const sx = cx + dx / l * Math.min(mw / 2, Math.abs(mh / 2 * l / (dy || .001))), sy = cy + dy / l * Math.min(mh / 2, Math.abs(mw / 2 * l / (dx || .001)));
+          const ex = bx - dx / l * Math.min(bw / 2, Math.abs(bh / 2 * l / (dy || .001))), ey = by - dy / l * Math.min(bh / 2, Math.abs(bw / 2 * l / (dx || .001)));
+          svg += S.linie(sx, sy, ex, ey, { d: .3, farbe: "#8a96a3" }) + blase(bx, by, bw, bh, t, "#8a96a3", "#fff");
+        }
+        const mt = leer ? (c.loes ? Object.assign(new String(wort), { loes: true }) : "") : wort;
+        svg += blase(cx, cy, mw, mh, "", "#2d6cdf", "#eef4fd");
+        if (mt) svg += txt(cx, cy + c.size * PT * .35, String(mt), { ...o, b: true, anchor: "mitte", farbe: leer ? FARBE.loes : "#1d4fa8" });
+      });
+      y += H + 2; br.push(y);
       return { h: y, svg, br };
     }
     // Textlupe
