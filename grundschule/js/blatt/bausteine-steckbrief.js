@@ -13,14 +13,14 @@ const bildPfad = b => "bilder/" + b;
 /* ein Steckbrief auf Breite w im Stil der Waldfibel; liefert { h, svg } */
 const SERIF = "Serif4";
 const bildBox = (src, x, y, w, h, ausr = "xMidYMax") => `<image href="${src}" x="${r2(x)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" preserveAspectRatio="${ausr} meet"/>`;
-function steckbrief(s, d, c, w, i, gFest) {
+function steckbrief(s, d, c, w, i, gFest, fest = {}) {
   const fs = c.size * (w < 110 ? .9 : 1), fz = fs * PT, o = { fam: c.fam, size: fs };
   const ausfuellen = d.modus === "ausfuellen";
   const bl = d.bild === "keins" ? [] : (s.bilder || []);
   const oben = bl.length > 1 ? bl[0] : null, unten = d.bild === "eins" ? (oben ? null : bl[0]) : (bl.length > 1 ? bl[1] : bl[0]);
   /* Titel: „Die“ in kleinem grünem Kasten, darunter der Name groß */
   const pad = 2.6, ngMax = fs * 3.1, nb1 = txtBreite(s.name, { fam: SERIF, size: 1 });
-  const ng = Math.max(fs * 1.4, Math.min(ngMax, (w * (oben ? .62 : .92) - 2 * pad) / nb1)), nz = ng * PT;
+  const ng = fest.ng ?? Math.max(fs * 1.4, Math.min(ngMax, (w * (oben ? .62 : .92) - 2 * pad) / nb1)), nz = ng * PT;
   const ag = ng * .62, az = ag * PT;
   const artW = s.art ? txtBreite(s.art, { fam: SERIF, size: ag }) + 2 * pad : 0, artH = s.art ? az * 1.25 + 1.2 : 0;
   const nameW = nb1 * ng + 2 * pad, nameH = nz * 1.12 + 1.6;
@@ -54,10 +54,12 @@ function steckbrief(s, d, c, w, i, gFest) {
     }
     y += rh; svg += S.linie(0, y, w, y, { d: .3, farbe: "#1a1a1a" });
   }
-  /* großes Bild unten */
+  /* großes Bild unten – in einer Reihe für alle auf derselben Höhe */
+  const yTab = y;
+  if (fest.yBild != null) y = Math.max(y, fest.yBild);
   if (unten) { const g = gFest ?? (+d.gr || 70); y += 3; svg += bildBox(bildPfad(unten), 0, y, w, g, "xMidYMid"); y += g; }
   if (d.text && s.text) { y += 2; const t = satz(s.text, { w, fam: c.fam, size: fs * .85, x0: 0, y0: 0, farbe: FARBE.grau }); svg += `<g transform="translate(0 ${r2(y)})">${t.svg}</g>`; y += t.h; }
-  return { h: y, svg };
+  return { h: y, svg, ng, yTab };
 }
 
 /* in den vorhandenen Baustein „Steckbrief“ einhängen: Art „Tier/Pflanze/Ich/Buch“ (zum Ausfüllen) oder eine Sammlung fertiger Steckbriefe */
@@ -106,8 +108,12 @@ if (ST) {
     let svg = "", y = 0; const br = [];
     for (let z = 0; z * sp < l.length; z++) {
       const teil = l.slice(z * sp, z * sp + sp);
-      let reihe = teil.map((s, k) => steckbrief(s, e, c, w, z * sp + k)), h = Math.max(...reihe.map(r => r.h));
-      if (h > frei(z)) { const g = Math.max(25, e.gr - (h - frei(z))); reihe = teil.map((s, k) => steckbrief(s, e, c, w, z * sp + k, g)); h = Math.max(...reihe.map(r => r.h)); }
+      /* Reihe angleichen: gleiche Titelgröße (die kleinste), Bilder unter der längsten Tabelle */
+      const zeichne = (g, f) => teil.map((s, k) => steckbrief(s, e, c, w, z * sp + k, g, f));
+      const fest = { ng: Math.min(...zeichne().map(r => r.ng)) };
+      fest.yBild = Math.max(...zeichne(undefined, fest).map(r => r.yTab));
+      let reihe = zeichne(undefined, fest), h = Math.max(...reihe.map(r => r.h));
+      if (h > frei(z)) { const g = Math.max(25, e.gr - (h - frei(z))); reihe = zeichne(g, fest); h = Math.max(...reihe.map(r => r.h)); }
       reihe.forEach((r, k) => { svg += `<g transform="translate(${r2(k * (w + gap))} ${r2(y)})">${r.svg}</g>`; });
       y += h; br.push(y); y += 7;
     }

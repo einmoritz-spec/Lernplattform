@@ -38,7 +38,7 @@ REIHE = {
     "schulgarten": "gartenarten schulgarten-gestalten gartengeraete gaertnern-ohne-garten blumen-zierpflanzen kletterpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren faerbe-faser-oelpflanzen ernte-verwertung saatgut-vermehrung nuetzlinge bienenfreundlich lebensraeume-biotope garten-sinne forschen-im-garten gartenjahr-klima",
     "mathe": "zahlen-bis-20 zahlzerlegung einspluseins zahlenraum-100 rechnen-bis-100 einmaleins division rechengesetze zahlenraum-1000 halbschriftlich schriftliche-addition schriftliche-subtraktion roemische-zahlen zahlenraum-million schriftliche-multiplikation schriftliche-division teilbarkeit sachaufgaben orientierung-raum ebene-figuren koerper symmetrie wuerfelgebaeude koerpernetze geodreieck-zirkel umfang-flaeche vergroessern-parkette geld zeit-uhr laengen gewichte hohlmasse brueche-komma muster-folgen zahlenmauern zuordnungen programmieren daten-diagramme kombinatorik zufall",
     "deutsch": "gespraechsregeln erzaehlen zuhoeren szenisches-spiel vortragen anlaute handschrift schreibprozess erzaehlung-schreiben beschreiben brief kreatives-schreiben digital-schreiben rechtschreibstrategien grossschreibung doppelkonsonant-dehnung woerterbuch satzzeichen s-laute lesen-lernen vorlesen lesestrategien maerchen gedichte kinderbuch comics sachtexte fabeln-sagen medien nomen satzarten verben adjektive wortfamilien pronomen satzglieder sprachvielfalt",
-    "sachunterricht": "pflanzen-wachstum fotosynthese fruehblueher baeume tiere-winter voegel haus-nutztiere wiese insekten-bienen wald gewaesser meer-kueste nahrungskette landwirtschaft nutzpflanzen koerper-sinne zaehne ernaehrung trinken obst-gemuese saison-region getreide-brot milch kochen mein-koerper erste-hilfe skelett-bewegung pubertaet wetter wasser luft schwimmen-sinken magnetismus stoffe schall muell sonnensystem feuer strom energie hebel schulweg plaene-karten fahrrad kompass bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung vielfalt demokratie medien-nutzung internet",
+    "sachunterricht": "pflanzen-wachstum fotosynthese fruehblueher baeume tiere-winter voegel haustiere wiese insekten-bienen wald gewaesser meer-kueste nahrungskette landwirtschaft nutzpflanzen koerper-sinne zaehne ernaehrung trinken obst-gemuese saison-region getreide-brot milch kochen mein-koerper erste-hilfe skelett-bewegung pubertaet wetter wasser luft schwimmen-sinken magnetismus stoffe schall muell sonnensystem feuer strom energie hebel schulweg plaene-karten fahrrad kompass bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung vielfalt demokratie medien-nutzung internet",
 }
 
 
@@ -252,7 +252,7 @@ def md(text):
     def steckbrief(kopf, zeilen):
         m = re.match(r"^(.*?)\s*((?:\[\[.+?\]\]\s*)*)$", kopf)
         name, beleg = m.group(1).strip(), m.group(2).strip()
-        bild = gruppe = art = latein = ""
+        bild = gruppe = art = latein = bildtitel = ""
         daten, absatz = [], ""
         for z in zeilen:
             mz = re.match(r"^([^:]{1,40}):\s*(.*)$", z.strip())
@@ -264,6 +264,7 @@ def md(text):
             elif k == "Text": absatz = v
             elif k == "Art": art = v
             elif k == "Latein": latein = v
+            elif k == "bildtitel": bildtitel = v
             elif v: daten.append((k, v))
         img = kl = ""
         for i, b_ in enumerate([x.strip() for x in bild.split(",") if x.strip()]):
@@ -275,7 +276,7 @@ def md(text):
             elif len(bild.split(",")) > 1 and stamm.replace("-", "") != name.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss").replace(" ", ""):
                 bt = stamm.replace("-", " ").capitalize()
             else:
-                bt = name
+                bt = bildtitel if i == 0 and bildtitel else name
             bilder.append({"titel": bt, "src": "bilder/" + b_})
             img += f'<img class="steck-bild" src="bilder/{html.escape(b_)}" alt="{html.escape(name)}" loading="lazy">'
             if i == 0:
@@ -499,8 +500,14 @@ def baue_thema(pfad, fach):
             continue
         STECK_AKT.clear()
         h, b = md(inhalt)
+        _sl = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower().translate(str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"}))).strip("-")
+        _ids = set()
         for st in STECK_AKT:
-            STECK_ALLE.append({"id": f"{tid}-" + re.sub(r"[^a-z0-9]+", "-", st["name"].lower().translate(str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"}))).strip("-"), "thema": tid, "themaTitel": kopf.get("titel", tid), "fach": fach, **st})
+            sid = f"{tid}-" + _sl(st["name"])
+            if sid in _ids:
+                sid = f"{tid}-" + _sl(st["art"] + " " + st["name"])
+            _ids.add(sid)
+            STECK_ALLE.append({"id": sid, "thema": tid, "themaTitel": kopf.get("titel", tid), "fach": fach, **st})
         bilder += b
         abschnitte.append({"key": key, "titel": ABSCHNITTE[key], "land": land, "html": h})
     if not kopf.get("titel"):

@@ -56,3 +56,8 @@ def test_mehrere_bilder():
     assert h.count('class="steck-bild"') == 2 and 'class="steck-bilder"' in h
     assert h.count('class="steck-klein"') == 1 and 'a/ahorn.webp' in h.split("</summary>")[0]
     assert [b["src"] for b in bilder] == ["bilder/a/ahorn.webp", "bilder/a/ahorn-blatt.webp"]
+
+
+def test_bildtitel_nicht_als_zeile():
+    h, bilder = md(":::steckbrief spielbereit\nArt: Der Hund\nbild: a/hund-spielbereit.webp\nbildtitel: Hund: spielbereit\nSo sieht es aus: Hintern hochgereckt\n:::\n")
+    assert bilder[0]["titel"] == "Hund: spielbereit" and "bildtitel" not in h
