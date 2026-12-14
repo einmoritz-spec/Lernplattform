@@ -2,9 +2,12 @@
 (() => {
 "use strict";
 const { S, baustein } = AB;
+/* Seitenangaben aus dem Buch („S. 6 …“, „(S. 12)“) nie im Namen zeigen */
+const ohneSeite = t => String(t).replace(/^S\.\s*\d+(\s*[–-]\s*\d+)?\s+/, "").replace(/\s*[(,]\s*S\.\s*\d+(\s*[–-]\s*\d+)?\)?/g, "").trim();
+AB.ohneSeite = ohneSeite;
 {
   const MAT = () => AB.MATERIAL || [];
-  const OPT = () => { const g = new Map(); MAT().forEach(m => { if (!g.has(m[1])) g.set(m[1], []); g.get(m[1]).push([m[0], m[2]]); }); return [...g]; };
+  const OPT = () => { const g = new Map(); MAT().forEach(m => { if (!g.has(m[1])) g.set(m[1], []); g.get(m[1]).push([m[0], ohneSeite(m[2])]); }); return [...g]; };
   baustein("material", {
     name: "Materialblatt", kat: "material", ic: "M5 3h14v18H5zM8 8h8M8 12h8M8 16h5",
     such: "material kopiervorlage praxis grundschule duden textaufgaben lineal meterlineal das bin ich zählprinzipien schrifterwerb müll mülltagebuch bingo memory sprechen tätigkeitskarten kennenlernspiele sitzpositionen elternbrief meisenfutter selbsteinschätzung beobachtung dokumentation kindermeilen wasser sparen",
