@@ -75,7 +75,7 @@ const sigVon = d => JSON.stringify([d.items, d.modus, +d.n, !!d.fest]);
 baustein("obst", {
   name: "Obst und Beeren", kat: "sache", versteckt: true, such: "obst obstbaum apfel birne kirsche spindel hochstamm veredelung pflanzen schnitt beeren erdbeere himbeere brombeere johannisbeere stachelbeere vitamin c schulgarten",
   ic: "M12 21v-8M12 13c-4 0-7-3-7-7a7 7 0 0 1 14 0c0 4-3 7-7 7z",
-  neu: () => ({ anw: ANWS[0], sym: [SYMS[0]], modus: "baum", n: 8, items: [], fest: false, speicher: true, korr: false, erste: false, loesText: true }),
+  neu: () => ({ anw: ANWS[0], sym: [SYMS[0]], modus: "baum", n: 6, items: [], fest: false, speicher: true, korr: false, erste: false, loesText: true }),
   anw: ANWS[0],
   f: [
     { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.filter(m => !ENTFERNT.includes(m[0])).map(m => [m[0], m[1]]), gen: true },
@@ -185,12 +185,12 @@ const R = {
   },
   beere(d, c) {
     const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.min(c.size, 11) }, l = d.items.map(n => BEERE(n));
-    const pro = 3, gap = 5, cw = (c.w - gap * (pro - 1)) / pro, lh = Math.max(10, fsz(c) * 2.4), ih = Math.min(cw * .85, 45);
+    const pro = AB.gleichVerteilt(l.length, 3), gap = 5, cw = (c.w - gap * (pro - 1)) / pro, lh = Math.max(10, fsz(c) * 2.4), ih = Math.min(cw * .85, 45);
     let y = 0, svg = ""; const br = [];
     if (d.speicher !== false) { const k = woerter(c, l.map(b => b[0]), os); svg += k.svg; y += k.h; }
     for (let z = 0; z * pro < l.length; z++) {
       l.slice(z * pro, z * pro + pro).forEach((b, k) => {
-        const i = z * pro + k, x = k * (cw + gap);
+        const i = z * pro + k, x = k * (cw + gap) + AB.restVersatz(l.length, pro, i, cw + gap);
         svg += `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(ih + lh)}" fill="#fff" fill-opacity="0"/>`;
         svg += S.bild(BD + b[1] + ".png", x, y, cw, ih) + linie0(x, y + ih + lh - 2.4, x + cw);
         if (c.loes) { const sz = Math.min(c.size, (cw - 1) / Math.max(1, txtBreite(b[0], { ...o, size: 1 }))); svg += txt(x + cw / 2, y + ih + lh - 3.6, b[0], { ...o, size: sz, anchor: "mitte", farbe: L }); }

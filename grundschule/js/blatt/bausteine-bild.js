@@ -92,9 +92,11 @@ function lueckenVon(w, art, seed) {
 
 /* Raster mit fester oder automatischer Spaltenzahl */
 function gitter(n, w, zw, gap, sp) {
-  sp = +sp || Math.max(1, Math.min(n, Math.floor((w + gap) / (zw + gap))));
+  // automatisch: Spalten gleichmäßig verteilen (6 bei Platz für 4 → 3 + 3), ohne zusätzliche Zeile
+  if (!+sp) { const spMax = Math.max(1, Math.min(n, Math.floor((w + gap) / (zw + gap)))); sp = AB.gleichVerteilt(n, spMax); }
+  else sp = +sp;
   const cw = (w - (sp - 1) * gap) / sp;
-  return { sp, zw: cw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (cw + gap), z: Math.floor(i / sp) }) };
+  return { sp, zw: cw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (cw + gap) + AB.restVersatz(n, sp, i, cw + gap), z: Math.floor(i / sp) }) };
 }
 /* unsichtbare Trefferfläche: Rechtsklick → „Dieses Element entfernen“ */
 const hit = (i, x, y, w, h) => `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(Math.max(1, w))}" height="${r2(Math.max(1, h))}" fill="#fff" fill-opacity="0"/>`;
@@ -226,7 +228,7 @@ const R = {
        Passen nicht so viele Bilder in eine Zeile wie gewählt, werden es entsprechend weniger. */
     const gap = 8, linMin = ww + 6 + hx, minW = neben ? Math.min(g, 18) + 4 + linMin : Math.max(g * .6 + 4, linMin);
     const maxSp = Math.max(1, Math.floor((c.w + gap) / (minW + gap)));
-    const G = gitter(l.length, c.w, minW, gap, Math.min(+d.spalten || (neben ? 1 : 0) || maxSp, maxSp) || 0);
+    const G = gitter(l.length, c.w, minW, gap, Math.min(+d.spalten || (neben ? 1 : 0), maxSp) || 0);
     const gg = neben ? Math.max(12, Math.min(g, G.zw - linMin - 4)) : Math.min(g, G.zw - 2);
     const Lz = lineatur(art, neben ? G.zw - gg - 4 : G.zw, z), x0 = Lz.x0 || 0, lw = (neben ? G.zw - gg - 4 : G.zw);
     const zh = neben ? Math.max(gg, Lz.h) : gg + 2 + Lz.h;

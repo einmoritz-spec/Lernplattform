@@ -495,6 +495,8 @@ function linStd(art) { const l = LIN_STD[art]; if (!l) return null; if (l.sys) {
 /* Schreibhaus (Schreiblernhaus) am Zeilenanfang: Dach = Oberband, Erdgeschoss = Mittelband, Keller = Unterband.
    doc.s.haus: undefined = bei Lineatur 1 und 2 an, true = bei allen Vierliniensystemen, false = aus */
 let HAUS = null;
+/* Mindestlänge einer Schreibzeile (mm), ab der das Schreibhaus davor steht – reicht auch für 4 Aufgaben nebeneinander */
+const HAUS_MIN = 30;
 const hausAn = art => HAUS === true ? !!LINEATUR[art]?.sys : HAUS === false ? false : art === "1" || art === "2";
 function setzeLinEigen(s = {}) {
   HAUS = s.haus === true || s.haus === "an" ? true : s.haus === false || s.haus === "aus" ? false : null;
@@ -546,7 +548,7 @@ function lineatur(art, w, z, o = {}) {
     for (let i = 0; i < z; i++) grund.push((i + 1) * l.raster - l.raster * .2);
     return { svg, h, grund, l, x0: 0 };
   }
-  const bh = TX?.b?.haus, haus = l.sys && !o.ohneHaus && (bh === "an" ? true : bh === "aus" ? false : hausAn(art)) && w >= 45;
+  const bh = TX?.b?.haus, haus = l.sys && !o.ohneHaus && (bh === "an" ? true : bh === "aus" ? false : hausAn(art)) && w >= HAUS_MIN;
   const hw = haus ? r2(l.sys[1] * 1.5) : 0, xs = haus ? hw + 1.2 : 0;
   svg += hit(z * l.raster);
   for (let i = 0; i < z; i++) {
@@ -724,8 +726,25 @@ const KAT = [
   ["text", "Text und Gestaltung"], ["schreiben", "Schreiben"], ["mathe", "Mathematik"], ["deutsch", "Deutsch"], ["sache", "Sachunterricht"],
   ["quiz", "Rätsel und Quiz"], ["bewertung", "Bewertung und Checklisten"], ["material", "Materialblätter (Praxis Grundschule)"], ["portal", "Aus dem Portal"],
 ];
+/* Anzahl-Felder: Bausteine mit einer Aufgabenliste (items) sind nicht auf wenige Aufgaben begrenzt.
+   Gibt der Generator weniger her (kleiner Vorrat), springt die Anzahl auf das echte Maximum zurück. */
+const ANZAHL_MAX = 40, ANZAHL_FELD = ["n", "anzahl"];
+function anzahlOffen(def) {
+  if (!def.f || !def.neu) return def;
+  const fs = def.f.filter(f => f.t === "zahl" && ANZAHL_FELD.includes(f.k) && f.max != null && f.max < ANZAHL_MAX && !f.fest);
+  if (!fs.length) return def;
+  // Nur Bausteine, deren Generator wirklich eine Aufgabenliste (items) zur Anzahl liefert, werden freigegeben
+  let liste = false; try { const t = def.neu(); t[fs[0].k] = ANZAHL_MAX; def.gen?.call(def, t); liste = Array.isArray(t.items) && t.items.length > 0; } catch { }
+  if (!liste) return def;
+  const gen0 = def.gen;
+  return { ...def, f: def.f.map(f => fs.includes(f) ? { ...f, max: ANZAHL_MAX } : f), gen: gen0 && function (d) {
+    gen0.call(this, d);
+    if (Array.isArray(d.items) && d.items.length) for (const f of fs) if ((!f.wenn || f.wenn(d)) && +d[f.k] > d.items.length) d[f.k] = d.items.length;
+  } };
+}
 function baustein(typ, def) {
   if (def.eigen) def = mitEigenen(def);
+  def = anzahlOffen(def);
   // Bausteine mit Aufgabenstellung (anw in den Startwerten) zeigen sie auch an – sonst fehlt sie auf dem Blatt
   if (def.anw === undefined && def.neu) { try { if (def.neu().anw !== undefined) def = { ...def, anw: "" }; } catch { } }
   B[typ] = { typ, ...def };
@@ -774,11 +793,21 @@ function raster(n, w, zelleW, abstand = 6) {
 function raster0(n, w, zelleW, abstand = 6) {
   /* Erst rücken die Elemente enger zusammen (bis ein Mindestabstand), erst dann kommt eine Spalte weniger */
   const mind = Math.max(2, abstand * .6);
-  const sp = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + mind) / (zelleW + mind))));
+  const spMax = Math.max(1, Math.min(Math.max(1, n), Math.floor((w + mind) / (zelleW + mind))));
+  /* Sauberer Umbruch: gleich viele Zeilen wie bisher, aber die Spalten gleichmäßig verteilen
+     (6 bei 4 Spalten → 3 + 3 statt 4 + 2, 9 → 3 × 3 statt 4 + 4 + 1); nie mehr Zeilen als vorher */
+  const sp = gleichVerteilt(n, spMax);
   const ae = sp > 1 ? Math.max(0, Math.min(abstand, (w - sp * zelleW) / (sp - 1))) : abstand;
   const zw = sp > 1 ? (w - (sp - 1) * ae) / sp : w;
   if (TX && !TX.rst && Array.isArray(TX.b?.items) && n === TX.b.items.length) TX.rst = { n, sp, zw, abstand, ax: ae, zeilen: Math.ceil(n / sp) };
-  return { sp, zw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (zw + ae), z: Math.floor(i / sp) }) };
+  return { sp, zw, zeilen: Math.ceil(n / sp), pos: i => ({ x: (i % sp) * (zw + ae) + restVersatz(n, sp, i, zw + ae), z: Math.floor(i / sp) }) };
+}
+/* höchstens max je Zeile, aber gleichmäßig verteilt (5 bei max 4 → 3 je Zeile), ohne zusätzliche Zeile */
+const gleichVerteilt = (n, max) => Math.max(1, Math.ceil(n / Math.ceil(n / Math.max(1, max)))) || 1;
+/* Unvollständige letzte Zeile mittig setzen (5 bei 3 Spalten → die unteren 2 stehen in der Mitte) */
+function restVersatz(n, sp, i, schritt) {
+  const z = Math.floor(i / sp), rest = n - z * sp;
+  return z > 0 && rest < sp ? (sp - rest) * schritt / 2 : 0;
 }
 /* unsichtbare Trefferflächen je Element (Pyramide, Haus, Quadrat …) für Rechtsklick → entfernen */
 function elementFlaechen(r) {
@@ -786,7 +815,7 @@ function elementFlaechen(r) {
   const hz = r.br && r.br[0] > 0 ? r.br[0] : null, zeile = R.zeilen > 1 ? (hz != null ? hz + R.abstand : (r.h + R.abstand) / R.zeilen) : null;
   const ih = R.zeilen > 1 ? zeile - R.abstand : (hz != null ? Math.min(hz, r.h) : r.h);
   let sv = "";
-  for (let i = 0; i < R.n; i++) { const x0 = (i % R.sp) * (R.zw + (R.ax ?? R.abstand)), z = Math.floor(i / R.sp);
+  for (let i = 0; i < R.n; i++) { const st = R.zw + (R.ax ?? R.abstand), x0 = (i % R.sp) * st + restVersatz(R.n, R.sp, i, st), z = Math.floor(i / R.sp);
     sv += `<rect data-item="${i}" x="${r2(x0)}" y="${r2(z * (zeile || 0))}" width="${r2(R.zw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0"/>`; }
   return teilBeschriften({ ...r, svg: sv + r.svg, teilLw: R.lw || r.teilLw });
 }
@@ -868,5 +897,5 @@ function rechne(a) {
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
 return { teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
-  S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl, zeilenVon };
+  S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();

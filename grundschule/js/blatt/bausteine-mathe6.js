@@ -211,12 +211,14 @@ const FKANTEN = { Würfel: [8, 12, 6], Quader: [8, 12, 6], Pyramide: [5, 8, 5], 
 baustein("koerper", {
   name: "Figuren und Körper", kat: "mathe", such: "körper figuren würfel quader kugel zylinder kegel pyramide dreieck viereck kreis ecken kanten flächen benennen geometrie",
   ic: "M12 3l7 4v8l-7 4-7-4V7zM5 7l7 4 7-4M12 11v8",
-  neu: () => ({ anw: "Wie heißt die Figur? Schreibe den Namen.", modus: "ebenen", n: 5, items: [], wortspeicher: true, lin: "" }),
+  neu: () => ({ anw: "Wie heißt die Figur? Schreibe den Namen.", modus: "ebenen", n: 4, items: [], wortspeicher: true, lin: "" }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["ebenen", "Ebene Figuren benennen"], ["koerper", "Körper benennen"], ["zaehlen", "Ecken, Kanten, Flächen zählen"]], gen: true },
-    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 8, gen: true, wenn: d => d.modus !== "zaehlen" }, { t: "wuerfel", wenn: d => d.modus !== "zaehlen" },
+    // Maximum = Zahl der vorhandenen Figuren bzw. Körper (jede kommt einmal vor)
+    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: Object.keys(EBENEN).length, fest: true, gen: true, wenn: d => d.modus === "ebenen" },
+    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: Object.keys(KOERPER).length, fest: true, gen: true, wenn: d => d.modus === "koerper" }, { t: "wuerfel", wenn: d => d.modus !== "zaehlen" },
     { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "zaehlen" }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus !== "zaehlen" }],
   gen(d) {
-    const pool = d.modus === "ebenen" ? Object.keys(EBENEN) : Object.keys(KOERPER); const n = Math.min(d.n || 5, pool.length); d.items = mischen(pool).slice(0, n);
+    const pool = d.modus === "ebenen" ? Object.keys(EBENEN) : Object.keys(KOERPER); const n = Math.min(d.n || 4, pool.length); d.n = n; d.items = mischen(pool).slice(0, n);
     // Aufgabenstellung passend zur Aufgabe (eigene Formulierungen bleiben)
     const STD = { ebenen: "Wie heißt die Figur? Schreibe den Namen.", koerper: "Wie heißt der Körper? Schreibe den Namen.", zaehlen: "Zähle die Ecken, Kanten und Flächen." };
     if (!d.anw || Object.values(STD).includes(d.anw)) d.anw = STD[d.modus] || STD.ebenen;
@@ -369,7 +371,7 @@ const rund = (x, st) => Math.floor(x / st + .5) * st;
 baustein("vergleichen", {
   name: "Zahlen vergleichen und ordnen", kat: "mathe", such: "vergleichen ordnen kleiner größer zeichen vorgänger nachfolger nachbarzehner nachbarhunderter runden zahlen",
   ic: "M5 7l6 5-6 5M19 7l-6 5 6 5",
-  neu: () => ({ anw: "Setze <, > oder = ein.", modus: "zeichen", bis: "100", schritt: "10", richtung: "auf", n: 8, items: [] }),
+  neu: () => ({ anw: "Setze <, > oder = ein.", modus: "zeichen", bis: "100", schritt: "10", richtung: "auf", n: 6, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["zeichen", "<, > oder ="], ["ordnen", "Der Größe nach ordnen"], ["nachbar", "Vorgänger und Nachfolger"], ["nachbarzehner", "Nachbarzehner / -hunderter"], ["runden", "Runden"]], gen: true },
     { t: "wahl", k: "bis", l: "Zahlenraum", o: [["20", "bis 20"], ["100", "bis 100"], ["1000", "bis 1 000"], ["10000", "bis 10 000"], ["1000000", "bis 1 Million"]], gen: true },
     { t: "wahl", k: "schritt", l: "Auf …", o: [["10", "Zehner"], ["100", "Hunderter"], ["1000", "Tausender"]], gen: true, wenn: d => ["nachbarzehner", "runden"].includes(d.modus) },
@@ -536,50 +538,78 @@ function figurPruefen(p, zu) {
   return "";
 }
 const EG = { w: 10, h: 8 };   // Zeichenfläche für eigene Figuren (Kästchen)
+/* eigene Figuren: d.eigene = [{ p: [[x, y] …], zu }], d.eigIdx = gerade bearbeitete Figur.
+   Ältere Blätter mit „Figur: Eigene Figur zeichnen“ (eigenFig/eigenZu) werden übernommen. */
+function eigeneVon(d) {
+  if (d.figur === "eigen") { d.eigeneAn = true; d.figur = "mix"; if (!d.eigene && d.eigenFig) d.eigene = [{ p: d.eigenFig, zu: !!d.eigenZu }]; delete d.eigenFig; delete d.eigenZu; }
+  if (!Array.isArray(d.eigene) || !d.eigene.length) d.eigene = [{ p: [], zu: false }];
+  d.eigIdx = Math.max(0, Math.min(d.eigene.length - 1, +d.eigIdx || 0));
+  return d.eigene;
+}
+const eigeneFertig = d => eigeneVon(d).map((e, i) => [e, i]).filter(([e]) => e.zu && !figurPruefen(e.p, true)).map(([, i]) => i);
+const KAESTCHEN = [["5", "5 mm (wie im Heft)"], ["4", "4 mm"], ["3", "3 mm"]];
 baustein("vergroessern", {
   name: "Vergrößern und Verkleinern", kat: "mathe", such: "vergrößern verkleinern gitter maßstab abzeichnen figur doppelt halb dreimal drittel geometrie karo eigene figur",
   ic: "M4 4h8v8H4zM12 12h8v8h-8z",
-  neu: () => ({ anw: "Zeichne die Figur doppelt so groß. Beginne am Punkt.", faktor: "2", figur: "mix", n: 2, start: true, items: [] }),
+  neu: () => ({ anw: "Zeichne die Figur doppelt so groß. Beginne am Punkt.", faktor: "2", figur: "mix", n: 2, start: true, items: [], anordnung: "auto", kaestchen: "5" }),
   f: [{ t: "wahl", k: "faktor", l: "Aufgabe", o: FAKTOR, gen: true },
-    { t: "wahl", k: "figur", l: "Figur", o: [["mix", "gemischt"], ...Object.entries(FIG).map(([k, v]) => [k, v[0]]), ["eigen", "Eigene Figur zeichnen"]], gen: true },
-    { t: "eigen", k: "eigenFig", l: "Eigene Figur", wenn: d => d.figur === "eigen", html: d => {
-      const p = d.eigenFig || [], zu = !!d.eigenZu, cs = 22, W = EG.w * cs, H = EG.h * cs, fehler = figurPruefen(p, zu);
+    { t: "an", k: "eigeneAn", l: "Eigene Figuren zeichnen", gen: true },
+    { t: "wahl", k: "figur", l: "Figuren", o: [["mix", "Zufällig gemischt"], ["auswahl", "Selbst auswählen"]], gen: true, wenn: d => !d.eigeneAn },
+    { t: "eigen", k: "figuren", l: "Welche Figuren?", wenn: d => !d.eigeneAn && d.figur === "auswahl", html: d => `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="figuren">${Object.entries(FIG).map(([k, v]) => `<button data-v="${k}" class="${(d.figuren || []).includes(k) ? "an" : ""}">${v[0]}</button>`).join("")}</div>` },
+    { t: "eigen", k: "eigene", l: "Eigene Figuren", wenn: d => !!d.eigeneAn, html: d => {
+      const alle = eigeneVon(d), ix = d.eigIdx, akt = alle[ix], p = akt.p || [], zu = !!akt.zu, cs = 22, W = EG.w * cs, H = EG.h * cs, fehler = figurPruefen(p, zu);
+      const reiter = alle.map((e, i) => { const okE = e.zu && !figurPruefen(e.p, true); return `<button class="knopf ab-fig-reiter${i === ix ? " an" : ""}${okE ? "" : " offen"}" data-a="figWahl" data-i="${i}" title="${okE ? "fertig" : "noch nicht geschlossen"}">Figur ${i + 1}</button>`; }).join("");
       const pfad = p.length ? `<path d="M${p.map(q => `${q[0] * cs} ${q[1] * cs}`).join("L")}${zu ? "z" : ""}" fill="${zu && !fehler ? "rgba(45,108,223,.08)" : "none"}" stroke="#1d2733" stroke-width="2" stroke-linejoin="round"/>` : "";
       let pk = ""; for (let y = 0; y <= EG.h; y++) for (let x = 0; x <= EG.w; x++) { const i = p.findIndex(q => q[0] === x && q[1] === y); pk += `<button class="ab-fig-pkt${i === 0 ? " start" : i > 0 ? " an" : ""}" data-a="figPunkt" data-x="${x}" data-y="${y}" style="left:${x * cs}px;top:${y * cs}px" aria-label="Punkt ${x}|${y}"></button>`; }
       let gitter = ""; for (let x = 0; x <= EG.w; x++) gitter += `<line x1="${x * cs}" y1="0" x2="${x * cs}" y2="${H}"/>`; for (let y = 0; y <= EG.h; y++) gitter += `<line x1="0" y1="${y * cs}" x2="${W}" y2="${y * cs}"/>`;
       const ok = zu && !fehler;
-      return `<div class="ab-fig-ed" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><g stroke="#c8d3e0" stroke-width="1">${gitter}</g>${pfad}</svg>${pk}</div>
-        <div class="ab-fig-status ${ok ? "ok" : ""}">${ok ? "Die Figur ist geschlossen und passt." : esc(fehler)}</div>
-        <div class="ab-fig-knoepfe"><button class="knopf" data-a="figZurueck" ${p.length ? "" : "disabled"}>Letzten Punkt weg</button><button class="knopf" data-a="figNeu" ${p.length ? "" : "disabled"}>Neu zeichnen</button></div>`;
+      return `<div class="ab-fig-knoepfe ab-fig-reihe">${reiter}<button class="knopf" data-a="figPlus" title="Weitere Figur zeichnen">+ Figur</button></div>
+        <div class="ab-fig-ed" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><g stroke="#c8d3e0" stroke-width="1">${gitter}</g>${pfad}</svg>${pk}</div>
+        <div class="ab-fig-status ${ok ? "ok" : ""}">${ok ? `Figur ${ix + 1} ist geschlossen und passt.` : esc(fehler)}</div>
+        <div class="ab-fig-knoepfe"><button class="knopf" data-a="figZurueck" ${p.length ? "" : "disabled"}>Letzten Punkt weg</button><button class="knopf" data-a="figNeu" ${p.length ? "" : "disabled"}>Neu zeichnen</button>${alle.length > 1 ? `<button class="knopf" data-a="figWeg">Figur ${ix + 1} löschen</button>` : ""}</div>`;
     } },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 4, gen: true, wenn: d => d.figur !== "eigen" },
+    // jede Figur höchstens einmal: Maximum = Zahl der vorhandenen Figuren
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: Object.keys(FIG).length, fest: true, gen: true, wenn: d => !d.eigeneAn && d.figur !== "auswahl" },
     { t: "an", k: "start", l: "Startpunkt vorgeben", standard: true },
-    { t: "wuerfel", wenn: d => d.figur !== "eigen" }],
+    { t: "wahl", k: "anordnung", l: "Nebeneinander", o: [["auto", "Wenn Platz ist"], ["paar", "Immer zwei nebeneinander"], ["einzeln", "Jede Aufgabe einzeln"]] },
+    { t: "wahl", k: "kaestchen", l: "Kästchengröße", o: KAESTCHEN },
+    { t: "wuerfel", wenn: d => !d.eigeneAn }],
   aktion: {
     figPunkt(d, ds) {
-      const x = +ds.x, y = +ds.y, p = d.eigenFig = [...(d.eigenFig || [])];
-      if (d.eigenZu) { d.eigenFig = [[x, y]]; d.eigenZu = false; return; }
-      if (p.length >= 3 && p[0][0] === x && p[0][1] === y) { d.eigenZu = true; return; }
+      const e = eigeneVon(d)[d.eigIdx], x = +ds.x, y = +ds.y, p = e.p = [...(e.p || [])];
+      if (e.zu) { e.p = [[x, y]]; e.zu = false; return; }
+      if (p.length >= 3 && p[0][0] === x && p[0][1] === y) { e.zu = true; return; }
       if (p.some(q => q[0] === x && q[1] === y)) return;
       p.push([x, y]);
     },
-    figZurueck(d) { if (d.eigenZu) d.eigenZu = false; else d.eigenFig = (d.eigenFig || []).slice(0, -1); },
-    figNeu(d) { d.eigenFig = []; d.eigenZu = false; },
+    figZurueck(d) { const e = eigeneVon(d)[d.eigIdx]; if (e.zu) e.zu = false; else e.p = (e.p || []).slice(0, -1); },
+    figNeu(d) { const e = eigeneVon(d)[d.eigIdx]; e.p = []; e.zu = false; },
+    figWahl(d, ds) { eigeneVon(d); d.eigIdx = Math.max(0, Math.min(d.eigene.length - 1, +ds.i || 0)); },
+    figPlus(d) { const alle = eigeneVon(d); alle.push({ p: [], zu: false }); d.eigIdx = alle.length - 1; },
+    figWeg(d) { const alle = eigeneVon(d); if (alle.length > 1) { alle.splice(d.eigIdx, 1); d.eigIdx = Math.max(0, d.eigIdx - 1); } },
   },
   gen(d) {
-    const keys = Object.keys(FIG), n = d.figur === "eigen" ? 1 : d.n || 2, sel = d.figur && d.figur !== "mix" ? [d.figur] : mischen(keys);
-    d.items = Array.from({ length: n }, (_, i) => [sel[i % sel.length]]);
-    const { f } = faktorVon(d), st = d.start !== false ? " Beginne am Punkt." : "";
-    d.anw = f === "1" ? "Zeichne die Figur genau ab." + st : `Zeichne die Figur ${FAKTOR_TXT[f]}.` + st;
+    if (d.figur === "eigen" || d.eigeneAn) eigeneVon(d);
+    // ältere Blätter: eine einzelne gewählte Figur wird zur Auswahl mit dieser Figur
+    if (FIG[d.figur]) { d.figuren = [d.figur]; d.figur = "auswahl"; }
+    if (d.figur === "auswahl" && !(d.figuren || []).some(k => FIG[k])) d.figuren = ["haus"];
+    if (d.eigeneAn) d.items = eigeneFertig(d).map(i => ["eigen:" + i]);
+    else {
+      const keys = Object.keys(FIG);
+      if (d.figur === "auswahl") d.items = keys.filter(k => d.figuren.includes(k)).map(k => [k]);
+      else { const n = Math.max(1, Math.min(keys.length, d.n || 2)); d.n = n; d.items = mischen(keys).slice(0, n).map(k => [k]); }
+    }
+    const { f } = faktorVon(d), st = d.start !== false ? " Beginne am Punkt." : "", mehr = d.items.length > 1;
+    d.anw = f === "1" ? `Zeichne ${mehr ? "die Figuren" : "die Figur"} genau ab.` + st : `Zeichne ${mehr ? "die Figuren" : "die Figur"} ${FAKTOR_TXT[f]}.` + st;
   },
-  warnung(d) { return d.figur === "eigen" ? figurPruefen(d.eigenFig, d.eigenZu) || null : null; },
+  warnung(d) { if (!d.eigeneAn) return null; const alle = eigeneVon(d), off = alle.map((e, i) => figurPruefen(e.p, e.zu) ? i + 1 : 0).filter(Boolean); return off.length ? (alle.length === 1 ? figurPruefen(alle[0].p, alle[0].zu) : `Figur ${off.join(", ")} ist noch nicht fertig.`) : null; },
   render(d, c) {
     // Karopapier wie im Heft (5-mm-Kästchen): links die Figur, rechts Platz zum Zeichnen – bewusst großzügiger als nötig,
     // damit der Platz die Lösung nicht verrät. Der erste Eckpunkt ist auf Wunsch als Startpunkt vorgegeben.
-    const { n: sR, m: sL } = faktorVon(d), cs = 5;
+    const { n: sR, m: sL } = faktorVon(d); let cs = +d.kaestchen || 5;
     const figVon = k => {
-      if (k === "eigen") {
-        const p = d.eigenFig || []; if (!d.eigenZu || figurPruefen(p, true)) return null;
+      if (String(k).startsWith("eigen")) {
+        const e = d.eigene?.[+String(k).split(":")[1] || 0] || { p: d.eigenFig, zu: d.eigenZu }, p = e.p || []; if (!e.zu || figurPruefen(p, true)) return null;
         const my0 = Math.max(...p.map(q => q[1])); return p.map(q => [q[0], my0 - q[1]]);
       }
       return (FIG[k] || FIG.haus)[1];
@@ -588,16 +618,28 @@ baustein("vergroessern", {
       const roh = figVon(k); if (!roh) return null;
       const x0 = Math.min(...roh.map(q => q[0])), y0 = Math.min(...roh.map(q => q[1])), pts = roh.map(q => [q[0] - x0, q[1] - y0]);
       const mx = Math.max(...pts.map(q => q[0])), my = Math.max(...pts.map(q => q[1]));
-      const platzR = mx * sR + Math.max(3, Math.ceil(mx * sR * .5)), hoch = Math.max(my * sL, Math.ceil(my * sR * 1.3) + 1);
-      return { pts, mx, my, rows: hoch + 2, cols: 1 + mx * sL + 3 + platzR + 1 };
+      // Höhe: so hoch wie die größere Figur (Vorlage oder gezeichnete), darüber 2 Kästchenreihen Luft, darunter 1
+      const platzR = mx * sR + Math.max(3, Math.ceil(mx * sR * .5)), hoch = Math.max(my * sL, my * sR);
+      return { pts, mx, my, rows: Math.ceil(hoch) + 3, cols: 1 + mx * sL + 3 + platzR + 1 };
     }).filter(Boolean);
     if (!teile.length) return { h: 12, svg: txt(0, 7, "Zeichne rechts eine geschlossene Figur.", { fam: c.fam, size: c.size * .8, farbe: G }), br: [] };
+    // „Immer zwei nebeneinander“: passen zwei Aufgaben nicht auf eine Breite, werden die Kästchen kleiner (in 0,5-mm-Schritten, mindestens 2,5 mm)
+    const anord = d.anordnung || "auto";
+    // Für eine Trennlinie genau in der Mitte braucht jede Hälfte Platz für die breitere der beiden Aufgaben
+    if (anord === "paar") for (let i = 0; i + 1 < teile.length; i += 2) { const bed = 2 * Math.max(teile[i].cols, teile[i + 1].cols) + 1; cs = Math.min(cs, Math.max(2.5, Math.floor(c.w / bed * 2) / 2)); }
     // Karopapier über die ganze Blattbreite; passen mehrere Aufgaben nebeneinander, teilen sie sich ein Karofeld
     // (durch eine kräftigere Linie getrennt). Teilaufgaben a), b) … stehen oben links im jeweiligen Bereich.
     const maxCols = Math.floor((c.w + .01) / cs), mitBu = d.teile && teile.length > 1, mitTeil = mitBu || (AB.teilSymAn(d) && teile.length > 1), art = d.teileArt || "teil";
     teile.forEach(t => { t.cols = Math.min(t.cols, maxCols); });
     const streifen = []; let belegt = 0;
-    teile.forEach((t, i) => { if (!streifen.length || belegt + 1 + t.cols > maxCols) { streifen.push([]); belegt = 0; } else belegt += 1; streifen[streifen.length - 1].push(i); t.x0 = belegt; belegt += t.cols; });
+    teile.forEach((t, i) => {
+      const voll = !streifen.length || belegt + 1 + t.cols > maxCols || anord === "einzeln" || (anord === "paar" && streifen[streifen.length - 1].length >= 2);
+      if (voll) { streifen.push([]); belegt = 0; } else belegt += 1; streifen[streifen.length - 1].push(i); t.x0 = belegt; belegt += t.cols;
+    });
+    // Zwei Aufgaben in einem Karofeld: wenn beide in eine Hälfte passen, steht die Trennlinie genau in der Mitte
+    const halb = Math.floor(maxCols / 2);
+    streifen.forEach(r => { const x2 = Math.ceil(maxCols / 2); if (r.length === 2 && teile[r[0]].cols <= halb && teile[r[1]].cols <= maxCols - x2) {
+      const b2 = teile[r[1]]; b2.x0 = x2; b2.trenn = maxCols / 2; b2.cols = maxCols - x2; teile[r[0]].cols = halb; } });
     const zeichne = (t, rows) => {
       const { pts, mx } = t, xR = t.x0 + 1 + mx * sL + 3;
       const pt = (p, s, x0) => [(x0 + p[0] * s) * cs, (rows - 1 - p[1] * s) * cs];
@@ -610,16 +652,17 @@ baustein("vergroessern", {
     };
     let svg = "", y = 0, nr = 0;
     streifen.forEach((r, ri) => {
-      const rows = Math.max(...r.map(i => teile[i].rows)) + (mitTeil ? 1 : 0), H = rows * cs;
+      const rows = Math.max(...r.map(i => teile[i].rows)), H = rows * cs;   // a), b) stehen in der freien Reihe oben
       let b = S.karo(0, 0, maxCols * cs, H, cs, { farbe: "#b9c9de", d: .18 });
       r.forEach((i, k) => {
         const t = teile[i];
-        if (k > 0) b += S.linie(t.x0 * cs - cs / 2, 0, t.x0 * cs - cs / 2, H, { farbe: "#7f93ab", d: .35 });
+        if (k > 0) { const lx = (t.trenn ?? t.x0 - .5) * cs; b += S.linie(lx, 0, lx, H, { farbe: "#7f93ab", d: .35 }); }
         b += zeichne(t, rows);
         const ti = art === "reihe" ? ri : nr;
         if (art !== "reihe" || k === 0) {
           const bw = mitBu ? AB.txtBreite(AB.teilName(ti), { fam: "Andika", size: 11, b: true }) + .8 : 0, sx = t.x0 * cs + 1 + bw, sy = cs * .8 - 4.1;
-          if (mitBu) b += txt(t.x0 * cs + 1, cs * .8, AB.teilName(ti), { fam: "Andika", size: 11, b: true, ohneTx: true });
+          // Buchstabe auf weißem Grund, damit er sich vom Karo abhebt
+          if (mitBu) b += S.rect(t.x0 * cs + .5, .3, bw + 1, Math.max(cs * .8 + 1, 4.6), { fill: "#fff", farbe: "none" }) + txt(t.x0 * cs + 1, Math.max(cs * .8, 3.9), AB.teilName(ti), { fam: "Andika", size: 11, b: true, ohneTx: true });
           if (d.teilSym?.[ti]) b += AB.symbol(d.teilSym[ti], sx, sy, 4.4);
           svg += `<desc data-tslot="${ti}" data-x="${(sx).toFixed(2)}" data-y="${(y + sy).toFixed(2)}"></desc>`;
         }
@@ -747,7 +790,7 @@ const toRom = n => { let r = ""; [[1000, "M"], [900, "CM"], [500, "D"], [400, "C
 baustein("roemisch", {
   name: "Römische Zahlen", kat: "mathe", such: "römische zahlen römisch ziffern I V X L C D M umwandeln zahlsystem",
   ic: "M5 5v14M10 5l4 14M14 5l-4 14M19 5v14",
-  neu: () => ({ anw: "Schreibe als römische Zahl.", modus: "zuRoemisch", bis: "20", n: 8, items: [] }),
+  neu: () => ({ anw: "Schreibe als römische Zahl.", modus: "zuRoemisch", bis: "20", n: 6, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["zuRoemisch", "In römische Zahlen"], ["zuArabisch", "In unsere Zahlen"], ["gemischt", "Gemischt"]], gen: true }, { t: "wahl", k: "bis", l: "Zahlenraum", o: [["20", "bis 20"], ["100", "bis 100"], ["1000", "bis 1 000"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "wuerfel" }],
   gen(d) {
     const mx = +d.bis || 20, n = d.n || 8, st = new Set(); let gd = 0; while (st.size < n && gd++ < 300) st.add(mx === 20 ? zufall(2, 20) : mx === 100 ? zufall(6, 99) : zufall(21, 999));
