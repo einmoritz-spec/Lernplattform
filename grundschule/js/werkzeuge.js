@@ -449,6 +449,47 @@ th.nb-ng,th.nb-nr,th.nb-nn{font-weight:800}th.nb-ng{color:#3d8c12}th.nb-nr{color
 <h1>Gute und schlechte Nachbarn im Gemüsebeet</h1><div class="leg"><span><i style="background:#6fbf2a"></i>gute Nachbarn</span><span><i style="background:#e24a1f"></i>schlechte Nachbarn</span><span><i style="background:#fff;border:.25mm solid #222"></i>keine Angabe</span></div>
 ${nachbarnTabelle(D, "", sp)}<div class="fuss">Nach Lehnert / Köhler / Benkowitz (2016): Schulgärten anlegen, pflegen, nutzen, Tab. 6 (S. 42 f.), mit einer ergänzenden Nachbarschaftstabelle abgeglichen. Die Angaben gelten nicht für jeden Standort gleich.</div></body></html>`;
 }
+/* Pop-up zu einem Feld: belegte Gründe, darunter Drucken mit Hervorhebung */
+const nbQ = (id, s, n, t = s) => `<a class="nb-q" href="#" data-buch="${id}|${s}">${n} S. ${t}</a>`;
+const nbL = ([n, u]) => `<a class="nb-q" href="${u}" target="_blank" rel="noopener">${n}</a>`;
+function nbGruende(D, r, c) {
+  const I = window.NACHBARN_INFO || {}, a = D.namen[r], b = D.namen[c], v = D.m[r][c], key = [a, b].sort().join("|");
+  const fa = I.familie?.[a], fb = I.familie?.[b], za = I.zehrer?.[a], zb = I.zehrer?.[b], hf = n => I.familie?.[n] === "Hülsenfrüchte";
+  const g = [];
+  if (I.paar?.[key]) g.push(`${I.paar[key][0]} ${I.paar[key][1].map(nbL).join(" ")}`);
+  if (v === "r" && fa && fa === fb) g.push(`Beide gehören zu den ${fa}. Pflanzen einer Familie haben oft dieselben Schädlinge – deshalb wechselt man auch bei der Fruchtfolge die Familie. ${nbQ("lkb", "40", "Handbuch")}`);
+  if (v === "r" && za?.[0] === "Starkzehrer" && zb?.[0] === "Starkzehrer") g.push(`Beide sind Starkzehrer und brauchen viele Mineralstoffe. Nachbarn sollen möglichst unterschiedliche Ansprüche an den Boden haben. ${nbQ("lkb", "39", "Handbuch", "39 f.")}`);
+  if (v === "g" && za && zb && za[0] !== zb[0]) g.push(`${a} ${za[1] ? `(${za[1]}) ` : ""}sind ${za[0]}, ${b} ${zb[1] ? `(${zb[1]}) ` : ""}${zb[0]}: Bei unterschiedlichem Bedarf machen sie sich keine Konkurrenz um Mineralstoffe. ${nbQ("lkb", "39", "Handbuch", "39 f.")}`);
+  if (v === "g" && hf(a) !== hf(b)) g.push(`${hf(a) ? a : b} binden mit Knöllchenbakterien Stickstoff aus der Luft und bilden so natürlichen Dünger. ${nbQ("lkb", "39", "Handbuch")} ${nbQ("gaf", "19", "Gartenfibel")}`);
+  if (v === "r" && (hf(a) && I.familie?.[b] === "Lauchgewächse" || hf(b) && I.familie?.[a] === "Lauchgewächse")) g.push(`Hülsenfrüchte und Lauchgewächse gelten in den Tabellen durchweg als schlechte Nachbarn; einen Grund dafür nennen die Quellen nicht.`);
+  const belege = [];
+  const lk = I.lkb?.[key];
+  if (lk) {
+    const wid = lk.length > 1 && new Set(lk.map(x => x[2])).size > 1;
+    belege.push(`${wid ? "Im Handbuch widersprüchlich: " : "Handbuch: "}${lk.map(([k, n, w]) => `bei ${k} als ${w === "g" ? "guter" : "schlechter"} Nachbar genannt`).join(", ")}. ${nbQ("lkb", "42", "Tab. 6,", "42 f.")}`);
+  } else if (v !== ".") belege.push(`Nur in der ergänzenden Nachbarschaftstabelle, im Handbuch nicht aufgeführt.`);
+  const gf = I.gaf?.[key]; if (gf) belege.push(`Gartenfibel: ${gf[0]}. ${nbQ("gaf", "17", "Gartenfibel")}`);
+  if (!g.length && v !== ".") g.push(`Einen Grund für dieses Paar nennen die Quellen nicht – die Einstufung beruht auf langjähriger Beobachtung. ${nbQ("lkb", "40", "Handbuch")}`);
+  return { g, belege };
+}
+function nbPopup(D, sp, drucke) {
+  document.querySelector(".nb-pop")?.remove();
+  const a = D.namen[sp.r], b = D.namen[sp.c], { g, belege } = nbGruende(D, sp.r, sp.c);
+  const urteil = sp.v === "g" ? ["g", "gute Nachbarn"] : sp.v === "r" ? ["r", "schlechte Nachbarn"] : ["n", "keine Angabe"];
+  const o = document.createElement("div"); o.className = "nb-pop";
+  o.innerHTML = `<div class="nb-pop-k" role="dialog" aria-label="${a} und ${b}"><button class="nb-pop-x" aria-label="Schließen">×</button>
+    <h4><span class="nb-pop-u ${urteil[0]}">${urteil[1]}</span>${a} + ${b}</h4>
+    ${g.length ? `<ul>${g.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}
+    ${belege.length ? `<div class="nb-pop-b">${belege.map(t => `<div>${t}</div>`).join("")}</div>` : ""}
+    <div class="nb-pop-f">Ob sich Gemüse gegenseitig fördert, ist schwer nachzuweisen; Erfahrungsberichte widersprechen sich teils, und nicht jeder Standort ist gleich. ${nbL(window.NACHBARN_INFO?.lwg || ["LWG Bayern", "#"])} ${nbQ("lkb", "40", "Handbuch")}</div>
+    <button class="knopf nb-pop-d"><svg viewBox="0 0 24 24"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/></svg>Tabelle mit Hervorhebung drucken</button></div>`;
+  const zu = () => { o.remove(); document.removeEventListener("keydown", esc, true); };
+  const esc = e => { if (e.key === "Escape") { e.stopPropagation(); zu(); } };
+  o.addEventListener("click", e => { if (e.target === o || e.target.closest(".nb-pop-x")) zu(); else if (e.target.closest("a[data-buch]")) setTimeout(zu, 0); });
+  o.querySelector(".nb-pop-d").onclick = () => drucke(sp);
+  document.addEventListener("keydown", esc, true);
+  document.body.appendChild(o);
+}
 function nachbarn(box) {
   const D = window.NACHBARN; if (!D) return;
   const N = D.namen, M = D.m, wahl = new Set();
@@ -477,7 +518,7 @@ function nachbarn(box) {
   };
   tab.addEventListener("click", e => {
     const td = e.target.closest("td");
-    if (td) { const sp = nbSpur(D, +td.dataset.r, +td.dataset.c); if (sp) drucke(sp); return; }
+    if (td) { const sp = nbSpur(D, +td.dataset.r, +td.dataset.c); if (sp) nbPopup(D, sp, drucke); return; }
     const h = e.target.closest("th.nb-z, th.nb-k"); if (!h) return; const i = +(h.dataset.r ?? h.dataset.c); wahl.has(i) ? wahl.delete(i) : wahl.add(i); zeige();
   });
   tab.addEventListener("mouseover", e => {
