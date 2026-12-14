@@ -661,6 +661,7 @@ h4 .quelle{font-size:.62em;margin-left:8px;font-weight:600}
 .nb-hinweis{font-size:13px;color:var(--grau,#6b7686);margin:0 0 10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .nb-hinweis .nb-g,.nb-info .nb-g{background:#6fbf2a;color:#fff;border-radius:4px;padding:0 6px;font-weight:800}
 .nb-hinweis .nb-r,.nb-info .nb-r{background:#e24a1f;color:#fff;border-radius:4px;padding:0 6px;font-weight:800}
+.nb-hinweis .nb-g:empty,.nb-hinweis .nb-r:empty{width:14px;height:14px;padding:0;border-radius:3px}
 .nb-wrap{overflow:auto;max-width:100%;padding-top:6px}
 table.nb{border-collapse:separate;border-spacing:0;font-size:12.5px;margin:0 auto}
 table.nb th,table.nb td{padding:0;border:1px solid #d5dae1;border-width:0 1px 1px 0}
@@ -668,9 +669,10 @@ table.nb th.nb-e{border:0}
 table.nb th.nb-k{height:118px;min-width:26px;border:0;vertical-align:bottom;position:relative;cursor:pointer}
 table.nb th.nb-k span{position:absolute;left:50%;bottom:4px;transform-origin:0 100%;transform:rotate(-58deg) translateX(2px);white-space:nowrap;font-weight:700;font-size:12px}
 table.nb th.nb-z{text-align:left;padding:0 8px;white-space:nowrap;font-weight:700;cursor:pointer;background:var(--karte)}
-table.nb td{width:26px;height:24px;text-align:center;font-weight:800;color:#fff;font-size:13px}
+table.nb td{width:26px;height:24px;cursor:pointer}
 table.nb td.nb-g{background:#6fbf2a}table.nb td.nb-r{background:#e24a1f}table.nb td.nb-x{background:#e6e9ee}
-table.nb td.hl{box-shadow:inset 0 0 0 2px #1e2633}
+table.nb td.hl{box-shadow:inset 0 0 0 2px #9aa3ad}table.nb td.hl.nb-0{background:#eef0f3}table.nb td.hl-ziel{box-shadow:inset 0 0 0 2px #5b6672}
+table.nb th.nb-ng,table.nb th.nb-nr,table.nb th.nb-nn{font-weight:800}table.nb th.nb-ng{color:#3d8c12}table.nb th.nb-nr{color:#d23c12}table.nb th.nb-nn{color:#5b6672}
 table.nb th.nb-z.sel,table.nb th.nb-k.sel{color:var(--akzent);text-decoration:underline}
 table.nb tr .sel:not(th){outline:2px solid var(--akzent);outline-offset:-2px}
 .nb-info{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:12px;font-size:14px}
