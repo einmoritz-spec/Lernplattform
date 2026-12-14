@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FAECHER = ["mathe", "deutsch", "sachunterricht", "schulgarten", "werken"]
 ABSCHNITTE = {
     "sachinfo": "Sachinfo",
+    "steckbriefe": "Steckbriefe",
     "fehler": "Typische Fehler",
     "kinder": "Für Kinder",
     "bilder": "Bilder",
@@ -86,6 +87,47 @@ def md(text):
 
     bilder = []
     tabelle = []
+    steck_puffer = []   # [(gruppe, html)] aufeinanderfolgende Steckbriefe
+    steck_zeilen = None
+
+    def steckbrief(kopf, zeilen):
+        m = re.match(r"^(.*?)\s*((?:\[\[.+?\]\]\s*)*)$", kopf)
+        name, beleg = m.group(1).strip(), m.group(2).strip()
+        bild = gruppe = ""
+        daten, absatz = [], ""
+        for z in zeilen:
+            mz = re.match(r"^([^:]{1,40}):\s*(.*)$", z.strip())
+            if not mz:
+                continue
+            k, v = mz.group(1).strip(), mz.group(2).strip()
+            if k == "bild": bild = v
+            elif k == "gruppe": gruppe = v
+            elif k == "Text": absatz = v
+            elif v: daten.append((k, v))
+        img = ""
+        if bild:
+            bilder.append({"titel": name, "src": "bilder/" + bild})
+            img = f'<img class="steck-bild" src="bilder/{html.escape(bild)}" alt="{html.escape(name)}" loading="lazy">'
+        kl = img.replace('class="steck-bild"', 'class="steck-klein"') if img else ""
+        dl = "<dl>" + "".join(f"<dt>{html.escape(k)}</dt><dd>{inline(v)}</dd>" for k, v in daten) + "</dl>" if daten else ""
+        p_ = f"<p>{inline(absatz)}</p>" if absatz else ""
+        h = (f'<details class="steckbrief"><summary>{kl}<b>{inline(name)}</b>{inline(beleg)}</summary>'
+             f'<div class="steck-inhalt">{img}<div class="steck-text">{dl}{p_}</div></div></details>')
+        steck_puffer.append((gruppe, h))
+
+    def flush_steck():
+        if not steck_puffer:
+            return
+        reihenfolge = []
+        for g, h in steck_puffer:
+            if g not in [x[0] for x in reihenfolge]:
+                reihenfolge.append((g, []))
+            [x for x in reihenfolge if x[0] == g][0][1].append(h)
+        for g, hs in reihenfolge:
+            if g:
+                out.append(f'<h4 class="steck-gruppe">{html.escape(g)}</h4>')
+            out.append('<div class="steck-raster">' + "".join(hs) + "</div>")
+        steck_puffer.clear()
 
     def flush_tabelle():
         if not tabelle:
@@ -99,6 +141,17 @@ def md(text):
     for raw in text.split("\n"):
         line = raw.rstrip()
         s = line.strip()
+        if steck_zeilen is not None:
+            if s == ":::":
+                steckbrief(*steck_zeilen); steck_zeilen = None
+            else:
+                steck_zeilen[1].append(s)
+            continue
+        if s.startswith(":::steckbrief"):
+            flush_para(); flush_liste(); flush_tabelle()
+            steck_zeilen = (s[len(":::steckbrief"):].strip(), []); continue
+        if s and steck_puffer:
+            flush_steck()
         if s.startswith("|"):
             flush_para(); flush_liste(); tabelle.append(s); continue
         flush_tabelle()
@@ -130,7 +183,9 @@ def md(text):
         if liste and raw.startswith("  "):
             liste[1][-1] += " " + s; continue
         flush_liste(); para.append(s)
-    flush_para(); flush_liste(); flush_tabelle()
+    flush_para(); flush_liste(); flush_tabelle(); flush_steck()
+    if steck_zeilen is not None:
+        FEHLER.append("Steckbrief ohne Abschluss „:::“: " + steck_zeilen[0])
     return "".join(out), bilder
 
 
