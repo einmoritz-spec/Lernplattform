@@ -114,6 +114,24 @@ function trennStellen(wort) {
   }
   return out;
 }
+/* Leerzeichen, an denen nicht umgebrochen werden darf, durch geschützte ersetzen:
+   Zahl + Einheit/Währung (2,50 €, 13 kg, 8 Uhr), Tausendergruppen (13 600), Abkürzungen (z. B., S. 6), Gedankenstrich nie am Zeilenanfang */
+const EINHEIT = "€|Euro|Cent|ct|%|‰|°C|°|mm|cm|dm|km|m²|m³|cm²|cm³|dm³|km²|m|mg|kg|g|t|ml|cl|l|h|min|s|Std\\.|Uhr|Min\\.|Sek\\.|Stück|Jahre?n?|Monate?n?|Wochen?|Tage?n?|Stunden?|Minuten?|Sekunden?|Kilometer|Meter|Zentimeter|Millimeter|Kilogramm|Gramm|Tonnen?|Liter|Milliliter";
+const BINDE = [
+  [new RegExp("([\\d½¼¾⅓⅔⅛]) (?=(?:" + EINHEIT + ")(?![A-Za-zÄÖÜäöüß]))", "g"), "$1\u00a0"],
+  [/(\d) (?=\d{3}(?!\d))/g, "$1\u00a0"],
+  [/(^|[\s(])(z|d|u|o|S|Nr|Kl|ca|bzw|Abb|Bsp|vgl)\. (?=[0-9A-Za-zÄÖÜäöü])/g, "$1$2.\u00a0"],
+  [/(\S) ([–—-]) /g, "$1\u00a0$2 "],
+  [/(€|Euro) (?=\d)/g, "$1\u00a0"],
+  // ganz kurze Stücke mit Satzzeichen („t)“, „l.“) nicht allein an den Zeilenanfang
+  [/ (?=[^\s]{1,2}[).,;:!?](?:\s|$))/g, "\u00a0"],
+];
+function binde(t) {
+  if (!t || t.length < 3) return t;
+  for (const [re, z] of BINDE) t = t.replace(re, z);
+  // kein einzelnes kurzes Wort allein in der letzten Zeile (Absatz mit mindestens 6 Wörtern)
+  return t.split("\n").map(a => { const ws = a.trim().split(/ +/); if (ws.length < 6) return a; const i = a.lastIndexOf(" "), last = a.slice(i + 1); return i > 0 && last.replace(/[^\p{L}\d]/gu, "").length <= 6 ? a.slice(0, i) + "\u00a0" + last : a; }).join("\n");
+}
 function satz(inhalt, o) { return mitGruppe(inhalt, o, i => satzRoh(i, o)); }
 function satzRoh(inhalt, o) {
   let runs = typeof inhalt === "string" ? parse(inhalt) : inhalt;
@@ -128,10 +146,15 @@ function satzRoh(inhalt, o) {
     const st = { b: r.b, i: r.i, u: r.u, m: r.m, farbe: r.farbe, bogen: r.bogen, bogenFarbe: r.bogenFarbe, grau: r.grau, size: r.size, extra: r.extra };
     // Lesehilfe: ganzes Wort als ein Stück mit Abschnitten
     if (r.lh) { const f0 = r.fam || fam; absaetze[absaetze.length - 1].push({ ...st, t: r.t, f: f0, lh: r.lh, w: mess(r.t, f0, st.size || size, st.b, st.i) }); continue; }
-    for (const teil of r.t.split(/( )/)) {
-      if (teil === "") continue;
-      if (teil === " ") absaetze[absaetze.length - 1].push({ sp: true });
-      else for (const s of teileNachSchrift(teil, r.fam || fam)) absaetze[absaetze.length - 1].push({ ...st, t: s.t, f: s.f, w: s.f.startsWith("#") ? sonderBreite(st.size || size, s.f.slice(1)) : mess(s.t, s.f, st.size || size, st.b, st.i) });
+    for (const teil0 of binde(r.t).split(/( )/)) {
+      if (teil0 === "") continue;
+      if (teil0 === " ") { absaetze[absaetze.length - 1].push({ sp: true }); continue; }
+      // geschützte Leerzeichen: Abstand, aber kein Zeilenumbruch (2,50 €, 13 600, z. B.)
+      teil0.split("\u00a0").forEach((teil, ki) => {
+      if (ki) absaetze[absaetze.length - 1].push({ ...st, kleb: true, t: "", f: r.fam || fam, w: sp });
+      if (teil === "") return;
+      for (const s of teileNachSchrift(teil, r.fam || fam)) absaetze[absaetze.length - 1].push({ ...st, t: s.t, f: s.f, w: s.f.startsWith("#") ? sonderBreite(st.size || size, s.f.slice(1)) : mess(s.t, s.f, st.size || size, st.b, st.i) });
+      });
     }
   }
   const zeilen = [];
@@ -142,6 +165,13 @@ function satzRoh(inhalt, o) {
     // Wörter bilden
     const woerter = []; let w = null;
     for (const s of abs) { if (s.sp) { w = null; continue; } if (!w) { w = { teile: [], w: 0 }; woerter.push(w); } w.teile.push(s); w.w += s.w; }
+    // geschützte Leerzeichen nur, solange das Stück in die Zeile passt (schmale Spalten)
+    for (let i = woerter.length - 1; i >= 0; i--) {
+      const wo = woerter[i]; if (wo.w <= o.w - einzug + .01 || !wo.teile.some(t => t.kleb)) continue;
+      const neu = []; let cur = null;
+      for (const t of wo.teile) { if (t.kleb) { cur = null; continue; } if (!cur) { cur = { teile: [], w: 0 }; neu.push(cur); } cur.teile.push(t); cur.w += t.w; }
+      woerter.splice(i, 1, ...neu);
+    }
     if (!woerter.length) { zeilen.push({ woerter: [], w: 0, leer: true, einzug: 0 }); continue; }
     let z = { woerter: [], w: 0, einzug, punkt };
     const breite = () => o.w - z.einzug;
@@ -199,7 +229,8 @@ function satzRoh(inhalt, o) {
         } else if (s.box != null) {
           svg += `<rect x="${r2(xx)}" y="${r2(bl - d * .85)}" width="${r2(s.w)}" height="${r2(d * 1.1)}" fill="none" stroke="${FARBE.linie}" stroke-width=".3" rx=".6"/>`;
           if (o.loes && s.loes) svg += textEl(xx + s.w / 2, bl, s.loes, { fam, size: sz, farbe: FARBE.loes, anchor: "mitte" });
-        } else if (s.lh) svg += lhWort(s, xx, bl, sz, f, d);
+        } else if (s.kleb) { /* geschütztes Leerzeichen: nur Abstand */ }
+        else if (s.lh) svg += lhWort(s, xx, bl, sz, f, d);
         else if (s.f.startsWith("#")) svg += sonder(s.f.slice(1), xx, bl, sz, f);
         else svg += textEl(xx, bl, s.t, { fam: s.f, size: sz, b: s.b, i: s.i, farbe: f });
         if (s.u) svg += `<line x1="${r2(xx)}" x2="${r2(xx + s.w)}" y1="${r2(bl + d * .14)}" y2="${r2(bl + d * .14)}" stroke="${f}" stroke-width="${r2(d * .055)}"/>`;
@@ -343,10 +374,10 @@ function umbrechen(text, w, o = {}) {
   const out = [];
   for (const abs of String(text || "").split("\n")) {
     let z = "";
-    for (const wo of abs.split(/\s+/).filter(Boolean)) { const t = z ? z + " " + wo : wo; if (txtBreite(t, o) > w && z) { out.push(z); z = wo; } else z = t; }
+    for (const wo of binde(abs).split(/[ \t]+/).filter(Boolean)) { const t = z ? z + " " + wo : wo; if (txtBreite(t.replace(/\u00a0/g, " "), o) > w && z) { out.push(z); z = wo; } else z = t; }
     out.push(z);
   }
-  return out;
+  return out.map(z => z.replace(/\u00a0/g, " "));
 }
 const txtBreite = (t, o = {}) => teileNachSchrift(String(t), o.fam || "GS").reduce((s, p) => s + (p.f.startsWith("#") ? sonderBreite(o.size || 14, p.f.slice(1)) : mess(p.t, p.f, o.size || 14, o.b, o.i)), 0);
 
@@ -686,6 +717,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+return { binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl, zeilenVon };
 })();

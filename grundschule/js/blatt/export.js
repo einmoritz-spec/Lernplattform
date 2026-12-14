@@ -193,7 +193,7 @@ AB.exportWord = async (doc, art) => {
             }
             continue;
           }
-          out.push(new D.TextRun({ text: r.t, font: r.font || runFont(r.fam), size: r.size ? Math.round(r.size * 2) : size, bold: !!r.b, italics: !!r.i, underline: r.u ? {} : undefined, highlight: r.m ? "yellow" : undefined, color: hex(r.loes != null ? FARBE.loes : r.grau ? FARBE.grau : r.farbe || o.farbe) }));
+          out.push(new D.TextRun({ text: AB.binde ? AB.binde(r.t) : r.t, font: r.font || runFont(r.fam), size: r.size ? Math.round(r.size * 2) : size, bold: !!r.b, italics: !!r.i, underline: r.u ? {} : undefined, highlight: r.m ? "yellow" : undefined, color: hex(r.loes != null ? FARBE.loes : r.grau ? FARBE.grau : r.farbe || o.farbe) }));
         }
         return out;
       },
