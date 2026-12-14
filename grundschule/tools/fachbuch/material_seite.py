@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Material (eine oder mehrere Seiten) als Pop-up-Blatt anlegen: Einzel-PDF + WebP-Vorschau, Eintrag in daten/material.json.
+"""Material (eine oder mehrere Seiten) als Pop-up-Blatt anlegen: WebP-Seitenbilder (zum Ansehen und Drucken), Eintrag in daten/material.json.
 
 Aufruf (aus beliebigem Ordner):
   material_seite.py <buch-id> <nr> <pdf> <seite|von-bis|s1,s2,…> "<titel>"
 Beispiele:
   material_seite.py wkk 1 literatur/bmleh/wkk.pdf 1-6 "Klammerkarten: Bäume, Tiere und Pflanzen im Wald"
   material_seite.py lkbm 1.1 /pfad/mat.pdf 24 "Wir bestimmen die Bodenart"      (Schulgarten-Materialband, Schlüssel ohne Kürzel)
-Schlüssel in material.json: „<buch-id>:<nr>“ (nur für lkbm ohne Kürzel). Dateien: bilder/material/<buch-id>-<nr>.pdf und -<nr>-<i>.webp.
+Schlüssel in material.json: „<buch-id>:<nr>“ (nur für lkbm ohne Kürzel). Dateien: bilder/material/<buch-id>-<nr>.webp bzw. -<nr>-<i>.webp (kein PDF: gedruckt wird aus den Bildern).
 Verweis im Thema: [[mat <buch-id>:<nr>]]
 """
 import json, subprocess, sys, tempfile
@@ -32,7 +32,6 @@ pgs = seitenliste(seiten)
 key = nr if bid == "lkbm" else f"{bid}:{nr}"
 stem = f"{bid}-{nr}"
 out = R / "bilder" / "material"; out.mkdir(parents=True, exist_ok=True)
-subprocess.run(["qpdf", "--empty", "--pages", str(pdf), ",".join(map(str, pgs)), "--", str(out / f"{stem}.pdf")], check=True)
 bilder = []
 with tempfile.TemporaryDirectory() as td:
     for i, pg in enumerate(pgs, 1):
