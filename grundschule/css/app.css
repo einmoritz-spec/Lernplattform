@@ -760,3 +760,6 @@ h4 .quelle+.quelle{margin-left:5px}
 .bilder:has(>figure.bild:nth-of-type(9)) figure.bild img{height:110px;max-height:110px}
 .bilder:has(>figure.bild:nth-of-type(9)) figcaption{margin-top:4px;font-size:12px}
 .thema-link{color:var(--akzent);text-decoration:none;border-bottom:1px solid var(--akzent-hell)}
+.steckbrief:not([open])>summary .quelle+.quelle{display:none}
+.steckbrief>summary .quelle{flex:none}
+.steckbrief[open]>summary .quelle+.quelle{margin-left:4px}

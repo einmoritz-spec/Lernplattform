@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Ernährungspyramide, Frühstück und Pausenbrot, Süßes als Extra, gut für dich und die Umwelt – und Projekttage Ernährung.
 lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th15-s-2, he-s-beurteilen, pr-ges, pr-sowi-tb4, pr-ls-ges
 bild: sachunterricht/ernaehrung.svg
-buch: epp 1 | mes 2–7, 14–15 | mfj 14–16 | sas 3–8, 22–23 | ptg 2–6
+buch: epp 1 | lef 6–63 | mes 2–7, 14–15 | mfj 14–16 | sas 3–8, 22–23 | ptg 2–6
 schlagworte: Ernährung, Ernährungskreis, Ernährungspyramide, Obst, Gemüse, Getreide, Milch, Wasser, Zucker, Pausenbrot, Frühstück, saisonal, regional, Lebensmittelverschwendung, Ampelfarben, Portion, Pyramidenfrühstück, Projekttag, Mission, Feinschmecker
 ---
 ## Sachinfo
@@ -45,6 +45,27 @@ Klimafreundlich essen heißt: reichlich Gemüse, Obst und Getreideprodukte, Gem�
 ### Lebensmittelkennzeichnung
 Zutatenlisten, Nährwerttabelle, Bio-Siegel, Haltungsform-Kennzeichnung, Nutri-Score. Kinder lernen, einfache Angaben zu lesen. **Allergene** müssen gekennzeichnet sein. [[ohne Beleg]]
 
+### Frühstück aus aller Welt [[lef 6–7]]
+In Deutschland gehört oft Brot zum Frühstück. In Japan gibt es Fisch, Misosuppe, Reis und Gerstentee, in Nordamerika Pfannkuchen mit Ahornsirup, in Großbritannien Spiegelei, Bohnen, Speck und Toast, in der Türkei Feta, Oliven, Sesamring, Tomate und Gurke, in Vietnam Nudelsuppe.
+
+### Schmecken [[lef 7]]
+Die Zunge nimmt auf ihrer ganzen Fläche alle Geschmacksrichtungen wahr, nur unterschiedlich stark. Kleine Kinder haben mehr Geschmacksknospen als Erwachsene und schmecken Bitteres und Saures intensiver – deshalb lehnen sie es oft ab. Mit dem Alter trauen sich viele, Neues zu probieren.
+
+### Woher kommen die Gewürze? [[lef 26–27]]
+Vanille stammt aus Mittelamerika, Chili aus Mexiko oder Südamerika, Pfeffer aus den Regenwäldern Asiens, Zimt aus China, Sri Lanka und Südostasien, Knoblauch aus Asien, Basilikum aus Indien oder Ägypten, Petersilie aus dem östlichen Mittelmeerraum.
+
+### Was steckt in Getränken? [[lef 40]]
+Mindest-Fruchtanteil: Fruchtsaft 100 %, Fruchtnektar 25 %, Fruchtsaftgetränk 6 %, Limonade 0 %. Energydrinks enthalten viel Koffein; Kinder bekommen davon leicht Konzentrations- und Schlafprobleme. [[lef 39]]
+
+### Salz und Knabbereien [[lef 62–63]]
+Mehr als einen gestrichenen Teelöffel Salz (6 g) am Tag sollte man nicht essen. Salz steckt auch in Brot, Wurst und Käse. Meerwasser kann der Mensch nicht trinken; Möwen dagegen scheiden Salz über Drüsen am Schnabel aus.
+
+### Haltbar und sicher [[lef 45]] [[lef 47]] [[lef 49]]
+„Mindestens haltbar bis“ heißt nicht „sofort wegwerfen“: Was gut aussieht, riecht und schmeckt, ist meist noch gut. Bei „zu verbrauchen bis“ (rohes Fleisch, Fisch) danach nicht mehr essen. Schimmel breitet sich oft unsichtbar aus – verschimmelte Lebensmittel ganz wegwerfen; nur bei Hartkäse darf eine kleine Stelle großzügig herausgeschnitten werden. Kälte bremst Bakterien.
+
+### Pflanzenbetont essen [[lef 55]] [[lef 57]]
+Für Gesundheit und Planet: mehr Pflanzen, weniger tierische Produkte, regional und saisonal. Eiweiß liefern auch Hülsenfrüchte, Getreide wie Dinkel, Hafer und Hirse, Nüsse und Saaten.
+
 ### So gelingt Ernährungsbildung [[sas 6–7]] [[mwt 3]] [[mfj 5]]
 - **An Esserfahrungen anknüpfen** und gemeinsam Neues probieren: Was kennt ihr? Was mögt ihr? Was esst ihr zu Hause? Nur was Kinder kennen, können sie mögen lernen.
 - **Nicht vorschnell werten:** „Gesund“ ist für Kinder kein Grund, etwas zu essen. Statt „Gemüse ist gesund, Süßes ist ungesund“ über Vorlieben sprechen und zeigen, wie gut es schmeckt.
@@ -72,6 +93,147 @@ Projekttage, Aktionswochen, Ferienbetreuung oder AGs eignen sich gut für Ernäh
 
 **Spuren hinterlassen:** Aus Projekttagen kann mehr werden – eine Koch-AG im Ganztag, Wasserkaraffen für die Mensa, ein Verpflegungsausschuss, eine Fortbildung im Kollegium oder mehr regionales Gemüse auf dem Speiseplan. Wenn eine Schule Ernährung bei allen Entscheidungen mitdenkt, spricht man vom *Whole Institution Food Approach* (WIFA).
 
+## Steckbriefe
+
+:::steckbrief Brot [[lef 8–9]]
+Art: Das
+bild: sachunterricht/ernaehrung/brot.webp
+gruppe: Lebensmittel
+Geschmack: mild (Weißbrot) bis aromatisch (Vollkornbrot)
+Man braucht dafür: Mehl, Wasser, Salz, Sauerteig oder Hefe
+Aufbewahren: süße Backwaren in der Papiertüte, Saftiges im Brotkasten
+Text: In Deutschland gibt es über 300 Brotsorten. Vollkornbrot macht besonders lange satt.
+:::
+
+:::steckbrief Müsli [[lef 10–11]]
+Art: Das
+bild: sachunterricht/ernaehrung/muesli.webp
+gruppe: Lebensmittel
+Geschmack: mild und leicht süß
+Man braucht dafür: z. B. Haferflocken, getrocknete Früchte, Nüsse
+Aufbewahren: kühl, trocken und dunkel
+Text: „Muesli“ heißt auf Schweizerisch „kleines Mus“. Vollkornmüsli macht fitter als Cornflakes.
+:::
+
+:::steckbrief Nudel [[lef 12–13]]
+Art: Die
+bild: sachunterricht/ernaehrung/nudeln.webp
+gruppe: Lebensmittel
+Geschmack: je nach Getreide und Soße
+Man braucht dafür: Getreide und Wasser, manchmal Eier
+Aufbewahren: getrocknet in Dosen
+Text: Die ersten Nudeln wurden in China gekocht. Spaghetti heißt „kleine Bindfäden“, Penne „Federn“.
+:::
+
+:::steckbrief Wasser [[lef 36–37]]
+Art: Das
+bild: sachunterricht/ernaehrung/wasser.webp
+gruppe: Getränke
+Geschmack: neutral, erfrischend
+Herkunft: aus der Tiefe der Erde, aus Seen und Flüssen
+Aufbewahren: Flaschen dunkel, kühl und trocken
+Text: Kinder von 4 bis 12 Jahren brauchen etwa einen Liter Getränke am Tag. Leitungswasser ist bei uns meist trinkbar.
+:::
+
+:::steckbrief Saft [[lef 38–39]]
+Art: Der
+bild: sachunterricht/ernaehrung/saft.webp
+gruppe: Getränke
+Geschmack: fruchtig, süß oder sauer
+Man braucht dafür: Obst oder Gemüse
+Aufbewahren: kühl, geöffnet im Kühlschrank
+Text: Auch „100 % Frucht“ enthält viel Fruchtzucker; als Schorle mit Wasser trinken.
+:::
+
+:::steckbrief Milch [[lef 42–43]]
+Art: Die
+bild: sachunterricht/ernaehrung/kuh.webp, sachunterricht/ernaehrung/milch.webp
+gruppe: Tierische Lebensmittel
+Geschmack: leicht süß
+Das wird daraus: Quark, Butter, Pudding, Joghurt, Buttermilch
+Aufbewahren: in der Kühlschranktür
+Text: In der Molkerei wird Milch erhitzt, damit Keime absterben. Viel Kalzium macht Knochen und Zähne stark.
+:::
+
+:::steckbrief Käse [[lef 44–45]]
+Art: Der
+bild: sachunterricht/ernaehrung/kaese.webp
+gruppe: Tierische Lebensmittel
+Geschmack: mild (Frischkäse) bis würzig (Gorgonzola)
+Aufbewahren: im zweiten Kühlschrankfach von oben
+Text: Weltweit gibt es etwa 4.000 Sorten. Die Löcher entstehen durch Gas der Milchsäurebakterien.
+:::
+
+:::steckbrief Ei [[lef 46–47]]
+Art: Das
+bild: sachunterricht/ernaehrung/ei.webp
+gruppe: Tierische Lebensmittel
+Geschmack: sehr mild (Eiweiß), leicht aromatisch (Eigelb)
+Das wird daraus: Spiegelei, Eiersalat, Pfannkuchen
+Aufbewahren: in der Kühlschranktür
+Text: Schwimmtest: Ein frisches Ei bleibt im Wasserglas am Boden. Hennen mit weißen Ohrscheiben legen meist weiße Eier.
+:::
+
+:::steckbrief Fischstäbchen [[lef 48–49]]
+Art: Das
+bild: sachunterricht/ernaehrung/alaska-seelachs.webp, sachunterricht/ernaehrung/fischstaebchen.webp
+gruppe: Tierische Lebensmittel
+Geschmack: knusprig, salzig, mild nach Fisch
+Man braucht dafür: Fisch, Paniermehl, Ei, Öl, Salz
+Aufbewahren: im Tiefkühlfach bei −18 °C
+Text: Meist aus Alaska-Seelachs, noch auf dem Schiff tiefgefroren. Fisch liefert Eiweiß und Omega-3-Fettsäuren.
+:::
+
+:::steckbrief Hähnchen [[lef 50–51]]
+Art: Das
+bild: sachunterricht/ernaehrung/huhn.webp, sachunterricht/ernaehrung/haehnchen.webp
+gruppe: Tierische Lebensmittel
+Geschmack: würzig (Haut), mild (Fleisch)
+Das wird daraus: Hühnersuppe, Frikassee, Hühnerschnitzel
+Aufbewahren: im Kühlschrank über dem Gemüsefach
+Text: Fleisch liefert Eisen, Zink und Vitamin B12; fit bleibt man aber mit überwiegend pflanzlichen Lebensmitteln.
+:::
+
+:::steckbrief Wurst [[lef 52–53]]
+Art: Die
+bild: sachunterricht/ernaehrung/wurst.webp, sachunterricht/ernaehrung/salami.webp
+gruppe: Tierische Lebensmittel
+Geschmack: mild (Fleischwurst) bis würzig (Salami)
+Man braucht dafür: Fleisch, Gewürze, Pelle
+Aufbewahren: im Kühlschrank ganz unten auf der Glasplatte
+Text: In Deutschland gibt es etwa 1.500 Wurstsorten. Wurst enthält oft viel Fett und Salz.
+:::
+
+:::steckbrief Nüsse und Saaten [[lef 54–55]]
+Art: 
+bild: sachunterricht/ernaehrung/walnuss.webp, sachunterricht/ernaehrung/mandeln.webp
+gruppe: Pflanzliche Eiweißquellen
+Geschmack: leicht süß, mehlig bis nussig
+Wächst: an Büschen und Bäumen oder auf dem Feld
+Das wird daraus: Müsli, Nussmus, Kerne im Salat
+Aufbewahren: in Dosen oder Gläsern
+Text: Walnüsse, Haselnüsse, Mandeln, Cashews, Kürbiskerne und Leinsamen liefern Eiweiß.
+:::
+
+:::steckbrief Hülsenfrüchte, Tofu und Pilze [[lef 56–57]]
+Art: 
+bild: sachunterricht/ernaehrung/huelsenfruechte-tofu.webp
+gruppe: Pflanzliche Eiweißquellen
+Wächst: auf dem Feld, Pilze im Wald
+Das wird daraus: Hummus, Linseneintopf, vegetarische Bratlinge
+Aufbewahren: getrocknet in Dosen, frisch im Kühlschrank
+Text: Bohnen, Linsen, Erbsen und Tofu sind gute Eiweißquellen. Bei Ersatzprodukten lohnt ein Blick auf Zucker, Fett und Salz.
+:::
+
+:::steckbrief Zucker [[lef 58–59]]
+Art: Der
+bild: sachunterricht/ernaehrung/zucker.webp
+gruppe: Süßes und Salziges
+Gemacht aus: Zuckerrohr, Zuckerrübe, Stärke
+Andere Namen: Wörter auf -ose oder -sirup (Glukose, Fruktose, Maissirup), Maltodextrin
+Text: Vor 150 Jahren aß man 8 g Zucker am Tag, heute Männer etwa 78 g, Frauen etwa 61 g. Auch Honig und Sirup sind Zucker.
+:::
+
 ## Typische Fehler
 - Saft wird als „gesundes Getränk“ in großen Mengen gesehen – er enthält naturgemäß Zucker und ist nur als Schorle (1 : 3) ein Durstlöscher. [[cdl 1]]
 - Fett wird grundsätzlich als schlecht angesehen – Öle, Fette und Nüsse haben in der Pyramide einen festen, gelben Platz. [[epp 1]]
@@ -83,6 +245,20 @@ Die **Ernährungspyramide** hat die Farben einer Ampel: **Grün** heißt reichli
 Das beste Getränk ist **Wasser**!
 
 ## Bilder
+![Haselnüsse](sachunterricht/ernaehrung/haselnuss.webp)
+![Cashewkerne](sachunterricht/ernaehrung/cashewkerne.webp)
+![Kürbiskerne](sachunterricht/ernaehrung/kuerbiskerne.webp)
+![Leinsamen](sachunterricht/ernaehrung/leinsamen.webp)
+![Salz](sachunterricht/ernaehrung/salz.webp)
+![Chips](sachunterricht/ernaehrung/chips.webp)
+![Erdnüsse](sachunterricht/ernaehrung/erdnuesse.webp)
+![Salzstangen](sachunterricht/ernaehrung/salzstangen.webp)
+![Lakritz](sachunterricht/ernaehrung/lakritz.webp)
+![Frühstück in Japan](sachunterricht/ernaehrung/fruehstueck-japan.webp)
+![Frühstück in Nordamerika](sachunterricht/ernaehrung/fruehstueck-nordamerika.webp)
+![Frühstück in Großbritannien](sachunterricht/ernaehrung/fruehstueck-grossbritannien.webp)
+![Frühstück in der Türkei](sachunterricht/ernaehrung/fruehstueck-tuerkei.webp)
+![Frühstück in Vietnam](sachunterricht/ernaehrung/fruehstueck-vietnam.webp)
 ![Gesunder Teller](sachunterricht/ernaehrung.svg)
 
 ## Aufgaben
