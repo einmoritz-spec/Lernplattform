@@ -217,14 +217,14 @@ Nur diese – und jeweils nur, wenn er beim Bauen überzeugt (sonst weglassen un
 | Saisonkalender | „Wann gibt es bei uns viel …?“ – Monate ankreuzen oder Jahreskreis beschriften; eigene Obst-/Gemüsearten mit eigenen Monaten möglich | `akl` 15 (Angebotsstufen), `ods` A3/A4, `mog` 15 | neuer Baustein in `bausteine-bzfe.js`; Lösung aus den Kalenderdaten („großes/mittleres Angebot“ = Hauptsaison, Regel in der Info nennen); vorher `bausteine-jahr.js` prüfen, ob ein Erntekalender existiert → dann dort erweitern |
 | Zucker in Getränken (Mathe-Sachrechnen) | Getränk, Zucker je 100 ml, Menge → Anzahl Würfelzucker; Schätzen–Rechnen–Vergleichen | `mwt` 11 (1 Würfel = 3 g), `mfj` M27 | neuer Baustein, nur eigene Eingaben bzw. Beispiele ohne Markennamen; Rundungsregel einstellbar, Lösung mit Rechenweg nach den Musterlösungs-Vorgaben; bei abweichendem Würfelgewicht in `mfj` nur den `mwt`-Wert nutzen und Liste |
 
-- [ ] Je Baustein alle Modi mit und ohne Lösung rendern (`tools/test/baustein_shot.py <typ>` bzw. `tools/fachbuch/baustein_pruefen.py`), auch ½ Breite und mit Lesehilfe; Screenshots an Moritz. Vorschläge je Thema in `js/blatt/vorschlaege.js`.
-- [ ] Commit + Push je Baustein-Gruppe.
+- [x] Je Baustein alle Modi mit und ohne Lösung rendern (`tools/test/baustein_shot.py <typ>` bzw. `tools/fachbuch/baustein_pruefen.py`), auch ½ Breite und mit Lesehilfe; Screenshots an Moritz. Vorschläge je Thema in `js/blatt/vorschlaege.js`.
+- [x] Commit + Push je Baustein-Gruppe.
 
 ## Aufgabe 12: Abschluss
 
-- [ ] `grundschule/plan/BZFE_OFFEN.md`: alle `[[ohne Beleg]]`-Stellen der bearbeiteten Themen, Unsicherheiten (Pyramiden-Versionen, Zahlen-Widersprüche, Fremd-Fußzeile in `oss` S. 11, Titel nutzpflanzen), weggelassene Bausteine mit Grund – auch als Nachricht an Moritz.
-- [ ] Vollständigkeitsabgleich: je Kürzel jede Seite einem Thema/Material/Rezept zuordnen (Spalte „eingebaut in“); bewusst weggelassen (Werbeseiten für BZfE-Medien, Impressum, Rückseiten) mit Grund.
-- [ ] Hinweis an Moritz: Lehrkräfte-Ordner Ernährungsführerschein und Download-Material „Schmecken mit allen Sinnen“ liegen nicht vor (nur Gutscheine) – kann er herunterladen und hochladen.
-- [ ] `FACHBUCH_VORGEHEN.md` ergänzen: Lizenzregel (CC-Hefte ins Repo mit Namensnennung, nicht freie lokal; keine Stockfotos ausschneiden), Rezeptblock `:::rezept`.
-- [ ] `tools/test/pruef_alle.py` und `python3 tools/build.py` ohne Fehler; Startseite Sachunterricht zeigt die sechs neuen Themen.
-- [ ] Commit + Push `BZfE: Abschluss, offene Punkte`.
+- [x] `grundschule/plan/BZFE_OFFEN.md`: alle `[[ohne Beleg]]`-Stellen der bearbeiteten Themen, Unsicherheiten (Pyramiden-Versionen, Zahlen-Widersprüche, Fremd-Fußzeile in `oss` S. 11, Titel nutzpflanzen), weggelassene Bausteine mit Grund – auch als Nachricht an Moritz.
+- [x] Vollständigkeitsabgleich: je Kürzel jede Seite einem Thema/Material/Rezept zuordnen (Spalte „eingebaut in“); bewusst weggelassen (Werbeseiten für BZfE-Medien, Impressum, Rückseiten) mit Grund.
+- [x] Hinweis an Moritz: Lehrkräfte-Ordner Ernährungsführerschein und Download-Material „Schmecken mit allen Sinnen“ liegen nicht vor (nur Gutscheine) – kann er herunterladen und hochladen.
+- [x] `FACHBUCH_VORGEHEN.md` ergänzen: Lizenzregel (CC-Hefte ins Repo mit Namensnennung, nicht freie lokal; keine Stockfotos ausschneiden), Rezeptblock `:::rezept`.
+- [x] `tools/test/pruef_alle.py` und `python3 tools/build.py` ohne Fehler; Startseite Sachunterricht zeigt die sechs neuen Themen.
+- [x] Commit + Push `BZfE: Abschluss, offene Punkte`.

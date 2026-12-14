@@ -38,3 +38,14 @@ Gilt für alle weiteren Fachbücher, auch für Bücher zu nur einem Thema (z. B.
 Neue Bilder (aus PDFs ausgeschnitten oder einzeln hochgeladen) immer als WebP ablegen: `cd grundschule && python3 tools/webp.py bilder/…/datei.png` wandelt um (verlustfrei oder visuell verlustfrei, je nachdem was kleiner ist) und passt die Verweise an. Original-PDFs bleiben unverändert.
 
 Stand 13.12.2026: Geld komplett, Material 64 von 82 umgewandelt; Rest (Material 18, Schulgarten-Ordner) folgt mit `python3 tools/webp.py` ohne Pfad. Achtung: Bausteine hängen in den Schulgarten-Ordnern `".png"` per Code an (`BD + b[1] + ".png"`, `bausteine-bild.js`) – diese Stellen beim Umwandeln eines ganzen Ordners mit auf `.webp` stellen.
+
+## Lizenzen (seit BZfE, Dezember 2026)
+- Hefte mit freier Lizenz (z. B. CC BY-NC-SA 4.0): PDF nach `literatur/<reihe>/<id>.pdf`, in `literatur.json` `"pdf"` und `"lizenz"` eintragen (erscheint klein unter dem Werk). Zeichnungen und eigene Fotos daraus dürfen mit Lizenzangabe ins Portal.
+- Werke ohne freie Lizenz: kein PDF ins Repo (lokal hinterlegen), keine Bilder daraus ausschneiden, Material nur als Pop-up der Originalseite.
+- Nie übernehmen, auch aus CC-Heften: Fotos mit Stock-Vermerk (stock.adobe, Fotolia, iStock …), Fotos mit Personen, Liedtexte.
+- Voucher-/Download-Zugänge (Links, Passwörter) nie ins Repo schreiben.
+
+## Rezepte und Verweise
+- Rezepte als Block: `:::rezept Name` mit Zeilen `portionen:`, `herd: nein|ja|Backofen`, `jahreszeit:`, `gruppe:` (eine aus `REZEPT_GRUPPEN` in `build.py`), `zeit:`, danach Zutaten (`- …`) und Schritte (`1. …`), Abschluss `:::`. Sie landen im Abschnitt „Rezepte“ und automatisch in der Rezeptübersicht (`:::rezeptuebersicht` in `kochen.md`, Filter nach Gruppe und „ohne Herd“).
+- Verweis auf ein anderes Thema: `[Text](#/thema/<fach>/<id>)`.
+- Bildersätze für „Bild und Wort“: `AB.bildsatz(id, { name, ordner, endung: ".webp", quelle, items: [{ f, w, a, z? }] })` – `z` (wofür?) nur mit Beleg; Beispiel `js/blatt/bausteine-bzfe.js`.

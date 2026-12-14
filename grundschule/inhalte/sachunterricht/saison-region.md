@@ -88,7 +88,7 @@ Blinde Kostproben mit verschiedenen Sorten, Größen oder unperfekten Früchten 
 - **Einstieg:** Je nach Jahreszeit Obstblüte, unreife Frucht oder kahlen Zweig zeigen: Wie wächst daraus ein Apfel?
 - **Erarbeitung 1:** Kresseversuch [[mat ods:1]], nach einer Woche sichern: Pflanzen brauchen Licht, Wärme und Wasser.
 - **Erarbeitung 2:** Was heißt Saison? Am Beispiel Erdbeeren Argumente sammeln (Geschmack, kurze Wege, weniger Verpackung, Erhalt der Landwirtschaft) [[mat ods:2]]; Fachwortschatz [[mat ods:5]] und Forscherfragen [[mat ods:8]] zur Differenzierung. Erweiterung: Ist es richtig, knappes spanisches Wasser für unseren Erdbeerhunger zu verbrauchen?
-- **Transfer:** Obstkalender lesen [[mat ods:3]], Jahreskreis füllen und Winter-Obstsalat planen [[mat ods:4]], Quizrunde im Tandem [[mat ods:6]], Feinschmecker-Übung [[mat ods:7]].
+- **Transfer:** Obstkalender lesen [[mat ods:3]], Jahreskreis füllen und Winter-Obstsalat planen [[mat ods:4]], Quizrunde im Tandem [[mat ods:6]], Feinschmecker-Übung [[mat ods:7]], Nüsse als Obst [[mat ods:9]].
 - **Auch interessant:** Obstbaubetrieb, Kleingärten oder Selbsterntegarten besuchen.
 
 ### Was hat mein Apfel mit dem Klima zu tun? (2 Stunden, ab Klasse 3) [[akl 2–3, 6]]

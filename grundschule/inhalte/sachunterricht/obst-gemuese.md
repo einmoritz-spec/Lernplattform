@@ -176,7 +176,7 @@ gruppe: Süße Speisen
 - **Apfelfeinschmecker:** Zwei Apfelsorten (zum Beispiel Elstar, Cox Orange) mit dem Apfelteiler teilen und vergleichen; Obstbauern oder Streuobstwiese besuchen.
 
 ## Spiele und Methoden
-- **Oben oder unten?** Decken im Raum verteilen, ein Obst oder Gemüse rufen: unter der Erde → unter die Decke, am Boden → hocken, an Strauch oder Baum → stehen und Arme strecken. [[mog 4]]
+- **Oben oder unten?** Decken im Raum verteilen, ein Obst oder Gemüse rufen: unter der Erde → unter die Decke, am Boden → hocken, an Strauch oder Baum → stehen und Arme strecken. Danach das Arbeitsblatt [[mat mog:4]]. [[mog 4]]
 - **Obstsalat-Spiel:** Stuhlkreis, vier Obstnamen verteilen; die Mitte ruft zwei Namen, diese tauschen die Plätze; bei „Obstsalat“ tauschen alle. [[sas 14]]
 - **Obst-Memo:** ganze und halbierte Früchte als Paare; einfacher mit rotem Punkt auf den Innenansichten; mit Wortkarten zu Dreiergruppen erweitern. [[oss 3]] [[mat oss:4]]
 - **Wer bin ich?** Rätseltexte vorlesen, zwei Gruppen raten um die Wette. [[mog 4]] [[mat mog:6]]

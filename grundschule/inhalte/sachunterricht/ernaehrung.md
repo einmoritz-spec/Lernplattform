@@ -10,7 +10,7 @@ schlagworte: Ernährung, Ernährungskreis, Ernährungspyramide, Obst, Gemüse, G
 ---
 ## Sachinfo
 ### Die Ernährungspyramide [[epp 1]] [[mes 6]]
-Die Ernährungspyramide des BZfE zeigt, wie ausgewogenes Essen und Trinken aussieht – energiebewusst, nährstoffreich und **pflanzenbetont** („gut für Mensch und Umwelt“). **Jedes Kästchen steht für eine Portion**; die Größe einer Portion orientiert sich an der **eigenen Hand** oder an alltäglichen Maßen. Die **Ampelfarben** helfen bei der Orientierung: grün = reichlich, gelb = mäßig, rot = sparsam. Unten ist die Pyramide breit, oben schmal.
+Die Ernährungspyramide des BZfE zeigt, wie ausgewogenes Essen und Trinken aussieht – energiebewusst, nährstoffreich und **pflanzenbetont** („gut für Mensch und Umwelt“). **Jedes Kästchen steht für eine Portion**; die Größe einer Portion orientiert sich an der **eigenen Hand** oder an alltäglichen Maßen. Die **Ampelfarben** helfen bei der Orientierung: grün = reichlich, gelb = mäßig, rot = sparsam. Unten ist die Pyramide breit, oben schmal. Das Poster: [[mat epp:1]]
 
 | Ebene (von unten) | Portionen am Tag | Ampel |
 |---|---|---|
@@ -285,13 +285,13 @@ Tropfen Jod-Lösung (Erwachsene) auf Kartoffel, Brot, Apfel: Blauviolett zeigt S
 
 ## Unterrichtsideen
 ### Feinschmeckerkurs „Schmecken mit allen Sinnen“ (Kita, Klasse 1–2) [[sas 3–8]]
-Sechs Feinschmeckerstunden von mindestens einer Stunde: Wasser, Gemüse, Obst, Getreide, Milchprodukte und ein Abschlussbüfett mit Eltern. In jeder Stunde Hände waschen, eine Lebensmittelgruppe mit allen Sinnen probieren, eine Strophe des Liedes „Die Hitpyramide“ und am Ende Sticker auf die eigene Pyramide kleben [[mat sas:1]]. Nur vegetarische Speisen – ein gemeinsamer Nenner der meisten Speisevorschriften. Die einzelnen Stunden stehen in den Themen [Trinken](#/thema/sachunterricht/trinken), [Obst und Gemüse](#/thema/sachunterricht/obst-gemuese), [Getreide und Brot](#/thema/sachunterricht/getreide-brot) und [Milch](#/thema/sachunterricht/milch). Optional: zwei Bewegungsgeschichten [[mat sas:4]] [[mat sas:5]].
+Sechs Feinschmeckerstunden von mindestens einer Stunde: Wasser, Gemüse, Obst, Getreide, Milchprodukte und ein Abschlussbüfett mit Eltern. In jeder Stunde Hände waschen, eine Lebensmittelgruppe mit allen Sinnen probieren, eine Strophe des Liedes „Die Hitpyramide“ und am Ende Sticker auf die eigene Pyramide kleben [[mat sas:1]]. Nur vegetarische Speisen – ein gemeinsamer Nenner der meisten Speisevorschriften. Die einzelnen Stunden stehen in den Themen [Trinken](#/thema/sachunterricht/trinken), [Obst und Gemüse](#/thema/sachunterricht/obst-gemuese), [Getreide und Brot](#/thema/sachunterricht/getreide-brot) und [Milch](#/thema/sachunterricht/milch). Optional: zwei Bewegungsgeschichten [[mat sas:4]] [[mat sas:5]] und Ausmalbilder „Vom Acker zum Teller“ [[mat sas:6]].
 
 ### Auf der Schokoladen-Insel (optionale Stunde) [[sas 22–23]]
 Jedes Kind bekommt zwei Stücke Schokolade. Das erste isst es wie gewohnt, das zweite ganz still nach der Fantasiegeschichte [[mat sas:3]], langsam und mit allen Sinnen. Danach beschreiben die Kinder, was sie gespürt haben, zählen den Extra-Baustein in der Pyramide und malen ihre Schokoladen-Insel.
 
 ### Entdeckerheft „So macht Essen Spaß“ (Klasse 1–2) [[mes 2]]
-Malaufgaben und Rätsel zum selbstständigen Arbeiten, mit „Forsche nach!“-Fragen zum Weiterdenken: Ein guter Morgen [[mat mes:2]], Pausenbrote [[mat mes:3]], das Geheimnis der Pyramide [[mat mes:4]] [[mat mes:5]], Bewegung auf dem Schulhof [[mat mes:6]], Pyramide fertig malen [[mat mes:12]], Klima-Check für Kind und Eltern [[mat mes:13]].
+Malaufgaben und Rätsel zum selbstständigen Arbeiten, mit „Forsche nach!“-Fragen zum Weiterdenken: Ein guter Morgen [[mat mes:2]], Pausenbrote [[mat mes:3]], das Geheimnis der Pyramide [[mat mes:4]] [[mat mes:5]], Bewegung auf dem Schulhof [[mat mes:6]], Pyramide fertig malen [[mat mes:12]], Klima-Check für Kind und Eltern [[mat mes:13]]. Zum Start ein Steckbrief „Das bin ich!“ [[mat mes:1]]; zu Obst und Gemüse „Was wächst denn da?“ (Kirschen und Kartoffeln im Jahreslauf) [[mat mes:7]] und „Wie sehen die Lebensmittel innen aus?“ [[mat mes:11]].
 
 ### Projekttage planen [[ptg 5]]
 Beispiele aus dem Heft: eine **Woche** „Wir retten Obst und Gemüse“ (altersgemischt) [[mat ptg:1]]; ein **Tag** „Besser essen in unserer Schule“ mit getrennten Altersgruppen (Klasse 1 Gemüse, Klasse 2 Getreide, Klasse 3 Wasser, Klasse 4 Hülsenfrüchte); **zwei Tage** „Lebensmittelwerbung“ für Klasse 3 (Verpackungen und Fertigprodukte hinterfragen, Rollenspiel zu Lockangeboten, Zucker in Getränken, Exkursion, eigene Getränke und Werbeplakate).
