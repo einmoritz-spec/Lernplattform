@@ -107,7 +107,7 @@ baustein("textaufgabe", {
     const size = c.size, fam = c.fam;
     const bildOk = T && T[7] && d.bild !== false;
     let bw = 0, bh = 0;
-    if (bildOk) { const r = T[8] || .75; bw = Math.min(c.w * .3, 48); bh = bw * r; if (bh > 42) { bh = 42; bw = bh / r; } }
+    if (bildOk) { const r = T[8] || .75; bw = Math.min(c.w * .22, 36); bh = bw * r; if (bh > 30) { bh = 30; bw = bh / r; } }
     // Nummer wie bei allen Aufgaben: automatisch fortlaufend (aus mit „Aufgaben nummerieren“), eigene Nummer überschreibt
     const nr = c.nr ? (String(d.nr || "").trim() || c.nr) : "";
     const dm = size * .3528, rr = dm * .56;
@@ -117,13 +117,10 @@ baustein("textaufgabe", {
     const s = satz(runs, { w: tw, size, fam, align: "links", x0: tx0, y0: 0 });
     let svg = s.svg;
     if (nr) svg += S.kreis(rr, dm * .62, rr, { d: .35 }) + txt(rr, dm * .62 + dm * .3, String(nr), { fam: "Andika", size: size * .78, b: true, anchor: "mitte" });
-    // Bild oben rechts; Rechnung beginnt direkt unter dem Text und läuft schmaler neben dem Bild, statt Leerraum zu lassen
+    // Bild klein oben rechts neben dem Text; Rechenfeld darunter über die ganze Breite
     if (bildOk) svg += S.bild("bilder/textaufgaben/" + T[7] + ".webp", c.w - bw, 0, bw, bh);
-    let y = s.h + 2;
-    const art = artVon(d, T);
-    const neben = bildOk && bh > y + 4 && art !== "keine", wR = neben ? c.w - bw - 5 : c.w;
-    if (neben && wR < c.w * .55) y = bh + 2;
-    const wF = neben && wR >= c.w * .55 ? wR : c.w;
+    let y = Math.max(s.h, bh) + 2;
+    const art = artVon(d, T), wF = c.w;
     if (art !== "keine") {
       const h = d.hoehe > 0 ? d.hoehe : (T ? T[5] : 30);
       svg += txt(0, y + size * .38, istPfeil(art) ? "Pfeilbild:" : "Rechnung:", { fam, size: size * .9 });
@@ -136,11 +133,10 @@ baustein("textaufgabe", {
         if (nebenAn(d)) {
           const nh = d.hoehe > 0 ? d.hoehe : (SPEZ(d.aufgabe).nh || 20);
           svg += txt(0, y + size * .38, "Nebenrechnung:", { fam, size: size * .9 }); y += size * .5 + 2;
-          const k = S.rechenKaro(0, y, y < bh + 1 && bildOk ? wF : c.w, nh); svg += k.svg; y += k.h + 3;
+          const k = S.rechenKaro(0, y, c.w, nh); svg += k.svg; y += k.h + 3;
         }
       }
     }
-    if (bildOk) y = Math.max(y, bh + 3);
     if (d.antwort !== false) {
       // Antwortsatz auf der Lineatur des Blatts (Schreibhaus, Bänder) – zum richtigen Schreiben; bei Karo-Blättern Lineatur 4
       const art = antwortLin(c, d), lw = txtBreite("Antwort:", { fam, size: size * .9 }) + 3;
@@ -181,7 +177,7 @@ AB.B.textaufgabe.word = async (d, c, W) => {
   const bildOk = T && T[7] && d.bild !== false;
   const out = [];
   let bw = 0, bh = 0;
-  if (bildOk) { const r = T[8] || .75; bw = Math.min(c.w * .3, 48); bh = bw * r; if (bh > 42) { bh = 42; bw = bh / r; } }
+  if (bildOk) { const r = T[8] || .75; bw = Math.min(c.w * .22, 36); bh = bw * r; if (bh > 30) { bh = 30; bw = bh / r; } }
   const nr = c.nr ? (String(d.nr || "").trim() || c.nr) : "";
   const abs = W.text((nr ? nr + ")  " : "") + text, {});
   if (bildOk) {
