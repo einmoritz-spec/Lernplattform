@@ -62,6 +62,9 @@ const GRUPPEN = {
   stoffe: { name: "Stoffe: Holz, Metall, Kunststoff, Glas", spalten: ["Holz", "Metall", "Kunststoff", "Glas"], items: [["Zahnstocher", 0], ["Streichholz", 0], ["Brett", 0], ["Schlüssel", 1], ["Nagel", 1], ["Topf", 1], ["Legostein", 2], ["Zahnbürste", 2], ["Trinkflasche aus PET", 2], ["Fensterscheibe", 3], ["Trinkglas", 3], ["Marmeladenglas", 3]] },
   muell: { name: "Müll trennen", spalten: ["Papier", "Bioabfall", "Verpackung", "Restmüll"], items: [["Zeitung", 0], ["Eierkarton", 0], ["Pappkarton", 0], ["Apfelrest", 1], ["Bananenschale", 1], ["Kaffeesatz", 1], ["Joghurtbecher", 2], ["Konservendose", 2], ["Chipstüte", 2], ["Staubsaugerbeutel", 3], ["Kaugummi", 3], ["Asche", 3]] },
   lebendig: { name: "Lebt – lebt nicht", spalten: ["lebt", "lebt nicht"], items: [["Katze", 0], ["Baum", 0], ["Marienkäfer", 0], ["Pilz", 0], ["Kressesamen, keimend", 0], ["Stein", 1], ["Auto", 1], ["Wolke", 1], ["Stuhl", 1], ["Wasser", 1]] },
+  // BZfE: Clevere Durstlöscher, S. 2; Milchforscher, Modul „Was gehört in den Kühlschrank?“
+  durst: { name: "Durstlöscher – kein Durstlöscher", spalten: ["guter Durstlöscher", "kein Durstlöscher"], items: [["Leitungswasser", 0], ["Mineralwasser", 0], ["ungesüßter Kräutertee", 0], ["ungesüßter Früchtetee", 0], ["Saftschorle 1 : 3", 0], ["Limonade", 1], ["gesüßter Eistee", 1], ["Fruchtsaftgetränk", 1], ["Fruchtsaft", 1], ["Milch", 1]] },
+  kuehl: { name: "In den Kühlschrank – nicht in den Kühlschrank", spalten: ["in den Kühlschrank", "nicht in den Kühlschrank"], items: [["Joghurt", 0], ["frische Milch", 0], ["Frischkäse", 0], ["Käse", 0], ["geöffnete H-Milch", 0], ["ungeöffnete H-Milch", 1], ["ungeöffnete H-Sahne", 1]] },
   eigen: { name: "Eigene Gruppen", spalten: [], items: [] },
 };
 function gruppeVon(d) {

@@ -32,7 +32,7 @@ AB.bildsatz("gartengeraete", {
   ],
 });
 const satzVon = d => SAETZE[d.satz] || Object.values(SAETZE)[0];
-const quelle = (s, it) => s.ordner + it.f + ".png";
+const quelle = (s, it) => s.ordner + it.f + (s.endung || ".png");
 AB.bildsatzBilder = () => Object.values(SAETZE).flatMap(s => s.items.map(it => ({ src: quelle(s, it), titel: it.w, such: (it.w + " " + s.name).toLowerCase() })));
 
 const MODI = [
@@ -111,7 +111,7 @@ baustein("bildwort", {
     spalten: "0", anordnung: "oben", lage: "unter", zeilen: 1, wahlen: 3, wortPos: "unten", rahmen: true, name: true }),
   anw: ANW[0],
   f: [
-    { t: "wahl", k: "satz", l: "Bilder", o: Object.entries(SAETZE).map(([k, v]) => [k, v.name]), gen: true, wenn: () => Object.keys(SAETZE).length > 1 },
+    { t: "wahl", k: "satz", l: "Bilder", get o() { return Object.entries(SAETZE).map(([k, v]) => [k, v.name]); }, gen: true, wenn: () => Object.keys(SAETZE).length > 1 },
     { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.map(m => [m[0], m[1]]), gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 18, gen: true },
     { t: "wuerfel", l: "Neu mischen" },
@@ -156,6 +156,7 @@ baustein("bildwort", {
   },
   render(d, c) {
     const s = satzVon(d);
+    if (!pool(d).length) return { h: 10, svg: txt(0, 6, "Zu diesen Bildern gibt es keine Angabe, wofür man sie braucht.", { fam: c.fam, size: c.size * .85, farbe: FARBE.grau }), br: [] };
     if (!Array.isArray(d.items) || !d.items.length) this.gen(d);
     else if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) { // per Rechtsklick entfernt
       d.fest = true; d.n = d.items.length; d._items = [...d.items]; d._n = d.n; d._sig = JSON.stringify([d.items, d.modus, d.satz, +d.n, !!d.fest]); }
