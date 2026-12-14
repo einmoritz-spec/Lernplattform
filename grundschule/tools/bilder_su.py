@@ -327,3 +327,10 @@ B["internet"] = svg(circ(96, 80, 54, C["himmel"], INK, 3) + ell(96, 80, 22, 54, 
 B["nahrungskette"] = svg(blatt(10, 80, 36, 13, -10, C["gruen"]) + pfeil(54, 80, 72, 80) +
                          ell(94, 82, 16, 9, "#9bc53d", INK, 2) + circ(110, 78, 6, "#9bc53d", INK, 2) + pfeil(122, 80, 140, 80) +
                          vogel(186, 74, .5, "#7b8794", C["orange"]))
+
+B["trinken"] = svg(path("M70 40 h44 l-6 92 q-1 8 -9 8 h-14 q-8 0 -9 -8z", "#e9f4fc", INK, 2.5) + path("M73 70 h38 l-4 60 q-1 6 -7 6 h-16 q-6 0 -7 -6z", C["himmel"]) +
+                   path("M70 40 h44 l-6 92 q-1 8 -9 8 h-14 q-8 0 -9 -8z", "none", INK, 2.5) + circ(84, 96, 3, C["weiss"]) + circ(96, 112, 2.5, C["weiss"]) + circ(90, 84, 2, C["weiss"]) +
+                   path("M140 52 q0 -14 14 -16 h12 q14 2 14 16 l8 70 q1 14 -14 16 h-28 q-15 -2 -14 -16z", "#e9f4fc", INK, 2.5) + path("M139 74 h48 l5 46 q1 12 -12 14 h-34 q-13 -2 -12 -14z", C["himmel"]) +
+                   path("M140 52 q0 -14 14 -16 h12 q14 2 14 16 l8 70 q1 14 -14 16 h-28 q-15 -2 -14 -16z", "none", INK, 2.5) + path("M152 36 v-10 h16 v10", "none", INK, 2.5) +
+                   circ(164, 98, 10, C["gelb"], INK, 2) + path("M157 98 h14 M164 91 v14", "none", C["gelbd"], 1.5) + blatt(150, 82, 18, 6, -30, C["gruen"]) +
+                   tropfen(44, 60, .8) + tropfen(206, 46, .6))

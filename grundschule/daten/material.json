@@ -457,7 +457,7 @@
   "bild": "bilder/material/cdl-2.webp"
  },
  "cdl:3": {
-  "titel": "AB 3: Wie schmeckt Wasser? · AB 4",
+  "titel": "AB 3: Wie schmeckt Wasser? · AB 4: Trinken in der Schule",
   "bild": "bilder/material/cdl-3.webp"
  },
  "cdl:4": {
@@ -639,27 +639,27 @@
   "bild": "bilder/material/mle-1.webp"
  },
  "mle:2": {
-  "titel": "Wer kennt sich aus?",
+  "titel": "AB 1: Wer kennt sich aus?",
   "bild": "bilder/material/mle-2.webp"
  },
  "mle:3": {
-  "titel": "Einkaufs-Bingo",
+  "titel": "AB 2: Einkaufs-Bingo",
   "bild": "bilder/material/mle-3.webp"
  },
  "mle:4": {
-  "titel": "Rezept: Fruchtiger Milchreis",
+  "titel": "AB 3: Rezept Fruchtiger Milchreis",
   "bild": "bilder/material/mle-4.webp"
  },
  "mle:5": {
-  "titel": "SinnExperiment: Frisch oder aus dem Kühlregal?",
+  "titel": "AB 4: SinnExperiment: Frisch oder aus dem Kühlregal?",
   "bild": "bilder/material/mle-5.webp"
  },
  "mle:6": {
-  "titel": "Wie könnt ihr Verpackungen sparen?",
+  "titel": "AB 5: Wie könnt ihr Verpackungen sparen?",
   "bild": "bilder/material/mle-6.webp"
  },
  "mle:7": {
-  "titel": "Geschickt platziert",
+  "titel": "AB 6: Geschickt platziert",
   "bild": "bilder/material/mle-7.webp"
  },
  "mwt:1": {
@@ -667,35 +667,35 @@
   "bild": "bilder/material/mwt-1.webp"
  },
  "mwt:2": {
-  "titel": "Warum ist Trinken so wichtig?",
+  "titel": "AB 1: Warum ist Trinken so wichtig?",
   "bild": "bilder/material/mwt-2.webp"
  },
  "mwt:3": {
-  "titel": "Schmeckt jedes Wasser gleich?",
+  "titel": "AB 2: Schmeckt jedes Wasser gleich?",
   "bild": "bilder/material/mwt-3.webp"
  },
  "mwt:4": {
-  "titel": "Wie viel Zucker steckt in unseren Getränken?",
+  "titel": "AB 3: Wie viel Zucker steckt in unseren Getränken?",
   "bild": "bilder/material/mwt-4.webp"
  },
  "mwt:5": {
-  "titel": "Ist saure Limo süß?",
+  "titel": "AB 4: Ist saure Limo süß?",
   "bild": "bilder/material/mwt-5.webp"
  },
  "mwt:6": {
-  "titel": "Woher kommt unser Trinkwasser?",
+  "titel": "AB 5: Woher kommt unser Trinkwasser?",
   "bild": "bilder/material/mwt-6.webp"
  },
  "mwt:7": {
-  "titel": "Woher kommt unser Mineralwasser?",
+  "titel": "AB 6: Woher kommt unser Mineralwasser?",
   "bild": "bilder/material/mwt-7.webp"
  },
  "mwt:8": {
-  "titel": "Verpackungen",
+  "titel": "AB 7: Verpackungen (Karten)",
   "bild": "bilder/material/mwt-8.webp"
  },
  "mwt:9": {
-  "titel": "Einen Dokumentationsfilm drehen: Trinken in der Schule",
+  "titel": "AB 8: Einen Dokumentationsfilm drehen",
   "bild": "bilder/material/mwt-9.webp"
  },
  "mog:1": {
@@ -703,51 +703,51 @@
   "bild": "bilder/material/mog-1.webp"
  },
  "mog:2": {
-  "titel": "Was ist das? Obstarten",
+  "titel": "AB 1: Was ist das? Obstarten",
   "bild": "bilder/material/mog-2.webp"
  },
  "mog:3": {
-  "titel": "Was ist das? Gemüsearten",
+  "titel": "AB 2: Was ist das? Gemüsearten",
   "bild": "bilder/material/mog-3.webp"
  },
  "mog:4": {
-  "titel": "Oben oder unten? Welche Teile essen wir?",
+  "titel": "AB 3: Oben oder unten? Welche Teile essen wir?",
   "bild": "bilder/material/mog-4.webp"
  },
  "mog:5": {
-  "titel": "Wie sieht Gemüse von innen aus?",
+  "titel": "AB 4: Wie sieht Gemüse von innen aus?",
   "bild": "bilder/material/mog-5.webp"
  },
  "mog:6": {
-  "titel": "Wer bin ich?",
+  "titel": "AB 5: Wer bin ich?",
   "bild": "bilder/material/mog-6.webp"
  },
  "mog:7": {
-  "titel": "Wächst Gemüse und Obst das ganze Jahr über?",
+  "titel": "AB 6: Wächst Gemüse und Obst das ganze Jahr über?",
   "bild": "bilder/material/mog-7.webp"
  },
  "mog:8": {
-  "titel": "Rezept: Gemüsesticks",
+  "titel": "AB 7: Rezept Gemüsesticks",
   "bild": "bilder/material/mog-8.webp"
  },
  "mog:9": {
-  "titel": "Rezept: Obstsalat der Saison",
+  "titel": "AB 8: Rezept Obstsalat der Saison",
   "bild": "bilder/material/mog-9.webp"
  },
  "mog:10": {
-  "titel": "Rezept: Roter Lassi",
+  "titel": "AB 9: Rezept Roter Lassi",
   "bild": "bilder/material/mog-10.webp"
  },
  "mog:11": {
-  "titel": "Rezept: Köstlicher Karottensalat",
+  "titel": "AB 10: Rezept Köstlicher Karottensalat",
   "bild": "bilder/material/mog-11.webp"
  },
  "mog:12": {
-  "titel": "Rezept: Konfettiquark der Jahreszeit",
+  "titel": "AB 11: Rezept Konfettiquark der Jahreszeit",
   "bild": "bilder/material/mog-12.webp"
  },
  "mog:13": {
-  "titel": "Aufsteller für die Stationen",
+  "titel": "AB 12: Aufsteller für die Stationen",
   "bild": "bilder/material/mog-13-1.webp",
   "bilder": [
    "bilder/material/mog-13-1.webp",
@@ -755,7 +755,7 @@
   ]
  },
  "mog:14": {
-  "titel": "Laufzettel: Mit allen Sinnen essen und trinken",
+  "titel": "AB 13: Laufzettel: Mit allen Sinnen essen und trinken",
   "bild": "bilder/material/mog-14.webp"
  },
  "mgt:1": {
@@ -763,11 +763,11 @@
   "bild": "bilder/material/mgt-1.webp"
  },
  "mgt:2": {
-  "titel": "Getreidearten",
+  "titel": "AB 1: Getreidearten",
   "bild": "bilder/material/mgt-2.webp"
  },
  "mgt:3": {
-  "titel": "Getreideprodukte",
+  "titel": "AB 2: Getreideprodukte",
   "bild": "bilder/material/mgt-3-1.webp",
   "bilder": [
    "bilder/material/mgt-3-1.webp",
@@ -777,19 +777,19 @@
   ]
  },
  "mgt:4": {
-  "titel": "Rezept: Power-Waffeln",
+  "titel": "AB 3: Rezept Power-Waffeln",
   "bild": "bilder/material/mgt-4.webp"
  },
  "mgt:5": {
-  "titel": "Rezept: Knusprige Frühstücksbrötchen",
+  "titel": "AB 4: Rezept Knusprige Frühstücksbrötchen",
   "bild": "bilder/material/mgt-5.webp"
  },
  "mgt:6": {
-  "titel": "Rezept: Bunter Hirsesalat",
+  "titel": "AB 5: Rezept Bunter Hirsesalat",
   "bild": "bilder/material/mgt-6.webp"
  },
  "mgt:7": {
-  "titel": "Ich teste Brot",
+  "titel": "AB 6: Ich teste Brot",
   "bild": "bilder/material/mgt-7.webp"
  },
  "mhf:1": {
@@ -797,35 +797,35 @@
   "bild": "bilder/material/mhf-1.webp"
  },
  "mhf:2": {
-  "titel": "So vielseitig sind Hülsenfrüchte",
+  "titel": "AB 1: So vielseitig sind Hülsenfrüchte",
   "bild": "bilder/material/mhf-2.webp"
  },
  "mhf:3": {
-  "titel": "Gibt es Linsenbäume?",
+  "titel": "AB 2/3: Gibt es Linsenbäume?",
   "bild": "bilder/material/mhf-3.webp"
  },
  "mhf:4": {
-  "titel": "Salatbar: Bunte Bohnenbande",
+  "titel": "AB 4: Salatbar: Bunte Bohnenbande",
   "bild": "bilder/material/mhf-4.webp"
  },
  "mhf:5": {
-  "titel": "Rezept: Salatsoße",
+  "titel": "AB 5: Rezept Salatsoße",
   "bild": "bilder/material/mhf-5.webp"
  },
  "mhf:6": {
-  "titel": "Meine bunte Bohnenbande",
+  "titel": "AB 6: Meine bunte Bohnenbande",
   "bild": "bilder/material/mhf-6.webp"
  },
  "mhf:7": {
-  "titel": "Rezept: Hummus",
+  "titel": "AB 7: Rezept Hummus",
   "bild": "bilder/material/mhf-7.webp"
  },
  "mhf:8": {
-  "titel": "Rezept: Linsen-Möhren-Aufstrich",
+  "titel": "AB 8: Rezept Linsen-Möhren-Aufstrich",
   "bild": "bilder/material/mhf-8.webp"
  },
  "mhf:9": {
-  "titel": "Hülsenfrüchte-Check in der Mensa",
+  "titel": "AB 9: Hülsenfrüchte-Check in der Mensa",
   "bild": "bilder/material/mhf-9.webp"
  },
  "mlr:1": {
@@ -833,31 +833,31 @@
   "bild": "bilder/material/mlr-1.webp"
  },
  "mlr:2": {
-  "titel": "Lebensmittelretter-Tagebuch",
+  "titel": "AB 1: Lebensmittelretter-Tagebuch",
   "bild": "bilder/material/mlr-2.webp"
  },
  "mlr:3": {
-  "titel": "Wie überprüfe ich, ob ein Lebensmittel noch essbar ist?",
+  "titel": "AB 2: Wie überprüfe ich, ob ein Lebensmittel noch essbar ist?",
   "bild": "bilder/material/mlr-3.webp"
  },
  "mlr:4": {
-  "titel": "Wie schmeckt ausgereiftes Obst?",
+  "titel": "AB 3: Wie schmeckt ausgereiftes Obst?",
   "bild": "bilder/material/mlr-4.webp"
  },
  "mlr:5": {
-  "titel": "Kreative Resteküche",
+  "titel": "AB 4: Kreative Resteküche",
   "bild": "bilder/material/mlr-5.webp"
  },
  "mlr:6": {
-  "titel": "Werde aktiv!",
+  "titel": "AB 5: Werde aktiv!",
   "bild": "bilder/material/mlr-6.webp"
  },
  "mlr:7": {
-  "titel": "Welche Lebensmittel landen bei euch im Müll?",
+  "titel": "AB 6: Welche Lebensmittel landen bei euch im Müll?",
   "bild": "bilder/material/mlr-7.webp"
  },
  "mlr:8": {
-  "titel": "Was landet in der Mensa im Müll?",
+  "titel": "AB 7: Was landet in der Mensa im Müll?",
   "bild": "bilder/material/mlr-8.webp"
  },
  "mes:1": {
