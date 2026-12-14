@@ -1170,3 +1170,7 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-symgeist.aussen{opacity:.45}
 body.ab-sym-setzen .ab-seite{cursor:crosshair}
 .ab-symtipp{position:fixed;z-index:80;left:50%;bottom:22px;transform:translateX(-50%);background:#1d2733;color:#fff;font-size:13px;padding:8px 14px;border-radius:9px;box-shadow:0 6px 20px rgba(20,30,45,.25);pointer-events:none}
+/* Farbwahl je Stelle (Stellenwerttafel) */
+.ab-seg.ab-farbseg{gap:4px;padding:3px;flex-wrap:nowrap}
+.ab-seg.ab-farbseg button{flex:0 0 auto;width:22px;height:22px;padding:0;border-radius:50%;background:var(--f);box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
+.ab-seg.ab-farbseg button.an{background:var(--f);box-shadow:0 0 0 2px var(--tinte),inset 0 0 0 2px #fff}
