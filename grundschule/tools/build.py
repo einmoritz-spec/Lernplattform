@@ -167,7 +167,7 @@ def rezept_uebersicht():
                + "".join(f'<button class="rz-f" data-f="g:{html.escape(g)}">{html.escape(g)}</button>' for g in gruppen) + "</div>")
     karten = rezept_raster([(r["gruppe"], rezept_karte(r, [t for t in r["themen"] if t[1] != "kochen"] or [])) for r in liste_])
     return filter_ + karten, liste_
-QUELLE_RE = re.compile(r'(?:\s*[,;]|\s+und)?\s?<a class="quelle" href="#" data-buch="([^"|]+)\|([^"]+)"[^>]*>[^<]*</a>')
+QUELLE_RE = re.compile(r'(?:\s*[,;]|\s+und)?\s?<a class="quelle" href="#" data-buch="([^"|]+)\|([^"]+)"[^>]*>(?!Mat\.)[^<]*</a>')
 TEXT_TEILE = ("<p>", "<ul>", "<ol>", '<div class="merke">', '<table class="tab">', '<figure class="bild')
 
 

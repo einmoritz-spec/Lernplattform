@@ -63,6 +63,8 @@ Mehr als einen gestrichenen Teelöffel Salz (6 g) am Tag sollte man nicht essen.
 ### Haltbar und sicher [[lef 45]] [[lef 47]] [[lef 49]]
 „Mindestens haltbar bis“ heißt nicht „sofort wegwerfen“: Was gut aussieht, riecht und schmeckt, ist meist noch gut. Bei „zu verbrauchen bis“ (rohes Fleisch, Fisch) danach nicht mehr essen. Schimmel breitet sich oft unsichtbar aus – verschimmelte Lebensmittel ganz wegwerfen; nur bei Hartkäse darf eine kleine Stelle großzügig herausgeschnitten werden. Kälte bremst Bakterien.
 
+Mehr dazu, warum Lebensmittel im Müll landen und wie man sie lagert: [Lebensmittel wertschätzen](#/thema/sachunterricht/lebensmittel-wertschaetzen).
+
 ### Pflanzenbetont essen [[lef 55]] [[lef 57]]
 Für Gesundheit und Planet: mehr Pflanzen, weniger tierische Produkte, regional und saisonal. Eiweiß liefern auch Hülsenfrüchte, Getreide wie Dinkel, Hafer und Hirse, Nüsse und Saaten.
 

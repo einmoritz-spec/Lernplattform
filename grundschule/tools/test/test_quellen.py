@@ -35,3 +35,9 @@ def test_bzfe_kuerzel():
     assert 'data-buch="mwt|11"' in inline("[[mwt 11]]")
     assert 'data-buch="mog|mog:3"' in inline("[[mat mog:3]]")
     assert 'data-buch="mfj|23"' in inline("[[mfj 23]]")
+
+
+def test_materialverweis_bleibt_im_text():
+    from build import md
+    h, _ = md("Arbeitsblatt [[mat zgtab:1]] und Text. [[zgt 4]]\n")
+    assert "Arbeitsblatt <a" in h and 'quellen-oben"><a class="quelle" href="#" data-buch="zgt|4"' in h
