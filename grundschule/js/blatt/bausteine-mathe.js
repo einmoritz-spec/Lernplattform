@@ -492,6 +492,7 @@ baustein("zahlenmauer", {
         else if (E) { AB.txMeta({ z: [i, ri, ci], leer: true }); svg += txt(xx + bw / 2, yy + bh * .7, "0", { fam: c.fam, size: Math.min(c.size, bh * .62 / PT), anchor: "mitte", farbe: "transparent" }); }
         AB.txMeta(null);
       }));
+      if (i === 0 && d.erkl === "element" && AB.erklEl) svg += AB.erklEl("zahlenmauer", { ox, oy, mh, bw, bh, fam: c.fam });
     });
     const br = []; for (let i = 1; i <= R.zeilen; i++) br.push(i * (mh + gap) - gap);
     return { h: R.zeilen * (mh + gap) - gap, svg, br };
@@ -556,6 +557,7 @@ baustein("rechendreieck", {
         svg += S.rect(ox + bx, oy + by, bw, bh, { d: .4, rx: 1.2, fill: "#fff" });
         if (aussen[k] || c.loes) svg += txt(ox + bx + bw / 2, oy + by + bh * .7, zahl(v), { fam: c.fam, size: fs, anchor: "mitte", farbe: aussen[k] ? FARBE.tinte : L });
       });
+      if (i === 0 && d.erkl === "element" && AB.erklEl) svg += AB.erklEl("rechendreieck", { ox, oy, A, Bp, G, seite: seiten[0], bw, bh, abst, fam: c.fam });
     });
     return { h: R.zeilen * (hh + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (hh + gap) - gap) };
   },
@@ -1483,6 +1485,7 @@ baustein("rechenquadrat", {
         streiche(ox + sc * k + k / 2 - k * .12, oy + r * k + k / 2, falschV, alt);
         streiche(sc ? ox + 2 * k + r0 * .44 : ox - r0 * .44, my, sp[sc], neuOhr, !sc);
       }
+      if (i === 0 && d.erkl === "element" && AB.erklEl) svg += AB.erklEl("rechenquadrat", { ox, oy, k, r0, my, zl, fam: c.fam });
       if (q.label) svg += txt(ox + k, oy + zl * k + 6, q.label, { fam: c.fam, size: c.size * .8, anchor: "mitte", farbe: FARBE.tinte });
       if (d.aufbau === "pruefen") {
         const y = oy + zl * k + 6.5, f = c.size * .75;
