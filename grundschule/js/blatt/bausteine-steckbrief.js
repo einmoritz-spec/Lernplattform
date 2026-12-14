@@ -19,6 +19,8 @@ function steckbrief(s, d, c, w, i, gFest, fest = {}) {
   const bl = d.bild === "keins" ? [] : (s.bilder || []);
   const oben = bl.length > 1 ? bl[0] : null, unten = d.bild === "eins" ? (oben ? null : bl[0]) : (bl.length > 1 ? bl[1] : bl[0]);
   /* Titel: „Die“ in kleinem grünem Kasten, darunter der Name groß */
+  /* ohne Balken: Titel schlicht in Blattschrift, kein Schild */
+  if (d.balken === false) return steckbriefSchlicht(s, d, c, w, i, gFest, fest, { fs, fz, o, ausfuellen, oben, unten });
   const pad = 2.6, ngMax = fs * 3.1, nb1 = txtBreite(s.name, { fam: SERIF, size: 1 });
   const ng = fest.ng ?? Math.max(fs * 1.4, Math.min(ngMax, (w * (oben ? .62 : .92) - 2 * pad) / nb1)), nz = ng * PT;
   const ag = ng * .62, az = ag * PT;
@@ -62,6 +64,38 @@ function steckbrief(s, d, c, w, i, gFest, fest = {}) {
   return { h: y, svg, ng, yTab };
 }
 
+function steckbriefSchlicht(s, d, c, w, i, gFest, fest, { fs, fz, o, ausfuellen, oben, unten }) {
+  const tf = FARBE.tinte, ngMax = fs * 2.2, nb1 = txtBreite((s.art ? s.art + " " : "") + s.name, { fam: c.fam, size: 1, b: true });
+  const ng = fest.ng ?? Math.max(fs * 1.2, Math.min(ngMax, (w * (oben ? .62 : .92)) / nb1)), nz = ng * PT;
+  let svg = hit(i, 0, 0, w, nz * 1.4);
+  const titel = (s.art ? s.art + " " : "") + s.name;
+  svg += txt(0, nz * 1.02, titel, { fam: c.fam, size: ng, b: true, farbe: tf });
+  let y = nz * 1.35;
+  if (s.latein) { const lg = fs * .78; svg += txt(0, y + lg * PT * .9, s.latein, { fam: c.fam, size: lg, i: true, farbe: FARBE.grau }); y += lg * PT * 1.4; }
+  if (oben) { const bx = Math.min(w * .62, txtBreite(titel, { fam: c.fam, size: ng, b: true }) + 4); svg += bildBox(bildPfad(oben), bx, 0, w - bx, y + 4.5, "xMaxYMax"); }
+  y += 1.6;
+  svg += S.linie(0, y, w, y, { d: .45, farbe: "#1a1a1a" });
+  for (const [k, v] of s.felder || []) {
+    let rh;
+    if (ausfuellen) {
+      const kb = txtBreite(k + ":", { ...o, b: true }) + 2;
+      rh = fz * 2.1;
+      svg += txt(0, y + rh - 2.2, k + ":", { ...o, b: true }) + S.linie(kb, y + rh - 1.6, w, y + rh - 1.6, { d: .25, farbe: FARBE.hell, strich: "1.2 1" });
+      if (c.loes) { const vs = Math.min(fs, fs * (w - kb - 2) / Math.max(1, txtBreite(v, o))); svg += txt(kb + 1, y + rh - 2.2, v, { ...o, size: vs, farbe: L }); }
+    } else {
+      const t = satz(`**${k}:** ${v}`, { w, ...o, x0: 0, y0: 0 });
+      rh = t.h + 2.4;
+      svg += `<g transform="translate(0 ${r2(y + 1.2)})">${t.svg}</g>`;
+    }
+    y += rh; svg += S.linie(0, y, w, y, { d: .3, farbe: "#1a1a1a" });
+  }
+  const yTab = y;
+  if (fest.yBild != null) y = Math.max(y, fest.yBild);
+  if (unten) { const g = gFest ?? (+d.gr || 70); y += 3; svg += bildBox(bildPfad(unten), 0, y, w, g, "xMidYMid"); y += g; }
+  if (d.text && s.text) { y += 2; const t = satz(s.text, { w, fam: c.fam, size: fs * .85, x0: 0, y0: 0, farbe: FARBE.grau }); svg += `<g transform="translate(0 ${r2(y)})">${t.svg}</g>`; y += t.h; }
+  return { h: y, svg, ng, yTab };
+}
+
 /* in den vorhandenen Baustein „Steckbrief“ einhängen: Art „Tier/Pflanze/Ich/Buch“ (zum Ausfüllen) oder eine Sammlung fertiger Steckbriefe */
 const ST = AB.B.steckbrief;
 if (ST) {
@@ -86,6 +120,7 @@ if (ST) {
     { t: "wahl", k: "spalten", l: "Pro Zeile", o: [["0", "Auto"], ["1", "1"], ["2", "2"], ["3", "3"]], wenn: wennF },
     { t: "wahl", k: "bilder", l: "Bilder", o: [["alle", "Alle"], ["eins", "Nur eins"], ["keins", "Keine"]], wenn: wennF },
     { t: "zahl", k: "gr", l: "Bildhöhe unten (mm)", min: 20, max: 140, step: 2, wenn: wennF },
+    { t: "an", k: "balken", l: "Grüne Titelbalken", standard: true, wenn: wennF },
     { t: "an", k: "text", l: "Kurzer Hinweistext", wenn: wennF },
     { t: "an", k: "quelle", l: "Quelle angeben", standard: true, wenn: wennF },
   );

@@ -1375,7 +1375,7 @@ function rqGen(d) {
     else if (auf === "leer") q.sicht = new Set();
     else if (auf === "pruefen") {
       q.sicht = new Set([...alle().map(i => "i" + i), "o0", "o1"]);
-      if (k % 2 === 1 || Math.random() < .3) { const r = z(0, zl - 1), c = z(0, 1), dd = [-3, -2, -1, 1, 2, 3].filter(x => q.z[r][c] + x >= 0)[z(0, 4)] || 1; q.z[r][c] += dd; q.falsch = true; }
+      if (k % 2 === 1 || Math.random() < .3) { const r = z(0, zl - 1), c = z(0, 1), dd = [-3, -2, -1, 1, 2, 3].filter(x => q.z[r][c] + x >= 0)[z(0, 4)] || 1; q.fehler = { r, c, alt: q.z[r][c] }; q.z[r][c] += dd; q.falsch = true; }
     }
     return q;
   });
@@ -1419,6 +1419,17 @@ baustein("rechenquadrat", {
       svg += S.rect(ox, oy, 2 * k, zl * k, { d: .45, fill: "#fff" }) + S.linie(ox + k, oy, ox + k, oy + zl * k, { d: .35 });
       for (let r = 1; r < zl; r++) svg += S.linie(ox, oy + r * k, ox + 2 * k, oy + r * k, { d: .35 });
       q.z.forEach((row, r) => row.forEach((v, j) => zeige("i" + (r * 2 + j), v, ox + j * k + k / 2, oy + r * k + k / 2)));
+      // Berichtigung (Lösung): falsche Innenzahl und das passende Ohr durchstreichen, richtige Zahl rot daneben
+      if (c.loes && d.aufbau === "pruefen" && q.fehler) {
+        const { r, c: sc, alt } = q.fehler, falschV = q.z[r][sc], neuOhr = sp[sc] - falschV + alt;
+        const streiche = (cx, cy, v, neu, links) => {
+          const w = txtBreite(zahl(v), { fam: c.fam, size: fs }) / 2 + .8, h = fs * PT * .45;
+          svg += S.linie(cx - w, cy + h, cx + w, cy - h, { farbe: L, d: .45 });
+          svg += txt(links ? cx - w - .3 : cx + w + .3, cy - h - .4, zahl(neu), { fam: c.fam, size: fs * .78, anchor: links ? "rechts" : "links", farbe: L });
+        };
+        streiche(ox + sc * k + k / 2 - k * .12, oy + r * k + k / 2, falschV, alt);
+        streiche(sc ? ox + 2 * k + r0 * .44 : ox - r0 * .44, my, sp[sc], neuOhr, !sc);
+      }
       if (q.label) svg += txt(ox + k, oy + zl * k + 6, q.label, { fam: c.fam, size: c.size * .8, anchor: "mitte", farbe: FARBE.tinte });
       if (d.aufbau === "pruefen") {
         const y = oy + zl * k + 6.5, f = c.size * .75;

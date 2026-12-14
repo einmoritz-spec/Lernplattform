@@ -793,9 +793,26 @@ function anzahlOffen(def) {
     if (Array.isArray(d.items) && d.items.length) for (const f of fs) if ((!f.wenn || f.wenn(d)) && +d[f.k] > d.items.length) d[f.k] = d.items.length;
   } };
 }
+/* Zufall: nie dieselbe Aufgabe direkt neben (oder kurz nach) derselben – sonst neu würfeln, beste Variante behalten */
+const doppelNah = d => {
+  if (!Array.isArray(d.items) || d.items.length < 2 || d.eigenAn) return 0;
+  const k = d.items.map(q => { try { return JSON.stringify(q); } catch { return Math.random(); } });
+  let n = 0; for (let i = 0; i < k.length; i++) for (let j = i + 1; j < Math.min(k.length, i + 5); j++) if (k[i] === k[j]) n++;
+  return n;
+};
+function ohneDoppel(def) {
+  const g = def.gen; if (!g) return def;
+  return { ...def, gen: function (d) {
+    g.call(this, d); let n = doppelNah(d); if (!n) return;
+    let best = JSON.stringify(d), bn = n;
+    for (let t = 0; t < 25 && bn; t++) { g.call(this, d); n = doppelNah(d); if (n < bn) { bn = n; best = JSON.stringify(d); } }
+    if (doppelNah(d) > bn) { const b = JSON.parse(best); for (const k of Object.keys(d)) delete d[k]; Object.assign(d, b); }
+  } };
+}
 function baustein(typ, def) {
   if (def.eigen) def = mitEigenen(def);
   def = anzahlOffen(def);
+  def = ohneDoppel(def);
   // Bausteine mit Aufgabenstellung (anw in den Startwerten) zeigen sie auch an – sonst fehlt sie auf dem Blatt
   if (def.anw === undefined && def.neu) { try { if (def.neu().anw !== undefined) def = { ...def, anw: "" }; } catch { } }
   B[typ] = { typ, ...def };
