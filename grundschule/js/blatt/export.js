@@ -268,7 +268,7 @@ AB.exportWord = async (doc, art) => {
       if (def.umbruch) { zeilen.push({ umbruch: true, b }); zeile = null; continue; }
       const f = bruch(b);
       if (!zeile || summe + f > 1.001 || f > .999) { zeile = { teile: [] }; zeilen.push(zeile); summe = 0; }
-      const hatNr = s.nummern !== false && def.anw !== undefined && (b.anw || "").trim() && b.nr !== false;
+      const hatNr = s.nummern !== false && b.nr !== false && (def.nummer || (def.anw !== undefined && (b.anw || "").trim()));
       zeile.teile.push({ b, f, nr: hatNr ? ++nr : 0 }); summe += f;
       if (f > .999) zeile = null;
     }
@@ -293,7 +293,7 @@ AB.exportWord = async (doc, art) => {
     };
 
     async function baustein(t, w) {
-      const b = t.b, def = B[b.typ], c = AB.ctxBaustein(c0, b, w), out = [], direkt = b.tx && Object.keys(b.tx).length;
+      const b = t.b, def = B[b.typ], c = { ...AB.ctxBaustein(c0, b, w), ...(def.nummer ? { nr: t.nr || 0 } : {}) }, out = [], direkt = b.tx && Object.keys(b.tx).length;
       if (freiVor.has(b.id)) out.push(await freiAbsatz(freiVor.get(b.id)));
       // Arbeitsanweisung: Nummer und Symbole als kleines Bild, Text bearbeitbar
       const a = def.anw !== undefined ? anweisung({ ...b, anw: "", niveau: 0 }, { ...c, w: 200 }, t.nr) : null;

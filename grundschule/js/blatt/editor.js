@@ -143,6 +143,7 @@ function ausInfo(info) {
   // zuletzt genutzte Kategorie beim nächsten Öffnen aufgeklappt lassen, alle anderen zu
   if (info.el) { const kats = []; let k = info.el.closest(".ab-kat"); while (k) { kats.push(k.dataset.kat); k = k.parentElement.closest(".ab-kat"); } if (kats.length) { bibOffen.clear(); kats.forEach(x => bibOffen.add(x)); lsSet("abBibZuletzt", kats); } }
   if (info.preset) { const pb = presetBaustein(info.preset); if (pb) return pb; }
+  if (info.vor && info.neu) { const b = neuerBaustein(info.neu); try { Object.assign(b, JSON.parse(info.vor)); } catch {} B[info.neu]?.gen?.(b); return b; }
   const e = info.eigen && ABSpeicher.eigene("baustein").find(x => x.id === info.eigen);
   if (!e) return neuerBaustein(info.neu);
   const b = JSON.parse(JSON.stringify(e.daten)); b.id = uid(); delete b.nz; return b;
@@ -263,6 +264,7 @@ function platzPicker() {
     const q = inp.value.trim().toLowerCase();
     $$(".ab-pp-liste .ab-bib-el", pop).forEach(el => el.hidden = q && !el.dataset.such.includes(q));
     $$(".ab-pp-liste .ab-kat", pop).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-bib-el:not([hidden])", k).length; });
+    varSuche(pop, q);
     const sn = $(".ab-schnell", pop); if (sn) sn.hidden = !!q;
   };
   const zu = (abbruch) => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); if (abbruch && platzZiel) { platzZiel = null; zeichne(); } };
@@ -271,9 +273,9 @@ function platzPicker() {
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
   pop.onclick = e => {
     if (e.target.closest('[data-pp="zu"]')) return zu(true);
-    const kk = e.target.closest(".ab-kat-kopf"); if (kk) { kk.parentElement.classList.toggle("offen"); return; }
+    const kk = e.target.closest(".ab-kat-kopf"); if (kk) { kk.closest(".ab-kat").classList.toggle("offen"); return; }
     const el = e.target.closest(".ab-bib-el"); if (!el) return;
-    zu(false); einfuegen(ausInfo({ neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset }));
+    zu(false); einfuegen(ausInfo({ neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, vor: el.dataset.vor }));
   };
   if (!beruehrung()) inp.focus({ preventScroll: true });
 }
@@ -852,7 +854,7 @@ function bbSetze(t, status) { // "an" | "aus" | "weg"
 }
 /* Rechtsklick auf einen Baustein in der Bibliothek: erst nur ausblenden */
 function bibMenue(ev, el) {
-  const typ = el.dataset.typ; if (!typ || el.dataset.eigen || el.dataset.preset || el.classList.contains("ab-schnell-el")) return;
+  const typ = el.dataset.typ; if (!typ || el.dataset.eigen || el.dataset.preset || el.dataset.vor || el.classList.contains("ab-schnell-el")) return;
   ev.preventDefault(); $(".ab-pop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-pop ab-kmenue";
   pop.innerHTML = `<button data-bm="aus">${IC.muell}<span>Löschen</span><small>blendet aus, wiederherstellen im Verzeichnis</small></button><button data-bm="verz">${IC.kategorie}<span>Baustein-Verzeichnis öffnen</span></button>`;
@@ -957,7 +959,36 @@ function unterGruppen(k, ds) {
   if (rest.size) gr.push(["Weitere", [...rest]]);
   return gr;
 }
-const bibEl = d => `<button class="ab-bib-el" data-typ="${d.typ}" data-such="${esc((d.name + " " + (d.such || "")).toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg>${esc(d.name)}</button>`;
+const bibElNur = d => `<button class="ab-bib-el" data-typ="${d.typ}" data-such="${esc((d.name + " " + (d.such || "")).toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg>${esc(d.name)}</button>`;
+/* Untermenü je Baustein: die Hauptauswahl (Aufgabe, Art, Vorlage …) direkt in der Liste, ohne erst einzufügen */
+const VAR_KEYS = ["thema", "vorlage", "versuch", "geschichte", "art", "modus", "aufbau", "kontext"];
+function varianten(d) {
+  const fs = (d.f || []).filter(f => !f.wenn && f.k);
+  const f = fs.find(x => x.t === "katwahl") || VAR_KEYS.map(k => fs.find(x => x.t === "wahl" && x.k === k)).find(Boolean);
+  if (!f) return null;
+  let o; try { o = typeof f.o === "function" ? f.o(d.neu ? d.neu() : {}) : f.o; } catch { return null; }
+  if (!Array.isArray(o)) return null;
+  const opt = x => Array.isArray(x) ? [x[0], x[1] ?? x[0]] : [x, x];
+  const gruppen = f.t === "katwahl" ? o.map(g => [g[0], (g[1] || []).map(opt)]).filter(g => g[1].length) : [[null, o.map(opt)]];
+  const n = gruppen.reduce((a, g) => a + g[1].length, 0);
+  return n >= 3 ? { k: f.k, gruppen, n } : null;
+}
+function bibEl(d) {
+  const v = varianten(d); if (!v) return bibElNur(d);
+  const id = "v:" + d.typ;
+  const el = ([wert, name]) => `<button class="ab-bib-el ab-var-el" data-typ="${d.typ}" data-vor="${esc(JSON.stringify({ [v.k]: wert }))}" data-such="${esc((String(name) + " " + d.name).toLowerCase())}">${esc(String(name).replace(/<[^>]+>/g, ""))}</button>`;
+  const inhalt = v.gruppen.length === 1 ? v.gruppen[0][1].map(el).join("")
+    : v.gruppen.map(([g, os]) => `<div class="ab-kat ab-unterkat ab-var-gr ${bibOffen.has(id + "/" + g) ? "offen" : ""}" data-kat="${esc(id + "/" + g)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(g)}<span>${os.length}</span></button><div class="ab-kat-inhalt">${os.map(el).join("")}</div></div>`).join("");
+  return `<div class="ab-kat ab-var ${bibOffen.has(id) ? "offen" : ""}" data-kat="${id}"><div class="ab-var-zeile">${bibElNur(d)}<button class="ab-kat-kopf ab-var-auf" data-tip="Auswahl">${IC.pfeil}</button></div><div class="ab-kat-inhalt ab-var-liste">${inhalt}</div></div>`;
+}
+/* Suche: Untermenüs nur aufklappen, wenn eine Auswahl darin passt; der Baustein selbst bleibt dann sichtbar */
+function varSuche(wurzel, q) {
+  $$(".ab-var", wurzel).forEach(v => {
+    const tr = !!q && $$(".ab-var-el:not([hidden])", v).length > 0;
+    v.classList.toggle("treffer", tr);
+    if (tr) { v.querySelector(".ab-var-zeile>.ab-bib-el").hidden = false; v.hidden = false; }
+  });
+}
 function katInhalt(k, ds) {
   const gr = unterGruppen(k, ds); if (!gr) return ds.map(bibEl).join("");
   return gr.map(([n, el]) => { const id = k + "/" + n; return `<div class="ab-kat ab-unterkat ${bibOffen.has(id) ? "offen" : ""}" data-kat="${esc(id)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(n)}<span>${el.length}</span></button><div class="ab-kat-inhalt">${el.map(bibEl).join("")}</div></div>`; }).join("");
@@ -982,16 +1013,17 @@ function baueBib() {
     $$(".ab-bib-el", bib).forEach(el => el.hidden = q && !el.dataset.such.includes(q));
     $$(".ab-bib-eigen", bib).forEach(w => w.hidden = w.firstElementChild.hidden);
     $$(".ab-kat", bib).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-bib-el:not([hidden])", k).length; });
+    varSuche(bib, q);
   };
   bib.onclick = e => {
     if (Date.now() - geistKlick < 600) return; // nachlaufender Klick nach dem Einfügen per Finger
     const kk = e.target.closest(".ab-kat-kopf");
-    if (kk) { const kat = kk.parentElement; kat.classList.toggle("offen"); kat.classList.contains("offen") ? bibOffen.add(kat.dataset.kat) : bibOffen.delete(kat.dataset.kat); return; }
+    if (kk) { const kat = kk.closest(".ab-kat"); kat.classList.toggle("offen"); kat.classList.contains("offen") ? bibOffen.add(kat.dataset.kat) : bibOffen.delete(kat.dataset.kat); return; }
     if (e.target.closest(".ab-zuklapp, .ab-aufklapp")) bibUmschalten();
     const w = e.target.closest("[data-eigenweg]");
     if (w) { const eg = ABSpeicher.eigene().find(x => x.id === w.dataset.eigenweg); if (eg && confirm(`„${eg.name}“ aus „Meine Bausteine“ entfernen?`)) ABSpeicher.eigenesLoeschen(eg.id).then(baueBib); }
   };
-  $$(".ab-bib-el", bib).forEach(el => { el.onpointerdown = ev => { if (ev.button === 0) ziehStart(ev, { neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, el }); }; el.oncontextmenu = ev => bibMenue(ev, el); });
+  $$(".ab-bib-el", bib).forEach(el => { el.onpointerdown = ev => { if (ev.button === 0) ziehStart(ev, { neu: el.dataset.typ, eigen: el.dataset.eigen, preset: el.dataset.preset, vor: el.dataset.vor, el }); }; el.oncontextmenu = ev => bibMenue(ev, el); });
 }
 
 /* ---------- Seiten zeichnen ---------- */
@@ -1170,7 +1202,7 @@ function ziehStart(ev, info) {
       if (m.pointerType === "touch") return;
       aktiv = true; zieh = info;
       geist = document.createElement("div"); geist.className = "ab-geist";
-      geist.textContent = info.preset ? presetVon(info.preset)?.name || "" : info.eigen ? ABSpeicher.eigene().find(e => e.id === info.eigen)?.name || "" : info.neu ? B[info.neu].name : (B[doc.bs.find(b => b.id === info.id)?.typ]?.name || "");
+      geist.textContent = info.vor && info.el ? `${B[info.neu]?.name}: ${info.el.textContent.trim()}` : info.preset ? presetVon(info.preset)?.name || "" : info.eigen ? ABSpeicher.eigene().find(e => e.id === info.eigen)?.name || "" : info.neu ? B[info.neu].name : (B[doc.bs.find(b => b.id === info.id)?.typ]?.name || "");
       document.body.appendChild(geist); document.body.classList.add("ab-zieht");
       marke = document.createElement("div"); marke.className = "ab-marke";
     }
