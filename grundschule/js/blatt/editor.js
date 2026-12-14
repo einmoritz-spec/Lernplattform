@@ -1054,7 +1054,14 @@ function unterGruppen(k, ds) {
   if (rest.size) gr.push(["Weitere", [...rest]]);
   return gr;
 }
-const bibElNur = d => `<button class="ab-bib-el" data-typ="${d.typ}" data-such="${esc((d.name + " " + (d.such || "")).toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg>${esc(d.name)}</button>`;
+/* Klassenstufe (z. B. Duden „Textaufgaben 4. Klasse“) klein und grau hinter dem Namen; „(Kl. …)“ am Namensende ebenso */
+const klName = (name, kl) => {
+  const m = String(name).match(/^(.*?)\s*\((Kl\. [^)]+)\)$/);
+  const n = m ? m[1] : String(name), k = m ? m[2] : kl ? "Kl. " + kl : "";
+  return esc(n) + (k ? ` <small class="ab-kl">(${esc(k)})</small>` : "");
+};
+const klSuch = kl => kl ? ` kl. ${kl} klasse ${kl}` : "";
+const bibElNur = d => `<button class="ab-bib-el" data-typ="${d.typ}" data-such="${esc((d.name + " " + (d.such || "") + klSuch(d.klasse)).toLowerCase())}"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg><span class="ab-bib-name">${klName(d.name, d.klasse)}</span></button>`;
 /* Untermenü je Baustein: die Hauptauswahl (Aufgabe, Art, Vorlage …) direkt in der Liste, ohne erst einzufügen */
 const VAR_KEYS = ["thema", "vorlage", "versuch", "geschichte", "art", "modus", "aufbau", "kontext"];
 function varianten(d) {
@@ -1071,7 +1078,7 @@ function varianten(d) {
 function bibEl(d) {
   const v = varianten(d); if (!v) return bibElNur(d);
   const id = "v:" + d.typ;
-  const el = ([wert, name]) => `<button class="ab-bib-el ab-var-el" data-typ="${d.typ}" data-vor="${esc(JSON.stringify({ [v.k]: wert }))}" data-such="${esc((String(name) + " " + d.name).toLowerCase())}">${esc(String(name).replace(/<[^>]+>/g, ""))}</button>`;
+  const el = ([wert, name]) => `<button class="ab-bib-el ab-var-el" data-typ="${d.typ}" data-vor="${esc(JSON.stringify({ [v.k]: wert }))}" data-such="${esc((String(name) + " " + d.name).toLowerCase())}"><span class="ab-bib-name">${klName(String(name).replace(/<[^>]+>/g, ""))}</span></button>`;
   // Untergruppen nie als weitere Klappmenüs: kleine Zwischentitel; bei Gruppen mit je nur einem Eintrag ganz flach
   const flach = v.gruppen.length === 1 || v.n < v.gruppen.length * 2;
   const inhalt = flach ? v.gruppen.flatMap(g => g[1]).map(el).join("")
@@ -1114,7 +1121,7 @@ const SCHNELL_TYPEN = ["ueberschrift", "text", "bild", "kasten", "tabelle", "lin
 /* Favoriten und Zuletzt: Einträge mit allem, was zum Einfügen und Anzeigen nötig ist */
 let bibFav = lsGet("abFav", []), bibZul = lsGet("abZuletzt", []);
 const recKey = r => [r.typ, r.preset || "", r.vor || ""].join("|");
-const recEl = r => `<button class="ab-bib-el" data-typ="${r.typ}"${r.preset ? ` data-preset="${esc(r.preset)}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""} data-such="${esc(r.name.toLowerCase())}">${svgP(r.ic)}${esc(r.name)}</button>`;
+const recEl = r => `<button class="ab-bib-el" data-typ="${r.typ}"${r.preset ? ` data-preset="${esc(r.preset)}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""} data-such="${esc((r.name + klSuch(B[r.typ]?.klasse)).toLowerCase())}">${svgP(r.ic)}<span class="ab-bib-name">${klName(r.name, B[r.typ]?.klasse)}</span></button>`;
 function recVon(info) {
   const typ = info.neu; if (!typ || !B[typ]) return null;
   if (info.preset) { const e = presetVon(info.preset); return e ? { typ, preset: info.preset, name: e.name, ic: e.ic || B[typ].ic } : null; }
@@ -1164,7 +1171,7 @@ function bibDaten() {
   out.forEach(f => f.n = f.eigene ? f.eigene.length : f.bereiche.reduce((a, b) => a + (b.ds || b.recs).length, 0));
   return out;
 }
-const berEls = b => b.ds ? b.ds.map(bibEl).join("") : b.recs.map(r => `<button class="ab-bib-el" data-typ="${r.typ}"${r.preset ? ` data-preset="${r.preset}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""} data-such="${esc(r.such)}">${svgP(r.ic)}${esc(r.name)}</button>`).join("");
+const berEls = b => b.ds ? b.ds.map(bibEl).join("") : b.recs.map(r => `<button class="ab-bib-el" data-typ="${r.typ}"${r.preset ? ` data-preset="${r.preset}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""} data-such="${esc(r.such + klSuch(B[r.typ]?.klasse))}">${svgP(r.ic)}<span class="ab-bib-name">${klName(r.name, B[r.typ]?.klasse)}</span></button>`).join("");
 function fachHtml(f) {
   let inhalt;
   if (f.eigene) inhalt = `<div class="ab-ber-flat">${f.eigene.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}">${svgP(B[e.typ]?.ic)}<span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div>`;

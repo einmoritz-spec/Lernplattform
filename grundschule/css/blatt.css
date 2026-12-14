@@ -1342,3 +1342,5 @@ body.ab-dunkel .ab-bro-stern{background:rgba(40,40,40,.9)}
 
 /* Material: lange Blattnamen – eine Spalte */
 .ab-bib .ab-fach[data-fach="material"] .ab-ber>.ab-kat-inhalt{grid-template-columns:1fr}
+/* Klassenstufe hinter dem Bausteinnamen: klein, grau, unaufdringlich */
+.ab-kl{font-size:.78em;font-weight:500;color:var(--hell);white-space:nowrap;letter-spacing:.01em}
