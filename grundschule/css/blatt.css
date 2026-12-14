@@ -835,7 +835,7 @@ body.ab-zieht-hoehe .ab-lgriff::before{display:none}
 .ab-gesp{position:relative;flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;color:#b8bfc7;margin:0 4px 0 0;transition:color .3s,background .3s}
 .ab-gesp svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .ab-gesp.blink{color:#2f9e5b;background:#e7f6ec}
-.ab-leiste{flex:0 1 auto;min-width:0;display:flex;align-items:center;gap:2px;overflow:hidden;height:100%}
+.ab-leiste{flex:0 1 auto;min-width:0;display:flex;align-items:center;gap:2px;overflow-x:clip;overflow-y:visible;height:100%}
 .ab-leiste .ab-trenn,.ab-titel-rechts .ab-trenn{width:1px;height:24px;background:var(--linie);margin:0 5px;flex:none}
 .ab-k{position:relative;flex:none;height:36px;display:flex;align-items:center;gap:6px;padding:0 7px;border-radius:9px;font:700 13.5px Nunito,sans-serif;color:var(--tinte);white-space:nowrap}
 .ab-k>svg{width:18px;height:18px;color:var(--grau);flex:none}
