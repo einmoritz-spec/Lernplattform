@@ -1069,6 +1069,8 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 /* Hoch-/Querformat je Seite: dezenter Knopf links neben der Seite, beim Überfahren sichtbar */
 .ab-fmt{position:absolute;top:0;right:calc(100% + 8px);width:30px;height:30px;display:grid;place-items:center;border-radius:8px;color:var(--grau);opacity:0;transition:opacity .15s;z-index:3}
 .ab-fmt svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+.ab-fmt.ab-seite-weg{top:34px}.ab-fmt.ab-seite-weg:hover{color:#d23c12}
+.ab-editor.handy .ab-fmt.ab-seite-weg{top:40px}
 .ab-seite:hover .ab-fmt,.ab-fmt:focus-visible{opacity:1}
 .ab-fmt:hover{background:var(--flaeche);color:var(--tinte)}
 @media (hover:none){.ab-fmt{opacity:.7}}
