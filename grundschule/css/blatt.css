@@ -1132,3 +1132,6 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-fig-status.ok{color:#2e7d4f}
 .ab-fig-knoepfe{display:flex;gap:6px;flex-wrap:wrap}
 .ab-fig-knoepfe .knopf{font-size:12.5px;padding:5px 10px}
+
+.ab-f.reihe>.ab-seg{flex:none;width:auto}
+.ab-f.reihe>.ab-seg>button{padding-left:10px;padding-right:10px}
