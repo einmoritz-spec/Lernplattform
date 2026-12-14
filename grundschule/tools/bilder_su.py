@@ -334,3 +334,8 @@ B["trinken"] = svg(path("M70 40 h44 l-6 92 q-1 8 -9 8 h-14 q-8 0 -9 -8z", "#e9f4
                    path("M140 52 q0 -14 14 -16 h12 q14 2 14 16 l8 70 q1 14 -14 16 h-28 q-15 -2 -14 -16z", "none", INK, 2.5) + path("M152 36 v-10 h16 v10", "none", INK, 2.5) +
                    circ(164, 98, 10, C["gelb"], INK, 2) + path("M157 98 h14 M164 91 v14", "none", C["gelbd"], 1.5) + blatt(150, 82, 18, 6, -30, C["gruen"]) +
                    tropfen(44, 60, .8) + tropfen(206, 46, .6))
+B["obst-gemuese"] = svg(ell(120, 128, 96, 14, C["grauh"]) + apfel(70, 96, 26, C["rot"]) +
+                        g(path("M0 0 q10 -4 18 2 l-6 64 q-3 8 -6 0z", C["orange"], INK, 2.5) + path("M4 14 h8 M5 30 h6 M6 46 h4", "none", "#c96a1f", 2) +
+                          path("M9 -2 q-10 -18 -4 -26 M9 -2 q2 -20 10 -24 M9 -2 q12 -14 20 -12", "none", C["gruen"], 3), "translate(108 60) rotate(-12)") +
+                        path("M176 72 q-14 4 -16 30 q0 26 22 26 q22 0 22 -26 q-2 -26 -16 -30 q4 -16 -6 -22 q-10 6 -6 22z", "#c8d94a", INK, 2.5) +
+                        path("M180 52 q2 -8 8 -10", "none", C["braun"], 2.5) + blatt(186, 48, 18, 6, -20, C["gruen"], False))

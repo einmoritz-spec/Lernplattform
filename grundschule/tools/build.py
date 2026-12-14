@@ -37,7 +37,7 @@ REIHE = {
     "schulgarten": "gartenarten schulgarten-gestalten gartengeraete gaertnern-ohne-garten blumen-zierpflanzen kletterpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren faerbe-faser-oelpflanzen ernte-verwertung saatgut-vermehrung nuetzlinge lebensraeume-biotope garten-sinne forschen-im-garten gartenjahr-klima",
     "mathe": "zahlen-bis-20 zahlzerlegung einspluseins zahlenraum-100 rechnen-bis-100 einmaleins division rechengesetze zahlenraum-1000 halbschriftlich schriftliche-addition schriftliche-subtraktion roemische-zahlen zahlenraum-million schriftliche-multiplikation schriftliche-division teilbarkeit sachaufgaben orientierung-raum ebene-figuren koerper symmetrie wuerfelgebaeude koerpernetze geodreieck-zirkel umfang-flaeche vergroessern-parkette geld zeit-uhr laengen gewichte hohlmasse brueche-komma muster-folgen zahlenmauern zuordnungen programmieren daten-diagramme kombinatorik zufall",
     "deutsch": "gespraechsregeln erzaehlen zuhoeren szenisches-spiel vortragen anlaute handschrift schreibprozess erzaehlung-schreiben beschreiben brief kreatives-schreiben digital-schreiben rechtschreibstrategien grossschreibung doppelkonsonant-dehnung woerterbuch satzzeichen s-laute lesen-lernen vorlesen lesestrategien maerchen gedichte kinderbuch comics sachtexte fabeln-sagen medien nomen satzarten verben adjektive wortfamilien pronomen satzglieder sprachvielfalt",
-    "sachunterricht": "pflanzen-wachstum fotosynthese fruehblueher baeume tiere-winter voegel haus-nutztiere wiese insekten-bienen wald gewaesser meer-kueste nahrungskette nutzpflanzen koerper-sinne zaehne ernaehrung trinken mein-koerper erste-hilfe skelett-bewegung pubertaet wetter wasser luft schwimmen-sinken magnetismus stoffe schall muell sonnensystem feuer strom energie hebel schulweg plaene-karten fahrrad kompass bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung vielfalt demokratie medien-nutzung internet",
+    "sachunterricht": "pflanzen-wachstum fotosynthese fruehblueher baeume tiere-winter voegel haus-nutztiere wiese insekten-bienen wald gewaesser meer-kueste nahrungskette nutzpflanzen koerper-sinne zaehne ernaehrung trinken obst-gemuese mein-koerper erste-hilfe skelett-bewegung pubertaet wetter wasser luft schwimmen-sinken magnetismus stoffe schall muell sonnensystem feuer strom energie hebel schulweg plaene-karten fahrrad kompass bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung vielfalt demokratie medien-nutzung internet",
 }
 
 
@@ -47,6 +47,7 @@ def inline(t):
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?!\w)", r"<em>\1</em>", t)
     t = re.sub(r"`(.+?)`", r"<code>\1</code>", t)
     t = re.sub(r"\[(.+?)\]\((https?://[^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', t)
+    t = re.sub(r"\[(.+?)\]\((#/thema/[a-z]+/[a-z0-9-]+)\)", r'<a class="thema-link" href="\2">\1</a>', t)
     t = re.sub(r"\[\[ohne Beleg\]\]", '<span class="ohnebeleg" data-tip="Im Fachbuch nicht belegt">ohne Beleg</span>', t)
     t = re.sub(r"\[\[(" + "|".join(["lkb", "mat"] + [k for k in _werke() if k not in ("lkb", "lkbm")]) + r")\s+([^\]]+)\]\]", quelle, t)
     return t
@@ -105,9 +106,10 @@ def rezept_karte(r, themen=None):
     erste = r["quellen"][0]; wid = erste.split(":")[0]
     werke = _werke()
     chips = []
-    if r.get("herd"):
-        ohne = r["herd"].lower() in ("nein", "ohne", "ohne herd")
-        chips.append(f'<span class="rz-chip{" rz-ohne" if ohne else ""}">{HERD_SVG}{"ohne Herd" if ohne else html.escape(r["herd"])}</span>')
+    if r.get("herd") and r["herd"].lower() not in ("nein", "ohne", "ohne herd"):
+        chips.append(f'<span class="rz-chip rz-herd">{HERD_SVG}{html.escape(r["herd"])}</span>')
+    if r.get("gruppe") and themen is not None:
+        chips.insert(0, f'<span class="rz-chip">{html.escape(r["gruppe"])}</span>')
     if r.get("portionen"):
         chips.append(f'<span class="rz-chip">{PORTION_SVG}{html.escape(r["portionen"])}</span>')
     if r.get("zeit"):
@@ -124,6 +126,11 @@ def rezept_karte(r, themen=None):
 
 
 def rezept_raster(paare):
+    """Ein durchgehendes Raster (keine Zwischenüberschriften je Gruppe – sonst viele halbleere Zeilen)."""
+    return '<div class="rezept-raster">' + "".join(h for _, h in paare) + "</div>"
+
+
+def _rezept_raster_alt(paare):
     reihenfolge = []
     for g, h in paare:
         if g not in [x[0] for x in reihenfolge]:
@@ -157,7 +164,7 @@ def rezept_uebersicht():
     gruppen = [g for g in REZEPT_GRUPPEN if any(r["gruppe"] == g for r in liste_)]
     filter_ = ('<div class="rezept-filter"><button class="rz-f" data-f="ohne">ohne Herd</button>'
                + "".join(f'<button class="rz-f" data-f="g:{html.escape(g)}">{html.escape(g)}</button>' for g in gruppen) + "</div>")
-    karten = rezept_raster([(r["gruppe"], rezept_karte(r, [t for t in r["themen"] if t[1] != "kochen"])) for r in liste_])
+    karten = rezept_raster([(r["gruppe"], rezept_karte(r, [t for t in r["themen"] if t[1] != "kochen"] or [])) for r in liste_])
     return filter_ + karten, liste_
 QUELLE_RE = re.compile(r'(?:\s*[,;]|\s+und)?\s?<a class="quelle" href="#" data-buch="([^"|]+)\|([^"]+)"[^>]*>[^<]*</a>')
 TEXT_TEILE = ("<p>", "<ul>", "<ol>", '<div class="merke">', '<table class="tab">', '<figure class="bild')
@@ -402,14 +409,17 @@ def pruefe_doppelt(pfad, titel, inhalt):
     if titel.lower() == "aufgaben":
         return
     gesehen = {}
-    for art, muster in (("Zwischenüberschrift", r"^### (.+)$"), ("Punkt", r"^- (.+)$")):
-        for z in re.findall(muster, inhalt, flags=re.M):
-            k = (art, _schluessel(z))
-            if not k[1]:
-                continue
-            if k in gesehen:
-                FEHLER.append(f"{pfad.name} / {titel}: {art} doppelt – „{z.strip()[:50]}“")
-            gesehen[k] = True
+    # Listenpunkte werden je Karte (### …) verglichen, Zwischenüberschriften im ganzen Abschnitt
+    bloecke = re.split(r"^(?=### )", inhalt, flags=re.M)
+    for art, muster, teile in (("Zwischenüberschrift", r"^### (.+)$", [inhalt]), ("Punkt", r"^- (.+)$", bloecke)):
+        for bi, teil in enumerate(teile):
+            for z in re.findall(muster, teil, flags=re.M):
+                k = (art, bi, _schluessel(z))
+                if not k[2]:
+                    continue
+                if k in gesehen:
+                    FEHLER.append(f"{pfad.name} / {titel}: {art} doppelt – „{z.strip()[:50]}“")
+                gesehen[k] = True
     absaetze = [a.strip() for a in re.split(r"\n\s*\n", inhalt) if a.strip() and not a.strip().startswith(("-", "#", "|", ">"))]
     for a in {x for x in absaetze if absaetze.count(x) > 1}:
         FEHLER.append(f"{pfad.name} / {titel}: Absatz doppelt – „{a[:50]}“")
