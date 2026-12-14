@@ -1455,19 +1455,68 @@ function symbolWahl(anker) {
   if (q) { pop.style.left = Math.min(innerWidth - pop.offsetWidth - 8, q.left) + "px"; pop.style.top = (q.bottom + 6) + "px"; }
   const weg = e => { if (!pop.contains(e.target)) { pop.remove(); document.removeEventListener("pointerdown", weg, true); } };
   setTimeout(() => document.addEventListener("pointerdown", weg, true));
-  pop.onclick = e => {
-    const bt = e.target.closest("[data-sym]"); if (!bt) return;
-    pop.remove(); document.removeEventListener("pointerdown", weg, true);
-    merken();
-    const b = wahl && doc.bs.find(x => x.id === wahl);
-    if (b && B[b.typ]?.anw !== undefined) { b.sym = [...(b.sym || []), bt.dataset.sym]; geaendert(true); return; }
-    // sonst frei auf die gerade sichtbare Seite, rechts oben am Rand – von dort an einen Platz ziehen
-    const seiten = $$(".ab-seite"), sicht = seiten.find(el => { const r = el.getBoundingClientRect(); return r.bottom > innerHeight * .3; }) || seiten[0];
-    const nr = sicht ? +sicht.dataset.seite : 0, Lp = seiteL(L0Seiten()[nr]), g = freiSymW();
-    const r = sicht?.getBoundingClientRect(), yv = r ? Math.max(Lp.m, (Math.max(0, 120 - r.top)) / (r.height / Lp.H)) : Lp.m;
-    const f = { id: uid(), sym: bt.dataset.sym, ratio: 1, w: g, seite: nr, x: Lp.W - Lp.m / 2 - g / 2, y: Math.min(Lp.H - Lp.m - g, yv) };
-    doc.frei.push(f); wahl = null; wahlFrei = f.id; geaendert(true);
+  // Symbol aufs Blatt ziehen – oder antippen und danach an die gewünschte Stelle auf dem Blatt klicken
+  pop.onpointerdown = e => {
+    const bt = e.target.closest("[data-sym]"); if (!bt || e.button !== 0) return;
+    e.preventDefault();
+    const key = bt.dataset.sym, sx = e.clientX, sy = e.clientY;
+    const zu = () => { pop.remove(); document.removeEventListener("pointerdown", weg, true); };
+    const aufraeumen = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); };
+    const mv = m => { if (Math.hypot(m.clientX - sx, m.clientY - sy) < 5) return; aufraeumen(); zu(); symSetzen(key, m, true); };
+    const up = () => { aufraeumen(); zu(); symSetzen(key, e, false); };
+    document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
   };
+}
+/* Symbol setzen: gezogen (beim Loslassen) oder nach dem Antippen mit einem Klick aufs Blatt.
+   Nahe an einem Platz (Aufgabennummer, a), b) …) rastet es dort ein, sonst bleibt es frei an genau der Stelle. */
+function symSetzen(key, ev, gezogen) {
+  $(".ab-symgeist")?.remove(); $$(".ab-symplatz").forEach(d => d.remove());
+  const g = freiSymW(), RAST = 7;
+  const geist = document.createElement("div"); geist.className = "ab-symgeist"; geist.innerHTML = symIc(key); document.body.appendChild(geist);
+  document.body.classList.add("ab-sym-setzen");
+  let tipp = null;
+  if (!gezogen) { tipp = document.createElement("div"); tipp.className = "ab-symtipp"; tipp.textContent = "Klicke auf das Blatt, wo das Symbol hin soll · Esc bricht ab"; document.body.appendChild(tipp); }
+  // Plätze auf allen Seiten anzeigen
+  const plaetze = symPlaetze(), marken = plaetze.map(pl => {
+    const seite = $(`.ab-seite[data-seite="${pl.seite}"]`), Lp = seiteL(L0Seiten()[pl.seite]); if (!seite) return null;
+    const d = document.createElement("div"); d.className = "ab-symplatz";
+    Object.assign(d.style, { left: pl.x / Lp.W * 100 + "%", top: pl.y / Lp.H * 100 + "%", width: pl.g / Lp.W * 100 + "%", height: pl.g / Lp.H * 100 + "%" });
+    seite.querySelector(".ab-treffer")?.appendChild(d); return d;
+  });
+  // Stelle unter dem Zeiger in mm auf der Seite (Symbol mittig unter dem Zeiger)
+  const ort = (cx, cy) => {
+    const seite = document.elementsFromPoint(cx, cy).map(el => el.closest?.(".ab-seite")).find(Boolean); if (!seite) return null;
+    const nr = +seite.dataset.seite, Lp = seiteL(L0Seiten()[nr]), r = seite.getBoundingClientRect(), mm = r.width / Lp.W;
+    const x = (cx - r.left) / mm, y = (cy - r.top) / mm;
+    let best = null, bd = RAST;
+    for (const pl of plaetze) { if (pl.seite !== nr) continue; const dd = Math.hypot(pl.x + pl.g / 2 - x, pl.y + pl.g / 2 - y); if (dd < bd) { bd = dd; best = pl; } }
+    return { nr, mm, x: Math.max(0, Math.min(Lp.W - g, x - g / 2)), y: Math.max(0, Math.min(Lp.H - g, y - g / 2)), platz: best };
+  };
+  const folge = m => {
+    const o = ort(m.clientX, m.clientY), px = o ? g * o.mm : 28;
+    Object.assign(geist.style, { left: m.clientX - px / 2 + "px", top: m.clientY - px / 2 + "px", width: px + "px", height: px + "px" });
+    geist.classList.toggle("aussen", !o);
+    marken.forEach((d, q) => d?.classList.toggle("an", !!o && plaetze[q] === o.platz));
+  };
+  const ende = () => {
+    document.removeEventListener("pointermove", folge); document.removeEventListener("pointerup", los); document.removeEventListener("pointerdown", klick, true); document.removeEventListener("keydown", taste, true);
+    geist.remove(); marken.forEach(d => d?.remove()); tipp?.remove(); document.body.classList.remove("ab-sym-setzen");
+  };
+  const setze = (cx, cy) => {
+    const o = ort(cx, cy); if (!o) return;
+    merken();
+    if (o.platz) { symAnhaengen(o.platz, key); wahlFrei = null; wahl = o.platz.b.id; zeigeEig(); geaendert(true); return; }
+    const f = { id: uid(), sym: key, ratio: 1, w: g, seite: o.nr, x: o.x, y: o.y };
+    doc.frei.push(f); wahl = null; wahlFrei = f.id; zeigeEig(); geaendert(true);
+  };
+  const los = m => { ende(); setze(m.clientX, m.clientY); };
+  const klick = m => { m.preventDefault(); m.stopPropagation(); ende(); if (m.button === 0) setze(m.clientX, m.clientY); };
+  const taste = k => { if (k.key === "Escape") { k.preventDefault(); k.stopPropagation(); ende(); } };
+  document.addEventListener("pointermove", folge);
+  document.addEventListener("keydown", taste, true);
+  if (gezogen) document.addEventListener("pointerup", los);
+  else setTimeout(() => document.addEventListener("pointerdown", klick, true));
+  folge(ev);
 }
 function freiZiehen(ev, f, modus) {
   ev.preventDefault(); ev.stopPropagation();
