@@ -31,6 +31,19 @@ AB.bildsatz("gartengeraete", {
     { f: "handrechen", w: "Handrechen", a: "der" },
   ],
 });
+/* Symbole für ruhige Sitzpositionen (Praxis Grundschule 4/2025, „Zauberhafter Schulstart“, L2) – einzeln aus der Kopiervorlage ausgeschnitten;
+   b = Beschreibung wie auf dem Blatt */
+AB.bildsatz("sitzpositionen", {
+  name: "Ruhige Sitzpositionen", kat: "Schulstart", ordner: "bilder/praxis/sitzpositionen/", endung: ".webp", quelle: "Praxis Grundschule 4/2025, L2",
+  items: [
+    { f: "brezel", w: "Brezel", a: "die", b: "Die Kinder legen ihre Materialien weg, verschränken die Arme zu einer Brezel und schauen zur Lehrkraft." },
+    { f: "kugelfisch", w: "Kugelfisch", a: "der", b: "Die Kinder blasen ihre Backen auf und unterbrechen somit sofort das Gespräch." },
+    { f: "sattel", w: "Sattel", a: "der", b: "Die Kinder setzen sich auf ihre Hände und schauen zur Lehrkraft." },
+    { f: "liegestuhl", w: "Liegestuhl", a: "der", b: "Die Kinder verschränken die Hände hinter dem Kopf und lehnen sich auf ihrem Stuhl zurück." },
+    { f: "schluessel", w: "Schlüssel", a: "der", b: "Die Kinder sperren mit einem imaginären Schlüssel den Mund zu und sind ganz leise." },
+    { f: "eiswuerfel", w: "Eiswürfel", a: "der", b: "Die Kinder „frieren ein“ und dürfen sich nicht mehr bewegen." },
+  ],
+});
 /* Text an Leerzeichen oder Bindestrich in 2 oder 3 Zeilen teilen; je Zeilenzahl die Teilung mit der kürzesten längsten Zeile */
 const zeilenTeilen = t => {
   const st = []; for (let i = 1; i < t.length - 1; i++) if (t[i] === " " || t[i - 1] === "-") st.push(i);

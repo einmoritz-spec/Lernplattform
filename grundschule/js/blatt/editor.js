@@ -1184,7 +1184,7 @@ function bibDaten() {
         const i = reihe.indexOf(x.bereich), vor = i < 0 ? -1 : bereiche.findIndex(y => reihe.indexOf(y.name) > i || reihe.indexOf(y.name) < 0);
         vor < 0 ? bereiche.push(b) : bereiche.splice(vor, 0, b);
       }
-      b.extra = x.zeilen.map(z => z.art === "sammlung" ? sammlRec(z.id) : blattRec(z.e)).filter(Boolean).map(r => b.kl && r.kl === b.kl ? { ...r, kl: "" } : r);
+      b.extra = x.zeilen.map(z => z.art === "sammlung" ? sammlRec(z.id) : z.art === "rec" ? z.rec : blattRec(z.e)).filter(Boolean).map(r => b.kl && r.kl === b.kl ? { ...r, kl: "" } : r);
     }
     if (bereiche.length) out.push({ key: k, name: n, bereiche });
     if (k === "sache") for (const [fk, f] of tf) if (fk !== SACHE_FACH) out.push({ key: "f:" + fk, name: f.name, bereiche: thBer(fk, f) });

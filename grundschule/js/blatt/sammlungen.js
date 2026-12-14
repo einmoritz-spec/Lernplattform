@@ -80,6 +80,11 @@ AB.bibExtra = fach => {
   for (const [k, es] of kvGruppen()) { if (!k.startsWith(fach + "/")) continue;
     if (es.length >= 2) zu(es[0].ort.bereich).zeilen.push({ art: "sammlung", id: "kv:" + k }); else zu(es[0].ort.bereich).zeilen.push({ art: "blatt", e: es[0] }); }
   if (!AB.bausteinAus?.("material")) for (const e of AB.materialEintraege?.() || []) { const o = e.ort; if (!o || o.ta || o.thema || o.fach !== fach) continue; zu(o.bereich, o.neu ? o : {}).zeilen.push({ art: "blatt", e }); }
+  /* Klasse → Schulstart: die Symbole der ruhigen Sitzpositionen auch einzeln als Karten (Bild und Wort) */
+  if (fach === "material" && AB.bildsaetze?.sitzpositionen && !AB.bausteinAus?.("bildwort"))
+    zu("Schulstart").zeilen.push({ art: "rec", rec: { typ: "bildwort", name: "Symbolkarten einzeln", kl: "1", ic: "M3 4h8v8H3zM13 4h8v8h-8zM3 14h8v6H3zM13 14h8v6h-8z",
+      vor: JSON.stringify({ satz: "sitzpositionen", modus: "karten", kart: "mitwort", n: 6, items: ["brezel", "kugelfisch", "sattel", "liegestuhl", "schluessel", "eiswuerfel"], fest: true, spalten: "2", gr: 70 }),
+      such: "symbolkarten symbole ruhige sitzpositionen brezel kugelfisch sattel liegestuhl schlüssel eiswürfel ruhe signal schulstart karten einzeln" } });
   return [...ber.values()];
 };
 })();
