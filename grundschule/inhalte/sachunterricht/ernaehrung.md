@@ -87,7 +87,7 @@ Projekttage, Aktionswochen, Ferienbetreuung oder AGs eignen sich gut für Ernäh
 | Getreide aufspüren | [Getreide und Brot](#/thema/sachunterricht/getreide-brot) |
 | Hülsenfrüchte entdecken | [Nutzpflanzen](#/thema/sachunterricht/nutzpflanzen) |
 | Lebensmittel einkaufen | [Konsum, Geld und Werbung](#/thema/sachunterricht/konsum-werbung) |
-| Lebensmittel retten | Lebensmittel wertschätzen (folgt) |
+| Lebensmittel retten | [Lebensmittel wertschätzen](#/thema/sachunterricht/lebensmittel-wertschaetzen) |
 
 **Schritt für Schritt:** Rahmenbedingungen prüfen (Gruppe, Zeit, Schulküche, digitale Geräte und Filmregeln, Exkursionen und Erlaubnisse, Budget – etwa EU-Schulprogramm oder Spenden), Mission wählen und Unterthemen festlegen, den **Abschluss von Anfang an mitplanen** (Poster, Filme, Vorträge, SinnExperimente, Probierhäppchen) und die Ergebnisse feiern.
 

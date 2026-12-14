@@ -24,7 +24,7 @@ Müll wird getrennt, damit **Wertstoffe** wiederverwertet werden können (**Recy
 Wertstoffe werden **sortiert**, **zerkleinert**, **eingeschmolzen** und zu neuen Produkten verarbeitet: Aus Altpapier wird Recyclingpapier, aus Glas neues Glas. **Glas und Metall** lassen sich sehr gut recyceln, Kunststoff nur eingeschränkt. Bioabfall wird zu **Kompost** oder **Biogas**.
 
 ### Vermeiden ist am besten
-Die **5 R**: Refuse (ablehnen), Reduce (reduzieren), Reuse (wiederverwenden), Repair (reparieren), Recycle. Beispiele: Brotdose statt Alufolie, Trinkflasche und Leitungswasser statt Einwegflaschen, Stoffbeutel, Mehrweg und **Pfand**, reparieren statt wegwerfen (Reparatur-Café), Second-Hand.
+Die **5 R**: Refuse (ablehnen), Reduce (reduzieren), Reuse (wiederverwenden), Repair (reparieren), Recycle. Beispiele: Brotdose statt Alufolie, Trinkflasche und Leitungswasser statt Einwegflaschen, Stoffbeutel, Mehrweg und **Pfand**, reparieren statt wegwerfen (Reparatur-Café), Second-Hand. Auch Lebensmittel gehören nicht in den Müll: [Lebensmittel wertschätzen](#/thema/sachunterricht/lebensmittel-wertschaetzen).
 
 ### Getränke- und Lebensmittelverpackungen [[mwt 15]] [[mle 6]] [[akl 4]]
 - **Trinkflaschen** haben ein langes Leben und sind mit Leitungswasser befüllt die beste Wahl; **Mehrwegflaschen** können häufig wieder befüllt werden (Glas ist besser als Kunststoff, am besten aus der Region).

@@ -354,3 +354,13 @@ B["kochen"] = svg(ell(120, 136, 96, 10, C["grauh"]) + path("M58 84 h96 v38 q0 14
                   rect(50, 76, 112, 10, "#b8c0c8", 4, INK, 2.5) + path("M162 80 h22", "none", INK, 4) + path("M58 98 h-10 M154 98 h10", "none", INK, 4) +
                   path("M80 66 q-6 -10 0 -20 q6 -10 0 -20 M106 66 q-6 -10 0 -20 q6 -10 0 -20 M132 66 q-6 -10 0 -20 q6 -10 0 -20", "none", C["grau"], 2.5) +
                   g(rect(-3, 0, 6, 40, C["braun"], 3, INK, 2) + ell(0, -10, 10, 14, C["braunh"], INK, 2), "translate(196 74) rotate(20)"))
+
+# Lebensmittel wertschätzen: krumme Möhre, reife Banane mit Flecken und ein Herz
+B["lebensmittel-wertschaetzen"] = svg(ell(120, 138, 92, 9, C["grauh"]) +
+    path("M60 128 q-10 -30 4 -52 q10 -16 4 -36 q10 4 14 18 q8 26 -4 46 q-8 14 -2 24 q-8 4 -16 0z", "#f08a24", INK, 2.5) +
+    path("M66 92 h8 M70 106 h7 M64 118 h6", "none", INK, 1.8) +
+    path("M70 42 q-10 -14 -4 -24 M72 42 q2 -16 12 -22 M70 42 q-14 -6 -22 -2", "none", "#3f9a3a", 3) +
+    path("M104 126 q40 6 68 -26 q10 -12 12 -28 q6 2 6 10 q-2 30 -34 48 q-26 12 -52 4z", "#f6d44a", INK, 2.5) +
+    circ(134, 122, 3, "#8a5a2b") + circ(156, 112, 2.5, "#8a5a2b") + circ(170, 96, 2.2, "#8a5a2b") + circ(146, 120, 1.8, "#8a5a2b") +
+    path("M184 72 l4 -8 l6 4 l-4 8", "#7a5a2a", INK, 2) +
+    path("M150 58 q-10 -14 -22 -6 q-10 8 0 20 l22 18 l22 -18 q10 -12 0 -20 q-12 -8 -22 6z", "#e5484d", INK, 2.5))
