@@ -809,7 +809,7 @@ function bandPopup(knopf, key, render, binde, kl = "") {
   bandPop = { pop, key, neu: () => { neu(); $$(`[data-band="${key}"]`).forEach(b => b.classList.add("offen")); }, zu };
   knopf.classList.add("offen");
 }
-let sprOffen = false;
+let sprOffen = null; /* null: offen, solange eine Sprache gewählt ist */
 function bandAktion(a, el) {
   const s = doc.s;
   const setzeS = (k, v) => { merken(); s[k] = v; geaendert(true); };
@@ -838,12 +838,12 @@ function bandAktion(a, el) {
       { t: "mehr", k: "lh", l: "Gilt auch für", o: [["anw", "Aufgabenstellungen"]] },
       { t: "an", k: "lhSeiten", l: "Zusätzlich als eigene Seiten (vorne ohne, hinten mit Lesehilfe)" }], s, "s", "pl")}
       <button class="ab-link" data-a="lhKopie">Mit Lesehilfe als neues Blatt anlegen</button></div>
-      <div class="ab-spr ${sprOffen || s.sprache ? "offen" : ""}"><button class="ab-spr-kopf" data-sprauf>${IC.pfeil}<span>Sprache der Aufgabenstellungen</span><span class="ab-spr-akt">${s.sprache && AB.SP?.[s.sprache] ? AB.flagge(s.sprache) + esc(AB.SP[s.sprache].n.replace(/ \(.*\)/, "")) : "Deutsch"}</span></button>
+      <div class="ab-spr ${(sprOffen ?? !!s.sprache) ? "offen" : ""}"><button class="ab-spr-kopf" data-sprauf>${IC.pfeil}<span>Sprache der Aufgabenstellungen</span><span class="ab-spr-akt">${s.sprache && AB.SP?.[s.sprache] ? AB.flagge(s.sprache) + esc(AB.SP[s.sprache].n.replace(/ \(.*\)/, "")) : "Deutsch"}</span></button>
       <div class="ab-spr-inhalt"><div class="ab-spr-liste">${[["", "Nur Deutsch", "Ohne Übersetzung"], ...AB.SPRACHEN.map(([c2, n, e2]) => [c2, n, e2])].map(([c2, n, e2]) => `<button data-spr="${c2}" class="${(s.sprache || "") === c2 ? "an" : ""}${c2 ? "" : " ab-spr-aus"}">${c2 ? AB.flagge(c2) : ""}<span class="ab-spr-n">${esc(n)}<span class="ab-spr-e">${esc(e2)}</span></span></button>`).join("")}</div>
       ${s.sprache ? `<div class="ab-felder">${felder([{ t: "an", k: "spracheNur", l: "Nur Übersetzung (ohne Deutsch)" }], s, "s", "spa")}</div>` : ""}</div></div>`,
     pop => { bindeFelder(pop, s, false); pop.addEventListener("click", e => {
       if (e.target.closest("[data-sprauf]")) { sprOffen = !pop.querySelector(".ab-spr").classList.toggle("offen") ? false : true; return; }
-      const k = e.target.closest("[data-spr]"); if (!k) return; merken(); if (k.dataset.spr) s.sprache = k.dataset.spr; else delete s.sprache; sprOffen = true; geaendert(true); bandPop?.neu?.(); }); }, "ab-lhpop");
+      const k = e.target.closest("[data-spr]"); if (!k) return; merken(); /* zweiter Klick auf die gewählte Sprache schaltet sie wieder aus */ if (k.dataset.spr && k.dataset.spr !== s.sprache) s.sprache = k.dataset.spr; else delete s.sprache; sprOffen = true; geaendert(true); bandPop?.neu?.(); }); }, "ab-lhpop");
   if (a === "export") return bandPopup(el, a, () => `<div class="ab-exp-art">${[["blatt", "Arbeitsblatt"], ["beide", "Mit Lösungen"], ["loes", "Nur Lösungen"]].map(([v, n]) => `<button data-art="${v}" class="${expArt === v ? "an" : ""}">${n}</button>`).join("")}</div>
       <button data-ex="pdf">${IC.pdf}<span>PDF<small>zum Drucken und Verschicken</small></span></button>
       <button data-ex="word">${IC.word}<span>Word<small>zum Weiterbearbeiten</small></span></button>
