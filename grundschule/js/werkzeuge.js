@@ -415,36 +415,45 @@ function roboter(box) {
 }
 
 /* ---------- Nachbarschaftstabelle (Gemüse): Tabelle, Auswahl prüfen, als PDF quer drucken ---------- */
-const NB_ZEICHEN = { g: "✓", r: "✕" };
-function nachbarnTabelle(D, cls = "nb") {
+/* Spur von einem Feld zu den beiden Namen: Zeile links davon, Spalte darüber; die Namen in Grün bzw. Rot */
+function nbSpur(D, r, c) {
+  if (r == null || c == null || r === c) return null;
+  const v = D.m[r][c], zellen = new Set([`${r},${c}`]);
+  for (let q = 0; q < c; q++) zellen.add(`${r},${q}`);
+  for (let q = 0; q < r; q++) zellen.add(`${q},${c}`);
+  return { r, c, v, zellen, nameKl: v === "g" ? "nb-ng" : v === "r" ? "nb-nr" : "nb-nn" };
+}
+function nachbarnTabelle(D, cls = "nb", sp = null) {
   const N = D.namen, M = D.m;
-  const kopf = N.map((x, c) => `<th class="nb-k" data-c="${c}"><span>${x}</span></th>`).join("");
-  const zeilen = N.map((x, r) => `<tr data-r="${r}"><th class="nb-z" data-r="${r}">${x}</th>${N.map((_, c) => {
-    const v = M[r][c];
-    return r === c ? `<td class="nb-x" data-r="${r}" data-c="${c}"></td>` : `<td class="nb-${v === "." ? "0" : v}" data-r="${r}" data-c="${c}">${NB_ZEICHEN[v] || ""}</td>`;
+  const kopf = N.map((x, c) => `<th class="nb-k${sp && sp.c === c ? " " + sp.nameKl : ""}" data-c="${c}"><span>${x}</span></th>`).join("");
+  const zeilen = N.map((x, r) => `<tr data-r="${r}"><th class="nb-z${sp && sp.r === r ? " " + sp.nameKl : ""}" data-r="${r}">${x}</th>${N.map((_, c) => {
+    const v = M[r][c], hl = sp && sp.zellen.has(`${r},${c}`) ? (sp.r === r && sp.c === c ? " hl hl-ziel" : " hl") : "";
+    return r === c ? `<td class="nb-x" data-r="${r}" data-c="${c}"></td>` : `<td class="nb-${v === "." ? "0" : v}${hl}" data-r="${r}" data-c="${c}"></td>`;
   }).join("")}</tr>`).join("");
   return `<table class="${cls}"><thead><tr><th class="nb-e"></th>${kopf}</tr></thead><tbody>${zeilen}</tbody></table>`;
 }
-function nachbarnDruck(D) {
+function nachbarnDruck(D, sp = null) {
   const css = `@page{size:A4 landscape;margin:7mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{margin:0;font-family:Nunito,Arial,sans-serif;color:#1e2633}
 h1{font-size:14pt;margin:0 0 .5mm}.leg{font-size:8.5pt;margin:0 0 2.5mm;display:flex;gap:6mm;align-items:center;color:#444}
-.leg i{display:inline-block;width:4.2mm;height:4.2mm;vertical-align:-1mm;margin-right:1.5mm;text-align:center;font-style:normal;font-weight:800;font-size:8pt;line-height:4.2mm;color:#fff}
+.leg i{display:inline-block;width:4.2mm;height:4.2mm;vertical-align:-1mm;margin-right:1.5mm}
 table{border-collapse:collapse;width:calc(100% - 16mm);table-layout:fixed}th,td{border:.25mm solid #222;padding:0}
 th.nb-e{border:0;width:26mm}th.nb-k{height:30mm;border:0;position:relative;vertical-align:bottom}
 th.nb-k span{display:block;position:absolute;left:50%;bottom:1mm;transform-origin:0 100%;transform:rotate(-55deg) translateX(1mm);white-space:nowrap;font-size:7.6pt;font-weight:600}
 th.nb-z{text-align:left;font-size:7.4pt;line-height:4.6mm;font-weight:600;padding:0 1.2mm;white-space:nowrap;overflow:hidden;background:#fff}
-td{height:4.75mm;text-align:center;font-size:8pt;font-weight:800;color:#fff}td.nb-g{background:#6fbf2a}td.nb-r{background:#e24a1f}td.nb-x{background:#d9dde2}
+td{height:4.75mm}td.nb-g{background:#6fbf2a}td.nb-r{background:#e24a1f}td.nb-x{background:#d9dde2}
+td.hl{box-shadow:inset 0 0 0 .55mm #8a939d}td.hl.nb-0{background:#e9ecef}td.hl-ziel{box-shadow:inset 0 0 0 .7mm #4a5562}
+th.nb-ng,th.nb-nr,th.nb-nn{font-weight:800}th.nb-ng{color:#3d8c12}th.nb-nr{color:#d23c12}th.nb-nn{color:#4a5562}
 .fuss{font-size:7pt;color:#666;margin-top:2mm}`;
   return `<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Gute und schlechte Nachbarn im Gemüsebeet</title><style>${css}</style></head><body>
-<h1>Gute und schlechte Nachbarn im Gemüsebeet</h1><div class="leg"><span><i style="background:#6fbf2a">✓</i>gute Nachbarn</span><span><i style="background:#e24a1f">✕</i>schlechte Nachbarn</span><span><i style="background:#fff;border:.25mm solid #222;color:#222"></i>keine Angabe</span></div>
-${nachbarnTabelle(D, "")}<div class="fuss">Nach Lehnert / Köhler / Benkowitz (2016): Schulgärten anlegen, pflegen, nutzen, Tab. 6 (S. 42 f.), mit einer ergänzenden Nachbarschaftstabelle abgeglichen. Die Angaben gelten nicht für jeden Standort gleich.</div></body></html>`;
+<h1>Gute und schlechte Nachbarn im Gemüsebeet</h1><div class="leg"><span><i style="background:#6fbf2a"></i>gute Nachbarn</span><span><i style="background:#e24a1f"></i>schlechte Nachbarn</span><span><i style="background:#fff;border:.25mm solid #222"></i>keine Angabe</span></div>
+${nachbarnTabelle(D, "", sp)}<div class="fuss">Nach Lehnert / Köhler / Benkowitz (2016): Schulgärten anlegen, pflegen, nutzen, Tab. 6 (S. 42 f.), mit einer ergänzenden Nachbarschaftstabelle abgeglichen. Die Angaben gelten nicht für jeden Standort gleich.</div></body></html>`;
 }
 function nachbarn(box) {
   const D = window.NACHBARN; if (!D) return;
   const N = D.namen, M = D.m, wahl = new Set();
   const [d, inh] = rahmen(box, "Gute und schlechte Nachbarn", '<button class="knopf" data-druck><svg viewBox="0 0 24 24"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z"/></svg>PDF / Drucken (A4 quer)</button>');
-  inh.innerHTML = `<div class="nb-hinweis"><span class="nb-g">✓</span> gute Nachbarn <span class="nb-r">✕</span> schlechte Nachbarn · Namen anklicken, um Pflanzen zu vergleichen</div><div class="nb-wrap">${nachbarnTabelle(D)}</div><div class="nb-info"></div>`;
+  inh.innerHTML = `<div class="nb-hinweis"><span class="nb-g"></span> gute Nachbarn <span class="nb-r"></span> schlechte Nachbarn · Namen anklicken, um Pflanzen zu vergleichen</div><div class="nb-wrap">${nachbarnTabelle(D)}</div><div class="nb-info"></div>`;
   const tab = inh.querySelector("table"), info = inh.querySelector(".nb-info");
   const alle = (sel) => [...tab.querySelectorAll(sel)];
   const zeige = () => {
@@ -460,15 +469,26 @@ function nachbarn(box) {
       info.innerHTML = z.join("");
     }
   };
-  tab.addEventListener("click", e => { const h = e.target.closest("th.nb-z, th.nb-k"); if (!h) return; const i = +(h.dataset.r ?? h.dataset.c); wahl.has(i) ? wahl.delete(i) : wahl.add(i); zeige(); });
-  tab.addEventListener("mouseover", e => { const c = e.target.closest("td"); alle(".hl").forEach(x => x.classList.remove("hl")); if (!c) return;
-    alle(`[data-r="${c.dataset.r}"]`).forEach(x => x.classList.add("hl")); alle(`[data-c="${c.dataset.c}"]`).forEach(x => x.classList.add("hl")); });
-  tab.addEventListener("mouseleave", () => alle(".hl").forEach(x => x.classList.remove("hl")));
-  d.querySelector("[data-druck]").onclick = () => {
-    const f = document.createElement("iframe"); f.style.cssText = "position:fixed;width:0;height:0;border:0;right:0;bottom:0"; f.srcdoc = nachbarnDruck(D);
+  const loesche = () => { alle(".hl, .hl-ziel").forEach(x => x.classList.remove("hl", "hl-ziel")); alle(".nb-ng, .nb-nr, .nb-nn").forEach(x => x.classList.remove("nb-ng", "nb-nr", "nb-nn")); };
+  const drucke = (sp = null) => {
+    const f = document.createElement("iframe"); f.style.cssText = "position:fixed;width:0;height:0;border:0;right:0;bottom:0"; f.srcdoc = nachbarnDruck(D, sp);
     f.onload = () => { try { f.contentWindow.focus(); f.contentWindow.print(); } catch { /* Druck nicht möglich */ } setTimeout(() => f.remove(), 60000); };
     document.body.appendChild(f);
   };
+  tab.addEventListener("click", e => {
+    const td = e.target.closest("td");
+    if (td) { const sp = nbSpur(D, +td.dataset.r, +td.dataset.c); if (sp) drucke(sp); return; }
+    const h = e.target.closest("th.nb-z, th.nb-k"); if (!h) return; const i = +(h.dataset.r ?? h.dataset.c); wahl.has(i) ? wahl.delete(i) : wahl.add(i); zeige();
+  });
+  tab.addEventListener("mouseover", e => {
+    const c = e.target.closest("td"); loesche(); if (!c) return;
+    const sp = nbSpur(D, +c.dataset.r, +c.dataset.c); if (!sp) return;
+    sp.zellen.forEach(k => { const [r, q] = k.split(","); tab.querySelector(`td[data-r="${r}"][data-c="${q}"]`)?.classList.add("hl"); });
+    c.classList.add("hl-ziel");
+    tab.querySelector(`th.nb-z[data-r="${sp.r}"]`)?.classList.add(sp.nameKl); tab.querySelector(`th.nb-k[data-c="${sp.c}"]`)?.classList.add(sp.nameKl);
+  });
+  tab.addEventListener("mouseleave", loesche);
+  d.querySelector("[data-druck]").onclick = () => drucke();
 }
 
 /* ---------- Okulieren in fünf Schritten (LKB 2016, Abb. 29, S. 57) ---------- */
