@@ -84,7 +84,7 @@ AB.taPfeil = pfeilbild;
 baustein("textaufgabe", {
   name: "Textaufgabe", kat: "mathe", nummer: true, ic: "M5 4h14v16H5zM8 8h8M8 11h8M8 14h4M13 16h3",
   such: "textaufgabe textaufgaben sachaufgabe sachaufgaben duden rechnung antwort antwortsatz überschlag pfeilbild kapitänsaufgabe geld längen gewichte rauminhalte zeit abschlusstest",
-  neu: () => ({ aufgabe: "s06-1", rechnen: "auto", hoehe: 0, kaesten: 0, umkehr: true, neben: "auto", bild: true, antwort: true, nr: "" }),
+  neu: () => ({ lin: klassenLin(), aufgabe: "s06-1", rechnen: "auto", hoehe: 0, kaesten: 0, umkehr: true, neben: "auto", bild: true, antwort: true, nr: "" }),
   f: [
     { t: "katwahl", k: "aufgabe", l: "Aufgabe", o: OPT },
     { t: "lang", k: "text", l: "Aufgabentext (leer = Original)", zeilen: 4 },
@@ -97,6 +97,7 @@ baustein("textaufgabe", {
     { t: "an", k: "bild", l: "Illustration zeigen", wenn: d => { const t = DATA().find(x => x[0] === d.aufgabe); return !!(t && t[7]); } },
     { t: "an", k: "antwort", l: "Antwortzeilen" },
     { t: "zahl", k: "az", l: "Anzahl Antwortzeilen", min: 1, max: 6, std: 2, wenn: d => d.antwort !== false },
+    { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.antwort !== false || artVon(d, DATA().find(x => x[0] === d.aufgabe)) === "linien" },
   ],
   render(d, c) {
     const T = DATA().find(x => x[0] === d.aufgabe) || null, eigen = !T;
@@ -123,7 +124,7 @@ baustein("textaufgabe", {
       svg += txt(0, y + size * .38, istPfeil(art) ? "Pfeilbild:" : "Rechnung:", { fam, size: size * .9 });
       y += size * .5 + 2;
       if (art === "karo") { const k = S.rechenKaro(0, y, c.w, h); svg += k.svg; y += k.h + 3; }
-      else if (art === "linien") { const la = antwortLin(c), Lr = lineatur(la, c.w, Math.max(1, Math.round(h / AB.LINEATUR[la].raster)), { ohneHaus: true }); svg += S.g(0, y, Lr.svg); y += Lr.h + 3; }
+      else if (art === "linien") { const la = antwortLin(c, d), Lr = lineatur(la, c.w, Math.max(1, Math.round(h / AB.LINEATUR[la].raster)), { ohneHaus: true }); svg += S.g(0, y, Lr.svg); y += Lr.h + 3; }
       else {
         const pb = pfeilbild(art, c.w, pfeilOpt(d, T, art, c));
         svg += S.g(0, y + 1, pb.svg); y += pb.h + 4;
@@ -136,7 +137,7 @@ baustein("textaufgabe", {
     }
     if (d.antwort !== false) {
       // Antwortsatz auf der Lineatur des Blatts (Schreibhaus, Bänder) – zum richtigen Schreiben; bei Karo-Blättern Lineatur 4
-      const art = antwortLin(c), lw = txtBreite("Antwort:", { fam, size: size * .9 }) + 3;
+      const art = antwortLin(c, d), lw = txtBreite("Antwort:", { fam, size: size * .9 }) + 3;
       const Lz = lineatur(art, c.w - lw, Math.max(1, Math.min(6, +d.az || 2)), { ohneHaus: true });
       svg += txt(0, y + Lz.grund[0], "Antwort:", { fam, size: size * .9 });
       svg += S.g(lw, y, Lz.svg + (c.loes && T && T[6] ? AB.loesAufLinien(T[6], Lz, art, { ...c, w: c.w - lw }) : ""));
@@ -146,7 +147,11 @@ baustein("textaufgabe", {
   },
 });
 const txtLabel = size => size * 1.5;
-const antwortLin = c => AB.LINEATUR[c.lin] && !AB.LINEATUR[c.lin].karo ? c.lin : "4";
+/* Lineatur der Schreibzeilen: Standard nach der Klassenstufe der Aufgaben (Duden „Textaufgaben 4. Klasse“ → Lineatur 4),
+   „Blatt“ übernimmt die Lineatur des Blatts (bei Karo-Blättern Lineatur 4) */
+const TA_KLASSE = 4;
+const klassenLin = () => AB.KLASSE_BLATT?.[TA_KLASSE]?.lin || "4";
+const antwortLin = (c, d = {}) => d.lin === undefined ? klassenLin() : d.lin && AB.LINEATUR[d.lin] ? d.lin : AB.LINEATUR[c.lin] && !AB.LINEATUR[c.lin].karo ? c.lin : klassenLin();
 function pfeilOpt(d, T, art, c) {
   const sp = T ? SPEZ(T[0]) : {}, passt = sp.art === art;
   const n = d.kaesten > 0 ? d.kaesten : passt ? sp.n : art === "strahl" ? 3 : 4;
@@ -173,7 +178,7 @@ AB.B.textaufgabe.word = async (d, c, W) => {
     out.push(W.p(istPfeil(art) ? "Pfeilbild:" : "Rechnung:", { vor: 3, size: c.size * .9 }));
     const karo = async hh => { const k = AB.S.rechenKaro(0, 0, w, hh); return W.bild(k.svg, w, k.h); };
     if (art === "karo") out.push(await karo(h));
-    else if (art === "linien") { const la = antwortLin(c), Lr = lineatur(la, w, Math.max(1, Math.round(h / AB.LINEATUR[la].raster)), { ohneHaus: true, ohneErweiterung: true }); out.push(await W.bild(Lr.svg, w, Lr.h)); }
+    else if (art === "linien") { const la = antwortLin(c, d), Lr = lineatur(la, w, Math.max(1, Math.round(h / AB.LINEATUR[la].raster)), { ohneHaus: true, ohneErweiterung: true }); out.push(await W.bild(Lr.svg, w, Lr.h)); }
     else {
       const pb = pfeilbild(art, w, pfeilOpt(d, T, art, c));
       out.push(await W.bild(pb.svg, w, pb.h));
@@ -181,7 +186,7 @@ AB.B.textaufgabe.word = async (d, c, W) => {
     }
   }
   if (d.antwort !== false) {
-    const art = antwortLin(c), Lz = lineatur(art, c.w, Math.max(1, Math.min(6, +d.az || 2)), { ohneHaus: true, ohneErweiterung: true });
+    const art = antwortLin(c, d), Lz = lineatur(art, c.w, Math.max(1, Math.min(6, +d.az || 2)), { ohneHaus: true, ohneErweiterung: true });
     out.push(W.p("Antwort:", { vor: 3, size: c.size * .9 }));
     out.push(await W.bild(Lz.svg + (c.loes && T && T[6] ? AB.loesAufLinien(T[6], Lz, art, c) : ""), c.w, Lz.h));
   }
