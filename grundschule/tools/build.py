@@ -264,7 +264,16 @@ def md(text):
             elif v: daten.append((k, v))
         img = kl = ""
         for i, b_ in enumerate([x.strip() for x in bild.split(",") if x.strip()]):
-            bilder.append({"titel": name, "src": "bilder/" + b_})
+            stamm = b_.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+            if stamm.endswith("-blatt"):
+                bt = name + " – Blätter und Früchte"
+            elif i and stamm.replace("-", "") not in name.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss").replace(" ", ""):
+                bt = stamm.replace("-", " ").capitalize()
+            elif len(bild.split(",")) > 1 and stamm.replace("-", "") != name.lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss").replace(" ", ""):
+                bt = stamm.replace("-", " ").capitalize()
+            else:
+                bt = name
+            bilder.append({"titel": bt, "src": "bilder/" + b_})
             img += f'<img class="steck-bild" src="bilder/{html.escape(b_)}" alt="{html.escape(name)}" loading="lazy">'
             if i == 0:
                 kl = f'<img class="steck-klein" src="bilder/{html.escape(b_)}" alt="{html.escape(name)}" loading="lazy">'
