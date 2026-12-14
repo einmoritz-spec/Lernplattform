@@ -612,10 +612,10 @@ function lineatur(art, w, z, o = {}) {
     const yo = y0 + luft, ym = yo + ob, yg = ym + mi, yu = yg + un;
     if (band) svg += `<rect x="0" y="${r2(ym)}" width="${r2(w)}" height="${mi}" fill="#fdf1c7"/>`;
     if (haus) svg += schreibhaus(hw, yo, ym, yg, yu);
+    // Lineatur 3 ohne Schreibhaus: ein sauber geschlossenes Rechteck um das Mittelband (eine Linie, gleiche Stärke, saubere Ecken)
+    if (l.zwei && !haus) { const d = .35; svg += `<rect x="${r2(d / 2)}" y="${r2(ym)}" width="${r2(w - d)}" height="${r2(mi)}" fill="none" stroke="#2f3a46" stroke-width="${d}" stroke-linejoin="miter"/>`; }
     // Linien über die volle Breite – beim Schreibhaus bilden sie dessen Stockwerke
-    svg += (l.zwei && !haus ? "" : S.linie(0, yo, w, yo, { farbe: "#aeb8c2", d: .2 })) + S.linie(0, ym, w, ym, { farbe: l.zwei ? "#2f3a46" : "#8c97a3", d: l.zwei ? .3 : .22 }) + S.linie(0, yg, w, yg, { farbe: "#2f3a46", d: .4 }) + (l.zwei && !haus ? "" : S.linie(0, yu, w, yu, { farbe: "#aeb8c2", d: .2 }));
-    // Lineatur 3: die beiden Linien links und rechts geschlossen – ein langes Rechteck um das Mittelband
-    if (l.zwei && !haus) svg += S.linie(.2, ym, .2, yg, { farbe: "#2f3a46", d: .3 }) + S.linie(w - .2, ym, w - .2, yg, { farbe: "#2f3a46", d: .3 });
+    else svg += (l.zwei && !haus ? "" : S.linie(0, yo, w, yo, { farbe: "#aeb8c2", d: .2 })) + S.linie(0, ym, w, ym, { farbe: l.zwei ? "#2f3a46" : "#8c97a3", d: l.zwei ? .3 : .22 }) + S.linie(0, yg, w, yg, { farbe: "#2f3a46", d: .4 }) + (l.zwei && !haus ? "" : S.linie(0, yu, w, yu, { farbe: "#aeb8c2", d: .2 }));
     if (haus) svg += `<path d="M${r2(.5 - .5)} ${r2(ym)}L${r2(hw / 2)} ${r2(yo)}L${r2(hw)} ${r2(ym)}" fill="none" stroke="#8f3a2f" stroke-width=".3" stroke-linejoin="round"/>`;
     grund.push(yg);
   }
