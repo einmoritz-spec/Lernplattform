@@ -624,7 +624,8 @@ baustein("vergroessern", {
     if (!teile.length) return { h: 12, svg: txt(0, 7, "Zeichne rechts eine geschlossene Figur.", { fam: c.fam, size: c.size * .8, farbe: G }), br: [] };
     // „Immer zwei nebeneinander“: passen zwei Aufgaben nicht auf eine Breite, werden die Kästchen kleiner (in 0,5-mm-Schritten, mindestens 2,5 mm)
     const anord = d.anordnung || "auto";
-    if (anord === "paar") for (let i = 0; i + 1 < teile.length; i += 2) { const bed = teile[i].cols + 1 + teile[i + 1].cols; cs = Math.min(cs, Math.max(2.5, Math.floor(c.w / bed * 2) / 2)); }
+    // Für eine Trennlinie genau in der Mitte braucht jede Hälfte Platz für die breitere der beiden Aufgaben
+    if (anord === "paar") for (let i = 0; i + 1 < teile.length; i += 2) { const bed = 2 * Math.max(teile[i].cols, teile[i + 1].cols) + 1; cs = Math.min(cs, Math.max(2.5, Math.floor(c.w / bed * 2) / 2)); }
     // Karopapier über die ganze Blattbreite; passen mehrere Aufgaben nebeneinander, teilen sie sich ein Karofeld
     // (durch eine kräftigere Linie getrennt). Teilaufgaben a), b) … stehen oben links im jeweiligen Bereich.
     const maxCols = Math.floor((c.w + .01) / cs), mitBu = d.teile && teile.length > 1, mitTeil = mitBu || (AB.teilSymAn(d) && teile.length > 1), art = d.teileArt || "teil";
@@ -634,6 +635,10 @@ baustein("vergroessern", {
       const voll = !streifen.length || belegt + 1 + t.cols > maxCols || anord === "einzeln" || (anord === "paar" && streifen[streifen.length - 1].length >= 2);
       if (voll) { streifen.push([]); belegt = 0; } else belegt += 1; streifen[streifen.length - 1].push(i); t.x0 = belegt; belegt += t.cols;
     });
+    // Zwei Aufgaben in einem Karofeld: wenn beide in eine Hälfte passen, steht die Trennlinie genau in der Mitte
+    const halb = Math.floor(maxCols / 2);
+    streifen.forEach(r => { const x2 = Math.ceil(maxCols / 2); if (r.length === 2 && teile[r[0]].cols <= halb && teile[r[1]].cols <= maxCols - x2) {
+      const b2 = teile[r[1]]; b2.x0 = x2; b2.trenn = maxCols / 2; b2.cols = maxCols - x2; teile[r[0]].cols = halb; } });
     const zeichne = (t, rows) => {
       const { pts, mx } = t, xR = t.x0 + 1 + mx * sL + 3;
       const pt = (p, s, x0) => [(x0 + p[0] * s) * cs, (rows - 1 - p[1] * s) * cs];
@@ -650,12 +655,13 @@ baustein("vergroessern", {
       let b = S.karo(0, 0, maxCols * cs, H, cs, { farbe: "#b9c9de", d: .18 });
       r.forEach((i, k) => {
         const t = teile[i];
-        if (k > 0) b += S.linie(t.x0 * cs - cs / 2, 0, t.x0 * cs - cs / 2, H, { farbe: "#7f93ab", d: .35 });
+        if (k > 0) { const lx = (t.trenn ?? t.x0 - .5) * cs; b += S.linie(lx, 0, lx, H, { farbe: "#7f93ab", d: .35 }); }
         b += zeichne(t, rows);
         const ti = art === "reihe" ? ri : nr;
         if (art !== "reihe" || k === 0) {
           const bw = mitBu ? AB.txtBreite(AB.teilName(ti), { fam: "Andika", size: 11, b: true }) + .8 : 0, sx = t.x0 * cs + 1 + bw, sy = cs * .8 - 4.1;
-          if (mitBu) b += txt(t.x0 * cs + 1, cs * .8, AB.teilName(ti), { fam: "Andika", size: 11, b: true, ohneTx: true });
+          // Buchstabe auf weißem Grund, damit er sich vom Karo abhebt
+          if (mitBu) b += S.rect(t.x0 * cs + .5, .3, bw + 1, Math.max(cs * .8 + 1, 4.6), { fill: "#fff", farbe: "none" }) + txt(t.x0 * cs + 1, Math.max(cs * .8, 3.9), AB.teilName(ti), { fam: "Andika", size: 11, b: true, ohneTx: true });
           if (d.teilSym?.[ti]) b += AB.symbol(d.teilSym[ti], sx, sy, 4.4);
           svg += `<desc data-tslot="${ti}" data-x="${(sx).toFixed(2)}" data-y="${(y + sy).toFixed(2)}"></desc>`;
         }
