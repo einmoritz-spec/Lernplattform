@@ -602,6 +602,7 @@ function baueBand() {
     ${kn("klasse", IC.klasse, s.klasse ? `Klasse</span><span class="ab-k-n">${s.klasse}` : "Klasse", "Klassenstufe")}
     ${kn("blatt", IC.blatt, "Blatt", "Format, Kopf, Rand, Seitenzahlen, Lochrand")}
     ${kn("lesehilfe", IC.lesehilfe, "Lesehilfe", "Silbenbögen, Silben farbig, Vokale", lhAktiv(s))}
+    ${kn("sprache", AB.flagge(s.sprache || "de"), s.sprache && AB.SP?.[s.sprache] ? esc(AB.SP[s.sprache].n.replace(/ \(.*\)/, "")) : "Sprache", "Aufgabenstellungen in einer anderen Sprache", !!s.sprache)}
     <span class="ab-trenn"></span>
     ${fassungHtml()}
     <button class="ab-schalt2 ${zeigeLoes ? "an" : ""}" data-band="loes" data-tip="Lösungen auf dem Blatt zeigen"><i></i><span class="ab-k-l">Lösungen</span></button>`;
@@ -802,6 +803,9 @@ function bandAktion(a, el) {
     const f = e.target.closest("[data-format]"); if (f) { if ((s.format || "hoch") !== f.dataset.format) setzeS("format", f.dataset.format); return; }
     const z = e.target.closest("[data-sz] button"); if (z) { merken(); const v = z.dataset.v; s.seitenzahl = !!v; if (v) s.szPos = v; geaendert(true); }
   }; }, "ab-blattpop");
+  if (a === "sprache") return bandPopup(el, a, () => `<div class="ab-spr-liste">${[["", "Nur Deutsch", "Ohne Übersetzung"], ...AB.SPRACHEN.map(([c2, n, e2]) => [c2, n, e2])].map(([c2, n, e2]) => `<button data-spr="${c2}" class="${(s.sprache || "") === c2 ? "an" : ""}${c2 ? "" : " ab-spr-aus"}">${AB.flagge(c2 || "de")}<span class="ab-spr-n">${esc(n)}<span class="ab-spr-e">${esc(e2)}</span></span></button>`).join("")}</div>
+      ${s.sprache ? `<div class="ab-felder">${felder([{ t: "wahl", k: "spracheArt", l: "Anzeige", o: [["zusatz", "Deutsch und Übersetzung"], ["nur", "Nur Übersetzung"]], std: "zusatz" }], s, "s", "spa")}</div>` : ""}`,
+    pop => { bindeFelder(pop, s, false); pop.addEventListener("click", e => { const k = e.target.closest("[data-spr]"); if (!k) return; merken(); if (k.dataset.spr) s.sprache = k.dataset.spr; else delete s.sprache; geaendert(true); bandPop?.neu?.(); }); }, "ab-sprpop");
   if (a === "lesehilfe") return bandPopup(el, a, () => `<div class="ab-lh-vorschau">${lhVorschau()}</div><div class="ab-felder">${felder([
       { t: "mehr", k: "lh", l: "Silben", o: [["boegen", "Silbenbögen"], ["farbe", "Silben farbig"], ["trenn", "Silbenpunkte"]] },
       ...(s.lh?.boegen || s.lh?.farbe || s.lh?.trenn ? [{ t: "wahl", k: "lhAb", l: "Erst ab Wörtern mit", o: [["1", "1 Silbe"], ["2", "2 Silben"], ["3", "3 Silben"]], std: "2" }] : []),
