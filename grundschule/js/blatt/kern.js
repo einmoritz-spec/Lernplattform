@@ -737,7 +737,8 @@ const TEIL_W = 6.5, teilName = i => { let s = "", n = i; do { s = String.fromCha
 function raster(n, w, zelleW, abstand = 6) {
   const LW = TX && TX.b?.teile && n > 1 ? TEIL_W : 0;
   if (LW) {
-    const r = raster0(n, w, zelleW + LW, abstand);
+    // gleiche Spaltenzahl wie ohne Buchstaben, solange der Inhalt daneben noch fast so breit bleibt
+    const r1 = raster0(n, w, zelleW, abstand), r = r1.zw - LW >= zelleW * .85 ? r1 : raster0(n, w, zelleW + LW, abstand);
     if (TX.rst) TX.rst.lw = LW;
     return { ...r, lw: LW, zw: r.zw - LW, pos: i => { const p = r.pos(i); return { ...p, x: p.x + LW }; } };
   }
@@ -754,14 +755,40 @@ function raster0(n, w, zelleW, abstand = 6) {
 }
 /* unsichtbare Trefferflächen je Element (Pyramide, Haus, Quadrat …) für Rechtsklick → entfernen */
 function elementFlaechen(r) {
-  const R = TX?.rst; if (!R || !r || !(r.h > 0) || R.n < 2) return r;
+  const R = TX?.rst; if (!R || !r || !(r.h > 0) || R.n < 2) return r?.teilLw ? teilBeschriften(r) : r;
   const hz = r.br && r.br[0] > 0 ? r.br[0] : null, zeile = R.zeilen > 1 ? (hz != null ? hz + R.abstand : (r.h + R.abstand) / R.zeilen) : null;
   const ih = R.zeilen > 1 ? zeile - R.abstand : (hz != null ? Math.min(hz, r.h) : r.h);
   let sv = "";
   for (let i = 0; i < R.n; i++) { const x0 = (i % R.sp) * (R.zw + (R.ax ?? R.abstand)), z = Math.floor(i / R.sp);
-    if (R.lw) sv += txt(x0, z * (zeile || 0) + 4.2, teilName(i), { fam: "Andika", size: 11, b: true, ohneTx: true });
     sv += `<rect data-item="${i}" x="${r2(x0)}" y="${r2(z * (zeile || 0))}" width="${r2(R.zw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0"/>`; }
-  return { ...r, svg: sv + r.svg };
+  return teilBeschriften({ ...r, svg: sv + r.svg, teilLw: R.lw || r.teilLw });
+}
+/* a), b), c) setzen: je Teil (data-item-Fläche) links in den freien Streifen, auf Höhe der ersten Textzeile des Teils
+   und in deren Schriftgröße – so passt die Beschriftung zum Inhalt (Rechenausdruck, Zahl im Haus …) */
+let teilSvg = null;
+function teilBeschriften(r) {
+  const lw = r.teilLw; if (!lw || !r.svg || typeof document === "undefined") return r;
+  if (!teilSvg) { teilSvg = document.createElementNS("http://www.w3.org/2000/svg", "svg"); teilSvg.setAttribute("width", "10"); teilSvg.setAttribute("height", "10"); teilSvg.style.cssText = "position:absolute;left:-9999px;top:0;overflow:visible"; document.body.appendChild(teilSvg); }
+  teilSvg.innerHTML = r.svg;
+  const o = teilSvg.getBoundingClientRect(), flaechen = new Map(), box = el => { const q = el.getBoundingClientRect(); return { x: q.left - o.left, y: q.top - o.top, w: q.width, h: q.height }; };
+  for (const el of teilSvg.querySelectorAll("rect[data-item]")) flaechen.set(el.getAttribute("data-item"), box(el));
+  const texte = [...teilSvg.querySelectorAll("text")].map(el => ({ ...box(el), fs: parseFloat(el.getAttribute("font-size")) || 0 })).filter(t => t.w > .3);
+  const formen = [...teilSvg.querySelectorAll("text,line,path,rect:not([data-item]),circle,ellipse,polygon,polyline,image")].map(box).filter(b => b.w > .2 || b.h > .2);
+  teilSvg.innerHTML = "";
+  let sv = "", stoert = false;
+  for (const [k, f] of flaechen) {
+    const i = +k; if (!(i >= 0)) continue;
+    const imTeil = b => b.x + b.w / 2 >= f.x && b.x + b.w / 2 <= f.x + f.w && b.y + b.h / 2 >= f.y && b.y + b.h / 2 <= f.y + f.h;
+    const drin = texte.filter(imTeil).sort((a, b) => a.y - b.y || a.x - b.x)[0];
+    const fs = drin ? Math.min(14, Math.max(9.5, drin.fs / PT * .95)) : 11, tw = txtBreite(teilName(i), { fam: "Andika", size: fs, b: true });
+    const inhaltLinks = Math.min(...formen.filter(imTeil).map(b => b.x), f.x + f.w);
+    const x = Math.max(f.x, inhaltLinks - tw - 1.6), base = drin ? drin.y + drin.h * .78 : f.y + 4.2;
+    // passt die Beschriftung nicht sauber daneben, lieber gar keine (das Design darf nicht leiden)
+    const lb = { x: x - .2, y: base - fs * PT * .78, w: tw + .4, h: fs * PT * .95 };
+    if (formen.some(b => b.x < lb.x + lb.w && b.x + b.w > lb.x && b.y < lb.y + lb.h && b.y + b.h > lb.y && !(b.w > f.w * .9 && b.h > f.h * .9))) { stoert = true; break; }
+    sv += txt(x, base, teilName(i), { fam: "Andika", size: fs, b: true, ohneTx: true });
+  }
+  return stoert ? { ...r, svg: r.svg + `<desc data-teile-nein="1"></desc>` } : { ...r, svg: r.svg + sv };
 }
 /* Selbst eintragen: eigene Zahlen setzen, der Rest wird aus den Regeln ergänzt (Regel = Funktion, die aus bekannten Werten neue ableitet) */
 function propagiere(regeln, eig) {
@@ -793,6 +820,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { teilName, TEIL_W, teileSelbst: () => { if (TX?.rst) TX.rst.lw = 0; }, teilLabel: (i, x, y) => txt(x, y + 4.2, teilName(i), { fam: "Andika", size: 11, b: true, ohneTx: true }), binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
+return { teilName, TEIL_W, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, rechne, zahl, zeilenVon };
 })();
