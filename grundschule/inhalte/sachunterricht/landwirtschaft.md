@@ -4,7 +4,7 @@ bereich: natur
 klassen: 3, 4
 kurz: Getreide und andere Nutzpflanzen, Grünland und Ackerkräuter, Tiere auf dem Bauernhof, Landtechnik, Ökolandbau und Landwirtschaft in Zahlen.
 lehrplan: lsa-s12-tiere, lsa-s34-konsum, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-ne
-bild: sachunterricht/landwirtschaft/traktor.webp
+bild: sachunterricht/landwirtschaft/maehdrescher.webp
 buch: laf 6–49, 76–94
 schlagworte: Landwirtschaft, Bauernhof, Getreide, Weizen, Gerste, Roggen, Hafer, Mais, Dinkel, Zuckerrübe, Raps, Sonnenblume, Grünland, Ackerkräuter, Beikraut, Feldtiere, Nutztiere, Rind, Schwein, Huhn, Honigbiene, Schaf, Ziege, Rassen, Haltungsform, Eiercode, Tierwohl, Mähdrescher, Traktor, Ökolandbau, Bio-Siegel, Wein, Hopfen, Wintergetreide
 ---

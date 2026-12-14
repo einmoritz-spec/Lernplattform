@@ -226,8 +226,8 @@ Zusätzlich je ein eigener Baustein, nur wenn er beim Bauen überzeugt (sonst we
 
 ## Aufgabe 11: Abschluss
 
-- [ ] Liste aller `[[ohne Beleg]]`-Stellen in den bearbeiteten Themen (Thema, Satz) und aller Unsicherheiten (Widersprüche zwischen Heften, alte Seitenangaben im Arbeitsheft Haustiere, unklare Bildzuordnungen) als `grundschule/plan/BMLEH_OFFEN.md` und als Nachricht an Moritz.
-- [ ] Vollständigkeitsabgleich: Für jedes Kürzel jede Seite des Inhaltsverzeichnisses einem Thema/Steckbrief/Material zuordnen (Tabelle in `BMLEH_OFFEN.md`, Spalte „eingebaut in“); was bewusst weggelassen wurde (Vorwort, Impressum, Ausflugs-Adressen), mit Grund nennen.
-- [ ] `tools/test/pruef_alle.py` und `python3 tools/build.py` ohne Fehler; Startseite Sachunterricht zeigt die neuen Themen (meer-kueste, landwirtschaft, lebensmittel-wertschaetzen, haustiere).
-- [ ] `FACHBUCH_VORGEHEN.md` um „Broschüren (frei verteilbar) liegen als PDF im Repo, Steckbrief-Block“ ergänzen.
-- [ ] Commit + Push `BMLEH: Abschluss, offene Punkte`.
+- [x] Liste aller `[[ohne Beleg]]`-Stellen in den bearbeiteten Themen (Thema, Satz) und aller Unsicherheiten (Widersprüche zwischen Heften, alte Seitenangaben im Arbeitsheft Haustiere, unklare Bildzuordnungen) als `grundschule/plan/BMLEH_OFFEN.md` und als Nachricht an Moritz.
+- [x] Vollständigkeitsabgleich: Für jedes Kürzel jede Seite des Inhaltsverzeichnisses einem Thema/Steckbrief/Material zuordnen (Tabelle in `BMLEH_OFFEN.md`, Spalte „eingebaut in“); was bewusst weggelassen wurde (Vorwort, Impressum, Ausflugs-Adressen), mit Grund nennen.
+- [x] `tools/test/pruef_alle.py` und `python3 tools/build.py` ohne Fehler; Startseite Sachunterricht zeigt die neuen Themen (meer-kueste, landwirtschaft, lebensmittel-wertschaetzen, haustiere).
+- [x] `FACHBUCH_VORGEHEN.md` um „Broschüren (frei verteilbar) liegen als PDF im Repo, Steckbrief-Block“ ergänzen.
+- [x] Commit + Push `BMLEH: Abschluss, offene Punkte`.

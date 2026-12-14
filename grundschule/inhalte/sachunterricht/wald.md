@@ -5,31 +5,61 @@ klassen: 3, 4
 kurz: Stockwerke des Waldes, Tiere und Pflanzen, Bedeutung und Gefährdung des Waldes.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-5, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2
 bild: sachunterricht/wald.svg
-buch: wf 6–11, 44–51, 52–75, 76–89 | wb 6, 10, 14, 16, 33, 66 | tiw 4–29 | mat wkk:1, wdo:1, whb:1, wbp:7, tiw:1
+buch: wf 6–11, 44–51, 52–75, 76–89 | wb 6, 10, 13–19, 24–33, 36–45, 52–59, 66, 68–73, 84–89 | wfe 6–53 | tiw 4–29 | mat wkk:1, wdo:1, whb:1, wbp:7, tiw:1
 schlagworte: Wald, Stockwerke, Kronenschicht, Strauchschicht, Krautschicht, Moosschicht, Wurzelschicht, Fuchs, Reh, Wildschwein, Specht, Pilze, Totholz, Waldsterben, Borkenkäfer, Nationalpark, Aufforstung, Klimawandel
 ---
 ## Sachinfo
-Der Wald ist ein **Ökosystem** mit vielen Lebewesen. Er ist in **Stockwerke** gegliedert:
+Der Wald ist ein **Ökosystem** mit vielen Lebewesen. Er ist in **Stockwerke** gegliedert (Poster [[mat wbp:7]]):
 1. **Kronenschicht** (das „Dach“ aus Zweigen und Ästen; Stämme als Revier von Eichhörnchen, Baummarder, Uhu, Specht) [[wf 8–9]]
 2. **Strauchschicht** (Holunder, Haselnuss, Himbeere; Reh, Wildschwein, Zaunkönig, Maus) [[wf 8–9]]
 3. **Krautschicht** (Gräser, Farne, Kräuter; Biene, Hummel, Schmetterling) [[wf 8–9]]
 4. **Moosschicht** („Erdgeschoss“: Moose, Pilze, Blumen; Ameisen, Spinnen, Käfer, Eidechsen, Igel, Kröten) [[wf 8–9]]
 5. **Wurzelschicht** („Keller“: Wurzeln aller Pflanzen, Regenwürmer, Tausendfüßler, Dachsbau; Winterschlaf von Insekten, Fröschen, Kröten) [[wf 8–9]]
 
-### Wald als Ökosystem
+### Wald als Ökosystem [[wb 10]] [[tiw 4–5, 8]]
 **Mischwälder** mit Laub- und Nadelbäumen sind artenreicher als **Monokulturen**. Wälder produzieren **Sauerstoff**, speichern **Wasser** und **Kohlenstoff** (sie binden Kohlenstoffdioxid), filtern die **Luft**, schützen den **Boden**, liefern **Holz** und dienen der **Erholung**.
+- Knapp ein Drittel Deutschlands ist bewaldet (rund 11,4 Millionen Hektar), mit über 574.000 km Waldwegen.
+- Unter dem Kronendach entsteht ein eigenes **Waldinnenklima**: kühler, feuchter, windstiller. Eine große Eiche verdunstet an einem Sommertag etwa 200 Liter Wasser.
+- In unseren Wäldern leben rund 140 Wirbeltierarten und unzählige Kleinlebewesen, die Laub und Nadeln zersetzen.
 
-### Tiere des Waldes
-Reh, Hirsch, Wildschwein, Fuchs, Dachs, Eichhörnchen, Specht, Eichelhäher, Waldkauz und andere Eulen, Ameisen, Borkenkäfer, Regenwurm. **Totholz** ist wichtig: Es bietet Nahrung und Wohnraum für Käfer, Pilze, Spechte.
+### Tiere des Waldes [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]
+Reh, Hirsch, Wildschwein, Fuchs, Dachs, Eichhörnchen, Specht, Eichelhäher, Waldkauz und andere Eulen, Ameisen, Borkenkäfer, Regenwurm. **Totholz** ist wichtig: Es bietet Nahrung und Wohnraum für Käfer, Pilze, Spechte. Im Durchschnitt liegen und stehen rund 21 m³ Totholz auf jedem Hektar Wald (Bundeswaldinventur 2012).
+
+Wissenswertes zu den Tieren auf den Waldbaum-Postern:
+- **Schwarzspecht:** größter Specht (bis 57 cm). Nur er zimmert große Höhlen, die später Hohltauben, Eulen und Fledermäuse nutzen. Gegen die Schläge schützen ihn ein besonderer Schädelbau und Muskeln wie Stoßdämpfer.
+- **Wildkatze:** eine eigene Art, keine verwilderte Hauskatze; erkennbar am buschigen Schwanz mit dunklen Ringen und stumpfem Ende. Fast ausgerottet, heute wieder etwa 5.000 bis 7.000 Tiere; größte Gefahr ist der Straßenverkehr.
+- **Eichelhäher:** trägt bis zu zehn Eicheln im Kehlsack und versteckt sie als Vorrat; sein rätschender Ruf warnt alle Waldtiere („Wächter des Waldes“).
+- **Hirschkäfer:** größter Käfer Mitteleuropas; seine Larven leben bis zu acht Jahre in morschem Holz, der Käfer nur wenige Wochen. Seit 1935 geschützt.
+- **Eichhörnchen:** hält keinen Winterschlaf, hat bis zu acht Kobel und springt bis zu fünf Meter weit; vergessene Vorräte keimen zu neuen Bäumen.
+- **Borkenkäfer (Buchdrucker):** nur 4–6 mm groß. Seine Gänge unterbrechen die Saftleitung unter der Rinde; ein Weibchen kann in einem Sommer über 100.000 Nachkommen haben. Befallene Fichten müssen schnell aus dem Wald.
+- **Waldameise:** bis zu zwei Millionen Tiere in einem Hügel; ein Volk frisst täglich bis zu 100.000 Insekten („Gesundheitspolizei“) und „melkt“ Blattläuse für Honigtau.
+- **Uhu:** eine der größten Eulen; dreht den Kopf um 270 Grad, fliegt lautlos und würgt Unverdauliches als Gewölle aus.
+- **Reh:** wählerischer Feinschmecker, frisst gern die Knospen junger Laubbäume und Tannen und kann so den Waldaufbau verändern.
+- **Dachs:** größter heimischer Marder, gräbt Baue mit Kesseln bis fünf Meter tief, die über Generationen bewohnt werden; frisst vor allem Regenwürmer.
 
 ### Kreislauf im Wald
 Laub fällt, **Bodenlebewesen** (Würmer, Asseln, Pilze) zersetzen es, die Nährstoffe gelangen zurück zu den Bäumen. Pilze leben in Partnerschaft mit Bäumen: Das Pilzgeflecht (Myzel) im Boden versorgt die Bäume mit Wasser und Nährstoffen, die Bäume geben dem Pilz Kohlenhydrate [[wf 49]]. Der Fachbegriff **Mykorrhiza** steht nicht in den Broschüren [[ohne Beleg]].
 
+### Forstwirtschaft und Nachhaltigkeit [[wb 6, 14–15, 24–25, 36–37, 40–41, 52–53, 58–59, 66, 88–89]]
+Wälder wurden vom Mittelalter bis ins 18. Jahrhundert stark übernutzt: Holz war Bau-, Werk- und Brennstoff für Haushalte, Glashütten, Salinen und Bergwerke, und Vieh fraß die jungen Bäume. 1713 beschrieb der sächsische Oberberghauptmann **Hans Carl von Carlowitz** als Erster eine nachhaltige Waldbewirtschaftung: **nicht mehr Holz schlagen, als nachwächst**. Frühe Spuren dieser Idee finden sich schon in der kursächsischen Forstordnung von 1560.
+- Bis ein Baum Balken und Bretter liefert, dauert es rund 100 Jahre – Försterinnen und Förster planen für Enkel und Urenkel.
+- Das **Bundeswaldgesetz** (1975) schützt den Wald vor Rodung; kahle Flächen müssen wieder aufgeforstet werden.
+- **Försterinnen und Förster** betreuen ein Revier: Sie „zeichnen aus“, welche Bäume gefällt werden, sorgen für junge, stabile Wälder, achten auf Naturschutz, pflegen Wege, organisieren die Holzernte und führen Gruppen durch den Wald.
+- Die **Bundeswaldinventur** misst alle zehn Jahre an Zehntausenden Stichprobenpunkten, wie es dem Wald geht; 2012 wurden rund 420.000 Bäume vermessen.
+- Rund 1,1 Millionen Menschen arbeiten in Forst- und Holzwirtschaft (Cluster Forst und Holz). [[tiw 16]]
+- Das Begleitheft betont, dass der deutsche Wald ein seit Jahrhunderten genutzter **Kulturwald** und keine Plantage sei: viele heimische Baumarten, meist Naturverjüngung ohne Kahlschlag, Produktionszeiten über 100 Jahre, keine flächige Düngung. Das ist die Sicht der Forstwirtschaft; Naturschutzverbände bewerten manche Waldbewirtschaftung kritischer. [[ohne Beleg]]
+
+### Wem gehört der Wald? [[tiw 29]] [[wb 28–29, 55]]
+Rund 48 % des Waldes gehören Privatleuten, 29 % den Ländern, 19 % Städten und Gemeinden, knapp 4 % dem Bund. Trotzdem darf jeder den Wald zur Erholung betreten (§ 14 Bundeswaldgesetz). Mitnehmen darf man aber nur wenig: einen Handstrauß Blumen und geringe Mengen Beeren, Pilze und Kräuter für den eigenen Bedarf (nicht geschützte Arten). Weihnachtsbaum, Schmuckreisig, Brennholz, Steine, Geweihe oder Tiere nur mit Erlaubnis des Waldbesitzers – Tiere und Geweihe gar nicht.
+
+### Zeigerpflanzen und Waldgesellschaften [[wb 16–17, 84–85]]
+Manche Pflanzen wachsen nur unter ganz bestimmten Bedingungen und „zeigen“ so den Boden an: **Waldmeister** steht auf feuchten, nährstoffreichen Böden, **Heidelbeere** und **Adlerfarn** auf nährstoffarmen, sauren, **Brennnessel** und **Holunder** auf stickstoffreichen. Forstleute lesen daran ab, welche Bäume an einem Ort gut wachsen. Je nach Boden, Wasser und Klima entstehen von Natur aus unterschiedliche **Waldgesellschaften**, etwa Buchenwald, Schwarzerlen in nassen Mulden oder Eschenwald am Bach.
+
 ### Gefährdung und Waldumbau
 **Trockenheit, Hitze, Stürme und Borkenkäfer** haben vielen Wäldern in Deutschland geschadet; besonders betroffen sind Fichtenwälder, auch im **Harz** und im **Thüringer Wald**. **Waldumbau** zu Mischwald, **Naturverjüngung**, **Aufforstung**, Totholz liegen lassen und Schutzgebiete sollen Wälder stabiler machen. **Nationalparks** (z. B. Hainich in Thüringen, Harz in Sachsen-Anhalt, Kellerwald-Edersee in Hessen) schützen Wälder, in denen sich die Natur ungestört entwickeln darf.
 
-### Verhalten im Wald
-Die Waldfibel nennt elf Waldregeln [[wf 10–11]], [[tiw 26–27]]:
+### Verhalten im Wald [[tiw 26–28]]
+Die Waldfibel nennt elf Waldregeln [[wf 10–11]],:
 1. Nichts liegen lassen: Schon kleinster Abfall kann Tiere gefährden.
 2. Auf den Wegen bleiben, damit Sträucher, Bäume und Gräser nicht zertrampelt werden.
 3. Hunde anleinen: Sie können Waldtiere zu Tode hetzen.
@@ -42,7 +72,7 @@ Die Waldfibel nennt elf Waldregeln [[wf 10–11]], [[tiw 26–27]]:
 10. Aufpassen, wohin man geht: Waldwege können unwegsam sein.
 11. Sich um den Wald kümmern: Er schützt das Klima, ist Erholungsraum und Wirtschaftsfaktor.
 
-Das Betreten des Waldes zur Erholung ist erlaubt, geschieht aber auf eigene Gefahr [[tiw 27]]. Bei Gewitter nicht unter Bäumen Schutz suchen [[ohne Beleg]].
+Das Betreten des Waldes zur Erholung ist erlaubt, geschieht aber auf eigene Gefahr. Bei Gewitter nicht unter Bäumen Schutz suchen [[ohne Beleg]]. Für Notfälle gibt es **Forst-Rettungspunkte**, die den Rettungsdiensten bekannt sind; die kostenlose App „Hilfe im Wald“ zeigt den nächsten an. Jedes Jahr verbrennen in Deutschland rund 700 Hektar Wald, fast immer durch Menschen verursacht [[wb 29]].
 
 ### Sammeln im Wald
 Für den eigenen Bedarf dürfen Blumen, Kräuter, Beeren und Pilze in geringen Mengen gesammelt werden („Handstraußregelung“); in Naturschutzgebieten ist es verboten [[wf 45]]. Waldbeeren vor dem Essen gründlich waschen oder erhitzen, wegen des Fuchsbandwurms [[wf 47]]. Der **Knollenblätterpilz** ist tödlich giftig, der **Fliegenpilz** giftig [[wf 48–49]]; Pilze nur mit sicherem Fachwissen sammeln.
@@ -426,7 +456,11 @@ Eine Handvoll Laubstreu und Humus aus dem Wald auf einem weißen Tuch ausbreiten
 - **Waldsofa bauen:** Aus Ästen ein Lager bauen.
 - **Waldkunst:** Landart aus Blättern, Zweigen, Steinen.
 - **Waldquiz:** Tiere, Pflanzen, Spuren.
-- **Nationalpark besuchen:** Hainich, Harz, Kellerwald (je nach Bundesland).
+- **Nationalpark besuchen:** Hainich, Harz, Kellerwald (je nach Bundesland); über 100 Nationale Naturlandschaften gibt es in Deutschland. [[tiw 22–23]]
+- **Ausflugsziele:** Baumwipfelpfad (über 15 in Deutschland), Wildpark, Wald- und Forstmuseum (Flößerei, Holzkohle), Stadtpark oder Botanischer Garten; Angebote der Waldpädagogik unter treffpunktwald.de. [[tiw 6–21]]
+- **Bekannte Waldgebiete:** Auf der Deutschlandkarte die Waldgebiete des eigenen Bundeslandes suchen (z. B. Thüringer Wald, Harz, Hainich, Spessart, Rhön, Taunus). [[tiw 24–25]]
+- **Förster-Interview:** Was macht eine Försterin den ganzen Tag? Fragen mit dem Aufgabenkatalog aus dem Begleitheft vorbereiten. [[wb 52–53]]
+- **Zeigerpflanzen-Suche:** Waldmeister, Heidelbeere, Brennnessel finden und überlegen, was sie über den Boden verraten. [[wb 16]]
 
 ## Spiele und Methoden
 - **Waldmemory:** Naturmaterialien suchen und zuordnen.
@@ -434,9 +468,12 @@ Eine Handvoll Laubstreu und Humus aus dem Wald auf einem weißen Tuch ausbreiten
 - **Blindes Erkunden:** Baum mit verbundenen Augen ertasten.
 - **Rehe und Jäger (Rollenspiel):** Spiel zur Wildtierruhe.
 - **Naturdetektive:** Spuren lesen.
+- **Wald-Klammerkarten** [[mat wkk:1]]: Bild und Name verbinden, Selbstkontrolle auf der Rückseite.
+- **Wald-Domino** [[mat wdo:1]]: Tiere und Pflanzen des Waldes aneinanderlegen.
+- **Waldmemory und Zapfenhüpfen:** Spiele mit Material, das im Wald liegt. [[tiw 14–15]]
 
 ## Differenzierung
-- **Hilfen:** Bildkarten, Lupen, Bestimmungshilfen, Partnerarbeit; die Waldfibel in Leichter Sprache [[wfe 1]].
+- **Hilfen:** Bildkarten, Lupen, Bestimmungshilfen, Partnerarbeit. Die Waldfibel gibt es in einfacher Sprache: Aufgaben des Waldes [[wfe 6–7]], Stockwerke [[wfe 52–53]], Tiere wie Waldameise [[wfe 9]], Dachs [[wfe 17]], Eichhörnchen [[wfe 21]], Fuchs [[wfe 26]], Reh [[wfe 40]], Uhu [[wfe 45]], Wildschwein [[wfe 51]], Berufe im Wald [[wfe 25]] [[wfe 47]] und Maschinen [[wfe 27]] [[wfe 41]].
 - **Fördern:** Waldstockwerke, drei Waldtiere und drei Bäume kennen.
 - **Fordern:** Waldumbau, Klima, Partnerschaft von Pilz und Baum, Stockwerke, Nahrungsketten.
 - **Sicherheit:** Zecken, Wetter, Wege, Erste-Hilfe-Material, Notfallplan.
