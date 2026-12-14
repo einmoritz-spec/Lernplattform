@@ -107,14 +107,119 @@ const ZF_SAETZE = [["Lena", "spielen", "im Garten"], ["Tim", "lesen", "ein spann
   ["Der Vogel", "fliegen", "auf den Baum"], ["Jonas", "finden", "einen Stein"], ["Lisa", "malen", "ein Bild"], ["Der Frosch", "springen", "in den Teich"], ["Mama", "kaufen", "Äpfel"],
   ["Leon", "essen", "eine Banane"], ["Anna", "helfen", "ihrer Freundin"], ["Das Baby", "lachen", "laut"], ["Max", "werfen", "den Ball"], ["Sara", "gehen", "in den Park"]];
 const ZF = { praesens: "Präsens", praeteritum: "Präteritum", perfekt: "Perfekt", futur: "Futur" };
-const zfSatz = ([s, inf, rest], zf, ev) => { const v = ev?.[inf] || V[inf]; return (zf === "praesens" ? `${s} ${v[1]} ${rest}.` : zf === "praeteritum" ? `${s} ${v[2]} ${rest}.` : zf === "perfekt" ? `${s} ${v[3]} ${rest} ${v[4]}.` : `${s} wird ${rest} ${inf}.`).replace(/ +/g, " ").replace(" .", "."); };
-/* eigene Verben: bekannte aus der Liste, sonst regelmäßig gebildet oder mit angegebenen Formen („laufen, läuft, lief, ist gelaufen“) */
+const zfSatz = ([s, inf, rest], zf, ev) => { const v = ev?.[inf] || V[inf], t = v[6] ? " " + v[6] : ""; return (zf === "praesens" ? `${s} ${v[1]} ${rest}${t}.` : zf === "praeteritum" ? `${s} ${v[2]} ${rest}${t}.` : zf === "perfekt" ? `${s} ${v[3]} ${rest} ${v[4]}.` : `${s} wird ${rest} ${inf}.`).replace(/ +/g, " ").replace(" .", "."); };
+/* Weitere Verben nur zum Erkennen eigener Eingaben (nicht im Zufallsvorrat): starke Verben und häufige Grundverben,
+   damit auch zusammengesetzte Verben (aufstehen, einkaufen, verstehen …) richtig gebildet werden. */
+const VERBEN_MEHR = [
+  ["sein", "ist", "war", "ist", "gewesen", 0], ["haben", "hat", "hatte", "hat", "gehabt", 0], ["werden", "wird", "wurde", "ist", "geworden", 0], ["tun", "tut", "tat", "hat", "getan", 0],
+  ["wissen", "weiß", "wusste", "hat", "gewusst", 0], ["kennen", "kennt", "kannte", "hat", "gekannt", 0], ["nennen", "nennt", "nannte", "hat", "genannt", 0], ["brennen", "brennt", "brannte", "hat", "gebrannt", 0],
+  ["beginnen", "beginnt", "begann", "hat", "begonnen", 0], ["beißen", "beißt", "biss", "hat", "gebissen", 0], ["bieten", "bietet", "bot", "hat", "geboten", 0], ["binden", "bindet", "band", "hat", "gebunden", 0],
+  ["bitten", "bittet", "bat", "hat", "gebeten", 0], ["blasen", "bläst", "blies", "hat", "geblasen", 0], ["braten", "brät", "briet", "hat", "gebraten", 0], ["brechen", "bricht", "brach", "hat", "gebrochen", 0],
+  ["fangen", "fängt", "fing", "hat", "gefangen", 0], ["fressen", "frisst", "fraß", "hat", "gefressen", 0], ["frieren", "friert", "fror", "hat", "gefroren", 0], ["fließen", "fließt", "floss", "ist", "geflossen", 0],
+  ["fliehen", "flieht", "floh", "ist", "geflohen", 0], ["gießen", "gießt", "goss", "hat", "gegossen", 0], ["gewinnen", "gewinnt", "gewann", "hat", "gewonnen", 0], ["graben", "gräbt", "grub", "hat", "gegraben", 0],
+  ["greifen", "greift", "griff", "hat", "gegriffen", 0], ["halten", "hält", "hielt", "hat", "gehalten", 0], ["heben", "hebt", "hob", "hat", "gehoben", 0], ["heißen", "heißt", "hieß", "hat", "geheißen", 0],
+  ["klingen", "klingt", "klang", "hat", "geklungen", 0], ["kriechen", "kriecht", "kroch", "ist", "gekrochen", 0], ["laden", "lädt", "lud", "hat", "geladen", 0], ["lassen", "lässt", "ließ", "hat", "gelassen", 0],
+  ["leiden", "leidet", "litt", "hat", "gelitten", 0], ["leihen", "leiht", "lieh", "hat", "geliehen", 0], ["liegen", "liegt", "lag", "hat", "gelegen", 0], ["lügen", "lügt", "log", "hat", "gelogen", 0],
+  ["messen", "misst", "maß", "hat", "gemessen", 0], ["pfeifen", "pfeift", "pfiff", "hat", "gepfiffen", 0], ["raten", "rät", "riet", "hat", "geraten", 0], ["reißen", "reißt", "riss", "hat", "gerissen", 0],
+  ["reiten", "reitet", "ritt", "ist", "geritten", 0], ["riechen", "riecht", "roch", "hat", "gerochen", 0], ["scheinen", "scheint", "schien", "hat", "geschienen", 0], ["schieben", "schiebt", "schob", "hat", "geschoben", 0],
+  ["schießen", "schießt", "schoss", "hat", "geschossen", 0], ["schlagen", "schlägt", "schlug", "hat", "geschlagen", 0], ["schleichen", "schleicht", "schlich", "ist", "geschlichen", 0], ["schließen", "schließt", "schloss", "hat", "geschlossen", 0],
+  ["schmelzen", "schmilzt", "schmolz", "ist", "geschmolzen", 0], ["schneiden", "schneidet", "schnitt", "hat", "geschnitten", 0], ["schreien", "schreit", "schrie", "hat", "geschrien", 0], ["schweigen", "schweigt", "schwieg", "hat", "geschwiegen", 0],
+  ["schwimmen", "schwimmt", "schwamm", "ist", "geschwommen", 0], ["sinken", "sinkt", "sank", "ist", "gesunken", 0], ["sprechen", "spricht", "sprach", "hat", "gesprochen", 0], ["stechen", "sticht", "stach", "hat", "gestochen", 0],
+  ["stehlen", "stiehlt", "stahl", "hat", "gestohlen", 0], ["steigen", "steigt", "stieg", "ist", "gestiegen", 0], ["sterben", "stirbt", "starb", "ist", "gestorben", 0], ["stoßen", "stößt", "stieß", "hat", "gestoßen", 0],
+  ["streichen", "streicht", "strich", "hat", "gestrichen", 0], ["streiten", "streitet", "stritt", "hat", "gestritten", 0], ["treffen", "trifft", "traf", "hat", "getroffen", 0], ["treiben", "treibt", "trieb", "hat", "getrieben", 0],
+  ["treten", "tritt", "trat", "hat", "getreten", 0], ["vergessen", "vergisst", "vergaß", "hat", "vergessen", 0], ["verlieren", "verliert", "verlor", "hat", "verloren", 0], ["wachsen", "wächst", "wuchs", "ist", "gewachsen", 0],
+  ["wiegen", "wiegt", "wog", "hat", "gewogen", 0], ["ziehen", "zieht", "zog", "hat", "gezogen", 0], ["zwingen", "zwingt", "zwang", "hat", "gezwungen", 0], ["genießen", "genießt", "genoss", "hat", "genossen", 0],
+  ["gelingen", "gelingt", "gelang", "ist", "gelungen", 0], ["geschehen", "geschieht", "geschah", "ist", "geschehen", 0], ["schaffen", "schafft", "schaffte", "hat", "geschafft", 1], ["senden", "sendet", "sendete", "hat", "gesendet", 1],
+  ["wenden", "wendet", "wendete", "hat", "gewendet", 1], ["hängen", "hängt", "hängte", "hat", "gehängt", 1], ["kleiden", "kleidet", "kleidete", "hat", "gekleidet", 1], ["reisen", "reist", "reiste", "ist", "gereist", 1],
+  ["wandern", "wandert", "wanderte", "ist", "gewandert", 1], ["landen", "landet", "landete", "ist", "gelandet", 1], ["folgen", "folgt", "folgte", "ist", "gefolgt", 1], ["rutschen", "rutscht", "rutschte", "ist", "gerutscht", 1],
+  ["stolpern", "stolpert", "stolperte", "ist", "gestolpert", 1], ["joggen", "joggt", "joggte", "ist", "gejoggt", 1], ["segeln", "segelt", "segelte", "ist", "gesegelt", 1], ["passieren", "passiert", "passierte", "ist", "passiert", 1],
+];
+const V_ALLE = { ...Object.fromEntries(VERBEN_MEHR.map(v => [v[0], v])), ...V };
+/* du-Formen, die sich nicht aus der er-Form ableiten lassen (Stamm auf -t ohne zusätzliches -t) */
+const DU_SONDER = { halten: "hältst", raten: "rätst", braten: "brätst", treten: "trittst", laden: "lädst" };
+/* trennbare Vorsilben (Verb im Satz: „er steht auf“) – um-, durch-, über-, unter-, wieder- bewusst nicht, sie sind oft untrennbar */
+const TRENN = ["zusammen", "zurück", "weiter", "heraus", "herein", "hinaus", "hinein", "vorbei", "fertig", "kennen", "spazieren", "nach", "fest", "heim", "fern", "frei", "her", "hin", "los", "mit", "weg", "auf", "aus", "bei", "ein", "vor", "ab", "an", "zu", "da"];
+const UNTRENN = ["hinter", "wider", "unter", "durch", "über", "miss", "emp", "ent", "ver", "zer", "um", "be", "er", "ge"];
+/* bei unbekanntem Grundverb nur eindeutige trennbare Vorsilben abtrennen; Wörter, die nur so aussehen, nie */
+const TRENN_SICHER = ["zusammen", "zurück", "weiter", "heraus", "herein", "hinaus", "hinein", "vorbei", "fertig", "nach", "fest", "heim", "los", "mit", "weg", "auf", "aus", "ein", "vor", "ab", "an", "zu"];
+const NIE_TRENN = new Set(["angeln", "ankern", "antworten", "mitteln", "ahnen", "abonnieren", "auftauchen"]);
+/* trennbare Verben mit „sein“ im Perfekt, obwohl das Grundverb „haben“ hat */
+const TRENN_SEIN = new Set(["aufstehen", "einschlafen", "aufwachen", "einziehen", "umziehen", "aufwachsen"]);
+/* sieht der Rest nach einem Wortanfang aus? (erzählen → zählen ja, ernten → nten nein) */
+const wortAnfang = r => r.length >= 4 && /^(?:[aeiouäöü]|sch|ch|[bcdfgkpt][lr]|[bcdfghjklmnpqrstvwzß][aeiouäöüy]|st|sp|pf|zw|kn|gn|qu)/.test(r);
+const istVerbForm = w => /^[a-zäöüß]{3,}en$|^[a-zäöüß]{2,}(eln|ern)$/i.test(w || "");
+/* regelmäßig gebildet (spielen → spielt, spielte, gespielt) */
+function zfRegel(inf) {
+  const st = inf.replace(/e?n$/, ""), et = /(?:[dt]|(?:ch|[bdfgkpt])[nm])$/.test(st), ge = /ieren$/.test(inf) || UNTRENN.some(u => inf.startsWith(u) && wortAnfang(inf.slice(u.length))) ? "" : "ge";
+  return [inf, st + (et ? "et" : "t"), st + (et ? "ete" : "te"), "hat", ge + st + (et ? "et" : "t"), 1];
+}
+/* eigene Verben: bekannte aus den Listen, zusammengesetzte über ihr Grundverb (aufstehen ← stehen, verstehen ← stehen),
+   sonst regelmäßig gebildet – oder mit angegebenen Formen („laufen, läuft, lief, ist gelaufen“). */
 function zfVerb(z) {
-  const q = z.split(/\s*[,;]\s*/).filter(Boolean), inf = q[0];
-  if (!/^[a-zäöüß]{3,}en$|^[a-zäöüß]{2,}(eln|ern)$/i.test(inf || "")) return null;
-  if (q.length === 1) { if (V[inf]) return V[inf]; const st = inf.replace(/e?n$/, ""), et = /(?:[dt]|(?:ch|[bdfgkpt])[nm])$/.test(st), ge = /^(be|ge|er|ver|zer|ent|emp|miss)|ieren$/.test(inf) ? "" : "ge"; return [inf, st + (et ? "et" : "t"), st + (et ? "ete" : "te"), "hat", ge + st + (et ? "et" : "t"), 1]; }
+  const q = z.split(/\s*[,;]\s*/).filter(Boolean), inf = (q[0] || "").toLowerCase();
+  if (q.length === 1) {
+    if (V_ALLE[inf]) return V_ALLE[inf];
+    if (!istVerbForm(inf)) return null;
+    if (!NIE_TRENN.has(inf)) for (const t of TRENN) {
+      const rest = inf.slice(t.length); if (!inf.startsWith(t) || rest.length < 3) continue;
+      const b = V_ALLE[rest] || zfUntrennbar(rest) || (TRENN_SICHER.includes(t) && wortAnfang(rest) && istVerbForm(rest) ? zfRegel(rest) : null);
+      if (b) return [inf, b[1], b[2], TRENN_SEIN.has(inf) ? "ist" : b[3], t + b[4], b[5], t];
+    }
+    return zfUntrennbar(inf) || zfRegel(inf);
+  }
+  if (!istVerbForm(inf) && !V_ALLE[inf]) return null;
   if (q.length < 4) return null;
-  const pz = q[3].split(/\s+/), ptz = pz.pop(); return [inf, q[1], q[2], pz[0] || "hat", ptz, 0];
+  const pz = q[3].split(/\s+/), ptz = pz.pop(), er = q[1].split(/\s+/), pr = q[2].split(/\s+/), teil = er.length > 1 ? er.pop() : "";
+  return teil ? [inf, er.join(" "), pr.length > 1 ? pr.slice(0, -1).join(" ") : pr[0], pz[0] || "hat", ptz, 0, teil] : [inf, q[1], q[2], pz[0] || "hat", ptz, 0];
+}
+/* untrennbare Vorsilbe vor einem bekannten Verb: verstehen → versteht, verstand, hat verstanden (ohne ge-) */
+function zfUntrennbar(inf) {
+  for (const u of UNTRENN) { const rest = inf.slice(u.length), b = inf.startsWith(u) && V_ALLE[rest];
+    if (b) return [inf, u + b[1], u + b[2], "hat", u + b[4].replace(/^ge/, ""), b[5]]; }
+  return null;
+}
+/* Personen: 0 ich, 1 du, 2 er/sie/es, 3 wir, 4 ihr, 5 sie */
+const PERS = ["1s", "2s", "3s", "1p", "2p", "3p"], PRON = ["ich", "du", "er", "wir", "ihr", "sie"], PRON_ZEIGE = ["ich", "du", "er/sie/es", "wir", "ihr", "sie"];
+const PERS_KOPF = ["1. Pers. Sg.", "2. Pers. Sg.", "3. Pers. Sg.", "1. Pers. Pl.", "2. Pers. Pl.", "3. Pers. Pl."];
+const HABEN = ["habe", "hast", "hat", "haben", "habt", "haben"], SEIN = ["bin", "bist", "ist", "sind", "seid", "sind"], WERDEN = ["werde", "wirst", "wird", "werden", "werdet", "werden"];
+/* Präsens aller Personen aus Grundform und er-Form (starke Verben: du wie er mit -st, z. B. läufst, liest, isst) */
+const PRAES_SONDER = { sein: ["bin", "bist", "ist", "sind", "seid", "sind"], werden: ["werde", "wirst", "wird", "werden", "werdet", "werden"], wissen: ["weiß", "weißt", "weiß", "wissen", "wisst", "wissen"], tun: ["tue", "tust", "tut", "tun", "tut", "tun"] };
+function zfPraesens(v) {
+  const inf = v[6] ? v[0].slice(v[6].length) : v[0], er = v[1];
+  for (const [k, f] of Object.entries(PRAES_SONDER)) if (inf === k || (inf.endsWith(k) && UNTRENN.includes(inf.slice(0, -k.length)))) { const u = inf.slice(0, -k.length); return f.map(x => u + x); }
+  if (/eln$/.test(inf)) { const b = inf.slice(0, -1); return [b.slice(0, -2) + "le", b + "st", er, inf, b + "t", inf]; }
+  if (/ern$/.test(inf)) { const b = inf.slice(0, -1); return [b + "e", b + "st", er, inf, b + "t", inf]; }
+  const st = inf.slice(0, -2), reg = er === st + "t" || er === st + "et";
+  const du = DU_SONDER[inf] || (UNTRENN.some(u => inf.startsWith(u) && DU_SONDER[inf.slice(u.length)]) ? (u => u + DU_SONDER[inf.slice(u.length)])(UNTRENN.find(u => inf.startsWith(u) && DU_SONDER[inf.slice(u.length)])) : null) || (reg ? (/[sßxz]$/.test(st) ? st + "t" : /[dt]$|(?:ch|[bdfgkpt])[nm]$/.test(st) ? st + "est" : st + "st") : (/[sßxz]t$/.test(er) ? er : /[dt]et$/.test(er) ? er.slice(0, -1) + "st" : er.replace(/t$/, "") + "st"));
+  const ihr = /[dt]$|(?:ch|[bdfgkpt])[nm]$/.test(st) ? st + "et" : st + "t";
+  return [st + "e", du, er, inf, ihr, inf];
+}
+/* Präteritum aller Personen: schwach (spielte → spieltest, spielten) oder stark (lief → liefst, liefen; las → lasest) */
+function zfPraeteritum(v) {
+  const p = v[2]; if (!p) return Array(6).fill("");
+  if (/e$/.test(p)) return [p, p + "st", p, p + "n", p + "t", p + "n"];
+  const du = /[sßxz]$|[dt]$/.test(p) ? p + "est" : p + "st", ihr = /[dt]$/.test(p) ? p + "et" : p + "t";
+  return [p, du, p, p + "en", ihr, p + "en"];
+}
+/* alle Formen einer Person mit Pronomen */
+function zfFormen(v, pi) {
+  const pr = PRON[pi], hilf = v[3] === "ist" ? SEIN : HABEN;
+  const t = v[6] ? " " + v[6] : "";
+  return { inf: v[0], praesens: `${pr} ${zfPraesens(v)[pi]}${t}`, praeteritum: `${pr} ${zfPraeteritum(v)[pi]}${t}`, perfekt: `${pr} ${hilf[pi]} ${v[4]}`, futur: `${pr} ${WERDEN[pi]} ${v[0]}` };
+}
+/* Person je Zeile: gewählte Personen der Reihe nach (aufbauend: ich, du, er …) oder zufällig gemischt */
+function zfPersonen(d, n) {
+  const wahl = PERS.map((k, i) => [k, i]).filter(([k]) => (d.personen || ["3s"]).includes(k)).map(([, i]) => i);
+  const l = wahl.length ? wahl : [2];
+  return Array.from({ length: n }, (_, k) => d.folge === "zufall" ? l[Math.floor(Math.random() * l.length)] : l[k % l.length]);
+}
+/* Zeilen den Personen zuordnen; „Ein Verb durch alle Personen“: jedes Verb bekommt eine Zeile je gewählter Person */
+function zfZeilen(d, items) {
+  if (d.folge === "verb") {
+    const l = zfPersonen({ ...d, folge: "reihe" }, 6).slice(0, Math.max(1, (d.personen || ["3s"]).length));
+    return items.flatMap((it, g) => l.map((p, j) => ({ ...it, sicht: [...it.sicht], p, grp: g, erst: j === 0 })));
+  }
+  const ps = zfPersonen(d, items.length); return items.map((it, k) => ({ ...it, p: ps[k] }));
 }
 const ZF_ANW = { tabelle: "Ergänze die Tabelle.", saetze: "Schreibe den Satz in der neuen Zeitform." };
 function zfGen(d) {
@@ -123,33 +228,40 @@ function zfGen(d) {
   if (d.modus === "saetze") { const sp = ZF_SAETZE.filter(s => pool.some(v => v[0] === s[1])); d.items = mischen(sp.length ? sp : ZF_SAETZE).slice(0, d.n || 5).map(s => ({ s, von: d.von || "praesens", nach: d.nach || "praeteritum" })); return; }
   const spalten = ["inf", ...(d.formen || ["praesens", "praeteritum", "perfekt"])];
   d.items = mischen(pool).slice(0, d.n || 6).map(v => ({ v: v[0], sicht: spalten.map((_, i) => i === 0 || (d.gemischt && Math.random() < .3)) }));
+  d.items = zfZeilen(d, d.items);
   d.spalten = spalten;
 }
 baustein("zeitformen", {
   name: "Zeitformen", kat: "deutsch", such: "zeitformen präsens präteritum perfekt futur gegenwart vergangenheit zukunft verben grammatik",
   ic: "M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 8v4l3 2M3 12h2M19 12h2",
-  neu: () => ({ anw: ZF_ANW.tabelle, modus: "tabelle", verben: "alle", formen: ["praesens", "praeteritum", "perfekt"], gemischt: false, von: "praesens", nach: "praeteritum", n: 6 }),
+  neu: () => ({ anw: ZF_ANW.tabelle, modus: "tabelle", verben: "alle", formen: ["praesens", "praeteritum", "perfekt"], personen: ["3s"], folge: "reihe", gemischt: false, von: "praesens", nach: "praeteritum", n: 6 }),
   anw: ZF_ANW.tabelle,
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tabelle", "Verbtabelle"], ["saetze", "Sätze umformen"]], gen: true },
     { t: "wahl", k: "verben", l: "Verben", o: [["alle", "Gemischt"], ["regel", "Regelmäßig"], ["unregel", "Unregelmäßig"]], gen: true },
     { t: "eigen", k: "formen", l: "Zeitformen", wenn: d => d.modus !== "saetze", html: d => `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="formen">${Object.entries(ZF).map(([v, n]) => `<button data-v="${v}" class="${(d.formen || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
+    { t: "eigen", k: "personen", l: "Personen", wenn: d => d.modus !== "saetze", html: d => `<div class="ab-seg mehr raster" style="--sp:3" data-mehrliste="personen">${PERS.map((v, i) => `<button data-v="${v}" class="${(d.personen || ["3s"]).includes(v) ? "an" : ""}" title="${PERS_KOPF[i]}">${PRON_ZEIGE[i]}</button>`).join("")}</div>
+      <div class="ab-seg" style="margin-top:6px">${[["Singular", ["1s", "2s", "3s"]], ["Plural", ["1p", "2p", "3p"]], ["Alle", PERS]].map(([n, l]) => `<button data-a="zfPers" data-l="${l.join(",")}">${n}</button>`).join("")}</div>` },
+    { t: "wahl", k: "folge", l: "Reihenfolge der Personen", o: [["reihe", "Aufeinander aufbauend (ich, du, er …)"], ["verb", "Ein Verb durch alle Personen"], ["zufall", "Gemischt"]], gen: true, wenn: d => d.modus !== "saetze" && (d.personen || ["3s"]).length > 1 },
     { t: "an", k: "gemischt", l: "Auch andere Formen vorgeben", gen: true, wenn: d => d.modus !== "saetze" },
     { t: "wahl", k: "von", l: "Von", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" }, { t: "wahl", k: "nach", l: "Nach", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" },
     { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "saetze" },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 20, gen: true }, { t: "wuerfel" }],
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 20, gen: true, wenn: d => d.folge !== "verb" || d.modus === "saetze" || (d.personen || ["3s"]).length < 2 },
+    { t: "zahl", k: "n", l: "Anzahl Verben", min: 1, max: 10, gen: true, wenn: d => d.folge === "verb" && d.modus !== "saetze" && (d.personen || ["3s"]).length > 1 }, { t: "wuerfel" }],
   eigen: {
     ohne: ["n", "verben"],
     felder: [{ k: "eigenVB", l: "Verben (je Zeile eins)", z: 6, modi: ["tabelle"], platzhalter: "spielen", beispiel: "spielen\nlaufen\nlesen\nmalen" },
       { k: "eigenSZ", l: "Sätze: Verb in [ ] (je Zeile einer)", z: 6, modi: ["saetze"], platzhalter: "Lena [spielen] im Garten.", beispiel: "Lena [spielen] im Garten.\nTim [lesen] ein spannendes Buch.\nDer Hund [laufen] über die Wiese." }],
-    hinweis: d => d.modus === "saetze" ? "Das Verb steht in [ ] als Grundform; der Satz handelt von einer Person (er/sie/es)." : "Bekannte Verben genügen als Grundform. Sonst: „laufen, läuft, lief, ist gelaufen“.",
+    hinweis: d => d.modus === "saetze" ? "Das Verb steht in [ ] als Grundform; der Satz handelt von einer Person (er/sie/es)." : "Die Grundform genügt: Auch zusammengesetzte Verben (aufstehen, einkaufen, verstehen) und viele unregelmäßige werden erkannt. Stimmt eine Form nicht, schreibe sie aus: „laufen, läuft, lief, ist gelaufen“.",
     apply(d) {
       d.ev = {}; const fehl = [], sp = d.spalten || ["inf", ...(d.formen || ["praesens", "praeteritum", "perfekt"])];
       if (d.modus === "saetze") { d.items = zeilen(d.eigenSZ).map(z => { const m = /^(.+?)\s*\[([^\]]+)\]\s*(.*?)\.?$/.exec(z), v = m && zfVerb(m[2].trim()); if (!v) { fehl.push(z); return null; } d.ev[v[0]] = v; return { s: [m[1].trim(), v[0], m[3].trim()], von: d.von || "praesens", nach: d.nach || "praeteritum" }; }).filter(Boolean); return fehl; }
       d.spalten = sp; let n = 0;
       d.items = zeilen(d.eigenVB).map(z => { const v = zfVerb(z); if (!v) { fehl.push(z); return null; } d.ev[v[0]] = v; const k = n++; return { v: v[0], sicht: sp.map((_, i) => i === 0 || (!!d.gemischt && (k + i) % 3 === 0)) }; }).filter(Boolean);
+      d.items = zfZeilen(d, d.items);
       return fehl;
     },
   },
+  aktion: { zfPers(d, ds) { d.personen = ds.l.split(","); AB.B.zeitformen.gen(d); } },
   gen: zfGen,
   render(d, c) {
     if (!d.items) zfGen(d);
@@ -164,19 +276,31 @@ baustein("zeitformen", {
       });
       return { h: y - 3, svg, br };
     }
-    // Tabelle: Infinitiv | gewählte Zeitformen (er/sie/es)
-    const sp = d.spalten || ["inf", ...(d.formen || [])], cw = c.w / sp.length, zh = c.size * PT * 1.9;
-    const kopf = { inf: "Grundform", praesens: "Präsens", praeteritum: "Präteritum", perfekt: "Perfekt", futur: "Futur" };
+    // Tabelle: Grundform | (Person) | gewählte Zeitformen. Haben alle Zeilen dieselbe Person, steht sie im Kopf („3. Pers. Sg. Präsens“),
+    // sonst gibt es eine schmale Spalte „Person“ mit dem Pronomen.
+    const sp = d.spalten || ["inf", ...(d.formen || [])], pers = d.items.map(it => it.p ?? 2), eine = pers.every(q => q === pers[0]);
+    const spalten = eine ? sp.map((k, i) => ({ k, i })) : [{ k: "inf", i: 0 }, { k: "pers", i: -1 }, ...sp.slice(1).map((k, i) => ({ k, i: i + 1 }))];
+    const zh = c.size * PT * 1.9;
+    const kopf = { inf: "Grundform", pers: "Person", praesens: "Präsens", praeteritum: "Präteritum", perfekt: "Perfekt", futur: "Futur" };
+    const kopfText = k => k === "inf" || k === "pers" || !eine ? kopf[k] : `${PERS_KOPF[pers[0]]} ${kopf[k]}`;
+    const formen = d.items.map((it, r) => { const v = d.ev?.[it.v] || V_ALLE[it.v], form = { ...zfFormen(v, pers[r]), pers: PRON_ZEIGE[pers[r]] }; if (it.grp != null && !it.erst) form.inf = ""; return form; });
+    // Spaltenbreite nach Platzbedarf (längste Form, mindestens das längste Wort im Kopf); was übrig ist, gleichmäßig verteilen
+    const bedarf = spalten.map(s0 => Math.max(...formen.map(f => txtBreite(f[s0.k] || "", o) + 4.5), ...kopfText(s0.k).split(" ").map(w => txtBreite(w, { ...o, size: c.size * .85, b: true }) + 3)));
+    const bsum = bedarf.reduce((a, b) => a + b, 0), rest = c.w - bsum;
+    const cws = rest >= 0 ? bedarf.map(b0 => b0 + rest / bedarf.length) : bedarf.map(b0 => b0 * c.w / bsum), xs = cws.map((_, i) => cws.slice(0, i).reduce((a, b) => a + b, 0));
     // Köpfe umbrechen statt ineinanderlaufen; Zellen: lange Formen etwas kleiner, notfalls zweizeilig
-    const oh = { ...o, size: c.size * .85, b: true }, kt = sp.map((k, i) => satz([{ t: kopf[k] + (k === "inf" ? "" : " (er)"), b: true }], { w: cw - 2, size: oh.size, fam: c.fam, lh: 1.1, align: "mitte", x0: i * cw + 1, y0: 0 }));
+    const oh = { ...o, size: c.size * .85, b: true }, kt = spalten.map((s0, i) => satz([{ t: kopfText(s0.k), b: true }], { w: cws[i] - 2, size: oh.size, fam: c.fam, lh: 1.1, align: "mitte", x0: xs[i] + 1, y0: 0 }));
     const kh = Math.max(zh, ...kt.map(t => t.h + 2.4));
-    sp.forEach((k, i) => { svg += S.rect(i * cw, 0, cw, kh, { fill: "#eef1f4", d: .35 }) + `<g transform="translate(0 ${r2((kh - kt[i].h) / 2)})">${kt[i].svg}</g>`; });
+    spalten.forEach((_, i) => { svg += S.rect(xs[i], 0, cws[i], kh, { fill: "#eef1f4", d: .35 }) + `<g transform="translate(0 ${r2((kh - kt[i].h) / 2)})">${kt[i].svg}</g>`; });
     y = kh;
-    d.items.forEach(it => {
-      const v = d.ev?.[it.v] || V[it.v], form = { inf: v[0], praesens: "er " + v[1], praeteritum: "er " + v[2], perfekt: `er ${v[3]} ${v[4]}`, futur: `er wird ${v[0]}` };
-      const zellen = sp.map((k, i) => { const t = form[k], tb = txtBreite(t, o), sz = tb > cw - 4 ? Math.max(o.size * .8, o.size * (cw - 4) / tb) : o.size; return satz(t, { w: cw - 4, size: sz, fam: c.fam, lh: 1.1, x0: i * cw + 2, y0: 0, farbe: it.sicht[i] ? undefined : L }); });
+    // eine Schriftgröße je Spalte: lange Formen machen die ganze Spalte etwas kleiner (nicht nur einzelne Zellen)
+    const spGr = spalten.map((s0, i) => Math.min(o.size, ...formen.map(f => { const tb = txtBreite(f[s0.k] || "", o); return tb > cws[i] - 4 ? Math.max(o.size * .8, o.size * (cws[i] - 4) / tb) : o.size; })));
+    d.items.forEach((it, r) => {
+      const form = formen[r];
+      const zellen = spalten.map((s0, i) => { const t = form[s0.k], cw = cws[i], sz = spGr[i]; return satz(t, { w: cw - 4, size: sz, fam: c.fam, lh: 1.1, x0: xs[i] + 2, y0: 0, farbe: s0.i < 0 || it.sicht[s0.i] ? undefined : L }); });
       const rh = Math.max(zh, ...zellen.map(t => t.h + 2.4));
-      sp.forEach((k, i) => { const vis = it.sicht[i]; svg += S.rect(i * cw, y, cw, rh, { d: .3 }); if (vis || c.loes) svg += `<g transform="translate(0 ${r2(y + (rh - zellen[i].h) / 2)})">${zellen[i].svg}</g>`; });
+      spalten.forEach((s0, i) => { const vis = s0.i < 0 || it.sicht[s0.i]; svg += S.rect(xs[i], y, cws[i], rh, { d: .3 }); if (vis || c.loes) svg += `<g transform="translate(0 ${r2(y + (rh - zellen[i].h) / 2)})">${zellen[i].svg}</g>`; });
+      if (it.grp != null && it.erst && r > 0) svg += S.linie(0, y, c.w, y, { d: .7, farbe: FARBE.tinte });
       y += rh; br.push(y);
     });
     return { h: y, svg, br };

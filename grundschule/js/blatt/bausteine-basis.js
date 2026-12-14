@@ -106,7 +106,7 @@ baustein("linien", {
   render(d, c) {
     const art = linArt(d, c), L0 = LINEATUR[art];
     const size = lineaturGroesse(art, c.fam, c.size);
-    const x0 = L0.sys && AB.hausAn(art) && c.w >= 45 ? L0.sys[1] * 1.5 + 1.2 : 0;
+    const x0 = L0.sys && AB.hausAn(art) && c.w >= AB.HAUS_MIN ? L0.sys[1] * 1.5 + 1.2 : 0;
     const textZeilen = d.modus !== "leer" && d.text ? AB.umbrechen(d.text, c.w - 3 - x0, { fam: c.fam, size }) : [];
     const schritt = d.modus === "abschreiben" ? 2 : 1;
     const z = Math.max(d.z, textZeilen.length * schritt);
