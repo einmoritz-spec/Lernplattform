@@ -1200,12 +1200,52 @@ let leisteTaste = { hash: "", i: 0, t: 0 };
 })();
 })();
 
-/* Steckbrief-Raster: jede Karte belegt so viele 2-px-Zeilen, wie sie hoch ist – zugeklappte Karten rücken neben offene nach */
+/* Steckbrief-Raster: feste Platzierung in Lesereihenfolge (kein „dense“, nichts springt).
+   Zugeklappte Karten gehen in die kürzeste Spalte; ein offener Steckbrief belegt zwei Spalten
+   ab der Stelle, an der er stand, die folgenden Karten laufen daneben weiter. */
 function steckRaster(root = document) {
-  for (const r of root.querySelectorAll(".steck-raster")) for (const k of r.children)
-    k.style.gridRowEnd = "span " + Math.ceil((k.getBoundingClientRect().height + 10) / 2);
+  for (const r of root.querySelectorAll(".steck-raster")) {
+    const n = getComputedStyle(r).gridTemplateColumns.split(" ").length, h = Array(n).fill(0), loecher = [];
+    const ks = [...r.children], breit = k => k.open && n > 1 ? 2 : 1;
+    for (const k of ks) { const w = breit(k); if (!k.style.gridColumn.endsWith(`span ${w}`)) k.style.gridColumn = `auto / span ${w}`; }
+    const us = ks.map(k => Math.ceil((k.getBoundingClientRect().height + 10) / 2));
+    ks.forEach((k, i) => {
+      const u = us[i], min = Math.min(...h), w = breit(k);
+      let c = h.indexOf(min), z;
+      if (w === 1) {
+        const l = loecher.findIndex(x => x.bis - x.von >= u && x.von < min);
+        if (l >= 0) { c = loecher[l].c; z = loecher[l].von; loecher.splice(l, 1); }
+        else { z = h[c]; h[c] += u; }
+      } else {
+        c = Math.min(c, n - 2); z = Math.max(h[c], h[c + 1]);
+        for (const i of [c, c + 1]) if (z - h[i] > 0) loecher.push({ c: i, von: h[i], bis: z });
+        h[c] = h[c + 1] = z + u;
+      }
+      k.style.gridColumn = `${c + 1} / span ${w}`;
+      k.style.gridRow = `${z + 1} / span ${u}`;
+    });
+  }
 }
-document.addEventListener("toggle", e => { if (e.target.classList?.contains("steckbrief")) steckRaster(); }, true);
+/* Beim Auf-/Zuklappen: Karte bleibt an ihrer Bildschirmstelle, die anderen gleiten an ihren neuen Platz */
+let steckVorher = null;
+document.addEventListener("click", e => {
+  const k = e.target.closest?.(".steck-raster>.steckbrief>summary")?.parentElement;
+  if (k) steckVorher = { k, top: k.getBoundingClientRect().top, pos: new Map([...k.parentElement.children].map(x => [x, x.getBoundingClientRect()])) };
+}, true);
+document.addEventListener("toggle", e => {
+  if (!e.target.classList?.contains("steckbrief")) return;
+  steckRaster();
+  const v = steckVorher; steckVorher = null;
+  if (!v || v.k !== e.target) return;
+  const d = v.k.getBoundingClientRect().top - v.top;
+  if (Math.abs(d) > 2) window.scrollBy(0, d);
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  for (const [x, a] of v.pos) {
+    if (x === v.k) continue;
+    const b = x.getBoundingClientRect(), dx = a.left - b.left, dy = a.top - b.top;
+    if (Math.abs(dx) + Math.abs(dy) > 2) x.animate([{ transform: `translate(${dx}px,${dy}px)` }, { transform: "none" }], { duration: 220, easing: "ease-out" });
+  }
+}, true);
 new ResizeObserver(() => steckRaster()).observe(document.documentElement);
 new MutationObserver(m => { if (m.some(x => [...x.addedNodes].some(n => n.querySelector?.(".steck-raster")))) { steckRaster(); setTimeout(steckRaster, 400); } }).observe(document.body, { childList: true, subtree: true });
 document.addEventListener("load", e => { if (e.target.closest?.(".steckbrief")) steckRaster(); }, true);
