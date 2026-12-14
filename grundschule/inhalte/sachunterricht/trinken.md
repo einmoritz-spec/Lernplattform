@@ -1,0 +1,136 @@
+---
+titel: Trinken – clevere Durstlöscher
+bereich: mensch
+klassen: 1, 2, 3, 4
+kurz: Warum Trinken wichtig ist, Leitungs- und Mineralwasser, Zucker in Getränken, Schorle und Verpackungen.
+lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th15-s-2, pr-ges, pr-ls-ges
+bild: sachunterricht/trinken.svg
+buch: cdl 1–2 | mwt 2–7 | sas 10–11
+schlagworte: Trinken, Wasser, Leitungswasser, Trinkwasser, Mineralwasser, Kohlensäure, Durst, Durstlöscher, Schorle, Saftschorle, Limonade, Zucker, Zuckerwürfel, Süß-Sauer-Trick, Einweg, Mehrweg, Trinkflasche, Wasserwerk, Grundwasser
+---
+## Sachinfo
+### Wasser, der beste Durstlöscher [[cdl 1]] [[sas 11]]
+Getränke sollen den Durst löschen und den Körper mit **Wasser** versorgen – nicht mit Nährstoffen und Energie. Ideal sind deshalb **Trinkwasser**, **Mineralwasser** und **ungesüßte Kräuter- oder Früchtetees**.
+- **Leitungswasser** ist fast überall in bester Qualität verfügbar, preiswert und klimafreundlich, weil Transport und Verpackung entfallen.
+- **Milch** ist kein Durstlöscher. Sie liefert vor allem Eiweiß, Vitamine und Mineralstoffe und gehört in der Ernährungspyramide zur Gruppe Milch und Milchprodukte, nicht zu den Getränken.
+- **Fruchtsäfte** enthalten naturgemäß Zucker und Energie. Als Durstlöscher eignen sie sich nur stark verdünnt: **1 Teil Saft + 3 Teile Wasser**. Gekaufte Saftschorlen sind weniger verdünnt und daher immer noch ziemlich süß.
+- **Limonaden, Fruchtsaftgetränke und andere zuckergesüßte Getränke** sind keine Durstlöscher. In der Ernährungspyramide zählen sie zu den Süßigkeiten in der Spitze. Auch Getränke „mit weniger Zucker“ sind oft noch zu süß.
+- Zu **jeder Mahlzeit** gehört ein energiefreies Getränk – beim Klassenfrühstück, beim Mittagessen und zwischendurch.
+- In der Ernährungspyramide gibt es **sechs Getränkebausteine** am Tag. [[sas 10]]
+
+### Zucker in Getränken [[mwt 2, 5]] [[cdl 1]]
+Limonaden, Eistees, Fruchtsäfte und Energydrinks enthalten sehr viel Zucker. Der Konsum zuckerhaltiger Getränke im Kindes- und Jugendalter gilt als wesentlicher Risikofaktor für Übergewicht, Diabetes, Herzerkrankungen und Karies. Viel Zucker gewöhnt Kinder außerdem an den süßen Geschmack, sodass sie immer Süßeres wünschen; wer weniger Zucker isst, nimmt Süße mit der Zeit wieder stärker wahr.
+- Zum Umrechnen: **1 Stück Würfelzucker entspricht 3 g Zucker.** Die Angabe steht auf der Verpackung unter „davon Zucker“ (pro 100 ml).
+- Eine Marktstudie von foodwatch (2024), die im Heft zitiert wird, kommt bei Kindergetränken auf durchschnittlich **6,5 Würfel Zucker pro 250-ml-Glas**.
+- Zucker kann auf der Zutatenliste **verschiedene Namen** haben.
+- **Süß-Sauer-Trick:** Wird Süßes mit Saurem (Zitronensäure, E 330) kombiniert, schmeckt es weniger süß. So „versteckt“ die Säure in Limonade, Erfrischungsgetränken, sauren Gummibärchen oder Ketchup eine große Zuckermenge.
+
+### Leitungswasser und Mineralwasser [[mwt 6, 13–14]]
+**Trinkwasser** aus der Leitung stammt aus **Grundwasser** oder **Oberflächenwasser**. Es wird über **Brunnen** gefördert, im **Wasserwerk** aufbereitet und in die Leitungen gepumpt. Abwasser wird im **Klärwerk** gereinigt.
+
+**Mineralwasser** entsteht, wenn Regen- und Oberflächenwasser durch **verschiedene Erdschichten** sickert und dabei **Mineralstoffe** aufnimmt. In Regionen mit **Vulkangestein** (zum Beispiel in der Eifel) steigt **Kohlensäure** auf und löst sich unter hohem Druck im Wasser – so entsteht natürliches Sprudelwasser.
+
+![Woher kommt unser Trinkwasser? (Grafik: Arnout van Son, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/trinken/trinkwasser.webp)
+![Woher kommt unser Mineralwasser? (Grafik: Arnout van Son, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/trinken/mineralwasser.webp)
+
+### Getränkeverpackungen [[mwt 15]]
+| Verpackung | Bewertung im Heft |
+|---|---|
+| **Trinkflaschen** | langes Leben, mit Leitungswasser befüllt die beste Wahl |
+| **Mehrweg-Flaschen** | häufig wieder befüllbar; Glas ist besser als Kunststoff; am besten aus der eigenen Region |
+| **Getränkekartons** | kurze Lebensdauer, aus Karton, Kunststoff und Aluminium, aufwändiges Recycling |
+| **Einweg-Flaschen** | Herstellung kostet viel Energie, nur einmal befüllbar, aus Kunststoff |
+| **Dosen** | aus Aluminium, belasten die Umwelt sehr, kurze Lebensdauer, Herstellung und Recycling kosten sehr viel Energie und Rohstoffe |
+
+### Trinken in der Schule [[cdl 1–2]] [[sas 11]]
+Nur wer ausreichend trinkt, ist körperlich und geistig leistungsfähig. Wasser sollte deshalb **leicht zugänglich** sein: In Schulen sind zum Beispiel **Trinkbrunnen** und **Trinkwasserspender** beliebt, in der Mensa **Karaffen mit Trinkwasser** auf den Tischen. In Hygienefragen berät das zuständige **Gesundheitsamt**. Kinder sollten in Kita und Schule ungehindert Wasser trinken dürfen; Erwachsene, die selbst Wasser trinken, sind gute Vorbilder. Mit den Kindern lässt sich klären: Welche Getränke gibt es? Wann und wo dürfen sie trinken? Welche Vereinbarungen gibt es im Unterricht, welche könnten neu getroffen werden?
+
+### Pädagogische Haltung [[sas 11]] [[mwt 3]]
+Gewohnheiten und Vorlieben werden **nicht bewertet**. Statt „Wasser ist gesund, Limo ist ungesund“ geht es darum, über Vorlieben zu sprechen und gemeinsam Alternativen zu finden, die schmecken. „Gesund“ ist für Kinder kein Grund, etwas zu trinken – wirksamer ist positives Erleben, zum Beispiel selbst „verzaubertes“ Wasser in fröhlicher Runde.
+
+## Typische Fehler
+- „Saft ist so gut wie Wasser.“ – Saft enthält naturgemäß Zucker; als Durstlöscher nur 1 : 3 verdünnt. [[cdl 1]]
+- „Saure Limo ist nicht süß.“ – Die Säure überdeckt den Zucker (Süß-Sauer-Trick). [[mwt 5]]
+- „Milch ist ein Getränk.“ – Milch zählt zur Gruppe Milch und Milchprodukte. [[sas 11]]
+- „Mineralwasser ist besser als Leitungswasser.“ – Leitungswasser hat beste Qualität, ist preiswert und spart Transport und Verpackung. [[cdl 1]]
+
+## Für Kinder
+Wasser ist der **beste Durstlöscher**. Wasser aus der Leitung ist sauber, kostet wenig und braucht keine Flasche.
+
+Saft schmeckt lecker, hat aber viel Zucker. Mische ihn selbst: **1 Becher Saft und 3 Becher Wasser** – das ist eine Schorle.
+
+## Aufgaben
+- ★ Nenne drei gute Durstlöscher. => Leitungswasser, Mineralwasser, ungesüßter Kräuter- oder Früchtetee
+- ★ Wie mischst du eine Saftschorle? => 1 Becher Saft und 3 Becher Wasser
+- ★ Warum ist Leitungswasser gut für die Umwelt? => Es braucht keinen Transport und keine Verpackung.
+- ★★ Eine Limonade hat 9 g Zucker in 100 ml. Wie viele Würfel Zucker sind das? (1 Würfel = 3 g) => 3 Würfel
+- ★★ Warum schmeckt saure Zitronenlimo nicht so süß, obwohl viel Zucker drin ist? => Die Säure der Zitrone überdeckt den süßen Geschmack (Süß-Sauer-Trick).
+- ★★ Welche Verpackung ist am besten für die Umwelt: Dose, Einweg-Flasche oder Trinkflasche? => Trinkflasche, mit Leitungswasser befüllt
+- ★★★ Woher kommt das Wasser aus unserem Wasserhahn? Beschreibe den Weg. => Grund- oder Oberflächenwasser, Brunnen, Wasserwerk, Leitungen
+- ★★★ Wie entsteht Sprudelwasser in der Natur? => Wasser sickert durch Erdschichten und nimmt Mineralstoffe auf; aus Vulkangestein steigt Kohlensäure auf und löst sich unter Druck im Wasser.
+
+## Versuche
+### Wie schmeckt Wasser? [[mat mwt:3]]
+Leitungswasser, Mineralwasser still und Mineralwasser mit viel Kohlensäure nacheinander probieren. Dabei alle Sinne einsetzen: **sehen, riechen, hören, mit der Zunge fühlen, schmecken**. Die Kinder beschreiben ihre Eindrücke (zum Beispiel kalt, kitzelt, kribbelt, weich, klar, trüb, spritzig, prickelnd, salzig) und bewerten die Wässer. Hygiene: vorher Hände waschen, jedes Kind hat einen eigenen Becher. [[sas 10]] [[mwt 4]]
+
+### Mein Schorlentest [[mat cdl:4]]
+Einen Saft auswählen, einen Becher Saft in die Karaffe geben, denselben Becher dreimal mit Wasser füllen und dazugießen. Mehrere Schorlen herstellen, Aussehen, Geruch und Geschmack vergleichen und mit Sternen bewerten. [[cdl 2]]
+
+### Ist saure Limo süß? [[mat mwt:5]]
+Zwei Gläser Leitungswasser mit 4 Esslöffeln Zucker verrühren (Versuch 1). Im zweiten Ansatz zusätzlich den Saft einer halben Zitrone dazugeben (Versuch 2). Vorher vermuten, dann beide probieren: Die Zitrone versteckt die große Zuckermenge. [[mwt 5]]
+
+### Zucker sichtbar machen [[mat mwt:4]]
+Getränkeverpackungen untersuchen: Zucker pro 100 ml ablesen, in Würfelzucker umrechnen (1 Würfel = 3 g) und die passende Anzahl Würfel neben die Verpackung legen. [[mwt 5]]
+
+## Rezepte
+:::rezept Saftschorle selbst gemischt [[mat cdl:4]]
+herd: nein
+gruppe: Getränke
+:::
+
+## Unterrichtsideen
+### Clevere Durstlöscher (1–2 Stunden, ab Klasse 1) [[cdl 1–2]]
+- **Einstieg:** Eine Karaffe Wasser wie einen Schatz verstecken. Hinweise: Er ist durchsichtig; ohne ihn gäbe es kein Leben auf der Erde; wir brauchen ihn zum Zähneputzen.
+- **Erarbeitung:** Trinkgewohnheiten beobachten [[mat cdl:1]], erkennen, warum Trinken wichtig ist (Geheimsätze) [[mat cdl:2]], Wässer und Schorlen mit allen Sinnen testen [[mat cdl:3]] [[mat cdl:4]].
+- **Transfer:** Das Getränkeangebot der Schule untersuchen und Verbesserungen überlegen (Blatt „Trinken in der Schule“).
+- **Weiterführung:** Im Winter warme, ungesüßte Früchtetees zubereiten; Wasser mit Zitrone, Orange oder Minze „verzaubern“; Zuckergehalt beliebter Getränke mit Zuckerwürfeln darstellen.
+
+### Projekttag: Mission Wasser trinken [[mwt 4–7]]
+Die Kinder hinterfragen ihre Getränkeauswahl, entdecken das Wassertrinken neu und tragen es in die Schule. Bausteine (Auswahl und Reihenfolge frei):
+- **Ins Thema einsteigen:** Warum ist Trinken so wichtig? Impulsfragen, Bilder zum Ausmalen [[mat mwt:2]]. Was trinkt ihr? Verpackungen von Wasser, Saft, Eistee, Cola, Limo zeigen und über Vorlieben und Aufmachung sprechen.
+- **Ausprobieren:** Wässer verkosten [[mat mwt:3]]; eigene Getränke kreieren (zum Beispiel Orange-Ingwer, Zitrone-Melisse-Minze, Apfel-Zimt, Orange-Rosmarin) und ihnen einen Namen geben.
+- **Erkunden:** Zucker in Getränken [[mat mwt:4]], Süß-Sauer-Versuch [[mat mwt:5]], zwei Gruppen schauen je einen Kurzfilm zu Trink- und Mineralwasser und stellen sich die Ergebnisse vor [[mat mwt:6]] [[mat mwt:7]], Exkursion zu Wasserwerk, Kläranlage, Quelle oder Stausee.
+- **Einweg oder Mehrweg?** Bewegungsspiel mit Karten: Die Kinder suchen ihr Pärchen (Verpackung und Eigenschaften); Ampelfarben zeigen, was eher gut oder schlecht für die Umwelt ist [[mat mwt:8]].
+- **Dokumentationsfilm:** Drei Gruppen (Klassenzimmer, Mensa, Schulgelände) filmen, wann, wo und wie man an Getränke kommt [[mat mwt:9]]. Vorher klären, ob gefilmt werden darf; niemand muss gefilmt werden.
+- **Abschluss:** Film zeigen, Zuckerausstellung, Verkaufsaktion oder Verkostung eigener Getränke mit Klebepunkten.
+- Einladungsvorlage für die Mission: [[mat mwt:1]]
+
+### Feinschmeckerstunde Wasser (Kita, Klasse 1–2) [[sas 10–11]]
+Hände waschen, Schatzsuche nach der Wasserkaraffe, Sinnesschulung mit Leitungs- und Mineralwasser, Wasser „verzaubern“ (Zitronensaft, Schorlen 1 : 3), Getränkebausteine in der Ernährungspyramide zählen. Ideen: Eiswürfel mit Minze oder Fruchtstücken einfrieren und beobachten, was im Glas passiert; im Winter Früchtetee verfeinern; bunte Becher machen Wasser attraktiver.
+
+## Spiele und Methoden
+- **Schatzsuche:** Wasserkaraffe verstecken; wer sie findet, verrät sie nicht. [[sas 10]]
+- **Verpackungs-Pärchen:** Karten mit Verpackungen und Eigenschaften, Pärchen finden. [[mat mwt:8]]
+- **Zuckerausstellung:** Getränke mit der passenden Zahl Würfelzucker aufbauen. [[mwt 7]]
+- **Wörterspeicher Sinne:** Vor dem Probieren Beschreibungen sammeln (kribbelt, kitzelt, kalt, weich, spritzig, salzig). [[sas 11]]
+
+## Differenzierung
+- **Hilfen:** Wörterspeicher mit Geschmacks- und Fühlwörtern, Bildkarten der Getränke, Umrechnen mit echten Zuckerwürfeln.
+- **Fordern:** Zucker pro Flasche statt pro 100 ml berechnen, Getränke nach Zuckergehalt ordnen, Interview für den Dokumentationsfilm vorbereiten.
+- **Klasse 1–2:** Schatzsuche, Wasserverkostung, Schorle mischen. **Klasse 3–4:** Zuckerrechnung, Süß-Sauer-Versuch, Herkunft von Trink- und Mineralwasser.
+
+## Wortschatz
+- Durstlöscher: Getränk, das den Durst stillt, ohne viel Energie zu liefern
+- Leitungswasser: Trinkwasser aus dem Wasserhahn
+- Mineralwasser: Wasser aus der Tiefe, das Mineralstoffe aus den Erdschichten enthält
+- Kohlensäure: Gas, das Wasser sprudeln lässt
+- Schorle: Saft mit Wasser gemischt (1 Teil Saft, 3 Teile Wasser)
+- Grundwasser: Wasser im Boden
+- Wasserwerk: Anlage, die Trinkwasser aufbereitet und in die Leitungen pumpt
+- Klärwerk: Anlage, die Abwasser reinigt
+- Mehrweg: Flasche, die oft wieder befüllt wird
+- Einweg: Verpackung, die nur einmal benutzt wird
+
+## Bücher und Medien
+- BZfE: *Clevere Durstlöscher* (Unterrichtsmodul ab Klasse 1) und *Mission: Wasser trinken* (Projekttag) – siehe Literatur
+- Kurzfilme: „Knietzsche trinkt“ (ARD-Mediathek) und Sachgeschichte „Kohlensäure“ (Die Sendung mit der Maus) – im Heft *Mission: Wasser trinken* verlinkt

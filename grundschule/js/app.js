@@ -31,9 +31,9 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   if (/^pr-ls-/.test(id)) return "Lernsituation";
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
-const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards"];
+const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "fehler", "kinder", "bilder", "werkzeug", "aufgaben", "versuche", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards"];
 const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
-  aufgaben: "Aufgaben", versuche: "Versuche", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards" };
+  aufgaben: "Aufgaben", versuche: "Versuche", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards" };
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -275,7 +275,7 @@ async function zeigeThema(fach, id) {
   $("#notizKnopf").onclick = () => { $("#notiz").classList.toggle("offen"); if ($("#notiz").classList.contains("offen")) $("#notiz textarea").focus(); };
   if (notiz) $("#notiz").classList.remove("offen");
   $("#notiz textarea").oninput = e => { ls.set("notiz." + key, e.target.value); $("#notizKnopf").classList.toggle("an", !!e.target.value.trim()); };
-  $$('.abschnitt[data-key="versuche"] .text').forEach(box => {
+  $$('.abschnitt[data-key="versuche"] .text, .abschnitt[data-key="ideen"] .text').forEach(box => {
     if (!box.querySelector("h4")) return;
     const karten = document.createElement("div"); karten.className = "versuch-karten";
     let k = null;
@@ -294,7 +294,7 @@ async function zeigeThema(fach, id) {
     };
     $$(".rz-f", box).forEach(b => b.onclick = e => { e.stopPropagation(); const f = b.dataset.f; an.has(f) ? an.delete(f) : an.add(f); b.classList.toggle("an", an.has(f)); filtern(); });
   });
-  $$('.abschnitt[data-key="versuche"] .versuch').forEach(k => {
+  $$('.abschnitt[data-key="versuche"] .versuch, .abschnitt[data-key="ideen"] .versuch').forEach(k => {
     const ref = [...k.querySelectorAll(".quelle[data-buch]")].map(q => q.dataset.buch.split("|")).find(([id, r]) => (id === "lkbm" || r.includes(":")) && Z.mat?.[r])?.[1];
     if (!ref || !Z.mat?.[ref]) return;
     const b = document.createElement("button"); b.className = "mat-blatt"; b.dataset.matblatt = ref;
