@@ -295,7 +295,7 @@ baustein("geobrett", {
   f: [{ t: "wahl", k: "aufbau", l: "Aufgabe", o: [["nachspannen", "Nachspannen"], ["flaeche", "Fläche bestimmen"], ["ecken", "Ecken und Kanten zählen"], ["erfinden", "Figuren erfinden"]], gen: true },
     { t: "wahl", k: "brett", l: "Geobrett", o: [["3", "3 × 3"], ["4", "4 × 4"], ["5", "5 × 5"]], gen: true },
     { t: "an", k: "eigeneAn", l: "Eigene Figuren spannen", gen: true, wenn: d => d.aufbau !== "erfinden" },
-    { t: "eigen", k: "gbFig", l: "Figuren auf dem Geobrett", wenn: d => d.aufbau !== "erfinden" && !!d.eigeneAn, html: d => AB.figEd.html(d, "gbFig", { w: (+d.brett || 5) - 1, h: (+d.brett || 5) - 1, wort: "Figur" }) },
+    { t: "eigen", k: "gbFig", l: "Figuren auf dem Geobrett", wenn: d => d.aufbau !== "erfinden" && !!d.eigeneAn, html: d => AB.figEd.html(d, "gbFig", { w: (+d.brett || 5) - 1, h: (+d.brett || 5) - 1, wort: "Figur", brett: true }) },
     { t: "wahl", k: "stufe", l: "Figuren", o: [["leicht", "Gerade Kanten"], ["mittel", "Auch schräge Kanten"], ["knifflig", "Mit Einbuchtungen"]], gen: true, wenn: d => d.aufbau !== "erfinden" && !d.eigeneAn },
     { t: "an", k: "zEcken", l: "Zusätzlich: Ecken und Kanten zählen", gen: true, wenn: d => d.aufbau === "nachspannen" || d.aufbau === "flaeche" },
     { t: "an", k: "zFlaeche", l: "Zusätzlich: Fläche bestimmen", gen: true, wenn: d => d.aufbau === "nachspannen" || d.aufbau === "ecken" },
