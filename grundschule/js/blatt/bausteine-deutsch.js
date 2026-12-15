@@ -799,17 +799,22 @@ const ANW = { verlaengern: "Verlängere das Wort. Setze den richtigen Buchstaben
   a_beweis: "Ich suche zu jedem markierten Wort ein verwandtes Wort mit a oder au und schreibe es auf." };
 /* Schlüssel für Wortliste und Aufgabenstellung: „Mit Beweis“ (Pfeil, Silbenbögen, Kästchen – ssf S. 24, 28/29) hat eigene Listen */
 const schl = d => d.modus === "wortfamilie" ? "wortfamilie" : d.beweis ? (d.modus === "ableiten" ? "a_beweis" : "v_" + (d.form || "nomen")) : d.modus;
-const BEW_PFEIL = { v_nomen: "Mehrzahl bilden", v_verb: "kommt von", v_adjektiv: "Vergleichsstufe bilden", a_beweis: "kommt von" };
+const BEW_PFEIL = { v_nomen: "Mehrzahl bilden", v_verb: "kommt von", v_adjektiv: "Vergleichsstufe bilden", a_beweis: "kommt von" }, BEW_ALSO = "also";
+/* feste Zeichentexte (nicht als „anw“) für die Übersetzungsprüfung: tools/sprachen_pruefen.py liest AB.festeTexte */
+AB.festeTexte = [...(AB.festeTexte || []), ...new Set([...Object.values(BEW_PFEIL), BEW_ALSO])];
 /* „Mit Beweis“ (ssf S. 24, 28/29): Wort – Pfeil – verlängerte bzw. verwandte Form mit Silbenbögen – „also“ – Kästchen für den Buchstaben */
 function beweisZeilen(d, c, items) {
   const fs = c.size, o = { fam: c.fam, size: fs }, kl = { fam: c.fam, size: fs * .6 }, lab = BEW_PFEIL[schl(d)] || "kommt von";
+  /* Fremdsprache des Blatts: Pfeilbeschriftung und „also“ übersetzt – „zusatz“: Deutsch bleibt, Übersetzung klein darunter; „nur“: nur die Übersetzung */
+  const SPR = AB.blattSprache?.(c), uebs = t => SPR ? AB.uebersetze(t, SPR.code) : null, uL = uebs(lab), uA = uebs(BEW_ALSO), nur = !!SPR?.nur;
+  const uBr = (u, sz) => AB.mess(u.t, u.fam, sz), zsz = fs * .42;
   const zl = items.map(z0 => {
     const [a, b] = z0.split("=").map(x => (x || "").trim()), m = /\[(.+?)\]/.exec(a);
     const letter = (m ? m[1] : a.slice(-1)).toLowerCase();
     return { w: a.replace(/\[(.+?)\]/, "$1"), letter, form: b, wahl: /äu|eu/.test(letter) ? "äu/eu" : /ä|e/.test(letter) ? "ä/e" : AUSLAUT[letter] || "" };
   });
-  const wW = Math.max(...zl.map(z => txtBreite(z.w, o))), labW = txtBreite(lab, kl) + 8, fW = Math.max(30, ...zl.map(z => txtBreite(z.form, o) + 7 + AB.silben(z.form).length * 1.2));
-  const alsoW = txtBreite("also", kl) + 1.5, bW = Math.max(9, ...zl.map(z => txtBreite(z.letter, o) + 5)), bH = fs * PT * 2;
+  const wW = Math.max(...zl.map(z => txtBreite(z.w, o))), labW = uL && nur ? Math.min(46, uBr(uL, kl.size)) + 8 : Math.max(txtBreite(lab, kl) + 8, uL ? Math.min(30, uBr(uL, zsz)) + 4 : 0), fW = Math.max(30, ...zl.map(z => txtBreite(z.form, o) + 7 + AB.silben(z.form).length * 1.2));
+  const alsoW = uA && nur ? uBr(uA, kl.size) + 1.5 : Math.max(txtBreite(BEW_ALSO, kl) + 1.5, uA ? Math.min(16, uBr(uA, zsz)) + 1.5 : 0), bW = Math.max(9, ...zl.map(z => txtBreite(z.letter, o) + 5)), bH = fs * PT * 2;
   const frei = Math.max(0, c.w - (wW + labW + fW + alsoW + bW)), g = Math.min(8, frei / 4);
   const xL = wW + g, xF = xL + labW + g, xA = xF + fW + g, xB = xA + alsoW + g * .6;
   const rh = fs * PT * 3.4; let svg = "";
@@ -819,13 +824,15 @@ function beweisZeilen(d, c, items) {
     if (d.modus === "ableiten") svg += S.rect(-1, bl - fs * PT * .95, txtBreite(z.w, o) + 2, fs * PT * 1.45, { fill: "#fff4b8", farbe: "none", rx: 1 });   // „markiertes“ Wort
     svg += txt(0, bl, z.w, o);
     const ah = fs * PT * 1.5, ay = bl - fs * PT * .38 - ah / 2;
-    svg += S.pfad(`M${r2(xL)} ${r2(ay)}H${r2(xL + labW - 3.5)}L${r2(xL + labW)} ${r2(ay + ah / 2)}L${r2(xL + labW - 3.5)} ${r2(ay + ah)}H${r2(xL)}Z`, { fill: "#eef4fd", farbe: "#2d6cdf", d: .35 }) + txt(xL + 2, ay + ah * .68, lab, { ...kl, farbe: "#2d6cdf" });
+    svg += S.pfad(`M${r2(xL)} ${r2(ay)}H${r2(xL + labW - 3.5)}L${r2(xL + labW)} ${r2(ay + ah / 2)}L${r2(xL + labW - 3.5)} ${r2(ay + ah)}H${r2(xL)}Z`, { fill: "#eef4fd", farbe: "#2d6cdf", d: .35 }) + (uL && nur ? AB.uebersetzungSvg(uL, { x0: xL + 2, y0: ay + ah * .68 - kl.size * PT * .9, w: labW - 5, size: kl.size, farbe: "#2d6cdf", code: SPR.code, mitte: true }).svg : txt(xL + 2, ay + ah * .68, lab, { ...kl, farbe: "#2d6cdf" }))
+      + (uL && !nur ? AB.uebersetzungSvg(uL, { x0: xL, y0: ay + ah + .3, w: labW, size: zsz, farbe: "#6b7785", code: SPR.code, mitte: true }).svg : "");
     svg += S.linie(xF, bl + 1, xF + fW, bl + 1, { d: .3 });
     if (c.loes) {
       const bw = sb.map(t => txtBreite(t, o)), gesamt = bw.reduce((a, b) => a + b, 0) + (n - 1) * 1.6; let xp = xF + (fW - gesamt) / 2;
       sb.forEach((t, k) => { svg += txt(xp, bl, t, { ...o, farbe: L }) + boegen(xp, xp + bw[k], bl + 1.7); xp += bw[k] + 1.6; });
     } else { const sw = fW / n; for (let k = 0; k < n; k++) svg += boegen(xF + k * sw + .6, xF + (k + 1) * sw - .6, bl + 1.7); }
-    svg += txt(xA, bl, "also", { ...kl, farbe: FARBE.grau });
+    svg += uA && nur ? AB.uebersetzungSvg(uA, { x0: xA, y0: bl - kl.size * PT * .9, w: alsoW, size: kl.size, farbe: FARBE.grau, code: SPR.code, mitte: true }).svg : txt(xA, bl, BEW_ALSO, { ...kl, farbe: FARBE.grau });
+    if (uA && !nur) svg += AB.uebersetzungSvg(uA, { x0: xA, y0: bl + .6, w: alsoW, size: zsz, farbe: "#6b7785", code: SPR.code, mitte: true }).svg;
     const by = bl - fs * PT * .38 - bH / 2;
     svg += S.rect(xB, by, bW, bH, { d: .45, rx: 1.8, farbe: "#2d6cdf" });
     if (d.hinweis && z.wahl) svg += txt(xB + bW / 2, by - .8, z.wahl, { ...kl, size: fs * .5, farbe: FARBE.grau, anchor: "mitte" });
