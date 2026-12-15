@@ -13,7 +13,7 @@ Die vier Bücher sind sehr verschieden. Deshalb bekommt jedes **eine eigene Roll
 | `gsg` | Die Grundschulgrammatik (Holzwarth-Raether/Müller-Wolfangel, Duden 2013), 148 S., Textebene vorhanden | Nachschlage-Grammatik ab Kl. 2: Wortarten (S. 8–71), Wortbildung (72–83), Satzbildung (84–123), Zusammenfassungen als Schaubilder (124–135), lateinische Fachbegriffe (136–139). **Keine Aufgaben.** Viele Szenenbilder mit beschrifteten Dingen, Beispielgeschichten, gelbe Merkzettel | **Sachanalyse und Regeln:** belegte Sachinfo der Themen „Sprache untersuchen“, Merkkästen für Arbeitsblätter, Übersichten, Fachbegriffe-Werkzeug |
 | `ssf` | So schreibe ich fehlerfrei in der Grundschule (Holzwarth-Raether/Neidthardt, Duden 2016, 3. Aufl.), 80 S. A4, Textebene vorhanden | Übungsheft zu **fünf** Strategien: Mitsprechen (6–17), Nachdenken (18–33), Merken (34–43), Nachschlagen (44–59), Kontrollieren (60–69); je Strategie Doppelseite mit Erklärung, rund 50 Übungen, 5 Diktate; Lösungen (70–77), Fachbegriffe (78), Kontrollkarte (79) | **Aufgaben und Methode:** Übungen als echte Bausteine, Strategie-Doppelseiten als Sachinfo, Übetechniken (Merkzettel, Lernplakat, Lernkartei, Merkheft, Eselsbrücken) als Methoden |
 | `gwb` | Das Grundschulwörterbuch (Duden 2012, 6. Aufl.), 256 S., Textebene vorhanden | 11 500 Wörter mit Artikel, Mehrzahl, Trennstrichen, Verbform, Nebeneinträgen (Wortfamilie) (8–201); So schlägst du nach (5–7); Rechtschreibstrategien (202–205); Merkwörter (206–207); „Sag es besser“ – Wortfelder (208–215); schwierige Verbformen (216–222); Bildwörterbuch Englisch/Französisch (224–255, wird nicht übernommen) | **Datengrundlage:** macht „eigene Inhalte mit automatischer Lösung“ möglich; echte Nachschlage-Aufgaben; Wortfelder, Verbformen, Merkwörter als Daten |
-| `mmg` | Mach mit! Eltern-Kind-Lerntraining Grammatik 3./4. Klasse (Clausen, Duden 2012), 112 S., **gescannt, ohne Textebene** | 25 Trainingsrunden mit je rund 8 kurzen, gemischten Aufgaben; jede mit Rubrik (Wortarten · Satzlehre · Wortfamilien/Wortfelder · Vokale/Konsonanten/Doppellaute), Schwierigkeit ★ bis ★★★ und Lösung; je Runde eine Rätsel-/Bastelseite; Elternleitfaden mit Spielideen (6–11) und Fachbegriffe-Tabelle (12–13) | **Aufgabenkartei:** rund 200 Kurzaufgaben mit drei Schwierigkeitsstufen → Differenzierung, tägliche Übung; Spielideen für die Themenseiten |
+| `mmg` | Mach mit! Eltern-Kind-Lerntraining Grammatik 3./4. Klasse (Clausen, Duden 2012), 112 S., **gescannt, ohne Textebene** | 25 Trainingsrunden mit je rund 8 kurzen, gemischten Aufgaben; jede mit Rubrik (Wortarten · Satzlehre · Wortfamilien/Wortfelder · Vokale/Konsonanten/Doppellaute), Schwierigkeit ★ bis ★★★ und Lösung; je Runde eine Rätsel-/Bastelseite; Elternleitfaden mit Spielideen (6–11) und Fachbegriffe-Tabelle (12–13) | **Kurzaufgaben:** rund 200 Aufgaben mit drei Schwierigkeitsstufen, einsortiert in die Sammlungen der Bereiche (Abschnitt 6); Spielideen für die Themenseiten |
 
 Texterkennung für `mmg`: `tesseract -l deu` ist installiert; jede Aufgabe danach am Seitenbild gegenlesen (Kursivschrift und kleine Lösungszeilen sind fehleranfällig).
 
@@ -101,17 +101,31 @@ Vor jedem Punkt prüfen, ob der Baustein es schon kann – dann nur Daten ergän
 - [ ] `strategien`: System-Feld (E2), Strategie-Zeichen an anderen Rechtschreib-Bausteinen einblendbar (Schalter „Strategie-Zeichen zeigen“).
 - [ ] **Kontrollkarte** (ssf 79) und **Lernkartei-/Merkzettel-Vorlagen** (ssf 36–41): als Karten in der Sammlung von *Rechtschreiben*, Gruppe „Üben und Kontrollieren“ – eigene Gestaltung zum Ausschneiden, Text bearbeitbar.
 
-## 6. Der eine neue Baustein: „Grammatik-Runde“ (`runde`, Sprache untersuchen)
+## 6. Kurzaufgaben aus `mmg` – ohne neue Zeile in der Bausteinliste
 
-Aus `mmg`: kurze, gemischte Aufgaben in drei Schwierigkeitsstufen – genau das, was im Editor fehlt (tägliche Übung, Wochenplan, Einstieg, Differenzierung).
+Aus `mmg`: rund 200 kurze Aufgaben mit Schwierigkeit ★ bis ★★★ – gut für tägliche Übung, Wochenplan, Einstieg, Differenzierung. Sie bekommen **keinen eigenen Eintrag** in der Liste (Entscheidung 15.12.2026; sonst wäre es ein Eintrag nach Quelle, gegen `ORDNUNG_BAUSTEINE.md`). Sie stehen dort, wo man sie sucht:
 
-- [ ] **Daten** `js/blatt/kartei/grammatik.js`: je Aufgabe `{ id, runde, rubrik, thema, sterne, text, loesung, form }`. `thema` = Portal-Thema, `form` = wie geantwortet wird (Zeile · mehrere Zeilen · im Satz markieren · ankreuzen · Tabelle). Aufgabentext wortgetreu. Lösungen aus dem Buch übernehmen und gegenprüfen; Fehler/Unstimmigkeiten notieren.
-- [ ] **Nicht in die Kartei:** Aufgaben, die nur mündlich im Gespräch funktionieren, und Lehrerwissen ohne Grundschulbezug (Abschlussliste mit Grund).
-- [ ] **Baustein:** n Kurzaufgaben untereinander, jede mit Sternen (abschaltbar) und passender Antwortfläche. Felder: Themen (Mehrfachwahl, Standard: Thema des Blatts), Schwierigkeit (★ · ★★ · ★★★ · gemischt · aufsteigend), Anzahl, „selbst auswählen“ (Liste mit Haken), Würfel, Lösung, „Erstes als Beispiel ausfüllen“, eigene Aufgaben (Text + Lösung + Form). Alle Tool-Regeln (Schmalziehen, Lesehilfe, Übersetzung, Word).
-- [ ] **Differenzierung:** Knopf „Drei Fassungen“ erzeugt dasselbe Blatt in ★, ★★, ★★★ (gleiche Themen, gleiche Anzahl) – nutzt die vorhandene Differenzierungs-Mechanik des Editors, falls vorhanden; sonst als drei Blätter in „Meine Blätter“.
-- [ ] **Karten-Fassung:** Option „als Aufgabenkarten“ (4 oder 8 je Seite zum Ausschneiden, Lösung auf der Rückseite bzw. Lösungsblatt) – für Kartei, Stationen, Blitzrunde.
-- [ ] Wo eine Kartei-Aufgabe genau einem vorhandenen Baustein entspricht (z. B. „Setze in die 1. Vergangenheit“), im Auswahl-Pop-up ein kleiner Verweis „mehr davon: Zeitformen“ – kein Doppelbau.
-- [ ] Die **Rätselseiten** („Die Seite für dich“): nur Sprachrätsel, für die es einen Baustein gibt (Silbenrätsel, Buchstabensalat/Suchsel, Treppenrätsel als `kreuzwort`), als Karten in der Sammlung von *Sprache untersuchen*, Gruppe „Rätsel“. Basteln, Rezepte, Bewegungsspiele, Bilderrätsel mit Buchbildern: nicht übernehmen.
+```
+Deutsch
+ Sprache untersuchen
+   ▸ Arbeitsblätter        ← Sammlung (gibt es schon)
+       Chips:  Nomen · Verben · Adjektive · Pronomen · Satzglieder · Satzarten · …
+       Ansicht: Blätter | Einzelne Aufgaben | Regeln und Übersichten
+       Filter:  ★ ★★ ★★★   Klasse 1/2 · 3 · 4
+ Rechtschreiben
+   ▸ Arbeitsblätter        ← Kurzaufgaben „Vokale/Konsonanten/Doppellaute“ hier
+```
+
+- [ ] **Einsortieren:** Jede Aufgabe kommt nach ihrem Inhalt in die Sammlung ihres Bereichs (Rubrik „Wortarten“/„Satzlehre“ → *Sprache untersuchen*, „Vokale/Konsonanten/Doppellaute“ → *Rechtschreiben*, „Wortfamilien/Wortfelder“ → je nach Aufgabe) und dort unter den Chip ihres Themas. Klasse 3/4 (wie im Buch).
+- [ ] **Im Pop-up, Ansicht „Einzelne Aufgaben“:** Karte je Aufgabe mit Sternen, Marke „Kurz“; Sterne-Filter (★ · ★★ · ★★★) neben dem Klassen-Umschalter.
+- [ ] **Mehrere zusammen einfügen:** Mehrfachauswahl → Knopf „Als eine Übung einfügen“ setzt die gewählten Aufgaben als **einen** Baustein „Kurzaufgaben“ untereinander aufs Blatt (eine Aufgabenstellung, durchnummeriert, Sterne abschaltbar, passende Antwortfläche je Aufgabe). Ohne diesen Knopf kommt jede als eigener Baustein.
+- [ ] **Zufall ohne Suchen:** Knopf „Mischen“ im Pop-up: Anzahl, Sterne, Chips wählen → fertiger Kurzaufgaben-Baustein. Auf dem Blatt danach Würfel (neu mischen mit denselben Einstellungen), Anzahl ändern, einzelne Aufgabe tauschen, eigene Aufgabe (Text + Lösung + Antwortform) dazuschreiben.
+- [ ] **Differenzierung:** am Kurzaufgaben-Baustein „Drei Fassungen“ – dasselbe Blatt in ★, ★★, ★★★ (nutzt die Differenzierungs-Mechanik des Editors, falls vorhanden; sonst drei Blätter in „Meine Blätter“).
+- [ ] **Karten-Fassung:** Option „als Aufgabenkarten“ (4 oder 8 je Seite zum Ausschneiden, Lösungsblatt) – für Kartei, Stationen, Blitzrunde.
+- [ ] Der Baustein-Typ „Kurzaufgaben“ selbst steht **nicht** in der Liste; man erreicht ihn nur über die Sammlungen (und Suche/Browser, die dieselben Einträge zeigen).
+- [ ] **Daten** `js/blatt/kartei/grammatik.js`: `{ id, runde, rubrik, bereich, thema, sterne, text, loesung, form }`, Text wortgetreu, Lösung aus dem Buch gegengeprüft. Nicht übernommen: Aufgaben, die nur im Gespräch funktionieren (Abschlussliste mit Grund).
+- [ ] Wo eine Aufgabe genau einem vorhandenen Format entspricht (z. B. „Setze in die 1. Vergangenheit“), ist sie zusätzlich als dieses Format einfügbar (Verweis auf der Karte) – kein Doppelbau.
+- [ ] **Rätselseiten** („Die Seite für dich“): nur Sprachrätsel, für die es einen Baustein gibt (Silbenrätsel, Buchstabensalat/Suchsel, Treppenrätsel als `kreuzwort`), als Karten unter Chip „Rätsel“. Basteln, Rezepte, Bewegungsspiele: nicht übernehmen.
 
 ## 7. Die Übungen aus `ssf` als Blätter (wie BWGS)
 
@@ -127,16 +141,16 @@ Maßstab: Was in den Büchern steht und auf einem Arbeitsblatt Sinn ergibt, muss
 - [ ] **Sprachmaterial der Grammatik als Inhalte:** Die Beispielsätze und -wörter aus `gsg` (je Kapitel) werden auswählbare Inhaltssätze in den vorhandenen Bausteinen – Satzglieder bestimmen/umstellen, Zeitformen umsetzen, Wortarten markieren, Fälle, Steigerung, Pronomen ersetzen, Satzarten, Haupt-/Nebensatz verbinden. Auswahl im Baustein: „Sätze: Zufall · Duden Grammatik: <Kapitel> · eigene“. Lösung kommt aus dem Baustein, mit dem Buch gegengeprüft.
 - [ ] **Szenenbilder als Bildaufgaben:** Bilder mit beschrifteten Dingen (z. B. Wartezimmer mit Nomen, gsg 10) als Bildsätze für „Bild und Wort“/Beschriften (Wörter mit Artikel aus dem Buch) und als Schreibanlass (`bild` + `linien`); Bildergeschichten-Bilder für `bildergeschichte`.
 - [ ] **Originalseiten zusätzlich:** Weil die Originale im Repo liegen (E1), gibt es jede Übungsseite aus `ssf` und jede Runde aus `mmg` auch als Originalseite (Umschalter „Einzeln | Ganze Seiten“ im Pop-up, wie bei den Textaufgaben). Die nachgebauten Bausteine bleiben der Standard.
-- [ ] **Jede Kartei-Aufgabe aus `mmg` einzeln:** in der Grammatik-Runde frei auswählbar und – wo sie genau einem vorhandenen Format entspricht – zusätzlich als dieses Format einfügbar (gleiche Daten, kein Doppelbau).
+- [ ] **Jede Kartei-Aufgabe aus `mmg` einzeln:** in der Sammlung ihres Bereichs frei auswählbar und – wo sie genau einem vorhandenen Format entspricht – zusätzlich als dieses Format einfügbar (gleiche Daten, kein Doppelbau).
 - [ ] **Wörterbuch-Daten überall, wo Wörter gebraucht werden:** Nachschlagen für eigene Wörter (5.3) in allen Deutsch-Bausteinen mit Wortlisten, nicht nur in den genannten.
 - [ ] **Abschluss-Abgleich Baustein für Baustein:** Tabelle je Buch mit jedem Kapitel bzw. jeder Übung → welcher Baustein/Modus/Inhaltssatz, oder „nur Portal, weil …“ bzw. „entfällt, weil …“. Diese Liste bekommt Moritz zur Prüfung; was dort ohne guten Grund „nur Portal“ ist, wird nachgebaut.
-- [ ] Dabei gilt weiter: keine schwachen Aufgaben erzwingen, die Bausteinliste wächst nur um „Grammatik-Runde“; alles andere steckt in Modi, Inhaltssätzen und den Sammlungen der Bereiche.
+- [ ] Dabei gilt weiter: keine schwachen Aufgaben erzwingen, die Bausteinliste wächst nicht; alles steckt in Modi, Inhaltssätzen und den Sammlungen der Bereiche.
 
 ## 8. Damit es übersichtlich bleibt
 
-- Bausteinliste Deutsch: **+1 Zeile** (Grammatik-Runde). Sammlungen wachsen innen: *Sprache untersuchen* bekommt Gruppen „Regeln“, „Rätsel“ und mehr „Merkblätter“; *Rechtschreiben* bekommt die Strategie-Chips und „Üben und Kontrollieren“.
+- Bausteinliste Deutsch: **unverändert lang**. Sammlungen wachsen innen: *Sprache untersuchen* bekommt Gruppen „Regeln“, „Rätsel“ und mehr „Merkblätter“; *Rechtschreiben* bekommt die Strategie-Chips und „Üben und Kontrollieren“.
 - [ ] Im Sammlungs-Pop-up dritte Ansicht **„Regeln und Übersichten“** neben „Blätter | Einzelne Aufgaben“, damit Karten und Blätter nicht durcheinanderstehen. Bei mehr als einer Quelle in einer Sammlung: kleiner Quellen-Filter rechts neben der Suche (Standard: alle) – die Ordnung bleibt Bereich → Unterthema.
-- [ ] `vorschlaege.js`: je Deutsch-Thema höchstens 6 Vorschläge insgesamt; Reihenfolge Merkkasten-Blatt → Übungsblatt → Grammatik-Runde.
+- [ ] `vorschlaege.js`: je Deutsch-Thema höchstens 6 Vorschläge insgesamt; Reihenfolge Merkkasten-Blatt → Übungsblatt → Kurzaufgaben.
 - [ ] Themenseite: im Abschnitt „Aufgaben“ ein Knopf „Arbeitsblatt mit Merkkasten“ (legt Baustein mit eingeschaltetem Kasten an).
 - [ ] Keine Vorlagen unter „Neu“, keine zusätzlichen Untermenüs in der Liste.
 
@@ -147,7 +161,7 @@ Maßstab: Was in den Büchern steht und auf einem Arbeitsblatt Sinn ergibt, muss
 3. Restliche Themen aus `gsg`, Übersichten (4.3, 5.2), Fachbegriffe-Werkzeug, zwei neue Themen.
 4. **Wörterbuch-Daten in die Bausteine** (5.3) – erst Nachschlagen für eigene Inhalte, dann `woerterbuch`-Modi, Wortfelder, Verbformen, Merkwörter.
 5. **Rechtschreiben** aus `ssf`: Themenseite, neue Modi (5.4), Blätter (7).
-6. **Grammatik-Runde** aus `mmg` (6): Texterkennung, Kartei, Baustein, Karten-Fassung, Spielideen.
+6. **Kurzaufgaben** aus `mmg` (6): Texterkennung, Daten, Einsortieren, „Als eine Übung einfügen“, Mischen, Karten-Fassung, Spielideen.
 7. **Prüfen und Abschluss.**
 
 ## 10. Prüfen und Abschluss
