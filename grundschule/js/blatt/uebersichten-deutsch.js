@@ -3,6 +3,7 @@
    Keine neuen Bausteine: jede Übersicht ist eine Überschrift mit einer oder mehreren Tabellen (Baustein „tabelle“), bearbeitbar wie jede Tabelle;
    Farbe der Tabelle abschaltbar (Grau). Es gibt jede Übersicht ausgefüllt (Plakat, Heft) und mit Lücken zum Selbst-Ausfüllen
    (Lösung steht in den eckigen Klammern der Zellen, die Lösungsansicht zeigt sie). Texte und Beispiele wörtlich aus dem Buch.
+   Dazu die „Schwierigen Verbformen“ aus dem Grundschulwörterbuch (gwb S. 216–222, Daten verbformen-daten.js).
    Erscheinen in der Sammlung „Arbeitsblätter · Sprache untersuchen“, Ansicht „Regeln und Übersichten“, Gruppe „Übersichten“ (sammlungen.js). */
 (() => {
 "use strict";
@@ -103,10 +104,19 @@ def("sa-satzformen", "Satzformen", "satzformen einfacher satz zusammengesetzter 
     [L("Relativsatz"), "Der Relativsatz ist ein Nebensatz. Er kann nicht alleine stehen. Er wird durch ein Relativpronomen (bezügliches Fürwort) eingeleitet.\nRelativpronomen sind **der, die, das**.", "Leos Schwester holt die Zeitung, die schon im Briefkasten liegt."],
     [L("Indirekter Fragesatz"), "Der indirekte Fragesatz ist ein Nebensatz. Er kann nicht alleine stehen. Eingeleitet wird er mit den gleichen Fragepronomen und Fragewörtern wie der direkte Fragesatz. Am Ende eines indirekten Fragesatzes steht ein Punkt.", "Einigt euch, wer den Sportteil zuerst liest."]], { kopfSp: true, farbe: "gelb" })]);
 
+/* ---- Schwierige Verbformen: Duden Grundschulwörterbuch (gwb) S. 216–222, je Karte 17 Verben in der Reihenfolge des Buchs (eine Seite);
+   mit Lücken fehlen die 1. und 2. Vergangenheit ---- */
+(() => {
+  const V = AB.VERBFORMEN_GWB || [], N = 17;
+  for (let k = 0; k * N < V.length; k++) { const rows = V.slice(k * N, k * N + N), nm = `Schwierige Verbformen: ${rows[0][0]} – ${rows[rows.length - 1][0]}`;
+    def("verbformen-" + (k + 1), nm, "verben verbformen schwierige unregelmäßige starke tabelle grundform gegenwart vergangenheit präteritum perfekt konjugation gwb 216 217 218 219 220 221 222 " + rows.map(r => r[0]).join(" "), L => [
+      tab([["Grundform", "Gegenwart", "1. Vergangenheit", "2. Vergangenheit"], ...rows.map(r => [r[0], r[1], L(r[2]), L(r[3])])], { kopfSp: true, farbe: "gelb", breiten: "gleich" })]); U[U.length - 1].q = "gwb"; }
+})();
+
 /* Einträge für die Sammlung (Gruppe „Übersichten“): jede Übersicht ausgefüllt und mit Lücken */
 AB.uebersichten = () => U.flatMap(u => [false, true].map(lue => {
   const bs = u.bauen(lue ? t => "[" + t + "]" : t => t, lue).map(b => ({ typ: b.typ, d: JSON.parse(JSON.stringify(b.d)) }));
-  return { id: "u:" + u.id + (lue ? ":lue" : ""), q: "gsg", name: u.name, sub: lue ? "mit Lücken zum Ausfüllen" : "ausgefüllt", tag: "Übersicht", typ: bs[0].typ, d: bs[0].d, bs, titel: u.name,
+  return { id: "u:" + u.id + (lue ? ":lue" : ""), q: u.q || "gsg", name: u.name, sub: lue ? "mit Lücken zum Ausfüllen" : "ausgefüllt", tag: "Übersicht", typ: bs[0].typ, d: bs[0].d, bs, titel: u.name,
     such: ("übersicht auf einen blick merkblatt " + (lue ? "lücken ausfüllen " : "") + u.name + " " + u.such).toLowerCase() };
 }));
 })();

@@ -100,6 +100,7 @@ baustein("schreibplan", {
     { t: "text", k: "wort", l: "Wort", wenn: d => d.art === "akrostichon" },
     { t: "an", k: "hilfen", l: "Hilfen anzeigen", wenn: d => d.art === "elfchen" || d.art === "wfragen" },
     { t: "text", k: "wortspeicher", l: "Wortspeicher (Wörter mit Komma)", wenn: d => d.art === "wfragen" || d.art === "brief" || d.art === "elfchen" },
+    { t: "katwahl", k: "wfSpeicher", l: "Wortspeicher: Wortfeld", get o() { return [["Kein Wortfeld", [["", "ohne Wortfeld"]]], ...(AB.wfGruppen?.() || [])]; }, wenn: d => (d.art === "wfragen" || d.art === "brief" || d.art === "elfchen") && !!AB.wfGruppen },
     { t: "eigen", k: "lupe", l: "Prüfpunkte", wenn: d => d.art === "textlupe", html: d => `<div class="ab-seg mehr raster" style="--sp:1" data-mehrliste="lupe">${LUPE.map(([v, n]) => `<button data-v="${v}" class="${(d.lupe || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
     { t: "zahl", k: "zeilen", l: "Schreibzeilen", min: 2, max: 30, wenn: d => d.art === "brief" },
     { t: "lin", k: "lin", l: "Lineatur" }],
@@ -109,7 +110,7 @@ baustein("schreibplan", {
     let y = 0, svg = ""; const br = [];
     const thema = (lab, wert) => { svg += txt(0, y + 5, lab, { ...o, b: true }); const x0 = txtBreite(lab, { ...o, b: true }) + 3; if (wert) svg += txt(x0, y + 5, wert, o); else svg += S.linie(x0, y + 5.6, Math.min(c.w, x0 + 80), y + 5.6, { d: .3, farbe: "#6f7b87" }); y += 10; };
     const speicher = () => {
-      const w = String(d.wortspeicher || "").split(",").map(s => s.trim()).filter(Boolean); if (!w.length) return;
+      const w = [...String(d.wortspeicher || "").split(",").map(s => s.trim()).filter(Boolean), ...(d.wfSpeicher && AB.wfWoerter ? AB.wfWoerter(d.wfSpeicher) : [])]; if (!w.length) return;   // Wortfeld: Duden Grundschulwörterbuch S. 208–215
       const s = satz([{ t: "Wortspeicher: ", b: true }, { t: w.join(" · ") }], { w: c.w - 6, size: c.size * .9, fam: c.fam, x0: 3, y0: y + 2.5 });
       svg += S.rect(0, y, c.w, s.h + 5, { fill: "#fff8de", farbe: "#e0a400", d: .35, rx: 2 }) + s.svg; y += s.h + 8;
     };
