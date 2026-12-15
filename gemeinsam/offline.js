@@ -16,17 +16,19 @@
   const PAUSE = 15 * 60 * 1000; // so oft wird höchstens beim Repo nachgefragt
 
   // große Bildordner nur auf Wunsch; Startbilder und kleine Ordner (Geld, Mathe, Textaufgaben …) gehören zu den Grundlagen
+  // Vorschaubilder (bilder/_v/…) gehören zum selben Paket wie ihre Originale
+  const ORIGINAL = (p) => p.replace(/^grundschule\/bilder\/_v\//, 'grundschule/bilder/');
   const GROSSE_BILDER = /^grundschule\/bilder\/(material|zeitschriften|sachunterricht|schulgarten|praxis)\//;
   const PAKETE = [
     { id: 'kern', name: 'Grundlagen', info: 'App, Arbeitsblatt-Editor, Inhalte, Mathe', auto: true, passt: (p) => {
       if (['index.html', 'manifest.webmanifest', 'icon.svg'].includes(p)) return true;
       if (p.startsWith('gemeinsam/')) return !p.endsWith('.md');
       if (p.startsWith('mathe/')) return !/\/(tests|docs)\//.test(p) && !/\.md$|package\.json$/.test(p);
-      if (p.startsWith('grundschule/bilder/')) return !GROSSE_BILDER.test(p);
+      if (p.startsWith('grundschule/bilder/')) return !GROSSE_BILDER.test(ORIGINAL(p));
       if (p.startsWith('grundschule/')) return p === 'grundschule/index.html' || /^grundschule\/(css|js|fonts|daten)\//.test(p);
       return false;
     } },
-    { id: 'bilder', name: 'Bilder', info: 'Fotos, Material und Heftbilder der Grundschule', passt: (p) => GROSSE_BILDER.test(p) },
+    { id: 'bilder', name: 'Bilder', info: 'Fotos, Material und Heftbilder der Grundschule', passt: (p) => GROSSE_BILDER.test(ORIGINAL(p)) },
     { id: 'buecher', name: 'Bücher', info: 'Fachbücher als PDF', passt: (p) => p.startsWith('grundschule/literatur/') && p.endsWith('.pdf') },
   ];
   const cacheName = (id) => 'lp-off-' + id;
