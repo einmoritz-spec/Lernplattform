@@ -9,7 +9,7 @@ buch: hgr 9–10, 48–49, 53–54 | ssf 19, 26, 78 | gsg 20, 58, 116, 119–120
 schlagworte: s-Laute, ß, ss, stimmhaft, stimmlos, Eszett, das, dass, Verlängern, Auslautverhärtung
 ---
 ## Sachinfo
-### Stimmhaft und stimmlos [[hgr 53]]
+### Stimmhaft und stimmlos
 Konsonanten unterscheidet man unter anderem in **stimmhaft/weich** und **stimmlos/hart** (*d/t, b/p, g/k, s/ß*): Die Stimmhaftigkeit spürt man am **vibrierenden Kehlkopf**; zugleich entweicht aus dem Mund weniger Luft. Im Flüstern sind alle Konsonanten stimmlos. [[hgr 54]]
 
 Für Kinder heißt das: Das stimmhafte s „summt“ (*Rose, Hase, lesen*), das stimmlose s „zischt“ (*Wasser, Fuß, Haus*). [[ohne Beleg]]
@@ -26,21 +26,23 @@ Nach langem Vokal und nach Diphthong (Doppellaut) wird das scharfe /s/ als **ß*
 
 Beispiele aus dem Grundwortschatz NRW: *außerdem, draußen, Fuß, gießen, groß, grüßen, heißen, Spaß, Straße, süß, weiß* [[hgr 49]]
 
-### Verlängern: s am Wortende [[hgr 10, 53]]
-Am Wort- oder Silbenende werden Konsonanten stimmlos gesprochen; im verlängerten Wort (oft mit *e*) oder in der Verb-Grundform werden sie stimmhaft (**Auslautverhärtung**): *Los – Lose, liest – lesen*. Weil Wortbausteine stets gleich geschrieben werden (morphematisches Prinzip), schreibt man *Los* mit s.
+### Verlängern: s am Wortende
+Als **Auslautverhärtung** werden am Wort- oder Silbenende stimmlos gesprochene Phoneme /p/, /t/ und /k/, /ß/ bezeichnet, die im (oft mit dem Vokal e) verlängerten Wort oder in der Verb-Grundform stimmhaft sind: *Los – Lose, liest – lesen* (ebenso *Sieb – Siebe, Rad – Räder, Weg – Wege, legt – legen*). Dieses Phänomen gehört zum **morphematischen Prinzip**. [[hgr 53]]
+
+Das morphematische Prinzip besteht darin, dass Morpheme, die kleinsten bedeutungstragenden Einheiten der Sprache, stets gleich geschrieben werden, damit Leserinnen und Leser die Bedeutung schnell erfassen können. Deshalb schreibt man *Los* mit s wie in *Lose*. [[hgr 10]]
 
 Das Verlängern zeigt auch, ob s, ss oder ß: *Haus – Häuser* (summt → s), *Fluss – Flüsse* (kurzer Vokal → ss), *Fuß – Füße* (langer Vokal → ß). [[ohne Beleg]]
 
 ### Wechsel im Wortstamm
 Der s-Laut kann im Wortstamm wechseln: *essen – aß*, *fließen – floss*, *wissen – wusste*. Die Schreibung richtet sich nach dem Vokal: lang (*aß* – ß), kurz (*floss* – ss). [[ohne Beleg]]
 
-### das oder dass? [[gsg 20, 58, 116, 119–120]]
+### das oder dass?
 **das** ist
-- ein **Artikel**: *das Hemd* (bestimmter Artikel: *der, die, das*),
-- ein **Demonstrativpronomen** (hinweisendes Fürwort: *der, die, das* wie *dieser, diese, dieses*): *Das wird dann besonders hervorgehoben.*
-- ein **Relativpronomen** (bezügliches Fürwort: *der, die, das*): *Dort hüpft ein Mädchen herum, das auf den Bus wartet.*
+- ein **Artikel**: *das Hemd* (bestimmter Artikel: *der, die, das*), [[gsg 20]]
+- ein **Demonstrativpronomen** (hinweisendes Fürwort: *der, die, das* wie *dieser, diese, dieses*); es zeigt auf etwas oder weist auf etwas Gesagtes hin und kann auch auf einen ganzen Satz hinweisen: *Was, du gehst jetzt in die Stadt? Ja, das habe ich dir doch gesagt.* [[gsg 58, 61]]
+- ein **Relativpronomen** (bezügliches Fürwort: *der, die, das*): *Dort hüpft ein Mädchen herum, das auf den Bus wartet.* [[gsg 120]]
 
-**dass** ist ein **Bindewort** (Konjunktion). Es leitet einen Nebensatz ein; mit den Bindewörtern *dass* und *sodass* wird eine Folge angegeben: *Wir hoffen, dass sich der Einbau lohnt.* Die konjugierte Verbform steht im Nebensatz immer am Ende.
+**dass** ist ein **Bindewort** (Konjunktion). Es leitet einen Nebensatz ein; mit den Bindewörtern *dass* und *sodass* wird eine Folge angegeben: *Wir hoffen, dass sich der Einbau lohnt.* Die konjugierte Verbform steht im Nebensatz immer am Ende. [[gsg 116, 119]]
 
 Hilfreich ist die **Ersatzprobe**: Lässt sich *das* durch *dieses* oder *welches* ersetzen, schreibt man *das*, sonst *dass*. [[ohne Beleg]]
 
@@ -77,9 +79,9 @@ Das ß wird in der Schweiz und in Liechtenstein nicht verwendet; dort schreibt m
 - ★★★ Schreibe 5 Sätze mit *dass*. => individuell
 
 ## Unterrichtsideen
-### Aus der Handreichung [[hgr 20, 53]]
-- **Forscherstunde:** Wortkarten mit ss und ß aus dem Grundwortschatz sortieren lassen – *Erforscht die Wörter! Was fällt euch auf?* (Ablauf wie bei der Forscherstunde zu Doppelkonsonanten).
-- **Kehlkopf fühlen:** Hand an den Hals legen und *s* summen und zischen – die Stimmhaftigkeit spürt man am vibrierenden Kehlkopf; im Flüstern ist alles stimmlos.
+### Aus der Handreichung
+- **Forscherstunde:** Die Handreichung beschreibt die Forscherstunde am Beispiel der Doppelkonsonanten (Auftrag: *Erforscht die Wörter! Was fällt euch auf und was denkt ihr darüber?*). [[hgr 20]] Übertragen auf die s-Laute: Wortkarten mit ss und ß aus dem Grundwortschatz sortieren lassen. [[ohne Beleg]]
+- **Kehlkopf fühlen:** Hand an den Hals legen und *s* summen und zischen – die Stimmhaftigkeit spürt man am vibrierenden Kehlkopf; im Flüstern sind alle Konsonanten stimmlos. [[hgr 54]]
 
 ### Weitere Ideen
 - **s-Laut-Ampel:** Wörter in Gruppen s, ss, ß sortieren. [[ohne Beleg]]
