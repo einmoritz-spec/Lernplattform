@@ -1337,5 +1337,41 @@
  "ssf:5": {
   "titel": "Üben mit Reimen und Eselsbrücken",
   "bild": "bilder/material/ssf-5.webp"
+ },
+ "lsb:1": {
+  "titel": "Mögliche Impulsfragen für das dialogische Lesen",
+  "bild": "bilder/material/lsb-1.webp"
+ },
+ "lsb:2": {
+  "titel": "So geht’s: Mono- und Stereolesen",
+  "bild": "bilder/material/lsb-2.webp"
+ },
+ "lsb:3": {
+  "titel": "So geht’s: Ich-Du-Wir-Würfeln",
+  "bild": "bilder/material/lsb-3.webp"
+ },
+ "lsb:4": {
+  "titel": "So geht’s: Lautlesetandem",
+  "bild": "bilder/material/lsb-4-1.webp",
+  "bilder": [
+   "bilder/material/lsb-4-1.webp",
+   "bilder/material/lsb-4-2.webp"
+  ]
+ },
+ "lsb:5": {
+  "titel": "So geht’s: Chorisches Lesen",
+  "bild": "bilder/material/lsb-5.webp"
+ },
+ "lsb:6": {
+  "titel": "So geht’s: Mitlesen",
+  "bild": "bilder/material/lsb-6.webp"
+ },
+ "lsb:7": {
+  "titel": "So geht’s: Lesetheater",
+  "bild": "bilder/material/lsb-7.webp"
+ },
+ "lsb:8": {
+  "titel": "Expertenkärtchen: Reziprokes Lesen",
+  "bild": "bilder/material/lsb-8.webp"
  }
 }

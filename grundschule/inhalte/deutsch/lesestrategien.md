@@ -5,30 +5,44 @@ klassen: 2, 3, 4
 kurz: Vor, während und nach dem Lesen – Texte gezielt erschließen.
 lehrplan: lsa-d12-lesen-verstehen, lsa-d34-lesen-verstehen, he-d-lesestrategien, he-d-rezipieren, th26-d-15, th10-d-6, kmk-d-le3, kmk-d-le4
 bild: deutsch/lesestrategien.svg
+buch: lsb 5–7, 11–12, 44–46
 schlagworte: Lesestrategien, Leseverstehen, markieren, Schlüsselwörter, Überschriften, Vorwissen, Fragen an den Text, überfliegen, Lesedetektive
 ---
 ## Sachinfo
-### Strategien machen Lesen sichtbar
-Lesestrategien sind **Werkzeuge**, die helfen, Texte **aktiv** zu verstehen. Sie werden explizit vermittelt, vorgemacht (lautes Denken) und in drei Phasen geübt:
-- **Vor dem Lesen:** Überschrift und Bilder betrachten, **Vorwissen** aktivieren („Was weiß ich schon?“), Erwartungen und Fragen formulieren („Worum geht es?“).
-- **Beim Lesen:** abschnittsweise lesen, Zwischenüberschriften finden, unbekannte Wörter klären (Kontext, Nachfragen, Nachschlagen), Schlüsselwörter unterstreichen, Randnotizen machen, Bilder im Kopf entstehen lassen, Fragen stellen.
-- **Nach dem Lesen:** den Inhalt mit eigenen Worten **zusammenfassen**, Fragen beantworten, über den Text sprechen, Meinung bilden, Text mit eigenen Erfahrungen verbinden.
+### Lesestrategien – mentale Werkzeuge [[lsb 5, 11–12]]
+Damit kognitive Ressourcen für das Textverstehen zur Verfügung stehen, müssen Kinder **flüssig lesen** können und komplexere Lesestrategien erlernen. Lesestrategien sind „**mentale Werkzeuge**“, mit denen Verstehensleistungen vor, während und nach dem Lesen unterstützt werden. Damit sie bewusst eingesetzt werden können, müssen sie **systematisch erarbeitet und angewendet** werden; auch der Nutzen der Strategien sollte reflektiert werden.
+- **Vor dem Lesen:** z. B. das **Vorwissen aktivieren**. Über Bilder oder die Überschrift werden erste Vermutungen über den Textinhalt geäußert.
+- **Während des Lesens:** z. B. **Schlüsselbegriffe** markieren oder aufschreiben, Wörter und Textstellen klären, **Überschriften für Abschnitte** schreiben.
+- **Nach dem Lesen:** den Textinhalt z. B. **zusammenfassen**, reflektieren und bewerten.
+
+Zur Einführung kann der **Lesepilot** eingesetzt werden – ein Papierfächer, auf dem die wichtigsten Strategien stehen. Zu Beginn demonstriert die Lehrkraft durch **lautes Denken**, wie ein Text mit den Strategien erschlossen wird. Die Strategien müssen später immer wieder eingesetzt werden (Lesekonferenzen, Teamlesen, reziprokes Lesen, dialogisches Vorlesen) – nur durch wiederkehrendes Üben entwickeln Kinder ein sicheres Textverständnis.
+
+Hintergrund: Im Mehrebenenmodell der Lesekompetenz (Rosebrock/Nix) gehören das Rekodieren und Dekodieren von Wörtern zu den **hierarchieniedrigen** Prozessen (Leseflüssigkeit), Leseverständnis, Kohärenz und Inferenz zu den **hierarchiehohen**. Diese setzen voraus, dass die hierarchieniedrigen Prozesse automatisiert ablaufen. Wer flüssig liest, profitiert von Lesestrategien; sonst zuerst [Leseflüssigkeit](#/thema/deutsch/vorlesen) fördern.
+
+### Wortschatz und Textverstehen [[lsb 6–7]]
+Sind einer Leserin oder einem Leser zu viele Wörter unbekannt, kann ein Text nicht oder nur eingeschränkt verstanden werden. Wichtige **Schlüsselwörter** sollten vorher gemeinsam erarbeitet und in unterschiedlichen Kontexten immer wieder verwendet werden; Glossare helfen. Mehr als höchstens fünf Wörter sollten schriftlich nicht erklärt werden.
 
 ### Lesetechniken (Klasse 3/4)
-**Überfliegendes** Lesen (Worum geht es? Schnell nach Stichwörtern suchen), **selektives** Lesen (gezielt Information suchen), **genaues** Lesen, **Zeilen- und Abschnittslesen**, **Markieren** mit Farben, **Randnotizen**. In Klasse 3/4 kommen **Schlüsselwörter und Stichwortzettel** dazu.
+**Überfliegendes** Lesen (Worum geht es? Schnell nach Stichwörtern suchen), **selektives** Lesen (gezielt Information suchen), **genaues** Lesen, **Zeilen- und Abschnittslesen**, **Markieren** mit Farben, **Randnotizen**. In Klasse 3/4 kommen **Schlüsselwörter und Stichwortzettel** dazu. [[ohne Beleg]]
 
 ### Lautes Denken
-Die Lehrkraft (später die Kinder) denkt beim Lesen **laut**: „Das Wort kenne ich nicht, ich lese weiter und schaue, ob ich es verstehe.“ So lernen Kinder, **Verstehen zu überwachen**.
+Die Lehrkraft (später die Kinder) denkt beim Lesen **laut**: „Das Wort kenne ich nicht, ich lese weiter und schaue, ob ich es verstehe.“ So lernen Kinder, **Verstehen zu überwachen**. [[ohne Beleg]]
 
-### Reziprokes Lesen
-In Vierergruppen: **Zusammenfassen – Fragen stellen – Klären – Vorhersagen**. Die Rollen wechseln. Diese Methode ist gut erforscht und fördert das Verständnis nachweislich.
+### Reziprokes Lesen [[lsb 44–46]]
+Reziprokes Lehren und Lernen (Palincsar & Brown 1984) ist eine kooperative Methode, die sich an Vorgehensweisen orientiert, die gute Leserinnen und Leser automatisch anwenden. Kinder erlernen damit einen aktiven, strategieorientierten Umgang mit **Sach- und Fachtexten**. Vier Strategien:
+- **Vorhersagen treffen** zum weiteren Textinhalt (vor dem Lesen eines neuen Abschnitts) – anhand von Überschrift, Bild oder vorigem Abschnitt; aktiviert das Vorwissen.
+- **Fragen stellen** an den Text (W-Fragen: Wer? Wann? Was? Wo?) – entstehen während des Lesens und wirken verständnisüberwachend.
+- **Unklarheiten beseitigen** (Klären) – unbekannte Wörter und Textstellen gegenseitig erklären oder nachschlagen.
+- **Zusammenfassen** – Was ist der Kern des Abschnitts? Was ist wichtig, was nebensächlich?
 
-> Bekannte Programme nennen die Strategien „Lesedetektive“ mit Symbolen (Lupe, Glühbirne …).
+Die Klasse erarbeitet die Strategien zuerst gemeinsam; dann arbeiten Kleingruppen mit vier bis sechs Kindern. Jedes Kind ist für einen Abschnitt **Experte** für eine Strategie; die Rollenkärtchen wandern nach jedem Abschnitt einen Platz weiter. Strategiekärtchen geben sprachliche Hilfen; unsichere Leser brauchen ausreichend Zeit. Dauer mindestens zehn Minuten. [[mat lsb:8]]
+
+> Lesestrategien sind „mentale Werkzeuge“ für das Verstehen – vor, während und nach dem Lesen.
 
 ## Typische Fehler
-- Alles markieren.
-- Lesen ohne Ziel.
-- Nur explizite Informationen werden gefunden, Schlussfolgerungen fehlen.
+- Alles markieren. [[ohne Beleg]]
+- Lesen ohne Ziel. [[ohne Beleg]]
+- Nur explizite Informationen werden gefunden, Schlussfolgerungen fehlen. [[ohne Beleg]]
 
 ## Für Kinder
 Bevor du liest: Schau dir die **Überschrift** und die **Bilder** an. Was weißt du schon?
@@ -51,15 +65,14 @@ Danach: Erzähle mit eigenen Worten, worum es ging.
 - ★★★ Vergleiche zwei Texte zum gleichen Thema. => individuell
 
 ## Unterrichtsideen
-- **Lesedetektive mit Strategiekarten:** Karten mit Aufgaben pro Phase.
-- **Lautes Denken:** Die Lehrkraft liest und spricht ihre Gedanken aus. Lehrkraft und Kinder zeigen, wie sie Texte erschließen.
-- **Reziprokes Lesen** in Vierergruppen (Fragen, Klären, Zusammenfassen, Vorhersagen).
-- **Textlupe:** Schlüsselwörter, Überschriften, Abschnitte markieren.
-- **Fragen an den Text:** Wer? Was? Wo? Wann? Warum?
-- **Lesetagebuch:** Fragen, Notizen und Gedanken festhalten.
-- **Textvergleich:** Zwei Texte zum gleichen Thema vergleichen.
-- **Quiz selbst erstellen:** Kinder schreiben Fragen zu einem Text für Mitschüler.
-
+- **Lesedetektive mit Strategiekarten:** Karten mit Aufgaben pro Phase. [[ohne Beleg]]
+- **Lesepilot mit lautem Denken:** Die Lehrkraft zeigt am Papierfächer mit den Strategien, wie sie einen Text erschließt. [[lsb 12]]
+- **Reziprokes Lesen** in Gruppen mit vier bis sechs Kindern, Expertenkärtchen rotieren. [[mat lsb:8]]
+- **Textlupe:** Schlüsselwörter, Überschriften, Abschnitte markieren. [[ohne Beleg]]
+- **Fragen an den Text:** Wer? Was? Wo? Wann? Warum? [[ohne Beleg]]
+- **Lesetagebuch:** Fragen, Notizen und Gedanken festhalten. [[ohne Beleg]]
+- **Textvergleich:** Zwei Texte zum gleichen Thema vergleichen. [[ohne Beleg]]
+- **Quiz selbst erstellen:** Kinder schreiben Fragen zu einem Text für Mitschüler. [[ohne Beleg]]
 ## Spiele und Methoden
 - **Rate-Titel:** Überschrift nur aus Bildern raten.
 - **Schlüsselwörter-Jagd:** Wer findet die wichtigsten Wörter?

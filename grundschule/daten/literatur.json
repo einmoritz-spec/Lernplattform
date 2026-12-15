@@ -784,5 +784,62 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.ew.uni-hamburg.de/ueber-die-fakultaet/personen/huettis-graff/files//hinweise-und-materialien-fuer-einen-systematischen-rechtschreibunterricht-in-der-primarstufe-in-nrw-handreichung.pdf"
+  },
+  {
+    "id": "bgbm",
+    "kurz": "Frühblüher (Botanischer Garten Berlin)",
+    "titel": "Frühblüher – Pädagogische Handreichung für den Einsatz der Materialien für einen Frühlings-Erkundungsgang im Botanischen Garten Berlin",
+    "autoren": "Dolmatzi, N. O.; Merz, J.; Anders, E.; Hohlstein, G.",
+    "verlag": "Botanischer Garten und Botanisches Museum & Botanikschule Berlin",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bgbm.org/sites/default/files/00_paedagogischehandreichung_fruehblueher.pdf"
+  },
+  {
+    "id": "hdw",
+    "kurz": "Überwintern (Haus des Waldes)",
+    "titel": "Überwintern – Text und Bild",
+    "autoren": "",
+    "verlag": "Landeszentrum Wald Sachsen-Anhalt, Haus des Waldes",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 21,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://hausdeswaldes.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MLU/Landeszentrum_Wald/HdW-Medien/UEberwintern_Text_Bild.pdf"
+  },
+  {
+    "id": "lsb",
+    "kurz": "Leseband RLP",
+    "titel": "Leseband Rheinland-Pfalz – Handreichung",
+    "autoren": "Holder, C.; Metzdorf, R.; Schwarm, H. (Red.)",
+    "verlag": "Pädagogisches Landesinstitut Rheinland-Pfalz, Speyer",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 68,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://bildung.rlp.de/fileadmin/user_upload/grundschule.bildung.rlp.de/Aktuelle_Nachrichten/Leseband_Grundschule_20240626.pdf",
+    "lizenz": "CC BY 4.0 · Pädagogisches Landesinstitut Rheinland-Pfalz · Illustrationen: Pia Eisenbarth"
+  },
+  {
+    "id": "mkr",
+    "kurz": "Kinderrechte machen Schule",
+    "titel": "Kinderrechte machen Schule 2 – Unterrichtsanregungen für einzelne Fächer",
+    "autoren": "",
+    "verlag": "Ministerium für Bildung, Jugend und Sport des Landes Brandenburg / UNICEF / Makista u. a.",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 16,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://mbjs.Brandenburg.de/sixcms/media.php/140/kinderrechte_unterrichtsanregungen.pdf"
   }
 ]

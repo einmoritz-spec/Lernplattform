@@ -5,37 +5,64 @@ klassen: 1, 2
 kurz: Schneeglöckchen, Tulpe, Krokus – warum sie so früh blühen können.
 lehrplan: lsa-s12-tiere, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/fruehblueher.svg
+buch: bgbm 1–2, 4–7
 schlagworte: Frühblüher, Zwiebel, Knolle, Speicherorgan, Schneeglöckchen, Krokus, Tulpe, Narzisse, Märzenbecher, Buschwindröschen, Leberblümchen, Frühling
 ---
 ## Sachinfo
-### Blüten vor dem Laub
-**Frühblüher** blühen im Spätwinter und Frühling (Februar bis April), bevor die Bäume Blätter tragen. So nutzen sie das **Licht am Waldboden**. Möglich wird das durch **Speicherorgane** unter der Erde, in denen die Pflanze im Vorjahr Nährstoffe gesammelt hat:
+### Was sind Frühblüher? [[bgbm 5]]
+Als Frühblüher bezeichnet man Pflanzen in unseren von den vier Jahreszeiten geprägten Regionen, die im zeitigen Frühjahr schon aus der Erde sprießen.
 
-- **Zwiebel:** Tulpe, Narzisse (Osterglocke), Schneeglöckchen, Märzenbecher
-- **Knolle:** Krokus, Winterling
-- **Wurzelstock (Rhizom):** Buschwindröschen, Maiglöckchen
+Nur **mehrjährige Pflanzen** haben die Möglichkeit, gleich nach dem Winter „schon zur Stelle zu sein“ und blühen zu können. Denn sie haben im Vorjahr bereits genug Reservestoffe aufbauen und in einem speziellen **unterirdischen Speicherorgan** abspeichern können. Die Pflanzen überdauern unterirdisch den Winter und sind dort vor starker Kälte geschützt. Mit zunehmenden Temperaturen und Sonnendauer treiben die Frühblüher die im Vorjahr bereits angelegten Knospen aus. Mittels der Reservestoffe wächst die Pflanze in „kürzester Zeit“ bis zur Blüte.
 
-Weitere Frühblüher: Scharbockskraut, Leberblümchen.
+Jeder Frühblüher besitzt entweder eine **Zwiebel**, eine oder mehrere **Knollen** oder einen **Erdspross**. Sie alle haben dieselbe Funktion: Energie speichern und für den kommenden Frühling bereithalten – sozusagen ein „Pausenbrot, das Mama im Vorjahr geschmiert hat und jetzt ausgepackt und gegessen wird“.
 
-### Der Jahreslauf
-Nach der Blüte bilden die Pflanzen Blätter, speichern Nährstoffe und ziehen im Frühsommer **ein**: Oberirdisch bleibt nichts, unter der Erde ruht die Zwiebel bis zum nächsten Jahr. Die Blätter dürfen deshalb nicht zu früh abgeschnitten werden (z. B. im Garten oder Rasen).
+| | Zwiebel | Knolle | Erdspross (Rhizom) |
+|---|---|---|---|
+| Bekannte Frühblüher | Schneeglöckchen, Tulpe, Narzisse, Blaustern, Hyazinthe | Krokus, Scharbockskraut | Karnevals-Primel, Buschwindröschen, Veilchen, Maiglöckchen |
+| Beispiel aus der Küche (kein Frühblüher) | Küchenzwiebel | Kartoffel | Ingwer |
 
-### Wichtige Frühblüher
+### Zwiebel, Knolle, Erdspross im Aufbau [[bgbm 6]]
+Der unterschiedliche Aufbau ist gut bei einer Untersuchung nachvollziehbar (Längs-/Querschnitt):
+- **Zwiebel:** besteht aus fleischigen, unterirdischen Blättern, die einander überlappen (**Zwiebelschuppen**). Verbunden sind sie unten von einer gestauchten, flachen Sprossachse, der **Zwiebelscheibe**, aus der auch die Wurzeln entspringen. Im Zentrum der Zwiebelscheibe befindet sich die **Sprossknospe**, aus der die Laubblätter und Blüten wachsen.
+- **Knolle:** unterirdischer, verdickter Spross.
+- **Erdspross (Rhizom, Wurzelstock):** waagerecht in der Erde wachsende Sprossachse; kann knollig verdickt sein als Speicherorgan; bildet sprossbürtige Wurzeln.
+
+Bei allen drei gilt: Wächst die Pflanze im Frühjahr aus, so verbraucht sie die eingelagerten Nährstoffe; die Mutterzwiebel, -knolle bzw. der Muttererdspross **schrumpft**. Im Laufe des Wachstums (bis zum Sommer, bevor die Pflanze wieder **einzieht**) werden neue Vorratsspeicher für das nächste Jahr angelegt. Über die Überdauerungsorgane ist auch eine **vegetative Vermehrung** möglich. Die Blätter dürfen deshalb nicht zu früh abgeschnitten werden (z. B. im Garten oder Rasen). [[ohne Beleg]]
+
+### Warum so früh? [[bgbm 6–7]]
+Frühblüher sind eine spezielle Anpassung an Regionen, die von den Jahreszeiten geprägt werden. Mit dem Speicherorgan können sie sehr schnell austreiben, blühen und fruchten.
+- **Im Laubwald:** Im frühen Frühjahr gelangt noch sehr viel Sonnenlicht auf den Waldboden, denn Sträucher und Bäume brauchen viel länger, um ihr Laub zu entfalten. Haben die Bäume ihr volles Laubdach entfaltet, ist es viel zu dunkel zum Wachsen. Viele heimische Frühblüher haben ihre Heimat im Laubwald (Buschwindröschen, Maiglöckchen, Bärlauch, Waldmeister).
+- **In der Steppe Zentralasiens:** Nach dem langen Winter ist nur kurze Zeit genug Feuchtigkeit vorhanden; der regenarme Sommer lässt alles vertrocknen. Von dort stammen die meisten Tulpenarten.
+- **In den Bergen:** Es ist nur kurze Zeit frostfrei. Von dort stammen Schneeglöckchen und Krokus.
+
+Würden alle Frühblüher gleichzeitig blühen, wären sie in starker Konkurrenz – um Licht, Nährstoffe, Wasser und um die **Bestäuber**. Deshalb gibt es im Laubwald frühe, mittlere und späte Frühblüher.
+
+Frühblüher sind (nach dieser Handreichung) niemals einjährige Pflanzen: Die Schwankungen im frühen Frühjahr sind für Sämlinge zu gefährlich, und Sämlinge brauchen zu lange, bis sie Wurzeln, Blätter und Blüten gebildet haben.
+
+### Frühe, mittlere und späte Frühblüher [[bgbm 1–2]]
+Die Blütezeit hängt von Witterung, Temperatur und Sonneneinstrahlung ab; die Monatsangaben sind nur ein grober Richtwert. Nach milden Wintern blühen die ersten schon im Januar, nach langen Wintern erst im April.
+- **Die ersten (ca. Februar–März):** Schneeglöckchen, Winterling, Frühlingsknotenblume (Märzenbecher), Karnevalsprimel, Schneeheide, Stinkende Nieswurz, Winterjasmin
+- **Die mittleren (ca. März–April):** Scharbockskraut, Buschwindröschen, Gefingerter Lerchensporn, Frühlings-Schlüsselblume, Zweiblättriger Blaustern, Gelbe Narzisse, Elfenkrokus, Geflecktes Lungenkraut, Leberblümchen
+- **Die späten (ca. April–Mai):** Bärlauch, Frühlingsplatterbse, Gefleckter Aronstab, Weiße Narzisse, Tulpe, Waldmeister, Maiglöckchen
+
+Darunter sind ursprünglich heimische und eingeführte Arten, die in Gärten kultiviert werden und heute verwildert vorkommen. Es sind vorrangig krautige Pflanzen; Schneeheide und Winterjasmin wachsen strauchig.
+
+### Erkennungsmerkmale einiger Frühblüher
 - **Schneeglöckchen:** weiß, hängende Blüten, oft Februar.
-- **Krokus:** lila, gelb oder weiß, Zwiebelknolle.
-- **Buschwindröschen:** weißer Teppich im Wald; Blüten schließen sich bei Regen.
-- **Märzenbecher:** ähnelt Schneeglöckchen, mit gleich langen Blütenblättern; **giftig**.
+- **Märzenbecher:** ähnelt dem Schneeglöckchen, mit gleich langen Blütenblättern; **giftig**.
 - **Winterling:** gelb, oft im Februar.
+- **Buschwindröschen:** weißer Teppich im Wald; Blüten schließen sich bei Regen.
+
+Diese Merkmale sind eigene Ergänzung. [[ohne Beleg]]
 
 ### Schutz und Giftigkeit
-Viele Frühblüher in der freien Natur stehen unter **Naturschutz** (z. B. Märzenbecher, Leberblümchen, Schneeglöckchen) und dürfen nicht gepflückt oder ausgegraben werden. Viele sind außerdem **giftig** (Schneeglöckchen, Märzenbecher, Winterling, Buschwindröschen). Kinder lernen: **Nicht pflücken, nicht essen, Hände waschen.** Auch Bienen und Hummeln brauchen Frühblüher als erste Nahrung.
+Viele Frühblüher in der freien Natur stehen unter **Naturschutz** (z. B. Märzenbecher, Leberblümchen, Schneeglöckchen) und dürfen nicht gepflückt oder ausgegraben werden. Viele sind außerdem **giftig** (Schneeglöckchen, Märzenbecher, Winterling, Buschwindröschen). Kinder lernen: **Nicht pflücken, nicht essen, Hände waschen.** Auch Bienen und Hummeln brauchen Frühblüher als erste Nahrung. [[ohne Beleg]]
 
 > Achtung: Manche Frühblüher sind giftig (z. B. Maiglöckchen, Narzisse). Nach dem Anfassen Hände waschen.
 
 ## Typische Fehler
-- Zwiebel und Knolle werden gleichgesetzt.
-- Frühblüher werden für „unbeständig“ gehalten, weil sie im Sommer verschwinden.
-
+- Zwiebel und Knolle werden gleichgesetzt. [[ohne Beleg]]
+- Frühblüher werden für „unbeständig“ gehalten, weil sie im Sommer verschwinden. [[ohne Beleg]]
 ## Für Kinder
 Frühblüher sind die ersten Blumen im Jahr. Sie haben unter der Erde eine **Zwiebel** oder **Knolle** – das ist ihr **Vorratsspeicher**.
 
@@ -62,14 +89,21 @@ Eine Hyazinthen-, Krokus- oder Küchenzwiebel auf ein Glas mit Wasser setzen (nu
 Eine Tulpen- oder Narzissenzwiebel aufschneiden (Erwachsener): Man sieht die kleine Pflanze mit Blattanlagen und die Nährstoffschichten.
 
 ## Unterrichtsideen
-- **Frühblüher-Spaziergang mit Bestimmungskarten:** Gruppen suchen und fotografieren, nicht pflücken.
-- **Zwiebeln pflanzen im Herbst im Schulgarten:** Krokus, Narzissen, Tulpen; im Frühling beobachten.
-- **Frühblüher-Kalender:** Wann blüht was? Beobachtungen eintragen.
-- **Frühblüher-Plakat:** Zeichnungen und Steckbriefe.
-- **Zwiebeln und Knollen sammeln:** Vergleichen (Zwiebel, Knolle, Rhizom).
-- **Insekten im Frühling beobachten:** Welche Tiere besuchen die ersten Blüten?
-- **Schneeglöckchenfest:** Kleine Gedichte, Bilder, Lieder.
-- **Naturtagebuch:** Wöchentliche Beobachtung an einem Ort.
+### Aus der Handreichung [[bgbm 3–6]]
+- **Frühlings-Erkundungsgang als Rallye** (Original im Botanischen Garten Berlin, übertragbar auf Park oder Schulgelände): Pro Pflanze ein Arbeitsblatt mit Zeichnung, kurzem Informationstext und mindestens einer Aufgabe – Beobachtungsaufgabe, Malaufgabe oder Frage zum Pflanzenschild. Dauer je nach Alter und Auswahl 1 bis 3 Zeitstunden.
+- **Drei Organisationsformen:** (1) Kleingruppen à 3–5 bearbeiten alle Pflanzen im eigenen Tempo, danach Besprechung im Plenum; (2) die ganze Klasse sucht gemeinsam eine Pflanze nach der anderen und bearbeitet sie unter Anleitung; (3) Expertengruppen zu je einer Pflanze stellen sie anschließend der Klasse vor (gallery walk).
+- **Verhaltensregeln vorher besprechen:** keine Pflanzen oder Pflanzenteile entnehmen, weder Pilze noch Früchte oder Samen sammeln, keine Giftpflanzen berühren, Beete und Wiesen nicht betreten, Tiere nicht füttern.
+- **Speicherorgane untersuchen:** Zwiebel, Knolle und Erdspross im Längs- und Querschnitt vergleichen (Zwiebelschuppen, Zwiebelscheibe, Sprossknospe).
+
+### Weitere Ideen
+- **Frühblüher-Spaziergang mit Bestimmungskarten:** Gruppen suchen und fotografieren, nicht pflücken. [[ohne Beleg]]
+- **Zwiebeln pflanzen im Herbst im Schulgarten:** Krokus, Narzissen, Tulpen; im Frühling beobachten. [[ohne Beleg]]
+- **Frühblüher-Kalender:** Wann blüht was? Beobachtungen eintragen. [[ohne Beleg]]
+- **Frühblüher-Plakat:** Zeichnungen und Steckbriefe. [[ohne Beleg]]
+- **Zwiebeln und Knollen sammeln:** Vergleichen (Zwiebel, Knolle, Rhizom). [[ohne Beleg]]
+- **Insekten im Frühling beobachten:** Welche Tiere besuchen die ersten Blüten? [[ohne Beleg]]
+- **Schneeglöckchenfest:** Kleine Gedichte, Bilder, Lieder. [[ohne Beleg]]
+- **Naturtagebuch:** Wöchentliche Beobachtung an einem Ort. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Memory:** Blume und Name.
