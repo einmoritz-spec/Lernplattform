@@ -1207,6 +1207,25 @@
     }
   },
   {
+    "id": "dgk",
+    "kurz": "Keramik (DGUV)",
+    "titel": "Keramik – Ein Handbuch für Lehrkräfte",
+    "autoren": "",
+    "verlag": "Bundesverband der Unfallkassen, München (GUV-SI 8036, heute DGUV Information 213-041)",
+    "jahr": "2005",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 27,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "literatur/werken/dgk.pdf",
+    "apa": {
+      "org": "Bundesverband der Unfallkassen",
+      "zusatz": "GUV-Informationen Sicherheit im Unterricht, GUV-SI 8036; heute DGUV Information 213-041",
+      "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1398"
+    }
+  },
+  {
     "id": "pkarsv",
     "kurz": "PIKAS: Rechenschwierigkeiten vermeiden (Handreichung)",
     "titel": "Rechenschwierigkeiten vermeiden – Hintergrundwissen und Unterrichtsanregungen für die Schuleingangsphase",

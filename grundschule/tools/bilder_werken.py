@@ -1207,6 +1207,40 @@ def programmieren():
 bild("programmieren", programmieren())
 
 
+TON, TON_H, TON_D = "#c8714a", "#e39b72", "#9a4f30"
+
+
+def ton():
+    """Ton formen: Tonkugel, Daumenschale, Aufbau aus Würsten (Aufbaumethode)."""
+    o = ""
+    # Tonkugel
+    o += schatten(52, 122, 32, 7)
+    o += C_(52, 90, 30, TON, INK, 2.4) + P("M36 78 q8 -12 22 -12", "none", TON_H, 5, ' opacity=".8"')
+    o += lab("Tonkugel", 52, 158, 11.5)
+    # Daumenschale
+    o += schatten(150, 124, 44, 8)
+    o += P("M106 84 Q108 122 150 124 Q192 122 194 84Z", TON, INK, 2.4)
+    o += E(150, 84, 44, 13, TON_D, INK, 2.4)
+    o += P("M116 86 Q150 101 184 86", "none", "#7c3f26", 2, ' opacity=".7"')
+    o += P("M118 100 q6 10 18 14", "none", TON_H, 4, ' opacity=".8"')
+    o += lab("Daumenschale", 150, 158, 11.5)
+    # Gefäß aus aufeinandergelegten Würsten
+    cx = 250
+    o += schatten(cx, 126, 34, 7)
+    for k in range(5):
+        y = 116 - k * 12
+        w = 26 + k * 2.2
+        o += P(f"M{cx-w} {y} Q{cx-w} {y-6.5} {cx-w+6} {y-6.5} H{cx+w-6} Q{cx+w} {y-6.5} {cx+w} {y} "
+               f"Q{cx+w} {y+6.5} {cx+w-6} {y+6.5} H{cx-w+6} Q{cx-w} {y+6.5} {cx-w} {y}Z", TON, INK, 2)
+        o += L(cx - w + 9, y - 3, cx + w - 9, y - 3, TON_H, 2.2, ' opacity=".7"')
+    o += E(cx, 64, 30, 6.5, TON, INK, 2) + E(cx, 64, 22, 3.8, "#7c3f26", INK, 1.6)
+    o += lab("Aufbau aus", cx, 152, 11.5) + lab("Würsten", cx, 167, 11.5)
+    return G(o, -15, -21, 1.1)
+
+
+bild("ton", ton())
+
+
 if __name__ == "__main__":
     from pathlib import Path
     ROOT = Path(__file__).resolve().parent.parent / "bilder"
