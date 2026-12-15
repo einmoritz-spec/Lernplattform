@@ -4,11 +4,11 @@ window.AB = (() => {
 const PT = 0.3528;                       // 1 pt in mm
 const FAM = { grundschrift: "GS", grundlinie: "GSL", andika: "Andika", times: "Times" };
 const FAM_NAME = { grundschrift: "Grundschrift", grundlinie: "Grundschrift mit Grundlinie", andika: "Andika", times: "Times" };
-const WORD_FONT = { GS: "Grundschrift", GSL: "Grundschrift Grundlinie", Andika: "Andika", Times: "Times New Roman", GSB: "Grundschrift Illustrationen" };
+const WORD_FONT = { GS: "Grundschrift", GSL: "Grundschrift Grundlinie", Andika: "Andika", Times: "Times New Roman", GSB: "Grundschrift Illustrationen", Serif4: "Source Serif 4" };
 // Maße relativ zur Schriftgröße
 const METRIK = { GS: { xh: .451, cap: .768, desc: .28 }, GSL: { xh: .451, cap: .768, desc: .28 }, Andika: { xh: .5, cap: .71, desc: .23 }, Times: { xh: .459, cap: .655, desc: .216 } };
 // Schriften mit echtem Fett/Kursiv (Grundschrift: Kontur bzw. Schrägstellung)
-const ECHT = f => f === "Andika" || f === "Times";
+const ECHT = f => f === "Andika" || f === "Times" || f === "Serif4";
 // Beschriftungsschrift (Nummern, Hilfstexte, Zeilenzahlen …): immer die Schrift des gerade gesetzten Bausteins bzw. Blatts
 let BSF = null;
 const bs = () => BSF || "Andika";
@@ -42,7 +42,7 @@ function mess(t, fam, size, b, i) {   // Breite in mm, size in pt
   return w * size * PT * (b && !ECHT(fam) ? 1.02 : 1);
 }
 async function schriftenLaden() {
-  await Promise.all(["400 10px GS", "400 10px Noto", "400 10px NotoAr", "400 10px GSL", "400 10px GSB", "400 10px Andika", "700 10px Andika", "italic 400 10px Andika", "italic 700 10px Andika", "400 10px Times", "700 10px Times", "italic 400 10px Times", "italic 700 10px Times", "400 10px Serif4"].map(f => document.fonts.load(f).catch(() => {})));
+  await Promise.all(["400 10px GS", "400 10px Noto", "400 10px NotoAr", "400 10px GSL", "400 10px GSB", "400 10px Andika", "700 10px Andika", "italic 400 10px Andika", "italic 700 10px Andika", "400 10px Times", "700 10px Times", "italic 400 10px Times", "italic 700 10px Times", "400 10px Serif4", "italic 400 10px Serif4"].map(f => document.fonts.load(f).catch(() => {})));
   messCache.clear();
 }
 

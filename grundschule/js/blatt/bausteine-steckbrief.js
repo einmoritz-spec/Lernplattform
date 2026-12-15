@@ -336,17 +336,20 @@ const kBoxText = (cd, P, dr) => P.keys.includes(WUSST) && cd.wusst && !dr.box &&
 function kLinien(r, vw, P) {
   const c = P.c, art = P.art, gs = AB.lineaturGroesse(art, c.fam, c.size), probe = AB.lineatur(art, vw, 1, { ohneErweiterung: true }), x0 = probe.x0 || 0;
   const wl = vw - x0 - 3;
-  let n = r.n || 1, zeilen = [], k = 1;
+    /* Musterlösung in der Schriftgröße der übrigen Kartentexte (etwas größer), gleichmäßiger Zeilenabstand */
+  const K = Math.min(1, (P.fs || gs * .66) / gs), schritt = gs * K * PT * 1.32;
+  let n = r.n || 1, zeilen = [];
   if (r.v) {
     const wrap = kk => AB.umbrechen(r.v, wl, { fam: c.fam, size: gs * kk });
-    zeilen = wrap(1);
-    n = Math.max(wrap(.62).length, Math.min(P.nCap ?? 4, zeilen.length));
-    while (zeilen.length > n && k > .62) { k -= .04; zeilen = wrap(k); }
+    zeilen = wrap(K);
+    n = Math.max(n, Math.min(P.nCap ?? 4, wrap(1).length));
   }
-  const lin = AB.lineatur(art, vw, n, { ohneErweiterung: true });
+  let lin = AB.lineatur(art, vw, n, { ohneErweiterung: true });
+  /* so viel Schreibraum, dass die Musterlösung mit gleichmäßigem Zeilenabstand hineinpasst */
+  while (zeilen.length > 1 && lin.grund[0] + (zeilen.length - 1) * schritt + gs * K * PT * .35 > lin.h && n < 8) lin = AB.lineatur(art, vw, ++n, { ohneErweiterung: true });
   /* Schreibraum ohne eigene Schreiblinien: die grauen Trennlinien der Felder reichen, Linien kosten nur Platz */
   let svg = "";
-  if (P.c.loes && r.v) zeilen.slice(0, n).forEach((z, i) => { svg += txt((lin.x0 || 0) + 1.5, lin.grund[i], z, { fam: c.fam, size: gs * k, farbe: FARBE.loes }); });
+  if (P.c.loes && r.v) zeilen.forEach((z, i) => { svg += txt((lin.x0 || 0) + 1.5, lin.grund[0] + i * schritt, z, { fam: c.fam, size: gs * K, farbe: FARBE.loes }); });
   return { h: lin.h, svg, grund: lin.grund[0] };
 }
 
@@ -492,7 +495,7 @@ function kSeite(cards, G, P) {
   const gr = G.ps === 4 ? 8.5 : 9, chain = P.hatLeer ? [...new Set([P.artL, "3", "4", "5"])] : [P.artL];
   const bau = (cd, fs, dr, wl, ph, st) => G.quer ? kBauenQuer(cd, fs, G, { ...P, fs, ...st }, dr, wl) : kBauenHoch(cd, fs, G, { ...P, fs, ...st }, dr, ph);
   const keine = { box: false, alltag: false }, stufen = [];
-  const runde1 = P.hatLeer ? [[.34, 4], [.27, 4], [.27, 3], [.27, 2]] : [[.34, 4], [.27, 4]], runde2 = P.hatLeer ? [[.21, 2], [.16, 2], [.16, 1]] : [[.21, 4], [.16, 4]];
+  const runde1 = P.hatLeer ? [[.36, 2], [.32, 2], [.28, 2], [.28, 1]] : [[.34, 4], [.27, 4]], runde2 = P.hatLeer ? [[.21, 2], [.16, 2], [.16, 1]] : [[.21, 4], [.16, 4]];
   for (const runde of [runde1, runde2]) for (const art of chain) for (const [phMin, nCap] of runde) stufen.push({ art, nCap, phMin });
   const ok = pl => pl.every(p => p.ok && !p.droppedBox);
   for (const st of stufen) {
