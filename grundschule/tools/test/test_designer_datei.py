@@ -73,3 +73,20 @@ def test_laden_rueckgaengig(ds, tmp_path):
     ds.locator(".ds-flaeche").click(position={"x": 10, "y": 10})
     ds.keyboard.press("Control+z")
     assert ds.evaluate("() => ABDesigner.zustand().name") == "Gartenkarten"
+
+
+def test_laden_doppelte_spalten(ds, tmp_path):
+    f = kopie(id="doppelt", name="Doppelt",
+              spalten=[{"k": "a", "l": "Wort", "art": "text"}, {"k": "b", "l": "Wort", "art": "text"}, {"k": "a", "l": "Bild", "art": "bild"}],
+              teile=[{"id": "t", "art": "text", "x": 2, "y": 2, "w": 40, "h": 8, "text": "[Wort]"}],
+              items=[{"a": "Ente", "b": "Gans"}])
+    laden(ds, {"art": "lernplattform-format", "version": 1, "format": f}, tmp_path)
+    z = ds.evaluate("() => ABDesigner.zustand()")
+    namen = [s["l"] for s in z["spalten"]]
+    schluessel = [s["k"] for s in z["spalten"]]
+    assert namen == ["Wort", "Wort 2", "Bild"]
+    assert len(set(schluessel)) == 3 and schluessel[:2] == ["a", "b"]
+    svg = ds.evaluate("""() => { const z = ABDesigner.zustand(), doc = { s: { schrift: "grundschrift", groesse: 15, lin: "2" }, bs: [] };
+      return AB.formatZeichnen(z, z.items, { ...AB.ctxBasis(doc), w: 182 }).svg; }""")
+    assert "Ente" in svg and "Gans" not in svg
+    assert not ds.fehler
