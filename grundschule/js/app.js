@@ -154,6 +154,26 @@ function karte(t) {
     <div class="fuss">${klChips(t.klassen)}<span class="n">${t.n} Aufgaben</span></div></div></a>`;
 }
 
+/* ---------- Themenfelder: mehrere Themen unter einer Kachel, Umschalter in der Unterleiste ---------- */
+const FELDER = {
+  wasser: { titel: "Am und im Wasser", start: "gewaesser", kurz: "Gewässer als Lebensraum: Teich, Bach, Meer – Tiere und Pflanzen, Unterwegs am Wasser.",
+    namen: { gewaesser: "Übersicht", "teich-see": "Teich und See", "bach-fluss": "Bach und Fluss", "meer-kueste": "Meer und Küste", "gewaesser-erkunden": "Unterwegs",
+      "saeugetiere-am-wasser": "Säugetiere", wasservoegel: "Vögel", amphibien: "Amphibien", fische: "Fische", "kleintiere-im-wasser": "Kleintiere", wasserpflanzen: "Pflanzen" } },
+};
+const feldThemen = f => Z.index.filter(t => t.feld === f);
+function feldKarte(f, ts) {
+  const F = FELDER[f], st = ts.find(t => t.id === F.start) || ts[0];
+  const kl = [...new Set(ts.flatMap(t => t.klassen))].sort();
+  return `<a class="karte feld-karte" href="#/thema/${st.fach}/${st.id}" style="--akzent:var(--${st.fach});--akzent-hell:var(--${st.fach}-hell)">
+    <div class="kbild">${st.bild ? `<img src="${esc(st.bild)}" alt="" loading="lazy">` : ""}</div>
+    <div class="kinhalt"><h3>${esc(F.titel)}</h3><p>${esc(F.kurz)}</p>
+    <div class="fuss">${klChips(kl)}<span class="n">${ts.length} Themen</span></div></div></a>`;
+}
+function feldUnterleiste(t) {
+  const ts = feldThemen(t.feld), F = FELDER[t.feld];
+  unterleiste(ts.map(x => `<a href="#/thema/${x.fach}/${x.id}" class="ul-l ${x.id === t.id ? "aktiv" : ""}">${esc(F.namen[x.id] || x.titel)}</a>`).join("") + klassenWahl());
+}
+
 /* ---------- Ansichten ---------- */
 const haupt = () => $("#haupt");
 
@@ -204,8 +224,13 @@ function zeigeFach(fach, bereich) {
   for (const [k, n] of bereiche) {
     const ts = liste.filter(t => t.bereich === k);
     if (!ts.length) continue;
+    const gesehen = new Set(), kacheln = [];
+    for (const t of ts) {
+      if (t.feld && FELDER[t.feld]) { if (!gesehen.has(t.feld)) { gesehen.add(t.feld); kacheln.push(feldKarte(t.feld, ts.filter(x => x.feld === t.feld))); } }
+      else kacheln.push(karte(t));
+    }
     html += `<div class="bereich-titel"><h2>${n}</h2>${!bereich ? `<a href="#/${fach}/${k}">${ts.length} Themen</a>` : ""}</div>
-      <div class="raster">${ts.map(karte).join("")}</div>`;
+      <div class="raster">${kacheln.join("")}</div>`;
   }
   haupt().innerHTML = `<div class="seite">${html || `<div class="leer">Für diese Auswahl gibt es keine Themen.</div>`}</div>`;
 }
@@ -213,7 +238,7 @@ function zeigeFach(fach, bereich) {
 async function zeigeThema(fach, id) {
   let t;
   try { t = await thema(fach, id); } catch { haupt().innerHTML = `<div class="seite leer">Thema nicht gefunden.</div>`; return; }
-  kopf(fach); fachUnterleiste(fach, t.bereich);
+  kopf(fach); if (t.feld && FELDER[t.feld]) feldUnterleiste({ ...t, id }); else fachUnterleiste(fach, t.bereich);
   const key = fach + "/" + id;
   Z.zuletzt = [key, ...Z.zuletzt.filter(k => k !== key)].slice(0, 12); ls.set("zuletzt", Z.zuletzt);
 
