@@ -640,10 +640,6 @@ html:has(.overlay:not([hidden])){overflow:hidden}
 .ab-start-knopf span{font-size:12px;font-weight:800;color:var(--grau);background:#fff;border-radius:20px;padding:1px 8px;margin-left:2px}
 .ab-start-knopf.haupt{background:var(--akzent);color:#fff;box-shadow:0 5px 14px rgba(45,108,223,.28)}
 .ab-start-knopf.haupt:hover{background:#235ac2;transform:translateY(-1px)}
-.ab-start-kl{position:relative;display:inline-flex;align-items:center;height:38px;padding:0 4px 0 11px;border-radius:11px;background:var(--akzent-hell);gap:2px}
-.ab-start-kl small{font-size:12.5px;font-weight:800;color:var(--akzent);margin-right:5px}
-.ab-start-kl a{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;color:var(--akzent);font-weight:800;font-size:14px;text-decoration:none;transition:background .15s,color .15s}
-.ab-start-kl a:hover{background:var(--akzent);color:#fff}
 .ab-start-liste{padding:10px 12px;border-left:1px solid var(--linie);background:#fcfbf8;display:flex;flex-direction:column;justify-content:center;gap:4px;min-width:0}
 .ab-start-liste h4{margin:0 0 2px 8px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell)}
 .ab-start-raster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 6px}

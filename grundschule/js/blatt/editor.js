@@ -381,10 +381,9 @@ async function zeige(a, teil) {
   await ABSpeicher.init();
   await AB.schriftenLaden();
   geteilt = false; dateiSeite = null;
-  // direkt ein neues Blatt (von der Startseite): leer oder mit Voreinstellungen einer Klasse
+  // direkt ein neues, leeres Blatt (von der Startseite)
   if (teil?.[0] === "neu" && teil[1]) {
-    const n = ABSpeicher.leer("Arbeitsblatt " + (ABSpeicher.liste().length + 1)), k = (teil[1].match(/^k([1-4])$/) || [])[1];
-    if (k) { n.s.klasse = k; if (AB.KLASSE_BLATT?.[k]) Object.assign(n.s, AB.KLASSE_BLATT[k]); }
+    const n = ABSpeicher.leer("Arbeitsblatt " + (ABSpeicher.liste().length + 1));
     const d = await ABSpeicher.neu(n); wahl = null; history.replaceState(null, "", "#/arbeitsblatt/" + d.id); teil = [d.id];
   }
   if (teil?.[0] === "alle") dateiSeite = "blaetter";
@@ -3977,7 +3976,7 @@ function browserIn(h) {
 }
 function neuIn(h) {
   const vl = AB.VORLAGEN || [], mv = ABSpeicher.eigene("blatt");
-  h.innerHTML = `<h2>Neu</h2>${mv.length ? `<h3 class="ab-alle-ordner">Meine Vorlagen<small>${mv.length}</small></h3><div class="ab-alle-raster">${mv.map(v => `<div class="ab-karte" data-mv="${v.id}"><div class="ab-karte-bild" data-mvb="${v.id}"></div><div class="ab-karte-text"><b>${esc(v.name)}</b><span>${esc([v.daten.s?.klasse ? "Klasse " + v.daten.s.klasse : "", datum(v.erstellt)].filter(Boolean).join(" · "))}</span></div><div class="ab-karte-wz"><button class="ab-ik klein" data-a="mvweg" data-tip="Vorlage löschen">${IC.muell}</button></div></div>`).join("")}</div><h3 class="ab-alle-ordner">Vorlagen</h3>` : ""}<div class="ab-alle-raster">
+  h.innerHTML = `<h2>Neu</h2>${mv.length ? `<h3 class="ab-alle-ordner">Meine Vorlagen<small>${mv.length}</small></h3><div class="ab-alle-raster">${mv.map(v => `<div class="ab-karte" data-mv="${v.id}"><div class="ab-karte-bild" data-mvb="${v.id}"></div><div class="ab-karte-text"><b>${esc(v.name)}</b><span>${esc([v.daten.s?.klasse ? "Klasse " + v.daten.s.klasse : "", datum(v.erstellt)].filter(Boolean).join(" · "))}</span></div><div class="ab-karte-wz"><button class="ab-ik klein" data-a="mvweg" data-tip="Vorlage löschen">${IC.muell}</button></div></div>`).join("")}</div><h3 class="ab-alle-ordner">Leeres Blatt</h3>` : ""}<div class="ab-alle-raster">
     <div class="ab-karte ab-karte-neu" data-v="-1"><div class="ab-karte-bild">${IC.plus}</div><div class="ab-karte-text"><b>Leeres Blatt</b><span>${doc.s.klasse ? "Klasse " + doc.s.klasse : "Grundschrift · Lineatur 2"}</span></div></div>
     ${vl.map((v, i) => `<div class="ab-karte" data-v="${i}"><div class="ab-karte-bild" data-vl="${i}"></div><div class="ab-karte-text"><b>${esc(v.name)}</b><span>${esc(v.kurz || "")}</span></div></div>`).join("")}</div>`;
   const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target); const i = +e.target.dataset.vl; try { e.target.innerHTML = vorschau(vorlageDoc(i), "vorlage" + i); } catch (err) { console.error(err); } }), { root: h, rootMargin: "200px" });
