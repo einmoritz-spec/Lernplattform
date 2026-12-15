@@ -2111,7 +2111,8 @@
       "url": "https://pikas.dzlm.de/node/1628",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw20zd",
@@ -2132,7 +2133,8 @@
       "url": "https://pikas.dzlm.de/node/1539",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw20ss",
@@ -2153,7 +2155,8 @@
       "url": "https://pikas.dzlm.de/node/1540",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw20zv",
@@ -2174,7 +2177,8 @@
       "url": "https://pikas.dzlm.de/node/1545",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw20zz",
@@ -2195,7 +2199,8 @@
       "url": "https://pikas.dzlm.de/node/1544",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw20av",
@@ -2216,7 +2221,8 @@
       "url": "https://pikas.dzlm.de/node/1548",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw20sv",
@@ -2237,7 +2243,8 @@
       "url": "https://pikas.dzlm.de/node/1549",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw20pp",
@@ -2258,7 +2265,8 @@
       "url": "https://pikas.dzlm.de/node/1586",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw20mm",
@@ -2279,7 +2287,8 @@
       "url": "https://pikas.dzlm.de/node/1587",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw100zd",
@@ -2300,7 +2309,8 @@
       "url": "https://pikas.dzlm.de/node/1555",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw100sw",
@@ -2321,7 +2331,8 @@
       "url": "https://pikas.dzlm.de/node/1558",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw100zv",
@@ -2342,7 +2353,8 @@
       "url": "https://pikas.dzlm.de/node/1557",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw100ha",
@@ -2363,7 +2375,8 @@
       "url": "https://pikas.dzlm.de/node/1559",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw100hs",
@@ -2384,7 +2397,8 @@
       "url": "https://pikas.dzlm.de/node/1560",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw100mv",
@@ -2405,7 +2419,8 @@
       "url": "https://pikas.dzlm.de/node/1561",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw100mm",
@@ -2426,7 +2441,8 @@
       "url": "https://pikas.dzlm.de/node/1588",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw100dv",
@@ -2447,7 +2463,8 @@
       "url": "https://pikas.dzlm.de/node/1562",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkaw100dd",
@@ -2468,7 +2485,8 @@
       "url": "https://pikas.dzlm.de/node/1556",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkbsr",
@@ -4228,7 +4246,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwsy",
@@ -4250,7 +4269,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwfs",
@@ -4272,7 +4292,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwsp",
@@ -4294,7 +4315,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwef",
@@ -4316,7 +4338,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwfi",
@@ -4338,7 +4361,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwfo",
@@ -4360,7 +4384,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwmu",
@@ -4382,7 +4407,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwfl",
@@ -4404,7 +4430,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwko",
@@ -4426,7 +4453,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwgk",
@@ -4448,7 +4476,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwga",
@@ -4470,7 +4499,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwkn",
@@ -4492,7 +4522,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwro",
@@ -4514,7 +4545,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwrv",
@@ -4536,7 +4568,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwvw",
@@ -4558,7 +4591,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwze",
@@ -4580,7 +4614,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwzg",
@@ -4602,7 +4637,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkcwfz",
@@ -4624,7 +4660,8 @@
       "ohneJahr": true,
       "zusatz": "Webseite"
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwgroessen",
@@ -4645,7 +4682,8 @@
       "url": "https://pikas.dzlm.de/unterricht/groessen-und-messen/groessenvorstellungen-und-umgang-mit-groessen",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwgm",
@@ -4666,7 +4704,8 @@
       "url": "https://pikas.dzlm.de/unterricht/groessen-und-messen",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwmessen",
@@ -4687,7 +4726,8 @@
       "url": "https://pikas.dzlm.de/unterricht/groessen-und-messen/groessenvorstellungen-und-umgang-mit-groessen/messen",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwrechnen",
@@ -4708,7 +4748,8 @@
       "url": "https://pikas.dzlm.de/unterricht/groessen-und-messen/groessenvorstellungen-und-umgang-mit-groessen/mit-groessen-umgehen-rechnen",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwerfassen",
@@ -4729,7 +4770,8 @@
       "url": "https://pikas.dzlm.de/unterricht/groessen-und-messen/sachsituationen/sachrechenprobleme-erfassen",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwloesen",
@@ -4750,7 +4792,8 @@
       "url": "https://pikas.dzlm.de/unterricht/groessen-und-messen/sachsituationen/sachrechenprobleme-loesen",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwpruefen",
@@ -4771,7 +4814,8 @@
       "url": "https://pikas.dzlm.de/unterricht/groessen-und-messen/sachsituationen/sachrechenprobleme-pruefen-und-hinterfragen",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwschreiben",
@@ -4792,7 +4836,8 @@
       "url": "https://pikas.dzlm.de/unterricht/groessen-und-messen/sachsituationen/sachrechentexte-schreiben",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwdhw",
@@ -4813,7 +4858,8 @@
       "url": "https://pikas.dzlm.de/unterricht/daten-haeufigkeiten-und-wahrscheinlichkeiten",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwdaten",
@@ -4834,7 +4880,8 @@
       "url": "https://pikas.dzlm.de/unterricht/daten-haeufigkeiten-und-wahrscheinlichkeiten/daten-und-diagramme",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwlesen",
@@ -4855,7 +4902,8 @@
       "url": "https://pikas.dzlm.de/unterricht/daten-haeufigkeiten-und-wahrscheinlichkeiten/daten-und-diagramme/lesen-und-interpretieren",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwsammeln",
@@ -4876,7 +4924,8 @@
       "url": "https://pikas.dzlm.de/unterricht/daten-haeufigkeiten-und-wahrscheinlichkeiten/daten-und-diagramme/sammeln-und-darstellen",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwwahr",
@@ -4897,7 +4946,8 @@
       "url": "https://pikas.dzlm.de/unterricht/daten-haeufigkeiten-und-wahrscheinlichkeiten/wahrscheinlichkeiten",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwkombi",
@@ -4918,7 +4968,8 @@
       "url": "https://pikas.dzlm.de/unterricht/daten-haeufigkeiten-und-wahrscheinlichkeiten/wahrscheinlichkeiten/kombinatorik",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwzufall",
@@ -4939,7 +4990,8 @@
       "url": "https://pikas.dzlm.de/unterricht/daten-haeufigkeiten-und-wahrscheinlichkeiten/wahrscheinlichkeiten/zufallsexperimente",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdwbrief",
@@ -4960,7 +5012,8 @@
       "url": "https://pikas.dzlm.de/unterricht/leistung/lernst%C3%A4nde-wahrnehmen/mathebriefkasten",
       "ohneJahr": true
     },
-    "reihe": "pikas"
+    "reihe": "pikas",
+    "web": true
   },
   {
     "id": "pkdsach",
