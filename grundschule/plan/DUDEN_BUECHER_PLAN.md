@@ -34,7 +34,7 @@ Texterkennung für `mmg`: `tesseract -l deu` ist installiert; jede Aufgabe danac
 ## 4. Portal
 
 ### 4.1 Literatur
-- [ ] `gsg`, `ssf`, `gwb`, `mmg` in `daten/literatur.json` (fach `deutsch`) mit `"pdf"`: **Lesefassung** nach `literatur/duden/<id>.pdf` (E1), „S.“ öffnet die Stelle direkt. Lesefassung mit `tools/pdf_lesefassung.py` (150 dpi, JPEG 70; Text und Vektoren bleiben): getestet 15.12.2026 – mmg 70 → 11 MB, gsg 11 → 5,4 MB, gwb 17 → 7,9 MB, ssf 18 → 12 MB, Schrift im Vergleich gleich gut lesbar. **Vorher** alle Bilder, Cover und Seitenausschnitte aus dem **Original** holen, nie aus der Lesefassung. `versatz` je Buch am PDF prüfen (`gsg`: PDF-Seite = Buchseite + 3; `gwb`: + 2; `ssf` und `mmg` nachzählen).
+- [x] `gsg`, `ssf`, `gwb`, `mmg` in `daten/literatur.json` (fach `deutsch`) mit `"pdf"`: **Lesefassung** nach `literatur/duden/<id>.pdf` (E1), „S.“ öffnet die Stelle direkt. Lesefassung mit `tools/pdf_lesefassung.py` (150 dpi, JPEG 70; Text und Vektoren bleiben): getestet 15.12.2026 – mmg 70 → 11 MB, gsg 11 → 5,4 MB, gwb 17 → 7,9 MB, ssf 18 → 12 MB, Schrift im Vergleich gleich gut lesbar. **Vorher** alle Bilder, Cover und Seitenausschnitte aus dem **Original** holen, nie aus der Lesefassung. `versatz` je Buch am PDF prüfen (`gsg`: PDF-Seite = Buchseite + 3; `gwb`: + 2; `ssf` und `mmg` nachzählen).
 
 ### 4.2 Themenseiten (Sachinfo aus `gsg`, Strategien aus `ssf`)
 Vorgehen wie in `FACHBUCH_VORGEHEN.md`: Inhalt gründlich aus dem Buch, in eigenen Worten, Belege gebündelt hinter `###`, eigene Zusätze `[[ohne Beleg]]`. Die vorhandene Sachinfo wird **geprüft und ergänzt, nicht weggeworfen**; wo sie dem Buch widerspricht, notieren und Moritz zeigen.
@@ -56,12 +56,12 @@ Vorgehen wie in `FACHBUCH_VORGEHEN.md`: Inhalt gründlich aus dem Buch, in eigen
 | `kreatives-schreiben`, `schreibprozess` | gwb 208–215 | „Sag es besser“: Wortfelder als Überarbeitungshilfe |
 
 - [ ] Abschnitt „Typische Fehler“ nur ergänzen, wo das Buch selbst auf Stolperstellen hinweist; sonst `[[ohne Beleg]]`.
-- [ ] Spielideen aus dem Elternleitfaden (`mmg` 6–11: Zungenbrecher, Wörter verändern, Geschichten erzählen u. a.) in „Spiele und Methoden“ der passenden Themen, mit Beleg.
-- [ ] Lehrplanpunkte aus `daten/lehrplaene.json` für die zwei neuen Themen eintragen; neue IDs in `tools/build.py` (REIHE).
+- [x] Spielideen aus dem Elternleitfaden (`mmg` 6–11: Zungenbrecher, Wörter verändern, Geschichten erzählen u. a.) in „Spiele und Methoden“ der passenden Themen, mit Beleg. (bis auf „Ich sehe etwas, was du nicht siehst“, mmg 10)
+- [x] Lehrplanpunkte aus `daten/lehrplaene.json` für die zwei neuen Themen eintragen; neue IDs in `tools/build.py` (REIHE).
 
 ### 4.3 Übersichten und Fachbegriffe
 - [x] **Übersichten** (gsg 124–135: veränderliche/unveränderliche Wörter, Zeitformen, Satzglieder, Satzarten, Satzformen): je Thema ein Abschnitt „Auf einen Blick“ als echte, eigene Grafik im Portal-Stil (SVG, bearbeitbar als Baustein, s. 5.2) – nicht das Buchbild. Daneben klein „S.“ zum Original (Originalseite als Pop-up). **Stand 15.12.2026 (UE):** als Markdown-Tabellen „Auf einen Blick“ (wörtlich, [[gsg S.]]) in kleine-wortarten, verben, wortfamilien, satzglieder, satzarten, satzgefuege; Zeitformen stehen in gsg 124–135 nicht (stattdessen „Haus der Wörter“ = Wortbildung); „eigene Grafik als SVG“ nicht gebaut – Tabellen reichen.
-- [ ] **Fachbegriffe** als kleines Werkzeug im Burger-Menü (kein Kachel-Eintrag): Tabelle lateinisch ↔ deutsch ↔ Beispiel aus gsg 136–139, mmg 12–13, ssf 78, gwb 256; durchsuchbar, jeder Begriff verlinkt aufs Thema. Dieselben Daten speisen den Merkkasten (5.1) und einen Modus „Fachbegriffe zuordnen“ in `zuordnen`. Welcher Begriff im Unterricht gilt, hängt am Bundesland: Lehrplan-Begriff zuerst, die anderen klein dahinter.
+- [~] **Fachbegriffe** als kleines Werkzeug im Burger-Menü (kein Kachel-Eintrag): Tabelle lateinisch ↔ deutsch ↔ Beispiel aus gsg 136–139, mmg 12–13, ssf 78, gwb 256; durchsuchbar, jeder Begriff verlinkt aufs Thema. Dieselben Daten speisen den Merkkasten (5.1) und einen Modus „Fachbegriffe zuordnen“ in `zuordnen`. Welcher Begriff im Unterricht gilt, hängt am Bundesland: Lehrplan-Begriff zuerst, die anderen klein dahinter. (Menü-Werkzeug fertig; ssf 78 und mmg 11–13 fehlen, kein Link zur Themenseite, keine Lehrplan-Reihenfolge – siehe DUDEN_ABSCHLUSS.md)
 
 ### 4.4 Bilder
 Die Szenenbilder der Grammatik erklären etwas (Wartezimmer mit beschrifteten Nomen, Zeitstrahl, Rotkäppchen im Präteritum) – sie gehören an die Stelle der Sachinfo, die sie erklären, nicht in eine Galerie-Halde.
@@ -84,13 +84,13 @@ Die Szenenbilder der Grammatik erklären etwas (Wartezimmer mit beschrifteten No
 - [x] Die fünf Übersichten aus 4.3 als bearbeitbare Schaubild-Karten (Marke „Übersicht“) in der Sammlung von *Sprache untersuchen*, Gruppe „Merkblätter“ (dort liegen schon die BWGS-Merkblätter). Varianten: ausgefüllt (Plakat/Heft) · mit Lücken zum Selbst-Ausfüllen; Lösung automatisch. **Umgesetzt (UE, 15.12.2026):** `js/blatt/uebersichten-deutsch.js`, sieben Übersichten (Wörter, die sich (nicht) verändern · Wortbildung · Wortbausteine · Haus der Satzglieder · Satzglieder und ihre Fragen · Satzarten · Satzformen) je ausgefüllt und mit Lücken, Baustein „tabelle“ (Lücken = [x]); Gruppe „Übersichten“ in der Ansicht „Regeln und Übersichten“.
 
 ### 5.3 Wörterbuch als Datengrundlage (`gwb`)
-- [ ] `tools/duden/gwb_lesen.py`: Wörterverzeichnis (S. 8–201) aus der Textebene lesen → je Eintrag `{ wort, artikel, mehrzahl, trennung, verbform, haupt (bei Nebeneinträgen), seite, spalte }`. Zweispaltiges Layout und Kopfzeilen (Leitwörter) beachten; Stichprobe von 200 Einträgen am Seitenbild prüfen, Fehlerquote notieren.
-- [ ] Index als `js/blatt/woerter/gwb.js` (nachgeladen, nicht im Startpaket).
+- [x] `tools/duden/gwb_lesen.py`: Wörterverzeichnis (S. 8–201) aus der Textebene lesen → je Eintrag `{ wort, artikel, mehrzahl, trennung, verbform, haupt (bei Nebeneinträgen), seite, spalte }`. Zweispaltiges Layout und Kopfzeilen (Leitwörter) beachten; Stichprobe von 200 Einträgen am Seitenbild prüfen, Fehlerquote notieren. (Stichprobe/Fehlerquote nicht dokumentiert)
+- [x] Index als `js/blatt/woerter/gwb.js` (nachgeladen, nicht im Startpaket).
 - [ ] **Nachschlagen in den Bausteinen** (`AB.wb(wort)`): `nomen` (Artikel, Mehrzahl), `silben`/Lesehilfe (Trennung – als Gegenprobe zu `silben.js`; Abweichungen in eine Liste, nicht stillschweigend überschreiben: das Buch trennt nach Sprechsilben), `konjugieren`/`zeitformen` (Verbformen), `rechtschreibung` *Wortfamilie* und `wortbausteine` (Nebeneinträge), `abc`. Unbekanntes Wort → leicht rot, Lösung selbst eintragen.
-- [ ] **`woerterbuch` (vorhanden) ausbauen** – Modi aus gwb 5–7 und ssf 46–58: *Zwischen welchen Wörtern?* (Nachbarn), *Leitwörter der Seite*, *Unter welchem Wort suchst du?* (Nebeneintrag, veränderte Form, Mehrzahl → Einzahl, gesteigertes Adjektiv → Grundstufe), *Zusammengesetztes Wort zerlegen*, *Schwieriger Anfang* (V/F/W, C/K, Ph/F, Qu). Feld „Wörterbuch“: Duden Grundschulwörterbuch (echte Seitenzahlen) · ohne Seitenzahlen (für jedes Klassenwörterbuch). Option „Wörterbuchseite zeigen“: Originalausschnitt der Spalte als Bild.
-- [ ] **Wortfelder** (gwb 208–215, rund 60 Stichwörter): Daten für `wortfeld` (bisher `WORTFELDER` mit wenigen Wörtern) und `umschreiben` *treffende Wörter*; neu am Baustein `schreibplan`/`linien`: Option „Wortspeicher: Wortfeld …“ als Schreibhilfe. Wörter, die nicht in die Grundschule passen (umgangssprachlich markierte), abwählbar; Standard-Auswahl je Wortfeld kuratieren statt alle 20 Wörter.
-- [ ] **Schwierige Verbformen** (gwb 216–222): Tabelle Grundform · Gegenwart · 1. · 2. Vergangenheit als Daten für `zeitformen`/`konjugieren` (Auswahl „unregelmäßige Verben“, eigene Auswahl per Ankreuzen) und als Karte „Verbformen-Tabelle“ (Marke „Übersicht“, Zeilenzahl wählbar, Lücken möglich).
-- [ ] **Merkwörter** (gwb 206–207; ssf 34–43): Wortliste „Merkwörter“ für `rechtschreibung`, `abschreiben`, `dosendiktat`, `umrisse`, `woerterschlange`, `sortieren`.
+- [~] **`woerterbuch` (vorhanden) ausbauen** – Modi aus gwb 5–7 und ssf 46–58: *Zwischen welchen Wörtern?* (Nachbarn), *Leitwörter der Seite*, *Unter welchem Wort suchst du?* (Nebeneintrag, veränderte Form, Mehrzahl → Einzahl, gesteigertes Adjektiv → Grundstufe), *Zusammengesetztes Wort zerlegen*, *Schwieriger Anfang* (V/F/W, C/K, Ph/F, Qu). Feld „Wörterbuch“: Duden Grundschulwörterbuch (echte Seitenzahlen) · ohne Seitenzahlen (für jedes Klassenwörterbuch). Option „Wörterbuchseite zeigen“: Originalausschnitt der Spalte als Bild. (Modi abc/reihe/grundform da; Leitwörter, Zerlegen, Schwieriger Anfang, Feld „Wörterbuch: Duden“ fehlen)
+- [~] **Wortfelder** (gwb 208–215, rund 60 Stichwörter): Daten für `wortfeld` (bisher `WORTFELDER` mit wenigen Wörtern) und `umschreiben` *treffende Wörter*; neu am Baustein `schreibplan`/`linien`: Option „Wortspeicher: Wortfeld …“ als Schreibhilfe. Wörter, die nicht in die Grundschule passen (umgangssprachlich markierte), abwählbar; Standard-Auswahl je Wortfeld kuratieren statt alle 20 Wörter. (wortfeld mit 69 Feldern fertig; umschreiben/schreibplan ohne Wortspeicher)
+- [~] **Schwierige Verbformen** (gwb 216–222): Tabelle Grundform · Gegenwart · 1. · 2. Vergangenheit als Daten für `zeitformen`/`konjugieren` (Auswahl „unregelmäßige Verben“, eigene Auswahl per Ankreuzen) und als Karte „Verbformen-Tabelle“ (Marke „Übersicht“, Zeilenzahl wählbar, Lücken möglich). (alle 136 Verben als Daten; Karte „Verbformen-Tabelle“ fehlt)
+- [x] **Merkwörter** (gwb 206–207; ssf 34–43): Wortliste „Merkwörter“ für `rechtschreibung`, `abschreiben`, `dosendiktat`, `umrisse`, `woerterschlange`, `sortieren`. (Wortgruppen „gar nicht“, „wie viel“ fehlen)
 
 ### 5.4 Neue Modi für Rechtschreib-Bausteine (aus `ssf`, nur was fehlt)
 Vor jedem Punkt prüfen, ob der Baustein es schon kann – dann nur Daten ergänzen.
@@ -101,7 +101,7 @@ Vor jedem Punkt prüfen, ob der Baustein es schon kann – dann nur Daten ergän
 - [x] (15.12., RS) `sortieren` *Lernplakat* (Dehnungs-h S. 39, Wortfamilie „Zahl“ S. 38, Merkwörter-Auswahl): Merkwörter nach Merkstelle ordnen (ssf 38–39), als Spalten – die Schlangenform des Buchs nicht nachbauen.
 - [ ] `fehlertext` *Kontrollieren*: Feld „Kontrollschritte“ (Wort für Wort · rückwärts · mit Kontrollkarte) und Verbesserungszeile nach dem Muster des Hefts (ssf 62–68); Fehlerwörter mit Strategie-Zeichen zum Ankreuzen.
 - [ ] `strategien`: System-Feld (E2), Strategie-Zeichen an anderen Rechtschreib-Bausteinen einblendbar (Schalter „Strategie-Zeichen zeigen“).
-- [ ] **Kontrollkarte** (ssf 79) und **Lernkartei-/Merkzettel-Vorlagen** (ssf 36–41): als Karten in der Sammlung von *Rechtschreiben*, Gruppe „Üben und Kontrollieren“ – eigene Gestaltung zum Ausschneiden, Text bearbeitbar.
+- [~] **Kontrollkarte** (ssf 79) und **Lernkartei-/Merkzettel-Vorlagen** (ssf 36–41): als Karten in der Sammlung von *Rechtschreiben*, Gruppe „Üben und Kontrollieren“ – eigene Gestaltung zum Ausschneiden, Text bearbeitbar. (Kontrollkarte als Blatt ssf 79 fertig; Lernkartei-/Merkzettel-Vorlagen ssf 36–41 fehlen)
 
 ## 6. Kurzaufgaben aus `mmg` – ohne neue Zeile in der Bausteinliste
 
@@ -121,16 +121,16 @@ Deutsch
    ▸ Arbeitsblätter        ← Kurzaufgaben „Vokale/Konsonanten/Doppellaute“ hier
 ```
 
-- [ ] **Einsortieren:** Jede Aufgabe kommt nach ihrem Inhalt in die Sammlung ihres Bereichs (Rubrik „Wortarten“/„Satzlehre“ → *Sprache untersuchen*, „Vokale/Konsonanten/Doppellaute“ → *Rechtschreiben*, „Wortfamilien/Wortfelder“ → je nach Aufgabe) und dort unter den Chip ihres Themas. Klasse 3/4 (wie im Buch).
-- [ ] **Im Pop-up, Ansicht „Einzelne Aufgaben“:** Karte je Aufgabe mit Sternen, Marke „Kurz“; Sterne-Filter (★ · ★★ · ★★★) neben dem Klassen-Umschalter.
-- [ ] **Mehrere zusammen einfügen:** Mehrfachauswahl → Knopf „Als eine Übung einfügen“ setzt die gewählten Aufgaben als **einen** Baustein „Kurzaufgaben“ untereinander aufs Blatt (eine Aufgabenstellung, durchnummeriert, Sterne abschaltbar, passende Antwortfläche je Aufgabe). Ohne diesen Knopf kommt jede als eigener Baustein.
-- [ ] **Zufall ohne Suchen:** Knopf „Mischen“ im Pop-up: Anzahl, Sterne, Chips wählen → fertiger Kurzaufgaben-Baustein. Auf dem Blatt danach Würfel (neu mischen mit denselben Einstellungen), Anzahl ändern, einzelne Aufgabe tauschen, eigene Aufgabe (Text + Lösung + Antwortform) dazuschreiben.
-- [ ] **Differenzierung:** am Kurzaufgaben-Baustein „Drei Fassungen“ – dasselbe Blatt in ★, ★★, ★★★ (nutzt die Differenzierungs-Mechanik des Editors, falls vorhanden; sonst drei Blätter in „Meine Blätter“).
-- [ ] **Karten-Fassung:** Option „als Aufgabenkarten“ (4 oder 8 je Seite zum Ausschneiden, Lösungsblatt) – für Kartei, Stationen, Blitzrunde.
-- [ ] Der Baustein-Typ „Kurzaufgaben“ selbst steht **nicht** in der Liste; man erreicht ihn nur über die Sammlungen (und Suche/Browser, die dieselben Einträge zeigen).
-- [ ] **Daten** `js/blatt/kartei/grammatik.js`: `{ id, runde, rubrik, bereich, thema, sterne, text, loesung, form }`, Text wortgetreu, Lösung aus dem Buch gegengeprüft. Nicht übernommen: Aufgaben, die nur im Gespräch funktionieren (Abschlussliste mit Grund).
+- [x] **Einsortieren:** Jede Aufgabe kommt nach ihrem Inhalt in die Sammlung ihres Bereichs (Rubrik „Wortarten“/„Satzlehre“ → *Sprache untersuchen*, „Vokale/Konsonanten/Doppellaute“ → *Rechtschreiben*, „Wortfamilien/Wortfelder“ → je nach Aufgabe) und dort unter den Chip ihres Themas. Klasse 3/4 (wie im Buch).
+- [x] **Im Pop-up, Ansicht „Einzelne Aufgaben“:** Karte je Aufgabe mit Sternen, Marke „Kurz“; Sterne-Filter (★ · ★★ · ★★★) neben dem Klassen-Umschalter.
+- [x] **Mehrere zusammen einfügen:** Mehrfachauswahl → Knopf „Als eine Übung einfügen“ setzt die gewählten Aufgaben als **einen** Baustein „Kurzaufgaben“ untereinander aufs Blatt (eine Aufgabenstellung, durchnummeriert, Sterne abschaltbar, passende Antwortfläche je Aufgabe). Ohne diesen Knopf kommt jede als eigener Baustein.
+- [x] **Zufall ohne Suchen:** Knopf „Mischen“ im Pop-up: Anzahl, Sterne, Chips wählen → fertiger Kurzaufgaben-Baustein. Auf dem Blatt danach Würfel (neu mischen mit denselben Einstellungen), Anzahl ändern, einzelne Aufgabe tauschen, eigene Aufgabe (Text + Lösung + Antwortform) dazuschreiben.
+- [x] **Differenzierung:** am Kurzaufgaben-Baustein „Drei Fassungen“ – dasselbe Blatt in ★, ★★, ★★★ (nutzt die Differenzierungs-Mechanik des Editors, falls vorhanden; sonst drei Blätter in „Meine Blätter“).
+- [x] **Karten-Fassung:** Option „als Aufgabenkarten“ (4 oder 8 je Seite zum Ausschneiden, Lösungsblatt) – für Kartei, Stationen, Blitzrunde.
+- [x] Der Baustein-Typ „Kurzaufgaben“ selbst steht **nicht** in der Liste; man erreicht ihn nur über die Sammlungen (und Suche/Browser, die dieselben Einträge zeigen).
+- [x] **Daten** `js/blatt/kartei/grammatik.js`: `{ id, runde, rubrik, bereich, thema, sterne, text, loesung, form }`, Text wortgetreu, Lösung aus dem Buch gegengeprüft. Nicht übernommen: Aufgaben, die nur im Gespräch funktionieren (Abschlussliste mit Grund).
 - [ ] Wo eine Aufgabe genau einem vorhandenen Format entspricht (z. B. „Setze in die 1. Vergangenheit“), ist sie zusätzlich als dieses Format einfügbar (Verweis auf der Karte) – kein Doppelbau.
-- [ ] **Rätselseiten** („Die Seite für dich“): nur Sprachrätsel, für die es einen Baustein gibt (Silbenrätsel, Buchstabensalat/Suchsel, Treppenrätsel als `kreuzwort`), als Karten unter Chip „Rätsel“. Basteln, Rezepte, Bewegungsspiele: nicht übernehmen.
+- [x] **Rätselseiten** („Die Seite für dich“): nur Sprachrätsel, für die es einen Baustein gibt (Silbenrätsel, Buchstabensalat/Suchsel, Treppenrätsel als `kreuzwort`), als Karten unter Chip „Rätsel“. Basteln, Rezepte, Bewegungsspiele: nicht übernehmen.
 
 ## 7. Die Übungen aus `ssf` als Blätter (wie BWGS)
 
@@ -148,7 +148,7 @@ Maßstab: Was in den Büchern steht und auf einem Arbeitsblatt Sinn ergibt, muss
 - [ ] **Originalseiten nur zum Nachlesen (Moritz, 15.12.2026):** keine Seitenbilder als WebP und keine „Ganze Seiten“-Ansicht – zum Drucken gibt es die Bausteine. Jede Karte im Pop-up hat klein „S.“, das die Stelle in der Lesefassung öffnet. Spart rund 60 MB.
 - [ ] **Jede Kartei-Aufgabe aus `mmg` einzeln:** in der Sammlung ihres Bereichs frei auswählbar und – wo sie genau einem vorhandenen Format entspricht – zusätzlich als dieses Format einfügbar (gleiche Daten, kein Doppelbau).
 - [ ] **Wörterbuch-Daten überall, wo Wörter gebraucht werden:** Nachschlagen für eigene Wörter (5.3) in allen Deutsch-Bausteinen mit Wortlisten, nicht nur in den genannten.
-- [ ] **Abschluss-Abgleich Baustein für Baustein:** Tabelle je Buch mit jedem Kapitel bzw. jeder Übung → welcher Baustein/Modus/Inhaltssatz, oder „nur Portal, weil …“ bzw. „entfällt, weil …“. Diese Liste bekommt Moritz zur Prüfung; was dort ohne guten Grund „nur Portal“ ist, wird nachgebaut.
+- [x] **Abschluss-Abgleich Baustein für Baustein:** Tabelle je Buch mit jedem Kapitel bzw. jeder Übung → welcher Baustein/Modus/Inhaltssatz, oder „nur Portal, weil …“ bzw. „entfällt, weil …“. Diese Liste bekommt Moritz zur Prüfung; was dort ohne guten Grund „nur Portal“ ist, wird nachgebaut. → `DUDEN_ABSCHLUSS.md`
 - [ ] Dabei gilt weiter: keine schwachen Aufgaben erzwingen, die Bausteinliste wächst nicht; alles steckt in Modi, Inhaltssätzen und den Sammlungen der Bereiche.
 
 ## 8. Damit es übersichtlich bleibt
@@ -217,5 +217,5 @@ Umsetzung: `js/blatt/quellen.js` (Quellen, Zuordnung, Inhalt), `buecherIn`/`buch
 
 - [ ] Jeder neue Modus: mit/ohne Lösung, schmal gezogen, dunkler Modus, Lesehilfe an, eine Fremdsprache an (`tools/fachbuch/baustein_pruefen.py`), Word-Export stichprobenartig; `tools/sprachen_pruefen.py` vor jedem Push.
 - [ ] Liste, Baustein-Browser und Pop-ups fotografieren (Desktop, Tablet, Handy 390 px); Themenseiten mit ein- und ausgeklappter Seitenleiste.
-- [ ] Liste an Moritz: „ohne Beleg“-Stellen · Widersprüche zwischen den vier Büchern und zum Portal (z. B. Strategien, Trennung, Fachbegriffe) · nicht übernommene Aufgaben mit Grund · Erkennungsfehler aus `mmg` · Abgleich, ob jedes Kapitel aller vier Bücher irgendwo gelandet ist oder bewusst fehlt.
+- [~] Liste an Moritz: „ohne Beleg“-Stellen · Widersprüche zwischen den vier Büchern und zum Portal (z. B. Strategien, Trennung, Fachbegriffe) · nicht übernommene Aufgaben mit Grund · Erkennungsfehler aus `mmg` · Abgleich, ob jedes Kapitel aller vier Bücher irgendwo gelandet ist oder bewusst fehlt. → `DUDEN_ABSCHLUSS.md` Abschnitte 5–7 (offen: Erkennungsfehler aus mmg, Liste der nicht übernommenen Aufgaben mit Grund steht in den Tabellen)
 - [ ] README (Grundschule) und `FACHBUCH_VORGEHEN.md` ergänzen.
