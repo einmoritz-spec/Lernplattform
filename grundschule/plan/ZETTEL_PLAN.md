@@ -88,8 +88,9 @@ Klick springt zur Stelle (öffnet nötigenfalls Menü, Kategorie oder ein Blatt 
 - Knopf „Zettel ankleben“ im Burger-Menü (plus „Alle Zettel“) und im Arbeitsblatt-Editor oben rechts; in der Portal-Kopfzeile bewusst kein eigener Knopf (Platz).
 - Schmale Leiste direkt oben am Zettel (nur beim Überfahren/Schreiben): vier Farben, einklappen, löschen – zugleich Griff zum Verschieben. Größe an allen vier Ecken und Kanten.
 - Standardfarbe überall Gelb; in Seitenleisten, Menüs und Listen kleiner (124 × 74, Schrift 12 px).
-- Zettel am Aufgabenformat erscheinen am ersten Baustein dieser Art auf jedem Blatt (bei mehreren gleichen Bausteinen nur einmal, sonst stapeln sie sich).
-- In der Bearbeiten-Seitenleiste hängt der Zettel am Einstellungsfeld darüber und erscheint nur, wenn ein Baustein desselben Formats gewählt ist.
+- Genauer Kasten (Wunsch von Moritz): Der Zettel merkt sich den Kasten, auf dem er klebt – im Baustein den einzelnen Kasten der Grafik (Merkkasten, Stein, Textzone; SVG-Gruppen tragen dafür `data-b` = Baustein-ID), sonst das genaue Element (Knopf, Feld, Absatz, Kasten) unter der Maus. Nur im Leerraum zählt der nächste Kasten daneben.
+- Am Aufgabenformat: im eigenen Blatt am selben Baustein (ID), in anderen Blättern am n-ten Baustein dieser Art; der Kasten wird über seine Lage im Baustein wiedergefunden (auch nach Neu würfeln).
+- In der Bearbeiten-Seitenleiste erscheint der Zettel nur, wenn ein Baustein desselben Formats gewählt ist.
 - Speicher: localStorage `gsp.zettel`; Sichern/Laden als Datei in der Sammlung.
 - Druck, PDF, Word: Zettel liegen in einer eigenen Ebene außerhalb des Blattes und sind im Druck ausgeblendet.
 - Offen: Etappe 4 (Feinschliff Handy/Tablet, dunkler Modus prüfen), Umbenennen von Themen-IDs mitziehen.
