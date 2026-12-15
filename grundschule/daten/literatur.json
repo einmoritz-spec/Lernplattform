@@ -640,7 +640,8 @@
   "seiten": 28,
   "versatz": 0,
   "drive": "",
-  "reihe": "bzfe"
+  "reihe": "bzfe",
+  "pdf": "literatur/bzfe/fdk.pdf"
  },
  {
   "id": "efa",
@@ -668,7 +669,8 @@
   "seiten": 80,
   "versatz": 0,
   "drive": "",
-  "reihe": "bzfe"
+  "reihe": "bzfe",
+  "pdf": "literatur/bzfe/mfj.pdf"
  },
  {
   "id": "sas",
@@ -696,7 +698,8 @@
   "seiten": 1,
   "versatz": 0,
   "drive": "",
-  "reihe": "bzfe"
+  "reihe": "bzfe",
+  "pdf": "literatur/bzfe/epp.pdf"
  },
  {
   "id": "gsg",
