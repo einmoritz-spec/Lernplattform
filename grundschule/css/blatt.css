@@ -1815,3 +1815,34 @@ span:hover>.wg-kachel-weg{display:grid}
 .wg-pe-ok.an i::after{content:"";width:5px;height:3px;border:solid #fff;border-width:0 0 1.6px 1.6px;transform:rotate(-45deg) translate(.5px,-.5px)}
 .wg-pe-ok.hand{border-style:dashed}
 body.ab-dunkel .wg-pe-ok.an{background:rgba(47,138,87,.16);border-color:rgba(47,138,87,.45);color:#6fcf97}
+
+/* ---------- Inhaltsliste eigener Formate (Baustein-Designer) ---------- */
+.ab-fmtliste{display:flex;flex-direction:column;gap:6px}
+.ab-fmtliste-box{max-height:320px;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--linie) transparent;border-top:1px solid var(--linie);border-bottom:1px solid var(--linie)}
+.ab-fmtliste table{width:max-content;min-width:100%;border-collapse:collapse;font:600 13px/1.3 Nunito}
+.ab-fmtliste th{position:sticky;top:0;z-index:1;background:var(--karte);text-align:left;font:700 11px/1.2 Nunito;color:var(--grau,#8a939d);padding:6px 4px;letter-spacing:.02em}
+.ab-fmtliste td{padding:1px 2px;border-bottom:1px solid color-mix(in srgb,var(--linie) 55%,transparent)}
+.ab-fmtliste tr:last-child td{border-bottom:0}
+.ab-f .ab-fmtliste td input[type=text]{min-width:84px;border:0;border-radius:6px;padding:5px 6px;background:transparent;font:600 13px/1.3 Nunito;min-width:0}
+.ab-f .ab-fmtliste td input[type=text]:focus{background:color-mix(in srgb,var(--akzent) 10%,transparent)}
+.ab-fmtliste td.rf,.ab-fmtliste td.ein,.ab-fmtliste td.weg{width:1%;text-align:center}
+.ab-fmtliste td.bild{width:1%}
+.ab-fmtliste td.bild button{width:38px;height:30px;border:1px dashed var(--linie);border-radius:6px;background:#fff;color:#8a939d;display:grid;place-items:center;cursor:pointer;padding:1px}
+.ab-fmtliste td.bild img{width:100%;height:100%;object-fit:contain;display:block}
+.ab-fmtliste td.bild button{overflow:hidden}
+.ab-fmtliste td.ein button{width:16px;height:16px;border-radius:4px;border:1.5px solid var(--linie);background:none;cursor:pointer;padding:0;display:block;margin:auto}
+.ab-fmtliste td.ein button.an{background:var(--akzent);border-color:var(--akzent);box-shadow:inset 0 0 0 2px var(--karte)}
+.ab-fmtliste tr.aus input,.ab-fmtliste tr.aus img{opacity:.4}
+.ab-fmtliste tr.aktiv td{background:color-mix(in srgb,var(--akzent) 8%,transparent)}
+.ab-fmtliste td.weg button{border:0;background:none;color:var(--grau,#8a939d);font-size:16px;line-height:1;cursor:pointer;opacity:0;padding:2px 4px}
+.ab-fmtliste tr:hover td.weg button,.ab-fmtliste td.weg button:focus{opacity:1}
+.ab-fmtliste-neu{align-self:flex-start;border:0;background:none;color:var(--akzent);font:700 13px Nunito;cursor:pointer;padding:2px 0}
+.ab-fmtliste .leer{color:var(--grau,#8a939d);font-size:13px;margin:0}
+/* eigene Formate: kleiner Stift hinter dem Namen in der Bausteinliste, Symbol im Verzeichnis */
+.ab-fmt-stift{display:inline-block;width:11px;height:11px;margin-left:5px;vertical-align:-1px;fill:none;stroke:var(--hell);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ab-bbk-ic .ab-fmt-stift,.ab-bbk-auge .ab-fmt-stift,.ab-km-liste .ab-fmt-stift{width:18px;height:18px;margin:0;vertical-align:0;stroke:currentColor;stroke-width:1.7}
+.ab-bbk-name small{display:block;color:var(--grau,#8a939d);font-size:12px;font-weight:600}
+.ab-bb-raster.ab-bb-fmt{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.ab-bb-fmt .ab-bbk-name{flex:1;min-width:0;line-height:1.3}
+.ab-bb-fmt .ab-bbk-name b{display:block;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ab-bb-fmt .ab-bbk-ic{color:var(--akzent)}
