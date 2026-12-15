@@ -49,7 +49,9 @@ function woerterbuch() {
   return WB;
 }
 /* Text in Sätze teilen (Fragezeichen, Punkt, Ausrufezeichen; Zeilenumbrüche) */
-const saetze = t => norm(t.replace(/\*\*|__|==|\\/g, "")).split(/(?<=[.?!])\s+/).filter(Boolean);
+/* Sätze trennen – aber nicht nach Ordnungszahlen wie „3. Fall“, „1. Vergleichsstufe“ (Wortlaut aus den Büchern bleibt unverändert) */
+const ORDNUNG = /^(Fall|Vergleichsstufe|Vergangenheitsform|Vergangenheit|Steigerungsstufe|Person|Stelle)\b/;
+const saetze = t => norm(t.replace(/\*\*|__|==|\\/g, "")).split(/(?<=[.?!])\s+/).reduce((l, x) => { if (l.length && /\d\.$/.test(l[l.length - 1]) && ORDNUNG.test(x)) l[l.length - 1] += " " + x; else l.push(x); return l; }, []).filter(Boolean);
 /* liefert {t, fam, rtl, voll} oder null, wenn nichts davon übersetzt werden kann */
 AB.uebersetze = (text, code) => {
   const sp = SP[code]; if (!sp || !text) return null;

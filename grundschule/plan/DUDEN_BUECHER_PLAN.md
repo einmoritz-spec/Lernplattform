@@ -190,6 +190,12 @@ Klick auf eine Karte → Detailansicht (rechts bzw. als Pop-up):
 
 Umsetzung: `js/blatt/quellen.js` (Quellen, Zuordnung, Inhalt), `buecherIn`/`buchDetail`/`buchMenue` in `js/blatt/editor.js`, Filter in `sammlungen.js`, `vorschlaege.js`, `bausteine-bild.js`, `bausteine-spiele.js`, `bausteine-steckbrief.js`. Neue Quellen: `AB.quelle({ id, fach, farbe, cover, kurz, titel, autoren, verlag, jahr, pdf, text, typen, bildsaetze, material, steckbriefe, blaetter, inhalt })`; fertige Blätter bekommen `q: <id>`.
 
+## 8b. Wortlaut der Bücher (verbindlich, 15.12.)
+- Merksätze, Titel, Beispiele, Fachbegriffe und Aufgabenstellungen **wörtlich** aus dem Buch – nur ganze Sätze auswählen, nie umformulieren, nichts „verbessern“.
+- Technische Gründe sind kein Grund für Textänderungen (Beispiel: Satztrennung bei „3. Fall“ → Werkzeug angepasst, nicht der Text).
+- Gibt es im Buch keine passende Formulierung: Vorschlag an Moritz, nicht einfach einbauen; eigene Formulierungen sichtbar als solche kennzeichnen.
+- Wörterbuch-Aufgaben: Aufgabenstellungen aus ssf S. 48, 49, 52 (Ich-Form wie im Buch).
+
 ## 9. Reihenfolge
 
 0. **Bücher im Baustein-Verzeichnis** (8a) inkl. Nachrüsten der vorhandenen Quellen – damit alles Weitere gleich mit `quelle` angelegt wird.
