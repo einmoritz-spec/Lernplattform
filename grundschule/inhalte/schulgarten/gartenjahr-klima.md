@@ -73,11 +73,11 @@ Es gibt drei Bereiche, in denen man den Wasserkreislauf positiv beeinflussen kan
 ### Stoffkreisläufe im Garten [[lkb 162]]
 Nachhaltigkeit kann auch heißen, **mit möglichst wenig auszukommen** (Suffizienz) und **Kreisläufe klein und geschlossen** zu halten. Bleiben alle Biomaterialien im Garten, werden kompostiert und wieder zu Komposterde, bleibt die **Bodenfruchtbarkeit** erhalten und es muss nur wenig Dünger gekauft werden. Wird das Material über die Biotonne entsorgt, gehen **Stickstoff-, Phosphat- und Kaliumverbindungen** sowie **Humus** für den Garten verloren. Humus ist für die Wasserspeicherung und die Bodenfruchtbarkeit wichtig.
 
-### Wetter beobachten [[ohne Beleg]]
-Temperatur, Niederschlag, Wind und Sonne wirken auf Pflanzen. Eine Wetterstation mit Thermometer und Regenmesser misst das Gartenwetter. Ein Liter Wasser pro Quadratmeter entspricht 1 mm Niederschlag.
+### Wetter beobachten
+Temperatur, Niederschlag, Wind und Sonne wirken auf Pflanzen. Eine Wetterstation mit Thermometer und Regenmesser misst das Gartenwetter. Ein Liter Wasser pro Quadratmeter entspricht 1 mm Niederschlag. [[ohne Beleg]]
 
-### Klimawandel im Garten [[ohne Beleg]]
-Längere Hitze- und Trockenperioden, Starkregen, mildere Winter und Spätfröste nach früher Blüte werden häufiger. Der Wasserbedarf steigt. Mulch, Wasserspeicher, Schattenplätze, Hecken als Windschutz, angepasste Pflanzen und humusreicher Boden helfen.
+### Klimawandel im Garten
+Längere Hitze- und Trockenperioden, Starkregen, mildere Winter und Spätfröste nach früher Blüte werden häufiger. Der Wasserbedarf steigt. Mulch, Wasserspeicher, Schattenplätze, Hecken als Windschutz, angepasste Pflanzen und humusreicher Boden helfen. [[ohne Beleg]]
 
 ### Was mache ich im Winter? [[gaf 40–41]]
 - **Gemüsebeet planen:** Die ruhige Jahreszeit kann gut dazu genutzt werden, sich zu überlegen, welches Beet im kommenden Jahr mit welcher Gemüsesorte bepflanzt wird.
@@ -142,10 +142,10 @@ Im **Frühling** säen wir, im **Sommer** gießen und ernten wir, im **Herbst** 
 Eine Pflanze vom ausgesäten Samen bis zur Frucht mit neuen Samen beobachten, mit Datum, Wachstum und Zeichnungen (Samen, zwei Blätter, vier Blätter, Knospe, Blüte, Frucht, Samen aus der Frucht) im Beobachtungsprotokoll festhalten.
 ### Lerngartenkalender führen [[mat 6.1]]
 Pro Monat Beobachtungen mit Datum eintragen und aufschreiben, was im Garten getan wurde.
-### Regenmesser bauen [[ohne Beleg]]
-Eine Plastikflasche mit geraden Wänden oben abschneiden, umgedreht als Trichter einsetzen, mit Lineal eine mm-Skala aufkleben. Täglich ablesen und eine Tabelle führen.
-### Mulch oder nicht? [[ohne Beleg]]
-Zwei Töpfe mit gleicher Erde gleich gießen, einen mit Rasenschnitt abdecken. Nach drei Tagen Feuchtigkeit vergleichen oder wiegen.
+### Regenmesser bauen
+Eine Plastikflasche mit geraden Wänden oben abschneiden, umgedreht als Trichter einsetzen, mit Lineal eine mm-Skala aufkleben. Täglich ablesen und eine Tabelle führen. [[ohne Beleg]]
+### Mulch oder nicht?
+Zwei Töpfe mit gleicher Erde gleich gießen, einen mit Rasenschnitt abdecken. Nach drei Tagen Feuchtigkeit vergleichen oder wiegen. [[ohne Beleg]]
 
 ## Unterrichtsideen
 - **Lerngartenkalender** über das ganze Jahr führen. [[mat 6.1]]

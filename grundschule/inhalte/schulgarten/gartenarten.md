@@ -56,7 +56,7 @@ Zu Beginn der **1980er Jahre** erlebten Schulgärten in der Bundesrepublik mit d
 ### Der Lerngarten in Karlsruhe [[lkb 12–13]]
 Der Ökologische Lerngarten der Pädagogischen Hochschule Karlsruhe ist ein **Modell für einen Schulgarten** mit Gewächshaus, Beeten mit einjährigen Kulturen, Teich, Kräuterspirale, Streuobstwiese, Hecken, Totholz, Wildbienen, Honigbienen, Kompost, Geräteschuppen, Backhaus, grünem Klassenzimmer und Sukzessionsflächen („Wildnis“). Wege mit wassergebundenem Belag sind auch rollstuhlgeeignet.
 
-### Gartenarten im Vergleich [[ohne Beleg]]
+### Gartenarten im Vergleich
 | Gartenart | Merkmal |
 |---|---|
 | Hausgarten | gehört zum Wohnhaus |
@@ -65,6 +65,8 @@ Der Ökologische Lerngarten der Pädagogischen Hochschule Karlsruhe ist ein **Mo
 | Gemeinschaftsgarten | viele Menschen gärtnern gemeinsam, oft in der Stadt |
 | Park | öffentlicher Garten zur Erholung |
 | Klostergarten | Heil- und Küchenkräuter |
+
+[[ohne Beleg]]
 
 ### Welcher Gartentyp soll es sein? [[gaf 6–8]]
 Die Gartenfibel zeigt auf einer Doppelseite diese Gartentypen: **Schrebergarten & Nutzgarten**, **Gemeinschaftsgarten & Urban Gardening**, **Kräutergarten**, **Balkongarten & Dachgarten** sowie **Hausgarten & Bauerngarten**.

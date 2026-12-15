@@ -212,11 +212,11 @@ Den Entwicklungszyklus einer Sommerblume im Jahreslauf verfolgen: Vorkultur im M
 ### Löwenmäulchen öffnen [[lkb 111]]
 Die Blüte seitlich zusammendrücken und beobachten, wie sich das „Mäulchen“ öffnet.
 
-### Wettwachsen der Sonnenblumen [[ohne Beleg]]
-Jedes Kind sät eine Sonnenblume. Jede Woche messen und in einer Tabelle eintragen, am Ende ein Diagramm zeichnen.
+### Wettwachsen der Sonnenblumen
+Jedes Kind sät eine Sonnenblume. Jede Woche messen und in einer Tabelle eintragen, am Ende ein Diagramm zeichnen. [[ohne Beleg]]
 
-### Blumenzwiebel im Glas [[ohne Beleg]]
-Eine Hyazinthenzwiebel auf ein Glas mit Wasser setzen, dunkel stellen, bis Wurzeln wachsen, dann hell stellen und die Blüte beobachten.
+### Blumenzwiebel im Glas
+Eine Hyazinthenzwiebel auf ein Glas mit Wasser setzen, dunkel stellen, bis Wurzeln wachsen, dann hell stellen und die Blüte beobachten. [[ohne Beleg]]
 
 ## Unterrichtsideen
 - **Blumenbeet oder Rabatte planen:** Farbe, Blütezeit, Wuchshöhe und Lebensdauer berücksichtigen. [[lkb 109]]

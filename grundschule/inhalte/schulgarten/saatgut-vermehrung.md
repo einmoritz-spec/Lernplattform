@@ -169,11 +169,11 @@ Ab Juni neben einer gut tragenden Mutterpflanze den Boden lockern, mit Kompost v
 ### Kopfstecklinge von Kräutern [[lkb 55–56]]
 Unverholzte, nicht blühende Triebspitzen (vier Blätter oder Blattpaare) von Lavendel, Thymian, Salbei oder Rosmarin schneiden, die unteren Blätter entfernen, in feuchten Sand stecken und im Kleingewächshaus hell halten. Nach etwa vier Wochen zeigen neue Blätter die Bewurzelung an.
 
-### Stecklinge im Wasserglas [[ohne Beleg]]
-Triebe von Minze oder Pelargonie in ein Glas Wasser stellen und beobachten, wann Wurzeln erscheinen. Im Buch wird Sand statt Wasser verwendet; vergleichen!
+### Stecklinge im Wasserglas
+Triebe von Minze oder Pelargonie in ein Glas Wasser stellen und beobachten, wann Wurzeln erscheinen. Im Buch wird Sand statt Wasser verwendet; vergleichen! [[ohne Beleg]]
 
-### Samen zählen [[ohne Beleg]]
-Wie viele Samen hat eine Sonnenblume oder eine Tomate? Schätzen, zählen, Mittelwert der Klasse bilden.
+### Samen zählen
+Wie viele Samen hat eine Sonnenblume oder eine Tomate? Schätzen, zählen, Mittelwert der Klasse bilden. [[ohne Beleg]]
 
 ## Unterrichtsideen
 - **Samentüten falten und gestalten** mit Schnittmuster und selbst gesammelten Samen; tauschen, verschenken oder auf dem Schulfest verkaufen. [[mat 1.13]]

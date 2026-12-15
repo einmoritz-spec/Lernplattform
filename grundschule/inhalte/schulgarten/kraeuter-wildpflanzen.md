@@ -348,8 +348,8 @@ Nur den oberen Teil großer Brennnesseln an der Spitze anfassen, die Blätter zw
 ### Samenbank im Boden [[lkb 118–119]]
 Bodenproben aus dem Garten in Töpfe füllen, regelmäßig, aber nicht zu stark gießen und anfangs mit einer Plastiktüte abdecken. Beobachten, welche Wildpflanzen keimen.
 
-### Standortmessung an der Kräuterspirale [[ohne Beleg]]
-An heißen Sommertagen Temperatur und Feuchte an verschiedenen Stellen der Spirale messen und vergleichen.
+### Standortmessung an der Kräuterspirale
+An heißen Sommertagen Temperatur und Feuchte an verschiedenen Stellen der Spirale messen und vergleichen. [[ohne Beleg]]
 
 ## Unterrichtsideen
 - **Kräuterspirale bauen** mit Steinen, Schotter, Sand und Erde. [[lkb 96–97]]
