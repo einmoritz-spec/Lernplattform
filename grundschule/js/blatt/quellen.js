@@ -64,7 +64,7 @@ AB.quelleUmfang = q => { const s = new Map(); for (const k of AB.quelleInhalt(q)
 AB.quelleHatInhalt = q => AB.quelleInhalt(q).some(k => k.n && !k.grund);
 
 /* ---------- Die Quellen ---------- */
-AB.quelle({ id: "lkb", cover: "Schul­gärten", fach: "schulgarten", farbe: "#8a1f4e", kurz: "Schulgärten anlegen, pflegen, nutzen", titel: "Schulgärten anlegen, pflegen, nutzen (mit Materialband)",
+AB.quelle({ id: "lkb", bild: "bilder/buecher/lkb.webp", cover: "Schul­gärten", fach: "schulgarten", farbe: "#8a1f4e", kurz: "Schulgärten anlegen, pflegen, nutzen", titel: "Schulgärten anlegen, pflegen, nutzen (mit Materialband)",
   autoren: "Lehnert, Köhler, Benkowitz (Hrsg.)", verlag: "Ulmer", jahr: "2016", pdf: "literatur/schulgarten/lkb.pdf",
   text: "Handbuch der Pädagogischen Hochschule Karlsruhe zu Anlage, Pflege und Nutzung von Schulgärten: Gemüse, Kräuter, Obst, Blumen, Lebensräume, Nützlinge und Gartenjahr, dazu ein Materialband mit Kopiervorlagen. Die Bausteine übernehmen die Sachinhalte und Tabellen des Buchs als Aufgaben.",
   typen: ["gemuese", "saatgut", "ernte", "nuetzlinge", "kraeuter", "obst", "blumen", "klettern", "faerben", "lebensraum", "gartenjahr", "hochbeet"], bildsaetze: ["gartengeraete"],
@@ -72,7 +72,7 @@ AB.quelle({ id: "lkb", cover: "Schul­gärten", fach: "schulgarten", farbe: "#8a
     kraeuter: "Kap. 4.2.2, 4.2.8, 5.1 · S. 91–97, 115–119", obst: "Kap. 4.2.3–4.2.4 · S. 97–105", blumen: "Kap. 4.2.7 · S. 109–115", klettern: "Kap. 4.2.6 · S. 107–110",
     faerben: "Kap. 4.2.5 · S. 105–107", lebensraum: "Kap. 4.1 · S. 78–90", gartenjahr: "Kap. 6.7.2 · S. 159–161", hochbeet: "Kap. 3.1 · S. 70–72", gartengeraete: "Kap. 2.2 · S. 29–31" } });
 
-AB.quelle({ id: "tpw", cover: "Am Wasser", fach: "sachunterricht", farbe: "#1f6f8b", kurz: "Tiere und Pflanzen am Wasser", titel: "Tiere und Pflanzen am Wasser",
+AB.quelle({ id: "tpw", bild: "bilder/buecher/tpw.webp", cover: "Am Wasser", fach: "sachunterricht", farbe: "#1f6f8b", kurz: "Tiere und Pflanzen am Wasser", titel: "Tiere und Pflanzen am Wasser",
   autoren: "Thomas Gretler", verlag: "Kosmos", jahr: "2023",
   text: "Naturführer mit über 400 Artporträts von Tieren und Pflanzen an Bächen, Flüssen, Seen und Teichen. Die Steckbriefe stehen im Baustein „Steckbrief“ und als Bildersätze für „Bild und Wort“ und Memory; dazu Wer lebt wo?, Beschriften der Klappen-Zeichnungen, Pflanzenzonen, Von der Quelle zur Mündung und Biber–Bisam–Nutria unter Sachunterricht → Am und im Wasser.",
   steckbriefe: ["Tiere und Pflanzen am Wasser"],
@@ -81,24 +81,24 @@ AB.quelle({ id: "tpw", cover: "Am Wasser", fach: "sachunterricht", farbe: "#1f6f
   kapitel: { werlebtwo: "Artporträts · S. 56–301", aufbaubild: "Umschlagklappen · S. 321–322", pflanzenzonen: "Pflanzenzonen · S. 15–16", flusslauf: "Fließgewässer · S. 24–31", nager: "Säugetiere · S. 56–61",
     "gw-teich": "Artporträts", "gw-voegel-see": "S. 64–119", "gw-insekten": "S. 210–235", "gw-fische-bach": "S. 130–143", "gw-strand": "S. 156–209, 298–301", "gw-ufer": "S. 244–295", "gw-saeuger": "S. 56–63", "gw-amphibien": "S. 120–129" } });
 
-AB.quelle({ id: "bmleh", cover: "Fibeln", fach: "sachunterricht", farbe: "#2e7d32", kurz: "Broschüren des Landwirtschaftsministeriums", titel: "Fibeln des Bundeslandwirtschaftsministeriums",
+AB.quelle({ id: "bmleh", bild: "bilder/buecher/bmleh.webp", stapel: true, cover: "Fibeln", fach: "sachunterricht", farbe: "#2e7d32", kurz: "Broschüren des Landwirtschaftsministeriums", titel: "Fibeln des Bundeslandwirtschaftsministeriums",
   autoren: "BMLEH / BMEL", verlag: "Berlin", jahr: "2019–2025", hefte: true,
   text: "Kostenlose Kinderfibeln zu Wald, Gewässern, Garten, Landwirtschaft, Lebensmitteln und Haustieren. Ihre Steckbriefe stehen im Baustein „Steckbrief“ und als Bildersätze; jedes Heft lässt sich einzeln ausblenden.",
   steckbriefe: ["Waldfibel", "Gewässerfibel", "Gartenfibel", "Landfibel", "Leckerfibel", "Haustierfibel"] });
 
-AB.quelle({ id: "bzfe", cover: "BZfE", fach: "sachunterricht", farbe: "#d9822b", kurz: "Material des Bundeszentrums für Ernährung", titel: "Unterrichtsmaterial des Bundeszentrums für Ernährung (BZfE)",
+AB.quelle({ id: "bzfe", bild: "bilder/buecher/bzfe.webp", stapel: true, cover: "BZfE", fach: "sachunterricht", farbe: "#d9822b", kurz: "Material des Bundeszentrums für Ernährung", titel: "Unterrichtsmaterial des Bundeszentrums für Ernährung (BZfE)",
   autoren: "BZfE in der BLE", verlag: "Bonn", jahr: "2017–2026",
   text: "Hefte und Missionen zur Ernährungsbildung (Obst und Gemüse, Getreide, Trinken, Milch, Saison). Zeichnungen und Fotos unter CC BY-NC-SA 4.0.",
   typen: ["saisonkalender", "zucker"], bildsaetze: ["obst-zeichnungen", "gemuese-zeichnungen", "getreideprodukte"],
   kapitel: { saisonkalender: "Obst der Saison", zucker: "Clevere Durstlöscher", "obst-zeichnungen": "Mein Obst- und Gemüsetag", "gemuese-zeichnungen": "Mein Obst- und Gemüsetag", getreideprodukte: "Mein Getreidetag" } });
 
-AB.quelle({ id: "bwgs", cover: "Basis­wissen Deutsch", fach: "deutsch", farbe: "#1d4f9c", kurz: "Basiswissen Grundschule Deutsch", titel: "Basiswissen Grundschule Deutsch – Zusatzmaterial",
+AB.quelle({ id: "bwgs", bild: "bilder/buecher/bwgs.webp", cover: "Basis­wissen Deutsch", fach: "deutsch", farbe: "#1d4f9c", kurz: "Basiswissen Grundschule Deutsch", titel: "Basiswissen Grundschule Deutsch – Zusatzmaterial",
   autoren: "", verlag: "Duden", jahr: "",
   text: "100 Arbeitsblätter mit Lösungen, zwei Tests und Merkblätter zu Lesen, Schreiben, Rechtschreibung und Sprache untersuchen. Jedes Blatt ist aus echten Bausteinen nachgebaut und steht unter Deutsch in der Sammlung „Arbeitsblätter“ seines Bereichs.",
   bildsaetze: ["bwgs-anlaute", "bwgs-aeu", "bwgs-ks", "bwgs-zusammen"],
   blaetter: () => [...(AB.BWGS || []).filter(x => (x.q || "bwgs") === "bwgs"), ...(AB.BWGS_KLASSE || [])], samml: g => { const b = g.split(" · ")[0]; return b === "Lernen planen" ? "ab:material/" + b : "ab:deutsch/" + b; } });
 
-AB.quelle({ id: "gsg", cover: "Grund­schul­gram­matik", fach: "deutsch", farbe: "#d35400", kurz: "Die Grundschulgrammatik", titel: "Die Grundschulgrammatik",
+AB.quelle({ id: "gsg", bild: "bilder/buecher/gsg.webp", cover: "Grund­schul­gram­matik", fach: "deutsch", farbe: "#d35400", kurz: "Die Grundschulgrammatik", titel: "Die Grundschulgrammatik",
   autoren: "Holzwarth-Raether, Müller-Wolfangel", verlag: "Duden", jahr: "2013", pdf: "literatur/duden/gsg.pdf",
   text: "Nachschlage-Grammatik für Kinder ab Klasse 2: Wortarten, Wortbildung und Satzbildung mit Bildern und Beispielgeschichten. Daraus stammen die Merkkästen der Deutsch-Bausteine, die Regeln und Fachbegriffe in den Sammlungen, die Sachinfo und Bilder der Themenseiten zur Grammatik.",
   regeln: true, blaetter: () => (AB.BWGS || []).filter(x => x.q === "gsg"), samml: g => "ab:deutsch/" + g.split(" · ")[0],
@@ -107,7 +107,7 @@ AB.quelle({ id: "gsg", cover: "Grund­schul­gram­matik", fach: "deutsch", farb
     { name: "Beispielsätze und -wörter der Kapitel", grund: "Auswahl „Duden Grammatik: …“ in den Bausteinen Satzglieder, Wortarten, Zeitformen, Nomen, Adjektive steigern, Verben konjugieren, Sätze ordnen, Satzarten und Satzzeichen" }] });
 
 
-AB.quelle({ id: "gwb", cover: "Grund­schul­wörter­buch", fach: "deutsch", farbe: "#c0392b", kurz: "Das Grundschulwörterbuch", titel: "Das Grundschulwörterbuch",
+AB.quelle({ id: "gwb", bild: "bilder/buecher/gwb.webp", cover: "Grund­schul­wörter­buch", fach: "deutsch", farbe: "#c0392b", kurz: "Das Grundschulwörterbuch", titel: "Das Grundschulwörterbuch",
   autoren: "", verlag: "Duden", jahr: "2012", pdf: "literatur/duden/gwb.pdf",
   text: "Wörterbuch für die Grundschule mit rund 6000 Stichwörtern. Daraus stammen die echten Seitenzahlen der Wörterbuch-Aufgaben, die Wortfelder („Sag es besser!“), die Merkwörter und die schwierigen Verbformen.",
   inhalt: [{ name: "Wörterverzeichnis (S. 8–201)", grund: "Seitenzahlen und Wörter der Aufgaben im Baustein „Im Wörterbuch nachschlagen“" },
@@ -116,14 +116,14 @@ AB.quelle({ id: "gwb", cover: "Grund­schul­wörter­buch", fach: "deutsch", fa
     { name: "Schwierige Verbformen (S. 216–222)", grund: "Verbformen für eigene Eingaben bei Zeitformen und Konjugieren" },
     { name: "Fachbegriffe (S. 256)", grund: "Fachbegriffe Konsonant und Synonym" }] });
 
-AB.quelle({ id: "ssf", cover: "So schreibe ich fehler­frei", fach: "deutsch", farbe: "#2b8a3e", kurz: "So schreibe ich fehlerfrei", titel: "So schreibe ich fehlerfrei in der Grundschule",
+AB.quelle({ id: "ssf", bild: "bilder/buecher/ssf.webp", cover: "So schreibe ich fehler­frei", fach: "deutsch", farbe: "#2b8a3e", kurz: "So schreibe ich fehlerfrei", titel: "So schreibe ich fehlerfrei in der Grundschule",
   autoren: "Holzwarth-Raether, Neidthardt", verlag: "Duden", jahr: "2016", pdf: "literatur/duden/ssf.pdf",
   text: "Übungsheft zu fünf Rechtschreibstrategien: Mitsprechen, Nachdenken, Merken, Nachschlagen und Kontrollieren, mit Diktaten. Die Übungen stehen als fertige Blätter bei Deutsch → Rechtschreiben, die Nachschlage-Übungen im Baustein „Im Wörterbuch nachschlagen“, die Strategien des Hefts im Baustein „Rechtschreibstrategien“.",
   inhalt: [{ name: "Übungsseiten und Diktate", grund: "Sammlung Rechtschreiben → Arbeitsblätter (Chips Mitsprechen, Nachdenken, Merken, Nachschlagen, Kontrollieren, Diktate)" },
     { name: "Nachschlagen (S. 48, 49, 52)", grund: "Baustein „Im Wörterbuch nachschlagen“" },
     { name: "Seiten, die an Bildern des Hefts hängen", grund: "nicht übernommen (S. 8, 9, 13, 16, 27, 47, 51, 55, 58, 59, 69)" }] });
 
-AB.quelle({ id: "mmg", cover: "Mach mit! Gram­matik", fach: "deutsch", farbe: "#e67e22", kurz: "Mach mit! Grammatik 3./4. Klasse", titel: "Mach mit! Eltern-Kind-Lerntraining Grammatik 3./4. Klasse",
+AB.quelle({ id: "mmg", bild: "bilder/buecher/mmg.webp", cover: "Mach mit! Gram­matik", fach: "deutsch", farbe: "#e67e22", kurz: "Mach mit! Grammatik 3./4. Klasse", titel: "Mach mit! Eltern-Kind-Lerntraining Grammatik 3./4. Klasse",
   autoren: "Clausen, Raab (Hrsg.)", verlag: "Duden", jahr: "2012", pdf: "literatur/duden/mmg.pdf",
   text: "25 Trainingsrunden mit je acht kurzen Aufgaben zu Wortarten, Satzlehre, Wortfamilien und Wortfeldern sowie Vokalen, Konsonanten und Doppellauten, jeweils mit ein bis drei Sternen. Die Aufgaben stehen als Kurzaufgaben in den Sammlungen „Arbeitsblätter“ von Sprache untersuchen und Rechtschreiben.",
   inhalt: [{ name: "200 Aufgaben der Trainingsrunden", grund: "Sammlungen Sprache untersuchen und Rechtschreiben → Arbeitsblätter → Kurzaufgaben (nach Thema, Sterne-Filter)" },
@@ -131,19 +131,19 @@ AB.quelle({ id: "mmg", cover: "Mach mit! Gram­matik", fach: "deutsch", farbe: "
     { name: "Spielideen (S. 9–11)", grund: "Themenseiten, Abschnitt „Spiele und Methoden“" },
     { name: "Bilderrätsel, Gitterrätsel, Wissensfragen, Basteln, Rezepte, Spiele", grund: "nicht übernommen" }] });
 
-AB.quelle({ id: "dta", cover: "Text­aufgaben 4", fach: "mathe", farbe: "#c0392b", kurz: "Textaufgaben 4. Klasse", titel: "Textaufgaben 4. Klasse",
+AB.quelle({ id: "dta", bild: "bilder/buecher/dta.webp", cover: "Text­aufgaben 4", fach: "mathe", farbe: "#c0392b", kurz: "Textaufgaben 4. Klasse", titel: "Textaufgaben 4. Klasse",
   autoren: "", verlag: "Duden", jahr: "",
   text: "Wissen, Üben und Testen zu Textaufgaben mit Zahlen, Geld, Längen, Gewichten, Rauminhalten und Zeit. Steht in Mathe unter „Textaufgaben“ der Bereiche Rechnen, Größen und Messen und Sachrechnen.",
   textaufgaben: true, material: ["Duden – Textaufgaben 4. Klasse"],
   samml: k => ({ "Zahlenrätsel und Anzahlen": "ta:rechnen", "Lösungshilfen": "ta:sachrechnen", "Abschlusstest": "ta:sachrechnen" })[k] || "ta:groessen" });
 
-AB.quelle({ id: "dre", standardAus: true, cover: "150 Rechen­übungen", fach: "mathe", farbe: "#1b8fd0", kurz: "150 Rechenübungen 2. bis 4. Klasse", titel: "150 Rechenübungen – Regeln und Aufgaben zum Üben, 2. bis 4. Klasse",
+AB.quelle({ id: "dre", standardAus: true, bild: "bilder/buecher/dre.webp", cover: "150 Rechen­übungen", fach: "mathe", farbe: "#1b8fd0", kurz: "150 Rechenübungen 2. bis 4. Klasse", titel: "150 Rechenübungen – Regeln und Aufgaben zum Üben, 2. bis 4. Klasse",
   autoren: "", verlag: "Duden", jahr: "2011",
   text: "150 Übungen mit kurzen Regeln in Merkkästen zu Zahlen, Grundrechenarten, Mustern, Größen und Sachaufgaben, nach Klassenstufen geordnet. Jede Buchseite ist ein fertiges Blatt (Merkkasten und Übungen) in der Mathe-Sammlung „Arbeitsblätter“ des passenden Bereichs.",
   blaetter: () => AB.DRE || [], samml: g => "ab:mathe/" + g.split(" · ")[0],
   inhalt: [{ name: "Vorwort und Lerntipps (S. 8–13)", grund: "für Eltern und Kinder – kein Arbeitsblatt" }, { name: "Lösungen (S. 140–159)", grund: "stecken in den Lösungsblättern der Bausteine" }] });
 
-AB.quelle({ id: "pg", cover: "Praxis Grund­schule", fach: "material", farbe: "#6b4fa3", kurz: "Praxis Grundschule 4/2025", titel: "Praxis Grundschule 4/2025",
+AB.quelle({ id: "pg", bild: "bilder/buecher/pg.webp", cover: "Praxis Grund­schule", fach: "material", farbe: "#6b4fa3", kurz: "Praxis Grundschule 4/2025", titel: "Praxis Grundschule 4/2025",
   autoren: "", verlag: "Westermann", jahr: "2025",
   text: "Zeitschriftenheft mit Kopiervorlagen zum Schulanfang: Schulstart, Zählprinzipien, Schrifterwerb, Sprechen ohne Sprache und Nachhaltigkeit.",
   material: ["Praxis Grundschule 4/2025"], bildsaetze: ["sitzpositionen"] });
