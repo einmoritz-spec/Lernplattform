@@ -5,6 +5,7 @@ klassen: 3, 4
 kurz: Mit Licht, Wasser und Luft stellen grüne Pflanzen Zucker her – und geben dabei Sauerstoff ab.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, th15-s-g2, th15-s-6, he-s-natur
 bild: sachunterricht/fotosynthese-karte.svg
+buch: lkb 21, 33, 53, 62, 83, 132–133
 schlagworte: Fotosynthese, Photosynthese, Blattgrün, Chlorophyll, Sauerstoff, Kohlenstoffdioxid, Zucker, Traubenzucker, Stärke, Licht, Blatt, Spaltöffnungen, Wasserpest, Pflanzenernährung, Erzeuger
 ---
 ## Sachinfo
@@ -18,16 +19,24 @@ Grüne Pflanzen stellen ihre Nahrung **selbst** her. Das nennt man **Fotosynthes
 - Es entsteht **Zucker** (Traubenzucker). Die Pflanze nutzt ihn zum Leben und Wachsen und baut daraus z. B. **Stärke** (Vorrat in Kartoffel, Getreide) und **Holz**.
 - Dabei wird **Sauerstoff** frei und durch die Spaltöffnungen an die Luft abgegeben.
 
+### Fotosynthese im Schulgarten [[lkb 21, 33, 53, 62, 83, 132–133]]
+- **Keimling:** Der Nährstoffvorrat im Samen ermöglicht nach der Keimung die Ausbildung von Wurzel, Sprossachse und Blättern, bevor die Pflanze beginnt, sich durch Fotosynthese selbst zu ernähren (**Autotrophie**). → [Pflanzen – Aufbau und Wachstum](#/thema/sachunterricht/pflanzen-wachstum)
+- **Kartoffel:** Eine Setzkartoffel treibt aus und bildet grüne Blätter. Die Pflanze betreibt Photosynthese, blüht, fruchtet und speichert Reserven in neuen Tochterknollen.
+- **Schatten:** Im vollen Gebäudeschatten tragen Bäume, Sträucher und Waldbodenpflanzen nur wenige Blüten und Früchte, weil die Fotosyntheseleistung nur für das Nötigste reicht.
+- **Mineralstoffe:** Magnesium (Mg²⁺) wird in der Pflanze für die Photosynthese gebraucht.
+- **Ökosystem:** Pflanzen bauen mit Hilfe der Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf (Produzenten); Konsumenten sind auf die durch Photosynthese erzeugte organische Substanz direkt oder indirekt angewiesen. → [Nahrungsketten](#/thema/sachunterricht/nahrungskette)
+- **Versuchspflanze:** Der Tannenwedel (*Hippuris vulgaris*) mit beblätterten Sprossen unter und über Wasser ist gut geeignet für Photosyntheseversuche.
+
 ### Warum Fotosynthese für alle wichtig ist
-- Jede **Nahrungskette** beginnt mit Pflanzen (Erzeugern). Auch wer Fleisch isst, lebt letztlich von der Fotosynthese.
+- Jede **Nahrungskette** beginnt mit Pflanzen (Erzeugern). Auch wer Fleisch isst, lebt letztlich von der Fotosynthese. [[ohne Beleg]]
 - Der **Sauerstoff** in der Luft, den Menschen und Tiere atmen, stammt aus der Fotosynthese von Landpflanzen und Algen. Ein großer Teil kommt von winzigen Algen im Meer.
 - Pflanzen **binden Kohlenstoffdioxid** und sind deshalb wichtig für das Klima (Wälder, Moore, Meere).
 
 ### Pflanzen atmen auch
-Pflanzen **atmen** Tag und Nacht wie Tiere: Sie verbrauchen Sauerstoff und geben Kohlenstoffdioxid ab. Bei Licht stellen sie durch Fotosynthese aber **viel mehr Sauerstoff her**, als sie selbst verbrauchen.
+Pflanzen **atmen** Tag und Nacht wie Tiere: Sie verbrauchen Sauerstoff und geben Kohlenstoffdioxid ab. Bei Licht stellen sie durch Fotosynthese aber **viel mehr Sauerstoff her**, als sie selbst verbrauchen. [[ohne Beleg]]
 
 ### Ohne Licht keine Fotosynthese
-Im Dunkeln bilden Keimlinge kein Blattgrün: Sie werden **gelb, lang und dünn** und wachsen dem Licht entgegen. Wenn ihr Vorrat im Samen aufgebraucht ist, sterben sie ohne Licht ab.
+Im Dunkeln bilden Keimlinge kein Blattgrün: Sie werden **gelb, lang und dünn** und wachsen dem Licht entgegen. Wenn ihr Vorrat im Samen aufgebraucht ist, sterben sie ohne Licht ab. [[ohne Beleg]]
 
 > Im **Herbst** bauen Laubbäume das Blattgrün ab und holen wertvolle Stoffe zurück in den Baum. Dann werden gelbe und orange Farbstoffe sichtbar, die vorher vom Grün überdeckt waren.
 

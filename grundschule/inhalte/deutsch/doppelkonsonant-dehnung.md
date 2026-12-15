@@ -5,43 +5,71 @@ klassen: 2, 3, 4
 kurz: Nach kurzem Vokal oft Doppelkonsonant, ck oder tz; langes i meist ie.
 lehrplan: lsa-d34-rs, he-d-schreibnormen, th26-d-11, th26-d-betrachten, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/doppel.svg
-schlagworte: Doppelkonsonant, Schärfung, ck, tz, langer Vokal, kurzer Vokal, ie, Dehnungs-h, Silbe, offene Silbe, geschlossene Silbe
+buch: ssf 19, 26–27, 39, 42 | gwb 204, 207 | hgr 8–9, 11, 20, 48–49, 56–57
+schlagworte: Doppelkonsonant, Schärfung, ck, tz, langer Vokal, kurzer Vokal, ie, Dehnungs-h, Doppelvokal, Silbe, silbentrennendes h, Merkwort, Silbenhäuschen
 ---
 ## Sachinfo
-Ob ein **Vokal kurz oder lang** gesprochen wird, beeinflusst die Schreibung. Kinder müssen die Vokallänge zuerst **hören** lernen (Punkt für kurz, Strich für lang).
+### Ein oder zwei Konsonanten? [[ssf 19, 26]]
+Höre ich einen langen oder einen kurzen Vokal? *die Hüte oder die Hütte, die Miete oder die Mitte, der Ofen oder offen, das Kabel oder der Kasten*
 
-### Kurzer Vokal (Schärfung)
-Nach einem kurzen betonten Vokal folgen meist **zwei Konsonanten** (Hand, Hund). Hört man nur einen, wird er **verdoppelt**: *Ball, Sonne, kommen, Mutter*. Statt *kk* schreibt man **ck** (*Zucker*), statt *zz* **tz** (*Katze*).
+Der Vokal in einer betonten Silbe wird lang oder kurz gesprochen. Genau hinzuhören, hilft mir beim Schreiben. Denn nach einem kurz gesprochenen Vokal folgen mindestens zwei Konsonanten.
 
-### Langer Vokal
-Nach langem Vokal steht meist nur ein einfacher Konsonant:
-- Meist ohne Kennzeichen: *Hose, Tafel, Blume, Hase*
-- Langes **i** wird fast immer **ie** geschrieben: *Biene, Spiel, Wiese, Tier* (Ausnahmen: *Igel, Tiger, Krokodil, mir, dir, wir*)
-- **Dehnungs-h** steht oft vor l, m, n, r: *Fahrrad, Huhn, Zahl, Bahn, wohnen*
-- **Doppelvokal:** *Boot, Haar, Meer*
+Übungen dazu: [[mat ssf:3]]
 
-### Silbenmodell
-Wörter bestehen aus **Silben**. Ist die erste Silbe **offen** (endet auf Vokal: *Ha-se*), ist der Vokal lang. Ist sie **geschlossen** (endet auf Konsonant), ist er kurz. **Silbentrick:** Beim Schwingen hört man den Konsonanten in beiden Silben (*Son-ne, Mut-ter, Kat-ze*) – dann schreibt man ihn doppelt.
+### Das orthografische Prinzip [[hgr 8–9]]
+Das orthografische Prinzip dient in erster Linie dazu, für Leserinnen und Leser die **Vokalqualität in betonten Silben** zu markieren. Die wichtigsten Erscheinungen:
+- Nach „kurzem“ Vokal stehen **zwei Konsonanten**, entweder zwei unterschiedliche (*Nest*) oder zwei gleiche (*Ball*). Die Doppelkonsonanten *kk* und *zz* werden im Deutschen als **ck** bzw. **tz** geschrieben (*Jacke, Katze*). Eine Doppelung entfällt bei den mehrgliedrigen Graphemen **sch, ch** und **pf** (*Tische, Dächer, Apfel*).
+- „Lange“ Vokale werden in der Regel **nicht markiert**. Ein sog. Dehnungs-h oder ein Doppelvokal kommt also nur selten vor. Der „lange“ Vokal /i:/ wird in der Regel als **ie** geschrieben.
+- Zwei Vokale in aufeinanderfolgenden Silben werden durch ein **silbentrennendes h** getrennt (*gehen, sehen*). Das ist systematisch – im Unterschied zum sog. Dehnungs-h (*fahren, Zahl*). Das silbentrennende h kann mit Hilfe der Grundform erschlossen werden (*geht* wegen *ge-hen*).
+- Nach langem Vokal und nach Diphthong wird das scharfe /s/ als **ß** geschrieben: *Straße, reißen* (→ [s, ss oder ß](#/thema/deutsch/s-laute)).
 
-### Ausnahmen
-Dehnungs-h, ie und Doppelvokal sind nicht vorhersagbar – es sind **Merkschreibungen** (Merkwörter). Kurze einsilbige Wörter wie *mit, ab, an, in* werden ohne Doppelung geschrieben. Die Ableitung hilft: *Bälle ← Ball, Hände ← Hand*.
+Das sog. **Dehnungs-h** (*fährt, fah-ren*) wird in der Grundschule als Ausnahme bzw. **Merkwort** behandelt. Wichtig ist, von Anfang an zu thematisieren, dass wir nicht schreiben, wie wir sprechen; orthografische Markierungen sollten an geschriebenen Wörtern erforscht werden.
 
-### Lernen
-**Vokallängen hören**, Silbenbögen markieren, Reimwörter mit gleicher Schreibung sammeln, Regelkarten nutzen.
+### „Lang“ und „kurz“ – genauer betrachtet [[hgr 9, 56–57]]
+Sogenannte „lange“ und „kurze“ Vokale unterscheiden sich **nicht in der zeitlichen Länge** bei der Aussprache: Man kann auch sogenannte kurze Vokale langandauernd aussprechen (*Soooonne*). Dem Graphem *o* in *Sonne* und *Ofen* entsprechen vielmehr qualitativ ganz unterschiedliche Vokale. Kinder sollten deshalb nicht auf die zeitliche Länge der Vokale hingewiesen werden (z. B. mit Gummibändern), sondern auf die **Kiefer-/Mundöffnung**, die **Zungenlage** bzw. die **Anspannung der Lippen** (gespannt – ungespannt). Der Einfachheit halber werden die Begriffe „langer“ / „kurzer“ Vokal trotzdem benutzt.
 
-> Nach l, n, r – das merke ja – steht nie tz und nie ck (*Wolke, Herz, Pilz*).
+Das Phänomen der Doppelkonsonanten wird auch mit der **Silbenstruktur** zweisilbiger Grundwörter erklärt, die auf der ersten Silbe betont sind; silbenorientierte Ansätze veranschaulichen das z. B. mit **Silbenhäuschen**. In betonten Silben kann die Aussprache des Vokals markiert sein, z. B. „kurze“ Vokale durch zwei folgende Konsonanten (Silbenanfangs- und -endrand) wie in *Mutter*.
+
+**Sprechsilben** (*Pu-ppe, we-tten*) kann man hören, besonders beim Rufen, Klatschen, Singen und Schwingen; für die Rechtschreibung sind sie nur beschränkt hilfreich. Das Sprechen von *Mut-ter, Pup-pe, Wet-ter* zum Erwerb der Doppelkonsonanz erfordert hingegen eine „künstliche“ Rechtschreibsprache (Pilotsprache) und kann leicht zu Fehlern führen (*Sal-lat*). **Schreibsilben** (*fah-ren, ge-hen, Pup-pe, Küs-te, We-cker*) dienen der Trennung am Zeilenende – man muss sie lernen.
+
+### Merkwörter: Dehnungs-h, Doppelvokal, ie-Ausnahmen [[ssf 39, 42]] [[gwb 204, 207]] [[hgr 11]]
+Fremdwörter, Funktionswörter und Ausnahmen werden als Merkwörter gelernt – in der Grundschule z. B. auch Wörter mit Dehnungs-h.
+
+Wörter mit schwierigen Lauten musst du üben und auswendig lernen:
+- **Wörter mit doppeltem Vokal:** *der Aal, der Saal, das Haar, der See, die Beere, leer, das Boot, das Moos, der Zoo*
+- **Wörter mit Dehnungs-h:** *der Lohn, der Lehrer, die Uhr, fehlen, fahren, stöhnen, hohl, ihm*
+- **Wörter mit langem I/i statt ie:** *wir, dir, der Tiger, der Biber, der Igel, die Primel, das Kino* – „Den Tiger sprich mit langem i, jedoch mit ie schreib ihn nie.“
+
+Übungen dazu: [[mat ssf:4]] [[mat ssf:5]]
+
+### Wortmaterial aus dem Grundwortschatz NRW [[hgr 48–49]]
+- **Doppelkonsonanten** (Auswahl aus 89 Wörtern): *alle, Ball, schnell, Teller, toll, kommen, schwimmen, Zimmer, dann, kennen, Sonne, Spinne, Puppe, Treppe, besser, essen, Klasse, Wasser, Bett, Mutter, Gewitter*
+- **ck:** *erschrecken, Frühstück, Glück, gucken, Jacke, pflücken, Rock, Stück, verrückt, verstecken, zurück*
+- **tz:** *jetzt, Katze, letzte, Mütze, Platz, plötzlich, schmutzig, sitzen, spritzen, verletzen*
+- **silbentrennendes h:** *Fernseher, gehen, geschehen, Kuh, Nähe, ruhig, sehen, stehen, Uhu, ziehen*
+- **Dehnungs-h (Merkwörter):** *befehlen, belohnen, erzählen, fahren, Fahrrad, fehlen, Jahr, Lehrer, mehr, nehmen, ohne, sehr, Uhr, wohnen, Zahn*
+- **Doppelvokal (Merkwörter):** *Boot, doof, Erdbeere, Haar, Idee, leer, Meer, paar, Schnee, See, Waage, Zoo*
+
+### Weitere Merkhilfe
+> Nach l, n, r – das merke ja – steht nie tz und nie ck (*Wolke, Herz, Pilz*). [[ohne Beleg]]
+
+Die Regel folgt aus dem Prinzip oben: Nach *l, n, r* stehen schon zwei Konsonanten.
 
 ## Typische Fehler
-- *Sone, Bal* – Verdopplung vergessen.
-- *Kaze, Zuker* – tz und ck nicht angewendet.
-- *Bine, Spil* – ie vergessen.
+### Aus der Handreichung [[hgr 19, 57]]
+- *konte, betrift* – Verdopplung vergessen (Anschlussaufgabe zum Ableiten und zu Doppelkonsonanten möglich).
+- *Tirweld, ferabschidet, zimlich* – ie vergessen (Information, dass das gespannte „lange“ /i:/ meist als ie geschrieben wird).
+- *Sal-lat* – Übergeneralisierung durch Silbensprechen mit „Pilotsprache“.
+
+### Weitere
+- *Kaze, Zuker* – tz und ck nicht angewendet. [[ohne Beleg]]
 
 ## Für Kinder
-Sprich das Wort und hör genau: Ist der Vokal **kurz** (Ball) oder **lang** (Hose)?
+Höre ich einen langen oder einen kurzen Vokal?
 
-Nach einem **kurzen** Vokal kommt oft ein **doppelter** Buchstabe: Ba**ll**, So**nn**e.
+Nach einem kurzen Vokal folgen meistens zwei Konsonanten: *die Hütte, die Mitte, offen, der Kasten*.
 
-Langes **i** schreibst du meistens **ie**: Bi**e**ne, Sp**ie**l.
+Manche Wörter muss ich mir merken – zum Beispiel Wörter mit **Dehnungs-h** (*fahren, die Uhr*) oder mit **doppeltem Vokal** (*das Boot, der Zoo*).
 
 ## Bilder
 ![Ball und Biene](deutsch/doppel.svg)
@@ -52,41 +80,50 @@ Langes **i** schreibst du meistens **ie**: Bi**e**ne, Sp**ie**l.
 - ★ i oder ie? Br☐f, Kn☐, T☐ger => Brief, Knie, Tiger
 - ★★ ck oder k? Zu☐er, Ha☐e, Wol☐e, Ba☐ofen => Zucker, Hacke, Wolke, Backofen
 - ★★ tz oder z? Ka☐e, Her☐, Pla☐, Pil☐ => Katze, Herz, Platz, Pilz
-- ★★ Schwinge in Silben und markiere den doppelten Buchstaben: Mutter, Pfanne, Teller => Mut-ter, Pfan-ne, Tel-ler
-- ★★★ Finde 5 Wörter mit Dehnungs-h. => z. B. Fahrrad, Zahl, Huhn, fühlen, ihr
-- ★★★ Erkläre, warum *Wolke* ohne ck geschrieben wird. => Nach l steht nie ck.
+- ★★ h oder nicht? Finde die Grundform: er geht, sie sieht, es geschieht => gehen, sehen, geschehen
+- ★★★ Erkläre, warum *Wolke* ohne ck geschrieben wird. => Nach dem kurzen o stehen schon zwei Konsonanten (l und k).
 - ★★★ Finde ein Reimwort mit gleicher Schreibung: Katze, Ball, Biene => Tatze, Fall, Schiene
 
 ## Unterrichtsideen
-- **Vokallängen-Hüpfen:** kurzer Vokal = kleiner Hüpfer, langer Vokal = großer Sprung.
-- **Silbenbögen** malen und Doppelkonsonanten einfärben.
-- **Reimwort-Ketten:** Wörter mit gleicher Schreibung sammeln (Mitte, Bitte, Kitte).
-- **Wortfamilien:** Fall, fallen, Fälle, Fallobst.
-- **Dehnungs-h-Detektive:** Wörter mit Dehnungs-h suchen.
-- **Rhythmus klatschen:** Kurze Vokale klatschen, lange Vokale dehnen.
-- **Lauschspiel:** Wörter laut sprechen und Vokallänge bestimmen.
-- **Regelplakat gestalten:** Beispiele mit Bildern.
+### Übungen aus dem Buch [[ssf 26–27, 39, 42]]
+- Ich spreche die Wörter deutlich und überprüfe: Ist der betonte Vokal kurz oder lang? Ich färbe das Wort in der entsprechenden Farbe ein und ergänze die Silbenbögen. (Wolke, Hütte, treten, Katze, Schale, schwimmen, Ofen, Schiffe, trennen, Tante, stolpern, Kabel, offen, Miete, Regen, Biene, Käfer, fassen, blöken, baden, Fenster, Gänse, Welle, Träne, Hüte, Flöte, leben, Kinder) [[mat ssf:3]]
+- Ich benenne das Bild und entscheide, ob nach dem kurzen Vokal zwei gleiche oder zwei verschiedene Konsonanten folgen. Ich kreuze die richtige Spalte an und schreibe danach das Wort mit Silbenbögen auf. [[mat ssf:3]]
+- Ich schreibe die Merkwörter mit Dehnungs-h geordnet auf das Lernplakat. [[mat ssf:4]]
+- Ich suche das passende Reimwort und lerne den Spruch auswendig. [[mat ssf:5]]
+
+### Aus der Handreichung [[hgr 20]]
+- **Forscherstunde „Doppelkonsonanten erforschen“:** Forschergruppen bekommen Wörter mit zwei gleichen oder zwei unterschiedlichen Konsonanten nach dem ersten, kurzen Vokal (z. B. *besser, halb, hallo, nett, Nest, Tasse, Taste, wird, Wolke, will, willst, wollen, wollte* plus Wörter aus dem individuellen Wortschatz). Auftrag: *Erforscht die Wörter! Was fällt euch auf und was denkt ihr darüber?* Mögliche Beobachtungen: verschiedene Wortarten; Wörter mit einer und mit zwei Silben; alle haben einen kurzen Vokal; alle haben nach dem kurzen Vokal mindestens zwei Konsonanten. Die Entdeckungen werden in der Klasse diskutiert, die Lehrperson bündelt, zeigt Irrwege auf und bietet Anschlussaufgaben an.
+- **Vokale über die Mundstellung unterscheiden** statt über die Dauer: Kieferöffnung, Zungenlage, gespannte oder ungespannte Lippen (hgr 9).
+
+### Weitere Ideen
+- **Silbenbögen** malen und Doppelkonsonanten einfärben. [[ohne Beleg]]
+- **Reimwort-Ketten:** Wörter mit gleicher Schreibung sammeln (Mitte, Bitte, Kitte). [[ohne Beleg]]
+- **Wortfamilien:** Fall, fallen, Fälle, Fallobst. [[ohne Beleg]]
+- **Dehnungs-h-Detektive:** Wörter mit Dehnungs-h sammeln und aufs Merkplakat schreiben. [[ohne Beleg]]
+- **Regelplakat gestalten:** Beispiele mit Bildern. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Memory:** Wort und Silbenbild.
-- **Kurz-lang-Sortierspiel:** Wörter sortieren.
-- **Lückentext-Rallye:** Doppelkonsonanten einsetzen.
-- **Wörterdomino:** Wörter mit gleicher Schreibung verbinden.
-- **Würfeln und schreiben:** Würfelzahl bestimmt die Silbenzahl des Wortes.
+- **Memory:** Wort und Silbenbild. [[ohne Beleg]]
+- **Kurz-lang-Sortierspiel:** Wörter sortieren. [[ohne Beleg]]
+- **Wörterdomino:** Wörter mit gleicher Schreibung verbinden. [[ohne Beleg]]
+- **Merktechniken** für Dehnungs-h und Doppelvokal: Lernplakat mit Wortfamilien, Lernkartei, Merkheft, Reime und Eselsbrücken (ssf 34–35).
 
 ## Differenzierung
-- **Hilfen:** Regelkarte, Wörterbuch, Silbenmarkierung, Anlauttabelle.
-- **Fördern:** Erst Doppelkonsonanten, später Dehnung.
-- **Fordern:** Ausnahmen, Fremdwörter, Satzdiktate, Wörter mit ck/tz, Rechtschreibgespräch.
-- **Hinweis:** Dialekte beachten; Aussprache variiert regional.
+- **Hilfen:** Wörterbuch, Silbenmarkierung, Silbenhäuschen, Wortlisten aus dem Grundwortschatz.
+- **Fördern:** Erst Doppelkonsonanten an zweisilbigen Wörtern (*Sonne, Mutter*), Dehnungs-h später als Merkwörter. [[ohne Beleg]]
+- **Fordern:** ck/tz, silbentrennendes h über die Grundform, Rechtschreibgespräch. [[ohne Beleg]]
+- **Hinweis:** Dialekte und Aussprache variieren regional; „kurz“ und „lang“ meinen die Vokalqualität, nicht die Dauer (hgr 9).
 
 ## Wortschatz
-- Vokal: Selbstlaut (a, e, i, o, u)
-- Doppelkonsonant: zwei gleiche Mitlaute
-- Dehnungs-h: stummes h nach langem Vokal
-- Konsonant: Mitlaut
-- Dehnung: Verlängerung des Vokals
-- Schärfung: Verkürzung des Vokals durch Doppelkonsonanten
+- Vokal (Selbstlaut): a, e, i, o, u
+- Konsonant (Mitlaut): b, c, d, f …
+- Doppelkonsonant: zwei gleiche Konsonanten nach kurzem Vokal (*ll, mm, nn, pp, rr, ss, tt*; statt *kk* ck, statt *zz* tz)
+- Dehnungs-h: h nach langem Vokal, das man sich merken muss (*fahren, Zahl*)
+- silbentrennendes h: h zwischen zwei Vokalen in aufeinanderfolgenden Silben (*ge-hen*)
+- Doppelvokal: zwei gleiche Vokale (*Boot, Meer, Haar*)
+- Merkwort: Wort, dessen Schreibung man sich merken muss
 
 ## Bücher und Medien
+- Duden: So schreibe ich fehlerfrei, S. 19, 26–27, 39, 42
+- Handreichung NRW „Hinweise und Materialien für einen systematischen Rechtschreibunterricht in der Primarstufe“ (2019), kostenlos als PDF; Wortlisten unter grundwortschatz.nrw.de
 - FRESCH-Materialien: Schwingen und Silbentrennung

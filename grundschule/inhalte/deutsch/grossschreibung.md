@@ -5,37 +5,83 @@ klassen: 1, 2, 3, 4
 kurz: Satzanfänge, Namen, Nomen und Nominalisierungen großschreiben.
 lehrplan: lsa-d12-rs, lsa-d34-rs, he-d-schreibnormen, th26-d-11, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/gross.svg
-schlagworte: Großschreibung, Kleinschreibung, Nomen, Artikelprobe, Satzanfang, Namen, Nominalgruppe, Nominalisierung, Begleiter
+buch: ssf 18, 20–22, 63 | gsg 8–9, 20 | gwb 203 | hgr 10, 21, 65
+schlagworte: Großschreibung, Kleinschreibung, Nomen, Artikelprobe, Satzanfang, Namen, Nominalgruppe, Nominalisierung, Begleiter, Erweiterungsprobe
 ---
 ## Sachinfo
-Im Deutschen werden großgeschrieben:
-- **Satzanfänge**
-- **Namen** (Eigennamen)
-- **Nomen** (Hauptwörter)
-- die **Höflichkeitsanrede** *Sie, Ihnen*
+### Groß oder klein? [[ssf 18]] [[gwb 203]]
+Nachdenken und Knobeln helfen mir, wenn ich nicht genau weiß, wie ein Wort geschrieben wird. Ich schaue mir das Problem an und entscheide dann.
+- **Ist das Wort ein Nomen?** *der Tisch, die Tanne, ein Vogel, die Belohnung, die Kindheit, die Traurigkeit, die Kinder*
+- **Ein Eigenname?** *Heidelberg, Luisa, Deutschland*
+- **Beginnt ein neuer Satz?** *Er singt. Das Pferd frisst.*
 
-### Nomen erkennen
-Nomen werden großgeschrieben. Man erkennt sie am **Artikel** (**Artikelprobe**: der, die, das, ein, eine), an der **Mehrzahlbildung** (Tisch – Tische) und an der Frage **„Kann man es sehen, anfassen oder fühlen?“** – aber Vorsicht: Auch Gefühle und Ideen (**Abstrakta**: Freude, Angst, Mut, Zeit) sind Nomen, obwohl man sie nicht anfassen kann.
+Dann schreibe ich das Wort am Wortanfang mit einem Großbuchstaben.
 
-Sicherer ist die **Erweiterungsprobe**: Lässt sich ein Adjektiv davorsetzen, das sich anpasst? (*die große Freude*). Der Kern einer **Nominalgruppe** wird großgeschrieben.
+### Was Nomen sind [[gsg 8–9, 20]]
+Wörter, die mit einem großen Anfangsbuchstaben geschrieben werden, sind Nomen.
 
-### Wortarten unterscheiden
-Nur Nomen schreibt man groß. Verben (laufen) und Adjektive (schön) bleiben klein. Wenn ein Verb oder Adjektiv als **Nomen gebraucht** wird, schreibt man es groß: **Nominalisierung** (Klasse 3/4) – *das Laufen, beim Spielen, das Schöne, etwas Schönes, viel Gutes*. Erkennungszeichen: Artikel, Präposition + Artikel (*beim* Laufen), Mengenwörter (viel, etwas, nichts, alles).
+Mit Nomen bezeichnet man Lebewesen, Pflanzen und Gegenstände. Diese Nomen nennt man **Konkreta**, weil sie etwas benennen, das sichtbar, hörbar oder anfassbar ist. Dazu gehören auch Eigennamen, Sammelnamen und Stoffnamen (*Max, Mannheim, Rhein; Insekten, Möbel, Obst; Wasser, Salz, Wolle*).
 
-### Gedankenstützen
-Fragen: Wer oder was? Hilfreich sind **Großschreib-Ampel**, Wortarten-Symbole und **Nomen-Detektive**.
+Mit Nomen bezeichnet man auch etwas Nichtgegenständliches. Diese Nomen nennt man **Abstrakta**, weil sie etwas benennen, was man fühlt, denkt oder sich nur vorstellt: *die Freude, das Glück, die Klugheit, die Kunst, die Wut, der Traum, die Musik, die Jugend*.
 
-> Großschreibung ist eine Besonderheit des Deutschen – andere Sprachen schreiben Nomen klein.
+Der **Artikel** begleitet das Nomen. Man unterscheidet zwischen dem bestimmten (*der, die, das*) und unbestimmten Artikel (*ein, eine, ein*).
+
+### Beweise für ein Nomen [[ssf 20–22, 63]]
+Nomen werden großgeschrieben. Für ein Nomen gibt es Beweise:
+- Kann ich anfassen
+- Kann ich sehen oder zählen
+- Kann ich fühlen oder empfinden
+- Kann ich mir vorstellen
+
+Merkmale: Ist ein Eigenname – Kann mit Artikel stehen – Kann in der Einzahl und Mehrzahl stehen – Enthält den Wortbaustein -keit, -heit oder -ung.
+
+Diese Fragen stelle ich mir:
+- Kann ich mit dem Wort einen Menschen, ein Tier, eine Pflanze, einen Gegenstand oder ein Gefühl bezeichnen?
+- Ist das Wort ein Nomen?
+- Kann ich mit dem Wort die Mehrzahl bilden?
+- Ist das Wort ein Eigenname?
+- Gibt es für das Wort einen Artikel?
+- Hat das Wort einen Wortbaustein: heit, keit, ung?
+- Steht das Wort am Satzanfang?
+- Steht das Wort nach einem Punkt oder Doppelpunkt?
+
+Wörter mit dem Wortbaustein **ung** sind Nomen. Ich schreibe sie groß.
+
+Übungen dazu: [[mat ssf:1]]
+
+### Satzinterne Großschreibung – fachlicher Hintergrund [[hgr 10, 65]]
+Das auffälligste Kennzeichen des deutschen Schriftsystems im Vergleich zu allen anderen Alphabetschriften ist die **satzinterne Großschreibung**. Sie ist ein Fehlerschwerpunkt nicht nur in Texten von Schülerinnen und Schülern. Viel leichter ist die Großschreibung am Satzanfang und von Eigennamen. Für Schreiberinnen und Schreiber ist es wichtig zu verstehen, welche Wörter groß geschrieben werden, und nicht, welche klein geschrieben werden.
+
+Es gibt zwei Ansätze zur Erklärung:
+1. **Über die Wortart:** Nomen bzw. Substantive werden großgeschrieben. Erschwerend ist, dass sich die Wortart nach der Funktion im Satz entscheidet: das Verb *gehen* kann auch als Nomen *beim Gehen* verwendet werden.
+   - **Artikelprobe:** Wenn ein Artikel vor das Wort gesetzt werden kann, ist es ein Nomen. Die Probe ist schwer, weil es bestimmte, unbestimmte und versteckte Artikel gibt (*beim*). Vor Nomen steht nicht immer ein Artikel (*Die Katze frisst __ Mäuse*) und oft nicht direkt vor dem Nomen (häufige Fehlerquelle: *Die Verrückte maus läuft weg.*).
+   - **Plural-Probe:** Wenn man die Mehrzahl bilden kann, ist es ein Nomen (*die Maus – die Mäuse*). Manche Nomen lassen sich nicht in den Plural setzen (*das Glück*).
+2. **Über die Syntax (Nominalgruppen):** Erweiterbare Kerne von Nominalgruppen werden großgeschrieben: *Er liebt das Laufen*, weil *Laufen* erweitert werden kann: *Er liebt das schnelle Laufen.*
+   - **Erweiterungsprobe (Attribuierungsprobe):** Wenn vor ein Wort ein Attribut gesetzt werden kann, ist es ein Nomen (*Glück – großes Glück*). Am einfachsten geht sie stets mit demselben Attribut, z. B. „cool“ (*Die Katze frisst coole Mäuse*); schwierig wird es, wenn schon ein Attribut im Satz steht.
+
+Die richtige Anwendung der Nomen-Proben erfordert anspruchsvolle grammatische Denkoperationen und setzt beim Kind bereits eine Idee vom Begriff „Wortart“ voraus. Satzinterne Großschreibung gehört zu den **wortübergreifenden Prinzipien**: Sie dienen dazu, dass Leserinnen und Leser die Struktur von Sätzen schnell erfassen können.
+
+### Wie Kinder Großschreibung lernen [[hgr 21]]
+Erst wenn die Lernenden durch Erkundungen bereits implizit eine erste Orientierung gewonnen haben, welche Wörter großgeschrieben werden, ist die satzinterne Großschreibung auch analytisch zu erschließen. Erst dann können grammatische Proben Hilfskonstrukte sein; der Unterricht sollte **verschiedene Proben** anbieten. Wichtig ist, unterschiedlichste Nomen anzubieten (Konkreta und Abstrakta, Satzanfänge und Namen), um von Anfang an eine sachangemessene Begriffsbildung anzuregen und Nomen eben nicht auf „Nomen kann man anfassen“ zu reduzieren.
+
+### Nominalisierung (Klasse 3/4)
+Wenn ein Verb oder Adjektiv als Nomen gebraucht wird, schreibt man es groß: *das Laufen, beim Spielen, das Schöne, etwas Schönes, viel Gutes*. Erkennungszeichen: Artikel, Präposition mit Artikel (*beim* Laufen), Mengenwörter (*viel, etwas, nichts, alles*). Die Höflichkeitsanrede *Sie, Ihnen* wird ebenfalls großgeschrieben. [[ohne Beleg]]
+
+> Die satzinterne Großschreibung ist das auffälligste Kennzeichen der deutschen Schrift im Vergleich zu anderen Alphabetschriften.
 
 ## Typische Fehler
-- Abstrakte Nomen klein (*die angst*).
-- Adjektive vor Nomen groß (*der Große Hund*).
-- Nominalisierungen werden nicht erkannt (*beim schwimmen*).
+### Aus dem Buch [[hgr 10]]
+- Artikel steht nicht direkt vor dem Nomen: *Die Verrückte maus läuft weg.*
+- Bei schon vorhandenem Attribut wird das falsche Wort großgeschrieben: *Die Katze frisst coole Graue mäuse.*
+
+### Weitere
+- Abstrakte Nomen klein (*die angst*). [[ohne Beleg]]
+- Nominalisierungen werden nicht erkannt (*beim schwimmen*). [[ohne Beleg]]
 
 ## Für Kinder
-**Nomen** schreibt man groß. Du erkennst sie an den Begleitern **der, die, das**.
+Nomen werden großgeschrieben. Für ein Nomen gibt es Beweise: Kann ich es anfassen? Kann ich es sehen oder zählen? Kann ich es fühlen oder empfinden? Kann ich es mir vorstellen?
 
-Auch Gefühle sind Nomen: **die Freude**, **die Wut**, **die Angst**.
+Auch am **Satzanfang** und bei **Eigennamen** schreibst du groß: *Er singt.* – *Luisa, Heidelberg*.
 
 ## Bilder
 ![Großes und kleines A](deutsch/gross.svg)
@@ -52,34 +98,43 @@ Auch Gefühle sind Nomen: **die Freude**, **die Wut**, **die Angst**.
 - ★★★ Finde 5 Nominalisierungen in einem Lesetext. => individuell
 
 ## Unterrichtsideen
-- **Nomen-Detektive:** Nomen im Klassenraum mit Artikelkarten beschriften. Im Text alle Nomen suchen und markieren.
-- **Großschreib-Ampel:** Rot für Nomen (groß), grün für andere (klein).
-- **Nomen-Bingo:** Bilder und Wörter, Nomen werden erkannt.
-- **Wortarten-Symbole:** Nomen = Dreieck, Verb = Kreis, Adjektiv = Quadrat.
-- **Nominalisierung entdecken:** Satzpaare vergleichen („Wir laufen.“ – „Das Laufen macht Spaß.“).
-- **Nomen-Spaziergang:** Im Klassenzimmer alles beschriften (Schild mit Artikel).
-- **Nomen-Plakat:** Nomen aus der Umgebung (Tiere, Pflanzen, Gegenstände).
-- **Abstrakta sammeln:** Gefühle und Gedanken (Angst, Freude, Mut) und ihre Artikel.
+### Übungen aus dem Buch [[ssf 20–22]]
+- Nomen werden großgeschrieben. Für ein Nomen gibt es Beweise. Ich suche sie und verbinde: die Wut, die Katze, der Schmerz, die Wolke, der Spaß, die Kälte, die Liebe, die Ferien, Weihnachten, der Stern, die Tulpe, die Überraschung, der Hunger, der Unfall, die Freude, der Sieg [[mat ssf:1]]
+- Ich kreuze die passenden Merkmale an (Eigenname, Artikel, Einzahl und Mehrzahl, -keit/-heit/-ung): Schmidt, viel, Eltern, Franziska, Freiheit, rund, Ärger, Ewigkeit, Obst, Enttäuschung, hell, Wüste, verliebt, Holz [[mat ssf:1]]
+- Ich untersuche den Text. Welche Wörter werden großgeschrieben? Ich kontrolliere und berichtige den Text und unterstreiche die Nomen. („Freude im Hasenkäfig“) [[mat ssf:1]]
+
+### Aus der Handreichung [[hgr 21]]
+- **Forscherstunde „Großschreibung erforschen“:** Zu zweit oder in Kleingruppen eine Sammlung von Sätzen aus richtig abgeschriebenen Kindertexten (oder Nomen aus dem Rechtschreibwortschatz auf Wortkarten) untersuchen: *Warum werden Wörter groß geschrieben? Sucht Erklärungen! Sortiert oder markiert die Beispiele farbig, schreibt sie ab und findet Überschriften!* Dabei unterschiedlichste Nomen anbieten (Konkreta und Abstrakta, Satzanfänge und Namen).
+- **Rahmen für wiederkehrende Forscherstunden** (z. B. einmal im Monat): Die Kinder werden mit „Herr Dr. …“ oder „Frau Dr. …“ angesprochen, erhalten als Forschergruppe einen Auftrag und stellen ihre Ergebnisse als „Wissenschaftlerinnen und Wissenschaftler“ der Klasse vor.
+
+### Weitere Ideen
+- **Nomen-Detektive:** Im Text alle Nomen suchen und markieren. [[ohne Beleg]]
+- **Wortarten-Symbole:** Nomen = Dreieck, Verb = Kreis, Adjektiv = Quadrat. [[ohne Beleg]]
+- **Nominalisierung entdecken:** Satzpaare vergleichen („Wir laufen.“ – „Das Laufen macht Spaß.“). [[ohne Beleg]]
+- **Abstrakta sammeln:** Gefühle und Gedanken (Angst, Freude, Mut) und ihre Artikel. [[ohne Beleg]]
+- **Nomen-Plakat:** Nomen aus der Umgebung (Tiere, Pflanzen, Gegenstände) – zusammen mit Abstrakta, damit „Nomen sind Dinge“ nicht hängen bleibt. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Nomen-Pantomime:** Gegenstand zeigen, Artikel nennen.
-- **Stadt-Land-Fluss mit Nomen:** Nur Nomen zulässig.
-- **Wortarten-Memory:** Wort und Wortart zuordnen.
-- **Großschreib-Staffel:** Texte in Groß- und Kleinschreibung umwandeln.
-- **Fehlerjagd:** Text mit falscher Großschreibung korrigieren.
+- **Stadt-Land-Fluss mit Nomen:** Nur Nomen zulässig. [[ohne Beleg]]
+- **Wortarten-Memory:** Wort und Wortart zuordnen. [[ohne Beleg]]
+- **Fehlerjagd:** Text mit falscher Großschreibung korrigieren (wie „Freude im Hasenkäfig“, [[mat ssf:1]]).
 
 ## Differenzierung
-- **Hilfen:** Artikelkarten, Wortartentabelle, Beispieltexte mit Markierungen.
-- **Fördern:** Nomen mit Bild und Artikel, später Abstrakta.
-- **Fordern:** Nominalisierungen, Mengenwörter, Texte mit Zeitangaben („am Abend“, „heute Morgen“), Ausnahmen.
-- **Hinweis:** „Nomen sind Dinge“ greift zu kurz – Abstrakta ausdrücklich behandeln.
+- **Hilfen:** Fragenkarte „Diese Fragen stelle ich mir“ (ssf 22), Artikelkarten, Beispieltexte mit Markierungen.
+- **Fördern:** Erst Satzanfang und Namen, dann Nomen mit Bild und Artikel, früh auch Abstrakta. [[ohne Beleg]]
+- **Fordern:** Erweiterungsprobe, Nominalisierungen, Mengenwörter, Zeitangaben („am Abend“, „heute Morgen“). [[ohne Beleg]]
+- **Hinweis:** „Nomen kann man anfassen“ greift zu kurz – Abstrakta ausdrücklich behandeln (hgr 21).
 
 ## Wortschatz
-- Nomen: Wort für Lebewesen, Dinge, Gedanken und Gefühle
-- Artikel: Begleiter (der, die, das, ein, eine)
-- Nominalgruppe: Nomen mit Begleitern
-- Nominalisierung: Verb oder Adjektiv als Nomen
-- Abstraktum: Nomen für Unsichtbares (Freude, Zeit)
+- Nomen (Namenwort, Substantiv): Wörter, die mit einem großen Anfangsbuchstaben geschrieben werden
+- Konkreta: Nomen für etwas, das sichtbar, hörbar oder anfassbar ist
+- Abstrakta: Nomen für etwas, was man fühlt, denkt oder sich nur vorstellt
+- Artikel (Begleiter): der, die, das, ein, eine
+- Eigenname: Name einer Person, eines Ortes, eines Landes (Luisa, Heidelberg, Deutschland)
+- Nominalgruppe: Nomen mit Begleitern; ihr erweiterbarer Kern wird großgeschrieben
+- Nominalisierung: Verb oder Adjektiv als Nomen gebraucht
 
 ## Bücher und Medien
+- Duden: So schreibe ich fehlerfrei, S. 18–22 (Strategie „Nachdenken“)
+- Handreichung NRW „Hinweise und Materialien für einen systematischen Rechtschreibunterricht in der Primarstufe“ (2019), kostenlos als PDF
 - ANTON-App, Bereich Groß- und Kleinschreibung
