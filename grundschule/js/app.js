@@ -978,7 +978,7 @@ function infoAuf() {
     <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Abschnitt in der Seitenleiste wechseln</td></tr>
     <tr><td><kbd>Strg</kbd>+<kbd>←</kbd> <kbd>→</kbd></td><td>Fach wechseln</td></tr>
     <tr><td><kbd>Esc</kbd></td><td>zurück</td></tr><tr><td><kbd>f</kbd></td><td>Suche</td></tr>
-    <tr><td><kbd>h</kbd></td><td>Kopfzeile aus/ein</td></tr><tr><td><kbd>m</kbd></td><td>Merkliste</td></tr><tr><td><kbd>a</kbd></td><td>Arbeitsblatt</td></tr></table>
+    <tr><td><kbd>h</kbd></td><td>Kopfzeile aus/ein</td></tr><tr><td><kbd>m</kbd></td><td>Merkliste</td></tr><tr><td><kbd>n</kbd></td><td>Zettel ankleben</td></tr><tr><td><kbd>a</kbd></td><td>Arbeitsblatt</td></tr></table>
     <h3>Arbeitsblatt</h3><table>
     <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Baustein wählen</td></tr><tr><td><kbd>Alt</kbd>+<kbd>↑</kbd> <kbd>↓</kbd></td><td>Baustein verschieben</td></tr>
     <tr><td><kbd>Strg</kbd>+<kbd>D</kbd></td><td>Duplizieren</td></tr><tr><td><kbd>Entf</kbd></td><td>Löschen</td></tr>
@@ -1221,6 +1221,7 @@ async function routeZeigen(p) {
   else if (p[0] === "thema") await zeigeThema(p[1], p[2]);
   else if (p[0] === "lehrplan") await zeigeLehrplan(p[1], p[2], p[3]);
   else if (p[0] === "merkliste") zeigeMerkliste();
+  else if (p[0] === "zettel") { kopf(""); unterleiste(""); window.Zettel?.seite(haupt()); }
   else if (p[0] === "arbeitsblatt") await zeigeBlatt(p.slice(1));
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
@@ -1258,6 +1259,7 @@ function binden() {
   });
   $("#kLehrplan").onclick = () => { const f = document.body.dataset.fach || "mathe"; location.hash = `#/lehrplan/${f}`; };
   $("#kMerk").onclick = () => location.hash = "#/merkliste";
+  $("#kZettelListe").onclick = () => location.hash = "#/zettel";
   $("#kBlatt").onclick = () => location.hash = "#/arbeitsblatt";
   $("#kGalerie").onclick = () => location.hash = "#/galerie";
   $("#kZeitschriften").onclick = () => location.hash = "#/zeitschriften";
@@ -1265,7 +1267,7 @@ function binden() {
   const menueZu = () => { menue.hidden = true; menueKnopf.setAttribute("aria-expanded", "false"); };
   menueKnopf.onclick = e => { e.stopPropagation(); menue.hidden = !menue.hidden; menueKnopf.setAttribute("aria-expanded", String(!menue.hidden)); };
   menue.addEventListener("click", e => { if (e.target.closest("button")) menueZu(); });
-  document.addEventListener("pointerdown", e => { if (!menue.hidden && !e.target.closest("#gsMenue, #kMenue")) menueZu(); });
+  document.addEventListener("pointerdown", e => { if (!menue.hidden && !e.target.closest("#gsMenue, #kMenue, .zt")) menueZu(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !menue.hidden) { e.stopImmediatePropagation(); menueZu(); } }, true);
   $("#kSuche").onclick = sucheAuf;
   $("#kInfo").onclick = infoAuf;

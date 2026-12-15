@@ -1,6 +1,6 @@
 # Zettel (Post-its) im Grundschul-Bereich
 
-Stand: 15. Dez. 2026 – Entwurf, wartet auf Freigabe.
+Stand: 15. Dez. 2026 – Etappen 1–3 eingebaut (js/zettel.js, css/zettel.css); Rückmeldung von Moritz offen.
 
 ## Wozu
 
@@ -81,3 +81,15 @@ Klick springt zur Stelle (öffnet nötigenfalls Menü, Kategorie oder ein Blatt 
 
 - Welche Leisten-Abschnitte im Editor schon stabile Kennungen haben und welche eine bekommen müssen.
 - Varianten eines Formats (z. B. Voreinstellungen aus der Liste): Zettel gilt für das Format insgesamt, nicht je Variante.
+
+## Umgesetzt (15. Dez. 2026)
+
+- „n“ klebt einen Zettel genau dort an, wo die Maus steht (ohne Maus: Ankleben-Modus, dann tippen/klicken). Umschalt+N blendet alle aus/ein.
+- Knopf „Zettel ankleben“ im Burger-Menü (plus „Alle Zettel“) und im Arbeitsblatt-Editor oben rechts; in der Portal-Kopfzeile bewusst kein eigener Knopf (Platz).
+- Schmale Leiste direkt oben am Zettel (nur beim Überfahren/Schreiben): vier Farben, einklappen, löschen – zugleich Griff zum Verschieben. Größe an allen vier Ecken und Kanten.
+- Standardfarbe überall Gelb; in Seitenleisten, Menüs und Listen kleiner (124 × 74, Schrift 12 px).
+- Zettel am Aufgabenformat erscheinen am ersten Baustein dieser Art auf jedem Blatt (bei mehreren gleichen Bausteinen nur einmal, sonst stapeln sie sich).
+- In der Bearbeiten-Seitenleiste hängt der Zettel am Einstellungsfeld darüber und erscheint nur, wenn ein Baustein desselben Formats gewählt ist.
+- Speicher: localStorage `gsp.zettel`; Sichern/Laden als Datei in der Sammlung.
+- Druck, PDF, Word: Zettel liegen in einer eigenen Ebene außerhalb des Blattes und sind im Druck ausgeblendet.
+- Offen: Etappe 4 (Feinschliff Handy/Tablet, dunkler Modus prüfen), Umbenennen von Themen-IDs mitziehen.
