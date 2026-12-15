@@ -19,20 +19,21 @@ AB.SPRACHEN = SPRACHEN; AB.SP = SP;
 /* kleine Flaggen (für Arabisch und Persisch, die in vielen Ländern gesprochen werden, ein Schriftzeichen statt einer Flagge) */
 const FLAGGE = {
   en: `<rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.4"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6"/><path d="M15 0V20M0 10H30" stroke="#c8102e" stroke-width="3.4"/>`,
-  uk: `<rect width="30" height="10" fill="#0057b7"/><rect y="10" width="30" height="10" fill="#ffd700"/>`,
+  uk: `<rect width="30" height="20" fill="#ffd700"/><rect width="30" height="10" fill="#0057b7"/>`,
   tr: `<rect width="30" height="20" fill="#e30a17"/><circle cx="11.5" cy="10" r="5" fill="#fff"/><circle cx="12.8" cy="10" r="4" fill="#e30a17"/><path d="M17.2 10l3.6-1.2-2.2 3.1V8.1l2.2 3.1z" fill="#fff"/>`,
-  ru: `<rect width="30" height="7" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/>`,
-  pl: `<rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#dc143c"/>`,
-  ro: `<rect width="10" height="20" fill="#002b7f"/><rect x="10" width="10" height="20" fill="#fcd116"/><rect x="20" width="10" height="20" fill="#ce1126"/>`,
+  ru: `<rect width="30" height="20" fill="#d52b1e"/><rect width="30" height="13.34" fill="#0039a6"/><rect width="30" height="6.67" fill="#fff"/>`,
+  pl: `<rect width="30" height="20" fill="#dc143c"/><rect width="30" height="10" fill="#fff"/>`,
+  ro: `<rect width="30" height="20" fill="#ce1126"/><rect width="20" height="20" fill="#fcd116"/><rect width="10" height="20" fill="#002b7f"/>`,
   ar: `<rect width="30" height="20" rx="2" fill="#2f7d5b"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff" font-family="NotoAr,sans-serif">ع</text>`,
   fa: `<rect width="30" height="20" rx="2" fill="#7a5aa8"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff" font-family="NotoAr,sans-serif">ف</text>`,
   ps: `<rect width="30" height="20" rx="2" fill="#a8613a"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff" font-family="NotoAr,sans-serif">پ</text>`,
   ckb: `<rect width="30" height="20" rx="2" fill="#c0392b"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff" font-family="NotoAr,sans-serif">ک</text>`,
   kmr: `<rect width="30" height="20" rx="2" fill="#d4a017"/><text x="15" y="14.5" font-size="11" text-anchor="middle" fill="#fff" font-family="Noto,sans-serif" font-weight="700">Ku</text>`,
   ur: `<rect width="30" height="20" rx="2" fill="#2e6e9e"/><text x="15" y="15" font-size="13" text-anchor="middle" fill="#fff" font-family="NotoAr,sans-serif">ا</text>`,
-  de: `<rect width="30" height="7" fill="#000"/><rect y="6.67" width="30" height="6.67" fill="#dd0000"/><rect y="13.33" width="30" height="6.67" fill="#ffce00"/>`,
+  de: `<rect width="30" height="20" fill="#ffce00"/><rect width="30" height="13.34" fill="#dd0000"/><rect width="30" height="6.67" fill="#000"/>`,
 };
-AB.flagge = c => `<svg class="ab-flagge" viewBox="0 0 30 20" aria-hidden="true">${FLAGGE[c] || FLAGGE.de}</svg>`;
+/* Rand als feine Linie innen (statt Schatten außen) – sauber an den abgerundeten Ecken */
+AB.flagge = c => `<svg class="ab-flagge" viewBox="0 0 30 20" aria-hidden="true">${FLAGGE[c] || FLAGGE.de}<rect class="ab-fl-rand" x=".5" y=".5" width="29" height="19" rx="2.5"/></svg>`;
 
 /* Wörterbuch: Deutsch → {Sprachcode: Übersetzung}
    - sprachen-1/2.js: „Deutsch|en|uk|ar|tr|ru|fa|pl|ro“
