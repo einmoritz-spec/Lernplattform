@@ -58,7 +58,10 @@ Moritz' Vorgaben (15. Dez. 2026): Klassenliste mit Vornamen, nur auf dem Gerät.
 8. ✅ **Tafelansicht** der Themen (`js/tafel.js`, `css/tafel.css`): Knopf im Themenkopf bzw. Taste **t**. Folien für Titel, Kindertext (in Abschnitte geteilt), Bilder, Merksätze, Versuche und Wortschatz (6 je Folie); Schrift passt sich der Fläche an. ←/→, Wischen, Ziffern 1–6 springen zu einer Folienart, Esc schließt; die Leisten blenden sich nach 2,5 s aus.
 - Alle Werkzeuge funktionieren offline und werden auf Smartboard (1920 px), Laptop, Tablet und Handy sowie im dunklen Modus geprüft.
 
-## Etappe 3 – Stundenplanung (Verlaufsplan)
+## Etappe 3 – Stundenplanung (Verlaufsplan) ✅ Grundversion (16. Dez. 2026)
+Umgesetzt in `js/planung.js`, `css/planung.css` (geladen beim ersten Öffnen von „Planung“): Übersicht (Kopie, Löschen), Editor mit Thema-Suche (Fächer einklappbar), Klasse, Datum, Beginn, Dauer, Lernzielen, automatischem Lehrplan-/KMK-/Perspektivrahmen-Bezug, Material-Sammlung, Verlaufstabelle (Minuten → Uhrzeiten, Summe gegen Dauer, Sozialform, Material-Chips aus Arbeitsblättern, Zeitschriften zum Thema, Klassenwerkzeugen oder frei), Sachanalyse (Sachinformation des Themas aufklappbar + eigener Text) und Notizen. Export als Word (A4 quer) und Drucken/PDF. Am Handy Phasen als Karten. Speicher: localStorage `gsp.planungen`.
+Offen: Vorlage für den Unterrichtsentwurf nach Moritz' Vorgaben (schickt er), Klassenleben-Einträge im Material-Wähler, sobald es welche gibt.
+
 Neuer Reiter **Planung** in „Unterricht gestalten“ (Unterleiste: Klassenleben · Didaktik · Planung).
 - **Meine Planungen**: Übersicht wie „Meine Blätter“, gespeichert in IndexedDB, mit Export und Import als Datei.
 - **Kopf**: Thema (Auswahl aus den Portal-Themen), Klasse, Datum, Dauer. Lehrplanbezug und Bildungsstandards kommen automatisch aus dem gewählten Thema und lassen sich anpassen. Lernziele als Liste.

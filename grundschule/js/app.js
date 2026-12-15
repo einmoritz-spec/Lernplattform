@@ -1265,11 +1265,20 @@ async function klassenleben() {
 }
 async function zeigeGestalten(teil, schluessel) {
   if (teil && ZS_DIDAKTIK[teil]) { location.replace("#/gestalten/didaktik/" + teil); return; }   // alte Links
-  const bereich = teil === "didaktik" ? "didaktik" : "klassenleben";
+  const bereich = teil === "didaktik" || teil === "planung" ? teil : "klassenleben";
   kopf("gestalten");
-  unterleiste([["klassenleben", "Klassenleben"], ["didaktik", "Didaktik"]].map(([k, n]) =>
+  unterleiste([["klassenleben", "Klassenleben"], ["didaktik", "Didaktik"], ["planung", "Planung"]].map(([k, n]) =>
     `<a href="#/gestalten/${k}" class="ul-l ${bereich === k ? "aktiv" : ""}">${n}</a>`).join(""));
   if (bereich === "didaktik") return zeigeDidaktik(schluessel);
+  if (bereich === "planung") {
+    if (!window.Planung) {
+      try {
+        const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "css/planung.css"; document.head.append(l);
+        await new Promise((ok, fehl) => { const s = document.createElement("script"); s.src = "js/planung.js"; s.onload = ok; s.onerror = fehl; document.head.append(s); });
+      } catch { haupt().innerHTML = `<div class="seite leer">Die Planung konnte nicht geladen werden.</div>`; return; }
+    }
+    return Planung.zeige(haupt(), schluessel, { Z, LAENDER, thema });
+  }
   const kl = await klassenleben();
   const kat = kl.kategorien.find(k => k.id === schluessel);
   const anzahl = k => kl.eintraege.filter(e => e.kategorie === k.id).length;
