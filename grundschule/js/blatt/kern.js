@@ -906,11 +906,41 @@ function ohneDoppel(def) {
     if (doppelNah(d) > bn) { const b = JSON.parse(best); for (const k of Object.keys(d)) delete d[k]; Object.assign(d, b); }
   } };
 }
+/* Aufgabenformat je Aufgabe (d.iv = { Nummer: { Feld: [Wert, Bausteinwert beim Festlegen] } }): nach jedem Erzeugen
+   bekommen diese Aufgaben ihr eigenes Format wieder (frisch erzeugt mit dem eigenen Wert). Wurde das Feld inzwischen
+   für den ganzen Baustein umgestellt, gilt das wieder für alle. Bei Mustern (Entdecken …) und eigenen Inhalten nie. */
+const teilWert = (d, i, k) => { const w = d?.iv?.[i]?.[k]; return Array.isArray(w) && d[k] === w[1] ? w[0] : d?.[k]; };
+/* nurBild: Felder, die nur beim Zeichnen wirken (def.teil) – für sie wird nichts neu erzeugt */
+function teilAnwenden(g, d, nurBild = new Set()) {
+  if (!d?.iv) return;
+  if (!Array.isArray(d.items) || (d.aufbau && d.aufbau !== "zufall") || d.eigen || d.eigenAn) { delete d.iv; return; }
+  const gruppen = new Map();
+  for (const [i, ov] of Object.entries(d.iv)) {
+    if (!(+i < d.items.length)) { delete d.iv[i]; continue; }
+    for (const [k, w] of Object.entries(ov)) if (!Array.isArray(w) || d[k] !== w[1] || d[k] === w[0]) delete ov[k];
+    if (!Object.keys(ov).length) { delete d.iv[i]; continue; }
+    const gen = Object.entries(ov).filter(([k]) => !nurBild.has(k)); if (!gen.length) continue;
+    const sig = JSON.stringify(gen.map(([k, w]) => [k, w[0]]).sort());
+    (gruppen.get(sig) || gruppen.set(sig, []).get(sig)).push(+i);
+  }
+  if (!Object.keys(d.iv).length) { delete d.iv; return; }
+  for (const [sig, is] of gruppen) {
+    const c = JSON.parse(JSON.stringify(d)); delete c.iv; for (const [k, v] of JSON.parse(sig)) c[k] = v;
+    try { g.call(this, c); } catch { continue; }
+    is.forEach(i => { if (c.items?.[i] !== undefined) d.items[i] = c.items[i]; });
+  }
+}
+function mitTeilen(def) {
+  const g = def.gen; if (!g) return def;
+  const nurBild = new Set(Object.keys(def.teil || {}));
+  return { ...def, gen: function (d, ...r) { const res = g.call(this, d, ...r); teilAnwenden.call(this, g, d, nurBild); return res; } };
+}
 function baustein(typ, def) {
   if (def.eigen) def = mitEigenen(def);
   if (def.selbst) def = mitSelbst(def);
   def = anzahlOffen(def);
   def = ohneDoppel(def);
+  def = mitTeilen(def);
   // Bausteine mit Aufgabenstellung (anw in den Startwerten) zeigen sie auch an – sonst fehlt sie auf dem Blatt
   if (def.anw === undefined && def.neu) { try { if (def.neu().anw !== undefined) def = { ...def, anw: "" }; } catch { } }
   /* Inhalte aus einem Buch (d.buch): fest wie im Buch, Erzeugen lässt sie stehen – erst Neu würfeln oder
@@ -1205,5 +1235,5 @@ function rechne(a) {
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
 return { linLoesen, linSelbst, linAlle, propAlle, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, leseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
-  S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
+  S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, teilWert, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();
