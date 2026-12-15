@@ -5,101 +5,186 @@ klassen: 3, 4
 kurz: Was ein Feuer braucht, wie man es löscht und wie man sich im Brandfall verhält.
 lehrplan: lsa-s34-energie, he-s-natur, th15-s-10, th15-s-12, pr-nawi-tb2, pr-nawi-tb1
 bild: sachunterricht/feuer.svg
-schlagworte: Feuer, Verbrennung, Feuerdreieck, Brennstoff, Sauerstoff, Zündtemperatur, löschen, Brandschutz, Rauchmelder, Fluchtweg, Feuerwehr, 112, Kerze, Streichholz
+buch: lfr 16–19, 39–45, 63–67, 78–86, 142–149, 162–165
+schlagworte: Feuer, Verbrennung, Verbrennungsdreieck, brennbares Material, Sauerstoff, Zündtemperatur, Mengenverhältnis, löschen, Ersticken, Kühlen, Fettexplosion, Brandrauch, Kohlenmonoxid, Rauchwarnmelder, Fluchtweg, Sammelstelle, Rettungszeichen, Notruf, 112, fünf W, Sirene, Feuerwehr, Retten, Löschen, Bergen, Schützen, Brandschutzerziehung
 ---
 ## Sachinfo
-Ein Feuer brennt nur, wenn drei Dinge zusammenkommen – das **Feuerdreieck**:
-1. **Brennstoff** (Holz, Papier, Wachs, Gas)
-2. **Sauerstoff** (aus der Luft)
-3. **Hitze** (Zündtemperatur)
+### Voraussetzungen einer Verbrennung [[lfr 16, 43–44]]
+Ein Feuer brennt nur, wenn alle Voraussetzungen des **Verbrennungsdreiecks** erfüllt sind:
+1. **brennbares Material**
+2. **Sauerstoff**
+3. **Zündtemperatur**
 
-Feuer ist eine **chemische Reaktion**; dabei entstehen Wärme, Licht, Rauch und Asche.
+In der Mitte des Dreiecks steht als weitere Bedingung das **richtige Mengenverhältnis**.
 
-### Löschen
-Fehlt eine Seite des Verbrennungsdreiecks, geht das Feuer aus:
-- **Sauerstoff wegnehmen:** Deckel auf den Topf, Löschdecke, Sand
-- **Hitze wegnehmen:** kühlen mit Wasser
-- **Brennstoff wegnehmen:** Waldbrand-Schneisen
+Die Kinder können die Voraussetzungen selbst finden: Unter Gläsern verschiedener Größe zeigt sich, dass Feuer **Brennstoff (Kerzenwachs) und Luft** braucht. Schnelles Reiben der Hände zeigt, dass Feuer auch eine bestimmte **Entzündungstemperatur** braucht.
 
-**Feuerlöscher** arbeiten mit Schaum, Pulver oder CO₂. **Achtung:** Brennendes Fett nie mit Wasser löschen – es kommt zur Fettexplosion! **Brennende Kleidung:** stehen bleiben, fallen lassen, rollen, Decke.
+### Erscheinungsformen und Eigenschaften des Feuers [[lfr 17]]
+Ein Feuer erkennt man an drei Erscheinungsformen:
+1. **Licht** – Laterne, Fackel, Kerze
+2. **Wärme** – Kachelofen, Lagerfeuer, Feuerstelle, offener Kamin
+3. **Stoffliche Umwandlung** – Asche, Brandflecken, Rauch und giftige Gase (z. B. CO und CO₂)
 
-### Verhalten im Brandfall
-- Ruhe bewahren, **Feuerwehr 112** rufen (W-Fragen), andere warnen
-- Gefahrenbereich verlassen, **Türen schließen**, Fluchtwege nutzen, zum **Sammelplatz/Treffpunkt** gehen
-- Bei Rauch **tief gebückt** gehen (Rauch steigt auf, unten ist mehr Luft)
-- **Aufzug nicht benutzen**, nie in ein brennendes Gebäude zurück
-- Fluchtwege und Sammelplatz der Schule kennen
+Die Menschen haben diese Erscheinungsformen genutzt (Licht, Wärme, Kochen, Schutz vor Tieren), das Feuer bringt aber auch Gefahren: **Feuer als Freund und Feind**.
 
-### Brandschutz
+### Was brennt? [[lfr 41–42, 57–59]]
+Wie leicht etwas brennt, hängt vom Stoff und von seiner Form ab: Ein **dicker Holzklotz** lässt sich mit einem Streichholz nicht anzünden, **Holzspäne** oder ein dünner Holzstab schon, ein **Kieselstein** gar nicht. Der dicke Holzklotz brennt erst, wenn genügend Wärme zur Verfügung gestellt wird (Lehrerversuch mit dem Bunsenbrenner). Bei **brennbaren Flüssigkeiten** brennen nur die **Dämpfe**: Kaltes Dieselöl brennt nicht, man muss es erwärmen, damit es brennt; kaltes Benzin brennt dagegen schon.
 
-**Rauchmelder** retten Leben (in Schlafzimmer, Flur), **Fluchtplan**, keine Streichhölzer für Kinder, Kerzen nie unbeaufsichtigt, Feuerwerk nur mit Erwachsenen, Löschdecke und Löscher kennen.
+### Löschen [[lfr 43–45, 53–55, 163]]
+Nimmt man eine der drei Grundvoraussetzungen einer Verbrennung weg, geht das Feuer aus:
+- **Luft – Ersticken** (z. B. Glas über die Kerze, Deckel auf den Topf)
+- **Stoff – Entfernen**
+- **Temperatur – Kühlen**
 
-### Feuer in der Geschichte
-Feuer war ein Meilenstein der Menschheit: Wärme, Kochen, Licht, Schutz, Werkzeugherstellung. Feuer nutzen heute: Heizung, Industrie, Energieerzeugung.
+**Kohlenstoffdioxid** löscht eine Kerzenflamme, weil es die Luft verdrängt; es entsteht z. B., wenn Natron mit Essig oder eine Brausetablette mit Wasser reagiert, und ist auch in der Kohlensäure des Mineralwassers enthalten. Die Feuerwehr wählt das Löschmittel danach, was brennt: **Wasser** (z. B. brennendes Holz), **Schaum oder Pulver** (z. B. brennendes Benzin), bei Elektroanlagen meist **Löschgas (Kohlendioxid)**.
 
-> Versuche mit Feuer nur mit Lehrkraft, auf feuerfester Unterlage, Haare zusammengebunden, Löschwasser bereit.
+**Fettexplosion:** Brennendes Fett oder Öl ist mehrere hundert Grad Celsius heiß, also deutlich heißer als siedendes Wasser. Gießt man Wasser (oder ein Getränk) darauf, verdampft es schlagartig und reißt brennendes Fett mit aus dem Topf. Die feinen Fetttröpfchen kommen mit dem Luftsauerstoff in Berührung, fangen schnell Feuer und steigen mit der erhitzten Luft als **Feuersäule** auf, die sich zu einem Pilz formt. Das kann auch bei erhitztem Wachs passieren. Richtig: einen **Deckel** auf Topf oder Pfanne geben.
+
+### Sicherer Umgang mit offenem Feuer [[lfr 39–41, 46–48, 69]]
+So zündet man ein Streichholz an, ohne sich zu verbrennen:
+1. Streichholz aus der Schachtel nehmen und die Schachtel schließen.
+2. Streichholz zwischen Daumen und Zeigefinger halten.
+3. Vom Körper weg über die Reibefläche streichen.
+4. Das brennende Streichholz waagrecht halten – nicht nach oben oder unten – und die Kerze anzünden.
+5. Streichholz auspusten, einen Augenblick warten und auf eine feuerfeste Unterlage legen.
+
+Zu kurze, abgebrannte oder zerbrochene Zündhölzer benutzt man nicht mehr. Bei Versuchen mit Feuer gilt: feuerfeste Unterlage, Kerze mit sicherem Stand, Löschmittel bereit, lange Haare zusammenbinden, Tische in U-Form (bessere Aufsicht). Keine Stoffe verbrennen, bei denen giftige Dämpfe entstehen (z. B. Plastikbecher, Schaumstoff, Styropor).
+
+Ein **sicheres Lagerfeuer** liegt auf einem sicheren Platz, ist mit Steinen umrandet, und ein Eimer Wasser steht bereit; am Ende wird die Glut abgelöscht.
+
+> Versuche mit Feuer nur mit Lehrkraft, auf feuerfester Unterlage, Haare zusammengebunden, Löschmittel bereit.
+
+### Gefahren durch Feuer und Rauch [[lfr 63, 65–67, 80]]
+Ein Feuer nimmt man mit mehreren Sinnen wahr: Man sieht Flammen und Rauch, riecht und schmeckt den Rauch, spürt die Wärme auf der Haut und hört das Knistern.
+
+**Gefahren durch Feuer:** Verbrennungen und Blasen auf der Haut, Flüssigkeitsverlust (Schwitzen, nässende Brandwunden), Schädigung der Augen.
+
+**Gefahren durch Rauch:** **Kohlenmonoxid (CO)** entsteht bei unvollständiger Verbrennung; es ist farblos, geruchlos und geschmacklos, verdrängt den Sauerstoff von den roten Blutkörperchen und ist schon in geringsten Mengen lebensgefährlich. Im Brandrauch werden außerdem giftige Verbindungen transportiert. **Der Rauch ist gefährlicher als das Feuer:** Viele Brandopfer sterben nicht an Verbrennungen, sondern an den giftigen Rauchgasen. Faustregel für Kinder: „Drei tiefe Atemzüge eines dicken schwarzen Rauches können tödlich sein!“
+
+**Waldbrandgefahr:** Bei langer Trockenheit und hohen Temperaturen trocknet der Wald aus, schon ab März. Der Deutsche Wetterdienst veröffentlicht vom 1. März bis 31. Oktober einen **Waldbrand-Gefahrenindex** mit fünf Stufen (1 sehr geringe bis 5 sehr hohe Gefahr); schon ab Stufe 2 ist jedes Feuerrisiko zu vermeiden. Feuer nur an dafür vorgesehenen Feuerplätzen.
+
+### Wie schnell sich ein Brand ausbreitet [[lfr 10, 78–81]]
+Ein brennender Papierkorb im Kinderzimmer: Nach etwa 20 Sekunden brennt der ganze Müll, nach etwa 40 Sekunden der Vorhang, nach etwa 60 Sekunden ist der Rauch immer dichter. Wer erst Wasser holt, kommt zu spät – **ein eigener Löschversuch ist nicht immer ratsam.** Rauch steigt nach oben; unten am Boden bleibt die Luft länger gut, deshalb verrauchte Räume **kriechend** verlassen.
+
+### Verhalten im Brandfall [[lfr 80–83, 102–103, 111–113]]
+- Sofort raus aus dem Raum und die **Tür schließen** – so werden Feuer und Rauch im Zimmer eingesperrt.
+- **Nicht verstecken** (nicht im Schrank, nicht unter dem Bett), sonst wird man nicht gefunden.
+- **Spielsachen und Kuscheltier zurücklassen.**
+- Erwachsene zu Hilfe rufen oder die Feuerwehr: **112**.
+- **Keinen Aufzug** benutzen, zügig gehen, nicht rennen.
+- Ist der Fluchtweg verraucht: Tür schließen, **Türschlitz abdichten** und sich **am Fenster** oder auf dem Balkon durch lautes Rufen („Hilfe! Feuer!“) und Winken bemerkbar machen.
+
+### Feueralarm in der Schule [[lfr 81–83, 86, 102–103]]
+Probealarme üben das richtige Verhalten. Jeder Raum sollte **zwei Fluchtwege** haben (Haupt- und Ersatzfluchtweg, im Wechsel üben), die schnell ins Freie führen. Die **Sammelstelle** muss allen bekannt sein; dort wird die Vollzähligkeit festgestellt. Bei Alarm: Fenster schließen, wenn das gefahrlos und schnell geht; Schulsachen und Jacken bleiben im Klassenzimmer; Klassenzimmertür schließen, nicht absperren; den **grünen Schildern** nach draußen folgen; im Treppenhaus die rechte Seite benutzen. Ein Wettbewerb „Wer ist als Schnellster am Sammelplatz?“ ist nicht zielführend.
+
+Grüne **Rettungszeichen** kennzeichnen Notausgang/Rettungsweg, Richtungspfeile, Notruftelefon und Sammelstelle; rote **Brandschutzzeichen** Feuerlöscher, Löschschlauch, Handfeuermelder und Mittel zur Brandbekämpfung. Löschgeräte sollen nur ausgebildete Personen benutzen; Priorität hat immer die Sicherheit der Personen.
+
+### Rauchwarnmelder [[lfr 84–85]]
+In Privatwohnungen gibt es **Rauchwarnmelder**, die selbst einen Alarmton abgeben; die Pflicht dazu gilt in ganz Deutschland. Sie funktionieren mit **Licht**: Im Inneren sitzen eine Lichtquelle und ein Lichtsensor so, dass das Licht normalerweise nicht auf den Sensor trifft. Dringt Rauch ein, wird das Licht gestreut, ein Teil trifft den Sensor, es fließt Strom und der Melder löst aus. Rauchwarnmelder gehören in **alle Schlafräume, Kinderzimmer und Flure**, die als Rettungswege dienen, und zwar **an die Decke**, weil Rauch nach oben steigt – nicht in Küche oder Bad (Wasserdampf löst sie aus). Eine eingebaute Batterie hält bei neueren Modellen bis zu zehn Jahre. In Schulen und anderen öffentlichen Gebäuden sind Rauchmelder dagegen mit einer **Brandmeldeanlage** verbunden.
+
+### Der Notruf [[lfr 142–147]]
+Die europaweit gültige Notrufnummer für Feuerwehr und Rettungsdienst ist **112**. Die **fünf W**:
+1. **Wer** meldet?
+2. **Wo** ist es passiert?
+3. **Was** ist passiert?
+4. **Wie viele** sind betroffen/verletzt?
+5. **Warten** auf Rückfragen oder Anweisungen!
+
+Die Reihenfolge ist zweitrangig; wichtig sind Vollständigkeit und das letzte W, das **Warten**. Der Notruf geht an eine Leitstelle, die für Feuerwehr und Rettungsdienst zuständig ist; sie sieht die Telefonnummer und kann zurückrufen. In öffentlichen Gebäuden alarmiert ein **roter Handfeuermelder** (Scheibe einschlagen, Knopf fest eindrücken) Räumungsalarm und Leitstelle; ein **blauer** Melder (Hausalarm) löst nur den Räumungsalarm aus. Steht man selbst in Gefahr, bringt man sich zuerst in Sicherheit und ruft dann (z. B. beim Nachbarn) an.
+
+### Sirenen und Warnung [[lfr 148–149]]
+- **Alarmierung der Feuerwehr:** dreimal an- und abschwellender Ton (3 × 12 Sekunden). Ist das Feuer in der Nähe, Fenster schließen.
+- **Warnung:** einminütiger auf- und abschwellender Heulton – Radio oder Fernseher einschalten.
+- **Entwarnung:** einminütiger gleichbleibender Ton.
+
+Am **bundesweiten Warntag** (zweiter Donnerstag im September) wird die Warnung geprobt. Gewarnt wird über viele Wege: Sirenen, Cell Broadcast aufs Handy, Warn-Apps wie NINA oder Katwarn, Radio und Fernsehen.
+
+### Die Feuerwehr [[lfr 162–165]]
+Vorbeugender und abwehrender Brandschutz ist eine **Pflichtaufgabe jeder Gemeinde**, geregelt in den Feuerwehrgesetzen der Länder. Die Aufgaben der Feuerwehr: **Retten** (Menschen und Tiere in Not), **Löschen** (nur etwa zwei von zehn Notrufen sind Brände), **Schützen** (Sachgüter, Gesundheit, Umwelt, z. B. bei Öl auf der Straße oder Hochwasser) und **Bergen** (wenn keine Lebensgefahr besteht, z. B. ein umgestürzter Lkw).
+
+In Deutschland gibt es etwa 23.500 Feuerwehren: **Freiwillige Feuerwehren** (etwa 22.700, ehrenamtlich), **Berufsfeuerwehren** (hauptamtlich, in 24-Stunden-Schichten, in großen Städten) und **Werkfeuerwehren** (in großen Betrieben wie Raffinerien oder Flughäfen). Die Aufgaben sind bei allen gleich. Mehr in [Feuerwehr, Polizei und Hilfsorganisationen](#/thema/sachunterricht/hilfe-institutionen).
+
+Zur Geschichte: Organisierte Löschmannschaften gab es schon früh (in Hamburg die „Wittkittel“ seit 1676). Als erste Freiwillige Feuerwehren in Deutschland gelten Meißen (1841) und Durlach (1846); die erste Berufsfeuerwehr entstand 1851 in Berlin. [[ohne Beleg]]
 
 ## Typische Fehler
-- „Wasser löscht jedes Feuer.“ (Nicht bei Fett und Elektrogeräten.)
-- Bei Rauch aufrecht laufen.
+- „Feuer braucht Hitze.“ Genauer: Feuer braucht eine bestimmte **Zündtemperatur** (Entzündungstemperatur); dazu brennbares Material, Sauerstoff und das richtige Mengenverhältnis.
+- „Wasser löscht jedes Feuer.“ Brennendes Fett mit Wasser löschen führt zur **Fettexplosion**.
+- „Das Feuer ist das Gefährlichste.“ Der **Rauch** ist gefährlicher als das Feuer.
+- „Ich lösche das schnell selbst.“ Ein Brand breitet sich in Sekunden aus; ein eigener Löschversuch ist nicht immer ratsam.
+- „Ich verstecke mich, da bin ich sicher.“ Feuer und Rauch finden einen; versteckte Kinder werden nicht gefunden.
+- Bei der Probe zum Sammelplatz rennen oder einen Wettlauf daraus machen.
 
 ## Für Kinder
-Feuer braucht **drei Dinge**: etwas zum Brennen, **Luft** und **Hitze**. Fehlt eins, geht es aus.
+Feuer braucht **brennbares Material**, **Sauerstoff** und die richtige **Zündtemperatur**. Fehlt eins, geht es aus.
 
-Wenn es brennt: **raus**, Tür zu, **112** anrufen. Bei Rauch **krabbeln**!
+Wenn es brennt: **raus**, Tür zu, nicht verstecken, Spielsachen bleiben da. Erwachsene rufen oder **112** wählen. Bei Rauch **kriechen**, denn unten ist die Luft länger gut.
 
 ## Bilder
 ![Flamme](sachunterricht/feuer.svg)
-![Feuerdreieck](sachunterricht/feuerdreieck.svg)
+![Verbrennungsdreieck](sachunterricht/feuer/verbrennungsdreieck.webp)
 
 ## Aufgaben
-- ★ Was braucht ein Feuer? => Brennstoff, Sauerstoff, Hitze
+- ★ Was braucht ein Feuer zum Brennen? => brennbares Material, Sauerstoff, Zündtemperatur
 - ★ Welche Nummer hat die Feuerwehr? => 112
-- ★ Wo ist der Sammelplatz deiner Schule bei Feueralarm? => individuell
-- ★★ Warum geht eine Kerze unter einem Glas aus? => Der Sauerstoff wird verbraucht.
-- ★★ Wie verhältst du dich, wenn es im Klassenraum brennt? => Ruhe, Lehrkraft folgen, Fluchtweg, Sammelplatz, nicht zurück
-- ★★ Warum darf man brennendes Fett nicht mit Wasser löschen? => Das Wasser verdampft schlagartig und schleudert brennendes Fett heraus.
-- ★★★ Erkläre, wie eine Löschdecke wirkt. => Sie nimmt dem Feuer den Sauerstoff.
-- ★★★ Prüfe zu Hause mit deinen Eltern: Wo hängen Rauchmelder? => individuell
+- ★ Wo ist die Sammelstelle deiner Schule bei Feueralarm? => individuell
+- ★★ Warum geht eine Kerze unter einem Glas aus? => Die Flamme braucht Sauerstoff; ist er verbraucht, erlischt sie.
+- ★★ Unter welchem Glas brennt die Kerze am längsten: klein, mittel oder groß? => Unter dem großen Glas, dort ist am meisten Sauerstoff.
+- ★★ Wie verhältst du dich, wenn es in deinem Zimmer brennt? => Raus, Tür schließen, nicht verstecken, Spielsachen lassen, Erwachsene rufen oder 112
+- ★★ Wie lauten die fünf W beim Notruf? => Wer meldet? Wo ist es passiert? Was ist passiert? Wie viele sind betroffen? Warten!
+- ★★ Wie löscht man brennendes Fett in einem Topf? => Einen Deckel daraufgeben (nie Wasser).
+- ★★★ Warum darf man brennendes Fett nicht mit Wasser löschen? => Das Wasser verdampft schlagartig und reißt brennendes Fett mit; es entsteht eine Feuersäule (Fettexplosion).
+- ★★★ Warum gehört ein Rauchwarnmelder an die Decke und nicht ins Bad? => Rauch steigt nach oben; Wasserdampf im Bad würde ihn auslösen.
+- ★★★ Was kannst du tun, wenn Rauch deinen Fluchtweg versperrt? => Tür schließen, Türschlitz abdichten, am Fenster rufen und winken.
 
 ## Versuche
-### Kerze unter dem Glas (nur mit Lehrkraft)
-Ein Teelicht anzünden (Erwachsene) und ein Glas darüberstülpen. Die Flamme erlischt nach kurzer Zeit, weil der Sauerstoff verbraucht ist.
+### Welche Kerze brennt am längsten? [[lfr 50–52]]
+Drei Teelichter auf einer feuerfesten Unterlage anzünden und Gläser verschiedener Größe darüberstellen. Die Kerze im kleinsten Glas geht zuerst aus, die im größten brennt am längsten: Die Flamme braucht Sauerstoff und erlischt, wenn der Sauerstoffanteil von 21 % auf ca. 16 % gesunken ist. Material: [[mat lfr:2]]
 
-### Feuerdreieck
-Kerze brennt; Glas darüber – kein Sauerstoff → aus; Kerze ausblasen – keine Zündtemperatur → aus.
+### Feuer löschen mit Kohlenstoffdioxid [[lfr 53–55]]
+Teelicht in ein großes Glas stellen, Natron außen herum streuen, Teelicht anzünden und vorsichtig Essig auf das Natron geben (nicht in die Flamme). Das entstehende Kohlenstoffdioxid löscht die Flamme. Ebenso mit einer Brausetablette und Wasser oder mit Mineralwasser (schwächste Wirkung). Material: [[mat lfr:3]]
 
-*Nur mit Aufsicht, Wasser bereit, Haare zusammenbinden.*
+### Was brennt? [[lfr 41–42]]
+Ein dickes Holzstück, Holzspäne oder einen dünnen Holzstab und einen Kieselstein mit einem Streichholz anzuzünden versuchen. Nur die Holzspäne brennen. Typischer Aufbau: feuerfeste Unterlage, Kerze mit sicherem Stand, Streichholz oder Feuerzeug, Löschmittel, Tiegelzange, feuerfeste Ablage für Brandreste. Material: [[mat lfr:4]]
+
+*Nur mit Aufsicht, Löschmittel bereit, Haare zusammenbinden, keine Stoffe mit giftigen Dämpfen.*
 
 ## Unterrichtsideen
-- **Besuch der Feuerwehr** und Brandschutzerziehung.
-- **Feueralarm-Übung** nachbesprechen.
-- **Rauchmelder-Check** als Hausaufgabe.
-- **Fluchtplan für das eigene Zuhause zeichnen.**
-- **Feuerwehrmann zu Gast.**
-- **Notruf üben.**
-- **Feuerstelle im Schulgarten (mit Erlaubnis und Erwachsenen).**
-- **Feuer in Geschichten und Mythen:** Prometheus, Feuermachen.
+### Aus dem Ordner [[lfr 39, 63–66, 78–83, 143–146, 165]]
+- **Echtzeitgeschichte:** Während die Geschichte vom brennenden Papierkorb erzählt wird, holen zwei Kinder einen Eimer Wasser – bei ihrer Rückkehr ist das Feuer längst zu groß.
+- **Streichholz-Führerschein:** sicheres Anzünden einer Kerze in Partner- oder Gruppenarbeit unter Aufsicht. [[mat lfr:1]]
+- **Feuer mit allen Sinnen:** Bild eines Lagerfeuers, Augen schließen, Sinneswahrnehmungen sammeln; Sinnes-Memory. [[mat lfr:5]]
+- **Suchbild „Brandgefahren im Haus“.** [[mat lfr:6]]
+- **Rettungszeichen im Schulhaus suchen** und den Fluchtweg der Klasse als Plan legen. [[mat lfr:9]]
+- **Fluchtwege abgehen:** Klasse teilt sich, jede Gruppe geht im Wechsel Haupt- und Ersatzfluchtweg, Treffpunkt Sammelstelle. [[mat lfr:7]]
+- **Notruf üben** mit dem Notruf-Abfrage-Blatt und Bildkarten von Brandsituationen. [[mat lfr:11]]
+- **Rauchhaus-Vorführung** durch die Feuerwehr (Modell mit Nebelmaschine).
+- **Besuch bei der Feuerwehr:** Schutzkleidung, Atemschutz, Fahrzeugkunde, Fragen an die Feuerwehr. [[mat lfr:12]]
+### Weitere Ideen
+- **Rauchwarnmelder-Check** zu Hause. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Feuerdreieck-Puzzle.**
-- **Verhalten im Brandfall:** Ordnen der Schritte.
-- **Quiz: Feuer und Sicherheit.**
-- **Memory: Brandschutz-Symbole.**
-- **Rollenspiel: Notruf.**
+### Aus dem Ordner [[lfr 44, 81, 197–199]]
+- **1, 2 oder 3** mit Fragen zu Feuer, Notruf und Feuerwehr (z. B. „Was ist bei einem Brand besonders gefährlich?“).
+- **Verbrennungsdreieck** zum Auseinandernehmen: Wird ein Schenkel weggenommen, bricht das Dreieck zusammen – das Feuer ist gelöscht.
+- **Lückentext „Feuer und Rauch sind zwei dicke Freunde“.** [[mat lfr:8]]
+- **Lückentext „So verhalte ich mich richtig, wenn’s brennt!“.** [[mat lfr:10]]
+- **Laut um Hilfe rufen und winken** üben – unter Stress fällt das sonst schwer.
 
 ## Differenzierung
-- **Hilfen:** Fluchtplan-Vorlage, Bildkarten.
-- **Fördern:** Notruf und Verhalten im Brandfall.
-- **Fordern:** Feuerdreieck, Löschmittel, Brandschutz im Haus.
-- **Hinweis:** Bei Kindern mit Brand-Erfahrung behutsam vorgehen.
+### Aus dem Ordner [[lfr 58–59, 83–84, 143]]
+- **Hilfen:** Bildkarten, Lückentexte mit Wortkasten, Notruf-Abfrage-Blatt oder die Hand als Merkhilfe für die fünf W.
+- **Fordern:** maßstabsgetreue Zeichnung des Klassenzimmers auf Millimeterpapier mit Fluchtwegen; brennbare Flüssigkeiten (nur die Dämpfe brennen); Funktionsweise des Rauchwarnmelders.
+### Hinweis
+- Bei Kindern mit Brand-Erfahrung behutsam vorgehen. [[ohne Beleg]]
 
 ## Wortschatz
-- Feuerdreieck: Brennstoff, Sauerstoff, Zündtemperatur
-- Rauchmelder: Gerät, das bei Rauch Alarm gibt
-- Fluchtweg: Sicherer Weg aus dem Gebäude
-- Brandschutz: Maßnahmen gegen Feuer
+- Verbrennungsdreieck: brennbares Material, Sauerstoff, Zündtemperatur
+- Zündtemperatur: Temperatur, ab der ein Stoff zu brennen beginnt
+- Rauchwarnmelder: Gerät, das bei Rauch selbst Alarm gibt
+- Fluchtweg, Sammelstelle, Rettungszeichen
+- Notruf, fünf W, Leitstelle
+- Retten, Löschen, Bergen, Schützen
 
 ## Bücher und Medien
-- Brandschutzerziehung der Feuerwehren
-- *Feuerwehrmann Sam* (für Jüngere)
+- Landesfeuerwehrverband Bayern (Hrsg.): Alles über Feuer und Rauch – Brandschutzerziehung für Grund- und Förderschulen (Medienliste S. 193–195)
+- Film „Sendung mit der Maus“ zum Brandrauch (Medienliste im Ordner)
