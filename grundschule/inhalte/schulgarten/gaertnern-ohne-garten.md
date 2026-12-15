@@ -6,7 +6,7 @@ kurz: Pflanzgefäße von XS bis XL, Hochbeete, Kartoffeln im Eimer, Kübelpflanz
 lehrplan: th26-sg-2, th26-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/gemuesebeet.svg
 laender: th
-buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5
+buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5 | gaf 29, 37, 42–43, 51
 schlagworte: Urban Gardening, Pflanzgefäße, Hochbeet, Kistengarten, Kübelpflanzen, Kartoffel im Eimer, Autoreifen, Pflanzquadrate, Square Gardening, Container, Gießen, Bewässerung, Staunässe, Drainage, Fensterbank, Gurke, Radieschen, Mini-Hochbeet
 ---
 ## Sachinfo
@@ -94,6 +94,12 @@ Ab März lassen sich Gurken auf einer sonnigen Fensterbank ziehen. Sie brauchen 
 
 ### Radieschen in der Kiste [[mat 2.3]]
 Ab März lassen sich Radieschen in einer Kiste oder einem Blumenkasten ziehen. Sie heißen auch **„Monatsrettiche“**, weil sie etwa einen Monat zum Wachsen brauchen. Die Kiste wird mit Folie ausgeschlagen und mit Löchern für den Wasserablauf versehen. 12 Samen werden etwa 1 cm tief gesteckt.
+
+### Balkon und Terrasse [[gaf 29, 37, 42–43, 51]]
+- **Alles eine Frage des Blickwinkels:** Die Bepflanzung des eigenen Balkons hängt stark von der Größe und der Ausrichtung des Balkons ab. Klassische Gewürzpflanzen wie Rosmarin, Thymian oder Lavendel kommen mit viel Sonne gut klar. Liegt der Balkon im Schatten oder Halbschatten, eignet sich eher ein Bambus oder Farn, aber auch dankbare Blüher wie Fuchsie oder Fleißiges Lieschen.
+- **Säulenobst:** Kennzeichnend ist eine schlanke und aufrechte Wuchsform. Neuere Züchtungen lassen sich übrigens auch in Kübeln kultivieren, sodass sie selbst für Terrassen und Balkone geeignet sind.
+- **Frühlingsboten:** Wer über einen Balkon verfügt, darf ab April langsam die Winterbepflanzung herausnehmen und die Blumenkästen mit frischen Frühlingsboten bestücken – beispielsweise Hyazinthen. Auch Oleander oder Rosmarin dürfen nun ihr Winterquartier verlassen und den angestammten Platz auf der Terrasse einnehmen.
+- **Pflanzen schützen:** Wenn der erste Frost droht, ist es an der Zeit, die empfindlichen Kübelpflanzen wie Oleander, Rosmarin oder Agaven ins Winterlager zu schaffen.
 
 ## Typische Fehler
 - Pflanzen in Töpfen brauchten nach Regen kein Wasser. Die kleine Oberfläche bekommt wenig ab, man muss gießen. [[lkb 75]]

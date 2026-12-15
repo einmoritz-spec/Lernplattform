@@ -127,19 +127,21 @@ Eine Nisthilfe aus **Hartholz** (Klotz ca. 30 × 15 × 10 cm oder Baumscheibe 8�
 Ein Kescher entsteht aus Aluband (kreisrund gebogen), Besenstiel, Schlauchschelle und einem Beutel aus Gardinenstoff mit Klettband. Tipps zum Keschern: zügig in Zickzack an den Pflanzen entlang, besonders viele Tiere an blühenden Pflanzen, den Kescher schnell umschlagen, Beutel zum Licht und Öffnung zum Schatten drehen, **Tiere nicht direkt anfassen**.
 
 ### Mehr Artenvielfalt im Garten [[gaf 70–71]]
-- **Nistkasten:** Wohnraum für Meisen, Hausrotschwanz oder Spatz
-- **Bienenweide:** Nahrung für Bienen und Schmetterlinge
-- **Laubhaufen:** Winterquartier für Igel und Co.
-- **Reisighaufen:** Brutrevier für Insekten, Versteck für Jungvögel
-- **Insektenhotel:** Lebensraum für viele Insekten
-- **Teich:** Vogeltränke, Zuhause von Fröschen und Libellen
-- **Steinhaufen:** für Wildbienen, Eidechsen und Spinnen
+- **Nistkasten:** Mindert die Wohnungsnot von Meisen, Hausrotschwanz oder Spatz
+- **Bienenweide:** Paradies für Bienen und Schmetterlinge
+- **Laubhaufen:** Einfachstes und kostengünstigstes Winterquartier für Igel und Co.
+- **Reisighaufen:** Perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel
+- **Insektenhotel:** Schafft Lebensräume für unzählige Insekten
+- **Teich:** Vogeltränke und Zuhause von Fröschen und Libellen
+- **Steinhaufen:** Biotop für Wildbienen, Eidechsen und Spinnen
 
-### Blattläuse und Ameisen [[gaf 76–77]]
-In Europa gibt es etwa 800 Blattlausarten. Sie saugen den zuckerhaltigen Pflanzensaft und scheiden den Überschuss als **Honigtau** aus. Ameisen „melken“ die Läuse und schützen sie dafür vor Fressfeinden – eine **Symbiose**. Natürliche Feinde der Blattlaus sind Marienkäfer, Florfliegen, Schwebfliegen und Schlupfwespen.
+### Die vielen Feinde der Blattlaus [[gaf 76–77]]
+Blattläuse sind wohl die häufigsten und lästigsten Pflanzenschädlinge überhaupt. In Europa kommen etwa 800 verschiedene Arten vor. Es gibt jedoch Hilfe: Schlupfwespen, Schwebfliegen, Marienkäfer und Florfliegen (Steckbriefe unten).
 
-### Wespennest – was tun? [[gaf 69]]
-Ein Nest wird nur eine Saison bewohnt; meist ist ein friedliches Nebeneinander möglich. Muss es weg, helfen Fachleute beim Umsiedeln. Im Winter verlassene Nester kann man gefahrlos entfernen.
+**Die perfekte Symbiose:** Befallen Blattläuse eine Pflanze, zapfen sie jene Gefäße an, die den zuckerhaltigen Saft der Fotosynthese von den Blättern zu den Wurzeln transportieren. Da dieser Saft nur wenig Proteine enthält, müssen die Läuse viel davon futtern und den überschüssigen Zucker wieder loswerden. Ihre Ausscheidungen, noch immer reich an Zucker, werden Honigtau genannt. Er verursacht klebrige Flecken auf den Blättern – und den Autos, die unter Bäumen parken. Doch nicht nur das: Er ist auch eine willkommene Nahrung für Ameisen! Das Ganze ist aber kein einseitiges Geschäft. Dafür, dass die Ameisen den süßen Honigtau der Pflanzenparasiten „melken“, schützen sie die Blattläuse im Gegenzug vor Fressfeinden. Sobald andere Tiere sich den Blattlauskolonien nähern, werden sie von den Ameisen angegriffen und vertrieben. Ein solches Zusammenleben bezeichnet man auch als Symbiose.
+
+### Hilfe, ein Wespennest! [[gaf 69]]
+Staubsauger an, mit Gift besprühen, ausräuchern! Ist ein Wespennest in der Nähe, haben viele sofort eine rabiate Lösung parat. Doch welche ist die beste? Keine davon. In der Regel ist eine friedliche Koexistenz zwischen Mensch und Wespe problemlos möglich. Nester werden nur für eine Saison bewohnt, dann ist das Treiben vorbei. Lässt sich die Entfernung nicht vermeiden, helfen Fachleute gerne bei der Umsiedlung. Denn Wespen sind äußerst nützlich im heimischen Garten. Einzelne Wespenstaaten jagen bis zu einem halben Kilogramm Insekten pro Tag. Wer also viele Stechmücken im Garten hat, für den sind Wespen echte Helferinnen.
 
 ## Steckbriefe
 :::steckbrief Schnecke [[gaf 54–55]]
@@ -148,8 +150,9 @@ Latein: Gastropoda
 bild: schulgarten/fibel/schnecke.webp
 gruppe: Gartentiere
 Verbreitung: weltweit mehr als 100.000 Arten
-Existenz: seit mehr als 500 Millionen Jahren
-Text: Schnecken sind Zwitter. Die Spanische Wegschnecke stammt nicht aus Spanien, sondern ist in Mitteleuropa heimisch; sie frisst gern junge Salatpflanzen, trägt aber zur Humusbildung bei. Die Weinbergschnecke steht unter Schutz.
+Existenz: mehr als 500 Millionen Jahre
+Wissenswert: Das Wort Schnecke stammt aus dem Althochdeutschen („snahhan“ = kriechen).
+Text: Schnecken sind Zwitter, das heißt, jedes Tier produziert männliche und weibliche Keimzellen. Während die Spanische Wegschnecke Gärtnerinnen und Gärtnern Sorgenfalten auf die Stirn treibt, steht die Weinbergschnecke unter Artenschutz. Der Name täuscht. Neue Forschungsergebnisse zeigen, dass die Spanische Wegschnecke gar nicht aus Spanien eingewandert ist. Im Gegenteil: Sie ist dort gar nicht anzutreffen, vielmehr ist sie eine Ureinwohnerin Mitteleuropas. Sicher ist: Diese Schneckenart ist nicht nur besonders vermehrungsfreudig, mit Vorliebe macht sie sich über junge Salatpflanzen her. Aber: Als Pflanzenfresserin trägt sie auch wesentlich zur Humusbildung bei. Zudem fördert sie die biologische Vielfalt, weil sie vielen anderen Arten wie dem Igel, den Käfern, Kröten, Schlangen oder verschiedenen Vogelarten als Nahrung dient.
 :::
 
 :::steckbrief Maulwurf [[gaf 58–59]]
@@ -159,8 +162,8 @@ bild: schulgarten/fibel/maulwurf.webp
 gruppe: Gartentiere
 Alter: bis zu 5 Jahre
 Nahrung: Insekten, Regenwürmer
-Natürliche Feinde: Eule, Greifvögel, Fuchs, Wildschwein
-Text: Er frisst keine Wurzeln, sondern Tiere wie Engerlinge und lockert den Boden. Er steht unter Naturschutz. Maulwurfshügel sind hoch und rund, Wühlmaushügel flach und länglich.
+Natürliche Feinde: Eule, Raubvögel, Fuchs, Wildschwein
+Text: Maulwürfe sind nützliche Tiere, da sie Schädlinge wie Schnecken und Engerlinge fressen. Der Maulwurf lockert mit seiner Wühlarbeit den Boden auf, sodass der oben liegende Rasen besser durchlüftet wird. Seine wirkliche Stärke entfaltet der Maulwurf unter der Erde. Hier kommt sein fantastischer Geruchs- und Tastsinn zur Geltung, mit dem er sich in dem weitverzweigten Tunnelsystem orientiert und dort auf Nahrungssuche geht. Der Maulwurf gilt als der klassische Gartenschreck, da häufig angenommen wird, er würde sich über das Wurzelwerk von Pflanzen hermachen. Aber tatsächlich ist der Maulwurf ein talentierter Jäger. Im Gegensatz zum Maulwurf, der unter Naturschutz steht, ernährt sich die Wühlmaus rein pflanzlich und macht sich gerne über die Wurzeln von Rosen und Obstbäumen her. Während Wühlmäuse längliche, flache Erdhügel aufwerfen, sind die Hügel von Maulwürfen hoch und rundlich.
 :::
 
 :::steckbrief Wespe [[gaf 68–69]]
@@ -169,86 +172,87 @@ Latein: Vespinae
 bild: schulgarten/fibel/wespe.webp
 gruppe: Gartentiere
 Alter: bis zu 1 Jahr
-Nahrung: Nektar und Insekten
-Lebensweise: Staaten bildend, in Erdnestern oder hängenden Nestern
-Text: Nester aus zerkautem Holz werden nur ein Jahr bewohnt. Ein Wespenstaat erbeutet bis zu ein halbes Kilogramm Insekten am Tag. Essen abdecken statt wedeln – Wespen finden ihr Ziel über den Geruch.
+Nahrung: Pflanzensaftsauger (Nektar) und Insektenfresser
+Lebensweise: Staaten bildend, je nach Art leben sie in Erdnestern oder hängenden Nestern
+Text: Wespen bauen ihre Nester aus einer papierartigen Masse. Ausgangsmaterial ist morsches, trockenes Holz, das zu Kügelchen zerkaut wird. Wespennester werden nur für ein Jahr „bewohnt“. Sterben die Wespen im Winter ab, kann man die Nester ohne Gefahr selbst entfernen. Die Tierchen lieben eiweißreiche Nahrung, die sie für die Aufzucht ihrer Larven benötigen. Auch Zucker ist begehrt, um so schnell wie möglich zum Nest zurückzukommen. Dass Wespen stets im unruhigen Zick-Zack-Kurs über die Festtafel brummen, liegt an ihren schlechten Augen. Ihr Ziel steuern sie fast ausschließlich über den Geruchssinn an. Es ist also sinnvoller, das Essen abzudecken, als zu versuchen, die Wespe zu verscheuchen.
 :::
 
 :::steckbrief Ameise [[gaf 56]]
 Latein: Formicidae
 bild: schulgarten/fibel/ameise.webp
 gruppe: Kleine Tierchen im Garten
-Wissenswert: Sie halten Fressfeinde von Blattläusen ab, lockern aber auch den Boden und tragen Samen weiter.
+Wissenswert: Sie halten natürliche Fressfeinde von Blattläusen ab, wälzen aber auch den Boden um und tragen Samen weiter.
 :::
 
 :::steckbrief Ohrwurm [[gaf 56]]
 Latein: Dermaptera
 bild: schulgarten/fibel/ohrwurm.webp
 gruppe: Kleine Tierchen im Garten
-Wissenswert: Frisst gern Blattläuse, Milben und Pilzgeflechte, knabbert aber auch an süßem Obst und zarten Pflanzen. Dass er in Ohren kriecht, ist ein Mythos.
+Wissenswert: Sie fressen gerne Blattläuse, Milben oder Pilzgeflechte, knabbern aber auch süßes Obst, zarte Gemüsepflänzchen und Blüten.
+Text: Der Ohrwurm verdankt seine Bezeichnung vermutlich der Naturheilkunde: Die Tierchen wurden nämlich von der Antike bis in die frühe Neuzeit als Heilmittel in getrockneter und pulverisierter Form gegen Ohrenleiden und Schwerhörigkeit verabreicht. Und zur Beruhigung: Der Mythos, dass Ohrwürmer nachts in den Gehörgang kriechen und mit ihren Zangen am Hinterleib das Trommelfell zerstören und dort ihre Eier ablegen, ist genau das – ein Mythos.
 :::
 
 :::steckbrief Springschwanz [[gaf 56]]
 Latein: Collembola
 bild: schulgarten/fibel/springschwanz.webp
 gruppe: Kleine Tierchen im Garten
-Wissenswert: Frisst abgestorbene Pflanzenteile, nur bei starker Vermehrung auch zarte Wurzeln.
+Wissenswert: Sie ernähren sich von abgestorbenen Pflanzenteilen, nur bei starker Vermehrung fressen sie auch zarte Wurzeln an.
 :::
 
 :::steckbrief Spinne [[gaf 57]]
 Latein: Arachnida
 bild: schulgarten/fibel/spinne.webp
 gruppe: Kleine Tierchen im Garten
-Wissenswert: Etwa 46.000 Arten weltweit; sie fangen große Mengen lästiger Insekten.
+Wissenswert: Spinnen sind ausgesprochen nützlich, da sie große Mengen uns häufig lästiger Insekten fangen.
 :::
 
 :::steckbrief Assel [[gaf 57]]
 Latein: Isopoda
 bild: schulgarten/fibel/assel.webp
 gruppe: Kleine Tierchen im Garten
-Wissenswert: Frisst modernde Pflanzenteile und ist deshalb im Kompost sehr nützlich.
+Wissenswert: Modernde Pflanzenteile sind ihre Hauptnahrung, deshalb sind sie beispielsweise im Kompost sehr nützlich.
 :::
 
 :::steckbrief Regenwurm [[gaf 57]]
 Latein: Lumbricidae
 bild: schulgarten/fibel/regenwurm.webp
 gruppe: Kleine Tierchen im Garten
-Wissenswert: Taub und blind, atmet durch die Haut; macht die Erde locker und nährstoffreich.
+Wissenswert: Sie sind taub, blind und atmen durch ihre Haut. Sie sorgen dafür, dass die Gartenerde locker und nährstoffreich ist.
 :::
 
 :::steckbrief Igel [[gaf 60]]
 Latein: Erinaceus europaeus
 bild: schulgarten/fibel/igel.webp
 gruppe: Kleine Vierbeiner
-Wissenswert: Bis zu 8.000 Stacheln, innen hohl und einzeln aufrichtbar.
+Wissenswert: Igel haben bis zu 8.000 Stacheln. Diese sind innen hohl und können einzeln aufgerichtet werden.
 :::
 
 :::steckbrief Feldmaus [[gaf 60]]
 Latein: Microtus arvalis
 bild: schulgarten/fibel/feldmaus.webp
 gruppe: Kleine Vierbeiner
-Wissenswert: Ihr bewegliches Skelett lässt sie durch kleinste Spalten schlüpfen.
+Wissenswert: Ein Mäuseskelett ist enorm beweglich, wenn nötig können sich Mäuse deshalb durch kleinste Spalten zwängen.
 :::
 
 :::steckbrief Gartenschläfer [[gaf 60]]
 Latein: Eliomys quercinus
 bild: schulgarten/fibel/gartenschlaefer.webp
 gruppe: Kleine Vierbeiner
-Wissenswert: Ein Allesfresser: Er frisst Tiere, Obst und Gemüse.
+Wissenswert: Gartenschläfer gehören zu den Allesfressern, die sowohl Fleisch als auch Obst und Gemüse fressen.
 :::
 
 :::steckbrief Grasfrosch [[gaf 61]]
 Latein: Rana temporaria
 bild: schulgarten/fibel/grasfrosch.webp
 gruppe: Kleine Vierbeiner
-Wissenswert: Frisst Insekten, gelegentlich auch Artgenossen.
+Wissenswert: Grasfrösche ernähren sich nicht nur von Insekten, sie vergreifen sich auch immer mal wieder an Artgenossen.
 :::
 
 :::steckbrief Eichhörnchen [[gaf 61]]
 Latein: Sciurus vulgaris
 bild: schulgarten/fibel/eichhoernchen.webp
 gruppe: Kleine Vierbeiner
-Wissenswert: Plündert auch Vogelnester und frisst Eier und Nestlinge.
+Wissenswert: Eichhörnchen plündern auch gerne mal ein Vogelnest, verspeisen die Eier und die kleinen Nestlinge.
 :::
 
 :::steckbrief Schwalbenschwanz [[gaf 74]]
@@ -256,7 +260,7 @@ Latein: Papilio machaon
 bild: schulgarten/fibel/schwalbenschwanz.webp
 gruppe: Schmetterlinge
 Spannweite: 6,5 bis 8,5 cm
-Merkmale: weiß-gelb, schwarz, blau und rot; vom Aussterben bedroht
+Merkmale: weiß-gelb, schwarz, blau und rot
 :::
 
 :::steckbrief Tagpfauenauge [[gaf 74]]
@@ -264,7 +268,7 @@ Latein: Aglais io
 bild: schulgarten/fibel/tagpfauenauge.webp
 gruppe: Schmetterlinge
 Spannweite: 5 cm
-Merkmale: braunrot bis orange mit schwarz, blau und gelb gefärbten Augenflecken
+Merkmale: braun-rot bis orange mit schwarz, blau und gelb gefärbten Augenflecken
 :::
 
 :::steckbrief Kleiner Kohlweißling [[gaf 74]]
@@ -272,7 +276,7 @@ Latein: Pieris rapae
 bild: schulgarten/fibel/kleiner-kohlweissling.webp
 gruppe: Schmetterlinge
 Spannweite: 4 bis 5 cm
-Merkmale: weiße Flügel mit grauen Rändern; Männchen mit einem, Weibchen mit zwei grauen Flecken je Flügel
+Merkmale: weiße Flügel mit grauen Rändern, Männchen je Flügel mit einem grauen Fleck, Weibchen mit zwei Flecken
 :::
 
 :::steckbrief Hauhechel-Bläuling [[gaf 75]]
@@ -280,7 +284,7 @@ Latein: Polyommatus icarus
 bild: schulgarten/fibel/hauhechel-blaeuling.webp
 gruppe: Schmetterlinge
 Spannweite: 2 bis 4 cm
-Merkmale: Männchen blauviolett, Weibchen braun mit orangefarbenen Flecken
+Merkmale: Männchen blauviolett, Weibchen braun mit orangefarbigen Flecken
 :::
 
 :::steckbrief Kleiner Fuchs [[gaf 75]]
@@ -296,22 +300,21 @@ Latein: Gonepteryx rhamni
 bild: schulgarten/fibel/zitronenfalter.webp
 gruppe: Schmetterlinge
 Spannweite: 5 cm
-Merkmale: gelb bis hellgrün mit kleinen orangefarbenen Flecken
+Merkmale: gelb bis hellgrün, dazu orangene, kleine, rundliche Flecken
 :::
 
 :::steckbrief Schlupfwespe [[gaf 76]]
-Latein: Blattlaus-Schlupfwespen
 bild: schulgarten/fibel/schlupfwespe.webp
 gruppe: Feinde der Blattlaus
-Wissenswert: Sie legt ihr Ei in eine Blattlaus; die Larve frisst die Laus von innen auf.
+Wissenswert: Die Schlupfwespe sticht die Blattlaus und deponiert ihren eigenen Nachwuchs in deren Körper. Die Larve frisst die Laus dann innerlich auf.
 :::
 
 :::steckbrief Schwebfliege [[gaf 76]]
 Latein: Syrphidae
 bild: schulgarten/fibel/schwebfliege.webp
 gruppe: Feinde der Blattlaus
-Spannweite: 5 bis 15 mm
-Wissenswert: Die Larven fressen nur Blattläuse; die Eier werden nahe bei Blattlauskolonien abgelegt.
+Größe: 5 bis 15 mm
+Wissenswert: Die Larven vieler Schwebfliegenarten fressen Blattläuse; diese Arten legen ihre Eier in der Nähe von Blattlauskolonien ab. [[ohne Beleg]]
 :::
 
 :::steckbrief Marienkäfer [[gaf 77]]
@@ -319,15 +322,15 @@ Latein: Coccinellidae
 bild: schulgarten/fibel/marienkaefer.webp
 gruppe: Feinde der Blattlaus
 Größe: 5 bis 8 mm
-Wissenswert: Ein Käfer frisst im Durchschnitt 50 Blattläuse am Tag.
+Wissenswert: Ein einziger Käfer vertilgt pro Tag durchschnittlich 50 Blattläuse.
 :::
 
 :::steckbrief Florfliege [[gaf 77]]
 Latein: Chrysoperla carnea s. l.
 bild: schulgarten/fibel/florfliege.webp
 gruppe: Feinde der Blattlaus
-Spannweite: 15 mm
-Wissenswert: Auch ihre Larven saugen Blattläuse aus.
+Größe: 15 mm
+Wissenswert: Auch die Larven der Florfliege haben Blattläuse zum Fressen gern. Genau genommen saugen sie die Läuse aus.
 :::
 
 ## Typische Fehler
@@ -374,6 +377,8 @@ Im Garten leben viele Tiere. Manche fressen die Blattläuse von unseren Pflanzen
 ## Aufgaben
 - ★ Wie nennt man Tiere, die dem Gärtner helfen? => Nützlinge
 - ★ Was fressen Marienkäfer und ihre Larven? => Blattläuse
+- ★★ Wie kannst du die Hügel von Maulwurf und Wühlmaus unterscheiden? => Wühlmäuse werfen längliche, flache Erdhügel auf, die Hügel von Maulwürfen sind hoch und rundlich.
+- ★★ Warum ist es sinnvoller, das Essen abzudecken, als eine Wespe zu verscheuchen? => Wespen steuern ihr Ziel fast ausschließlich über den Geruchssinn an. Wenn es durch wildes Herumwedeln zu Störungen der Geruchsfahne kommt, müssen sie wieder neu Witterung aufnehmen.
 - ★ Was fressen Florfliegenlarven (Blattlauslöwen)? => Blattläuse
 - ★ Wo wohnt der Ameisenlöwe? => in einem Sandtrichter im Boden
 - ★ Welche Schutzausrüstung braucht man beim Bohren einer Nisthilfe? => Schutzbrille und Schutzhandschuhe
@@ -440,6 +445,10 @@ Ein Moospolster einen Tag umgekehrt in eine Petrischale mit Wasser legen, dann d
 - **Biotop im Garten** planen: Totholzstapel, Steinhaufen, Hecke, Blumenwiese. [[lkb 127]]
 - **Tierspuren-Suche** im Schulgarten. [[ohne Beleg]]
 - **Gartentiere-Steckbriefe.** [[ohne Beleg]]
+
+### Aus der Gartenfibel [[gaf 52, 59]]
+- **Gartenrundgang:** Es kriecht, krabbelt und kreucht – im Garten ist immer etwas los. Wer genau hinschaut, kann jede Menge kleine und größere Tiere entdecken.
+- **Wer buddelt hier?** Stammen die Erdhaufen im Beet wirklich von einem Maulwurf? Oder treibt eine Wühlmaus ihr Unwesen? Doch wie kann man die Hügel der beiden unterscheiden? Während Wühlmäuse längliche, flache Erdhügel aufwerfen, sind die Hügel von Maulwürfen hoch und rundlich.
 
 ## Spiele und Methoden
 - **Nützling oder Schädling? (Sortierspiel),** dabei zeigen, dass die Einteilung einseitig ist. [[ohne Beleg]]
