@@ -245,14 +245,14 @@ baustein("abschreiben", {
   f: [{ t: "wahl", k: "wahl", l: "Text", o: [["garten", "Im Garten"], ["schule", "In der Schule"], ["winter", "Im Winter"], ["eigen", "Eigener Text"]] }, { t: "lang", k: "text", l: "Eigener Text (je Zeile ein Abschnitt, Merkwörter in [ ])", zeilen: 5, wenn: d => d.wahl === "eigen" },
     { t: "an", k: "schritte", l: "Abschreib-Schritte zeigen" }, { t: "lin", k: "lin", l: "Lineatur" }],
   render(d, c) {
-    const o = { fam: c.fam, size: c.size }, art = linArt(d, c), abs = d.wahl === "eigen" ? zeilen(d.text) : (ABTEXTE[d.wahl] || ABTEXTE.garten); let svg = "", y = 0;
+    const o = { fam: c.fam, size: c.size }, art = linArt(d, c), abs = d.wahl === "eigen" ? zeilen(d.text) : (ABTEXTE[d.wahl] || ABTEXTE.garten); let svg = "", y = 0; const br = [];
     if (d.schritte !== false) { let x = 0; AB_SCHRITTE.forEach(([n, col], i) => { svg += S.kreis(x + 3.2, 3.5, 3.2, { fill: col, d: 0 }) + txt(x + 3.2, 4.8, String(i + 1), { ...o, size: c.size * .65, b: true, anchor: "mitte", farbe: "#fff" }) + txt(x + 8, 4.8, n, { ...o, size: c.size * .75, farbe: G }); x += 10 + txtBreite(n, { ...o, size: c.size * .75 }) + 6; }); y = 11; }
     abs.forEach((t, i) => {
       const runs = []; t.split(/(\[[^\]]+\])/).forEach(p => { const m = /^\[(.+)\]$/.exec(p); if (m) runs.push({ t: m[1], u: true, b: true }); else if (p) runs.push({ t: p }); });
       const r = satz(runs, { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += hit(i, 0, y, c.w, r.h) + r.svg; y += r.h + 2;
-      const plain = t.replace(/[\[\]]/g, ""), n = Math.max(1, Math.ceil(txtBreite(plain, o) * 1.08 / c.w)), Lz = lineatur(art, c.w, n); svg += g(0, y, Lz.svg + (c.loes ? AB.loesAufLinien(plain, Lz, art, c) : "")); y += Lz.h + 5;
+      const plain = t.replace(/[\[\]]/g, ""), n = Math.max(1, Math.ceil(txtBreite(plain, o) * 1.08 / c.w)), Lz = lineatur(art, c.w, n); svg += g(0, y, Lz.svg + (c.loes ? AB.loesAufLinien(plain, Lz, art, c) : "")); y += Lz.h + 5; if (i < abs.length - 1) br.push(y - 2.5);
     });
-    return { h: y - 5, svg, br: [] };
+    return { h: y - 5, svg, br };
   },
 });
 

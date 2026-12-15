@@ -416,7 +416,8 @@ baustein("zuordnen", {
       if (lw + rw + 8 + 22 <= c.w || size <= c.size * .62) break;
       size *= .92;
     }
-    const lh = Math.max(9, size * PT * 1.9), luecke = Math.max(22, Math.min(55, c.w - lw - rw - 8));
+    /* sehr viele Paare (z. B. 24): Zeilenabstand enger, damit der Baustein auf eine Seite passt */
+    const lh = Math.min(Math.max(9, size * PT * 1.9), Math.max(195 / Math.max(1, paare.length), size * PT * 1.25)), luecke = Math.max(22, Math.min(55, c.w - lw - rw - 8));
     const start = Math.max(0, (c.w - (lw + rw + 8 + luecke)) / 2), sw = start + lw + 4, rx = sw + luecke;
     let svg = "";
     const H = paare.length * lh, rh = H / Math.max(1, rechts.length), ry = j => rechts.length === paare.length ? j * lh + lh / 2 : j * rh + rh / 2;

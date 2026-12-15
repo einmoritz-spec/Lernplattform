@@ -215,7 +215,7 @@ Umsetzung: `js/blatt/quellen.js` (Quellen, Zuordnung, Inhalt), `buecherIn`/`buch
 
 ## 10. Prüfen und Abschluss
 
-- [ ] Jeder neue Modus: mit/ohne Lösung, schmal gezogen, dunkler Modus, Lesehilfe an, eine Fremdsprache an (`tools/fachbuch/baustein_pruefen.py`), Word-Export stichprobenartig; `tools/sprachen_pruefen.py` vor jedem Push.
-- [ ] Liste, Baustein-Browser und Pop-ups fotografieren (Desktop, Tablet, Handy 390 px); Themenseiten mit ein- und ausgeklappter Seitenleiste.
+- [x] (Prüfrunde PR, 15.12.: ssf-/mmg-Blätter, Kurzaufgaben, Rechtschreib-Modi, Merkkasten-Feld in allen Varianten; Fehler: ssf28/ssf62/ssf43 liefen über die Seite, Lesehilfe bei Buchstabenrätseln; schmal gezogene lange Blöcke bleiben unteilbar) Jeder neue Modus: mit/ohne Lösung, schmal gezogen, dunkler Modus, Lesehilfe an, eine Fremdsprache an (`tools/fachbuch/baustein_pruefen.py`), Word-Export stichprobenartig; `tools/sprachen_pruefen.py` vor jedem Push.
+- [x] (Prüfrunde PR: Pop-ups Sprache untersuchen/Rechtschreiben, acht Themenseiten – ohne Befund) Liste, Baustein-Browser und Pop-ups fotografieren (Desktop, Tablet, Handy 390 px); Themenseiten mit ein- und ausgeklappter Seitenleiste.
 - [~] Liste an Moritz: „ohne Beleg“-Stellen · Widersprüche zwischen den vier Büchern und zum Portal (z. B. Strategien, Trennung, Fachbegriffe) · nicht übernommene Aufgaben mit Grund · Erkennungsfehler aus `mmg` · Abgleich, ob jedes Kapitel aller vier Bücher irgendwo gelandet ist oder bewusst fehlt. → `DUDEN_ABSCHLUSS.md` Abschnitte 5–7 (offen: Erkennungsfehler aus mmg, Liste der nicht übernommenen Aufgaben mit Grund steht in den Tabellen)
 - [ ] README (Grundschule) und `FACHBUCH_VORGEHEN.md` ergänzen.
