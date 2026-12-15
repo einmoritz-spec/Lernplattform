@@ -179,7 +179,7 @@ baustein("textaufgabe", {
       // Antwortsatz auf der Lineatur des Blatts (Schreibhaus, Bänder) – zum richtigen Schreiben; bei Karo-Blättern Lineatur 4
       const art = antwortLin(c, d), lw = txtBreite("Antwort:", { fam, size: size * .9 }) + 3;
       // im Lösungsblatt so viele Zeilen, wie der Antwortsatz braucht
-      const azL = c.loes && T && T[6] ? AB.umbrechen(T[6], c.w - lw - 3, { fam, size: Math.min(size, AB.lineaturGroesse ? AB.lineaturGroesse(art, fam, size) : size) }).length : 0;
+      const azL = c.loes && T && T[6] ? AB.umbrechen(T[6], c.w - lw - 3, { fam, size: AB.lineaturGroesse(art, fam, size) }).length : 0;
       const Lz = lineatur(art, c.w - lw, Math.max(1, Math.min(6, Math.max(+d.az || 2, azL))), { ohneHaus: true });
       svg += txt(0, y + Lz.grund[0], "Antwort:", { fam, size: size * .9 });
       svg += S.g(lw, y, Lz.svg + (c.loes && T && T[6] ? AB.loesAufLinien(T[6], Lz, art, { ...c, w: c.w - lw }) : ""));

@@ -257,7 +257,7 @@ baustein("koerper", {
       ks.forEach((k, i) => { const y = kh + i * rh; svg += S.rect(0, y, nw, rh, { d: .3 }) + KOERPER[k](nw / 2, y + rh * .46, 16, FARBE.tinte) + txt(nw / 2, y + rh - 1.6, KNAME[k] || k, { ...o, size: c.size * .6, anchor: "mitte", farbe: G }); FKANTEN[k].forEach((v, q) => svg += kasten(nw + q * cw, y, cw, rh, v, c, {})); });
       return { h: kh + ks.length * rh, svg, br: [] };
     }
-    const items = d.items || [], F = d.modus === "ebenen" ? EBENEN : KOERPER, Lz = lineatur(art, 36, 1), sz = Math.min(c.size, AB.lineaturGroesse(art, c.fam, c.size));
+    const items = d.items || [], F = d.modus === "ebenen" ? EBENEN : KOERPER, Lz = lineatur(art, 36, 1), sz = AB.lineaturGroesse(art, c.fam, c.size);
     const r = zellen(c, items, 38, (k, i, w) => { if (!F[k]) return { svg: "", h: 0 }; const v = items.slice(0, i).filter(x => x === k).length; let svg = S.rect(0, 0, w, 24, { d: .3, rx: 1.5 }) + figurVariante(F[k](w / 2, 12, 20, FARBE.tinte), w / 2, 12, v, F === EBENEN, k); const Lw = lineatur(art, w, 1); svg += g(0, 26, Lw.svg); if (c.loes) svg += txt((Lw.x0 || 0) + 1.5, 26 + (Lw.grund[0] ?? 0), k, { fam: c.fam, size: sz, farbe: L }); return { svg, h: 26 + Lw.h }; });
     let svg = r.svg, h = r.h;
     if (d.wortspeicher !== false) { const ws = satz([{ t: "Wortspeicher: ", b: true }, { t: [...new Set(items)].sort((a, b) => a.localeCompare(b)).join(" · ") }], { w: c.w - 6, size: c.size * .9, fam: c.fam, x0: 3, y0: h + 6.5 }); svg += S.rect(0, h + 4, c.w, ws.h + 5, { fill: "#fff8de", farbe: "#e0a400", d: .35, rx: 2 }) + ws.svg; h += ws.h + 9; }

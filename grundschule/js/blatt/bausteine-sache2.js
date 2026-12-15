@@ -28,7 +28,7 @@ function spalten(y0, c, namen, items, d, art, optionen = {}) {
     let s = S.rect(x, yy, cw, hh, { fill: optionen.farben?.[i] || FARBEN[i % FARBEN.length], farbe: "none", rx: 1.5 });
     kopfZ[i].forEach((z, j) => s += txt(x + cw / 2, yy + hh / 2 + K(c) * .36 - (kopfZ[i].length - 1) * K(c) * .575 + j * K(c) * 1.15, z, { ...o, size: c.size * .85, b: true, farbe: "#fff", anchor: "mitte" }));
     const n = Math.max(optionen.zeilen || 0, max, 1), Lz = lineatur(art, cw, n); s += g(x, yy + hh + 1, Lz.svg);
-    if (c.loes) je[i].forEach((it, j) => { if (Lz.grund[j] != null) s += txt(x + (Lz.x0 || 0) + 1.5, yy + hh + 1 + Lz.grund[j], it[0], { fam: c.fam, size: Math.min(c.size, AB.lineaturGroesse(art, c.fam, c.size)), farbe: L }); });
+    if (c.loes) je[i].forEach((it, j) => { if (Lz.grund[j] != null) s += txt(x + (Lz.x0 || 0) + 1.5, yy + hh + 1 + Lz.grund[j], it[0], { fam: c.fam, size: AB.lineaturGroesse(art, c.fam, c.size), farbe: L }); });
     return { s, h: hh + 1 + Lz.h };
   };
   if (stapel) { for (let r = 0; r < k; r += rsp) { let hmax = 0; for (let i = r; i < Math.min(k, r + rsp); i++) { const b = block(i, (i - r) * (cw + ab), y); svg += b.s; hmax = Math.max(hmax, b.h); } y += hmax + 5; } y -= 5; }
@@ -155,7 +155,7 @@ baustein("kreislauf", {
       svg += S.pfad(`M${r2(p1[0])} ${r2(p1[1])}A${r2(R)} ${r2(ry)} 0 0 1 ${r2(p2[0])} ${r2(p2[1])}`, { farbe: "#9aa6b2", d: .45 });
       svg += S.pfad(`M${r2(p2[0] + s2 * Math.cos(ang + 2.6))} ${r2(p2[1] + s2 * Math.sin(ang + 2.6))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] + s2 * Math.cos(ang - 2.6))} ${r2(p2[1] + s2 * Math.sin(ang - 2.6))}`, { farbe: "#9aa6b2", d: .45 });
     }
-    const sz = Math.min(c.size, AB.lineaturGroesse(art, c.fam, c.size));
+    const sz = AB.lineaturGroesse(art, c.fam, c.size);
     for (let i = 0; i < n; i++) {
       const [px, py] = ps(i), x = px - bw / 2, y = py - bh / 2, wer = pos[i], text = st[nummern ? wer : i];
       svg += S.rect(x, y, bw, bh, { fill: "#fff", farbe: FARBEN[i % FARBEN.length], d: .5, rx: 2 });
@@ -250,7 +250,7 @@ baustein("zeitleiste", {
   render(d, c) {
     const Z = zeitVon(d), o = { fam: c.fam, size: c.size }, art = linArt(d, c), ev = Z.ev, n = ev.length, jahre = d.modus === "jahre" && !Z.alter;
     if (!n) return { h: 18, svg: txt(0, 8, "Ereignisse eintragen (Jahr | Text).", { ...o, farbe: G }), br: [] };
-    const sz = Math.min(c.size, AB.lineaturGroesse(art, c.fam, c.size)); let svg = "", y = 0;
+    const sz = AB.lineaturGroesse(art, c.fam, c.size); let svg = "", y = 0;
     const lbl = j => Z.alter ? String(j) : String(j);
     // Inhalt eines Ereigniskastens (Höhe wächst mit dem Text)
     const kasten = (x, yy, w, [j, t], oben) => {
@@ -442,7 +442,7 @@ baustein("stromkreis", {
     const o = { fam: c.fam, size: c.size }, art = linArt(d, c);
     let svg = "", y = 0;
     if (d.modus === "zeichen") {
-      const r = AB.raster(4, c.w, 40, 4), cw = r.zw, Lz = lineatur(art, cw, 1), bh = 18, sz = Math.min(c.size, AB.lineaturGroesse(art, c.fam, c.size));
+      const r = AB.raster(4, c.w, 40, 4), cw = r.zw, Lz = lineatur(art, cw, 1), bh = 18, sz = AB.lineaturGroesse(art, c.fam, c.size);
       SCHALT.forEach(([nm, fn], i) => { const p = r.pos(i), x = p.x, yy = p.z * (bh + Lz.h + 8); svg += S.rect(x, yy, cw, bh, { d: .3, rx: 1.5 }) + fn(x + cw / 2, yy + bh / 2, FARBE.tinte) + g(x, yy + bh + 2, Lz.svg); if (c.loes) svg += txt(x + (Lz.x0 || 0) + 1.5, yy + bh + 2 + (Lz.grund[0] ?? 0), nm, { fam: c.fam, size: Math.min(sz, sz * (cw - 4) / Math.max(1, txtBreite(nm, { fam: c.fam, size: sz }))), farbe: L }); });
       y = r.zeilen * (bh + Lz.h + 8) - 4; const ws = wsBox(y + 4, SCHALT.map(s2 => s2[0]), c); svg += ws.svg; y += 4 + ws.h - 3;
       return { h: y, svg, br: [] };
@@ -536,7 +536,7 @@ baustein("beschriften", {
     else svg += S.rect(ix, 0, iw, ih, { d: .35, strich: "1.4 1", rx: 2 }) + AB.txPause(() => txt(ix + iw / 2, ih / 2, "Bild wählen", { ...o, anchor: "mitte", farbe: "#b6bcc4" })) + `<rect data-bildwahl="src" x="${r2(ix)}" y="0" width="${r2(iw)}" height="${r2(ih)}" fill="#fff" fill-opacity="0" style="cursor:pointer"/>`;
     const pts = P.map(p => ({ ...p, px: ix + p.x / 100 * iw, py: p.y / 100 * ih })); let tie = 0;
     pts.forEach(p => p.seite = Math.abs(p.x - 50) < .5 ? (tie++ % 2 ? 0 : 1) : (p.x < 50 ? 0 : 1));
-    const sz = Math.min(c.size, AB.lineaturGroesse(art, c.fam, c.size));
+    const sz = AB.lineaturGroesse(art, c.fam, c.size);
     let ende = ih;
     if (nm) {
       pts.forEach((p, i) => { svg += S.kreis(p.px, p.py, 2.7, { fill: "#fff", farbe: FARBE.tinte, d: .4 }) + txt(p.px, p.py + K(c) * .3, String(i + 1), { ...o, size: c.size * .72, anchor: "mitte", b: true }); });

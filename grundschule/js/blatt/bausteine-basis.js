@@ -88,10 +88,13 @@ baustein("aufgabe", {
   },
 });
 /* Lösungstext auf Linien setzen */
+/* Die Lösung passt zur Lineatur: x-Höhe = Mittelband, Ober-/Unterlängen reichen an die Hilfslinien (nicht nur klein ins Mittelband).
+   Nur wenn der Text sonst mehr Zeilen bräuchte, als da sind, wird er kleiner gesetzt. */
 function loesAufLinien(text, L, art, c) {
-  const size = Math.min(c.size, lineaturGroesse(art, c.fam, c.size));
-  const x0 = L.x0 || 0;
-  return AB.umbrechen(ohneAuszeichnung(text), c.w - 3 - x0, { fam: c.fam, size }).map((t, i) => {
+  const x0 = L.x0 || 0, tx = ohneAuszeichnung(text), n = Math.max(1, L.grund.length);
+  let size = lineaturGroesse(art, c.fam, c.size), zl = AB.umbrechen(tx, c.w - 3 - x0, { fam: c.fam, size });
+  while (zl.length > n && size > c.size * .6) { size *= .94; zl = AB.umbrechen(tx, c.w - 3 - x0, { fam: c.fam, size }); }
+  return zl.map((t, i) => {
     const g = L.grund[i] ?? (L.grund[L.grund.length - 1] + (i - L.grund.length + 1) * L.l.raster);
     return txt(x0 + 1.5, g, t, { fam: c.fam, size, farbe: FARBE.loes });
   }).join("");

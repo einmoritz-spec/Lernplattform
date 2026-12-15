@@ -128,7 +128,7 @@ baustein("steckbrief", {
       const x0 = daneben ? bw + 5 : 0, w = c.w - x0;
       svg += txt(x0, y + 3.4, f + ":", { fam: c.fam, size: c.size * .78, b: true, farbe: "#2d6cdf" }); y += 4;
       const Lz = lineatur(art, w, n);
-      svg += g(y, Lz.svg + (i === 0 && d.name ? AB.txt(1.5 + (Lz.x0 || 0), Lz.grund[0], d.name, { fam: c.fam, size: Math.min(c.size, AB.lineaturGroesse(art, c.fam, c.size)) }) : ""), x0); y += Lz.h + 2;
+      svg += g(y, Lz.svg + (i === 0 && d.name ? AB.txt(1.5 + (Lz.x0 || 0), Lz.grund[0], d.name, { fam: c.fam, size: AB.lineaturGroesse(art, c.fam, c.size) }) : ""), x0); y += Lz.h + 2;
     });
     if (bw) y = Math.max(y, y0 + bh + 2);
     if (s.sterne) { svg += txt(0, y + 4, "So hat es mir gefallen:", { fam: c.fam, size: c.size * .78, b: true, farbe: "#2d6cdf" }); for (let i = 0; i < 5; i++) svg += AB.stern(48 + i * 7.5, y + 2.6, 3, "none", FARBE.linie); y += 8; }
