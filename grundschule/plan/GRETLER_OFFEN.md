@@ -16,10 +16,11 @@
 
 # Beim Ausarbeiten gefunden (Dezember 2026)
 
-## Bitte entscheiden
-- Europäische Sumpfschildkröte: nicht als „häufig“ markiert – passt das?
-- Helgoland-Vögel (Basstölpel, Trottellumme, Eissturmvogel), Schnatter- und Krickente: als „häufig“ markieren?
-- Besenheide: Buch-Blütezeit Mai–Juli übernehmen oder korrigieren (eher Aug.–Okt.)?
+## Entschieden (recherchiert, Dezember 2026)
+- Europäische Sumpfschildkröte: nicht „häufig“ – in Deutschland vom Aussterben bedroht, autochthon nur noch kleine Restbestände in Brandenburg.
+- Basstölpel, Trottellumme, Eissturmvogel: nicht „häufig“ – in Deutschland brüten sie nur auf Helgoland.
+- Schnatterente: „häufig“ (nicht gefährdet, Bestände nehmen zu); Krickente: nicht „häufig“ (Rastbestand rückläufig, nur noch mäßig häufig, regional gefährdet).
+- Besenheide: Blütezeit auf August bis Oktober korrigiert (Floren übereinstimmend); Buchangabe Mai–Juli als Fehler vermerkt.
 
 ### Blumen (Steckbriefe)
 - Achtung-Felder nur mit Buchbeleg; beim Wasserschierling Zusatz „Kinder sollen die Pflanze nur ansehen“ als Sicherheitshinweis (ohne Beleg).

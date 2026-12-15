@@ -96,11 +96,11 @@ familie: Heidekrautgewächse
 stand: fertig
 Größe: 10–90 cm hoch
 Aussehen: immergrüner kleiner Strauch mit winzigen Blättchen, die wie Dachziegel in 4 Reihen am Zweig liegen
-Blüte: rosa bis violettrot, in dichten Trauben aus kleinen Glöckchen (etwa 4 mm lang); Mai bis Juli
+Blüte: rosa bis violettrot, in dichten Trauben aus kleinen Glöckchen (etwa 4 mm lang); August bis Oktober
 Wächst: auf nährstoffarmen, sauren, eher trockenen Böden in Hochmooren und Heiden; oft in Küstennähe
 Wusstest du: Die Besenheide heißt auch Heidekraut. Für Insekten ist sie eine wichtige Nahrungsquelle.
 Erkennen: wächst sehr langsam · lichtliebend
-Mehr: Die Blüten haben 4 Zipfel. Die Pflanze liebt Licht und wächst nur langsam; als Insektenweide ist sie wertvoll. Das Buch nennt Mai bis Juli als Blütezeit, begründet die Bedeutung als Insektenweide aber mit dem späten Blühtermin.
+Mehr: Die Blüten haben 4 Zipfel. Die Pflanze liebt Licht und wächst nur langsam; als Insektenweide ist sie wertvoll. Sie blüht spät im Jahr (August bis Oktober), wenn sonst wenig blüht – darum ist sie eine wichtige Insektenweide. Das Buch nennt hier Mai bis Juli; das ist ein Fehler, nach botanischen Floren blüht die Besenheide im Spätsommer und Herbst. [[ohne Beleg]]
 :::
 
 :::steckbrief Schwarze Krähenbeere [[tpw 246–247]]

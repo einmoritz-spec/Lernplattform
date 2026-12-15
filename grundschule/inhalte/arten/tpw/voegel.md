@@ -233,7 +233,8 @@ Mehr: Die meisten Löffelenten aus Mitteleuropa verbringen den Winter in Westeur
 :::steckbrief Schnatterente [[tpw 70–71]]
 id: tpw-schnatterente
 art: die
-latein: Mareca strepera,
+latein: Mareca strepera
+kern: ja
 gruppe: Vögel
 untergruppe: Enten und Säger
 lebensraum: S
