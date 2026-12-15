@@ -1,0 +1,72 @@
+{
+ "pkcwn11:1": {
+  "titel": "11 Würfelnetze",
+  "bild": "bilder/material/pkcwn11-1.webp"
+ },
+ "pkcwnan:1": {
+  "titel": "Falsche Würfelnetze erkennen („Anna“)",
+  "bild": "bilder/material/pkcwnan-1.webp"
+ },
+ "pkcwnmu:1": {
+  "titel": "Würfelnetze mit Mustern",
+  "bild": "bilder/material/pkcwnmu-1.webp"
+ },
+ "pkcwntk:1": {
+  "titel": "Tipp-Karten – Würfelnetze entdecken",
+  "bild": "bilder/material/pkcwntk-1-1.webp",
+  "bilder": [
+   "bilder/material/pkcwntk-1-1.webp",
+   "bilder/material/pkcwntk-1-2.webp"
+  ]
+ },
+ "pkcfa2:1": {
+  "titel": "Faltschnitte erkennen (A2)",
+  "bild": "bilder/material/pkcfa2-1.webp"
+ },
+ "pkcfa3:1": {
+  "titel": "Faltschnitte und ihre aufgeklappten Figuren zuordnen (A3)",
+  "bild": "bilder/material/pkcfa3-1.webp"
+ },
+ "pkcfa5:1": {
+  "titel": "Aufgeklappte Figuren der Faltschnitte selbst zeichnen (A5)",
+  "bild": "bilder/material/pkcfa5-1.webp"
+ },
+ "pkcw15:1": {
+  "titel": "Mit 4 Würfeln 15 Würfelgebäude bauen",
+  "bild": "bilder/material/pkcw15-1.webp"
+ },
+ "pkcwgbp:1": {
+  "titel": "Architekten-Bauplan",
+  "bild": "bilder/material/pkcwgbp-1-1.webp",
+  "bilder": [
+   "bilder/material/pkcwgbp-1-1.webp",
+   "bilder/material/pkcwgbp-1-2.webp"
+  ]
+ },
+ "pkcgab:1": {
+  "titel": "Würfelgebäude ordnen",
+  "bild": "bilder/material/pkcgab-1.webp"
+ },
+ "pkcwgws:1": {
+  "titel": "Wortspeicher Körper und Würfel",
+  "bild": "bilder/material/pkcwgws-1-1.webp",
+  "bilder": [
+   "bilder/material/pkcwgws-1-1.webp",
+   "bilder/material/pkcwgws-1-2.webp"
+  ]
+ },
+ "pkcwgws:2": {
+  "titel": "Wortspeicher Bauen mit Würfeln",
+  "bild": "bilder/material/pkcwgws-2.webp"
+ },
+ "pkcpab:1": {
+  "titel": "Gleiche Pentominos anmalen (mit Lösungen)",
+  "bild": "bilder/material/pkcpab-1-1.webp",
+  "bilder": [
+   "bilder/material/pkcpab-1-1.webp",
+   "bilder/material/pkcpab-1-2.webp",
+   "bilder/material/pkcpab-1-3.webp",
+   "bilder/material/pkcpab-1-4.webp"
+  ]
+ }
+}
