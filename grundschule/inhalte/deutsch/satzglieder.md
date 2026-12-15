@@ -33,6 +33,21 @@ Sie ergänzen Angaben über **Ort, Zeit, Grund** sowie **Art und Weise**; oft be
 - **Grund:** Warum? Weshalb? (*wegen des Unwetters*)
 - **Art und Weise:** Wie? Auf welche Weise? Woraus? (*geduldig, mit Spielen, aus Papier*)
 
+### Auf einen Blick: Das Haus der Satzglieder [[gsg 128–131]]
+| Subjekt | Prädikat | Dativobjekt | Akkusativobjekt |
+|---|---|---|---|
+| Simon | sendet | seiner Freundin | eine E-Mail. |
+
+| Satzglied | Erklärung | Beispiel |
+|---|---|---|
+| **Prädikat** | Das Prädikat ist der wichtigste Teil eines Satzes. Es wird immer mit einem konjugierten Verb gebildet. Nach dem Prädikat fragt man mit was tut jemand oder was geschieht. | Simon taucht. Was tut Simon? → er taucht |
+| **Subjekt** | Das Subjekt steht im 1. Fall (Nominativ). Man fragt nach ihm mit wer oder was. | Simon schreibt. Wer schreibt? → Simon |
+| **Objekt** | Ein Objekt ergänzt Subjekt und Prädikat in einem Satz. Es gibt weitere Auskünfte. Zu einem Satz können ein oder mehrere Objekte gehören. | Simon sendet seiner Freundin eine E-Mail. |
+| **Genitivobjekt** | (Satzergänzung im 2. Fall) Man fragt nach ihm mit wessen. | Simon gedenkt seiner Freundin. Wessen gedenkt Simon? → seiner Freundin |
+| **Dativobjekt** | (Satzergänzung im 3. Fall) Man fragt nach ihm mit wem. | Simon spendiert seiner Freundin ein Eis. Wem spendiert Simon ein Eis? → seiner Freundin |
+| **Akkusativobjekt** | (Satzergänzung im 4. Fall) Man fragt nach ihm mit wen oder was. | Simon lädt seine Freundin ein. Wen lädt Simon ein? → seine Freundin |
+| **Adverbiale Bestimmung** | Die adverbiale Bestimmung ergänzt einen Satz mit Angaben über Ort, Zeit, Grund und die Art und Weise. Nach ihr fragt man mit wo, wann, warum, wie. | Simon taucht am Nachmittag. Wann taucht Simon? → am Nachmittag |
+
 ### Proben im Unterricht
 Neben **Umstell-** und **Frageprobe** helfen die **Ersatzprobe** (ein Satzglied durch ein anderes ersetzen, Wiederholungen vermeiden), die **Weglassprobe** (Was ist unverzichtbar?) und die **Erweiterungsprobe** (Texte anschaulicher machen). Satzglieder helfen beim Schreiben (Satzanfänge variieren) und beim Setzen von Kommas. [[ohne Beleg]]
 

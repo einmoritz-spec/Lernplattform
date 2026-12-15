@@ -66,11 +66,11 @@ const klSort = l => [...new Set(l.filter(Boolean))].sort((a, b) => KL_REIHE.inde
 const abBlaetter = (fach, bereich) => (fach === "bewertung" ? (bereich === "Tests" ? AB.BWGS_TESTS || [] : []) : fach === "material" ? (AB.BWGS_KLASSE || []).filter(x => x.bereich === bereich) : fach === "mathe" ? (AB.DRE || []).filter(x => x.bereich === bereich) : fach !== "deutsch" ? [] : (AB.BWGS || []).filter(x => x.bereich === bereich))
   .filter(x => !AB.quelleAus?.(x.q || "bwgs")).map(x => ({ ...x, aufgaben: x.aufgaben.filter(a => !AB.bausteinAus?.(a.typ)) })).filter(x => x.aufgaben.length);
 function abSammlung(id) {
-  const [fach, bereich] = id.slice(3).split("/"), bl = abBlaetter(fach, bereich), rg = fach === "deutsch" ? AB.regelnIn?.(bereich) || [] : [], fb = fach === "deutsch" && bereich === "Sprache untersuchen" ? AB.fachbegriffItems?.() || [] : [];
+  const [fach, bereich] = id.slice(3).split("/"), bl = abBlaetter(fach, bereich), rg = fach === "deutsch" ? AB.regelnIn?.(bereich) || [] : [], fb = fach === "deutsch" && bereich === "Sprache untersuchen" ? AB.fachbegriffItems?.() || [] : [], ub = fach === "deutsch" && bereich === "Sprache untersuchen" ? AB.uebersichten?.() || [] : [];
   const mrg = fach === "mathe" ? AB.mregelnIn?.(bereich) || [] : [];
   if (fach === "mathe") return mSammlung(id, bereich, bl, mrg);
   const ka = fach === "deutsch" && !AB.bausteinAus?.("kurzaufgaben") ? AB.kurzaufgabenGruppen?.(bereich) || [] : [], nKa = ka.reduce((n, g) => n + g.items.length, 0);
-  if (!bl.length && !rg.length && !fb.length && !nKa) return null;
+  if (!bl.length && !rg.length && !fb.length && !ub.length && !nKa) return null;
   const grNamen = [...new Set(bl.map(x => x.gruppe))];
   const suchA = a => (a.name + " " + (a.d.anw || "") + " " + JSON.stringify(a.d).replace(/[{}"\[\]:,]+/g, " ")).toLowerCase();
   const blatt = x => ({ id: "b" + x.nr, q: x.q || "bwgs", name: x.titel, sub: x.aufgaben.length === 1 ? "1 Aufgabe" : x.aufgaben.length + " Aufgaben", kl: x.klasse, tag: x.test ? "Test" : "",
@@ -78,13 +78,13 @@ function abSammlung(id) {
     such: (x.titel + " " + x.gruppe + " " + x.aufgaben.map(suchA).join(" ")).toLowerCase() });
   const einzeln = x => x.aufgaben.map((a, i) => ({ id: "a" + x.nr + "." + i, q: x.q || "bwgs", name: a.name, sub: x.titel, kl: x.klasse, tag: x.test ? "Test" : "", typ: a.typ, d: a.d, such: (suchA(a) + " " + x.titel).toLowerCase() }));
   const gruppen = f => grNamen.map(g => ({ name: g, items: bl.filter(x => x.gruppe === g).flatMap(f) }));
-  const kls = klSort(bl.map(x => x.klasse)), nRg = rg.length + fb.length;
+  const kls = klSort(bl.map(x => x.klasse)), nRg = rg.length + fb.length + ub.length / 2;
   return { id, name: fach === "bewertung" ? "Tests" : fach === "material" ? "Lernen planen" : "Arbeitsblätter", fach, bereich, kl: kls.length > 1 ? kls[0] + "–" + kls[kls.length - 1] : kls[0] || "", quelle: "Duden", n: bl.length + nRg + nKa,
     themen: [...grNamen, ...(nKa ? ["Kurzaufgaben"] : [])].join(", "), blaetter: true,
     ansichten: [...(bl.length ? [{ name: "Blätter", gruppen: gruppen(x => [blatt(x)]) }, { name: "Einzelne Aufgaben", gruppen: gruppen(einzeln) }] : []),
       ...(nKa ? [{ name: "Kurzaufgaben", sterne: true, gruppen: ka }] : []),
-      ...(rg.length ? [{ name: "Regeln", gruppen: [...new Set(rg.map(r => r.gruppe))].map(g => ({ name: g, items: rg.filter(r => r.gruppe === g).map(r => ({ id: "r:" + r.id, q: r.q, name: r.titel, tag: "Regel", typ: "regel", d: { regel: r.id },
-        such: ("regel merke merkkasten " + r.titel + " " + r.text + " " + AB.ohneWortartMarken(r.bsp) + " " + g).toLowerCase() })) })).concat(fb.length ? [{ name: "Fachbegriffe", items: fb }] : []) }] : [])] };
+      ...(rg.length || ub.length ? [{ name: "Regeln und Übersichten", gruppen: (!rg.length ? [] : [...new Set(rg.map(r => r.gruppe))].map(g => ({ name: g, items: rg.filter(r => r.gruppe === g).map(r => ({ id: "r:" + r.id, q: r.q, name: r.titel, tag: "Regel", typ: "regel", d: { regel: r.id },
+        such: ("regel merke merkkasten " + r.titel + " " + r.text + " " + AB.ohneWortartMarken(r.bsp) + " " + g).toLowerCase() })) })).concat(fb.length ? [{ name: "Fachbegriffe", items: fb }] : [])).concat(ub.length ? [{ name: "Übersichten", items: ub }] : []) }] : [])] };
 }
 
 /* Mathe: Blätter = Buchseite (Merkkasten + Übungen); Einzelne Aufgaben = die Übungen; Regeln = die Merkkästen */

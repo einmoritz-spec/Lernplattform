@@ -34,6 +34,21 @@ Es gibt drei **Zeitstufen** (früher, jetzt, später) und passende **Zeitformen*
 ### Aktiv und Passiv [[gsg 48–49]]
 Im **Aktiv** sagt man, was jemand tut (*Sam repariert das Fahrrad*), im **Passiv**, was mit jemandem oder etwas gemacht wird (*Das Fahrrad wird von Sam repariert*). Das Passiv wird mit *werden* gebildet und gibt es in allen Zeitformen. In den Grundschul-Lehrplänen spielt es kaum eine Rolle. [[ohne Beleg]]
 
+### Auf einen Blick: Wörter, die sich verändern [[gsg 124–125]]
+| Wortart | Beispiele |
+|---|---|
+| **Konjugation** | |
+| Verb | pflanzen, wachsen, liegen, ich singe, du singst, sie singen |
+| reflexives Verb | sich freuen, sich verlieben, sich bedanken, ich freue mich, du freust dich, er freut sich, sie freut sich |
+| Hilfsverb | haben, sein, werden, ich habe, du bist, es wird |
+| **Deklination** | |
+| Nomen (Konkreta) | der Junge, der Baum, die Katze, die Frau, das Kind, das Buch |
+| Nomen (Abstrakta) | der Traum, die Freude, das Glück |
+| Pronomen | ich, du, er, sie, es, mein, dein, sein, dieser, diese, dieses, der, die, das, wer, was, welcher, welche, welches |
+| Artikel | der, die, das, des, dem, den, ein, eine, eines, einem, einen |
+| Adjektiv | blau, lustig, alt, schnell, schneller, schnellste |
+| Zahladjektiv | fünf, dreifach, wenig, zahllos, viel |
+
 ### Verben im Unterricht
 Zeitformprobe: Ein Wort ist ein Verb, wenn man es in eine andere Zeitform setzen kann (*er läuft → er lief*). Treffende Verben machen Texte lebendig (*schleichen* statt *gehen*); Wortfelder wie *sagen – flüstern, rufen, brüllen* erweitern den Ausdruck. Im Arbeitsblatt-Editor sind Verben **rot** markiert. [[ohne Beleg]]
 

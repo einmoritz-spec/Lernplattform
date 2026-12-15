@@ -43,7 +43,7 @@ const zaehl = (l, f) => { const m = new Map(); for (const x of l) { const k = f(
 AB.quelleInhalt = q => {
   const kap = [];   // { name, sub, n, einheit, ziel: { typ } | { samml } | { heft } , grund }
   if (q.blaetter) for (const [g, n] of zaehl(q.blaetter(), x => x.bereich + (x.gruppe ? " · " + x.gruppe : ""))) kap.push({ name: g, n, einheit: "Blatt", ziel: { samml: q.samml?.(g) } });
-  if (q.regeln) for (const [g, n] of zaehl(Object.values(AB.REGELN || {}).filter(r => r.q === q.id), r => r.bereich + " · " + r.gruppe)) kap.push({ name: g, n, einheit: "Regel", ziel: { samml: "ab:deutsch/" + g.split(" · ")[0], ans: "Regeln" } });
+  if (q.regeln) for (const [g, n] of zaehl(Object.values(AB.REGELN || {}).filter(r => r.q === q.id), r => r.bereich + " · " + r.gruppe)) kap.push({ name: g, n, einheit: "Regel", ziel: { samml: "ab:deutsch/" + g.split(" · ")[0], ans: "Regeln und Übersichten" } });
   if (q.textaufgaben) for (const [g, n] of zaehl(AB.TEXTAUFGABEN || [], a => a[1])) kap.push({ name: g, n, einheit: "Aufgabe", ziel: { samml: q.samml?.(g) } });
   for (const t of q.typen || []) { const d = B()[t]; if (d) kap.push({ name: d.name, sub: q.kapitel?.[t] || "", n: 1, einheit: "Baustein", arten: arten(d), ziel: { typ: t } }); }
   if (q.steckbriefe?.length) { const st = (AB.STECKBRIEFE || []).filter(s => q.steckbriefe.includes(heftName(s)));

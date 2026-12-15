@@ -29,6 +29,15 @@ Zahlwörter geben **Zahl oder Menge** an und kommen in verschiedenen Wortarten v
 ### Konjunktion (Bindewort) [[gsg 115–119]]
 Konjunktionen verbinden Wörter und Sätze. Hauptsätze verbinden *und* oder *oder* (dann entfällt das Komma). Nebensätze werden mit Bindewörtern eingeleitet, die den Inhalt bestimmen: Ort (*wo, wohin*), Zeit (*als, nachdem, während, bevor, seit*), Grund (*weil, da*), Art und Weise (*wie, indem*), Gegengrund (*obwohl*), Zweck (*damit*), Folge (*dass, sodass*), Bedingung (*wenn, falls*). → [Haupt- und Nebensatz](#/thema/deutsch/satzgefuege)
 
+### Auf einen Blick: Wörter, die sich nicht verändern [[gsg 125]]
+| Wortart | Beispiele |
+|---|---|
+| **Adverb** | sehr, jetzt, überall, draußen, links, oft, darum, gern |
+| **Präposition** | in, an, um, auf, wegen, bei, durch |
+| **Konjunktion** | weil, als, nachdem, dadurch, wegen, dass, wenn, wo |
+| **Fragewort** | wo, wann, warum, wie |
+| **Zahladverb** | zehnmal, erstens, alle |
+
 ### Im Unterricht
 Präpositionen lassen sich gut handelnd einführen (Gegenstand *auf, unter, neben* den Tisch legen) und mit Bildern üben; Wo-/Wohin-Fragen helfen besonders Kindern, die Deutsch als Zweitsprache lernen. Im Arbeitsblatt-Editor sind Präpositionen **braun**, Adverbien **orange**, Zahlwörter **hellgrün** und Konjunktionen **rosa** markiert. [[ohne Beleg]]
 
