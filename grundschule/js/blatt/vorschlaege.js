@@ -68,11 +68,11 @@ const SPEZIAL = {
   "mathe/roemische-zahlen": [["zuordnen", { text: "I = 1\nV = 5\nX = 10\nL = 50\nC = 100\nXII = 12\nXIV = 14" }, "Römische Zahlen"]],
   "mathe/zuordnungen": [["sachaufgabe", { modus: "loesen" }]],
   // Deutsch
-  "deutsch/rechtschreibstrategien": [["rechtschreibung", { modus: "verlaengern" }], ["rechtschreibung", { modus: "ableiten" }, "Ableiten"]],
+  "deutsch/rechtschreibstrategien": [["rechtschreibung", { modus: "verlaengern" }], ["rechtschreibung", { modus: "verlaengern", beweis: true, form: "verb" }, "Verlängern mit Beweis"], ["rechtschreibung", { modus: "ableiten" }, "Ableiten"], ["rechtschreibung", { modus: "ableiten", beweis: true }, "Ableiten mit Beweis"]],
   "deutsch/wortfamilien": [["rechtschreibung", { modus: "wortfamilie" }, "Wortfamilie"]],
   "deutsch/s-laute": [["sortieren", { art: "muster", muster: ["ß", "Doppelkonsonant"] }, "ß und ss"]],
   "deutsch/doppelkonsonant-dehnung": [["sortieren", { art: "muster", muster: ["Doppelkonsonant", "ie", "ck"] }, "Rechtschreibmuster"]],
-  "deutsch/grossschreibung": [["fehlertext", {}], ["sortieren", { art: "silben" }, "Nach Silben"]],
+  "deutsch/grossschreibung": [["fehlertext", {}], ["sortieren", { art: "nomen" }, "Nomen-Beweise"], ["sortieren", { art: "silben" }, "Nach Silben"]],
   "deutsch/nomen": [["nomen", { modus: "mehrzahl", regel: true }, "mit Merkkasten"], ["nomen", { modus: "artikel", regel: true }, "mit Merkkasten"], ["tabelle", {}, "Einzahl und Mehrzahl"], ["abc", {}]],
   "deutsch/verben": [["konjugieren", { regel: true }, "mit Merkkasten"], ["zeitformen", { regel: true }, "mit Merkkasten"], LT("Der Hund [bellt] laut. Die Kinder [spielen] im Garten. Mama [liest] ein Buch. Wir [singen] ein Lied.")],
   "deutsch/adjektive": [["steigern", { regel: true }, "mit Merkkasten"], LT("Der Elefant ist [groß]. Die Maus ist [klein]. Die Zitrone schmeckt [sauer]. Der Schnee ist [kalt].")],
