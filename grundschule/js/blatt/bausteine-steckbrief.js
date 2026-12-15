@@ -160,18 +160,19 @@ function kSperr(x0, y, t, sz, farbe, anchor) {
 function kSym(inner, x, y, g, farbe, sw = 1.9) { return `<g transform="translate(${r2(x)} ${r2(y)}) scale(${r2(g / 24 * 1000) / 1000})" fill="none" stroke="${farbe}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${inner}</g>`; }
 const kGlühbirne = '<path d="M9.2 18.5h5.6M10 21.5h4M12 2.8a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.4v.5h5v-.5c0-1 .4-1.8 1.1-2.4A6 6 0 0 0 12 2.8z"/>';
 
-/* Lebensraum-Marken: Teich/See, Bach/Fluss, Meer – zutreffende farbig, andere blass */
+/* Lebensraum-Marken: nur die zutreffenden (Teich/See, Bach/Fluss, Meer), rechtsbündig */
 function kMarken(lr, ph, wMax) {
+  const L = LRM.filter(m => lr.includes(m[0]));
   const sz = Math.max(5, ph / PT * .4), g = ph * .62, pad = ph * .3, ab = ph * .3;
-  const voll = LRM.map(m => ({ m, w: pad + g + ph * .22 + txtBreite(m[1], { fam: KFAM, size: sz }) + pad }));
-  const wVoll = voll.reduce((a, p) => a + p.w, 0) + ab * 2, kompakt = wVoll > wMax;
-  const breiten = kompakt ? LRM.map(() => ph * 1.45) : voll.map(p => p.w), wGes = breiten.reduce((a, b) => a + b, 0) + ab * 2;
+  const voll = L.map(m => ({ m, w: pad + g + ph * .22 + txtBreite(m[1], { fam: KFAM, size: sz }) + pad }));
+  const wVoll = voll.reduce((a, p) => a + p.w, 0) + ab * Math.max(0, L.length - 1), kompakt = wVoll > wMax;
+  const breiten = kompakt ? L.map(() => ph * 1.45) : voll.map(p => p.w), wGes = L.length ? breiten.reduce((a, b) => a + b, 0) + ab * (L.length - 1) : 0;
   return {
     w: wGes,
     zeichne(xr, y) {
       let xx = xr - wGes, s = "";
-      LRM.forEach((m, i) => {
-        const an = lr.includes(m[0]), f = an ? m[3] : "#f5f7f5", fc = an ? m[2] : "#c9d1cc", bw = breiten[i];
+      L.forEach((m, i) => {
+        const f = m[3], fc = m[2], bw = breiten[i];
         s += `<rect x="${r2(xx)}" y="${r2(y)}" width="${r2(bw)}" height="${r2(ph)}" rx="${r2(ph / 2)}" fill="${f}"/>`;
         if (kompakt) s += kSym(m[4], xx + (bw - g) / 2, y + (ph - g) / 2, g, fc);
         else { s += kSym(m[4], xx + pad, y + (ph - g) / 2, g, fc); s += txt(xx + pad + g + ph * .22, y + ph / 2 + sz * PT * .36, m[1], { fam: KFAM, size: sz, farbe: fc, ohneTx: true, ohneHilfe: true }); }
