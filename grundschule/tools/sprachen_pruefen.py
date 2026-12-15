@@ -20,7 +20,7 @@ for f in glob.glob("js/blatt/sprachen-neu*.js"):
     for z in open(f, encoding="utf8").read().split("\n"):
         t = z.split("|")
         if len(t) == 13: wb.setdefault(norm(t[0]), set()).update(NEU)
-ORDNUNG = re.compile(r"^(Fall|Vergleichsstufe|Vergangenheitsform|Vergangenheit|Steigerungsstufe|Person|Stelle)\b")
+ORDNUNG = re.compile(r"^(?:(?:Fall|Vergleichsstufe|Vergangenheitsform|Vergangenheit|Steigerungsstufe|Person|Stelle)\b|(?:und|oder|bis) \d+\.$)")
 def teilen(x):
     l = []
     for t in re.split(r"(?<=[.?!])\s+", x):

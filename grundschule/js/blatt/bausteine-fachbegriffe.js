@@ -15,14 +15,14 @@ const kurz = t => String(t).split("\n")[0].replace(/\s*\(.*\)$/, "");           
 
 function gen(d) {
   if (!d.anw || Object.values(ANW).includes(d.anw)) d.anw = ANW[d.modus || "merk"];
-  const l = auswahl(d).filter(r => d.modus === "merk" || !DOPPELT.has(r[0]));   // Übung: keine Begriffe, die einander erklären
+  const l = auswahl(d).filter(r => d.modus === "merk" || (r[1] && !DOPPELT.has(r[0])));   // Übung: keine Begriffe, die einander erklären
   d.liste = d.modus === "merk" ? l.map(r => r[0]) : mischen(l).slice(0, d.n || 8).map(r => r[0]);
 }
 function zellen(d) {
   const M = new Map(FB().map(r => [r[0], r])), l = (d.liste || []).map(k => M.get(k)).filter(Boolean), bsp = d.beisp !== false;
-  const esc = t => String(t).replace(/[\[\]]/g, "");
+  const esc = t => String(t).replace(/[\[\]]/g, ""), nm = r => d.modus === "merk" ? window.fachbegriffNamen(r, AB.quelleAus) : { f: r[0], b: r[1] };   // weitere Namen (Eigenschaftswort, Imperfekt …) nur im Merkblatt
   const kopf = ["Fachbegriff", "Deutsche Bezeichnung", ...(bsp ? ["Beispiel"] : [])];
-  return [kopf, ...l.map(r => [d.modus === "fach" ? `[${esc(r[0])}]` : esc(r[0]), d.modus === "deutsch" ? `[${esc(kurz(r[1]))}]` : esc(r[1]), ...(bsp ? [esc(r[2])] : [])])];
+  return [kopf, ...l.map(r => [d.modus === "fach" ? `[${esc(r[0])}]` : esc(nm(r).f), d.modus === "deutsch" ? `[${esc(kurz(r[1]))}]` : esc(nm(r).b), ...(bsp ? [esc(r[2])] : [])])];
 }
 const tab = d => { const z = zellen(d); return { zellen: z, zl: z.length, sp: z[0].length, kopf: true, zh: d.modus === "merk" ? 0 : 9, align: "links", breiten: "inhalt", linien: "alle", farbe: "gelb", zebra: d.modus === "merk" }; };
 

@@ -100,6 +100,23 @@ const R = AB.REGELN = {
     bsp: "Wen fragt er? → seine Freundin Lisa. Wem leiht Lisa die Säge? → ihrem Freund.", bereich: "Sprache untersuchen", gruppe: "Satzglieder", q: "gsg", s: "87, 90, 93, 102–103" },
   "wortarten": { titel: "Wortarten", text: "Wörter, die mit einem großen Anfangsbuchstaben geschrieben werden, sind Nomen. Mit Verben kann man ausdrücken, was jemand tut oder was geschieht oder in welchem Zustand sich jemand oder etwas befindet. Adjektive sagen, wie etwas ist.",
     bsp: "{Ar|das} {A|spannende} {N|Buch}, {Ar|der} {A|dicke} {N|Hund}; {V|graben}, {V|regnen}, {V|schlafen}", bereich: "Sprache untersuchen", gruppe: "Wortarten", q: "gsg", s: "8, 26, 34" },
+  /* Rechtschreiben und Nachschlagen: „So schreibe ich fehlerfrei“ (ssf) und „Das Grundschulwörterbuch“ (gwb), Wortlaut der Bücher (Ich-/Du-Form wie dort) */
+  "strat-nachdenken": { titel: "Nachdenken", text: "Nachdenken und Knobeln helfen mir, wenn ich nicht genau weiß, wie ein Wort geschrieben wird. Ich schaue mir das Problem an und entscheide dann.",
+    bsp: "Kann ich das Wort verlängern, um den Laut besser zu hören? Kenne ich ein verwandtes Wort mit a oder au? Kann ich das Wort in seine Teile zerlegen? Höre ich einen langen oder einen kurzen Vokal?", bereich: "Rechtschreiben", gruppe: "Strategien", q: "ssf", s: "18–19" },
+  "strat-merken": { titel: "Merken", text: "Manche Wörter muss ich mir merken. Dazu muss ich sie mir mehrmals genau anschauen, richtig abschreiben, auswendig aufschreiben und kontrollieren. Das Merken fällt mir leichter, wenn ich verschiedene Techniken anwende.",
+    bereich: "Rechtschreiben", gruppe: "Strategien", q: "ssf", s: "34" },
+  "rs-verlaengern": { titel: "b oder p, d oder t, g oder k?", text: "Ich höre den Laut am Ende eines Wortes oder einer Silbe besser, wenn ich das Wort verlängere.",
+    bsp: "{Ar|die} {N|Hand} – {Ar|die} {N|Hände}; {A|mutig} – {A|mutiger}; {Pr|du} {V|schreibst} – {V|schreiben}", bereich: "Rechtschreiben", gruppe: "Verlängern und Ableiten", q: "ssf", s: "18, 23" },
+  "rs-ableiten": { titel: "ä oder e, äu oder eu?", text: "Die Laute ä und e und die Laute äu und eu klingen ähnlich. Beim Schreiben helfe ich mir, indem ich verwandte Wörter mit a oder au suche.",
+    bsp: "{Ar|die} {N|Äste} – {Ar|der} {N|Ast}; {Pr|sie} {V|träumt} – {Ar|der} {N|Traum}; {Pr|er} {V|läuft} – {V|laufen}; {Ar|die} {N|Länder} – {Ar|das} {N|Land}; {V|schnäuzen} – {Ar|die} {N|Schnauze}", bereich: "Rechtschreiben", gruppe: "Verlängern und Ableiten", q: "ssf", s: "19, 28" },
+  "abc-suche": { titel: "So schlägst du nach", text: "Achte bei der Wörtersuche zuerst auf den Anfangsbuchstaben deines Wortes. Sieh dir dann den zweiten und den dritten Buchstaben an. Vielleicht sogar den vierten und fünften. Die Umlaute werden wie Vokale behandelt und entsprechend im Alphabet eingeordnet.",
+    bsp: "Kino steht bei Ki und nicht bei Ka oder Ke. Kino steht nach Kilo und vor Kiosk. Ahorn vor Ähre, Mai vor März.", bereich: "Rechtschreiben", gruppe: "Nachschlagen", q: "gwb", s: "5–6" },
+  "wb-abc": { titel: "Vorne? In der Mitte? Hinten?", text: "Im Wörterbuch sind die Wörter nach dem Alphabet geordnet. Wenn ich das Abc gut kenne, fällt mir das Nachschlagen leichter.",
+    bereich: "Rechtschreiben", gruppe: "Nachschlagen", q: "ssf", s: "46" },
+  "wb-reihe": { titel: "Der zweite Buchstabe? Der dritte Buchstabe?", text: "Bei gleichem Anfangsbuchstaben achte ich auf den zweiten und die nachfolgenden Buchstaben.",
+    bereich: "Rechtschreiben", gruppe: "Nachschlagen", q: "ssf", s: "49" },
+  "wb-grundform": { titel: "Eine veränderte Form", text: "Die Personalform eines Verbs suche ich im Wörterbuch unter der Grundform des Verbs.",
+    bsp: "{Pr|du} {V|liest} – {V|lesen}", bereich: "Rechtschreiben", gruppe: "Nachschlagen", q: "ssf", s: "52" },
 };
 for (const [id, r] of Object.entries(R)) r.id = id;
 
@@ -114,7 +131,11 @@ const ZUORD = {
   wortarten: () => "wortarten",
   satzzeichen: d => d.modus === "komma" ? null : "satzarten",
   wortbausteine: () => "wortbausteine",
-  rechtschreibung: d => d.modus === "wortfamilie" ? "wortfamilie" : null,
+  rechtschreibung: d => ({ wortfamilie: "wortfamilie", verlaengern: "rs-verlaengern", ableiten: "rs-ableiten" })[d.modus],
+  strategien: d => d.system === "duden" && d.modus !== "uebersicht" ? "strat-nachdenken" : null,
+  abschreiben: () => "strat-merken",
+  abc: () => "abc-suche",
+  woerterbuch: d => ({ reihe: "wb-reihe", grundform: "wb-grundform" })[d.modus] || "wb-abc",
 };
 const regelAus = id => !R[id] || AB.quelleAus?.(R[id].q);
 AB.regelFuer = (typ, d) => { const id = ZUORD[typ]?.(d || {}); return id && !regelAus(id) ? id : null; };
