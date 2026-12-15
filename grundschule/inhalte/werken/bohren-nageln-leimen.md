@@ -22,17 +22,20 @@ schlagworte: Bohren, Drillbohrer, Handbohrer, Nagelbohrer, Spitzbohrer, Vorstech
 | **Tischbohrmaschine** | für Lehrende. Hinweis: Einhalten der Arbeitsschutzhinweise lt. GUV (heute: DGUV); auf Maschinentisch verschraubt, mit Bohrfutterschutzklappe und Höhenverstellung |
 | **Schlitz- und Kreuzschraubendreher** | Festdrehen oder Lösen von Schraubverbindungen |
 | **Ring- und Maulschlüssel** | Verbesserte Kraftübertragung beim Festdrehen von Schraubverbindungen, Fixieren der Mutter |
+| **Schraubstock** | Befestigen der Sägelade oder in Verbindung mit Schutzbacken der Werkstücke oder Halbzeuge |
 | **Schraubzwinge** | Festspannen von einzelnen Werkstückteilen, der Sägelade oder von Pressbrettern |
 | **Leim- oder Klemmzwinge** | Festspannen kleiner Werkstückteile zum Abbinden des Klebers |
 | **Klebepistole** | Fixierung oder Verbindung einzelner Teile |
 
-In den Arbeitsablaufplänen der Handreichung bohren die Lehrenden („Bohren (durch den Lehrenden)“ mit Bohrmaschine und Maschinenschraubstock); Akkuschrauber, Spiralbohrer und Tischbohrmaschine stehen beim Wasserrad unter „zur Differenzierung“, zusammen mit Gehrungssäge, Tischkreissäge, Maschinenschraubstock und persönlicher Schutzausrüstung.
+In den Arbeitsablaufplänen der Handreichung bohren die Lehrenden („Bohren (durch den Lehrenden)“ mit Bohrmaschine und Maschinenschraubstock); Akkuschrauber, Spiralbohrer und Tischbohrmaschine stehen beim Wasserrad unter „zur Differenzierung“, zusammen mit Gehrungssäge, Tischkreissäge, Maschinenschraubstock und persönlicher Schutzausrüstung. [[swk 22]]
 
 ### Vorstechen und Bohren von Hand
 - **Spitz- oder Nagelbohrer** (Vorstecher): kleines Loch vorstechen, damit der Bohrer nicht verläuft und Schrauben besser greifen. [[ohne Beleg]]
 - **Drillbohrer** (Handbohrer): Durch Auf- und Abbewegen des Griffs auf einer gedrehten Stange dreht sich der kleine Bohrer abwechselnd nach links und rechts. Er eignet sich für dünne Löcher in **Sperrholz** (z. B. für Laubsäge-Innenausschnitte). Unter das Werkstück gehört ein **Abfallholz**, damit der Bohrer nicht in den Tisch fährt und das Loch hinten nicht ausfranst.
 
 ### Tischbohrmaschine
+In der Handreichung ist die Tischbohrmaschine als Arbeitsmittel **für Lehrende** aufgeführt (Arbeitsschutzhinweise lt. GUV einhalten); auch beim Stationenlernen steht sie unter „Arbeitsmittel für den Lehrenden“. [[swk 28, 43]]
+
 Durchgangslöcher in **Vollholz** werden an der **Tischbohrmaschine** gebohrt – nur nach Einweisung, einzeln, unter Aufsicht: [[ohne Beleg]]
 - Werkstück im **Maschinenschraubstock** spannen, Abfallholz unterlegen.
 - **Schutzbrille** tragen, lange Haare zusammenbinden, Schmuck und **Handschuhe** ablegen.
@@ -81,10 +84,11 @@ Je zwei Leisten werden genagelt, geschraubt und geleimt. Nach dem Trocknen werde
 ### Holz spaltet
 Nägel einmal nah am Rand und einmal weiter innen einschlagen. Was passiert? [[ohne Beleg]]
 
-### Stationenlernen: Fügbarkeit [[swk 28–29]]
-An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften von Holz und Kunststoffen. Prüfe, welche Arbeitsmittel besonders gut für welchen Werkstoff geeignet sind. Vervollständige die Tabelle.
-- **Station 3 – Fügbarkeit (kleben, schrauben, nageln):** Holzleim, Alleskleber (Gefahrstoffverordnung beachten!), Heißklebepistole; Leim- und Klebezwinge/Schraubzwinge; Sperrholz, Vollholz, Acrylglas, Polystyrolschaumstoff, textiler Werkstoff.
-- **Tabelle auf dem Arbeitsblatt:** kleben (Holzleim, Alleskleber, Heißklebepistole), nageln (Hammer), schrauben (Schraubendreher); an Station 1 außerdem bohren (Drillbohrer, Nagelbohrer).
+### Stationenlernen: Fügbarkeit
+An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften von Holz und Kunststoffen. Prüfe, welche Arbeitsmittel besonders gut für welchen Werkstoff geeignet sind. Vervollständige die Tabelle. [[swk 29]]
+- **Station 3 – Fügbarkeit (kleben, schrauben, nageln):** Holzleim, Alleskleber (Gefahrstoffverordnung beachten!), Heißklebepistole; Leim- und Klebezwinge/Schraubzwinge; Sperrholz, Vollholz, Acrylglas, Polystyrolschaumstoff, textiler Werkstoff. [[swk 28]]
+- **Station 1 – Trennbarkeit (sägen, schneiden, bohren)** enthält das Bohren: Handbohrer; Arbeitsmittel für den Lehrenden: Tischbohrmaschine/Forstnerbohrer. [[swk 28]]
+- **Tabelle auf dem Arbeitsblatt** (Spalten: Arbeitsschritt, Werkzeuge/Material, geeignet für …, Bemerkung): kleben (Holzleim, Alleskleber, Heißklebepistole), nageln (Hammer), schrauben (Schraubendreher); an Station 1 außerdem bohren (Drillbohrer, Nagelbohrer). [[swk 29]]
 
 Die übrigen Stationen stehen bei [Sägen, Raspeln, Feilen, Schleifen](#/thema/werken/saegen-feilen-schleifen).
 

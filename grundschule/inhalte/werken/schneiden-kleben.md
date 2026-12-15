@@ -10,7 +10,9 @@ laender: th
 schlagworte: Schneiden, Schere, Linkshänderschere, Handhebelschere, Papierschneidemaschine, Lochzange, Locheisen, Kleben, Klebestift, Flüssigkleber, Weißleim, Kleister, Zacken, Kurve, Riss, Schneidlinie
 ---
 ## Sachinfo
-### Scheren, Cutter, Lochwerkzeuge [[swk 40–43]]
+### Scheren, Cutter, Lochwerkzeuge
+Aus der kleinen Werkzeug-, Geräte- und Maschinenkunde der Handreichung: [[swk 40, 41, 42, 43]]
+
 | Arbeitsmittel | Verwendungszweck in der Grundschule |
 |---|---|
 | **Lernschere** | Erlernen des richtigen Schneidens (Lehrende und Lernende fassen gemeinsam in die Griffe; Lehrende führen die Bewegung) |
@@ -23,7 +25,7 @@ schlagworte: Schneiden, Schere, Linkshänderschere, Handhebelschere, Papierschne
 | **Gummihammer** | Zur Kraftübertragung beim Lochen mit Locheisen |
 | **Klebepistole** | Fixierung oder Verbindung einzelner Teile |
 
-Beim Mittelalterspiel der Handreichung sind Cutter und Kreisschneider Werkzeuge **für Lehrende**. Das Lochen mit dem Locheisen oder der Revolverlochzange kann bei Lernenden mit hohen Fertigkeiten selbstständig erfolgen. Für die anderen sollten es die Lehrenden übernehmen.
+Beim Mittelalterspiel der Handreichung sind Cutter und Kreisschneider Werkzeuge **für Lehrende**. Das Lochen mit dem Locheisen oder der Revolverlochzange kann bei Lernenden mit hohen Fertigkeiten selbstständig erfolgen. Für die anderen sollten es die Lehrenden übernehmen. Zum Lochen gehören Schutzunterlagen aus Gummi oder Hartholz und ein Holzhammer. [[swk 12, 13]]
 
 ### Die Schere
 Eine gute Kinderschere hat **abgerundete Spitzen**, scharfe Klingen und passt zur Hand; für Linkshänder gibt es **Linkshänderscheren** (die Klingen liegen andersherum, sodass man die Linie sieht). Halten: Daumen oben im kleinen Griff, Mittel- und Ringfinger im großen, der Zeigefinger stützt. Die Schere zeigt **vom Körper weg**, das Papier wird mit der anderen Hand geführt. [[ohne Beleg]]
@@ -77,16 +79,17 @@ Die Schere zeigt **von dir weg**. Bei einer Kurve drehst du das **Papier**, nich
 ### Welcher Kleber hält?
 Papierstreifen mit Klebestift, Bastelkleber und Weißleim auf Karton kleben, trocknen lassen und abziehen. Was hält am besten? Was wellt sich? [[ohne Beleg]]
 
-### Stationenlernen: Trennbarkeit und Fügbarkeit [[swk 28–29]]
-An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften von Holz und Kunststoffen. Prüfe, welche Arbeitsmittel besonders gut für welchen Werkstoff geeignet sind. Vervollständige die Tabelle.
-- **Station 1 – schneiden:** Schere, Handhebelschere – an Sperrholz, Vollholz, Acrylglas, Polystyrolschaumstoff.
-- **Station 3 – kleben:** Holzleim, Alleskleber (Gefahrstoffverordnung beachten!), Heißklebepistole; Leim- und Klebezwinge/Schraubzwinge; Sperrholz, Vollholz, Acrylglas, Polystyrolschaumstoff, textiler Werkstoff.
+### Stationenlernen: Trennbarkeit und Fügbarkeit
+An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften von Holz und Kunststoffen. Prüfe, welche Arbeitsmittel besonders gut für welchen Werkstoff geeignet sind. Vervollständige die Tabelle. [[swk 29]]
+- **Station 1 – Trennbarkeit (sägen, schneiden, bohren), hier schneiden:** Schere, Handhebelschere – an Sperrholz, Vollholz, Acrylglas, Polystyrolschaumstoff. [[swk 28, 29]]
+- **Station 3 – kleben:** Holzleim, Alleskleber (Gefahrstoffverordnung beachten!), Heißklebepistole; Leim- und Klebezwinge/Schraubzwinge; Sperrholz, Vollholz, Acrylglas, Polystyrolschaumstoff, textiler Werkstoff. Auf dem Arbeitsblatt: Holzleim, Alleskleber, Heißklebepistole. [[swk 28, 29]]
 
 Alle vier Stationen: [Sägen, Raspeln, Feilen, Schleifen](#/thema/werken/saegen-feilen-schleifen) und [Bohren, Nageln, Schrauben, Leimen](#/thema/werken/bohren-nageln-leimen).
 
 ## Unterrichtsideen
-### Aus der Handreichung [[swk 13]]
-- **Mittelalterspiel aus textilen Werkstoffen:** Spielbeutel und Spielfeld aus Leder, Leinen oder Filz anreißen, ausschneiden und lochen; für Lernende mit feinmotorischen Schwierigkeiten Schablonen. Ausführlich bei [Messen und Anreißen](#/thema/werken/messen-anreissen). [[swk 12]]
+### Aus der Handreichung
+- **Mittelalterspiel aus textilen Werkstoffen:** Spielbeutel und Spielfeld aus Leder, Leinen oder Filz anreißen, ausschneiden und lochen; ausreichend Zeit einplanen und regelmäßig überprüfen lassen, ob nach Anleitung gearbeitet wurde. Ausführlich bei [Messen und Anreißen](#/thema/werken/messen-anreissen). [[swk 12]]
+- **Differenzierung beim Mittelalterspiel:** Wer Messen, Anreißen und Schneiden schon beherrscht, reißt die quadratische Grundform an; für Lernende mit feinmotorischen Schwierigkeiten gibt es beide Grundformen als Schablone (kreisförmig: äußerer Radius 140 mm für den Spielbeutel, innerer Radius 100 mm für das Spielfeld, Rand für die Spielfeldlinien eingeschnitten); Lernende mit hohem Arbeitstempo fertigen eine Kordel an oder modellieren Spielsteine. Gespielt wird wie Mühle, aber mit nur drei Steinen je Mitspieler. [[swk 13]]
 
 ### Weitere Ideen
 - **Schneideführerschein:** gerade Linie, Welle, Zickzack, Spirale, Kreis. [[ohne Beleg]]

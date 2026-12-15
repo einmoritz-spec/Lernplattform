@@ -10,11 +10,11 @@ laender: th
 schlagworte: Papier, Karton, Pappe, Papiersorten, Grammatur, g/m², Papierherstellung, Zellstoff, Holzschliff, Altpapier, Recycling, Laufrichtung, Saugfähigkeit, Reißfestigkeit, Lichtdurchlässigkeit, Klangprobe, Biegeprobe, Blauer Engel
 ---
 ## Sachinfo
-### Papier und Karton erkunden (Technik und Design, Österreich) [[oot 16, 18, 20, 40, 42]]
+### Papier und Karton erkunden (Technik und Design, Österreich)
 Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe.
-- **1. Schulstufe – Papier erkunden:** „Die Welt ist voller Papier – Papiervielfalt“, „Vom Baum zum Papier – einfache Experimente mit Papier“. Literaturhinweis: Forscherheft Papier (www.papiermachtschule.at).
-- **2. Schulstufe – Papier erkunden:** z.B. Welche Papiersorten gibt es? Papier falten, knüllen, reißen und beobachten, einfache Experimente mit Papier. Bewertungskriterien: „Werkstoff Papier erkunden“, „reißen, schneiden, kleben, drucken“.
-- **3. Schulstufe – Karton materialgerecht verarbeiten:** z.B. Verschiedene Fertigungstechniken wie schneiden, kleben, falten und kaschieren kennenlernen. Bewertungskriterien: „Werkstoff Karton erkunden“, „Kleben, falten, kaschieren, …“.
+- **1. Schulstufe – Papier erkunden:** „Die Welt ist voller Papier – Papiervielfalt“, „Vom Baum zum Papier – einfache Experimente mit Papier“. Literaturhinweis: Forscherheft Papier (www.papiermachtschule.at). [[oot 16]] Bewertungskriterien: „einfache Faltarbeit (Werkstoff Papier)“, „Schneiden, kleben“. [[oot 38]]
+- **2. Schulstufe – Papier erkunden:** z.B. Welche Papiersorten gibt es? Papier falten, knüllen, reißen und beobachten, einfache Experimente mit Papier. Bewertungskriterien: „Werkstoff Papier erkunden“, „reißen, schneiden, kleben, drucken“. [[oot 18, 40]]
+- **3. Schulstufe – Karton materialgerecht verarbeiten:** z.B. Verschiedene Fertigungstechniken wie schneiden, kleben, falten und kaschieren kennenlernen. Bewertungskriterien: „Werkstoff Karton erkunden“, „Kleben, falten, kaschieren, …“. [[oot 20, 42]]
 
 ### Gebrauch und Nutzen
 Papier begegnet Kindern überall: Hefte, Bücher, Zeitungen, Verpackungen, Taschentücher, Tapeten, Fahrkarten, Geldscheine. Es lässt sich bedrucken, beschreiben, falten, kleben und wiederverwerten. Papier wurde vor rund 2000 Jahren in **China** erfunden und kam über die arabische Welt nach Europa; die erste deutsche Papiermühle entstand 1390 in Nürnberg. [[ohne Beleg]]
