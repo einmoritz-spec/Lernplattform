@@ -91,8 +91,9 @@ AB.quelle({ id: "bwgs", cover: "Basis­wissen Deutsch", fach: "deutsch", farbe: 
 
 AB.quelle({ id: "gsg", cover: "Grund­schul­gram­matik", fach: "deutsch", farbe: "#d35400", kurz: "Die Grundschulgrammatik", titel: "Die Grundschulgrammatik",
   autoren: "Holzwarth-Raether, Müller-Wolfangel", verlag: "Duden", jahr: "2013", pdf: "literatur/duden/gsg.pdf",
-  text: "Nachschlage-Grammatik für Kinder ab Klasse 2: Wortarten, Wortbildung und Satzbildung mit Bildern und Beispielgeschichten. Daraus stammen die Merkkästen der Deutsch-Bausteine, die Regeln in den Sammlungen und die Sachinfo der Themenseiten zur Grammatik.",
-  regeln: true, inhalt: [{ name: "Sachinfo im Portal", grund: "Themenseiten Nomen, Verben, Adjektive, Satzglieder" }] });
+  text: "Nachschlage-Grammatik für Kinder ab Klasse 2: Wortarten, Wortbildung und Satzbildung mit Bildern und Beispielgeschichten. Daraus stammen die Merkkästen der Deutsch-Bausteine, die Regeln und Fachbegriffe in den Sammlungen, die Sachinfo und Bilder der Themenseiten zur Grammatik.",
+  regeln: true, inhalt: [{ name: "Sachinfo und Bilder im Portal", grund: "Themenseiten Nomen, Verben, Adjektive, Pronomen, Kleine Wortarten, Wortfamilien, Satzglieder, Satzarten, Satzgefüge" },
+    { name: "Fachbegriffe", grund: "Merkblätter und Übungen; Nachschlagen im Menü" }] });
 
 AB.quelle({ id: "dta", cover: "Text­aufgaben 4", fach: "mathe", farbe: "#c0392b", kurz: "Textaufgaben 4. Klasse", titel: "Textaufgaben 4. Klasse",
   autoren: "", verlag: "Duden", jahr: "",
