@@ -130,3 +130,23 @@ Strg+Z im vollen Blatt: 0,12 s (gut).
 - Am Handy bringt das noch nichts: Die Desktop-Ansicht (Viewport 1280 px) ist 2.771 px hoch, die Vorschläge liegen dort schon im Bild und laden den Kern sofort. Das lösen erst Etappe 3 (Kern in Pakete teilen) und das Zeichnen nur sichtbarer Karten.
 - Nicht umgesetzt (nicht nötig): Vorschaukarten einzeln beim Sichtbarwerden zeichnen – eine Themenseite hat nur 5–15 Karten mit ca. 600–1.600 DOM-Knoten, das ist unkritisch.
 
+### Etappe 3a – Übersetzungsdaten nur bei Bedarf (15. Dez. 2026, umgesetzt)
+- Die 12 Dateien `sprachen-*.js` (zusammen 1,27 MB) stehen nicht mehr in `BLATT_SKRIPTE`/`EDITOR_SKRIPTE`. `AB.sprachenBereit(doc)` lädt sie, wenn ein Blatt eine Sprache eingestellt hat (beim Öffnen des Editors, auf Themenseiten vor den Vorschlagskarten, beim Word-Export, beim Wählen der Sprache).
+  Fällt trotzdem früher ein Übersetzungsaufruf an, startet `AB.uebersetze` das Laden selbst, verwirft die Zwischenergebnisse (`AB.cacheLeeren`) und zeichnet den Editor neu (`ABEditor.neuZeichnen`).
+- Geprüft: ohne Sprache keine einzige Sprachdatei; Blatt mit Arabisch/Englisch nach Neuladen im Editor und auf Themenseiten genauso übersetzt wie vorher (738 arabische Zeichen in den Vorschlagskarten wie zuvor); keine Fehler in der Konsole.
+- Gemessen (je 3 Läufe, Median, lokaler Server ohne Komprimierung – auf GitHub Pages sind die Dateien ungefähr ein Drittel so groß):
+
+| Szene | Gerät | Anfragen | Übertragen | JS-Heap | RAM |
+|---|---|---|---|---|---|
+| Arbeitsblatt leer | Desktop | 268 → 244 | 11,8 → 10,5 MB | 27 → 25 MB | 547 → 505 MB |
+| Thema bis zu den Aufgaben gescrollt | Desktop | 418 → 246 | 16,8 → 10,5 MB | 33 → 33 MB | 753 → 676 MB |
+| beide | Handy (Desktop-Ansicht) | unverändert im Rahmen der Schwankung | −0,5 bis −1 MB | | |
+
+  Der Gewinn ist kleiner als erhofft: JS-Heap sinkt nur um ca. 2 MB, weil die Übersetzungen als lange Texte gehalten werden. Gespart sind vor allem Übertragung, Parsen und Startzeit.
+- **Was nach dieser Messung beim Öffnen des Editors wirklich am meisten lädt** (Rest der Etappe 3, nach Gewicht):
+  1. `daten/index.json` 1,77 MB + `daten/lehrplaene.json` 1,1 MB → Etappe 5 (aufteilen).
+  2. Schriften 2,4 MB (19 Dateien, allein Times ×4 = 1,5 MB, dazu Noto Arabisch usw.), obwohl meist Grundschrift/Andika gewählt ist → nur die tatsächlich genutzte Schrift laden.
+  3. `steckbrief-daten.js` 573 KB und `daten/arten/tpw.json` 513 KB → erst mit Steckbrief-Bausteinen bzw. Artenbrowser.
+  4. `woerter/gwb.js` 494 KB (Duden-Wörterbuch) → nur laden, wenn ein Wörterbuch-Baustein im Blatt ist oder eingefügt wird.
+  5. `daten/zeitschriften.json` 323 KB, danach die Fach- und Buchpakete (je 10–130 KB).
+

@@ -38,6 +38,18 @@ AB.flagge = c => `<svg class="ab-flagge" viewBox="0 0 30 20" aria-hidden="true">
    - sprachen-1/2.js: „Deutsch|en|uk|ar|tr|ru|fa|pl|ro“
    - sprachen-ps/ckb/kmr/ur.js: je Sprache eine Zeile pro Satz in der Reihenfolge von sprachen-1/2.js
    - sprachen-neu.js: „Deutsch|“ + alle zwölf Sprachen (für alles, was neu dazukommt) */
+/* Die Übersetzungsdaten (sprachen-*.js, zusammen 1,3 MB) werden erst geladen, wenn ein Blatt eine andere Sprache hat.
+   AB.sprachenBereit(doc) vor dem Zeichnen abwarten; wird trotzdem früher übersetzt, startet AB.uebersetze das Laden selbst,
+   verwirft die ungeübersetzt gezeichneten Zwischenergebnisse und zeichnet den Editor neu. */
+const DATEN = ["sprachen-1", "sprachen-2", "sprachen-ps", "sprachen-ckb", "sprachen-kmr", "sprachen-ur", "sprachen-neu", "sprachen-neu2", "sprachen-neu3", "sprachen-neu-bwgs", "sprachen-neu-duden", "sprachen-neu-dre"];
+let datenP = null, datenDa = false;
+AB.sprachDatenLaden = (neuZeichnen) => {
+  datenP ||= (window.skripteLaden || (() => Promise.reject(new Error("skripteLaden fehlt"))))(DATEN)
+    .then(() => { WB = null; datenDa = true; }).catch(e => { datenP = null; throw e; });
+  if (neuZeichnen) datenP.then(() => { AB.cacheLeeren?.(); window.ABEditor?.neuZeichnen?.(); }).catch(() => {});
+  return datenP;
+};
+AB.sprachenBereit = doc => (doc?.s?.sprache && !datenDa ? AB.sprachDatenLaden() : Promise.resolve());
 let WB = null;
 const norm = s => s.replace(/\s+/g, " ").trim();
 function woerterbuch() {
@@ -55,6 +67,7 @@ const saetze = t => norm(t.replace(/\*\*|__|==|\\/g, "")).split(/(?<=[.?!])\s+/)
 /* liefert {t, fam, rtl, voll} oder null, wenn nichts davon übersetzt werden kann */
 AB.uebersetze = (text, code) => {
   const sp = SP[code]; if (!sp || !text) return null;
+  if (!datenDa) { AB.sprachDatenLaden(true).catch(() => {}); return null; }
   const W = woerterbuch(), ganz = W.get(norm(text));
   if (ganz?.[code]) return { t: ganz[code], fam: sp.f, rtl: sp.rtl, voll: true };
   const teile = saetze(text).map(s => W.get(s)?.[code] || null);
