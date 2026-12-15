@@ -37,7 +37,7 @@ const SG_SAETZE = {
   ],
 };
 const SG_ANW = { trennen: "Trenne die Satzglieder durch Striche.", umstellen: "Stelle die Satzglieder um. Schreibe den neuen Satz auf.", bestimmen: "Bestimme die Satzglieder. Frage danach." };
-const KLEIN = new Set("der die das den dem des ein eine einen einem einer wir ich du er sie es ihr am im nach heute in auf vor unter meine mein seine sein ihre".split(" "));
+const KLEIN = new Set("der die das den dem des ein eine einen einem einer wir ich du er sie es ihr am im nach heute in auf vor unter meine mein seine sein ihre alle manchmal unterm".split(" "));
 function sgParse(s) {
   const m = /([.!?])\s*$/.exec(s), punkt = m ? m[1] : ".", rumpf = m ? s.slice(0, m.index) : s;
   const teile = rumpf.split("|").map(t => { const r = /\{([SPDAOZ])\}/.exec(t); return { t: t.replace(/\{[A-Z]\}/g, "").trim(), r: r ? r[1] : "" }; }).filter(t => t.t);
@@ -56,6 +56,9 @@ function umgestellt(p) {
 }
 function sgGen(d) {
   if (!d.anw || Object.values(SG_ANW).includes(d.anw)) d.anw = SG_ANW[d.modus || "trennen"];
+  const gsg = AB.gsgIst(d.saetze) ? AB.gsgWahl("sg", d.saetze, d.n || 4) : null;   // Duden Grundschulgrammatik
+  AB.gsgHerkunft(d, gsg);
+  if (gsg) { d.liste = gsg.items.map(e => e[0]); return; }
   const pool = d.saetze === "eigen" ? zeilen(d.text) : SG_SAETZE[d.saetze || "leicht"] || SG_SAETZE.leicht;
   d.liste = d.saetze === "eigen" ? pool.slice(0, d.n || 4) : mischen(pool.slice()).slice(0, Math.min(d.n || 4, pool.length));
 }
@@ -65,7 +68,7 @@ baustein("satzglieder", {
   neu: () => ({ anw: SG_ANW.trennen, modus: "trennen", saetze: "leicht", n: 4, zl: 1, hilfe: true, text: "Die Katze {S} | fängt {P} | eine Maus {A}.\nIm Garten {O} | blühen {P} | die Tulpen {S}." }),
   anw: SG_ANW.trennen,
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["trennen", "Satzglieder trennen"], ["umstellen", "Umstellprobe"], ["bestimmen", "Satzglieder bestimmen"]], gen: true },
-    { t: "wahl", k: "saetze", l: "Sätze", o: [["leicht", "Drei Satzglieder"], ["mittel", "Mit Objekten"], ["knifflig", "Mit Orts- und Zeitangaben"], ["eigen", "Eigene Sätze"]], gen: true },
+    { t: "wahl", k: "saetze", l: "Sätze", get o() { return [["leicht", "Drei Satzglieder"], ["mittel", "Mit Objekten"], ["knifflig", "Mit Orts- und Zeitangaben"], ...AB.gsgOptionen("sg"), ["eigen", "Eigene Sätze"]]; }, gen: true },
     { t: "lang", k: "text", l: "Sätze (Satzglieder mit | trennen, Art in Klammern: {S} {P} {D} {A} {O} {Z})", zeilen: 5, gen: true, wenn: d => d.saetze === "eigen" },
     { t: "zahl", k: "n", l: "Anzahl Sätze", min: 1, max: 8, gen: true },
     { t: "zahl", k: "zl", l: "Zeilen je Satz", min: 1, max: 3, wenn: d => d.modus === "umstellen" },
@@ -112,7 +115,13 @@ baustein("satzglieder", {
         });
         y = zy + ch + unter + 2;
         if (d.modus === "umstellen") {
-          const art = linArt(d, c), Lz = lineatur(art, c.w, Math.max(1, d.zl || 1));
+          const art = linArt(d, c), zl0 = Math.max(1, d.zl || 1);
+          let Lz = lineatur(art, c.w, zl0);
+          { /* längere Sätze (z. B. aus dem Buch): so viele Zeilen, wie die Lösung braucht */
+            let n = 1, z = ""; const lo = { fam: c.fam, size: AB.lineaturGroesse(art, c.fam, c.size) };
+            for (const w of umgestellt(p).split(" ")) { const neu = z ? z + " " + w : w; if (z && txtBreite(neu, lo) > c.w - 2 - (Lz.x0 || 0)) { n++; z = w; } else z = neu; }
+            if (n > zl0) Lz = lineatur(art, c.w, n);
+          }
           svg += gT(y + 1, Lz.svg);
           if (c.loes) {
             // Lösung in der Lineatur: Schriftgröße passend zum Mittelband, auf der Grundlinie, bei Bedarf in die nächste Zeile

@@ -36,7 +36,10 @@ function waTeile(text) {
 }
 function waGen(d) {
   standards(d, WA_ANW, d.modus || "markieren");
-  if (d.textwahl !== "eigen" && WA_TEXTE[d.textwahl]) d.text = WA_TEXTE[d.textwahl].text;
+  const gsg = AB.gsgIst(d.textwahl) ? AB.gsgAlle("wa", d.textwahl) : null;   // Duden Grundschulgrammatik
+  AB.gsgHerkunft(d, gsg);
+  if (gsg) d.text = gsg.items.map(e => e[0]).join(" ");
+  else if (d.textwahl !== "eigen" && WA_TEXTE[d.textwahl]) d.text = WA_TEXTE[d.textwahl].text;
   d.reihe = mischen(waTeile(d.text).filter(t => t.art && (d.arten || ["N", "V", "A"]).includes(t.art)).map(t => t.t));
 }
 baustein("wortarten", {
@@ -45,7 +48,7 @@ baustein("wortarten", {
   neu: () => ({ anw: WA_ANW.markieren, modus: "markieren", textwahl: "igel", text: WA_TEXTE.igel.text, arten: ["N", "V", "A"], zeilen: 5 }),
   anw: WA_ANW.markieren,
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["markieren", "Im Text markieren"], ["sortieren", "In Tabelle sortieren"]], gen: true },
-    { t: "wahl", k: "textwahl", l: "Text", o: [...Object.entries(WA_TEXTE).map(([k, v]) => [k, v.name]), ["eigen", "Eigener Text"]], gen: true },
+    { t: "wahl", k: "textwahl", l: "Text", get o() { return [...Object.entries(WA_TEXTE).map(([k, v]) => [k, v.name]), ...AB.gsgOptionen("wa"), ["eigen", "Eigener Text"]]; }, gen: true },
     { t: "lang", k: "text", l: "Text ([N:Hund] [V:bellt] [A:laut])", zeilen: 6, gen: true, wenn: d => d.textwahl === "eigen" },
     { t: "eigen", k: "arten", l: "Wortarten", html: d => `<div class="ab-seg mehr raster" style="--sp:3" data-mehrliste="arten">${Object.entries(WA).map(([v, [n]]) => `<button data-v="${v}" class="${(d.arten || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
     { t: "zahl", k: "zeilen", l: "Zeilen in der Tabelle", min: 2, max: 15, wenn: d => d.modus === "sortieren" }, { t: "wuerfel", l: "Neu mischen", wenn: d => d.modus === "sortieren" }],
@@ -235,6 +238,12 @@ const ZF_ANW = { tabelle: "Ergänze die Tabelle.", saetze: "Schreibe den Satz in
 function zfGen(d) {
   standards(d, ZF_ANW, d.modus || "tabelle");
   const pool = VERBEN.filter(v => d.verben === "regel" ? v[5] : d.verben === "unregel" ? !v[5] : true);
+  const gsg = d.modus === "saetze" && AB.gsgIst(d.gsg) ? AB.gsgWahl("zf", d.gsg, d.n || 5) : null;   // Duden Grundschulgrammatik: Sätze in der Zeitform des Buchs
+  AB.gsgHerkunft(d, gsg);
+  if (gsg) {
+    d.ev = {}; d.items = gsg.items.map(([sj, inf, rest, von]) => { d.ev[inf] = zfVerb(inf); return { s: [sj, inf, rest], von, nach: (d.nach || "praeteritum") === von ? (von === "praesens" ? "praeteritum" : "praesens") : d.nach || "praeteritum" }; });
+    return;
+  }
   if (d.modus === "saetze") { const sp = ZF_SAETZE.filter(s => pool.some(v => v[0] === s[1])); d.items = mischen(sp.length ? sp : ZF_SAETZE).slice(0, d.n || 5).map(s => ({ s, von: d.von || "praesens", nach: d.nach || "praeteritum" })); return; }
   const spalten = ["inf", ...(d.formen || ["praesens", "praeteritum", "perfekt"])];
   d.items = mischen(pool).slice(0, d.n || 6).map(v => ({ v: v[0], sicht: spalten.map((_, i) => i === 0 || (d.gemischt && Math.random() < .3)) }));
@@ -247,13 +256,14 @@ baustein("zeitformen", {
   neu: () => ({ anw: ZF_ANW.tabelle, modus: "tabelle", verben: "alle", formen: ["praesens", "praeteritum", "perfekt"], personen: ["3s"], folge: "reihe", gemischt: false, von: "praesens", nach: "praeteritum", n: 6 }),
   anw: ZF_ANW.tabelle,
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tabelle", "Verbtabelle"], ["saetze", "Sätze umformen"]], gen: true },
+    { t: "wahl", k: "gsg", l: "Sätze", std: "", get o() { return [["", "Zufall"], ...AB.gsgOptionen("zf")]; }, gen: true, wenn: d => d.modus === "saetze" && !d.eigenAn && AB.gsgOptionen("zf").length > 0 },
     { t: "wahl", k: "verben", l: "Verben", o: [["alle", "Gemischt"], ["regel", "Regelmäßig"], ["unregel", "Unregelmäßig"]], gen: true },
     { t: "eigen", k: "formen", l: "Zeitformen", wenn: d => d.modus !== "saetze", html: d => `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="formen">${Object.entries(ZF).map(([v, n]) => `<button data-v="${v}" class="${(d.formen || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
     { t: "eigen", k: "personen", l: "Personen", wenn: d => d.modus !== "saetze", html: d => `<div class="ab-seg mehr raster" style="--sp:3" data-mehrliste="personen">${PERS.map((v, i) => `<button data-v="${v}" class="${(d.personen || ["3s"]).includes(v) ? "an" : ""}" title="${PERS_KOPF[i]}">${PRON_ZEIGE[i]}</button>`).join("")}</div>
       <div class="ab-seg" style="margin-top:6px">${[["Singular", ["1s", "2s", "3s"]], ["Plural", ["1p", "2p", "3p"]], ["Alle", PERS]].map(([n, l]) => `<button data-a="zfPers" data-l="${l.join(",")}">${n}</button>`).join("")}</div>` },
     { t: "wahl", k: "folge", l: "Reihenfolge der Personen", o: [["reihe", "Aufeinander aufbauend (ich, du, er …)"], ["verb", "Ein Verb durch alle Personen"], ["zufall", "Gemischt"]], gen: true, wenn: d => d.modus !== "saetze" && (d.personen || ["3s"]).length > 1 },
     { t: "an", k: "gemischt", l: "Auch andere Formen vorgeben", gen: true, wenn: d => d.modus !== "saetze" },
-    { t: "wahl", k: "von", l: "Von", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" }, { t: "wahl", k: "nach", l: "Nach", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" },
+    { t: "wahl", k: "von", l: "Von", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" && !(AB.gsgIst(d.gsg) && !d.eigenAn) }, { t: "wahl", k: "nach", l: "Nach", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" },
     { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "saetze" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 20, gen: true, wenn: d => d.folge !== "verb" || d.modus === "saetze" || (d.personen || ["3s"]).length < 2 },
     { t: "zahl", k: "n", l: "Anzahl Verben", min: 1, max: 10, gen: true, wenn: d => d.folge === "verb" && d.modus !== "saetze" && (d.personen || ["3s"]).length > 1 }, { t: "wuerfel" }],
