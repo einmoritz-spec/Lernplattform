@@ -153,5 +153,5 @@ AB.quelle({ id: "dre", standardAus: true, bild: "bilder/buecher/dre.webp", cover
 AB.quelle({ id: "pg", bild: "bilder/buecher/pg.webp", cover: "Praxis Grund­schule", fach: "material", farbe: "#6b4fa3", kurz: "Praxis Grundschule 4/2025", titel: "Praxis Grundschule 4/2025",
   autoren: "", verlag: "Westermann", jahr: "2025",
   text: "Zeitschriftenheft mit Kopiervorlagen zum Schulanfang: Schulstart, Zählprinzipien, Schrifterwerb, Sprechen ohne Sprache und Nachhaltigkeit.",
-  material: ["Praxis Grundschule 4/2025"], bildsaetze: ["sitzpositionen"] });
+  material: ["Praxis Grundschule 4/2025"], bildsaetze: ["sitzpositionen", "muell"] });
 })();

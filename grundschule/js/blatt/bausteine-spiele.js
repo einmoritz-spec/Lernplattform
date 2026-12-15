@@ -16,8 +16,35 @@ function zweitBilder() {
   for (const v of Object.values(AB.bildsaetze || {})) for (const it of v.items) if (nach.has(it.f) && it.f !== nach.get(it.f)) it.f2 = nach.get(it.f);
 }
 const SAETZE = () => { zweitBilder(); return Object.fromEntries(Object.entries(AB.bildsaetze || {}).filter(([k, v]) => v.items.length >= MIN_BILDER && !AB.bildsatzAus?.(k, v))); };
-const satzVon = d => SAETZE()[d.satz] || SAETZE().gartengeraete || Object.values(SAETZE())[0];
+const satzVon = d => d.paare === "muell" ? AB.bildsaetze?.muell : SAETZE()[d.satz] || SAETZE().gartengeraete || Object.values(SAETZE())[0];
 const quelle = (s, it, zwei) => s.ordner + (zwei ? it.f2 : it.f) + (s.endung ?? ".webp");
+/* ---------- Müll und Mülltonnen (Praxis Grundschule 4/2025, M1 Müllsortierspiel, Westermann) ----------
+   Zuordnung nach Verbraucherzentrale und Initiative „Mülltrennung wirkt“: Verpackungen aus Kunststoff, Metall und Verbund → Gelbe Tonne,
+   Papier und Pappe → Papiertonne, Essensreste → Biotonne, alles andere (Taschentuch, Porzellan, Stifte) → Restmüll.
+   Die kaputte Socke aus dem Material fehlt: Kleidung gehört in keine dieser Tonnen. */
+const MUELL_ORDNER = "bilder/sachunterricht/muell/";
+const TONNEN = { gelb: "Gelbe Tonne", papier: "Papiertonne", bio: "Biotonne", rest: "Restmüll" };
+if (AB.bildsatz) AB.bildsatz("muell", {
+  name: "Müll", kat: "Sachunterricht", thema: "sachunterricht/muell", ordner: MUELL_ORDNER, endung: ".webp", quelle: "Praxis Grundschule 4/2025, M1 (Westermann)",
+  items: [
+    ["apfelrest", "Apfelrest", "der", "bio"], ["bananenschale", "Bananenschale", "die", "bio"], ["moehrenschalen", "Möhrenschalen", "die", "bio"], ["keks", "Keks", "der", "bio"],
+    ["joghurtbecher", "Joghurtbecher", "der", "gelb"], ["bonbonpapier", "Bonbonpapier", "das", "gelb"], ["plastiktuete", "Plastiktüte", "die", "gelb"], ["milchkarton", "Milchtüte", "die", "gelb"],
+    ["saftkarton", "Saftpackung", "die", "gelb"], ["shampooflasche", "Shampooflasche", "die", "gelb"],
+    ["pappkarton", "Karton", "der", "papier"], ["zeitung", "Zeitung", "die", "papier"], ["papierknaeuel", "Papierknäuel", "das", "papier"], ["klopapierrolle", "Klopapierrolle", "die", "papier"],
+    ["taschentuch", "Taschentuch", "das", "rest"], ["tasse", "Tasse", "die", "rest"], ["filzstift", "Filzstift", "der", "rest"],
+  ].map(([f, w, a, t]) => ({ f, w, a, t })),
+});
+const istMuell = d => d.paare === "muell";
+const tonneBild = (d, t) => MUELL_ORDNER + "tonne-" + (t === "bio" ? "bio-" + (d.bio === "gruen" ? "gruen" : "braun") : t) + ".webp";
+/* Reihenfolge so, dass nie zwei Teile derselben Tonne aufeinanderfolgen – sonst stünde auf einem Stein die Tonne neben ihrem eigenen Müll */
+function muellReihe(l, ring) {
+  const t = f => itemVon({ paare: "muell" }, f)?.t;
+  for (let v = 0; v < 400; v++) {
+    const r = mischen(l), ok = r.every((f, i) => (i === 0 ? (ring && r.length > 1 ? t(r[r.length - 1]) !== t(f) : true) : t(r[i - 1]) !== t(f)));
+    if (ok) return r;
+  }
+  return mischen(l);
+}
 const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
 
 /* ---------- Rechenaufgaben ---------- */
@@ -48,6 +75,7 @@ const maxPaare = art => MAX_PAARE[art] || 24;
 
 /* ---------- gemeinsame Felder ---------- */
 const PAARE = [["aufgabe", "Aufgabe – Ergebnis"], ["bildwort", "Bild – Wort"], ["bildbild", "Bild – Bild"], ["eigen", "Selbst eingeben"]];
+const satzKey = d => istMuell(d) ? "muell" : d.satz;
 const istBild = d => d.typ === "memory" || ["bildwort", "bildbild", "bildbildwort", "beidewort", "bildzwei", "zweiwort"].includes(d.paare);
 /* Memory: jede Karte des Paars einzeln einstellbar – Bild, zweites Bild (z. B. Blatt statt Baum) oder Wort, Bild auf Wunsch mit Wort */
 const SEITE_ALT = { bildwort: ["bild", "wort", 0, 0], bildbild: ["bild", "bild", 0, 0], bildbildwort: ["bild", "bild", 0, 1], beidewort: ["bild", "bild", 1, 1], bildzwei: ["bild", "bild2", 0, 0], zweiwort: ["bild", "bild2", 1, 1] };
@@ -63,26 +91,35 @@ const MEMORY_PAARE = [["bildwort", "Bild – Wort"], ["bildbild", "Bild – glei
 const hatZwei = d => satzVon(d).items.some(it => it.f2);
 const satzFeld = { t: "katwahl", k: "satz", l: "Bilder", get o() { const g = {}; for (const [k, v] of Object.entries(SAETZE())) (g[v.kat || "Weitere"] ||= []).push([k, v.name]); return Object.entries(g); }, gen: true, wenn: istBild };
 /* im Satz stehen immer alle Bilder; einzelne lassen sich ausblenden (mindestens eines bleibt) */
-const bilderFeld = { t: "eigen", k: "bilder", l: "Bilder", wenn: istBild, html: d => { const s = satzVon(d), an = new Set(bilderVon(d));
+const bilderFeld = { t: "eigen", k: "bilder", l: "Bilder", wenn: d => istBild(d) || istMuell(d), html: d => { const s = satzVon(d), an = new Set(bilderVon(d));
   return `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="bilder">${s.items.filter(it => !zweiArt(d) || it.f2).map(it => `<button data-v="${it.f}" class="${an.has(it.f) ? "an" : ""}">${it.w}</button>`).join("")}</div>`; } };
-const bilderVon = d => { const s = satzVon(d), alle = s.items.filter(it => !zweiArt(d) || it.f2).map(it => it.f); if (d._satz !== d.satz || !Array.isArray(d.bilder)) return alle; const l = d.bilder.filter(f => alle.includes(f)); return l.length ? l : alle; };
+const bilderVon = d => { const s = satzVon(d), alle = s.items.filter(it => !zweiArt(d) || it.f2).map(it => it.f); if (d._satz !== satzKey(d) || !Array.isArray(d.bilder)) return alle; const l = d.bilder.filter(f => alle.includes(f)); return l.length ? l : alle; };
 const eigenePaare = d => String(d.text || "").split("\n").map(z => z.trim()).filter(Boolean).map(z => { const i = z.indexOf("="); return i < 0 ? { a: z, e: "" } : { a: z.slice(0, i).trim(), e: z.slice(i + 1).trim() }; });
 const felder = (o = {}) => [
   ...(o.paare ? [{ t: "wahl", k: "paare", l: "Paare", o: o.paare, gen: true, wenn: d => !hatZwei(d) },
     { t: "wahl", k: "paare", l: "Paare", o: [...o.paare, ["bildzwei", "Zwei Bilder (z. B. Baum – Blatt)"], ["zweiwort", "Zwei Bilder, beide mit Wort"]], gen: true, wenn: hatZwei }]
-    : [{ t: "wahl", k: "paare", l: o.paareL || "Paare", o: PAARE, gen: true }]),
+    : [{ t: "wahl", k: "paare", l: o.paareL || "Paare", o: [...PAARE, ...(o.mehrPaare || [])], gen: true }]),
   { t: "wahl", k: "rechnen", l: "Aufgaben", o: RECHNEN, gen: true, wenn: d => d.paare === "aufgabe" },
   /* Schieberegler endet dort, wo die gewählte Rechenart keine weiteren eindeutigen Paare mehr hergibt */
   ...[...new Set([...Object.values(MAX_PAARE), 24])].map(max => ({ t: "zahl", k: "n", l: o.nL || "Anzahl Paare", min: 3, max, gen: true, wenn: d => d.paare === "aufgabe" && maxPaare(d.rechnen || "plus20") === max })),
+  { t: "zahl", k: "n", l: o.nL || "Anzahl Paare", min: 3, max: 17, gen: true, wenn: istMuell },
+  { t: "wahl", k: "bio", l: "Biotonne", o: [["braun", "Braun"], ["gruen", "Grün"]], std: "braun", wenn: istMuell },
+  { t: "an", k: "tonneWort", l: "Tonnen beschriften", standard: true, wenn: istMuell },
+  { t: "an", k: "muellWort", l: "Wort unter dem Müll", standard: true, wenn: istMuell },
   { t: "lang", k: "text", l: o.textL || "Paare (Aufgabe = Antwort)", zeilen: 8, gen: true, wenn: d => d.paare === "eigen" },
   satzFeld, bilderFeld,
   ...(o.extra || []),
-  { t: "an", k: "artikel", l: "Mit Artikel (der, die, das)", wenn: d => ["bildwort", "bildbildwort", "beidewort", "zweiwort"].includes(d.paare) },
+  { t: "an", k: "artikel", l: "Mit Artikel (der, die, das)", wenn: d => ["bildwort", "bildbildwort", "beidewort", "zweiwort"].includes(d.paare) || istMuell(d) && d.muellWort !== false },
   { t: "wuerfel", l: "Neu mischen" },
 ];
 function erzeuge(d) {
   if (d.paare === "aufgabe") d.p = rechenPaare(d.rechnen || "plus20", Math.min(+d.n || 8, maxPaare(d.rechnen)));
   else if (d.paare === "eigen") d.p = eigenePaare(d);
+  else if (istMuell(d)) {
+    const l = bilderVon(d); d.bilder = l; d._satz = "muell";
+    if (!d._muellGr) { d._muellGr = 1; if ((+d.gr || 22) < 30) d.gr = 30; }
+    d.n = Math.max(3, Math.min(+d.n || 10, l.length)); d.p = muellReihe(mischen(l).slice(0, d.n), d.form !== "start").map(f => ({ f }));
+  }
   else { if (d.typ !== "memory" && zweiArt(d) && !satzVon(d).items.some(it => it.f2)) d.paare = "bildwort"; const l = bilderVon(d); d.bilder = l; d._satz = d.satz; d.p = mischen(l).map(f => ({ f })); }
   if (d.paare === "aufgabe") d.n = d.p.length;
   d.mix = Array.from({ length: 2 * d.p.length + 2 }, () => Math.random());
@@ -122,10 +159,10 @@ function inhalt(d, c, x, y, w, h, teil) {
     /* Bild mit Wort darunter */
     const th = Math.min(h * .24, Math.max(4, (teil.sz || c.size) * PT * 1.5)), gw = w * .9, gh = h - th - 1.5, s = satzVon(d);
     const sz = Math.min(passt(teil.t, w, th / .42, c), teil.sz || 99);
-    return S.bild(quelle(s, teil.bild, teil.zwei), x + (w - gw) / 2, y + 1, gw, gh) + txt(x + w / 2, y + h - th * .35, teil.t, { fam: c.fam, size: sz, anchor: "mitte" });
+    return S.bild(teil.src || quelle(s, teil.bild, teil.zwei), x + (w - gw) / 2, y + 1, gw, gh) + txt(x + w / 2, y + h - th * .35, teil.t, { fam: c.fam, size: sz, anchor: "mitte" });
   }
   /* Bild füllt die ganze Kartenhälfte (Seitenverhältnis bleibt) – breite Tiere werden sonst zu schmalen Streifen */
-  if (teil.bild) { const bw = w * .9, bh = h * .84, s = satzVon(d); return S.bild(quelle(s, teil.bild, teil.zwei), x + (w - bw) / 2, y + (h - bh) / 2, bw, bh); }
+  if (teil.bild) { const bw = w * .9, bh = h * .84, s = satzVon(d); return S.bild(teil.src || quelle(s, teil.bild, teil.zwei), x + (w - bw) / 2, y + (h - bh) / 2, bw, bh); }
   const t = teil.t;
   if (teil.z) { const sz = Math.min(teil.sz || c.size, teil.zs || 99), zh = sz * PT * 1.15, y0 = y + h / 2 - zh / 2 + sz * PT * .35;
     return teil.z.map((z, i) => txt(x + w / 2, y0 + i * zh, z, { fam: c.fam, size: sz, anchor: "mitte" })).join(""); }
@@ -136,6 +173,7 @@ function inhalt(d, c, x, y, w, h, teil) {
 function seiten(d, p) {
   if (d.paare === "aufgabe" || d.paare === "eigen") return [{ t: p.a }, { t: p.e }];
   const it = itemVon(d, p.f); if (!it) return [{ t: "?" }, { t: "?" }];
+  if (istMuell(d)) return [{ bild: it, ...(d.muellWort !== false ? { t: wortVon(d, it) } : {}) }, { bild: it, src: tonneBild(d, it.t), ...(d.tonneWort !== false ? { t: TONNEN[it.t] } : {}) }];
   if (d.typ === "memory") return memSeiten(d).map(([art, w]) => art === "wort" ? { t: wortVon(d, it) } : { bild: it, zwei: art === "bild2" && !!it.f2, ...(w ? { t: wortVon(d, it) } : {}) });
   if (d.paare === "bildbild") return [{ bild: it }, { bild: it }];
   if (d.paare === "bildbildwort") return [{ bild: it }, { bild: it, t: wortVon(d, it) }];
@@ -200,7 +238,7 @@ baustein("domino", {
   neu: () => ({ anw: "Schneide die Dominokarten aus. Lege sie so aneinander, dass immer zwei Seiten zusammenpassen.", sym: ["schneiden"], paare: "aufgabe", rechnen: "plus20", satz: "gartengeraete", n: 10, form: "ring", gr: 22, gemischt: true,
     text: "3 + 4 = 7\n8 + 5 = 13\n9 − 6 = 3\n2 · 6 = 12\n15 − 7 = 8\n4 · 5 = 20" }),
   anw: "Schneide die Dominokarten aus. Lege sie so aneinander, dass immer zwei Seiten zusammenpassen.",
-  f: felder({ paareL: "Steine", nL: "Anzahl Steine", textL: "Steine (Aufgabe = Antwort) – die Antwort beginnt den nächsten Stein", extra: [{ t: "wahl", k: "form", l: "Form", o: [["ring", "Ring"], ["start", "Mit Start und Ziel"]], std: "ring" }, { t: "an", k: "gemischt", l: "Steine gemischt anordnen", standard: true }, { t: "zahl", k: "gr", l: "Kartenhöhe (mm)", min: 16, max: 40, step: 2 }] }),
+  f: felder({ paareL: "Steine", nL: "Anzahl Steine", mehrPaare: [["muell", "Müll – Mülltonne"]], textL: "Steine (Aufgabe = Antwort) – die Antwort beginnt den nächsten Stein", extra: [{ t: "wahl", k: "form", l: "Form", o: [["ring", "Ring"], ["start", "Mit Start und Ziel"]], std: "ring" }, { t: "an", k: "gemischt", l: "Steine gemischt anordnen", standard: true }, { t: "zahl", k: "gr", l: "Kartenhöhe (mm)", min: 16, max: 40, step: 2 }] }),
   gen: erzeuge,
   render(d, c) {
     if (!d.p) erzeuge(d);
@@ -210,12 +248,15 @@ baustein("domino", {
     for (let i = 0; i < n; i++) karten.push({ i, l: i ? S2[i - 1][1] : ring ? S2[n - 1][1] : { leer: "Start" }, r: S2[i][0] });
     if (!ring) karten.push({ i: n, l: S2[n - 1][1], r: { leer: "Ziel" } });
     const reihe = d.gemischt === false ? karten : nachMix(karten, d.mix);
-    const kh = Math.max(16, +d.gr || 22), wrap = istBild(d);
+    const kh = Math.max(16, +d.gr || 22), wrap = istBild(d) || istMuell(d);
     reihe.forEach(ka => { ka.l = ka.l && { ...ka.l, wrap }; ka.r = ka.r && { ...ka.r, wrap }; });
     const texte = reihe.flatMap(ka => [ka.l, ka.r]).filter(t => t?.t);
     const breiteVon = t => { const voll = txtBreite(t.t, { fam: c.fam, size: c.size }), u = wrap && !t.bild && umbruch(t.t, c); return u ? Math.min(voll, u.m * c.size) : voll; };
-    const noetig = Math.max(0, ...texte.map(breiteVon)) + 6, kw0 = Math.min(wrap && !texte.some(t => t.bild) ? c.w / 2 : c.w, Math.max(kh * 2, noetig * 2)), sp = Math.max(1, Math.floor(c.w / kw0)), kw = Math.min(kw0 * 1.25, c.w / sp), x0 = (c.w - sp * kw) / 2;
+    const noetig = Math.max(0, ...texte.map(breiteVon)) + 6, kw0 = istMuell(d) ? Math.min(c.w, kh * 2) : Math.min(wrap && !texte.some(t => t.bild) ? c.w / 2 : c.w, Math.max(kh * 2, noetig * 2)), sp = Math.max(1, Math.floor(c.w / kw0)), kw = Math.min(kw0 * 1.25, c.w / sp), x0 = (c.w - sp * kw) / 2;
     einheitlich(reihe.flatMap(ka => [ka.l, ka.r]), kw / 2 - 2, kh - 2, c);
+    /* Müll-Domino: Beschriftungen gleich groß; nur sehr lange Wörter (mit Artikel) werden kleiner */
+    if (istMuell(d)) { const ts = reihe.flatMap(ka => [ka.l, ka.r]).filter(t => t?.t), fit = t => (kw / 2 - 5) / Math.max(1, txtBreite(t.t, { fam: c.fam, size: 1 })),
+        g = Math.max(Math.min(c.size, ...ts.map(fit)), c.size * .8); ts.forEach(t => { t.sz = Math.min(g, fit(t)); delete t.z; }); }
     let svg = "";
     reihe.forEach((ka, m) => {
       const x = x0 + (m % sp) * kw, y = Math.floor(m / sp) * kh;
@@ -227,4 +268,8 @@ baustein("domino", {
     return { h: R.zeilen * kh, svg: svg + R.svg, kante: true, br: Array.from({ length: R.zeilen }, (_, z) => (z + 1) * kh) };
   },
 });
+/* Themenseite Müll: Domino direkt in der Bausteinliste */
+AB.themenBausteine ||= [];
+AB.themenBausteine.push({ fach: "sachunterricht", fachName: "Sachunterricht", thema: "muell", themaName: "Müll trennen, vermeiden und recyceln",
+  eintraege: [{ name: "Müll-Domino: Welche Tonne?", typ: "domino", ic: "M2 8h20v8H2zM12 8v8M5 10h4l-.5 5h-3zM15 11h4", d: { paare: "muell", n: 10, gr: 30 } }] });
 })();
