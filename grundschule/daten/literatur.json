@@ -1130,13 +1130,22 @@
     "titel": "Förderung der sprachlichen und kommunikativen Entwicklung von Kindern im Anfangsunterricht der Grundschule",
     "autoren": "Glück, C. W.; Spreer, M. (unter Mitarbeit von Petzold, H.; Groba, A.; Cramer, N.; Hilz, C.; Wirths, H.; Kluge, K.; Kurzawe, U.)",
     "verlag": "Sächsisches Staatsministerium für Kultus, Dresden",
-    "jahr": "2022",
+    "jahr": "2023",
     "isbn": "",
     "fach": "deutsch",
     "seiten": 112,
     "versatz": 2,
     "drive": "",
-    "pdf": "https://publikationen.sachsen.de/bdb/artikel/41053/documents/65661"
+    "pdf": "https://publikationen.sachsen.de/bdb/artikel/41053/documents/65661",
+    "apa": {
+      "autoren": [
+        "Glück, C. W.",
+        "Spreer, M."
+      ],
+      "verlag": "Sächsisches Staatsministerium für Kultus",
+      "auflage": "2. Aufl.",
+      "url": "https://publikationen.sachsen.de/bdb/artikel/41053/documents/65661"
+    }
   },
   {
     "id": "swk",
@@ -1150,6 +1159,11 @@
     "seiten": 48,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://publikationen.sachsen.de/bdb/artikel/17871/documents/35334"
+    "pdf": "https://publikationen.sachsen.de/bdb/artikel/17871/documents/35334",
+    "apa": {
+      "org": "Sächsisches Bildungsinstitut",
+      "url": "https://publikationen.sachsen.de/bdb/artikel/17871/documents/35334",
+      "auflage": "3., unveränd. Aufl."
+    }
   }
 ]
