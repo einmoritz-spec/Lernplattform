@@ -11,7 +11,7 @@ const seiteVon = t => +(String(t).match(/^S\.\s*(\d+)/) || [])[1] || 0;
 /* „Sportwagen (Kapitänsaufgabe)“ → Name + Marke */
 const marke = n => { const m = String(n).match(/^(.*?)\s*\(([^)]+)\)$/); return m ? [m[1], m[2]] : [n, ""]; };
 const matItem = (e, i) => { const s = e.seiten[i], einzeln = e.seiten.length === 1;
-  return { id: s.id, name: einzeln ? e.name : e.name === s.label ? s.label : e.name + ": " + s.label, sub: s.sub || "", typ: "material", d: { blatt: e.key, seite: i, seiteVon: e.key }, r: s.r,
+  return { id: s.id, q: AB.quelleVonMaterial?.(e), name: einzeln ? e.name : e.name === s.label ? s.label : e.name + ": " + s.label, sub: s.sub || "", typ: "material", d: { blatt: e.key, seite: i, seiteVon: e.key }, r: s.r,
     such: (e.name + " " + s.label + " " + (s.sub || "")).toLowerCase() }; };
 
 /* ---------- Textaufgaben (Duden, Kl. 4): Kapitel → Bereich in Mathe ---------- */
@@ -41,14 +41,14 @@ function taSammlung(def) {
   const ansichten = [{ name: "Einzeln", gruppen: einzeln.filter(g => g.items.length) }, { name: "Ganze Seiten", gruppen: ganz.filter(g => g.items.length) }].filter(a => a.gruppen.length);
   if (!ansichten.length) return null;
   const n = einzeln.reduce((a, g) => a + g.items.filter(x => x.typ === "textaufgabe").length, 0) || ansichten[0].gruppen.reduce((a, g) => a + g.items.length, 0);
-  return { id: def.id, name: "Textaufgaben", fach: "mathe", bereich: def.bereich, kl: "4", quelle: "Duden", n, themen: def.kap.map(k => KURZ[k] || k).join(", "), ansichten };
+  return { id: def.id, q: "dta", name: "Textaufgaben", fach: "mathe", bereich: def.bereich, kl: "4", quelle: "Duden", n, themen: def.kap.map(k => KURZ[k] || k).join(", "), ansichten };
 }
 
 /* ---------- Kopiervorlagen: Materialblätter mit thema, je Fach und Bereich gesammelt ---------- */
 function kvGruppen() {
   const g = new Map(); // "fach/bereich" → Einträge
   if (AB.bausteinAus?.("material")) return g;
-  for (const e of AB.materialEintraege?.() || []) { const o = e.ort; if (!o || o.ta || !o.thema) continue; const k = o.fach + "/" + o.bereich; if (!g.has(k)) g.set(k, []); g.get(k).push(e); }
+  for (const e of AB.materialEintraege?.() || []) { const o = e.ort; if (!o || o.ta || !o.thema || AB.materialAus?.(e)) continue; const k = o.fach + "/" + o.bereich; if (!g.has(k)) g.set(k, []); g.get(k).push(e); }
   return g;
 }
 function kvSammlung(id) {
@@ -63,15 +63,15 @@ function kvSammlung(id) {
 const KL_REIHE = ["1/2", "1", "2", "3", "4"];
 const klSort = l => [...new Set(l.filter(Boolean))].sort((a, b) => KL_REIHE.indexOf(a) - KL_REIHE.indexOf(b));
 const abBlaetter = (fach, bereich) => (fach === "bewertung" ? (bereich === "Tests" ? AB.BWGS_TESTS || [] : []) : fach === "material" ? (AB.BWGS_KLASSE || []).filter(x => x.bereich === bereich) : fach !== "deutsch" ? [] : (AB.BWGS || []).filter(x => x.bereich === bereich))
-  .map(x => ({ ...x, aufgaben: x.aufgaben.filter(a => !AB.bausteinAus?.(a.typ)) })).filter(x => x.aufgaben.length);
+  .filter(x => !AB.quelleAus?.(x.q || "bwgs")).map(x => ({ ...x, aufgaben: x.aufgaben.filter(a => !AB.bausteinAus?.(a.typ)) })).filter(x => x.aufgaben.length);
 function abSammlung(id) {
   const [fach, bereich] = id.slice(3).split("/"), bl = abBlaetter(fach, bereich); if (!bl.length) return null;
   const grNamen = [...new Set(bl.map(x => x.gruppe))];
   const suchA = a => (a.name + " " + (a.d.anw || "") + " " + JSON.stringify(a.d).replace(/[{}"\[\]:,]+/g, " ")).toLowerCase();
-  const blatt = x => ({ id: "b" + x.nr, name: x.titel, sub: x.aufgaben.length === 1 ? "1 Aufgabe" : x.aufgaben.length + " Aufgaben", kl: x.klasse, tag: x.test ? "Test" : "",
+  const blatt = x => ({ id: "b" + x.nr, q: x.q || "bwgs", name: x.titel, sub: x.aufgaben.length === 1 ? "1 Aufgabe" : x.aufgaben.length + " Aufgaben", kl: x.klasse, tag: x.test ? "Test" : "",
     typ: x.aufgaben[0].typ, d: x.aufgaben[0].d, bs: x.aufgaben.map(a => ({ typ: a.typ, d: a.d })), titel: x.titel,
     such: (x.titel + " " + x.gruppe + " " + x.aufgaben.map(suchA).join(" ")).toLowerCase() });
-  const einzeln = x => x.aufgaben.map((a, i) => ({ id: "a" + x.nr + "." + i, name: a.name, sub: x.titel, kl: x.klasse, tag: x.test ? "Test" : "", typ: a.typ, d: a.d, such: (suchA(a) + " " + x.titel).toLowerCase() }));
+  const einzeln = x => x.aufgaben.map((a, i) => ({ id: "a" + x.nr + "." + i, q: x.q || "bwgs", name: a.name, sub: x.titel, kl: x.klasse, tag: x.test ? "Test" : "", typ: a.typ, d: a.d, such: (suchA(a) + " " + x.titel).toLowerCase() }));
   const gruppen = f => grNamen.map(g => ({ name: g, items: bl.filter(x => x.gruppe === g).flatMap(f) }));
   const kls = klSort(bl.map(x => x.klasse));
   return { id, name: fach === "bewertung" ? "Tests" : fach === "material" ? "Lernen planen" : "Arbeitsblätter", fach, bereich, kl: kls.length > 1 ? kls[0] + "–" + kls[kls.length - 1] : kls[0] || "", quelle: "Duden", n: bl.length,
@@ -83,7 +83,7 @@ const cache = new Map();
 AB.sammlungLeeren = () => cache.clear();
 AB.sammlung = id => {
   if (cache.has(id)) return cache.get(id);
-  const c = id.startsWith("ta:") ? (TA.find(x => x.id === id) ? taSammlung(TA.find(x => x.id === id)) : null) : id.startsWith("kv:") ? kvSammlung(id) : id.startsWith("ab:") ? abSammlung(id) : null;
+  const c = id.startsWith("ta:") ? (TA.find(x => x.id === id) && !AB.quelleAus?.("dta") ? taSammlung(TA.find(x => x.id === id)) : null) : id.startsWith("kv:") ? kvSammlung(id) : id.startsWith("ab:") ? abSammlung(id) : null;
   if (c) c.such = (c.name + " " + c.themen + " " + c.ansichten.flatMap(a => a.gruppen.flatMap(g => g.items.map(x => x.name + " " + (x.sub || "") + " " + (x.tag || "")))).join(" ")).toLowerCase();
   cache.set(id, c); return c;
 };
@@ -102,9 +102,9 @@ AB.bibExtra = fach => {
   if (fach === "mathe") for (const t of TA) if (AB.sammlung(t.id)) zu(t.bereich).zeilen.push({ art: "sammlung", id: t.id });
   for (const [k, es] of kvGruppen()) { if (!k.startsWith(fach + "/")) continue;
     if (es.length >= 2) zu(es[0].ort.bereich).zeilen.push({ art: "sammlung", id: "kv:" + k }); else zu(es[0].ort.bereich).zeilen.push({ art: "blatt", e: es[0] }); }
-  if (!AB.bausteinAus?.("material")) for (const e of AB.materialEintraege?.() || []) { const o = e.ort; if (!o || o.ta || o.thema || o.fach !== fach) continue; zu(o.bereich, o.neu ? o : {}).zeilen.push({ art: "blatt", e }); }
+  if (!AB.bausteinAus?.("material")) for (const e of AB.materialEintraege?.() || []) { const o = e.ort; if (!o || o.ta || o.thema || o.fach !== fach || AB.materialAus?.(e)) continue; zu(o.bereich, o.neu ? o : {}).zeilen.push({ art: "blatt", e }); }
   /* Klasse → Schulstart: die Symbole der ruhigen Sitzpositionen auch einzeln als Karten (Bild und Wort) */
-  if (fach === "material" && AB.bildsaetze?.sitzpositionen && !AB.bausteinAus?.("bildwort"))
+  if (fach === "material" && AB.bildsaetze?.sitzpositionen && !AB.bausteinAus?.("bildwort") && !AB.bildsatzAus?.("sitzpositionen"))
     zu("Schulstart").zeilen.push({ art: "rec", rec: { typ: "bildwort", name: "Symbolkarten einzeln", kl: "1", ic: "M3 4h8v8H3zM13 4h8v8h-8zM3 14h8v6H3zM13 14h8v6h-8z",
       vor: JSON.stringify({ satz: "sitzpositionen", modus: "karten", kart: "mitwort", n: 6, items: ["brezel", "kugelfisch", "sattel", "liegestuhl", "schluessel", "eiswuerfel"], fest: true, spalten: "2", gr: 70 }),
       such: "symbolkarten symbole ruhige sitzpositionen brezel kugelfisch sattel liegestuhl schlüssel eiswürfel ruhe signal schulstart karten einzeln" } });

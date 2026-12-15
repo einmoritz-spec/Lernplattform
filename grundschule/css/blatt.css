@@ -1520,3 +1520,56 @@ body.ab-dunkel .ab-satz-bild.vs svg{filter:invert(1) hue-rotate(180deg) contrast
 .ab-rahmen.tn.tippt .ab-editor.handy .ab-eig{transform:translateY(105%)}
 .ab-editor.tn.handy .ab-eig-fuss{padding-bottom:calc(11px + env(safe-area-inset-bottom))}
 body.ab-dunkel .ab-daumen,body.ab-dunkel .ab-rahmen.tn.handy.band-auf .ab-leiste{background:var(--karte);border-color:var(--linie)}
+
+/* ---------- Baustein-Verzeichnis: Bücher (js/blatt/quellen.js, buecherIn/buchDetail in editor.js) ---------- */
+.ab-bb-titel{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 18px}
+.ab-bb-titel h2{margin:0!important}
+.ab-bb-ans{margin-left:auto}
+.ab-buch-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+.ab-buch{display:flex;align-items:center;gap:14px;padding:10px 10px 10px 10px;background:#fff;border-radius:14px;cursor:pointer;box-shadow:0 1px 3px rgba(20,30,40,.08),0 0 0 1px rgba(20,30,40,.06);transition:box-shadow .15s,opacity .15s}
+.ab-buch:hover{box-shadow:0 6px 18px rgba(20,30,40,.1),0 0 0 1px rgba(20,30,40,.06)}
+.ab-buch-cover{flex:none;position:relative;width:62px;height:84px;border-radius:3px 7px 7px 3px;background:var(--bf);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:8px 6px 6px 11px;overflow:hidden;box-shadow:inset 4px 0 0 rgba(0,0,0,.18),0 2px 6px rgba(20,30,40,.18)}
+.ab-buch-cover::after{content:"";position:absolute;inset:0 auto 0 4px;width:1px;background:rgba(255,255,255,.3)}
+.ab-buch-cover b{font-size:10.5px;line-height:1.15;font-weight:800;hyphens:manual;-webkit-hyphens:manual;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.ab-buch-cover small{font-size:7.5px;font-weight:700;opacity:.8;line-height:1.1}
+.ab-buch-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ab-buch-text b{font-size:14.5px;font-weight:700;line-height:1.25}
+.ab-buch-text small{font-size:12px;color:var(--grau);line-height:1.3}
+.ab-buch-text em{font-style:normal;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--hell)}
+.ab-buch-text span{font-size:12px;font-weight:700;color:var(--akzent);margin-top:3px}
+.ab-buch.aus{opacity:.6;background:#f7f8fa}
+.ab-buch.aus .ab-buch-cover{filter:grayscale(.8)}
+.ab-buch.aus .ab-buch-text b{text-decoration:line-through;text-decoration-color:rgba(0,0,0,.25)}
+.ab-buch .ab-bbk-auge{align-self:flex-start}
+.ab-bbk.buchaus{opacity:.55}
+.ab-buchv .ab-bbv-karte{width:min(720px,100%);max-height:calc(100vh - 48px);display:flex;flex-direction:column}
+.ab-buch-detail .ab-bbv-kopf{align-items:flex-start;gap:14px}
+.ab-buch-detail .ab-buch-cover{width:78px;height:106px}
+.ab-buch-detail .ab-buch-cover b{font-size:11px}
+.ab-buch-detail .ab-buch-text b{font-size:17px}
+.ab-buch-detail.aus .ab-buch-cover{filter:grayscale(.8);opacity:.7}
+.ab-buch-s{color:var(--grau);text-decoration:none;font-weight:700}
+.ab-buch-s:hover{color:var(--akzent)}
+.ab-buch-inhalt{overflow:auto;padding:12px 16px 16px}
+.ab-buch-kurz{margin:4px 0 14px;font-size:14px;line-height:1.5;color:var(--tinte)}
+.ab-buch-inhalt h3{margin:0 0 6px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--grau)}
+.ab-buch-kap{display:flex;align-items:center;gap:12px;padding:8px 8px;border-radius:9px;border-bottom:1px solid var(--linie)}
+.ab-buch-kap:last-child{border-bottom:0}
+.ab-buch-kap>div{flex:1;min-width:0;display:flex;flex-direction:column}
+.ab-buch-kap b{font-size:14px;font-weight:700}
+.ab-buch-kap small{font-size:12px;color:var(--grau)}
+.ab-buch-kap>span{flex:none;font-size:12.5px;font-weight:700;color:var(--grau)}
+.ab-buch-kap.klick{cursor:pointer}
+.ab-buch-kap.klick:hover{background:var(--flaeche)}
+.ab-buch-kap.klick:hover b{color:var(--akzent)}
+.ab-buch-kap.weg b{color:var(--hell);font-weight:600}
+.ab-buch-kap.aus{opacity:.55}
+.ab-buch-kap.aus b{text-decoration:line-through;text-decoration-color:rgba(0,0,0,.25)}
+.ab-rahmen.handy .ab-buch-raster{grid-template-columns:1fr}
+.ab-rahmen.handy .ab-bb-titel{margin-bottom:10px}
+.ab-rahmen.handy .ab-bb-ans{margin-left:0;width:100%}
+.ab-rahmen.handy .ab-bb-ans button{flex:1}
+@media (max-width:600px){.ab-buchv{padding:10px}.ab-buch-detail .ab-buch-cover{width:58px;height:80px}}
+.ab-kmenue.ab-buchm{z-index:230}
+.ab-buchm .ab-km-liste button small{color:var(--grau)}
+.ab-rahmen.handy .ab-alle-leiste [data-bbbf]{grid-column:1/-1;display:flex}.ab-rahmen.handy .ab-alle-leiste [data-bbbf] button{flex:1}

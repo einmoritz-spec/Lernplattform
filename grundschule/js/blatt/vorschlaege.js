@@ -146,7 +146,8 @@ const kurzHinweis = h => { h = ohneHtml(h).replace(/\s+/g, " ").trim(); const s 
 function vorschlaege(t) {
   const key = t.fach + "/" + t.id, out = [];
   const name = typ => B[typ]?.name || typ;
-  const add = (typ, d = {}, unter = "") => { if (B[typ]) out.push({ typ, d, unter }); };
+  const buchAus = (typ, d) => AB.typBuchAus?.(typ) || d?.satz && AB.bildsatzAus?.(d.satz, AB.bildsaetze?.[d.satz]) || /^(textaufgabe|wissen|fit)$/.test(typ) && (d.aufgabe || d.karte || d.test) && d.aufgabe !== "eigen" && AB.quelleAus?.("dta");
+  const add = (typ, d = {}, unter = "") => { if (B[typ] && !buchAus(typ, d)) out.push({ typ, d, unter }); };
   const ws = (t.wortschatz || []).map(w => ({ w: ohneHtml(w.wort).replace(/\s*\(.*?\)\s*/g, " ").replace(/^(der|die|das)\s+/i, "").trim(), h: kurzHinweis(w.erkl) })).filter(p => p.w && p.h);
   const fach = ws.filter(p => einWort(p.w) && AB.wNorm(p.w) !== AB.wNorm(p.h));
   let themen = (WORTTHEMEN[key] || []).filter(id => AB.WORT.themen[id]);
@@ -165,7 +166,7 @@ function vorschlaege(t) {
   // 2. Fachspezifische Bausteine
   for (const [typ, d, unter] of SPEZIAL[key] || []) add(typ, d, unter || "");
   // 2b. Fertige Duden-Arbeitsblätter zum Thema (mehrere Bausteine je Karte; höchstens 6, damit es nicht überladen wird)
-  if (t.fach === "deutsch") for (const x of (AB.BWGS || []).filter(x => x.thema === t.id && !x.test && typeof x.nr === "number").slice(0, 6))
+  if (t.fach === "deutsch") for (const x of (AB.BWGS || []).filter(x => x.thema === t.id && !x.test && typeof x.nr === "number" && !AB.quelleAus?.(x.q || "bwgs")).slice(0, 6))
     out.push({ typ: x.aufgaben[0].typ, d: x.aufgaben[0].d, unter: "Duden-Arbeitsblatt · Kl. " + x.klasse, titel: x.titel, bs: x.aufgaben, bwgs: x.nr });
   // 3. Fachwörter erklären
   const verb = ws.filter(p => p.w.length <= 22 && p.h.length <= 34).slice(0, 6);

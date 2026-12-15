@@ -993,6 +993,13 @@ const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric",
 
 /* ---------- Baustein-Verzeichnis: ausblenden (nur dort wieder einblenden) und endgültig löschen (nur dort) ---------- */
 let bbZ = lsGet("abBausteine", { aus: [], weg: [] });
+bbZ.buecher ||= [];
+AB.buecherAus = () => bbZ.buecher;
+/* ganzes Buch (oder Heft einer Reihe, „bmleh:Waldfibel“) aus- bzw. einblenden */
+function buchSetze(id, an) {
+  bbZ.buecher = bbZ.buecher.filter(x => x !== id); if (!an) bbZ.buecher.push(id);
+  bbSpeichern(); AB.sammlungLeeren?.(); bsVorschauCache?.clear?.();
+}
 const bbSpeichern = () => lsSet("abBausteine", bbZ);
 const bbAus = t => bbZ.aus.includes(t) || bbZ.weg.includes(t);
 const bbWeg = t => bbZ.weg.includes(t);
@@ -1018,14 +1025,17 @@ function bibMenue(ev, el) {
     if (a === "fav") { favUmschalten(rec); meldung(istFav(rec) ? `„${rec.name}“ bei den Favoriten` : `„${rec.name}“ aus den Favoriten entfernt`); return; }
     if (a === "aus") { bbSetze(typ, "aus"); baueBib(); meldung(`„${B[typ]?.name || typ}“ ausgeblendet – im Baustein-Verzeichnis wieder einblendbar`); } else dateiZeigen("bausteine"); };
 }
+let bbAns = "bausteine";
+const ansSeg = () => `<div class="ab-seg ab-bb-ans" data-bbans>${[["bausteine", "Bausteine"], ["buecher", "Bücher"]].map(([v, t]) => `<button data-v="${v}" class="${bbAns === v ? "an" : ""}">${t}</button>`).join("")}</div>`;
 function bausteineIn(h) {
+  if (bbAns === "buecher") return buecherIn(h);
   const alle = Object.values(B).filter(d => !d.versteckt && d.name), q = (bbQ || "").toLowerCase();
   const stat = d => bbWeg(d.typ) ? "weg" : bbAus(d.typ) ? "aus" : "an", n = { an: 0, aus: 0, weg: 0 }; alle.forEach(d => n[stat(d)]++);
   const treffer = d => (bbF === "alle" ? stat(d) !== "weg" : stat(d) === bbF) && (!q || (d.name + " " + (d.such || "")).toLowerCase().includes(q));
-  const karte = d => { const st = stat(d); return `<div class="ab-bbk ${st}" data-typ="${d.typ}"><span class="ab-bbk-ic"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg></span><b>${esc(d.name)}</b>
+  const karte = d => { const st = stat(d), bq = AB.typBuchAus?.(d.typ) && AB.QUELLEN.find(x => x.id === AB.quelleVonTyp(d.typ)); return `<div class="ab-bbk ${st}${bq ? " buchaus" : ""}" data-typ="${d.typ}"${bq ? ` data-tip="Buch ausgeblendet: ${esc(bq.kurz)}"` : ""}><span class="ab-bbk-ic"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg></span><b>${esc(d.name)}</b>
       <span class="ab-bbk-wz">${st === "weg" ? `<button data-bb="an" class="ab-bbk-knopf">Wiederherstellen</button>` : `<button data-bb="${st === "an" ? "aus" : "an"}" class="ab-bbk-auge ${st === "an" ? "an" : ""}" data-tip="${st === "an" ? "Ausblenden" : "Einblenden"}">${st === "an" ? IC.auge : IC.augeZu}</button>${st === "aus" ? `<button data-bb="weg" class="ab-bbk-muell" data-tip="Endgültig löschen">${IC.muell}</button>` : ""}`}</span></div>`; };
   const gruppen = KAT.map(([k, nm]) => [k, nm, alle.filter(d => d.kat === k && treffer(d))]).filter(g => g[2].length);
-  h.innerHTML = `<h2>Baustein-Verzeichnis</h2>
+  h.innerHTML = `<div class="ab-bb-titel"><h2>Baustein-Verzeichnis</h2>${ansSeg()}</div>
     <div class="ab-alle-leiste"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBbSuche" placeholder="Baustein suchen" value="${esc(bbQ || "")}"></div>
     <div class="ab-seg klein" data-bbf>${[["alle", "Alle"], ["an", `Sichtbar ${n.an}`], ["aus", `Ausgeblendet ${n.aus}`], ["weg", `Gelöscht ${n.weg}`]].map(([v, t]) => `<button data-v="${v}" class="${bbF === v ? "an" : ""}">${t}</button>`).join("")}</div>
     ${n.aus ? `<button class="ab-bbk-knopf" data-bb-alle="an">Alle einblenden</button>` : ""}</div>
@@ -1033,6 +1043,7 @@ function bausteineIn(h) {
   const neu = () => { const sy = h.scrollTop; bausteineIn(h); baueBib(); h.scrollTop = sy; };
   $("#abBbSuche", h).oninput = e => { bbQ = e.target.value; const pos = e.target.selectionStart; bausteineIn(h); const i = $("#abBbSuche", h); i.focus(); i.setSelectionRange(pos, pos); };
   h.onclick = e => {
+    const an = e.target.closest("[data-bbans] button"); if (an) { bbAns = an.dataset.v; return bausteineIn(h); }
     const f = e.target.closest("[data-bbf] button"); if (f) { bbF = f.dataset.v; return bausteineIn(h); }
     if (e.target.closest("[data-bb-alle]")) { bbZ.aus = []; bbSpeichern(); AB.sammlungLeeren?.(); return neu(); }
     const b = e.target.closest("[data-bb]"), t = e.target.closest(".ab-bbk")?.dataset.typ; if (!t) return;
@@ -1042,11 +1053,83 @@ function bausteineIn(h) {
   };
 }
 let bbQ = "", bbF = "alle";
-/* Vorschau eines Bausteins im Verzeichnis: so, wie er neu eingefügt aufs Blatt käme */
-function bbVorschau(typ) {
-  const def = B[typ]; if (!def) return;
+
+/* ---------- Bücher im Verzeichnis: Quellen der Aufgaben, Zusammenfassung, Inhalt, ganzes Buch ein-/ausblenden (js/blatt/quellen.js) ---------- */
+const BUCH_FACH = [["deutsch", "Deutsch"], ["mathe", "Mathematik"], ["sachunterricht", "Sachunterricht"], ["schulgarten", "Schulgarten"], ["material", "Klasse"]];
+let bbBQ = "", bbBF = "alle";
+const buchCover = q => `<span class="ab-buch-cover" style="--bf:${q.farbe || "#456"}"><b>${esc(q.cover || q.kurz)}</b><small>${esc(q.verlag)}${q.jahr ? " " + esc(q.jahr) : ""}</small></span>`;
+const buchAuge = (id, an, tip) => `<button class="ab-bbk-auge ${an ? "an" : ""}" data-bq="${esc(id)}" data-tip="${tip || (an ? "Ganzes Buch ausblenden" : "Einblenden")}">${an ? IC.auge : IC.augeZu}</button>`;
+function buecherIn(h) {
+  const alle = (AB.QUELLEN || []).filter(q => AB.quelleHatInhalt(q)), aus = q => AB.quelleAus(q.id), q0 = bbBQ.toLowerCase();
+  const n = { an: alle.filter(q => !aus(q)).length, aus: alle.filter(aus).length };
+  const treffer = q => (bbBF === "alle" || (bbBF === "aus") === aus(q)) && (!q0 || [q.titel, q.kurz, q.autoren, q.verlag, q.text, ...(q.steckbriefe || [])].join(" ").toLowerCase().includes(q0));
+  const fachN = q => (BUCH_FACH.find(f => f[0] === q.fach) || [, ""])[1];
+  const karte = q => `<div class="ab-buch${aus(q) ? " aus" : ""}" data-qbuch="${q.id}">${buchCover(q)}<div class="ab-buch-text"><em>${esc(fachN(q))}</em><b>${esc(q.titel)}</b><small>${esc([q.autoren, q.verlag + (q.jahr ? " " + q.jahr : "")].filter(Boolean).join(" · "))}</small><span>${esc(AB.quelleUmfang(q))}</span></div>${buchAuge(q.id, !aus(q))}</div>`;
+  const reihe = alle.filter(treffer).sort((a, b) => BUCH_FACH.findIndex(f => f[0] === a.fach) - BUCH_FACH.findIndex(f => f[0] === b.fach));
+  h.innerHTML = `<div class="ab-bb-titel"><h2>Baustein-Verzeichnis</h2>${ansSeg()}</div>
+    <div class="ab-alle-leiste"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBuchSuche" placeholder="Buch suchen" value="${esc(bbBQ)}"></div>
+    <div class="ab-seg klein" data-bbbf>${[["alle", "Alle"], ["an", `Sichtbar ${n.an}`], ["aus", `Ausgeblendet ${n.aus}`]].map(([v, t]) => `<button data-v="${v}" class="${bbBF === v ? "an" : ""}">${t}</button>`).join("")}</div>
+    ${n.aus ? `<button class="ab-bbk-knopf" data-bq-alle>Alle einblenden</button>` : ""}</div>
+    ${reihe.length ? `<div class="ab-buch-raster">${reihe.map(karte).join("")}</div>` : `<p class="ab-bb-leer">Nichts gefunden.</p>`}`;
+  const neu = () => { const sy = h.scrollTop; buecherIn(h); baueBib(); h.scrollTop = sy; };
+  $("#abBuchSuche", h).oninput = e => { bbBQ = e.target.value; const pos = e.target.selectionStart; buecherIn(h); const i = $("#abBuchSuche", h); i.focus(); i.setSelectionRange(pos, pos); };
+  h.onclick = e => {
+    const an = e.target.closest("[data-bbans] button"); if (an) { bbAns = an.dataset.v; return bausteineIn(h); }
+    const f = e.target.closest("[data-bbbf] button"); if (f) { bbBF = f.dataset.v; return buecherIn(h); }
+    if (e.target.closest("[data-bq-alle]")) { bbZ.buecher = []; bbSpeichern(); AB.sammlungLeeren?.(); bsVorschauCache.clear(); return neu(); }
+    const ag = e.target.closest("[data-bq]"); if (ag) { buchSetze(ag.dataset.bq, AB.quelleAus(ag.dataset.bq)); return neu(); }
+    const k = e.target.closest("[data-qbuch]"); if (k) buchDetail(k.dataset.qbuch, neu);
+  };
+}
+function buchDetail(id, nachher) {
+  const q = AB.QUELLEN.find(x => x.id === id); if (!q) return;
   $(".ab-bbv")?.remove();
-  const b = neuerBaustein(typ), w = AB.masse(doc?.s || {}).W - 2 * (doc?.s?.rand ?? 14);
+  const ov = document.createElement("div"); ov.className = "ab-bbv ab-buchv";
+  const zeichne = () => {
+    const aus = AB.quelleAus(q.id), kap = AB.quelleInhalt(q);
+    const zeile = k => { const heft = k.ziel?.heft, hAus = heft && AB.quelleAus(heft), klick = !k.grund && (k.ziel?.samml || k.ziel?.typ || k.ziel?.satz);
+      return `<div class="ab-buch-kap${k.grund ? " weg" : ""}${hAus ? " aus" : ""}${klick ? " klick" : ""}"${klick ? ` data-kap="${esc(JSON.stringify(k.ziel))}"` : ""}>
+        <div><b>${esc(k.name)}</b>${k.sub || k.grund ? `<small>${esc(k.grund || k.sub)}</small>` : ""}</div>
+        <span>${k.grund ? "" : k.einheit === "Baustein" ? (k.arten > 1 ? k.arten + " Aufgabenarten" : "") : esc(AB.mehrzahl(k.n, k.einheit))}</span>${heft ? buchAuge(heft, !hAus, hAus ? "Heft einblenden" : "Heft ausblenden") : ""}</div>`; };
+    ov.innerHTML = `<div class="ab-bbv-karte ab-buch-detail${aus ? " aus" : ""}">
+      <div class="ab-bbv-kopf">${buchCover(q)}<div class="ab-buch-text"><b>${esc(q.titel)}</b><small>${esc([q.autoren, q.verlag + (q.jahr ? " " + q.jahr : "")].filter(Boolean).join(" · "))}${q.pdf ? ` · <a href="${esc(q.pdf)}" target="_blank" rel="noopener" class="ab-buch-s">S. ↗</a>` : ""}</small><span>${esc(AB.quelleUmfang(q))}</span></div>
+        ${buchAuge(q.id, !aus)}<button class="ab-bbv-zu" data-bbv="zu" data-tip="Schließen">${IC.zu}</button></div>
+      <div class="ab-buch-inhalt">${q.text ? `<p class="ab-buch-kurz">${esc(q.text)}</p>` : ""}<h3>Inhalt</h3>${kap.map(zeile).join("")}</div></div>`;
+  };
+  zeichne(); document.body.appendChild(ov);
+  const zu = () => { ov.remove(); document.removeEventListener("keydown", taste, true); nachher?.(); };
+  const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
+  document.addEventListener("keydown", taste, true);
+  ov.onclick = e => {
+    if (e.target === ov || e.target.closest('[data-bbv="zu"]')) return zu();
+    const ag = e.target.closest("[data-bq]"); if (ag) { buchSetze(ag.dataset.bq, AB.quelleAus(ag.dataset.bq)); baueBib(); return zeichne(); }
+    const k = e.target.closest("[data-kap]"); if (!k || e.target.closest("a")) return;
+    const z = JSON.parse(k.dataset.kap);
+    if (z.samml) { const c = AB.sammlung(z.samml); if (c) { zu(); dateiZu(); sammlungPopup({ ...c, zul: sammlRec(c.id) }); } return; }
+    if (z.satz) return bbVorschau("bildwort", { satz: z.satz, modus: "verbinden" });
+    if (z.typ) return bbVorschau(z.typ);
+  };
+}
+/* Rechtsklick im Sammlungs-Pop-up: ganzes Buch ausblenden */
+function buchMenue(ev, qid, nachher) {
+  const q = AB.QUELLEN?.find(x => x.id === String(qid).split(":")[0]); if (!q) return false;
+  ev.preventDefault(); $(".ab-pop")?.remove();
+  const pop = document.createElement("div"); pop.className = "ab-pop ab-kmenue ab-buchm";
+  pop.innerHTML = `<div class="ab-km-liste"><button data-bm="aus">${IC.augeZu}<span>Ganzes Buch ausblenden<small>${esc(q.kurz)}</small></span></button></div>`;
+  document.body.appendChild(pop);
+  pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, ev.clientX)) + "px"; pop.style.top = Math.max(8, Math.min(innerHeight - pop.offsetHeight - 8, ev.clientY)) + "px";
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); };
+  const aussen = e => { if (!pop.contains(e.target)) zu(); };
+  setTimeout(() => document.addEventListener("pointerdown", aussen, true));
+  pop.onclick = e => { if (!e.target.closest("[data-bm]")) return; zu(); buchSetze(q.id, false); baueBib(); meldung(`„${q.kurz}“ ausgeblendet – im Baustein-Verzeichnis unter „Bücher“ wieder einblendbar`); nachher?.(); };
+  return true;
+}
+/* Vorschau eines Bausteins im Verzeichnis: so, wie er neu eingefügt aufs Blatt käme */
+function bbVorschau(typ, vor) {
+  const def = B[typ]; if (!def) return;
+  $(".ab-bbv:not(.ab-buchv)")?.remove();
+  const b = neuerBaustein(typ); if (vor) { Object.assign(b, vor); def.gen?.(b); }
+  const w = AB.masse(doc?.s || {}).W - 2 * (doc?.s?.rand ?? 14);
   let r; try { r = AB.rendere(b, AB.ctxBaustein(AB.ctxBasis(doc), b, w), 1); } catch (e) { console.error(e); }
   const h = Math.max(10, r?.h || 10), st = bbWeg(typ) ? "weg" : bbAus(typ) ? "aus" : "an";
   const ov = document.createElement("div"); ov.className = "ab-bbv";
@@ -1060,7 +1143,7 @@ function bbVorschau(typ) {
   ov.onclick = e => {
     const a = e.target.closest("[data-bbv]")?.dataset.bbv;
     if (e.target === ov || a === "zu") return zu();
-    if (a === "ein") { zu(); if (st === "aus") { bbSetze(typ, "an"); baueBib(); } dateiZu(); einfuegen(neuerBaustein(typ)); }
+    if (a === "ein") { zu(); $(".ab-buchv")?.remove(); if (st === "aus") { bbSetze(typ, "an"); baueBib(); } dateiZu(); einfuegen(b); }
   };
 }
 
@@ -1221,11 +1304,11 @@ function bibExtraNeu() {
 function bibDaten() {
   const out = [], tf = themenFaecher();
   const thBer = (fk, f) => f.themen.map(t => ({ name: t.themaName, id: `f:${fk}/${t.thema}`,
-    recs: t.eintraege.map((e, i) => ({ typ: e.typ, preset: `${fk}|${t.thema}|${i}`, name: e.name, ic: e.ic || B[e.typ]?.ic, such: (e.name + " " + f.name + " " + t.themaName).toLowerCase() })) }));
+    recs: t.eintraege.map((e, i) => AB.themenEintragAus?.(e) ? null : ({ typ: e.typ, preset: `${fk}|${t.thema}|${i}`, name: e.name, ic: e.ic || B[e.typ]?.ic, such: (e.name + " " + f.name + " " + t.themaName).toLowerCase() })).filter(Boolean) })).filter(b => b.recs.length);
   const eg = ABSpeicher.eigene("baustein");
   if (eg.length) out.push({ key: "eigene", name: "Meine Bausteine", eigene: eg, bereiche: [] });
   for (const [k, n] of KAT) {
-    const ds = Object.values(B).filter(d => d.kat === k && !d.versteckt && !d.nurSammlung && !bbAus(d.typ));
+    const ds = Object.values(B).filter(d => d.kat === k && !d.versteckt && !d.nurSammlung && !bbAus(d.typ) && !AB.typBuchAus?.(d.typ));
     const gr = unterGruppen(k, ds);
     const bereiche = gr ? gr.map(([gn, el]) => ({ name: gn, id: k + "/" + gn, ds: el })) : ds.length ? [{ name: "", id: k, ds }] : [];
     if (k === "sache" && tf.get(SACHE_FACH)) bereiche.push(...thBer(SACHE_FACH, tf.get(SACHE_FACH)));
@@ -1439,6 +1522,7 @@ function sammlungPopup(cfg, o = {}) {
     else if (a === "alle") { const vis = sicht(), alle = !!ev.target.closest("[data-sa]").dataset.weg; if (alle) gew.clear(); else vis.forEach(x => gew.add(x.id)); $$(".ab-satz-k", inhalt).forEach(el => el.classList.toggle("an", gew.has(el.dataset.id))); fuss(); }
   };
   ov.ondblclick = ev => { const k = ev.target.closest(".ab-satz-k"), x = k && alleItems().find(y => y.id === k.dataset.id); if (x) ein(x); };
+  ov.oncontextmenu = ev => { const k = ev.target.closest(".ab-satz-k"), x = k && alleItems().find(y => y.id === k.dataset.id), qid = x?.q || cfg.q; if (qid) buchMenue(ev, qid, zu); };
   document.body.appendChild(ov); zeigeFilter(); zeigeInhalt(); document.addEventListener("keydown", taste, true);
 }
 

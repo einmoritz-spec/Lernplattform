@@ -4,8 +4,9 @@
 "use strict";
 const { txt, txtBreite, satz, S, FARBE, PT, r2, baustein } = AB;
 const L = FARBE.loes, GRUEN = "#0f5a3c", HELL = "#bfe0b5";
-const ALLE = () => AB.STECKBRIEFE || [];
-const finde = id => ALLE().find(s => s.id === id);
+const ALLE = () => (AB.STECKBRIEFE || []).filter(s => !AB.steckbriefAus?.(s));
+const ROH = () => AB.STECKBRIEFE || [];
+const finde = id => ROH().find(s => s.id === id);
 const gruppen = () => [...new Set(ALLE().map(s => s.gruppe).filter(Boolean))];
 const hit = (i, x, y, w, h) => `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(Math.max(1, w))}" height="${r2(Math.max(1, h))}" fill="#fff" fill-opacity="0"/>`;
 const bildPfad = b => "bilder/" + b;
@@ -173,9 +174,9 @@ if (AB.bildsatz) {
   const artikel = a => /^(der|die|das)$/i.test(a || "") ? a.toLowerCase() : "";
   const item = (s, b) => ({ f: b.replace(/\.webp$/, ""), w: s.name, a: artikel(s.art) });
   const quelle = l => "Zeichnungen: " + [...new Set(l.map(s => (s.quelle || "").replace(/ S\. .*/, "")).filter(Boolean))].join(", ") + " (Bundesministerium für Landwirtschaft, Ernährung und Heimat)";
-  const satz = (id, name, kat, l, bild = s => s.bilder[0]) => AB.bildsatz(id, { name, kat, thema: l[0].fach + "/" + l[0].thema, ordner: "bilder/", endung: ".webp", quelle: quelle(l), items: l.map(s => item(s, bild(s))) });
+  const satz = (id, name, kat, l, bild = s => s.bilder[0]) => AB.bildsatz(id, { name, kat, thema: l[0].fach + "/" + l[0].thema, ordner: "bilder/", endung: ".webp", quelle: quelle(l), get qs() { return [...new Set(l.map(s => AB.quelleVonSteckbrief?.(s)).filter(Boolean))]; }, items: l.map(s => item(s, bild(s))) });
   const themen = {};
-  for (const s of ALLE()) if (s.bilder?.length && !s.werk) (themen[s.thema] ||= { titel: s.themaTitel, l: [] }).l.push(s);
+  for (const s of ROH()) if (s.bilder?.length && !s.werk) (themen[s.thema] ||= { titel: s.themaTitel, l: [] }).l.push(s);
   for (const [tid, t] of Object.entries(themen)) {
     const gr = {};
     for (const s of t.l) (gr[s.gruppe || ""] ||= []).push(s);
