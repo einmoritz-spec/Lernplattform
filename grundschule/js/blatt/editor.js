@@ -3339,7 +3339,7 @@ function bindeFelder(box, d, istBaustein) {
     }
     else if (a === "linAbst") { const r = bt.getBoundingClientRect(); linPop(d, bt.dataset.k || "lin", { x: r.left + r.width / 2, y: r.bottom }); }
     else if (a === "linStandard") { merken(); for (const x of ["ob", "mi", "un", "ab"]) delete doc.s["lm" + (doc.s.lin || "2") + x]; geaendert(true); }
-    else if (def?.aktion?.[a]) { merken(); def.aktion[a](d, bt.dataset); def.gen && a.startsWith("fig") && def.gen(d); geaendert(true); }
+    else if (def?.aktion?.[a]) { merken(); if (def.aktion[a](d, bt.dataset) === false && a === "restZufall") meldung("Mit diesen Zahlen lässt sich der Rest nicht ergänzen"); def.gen && a.startsWith("fig") && def.gen(d); geaendert(true); }
   }
   $$(".ab-zuklapp, .ab-aufklapp", box).forEach(bt => bt.onclick = () => eigUmschalten());
 }
