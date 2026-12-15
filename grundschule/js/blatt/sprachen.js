@@ -49,7 +49,7 @@ AB.sprachDatenLaden = (neuZeichnen) => {
   if (neuZeichnen) datenP.then(() => { AB.cacheLeeren?.(); window.ABEditor?.neuZeichnen?.(); }).catch(() => {});
   return datenP;
 };
-AB.sprachenBereit = doc => (doc?.s?.sprache && !datenDa ? AB.sprachDatenLaden() : Promise.resolve());
+AB.sprachenBereit = doc => Promise.all([doc?.s?.sprache && !datenDa ? AB.sprachDatenLaden() : null, AB.schriftenLaden(doc)]);
 let WB = null;
 const norm = s => s.replace(/\s+/g, " ").trim();
 function woerterbuch() {
