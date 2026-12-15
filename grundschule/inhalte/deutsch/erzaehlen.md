@@ -21,7 +21,7 @@ Die Handreichung ordnet den Lehrplaninhalten (am Beispiel Sachsen) Ziele der **E
 
 | Lehrplaninhalt | Förderung der Erzählkompetenz |
 |---|---|
-| **Alltägliches Erzählen:** Erlebnisse erzählen, zusammenhängend erzählen, Meinungen über Erzähltes austauschen | Herstellen des „roten Faden“, beim Thema bleiben, (Kohärenz); Beachten des Vorwissens der Zuhörer: unbekannte Personen, Orte usw. einführen |
+| **Alltägliches Erzählen:** Erlebnisse erzählen, zusammenhängend erzählen, Meinungen über Erzähltes austauschen | Herstellen des „roten Faden“, beim Thema bleiben (Kohärenz); Beachten des Vorwissens der Zuhörer: unbekannte Personen, Orte usw. einführen |
 | **Verfahren zum sinnverstehenden Lesen** von Wörtern, Sätzen und Texten (Textinhalt mit eigenen Worten wiedergeben, Überprüfen von Gelesenem auf Stimmigkeit, Austausch über Gelesenes) | Erzählen zum Text unter Einhaltung angemessenen Tempos; Einführen der Personen; Darstellen des chronologischen Ablaufs; Finden und Nutzen geeigneter Satzverbindungen (kohäsive Mittel: Konjunktionen, Pronomen) |
 | **Formen des Miteinandersprechens** | Beim Thema bleiben (Kohärenz); Wählen sinnvoller und abwechslungsreicher Verbindungen (kohäsive Mittel) |
 
@@ -29,12 +29,12 @@ Die Handreichung ordnet den Lehrplaninhalten (am Beispiel Sachsen) Ziele der **E
 Im Unterricht sollten nicht nur Erzählkreise (z. B. der Morgenkreis) genutzt werden. Für freies Erzählen sind auch andere Formen umsetzbar. Gut können **Bildergeschichten** als Impulse genutzt werden. Diese Ereignisstruktur hilft den Kindern als Orientierung.
 - Bilderfolgen können Schüler auch zum Beschreiben veranlassen.
 - Ereignisse, die zeitlich zwischen den Abbildungen stattfinden, werden ausgelassen.
-- Bei der Verwendung von Bildkarten, kann bewusst auch das Ende offengelassen werden („?“).
+- Bei der Verwendung von Bildkarten kann bewusst auch das Ende offengelassen werden („?“).
 
-In der direkten Zweierbeziehung, können die Kinder am besten ihre Erzählkompetenz entwickeln. Erzählungen können zum [szenischen Spiel](#/thema/deutsch/szenisches-spiel) erweitert oder aus diesem abgeleitet werden.
+In der direkten Zweierbeziehung können die Kinder am besten ihre Erzählkompetenz entwickeln. Erzählungen können zum [szenischen Spiel](#/thema/deutsch/szenisches-spiel) erweitert oder aus diesem abgeleitet werden.
 
 ### Die Geschichtenmaus [[sks 79]]
-Für das Verständnis der Geschichtenstruktur, auch: **Geschichtengrammatik**, arbeitet Schelten-Cornish mit der „Geschichtenmaus“. Hierbei bildet der **Kopf** der Maus, die Einleitung. Hier wird in die Geschichte eingeführt („Wer?“; „Wo?“, „Was?“, „Wie?“, „Wann?“ oder „Warum?“). Der **Rumpf** der Maus repräsentiert den Hauptteil der Geschichte (z. B. „Was passiert, was ist das Problem?“, „Was fühlt/denkt der Hauptspieler?“). Der **Schwanz** der Maus bildet dann den Schluss der Geschichte (z. B. „Zusammenfassung“ „Moral: Was wurde gelernt?“).
+Für das Verständnis der Geschichtenstruktur, auch: **Geschichtengrammatik**, arbeitet Schelten-Cornish mit der „Geschichtenmaus“. Hierbei bildet der **Kopf** der Maus, die Einleitung. Hier wird in die Geschichte eingeführt („Wer?“, „Wo?“, „Was?“, „Wie?“, „Wann?“ oder „Warum?“). Der **Rumpf** der Maus repräsentiert den Hauptteil der Geschichte (z. B. „Was passiert, was ist das Problem?“, „Was fühlt/denkt der Hauptspieler?“). Der **Schwanz** der Maus bildet dann den Schluss der Geschichte (z. B. „Zusammenfassung“, „Moral: Was wurde gelernt?“).
 
 | Einleitung (Kopf) | Hauptteil (Rumpf) | Schluss (Schwanz) |
 |---|---|---|
@@ -94,7 +94,7 @@ Statt immer „und dann“ kannst du sagen: **zuerst**, **danach**, **plötzlich
 - **Roter Faden:** Mit einem „roten Faden“ können die Reihenfolge und Zwischenschritte einer Geschichte symbolisch deutlich gemacht werden. Hier werden dann Wort- oder Bildkarten mit Klammern nach und nach ergänzt.
 - **Bildfolgen im Klassenkontext:** z. B. Bilder/Fotos als großformatige Kopien, die auch für das **Kamishibai** (Japanisches Erzähltheater) einsetzbar sind, oder in digitalen Versionen.
 - **Reihum-Erzählen:** Es wird gemeinsam eine Geschichte erfunden. Kinder sitzen im Kreis und fügen nacheinander neue Aussagen zur Erzählung hinzu. Mit einem vorgegebenen oder spontan geäußerten Beginn der Erzählung wird gestartet. Die nächste Äußerung soll sich auf die Vorangegangene beziehen. Dabei ist genaues Zuhören Voraussetzung.
-- **Erzählbaukasten:** Es werden Wörter auf Wortkarten geschrieben bzw. Bildkarten verwendet. Diese können nach Oberbegriffen in Umschlägen sortiert werden (z. B. Personen, Tiere, Wettererscheinungen, Fahrzeuge, Gebäude, Speisen etc). Die Wortkarten können als Erzählhilfe oder „roter Faden“ einer Geschichte genutzt werden.
+- **Erzählbaukasten:** Es werden Wörter auf Wortkarten geschrieben bzw. Bildkarten verwendet. Diese können nach Oberbegriffen in Umschlägen sortiert werden (z. B. Personen, Tiere, Wettererscheinungen, Fahrzeuge, Gebäude, Speisen etc.). Die Wortkarten können als Erzählhilfe oder „roter Faden“ einer Geschichte genutzt werden.
 - **Erzählfamilie:** Einzelne oder mehrere Figuren werden z. B. aus dem Fibel-Leselehrgang genutzt. Entsprechende Wort- und Bildkarten werden mit weiteren Karten mit Bildern aus dem täglichen Leben verbunden.
 - **Erzählkiste aus den Ferien:** „Mitbringsel“ der Schülerinnen und Schüler bilden die Anhaltspunkte für die Erinnerungen an die Ferienerlebnisse der Kinder. Hier stehen reale Erlebnisse der Kinder im Fokus.
 - **Sand-, Tisch- oder Tuch-Geschichten:** Ein Tisch, Tuch oder Tischsandkasten bildet den strukturierten Untergrund für die Erzählung. Hier können die Kinder beispielsweise begleitend Figuren agieren lassen.

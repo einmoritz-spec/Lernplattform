@@ -31,13 +31,13 @@ Allgemein: Alle vorhandenen Werken-Texte waren bisher ohne Beleg. In den bearbei
 
 ## Nicht zugeordnet (kein passendes Thema)
 
-- **Kapitel 2, Luftschraube** (S. 7–9): technisches Experiment mit Arbeitsblatt (vier Biegeformen des Propellerflügels, Vermutung – Prüfen – Feststellung), Schablone 35 × 125. Passt zu keinem vorhandenen Thema; Vorschlag: neues Thema „Fliegen und Luft“ oder Einbau bei fahrzeugbau. Rückfrage an Moritz.
+- **Kapitel 2, Luftschraube** (S. 7–9): technisches Experiment mit Arbeitsblatt (vier Biegeformen des Propellerflügels, Vermutung – Prüfen – Feststellung), Schablone 35 × 125. Passt zu keinem vorhandenen Thema – Moritz (15.12.2026): weglassen.
 - **Kunststoffe** (Acrylglas, Polystyrolschaumstoff, Depron, Warmverformen, Heißdraht): kein eigenes Thema; Bildhalter steht bei planen-orientierungshilfen, Stationen verteilt.
 - **Anlage 3, Technisches Experiment und Technische Analyse** (S. 37–38): nur Konstruktion und Erkundung wurden (bei konstruktionen) übernommen. Ein Thema „Unterrichtsverfahren im Werken“ unter „Unterricht gestalten“ wäre denkbar.
 
 ## Fehler, Widersprüche und Veraltetes der Quelle
 
-- **Druckfehler:** Arbeitsablaufplan Wasserrad Schritt 3 „Anrisses prüfen“ (S. 22, wörtlich übernommen; Vorschlag „Anriss prüfen“ – nur nach Rückfrage ändern). Überschrift des Arbeitsblatts S. 29 „Welche Arbeitsmittel eigenen sich …“ (statt „eignen“) – nicht übernommen.
+- **Druckfehler:** Arbeitsablaufplan Wasserrad Schritt 3 „Anrisses prüfen“ (S. 22) – mit Moritz’ Zustimmung zu „Anriss prüfen“ korrigiert. Überschrift des Arbeitsblatts S. 29 „Welche Arbeitsmittel eigenen sich …“ (statt „eignen“) – nicht übernommen.
 - **Veraltete Links (nicht übernommen):** BMU-Bildungsservice (S. 21), sichere-schule.de der Unfallkasse NRW, sn.schule.de, KMK-PDF, unfallkassesachsen.de (S. 35).
 - **Veraltete Regelwerke:** KMK-Richtlinien zur Sicherheit im Unterricht in der Fassung 2003 (S. 35) – gültig ist die RiSU in der Fassung 2023 (z. B. Fachbrief Berlin 2023, Erlass Bremen 1/2024). „GUV Vorschriften“ (S. 42–43) heißen heute DGUV-Regelwerk; im Portal als „(heute: …)“ ergänzt. Plakat „Die Werkraumordnung“ GUV-SI 8081 (S. 36): aktuelle DGUV-Nummer nicht geprüft.
 - **Widerspruch Tischbohrmaschine/Tischkreissäge:** Anlage 4 nennt Tischbohrmaschine „für Lehrende“ und Tischkreissäge „zur Vorbereitung für die Lehrenden“, die Materialliste beim Wasserrad (S. 22) führt beide unter „zur Differenzierung“. Im Portal neutral wiedergegeben.
@@ -63,3 +63,9 @@ Allgemein: Alle vorhandenen Werken-Texte waren bisher ohne Beleg. In den bearbei
 
 - `literatur.json`: `swk` hat noch kein Feld `apa` (build.py meldet es; laut Auftrag hier nicht geändert). Angaben fürs Feld: Herausgeber Sächsisches Bildungsinstitut (org), 2013, 3. unveränderte Auflage (Impressum).
 - Die Aufgaben-Vorschaukarten auf allen Werken-Seiten bleiben im Headless-Screenshot leer – auch auf unveränderten Seiten (z. B. weben), also kein Fehler dieser Änderung.
+
+
+## Entscheidungen Moritz (15.12.2026)
+- Druckfehler der Quelle korrigieren: ja.
+- Widersprüche Portaltext ↔ Handreichung (Tischbohrmaschine, Alleskleber, 24 V, Vorstecher/Nagelbohrer, Locheisen-Hammer): nicht anpassen, Portaltext bleibt.
+- Luftschrauben-Experiment: weglassen.

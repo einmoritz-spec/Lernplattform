@@ -95,7 +95,7 @@ Wenn du etwas nicht verstanden hast, darfst du **nachfragen**!
 ## Unterrichtsideen
 ### Aus der Handreichung [[sks 65, 69, 76–77, 79]]
 - **Zuhörverhalten im Morgenkreis schulen:** Bewusstmachen des Eindrucks beim Sprecher; metasprachliche Reflexion über unterschiedliches Zuhörverhalten.
-- **Sprecherthron mit Auftragskarten:** Vor der Reflexion/Präsentation werden laminierte Auftragskarten an die Schülerinnen und Schüler verteilt: Sprecher, Hörer, Zeiger. Kinder mit Hörerkarte kontrollieren ob alles stimmt bzw. ob Präsentationsregeln/Kriterien eingehalten werden.
+- **Sprecherthron mit Auftragskarten:** Vor der Reflexion/Präsentation werden laminierte Auftragskarten an die Schülerinnen und Schüler verteilt: Sprecher, Hörer, Zeiger. Kinder mit Hörerkarte kontrollieren, ob alles stimmt bzw. ob Präsentationsregeln/Kriterien eingehalten werden.
 - **Bilddiktat:** In Partnerarbeit beschreibt ein Schüler dem anderen Schüler das Kunstwerk, z. B. „In der Mitte ist ein blaues Pferd. Im Hintergrund gibt es Berge …“. Der andere Schüler versucht während der Erklärung zu malen. Am Ende wird das Kunstwerk mit dem Bilddiktat verglichen.
 - **Reihum-Erzählen:** Die nächste Äußerung soll sich auf die Vorangegangene beziehen. Dabei ist genaues Zuhören Voraussetzung.
 - **Kopfaufgaben:** Zuhörverhalten der Schülerinnen und Schüler trainieren durch Kopfaufgaben: dabei möglichst gleiche Redewendungen/Aufgabenoperatoren verwenden und regelmäßige Wortschatzarbeit im Vorfeld.

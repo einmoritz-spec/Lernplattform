@@ -20,7 +20,7 @@ Im Bereich der pragmatisch-kommunikativen Fähigkeiten können weiterhin die fol
 - Beherrschung von **Gesprächskonventionen** (Sprecherwechsel, Initiieren, Aufrechterhalten und Beenden von Gesprächen)
 - gezielte Umsetzung eigeninitiierter **Reparaturen**, die die Bedürfnisse des Kommunikationspartners berücksichtigen (ab 7 Jahre)
 - Erwerb von Fähigkeiten um zu **debattieren/argumentieren** (ab 7 Jahre)
-- adäquater Einsatz von **Anrede- und Höflichkeitsformeln** (Sprachgebrauch des Duzens/Siezens werden erlernt, wenn das Verständnis für soziale Rollen vorliegt)
+- adäquater Einsatz von **Anrede- und Höflichkeitsformeln** (Sprachgebrauch des Duzens/Siezens wird erlernt, wenn das Verständnis für soziale Rollen vorliegt)
 - Berücksichtigung individueller kommunikativer Bedürfnisse verschiedener Kommunikationspartner
 - Entwicklung einer **empathischen Gesprächsführung**
 
@@ -79,7 +79,7 @@ Aussagen zu den pragmatisch-kommunikativen Fähigkeiten sollten auf einer breite
 ### Kinder, denen Gespräche schwerfallen [[sks 12, 82–83]]
 - **Mehrsprachige Kinder:** Bei sukzessiv mehrsprachigen Kindern, die ggf. erst relativ kurz in einem intensiven Kontakt zur deutschsprachigen Umgebung stehen, kann das kommunikativ-pragmatische Verhalten im Deutschen noch stärker von Konventionen ihrer Herkunftssprache geprägt sein. Solche kulturell-geprägten Verhaltensweisen, die ggf. als „ungewöhnlich“ empfunden werden, sollten entsprechend kultursensibel interpretiert und ggf. mit den Eltern rückbesprochen werden.
 - **Stottern:** Während eines Stotterereignisses soll das Kind nicht unterbrochen werden, sondern ohne Zeitdruck seine Äußerung beenden können. Die Lehrkraft wartet geduldig die Äußerung ab, hält den Blickkontakt und geht dann anerkennend auf den Inhalt ein. Dabei ist die Lehrkraft auch Verhaltensmodell für die Mitschüler.
-- **Poltern:** Im Unterricht sollte auf einen ruhiges Gesprächsverhalten ohne kommunikativen Stress geachtet werden. Bei unverständlichen Äußerungen des Kindes sollte das Nichtverstehen durch deutliche Rückfragen aufgezeigt werden – ggf. kann auch auf Alternativfragen oder Ja/Nein-Fragen zurückgegriffen werden.
+- **Poltern:** Im Unterricht sollte auf ein ruhiges Gesprächsverhalten ohne kommunikativen Stress geachtet werden. Bei unverständlichen Äußerungen des Kindes sollte das Nichtverstehen durch deutliche Rückfragen aufgezeigt werden – ggf. kann auch auf Alternativfragen oder Ja/Nein-Fragen zurückgegriffen werden.
 - **Selektiver Mutismus:** Das Schweigen des Kindes ist kein Ausdruck von Trotz oder Ungehorsam, weshalb es niemals zum Sprechen gezwungen oder für das Schweigen bestraft werden sollte. Stattdessen sollten dem Kind alternative Möglichkeiten zur Kommunikation zur Verfügung gestellt werden, damit sie ihre Bedürfnisse (Toilette, Hunger, Durst, Bauchschmerzen, fehlende Materialien) dennoch äußern können.
 
 ## Typische Fehler
@@ -120,7 +120,7 @@ Sag, was **du** fühlst: „**Ich** bin traurig, weil …“ Das hilft beim Stre
 - Wiederholen von gemeinsam ausgehandelten Gesprächsregeln vor dem Morgenkreis
 - Vorgeben von Satzanfängen: *Gestern habe ich …* – *Bevor ich heute in die Schule gekommen bin …* – *Heute fühle ich mich …*
 - Unterstützen des Sprecherwechsels, z. B. mit **Redestein/Gesprächsstein**
-- Einsetzen von Metasprache zur Kommentierung und Einschätzung der Äußerungen Anderer: *Für mich klang es so, also ob …* – *Ich glaube xxx meint damit …* – *Könnte es sein, dass …*
+- Einsetzen von Metasprache zur Kommentierung und Einschätzung der Äußerungen Anderer: *Für mich klang es so, als ob …* – *Ich glaube xxx meint damit …* – *Könnte es sein, dass …*
 - Schulen des Zuhörverhaltens: Bewusstmachen des Eindrucks beim Sprecher; metasprachliche Reflexion über unterschiedliches Zuhörverhalten
 
 **Murmelphasen einplanen:** Bevor in der gesamten Klasse eine Aufgabe besprochen wird, dürfen die Schülerinnen und Schüler mit einem Partner/in der Kleingruppe die Aufgabe besprechen.

@@ -51,7 +51,7 @@ Nach dem Vortrag: Was war gut? Was kann man verbessern? Kriterienkarte („Ich s
 
 ### Kinder, denen das Sprechen vor der Klasse schwerfällt [[sks 82–83]]
 - **Stottern:** Methoden, die einen hohen Erwartungsdruck beim Kind auslösen, wie das Vorlesen in alphabetischer Reihenfolge oder nach Sitzordnung, sollten hingegen vermieden werden. Stattdessen kann das Vorlesen in Klein- oder Zweiergruppen geübt oder ein Text in einer entspannten Situation aufgenommen und dann im Unterricht abgespielt werden. Für die Lernstandsüberprüfung sind Formen zu bevorzugen, die den kommunikativen Stress niedrig halten.
-- **Selektiver Mutismus:** Die betroffenen Schülerinnen und Schüler sollten nicht unter Druck gesetzt werden, sich im Unterricht zu äußern. Außerdem sollte vermieden werden, dass Kind in den Aufmerksamkeitsfokus der Klasse zu stellen.
+- **Selektiver Mutismus:** Die betroffenen Schülerinnen und Schüler sollten nicht unter Druck gesetzt werden, sich im Unterricht zu äußern. Außerdem sollte vermieden werden, das Kind in den Aufmerksamkeitsfokus der Klasse zu stellen.
 
 > Kriterien vorher bekannt geben: Dann können Mitschüler gezieltes Feedback geben. [[ohne Beleg]]
 
@@ -81,7 +81,7 @@ Schreib auf deinen **Stichwortzettel** nur wichtige Wörter. Schau beim Sprechen
 ## Unterrichtsideen
 ### Aus der Handreichung [[sks 41, 54–55, 77]]
 - **Werke auf den Sockel stellen:** Trennung von Arbeits- und Präsentationsfläche. Im Sitzkreis wird das Werk (Bild, Plastik …) erhöht platziert und besprochen. Aufmerksamkeitsfokussierung durch Platzierung in der Mitte; Nutzung von Satzanfängen: *Mir gefällt gut, dass …* – *Dein Bild gefällt mir, weil …*
-- **Sprecherthron mit Auftragskarten:** Vor der Reflexion/Präsentation werden laminierte Auftragskarten verteilt: Sprecher, Hörer, Zeiger. Kind mit Sprecherkarte sitzt auf „Sprecherthron“ und darf bei Präsentation des Werkes Satzanfänge oder Wortkarten nutzen. Ein „Zeigerkind“ zeigt währenddessen auf Aspekte der Beschreibung des Sprecherkindes. Kinder mit Hörerkarte kontrollieren ob alles stimmt bzw. ob Präsentationsregeln/Kriterien eingehalten werden.
+- **Sprecherthron mit Auftragskarten:** Vor der Reflexion/Präsentation werden laminierte Auftragskarten verteilt: Sprecher, Hörer, Zeiger. Kind mit Sprecherkarte sitzt auf „Sprecherthron“ und darf bei Präsentation des Werkes Satzanfänge oder Wortkarten nutzen. Ein „Zeigerkind“ zeigt währenddessen auf Aspekte der Beschreibung des Sprecherkindes. Kinder mit Hörerkarte kontrollieren, ob alles stimmt bzw. ob Präsentationsregeln/Kriterien eingehalten werden.
 - **Muggelsteine:** Alle Schülerwerke liegen aus. Jedes Kind erhält 3 Muggelsteine. Die Kinder gehen herum und verteilen Steine an entsprechenden Stellen im Werk („Lege deinen Stein an eine Stelle, die dem Kind besonders gut gelungen ist!“ oder „Lege deinen Stein an eine Stelle, wo das Kind noch weiterarbeiten soll!“). Im Plenum wird die Wahl der Stelle begründet: *Mein Stein liegt …, weil …*
 - **Tipp-Kiste:** In einer Kiste (Schuhkarton etc.) werden Tipps zur Weiterarbeit auf kleine Zettel geschrieben. Schriftsprachliche Fähigkeiten werden eingebunden, indem Kinder wertschätzende Tipps zur Weiterarbeit für andere Kinder verfassen (*An deinem Bild gefällt mir besonders gut: … – Ich habe eine Idee für dich: …*).
 - **Pfeilchef und Kalender-Dienst:** Ein Kind ist Pfeilchef und darf zu Beginn des Tages sowie beim Stundenwechsel den Tagesablauf vortragen. Sprachrituale wie Kalender-Dienst, Begrüßungs-Dienst, Lied der Woche schaffen Sprechanlässe.
