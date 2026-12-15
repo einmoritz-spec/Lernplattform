@@ -1167,6 +1167,47 @@
     }
   },
   {
+    "id": "oot",
+    "kurz": "Technik und Design (Oberösterreich)",
+    "titel": "Technik und Design – Handreichung zur Unterstützung im Unterricht der Primarstufe",
+    "autoren": "",
+    "verlag": "Bildungsdirektion für Oberösterreich, Linz; Herausgeber laut Impressum: Amt der Vorarlberger Landesregierung, Bregenz",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 56,
+    "versatz": 4,
+    "drive": "",
+    "pdf": "literatur/werken/oot.pdf",
+    "apa": {
+      "org": "Bildungsdirektion für Oberösterreich",
+      "verlag": "Amt der Vorarlberger Landesregierung",
+      "zusatz": "Stand: Oktober 2023"
+    }
+  },
+  {
+    "id": "upb",
+    "kurz": "Buch binden (Uni Potsdam)",
+    "titel": "Anleitung zur Herstellung eines gebundenen Buches",
+    "autoren": "Koschitzki, A.",
+    "verlag": "Universität Potsdam, Grundschulpädagogik Sachunterricht",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 11,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "literatur/werken/upb.pdf",
+    "apa": {
+      "autoren": [
+        "Koschitzki, A."
+      ],
+      "verlag": "Universität Potsdam",
+      "ohneJahr": true,
+      "url": "https://uni-potsdam.de/fileadmin/projects/gsp-sachunterricht/PDfs/Anleitung_Buch_binden.pdf"
+    }
+  },
+  {
     "id": "pkarsv",
     "kurz": "PIKAS: Rechenschwierigkeiten vermeiden (Handreichung)",
     "titel": "Rechenschwierigkeiten vermeiden – Hintergrundwissen und Unterrichtsanregungen für die Schuleingangsphase",
