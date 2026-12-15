@@ -1,6 +1,7 @@
 ; Installer der Lernplattform – wird von bauen.sh mit makensis gebaut (kein Wine nötig).
 ; Nur für den aktuellen Benutzer, ohne Admin-Rechte. Steht unter Einstellungen › Apps und lässt sich dort deinstallieren.
-; Übergeben von bauen.sh: VERSION, VIVERSION, QUELLE (win-unpacked), AUSGABE, GROESSE_KB
+; Übergeben von bauen.sh: VERSION, VIVERSION, AUSGABE, BILDERZIP, GROESSE_KB
+; Die Grundschul-Bilder liegen als Zip neben dem Installer und werden mit dem in Windows eingebauten tar.exe entpackt.
 Unicode true
 ManifestDPIAware true
 RequestExecutionLevel user
@@ -46,13 +47,30 @@ VIAddVersionKey /LANG=1031 "ProductVersion" "${VERSION}"
   Sleep 800
 !macroend
 
+Function .onInit
+  IfFileExists "$EXEDIR\${BILDERZIP}" +3
+    MessageBox MB_OK|MB_ICONEXCLAMATION "Die Datei ${BILDERZIP} fehlt.$\n$\nBitte lege sie in denselben Ordner wie dieses Installationsprogramm und starte es noch einmal."
+    Abort
+FunctionEnd
+
 Section "Lernplattform" SecHaupt
   SetShellVarContext current
   !insertmacro Beenden
+  RMDir /r "$INSTDIR\resources\web"
   SetOutPath "$INSTDIR"
   ; alte Programmdateien entfernen (nur die eigenen, nie den ganzen Ordner)
   !include "dateien_weg.nsh"
   !include "dateien_rein.nsh"
+  ; Bilder entpacken
+  DetailPrint "Bilder werden entpackt …"
+  StrCpy $1 "$WINDIR\Sysnative\tar.exe"
+  IfFileExists $1 +2
+    StrCpy $1 "$SYSDIR\tar.exe"
+  nsExec::ExecToLog '"$1" -xf "$EXEDIR\${BILDERZIP}" -C "$INSTDIR\resources\web"'
+  Pop $0
+  StrCmp $0 "0" +3
+    MessageBox MB_OK|MB_ICONEXCLAMATION "Die Bilder konnten nicht entpackt werden (Fehler $0). Die Lernplattform läuft trotzdem, nur ohne Grundschul-Bilder."
+    DetailPrint "Bilder: Fehler $0"
   WriteUninstaller "$INSTDIR\Deinstallieren.exe"
 
   CreateShortCut "$SMPROGRAMS\${NAME}.lnk" "$INSTDIR\${NAME}.exe" "" "$INSTDIR\${NAME}.exe" 0
@@ -74,6 +92,7 @@ SectionEnd
 Section "Uninstall"
   SetShellVarContext current
   !insertmacro Beenden
+  RMDir /r "$INSTDIR\resources\web"
   !include "dateien_weg.nsh"
   Delete "$INSTDIR\Deinstallieren.exe"
   RMDir "$INSTDIR"

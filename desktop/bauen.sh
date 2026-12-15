@@ -35,14 +35,22 @@ npx electron-builder --win dir --x64 --publish never
 Q=dist/win-unpacked
 rm -f "$Q/resources/elevate.exe" "$Q/resources/app-update.yml"   # nicht gebraucht (elevate.exe = Admin-Helfer)
 
-# 4) Installer mit NSIS (makensis, läuft nativ unter Linux)
-{ echo "; automatisch erzeugt"
-  (cd "$Q" && find . -type f | sed 's|^\./||' | sort) | while read -r f; do echo "Delete \"\$INSTDIR\\${f//\//\\}\""; done
-  (cd "$Q" && find . -mindepth 1 -type d | sed 's|^\./||' | sort -r) | while read -r d; do echo "RMDir \"\$INSTDIR\\${d//\//\\}\""; done
+# 4) Inhalte neben das Programm legen; die Grundschul-Bilder kommen als eigenes Zip
+#    (jede Datei muss unter 500 MB bleiben, sonst lässt sie sich nicht über den Chat schicken)
+mkdir -p "$Q/resources/web"
+tar -C web --exclude='./grundschule/bilder' -cf - . | tar -C "$Q/resources/web" -xf -
+BILDER="dist/Lernplattform-Bilder-$VERSION.zip"
+(cd web && zip -q -0 -r "../$BILDER" grundschule/bilder)
+
+# 5) Installer mit NSIS (makensis, läuft nativ unter Linux)
+{ echo "; automatisch erzeugt (ohne resources/web, das wird als Ganzes entfernt)"
+  (cd "$Q" && find . -type f -not -path './resources/web/*' | sed 's|^\./||' | sort) | while read -r f; do echo "Delete \"\$INSTDIR\\${f//\//\\}\""; done
+  (cd "$Q" && find . -mindepth 1 -type d -not -path './resources/web*' | sed 's|^\./||' | sort -r) | while read -r d; do echo "RMDir \"\$INSTDIR\\${d//\//\\}\""; done
 } > dateien_weg.nsh
 echo "File /r \"$Q/*\"" > dateien_rein.nsh
-GROESSE_KB=$(( $(du -sk "$Q" | cut -f1) ))
+GROESSE_KB=$(( $(du -sk "$Q" | cut -f1) + $(du -sk web/grundschule/bilder | cut -f1) ))
 VI=$(echo "$VERSION" | awk -F. '{printf "%d.%d.%d.0", $1, $2, $3}')
-makensis -V2 -DVERSION="$VERSION" -DVIVERSION="$VI" -DAUSGABE="dist/Lernplattform-Setup-$VERSION.exe" -DGROESSE_KB=$GROESSE_KB installer.nsi
+makensis -V2 -DVERSION="$VERSION" -DVIVERSION="$VI" -DAUSGABE="dist/Lernplattform-Setup-$VERSION.exe" \
+  -DBILDERZIP="Lernplattform-Bilder-$VERSION.zip" -DGROESSE_KB=$GROESSE_KB installer.nsi
 rm -f dateien_weg.nsh dateien_rein.nsh
-ls -la dist/*.exe
+ls -la dist/*.exe dist/*.zip

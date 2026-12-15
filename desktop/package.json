@@ -1,7 +1,7 @@
 {
   "name": "lernplattform",
   "productName": "Lernplattform",
-  "version": "2026.1215.2244",
+  "version": "2026.1215.2305",
   "description": "Lernplattform – Mathe, Englisch und Grundschule",
   "author": "Moritz",
   "main": "main.js",
@@ -25,8 +25,7 @@
     "files": [
       "main.js",
       "icon.png",
-      "package.json",
-      "web/**/*"
+      "package.json"
     ],
     "asar": true,
     "compression": "normal",
