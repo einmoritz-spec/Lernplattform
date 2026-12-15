@@ -55,7 +55,7 @@ Eingefügter Baustein b = { typ: "eigen", fmt: Format /* Kopie */, liste: Format
 
 ---
 
-### Aufgabe 1: Zeichner – Karten, freie Teile, Raster, Skalierung
+### Task 1: Zeichner – Karten, freie Teile, Raster, Skalierung
 
 **Dateien:**
 - Neu: `grundschule/js/blatt/bausteine-designer.js`
@@ -80,7 +80,7 @@ Eingefügter Baustein b = { typ: "eigen", fmt: Format /* Kopie */, liste: Format
 - [ ] **Schritt 4: Tests laufen lassen** → PASS.
 - [ ] **Schritt 5: Commit** – `git add grundschule/js/blatt/bausteine-designer.js grundschule/js/app.js grundschule/tools/test/designer_hilfe.py grundschule/tools/test/test_designer_zeichner.py && git commit -m "Baustein-Designer: Zeichner für eigene Formate"`
 
-### Aufgabe 2: Schlaue Teile und Lösung
+### Task 2: Schlaue Teile und Lösung
 
 **Dateien:**
 - Ändern: `grundschule/js/blatt/bausteine-designer.js`
@@ -104,7 +104,7 @@ Eingefügter Baustein b = { typ: "eigen", fmt: Format /* Kopie */, liste: Format
 - [ ] **Schritt 4: Tests laufen lassen** → PASS; außerdem `python3 tools/test/pruef_alle.py` ohne neue Meldungen.
 - [ ] **Schritt 5: Commit** – `git commit -m "Baustein-Designer: Antwortfeld, Lücke, Ankreuzen, Auswahl, Zeichenfeld"` (nur die zwei Dateien).
 
-### Aufgabe 3: Einstellungen und Inhaltsliste am eingefügten Baustein
+### Task 3: Einstellungen und Inhaltsliste am eingefügten Baustein
 
 **Dateien:**
 - Ändern: `grundschule/js/blatt/bausteine-designer.js` (Felder `f`)
@@ -127,7 +127,7 @@ Eingefügter Baustein b = { typ: "eigen", fmt: Format /* Kopie */, liste: Format
 - [ ] **Schritt 4: Tests laufen lassen** → PASS; `python3 tools/sprachen_pruefen.py` ohne neue Fehler.
 - [ ] **Schritt 5: Commit** – `git commit -m "Baustein-Designer: Einstellungen und Inhaltsliste am Baustein"`
 
-### Aufgabe 4: Formate speichern und in der Bausteinliste zeigen
+### Task 4: Formate speichern und in der Bausteinliste zeigen
 
 **Dateien:**
 - Ändern: `grundschule/js/blatt/bausteine-designer.js` (`AB.formatExtra`, `AB.formatEinfuegen`)
@@ -150,7 +150,7 @@ Eingefügter Baustein b = { typ: "eigen", fmt: Format /* Kopie */, liste: Format
 - [ ] **Schritt 4: Tests laufen lassen** → PASS.
 - [ ] **Schritt 5: Commit** – `git commit -m "Baustein-Designer: Formate in Bausteinliste, Browser und Verzeichnis"`
 
-### Aufgabe 5: Designer – Arbeitsfläche, Teile platzieren, Bearbeiten
+### Task 5: Designer – Arbeitsfläche, Teile platzieren, Bearbeiten
 
 **Dateien:**
 - Neu: `grundschule/js/blatt/designer.js` (`window.ABDesigner`)
@@ -175,7 +175,7 @@ Eingefügter Baustein b = { typ: "eigen", fmt: Format /* Kopie */, liste: Format
 - [ ] **Schritt 4: Tests laufen lassen** → PASS; Screenshot 1440 px und dunkler Modus ansehen und Unschönes beheben.
 - [ ] **Schritt 5: Commit** – `git commit -m "Baustein-Designer: Arbeitsfläche"`
 
-### Aufgabe 6: Designer – Eigenschaften, Inhaltsliste, Aufgabenstellung
+### Task 6: Designer – Eigenschaften, Inhaltsliste, Aufgabenstellung
 
 **Dateien:**
 - Ändern: `grundschule/js/blatt/designer.js`, `grundschule/css/designer.css`
@@ -198,7 +198,7 @@ Eingefügter Baustein b = { typ: "eigen", fmt: Format /* Kopie */, liste: Format
 - [ ] **Schritt 4: Tests laufen lassen** → PASS; Tests aus Aufgabe 3 weiterhin PASS.
 - [ ] **Schritt 5: Commit** – `git commit -m "Baustein-Designer: Eigenschaften und Inhaltsliste"`
 
-### Aufgabe 7: Designer – Vorschau und Speichern; Gesamtprüfung
+### Task 7: Designer – Vorschau und Speichern; Gesamtprüfung
 
 **Dateien:**
 - Ändern: `grundschule/js/blatt/designer.js`, `grundschule/css/designer.css`
