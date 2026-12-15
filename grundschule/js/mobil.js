@@ -206,11 +206,38 @@
     });
   }
 
+  /* Handy: Dunkler Modus und Akzentfarbe aus der Kopfzeile ins Menü (sonst wird der Fachname abgeschnitten) */
+  function darstellungEintraege() {
+    const m = $("#gsMenue"); if (!m || $("#kMDunkel")) return;
+    const kD = $(".knoepfe [data-gs-dunkel]"), kA = $(".knoepfe [data-gs-akzent]");
+    const vor = $("#kDesktop") || $("#kInfo");
+    if (kD) {
+      const b = document.createElement("button");
+      b.className = "gs-menue-eintrag m-nur-handy"; b.id = "kMDunkel";
+      b.innerHTML = `<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>Dunkler Modus<span class="m-schalter"><i></i></span>`;
+      m.insertBefore(b, vor);
+      const malen = () => b.classList.toggle("an", document.documentElement.classList.contains("gs-dunkel"));
+      malen(); new MutationObserver(malen).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+      b.addEventListener("click", () => kD.click());
+    }
+    if (kA) {
+      const b = document.createElement("button");
+      b.className = "gs-menue-eintrag m-nur-handy"; b.id = "kMAkzent";
+      b.innerHTML = `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1.3"/><circle cx="12" cy="7.5" r="1.3"/><circle cx="15.5" cy="10" r="1.3"/></svg>Akzentfarbe`;
+      m.insertBefore(b, vor);
+      b.addEventListener("click", () => setTimeout(() => {
+        kA.click();
+        const p = $(".gsd-pop"), r = $("#kMenue")?.getBoundingClientRect();
+        if (p && r) { p.style.top = Math.round(r.bottom + 6) + "px"; p.style.left = Math.max(8, innerWidth - p.offsetWidth - 8) + "px"; }
+      }, 0));
+    }
+  }
+
   /* ---------- nach jedem Seitenwechsel ---------- */
   let kopfRO = null;
   function nachRoute() {
     if (!kopfRO && $("#kopf")) { kopfRO = new ResizeObserver(kopfHoehe); kopfRO.observe($("#kopf")); }
-    fachKnopf(); fachKnopfText(); inhaltsleiste(); desktopEintrag(); reiterPruefen();
+    fachKnopf(); fachKnopfText(); inhaltsleiste(); desktopEintrag(); darstellungEintraege(); reiterPruefen();
     document.fonts?.ready.then(reiterPruefen);
     document.body.classList.remove("kopf-weg"); kopfHoehe();
   }
