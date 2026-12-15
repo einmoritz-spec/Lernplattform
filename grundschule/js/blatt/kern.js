@@ -298,7 +298,7 @@ function satzRoh(inhalt, o) {
         else if (s.f.startsWith("#")) svg += sonder(s.f.slice(1), xx, bl, sz, f);
         else svg += textEl(xx, bl, s.t, { fam: s.f, size: sz, b: s.b, i: s.i, farbe: f });
         if (s.u) svg += `<line x1="${r2(xx)}" x2="${r2(xx + s.w)}" y1="${r2(bl + d * .14)}" y2="${r2(bl + d * .14)}" stroke="${f}" stroke-width="${r2(d * .055)}"/>`;
-        if (s.strich && o.loes) svg += `<line x1="${r2(xx - .4)}" x2="${r2(xx + s.w + .4)}" y1="${r2(bl - d * .3)}" y2="${r2(bl - d * .3)}" stroke="${FARBE.loes}" stroke-width="${r2(d * .07)}"/>`;
+        if (s.strich === "immer" || (s.strich && o.loes)) svg += `<line x1="${r2(xx - .4)}" x2="${r2(xx + s.w + .4)}" y1="${r2(bl - d * .3)}" y2="${r2(bl - d * .3)}" stroke="${s.strich === "immer" ? "#333" : FARBE.loes}" stroke-width="${r2(d * .07)}"/>`;
         if (s.bogen) svg += `<path d="M${r2(xx + .3)} ${r2(bl + d * .2)} Q${r2(xx + s.w / 2)} ${r2(bl + d * .2 + Math.min(d * .5, s.w * .35))} ${r2(xx + s.w - .3)} ${r2(bl + d * .2)}" fill="none" stroke="${s.bogenFarbe || FARBE.linie}" stroke-width=".35"/>`;
         if (o.nachStueck) svg += o.nachStueck(s, xx, bl, d) || "";
         xx += s.w;
