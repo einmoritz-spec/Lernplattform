@@ -587,6 +587,7 @@ baustein("rechendreieck", {
     { t: "zahl", k: "max", l: "Zahlen bis", min: 10, max: 1000000, step: 10, gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 9, gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
   selbst: DREI_SELBST,
+  teil: { modus: ["innen", "aussen", "gemischt"] }, // Gegeben je Aufgabe (nur beim Zeichnen)
   gen: dreieckGen,
   render(d, c) {
     if (!d.items) dreieckGen(d);
@@ -614,8 +615,9 @@ baustein("rechendreieck", {
       const P = q => `${r2(ox + q[0])} ${r2(oy + q[1])}`;
       svg += `<path d="M${P(A)}L${P(Bp)}L${P(C)}Z" fill="#fff" stroke="${FARBE.linie}" stroke-width=".45" stroke-linejoin="round"/>`;
       for (const t of seiten) svg += S.linie(ox + G[0], oy + G[1], ox + t.M[0], oy + t.M[1], { d: .35 });
-      const innen = W ? [0, 1, 2].map(k => +(it.eig["i" + k] != null)) : d.modus === "innen" ? [1, 1, 1] : d.modus === "aussen" ? [0, 0, 0] : [1, 0, 0];
-      const aussen = W ? [0, 1, 2].map(k => +(it.eig["o" + k] != null)) : d.modus === "innen" ? [0, 0, 0] : d.modus === "aussen" ? [1, 1, 1] : [0, 1, 0];
+      const dm = AB.teilWert(d, i, "modus"); // Gegeben – auch je Aufgabe einstellbar (def.teil)
+      const innen = W ? [0, 1, 2].map(k => +(it.eig["i" + k] != null)) : dm === "innen" ? [1, 1, 1] : dm === "aussen" ? [0, 0, 0] : [1, 0, 0];
+      const aussen = W ? [0, 1, 2].map(k => +(it.eig["o" + k] != null)) : dm === "innen" ? [0, 0, 0] : dm === "aussen" ? [1, 1, 1] : [0, 1, 0];
       /* Zahl zeichnen; selbst eingetragen: jedes Feld anklickbar (leer = unsichtbarer Platzhalter) */
       const feldTxt = (key, gegeben, v, x, y) => {
         if (W) AB.txMeta({ z: [i, key] });
@@ -661,6 +663,7 @@ baustein("zahlenhaus", {
   f: [{ t: "selbst" }, { t: "zahl", k: "dach", l: "Dachzahl (0 = gemischt)", min: 0, max: 1000000, gen: true, wenn: d => !d.eigen }, { t: "zahl", k: "stockwerke", l: "Stockwerke", min: 2, max: 12, gen: true },
     { t: "wahl", k: "modus", l: "Gegeben", o: [["links", "Links"], ["gemischt", "Gemischt"], ["dach", "Nur Dach"], ["geordnet", "Geordnet"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
   selbst: ZHAUS_SELBST,
+  teil: { modus: ["links", "gemischt", "dach"] }, // Gegeben je Aufgabe (nur beim Zeichnen; „Geordnet“ ist ein Muster)
   gen: hausGen,
   render(d, c) {
     if (!d.items) hausGen(d);
@@ -685,7 +688,7 @@ baustein("zahlenhaus", {
         const y = oy + dachH + k * zh;
         svg += S.rect(ox, y, cw, zh, { d: .35 }) + S.rect(ox + cw, y, cw, zh, { d: .35 });
         [a, b].forEach((v, j) => {
-          const gegeben = W ? g((j ? "b" : "a") + k) : d.modus === "links" ? j === 0 : d.modus === "gemischt" ? j === seite : d.modus === "geordnet" ? k < 2 : false;
+          const dm = AB.teilWert(d, i, "modus"), gegeben = W ? g((j ? "b" : "a") + k) : dm === "links" ? j === 0 : dm === "gemischt" ? j === seite : dm === "geordnet" ? k < 2 : false;
           feldTxt((j ? "b" : "a") + k, gegeben, v, ox + cw * j + cw / 2, y + zh * .72, FARBE.tinte);
         });
       });

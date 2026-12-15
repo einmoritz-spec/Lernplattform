@@ -133,6 +133,11 @@ function bewertungFormat() {
 }
 function geaendert(panel) {
   bewertungFormat();
+  // Format je Aufgabe verwerfen, sobald dieselbe Einstellung für den ganzen Baustein umgestellt wurde
+  for (const b of doc.bs) if (b.iv) {
+    for (const [i, o] of Object.entries(b.iv)) { for (const [k, w] of Object.entries(o)) if (!Array.isArray(w) || b[k] !== w[1] || b[k] === w[0]) delete o[k]; if (!Object.keys(o).length) delete b.iv[i]; }
+    if (!Object.keys(b.iv).length) delete b.iv;
+  }
   ABSpeicher.speichere(doc); gespeichert();
   app.zaehler?.();
   planeRender();
@@ -245,6 +250,7 @@ function zusammenfuehren(nb, b, pz) {
   const def = B[b.typ];
   try { if (def.gen && !Array.isArray(b.items)) def.gen(b); } catch { return false; }
   if (!Array.isArray(nb.items) || !Array.isArray(b.items) || !b.items.length) return false;
+  if (b.iv) { nb.iv = nb.iv || {}; for (const [i, o] of Object.entries(b.iv)) nb.iv[+i + nb.items.length] = JSON.parse(JSON.stringify(o)); }
   nb.items = [...nb.items, ...JSON.parse(JSON.stringify(b.items))];
   if (typeof nb.n === "number" || /^\d+$/.test(nb.n ?? "")) nb.n = nb.items.length;
   if (Array.isArray(nb.sicht) && Array.isArray(b.sicht)) nb.sicht = [...nb.sicht, ...b.sicht];
@@ -565,16 +571,8 @@ function alleWuerfeln(nurIds, teile) {
   // einzelne Aufgaben: neu würfeln und nur diese übernehmen – bei Mustern (Entdecken o. Ä.) gehört alles zusammen, dann der ganze Baustein
   for (const [b, s] of tl) {
     if (b.aufbau && b.aufbau !== "zufall") { wuerfeln(b); n++; continue; }
-    // neue Aufgaben aus frisch gewürfelten Fassungen – keine, die im Baustein schon vorkommt
-    const sig = x => JSON.stringify(x), da = new Set(b.items.filter((_, i) => !s.has(i)).map(sig)), pool = [];
-    for (let v = 0; v < 6 && pool.length < s.size; v++) {
-      const k = JSON.parse(JSON.stringify(b)); wuerfeln(k);
-      if (!Array.isArray(k.items) || k.items.length < b.items.length) break;
-      for (const x of k.items) { const g = sig(x); if (!da.has(g) && pool.length < s.size) { da.add(g); pool.push(x); } }
-    }
-    if (!pool.length) { wuerfeln(b); n++; continue; }
-    [...s].sort((x, y) => x - y).forEach((i, j) => { if (pool[j]) b.items[i] = pool[j]; });
-    delete b.tx; delete b.zugSig; delete b.buch; na += s.size;
+    if (!teileNeu(b, s)) { wuerfeln(b); n++; continue; }
+    na += s.size;
   }
   geaendert(true);
   const fest = nurIds ? 0 : doc.bs.filter(b => b.fest && kannWuerfeln(b)).length;
@@ -3213,14 +3211,83 @@ function aufgabenTexte(id, fl = aufgabenFlaechen(id)) {
 const anzahlAnpassen = b => { const f = (B[b.typ]?.f || []).find(f => f.t === "zahl" && ["n", "anzahl"].includes(f.k)); if (f) b[f.k] = b.items.length; };
 /* Aufgaben aus einem Baustein nehmen; eigene Textänderungen (tx) rücken mit (Nummern aus der Lage auf dem Blatt von quelle) */
 function aufgabenRaus(b, weg, quelle = b.id) {
-  const tiZuI = b.tx ? aufgabenTexte(quelle) : null;
+  const tiZuI = b.tx ? aufgabenTexte(quelle) : null, alt = b.items.length;
   b.items = b.items.filter((_, i) => !weg.has(i));
+  if (b.iv) { const neu = {}; for (let i = 0, j = 0; i < alt; i++) if (!weg.has(i)) { if (b.iv[i]) neu[j] = b.iv[i]; j++; } if (Object.keys(neu).length) b.iv = neu; else delete b.iv; }
   if (b.tx) {
     const raus = [...tiZuI].filter(([, i]) => weg.has(i)).map(([n]) => n), neu = {};
     for (const [n, v] of Object.entries(b.tx)) { const k = +n; if (!raus.includes(k)) neu[k - raus.filter(x => x < k).length] = v; }
     b.tx = neu; txAufraeumen(b);
   }
   anzahlAnpassen(b);
+}
+/* Gewählte Aufgaben neu erzeugen: jede behält das Format ihrer Stelle (d.iv), keine wird gleich einer anderen im Baustein */
+function teileNeu(b, s) {
+  const def = B[b.typ]; if (!def?.gen || !Array.isArray(b.items)) return false;
+  const sig = x => JSON.stringify(x), da = new Set(b.items.filter((_, i) => !s.has(i)).map(sig)), fertig = new Set();
+  for (let v = 0; v < 8 && fertig.size < s.size; v++) {
+    const k = JSON.parse(JSON.stringify(b)); delete k.buch; delete k.zugSig;
+    try { def.gen(k); } catch { return false; }
+    if (!Array.isArray(k.items) || k.items.length < b.items.length) return false;
+    for (const i of s) { if (fertig.has(i)) continue; const g = sig(k.items[i]); if (da.has(g) && v < 7) continue; b.items[i] = k.items[i]; da.add(g); fertig.add(i); }
+  }
+  delete b.tx; delete b.zugSig; delete b.buch; return true;
+}
+/* Aufgabenformat für einzelne Aufgaben festlegen (Feld k = Wert v) */
+function teileFormat(teile, k, v) {
+  merken();
+  for (const [b, s] of teile) {
+    if (b.fest) continue;
+    b.iv = b.iv || {};
+    for (const i of s) { const o = b.iv[i] || (b.iv[i] = {}); if (String(b[k]) === String(v)) delete o[k]; else o[k] = [v, b[k]]; if (!Object.keys(o).length) delete b.iv[i]; }
+    if (!Object.keys(b.iv).length) delete b.iv;
+    if (!B[b.typ]?.teil?.[k]) teileNeu(b, s); else delete b.tx; // def.teil: wirkt nur beim Zeichnen, Aufgaben bleiben
+  }
+  geaendert(true);
+}
+const teilWert = (b, i, k) => AB.teilWert(b, i, k);
+/* Welche Einstellungen gehen je Aufgabe, ohne den Baustein zu stören?
+   – vom Baustein ausdrücklich erlaubte (def.teil: Feld → Werte; das Zeichnen liest sie je Aufgabe)
+   – sonst nur solche, die beim Erzeugen in die einzelne Aufgabe eingehen: das Zeichnen hängt nicht davon ab
+     (gleiches Bild bei gleichen Aufgaben), das Erzeugen legt keine weiteren Daten neben den Aufgaben ab und
+     es erscheinen keine weiteren Einstellungen (z. B. „Selbst auswählen“). Wird je Baustein-Einstellung einmal geprüft. */
+const teilCache = new Map();
+function teilFelder(b) {
+  const def = B[b.typ];
+  if (!def?.gen || !Array.isArray(b.items) || b.items.length < 2 || b.eigen || b.eigenAn || b.buch || (b.aufbau && b.aufbau !== "zufall")) return [];
+  const { items, tx, iv, id, ...rest } = b, key = b.typ + "|" + JSON.stringify(rest);
+  if (teilCache.has(key)) return teilCache.get(key);
+  let out = [];
+  try {
+    const st = L?.seiten.flatMap(p => p.stuecke).find(x => x.b.id === b.id), ctx = AB.ctxBaustein(AB.ctxBasis(doc), b, st?.w || 170);
+    const basis = JSON.parse(JSON.stringify({ ...rest, items })), bild = d => AB.rendere({ ...d, id: "teilprobe" }, ctx, 1).svg, ref = bild(basis);
+    const feldK = new Set((def.f || []).map(f => f.k).filter(Boolean)), frei = new Set(["items", "anw", "frage", "zugSig", "buch"]);
+    const sichtbar = d => (def.f || []).filter(f => f.k && (!f.wenn || f.wenn(d))).map(f => f.k).join();
+    const kand = (def.f || []).filter(f => f.k && (f.t === "wahl" || f.t === "katwahl") && (f.gen || def.teil?.[f.k]) && !["n", "anzahl", "aufbau", "stufen"].includes(f.k) && (!f.wenn || f.wenn(b)));
+    for (const f of kand) {
+      const roh = typeof f.o === "function" ? f.o(b) : f.o || [];
+      const opts = f.t === "katwahl" ? roh.flatMap(g => g[1] || []) : roh;
+      if (opts.length < 2 || opts.length > 12) continue;
+      const erlaubt = def.teil?.[f.k];
+      if (erlaubt) { if (!erlaubt.includes(b[f.k])) continue; const ok = opts.filter(([v]) => erlaubt.includes(v)); if (ok.length > 1) out.push({ f, o: ok }); continue; }
+      // Zeichnen darf das Feld nicht lesen
+      if (bild({ ...basis, [f.k]: opts.find(o => String(o[0]) !== String(b[f.k]))?.[0] }) !== ref) continue;
+      const ok = opts.filter(([v]) => {
+        if (String(v) === String(b[f.k])) return true;
+        try {
+          const c = JSON.parse(JSON.stringify(basis)); c[f.k] = v;
+          if (sichtbar(c) !== sichtbar(basis)) return false;
+          def.gen(c);
+          if (!Array.isArray(c.items) || c.items.length !== items.length) return false;
+          for (const k of new Set([...Object.keys(c), ...Object.keys(basis)])) if (!feldK.has(k) && !frei.has(k) && JSON.stringify(c[k]) !== JSON.stringify(basis[k])) return false;
+          bild({ ...basis, items: [c.items[0], ...items.slice(1)] }); return true;
+        } catch { return false; }
+      });
+      if (ok.length > 1) out.push({ f, o: ok });
+    }
+  } catch { out = []; }
+  teilCache.set(key, out); if (teilCache.size > 200) teilCache.clear();
+  return out;
 }
 /* Kopie eines Bausteins nur mit den gewählten Aufgaben (Strg+C/X) */
 function nurAufgaben(b, behalten) { const k = JSON.parse(JSON.stringify(b)); aufgabenRaus(k, new Set(b.items.map((_, i) => i).filter(i => !behalten.has(i))), b.id); return k; }
@@ -3403,6 +3470,19 @@ function kontextMenue(ev) {
     menueOeffnen(ev.clientX, ev.clientY, tr, z?.t === "text" ? +zEl.dataset.zi : null);
   } else menueOeffnen(ev.clientX, ev.clientY, null, null, true);
 }
+/* Aufgabenformat im Menü: nur wenn ausschließlich einzelne Aufgaben gleicher Bausteinart markiert sind */
+function teilAuswahl() {
+  if (!mehr || mehr.bs.size || mehr.tx.size) return null;
+  const teile = mehrTeile().map(([id, s]) => [doc.bs.find(x => x.id === id), s]).filter(([b]) => b && !b.fest);
+  if (!teile.length || new Set(teile.map(([b]) => b.typ)).size > 1) return null;
+  const felder = teilFelder(teile[0][0]).filter(({ f, o }) => teile.every(([b]) => teilFelder(b).some(x => x.f.k === f.k)));
+  return felder.length ? { teile, felder } : null;
+}
+function teilFormatHtml() {
+  const A = teilAuswahl(); if (!A) return "";
+  const akt = k => { const w = new Set(A.teile.flatMap(([b, s]) => [...s].map(i => String(teilWert(b, i, k))))); return w.size === 1 ? [...w][0] : null; };
+  return `<div class="ab-km-teil">${A.felder.map(({ f, o }) => { const a = akt(f.k); return `<div class="ab-km-tf"><span>${esc(f.l)}</span><div class="ab-km-seg">${o.map(([v, n]) => `<button data-teil-k="${esc(f.k)}" data-teil-v="${esc(String(v))}" class="${a === String(v) ? "an" : ""}">${esc(n)}</button>`).join("")}</div></div>`; }).join("")}</div>`;
+}
 function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
   $(".ab-pop")?.remove(); bandPop?.zu();
   const nMehr = mehrfach ? (mehr.bs.size + mehrTeile().reduce((n, [, s]) => n + s.size, 0) + [...mehr.tx.values()].filter(t => !mehr.bs.has(t.id)).length) : 0;
@@ -3413,6 +3493,8 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
       ${FARBEN.map(([v, n, c]) => `<button class="ab-km-farbe ${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" data-tip="${n}" style="--f:${c}"></button>`).join("")}</div>
     ${imText ? "" : mehrfach ? `<div class="ab-km-liste"><div class="ab-km-titel">${mehrWas() && !mehr.tx.size ? mehrText() : nMehr + " markiert"}</div>
       <button data-km="weg">${IC.leeren}<span>Formatierung zurücksetzen</span></button><button data-km="alles">${IC.alle}<span>Alles markieren</span><kbd>Strg+A</kbd></button>
+      ${mehrWas() && [...doc.bs.filter(x => mehr.bs.has(x.id)), ...mehrTeile().map(([id]) => doc.bs.find(x => x.id === id))].some(x => x && kannWuerfeln(x)) ? `<button data-km="mwuerfel">${IC.wuerfel}<span>Neu würfeln</span><kbd>R</kbd></button>` : ""}
+      ${mehrfach ? teilFormatHtml() : ""}
       ${mehrWas() ? `<hr><button data-km="mloeschen" class="gefahr">${IC.muell}<span>${mehrText().replace(/^1 Baustein$/, "Baustein").replace(/^1 Aufgabe$/, "Aufgabe")} löschen</span><kbd>Entf</kbd></button>` : ""}</div>` : `<div class="ab-km-liste">
       ${tr ? (tr.info.sperre ? `<button disabled>${IC.text}<span>Text bearbeiten<small>${esc(tr.info.sperre)}</small></span></button>` : `<button data-km="bearbeiten">${IC.text}<span>Text bearbeiten</span></button>`) : zone != null ? `<button data-km="zone">${IC.text}<span>Text bearbeiten</span></button>` : ""}
       <button data-km="weg">${IC.leeren}<span>Formatierung zurücksetzen</span></button>
@@ -3432,6 +3514,9 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
     const f = e.target.closest("[data-fmt]"), fa = e.target.closest("[data-farbe]"), km = e.target.closest("[data-km]")?.dataset.km;
     if (f) { formatAnwenden(f.dataset.fmt); zu(); return; }
     if (fa) { formatAnwenden("farbe", fa.dataset.farbe); zu(); return; }
+    // Aufgabenformat: Menü bleibt offen, damit man vergleichen kann
+    const tf = e.target.closest("[data-teil-k]");
+    if (tf) { const A = teilAuswahl(); if (!A) return; const k = tf.dataset.teilK, f = A.felder.find(x => x.f.k === k), o = f?.o.find(([v]) => String(v) === tf.dataset.teilV); if (!o) return; teileFormat(A.teile, k, o[0]); tf.parentElement.querySelectorAll("button").forEach(x => x.classList.toggle("an", x === tf)); return; }
     if (!km) return; zu();
     const id = b?.id;
     if (km === "bearbeiten" && tr) { const neu = textBei(id, tr.rect.left + tr.rect.width / 2, tr.rect.top + tr.rect.height / 2) || tr; elementDirekt(id, neu); }
@@ -3441,6 +3526,7 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
     else if (km === "alles") allesMarkieren();
     else if (km === "merken") bausteinMerken(id);
     else if (km === "mloeschen") entferneMehr();
+    else if (km === "mwuerfel") alleWuerfeln(new Set(mehr?.bs || []), new Map(mehrTeile()));
     else if (km === "item" && itemZiel) {
       const bb = doc.bs.find(x => x.id === itemZiel.id); if (bb?.items?.length > 1) {
         merken(); aufgabenRaus(bb, new Set([itemZiel.i]));
