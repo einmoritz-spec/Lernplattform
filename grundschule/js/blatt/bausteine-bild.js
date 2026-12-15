@@ -64,7 +64,7 @@ const satzVon = d => SAETZE[d.satz] || Object.values(SAETZE)[0];
 /* Bildersätze mit festen Aufgabenarten (modi): andere Aufgaben gar nicht erst anbieten bzw. auf die erlaubte umstellen */
 const modusPruefen = d => { const s = satzVon(d); if (s.modi && !s.modi.includes(d.modus)) { d.modus = s.modi[0]; Object.assign(d, s.vor || {}); } };
 AB.bildsatzStart = id => { const s = SAETZE[id]; return { satz: id, modus: s?.modi?.[0] || "verbinden", ...(s?.modi ? s.vor || {} : {}) }; };
-const quelle = (s, it) => s.ordner + it.f + (s.endung || ".png");
+const quelle = (s, it) => s.ordner + it.f + (s.endung || ".webp");
 AB.bildsatzBilder = () => Object.values(SAETZE).flatMap(s => s.items.map(it => ({ src: quelle(s, it), titel: it.w, such: (it.w + " " + s.name).toLowerCase() })));
 
 const MODI = [

@@ -74,8 +74,8 @@ Beete sind höchstens etwa 1,20 m breit, damit man von beiden Seiten bis zur Mit
 Bevor wir einen Garten anlegen, **planen** wir: Wo scheint die Sonne mindestens den halben Tag? Wo ist Wasser? Wo spielen wir, wo ruhen wir uns aus, wo gärtnern wir, wo wohnen Tiere? Im Garten tragen wir **feste Schuhe** und legen Werkzeug **sicher** ab. Giftige Pflanzen gehören nicht in den Spielbereich.
 
 ## Bilder
-![Nutzungsräume-Konzept an der Heynlinschule in Königsbach-Stein](schulgarten/plan/nutzungsraeume.png)
-![Modell für einen Schulgarten: der Lerngarten in Karlsruhe](schulgarten/plan/lerngarten-karlsruhe.png)
+![Nutzungsräume-Konzept an der Heynlinschule in Königsbach-Stein](schulgarten/plan/nutzungsraeume.webp)
+![Modell für einen Schulgarten: der Lerngarten in Karlsruhe](schulgarten/plan/lerngarten-karlsruhe.webp)
 
 ## Aufgaben
 - ★ Nenne drei Dinge, die ein Garten zum Gärtnern braucht. => Licht (Sonne), Boden, Wasser

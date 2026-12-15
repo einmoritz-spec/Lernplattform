@@ -37,7 +37,7 @@ Gilt für alle weiteren Fachbücher, auch für Bücher zu nur einem Thema (z. B.
 
 Neue Bilder (aus PDFs ausgeschnitten oder einzeln hochgeladen) immer als WebP ablegen: `cd grundschule && python3 tools/webp.py bilder/…/datei.png` wandelt um (verlustfrei oder visuell verlustfrei, je nachdem was kleiner ist) und passt die Verweise an. Original-PDFs bleiben unverändert.
 
-Stand 13.12.2026: Geld komplett, Material 64 von 82 umgewandelt; Rest (Material 18, Schulgarten-Ordner) folgt mit `python3 tools/webp.py` ohne Pfad. Achtung: Bausteine hängen in den Schulgarten-Ordnern `".png"` per Code an (`BD + b[1] + ".png"`, `bausteine-bild.js`) – diese Stellen beim Umwandeln eines ganzen Ordners mit auf `.webp` stellen.
+Stand 15.12.2026: Alle Bilder unter `bilder/` sind WebP (keine PNG/JPG mehr). Eingescannte Kopiervorlagen aus Materialbänden (`bilder/material/`, A4 mit 300 dpi) immer verlustfrei speichern (`lossless=True`), damit der Druck nicht leidet; Fotos dürfen visuell verlustfrei sein. Bausteine hängen `".webp"` an (Standard in `bausteine-bild.js`/`bausteine-spiele.js`). Nachschlage-PDFs unter `literatur/` sind mit Ghostscript verkleinert (Fotos 200 dpi, Strichbilder 600 dpi, Text unverändert); Duden-Bände außer gsg und lkb sind Originale, weil sie kaum kleiner wurden.
 
 ## Lizenzen (seit BZfE, Dezember 2026)
 - Hefte mit freier Lizenz (z. B. CC BY-NC-SA 4.0): PDF nach `literatur/<reihe>/<id>.pdf`, in `literatur.json` `"pdf"` und `"lizenz"` eintragen (erscheint klein unter dem Werk). Zeichnungen und eigene Fotos daraus dürfen mit Lizenzangabe ins Portal.

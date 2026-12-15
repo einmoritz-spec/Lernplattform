@@ -180,7 +180,7 @@ Wissenswert: Bienen lieben die lange Blütezeit.
 **Tulpenzwiebeln** stecken wir im Herbst in die Erde. Im Frühling blühen sie, und die Bienen finden dort als Erste Futter. **Sonnenblumen, Ringelblumen und Kornblumen** säen wir, im Sommer blühen sie, und im Herbst sammeln wir ihre **Samen** für das nächste Jahr. Blumen mit **einfachen Blüten** sind gut für Bienen. Manche Blüten kann man essen, andere sind giftig. **Wir essen nur, was ein Erwachsener sicher kennt.**
 
 ## Bilder
-![Blumen-Rabatte im Frühling](schulgarten/blumen/rabatte.png)
+![Blumen-Rabatte im Frühling](schulgarten/blumen/rabatte.webp)
 
 ## Aufgaben
 - ★ Wann steckt man Frühblüher wie Tulpen in die Erde? => im Herbst

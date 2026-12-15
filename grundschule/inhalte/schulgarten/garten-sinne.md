@@ -71,10 +71,10 @@ Ein Garten spricht mit **Farben, Formen, Gerüchen und Geräuschen** unmittelbar
 Im Garten kannst du **sehen**, **hören**, **riechen**, **schmecken** und **fühlen**. Reibe ein Minzblatt zwischen den Fingern: Es duftet. Schließe die Augen und höre den Vögeln und Bienen zu. Gehe barfuß über einen Fühlpfad. **Probiere nur, was ein Erwachsener dir als essbar zeigt.**
 
 ## Bilder
-![NaturGalerie: eine Blüte im bunten Rahmen](schulgarten/sinne/naturgalerie.png)
-![Radieschen-Geschmackstest](schulgarten/sinne/radieschen-geschmackstest.png)
-![Tastkästen aus Schubladen](schulgarten/sinne/tastkaesten.png)
-![Schild auf Englisch an der Kräuterspirale](schulgarten/sinne/schieferschild-rosemary.png)
+![NaturGalerie: eine Blüte im bunten Rahmen](schulgarten/sinne/naturgalerie.webp)
+![Radieschen-Geschmackstest](schulgarten/sinne/radieschen-geschmackstest.webp)
+![Tastkästen aus Schubladen](schulgarten/sinne/tastkaesten.webp)
+![Schild auf Englisch an der Kräuterspirale](schulgarten/sinne/schieferschild-rosemary.webp)
 
 ## Aufgaben
 - ★ Nenne die fünf Sinne, die du im Garten brauchst. => Sehen, Hören, Riechen, Schmecken, Tasten

@@ -68,18 +68,18 @@ Himbeeren und Brombeeren müssen angebunden werden, denn die schwachen Ruten kö
 **Kletterpflanzen** wachsen an Stangen, Zäunen oder Wänden nach oben, denn oben ist mehr Licht. Manche **winden** sich um eine Stange, manche haben **Ranken**, die sich einrollen, wenn man sie berührt. Der **Efeu** hält sich mit kleinen **Haftwurzeln** fest, die **Kletterrose** mit **Stacheln**. Aus **Stangenbohnen** und langen Stangen kann man ein **Bohnentipi** bauen.
 
 ## Bilder
-![Hopfen an der Wand](schulgarten/klettern/hopfen.png)
-![Blauregen an einer Stange](schulgarten/klettern/blauregen.png)
-![Freie Seitensprossranke der Passionsblume](schulgarten/klettern/passionsblume-ranke.png)
-![Fixierte Seitensprossranke der Passionsblume](schulgarten/klettern/passionsblume-ranke-fixiert.png)
-![Blattstielranke der Waldrebe](schulgarten/klettern/waldrebe.png)
-![Haftwurzeln der Kletterhortensie](schulgarten/klettern/kletterhortensie.png)
-![Efeu mit Haftwurzeln, krautiger Spross](schulgarten/klettern/efeu-haftwurzel-krautig.png)
-![Efeu mit Haftwurzeln, verholzter Spross](schulgarten/klettern/efeu-haftwurzel-verholzt.png)
-![Haftscheiben der Jungfernrebe](schulgarten/klettern/jungfernrebe-haftscheiben.png)
-![Stachel der Kletterrose](schulgarten/klettern/kletterrose-stachel.png)
-![Zimbelkraut als Spaltenkletterer](schulgarten/klettern/zimbelkraut.png)
-![Weinrebe am Spalier](schulgarten/klettern/weinrebe-spalier.png)
+![Hopfen an der Wand](schulgarten/klettern/hopfen.webp)
+![Blauregen an einer Stange](schulgarten/klettern/blauregen.webp)
+![Freie Seitensprossranke der Passionsblume](schulgarten/klettern/passionsblume-ranke.webp)
+![Fixierte Seitensprossranke der Passionsblume](schulgarten/klettern/passionsblume-ranke-fixiert.webp)
+![Blattstielranke der Waldrebe](schulgarten/klettern/waldrebe.webp)
+![Haftwurzeln der Kletterhortensie](schulgarten/klettern/kletterhortensie.webp)
+![Efeu mit Haftwurzeln, krautiger Spross](schulgarten/klettern/efeu-haftwurzel-krautig.webp)
+![Efeu mit Haftwurzeln, verholzter Spross](schulgarten/klettern/efeu-haftwurzel-verholzt.webp)
+![Haftscheiben der Jungfernrebe](schulgarten/klettern/jungfernrebe-haftscheiben.webp)
+![Stachel der Kletterrose](schulgarten/klettern/kletterrose-stachel.webp)
+![Zimbelkraut als Spaltenkletterer](schulgarten/klettern/zimbelkraut.webp)
+![Weinrebe am Spalier](schulgarten/klettern/weinrebe-spalier.webp)
 
 ## Aufgaben
 - ★ Warum wachsen Kletterpflanzen an Wänden, Stangen und Zäunen nach oben? => Sie sind „Lichtjäger“ und kommen so zum Licht.

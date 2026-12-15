@@ -123,10 +123,10 @@ okulieren
 Pflanzen bekommen **Kinder** auf zwei Wegen. Entweder bilden sie nach der Blüte **Samen**, aus denen neue Pflanzen wachsen. Oder ein **Stück** der Pflanze wächst zu einer neuen Pflanze an: ein Ausläufer bei der Erdbeere, ein Steckling beim Lavendel, eine Knolle bei der Kartoffel. Samen, die wir selbst ernten, müssen **trocken** sein. Wir beschriften die Tüte mit **Name, Sorte und Jahr**.
 
 ## Bilder
-![Knoblauch mit Zehen und Wurzeln](schulgarten/buch/knoblauch-lkb53.png)
-![Fruchtkapsel einer Tulpe](schulgarten/buch/tulpenkapsel-lkb54.png)
-![Lavendelstecklinge](schulgarten/buch/lavendel-stecklinge-lkb55.png)
-![Steckhölzer](schulgarten/buch/steckholz-lkb56.png)
+![Knoblauch mit Zehen und Wurzeln](schulgarten/buch/knoblauch-lkb53.webp)
+![Fruchtkapsel einer Tulpe](schulgarten/buch/tulpenkapsel-lkb54.webp)
+![Lavendelstecklinge](schulgarten/buch/lavendel-stecklinge-lkb55.webp)
+![Steckhölzer](schulgarten/buch/steckholz-lkb56.webp)
 ![Okulieren in fünf Schritten](schulgarten/buch/okulieren-lkb57.svg)
 
 ## Aufgaben

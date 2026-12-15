@@ -4,7 +4,7 @@ bereich: gestalten
 klassen: 1, 2, 3, 4
 kurz: Werkzeuge kennen, richtig benutzen, pflegen – und Regeln für die Sicherheit.
 lehrplan: th26-sg-4, th10-sg-2, pr-te-tb2
-bild: schulgarten/buch/geraete-lkb29.png
+bild: schulgarten/buch/geraete-lkb29.webp
 laender: th
 buch: lkb 22, 29–31, 115–116 | mat 1.9
 schlagworte: Gartengeräte, Spaten, Grabegabel, Harke, Rechen, Hacke, Pflanzkelle, Gießkanne, Schubkarre, Gartenschere, Sicherheit, Handschuhe, Giftpflanzen, Unfall
@@ -70,7 +70,7 @@ Mit Wort und Bild beschilderte Aufhängevorrichtungen (Piktogramme) halten die O
 Mit dem **Spaten** graben wir um, mit der **Harke** machen wir die Erde glatt. Wir tragen Werkzeuge vorsichtig und legen sie nie mit den Spitzen nach oben hin. Wir essen nur, was die Lehrerin oder der Lehrer erlaubt.
 
 ## Bilder
-![Gartengeräte {ganz}](schulgarten/buch/geraete-lkb29.png)
+![Gartengeräte {ganz}](schulgarten/buch/geraete-lkb29.webp)
 
 ## Aufgaben
 - ★ Womit gräbst du die Erde um? => mit dem Spaten

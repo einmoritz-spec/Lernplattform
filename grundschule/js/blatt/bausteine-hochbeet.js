@@ -7,7 +7,7 @@ const L = FARBE.loes;
 
 /* ---------- Daten ---------- */
 /* Abb. 38: [Wort, x-Anteil, y-Anteil, Zusatz] – Zusatz = Vlies und Maschendraht (abschaltbar) */
-const HB = { bild: "bilder/schulgarten/ohnegarten/hochbeet-schichten.png", w: 514, h: 382 };
+const HB = { bild: "bilder/schulgarten/ohnegarten/hochbeet-schichten.webp", w: 514, h: 382 };
 const SCHICHTEN = [
   ["grober Gehölzschnitt", .39, .68, 0], ["grobe Gartenabfälle mit Rohkompost", .545, .46, 0], ["Gartenerde mit Reifkompost", .67, .232, 0],
   ["Vlies", .31, .43, 1], ["Maschendraht", .185, .69, 1],

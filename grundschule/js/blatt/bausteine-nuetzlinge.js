@@ -211,7 +211,7 @@ const R = {
       reihe.forEach((b, k) => {
         const i = z * pro + k, x = k * (cw + gap) + AB.restVersatz(l.length, pro, i, cw + gap);
         svg += `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(ih + lh)}" fill="#fff" fill-opacity="0"/>`;
-        svg += S.bild(BD + b[1] + ".png", x, y, cw, ih) + linie0(x, y + ih + lh - 2.4, x + cw);
+        svg += S.bild(BD + b[1] + ".webp", x, y, cw, ih) + linie0(x, y + ih + lh - 2.4, x + cw);
         if (c.loes) { const sz = Math.min(c.size, (cw - 1) / Math.max(1, txtBreite(b[0], { ...o, size: 1 }))); svg += txt(x + cw / 2, y + ih + lh - 3.6, b[0], { ...o, size: sz, anchor: "mitte", farbe: L }); }
       });
       y += ih + lh + 4; br.push(y);
@@ -222,7 +222,7 @@ const R = {
   ernaehrung(d, c) { return bildTabelle(d, c, d.items.map(n => [n, ERN.find(x => x[0] === n)[1]]), ERNT); },
   geraetbild(d, c) {
     const l = d.items, sh = d.perm2.slice(0, l.length);
-    return AB.buchstabenTabelle(c, l.length, { bild: { w: 46, h: 26, src: i => BD + BILD(l[i])[1] + ".png" }, rechts: i => GAUFG[l[sh[i]]], loes: i => "ABCDEFGHIJKLMNOP"[sh.indexOf(i)] });
+    return AB.buchstabenTabelle(c, l.length, { bild: { w: 46, h: 26, src: i => BD + BILD(l[i])[1] + ".webp" }, rechts: i => GAUFG[l[sh[i]]], loes: i => "ABCDEFGHIJKLMNOP"[sh.indexOf(i)] });
   },
   beobachten(d, c) {
     const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.min(c.size, 11) }, teile = ["Blatt", "Stängel", "Blüte", "Frucht / Same"], z = Math.max(1, Math.min(4, +d.zeilen || 2)), rh = 9.5;
@@ -258,7 +258,7 @@ function bildTabelle(d, c, l, kopf) {
   y = 8;
   l.forEach(([n, a], i) => {
     const b = BILD(n), rh = ih + 5, my = y + rh / 2;
-    svg += hit(i, y, rh, c.w) + S.bild(BD + b[1] + ".png", 0, y + 2.5, iw, ih) + txt(iw + 5, my + fsz(c) * .35, n, o);
+    svg += hit(i, y, rh, c.w) + S.bild(BD + b[1] + ".webp", 0, y + 2.5, iw, ih) + txt(iw + 5, my + fsz(c) * .35, n, o);
     xs.forEach((x0, q) => { const cx = x0 + bw[q] / 2 - s / 2; svg += kasten(cx, my - s / 2, s); if (c.loes && a === q) svg += kreuz(cx + s / 2, my, s * 1.3); });
     svg += S.linie(0, y + rh, c.w, y + rh, { farbe: FARBE.hell, d: .25 }); y += rh; br.push(y);
   });

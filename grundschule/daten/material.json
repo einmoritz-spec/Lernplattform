@@ -45,15 +45,15 @@
  },
  "5.1": {
   "titel": "Tipps zum Experimentieren",
-  "bild": "bilder/material/lkbm-5.1.png"
+  "bild": "bilder/material/lkbm-5.1.webp"
  },
  "5.2": {
   "titel": "Wie tief soll gesät werden?",
-  "bild": "bilder/material/lkbm-5.2.png"
+  "bild": "bilder/material/lkbm-5.2.webp"
  },
  "5.3": {
   "titel": "Der richtige Abstand",
-  "bild": "bilder/material/lkbm-5.3.png"
+  "bild": "bilder/material/lkbm-5.3.webp"
  },
  "1.12": {
   "titel": "Pflegeplan",
@@ -81,7 +81,7 @@
  },
  "5.5": {
   "titel": "Früchte ohne Bestäuber?",
-  "bild": "bilder/material/lkbm-5.5.png"
+  "bild": "bilder/material/lkbm-5.5.webp"
  },
  "4.18": {
   "titel": "Apfelringe herstellen",
@@ -105,7 +105,7 @@
  },
  "5.4": {
   "titel": "Vitamin-C-Gehalte verändern sich",
-  "bild": "bilder/material/lkbm-5.4.png"
+  "bild": "bilder/material/lkbm-5.4.webp"
  },
  "3.1": {
   "titel": "Wildnis unter unseren Füßen – Tiere im Boden",
@@ -162,15 +162,15 @@
  },
  "4.6": {
   "titel": "Süß ist nicht gleich süß",
-  "bild": "bilder/material/lkbm-4.6.png"
+  "bild": "bilder/material/lkbm-4.6.webp"
  },
  "4.8": {
   "titel": "Duftwelt des Mittelmeers",
-  "bild": "bilder/material/lkbm-4.8.png"
+  "bild": "bilder/material/lkbm-4.8.webp"
  },
  "4.9": {
   "titel": "Minze ist nicht gleich Minze",
-  "bild": "bilder/material/lkbm-4.9.png"
+  "bild": "bilder/material/lkbm-4.9.webp"
  },
  "4.10": {
   "titel": "Alles Zitrone? – Teetest mit Kräutern",
@@ -186,11 +186,11 @@
  },
  "4.7": {
   "titel": "Vom Samen zum Samen",
-  "bild": "bilder/material/lkbm-4.7-1.png",
+  "bild": "bilder/material/lkbm-4.7-1.webp",
   "bilder": [
-   "bilder/material/lkbm-4.7-1.png",
-   "bilder/material/lkbm-4.7-2.png",
-   "bilder/material/lkbm-4.7-3.png"
+   "bilder/material/lkbm-4.7-1.webp",
+   "bilder/material/lkbm-4.7-2.webp",
+   "bilder/material/lkbm-4.7-3.webp"
   ]
  },
  "4.15": {
@@ -267,14 +267,14 @@
  },
  "6.1": {
   "titel": "Lerngartenkalender",
-  "bild": "bilder/material/lkbm-6.1-1.png",
+  "bild": "bilder/material/lkbm-6.1-1.webp",
   "bilder": [
-   "bilder/material/lkbm-6.1-1.png",
-   "bilder/material/lkbm-6.1-2.png",
-   "bilder/material/lkbm-6.1-3.png",
-   "bilder/material/lkbm-6.1-4.png",
-   "bilder/material/lkbm-6.1-5.png",
-   "bilder/material/lkbm-6.1-6.png"
+   "bilder/material/lkbm-6.1-1.webp",
+   "bilder/material/lkbm-6.1-2.webp",
+   "bilder/material/lkbm-6.1-3.webp",
+   "bilder/material/lkbm-6.1-4.webp",
+   "bilder/material/lkbm-6.1-5.webp",
+   "bilder/material/lkbm-6.1-6.webp"
   ]
  },
  "1.6": {
@@ -307,7 +307,7 @@
  },
  "4.5": {
   "titel": "Vögel auf Futtersuche",
-  "bild": "bilder/material/lkbm-4.5.png"
+  "bild": "bilder/material/lkbm-4.5.webp"
  },
  "wkk:1": {
   "titel": "Klammerkarten: Bäume, Tiere und Pflanzen im Wald",

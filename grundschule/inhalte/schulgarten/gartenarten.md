@@ -80,7 +80,7 @@ Ein Schulgarten kann vieles sein: ein Ort zum **Erholen**, ein Ort zum **Lernen*
 ## Bilder
 ![Gartentypen: Schrebergarten, Gemeinschaftsgarten](schulgarten/fibel/gartentypen-1.webp)
 ![Gartentypen: Kräutergarten, Balkon- und Dachgarten, Bauerngarten](schulgarten/fibel/gartentypen-2.webp)
-![Modell für einen Schulgarten: der Lerngarten der Pädagogischen Hochschule Karlsruhe](schulgarten/plan/lerngarten-karlsruhe.png)
+![Modell für einen Schulgarten: der Lerngarten der Pädagogischen Hochschule Karlsruhe](schulgarten/plan/lerngarten-karlsruhe.webp)
 
 ## Aufgaben
 - ★ Wo gärtnern Kinder im Schulgarten? Nenne zwei Beispiele. => in eigenen Beeten, in Gemeinschaftsbeeten
