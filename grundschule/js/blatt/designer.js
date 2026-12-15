@@ -75,18 +75,27 @@ function zeichneKarte() {
   sv.setAttribute("viewBox", `0 0 ${W()} ${H()}`);
   sv.innerHTML = svg;
 }
+/* Griffe: am Touchgerät bei kleinen Teilen nur die Ecken (sonst überdecken sich die fingergroßen Griffe) */
+function griffeFuer(t) {
+  const alle = ["nw", "n", "ne", "e", "se", "s", "sw", "w"];
+  if (!wurzel.classList.contains("touch")) return alle;
+  return alle.filter(g => !((g === "n" || g === "s") && t.w * Z < 80) && !((g === "e" || g === "w") && t.h * Z < 80));
+}
+/* Ist das Teil kaum größer als zwei Griffe, liegen die Eckgriffe außen – die Mitte bleibt zum Verschieben frei */
+function griffeAussen(t) { return wurzel.classList.contains("touch") && Math.min(t.w, t.h) * Z < 48; }
 function zeichneUeber() {
   const ue = $(".ds-ueber", wurzel), einzel = sel.length === 1 ? teil(sel[0]) : null;
   const box = (t) => `left:${t.x * Z}px;top:${t.y * Z}px;width:${Math.max(t.w * Z, 6)}px;height:${Math.max(t.h * Z, 6)}px`;
   const c = ctx(), it = ansichtsZeile();
   ue.innerHTML = F.teile.map(t => `<div class="ds-teil${sel.includes(t.id) ? " an" : ""}${draussen(t) ? " draussen" : ""}${t.gemischt ? " gemischt" : ""}${AB.teilUeberlauf?.(t, F, t.gemischt ? gemischteZeile() : it, c) ? " ueberlauf" : ""}" data-tid="${esc(t.id)}" style="${box(t)}"></div>`).join("")
-    + (einzel ? `<div class="ds-griffe" style="${box(einzel)}">${["nw", "n", "ne", "e", "se", "s", "sw", "w"].map(g => `<span class="ds-griff" data-griff="${g}"></span>`).join("")}</div>` : "")
+    + (einzel ? `<div class="ds-griffe${griffeAussen(einzel) ? " aussen" : ""}" style="${box(einzel)}">${griffeFuer(einzel).map(g => `<span class="ds-griff" data-griff="${g}"></span>`).join("")}</div>` : "")
     + ["karte-e", "karte-s", "karte-se"].map(g => `<span class="ds-griff ds-kgriff" data-griff="${g}"></span>`).join("");
 }
 function zoomAnpassen() {
   const fl = $(".ds-flaeche", wurzel); if (!fl) return;
   const r = fl.getBoundingClientRect();
-  Z = Math.max(2, Math.min(14, Math.min((r.width - 96) / W(), (r.height - 96) / H())));
+  const rand = istHandy() ? 28 : 96;   // am Handy zählt jeder Millimeter
+  Z = Math.max(1.5, Math.min(14, Math.min((r.width - rand) / W(), (r.height - rand) / H())));
   buehne();
 }
 function buehne() {
@@ -305,7 +314,10 @@ function inhaltBinden() {
 }
 
 /* ---------- Auswahl, Hinzufügen, Löschen ---------- */
-function waehle(ids) { sel = ids; zeichneUeber(); eigZeichnen(); }
+function waehle(ids) {
+  sel = ids; zeichneUeber(); eigZeichnen();
+  if (istHandy()) { if (ids.length) { if (wurzel.dataset.feld !== "inhalt") feldSetzen("eig"); } else if (wurzel.dataset.feld === "eig") feldSetzen(""); }
+}
 function neuesTeil(art, x, y) {
   $(".ds-start", wurzel)?.remove();   // Startauswahl offen: gilt als „Leer“
   const t = teilNormal({ art });
@@ -319,6 +331,7 @@ function neuesTeil(art, x, y) {
   t.x = x == null ? r1((W() - t.w) / 2) : r1(Math.max(0, Math.min(W() - t.w, x)));
   t.y = y == null ? r1((H() - t.h) / 2) : r1(Math.max(0, Math.min(H() - t.h, y)));
   merken(); F.teile.push(t); sel = [t.id]; alles();
+  if (istHandy()) feldSetzen("eig");
 }
 function loeschen() { if (!sel.length) return; merken(); F.teile = F.teile.filter(t => !sel.includes(t.id)); sel = []; alles(); }
 function kopieren(ausschneiden) { const ts = gewaehlt(); if (!ts.length) return; ablage = JSON.stringify(ts); if (ausschneiden) loeschen(); }
@@ -452,6 +465,7 @@ function taste(e) {
   const strg = e.ctrlKey || e.metaKey, k = e.key.toLowerCase();
   if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation();
     if ($(".ds-uebernahme")) return $(".ds-uebernahme").zu?.();
+    if ($(".ds-mehr", wurzel)) return $(".ds-mehr", wurzel).remove();
     if ($(".ds-ablage", wurzel)) return ablageZu(); if ($(".ds-vs-bg", wurzel)) return vorschauZu(); if ($(".ds-spaltenwahl")) return $(".ds-spaltenwahl").remove();
     if (imFeld) return e.target.blur(); if (sel.length) return waehle([]); return schliessen(); }
   if ($(".ds-vs-bg, .ds-ablage, .ds-uebernahme, .ds-start", wurzel)) { if (!(strg && k === "p")) e.stopImmediatePropagation(); return; }
@@ -473,8 +487,8 @@ function taste(e) {
 
 /* ---------- Öffnen und Schließen ---------- */
 function geruest() {
-  const gruppen = GRUPPEN.map(([n, arten]) => `<div class="ds-gruppe"><h4>${n}</h4>${arten.map(a => `<button class="ds-neu" data-neu="${a}">${svgP(ARTIC[a])}<span>${ARTNAME[a]}</span></button>`).join("")}</div>`).join("");
-  return `<div class="ds${innerWidth < 900 ? " links-zu rechts-zu" : ""}" role="dialog" aria-label="Baustein-Designer">
+  const gruppen = GRUPPEN.map(([n, arten]) => `<div class="ds-gruppe"><h4>${n}</h4>${arten.map(a => `<button class="ds-neu" data-neu="${a}" data-tip="${ARTNAME[a]}">${svgP(ARTIC[a])}<span>${ARTNAME[a]}</span></button>`).join("")}</div>`).join("");
+  return `<div class="ds" role="dialog" aria-label="Baustein-Designer">
     <header class="ds-kopf">
       <button class="knopf leise" data-ds="zurueck">${svgP(IC.zurueck)}Zurück</button>
       <input class="ds-name" type="text" placeholder="Name des Formats" value="${esc(F.name)}" aria-label="Name des Formats">
@@ -490,6 +504,13 @@ function geruest() {
     <main class="ds-flaeche"><div class="ds-buehne"><svg class="ds-karte" xmlns="http://www.w3.org/2000/svg" fill="#16202b" stroke="none"></svg><div class="ds-ueber"></div></div></main>
     <aside class="ds-eig"><button class="ds-klapp" data-ds="rechts" data-tip="Leiste ein-/ausklappen">${svgP(IC.rechts)}</button><div class="ds-eig-inhalt"></div></aside>
     <section class="ds-inhalt"></section>
+    <nav class="ds-daumen" aria-label="Werkzeuge">
+      <button data-daumen="teile">${svgP("M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM16.5 13v7M13 16.5h7")}<span>Teile</span></button>
+      <button data-daumen="eig">${svgP("M4 7h10M18 7h2M4 17h4M12 17h8M16 5v4M10 15v4")}<span>Eigenschaften</span></button>
+      <button data-daumen="inhalt">${svgP("M4 5h16v14H4zM4 10h16M4 14.5h16M10 5v14")}<span>Inhalte</span></button>
+      <button data-daumen="vorschau">${svgP("M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6")}<span>Vorschau</span></button>
+      <button data-daumen="mehr">${svgP("M5 12h.01M12 12h.01M19 12h.01")}<span>Mehr</span></button>
+    </nav>
   </div>`;
 }
 /* ---------- Start: leer oder aus einer Vorlage ---------- */
@@ -516,22 +537,67 @@ function startZeigen() {
   });
 }
 
+/* Größenklassen wie im Editor: Handy ≤ 700 px, Tablet bis 1100 px, Touch bei grobem Zeiger */
+function klassenSetzen() {
+  if (!wurzel) return;
+  const w = innerWidth;
+  const warHandy = wurzel.classList.contains("handy"), warTablet = wurzel.classList.contains("tablet");
+  wurzel.classList.toggle("handy", w <= 700);
+  wurzel.classList.toggle("tablet", w > 700 && w <= 1100);
+  wurzel.classList.toggle("touch", matchMedia("(hover: none), (pointer: coarse)").matches);
+  // beim Drehen schwebende Menüs schließen – sie hängen an Knöpfen, die es im anderen Aufbau nicht mehr gibt
+  if (warHandy !== wurzel.classList.contains("handy") || warTablet !== wurzel.classList.contains("tablet")) { $(".ds-mehr", wurzel)?.remove(); $(".ds-uebernahme", wurzel)?.zu?.(); }
+}
 let groesseRO = null;
 function oeffnen(fmt) {
   if (wurzel) schliessen(true);
   F = formatLaden(fmt); sel = []; hist = []; zukunft = []; dirty = false; zeile = 0;
   document.body.insertAdjacentHTML("beforeend", geruest());
   wurzel = $(".ds");
-  $(".ds-kopf", wurzel).addEventListener("click", e => {
-    const a = e.target.closest("[data-ds]")?.dataset.ds;
-    if (a === "zurueck") schliessen();
+  klassenSetzen(); addEventListener("resize", klassenSetzen);
+  oeffnenBinden();
+  oeffnenRest(fmt);
+}
+function oeffnenBinden() {
+  $(".ds-kopf", wurzel).addEventListener("click", e => kopfAktion(e.target.closest("[data-ds]")?.dataset.ds));
+  $(".ds-daumen", wurzel).addEventListener("click", e => {
+    const d = e.target.closest("[data-daumen]")?.dataset.daumen; if (!d) return;
+    if (d === "vorschau") { feldSetzen(""); return vorschau(); }
+    if (d === "mehr") return mehrZeigen(e.target.closest("[data-daumen]"));
+    feldSetzen(wurzel.dataset.feld === d ? "" : d);
+  });
+}
+function kopfAktion(a) {
+  $(".ds-mehr", wurzel)?.remove();
+  if (a === "zurueck") schliessen();
     else if (a === "undo") zurueck();
     else if (a === "redo") vor();
     else if (a === "sichern") dateiSichern();
     else if (a === "laden") dateiLaden();
     else if (a === "vorschau") vorschau();
-    else if (a === "speichern") speichern();
-  });
+  else if (a === "speichern") speichern();
+}
+/* ---------- Handy: ein Feld von unten (Teile, Eigenschaften oder Inhalte) ---------- */
+const istHandy = () => !!wurzel?.classList.contains("handy");
+function feldSetzen(f) {
+  if (!wurzel) return;
+  if (f) wurzel.dataset.feld = f; else delete wurzel.dataset.feld;
+  $$(".ds-daumen [data-daumen]", wurzel).forEach(b => b.classList.toggle("an", b.dataset.daumen === f));
+  $(".ds-mehr", wurzel)?.remove();
+}
+function mehrZeigen(knopf) {
+  if ($(".ds-mehr", wurzel)) return $(".ds-mehr", wurzel).remove();
+  const r = knopf.getBoundingClientRect();
+  wurzel.insertAdjacentHTML("beforeend", `<div class="ds-mehr" style="right:8px;bottom:${innerHeight - r.top + 6}px">
+    <button data-ds="redo"${zukunft.length ? "" : " disabled"}>${svgP(IC.redo)}Wiederholen</button>
+    <button data-ds="sichern">${svgP("M12 4v11M7 10l5 5 5-5M5 20h14")}Als Datei sichern</button>
+    <button data-ds="laden">${svgP("M12 20V9M7 14l5-5 5 5M5 4h14")}Datei laden</button></div>`);
+  const m = $(".ds-mehr", wurzel);
+  m.addEventListener("click", e => { const a = e.target.closest("[data-ds]")?.dataset.ds; if (a) kopfAktion(a); });
+  const aussen = ev => { if (!m.isConnected) return document.removeEventListener("pointerdown", aussen, true); if (!m.contains(ev.target) && !ev.target.closest('[data-daumen="mehr"]')) { m.remove(); document.removeEventListener("pointerdown", aussen, true); } };
+  setTimeout(() => document.addEventListener("pointerdown", aussen, true));
+}
+function oeffnenRest(fmt) {
   $(".ds-name", wurzel).addEventListener("input", e => { if (!e.target.dataset.alt) { merken(); e.target.dataset.alt = "1"; knoepfe(); } F.name = e.target.value; });
   $(".ds-name", wurzel).addEventListener("blur", e => delete e.target.dataset.alt);
   wurzel.addEventListener("click", e => {
@@ -551,7 +617,7 @@ function oeffnen(fmt) {
 function schliessen(ohneFrage) {
   if (!wurzel) return;
   if (!ohneFrage && dirty && !confirm("Ungespeicherte Änderungen verwerfen?")) return;
-  groesseRO?.disconnect(); window.removeEventListener("keydown", taste, true);
+  groesseRO?.disconnect(); window.removeEventListener("keydown", taste, true); removeEventListener("resize", klassenSetzen);
   document.removeEventListener("pointermove", zugBewegen); document.removeEventListener("pointerup", zugEnde); zug = null;
   wurzel.remove(); wurzel = null; F = null;
 }

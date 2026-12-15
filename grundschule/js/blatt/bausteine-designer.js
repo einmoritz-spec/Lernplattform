@@ -30,6 +30,14 @@ function formatNormal(f0) {
     ton: TOENE[k0.ton] ? k0.ton : "grau",
   };
   const spalten = (Array.isArray(f.spalten) ? f.spalten : []).filter(s => s && s.k).map(s => ({ k: String(s.k), l: String(s.l || s.k), art: ["text", "bild", "zahl", "rf"].includes(s.art) ? s.art : "text" }));
+  // doppelte Schlüssel und Namen (z. B. aus von Hand bearbeiteten Dateien) eindeutig machen; die erste Spalte behält ihren Namen
+  const ks = new Set(), ls = new Set();
+  for (const s of spalten) {
+    while (ks.has(s.k)) s.k = "s" + uid();
+    ks.add(s.k);
+    if (ls.has(s.l)) { let n = 2; while (ls.has(`${s.l} ${n}`)) n++; s.l = `${s.l} ${n}`; }
+    ls.add(s.l);
+  }
   const teile = (Array.isArray(f.teile) ? f.teile : []).filter(t => t && typeof t === "object" && Object.hasOwn(ARTEN, t.art)).map(t => {
     const [sw, sh] = STD_GROESSE[t.art];
     const w = Math.max(1, Math.min(karte.w, zahl(t.w, sw))), h = Math.max(0, Math.min(karte.h, zahl(t.h, sh)));

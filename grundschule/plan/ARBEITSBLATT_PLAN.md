@@ -57,7 +57,7 @@ Bei allen Mathe-Bausteinen einstellbar statt nur Zufall (Grundlage: Wittmann & M
 - [x] Neue Bausteine: Satzglieder (trennen, Umstellprobe, bestimmen), Bildergeschichte (Bilder, ordnen, Stichwörter, malen), Bruchteile (nur ½, ¼, ¾ – Lehrplan Sachsen-Anhalt 2026: Brüche nur als ¼, ½, ¾ bei Größen)
 
 ## Baustein-Designer (Dez. 2026)
-- [x] Eigene Aufgabenformate gestalten (Karte mit Teilen, Inhaltsliste, Lösung automatisch), Start über „Designer“ in der Bausteinliste und im Browser – Entwurf: BAUSTEINDESIGNER_PLAN.md; Etappe 3 (Verbinden, Startvorlagen, Übernehmen, Datei) fertig, Etappe 4 (Tablet/Handy) offen
+- [x] Eigene Aufgabenformate gestalten (Karte mit Teilen, Inhaltsliste, Lösung automatisch), Start über „Designer“ in der Bausteinliste und im Browser – Entwurf: BAUSTEINDESIGNER_PLAN.md; Etappe 3 (Verbinden, Startvorlagen, Übernehmen, Datei) und Etappe 4 (Tablet/Handy) fertig
 
 ## Ideen für später
 - Rechtschreibprüfung beim direkten Bearbeiten
