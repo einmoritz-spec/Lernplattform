@@ -26,7 +26,7 @@ const BILDER = [["Rosmarin", "rosmarin", 203 / 333], ["Lavendel", "lavendel", 17
 const BILD = n => BILDER.find(b => b[0] === n);
 /* Kräuterspirale Abb. 54 (S. 96): Platz der Namen im Plan [Mitte x, Mitte y, Breite] bei 1100 × 785 Punkten */
 const SLOTS = {"Gartenkerbel": [441, 82, 108], "Schnittlauch": [580, 87, 106], "Majoran": [596, 116, 69], "Zimbelkraut": [810, 139, 104], "Petersilie": [328, 162, 76], "Basilikum": [620, 186, 83], "Ysop": [730, 213, 39], "Rosmarin": [518, 233, 78], "Sommerbohnenkraut": [298, 243, 179], "Winterbohnenkraut": [703, 265, 110], "Knoblauch": [251, 312, 62], "Salbei": [540, 302, 51], "Lavendel": [433, 342, 74], "Zitronenmelisse": [262, 376, 137], "Schwarzkümmel": [686, 380, 137], "Weißer Mauerpfeffer": [837, 412, 118], "Thymian": [492, 423, 71], "Koriander": [644, 441, 83], "Zitronenthymian": [576, 467, 141], "Brunnenkresse": [308, 439, 124], "Wasserminze": [312, 556, 111]};
-const SPLAN = BD + "kraeuterspirale-leer.png", SW = 1100, SH = 785;
+const SPLAN = BD + "kraeuterspirale-leer.webp", SW = 1100, SH = 785;
 const SPNAMEN = Object.keys(SLOTS);
 /* Aussagen: [Text, Antwort 0/1, Berichtigung] */
 const RF = [
@@ -197,7 +197,7 @@ const R = {
       reihe.forEach((b, k) => {
         const i = z * pro + k, x = k * (cw + gap) + AB.restVersatz(l.length, pro, i, cw + gap);
         svg += `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(ih + lh)}" fill="#fff" fill-opacity="0"/>`;
-        svg += S.bild(BD + b[1] + ".png", x, y, cw, ih) + linie0(x, y + ih + lh - 2.4, x + cw);
+        svg += S.bild(BD + b[1] + ".webp", x, y, cw, ih) + linie0(x, y + ih + lh - 2.4, x + cw);
         if (c.loes) { const sz = Math.min(c.size, (cw - 1) / Math.max(1, txtBreite(b[0], { ...o, size: 1 }))); svg += txt(x + cw / 2, y + ih + lh - 3.6, b[0], { ...o, size: sz, anchor: "mitte", farbe: L }); }
       });
       y += ih + lh + 4; br.push(y);

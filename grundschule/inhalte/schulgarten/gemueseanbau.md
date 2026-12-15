@@ -273,10 +273,10 @@ Von der **Möhre** essen wir die Wurzel, vom **Salat** die Blätter, von der **T
 ![Frühbeet](schulgarten/fibel/fruehbeet.webp)
 ![Hochbeet](schulgarten/fibel/hochbeet.webp)
 ![Gewächshaus](schulgarten/fibel/gewaechshaus.webp)
-![Schülerbeete](schulgarten/buch/schuelerbeete-lkb38.png)
-![Beetplan mit Vor-, Haupt- und Nachkultur](schulgarten/buch/beetplan-mischkultur-lkb41.png)
-![Schnecke](schulgarten/buch/schnecke-lkb45.png)
-![Wassertankstelle](schulgarten/buch/wassertankstelle-lkb68.png)
+![Schülerbeete](schulgarten/buch/schuelerbeete-lkb38.webp)
+![Beetplan mit Vor-, Haupt- und Nachkultur](schulgarten/buch/beetplan-mischkultur-lkb41.webp)
+![Schnecke](schulgarten/buch/schnecke-lkb45.webp)
+![Wassertankstelle](schulgarten/buch/wassertankstelle-lkb68.webp)
 
 ## Aufgaben
 - ★ Welchen Teil der Möhre essen wir? => die Wurzel

@@ -78,9 +78,9 @@ Samen oder Früchte vieler Kulturpflanzen werden zur Ölproduktion verwendet, zu
 Mit **Pflanzen kann man färben**: Blüten, Blätter, Wurzeln und Rinde enthalten Farben. Man kocht die Pflanzenteile aus und legt einen Stoff in die Farbbrühe. Aus der **Brennnessel** kann man Fasern gewinnen, und aus **Sonnenblumenkernen** wird Öl. Das ist viel Arbeit: Für einen Liter Öl braucht man mindestens 5 kg Kerne. **Beim Kochen hilft immer ein Erwachsener.**
 
 ## Bilder
-![Saflor (Färberdistel)](schulgarten/faerbe/saflor.png)
-![Mit Naturfarben gefärbte Wolle](schulgarten/faerbe/gefaerbte-wolle.png)
-![Blüten vom Saat-Lein](schulgarten/faerbe/saat-lein-blueten.png)
+![Saflor (Färberdistel)](schulgarten/faerbe/saflor.webp)
+![Mit Naturfarben gefärbte Wolle](schulgarten/faerbe/gefaerbte-wolle.webp)
+![Blüten vom Saat-Lein](schulgarten/faerbe/saat-lein-blueten.webp)
 
 ## Aufgaben
 - ★ Woraus bekommt man Pflanzenfarben? => aus Blüten, Früchten, Wurzeln, Stängeln, Rinde und Blättern

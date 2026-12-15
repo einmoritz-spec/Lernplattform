@@ -141,12 +141,12 @@ Hände und Gemüse waschen, saubere Arbeitsflächen, sicherer Umgang mit Messern
 Beim **Ernten** nehmen wir Eimer und saubere Schüsseln mit. **Radieschen** ziehen wir aus der Erde, **Salat** schneiden wir über der Erde ab. **Zucchini** ernten wir früh, wenn sie klein sind. **Kartoffeln** lagern wir **dunkel**, sonst werden sie grün und giftig. Aus Äpfeln machen wir **Apfelringe** und **Apfelkompott**.
 
 ## Bilder
-![Frisch geerntete Radieschen](schulgarten/buch/radieschen-ernte-lkb48.png)
-![Scharfe Paprika und Lavendel trocknen](schulgarten/buch/paprika-lavendel-trocknen-lkb49.png)
-![Kürbisse](schulgarten/buch/kuerbisse-lkb49.png)
-![Himbeer-Minze-Joghurt, Kräuter und essbare Blüten](schulgarten/verwerten/goethe-joghurt-essbare-blueten.png)
-![Getrocknete Teekräuter](schulgarten/verwerten/teekraeuter-getrocknet.png)
-![Pizza mit frisch geernteter Zucchini](schulgarten/verwerten/pizza-zucchini.png)
+![Frisch geerntete Radieschen](schulgarten/buch/radieschen-ernte-lkb48.webp)
+![Scharfe Paprika und Lavendel trocknen](schulgarten/buch/paprika-lavendel-trocknen-lkb49.webp)
+![Kürbisse](schulgarten/buch/kuerbisse-lkb49.webp)
+![Himbeer-Minze-Joghurt, Kräuter und essbare Blüten](schulgarten/verwerten/goethe-joghurt-essbare-blueten.webp)
+![Getrocknete Teekräuter](schulgarten/verwerten/teekraeuter-getrocknet.webp)
+![Pizza mit frisch geernteter Zucchini](schulgarten/verwerten/pizza-zucchini.webp)
 
 ## Aufgaben
 - ★ Was nimmst du mit in den Garten, wenn du ernten willst? => Eimer, Körbe, Schüsseln oder Tüten, Schere oder Messer

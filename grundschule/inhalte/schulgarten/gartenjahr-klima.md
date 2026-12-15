@@ -95,11 +95,11 @@ Längere Hitze- und Trockenperioden, Starkregen, mildere Winter und Spätfröste
 Im **Frühling** säen wir, im **Sommer** gießen und ernten wir, im **Herbst** ernten wir und räumen die Beete ab, im **Winter** planen wir den neuen Garten und füttern die Vögel. Gegossen wird **morgens**. **Pflanze nie vor der Kalten Sophie!** Das heißt: Frostempfindliche Pflanzen kommen erst nach Mitte Mai ins Beet. Regenwasser aus der Tonne ist gut zum Gießen.
 
 ## Bilder
-![Entwicklungszyklus des Asiatischen Marienkäfers](schulgarten/jahr/marienkaefer-zyklus.png)
-![Der Kreislauf des Wassers](schulgarten/jahr/wasserkreislauf.png)
-![Zwei Marienkäfer bei der Begattung](schulgarten/jahr/marienkaefer-paarung.png)
-![Die Jahresuhr der phänologischen Jahreszeiten](schulgarten/jahr/phaenologische-jahresuhr.png)
-![Gartenkalender mit fünf Kulturen und den Schulferien](schulgarten/jahr/gartenkalender-ferien.png)
+![Entwicklungszyklus des Asiatischen Marienkäfers](schulgarten/jahr/marienkaefer-zyklus.webp)
+![Der Kreislauf des Wassers](schulgarten/jahr/wasserkreislauf.webp)
+![Zwei Marienkäfer bei der Begattung](schulgarten/jahr/marienkaefer-paarung.webp)
+![Die Jahresuhr der phänologischen Jahreszeiten](schulgarten/jahr/phaenologische-jahresuhr.webp)
+![Gartenkalender mit fünf Kulturen und den Schulferien](schulgarten/jahr/gartenkalender-ferien.webp)
 
 ## Aufgaben
 - ★ In welcher Himmelsrichtung geht die Sonne auf? => im Osten

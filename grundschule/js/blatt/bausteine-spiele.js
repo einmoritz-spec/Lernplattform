@@ -17,7 +17,7 @@ function zweitBilder() {
 }
 const SAETZE = () => { zweitBilder(); return Object.fromEntries(Object.entries(AB.bildsaetze || {}).filter(([k, v]) => v.items.length >= MIN_BILDER && !AB.bildsatzAus?.(k, v))); };
 const satzVon = d => SAETZE()[d.satz] || SAETZE().gartengeraete || Object.values(SAETZE())[0];
-const quelle = (s, it, zwei) => s.ordner + (zwei ? it.f2 : it.f) + (s.endung ?? ".png");
+const quelle = (s, it, zwei) => s.ordner + (zwei ? it.f2 : it.f) + (s.endung ?? ".webp");
 const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
 
 /* ---------- Rechenaufgaben ---------- */

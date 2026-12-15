@@ -15,7 +15,7 @@ const TIERE = [
 ];
 const TIER = n => TIERE.find(b => b[0] === n);
 /* Teichprofil Abb. 45 (S. 80) ohne die Zonenbeschriftung; Zonenmitte als Anteil der Bildbreite */
-const PROFIL = "bilder/schulgarten/lebensraeume/teichprofil-leer.png", PW = 1875, PH = 432;
+const PROFIL = "bilder/schulgarten/lebensraeume/teichprofil-leer.webp", PW = 1875, PH = 432;
 const ZONEN = [["Sumpfzone", .178], ["Flachwasserzone", .39], ["Tiefwasserzone", .60]];
 const RF = [
   ["Ein Schulteich braucht eine Mindesttiefe von 70 cm, damit auch im Winter unter dem Eis Platz für die Tiere bleibt.", 1],
@@ -139,7 +139,7 @@ const R = {
       reihe.forEach((b, k) => {
         const i = z * pro + k, x = k * (cw + gap) + AB.restVersatz(l.length, pro, i, cw + gap);
         svg += `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(ih + lh)}" fill="#fff" fill-opacity="0"/>`;
-        svg += S.bild(BD + b[1] + ".png", x, y, cw, ih) + linie0(x, y + ih + lh - 2.4, x + cw);
+        svg += S.bild(BD + b[1] + ".webp", x, y, cw, ih) + linie0(x, y + ih + lh - 2.4, x + cw);
         if (c.loes) { const sz = Math.min(c.size, (cw - 1) / Math.max(1, txtBreite(b[0], { ...o, size: 1 }))); svg += txt(x + cw / 2, y + ih + lh - 3.6, b[0], { ...o, size: sz, anchor: "mitte", farbe: L }); }
       });
       y += ih + lh + 3; br.push(y - 3);

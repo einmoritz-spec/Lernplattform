@@ -8,7 +8,7 @@ const L = FARBE.loes;
 /* ---------- Daten ---------- */
 const BD = "bilder/schulgarten/jahr/";
 /* Abb. 89 ohne Beschriftung: [Wort, x-Anteil, y-Anteil] der leeren Schildfelder */
-const WASSER = { bild: BD + "wasserkreislauf-leer.png", w: 1086, h: 768, felder: [["Niederschlag", .205, .342], ["Verdunstung", .783, .372], ["Meer", .841, .677], ["Grundwasser", .23, .814]] };
+const WASSER = { bild: BD + "wasserkreislauf-leer.webp", w: 1086, h: 768, felder: [["Niederschlag", .205, .342], ["Verdunstung", .783, .372], ["Meer", .841, .677], ["Grundwasser", .23, .814]] };
 /* Abb. 88: Stadien des Asiatischen Marienkäfers in der richtigen Reihenfolge – [Name, Datei, Breite/Höhe, Dauer] */
 const KAEFER = [["Ei", "mk-ei", 252 / 136, "2–7 Tage"], ["Larve", "mk-larve", 134 / 250, "21 Tage"], ["Puppe", "mk-puppe", 258 / 164, "7 Tage"], ["Käfer", "mk-kaefer", 154 / 148, ""]];
 
@@ -92,7 +92,7 @@ const R = {
     if (d.speicher !== false) { const k = woerter(c, KAEFER.map(b => b[0]), os); svg += k.svg; y += k.h; }
     l.forEach((b, i) => {
       const x = i * (cw + gap), bw = Math.min(cw, ih * b[2]), bh = bw / b[2];
-      svg += hit(i, y, ih + lh + s + 4, cw, x) + S.bild(BD + b[1] + ".png", x + (cw - bw) / 2, y + (ih - bh) / 2, bw, bh);
+      svg += hit(i, y, ih + lh + s + 4, cw, x) + S.bild(BD + b[1] + ".webp", x + (cw - bw) / 2, y + (ih - bh) / 2, bw, bh);
       if (d.dauer && b[3]) svg += txt(x + cw / 2, y + ih + 3.5, b[3], { ...os, size: Math.min(os.size, 9), anchor: "mitte", farbe: FARBE.grau });
       const ly = y + ih + (d.dauer ? 6 : 1) + lh;
       svg += linie0(x, ly - 2.4, x + cw);

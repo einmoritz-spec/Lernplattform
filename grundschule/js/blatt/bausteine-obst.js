@@ -30,7 +30,7 @@ const SCHNITT = [["Einkürzen", "schnitt-einkuerzen", 650 / 237, "Etwa 2 mm übe
 const PFLANZEN = ["Bewuchs entfernen und das Pflanzloch ausheben.", "Die Sohle des Pflanzlochs mit der Grabegabel lockern.", "Prüfen, ob die Veredelungsstelle eine Handbreit über dem Boden liegt.", "Beschädigte Wurzeln mit scharfer Schere abschneiden.", "Den Baumpfahl 15 cm vom Stamm entfernt einschlagen.", "Den Baum einstellen und Erde zwischen die Wurzeln füllen.", "Die Erde antreten und einen Gießrand formen.", "Mit etwa 20 Litern Wasser angießen.", "Den Baum in Form einer Acht am Pfahl anbinden.", "Den Pflanzschnitt durchführen."];
 /* Abb. 57 (S. 101) ohne Beschriftung: Zeigerlinien enden bei [x, y] im Bild 1655 × 1568 */
 const BAUM = { Stammverlängerung: [440, 85], Leittrieb: [372, 525], Veredelungsstelle: [456, 945], Gießrand: [818, 1008] };
-const BAUMBILD = BD + "obstbaum-pflanzen-leer.png", BW = 1000, BH = 1568;
+const BAUMBILD = BD + "obstbaum-pflanzen-leer.webp", BW = 1000, BH = 1568;
 const RF = [
   ["Äpfel brauchen Pollen von einer anderen Sorte, damit Früchte wachsen.", 1],
   ["Obstbäume pflanzt man am besten im Herbst.", 1],
@@ -181,7 +181,7 @@ const R = {
   },
   schnitt(d, c) {
     const l = d.items, sh = d.perm2.slice(0, l.length), B = n => SCHNITT.find(x => x[0] === n);
-    return AB.buchstabenTabelle(c, l.length, { bild: { w: 64, h: 40, src: i => BD + B(l[i])[1] + ".png" }, rechts: i => B(l[sh[i]])[3], loes: i => "ABCDEFGHIJKLMNOP"[sh.indexOf(i)] });
+    return AB.buchstabenTabelle(c, l.length, { bild: { w: 64, h: 40, src: i => BD + B(l[i])[1] + ".webp" }, rechts: i => B(l[sh[i]])[3], loes: i => "ABCDEFGHIJKLMNOP"[sh.indexOf(i)] });
   },
   beere(d, c) {
     const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.min(c.size, 11) }, l = d.items.map(n => BEERE(n));
@@ -192,7 +192,7 @@ const R = {
       l.slice(z * pro, z * pro + pro).forEach((b, k) => {
         const i = z * pro + k, x = k * (cw + gap) + AB.restVersatz(l.length, pro, i, cw + gap);
         svg += `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(ih + lh)}" fill="#fff" fill-opacity="0"/>`;
-        svg += S.bild(BD + b[1] + ".png", x, y, cw, ih) + linie0(x, y + ih + lh - 2.4, x + cw);
+        svg += S.bild(BD + b[1] + ".webp", x, y, cw, ih) + linie0(x, y + ih + lh - 2.4, x + cw);
         if (c.loes) { const sz = Math.min(c.size, (cw - 1) / Math.max(1, txtBreite(b[0], { ...o, size: 1 }))); svg += txt(x + cw / 2, y + ih + lh - 3.6, b[0], { ...o, size: sz, anchor: "mitte", farbe: L }); }
       });
       y += ih + lh + 4; br.push(y - 3);

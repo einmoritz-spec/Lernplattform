@@ -107,12 +107,12 @@ Ab März lassen sich Radieschen in einer Kiste oder einem Blumenkasten ziehen. S
 Auch ohne Garten kann man **gärtnern**: in Kisten, Eimern, Säcken, alten Autoreifen und im **Hochbeet**. Wichtig ist, dass im Boden des Gefäßes **Löcher** sind, damit das Wasser abfließen kann. Pflanzen in Töpfen müssen **oft gegossen werden**, auch nach Regen. **Kartoffeln** wachsen sogar im Eimer: Wir füllen Erde nach, wenn der Trieb gewachsen ist. Grüne Kartoffeln essen wir nicht, denn sie sind **giftig**.
 
 ## Bilder
-![Kistengärten in den Prinzessinnengärten Berlin](schulgarten/ohnegarten/kistengaerten.png)
-![Bepflanztes Hochbeet](schulgarten/ohnegarten/hochbeet.png)
-![Schichtaufbau eines Hochbeetes](schulgarten/ohnegarten/hochbeet-schichten.png)
-![Pflanzen in Getränkeverpackungen](schulgarten/ohnegarten/getraenkepackungen.png)
-![Die Kartoffel im Eimer beim Pflanzen und nach dem ersten und zweiten Auffüllen](schulgarten/ohnegarten/kartoffel-eimer.png)
-![Kartoffeln im Autoreifen](schulgarten/ohnegarten/kartoffel-autoreifen.png)
+![Kistengärten in den Prinzessinnengärten Berlin](schulgarten/ohnegarten/kistengaerten.webp)
+![Bepflanztes Hochbeet](schulgarten/ohnegarten/hochbeet.webp)
+![Schichtaufbau eines Hochbeetes](schulgarten/ohnegarten/hochbeet-schichten.webp)
+![Pflanzen in Getränkeverpackungen](schulgarten/ohnegarten/getraenkepackungen.webp)
+![Die Kartoffel im Eimer beim Pflanzen und nach dem ersten und zweiten Auffüllen](schulgarten/ohnegarten/kartoffel-eimer.webp)
+![Kartoffeln im Autoreifen](schulgarten/ohnegarten/kartoffel-autoreifen.webp)
 
 ## Aufgaben
 - ★ Wozu braucht ein Pflanzgefäß Löcher im Boden? => Das Wasser soll abfließen, sonst entsteht Staunässe.

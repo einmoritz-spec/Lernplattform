@@ -277,16 +277,16 @@ Symptome: u. a. Herzrhythmusstörungen, Übelkeit, Sehstörungen, Halluzinatione
 Kräuter riechen gut und machen das Essen lecker. **Schnittlauch** schmeckt auf dem Brot, aus **Minze** und **Zitronenmelisse** kann man Tee kochen. Der Duft kommt aus winzigen **Öldrüsen** auf der Blattunterseite. Auch Pflanzen, die von selbst wachsen, sind wichtig: Sie zeigen uns, wie der Boden ist, und viele Insekten fressen sie. **Wir essen nur, was ein Erwachsener sicher kennt. Nur schauen, nicht kauen!**
 
 ## Bilder
-![Kräuterspirale: Ausrichtung zur Sonne](schulgarten/kraeuter/kraeuterspirale-plan.png)
-![Kräuterspirale: Querschnitt](schulgarten/kraeuter/kraeuterspirale-schnitt.png)
-![Kräuterturm aus Schalen und Töpfen](schulgarten/kraeuter/kraeuterturm.png)
-![Rosmarin](schulgarten/kraeuter/rosmarin.png)
-![Lavendel](schulgarten/kraeuter/lavendel.png)
-![Salbei](schulgarten/kraeuter/salbei.png)
-![Ysop](schulgarten/kraeuter/ysop.png)
-![Thymian](schulgarten/kraeuter/thymian.png)
-![Bohnenkraut](schulgarten/kraeuter/bohnenkraut.png)
-![Blattunterseite des Rosmarins mit Haaren und Öldrüsen](schulgarten/kraeuter/oeldruesen-rosmarin.png)
+![Kräuterspirale: Ausrichtung zur Sonne](schulgarten/kraeuter/kraeuterspirale-plan.webp)
+![Kräuterspirale: Querschnitt](schulgarten/kraeuter/kraeuterspirale-schnitt.webp)
+![Kräuterturm aus Schalen und Töpfen](schulgarten/kraeuter/kraeuterturm.webp)
+![Rosmarin](schulgarten/kraeuter/rosmarin.webp)
+![Lavendel](schulgarten/kraeuter/lavendel.webp)
+![Salbei](schulgarten/kraeuter/salbei.webp)
+![Ysop](schulgarten/kraeuter/ysop.webp)
+![Thymian](schulgarten/kraeuter/thymian.webp)
+![Bohnenkraut](schulgarten/kraeuter/bohnenkraut.webp)
+![Blattunterseite des Rosmarins mit Haaren und Öldrüsen](schulgarten/kraeuter/oeldruesen-rosmarin.webp)
 
 ## Aufgaben
 - ★ Nenne drei Küchenkräuter. => z. B. Schnittlauch, Petersilie, Basilikum

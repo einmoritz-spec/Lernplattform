@@ -162,7 +162,7 @@ const R = {
       reihe.forEach((b, k) => {
         const i = z * pro + k, x = k * (cw + gap) + AB.restVersatz(l.length, pro, i, cw + gap), ly = y + ih + lh;
         svg += `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(ih + lh)}" fill="#fff" fill-opacity="0"/>`;
-        svg += S.bild(BD + b[1] + ".png", x, y, cw, ih);
+        svg += S.bild(BD + b[1] + ".webp", x, y, cw, ih);
         svg += txt(x + cw / 2, y + ih + fsz(c) * 1.1 + 1, b[0], { ...os, anchor: "mitte", farbe: FARBE.grau }) + linie0(x, ly - 2.4, x + cw);
         if (c.loes) { const sz = Math.min(c.size, (cw - 1) / Math.max(1, txtBreite(b[3], { ...o, size: 1 }))); svg += txt(x + cw / 2, ly - 3.6, b[3], { ...o, size: sz, anchor: "mitte", farbe: L }); }
       });

@@ -74,10 +74,10 @@ Das größte Problem im Garten: **Nur ein Faktor darf verändert werden**, alle 
 Im Garten kannst du **forschen** wie ein Wissenschaftler: Du stellst eine **Frage**, hast eine **Vermutung**, planst einen **Versuch**, beobachtest genau und schaust, ob deine Vermutung stimmt. Mit **Schildern** weißt du, was wo wächst. Wenn du Pflanzen mit Namen kennst, entdeckst du sie überall wieder.
 
 ## Bilder
-![Von Kindern gestaltetes Beetschild](schulgarten/sinne/beetschild-kinder.png)
-![Steckschild bei der Aussaat](schulgarten/sinne/steckschild-kapuzinerkresse.png)
-![Schild aus einem Tontopf an der Brunnenkresse](schulgarten/sinne/tontopf-schild-brunnenkresse.png)
-![Die Jahresuhr der phänologischen Jahreszeiten](schulgarten/jahr/phaenologische-jahresuhr.png)
+![Von Kindern gestaltetes Beetschild](schulgarten/sinne/beetschild-kinder.webp)
+![Steckschild bei der Aussaat](schulgarten/sinne/steckschild-kapuzinerkresse.webp)
+![Schild aus einem Tontopf an der Brunnenkresse](schulgarten/sinne/tontopf-schild-brunnenkresse.webp)
+![Die Jahresuhr der phänologischen Jahreszeiten](schulgarten/jahr/phaenologische-jahresuhr.webp)
 
 ## Aufgaben
 - ★ Warum steckt man bei jeder Aussaat ein Schild ins Beet? => damit man weiß, was dort wächst und wo gegossen werden muss
