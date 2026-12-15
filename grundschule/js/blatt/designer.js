@@ -37,7 +37,7 @@ function formatLaden(fmt) {
   const roh = fmt ? JSON.parse(JSON.stringify(fmt)) : { spalten: [{ k: "s1", l: "Wort", art: "text" }], karte: { w: 80, h: 50, rahmen: "linie", ton: "grau" } };
   const n = AB.formatNormal({ ...roh, teile: [] });
   delete n.aus;
-  n.teile = (roh.teile || []).filter(t => t && AB.FORMAT_ARTEN[t.art]).map(teilNormal);   // Teile nicht in die Karte klemmen: was draußen liegt, wird markiert
+  n.teile = (Array.isArray(roh.teile) ? roh.teile : []).filter(t => t && typeof t === "object" && Object.hasOwn(AB.FORMAT_ARTEN, t.art)).map(teilNormal);   // Teile nicht in die Karte klemmen: was draußen liegt, wird markiert
   n.v = fmt ? (+fmt.v || 1) : 0;
   return n;
 }
@@ -264,6 +264,8 @@ function spalteBenutzt(s0) {
 function inhaltBinden() {
   const box = $(".ds-inhalt", wurzel);
   box.addEventListener("focusin", e => { if (e.target.matches("[data-spname]")) e.target.dataset.alt = e.target.value; });
+  /* Verlassen des Namensfelds: zeigt immer den gültigen Namen (doppelte oder leere Eingaben werden nicht übernommen) */
+  box.addEventListener("focusout", e => { const el = e.target; if (!el.matches?.("[data-spname]")) return; const s0 = F.spalten.find(x => x.k === el.dataset.spname); if (s0) el.value = s0.l; el.classList.remove("fehler"); });
   box.addEventListener("input", e => {
     const el = e.target.closest("input[data-spname]"); if (!el) return;
     const s0 = F.spalten.find(x => x.k === el.dataset.spname); if (!s0) return;
@@ -285,7 +287,7 @@ function inhaltBinden() {
   });
   box.addEventListener("click", e => {
     const ue = e.target.closest("[data-uebernehmen]"); if (ue) return uebernahmeZeigen(ue);
-    if (e.target.closest("[data-spneu]")) { merken(); F.spalten.push({ k: neuerSchluessel(), l: "Spalte " + (F.spalten.length + 1), art: "text" }); inhaltZeichnen(); alles(); return; }
+    if (e.target.closest("[data-spneu]")) { merken(); let nr = F.spalten.length + 1; while (F.spalten.some(x => x.l === "Spalte " + nr)) nr++; F.spalten.push({ k: neuerSchluessel(), l: "Spalte " + nr, art: "text" }); inhaltZeichnen(); alles(); return; }
     const w = e.target.closest("[data-spweg]"); if (!w) return;
     const s0 = F.spalten.find(x => x.k === w.dataset.spweg); if (!s0) return;
     if (spalteBenutzt(s0) && !confirm(`Die Spalte „${s0.l}“ wird von Teilen der Karte benutzt. Trotzdem löschen?`)) return;
@@ -449,10 +451,10 @@ function taste(e) {
   const imFeld = e.target.closest?.("input, textarea, select, [contenteditable]");
   const strg = e.ctrlKey || e.metaKey, k = e.key.toLowerCase();
   if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation();
-    if ($(".ds-uebernahme")) return $(".ds-uebernahme").remove();
+    if ($(".ds-uebernahme")) return $(".ds-uebernahme").zu?.();
     if ($(".ds-ablage", wurzel)) return ablageZu(); if ($(".ds-vs-bg", wurzel)) return vorschauZu(); if ($(".ds-spaltenwahl")) return $(".ds-spaltenwahl").remove();
     if (imFeld) return e.target.blur(); if (sel.length) return waehle([]); return schliessen(); }
-  if ($(".ds-vs-bg, .ds-ablage, .ds-uebernahme", wurzel)) return;
+  if ($(".ds-vs-bg, .ds-ablage, .ds-uebernahme, .ds-start", wurzel)) { if (!(strg && k === "p")) e.stopImmediatePropagation(); return; }
   if (imFeld) return;
   let ok = true;
   if (strg && k === "z" && !e.shiftKey) zurueck();
@@ -508,7 +510,7 @@ function startZeigen() {
   $(".ds-start", wurzel).addEventListener("click", e => {
     const k = e.target.closest("[data-vorlage]"); if (!k) return;
     const v = (AB.FORMAT_VORLAGEN || []).find(x => x.id === k.dataset.vorlage);
-    if (v) { F = formatLaden(v.fmt); F.id = uid(); F.v = 0; }
+    if (v) { merken(); dirty = false; F = formatLaden(v.fmt); F.id = uid(); F.v = 0; }
     $(".ds-start", wurzel).remove(); zeile = 0;
     zoomAnpassen(); alles(); inhaltZeichnen();
   });
@@ -578,19 +580,21 @@ function wortschatzUebernehmen(id) {
   for (const p of t.paare) { const it = { [kw]: p.w }; if (kh) it[kh] = p.h || ""; F.items.push(it); }
 }
 function uebernahmeZeigen(knopf) {
-  if ($(".ds-uebernahme")) return $(".ds-uebernahme").remove();
+  if ($(".ds-uebernahme")) return $(".ds-uebernahme").zu?.();
   const satzGr = new Map();
-  for (const [id, st] of Object.entries(AB.bildsaetze || {})) { const g = st.kat || "Weitere"; if (!satzGr.has(g)) satzGr.set(g, []); satzGr.get(g).push(`<button data-satz="${esc(id)}" data-such="${esc((st.name + " " + g).toLowerCase())}">${esc(st.name)}<small>${st.items.length} Bilder</small></button>`); }
-  const wortGr = (AB.WORT?.gruppen || []).map(g => [g.name, g.themen.map(t => `<button data-wort="${esc(t.id)}" data-such="${esc((t.name + " " + g.name).toLowerCase())}">${esc(t.name)}<small>${t.paare.length} Wörter</small></button>`)]);
+  for (const [id, st] of Object.entries(AB.bildsaetze || {})) { if (AB.bildsatzAus?.(id, st)) continue; const g = st.kat || "Weitere"; if (!satzGr.has(g)) satzGr.set(g, []); satzGr.get(g).push(`<button data-satz="${esc(id)}" data-such="${esc((st.name + " " + g).toLowerCase())}">${esc(st.name)}<small>${st.items.length} Bilder</small></button>`); }
+  const wortGr = (AB.WORT?.gruppen || []).map(g => [g.name, g.themen.filter(t => !t.q || !AB.quelleAus?.(t.q)).map(t => `<button data-wort="${esc(t.id)}" data-such="${esc((t.name + " " + g.name).toLowerCase())}">${esc(t.name)}<small>${t.paare.length} Wörter</small></button>`)]);
   const gruppe = ([n, ks]) => `<div class="ds-ue-gruppe"><button class="ds-ue-kopf">${esc(n)}<small>${ks.length}</small></button><div class="ds-ue-inhalt">${ks.join("")}</div></div>`;
   const r = knopf.getBoundingClientRect(), pop = document.createElement("div");
   pop.className = "ds-uebernahme";
   pop.style.right = Math.max(8, innerWidth - r.right) + "px"; pop.style.bottom = Math.max(8, innerHeight - r.top + 6) + "px";
+  pop.style.maxHeight = Math.max(160, Math.min(520, r.top - 14)) + "px";   // nie über den oberen Rand hinaus
   pop.innerHTML = `<input type="search" placeholder="Bildersatz oder Wortschatz suchen" aria-label="Suchen"><div class="ds-ue-liste">
     <h4>Bildersätze</h4>${[...satzGr].map(gruppe).join("")}<h4>Wortschätze</h4>${wortGr.map(gruppe).join("")}</div>`;
   wurzel.appendChild(pop);
   const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); };
   const aussen = e => { if (!pop.contains(e.target) && !e.target.closest("[data-uebernehmen]")) zu(); };
+  pop.zu = zu;
   setTimeout(() => document.addEventListener("pointerdown", aussen, true));
   const such = $("input", pop);
   such.addEventListener("input", () => {
@@ -624,8 +628,8 @@ function dateiLaden() {
     const datei = inp.files?.[0]; if (!datei) return;
     let d = null; try { d = JSON.parse(await datei.text()); } catch { }
     if (!d || d.art !== DATEI_ART || !d.format || typeof d.format !== "object") return meldung("Keine Formatdatei");
+    let f; try { f = formatLaden(d.format); } catch { return meldung("Keine Formatdatei"); }
     merken();
-    const f = formatLaden(d.format);
     if (AB.formatHolen?.(f.id)) f.id = uid();   // vorhandenes Format nie überschreiben
     f.v = 0; F = f; sel = []; zeile = 0;
     $(".ds-start", wurzel)?.remove();

@@ -3543,7 +3543,7 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "hoch") verschiebe(d.id, -1);
     else if (a === "runter") verschiebe(d.id, 1);
     else if (a === "weg") entferne(d.id);
-    else if (a === "wuerfel") { merken(); delete d.zugSig; delete d.tx; delete d.buch; def.gen(d); geaendert(true); }
+    else if (a === "wuerfel") { merken(); delete d.zugSig; delete d.tx; delete d.buch; delete d.perm; def.gen(d); geaendert(true); }
     else if (a === "suchselRi") { merken(); d.ri = [...bt.dataset.v]; def.gen(d); geaendert(true); }
     else if (a === "suchselGroesse") { merken(); d.groesse = +bt.dataset.v; def.gen(d); geaendert(true); }
     else if (a === "fmtNeu") { const f = AB.formatNeuer(d); if (f) { merken(); AB.formatAktualisieren(d, f); def.gen(d); geaendert(true); meldung("Neue Fassung übernommen"); } }
