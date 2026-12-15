@@ -50,6 +50,8 @@ Wer angeln will, braucht einen **Fischereischein** (meist nach einer Prüfung) u
 > In Sachsen-Anhalt fließen Elbe und Saale, in Thüringen Saale und Werra, in Hessen Main, Lahn und Fulda.
 
 ## Steckbriefe
+:::artenbrowser tpw
+
 
 :::steckbrief Forelle [[gwf 50–51]]
 Art: Die

@@ -39,6 +39,8 @@ Robbenbabys liegen oft allein am Strand, weil die Mutter jagt – das ist normal
 > Fisch liefert wertvolle Nährstoffe: Der Hering etwa enthält viel Jod und gesunde Omega-3-Fettsäuren. [[gwf 11]]
 
 ## Steckbriefe
+:::artenbrowser tpw lebensraum=M
+
 
 :::steckbrief Hering [[gwf 10–11]]
 Art: Der

@@ -29,6 +29,9 @@ TITEL_ZU_KEY = {v.lower(): k for k, v in ABSCHNITTE.items()}
 TITEL_ZU_KEY.update({"typische fehlvorstellungen": "fehler", "experimente": "versuche"})
 
 FEHLER = []
+ARTEN_WERKE = ("tpw",)  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
+ARTEN_BROWSER = []      # Werk des Arten-Browsers im gerade gebauten Abschnitt
+ARTEN_FIBEL = {}        # werk -> thema -> Steckbriefe aus Broschüren, die im Browser mit erscheinen
 REZEPTE = []          # alle :::rezept-Blöcke des Portals (für die Rezeptübersicht)
 AKTUELL = {}          # Thema, das gerade gebaut wird
 REZEPT_GRUPPEN = ["Getränke", "Frühstück und Müsli", "Aufstriche und Dips", "Salate", "Gemüse und Obst", "Warme Gerichte", "Backen", "Süße Speisen"]
@@ -231,6 +234,7 @@ def md(text):
     tabelle = []
     steck_puffer = []   # [(gruppe, html)] aufeinanderfolgende Steckbriefe
     steck_zeilen = None
+    browser = [False]   # Abschnitt hat einen Arten-Browser: Steckbriefe erscheinen dort statt im Raster
     rezept_puffer = []  # [(gruppe, html)] aufeinanderfolgende Rezeptkarten
     nur_register = [False]
     rezept_zeilen = None
@@ -299,6 +303,8 @@ def md(text):
     def flush_steck():
         if not steck_puffer:
             return
+        if browser[0]:
+            steck_puffer.clear(); return
         reihenfolge = []
         for g, h in steck_puffer:
             if g not in [x[0] for x in reihenfolge]:
@@ -342,6 +348,16 @@ def md(text):
             rezept_zeilen = (s[len(":::rezept"):].strip(), []); continue
         if s and rezept_puffer:
             flush_rezept()
+        if s.startswith(":::artenbrowser"):
+            flush_para(); flush_liste(); flush_tabelle(); flush_steck()
+            teile = s[len(":::artenbrowser"):].split()
+            werk, filt = teile[0], dict(t.split("=", 1) for t in teile[1:] if "=" in t)
+            if werk not in ARTEN_WERKE:
+                FEHLER.append(f"Arten-Browser: unbekanntes Werk „{werk}“")
+            browser[0] = True; ARTEN_BROWSER.append(werk)
+            out.append(f'<div class="artenbrowser" data-werk="{html.escape(werk)}" data-thema="{html.escape(AKTUELL.get("id", ""))}" '
+                       f'data-filter="{html.escape(json.dumps(filt, ensure_ascii=False))}"></div>')
+            continue
         if s.startswith(":::steckbrief"):
             flush_para(); flush_liste(); flush_tabelle()
             steck_zeilen = (s[len(":::steckbrief"):].strip(), []); continue
@@ -385,6 +401,82 @@ def md(text):
         FEHLER.append("Steckbrief ohne Abschluss „:::“: " + steck_zeilen[0])
     belege_oben(out)
     return "".join(out), bilder
+
+
+def webp_groesse(pfad):
+    """Breite, Höhe einer WebP-Datei aus dem Dateikopf (ohne Bildbibliothek)."""
+    try:
+        d = pfad.read_bytes()[:40]
+    except OSError:
+        return 0, 0
+    art = d[12:16]
+    if art == b"VP8X":
+        return 1 + int.from_bytes(d[24:27], "little"), 1 + int.from_bytes(d[27:30], "little")
+    if art == b"VP8L":
+        b = int.from_bytes(d[21:25], "little")
+        return 1 + (b & 0x3FFF), 1 + ((b >> 14) & 0x3FFF)
+    if art == b"VP8 ":
+        return int.from_bytes(d[26:28], "little") & 0x3FFF, int.from_bytes(d[28:30], "little") & 0x3FFF
+    return 0, 0
+
+
+ARTEN_META = ("id", "art", "alias", "latein", "gruppe", "untergruppe", "lebensraum", "kern", "bild", "fotos", "bildtitel",
+              "familie", "bluete", "stand")
+
+
+def baue_arten(werk):
+    """inhalte/arten/<werk>/*.md -> Liste der Arten. Kleingeschriebene Schlüssel sind Metadaten,
+    großgeschriebene sind Steckbrief-Felder (in dieser Reihenfolge). „Erkennen“ und „Mehr“ nur im Browser."""
+    arten = []
+    for p in sorted((ROOT / "inhalte" / "arten" / werk).glob("*.md")):
+        block = None
+        for raw in p.read_text(encoding="utf-8").split("\n"):
+            z = raw.strip()
+            if z.startswith(":::steckbrief"):
+                m = re.match(r"^:::steckbrief\s+(.*?)\s*\[\[" + werk + r"\s+([^\]]+)\]\]\s*$", z)
+                if not m:
+                    FEHLER.append(f"{p.name}: Steckbrief ohne Beleg „{z}“"); block = None; continue
+                block = {"name": m.group(1), "seiten": m.group(2), "meta": {}, "felder": []}
+                continue
+            if block is None:
+                continue
+            if z == ":::":
+                mt = block["meta"]
+                bilder = [x.strip() for x in mt.get("bild", "").split(",") if x.strip()]
+                fotos = [x.strip() for x in mt.get("fotos", "").split(";")]
+                titel = [x.strip() for x in mt.get("bildtitel", "").split(";")]
+                bl = []
+                for i, b in enumerate(bilder):
+                    br, ho = webp_groesse(ROOT / "bilder" / b)
+                    if not br:
+                        FEHLER.append(f"{p.name}: Bild fehlt „{b}“")
+                    bl.append({"src": "bilder/" + b, "titel": titel[i] if i < len(titel) else "",
+                               "foto": fotos[i] if i < len(fotos) else "", "b": br, "h": ho})
+                felder = [[k, v] for k, v in block["felder"] if k not in ("Erkennen", "Mehr")]
+                fd = dict(block["felder"])
+                a = {"id": mt.get("id") or f"{werk}-" + re.sub(r"[^a-z0-9]+", "-", block["name"].lower()), "name": block["name"],
+                     "art": mt.get("art", ""), "alias": [x.strip() for x in mt.get("alias", "").split(",") if x.strip()],
+                     "latein": mt.get("latein", ""), "gruppe": mt.get("gruppe", ""), "untergruppe": mt.get("untergruppe", ""),
+                     "lr": [x.strip() for x in mt.get("lebensraum", "").split(",") if x.strip()], "kern": mt.get("kern") == "ja",
+                     "seiten": block["seiten"], "bilder": bl, "felder": felder,
+                     "erkennen": [x.strip() for x in fd.get("Erkennen", "").split("·") if x.strip()], "mehr": fd.get("Mehr", ""),
+                     "familie": mt.get("familie", ""), "bluete": mt.get("bluete", ""), "fertig": mt.get("stand") == "fertig"}
+                if not a["lr"] or not a["gruppe"]:
+                    FEHLER.append(f"{p.name}: {a['name']} ohne gruppe/lebensraum")
+                arten.append(a); block = None
+                continue
+            mm = re.match(r"^([^:]{1,30}):\s*(.*)$", z)
+            if not mm:
+                continue
+            k, v = mm.group(1).strip(), mm.group(2).strip()
+            if k in ARTEN_META:
+                block["meta"][k] = v
+            elif v:
+                block["felder"].append((k, v))
+    ids = [a["id"] for a in arten]
+    for d in {i for i in ids if ids.count(i) > 1}:
+        FEHLER.append(f"Arten {werk}: doppelte id {d}")
+    return arten
 
 
 def plain(text):
@@ -498,7 +590,7 @@ def baue_thema(pfad, fach):
         if key == "werkzeug":
             werkzeuge += [w for w in liste(inhalt.replace("\n", ",")) if w not in werkzeuge]
             continue
-        STECK_AKT.clear()
+        STECK_AKT.clear(); ARTEN_BROWSER.clear()
         h, b = md(inhalt)
         _sl = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower().translate(str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"}))).strip("-")
         _ids = set()
@@ -508,6 +600,8 @@ def baue_thema(pfad, fach):
                 sid = f"{tid}-" + _sl(st["art"] + " " + st["name"])
             _ids.add(sid)
             STECK_ALLE.append({"id": sid, "thema": tid, "themaTitel": kopf.get("titel", tid), "fach": fach, **st})
+            if ARTEN_BROWSER:
+                ARTEN_FIBEL.setdefault(ARTEN_BROWSER[-1], {}).setdefault(tid, []).append({"id": sid, "beleg": st["quelle"], **{k: st[k] for k in ("name", "art", "latein", "gruppe", "bilder", "felder", "text")}})
         bilder += b
         abschnitte.append({"key": key, "titel": ABSCHNITTE[key], "land": land, "html": h})
     if not kopf.get("titel"):
@@ -685,6 +779,20 @@ def main():
         if t["id"] not in pos[t["fach"]]:
             FEHLER.append(f"{t['id']}: fehlt in REIHE")
     index.sort(key=lambda t: (FAECHER.index(t["fach"]), pos[t["fach"]].get(t["id"], 999)))
+    (daten / "arten").mkdir(exist_ok=True)
+    werke = _werke()
+    for werk in ARTEN_WERKE:
+        arten = baue_arten(werk)
+        (daten / "arten" / f"{werk}.json").write_text(json.dumps({"werk": werk, "kurz": werke.get(werk, {}).get("kurz", werk),
+            "arten": arten, "fibel": ARTEN_FIBEL.get(werk, {})}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print(f"Arten {werk}:", len(arten), "davon ausgearbeitet:", sum(a["fertig"] for a in arten))
+        for a in arten:  # auch als Steckbriefe fürs Arbeitsblatt
+            STECK_ALLE.append({"id": a["id"], "thema": werk, "themaTitel": werke.get(werk, {}).get("kurz", werk), "fach": "sachunterricht",
+                               "werk": werk, "name": a["name"], "art": a["art"], "latein": a["latein"], "gruppe": a["gruppe"],
+                               "bilder": [b["src"][len("bilder/"):] for b in a["bilder"]], "fotos": [b["foto"] for b in a["bilder"]],
+                               "felder": [f for f in a["felder"] if f[0] != "Wusstest du"],
+                               "text": dict(a["felder"]).get("Wusstest du", ""),
+                               "quelle": werke.get(werk, {}).get("kurz", werk) + " S. " + a["seiten"]})
     (ROOT / "js" / "blatt" / "steckbrief-daten.js").write_text(
         "/* erzeugt von tools/build.py – nicht von Hand ändern */\nAB.STECKBRIEFE = " + json.dumps(STECK_ALLE, ensure_ascii=False) + ";\n", encoding="utf-8")
     (daten / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")

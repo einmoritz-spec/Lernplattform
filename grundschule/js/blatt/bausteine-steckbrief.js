@@ -154,8 +154,12 @@ if (ST) {
     }
     y -= 7;
     if (d.quelle !== false) {
-      const q = [...new Set(l.map(s => s.quelle.replace(/ S\. .*/, "")).filter(Boolean))].join(", ");
-      if (q) { svg += txt(0, y + 4.5, "Quelle: " + q + " (Bundesministerium für Landwirtschaft, Ernährung und Heimat)", { fam: c.fam, size: c.size * .62, farbe: FARBE.grau }); y += 6; }
+      const WERK = { tpw: "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023" };
+      const fibel = [...new Set(l.filter(s => !s.werk).map(s => s.quelle.replace(/ S\. .*/, "")).filter(Boolean))].join(", ");
+      const buecher = [...new Set(l.filter(s => s.werk).map(s => WERK[s.werk] || s.quelle.replace(/ S\. .*/, "")))];
+      const fotos = [...new Set(l.filter(s => s.werk).flatMap(s => (s.fotos || []).slice(0, e.bild === "keins" ? 0 : e.bild === "eins" ? 1 : 2)).filter(Boolean))];
+      const q = [fibel && fibel + " (Bundesministerium für Landwirtschaft, Ernährung und Heimat)", ...buecher, fotos.length && "Fotos: " + fotos.join(", ")].filter(Boolean).join(" · ");
+      if (q) { svg += txt(0, y + 4.5, "Quelle: " + q, { fam: c.fam, size: c.size * .62, farbe: FARBE.grau }); y += 6; }
     }
     return { h: y, svg, br };
   };
@@ -171,7 +175,7 @@ if (AB.bildsatz) {
   const quelle = l => "Zeichnungen: " + [...new Set(l.map(s => (s.quelle || "").replace(/ S\. .*/, "")).filter(Boolean))].join(", ") + " (Bundesministerium für Landwirtschaft, Ernährung und Heimat)";
   const satz = (id, name, kat, l, bild = s => s.bilder[0]) => AB.bildsatz(id, { name, kat, thema: l[0].fach + "/" + l[0].thema, ordner: "bilder/", endung: ".webp", quelle: quelle(l), items: l.map(s => item(s, bild(s))) });
   const themen = {};
-  for (const s of ALLE()) if (s.bilder?.length) (themen[s.thema] ||= { titel: s.themaTitel, l: [] }).l.push(s);
+  for (const s of ALLE()) if (s.bilder?.length && !s.werk) (themen[s.thema] ||= { titel: s.themaTitel, l: [] }).l.push(s);
   for (const [tid, t] of Object.entries(themen)) {
     const gr = {};
     for (const s of t.l) (gr[s.gruppe || ""] ||= []).push(s);

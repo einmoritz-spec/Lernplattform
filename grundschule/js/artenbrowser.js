@@ -1,0 +1,277 @@
+/* Arten-Browser: Steckbriefe eines Werks (z. B. tpw = Gretler, Tiere und Pflanzen am Wasser) als kleiner Browser
+   direkt auf der Themenseite. Platzhalter aus tools/build.py:
+     <div class="artenbrowser" data-werk="tpw" data-thema="gewaesser" data-filter='{"lebensraum":"M"}'>
+   Daten: daten/arten/<werk>.json  { arten: [...], fibel: { thema: [Steckbriefe aus Broschüren] } }
+   Links auf eine Art: #/thema/<fach>/<id>?art=<art-id>  (öffnet den Steckbrief im Browser). */
+window.Artenbrowser = (() => {
+"use strict";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss");
+const LR = { S: ["Teich/See", "see"], F: ["Bach/Fluss", "fluss"], M: ["Meer", "meer"] };
+const BLUETE = [["grün", "grün-unscheinbar", "#7f9f62"], ["weiß", "weiß", "#f4f1e8"], ["gelb", "gelb", "#f2c230"], ["rot", "rot-rosa", "#d9577a"], ["blau", "blau-violett", "#6a6fd0"]];
+const IC = {
+  see: '<svg viewBox="0 0 24 24"><ellipse cx="12" cy="13" rx="9" ry="5"/><path d="M7 13c2-1 3 1 5 0s3 1 5 0"/></svg>',
+  fluss: '<svg viewBox="0 0 24 24"><path d="M3 7c4-2 5 2 9 0s5 2 9 0M3 12c4-2 5 2 9 0s5 2 9 0M3 17c4-2 5 2 9 0s5 2 9 0"/></svg>',
+  meer: '<svg viewBox="0 0 24 24"><path d="M2 16c3 0 3-3 6-3s3 3 6 3 3-3 6-3M5 9l3-4 3 4"/></svg>',
+  suche: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
+  zu: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  links: '<svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg>',
+  rechts: '<svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>',
+  blatt: '<svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/></svg>',
+  haken: '<svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>',
+  stern: '<svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>',
+  idee: '<svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3z"/></svg>',
+  ein: '<svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg>',
+};
+/* Broschüren-Steckbriefe ohne Gegenstück im Buch: Gruppe, Untergruppe, Lebensraum */
+const FIBEL_EIGEN = { Blaufelchen: ["Fische", "Lachse und Forellen", ["S"]], Seelachs: ["Fische", "Meeresfische", ["M"]], Dornhai: ["Fische", "Meeresfische", ["M"]] };
+const FIBEL_ZU = { Forelle: "tpw-bachforelle" };
+
+/* ---------- Daten ---------- */
+const cache = {};
+function laden(werk) {
+  return cache[werk] ||= fetch(`daten/arten/${werk}.json`).then(r => r.json()).then(d => {
+    const nachLatein = new Map(), nachName = new Map();
+    const lat = s => norm(s).split(/[ ,]+/).slice(0, 2).join(" ");
+    for (const a of d.arten) { nachLatein.set(lat(a.latein), a); for (const n of [a.name, ...a.alias]) nachName.set(norm(n), a); }
+    const REIHE = ["Säugetiere", "Vögel", "Reptilien und Amphibien", "Fische", "Wirbellose", "Pflanzen"];
+    const gruppen = [...new Set(d.arten.map(a => a.gruppe))].sort((x, y) => REIHE.indexOf(x) - REIHE.indexOf(y));
+    for (const [thema, l] of Object.entries(d.fibel || {})) for (const f of l) {
+      const z = FIBEL_ZU[f.name] ? d.arten.find(a => a.id === FIBEL_ZU[f.name]) : (f.latein && nachLatein.get(lat(f.latein))) || nachName.get(norm(f.name));
+      const fib = { ...f, thema, werkKurz: (f.beleg || "").replace(/ S\. .*/, "") };
+      if (z) { (z.fibel ||= []).push(fib); continue; }
+      const e = FIBEL_EIGEN[f.name]; if (!e) continue;
+      d.arten.push({ id: f.id, name: f.name, art: f.art, alias: [], latein: f.latein, gruppe: e[0], untergruppe: e[1], lr: e[2], kern: true,
+        seiten: "", bilder: [], felder: f.felder, erkennen: [], mehr: "", fibel: [fib], nurFibel: true, fertig: true });
+    }
+    d.arten.sort((x, y) => REIHE.indexOf(x.gruppe) - REIHE.indexOf(y.gruppe));
+    d.arten.forEach((a, i) => { a.i = i; a.such = norm([a.name, ...a.alias, a.latein, a.untergruppe].join(" ")); });
+    d.gruppen = gruppen;
+    return d;
+  });
+}
+
+/* ---------- Bild ohne unschönes Beschneiden ----------
+   Rahmen 16:9. Passt das Foto bis auf wenige Prozent, füllt es den Rahmen; sonst wird es ganz gezeigt
+   (ruhiger, unscharfer Hintergrund aus demselben Foto). Zwei Hochformat-Fotos (a/b) stehen als Paar nebeneinander. */
+const RAHMEN = 16 / 9;
+function bildHtml(a, gross) {
+  const bl = a.bilder || [];
+  if (!bl.length) { const f = a.fibel?.[0]?.bilder?.[0]; return f ? `<span class="arb-bild zeichnung"><img src="bilder/${esc(f)}" alt="" loading="lazy"></span>` : `<span class="arb-bild leer"></span>`; }
+  const q = b => b.b && b.h ? b.b / b.h : RAHMEN;
+  if (bl.length >= 2 && q(bl[0]) < 1.25 && q(bl[1]) < 1.25)
+    return `<span class="arb-bild paar">${bl.slice(0, 2).map(b => einBild(b, RAHMEN / 2)).join("")}</span>`;
+  return `<span class="arb-bild">${einBild(bl[0], RAHMEN)}</span>`;
+}
+function einBild(b, rahmen) {
+  const q = b.b && b.h ? b.b / b.h : rahmen, passt = Math.abs(q - rahmen) / rahmen < .06;
+  return passt ? `<img src="${esc(b.src)}" alt="" loading="lazy">`
+    : `<span class="ganz"><img class="hg" src="${esc(b.src)}" alt="" loading="lazy"><img class="vg" src="${esc(b.src)}" alt="" loading="lazy"></span>`;
+}
+
+/* ---------- Browser ---------- */
+const offen = new Set();
+function init(el) {
+  if (el.dataset.an) return; el.dataset.an = "1";
+  const werk = el.dataset.werk, basis = JSON.parse(el.dataset.filter || "{}"), thema = el.dataset.thema;
+  const Zs = { gruppe: "", unter: "", q: "", lr: new Set(), kern: false, farbe: new Set(), akt: null, wahl: new Set(), modus: "voll", bild: 0 };
+  el.innerHTML = `<div class="arb-rahmen lade"></div>`;
+  laden(werk).then(d => {
+    const basisListe = d.arten.filter(a => (!basis.gruppe || a.gruppe === basis.gruppe) && (!basis.lebensraum || basis.lebensraum.split(",").some(x => a.lr.includes(x))));
+    const gruppen = d.gruppen.filter(g => basisListe.some(a => a.gruppe === g));
+    const eineGruppe = gruppen.length === 1;
+    const unterVon = g => [...new Set(basisListe.filter(a => !g || a.gruppe === g).map(a => a.untergruppe).filter(Boolean))];
+    const sichtbar = () => {
+      const w = norm(Zs.q).split(/\s+/).filter(Boolean);
+      return basisListe.filter(a => (!Zs.gruppe || a.gruppe === Zs.gruppe) && (!Zs.unter || a.untergruppe === Zs.unter)
+        && (!Zs.lr.size || [...Zs.lr].some(x => a.lr.includes(x))) && (!Zs.kern || a.kern)
+        && (!Zs.farbe.size || Zs.farbe.has(a.bluete)) && w.every(x => a.such.includes(x)))
+        .sort((x, y) => (y.kern - x.kern) || x.i - y.i);
+    };
+    el.innerHTML = `<div class="arb-rahmen">
+      <nav class="arb-nav"></nav>
+      <div class="arb-mitte">
+        <div class="arb-leiste"><label class="arb-suche">${IC.suche}<input type="search" placeholder="Art suchen" aria-label="Art suchen"></label><div class="arb-chips"></div><span class="arb-zahl"></span></div>
+        <div class="arb-raster" tabindex="-1"></div>
+        <div class="arb-wahl" hidden></div>
+      </div>
+      <aside class="arb-detail" hidden></aside>
+    </div>`;
+    const $ = s => el.querySelector(s);
+    const nav = $(".arb-nav"), raster = $(".arb-raster"), detail = $(".arb-detail"), chips = $(".arb-chips"), wahl = $(".arb-wahl");
+
+    function zeichneNav() {
+      const eintrag = (key, name, n, an, klein) => `<button class="${klein ? "arb-u" : "arb-g"} ${an ? "an" : ""}" data-${klein ? "u" : "g"}="${esc(key)}"><span>${esc(name)}</span><small>${n}</small></button>`;
+      let h = eintrag("", "Alle", basisListe.length, !Zs.gruppe && !Zs.unter);
+      if (eineGruppe) h += unterVon("").map(u => eintrag(u, u, basisListe.filter(a => a.untergruppe === u).length, Zs.unter === u)).join("").replace(/arb-u/g, "arb-g").replace(/data-u=/g, "data-uu=");
+      else for (const g of gruppen) {
+        h += eintrag(g, g === "Reptilien und Amphibien" ? "Amphibien und Reptilien" : g, basisListe.filter(a => a.gruppe === g).length, Zs.gruppe === g && !Zs.unter);
+        if (Zs.gruppe === g) h += `<div class="arb-unter">${unterVon(g).map(u => eintrag(u, u, basisListe.filter(a => a.untergruppe === u && a.gruppe === g).length, Zs.unter === u, true)).join("")}</div>`;
+      }
+      nav.innerHTML = h;
+    }
+    function zeichneChips() {
+      let h = "";
+      if (!basis.lebensraum) h += Object.entries(LR).filter(([k]) => basisListe.some(a => a.lr.includes(k)))
+        .map(([k, [n, ic]]) => `<button class="arb-chip ${Zs.lr.has(k) ? "an" : ""}" data-lr="${k}">${IC[ic]}${n}</button>`).join("");
+      h += `<button class="arb-chip ${Zs.kern ? "an" : ""}" data-kern="1" data-tip="Arten, die Kinder bei uns gut beobachten können">${IC.stern}Häufig</button>`;
+      const l = basisListe.filter(a => (!Zs.gruppe || a.gruppe === Zs.gruppe));
+      if ((Zs.gruppe === "Pflanzen" || l.every(a => a.gruppe === "Pflanzen")) && l.some(a => a.bluete)) h += `<span class="arb-trenn"></span>` + BLUETE.map(([k, n, f]) => `<button class="arb-chip farbe ${Zs.farbe.has(k) ? "an" : ""}" data-farbe="${k}" data-tip="Blütenfarbe ${n}"><i style="background:${f}"></i></button>`).join("");
+      chips.innerHTML = h;
+    }
+    let liste = [];
+    function zeichneRaster() {
+      liste = sichtbar();
+      $(".arb-zahl").textContent = liste.length === 1 ? "1 Art" : liste.length + " Arten";
+      raster.innerHTML = liste.length ? liste.map(a => `<div class="arb-k ${Zs.akt === a ? "akt" : ""} ${Zs.wahl.has(a.id) ? "gew" : ""}" data-id="${esc(a.id)}" role="button" tabindex="0">
+          ${bildHtml(a)}<button class="arb-haken" data-tip="Auswählen" aria-label="Auswählen">${IC.haken}</button>
+          <span class="arb-lr">${a.lr.map(x => `<i data-tip="${LR[x][0]}">${IC[LR[x][1]]}</i>`).join("")}</span>
+          <b>${esc(a.name)}</b></div>`).join("") : `<div class="arb-nix">Keine Art gefunden.</div>`;
+    }
+    function zeichneWahl() {
+      wahl.hidden = !Zs.wahl.size;
+      if (!Zs.wahl.size) return;
+      wahl.innerHTML = `<span>${Zs.wahl.size === 1 ? "1 Steckbrief" : Zs.wahl.size + " Steckbriefe"}</span>
+        <span class="arb-seg"><button data-modus="voll" class="${Zs.modus === "voll" ? "an" : ""}">ausgefüllt</button><button data-modus="ausfuellen" class="${Zs.modus === "ausfuellen" ? "an" : ""}">zum Ausfüllen</button></span>
+        <button class="arb-los">${IC.blatt}Aufs Arbeitsblatt</button><button class="arb-weg" data-tip="Auswahl aufheben">${IC.zu}</button>`;
+    }
+    function feld(k, v) { return `<div class="arb-f"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`; }
+    function zeichneDetail() {
+      const a = Zs.akt;
+      detail.hidden = !a; el.querySelector(".arb-rahmen").classList.toggle("mit-detail", !!a);
+      if (!a) return;
+      const bl = a.bilder, paar = bl.length >= 2 && bl.every(b => b.b / b.h < 1.25);
+      const b = bl[Math.min(Zs.bild, bl.length - 1)];
+      const unter = x => [x.titel, x.foto && "Foto: " + x.foto].filter(Boolean).join(" · ");
+      const fotos = !bl.length ? "" : paar
+        ? `<div class="arb-fotos paar">${bl.map((x, i) => `<figure data-lupe="${i}"><img src="${esc(x.src)}" alt="${esc(a.name)}"><figcaption>${esc(unter(x))}</figcaption></figure>`).join("")}</div>`
+        : `<div class="arb-fotos"><figure data-lupe="${Zs.bild}" class="${b.b / b.h < 1.25 ? "hoch" : ""}">${b.b / b.h < 1.25 ? `<span class="arb-hoch"><img class="hg" src="${esc(b.src)}" alt=""><img class="vg" src="${esc(b.src)}" alt="${esc(a.name)}"></span>` : `<img src="${esc(b.src)}" alt="${esc(a.name)}">`}<figcaption>${esc(unter(b))}</figcaption></figure>
+          ${bl.length > 1 ? `<div class="arb-daumen">${bl.map((x, i) => `<button data-bild="${i}" class="${i === Zs.bild ? "an" : ""}"><img src="${esc(x.src)}" alt=""></button>`).join("")}</div>` : ""}</div>`;
+      const fd = a.felder.filter(([k]) => k !== "Wusstest du"), wus = (a.felder.find(([k]) => k === "Wusstest du") || [])[1];
+      const fib = (a.fibel || []).map(f => `<details class="arb-fibel" ${a.nurFibel ? "open" : ""}><summary>${f.bilder?.[0] ? `<img src="bilder/${esc(f.bilder[0])}" alt="">` : ""}<span>${esc(f.werkKurz)}</span><small>${esc((f.beleg || "").replace(/^.* S\. /, "S. "))}</small></summary>
+          <dl>${f.felder.map(([k, v]) => feld(k, v)).join("")}</dl>${f.text ? `<p>${esc(f.text)}</p>` : ""}</details>`).join("");
+      const seite = a.seiten ? `<a class="quelle" href="#" data-buch="${esc(werk)}|${esc(a.seiten.split(/[–-]/)[0])}" data-tip="${esc(d.kurz)}">S. ${esc(a.seiten)}</a>` : "";
+      detail.innerHTML = `<div class="arb-dkopf">
+          <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(a.name)}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.alias.length ? `<small>auch: ${esc(a.alias.join(", "))}</small>` : ""}</div>
+          <div class="arb-dknopf">${seite}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
+        <div class="arb-dinhalt">${fotos}
+          <div class="arb-marken">${Object.entries(LR).map(([k, [n, ic]]) => `<span class="${a.lr.includes(k) ? "an" : ""}">${IC[ic]}${n}</span>`).join("")}${a.familie ? `<span class="fam">${esc(a.familie)}</span>` : ""}</div>
+          ${fd.length ? `<dl class="arb-felder">${fd.map(([k, v]) => feld(k, v)).join("")}</dl>` : ""}
+          ${wus ? `<div class="arb-wuss">${IC.idee}<b>Wusstest du?</b> ${esc(wus)}</div>` : ""}
+          ${a.erkennen.length ? `<div class="arb-erk"><b>Kennzeichen</b><ul>${a.erkennen.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
+          ${a.mehr ? `<div class="arb-mehr"><b>Für die Lehrkraft</b><p>${esc(a.mehr)}</p></div>` : ""}
+          ${fib}
+        </div>
+        <div class="arb-dfuss"><button class="arb-blatt ${Zs.wahl.has(a.id) ? "an" : ""}">${Zs.wahl.has(a.id) ? IC.haken + "Ausgewählt" : IC.blatt + "Auswählen"}</button>
+          <span class="arb-pos">${liste.indexOf(a) + 1} / ${liste.length}</span>
+          <button class="arb-vor" data-tip="Vorige (←)">${IC.links}</button><button class="arb-nach" data-tip="Nächste (→)">${IC.rechts}</button></div>`;
+      detail.querySelector(".arb-dinhalt").scrollTop = 0;
+    }
+    function zeige(a, scroll) {
+      Zs.akt = a; Zs.bild = 0;
+      if (a) offen.add(el); else offen.delete(el);
+      zeichneDetail();
+      raster.querySelectorAll(".arb-k.akt").forEach(k => k.classList.remove("akt"));
+      if (a) {
+        const k = raster.querySelector(`.arb-k[data-id="${CSS.escape(a.id)}"]`); k?.classList.add("akt");
+        if (scroll !== false) k?.scrollIntoView({ block: "nearest" });
+        try { const u = new URL(location.href); const [p] = u.hash.split("?"); u.hash = p + "?art=" + encodeURIComponent(a.id); history.replaceState(history.state, "", u); } catch { }
+      } else try { const u = new URL(location.href); u.hash = u.hash.split("?")[0]; history.replaceState(history.state, "", u); } catch { }
+    }
+    function blaettern(s) {
+      if (!Zs.akt || !liste.length) return;
+      const i = liste.indexOf(Zs.akt), n = liste[(i + s + liste.length) % liste.length]; zeige(n);
+    }
+    el._blaettern = blaettern; el._zu = () => zeige(null);
+    function alles() { zeichneNav(); zeichneChips(); zeichneRaster(); zeichneWahl(); if (Zs.akt && !liste.includes(Zs.akt)) zeige(null); else zeichneDetail(); }
+    alles();
+
+    el.addEventListener("click", async e => {
+      const t = e.target;
+      const g = t.closest("[data-g]"), u = t.closest("[data-u]"), uu = t.closest("[data-uu]");
+      if (g) { Zs.gruppe = g.dataset.g; Zs.unter = ""; if (Zs.gruppe !== "Pflanzen") Zs.farbe.clear(); alles(); raster.scrollTop = 0; return; }
+      if (u) { Zs.unter = Zs.unter === u.dataset.u ? "" : u.dataset.u; alles(); raster.scrollTop = 0; return; }
+      if (uu) { Zs.unter = uu.dataset.uu; alles(); raster.scrollTop = 0; return; }
+      const ch = t.closest(".arb-chip");
+      if (ch) {
+        if (ch.dataset.lr) Zs.lr.has(ch.dataset.lr) ? Zs.lr.delete(ch.dataset.lr) : Zs.lr.add(ch.dataset.lr);
+        if (ch.dataset.kern) Zs.kern = !Zs.kern;
+        if (ch.dataset.farbe) Zs.farbe.has(ch.dataset.farbe) ? Zs.farbe.delete(ch.dataset.farbe) : Zs.farbe.add(ch.dataset.farbe);
+        alles(); return;
+      }
+      const k = t.closest(".arb-k");
+      if (k) {
+        const a = d.arten.find(x => x.id === k.dataset.id);
+        if (t.closest(".arb-haken") || e.ctrlKey || e.metaKey || e.shiftKey) {
+          Zs.wahl.has(a.id) ? Zs.wahl.delete(a.id) : Zs.wahl.add(a.id);
+          k.classList.toggle("gew", Zs.wahl.has(a.id)); zeichneWahl(); if (Zs.akt === a) zeichneDetail(); return;
+        }
+        zeige(Zs.akt === a ? null : a, false); return;
+      }
+      if (t.closest(".arb-zu")) { zeige(null); return; }
+      if (t.closest(".arb-vor")) { blaettern(-1); return; }
+      if (t.closest(".arb-nach")) { blaettern(1); return; }
+      const bb = t.closest("[data-bild]"); if (bb) { Zs.bild = +bb.dataset.bild; zeichneDetail(); return; }
+      const lu = t.closest("[data-lupe]");
+      if (lu && Zs.akt && window.Portal) { const x = Zs.akt.bilder[+lu.dataset.lupe]; Portal.lupe(x.src, [Zs.akt.name, x.titel, x.foto && "Foto: " + x.foto].filter(Boolean).join(" · ")); return; }
+      if (t.closest(".arb-blatt")) { const a = Zs.akt; Zs.wahl.has(a.id) ? Zs.wahl.delete(a.id) : Zs.wahl.add(a.id); zeichneRaster(); zeichneWahl(); zeichneDetail(); return; }
+      const mo = t.closest("[data-modus]"); if (mo) { Zs.modus = mo.dataset.modus; zeichneWahl(); return; }
+      if (t.closest(".arb-weg")) { Zs.wahl.clear(); zeichneRaster(); zeichneWahl(); if (Zs.akt) zeichneDetail(); return; }
+      if (t.closest(".arb-los")) { await aufsBlatt([...Zs.wahl], Zs.modus, d, wahl); return; }
+    });
+    el.addEventListener("keydown", e => {
+      const k = e.target.closest?.(".arb-k");
+      if (k && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); k.click(); }
+    });
+    const such = $(".arb-suche input");
+    such.addEventListener("input", () => { Zs.q = such.value; zeichneRaster(); if (Zs.akt && !liste.includes(Zs.akt)) zeige(null); });
+    such.addEventListener("keydown", e => { if (e.key === "Escape") { e.stopPropagation(); such.value = ""; Zs.q = ""; zeichneRaster(); such.blur(); } });
+
+    /* ?art=… in der Adresse: Steckbrief öffnen */
+    const art = new URLSearchParams(location.hash.split("?")[1] || "").get("art");
+    const a = art && basisListe.find(x => x.id === art);
+    if (a) { Zs.gruppe = eineGruppe ? "" : a.gruppe; alles(); zeige(a); setTimeout(() => el.scrollIntoView({ block: "start", behavior: "smooth" }), 300); }
+  }).catch(err => { console.error(err); el.innerHTML = ""; });
+}
+
+/* Ausgewählte Steckbriefe als einen Baustein aufs gerade bearbeitete Arbeitsblatt legen */
+async function aufsBlatt(ids, modus, d, leiste) {
+  if (!ids.length) return;
+  const knopf = leiste.querySelector(".arb-los"); knopf.disabled = true;
+  try {
+    await Portal.blattKern();
+    const doc = ABSpeicher.aktuell();
+    const erste = d.arten.find(a => a.id === ids[0]);
+    const b = AB.vorschlagBaustein({ typ: "steckbrief", d: { art: "fibel:" + erste.gruppe, items: ids, modus } });
+    const bl = AB.B.steckbrief?.blatt?.(b);
+    if (bl && !doc.bs.some(x => x.typ !== "umbruch")) Object.assign(doc.s, bl);
+    doc.bs.push(b); ABSpeicher.speichere(doc); Portal.zaehler();
+    knopf.innerHTML = IC.haken + "Auf dem Arbeitsblatt";
+    knopf.insertAdjacentHTML("afterend", `<a class="arb-oeffnen" href="#/arbeitsblatt">Öffnen</a>`);
+  } catch (e) { console.error(e); knopf.disabled = false; }
+}
+
+/* Tastatur: ←/→ blättert im offenen Steckbrief, Esc schließt – vor den Tasten der Seite */
+document.addEventListener("keydown", e => {
+  if (e.ctrlKey || e.altKey || e.metaKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+  const el = [...offen].find(x => x.isConnected && x.getBoundingClientRect().bottom > 0 && x.getBoundingClientRect().top < innerHeight);
+  if (!el || [...document.querySelectorAll(".overlay")].some(o => !o.hidden)) return;
+  if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); e.stopImmediatePropagation(); el._blaettern(e.key === "ArrowRight" ? 1 : -1); }
+  else if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); el._zu(); }
+}, true);
+
+new MutationObserver(m => {
+  for (const x of m) for (const n of x.addedNodes) if (n.nodeType === 1) {
+    if (n.matches?.(".artenbrowser")) init(n);
+    n.querySelectorAll?.(".artenbrowser").forEach(init);
+  }
+  for (const el of [...offen]) if (!el.isConnected) offen.delete(el);
+}).observe(document.body, { childList: true, subtree: true });
+
+/* Für die Suche: alle Arten eines Werks mit Ziel-Thema */
+async function suchListe(werk = "tpw") {
+  const d = await laden(werk);
+  return d.arten.filter(a => !a.nurFibel).map(a => ({ a, thema: a.lr.length === 1 && a.lr[0] === "M" ? "meer-kueste" : "gewaesser" }));
+}
+return { init, laden, suchListe, bildHtml };
+})();
