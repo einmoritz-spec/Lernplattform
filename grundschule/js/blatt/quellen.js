@@ -69,8 +69,12 @@ AB.quelle({ id: "lkb", cover: "Schul­gärten", fach: "schulgarten", farbe: "#8a
 
 AB.quelle({ id: "tpw", cover: "Am Wasser", fach: "sachunterricht", farbe: "#1f6f8b", kurz: "Tiere und Pflanzen am Wasser", titel: "Tiere und Pflanzen am Wasser",
   autoren: "Thomas Gretler", verlag: "Kosmos", jahr: "2023",
-  text: "Naturführer mit über 400 Artporträts von Tieren und Pflanzen an Bächen, Flüssen, Seen und Teichen. Die Steckbriefe stehen im Baustein „Steckbrief“ und als Bildersätze für „Bild und Wort“ und Memory.",
-  steckbriefe: ["Tiere und Pflanzen am Wasser"] });
+  text: "Naturführer mit über 400 Artporträts von Tieren und Pflanzen an Bächen, Flüssen, Seen und Teichen. Die Steckbriefe stehen im Baustein „Steckbrief“ und als Bildersätze für „Bild und Wort“ und Memory; dazu Wer lebt wo?, Beschriften der Klappen-Zeichnungen, Pflanzenzonen, Von der Quelle zur Mündung und Biber–Bisam–Nutria unter Sachunterricht → Am und im Wasser.",
+  steckbriefe: ["Tiere und Pflanzen am Wasser"],
+  typen: ["werlebtwo", "aufbaubild", "pflanzenzonen", "flusslauf", "nager"],
+  bildsaetze: ["gw-teich", "gw-voegel-see", "gw-insekten", "gw-fische-bach", "gw-strand", "gw-ufer", "gw-saeuger", "gw-amphibien"],
+  kapitel: { werlebtwo: "Artporträts · S. 56–301", aufbaubild: "Umschlagklappen · S. 321–322", pflanzenzonen: "Pflanzenzonen · S. 15–16", flusslauf: "Fließgewässer · S. 24–31", nager: "Säugetiere · S. 56–61",
+    "gw-teich": "Artporträts", "gw-voegel-see": "S. 64–119", "gw-insekten": "S. 210–235", "gw-fische-bach": "S. 130–143", "gw-strand": "S. 156–209, 298–301", "gw-ufer": "S. 244–295", "gw-saeuger": "S. 56–63", "gw-amphibien": "S. 120–129" } });
 
 AB.quelle({ id: "bmleh", cover: "Fibeln", fach: "sachunterricht", farbe: "#2e7d32", kurz: "Broschüren des Landwirtschaftsministeriums", titel: "Fibeln des Bundeslandwirtschaftsministeriums",
   autoren: "BMLEH / BMEL", verlag: "Berlin", jahr: "2019–2025", hefte: true,
