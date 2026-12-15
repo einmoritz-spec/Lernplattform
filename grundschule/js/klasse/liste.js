@@ -1,0 +1,167 @@
+/* Klassenwerkzeug Klassenliste: Klassen, Vornamen, Niveaus 1–5 (je Spalte, standardmäßig verdeckt), heute abwesend, Regeln.
+   Alles bleibt im Browser dieses Geräts. Sichern/Laden als Datei; Laden legt immer eine neue Klasse an. */
+(() => {
+  const { D, $, $$, ic, esc, uid, speichern, klasse, klasseAnlegen, weg, wegSetzen, niveau } = KL;
+  let el, auge = false, regelTyp = "nein";
+
+  function aufraeumen(k, id) {
+    k.regeln = k.regeln.filter(r => r.a !== id && r.b !== id);
+    k.gezogen = k.gezogen.filter(x => x !== id);
+    if (k.aktuell) k.aktuell.gruppen = k.aktuell.gruppen.map(g => g.filter(x => x !== id)).filter(g => g.length);
+    (k.teams || []).forEach(t => t.gruppen = t.gruppen.map(g => g.filter(x => x !== id)).filter(g => g.length));
+  }
+  function hinzu(k, text) {
+    const da = new Set(k.kinder.map(c => c.name.toLowerCase()));
+    text.split(/[\n,;]+/).map(s => s.trim()).filter(Boolean).forEach(n => {
+      if (da.has(n.toLowerCase())) return; da.add(n.toLowerCase());
+      k.kinder.push({ id: uid(), name: n, n: {} });
+    });
+    speichern();
+  }
+  function sichern(k) {
+    const daten = { art: "klassenliste", version: 1, klasse: { name: k.name, kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [] } };
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(daten, null, 1)], { type: "application/json" }));
+    a.download = `Klasse ${k.name}.json`.replace(/[^\p{L}\d ._-]/gu, ""); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }
+  function laden(datei) {
+    const r = new FileReader();
+    r.onload = () => {
+      try {
+        const d = JSON.parse(r.result); const q = d.klasse || d;
+        if (!Array.isArray(q.kinder)) throw 0;
+        const k = klasseAnlegen(q.name ? `${q.name}` : "Geladene Klasse");
+        if (D.klassen.some(x => x !== k && x.name === k.name)) k.name += " (geladen)";
+        Object.assign(k, { kinder: q.kinder, spalten: q.spalten?.length ? q.spalten : k.spalten, regeln: q.regeln || [], teams: q.teams || [] });
+        speichern(); KL.neu();
+      } catch { alert("Die Datei ist keine Klassenliste."); }
+    };
+    r.readAsText(datei);
+  }
+
+  function zeichne() {
+    let k = klasse();
+    if (!k) {
+      el.innerHTML = `<div class="kw-leer">${ic("M4 20v-1a5 5 0 0 1 10 0v1M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M17 20v-1a4 4 0 0 0-3-3.9M15.5 4.2a3.5 3.5 0 0 1 0 6.6")}
+        <b>Noch keine Klasse</b><div class="kw-l-neu"><input id="kwKlName" placeholder="Name der Klasse, z. B. 4b"><button class="kw-knopf haupt" id="kwKlAn">${ic("M12 5v14M5 12h14")}Anlegen</button></div>
+        <button class="kw-knopf leise" id="kwKlLaden">${ic("M12 19V7M7 12l5-5 5 5M5 3h14")}Klassenliste laden</button><input type="file" accept=".json,application/json" id="kwKlDatei" hidden></div>`;
+      const an = () => { klasseAnlegen($("#kwKlName", el).value.trim() || "Meine Klasse"); KL.neu(); };
+      $("#kwKlAn", el).onclick = an; $("#kwKlName", el).onkeydown = e => { if (e.key === "Enter") an(); };
+      $("#kwKlLaden", el).onclick = () => $("#kwKlDatei", el).click();
+      $("#kwKlDatei", el).onchange = e => e.target.files[0] && laden(e.target.files[0]);
+      $("#kwKlName", el).focus();
+      return;
+    }
+    const w = weg(k), sp = k.spalten;
+    const nameV = new Map(k.kinder.map(c => [c.id, c.name]));
+    el.innerHTML = `<div class="kw-liste">
+      <div class="kw-li-kopf">
+        <div class="kw-li-klassen">${D.klassen.map(x => `<button class="kw-li-klasse ${x === k ? "an" : ""}" data-k="${x.id}">${esc(x.name)}<small>${x.kinder.length}</small></button>`).join("")}
+          <button class="kw-rund" id="kwLiNeuK" data-tip="Neue Klasse">${ic("M12 5v14M5 12h14")}</button></div>
+        <div class="kw-li-werkz">
+          <button class="kw-rund" id="kwLiUmb" data-tip="Klasse umbenennen">${ic("M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4")}</button>
+          <button class="kw-rund" id="kwLiSichern" data-tip="Als Datei sichern">${ic("M12 4v12M7 11l5 5 5-5M5 21h14")}</button>
+          <button class="kw-rund" id="kwLiLaden" data-tip="Datei laden (neue Klasse)">${ic("M12 20V8M7 13l5-5 5 5M5 3h14")}</button>
+          <button class="kw-rund" id="kwLiLoesch" data-tip="Klasse löschen">${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}</button>
+          <span class="kw-li-geraet" data-tip="Die Klassenliste bleibt nur auf diesem Gerät">${ic('<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>')}</span>
+          <input type="file" accept=".json,application/json" id="kwLiDatei" hidden>
+        </div>
+      </div>
+      <div class="kw-li-raster">
+        <section class="kw-li-kinder">
+          <table><thead><tr><th class="name">${k.kinder.length} Kinder <button class="kw-mini" id="kwLiSort" data-tip="Nach Namen sortieren">A–Z</button></th>
+            ${sp.map(s => `<th class="niv"><button class="kw-li-spalte" data-sp="${s.id}" data-tip="Umbenennen oder entfernen">${esc(s.name)}</button></th>`).join("")}
+            <th class="niv-plus"><button class="kw-mini" id="kwLiSpNeu" data-tip="Niveau-Spalte hinzufügen, z. B. Mathe">${ic("M12 5v14M5 12h14")}</button>
+              <button class="kw-mini ${auge ? "an" : ""}" id="kwLiAuge" data-tip="${auge ? "Niveaus verbergen" : "Niveaus zeigen"}">${auge ? ic('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>') : ic('<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.2 6.3C3.6 8 2 12 2 12s3.5 7 10 7a9.6 9.6 0 0 0 4.4-1M9.9 9.9a3 3 0 0 0 4.2 4.2"/>')}</button></th>
+            <th class="da">Heute da</th><th></th></tr></thead>
+          <tbody class="${auge ? "" : "verdeckt"}">${k.kinder.map(c => `<tr data-id="${c.id}" class="${w.has(c.id) ? "fehlt" : ""}">
+            <td class="name"><span contenteditable="plaintext-only" spellcheck="false" data-name>${esc(c.name)}</span></td>
+            ${sp.map(s => `<td class="niv"><div class="kw-punkte" data-sp="${s.id}">${[1, 2, 3, 4, 5].map(v => `<button data-v="${v}" class="${v <= niveau(c, s.id) ? "an" : ""} ${v === niveau(c, s.id) ? "wert" : ""}" aria-label="Niveau ${v}"></button>`).join("")}${c.n?.[s.id] == null ? `<i class="kw-std" title="noch nicht eingestellt">?</i>` : ""}</div></td>`).join("")}
+            <td></td>
+            <td class="da"><label class="kw-schalter"><input type="checkbox" ${w.has(c.id) ? "" : "checked"} data-da><span></span></label></td>
+            <td><button class="kw-mini" data-weg data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button></td></tr>`).join("")}</tbody></table>
+          <div class="kw-li-hinzu">
+            <input id="kwLiName" placeholder="Vorname hinzufügen …" autocomplete="off">
+            <button class="kw-knopf" id="kwLiMehrere">${ic("M8 6h12M8 12h12M8 18h12M4 6h.1M4 12h.1M4 18h.1")}Mehrere einfügen</button>
+          </div>
+        </section>
+        <section class="kw-li-regeln">
+          <h3>Regeln für Gruppen</h3>
+          <div class="kw-li-regelliste">${k.regeln.map((r, i) => `<div class="kw-li-regel ${r.typ}"><span>${esc(nameV.get(r.a))}</span><i>${r.typ === "nein" ? "nicht mit" : "mit"}</i><span>${esc(nameV.get(r.b))}</span><button class="kw-mini" data-rweg="${i}" data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button></div>`).join("") || `<div class="kw-li-leer">Noch keine</div>`}</div>
+          ${k.kinder.length > 1 ? `<div class="kw-li-regelneu">
+            <select id="kwRA">${k.kinder.map(c => `<option value="${c.id}">${esc(c.name)}</option>`).join("")}</select>
+            <div class="kw-seg klein" id="kwRTyp"><button data-t="nein" class="${regelTyp === "nein" ? "an" : ""}">nicht mit</button><button data-t="ja" class="${regelTyp === "ja" ? "an" : ""}">mit</button></div>
+            <select id="kwRB">${k.kinder.map((c, i) => `<option value="${c.id}" ${i === 1 ? "selected" : ""}>${esc(c.name)}</option>`).join("")}</select>
+            <button class="kw-knopf haupt" id="kwRNeu">${ic("M12 5v14M5 12h14")}Regel</button></div>` : ""}
+        </section>
+      </div></div>`;
+
+    /* Klassen */
+    $(".kw-li-klassen", el).onclick = e => { const b = e.target.closest("[data-k]"); if (b) { D.aktiv = b.dataset.k; speichern(); KL.neu(); } };
+    $("#kwLiNeuK", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Neue Klasse</div><div class="kw-pop-neu"><input id="kwPName" placeholder="z. B. 3a"><button class="kw-knopf haupt" data-ok>Anlegen</button></div>`, p => {
+      const ok = () => { klasseAnlegen($("#kwPName", p).value.trim() || "Neue Klasse"); p.remove(); KL.neu(); };
+      $("[data-ok]", p).onclick = ok; $("#kwPName", p).onkeydown = e => { if (e.key === "Enter") ok(); }; $("#kwPName", p).focus();
+    });
+    $("#kwLiUmb", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Klasse umbenennen</div><div class="kw-pop-neu"><input id="kwPName" value="${esc(k.name)}"><button class="kw-knopf haupt" data-ok>OK</button></div>`, p => {
+      const ok = () => { k.name = $("#kwPName", p).value.trim() || k.name; speichern(); p.remove(); KL.neu(); };
+      $("[data-ok]", p).onclick = ok; $("#kwPName", p).onkeydown = e => { if (e.key === "Enter") ok(); }; $("#kwPName", p).select();
+    });
+    $("#kwLiLoesch", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Klasse „${esc(k.name)}“ löschen?</div><div class="kw-pop-text">Alle Namen, Niveaus, Regeln und Teams dieser Klasse werden auf diesem Gerät gelöscht.</div><button class="kw-knopf gefahr" data-ok>${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}Endgültig löschen</button>`, p => {
+      $("[data-ok]", p).onclick = () => { D.klassen = D.klassen.filter(x => x !== k); D.aktiv = D.klassen[0]?.id || null; speichern(); p.remove(); KL.neu(); };
+    });
+    $("#kwLiSichern", el).onclick = () => sichern(k);
+    $("#kwLiLaden", el).onclick = () => $("#kwLiDatei", el).click();
+    $("#kwLiDatei", el).onchange = e => e.target.files[0] && laden(e.target.files[0]);
+
+    /* Kinder */
+    const tb = $("tbody", el);
+    tb.onclick = e => {
+      const tr = e.target.closest("tr"); if (!tr) return;
+      const c = k.kinder.find(x => x.id === tr.dataset.id);
+      const p = e.target.closest(".kw-punkte button");
+      if (p) { if (!auge) return; c.n = { ...(c.n || {}), [p.parentElement.dataset.sp]: +p.dataset.v }; speichern(); zeichne(); return; }
+      if (e.target.closest("[data-weg]")) { k.kinder = k.kinder.filter(x => x !== c); aufraeumen(k, c.id); speichern(); zeichne(); }
+    };
+    tb.onchange = e => { if (e.target.matches("[data-da]")) { const id = e.target.closest("tr").dataset.id; wegSetzen(id, !e.target.checked, k); e.target.closest("tr").classList.toggle("fehlt", !e.target.checked); } };
+    $$("[data-name]", tb).forEach(s => {
+      s.onblur = () => { const c = k.kinder.find(x => x.id === s.closest("tr").dataset.id); const v = s.innerText.trim(); if (v) { c.name = v; speichern(); } else s.textContent = c.name; };
+      s.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); s.blur(); } if (e.key === "Escape") { e.stopPropagation(); s.blur(); } };
+    });
+    $("#kwLiSort", el).onclick = () => { k.kinder.sort((a, b) => a.name.localeCompare(b.name, "de")); speichern(); zeichne(); };
+    $("#kwLiAuge", el).onclick = () => { auge = !auge; zeichne(); };
+    const ni = $("#kwLiName", el);
+    ni.onkeydown = e => { if (e.key === "Enter" && ni.value.trim()) { hinzu(k, ni.value); zeichne(); $("#kwLiName", el).focus(); } };
+    $("#kwLiMehrere", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Namen einfügen</div><textarea id="kwPNamen" rows="9" placeholder="Ein Vorname pro Zeile"></textarea><button class="kw-knopf haupt" data-ok>${ic("M12 5v14M5 12h14")}Hinzufügen</button>`, p => {
+      $("#kwPNamen", p).focus();
+      $("[data-ok]", p).onclick = () => { hinzu(k, $("#kwPNamen", p).value); p.remove(); zeichne(); };
+    });
+    $("#kwLiSpNeu", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Niveau-Spalte</div><div class="kw-pop-neu"><input id="kwPName" placeholder="z. B. Mathe"><button class="kw-knopf haupt" data-ok>OK</button></div>`, p => {
+      const ok = () => { const n = $("#kwPName", p).value.trim(); if (n) { k.spalten.push({ id: uid(), name: n }); auge = true; speichern(); } p.remove(); zeichne(); };
+      $("[data-ok]", p).onclick = ok; $("#kwPName", p).onkeydown = e => { if (e.key === "Enter") ok(); }; $("#kwPName", p).focus();
+    });
+    $$(".kw-li-spalte", el).forEach(b => b.onclick = ev => {
+      const s = k.spalten.find(x => x.id === b.dataset.sp);
+      KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Spalte</div><div class="kw-pop-neu"><input id="kwPName" value="${esc(s.name)}"><button class="kw-knopf haupt" data-ok>OK</button></div>${s.id !== "allg" ? `<button class="kw-pop-eintrag gefahr" data-weg>${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}Spalte entfernen</button>` : ""}`, p => {
+        const ok = () => { s.name = $("#kwPName", p).value.trim() || s.name; speichern(); p.remove(); zeichne(); };
+        $("[data-ok]", p).onclick = ok; $("#kwPName", p).onkeydown = e => { if (e.key === "Enter") ok(); };
+        $("[data-weg]", p)?.addEventListener("click", () => { k.spalten = k.spalten.filter(x => x !== s); k.kinder.forEach(c => { if (c.n) delete c.n[s.id]; }); speichern(); p.remove(); zeichne(); });
+      });
+    });
+
+    /* Regeln */
+    $("#kwRTyp", el)?.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; regelTyp = b.dataset.t; $$("#kwRTyp button", el).forEach(x => x.classList.toggle("an", x === b)); });
+    $("#kwRNeu", el)?.addEventListener("click", () => {
+      const a = $("#kwRA", el).value, b = $("#kwRB", el).value;
+      if (a === b) return;
+      k.regeln = k.regeln.filter(r => !((r.a === a && r.b === b) || (r.a === b && r.b === a)));
+      k.regeln.push({ typ: regelTyp, a, b }); speichern(); zeichne();
+    });
+    $(".kw-li-regelliste", el).onclick = e => { const b = e.target.closest("[data-rweg]"); if (b) { k.regeln.splice(+b.dataset.rweg, 1); speichern(); zeichne(); } };
+  }
+
+  KL.werkzeug("liste", {
+    name: "Klassenliste",
+    zeige(seite) { el = seite; auge = false; zeichne(); },
+    weg() { el = null; },
+  });
+})();
