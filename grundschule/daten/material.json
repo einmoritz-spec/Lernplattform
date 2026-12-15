@@ -1199,5 +1199,109 @@
  "epp:1": {
   "titel": "Die Ernährungspyramide – Poster",
   "bild": "bilder/material/epp-1.webp"
+ },
+ "lfr:1": {
+  "titel": "Der richtige Umgang mit dem Feuer",
+  "bild": "bilder/material/lfr-1-1.webp",
+  "bilder": [
+   "bilder/material/lfr-1-1.webp",
+   "bilder/material/lfr-1-2.webp"
+  ]
+ },
+ "lfr:2": {
+  "titel": "Löschversuche: Verbrauchte Luft",
+  "bild": "bilder/material/lfr-2-1.webp",
+  "bilder": [
+   "bilder/material/lfr-2-1.webp",
+   "bilder/material/lfr-2-2.webp",
+   "bilder/material/lfr-2-3.webp",
+   "bilder/material/lfr-2-4.webp"
+  ]
+ },
+ "lfr:3": {
+  "titel": "Löschversuche: Feuer löschen mit Kohlenstoffdioxid",
+  "bild": "bilder/material/lfr-3-1.webp",
+  "bilder": [
+   "bilder/material/lfr-3-1.webp",
+   "bilder/material/lfr-3-2.webp",
+   "bilder/material/lfr-3-3.webp",
+   "bilder/material/lfr-3-4.webp"
+  ]
+ },
+ "lfr:4": {
+  "titel": "Was braucht Feuer zum Brennen?",
+  "bild": "bilder/material/lfr-4-1.webp",
+  "bilder": [
+   "bilder/material/lfr-4-1.webp",
+   "bilder/material/lfr-4-2.webp",
+   "bilder/material/lfr-4-3.webp",
+   "bilder/material/lfr-4-4.webp"
+  ]
+ },
+ "lfr:5": {
+  "titel": "Sinnes-Memory",
+  "bild": "bilder/material/lfr-5-1.webp",
+  "bilder": [
+   "bilder/material/lfr-5-1.webp",
+   "bilder/material/lfr-5-2.webp"
+  ]
+ },
+ "lfr:6": {
+  "titel": "Brandgefahren im Haus (Suchbild)",
+  "bild": "bilder/material/lfr-6-1.webp",
+  "bilder": [
+   "bilder/material/lfr-6-1.webp",
+   "bilder/material/lfr-6-2.webp"
+  ]
+ },
+ "lfr:7": {
+  "titel": "Evakuierung der Schule im Falle eines Alarms",
+  "bild": "bilder/material/lfr-7-1.webp",
+  "bilder": [
+   "bilder/material/lfr-7-1.webp",
+   "bilder/material/lfr-7-2.webp"
+  ]
+ },
+ "lfr:8": {
+  "titel": "Feuer und Rauch sind zwei dicke Freunde",
+  "bild": "bilder/material/lfr-8-1.webp",
+  "bilder": [
+   "bilder/material/lfr-8-1.webp",
+   "bilder/material/lfr-8-2.webp"
+  ]
+ },
+ "lfr:9": {
+  "titel": "Wie ist unser Fluchtweg gekennzeichnet?",
+  "bild": "bilder/material/lfr-9-1.webp",
+  "bilder": [
+   "bilder/material/lfr-9-1.webp",
+   "bilder/material/lfr-9-2.webp"
+  ]
+ },
+ "lfr:10": {
+  "titel": "So verhalte ich mich richtig, wenn’s brennt!",
+  "bild": "bilder/material/lfr-10-1.webp",
+  "bilder": [
+   "bilder/material/lfr-10-1.webp",
+   "bilder/material/lfr-10-2.webp",
+   "bilder/material/lfr-10-3.webp",
+   "bilder/material/lfr-10-4.webp"
+  ]
+ },
+ "lfr:11": {
+  "titel": "Mein Notruf-Abfrage-Blatt",
+  "bild": "bilder/material/lfr-11-1.webp",
+  "bilder": [
+   "bilder/material/lfr-11-1.webp",
+   "bilder/material/lfr-11-2.webp"
+  ]
+ },
+ "lfr:12": {
+  "titel": "Aufgaben der Feuerwehr",
+  "bild": "bilder/material/lfr-12-1.webp",
+  "bilder": [
+   "bilder/material/lfr-12-1.webp",
+   "bilder/material/lfr-12-2.webp"
+  ]
  }
 }
