@@ -458,34 +458,43 @@ baustein("konjugieren", {
 /* =====================================================================
    Satzarten und Satzzeichen
    ===================================================================== */
-const SZ = { ".": ["Der Hund läuft durch den Garten", "Wir fahren morgen zu Oma", "Die Sonne scheint", "Mia liest ein Buch", "Es regnet seit Stunden", "Ich esse einen Apfel"], "?": ["Wo ist mein Stift", "Kommst du mit", "Wie alt bist du", "Hast du Hunger", "Wann beginnt der Film", "Was machst du heute"], "!": ["Pass auf", "Komm sofort her", "Hilf mir bitte", "Das ist ja toll", "Hör auf damit", "Mach das Fenster zu"] };
+/* Beispielsätze: [Satz, Satzart] – Satzart 0 Aussage, 1 Frage, 2 Aufforderung, 3 Ausruf (Duden Grundschulgrammatik S. 106: vier Satzarten); das Satzzeichen folgt aus der Satzart (Aufforderung hier mit „!“) */
+const SZ = { ".": ["Der Hund läuft durch den Garten", "Wir fahren morgen zu Oma", "Die Sonne scheint", "Mia liest ein Buch", "Es regnet seit Stunden", "Ich esse einen Apfel"], "?": ["Wo ist mein Stift", "Kommst du mit", "Wie alt bist du", "Hast du Hunger", "Wann beginnt der Film", "Was machst du heute"], "!": ["Pass auf", "Komm sofort her", "Hilf mir bitte", "Hör auf damit", "Mach das Fenster zu"], "!!": ["Das ist ja toll", "Wie schnell du rennst", "Du hast aber schöne Haare", "Wie hoch der Turm ist"] };
+const SZ_ART = { ".": 0, "?": 1, "!": 2, "!!": 3 }, SZ_ARTEN = ["Aussage", "Frage", "Aufforderung", "Ausruf"], SZ_KOPF = ["Aussage", "Frage", "Aufforderung", "Ausrufesatz"];
+/* Satzart eines Eintrags [Satz, Zeichen, Art?]: ohne Angabe (ältere Blätter, eigene Sätze) folgt sie dem Zeichen; „!“ gilt dann als Aufforderung */
+const szArt = e => e[2] ?? Math.max(0, [".", "?", "!"].indexOf(e[1]));
 const KOMMA = [["Im Korb liegen Äpfel", "Birnen", "Pflaumen", "und Kirschen"], ["Tim", "Lena", "Ali", "und Mia spielen im Garten"], ["Ich brauche Stifte", "Hefte", "Papier", "und ein Lineal"], ["Wir sehen Kühe", "Pferde", "Schafe", "und Ziegen auf der Weide"], ["Im Zoo gibt es Löwen", "Elefanten", "Affen", "und Giraffen"], ["Der Kuchen ist süß", "lecker", "und warm"], ["Am Montag", "am Dienstag", "oder am Freitag hat Tim Sport"]];
 const SZ_ANW = { einsetzen: "Setze das richtige Satzzeichen ein.", satzart: "Welche Satzart ist es? Kreuze an.", komma: "Setze die fehlenden Kommas." };
 baustein("satzzeichen", {
   name: "Satzarten und Satzzeichen", kat: "deutsch", such: "satzzeichen satzarten punkt fragezeichen ausrufezeichen aussagesatz fragesatz aufforderungssatz komma aufzählung",
   ic: "M8 18a1 1 0 100-2 1 1 0 000 2zM16 6v7M16 17v1M5 6c0-2 5-2 5 1s-3 3-3 6",
-  neu: () => ({ anw: SZ_ANW.einsetzen, modus: "einsetzen", n: 6, items: [] }),
+  neu: () => ({ anw: SZ_ANW.einsetzen, modus: "einsetzen", arten: "vier", n: 6, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["einsetzen", "Satzzeichen einsetzen"], ["satzart", "Satzart bestimmen"], ["komma", "Kommas bei Aufzählungen"]], gen: true }, { t: "wahl", k: "gsg", l: "Sätze", std: "", get o() { return [["", "Zufall"], ...AB.gsgOptionen("sz")]; }, gen: true, wenn: d => d.modus !== "komma" && !d.eigenAn && AB.gsgOptionen("sz").length > 0 },
+    { t: "wahl", k: "arten", l: "Satzarten", o: [["vier", "Vier (mit Ausrufesatz)"], ["drei", "Drei (Aussage, Frage, Aufforderung)"]], std: "vier", gen: true, wenn: d => d.modus === "satzart" },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 12, gen: true }, { t: "wuerfel" }],
   eigen: {
-    felder: [{ k: "eigenSatz", l: "Sätze (je Zeile einer, Satzzeichen am Ende)", z: 6, modi: ["einsetzen", "satzart"], platzhalter: "Wo ist mein Stift?", beispiel: "Der Hund läuft durch den Garten.\nWo ist mein Stift?\nPass auf!\nMia liest ein Buch." },
+    felder: [{ k: "eigenSatz", l: "Sätze (je Zeile einer, Satzzeichen am Ende; Satzart bei Bedarf in Klammern: {Aufforderung} {Ausruf})", z: 6, modi: ["einsetzen", "satzart"], platzhalter: "Wo ist mein Stift?", beispiel: "Der Hund läuft durch den Garten.\nWo ist mein Stift?\nPass auf!\nWie schnell die Zeit vergeht! {Ausruf}\nMia liest ein Buch." },
       { k: "eigenKomma", l: "Sätze mit Kommas (je Zeile einer)", z: 6, modi: ["komma"], platzhalter: "Im Zoo gibt es Löwen, Elefanten und Affen.", beispiel: "Im Zoo gibt es Löwen, Elefanten, Affen und Giraffen.\nAm Montag, am Dienstag oder am Freitag hat Tim Sport.\nIch bleibe zu Hause, weil es regnet." }],
     hinweis: d => d.modus === "komma" ? "Schreibe die Sätze richtig mit Kommas. Auf dem Blatt stehen sie ohne Kommas, die Lösung setzt sie rot ein." : "Das Satzzeichen am Ende wird zum Kästchen (ohne Satzzeichen gilt ein Punkt).",
     apply(d) {
       if (d.modus === "komma") { d.items = zeilen(d.eigenKomma).map(z => z.replace(/\s*[.!?]\s*$/, "").split(/\s*,\s*/).filter(Boolean)); return []; }
-      d.items = zeilen(d.eigenSatz).map(z => { const m = /^(.*?)\s*([.!?])?$/.exec(z); return [m[1], m[2] || "."]; }); return [];
+      d.items = zeilen(d.eigenSatz).map(z => {
+        const k = /\s*\{\s*(Aussage|Frage|Aufforderung|Ausruf)\w*\s*\}\s*$/i.exec(z), art = k ? SZ_ARTEN.findIndex(a => a.toLowerCase() === k[1].toLowerCase()) : undefined, m = /^(.*?)\s*([.!?])?$/.exec(k ? z.slice(0, k.index) : z);
+        return art === undefined ? [m[1], m[2] || "."] : [m[1], m[2] || ".", art];
+      }); return [];
     },
   },
   gen(d) {
     standards(d, SZ_ANW, d.modus || "einsetzen");
-    /* Duden Grundschulgrammatik: Die Satzart wird hier am Satzzeichen erkannt (. Aussage, ? Frage, ! Aufforderung): Ausrufesätze und Aufforderungen mit Punkt gibt es nur beim Einsetzen, dort ohne die Aufforderungen mit Punkt (auch „!“ wäre richtig) */
-    const gsg = d.modus !== "komma" && AB.gsgIst(d.gsg) ? AB.gsgWahl("sz", d.gsg, d.n || 6, "sz", ([, z, art]) => d.modus === "satzart" ? art < 2 || (art === 2 && z === "!") : !(art === 2 && z === ".")) : null;
+    /* Duden Grundschulgrammatik S. 106: vier Satzarten; jeder Satz trägt seine Satzart (3. Stelle). Aufforderungen mit Punkt gibt es nur beim Satzart-Bestimmen (beim Einsetzen wäre auch „!“ richtig); Ausrufesätze nur bei vier Satzarten */
+    const vier = d.arten !== "drei", gsg = d.modus !== "komma" && AB.gsgIst(d.gsg) ? AB.gsgWahl("sz", d.gsg, d.n || 6, "sz", ([, z, art]) => (vier || art < 3) && (d.modus === "satzart" || !(art === 2 && z === "."))) : null;
     AB.gsgHerkunft(d, gsg);
     if (gsg) { d.items = gsg.items; return; }
-    d.items = d.modus === "komma" ? wahlN(KOMMA, Math.min(d.n || 5, 7)) : wahlN(Object.entries(SZ).flatMap(([z, a]) => a.map(s => [s, z])), d.n || 6); },
+    if (d.modus === "komma") { d.items = wahlN(KOMMA, Math.min(d.n || 5, 7)); return; }
+    d.items = wahlN(Object.entries(SZ).filter(([z]) => vier || z !== "!!").flatMap(([z, a]) => a.map(s => [s, z === "!!" ? "!" : z, SZ_ART[z]])), d.n || 6); },
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, it = d.items || [], bh = K(c) * 1.2 + 2.5;
-    if (d.modus === "satzart") { const tb = AB.kreuzTabelle(c, it.map(([s, z]) => [s + z, "?!.".indexOf(z) < 0 ? 0 : [".", "?", "!"].indexOf(z)]), ["Aussage", "Frage", "Aufforderung"], { zeile: 9 }); return { h: tb.h, svg: tb.svg, br: [] }; }
+    if (d.modus === "satzart") { const vier = d.arten !== "drei", tb = AB.kreuzTabelle(c, it.filter(e => vier || szArt(e) < 3).map(e => [e[0] + e[1], szArt(e)]), SZ_KOPF.slice(0, vier ? 4 : 3), { zeile: 9 }); return { h: tb.h, svg: tb.svg, br: [] }; }
     if (d.modus === "komma") {
       let svg = "", y = 0;
       it.forEach((parts, i) => {

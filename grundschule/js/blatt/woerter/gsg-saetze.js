@@ -9,7 +9,7 @@ const PRE = "Quelle: Duden – Die Grundschulgrammatik";
 
 /* Auswahl je Art von Inhalt: [id, Name, [Kapitel im Buch]] */
 const OPT = {
-  /* Satzglieder: „Text {S} | …“ (S Subjekt, P Prädikat, D Dativobjekt, A Akkusativobjekt, O Ortsangabe, Z Zeitangabe) */
+  /* Satzglieder: „Text {S} | …“ (S Subjekt, P Prädikat, D Dativobjekt, A Akkusativobjekt, G Genitivobjekt, O Ortsangabe, Z Zeitangabe, B Grund, W Art und Weise) */
   sg: [["umstell", "Umstellprobe, Prädikat und Subjekt", ["umstell"]], ["objekt", "Objekte", ["objekt"]], ["adverb", "Adverbiale Bestimmung", ["adverb"]], ["satz", "Satzarten und Satzformen", ["satzarten", "satzformen"]]],
   /* Wortarten: ein getaggter Text je Kapitel */
   wa: [["nomen", "Nomen", ["nomen"]], ["artikel", "Artikel", ["artikel"]], ["adjektiv", "Adjektiv", ["adjektiv"]], ["verb", "Verb", ["verb"]], ["pronomen", "Pronomen", ["pronomen"]],
@@ -54,6 +54,10 @@ const DATA = {
     ["objekt", 97, "Die Feuerwehr {S} | folgt {P} | einem Hinweis {D}."],
     ["objekt", 97, "Der Einsatz {S} | gilt {P} | einem jungen Fuchs {D}."],
     ["objekt", 97, "Der junge Fuchs {S} | entwischt {P} | allen {D}."],
+    ["objekt", 98, "Meine Oma {S} | erinnert sich {P} | ihrer Schulzeit {G}."],
+    ["objekt", 99, "Oma und Opa {S} | erinnern sich {P} | ihrer Jugendzeit {G}."],
+    ["objekt", 99, "Opa {S} | gedenkt {P} | seiner ersten Liebe {G}."],
+    ["objekt", 99, "Oma {S} | rühmt sich {P} | ihrer großen Taten {G}."],
     ["adverb", 101, "Auf dem Sofa {O} | liest {P} | Arzu {S} | ein Buch {A}."],
     ["adverb", 101, "Arzu {S} | liest {P} | auf dem Sofa {O} | ein Buch {A}."],
     ["adverb", 101, "Arzu {S} | liest {P} | ein Buch {A} | auf dem Sofa {O}."],
@@ -66,6 +70,10 @@ const DATA = {
     ["adverb", 103, "Sie {S} | fliegen {P} | um 16 Uhr {Z}."],
     ["adverb", 103, "Sie {S} | fliegen {P} | jedes Jahr {Z}."],
     ["adverb", 103, "Ihr Flug {S} | dauert {P} | zwölf Stunden {Z}."],
+    ["adverb", 104, "Aus Sicherheitsgründen {B} | bleibt {P} | es {S} | am Boden {O}."],
+    ["adverb", 104, "Alle Starts {S} | verzögern sich {P} | aufgrund des Startverbots {B}."],
+    ["adverb", 105, "Geduldig {W} | sitzen {P} | die Fluggäste {S} | im Warteraum {O}."],
+    ["adverb", 105, "Sie {S} | falten {P} | Flugzeuge {A} | aus Papier {W}."],
     ["satzarten", 106, "Ich {S} | mache {P} | das Frühstück {A}."],
     ["satzarten", 107, "Alle {S} | sitzen {P} | um den Tisch {O}."],
     ["satzarten", 107, "Manchmal {Z} | verschläft {P} | Mama {S}."],
@@ -187,7 +195,7 @@ function dataFor(art, id, key) {
 AB.gsgOptionen = (art, key) => AB.gsgAn() ? (OPT[art] || []).filter(o => dataFor(art, o[0], key).length).map(o => ["gsg:" + o[0], "Duden Grammatik: " + o[1]]) : [];
 AB.gsgIst = wert => typeof wert === "string" && wert.startsWith("gsg:") && AB.gsgAn();
 /* Satz mit {S} … → Blöcke mit „|“, erstes Wort klein, wenn es kein Nomen/Name ist (wie im Baustein „Sätze ordnen“ vorgesehen) */
-const KLEIN = new Set("der die das den dem des ein eine einen einem einer wir ich du er sie es ihr am im nach heute in auf vor unter unterm meine mein seine sein ihre ihren alle manchmal".split(" "));
+const KLEIN = new Set("der die das den dem des ein eine einen einem einer wir ich du er sie es ihr am im nach heute in auf vor unter unterm meine mein seine sein ihre ihren alle manchmal aus wegen aufgrund geduldig".split(" "));
 function blockSatz(t) {
   const s = t.replace(/\s*\{[A-Z]\}/g, ""), w = s.split(" ")[0];
   return KLEIN.has(w.toLowerCase()) ? s.charAt(0).toLowerCase() + s.slice(1) : s;
