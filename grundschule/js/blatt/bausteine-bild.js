@@ -32,9 +32,11 @@ AB.bildsatz("gartengeraete", {
   ],
 });
 /* Symbole für ruhige Sitzpositionen (Praxis Grundschule 4/2025, „Zauberhafter Schulstart“, L2) – einzeln aus der Kopiervorlage ausgeschnitten;
-   b = Beschreibung wie auf dem Blatt */
+   b = Beschreibung wie auf dem Blatt. Die Symbole sind Signalkarten für Sitzhaltungen, kein Wortschatz:
+   Verbinden, Beschriften, Lücken usw. ergeben damit keinen Sinn → nur Kärtchen (modi), Voreinstellung wie die Symbolkarten (vor) */
 AB.bildsatz("sitzpositionen", {
   name: "Ruhige Sitzpositionen", kat: "Schulstart", ordner: "bilder/praxis/sitzpositionen/", endung: ".webp", quelle: "Praxis Grundschule 4/2025, L2",
+  modi: ["karten"], vor: { kart: "mitwort", spalten: "2", gr: 70 },
   items: [
     { f: "brezel", w: "Brezel", a: "die", b: "Die Kinder legen ihre Materialien weg, verschränken die Arme zu einer Brezel und schauen zur Lehrkraft." },
     { f: "kugelfisch", w: "Kugelfisch", a: "der", b: "Die Kinder blasen ihre Backen auf und unterbrechen somit sofort das Gespräch." },
@@ -59,6 +61,9 @@ const zeilenTeilen = t => {
   return out;
 };
 const satzVon = d => SAETZE[d.satz] || Object.values(SAETZE)[0];
+/* Bildersätze mit festen Aufgabenarten (modi): andere Aufgaben gar nicht erst anbieten bzw. auf die erlaubte umstellen */
+const modusPruefen = d => { const s = satzVon(d); if (s.modi && !s.modi.includes(d.modus)) { d.modus = s.modi[0]; Object.assign(d, s.vor || {}); } };
+AB.bildsatzStart = id => { const s = SAETZE[id]; return { satz: id, modus: s?.modi?.[0] || "verbinden", ...(s?.modi ? s.vor || {} : {}) }; };
 const quelle = (s, it) => s.ordner + it.f + (s.endung || ".png");
 AB.bildsatzBilder = () => Object.values(SAETZE).flatMap(s => s.items.map(it => ({ src: quelle(s, it), titel: it.w, such: (it.w + " " + s.name).toLowerCase() })));
 
@@ -75,7 +80,7 @@ const MODI = [
 const MODUS = Object.fromEntries(MODI.map(m => [m[0], m]));
 const ANW = MODI.map(m => m[2]);
 const SYMS = MODI.map(m => m[3]);
-const STD_GR = { verbinden: 24, wofuer: 18, beschriften: 30, zeichnen: 34, bildwahl: 22, wortwahl: 22, luecke: 28, karten: 42 };
+const STD_GR = { verbinden: 20, wofuer: 18, beschriften: 30, zeichnen: 34, bildwahl: 22, wortwahl: 22, luecke: 28, karten: 42 };
 const passt = d => it => d.modus !== "wofuer" || it.z;
 const pool = d => satzVon(d).items.filter(passt(d)).map(it => it.f);
 const finde = (s, f) => s.items.find(it => it.f === f);
@@ -128,7 +133,8 @@ function gitter(n, w, zw, gap, sp) {
 /* unsichtbare Trefferfläche: Rechtsklick → „Dieses Element entfernen“ */
 const hit = (i, x, y, w, h) => `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(Math.max(1, w))}" height="${r2(Math.max(1, h))}" fill="#fff" fill-opacity="0"/>`;
 
-const SP = { t: "wahl", k: "spalten", l: "Pro Zeile", o: [["0", "Auto"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"], ["5", "5"], ["6", "6"]] };
+/* Verbinden und Wofür stehen immer als Liste untereinander (Bilder links, Wörter rechts) – dort gibt es keine Spaltenwahl */
+const SP = { t: "wahl", k: "spalten", l: "Pro Zeile", wenn: d => !["verbinden", "wofuer"].includes(d.modus), o: [["0", "Auto"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"], ["5", "5"], ["6", "6"]] };
 const ist = (...m) => d => m.includes(d.modus);
 
 baustein("bildwort", {
@@ -139,14 +145,13 @@ baustein("bildwort", {
   anw: ANW[0],
   f: [
     { t: "katwahl", k: "satz", l: "Bilder", get o() { const g = {}; for (const [k, v] of Object.entries(SAETZE)) if (!AB.bildsatzAus?.(k, v)) (g[v.kat || "Weitere"] ||= []).push([k, v.name]); return Object.entries(g); }, gen: true, wenn: () => Object.keys(SAETZE).length > 1 },
-    { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.map(m => [m[0], m[1]]), gen: true },
+    { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.map(m => [m[0], m[1]]), gen: true, wenn: d => !satzVon(d).modi },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 18, gen: true },
     { t: "wuerfel", l: "Neu mischen" },
     { t: "eigen", k: "items", l: "Bilder auswählen", html: d => { const s = satzVon(d), an = new Set(d.items || []);
       return `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="items">${s.items.filter(passt(d)).map(it => `<button data-v="${it.f}" class="${an.has(it.f) ? "an" : ""}">${it.w}</button>`).join("")}</div>`; } },
     { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true },
     SP,
-    { t: "wahl", k: "anordnung", l: "Anordnung", o: [["oben", "Bilder oben"], ["links", "Bilder links"]], wenn: ist("verbinden") },
     { t: "wahl", k: "lage", l: "Schreiblinie", o: [["unter", "Unter dem Bild"], ["neben", "Neben dem Bild"]], wenn: ist("beschriften") },
     { t: "zahl", k: "zeilen", l: "Schreibzeilen", min: 1, max: 6, wenn: ist("beschriften") },
     { t: "lin", k: "lin", l: "Lineatur", wenn: ist("beschriften") },
@@ -162,6 +167,7 @@ baustein("bildwort", {
     { t: "zahl", k: "gr", l: "Bildgröße (mm)", min: 12, max: 70, step: 2 },
   ],
   gen(d) {
+    modusPruefen(d);
     const s = satzVon(d), p = pool(d), m = MODUS[d.modus] || MODI[0];
     const sig = JSON.stringify([d.items, d.modus, d.satz, +d.n, !!d.fest]);
     const nochmal = sig === d._sig;                           // nichts geändert → „Neu mischen“
@@ -178,11 +184,12 @@ baustein("bildwort", {
     ergaenze(d, l.map(f => finde(s, f)));
     if (!d.anw || ANW.includes(d.anw)) d.anw = m[2];
     if (!d.sym || !d.sym.length || (d.sym.length === 1 && SYMS.includes(d.sym[0]))) d.sym = [m[3]];
-    if (!+d.gr || Object.values(STD_GR).includes(+d.gr)) d.gr = STD_GR[m[0]];
+    if (!+d.gr || [...Object.values(STD_GR), 24].includes(+d.gr)) d.gr = STD_GR[m[0]];   // 24 = frühere Voreinstellung „Bilder oben“
     d._items = [...d.items]; d._n = d.n; d._sig = JSON.stringify([d.items, d.modus, d.satz, +d.n, !!d.fest]);
   },
   render(d, c) {
     const s = satzVon(d);
+    if (s.modi && !s.modi.includes(d.modus)) { delete d._sig; this.gen(d); }
     if (!pool(d).length) return { h: 10, svg: txt(0, 6, "Zu diesen Bildern gibt es keine Angabe, wofür man sie braucht.", { fam: c.fam, size: c.size * .85, farbe: FARBE.grau }), br: [] };
     if (!Array.isArray(d.items) || !d.items.length) this.gen(d);
     else if (d._items && JSON.stringify(d.items) !== JSON.stringify(d._items)) { // per Rechtsklick entfernt
@@ -211,27 +218,12 @@ function speicher(d, c, l) {
   return { svg, h: hh + 5 };
 }
 const R = {
-  verbinden(d, c, l, g, src) {
-    if (d.anordnung === "links") return R.liste(d, c, l, g, src, it => W(it, d), true);
-    const o = { fam: c.fam, size: c.size }, ww = Math.max(...l.map(it => txtBreite(W(it, d), o)));
-    const k0 = +d.spalten || Math.max(1, Math.min(l.length, 6, Math.floor(c.w / Math.max(g + 4, ww + 5))));
-    const baender = Math.ceil(l.length / k0), k = +d.spalten ? k0 : Math.ceil(l.length / baender), luecke = Math.max(18, g * .8);
-    let y = 0, svg = ""; const br = [];
-    for (let b = 0; b < baender; b++) {
-      const idx = l.map((_, i) => i).slice(b * k, b * k + k), cw = c.w / k, x0 = (c.w - idx.length * cw) / 2, ord = gemischt(idx, d.mix);
-      const gg = Math.min(g, cw - 2), yD1 = y + gg + 2.2, yD2 = yD1 + luecke, yW = yD2 + 2.5 + fsz(c) * 1.05;
-      const pos = {};
-      idx.forEach((i, j) => { const cx = x0 + (j + .5) * cw; svg += hit(i, cx - cw / 2, y, cw, gg + 3) + bild(src(l[i]), cx - gg / 2, y, gg) + punkt(cx, yD1); pos[i] = cx; });
-      ord.forEach((i, j) => { const cx = x0 + (j + .5) * cw; svg += hit(i, cx - cw / 2, yD2 - 1.5, cw, yW - yD2 + 3) + punkt(cx, yD2) + txt(cx, yW, W(l[i], d), { ...o, anchor: "mitte" });
-        if (c.loes) svg += S.linie(pos[i], yD1 + 1.4, cx, yD2 - 1.4, { farbe: L, d: .45 }); });
-      y = yW + fsz(c) * .45 + 6; br.push(y - 6);
-    }
-    return { h: y - 6, svg, br };
-  },
+  /* immer Bilder links, Wörter rechts, untereinander – so lässt sich die Liste beliebig verlängern */
+  verbinden(d, c, l, g, src) { return R.liste(d, c, l, g, src, it => W(it, d), false); },
   wofuer(d, c, l, g, src) { return R.liste(d, c, l, g, src, it => it.z, d.name !== false); },
   /* Bilder links (optional mit Namen), rechts gemischte Texte */
   liste(d, c, l, g, src, rechts, mitName) {
-    const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: c.size * .95 };
+    const o = { fam: c.fam, size: c.size }, os = d.modus === "wofuer" ? { fam: c.fam, size: c.size * .95 } : o;
     const nw = mitName && d.modus === "wofuer" ? Math.max(...l.map(it => txtBreite(W(it, d), o))) + 2.5 : 0, lw = g + nw, luecke = Math.max(20, Math.min(40, c.w * .14));
     const ux = lw + 3 + luecke + 3, uw = Math.max(30, c.w - ux);
     const tex = l.map(it => satz(rechts(it), { w: uw, ...os, x0: ux, y0: 0 }));

@@ -1106,7 +1106,7 @@ function buchDetail(id, nachher) {
     const k = e.target.closest("[data-kap]"); if (!k || e.target.closest("a")) return;
     const z = JSON.parse(k.dataset.kap);
     if (z.samml) { const c = AB.sammlung(z.samml); if (c) { zu(); dateiZu(); sammlungPopup({ ...c, zul: sammlRec(c.id) }, { ans: z.ans }); } return; }
-    if (z.satz) return bbVorschau("bildwort", { satz: z.satz, modus: "verbinden" });
+    if (z.satz) return bbVorschau("bildwort", AB.bildsatzStart?.(z.satz) || { satz: z.satz, modus: "verbinden" });
     if (z.typ) return bbVorschau(z.typ);
   };
 }
