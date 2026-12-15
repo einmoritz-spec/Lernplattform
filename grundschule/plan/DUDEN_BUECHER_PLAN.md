@@ -154,8 +154,41 @@ Maßstab: Was in den Büchern steht und auf einem Arbeitsblatt Sinn ergibt, muss
 - [ ] Themenseite: im Abschnitt „Aufgaben“ ein Knopf „Arbeitsblatt mit Merkkasten“ (legt Baustein mit eingeschaltetem Kasten an).
 - [ ] Keine Vorlagen unter „Neu“, keine zusätzlichen Untermenüs in der Liste.
 
+## 8a. Bücher im Baustein-Verzeichnis (Moritz, 15.12.2026)
+
+Wunsch: Im großen Baustein-Verzeichnis (dort, wo man alle Bausteine auf einer Seite sieht und aus-/einblendet) auch die **ganzen Bücher** sehen, aus denen Aufgaben im Editor stecken – anklicken für eine kurze Zusammenfassung und das Inhaltsverzeichnis, und das ganze Buch ein- und ausblenden. Gilt für **alle** Quellen mit Aufgaben im Editor, nicht nur die vier Duden-Bücher – deshalb als eigene Etappe **vor** dem Einbau der Duden-Inhalte, damit alles Neue gleich mit Quelle angelegt wird.
+
+```
+Baustein-Verzeichnis                     [ Bausteine | Bücher ]   🔍
+ Deutsch
+  ┌────────┐ Die Grundschulgrammatik      Duden 2013   👁
+  │ Cover  │ Sprache untersuchen · 140 Aufgaben/Karten
+  └────────┘
+  ┌────────┐ So schreibe ich fehlerfrei   Duden 2016   👁
+  …
+ Mathematik · Sachunterricht · Schulgarten …
+```
+Klick auf eine Karte → Detailansicht (rechts bzw. als Pop-up):
+```
+ [Cover]  So schreibe ich fehlerfrei in der Grundschule   S. ↗   👁
+          Kurz: fünf Strategien … (2–3 Sätze aus dem Vorwort des Buchs)
+ Inhalt
+  Mitsprechen ........ 12 Aufgaben  → Rechtschreiben › Arbeitsblätter › Mitsprechen
+  Nachdenken ......... 15 Aufgaben  → …
+  Merken / Nachschlagen / Kontrollieren / Diktate
+```
+
+- [ ] **Umschalter „Bausteine | Bücher“** oben im Verzeichnis (neben Suche und „Sichtbar · Ausgeblendet · Gelöscht“; die Zähler gelten dann für Bücher). Bücher nach Fach gruppiert wie die Bausteine; Karte mit Titelbild (Cover als WebP aus dem PDF, ohne Personenfotos – sonst schlichte Farbkarte mit Titel), Kurztitel, Verlag/Jahr, Bereich(e) und Anzahl der Aufgaben/Karten/Blätter, Auge zum Aus-/Einblenden.
+- [ ] **Detailansicht:** Titelbild, voller Titel, Autoren, „S.“ öffnet das PDF; Kurzbeschreibung 2–3 Sätze (aus Klappentext/Vorwort, nichts erfinden); **Inhaltsverzeichnis** nach den Kapiteln des Buchs, je Kapitel Anzahl und Ort im Editor (Fach › Bereich › Sammlung › Chip). Klick auf ein Kapitel öffnet das Sammlungs-Pop-up gefiltert auf dieses Kapitel. Kapitel, aus denen bewusst nichts übernommen wurde, grau mit kurzem Grund („nur Portal: Sachinfo Nomen“, „entfällt: Bastelanleitung“). So ist die Detailansicht zugleich die Abgleich-Tabelle aus 7a.
+- [ ] **Ganzes Buch ausblenden:** alle Einträge mit dieser Quelle verschwinden aus Sammlungen, Baustein-Browser, Suche, Favoriten/Zuletzt, „+“ auf dem Blatt und Themen-Vorschlägen; Inhaltssätze aus dem Buch verschwinden aus den Auswahlen der Bausteine; eine Sammlung ohne sichtbare Einträge verschwindet aus der Liste. Bereits benutzte Blätter bleiben unverändert. Hintergrund-Daten (Wörterbuch-Nachschlagen für eigene Wörter) laufen weiter – das ist keine Aufgabe, die man sieht. Merkkästen aus einem ausgeblendeten Buch fallen auf die Regel aus einem anderen Buch zurück, gibt es keine, verschwindet der Schalter.
+- [ ] Zusätzlich im Sammlungs-Pop-up per Rechtsklick auf eine Karte: „Ganzes Buch ausblenden“ (mit Buchtitel), wie „Ausblenden“ bei Bausteinen. Wieder einblenden nur im Verzeichnis (wie bisher bei Bausteinen).
+- [ ] **Technik:** jeder Eintrag in Sammlungen, Inhaltssätzen, Bildsätzen und Karten trägt `quelle: <literatur-id>`; `bbZ` bekommt `buecherAus: []`; zentrale Prüfung `AB.quelleAus(id)` in `bibDaten()`/`sammlRec()`/den Inhaltssatz-Auswahlen. Buch-Metadaten (`kurz`, `cover`, `inhalt: [{ kap, seiten, ort, grund }]`) in `daten/literatur.json`; Anzahlen werden gezählt, nicht eingetragen.
+- [ ] **Vorhandene Quellen nachrüsten:** Duden „Basiswissen Grundschule Deutsch“ (Zusatzmaterial), Duden „Textaufgaben 4. Klasse“, Schulgarten-Materialband, BZfE-Hefte, BMLEH-Broschüren und alle weiteren, die Bausteine liefern – Einträge in `literatur.json` ergänzen, wo sie fehlen (Werke ohne PDF im Repo ohne „S.“-Link). Reihen mit vielen kleinen Heften (BZfE, BMLEH) als **ein** Eintrag je Reihe mit den Heften als Inhaltsverzeichnis; einzeln ausblendbar bleibt dann die ganze Reihe und – im Detail – jedes Heft.
+- [ ] Prüfen: Buch aus- und wieder einblenden, danach Liste, Browser, Suche, Pop-ups und Themen-Vorschläge kontrollieren; Screenshots Desktop, Tablet, Handy 390 px.
+
 ## 9. Reihenfolge
 
+0. **Bücher im Baustein-Verzeichnis** (8a) inkl. Nachrüsten der vorhandenen Quellen – damit alles Weitere gleich mit `quelle` angelegt wird.
 1. **Grundlage:** Literatur-Einträge (mit `pdf` aus dem Repo, s. 4.1) · Bilder sichten und ausschneiden · `gwb_lesen.py` mit Stichprobe.
 2. **Merkkasten** (5.1) mit den Regeln zu `nomen`, `verben`/`zeitformen`, `adjektive`, `satzglieder` – zusammen mit der Sachinfo dieser vier Themen (4.2). Screenshots an Moritz, bevor es weitergeht (Muster für alle weiteren).
 3. Restliche Themen aus `gsg`, Übersichten (4.3, 5.2), Fachbegriffe-Werkzeug, zwei neue Themen.
