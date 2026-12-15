@@ -1,0 +1,301 @@
+/* Grundschulportal auf Tablet und Handy (Plan: plan/MOBIL_PLAN.md)
+   Handy ≤ 700 px · Tablet ≤ 1100 px · Touch: (hover: none). Am PC bleibt alles wie bisher;
+   „Desktop-Ansicht“ im Menü setzt die Breite wieder auf 1280 px, dann greifen diese Regeln nicht. */
+
+/* ---------- Raster nie breiter als der Bildschirm (gilt überall, ändert am PC nichts) ---------- */
+.raster{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.aufgaben{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.vs-raster{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.versuch-karten{grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.lehrplan-bezug{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+#werkzeuge{grid-template-columns:repeat(auto-fit,minmax(min(100%,540px),1fr))}
+.zs-raster{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.zs-hefte{grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}
+.gs-raster{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.rezept-raster{grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+.werkzeug{max-width:100%;overflow-x:auto}
+
+/* neue Bedienelemente: nur am Handy sichtbar */
+.m-fach,.ul-wahl,.m-inhalt{display:none}
+
+/* ---------- Blatt von unten ---------- */
+.m-blatt{position:fixed;inset:0;z-index:160;background:rgba(30,38,51,0);transition:background .22s}
+.m-blatt.auf{background:rgba(30,38,51,.38)}
+.m-blatt-box{position:absolute;left:0;right:0;bottom:0;margin:0 auto;max-width:560px;max-height:min(78dvh,720px);display:flex;flex-direction:column;background:var(--karte);border-radius:20px 20px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.18);transform:translateY(100%);transition:transform .22s ease-out;padding-bottom:env(safe-area-inset-bottom)}
+.m-blatt.auf .m-blatt-box{transform:none}
+.m-blatt-griff{flex:none;display:flex;flex-direction:column;align-items:center;gap:8px;padding:8px 18px 6px;touch-action:none}
+.m-blatt-griff i{width:38px;height:4px;border-radius:2px;background:var(--linie)}
+.m-blatt-griff b{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell)}
+.m-blatt-inhalt{overflow:auto;overscroll-behavior:contain;padding:0 0 14px;scrollbar-width:thin}
+.m-liste{display:flex;flex-direction:column}
+.m-zeile{position:relative;display:flex;align-items:center;gap:14px;min-height:50px;padding:6px 20px;color:var(--tinte);text-decoration:none;font-size:16px;font-weight:700;line-height:1.25}
+.m-zeile:active{background:var(--flaeche)}
+.m-zeile.aktiv{color:var(--f,var(--akzent))}
+.m-zeile.aktiv::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:4px;border-radius:0 3px 3px 0;background:var(--f,var(--akzent))}
+.m-zeile img{width:58px;height:38px;object-fit:cover;border-radius:8px;flex:none;background:var(--flaeche)}
+.m-zeile .m-punkt{width:58px;height:38px;border-radius:8px;flex:none;background:var(--f);opacity:.18}
+.m-zeile small{margin-left:auto;font-size:13px;font-weight:700;color:var(--hell)}
+.m-trenn{margin:10px 20px 8px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell)}
+.m-seg{display:flex;gap:4px;margin:0 20px;padding:4px;background:var(--flaeche);border-radius:12px}
+.m-seg button{flex:1;height:40px;border-radius:9px;font-size:14.5px;font-weight:800;color:var(--grau)}
+.m-seg button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 3px rgba(0,0,0,.1)}
+/* Inhaltsliste (Kopie der Seitenleiste) */
+.m-baum .st{margin:14px 20px 4px;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell)}
+.m-baum .st:first-child{margin-top:2px}
+.m-baum .erste{display:block}
+.m-baum .eintrag{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px}
+.m-baum .eintrag small{font-size:12px;font-weight:600;color:var(--hell)}
+.m-baum .unter{margin:0 20px 8px 26px;padding:0 0 0 12px;border-left:2px solid var(--linie);display:flex;flex-direction:column}
+.m-baum .unter a{display:block;padding:7px 0;font-size:14px;line-height:1.3;color:var(--grau);text-decoration:none}
+.m-baum .unter a.aktiv{color:var(--akzent)}
+
+/* Schalter Desktop-Ansicht im Menü */
+.m-schalter{position:relative;margin-left:auto;width:36px;height:21px;border-radius:99px;background:var(--linie);flex:none;transition:background .15s}
+.m-schalter i{position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:transform .15s}
+#kDesktop.an .m-schalter{background:var(--akzent)}
+#kDesktop.an .m-schalter i{transform:translateX(15px)}
+
+/* ---------- Touch: keine Hover-Hinweise, fingergroße Knöpfe ---------- */
+@media (hover:none){
+  [data-tip]::after{display:none!important}
+  .klassen button{width:34px;height:32px}
+  .knoepfe button{width:42px;height:42px}
+  .einklapp{width:36px;height:36px}
+  .seitenleiste .eintrag{padding:8px 12px}
+  .niveau-filter button{height:34px;padding:0 12px}
+  .aufgabe .ankreuz{width:34px;height:34px;right:4px;top:4px}
+  .aufgabe .loes-knopf{padding:6px 0}
+  .vk-fuss button{width:38px;height:38px}
+  .karte:hover,.fach-karte:hover,.zs-karte:hover,.zs-heftkachel:hover{transform:none}
+  .fach-karte:hover .bild img{transform:none}
+}
+
+/* ---------- Tablet (und Handy) ---------- */
+@media (max-width:1100px){
+  .seite{padding:24px 24px 70px}
+  /* 5 Fächer: oben drei, unten zwei breitere – keine Lücke */
+  .faecher{grid-template-columns:repeat(6,minmax(0,1fr));padding:0 24px;gap:16px}
+  .fach-karte{grid-column:span 2}
+  .fach-karte:nth-last-child(2):nth-child(3n+1),.fach-karte:nth-last-child(1):nth-child(3n+2){grid-column:span 3}
+  .fach-karte .bild{max-height:200px}
+  .held img.hg{object-position:14% bottom}
+  /* Startseite: Kopfzeile in der Himmelfarbe des Titelbilds – keine Wolke hinter den Knöpfen */
+  body.start:not(.gescrollt) #kopf{background:#3f74d6}
+  .fach-karte h2{font-size:21px}
+  .held .text{left:40px}
+  .start-unten{padding:0 24px 70px}
+  .ab-start{width:calc(100% - 48px)}
+  /* Bereiche dürfen umbrechen statt seitlich herauszulaufen */
+  .unterleiste{height:auto;min-height:var(--unter);flex-wrap:wrap;padding:0 14px}
+  .unterleiste a,.unterleiste button.ul{min-height:42px}
+  .unterleiste .rechts{min-height:42px}
+  .mit-leiste{grid-template-columns:190px minmax(0,1fr);gap:24px;padding:8px 24px 90px 10px}
+  .thema-kopf{padding:18px 24px 14px}
+  .notiz{margin:0 24px 0 calc(24px + 96px + 24px)}
+  .text.spalten{columns:auto}
+  .lp-tl,.lp-zwei{display:block}
+  .lp-zwei>.lp-b+.lp-b,.lp-tl .lp-liste{margin-top:10px}
+  .lp-raster.n3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lp-blatt{padding:4px 24px 8px}
+  .arb-rahmen.mit-detail{grid-template-columns:150px minmax(0,1fr) 340px}
+  .arb-rahmen{grid-template-columns:150px minmax(0,1fr)}
+}
+
+/* Tablet hoch, wenn die Fach-Reiter nicht in eine Zeile passen: Fachwahl wie am Handy */
+html.reiter-eng .reiter{display:none}
+html.reiter-eng .kopf-zeile{height:var(--kopf)}
+html.reiter-eng .m-fach{display:flex;align-items:center;gap:2px;height:40px;margin:0 auto 0 4px;padding:0 6px 0 10px;border-radius:10px;font-size:17px;font-weight:800;color:var(--akzent)}
+html.reiter-eng .m-fach svg{width:18px;height:18px;stroke-width:2.4}
+html.reiter-eng .m-fach.ohne{color:var(--tinte)}
+html.reiter-eng body.start:not(.gescrollt) .m-fach{color:#fff}
+
+/* ---------- Handy ---------- */
+@media (max-width:700px){
+  :root{--kopf:52px;--unter:44px}
+  html{scroll-padding-top:calc(var(--kopf-h,96px) + 54px)}
+  body{font-size:15.5px}
+
+  /* Kopfzeile: eine Zeile – Logo, Fach ▾, Blatt, Suche, Menü */
+  .kopf-zeile{height:var(--kopf);min-height:0;gap:4px;padding:0 4px 0 10px;padding-top:env(safe-area-inset-top);box-sizing:content-box}
+  .reiter,.land-knopf,.land-menue{display:none!important}
+  .m-fach{display:flex;align-items:center;gap:2px;min-width:0;height:40px;margin:0 auto 0 4px;padding:0 6px 0 10px;border-radius:10px;font-size:16.5px;font-weight:800;color:var(--akzent);letter-spacing:-.01em}
+  .m-fach span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  .m-fach svg{width:18px;height:18px;flex:none;stroke-width:2.4}
+  .m-fach.ohne{color:var(--tinte)}
+  .m-fach:active{background:var(--flaeche)}
+  body.start:not(.gescrollt) .m-fach{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.25)}
+  .knoepfe{gap:2px}
+  .m-fach.lang{font-size:15px}
+  .blatt-chip{margin:0 2px 0 0;padding:0 4px 0 9px;height:34px;gap:5px}
+  .blatt-chip span{display:none}
+  #kopf{transition:transform .25s,background .25s}
+  .gs-menue{right:6px;left:auto;min-width:240px;max-height:calc(100dvh - 70px);overflow:auto}
+  .gs-menue-eintrag{height:46px;font-size:15.5px}
+  .gs-menue-eintrag kbd{display:none}
+
+  /* Unterleiste: ein Knopf mit dem aktiven Bereich, Liste von unten */
+  .unterleiste,.unterleiste.eng,body[data-fach=gestalten] .unterleiste{height:var(--unter);min-height:0;flex-wrap:nowrap;padding:0 6px 0 4px;gap:4px}
+  .unterleiste .ul-l{display:none!important}
+  .ul-wahl{position:relative;display:flex;align-items:center;gap:3px;min-width:0;padding:0 8px 0 12px;font-size:15px;font-weight:800;color:var(--akzent)}
+  .ul-wahl span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  .ul-wahl svg{width:18px;height:18px;flex:none;stroke-width:2.4}
+  .ul-wahl::after{content:"";position:absolute;left:12px;right:28px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--akzent)}
+  .unterleiste .rechts{margin-left:auto;min-height:0}
+  .klassen{gap:3px}
+  .klassen>span,.unterleiste.eng .klassen>span{display:none}
+  .klassen button{width:32px;height:30px}
+
+  /* Inhaltsleiste statt Seitenleiste */
+  .m-inhalt{display:flex;align-items:center;gap:8px;position:sticky;top:var(--kopf-h,96px);z-index:25;width:calc(100% + 32px);height:46px;margin:0 -16px 14px;padding:0 12px 0 16px;background:color-mix(in srgb,var(--papier) 96%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--linie);color:var(--akzent);font-size:15px;font-weight:800;text-align:left;transition:top .25s}
+  .m-inhalt-text{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .m-inhalt small{font-size:12px;font-weight:700;color:var(--hell);flex:none}
+  .m-inhalt svg{width:18px;height:18px;flex:none;stroke-width:2.4}
+  .mit-leiste,.mit-leiste.zu{display:block;padding:0 16px 80px;max-width:none}
+  .mit-leiste>.seitenleiste{display:none}
+
+  /* Seiten */
+  .seite{padding:18px 16px 60px}
+  .bereich-titel{margin:22px 0 10px}
+  .bereich-titel h2{font-size:19px}
+
+  /* Startseite */
+  .held{height:300px}
+  .held img.hg{object-position:left bottom}
+  .held .text{left:18px;right:18px;top:calc(var(--kopf) + env(safe-area-inset-top) + 18px);max-width:none}
+  .held h1{font-size:clamp(30px,9.4vw,40px);margin:0}
+  .held .such-start{width:100%;height:48px;margin-top:16px;font-size:15.5px}
+  .held .such-start kbd{display:none}
+  .faecher{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 16px;margin-top:18px}
+  .fach-karte,.fach-karte:nth-last-child(2):nth-child(3n+1),.fach-karte:nth-last-child(1):nth-child(3n+2){grid-column:auto}
+  .fach-karte{border-radius:16px;box-shadow:0 6px 22px rgba(30,38,51,.1)}
+  .fach-karte .unten{padding:9px 12px 11px}
+  .fach-karte h2{font-size:16.5px;line-height:1.2;overflow-wrap:anywhere}
+  .fach-karte .zahl{font-size:12px}
+  .fach-karte:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+  .fach-karte:last-child:nth-child(odd) .unten{padding:10px 16px}
+  .ab-start{width:calc(100% - 32px);margin-top:16px}
+  .ab-start-text{padding:14px 16px}
+  .ab-start-text h2{font-size:18px}
+  .start-unten{margin-top:26px;padding:0 16px 60px}
+  .zuletzt{gap:8px}
+  .zuletzt a{font-size:13.5px;padding:6px 12px 6px 6px}
+  .zuletzt a img{width:34px;height:34px}
+
+  /* Themenkarten als Liste: Bild links, Text rechts */
+  .raster{grid-template-columns:minmax(0,1fr);gap:10px}
+  .karte{flex-direction:row;min-height:96px}
+  .karte .kbild{width:92px;height:auto;flex:none}
+  .karte .kbild img{max-height:72px;max-width:80%}
+  .karte .kinhalt{padding:10px 12px 10px 14px;gap:3px}
+  .karte h3{font-size:15.5px;padding-right:18px}
+  .karte p{font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .karte .fuss{padding-top:5px}
+  .karte .stern{top:6px;right:6px}
+
+  /* Themenseite */
+  .thema-kopf,.thema-kopf.klein{position:static;padding:16px 16px 12px;gap:14px;align-items:flex-start;border-bottom:0}
+  .thema-kopf .tbild,.thema-kopf.klein .tbild{width:64px;height:64px;border-radius:14px}
+  .thema-kopf h1,.thema-kopf.klein h1{font-size:22px;line-height:1.2}
+  .thema-kopf.klein .kurz,.thema-kopf.klein .meta{display:flex}
+  .thema-kopf.klein .kurz{display:block}
+  .thema-kopf .kurz{font-size:14.5px;line-height:1.45}
+  .thema-kopf .aktionen{gap:0;margin-right:-6px}
+  .thema-kopf .aktionen button{width:40px;height:40px}
+  .notiz{margin:0 16px 12px}
+  .abschnitt{margin-bottom:34px}
+  .abschnitt>h2{font-size:20px}
+  .text{font-size:16px;line-height:1.65}
+  .kinder .text{font-size:18px;padding:16px 16px}
+  .bilder{gap:12px}
+  .bilder figure.bild{flex:1 1 100%;max-width:none;padding:10px}
+  .bilder figure.bild img{height:auto;max-height:260px}
+  .bilder:has(>figure.bild:nth-of-type(9)){grid-template-columns:repeat(2,minmax(0,1fr))}
+  .aufgaben-kopf{flex-wrap:wrap}
+  .aufgaben-kopf .rechts{margin-left:0}
+  .text table.tab{display:block;overflow-x:auto;font-size:13.5px}
+  .steck-raster{grid-template-columns:minmax(0,1fr)}
+  .steckbrief[open]{grid-column:auto}
+  .versuch{padding:12px 14px 4px}
+  .uhr-wrap{flex-wrap:wrap;gap:14px}
+  .uhr-wrap svg{width:180px;height:180px}
+  .ht{grid-template-columns:repeat(10,minmax(0,1fr));gap:2px}
+  .ht button{height:32px;font-size:12.5px;border-radius:5px}
+  .zf{grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;width:100%}
+  .zf i{width:auto;height:auto;aspect-ratio:1}
+  .zf i:nth-child(5n){margin-right:0}
+  .mauer input,.mauer span{width:52px}
+  .digital{font-size:30px;min-width:0}
+  .wa-satz,.abc-woerter{font-size:18px}
+  .vk-bild{height:180px}
+
+  /* Lehrplan */
+  .lp-kopf{flex-wrap:wrap;align-items:flex-start;gap:6px 8px}
+  .lp-titel{flex:1 1 200px;min-width:0}
+  .lp-kopf h1{font-size:20px}
+  .lp-kopf .rechts{margin-left:0}
+  .lp-blatt{padding:2px 16px 6px;border-radius:12px}
+  .lp-blatt.kompakt{display:block}
+  .lp-blatt.kompakt .lp-k{border-bottom:1px solid var(--linie)}
+  .lp-raster,.lp-raster.n2,.lp-raster.n3,.lp-raster.n4{display:block}
+  .lp-raster>.lp-b+.lp-b{margin-top:14px}
+  .lp-zwei .s1,.lp-zwei .s2,.lp-zk.s1,.lp-zk.s2{grid-column:auto}
+  .lp-k ul.lp-sp,.lp-zwei>.s0 ul.lp-sp{columns:1}
+  .lp-k li.e1{margin-left:12px}.lp-k li.e2{margin-left:24px}.lp-k li.e3{margin-left:36px}
+  .lp-k h3{font-size:16.5px;flex-wrap:wrap}
+  .lp-fluss figure.pr-abb{float:none;width:100%;margin:8px 0 14px}
+  .lp-k{scroll-margin-top:0}
+
+  /* Zeitschriften, Unterricht gestalten */
+  .zs-z-kopf{flex-wrap:wrap;gap:4px 10px}
+  .zs-z-meta{margin-left:0}
+  .zs-h-kopf h1{font-size:21px}
+  .zs-h-kopf .nr{width:44px;height:44px;font-size:17px}
+
+  /* Pop-ups: von unten bzw. als Vollbild */
+  .overlay{padding:0;align-items:flex-end}
+  .such-box{width:100%;height:100dvh;border-radius:0;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
+  .such-feld{height:56px;padding:0 16px;flex:none}
+  .such-feld input{font-size:18px}
+  .such-treffer{max-height:none;flex:1}
+  .such-treffer a{padding:10px 10px}
+  .info-box,.off-box,.fb-box{width:100%;max-width:none;max-height:88dvh;border-radius:20px 20px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom))}
+  .zs-detail,.zs-detail.voll{width:100%;max-height:94dvh;border-radius:20px 20px 0 0;padding:18px 16px calc(20px + env(safe-area-inset-bottom))}
+  #zsDetail:has(.zs-detail.voll){padding-top:0}
+  .zs-detail.voll h2{font-size:22px}
+  .zs-d-fuss{flex-wrap:wrap}
+  #lupe{align-items:center}
+  #lupe figure{max-width:100vw;max-height:100dvh;padding:10px;border-radius:0}
+  #lupe img{min-width:0;max-width:96vw;max-height:80dvh}
+  .mat-pop{padding:0}
+  .mat-box{border-radius:0;height:100%}
+  .mat-kopf{flex-wrap:wrap;padding:10px 12px}
+  .mat-kopf b{flex-basis:calc(100% - 40px)}
+  .mat-seite{padding:8px}
+  .nb-pop{align-items:flex-end;padding:0}
+  .nb-pop-k{max-width:none;border-radius:20px 20px 0 0;max-height:88dvh}
+
+  /* Arten-Browser */
+  .arb-rahmen,.arb-rahmen.mit-detail{display:flex;flex-direction:column;height:auto;max-height:none}
+  .arb-nav{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-right:0;border-bottom:1px solid var(--linie);overflow:visible}
+  .arb-nav button{width:auto;padding:6px 12px;border-radius:99px;background:var(--flaeche);gap:6px}
+  .arb-nav button.an{box-shadow:none;background:var(--akzent-hell)}
+  .arb-unter{display:contents}
+  .arb-unter .arb-u{padding:5px 11px;font-size:13px}
+  .arb-mitte{min-height:0}
+  .arb-raster{overflow:visible;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px 12px 80px}
+  .arb-suche{max-width:none}
+  .arb-detail{position:fixed;inset:0;z-index:150;border-left:0;padding-bottom:env(safe-area-inset-bottom)}
+  .arb-dname h3{font-size:24px}
+  .arb-wahl{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom));max-width:calc(100vw - 20px);white-space:normal;flex-wrap:wrap;justify-content:center}
+
+  .off-zeile{grid-template-columns:1fr auto}
+  .off-auto{display:none}
+}
+
+/* sehr schmale Handys (iPhone SE) */
+@media (max-width:380px){
+  .m-fach{font-size:15.5px;padding-left:6px}
+  .klassen button{width:29px}
+  .fach-karte h2{font-size:15.5px}
+}
+@media (hover:none){.fw-knopf{width:30px;height:40px}}

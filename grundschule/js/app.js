@@ -130,7 +130,7 @@ function kopf(fach) {
   $("#landMenue").innerHTML = Object.entries(LAENDER).map(([k, v]) =>
     `<button data-land="${k}" class="${k === Z.land ? "aktiv" : ""}">${v[0]}${k === "alle" ? "" : `<small>${v[1]}</small>`}</button>`).join("");
 }
-function unterleiste(html, kl = "") { const u = $("#unterleiste"); u.innerHTML = html || ""; u.classList.toggle("eng", kl === "eng"); }
+function unterleiste(html, kl = "") { const u = $("#unterleiste"); u.innerHTML = html || ""; u.classList.toggle("eng", kl === "eng"); window.Mobil?.unterleiste(u); }
 function klassenWahl() {
   return `<div class="rechts klassen"><span>Klasse</span>${[1, 2, 3, 4].map(k =>
     `<button data-klasse="${k}" class="${Z.klassen.has(k) ? "an" : ""}">${k}</button>`).join("")}</div>`;
@@ -814,7 +814,7 @@ function laderZoom() {
 }
 laderZoom(); addEventListener("resize", laderZoom);
 /* Arbeitsblatt: wie im Editor Handy-Ansicht auf Mobilgeräten und dunkler Modus schon beim Laden */
-const VP_PORTAL = "width=1280", VP_BLATT_MOBIL = "width=device-width, initial-scale=1, viewport-fit=cover";
+const VP_PORTAL = window.Mobil ? Mobil.vpPortal() : "width=1280", VP_BLATT_MOBIL = "width=device-width, initial-scale=1, viewport-fit=cover";
 const blattMobil = () => screen.width < 1280 || matchMedia("(hover: none)").matches;
 const blattDunkel = () => { try { return localStorage.getItem("gsp.dunkel") === "1"; } catch { return false; } };
 function setzeViewport(v) { const m = document.querySelector('meta[name="viewport"]'); if (m && m.content !== v) m.content = v; laderZoom(); }
@@ -833,7 +833,7 @@ function zeigeLader(text = "Wird geladen …", ort = haupt(), opt = {}) {
     },
     fehler(t, nochmal) {
       clearInterval(uhr); el.classList.add("fehler");
-      if (opt.voll) { el.classList.remove("voll", "dunkel"); setzeViewport(VP_PORTAL); } // Kopfzeile wieder erreichbar
+      if (opt.voll) { el.classList.remove("voll", "dunkel"); setzeViewport(window.Mobil ? Mobil.vpPortal() : VP_PORTAL); } // Kopfzeile wieder erreichbar
       el.innerHTML = `${LADER_SVG}<div class="lader-text">${esc(t)}</div><button class="knopf" id="laderNochmal">Erneut versuchen</button>`;
       $("#laderNochmal").onclick = nochmal || (() => location.reload());
     },
@@ -1238,10 +1238,11 @@ async function route() {
   window.scrollTo(0, 0);
   beobachter?.disconnect(); sichtAbbrechen();
   window.ABEditor?.weg();
-  if (p[0] !== "arbeitsblatt") setzeViewport(VP_PORTAL); // falls das Arbeitsblatt beim Laden verlassen wurde
+  if (p[0] !== "arbeitsblatt") setzeViewport(window.Mobil ? Mobil.vpPortal() : VP_PORTAL); // falls das Arbeitsblatt beim Laden verlassen wurde
   const langsam = p[0] !== "arbeitsblatt" ? setTimeout(() => zeigeLader(), 250) : 0;
   try { await routeZeigen(p); } finally { clearTimeout(langsam); }
   zaehler();
+  window.Mobil?.nachRoute();
 }
 async function routeZeigen(p) {
   if (!p[0]) zeigeStart();
@@ -1350,7 +1351,14 @@ function binden() {
 
 let leisteTaste = { hash: "", i: 0, t: 0 };
 /* Für andere Skripte (Arten-Browser): Arbeitsblatt laden, Zähler, Bild groß */
-window.Portal = { blattKern, zaehler, lupe };
+window.Portal = { blattKern, zaehler, lupe,
+  /* für die Fachwahl am Handy (js/mobil.js) */
+  faecher: () => { const akt = document.body.dataset.fach || "";
+    return [...faecherSichtbar().map(f => ({ id: f, name: fachName(f), kurz: fachName(f).replace("Heimat- und Sachkunde", "Heimat- u. Sachkunde"), farbe: f, bild: `bilder/start-${f}.svg`, href: `#/${f}`, aktiv: f === akt, n: Z.index.filter(t => t.fach === f && passtLand(t)).length })),
+      { id: "gestalten", name: "Unterricht gestalten", kurz: "Gestalten", farbe: "zs-fm", href: "#/gestalten", aktiv: akt === "gestalten", n: null }]; },
+  laender: () => ({ aktiv: Z.land, liste: Object.entries(LAENDER).map(([k, v]) => [k, v[1], v[0]]) }),
+  landSetzen: k => { Z.land = k; ls.set("land", Z.land); route(); },
+};
 /* ---------- Start ---------- */
 (async () => {
   binden();

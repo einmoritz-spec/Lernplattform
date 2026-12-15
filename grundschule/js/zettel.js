@@ -523,7 +523,7 @@
     const ns = Z.filter(n => (filter.c == null || (n.c || 0) === filter.c) && (!q || [n.t, n.wo?.g, n.wo?.d].join(" ").toLowerCase().includes(q)));
     const gr = new Map();
     [...ns].sort((a, b) => (b.at || 0) - (a.at || 0)).forEach(n => { const g = n.wo?.g || "Sonstiges"; if (!gr.has(g)) gr.set(g, []); gr.get(g).push(n); });
-    $(".zt-gruppen", el).innerHTML = !Z.length ? `<div class="leer">Noch keine Zettel. Mit <kbd>n</kbd> klebst du überall einen an.</div>`
+    $(".zt-gruppen", el).innerHTML = !Z.length ? `<div class="leer">Noch keine Zettel. ${matchMedia("(hover: none)").matches ? "Über das Menü (Zettel ankleben)" : "Mit <kbd>n</kbd>"} klebst du überall einen an.</div>`
       : !ns.length ? `<div class="leer">Nichts gefunden.</div>`
         : [...gr].map(([g, l]) => `<section class="zt-gruppe ${zu.has(g) ? "zu" : ""}"><button class="zt-gk" data-g="${esc(g)}"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>${esc(g)}<span>${l.length}</span></button>
           <div class="zt-raster">${l.map(n => `<div class="zt-karte" data-id="${n.id}" role="link" tabindex="0"><div class="zt-kb" style="--c:${FARBEN[n.c || 0]};--r:${n.rot || 0}deg">${esc(n.t || "") || "<i>leer</i>"}<button class="zt-kweg" data-weg="${n.id}" aria-label="Löschen"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></div>
