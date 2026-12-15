@@ -7,7 +7,11 @@ bash desktop/bauen.sh            # Version automatisch aus Datum/Uhrzeit
 bash desktop/bauen.sh 1.2.0      # oder fest
 ```
 
-Ergebnis: `desktop/dist/Lernplattform-Setup-<Version>.exe` (ca. 10 Minuten, der Inhalt wird jedes Mal frisch aus dem Repo kopiert).
+Ergebnis (ca. 20 Minuten, Inhalt jedes Mal frisch aus dem Repo):
+- `desktop/dist/Lernplattform-Setup-<Version>.exe` – Programm und alle Inhalte außer den Grundschul-Bildern
+- `desktop/dist/Lernplattform-Bilder-<Version>.zip` – `grundschule/bilder`, entpackt der Installer selbst (Windows-`tar.exe`)
+
+Zwei Dateien, weil jede unter 400 MB bleiben muss (Chat-Versand max. 500 MB, Ablage direkt auf seinem PC max. 400 MB). Beide in denselben Ordner legen, nur die Setup-exe starten. Liefern: beide per SendUserFile schicken und mit device_commit_files in seinen Downloads-Ordner legen.
 
 ## Was die exe kann (Vorgaben, nicht ändern)
 

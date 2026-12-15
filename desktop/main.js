@@ -6,7 +6,8 @@ const path = require('path');
 const fs = require('fs');
 const { pathToFileURL } = require('url');
 
-const WEB = path.join(__dirname, 'web');
+// Installiert: Inhalte liegen neben dem Programm in resources/web (die Bilder entpackt der Installer dorthin)
+const WEB = app.isPackaged ? path.join(process.resourcesPath, 'web') : path.join(__dirname, 'web');
 const START = 'app://lernplattform/';
 const PAGES = 'https://einmoritz-spec.github.io/Lernplattform/';
 
