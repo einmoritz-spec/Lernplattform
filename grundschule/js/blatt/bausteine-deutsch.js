@@ -200,26 +200,37 @@ baustein("silben", {
    Eigene Wörter (Lernwörter, Wörter zum Thema …): Buchstaben oder Silben als Kärtchen durcheinander, darunter die Schreiblinie.
    Silben trennt das Tool selbst; eigene Trennung mit „|“ (Scho|ko|la|de). Lösung in Lineaturgröße auf der Linie. */
 const SALAT_ANW = { buchstaben: "Ordne die Buchstaben. Schreibe das Wort.", silben: "Ordne die Silben. Schreibe das Wort." };
-const salatTeile = (w, d) => d.teile === "silben" ? silben(w) : [...w.replace(/\|/g, "")];
+const salatTeile = (w, d) => d.purzel === "silben" ? silben(w) : [...w.replace(/\|/g, "")];
 const salatWort = w => w.replace(/\|/g, "");
+/* Anfang: „vorn“ = erster Buchstabe/erste Silbe steht vorn, „markiert“ = ist gelb hinterlegt (beides einzeln schaltbar).
+   Frühere Blätter: „Anfangsbuchstabe steht vorn“ war immer auch markiert. */
+const salatMark = d => d.markiert ?? !!d.anfang;
+const salatSig = d => JSON.stringify([d.woerter, d.purzel, !!d.anfang]);
+/* kurz verwendeter Schlüssel „teile“ kollidierte mit den Teilaufgaben des Editors → „purzel“ */
+const salatAlt = d => { if (typeof d.teile === "string") { d.purzel ||= d.teile; delete d.teile; } };
 function salatGen(d) {
-  if (!d.anw || Object.values(SALAT_ANW).includes(d.anw)) d.anw = SALAT_ANW[d.teile] || SALAT_ANW.buchstaben;
+  salatAlt(d);
+  if (!d.anw || Object.values(SALAT_ANW).includes(d.anw)) d.anw = SALAT_ANW[d.purzel] || SALAT_ANW.buchstaben;
   d.salat = liste(d.woerter).map(w => {
-    const t = salatTeile(w, d), fest = d.anfang && d.teile !== "silben" ? 1 : 0, rest = t.slice(fest).map((x, i) => i);
+    const t = salatTeile(w, d), fest = d.anfang && t.length > 1 ? 1 : 0, rest = t.slice(fest).map((x, i) => i);
     let m = rest;
     for (let i = 0; i < 30 && (m.every((x, k) => x === k) || (fest === 0 && m[0] === 0 && rest.length > 2)) && rest.length > 1; i++) m = mischen(rest);
     return [...(fest ? [0] : []), ...m.map(i => i + fest)];
   });
-  d._salatSig = JSON.stringify([d.woerter, d.teile, !!d.anfang]);
+  d._salatSig = salatSig(d);
 }
+const istSilben = d => d.purzel === "silben";
 baustein("buchstabensalat", {
   name: "Buchstabensalat", kat: "deutsch", such: "buchstabensalat purzelwörter buchstaben silben ordnen wörter lernwörter eigene wörter rechtschreiben",
   ic: "M3 5h5v5H3zM10 5h5v5h-5zM17 5h4v5h-4zM3 18h18M6 14l2 2 2-2",
-  neu: () => ({ anw: SALAT_ANW.buchstaben, woerter: "Schule, Tafel, Pause, Freund, Hefte, Stifte", teile: "buchstaben", klein: true, anfang: false, kaertchen: true, lin: "4", sp: "0" }),
+  neu: () => ({ anw: SALAT_ANW.buchstaben, woerter: "Schule, Tafel, Pause, Freund, Hefte, Stifte", purzel: "buchstaben", klein: true, markiert: false, anfang: false, kaertchen: true, lin: "4", sp: "0" }),
   anw: SALAT_ANW.buchstaben,
   f: [{ t: "lang", k: "woerter", l: "Wörter (mit Komma oder je Zeile; Silben selbst trennen mit |)", zeilen: 4, gen: true, platzhalter: "z. B. eure Lernwörter" },
-    { t: "wahl", k: "teile", l: "Durcheinander", o: [["buchstaben", "Buchstaben"], ["silben", "Silben"]], gen: true },
-    { t: "an", k: "anfang", l: "Anfangsbuchstabe steht vorn", gen: true, wenn: d => d.teile !== "silben" },
+    { t: "wahl", k: "purzel", l: "Durcheinander", o: [["buchstaben", "Buchstaben"], ["silben", "Silben"]], gen: true },
+    { t: "an", k: "markiert", l: "Anfangsbuchstabe markieren", wenn: d => !istSilben(d) },
+    { t: "an", k: "anfang", l: "Anfangsbuchstabe steht vorn", gen: true, wenn: d => !istSilben(d) },
+    { t: "an", k: "markiert", l: "Erste Silbe markieren", wenn: istSilben },
+    { t: "an", k: "anfang", l: "Erste Silbe steht vorn", gen: true, wenn: istSilben },
     { t: "an", k: "klein", l: "Alles klein (Groß-/Kleinschreibung selbst finden)" },
     { t: "an", k: "kaertchen", l: "Buchstaben in Kärtchen", standard: true },
     { t: "lin", k: "lin", l: "Lineatur" },
@@ -229,40 +240,53 @@ baustein("buchstabensalat", {
   render(d, c) {
     const ws = liste(d.woerter);
     if (!ws.length) return { h: 8, svg: txt(0, 5, "Schreibe Wörter in das Feld „Wörter“.", { fam: c.fam, size: c.size * .85, farbe: FARBE.grau }), br: [] };
-    if (!d.salat || d.salat.length !== ws.length || d._salatSig !== JSON.stringify([d.woerter, d.teile, !!d.anfang])) salatGen(d);
+    salatAlt(d); if (d.markiert === undefined) d.markiert = !!d.anfang;
+    if (!d.salat || d.salat.length !== ws.length || d._salatSig !== salatSig(d)) salatGen(d);
     /* kurzes Antwortfeld: standardmäßig eine einfache Schreiblinie, Blatt-Lineatur nur auf Wunsch („Blatt“ = "") */
-    const art = d.lin === undefined ? "4" : d.lin && AB.LINEATUR[d.lin] ? d.lin : c.lin, kart = d.kaertchen !== false;
-    const fz = c.size * PT, kh = fz * 1.75, abst = sz => (kart ? 1.5 : 2.2) * sz / c.size;
+    const art = d.lin === undefined ? "4" : d.lin && AB.LINEATUR[d.lin] ? d.lin : c.lin, kart = d.kaertchen !== false, mark = salatMark(d);
+    const fz = c.size * PT, kh = fz * 1.75, abst = sz => (kart ? 1.5 : 2.2) * sz / c.size, MIN = .7;
     const klein = t => d.klein ? t.toLowerCase() : t;
-    /* Kärtchen eines Worts: [Text, Breite] in gemischter Reihenfolge */
+    /* Kärtchen eines Worts: [Text, Breite, markiert, Größe] in gemischter Reihenfolge */
     const reihe = (w, i, sz) => { const t = salatTeile(w, d), o = { fam: c.fam, size: sz };
-      return (d.salat[i] || t.map((_, k) => k)).filter(k => k < t.length).map(k => { const x = klein(t[k]); return [x, kart ? Math.max(txtBreite(x, o) + 3.6 * sz / c.size, kh * .8 * sz / c.size) : txtBreite(x, o), k === 0 && d.anfang && d.teile !== "silben", sz]; }); };
+      return (d.salat[i] || t.map((_, k) => k)).filter(k => k < t.length).map(k => { const x = klein(t[k]); return [x, kart ? Math.max(txtBreite(x, o) + 3.6 * sz / c.size, kh * .8 * sz / c.size) : txtBreite(x, o), k === 0 && mark, sz]; }); };
     const rb = r => r.reduce((a, x) => a + x[1], 0) + abst(r[0]?.[3] || c.size) * (r.length - 1);
     const gs = AB.lineaturGroesse(art, c.fam, c.size), lmin = ws.map(w => txtBreite(salatWort(w), { fam: c.fam, size: gs }) + 8);
-    /* Spalten: so viele, wie Kärtchenreihe und Schreiblinie nebeneinander Platz haben – gleichmäßig verteilt */
-    /* beim Schmalwerden rücken die Kärtchen erst enger (bis 80 % Größe), bevor ein Wort in die nächste Zeile muss */
-    const gap = 6, minW = Math.max(...ws.map((w, i) => Math.max(rb(reihe(w, i, c.size * .7)), lmin[i])), 28);
-    const spMax = Math.max(1, Math.min(4, ws.length, Math.floor((c.w + gap) / (minW + gap))));
-    const sp = +d.sp ? Math.min(+d.sp, ws.length) : AB.gleichVerteilt(ws.length, spMax), cw = (c.w - gap * (sp - 1)) / sp;
-    const Lt = AB.lineatur(art, cw, 1), zh = kh + 2.5 + Lt.h, zeilen = Math.ceil(ws.length / sp), za = 7;
+    const voll = ws.map((w, i) => Math.max(rb(reihe(w, i, c.size * .8)), lmin[i]));   // typische Breite: darf schon etwas enger stehen
+    /* größte Kärtchengröße (in Schritten von 6 %), mit der das Wort in die Breite passt; unter „bis“ → null */
+    const passend = (i, b, bis) => { if (lmin[i] > b) return null; for (let sz = c.size; sz >= c.size * bis - .01; sz *= .94) if (rb(reihe(ws[i], i, sz)) <= b) return sz; return null; };
+    /* Raster: Spaltenzahl nach der typischen Wortlänge (Median, Kärtchen bei 80 %). Längere Wörter bekommen erst kleinere Kärtchen (bis 70 %);
+       erst wenn auch das nicht reicht, belegt ein Wort zwei (oder mehr) Spalten – z. B. ein langes und ein kurzes Wort in einer Reihe.
+       Freie Plätze in einer Reihe füllt das nächste Wort, das hineinpasst. */
+    const gap = 6, typ = [...voll].sort((a, b) => a - b)[Math.floor((voll.length - 1) / 2)];
+    const k = +d.sp ? Math.min(+d.sp, ws.length) : Math.max(1, Math.min(4, ws.length, Math.floor((c.w + gap) / (Math.max(typ, 28) + gap))));
+    const cw = (c.w - gap * (k - 1)) / k, breite = s => s * cw + (s - 1) * gap;
+    const span = ws.map((_, i) => { let s = 1; while (s < k && !passend(i, breite(s), MIN)) s++; return s; });
+    const reihen = [], offen = ws.map((_, i) => i);
+    while (offen.length) { const r = [], frei = () => k - r.reduce((a, i) => a + span[i], 0);
+      r.push(offen.shift()); for (let j = 0; j < offen.length && frei() > 0;) { if (span[offen[j]] <= frei()) r.push(...offen.splice(j, 1)); else j++; } reihen.push(r); }
+    const Lt = AB.lineatur(art, cw, 1), zh = kh + 2.5 + Lt.h, za = 7;
     let svg = ""; const br = [], zonen = [];
-    ws.forEach((w, i) => {
-      const x = (i % sp) * (cw + gap), y = Math.floor(i / sp) * (zh + za);
-      let sz = c.size, r = reihe(w, i, sz);
-      while (rb(r) > cw && sz > c.size * .55) { sz *= .92; r = reihe(w, i, sz); }   // sehr lange Wörter: Kärtchen kleiner statt überstehen
-      let xx = x + Math.max(0, (cw - rb(r)) / 2); const khs = kh * sz / c.size, ky = y + (kh - khs) / 2;
-      svg += `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(zh)}" fill="#fff" fill-opacity="0"/>`;
-      for (const [t, bw, erst] of r) {
-        if (kart) svg += S.rect(xx, ky, bw, khs, { d: erst ? .55 : .3, rx: 1.2, fill: erst ? "#fdf1c7" : "none" });
-        svg += txt(xx + bw / 2, ky + khs / 2 + sz * PT * .36, t, { fam: c.fam, size: sz, anchor: "mitte", b: !kart });
-        xx += bw + abst(sz);
+    reihen.forEach((r, z) => {
+      let x = 0; const y = z * (zh + za);
+      for (const i of r) {
+        const w = ws[i], bw0 = breite(span[i]);
+        const sz = passend(i, bw0, .4) || c.size * .4, rr = reihe(w, i, sz);   // erst kleiner, dann (über die Spalten) breiter
+        let xx = x + Math.max(0, (bw0 - rb(rr)) / 2); const khs = kh * sz / c.size, ky = y + (kh - khs) / 2;
+        svg += `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(bw0)}" height="${r2(zh)}" fill="#fff" fill-opacity="0"/>`;
+        for (const [t, bw, erst] of rr) {
+          if (kart) svg += S.rect(xx, ky, bw, khs, { d: erst ? .55 : .3, rx: 1.2, fill: erst ? "#fdf1c7" : "none" });
+          else if (erst) svg += S.rect(xx - .6, ky + .4, bw + 1.2, khs - .8, { fill: "#fdf1c7", farbe: "none", rx: 1 });
+          svg += txt(xx + bw / 2, ky + khs / 2 + sz * PT * .36, t, { fam: c.fam, size: sz, anchor: "mitte", b: !kart });
+          xx += bw + abst(sz);
+        }
+        const ly = y + kh + 2.5, L1 = AB.lineatur(art, bw0, 1);
+        svg += `<g transform="translate(${r2(x)} ${r2(ly)})">${L1.svg}${c.loes ? AB.loesAufLinien(salatWort(w), L1, art, { ...c, w: bw0 }) : ""}</g>`;
+        zonen.push({ t: "lin", k: "lin", x, y: ly, w: bw0, h: L1.h });
+        x += bw0 + gap;
       }
-      const ly = y + kh + 2.5, L1 = AB.lineatur(art, cw, 1);
-      svg += `<g transform="translate(${r2(x)} ${r2(ly)})">${L1.svg}${c.loes ? AB.loesAufLinien(salatWort(w), L1, art, { ...c, w: cw }) : ""}</g>`;
-      zonen.push({ t: "lin", k: "lin", x, y: ly, w: cw, h: L1.h });
+      br.push(y + zh);
     });
-    for (let z = 0; z < zeilen; z++) br.push(z * (zh + za) + zh);
-    return { h: zeilen * (zh + za) - za, svg, br, zonen };
+    return { h: reihen.length * (zh + za) - za, svg, br, zonen };
   },
 });
 
