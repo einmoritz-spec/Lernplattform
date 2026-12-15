@@ -1302,8 +1302,8 @@ function zuletztMerken(info) {
 const recFach = r => bibOrt.get("r:" + recKey(r)) || (r.preset && bibOrt.get("p:" + r.preset)) || bibOrt.get("t:" + r.typ) || B[r.typ]?.kat || "";
 const extraInhalt = k => {
   const l = k === "fav" ? bibFav : bibZul;
-  if (k === "zul" && l.length) {
-    // nach Fach gruppiert (Reihenfolge wie in der Fächerleiste), im Fach das zuletzt Benutzte zuerst
+  if (l.length) {
+    // nach Fach gruppiert (Reihenfolge wie in der Fächerleiste); im Fach: Zuletzt das Neueste zuerst, Favoriten in der Reihenfolge des Hinzufügens
     const gr = new Map(); for (const r of l) { const f = recFach(r); if (!gr.has(f)) gr.set(f, []); gr.get(f).push(r); }
     const reihe = [...gr.keys()].sort((a, b) => (bibFachReihe.indexOf(a) + 1 || 99) - (bibFachReihe.indexOf(b) + 1 || 99));
     return reihe.map(f => `<div class="ab-kat ab-unterkat ab-ber"><button class="ab-kat-kopf">${IC.pfeil}<em>${esc(bibFachName.get(f) || "Weitere")}</em><span>${gr.get(f).length}</span></button><div class="ab-kat-inhalt">${gr.get(f).map(recEl).join("")}</div></div>`).join("");
