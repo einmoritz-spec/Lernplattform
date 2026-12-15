@@ -85,6 +85,9 @@ def _werke():
         return {}
 
 
+LINK_SVG = '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>'
+
+
 def quelle(m):
     """[[lkb 23]] / [[wf 12–13]] = Buch S., [[mat 1.2]] = Material im Materialband, [[mat wkk:1]] = Material eines anderen Werks."""
     art, ref = m.group(1), m.group(2).strip()
@@ -99,6 +102,8 @@ def quelle(m):
         return f'<a class="quelle" href="#" data-buch="lkbm|{re.match(r"[\d.]+", ref).group(0)}" data-tip="Materialband">Mat. {ref}</a>'
     erste = re.match(r"\d+", ref).group(0)
     tip = "Handbuch" if art == "lkb" else werke.get(art, {}).get("kurz", art)
+    if werke.get(art, {}).get("web"):
+        return f'<a class="quelle web" href="#" data-buch="{art}|{erste}" data-tip="{html.escape(tip)}">{LINK_SVG}</a>'
     return f'<a class="quelle" href="#" data-buch="{art}|{erste}" data-tip="{html.escape(tip)}">S. {ref}</a>'
 
 

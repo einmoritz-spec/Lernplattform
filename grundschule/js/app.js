@@ -143,8 +143,25 @@ function fachUnterleiste(fach, bereich) {
 }
 
 /* ---------- Karten ---------- */
+const BUCH_SVG = `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>`;
+const LINK_SVG = `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>`;
+const CHIP_GRUPPEN = { pikas: "PIKAS" };
+function buchChip(r, b, kurz) {
+  return `<a class="im-buch" href="#" data-buch="${r.id}|${r.ref}" data-tip="${esc(b.titel)}">${b.web ? LINK_SVG : BUCH_SVG}${esc(kurz)}${b.web ? "" : (r.mat ? " " : " S. ") + esc(r.text)}</a>`;
+}
 function buchChips(t) {
-  return (t.buch || []).map(r => { const b = buchFinde(r.id); return b ? `<a class="im-buch" href="#" data-buch="${r.id}|${r.ref}" data-tip="${esc(b.titel)}"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>${b.kurz}${r.mat ? " " : " S. "}${esc(r.text)}</a>` : ""; }).join("");
+  const rs = (t.buch || []).map(r => [r, buchFinde(r.id)]).filter(([, b]) => b);
+  const gruppen = {};
+  rs.forEach(([r, b]) => { if (CHIP_GRUPPEN[b.reihe]) (gruppen[b.reihe] ||= []).push([r, b]); });
+  const fertig = new Set();
+  return rs.map(([r, b]) => {
+    const g = CHIP_GRUPPEN[b.reihe] && gruppen[b.reihe].length > 1 ? b.reihe : null;
+    if (!g) return buchChip(r, b, b.kurz);
+    if (fertig.has(g)) return "";
+    fertig.add(g);
+    const name = CHIP_GRUPPEN[g], liste = gruppen[g].map(([r2, b2]) => buchChip(r2, b2, b2.kurz.replace(new RegExp("^" + name + "[-:]?\\s*(–\\s*)?"), ""))).join("");
+    return `<span class="chip-gruppe"><a class="im-buch" href="#" data-chipgruppe>${BUCH_SVG}${name} (${gruppen[g].length})<svg class="pfeil" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a><span class="gruppe-liste">${liste}</span></span>`;
+  }).join("");
 }
 function klChips(kl) { return `<span class="kl">${[1, 2, 3, 4].map(k => `<i class="${kl.includes(k) ? "an" : ""}">${k}</i>`).join("")}</span>`; }
 function karte(t) {
@@ -743,6 +760,7 @@ async function buchOeffne(id, ref) {
   if ((id === "lkbm" || ref.includes(":")) && Z.mat?.[ref]) { matBlatt(ref); return; }
   const datei = await pdfHole("buch", id);
   if (datei) { window.open(URL.createObjectURL(datei) + "#page=" + buchSeite(b, ref), "_blank"); return; }
+  if (b.web) { window.open(b.pdf, "_blank", "noopener"); return; }
   if (b.pdf) { window.open(b.pdf + "#page=" + buchSeite(b, ref), "_blank"); return; }
   if (b.drive) { window.open(`https://drive.google.com/file/d/${b.drive}/view`, "_blank", "noopener"); return; }
   infoAuf(); $("#infoInhalt").querySelector("#literatur")?.scrollIntoView();
@@ -1324,6 +1342,9 @@ function binden() {
     if (zs && (!e.target.closest("a") || e.target.closest("a").dataset.zs)) { $("#suche").hidden = true; e.preventDefault(); const [hid, sei] = zs.dataset.zs.split("|"); zsZeige(hid, sei); return; }
     const mb = e.target.closest("[data-matblatt]");
     if (mb) { e.preventDefault(); e.stopPropagation(); matBlatt(mb.dataset.matblatt); return; }
+    const cg = e.target.closest("[data-chipgruppe]");
+    if (cg) { e.preventDefault(); e.stopPropagation(); cg.parentElement.classList.toggle("offen"); return; }
+    if (!e.target.closest(".chip-gruppe")) $$(".chip-gruppe.offen").forEach(x => x.classList.remove("offen"));
     const bu = e.target.closest("[data-buch]");
     if (bu) { e.preventDefault(); e.stopPropagation(); const [bid, ref] = bu.dataset.buch.split("|"); buchOeffne(bid, ref); return; }
     const pdf = e.target.closest("[data-pdf]");
