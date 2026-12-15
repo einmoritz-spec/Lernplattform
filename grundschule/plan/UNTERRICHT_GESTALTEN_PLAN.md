@@ -41,7 +41,7 @@ Erst angehen, wenn er Material bringt oder eine Kategorie auswählt.
 - **Kopiervorlagen** (Ämterplan, Exit-Ticket, Spielkarten, Regelplakat) als Bausteine im Arbeitsblatt-Editor, eingeordnet unter einer Sammlung „Klassenleben“. Nur anlegen, wenn sie wirklich gebraucht werden.
 - Verknüpfungen: Einträge mit Fachbezug erscheinen auf der Themenseite unter „Unterrichtsideen“. Auf der Kategorieseite stehen passende Didaktik-Beiträge (z. B. Spiele ↔ `didaktik:spiele`).
 
-## Etappe 2 – Klassenwerkzeuge (Smartboard, Tafel) – in Arbeit
+## Etappe 2 – Klassenwerkzeuge (Smartboard, Tafel) ✅ (16. Dez. 2026)
 Recherche (Dez. 2026): ClassroomScreen (26 Widgets, u. a. Timer, Visual Timer, Sound level mit Glättung, Traffic light, Work symbols, Randomizer, Group maker mit „getrennt/zusammen“, manuellem Verschieben und Rotation), Gruppen-Generatoren mit Regeln (Paare „auseinander/zusammen“, Größen höchstens um 1 verschieden, Hinweis, wenn eine Regel nicht erfüllbar ist), leistungsgemischte Gruppen (z. B. in Vierergruppen 1 stark, 2 mittel, 1 schwächer) und Verlauf, damit Gruppen sich nicht wiederholen. Lärmampeln: einstellbare Stufe, Glättung gegen Husten und Klappern, Ampelfarben.
 
 Aufruf: Knopf in der Kopfzeile bzw. Taste **k** → `#/klasse/<werkzeug>`. Die Unterleiste zeigt die Werkzeuge (←/→ wechseln), rechts die Klassenwahl und Vollbild; „h“ blendet die Kopfzeile aus (Tafelbetrieb). Code: `js/klasse/` (eine Datei je Werkzeug, wird erst beim ersten Aufruf geladen), `css/klasse.css`.
@@ -55,7 +55,7 @@ Moritz' Vorgaben (15. Dez. 2026): Klassenliste mit Vornamen, nur auf dem Gerät.
 5. **Namen ziehen**: rollende Namen, ohne Wiederholung, bis alle dran waren; Abwesende werden übersprungen. 1–3 Namen auf einmal.
 6. **Gruppen**: Paare, Dreier, Vierer, Fünfer oder eine Anzahl von Gruppen; der Rest geht auf größere oder kleinere Gruppen. Mischung **zufällig · gemischt · ähnlich stark · Helfer-Paare**, wahlweise nach Allgemein, Mathe, Deutsch …. Regeln werden immer eingehalten; ist eine Regel nicht erfüllbar, wird das gemeldet. „Nicht wie letztes Mal“ ist eingeschaltet. Namen lassen sich per Ziehen umsetzen, Gruppen speichern (feste Teams), Gruppennamen sind Nummern, Farben oder Tiere. Niveaus sind am Bildschirm **nie sichtbar**; nur der Auge-Schalter der Lehrkraft zeigt sie und schlägt bei ähnlich starken Gruppen ★ bis ★★★ für die Aufgaben vor.
 7. **Klassenliste**: mehrere Klassen, Namen einfügen (einer pro Zeile), Niveaus 1–5 je Spalte (Allgemein und frei hinzufügbar, z. B. Mathe und Deutsch; standardmäßig verdeckt), „heute abwesend“ (gilt nur für den Tag), Regeln, Sichern und Laden als Datei. Alles bleibt im Browser des Geräts (localStorage), nie im Repo oder in Links.
-8. Später (2b): **Tafelansicht** der Themen (Kindertext, Bilder, Merksätze groß, Pfeiltasten).
+8. ✅ **Tafelansicht** der Themen (`js/tafel.js`, `css/tafel.css`): Knopf im Themenkopf bzw. Taste **t**. Folien für Titel, Kindertext (in Abschnitte geteilt), Bilder, Merksätze, Versuche und Wortschatz (6 je Folie); Schrift passt sich der Fläche an. ←/→, Wischen, Ziffern 1–6 springen zu einer Folienart, Esc schließt; die Leisten blenden sich nach 2,5 s aus.
 - Alle Werkzeuge funktionieren offline und werden auf Smartboard (1920 px), Laptop, Tablet und Handy sowie im dunklen Modus geprüft.
 
 ## Etappe 3 – Stundenplanung (Verlaufsplan)
