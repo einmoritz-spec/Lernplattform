@@ -67,12 +67,12 @@ Die zählende Lösung von einfachen Additions- und Subtraktionsaufgaben ist zu B
 Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzendes, entdeckendes und sicherndes Üben. Im Anschluss an die Phasen des grundlegenden, vernetzenden und des entdeckenden Übens schließt sich die sogenannte Automatisierungsphase an, die also am Ende des Lernprozesses anzusiedeln ist. Für das selbstständige Üben sollte jedem Kind eine kleine Übungskartei zur Verfügung gestellt werden. Auf der Vorderseite steht die Plusaufgabe, auf der Rückseite der Karten stehen immer die Ergebnisse. [[mat pka11v:1]] [[mat pka11u:1]]
 
 ## Typische Fehler
-### Aus PIKAS [[pkarsv 38]] [[pkaavh 3]] [[pkasvh 3]] [[pkagah 2]]
-- **Plus- oder Minus-1-Fehler:** 8 + 4 wird z. B. zählend gelöst, wobei der Zählvorgang bei 8 beginnt: 8, 9, 10, 11.
-- **Eins-minus-eins-Fehler am Bild:** Die Summe ist um 1 zu klein; vermutlich wurde die Aufgabe am Bild zählend gelöst und bei dem Ergebnis der ersten Teilmenge weitergezählt (2 + 4 = 5).
-- **Teilmenge zur Gesamtmenge addiert:** „Es sind insgesamt vier Kinder und zwei Kinder tragen eine schwarze Hose. Also sind es sechs Kinder.“ – Das Teil-Ganzes-Verständnis ist hier vermutlich unzureichend.
-- **Differenz falsch bestimmt:** Die Differenz wird als Anzahl der Zahlen zwischen den zu vergleichenden Zahlen angegeben – vermutlich liegt eine ordinale Zahlvorstellung zugrunde.
-- **±1-Fehler bei Nachbaraufgaben:** Aufgabenbeziehungen werden erkannt und genutzt, jedoch wird die Erhöhung/Verringerung des einen Summanden am Ende in falscher Richtung verrechnet.
+### Aus PIKAS
+- **Plus- oder Minus-1-Fehler:** 8 + 4 wird z. B. zählend gelöst, wobei der Zählvorgang bei 8 beginnt: 8, 9, 10, 11. Zählendes Rechnen ist außerdem zeitaufwändig und konzentrationsaufwändig, weil Aufgabe und Zählprozesse gleichzeitig im Kurzzeitgedächtnis behalten werden müssen; verfestigtes zählendes Rechnen deutlich über den Anfang des 2. Schuljahres hinaus gilt als deutliches Anzeichen für besondere Schwierigkeiten beim Rechnenlernen. [[pkarsv 38]]
+- **Eins-minus-eins-Fehler am Bild:** Die Summe ist um 1 zu klein; vermutlich wurde die Aufgabe am Bild zählend gelöst und bei dem Ergebnis der ersten Teilmenge weitergezählt (2 + 4 = 5; 7 + 4 = 10). [[pkaavh 4]]
+- **Teilmenge zur Gesamtmenge addiert:** „Es sind insgesamt vier Kinder und zwei Kinder tragen eine schwarze Hose. Also sind es sechs Kinder.“ – Vermutlich wurden alle abgebildeten Gegenstände als eine Teilmenge wahrgenommen, zu der dann eine andere Teilmenge dazukommt; das Teil-Ganzes-Verständnis ist hier vermutlich unzureichend. [[pkaavh 3]]
+- **Differenz falsch bestimmt:** Die Differenz wird als Anzahl der Zahlen zwischen den zu vergleichenden Zahlen angegeben – vermutlich liegt eine ordinale Zahlvorstellung zugrunde (Differenz auf der Zwanzigerreihe als Anzahl der Zahlen dazwischen bestimmt: „Anna hat einen Ball mehr als Tom.“ statt vier Bälle mehr). [[pkasvh 3]]
+- **±1-Fehler bei Nachbaraufgaben:** Aufgabenbeziehungen werden erkannt und genutzt, jedoch wird die Erhöhung/Verringerung des einen Summanden am Ende in falscher Richtung verrechnet. Förderung: Nachbaraufgaben mit Plättchen im Zwanzigerfeld darstellen, vergleichen und die Veränderungen beschreiben. [[pkagah 2]]
 
 ### Weitere
 - Bei Minusaufgaben wird die größere Zahl von der kleineren abgezogen. [[ohne Beleg]]

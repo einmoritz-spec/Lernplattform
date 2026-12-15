@@ -23,10 +23,10 @@ Das **Stellenwertprinzip** (Position der Ziffer) besagt, dass die Position der Z
 
 Die farbliche Unterscheidung der Stellenwerte kann zunächst eine Hilfe sein; später sollte eine Ablösung erfolgen, sodass Stellenwerte aufgrund ihrer Position und nicht nur durch die Färbung interpretiert werden. Bündeln und Entbündeln werden handelnd durchgeführt: „Ich tausche zehn Zehnerstangen in eine Hunderterplatte.“ [[pkbkzl 3]]
 
-### Zahlen mit genau 7 Teilen [[pkbkzl 1, 5, 7]]
-Ausgangsaufgabe: „Nimm Tausenderwürfel, Hunderterplatten, Zehnerstangen und Einerwürfel. Finde geschickt verschiedene Zahlen mit genau 7 Teilen. Übertrage in die Stellenwerttafel und notiere die Zahlen.“ Es dürfen auch alle Teile gleich sein, wie z. B. sieben Tausenderwürfel. Insgesamt gibt es 120 mögliche Zahlen; bei 3 Tausenderwürfeln gibt es 15, bei 2 Tausendern 21, bei 1 Tausender 28 und bei 0 Tausendern 36 verschiedene Zahlen – die Anzahlen stimmen mit den Dreieckszahlen überein. In einer dreistelligen Stellenwerttafel gibt es 36 mögliche Zahlen mit 7 Teilen. [[pkbkzl 6]]
+### Zahlen mit genau 7 Teilen
+Ausgangsaufgabe: „Nimm Tausenderwürfel, Hunderterplatten, Zehnerstangen und Einerwürfel. Finde geschickt verschiedene Zahlen mit genau 7 Teilen. Übertrage in die Stellenwerttafel und notiere die Zahlen.“ [[pkbkzl 1]] Wichtige Begriffe (Einerwürfel, Zehnerstange, Hunderterplatte, Tausenderwürfel, Stellenwerttafel) werden vorher geklärt. Nicht jedes Teil muss mindestens einmal vorkommen; es dürfen auch alle Teile gleich sein, wie z. B. sieben Tausenderwürfel. Jede Zahl kann in eine eigene kleine vierstellige Stellenwerttafel eingetragen werden, damit die Zahlen später sortiert werden können. [[pkbkzl 5]] Insgesamt gibt es 120 mögliche Zahlen; bei 3 Tausenderwürfeln gibt es 15, bei 2 Tausendern 21, bei 1 Tausender 28 und bei 0 Tausendern 36 verschiedene Zahlen – die Anzahlen stimmen mit den Dreieckszahlen überein. Eine mögliche Strategie: zuerst sieben gleiche Teile (7000, 700, 70, 7), dann sechs gleiche Teile (6100, 610, 61, aber auch 16, 160, 1600); oder sechs Tausenderwürfel liegen lassen und das siebte Teil durchtauschen (7000, 6100, 6010, 6001). [[pkbkzl 6–7]] In einer dreistelligen Stellenwerttafel gibt es 36 mögliche Zahlen mit 7 Teilen. Weiterführend: Zahlen mit 6, 8 oder 9 Teilen finden. [[pkbkzl 7]] [[pkbkzl 12]]
 
-Für die Ergebnisse der Neunerreihe benötigt man immer 9 Teile, denn es wird immer ein Zehner weniger und ein Einer mehr (−10 + 1 = −9). [[pkbkzl 12]]
+Für die Ergebnisse der Neunerreihe (bis 90) benötigt man immer 9 Teile, denn von Ergebnis zu Ergebnis kommt ein Zehner dazu und ein Einer weg (+10 − 1 = +9). [[pkbkzl 12]]
 
 ### Schreib- und Sprechweise
 Zahlen werden geordnet („Lege zwei Hunderter, drei Zehner und fünf Einer.“), ungeordnet („Lege drei Zehner, zwei Hunderter und fünf Einer.“) und in konventioneller Sprechweise („Lege die Zahl Zweihundertfünfunddreißig.“) diktiert. Falls das Kind zu Zahlendrehern neigt, dann zunächst nur die Stellenwertsprechweise nutzen. „Wie notiere ich die Zahl stellengerecht? Wie notiere ich die Zahl, wenn es z. B. 0 Zehnerstangen gibt?“ [[pkbkzl 2–3]]
@@ -37,8 +37,10 @@ Zahlen werden geordnet („Lege zwei Hunderter, drei Zehner und fünf Einer.“)
 ### Aus der Standortbestimmung
 - Bei der Übersetzung ins Zahlsymbol werden keine Nullen notiert (Bedeutung der Stellenwerte noch unklar). [[pkbor1000 3]]
 - Die Anzahl der Elemente eines Stellenwertes wird nicht an der korrekten Stelle in der Stellenwerttafel eingetragen, wenn Stellenwerte nicht besetzt sind. [[pkbor1000 3]]
+- Die Reihenfolge im Würfelbild ist nicht konventionell, oder die Würfelbilder werden falsch gezeichnet (Struktur des Würfelmaterials noch nicht bekannt). [[pkbor1000 3]]
 - Die Zahlen werden in die einzelnen Ziffern zerlegt statt in Stellenwerte. [[pkbor1000 4]]
 - Es wird nicht gebündelt, wenn die Anzahl an Elementen eines Stellenwertes die Bündelungseinheit überschreitet (zwei Ziffern an einer Stelle). [[pkbor1000 4]]
+- Es wird fehlerhaft gebündelt, z. B. Bündelung nach rechts, wenn von links nach rechts geschrieben wird. [[pkbor1000 4]]
 - Am Zahlenstrahl wird z. B. 14 beim 14. Strich eingetragen, der 140 bedeutet (Skalierung unklar). [[pkbor1000 5]]
 - Die Zahlen werden nur nach dem Wert der Ziffern (ungeachtet ihres Stellenwertes) geordnet, z. B. 99 hinter 901 vor 1000. [[pkbor1000 6]]
 - Nachbarzahlen, deren Angabe einen Stellenwertübergang erfordert, werden nicht oder falsch notiert. [[pkbor1000 7]]

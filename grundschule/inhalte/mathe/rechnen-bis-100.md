@@ -63,9 +63,11 @@ Kinder sollen Ergebnisse **überschlagen** (47 + 25 ≈ 50 + 25 = 75) und überp
 > Stellenweises Rechnen bei Minus mit Übergang (52 − 27) führt leicht zu Fehlern: Ist ein Wert im Minuenden kleiner als im Subtrahenden, können Probleme auftreten.
 
 ## Typische Fehler
-### Aus PIKAS [[pkarsv 40]] [[pkahsh 3]]
-- Zählfehler beim Weiterzählen (38 + 13): Beginn bei 38 statt 39; Auslassen von ‚Schnapszahlen‘; Instabilität der Zahlwortreihe; Abbrechen der Zahlwortreihe.
-- Einzelne Rechenschritte werden vergessen oder nicht konsequent der gewählten Strategie entsprechend umgesetzt (z. B. Vermischung stellenweise und schrittweise); das Endergebnis wird nicht notiert oder fehlerhaft aus den Zwischenergebnissen ermittelt.
+### Aus PIKAS
+- Zählfehler beim Weiterzählen (38 + 13): Beginn bei 38 statt 39; Auslassen von ‚Schnapszahlen‘; Instabilität der Zahlwortreihe; Abbrechen der Zahlwortreihe. Die Verfestigung des zählenden Rechnens über den Anfang des 2. Schuljahres hinaus ist eines der Hauptmerkmale von Kindern mit Schwierigkeiten im Mathematikunterricht; es erschwert das Erkennen von Zahlstrukturen, weil der Zählprozess die volle Konzentration beansprucht. [[pkarsv 40]]
+- Rechenfehler bei der Berechnung der Teilergebnisse (Operationsverständnis nicht ausreichend, Strukturen zwischen Aufgaben nicht genutzt, kleines 1−1 nicht automatisiert). [[pkahsh 4]]
+- Einzelne Rechenschritte werden vergessen oder nicht konsequent der gewählten Strategie entsprechend umgesetzt (z. B. Vermischung stellenweise und schrittweise, fehlende oder fehlerhafte Korrektur bei der Hilfsaufgabe); das Endergebnis wird nicht notiert oder fehlerhaft aus den Zwischenergebnissen ermittelt. [[pkahsh 4–5]]
+- Probleme beim Stellenwertübergang, bei Teilaufgaben mit negativem Ergebnis (sogenannter ‚Größer-minus-kleiner-Fehler‘) und beim stellengerechten Notieren; die Strategie Vereinfachen wird nicht erkannt oder nicht passend beschrieben. [[pkahsh 5–7]]
 
 ### Weitere
 - Bei 52 − 27 stellenweise: 50 − 20 = 30, 2 − 7 wird als 7 − 2 = 5 gerechnet („kleinere von größerer“). [[ohne Beleg]]
@@ -95,15 +97,15 @@ Bei **45 + 29** ist ein Trick praktisch: Rechne **+ 30** und nimm dann **1 weg**
 
 ## Unterrichtsideen
 ### Aus PIKAS
-- **Rechenstrategien entwickeln:** Die Lehrkraft stellt zwei Additionsaufgaben im Plenum und sammelt Ideen, diese zu lösen und anschaulich darzustellen. Sie wählt Aufgaben, die einen geschickten Rechenweg nahelegen, z. B. ein Summand liegt nah am nächsten Zehner. Die Kinder werden ermuntert, ihrem Rechenweg einen Namen zu geben. [[mat pkahaa:1]]
+- **Rechenstrategien entwickeln:** Die Lehrkraft stellt zwei Additionsaufgaben im Plenum und sammelt Ideen, diese zu lösen und anschaulich darzustellen. Sie wählt Aufgaben, die einen geschickten Rechenweg nahelegen, z. B. ein Summand liegt nah am nächsten Zehner. Die Kinder werden ermuntert, ihrem Rechenweg einen Namen zu geben, da dies die Bewusstheit für die Unterschiedlichkeit der Rechenwege schärft und die Kommunikation erleichtert; anschließend Austausch in der Mathekonferenz, die die Lehrkraft durch gezielte Arbeitsaufträge strukturiert. [[mat pkahaa:1]] [[pkahap 2]]
 - **Rechenstrategien nachvollziehen und anwenden:** Jeweils eine Rechenstrategie (Schrittweise, Stellenweise, Hilfsaufgabe) steht im Vordergrund. „Schau dir die Rechenstrategie von … an.“ „Wie können wir diese Strategie mit Material darstellen?“ [[pkahap 3]]
 - **Rechenstrategien flexibel einsetzen:** Die Namen der Strategien stehen als Überschriften an der Tafel; Aufgaben werden ihnen begründet zugeordnet, zunächst ohne sie auszurechnen. [[pkahap 4]]
 - **Mathekonferenz:** Zusammenschluss von Kindern in heterogenen Kleingruppen zur Präsentation und Reflexion von individuellen Lösungswegen. „Welche Vor- und Nachteile gibt es für die verschiedenen Rechenwege?“ [[pkarsv 43]] [[pkahap 2]]
-- **Operative Serien** nutzen, um Aufgabenbeziehungen zu erkennen (27 + 5, 37 + 5, 47 + 5 etc.); jeweils eine leichtere und eine schwierigere Aufgabe vorgeben (z. B. 37 + 10 und 37 + 15). [[pkarsv 41]]
+- **Operative Serien** nutzen, um Aufgabenbeziehungen zu erkennen (27 + 5, 37 + 5, 47 + 5 etc.); jeweils eine leichtere und eine schwierigere Aufgabe vorgeben (z. B. 37 + 10 und 37 + 15) und die Lernenden entscheiden lassen, welche sie als erste rechnen und wie ihnen diese bei der anderen hilft; Aufgaben nach Schwierigkeit sortieren und über die Merkmale sprechen, die Aufgaben einfach oder schwierig machen; das Sprachmaterial (Einer, Zehner, plus, zerlegen …) in einem Sprachspeicher festhalten. Forschermittel und sprachliche Mittel erweisen sich nicht automatisch als Lernhilfen, sondern sollten behutsam und dosiert eingeführt werden. [[pkarsv 41]]
 - Rechenstrategien gemeinsam erarbeiten (nicht mehr als eine pro Unterrichtsstunde) und ihnen einen gemeinsam vereinbarten Namen geben. [[mat pkahas:1]]
-- Die Lernenden drei Aufgaben erfinden lassen, die sich für eine bestimmte Strategie gut (oder nicht gut) eignen, und dies begründen lassen. [[pkarsv 43]]
+- Die Lernenden drei Aufgaben erfinden lassen, die sich für eine bestimmte Strategie gut (oder nicht gut) eignen, und dies begründen lassen; Aufgaben danach sortieren, inwieweit sie sich für eine oder mehrere Strategien eignen – dabei kommt es nicht auf das Ausrechnen an, sondern ‚nur‘ auf die Aufgabenmerkmale. Es ist nicht das Ziel, dass jedes Kind jede Aufgabe gemäß aller Hauptstrategien berechnen kann; die Lernenden sollen unterschiedliche Wege angeboten bekommen und dann ihren Weg wählen. [[pkarsv 40]] [[pkarsv 42–43]]
 - Darüber sprechen, was eine gute Beschreibung eines Rechenweges ausmacht, so dass andere diesen auch nachvollziehen können. [[pkarsv 43]]
-- Rechenwege anderer nachvollziehen und auf weitere Aufgaben übertragen (z. B. „Rechne wie…“). [[pkaw100ha 1]]
+- Rechenwege anderer nachvollziehen und auf weitere Aufgaben übertragen (z. B. „Rechne wie…“); Rechenwege auf verschiedene Weisen darstellen (z. B. am Rechenstrich, mit Würfelmaterial und der Punkt-Strich-Darstellung); passende bildliche Darstellungen oder Rechengeschichten entwickeln. [[pkaw100ha 1]]
 - **Standortbestimmung „Halbschriftliche Subtraktion“** vor Beginn der Unterrichtsreihe. [[mat pkahss:1]]
 
 ### Weitere Ideen

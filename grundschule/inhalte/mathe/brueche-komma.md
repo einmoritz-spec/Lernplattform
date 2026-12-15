@@ -43,8 +43,10 @@ Brüche erweitern die bisherigen Zahlvorstellungen: Während bei den natürliche
 Die Kommaschreibweise setzt das Stellenwertsystem fort: Zehntel, Hundertstel. 0,5 = ½; 0,25 = ¼; 1,50 € = 1 € und 50 Cent. In Klasse 4 stehen der Bezug zu **Geld** und **Größen** (1,5 m) sowie das Lesen und Ordnen einfacher Dezimalzahlen im Mittelpunkt. [[ohne Beleg]]
 
 ### Typische Schwierigkeiten [[pkemibr4 1]]
-- **Das Ganze wird nicht in gleich große Teile zerlegt:** Einige Lernende teilen ein Ganzes zwar entsprechend der Zahl im Nenner, zeichnen die Teile aber unterschiedlich groß ein.
-- **Kardinale Zahlvorstellung:** Ein Bruch wird als zwei separate natürliche Zahlen interpretiert (bei ¼ werden vier Teile markiert). Daher verstehen manche noch nicht: Ein **Stammbruch** (Bruch mit dem Zähler 1) mit einem kleineren Nenner hat einen größeren Wert als ein Stammbruch mit einem größeren Nenner. Beim Vergleichen von Brüchen kommt es aber immer auf den Zähler und den Nenner an. Durch das Falten von Papier erfahren die Lernenden, dass der Anteil umso kleiner wird, je größer der Nenner ist.
+- **Unzureichendes Verständnis der Begriffe Teil, Anteil, Ganzes und ihres Zusammenhangs:** Die Lernenden müssen verstehen, dass Anteile immer in Bezug zu seinem Ganzem und einem Teil interpretiert werden müssen. Besonders der Begriff Anteil ist für viele zunächst schwierig; hier hilft das Falten von Papier.
+- **Das Ganze wird nicht in gleich große Teile zerlegt:** Die Teile eines Ganzen müssen gleich groß sein, nur dann ist die Zerlegung mathematisch korrekt. Einige Lernende teilen ein Ganzes zwar entsprechend der Zahl im Nenner, zeichnen die Teile aber unterschiedlich groß ein.
+- **Kardinale Zahlvorstellung:** Ein Bruch wird als zwei separate natürliche Zahlen interpretiert (bei ¼ werden vier Teile markiert). Daher verstehen manche noch nicht: Ein **Stammbruch** (Bruch mit dem Zähler 1) mit einem kleineren Nenner hat einen größeren Wert als ein Stammbruch mit einem größeren Nenner. Bei gemischten Brüchen kann daraus die falsche Annahme entstehen, der Bruch mit dem kleineren Nenner habe immer den größeren Wert. Beim Vergleichen von Brüchen kommt es aber immer auf den Zähler und den Nenner an. Durch das Falten von Papier erfahren die Lernenden, dass der Anteil umso kleiner wird, je größer der Nenner ist.
+- **Empirisches statt strukturelles Bruchverständnis:** Bruchteile mit gleichem Namen können ungleich groß sein. Eine Hälfte eines kleinen Apfels ist kleiner als die Hälfte eines großen Apfels.
 - **Den Anteil auf das Ganze beziehen:** Besonders schwer fällt es, ein in Teile strukturiertes Ganzes zu interpretieren, wenn die Anzahl der Teile größer ist als die Zahl im Nenner (¼ von 12 Feldern markieren – manche markieren nur ¼ einer Zeile).
 - **Das Ganze erschließen:** Aufgaben, in denen das Ganze nicht gegeben ist, sondern erschlossen werden muss, sind eine besondere Hürde. Das Kreismodell eignet sich dafür nicht besonders gut, weil der Kreis leicht zu einem Ganzen vervollständigt werden kann; besser sind Rechteckdarstellungen.
 
@@ -92,7 +94,7 @@ Teilst du eine Pizza in **4 gleich große Stücke**, ist jedes Stück **ein Vier
 - **Pizza- und Kuchenbruchteile:** Papierkreise falten und Brüche zeigen. [[ohne Beleg]]
 - **Rezepte umrechnen:** Zutaten halbieren, Viertel nehmen, verdoppeln. [[ohne Beleg]]
 - **Kommajagd:** Dezimalzahlen im Supermarktprospekt suchen. [[ohne Beleg]]
-- **Bruchstreifen:** Streifen in Halbe, Drittel, Viertel, Sechstel teilen und vergleichen. [[pkemibr2 1]]
+- **Bruchstreifen:** Streifen in Halbe, Drittel, Viertel, Sechstel teilen und vergleichen; mit dem Bruchstreifen können Anteile von Mengen sowie die Gleichwertigkeit von Brüchen anschaulich bestimmt werden. [[pkemibr2 1]]
 - **Musik:** Notenwerte (Ganze, Halbe, Viertel) als Brüche erleben. [[ohne Beleg]]
 
 ## Spiele und Methoden

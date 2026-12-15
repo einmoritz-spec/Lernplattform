@@ -40,7 +40,7 @@ Exemplarische Aktivitäten: Messen durch wiederholtes Anlegen einer Länge durch
 Im Mathebrief „Zeichne möglichst genau ein Bild von einem Lineal!“ zeigt sich: „Wie differenziert kennen die Kinder Merkmale normierter Messgeräte?“ „Welche Vorstellungen haben sie über den Aufbau und die Zerlegung eines Lineals oder einer analogen Uhr entwickelt (z. B. Wissen um die Skalierung und die Relationen zueinander, Wissen um die Funktionsweise und die Einheiten)?“ [[mat pkdbrieflin:1]]
 
 ### Umwandeln von Längen
-Wenn Größen umgewandelt werden, werden die Maßeinheit und die Maßzahl in Relation zueinander so verändert, dass die Größe als solche konstant bleibt (z. B. wird 2 m in 200 cm oder 20 dm umgewandelt). Das Umwandeln erfolgt über das Umrechnen mit einer **Umrechnungszahl** (10, 100, 1000 usw.) und einer Umrechnungsoperation (Multiplikation bzw. Division). Gelingt das noch nicht sicher, können Umwandlungen auch durch das Eintragen der Größenangaben in eine **Stellenwerttafel**, aus der dann die Ergebnismaßzahl abgelesen werden kann, durchgeführt werden. [[pkemila5 1]]
+Wenn Größen umgewandelt werden, werden die Maßeinheit und die Maßzahl in Relation zueinander so verändert, dass die Größe als solche konstant bleibt (z. B. wird 2 m in 200 cm oder 20 dm umgewandelt). Das Umwandeln hat für die Lernenden vor allem die Funktion, mit Größen zu rechnen und Größen handhabbar darzustellen. Das Umwandeln erfolgt über das Umrechnen mit einer **Umrechnungszahl** (10, 100, 1000 usw.) und einer Umrechnungsoperation (Multiplikation bzw. Division). Gelingt das noch nicht sicher, können Umwandlungen auch durch das Eintragen der Größenangaben in eine **Stellenwerttafel**, aus der dann die Ergebnismaßzahl abgelesen werden kann, durchgeführt werden. [[pkemila5 1]]
 
 Vier Grundlagenkompetenzen für verständnisbasiertes Umrechnen:
 - **Größenvorstellungen der Maßeinheiten** – damit lässt sich das Ergebnis vorher abschätzen und hinterher auf Plausibilität prüfen. [[pkemila5 1]]
@@ -48,7 +48,9 @@ Vier Grundlagenkompetenzen für verständnisbasiertes Umrechnen:
 - **Dezimale Struktur:** 1 m ist genauso lang wie 10 dm und 100 cm und 1000 mm. Die Vorsilben (aus dem Griechischen: Kilo für Tausend; aus dem Lateinischen: Dezi für Zehntel, Zenti für Hundertstel und Milli für Tausendstel) helfen, sich die Beziehungen zu merken. [[pkemila5 1]]
 - **Multiplikation mit/Division durch 10, 100 und 1000:** Bündeln und Entbündeln verstanden haben – dann ist man nicht auf unverstandene Regeln wie „Nullen streichen oder anhängen“ oder „Komma verschieben“ angewiesen, die zu Fehlern führen können (z. B. 6,7 cm mal 100 = 6,700 cm). [[pkemila5 1]]
 
-Beim Addieren und Subtrahieren von Längen mit unterschiedlichen Maßeinheiten müssen alle Längen in eine gemeinsame Maßeinheit (in der Regel die kleinste) umgerechnet, addiert bzw. voneinander subtrahiert und schließlich wieder in die Zielmaßeinheit umgerechnet werden: 1,24 m + 87 cm = 124 cm + 87 cm = 211 cm = 2,11 m; 2,4 km – 620 m = 2400 m – 620 m = 1780 m = 1,78 km. Beim Dividieren ist das Ergebnis entweder eine Länge (Verteilen: 50 m : 2000 = 2,5 cm) oder eine Zahl (Aufteilen: 50 m : 2 m = 25). [[pkemila3 1]]
+Sind diese vier Grundkompetenzen nicht aufgebaut, besteht die Gefahr, dass die Kinder auf eine fehleranfällige, schematische Nutzung von Merksätzen, Anleitungen, Tabellen oder Ähnlichem angewiesen sind. Wichtiger Unterschied: In der Längen-Stellenwerttafel bildet die Pfeilrichtung die Veränderung der Maßeinheiten ab (10 mal 1 cm ist so lang wie 1 dm), im Schaubild der Umrechnungszahlen die inverse Veränderung der Maßzahl (dm in cm: Maßzahl mal 10). [[pkemila5 1]]
+
+Beim Addieren und Subtrahieren von Längen mit unterschiedlichen Maßeinheiten müssen alle Längen in eine gemeinsame Maßeinheit (in der Regel die kleinste) umgerechnet, addiert bzw. voneinander subtrahiert und schließlich wieder in die Zielmaßeinheit umgerechnet werden: 1,24 m + 87 cm = 124 cm + 87 cm = 211 cm = 2,11 m; 2,4 km – 620 m = 2400 m – 620 m = 1780 m = 1,78 km. Beim Multiplizieren mit einer Rechenzahl ist das Ergebnis eine Länge in der Ausgangsmaßeinheit (200 · 25 cm = 5000 cm = 50 m). Beim Dividieren ist das Ergebnis entweder eine Länge (Verteilen: 50 m : 2000 = 0,025 m = 2,5 cm) oder eine Zahl (Aufteilen: 50 m : 2 m = 25). Maßzahlen sind keine reinen Rechenzahlen; eine Länge kann nicht mit einer Größe eines anderen Größenbereichs addiert oder subtrahiert werden, und die Multiplikation zweier Längen ergibt eine Fläche. [[pkemila3 1]]
 
 Dezimale Maßeinheiten können in einer Stellenwerttabelle eingetragen und diese zum Umwandeln genutzt werden. [[pkdwrechnen 1]]
 
@@ -69,7 +71,7 @@ Im Sachkontext „Dinosaurier“ vergleichen Kinder Pteranodons Flügelspannbrei
 Startaufgabe „Kleiner als ein Hochhaus“: „Wenn sich alle Kinder deiner Klasse aufeinanderstellten – die Füße auf den Schultern – wäret ihr immer noch kleiner als ein 20-stöckiges Hochhaus.“ Zur Bearbeitung sollten die Kinder Maßbänder zur Verfügung haben, mit denen sie für die Lösung der Aufgabe relevante Messungen (z. B. Körpergröße) vornehmen können. Tipp-Karte: „Überlege dir, wie hoch ein Raum in einem Haus ist.“ [[mat pkdkdsstart:1]] Folgeaufgabe: „Kürzer als ein Fußballfeld“.
 
 ### Wörter zu Längen [[pkddomlaengen 1–2]]
-Das Domino „Längen“ übt 1 mm, 1 cm, 1 m, 1 km und die Wörter **die Länge**, **die Breite**, **„… länger als …“**, **„… gleich lang …“**, **„… kürzer als …“**. [[mat pkddomlaengen:1]]
+Das Domino „Längen“ übt 1 mm, 1 cm, 1 m, 1 km und die Wörter **die Länge**, **die Breite**, **„… länger als …“**, **„… gleich lang …“**, **„… kürzer als …“** an Bildern (1 mm – Bleistiftspitze, 1 cm – Fingerbreite, 1 m – großer Schritt; Länge und Breite am Tisch, die Vergleichswörter an Stiften). [[mat pkddomlaengen:1]]
 
 > Beim Messen mit dem Lineal immer bei der **0** anfangen, nicht am Rand des Lineals.
 
@@ -113,10 +115,10 @@ Leg das Lineal genau an und fang bei der **0** an zu messen!
 - **Lineal zeichnen** als Mathebrief, um Vorstellungen über Einheiten und Untereinheiten sichtbar zu machen. [[mat pkdbrieflin:1]]
 - **Laufspuren:** Vergleich der eigenen Schrittlänge und Fußspuren mit den Angaben zu Tyrannosaurus rex aus dem Text. [[pkddinohinw 3]]
 - **Spannbreiten vergleichen:** Pteranodon mit Stechmücke, Amsel, Steinadler und Düsenflugzeug. [[mat pkdptera:1]]
-- **Kleiner als ein Hochhaus:** in Partnerarbeit mit Maßband überprüfen; die Lösungswege an der Tafel sammeln – es gibt mehrere Lösungswege. [[mat pkdkdsstart:1]]
+- **Kleiner als ein Hochhaus:** in Partnerarbeit mit Maßband überprüfen; die Lösungswege an der Tafel sammeln – es gibt mehrere Lösungswege. [[mat pkdkdsstart:1]] Bei der Folgeaufgabe „Kürzer als ein Fußballfeld“ (Tipp-Karte: „Überlege dir, wie viele Klassen es in deiner Schule gibt.“) notieren die Kinder zugleich Tipps zum Beobachtungsauftrag „Wie gehst du bei der Bearbeitung vor? Was kann dir dabei helfen?“; daraus entsteht ein Tipp-Plakat (z. B. Aufgabe genau und mehrmals lesen, wichtige Informationen unterstreichen, bekannte Gegenstände vorstellen oder eine Zeichnung machen), das ständig sichtbar bleibt. [[pkdkdsup1 2–3]]
 
 ### Aus primakom
-- **Größenbuch:** Darin werden über die gesamte Grundschulzeit wichtige Stützpunktvorstellungen, die erarbeitet und besprochen wurden, festgehalten. [[pkepkgvu 1]]
+- **Größenbuch:** Darin werden über die gesamte Grundschulzeit wichtige Stützpunktvorstellungen, die erarbeitet und besprochen wurden, festgehalten. In jedem „Größenkapitel“ können die Kinder außerdem Besonderheiten der jeweiligen Größenbereiche eintragen; die Stützpunktvorstellungen sollten immer in Schätzaufgaben Verwendung finden. [[pkepkgvu 1]]
 - **Stützpunkte am Zahlenstrahl:** Lassen Sie die Kinder Stützpunktvorstellungen eines Größenbereiches am Zahlenstrahl einordnen. [[pkepkgvu 1]]
 - **Klassenraum ausmessen:** Das Tafellineal wird an einer Seite des Klassenraumes angelegt, jeweils genau dort, wo das vorherige Messen endete; mitzählen, wie oft es angelegt wurde. Bleibt eine kleine Lücke, muss eine kleinere Einheit dazu genommen werden. [[pkepkmk 1]]
 - **Welche Maßeinheit?** Lückensätze mit passenden Einheiten ergänzen („Ein Lineal ist 30 ___ lang.“). [[mat pkepkeinh:1]]

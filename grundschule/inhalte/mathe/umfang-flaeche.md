@@ -26,8 +26,8 @@ Der **Umfang** ist die Länge der Randlinie (Zaun um einen Garten), der **Fläch
 ### Messen und Rechnen
 Flächen werden mit Einheitsquadraten ausgelegt (Kästchen, Fliesen, Plättchen) und gezählt; beim Rechteck geht das schnell mit **Reihen mal Spalten** – ein Bezug zum Einmaleins-Punktefeld. Danach kommen Einheiten: **1 cm²** ist die Fläche eines Quadrats mit 1 cm Seitenlänge. Rechteck: Fläche = Länge · Breite; Umfang = 2 · (Länge + Breite). Die Formeln entstehen aus dem Auslegen; zusammengesetzte Figuren werden zerlegt. [[ohne Beleg]]
 
-### Rauminhalt [[pkcwgk 1]] [[pkcwg3 4]]
-Kinder sollen Körper mit Hilfe von **Einheitswürfeln** ausmessen und Körpervolumina mit Rückgriff auf Einheitswürfel vergleichen. Wird zum Beispiel gefragt, wie viele verschiedene Quader sich aus 12 Würfeln bauen lassen, kann je nach Schuljahr die Volumenberechnung von Quadern bei der Argumentation eine Rolle spielen.
+### Rauminhalt
+Kinder sollen Körper mit Hilfe von **Einheitswürfeln** ausmessen und Körpervolumina mit Rückgriff auf Einheitswürfel vergleichen. [[pkcwgk 1]] Wird zum Beispiel gefragt, wie viele verschiedene Quader sich aus 12 Würfeln bauen lassen, kann je nach Schuljahr die Volumenberechnung von Quadern bei der Argumentation eine Rolle spielen. [[pkcwg3 4]]
 
 Ein Würfel mit 1 cm Kantenlänge hat den Rauminhalt 1 cm³; ein Quader mit 4 cm, 3 cm und 2 cm Kantenlänge hat 24 cm³. Liter und Milliliter hängen damit zusammen: 1 l = 1 dm³. [[ohne Beleg]]
 
@@ -61,10 +61,10 @@ Wenn du um einen Garten einen **Zaun** baust, brauchst du den Umfang. Wenn du ih
 
 ## Unterrichtsideen
 ### Aus PIKAS
-- **Aufeinanderlegen:** Flächen direkt durch Aufeinanderlegen vergleichen.
+- **Aufeinanderlegen:** Flächen direkt durch Aufeinanderlegen vergleichen; Flächen in vergleichbare Teilfiguren zerlegen. Ziel: den Flächeninhalt ebener Figuren und deren Umfang bestimmen und vergleichen, auch unter Verwendung digitaler Mathematikwerkzeuge. [[pkcwfl 1]]
 - **Zerlegen und Zusammensetzen:** Rechtecke, Quadrate oder andere Vierecke falten oder zerschneiden und zu flächengleichen Figuren zusammensetzen. [[pkcwfl 1]]
 - **Auslegen mit Einheitsquadraten:** Figuren auslegen und nach der Anzahl der Einheitsquadrate sortieren. [[pkcwfl 1]]
-- **Quader aus 12 Würfeln:** „Ich möchte mit 12 Würfeln ein Gebäude in Form eines Quaders bauen. Wie viele verschiedene Möglichkeiten gibt es?“ – Möglichkeiten in Partnerarbeit bauen und als Baupläne festhalten. [[pkcwg3 4]]
+- **Quader aus 12 Würfeln:** „Ich möchte mit 12 Würfeln ein Gebäude in Form eines Quaders bauen. Wie viele verschiedene Möglichkeiten gibt es?“ – Möglichkeiten in Partnerarbeit bauen und als Baupläne festhalten; in der Reflexion Baupläne an der Tafel sammeln, Gebäude dazu bauen und fragen: „Warum gibt es nur diese Möglichkeiten und nicht mehr?“ [[pkcwg3 4]] Ohne Berücksichtigung der Lage gibt es vier Quader: 1 × 1 × 12, 1 × 2 × 6, 1 × 3 × 4, 2 × 2 × 3. [[ohne Beleg]]
 
 ### Weitere Ideen
 - **Fliesenleger:** Den Tisch oder Klassenraum mit Quadraten (z. B. Zeitungsquadraten, 1 m²) auslegen. [[ohne Beleg]]

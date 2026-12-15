@@ -33,9 +33,9 @@ Unter Zeichnen ist nicht nur das exakte Zeichnen mit Lineal, Geodreieck oder Zir
 - **Computer** (z. B. GeoGebra prim): Zeichnungen können dynamisch verändert werden. Doch am Computer einen rechten Winkel zeichnen zu können, heißt noch lange nicht, dass die Kinder verstanden haben, was ein rechter Winkel ist und wie er zeichnerisch auf dem Blatt Papier entsteht.
 
 ### Zeichenpapiere [[pkepkze 1]]
-- **Karoraster (Kästchenpapier):** gute Orientierung für gerade Linien; Rechtecke, Parallelogramme oder Trapeze lassen sich leicht zeichnen, der Radius beim Zirkel lässt sich gut einstellen. Rauten oder gleichseitige Dreiecke sind schwer zu zeichnen – die Kinder müssten „zwischen“ die Kästchen zeichnen.
-- **Punkteraster (Isometriepapier):** eignet sich zum Zeichnen von symmetrischen Mustern, Kreisbildern oder Würfelgebäuden; die Kinder verlieren aber leicht den Überblick, welche Punkte verbunden werden müssen.
-- **Weißblatt:** zwingt zum exakten Zeichnen und sollte – wenn die Zeichnungen exakt werden sollen – erst nach dem Zeichnen auf dem Karo- oder dem Punkteraster erfolgen.
+- **Karoraster (Kästchenpapier):** gute Orientierung für gerade Linien; Rechtecke, Parallelogramme oder Trapeze lassen sich leicht zeichnen, der Radius beim Zirkel lässt sich gut einstellen. Rauten oder gleichseitige Dreiecke sind schwer zu zeichnen – die Kinder müssten „zwischen“ die Kästchen zeichnen, was ihnen widerstrebt – ein Anlass, andere Zeichenpapiere und vor allem das Weißblatt als universelles Zeichenpapier zu favorisieren.
+- **Punkteraster (Isometriepapier):** eignet sich zum Zeichnen von symmetrischen Mustern, Kreisbildern oder Würfelgebäuden; die Kinder verlieren aber leicht den Überblick, welche Punkte verbunden werden müssen; hier hilft Legematerial aus dicker Pappe, das umfahren wird.
+- **Weißblatt:** zwingt zum exakten Zeichnen und sollte – wenn die Zeichnungen exakt werden sollen – erst nach dem Zeichnen auf dem Karo- oder dem Punkteraster erfolgen. Die Kinder erwerben die Sicherheit mit den Zeichengeräten besser, wenn sie auf Papieren mit Orientierungslinien zeichnen.
 
 ### Geodreieck richtig nutzen
 Mit dem Geodreieck zeichnet man gerade Linien, parallele und senkrechte Linien und misst Strecken und Winkel. Genaues Arbeiten erfordert Übung und Geduld. [[ohne Beleg]]

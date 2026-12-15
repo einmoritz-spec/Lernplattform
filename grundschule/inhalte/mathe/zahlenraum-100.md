@@ -42,16 +42,22 @@ Die Hundertertafel oder später die Stellentafel ermöglichen zwar fundamentale 
 ### Orientierung im Zahlraum [[pka100o 1–2]]
 Die kardinale und ordinale Zahlvorstellung sowie ein gefestigtes Stellenwertverständnis stellen hier eine wichtige Verständnisgrundlage dar, um die Beziehungen und Strukturen auch auf höhere Zahlräume übertragen zu können. Um korrekt vorwärts- und rückwärtszählen und die jeweils nächsten Einer und Zehner bestimmen zu können, muss die allgemeine Abfolge der Zahlen bekannt und die Einsicht in das Stellenwertsystem vorhanden sein. [[mat pka100s:1]]
 
-### Zentrale Unterrichtsziele [[pkaw100sw 1]] [[pkaw100zd 1]] [[pkaw100zv 1]]
+### Zentrale Unterrichtsziele
 Das Kind ist in der Lage, …
-- eine Anzahl von Objekten zu bündeln und zu entbündeln und dies sprachlich zu begleiten.
-- die Wertigkeit der Stellen und ihre Bedeutung zu erkennen und zu beschreiben.
-- mehrstellige Zahlen korrekt aufzuschreiben und zu benennen.
-- Zahlen in ihre Stellenwerte zu zerlegen und zusammenzusetzen.
-- unbesetzte Stellen und die Rolle der Null zu erklären.
-- die Unterschiedlichkeit von Schreib- und Sprechweise mehrstelliger Zahlen zu beachten.
-- Zahlen von 1 bis 100 in der richtigen Reihenfolge (der Größe nach) zu benennen und zu ordnen.
-- sich flexibel im Zahlraum bis 100 zu orientieren und Zahlen in Beziehung zueinander zu setzen.
+- eine Anzahl von Objekten zu bündeln und zu entbündeln und dies sprachlich zu begleiten. [[pkaw100sw 1]]
+- die Wertigkeit der Stellen und ihre Bedeutung zu erkennen und zu beschreiben. [[pkaw100sw 1]]
+- mehrstellige Zahlen korrekt aufzuschreiben und zu benennen. [[pkaw100sw 1]]
+- Zahlen in ihre Stellenwerte zu zerlegen und zusammenzusetzen. [[pkaw100sw 1]]
+- unbesetzte Stellen und die Rolle der Null zu erklären. [[pkaw100sw 1]]
+- Darstellungen von Zahlen miteinander zu vernetzen, an denen die Strukturen des Zehnersystems deutlich werden. [[pkaw100sw 1]]
+- die Bedeutung von Zahlen in unterschiedlichen Kontexten zu erkennen (Zahlaspekt). [[pkaw100zd 1]]
+- verschiedene Zahldarstellungen miteinander zu vernetzen. [[pkaw100zd 1]]
+- die Unterschiedlichkeit von Schreib- und Sprechweise mehrstelliger Zahlen zu beachten. [[pkaw100zd 1]]
+- Anzahlen zunehmend strukturiert darzustellen. [[pkaw100zd 1]]
+- Zahlen von 1 bis 100 in der richtigen Reihenfolge (der Größe nach) zu benennen und zu ordnen. [[pkaw100zv 1]]
+- sich flexibel im Zahlraum bis 100 zu orientieren und Zahlen in Beziehung zueinander zu setzen. [[pkaw100zv 1]]
+- Zahlen zu vergleichen, dies sprachlich zu begleiten und dabei die entsprechenden Zeichen verständig zu verwenden (<, =, >, mehr, weniger, gleich viel/groß). [[pkaw100zv 1]]
+- Unterschiede zwischen zwei Anzahlen genau zu bestimmen und zu beschreiben (Um wie viel mehr bzw. weniger?). [[pkaw100zv 1]]
 
 > Eine Zahl kann man auf viele Arten zeigen: 47 = 4 Zehner und 7 Einer = 40 + 7 = 3 Zehner und 17 Einer.
 

@@ -27,14 +27,16 @@ Auch wenn eine direkte Herleitung des schriftlichen Verfahrens aus den halbschri
 ### Komplexer als Addition und Subtraktion [[pkbmsk8a 153]]
 Bei der Multiplikation ist das Verfahren jedoch um einiges komplexer als bei Addition und Subtraktion, da die multiplikative Verrechnung der Stellenwerte nicht direkt sichtbar bleibt. Da die Notation der Überträge in der Rechnung (wie es bei Addition oder Subtraktion üblich ist) zu Schwierigkeiten führen kann, empfiehlt Gerster (1982), sich die Überträge bloß durch ein Zeigen mit den Fingern zu merken.
 
-### Vier Vorgehensweisen [[pkbhsm 1–3]]
-Für die Multiplikation großer Zahlen bieten sich im Grunde vier verschiedene Vorgehensweisen an, von denen die beiden halbschriftlichen und die beiden schriftlichen jeweils eng miteinander verwandt sind:
-- **Schrittweise:** Hier wird einer bzw. werden beide Faktoren zerlegt, die Teilprodukte werden berechnet und untereinander notiert. Zum Schluss erfolgt eine Addition aller Teilsummanden.
-- **Malkreuz:** Die beiden Faktoren werden in zwei oder mehr Teilsummanden zerlegt, die in Tabellenform notiert werden. Jeder Teilsummand wird mit jedem anderen multipliziert, und die so entstehenden Teilprodukte werden zeilen- oder spaltenweise addiert.
-- **Nepersche Streifen:** Der schottische Mathematiker John Neper (1550–1617) erfand ein Rechenmittel aus Holzstäben, dessen heutzutage einsetzbare Papierversion einerseits mit dem Malkreuz in Einklang zu bringen ist, andererseits jedoch ein schriftliches Verfahren darstellt.
-- **Schriftliches Normalverfahren**
+### Vier Vorgehensweisen
+Schriftliches Rechnen ist Ziffernrechnen nach genau definierten Regeln, in der Regel von ‚klein nach groß‘. Beim halbschriftlichen Rechnen hingegen benutzt man Zahlganzheiten, verwendet flexibel einsetzbare, verschiedene Vorgehensweisen und rechnet in der Regel von ‚groß nach klein‘. Es ist zwar nicht möglich, das schriftliche unmittelbar aus dem halbschriftlichen Rechnen abzuleiten, die Methoden können jedoch zueinander in Beziehung gesetzt werden. [[pkbhsm 1]]
 
-Schriftliche Rechenverfahren sind Konventionen, die von den Schülern in der Regel nicht – oder nur bei starker Steuerung durch die Lehrerin – entdeckt werden können. Schließlich sollte der schriftliche Algorithmus nicht die Krönung, sondern eine Rechenmethode unter mehreren darstellen.
+Für die Multiplikation großer Zahlen bieten sich im Grunde vier verschiedene Vorgehensweisen an, von denen die beiden halbschriftlichen und die beiden schriftlichen jeweils eng miteinander verwandt sind: [[pkbhsm 1]]
+- **Schrittweise:** Hier wird einer bzw. werden beide Faktoren zerlegt, die Teilprodukte werden berechnet und untereinander notiert. Zum Schluss erfolgt eine Addition aller Teilsummanden. Bei dieser und der folgenden halbschriftlichen Vorgehensweise sind auch andere Varianten möglich. [[pkbhsm 1]]
+- **Malkreuz:** Die beiden Faktoren werden in zwei oder mehr Teilsummanden zerlegt, die in Tabellenform notiert werden. Jeder Teilsummand wird mit jedem anderen multipliziert, und die so entstehenden Teilprodukte werden zeilen- oder spaltenweise addiert. Die Tabellenform ist eine Abstraktion einer analogen Zerlegung von Punktefeldern in Teilfelder. [[pkbhsm 1]]
+- **Nepersche Streifen:** Der schottische Mathematiker John Neper (1550–1617) erfand ein Rechenmittel aus Holzstäben, dessen heutzutage einsetzbare Papierversion einerseits mit dem Malkreuz in Einklang zu bringen ist, andererseits jedoch ein schriftliches Verfahren darstellt. Stellenwertweise wird multipliziert und schließlich stellengerecht schräg addiert. [[pkbhsm 1]]
+- **Schriftliches Normalverfahren** [[pkbhsm 1]]
+
+Schriftliche Rechenverfahren sind Konventionen, die von den Schülern in der Regel nicht – oder nur bei starker Steuerung durch die Lehrerin – entdeckt werden können. [[pkbhsm 1]] Im Unterricht wurde der Multiplikator auch beim Malkreuz am rechten statt am linken Rand notiert, denn beim schriftlichen Rechnen steht der Multiplikator – der Vervielfacher – rechts. Es wurden auch Aufgaben eingestreut, bei denen sich die halbschriftlichen Strategien als mindestens genauso leistungsfähig erwiesen. Schließlich sollte der schriftliche Algorithmus nicht die Krönung, sondern eine Rechenmethode unter mehreren darstellen. [[pkbhsm 2]] [[pkbhsm 4]]
 
 > Jede Ziffer des zweiten Faktors muss mit jeder Ziffer des ersten Faktors multipliziert werden.
 
@@ -78,7 +80,7 @@ Zum Schluss addierst du die Zeilen: 140 + 42 = 182.
 
 ### Weitere Ideen
 - **Teilprodukte farbig markieren:** Malkreuz und Normalverfahren nebeneinander, gleiche Teilprodukte in derselben Farbe. [[pkbmsk8a 153]]
-- **Produktive Übungen mit Ziffernkarten:** Ziffern tauschen und die Auswirkungen auf die Produkte untersuchen. [[pkbmsk8a 153]]
+- **Produktive Übungen mit Ziffernkarten:** Ziffern tauschen und die Auswirkungen auf die Produkte untersuchen; dabei ziehen die Lernenden Rückschlüsse auf die Bedeutung der Stellenwerte. Empfohlen wird, bei diesen Übungen nicht auf die Ziffernkarten zu verzichten, da sie – anders als die bloße Notation auf dem Papier – ermutigen, verschiedene Aufgaben zu bilden und zu verändern. [[pkbmsk8a 153]]
 - **Anwendungen:** Preise, Wegstrecken, Verpackungseinheiten. [[ohne Beleg]]
 
 ## Spiele und Methoden

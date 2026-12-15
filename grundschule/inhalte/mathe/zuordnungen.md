@@ -36,13 +36,13 @@ In den Aufgaben zu „Unternehmungen in den Sommerferien“ steht der funktional
 Ein Kind ist mit 5 Jahren 1,10 m groß – mit 10 Jahren aber nicht 2,20 m: Doppelt so alt heißt nicht doppelt so groß. Auch bei Fahrpreisen mit Grundgebühr gilt keine Proportionalität. [[ohne Beleg]] Im Friseurbeispiel ist das nach Alter gestaffelte Angebot (10 Jahre 10 €, 11 Jahre 11 € …) ebenfalls ein Anlass zur Diskussion: „Das ist ja ungerecht, die Lea ist jetzt 11 Jahre und ich bin ja erst 10. Die Lea hat ja sogar viel kürzere Haare als ich und muss trotzdem mehr bezahlen.“ [[pkdfrivergl 2]]
 
 ### Mogelpackung oder Sonderangebot? [[pkepkmog 1]] [[pkepkmogm 1–2]] [[pkemige1 1]] [[pkepkgv 1]]
-Ware und Preis verhalten sich nur selten proportional zueinander (Mengenrabatt); auch verhält sich ein Geldwert nicht proportional wie etwa im Fall von Preisnachlässen beim Kauf größerer Mengen. Die primakom-Unterrichtseinheit „Mogelpackung oder Sonderangebot?“ (Klasse 4–5) greift das auf: „Ist es sinnvoll, die größere Packung zu kaufen, oder ist das vermeintliche Sonderangebot gar nicht günstiger?“ Ziel des Einstiegsgespräches ist, die Kinder darauf aufmerksam zu machen, dass oft ohne zu überprüfen angenommen wird, dass größere Verpackungen verhältnismäßig günstiger wären. Die Kinder arbeiten Vorgehensweisen für das Vergleichen von Preisen heraus und erstellen einen Leitfaden. Auf dem Arbeitsblatt M1 („Was würdest du kaufen? Begründe!“) werden z. B. Gummibärchen (200 g für 0,89 €, 1000 g für 3,99 €) und Pralinen (400 g für 4,80 €, 250 g für 2,30 €) verglichen. [[mat pkepkmogm:1]]
+Ware und Preis verhalten sich nur selten proportional zueinander (Mengenrabatt); auch verhält sich ein Geldwert nicht proportional wie etwa im Fall von Preisnachlässen beim Kauf größerer Mengen. Die primakom-Unterrichtseinheit „Mogelpackung oder Sonderangebot?“ (Klasse 4–5) greift das auf: „Ist es sinnvoll, die größere Packung zu kaufen, oder ist das vermeintliche Sonderangebot gar nicht günstiger?“ Ziel des Einstiegsgespräches ist, die Kinder darauf aufmerksam zu machen, dass oft ohne zu überprüfen angenommen wird, dass größere Verpackungen verhältnismäßig günstiger wären. Die Kinder arbeiten Vorgehensweisen für das Vergleichen von Preisen heraus und erstellen einen Leitfaden. Auf dem Arbeitsblatt M1 („Was würdest du kaufen? Begründe!“) werden Gummibärchen (200 g für 0,89 €, 1000 g für 3,99 €), Schokolade (5 × 40 g für 1,68 €, 100 g für 0,79 €), Pralinen (400 g für 4,80 €, 250 g für 2,30 €) und Honig (250 g für 2,59 €, 500 g für 3,99 €) verglichen – mal ist die größere, mal die kleinere Packung günstiger. [[mat pkepkmogm:1]]
 
 > Bei Rezepten für mehr Personen werden alle Zutaten mit derselben Zahl multipliziert.
 
 ## Typische Fehler
-### Aus PIKAS [[pkdfrihinw 2]]
-- Eine Aufgabe zum Preis je cm Körpergröße verlangt ggf. als Lösungsweg die Multiplikation zweier verschiedener Größen. Da dies mathematisch nicht möglich ist, sollte bei der Notation der Rechenaufgabe auf Größenbezeichnungen ganz verzichtet oder lediglich die für Geld verwendet werden.
+### Aus PIKAS
+- Eine Aufgabe zum Preis je cm Körpergröße verlangt ggf. als Lösungsweg die Multiplikation zweier verschiedener Größen. Da dies mathematisch nicht möglich ist, sollte bei der Notation der Rechenaufgabe auf Größenbezeichnungen ganz verzichtet oder lediglich die für Geld verwendet werden. [[pkdfrihinw 2]] Fachlich genauer: „0,08 € je cm“ ist eine zusammengesetzte Größe (€/cm); 148 cm · 0,08 €/cm = 11,84 € ist korrekt – nicht multiplizierbar sind nur zwei Größen wie cm und € ohne Bezug aufeinander. In der Grundschule wird deshalb 148 · 8 ct = 1184 ct gerechnet. [[ohne Beleg]]
 
 ### Weitere
 - Es wird addiert statt vervielfacht (3 Hefte 6 €, 6 Hefte 9 €). [[ohne Beleg]]
@@ -75,10 +75,10 @@ Eine **Tabelle** hilft dir, den Überblick zu behalten.
 ### Aus primakom [[pkepkmog 1]]
 - **Warentisch:** 6–8 verschiedene, mit ihrem Preis gekennzeichnete Waren aus der Lebenswelt der Kinder, von denen mal die kleinere und mal die größere Packung den niedrigeren Grundpreis hat. In Gruppen berechnen, ob die kleinere oder die größere Verpackung billiger ist; alle „Mogelpackungen“ zur Verdeutlichung auf einem Extratisch platzieren. [[mat pkepkmogm:1]]
 
-### Aus PIKAS [[pkdfrihinw 2]] [[pkdfrivergl 2, 4]]
+### Aus PIKAS [[pkdfrivergl 2, 4]]
 - **Beim Friseur:** Einstieg mit dem Werbeflyer („ein Angebot, das ihr nicht ablehnen könnt“), Körpergröße messen, Preis berechnen und vergleichen; Pikos Forscherfragen in Gruppen bearbeiten. [[mat pkdfriang:1]]
-- **Preisangebote recherchieren:** Als Hausaufgabe Preisangebote von verschiedenen Friseuren am Wohnort oder im Netz einholen und in der Folgestunde vergleichen; zunächst eine Zeile der Vergleichstabelle gemeinsam bearbeiten. [[pkdfrihinw 1]]
-- **Aufgaben „Schnipp-Schnapp“:** geschlossenere Aufgaben zum Übersetzen in ein mathematisches Modell, mit Tippkarten. [[mat pkdfriaufg:1]]
+- **Preisangebote recherchieren:** Als Hausaufgabe Preisangebote von verschiedenen Friseuren am Wohnort oder im Netz einholen und in der Folgestunde vergleichen; zunächst eine Zeile der Vergleichstabelle gemeinsam bearbeiten. Werden die vier abgebildeten Preislisten genutzt, diese ausschneiden, damit die Kinder nicht durch die Fülle an Informationen überfordert werden. [[pkdfrihinw 1]]
+- **Aufgaben „Schnipp-Schnapp“ und „Bei welchem Friseur waren diese Kinder?“:** geschlossenere, eindeutig lösbare Aufgaben zum Übersetzen in ein mathematisches Modell bzw. zur Informationsentnahme, mit Tipps. Lösungswege sind vielfältig: Ob Paula größer als Murat ist, lässt sich durch Division, über eine Schließtabelle oder durch Vergleich ermitteln (Murat zahlt 11,84 €, Paula 16 ct mehr, also ist sie 2 cm größer). [[mat pkdfriaufg:1]] [[pkdfrihinw 2]]
 - **Eigenes „Lockangebot“ entwickeln** und auf Plakaten präsentieren – z. B. mit einem Preis nach der Anzahl der Buchstaben im Namen. [[pkdfrivergl 3]]
 
 ### Weitere Ideen

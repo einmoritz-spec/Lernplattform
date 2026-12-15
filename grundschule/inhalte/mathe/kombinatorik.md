@@ -42,8 +42,10 @@ Zentrale Fragen zur Klassifizierung:
 ### Zählen mit System: Strategien [[pkdgeldinfo 2]]
 Kinder entwickeln eigene Ordnungen: Möglichkeiten **von klein nach groß** oder **von groß nach klein** sortieren oder aus den Möglichkeiten des vorherigen Falls ableiten („Weniger wird mehr“). Eine effektive Möglichkeit, die auch Kinder oft eigenständig entwickeln und nutzen, um alle Aufgaben zu finden, ist das **systematische Aufschreiben in einer Liste**, beispielsweise geordnet nach dem ersten Faktor einer Malaufgabe. [[pkdzzbasis 2]]
 
-### Kombinatorik und Wahrscheinlichkeit [[pkddhwbasis 1]] [[pkdgsup2 1–2]]
-Zum Beispiel sollten Kinder imstande sein, die Anzahl der Möglichkeiten, mit zwei Würfeln eine 7 zu würfeln, herauszufinden, um dessen Auftrittswahrscheinlichkeit im Vergleich zu anderen Augensummen einschätzen zu können. In Partnerarbeit kann diskutiert werden, ob beispielsweise die Kombination „Eins und Drei“ die gleiche ist wie „Drei und Eins“ – Würfelkarten in zwei verschiedenen Farben (eine Farbe für Würfel 1 und die andere für Würfel 2) machen den Unterschied sichtbar. Siehe [Zufall und Wahrscheinlichkeit](#/thema/mathe/zufall).
+### Kombinatorik und Wahrscheinlichkeit
+Die Kinder sollen „die Anzahl verschiedener Möglichkeiten im Rahmen einfacher kombinatorischer Aufgabenstellungen“ bestimmen können. Zum Beispiel sollten Kinder imstande sein, die Anzahl der Möglichkeiten, mit zwei Würfeln eine 7 zu würfeln, herauszufinden, um dessen Auftrittswahrscheinlichkeit im Vergleich zu anderen Augensummen einschätzen zu können. [[pkddhwbasis 1]]
+
+Die gefundenen Kombinationsmöglichkeiten für die Summe zweier Würfelzahlen werden als Begründung für die unterschiedlichen Wahrscheinlichkeiten beim Würfeln mit zwei Würfeln herangezogen – so wird deutlich, warum beim vorher gespielten Würfelspiel zumeist die Bank gewonnen hat; dabei unterscheiden die Kinder zwischen dem Würfeln mit einem und mit zwei Würfeln. In Partnerarbeit kann diskutiert werden, ob beispielsweise die Kombination „Eins und Drei“ die gleiche ist wie „Drei und Eins“ – Würfelkarten in zwei verschiedenen Farben (eine Farbe für Würfel 1 und die andere für Würfel 2) machen den Unterschied sichtbar. [[pkdgsup2 1–2]] Siehe [Zufall und Wahrscheinlichkeit](#/thema/mathe/zufall).
 
 > Wichtig ist, die Vollständigkeit der Lösungen begründen zu können und Dopplungen bzw. Mehrfachzählungen auszuschließen.
 
@@ -80,8 +82,8 @@ Ordne deine Lösungen – dann vergisst du keine. Hast du einen **Trick**?
 - **Geschenke für Piko:** „Finde möglichst viele verschiedene Möglichkeiten, wie die Geschenke für Piko aussehen könnten und male sie an. Schneide deine Möglichkeiten aus und ordne sie möglichst schlau. Erkläre, wie du möglichst viele verschiedene Verpackungen gefunden hast. Hast du einen Trick? Überprüfe, ob du alle Verpackungen gefunden hast.“ Mit Legematerial Schachtel und Geschenkband. [[mat pkdpikogesch:1]]
 - **Geburtstagstorte für Piko:** drei Etagen in drei Sorten, als Erweiterung mit Kerze oder Piko; statt Legematerial in Papierform eignen sich auch Legosteine zum Bauen der Torte. [[mat pkdpikotorte:1]]
 - **Geburtstagsfotos mit Pikos Freunden:** Anordnungen von drei Personen mit Legematerial finden. [[mat pkdpikofoto:1]]
-- **Summen aus Würfelzahlen:** alle Möglichkeiten finden und mit Würfelkarten in zwei Farben im Sitzkreis strukturieren. [[mat pkdgsab3:1]]
-- **Plakat mit Tipps und Tricks** zum geschickten Finden aller Kombinationsmöglichkeiten; eigene kombinatorische Aufgaben erfinden. [[pkdwkombi 1]]
+- **Summen aus Würfelzahlen:** alle Möglichkeiten finden (Würfel zum Nachlegen bereitstellen, Tippkarten nutzen) und mit Würfelkarten in zwei Farben im Sitzkreis strukturieren; zuerst stellen Kinder vor, die nicht alle Möglichkeiten gefunden haben, leistungsstärkere ergänzen fehlende Möglichkeiten und Begründungen. Abschließend: „Auf welche Zahl würdest du tippen, um beim Würfeln mit zwei Würfeln zu gewinnen?“ [[mat pkdgsab3:1]] [[pkdgsup2 1–2]]
+- **Plakat mit Tipps und Tricks** zum geschickten Finden aller Kombinationsmöglichkeiten; Herangehensweisen thematisieren (Legematerialien, Zeichnungen, Tabellen oder Baumdiagramme), Lösungen zunächst durch Ausprobieren, später zunehmend systematisch finden, auf Vollständigkeit überprüfen; Aufgaben variieren bzw. eigene kombinatorische Aufgaben erfinden. [[pkdwkombi 1]]
 
 ### Weitere Ideen
 - **Anziehpuppen:** Papierpuppen mit Kleidung – alle Kombinationen legen. [[ohne Beleg]]

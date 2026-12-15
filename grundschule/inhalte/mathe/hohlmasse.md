@@ -75,10 +75,11 @@ Ein Trinkpäckchen hat 200 ml. Wie viele Trinkpäckchen braucht man für einen L
 - **Mathe-Konferenzen:** Die Kinder arbeiten zunächst alleine, wobei sie sich aussuchen können, mit welcher Aufgabe sie beginnen. Dann melden sie sich zu einer Mathe-Konferenz an und führen diese durch. [[pkdkdsup2 2]]
 - **Fächerübergreifend:** Das Thema kann dazu genutzt werden, dass es z. B. im Sachunterricht aufgegriffen wird und die Kinder so noch mehr über das Thema erfahren. [[pkdkdsbasis 2]]
 
-### Aus primakom [[pkepkums 1]] [[pkepkgv 1]]
-- **Umschüttversuch I:** Zwei gleiche Ausgangsgefäße (z. B. 0,5-l-PET-Flaschen, bei denen der Hals abgeschnitten wird) werden mit der gleichen Menge Wasser gefüllt. Der Inhalt des ersten wird in ein schmales Gefäß (z. B. Reagenzglas), der des zweiten in ein breites Gefäß (z. B. Blumentopfuntersetzer) umgefüllt. In welchem Gefäß ist mehr Wasser? In Gruppen nachvollziehen, so oft wie nötig wiederholen.
-- **Umschüttversuch II:** Ein Gefäß steht auf seinem Boden, ein zweites, gleiches Gefäß wird gekippt festgehalten; in beide wird Wasser gefüllt, sodass der Wasserstand gleich hoch ist. In welchem ist mehr Wasser? Das Zurückkippen bringt die Auflösung.
-- **Eintauchexperimente** mit dem 1000er-Würfel (1 l) und dem 1er-Würfel (1 ml) aus dem Dienes-Material.
+### Aus primakom
+- **Umschüttversuch I:** Zwei gleiche Ausgangsgefäße (z. B. 0,5-l-PET-Flaschen, bei denen der Hals abgeschnitten wird) werden mit der gleichen Menge Wasser gefüllt. Der Inhalt des ersten wird in ein schmales Gefäß (z. B. Reagenzglas), der des zweiten in ein breites Gefäß (z. B. Blumentopfuntersetzer) umgefüllt. In welchem Gefäß ist mehr Wasser? Die Lehrkraft führt den Versuch vor, mehrere Kinder äußern ihre Vermutungen; dann in Gruppen nachvollziehen, so oft wie nötig wiederholen. [[pkepkums 1]]
+- **Umschüttversuch II:** Ein Gefäß steht auf seinem Boden, ein zweites, gleiches Gefäß wird gekippt festgehalten; in beide wird Wasser gefüllt, sodass der Wasserstand gleich hoch ist. In welchem ist mehr Wasser? Das Zurückkippen bringt die Auflösung. [[pkepkums 1]]
+- **Erkenntnisse übertragen:** Auf einem Arbeitsblatt sind aus 3 gezeichneten Gefäßen zwei auszuwählen, in denen gleich viel Wasser ist; die Erkenntnisse aus den Versuchen müssen nun gedanklich angewandt werden. [[pkepkums 1]]
+- **Eintauchexperimente** mit dem 1000er-Würfel (1 l) und dem 1er-Würfel (1 ml) aus dem Dienes-Material: Da viele Messbecher trichterförmig und daher die Skalen nicht proportional sind, ist es naheliegender, Gegenstände als Stützpunkte zu thematisieren, die von ihrer Form her eher für gedankliche Vergleiche geeignet sind. [[pkepkgv 1]]
 
 ### Weitere Ideen
 - **Litersammlung:** Verpackungen mit Mengenangaben ordnen. [[ohne Beleg]]

@@ -58,8 +58,8 @@ Die schriftliche Subtraktion knüpft an die halbschriftliche Strategie „**Stel
 
 Im Unterrichtsmaterial wird das schriftliche Entbündelungs-Verfahren der verwandten halbschriftlichen Strategie ‚Stellenweise mit Wechseln‘ (‚Wechsel-Trick‘) gegenübergestellt, das Auffüll-Verfahren der Strategie ‚stellengerecht Ergänzen‘. Für das Entbündeln sollten Zehner-System-Blöcke (Dienes-Material) und die Strich-Punkt-Darstellung, für das Ergänzen der Rechenstrich als ‚Forschermittel‘ genutzt werden. Der Forscherauftrag lautet: „Was ist gleich? Was ist verschieden?“ [[pkbbi2 4–5]]
 
-### Nicht immer schriftlich [[pkbsr 2]] [[pkbsasm 7]]
-Beispielsweise bietet es sich bei der Aufgabe 701 – 698 an, die halbschriftliche Strategie des Ergänzens zu nutzen (von 698 bis zur 701 fehlen 3), anstatt das schriftliche Verfahren zu nutzen, das bei dieser Aufgabe durch den zweimal erforderlichen Übertrag vergleichsweise aufwendig und fehleranfällig ist. Das schriftliche Rechnen stellt dabei keinesfalls die „beste“ Methode dar.
+### Nicht immer schriftlich
+Diese Fähigkeit, aufgabenbezogen eine geeignete Rechenmethode (Kopfrechnen, halbschriftliches Rechnen oder schriftliches Rechnen) auszuwählen, wird flexibles Rechnen genannt. Dabei gibt es keine Methode, die grundsätzlich gegenüber den anderen Methoden bevorzugt werden sollte (auch nicht das schriftliche Rechnen). Beispielsweise bietet es sich bei der Aufgabe 701 – 698 an, die halbschriftliche Strategie des Ergänzens zu nutzen (von 698 bis zur 701 fehlen 3), anstatt das schriftliche Verfahren zu nutzen, das bei dieser Aufgabe durch den zweimal erforderlichen Übertrag vergleichsweise aufwendig und fehleranfällig ist. [[pkbsr 2]] Das schriftliche Rechnen stellt dabei keinesfalls die „beste“ Methode dar. Das halbschriftliche Rechnen ist zudem eine wichtige Basiskompetenz für das spätere algebraische Denken und Rechnen. [[pkbsasm 7]]
 
 > Bei der schriftlichen Subtraktion gibt es verschiedene Verfahren. Es sollte das im Unterricht verwendete Verfahren genutzt werden.
 
@@ -99,13 +99,13 @@ Reicht es oben nicht, **wechselst** du: Aus einem Hunderter werden 10 Zehner. Od
 - ★★★ Lege mit Ziffernkarten 1 bis 6 zwei dreistellige Zahlen. Finde das größte Ergebnis. => z. B. 654 − 123 = 531
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkbpsub 1–16]]
-- **Vom Wechsel-Trick zum Entbündeln:** Der „eigene Weg“ eines Kindes, das die Strategie „Stellenweise mit Wechseln/Eintauschen“ genutzt hat, wird dem schriftlichen Verfahren des Entbündelns gegenübergestellt; Forscherauftrag: „Was ist gleich? Was ist verschieden?“ [[mat pkbabentb:1]]
-- **Vom Ergänzen-Trick zum Auffüllen:** Alternativ wird die Strategie „stellengerecht Ergänzen“ am Rechenstrich dem Auffüll-Verfahren gegenübergestellt. [[mat pkbabauff:1]]
-- **Farbige Markierungen:** rot: weggenommen, grün: gewechselt/eingetauscht, blau: verbleibender Rest = Ergebnis. Gleiches und Verschiedenes markieren die Kinder mit anderen Farben (z. B. braun und orange).
-- **Forscherbericht und Mathe-Konferenz:** Die Kinder schreiben ihre Entdeckungen auf und tauschen sich in Mathe-Konferenzen aus.
-- **Elternbrief:** Eltern bitten, ihrem Kind nicht das selbst erlernte Verfahren beizubringen. [[mat pkbeentb:1]] [[mat pkbeauff:1]]
-- **Flexibles Rechnen anschließen:** Die Kinder sollen erkennen, dass der neue schriftliche Algorithmus kein „Königsweg“ ist.
+### Aus PIKAS
+- **Vom Wechsel-Trick zum Entbündeln:** Der „eigene Weg“ eines Kindes, das die Strategie „Stellenweise mit Wechseln/Eintauschen“ genutzt hat, wird dem schriftlichen Verfahren des Entbündelns gegenübergestellt; Forscherauftrag: „Was ist gleich? Was ist verschieden?“ Ziel: Die Kinder erkennen, dass beide Male stellenweise „gewechselt“ wird. Beispiel 526 − 283: „2 Zehner − 8 Zehner geht nicht. Ich wechsele eine Hunderterplatte gegen 10 Zehner-Stangen. Dann kann ich weiter rechnen: 12 Zehner bis 8 Zehner gleich 4 Zehner.“ Die Lehrperson entscheidet sich für eines der beiden Verfahren. [[mat pkbabentb:1]] [[pkbpsub 2–4]]
+- **Vom Ergänzen-Trick zum Auffüllen:** Alternativ wird die Strategie „stellengerecht Ergänzen“ am Rechenstrich dem Auffüll-Verfahren gegenübergestellt. Beim Ergänzen bzw. Auffüllen deutet man jede Subtraktionsaufgabe als Ergänzungsaufgabe: statt 526 − 283 wird 283 + __ = 526 gerechnet; der Subtrahend wird zum Minuenden „aufgefüllt“, beginnend bei den Einern. Ziel: Die Kinder erkennen, dass beide Male stellenweise „ergänzt“ wird. [[mat pkbabauff:1]] [[pkbpsub 7–8]]
+- **Farbige Markierungen:** rot: weggenommen, grün: gewechselt/eingetauscht, blau: verbleibender Rest = Ergebnis. Gleiches und Verschiedenes markieren die Kinder mit anderen Farben (z. B. braun und orange). Die Kinder bearbeiten immer beide Seiten derselben Aufgabe im Zusammenhang; weitere Aufgaben steigern die Überträge (782 − 134 und 357 − 249: ein Übertrag; 932 − 478: zwei Überträge). [[pkbpsub 3–7]]
+- **Forscherbericht und Mathe-Konferenz:** Die Kinder schreiben ihre Entdeckungen auf und tauschen sich in Mathe-Konferenzen aus. [[pkbpsub 14]]
+- **Elternbrief:** Eltern bitten, ihrem Kind nicht das selbst erlernte Verfahren beizubringen; die Informationspapiere stellen jeweils eines der beiden Verfahren vor und vergleichen es mit dem früher vorgeschriebenen Erweiterungs-Verfahren. [[mat pkbeentb:1]] [[mat pkbeauff:1]] [[pkbpsub 1]]
+- **Flexibles Rechnen anschließen:** Die Kinder sollen erkennen, dass der neue schriftliche Algorithmus kein „Königsweg“ ist. [[pkbpsub 16]]
 
 ### Weitere Ideen
 - **Tauschbörse mit Spielgeld:** 1-€-Münzen in 10-ct-Münzen tauschen und so Minusaufgaben lösen. [[ohne Beleg]]

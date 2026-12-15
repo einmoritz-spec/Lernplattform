@@ -52,11 +52,12 @@ Beim Lesen hilft die Gliederung in Dreiergruppen: 407 253 → „vierhundertsieb
 > Der Abstand, der optisch gleich aussieht, umfasst im höheren Zahlenraum einen deutlich größeren Zahlbereich.
 
 ## Typische Fehler
-### Aus der Standortbestimmung [[pkbormio 1–2]] [[pkbor1000 3–6]]
-- Beim Übertragen aus der Stellenwerttafel wird nicht gebündelt, wenn mehr als 9 Elemente in einem Stellenwert liegen.
-- Die Bedeutung der Striche auf dem Zahlenstrahl (Skalierung, Anfangs- und Endwert) ist unklar.
-- Zahlen werden nur nach dem Wert der Ziffern, ungeachtet ihres Stellenwertes, geordnet.
-- Nachbarzahlen, deren Angabe einen Stellenwertübergang erfordert, werden nicht oder falsch notiert.
+### Aus der Standortbestimmung
+- Beim Übertragen aus der Stellenwerttafel wird nicht gebündelt, wenn mehr als 9 Elemente in einem Stellenwert liegen. [[pkbormio 1]] [[pkbor1000 4]]
+- Bei der Übersetzung ins Zahlsymbol werden keine Nullen notiert; Zahlen werden in die einzelnen Ziffern statt in Stellenwerte zerlegt. [[pkbor1000 3–4]]
+- Die Bedeutung der Striche auf dem Zahlenstrahl (Skalierung, Anfangs- und Endwert) ist unklar; es wird nicht erkannt, ob Zahlen genau eingetragen werden können. [[pkbormio 2]] [[pkbor1000 5]]
+- Zahlen werden nur nach dem Wert der Ziffern, ungeachtet ihres Stellenwertes, geordnet. [[pkbor1000 6]]
+- Nachbarzahlen, deren Angabe einen Stellenwertübergang erfordert, werden nicht oder falsch notiert. [[pkbor1000 7]]
 
 ### Weitere
 - Nullen werden beim Schreiben vergessen (Fünfzigtausendsieben → 5 007). [[ohne Beleg]]
