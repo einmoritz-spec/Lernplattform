@@ -183,8 +183,6 @@ function vorschlaege(t) {
   if (verb.length >= 3) add("zuordnen", { text: verb.map(p => p.w + " = " + p.h).join("\n") }, "Fachwörter");
   // 4. Wörter des Themas üben
   if (tPaare.length >= 6) {
-    const nomen = tPaare.filter(p => /^[A-ZÄÖÜ]/.test(p.w) && p.w.length <= 9).slice(0, 6).map(p => p.w);
-    if (nomen.length >= 4) add("buchstabensalat", { woerter: nomen.join(", ") }, tName);
     if (!SPEZIAL[key]?.some(s => s[0] === "abc")) add("abc", { woerter: (tPaare.length >= 12 ? tPaare.slice(6, 12) : tPaare.slice(-6)).map(p => p.w).join(", ") }, tName);
   }
   // 5. Werken: eigenes Werkstück einschätzen
