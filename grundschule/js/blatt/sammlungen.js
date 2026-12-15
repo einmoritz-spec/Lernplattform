@@ -60,12 +60,15 @@ function kvSammlung(id) {
 }
 
 /* ---------- Arbeitsblätter (Duden Basiswissen Deutsch): fertige Blätter aus mehreren Bausteinen, je Bereich ---------- */
-const KL_REIHE = ["1/2", "1", "2", "3", "4"];
+const KL_REIHE = ["1/2", "1", "2", "2/3", "3", "4", "2–4"];
 const klSort = l => [...new Set(l.filter(Boolean))].sort((a, b) => KL_REIHE.indexOf(a) - KL_REIHE.indexOf(b));
-const abBlaetter = (fach, bereich) => (fach === "bewertung" ? (bereich === "Tests" ? AB.BWGS_TESTS || [] : []) : fach === "material" ? (AB.BWGS_KLASSE || []).filter(x => x.bereich === bereich) : fach !== "deutsch" ? [] : (AB.BWGS || []).filter(x => x.bereich === bereich))
+/* Mathe: Duden „150 Rechenübungen“ (AB.DRE) */
+const abBlaetter = (fach, bereich) => (fach === "bewertung" ? (bereich === "Tests" ? AB.BWGS_TESTS || [] : []) : fach === "material" ? (AB.BWGS_KLASSE || []).filter(x => x.bereich === bereich) : fach === "mathe" ? (AB.DRE || []).filter(x => x.bereich === bereich) : fach !== "deutsch" ? [] : (AB.BWGS || []).filter(x => x.bereich === bereich))
   .filter(x => !AB.quelleAus?.(x.q || "bwgs")).map(x => ({ ...x, aufgaben: x.aufgaben.filter(a => !AB.bausteinAus?.(a.typ)) })).filter(x => x.aufgaben.length);
 function abSammlung(id) {
   const [fach, bereich] = id.slice(3).split("/"), bl = abBlaetter(fach, bereich), rg = fach === "deutsch" ? AB.regelnIn?.(bereich) || [] : [], fb = fach === "deutsch" && bereich === "Sprache untersuchen" ? AB.fachbegriffItems?.() || [] : [];
+  const mrg = fach === "mathe" ? AB.mregelnIn?.(bereich) || [] : [];
+  if (fach === "mathe") return mSammlung(id, bereich, bl, mrg);
   const ka = fach === "deutsch" && !AB.bausteinAus?.("kurzaufgaben") ? AB.kurzaufgabenGruppen?.(bereich) || [] : [], nKa = ka.reduce((n, g) => n + g.items.length, 0);
   if (!bl.length && !rg.length && !fb.length && !nKa) return null;
   const grNamen = [...new Set(bl.map(x => x.gruppe))];
@@ -82,6 +85,26 @@ function abSammlung(id) {
       ...(nKa ? [{ name: "Kurzaufgaben", sterne: true, gruppen: ka }] : []),
       ...(rg.length ? [{ name: "Regeln", gruppen: [...new Set(rg.map(r => r.gruppe))].map(g => ({ name: g, items: rg.filter(r => r.gruppe === g).map(r => ({ id: "r:" + r.id, q: r.q, name: r.titel, tag: "Regel", typ: "regel", d: { regel: r.id },
         such: ("regel merke merkkasten " + r.titel + " " + r.text + " " + AB.ohneWortartMarken(r.bsp) + " " + g).toLowerCase() })) })).concat(fb.length ? [{ name: "Fachbegriffe", items: fb }] : []) }] : [])] };
+}
+
+/* Mathe: Blätter = Buchseite (Merkkasten + Übungen); Einzelne Aufgaben = die Übungen; Regeln = die Merkkästen */
+function mSammlung(id, bereich, bl, mrg) {
+  if (!bl.length && !mrg.length) return null;
+  const grNamen = [...new Set([...bl.map(x => x.gruppe), ...mrg.map(r => r.gruppe)])];
+  const suchA = a => (a.name + " " + (a.d.anw || "") + " " + JSON.stringify(a.d).replace(/[{}"\[\]:,]+/g, " ")).toLowerCase();
+  /* Kartenzeile ohne Seitenzahl (die steht nur in der Herkunft auf dem Blatt): „Merkkasten · 2 Aufgaben“ */
+  const umfang = auf => { const n = auf.filter(a => a.typ !== "mregel").length, m = auf.some(a => a.typ === "mregel"); return [m ? "Merkkasten" : "", n ? (n === 1 ? "1 Aufgabe" : n + " Aufgaben") : ""].filter(Boolean).join(" · "); };
+  const blatt = x => { const auf = x.aufgaben.filter(a => !AB.bausteinAus?.(a.typ)); return auf.length ? { id: "b" + x.nr, q: x.q, name: x.titel, sub: umfang(auf), kl: x.klasse,
+    typ: auf[0].typ, d: auf[0].d, bs: auf.map(a => ({ typ: a.typ, d: a.d })), titel: x.titel, such: (x.titel + " " + x.gruppe + " " + auf.map(suchA).join(" ")).toLowerCase() } : null; };
+  const einzeln = x => x.aufgaben.filter(a => a.typ !== "mregel" && !AB.bausteinAus?.(a.typ)).map((a, i) => ({ id: "a" + x.nr + "." + i, q: x.q, name: a.name, sub: x.titel, kl: x.klasse, typ: a.typ, d: a.d, such: (suchA(a) + " " + x.titel).toLowerCase() }));
+  const regel = r => ({ id: "r:" + r.id, q: r.q, name: r.titel, sub: r.gruppe || "", kl: r.kl, tag: "Regel", typ: "mregel", d: { r: r.id, herkunft: AB.DRE_QUELLE + ", S. " + r.s },
+    such: ("regel merke merkkasten " + r.titel + " " + (r.text || "") + " " + r.gruppe).toLowerCase() });
+  const gruppen = f => grNamen.map(g => ({ name: g, items: bl.filter(x => x.gruppe === g).flatMap(f).filter(Boolean) }));
+  const kls = klSort(bl.map(x => x.klasse));
+  return { id, q: "dre", name: "Arbeitsblätter", fach: "mathe", bereich, kl: kls.length > 1 ? kls[0] + "–" + kls[kls.length - 1].replace(/^2–/, "") : kls[0] || "", quelle: "Duden", n: bl.length,
+    themen: grNamen.join(", "), blaetter: true,
+    ansichten: [...(bl.length ? [{ name: "Blätter", gruppen: gruppen(x => [blatt(x)]) }, { name: "Einzelne Aufgaben", gruppen: gruppen(einzeln) }] : []),
+      ...(mrg.length ? [{ name: "Regeln", gruppen: grNamen.map(g => ({ name: g, items: mrg.filter(r => r.gruppe === g).map(regel) })).filter(g => g.items.length) }] : [])].map(a => ({ ...a, gruppen: a.gruppen.filter(g => g.items.length) })).filter(a => a.gruppen.length) };
 }
 
 const cache = new Map();
@@ -105,6 +128,7 @@ AB.bibExtra = fach => {
   if (fach === "material") for (const b of [...new Set((AB.BWGS_KLASSE || []).map(x => x.bereich))]) if (AB.sammlung("ab:material/" + b)) zu(b).zeilen.push({ art: "sammlung", id: "ab:material/" + b });
   if (fach === "bewertung" && AB.BWGS_TESTS?.length && AB.sammlung("ab:bewertung/Tests")) zu("Tests").zeilen.push({ art: "sammlung", id: "ab:bewertung/Tests" });
   if (fach === "mathe") for (const t of TA) if (AB.sammlung(t.id)) zu(t.bereich).zeilen.push({ art: "sammlung", id: t.id });
+  if (fach === "mathe") for (const b of [...new Set((AB.DRE || []).map(x => x.bereich))]) if (AB.sammlung("ab:mathe/" + b)) zu(b).zeilen.push({ art: "sammlung", id: "ab:mathe/" + b });
   for (const [k, es] of kvGruppen()) { if (!k.startsWith(fach + "/")) continue;
     if (es.length >= 2) zu(es[0].ort.bereich).zeilen.push({ art: "sammlung", id: "kv:" + k }); else zu(es[0].ort.bereich).zeilen.push({ art: "blatt", e: es[0] }); }
   if (!AB.bausteinAus?.("material")) for (const e of AB.materialEintraege?.() || []) { const o = e.ort; if (!o || o.ta || o.thema || o.fach !== fach || AB.materialAus?.(e)) continue; zu(o.bereich, o.neu ? o : {}).zeilen.push({ art: "blatt", e }); }

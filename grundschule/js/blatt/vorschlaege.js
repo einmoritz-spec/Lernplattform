@@ -178,6 +178,9 @@ function vorschlaege(t) {
   // 2b. Fertige Duden-Arbeitsblätter zum Thema (mehrere Bausteine je Karte; höchstens 6, damit es nicht überladen wird)
   if (t.fach === "deutsch") for (const x of (AB.BWGS || []).filter(x => x.thema === t.id && !x.test && typeof x.nr === "number" && !AB.quelleAus?.(x.q || "bwgs")).slice(0, 6))
     out.push({ typ: x.aufgaben[0].typ, d: x.aufgaben[0].d, unter: "Duden-Arbeitsblatt · Kl. " + x.klasse, titel: x.titel, bs: x.aufgaben, bwgs: x.nr });
+  // 2c. Mathe: fertige Rechenblätter (Merkkasten + Übungen) aus „150 Rechenübungen“, nur wenn das Buch eingeblendet ist; höchstens 4
+  if (t.fach === "mathe" && !AB.quelleAus?.("dre")) for (const x of (AB.DRE || []).filter(x => x.thema === t.id).slice(0, 4))
+    out.push({ typ: x.aufgaben[0].typ, d: x.aufgaben[0].d, unter: "Rechenblatt · Kl. " + x.klasse, titel: x.titel, bs: x.aufgaben, ref: x.nr });
   // 3. Fachwörter erklären
   const verb = ws.filter(p => p.w.length <= 22 && p.h.length <= 34).slice(0, 6);
   if (verb.length >= 3) add("zuordnen", { text: verb.map(p => p.w + " = " + p.h).join("\n") }, "Fachwörter");

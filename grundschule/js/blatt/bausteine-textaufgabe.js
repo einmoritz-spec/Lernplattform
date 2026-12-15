@@ -2,7 +2,10 @@
 (() => {
 "use strict";
 const { satz, txt, txtBreite, S, FARBE, baustein, lineatur } = AB;
-const DATA = () => AB.TEXTAUFGABEN || [];
+/* Duden „Textaufgaben 4. Klasse“ und die Textaufgaben aus „150 Rechenübungen“ (AB.DRE_TEXT, nur wenn das Buch eingeblendet ist) */
+const DATA = () => [...(AB.TEXTAUFGABEN || []), ...(AB.DRE_TEXT && !AB.quelleAus?.("dre") ? AB.DRE_TEXT : [])];
+const RECHNUNG = id => AB.TA_RECHNUNG?.[id] || AB.DRE_RECHNUNG?.[id];
+const quelleVon = id => (AB.DRE_TEXT || []).some(x => x[0] === id) ? AB.DRE_QUELLE : QUELLE;
 const ohneSeite = t => String(t).replace(/^S\.\s*\d+(\s*[–-]\s*\d+)?\s+/, "");
 AB.taOhneSeite = ohneSeite;
 const QUELLE = "Quelle: Duden – Textaufgaben 4. Klasse";
@@ -86,7 +89,7 @@ const pfeilbild = (art, w, o) => art === "strahl" ? strahl(w, o) : kette(w, o);
 AB.taPfeil = pfeilbild;
 
 baustein("textaufgabe", {
-  name: "Textaufgabe", klasse: "4", kat: "mathe", nummer: true, liste: { name: "Eigene Textaufgabe", vor: { aufgabe: "eigen" } }, ic: "M5 4h14v16H5zM8 8h8M8 11h8M8 14h4M13 16h3",
+  name: "Textaufgabe", klasse: "4", kat: "mathe", nummer: true, anw: "", liste: { name: "Eigene Textaufgabe", vor: { aufgabe: "eigen" } }, ic: "M5 4h14v16H5zM8 8h8M8 11h8M8 14h4M13 16h3",
   such: "textaufgabe textaufgaben sachaufgabe sachaufgaben duden rechnung antwort antwortsatz überschlag pfeilbild kapitänsaufgabe geld längen gewichte rauminhalte zeit abschlusstest",
   neu: () => ({ lin: klassenLin(), aufgabe: "s06-1", rechnen: "auto", hoehe: 0, kaesten: 0, umkehr: true, neben: "auto", bild: true, antwort: true, nr: "" }),
   f: [
@@ -112,7 +115,8 @@ baustein("textaufgabe", {
     const size = c.size, fam = c.fam;
     const bildOk = T && T[7] && d.bild !== false;
     // Nummer wie bei allen Aufgaben: automatisch fortlaufend (aus mit „Aufgaben nummerieren“), eigene Nummer überschreibt
-    const nr = c.nr ? (String(d.nr || "").trim() || c.nr) : "";
+    // mit Aufgabenstellung steht die Nummer dort (layout.js), nicht noch einmal am Text
+    const nr = c.nr && !(d.anw || "").trim() ? (String(d.nr || "").trim() || c.nr) : "";
     const nn = nr ? AB.nummer(nr, c) : null;
     const tx0 = nn ? nn.w : 0, tw = c.w - tx0;
     const lay = "frage";
@@ -160,7 +164,7 @@ baustein("textaufgabe", {
       y += size * .5 + 1.5;
       if (art === "karo") {
         // Lösungsblatt: Rechenweg in die Kästchen (bei Bedarf in zwei Spalten, notfalls mehr Zeilen)
-        const rw = c.loes && AB.TA_RECHNUNG?.[d.aufgabe] ? rechenweg(AB.TA_RECHNUNG[d.aufgabe], wF, Math.max(1, Math.round(h / 5)), fam) : null;
+        const rw = c.loes && RECHNUNG(d.aufgabe) ? rechenweg(RECHNUNG(d.aufgabe), wF, Math.max(1, Math.round(h / 5)), fam) : null;
         // Lösungsblatt: nur so viele Kästchen wie nötig
         const k = S.rechenKaro(0, y, wF, rw ? rw.zeilen * 5 : h); svg += k.svg + (rw ? S.g(0, y, rw.svg) : ""); y += k.h + 3;
       }
@@ -185,7 +189,7 @@ baustein("textaufgabe", {
       svg += S.g(lw, y, Lz.svg + (c.loes && T && T[6] ? AB.loesAufLinien(T[6], Lz, art, { ...c, w: c.w - lw }) : ""));
       y += Lz.h + 2;
     }
-    if (d.quelle && T) { svg += txt(0, y + size * .3528 * .7, QUELLE, { fam, size: size * .62, farbe: FARBE.grau }); y += size * .3528 * 1.1; }
+    if (d.quelle && T) { svg += txt(0, y + size * .3528 * .7, quelleVon(T[0]), { fam, size: size * .62, farbe: FARBE.grau }); y += size * .3528 * 1.1; }
     return { h: y, svg, zieh, zonen: nn ? [{ t: "nr", x: -.5, y: 0, w: nn.w - 1, h: size * .3528 * 1.25 }] : [] };
   },
 });
@@ -412,7 +416,7 @@ AB.B.textaufgabe.word = async (d, c, W) => {
   const out = [];
   let bw = 0, bh = 0;
   if (bildOk) { const r = T[8] || .75; bw = Math.min(c.w * .3, 50); bh = bw * r; if (bh > 40) { bh = 40; bw = bh / r; } }
-  const nr = c.nr ? (String(d.nr || "").trim() || c.nr) : "";
+  const nr = c.nr && !(d.anw || "").trim() ? (String(d.nr || "").trim() || c.nr) : "";
   const lay = "frage", [info, frage] = lay === "fliess" ? [text, ""] : infoFrage(text0);
   const infoT = lay === "liste" ? saetzeUntereinander(info).split("\n").filter(Boolean).map(z => "• " + z).join("\n") : lay === "fliess" ? text : gliedere(d, info);
   const abs = [...(info ? W.text((nr ? nr + ")  " : "") + infoT, {}) : []), ...(frage ? [W.p([{ t: (!info && nr ? nr + ")  " : "") + frage, b: true }], { vor: 2 })] : [])];

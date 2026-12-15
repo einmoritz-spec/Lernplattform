@@ -870,6 +870,9 @@ function baustein(typ, def) {
   def = ohneDoppel(def);
   // Bausteine mit Aufgabenstellung (anw in den Startwerten) zeigen sie auch an – sonst fehlt sie auf dem Blatt
   if (def.anw === undefined && def.neu) { try { if (def.neu().anw !== undefined) def = { ...def, anw: "" }; } catch { } }
+  /* Inhalte aus einem Buch (d.buch): fest wie im Buch, Erzeugen lässt sie stehen – erst Neu würfeln oder
+     eine Einstellung, die neu erzeugt, gibt sie frei (AB.genFrei) */
+  if (def.gen) { const g = def.gen; def = { ...def, gen(d, ...r) { if (d && d.buch) return; return g.call(this, d, ...r); } }; }
   B[typ] = { typ, ...def };
 }
 /* Eigene Einträge: Jeder Baustein kann mit def.eigen die Option „Eigene Einträge“ bekommen.

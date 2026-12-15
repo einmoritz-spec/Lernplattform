@@ -356,7 +356,7 @@ function anPlatzAnpassen(b, pz) {
   if (!f) return;
   const w = pz.bf * (seiteL(L.seiten[pz.seite]).cw + ABSTAND) - ABSTAND, c0 = AB.ctxBasis(doc), min = f.min ?? 1, n0 = +b[f.k] || min;
   const max = Math.min(f.max ?? 40, pz.neben ? Math.max(n0 * 2, n0 + 4) : n0);
-  const hoehe = n => { b[f.k] = n; if (f.gen && def.gen) def.gen(b); return AB.rendere(b, AB.ctxBaustein(c0, b, w), 1).h; };
+  const hoehe = n => { b[f.k] = n; if (f.gen && def.gen) { delete b.buch; def.gen(b); } return AB.rendere(b, AB.ctxBaustein(c0, b, w), 1).h; };
   let n = n0;
   if (hoehe(n) > pz.h) { while (n > min && hoehe(n - 1) > pz.h) n--; if (n > min) n--; }
   else if (pz.neben) while (n < max && hoehe(n + 1) <= pz.h) n++;
@@ -544,7 +544,8 @@ const kontextName = () => "";
 function baueReiter() {}
 function reiterWechseln() { bandPop?.zu(); baueBand(); panelZeigen(); }
 const kannWuerfeln = b => !!(B[b.typ]?.gen && B[b.typ].f?.some(f => f.t === "wuerfel"));
-function wuerfeln(b) { if (!kannWuerfeln(b)) return false; delete b.zugSig; delete b.tx; B[b.typ].gen(b); return true; }
+AB.genFrei = d => { if (d) delete d.buch; };
+function wuerfeln(b) { if (!kannWuerfeln(b)) return false; delete b.zugSig; delete b.tx; delete b.buch; B[b.typ].gen(b); return true; }
 function alleWuerfeln(nurIds) {
   const liste = nurIds ? doc.bs.filter(b => nurIds.has(b.id)) : doc.bs.filter(b => !b.fest);
   if (!liste.some(kannWuerfeln)) { meldung(nurIds ? "Hier gibt es nichts zu würfeln" : "Keine Aufgaben zum Würfeln"); return; }
@@ -777,7 +778,7 @@ function mehrPanel(box, ed) {
   const listen = bs.map(b => B[b.typ]?.f || []);
   const gemein = (listen[0] || []).filter(f => f.k && ["wahl", "an", "zahl", "lin"].includes(f.t) && !f.wenn && typeof f.o !== "function" && listen.every(l => l.some(g => sig(g) === sig(f))));
   const genK = new Set(gemein.filter(f => f.gen).map(f => f.k));
-  const prox = new Proxy(bs[0], { set: (t, k, v) => { for (const b of bs) { b[k] = v; if (genK.has(k)) B[b.typ].gen?.(b); } return true; } });
+  const prox = new Proxy(bs[0], { set: (t, k, v) => { for (const b of bs) { b[k] = v; if (genK.has(k)) { delete b.buch; B[b.typ].gen?.(b); } } return true; } });
   const alleStufen = bs.every(b => B[b.typ]?.stufen), alleBreite = bs.every(b => !B[b.typ]?.umbruch);
   const bf0 = bruch(bs[0]), gleicheBreite = bs.every(b => Math.abs(bruch(b) - bf0) < .005);
   const st0 = bs[0].stufe, gleicheStufe = bs.every(b => b.stufe === st0);
@@ -993,11 +994,13 @@ const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric",
 
 /* ---------- Baustein-Verzeichnis: ausblenden (nur dort wieder einblenden) und endgültig löschen (nur dort) ---------- */
 let bbZ = lsGet("abBausteine", { aus: [], weg: [] });
-bbZ.buecher ||= [];
+bbZ.buecher ||= []; bbZ.buecherAn ||= [];
 AB.buecherAus = () => bbZ.buecher;
-/* ganzes Buch (oder Heft einer Reihe, „bmleh:Waldfibel“) aus- bzw. einblenden */
+AB.buecherAn = () => bbZ.buecherAn;
+/* ganzes Buch (oder Heft einer Reihe, „bmleh:Waldfibel“) aus- bzw. einblenden; Bücher mit standardAus merken sich das Einblenden */
 function buchSetze(id, an) {
-  bbZ.buecher = bbZ.buecher.filter(x => x !== id); if (!an) bbZ.buecher.push(id);
+  bbZ.buecher = bbZ.buecher.filter(x => x !== id); bbZ.buecherAn = bbZ.buecherAn.filter(x => x !== id);
+  if (AB.quelleStandardAus?.(id)) { if (an) bbZ.buecherAn.push(id); } else if (!an) bbZ.buecher.push(id);
   bbSpeichern(); AB.sammlungLeeren?.(); bsVorschauCache?.clear?.();
 }
 const bbSpeichern = () => lsSet("abBausteine", bbZ);
@@ -1076,7 +1079,7 @@ function buecherIn(h) {
   h.onclick = e => {
     const an = e.target.closest("[data-bbans] button"); if (an) { bbAns = an.dataset.v; return bausteineIn(h); }
     const f = e.target.closest("[data-bbbf] button"); if (f) { bbBF = f.dataset.v; return buecherIn(h); }
-    if (e.target.closest("[data-bq-alle]")) { bbZ.buecher = []; bbSpeichern(); AB.sammlungLeeren?.(); bsVorschauCache.clear(); return neu(); }
+    if (e.target.closest("[data-bq-alle]")) { bbZ.buecher = []; bbZ.buecherAn = (AB.QUELLEN || []).filter(q => q.standardAus).map(q => q.id); bbSpeichern(); AB.sammlungLeeren?.(); bsVorschauCache.clear(); return neu(); }
     const ag = e.target.closest("[data-bq]"); if (ag) { buchSetze(ag.dataset.bq, AB.quelleAus(ag.dataset.bq)); return neu(); }
     const k = e.target.closest("[data-qbuch]"); if (k) buchDetail(k.dataset.qbuch, neu);
   };
@@ -1449,10 +1452,11 @@ function sammlungPopup(cfg, o = {}) {
   if (o.ans) ans = Math.max(0, cfg.ansichten.findIndex(a => a.name === o.ans));
   const alleItems = () => cfg.ansichten.flatMap(a => a.gruppen.flatMap(g => g.items));
   const gew = new Set(cfg.vorwahl ? alleItems().map(x => x.id) : []);
-  const KLR = ["1/2", "1", "2", "3", "4"];
+  const KLR = ["1/2", "1", "2", "2/3", "3", "4", "2–4"];
   const kls = [...new Set(cfg.ansichten.flatMap(a => a.gruppen.flatMap(g => [g.kl, ...g.items.map(x => x.kl)]).filter(Boolean)))].sort((a, b) => KLR.indexOf(a) - KLR.indexOf(b));
   /* „1/2“ passt zu Blattklasse 1 und 2 */
-  const klPasst = (x, k) => !k || !x || x === k || x.split("/").includes(k) || k.split("/").includes(x);
+  const klTeile = x => { const m = String(x).match(/^(\d)–(\d)$/); return m ? Array.from({ length: m[2] - m[1] + 1 }, (_, i) => String(+m[1] + i)) : String(x).split("/"); };
+  const klPasst = (x, k) => !k || !x || x === k || klTeile(x).includes(k) || klTeile(k).includes(x);
   { const bk = String(doc?.s?.klasse || ""); if (kls.length > 1 && bk) kl = kls.find(k => k === bk) || kls.find(k => klPasst(k, bk)) || ""; }
   const viele = alleItems().length > 8;
   const ov = document.createElement("div"); ov.className = "ab-satz-bg";
@@ -1471,7 +1475,7 @@ function sammlungPopup(cfg, o = {}) {
   const bildVon = x => { const e = cfg.ref && AB.materialSatz(x.d.blatt); return AB.materialBild(e ? AB.materialBlatt(e, x.d.seite, rv, rf) : x.id); };
   const karte = x => `<button class="ab-satz-k${gew.has(x.id) ? " an" : ""}${x.tag === "Wissen" ? " zeile" : ""}" data-id="${esc(x.id)}">${x.typ === "material"
       ? `<span class="ab-satz-bild" style="aspect-ratio:1/${x.r}"><img src="${bildVon(x)}" alt="" loading="lazy" draggable="false"></span>`
-      : `<span class="ab-satz-bild vs${x.bs ? " seite" : ""}" data-vs="${esc(x.id)}"></span>`}<i class="ab-satz-haken"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>${x.tag ? `<em class="ab-satz-tag ${esc(x.tag.toLowerCase().replace(/[^a-zäöü]/g, ""))}">${esc(x.tag)}</em>` : ""}${esc(x.name)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ""}</button>`;
+      : `<span class="ab-satz-bild vs${x.bs ? " seite" : ""}" data-vs="${esc(x.id)}"></span>`}<i class="ab-satz-haken"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><b>${x.tag ? `<em class="ab-satz-tag ${esc(x.tag.toLowerCase().replace(/[^a-zäöü]/g, ""))}">${esc(x.tag)}</em>` : ""}${kls.length > 1 ? klName(x.name, x.kl) : esc(x.name)}</b>${x.sub ? `<small>${esc(x.sub)}</small>` : ""}</button>`;
   const fuss = () => {
     const n = gew.size, vis = sicht(), alle = vis.length && vis.every(x => gew.has(x.id)), mat = alleItems().filter(x => gew.has(x.id)).every(x => x.typ === "material" || x.bs);
     const al = $('[data-sa="alle"]', ov), weg = alle || (!cfg.vorwahl && n > 0 && vis.length > 12);
@@ -2963,7 +2967,7 @@ function anzahlZiehen(ev, b, f, richtung) {
   // vorhandene Aufgaben behalten, nur neue dazu bzw. hinten weg
   const fassung = n => {
     if (n === n0) return b0;
-    const c = JSON.parse(JSON.stringify(b0)); c[f.k] = n; delete c.zugSig; def.gen?.(c);
+    const c = JSON.parse(JSON.stringify(b0)); c[f.k] = n; delete c.zugSig; delete c.buch; def.gen?.(c);
     for (const key of Object.keys(c)) { const a = c[key], alt = b0[key]; if (!Array.isArray(a) || !Array.isArray(alt) || alt.length !== n0 || a.length !== n) continue; c[key] = n > n0 ? [...alt.map(x => JSON.parse(JSON.stringify(x))), ...a.slice(n0)] : alt.slice(0, n); }
     return c;
   };
@@ -3016,7 +3020,7 @@ function rasterFeld(d, f) {
 function bindeFelder(box, d, istBaustein) {
   const def = istBaustein && !wahlFrei ? B[d.typ] : null;
   const ziel = el => el.dataset.ziel === "doc" ? doc : d;
-  const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) def.gen(d); };
+  const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) { delete d.buch; def.gen(d); } };
   const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen);
     if (k === "teileWahl") { const z = ziel(el); z.teile = v !== "aus"; if (v !== "aus") z.teileArt = v; } else ziel(el)[k] = v;
     if (k === "klasse" && !istBaustein && AB.KLASSE_BLATT?.[v]) { Object.assign(doc.s, AB.KLASSE_BLATT[v]); AB.setzeLinEigen(doc.s); }
@@ -3047,12 +3051,12 @@ function bindeFelder(box, d, istBaustein) {
   $$("[data-mehrliste]", box).forEach(seg => seg.onclick = e => {
     const bt = e.target.closest("button"); if (!bt) return; merken();
     const k = seg.dataset.mehrliste, set = new Set(d[k] || []); set.has(bt.dataset.v) ? set.delete(bt.dataset.v) : set.add(bt.dataset.v);
-    if (!set.size) return; d[k] = [...set]; if (def?.gen) def.gen(d); geaendert(true);
+    if (!set.size) return; d[k] = [...set]; if (def?.gen) { delete d.buch; def.gen(d); } geaendert(true);
   });
   $$(".ab-seg[data-stufe]", box).forEach(seg => seg.onclick = e => {
     const bt = e.target.closest("button"); if (!bt || !def?.stufen) return;
     merken(); const v = bt.dataset.v; Object.assign(d, JSON.parse(JSON.stringify(def.stufen[v]))); d.stufe = v; d.niveau = { leicht: 1, mittel: 2, knifflig: 3 }[v];
-    if (def.gen) def.gen(d); geaendert(true);
+    delete d.buch; if (def.gen) def.gen(d); geaendert(true);
   });
   $$(".ab-seg[data-breite]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); const fm = minBruch(d), v = +bt.dataset.v; d.bf = Math.max(v, fm); delete d.br; if (v < fm) meldung("Schmaler geht dieser Baustein nicht sinnvoll"); geaendert(true); });
   $$(".ab-seg[data-mehr]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d[seg.dataset.mehr] = { ...(d[seg.dataset.mehr] || {}), [bt.dataset.v]: !d[seg.dataset.mehr]?.[bt.dataset.v] }; geaendert(true); });
@@ -3072,7 +3076,7 @@ function bindeFelder(box, d, istBaustein) {
   // Auswahl mit Kategorien und Suche
   $$("[data-katwahl]", box).forEach(bt => bt.onclick = () => {
     const f = artTrennen(def?.f || [], d).find(x => x.k === bt.dataset.katwahl && x.t === "katwahl"); if (!f) return;
-    katPopup(bt, typeof f.o === "function" ? f.o(d) : f.o, d[f.k], v => { merken(); d[f.k] = v; if (f.gen && def.gen) def.gen(d); if (istBaustein && d.typ) kopfFuerBogen(d); geaendert(true); });
+    katPopup(bt, typeof f.o === "function" ? f.o(d) : f.o, d[f.k], v => { merken(); d[f.k] = v; if (f.gen && def.gen) { delete d.buch; def.gen(d); } if (istBaustein && d.typ) kopfFuerBogen(d); geaendert(true); });
   });
   // Tabellenraster
   $$("[data-zelle]", box).forEach(inp => inp.oninput = () => { const [r, c] = inp.dataset.zelle.split(",").map(Number); merken(true); d.zellen[r][c] = inp.value; geaendert(false); });
@@ -3104,7 +3108,7 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "hoch") verschiebe(d.id, -1);
     else if (a === "runter") verschiebe(d.id, 1);
     else if (a === "weg") entferne(d.id);
-    else if (a === "wuerfel") { merken(); delete d.zugSig; delete d.tx; def.gen(d); geaendert(true); }
+    else if (a === "wuerfel") { merken(); delete d.zugSig; delete d.tx; delete d.buch; def.gen(d); geaendert(true); }
     else if (a === "suchselRi") { merken(); d.ri = [...bt.dataset.v]; def.gen(d); geaendert(true); }
     else if (a === "suchselGroesse") { merken(); d.groesse = +bt.dataset.v; def.gen(d); geaendert(true); }
     else if (a === "hochladen") { const r = await bildHochladen(); if (r) { merken(); Object.assign(d, r); geaendert(true); } }

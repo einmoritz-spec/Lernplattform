@@ -29,11 +29,17 @@ def teilen(x):
     return l
 saetze = lambda x: [s for s in ([x] if "{" in x else []) + teilen(norm(x.replace("\\n", " "))) if s]
 texte = set()
-for f in glob.glob("js/blatt/*.js") + glob.glob("js/blatt/bwgs/*.js") + glob.glob("js/blatt/ssf/*.js") + glob.glob("js/blatt/mmg/*.js"):
+ohneM = lambda t: re.sub(r"\{c\|([^}]*)\}", r"\1", t.replace("**", ""))
+for f in glob.glob("js/blatt/dre/*.js"):   # Duden „150 Rechenübungen“: Merkkästen (Titel, Text, weitere Absätze p) – Beispiele bleiben deutsch
+    s = open(f, encoding="utf8").read()
+    texte.update(ohneM(x) for x in re.findall(r'\btitel:\s*"([^"]+)"', s))
+    texte.update(ohneM(x) for x in re.findall(r'\b(?:text|p):\s*"([^"]+)"', s) if not x.startswith("a)") and "\\n" not in x)
+    texte.update(ohneM(x) for x in re.findall(r'const (?!QU\b)[A-Z0-9]+ = "([A-ZÄÖÜ][^"]{20,})"', s))
+for f in glob.glob("js/blatt/*.js") + glob.glob("js/blatt/bwgs/*.js") + glob.glob("js/blatt/ssf/*.js") + glob.glob("js/blatt/mmg/*.js") + glob.glob("js/blatt/dre/*.js"):
     if "sprachen" in f: continue
     s = open(f, encoding="utf8").read()
     texte.update(re.findall(r'anw:\s*"([^"]+)"', s))
-    texte.update(re.findall(r'\btab\("([^"]+)"', s))   # ssf/blaetter.js: Tabellen-Aufgaben tab(anw, …)
+    if "/ssf/" in f: texte.update(re.findall(r'\btab\("([^"]+)"', s))   # ssf/blaetter.js: Tabellen-Aufgaben tab(anw, …)
     for m in re.finditer(r'[A-Z_]*(?:ANW|FRAGE)[A-Z_]*\s*=\s*[\[{](.*?)[\]}];', s, re.S):
         texte.update(x for x in re.findall(r'"([^"]{6,})"', m.group(1)) if x[0].isupper())
     texte.update(re.findall(r'text:\s*(?:d\s*=>\s*)?(?:[^"]*\?\s*)?"([A-ZÄÖÜ][^"]{8,}[.?!])"', s) if "erklaer" in f else [])
@@ -68,6 +74,10 @@ try:
    if(def.stufen) for(const st of Object.values(def.stufen)){ const b={...JSON.parse(JSON.stringify(basis)),...JSON.parse(JSON.stringify(st))}; delete b.anw; probe(typ,b); }
  }
  for(const t of AB.themenBausteine||[]) for(const e of (Array.isArray(t.eintraege)?t.eintraege:(typeof t.eintraege==='function'?t.eintraege():[]))){ const def=B[e.typ]; if(!def) continue; let b; try{ b={typ:e.typ,...(def.neu?def.neu():{}),...JSON.parse(JSON.stringify(e.d||{}))}; }catch{continue} add(b.anw); probe(e.typ,b); }
+ /* fertige Buchblätter (Duden 150 Rechenübungen): Aufträge und Merkkästen (Titel, Text, Absätze p) */
+ const ohneM=t=>String(t||'').replace(/\{c\|([^}]*)\}/g,'$1').replace(/\*\*/g,'');
+ for(const x of AB.DRE||[]) for(const a of x.aufgaben) add(a.d&&a.d.anw);
+ for(const r of Object.values(AB.MREGELN||{})){ add(ohneM(r.titel)); add(ohneM(r.text)); for(const z of r.bsp||[]) if(z&&z.p) add(ohneM(z.p)); }
  for(const v of AB.VORLAGEN||[]){ let l=v.doc?.bs||v.bs; try{ if(typeof l==='function') l=l(); }catch{l=[]} for(const b of (Array.isArray(l)?l:[])) add(b.anw); }
  return [...out];
 }"""
