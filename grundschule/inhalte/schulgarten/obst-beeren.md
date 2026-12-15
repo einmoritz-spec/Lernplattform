@@ -17,11 +17,11 @@ Für Unterricht, der auf Anschauung und Erprobung setzt, und für fächerübergr
 - Beim Schulbasar oder Weihnachtsmarkt werden Gelees, Marmeladen, Nüsse oder Trockenfrüchte verkauft.
 - Bei der Sortenwahl bedenken: Fällt die Haupternte in die **Sommerferien**, kann niemand ernten.
 
-### Große und kleine Obstbäume [[lkb 98–99]]
-Bei der Anlage fragt man zuerst: Wann kann ich mit einem nennenswerten Ertrag rechnen?
-- **Spindelbüsche** sind bis 3 m hohe Obstbäume auf **schwach wachsenden Unterlagen**, die in ihrer Form an eine Spindel erinnern. Erste Erträge kommen 2 bis 3 Jahre nach der Pflanzung. Im Erwerbsobstbau und im kleinen Hausgarten spielen sie die wichtigste Rolle.
-- **Hochstämme** stehen auf **stark wachsenden Unterlagen**. Die erste, bescheidene Ernte kommt frühestens nach 10 Jahren. Sie werden bevorzugt auf einer Obstwiese gepflanzt.
-- Für die ersten Schritte im Schulgarten empfiehlt das Buch ein **Bäumchen auf schwach wachsender Unterlage**: Es blüht eventuell schon ein Jahr nach der Pflanzung und ist für Beobachtungen leicht zugänglich. Für kleinere Kirschbäume (Pflanzabstand ab 4 m) wird die Unterlage GiSelA 5 empfohlen, Ertrag nach etwa 5 Jahren.
+### Große und kleine Obstbäume
+Bei der Anlage fragt man zuerst: Wann kann ich mit einem nennenswerten Ertrag rechnen? [[lkb 98]]
+- **Spindelbüsche** sind bis 3 m hohe Obstbäume auf **schwach wachsenden Unterlagen**, die in ihrer Form an eine Spindel erinnern. Erste Erträge kommen 2 bis 3 Jahre nach der Pflanzung. Im Erwerbsobstbau und im kleinen Hausgarten spielen sie die wichtigste Rolle. [[lkb 98]]
+- **Hochstämme** stehen auf **stark wachsenden Unterlagen**. Die erste, bescheidene Ernte kommt frühestens nach 10 Jahren. Sie werden bevorzugt auf einer Obstwiese gepflanzt. [[lkb 98]]
+- Für die ersten Schritte im Schulgarten empfiehlt das Buch ein **Bäumchen auf schwach wachsender Unterlage**: Es blüht eventuell schon ein Jahr nach der Pflanzung und ist für Beobachtungen leicht zugänglich. Für kleinere Kirschbäume (Pflanzabstand ab 4 m) wird die Unterlage GiSelA 5 empfohlen, Ertrag nach etwa 5 Jahren. [[lkb 98]]
 
 | | Schwach wachsende Unterlage (z. B. M9) | Stark wachsende Unterlage |
 |---|---|---|
@@ -34,12 +34,12 @@ Bei der Anlage fragt man zuerst: Wann kann ich mit einem nennenswerten Ertrag re
 | Standfestigkeit | braucht immer einen Pfahl | nach 5 Jahren standfest |
 | Baumscheibe | von Wildkräutern freihalten | keine nötig |
 | Ernte | einfach, vom Boden aus | mit Apfelpflücker (mühsam) oder Leiter (gefährlich) |
-| Pflege | regelmäßiger Schnitt | Verjüngung etwa alle 5 Jahre |
+| Pflege | regelmäßiger Schnitt | Verjüngung etwa alle 5 Jahre [[lkb 99]] |
 
-### Bestäubung und Sortenwahl [[lkb 98–99]]
-**Äpfel sind auf Fremdbestäubung angewiesen**, sonst entwickeln sie keine Früchte. Meist stehen im Umkreis von 300 m weitere Apfelbäume. Wenn nicht, müssen mehrere Sorten gepflanzt werden, die sich gegenseitig den Pollen „spenden“. Rat gibt der örtliche Obst- und Gartenbauverein oder eine gute Baumschule, die auch weiß, welche Sorten regional geeignet sind.
+### Bestäubung und Sortenwahl [[lkb 98]]
+**Äpfel sind auf Fremdbestäubung angewiesen**, sonst entwickeln sie keine Früchte. Meist stehen im Umkreis von 300 m weitere Apfelbäume. Wenn nicht, müssen mehrere Sorten gepflanzt werden, die sich gegenseitig den Pollen „spenden“. Rat gibt der örtliche Obst- und Gartenbauverein oder eine gute Baumschule, die auch weiß, welche Sorten regional geeignet sind. [[lkb 99]]
 - Damit die Sortenwahl keine Einzelentscheidung wird, kann eine **Apfelverkostung** stattfinden. [[mat 4.15]] Im Lerngarten des Buches war die Sorte „Rubinola“ der klare Favorit.
-- Im Schulgarten ohne Pflanzenschutzmittel eignen sich vor allem Sorten, die **wenig anfällig für Pilzkrankheiten** sind.
+- Im Schulgarten ohne Pflanzenschutzmittel eignen sich vor allem Sorten, die **wenig anfällig für Pilzkrankheiten** sind. [[lkb 99]]
 
 ### Einen Obstbaum pflanzen [[lkb 99–101]]
 Pflanzzeit ist in der Regel der **Herbst**. Die Bäume bilden vor dem Austrieb im Frühling schon Faserwurzeln und wachsen schneller an. Die Anleitung gilt für **wurzelnackte** Bäume aus Baumschule oder Versand. Containerpflanzen gibt es ganzjährig, sie sind deutlich teurer. [[mat 4.16]]
@@ -60,12 +60,12 @@ Nach dem Pflanzschnitt wird die Krone in den nächsten Jahren aufgebaut: vor jed
 - **Einen Zweig wegschneiden:** Die Klinge nahe am Ast führen, es bleibt ein kleiner Wulst (Astring), der schnell überwächst.
 - **Einen Ast absägen:** in drei Schritten, damit die Rinde am Stamm unverletzt bleibt.
 
-### Ernte und Verwertung [[lkb 100–101]]
-Die erste Ernte an jungen Bäumen sollte angemessen gefeiert werden, der kleine Ertrag gibt zumindest eine Kostprobe für alle.
-- **Richtig pflücken:** Äpfel und Birnen vorsichtig zur Seite oder nach oben drücken, die andere Hand hält den Zweig. Reife Früchte brechen an der „Sollbruchstelle“ zwischen Zweig und Stiel ab, und es brechen möglichst wenige Ästchen.
+### Ernte und Verwertung
+Die erste Ernte an jungen Bäumen sollte angemessen gefeiert werden, der kleine Ertrag gibt zumindest eine Kostprobe für alle. [[lkb 100]]
+- **Richtig pflücken:** Äpfel und Birnen vorsichtig zur Seite oder nach oben drücken, die andere Hand hält den Zweig. Reife Früchte brechen an der „Sollbruchstelle“ zwischen Zweig und Stiel ab, und es brechen möglichst wenige Ästchen. [[lkb 100]]
 - An erster Stelle steht der **Frischverzehr**. Bei großen Mengen kann man dörren, Apfelringe herstellen [[mat 4.18]], Birnenhutzeln machen oder Saft pressen.
-- Äpfel lassen sich je nach Sorte am längsten **lagern**: kühler Platz und regelmäßige Kontrolle. Früchte mit Faulstellen müssen anfangs zweimal pro Woche herausgelesen werden, weil die Fäulnis auf andere übergreift.
-- Warum ungespritzte Äpfel schneller faulen: Fäulnis entsteht durch **Pilze**, deren Fäden (Hyphen) in die Frucht eindringen. Fungizide Spritzmittel verhindern das Auskeimen der Sporen, aber es bleiben immer Reste der Gifte in oder an den Früchten.
+- Äpfel lassen sich je nach Sorte am längsten **lagern**: kühler Platz und regelmäßige Kontrolle. Früchte mit Faulstellen müssen anfangs zweimal pro Woche herausgelesen werden, weil die Fäulnis auf andere übergreift. [[lkb 100]]
+- Warum ungespritzte Äpfel schneller faulen: Fäulnis entsteht durch **Pilze**, deren Fäden (Hyphen) in die Frucht eindringen. Fungizide Spritzmittel verhindern das Auskeimen der Sporen, aber es bleiben immer Reste der Gifte in oder an den Früchten. [[lkb 101]]
 
 ### Beerenobst: Vitamin-C-Bomben [[lkb 101–102]]
 Obst enthält Vitamine, Mineralstoffe, Ballaststoffe, sekundäre Pflanzenstoffe und Kohlenhydrate, die ihm die Süße geben. Beerenobst ist bei Kindern äußerst beliebt und enthält viel mehr Vitamin C als Äpfel und Birnen. Man isst es am besten **roh**, direkt von der Hand in den Mund. Das klappt gut, wenn die Sträucher entlang der Wege stehen.
@@ -98,9 +98,9 @@ Alltagssprachlich sind Beeren kleine, saftige, meist intensiv gefärbte Früchte
 - Eine Kultur startet mit je sechs Pflanzen von etwa vier Sorten. Im nächsten Jahr bewerten die Kinder Geschmack, Ertrag und Wüchsigkeit, die bevorzugten Sorten werden vermehrt. Besonders schmackhaft sind „Lambada“ und „Senga Sengana“.
 - Spätestens im 3. Jahr lässt der Ertrag nach, dann zieht das Erdbeerbeet um.
 
-### Himbeeren und Brombeeren [[lkb 103–104]]
-- **Himbeeren** sind Wald(rand)pflanzen. Sie brauchen ständige Bodenbedeckung mit Mulch, einen sonnigen bis halbschattigen Standort und eine **Rankhilfe** (Drahtspalier). Pflanzen kauft man oder gewinnt sie durch Ausläufer. Pflanzzeit Herbst oder zeitiges Frühjahr, Abstand **1,5 m** zwischen den Reihen und **0,4 m** zwischen den Pflanzen. Die jungen Ruten werden auf vier bis fünf Augen zurückgeschnitten, später bleiben vier junge Ruten pro Pflanze, die angebunden werden.
-- **Sorten und Ferien:** Frühtragende Sorten wie „Meeker“, „Willamette“ oder „Tulameen“ kann man in günstigen Lagen ab Anfang Juli ernten. Beginnen die Sommerferien nicht regelmäßig im August, sind **herbsttragende Sorten** wie „Autumn Bliss“ besser: Sie wachsen ohne Stütze, brauchen weniger Pflege und bekommen keine Rutenkrankheit, denn die Ruten tragen noch im selben Jahr und werden nach der letzten Ernte Ende Oktober bodennah abgeschnitten. Sie schmecken aber nicht so aromatisch.
+### Himbeeren und Brombeeren [[lkb 104]]
+- **Himbeeren** sind Wald(rand)pflanzen. Sie brauchen ständige Bodenbedeckung mit Mulch, einen sonnigen bis halbschattigen Standort und eine **Rankhilfe** (Drahtspalier). Pflanzen kauft man oder gewinnt sie durch Ausläufer. Pflanzzeit Herbst oder zeitiges Frühjahr, Abstand **1,5 m** zwischen den Reihen und **0,4 m** zwischen den Pflanzen. Die jungen Ruten werden auf vier bis fünf Augen zurückgeschnitten, später bleiben vier junge Ruten pro Pflanze, die angebunden werden. [[lkb 103]]
+- **Sorten und Ferien:** Frühtragende Sorten wie „Meeker“, „Willamette“ oder „Tulameen“ kann man in günstigen Lagen ab Anfang Juli ernten. Beginnen die Sommerferien nicht regelmäßig im August, sind **herbsttragende Sorten** wie „Autumn Bliss“ besser: Sie wachsen ohne Stütze, brauchen weniger Pflege und bekommen keine Rutenkrankheit, denn die Ruten tragen noch im selben Jahr und werden nach der letzten Ernte Ende Oktober bodennah abgeschnitten. Sie schmecken aber nicht so aromatisch. [[lkb 103]]
 - **Brombeeren** stellen ähnliche Standortansprüche, der Abstand zwischen den Pflanzen beträgt mindestens 1 m. Sie tragen an den **zweijährigen Trieben**. Pro Pflanze bleiben zwei (höchstens vier) neue Triebe, die am Rankgerüst mehrfach befestigt werden. [[mat 4.25]] Im Herbst werden sie auf etwa 3 m gekürzt, die Seitentriebe auf zwei Knospen. Alte, abgetragene Triebe werden nach der Ernte bodennah abgeschnitten. Jungpflanzen gibt es im Container, oder man vermehrt sie durch Absenker. Empfehlenswert sind „Theodor Reimers“ (Ernte Ende Juli bis Mitte September) und die späte stachellose „Oregon Thornless“ (August bis Oktober).
 
 ### Johannisbeeren, Stachelbeeren und Jostabeeren [[lkb 104]]
@@ -112,20 +112,20 @@ Die Beeren reifen etwa zum Johannistag (24. Juni), im Norden und in höheren Lag
 - Das Buch hält **Sträucher** für schulgartengeeigneter als Stämmchen: preiswerter, robuster, ohne Anbinden. Vermehrung meist durch Steckhölzer oder Absenker.
 - Empfohlene Sorten: Johannisbeeren „Jonkheer van Tets“ (rot, früh), „Junifer“ (rot, spät), „Rosalinn“ (rosa) und „Weiße Versailler“ (weiß). Bei Stachelbeeren sind mehltauunempfindliche Sorten wie „Invicta“, „Hinnonmäki“ oder „Redeva“ eine gute Wahl.
 
-### Beeren des Gartens [[gaf 22–23]]
-Beerenobst ist gesund, recht einfach in der Pflege und selbst in kleinen Gärten findet sich leicht noch eine freie Ecke – kein Wunder, dass es bei Hobbygärtnerinnen und -gärtnern so beliebt ist.
+### Beeren des Gartens
+Beerenobst ist gesund, recht einfach in der Pflege und selbst in kleinen Gärten findet sich leicht noch eine freie Ecke – kein Wunder, dass es bei Hobbygärtnerinnen und -gärtnern so beliebt ist. [[gaf 22]]
 
-**Und was ist mit der Erdbeere?** Eine der beliebtesten Beeren ist die Erdbeere. Doch aus botanischer Sicht ist sie gar keine Beere, sondern zählt zu den sogenannten **Sammelnussfrüchten**. Die kleinen gelben Punkte der Erdbeere sind die wirklichen Einzelfrüchte. Es handelt sich um kleine Nüsschen, die die Samen der Erdbeere bilden und mit der sie sich fortpflanzen kann. Das rote Fruchtfleisch der Erdbeere dient lediglich zur Verbreitung der Samen. Fachleute nennen so etwas eine **Scheinfrucht**. Um es noch verwirrender zu machen: Erdbeeren gehören zur Familie der Rosengewächse. Somit haben sie viel mehr Ähnlichkeit mit Hagebutten als etwa mit einer Johannisbeere, deren Frucht sich aus einem einzigen Fruchtknoten bildet.
+**Und was ist mit der Erdbeere?** Eine der beliebtesten Beeren ist die Erdbeere. Doch aus botanischer Sicht ist sie gar keine Beere, sondern zählt zu den sogenannten **Sammelnussfrüchten**. Die kleinen gelben Punkte der Erdbeere sind die wirklichen Einzelfrüchte. Es handelt sich um kleine Nüsschen, die die Samen der Erdbeere bilden und mit der sie sich fortpflanzen kann. Das rote Fruchtfleisch der Erdbeere dient lediglich zur Verbreitung der Samen. Fachleute nennen so etwas eine **Scheinfrucht**. Um es noch verwirrender zu machen: Erdbeeren gehören zur Familie der Rosengewächse. Somit haben sie viel mehr Ähnlichkeit mit Hagebutten als etwa mit einer Johannisbeere, deren Frucht sich aus einem einzigen Fruchtknoten bildet. [[gaf 23]]
 
 ### Erst weiß, später braun: Echter Mehltau [[gaf 21]]
 Echter Mehltau trübt regelmäßig die Freude an Gemüse, Obst und Co. Zu erkennen ist die Pilzkrankheit als weißer, später bräunlicher Belag, der auch die Früchte der Johannisbeere angreift. Als Sofortmaßnahme empfiehlt sich: Pflanze zurückschneiden. Die befallenen Teile aber nicht auf dem Kompost entsorgen, damit die Erreger nicht im Garten bleiben. Offiziell gelistete Pflanzenstärkungsmittel helfen außerdem unterstützend und vorbeugend gegen pilzliche Schaderreger. Beim Kauf von neuen Pflanzen am besten gleich auf mehltauresistente Sorten achten.
 
-### Säulenobst und Wildobst [[gaf 35–37]]
-Ein ordentlicher Obstbaum sollte in keinem Garten fehlen.
+### Säulenobst und Wildobst
+Ein ordentlicher Obstbaum sollte in keinem Garten fehlen. [[gaf 36]]
 
-**Essbarer Sichtschutz:** Viele Obstbäume brauchen Platz. Doch was tun, wenn es im heimischen Garten genau daran mangelt? Wer dennoch eine große Pflanzenvielfalt unterbringen will, sollte auf Säulenobst zurückgreifen. Kennzeichnend ist eine schlanke und aufrechte Wuchsform. Zudem fehlt die Krone. Aufgrund der begrenzten Größe ist der Ertrag in der Regel zwar geringer als bei einem „normalen“ Obstbaum, zum Naschen reicht es aber allemal. Neuere Züchtungen lassen sich übrigens auch in Kübeln kultivieren, sodass sie selbst für Terrassen und Balkone geeignet sind.
+**Essbarer Sichtschutz:** Viele Obstbäume brauchen Platz. Doch was tun, wenn es im heimischen Garten genau daran mangelt? Wer dennoch eine große Pflanzenvielfalt unterbringen will, sollte auf Säulenobst zurückgreifen. Kennzeichnend ist eine schlanke und aufrechte Wuchsform. Zudem fehlt die Krone. Aufgrund der begrenzten Größe ist der Ertrag in der Regel zwar geringer als bei einem „normalen“ Obstbaum, zum Naschen reicht es aber allemal. Neuere Züchtungen lassen sich übrigens auch in Kübeln kultivieren, sodass sie selbst für Terrassen und Balkone geeignet sind. [[gaf 37]]
 
-**Die wilde Verwandtschaft:** Neben den „klassischen“ Obstarten wie Apfel, Birne oder Zwetschge gibt es eine Vielzahl von Pflanzen mit genießbaren Früchten, die als „Wildobst“ bezeichnet werden. Für den Garten können diese Arten dennoch sehr interessant sein. Zum einen sind sie, wie etwa die Felsenbirne oder Apfelbeere, schön anzuschauen, zum anderen sind sie eine äußerst wertvolle Nahrungsquelle für Wildbienen und Insekten. Im Herbst und Winter stellen sie mit ihren Früchten zudem eine wichtige Nahrungsquelle für heimische Vogelarten dar.
+**Die wilde Verwandtschaft:** Neben den „klassischen“ Obstarten wie Apfel, Birne oder Zwetschge gibt es eine Vielzahl von Pflanzen mit genießbaren Früchten, die als „Wildobst“ bezeichnet werden. Für den Garten können diese Arten dennoch sehr interessant sein. Zum einen sind sie, wie etwa die Felsenbirne oder Apfelbeere, schön anzuschauen, zum anderen sind sie eine äußerst wertvolle Nahrungsquelle für Wildbienen und Insekten. Im Herbst und Winter stellen sie mit ihren Früchten zudem eine wichtige Nahrungsquelle für heimische Vogelarten dar. [[gaf 35]]
 
 ## Steckbriefe
 :::steckbrief Johannisbeere [[gaf 20–21]]

@@ -40,8 +40,8 @@ Für ein Kilogramm Äpfel werden mehr als 800 Liter Wasser gebraucht – rund zw
 
 **Warum wird ein Apfelschnitz braun?** Beim Aufschneiden reagieren Stoffe aus dem Fruchtfleisch mit Hilfe eines Enzyms mit dem Sauerstoff der Luft. Zitronensaft (Vitamin C, Säure) bremst das. Ein brauner Schnitz ist nicht verdorben. [[ohne Beleg]]
 
-### Schön ist nicht gleich lecker [[mlr 2, 4–6]] [[mat mlr:4]]
-Optisch perfektes Obst und Gemüse schmeckt nicht zwingend besser als „lustig gewachsenes“ – eine krumme Möhre oder ein Apfel mit Verwachsungen ist genauso gut. Obst schmeckt am besten, wenn es **reif** ist: Beim Vergleich unterschiedlich reifer Früchte (eine Banane mit vielen braunen Stellen und eine mit gelb-grüner Schale, eine sehr reife und eine harte Pflaume, eine ganz rote und eine noch grün-weiße Erdbeere) merken die Kinder, wie sich Obst beim Reifen verändert. Auch **braun gewordene Apfelstücke** schmecken kaum anders als helle – das zeigt ein einfacher Versuch.
+### Schön ist nicht gleich lecker [[mat mlr:4]] [[mlr 2, 4, 6]]
+Optisch perfektes Obst und Gemüse schmeckt nicht zwingend besser als „lustig gewachsenes“ – eine krumme Möhre oder ein Apfel mit Verwachsungen ist genauso gut. Obst schmeckt am besten, wenn es **reif** ist: Beim Vergleich unterschiedlich reifer Früchte (eine Banane mit vielen braunen Stellen und eine mit gelb-grüner Schale, eine sehr reife und eine harte Pflaume, eine ganz rote und eine noch grün-weiße Erdbeere) merken die Kinder, wie sich Obst beim Reifen verändert. Auch **braun gewordene Apfelstücke** schmecken kaum anders als helle – das zeigt ein einfacher Versuch. [[mlr 5]]
 
 ### Folgen der Verschwendung [[zgt 4]]
 Wer verschwendet, sorgt dafür, dass mehr erzeugt werden muss als nötig – mit mehr Wasser, Energie und Fläche. Die höhere Nachfrage kann die Preise am Weltmarkt steigen lassen; darunter leiden vor allem Menschen in ärmeren Ländern, die einen großen Teil ihres Geldes für Essen ausgeben.
@@ -53,12 +53,12 @@ Wer verschwendet, sorgt dafür, dass mehr erzeugt werden muss als nötig – mit
 - planvoll einkaufen: Vorräte prüfen, Essen planen, Einkaufszettel schreiben
 - Produkte kurz vor dem Mindesthaltbarkeitsdatum, Brot vom Vortag und Obst mit Macken kaufen, wenn man sie bald braucht – oft sind sie günstiger
 
-### Nichts verschwenden [[lef 15, 29, 51]] [[laf 23, 75]]
-In den weiten Ebenen Nordamerikas lebten einst die Ureinwohnerinnen und Ureinwohner der Prärie. Sie jagten Bisone – und verehrten sie zugleich. Denn die Tiere sicherten als wichtigste Nahrung das Überleben: Die Menschen aßen ihr Fleisch und verwendeten ihre Haut für Zeltwände. Aus Knochen fertigten sie Pfeilspitzen. Verschwendet wurde nichts. Auch heute würden wir ohne unsere Lebensmittel sterben. Viele machen es daher wie die Menschen früher und verschwenden nichts davon: Sie werfen Übriggebliebenes nicht weg, sondern essen es später oder kochen daraus neue Mahlzeiten – zum Beispiel einen leckeren Eintopf.
-- Ob als Mus, im Salat oder im Kuchen – wer Äpfel übrig hat, kann sie auf vielfältige Weise haltbar machen oder weiterverarbeiten.
-- Haben Sie mal zu viel Kartoffeln gekocht, lassen sich die übrig gebliebenen mit etwas Milch und (je nach Vorliebe) Butter zu einem Kartoffelpüree für die nächste Mahlzeit verwerten.
-- Das Marinieren ist eine altbewährte Methode, um Fleisch, Tofu und Gemüse haltbarer zu machen. Als Basis für die Marinade benötigt man Öl.
-- Auch wenn Form und Größe nicht immer einheitlich aussehen, sind alle Früchte wertvolle Lebensmittel, ob im Obstregal oder als verarbeitetes Produkt.
+### Nichts verschwenden
+In den weiten Ebenen Nordamerikas lebten einst die Ureinwohnerinnen und Ureinwohner der Prärie. Sie jagten Bisone – und verehrten sie zugleich. Denn die Tiere sicherten als wichtigste Nahrung das Überleben: Die Menschen aßen ihr Fleisch und verwendeten ihre Haut für Zeltwände. Aus Knochen fertigten sie Pfeilspitzen. Verschwendet wurde nichts. Auch heute würden wir ohne unsere Lebensmittel sterben. Viele machen es daher wie die Menschen früher und verschwenden nichts davon: Sie werfen Übriggebliebenes nicht weg, sondern essen es später oder kochen daraus neue Mahlzeiten – zum Beispiel einen leckeren Eintopf. [[lef 51]]
+- Ob als Mus, im Salat oder im Kuchen – wer Äpfel übrig hat, kann sie auf vielfältige Weise haltbar machen oder weiterverarbeiten. [[lef 29]]
+- Haben Sie mal zu viel Kartoffeln gekocht, lassen sich die übrig gebliebenen mit etwas Milch und (je nach Vorliebe) Butter zu einem Kartoffelpüree für die nächste Mahlzeit verwerten. [[lef 15]]
+- Das Marinieren ist eine altbewährte Methode, um Fleisch, Tofu und Gemüse haltbarer zu machen. Als Basis für die Marinade benötigt man Öl. [[laf 23]]
+- Auch wenn Form und Größe nicht immer einheitlich aussehen, sind alle Früchte wertvolle Lebensmittel, ob im Obstregal oder als verarbeitetes Produkt. [[laf 75]]
 
 ### Mit den Sinnen prüfen [[mat mlr:3]] [[mlr 5]]
 Ob ein Lebensmittel noch essbar ist, lässt sich in drei Schritten prüfen:
@@ -72,10 +72,10 @@ Ob ein Lebensmittel noch essbar ist, lässt sich in drei Schritten prüfen:
 - **Kein MHD** haben Zucker und Salz (fast unbegrenzt haltbar) sowie lose Ware.
 - **Schimmel:** Pilzgifte können sich im ganzen Lebensmittel verteilen – meist wegwerfen. Bei Hartkäse wie Emmentaler oder Parmesan lässt sich leichter Schimmel großzügig wegschneiden; Edelschimmel auf Camembert gehört dazu. Weißer Reif auf Schokolade kommt von zu warmer Lagerung und ist kein Verderb. [[zgt 10]]
 
-### Schimmel und Schwimmtest [[lef 45, 47]]
-Er ist weiß, grau oder grün-bläulich und riecht nach Erde: Wenn wir nicht aufpassen, bekommen falsch gelagerte Lebensmittel Schimmel. Wer aus Versehen etwas Angeschimmeltes isst, wird meistens nicht sofort krank davon. Essen sollte man Schimmel trotzdem nicht, denn je nach Art und Menge des Schimmels kann dieser der Gesundheit schaden. Schimmel kann sich unsichtbar im ganzen Lebensmittel ausbreiten. Deshalb müssen wir verschimmelte Lebensmittel leider ganz wegwerfen, am besten in die Bio-Tonne. Bei Hartkäsesorten wie Parmesan kann die befallene Stelle bei leichtem Schimmelbefall auf der Oberfläche großzügig herausgeschnitten werden.
+### Schimmel und Schwimmtest
+Er ist weiß, grau oder grün-bläulich und riecht nach Erde: Wenn wir nicht aufpassen, bekommen falsch gelagerte Lebensmittel Schimmel. Wer aus Versehen etwas Angeschimmeltes isst, wird meistens nicht sofort krank davon. Essen sollte man Schimmel trotzdem nicht, denn je nach Art und Menge des Schimmels kann dieser der Gesundheit schaden. Schimmel kann sich unsichtbar im ganzen Lebensmittel ausbreiten. Deshalb müssen wir verschimmelte Lebensmittel leider ganz wegwerfen, am besten in die Bio-Tonne. Bei Hartkäsesorten wie Parmesan kann die befallene Stelle bei leichtem Schimmelbefall auf der Oberfläche großzügig herausgeschnitten werden. [[lef 45]]
 
-Wie frisch ein rohes Ei ist, zeigt der Schwimmtest im Wasserglas: Ein frisches Ei bleibt am Boden. Schwimmt das Ei an der Oberfläche, sollte man es nicht mehr essen.
+Wie frisch ein rohes Ei ist, zeigt der Schwimmtest im Wasserglas: Ein frisches Ei bleibt am Boden. Schwimmt das Ei an der Oberfläche, sollte man es nicht mehr essen. [[lef 47]]
 
 ### Wohin gehört was? [[zgt 9]]
 | Ort | Temperatur | Was gehört hierhin? |

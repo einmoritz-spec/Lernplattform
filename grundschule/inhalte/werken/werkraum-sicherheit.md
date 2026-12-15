@@ -41,7 +41,7 @@ Die Werkraumordnung der Handreichung stammt vom Plakat „Die Werkraumordnung“
 - Arbeitskleidung verstauen und Hände waschen
 - Raum lüften
 
-### Werkzeuge mit besonderen Hinweisen [[swk 40–43]]
+### Werkzeuge mit besonderen Hinweisen [[swk 41–43]]
 | Arbeitsmittel | Verwendungszweck in der Grundschule |
 |---|---|
 | **Vorstecher** | Einstechen und Vorbereiten größerer Bohrungen. Hinweis: Aufsicht und Extrabelehrung erforderlich |
@@ -50,7 +50,7 @@ Die Werkraumordnung der Handreichung stammt vom Plakat „Die Werkraumordnung“
 | **Handhebelschere** | Schnittgröße bis A2. Hinweis: Sicherung gegen unbefugtes Benutzen |
 | **Dekupiersäge, Tischkreissäge** | Zur Vorbereitung für die Lehrenden. Hinweis: GUV Vorschriften beachten (heute: Regelwerk der DGUV) |
 | **Tischbohrmaschine** | für Lehrende. Hinweis: Einhalten der Arbeitsschutzhinweise lt. GUV (heute: DGUV); auf Maschinentisch verschraubt, mit Bohrfutterschutzklappe und Höhenverstellung |
-| **Industriestaubsauger** | Säuberung der Arbeitsplätze bei Staubabfall |
+| **Industriestaubsauger** | Säuberung der Arbeitsplätze bei Staubabfall [[swk 40]] |
 
 ### Strom und Gefahrstoffe [[swk 20, 23, 28, 30–31]]
 - Vor Arbeiten mit Strom: **Belehrung über Schutzmaßnahmen zum Umgang mit elektrischem Strom** – ausschließlich Nutzung der **Schülerstromversorgung** (Flachbatterie/zentrale Stromversorgung bis 24 Volt). Mehr unter [Stromkreis im Modell](#/thema/werken/stromkreis-modell).

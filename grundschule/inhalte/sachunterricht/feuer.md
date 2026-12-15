@@ -54,14 +54,14 @@ Ein **sicheres Lagerfeuer** liegt auf einem sicheren Platz, ist mit Steinen umra
 
 > Versuche mit Feuer nur mit Lehrkraft, auf feuerfester Unterlage, Haare zusammengebunden, Löschmittel bereit.
 
-### Gefahren durch Feuer und Rauch [[lfr 63, 65–67, 80]]
-Ein Feuer nimmt man mit mehreren Sinnen wahr: Man sieht Flammen und Rauch, riecht und schmeckt den Rauch, spürt die Wärme auf der Haut und hört das Knistern.
+### Gefahren durch Feuer und Rauch [[lfr 65]]
+Ein Feuer nimmt man mit mehreren Sinnen wahr: Man sieht Flammen und Rauch, riecht und schmeckt den Rauch, spürt die Wärme auf der Haut und hört das Knistern. [[lfr 63]]
 
-**Gefahren durch Feuer:** Verbrennungen und Blasen auf der Haut, Flüssigkeitsverlust (Schwitzen, nässende Brandwunden), Schädigung der Augen.
+**Gefahren durch Feuer:** Verbrennungen und Blasen auf der Haut, Flüssigkeitsverlust (Schwitzen, nässende Brandwunden), Schädigung der Augen. [[lfr 66]]
 
-**Gefahren durch Rauch:** **Kohlenmonoxid (CO)** entsteht bei unvollständiger Verbrennung; es ist farblos, geruchlos und geschmacklos, verdrängt den Sauerstoff von den roten Blutkörperchen und ist schon in geringsten Mengen lebensgefährlich. Im Brandrauch werden außerdem giftige Verbindungen transportiert. **Der Rauch ist gefährlicher als das Feuer:** Viele Brandopfer sterben nicht an Verbrennungen, sondern an den giftigen Rauchgasen. Faustregel für Kinder: „Drei tiefe Atemzüge eines dicken schwarzen Rauches können tödlich sein!“
+**Gefahren durch Rauch:** **Kohlenmonoxid (CO)** entsteht bei unvollständiger Verbrennung; es ist farblos, geruchlos und geschmacklos, verdrängt den Sauerstoff von den roten Blutkörperchen und ist schon in geringsten Mengen lebensgefährlich. Im Brandrauch werden außerdem giftige Verbindungen transportiert. **Der Rauch ist gefährlicher als das Feuer:** Viele Brandopfer sterben nicht an Verbrennungen, sondern an den giftigen Rauchgasen. Faustregel für Kinder: „Drei tiefe Atemzüge eines dicken schwarzen Rauches können tödlich sein!“ [[lfr 80]]
 
-**Waldbrandgefahr:** Bei langer Trockenheit und hohen Temperaturen trocknet der Wald aus, schon ab März. Der Deutsche Wetterdienst veröffentlicht vom 1. März bis 31. Oktober einen **Waldbrand-Gefahrenindex** mit fünf Stufen (1 sehr geringe bis 5 sehr hohe Gefahr); schon ab Stufe 2 ist jedes Feuerrisiko zu vermeiden. Feuer nur an dafür vorgesehenen Feuerplätzen.
+**Waldbrandgefahr:** Bei langer Trockenheit und hohen Temperaturen trocknet der Wald aus, schon ab März. Der Deutsche Wetterdienst veröffentlicht vom 1. März bis 31. Oktober einen **Waldbrand-Gefahrenindex** mit fünf Stufen (1 sehr geringe bis 5 sehr hohe Gefahr); schon ab Stufe 2 ist jedes Feuerrisiko zu vermeiden. Feuer nur an dafür vorgesehenen Feuerplätzen. [[lfr 67]]
 
 ### Wie schnell sich ein Brand ausbreitet [[lfr 10, 78–81]]
 Ein brennender Papierkorb im Kinderzimmer: Nach etwa 20 Sekunden brennt der ganze Müll, nach etwa 40 Sekunden der Vorhang, nach etwa 60 Sekunden ist der Rauch immer dichter. Wer erst Wasser holt, kommt zu spät – **ein eigener Löschversuch ist nicht immer ratsam.** Rauch steigt nach oben; unten am Boden bleibt die Luft länger gut, deshalb verrauchte Räume **kriechend** verlassen.
@@ -74,13 +74,13 @@ Ein brennender Papierkorb im Kinderzimmer: Nach etwa 20 Sekunden brennt der ganz
 - **Keinen Aufzug** benutzen, zügig gehen, nicht rennen.
 - Ist der Fluchtweg verraucht: Tür schließen, **Türschlitz abdichten** und sich **am Fenster** oder auf dem Balkon durch lautes Rufen („Hilfe! Feuer!“) und Winken bemerkbar machen.
 
-### Feueralarm in der Schule [[lfr 81–83, 86, 102–103]]
-Probealarme üben das richtige Verhalten. Jeder Raum sollte **zwei Fluchtwege** haben (Haupt- und Ersatzfluchtweg, im Wechsel üben), die schnell ins Freie führen. Die **Sammelstelle** muss allen bekannt sein; dort wird die Vollzähligkeit festgestellt. Bei Alarm: Fenster schließen, wenn das gefahrlos und schnell geht; Schulsachen und Jacken bleiben im Klassenzimmer; Klassenzimmertür schließen, nicht absperren; den **grünen Schildern** nach draußen folgen; im Treppenhaus die rechte Seite benutzen. Ein Wettbewerb „Wer ist als Schnellster am Sammelplatz?“ ist nicht zielführend.
+### Feueralarm in der Schule [[lfr 81–83, 103]]
+Probealarme üben das richtige Verhalten. Jeder Raum sollte **zwei Fluchtwege** haben (Haupt- und Ersatzfluchtweg, im Wechsel üben), die schnell ins Freie führen. Die **Sammelstelle** muss allen bekannt sein; dort wird die Vollzähligkeit festgestellt. Bei Alarm: Fenster schließen, wenn das gefahrlos und schnell geht; Schulsachen und Jacken bleiben im Klassenzimmer; Klassenzimmertür schließen, nicht absperren; den **grünen Schildern** nach draußen folgen; im Treppenhaus die rechte Seite benutzen. Ein Wettbewerb „Wer ist als Schnellster am Sammelplatz?“ ist nicht zielführend. [[lfr 102]]
 
-Grüne **Rettungszeichen** kennzeichnen Notausgang/Rettungsweg, Richtungspfeile, Notruftelefon und Sammelstelle; rote **Brandschutzzeichen** Feuerlöscher, Löschschlauch, Handfeuermelder und Mittel zur Brandbekämpfung. Löschgeräte sollen nur ausgebildete Personen benutzen; Priorität hat immer die Sicherheit der Personen.
+Grüne **Rettungszeichen** kennzeichnen Notausgang/Rettungsweg, Richtungspfeile, Notruftelefon und Sammelstelle; rote **Brandschutzzeichen** Feuerlöscher, Löschschlauch, Handfeuermelder und Mittel zur Brandbekämpfung. Löschgeräte sollen nur ausgebildete Personen benutzen; Priorität hat immer die Sicherheit der Personen. [[lfr 86]]
 
-### Rauchwarnmelder [[lfr 84–85]]
-In Privatwohnungen gibt es **Rauchwarnmelder**, die selbst einen Alarmton abgeben; die Pflicht dazu gilt in ganz Deutschland. Sie funktionieren mit **Licht**: Im Inneren sitzen eine Lichtquelle und ein Lichtsensor so, dass das Licht normalerweise nicht auf den Sensor trifft. Dringt Rauch ein, wird das Licht gestreut, ein Teil trifft den Sensor, es fließt Strom und der Melder löst aus. Rauchwarnmelder gehören in **alle Schlafräume, Kinderzimmer und Flure**, die als Rettungswege dienen, und zwar **an die Decke**, weil Rauch nach oben steigt – nicht in Küche oder Bad (Wasserdampf löst sie aus). Eine eingebaute Batterie hält bei neueren Modellen bis zu zehn Jahre. In Schulen und anderen öffentlichen Gebäuden sind Rauchmelder dagegen mit einer **Brandmeldeanlage** verbunden.
+### Rauchwarnmelder [[lfr 85]]
+In Privatwohnungen gibt es **Rauchwarnmelder**, die selbst einen Alarmton abgeben; die Pflicht dazu gilt in ganz Deutschland. Sie funktionieren mit **Licht**: Im Inneren sitzen eine Lichtquelle und ein Lichtsensor so, dass das Licht normalerweise nicht auf den Sensor trifft. Dringt Rauch ein, wird das Licht gestreut, ein Teil trifft den Sensor, es fließt Strom und der Melder löst aus. Rauchwarnmelder gehören in **alle Schlafräume, Kinderzimmer und Flure**, die als Rettungswege dienen, und zwar **an die Decke**, weil Rauch nach oben steigt – nicht in Küche oder Bad (Wasserdampf löst sie aus). Eine eingebaute Batterie hält bei neueren Modellen bis zu zehn Jahre. In Schulen und anderen öffentlichen Gebäuden sind Rauchmelder dagegen mit einer **Brandmeldeanlage** verbunden. [[lfr 84]]
 
 ### Der Notruf [[lfr 142–147]]
 Die europaweit gültige Notrufnummer für Feuerwehr und Rettungsdienst ist **112**. Die **fünf W**:
@@ -92,12 +92,12 @@ Die europaweit gültige Notrufnummer für Feuerwehr und Rettungsdienst ist **112
 
 Die Reihenfolge ist zweitrangig; wichtig sind Vollständigkeit und das letzte W, das **Warten**. Der Notruf geht an eine Leitstelle, die für Feuerwehr und Rettungsdienst zuständig ist; sie sieht die Telefonnummer und kann zurückrufen. In öffentlichen Gebäuden alarmiert ein **roter Handfeuermelder** (Scheibe einschlagen, Knopf fest eindrücken) Räumungsalarm und Leitstelle; ein **blauer** Melder (Hausalarm) löst nur den Räumungsalarm aus. Steht man selbst in Gefahr, bringt man sich zuerst in Sicherheit und ruft dann (z. B. beim Nachbarn) an.
 
-### Sirenen und Warnung [[lfr 148–149]]
-- **Alarmierung der Feuerwehr:** dreimal an- und abschwellender Ton (3 × 12 Sekunden). Ist das Feuer in der Nähe, Fenster schließen.
-- **Warnung:** einminütiger auf- und abschwellender Heulton – Radio oder Fernseher einschalten.
+### Sirenen und Warnung
+- **Alarmierung der Feuerwehr:** dreimal an- und abschwellender Ton (3 × 12 Sekunden). Ist das Feuer in der Nähe, Fenster schließen. [[lfr 148]]
+- **Warnung:** einminütiger auf- und abschwellender Heulton – Radio oder Fernseher einschalten. [[lfr 148]]
 - **Entwarnung:** einminütiger gleichbleibender Ton.
 
-Am **bundesweiten Warntag** (zweiter Donnerstag im September) wird die Warnung geprobt. Gewarnt wird über viele Wege: Sirenen, Cell Broadcast aufs Handy, Warn-Apps wie NINA oder Katwarn, Radio und Fernsehen.
+Am **bundesweiten Warntag** (zweiter Donnerstag im September) wird die Warnung geprobt. Gewarnt wird über viele Wege: Sirenen, Cell Broadcast aufs Handy, Warn-Apps wie NINA oder Katwarn, Radio und Fernsehen. [[lfr 149]]
 
 ### Die Feuerwehr [[lfr 162–165]]
 Vorbeugender und abwehrender Brandschutz ist eine **Pflichtaufgabe jeder Gemeinde**, geregelt in den Feuerwehrgesetzen der Länder. Die Aufgaben der Feuerwehr: **Retten** (Menschen und Tiere in Not), **Löschen** (nur etwa zwei von zehn Notrufen sind Brände), **Schützen** (Sachgüter, Gesundheit, Umwelt, z. B. bei Öl auf der Straße oder Hochwasser) und **Bergen** (wenn keine Lebensgefahr besteht, z. B. ein umgestürzter Lkw).

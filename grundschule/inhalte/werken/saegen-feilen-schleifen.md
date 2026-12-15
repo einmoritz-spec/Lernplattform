@@ -95,10 +95,10 @@ An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften v
 Station 3 (Fügbarkeit) steht bei [Bohren, Nageln, Schrauben, Leimen](#/thema/werken/bohren-nageln-leimen).
 
 ## Unterrichtsideen
-### Aus der Handreichung [[swk 22, 31, 33]]
-- **Wasserrad aus Kiefernholzleisten** (Arbeitsablaufplan): auf Länge sägen – Feinsäge, Sägelade, Schraubstock; Flächen und Kanten (Flügel) schleifen – Schleifklotz, Schleifpapier. Mehr bei [Energie](#/thema/werken/energie-kraftwerk).
-- **Labyrinth:** Leisten sägen – Feinsäge, Sägelade, Schraubstock oder Zwinge; Platten schleifen – Schleifpapier unterschiedlicher Körnung; Labyrinthteile schneiden oder sägen – Feinsäge, Schraubstock, Heißdrahtschneidegerät.
-- **Bildhalter aus Acrylglas:** auf Länge sägen – Laubsäge; durch Schleifen entgraten – Schleifpapier (mit Körnung 480). Mehr bei [Planen mit Orientierungshilfen](#/thema/werken/planen-orientierungshilfen).
+### Aus der Handreichung
+- **Wasserrad aus Kiefernholzleisten** (Arbeitsablaufplan): auf Länge sägen – Feinsäge, Sägelade, Schraubstock; Flächen und Kanten (Flügel) schleifen – Schleifklotz, Schleifpapier. Mehr bei [Energie](#/thema/werken/energie-kraftwerk). [[swk 22]]
+- **Labyrinth:** Leisten sägen – Feinsäge, Sägelade, Schraubstock oder Zwinge; Platten schleifen – Schleifpapier unterschiedlicher Körnung; Labyrinthteile schneiden oder sägen – Feinsäge, Schraubstock, Heißdrahtschneidegerät. [[swk 31]]
+- **Bildhalter aus Acrylglas:** auf Länge sägen – Laubsäge; durch Schleifen entgraten – Schleifpapier (mit Körnung 480). Mehr bei [Planen mit Orientierungshilfen](#/thema/werken/planen-orientierungshilfen). [[swk 33]]
 
 ### Weitere Ideen
 - **Sägeführerschein:** gerader Schnitt mit Sägelade, Wellenlinie mit der Laubsäge. [[ohne Beleg]]

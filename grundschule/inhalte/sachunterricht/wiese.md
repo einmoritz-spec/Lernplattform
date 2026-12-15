@@ -30,10 +30,10 @@ Beim Erkunden Pflanzen und Tiere **nicht unnötig stören**: auf den Wegen bleib
 
 > Ein Löwenzahn ist eigentlich viele kleine Blüten in einem Körbchen.
 
-### Wiesen im Schulgarten [[lkb 12, 78, 127]]
-Biotope wie **Streuobstwiesen** und **artenreiche Heuwiesen** ermöglichen Schülern authentische Naturerfahrungen. Als gestaltete Flächen erfordern sie verantwortliche Pflege und Respekt für die dort lebenden Lebewesen. Die Anlage, Pflege und Nutzung von Biotopen ist ein **langfristiger Prozess**: Meist herrschen nicht von vornherein die passenden Standortbedingungen für die typischen Lebensgemeinschaften – am Beispiel artenreicher Wiesen wird das deutlich. Zum Erhalt sind Geduld, Ausdauer und eine pflegerische Grundhaltung nötig.
+### Wiesen im Schulgarten [[lkb 12]]
+Biotope wie **Streuobstwiesen** und **artenreiche Heuwiesen** ermöglichen Schülern authentische Naturerfahrungen. Als gestaltete Flächen erfordern sie verantwortliche Pflege und Respekt für die dort lebenden Lebewesen. Die Anlage, Pflege und Nutzung von Biotopen ist ein **langfristiger Prozess**: Meist herrschen nicht von vornherein die passenden Standortbedingungen für die typischen Lebensgemeinschaften – am Beispiel artenreicher Wiesen wird das deutlich. Zum Erhalt sind Geduld, Ausdauer und eine pflegerische Grundhaltung nötig. [[lkb 78]]
 
-Zu den Maßnahmen für mehr Vielfalt im Garten gehört die **Anlage einer ein- bis zweischürigen (ein- bis zweimal im Jahr gemähten) Blumenwiese**. Im Bereich „Kulturlandschaft“ des Schulgartens gehört das **Wiesenmähen** zu den Pflegemaßnahmen.
+Zu den Maßnahmen für mehr Vielfalt im Garten gehört die **Anlage einer ein- bis zweischürigen (ein- bis zweimal im Jahr gemähten) Blumenwiese**. Im Bereich „Kulturlandschaft“ des Schulgartens gehört das **Wiesenmähen** zu den Pflegemaßnahmen. [[lkb 127]]
 
 ### Blühender Rasen und artenreiche Wiese [[bfp 15]]
 Ein Rasen mit Krokussen, Gänseblümchen, Klee und Löwenzahn ernährt Bienen; noch besser ist eine artenreiche Wiese mit Flockenblume, Schafgarbe und Wilder Möhre – vorausgesetzt, sie wird selten und nicht auf einmal gemäht.

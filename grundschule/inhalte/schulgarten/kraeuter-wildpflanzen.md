@@ -58,16 +58,16 @@ Das schneckenartig gewendelte Beet ist **äußerst beliebt**: Es sieht dekorativ
 - **Ausrichtung:** Die „Nordhälfte“ liegt im Schatten der südlichen Teile und erwärmt sich weniger. Im Süden stehen die **wärmebedürftigen Arten der Mittelmeerländer**, im Norden Arten des gemäßigten Klimas.
 - **Teich:** Ein „Miniteich“ aus Maurerkübel, kleiner Teichwanne oder Teichfolie liegt am Fuß der Spirale. Dort wachsen **Brunnenkresse** und **Wasserminze** in einer ca. 15 cm dicken Sandschicht. Eine **„Rettungsrampe“**, z. B. ein Stein, verhindert, dass Insekten oder andere Tiere ertrinken.
 
-### Kräuterspirale bauen [[lkb 96–97]]
-**Material** für 2,5 m Durchmesser und 0,7 m Höhe: ca. 1,5 t mittelgroße Bruchsteine, ca. 1 m³ Bauschutt oder Schotter, ca. ¼ m³ Sand, ca. ½ m³ komposthaltige Erde, ein Maurerkübel (ca. 80 cm) oder eine Teichwanne oder ca. 4 m² Teichfolie.
-- Den **Umriss** mit Schnüren und Zeltheringen auf dem Boden markieren.
-- Den **80 cm tiefen Teich** ausheben und die Wanne auf ein Sandbett setzen. Sie soll ebenerdig abschließen.
-- Entlang der Schnur die **Steine** setzen: Am Teich nur eine Reihe hoch, ca. 30 cm entfernt beginnt die zweite Reihe auf der ersten. Die Steine werden **Fugen überdeckend** gesetzt, es entstehen keine Kreuzfugen.
-- Das Innere mit **Bauschutt oder Schotter** auffüllen. Zum Teich hin kommt keine Drainageschicht. Die nächsten Steinreihen folgen jeweils etwas weiter vom Teich entfernt, bis etwa zur halben Höhe.
-- Dann in der mittleren Windung die **Drainageschicht** einfüllen.
-- Unten **Sand**, darauf **komposthaltige Erde**; oben kann die Erde mit Sand abgemagert werden.
-- Danach gießen, damit sich das Erdreich setzt, den Schwund ersetzen und **nach den Standortansprüchen bepflanzen**.
-- **Pflege:** Die Kräuter werden im Sommerhalbjahr regelmäßig geerntet und damit zurückgeschnitten, Wildkräuter entfernt. Im ersten Jahr regelmäßig gießen, später nur bei großer Hitze und Trockenheit.
+### Kräuterspirale bauen
+**Material** für 2,5 m Durchmesser und 0,7 m Höhe: ca. 1,5 t mittelgroße Bruchsteine, ca. 1 m³ Bauschutt oder Schotter, ca. ¼ m³ Sand, ca. ½ m³ komposthaltige Erde, ein Maurerkübel (ca. 80 cm) oder eine Teichwanne oder ca. 4 m² Teichfolie. [[lkb 96]]
+- Den **Umriss** mit Schnüren und Zeltheringen auf dem Boden markieren. [[lkb 96]]
+- Den **80 cm tiefen Teich** ausheben und die Wanne auf ein Sandbett setzen. Sie soll ebenerdig abschließen. [[lkb 96]]
+- Entlang der Schnur die **Steine** setzen: Am Teich nur eine Reihe hoch, ca. 30 cm entfernt beginnt die zweite Reihe auf der ersten. Die Steine werden **Fugen überdeckend** gesetzt, es entstehen keine Kreuzfugen. [[lkb 97]]
+- Das Innere mit **Bauschutt oder Schotter** auffüllen. Zum Teich hin kommt keine Drainageschicht. Die nächsten Steinreihen folgen jeweils etwas weiter vom Teich entfernt, bis etwa zur halben Höhe. [[lkb 97]]
+- Dann in der mittleren Windung die **Drainageschicht** einfüllen. [[lkb 97]]
+- Unten **Sand**, darauf **komposthaltige Erde**; oben kann die Erde mit Sand abgemagert werden. [[lkb 97]]
+- Danach gießen, damit sich das Erdreich setzt, den Schwund ersetzen und **nach den Standortansprüchen bepflanzen**. [[lkb 97]]
+- **Pflege:** Die Kräuter werden im Sommerhalbjahr regelmäßig geerntet und damit zurückgeschnitten, Wildkräuter entfernt. Im ersten Jahr regelmäßig gießen, später nur bei großer Hitze und Trockenheit. [[lkb 97]]
 
 ### Duft und ätherische Öle [[mat 4.8]]
 Viele Küchenkräuter stammen aus den **Ländern rund um das Mittelmeer**. An heißen, sonnigen Tagen verströmen sie einen intensiven Duft. Jedes Mittelmeerkraut duftet anders, daran kann man es erkennen: **Rosmarin, Lavendel, Salbei, Ysop, Thymian und Bohnenkraut**. Die Quelle des Duftes sieht man auf der **Blattunterseite**: Dort sitzen **Öldrüsen**, in denen ätherische Öle gebildet und abgegeben werden. [[mat 4.12]]
@@ -129,16 +129,16 @@ Die Gefahr, sich an Pflanzen zu vergiften, sollte man **weder über- noch unters
 - Bei Augen- oder Hautkontakt reichlich mit Wasser spülen. Bei Vergiftung ruhig bleiben, kein Erbrechen mit Salzwasser herbeiführen und **keine Milch** geben. Die Telefonnummer der nächsten Giftnotrufzentrale vorab notieren.
 - Für die Beratung wichtig: Wer (Alter, Gewicht), was (Name der Pflanze), wann, welche Menge, was wurde unternommen, wie geht es dem Kind, Rückrufnummer.
 
-### Bloß keine Zeit verlieren! [[gaf 24–25]]
-Manche Pflanzen sehen nicht nur schön aus, sie können auch extrem giftig sein. Daher ist Vorsicht geboten. Im Fall einer Vergiftung muss sofort gehandelt werden: Entweder eine Giftinformationszentrale in der Nähe oder einen ärztlichen Notdienst rufen. Wer von einer giftigen Frucht genascht hat, sollte Ruhe bewahren und als Erstes restliche Pflanzenteile aus dem Mund entfernen. Die Reste oder zusätzliche Pflanzenteile sollten mit zur ärztlichen Untersuchung genommen werden, insbesondere wenn die Pflanze unbekannt ist. Weitere Informationen und die App „Vergiftungsunfälle bei Kindern“ zum Download gibt es beim Bundesinstitut für Risikobewertung.
+### Bloß keine Zeit verlieren! [[gaf 24]]
+Manche Pflanzen sehen nicht nur schön aus, sie können auch extrem giftig sein. Daher ist Vorsicht geboten. Im Fall einer Vergiftung muss sofort gehandelt werden: Entweder eine Giftinformationszentrale in der Nähe oder einen ärztlichen Notdienst rufen. Wer von einer giftigen Frucht genascht hat, sollte Ruhe bewahren und als Erstes restliche Pflanzenteile aus dem Mund entfernen. Die Reste oder zusätzliche Pflanzenteile sollten mit zur ärztlichen Untersuchung genommen werden, insbesondere wenn die Pflanze unbekannt ist. Weitere Informationen und die App „Vergiftungsunfälle bei Kindern“ zum Download gibt es beim Bundesinstitut für Risikobewertung. [[gaf 25]]
 
 ### Was trinken? [[bfrgp 1]]
 Als erste Maßnahme können Sie ein oder zwei Gläser Wasser oder Tee trinken (Verdünnungseffekt). Bitte keine Milch oder Salzwasser verwenden, da Milch die Aufnahme bestimmter Giftstoffe fördern kann und Salzwasser insbesondere für kleinere Kinder lebensgefährlich sein kann. Kein Erbrechen auslösen.
 
-### Die richtige Würze [[gaf 28–29]]
-Frische Kräuter aus dem Beet gehören in jeden Garten. Viele sind eher anspruchslos und demzufolge pflegeleicht.
+### Die richtige Würze
+Frische Kräuter aus dem Beet gehören in jeden Garten. Viele sind eher anspruchslos und demzufolge pflegeleicht. [[gaf 28]]
 
-**Alles eine Frage des Blickwinkels:** Die Bepflanzung des eigenen Balkons hängt stark von der Größe und der Ausrichtung des Balkons ab. Klassische Gewürzpflanzen wie Rosmarin, Thymian oder Lavendel kommen mit viel Sonne gut klar. Liegt der Balkon im Schatten oder Halbschatten, eignet sich eher ein Bambus oder Farn, aber auch dankbare Blüher wie Fuchsie oder Fleißiges Lieschen.
+**Alles eine Frage des Blickwinkels:** Die Bepflanzung des eigenen Balkons hängt stark von der Größe und der Ausrichtung des Balkons ab. Klassische Gewürzpflanzen wie Rosmarin, Thymian oder Lavendel kommen mit viel Sonne gut klar. Liegt der Balkon im Schatten oder Halbschatten, eignet sich eher ein Bambus oder Farn, aber auch dankbare Blüher wie Fuchsie oder Fleißiges Lieschen. [[gaf 29]]
 
 ### Giersch und Co.: Unterschätzte Wildkräuter [[gaf 38]]
 Wildkräuter scheinen immer etwas schneller zu wachsen als Blumen oder Nutzpflanzen – sehr zum Ärger vieler Hobbygärtnerinnen und -gärtner. Dabei sind einige Beikräuter durchaus lecker und gesund.

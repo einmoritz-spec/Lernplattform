@@ -973,3 +973,9 @@ h4 .quelle+.quelle{margin-left:5px}
 .apa-liste .apa-url{color:var(--grau)}
 .apa-nw{white-space:nowrap}
 #quKopie.an{color:var(--akzent)}
+
+.quelle[data-tip]{position:relative}
+.quelle[data-tip]::after{white-space:pre;text-align:left;line-height:1.4;font-weight:600;font-size:12px;color:var(--tinte);background:var(--karte,#fff);border:1px solid rgba(0,0,0,.08);box-shadow:0 3px 12px rgba(0,0,0,.12);padding:5px 9px;border-radius:7px;z-index:50;transition-delay:.15s}
+h4 .quelle[data-tip]::after{left:0;transform:none}
+.quellen-oben .quelle[data-tip]::after{left:auto;right:0;transform:none}
+.beleg-hl{background:color-mix(in srgb,var(--akzent) 13%,transparent);border-radius:6px;box-shadow:0 0 0 4px color-mix(in srgb,var(--akzent) 13%,transparent);transition:background .15s}

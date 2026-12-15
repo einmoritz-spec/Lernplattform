@@ -103,9 +103,9 @@ Technisches Experiment (Arbeitsblatt der Handreichung).
 - **Auswertung:** Formuliere einen Merksatz.
 
 ## Unterrichtsideen
-### Aus der Handreichung [[swk 23–24, 26]]
-- **Wasserkraftanlage:** Das gefertigte Wasserrad wird zu einer Wasserkraftanlage erweitert; die Lernenden wenden ihr Wissen über einfache Stromkreise auf das Entwickeln und Bauen einer Wasserkraftanlage an. Planen der Lösungsidee: Bauteile festlegen, Schaltplan anfertigen. Bauteile: Wasserrad, Welle, Reduzierhülse, Generator (Motor, als Generator verwendet), Litze rot und schwarz, Messgerät oder LED. Mehr bei [Energie](#/thema/werken/energie-kraftwerk).
-- **Differenzierung:** Die Lernenden wählen selbst geeignete Bauteile für den Stromkreis aus und entwickeln einen passenden Schaltplan zur Realisierung. Für wenig Kreative oder Lernende mit Unsicherheiten wird die Verwendung von Baukastenteilen ermöglicht (Elektrobaukasten).
+### Aus der Handreichung [[swk 26]]
+- **Wasserkraftanlage:** Das gefertigte Wasserrad wird zu einer Wasserkraftanlage erweitert; die Lernenden wenden ihr Wissen über einfache Stromkreise auf das Entwickeln und Bauen einer Wasserkraftanlage an. Planen der Lösungsidee: Bauteile festlegen, Schaltplan anfertigen. Bauteile: Wasserrad, Welle, Reduzierhülse, Generator (Motor, als Generator verwendet), Litze rot und schwarz, Messgerät oder LED. Mehr bei [Energie](#/thema/werken/energie-kraftwerk). [[swk 23]]
+- **Differenzierung:** Die Lernenden wählen selbst geeignete Bauteile für den Stromkreis aus und entwickeln einen passenden Schaltplan zur Realisierung. Für wenig Kreative oder Lernende mit Unsicherheiten wird die Verwendung von Baukastenteilen ermöglicht (Elektrobaukasten). [[swk 24]]
 
 ### Weitere Ideen
 - **Schaltplan-Diktat:** Ein Kind zeichnet, das andere baut nach. [[ohne Beleg]]

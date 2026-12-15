@@ -85,9 +85,9 @@ Ein Büschel Märchenwolle etwas auseinanderziehen und zwischen den Fingern (ode
 Gleich lange Fäden (Wolle, Baumwolle, Polyester) an einem Ende festhalten, langsam ziehen: Was dehnt sich? Was reißt zuerst? [[ohne Beleg]]
 
 ## Unterrichtsideen
-### Aus der Handreichung [[oot 11, 28]]
-- **Fadenbild** (Jahresplanung 1. Klasse, 2 Unterrichtseinheiten, „gestalten mit Fasern, Fäden und Bändern“): Material Filz, Wolle, Klebstoff; Werkzeug Schere; Verfahren trieseln (- aufdrehen von Schnüren, Garnen,…). Entwickeln: Motorik kontrollieren und steuern, durch praktisches Arbeiten Bewegungsabläufe erlernen und trainieren; Herstellen: Werkzeuge richtig einsetzen; Reflektieren: eigene Arbeiten präsentieren.
-- **Lernaufgabe „Wassergeist trifft Feuerball“:** Fasern und Fäden erkunden (Wolle zerlegen, trieseln); aus Schnüren, Stoffstreifen und einem bemalten Baumwollquadrat entsteht ein Wurfball (Ablauf bei [Knoten, Kordel, Zopf und Fadenlegen](#/thema/werken/knoten-flechten)).
+### Aus der Handreichung
+- **Fadenbild** (Jahresplanung 1. Klasse, 2 Unterrichtseinheiten, „gestalten mit Fasern, Fäden und Bändern“): Material Filz, Wolle, Klebstoff; Werkzeug Schere; Verfahren trieseln (- aufdrehen von Schnüren, Garnen,…). Entwickeln: Motorik kontrollieren und steuern, durch praktisches Arbeiten Bewegungsabläufe erlernen und trainieren; Herstellen: Werkzeuge richtig einsetzen; Reflektieren: eigene Arbeiten präsentieren. [[oot 11]]
+- **Lernaufgabe „Wassergeist trifft Feuerball“:** Fasern und Fäden erkunden (Wolle zerlegen, trieseln); aus Schnüren, Stoffstreifen und einem bemalten Baumwollquadrat entsteht ein Wurfball (Ablauf bei [Knoten, Kordel, Zopf und Fadenlegen](#/thema/werken/knoten-flechten)). [[oot 28]]
 
 ### Weitere Ideen
 - **Stoff-Detektive:** Stoffreste mit Lupe untersuchen und sortieren (Gewebe, Gestrick, Filz). [[ohne Beleg]]

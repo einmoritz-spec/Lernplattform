@@ -45,9 +45,9 @@ Es kommt auf den richtigen Reifezustand an. Die Früchte werden nacheinander rei
 - **Zuckererbsen, Bohnen, Gurken, Zucchini** erntet man **unreif und fleischig**, solange die Samen noch klein sind. Zucchini sind etwa **einen Tag nach der Blüte** am besten und werden dann schnell größer und weniger lecker.
 - Regelmäßiges Ernten unreifer Früchte regt neue **Blüten und weitere Früchte** an.
 
-### Samen ernten [[lkb 48–49]]
-- Auf die **unreifen, noch weichen Samen** kommt es bei Zuckermais, Feuerbohnen, Puffbohnen und Schal- oder Markerbsen an; sie werden mit **sauberen Händen „gepuhlt“**.
-- **Reife Samen** erntet man für die Aussaat im nächsten Jahr, was nur bei **samenfesten Sorten** sinnvoll ist (siehe Saatgut und Vermehrung).
+### Samen ernten
+- Auf die **unreifen, noch weichen Samen** kommt es bei Zuckermais, Feuerbohnen, Puffbohnen und Schal- oder Markerbsen an; sie werden mit **sauberen Händen „gepuhlt“**. [[lkb 48]]
+- **Reife Samen** erntet man für die Aussaat im nächsten Jahr, was nur bei **samenfesten Sorten** sinnvoll ist (siehe Saatgut und Vermehrung). [[lkb 49]]
 
 ### Späte Ernte [[lkb 49]]
 - **Tomaten** kann man noch im Spätsommer ernten und im Klassenzimmer **nachreifen** lassen; sie sind dann nicht mehr so aromatisch.
@@ -101,11 +101,11 @@ Erntefrischer Salat lässt sich mit **Essig, Öl und frischen Kräutern** aus Kr
 ### Gemüsesuppen [[lkb 167]] [[mat 4.28]]
 Aus Möhren, Sellerie, Lauch, Blumenkohl oder Kürbis lässt sich einfach eine Suppe kochen. Gemeinsames Kleinschneiden, Kochen und Essen fördert das **Gemeinschaftserleben**. Bei genug Suppe können Parallelklasse oder Eltern eingeladen werden. Der Tisch wird mit **Schnittblumen** aus dem Garten dekoriert.
 
-### Tee aus Kräutern [[lkb 167–168]] [[mat 4.6]] [[mat 4.10]]
-- Kräuter wie **Pfefferminze, Salbei oder Zitronenmelisse** werden frisch mit heißem Wasser überbrüht oder **zu Sträußen gebunden kopfüber an einem luftigen Ort** getrocknet.
-- Im Backofen darf die Temperatur **30 °C nicht überschreiten**, sonst verflüchtigen sich die Inhaltsstoffe.
-- **Lichtdichte Schraubgläser oder Dosen**, gut verschlossen, erhalten das Aroma länger.
-- Auch **Kamille, Fenchel** sowie Erdbeer-, Himbeer- oder Brombeerblätter eignen sich. Jeder kann seinen eigenen Tee in Teefiltern mit Schnur und Schild zusammenstellen. Evtl. mit etwas Honig oder einem Blättchen Stevia gesüßt, ist er eine gesunde Alternative zu überzuckerten Getränken.
+### Tee aus Kräutern [[mat 4.6]] [[mat 4.10]]
+- Kräuter wie **Pfefferminze, Salbei oder Zitronenmelisse** werden frisch mit heißem Wasser überbrüht oder **zu Sträußen gebunden kopfüber an einem luftigen Ort** getrocknet. [[lkb 167]]
+- Im Backofen darf die Temperatur **30 °C nicht überschreiten**, sonst verflüchtigen sich die Inhaltsstoffe. [[lkb 167]]
+- **Lichtdichte Schraubgläser oder Dosen**, gut verschlossen, erhalten das Aroma länger. [[lkb 168]]
+- Auch **Kamille, Fenchel** sowie Erdbeer-, Himbeer- oder Brombeerblätter eignen sich. Jeder kann seinen eigenen Tee in Teefiltern mit Schnur und Schild zusammenstellen. Evtl. mit etwas Honig oder einem Blättchen Stevia gesüßt, ist er eine gesunde Alternative zu überzuckerten Getränken. [[lkb 168]]
 
 ### Brotaufstriche, Dips und Pesto [[lkb 167]] [[mat 4.13]] [[mat 4.11]]
 - Kräuter mit **Joghurt, Quark oder streichfähiger Butter** zu Aufstrichen oder Dips verarbeiten. Butter lässt sich selbst aus Sahne herstellen.

@@ -9,8 +9,8 @@ buch: hgr 9–10, 48–49, 53–54 | ssf 19, 26, 78 | gsg 20, 58, 116, 119–120
 schlagworte: s-Laute, ß, ss, stimmhaft, stimmlos, Eszett, das, dass, Verlängern, Auslautverhärtung
 ---
 ## Sachinfo
-### Stimmhaft und stimmlos [[hgr 53–54]]
-Konsonanten unterscheidet man unter anderem in **stimmhaft/weich** und **stimmlos/hart** (*d/t, b/p, g/k, s/ß*): Die Stimmhaftigkeit spürt man am **vibrierenden Kehlkopf**; zugleich entweicht aus dem Mund weniger Luft. Im Flüstern sind alle Konsonanten stimmlos.
+### Stimmhaft und stimmlos [[hgr 53]]
+Konsonanten unterscheidet man unter anderem in **stimmhaft/weich** und **stimmlos/hart** (*d/t, b/p, g/k, s/ß*): Die Stimmhaftigkeit spürt man am **vibrierenden Kehlkopf**; zugleich entweicht aus dem Mund weniger Luft. Im Flüstern sind alle Konsonanten stimmlos. [[hgr 54]]
 
 Für Kinder heißt das: Das stimmhafte s „summt“ (*Rose, Hase, lesen*), das stimmlose s „zischt“ (*Wasser, Fuß, Haus*). [[ohne Beleg]]
 
@@ -21,10 +21,10 @@ Beispiele aus dem Grundwortschatz NRW: *aufpassen, besser, bisschen, essen, fres
 
 Mehr dazu: [Kurze und lange Vokale](#/thema/deutsch/doppelkonsonant-dehnung)
 
-### ß nach langem Vokal und Doppellaut [[hgr 9, 49]]
-Nach langem Vokal und nach Diphthong (Doppellaut) wird das scharfe /s/ als **ß** geschrieben: *Straße, reißen*.
+### ß nach langem Vokal und Doppellaut
+Nach langem Vokal und nach Diphthong (Doppellaut) wird das scharfe /s/ als **ß** geschrieben: *Straße, reißen*. [[hgr 9]]
 
-Beispiele aus dem Grundwortschatz NRW: *außerdem, draußen, Fuß, gießen, groß, grüßen, heißen, Spaß, Straße, süß, weiß*
+Beispiele aus dem Grundwortschatz NRW: *außerdem, draußen, Fuß, gießen, groß, grüßen, heißen, Spaß, Straße, süß, weiß* [[hgr 49]]
 
 ### Verlängern: s am Wortende [[hgr 10, 53]]
 Am Wort- oder Silbenende werden Konsonanten stimmlos gesprochen; im verlängerten Wort (oft mit *e*) oder in der Verb-Grundform werden sie stimmhaft (**Auslautverhärtung**): *Los – Lose, liest – lesen*. Weil Wortbausteine stets gleich geschrieben werden (morphematisches Prinzip), schreibt man *Los* mit s.

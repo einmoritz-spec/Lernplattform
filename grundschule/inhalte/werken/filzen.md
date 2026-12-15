@@ -33,8 +33,8 @@ Anwendungsbereich: Spiel / Gebrauchsgegenstände; Fächerbindung: Sachunterricht
 
 Die Seifenlauge so temperieren, dass die Kinder sie gut anfassen können (Verbrühungsgefahr). [[ohne Beleg]]
 
-### Ausstattung für das Nadelfilzen [[oot 47–48]]
-Die Ausstattungsempfehlung der Handreichung (Basispaket für 4 Unterrichtsjahre) nennt 16 Holzgriffe für Filznadeln, 4 Packungen Filznadeln in 2 Stärken und 16 Filzunterlagen aus Schaumstoff.
+### Ausstattung für das Nadelfilzen [[oot 47]]
+Die Ausstattungsempfehlung der Handreichung (Basispaket für 4 Unterrichtsjahre) nennt 16 Holzgriffe für Filznadeln, 4 Packungen Filznadeln in 2 Stärken und 16 Filzunterlagen aus Schaumstoff. [[oot 48]]
 
 ### Warum verfilzt Wolle?
 Wollhaare tragen auf der Oberfläche winzige **Schuppen** und sind **gekräuselt**. Durch **Wärme**, **Feuchtigkeit**, **Seife** (öffnet die Schuppen) und **Reibung** schieben sich die Haare ineinander und **verhaken sich** – so fest, dass man sie nicht mehr lösen kann. Ein Wollpullover, der zu heiß gewaschen wird, verfilzt genauso und schrumpft. Filz ist eine der ältesten Textiltechniken der Menschheit; Nomadenvölker bauen bis heute Jurten aus Filz (KB). [[ohne Beleg]]

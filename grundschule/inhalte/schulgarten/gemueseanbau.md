@@ -67,8 +67,8 @@ Die Mischkultur im Schulgarten wird vorher genau geplant. Idealerweise stellen d
 - **Unterschiedliche Wachstumsgeschwindigkeiten** halten den Boden dauernd durchwurzelt.
 - **Schutz vor Schädlingen:** Tagetes schützen Tomaten vor Nematoden an den Wurzeln.
 
-### Gute und schlechte Nachbarn [[lkb 40–43]]
-Langjährige Beobachtung zeigt, dass sich manche Pflanzen im Wachstum fördern oder hemmen: Kartoffeln mit Kümmel als Nachbarn verbessern ihr Aroma, Bohnenkraut hält schwarze Läuse von Bohnen fern. Die Angaben gelten nicht für jeden Standort gleich; durch genaues Beobachten findet man die Mischkulturen, die im eigenen Schulgarten gut klappen.
+### Gute und schlechte Nachbarn [[lkb 41]]
+Langjährige Beobachtung zeigt, dass sich manche Pflanzen im Wachstum fördern oder hemmen: Kartoffeln mit Kümmel als Nachbarn verbessern ihr Aroma, Bohnenkraut hält schwarze Läuse von Bohnen fern. Die Angaben gelten nicht für jeden Standort gleich; durch genaues Beobachten findet man die Mischkulturen, die im eigenen Schulgarten gut klappen. [[lkb 40]]
 
 | Kultur | Gute Nachbarn | Schlechte Nachbarn |
 |---|---|---|
@@ -98,7 +98,7 @@ Langjährige Beobachtung zeigt, dass sich manche Pflanzen im Wachstum fördern o
 | Stangenbohnen | Bohnenkraut, Gurken, Mais, Kohlarten, Kohlrabi, Radieschen, Sellerie, Spinat, Tomaten | Erbsen, Lauch, Knoblauch, Zwiebeln |
 | Tomaten | Buschbohnen, Kapuzinerkresse, Knoblauch, Kohlarten, Kohlrabi, Kopfsalat, Lauch, Mais, Möhren, Petersilie, Pflücksalat, Radieschen, Rettich, Rote Bete, Sellerie, Spinat, Tagetes | Erbsen, Fenchel, Gurken, Kartoffeln |
 | Zucchini | Kapuzinerkresse, Mais, Rote Bete, Stangenbohnen, Zwiebeln | Bohnen, Erbsen, Kohlarten, Kohlrabi |
-| Zwiebeln, Schalotten | Bohnenkraut, Dill, Erdbeeren, Gurken, Kamille, Kopfsalat, Möhren, Rote Bete | Bohnen, Erbsen, Kohlarten |
+| Zwiebeln, Schalotten | Bohnenkraut, Dill, Erdbeeren, Gurken, Kamille, Kopfsalat, Möhren, Rote Bete | Bohnen, Erbsen, Kohlarten [[lkb 42–43]] |
 
 ### Steckbriefe häufiger Kulturen [[lkb 44]]
 Richtwerte, die je nach Standort und Klima schwanken.
@@ -126,10 +126,10 @@ Richtwerte, die je nach Standort und Klima schwanken.
 
 **A** = Anfang, **M** = Mitte, **E** = Ende, die Zahl ist der Monat (A4–M5 = Anfang April bis Mitte Mai). **V** = Vorkultur im Haus, **F** = Frühbeet. Zehrer: 3 stark, 2 mittel, 1 schwach; **N** = bindet Stickstoff, kein stickstoffhaltiger Dünger nötig.
 
-### Bepflanzung planen [[lkb 40–41]]
-Vor der ersten Aussaat entsteht ein **Plan**: Was wächst gleichzeitig, was nacheinander? Was wird gesät, was vorgezogen? Welche Ansprüche hat die Pflanze an den Boden? Dazu gehört auch: Sind es gute Nachbarn? Muss gedüngt werden? Wird vor oder nach den Ferien geerntet? Ist die Ferienbetreuung gesichert?
-- **Jüngere Kinder** bekommen zwei oder drei fertige Pläne mit beliebten Pflanzen (z. B. Tomaten oder Möhren) zur Auswahl.
-- **Ältere oder erfahrene Schulgärtner** wählen zuerst ihre Wunschpflanzen, tragen Kombination und Abfolge in einen Beetplan ein, prüfen anhand der Tabellen und ändern gegebenenfalls ab. Danach folgt der genaue Zeitplan.
+### Bepflanzung planen [[lkb 40]]
+Vor der ersten Aussaat entsteht ein **Plan**: Was wächst gleichzeitig, was nacheinander? Was wird gesät, was vorgezogen? Welche Ansprüche hat die Pflanze an den Boden? Dazu gehört auch: Sind es gute Nachbarn? Muss gedüngt werden? Wird vor oder nach den Ferien geerntet? Ist die Ferienbetreuung gesichert? [[lkb 41]]
+- **Jüngere Kinder** bekommen zwei oder drei fertige Pläne mit beliebten Pflanzen (z. B. Tomaten oder Möhren) zur Auswahl. [[lkb 41]]
+- **Ältere oder erfahrene Schulgärtner** wählen zuerst ihre Wunschpflanzen, tragen Kombination und Abfolge in einen Beetplan ein, prüfen anhand der Tabellen und ändern gegebenenfalls ab. Danach folgt der genaue Zeitplan. [[lkb 41]]
 - **Beispiel:** Radieschen oder Spinat (Vorkultur) werden im März ins Freiland gesät, gleichzeitig im Klassenzimmer Tomaten und Tagetes (Hauptkultur). Nach der Ernte kommen die vorgezogenen Pflanzen ins Beet, danach wird Feldsalat (Nachkultur) gesät. [[mat 1.15]]
 
 ### Pflegeplan [[lkb 41–42]]
@@ -182,11 +182,11 @@ Fünf Liter aus der Gießkanne, gleichmäßig auf 1 m² trockenen Boden verteilt
 
 [[ohne Beleg]]
 
-### Beet ist nicht gleich Beet [[gaf 18–19]]
-Wo ziehe ich mein Gemüse vor und wie sorge ich trotz mäßigen Bodens für eine üppige Ernte? Alles eine Frage des richtigen Beets.
-- **Frühbeet:** Frühbeetkästen helfen, das Gartenjahr zu verlängern und frostige Nächte zu überbrücken. Mit ihnen kann die Kraft der ersten Sonnenstrahlen genutzt werden und bereits ab Februar oder März kann die Aussaat beginnen.
-- **Hochbeet:** Werden sie regelmäßig neu aufgesetzt, sind Hochbeete dank unterschiedlicher Schichten besonders nährstoffreich. Die Erträge sind so höher als bei einem normalen Beet. Schnecken haben es zudem schwerer, außerdem sind Hochbeete rückenschonender.
-- **Gewächshaus:** Wer ein Gewächshaus besitzt, macht sich unabhängig. Nicht winterharte Pflanzen können zum Überwintern eingestellt werden, zudem bieten die Häuser Schutz vor Wind, Regen und Schnee. Nicht zuletzt können hier viel leichter wärmeliebende Gewächse angebaut werden.
+### Beet ist nicht gleich Beet
+Wo ziehe ich mein Gemüse vor und wie sorge ich trotz mäßigen Bodens für eine üppige Ernte? Alles eine Frage des richtigen Beets. [[gaf 18]]
+- **Frühbeet:** Frühbeetkästen helfen, das Gartenjahr zu verlängern und frostige Nächte zu überbrücken. Mit ihnen kann die Kraft der ersten Sonnenstrahlen genutzt werden und bereits ab Februar oder März kann die Aussaat beginnen. [[gaf 18]]
+- **Hochbeet:** Werden sie regelmäßig neu aufgesetzt, sind Hochbeete dank unterschiedlicher Schichten besonders nährstoffreich. Die Erträge sind so höher als bei einem normalen Beet. Schnecken haben es zudem schwerer, außerdem sind Hochbeete rückenschonender. [[gaf 18]]
+- **Gewächshaus:** Wer ein Gewächshaus besitzt, macht sich unabhängig. Nicht winterharte Pflanzen können zum Überwintern eingestellt werden, zudem bieten die Häuser Schutz vor Wind, Regen und Schnee. Nicht zuletzt können hier viel leichter wärmeliebende Gewächse angebaut werden. [[gaf 19]]
 
 ### Sechs Tipps für das Gemüsebeet [[gaf 19]]
 1. Wenn der Boden zu oft bearbeitet wird, fließt das Wasser schnell ab oder verdunstet. Deshalb sollte ein gesunder Boden selten bis gar nicht bearbeitet werden.
