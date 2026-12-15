@@ -1,0 +1,47 @@
+{
+  "name": "lernplattform",
+  "productName": "Lernplattform",
+  "version": "2026.1215.2244",
+  "description": "Lernplattform – Mathe, Englisch und Grundschule",
+  "author": "Moritz",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "bauen": "bash bauen.sh"
+  },
+  "devDependencies": {
+    "electron": "45.7.0",
+    "electron-builder": "26.0.12",
+    "resedit": "^2.0.3"
+  },
+  "build": {
+    "appId": "de.einmoritz.lernplattform",
+    "productName": "Lernplattform",
+    "copyright": "Moritz",
+    "directories": {
+      "output": "dist",
+      "buildResources": "res"
+    },
+    "files": [
+      "main.js",
+      "icon.png",
+      "package.json",
+      "web/**/*"
+    ],
+    "asar": true,
+    "compression": "normal",
+    "afterPack": "./exe-infos.js",
+    "win": {
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "res/icon.ico",
+      "signAndEditExecutable": false
+    }
+  }
+}
