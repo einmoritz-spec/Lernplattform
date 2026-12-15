@@ -1695,7 +1695,7 @@ const TAB_MAL = {
   pruefe: (d, it, eig) => AB.propagiere(tabMalRegeln(d), eig).konflikt != null ? "widerspruch" : "",
   werte: (d, it) => AB.propagiere(tabMalRegeln(d), { ...(it.vl || {}), ...it.eig, ...(it.zus || {}) }).werte,
   alle(d, it) { const [sp, zl] = tabMasse(d), e = { ...(it.vl || {}), ...it.eig }, C = Math.min(100, Math.max(+d.max || 10, +d.maxL || 10, ...Object.values(e).map(Number)));
-    return AB.propAlle(tabMalRegeln(d), e, [...Array.from({ length: sp }, (_, i) => "o" + i), ...Array.from({ length: zl }, (_, j) => "l" + j)], 1, C, tabFelder(d)); },
+    return AB.propAlle(tabMalRegeln(d), e, [...Array.from({ length: sp }, (_, i) => "o" + i), ...Array.from({ length: zl }, (_, j) => "l" + j)], 1, C + 1, tabFelder(d), w => tabFelder(d).every(k => w[k] >= 1)); },
   setze(it, x) { it.zus = x; },
 };
 const tabS = d => d.op === "·" ? TAB_MAL : TAB_PLUS, tabSig = d => "t" + (d.op === "·" ? "·" : "+") + tabMasse(d).join("x");
