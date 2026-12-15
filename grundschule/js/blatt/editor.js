@@ -1309,6 +1309,7 @@ const RAIL_EXTRA = {
   fav: ["Favoriten", "M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"],
   zul: ["Zuletzt", "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2"],
   browser: ["Browser", "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"],
+  designer: ["Designer", "M4 4h9v7H4zM4 14h6v6H4zM14.5 19.5l5-5-2.5-2.5-5 5V19.5zM16 3v6M13 6h6"],
 };
 const svgP = d => `<svg viewBox="0 0 24 24"><path d="${d || "M5 5h14v14H5z"}"/></svg>`;
 let bibFach = lsGet("abBibFach", "mathe");
@@ -1504,7 +1505,7 @@ function baueBib() {
   const railKn = (k, kurz, lang, ic) => `<button data-rail="${esc(k)}" class="${k === bibFach ? "an" : ""}" data-tip="${esc(lang)}">${svgP(ic)}<span>${esc(kurz)}</span></button>`;
   bib.innerHTML = `<nav class="ab-rail">${daten.map(f => { const r = RAIL[f.key] || [f.name, null, "M5 5h14v14H5z"]; return railKn(f.key, r[0], r[1] || f.name, r[2]); }).join("")}
       <i class="ab-rail-tr"></i>${railKn("fav", RAIL_EXTRA.fav[0], "Favoriten", RAIL_EXTRA.fav[1])}${railKn("zul", RAIL_EXTRA.zul[0], "Zuletzt benutzt", RAIL_EXTRA.zul[1])}
-      <button class="ab-rail-browser" data-browser="1" data-tip="Alle Bausteine mit Vorschau">${svgP(RAIL_EXTRA.browser[1])}<span>Browser</span></button></nav>
+      <button class="ab-rail-browser" data-browser="1" data-tip="Alle Bausteine mit Vorschau">${svgP(RAIL_EXTRA.browser[1])}<span>Browser</span></button><button class="ab-rail-designer" data-designer="1" data-tip="Eigenes Aufgabenformat gestalten">${svgP(RAIL_EXTRA.designer[1])}<span>Designer</span></button></nav>
     <div class="ab-bib-panel"><div class="ab-bib-kopf"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBibSuche" placeholder="Baustein suchen"></div><button class="ab-ordnen-kn${bibOrdnen ? " an" : ""}" data-ordnen="1" data-tip="Reihenfolge ändern">${svgP(ORD_IC)}</button><button class="ab-zuklapp" data-tip="Einklappen">${IC.links}</button></div>
     ${bibOrdnen ? `<div class="ab-ord-leiste"><button class="ab-bbk-knopf" data-ord="zurueck"${ordnungFrei() ? " disabled" : ""}>Zurücksetzen</button><button class="ab-bbk-knopf haupt" data-ord="fertig">Fertig</button></div>` : ""}
     <div class="ab-schnell">${[["ueberschrift", IC.ueberschrift, "Titel"], ["text", IC.text, "Text"], ["bild", IC.bild, "Bild"], ["kasten", IC.kategorie, "Kasten"], ["tabelle", IC.tabelle, "Tabelle"], ["linien", IC.linien, "Linien"], ["linie", IC.trenner, "Trenner"], ["umbruch", IC.umbruch, "Umbruch"]].filter(([t]) => B[t]).map(([t, ic, n]) => `<button class="ab-bib-el ab-schnell-el" data-typ="${t}" data-such="" data-tip="${esc(B[t].name)}">${ic}<span>${n}</span></button>`).join("")}<button class="ab-bib-el ab-schnell-el" data-sympop="1" data-such="" data-tip="Symbol">${symIc("schreiben")}<span>Symbol</span></button></div>
@@ -1531,6 +1532,7 @@ function baueBib() {
     if (oa) { if (oa.dataset.ord === "fertig") ordnenModus(false); else if (confirm("Eigene Reihenfolge von Fächern, Bereichen und Bausteinen zurücksetzen?")) { lsSet("abOrdnung", null); baueBib(); meldung("Reihenfolge zurückgesetzt"); } return; }
     const r = e.target.closest("[data-rail]"); if (r) { if (bibOrdnen && r.dataset.rail === bibFach) return; fachWaehlen(r.dataset.rail); return; }
     if (e.target.closest("[data-browser]")) { bausteinBrowser(); return; }
+    if (e.target.closest("[data-designer]")) { formatOeffnen(null); return; }
     const kk = e.target.closest(".ab-kat-kopf");
     if (kk) { if (!kk.parentElement.matches(".ab-fach")) { katKlapp(kk.closest(".ab-kat"), bibOffen); requestAnimationFrame(() => bibBreiten()); } return; }
     if (e.target.closest(".ab-zuklapp")) bibUmschalten();
@@ -1811,7 +1813,7 @@ function bausteinBrowser() {
   let fach = ["fav", "zul"].includes(bibFach) || !daten.some(f => f.key === bibFach) ? (daten.find(f => f.key === "mathe") || daten[0]).key : bibFach, ber = null, q = "";
   const ov = document.createElement("div"); ov.className = "ab-bro-bg";
   const navKn = (k, name, n, ic) => `<button data-bf="${esc(k)}">${svgP(ic)}<span>${esc(name)}</span>${n != null ? `<small>${n}</small>` : ""}</button>`;
-  ov.innerHTML = `<div class="ab-bro"><div class="ab-bro-kopf">${IC.suche}<input type="search" placeholder="Baustein suchen"><button class="ab-ik" data-bro="zu" data-tip="Schließen (Esc)">${IC.zu}</button></div>
+  ov.innerHTML = `<div class="ab-bro"><div class="ab-bro-kopf">${IC.suche}<input type="search" placeholder="Baustein suchen"><button class="knopf leise" data-bro="designer">${svgP(RAIL_EXTRA.designer[1])}Eigenes Format gestalten</button><button class="ab-ik" data-bro="zu" data-tip="Schließen (Esc)">${IC.zu}</button></div>
     <div class="ab-bro-k"><nav class="ab-bro-nav">${navKn("fav", "Favoriten", bibFav.length, RAIL_EXTRA.fav[1])}${navKn("zul", "Zuletzt", null, RAIL_EXTRA.zul[1])}<i></i>
       ${daten.map(f => navKn(f.key, f.name.replace(" (Praxis Grundschule)", ""), f.n, (RAIL[f.key] || [])[2])).join("")}</nav>
     <div class="ab-bro-in"><div class="ab-bro-chips"></div><div class="ab-bro-raster"></div></div></div></div>`;
@@ -1845,6 +1847,7 @@ function bausteinBrowser() {
   inp.oninput = () => { q = inp.value.trim().toLowerCase(); zeige(); };
   ov.onclick = e => {
     if (e.target === ov || e.target.closest('[data-bro="zu"]')) return zu();
+    if (e.target.closest('[data-bro="designer"]')) { zu(); return formatOeffnen(null); }
     const bf = e.target.closest("[data-bf]"); if (bf) { fach = bf.dataset.bf; ber = null; q = ""; inp.value = ""; return zeige(); }
     const bc = e.target.closest("[data-bc]"); if (bc) { ber = bc.dataset.bc || null; return zeige(); }
     const st = e.target.closest(".ab-bro-stern"); if (st) { const r = JSON.parse(st.closest(".ab-bro-karte").dataset.rec); favUmschalten(r); st.classList.toggle("an", istFav(r)); const n = $('[data-bf="fav"] small', ov); if (n) n.textContent = bibFav.length; return; }
@@ -3754,7 +3757,7 @@ let zwischen = [];
 function tasten(e) {
   if (!$("#abEditor")) return;
   if (e.key === "Escape" && $(".ab-pop")) return; // Aufklappfenster schließen sich selbst
-  if ($(".ab-bro-bg")) return; // Baustein-Browser hat eigene Tasten
+  if ($(".ab-bro-bg") || $(".ds")) return; // Baustein-Browser und Designer haben eigene Tasten
   if ($(".overlay:not([hidden])") && !e.target.closest?.(".ab-galerie")) return;
   const imFeld = e.target.matches?.("input, textarea, select, [contenteditable]");
   const strg = e.ctrlKey || e.metaKey;

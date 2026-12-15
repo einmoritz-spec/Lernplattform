@@ -189,13 +189,14 @@ function teilZeichnen(t, fmt, item, c, s = 1, o = {}) {
 }
 
 /* ---------- Karte ---------- */
-function karteZeichnen(fmt, item, c, s, o) {
+function rahmenZeichnen(fmt, s = 1, o = {}) {
   const k = fmt.karte, w = k.w * s, h = k.h * s, [fl, li] = ton(fmt, o.farbe);
-  let svg = "";
-  if (k.rahmen !== "ohne") {
-    const fill = k.rahmen === "flaeche" && fl !== "none" ? fl : "none";
-    svg += S.rect(.2, .2, w - .4, h - .4, { farbe: o.farbe === false ? FARBE.linie : li, fill, d: .35, rx: 2.5, strich: k.rahmen === "strich" ? "1.6 1.2" : undefined });
-  }
+  if (k.rahmen === "ohne") return "";
+  const fill = k.rahmen === "flaeche" && fl !== "none" ? fl : "none";
+  return S.rect(.2, .2, w - .4, h - .4, { farbe: o.farbe === false ? FARBE.linie : li, fill, d: .35, rx: 2.5, strich: k.rahmen === "strich" ? "1.6 1.2" : undefined });
+}
+function karteZeichnen(fmt, item, c, s, o) {
+  const svg = rahmenZeichnen(fmt, s, o);
   const bsp = !c.loes && o.beispiel && o.karteNr === 0, ct = bsp ? { ...c, loes: true } : c;
   let teile = "";
   for (const t of fmt.teile) teile += teilZeichnen(t, fmt, item, ct, s, o);
@@ -330,5 +331,5 @@ function fmtListeBinden(el, fmt, holen, aendern, o = {}) {
   });
 }
 
-Object.assign(AB, { formatHolen, formatBaustein, formatAktualisieren, formatNeuer: neuereFassung, formatExtra, fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
+Object.assign(AB, { formatRahmen: rahmenZeichnen, formatHolen, formatBaustein, formatAktualisieren, formatNeuer: neuereFassung, formatExtra, fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
 })();
