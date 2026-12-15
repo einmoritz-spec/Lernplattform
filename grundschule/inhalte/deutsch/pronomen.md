@@ -24,11 +24,25 @@ schlagworte: Pronomen, Fürwort, Personalpronomen, Possessivpronomen, ich du er 
 
 Der 2. Fall fehlt, weil er kaum noch benutzt wird (*Gedenke meiner*). Mit *er, sie, es, wir, sie* ersetzt man **schon genannte Nomen**: *Wo ist mein Ball? Er liegt unter dem Bett.* **Es** steht auch, wenn der Verursacher nicht genannt wird: *Es schneit. Es donnert.*
 
-### Possessivpronomen [[gsg 54–57]]
-*mein, dein, sein, ihr, unser, euer, ihr* drücken aus, **wem** etwas oder **zu wem** jemand gehört – auch ohne echten Besitz (*meine Mutter, meinen Bus*). Zu jedem Personalpronomen gehört eines (*ich – mein, er/es – sein, sie – ihr*). Meist **begleiten** sie ein Nomen und richten sich nach ihm (*mein Freund, meine Freundin, meinem Kaninchen*); sie können auch **Stellvertreter** sein: *Wem gehört der Ball? Es ist meiner.*
+### Possessivpronomen (besitzanzeigendes Fürwort)
+**Possessivpronomen** sind *mein, dein, sein, ihr, unser, euer, ihr*. Mit ihnen kann man ausdrücken, wem etwas oder zu wem jemand gehört. Das kann auch etwas sein, was man nicht direkt besitzt: *Meine Mutter hat verschlafen. Ich verpasse bestimmt meinen Bus.* [[gsg 54]]
 
-### Demonstrativpronomen [[gsg 58–61]]
-Mit *dieser, diese, dieses – der, die, das – jener, jene, jenes* **zeigt** man auf etwas oder weist auf Gesagtes hin und hebt es hervor: *Diese Farbe gefällt mir. Die dort noch besser.* Als Begleiter richten sie sich nach dem Nomen, als Stellvertreter nach dem ersetzten Nomen (*Ich brauche eine Hose. Diese ist zu eng.*). *Das* kann auf einen ganzen Satz hinweisen.
+Jedem Personalpronomen kann ein Possessivpronomen zugeordnet werden: *ich – mein, du – dein, er – sein, sie – ihr, es – sein, wir – unser, ihr – euer, sie – ihr* (*Ich habe einen Freund. Das ist mein Freund.*). [[gsg 55]]
+
+Das Possessivpronomen wird meistens als **Begleiter** eines Nomens verwendet. Dann steht es vor dem Nomen. Es richtet sich im Singular und Plural, im Geschlecht und im Fall nach dem Nomen. Es wird **dekliniert (gebeugt)**: [[gsg 56]]
+- Singular: *Mein Freund / meine Freundin / mein Kaninchen ist witzig. – Über die Späße meines Freundes / meiner Freundin / meines Kaninchens lachen alle. – Mit meinem Freund / meiner Freundin / meinem Kaninchen übe ich Zauberkunststücke. – Bald melde ich meinen Freund / meine Freundin / mein Kaninchen und mich im Zirkus an.* [[gsg 56]]
+- Plural: *Meine Freunde / meine Freundinnen / meine Kaninchen sind witzig. – Über die Späße meiner Freunde … lachen alle. – Mit meinen Freunden / meinen Freundinnen / meinen Kaninchen übe ich Zauberkunststücke. – Bald melde ich meine Freunde … an.* [[gsg 57]]
+
+Die Possessivpronomen *dein, sein, ihr, unser, euer, ihr* werden wie *mein* dekliniert. Das Possessivpronomen kann auch als **Stellvertreter** für ein Nomen verwendet werden: *Wem gehört der Ball? Es ist meiner. Von wegen, es ist seiner.* [[gsg 57]]
+
+### Demonstrativpronomen (hinweisendes Fürwort)
+Mit einem **Demonstrativpronomen** zeigt man auf etwas oder weist auf etwas Gesagtes hin. Das wird dann besonders hervorgehoben: *dieser, diese, dieses* (*Diese Farbe gefällt mir gut.*), *der, die, das* (*Die dort gefällt mir noch besser.*), *jener, jene, jenes* (*Jene Farbe neulich war die beste.*). [[gsg 58]]
+
+Das Demonstrativpronomen kommt oft als **Begleiter** eines Nomens vor. Dann steht es vor dem Nomen. Es richtet sich im Singular und Plural, im Geschlecht und im Fall nach dem Nomen. Es wird **dekliniert (gebeugt)**: [[gsg 59]]
+- Singular: *Dieser Rock / diese Hose / dieses Hemd ist zu eng. – Die Farbe dieses Rockes / dieser Hose / dieses Hemdes ist zu grell. – Diesem Rock / dieser Hose / diesem Hemd fehlt ein Knopf. – Ich sende diesen Rock / diese Hose / dieses Hemd zurück.* [[gsg 59]]
+- Plural: *Diese Röcke sind zu eng. – Die Farben dieser Röcke sind zu grell. – Diesen Röcken fehlt ein Knopf. – Ich sende diese Röcke zurück.* *Jener, jene, jenes* werden wie *dieser, diese, dieses* dekliniert. [[gsg 60]]
+
+Das Demonstrativpronomen kann auch als **Stellvertreter** für ein Nomen verwendet werden. Es wird wie das Nomen, das es ersetzt, dekliniert (gebeugt): *Ich brauche einen Mantel. Dieser ist zu klein. – Passt die Hose? Jene neulich passte besser. – Welches T-Shirt gefällt dir? Das dort!* Das Demonstrativpronomen kann auch auf einen **ganzen Satz** hinweisen: *Was, du gehst jetzt in die Stadt? Ja, das habe ich dir doch gesagt.* [[gsg 61]]
 
 ### Fragewörter und Relativpronomen [[gsg 110, 121]]
 *Wer* (Person) und *was* (Sache) sind Fragepronomen und werden gebeugt (*wessen, wem, wen*); *welcher, welche, welches* ebenso. **Relativpronomen** (*der, die, das*) leiten einen Relativsatz ein und beziehen sich auf ein Wort im Hauptsatz: *Dort sitzt ein Junge, der auf den Bus wartet.* → [Haupt- und Nebensatz](#/thema/deutsch/satzgefuege) [[gsg 120]]

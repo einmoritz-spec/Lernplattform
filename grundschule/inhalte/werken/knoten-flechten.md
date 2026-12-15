@@ -10,11 +10,11 @@ laender: th
 schlagworte: Knoten, Überhandknoten, Schuhbindeknoten, Schleife, Kordel, drehen, Flechten, Dreier-Zopf, Fadenlegen, Freundschaftsband, Schlüsselanhänger, Wolle, Feinmotorik
 ---
 ## Sachinfo
-### Knoten, Schnur drehen, wickeln, flechten (Technik und Design, Österreich) [[oot 16, 18, 21, 38, 40]]
+### Knoten, Schnur drehen, wickeln, flechten (Technik und Design, Österreich)
 Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe.
-- **1. Schulstufe:** Mit jeweils geeigneten Materialien u. a. knoten, Schnur drehen, wickeln. Beispielhafte Bewertungskriterien: „eine Schnur drehen“, „wickeln, einen Knoten binden“.
-- **2. Schulstufe:** u. a. flechten, Masche bilden, weben; Bewertungskriterium „weben, flechten“. Unterschiedliche Verfahren unter Anleitung anwenden z.B. Fingerstricken, stricken mit der Strickgabel, häkeln: Fingerhäkeln oder mit der Häkelnadel, Umgang mit Nadel und Faden, Luftmaschen …
-- **3. Schulstufe:** z. B. Filzen, Knüpfen u. Flechten, Maschen bilden mit: Strickliesel, Strickbrett, Stricknadel, Häkelnadel.
+- **1. Schulstufe:** Mit jeweils geeigneten Materialien u. a. knoten, Schnur drehen, wickeln. Beispielhafte Bewertungskriterien: „eine Schnur drehen“, „wickeln, einen Knoten binden“. [[oot 16, 38]]
+- **2. Schulstufe:** u. a. flechten, Masche bilden, weben; Bewertungskriterium „weben, flechten“. Unterschiedliche Verfahren unter Anleitung anwenden z.B. Fingerstricken, stricken mit der Strickgabel, häkeln: Fingerhäkeln oder mit der Häkelnadel, Umgang mit Nadel und Faden, Luftmaschen … [[oot 18, 19, 40]]
+- **3. Schulstufe:** z. B. Filzen, Knüpfen u. Flechten, Maschen bilden mit: Strickliesel, Strickbrett, Stricknadel, Häkelnadel. [[oot 21]]
 
 ### Lernaufgabe „Wassergeist trifft Feuerball“ [[oot 28]]
 Anwendungsbereich: Spiele; Fächerbindung: Bewegung und Sport. Entwickeln: Fasern und Fäden erkunden (Wolle zerlegen, trieseln), Kleinmotorik kontrollieren und steuern, mit den jeweils geeigneten Materialien: messen und über Körpermaße vergleichen, schneiden, knoten, Schnur drehen, Fingerstricken … Herstellen: eigene Werkstücke erarbeiten; Materialien verarbeiten, nachhaltig einsetzen und richtig entsorgen.
@@ -76,11 +76,11 @@ Beim **Kordeldrehen** drehst du einen langen Faden, bis er sich kringelt. Dann l
 Einen einfachen Faden und eine Kordel aus demselben Faden belasten (z. B. mit einem Eimerchen Sand): Was hält mehr? [[ohne Beleg]]
 
 ## Unterrichtsideen
-### Aus der Handreichung [[oot 11–12, 28]]
-- **Lernaufgabe „Wassergeist trifft Feuerball“:** Wurfbälle aus Tennisbällen, Stoff und selbst gedrehten Schnüren gestalten und damit im Sportunterricht Spiele erfinden (Ablauf in der Sachinfo).
-- **Schnur drehen, fädeln – Fädelspiele** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten): Material Filz, Woll- und Garnreste, Holzperlen, Klettband; Werkzeug Schere, Nadel, Lochzange; Verfahren umformen (fädeln, drehen).
-- **Wickeln – Herz** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten): Fäden und Fasern erkunden, wickeln, Schnur drehen; Material Wolle, Karton, Holzleisten (Rahmen), Klebstoff; Werkzeug Schere; Verfahren wickeln, Schnur drehen.
-- **Fadenbild** (Jahresplanung 1. Klasse, 2 Unterrichtseinheiten): Material Filz, Wolle, Klebstoff; Werkzeug Schere; Verfahren trieseln (- aufdrehen von Schnüren, Garnen,…).
+### Aus der Handreichung
+- **Lernaufgabe „Wassergeist trifft Feuerball“:** Wurfbälle aus Tennisbällen, Stoff und selbst gedrehten Schnüren gestalten und damit im Sportunterricht Spiele erfinden (Ablauf in der Sachinfo). [[oot 28]]
+- **Schnur drehen, fädeln – Fädelspiele** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten): Material Filz, Woll- und Garnreste, Holzperlen, Klettband; Werkzeug Schere, Nadel, Lochzange; Verfahren umformen (fädeln, drehen). Entwickeln: Motorik kontrollieren und steuern; Herstellen: Materialien verarbeiten und richtig entsorgen. [[oot 11]]
+- **Wickeln – Herz** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten): Fäden und Fasern erkunden, wickeln, Schnur drehen; Material Wolle, Karton, Holzleisten (Rahmen), Klebstoff; Werkzeug Schere; Verfahren wickeln, Schnur drehen. [[oot 12]]
+- **Fadenbild** (Jahresplanung 1. Klasse, 2 Unterrichtseinheiten): Material Filz, Wolle, Klebstoff; Werkzeug Schere; Verfahren trieseln (- aufdrehen von Schnüren, Garnen,…); dazu Werkraumordnung und Sicherheitsbestimmungen einhalten. [[oot 11]]
 
 ### Weitere Ideen
 - **Schleifen-Führerschein:** Schuhe binden üben (Schuhattrappe aus Karton). [[ohne Beleg]]

@@ -18,21 +18,25 @@ Man unterscheidet den **einfachen** und den **zusammengesetzten** Satz. Der einf
 ### Hauptsatz [[gsg 115]]
 Der Hauptsatz kann **allein stehen** und hängt von keinem anderen Satz ab. Er besteht mindestens aus **Subjekt und Prädikat** (*Luzie schreibt.*); die Verbform steht an **zweiter Stelle**. Hauptsätze werden durch **Komma** oder durch **und / oder** verbunden – dann entfällt das Komma. Hauptsätze können Aussage-, Frage-, Aufforderungs- und Ausrufesätze sein.
 
-### Nebensatz [[gsg 116–119, 123]]
-Der Nebensatz kann **nicht allein stehen**; er ergibt nur mit einem Hauptsatz einen Sinn. Er wird durch ein **Bindewort** (Konjunktion) angeschlossen – diese Verbindung heißt **Satzgefüge**. Die **Verbform steht im Nebensatz am Ende**: *Luzie forscht in ihrem Labor, weil sie dort ungestört arbeiten kann.* Das Bindewort bestimmt den Inhalt:
+### Nebensatz
+Der Nebensatz kann **nicht für sich alleine stehen**. Er ergibt nur einen Sinn, wenn er mit einem Hauptsatz verknüpft ist. Verknüpft wird er durch ein **Bindewort** (Konjunktion). Diese Verknüpfung nennt man **Satzgefüge**. Die **konjugierte Verbform steht im Nebensatz immer am Ende**: *Luzie forscht in ihrem Labor, weil sie dort ungestört arbeiten kann.* [[gsg 116]]
+
+Es gibt viele verschiedene Bindewörter. Je nachdem durch welches Bindewort ein Nebensatz eingeleitet wird, ändert sich der Inhalt des ganzen Satzgefüges: [[gsg 117–119]]
 
 | Bindewort | worum es geht |
 |---|---|
 | *wo, woher, wohin* | Ort, Richtung |
 | *seit, als, nachdem, während, bevor* | Zeit |
-| *weil, da* | Grund |
-| *wie, indem* | Art und Weise |
-| *obwohl, auch wenn* | Gegengrund |
-| *damit* | Zweck, Absicht |
+| *weil, da* | Grund oder Ursache |
+| *wie, indem* | Art und Weise, wie etwas geschieht |
+| *obwohl, auch wenn* | warum trotzdem etwas stattfindet (Gegengrund) |
+| *damit* | Zweck oder Absicht |
 | *dass, sodass* | Folge |
 | *falls, wenn, sofern* | Bedingung |
 
-Der Nebensatz kann **hinter**, **vor** oder **eingeschoben** in den Hauptsatz stehen: *Weil ich nicht zu spät kommen will, bin ich so früh dran.* Haupt- und Nebensatz werden durch **Komma** getrennt.
+Beispiele: *Das Skagerrak ist da, wo sich Nordsee und Ostsee treffen. Der Igel hat kaum Feinde, weil er spitze Stacheln hat. Der Adventskranz brannte, obwohl wir aufgepasst hatten. Rufe mich an, falls du Hilfe brauchst.* [[gsg 117–119]]
+
+Der Nebensatz ist dem Hauptsatz **untergeordnet**. Er kann seine Stellung verändern, je nachdem was man besonders hervorheben will. Er kann **hinter** dem Hauptsatz oder **vor** ihm stehen. Er kann aber auch in ihn **eingeschoben** sein: *Ich bin so früh dran, weil ich nicht zu spät kommen will. Weil ich nicht zu spät kommen will, bin ich so früh dran. Ich bin, weil ich nicht zu spät kommen will, so früh dran.* Haupt- und Nebensatz werden durch **Komma** getrennt. [[gsg 123]]
 
 ### Relativsatz [[gsg 121]]
 Der Relativsatz ist ein Nebensatz, der mit einem **Relativpronomen** (*der, die, das*) beginnt. Es bezieht sich auf ein Wort im Hauptsatz, steht oft direkt dahinter und stimmt in Geschlecht und Zahl mit ihm überein: *Dort sitzt ein Junge, der auf den Bus wartet.* Den Fall bestimmt seine Rolle im Nebensatz (*dessen, dem, den*); oft steht eine Präposition davor (*auf dem ich sonst sitze*). [[gsg 120]]
