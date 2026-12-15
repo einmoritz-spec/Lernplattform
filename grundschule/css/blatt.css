@@ -1744,8 +1744,54 @@ body.ab-dunkel .ab-selbst-fertig.erledigt{background:none;border-color:var(--lin
 .ab-selbst-menue>button:hover{background:var(--flaeche)}
 .ab-selbst-menue>button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;color:var(--grau)}
 .ab-selbst-menue>button small{margin-left:auto;font:700 12px Nunito,sans-serif;color:var(--akzent)}
-.ab-selbst-sch{padding:8px 10px 6px;border-top:1px solid var(--linie);margin-top:4px}
-.ab-selbst-sch span{display:block;font:600 12px Nunito,sans-serif;color:var(--grau);margin-bottom:7px}
-.ab-selbst-sch div{display:flex;gap:5px}
-.ab-selbst-sch button{flex:1;display:grid;place-items:center;padding:5px 0;border-radius:7px;border:1px solid var(--linie);font:700 13px Nunito,sans-serif;color:var(--akzent)}
-.ab-selbst-sch button:hover{background:rgba(45,108,223,.08);border-color:rgba(45,108,223,.4)}
+.ab-selbst-sch{padding:9px 6px 4px;border-top:1px solid var(--linie);margin-top:4px}
+.ab-selbst-sch span{display:block;font:600 12px Nunito,sans-serif;color:var(--grau);margin:0 4px 7px}
+.ab-selbst-sch div{display:flex;gap:2px;padding:3px;border-radius:10px;background:var(--flaeche)}
+.ab-pop .ab-selbst-sch button{flex:1;display:flex;align-items:center;justify-content:center;width:auto;height:30px;padding:0;border-radius:7px;font:700 13px Nunito,sans-serif;color:var(--grau);text-align:center;background:none;border:0}
+.ab-pop .ab-selbst-sch button:hover{background:var(--karte);color:var(--akzent);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+/* Würfelgebäude selbst bauen (3D-Werkzeug) */
+.wg-ed-bg{position:fixed;inset:0;z-index:300;background:rgba(20,26,34,.42);display:grid;place-items:center;padding:20px}
+.wg-ed{width:min(980px,100%);height:min(640px,100%);background:var(--karte,#fff);color:var(--tinte);border-radius:16px;box-shadow:0 24px 70px rgba(10,20,30,.3);display:grid;grid-template-rows:auto 1fr auto;overflow:hidden;font-family:Nunito,sans-serif}
+.wg-ed header{display:flex;align-items:center;gap:14px;padding:12px 14px 12px 20px;border-bottom:1px solid var(--linie)}
+.wg-ed header b{font-size:16px}
+.wg-ed .wg-zahl{margin-left:auto;font:700 13px Nunito,sans-serif;color:var(--grau)}
+.wg-seg{display:flex;gap:2px;background:var(--flaeche);border-radius:9px;padding:3px}
+.wg-seg button{padding:5px 11px;border-radius:7px;font:600 13px Nunito,sans-serif;color:var(--grau)}
+.wg-seg button.an{background:var(--karte);color:var(--akzent);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.wg-ik{width:34px;height:34px;display:grid;place-items:center;border-radius:9px;color:var(--grau)}
+.wg-ik:hover{background:var(--flaeche);color:var(--tinte)}
+.wg-ik svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wg-haupt{display:grid;grid-template-columns:1fr 240px;min-height:0}
+.wg-buehne{position:relative;min-height:0;background:var(--papier)}
+.wg-buehne canvas{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;touch-action:none}
+.wg-dreh{position:absolute;left:12px;top:12px;display:flex;gap:4px;background:var(--karte);border:1px solid var(--linie);border-radius:11px;padding:3px}
+.wg-tipp{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:600 12px Nunito,sans-serif;color:var(--hell);pointer-events:none}
+.wg-ed aside{border-left:1px solid var(--linie);padding:18px;display:flex;flex-direction:column;gap:10px;min-height:0}
+.wg-titel{font:800 11px Nunito,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--hell)}
+.wg-plan{display:grid;gap:0;border:1.5px solid var(--tinte);align-self:center;width:min(100%,200px)}
+.wg-plan button{aspect-ratio:1;border:.5px solid var(--tinte);font:700 20px Nunito,sans-serif;color:var(--tinte)}
+.wg-plan button.voll{background:rgba(45,108,223,.08)}
+.wg-plan button:hover{background:rgba(45,108,223,.16)}
+.wg-vorne{text-align:center;font:600 12px Nunito,sans-serif;color:var(--grau);margin-top:-4px}
+.wg-hinweis{font:600 12px Nunito,sans-serif;color:#b7791f;min-height:16px;text-align:center}
+.wg-knoepfe{display:flex;gap:6px;margin-top:auto}
+.wg-k{flex:1;padding:8px 12px;border-radius:9px;border:1px solid var(--linie);font:700 13px Nunito,sans-serif;color:var(--tinte);background:var(--karte)}
+.wg-k:hover:not(:disabled){border-color:var(--akzent);color:var(--akzent)}
+.wg-k:disabled{opacity:.4;cursor:default}
+.wg-ed footer{display:flex;justify-content:flex-end;gap:8px;padding:12px 14px;border-top:1px solid var(--linie)}
+.wg-ed footer .wg-k{flex:none;min-width:110px}
+.wg-k.haupt{background:var(--akzent);border-color:var(--akzent);color:#fff}
+.wg-k.haupt:hover{filter:brightness(1.08);color:#fff}
+@media (max-width:700px){.wg-haupt{grid-template-columns:1fr;grid-template-rows:1fr auto}.wg-ed aside{border-left:0;border-top:1px solid var(--linie);flex-direction:row;flex-wrap:wrap;align-items:center}.wg-plan{width:120px}.wg-knoepfe{margin-top:0}}
+/* Würfelgebäude im Bearbeiten-Bereich: Kacheln mit kleinem Schrägbild */
+.wg-kacheln{display:flex;flex-wrap:wrap;gap:7px;margin:2px 0 14px}
+.wg-kachel{position:relative;width:64px;height:64px;border:1px solid var(--linie);border-radius:11px;background:var(--karte);display:grid;place-items:center;padding:6px}
+.wg-kachel svg{width:100%;height:100%}
+.wg-kachel b{position:absolute;left:6px;top:4px;font:700 10px Nunito,sans-serif;color:var(--hell)}
+.wg-kachel:hover{border-color:var(--akzent)}
+.wg-kachel.plus{border-style:dashed;color:var(--hell)}
+.wg-kachel.plus svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+.wg-kachel i{position:absolute;right:-6px;top:-6px;width:18px;height:18px;border-radius:50%;background:var(--tinte);color:var(--karte);display:none;place-items:center;font-style:normal;font-size:12px;line-height:1}
+.wg-kachel:hover i{display:grid}
+.wg-kachel-weg{position:absolute;right:-6px;top:-6px;width:18px;height:18px;border-radius:50%;background:var(--tinte);color:var(--karte);display:none;place-items:center;font:700 12px/1 Nunito,sans-serif;z-index:1}
+span:hover>.wg-kachel-weg{display:grid}
