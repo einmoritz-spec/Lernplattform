@@ -900,3 +900,5 @@ h4 .quelle+.quelle{margin-left:5px}
 .arb-lr i.lr-F,.arb-chip.lr-F svg,.arb-marken .lr-F.an svg{color:#2a7fbf}
 .arb-lr i.lr-M,.arb-chip.lr-M svg,.arb-marken .lr-M.an svg{color:#1d4f91}
 .arb-lr svg{stroke-width:2.2}
+.art-link{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--akzent) 55%,transparent);text-decoration-thickness:1.5px;text-underline-offset:2px}
+.art-link:hover{color:var(--akzent)}

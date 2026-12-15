@@ -41,7 +41,7 @@ REIHE = {
     "schulgarten": "gartenarten schulgarten-gestalten gartengeraete gaertnern-ohne-garten blumen-zierpflanzen kletterpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren faerbe-faser-oelpflanzen ernte-verwertung saatgut-vermehrung nuetzlinge bienenfreundlich lebensraeume-biotope garten-sinne forschen-im-garten gartenjahr-klima",
     "mathe": "zahlen-bis-20 zahlzerlegung einspluseins zahlenraum-100 rechnen-bis-100 einmaleins division rechengesetze zahlenraum-1000 halbschriftlich schriftliche-addition schriftliche-subtraktion roemische-zahlen zahlenraum-million schriftliche-multiplikation schriftliche-division teilbarkeit sachaufgaben orientierung-raum ebene-figuren koerper symmetrie wuerfelgebaeude koerpernetze geodreieck-zirkel umfang-flaeche vergroessern-parkette geld zeit-uhr laengen gewichte hohlmasse brueche-komma muster-folgen zahlenmauern zuordnungen programmieren daten-diagramme kombinatorik zufall",
     "deutsch": "gespraechsregeln erzaehlen zuhoeren szenisches-spiel vortragen anlaute handschrift schreibprozess erzaehlung-schreiben beschreiben brief kreatives-schreiben digital-schreiben rechtschreibstrategien grossschreibung doppelkonsonant-dehnung woerterbuch satzzeichen s-laute lesen-lernen vorlesen lesestrategien maerchen gedichte kinderbuch comics sachtexte fabeln-sagen medien nomen satzarten verben adjektive wortfamilien pronomen satzglieder sprachvielfalt",
-    "sachunterricht": "pflanzen-wachstum fotosynthese fruehblueher baeume tiere-winter voegel haustiere wiese insekten-bienen wald gewaesser meer-kueste nahrungskette landwirtschaft nutzpflanzen koerper-sinne zaehne ernaehrung trinken obst-gemuese saison-region getreide-brot milch kochen mein-koerper erste-hilfe skelett-bewegung pubertaet wetter wasser luft schwimmen-sinken magnetismus stoffe schall muell lebensmittel-wertschaetzen sonnensystem feuer strom energie hebel schulweg plaene-karten fahrrad kompass bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung vielfalt demokratie medien-nutzung internet",
+    "sachunterricht": "pflanzen-wachstum fotosynthese fruehblueher baeume tiere-winter voegel haustiere wiese insekten-bienen wald gewaesser teich-see bach-fluss meer-kueste gewaesser-erkunden saeugetiere-am-wasser wasservoegel amphibien fische kleintiere-im-wasser wasserpflanzen nahrungskette landwirtschaft nutzpflanzen koerper-sinne zaehne ernaehrung trinken obst-gemuese saison-region getreide-brot milch kochen mein-koerper erste-hilfe skelett-bewegung pubertaet wetter wasser luft schwimmen-sinken magnetismus stoffe schall muell lebensmittel-wertschaetzen sonnensystem feuer strom energie hebel schulweg plaene-karten fahrrad kompass bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung vielfalt demokratie medien-nutzung internet",
 }
 
 
@@ -52,9 +52,29 @@ def inline(t):
     t = re.sub(r"`(.+?)`", r"<code>\1</code>", t)
     t = re.sub(r"\[(.+?)\]\((https?://[^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', t)
     t = re.sub(r"\[(.+?)\]\((#/thema/[a-z]+/[a-z0-9-]+)\)", r'<a class="thema-link" href="\2">\1</a>', t)
+    t = re.sub(r"\[\[art ([^\]|]+)(?:\|([^\]]+))?\]\]", art_link, t)
     t = re.sub(r"\[\[ohne Beleg\]\]", '<span class="ohnebeleg" data-tip="Im Fachbuch nicht belegt">ohne Beleg</span>', t)
     t = re.sub(r"\[\[(" + "|".join(["lkb", "mat"] + [k for k in _werke() if k not in ("lkb", "lkbm")]) + r")\s+([^\]]+)\]\]", quelle, t)
     return t
+
+
+@functools.lru_cache(maxsize=1)
+def _arten_namen():
+    idx = {}
+    for a in baue_arten("tpw", still=True):
+        for n in [a["name"], *a["alias"]]:
+            idx[n.lower()] = a
+    return idx
+
+
+def art_link(m):
+    """[[art Biber]] oder [[art Biber|Bibern]] -> Link, der den Steckbrief im Arten-Browser öffnet."""
+    name, text = m.group(1).strip(), (m.group(2) or m.group(1)).strip()
+    a = _arten_namen().get(name.lower())
+    if not a:
+        FEHLER.append(f"{AKTUELL.get('id', '?')}: [[art {name}]] – Art unbekannt"); return html.escape(text)
+    ziel = "meer-kueste" if a["lr"] == ["M"] else "gewaesser"
+    return f'<a class="art-link" href="#/thema/sachunterricht/{ziel}?art={a["id"]}" data-art="{a["id"]}">{html.escape(text)}</a>'
 
 
 @functools.lru_cache(maxsize=1)
@@ -424,7 +444,7 @@ ARTEN_META = ("id", "art", "alias", "latein", "gruppe", "untergruppe", "lebensra
               "familie", "bluete", "stand")
 
 
-def baue_arten(werk):
+def baue_arten(werk, still=False):
     """inhalte/arten/<werk>/*.md -> Liste der Arten. Kleingeschriebene Schlüssel sind Metadaten,
     großgeschriebene sind Steckbrief-Felder (in dieser Reihenfolge). „Erkennen“ und „Mehr“ nur im Browser."""
     arten = []
@@ -448,7 +468,7 @@ def baue_arten(werk):
                 bl = []
                 for i, b in enumerate(bilder):
                     br, ho = webp_groesse(ROOT / "bilder" / b)
-                    if not br:
+                    if not br and not still:
                         FEHLER.append(f"{p.name}: Bild fehlt „{b}“")
                     bl.append({"src": "bilder/" + b, "titel": titel[i] if i < len(titel) else "",
                                "foto": fotos[i] if i < len(fotos) else "", "b": br, "h": ho})
@@ -622,6 +642,8 @@ def baue_thema(pfad, fach):
     text = " ".join([thema["titel"], thema["kurz"], kopf.get("schlagworte", "")] + volltext
                     + [w["wort"] for w in wortschatz])
     meta = {k: thema[k] for k in ("id", "fach", "titel", "bereich", "klassen", "kurz", "lehrplan", "bild", "laender")}
+    if kopf.get("feld"):
+        meta["feld"] = thema["feld"] = kopf["feld"]
     meta["n"] = len(aufgaben)
     meta["text"] = text
     meta["bilder"] = bilder
