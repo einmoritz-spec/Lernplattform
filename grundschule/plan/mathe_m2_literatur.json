@@ -1,0 +1,959 @@
+[
+  {
+    "id": "pkbsr",
+    "kurz": "Schriftliche Rechenverfahren (Lehrkräfte)",
+    "titel": "Informationen für Lehrkräfte: Schriftliche Rechenverfahren",
+    "autoren": "Baiker, A.; Gutscher, A.; Giesen, A.; Knaudt, K.; Schröter, C.; Selter, C.",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/selbststudium_neu/haus3_rechenschwierigkeiten/handreichung_schriftliches_rechnen_dzlm.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "autoren": [
+        "Baiker, A.",
+        "Gutscher, A.",
+        "Giesen, A.",
+        "Knaudt, K.",
+        "Schröter, C.",
+        "Selter, C."
+      ],
+      "verlag": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/selbststudium_neu/haus3_rechenschwierigkeiten/handreichung_schriftliches_rechnen_dzlm.pdf"
+    }
+  },
+  {
+    "id": "pkbsasm",
+    "kurz": "Schriftliche Addition und Subtraktion (Mathehelfende)",
+    "titel": "Informationen für Mathehelfende: Schriftliche Addition und Subtraktion",
+    "autoren": "Baiker, A.; Gutscher, A.; Giesen, A.; Knaudt, K.; Schröter, C.; Selter, C.",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/selbststudium_neu/haus3_rechenschwierigkeiten/dzlm_brief_mathehelfende_schriftliche_add_und_sub.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "autoren": [
+        "Baiker, A.",
+        "Gutscher, A.",
+        "Giesen, A.",
+        "Knaudt, K.",
+        "Schröter, C.",
+        "Selter, C."
+      ],
+      "verlag": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/selbststudium_neu/haus3_rechenschwierigkeiten/dzlm_brief_mathehelfende_schriftliche_add_und_sub.pdf"
+    }
+  },
+  {
+    "id": "pkbsmdm",
+    "kurz": "Schriftliche Multiplikation und Division (Mathehelfende)",
+    "titel": "Informationen für Mathehelfende: Schriftliche Multiplikation und Division",
+    "autoren": "Baiker, A.; Gutscher, A.; Giesen, A.; Knaudt, K.; Schröter, C.; Selter, C.",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/selbststudium_neu/haus3_rechenschwierigkeiten/dzlm_brief_mathehelfende_schriftliche_mult_und_div.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "autoren": [
+        "Baiker, A.",
+        "Gutscher, A.",
+        "Giesen, A.",
+        "Knaudt, K.",
+        "Schröter, C.",
+        "Selter, C."
+      ],
+      "verlag": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/selbststudium_neu/haus3_rechenschwierigkeiten/dzlm_brief_mathehelfende_schriftliche_mult_und_div.pdf"
+    }
+  },
+  {
+    "id": "pkbhr",
+    "kurz": "Halbschriftliche Rechenstrategien (Lehrkräfte)",
+    "titel": "Informationen für Lehrkräfte: Halbschriftliche Rechenstrategien",
+    "autoren": "Baiker, A.; Gutscher, A.; Giesen, A.; Knaudt, K.; Schröter, C.; Selter, C.",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2023",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 13,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/selbststudium_neu/haus3_rechenschwierigkeiten/handreichung_halbschriftliches_rechnen_dzlm.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "autoren": [
+        "Baiker, A.",
+        "Gutscher, A.",
+        "Giesen, A.",
+        "Knaudt, K.",
+        "Schröter, C.",
+        "Selter, C."
+      ],
+      "verlag": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/selbststudium_neu/haus3_rechenschwierigkeiten/handreichung_halbschriftliches_rechnen_dzlm.pdf"
+    }
+  },
+  {
+    "id": "pkbbi2",
+    "kurz": "Basisinfos: Von den eigenen Wegen zu den schriftlichen Algorithmen",
+    "titel": "„Wir rechnen mit großen Zahlen und überlegen uns schlaue Rechenwege!“ – Basisinformationen zur Unterrichtsplanung Teil 2: Von den eigenen Wegen zu den schriftlichen Algorithmen",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 9,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Planungen/Basisinfos_Planung_Teil2.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Planungen/Basisinfos_Planung_Teil2.pdf"
+    }
+  },
+  {
+    "id": "pkbpadd",
+    "kurz": "Planung schriftliche Addition (Ich-Du-Wir)",
+    "titel": "„Wir rechnen mit großen Zahlen und überlegen uns schlaue Rechenwege!“ – Unterrichtsplanung Teil 2, Planung Addition",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 9,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Planungen/Planung_RechenwegeTeil2_Addition.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Planungen/Planung_RechenwegeTeil2_Addition.pdf"
+    }
+  },
+  {
+    "id": "pkbpsub",
+    "kurz": "Planung schriftliche Subtraktion (Ich-Du-Wir)",
+    "titel": "„Wir rechnen mit großen Zahlen und überlegen uns schlaue Rechenwege!“ – Unterrichtsplanung Teil 2, Planung Subtraktion",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 16,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Planungen/Planung_RechenwegeTeil2_Subtraktion.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Planungen/Planung_RechenwegeTeil2_Subtraktion.pdf"
+    }
+  },
+  {
+    "id": "pkbeentb",
+    "kurz": "Elterninfo Entbündeln",
+    "titel": "Elterninformation Schriftliche Subtraktion: Entbündeln",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/IM/Elterninfos/elterninfo_entbuendeln.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/IM/Elterninfos/elterninfo_entbuendeln.pdf"
+    }
+  },
+  {
+    "id": "pkbeauff",
+    "kurz": "Elterninfo Auffüllen",
+    "titel": "Elterninformation Schriftliche Subtraktion: Auffüllen",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2011",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/IM/Elterninfos/elterninfo_auffuellen.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/IM/Elterninfos/elterninfo_auffuellen.pdf"
+    }
+  },
+  {
+    "id": "pkbabadd",
+    "kurz": "AB Wir addieren halbschriftlich und schriftlich",
+    "titel": "Wir addieren halbschriftlich und schriftlich – Einführung ohne Namen und ohne Zwischenschritt (Arbeitsblatt)",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Medien_AB/Schuelermaterial_Teil2_Addition/Einf_schriftl_Add_ohne_Namen_ohne_Zwischenschritt.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Medien_AB/Schuelermaterial_Teil2_Addition/Einf_schriftl_Add_ohne_Namen_ohne_Zwischenschritt.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbabentb",
+    "kurz": "AB Entbündeln (Wechsel-Trick)",
+    "titel": "Wir subtrahieren halbschriftlich und schriftlich – Einführung Entbündeln, Wechseltrick, ohne Namen (Arbeitsblatt)",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Medien_AB/Schuelermaterial_Teil2_Subtraktion/Entbuendeln/Einf_schriftl_Sub_ohne_Namen_Wechseltrick.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Medien_AB/Schuelermaterial_Teil2_Subtraktion/Entbuendeln/Einf_schriftl_Sub_ohne_Namen_Wechseltrick.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbabauff",
+    "kurz": "AB Auffüllen (Ergänzen-Trick)",
+    "titel": "Wir subtrahieren halbschriftlich und schriftlich – Einführung Auffüllen, ohne Namen (Arbeitsblatt)",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Medien_AB/Schuelermaterial_Teil2_Subtraktion/Auffuellen/Einf_schriftl_Sub_ohne_Namen_Auffuellen.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/UM/Ich-Du-Wir/Medien_AB/Schuelermaterial_Teil2_Subtraktion/Auffuellen/Einf_schriftl_Sub_ohne_Namen_Auffuellen.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbzks",
+    "kurz": "Sachinfo Produktives Üben mit Ziffernkarten",
+    "titel": "Sachinformationen: Produktives Üben der schriftlichen Addition mit Ziffernkarten",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_8_-_Guter_Unterricht/UM/Merkmale_schriftl_Add_Ziffernkarten/Sachinformation_Produktives_Ueben_mit_Ziffernkarten.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_8_-_Guter_Unterricht/UM/Merkmale_schriftl_Add_Ziffernkarten/Sachinformation_Produktives_Ueben_mit_Ziffernkarten.pdf"
+    }
+  },
+  {
+    "id": "pkbzkp",
+    "kurz": "Planung „Wir addieren schriftlich mit Ziffernkarten“",
+    "titel": "„Wir addieren schriftlich mit Ziffernkarten“ – Unterrichtsplanung",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 17,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_8_-_Guter_Unterricht/UM/Merkmale_schriftl_Add_Ziffernkarten/planung_addieren_ziffernkarten_neu_0.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_8_-_Guter_Unterricht/UM/Merkmale_schriftl_Add_Ziffernkarten/planung_addieren_ziffernkarten_neu_0.pdf"
+    }
+  },
+  {
+    "id": "pkbzk1000",
+    "kurz": "AB Wie treffen wir die 1000?",
+    "titel": "Wie treffen wir die 1000? (Arbeitsblatt)",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_8_-_Guter_Unterricht/UM/Merkmale_schriftl_Add_Ziffernkarten/2_Einheit/Sch_Einheit_2_1000_treffen/AB_1000_treffen.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_8_-_Guter_Unterricht/UM/Merkmale_schriftl_Add_Ziffernkarten/2_Einheit/Sch_Einheit_2_1000_treffen/AB_1000_treffen.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbhsm",
+    "kurz": "Von der halbschriftlichen zur schriftlichen Multiplikation",
+    "titel": "Von der halbschriftlichen zur schriftlichen Multiplikation",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/IM/Informationstexte/Haus_5_IM_halb_zu_schr_Mult.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_5_-_Individuelles_und_gemeinsames_Lernen/IM/Informationstexte/Haus_5_IM_halb_zu_schr_Mult.pdf"
+    }
+  },
+  {
+    "id": "pkbmsk7a",
+    "kurz": "Mathe sicher können N7 A (schriftlich addieren)",
+    "titel": "Mathe sicher können – Handreichungen, Auszug N7 A „Ich kann schriftlich addieren und das Rechenverfahren erklären“",
+    "autoren": "Selter, C.; Prediger, S.; Nührenbörger, M.; Hußmann, S. (Hrsg.)",
+    "verlag": "Cornelsen Schulverlage, Berlin",
+    "jahr": "2014",
+    "isbn": "978-3-06-004901-1",
+    "fach": "mathe",
+    "seiten": 13,
+    "versatz": -130,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/msk_primar/ziffernrechnen/mskgs_n7a_handreichung.pdf",
+    "apa": {
+      "autoren": [
+        "Selter, C.",
+        "Prediger, S.",
+        "Nührenbörger, M.",
+        "Hußmann, S."
+      ],
+      "hrsg": true,
+      "verlag": "Cornelsen",
+      "zusatz": "Auszug, bereitgestellt auf pikas.dzlm.de",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/msk_primar/ziffernrechnen/mskgs_n7a_handreichung.pdf"
+    }
+  },
+  {
+    "id": "pkbmsk7b",
+    "kurz": "Mathe sicher können N7 B (schriftlich subtrahieren)",
+    "titel": "Mathe sicher können – Handreichungen, Auszug N7 B „Ich kann schriftlich subtrahieren und das Rechenverfahren erklären“",
+    "autoren": "Selter, C.; Prediger, S.; Nührenbörger, M.; Hußmann, S. (Hrsg.)",
+    "verlag": "Cornelsen Schulverlage, Berlin",
+    "jahr": "2014",
+    "isbn": "978-3-06-004901-1",
+    "fach": "mathe",
+    "seiten": 13,
+    "versatz": -139,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/msk_primar/ziffernrechnen/mskgs_n7b_handreichung.pdf",
+    "apa": {
+      "autoren": [
+        "Selter, C.",
+        "Prediger, S.",
+        "Nührenbörger, M.",
+        "Hußmann, S."
+      ],
+      "hrsg": true,
+      "verlag": "Cornelsen",
+      "zusatz": "Auszug, bereitgestellt auf pikas.dzlm.de",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/msk_primar/ziffernrechnen/mskgs_n7b_handreichung.pdf"
+    }
+  },
+  {
+    "id": "pkbmsk8a",
+    "kurz": "Mathe sicher können N8 A (schriftlich multiplizieren)",
+    "titel": "Mathe sicher können – Handreichungen, Auszug N8 A „Ich kann schriftlich multiplizieren und das Rechenverfahren erklären“",
+    "autoren": "Selter, C.; Prediger, S.; Nührenbörger, M.; Hußmann, S. (Hrsg.)",
+    "verlag": "Cornelsen Schulverlage, Berlin",
+    "jahr": "2014",
+    "isbn": "978-3-06-004901-1",
+    "fach": "mathe",
+    "seiten": 14,
+    "versatz": -148,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/mskgs_n8a_handreichung.pdf",
+    "apa": {
+      "autoren": [
+        "Selter, C.",
+        "Prediger, S.",
+        "Nührenbörger, M.",
+        "Hußmann, S."
+      ],
+      "hrsg": true,
+      "verlag": "Cornelsen",
+      "zusatz": "Auszug, bereitgestellt auf pikas.dzlm.de",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/mskgs_n8a_handreichung.pdf"
+    }
+  },
+  {
+    "id": "pkbhsadd",
+    "kurz": "Handreichung SOB Halbschriftliche Addition bis 1000",
+    "titel": "Handreichung zur Standortbestimmung: Halbschriftliche Addition bis 1000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse3/dif_zr_1000_halbschriftliche_addition_hr_220831.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse3/dif_zr_1000_halbschriftliche_addition_hr_220831.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbhssub",
+    "kurz": "Handreichung SOB Halbschriftliche Subtraktion bis 1000",
+    "titel": "Handreichung zur Standortbestimmung: Halbschriftliche Subtraktion bis 1000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 10,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse3/hr_zr1000_halbschriftliche_subtraktion_230712.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse3/hr_zr1000_halbschriftliche_subtraktion_230712.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbhsmul",
+    "kurz": "Handreichung SOB Halbschriftliche Multiplikation",
+    "titel": "Handreichung zur Standortbestimmung: Halbschriftliche Multiplikation – Zahlraum bis 1 000 000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/dif_zr1000000_halbschriftlichemultiplikation_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/dif_zr1000000_halbschriftlichemultiplikation_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbhsdiv",
+    "kurz": "Handreichung SOB Halbschriftliche Division",
+    "titel": "Handreichung zur Standortbestimmung: Halbschriftliche Division bis 1 000 000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/hr_zr1000000_halbschriftliche_division_220628.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/hr_zr1000000_halbschriftliche_division_220628.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbsobadd",
+    "kurz": "SOB Halbschriftliche Addition",
+    "titel": "Standortbestimmung Halbschriftliche Addition – Zahlraum bis 1000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse3/sob_zr_1000_zahlenrechnen_halbschriftliche_addition_220318.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse3/sob_zr_1000_zahlenrechnen_halbschriftliche_addition_220318.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbsobsub",
+    "kurz": "SOB Halbschriftliche Subtraktion",
+    "titel": "Standortbestimmung Halbschriftliche Subtraktion – Zahlraum bis 1000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse3/sob_zr1000_halbschriftliche_subtraktion_220412.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse3/sob_zr1000_halbschriftliche_subtraktion_220412.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbsobmul",
+    "kurz": "SOB Halbschriftliche Multiplikation",
+    "titel": "Standortbestimmung Halbschriftliche Multiplikation – Zahlraum bis 1 000 000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/dif_zr1000000_halbschriftlichemultiplikation_sob.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/dif_zr1000000_halbschriftlichemultiplikation_sob.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbsobdiv",
+    "kurz": "SOB Halbschriftliche Division",
+    "titel": "Standortbestimmung Halbschriftliche Division – Zahlraum bis 1 000 000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/sob_zr_1000000_halbschriftliche_division.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/sob_zr_1000000_halbschriftliche_division.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbhsplanadd",
+    "kurz": "Unterrichtsplanung Halbschriftliche Addition",
+    "titel": "Unterrichtsplanung Halbschriftliche Addition (Zahlraum bis 1000)",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1000/halbschriftliche_addition_und_subtraktion/unterricht_zo_zr1000_halbschriftlicheaddition_unterrichtsplanung.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1000/halbschriftliche_addition_und_subtraktion/unterricht_zo_zr1000_halbschriftlicheaddition_unterrichtsplanung.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbhsplansub",
+    "kurz": "Unterrichtsplanung Halbschriftliche Subtraktion",
+    "titel": "Unterrichtsplanung Halbschriftliche Subtraktion (Zahlraum bis 1000)",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1000/halbschriftliche_addition_und_subtraktion/unterricht_zo_zr1000_halbschriftlichesubtraktion_unterrichtsplanung.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1000/halbschriftliche_addition_und_subtraktion/unterricht_zo_zr1000_halbschriftlichesubtraktion_unterrichtsplanung.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbzl1000",
+    "kurz": "Zahl unter der Lupe – Zahlraum 1000",
+    "titel": "Unterrichtsplanung: Zahl unter der Lupe – Zahlraum 1000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1000/zahlen_darstellen/unterricht_zo_zr1000_zahlendarstellen_zahlunterderlupe_unterrichtsplanung.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1000/zahlen_darstellen/unterricht_zo_zr1000_zahlendarstellen_zahlunterderlupe_unterrichtsplanung.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbzl1000ab",
+    "kurz": "AB Zahl unter der Lupe bis 1000",
+    "titel": "Arbeitsblatt: Zahl unter der Lupe bis 1000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1000/zahlen_darstellen/unterricht_zo_zr1000_zahlendarstellen_zahlunterderlupe_arbeitsblatt.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1000/zahlen_darstellen/unterricht_zo_zr1000_zahlendarstellen_zahlunterderlupe_arbeitsblatt.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbzlmio",
+    "kurz": "Zahl unter der Lupe – Zahlraum 1 000 000",
+    "titel": "Unterrichtsplanung: Zahl unter der Lupe – Zahlraum 1 000 000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1mio/zahlen_darstellen/unterricht_zo_zr1mio_zahlendarstellen_zahlunterderlupe_unterrichtsplanung.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1mio/zahlen_darstellen/unterricht_zo_zr1mio_zahlendarstellen_zahlunterderlupe_unterrichtsplanung.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbzlmioab",
+    "kurz": "AB Zahl unter der Lupe bis 1 000 000",
+    "titel": "Arbeitsblatt: Zahl unter der Lupe bis 1 000 000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1mio/zahlen_darstellen/unterricht_zo_zr1mio_zahlendarstellen_zahlunterderlupe_arbeitsblatt.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_1mio/zahlen_darstellen/unterricht_zo_zr1mio_zahlendarstellen_zahlunterderlupe_arbeitsblatt.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbor1000",
+    "kurz": "Handreichung SOB Orientierung im Zahlraum bis 1000",
+    "titel": "Handreichung zur Standortbestimmung: Orientierung im Zahlraum bis 1000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/handreichung_zr_1000_orientierung_in_neuen_zahlenraumen_220809.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/handreichung_zr_1000_orientierung_in_neuen_zahlenraumen_220809.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbsobor1000",
+    "kurz": "SOB Orientierung im Zahlraum bis 1000",
+    "titel": "Standortbestimmung: Orientierung im Zahlraum bis 1000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/sob_zr_1000_orientierung_in_neuen_zahlenraumen_20220809.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/sob_zr_1000_orientierung_in_neuen_zahlenraumen_20220809.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbormio",
+    "kurz": "Handreichung SOB Orientierung im Zahlraum bis 1 000 000",
+    "titel": "Handreichung zur Standortbestimmung: Orientierung im Zahlraum bis 1 000 000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/handreichung_zr_1000000_zahlvrstandnis_orientierung_in_neuen_zahlenraumen_220809.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/handreichung_zr_1000000_zahlvrstandnis_orientierung_in_neuen_zahlenraumen_220809.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbsobormio",
+    "kurz": "SOB Orientierung im Zahlraum bis 1 000 000",
+    "titel": "Standortbestimmung: Orientierung im Zahlraum bis 1 000 000",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/sob_zr_1000000_zahlverstandnis_orientierung_in_neuen_zahlenraumen_240130.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/Klasse4/sob_zr_1000000_zahlverstandnis_orientierung_in_neuen_zahlenraumen_240130.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbkzl",
+    "kurz": "PIKAS kompakt: Zahlen legen",
+    "titel": "PIKAS kompakt: Zahlraumerweiterung – Zahlen legen",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 14,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/pikaskompakt/unterricht_guteaufgaben_pikaskompakt_zahlraumerweiterung_zahlenlegen.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/pikaskompakt/unterricht_guteaufgaben_pikaskompakt_zahlraumerweiterung_zahlenlegen.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbkzs",
+    "kurz": "PIKAS kompakt: Zahlenstrahl",
+    "titel": "PIKAS kompakt: Zahlraumerweiterung – Zahlenstrahl",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 13,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/pikaskompakt/unterricht_guteaufgaben_pikaskompakt_zahlraumerweiterung_zahlenstrahl.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/pikaskompakt/unterricht_guteaufgaben_pikaskompakt_zahlraumerweiterung_zahlenstrahl.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbzm",
+    "kurz": "Unterrichtsplanung Zahlenmauern",
+    "titel": "Unterrichtsplanung: Zahlenmauern",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 9,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/zahlenmauern/unterricht_guteaufgaben_zahlemauern_unterrichtsplanung.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/zahlenmauern/unterricht_guteaufgaben_zahlemauern_unterrichtsplanung.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbzmab",
+    "kurz": "Arbeitsblätter Zahlenmauern",
+    "titel": "Arbeitsblätter: Unterrichtsreihe Zahlenmauern",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 17,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/zahlenmauern/unterricht_guteaufgaben_zahlenmauern_arbeitsblaetter.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/zahlenmauern/unterricht_guteaufgaben_zahlenmauern_arbeitsblaetter.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbep",
+    "kurz": "Unterrichtsplanung Entdecker-Päckchen",
+    "titel": "Unterrichtsplanung: Entdecker-Päckchen",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 10,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/entdeckerpaeckchen/unterricht_guteaufgaben_entdeckerpaeckchen_unterrichtsplanung.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/entdeckerpaeckchen/unterricht_guteaufgaben_entdeckerpaeckchen_unterrichtsplanung.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbepab",
+    "kurz": "Arbeitsblätter Entdecker-Päckchen",
+    "titel": "Arbeitsblätter: Unterrichtsreihe Entdecker-Päckchen",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 10,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/entdeckerpaeckchen/unterricht_guteaufgaben_entdeckerpaeckchen_arbeitsblaetter.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/entdeckerpaeckchen/unterricht_guteaufgaben_entdeckerpaeckchen_arbeitsblaetter.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbzket",
+    "kurz": "Unterrichtsplanung Zahlenketten",
+    "titel": "Unterrichtsplanung: Zahlenketten",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 11,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/zahlenketten/unterricht_guteaufgaben_zahlenketten_unterrichtsplanung.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/zahlen_und_operationen/zahlenketten/unterricht_guteaufgaben_zahlenketten_unterrichtsplanung.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkbmw",
+    "kurz": "Infos „Wir erfinden Folgen mit Farben und Formen“",
+    "titel": "Informationen zur Unterrichtsplanung: „Wir erfinden Folgen mit Farben und Formen“",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_6_-_Heterogene_Lerngruppen/UM/Folgen_mit_Farben_und_Formen/Infopapier_Reihe_FormenFolgen.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_6_-_Heterogene_Lerngruppen/UM/Folgen_mit_Farben_und_Formen/Infopapier_Reihe_FormenFolgen.pdf"
+    }
+  },
+  {
+    "id": "pkbmwsm",
+    "kurz": "Schülermaterial Muster-Werkstatt",
+    "titel": "Werkstatt „Wir erfinden Folgen mit Farben und Formen“ – Schülermaterial",
+    "autoren": "",
+    "verlag": "PIKAS, Deutsches Zentrum für Lehrkräftebildung Mathematik (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 12,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_6_-_Heterogene_Lerngruppen/UM/Folgen_mit_Farben_und_Formen/Werkstatt_FormenFarbenFolgen_Schuelermaterial_neu.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/Haus_6_-_Heterogene_Lerngruppen/UM/Folgen_mit_Farben_und_Formen/Werkstatt_FormenFarbenFolgen_Schuelermaterial_neu.pdf",
+      "ohneJahr": true
+    }
+  }
+]
