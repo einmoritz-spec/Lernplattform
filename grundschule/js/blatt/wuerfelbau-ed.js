@@ -1,6 +1,6 @@
 /* Arbeitsblatt – Würfelgebäude selbst bauen (Drehen wie das 3D-Werkzeug der Mathe-Lernplattform)
-   Bauen in 3D: Klick setzt einen Würfel dorthin, wo die gestrichelte Vorschau ihn zeigt; Wegnehmen: Modus „Wegnehmen“,
-   Rechtsklick oder Umschalt (markierter Würfel wird rot). Alternativ im Bauplan (Klick: dazu, Rechtsklick: weg).
+   Bauen in 3D: Linksklick setzt einen Würfel dorthin, wo die gestrichelte Vorschau ihn zeigt; Rechtsklick nimmt den Würfel
+   unter der Maus weg (mit Umschalt wird er vorher rot markiert), am Tablet langes Drücken. Alternativ im Bauplan.
    Ziehen dreht (das Gebäude folgt der Hand), Mausrad bzw. zwei Finger zoomen, Doppelklick neben das Gebäude setzt die Ansicht zurück.
    Gebäude = Höhenplan h[Zeile][Spalte] (Zeile 0 = hinten, Spalte 0 = links), Grundfläche bis 4 × 4, Höhe bis 4.
    „Fertig“ übernimmt die Ansicht fürs Blatt: Die zugewandte Seite wird „vorne“ (Bauplan wird mitgedreht), der Rest-Winkel bleibt. */
@@ -31,7 +31,6 @@ function oeffnen(start, o = {}) {
   const verlauf = [];
   const bg = document.createElement("div"); bg.className = "wg-ed-bg";
   const IC = {
-    plus: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>', minus: '<svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>',
     zu: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>', blick: '<svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5"/></svg>',
   };
   bg.innerHTML = `<div class="wg-ed" role="dialog" aria-label="Würfelgebäude bauen">
@@ -45,10 +44,9 @@ function oeffnen(start, o = {}) {
         <div class="wg-knoepfe"><button class="wg-k" data-x="zurueck">Rückgängig</button><button class="wg-k" data-x="leeren">Leeren</button></div></aside>
       <div class="wg-buehne"><canvas></canvas>
         <div class="wg-leiste">
-          <div class="wg-seg wg-modus"><button data-m="bauen" title="Bauen (B)">${IC.plus}<span>Bauen</span></button><button data-m="weg" title="Wegnehmen (W, Rechtsklick oder Umschalt)">${IC.minus}<span>Wegnehmen</span></button></div>
           <div class="wg-dreh"><button class="wg-ik" data-x="blick" title="Ansicht zurücksetzen">${IC.blick}</button></div>
         </div>
-        <div class="wg-tipp">Klick: Würfel setzen · Rechtsklick: weg · Ziehen: drehen · Mausrad oder zwei Finger: zoomen</div></div>
+        <div class="wg-tipp">Klick: Würfel dazu · Rechtsklick: Würfel weg · Ziehen: drehen · Mausrad oder zwei Finger: zoomen</div></div>
     </div>
     <footer><span class="wg-fuss">Das Blatt zeigt das Gebäude so, wie es hier gedreht ist.</span><button class="wg-k" data-x="abbrechen">Abbrechen</button><button class="wg-k haupt" data-x="fertig">Fertig</button></footer></div>`;
   document.body.appendChild(bg);
@@ -153,7 +151,6 @@ function oeffnen(start, o = {}) {
     $(".wg-plan").innerHTML = h.map((z, r) => z.map((v, s) => `<button data-r="${r}" data-s="${s}" class="${v ? "voll" : ""}">${v || ""}</button>`).join("")).join("");
     $(".wg-zahl").textContent = `${summe(h)} Würfel`;
     bg.querySelectorAll("[data-n] button").forEach(b => b.classList.toggle("an", +b.dataset.n === n));
-    bg.querySelectorAll("[data-m]").forEach(b => b.classList.toggle("an", b.dataset.m === modus));
     $('[data-x="zurueck"]').disabled = !verlauf.length;
   }
   const alles = () => { zeichne(); plan(); };
@@ -167,9 +164,11 @@ function oeffnen(start, o = {}) {
   const lage = e => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
   cv.style.touchAction = "none";
   cv.addEventListener("pointerdown", e => {
-    cv.setPointerCapture(e.pointerId); zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY });
-    if (zeiger.size === 1) zieh = { x: e.clientX, y: e.clientY, bewegt: false, btn: e.button };
-    else if (zieh) zieh.bewegt = true; // zwei Finger: nie bauen
+    try { cv.setPointerCapture(e.pointerId); } catch {} zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (zeiger.size === 1) {
+      zieh = { x: e.clientX, y: e.clientY, bewegt: false, btn: e.button };
+      if (e.pointerType !== "mouse") { const [px, py] = lage(e), z0 = zieh; z0.lang = setTimeout(() => { if (zieh === z0 && !z0.bewegt) { z0.erledigt = true; klick(treffer(px, py), true); zeichne(); } }, 500); }
+    } else if (zieh) { zieh.bewegt = true; clearTimeout(zieh.lang); } // zwei Finger: nie bauen
   });
   cv.addEventListener("pointermove", e => {
     shift = e.shiftKey;
@@ -177,7 +176,7 @@ function oeffnen(start, o = {}) {
     if (!alt) { if (e.pointerType === "mouse") { const [px, py] = lage(e), f = treffer(px, py); if (f !== hover) { hover = f; zeichne(); } } return; }
     const jetzt = { x: e.clientX, y: e.clientY };
     if (zeiger.size === 1) {
-      if (zieh && !zieh.bewegt && Math.hypot(jetzt.x - zieh.x, jetzt.y - zieh.y) > 5) { zieh.bewegt = true; hover = null; }
+      if (zieh && !zieh.bewegt && !zieh.erledigt && Math.hypot(jetzt.x - zieh.x, jetzt.y - zieh.y) > 5) { zieh.bewegt = true; clearTimeout(zieh.lang); hover = null; }
       if (zieh?.bewegt) { yaw -= (jetzt.x - alt.x) * .45; pitch = Math.max(8, Math.min(82, pitch + (jetzt.y - alt.y) * .35)); }
     } else if (zeiger.size === 2) {
       const [p1, p2] = [...zeiger.values()], d1 = Math.hypot(p1.x - p2.x, p1.y - p2.y);
@@ -190,13 +189,13 @@ function oeffnen(start, o = {}) {
   cv.addEventListener("pointerup", e => {
     zeiger.delete(e.pointerId);
     if (zeiger.size || !zieh) return;
-    const z = zieh; zieh = null;
+    const z = zieh; zieh = null; clearTimeout(z.lang);
     const [px, py] = lage(e);
-    if (!z.bewegt) klick(treffer(px, py), z.btn === 2);
+    if (!z.bewegt && !z.erledigt) klick(treffer(px, py), z.btn === 2);
     zeichne();
     hover = e.pointerType === "mouse" ? treffer(px, py) : null; zeichne();
   });
-  cv.addEventListener("pointercancel", e => { zeiger.delete(e.pointerId); if (!zeiger.size) { zieh = null; neu(); } });
+  cv.addEventListener("pointercancel", e => { zeiger.delete(e.pointerId); if (!zeiger.size) { clearTimeout(zieh?.lang); zieh = null; neu(); } });
   cv.addEventListener("pointerleave", () => { if (!zieh && hover) { hover = null; zeichne(); } });
   cv.addEventListener("wheel", e => { e.preventDefault(); zoom = Math.max(.5, Math.min(2.5, zoom * Math.exp(-e.deltaY * .0015))); neu(); }, { passive: false });
   const zuruecksetzen = () => { yaw = STD.yaw; pitch = STD.pitch; zoom = 1; neu(); };
@@ -207,10 +206,9 @@ function oeffnen(start, o = {}) {
   const zu = ok => { ro.disconnect(); document.removeEventListener("keydown", taste, true); document.removeEventListener("keyup", taste2, true); bg.remove(); if (ok) { const E = einrasten(h, yaw, pitch); o.fertig?.(E.h, E.blick); } };
   bg.addEventListener("click", e => {
     if (e.target === bg) { zu(false); return; }
-    const b = e.target.closest("[data-x], [data-n] button, [data-m]"); if (!b) return;
+    const b = e.target.closest("[data-x], [data-n] button"); if (!b) return;
     const x = b.dataset.x;
-    if (b.dataset.m) modus = b.dataset.m;
-    else if (b.closest("[data-n]") && !x) { const n = +b.dataset.n; if (n !== h.length) { merk(); h = groesse(h, n); } }
+    if (b.closest("[data-n]") && !x) { const n = +b.dataset.n; if (n !== h.length) { merk(); h = groesse(h, n); } }
     else if (x === "zu" || x === "abbrechen") return zu(false);
     else if (x === "fertig") return zu(true);
     else if (x === "blick") zuruecksetzen();
@@ -224,7 +222,6 @@ function oeffnen(start, o = {}) {
     if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); zu(false); }
     else if (e.key === "Enter") { e.preventDefault(); e.stopImmediatePropagation(); zu(true); }
     else if ((e.ctrlKey || e.metaKey) && k === "z") { e.preventDefault(); e.stopImmediatePropagation(); const v = verlauf.pop(); if (v) { h = JSON.parse(v); alles(); } }
-    else if (!e.ctrlKey && !e.metaKey && (k === "b" || k === "w")) { e.preventDefault(); e.stopImmediatePropagation(); modus = k === "b" ? "bauen" : "weg"; alles(); }
     else e.stopImmediatePropagation();
   }
   function taste2(e) { if (e.key === "Shift") { shift = false; zeichne(); } }
