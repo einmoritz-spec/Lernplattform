@@ -73,3 +73,8 @@ def test_baustein_eigen_auf_dem_blatt(seite):
       b.liste = b.fmt.items; AB.B.eigen.gen(b); const doc = { s: { schrift: "grundschrift", groesse: 15, lin: "2" }, bs: [b] };
       const res = AB.rendere(b, AB.ctxBaustein(AB.ctxBasis(doc), b, 182), 1); return { h: res.h, svg: res.svg, versteckt: !!AB.B.eigen.versteckt }; }""", FORMAT)
     assert r["versteckt"] and r["h"] > 40 and "Harke" in r["svg"] and not seite.fehler
+
+
+def test_anzahl_hoechstens_liste(seite):
+    n = js(seite, """(fmt) => { const b = { ...AB.B.eigen.neu(), fmt: AB.formatNormal(fmt), liste: fmt.items }; b.n = 12; AB.B.eigen.gen(b); return b.n; }""", FORMAT)
+    assert n == 3

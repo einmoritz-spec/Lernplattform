@@ -2583,6 +2583,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
       case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}"><span>${esc(n)}</span>${IC.pfeil}</button></div>`; }
       case "suche": return `<div class="ab-f ab-suche-f"><label>${esc(f.l)}</label><input type="search" data-suche placeholder="Aufgaben im Portal suchen"><div class="ab-suchliste"></div></div>`;
       case "eigen": return `<div class="ab-f">${lab}${f.html(d)}</div>`;
+      case "fmtliste": return `<div class="ab-f">${lab}${AB.fmtListeHtml(d.fmt || {}, d.liste || [], { ohne: d.ohne || [] })}</div>`;
       case "info": { const lid = f.live ? (LIVE.set(++liveNr, f.html), liveNr) : 0; return `<div class="ab-f ab-info" ${lid ? `data-live="${lid}"` : ""}>${f.html ? f.html(d) : esc(f.l)}</div>`; }
     }
     return "";
@@ -3252,6 +3253,12 @@ function bindeFelder(box, d, istBaustein) {
   $$("select[data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.value, false, true));
   $$(".ab-lin[data-k]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; setze(seg, seg.dataset.k, bt.dataset.v, false, true); });
   $$(".ab-seg[data-k]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; setze(seg, seg.dataset.k, bt.dataset.v, false, true); });
+  /* Inhaltsliste eigener Formate: Tippen ändert die Karten sofort, Zeilen hinzu/weg zeichnen die Liste neu; die Anzahl folgt, solange alle gezeigt werden */
+  $$("[data-fmtliste]", box).forEach(el => AB.fmtListeBinden(el, d.fmt || {}, () => ({ liste: d.liste ||= [], ohne: d.ohne ||= [] }), (struktur, vorher) => {
+    merken(!struktur);
+    if (struktur && vorher != null && (+d.n || 0) >= vorher) d.n = Math.max(1, d.liste.length - d.ohne.length);
+    delete d.buch; def?.gen?.(d); geaendert(struktur);
+  }, { galerie: fertig => galerie(fertig) }));
   $$("[data-mehrliste]", box).forEach(seg => seg.onclick = e => {
     const bt = e.target.closest("button"); if (!bt) return; merken();
     const k = seg.dataset.mehrliste, set = new Set(d[k] || []); set.has(bt.dataset.v) ? set.delete(bt.dataset.v) : set.add(bt.dataset.v);
