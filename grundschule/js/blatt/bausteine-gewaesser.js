@@ -50,19 +50,13 @@ function quellZeile(c, y, t) {
   return { svg: q.svg, h: q.h + c.size * PT * .45 };
 }
 const fotografen = l => { const f = [...new Set(l.map(b => b?.foto).filter(Boolean).flatMap(x => x.split(/\s*\/\s*/)))]; return f.length ? " · Fotos: " + (f.length > 4 ? f.slice(0, 4).join(", ") + " u. a." : f.join(", ")) : ""; };
-/* Text für Lineatur-Zeilen der Breite w aufteilen (an Leerzeichen und nach Bindestrichen), damit die Musterlösung in voller Größe steht */
-function teileFuer(t, w, size, fam) {
-  const st = String(t).split(/(?<=-)|\s+/).filter(Boolean), z = []; let akt = "";
-  for (const s of st) { const v = akt ? (akt.endsWith("-") ? akt + s : akt + " " + s) : s; if (akt && txtBreite(v, { fam, size }) > w) { z.push(akt); akt = s; } else akt = v; }
-  if (akt) z.push(akt);
-  /* ein einzelnes Wort ist zu lang: an Silbengrenzen trennen (Unterwasser- / pflanzengürtel) */
-  return z.flatMap(teil => {
-    if (txtBreite(teil, { fam, size }) <= w || !AB.silben || /\s/.test(teil)) return [teil];
-    const sil = AB.silben(teil.replace(/-$/, "")), out = []; let a = "";
-    for (const x of sil) { const v = a + x; if (a && txtBreite(v + "-", { fam, size }) > w) { out.push(a + "-"); a = x; } else a = v; }
-    if (a) out.push(a + (teil.endsWith("-") ? "-" : "")); return out;
-  });
-}
+const teileFuer = (...a) => AB.teileFuer(...a);
+/* kurze Schreibfelder: Standard einfache Linie („4“), wählbar kariert, frei oder wie das Blatt (AB.kurzFeld in bausteine-sache2.js) */
+const linG = (d, c) => d.lin && LINEATUR[d.lin] ? d.lin : c.lin;
+const KF = (d, c, w, z, o) => AB.kurzFeld(linG(d, c), w, z, c, o);
+const probeKF = (d, c) => AB.kurzFeld(linG(d, c), 40, 1, c, { probe: true });
+const LIN_F = (wenn) => ({ t: "lin", k: "lin", l: "Schreiblinien", wenn });
+const NR_F = (wenn) => ({ t: "wahl", k: "nrFeld", l: "Zahlen schreiben", o: [["frei", "In Kästchen"], ["k5", "Kariert"]], wenn });
 /* Wort auf eine Linie setzen, passend verkleinert */
 function aufLinie(t, x, y, w, size, fam, farbe = L, anchor) {
   const tb = txtBreite(t, { fam, size }), sz = tb > w ? size * w / tb : size;
@@ -192,7 +186,7 @@ const nameVon = a => a.name;
 baustein("werlebtwo", {
   name: "Wer lebt wo?", kat: "sache", versteckt: true, such: "wer lebt wo lebensraum teich see bach fluss meer stehendes fließendes gewässer zuordnen ankreuzen sortieren tiere pflanzen wasser",
   ic: "M2 18c2.5 0 3.5-1.5 5-1.5S9.5 18 12 18s3.5-1.5 5-1.5 2.5 1.5 5 1.5M8 13V6M16 13V4M5 9h6M13 7h6",
-  neu: () => ({ anw: WLW_MODI[0][2], sym: ["ankreuzen"], modus: "tabelle", ebene: "grob", eindeutig: true, gruppe: "alle", n: 8, items: [], fest: false, zeige: "beides", quelle: true }),
+  neu: () => ({ anw: WLW_MODI[0][2], sym: ["ankreuzen"], modus: "tabelle", ebene: "grob", eindeutig: true, gruppe: "alle", n: 8, items: [], fest: false, zeige: "beides", quelle: true, lin: "4", nrFeld: "frei" }),
   anw: WLW_MODI[0][2],
   stufen: { leicht: { ebene: "grob", eindeutig: true, modus: "tabelle" }, mittel: { ebene: "grob", eindeutig: false, modus: "tabelle" }, knifflig: { ebene: "genau", modus: "tabelle" } },
   f: [
@@ -205,7 +199,7 @@ baustein("werlebtwo", {
     { t: "wuerfel", l: "Neu mischen" },
     auswahlFeld(d => wlwPool(d).map(a => [a.id, a.name]).sort((a, b) => a[1].localeCompare(b[1], "de"))),
     { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true },
-    { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "sortieren" },
+    LIN_F(d => d.modus === "sortieren" && d.zeige === "wort"), NR_F(d => d.modus === "sortieren" && d.zeige !== "wort"),
     { t: "an", k: "quelle", l: "Quelle angeben" },
   ],
   gen(d) {
@@ -252,29 +246,36 @@ const WLW_R = {
       });
       y += R.zeilen * (kh + nh + 4) + 1; br.push(y);
     }
-    // Spalten mit Schreiblinien
-    const gap = 3, cw = (c.w - gap * (k - 1)) / k, art = d.lin && LINEATUR[d.lin] ? d.lin : c.lin, gs = lineaturGroesse(art, c.fam, c.size);
+    // Spalten: Namen auf Schreiblinien; Nummern frei (Kasten) oder kariert
+    const gap = 3, cw = (c.w - gap * (k - 1)) / k, pr = probeKF(d, c), gs = pr.size;
     const inh0 = sp.map((_, q) => l.map((a, i) => okVon(d, a).includes(q) ? (nummern ? String(i + 1) : nameVon(a)) : null).filter(x => x != null));
-    const hausW = LINEATUR[art]?.sys && AB.hausAn(art) && cw - 4 >= 30 ? LINEATUR[art].sys[1] * 1.5 + 1.2 : 0, wv0 = cw - 6 - hausW;
+    const wv0 = cw - 6 - (cw - 4 >= 30 ? pr.x0 || 0 : 0);
     const inh = nummern ? inh0 : inh0.map(l0 => l0.flatMap(t => teileFuer(t, wv0, gs, c.fam)));
-    const zeilen = nummern ? Math.max(2, Math.ceil(Math.max(...inh.map(x => x.length)) / Math.max(1, Math.floor((cw - 6) / 9))) + 1) : Math.max(2, Math.max(...inh.map(x => x.length)) + 1);
     const symH = Math.min(7, fsz(c) * 1.35), ks = c.size * .85, kt = sp.map(s => satz(s[1], { w: cw - 3, fam: c.fam, size: ks, b: true, align: "mitte", lh: 1.1, x0: 0, y0: 0 }));
     const kh = symH + 1.5 + Math.max(...kt.map(t => t.h)) + 2.5;
+    /* Nummern: Platz für alle Nummern (je Ziffer ein Kästchen bzw. Zeilen mit Komma) und eine Reihe Luft */
+    const karo = d.nrFeld === "k5", kz = 5, kSp = Math.max(2, Math.floor((cw - 4) / kz));
+    const karoPos = q => { const out = []; let r = 0, x = 0; for (const t of inh[q]) { if (x && x + 1 + t.length > kSp) { r++; x = 0; } else if (x) x++; out.push([t, r, x]); x += t.length; } return { out, zeilen: r + 1 }; };
+    const nrZ = q => karo ? karoPos(q).zeilen : Math.max(1, Math.ceil(txtBreite(inh[q].join(", "), { fam: c.fam, size: c.size }) / (cw - 8)));
+    const zeilenN = nummern ? Math.max(...sp.map((_, q) => nrZ(q))) + 1 : Math.max(2, Math.max(...inh.map(x => x.length)) + 1);
+    const bodyH = nummern ? (karo ? zeilenN * 2 * kz : zeilenN * fsz(c) * 1.9 + 3) : KF(d, c, cw - 4, zeilenN, { probe: true }).h;
     sp.forEach((s, q) => {
-      const x = q * (cw + gap), Lz = lineatur(art, cw - 4, zeilen), farbe = LRM[s[2][0]][1];
-      svg += S.rect(x, y, cw, kh + Lz.h + 4, { farbe, d: .45, rx: 2 }) + `<rect x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(kh)}" rx="2" fill="${LRM[s[2][0]][2]}"/>`;
+      const x = q * (cw + gap), farbe = LRM[s[2][0]][1], yb = y + kh + 2;
+      svg += S.rect(x, y, cw, kh + bodyH + 4, { farbe, d: .45, rx: 2 }) + `<rect x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(kh)}" rx="2" fill="${LRM[s[2][0]][2]}"/>`;
       svg += lrSyms(s[2], x + cw / 2, y + 1.5, symH) + g(x + 1.5, y + symH + 2.8, kt[q].svg);
-      svg += g(x + 2, y + kh + 2, Lz.svg);
-      if (c.loes) {
-        const x1 = x + 2 + (Lz.x0 || 0) + 1, wv = cw - 6 - (Lz.x0 || 0);
-        if (nummern) { // Nummern kommagetrennt, Zeile für Zeile
-          const z = []; let akt = ""; for (const t of inh[q]) { const v = akt ? akt + ", " + t : t; if (akt && txtBreite(v, { fam: c.fam, size: gs }) > wv) { z.push(akt + ","); akt = t; } else akt = v; } if (akt) z.push(akt);
-          z.forEach((t, j) => { if (Lz.grund[j] != null) svg += aufLinie(t, x1, y + kh + 2 + Lz.grund[j], wv, gs, c.fam); });
-        } else inh[q].forEach((t, j) => { if (Lz.grund[j] != null) svg += aufLinie(t, x1, y + kh + 2 + Lz.grund[j], wv, gs, c.fam); });
+      if (!nummern) {
+        const Lz = KF(d, c, cw - 4, zeilenN, { ohneRahmen: true }); svg += g(x + 2, yb, Lz.svg);
+        if (c.loes) inh[q].forEach((t, j) => { if (Lz.grund[j] != null) svg += aufLinie(t, x + 2 + (Lz.x0 || 0) + 1, yb + Lz.grund[j], cw - 6 - (Lz.x0 || 0), gs, c.fam); });
+      } else if (karo) {
+        const bwK = kSp * kz, xk = x + (cw - bwK) / 2;
+        svg += S.karo(xk, yb, bwK, zeilenN * 2 * kz, kz, { farbe: "#9fb0bf", d: .18 });
+        if (c.loes) { const oz = { fam: c.fam, size: kz / PT * .78, farbe: L, anchor: "mitte" };
+          for (const [t, r, x0] of karoPos(q).out) [...t].forEach((ch, j) => { svg += txt(xk + (x0 + j + .5) * kz, yb + (2 * r + 1) * kz + kz * .82, ch, oz); }); }
+      } else if (c.loes) {
+        const t = satz(inh[q].join(", "), { w: cw - 8, fam: c.fam, size: c.size, farbe: L, align: "mitte", lh: 1.9, x0: x + 4, y0: yb + 1.5, ohneHilfe: true }); svg += t.svg;
       }
     });
-    const lzH = lineatur(art, 10, zeilen, { ohneErweiterung: true }).h;
-    y += kh + lzH + 4; br.push(y);
+    y += kh + bodyH + 6; br.push(y);
     return { h: y, svg, br };
   },
   verbinden(d, c, l) {
@@ -341,7 +342,7 @@ const AB_ANW = AB_MODI.map(m => m[2]), AB_SYMS = AB_MODI.map(m => m[3]);
 baustein("aufbaubild", {
   name: "Aufbau beschriften", kat: "sache", versteckt: true, such: "beschriften aufbau pflanze blüte vogel insekt käfer schnecke körperteile zeichnung wortspeicher",
   ic: "M7 5a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM11 9h5M16 9h5M7 13v7M14 15h7",
-  neu: () => ({ anw: AB_MODI[0][2], sym: ["schreiben"], bild: "pflanze", modus: "felder", n: 15, leer: [], speicher: true, klammer: false, gr: 0, quelle: true }),
+  neu: () => ({ anw: AB_MODI[0][2], sym: ["schreiben"], bild: "pflanze", modus: "felder", n: 15, leer: [], speicher: true, klammer: false, gr: 0, quelle: true, lin: "4" }),
   anw: AB_MODI[0][2],
   f: [
     { t: "wahl", k: "bild", l: "Zeichnung", o: Object.entries(AUFBAU).map(([k, v]) => [k, v.name]), gen: true },
@@ -351,7 +352,7 @@ baustein("aufbaubild", {
     { t: "an", k: "speicher", l: "Wortspeicher" },
     { t: "an", k: "klammer", l: "Fachwörter in Klammern", wenn: d => d.bild === "insekt" },
     { t: "zahl", k: "gr", l: "Bildhöhe (mm)", min: 40, max: 240, step: 5 },
-    { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "nummern" },
+    LIN_F(d => d.modus === "nummern"),
     { t: "an", k: "quelle", l: "Quelle angeben" },
   ],
   gen(d) {
@@ -446,19 +447,19 @@ function aufbauNummern(d, c, B, leer, klammer) {
     svg += S.kreis(cx, cy, rN, { fill: "#fff", farbe: FARBE.tinte, d: .4 }) + txt(cx, cy + rN * .42, String(nr), { fam: c.fam, size: rN / PT * 1.05, anchor: "mitte", b: true });
   });
   let y = dy + H + 4;
-  const art = d.lin && LINEATUR[d.lin] ? d.lin : c.lin, gs = lineaturGroesse(art, c.fam, c.size), liste = [...num.entries()];
-  const ns = rN * 1.15, hausW = LINEATUR[art]?.sys && AB.hausAn(art) ? LINEATUR[art].sys[1] * 1.5 + 1.2 : 0;
+  const pr = probeKF(d, c), gs = pr.size, liste = [...num.entries()];
+  const ns = rN * 1.15, hausW = pr.x0 || 0;
   const ww = Math.max(...liste.map(([i]) => txtBreite(wortVonL(B.l[i], klammer), { fam: c.fam, size: gs }))) * 1.15 + ns * 2 + 6 + hausW;
   const sp = Math.max(1, Math.min(3, liste.length, Math.floor((c.w + 6) / (ww + 6)))), cw = (c.w - 6 * (sp - 1)) / sp, zeilen = Math.ceil(liste.length / sp);
-  const br = [y - 2]; for (let z = 1; z <= zeilen; z++) br.push(y + z * (lineatur(art, 10, 1, { ohneErweiterung: true }).h + 2));
+  const br = [y - 2]; for (let z = 1; z <= zeilen; z++) br.push(y + z * (pr.h + 2));
   liste.forEach(([i, n], k) => {
-    const s0 = Math.floor(k / zeilen), z = k % zeilen, x = s0 * (cw + 6), Lz = lineatur(art, cw - ns * 2 - 3, 1), yy = y + z * (Lz.h + 2);
+    const s0 = Math.floor(k / zeilen), z = k % zeilen, x = s0 * (cw + 6), Lz = KF(d, c, cw - ns * 2 - 3, 1), yy = y + z * (Lz.h + 2);
     svg += S.kreis(x + ns, yy + Lz.grund[0] - fsz(c) * .35, ns, { fill: "#fff", farbe: FARBE.tinte, d: .4 }) + txt(x + ns, yy + Lz.grund[0] - fsz(c) * .35 + ns * .42, String(n), { fam: c.fam, size: ns / PT * 1.05, anchor: "mitte", b: true });
     svg += g(x + ns * 2 + 3, yy, Lz.svg);
     if (c.loes) svg += aufLinie(wortVonL(B.l[i], klammer), x + ns * 2 + 3 + (Lz.x0 || 0) + 1, yy + Lz.grund[0], cw - ns * 2 - 5 - (Lz.x0 || 0), gs, c.fam);
     if (k === 0) svg += `<rect data-bsp="1" x="${r2(x)}" y="${r2(yy)}" width="${r2(cw)}" height="${r2(Lz.h)}" fill="none" stroke="none"/>`;
   });
-  const lh = lineatur(art, 10, 1, { ohneErweiterung: true }).h + 2;
+  const lh = pr.h + 2;
   return { h: y + zeilen * lh, svg, br };
 }
 
@@ -479,7 +480,7 @@ const PZ_ANW = ["Wie heißen die Pflanzenzonen? Schreibe die Namen zu den Zahlen
 baustein("pflanzenzonen", {
   name: "Pflanzenzonen am See", kat: "sache", versteckt: true, such: "pflanzenzonen see teich ufer röhricht schilf seerose schwimmblatt unterwasserpflanzen armleuchteralge beschriften zuordnen",
   ic: "M3 8h18M5 8V4M7 8V3M12 8c0-1.5 2-1.5 2 0M3 8c5 4 10 9 18 12",
-  neu: () => ({ anw: PZ_ANW[0], sym: ["schreiben"], zonen: true, pflanzen: false, speicher: true, n: 6, items: [], fest: false, zeige: "beides", quelle: true }),
+  neu: () => ({ anw: PZ_ANW[0], sym: ["schreiben"], zonen: true, pflanzen: false, speicher: true, n: 6, items: [], fest: false, zeige: "beides", quelle: true, lin: "4" }),
   anw: PZ_ANW[0],
   f: [
     { t: "an", k: "zonen", l: "Zonen beschriften", gen: true },
@@ -490,7 +491,7 @@ baustein("pflanzenzonen", {
     { t: "wuerfel", l: "Neu mischen", wenn: d => d.pflanzen },
     { ...auswahlFeld(() => PZ_PFL.map(([id]) => [id, tpw().get(id)?.name || id])), wenn: d => d.pflanzen },
     { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => d.pflanzen },
-    { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.zonen !== false },
+    LIN_F(d => d.zonen !== false),
     { t: "an", k: "quelle", l: "Quelle angeben" },
   ],
   gen(d) {
@@ -507,8 +508,8 @@ baustein("pflanzenzonen", {
     let y = 0, svg = "";
     if (zon && d.speicher !== false) { const ws = speicher(c, gemischt(4, d.mix).map(i => ZONEN[i][0])); svg += ws.svg; y += ws.h; }
     // Zeichnung mit Zahlen in den Zonenspalten
-    const art = d.lin && LINEATUR[d.lin] ? d.lin : c.lin, gs = lineaturGroesse(art, c.fam, c.size), ns0 = Math.min(3.4, Math.max(2.4, fsz(c) * .6)) * 1.1;
-    const hausW = LINEATUR[art]?.sys && AB.hausAn(art) ? LINEATUR[art].sys[1] * 1.5 + 1.2 : 0;
+    const pr = probeKF(d, c), gs = pr.size, ns0 = Math.min(3.4, Math.max(2.4, fsz(c) * .6)) * 1.1;
+    const hausW = pr.x0 || 0;
     /* Liste neben der Zeichnung nur, wenn die Namen in voller Lineatur-Größe auf die Linien passen */
     const listeW = Math.max(...ZONEN.map(z => txtBreite(z[0], { fam: c.fam, size: gs }))) + ns0 * 2 + 3 + hausW + 3;
     const ar = PZ_PX[0] / PZ_PX[1], wNeben = c.w - listeW - 6, neben = zon && wNeben >= 70;
@@ -518,11 +519,11 @@ baustein("pflanzenzonen", {
     let yNach = y + H + 4;
     if (zon) {
       const lx = neben ? W + 6 : 0, lw = neben ? c.w - W - 6 : c.w, ns = rN * 1.1;
-      const lh0 = lineatur(art, 10, 1, { ohneErweiterung: true }).h, ges = 4 * (lh0 + 2) - 2;
+      const lh0 = pr.h, ges = 4 * (lh0 + 2) - 2;
       let ly = neben ? y + Math.max(0, (H - ges) / 2) : y + H + 4;
       ZONEN.forEach((z, i) => {
         const hw = hausW && lw - ns * 2 - 3 >= 30 ? hausW : 0, teile = teileFuer(z[0], lw - ns * 2 - 6 - hw, gs, c.fam);
-        const Lz = lineatur(art, lw - ns * 2 - 3, teile.length), cy = ly + Lz.grund[0] - fsz(c) * .35;
+        const Lz = KF(d, c, lw - ns * 2 - 3, teile.length), cy = ly + Lz.grund[0] - fsz(c) * .35;
         svg += S.kreis(lx + ns, cy, ns, { fill: "#fff", farbe: FARBE.tinte, d: .4 }) + txt(lx + ns, cy + ns * .42, String(i + 1), { fam: c.fam, size: ns / PT * 1.05, anchor: "mitte", b: true });
         svg += g(lx + ns * 2 + 3, ly, Lz.svg);
         if (c.loes) teile.forEach((t, j) => { svg += aufLinie(t, lx + ns * 2 + 3 + (Lz.x0 || 0) + 1, ly + Lz.grund[j], lw - ns * 2 - 5 - (Lz.x0 || 0), gs, c.fam); });
@@ -598,7 +599,7 @@ const lauf = d => LAUF.map((t, i) => i).filter(i => d.ende !== false || (i > 0 &
 baustein("flusslauf", {
   name: "Von der Quelle zur Mündung", kat: "sache", versteckt: true, such: "quelle mündung oberlauf mittellauf unterlauf bach fluss strömung gefälle fischregion leitfisch forelle äsche barbe brachse flunder ordnen",
   ic: "M4 3c1 4 4 5 7 7s5 5 6 11M4 3h3M17 21h4",
-  neu: () => ({ anw: FL_MODI[0][2], sym: ["schreiben"], modus: "ordnen", ende: true, speicher: true, n: 8, items: [], fest: false, kaulbarsch: false, zeige: "beides", quelle: true }),
+  neu: () => ({ anw: FL_MODI[0][2], sym: ["schreiben"], modus: "ordnen", ende: true, speicher: true, n: 8, items: [], fest: false, kaulbarsch: false, zeige: "beides", quelle: true, lin: "4", nrFeld: "frei" }),
   anw: FL_MODI[0][2],
   stufen: { leicht: { modus: "ordnen" }, mittel: { modus: "merkmale" }, knifflig: { modus: "fische" } },
   f: [
@@ -611,7 +612,7 @@ baustein("flusslauf", {
     { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true, wenn: d => ["merkmale", "gegensatz"].includes(d.modus) },
     { t: "an", k: "kaulbarsch", l: "Auch den Kaulbarsch", gen: true, wenn: d => ["fische", "fischregion"].includes(d.modus) },
     { t: "wahl", k: "zeige", l: "Fische", o: [["beides", "Foto und Name"], ["bild", "Nur Foto"]], wenn: d => ["fische", "fischregion"].includes(d.modus) },
-    { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "ordnen" },
+    LIN_F(d => d.modus === "ordnen"), NR_F(d => ["nummern", "fische"].includes(d.modus)),
     { t: "an", k: "quelle", l: "Quelle angeben" },
   ],
   gen(d) {
@@ -640,15 +641,15 @@ const pfeil = (x1, y1, x2, y2, farbe = "#8a96a3") => { const a = Math.atan2(y2 -
 const FL_R = {
   /* Treppe von oben links (Quelle) nach unten rechts (Mündung), wie ein Fluss vom Berg ins Tal */
   ordnen(d, c) {
-    const L0 = lauf(d), n = L0.length, art = d.lin && LINEATUR[d.lin] ? d.lin : c.lin, gs = lineaturGroesse(art, c.fam, c.size);
+    const L0 = lauf(d), n = L0.length, pr = probeKF(d, c), gs = pr.size;
     let y = 0, svg = "";
     if (d.speicher !== false) { const ws = speicher(c, gemischt(n, d.mix).map(i => LAUF[L0[i]])); svg += ws.svg; y += ws.h; }
-    const need = Math.max(...L0.map(i => txtBreite(LAUF[i], { fam: c.fam, size: gs }))) + 8;
-    const bw = Math.min(c.w, Math.max(need + 6, Math.min(70, c.w * .42))), Lz0 = lineatur(art, bw - 6, 1, { ohneErweiterung: true }), bh = Lz0.h + 5;
+    const need = Math.max(...L0.map(i => txtBreite(LAUF[i], { fam: c.fam, size: gs }))) + 8 + (pr.x0 || 0);
+    const bw = Math.min(c.w, Math.max(need + 6, Math.min(70, c.w * .42))), bh = pr.h + 5;
     const dx = n > 1 ? (c.w - bw) / (n - 1) : 0, dy = bh + 3;
     const farben = ["#7fb8e6", "#3c9fd6", "#2b84c4", "#2566b0", "#1d4f91"];
     L0.forEach((li, k) => {
-      const x = k * dx, yy = y + k * dy, Lz = lineatur(art, bw - 6, 1);
+      const x = k * dx, yy = y + k * dy, Lz = KF(d, c, bw - 6, 1, { ohneRahmen: true });
       svg += S.rect(x, yy, bw, bh, { fill: "#fff", farbe: farben[li], d: .6, rx: 2 }) + g(x + 3, yy + 2.5, Lz.svg);
       if (c.loes) svg += aufLinie(LAUF[li], x + 3 + (Lz.x0 || 0) + 1, yy + 2.5 + Lz.grund[0], bw - 8 - (Lz.x0 || 0), gs, c.fam);
       if (k < n - 1) { const nx = (k + 1) * dx; svg += pfeil(x + Math.min(bw * .5, nx - x + bw * .2) , yy + bh + .4, Math.max(x + bw * .5, nx + 4), yy + dy - .4, farben[li]); }
@@ -657,11 +658,11 @@ const FL_R = {
   },
   nummern(d, c) {
     const L0 = lauf(d), n = L0.length, ord = gemischt(n, d.mix), o = { fam: c.fam, size: c.size }, s = 6;
-    const items = ord.map(i => [LAUF[L0[i]], i + 1]), ww = Math.max(...items.map(x => txtBreite(x[0], o))) + s + 4;
+    const sk = d.nrFeld === "k5" ? 10 : s, items = ord.map(i => [LAUF[L0[i]], i + 1]), ww = Math.max(...items.map(x => txtBreite(x[0], o))) + sk + 4;
     const R = AB.raster(n, c.w, ww, 6); let svg = "";
     const rh = Math.max(s + 4, fsz(c) * 2);
-    items.forEach(([t, nr], k) => { const p = R.pos(k), yy = p.z * rh; svg += hit(k, p.x, yy, R.zw, rh) + kasten(p.x, yy + (rh - s) / 2, s) + txt(p.x + s + 3, yy + rh / 2 + fsz(c) * .33, t, o);
-      if (c.loes) svg += txt(p.x + s / 2, yy + rh / 2 + fsz(c) * .3, String(nr), { ...o, size: c.size * .85, anchor: "mitte", farbe: L, b: true }); });
+    items.forEach(([t, nr], k) => { const p = R.pos(k), yy = p.z * rh, kb = AB.nrKasten(d.nrFeld, p.x, yy + (rh - (d.nrFeld === "k5" ? 5 : s)) / 2, s, nr, c, c.loes);
+      svg += hit(k, p.x, yy, R.zw, rh) + kb.svg + txt(p.x + kb.w + 3, yy + rh / 2 + fsz(c) * .33, t, o); });
     return { h: R.zeilen * rh, svg, br: [] };
   },
   merkmale(d, c) {
@@ -701,8 +702,7 @@ const FL_R = {
       const [id, nr] = F[fi], a = A.get(id), p = R.pos(k), yy = y + p.z * (ph + nh + s + 6);
       svg += hit(k, p.x, yy, R.zw, ph + nh + s + 3) + foto(hauptbild(a), p.x, yy, R.zw, ph);
       if (mitName) svg += txt(p.x + R.zw / 2, yy + ph + fsz(c) * 1.05, a.name, { ...o, anchor: "mitte" });
-      svg += kasten(p.x + R.zw / 2 - s / 2, yy + ph + nh + 1.5, s);
-      if (c.loes) svg += txt(p.x + R.zw / 2, yy + ph + nh + 1.5 + s / 2 + fsz(c) * .3, String(nr), { ...o, size: c.size * .85, anchor: "mitte", farbe: L, b: true });
+      const kw = d.nrFeld === "k5" ? 10 : s; svg += AB.nrKasten(d.nrFeld, p.x + R.zw / 2 - kw / 2, yy + ph + nh + 1.5, s, nr, c, c.loes).svg;
     });
     return { h: y + R.zeilen * (ph + nh + s + 6) - 4, svg, br: [] };
   },
@@ -752,7 +752,7 @@ const BB_ANW = BB_MODI.map(m => m[2]), BB_SYM = BB_MODI.map(m => m[3]);
 baustein("nager", {
   name: "Biber, Bisam oder Nutria?", kat: "sache", versteckt: true, such: "biber bisam nutria fischotter vergleich merkmale schwanz kelle schwimmen nagetier eingeführt säugetiere wasser",
   ic: "M3 14c0-4 3-7 8-7s7 3 7 6l3 1-3 2c-1 2-4 3-7 3-5 0-8-2-8-5zM8 11h.01",
-  neu: () => ({ anw: BB_MODI[0][2], sym: ["ankreuzen"], modus: "tabelle", otter: false, fotos: true, n: 8, items: [], fest: false, quelle: true }),
+  neu: () => ({ anw: BB_MODI[0][2], sym: ["ankreuzen"], modus: "tabelle", otter: false, fotos: true, n: 8, items: [], fest: false, quelle: true, lin: "4" }),
   anw: BB_MODI[0][2],
   f: [
     { t: "wahl", k: "modus", l: "Aufgabe", o: BB_MODI.map(m => [m[0], m[1]]), gen: true },
@@ -762,7 +762,7 @@ baustein("nager", {
     { t: "wuerfel", l: "Neu mischen" },
     auswahlFeld(d => nagerPool(d).map(t => [t, t]), 1),
     { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true },
-    { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "wer" },
+    LIN_F(d => d.modus === "wer"),
     { t: "an", k: "quelle", l: "Quelle angeben" },
   ],
   gen(d) {
@@ -786,7 +786,7 @@ baustein("nager", {
   },
 });
 function nagerWer(d, c, tiere, zeilen) {
-  const o = { fam: c.fam, size: c.size }, art = d.lin && LINEATUR[d.lin] ? d.lin : c.lin, gs = lineaturGroesse(art, c.fam, c.size);
+  const o = { fam: c.fam, size: c.size }, pr = probeKF(d, c), gs = pr.size;
   let y = 0, svg = ""; const br = [];
   // oben die Tiere mit Fotos (oder nur Namen) als Wortspeicher
   if (d.fotos !== false) {
@@ -794,9 +794,9 @@ function nagerWer(d, c, tiere, zeilen) {
     tiere.forEach((t, i) => { const x = x0 + i * (w + gap); svg += foto(t.bild, x, 0, w, ph, "unten") + txt(x + w / 2, ph + fsz(c) * 1.05, t.t, { ...o, anchor: "mitte", b: true }); });
     y = ph + fsz(c) * 1.6 + 3;
   } else { const ws = speicher(c, tiere.map(t => t.t)); svg += ws.svg; y += ws.h; }
-  const nw = Math.max(...tiere.map(t => txtBreite(t.t, { fam: c.fam, size: gs }))) + 10, lw = Math.min(c.w * .42, Math.max(36, nw)), tw = c.w - lw - 4;
+  const nw = Math.max(...tiere.map(t => txtBreite(t.t, { fam: c.fam, size: gs }))) + 6 + (pr.x0 || 0), lw = Math.min(c.w * .42, Math.max(36, nw)), tw = c.w - lw - 4;
   zeilen.forEach((z, i) => {
-    const t = satz(z.t, { w: tw, ...o, x0: 0, y0: 0 }), Lz = lineatur(art, lw, 1), rh = Math.max(t.h + 3, Lz.h + 1);
+    const t = satz(z.t, { w: tw, ...o, x0: 0, y0: 0 }), Lz = KF(d, c, lw, 1), rh = Math.max(t.h + 3, Lz.h + 1);
     svg += hit(i, 0, y, c.w, rh) + g(0, y + (rh - t.h) / 2, t.svg) + g(c.w - lw, y + (rh - Lz.h) / 2, Lz.svg);
     if (c.loes && z.ok.length) svg += aufLinie(tiere[z.ok[0]].t, c.w - lw + (Lz.x0 || 0) + 1, y + (rh - Lz.h) / 2 + Lz.grund[0], lw - 2 - (Lz.x0 || 0), gs, c.fam);
     y += rh; br.push(y);
