@@ -43,13 +43,13 @@ const THEMEN_FELDER = [
 ];
 
 /* ---------- Lückentext ---------- */
-/* {-Text-}: steht normal da, in der Lösung rot durchgestrichen (z. B. „Streiche die dazuerfundenen Stellen durch.“) */
+/* {~Text~}: immer durchgestrichen (z. B. vorgegebene Fehlerwörter). {-Text-}: steht normal da, in der Lösung rot durchgestrichen (z. B. „Streiche die dazuerfundenen Stellen durch.“) */
 function lueckenRuns(text) {
-  const runs = []; let last = 0; const re = /\[([^\]]+)\]|\{-([\s\S]+?)-\}/g; let m;
+  const runs = []; let last = 0; const re = /\[([^\]]+)\]|\{-([\s\S]+?)-\}|\{~([\s\S]+?)~\}/g; let m;
   const roh = t => parse(t);
   while ((m = re.exec(text))) {
     if (m.index > last) runs.push(...roh(text.slice(last, m.index)));
-    if (m[1] != null) runs.push({ lw: m[1] }); else runs.push(...roh(m[2]).map(r => typeof r === "object" ? { ...r, strich: true } : r));
+    if (m[1] != null) runs.push({ lw: m[1] }); else runs.push(...roh(m[2] ?? m[3]).map(r => typeof r === "object" ? { ...r, strich: m[3] != null ? "immer" : true } : r));
     last = re.lastIndex;
   }
   if (last < text.length) runs.push(...roh(text.slice(last)));
