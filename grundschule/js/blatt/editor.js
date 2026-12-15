@@ -1060,7 +1060,9 @@ let bbQ = "", bbF = "alle";
 /* ---------- Bücher im Verzeichnis: Quellen der Aufgaben, Zusammenfassung, Inhalt, ganzes Buch ein-/ausblenden (js/blatt/quellen.js) ---------- */
 const BUCH_FACH = [["deutsch", "Deutsch"], ["mathe", "Mathematik"], ["sachunterricht", "Sachunterricht"], ["schulgarten", "Schulgarten"], ["material", "Klasse"]];
 let bbBQ = "", bbBF = "alle";
-const buchCover = q => `<span class="ab-buch-cover" style="--bf:${q.farbe || "#456"}"><b>${esc(q.cover || q.kurz)}</b><small>${esc(q.verlag)}${q.jahr ? " " + esc(q.jahr) : ""}</small></span>`;
+const buchCover = q => q.bild
+  ? `<span class="ab-buch-cover bild${q.stapel ? " stapel" : ""}"><img src="${esc(q.bild)}" alt="${esc(q.kurz)}" loading="lazy" draggable="false"></span>`
+  : `<span class="ab-buch-cover" style="--bf:${q.farbe || "#456"}"><b>${esc(q.cover || q.kurz)}</b><small>${esc(q.verlag)}${q.jahr ? " " + esc(q.jahr) : ""}</small></span>`;
 const buchAuge = (id, an, tip) => `<button class="ab-bbk-auge ${an ? "an" : ""}" data-bq="${esc(id)}" data-tip="${tip || (an ? "Ganzes Buch ausblenden" : "Einblenden")}">${an ? IC.auge : IC.augeZu}</button>`;
 function buecherIn(h) {
   const alle = (AB.QUELLEN || []).filter(q => AB.quelleHatInhalt(q)), aus = q => AB.quelleAus(q.id), q0 = bbBQ.toLowerCase();
