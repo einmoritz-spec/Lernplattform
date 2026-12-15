@@ -115,6 +115,12 @@ AB.quelle({ id: "ssf", cover: "So schreibe ich fehler­frei", fach: "deutsch", f
     { name: "Nachschlagen (S. 48, 49, 52)", grund: "Baustein „Im Wörterbuch nachschlagen“" },
     { name: "Seiten, die an Bildern des Hefts hängen", grund: "nicht übernommen (S. 8, 9, 13, 16, 27, 47, 51, 55, 58, 59, 69)" }] });
 
+AB.quelle({ id: "mmg", cover: "Mach mit! Gram­matik", fach: "deutsch", farbe: "#e67e22", kurz: "Mach mit! Grammatik 3./4. Klasse", titel: "Mach mit! Eltern-Kind-Lerntraining Grammatik 3./4. Klasse",
+  autoren: "Clausen, Raab (Hrsg.)", verlag: "Duden", jahr: "2012", pdf: "literatur/duden/mmg.pdf",
+  text: "25 Trainingsrunden mit je acht kurzen Aufgaben zu Wortarten, Satzlehre, Wortfamilien und Wortfeldern sowie Vokalen, Konsonanten und Doppellauten, jeweils mit ein bis drei Sternen. Die Aufgaben stehen als Kurzaufgaben in den Sammlungen „Arbeitsblätter“ von Sprache untersuchen und Rechtschreiben.",
+  inhalt: [{ name: "200 Aufgaben der Trainingsrunden", grund: "Sammlungen Sprache untersuchen und Rechtschreiben → Arbeitsblätter → Kurzaufgaben (nach Thema, Sterne-Filter)" },
+    { name: "„Die Seite für dich“ (Rätsel, Basteln, Rezepte)", grund: "noch nicht übernommen" }] });
+
 AB.quelle({ id: "dta", cover: "Text­aufgaben 4", fach: "mathe", farbe: "#c0392b", kurz: "Textaufgaben 4. Klasse", titel: "Textaufgaben 4. Klasse",
   autoren: "", verlag: "Duden", jahr: "",
   text: "Wissen, Üben und Testen zu Textaufgaben mit Zahlen, Geld, Längen, Gewichten, Rauminhalten und Zeit. Steht in Mathe unter „Textaufgaben“ der Bereiche Rechnen, Größen und Messen und Sachrechnen.",

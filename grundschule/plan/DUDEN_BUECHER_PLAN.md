@@ -105,6 +105,9 @@ Vor jedem Punkt prüfen, ob der Baustein es schon kann – dann nur Daten ergän
 
 ## 6. Kurzaufgaben aus `mmg` – ohne neue Zeile in der Bausteinliste
 
+**Stand 15.12.2026:** Alle 200 Aufgaben (25 Runden × 8, nicht 24) per Texterkennung erfasst, Sterne aus dem Seitenbild gezählt, Kursivschrift (Material) und Farben (blau = Lösung, orange = in der Lösung hervorgehoben) automatisch erkannt, Fehler der Erkennung von Hand verbessert (ß, Anführungszeichen, Lücken). Daten `js/blatt/kartei/grammatik.js`, Baustein `kurzaufgaben` (nurSammlung). In den Sammlungen Sprache untersuchen und Rechtschreiben: Ansicht „Kurzaufgaben“, Chips nach Thema, Sterne-Filter; mehrere gewählte Aufgaben kommen als **eine** Übung (a, b, c …). Lückenaufgaben zeigen in der Lösung das Wort in der Lücke, sonst Schreibzeilen passend zur Länge der Buchlösung.
+Offen: Mischen, Drei Fassungen, Karten-Fassung, Rätselseiten, Spielideen (6–11).
+
 Aus `mmg`: rund 200 kurze Aufgaben mit Schwierigkeit ★ bis ★★★ – gut für tägliche Übung, Wochenplan, Einstieg, Differenzierung. Sie bekommen **keinen eigenen Eintrag** in der Liste (Entscheidung 15.12.2026; sonst wäre es ein Eintrag nach Quelle, gegen `ORDNUNG_BAUSTEINE.md`). Sie stehen dort, wo man sie sucht:
 
 ```
