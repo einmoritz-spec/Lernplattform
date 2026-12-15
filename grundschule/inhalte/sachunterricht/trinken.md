@@ -18,8 +18,8 @@ Getränke sollen den Durst löschen und den Körper mit **Wasser** versorgen –
 - Zu **jeder Mahlzeit** gehört ein energiefreies Getränk – beim Klassenfrühstück, beim Mittagessen und zwischendurch.
 - In der Ernährungspyramide gibt es **sechs Getränkebausteine** am Tag. [[sas 10]]
 
-### Zucker in Getränken [[cdl 1]]
-Limonaden, Eistees, Fruchtsäfte und Energydrinks enthalten sehr viel Zucker. Der Konsum zuckerhaltiger Getränke im Kindes- und Jugendalter gilt als wesentlicher Risikofaktor für Übergewicht, Diabetes, Herzerkrankungen und Karies. Viel Zucker gewöhnt Kinder außerdem an den süßen Geschmack, sodass sie immer Süßeres wünschen; wer weniger Zucker isst, nimmt Süße mit der Zeit wieder stärker wahr. [[mwt 2]]
+### Zucker in Getränken
+Limonaden, Eistees, Fruchtsäfte und Energydrinks enthalten sehr viel Zucker. Der Konsum zuckerhaltiger Getränke im Kindes- und Jugendalter gilt als wesentlicher Risikofaktor für Übergewicht, Diabetes, Herzerkrankungen und Karies. Daher ist es wichtig, Kindern leckere Alternativen aufzuzeigen. [[mwt 2]] Viel Zucker gewöhnt Kinder außerdem an den süßen Geschmack, sodass sie immer Süßeres wünschen; wer weniger Zucker isst, nimmt Süße mit der Zeit wieder stärker wahr. [[cdl 1]]
 - Zum Umrechnen: **1 Stück Würfelzucker entspricht 3 g Zucker.** Die Angabe steht auf der Verpackung unter „davon Zucker“ (pro 100 ml). [[mwt 5]]
 - Eine Marktstudie von foodwatch (2024), die im Heft zitiert wird, kommt bei Kindergetränken auf durchschnittlich **6,5 Würfel Zucker pro 250-ml-Glas**. [[mwt 2]]
 - Zucker kann auf der Zutatenliste **verschiedene Namen** haben. [[mwt 5]]
@@ -88,7 +88,7 @@ Leitungswasser, Mineralwasser still und Mineralwasser mit viel Kohlensäure nach
 Einen Saft auswählen, einen Becher Saft in die Karaffe geben, denselben Becher dreimal mit Wasser füllen und dazugießen. Mehrere Schorlen herstellen, Aussehen, Geruch und Geschmack vergleichen und mit Sternen bewerten. [[cdl 2]]
 
 ### Ist saure Limo süß? [[mat mwt:5]]
-Zwei Gläser Leitungswasser mit 4 Esslöffeln Zucker verrühren (Versuch 1). Im zweiten Ansatz zusätzlich den Saft einer halben Zitrone dazugeben (Versuch 2). Vorher vermuten, dann beide probieren: Die Zitrone versteckt die große Zuckermenge. [[mwt 5]]
+Zwei Gläser Leitungswasser mit 4 Esslöffeln Zucker verrühren (Versuch 1). Im zweiten Ansatz zusätzlich den Saft einer halben Zitrone dazugeben (Versuch 2). Vorher vermuten (sehr süß, ein bisschen süß, sauer?), dann beide probieren: Die Zitrone versteckt die große Zuckermenge. [[mwt 5]] [[mwt 12]]
 
 ### Zucker sichtbar machen [[mat mwt:4]]
 Getränkeverpackungen untersuchen: Zucker pro 100 ml ablesen, in Würfelzucker umrechnen (1 Würfel = 3 g) und die passende Anzahl Würfel neben die Verpackung legen. [[mwt 5]]
@@ -102,18 +102,18 @@ gruppe: Getränke
 ## Unterrichtsideen
 ### Clevere Durstlöscher (1–2 Stunden, ab Klasse 1) [[cdl 1]]
 - **Einstieg:** Eine Karaffe Wasser wie einen Schatz verstecken. Hinweise: Er ist durchsichtig; ohne ihn gäbe es kein Leben auf der Erde; wir brauchen ihn zum Zähneputzen. [[cdl 2]]
-- **Erarbeitung:** Trinkgewohnheiten beobachten [[mat cdl:1]], erkennen, warum Trinken wichtig ist (Geheimsätze) [[mat cdl:2]], Wässer und Schorlen mit allen Sinnen testen [[mat cdl:3]] [[mat cdl:4]].
-- **Transfer:** Das Getränkeangebot der Schule untersuchen und Verbesserungen überlegen (Blatt „Trinken in der Schule“). [[cdl 2]]
-- **Weiterführung:** Im Winter warme, ungesüßte Früchtetees zubereiten; Wasser mit Zitrone, Orange oder Minze „verzaubern“; Zuckergehalt beliebter Getränke mit Zuckerwürfeln darstellen. [[cdl 2]]
+- **Erarbeitung:** Trinkgewohnheiten beobachten [[mat cdl:1]], erkennen, warum Trinken wichtig ist (Geheimsätze) [[mat cdl:2]], drei Wässer (Leitungswasser, Wasser mit viel und mit wenig Kohlensäure) und/oder selbst gemischte Schorlen mit allen Sinnen testen [[mat cdl:3]] [[mat cdl:4]], Sinneseindrücke beschreiben und entscheiden, was schmeckt. [[cdl 2]]
+- **Transfer:** Das Getränkeangebot der Schule untersuchen und Verbesserungen überlegen (Blatt „Trinken in der Schule“): Welche Getränke gibt es? Wo und wann können die Kinder ungehindert Wasser trinken? Stehen Karaffen mit frischem Wasser auf den Mensatischen? Wie lässt sich Wassertrinken attraktiver machen? Welche Vereinbarungen für das Trinken im Unterricht gibt es oder können getroffen werden? [[cdl 2]]
+- **Weiterführung:** Im Winter warme, ungesüßte Früchtetees zubereiten; Wasser mit Zitrone, Orange oder Minze „verzaubern“; Zuckergehalt beliebter Getränke mit Zuckerwürfeln darstellen; Vorzüge von frischem Trinkwasser untersuchen (kostenfrei, leicht verfügbar, keine unnötigen Verpackungen, kein Transport). [[cdl 2]]
 
-### Projekttag: Mission Wasser trinken [[mwt 4–7]]
-Die Kinder hinterfragen ihre Getränkeauswahl, entdecken das Wassertrinken neu und tragen es in die Schule. Bausteine (Auswahl und Reihenfolge frei):
-- **Ins Thema einsteigen:** Warum ist Trinken so wichtig? Impulsfragen, Bilder zum Ausmalen [[mat mwt:2]]. Was trinkt ihr? Verpackungen von Wasser, Saft, Eistee, Cola, Limo zeigen und über Vorlieben und Aufmachung sprechen.
-- **Ausprobieren:** Wässer verkosten [[mat mwt:3]]; eigene Getränke kreieren (zum Beispiel Orange-Ingwer, Zitrone-Melisse-Minze, Apfel-Zimt, Orange-Rosmarin) und ihnen einen Namen geben.
-- **Erkunden:** Zucker in Getränken [[mat mwt:4]], Süß-Sauer-Versuch [[mat mwt:5]], zwei Gruppen schauen je einen Kurzfilm zu Trink- und Mineralwasser und stellen sich die Ergebnisse vor [[mat mwt:6]] [[mat mwt:7]], Exkursion zu Wasserwerk, Kläranlage, Quelle oder Stausee.
-- **Einweg oder Mehrweg?** Bewegungsspiel mit Karten: Die Kinder suchen ihr Pärchen (Verpackung und Eigenschaften); Ampelfarben zeigen, was eher gut oder schlecht für die Umwelt ist [[mat mwt:8]].
-- **Dokumentationsfilm:** Drei Gruppen (Klassenzimmer, Mensa, Schulgelände) filmen, wann, wo und wie man an Getränke kommt [[mat mwt:9]]. Vorher klären, ob gefilmt werden darf; niemand muss gefilmt werden.
-- **Abschluss:** Film zeigen, Zuckerausstellung, Verkaufsaktion oder Verkostung eigener Getränke mit Klebepunkten.
+### Projekttag: Mission Wasser trinken
+Die Kinder hinterfragen ihre Getränkeauswahl, entdecken das Wassertrinken neu und tragen es in die Schule. [[mwt 2]] Bausteine (Auswahl und Reihenfolge frei):
+- **Ins Thema einsteigen:** Warum ist Trinken so wichtig? Impulsfragen, Bilder zum Ausmalen [[mat mwt:2]]. Wie viel trinkt ihr pro Tag? Was trinkt ihr? Verpackungen von Wasser, Saft, Eistee, Cola, Limo zeigen und über Vorlieben und Aufmachung sprechen (Hat die Verpackung Einfluss darauf, was ihr trinkt? Haben die Aufdrucke etwas mit dem Getränk zu tun?). [[mwt 4]]
+- **Ausprobieren:** Wässer verkosten (Mineralwasser classic, Mineralwasser still, Leitungswasser) [[mat mwt:3]] [[mwt 4]]; eigene Getränke kreieren (zum Beispiel Orange-Ingwer, Zitrone-Melisse-Minze, Apfel-Zimt, Orange-Rosmarin), Rezept aufschreiben und ihnen einen Namen geben. [[mwt 5]]
+- **Erkunden:** Zucker in Getränken (Zucker hat verschiedene Namen; in Würfel umrechnen und den Verpackungen zuordnen) [[mat mwt:4]], Süß-Sauer-Versuch [[mat mwt:5]] [[mwt 5]]; zwei Gruppen schauen je einen Kurzfilm zu Trink- und Mineralwasser und stellen sich die Ergebnisse vor [[mat mwt:6]] [[mat mwt:7]], Exkursion zu Wasserwerk, Kläranlage, Quelle oder Stausee (manche Betriebe bieten kostenlose Führungen an). [[mwt 6]]
+- **Einweg oder Mehrweg?** Bewegungsspiel mit Karten: Die Kinder suchen ihr Pärchen (Verpackung und Eigenschaften); Ampelfarben zeigen, was eher gut oder schlecht für die Umwelt ist [[mat mwt:8]]; anschließend stellen sich alle Pärchen vor. [[mwt 6]]
+- **Dokumentationsfilm:** Drei Gruppen (Klassenzimmer, Mensa, Schulgelände) filmen, wann, wo und wie man an Getränke kommt [[mat mwt:9]]. Vorher klären, ob an der Schule gefilmt werden darf, und die Kinder dafür sensibilisieren, dass nicht jeder Mensch gefilmt werden möchte und das Recht hat, Nein zu sagen. [[mwt 6]]
+- **Abschluss:** Film zeigen, Zuckerausstellung, Verkostung eigener Getränke mit Klebepunkten oder Verkaufsaktion mit Werbeplakaten (vorher klären: Material, Becher, Mengen und Zutaten, Preis, Zubereitungs- und Spülort, was mit den Einnahmen passiert). [[mwt 7]]
 - Einladungsvorlage für die Mission: [[mat mwt:1]]
 
 ### Feinschmeckerstunde Wasser (Kita, Klasse 1–2) [[sas 10–11]]
