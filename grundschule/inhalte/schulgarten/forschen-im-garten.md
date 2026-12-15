@@ -10,11 +10,11 @@ buch: lkb 139–150 | mat 4.1, 5.1
 schlagworte: Forschen, Experiment, Beobachten, Vermutung, Hypothese, Kontrolle, Langzeitbeobachtung, Pflanzenkenntnis, Artenkenntnis, Beschilderung, Schilder, Steckschild, Beetschild, Steckbrief, QR-Code, Grundorgane, Spross, Wurzel, Blatt, Basilikum, Einjährige, Zweijährige, Stauden, Sträucher, Bäume, Wetter, Klima
 ---
 ## Sachinfo
-### Kinder und Pflanzen [[lkb 139–142]]
-- Das Interesse an Pflanzen hängt stark vom Unterricht ab: **Je mehr Kinder selbst mit Pflanzen tun, desto besser gefällt er ihnen.** Kinder bringen oft mehr Vorwissen mit als erwartet. **Staunen** wecken besondere Fähigkeiten von Pflanzen: Abwehr mit Stacheln, Dornen, Gift oder Brennhaaren, Botenstoffe, mit denen Pflanzen Tiere „zu Hilfe rufen“, Anpassungen an extreme Standorte und die Verbreitung von Samen durch Wind, Tiere und Wasser.
-- Das **Wachstum** ist für jüngere Kinder besonders interessant, weil sie es mit ihrem eigenen Wachsen vergleichen können. Eine Sonnenblume überragt ein Kind im Sommer um Längen. **Fotos** in regelmäßigen Abständen mit dem Kind daneben ergeben eine Zeitleiste.
-- Wer regelmäßig im Schulgarten ist, kennt deutlich **mehr Pflanzen**. Durch den Anbau erweitern Kinder ihren Pflanzenbegriff: Salat kommt nicht aus dem Supermarkt, er ist eine Pflanze. Die **Grundschulzeit** ist eine sensible Phase für Formenkenntnis. Wer Pflanzen mit Namen kennt, baut leichter eine Beziehung zu ihnen auf und setzt sich eher für ihren Schutz ein.
-- Pflanzenkenntnisse müssen **regelmäßig wiederholt** werden. Geschichten über Pflanzen und ihre Namen helfen dabei.
+### Kinder und Pflanzen [[lkb 139–140, 142]]
+- Das Interesse an Pflanzen hängt stark vom Unterricht ab: **Je mehr Kinder selbst mit Pflanzen tun, desto besser gefällt er ihnen.** Kinder bringen oft mehr Vorwissen mit als erwartet. **Staunen** wecken besondere Fähigkeiten von Pflanzen: Abwehr mit Stacheln, Dornen, Gift oder Brennhaaren, Botenstoffe, mit denen Pflanzen Tiere „zu Hilfe rufen“, Anpassungen an extreme Standorte und die Verbreitung von Samen durch Wind, Tiere und Wasser. [[lkb 141]]
+- Das **Wachstum** ist für jüngere Kinder besonders interessant, weil sie es mit ihrem eigenen Wachsen vergleichen können. Eine Sonnenblume überragt ein Kind im Sommer um Längen. **Fotos** in regelmäßigen Abständen mit dem Kind daneben ergeben eine Zeitleiste. [[lkb 141]]
+- Wer regelmäßig im Schulgarten ist, kennt deutlich **mehr Pflanzen**. Durch den Anbau erweitern Kinder ihren Pflanzenbegriff: Salat kommt nicht aus dem Supermarkt, er ist eine Pflanze. Die **Grundschulzeit** ist eine sensible Phase für Formenkenntnis. Wer Pflanzen mit Namen kennt, baut leichter eine Beziehung zu ihnen auf und setzt sich eher für ihren Schutz ein. [[lkb 141]]
+- Pflanzenkenntnisse müssen **regelmäßig wiederholt** werden. Geschichten über Pflanzen und ihre Namen helfen dabei. [[lkb 141]]
 
 ### Den Garten lesbar machen: Schilder [[lkb 142–144]]
 Schilder helfen bei der Orientierung, geben Informationen, enthalten Anweisungen oder zeigen, wem ein Beet gehört. Gerade bei Schulanfängern fördern sie **Lesemotivation** und Lesekompetenz.

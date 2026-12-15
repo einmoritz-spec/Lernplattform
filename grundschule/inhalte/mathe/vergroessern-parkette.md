@@ -65,12 +65,12 @@ Ein **Parkett** ist wie ein Fliesenboden: Keine Lücke, nichts liegt übereinand
 - ★★★ Lege mit allen 12 Pentominos ein Rechteck 6 × 10. => Knobelaufgabe, viele Lösungen
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkcwmu 1]] [[pkcsy1 3]] [[pkcsy2 2–3]]
-- **Muster nachlegen, erkennen, fortsetzen:** Muster, Bandornamente und Parkette nachlegen, die sich wiederholende Grundeinheit identifizieren, angefangene oder lückenhafte Muster fortsetzen bzw. vervollständigen.
-- **Muster beschreiben hinter der Trennwand:** Ein Kind beschreibt ein Muster, das andere legt nach und setzt fort.
-- **Bandornamente drucken:** ein Motiv in eine Walze schneiden (oder stempeln) und durch Abrollen ein Bandornament drucken; Bandornamente in der Umwelt suchen (Friese, Borten, Geschenkband, Tierspuren) und auf ihre Symmetrien untersuchen.
-- **Escher:** „Im Bild ‚Butterfly‘ (No. 70) des Künstlers M. C. Escher kannst du mithilfe des gelben Schmetterlings Verschiebungen finden.“
-- **App:** Eine App von PIKAS digi zur Untersuchung und Veränderung von Mustern (Klasse 2–4).
+### Aus PIKAS [[pkcsy2 2]]
+- **Muster nachlegen, erkennen, fortsetzen:** Muster, Bandornamente und Parkette nachlegen, die sich wiederholende Grundeinheit identifizieren, angefangene oder lückenhafte Muster fortsetzen bzw. vervollständigen. [[pkcwmu 1]]
+- **Muster beschreiben hinter der Trennwand:** Ein Kind beschreibt ein Muster, das andere legt nach und setzt fort. [[pkcwmu 1]]
+- **Bandornamente drucken:** ein Motiv in eine Walze schneiden (oder stempeln) und durch Abrollen ein Bandornament drucken; Bandornamente in der Umwelt suchen (Friese, Borten, Geschenkband, Tierspuren) und auf ihre Symmetrien untersuchen. [[pkcsy2 3]]
+- **Escher:** „Im Bild ‚Butterfly‘ (No. 70) des Künstlers M. C. Escher kannst du mithilfe des gelben Schmetterlings Verschiebungen finden.“ [[pkcsy1 3]]
+- **App:** Eine App von PIKAS digi zur Untersuchung und Veränderung von Mustern (Klasse 2–4). [[pkcwmu 1]]
 
 ### Weitere Ideen
 - **Parkettwerkstatt:** Mit Moosgummi-Formen Parkette legen und aufkleben. [[ohne Beleg]]

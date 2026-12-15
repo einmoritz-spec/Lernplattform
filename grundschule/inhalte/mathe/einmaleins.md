@@ -103,15 +103,15 @@ Eine schwierige Aufgabe? Nimm eine **leichte Aufgabe** zu Hilfe: 6 · 7 ist 5 ·
 - ★★★ Erkläre mit einem Punktefeld, warum 7 · 6 = 5 · 6 + 2 · 6 ist. => Das Feld wird nach der 5. Reihe geteilt: 5 Sechser und 2 Sechser.
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkarsv 25, 27, 29, 45, 47]] [[pkamdt 1–3]] [[pkaw100mv 1]] [[pkaw100mm 1]]
-- **Mal-Situationen:** Alltägliche Situationen oder Verpackungen mit multiplikativer Struktur wie Eiswürfelformen, Pralinenschachteln, Eierkartons usw. nutzen, um passende Additionsaufgaben mit gleichen Summanden sowie Multiplikationsaufgaben zu finden.
+### Aus PIKAS [[pkarsv 29]] [[pkamdt 1–3]] [[pkaw100mv 1]] [[pkaw100mm 1]]
+- **Mal-Situationen:** Alltägliche Situationen oder Verpackungen mit multiplikativer Struktur wie Eiswürfelformen, Pralinenschachteln, Eierkartons usw. nutzen, um passende Additionsaufgaben mit gleichen Summanden sowie Multiplikationsaufgaben zu finden. [[pkarsv 25]]
 - **Die Malaufgabe des Tages:** Die Lernenden stellen eine Malaufgabe unterschiedlich dar (Mal- und Plusaufgabe, Punktefeld, Bild mit Alltagsgegenständen, Rechengeschichte, Kernaufgabenstreifen, Tausch- und Nachbaraufgabe, Verdoppeln/Halbieren) und tauschen sich über ihre Darstellung aus. Das Format kann später als ritualisierte Übung eingesetzt werden. [[mat pkamda:1]]
-- **Malquartett:** Die Kinder fertigen zu einer Multiplikationsaufgabe verschiedene Darstellungen an und erstellen so Spielkarten; auch als Bingo, Memory oder Domino.
-- **Aufgabe und Hilfsaufgabe:** Die Lernenden stellen verschiedene Einmaleinsaufgaben mit Punktefeldern dar und zerlegen sie in bekannte Kernaufgaben (z. B. 8 · 4 = 5 · 4 + 3 · 4). „Welche Aufgabe ist es ursprünglich? Wie wird sie zerlegt? Warum ist es schlau, so zu zerlegen?“ Auch Zerlegungen mit Hilfe der Subtraktion ansprechen: 8 · 4 ist auch 10 · 4 – 2 · 4.
+- **Malquartett:** Die Kinder fertigen zu einer Multiplikationsaufgabe verschiedene Darstellungen an und erstellen so Spielkarten; auch als Bingo, Memory oder Domino. [[pkarsv 27]]
+- **Aufgabe und Hilfsaufgabe:** Die Lernenden stellen verschiedene Einmaleinsaufgaben mit Punktefeldern dar und zerlegen sie in bekannte Kernaufgaben (z. B. 8 · 4 = 5 · 4 + 3 · 4). „Welche Aufgabe ist es ursprünglich? Wie wird sie zerlegt? Warum ist es schlau, so zu zerlegen?“ Auch Zerlegungen mit Hilfe der Subtraktion ansprechen: 8 · 4 ist auch 10 · 4 – 2 · 4. [[pkarsv 45]]
 - **Ableitungsstrategien automatisieren:** Die Lernenden üben zunächst die Kernaufgaben (1mal, 2mal, 5mal und 10mal) mit Aufgabenkarten. Wenn sie diese auswendig gelernt haben, lernen sie auch die jeweilige Tauschaufgabe. [[mat pka1x1k:1]]
-- **Veränderungen untersuchen:** Zu einem 4 · 3-Punktefeld wird eine weitere Reihe mit drei Punkten gezeichnet oder gelegt („Wie lautet die Aufgabe jetzt? Wie viele kommen hinzu?“).
-- Kernaufgaben einer Reihe linear oder in einem Punktefeld darstellen und vergleichen; Quadratzahlen durch quadratische Punktefelder darstellen; Aufgabe und Tauschaufgabe (3 Fünfer und 5 Dreier) untersuchen.
-- Aufgabenkärtchen sortieren (leichte und schwierige Aufgaben); Beziehungen zwischen Nachbaraufgaben auf der Einmaleinstafel aufdecken; Mal-Plus-Häuser und Mal-Mühlen.
+- **Veränderungen untersuchen:** Zu einem 4 · 3-Punktefeld wird eine weitere Reihe mit drei Punkten gezeichnet oder gelegt („Wie lautet die Aufgabe jetzt? Wie viele kommen hinzu?“). [[pkarsv 45]]
+- Kernaufgaben einer Reihe linear oder in einem Punktefeld darstellen und vergleichen; Quadratzahlen durch quadratische Punktefelder darstellen; Aufgabe und Tauschaufgabe (3 Fünfer und 5 Dreier) untersuchen. [[pkarsv 45]]
+- Aufgabenkärtchen sortieren (leichte und schwierige Aufgaben); Beziehungen zwischen Nachbaraufgaben auf der Einmaleinstafel aufdecken; Mal-Plus-Häuser und Mal-Mühlen. [[pkarsv 47]]
 - **Standortbestimmung „Geschickte Multiplikation“:** einfache Aufgabe markieren und lösen und mit ihrer Hilfe die schwierigere Aufgabe lösen. [[mat pkagms:1]]
 
 ### Weitere Ideen

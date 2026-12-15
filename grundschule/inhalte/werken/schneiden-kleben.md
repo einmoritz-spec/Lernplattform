@@ -85,8 +85,8 @@ An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften v
 Alle vier Stationen: [Sägen, Raspeln, Feilen, Schleifen](#/thema/werken/saegen-feilen-schleifen) und [Bohren, Nageln, Schrauben, Leimen](#/thema/werken/bohren-nageln-leimen).
 
 ## Unterrichtsideen
-### Aus der Handreichung [[swk 12–13]]
-- **Mittelalterspiel aus textilen Werkstoffen:** Spielbeutel und Spielfeld aus Leder, Leinen oder Filz anreißen, ausschneiden und lochen; für Lernende mit feinmotorischen Schwierigkeiten Schablonen. Ausführlich bei [Messen und Anreißen](#/thema/werken/messen-anreissen).
+### Aus der Handreichung [[swk 13]]
+- **Mittelalterspiel aus textilen Werkstoffen:** Spielbeutel und Spielfeld aus Leder, Leinen oder Filz anreißen, ausschneiden und lochen; für Lernende mit feinmotorischen Schwierigkeiten Schablonen. Ausführlich bei [Messen und Anreißen](#/thema/werken/messen-anreissen). [[swk 12]]
 
 ### Weitere Ideen
 - **Schneideführerschein:** gerade Linie, Welle, Zickzack, Spirale, Kreis. [[ohne Beleg]]

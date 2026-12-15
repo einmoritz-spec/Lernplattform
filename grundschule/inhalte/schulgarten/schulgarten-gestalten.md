@@ -18,15 +18,15 @@ Meist entwickeln **Einzelpersonen** die Idee für einen Schulgarten: Schulleitun
 4. **Mit anderen Schulgartenaktiven vernetzen:** regionale Arbeitskreise, Lehrerfortbildungen, Schulgartenforen, Bundesarbeitsgemeinschaft Schulgarten.
 Greift das Projekt in die Struktur des Geländes ein (neue Wege, Pflanzbereiche, Bauwerke), muss der **Schulträger** mit dem **Gartenbauamt** eingebunden werden. Dann wird das ganze Schulgelände betrachtet und eine **Gesamtplanung** mit fachlicher Unterstützung erstellt.
 
-### Fünf Nutzungsräume eines Schulgeländes [[lkb 18–19]]
-Schüler nutzen das Gelände zum Spielen, um miteinander zu reden, um etwas zu tun, um Erfahrungen in der Natur zu machen und um ihre Sinne zu schulen. Daraus ergeben sich fünf Nutzungsräume. Beim Aufteilen achtet man darauf, dass die Aktivitäten benachbarte Bereiche nicht stören.
+### Fünf Nutzungsräume eines Schulgeländes
+Schüler nutzen das Gelände zum Spielen, um miteinander zu reden, um etwas zu tun, um Erfahrungen in der Natur zu machen und um ihre Sinne zu schulen. Daraus ergeben sich fünf Nutzungsräume. Beim Aufteilen achtet man darauf, dass die Aktivitäten benachbarte Bereiche nicht stören. [[lkb 18]]
 | Nutzungsraum | Wofür | Beispiele |
 |---|---|---|
 | Spiel- und Bewegungsräume | Pausen und freie Zeit, große Fläche | Klettergelegenheiten, Kriechtunnel, Balancieren, Rutsche, Schaukeln, Spielfelder; meist unabhängig von anderen Nutzungen planen |
 | Ruhe- und Kommunikationsräume | Reden, Begegnung, Unterricht im Freien | Sitzgruppen, Mauern, Holzstämme, Natursteinblöcke, Atrium, grünes Klassenzimmer, Pergola; optisch und akustisch von den Spielräumen getrennt |
 | Naturräume | Pflanzen und Tiere entdecken | Teich, Bachlauf, Trockenmauer, Trockenstandort, Streuobstwiese, Hecke, Schulwald |
 | Handlungsräume | selbst tätig werden | Schulgarten im engeren Sinn, Streuobstwiese, Schulweinberg, Bienenstöcke, Backhaus, Kunstatelier, Stein- oder Holzwerkstatt; nicht immer für alle zugänglich, eher am Rand des Geländes |
-| Sinnesräume | Fühlen, Riechen, Schmecken, Hören, Sehen, auch Lage- und Drehsinn | Duft- und Tastgarten, Barfußpfad, Klangelemente, Kräutergarten, Bereiche mit verschiedenen Oberflächen |
+| Sinnesräume | Fühlen, Riechen, Schmecken, Hören, Sehen, auch Lage- und Drehsinn | Duft- und Tastgarten, Barfußpfad, Klangelemente, Kräutergarten, Bereiche mit verschiedenen Oberflächen [[lkb 19]] |
 
 ### Planung in fünf Schritten [[lkb 19–20]]
 1. **Bestandsaufnahme:** Wege, Elemente, Vegetation und bisherige Nutzung erfassen.
@@ -43,20 +43,20 @@ Für das Pflanzenwachstum zählen **Licht, Boden und Wasser**.
 - **Wasser:** Ein Wasseranschluss nahe an den Beeten, **im Winter frostsicher abzusperren**. Alternativ **Regenwasser** über Regensammler am Fallrohr mit Tonnen oder Zisternen. Tonnen müssen aus Sicherheitsgründen **abgedeckt** sein.
 - Außerdem planen: **Zugänge** (Materialtransport, Barrierefreiheit), Stromversorgung, Ort für die Gartengeräte, **barrierefreie Wege**, auf denen mehrere Personen arbeiten können.
 
-### Gefahren vermeiden [[lkb 21–22]]
-- **Teiche** liegen entfernt von Wege- und Spielbereichen und werden an den Ufern gesichert: Einfriedung, Geländer oder bei höchstens 1,2 m Wassertiefe eine **Flachwasserzone, die mindestens 1 m** ins Wasser hineinreicht.
-- **Giftige Pflanzen** mit hohem Gefahrenpotenzial wie Pfaffenhütchen, Stechpalme, Seidelbast oder Goldregen gehören nicht in Spielbereiche.
-- **Kleidung:** stabile Schuhe und robuste Kleidung, keine Flipflops und allzu leichte Bekleidung.
-- **Geräte:** Handgeräte wie Gartenschere, Messer, Hammer und Spaten sind die häufigsten Unfallursachen. Werkzeuge werden so benutzt, getragen und abgelegt, dass sie niemanden verletzen. Zum Beispiel darf eine Harke nicht mit den Zinken nach oben auf dem Beet liegen bleiben.
-- **Große Geräte** wie Mäher oder Häcksler bedienen nur eingewiesene Erwachsene mit Sicherheitsschuhen, gegebenenfalls Gehörschutz und Schutzbrille.
-- Regelmäßig **Gefährdungsbeurteilungen** und **Sicherheitsunterweisungen**. Elektrische Anlagen und Kabel müssen regelmäßig überprüft werden. Die **Schulgartenordnung** soll auf den sicheren Umgang mit Werkzeugen verweisen.
+### Gefahren vermeiden [[lkb 21]]
+- **Teiche** liegen entfernt von Wege- und Spielbereichen und werden an den Ufern gesichert: Einfriedung, Geländer oder bei höchstens 1,2 m Wassertiefe eine **Flachwasserzone, die mindestens 1 m** ins Wasser hineinreicht. [[lkb 22]]
+- **Giftige Pflanzen** mit hohem Gefahrenpotenzial wie Pfaffenhütchen, Stechpalme, Seidelbast oder Goldregen gehören nicht in Spielbereiche. [[lkb 22]]
+- **Kleidung:** stabile Schuhe und robuste Kleidung, keine Flipflops und allzu leichte Bekleidung. [[lkb 22]]
+- **Geräte:** Handgeräte wie Gartenschere, Messer, Hammer und Spaten sind die häufigsten Unfallursachen. Werkzeuge werden so benutzt, getragen und abgelegt, dass sie niemanden verletzen. Zum Beispiel darf eine Harke nicht mit den Zinken nach oben auf dem Beet liegen bleiben. [[lkb 22]]
+- **Große Geräte** wie Mäher oder Häcksler bedienen nur eingewiesene Erwachsene mit Sicherheitsschuhen, gegebenenfalls Gehörschutz und Schutzbrille. [[lkb 22]]
+- Regelmäßig **Gefährdungsbeurteilungen** und **Sicherheitsunterweisungen**. Elektrische Anlagen und Kabel müssen regelmäßig überprüft werden. Die **Schulgartenordnung** soll auf den sicheren Umgang mit Werkzeugen verweisen. [[lkb 22]]
 
-### Schulgarten und Öffentlichkeit [[lkb 189–190]]
-Der Schulgarten öffnet die Schule nach außen und holt Hilfe herein:
-- **Unterstützung:** Eltern und Großeltern betreuen AGs, Experten aus Gartenbauvereinen und -betrieben beraten, Eltern, Senioren oder Nachbarn übernehmen die **Ferienbetreuung**, Bauhof oder Feuerwehr helfen bei Gestaltungsmaßnahmen.
-- **Zeigen, was geleistet wurde:** Schulfest, Tag der offenen Tür, Basar, Bericht auf der Schulhomepage. Feste sind ein guter Anlass, Sponsoren und Helfern zu danken.
-- **Produkte vermarkten:** Jungpflanzen auf dem Basar oder Wochenmarkt, Honig auf dem Schulbasar, Obst als kostenlose Pausenäpfel, Marmelade auf dem Flohmarkt. Daraus kann eine **Schülerfirma** entstehen.
-- **Netzwerke und Wettbewerbe:** Regionale Schulgartennetzwerke, Lehrerfortbildungen und Wettbewerbe unterstützen die Arbeit, Kontakte über die Bundesarbeitsgemeinschaft Schulgarten.
+### Schulgarten und Öffentlichkeit
+Der Schulgarten öffnet die Schule nach außen und holt Hilfe herein: [[lkb 189]]
+- **Unterstützung:** Eltern und Großeltern betreuen AGs, Experten aus Gartenbauvereinen und -betrieben beraten, Eltern, Senioren oder Nachbarn übernehmen die **Ferienbetreuung**, Bauhof oder Feuerwehr helfen bei Gestaltungsmaßnahmen. [[lkb 189]]
+- **Zeigen, was geleistet wurde:** Schulfest, Tag der offenen Tür, Basar, Bericht auf der Schulhomepage. Feste sind ein guter Anlass, Sponsoren und Helfern zu danken. [[lkb 189]]
+- **Produkte vermarkten:** Jungpflanzen auf dem Basar oder Wochenmarkt, Honig auf dem Schulbasar, Obst als kostenlose Pausenäpfel, Marmelade auf dem Flohmarkt. Daraus kann eine **Schülerfirma** entstehen. [[lkb 190]]
+- **Netzwerke und Wettbewerbe:** Regionale Schulgartennetzwerke, Lehrerfortbildungen und Wettbewerbe unterstützen die Arbeit, Kontakte über die Bundesarbeitsgemeinschaft Schulgarten. [[lkb 190]]
 
 ### Hochbeete und Pflanzbehälter [[lkb 71–72]]
 Hochbeete sind die größten Pflanzgefäße (Größe XL). Sie sind auch für Menschen im Rollstuhl erreichbar, stehen auf versiegelten Flächen und bringen die Pflanzen in Arbeitshöhe (Grundschulkinder etwa 0,6 m). Mehr dazu im Thema „Gärtnern ohne Garten“. [[lkb 70]]

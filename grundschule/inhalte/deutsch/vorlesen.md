@@ -20,8 +20,8 @@ Leseflüssigkeit ist ein Konstrukt aus **vier Dimensionen**:
 
 Auf der **Wortebene** zeigt sich Leseflüssigkeit in Automatisierung und Genauigkeit, auf der **Satzebene** in Lesegeschwindigkeit und Prosodie. Wie gut Kinder flüssig lesen, hängt mit der **Häufigkeit des Übens** zusammen. Gefördert wird sie entweder über **Lautleseverfahren** (laut) oder **Vielleseverfahren** (still). [[lsb 7]]
 
-### Diagnose: das Lautleseprotokoll [[lsb 13–14]]
-Das Kind liest zuerst einen Text (höchstens 200 bis 300 Wörter) in Ruhe für sich und dann laut vor. Die Lehrkraft verfolgt den Vortrag auf einer Textkopie und markiert unkorrigierte Verlesungen und Auslassungen. Nach einer Minute zieht sie einen Strich und zählt die richtig gelesenen Wörter (Wörter pro Minute); zusammengelesene Wortgruppen können mit Betonungsstrichen kenntlich gemacht werden. Mit Einverständnis des Kindes kann der Vortrag aufgenommen und gemeinsam angehört werden. Das Verfahren eignet sich ab Klasse 2.
+### Diagnose: das Lautleseprotokoll [[lsb 13]]
+Das Kind liest zuerst einen Text (höchstens 200 bis 300 Wörter) in Ruhe für sich und dann laut vor. Die Lehrkraft verfolgt den Vortrag auf einer Textkopie und markiert unkorrigierte Verlesungen und Auslassungen. Nach einer Minute zieht sie einen Strich und zählt die richtig gelesenen Wörter (Wörter pro Minute); zusammengelesene Wortgruppen können mit Betonungsstrichen kenntlich gemacht werden. Mit Einverständnis des Kindes kann der Vortrag aufgenommen und gemeinsam angehört werden. Das Verfahren eignet sich ab Klasse 2. [[lsb 14]]
 
 ### Lautleseverfahren [[lsb 22–40]]
 In Lautleseverfahren lesen Kinder Texte, meist in kooperativen Settings, **halblaut** und **mehrfach** (bis zu viermal). Geübt werden alle Dimensionen: Genauigkeit, Automatisierung, Geschwindigkeit und Prosodie. Sie sollten nach dem Abschluss des Leselehrgangs systematisch eingesetzt werden; die vielen positiven Forschungsergebnisse bestätigen ihre Bedeutung. Besonders wirksam sind sie, wenn die **Textschwierigkeit** zu den Lesefähigkeiten des Kindes passt. [[lsb 11]]
@@ -50,10 +50,10 @@ Auch Kinder sollen anderen vorlesen: kleineren Kindern, Eltern, Senioren. Das sc
 > Ein Text kann erst dann gut und ohne Hilfe verstanden werden, wenn 95 Prozent aller Wörter fehlerlos gelesen werden.
 
 ## Typische Fehler
-### Aus der Handreichung [[lsb 8–9]]
-- Leseanfänger lesen monoton und Wort für Wort, finden keine Sinneinheiten und verbinden dadurch auch nicht zusammengehörende Satzteile.
-- Schwächere Leser bemerken falsch gelesene Wörter noch nicht und korrigieren sich nicht selbst.
-- Zu schnelles Lesen schadet dem Verständnis ebenso wie zu langsames.
+### Aus der Handreichung
+- Leseanfänger lesen monoton und Wort für Wort, finden keine Sinneinheiten und verbinden dadurch auch nicht zusammengehörende Satzteile. [[lsb 9]]
+- Schwächere Leser bemerken falsch gelesene Wörter noch nicht und korrigieren sich nicht selbst. [[lsb 8]]
+- Zu schnelles Lesen schadet dem Verständnis ebenso wie zu langsames. [[lsb 8]]
 
 ### Weitere
 - Raten von Wortendungen. [[ohne Beleg]]

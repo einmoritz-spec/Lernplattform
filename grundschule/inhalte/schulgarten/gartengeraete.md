@@ -10,8 +10,8 @@ buch: lkb 22, 29–31, 115–116 | mat 1.9 | gaf 43, 51
 schlagworte: Gartengeräte, Spaten, Grabegabel, Harke, Rechen, Hacke, Pflanzkelle, Gießkanne, Schubkarre, Gartenschere, Sicherheit, Handschuhe, Giftpflanzen, Unfall
 ---
 ## Sachinfo
-### Geräte auswählen [[lkb 29–31]]
-Für die Auswahl zählen das Alter der Kinder, die Größe und Struktur der Pflanzflächen und die Art der Arbeiten. **Kleingeräte** wie Handhacke und Handgrubber eignen sich besonders für Anfänger und kleinräumige Arbeiten, etwa auf Hochbeeten. Haben die Kinder damit Erfahrung und Sicherheit gewonnen, sind für größere Beete **Geräte mit Stiel** besser: Man arbeitet schneller und schont den Rücken. Die Stiellänge richtet sich nach dem Alter der Kinder. Damit alle praktisch arbeiten können, braucht es genügend Geräte. Die Tabelle gilt für eine Gruppe von 25 Kindern.
+### Geräte auswählen [[lkb 31]]
+Für die Auswahl zählen das Alter der Kinder, die Größe und Struktur der Pflanzflächen und die Art der Arbeiten. **Kleingeräte** wie Handhacke und Handgrubber eignen sich besonders für Anfänger und kleinräumige Arbeiten, etwa auf Hochbeeten. Haben die Kinder damit Erfahrung und Sicherheit gewonnen, sind für größere Beete **Geräte mit Stiel** besser: Man arbeitet schneller und schont den Rücken. Die Stiellänge richtet sich nach dem Alter der Kinder. Damit alle praktisch arbeiten können, braucht es genügend Geräte. Die Tabelle gilt für eine Gruppe von 25 Kindern. [[lkb 29]]
 
 | Gerät | Einsatz | Anzahl |
 |---|---|---|
@@ -32,7 +32,7 @@ Für die Auswahl zählen das Alter der Kinder, die Größe und Struktur der Pfla
 | Pflanzschnur mit Pflöcken | Beete und Beetreihen anlegen; nach Gebrauch gleich aufwickeln | 5 |
 | Pflanzholz | Pflanzen setzen, besonders Zwiebeln | 2–4 |
 | Gartenschere | feine Schnittarbeiten; 0,5 cm oberhalb einer Knospe schräg ansetzen | 6–10 |
-| Astschere, Astsäge | grobe Schnittarbeiten | je 1 |
+| Astschere, Astsäge | grobe Schnittarbeiten | je 1 [[lkb 30]] |
 
 ### Weitere Ausstattung [[lkb 31]]
 - **Eimer** zum Transportieren; alte Farbeimer reichen. Einige bleiben sauber und werden nur für die **Ernte** benutzt.

@@ -20,8 +20,8 @@ Zu den zentralen Unterrichtszielen beim Messen gehört: Das Kind ist in der Lage
 - ½ m = 50 cm, ¼ m = 25 cm [[ohne Beleg]]
 - ½ l = 500 ml, ¼ l = 250 ml, ¾ l = 750 ml [[ohne Beleg]]
 
-### Kommaschreibweise [[pkdfrikomp 2]] [[pkdfriang 1]]
-Im Unterrichtsbeispiel „Beim Friseur“ verwenden die Kinder die Einheiten für Längen und stellen Größenangaben in unterschiedlichen Schreibweisen dar (Kommaschreibweise): Sie stellen die Angaben in m und cm bzw. Euro und Cent dar und rechnen mit Größen (auch mit Dezimalzahlen). Das Angebot lautet: „Wenn ihr nicht größer als 1,50 m seid, dann zahlt ihr für euren Trockenhaarschnitt nur 0,08 € je cm Körpergröße.“
+### Kommaschreibweise [[pkdfriang 1]]
+Im Unterrichtsbeispiel „Beim Friseur“ verwenden die Kinder die Einheiten für Längen und stellen Größenangaben in unterschiedlichen Schreibweisen dar (Kommaschreibweise): Sie stellen die Angaben in m und cm bzw. Euro und Cent dar und rechnen mit Größen (auch mit Dezimalzahlen). Das Angebot lautet: „Wenn ihr nicht größer als 1,50 m seid, dann zahlt ihr für euren Trockenhaarschnitt nur 0,08 € je cm Körpergröße.“ [[pkdfrikomp 2]]
 
 Die Kommaschreibweise ist eine andere Notation für zusammengesetzte Größen: 3,45 € = 3 € 45 ct, 1,250 kg = 1 kg 250 g, 2,05 m = 2 m 5 cm. Die Zahl der Nachkommastellen hängt von der Umrechnungszahl ab (bei kg und km drei Stellen, bei € und m zwei). [[ohne Beleg]]
 

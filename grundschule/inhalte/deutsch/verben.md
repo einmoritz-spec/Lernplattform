@@ -13,16 +13,16 @@ schlagworte: Verb, Tunwort, Zeitwort, Grundform, Infinitiv, Personalform, Präse
 ### Was Verben sind [[gsg 34]]
 Mit **Verben** (Tunwörter, Zeitwörter) drückt man aus, was jemand **tut** (*graben, pflanzen*), was **geschieht** (*regnen, wachsen*) oder in welchem **Zustand** sich jemand oder etwas befindet (*schlafen, liegen*). Im Wörterbuch stehen Verben in der **Grundform** (Infinitiv): *lachen, sitzen*. Verben bestehen aus mindestens zwei Teilen, dem **Wortstamm** und einer **Endung**: *sing-en, bastel-n*. [[gsg 35]]
 
-### Konjugation: Personalformen [[gsg 35–39]]
-Im Satz verändert das Verb seine Form, je nachdem **wer** etwas tut und **wann** etwas geschieht (**Konjugation**). **Regelmäßige** (schwache) Verben verändern sich wenig (*suchen – er suchte*), **unregelmäßige** (starke) stark (*essen – sie isst – er aß*).
+### Konjugation: Personalformen [[gsg 37–38]]
+Im Satz verändert das Verb seine Form, je nachdem **wer** etwas tut und **wann** etwas geschieht (**Konjugation**). **Regelmäßige** (schwache) Verben verändern sich wenig (*suchen – er suchte*), **unregelmäßige** (starke) stark (*essen – sie isst – er aß*). [[gsg 35]]
 
 | | Singular | Plural |
 |---|---|---|
 | 1. Person (spricht von sich) | ich spiele | wir spielen |
 | 2. Person (wird angesprochen) | du spielst | ihr spielt |
-| 3. Person (über andere) | er / sie / es spielt | sie spielen |
+| 3. Person (über andere) | er / sie / es spielt | sie spielen [[gsg 36]] |
 
-**Reflexive Verben** stehen mit *sich*, das sich auf das Subjekt zurückbezieht (*ich wasche mich, du wäschst dich*); **echte** reflexive Verben brauchen es immer (*sich beeilen, sich freuen, sich verspäten*). Mit dem **Imperativ** (Befehlsform) spricht man jemanden direkt an – als Bitte, Aufforderung oder Verbot, in Du-, Ihr- und Sie-Form: *Nimm bitte Rücksicht! Nehmt … ! Nehmen Sie … !*
+**Reflexive Verben** stehen mit *sich*, das sich auf das Subjekt zurückbezieht (*ich wasche mich, du wäschst dich*); **echte** reflexive Verben brauchen es immer (*sich beeilen, sich freuen, sich verspäten*). Mit dem **Imperativ** (Befehlsform) spricht man jemanden direkt an – als Bitte, Aufforderung oder Verbot, in Du-, Ihr- und Sie-Form: *Nimm bitte Rücksicht! Nehmt … ! Nehmen Sie … !* [[gsg 39]]
 
 ### Tempus: Zeitformen [[gsg 40–47]]
 Es gibt drei **Zeitstufen** (früher, jetzt, später) und passende **Zeitformen**:

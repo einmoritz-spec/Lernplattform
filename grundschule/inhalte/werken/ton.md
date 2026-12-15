@@ -50,18 +50,18 @@ Im Fachhandel für Töpfereibedarf gibt es Tone verschiedener Herkunft, weiß, r
 
 Das Abtrennen der Portionen von den Strängen erfolgt unproblematisch durch die **Spanndrahtmethode**, bei der ein Draht mit ca. 1 mm Durchmesser und 50 cm Länge an seinen Enden mit zwei Holzstückchen verdrillt und dann mit beiden Händen auf Spannung auseinander gezogen wie ein Messer durch den Tonklumpen geführt wird (auch **Tonschneider** genannt). [[dgk 9]]
 
-### Werkzeuge und Geräte [[dgk 20]] [[swk 40]]
-- Der Ton sollte in einer luftdichten Kunststoffkiste verwahrt werden.
+### Werkzeuge und Geräte
+- Der Ton sollte in einer luftdichten Kunststoffkiste verwahrt werden. [[dgk 20]]
 - Als Arbeitsunterlage kann eine wasserfeste Spanplatte dienen.
-- Zum Abschneiden der Portionen vom Strang dienen Tonschneideschlingen oder Tonschneidebügel.
-- Zum Modellieren sind **Modellierhölzer** erforderlich, die aber auch selbst angefertigt werden können. In Schulen ist ein Grundset von Modellierhölzern ausreichend.
-- Zum Glätten der Oberflächen sind sowohl Naturschwämme als auch Kunststoffschwämme geeignet.
-- Mit einer Handtonpresse lassen sich spezielle Garnierapplikationen pressen.
-- Für das Engobieren bedarf es eines Klistierbällchens oder sog. Engobenmalhörner. Zum Greifen der Gefäße dienen spezielle Innen- oder Außen-Glasurzangen.
-- Besondere Bedeutung bei der Entsorgung hat das **Tonabscheidebecken** unter dem Wasserbecken, ohne das die Abflussleitung mit Sicherheit bald verstopft ist.
-- Töpferscheiben gibt es mit Fuß-, aber auch mit Elektroantrieb. Der Fußantrieb bedarf einiger Übung.
+- Zum Abschneiden der Portionen vom Strang dienen Tonschneideschlingen oder Tonschneidebügel. [[dgk 20]]
+- Zum Modellieren sind **Modellierhölzer** erforderlich, die aber auch selbst angefertigt werden können. In Schulen ist ein Grundset von Modellierhölzern ausreichend. [[dgk 20]]
+- Zum Glätten der Oberflächen sind sowohl Naturschwämme als auch Kunststoffschwämme geeignet. [[dgk 20]]
+- Mit einer Handtonpresse lassen sich spezielle Garnierapplikationen pressen. [[dgk 20]]
+- Für das Engobieren bedarf es eines Klistierbällchens oder sog. Engobenmalhörner. Zum Greifen der Gefäße dienen spezielle Innen- oder Außen-Glasurzangen. [[dgk 20]]
+- Besondere Bedeutung bei der Entsorgung hat das **Tonabscheidebecken** unter dem Wasserbecken, ohne das die Abflussleitung mit Sicherheit bald verstopft ist. [[dgk 20]]
+- Töpferscheiben gibt es mit Fuß-, aber auch mit Elektroantrieb. Der Fußantrieb bedarf einiger Übung. [[dgk 20]]
 
-Die Werkzeugübersicht der sächsischen Handreichung Werken nennt das **Modellierwerkzeug** mit dem Verwendungszweck „Zur Bearbeitung von Ton“.
+Die Werkzeugübersicht der sächsischen Handreichung Werken nennt das **Modellierwerkzeug** mit dem Verwendungszweck „Zur Bearbeitung von Ton“. [[swk 40]]
 
 ### Sicherheitshinweise [[dgk 6]]
 Bei Keramikarbeiten im Unterricht sind aus Gründen des Arbeits- und Gesundheitsschutzes die folgenden Sicherheitshinweise besonders zu beachten:

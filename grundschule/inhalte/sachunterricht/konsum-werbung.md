@@ -18,12 +18,12 @@ schlagworte: Konsum, Bedürfnis, Wunsch, Taschengeld, sparen, Werbung, Influence
 ### Werbung
 Werbung will, dass wir etwas **kaufen** – in Fernsehen, Internet, Zeitschriften, auf Plakaten, in Spielen und durch **Influencer**. Sie nutzt Tricks: Bilder, Musik, bekannte Figuren und Gesichter, Sonderangebote, Gewinnspiele, „nur heute“. Werbung muss gekennzeichnet sein („Anzeige“, „Werbung“). Kinder lernen, sie zu **erkennen** und ihre **Absicht** zu durchschauen.
 
-### Lebensmittel einkaufen [[mle 2, 5–8]]
-Kinder entscheiden beim Einkauf mit und haben oft eigenes Geld. Werbung für Kinder – im Fernsehen oder über Social Media – zeigt überwiegend Lebensmittel mit viel Zucker und Fett, bunt verpackt, mit Spielzeugbeilagen oder Sammelkarten.
-- **Fertigprodukte prüfen:** In Fruchtjoghurts machen oft Aromen, Zucker und Farbstoffe den Geschmack, weniger die Frucht – der Fruchtanteil liegt häufig bei nur **5 bis 15 g pro 100 g Joghurt**. Die Zutatenliste verrät es.
-- **Geschickt platziert:** Süßigkeiten, Kaugummi, Schokoriegel und Getränke stehen in der Abteilung und zusätzlich in der **Kassenzone** („Quengelzone“), auf Sondertischen und mit Plakaten.
-- **Regional einkaufen:** Regionale Lebensmittel sind gut für Klima und Umwelt (weniger Transport-Treibhausgase) und unterstützen Betriebe vor Ort – zum Beispiel über Hofläden, Wochenmärkte, Milchtankstellen, Eierautomaten, Abo-Kisten oder die Herkunftsangabe im Supermarkt.
-- **Verpackung sparen:** Viele Lebensmittel lassen sich unverpackt kaufen; dafür eigene Beutel und Dosen mitnehmen.
+### Lebensmittel einkaufen [[mle 7]]
+Kinder entscheiden beim Einkauf mit und haben oft eigenes Geld. Werbung für Kinder – im Fernsehen oder über Social Media – zeigt überwiegend Lebensmittel mit viel Zucker und Fett, bunt verpackt, mit Spielzeugbeilagen oder Sammelkarten. [[mle 2]]
+- **Fertigprodukte prüfen:** In Fruchtjoghurts machen oft Aromen, Zucker und Farbstoffe den Geschmack, weniger die Frucht – der Fruchtanteil liegt häufig bei nur **5 bis 15 g pro 100 g Joghurt**. Die Zutatenliste verrät es. [[mle 5]]
+- **Geschickt platziert:** Süßigkeiten, Kaugummi, Schokoriegel und Getränke stehen in der Abteilung und zusätzlich in der **Kassenzone** („Quengelzone“), auf Sondertischen und mit Plakaten. [[mle 8]]
+- **Regional einkaufen:** Regionale Lebensmittel sind gut für Klima und Umwelt (weniger Transport-Treibhausgase) und unterstützen Betriebe vor Ort – zum Beispiel über Hofläden, Wochenmärkte, Milchtankstellen, Eierautomaten, Abo-Kisten oder die Herkunftsangabe im Supermarkt. [[mle 6]]
+- **Verpackung sparen:** Viele Lebensmittel lassen sich unverpackt kaufen; dafür eigene Beutel und Dosen mitnehmen. [[mle 6]]
 - **Werben für Gutes:** Mit denselben Mitteln (bunte Etiketten, lustige Namen, gute Platzierung) lässt sich auch für Schulmilch, Obst oder Wasser werben – das nennt man **Nudging** (siehe [Milch und Milchprodukte](#/thema/sachunterricht/milch)). [[mfj 32–33]]
 
 ### Nachhaltiger Konsum

@@ -15,10 +15,10 @@ Es gibt vier Satzarten. Sie sind unterschiedlich aufgebaut, haben verschiedene *
 ### Aussagesatz [[gsg 107]]
 Er sagt etwas aus, teilt mit oder stellt fest und ist die häufigste Satzart. Er endet mit einem **Punkt**; die **Verbform steht an zweiter Stelle** (*Sonntags frühstücken wir gemeinsam.*). Am Ende senkt sich die Stimme.
 
-### Fragesatz [[gsg 108–111]]
-Er endet mit einem **Fragezeichen**; am Ende hebt sich die Stimme.
-- **Entscheidungsfragen** beantwortet man mit *ja, nein, nie, vielleicht*; die Verbform steht meist **an erster Stelle** (*Magst du Cornflakes?*).
-- **Ergänzungsfragen** beginnen mit einem **Fragewort**; die Verbform steht meist direkt dahinter (*Was gibt es zu trinken?*). Nach Ort fragt man mit *wo, wohin, woher*, nach Zeit mit *wann, wie oft, wie lange*, nach dem Grund mit *warum, weshalb, wozu*, nach Art und Weise mit *wie, womit, woraus*. *Wer* und *was* werden gebeugt (*wessen, wem, wen*).
+### Fragesatz [[gsg 110]]
+Er endet mit einem **Fragezeichen**; am Ende hebt sich die Stimme. [[gsg 109]]
+- **Entscheidungsfragen** beantwortet man mit *ja, nein, nie, vielleicht*; die Verbform steht meist **an erster Stelle** (*Magst du Cornflakes?*). [[gsg 108]]
+- **Ergänzungsfragen** beginnen mit einem **Fragewort**; die Verbform steht meist direkt dahinter (*Was gibt es zu trinken?*). Nach Ort fragt man mit *wo, wohin, woher*, nach Zeit mit *wann, wie oft, wie lange*, nach dem Grund mit *warum, weshalb, wozu*, nach Art und Weise mit *wie, womit, woraus*. *Wer* und *was* werden gebeugt (*wessen, wem, wen*). [[gsg 111]]
 
 ### Aufforderungssatz [[gsg 113]]
 Er spricht Personen direkt an und drückt Befehle, Aufforderungen oder Wünsche aus. Er endet mit einem **Punkt** – mit **Ausrufezeichen**, wenn man es sehr bestimmt sagen will (*Schau mal in den Briefkasten. Hol jetzt sofort die Zeitung!*). Meist steht das Verb in der **Befehlsform am Satzanfang**; ohne direkte Anrede steht es in der Grundform am Ende (*Bei Rot anhalten!*). [[gsg 112]]

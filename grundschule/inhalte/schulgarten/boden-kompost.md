@@ -36,15 +36,15 @@ Der Kompost ist die „Recyclingstation“ des Gartens und eine Schlüsselstelle
 - **Gute Rotte:** Material zerkleinern, weiche und holzige Teile mischen, regelmäßig umsetzen.
 - **Kreislauf:** Pflanzen wachsen – werden geerntet – Reste kommen auf den Kompost – der Reifkompost bringt Mineralstoffe teilweise in den Boden zurück. Die Natur kennt keine Abfälle.
 
-### Was auf den Kompost darf [[lkb 59–60]]
-- **Darf drauf:** rohe Gemüse- und Obstreste, Eierschalen, Teebeutel, Kaffeefilter, Pflanzen vom Jäten, Blumen- und Staudenschnitt, Ernteabfälle
-- **Mit Vorsicht:** Rasenschnitt nur dünn oder gut gemischt (er klebt und fault); Laub nur in kleinen Mengen, Eiche und Walnuss verrotten sehr langsam
-- **Zerkleinern:** verholzte Teile in etwa 5 cm große Stücke, Stroh in etwa 10 cm lange Stücke; ein Häcksler darf nur von Erwachsenen bedient werden
-- **Nicht drauf:** Fleisch und gekochte Essensreste (sie locken Ratten an), kranke Pflanzenteile; Kunststoffe bleiben sehr lange unverändert
+### Was auf den Kompost darf [[lkb 60]]
+- **Darf drauf:** rohe Gemüse- und Obstreste, Eierschalen, Teebeutel, Kaffeefilter, Pflanzen vom Jäten, Blumen- und Staudenschnitt, Ernteabfälle [[lkb 59]]
+- **Mit Vorsicht:** Rasenschnitt nur dünn oder gut gemischt (er klebt und fault); Laub nur in kleinen Mengen, Eiche und Walnuss verrotten sehr langsam [[lkb 59]]
+- **Zerkleinern:** verholzte Teile in etwa 5 cm große Stücke, Stroh in etwa 10 cm lange Stücke; ein Häcksler darf nur von Erwachsenen bedient werden [[lkb 59]]
+- **Nicht drauf:** Fleisch und gekochte Essensreste (sie locken Ratten an), kranke Pflanzenteile; Kunststoffe bleiben sehr lange unverändert [[lkb 59]]
 - Wurst, Knochen, Käse, Katzenstreu, Glas und Glanzpapier gehören ebenfalls nicht auf den Kompost [[ohne Beleg]]
 
-### Kompost anlegen [[lkb 59–61]]
-Eine **Miete** sollte mindestens 1 m hoch, 1 m breit und 1 bis mehrere Meter lang sein; das lohnt sich bei mindestens 3 m³ kompostierbarem Material im Jahr. Kleinere Mengen kommen in ein **Kompostsilo**. Faustregel: etwa **10 % der Gartenfläche** für den Kompost einplanen. Reifkompost wird gesiebt und in den oberen Boden eingearbeitet; günstig sind etwa **10 Liter (ein Eimer) je m² und Jahr**.
+### Kompost anlegen [[lkb 60–61]]
+Eine **Miete** sollte mindestens 1 m hoch, 1 m breit und 1 bis mehrere Meter lang sein; das lohnt sich bei mindestens 3 m³ kompostierbarem Material im Jahr. Kleinere Mengen kommen in ein **Kompostsilo**. Faustregel: etwa **10 % der Gartenfläche** für den Kompost einplanen. Reifkompost wird gesiebt und in den oberen Boden eingearbeitet; günstig sind etwa **10 Liter (ein Eimer) je m² und Jahr**. [[lkb 59]]
 
 ### Bodenpflege [[lkb 27]]
 Schwere, lehmige Böden nur vorsichtig mit dem Gabelspaten **lockern**, nicht umgraben – so werden die Bodenlebewesen geschont. **Mulchen** (Abdecken mit organischem Material) schafft eine gute Schattengare. Über den Winter werden Beete mit Laub abgedeckt oder mit **Gründüngung** eingesät. Möglichst wenig Boden soll unbedeckt bleiben: Regentropfen prallen weniger auf, die Bodenlebewesen finden Nahrung und der Wasserhaushalt bleibt ausgeglichen. Stroh enthält kaum Stickstoff und entzieht ihn beim Verrotten sogar dem Boden; Holzhäcksel und Rindenmulch sind im Gemüsebau ungünstig. **Fruchtwechsel** hilft, den Boden nicht einseitig zu belasten.

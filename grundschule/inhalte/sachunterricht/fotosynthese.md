@@ -19,13 +19,13 @@ Grüne Pflanzen stellen ihre Nahrung **selbst** her. Das nennt man **Fotosynthes
 - Es entsteht **Zucker** (Traubenzucker). Die Pflanze nutzt ihn zum Leben und Wachsen und baut daraus z. B. **Stärke** (Vorrat in Kartoffel, Getreide) und **Holz**.
 - Dabei wird **Sauerstoff** frei und durch die Spaltöffnungen an die Luft abgegeben.
 
-### Fotosynthese im Schulgarten [[lkb 21, 33, 53, 62, 83, 132–133]]
-- **Keimling:** Der Nährstoffvorrat im Samen ermöglicht nach der Keimung die Ausbildung von Wurzel, Sprossachse und Blättern, bevor die Pflanze beginnt, sich durch Fotosynthese selbst zu ernähren (**Autotrophie**). → [Pflanzen – Aufbau und Wachstum](#/thema/sachunterricht/pflanzen-wachstum)
-- **Kartoffel:** Eine Setzkartoffel treibt aus und bildet grüne Blätter. Die Pflanze betreibt Photosynthese, blüht, fruchtet und speichert Reserven in neuen Tochterknollen.
-- **Schatten:** Im vollen Gebäudeschatten tragen Bäume, Sträucher und Waldbodenpflanzen nur wenige Blüten und Früchte, weil die Fotosyntheseleistung nur für das Nötigste reicht.
-- **Mineralstoffe:** Magnesium (Mg²⁺) wird in der Pflanze für die Photosynthese gebraucht.
-- **Ökosystem:** Pflanzen bauen mit Hilfe der Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf (Produzenten); Konsumenten sind auf die durch Photosynthese erzeugte organische Substanz direkt oder indirekt angewiesen. → [Nahrungsketten](#/thema/sachunterricht/nahrungskette)
-- **Versuchspflanze:** Der Tannenwedel (*Hippuris vulgaris*) mit beblätterten Sprossen unter und über Wasser ist gut geeignet für Photosyntheseversuche.
+### Fotosynthese im Schulgarten [[lkb 132]]
+- **Keimling:** Der Nährstoffvorrat im Samen ermöglicht nach der Keimung die Ausbildung von Wurzel, Sprossachse und Blättern, bevor die Pflanze beginnt, sich durch Fotosynthese selbst zu ernähren (**Autotrophie**). → [Pflanzen – Aufbau und Wachstum](#/thema/sachunterricht/pflanzen-wachstum) [[lkb 33]]
+- **Kartoffel:** Eine Setzkartoffel treibt aus und bildet grüne Blätter. Die Pflanze betreibt Photosynthese, blüht, fruchtet und speichert Reserven in neuen Tochterknollen. [[lkb 53]]
+- **Schatten:** Im vollen Gebäudeschatten tragen Bäume, Sträucher und Waldbodenpflanzen nur wenige Blüten und Früchte, weil die Fotosyntheseleistung nur für das Nötigste reicht. [[lkb 21]]
+- **Mineralstoffe:** Magnesium (Mg²⁺) wird in der Pflanze für die Photosynthese gebraucht. [[lkb 62]]
+- **Ökosystem:** Pflanzen bauen mit Hilfe der Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf (Produzenten); Konsumenten sind auf die durch Photosynthese erzeugte organische Substanz direkt oder indirekt angewiesen. → [Nahrungsketten](#/thema/sachunterricht/nahrungskette) [[lkb 133]]
+- **Versuchspflanze:** Der Tannenwedel (*Hippuris vulgaris*) mit beblätterten Sprossen unter und über Wasser ist gut geeignet für Photosyntheseversuche. [[lkb 83]]
 
 ### Warum Fotosynthese für alle wichtig ist
 - Jede **Nahrungskette** beginnt mit Pflanzen (Erzeugern). Auch wer Fleisch isst, lebt letztlich von der Fotosynthese. [[ohne Beleg]]

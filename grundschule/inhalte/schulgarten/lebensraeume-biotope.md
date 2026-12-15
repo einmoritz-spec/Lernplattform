@@ -34,27 +34,27 @@ Wasser wirkt anziehend wie ein Magnet, weil es darin **Tiere zu beobachten** gib
 - Das Gelingen hängt von **guter Planung** ab: Lage, Bauart, Größe, Bepflanzung und spätere Nutzung.
 - Ein naturnaher Teich braucht **Pflege**: Wasser auffüllen und Algen sowie wuchernde Wasserpflanzen bei Bedarf entfernen.
 
-### Planung und Bau des Teichs [[lkb 80–81]]
-- **Lage:** am Rand des Schulgeländes, abseits von Verkehrswegen und Spielbereichen. Zum Weg hin kommt ein **Geländer oder eine Absperrung**, dazu eine **Flachwasserzone**, die mindestens einen Meter ins Gewässer reicht. Für Amphibien sollte der Teich so liegen, dass sie ohne Straße zu- und abwandern können.
-- **Sonne:** mindestens den halben Tag. Sonst kümmern die Pflanzen und blühen nicht. **Bäume und Großsträucher** in direkter Nachbarschaft sind kritisch: Schatten, Wurzeln, Laub. Wird das tote Laub abgebaut, entsteht **Sauerstoffmangel** am Grund, im schlimmsten Fall **kippt** das Gewässer um.
-- **Größe und Tiefe:** mindestens **30 m²** (ca. 6 × 5 m), damit sich die Zonen von der Flachwasserzone bis zur Tiefenzone anlegen lassen. Größere Teiche sind leichter zu pflegen und verlanden nicht gleich. Die **Mindesttiefe ist 70 cm**, damit auch in harten Wintern unter dem Eis ein Rückzugsraum bleibt. **Tiefer als 100 cm** sollte ein Schulteich aus Sicherheitsgründen nicht sein.
-- **Aushub:** Die Böschung ist höchstens **30° steil**, damit das Substrat nicht abrutscht. Der Teichrand liegt überall gleich hoch, das prüft man zum Beispiel mit einer Schlauchwaage. Mit dem Aushub lässt sich an anderer Stelle ein Hügel formen.
-- **Abdichtung:** Bei einem Folienteich liegt eine mindestens 1 mm dicke **Folie** aus Kautschuk oder PVC auf Sand oder Teichvlies. Chlorhaltiges PVC ist aus Umweltgründen nicht empfehlenswert, aber günstiger als künstlicher Kautschuk (EPDM). Am Rand wird die Folie hochgeführt und mit Steinen oder Kies überdeckt: Diese **Kapillarsperre** verhindert, dass Wasser wie durch einen Docht aus dem Teich gesaugt wird. Alternativ dichtet man die Grube mit gestampftem Ton ab.
-- **Substrat:** Auf die Abdichtung kommt eine etwa 10 cm dicke Schicht aus **Sand, Kies oder Rohboden**, keinesfalls Gartenboden oder gedüngte Erde: Überdüngung führt zu **Algenblüte und Eutrophierung**.
-- Die Pflanzen werden in **Körbe mit Teicherde** gepflanzt und mit den Körben eingesetzt. **Erst nach der Pflanzung wird Wasser eingefüllt.**
+### Planung und Bau des Teichs
+- **Lage:** am Rand des Schulgeländes, abseits von Verkehrswegen und Spielbereichen. Zum Weg hin kommt ein **Geländer oder eine Absperrung**, dazu eine **Flachwasserzone**, die mindestens einen Meter ins Gewässer reicht. Für Amphibien sollte der Teich so liegen, dass sie ohne Straße zu- und abwandern können. [[lkb 80]]
+- **Sonne:** mindestens den halben Tag. Sonst kümmern die Pflanzen und blühen nicht. **Bäume und Großsträucher** in direkter Nachbarschaft sind kritisch: Schatten, Wurzeln, Laub. Wird das tote Laub abgebaut, entsteht **Sauerstoffmangel** am Grund, im schlimmsten Fall **kippt** das Gewässer um. [[lkb 80]]
+- **Größe und Tiefe:** mindestens **30 m²** (ca. 6 × 5 m), damit sich die Zonen von der Flachwasserzone bis zur Tiefenzone anlegen lassen. Größere Teiche sind leichter zu pflegen und verlanden nicht gleich. Die **Mindesttiefe ist 70 cm**, damit auch in harten Wintern unter dem Eis ein Rückzugsraum bleibt. **Tiefer als 100 cm** sollte ein Schulteich aus Sicherheitsgründen nicht sein. [[lkb 80]]
+- **Aushub:** Die Böschung ist höchstens **30° steil**, damit das Substrat nicht abrutscht. Der Teichrand liegt überall gleich hoch, das prüft man zum Beispiel mit einer Schlauchwaage. Mit dem Aushub lässt sich an anderer Stelle ein Hügel formen. [[lkb 81]]
+- **Abdichtung:** Bei einem Folienteich liegt eine mindestens 1 mm dicke **Folie** aus Kautschuk oder PVC auf Sand oder Teichvlies. Chlorhaltiges PVC ist aus Umweltgründen nicht empfehlenswert, aber günstiger als künstlicher Kautschuk (EPDM). Am Rand wird die Folie hochgeführt und mit Steinen oder Kies überdeckt: Diese **Kapillarsperre** verhindert, dass Wasser wie durch einen Docht aus dem Teich gesaugt wird. Alternativ dichtet man die Grube mit gestampftem Ton ab. [[lkb 81]]
+- **Substrat:** Auf die Abdichtung kommt eine etwa 10 cm dicke Schicht aus **Sand, Kies oder Rohboden**, keinesfalls Gartenboden oder gedüngte Erde: Überdüngung führt zu **Algenblüte und Eutrophierung**. [[lkb 81]]
+- Die Pflanzen werden in **Körbe mit Teicherde** gepflanzt und mit den Körben eingesetzt. **Erst nach der Pflanzung wird Wasser eingefüllt.** [[lkb 81]]
 
-### Pflanzen für den Gartenteich [[lkb 82–83]]
-- Es werden **ausschließlich einheimische Arten** verwendet, nur dann haben auch die mit ihnen lebenden Tiere einen Vorteil.
-- Viele Wasser- und Sumpfpflanzen sind selten und geschützt: **Entnahme aus der Natur scheidet aus.** Pflanzen bekommt man von Nachbarn, Kollegen oder Eltern, über Tauschbörsen oder, am teuersten, aus Gartenmärkten.
-- Auf stark wuchernde Pflanzen wie **Schilf und breitblättrigen Rohrkolben** verzichtet man.
-Tab. 13 im Buch nennt einheimische Arten nach Wuchsform: Unterwasserpflanzen (W), Schwimmblattpflanzen (Sb), Pflanzen der Flachwasserzone (F) und des Sumpfbereichs (Su).
+### Pflanzen für den Gartenteich
+- Es werden **ausschließlich einheimische Arten** verwendet, nur dann haben auch die mit ihnen lebenden Tiere einen Vorteil. [[lkb 82]]
+- Viele Wasser- und Sumpfpflanzen sind selten und geschützt: **Entnahme aus der Natur scheidet aus.** Pflanzen bekommt man von Nachbarn, Kollegen oder Eltern, über Tauschbörsen oder, am teuersten, aus Gartenmärkten. [[lkb 82]]
+- Auf stark wuchernde Pflanzen wie **Schilf und breitblättrigen Rohrkolben** verzichtet man. [[lkb 82]]
+Tab. 13 im Buch nennt einheimische Arten nach Wuchsform: Unterwasserpflanzen (W), Schwimmblattpflanzen (Sb), Pflanzen der Flachwasserzone (F) und des Sumpfbereichs (Su). [[lkb 83]]
 | Wuchsform | Arten |
 |---|---|
 | Unterwasserpflanzen | Raues Hornblatt, Gewöhnlicher Wasserschlauch (fängt Wassertiere in Fangblasen) |
 | Schwimmblattpflanzen | Gelbe Teichrose (Mummel), Weiße Seerose, Gewöhnliche Wassernuss, Krebsschere (auch Unterwasser) |
 | Flachwasser und Sumpf | Schwanenblume, Zungen-Hahnenfuß, Sumpf-Schwertlilie, Gewöhnlicher Froschlöffel, Veränderliches Pfeilkraut, Kalmus, Wasser-Minze, Bachbungen-Ehrenpreis, Fieberklee |
 | nur Flachwasser | Ästiger Igelkolben, Tannenwedel (gut für Photosyntheseversuche) |
-| nur Sumpf | Sumpf-Dotterblume |
+| nur Sumpf | Sumpf-Dotterblume [[lkb 83]] |
 
 ### Pflege des Teichs [[lkb 82]]
 - Im neuen Teich wachsen zuerst **Algen**: Das Wasser wird grün, Steine überziehen sich braun, Algenwatten treiben an der Oberfläche. Das ist **völlig normal**, denn bei Licht und viel Mineralstoffen vermehren sich Algen zunächst kräftig.
@@ -62,11 +62,11 @@ Tab. 13 im Buch nennt einheimische Arten nach Wuchsform: Unterwasserpflanzen (W)
 - Herausgefischte Pflanzen legt man zuerst an den Teichrand, damit **anhaftende Tiere zurück ins Wasser** kommen, dann erst auf den Kompost.
 - Wuchernde Uferpflanzen werden jährlich zurückgedrängt, am besten im **späten Frühjahr**, zusammen mit abgestorbenen Pflanzenteilen und Herbstlaub. Fehlendes Wasser füllt man bevorzugt mit **Regenwasser** nach.
 
-### Tiere im Schulteich [[lkb 82–84]]
-- **Keine Goldfische!** Einmal eingesetzt vermehren sie sich schnell und sind nicht mehr herauszufangen. Sie nehmen wildlebenden Tieren die Lebensgrundlage, fressen als Allesfresser Wasserpflanzen und wühlen den Bodengrund auf. Ohne sie gibt es klares Wasser und reiche Beobachtungsmöglichkeiten.
-- **Insekten** entdecken den Teich am schnellsten, allen voran **Stechmücken**. Ihre Larven werden bald von räuberischen Larven von Eintagsfliegen, Steinfliegen, Köcherfliegen, Wasserkäfern und Libellen in Schach gehalten. Nach wenigen Wochen stellt sich ein **Gleichgewicht** ein: Die Zahl der Mücken aus dem Teich liegt deutlich unter der aus einer vergessenen Gießkanne.
-- **Amphibien** stellen sich von selbst ein, oder auch nicht. Es sind geschützte Arten. Der erste Laich im Frühjahr zeigt, dass sich die Geduld gelohnt hat.
-- Auch ohne Amphibien gibt es viel zu sehen: Vögel, Bienen, Wespen und Hornissen als Gäste an der Tränke, Libellen beim Schlüpfen, Paaren und Eiablegen, Wasserläufer auf der Oberfläche.
+### Tiere im Schulteich [[lkb 83]]
+- **Keine Goldfische!** Einmal eingesetzt vermehren sie sich schnell und sind nicht mehr herauszufangen. Sie nehmen wildlebenden Tieren die Lebensgrundlage, fressen als Allesfresser Wasserpflanzen und wühlen den Bodengrund auf. Ohne sie gibt es klares Wasser und reiche Beobachtungsmöglichkeiten. [[lkb 82]]
+- **Insekten** entdecken den Teich am schnellsten, allen voran **Stechmücken**. Ihre Larven werden bald von räuberischen Larven von Eintagsfliegen, Steinfliegen, Köcherfliegen, Wasserkäfern und Libellen in Schach gehalten. Nach wenigen Wochen stellt sich ein **Gleichgewicht** ein: Die Zahl der Mücken aus dem Teich liegt deutlich unter der aus einer vergessenen Gießkanne. [[lkb 82]]
+- **Amphibien** stellen sich von selbst ein, oder auch nicht. Es sind geschützte Arten. Der erste Laich im Frühjahr zeigt, dass sich die Geduld gelohnt hat. [[lkb 84]]
+- Auch ohne Amphibien gibt es viel zu sehen: Vögel, Bienen, Wespen und Hornissen als Gäste an der Tränke, Libellen beim Schlüpfen, Paaren und Eiablegen, Wasserläufer auf der Oberfläche. [[lkb 84]]
 
 ### Teichtiere fangen und untersuchen [[mat 3.5]]
 Mit Kescher oder Küchensieb vorsichtig zwischen den Wasserpflanzen und am Boden entlangstreifen, den Fang in eine flache weiße Schale geben, die Tiere in kleinere Gefäße trennen und mit der Bestimmungshilfe benennen. Auf einem Erfassungsbogen werden Name, Entwicklungsstadium und Anzahl sowie die Wassertemperatur notiert. Besonders ergiebig ist das Keschern im engsten Uferbereich. Die Tiere trennt man schnell, sonst fressen sie sich gegenseitig auf. Das Übersichtsblatt zeigt die häufigsten Teichtiere.

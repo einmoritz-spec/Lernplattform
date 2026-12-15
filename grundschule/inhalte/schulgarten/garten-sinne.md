@@ -45,12 +45,12 @@ Mit geschlossenen Augen lauschen die Kinder **Naturgeräuschen**: Summen von Bie
 ### Schmecken [[lkb 154]]
 Kinder entdecken den **natürlichen Geschmack** von Obst und Gemüse. Beeren mit verbundenen Augen am Geschmack zu erkennen ist eine Herausforderung. Stehen im Duftbeet nur **essbare Pflanzen**, wird es zum Geschmackserlebnis: riechen, kosten, Empfindungen beschreiben. Teeaufgüsse laden zum Vergleichen ein: Schmeckt Zitronen-Thymian-Tee anders als Orangen-Thymian-Tee? Ist süß gleich süß? [[mat 4.6]] [[mat 4.9]] [[mat 4.10]]
 
-### Tasten [[lkb 154–155]]
-- **Fühlsäckchen** mit Naturmaterial wie Bucheckern, Eicheln oder Kastanien sind die einfachste Möglichkeit.
-- Besondere Blätter: die **samtweichen Blätter des Woll-Ziests** (Eselsohren) im Vergleich zu den harten Blättern des Lorbeers.
-- **Tastkästen** aus Holz mit Eingriffsloch, zum Schutz vor Regen mit Dachpappe beklebt oder nur bei Bedarf aufgestellt.
-- **Fühlpfad:** mit bloßen Füßen erkunden, ob der Untergrund spitz, glatt, kalt, weich oder stachelig ist. Wer sich mit verbundenen Augen führen lässt, übt Tast- und Gleichgewichtssinn und lernt, dem Partner zu vertrauen.
-- **Bau des Fühlpfads:** sonniger Platz, nicht zu nah an Bäumen. Felder von **mindestens 1 m²** werden 5–10 cm ausgehoben, mit Sand und/oder wasserdurchlässigem Vlies ausgelegt und mit Sand, Kies, Holzscheiben, Holzspänen, Rasen, Laub, Rindenmulch oder Zapfen gefüllt. Steine oder Hölzer trennen die Felder. Ein Handlauf macht den Weg auch mit geschlossenen Augen begehbar. Besonderes Erlebnis am Ende: eine **Lehmgrube** auf Teichfolie, die feucht gehalten wird.
+### Tasten
+- **Fühlsäckchen** mit Naturmaterial wie Bucheckern, Eicheln oder Kastanien sind die einfachste Möglichkeit. [[lkb 154]]
+- Besondere Blätter: die **samtweichen Blätter des Woll-Ziests** (Eselsohren) im Vergleich zu den harten Blättern des Lorbeers. [[lkb 154]]
+- **Tastkästen** aus Holz mit Eingriffsloch, zum Schutz vor Regen mit Dachpappe beklebt oder nur bei Bedarf aufgestellt. [[lkb 154]]
+- **Fühlpfad:** mit bloßen Füßen erkunden, ob der Untergrund spitz, glatt, kalt, weich oder stachelig ist. Wer sich mit verbundenen Augen führen lässt, übt Tast- und Gleichgewichtssinn und lernt, dem Partner zu vertrauen. [[lkb 154]]
+- **Bau des Fühlpfads:** sonniger Platz, nicht zu nah an Bäumen. Felder von **mindestens 1 m²** werden 5–10 cm ausgehoben, mit Sand und/oder wasserdurchlässigem Vlies ausgelegt und mit Sand, Kies, Holzscheiben, Holzspänen, Rasen, Laub, Rindenmulch oder Zapfen gefüllt. Steine oder Hölzer trennen die Felder. Ein Handlauf macht den Weg auch mit geschlossenen Augen begehbar. Besonderes Erlebnis am Ende: eine **Lehmgrube** auf Teichfolie, die feucht gehalten wird. [[lkb 155]]
 
 ### Kunst im Garten [[lkb 177–179]] [[mat 4.26]]
 Ein Garten spricht mit **Farben, Formen, Gerüchen und Geräuschen** unmittelbar die Sinne an. Gärten gehören zu den großen Kulturleistungen der Menschheit. **Gartenkunst** gestaltet eine Fläche unter freiem Himmel nach den Regeln der Kunst. Für den Unterricht ist der Schulgarten Inspirationsquelle: Farben und Formen regen zu malerischen und plastischen Experimenten an, Zeichnungen sind Studien für weitere Arbeiten, Geräusche regen Klangexperimente an, Gerüche wecken Erinnerungen.

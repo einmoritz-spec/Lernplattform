@@ -50,8 +50,8 @@ Vor dem Rechnen sollte **überschlagen** werden, wie viele Stellen das Ergebnis 
 - Ein Teilergebnis wird nicht aufgeschrieben (7835 : 5 = 157 statt 1567).
 - Schwierigkeiten im Zusammenhang mit der Subtraktion: Manchmal vergessen die Kinder, die Differenz zu notieren, oder berechnen sie falsch. [[mat pkemhdiv4:1]]
 
-### Aus KIRA [[kirsd 3, 7]]
-- Marvin rechnet 2 358 : 3 = 6 186. Auf dem KIRA-Blatt sollen die Kinder den Fehler finden und Marvin einen Tipp geben, wie er den Fehler in Zukunft vermeiden kann.
+### Aus KIRA [[kirsd 3]]
+- Marvin rechnet 2 358 : 3 = 6 186. Auf dem KIRA-Blatt sollen die Kinder den Fehler finden und Marvin einen Tipp geben, wie er den Fehler in Zukunft vermeiden kann. [[kirsd 7]]
 
 ### Weitere
 - Der Rest wird größer als der Divisor. [[ohne Beleg]]

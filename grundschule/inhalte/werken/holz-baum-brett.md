@@ -129,10 +129,10 @@ Ein Stück Weichholz genau messen, über Nacht in Wasser legen, erneut messen. D
 Baumscheiben betrachten: Wie alt war der Baum? Wo ist die Rinde, wo das Kernholz? Breite und schmale Ringe vergleichen: Welche Jahre waren gut, welche mager (siehe „Was die Jahresringe erzählen“)? [[ohne Beleg]]
 
 ## Unterrichtsideen
-### Aus der Waldfibel [[wf 19, 23, 84]]
-- **Wie hoch ist der Baum?** Annähernd lässt sich die Höhe eines Baumes mithilfe eines geraden Stocks bestimmen. So geht's: Den Stock in die Hand nehmen, senkrecht nach oben halten und den Arm im 90-Grad-Winkel nach vorne strecken. Die Länge von der Hand bis zum oberen Stockende muss der Länge des eigenen Arms entsprechen. Die Augen blicken auf die Stockspitze, während man, ohne den Blick abzuwenden, rückwärts läuft (eine zweite Person sollte vor Wurzeln und Steinen warnen), bis Baumspitze und Stockspitze eine Linie bilden. Von hier läuft man nun in Meterschritten zurück zum Stamm des Baums. Die Schrittzahl entspricht in etwa der Baumhöhe.
-- **Zeichen der Forstleute suchen:** Senkrechter Strich, Punkt oder „Z“, „R“ an Bäumen entdecken und deuten (je nach Region unterschiedlich).
-- **Holzpolter nur ansehen:** Das Klettern und Laufen auf den Holzpoltern ist sehr gefährlich und deshalb verboten.
+### Aus der Waldfibel
+- **Wie hoch ist der Baum?** Annähernd lässt sich die Höhe eines Baumes mithilfe eines geraden Stocks bestimmen. So geht's: Den Stock in die Hand nehmen, senkrecht nach oben halten und den Arm im 90-Grad-Winkel nach vorne strecken. Die Länge von der Hand bis zum oberen Stockende muss der Länge des eigenen Arms entsprechen. Die Augen blicken auf die Stockspitze, während man, ohne den Blick abzuwenden, rückwärts läuft (eine zweite Person sollte vor Wurzeln und Steinen warnen), bis Baumspitze und Stockspitze eine Linie bilden. Von hier läuft man nun in Meterschritten zurück zum Stamm des Baums. Die Schrittzahl entspricht in etwa der Baumhöhe. [[wf 19]]
+- **Zeichen der Forstleute suchen:** Senkrechter Strich, Punkt oder „Z“, „R“ an Bäumen entdecken und deuten (je nach Region unterschiedlich). [[wf 23]]
+- **Holzpolter nur ansehen:** Das Klettern und Laufen auf den Holzpoltern ist sehr gefährlich und deshalb verboten. [[wf 84]]
 
 ### Aus der Handreichung Technik und Design (Österreich) [[oot 18, 22]]
 - **Holz erkunden** (1. Schulstufe): Holz mit allen Sinnen erkunden, der Weg des Baumes vom Wald über das Sägewerk bis hin zur Verarbeitung. Literaturhinweis: Pro Holz – Forscherheft 2.0, Holz Experimente Forscherheft (www.holzmachtschule.at). In der 4. Schulstufe: Hölzer und verschiedene Holzarten verarbeiten. [[oot 16]]

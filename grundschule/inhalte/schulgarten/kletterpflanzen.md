@@ -27,14 +27,14 @@ Tab. 20 im Buch ordnet Arten nach ihrer Strategie. Die Zahl nennt die größte H
 | Spaltenkletterer | Zimbelkraut (1, an Mauern) |
 Außerdem nennt die Tabelle die **Kletterhilfe** (Gerüst oder Pergola, Seil oder Draht, Stange, Zaun, andere Pflanzen) und den **Status** (Wildpflanze, Nutzpflanze, Zierpflanze).
 
-### Kletterorgane auf den Fotos [[lkb 108–109]]
+### Kletterorgane auf den Fotos
 Das Buch zeigt Beispiele für Kletterstrategien:
-- **Sprossranken:** krautig (Hopfen), verholzt (Blauregen), freie Seitensprossranke (Passionsblume), fixierte Seitensprossranke mit Umkehrpunkt (Passionsblume).
+- **Sprossranken:** krautig (Hopfen), verholzt (Blauregen), freie Seitensprossranke (Passionsblume), fixierte Seitensprossranke mit Umkehrpunkt (Passionsblume). [[lkb 108]]
 - **Blattstielranke** (Waldrebe).
 - **Haftwurzeln:** krautiger und verholzter Spross (Efeu), Kletterhortensie.
 - **Haftscheiben** (Jungfernrebe).
 - **Stachel als Spreizklimmorgan** (Kletterrose).
-- **Spaltenkletterer** (Zimbelkraut) und Wandbegrünung an einem **Spalier** (Weinrebe).
+- **Spaltenkletterer** (Zimbelkraut) und Wandbegrünung an einem **Spalier** (Weinrebe). [[lkb 109]]
 
 ### Beobachten und erkunden [[lkb 108]]
 Kletterpflanzen eignen sich besonders, um **pflanzliche Bewegungen (Thigmonastie)** zu beobachten.

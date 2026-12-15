@@ -39,8 +39,8 @@ Sechs Getränkebausteine am Tag, am besten Wasser und ungesüßte Tees – Detai
 ### Süßes als Extra [[sas 22]] [[mfj 19, 29]]
 Die Vorliebe für Süßes ist angeboren, Zucker muss nicht tabu sein. Problematisch ist, dass viele Lebensmittel wie Fruchtjoghurts, Kinderquarks, Milchmischgetränke, Fruchtsaftgetränke und Fertigmüslis viel Zucker enthalten und oft als gesund gelten. Wer sie täglich isst, gewöhnt sich an den Süßgeschmack. Zwei Stücke Schokolade entsprechen etwa der Portion zum Genießen in der Pyramidenspitze. Speiseeis, Schokowaffeln, Milchsnacks und Milchschokolade sind Süßigkeiten, keine Milchportion.
 
-### Gut für dich und die Umwelt [[mes 15]] [[mog 2]]
-Klimafreundlich essen heißt: reichlich Gemüse, Obst und Getreideprodukte, Gemüse und Obst aus der Nähe, Pausenbrot ohne Plastik, auch Obst essen, das nicht schön aussieht, Leitungswasser trinken, mittags das Essen mit viel Gemüse wählen, nur so viel nehmen, wie man essen kann, Reste aus der Brotdose später essen und kurze Wege zu Fuß oder mit dem Rad gehen. Gemüse verursacht viel weniger Treibhausgase als Fleisch. Mehr: [Saison, Region und Klima](#/thema/sachunterricht/saison-region).
+### Gut für dich und die Umwelt [[mog 2]]
+Klimafreundlich essen heißt: reichlich Gemüse, Obst und Getreideprodukte, Gemüse und Obst aus der Nähe, Pausenbrot ohne Plastik, auch Obst essen, das nicht schön aussieht, Leitungswasser trinken, mittags das Essen mit viel Gemüse wählen, nur so viel nehmen, wie man essen kann, Reste aus der Brotdose später essen und kurze Wege zu Fuß oder mit dem Rad gehen. Gemüse verursacht viel weniger Treibhausgase als Fleisch. Mehr: [Saison, Region und Klima](#/thema/sachunterricht/saison-region). [[mes 15]]
 
 ### Lebensmittelkennzeichnung
 Zutatenlisten, Nährwerttabelle, Bio-Siegel, Haltungsform-Kennzeichnung, Nutri-Score. Kinder lernen, einfache Angaben zu lesen. **Allergene** müssen gekennzeichnet sein. [[ohne Beleg]]

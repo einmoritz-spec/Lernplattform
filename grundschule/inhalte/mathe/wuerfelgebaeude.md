@@ -31,10 +31,10 @@ Zum Nachbauen können als Vorlage dienen: ein Würfelgebäude, eine Zeichnung od
 ### Bauregeln [[pkcwg2 1–2]] [[pkckbau 2, 8]]
 Damit alle über vergleichbare Würfelgebäude sprechen können, werden Bauregeln vereinbart: **„Fläche an Fläche“, „Kante an Kante“ und „Alle Würfel berühren sich“**. Die Würfel berühren sich nur mit der gesamten Fläche, es gibt keine Überlappungen. Es ist wichtig, auch Kante an Kante zu bauen, sonst können keine Baupläne erstellt werden. Eine **Bauunterlage** (z. B. eine CD-Hülle mit einem Gitternetz in der Größe der Bauwürfel) begrenzt die Baufläche, hilft, die Regeln einzuhalten, und das Würfelgebäude kann später besser transportiert werden.
 
-### Der Bauplan [[pkcwg3 1–3]] [[pkckbau 4]]
-Beim Nachbauen nach selbst geschriebenen Bauanleitungen stellen Kinder fest, dass es sehr schwierig und aufwändig ist, eine Bauanleitung zu erstellen; das Umsetzen lässt oft Mehrdeutigkeiten zu, weil Beschreibungen oder Zeichnungen teilweise zu ungenau sind. Einfacher ist ein einheitlicher **Bauplan**: Die **Quadrate** zeigen die Fläche, auf der das Gebäude stehen soll (**Grundriss**). Die **Zahlen** geben an, wie viele Würfel an der Stelle **übereinander** stehen.
+### Der Bauplan [[pkcwg3 1, 3]]
+Beim Nachbauen nach selbst geschriebenen Bauanleitungen stellen Kinder fest, dass es sehr schwierig und aufwändig ist, eine Bauanleitung zu erstellen; das Umsetzen lässt oft Mehrdeutigkeiten zu, weil Beschreibungen oder Zeichnungen teilweise zu ungenau sind. Einfacher ist ein einheitlicher **Bauplan**: Die **Quadrate** zeigen die Fläche, auf der das Gebäude stehen soll (**Grundriss**). Die **Zahlen** geben an, wie viele Würfel an der Stelle **übereinander** stehen. [[pkcwg3 2]]
 
-Die Übertragung des dreidimensionalen Gebäudes in eine zweidimensionale Zeichnung kann Schwierigkeiten bereiten: Die Zahlen des Bauplanes stehen in den Kästchen übereinander, liegen auf dem Tisch allerdings hintereinander. An einfachen Würfelgebäuden und zugehörigen Bauplänen kann der Unterschied verdeutlicht werden.
+Die Übertragung des dreidimensionalen Gebäudes in eine zweidimensionale Zeichnung kann Schwierigkeiten bereiten: Die Zahlen des Bauplanes stehen in den Kästchen übereinander, liegen auf dem Tisch allerdings hintereinander. An einfachen Würfelgebäuden und zugehörigen Bauplänen kann der Unterschied verdeutlicht werden. [[pkckbau 4]]
 
 ### Seitenansichten [[pkcksei 3–5]]
 Beim Bauen nach drei vorgegebenen Seitenansichten müssen diese zunächst passend angeordnet werden, sodass sich **spiegelverkehrte Ansichten gegenüberliegen**. Aus den Seitenansichten wird abgeleitet: „Wie viele Würfel liegen nebeneinander, hintereinander und übereinander?“ [[pkcksei 2]]

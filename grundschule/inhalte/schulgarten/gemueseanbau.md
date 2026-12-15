@@ -135,14 +135,14 @@ Vor der ersten Aussaat entsteht ein **Plan**: Was wächst gleichzeitig, was nach
 ### Pflegeplan [[lkb 41–42]]
 Pflege ist wichtig, solange die Pflanzen klein sind; später sind Eingriffe seltener. Für die Kulturdauer gibt es einen **Pflegeplan** mit Schneckenkontrolle, Jäten, Hacken, Düngen und Gießen. Dazu kommt bei Bedarf das **Mulchen** rund um die Pflanzen, um Wasser zu sparen und Wildpflanzen zu unterdrücken. Der Plan steht auf einem folierten Blatt mit Kästchen zum Abhaken, so werden die Arbeiten zur Routine. [[mat 1.12]]
 
-### Schneckenkontrolle [[lkb 42–45]]
-Kontrolliert wird von Saisonbeginn an. Schon beim Vorbereiten werden Schneckeneier entfernt.
-- **Absammeln:** alle Schnecken, auch kleine Ackerschnecken, in einen Eimer und mindestens **100 Meter** von den Beeten entfernt freilassen.
-- **Schneckenzaun:** muss sorgfältig und ohne Lücken aufgebaut werden; gefalzte, verzinkte Bleche kosten etwa 5 € pro laufendem Meter.
-- **Brett als Versteck:** darunter lassen sich Schnecken leicht absammeln, noch attraktiver mit feuchtem Lappen und Hundekuchen.
-- **Bierfalle:** für den Schulgarten weniger geeignet, denn die Tiere ertrinken, und der Biergeruch lockt Schnecken von weit her an.
-- **Köder** (z. B. Eisenpräparate), die im biologischen Gartenbau zugelassen sind, sind unter Umständen vertretbar.
-- **Mit Pflanzen im Beet:** weiter kontrollieren, besonders zwischen den Pflanzen, auf Blattunterseiten und in Blattrosetten. Am besten bei Tagesanbruch, wenn die Schnecken zu ihren Verstecken unterwegs sind.
+### Schneckenkontrolle [[lkb 44–45]]
+Kontrolliert wird von Saisonbeginn an. Schon beim Vorbereiten werden Schneckeneier entfernt. [[lkb 42]]
+- **Absammeln:** alle Schnecken, auch kleine Ackerschnecken, in einen Eimer und mindestens **100 Meter** von den Beeten entfernt freilassen. [[lkb 42]]
+- **Schneckenzaun:** muss sorgfältig und ohne Lücken aufgebaut werden; gefalzte, verzinkte Bleche kosten etwa 5 € pro laufendem Meter. [[lkb 43]]
+- **Brett als Versteck:** darunter lassen sich Schnecken leicht absammeln, noch attraktiver mit feuchtem Lappen und Hundekuchen. [[lkb 43]]
+- **Bierfalle:** für den Schulgarten weniger geeignet, denn die Tiere ertrinken, und der Biergeruch lockt Schnecken von weit her an. [[lkb 43]]
+- **Köder** (z. B. Eisenpräparate), die im biologischen Gartenbau zugelassen sind, sind unter Umständen vertretbar. [[lkb 43]]
+- **Mit Pflanzen im Beet:** weiter kontrollieren, besonders zwischen den Pflanzen, auf Blattunterseiten und in Blattrosetten. Am besten bei Tagesanbruch, wenn die Schnecken zu ihren Verstecken unterwegs sind. [[lkb 43]]
 
 ### Jäten [[lkb 45]]
 Beim Jäten wird die wild gewachsene Konkurrenz der Kulturpflanzen verringert. Es beginnt erst, wenn Jungpflanzen angewachsen oder gesäte Pflanzen sicher zu erkennen sind (mindestens **4-Blatt-Stadium**). Wer die Pflanzen noch nicht sicher kennt, beschriftet Kulturpflanzen beispielhaft, um sich typische Merkmale einzuprägen. Mit Erfahrung dürfen bestimmte Wildkräuter auch stehen bleiben. Zu Beginn arbeiten die Kinder mit Kleingeräten, später mit Handgeräten mit Stiel (kleinere Hacken, Grubber), die schneller und rückenschonender sind.
@@ -150,9 +150,9 @@ Beim Jäten wird die wild gewachsene Konkurrenz der Kulturpflanzen verringert. E
 ### Hacken [[lkb 45]]
 **Einmal Hacken ist so wichtig wie dreimal Gießen!** Ein lehmiger Boden, der nie gelockert wird, verkrustet und bekommt tiefe Spalten, aus denen viel Wasser verdunstet. Hacken kappt diese Verbindungen in tiefere Schichten, sodass weniger verdunstet und seltener gegossen werden muss. Außerdem kommt Luft in den Boden, was die Wurzelatmung erleichtert. Beim Hacken dürfen Wurzeln und unterirdische Speicherorgane nicht beschädigt werden. Im gleichen Arbeitsgang kann gedüngt werden.
 
-### Schneiden und Stützen [[lkb 45–46]]
-- **Tomaten** an Stab oder Spirale: möglichst alle **Seitentriebe** in den Achseln über den Fiederblättern ausbrechen oder ausschneiden (**ausgeizen**). So bleibt die Pflanze durchlüftet, was Braunfäule vermindert, steht fester und lässt sich leichter ernten.
-- **Blattkräuter:** Blütentriebe konsequent ausschneiden und Triebspitzen regelmäßig zurückschneiden – das fördert Verzweigung und Blattmasse.
+### Schneiden und Stützen
+- **Tomaten** an Stab oder Spirale: möglichst alle **Seitentriebe** in den Achseln über den Fiederblättern ausbrechen oder ausschneiden (**ausgeizen**). So bleibt die Pflanze durchlüftet, was Braunfäule vermindert, steht fester und lässt sich leichter ernten. [[lkb 45]]
+- **Blattkräuter:** Blütentriebe konsequent ausschneiden und Triebspitzen regelmäßig zurückschneiden – das fördert Verzweigung und Blattmasse. [[lkb 46]]
 - **Kletternde Pflanzen** (Stangenbohnen, Erbsen, Gurken) brauchen je nach Art ein Rankgitter, Klettergerüst oder Kletterstangen, z. B. ein Bohnentipi. [[mat 4.23]]
 
 ### Richtig gießen [[lkb 46–47]]
@@ -163,11 +163,11 @@ Fünf Liter aus der Gießkanne, gleichmäßig auf 1 m² trockenen Boden verteilt
 - **Organisation:** Im Pflegeplan stehen alle Bereiche, die gegossen werden müssen, ggf. mit Gießmenge; Schilder kennzeichnen Bereiche mit besonderem Wasserbedarf, z. B. neue Aussaaten. Auch für Wochenenden und Ferien braucht es eine Lösung (Gießdienst, manche Schulgärten arbeiten mit engagierten Senioren; Tropfbewässerung mit Zeitschaltuhr).
 - **Wasser sparen:** Leitungswasser sparsam verwenden; Regenwasser auffangen. Die **Tropfbewässerung** ist die beste Möglichkeit, kostet aber in der Anschaffung.
 
-### Wasser im Garten [[lkb 67–68]]
-- **Leitung:** Beim Anlegen des Schulgartens werden vor dem Wegebau in ca. 50 cm Tiefe Rohre verlegt und gut erreichbare **Zapfstellen** eingerichtet. Die Anlage wird vor dem ersten Frost abgestellt und entleert.
-- **Wassertonnen** an den Zapfstellen lassen das Leitungswasser abstehen und sich erwärmen. Damit keine Stechmücken brüten, wird das Wasser innerhalb einer Woche verbraucht oder die Tonne mit einem dicht schließenden **Deckel** verschlossen. Das verhindert auch, dass Tonnen zur lebensgefährlichen Falle für Insekten, Vögel und Menschen werden. Offene Tonnen bekommen schwimmende „Rettungsinseln“ aus Holz.
-- **Tropfbewässerung** für Dauerkulturen (Rabatten, Beerenhecken, Staudenbeete) und Kübel: spart bis zu 60 % Wasser gegenüber Beregnung, die Blätter bleiben trocken. Mit Zeitschaltuhr und Feuchtefühler bedarfsgerecht; je komplexer, desto eher gibt es Störungen. Dann ist vielleicht ein Gießdienst besser.
-- **Regenwasser** ist kostenlos, entlastet Trinkwasseraufbereitung und Kanalisation und ist kalkarm und temperiert. Im Sommerhalbjahr kommen im Mittel **300 Liter pro m² Dachfläche** zusammen. Das Dach der Gartenhütte liefert wenig, ein Fallrohr vom Schulgebäude deutlich mehr (die Schulleitung wendet sich dafür ans Bauamt). Für eine fast drucklose Tropfbewässerung muss die Tonne **1,5 m erhöht** stehen.
+### Wasser im Garten [[lkb 67]]
+- **Leitung:** Beim Anlegen des Schulgartens werden vor dem Wegebau in ca. 50 cm Tiefe Rohre verlegt und gut erreichbare **Zapfstellen** eingerichtet. Die Anlage wird vor dem ersten Frost abgestellt und entleert. [[lkb 68]]
+- **Wassertonnen** an den Zapfstellen lassen das Leitungswasser abstehen und sich erwärmen. Damit keine Stechmücken brüten, wird das Wasser innerhalb einer Woche verbraucht oder die Tonne mit einem dicht schließenden **Deckel** verschlossen. Das verhindert auch, dass Tonnen zur lebensgefährlichen Falle für Insekten, Vögel und Menschen werden. Offene Tonnen bekommen schwimmende „Rettungsinseln“ aus Holz. [[lkb 68]]
+- **Tropfbewässerung** für Dauerkulturen (Rabatten, Beerenhecken, Staudenbeete) und Kübel: spart bis zu 60 % Wasser gegenüber Beregnung, die Blätter bleiben trocken. Mit Zeitschaltuhr und Feuchtefühler bedarfsgerecht; je komplexer, desto eher gibt es Störungen. Dann ist vielleicht ein Gießdienst besser. [[lkb 68]]
+- **Regenwasser** ist kostenlos, entlastet Trinkwasseraufbereitung und Kanalisation und ist kalkarm und temperiert. Im Sommerhalbjahr kommen im Mittel **300 Liter pro m² Dachfläche** zusammen. Das Dach der Gartenhütte liefert wenig, ein Fallrohr vom Schulgebäude deutlich mehr (die Schulleitung wendet sich dafür ans Bauamt). Für eine fast drucklose Tropfbewässerung muss die Tonne **1,5 m erhöht** stehen. [[lkb 68]]
 
 ### Gemüse nach Pflanzenteilen
 | Pflanzenteil | Gemüse |

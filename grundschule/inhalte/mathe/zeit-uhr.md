@@ -85,10 +85,10 @@ Der **kleine Zeiger** zeigt die Stunde. Der **große Zeiger** zeigt die Minuten.
 - ★★★ Wie viele Stunden hat eine Woche? => 168 h
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkdwbrief 1]] [[pkdkdszeit 1–4]] [[pkdsach 3]]
+### Aus PIKAS [[pkdwbrief 1]] [[pkdkdszeit 1–3]]
 - **Mathebrief „Uhr zeichnen“:** Die Kinder notieren auf einer Karteikarte Datum und Namen und zeichnen eine Uhr; ergänzend: „Erkläre so, dass ich verstehen kann, wie du gedacht hast!“ [[mat pkdbriefuhr:1]]
-- **„Kann das stimmen?“ mit Zeitangaben:** z. B. die Sendung „Blinky“ – 1000 Sendungen in knapp 10 Jahren bei einer Sendung pro Woche; anschließend: „Ändere den Zeitungstext so ab, dass er stimmt!“
-- **Ausflug mit öffentlichen Verkehrsmitteln planen:** Zeitpunkte und Zeitspannen aus Fahrplänen entnehmen und interpretieren.
+- **„Kann das stimmen?“ mit Zeitangaben:** z. B. die Sendung „Blinky“ – 1000 Sendungen in knapp 10 Jahren bei einer Sendung pro Woche; anschließend: „Ändere den Zeitungstext so ab, dass er stimmt!“ [[pkdkdszeit 4]]
+- **Ausflug mit öffentlichen Verkehrsmitteln planen:** Zeitpunkte und Zeitspannen aus Fahrplänen entnehmen und interpretieren. [[pkdsach 3]]
 - **Domino „Zeit“** zu zweit oder alleine. [[mat pkddomzeit:1]]
 
 ### Aus primakom [[pkepkzeit 1]] [[pkepkzm 1]] [[pkepkmku 1]]

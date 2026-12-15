@@ -31,19 +31,19 @@ Der Bogen der Handreichung hat für jedes Kriterium drei Stufen (3, 2 oder 1 Smi
 | Ausführung | Funktionalität (Höhe und Stabilität) | vorhanden | im Wesentlichen vorhanden | im Wesentlichen nicht vorhanden |
 | Ausführung | Fehlersuche | | | Prüfung erfolgt (☺); Optimierung erfolgt, wenn Optimierung notwendig (☺) |
 
-### Reflektieren im Fach Technik und Design (Österreich) [[oot 7, 17, 19, 21, 23, 33, 35]]
-Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule). Das Kompetenzmodell gliedert sich in die am Designprozess orientierten Kompetenzbereiche Entwickeln, Herstellen und Reflektieren sowie die Anwendungsbereiche. Im fachspezifischen Kompetenzerwerb stehen der Prozess und das Produkt gleichermaßen im Fokus. **Reflektieren** meint vorrangig das Überprüfen und Beschreiben von Ergebnissen, eigene Arbeiten zu präsentieren und dabei die Fachsprache richtig einzusetzen.
+### Reflektieren im Fach Technik und Design (Österreich) [[oot 21, 33]]
+Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule). Das Kompetenzmodell gliedert sich in die am Designprozess orientierten Kompetenzbereiche Entwickeln, Herstellen und Reflektieren sowie die Anwendungsbereiche. Im fachspezifischen Kompetenzerwerb stehen der Prozess und das Produkt gleichermaßen im Fokus. **Reflektieren** meint vorrangig das Überprüfen und Beschreiben von Ergebnissen, eigene Arbeiten zu präsentieren und dabei die Fachsprache richtig einzusetzen. [[oot 7]]
 
 | Schulstufe | Reflexion | Anregungen |
 |---|---|---|
 | 1. | eigene Arbeiten präsentieren; Fachsprache richtig einsetzen | Ergebnisse gemeinsam prüfen und beschreiben z. B. Was war neu für Dich? Mir hat gefallen? Mir hat nicht gefallen? Wort- und Bildkarten für die Einübung der Fachsprache einsetzen |
 | 2. | eigene Arbeiten präsentieren; Fachsprache richtig einsetzen und verwenden | wie 1. Schulstufe; event. Wort- und Bildkarten mit Fachausdrücken verwenden |
 | 3. | Ergebnisse prüfen, Schlüsse ziehen und verbalisieren | Ergebnisse gemeinsam prüfen, beschreiben und bewerten, Fachausdrücke verwenden |
-| 4. | Ergebnisse prüfen und beschreiben; Schlüsse ziehen in Hinblick auf Nachhaltigkeit, beurteilen; Erkenntnisse auf neue Aufgaben und den Alltag übertragen (Transfer) | Ergebnisse gemeinsam prüfen und beschreiben, ev. auch schriftlich; Erkenntnisse und die Präsentation der eigenen Arbeit; Arbeitsergebnisse besprechen, Fachausdrücke verwenden |
+| 4. | Ergebnisse prüfen und beschreiben; Schlüsse ziehen in Hinblick auf Nachhaltigkeit, beurteilen; Erkenntnisse auf neue Aufgaben und den Alltag übertragen (Transfer) | Ergebnisse gemeinsam prüfen und beschreiben, ev. auch schriftlich; Erkenntnisse und die Präsentation der eigenen Arbeit; Arbeitsergebnisse besprechen, Fachausdrücke verwenden [[oot 23]] |
 
-Für die Herstellung gilt: Die Schwerpunktsetzung liegt im Erlernen von Fähigkeiten im Rahmen eines Entstehungsprozesses. Das fertige Werkstück rückt in den Hintergrund, verliert dadurch aber nicht seine Bedeutung. **Präsentationsmöglichkeiten:** Schaukästen, Pinnwände, Regale, Smartboard, … schaffen Möglichkeiten für die Präsentation der Werkstücke.
+Für die Herstellung gilt: Die Schwerpunktsetzung liegt im Erlernen von Fähigkeiten im Rahmen eines Entstehungsprozesses. Das fertige Werkstück rückt in den Hintergrund, verliert dadurch aber nicht seine Bedeutung. **Präsentationsmöglichkeiten:** Schaukästen, Pinnwände, Regale, Smartboard, … schaffen Möglichkeiten für die Präsentation der Werkstücke. [[oot 17, 19]]
 
-Zur Diversität: Lernen ist an Sprache gekoppelt. Der Handlungsprozess wird sprachlich begleitet und reflektiert. Leistungsdruck, Zeitdruck, Kritik, Spott, Angst vor dem Versagen, … bremsen das Lernen und die Kreativität ein. Themen und Ziele sind so zu setzen, dass sie Raum für Diversität und Raum für die Vielfalt an Ergebnissen und Erlebnissen bieten.
+Zur Diversität: Lernen ist an Sprache gekoppelt. Der Handlungsprozess wird sprachlich begleitet und reflektiert. Leistungsdruck, Zeitdruck, Kritik, Spott, Angst vor dem Versagen, … bremsen das Lernen und die Kreativität ein. Themen und Ziele sind so zu setzen, dass sie Raum für Diversität und Raum für die Vielfalt an Ergebnissen und Erlebnissen bieten. [[oot 35]]
 
 ### Beispielhafte Bewertungskriterien (Österreich) [[oot 38–45]]
 Die Handreichung bietet je Schulstufe eine Klassenliste („Name der Schülerin/ des Schülers“) mit Spalten für Kriterien – „eine Möglichkeit, Fähigkeiten zu erkennen“:
@@ -101,10 +101,10 @@ Wenn du dein Werkstück zeigst, erzählst du: Was hast du gebaut, wie bist du vo
 - ★★★ Warum bewertet man auch den Arbeitsprozess? => Weil man daran sieht, wie sorgfältig, selbstständig und sicher gearbeitet wurde – auch wenn das Ergebnis nicht perfekt ist.
 
 ## Unterrichtsideen
-### Aus der Handreichung [[swk 15–16, 19]]
-- **Ausstellen:** Präsentieren und Ausstellen der Ergebnisse der technischen Erkundung (Fachwerkwand auf A4-Karton).
-- **Modelle beurteilen:** Modelle von Fachwerkhäusern aus Papier und Papierwerkstoffen in Gruppenarbeit herstellen und anschließend beurteilen.
-- **Bewertungsbogen** mit Smileys für eine Konstruktionsaufgabe (Leiter): Planung, Arbeitsweise, Ausführung.
+### Aus der Handreichung [[swk 15]]
+- **Ausstellen:** Präsentieren und Ausstellen der Ergebnisse der technischen Erkundung (Fachwerkwand auf A4-Karton). [[swk 16]]
+- **Modelle beurteilen:** Modelle von Fachwerkhäusern aus Papier und Papierwerkstoffen in Gruppenarbeit herstellen und anschließend beurteilen. [[swk 16]]
+- **Bewertungsbogen** mit Smileys für eine Konstruktionsaufgabe (Leiter): Planung, Arbeitsweise, Ausführung. [[swk 19]]
 
 ### Weitere Ideen
 - **Kriterien gemeinsam finden:** Am Original überlegen, woran man ein gelungenes Werkstück erkennt. [[ohne Beleg]]

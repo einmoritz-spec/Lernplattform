@@ -96,14 +96,14 @@ Das **Eichhörnchen** wacht zwischendurch auf und holt sich Nüsse aus seinem **
 - ★★★ Erkläre den Unterschied zwischen wechselwarmen und gleichwarmen Tieren. => Wechselwarme nehmen die Umgebungstemperatur an, gleichwarme halten ihre Körpertemperatur.
 
 ## Versuche
-### Experiment: Winterfell [[hdw 14–20]]
-**Material:** 2 kleine verschließbare Gefäße (z. B. Filmdosen), Thermometer, das in die Gefäße passt, Isoliermaterial (Watte, Stoffe, Laub …) und Schnur, warmes Wasser, Uhr, Stift und Papier; ein kalter Tag (um 0 °C)
-1. Warmes (nicht zu heißes!) Wasser in beide Gefäße füllen, Temperatur messen und notieren, Gefäße verschließen.
-2. Die Dosen stellen kleine Mäuse dar. Eine „Maus“ bekommt ein Winterfell: mit Watte, Stoff, Laub o. Ä. fest einwickeln und mit Schnur fixieren.
-3. Beide „Mäuse“ draußen auf den Boden legen und eine halbe bis ganze Stunde liegen lassen.
-4. Zuerst bei der „nackigen“ Maus, dann bei der eingepackten die Wassertemperatur messen, notieren und vergleichen: Was fällt euch auf? Wie sind die Unterschiede entstanden?
+### Experiment: Winterfell [[hdw 15]]
+**Material:** 2 kleine verschließbare Gefäße (z. B. Filmdosen), Thermometer, das in die Gefäße passt, Isoliermaterial (Watte, Stoffe, Laub …) und Schnur, warmes Wasser, Uhr, Stift und Papier; ein kalter Tag (um 0 °C) [[hdw 14]]
+1. Warmes (nicht zu heißes!) Wasser in beide Gefäße füllen, Temperatur messen und notieren, Gefäße verschließen. [[hdw 16]]
+2. Die Dosen stellen kleine Mäuse dar. Eine „Maus“ bekommt ein Winterfell: mit Watte, Stoff, Laub o. Ä. fest einwickeln und mit Schnur fixieren. [[hdw 17]]
+3. Beide „Mäuse“ draußen auf den Boden legen und eine halbe bis ganze Stunde liegen lassen. [[hdw 18]]
+4. Zuerst bei der „nackigen“ Maus, dann bei der eingepackten die Wassertemperatur messen, notieren und vergleichen: Was fällt euch auf? Wie sind die Unterschiede entstanden? [[hdw 19]]
 
-**Auflösung:** Die Wassertemperatur der nicht verpackten Maus hat sich etwa an die Umgebung angeglichen; die der eingepackten ist nur etwas gesunken. Das Winterfell sorgt dafür, dass der Körper nicht auskühlt.
+**Auflösung:** Die Wassertemperatur der nicht verpackten Maus hat sich etwa an die Umgebung angeglichen; die der eingepackten ist nur etwas gesunken. Das Winterfell sorgt dafür, dass der Körper nicht auskühlt. [[hdw 20]]
 
 ### Ein Winterquartier für den Igel [[wrb 266–267, 277]]
 **Material:** Laub, Reisig und anderes Naturmaterial, Thermoskanne mit warmem Wasser, Thermometer, je Gruppe ein Döschen

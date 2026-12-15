@@ -67,8 +67,8 @@ Die erste Ernte an jungen Bäumen sollte angemessen gefeiert werden, der kleine 
 - Äpfel lassen sich je nach Sorte am längsten **lagern**: kühler Platz und regelmäßige Kontrolle. Früchte mit Faulstellen müssen anfangs zweimal pro Woche herausgelesen werden, weil die Fäulnis auf andere übergreift. [[lkb 100]]
 - Warum ungespritzte Äpfel schneller faulen: Fäulnis entsteht durch **Pilze**, deren Fäden (Hyphen) in die Frucht eindringen. Fungizide Spritzmittel verhindern das Auskeimen der Sporen, aber es bleiben immer Reste der Gifte in oder an den Früchten. [[lkb 101]]
 
-### Beerenobst: Vitamin-C-Bomben [[lkb 101–102]]
-Obst enthält Vitamine, Mineralstoffe, Ballaststoffe, sekundäre Pflanzenstoffe und Kohlenhydrate, die ihm die Süße geben. Beerenobst ist bei Kindern äußerst beliebt und enthält viel mehr Vitamin C als Äpfel und Birnen. Man isst es am besten **roh**, direkt von der Hand in den Mund. Das klappt gut, wenn die Sträucher entlang der Wege stehen.
+### Beerenobst: Vitamin-C-Bomben
+Obst enthält Vitamine, Mineralstoffe, Ballaststoffe, sekundäre Pflanzenstoffe und Kohlenhydrate, die ihm die Süße geben. Beerenobst ist bei Kindern äußerst beliebt und enthält viel mehr Vitamin C als Äpfel und Birnen. Man isst es am besten **roh**, direkt von der Hand in den Mund. Das klappt gut, wenn die Sträucher entlang der Wege stehen. [[lkb 101]]
 
 | Obst | Vitamin C in mg pro 100 g |
 |---|---|
@@ -80,7 +80,7 @@ Obst enthält Vitamine, Mineralstoffe, Ballaststoffe, sekundäre Pflanzenstoffe 
 | Johannisbeere, rot und weiß | 41 |
 | Johannisbeere, schwarz | 181 |
 | Kirsche | 7 |
-| Weintraube | 5,4 |
+| Weintraube | 5,4 [[lkb 102]] |
 
 ### Was ist eine Beere? [[lkb 102]]
 Alltagssprachlich sind Beeren kleine, saftige, meist intensiv gefärbte Früchte mit kleinen Kernen. Für Biologen sind **Beeren** saftige oder luftgefüllte Früchte mit mehreren Samen, die aus einem Fruchtknoten hervorgegangen sind.
@@ -297,8 +297,8 @@ Spalier von 2 m Länge aus zwei Pfosten in Bodenhülsen und einer Latte mit Drah
 ### Apfelringe herstellen [[mat 4.18]]
 Äpfel in Ringe schneiden und trocknen.
 
-### Faulende Äpfel beobachten [[lkb 100–101]]
-Ungespritzte Äpfel lagern, zweimal pro Woche kontrollieren, Faulstellen suchen und die Entwicklung festhalten.
+### Faulende Äpfel beobachten [[lkb 101]]
+Ungespritzte Äpfel lagern, zweimal pro Woche kontrollieren, Faulstellen suchen und die Entwicklung festhalten. [[lkb 100]]
 
 ### Erdbeersorten vergleichen [[lkb 103]]
 Vier Sorten mit je sechs Pflanzen anbauen und im nächsten Jahr nach Geschmack, Ertrag und Wüchsigkeit bewerten. Die besten vermehren.

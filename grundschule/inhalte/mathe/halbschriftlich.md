@@ -32,10 +32,10 @@ Im Gegensatz zum stellenweisen Rechnen wird beim schrittweisen Rechnen nur eine 
 
 Bei Addition und Subtraktion stellen die Teilergebnisse jeweils den Ausgangswert der nächsten Teilaufgabe dar; das Ergebnis der letzten Teilrechnung ist gleichzeitig das Gesamtergebnis. Am **Rechenstrich** werden die einzelnen Teilaufgaben durch die Bögen dargestellt. Bei der Multiplikation wird nicht mit dem Zwischenergebnis weitergerechnet, sondern die Teilwerte des zerlegten Faktors werden schrittweise mit dem anderen Faktor multipliziert, um schließlich die Teilergebnisse zum Gesamtprodukt zu addieren. Bei der Division werden die einzelnen Teildividenden jeweils durch den Divisor geteilt; für das Gesamtergebnis müssen die Teilergebnisse addiert werden. [[pkbhr 7]]
 
-### Hilfsaufgabe [[pkbhr 8–10]]
-Bei Hilfsaufgaben werden Aufgaben geschickt verändert, indem Zahlbeziehungen genutzt werden. Wichtig hierbei ist, dass Veränderungen am Ende wieder ausgeglichen werden müssen, um das korrekte Ergebnis zu erhalten. Hilfsaufgaben bieten sich besonders an, wenn die Ausgangszahlen in der Nähe von glatten Stellenwerten liegen, andere benachbarte Zahlen eine einfachere Rechnung ermöglichen oder das Ergebnis nah an einem glatten Stellenwert liegt.
+### Hilfsaufgabe [[pkbhr 9–10]]
+Bei Hilfsaufgaben werden Aufgaben geschickt verändert, indem Zahlbeziehungen genutzt werden. Wichtig hierbei ist, dass Veränderungen am Ende wieder ausgeglichen werden müssen, um das korrekte Ergebnis zu erhalten. Hilfsaufgaben bieten sich besonders an, wenn die Ausgangszahlen in der Nähe von glatten Stellenwerten liegen, andere benachbarte Zahlen eine einfachere Rechnung ermöglichen oder das Ergebnis nah an einem glatten Stellenwert liegt. [[pkbhr 8]]
 
-Beispiele: Wird bei 498 – 350 der Minuend verändert, muss am Rechenstrich der Startpunkt angepasst werden (Start bei 500 statt bei 498); da der Minuend um 2 vergrößert wurde, müssen noch 2 abgezogen werden. Bei 76 : 4 ist 80 : 4 einfacher; im Ergebnis der Hilfsaufgabe ist ein 4er mehr enthalten als im Ergebnis der Ausgangsaufgabe, deswegen muss 20 – 1 als Ausgleich berechnet werden.
+Beispiele: Wird bei 498 – 350 der Minuend verändert, muss am Rechenstrich der Startpunkt angepasst werden (Start bei 500 statt bei 498); da der Minuend um 2 vergrößert wurde, müssen noch 2 abgezogen werden. Bei 76 : 4 ist 80 : 4 einfacher; im Ergebnis der Hilfsaufgabe ist ein 4er mehr enthalten als im Ergebnis der Ausgangsaufgabe, deswegen muss 20 – 1 als Ausgleich berechnet werden. [[pkbhr 8]]
 
 ### Vereinfachen
 Wie bei der Hilfsaufgabe wird auch beim Vereinfachen die Aufgabe so abgewandelt, dass sie sich einfacher lösen lässt. Allerdings werden hier beide Ausgangswerte mithilfe der **Konstanzgesetze** gegen- bzw. gleichsinnig verändert, sodass ein anschließender Korrekturschritt entfällt und das Ergebnis der vereinfachten Aufgabe direkt dem Endergebnis entspricht. [[pkbhr 11]]
@@ -47,10 +47,10 @@ Wie bei der Hilfsaufgabe wird auch beim Vereinfachen die Aufgabe so abgewandelt,
 ### Ergänzen [[pkbhssub 1]]
 Bei der Subtraktion kommt das **Ergänzen** als eigene Strategie hinzu: Wenn Minuend und Subtrahend nah beieinander liegen, ist es einfacher, additiv zu rechnen.
 
-### Material und Darstellung [[pkbhr 2–3]]
-Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strategien stets anschaulich mithilfe von passendem Material erarbeitet werden (Würfelmaterial, Rechenstrich, Punktefeld, Punktestreifen). Außerdem sollten auch die Vorzüge bzw. Nachteile der jeweiligen Strategie aktiv thematisiert werden. Im Falle von Verständnisschwierigkeiten bietet es sich an, die Förderung zunächst im kleineren Zahlraum anzusetzen.
+### Material und Darstellung [[pkbhr 3]]
+Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strategien stets anschaulich mithilfe von passendem Material erarbeitet werden (Würfelmaterial, Rechenstrich, Punktefeld, Punktestreifen). Außerdem sollten auch die Vorzüge bzw. Nachteile der jeweiligen Strategie aktiv thematisiert werden. Im Falle von Verständnisschwierigkeiten bietet es sich an, die Förderung zunächst im kleineren Zahlraum anzusetzen. [[pkbhr 2]]
 
-> Bei den halbschriftlichen Rechenstrategien wird kein Rechenweg verbindlich vorgegeben.
+> Bei den halbschriftlichen Rechenstrategien wird kein Rechenweg verbindlich vorgegeben. [[pkbhr 2]]
 
 ## Typische Fehler
 ### Aus den Standortbestimmungen [[pkbhsadd 3–6]] [[pkbhssub 1–2]]

@@ -77,12 +77,12 @@ Fang **rechts** an. Sind es 10 oder mehr, schreibst du die **kleine 1** in die n
 - ★★★ Warum kann man mit allen neun Ziffernkarten (drei dreistellige Zahlen) nie genau 1000 treffen? => 1000 ist kein Vielfaches von 9; am nächsten liegen 999 und 1008
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkbpadd 2–9]] [[pkbzkp 3–5]]
+### Aus PIKAS [[pkbpadd 2, 4–6, 8–9]] [[pkbzkp 4]]
 - **Wir addieren halbschriftlich und schriftlich:** Der „eigene Weg“ eines Kindes, das die Strategie „Stellenweise“ genutzt hat, wird dem schriftlichen Algorithmus gegenübergestellt (Beispielaufgabe 347 + 125); Forscherauftrag: „Was ist gleich? Was ist verschieden?“ [[mat pkbabadd:1]]
-- **Bündeln sichtbar machen:** Mit Zehner-System-Blöcken die 12 Einer zu einem Zehner und 2 Einern bündeln; farbig markieren (rot: weggenommen, grün: gebündelt, blau: verbleibender Rest = Ergebnis). Wo kommt „die kleine (grüne) 1“ her?
-- **Kleine und große Summen:** Aus sechs Ziffernkarten zwei dreistellige Zahlen mit möglichst kleiner bzw. großer Summe bilden.
+- **Bündeln sichtbar machen:** Mit Zehner-System-Blöcken die 12 Einer zu einem Zehner und 2 Einern bündeln; farbig markieren (rot: weggenommen, grün: gebündelt, blau: verbleibender Rest = Ergebnis). Wo kommt „die kleine (grüne) 1“ her? [[pkbpadd 3, 7]]
+- **Kleine und große Summen:** Aus sechs Ziffernkarten zwei dreistellige Zahlen mit möglichst kleiner bzw. großer Summe bilden. [[pkbzkp 3]]
 - **Wie treffen wir die 1000?** Mit Forscherbericht, Mathe-Konferenz und Tippkarten. [[mat pkbzk1000:1]]
-- **Eigene Aufgaben erfinden:** andere Zielzahlen (z. B. 1010), weniger Ziffernkarten, die Null als zusätzliche Ziffer, drei Summanden.
+- **Eigene Aufgaben erfinden:** andere Zielzahlen (z. B. 1010), weniger Ziffernkarten, die Null als zusätzliche Ziffer, drei Summanden. [[pkbzkp 5]]
 
 ### Weitere Ideen
 - **Mit Geld rechnen:** Scheine und Münzen tauschen, um das Bündeln sichtbar zu machen. [[ohne Beleg]]

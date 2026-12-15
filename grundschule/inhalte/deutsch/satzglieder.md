@@ -9,10 +9,10 @@ buch: gsg 84–105
 schlagworte: Satzglieder, Subjekt, Prädikat, Satzkern, Objekt, Dativobjekt, Akkusativobjekt, Umstellprobe, Weglassprobe, Erweiterungsprobe, Ersatzprobe, Ortsangabe, Zeitangabe
 ---
 ## Sachinfo
-### Bausteine des Satzes [[gsg 84–85]]
-Ein Satz besteht aus **Satzgliedern**. Ein Satzglied kann ein einzelnes Wort oder eine Wortgruppe sein. Satzglieder sind die Wörter und Wortgruppen, die man **umstellen** kann, ohne dass sich der Sinn des Satzes verändert – so findet man sie mit der **Umstellprobe**:
+### Bausteine des Satzes [[gsg 84]]
+Ein Satz besteht aus **Satzgliedern**. Ein Satzglied kann ein einzelnes Wort oder eine Wortgruppe sein. Satzglieder sind die Wörter und Wortgruppen, die man **umstellen** kann, ohne dass sich der Sinn des Satzes verändert – so findet man sie mit der **Umstellprobe**: [[gsg 85]]
 
-*Das Eichhörnchen | sammelt | im Herbst | viele Nüsse.* → *Im Herbst | sammelt | das Eichhörnchen | viele Nüsse.*
+*Das Eichhörnchen | sammelt | im Herbst | viele Nüsse.* → *Im Herbst | sammelt | das Eichhörnchen | viele Nüsse.* [[gsg 85]]
 
 ### Prädikat [[gsg 86–89]]
 Das **Prädikat** (Satzaussage) ist der wichtigste Teil des Satzes; mit ihm fragt man nach den anderen Satzgliedern. Es wird immer mit einem **Verb** gebildet und antwortet auf *Was tut jemand? Was geschieht?* Es **stimmt in Person und Zahl mit dem Subjekt überein** (*Mario und sein Hund verfolgen den Dieb*). Im **Aussagesatz** steht es immer an **zweiter Stelle** – auch wenn man umstellt. Ein **mehrteiliges Prädikat** bildet eine **Satzklammer**: ein Teil bleibt an zweiter Stelle, der andere rutscht ans Ende – im Perfekt (*hat … gelegen*), im Futur (*wird … wiederfinden*), im Passiv, mit Modalverben (*muss … finden*; *müssen, dürfen, können, mögen, sollen, wollen*) und bei trennbaren Verben (*zieht … hervor*).

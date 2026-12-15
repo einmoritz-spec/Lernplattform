@@ -69,13 +69,13 @@ Die **Kugel** rollt in alle Richtungen. Der **Zylinder** rollt nur geradeaus –
 - ★★★ Lege einen Zylinder so, dass er von oben wie ein Rechteck aussieht. => Er liegt auf der gekrümmten Fläche.
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkcwgk 1]] [[pkcwg1 1–2]]
-- **Körper im Klassenraum:** verschiedene Körper im Klassenraum finden und dokumentieren (z. B. „Formen und Körper“, Aktivität 48 der PIKAS-Mathekartei).
-- **Körperrätsel:** Körper in „Körperrätseln“ beschreiben und begründet einordnen.
-- **Sortieren:** Körper anhand verschiedener geometrischer Eigenschaften sortieren (z. B. Anzahl der Ecken) und die Sortierungen vergleichen.
-- **Alltagskörper ordnen:** Verpackungen, Bälle, Murmeln, Spiel- und Schaumstoffwürfel liegen als stummer Impuls im Kreis; die Kinder ordnen sie als Quader, Würfel oder Kugel.
-- **„Kunstwerke“ bauen:** In Vierergruppen mit den Körpern bauen und die vier Seitenansichten zeichnen. Impulsfragen: „Warum stehen nicht 2 Kugeln übereinander?“ oder „Kann eine Kugel als Spielwürfel / ein Quader als Spielball genutzt werden?“
-- **Würfel ertasten und bauen:** Holzwürfel mit geschlossenen Augen abtasten, mit Knete nachformen; in Partnerarbeit ein Kantenmodell aus Papierkanten (9 cm) und farbigen Notizzetteln (9 cm × 9 cm) bauen; die Würfeleigenschaften auf einem Lernplakat festhalten.
+### Aus PIKAS
+- **Körper im Klassenraum:** verschiedene Körper im Klassenraum finden und dokumentieren (z. B. „Formen und Körper“, Aktivität 48 der PIKAS-Mathekartei). [[pkcwgk 1]]
+- **Körperrätsel:** Körper in „Körperrätseln“ beschreiben und begründet einordnen. [[pkcwgk 1]]
+- **Sortieren:** Körper anhand verschiedener geometrischer Eigenschaften sortieren (z. B. Anzahl der Ecken) und die Sortierungen vergleichen. [[pkcwgk 1]]
+- **Alltagskörper ordnen:** Verpackungen, Bälle, Murmeln, Spiel- und Schaumstoffwürfel liegen als stummer Impuls im Kreis; die Kinder ordnen sie als Quader, Würfel oder Kugel. [[pkcwg1 1]]
+- **„Kunstwerke“ bauen:** In Vierergruppen mit den Körpern bauen und die vier Seitenansichten zeichnen. Impulsfragen: „Warum stehen nicht 2 Kugeln übereinander?“ oder „Kann eine Kugel als Spielwürfel / ein Quader als Spielball genutzt werden?“ [[pkcwg1 2]]
+- **Würfel ertasten und bauen:** Holzwürfel mit geschlossenen Augen abtasten, mit Knete nachformen; in Partnerarbeit ein Kantenmodell aus Papierkanten (9 cm) und farbigen Notizzetteln (9 cm × 9 cm) bauen; die Würfeleigenschaften auf einem Lernplakat festhalten. [[pkcwg1 2]]
 
 ### Weitere Ideen
 - **Körperausstellung:** Verpackungen aus dem Alltag sammeln und sortieren. [[ohne Beleg]]

@@ -60,11 +60,11 @@ Wenn du um einen Garten einen **Zaun** baust, brauchst du den Umfang. Wenn du ih
 - ★★★ Wie viele Würfel brauchst du für einen Quader 4 × 3 × 2? => 24
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkcwfl 1]] [[pkcwg3 4]]
+### Aus PIKAS
 - **Aufeinanderlegen:** Flächen direkt durch Aufeinanderlegen vergleichen.
-- **Zerlegen und Zusammensetzen:** Rechtecke, Quadrate oder andere Vierecke falten oder zerschneiden und zu flächengleichen Figuren zusammensetzen.
-- **Auslegen mit Einheitsquadraten:** Figuren auslegen und nach der Anzahl der Einheitsquadrate sortieren.
-- **Quader aus 12 Würfeln:** „Ich möchte mit 12 Würfeln ein Gebäude in Form eines Quaders bauen. Wie viele verschiedene Möglichkeiten gibt es?“ – Möglichkeiten in Partnerarbeit bauen und als Baupläne festhalten.
+- **Zerlegen und Zusammensetzen:** Rechtecke, Quadrate oder andere Vierecke falten oder zerschneiden und zu flächengleichen Figuren zusammensetzen. [[pkcwfl 1]]
+- **Auslegen mit Einheitsquadraten:** Figuren auslegen und nach der Anzahl der Einheitsquadrate sortieren. [[pkcwfl 1]]
+- **Quader aus 12 Würfeln:** „Ich möchte mit 12 Würfeln ein Gebäude in Form eines Quaders bauen. Wie viele verschiedene Möglichkeiten gibt es?“ – Möglichkeiten in Partnerarbeit bauen und als Baupläne festhalten. [[pkcwg3 4]]
 
 ### Weitere Ideen
 - **Fliesenleger:** Den Tisch oder Klassenraum mit Quadraten (z. B. Zeitungsquadraten, 1 m²) auslegen. [[ohne Beleg]]

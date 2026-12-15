@@ -24,25 +24,25 @@ Beim Vergleich der selbst hergestellten Faltschnitte sind die Tatsachen, dass je
 
 Ausgehend von diesen Entdeckungen werden die Begriffe **„Spiegelachse“** und **„Symmetrieachse“** sowie **„achsensymmetrisch“** eingeführt. Dazu bietet es sich an, die Symmetrieachse bei einer Faltfigur zu markieren und den Spiegel anschließend auf diese Achse zu stellen, damit die Kinder die so entstandene vollständige Figur sehen können. [[pkcfsu 4]]
 
-### Drehsymmetrie und Punktspiegelung [[pkcsy2 1–2, 6–7]]
-Bei drehsymmetrischen Figuren ist der kleinstmögliche Drehwinkel ein ganzzahliger Teil des Vollwinkels: 360° : n mit einer natürlichen Zahl n ≥ 2 (typischer Fall: Rad mit n Speichen). Beispiel: Bei „fünfzähliger“ Drehsymmetrie beträgt der Winkel 72°. Ein Sonderfall ist die Drehung um 180°, genannt **Punktspiegelung**.
+### Drehsymmetrie und Punktspiegelung [[pkcsy2 1, 6]]
+Bei drehsymmetrischen Figuren ist der kleinstmögliche Drehwinkel ein ganzzahliger Teil des Vollwinkels: 360° : n mit einer natürlichen Zahl n ≥ 2 (typischer Fall: Rad mit n Speichen). Beispiel: Bei „fünfzähliger“ Drehsymmetrie beträgt der Winkel 72°. Ein Sonderfall ist die Drehung um 180°, genannt **Punktspiegelung**. [[pkcsy2 2]]
 
-Werden zwei Achsenspiegelungen nacheinander ausgeführt, entsteht eine **Drehung**, wenn sich die Achsen schneiden (um den Schnittpunkt, mit dem doppelten Winkel zwischen den Achsen), und eine **Verschiebung**, wenn die Achsen parallel sind (um den doppelten Abstand der Achsen).
+Werden zwei Achsenspiegelungen nacheinander ausgeführt, entsteht eine **Drehung**, wenn sich die Achsen schneiden (um den Schnittpunkt, mit dem doppelten Winkel zwischen den Achsen), und eine **Verschiebung**, wenn die Achsen parallel sind (um den doppelten Abstand der Achsen). [[pkcsy2 7]]
 
 ### Wie viele Symmetrieachsen?
 Manche Figuren haben mehrere Achsen (Quadrat 4, Rechteck 2, gleichseitiges Dreieck 3, Kreis unendlich viele – jede Gerade durch den Mittelpunkt), andere keine (z. B. ein Parallelogramm, das weder Rechteck noch Raute ist). Die Diagonalen eines Rechtecks sind keine Symmetrieachsen, es sei denn, es ist ein Quadrat. [[ohne Beleg]]
 
-### Warum Symmetrie? [[pkcfsb 1]] [[pkcsy1 1–3]]
-Symmetrische Figuren und Objekte sind nicht nur ein wesentlicher Bestandteil unserer Umwelt, sondern offenbar auch von zentraler Bedeutung für unser räumliches Auffassungs- und Gliederungsvermögen. Dies zeigt sich zum Beispiel darin, dass symmetrische Figuren auf Grund ihrer Struktur vom Gehirn schneller analysiert und gespeichert werden können als asymmetrische. Darüber hinaus liegt dem symmetrischen Aufbau von Objekten meist eine bestimmte **Zweckmäßigkeit** zugrunde: Eine Schaukel benötigt beispielsweise zwei gleich lange Seile, um stabil und flüssig schwingen zu können.
+### Warum Symmetrie? [[pkcsy1 3]]
+Symmetrische Figuren und Objekte sind nicht nur ein wesentlicher Bestandteil unserer Umwelt, sondern offenbar auch von zentraler Bedeutung für unser räumliches Auffassungs- und Gliederungsvermögen. Dies zeigt sich zum Beispiel darin, dass symmetrische Figuren auf Grund ihrer Struktur vom Gehirn schneller analysiert und gespeichert werden können als asymmetrische. Darüber hinaus liegt dem symmetrischen Aufbau von Objekten meist eine bestimmte **Zweckmäßigkeit** zugrunde: Eine Schaukel benötigt beispielsweise zwei gleich lange Seile, um stabil und flüssig schwingen zu können. [[pkcfsb 1]]
 
-Das Wort „Symmetrie“ stammt aus dem Altgriechischen und kann mit **„Ebenmaß / Gleichmaß“** übersetzt werden. Symmetrie ist eine **fundamentale Idee** der Mathematik; ein „verallgemeinertes“ Symmetrieverständnis zeigt sich in drei Aspekten:
-- **Ausgewogenheit:** Gleichgewicht (z. B. Balance des Menschen beim Gehen), Gleichberechtigung, Harmonie und Schönheit (z. B. in Kunst und Architektur).
-- **Optimalität:** Symmetrische Zustände sind optimal z. B. in Bezug auf die Funktionalität von Gegenständen und Formen in der Technik, etwa die paarige Formung von Werkzeugen (z. B. Zangen).
-- **Regelmäßigkeit:** Regelmäßigkeiten durch Wiederholung in Ornamenten und Parkettierungen, beim Takt der Musik und im Wechsel der Jahreszeiten.
+Das Wort „Symmetrie“ stammt aus dem Altgriechischen und kann mit **„Ebenmaß / Gleichmaß“** übersetzt werden. Symmetrie ist eine **fundamentale Idee** der Mathematik; ein „verallgemeinertes“ Symmetrieverständnis zeigt sich in drei Aspekten: [[pkcsy1 1]]
+- **Ausgewogenheit:** Gleichgewicht (z. B. Balance des Menschen beim Gehen), Gleichberechtigung, Harmonie und Schönheit (z. B. in Kunst und Architektur). [[pkcsy1 2]]
+- **Optimalität:** Symmetrische Zustände sind optimal z. B. in Bezug auf die Funktionalität von Gegenständen und Formen in der Technik, etwa die paarige Formung von Werkzeugen (z. B. Zangen). [[pkcsy1 2]]
+- **Regelmäßigkeit:** Regelmäßigkeiten durch Wiederholung in Ornamenten und Parkettierungen, beim Takt der Musik und im Wechsel der Jahreszeiten. [[pkcsy1 2]]
 
-Es sollte keine Beschränkung der unterrichtlichen Untersuchungen auf „Achsensymmetrie“ bzw. den Bereich Geometrie vorgenommen werden. Schon in der Grundschule kann gefragt werden: Warum sind Lebewesen symmetrisch? Warum sind die meisten technischen Objekte (Autos, Züge, Flugzeuge) symmetrisch?
+Es sollte keine Beschränkung der unterrichtlichen Untersuchungen auf „Achsensymmetrie“ bzw. den Bereich Geometrie vorgenommen werden. Schon in der Grundschule kann gefragt werden: Warum sind Lebewesen symmetrisch? Warum sind die meisten technischen Objekte (Autos, Züge, Flugzeuge) symmetrisch? [[pkcsy1 2]]
 
-> Bei einem Faltschnitt ist die Faltkante die Symmetrieachse: Beide Teilfiguren lagen beim Ausschneiden direkt übereinander.
+> Bei einem Faltschnitt ist die Faltkante die Symmetrieachse: Beide Teilfiguren lagen beim Ausschneiden direkt übereinander. [[pkcfsb 1]]
 
 ## Typische Fehler
 ### Aus PIKAS [[pkcfsu 4, 6]]
@@ -77,13 +77,13 @@ Die Faltlinie heißt **Spiegelachse** oder **Symmetrieachse**. Halte einen Spieg
 - ★★★ Spiegle eine Figur an zwei Achsen hintereinander, die senkrecht aufeinander stehen. Was entsteht? => eine Drehung um 180° (Punktspiegelung am Schnittpunkt)
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkcwfs 1]] [[pkcwsp 1]] [[pkcfsu 2–8]] [[pkcsy1 3]]
+### Aus PIKAS [[pkcwfs 1]] [[pkcfsu 2–7]]
 - **Unterrichtsreihe „Faltschnitte“ (Klasse 2–3), Sequenz 1 – „Wir lernen Faltschnitte kennen und erforschen ihre Besonderheiten“:** Die Lehrperson stellt mit großem Faltpapier einen Faltschnitt her und hängt aufgeklappte Figur und Umriss der Teilfigur an die Tafel. Die Kinder stellen selbst Faltschnitte her (Figuren frei wählbar) und erforschen zu zweit: „Was fällt euch auf? (Was ist gleich? Was ist das Besondere an Faltschnitten?)“ Jedes Kind klebt eine Figur auf ein Plakat; danach Arbeitsblatt A2. Zusatz für Schnelle: ein Haus und einen Tannenbaum herstellen. [[mat pkcfa2:1]]
 - **Sequenz 2 – „Wir ordnen Faltschnitten ihre passenden aufgeklappten Figuren zu“:** Teil- und Gesamtfiguren in Partnerarbeit verbinden und durch Nachschneiden auf gefaltetem Kästchenpapier überprüfen; danach aufgeklappte Figuren zu vorgegebenen Faltschnitten zeichnen und eigene Figuren erfinden. [[mat pkcfa3:1]] [[mat pkcfa5:1]]
-- **Spiegeln mit dem Spiegel:** das passende Spiegelbild zu einem Ausgangsbild finden, Fehler in Spiegelbildern identifizieren und verbessern, eigene „Spiegelrätsel“ erfinden, Figuren auch ohne Spiegel symmetrisch ergänzen; vertiefend „Spiegeltangram“.
-- **Weiterarbeit:** Mit Faltschnitten alle Symmetrieachsen geometrischer Formen bestimmen; durch mehrfaches Falten vor dem Ausschneiden Mehrfachspiegelungen erzeugen.
-- **Grunderfahrungen zur Symmetrie:** sich bewegen (symmetrische Körperformen bilden), ertasten, falten (Klecksbilder, Origami, Faltschnitte), spiegeln (auch mehrfach und mit halbdurchsichtigen Spiegeln), Dinge bewegen (klappen, drehen, verschieben), sortieren nach Symmetrieeigenschaften, symmetrische Formen erzeugen (Geobrett, Friese, Parkettierungen).
-- **Symmetrie in Technik und Umwelt:** „Bastel einen Papierflieger. Warum ist er symmetrisch? Was passiert mit einem Papierflieger, der nicht symmetrisch ist?“
+- **Spiegeln mit dem Spiegel:** das passende Spiegelbild zu einem Ausgangsbild finden, Fehler in Spiegelbildern identifizieren und verbessern, eigene „Spiegelrätsel“ erfinden, Figuren auch ohne Spiegel symmetrisch ergänzen; vertiefend „Spiegeltangram“. [[pkcwsp 1]]
+- **Weiterarbeit:** Mit Faltschnitten alle Symmetrieachsen geometrischer Formen bestimmen; durch mehrfaches Falten vor dem Ausschneiden Mehrfachspiegelungen erzeugen. [[pkcfsu 8]]
+- **Grunderfahrungen zur Symmetrie:** sich bewegen (symmetrische Körperformen bilden), ertasten, falten (Klecksbilder, Origami, Faltschnitte), spiegeln (auch mehrfach und mit halbdurchsichtigen Spiegeln), Dinge bewegen (klappen, drehen, verschieben), sortieren nach Symmetrieeigenschaften, symmetrische Formen erzeugen (Geobrett, Friese, Parkettierungen). [[pkcsy1 3]]
+- **Symmetrie in Technik und Umwelt:** „Bastel einen Papierflieger. Warum ist er symmetrisch? Was passiert mit einem Papierflieger, der nicht symmetrisch ist?“ [[pkcsy1 3]]
 
 ### Weitere Ideen
 - **Symmetrie-Fotojagd:** Symmetrische Dinge im Schulgelände fotografieren. [[ohne Beleg]]

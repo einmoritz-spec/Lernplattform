@@ -28,16 +28,16 @@ Sind einer Leserin oder einem Leser zu viele Wörter unbekannt, kann ein Text ni
 ### Lautes Denken
 Die Lehrkraft (später die Kinder) denkt beim Lesen **laut**: „Das Wort kenne ich nicht, ich lese weiter und schaue, ob ich es verstehe.“ So lernen Kinder, **Verstehen zu überwachen**. [[ohne Beleg]]
 
-### Reziprokes Lesen [[lsb 44–46]]
-Reziprokes Lehren und Lernen (Palincsar & Brown 1984) ist eine kooperative Methode, die sich an Vorgehensweisen orientiert, die gute Leserinnen und Leser automatisch anwenden. Kinder erlernen damit einen aktiven, strategieorientierten Umgang mit **Sach- und Fachtexten**. Vier Strategien:
-- **Vorhersagen treffen** zum weiteren Textinhalt (vor dem Lesen eines neuen Abschnitts) – anhand von Überschrift, Bild oder vorigem Abschnitt; aktiviert das Vorwissen.
-- **Fragen stellen** an den Text (W-Fragen: Wer? Wann? Was? Wo?) – entstehen während des Lesens und wirken verständnisüberwachend.
-- **Unklarheiten beseitigen** (Klären) – unbekannte Wörter und Textstellen gegenseitig erklären oder nachschlagen.
-- **Zusammenfassen** – Was ist der Kern des Abschnitts? Was ist wichtig, was nebensächlich?
+### Reziprokes Lesen [[lsb 46]]
+Reziprokes Lehren und Lernen (Palincsar & Brown 1984) ist eine kooperative Methode, die sich an Vorgehensweisen orientiert, die gute Leserinnen und Leser automatisch anwenden. Kinder erlernen damit einen aktiven, strategieorientierten Umgang mit **Sach- und Fachtexten**. Vier Strategien: [[lsb 44]]
+- **Vorhersagen treffen** zum weiteren Textinhalt (vor dem Lesen eines neuen Abschnitts) – anhand von Überschrift, Bild oder vorigem Abschnitt; aktiviert das Vorwissen. [[lsb 44]]
+- **Fragen stellen** an den Text (W-Fragen: Wer? Wann? Was? Wo?) – entstehen während des Lesens und wirken verständnisüberwachend. [[lsb 44]]
+- **Unklarheiten beseitigen** (Klären) – unbekannte Wörter und Textstellen gegenseitig erklären oder nachschlagen. [[lsb 45]]
+- **Zusammenfassen** – Was ist der Kern des Abschnitts? Was ist wichtig, was nebensächlich? [[lsb 45]]
 
 Die Klasse erarbeitet die Strategien zuerst gemeinsam; dann arbeiten Kleingruppen mit vier bis sechs Kindern. Jedes Kind ist für einen Abschnitt **Experte** für eine Strategie; die Rollenkärtchen wandern nach jedem Abschnitt einen Platz weiter. Strategiekärtchen geben sprachliche Hilfen; unsichere Leser brauchen ausreichend Zeit. Dauer mindestens zehn Minuten. [[mat lsb:8]]
 
-> Lesestrategien sind „mentale Werkzeuge“ für das Verstehen – vor, während und nach dem Lesen.
+> Lesestrategien sind „mentale Werkzeuge“ für das Verstehen – vor, während und nach dem Lesen. [[lsb 44]]
 
 ## Typische Fehler
 - Alles markieren. [[ohne Beleg]]

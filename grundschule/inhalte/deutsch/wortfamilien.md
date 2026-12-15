@@ -15,20 +15,20 @@ Neue Wörter werden aus bestehenden Wörtern und **Wortbausteinen** gebildet –
 ### Wortfamilie [[gsg 73]]
 Eine **Wortfamilie** besteht aus Wörtern **verschiedener Wortarten** mit dem **gleichen Wortstamm** – zusammengesetzte und abgeleitete: *spielen, der Spieler, die Spielerei, das Ballspiel, spielerisch, verspielt, das Spielzeug*. Der Stamm wird in der Regel gleich geschrieben, auch wenn sich der Vokal ändert (*fahren – Fähre*); das hilft beim **Ableiten** in der Rechtschreibung (*Bäume* von *Baum*). Abgrenzung: Ein **Wortfeld** sammelt Wörter **ähnlicher Bedeutung** (*gehen, laufen, rennen*), eine Wortfamilie Wörter **gleichen Stamms**. [[ohne Beleg]]
 
-### Zusammensetzung [[gsg 74–77]]
-Zwei oder mehr selbstständige Wörter werden verbunden, auch verschiedener Wortarten: *hinter + der Hof, hoch + das Haus, nieseln + der Regen, bitter + kalt, das Wunder + schön, weiter + spielen*.
-- Das **letzte Wort** ist das **Grundwort**; es bestimmt die **Wortart** (*haushoch* ist ein Adjektiv) und bei Nomen **Geschlecht und Zahl** (*der Fußballspieler, die Fußballspielerin, das Fußballfeld*).
-- Das erste Wort, das **Bestimmungswort**, erklärt das Grundwort näher (*Gegentor* – ein Tor der gegnerischen Mannschaft).
-- Oft wird ein **Fugenzeichen** eingefügt: *-e-, -n-, -en-, -es-, -s-, -ens-, -er-* (*Hundekorb, Sonnenschein, Bärenhunger, Tageslicht, Monatskarte, Herzenswunsch, Kindergarten*).
-- Ist das erste Wort ein Verb, fällt die Endung *-en* bzw. *-n* weg (*fahr(en) + die Bahn = die Fahrbahn, bügel(n) + frei = bügelfrei*).
+### Zusammensetzung
+Zwei oder mehr selbstständige Wörter werden verbunden, auch verschiedener Wortarten: *hinter + der Hof, hoch + das Haus, nieseln + der Regen, bitter + kalt, das Wunder + schön, weiter + spielen*. [[gsg 74]]
+- Das **letzte Wort** ist das **Grundwort**; es bestimmt die **Wortart** (*haushoch* ist ein Adjektiv) und bei Nomen **Geschlecht und Zahl** (*der Fußballspieler, die Fußballspielerin, das Fußballfeld*). [[gsg 75]]
+- Das erste Wort, das **Bestimmungswort**, erklärt das Grundwort näher (*Gegentor* – ein Tor der gegnerischen Mannschaft). [[gsg 75]]
+- Oft wird ein **Fugenzeichen** eingefügt: *-e-, -n-, -en-, -es-, -s-, -ens-, -er-* (*Hundekorb, Sonnenschein, Bärenhunger, Tageslicht, Monatskarte, Herzenswunsch, Kindergarten*). [[gsg 76]]
+- Ist das erste Wort ein Verb, fällt die Endung *-en* bzw. *-n* weg (*fahr(en) + die Bahn = die Fahrbahn, bügel(n) + frei = bügelfrei*). [[gsg 77]]
 
-### Ableitung [[gsg 78–82]]
-Im Mittelpunkt steht der **Wortstamm**. **Präfixe** (vorangestellte Wortbausteine) und **Suffixe** (nachgestellte) können nicht allein stehen.
-- **Präfixe bei Verben:** *er-, ver-, zer-, ent-, miss-, be-, ge-* (*erleben, verrechnen, zerreißen, enttäuschen, bestellen*); **bei Nomen:** *Un-, Ur-, Miss-* (*Unruhe, Urwald, Missgeschick*); **bei Adjektiven:** *un-, ur-* (*ungeduldig, uralt*).
-- **Suffixe machen Nomen:** aus Nomen *-chen, -lein, -in, -ei, -schaft* (*Bildchen, Freundin, Gärtnerei, Landschaft*), aus Verben *-ung, -er* (*Rechnung, Maler*), aus Adjektiven *-heit, -keit, -e, -tum* (*Schönheit, Fröhlichkeit, Tiefe, Reichtum*).
-- **Suffixe machen Adjektive:** *-bar, -lich, -sam, -isch* aus Verben (*brauchbar, beweglich, sparsam*), *-lich, -isch, -ig, -los* aus Nomen (*freundlich, neidisch, lustig, zahnlos*).
-- **Vokalwechsel im Stamm:** *sprechen – der Spruch – die Sprache, fliegen – der Flug, der Traum – träumen*.
-- **Wortartwechsel** ohne Baustein: *rufen → der Ruf, welk → welken, der Test → testen, schreiben → das Schreiben*.
+### Ableitung
+Im Mittelpunkt steht der **Wortstamm**. **Präfixe** (vorangestellte Wortbausteine) und **Suffixe** (nachgestellte) können nicht allein stehen. [[gsg 78]]
+- **Präfixe bei Verben:** *er-, ver-, zer-, ent-, miss-, be-, ge-* (*erleben, verrechnen, zerreißen, enttäuschen, bestellen*); **bei Nomen:** *Un-, Ur-, Miss-* (*Unruhe, Urwald, Missgeschick*); **bei Adjektiven:** *un-, ur-* (*ungeduldig, uralt*). [[gsg 79]]
+- **Suffixe machen Nomen:** aus Nomen *-chen, -lein, -in, -ei, -schaft* (*Bildchen, Freundin, Gärtnerei, Landschaft*), aus Verben *-ung, -er* (*Rechnung, Maler*), aus Adjektiven *-heit, -keit, -e, -tum* (*Schönheit, Fröhlichkeit, Tiefe, Reichtum*). [[gsg 80]]
+- **Suffixe machen Adjektive:** *-bar, -lich, -sam, -isch* aus Verben (*brauchbar, beweglich, sparsam*), *-lich, -isch, -ig, -los* aus Nomen (*freundlich, neidisch, lustig, zahnlos*). [[gsg 81]]
+- **Vokalwechsel im Stamm:** *sprechen – der Spruch – die Sprache, fliegen – der Flug, der Traum – träumen*. [[gsg 82]]
+- **Wortartwechsel** ohne Baustein: *rufen → der Ruf, welk → welken, der Test → testen, schreiben → das Schreiben*. [[gsg 82]]
 
 ### Wortkürzung [[gsg 83]]
 Es bleiben einzelne Buchstaben (*ZDF, UFO*), Silben (*Kita, Kripo*) oder ein Wortteil (*Mathe, Limo*) stehen; auch Mischformen (*U-Bahn, O-Saft*).

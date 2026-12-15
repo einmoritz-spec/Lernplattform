@@ -9,16 +9,16 @@ buch: pkdsach 1–5 | pkdbearb 1–5 | pkdwerfassen 1 | pkdwloesen 1 | pkdkdssac
 schlagworte: Textaufgabe, Rechengeschichte, Modellieren, Frage, Rechnung, Antwort, Skizze, Lösungshilfen, Kapitänsaufgabe
 ---
 ## Sachinfo
-### Zeitgemäßes Sachrechnen [[pkdsach 1–2]]
-Die reale Umgebung, in der uns Probleme nicht isoliert und didaktisch aufbereitet begegnen, soll mit „mathematischen Augen“ betrachtet und Sachprobleme sollen mit mathematischen Mitteln gelöst werden. Der Fokus liegt auf dem „Sachrechnen als Beitrag zur Umwelterschließung“: „Die Schüler sollen befähigt werden, umweltliche Situationen durch mathematisches Modellieren klarer, bewusster und auch kritischer zu sehen.“ (Winter, 1992, S. 31). Die Auseinandersetzung mit authentischen Sachrechenanlässen fördert die Entwicklung inhalts- und prozessbezogener Kompetenzen aus den Bereichen „Modellieren“ und „Größen und Messen“.
+### Zeitgemäßes Sachrechnen
+Die reale Umgebung, in der uns Probleme nicht isoliert und didaktisch aufbereitet begegnen, soll mit „mathematischen Augen“ betrachtet und Sachprobleme sollen mit mathematischen Mitteln gelöst werden. Der Fokus liegt auf dem „Sachrechnen als Beitrag zur Umwelterschließung“: „Die Schüler sollen befähigt werden, umweltliche Situationen durch mathematisches Modellieren klarer, bewusster und auch kritischer zu sehen.“ (Winter, 1992, S. 31). Die Auseinandersetzung mit authentischen Sachrechenanlässen fördert die Entwicklung inhalts- und prozessbezogener Kompetenzen aus den Bereichen „Modellieren“ und „Größen und Messen“. [[pkdsach 1]]
 
-Heinrich Winter nennt Kriterien für **gute Sachaufgaben**, u. a.:
-- „Gute Sachaufgaben“ erwachsen aus einer Thematik, die Neugier und Interesse wecken kann, die Schülerinnen und Schülern etwas bedeutet.
-- „Gute Sachaufgaben“ animieren zum sachorientierten Handeln, insbesondere zum Experimentieren und Explorieren.
-- „Gute Sachaufgaben“ stimulieren Modellbildung, das Deuten und Verstehen von Sachsituationen im Lichte mathematischer Begriffe.
-- Von „guten Sachaufgaben“ gehen Anstöße zur Variation und Übertragung auf andere Sachsituationen aus.
+Heinrich Winter nennt Kriterien für **gute Sachaufgaben**, u. a.: [[pkdsach 1]]
+- „Gute Sachaufgaben“ erwachsen aus einer Thematik, die Neugier und Interesse wecken kann, die Schülerinnen und Schülern etwas bedeutet. [[pkdsach 1]]
+- „Gute Sachaufgaben“ animieren zum sachorientierten Handeln, insbesondere zum Experimentieren und Explorieren. [[pkdsach 1]]
+- „Gute Sachaufgaben“ stimulieren Modellbildung, das Deuten und Verstehen von Sachsituationen im Lichte mathematischer Begriffe. [[pkdsach 2]]
+- Von „guten Sachaufgaben“ gehen Anstöße zur Variation und Übertragung auf andere Sachsituationen aus. [[pkdsach 2]]
 
-Gute Sachaufgaben sollen unterbestimmt oder überbestimmt oder beides sein, damit die für die Mathematisierung relevanten Aufgaben selbstständig eingeholt bzw. herausgefiltert werden.
+Gute Sachaufgaben sollen unterbestimmt oder überbestimmt oder beides sein, damit die für die Mathematisierung relevanten Aufgaben selbstständig eingeholt bzw. herausgefiltert werden. [[pkdsach 2]]
 
 ### Modellieren: erfassen – lösen – validieren
 Bezogen auf die prozessbezogene Kompetenzerwartung „Modellieren“ lassen sich die Schwierigkeiten beim Lösen von Sachaufgaben in drei Bereiche unterteilen: [[pkdbearb 1]]
@@ -28,13 +28,13 @@ Bezogen auf die prozessbezogene Kompetenzerwartung „Modellieren“ lassen sich
 
 Den Kindern sollen eigene Zugänge und Lösungsansätze ermöglicht werden, sie sollten diese in der Kommunikation mit anderen Kindern vergleichen und überprüfen und somit das Vertrauen in ihre sachrechnerischen Kompetenzen stärken können. [[pkdbearb 2]]
 
-### Texterschließung [[pkdbearb 2–4]] [[pkdwerfassen 1]]
-Lesestrategien sollen dem Leser helfen, sich Inhalte aus Texten zu erschließen und Informationen aus Texten zu entnehmen. Dabei kann eine Abfolge von Teilschritten hilfreich sein, bei der die Lesestrategien in drei Abschnitte kategorisiert sind: vor dem Lesen – während des Lesens – nach dem Lesen.
-- **Vor dem Lesen:** Vorwissen in Bezug auf die Sache klären, Interesse wecken, aktuelle, kind- und altersgemäße Themen auswählen.
-- **Während des Lesens:** Text mit eigenen Worten wiedergeben, Unverstandenes erkennen und erklären, Textstellen markieren, Aussagen zum Text mit Textstellen belegen, Fragen zum Text beantworten und/oder selbst entwickeln, Text umstrukturieren oder vereinfachen, Text zusammenfassen mithilfe von Stichwörtern, Angaben, die zum Rechnen benötigt werden, herausschreiben.
-- **Nach dem Lesen:** Visuelle Darstellungen anfertigen (→ grafische Bearbeitungshilfen).
+### Texterschließung
+Lesestrategien sollen dem Leser helfen, sich Inhalte aus Texten zu erschließen und Informationen aus Texten zu entnehmen. Dabei kann eine Abfolge von Teilschritten hilfreich sein, bei der die Lesestrategien in drei Abschnitte kategorisiert sind: vor dem Lesen – während des Lesens – nach dem Lesen. [[pkdbearb 2]]
+- **Vor dem Lesen:** Vorwissen in Bezug auf die Sache klären, Interesse wecken, aktuelle, kind- und altersgemäße Themen auswählen. [[pkdbearb 3]]
+- **Während des Lesens:** Text mit eigenen Worten wiedergeben, Unverstandenes erkennen und erklären, Textstellen markieren, Aussagen zum Text mit Textstellen belegen, Fragen zum Text beantworten und/oder selbst entwickeln, Text umstrukturieren oder vereinfachen, Text zusammenfassen mithilfe von Stichwörtern, Angaben, die zum Rechnen benötigt werden, herausschreiben. [[pkdbearb 3]]
+- **Nach dem Lesen:** Visuelle Darstellungen anfertigen (→ grafische Bearbeitungshilfen). [[pkdbearb 4]]
 
-Mithilfe des Markierens soll Wichtiges von Unwichtigem unterschieden werden. Bei längeren Texten besteht die Gefahr, dass zu viel markiert wird. Ein gezielter Einsatz von sogenannten **„Kapitänsaufgaben“** (Aufgaben, die aufgrund fehlender Informationen unlösbar sind) dient zur Vermeidung einer reinen Fixierung auf die Zahlen innerhalb einer Aufgabe.
+Mithilfe des Markierens soll Wichtiges von Unwichtigem unterschieden werden. Bei längeren Texten besteht die Gefahr, dass zu viel markiert wird. Ein gezielter Einsatz von sogenannten **„Kapitänsaufgaben“** (Aufgaben, die aufgrund fehlender Informationen unlösbar sind) dient zur Vermeidung einer reinen Fixierung auf die Zahlen innerhalb einer Aufgabe. [[pkdwerfassen 1]] [[pkdbearb 3]]
 
 ### Grafische Bearbeitungshilfen [[pkdbearb 4–5]] [[pkdwloesen 1]]
 „Für viele Kinder (...) sind die grafischen Bearbeitungshilfen eine echte Unterstützung.“ (Marianne Franke) Allerdings müssen die Kinder an den Umgang mit grafischen Bearbeitungshilfen herangeführt werden, um sie als wirkliche Hilfe zu erfahren. „Zur gezielten Lösung können begonnene Skizzen vorgegeben werden, die vervollständigt werden müssen.“ (Bongartz/Verboom)
@@ -47,19 +47,19 @@ Mithilfe des Markierens soll Wichtiges von Unwichtigem unterschieden werden. Bei
 | Diagramme / Strichlisten | Aufgaben zu Datenerhebungen / Häufigkeiten: Unsere Schule in Zahlen |
 | Tabellen | Preisangebote „Beim Friseur“: Preislisten, Preisangebote |
 
-### Aufgabentypen [[pkdsach 2–5]]
-Geeignet sind Aufgabentypen, die über die traditionellen Textaufgaben hinausgehen:
-- **Reale Sachsituationen / projektorientierte Vorhaben:** So kann eine Klassenfahrt, ein Klassenfest, ein gemeinsames Frühstück etc. geplant und realisiert werden.
-- **Mathematisierungen in der Alltagswelt:** Fahrpläne, Preislisten, Tabellen etc. sind gebräuchliche Darstellungen, in denen Daten übersichtlich festgehalten werden.
-- **Sachtexte:** Sachtexte beschreiben einen Ausschnitt aus der Realität und sind ein Teil der verschrifteten Umwelt.
-- **Rechengeschichten:** Rechengeschichten verbinden Aspekte der beiden Fächer Mathematik und Deutsch. In kindgerechter Sprache erzählen sie Ereignisse mit mathematischem Gehalt, die aus der Lebenswelt der Kinder stammen und für Kinder von Bedeutung sind.
-- **Authentische Schnappschüsse:** Kinder sollen darauf aufmerksam gemacht werden, dass wir in unserem Alltag in kurzen Zeitungsnotizen, Werbeanzeigen, Witzen und Cartoons u. v. m. von Mathematik umgeben sind.
-- **Offene Aufgabenstellungen:** Sie erlauben unterschiedliche Vorgehensweisen und Lösungswege.
-- **Fermi-Aufgaben:** Die sog. „Fermi-Aufgaben“ enthalten keine oder für die rechnerische Lösung der Aufgaben nur unzureichende numerische Informationen. Benötigte Daten müssen demzufolge selbst erfragt, erhoben oder geschätzt werden.
-- **Sachrechenprobleme:** Aufgabenstellungen innerhalb einer Sachsituation oder sinnstiftenden Kontextes, bei denen nicht alle Daten vollständig angegeben werden. Es muss gewährleistet sein, dass das Problem mithilfe der angegebenen Daten oder Zahlen zu lösen ist.
-- **Denksportaufgaben:** problemhaltige Denk- und Sachaufgaben mit anspruchsvollen mathematischen Strukturen.
+### Aufgabentypen
+Geeignet sind Aufgabentypen, die über die traditionellen Textaufgaben hinausgehen: [[pkdsach 2]]
+- **Reale Sachsituationen / projektorientierte Vorhaben:** So kann eine Klassenfahrt, ein Klassenfest, ein gemeinsames Frühstück etc. geplant und realisiert werden. [[pkdsach 2]]
+- **Mathematisierungen in der Alltagswelt:** Fahrpläne, Preislisten, Tabellen etc. sind gebräuchliche Darstellungen, in denen Daten übersichtlich festgehalten werden. [[pkdsach 3]]
+- **Sachtexte:** Sachtexte beschreiben einen Ausschnitt aus der Realität und sind ein Teil der verschrifteten Umwelt. [[pkdsach 3]]
+- **Rechengeschichten:** Rechengeschichten verbinden Aspekte der beiden Fächer Mathematik und Deutsch. In kindgerechter Sprache erzählen sie Ereignisse mit mathematischem Gehalt, die aus der Lebenswelt der Kinder stammen und für Kinder von Bedeutung sind. [[pkdsach 3]]
+- **Authentische Schnappschüsse:** Kinder sollen darauf aufmerksam gemacht werden, dass wir in unserem Alltag in kurzen Zeitungsnotizen, Werbeanzeigen, Witzen und Cartoons u. v. m. von Mathematik umgeben sind. [[pkdsach 3]]
+- **Offene Aufgabenstellungen:** Sie erlauben unterschiedliche Vorgehensweisen und Lösungswege. [[pkdsach 4]]
+- **Fermi-Aufgaben:** Die sog. „Fermi-Aufgaben“ enthalten keine oder für die rechnerische Lösung der Aufgaben nur unzureichende numerische Informationen. Benötigte Daten müssen demzufolge selbst erfragt, erhoben oder geschätzt werden. [[pkdsach 4]]
+- **Sachrechenprobleme:** Aufgabenstellungen innerhalb einer Sachsituation oder sinnstiftenden Kontextes, bei denen nicht alle Daten vollständig angegeben werden. Es muss gewährleistet sein, dass das Problem mithilfe der angegebenen Daten oder Zahlen zu lösen ist. [[pkdsach 4]]
+- **Denksportaufgaben:** problemhaltige Denk- und Sachaufgaben mit anspruchsvollen mathematischen Strukturen. [[pkdsach 4]]
 
-Es ist auffallend, dass in den meisten Schulbüchern klassische Textaufgaben kaum noch zu finden sind. Wenn es um die Sicherung des Operationsverständnisses (vorwiegend im 1. und 2. Schuljahr) geht, haben sie jedoch durchaus ihre Berechtigung.
+Es ist auffallend, dass in den meisten Schulbüchern klassische Textaufgaben kaum noch zu finden sind. Wenn es um die Sicherung des Operationsverständnisses (vorwiegend im 1. und 2. Schuljahr) geht, haben sie jedoch durchaus ihre Berechtigung. [[pkdsach 5]]
 
 ### Aufgabenvariation [[pkdsach 5]]
 Durch eine Veränderung der Zahlen und Maßzahlen kann die Aufgabenstruktur intensiver durchdrungen werden. Die Veränderung von Bedingungen (Was wäre, wenn …) und Kontexten (Aktualisierung, Standortbezug) kann den Modellierungsprozess vertiefen. Die Konstruktion von Rechenproblemen und Rätseln innerhalb eines Kontextes sowie die Umwandlung von geschlossenen in offene Aufgaben fördern die Problemlösefähigkeit.

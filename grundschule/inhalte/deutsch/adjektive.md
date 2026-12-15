@@ -18,13 +18,13 @@ schlagworte: Adjektiv, Wiewort, Eigenschaftswort, steigern, Grundstufe, Vergleic
 - **Nach dem Nomen** steht es meist mit *sein, werden* oder *bleiben* und **verändert seine Form nicht**: *Die Suppe ist salzig. Die Gäste werden wütend. Der Koch bleibt ruhig.* [[gsg 29]]
 - Bezieht es sich auf ein **Verb**, beschreibt es dieses näher und bleibt ebenfalls unverändert: *Felix singt falsch.* [[gsg 29]]
 
-### Steigerung [[gsg 30–33]]
-Mit der Steigerung drückt man Unterschiede aus und vergleicht. Es gibt drei Stufen: **Grundstufe** (Positiv) *schnell*, **1. Vergleichsstufe** (Komparativ) *schneller*, **2. Vergleichsstufe** (Superlativ) *am schnellsten* bzw. *die schnellste Strecke*. In vielen Lehrwerken heißen sie auch Höher- und Höchststufe.
-- Die 1. Vergleichsstufe wird mit **-er**, die 2. mit **-st** gebildet; manchmal wird ein **-e-** eingeschoben, damit man das Wort besser sprechen kann (*bunt – bunter – am buntesten*).
-- Bei manchen wechseln die Vokale **a, o, u zu ä, ö, ü** (*stark – stärker, grob – gröber, kurz – kürzer*).
-- Einige haben **ganz besondere Formen**: *hoch – höher – am höchsten, gut – besser – am besten, viel – mehr – am meisten*.
-- Beim Vergleichen helfen **so … wie, genauso … wie** (Grundstufe), **als** (1. Vergleichsstufe) und **am** (2. Vergleichsstufe): *Mama rennt so schnell wie ich. Opa rennt schneller als Mama.*
-- **Nicht steigern** lassen sich Adjektive, bei denen man sich kein Mehr oder Weniger vorstellen kann (*blind, tot, stumm, rund, quadratisch, dreieckig, total, super, steinreich, eiskalt*); auch **Farbadjektive** werden meist nicht gesteigert.
+### Steigerung [[gsg 31]]
+Mit der Steigerung drückt man Unterschiede aus und vergleicht. Es gibt drei Stufen: **Grundstufe** (Positiv) *schnell*, **1. Vergleichsstufe** (Komparativ) *schneller*, **2. Vergleichsstufe** (Superlativ) *am schnellsten* bzw. *die schnellste Strecke*. In vielen Lehrwerken heißen sie auch Höher- und Höchststufe. [[gsg 30]]
+- Die 1. Vergleichsstufe wird mit **-er**, die 2. mit **-st** gebildet; manchmal wird ein **-e-** eingeschoben, damit man das Wort besser sprechen kann (*bunt – bunter – am buntesten*). [[gsg 32]]
+- Bei manchen wechseln die Vokale **a, o, u zu ä, ö, ü** (*stark – stärker, grob – gröber, kurz – kürzer*). [[gsg 32]]
+- Einige haben **ganz besondere Formen**: *hoch – höher – am höchsten, gut – besser – am besten, viel – mehr – am meisten*. [[gsg 33]]
+- Beim Vergleichen helfen **so … wie, genauso … wie** (Grundstufe), **als** (1. Vergleichsstufe) und **am** (2. Vergleichsstufe): *Mama rennt so schnell wie ich. Opa rennt schneller als Mama.* [[gsg 32]]
+- **Nicht steigern** lassen sich Adjektive, bei denen man sich kein Mehr oder Weniger vorstellen kann (*blind, tot, stumm, rund, quadratisch, dreieckig, total, super, steinreich, eiskalt*); auch **Farbadjektive** werden meist nicht gesteigert. [[gsg 33]]
 
 *gern – lieber – am liebsten* sieht aus wie eine Steigerung, *gern* ist aber ein **Adverb** (Umstandswort). [[gsg 125]]
 

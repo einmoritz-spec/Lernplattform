@@ -93,13 +93,13 @@ Wiederholt sich etwas, kannst du sagen: **„4-mal: vor, rechts drehen.“** Das
 - **Würfelgebäude programmieren** mit der Klötzchen-App und den Code mit Schleifen verkürzen.
 - **Diagramme digital erstellen**, dabei Lernhürden ermitteln und diskutieren. Siehe [Daten und Diagramme](#/thema/mathe/daten-diagramme).
 
-### Aus PIKAS digi: Formenmuster [[pkedform 4–8]]
-- **Einheit 1 – Erfahrungen mit Mustern:** Sequenzen in einer Reihe von geometrischen Formen erkennen, markieren und fortsetzen; die Sequenz einzeln herausarbeiten und aufzeichnen; eigene fortsetzbare Muster entwickeln. Leitfrage: Inwieweit hat das Kind erfasst, dass Muster nicht beliebige Anordnungen von Farben und Formen sind, sondern dass in Mustern wiederholte Strukturen enthalten sind?
+### Aus PIKAS digi: Formenmuster [[pkedform 6]]
+- **Einheit 1 – Erfahrungen mit Mustern:** Sequenzen in einer Reihe von geometrischen Formen erkennen, markieren und fortsetzen; die Sequenz einzeln herausarbeiten und aufzeichnen; eigene fortsetzbare Muster entwickeln. Leitfrage: Inwieweit hat das Kind erfasst, dass Muster nicht beliebige Anordnungen von Farben und Formen sind, sondern dass in Mustern wiederholte Strukturen enthalten sind? [[pkedform 4–5]]
 - **Einheit 2 – Erster Einsatz von „Programmiersprache“:** ein Muster Anweisung für Anweisung beschreiben; mit der Kopiervorlage KV01 eine blockbasierte „Programmierumgebung“ ausschneiden und Codeblöcke enaktiv schieben. Partnerarbeit: Ein Kind legt oder zeichnet ein Formenmuster, das andere Kind erstellt den Code und umgekehrt. [[mat pkedformkv:1]]
-- **Schleifen einführen:** „Mache ___ mal { … }“ – alle Anweisungen innerhalb der Schleife werden so oft ausgeführt, wie dies vorgesehen ist.
-- **Einheit 3 – Abstrahieren:** Stützstrukturen der Blockprogrammierung reduzieren; Codes durch Schleifen vereinfachen oder Schleifen verschachteln (natürliche Differenzierung).
-- **Algorithmen im Schulalltag:** Viele tägliche Rituale lassen sich in Form von Anweisungen, Anweisungsblöcken und Schleifen darstellen – Programmcodes zu Situationen im Schulalltag erstellen lassen.
-- **Wortspeicher** mit geometrischen Begriffen und Begriffen wie Sequenz, Anweisung, Block, Schleife.
+- **Schleifen einführen:** „Mache ___ mal { … }“ – alle Anweisungen innerhalb der Schleife werden so oft ausgeführt, wie dies vorgesehen ist. [[pkedform 7]]
+- **Einheit 3 – Abstrahieren:** Stützstrukturen der Blockprogrammierung reduzieren; Codes durch Schleifen vereinfachen oder Schleifen verschachteln (natürliche Differenzierung). [[pkedform 7]]
+- **Algorithmen im Schulalltag:** Viele tägliche Rituale lassen sich in Form von Anweisungen, Anweisungsblöcken und Schleifen darstellen – Programmcodes zu Situationen im Schulalltag erstellen lassen. [[pkedform 7]]
+- **Wortspeicher** mit geometrischen Begriffen und Begriffen wie Sequenz, Anweisung, Block, Schleife. [[pkedform 8]]
 
 ### Weitere Ideen
 - **Roboter-Spiel auf dem Schulhof:** Ein Kind ist Roboter, das andere programmiert. [[ohne Beleg]]

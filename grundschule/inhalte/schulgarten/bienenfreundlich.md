@@ -27,11 +27,11 @@ Bienen ernähren sich nur von Pollen und Nektar, Wespen jagen auch Insekten. [[b
 ### Warum Bienen schützen? [[bfp 10–11]]
 Rund 80 Prozent der Pflanzenarten, die uns Nahrung liefern, brauchen die Bestäubung durch Insekten. Etwa die Hälfte der heimischen Wildbienenarten ist bedroht, einige sind ausgestorben: Es fehlen blühende Flächen, und Pflanzenschutzmittel schaden ihnen. In Deutschland gibt es etwa eine Million Honigbienenvölker. Landwirtschaft hilft mit Blühstreifen, Hecken und Steinhaufen, Städte mit bepflanzten Balkonen, Höfen und Parks.
 
-### Balkon, Kräuter, Garten [[bfp 12–15]]
-- **Balkon:** früh- und spätblühende Pflanzen mischen. Sonne: Rosmarin, Lavendel, Sonnenhut; Halbschatten: Walderdbeere, Kapuzinerkresse, Besenheide; Schatten: Taubnessel, Minze.
-- **Kräuter:** blühen lassen! Salbei, Oregano, Rosmarin, Koriander, Thymian und Kapuzinerkresse bieten Nahrung bis in den Oktober.
-- **Garten:** Obstbäume, Beerensträucher, blühendes Gemüse (Kürbis, Gurke, Feuerbohne), Staudenbeete mit Astern und Wildem Majoran; ein Rasen mit Krokussen, Gänseblümchen und Klee, besser noch eine selten gemähte Wiese.
-- **Schulgarten und Innenhof:** auch kleine städtische Flächen lassen sich bepflanzen – vorher mit Eigentümern und Gemeinde sprechen.
+### Balkon, Kräuter, Garten [[bfp 14]]
+- **Balkon:** früh- und spätblühende Pflanzen mischen. Sonne: Rosmarin, Lavendel, Sonnenhut; Halbschatten: Walderdbeere, Kapuzinerkresse, Besenheide; Schatten: Taubnessel, Minze. [[bfp 12]]
+- **Kräuter:** blühen lassen! Salbei, Oregano, Rosmarin, Koriander, Thymian und Kapuzinerkresse bieten Nahrung bis in den Oktober. [[bfp 13]]
+- **Garten:** Obstbäume, Beerensträucher, blühendes Gemüse (Kürbis, Gurke, Feuerbohne), Staudenbeete mit Astern und Wildem Majoran; ein Rasen mit Krokussen, Gänseblümchen und Klee, besser noch eine selten gemähte Wiese. [[bfp 15]]
+- **Schulgarten und Innenhof:** auch kleine städtische Flächen lassen sich bepflanzen – vorher mit Eigentümern und Gemeinde sprechen. [[bfp 15]]
 
 ### Nachhaltig pflegen [[bfp 16]]
 Auf künstlichen Dünger und chemische Pflanzenschutzmittel verzichten, torffreie Erde und Kompost nutzen, jäten statt spritzen, mulchen – aber offene Bodenstellen für Wildbienen frei lassen. Marienkäfer und Florfliegen fressen Blattläuse.

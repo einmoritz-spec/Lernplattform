@@ -99,10 +99,10 @@ Beim **Runden** schaust du auf die Ziffer **rechts** neben der Stelle: Bei 0, 1,
 - **Zahl unter der Lupe bis 1 000 000:** Einstieg mit der Zahl 105 250 – Zahlwort, Stellenwerttafel, Rechenstrich, Nachbarzahlen, bis 1 000 000 ergänzen, Aufgaben. [[mat pkbzlmioab:1]]
 - **Standortbestimmung:** Orientierung im Zahlraum bis 1 000 000. [[mat pkbsobormio:1]]
 
-### Aus Mahiko und primakom [[pkemhue1 1–3]] [[pkemhue3 1–2]] [[pkepkueu 1]]
+### Aus Mahiko und primakom [[pkemhue1 1–3]] [[pkemhue3 1–2]]
 - **Vorgehensweisen kennenlernen:** Je zwei Rechenwege zu einer Aufgabe beschreiben, erklären und vergleichen (436 – 99: Gülcan 440 – 100 = 340 „Ich runde auf den nächsten Zehner“, Aileen 430 – 90 = 340 „Ich breche die Einer ab“) und Sprechtexte zuordnen. Der Rückgriff auf die Rundungsregeln sollte nicht unbedingt im Zentrum stehen, sondern vielmehr die Überlegung: „Welche vereinfachte Aufgabe ist nah an der Ursprungsaufgabe?“ [[mat pkemhue1:1]]
 - **Verschiedene Überschlagsfragen:** Sachaufgaben mit indirekten („Reicht ihr Geld?“, „Kann das stimmen?“) und direkten Überschlagsfragen („Wie viel musst du ungefähr bezahlen?“). Impuls: „Ist das Ergebnis der Überschlagsrechnung größer oder kleiner als das genaue Ergebnis? Woran siehst du das?“ [[mat pkemhue3:1]]
-- **Genau oder ungefähr?** Sachsituationen begründet auf zwei Stapel sortieren: Reicht ein Überschlag, oder ist eine genaue Rechnung notwendig?
+- **Genau oder ungefähr?** Sachsituationen begründet auf zwei Stapel sortieren: Reicht ein Überschlag, oder ist eine genaue Rechnung notwendig? [[pkepkueu 1]]
 
 ### Weitere Ideen
 - **Große Zahlen in der Zeitung:** Artikel nach großen Zahlen durchsuchen; sind sie gerundet? [[ohne Beleg]]

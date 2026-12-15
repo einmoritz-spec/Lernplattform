@@ -20,15 +20,15 @@ Raumvorstellung als räumliches Vorstellungsvermögen umfasst **Raumwahrnehmung 
 
 „Anschaulich kann Raumvorstellung umschrieben werden als die Fähigkeit, in der Vorstellung räumlich zu sehen und räumlich zu denken. Sie geht über die sinnliche Wahrnehmung hinaus, indem die Sinneseindrücke nicht nur registriert, sondern auch gedanklich verarbeitet werden. So entstehen Vorstellungsbilder, die auch ohne das Vorhandensein der realen Objekte verfügbar sind.“ (Maier 1999, S. 14, zitiert nach PIKAS) [[pkcgag 16]]
 
-### Fünf Teilaspekte der Raumvorstellung [[pkcsom 1–2]]
-Nach Grassmann u. a. lassen sich fünf Teilaspekte unterscheiden:
-1. Die **„räumliche Wahrnehmung“** betrifft alle Fähigkeiten, „Objekte, Lagebeziehungen zwischen Objekten und […] Lagebeziehungen von Objekten bezüglich des eigenen Körpers wahrzunehmen“.
-2. Die Teilfähigkeit **„räumliche Beziehungen“** umfasst das Vorstellen und Beschreiben von räumlichen Lagebeziehungen unbewegter Objekte, wie z. B. darüber – darunter, dahinter – davor. Der Standort der Betrachterin bzw. des Betrachters befindet sich bei dieser Teilkomponente außerhalb der räumlichen Situation.
-3. Die **„räumliche Orientierung“** beinhaltet die „Fähigkeit, die eigene Person gedanklich richtig in eine räumliche Situation einzuordnen, sich real und mental im Raum zurechtzufinden.“
-4. Fähigkeiten wie das gedankliche Falten oder Zerschneiden von Objekten, also das mentale Operieren mit Teilen eines Objektes, werden dem Bereich der **„räumlichen Visualisierung“** oder auch „Veranschaulichung“ zugeordnet.
-5. Die Teilkomponente **„mentale Rotation“** umfasst die Fähigkeit, sich Rotationen eines Objektes als Ganzes „schnell und präzise“ vorstellen zu können.
+### Fünf Teilaspekte der Raumvorstellung
+Nach Grassmann u. a. lassen sich fünf Teilaspekte unterscheiden: [[pkcsom 2]]
+1. Die **„räumliche Wahrnehmung“** betrifft alle Fähigkeiten, „Objekte, Lagebeziehungen zwischen Objekten und […] Lagebeziehungen von Objekten bezüglich des eigenen Körpers wahrzunehmen“. [[pkcsom 1–2]]
+2. Die Teilfähigkeit **„räumliche Beziehungen“** umfasst das Vorstellen und Beschreiben von räumlichen Lagebeziehungen unbewegter Objekte, wie z. B. darüber – darunter, dahinter – davor. Der Standort der Betrachterin bzw. des Betrachters befindet sich bei dieser Teilkomponente außerhalb der räumlichen Situation. [[pkcsom 2]]
+3. Die **„räumliche Orientierung“** beinhaltet die „Fähigkeit, die eigene Person gedanklich richtig in eine räumliche Situation einzuordnen, sich real und mental im Raum zurechtzufinden.“ [[pkcsom 2]]
+4. Fähigkeiten wie das gedankliche Falten oder Zerschneiden von Objekten, also das mentale Operieren mit Teilen eines Objektes, werden dem Bereich der **„räumlichen Visualisierung“** oder auch „Veranschaulichung“ zugeordnet. [[pkcsom 2]]
+5. Die Teilkomponente **„mentale Rotation“** umfasst die Fähigkeit, sich Rotationen eines Objektes als Ganzes „schnell und präzise“ vorstellen zu können. [[pkcsom 2]]
 
-Raumvorstellung ist im Alltag von zentraler Bedeutung – etwa „wenn man gedanklich vorwegnimmt, wie Objekte eingepackt, eingeräumt oder transportiert werden“ oder wenn ein zugeworfener Ball gefangen werden soll.
+Raumvorstellung ist im Alltag von zentraler Bedeutung – etwa „wenn man gedanklich vorwegnimmt, wie Objekte eingepackt, eingeräumt oder transportiert werden“ oder wenn ein zugeworfener Ball gefangen werden soll. [[pkcsom 1]]
 
 ### Ziele im Unterricht
 Das Kind ist in der Lage, ...
@@ -41,8 +41,8 @@ Das Kind ist in der Lage, ...
 - Figuren in verschiedenen Größen, Anordnungen, räumlichen Lagen oder Färbungen wiederzuerkennen und von anderen Figuren zu unterscheiden. [[pkcwvw 1]]
 - Beziehungen zwischen räumlichen Objekten zu erkennen und in Relation zum (eigenen / fremden) Standort beschreiben zu können. [[pkcwvw 1]]
 
-### Lagebeziehungen genau beschreiben [[pkckbes 4–7]]
-Lagebeziehungen müssen nicht nur verstanden, sondern auch **sprachlich ausgedrückt** werden: auf, unter, links neben, rechts neben, vor, hinter, zwischen. „Daneben“ allein reicht oft nicht – „Das muss man genau erklären, z. B. links neben den zweiten Würfel.“ Lokale Präpositionen werden mit konkreten Handlungen verknüpft („Stelle den zweiten Würfel rechts neben den ersten Würfel.“) und durch Bilder und farbige Würfel verdeutlicht („Der rote Würfel liegt rechts neben dem lila Würfel.“).
+### Lagebeziehungen genau beschreiben [[pkckbes 4–5, 7]]
+Lagebeziehungen müssen nicht nur verstanden, sondern auch **sprachlich ausgedrückt** werden: auf, unter, links neben, rechts neben, vor, hinter, zwischen. „Daneben“ allein reicht oft nicht – „Das muss man genau erklären, z. B. links neben den zweiten Würfel.“ Lokale Präpositionen werden mit konkreten Handlungen verknüpft („Stelle den zweiten Würfel rechts neben den ersten Würfel.“) und durch Bilder und farbige Würfel verdeutlicht („Der rote Würfel liegt rechts neben dem lila Würfel.“). [[pkckbes 6]]
 
 ### Links und rechts, Pläne und Wege
 Links und rechts sind für viele Kinder lange schwierig. Hilfen: Körperbezug (linke Hand), ein Armband an einem Handgelenk, Spiele mit Bewegung. Verwechslungen kommen auch dann vor, wenn das Gegenüber eine andere Sicht hat (rechts von mir ist links von dir). Der Weg führt von der Handlung (Weg gehen) über das Modell (Wege mit Spielfiguren) und das Bild (Skizze) zum Plan (Draufsicht, Symbole, Legende). Wegbeschreibungen sind zugleich Befehlsfolgen – das verbindet Raumorientierung mit informatischem Denken. [[ohne Beleg]]
