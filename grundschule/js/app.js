@@ -831,7 +831,7 @@ function literaturHtml() {
     ? `<div class="lit"><div><b>${esc(b.titel)}</b><small>${b.autoren ? esc(b.autoren) + " · " : ""}${esc(b.verlag)}${b.jahr ? " " + esc(b.jahr) : ""}</small>${b.lizenz ? `<small class="lit-lizenz">${esc(b.lizenz)}</small>` : ""}</div><a class="knopf" href="${esc(b.pdf)}" target="_blank" rel="noopener">Öffnen</a></div>`
     : `<div class="lit"><div><b>${esc(b.titel)}</b><small>${b.autoren ? esc(b.autoren) + " · " : ""}${esc(b.verlag)} ${esc(b.jahr)}${b.isbn ? " · ISBN " + esc(b.isbn) : ""}</small></div>
     <button class="knopf" data-litpdf="${b.id}">Buch hinterlegen</button></div>`;
-  const REIHEN_LIT = { bmleh: "Broschüren des Bundeslandwirtschaftsministeriums", bzfe: "Bundeszentrum für Ernährung (BZfE)" };
+  const REIHEN_LIT = { bmleh: "Broschüren des Bundeslandwirtschaftsministeriums", bzfe: "Bundeszentrum für Ernährung (BZfE)", pikas: "PIKAS (DZLM) – Handreichungen, Sachinfos und Unterrichtsseiten" };
   return `<h3 id="literatur">Literatur</h3>` + l.filter(b => !REIHEN_LIT[b.reihe]).map(zeile).join("")
     + Object.entries(REIHEN_LIT).map(([r, n]) => { const g = l.filter(b => b.reihe === r); return g.length ? `<h4 class="lit-reihe">${n}</h4>` + g.map(zeile).join("") : ""; }).join("");
 }
