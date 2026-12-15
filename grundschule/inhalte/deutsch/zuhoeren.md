@@ -5,27 +5,74 @@ klassen: 1, 2, 3, 4
 kurz: Aufmerksam zuhören, Gehörtes wiedergeben, Hörtexte und Hörspiele verstehen.
 lehrplan: lsa-d12-zuhoeren, lsa-d34-zuhoeren, he-d-zuhoeren, th26-d-6, th10-d-2, kmk-d-sz2, kmk-d-sz3
 bild: deutsch/ohr.svg
-schlagworte: zuhören, Hörverstehen, Hörspiel, Hörstrategien, Hörauftrag, Geräusche, Hörbuch, Podcast
+buch: sks 9, 14, 38, 42, 50, 54, 57–58, 65, 69, 76–77, 79, 83–84
+schlagworte: zuhören, Hörverstehen, Hörspiel, Hörstrategien, Hörauftrag, Geräusche, Hörbuch, Podcast, auditive Wahrnehmung, Hörumgebung, AVWS, Zuhörverhalten
 ---
 ## Sachinfo
-Zuhören ist mehr als Hören – es ist eine **aktive** Tätigkeit: aufmerksam sein, Gehörtes aufnehmen, ordnen, Wichtiges merken, Verständnisfragen stellen, Gehörtes wiedergeben. Viele Kinder haben wenig Übung im konzentrierten Zuhören, gleichzeitig ist Unterricht stark auf Hören angewiesen. Zuhören lässt sich **systematisch üben** und ist Voraussetzung für Lesen, Schreiben und soziales Lernen.
+Zuhören ist mehr als Hören – es ist eine **aktive** Tätigkeit: aufmerksam sein, Gehörtes aufnehmen, ordnen, Wichtiges merken, Verständnisfragen stellen, Gehörtes wiedergeben. Viele Kinder haben wenig Übung im konzentrierten Zuhören, gleichzeitig ist Unterricht stark auf Hören angewiesen. Zuhören lässt sich **systematisch üben** und ist Voraussetzung für Lesen, Schreiben und soziales Lernen. [[ohne Beleg]]
+
+### Zuhören im Lehrplan [[sks 9, 14, 38]]
+Die Kompetenzbereiche des Faches Deutsch bilden die sprachlichen Herausforderungen, die an Schulanfängerinnen und Schulanfänger gestellt werden, entsprechend ab: Sie sollen ihre Fähigkeiten im **Sprechen und Zuhören** verfeinern, Lesen und Schreiben lernen und Sprache sowie deren Gebrauch analysieren und reflektieren lernen.
+
+Als Kompetenz für Klasse 1/2 nennt die Handreichung (am sächsischen Lehrplan) **verstehend zuhören – z. B. gezielt nachfragen**. Zum Lehrplaninhalt **Aspekte aktiven Zuhörens** gehören als Anknüpfungspunkte zur Förderung:
+- Einhalten von Blickkontakt
+- Einhalten des Sprecherwechsels
+- Ertragen und berücksichtigen von Pausen
+- Anwenden von Repair-Strategien, wenn Passagen nicht verstanden wurden
+- Adäquates Einsetzen von nonverbalen Kommunikationsmitteln: Mimik und Gestik richtig deuten
+
+Mögliche Unterstützungsbedarfe im Bereich Kommunikation-Pragmatik werden auf ganz unterschiedliche Weise sichtbar. So kann einerseits die **Rolle als Zuhörer** nicht angemessen ausgeübt werden, andererseits kann die adäquate Verwendung von Sprache in Gesprächen und Geschichten betroffen sein.
+
+### Auditive Wahrnehmung [[sks 57–58]]
+Besonders relevant für die sprachliche Entwicklung von Kindern ist der Teilbereich der auditiven Wahrnehmung. Fortlaufend müssen Informationen wie Geräusche oder Sprache aus der Umgebung aufgenommen, in wichtige und unwichtige Reize unterschieden und verarbeitet werden. Die auditive Wahrnehmung betrifft also nicht das Hören an sich, sondern beschreibt die Leistung, **Gehörtes zu erfassen, zu ordnen und zu interpretieren, zu verarbeiten und im Anschluss wiederzugeben**.
+
+Für Übungen der auditiven Wahrnehmung wird Schülerinnen und Schülern ein hohes Maß an Aufmerksamkeit und Konzentration abverlangt. Eine Überforderung durch zu lange Einheiten sollte hierbei vermieden werden. Es ist besser **weniger, dafür häufig wiederkehrende Übungen** anzubieten und auf einen angemessenen Wechsel zwischen Reizangebot und Ruhezeiten zu achten.
+
+### Eine sprachförderliche Hörumgebung [[sks 42, 84]]
+Von einer sprachförderlichen Hörumgebung profitieren alle, sowohl die Schülerinnen und Schüler als auch die Lehrkraft. Eine schlechte Hörumgebung dagegen ist für die Schülerinnen und Schüler eine Barriere für das Sprachverständnis, steht individuellen sprachlichen Fortschritten im Weg und kann das schulische Lernen erheblich beeinträchtigen. Das liegt daran, dass das Hören in einer schlechten Hörumgebung sehr viel Konzentration erfordert, um Störgeräusche auszublenden sowie Hör- und Verständnislücken zu kompensieren. Dadurch werden die Schülerinnen und Schüler schneller müde und haben Schwierigkeiten, sich auf die Unterrichtsinhalte zu fokussieren.
+
+Allgemeine Hinweise zur Hörumgebung:
+- eine akustisch ruhige Arbeitsatmosphäre herstellen (z. B. Signale etablieren, um Phasen zu markieren, wo Ruhe besonders wichtig ist)
+- Instruktionen und Informationen erst dann geben, wenn es akustisch ruhig ist und Aufmerksamkeit herrscht
+- auf gute Ausleuchtung der visuellen Unterstützung (Mundbild, Tafelbild) achten
+
+Mit der richtigen Raumausstattung kann die Nachhallzeit verkürzt und Störschall reduziert werden: Der Boden im Klassenzimmer sollte zumindest in Teilen mit Teppich belegt sein. Offene Regale, Poster, Bilder, Zeichnungen, Collagen etc. verbessern ebenfalls die Raumakustik. Vorhänge oder Gardinen sorgen für eine bessere Raumakustik und verbessern die Lichtverhältnisse bei starker Sonneneinstrahlung.
+
+### Verstehen sichern [[sks 50, 69]]
+Manche Kinder sind es aus ihrem Alltag gewohnt, dass sie das Gesprochene von anderen nur teilweise verstehen. Sie haben sich angewöhnt, mit den Informationsbruchstücken auszukommen und unproduktive Kompensationsstrategien anzuwenden, z. B. Fragen mit „ja“ zu beantworten. Möglichkeiten zur Absicherung des Sprachverständnisses sind:
+- Wiederholung des Arbeitsauftrages in eigenen/anderen Worten
+- Zeigen/modellhaftes Vormachen der Arbeitsschritte
+- Ein Beispiel besprechen/vorrechnen und dazu handlungsbegleitend sprechen
+- Einzelne Arbeitsschritte konkret erfragen: *Was machst du als Erstes? Was machst du, wenn du die drei Rechenpäckchen fertig hast? …*
+
+### Wenn Zuhören schwerfällt: AVWS [[sks 83–84]]
+Kinder mit einer **Auditiven Verarbeitungs- und Wahrnehmungsstörung (AVWS)** haben auch Schwierigkeiten mit dem Hören, obwohl der Hörapparat an sich intakt ist. Während das basale Hören gut gelingt und die Kinder somit auch leise Geräusche normgerecht hören können, liegt die Problematik in der weiteren Verarbeitung des Gehörten: So kann beispielsweise das Verstehen von Sprache bei Störgeräuschen beeinträchtigt sein oder es gelingt dem Kind nicht festzustellen, aus welcher Richtung es gerade angesprochen wurde. In der Regel wird eine AVWS erst ab dem Schulalter diagnostiziert.
+- Das Mundbild der Lehrkraft muss für Schülerinnen und Schüler immer sichtbar sein (z. B. nicht gleichzeitig an der Tafel schreiben und sprechen).
+- Visualisierung ist ganz besonders wichtig (z. B. parallele Verschriftlichung von wichtigen Stichworten).
+- Vor wichtigen Instruktionen oder Inhalten sollte die Aufmerksamkeit der Schülerinnen und Schüler auch durch nichtakustische Reize gesichert werden (z. B. durch Antippen).
 
 ### Hörstrategien
+Zuhören gelingt besser mit einem klaren Ziel; Strategien helfen vor, während und nach dem Hören. [[ohne Beleg]]
 - **Vor dem Hören:** Ziel klären („Worauf achte ich?“). **Hörauftragskarten** machen den Auftrag konkret („Wer kommt in der Geschichte vor?“).
 - **Während des Hörens:** auf Schlüsselwörter achten, Stichwörter oder Bilder notieren oder merken, Bilder im Kopf entstehen lassen.
 - **Nach dem Hören:** wiedergeben, zusammenfassen, Fragen beantworten, über Gehörtes sprechen und Eindrücke austauschen.
 
 ### Hörmedien
-Vorlesegeschichten, Hörspiele, Hörbücher, Kinderpodcasts und Radiosendungen bieten Anlässe für **konzentriertes Zuhören** und gezieltes Üben des Hörverstehens. Kinder untersuchen, wie **Geräusche, Musik und Stimmen** Stimmung erzeugen, und können eigene Hörspiele aufnehmen.
+Vorlesegeschichten, Hörspiele, Hörbücher, Kinderpodcasts und Radiosendungen bieten Anlässe für **konzentriertes Zuhören** und gezieltes Üben des Hörverstehens. Kinder untersuchen, wie **Geräusche, Musik und Stimmen** Stimmung erzeugen, und können eigene Hörspiele aufnehmen. [[ohne Beleg]]
 
 ### Zuhören und Hörverstehen im Alltag
-Hörverständnis ist Teil der **Lesekompetenz**: Wer Geschichten gut verstehen kann, wenn sie vorgelesen werden, versteht auch geschriebene Texte besser. Regelmäßiges Vorlesen ist deshalb zentral.
+Hörverständnis ist Teil der **Lesekompetenz**: Wer Geschichten gut verstehen kann, wenn sie vorgelesen werden, versteht auch geschriebene Texte besser. Regelmäßiges Vorlesen ist deshalb zentral. [[ohne Beleg]]
 
-> Ein Hörauftrag vor dem Hören („Achte darauf, wer …“) verbessert das Verstehen deutlich.
+> Ein Hörauftrag vor dem Hören („Achte darauf, wer …“) verbessert das Verstehen deutlich. [[ohne Beleg]]
 
 ## Typische Fehler
-- Kinder hören „irgendwie“ zu, ohne Ziel.
-- Nach längeren Texten bleiben nur Anfang und Ende hängen.
+### Aus der Handreichung [[sks 50, 83]]
+- Kinder kommen mit Informationsbruchstücken aus und wenden unproduktive Kompensationsstrategien an, z. B. Fragen mit „ja“ zu beantworten.
+- Einem Kind mit AVWS könnte es schwerfallen, eine Aufgabenstellung der Lehrkraft zu verstehen, die während einer Gruppenarbeit (mit erhöhtem Geräuschpegel) geäußert wurde.
+
+### Weitere
+- Kinder hören „irgendwie“ zu, ohne Ziel. [[ohne Beleg]]
+- Nach längeren Texten bleiben nur Anfang und Ende hängen. [[ohne Beleg]]
 
 ## Für Kinder
 Gutes Zuhören heißt: **Augen** zum Sprecher, **Ohren** auf, **Mund** zu.
@@ -46,36 +93,47 @@ Wenn du etwas nicht verstanden hast, darfst du **nachfragen**!
 - ★★★ Höre zwei Meinungen zu einem Thema. Welche Gründe werden genannt? => individuell
 
 ## Unterrichtsideen
-- **Geräusche-Memory und -Raten:** Geräusche aufnehmen und zuordnen.
-- **Hörspiel-Werkstatt:** eigene Hörspiele mit Tablet aufnehmen. Eine Geschichte vertonen mit Geräuschen, Musik und Sprechrollen, aufnehmen und vorspielen.
-- **Hörauftragskarten:** Zu Vorlesegeschichten Aufträge verteilen (Figuren, Orte, Gefühle).
-- **Vorlesestunde:** Regelmäßiges Vorlesen mit anschließendem Gespräch.
-- **Stilleübungen:** Lauschen im Schulgarten, Klangspaziergang durch die Schule.
-- **Hörbuch-Ecke:** Kopfhörer, Hörbücher und Hörspiele in der Leseecke.
-- **Diktatspiele:** Kinder zeichnen nach Anweisungen (Hörverständnis prüfen).
-- **Radiosendung gestalten:** Nachrichten, Interviews, Wetterbericht aufnehmen.
+### Aus der Handreichung [[sks 65, 69, 76–77, 79]]
+- **Zuhörverhalten im Morgenkreis schulen:** Bewusstmachen des Eindrucks beim Sprecher; metasprachliche Reflexion über unterschiedliches Zuhörverhalten.
+- **Sprecherthron mit Auftragskarten:** Vor der Reflexion/Präsentation werden laminierte Auftragskarten an die Schülerinnen und Schüler verteilt: Sprecher, Hörer, Zeiger. Kinder mit Hörerkarte kontrollieren ob alles stimmt bzw. ob Präsentationsregeln/Kriterien eingehalten werden.
+- **Bilddiktat:** In Partnerarbeit beschreibt ein Schüler dem anderen Schüler das Kunstwerk, z. B. „In der Mitte ist ein blaues Pferd. Im Hintergrund gibt es Berge …“. Der andere Schüler versucht während der Erklärung zu malen. Am Ende wird das Kunstwerk mit dem Bilddiktat verglichen.
+- **Reihum-Erzählen:** Die nächste Äußerung soll sich auf die Vorangegangene beziehen. Dabei ist genaues Zuhören Voraussetzung.
+- **Kopfaufgaben:** Zuhörverhalten der Schülerinnen und Schüler trainieren durch Kopfaufgaben: dabei möglichst gleiche Redewendungen/Aufgabenoperatoren verwenden und regelmäßige Wortschatzarbeit im Vorfeld.
+
+### Weitere Ideen
+- **Geräusche-Memory und -Raten:** Geräusche aufnehmen und zuordnen. [[ohne Beleg]]
+- **Hörspiel-Werkstatt:** Eine Geschichte vertonen mit Geräuschen, Musik und Sprechrollen, mit dem Tablet aufnehmen und vorspielen. [[ohne Beleg]]
+- **Hörauftragskarten:** Zu Vorlesegeschichten Aufträge verteilen (Figuren, Orte, Gefühle). [[ohne Beleg]]
+- **Vorlesestunde:** Regelmäßiges Vorlesen mit anschließendem Gespräch. [[ohne Beleg]]
+- **Stilleübungen:** Lauschen im Schulgarten, Klangspaziergang durch die Schule. [[ohne Beleg]]
+- **Hörbuch-Ecke:** Kopfhörer, Hörbücher und Hörspiele in der Leseecke. [[ohne Beleg]]
+- **Diktatspiele:** Kinder zeichnen nach Anweisungen (Hörverständnis prüfen). [[ohne Beleg]]
+- **Radiosendung gestalten:** Nachrichten, Interviews, Wetterbericht aufnehmen. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Stille Post:** Hörgenauigkeit üben.
-- **Kofferpacken:** „Ich packe meinen Koffer“ als Merkspiel.
-- **Blinde Kuh der Stimmen:** Eine Stimme erkennen.
-- **Geräusche raten:** Mit geschlossenen Augen Geräusche erkennen.
-- **Simon sagt:** Anweisungen genau befolgen.
-- **Wo ist der Wecker?** Ein tickender Wecker wird versteckt, Kinder suchen ihn mit den Ohren.
+- **Geräusche erkennen und lokalisieren** – eine Übung zur phonologischen Bewusstheit im weiteren Sinne. [[sks 57]]
+- **Kofferpacken:** Spiele wie Einkaufszettel, Koffer packen, Geschichten fortsetzen üben die Gedächtnisstrategie „Memorieren“. [[sks 54]]
+- **Stille Post:** Hörgenauigkeit üben. [[ohne Beleg]]
+- **Blinde Kuh der Stimmen:** Eine Stimme erkennen. [[ohne Beleg]]
+- **Geräusche raten:** Mit geschlossenen Augen Geräusche erkennen. [[ohne Beleg]]
+- **Simon sagt:** Anweisungen genau befolgen. [[ohne Beleg]]
+- **Wo ist der Wecker?** Ein tickender Wecker wird versteckt, Kinder suchen ihn mit den Ohren. [[ohne Beleg]]
 - **Interview:** Auf die Fragen des ersten Mitspielers darf der zweite weder mit Ja noch Nein antworten, sondern muss die Antwort zu umschreiben versuchen: „Magst du Pizza?“ – „Nicht jeden Tag.“ [[mmg 10]]
 
 ## Differenzierung
-- **Hilfen:** Bildkarten zu Hörtexten, kürzere Texte, Wiederholung, Pausen.
-- **Fördern:** Zuhören üben in kurzen Einheiten mit konkreten Aufträgen; Sitzplatz nah an der Lehrkraft.
-- **Fordern:** Längere Hörtexte, Notizen anfertigen, Hörspiele analysieren, Interviews führen.
-- **Hinweis:** Bei Auffälligkeiten (Hörprobleme) ärztlich abklären lassen.
+- **Hilfen:** Bildkarten zu Hörtexten, kürzere Texte, Wiederholung, Pausen. [[ohne Beleg]]
+- **Fördern:** Kind sitzt so, dass es möglichst gut hört (Nähe zur Lehrkraft, besseres Ohr zur Lehrkraft, weg von Geräuschquellen). [[sks 84]] Zuhören üben in kurzen Einheiten mit konkreten Aufträgen. [[ohne Beleg]]
+- **Fordern:** Längere Hörtexte, Notizen anfertigen, Hörspiele analysieren, Interviews führen. [[ohne Beleg]]
+- **Hinweis:** Wenn einzelne Schülerinnen und Schüler überdurchschnittlich starke Schwierigkeiten in diesem Bereich zeigen, kann in einem Elterngespräch eine mögliche Abklärung durch den Kinderarzt angeraten werden. [[sks 57]]
 
 ## Wortschatz
 - Hörauftrag: Aufgabe, auf die man beim Zuhören achtet
 - Hörspiel: Geschichte nur zum Hören, mit Stimmen und Geräuschen
 - zusammenfassen: das Wichtigste kurz wiedergeben
 - Stichwort: Wichtiges Wort zum Merken
+- nachfragen: fragen, wenn man etwas nicht verstanden hat
 
 ## Bücher und Medien
 - Kinderpodcasts der öffentlich-rechtlichen Sender (z. B. „Kakadu“, „Mikado“)
 - Stiftung Zuhören: Materialien für Hörclubs
+- Schultze-Moderow & Raschendorfer (2015): Fördermaterial auditive Wahrnehmung und phonologische Bewusstheit – Basistraining (Literaturempfehlung der Handreichung)
