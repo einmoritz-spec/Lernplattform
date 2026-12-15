@@ -2551,8 +2551,61 @@ function artTrennen(liste, d) {
   }
   return out;
 }
+/* ---------- Selbst eintragen (Zahlenmauer, Rechendreieck, Rechenquadrat, Zahlenhaus, Mal-Plus-Haus) ----------
+   Zahlen direkt im Blatt eintippen, Tab springt weiter, Enter ergänzt den Rest als Lösung */
+const LEER_WORT = { Mauer: "Leere Mauer", Dreieck: "Leeres Dreieck", Quadrat: "Leeres Quadrat", Haus: "Leeres Haus" };
+function selbstFeldHtml(d) {
+  const S = B[d.typ]?.selbst; if (!S) return "";
+  const an = !!d.eigen, def = B[d.typ];
+  let h = `<div class="ab-f"><label>Zahlen</label><div class="ab-seg" data-selbst-art><button data-v="0" class="${an ? "" : "an"}">Zufällig</button><button data-v="1" class="${an ? "an" : ""}">Selbst eintragen</button></div></div>`;
+  if (!an) return h;
+  const its = d.items || [], fertigAlle = its.length && its.every(it => S.fertig(d, it) || !Object.keys(it.eig || {}).length) && its.some(it => S.fertig(d, it));
+  const kachel = (it, i) => {
+    const n = Object.keys(it.eig || {}).length, f = S.fertig(d, it), z = f ? "s-fertig" : n ? "s-teil" : "s-leer";
+    const tip = f ? "Fertig – der Rest steht in der Lösung" : n ? `${n} ${n === 1 ? "Zahl" : "Zahlen"} eingetragen` : "Noch leer";
+    return `<button class="ab-selbst-k ${z}" data-selbst-i="${i}" data-tip="${tip}"><svg viewBox="0 0 24 24"><path d="${def.ic}"/></svg><b>${i + 1}</b>${f ? `<s class="ok">${IC.haken}</s>` : ""}${its.length > 1 ? `<i data-selbst-weg="${i}" data-tip="Entfernen">${IC.zu}</i>` : ""}</button>`;
+  };
+  h += `<div class="ab-selbst"><div class="ab-selbst-reihe">${its.map(kachel).join("")}<button class="ab-selbst-k plus" data-selbst-plus data-tip="${LEER_WORT[S.wort[0]] || "Leeres Feld"} dazu">${IC.plus}</button></div>`
+    + `<button class="ab-selbst-fertig ${fertigAlle ? "erledigt" : ""}" data-selbst-fertig><kbd>Enter</kbd><span>${fertigAlle ? "Rest neu würfeln" : "Rest als Lösung ausfüllen"}</span></button>`
+    + `<div class="ab-selbst-tasten"><span><kbd>Tab</kbd>nächstes Feld</span></div></div>`;
+  return h;
+}
+function selbstUmschalten(b, an) {
+  const def = B[b.typ]; if (!def?.selbst || !!b.eigen === an) return;
+  merken(); delete b.buch; delete b.tx;
+  if (an) { b.eigen = true; b.items = []; } else delete b.eigen;
+  def.gen(b); geaendert(true); zeigeEig();
+  if (an) setTimeout(() => selbstOeffnen(b.id, 0));
+}
+/* Enter: alle Figuren mit eigenen Zahlen, die noch nicht fertig sind, bekommen den Rest als Lösung (nochmal Enter = neu würfeln) */
+function selbstFertig(b) {
+  const S = B[b?.typ]?.selbst; if (!S || !b.eigen) return;
+  const mit = b.items.filter(it => Object.keys(it.eig || {}).length); if (!mit.length) { meldung("Erst Zahlen ins Blatt eintragen"); return; }
+  const ziel = mit.some(it => !S.fertig(b, it)) ? mit.filter(it => !S.fertig(b, it)) : mit;
+  merken(); let fehl = 0; ziel.forEach(it => { if (!S.loesen(b, it)) fehl++; });
+  geaendert(true); zeigeEig();
+  if (fehl) meldung(fehl === ziel.length ? "Mit diesen Zahlen lässt sich der Rest nicht ergänzen" : `Bei ${fehl} ${fehl === 1 ? S.wort[0] : S.wort[1]} lässt sich der Rest nicht ergänzen`);
+  else meldung(zeigeLoes ? "Rest als Lösung ergänzt" : "Rest als Lösung ergänzt – zu sehen unter „Lösungen“");
+}
+/* Feld einer Figur zum Eintippen öffnen: ohne key das erste leere, sonst das nächste in Tab-Reihenfolge */
+function selbstOeffnen(id, i, key = null, schritt = 0) {
+  const b = doc.bs.find(x => x.id === id), S = B[b?.typ]?.selbst; if (!S || !b.eigen || !b.items?.length) return false;
+  if (wahl !== id) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); }
+  const it = b.items[i] || b.items[0], reihe = S.felder(b, it).map(String);
+  let ii = b.items.indexOf(it), k;
+  if (key == null) k = reihe.find(x => it.eig?.[x] == null) ?? reihe[0];
+  else { let pos = reihe.indexOf(String(key)) + schritt; if (pos >= reihe.length) { ii = (ii + 1) % b.items.length; pos = 0; } else if (pos < 0) { ii = (ii - 1 + b.items.length) % b.items.length; pos = S.felder(b, b.items[ii]).length - 1; } k = S.felder(b, b.items[ii]).map(String)[pos]; }
+  const st = stueckVon(id); if (!st) return false;
+  const el = $$(`#abSeiten text[data-b="${CSS.escape(id)}"]`).find(e => { const z = st.r.tx.info[+e.dataset.ti]?.meta?.z; return z && z[0] === ii && String(S.zKey(z)) === k; });
+  if (!el) return false;
+  el.scrollIntoView?.({ block: "nearest" });
+  const r = el.getBoundingClientRect(), tr = textBei(id, r.left + r.width / 2, r.top + r.height / 2); if (!tr) return false;
+  textZiel = { id, n: tr.n }; elementDirekt(id, tr); return true;
+}
 function felder(liste, d, ziel, pre = "abf", kompakt = false) {
   liste = artTrennen(liste, d);
+  // selbst eingetragen: Einstellungen, die nur fürs Erzeugen gelten (Aufbau, Schwierigkeit …), ausblenden
+  const SB = d?.eigen && B[d.typ]?.selbst; if (SB) liste = liste.filter(f => f.t !== "stufe" && !SB.aus?.includes(f.k));
   return liste.filter(f => !f.wenn || f.wenn(d)).map((f, i) => {
     const id = pre + i, [lt, lh] = teileLabel(f.l), lab = f.l ? `<label for="${id}">${esc(lt)}${lh ? `<small class="ab-hint">${esc(lh)}</small>` : ""}</label>` : "";
     const wert = f.ziel === "doc" ? doc[f.k] : d[f.k];
@@ -2582,6 +2635,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
       }
       case "wuerfel": return `<div class="ab-f"><button class="knopf ab-wuerfel" data-a="wuerfel">${IC.wuerfel}${esc(f.l || "Neu würfeln")}</button></div>`;
       case "knopf": return `<div class="ab-f"><button class="knopf ${f.gefahr ? "gefahr" : ""}" data-a="${f.a}">${esc(f.l)}</button></div>`;
+      case "selbst": return selbstFeldHtml(d);
       case "bild": return `<div class="ab-f ab-bildwahl">${d.src ? `<img src="${esc(d.src)}" alt="">` : ""}<div class="reihe"><button class="knopf" data-a="hochladen">${IC.laden}Hochladen</button><button class="knopf" data-a="galerie">Aus der Galerie</button></div></div>`;
       case "breite": {
         const f = bruch(d);
@@ -2860,8 +2914,11 @@ function elementDirekt(id, tr) {
   elPos();
   ce.focus();
   cursorAnKlick(ce);
+  const zM = tr.info.meta?.z, SB = zM && b.eigen ? B[b.typ]?.selbst : null;
+  if (SB) box.classList.add("ab-selbst-ein");
   ce.onkeydown = e => {
-    if (e.key === "Enter") { e.preventDefault(); elementZu(true); }
+    if (e.key === "Enter") { e.preventDefault(); elementZu(true); if (SB) { const bb = doc.bs.find(x => x.id === id); if (bb) selbstFertig(bb); } }
+    else if (e.key === "Tab" && SB) { e.preventDefault(); const key = SB.zKey(zM), sch = e.shiftKey ? -1 : 1; elementZu(true); setTimeout(() => selbstOeffnen(id, zM[0], key, sch)); }
     else if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); elementZu(false); }
     e.stopPropagation();
   };
@@ -2896,10 +2953,11 @@ function elementZu(speichern) {
   const b = doc.bs.find(x => x.id === e.id); if (!b) return;
   // Zahl in einem Baustein mit Zusammenhang (Mauer, Haus …): die übrigen Zahlen rechnen sich mit
   if (e.info.meta?.z && B[b.typ]?.zahlEdit) {
-    const v = +neu.replace(",", ".");
+    const v = neu === "" ? null : +neu.replace(/\./g, "").replace(",", ".");
     merken();
-    if (B[b.typ].zahlEdit(b, e.info.meta.z, v)) { b.tx && txAufraeumen(b); geaendert(true); return; }
-    gesperrt({ rect: e.rect, info: e.info }, "So passt es nicht zu den anderen Zahlen – andere Zahl wählen"); return;
+    const r = B[b.typ].zahlEdit(b, e.info.meta.z, v);
+    if (r === true) { b.tx && txAufraeumen(b); geaendert(true); if (b.eigen) zeigeEig(); return; }
+    gesperrt({ rect: e.rect, info: e.info }, typeof r === "string" ? r : "So passt es nicht zu den anderen Zahlen – andere Zahl wählen"); return;
   }
   // Rechenaufgabe: Zahl ändern und die Lösung neu ausrechnen
   if (e.info.meta?.aufgabe != null && b.items?.[e.info.meta.aufgabe]) {
@@ -3317,6 +3375,19 @@ function bindeFelder(box, d, istBaustein) {
   // Knöpfe
   box._knopf = knopf;
   $$("[data-a]", box).forEach(bt => bt.onclick = () => knopf(bt));
+  // Selbst eintragen
+  const sArt = $("[data-selbst-art]", box);
+  if (sArt && d.id) {
+    sArt.onclick = e => { const bt = e.target.closest("button"); if (bt) selbstUmschalten(d, bt.dataset.v === "1"); };
+    $$("[data-selbst-i]", box).forEach(bt => bt.onclick = e => {
+      const w = e.target.closest("[data-selbst-weg]");
+      if (w) { e.stopPropagation(); merken(); d.items.splice(+w.dataset.selbstWeg, 1); d.n = d.items.length; geaendert(true); zeigeEig(); return; }
+      selbstOeffnen(d.id, +bt.dataset.selbstI);
+    });
+    const plus = $("[data-selbst-plus]", box);
+    if (plus) plus.onclick = () => { merken(); d.n = (d.items?.length || 0) + 1; B[d.typ].gen(d); geaendert(true); zeigeEig(); setTimeout(() => selbstOeffnen(d.id, d.items.length - 1)); };
+    const fe = $("[data-selbst-fertig]", box); if (fe) fe.onclick = () => selbstFertig(d);
+  }
   async function knopf(bt) {
     const a = bt.dataset.a;
     if (a === "kopie") dupliziere(d.id);
@@ -3726,6 +3797,7 @@ function tasten(e) {
     if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); e.stopImmediatePropagation(); kopfAktion(e.key === "ArrowDown" ? "runter" : "hoch", e.shiftKey ? 5 : 1); return; }
   }
   if (strg && e.key.toLowerCase() === "a" && !e.altKey) { e.preventDefault(); e.stopImmediatePropagation(); allesMarkieren(); return; }
+  if (e.key === "Enter" && !strg && !e.altKey && wahl && !mehr?.bs.size) { const sb = doc.bs.find(x => x.id === wahl); if (sb?.eigen && B[sb.typ]?.selbst) { e.preventDefault(); e.stopImmediatePropagation(); selbstFertig(sb); return; } }
   if ((e.key === "Delete" || e.key === "Backspace") && mehr?.bs.size) { e.preventDefault(); e.stopImmediatePropagation(); entferneMehr(); return; }
   if ((e.key === "Delete" || e.key === "Backspace") && (wahl || wahlFrei)) { e.preventDefault(); e.stopImmediatePropagation(); if (wahl) entferne(wahl); else { merken(); doc.frei = doc.frei.filter(x => x.id !== wahlFrei); wahlFrei = null; geaendert(true); } return; }
   if (strg && !e.altKey && { b: 1, i: 1, u: 1 }[e.key.toLowerCase()] && formatZiele()) { e.preventDefault(); e.stopImmediatePropagation(); formatAnwenden(e.key.toLowerCase()); return; }
