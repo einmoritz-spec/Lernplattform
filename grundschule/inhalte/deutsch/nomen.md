@@ -5,29 +5,50 @@ klassen: 1, 2, 3
 kurz: Namenwörter erkennen, Einzahl und Mehrzahl, Begleiter, Fälle spielerisch erkunden.
 lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, he-d-sprachformen, he-d-strukturen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/nomen.svg
+buch: gsg 8–25
 werkzeug: wortarten
 schlagworte: Nomen, Substantiv, Hauptwort, Namenwort, Artikel, Begleiter, Einzahl, Mehrzahl, Plural, Singular, Genus, Artikelprobe, zusammengesetzte Nomen, Fälle
 ---
 ## Sachinfo
-### Konkret und abstrakt
-Konkrete Nomen kann man anfassen (Tisch), abstrakte nicht (Mut, Freude). Abstrakte sind schwerer zu erkennen.
+### Was Nomen sind [[gsg 8–9]]
+Wörter, die mit großem Anfangsbuchstaben geschrieben werden, sind **Nomen** (Substantive, Namenwörter). Mit Nomen bezeichnet man Lebewesen, Pflanzen und Gegenstände – diese heißen **Konkreta**, weil sie etwas Sichtbares, Hörbares oder Anfassbares benennen. Dazu gehören auch **Eigennamen** (*Max, Mannheim, Rhein*), **Sammelnamen** (*Insekten, Möbel, Obst*) und **Stoffnamen** (*Wasser, Salz, Wolle*). Nomen für etwas Nichtgegenständliches, das man fühlt, denkt oder sich nur vorstellt, heißen **Abstrakta**: *die Freude, das Glück, die Klugheit, die Wut, der Traum, die Musik*. Abstrakta sind für Kinder schwerer als Nomen zu erkennen, weil man sie nicht anfassen kann.
 
-### Nomen im Überblick
-**Nomen** (Substantive) benennen **Lebewesen, Dinge, Orte, Gefühle und Gedanken**. Sie werden **großgeschrieben** und haben einen **Begleiter** (bestimmter Artikel der, die, das; unbestimmter ein, eine), ein **grammatisches Geschlecht**, eine **Zahl** (Einzahl/Mehrzahl) und einen **Fall**.
+### Genus: das Geschlecht [[gsg 10–13]]
+Jedes Nomen hat ein **Genus**: männlich (*der Kater*), weiblich (*die Kiste*) oder sächlich (*das Bild*). Man erkennt es am **Artikel**. Bei Menschen und Tieren passt es oft zum **natürlichen Geschlecht** (*der Hahn – die Henne*); bei den meisten Nomen gibt es aber keine Regel – das **grammatische Geschlecht** lässt sich nicht biologisch erklären (*der Stift, die Mappe, das Heft*). Manche Endungen verraten es:
 
-### Genus
-Das **Genus** (grammatisches Geschlecht) ist *der* (maskulin), *die* (feminin) oder *das* (neutrum). Es ist oft nicht logisch und hat wenig mit dem natürlichen Geschlecht zu tun: **der** Löffel, **die** Gabel, **das** Messer, **das** Mädchen. Kinder merken sich Nomen **immer mit Artikel**. Hilfen: Wortendungen (-ung → die, -chen → das, -er → oft der), Beispiele auf Karten, farbige Artikelkodierung (der blau, die rot, das grün).
+| männlich | weiblich | sächlich |
+|---|---|---|
+| -ling (*der Schmetterling*) | -ei (*die Bücherei*) | -chen (*das Wäldchen*) |
+| -ig (*der König*) | -keit (*die Fröhlichkeit*) | -lein (*das Ringlein*) |
+| -ich (*der Teppich*) | -ung (*die Werbung*) | -tum (*das Eigentum*) |
+| -s (*der Fuchs*) | -heit, -in, -schaft (*die Kindheit, die Schülerin, die Freundschaft*) | -ment (*das Dokument*) |
 
-### Mehrzahlbildung
-Endungen: -e (Hunde), -n (Blumen), -en (Frauen), -er (Kinder), -s (Autos), Umlaut (Hände, Mäuse), unverändert (Lehrer). Es gibt **keine allgemeine Regel** – Kinder sammeln Beispiele und entdecken Muster.
+Der Artikel kann die Bedeutung gleich lautender Nomen unterscheiden (*der Kiefer* – Teil des Kopfes, *die Kiefer* – Baum); manche haben bei gleichem Artikel zwei Bedeutungen (*die Bank*). Bei **zusammengesetzten Nomen** bestimmt das **Grundwort** am Ende das Geschlecht: *die Hand + der Ball → der Handball*.
 
-### Fälle
-In Klasse 3/4: **Vier Fälle** mit Fragen: Wer oder was? (Nom.), Wessen? (Gen.), Wem? (Dat.), Wen oder was? (Akk.). Sie werden an **Satzteilen** und mit **Präpositionen** geübt. Deutsch als Zweitsprache: Hier brauchen Kinder besonders viel Unterstützung.
+### Numerus: Einzahl und Mehrzahl [[gsg 14–17]]
+**Singular** (Einzahl) für etwas, das einmal da ist, **Plural** (Mehrzahl) für mehrere. Die Mehrzahl wird gebildet
+- mit den Endungen **-e, -n, -en, -er, -s**: *Briefe, Federn, Hemden, Felder, Bonbons*,
+- mit **Umlaut**: *Äpfel, Öfen, Brüder*,
+- mit **Endung und Umlaut**: *Bücher, Bälle, Frösche, Mäuse*,
+- manchmal nur am **Artikel** erkennbar: *der Koffer – die Koffer, das Kissen – die Kissen*.
 
-### Zusammengesetzte Nomen
-Aus zwei oder mehr Nomen entstehen neue: **Schul + Hof = Schulhof**. Das **Grundwort** (hinten) bestimmt Artikel und Bedeutung (**die** Schule, **der** Hof → **der** Schulhof; **die** Haustür ist eine Tür). Zusammengesetzte Nomen sind eine Fundgrube für **Wortschatz** und **Rechtschreibung**.
+Einige **Fremdwörter** haben eigene Formen (*die Atlanten, die Kakteen, die Pizzen, die Museen*). **Keine Mehrzahl** haben meist Eigennamen, Sammelnamen (*das Obst, das Geschirr*), viele Abstrakta (*das Glück, die Wut*) und Stoffnamen (*der Zucker, die Milch*); **nur Mehrzahl** haben z. B. *die Eltern, die Leute, die Geschwister, die Ferien*.
 
-> Für Kinder mit anderer Herkunftssprache ist der Artikel schwer – er muss mit jedem Nomen gelernt werden.
+### Kasus: die vier Fälle [[gsg 18–19]]
+Im Satz steht ein Nomen in einem **Fall**; diese Veränderung heißt **Deklination**. Mit der **Frageprobe** findet man den Fall:
+
+| Fall | Frage | Beispiel |
+|---|---|---|
+| 1. Fall (Nominativ) | Wer? Was? | *Der Affe* ist traurig. |
+| 2. Fall (Genitiv) | Wessen? | Die Frau *des Affen* ist weg. |
+| 3. Fall (Dativ) | Wem? | Das gefällt *dem Affen* nicht. |
+| 4. Fall (Akkusativ) | Wen? Was? | Wir trösten *den Affen*. |
+
+### Artikel als Begleiter [[gsg 20–25]]
+Der **bestimmte Artikel** (*der, die, das*) steht, wenn man eine bestimmte Person oder Sache meint, der **unbestimmte** (*ein, eine, ein*), wenn man noch nichts Genaueres sagen kann: *Zu unserem Haus gehört ein Garten. Der Garten ist klein.* Die Verneinung ist *kein, keine, kein*. Der unbestimmte Artikel hat keinen Plural – stattdessen *manche, einige, viele, alle*. Zwischen Artikel und Nomen können andere Wörter stehen, oft Adjektive (*der erste Kuss*). Bei Eigennamen, Stoffnamen und Sammelnamen fällt der Artikel oft weg.
+
+### Im Unterricht
+Kinder lernen Nomen **immer mit Artikel**. Für Kinder mit anderer Herkunftssprache ist der Artikel besonders schwer, weil es ihn in vielen Sprachen nicht oder anders gibt – Fehler sind hier Entwicklungsschritte. Farbige Artikelkarten und Sammelplakate helfen beim Merken. Im Arbeitsblatt-Editor sind Nomen **blau**, Artikel **hellblau** markiert. [[ohne Beleg]]
 
 ## Typische Fehler
 - Abstrakte Nomen werden nicht erkannt.

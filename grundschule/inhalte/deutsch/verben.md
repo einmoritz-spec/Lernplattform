@@ -5,34 +5,37 @@ klassen: 2, 3, 4
 kurz: Tunwörter erkennen, Grundform und Personalform, Präsens, Präteritum, Perfekt und Futur.
 lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, he-d-sprachformen, he-d-strukturen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/verben.svg
+buch: gsg 34–49
 werkzeug: wortarten
 schlagworte: Verb, Tunwort, Zeitwort, Grundform, Infinitiv, Personalform, Präsens, Präteritum, Perfekt, Futur, Zeitformprobe, starke Verben
 ---
 ## Sachinfo
-**Verben** drücken aus, was jemand **tut** (laufen), was **geschieht** (regnen) oder in welchem **Zustand** etwas ist (schlafen). Sie werden kleingeschrieben.
+### Was Verben sind [[gsg 34–35]]
+Mit **Verben** (Tunwörter, Zeitwörter) drückt man aus, was jemand **tut** (*graben, pflanzen*), was **geschieht** (*regnen, wachsen*) oder in welchem **Zustand** sich jemand oder etwas befindet (*schlafen, liegen*). Im Wörterbuch stehen Verben in der **Grundform** (Infinitiv): *lachen, sitzen*. Verben bestehen aus mindestens zwei Teilen, dem **Wortstamm** und einer **Endung**: *sing-en, bastel-n*.
 
-### Verben als Wortart
-Die **Grundform** (Infinitiv) endet auf *-en* oder *-n*: *spielen, wandern*. In Sätzen steht die **Personalform**. Verben ändern sich nach **Person** (ich spiele, du spielst, er spielt), **Zahl** (er lacht, sie lachen), **Zeit** und **Modus**.
+### Konjugation: Personalformen [[gsg 35–39]]
+Im Satz verändert das Verb seine Form, je nachdem **wer** etwas tut und **wann** etwas geschieht (**Konjugation**). **Regelmäßige** (schwache) Verben verändern sich wenig (*suchen – er suchte*), **unregelmäßige** (starke) stark (*essen – sie isst – er aß*).
 
-### Zeitformen
-- **Präsens** (Gegenwart): Ich spiele.
-- **Präteritum** (1. Vergangenheit, Erzählzeit): Ich spielte.
-- **Perfekt** (2. Vergangenheit, mündlich): Ich habe gespielt.
-- **Futur I** (Zukunft): Ich werde spielen.
+| | Singular | Plural |
+|---|---|---|
+| 1. Person (spricht von sich) | ich spiele | wir spielen |
+| 2. Person (wird angesprochen) | du spielst | ihr spielt |
+| 3. Person (über andere) | er / sie / es spielt | sie spielen |
 
-### Zeitformprobe
-Ein Wort ist ein Verb, wenn man es in eine andere Zeit setzen kann: *Er läuft → er lief*. Die Zeitformprobe zeigt Veränderungen und hilft beim Schreiben.
+**Reflexive Verben** stehen mit *sich*, das sich auf das Subjekt zurückbezieht (*ich wasche mich, du wäschst dich*); **echte** reflexive Verben brauchen es immer (*sich beeilen, sich freuen, sich verspäten*). Mit dem **Imperativ** (Befehlsform) spricht man jemanden direkt an – als Bitte, Aufforderung oder Verbot, in Du-, Ihr- und Sie-Form: *Nimm bitte Rücksicht! Nehmt … ! Nehmen Sie … !*
 
-### Starke und schwache Verben
-**Schwache** Verben bilden das Präteritum mit -te (spielen – spielte – gespielt). **Starke (unregelmäßige)** Verben ändern den Stammvokal (gehen – ging – gegangen, sehen – sah – gesehen, singen – sang – gesungen, fahren – fuhr – gefahren). Kinder sammeln und lernen **Verbformen** in Tabellen.
+### Tempus: Zeitformen [[gsg 40–47]]
+Es gibt drei **Zeitstufen** (früher, jetzt, später) und passende **Zeitformen**:
+- **Präsens** (Gegenwart): was gerade geschieht oder immer gilt (*Köln liegt am Rhein*); mit *morgen, bald* auch für Zukünftiges. Endungen bei regelmäßigen Verben: *-e, -st, -t, -en, -t, -en* (*ich male, du malst …*). Unregelmäßige ändern den Vokal: *fahren – du fährst, lesen – sie liest, geben – er gibt*.
+- **Präteritum** (1. Vergangenheit, **Erzählzeit**): für Vergangenes, vor allem in Märchen und Geschichten. Regelmäßig mit *-te, -test, -te, -ten, -tet, -ten* (*ich malte*); unregelmäßig mit Vokalwechsel (*schreiben – schrieb, laufen – lief, kommen – kam*).
+- **Perfekt** (2. Vergangenheit, **Sprechvergangenheit**): wenn man über Vergangenes spricht; zusammengesetzt mit **haben** (*ich habe gemalt*) oder – bei Bewegung oder Veränderung – mit **sein** (*ich bin gefallen*; ebenso *fahren, rennen, laufen, fliegen, krabbeln*).
+- **Futur** (Zukunft): was noch nicht stattgefunden hat, auch Vermutung oder Absicht; mit **werden** (*ich werde malen*).
 
-### Hilfsverben und Modalverben
-sein, haben, werden helfen beim Bilden der Zeiten. **Modalverben** (können, müssen, wollen, dürfen, sollen, mögen) drücken Möglichkeiten und Absichten aus.
+### Aktiv und Passiv [[gsg 48–49]]
+Im **Aktiv** sagt man, was jemand tut (*Sam repariert das Fahrrad*), im **Passiv**, was mit jemandem oder etwas gemacht wird (*Das Fahrrad wird von Sam repariert*). Das Passiv wird mit *werden* gebildet und gibt es in allen Zeitformen. In den Grundschul-Lehrplänen spielt es kaum eine Rolle. [[ohne Beleg]]
 
-### Verben im Schreiben
-Treffende Verben machen Texte lebendig (schleichen statt gehen). Wortfelder (sagen – flüstern, rufen, brüllen) erweitern den Ausdruck.
-
-> Perfekt und Futur werden mit Hilfsverben gebildet (haben/sein bzw. werden).
+### Verben im Unterricht
+Zeitformprobe: Ein Wort ist ein Verb, wenn man es in eine andere Zeitform setzen kann (*er läuft → er lief*). Treffende Verben machen Texte lebendig (*schleichen* statt *gehen*); Wortfelder wie *sagen – flüstern, rufen, brüllen* erweitern den Ausdruck. Im Arbeitsblatt-Editor sind Verben **rot** markiert. [[ohne Beleg]]
 
 ## Typische Fehler
 - Falsche Präteritumformen starker Verben (*er gehte*).

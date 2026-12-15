@@ -5,35 +5,36 @@ klassen: 3, 4
 kurz: Subjekt, Prädikat, Objekte und Ortsangaben – mit Umstell-, Frage- und Ersatzprobe.
 lehrplan: lsa-d34-strukturen, he-d-sprachformen, he-d-analyse, th26-d-betrachten, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/satzglieder.svg
+buch: gsg 84–105
 schlagworte: Satzglieder, Subjekt, Prädikat, Satzkern, Objekt, Dativobjekt, Akkusativobjekt, Umstellprobe, Weglassprobe, Erweiterungsprobe, Ersatzprobe, Ortsangabe, Zeitangabe
 ---
 ## Sachinfo
-### Bausteine des Satzes
-Ein Satz besteht aus **Satzgliedern**. Satzglieder sind Wörter oder Wortgruppen, die sich **gemeinsam verschieben** lassen: Was bei der **Umstellprobe** zusammenbleibt, ist ein Satzglied.
+### Bausteine des Satzes [[gsg 84–85]]
+Ein Satz besteht aus **Satzgliedern**. Ein Satzglied kann ein einzelnes Wort oder eine Wortgruppe sein. Satzglieder sind die Wörter und Wortgruppen, die man **umstellen** kann, ohne dass sich der Sinn des Satzes verändert – so findet man sie mit der **Umstellprobe**:
 
-*Der Igel | frisst | am Abend | einen Wurm.* → *Am Abend | frisst | der Igel | einen Wurm.*
+*Das Eichhörnchen | sammelt | im Herbst | viele Nüsse.* → *Im Herbst | sammelt | das Eichhörnchen | viele Nüsse.*
 
-### Die wichtigsten Satzglieder
-- **Prädikat** (Satzaussage): Was tut …? *frisst* – das Prädikat ist immer ein Verb.
-- **Subjekt** (Satzgegenstand): Wer oder was? *Der Igel*. Prädikat und Subjekt bilden den **Satzkern**.
-- **Akkusativobjekt:** Wen oder was? *einen Wurm*
-- **Dativobjekt:** Wem? *dem Kind*
-- **Adverbiale Bestimmungen** (Orts-, Zeit-, Art- und Grundangaben): Wo? Wann? Wie? Warum?
+### Prädikat [[gsg 86–89]]
+Das **Prädikat** (Satzaussage) ist der wichtigste Teil des Satzes; mit ihm fragt man nach den anderen Satzgliedern. Es wird immer mit einem **Verb** gebildet und antwortet auf *Was tut jemand? Was geschieht?* Es **stimmt in Person und Zahl mit dem Subjekt überein** (*Mario und sein Hund verfolgen den Dieb*). Im **Aussagesatz** steht es immer an **zweiter Stelle** – auch wenn man umstellt. Ein **mehrteiliges Prädikat** bildet eine **Satzklammer**: ein Teil bleibt an zweiter Stelle, der andere rutscht ans Ende – im Perfekt (*hat … gelegen*), im Futur (*wird … wiederfinden*), im Passiv, mit Modalverben (*muss … finden*; *müssen, dürfen, können, mögen, sollen, wollen*) und bei trennbaren Verben (*zieht … hervor*).
 
-### Proben
-- **Umstellprobe:** Wörter verschieben (*Heute spielt Anna im Garten. – Anna spielt heute im Garten.*). Was zusammenbleibt, ist ein Satzglied. Beim Schreiben macht sie Texte abwechslungsreich.
-- **Frageprobe:** Wer oder was spielt? (Subjekt) Wen oder was sieht Anna? (Akkusativobjekt)
-- **Ersatzprobe:** ein Satzglied durch ein anderes ersetzen; treffendere Wörter finden, Wiederholungen vermeiden
-- **Weglassprobe:** Was fällt weg, ohne dass der Satz falsch wird? Was ist unverzichtbar? Texte straffen
-- **Erweiterungsprobe:** Texte anschaulicher machen
+### Subjekt [[gsg 90–91]]
+Das **Subjekt** (Satzgegenstand) kann mit dem Prädikat schon einen vollständigen Satz bilden; man fragt mit **Wer oder was?** (*Der Astronaut trainiert.*). Es steht im 1. Fall und kann ein Nomen mit oder ohne Artikel, ein Nomen mit Adjektiv, ein Pronomen, eine Aufzählung oder ein Zahlwort sein.
 
-### Prädikat als Mittelpunkt
-Das Prädikat steht im **Aussagesatz an zweiter Stelle**. Es kann **mehrteilig** sein (Er **hat** gespielt, Sie **steht** früh **auf**). Das Subjekt „beugt“ sich nach dem Prädikat (Personalform).
+### Objekte [[gsg 92–99]]
+Oft brauchen Subjekt und Prädikat eine **Ergänzung**, ein **Objekt**. Das **Verb bestimmt**, ob, welche und wie viele Objekte nötig sind (*Nic bastelt.* – *Er braucht eine Säge.* – *Lisa leiht ihrem Freund eine Säge.*).
+- **Akkusativobjekt** (4. Fall): *Wen oder was?* – sehr häufig (*kaufen, treffen, loben*).
+- **Dativobjekt** (3. Fall): *Wem?* – bezeichnet meist Personen (*helfen, danken, gratulieren, gehören*).
+- **Genitivobjekt** (2. Fall): *Wessen?* – nur noch selten (*gedenken, bedürfen, sich erinnern*), oft ersetzt (*sich an etwas erinnern*).
 
-### Nutzen
-Satzglieder helfen beim **Schreiben** (Satzanfänge variieren), **Zeichensetzen** (Komma), **Rechtschreiben** (Großschreibung nach Zeitangaben) und **Fremdsprachenlernen**. Die Farbcodes (Subjekt rot, Prädikat blau, Objekt grün) schaffen Übersicht.
+### Adverbiale Bestimmungen [[gsg 100–105]]
+Sie ergänzen Angaben über **Ort, Zeit, Grund** sowie **Art und Weise**; oft beginnen sie mit einer Präposition:
+- **Ort:** Wo? Woher? Wohin? Wie weit? (*auf dem Rollfeld, aus Paris*)
+- **Zeit:** Wann? Seit wann? Wie oft? Wie lange? (*um 16 Uhr, jedes Jahr*)
+- **Grund:** Warum? Weshalb? (*wegen des Unwetters*)
+- **Art und Weise:** Wie? Auf welche Weise? Woraus? (*geduldig, mit Spielen, aus Papier*)
 
-> Das Prädikat kann zweiteilig sein: *Er **hat** den Wurm **gefressen**.* (Satzklammer)
+### Proben im Unterricht
+Neben **Umstell-** und **Frageprobe** helfen die **Ersatzprobe** (ein Satzglied durch ein anderes ersetzen, Wiederholungen vermeiden), die **Weglassprobe** (Was ist unverzichtbar?) und die **Erweiterungsprobe** (Texte anschaulicher machen). Satzglieder helfen beim Schreiben (Satzanfänge variieren) und beim Setzen von Kommas. [[ohne Beleg]]
 
 ## Typische Fehler
 - Satzglieder werden auseinandergerissen (*Der | Igel*).

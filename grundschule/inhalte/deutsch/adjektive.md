@@ -5,22 +5,31 @@ klassen: 2, 3, 4
 kurz: Wiewörter erkennen, steigern und gezielt zum Beschreiben einsetzen.
 lehrplan: lsa-d34-strukturen, he-d-sprachformen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/adjektive.svg
+buch: gsg 26–33
 werkzeug: wortarten
 schlagworte: Adjektiv, Wiewort, Eigenschaftswort, steigern, Grundstufe, Vergleichsstufe, Höchststufe, Komparativ, Superlativ, Gegenteil, Wortfeld
 ---
 ## Sachinfo
-**Adjektive** (Wiewörter, Eigenschaftswörter) beschreiben, **wie** jemand oder etwas ist: *groß, rot, freundlich, schnell, kalt*. Sie werden **kleingeschrieben** und können **gesteigert** werden. Sie stehen vor einem Nomen (*der große Hund*) – dann passen sie ihre Endung an (*ein großer Hund, einem großen Hund*) – oder nach einem Verb (*der Hund ist groß*).
+### Was Adjektive sind [[gsg 26]]
+**Adjektive** (Wiewörter, Eigenschaftswörter) sagen, **wie** etwas ist. Sie bezeichnen Eigenschaften und Merkmale von Lebewesen, Gegenständen und Gefühlen; man verwendet sie, um etwas zu **verdeutlichen**, zu **unterscheiden** und zu **bewerten**: *lang, dick, spannend, lustig, laut, schrecklich*. Adjektive werden kleingeschrieben.
 
-### Steigerung (Vergleichsstufen)
-**Grundstufe** (schnell), **Höherstufe** (schneller), **Höchststufe** (am schnellsten). Unregelmäßig: gut – besser – am besten, viel – mehr – am meisten, gern – lieber – am liebsten. **Umlaute** (groß – größer – am größten). Nicht alle Adjektive lassen sich steigern (tot, schwanger, einzig).
+### Vor und nach dem Nomen [[gsg 27–29]]
+- **Vor dem Nomen** verändert sich das Adjektiv mit dem Nomen, es wird **dekliniert**: *der alte Esel, des alten Esels, dem alten Esel, den alten Esel* – ebenso im Plural *(die alten Esel, den alten Eseln)*.
+- **Nach dem Nomen** steht es meist mit *sein, werden* oder *bleiben* und **verändert seine Form nicht**: *Die Suppe ist salzig. Die Gäste werden wütend. Der Koch bleibt ruhig.*
+- Bezieht es sich auf ein **Verb**, beschreibt es dieses näher und bleibt ebenfalls unverändert: *Felix singt falsch.*
+
+### Steigerung [[gsg 30–33]]
+Mit der Steigerung drückt man Unterschiede aus und vergleicht. Es gibt drei Stufen: **Grundstufe** (Positiv) *schnell*, **1. Vergleichsstufe** (Komparativ) *schneller*, **2. Vergleichsstufe** (Superlativ) *am schnellsten* bzw. *die schnellste Strecke*. In vielen Lehrwerken heißen sie auch Höher- und Höchststufe.
+- Die 1. Vergleichsstufe wird mit **-er**, die 2. mit **-st** gebildet; manchmal wird ein **-e-** eingeschoben, damit man das Wort besser sprechen kann (*bunt – bunter – am buntesten*).
+- Bei manchen wechseln die Vokale **a, o, u zu ä, ö, ü** (*stark – stärker, grob – gröber, kurz – kürzer*).
+- Einige haben **ganz besondere Formen**: *hoch – höher – am höchsten, gut – besser – am besten, viel – mehr – am meisten*.
+- Beim Vergleichen helfen **so … wie, genauso … wie** (Grundstufe), **als** (1. Vergleichsstufe) und **am** (2. Vergleichsstufe): *Mama rennt so schnell wie ich. Opa rennt schneller als Mama.*
+- **Nicht steigern** lassen sich Adjektive, bei denen man sich kein Mehr oder Weniger vorstellen kann (*blind, tot, stumm, rund, quadratisch, dreieckig, total, super, steinreich, eiskalt*); auch **Farbadjektive** werden meist nicht gesteigert.
+
+*gern – lieber – am liebsten* sieht aus wie eine Steigerung, *gern* ist aber ein **Adverb** (Umstandswort). [[gsg 125]]
 
 ### Adjektive beim Schreiben
-Treffende Adjektive machen Beschreibungen **genau** und Geschichten **lebendig**. Aber: **Nicht zu viele**, sondern **passende**. **Wortfelder** (Farbe, Gefühl, Geschmack; schön – hübsch, prächtig, reizend; kalt – eisig, kühl, frostig) erweitern den Wortschatz.
-
-### Adjektive und Vergleich
-Mit **wie** (so groß wie) und **als** (größer als) werden Vergleiche gebildet. Dichterische Vergleiche („schnell wie der Blitz“) fördern Kreativität.
-
-> Nicht jedes Adjektiv lässt sich steigern: *tot, schwanger, rund* (eigentlich).
+Treffende Adjektive machen Beschreibungen genau und Geschichten lebendig – nicht möglichst viele, sondern passende. **Wortfelder** (*kalt – eisig, kühl, frostig*) erweitern den Wortschatz; Vergleiche wie „schnell wie der Blitz“ regen zum kreativen Schreiben an. Im Arbeitsblatt-Editor sind Adjektive **grün** markiert. [[ohne Beleg]]
 
 ## Typische Fehler
 - *größer wie* statt *größer als*.
@@ -40,7 +49,7 @@ Du kannst sie **steigern**: schnell – schneller – am schnellsten.
 - ★ Finde das Gegenteil: laut, hell, schnell => leise, dunkel, langsam
 - ★ Setze ein passendes Adjektiv ein: Der ☐ Hund bellt. => z. B. kleine, laute, braune
 - ★★ Steigere: klein, lang, warm => kleiner – am kleinsten; länger – am längsten; wärmer – am wärmsten
-- ★★ Steigere: gut, viel, gern => besser – am besten; mehr – am meisten; lieber – am liebsten
+- ★★ Steigere: gut, viel, hoch => besser – am besten; mehr – am meisten; höher – am höchsten
 - ★★ als oder wie? Tom ist so groß ☐ Lea. Lea ist größer ☐ Max. => wie, als
 - ★★★ Schreibe ein Rätsel nur mit Adjektiven: Ich bin gelb, krumm, süß … => Banane
 - ★★★ Sammle ein Wortfeld „Geschmack“. => süß, sauer, salzig, bitter, scharf, würzig, fruchtig
