@@ -950,7 +950,7 @@ async function fassungen(stufen) {
 function blaetterMenue(knopf) {
   const zuletzt = ABSpeicher.liste().filter(d => d.id !== doc.id).sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, 8);
   bandPopup(knopf, "blaetter", () => (zuletzt.length ? `<div class="ab-pop-titel">Zuletzt geöffnet</div>` + zuletzt.map(d => `<button data-id="${d.id}">${esc(d.name || "Arbeitsblatt")}<small>${datum(d.geoeffnet || d.geaendert)}</small></button>`).join("") + `<hr>` : "")
-    + `<button data-seite="blaetter">${IC.ordner}Alle Blätter</button><button data-seite="neu">${IC.plus}Neues Blatt</button><button data-seite="info">${IC.info}Informationen</button><hr><button data-akt="laden">${IC.laden}Datei laden</button><button data-akt="sichern">${IC.sichern}Als Datei sichern</button>`
+    + `<button data-seite="blaetter">${IC.ordner}Alle Blätter</button><button data-seite="neu">${IC.plus}Neues Blatt</button><button data-seite="bausteine">${IC.kategorie}Baustein-Verzeichnis</button><button data-seite="info">${IC.info}Informationen</button>`
     + (beruehrung() || istSchmal() ? `<hr>${touchSchalterHtml()}` : ""),
     pop => pop.onclick = e => { const b = e.target.closest("button"); if (!b) return; bandPop?.zu(); if (b.dataset.id) location.hash = "#/arbeitsblatt/" + b.dataset.id; else if (b.dataset.akt === "laden") laden(); else if (b.dataset.akt === "sichern") sichern(); else if (b.dataset.akt === "touch") touchUmschalten(); else dateiZeigen(b.dataset.seite); }, "ab-blaetterpop");
 }
@@ -977,7 +977,7 @@ function daumenAktion(a, el) {
 function mehrMenue(knopf) {
   bandAuf = false; layoutKlassen();
   bandPopup(knopf, "mehr", () => `<button data-m="vor">${IC.vor}Wiederholen</button><button data-m="wuerfel">${IC.wuerfel}Alle Aufgaben neu würfeln</button><button data-m="dunkel">${istDunkel() ? IC.sonne : IC.mond}${istDunkel() ? "Heller Modus" : "Dunkler Modus"}</button>
-      <hr><button data-m="blaetter">${IC.ordner}Alle Blätter</button><button data-m="neu">${IC.plus}Neues Blatt</button><button data-m="laden">${IC.laden}Datei laden</button><button data-m="sichern">${IC.sichern}Als Datei sichern</button>
+      <hr><button data-m="blaetter">${IC.ordner}Alle Blätter</button><button data-m="neu">${IC.plus}Neues Blatt</button><button data-m="bausteine">${IC.kategorie}Baustein-Verzeichnis</button>
       <hr>${touchSchalterHtml()}${document.body.classList.contains("nur-ab") ? "" : `<button data-m="zu">${IC.zu}Arbeitsblatt schließen</button>`}`,
     pop => pop.onclick = e => {
       const b = e.target.closest("button"); if (!b) return; bandPop?.zu();
@@ -985,7 +985,7 @@ function mehrMenue(knopf) {
       if (b.dataset.akt === "touch") touchUmschalten();
       else if (m === "vor") vor(); else if (m === "wuerfel") alleWuerfeln();
       else if (m === "dunkel") { setzeDunkel(!istDunkel()); baueKopf(); }
-      else if (m === "blaetter" || m === "neu") dateiZeigen(m);
+      else if (m === "blaetter" || m === "neu" || m === "bausteine") dateiZeigen(m);
       else if (m === "laden") laden(); else if (m === "sichern") sichern();
       else if (m === "zu") location.hash = "#/";
     }, "ab-blaetterpop ab-mehrpop");
