@@ -1533,6 +1533,11 @@ body.ab-dunkel .ab-daumen,body.ab-dunkel .ab-rahmen.tn.handy.band-auf .ab-leiste
 .ab-buch-cover::after{content:"";position:absolute;inset:0 auto 0 4px;width:1px;background:rgba(255,255,255,.3)}
 .ab-buch-cover b{font-size:10.5px;line-height:1.15;font-weight:800;hyphens:manual;-webkit-hyphens:manual;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .ab-buch-cover small{font-size:7.5px;font-weight:700;opacity:.8;line-height:1.1}
+/* Originalcover (bilder/buecher/<id>.webp): im gleichen Feld wie die gezeichneten Cover, Seitenverhältnis bleibt */
+.ab-buch-cover.bild{background:none;box-shadow:none;padding:0;align-items:center;justify-content:center}
+.ab-buch-cover.bild::after{display:none}
+.ab-buch-cover.bild img{display:block;max-width:100%;max-height:100%;border-radius:2px 4px 4px 2px;box-shadow:0 2px 6px rgba(20,30,40,.22),0 0 0 .5px rgba(20,30,40,.12)}
+.ab-buch-cover.bild.stapel img{border-radius:0;box-shadow:none}
 .ab-buch-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
 .ab-buch-text b{font-size:14.5px;font-weight:700;line-height:1.25}
 .ab-buch-text small{font-size:12px;color:var(--grau);line-height:1.3}
