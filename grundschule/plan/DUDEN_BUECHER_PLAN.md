@@ -94,11 +94,11 @@ Die Szenenbilder der Grammatik erklären etwas (Wartezimmer mit beschrifteten No
 
 ### 5.4 Neue Modi für Rechtschreib-Bausteine (aus `ssf`, nur was fehlt)
 Vor jedem Punkt prüfen, ob der Baustein es schon kann – dann nur Daten ergänzen.
-- [ ] `rechtschreibung` *Verlängern mit Beweis*: Wort → „kommt von“ → verlängerte Form mit Silbenbögen → Kästchen für den Buchstaben (ssf 24); Unterarten Nomen (Mehrzahl), Verb (Grundform), Adjektiv (Vergleichsstufe).
-- [ ] `rechtschreibung` *Ableiten mit Beweis* (ä/e, äu/eu; ssf 28–29) im selben Aufbau.
-- [ ] `wortarten` oder `sortieren` *Nomen-Beweise*: Nomen den Beweisen zuordnen (anfassen · sehen/zählen · fühlen · vorstellen; ssf 20) – als Verbinden und als Tabelle.
-- [ ] `silben` *Mitsprechen*: lange Wörter gliedern, Silbenbögen selbst zeichnen, „Welcher Buchstabe fehlt?“ (ssf 8–14).
-- [ ] `sortieren` *Lernplakat*: Merkwörter nach Merkstelle ordnen (ssf 38–39), als Spalten – die Schlangenform des Buchs nicht nachbauen.
+- [x] (15.12., RS) `rechtschreibung` *Verlängern mit Beweis*: Wort → „kommt von“ → verlängerte Form mit Silbenbögen → Kästchen für den Buchstaben (ssf 24); Unterarten Nomen (Mehrzahl), Verb (Grundform), Adjektiv (Vergleichsstufe).
+- [x] (15.12., RS) `rechtschreibung` *Ableiten mit Beweis* (ä/e, äu/eu; ssf 28–29) im selben Aufbau.
+- [x] (15.12., RS) `sortieren` *Nomen-Beweise* (Verbinden gab es schon: Blatt ssf S. 20 mit `zuordnen`; neu: Tabelle als Modus „Nomen-Beweise“): Nomen den Beweisen zuordnen (anfassen · sehen/zählen · fühlen · vorstellen; ssf 20) – als Verbinden und als Tabelle.
+- [x] (15.12., RS) `silben` *Mitsprechen* = Darstellung „Lange Wörter gliedern“ (S. 12); „Bögen selbst zeichnen“ und Silbenrätsel (S. 14) gab es schon; „Welcher Buchstabe fehlt?“ bewusst weggelassen (kein Buchaufgabentyp in S. 8–14, `fehlertext`/`buchstabensalat` decken S. 10/11 ab): lange Wörter gliedern, Silbenbögen selbst zeichnen, „Welcher Buchstabe fehlt?“ (ssf 8–14).
+- [x] (15.12., RS) `sortieren` *Lernplakat* (Dehnungs-h S. 39, Wortfamilie „Zahl“ S. 38, Merkwörter-Auswahl): Merkwörter nach Merkstelle ordnen (ssf 38–39), als Spalten – die Schlangenform des Buchs nicht nachbauen.
 - [ ] `fehlertext` *Kontrollieren*: Feld „Kontrollschritte“ (Wort für Wort · rückwärts · mit Kontrollkarte) und Verbesserungszeile nach dem Muster des Hefts (ssf 62–68); Fehlerwörter mit Strategie-Zeichen zum Ankreuzen.
 - [ ] `strategien`: System-Feld (E2), Strategie-Zeichen an anderen Rechtschreib-Bausteinen einblendbar (Schalter „Strategie-Zeichen zeigen“).
 - [ ] **Kontrollkarte** (ssf 79) und **Lernkartei-/Merkzettel-Vorlagen** (ssf 36–41): als Karten in der Sammlung von *Rechtschreiben*, Gruppe „Üben und Kontrollieren“ – eigene Gestaltung zum Ausschneiden, Text bearbeitbar.
