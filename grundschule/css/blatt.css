@@ -1638,8 +1638,8 @@ body.ab-dunkel .ab-bib-suche input:not([type=range]):not([type=checkbox]),body.a
 .ab-bib.ordnen .ab-bib-liste [data-ok]{position:relative;border-radius:8px;box-shadow:inset 0 0 0 1px var(--linie)}
 .ab-bib.ordnen .ab-bib-liste [data-ok]:hover{background:var(--flaeche)}
 .ab-bib.ordnen .ab-var-auf{display:none}
-.ab-bib.ordnen .ab-ber>.ab-kat-kopf{pointer-events:auto;cursor:grab;border-radius:7px;margin:8px 0 3px;padding:5px 6px!important;background:var(--flaeche);color:var(--grau)}
-.ab-bib.ordnen .ab-ber>.ab-kat-kopf::after{content:"";margin-left:auto;width:12px;height:8px;flex:none;opacity:.55;background:linear-gradient(currentColor 0 0) 0 0/100% 1.5px no-repeat,linear-gradient(currentColor 0 0) 0 50%/100% 1.5px no-repeat,linear-gradient(currentColor 0 0) 0 100%/100% 1.5px no-repeat}
+.ab-bib.ordnen .ab-fach:not(.ab-fach-extra) .ab-ber>.ab-kat-kopf{pointer-events:auto;cursor:grab;border-radius:7px;margin:8px 0 3px;padding:5px 6px!important;background:var(--flaeche);color:var(--grau)}
+.ab-bib.ordnen .ab-fach:not(.ab-fach-extra) .ab-ber>.ab-kat-kopf::after{content:"";margin-left:auto;width:12px;height:8px;flex:none;opacity:.55;background:linear-gradient(currentColor 0 0) 0 0/100% 1.5px no-repeat,linear-gradient(currentColor 0 0) 0 50%/100% 1.5px no-repeat,linear-gradient(currentColor 0 0) 0 100%/100% 1.5px no-repeat}
 .ab-bib.ordnen .ab-bib-liste [data-ok] .ab-bib-el{pointer-events:none}
 .ab-bib.zieht,.ab-bib.zieht *{cursor:grabbing!important}
 .ab-bib.zieht-ber .ab-ber>.ab-kat-inhalt,.ab-bib.zieht-ber .ab-ber-flat{display:none!important}

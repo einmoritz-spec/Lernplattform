@@ -1298,8 +1298,16 @@ function zuletztMerken(info) {
   bibZul = [r, ...bibZul.filter(x => recKey(x) !== recKey(r))].slice(0, 14); lsSet("abZuletzt", bibZul);
   setTimeout(bibExtraNeu);
 }
+/* Fach eines Eintrags (Favoriten/Zuletzt): dort, wo er in der Liste gerade steht – auch nach eigenem Verschieben */
+const recFach = r => bibOrt.get("r:" + recKey(r)) || (r.preset && bibOrt.get("p:" + r.preset)) || bibOrt.get("t:" + r.typ) || B[r.typ]?.kat || "";
 const extraInhalt = k => {
   const l = k === "fav" ? bibFav : bibZul;
+  if (k === "zul" && l.length) {
+    // nach Fach gruppiert (Reihenfolge wie in der Fächerleiste), im Fach das zuletzt Benutzte zuerst
+    const gr = new Map(); for (const r of l) { const f = recFach(r); if (!gr.has(f)) gr.set(f, []); gr.get(f).push(r); }
+    const reihe = [...gr.keys()].sort((a, b) => (bibFachReihe.indexOf(a) + 1 || 99) - (bibFachReihe.indexOf(b) + 1 || 99));
+    return reihe.map(f => `<div class="ab-kat ab-unterkat ab-ber"><button class="ab-kat-kopf">${IC.pfeil}<em>${esc(bibFachName.get(f) || "Weitere")}</em><span>${gr.get(f).length}</span></button><div class="ab-kat-inhalt">${gr.get(f).map(recEl).join("")}</div></div>`).join("");
+  }
   return l.length ? `<div class="ab-ber-flat">${l.map(recEl).join("")}</div>` : `<p class="ab-bib-leer">${k === "fav" ? "Rechtsklick auf einen Baustein → Zu Favoriten" : "Noch nichts eingefügt"}</p>`;
 };
 function bibExtraNeu() {
@@ -1346,6 +1354,7 @@ const berEls = b => b.items.map(it => mitOk(it.d ? bibEl(it.d) : recKnopf(it.r),
 const ordnung = () => { const o = lsGet("abOrdnung", null); return o && typeof o === "object" ? { f: o.f || [], b: o.b || {}, e: o.e || {}, z: o.z || {} } : { f: [], b: {}, e: {}, z: {} }; };
 const ordnungFrei = () => { const o = ordnung(); return !o.f.length && !Object.keys(o.b).length && !Object.keys(o.e).length && !Object.keys(o.z).length; };
 let bibHeim = new Map(); // Eintrag → Bereich, in dem er ohne eigene Ordnung steht
+let bibOrt = new Map(), bibFachReihe = [], bibFachName = new Map(); // Eintrag → Fach (aktuell), Fächer in Reihenfolge, Fachnamen
 function nachReihe(liste, key, reihe) {
   if (!reihe?.length) return liste;
   const pos = new Map(reihe.map((k, i) => [k, i]));
@@ -1369,7 +1378,10 @@ function ordnungAnwenden(out) {
   }
   for (const b of alleBer) b.items = nachReihe(b.items, it => it.k, O.e[b.id]);
   for (const f of out) f.bereiche = nachReihe(f.bereiche.filter(b => b.items.length), b => b.id, O.b[f.key]);
-  return nachReihe(out.filter(f => f.eigene || f.bereiche.length), f => f.key, O.f);
+  const fertig = nachReihe(out.filter(f => f.eigene || f.bereiche.length), f => f.key, O.f);
+  bibOrt = new Map(); bibFachReihe = fertig.map(f => f.key); bibFachName = new Map(fertig.map(f => [f.key, f.name]));
+  for (const f of fertig) for (const b of f.bereiche) for (const it of b.items) if (!bibOrt.has(it.k)) bibOrt.set(it.k, f.key);
+  return fertig;
 }
 function fachHtml(f) {
   let inhalt;
@@ -1503,7 +1515,7 @@ function ordnenDown(ev) {
   if (!bibOrdnen || ev.button > 0 || ordZug) return;
   const t = ev.target; let art, el;
   if ((el = t.closest(".ab-rail [data-rail]")) && !["fav", "zul"].includes(el.dataset.rail)) art = "fach";
-  else if ((el = t.closest(".ab-bib-liste .ab-ber > .ab-kat-kopf"))) { art = "ber"; el = el.parentElement; }
+  else if ((el = t.closest(".ab-bib-liste .ab-fach:not(.ab-fach-extra) .ab-ber > .ab-kat-kopf"))) { art = "ber"; el = el.parentElement; }
   else if ((el = t.closest(".ab-bib-liste [data-ok]"))) art = "el";
   else return;
   ev.stopPropagation();
