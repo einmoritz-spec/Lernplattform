@@ -14,9 +14,11 @@ const FARBEN = ["#2d6cdf", "#8b5cf6", "#0e9384", "#d97706", "#e5484d", "#22a35a"
 const hash = t => { let h = 7; for (const ch of String(t)) h = (h * 31 + ch.charCodeAt(0)) % 100003; return h; };
 const stabil = a => [...a].sort((x, y) => hash(x) - hash(y) || String(x).localeCompare(y));
 const zeilenVon = t => String(t || "").split("\n").map(s => s.trim()).filter(Boolean);
-const wsBox = (y, woerter, c, label = "Wortspeicher: ") => {
+const wsBox = (y, woerter, c, label = "Wortspeicher: ", farben = null) => {
   const s = satz([{ t: label, b: true }, { t: woerter.join(" · ") }], { w: c.w - 6, size: c.size * .9, fam: c.fam, x0: 3, y0: y + 2.5 });
-  return { svg: S.rect(0, y, c.w, s.h + 5, { fill: "#fff8de", farbe: "#e0a400", d: .35, rx: 2 }) + s.svg, h: s.h + 8 };
+  /* farben: { fuell, rand } passend zum Baustein (z. B. Farbfamilie des Kreislaufs); ohne Angabe das übliche Gelb */
+  const f = farben || { fuell: "#fff8de", rand: "#e0a400" };
+  return { svg: S.rect(0, y, c.w, s.h + 5, { fill: f.fuell, farbe: f.rand, d: .35, rx: 2 }) + s.svg, h: s.h + 8 };
 };
 /* ---------- Kurze Schreibfelder (auch für andere Bausteine: AB.kurzFeld, AB.teileFuer, AB.nrKasten) ----------
    art: "4"/"5" einfache Linie, "k5"/"k7" kariert (jede Schreibzeile zwei Kästchen hoch), "0" frei (Kasten ohne Linien),
@@ -179,12 +181,27 @@ const KREIS = {
 };
 const stationen = d => d.vorlage === "eigen" ? String(d.eigenSt || "").split(",").map(s => s.trim()).filter(Boolean) : (KREIS[d.vorlage] || KREIS.wasser).st;
 const PFEIL = "#8f9ba7";
+/* Farbfamilien: Ränder von hell nach kräftig, Füllung ein sehr heller Ton davon; Pfeile und Titel gedeckt */
+const FAMILIEN = {
+  salbei: { name: "Grün", von: "#a9c9a4", bis: "#4e8461", pfeil: "#8aa290", titel: "#6f8a76" },
+  blau: { name: "Blau", von: "#a9c6e3", bis: "#3f6e9c", pfeil: "#8b9db0", titel: "#6b8096" },
+  rose: { name: "Rot (Altrosa)", von: "#e8b8c2", bis: "#a45a6d", pfeil: "#b0979d", titel: "#937a81" },
+  gelb: { name: "Gelb", von: "#efd58a", bis: "#b08430", pfeil: "#ad9e78", titel: "#8f8058" },
+};
+const hexMix = (a, b, t) => "#" + [0, 2, 4].map(k => Math.round(parseInt(a.slice(1 + k, 3 + k), 16) * (1 - t) + parseInt(b.slice(1 + k, 3 + k), 16) * t).toString(16).padStart(2, "0")).join("");
+function farbVerlauf(fam, n) {
+  const F = FAMILIEN[fam];
+  if (!F) return { rand: Array(n).fill("#5b6670"), fuell: Array(n).fill("#fff"), pfeil: "#8a939d", titel: G };
+  const rand = [...Array(n).keys()].map(i => hexMix(F.von, F.bis, n > 1 ? i / (n - 1) : .5));
+  return { rand, fuell: rand.map(r => hexMix(r, "#ffffff", .88)), pfeil: F.pfeil, titel: F.titel };
+}
+Object.assign(AB, { farbVerlauf, FARBFAMILIEN: FAMILIEN });
 /* gerader Pfeil von Kasten a nach Kasten b (Mittelpunkte, halbe Maße), an den Kastenrändern gekürzt */
-function kastenPfeil(a, b, hw, hh, m = 2) {
+function kastenPfeil(a, b, hw, hh, m = 2, farbe = PFEIL) {
   const dx = b[0] - a[0], dy = b[1] - a[1], aus = () => Math.min(Math.abs(dx) > 1e-6 ? (hw + m) / Math.abs(dx) : 1e9, Math.abs(dy) > 1e-6 ? (hh + m) / Math.abs(dy) : 1e9);
   const t1 = aus(), t2 = 1 - aus(); if (t2 - t1 < .02) return "";
   const p1 = [a[0] + dx * t1, a[1] + dy * t1], p2 = [a[0] + dx * t2, a[1] + dy * t2], ang = Math.atan2(dy, dx), s2 = 2;
-  return S.linie(p1[0], p1[1], p2[0], p2[1], { farbe: PFEIL, d: .5 }) + S.pfad(`M${r2(p2[0] - s2 * Math.cos(ang - .5))} ${r2(p2[1] - s2 * Math.sin(ang - .5))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] - s2 * Math.cos(ang + .5))} ${r2(p2[1] - s2 * Math.sin(ang + .5))}`, { farbe: PFEIL, d: .5 });
+  return S.linie(p1[0], p1[1], p2[0], p2[1], { farbe, d: .5 }) + S.pfad(`M${r2(p2[0] - s2 * Math.cos(ang - .5))} ${r2(p2[1] - s2 * Math.sin(ang - .5))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] - s2 * Math.cos(ang + .5))} ${r2(p2[1] - s2 * Math.sin(ang + .5))}`, { farbe, d: .5 });
 }
 /* Kreis (Ellipse) für n Kästen bw × bh, Start oben, im Uhrzeigersinn.
    Gesucht werden die kleinsten Radien, bei denen sich keine Kästen berühren und zwischen Nachbarn ein sichtbarer Bogenpfeil bleibt. */
@@ -223,11 +240,12 @@ function kreisPlan(n, ws, hs, wMax) {
 baustein("kreislauf", {
   name: "Kreislauf", kat: "sache", such: "kreislauf wasserkreislauf entwicklung metamorphose lebenszyklus jahreszeiten pflanze frosch laich kaulquappe schmetterling reihenfolge",
   ic: "M20 12a8 8 0 1 1-2.5-5.8M20 4v4h-4",
-  neu: () => ({ anw: "Schreibe die Stationen in die Kästchen.", vorlage: "schmetterling", modus: "beschriften", wortspeicher: true, mitte: true, mix: [], lin: "4" }),
+  neu: () => ({ anw: "Schreibe die Stationen in die Kästchen.", vorlage: "schmetterling", modus: "beschriften", wortspeicher: true, mitte: true, farbig: true, farbe: "salbei", mix: [], lin: "4" }),
   f: [{ t: "wahl", k: "vorlage", l: "Kreislauf", o: Object.entries(KREIS).map(([k, v]) => [k, v.name]), gen: true },
     { t: "text", k: "eigenSt", l: "Stationen (mit Komma, 3–8)", wenn: d => d.vorlage === "eigen", gen: true },
     { t: "wahl", k: "modus", l: "Aufbau", o: [["beschriften", "Kästchen beschriften"], ["nummern", "Reihenfolge nummerieren"]] },
     { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "nummern" }, { t: "an", k: "mitte", l: "Titel in der Mitte", wenn: d => d.vorlage !== "eigen" },
+    { t: "an", k: "farbig", l: "Farbig", standard: true }, { t: "wahl", k: "farbe", l: "Farben", o: Object.entries(FAMILIEN).map(([k, v]) => [k, v.name]), wenn: d => d.farbig !== false },
     { t: "wuerfel", l: "Anordnung mischen", wenn: d => d.modus === "nummern" }, { t: "lin", k: "lin", l: "Schreiblinien", wenn: d => d.modus !== "nummern" }],
   gen(d) { const n = stationen(d).length; d.mix = mischen([...Array(n).keys()]); if (n > 2 && d.mix.every((v, i) => v === i)) d.mix.push(d.mix.shift()); },
   render(d, c) {
@@ -237,87 +255,139 @@ baustein("kreislauf", {
     const nummern = d.modus === "nummern", pos = nummern ? (d.mix && d.mix.length === n ? d.mix : [...Array(n).keys()]) : [...Array(n).keys()];
     const art = kurzArt(d, c), probe = kurzFeld(art, 40, 1, c, { probe: true }), sz = probe.size, pad = 1.6, nrW = 7;
     const oz = { ...o, size: c.size * .9 };
-    /* Inhalt eines Kastens bei Breite bw: Zeilen der Musterlösung bzw. des Textes */
-    const zeilenBei = bw => nummern ? st.map(t => teileFuer(t, bw - 2 * pad - nrW - 1, oz.size, c.fam)) : st.map(t => teileFuer(t, bw - 2 * pad - (probe.x0 || 0) - 1.5, sz, c.fam));
-    const hoeheBei = zr => nummern ? zr * K(c) * .9 * 1.25 + 2 * pad + 1 : kurzFeld(art, 30, zr, c, { probe: true }).h + 2 * pad;
-    const wortMax = Math.max(...st.flatMap(t => t.split(/\s+/)).map(w => txtBreite(w, nummern ? oz : { fam: c.fam, size: sz })));
-    const zeileMax = Math.max(...st.map(t => txtBreite(t, nummern ? oz : { fam: c.fam, size: sz })));
     const extra = 2 * pad + (nummern ? nrW + 1 : (probe.x0 || 0) + 2.5);
-    /* Kastenbreiten durchprobieren: von „alles in einer Zeile“ bis „längstes Wort“; die niedrigste Anordnung gewinnt */
-    const bwMin = Math.max(wortMax + extra, 30), bwMax = Math.max(bwMin, Math.min(zeileMax + extra, c.w * .44));
-    let plan = null;
-    for (let k = 0; k <= 6; k++) {
-      const bw = bwMax - (bwMax - bwMin) * k / 6, tl = zeilenBei(bw), zr = Math.max(1, ...tl.map(x => x.length)), bh = hoeheBei(zr);
-      /* jeder Kasten nur so breit, wie seine Zeilen es brauchen (mindestens 30 mm zum Schreiben) */
-      const of = nummern ? oz : { fam: c.fam, size: sz }, bws = tl.map(z => Math.min(bw, Math.max(bwMin, Math.max(...z.map(x => txtBreite(x, of))) + extra)));
-      const wAn = i => bws[nummern ? pos[i] : i];
-      const kp = kreisPlan(n, pos.map((w0, i) => wAn(i)), pos.map((w0, i) => hoeheBei(tl[nummern ? w0 : i].length)), c.w);
-      if (kp) kp.bws = pos.map((w0, i) => wAn(i));
-      /* weniger Zeilen je Kasten sind ruhiger: jede zusätzliche Zeile zählt wie 6 mm mehr Höhe */
-      if (kp) kp.wert = kp.kosten + zr * 6;
-      if (kp && (!plan || kp.wert < plan.kp.wert - .5)) plan = { bw, bh, tl, zr, kp };
+    /* Layouts durchprobieren (Kreis, Schleife in zwei Reihen, zwei Spalten), jeweils mit normaler oder etwas kleinerer Schrift.
+       Bedingungen: höchstens zwei Zeilen je Kasten, normale Wörter nie getrennt. Gewinner: niedrigste, ruhigste Anordnung. */
+    const ofS = s => nummern ? { ...oz, size: oz.size * s } : { fam: c.fam, size: sz * s };
+    const innenW = bw => bw - extra;
+    const zeilenBei = (bw, s) => st.map(t => teileFuer(t, innenW(bw), ofS(s).size, c.fam));
+    const hoeheBei = (zr, s = 1) => nummern ? zr * K(c) * .9 * s * 1.25 + 2 * pad + 1 : kurzFeld(art, 30, zr, c, { probe: true }).h + 2 * pad;
+    const breiteVon = (z, s) => Math.max(...z.map(x => txtBreite(x, ofS(s)))) + extra;
+    const amOrt = (arr, i) => arr[nummern ? pos[i] : i];
+    const kandidaten = [];
+    for (const s of [1, .9, .8, .72]) {
+      const wortMax = Math.max(...st.flatMap(t => t.split(/\s+/)).map(w => txtBreite(w, ofS(s)))), zeileMax = Math.max(...st.map(t => txtBreite(t, ofS(s))));
+      const bwMin = Math.max(wortMax + extra, 28), strafe = (1 - s) * 140;
+      if (bwMin > c.w * .9) continue;
+      /* a) Kreis: Kasten nur so breit wie nötig, Obergrenze für die Zeilenlänge durchprobieren */
+      const bwMax = Math.max(bwMin, Math.min(zeileMax + extra, c.w * .5));
+      for (let k = 0; k <= 6; k++) {
+        const cap = bwMax - (bwMax - bwMin) * k / 6, tl = zeilenBei(cap, s), zr = Math.max(...tl.map(x => x.length));
+        if (zr > 2) continue;
+        const bws = tl.map(z => Math.min(cap, Math.max(bwMin, breiteVon(z, s)))), hs = tl.map(z => hoeheBei(z.length, s));
+        const kp = kreisPlan(n, pos.map((_, i) => amOrt(bws, i)), pos.map((_, i) => amOrt(hs, i)), c.w);
+        if (kp) kandidaten.push({ typ: "kreis", s, tl, kp, BW: pos.map((_, i) => amOrt(bws, i)), wert: kp.kosten + zr * 6 + strafe });
+      }
+      /* b) Schleife: oben nach rechts, unten zurück nach links */
+      if (n >= 4) {
+        const t = Math.ceil(n / 2), b = n - t, gx = 7, gy = 8, bw = Math.min((c.w - (t - 1) * gx) / t, Math.max(bwMin, zeileMax + extra));
+        if (bw >= bwMin) {
+          const tl = zeilenBei(bw, s), zr = Math.max(...tl.map(x => x.length));
+          if (zr <= 2) {
+            const bws = tl.map(z => Math.min(bw, Math.max(bwMin, breiteVon(z, s)))), BWo = pos.map((_, i) => amOrt(bws, i)), hI = i => hoeheBei(amOrt(tl, i).length, s);
+            const h0 = Math.max(...[...Array(t).keys()].map(hI)), h1 = Math.max(...[...Array(b).keys()].map(j => hI(t + j)));
+            const breite = t * bw + (t - 1) * gx, x0 = (c.w - breite) / 2, xc = k2 => x0 + bw / 2 + k2 * (bw + gx);
+            const P = [...[...Array(t).keys()].map(k2 => [xc(k2), h0 / 2]), ...[...Array(b).keys()].map(j => [xc(b - 1 - j + (b < t ? .5 : 0)), h0 + gy + h1 / 2])];
+            kandidaten.push({ typ: "schleife", s, tl, P, BW: BWo, h: h0 + gy + h1, wert: h0 + gy + h1 + breite * .35 + zr * 6 + strafe + 4 });
+          }
+        }
+      }
+      /* c) Rundweg in zwei Spalten (für schmale Breite): oben links Start, rechts hinunter, links wieder hinauf; gleich breite Kästen, Reihen gleich hoch */
+      if (n >= 5) {
+        const r = Math.ceil(n / 2), gx = 9, gy = 6, bw = Math.min((c.w - gx) / 2, Math.max(bwMin, zeileMax + extra));
+        if (bw >= bwMin) {
+          const tl = zeilenBei(bw, s), zr = Math.max(...tl.map(x => x.length));
+          if (zr <= 3) {
+            const reihe = i => i === 0 ? 0 : i <= r ? i - 1 : n - i, spalte = i => i >= 1 && i <= r ? 1 : 0;
+            const hI2 = i => hoeheBei(amOrt(tl, i).length, s), rh = [...Array(r).keys()].map(k2 => Math.max(...[...Array(n).keys()].filter(i => reihe(i) === k2).map(hI2)));
+            const yR = k2 => rh.slice(0, k2).reduce((a2, x) => a2 + x + gy, 0) + rh[k2] / 2, h = rh.reduce((a2, x) => a2 + x, 0) + gy * (r - 1);
+            const x0 = (c.w - 2 * bw - gx) / 2;
+            kandidaten.push({ typ: "spalten", s, tl, P: [...Array(n).keys()].map(i => [x0 + bw / 2 + spalte(i) * (bw + gx), yR(reihe(i))]), BW: pos.map(() => bw), h, wert: h + (2 * bw + gx) * .35 + zr * 6 + strafe + 6 });
+          }
+        }
+      }
+      if (false) {
+        const tS = Math.ceil(n / 2), gy = 6, bw = (c.w - 12) / 2;
+        if (bw >= bwMin) {
+          const tl = zeilenBei(bw, s), zr = Math.max(...tl.map(x => x.length));
+          if (zr <= 2) {
+            const r = tS, b = n - 1 - r, reihe = [0, ...[...Array(r).keys()]];
+            for (let j = 0; j < b; j++) reihe.push(b === r - 1 ? r - 1 - j : Math.round(r - 1 - j * (r - 2) / Math.max(1, b - 1)));
+            const hI = i => hoeheBei(amOrt(tl, i).length, s), rh = [...Array(r).keys()].map(k2 => Math.max(...reihe.map((q, i) => q === k2 ? hI(i) : 0)));
+            const yR = k2 => rh.slice(0, k2).reduce((a2, x) => a2 + x + gy, 0) + rh[k2] / 2, h = rh.reduce((a2, x) => a2 + x, 0) + gy * (r - 1);
+            kandidaten.push({ typ: "spalten", s, tl, P: reihe.map((k2, i) => [i === 0 || i > r ? bw / 2 : c.w - bw / 2, yR(k2)]), BW: pos.map(() => bw), h, wert: h + c.w * .35 + zr * 6 + strafe + 10 });
+          }
+        }
+      }
     }
-    let svg = "", P, bw, bh, tl, zr, hoehe, kp = null, BW = null;
-    /* Ausweichlösung: Rundweg in zwei Spalten (rechts hinunter, links zurück); Zeilenhöhe je nach den Kästen der Zeile */
-    const rundweg = () => {
-      const t = Math.ceil(n / 2), gy = 6, bwR = (c.w - 12) / 2, tlR = zeilenBei(bwR), r = t, b = n - 1 - r;
-      const reihe = [0, ...[...Array(r).keys()]]; for (let j = 0; j < b; j++) reihe.push(b === r - 1 ? r - 1 - j : Math.round(r - 1 - j * (r - 2) / Math.max(1, b - 1)));
-      const hI = i => hoeheBei(tlR[nummern ? pos[i] : i].length), rh = [...Array(r).keys()].map(k => Math.max(...reihe.map((q, i) => q === k ? hI(i) : 0)));
-      const yR = k => rh.slice(0, k).reduce((a2, x) => a2 + x + gy, 0) + rh[k] / 2;
-      const PR = reihe.map((k, i) => [i === 0 || i > r ? bwR / 2 : c.w - bwR / 2, yR(k)]);
-      return { bw: bwR, tl: tlR, zr: Math.max(1, ...tlR.map(x => x.length)), P: PR, h: rh.reduce((a2, x) => a2 + x, 0) + gy * (r - 1) };
-    };
-    const rw = n > 4 ? rundweg() : null;
-    /* Kreis, solange er nicht viel höher wird als der Rundweg */
-    if (plan && rw && plan.kp.h > rw.h * 1.4) plan = null;
-    if (plan) {
-      ({ bw, bh, tl, zr, kp } = plan); BW = kp.bws; const cx = c.w / 2, cy = kp.ry + bh / 2;
-      P = kp.P.map(p => [cx + p[0], cy + p[1]]); hoehe = kp.h;
-      /* Bogenpfeile entlang des Kreises */
-      const hI = i => hoeheBei(tl[nummern ? pos[i] : i].length), aus = (q, i, m = 1.6) => Math.abs(q[0] - P[i][0]) > BW[i] / 2 + m || Math.abs(q[1] - P[i][1]) > hI(i) / 2 + m;
+    kandidaten.sort((a, b) => a.wert - b.wert);
+    /* der Kreis ist die schönste Form: er gewinnt, solange er nicht deutlich höher ist als die beste andere Anordnung */
+    { const kr = kandidaten.find(k => k.typ === "kreis"), an = kandidaten.find(k => k.typ !== "kreis");
+      if (kr && an && kandidaten[0] !== kr && kr.kp.h <= Math.max(an.h * 1.3, c.w * .55)) kandidaten.unshift(kr); }
+    let L0 = kandidaten[0];
+    if (!L0) { // nichts passt ohne Trennung: zwei Spalten mit kleiner Schrift, wie es geht
+      const s = .8, bw = (c.w - 12) / 2, tl = zeilenBei(bw, s), r = Math.ceil(n / 2), gy = 6, hI = i => hoeheBei(amOrt(tl, i).length, s);
+      const P = []; let yl = 0, yr = 0; const hm = Math.max(...pos.map((_, i) => hI(i)));
+      for (let i = 0; i < n; i++) { const rechts = i >= 1 && i <= r; P.push([rechts ? c.w - bw / 2 : bw / 2, 0]); }
+      for (let k2 = 0; k2 < n; k2++) P[k2][1] = k2 === 0 ? hm / 2 : k2 <= r ? hm / 2 + (k2 - 1) * (hm + gy) : hm / 2 + (n - k2) * (hm + gy);
+      void yl; void yr;
+      L0 = { typ: "spalten", s, tl, P, BW: pos.map(() => bw) };
+    }
+    const s0 = L0.s, tl = L0.tl, BW = L0.BW, P0 = L0.P || null, szS = sz * s0, ozS = { ...oz, size: oz.size * s0 };
+    const hI = i => hoeheBei(amOrt(tl, i).length, s0);
+    /* Farben: ruhiger Verlauf einer Farbfamilie (Rand kräftiger als die Füllung) oder schwarz/grau */
+    const FV = farbVerlauf(d.farbig === false ? null : d.farbe || "salbei", n), pfeilF = FV.pfeil;
+    let svg = "", P;
+    if (L0.typ === "kreis") {
+      const kp = L0.kp, cx = c.w / 2, cy = 0;
+      P = kp.P.map(p => [cx + p[0], cy + p[1]]);
+      const aus = (q, i, m = 1.6) => Math.abs(q[0] - P[i][0]) > BW[i] / 2 + m || Math.abs(q[1] - P[i][1]) > hI(i) / 2 + m;
       kp.B.forEach((b0, i) => {
         const j = (i + 1) % n, pt = t => [cx + kp.R * Math.cos(t), cy + kp.ry * Math.sin(t)], a1 = kp.P[i][2], a2 = a1 + 2 * Math.PI / n;
         let t1 = null, t2 = null; for (let k = 0; k <= 160; k++) { const t = a1 + (a2 - a1) * k / 160, q = pt(t); if (aus(q, i) && aus(q, j)) { if (t1 == null) t1 = t; t2 = t; } }
         if (t1 == null) return;
-        const p1 = pt(t1), p2 = pt(t2);
-        const ang = Math.atan2(kp.ry * Math.cos(t2), -kp.R * Math.sin(t2)), s2 = 2;
-        svg += S.pfad(`M${r2(p1[0])} ${r2(p1[1])}A${r2(kp.R)} ${r2(kp.ry)} 0 0 1 ${r2(p2[0])} ${r2(p2[1])}`, { farbe: PFEIL, d: .5 });
-        svg += S.pfad(`M${r2(p2[0] + s2 * Math.cos(ang + 2.6))} ${r2(p2[1] + s2 * Math.sin(ang + 2.6))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] + s2 * Math.cos(ang - 2.6))} ${r2(p2[1] + s2 * Math.sin(ang - 2.6))}`, { farbe: PFEIL, d: .5 });
+        const p1 = pt(t1), p2 = pt(t2), ang = Math.atan2(kp.ry * Math.cos(t2), -kp.R * Math.sin(t2)), s2 = 2;
+        svg += S.pfad(`M${r2(p1[0])} ${r2(p1[1])}A${r2(kp.R)} ${r2(kp.ry)} 0 0 1 ${r2(p2[0])} ${r2(p2[1])}`, { farbe: pfeilF, d: .5 });
+        svg += S.pfad(`M${r2(p2[0] + s2 * Math.cos(ang + 2.6))} ${r2(p2[1] + s2 * Math.sin(ang + 2.6))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] + s2 * Math.cos(ang - 2.6))} ${r2(p2[1] + s2 * Math.sin(ang - 2.6))}`, { farbe: pfeilF, d: .5 });
       });
       /* Titel in der Mitte, nur wenn er frei Platz hat */
       if (d.mitte !== false && d.vorlage !== "eigen" && KREIS[d.vorlage]) {
-        const innenW = 2 * kp.R - Math.max(BW[Math.round(n / 4) % n], BW[Math.round(3 * n / 4) % n]) - 6, innenH = 2 * kp.ry - bh - 4, ot = { fam: c.fam, size: c.size * .85, b: true, farbe: G };
-        if (innenW > 18 && innenH > K(c) * 1.4) {
-          const z = teileFuer(KREIS[d.vorlage].name, innenW, ot.size, c.fam), lh = K(c) * 1.05;
-          if (z.length * lh < innenH && z.every(t => txtBreite(t, ot) <= innenW)) z.forEach((t, j) => { svg += txt(cx, cy + (j - (z.length - 1) / 2) * lh + K(c) * .3, t, { ...ot, anchor: "mitte" }); });
+        const iw = Math.min(...P.map((p, i) => Math.abs(p[0] - cx) > 2 ? Math.abs(p[0] - cx) - BW[i] / 2 : 1e9)) * 2 - 6;
+        const ih = Math.min(...P.map((p, i) => Math.abs(p[1] - cy) > 2 ? Math.abs(p[1] - cy) - hI(i) / 2 : 1e9)) * 2 - 4, ot = { fam: c.fam, size: c.size * .85, b: true, farbe: FV.titel };
+        if (iw > 18 && ih > K(c) * 1.4) {
+          const z = teileFuer(KREIS[d.vorlage].name, iw, ot.size, c.fam), lh = K(c) * 1.05;
+          if (z.length * lh < ih && z.every(t => txtBreite(t, ot) <= iw)) z.forEach((t, j) => { svg += txt(cx, cy + (j - (z.length - 1) / 2) * lh + K(c) * .3, t, { ...ot, anchor: "mitte" }); });
         }
       }
     } else {
-      const R0 = rw || rundweg(); ({ bw, tl, zr } = R0); P = R0.P; hoehe = R0.h; bh = hoeheBei(zr);
-      for (let i = 0; i < n; i++) { const j = (i + 1) % n, hi = hoeheBei(tl[nummern ? pos[i] : i].length), hj = hoeheBei(tl[nummern ? pos[j] : j].length);
-        svg += kastenPfeil(P[i], P[j], bw / 2, Math.max(hi, hj) / 2, 1.2); }
+      P = P0;
+      for (let i = 0; i < n; i++) { const j = (i + 1) % n; svg += kastenPfeil(P[i], P[j], Math.max(BW[i], BW[j]) / 2, Math.max(hI(i), hI(j)) / 2, 1.4, pfeilF); }
     }
-    /* Kästen: abgerundet, dezenter farbiger Rand, darin eine (bzw. zwei) Schreibzeilen */
+    /* Kästen: abgerundet, Rand etwas kräftiger als die Füllung, darin eine (bzw. zwei) Schreibzeilen */
     for (let i = 0; i < n; i++) {
-      const zi = nummern ? tl[pos[i]].length : tl[i].length, bhi = hoeheBei(zi), bwi = BW ? BW[i] : bw, [px, py] = P[i], x = px - bwi / 2, y = py - bhi / 2, f = FARBEN[i % FARBEN.length];
-      svg += `<rect x="${r2(x)}" y="${r2(y)}" width="${r2(bwi)}" height="${r2(bhi)}" rx="2.2" fill="${f}" fill-opacity=".06" stroke="${f}" stroke-width=".5"/>`;
+      const zi = amOrt(tl, i).length, bhi = hI(i), bwi = BW[i], [px, py] = P[i], x = px - bwi / 2, y = py - bhi / 2;
+      svg += `<rect x="${r2(x)}" y="${r2(y)}" width="${r2(bwi)}" height="${r2(bhi)}" rx="2.2" fill="${FV.fuell[i]}" stroke="${FV.rand[i]}" stroke-width=".5"/>`;
       if (nummern) {
-        const wer = pos[i], z = tl[wer], lh = K(c) * .9 * 1.25;
-        z.forEach((t, j) => svg += txt(x + pad, py - (z.length - 1) * lh / 2 + j * lh + K(c) * .9 * .33, t, oz));
+        const wer = pos[i], z = tl[wer], lh = K(c) * .9 * s0 * 1.25;
+        z.forEach((t, j) => svg += txt(x + pad, py - (z.length - 1) * lh / 2 + j * lh + K(c) * .9 * s0 * .33, t, ozS));
         const nx = x + bwi - pad - nrW / 2 + .5;
         svg += S.kreis(nx, py, 2.8, { farbe: FARBE.tinte, d: .35, fill: "#fff" });
         if (c.loes) svg += txt(nx, py + K(c) * .28, String(wer + 1), { ...o, size: c.size * .8, farbe: L, anchor: "mitte", b: true });
       } else {
         const Lz = kurzFeld(art, bwi - 2 * pad, zi, c, { ohneRahmen: true });
         svg += g(x + pad, y + pad, Lz.svg);
-        if (c.loes) tl[i].forEach((tt, j) => { svg += txt(x + pad + (Lz.x0 || 0) + 1, y + pad + Lz.grund[j], tt, { fam: c.fam, size: sz, farbe: L }); });
+        if (c.loes) tl[i].forEach((tt, j) => { svg += txt(x + pad + (Lz.x0 || 0) + 1, y + pad + Lz.grund[j], tt, { fam: c.fam, size: szS, farbe: L }); });
       }
     }
-    /* tatsächliche Ober- und Unterkante (Kästen sind unterschiedlich hoch): oben und unten keinen Leerraum lassen */
-    const hz = i => hoeheBei(nummern ? tl[pos[i]].length : tl[i].length) / 2, oben = Math.min(...P.map((p, i) => p[1] - hz(i))), unten = Math.max(...P.map((p, i) => p[1] + hz(i)));
-    svg = g(0, -oben, svg); hoehe = unten - oben;
+    /* tatsächliche Ober- und Unterkante: oben und unten keinen Leerraum lassen */
+    const oben = Math.min(...P.map((p, i) => p[1] - hI(i) / 2)), unten = Math.max(...P.map((p, i) => p[1] + hI(i) / 2));
+    svg = g(0, -oben, svg); const hoehe = unten - oben;
     let h = hoehe + 3;
-    if (!nummern && d.wortspeicher !== false) { const ws = wsBox(h, stabil(st), c); svg += ws.svg; h += ws.h; }
+    if (!nummern && d.wortspeicher !== false) {
+      /* Wortspeicher in der Farbfamilie des Kreislaufs (aus: grau) */
+      const wf = d.farbig === false ? { fuell: "#f4f5f6", rand: "#9aa3ab" } : { fuell: hexMix(FV.rand[0], "#ffffff", .9), rand: FV.rand[Math.floor((n - 1) / 2)] };
+      const ws = wsBox(h, stabil(st), c, undefined, wf); svg += ws.svg; h += ws.h;
+    }
     return { h: h - 3, svg, br: [] };
   },
 });

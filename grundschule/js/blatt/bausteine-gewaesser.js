@@ -96,8 +96,12 @@ const LRM = {
   F: ["Fluss", "#2566b0", "#e2ebf6", '<path d="M2 7.5c3 0 3-3 6-3s3 6 6 6 2-3 4-3"/><path d="M2 14.5c3 0 3-3 6-3s3 6 6 6 2-3 4-3"/><path d="M19 11h3.5m-2-2 2 2-2 2"/>'],
   M: ["Meer", "#1d4f91", "#e1e8f3", '<path d="M2 18c2.5 0 3.5-1.5 5-1.5S9.5 18 12 18s3.5-1.5 5-1.5 2.5 1.5 5 1.5"/><path d="M3 14c1-5 5-9 10-9 4 0 6 3 4.5 5.5-1 1.6-3.5 1.6-4-.5"/>'],
 };
+/* Farben abschaltbar: GRAU = true zeichnet die Lebensraum-Marken und Spaltenköpfe in Grau (druckerfreundlich) */
+let GRAU = false;
+const LRF = (code, k) => GRAU ? (k === 1 ? "#7d868f" : "#f1f3f4") : LRM[code][k];
 function lrSym(code, x, y, gr) {
-  const m = LRM[code]; if (!m) return "";
+  const m0 = LRM[code]; if (!m0) return "";
+  const m = [m0[0], LRF(code, 1), LRF(code, 2), m0[3]];
   return `<rect x="${r2(x)}" y="${r2(y)}" width="${r2(gr)}" height="${r2(gr)}" rx="${r2(gr * .28)}" fill="${m[2]}"/><g transform="translate(${r2(x + gr * .12)} ${r2(y + gr * .12)}) scale(${r2(gr * .76 / 24 * 1000) / 1000})" fill="none" stroke="${m[1]}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${m[3]}</g>`;
 }
 /* Symbole nebeneinander, mittig um cx */
@@ -196,6 +200,7 @@ baustein("werlebtwo", {
     { t: "wahl", k: "gruppe", l: "Gruppe", o: GRUPPEN, gen: true },
     { t: "wahl", k: "zeige", l: "Zeigen", o: [["beides", "Foto und Name"], ["bild", "Nur Foto"], ["wort", "Nur Name"]], gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 16, gen: true },
+    { t: "an", k: "farbig", l: "Farbig", standard: true },
     { t: "wuerfel", l: "Neu mischen" },
     auswahlFeld(d => wlwPool(d).map(a => [a.id, a.name]).sort((a, b) => a[1].localeCompare(b[1], "de"))),
     { t: "an", k: "fest", l: "Auswahl beim Mischen behalten", gen: true },
@@ -214,6 +219,7 @@ baustein("werlebtwo", {
     ANW_SYM(d, WLW_ANW, WLW_SYM, a, m[3]);
   },
   render(d, c) {
+    GRAU = d.farbig === false;
     if (!d.items?.length) this.gen(d); else auswahlRender(d);
     const A = tpw(), l = d.items.map(id => A.get(id)).filter(Boolean);
     if (!l.length) return { h: 10, svg: txt(0, 6, "Keine passenden Arten.", { fam: c.fam, size: c.size * .85, farbe: FARBE.grau }), br: [] };
@@ -260,8 +266,8 @@ const WLW_R = {
     const zeilenN = nummern ? Math.max(...sp.map((_, q) => nrZ(q))) + 1 : Math.max(2, Math.max(...inh.map(x => x.length)) + 1);
     const bodyH = nummern ? (karo ? zeilenN * 2 * kz : zeilenN * fsz(c) * 1.9 + 3) : KF(d, c, cw - 4, zeilenN, { probe: true }).h;
     sp.forEach((s, q) => {
-      const x = q * (cw + gap), farbe = LRM[s[2][0]][1], yb = y + kh + 2;
-      svg += S.rect(x, y, cw, kh + bodyH + 4, { farbe, d: .45, rx: 2 }) + `<rect x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(kh)}" rx="2" fill="${LRM[s[2][0]][2]}"/>`;
+      const x = q * (cw + gap), farbe = LRF(s[2][0], 1), yb = y + kh + 2;
+      svg += S.rect(x, y, cw, kh + bodyH + 4, { farbe, d: .45, rx: 2 }) + `<rect x="${r2(x)}" y="${r2(y)}" width="${r2(cw)}" height="${r2(kh)}" rx="2" fill="${LRF(s[2][0], 2)}"/>`;
       svg += lrSyms(s[2], x + cw / 2, y + 1.5, symH) + g(x + 1.5, y + symH + 2.8, kt[q].svg);
       if (!nummern) {
         const Lz = KF(d, c, cw - 4, zeilenN, { ohneRahmen: true }); svg += g(x + 2, yb, Lz.svg);
@@ -297,7 +303,7 @@ const WLW_R = {
     const kh = symH + 1.2 + fsz(c) * 2.3, schritt = Math.max(kh + 4, H / sp.length), y0 = Math.max(0, (H - schritt * sp.length) / 2);
     const ziel = sp.map((s, q) => {
       const yy = y0 + q * schritt + (schritt - kh) / 2, my = yy + kh / 2;
-      svg += `<rect x="${r2(rx)}" y="${r2(yy)}" width="${r2(rw)}" height="${r2(kh)}" rx="2" fill="${LRM[s[2][0]][2]}"/>` + lrSyms(s[2], rx + rw / 2, yy + 1.2, symH);
+      svg += `<rect x="${r2(rx)}" y="${r2(yy)}" width="${r2(rw)}" height="${r2(kh)}" rx="2" fill="${LRF(s[2][0], 2)}"/>` + lrSyms(s[2], rx + rw / 2, yy + 1.2, symH);
       const t = satz(s[1], { w: rw - 2, fam: c.fam, size: c.size * .9, align: "mitte", lh: 1.05, b: true, x0: 0, y0: 0 }); svg += g(rx + 1, yy + symH + 2, t.svg);
       svg += punkt(dx2, my); return my;
     });
@@ -606,6 +612,8 @@ baustein("flusslauf", {
     { t: "wahl", k: "modus", l: "Aufgabe", o: FL_MODI.map(m => [m[0], m[1]]), gen: true },
     { t: "an", k: "ende", l: "Mit Quelle und Mündung", gen: true, wenn: d => ["ordnen", "nummern", "merkmale"].includes(d.modus) },
     { t: "an", k: "speicher", l: "Wortspeicher", wenn: d => d.modus === "ordnen" },
+    { t: "an", k: "farbig", l: "Farbig", standard: true, wenn: d => d.modus === "ordnen" },
+    { t: "wahl", k: "farbe", l: "Farben", o: Object.entries(AB.FARBFAMILIEN || {}).map(([k, v]) => [k, v.name]), wenn: d => d.modus === "ordnen" && d.farbig !== false },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 16, gen: true, wenn: d => ["merkmale", "gegensatz"].includes(d.modus) },
     { t: "wuerfel", l: "Neu mischen" },
     { ...auswahlFeld(d => d.modus === "gegensatz" ? GEGEN.map(x => [x[0], x[0]]) : flPool(d).map(t => [t, t]), 1), wenn: d => ["merkmale", "gegensatz"].includes(d.modus) },
@@ -647,10 +655,11 @@ const FL_R = {
     const need = Math.max(...L0.map(i => txtBreite(LAUF[i], { fam: c.fam, size: gs }))) + 8 + (pr.x0 || 0);
     const bw = Math.min(c.w, Math.max(need + 6, Math.min(44, c.w * .3))), bh = pr.h + 4;
     const dx = n > 1 ? (c.w - bw) / (n - 1) : 0, dy = bh + 5;
-    const farben = ["#7fb8e6", "#3c9fd6", "#2b84c4", "#2566b0", "#1d4f91"];
+    /* Töne einer Farbfamilie von der Quelle (hell) zur Mündung (kräftig); „Farbig“ aus = grau */
+    const FV = AB.farbVerlauf(d.farbig === false ? null : d.farbe || "blau", 5), farben = FV.rand;
     L0.forEach((li, k) => {
       const x = k * dx, yy = y + k * dy, Lz = KF(d, c, bw - 6, 1, { ohneRahmen: true });
-      svg += S.rect(x, yy, bw, bh, { fill: "#fff", farbe: farben[li], d: .6, rx: 2 }) + g(x + 3, yy + 2, Lz.svg);
+      svg += S.rect(x, yy, bw, bh, { fill: FV.fuell[li], farbe: farben[li], d: .6, rx: 2 }) + g(x + 3, yy + 2, Lz.svg);
       if (c.loes) svg += aufLinie(LAUF[li], x + 3 + (Lz.x0 || 0) + 1, yy + 2 + Lz.grund[0], bw - 8 - (Lz.x0 || 0), gs, c.fam);
       if (k < n - 1) { const nx = (k + 1) * dx, ax = nx < x + bw - 6 ? (nx + x + bw) / 2 : null; svg += ax != null ? pfeil(ax, yy + bh + .4, ax, yy + dy - .4, farben[li]) : pfeil(x + bw * .5, yy + bh + .4, nx + 4, yy + dy - .4, farben[li]); }
     });
