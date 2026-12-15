@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Werkstücke vorstellen, vergleichen und nach produkt- und prozessbezogenen Kriterien einschätzen.
 lehrplan: th26-we-2, th26-we-5, th26-we-11, th26-we-l1, th26-we-l2, th26-we-l3, th10-we-2, th10-we-14, th10-we-l1, th10-we-l2, pr-te-dah4, pr-te-dah5
 bild: werken/bewerten.svg
-buch: swk 7, 11, 15, 19–20, 27
+buch: swk 7, 11, 15, 19–20, 27 | oot 7, 17, 19, 21, 23, 33, 35, 38–45
 laender: th
 schlagworte: Präsentieren, Bewerten, Beurteilen, Kriterien, Selbsteinschätzung, Fremdeinschätzung, Leistungseinschätzung, Ausstellung, Galerie, produktbezogen, prozessbezogen, Note, Feedback
 ---
@@ -30,6 +30,27 @@ Der Bogen der Handreichung hat für jedes Kriterium drei Stufen (3, 2 oder 1 Smi
 | Arbeitsweise | Montage des Modells | selbstständig | im Wesentlichen selbstständig | im Wesentlichen nicht selbstständig |
 | Ausführung | Funktionalität (Höhe und Stabilität) | vorhanden | im Wesentlichen vorhanden | im Wesentlichen nicht vorhanden |
 | Ausführung | Fehlersuche | | | Prüfung erfolgt (☺); Optimierung erfolgt, wenn Optimierung notwendig (☺) |
+
+### Reflektieren im Fach Technik und Design (Österreich) [[oot 7, 17, 19, 21, 23, 33, 35]]
+Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule). Das Kompetenzmodell gliedert sich in die am Designprozess orientierten Kompetenzbereiche Entwickeln, Herstellen und Reflektieren sowie die Anwendungsbereiche. Im fachspezifischen Kompetenzerwerb stehen der Prozess und das Produkt gleichermaßen im Fokus. **Reflektieren** meint vorrangig das Überprüfen und Beschreiben von Ergebnissen, eigene Arbeiten zu präsentieren und dabei die Fachsprache richtig einzusetzen.
+
+| Schulstufe | Reflexion | Anregungen |
+|---|---|---|
+| 1. | eigene Arbeiten präsentieren; Fachsprache richtig einsetzen | Ergebnisse gemeinsam prüfen und beschreiben z. B. Was war neu für Dich? Mir hat gefallen? Mir hat nicht gefallen? Wort- und Bildkarten für die Einübung der Fachsprache einsetzen |
+| 2. | eigene Arbeiten präsentieren; Fachsprache richtig einsetzen und verwenden | wie 1. Schulstufe; event. Wort- und Bildkarten mit Fachausdrücken verwenden |
+| 3. | Ergebnisse prüfen, Schlüsse ziehen und verbalisieren | Ergebnisse gemeinsam prüfen, beschreiben und bewerten, Fachausdrücke verwenden |
+| 4. | Ergebnisse prüfen und beschreiben; Schlüsse ziehen in Hinblick auf Nachhaltigkeit, beurteilen; Erkenntnisse auf neue Aufgaben und den Alltag übertragen (Transfer) | Ergebnisse gemeinsam prüfen und beschreiben, ev. auch schriftlich; Erkenntnisse und die Präsentation der eigenen Arbeit; Arbeitsergebnisse besprechen, Fachausdrücke verwenden |
+
+Für die Herstellung gilt: Die Schwerpunktsetzung liegt im Erlernen von Fähigkeiten im Rahmen eines Entstehungsprozesses. Das fertige Werkstück rückt in den Hintergrund, verliert dadurch aber nicht seine Bedeutung. **Präsentationsmöglichkeiten:** Schaukästen, Pinnwände, Regale, Smartboard, … schaffen Möglichkeiten für die Präsentation der Werkstücke.
+
+Zur Diversität: Lernen ist an Sprache gekoppelt. Der Handlungsprozess wird sprachlich begleitet und reflektiert. Leistungsdruck, Zeitdruck, Kritik, Spott, Angst vor dem Versagen, … bremsen das Lernen und die Kreativität ein. Themen und Ziele sind so zu setzen, dass sie Raum für Diversität und Raum für die Vielfalt an Ergebnissen und Erlebnissen bieten.
+
+### Beispielhafte Bewertungskriterien (Österreich) [[oot 38–45]]
+Die Handreichung bietet je Schulstufe eine Klassenliste („Name der Schülerin/ des Schülers“) mit Spalten für Kriterien – „eine Möglichkeit, Fähigkeiten zu erkennen“:
+- **1. Schulstufe:** Fäden und Fasern erkennen (Wolle, …); eine Schnur drehen; wickeln, einen Knoten binden; einfache Faltarbeit (Werkstoff Papier); Schneiden, kleben; messen; sägen, schleifen, nageln, … (Werkstoff Holz); Eigene Werkstücke/ Ideen umsetzen; Werkzeuge richtig einsetzen; hält die Sicherheitsbestimmungen ein; setzt die erlernte Fachsprache ein; Präsentiert seine Arbeiten; bauen – Lernaufgaben: Flug- oder Schwimmkörper, Gebrauchsgegenstände, Spiele, Türme.
+- **2. Schulstufe:** Fäden und Fasern erkennen (Wolle, …); gewebte, gestrickte Flächen erkennen; weben, flechten; Masche bilden; Werkstoff Papier erkunden; reißen, schneiden, kleben, drucken; messen, bauen; sägen, schleifen, nageln, raspeln, feilen, … (Werkstoff Holz); Keramische Massen erkunden; Plattentechnik, Daumenschalentechnik; eigene Werkstücke planen und umsetzen; Materialien und Werkzeuge nachhaltig und richtig einsetzen; Eigene Arbeiten präsentieren, Fachsprache einsetzen; bauen; nähen – Lernaufgaben: Baukonstruktion, Textile Spielwerkstatt, Fahrzeuge, Flug- oder Schwimmkörper.
+- **3. Schulstufe:** Materialien werkstoffgerecht nach Anleitung be- und verarbeiten; Werkstoff Karton erkunden; Kleben, falten, kaschieren, …; Keramische Massen verarbeiten; Metallarbeit – biegen, …; messen (Norm-Maße); Textile Flächen verarbeiten – sticken, nähen, färben, ...; biegen, bohren, sägen, schrauben, … (Kunststoff, Metall, Holz); Ordnung am Arbeitsplatz/ Sicherheit; eigene Werkstücke planen und umsetzen; Materialien und Werkzeuge nachhaltig und richtig einsetzen; Eigene Arbeiten präsentieren, Fachsprache einsetzen; Maschen bilden – Lernaufgaben: Transportbehältnis/ textile Hüllen, Kräfteübertragung/ Luft oder Wasser als Energiequelle, Stromkreis, Räume und Raumpläne.
+- **4. Schulstufe:** Materialien werkstoffgerecht nach Anleitung be- und verarbeiten; Fäden verarbeiten, Textile Flächen be- bzw. verarbeiten; Applizieren, sticken, nähen (auch) mit der Nähmaschine; Färben, bedrucken, „Körper“ entwickeln (Schnittmuster), …; Metallarbeit; Hölzer und Holzarten verarbeiten; Bohren mit der Standbohrmaschine; Microcomputer ver- bzw. einarbeiten; Einfache Programmierung; Ordnung am Arbeitsplatz/Sicherheit; eigene Werkstücke planen und umsetzen (Materialpool); Materialien und Werkzeuge nachhaltig und richtig einsetzen; Eigene Arbeiten präsentieren, Fachsprache einsetzen/reflektieren; bauen; Maschen bilden – Lernaufgaben: Kräfteübertragung, Stromkreis, Gebrauchsgegenstände, Kleidung, Raummodelle.
 
 ### Präsentieren
 Am Ende einer Werkaufgabe stellen die Kinder ihr Werkstück vor: **Was habe ich gebaut? Wie bin ich vorgegangen? Was war schwierig? Was würde ich anders machen?** Beim Präsentieren wird Fachsprache geübt (DS). Die Werkstücke werden **vergleichend betrachtet** – nicht um ein „bestes“ zu küren, sondern um verschiedene Lösungen zu entdecken und kreative Ideen wertzuschätzen. [[ohne Beleg]]

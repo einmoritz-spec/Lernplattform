@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Werkraumordnung, Arbeitsplatz einrichten, Werkzeuge sicher tragen und benutzen, aufräumen.
 lehrplan: th26-we-g3, th26-we-3, th26-we-6, th26-we-9, th26-we-12, th26-we-15, th10-we-g1, th10-we-g3, pr-te-dah3, pr-te-tb2, pr-ls-te12
 bild: werken/werkraum.svg
-buch: swk 20, 23, 28, 30–31, 35–36, 40–43
+buch: swk 20, 23, 28, 30–31, 35–36, 40–43 | oot 6, 17, 19, 21, 23, 33, 47–50
 laender: th
 schlagworte: Werkraum, Werkraumordnung, Sicherheit, Arbeitsschutz, Unfall, Schutzbrille, Haare, Schmuck, Arbeitsplatz, Aufräumen, Erste Hilfe, Werkzeugwand, Einweisung
 ---
@@ -55,6 +55,30 @@ Die Werkraumordnung der Handreichung stammt vom Plakat „Die Werkraumordnung“
 ### Strom und Gefahrstoffe [[swk 20, 23, 28, 30–31]]
 - Vor Arbeiten mit Strom: **Belehrung über Schutzmaßnahmen zum Umgang mit elektrischem Strom** – ausschließlich Nutzung der **Schülerstromversorgung** (Flachbatterie/zentrale Stromversorgung bis 24 Volt). Mehr unter [Stromkreis im Modell](#/thema/werken/stromkreis-modell).
 - Bei **Alleskleber** und **Beize**: Gefahrstoffverordnung beachten!
+
+### Werkräume und Werkraumordnung in Österreich [[oot 6, 17, 19, 21, 23, 33, 47–50]]
+Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule). Sie zitiert den Lehrplan: Für den praxisorientierten Unterricht ist die Nutzung von geeigneten Werkräumen mit ausreichenden Arbeitsplätzen und entsprechender Ausstattung erforderlich. Beim Einsatz von Werkzeugen, Maschinen, Werkstoffen und Verfahren sind Sicherheits- und Gesundheitsbewusstsein durch Vorbildwirkung und entsprechende Einführung zu vermitteln.
+
+- **Sicherheit:** Die Sicherheit der Schülerinnen und Schüler im Unterricht/ beim Arbeiten muss gewährleistet sein. Zum Thema Sicherheit bietet die Mappe „Sicherheit im Werkunterricht – Arbeitsbehelf für die Primarstufe“ der AUVA (Allgemeine Unfallversicherungsanstalt, die österreichische Unfallversicherung – entspricht der DGUV bzw. den Unfallkassen) eine wertvolle Unterstützung.
+- **In allen Schulstufen:** Vorgegebene Sicherheitsbestimmungen einhalten. Werkzeuge in angeleiteten Situationen sachgerecht und sicher verwenden. Ab der 3. Schulstufe: Arbeitsplatz übersichtlich organisieren; in der 4. Schulstufe: den Arbeitsplatz organisieren und vorgegebene Sicherheitsbestimmungen einhalten.
+- **Ordnungssysteme:** Materiallager, Fächer (Schachteln) für die Schülerinnen und Schüler, Mappen, … Aufbewahrungsplätze für die persönlichen Mappen, Schachteln, Materialien … der Schulkinder in deren Nähe wäre sinnvoll. Das Kind kann dadurch Verantwortung für sich, für seine Materialien und Werkstücke und für das, was allen gehört, übernehmen.
+- **Werkraumordnung:** Eine Werkraumordnung schafft Klarheit für das sichere Arbeiten im praktischen Unterricht.
+- **Präsentationsmöglichkeiten (Reflexion):** Schaukästen, Pinnwände, Regale, Smartboard, … schaffen Möglichkeiten für die Präsentation der Werkstücke.
+- **Räume:** Die Ausstattungsempfehlung unterscheidet Werkraum – Reinbereich, Werkraum – Schmutzbereich, Maschinenraum und Brennofenraum. Zur Schutzausrüstung zählen Gehörschutz, Arbeitshandschuhe und Schutzbrille (optionale Zusatzausstattung) sowie ein Staubsauger (Basispaket).
+
+### Beispiel für eine Werkraumordnung (Österreich) [[oot 33]]
+1. Der Werkraum darf nur mit Hausschuhen oder Schuhen betreten werden!
+2. Halte die Sicherheitsanweisungen der Lehrkräfte stets ein!
+3. Verwende Werkzeuge und Maschinen nur nach Erlaubnis der Lehrkräfte!
+4. Halte deinen Arbeitsplatz immer sauber und ordentlich!
+5. Gehe mit Werkzeugen sorgsam um!
+6. Räume das Werkzeug nach Gebrauch gereinigt wieder an seinen Platz zurück!
+7. Im Werkraum wird nicht geschrien, nicht gerannt und nicht geschubst!
+8. Im Werkraum wird nichts herumgeworfen!
+9. Verwende Getränkebehälter, die gut verschließbar sind!
+10. Melde eine Verletzung sofort deinen Lehrkräften!
+
+WICHTIG: Erziehungsberechtigte über die Werkraumordnung informieren.
 
 ### Weitere Regeln
 Ergänzend zur Werkraumordnung: lange **Haare zusammenbinden**, Schals, Ketten, Armbänder und Uhren ablegen. An Maschinen (z. B. Tischbohrmaschine) **Schutzbrille** tragen und **keine Handschuhe** – drehende Teile können Handschuhe, Haare und Schmuck erfassen. Späne nie mit der Hand oder durch Pusten entfernen, sondern mit Handfeger oder Pinsel bei stillstehender Maschine. [[ohne Beleg]]
