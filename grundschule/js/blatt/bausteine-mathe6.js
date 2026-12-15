@@ -298,6 +298,22 @@ baustein("messen", {
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["messen", "Strecken messen"], ["zeichnen", "Strecken zeichnen"], ["lineal", "Am Lineal ablesen"]], gen: true },
     { t: "wahl", k: "genau", l: "Genauigkeit", o: [["cm", "ganze cm"], ["halb", "halbe cm"], ["mm", "cm und mm"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true }, { t: "wuerfel" }],
   warnung: () => "Beim Drucken 100 % einstellen",
+  eigen: {
+    titel: "Eigene Längen eintragen", modusK: "modus", ohne: ["n"],
+    felder: [{ k: "eigMess", l: "Längen", z: 3, beispiel: "7 cm, 4 cm, 12 cm, 9 cm", platzhalter: "z. B. 7 cm, 4,5 cm, 12 cm 3 mm" }],
+    hinweis: d => `3 bis ${d.modus === "lineal" ? 14 : 13} cm · Genauigkeit passt sich an`,
+    apply(d) {
+      const fehl = [], ok = [], max = d.modus === "lineal" ? 140 : 130;
+      for (const t of String(d.eigMess || "").split(/\n|;|,(?!\d)/).map(x => x.trim()).filter(Boolean)) {
+        const m = t.replace(/\s+/g, " ").trim().match(/^(\d+(?:,\d+)?)\s*(cm|mm)?(?:\s+(\d)\s*mm)?$/i);
+        if (!m) { fehl.push(t); continue; }
+        const mm = Math.round((m[2]?.toLowerCase() === "mm" ? +m[1].replace(",", ".") : +m[1].replace(",", ".") * 10) + (m[3] ? +m[3] : 0));
+        if (mm < 30 || mm > max) fehl.push(t); else ok.push(mm);
+      }
+      if (ok.length) { d.items = ok; const g = ok.some(v => v % 5) ? "mm" : ok.some(v => v % 10) ? "halb" : null; if (g === "mm" || (g === "halb" && d.genau === "cm")) d.genau = g; }
+      return fehl;
+    },
+  },
   gen(d) {
     const st = d.genau === "mm" ? 1 : d.genau === "halb" ? 5 : 10, n = d.n || 4, a = [];
     for (let i = 0; i < n * 5 && a.length < n; i++) { const mm = (d.modus === "lineal" ? zufall(3, 14) : zufall(3, 13)) * 10 + (st < 10 ? zufall(0, 9 / st | 0) * st : 0); if (st === 5 && mm % 10 !== 0 && mm % 10 !== 5) continue; if (!a.includes(mm) && mm <= 145) a.push(mm); }
@@ -787,6 +803,21 @@ baustein("ablesen", {
   ic: "M10 4a2 2 0 014 0v9.5a4 4 0 11-4 0zM12 8v7",
   neu: () => ({ anw: "Lies ab.", geraet: "thermo", modus: "ablesen", n: 4, items: [] }),
   f: [{ t: "wahl", k: "geraet", l: "Messgerät", o: Object.entries(GER).map(([k, v]) => [k, v[0]]), gen: true }, { t: "wahl", k: "modus", l: "Aufgabe", o: [["ablesen", "Ablesen"], ["einzeichnen", "Einzeichnen"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    titel: "Eigene Werte eintragen", modusK: "modus", ohne: ["n"],
+    felder: [{ k: "eigAbl", l: "Werte", z: 3, beispiel: d => ({ thermo: "−5, 12, 21, 3", becher: "150, 400, 250", waage: "300, 750, 450" })[d.geraet || "thermo"], platzhalter: "z. B. 12, 25, −3" }],
+    hinweis: d => ({ thermo: "−10 bis 30 °C", becher: "50 bis 500 ml, in 25er-Schritten", waage: "50 bis 950 g, in 25er-Schritten" })[d.geraet || "thermo"],
+    apply(d) {
+      const fehl = [], ok = [], ge = d.geraet || "thermo";
+      for (const t of AB.eLesen.eZahlen(d.eigAbl)) {
+        const m = t.replace(/\s/g, "").replace(/[−–]/g, "-").replace(/(°C|ml|g)$/i, "").match(/^-?\d+$/); const v = m ? +m[0] : null;
+        const gut = v != null && (ge === "thermo" ? v >= -10 && v <= 30 : ge === "becher" ? v >= 50 && v <= 500 && v % 25 === 0 : v >= 50 && v <= 950 && v % 25 === 0);
+        if (gut) ok.push(v); else fehl.push(t);
+      }
+      if (ok.length) d.items = ok;
+      return fehl;
+    },
+  },
   gen(d) {
     const n = d.n || 4, a = new Set(); let guard = 0;
     while (a.size < n && guard++ < 200) a.add(d.geraet === "thermo" ? zufall(-8, 28) : d.geraet === "becher" ? zufall(1, 9) * 50 : zufall(1, 19) * 50);
