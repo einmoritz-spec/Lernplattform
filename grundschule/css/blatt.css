@@ -1657,6 +1657,9 @@ body.ab-dunkel .ab-ord-geist{box-shadow:0 10px 28px rgba(0,0,0,.5),0 0 0 1px var
 .ab-bib .ab-fach>.ab-kat-kopf>span,.ab-bib .ab-ber>.ab-kat-kopf>span{display:none}
 .ab-bib .ab-ber>.ab-kat-kopf{font-size:12.5px!important;color:var(--tinte);padding:14px 2px 5px!important;border-bottom:1px solid var(--linie);border-radius:0;margin-bottom:2px}
 .ab-bib-liste .ab-fach:not(.ab-fach-extra) .ab-bib-el:not(.ab-smg):not(.ab-satz-el):not(.ab-mat-el)>svg{display:none}
+/* Gestalten: wenige Grundbausteine, hier mit Symbol */
+.ab-bib-liste .ab-fach[data-fach=text] .ab-bib-el>svg{display:block!important;width:17px;height:17px}
+.ab-bib-liste .ab-fach[data-fach=text] .ab-bib-el{gap:9px}
 .ab-bib-liste .ab-fach:not(.ab-fach-extra) .ab-ber>.ab-kat-inhalt>.ab-bib-el:not(.ab-smg):not(.ab-bib-lang) .ab-bib-name,.ab-bib-liste .ab-fach:not(.ab-fach-extra) .ab-var-zeile>.ab-bib-el .ab-bib-name{white-space:nowrap}
 .ab-bib-liste .ab-fach:not(.ab-fach-extra) .ab-bib-el{padding:6px 6px}
 .ab-bib:not(.ordnen) .ab-bib-liste:not(.sucht) .ab-fach:not(.ab-fach-extra) .ab-bib-lang{order:1}
