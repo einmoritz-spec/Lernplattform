@@ -96,7 +96,7 @@ baustein("rechenstrich", {
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true }, { t: "wuerfel" }],
   aufgabeSetzen(d, i, neu) { const a = AB.leseAufgabe(neu); if (!a) return "Bitte so schreiben: 34 + 28"; const it = rsEigen(d, a.zs, a.op); if (typeof it === "string") return it; d.items[i] = it; return true; },
   eigen: {
-    titel: "Eigene Aufgaben schreiben", modusK: "modus", ohne: ["n", "bis"],
+    titel: "Eigene Aufgaben", modusK: "modus", ohne: ["n", "bis"],
     felder: [{ k: "eigRs", l: "Eigene Aufgaben", z: 4, beispiel: "34 + 28\n72 − 35\n56 + 39", platzhalter: "je Zeile eine Aufgabe" }],
     hinweis: d => d.modus === "wege" ? "Plus oder Minus, höchstens drei Aufgaben" : "Plus oder Minus",
     apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigRs)) { const a = AB.leseAufgabe(z0), it = a && rsEigen(d, a.zs, a.op); if (it && typeof it !== "string") ok.push(it); else fehl.push(z0); } d.items = d.modus === "wege" ? ok.slice(0, 3) : ok; return fehl; },
@@ -284,7 +284,7 @@ baustein("daten", {
     { t: "an", k: "fragen", l: "Fragen zum Auswerten", wenn: d => d.modus !== "lesen" }, { t: "wuerfel", wenn: d => d.modus !== "umfrage" }],
   gen(d) { datenGen(d); if (!d.anw || Object.values(DATEN_ANW).includes(d.anw)) d.anw = DATEN_ANW[d.modus] || DATEN_ANW.strichliste; },
   eigen: {
-    titel: "Eigene Daten eintragen", modusK: "modus", modi: ["strichliste", "diagramm", "lesen"], ohne: ["thema", "kategorien", "max"],
+    titel: "Eigene Daten", modusK: "modus", modi: ["strichliste", "diagramm", "lesen"], ohne: ["thema", "kategorien", "max"],
     felder: [{ k: "eigDaten", l: "Antworten und Anzahlen", z: 6, beispiel: "Apfel 7\nBanane 4\nErdbeere 9\nMango 3", platzhalter: "z. B. Apfel 7" }],
     extra: [{ t: "text", k: "eigFrage", l: "Frage", platzhalter: "Welches Obst essen die Kinder am liebsten?" }, { t: "text", k: "eigWer", l: "Gezählt wurden", platzhalter: "Kinder" }],
     hinweis: "2 bis 6 Antworten, je höchstens 25",
@@ -708,7 +708,7 @@ baustein("wuerfelbau", {
 /* =====================================================================
    Muster und Folgen – Formenmuster, Zahlenfolgen, wachsende Muster
    ===================================================================== */
-const MU_ANW = { formen: "Setze das Muster fort.", zahlen: "Setze die Zahlenfolge fort. Schreibe die Regel auf.", fehler: "Finde den Fehler in der Zahlenfolge.", wachsend: "Wie geht das Muster weiter? Zeichne die nächste Figur." };
+const MU_ANW = { formen: "Setze das Muster fort.", zahlen: "Setze die Zahlenfolge fort. Schreibe die Regel auf.", luecken: "Ergänze die Zahlenfolge. Schreibe die Regel auf.", fehler: "Finde den Fehler in der Zahlenfolge.", wachsend: "Wie geht das Muster weiter? Zeichne die nächste Figur." };
 const FORM = ["kreis", "dreieck", "quadrat", "stern"], FFARBE = ["#3b82f6", "#e5484d", "#facc15", "#22a35a"];
 const formSvg = (art, cx, cy, r, f) => art === "kreis" ? S.kreis(cx, cy, r, { fill: f, farbe: "#333", d: .3 }) : art === "dreieck" ? `<path d="M${r2(cx)} ${r2(cy - r)}L${r2(cx + r)} ${r2(cy + r * .85)}L${r2(cx - r)} ${r2(cy + r * .85)}Z" fill="${f}" stroke="#333" stroke-width=".3"/>` : art === "quadrat" ? S.rect(cx - r * .85, cy - r * .85, r * 1.7, r * 1.7, { fill: f, farbe: "#333", d: .3 }) : AB.stern(cx, cy, r, f, "#333");
 function folgeGen(art) {
@@ -767,7 +767,12 @@ baustein("muster", {
     titel: "Eigene Zahlenfolgen", modusK: "modus", modi: ["zahlen"],
     felder: [{ k: "eigFolge", l: "Zahlenfolgen", z: 4, beispiel: "3, 6, 9, 12, 15, 18, 21, 24\n50, 45, ?, 35, ?, ?, 20\n1, 2, 4, 8, 16, 32", platzhalter: "je Zeile eine Folge" }],
     hinweis: "4 bis 8 Zahlen · ? für Lücken, sonst bleiben die ersten vier stehen",
-    apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigFolge)) { const f = folgeEigen(z0); if (f) ok.push(f); else fehl.push(z0); } d.reihen = ok; return fehl; },
+    apply(d) {
+      const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigFolge)) { const f = folgeEigen(z0); if (f) ok.push(f); else fehl.push(z0); } d.reihen = ok;
+      // Lücken mitten in der Folge: „Ergänze …“ statt „Setze … fort“
+      if (Object.values(MU_ANW).includes(d.anw)) d.anw = ok.some(f => f.sicht && f.sicht.some((k, i) => k !== i)) ? MU_ANW.luecken : MU_ANW.zahlen;
+      return fehl;
+    },
   },
   gen(d) {
     if (d.modus === "formen") d.reihen = Array.from({ length: d.n }, () => { const kern = wahl(["AB", "ABB", "ABC", "AABB", "ABCB", "AAB"]), arten = mischen(FORM).slice(0, 3), farben = mischen(FFARBE).slice(0, 3), farbig = Math.random() < .5; return { kern, el: [0, 1, 2].map(i => [arten[farbig ? 0 : i], farben[i]]) }; });

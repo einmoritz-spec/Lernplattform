@@ -2629,7 +2629,7 @@ const LEER_WORT = { Mauer: "Leere Mauer", Dreieck: "Leeres Dreieck", Quadrat: "L
 function selbstFeldHtml(d) {
   const S = B[d.typ]?.selbst; if (!S) return "";
   const an = !!d.eigen, def = B[d.typ];
-  let h = `<div class="ab-f"><label>Zahlen</label><div class="ab-seg" data-selbst-art><button data-v="0" class="${an ? "" : "an"}">Zufällig</button><button data-v="1" class="${an ? "an" : ""}">Selbst eintragen</button></div></div>`;
+  let h = `<label class="ab-f ab-schalter"><input type="checkbox" data-selbst-art ${an ? "checked" : ""}><span></span><em>Eigene Zahlen</em></label>`;
   if (!an) return h;
   if (S.einzeln) {
     const it = d.items?.[0], f = it && S.fertig(d, it);
@@ -3783,7 +3783,7 @@ function bindeFelder(box, d, istBaustein) {
   // Selbst eintragen
   const sArt = $("[data-selbst-art]", box);
   if (sArt && d.id) {
-    sArt.onclick = e => { const bt = e.target.closest("button"); if (bt) selbstUmschalten(d, bt.dataset.v === "1"); };
+    sArt.onchange = () => selbstUmschalten(d, sArt.checked);
     $$("[data-selbst-i]", box).forEach(bt => bt.onclick = e => {
       const w = e.target.closest("[data-selbst-weg]");
       if (w) { e.stopPropagation(); merken(); d.items.splice(+w.dataset.selbstWeg, 1); d.n = d.items.length; geaendert(true); zeigeEig(); return; }

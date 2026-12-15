@@ -149,7 +149,7 @@ baustein("paeckchen", {
     { t: "wuerfel", wenn: d => !d.eigenAn || (d.aufbau && d.aufbau !== "zufall") }],
   gen: paeckchenAlles,
   eigen: {
-    modusK: "aufbau", modi: ["zufall"], ohne: ["n", "art", "reihe"], titel: "Eigene Aufgaben schreiben",
+    modusK: "aufbau", modi: ["zufall"], ohne: ["n", "art", "reihe"], titel: "Eigene Aufgaben",
     felder: [{ k: "eigene", l: "Eigene Aufgaben", z: 7, modi: ["zufall"], beispiel: "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13", platzhalter: "je Zeile eine Aufgabe" }],
     hinweis: "Lücke woanders: {8} + 5 = 13 · Vergleichen: 7 + 5 {>} 11",
     apply(d) { if (d.aufbau && d.aufbau !== "zufall") return []; const fehl = []; d.items = eigene(d.eigene, fehl); d.packs = null; return fehl; },
@@ -367,7 +367,7 @@ baustein("schriftlich", {
     d.items[i] = { ...it, zs }; return true;
   },
   eigen: {
-    titel: "Eigene Aufgaben schreiben", modusK: "op", ohne: ["n", "stellen", "summanden", "zweistellig", "mitRest", "aufbau"],
+    titel: "Eigene Aufgaben", modusK: "op", ohne: ["n", "stellen", "summanden", "zweistellig", "mitRest", "aufbau"],
     felder: [{ k: "eigSchr", l: "Eigene Aufgaben", z: 4, beispiel: d => ({ "+": "345 + 278\n1 206 + 589", "−": "723 − 458\n1 000 − 274", "·": "256 · 3\n147 · 12", ":": "936 : 4\n875 : 7" })[d.op || "+"], platzhalter: "je Zeile eine Aufgabe" }],
     hinweis: d => d.op === ":" ? "Rest ist erlaubt" : d.op === "−" || d.op === "·" || d.op === ":" ? "" : "Auch mit drei Zahlen",
     apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigSchr)) { const a = AB.leseAufgabe(z0); if (!a || a.op !== (d.op || "+") || schriftPruefe(a.op, a.zs)) fehl.push(z0); else ok.push({ zs: a.zs }); } d.items = ok; return fehl; },
@@ -1511,7 +1511,7 @@ baustein("punktfeld", {
   anw: "Zeichne das Spiegelbild.",
   f: [{ t: "wahl", k: "art", l: "Raster", o: [["karo", "Karo"], ["punkte", "Punkte"]] }, { t: "wahl", k: "achse", l: "Spiegelachse", o: [["senkrecht", "Senkrecht"], ["waagerecht", "Waagerecht"], ["zwei", "Zwei Achsen"], ["keine", "Keine"]], gen: true },
     { t: "wahl", k: "modus", l: "Aufgabe", o: [["spiegeln", "Spiegelbild zeichnen"], ["finden", "Achse finden"]], gen: true, wenn: d => d.achse === "senkrecht" || d.achse === "waagerecht" },
-    { t: "wahl", k: "figurArt", l: "Figur", o: [["motiv", "Gegenstand"], ["zufall", "Zufällige Linien"], ["eigen", "Selbst zeichnen"]], gen: true, wenn: d => d.achse !== "keine" },
+    { t: "wahl", k: "figurArt", l: "Figur", o: [["motiv", "Gegenstand"], ["zufall", "Zufällige Linien"], ["eigen", "Eigene Figur"]], gen: true, wenn: d => d.achse !== "keine" },
     { t: "wahl", k: "seite", l: "Gezeichnet wird", o: [["a", "Links"], ["b", "Rechts"]], gen: true, wenn: d => d.achse === "senkrecht" && d.figurArt === "eigen" },
     { t: "wahl", k: "seite", l: "Gezeichnet wird", o: [["a", "Oben"], ["b", "Unten"]], gen: true, wenn: d => d.achse === "waagerecht" && d.figurArt === "eigen" },
     { t: "eigen", k: "eigLinien", l: "Halbe Figur an der Achse zeichnen", wenn: d => d.achse !== "keine" && d.figurArt === "eigen", html: d => AB.figEd.html(d, "eigLinien", spiegelEdOpt(d)) },
