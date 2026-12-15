@@ -27,7 +27,7 @@ Texterkennung für `mmg`: `tesseract -l deu` ist installiert; jede Aufgabe danac
 ## 3. Grundidee
 
 1. **Portal = Wissen, Editor = Aufgaben.** Die Grammatik und die Strategie-Doppelseiten füllen die Sachinfo der Themenseiten (mit gebündelten „S.“-Angaben). Übungsheft und Kartei werden Bausteine. Das Wörterbuch arbeitet unsichtbar im Hintergrund.
-2. **Die Bausteinliste wächst um genau eine Zeile** (Baustein „Grammatik-Runde“, Abschnitt 6). Alles andere sind neue Modi vorhandener Bausteine, neue Karten in vorhandenen Sammlungen oder ein Schalter an vorhandenen Bausteinen.
+2. **Die Bausteinliste bekommt keine neue Zeile.** Alles sind neue Modi vorhandener Bausteine, neue Karten in vorhandenen Sammlungen oder ein Schalter an vorhandenen Bausteinen.
 3. **Regeln kommen zur Aufgabe, nicht in eine eigene Rubrik.** Jeder Deutsch-Baustein, zu dem es eine Regel gibt, bekommt den Schalter „Merkkasten“ – so wie die Mathe-Formate das Feld „Erklärung“ haben (`bausteine-erklaer.js`).
 4. **Das Wörterbuch macht eigene Inhalte sicher.** Tippt Moritz eigene Wörter ein, schlägt der Baustein Artikel, Mehrzahl, Trennung und Verbformen nach; die Lösung kommt automatisch. Steht ein Wort nicht drin, wird es leicht rot markiert und Moritz trägt die Lösung selbst ein – nie raten.
 
