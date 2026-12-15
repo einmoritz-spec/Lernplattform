@@ -62,7 +62,7 @@ function kvSammlung(id) {
 /* ---------- Arbeitsblätter (Duden Basiswissen Deutsch): fertige Blätter aus mehreren Bausteinen, je Bereich ---------- */
 const KL_REIHE = ["1/2", "1", "2", "3", "4"];
 const klSort = l => [...new Set(l.filter(Boolean))].sort((a, b) => KL_REIHE.indexOf(a) - KL_REIHE.indexOf(b));
-const abBlaetter = (fach, bereich) => (fach === "bewertung" ? (bereich === "Tests" ? AB.BWGS_TESTS || [] : []) : fach !== "deutsch" ? [] : (AB.BWGS || []).filter(x => x.bereich === bereich))
+const abBlaetter = (fach, bereich) => (fach === "bewertung" ? (bereich === "Tests" ? AB.BWGS_TESTS || [] : []) : fach === "material" ? (AB.BWGS_KLASSE || []).filter(x => x.bereich === bereich) : fach !== "deutsch" ? [] : (AB.BWGS || []).filter(x => x.bereich === bereich))
   .map(x => ({ ...x, aufgaben: x.aufgaben.filter(a => !AB.bausteinAus?.(a.typ)) })).filter(x => x.aufgaben.length);
 function abSammlung(id) {
   const [fach, bereich] = id.slice(3).split("/"), bl = abBlaetter(fach, bereich); if (!bl.length) return null;
@@ -74,7 +74,7 @@ function abSammlung(id) {
   const einzeln = x => x.aufgaben.map((a, i) => ({ id: "a" + x.nr + "." + i, name: a.name, sub: x.titel, kl: x.klasse, tag: x.test ? "Test" : "", typ: a.typ, d: a.d, such: (suchA(a) + " " + x.titel).toLowerCase() }));
   const gruppen = f => grNamen.map(g => ({ name: g, items: bl.filter(x => x.gruppe === g).flatMap(f) }));
   const kls = klSort(bl.map(x => x.klasse));
-  return { id, name: fach === "bewertung" ? "Tests" : "Arbeitsblätter", fach, bereich, kl: kls.length > 1 ? kls[0] + "–" + kls[kls.length - 1] : kls[0] || "", quelle: "Duden", n: bl.length,
+  return { id, name: fach === "bewertung" ? "Tests" : fach === "material" ? "Lernen planen" : "Arbeitsblätter", fach, bereich, kl: kls.length > 1 ? kls[0] + "–" + kls[kls.length - 1] : kls[0] || "", quelle: "Duden", n: bl.length,
     themen: grNamen.join(", "), blaetter: true,
     ansichten: [{ name: "Blätter", gruppen: gruppen(x => [blatt(x)]) }, { name: "Einzelne Aufgaben", gruppen: gruppen(einzeln) }] };
 }
@@ -97,6 +97,7 @@ AB.bibExtra = fach => {
   const ber = new Map();
   const zu = (b, o = {}) => { if (!ber.has(b)) ber.set(b, { bereich: b, kl: o.kl || "", neu: !!o.neu, zeilen: [] }); return ber.get(b); };
   for (const b of [...new Set((AB.BWGS || []).map(x => x.bereich))]) if (AB.sammlung("ab:" + fach + "/" + b)) zu(b).zeilen.push({ art: "sammlung", id: "ab:" + fach + "/" + b });
+  if (fach === "material") for (const b of [...new Set((AB.BWGS_KLASSE || []).map(x => x.bereich))]) if (AB.sammlung("ab:material/" + b)) zu(b).zeilen.push({ art: "sammlung", id: "ab:material/" + b });
   if (fach === "bewertung" && AB.BWGS_TESTS?.length && AB.sammlung("ab:bewertung/Tests")) zu("Tests").zeilen.push({ art: "sammlung", id: "ab:bewertung/Tests" });
   if (fach === "mathe") for (const t of TA) if (AB.sammlung(t.id)) zu(t.bereich).zeilen.push({ art: "sammlung", id: t.id });
   for (const [k, es] of kvGruppen()) { if (!k.startsWith(fach + "/")) continue;

@@ -164,6 +164,9 @@ function vorschlaege(t) {
   }
   // 2. Fachspezifische Bausteine
   for (const [typ, d, unter] of SPEZIAL[key] || []) add(typ, d, unter || "");
+  // 2b. Fertige Duden-Arbeitsblätter zum Thema (mehrere Bausteine je Karte; höchstens 6, damit es nicht überladen wird)
+  if (t.fach === "deutsch") for (const x of (AB.BWGS || []).filter(x => x.thema === t.id && !x.test && typeof x.nr === "number").slice(0, 6))
+    out.push({ typ: x.aufgaben[0].typ, d: x.aufgaben[0].d, unter: "Duden-Arbeitsblatt · Kl. " + x.klasse, titel: x.titel, bs: x.aufgaben, bwgs: x.nr });
   // 3. Fachwörter erklären
   const verb = ws.filter(p => p.w.length <= 22 && p.h.length <= 34).slice(0, 6);
   if (verb.length >= 3) add("zuordnen", { text: verb.map(p => p.w + " = " + p.h).join("\n") }, "Fachwörter");
@@ -177,11 +180,12 @@ function vorschlaege(t) {
   if (t.fach === "werken" && !out.some(v => v.typ === "selbst")) add("selbst", { text: "So gut ist mein Werkstück gelungen:", art: "sterne" });
   // 6. Nachdenken über das Gelernte
   add("nachdenken", {});
-  return out.map(v => ({ ...v, name: name(v.typ) }));
+  return out.map(v => ({ ...v, name: v.titel || name(v.typ) }));
 }
 
 /* Baustein mit Voreinstellungen erzeugen (wie im Editor) */
 function vorschlagBaustein(v) {
+  if (v.bs) return v.bs.map((a, i) => { const b = vorschlagBaustein({ typ: a.typ, d: a.d }); if (i < v.bs.length - 1) delete b.herkunft; return b; });
   const def = B[v.typ];
   const b = { id: AB.uid(), typ: v.typ, br: "1", ...(def.neu ? JSON.parse(JSON.stringify(def.neu())) : {}), ...JSON.parse(JSON.stringify(v.d)) };
   if (def.anw !== undefined && b.anw === undefined) b.anw = def.anw;
@@ -191,6 +195,9 @@ function vorschlagBaustein(v) {
 /* Vorschau als SVG in der Breite des Blatts */
 function vorschauSvg(b, doc) {
   const s = doc.s, { W } = AB.masse(s), m = s.rand ?? 14, w = W - 2 * m;
+  /* mehrere Bausteine (fertiges Arbeitsblatt): untereinander, mit kleinem Abstand */
+  if (Array.isArray(b)) { let h = 0, svg = ""; b.forEach(x => { const r = AB.rendere(x, { ...AB.ctxBasis(doc, false), w }, 1); svg += `<g transform="translate(0 ${h})">${r.svg}</g>`; h += r.h + 6; });
+    return { h, w, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 ${w + 4} ${h + 4}" style="fill:#16202b;stroke:none;stroke-width:0">${svg}</svg>` }; }
   const r = AB.rendere(b, { ...AB.ctxBasis(doc, false), w }, 1);
   return { h: r.h, w, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 ${w + 4} ${r.h + 4}" style="fill:#16202b;stroke:none;stroke-width:0">${r.svg}</svg>` };
 }
