@@ -134,7 +134,7 @@ Mehr: Familie aus Eltern und ein- bis zweijährigen Jungen; tagsüber im Bau; f�
 
 ## 4. Fotos: ausschneiden und **nie unschön beschneiden**
 
-**Ausschneiden** (`tools/fachbuch/buchfotos.py tpw <pdf>`, PyMuPDF): je Fotoseite die eingebetteten Bilder direkt aus dem PDF holen (kein Neu-Rendern → keine Ziffern, volle Originalqualität), über die Lage der Nummern-Etiketten (1, 1a …) im Bildrahmen der Art auf der Textseite **davor** zuordnen, als WebP nach `bilder/sachunterricht/tpw/<gruppe>/<art>[-1a|-1b].webp`, Fotograf aus dem Bildnachweis (Seite + Position) in die Bilddaten. Erwartung ≈ 513 Porträtfotos. Einführungskapitel (S. 5–53, ≈ 65 Fotos) mit Bildunterschrift als Titel für die Lebensraum-Themen; Fotos mit erkennbaren Personen auslassen. Bereits erprobt an S. 56–63: Zuordnung über Etikett-im-Rahmen funktioniert, Fotos sind sauber.
+**Ausschneiden** (`tools/fachbuch/tpw_arten.py <pdf> --bilder`, PyMuPDF): je Fotoseite die eingebetteten Bilder direkt aus dem PDF holen (kein Neu-Rendern → keine Ziffern, volle Originalqualität), über die Lage der Nummern-Etiketten (1, 1a …) im Bildrahmen der Art auf der Textseite **davor** zuordnen, als WebP nach `bilder/sachunterricht/tpw/<gruppe>/<art>[-1a|-1b].webp`, Fotograf aus dem Bildnachweis (Seite + Position) in die Bilddaten. Erwartung ≈ 513 Porträtfotos. Einführungskapitel (S. 5–53, ≈ 65 Fotos) mit Bildunterschrift als Titel für die Lebensraum-Themen; Fotos mit erkennbaren Personen auslassen. Bereits erprobt an S. 56–63: Zuordnung über Etikett-im-Rahmen funktioniert, Fotos sind sauber.
 
 **Grundsatz:** Die Fotos werden **unbeschnitten** gespeichert. Jeder Rahmen in der App richtet sich nach dem Foto, nicht umgekehrt.
 
@@ -214,15 +214,16 @@ Ordnung SU → Am und im Wasser → Unterkategorie, laut `ORDNUNG_BAUSTEINE.md`.
 ## Etappen
 
 ### Etappe 1 – Daten und Fotos
-- [ ] `daten/literatur.json`: `tpw` (Titel, Autor, Verlag, 2023, ISBN, `fach: sachunterricht`, `versatz: 1`, kein `pdf` – lokal hinterlegen). S.-Link mit der RC4-verschlüsselten Datei testen.
-- [ ] `tools/fachbuch/buchfotos.py`: Fotos + Zuordnung + Fotograf → WebP; Kontrollbogen je Gruppe (Foto, Artname, Nummer) nach `/tmp`. Erwartung 434 Arten / ≈ 513 Porträtfotos; Abweichungen klären.
-- [ ] `tools/fachbuch/portraets.py`: Porträttexte je Art in Rohfelder zerlegen (Name, Alias, Latein, S/F/M, Kurzmerkmale, MERKMALE, VORKOMMEN, LEBENSWEISE, WISSENSWERTES, Seiten) → `/tmp/tpw_roh.json` als Arbeitsgrundlage (nicht ins Repo).
-- [ ] Motiv-Rahmen für alle Fotos (Abschnitt 4.1) + Kontrollbögen.
-- [ ] Stichprobe Zuordnung: alle a/b-Fälle, alle Seiten mit ≥ 4 Fotos und 60 weitere gegen die Buchseite.
+- [x] `daten/literatur.json`: `tpw` (Titel, Autor, Verlag, 2023, ISBN, `fach: sachunterricht`, `versatz: 1`, kein `pdf` – lokal hinterlegen). S.-Link mit der RC4-verschlüsselten Datei testen.
+- [x] `tools/fachbuch/tpw_arten.py <pdf> --bilder`: Fotos + Zuordnung + Fotograf → WebP (`bilder/sachunterricht/tpw/<gruppe>/`). Ergebnis: **457 Arten, 506 Porträtfotos** (die Zahl 434 oben war zu niedrig gezählt). Stichproben Foto ↔ Art (36 zufällige + alle Fotos von S. 108–117, 222–239) ohne Fehler.
+- [x] Porträttexte je Art in Rohfelder zerlegt (gleiches Skript) → `/tmp/tpw_roh.json`; daraus `tools/fachbuch/tpw_md.py --ueberschreiben` → `inhalte/arten/tpw/<gruppe>.md` (Rohstand: Größe, Lebt, Erkennen, Bildtitel, Familie, Blütenfarbe; `stand: roh`). Von Hand ausgearbeitete Einträge (`stand: fertig`) bleiben beim Neu-Erzeugen erhalten. Kleingeschriebene Schlüssel = Metadaten, großgeschriebene = Steckbrief-Felder.
+- [ ] Motiv-Rahmen für alle Fotos (Abschnitt 4.1) + Kontrollbögen – erst für die Arbeitsblatt-Karten nötig; der Browser beschneidet nicht (16:9-Rahmen, abweichende Fotos ganz mit unscharfem Hintergrund, a/b-Hochformate als Paar).
+- [ ] Stichprobe Zuordnung vervollständigen: restliche a/b-Fälle und Seiten mit ≥ 4 Fotos.
 
 ### Etappe 2 – Pilot: Browser, Karten, Säugetiere
-- [ ] `inhalte/arten/tpw/saeugetiere.md` (12 Arten), `build.py` (Artdateien, `daten/arten/tpw.json`, `[[art …]]`, `:::artenbrowser`, `feld:`), Thema `saeugetiere-am-wasser`.
-- [ ] Arten-Browser (eigene Datei `js/artenbrowser.js` + CSS), Desktop, Tablet, Handy, dunkel, eingeklappte Seitenleiste; Auswahlmodus → Arbeitsblatt.
+- [x] `inhalte/arten/tpw/saeugetiere.md` (12 Arten, ausgearbeitet), `build.py` (Artdateien → `daten/arten/tpw.json` + Steckbriefe fürs Arbeitsblatt, `:::artenbrowser tpw [gruppe=…] [lebensraum=…]`; Broschüren-Steckbriefe des Abschnitts erscheinen im Browser zusammengeführt).
+- [ ] `[[art …]]`, `feld:`, Thema `saeugetiere-am-wasser`.
+- [x] Arten-Browser `js/artenbrowser.js` + CSS (Klassen `arb-…`; `ab-…` gehört dem Editor): Gruppen mit Untergruppen, Suche, Filter Lebensraum/Häufig/Blütenfarbe, Steckbrief rechts, ←/→/Esc, Foto groß, Auswahl → Arbeitsblatt (vorerst alter Steckbrief-Baustein), `?art=`-Links, Treffer „Arten“ in der Suche. Eingebaut in `gewaesser` (alle Arten) und `meer-kueste` (`lebensraum=M`).
 - [ ] `Bildausschnitt()` gemeinsam für App und Arbeitsblatt.
 - [ ] Steckbrief-Karten 1/2/4 pro Seite, alle Inhaltsmodi, Satzregeln, PDF + Word.
 - [ ] Themenfeld-Kachel und Feldleiste.

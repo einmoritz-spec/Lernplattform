@@ -841,6 +841,7 @@ const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").repla
 let suchAuswahl = 0;
 function sucheAuf() {
   $("#suche").hidden = false; const i = $("#suchEingabe"); i.value = ""; suchen(""); i.focus();
+  if (!Z.arten && window.Artenbrowser) { Z.arten = []; Artenbrowser.suchListe().then(l => { Z.arten = l; if (!$("#suche").hidden && i.value) suchen(i.value); }).catch(() => {}); }
   if (!Z.vsuche) { Z.vsuche = {}; fetch("daten/volltext/suche.json").then(r => r.json()).then(d => {
     for (const k in d) Z.vsuche[k] = { roh: d[k], n: norm(d[k]) };
     if (!$("#suche").hidden && i.value) suchen(i.value);
@@ -886,6 +887,18 @@ function suchen(q) {
     for (const x of w) a = a.replace(new RegExp("(" + x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>");
     return `<a href="#/lehrplan/${r.key}/${r.land}/${r.k.id}" class="lp-tr"><span class="f" style="background:var(--${r.fach})"></span><span class="lk">${lpName(r.land)[1]}${r.plan.fassung ? " " + esc(r.plan.fassung) : ""}</span><span><b>${esc(r.k.titel)}</b><small>${esc(r.stufe)} · ${esc(r.bereich)} · … ${a} …</small></span></a>`;
   }).join("");
+  if (w.length && Z.arten?.length) {
+    const arErg = [];
+    for (const x of Z.arten) {
+      const n = norm([x.a.name, ...x.a.alias].join(" ")), l = norm(x.a.latein);
+      let s = 0, ok = true;
+      for (const y of w) { if (n.startsWith(y)) s += 6; else if (n.includes(y)) s += 4; else if (l.includes(y)) s += 1; else { ok = false; break; } }
+      if (ok) arErg.push({ ...x, s: s + (x.a.kern ? .5 : 0) });
+    }
+    arErg.sort((x, y) => y.s - x.s);
+    if (arErg.length) box.innerHTML += `<div class="such-tr">Arten</div>` + arErg.slice(0, 10).map(({ a, thema }) =>
+      `<a href="#/thema/sachunterricht/${thema}?art=${encodeURIComponent(a.id)}" class="lp-tr ar-tr"><span class="f" style="background:var(--sachunterricht)"></span>${a.bilder[0] ? `<img src="${esc(a.bilder[0].src)}" alt="">` : ""}<span><b>${esc(a.name)}</b><small>${esc([a.latein, a.gruppe, a.untergruppe].filter(Boolean).join(" · "))}</small></span></a>`).join("");
+  }
   if (w.length) {
     const zsErg = [];
     for (const h of Z.hefte) for (const a of h.artikel) {
@@ -1092,7 +1105,7 @@ function eltern() {
 const NUR_AB = "gsp.nurArbeitsblatt";
 const nurAB = () => { try { return sessionStorage.getItem(NUR_AB) === "1"; } catch { return false; } };
 async function route() {
-  const p = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
+  const p = location.hash.replace(/^#\/?/, "").split("?")[0].split("/").map(decodeURIComponent);
   if (p[0] === "arbeitsblatt" && p[1] === "teilen") { try { sessionStorage.setItem(NUR_AB, "1"); } catch { } }
   document.body.classList.toggle("nur-ab", nurAB());
   if (nurAB() && p[0] !== "arbeitsblatt") { let z = "#/arbeitsblatt"; try { z = sessionStorage.getItem(NUR_AB + ".ziel") || z; } catch { } location.replace(z); return; }
@@ -1209,6 +1222,8 @@ function binden() {
 }
 
 let leisteTaste = { hash: "", i: 0, t: 0 };
+/* Für andere Skripte (Arten-Browser): Arbeitsblatt laden, Zähler, Bild groß */
+window.Portal = { blattKern, zaehler, lupe };
 /* ---------- Start ---------- */
 (async () => {
   binden();
