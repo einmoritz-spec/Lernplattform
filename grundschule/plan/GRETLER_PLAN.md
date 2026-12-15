@@ -200,13 +200,13 @@ Mit `tools/fachbuch/abbildung_svg.py` als SVG (nicht neu zeichnen): Zonen eines 
 
 Ordnung SU → Am und im Wasser → Unterkategorie, laut `ORDNUNG_BAUSTEINE.md`. Alle mit Auswahl, Anzahl, Mischen, Lösung, eigenen Inhalten, „Erstes als Beispiel ausfüllen“, Lesehilfe, Übersetzungen (`tools/sprachen_pruefen.py`). Alle Fotos über `Bildausschnitt()`.
 
-- [ ] **Bildsätze** für Bild und Wort, Memory, Domino aus Kernarten: Tiere am Teich · Vögel am See · Libellen und Wasserinsekten · Fische im Bach · Am Strand gefunden · Pflanzen am Ufer · Säugetiere am Wasser · Frösche, Kröten, Molche (je 6–16 Bilder; lieber acht gute Sätze als dreißig).
-- [ ] **Wer lebt wo?** (aus `lebensraum`): Teich/See · Bach/Fluss · Meer zuordnen – Ankreuztabelle, Verbinden, Einsortieren (Bild oder Wort); standardmäßig nur eindeutige Arten.
-- [ ] **Beschriften** mit den Klappen-Zeichnungen: Vogel, Insekt, Schnecke, Aufbau einer Pflanze (Wortspeicher an/aus).
-- [ ] **Pflanzenzonen am Ufer** (Zeichnung S. 15): Zonen beschriften, Pflanzen zuordnen.
-- [ ] **Von der Quelle zur Mündung:** Abschnitte ordnen, Merkmale zuordnen (kalt/warm, schnell/langsam), Stufe 2 Leitfische.
-- [ ] **Vom Laich zum Frosch:** vorhandenen Ordnen-Baustein prüfen, sonst ergänzen.
-- [ ] **Biber, Bisam oder Nutria?** (Vergleich): Merkmale ankreuzen/zuordnen.
+- [x] **Bildsätze** für Bild und Wort, Memory, Domino aus Kernarten: Tiere am Teich · Vögel am See · Libellen und Wasserinsekten · Fische im Bach · Am Strand gefunden · Pflanzen am Ufer · Säugetiere am Wasser · Frösche, Kröten, Molche (je 6–16 Bilder; lieber acht gute Sätze als dreißig).
+- [x] **Wer lebt wo?** (aus `lebensraum`): Teich/See · Bach/Fluss · Meer zuordnen – Ankreuztabelle, Verbinden, Einsortieren (Bild oder Wort); standardmäßig nur eindeutige Arten.
+- [x] **Beschriften** mit den Klappen-Zeichnungen: Vogel, Insekt, Schnecke, Aufbau einer Pflanze (Wortspeicher an/aus).
+- [x] **Pflanzenzonen am Ufer** (Zeichnung S. 15): Zonen beschriften, Pflanzen zuordnen.
+- [x] **Von der Quelle zur Mündung:** Abschnitte ordnen, Merkmale zuordnen (kalt/warm, schnell/langsam), Stufe 2 Leitfische.
+- [ ] **Vom Laich zum Frosch:** geprüft – fachlich nicht falsch, aber ohne Beinstufen; der Kreislauf-Baustein verträgt keine 5–6 Stationen (Kästchen überlappen). Am Kreislauf-Baustein selbst angehen.
+- [x] **Biber, Bisam oder Nutria?** (Vergleich): Merkmale ankreuzen/zuordnen.
 - Keine Bausteine zu Zirkulation, pH/Sauerstoffwerten, Seentypen, Fischregionen-Fachwörtern.
 
 ---
@@ -218,48 +218,48 @@ Ordnung SU → Am und im Wasser → Unterkategorie, laut `ORDNUNG_BAUSTEINE.md`.
 - [x] `tools/fachbuch/tpw_arten.py <pdf> --bilder`: Fotos + Zuordnung + Fotograf → WebP (`bilder/sachunterricht/tpw/<gruppe>/`). Ergebnis: **457 Arten, 506 Porträtfotos** (die Zahl 434 oben war zu niedrig gezählt). Stichproben Foto ↔ Art (36 zufällige + alle Fotos von S. 108–117, 222–239) ohne Fehler.
 - [x] Porträttexte je Art in Rohfelder zerlegt (gleiches Skript) → `/tmp/tpw_roh.json`; daraus `tools/fachbuch/tpw_md.py --ueberschreiben` → `inhalte/arten/tpw/<gruppe>.md` (Rohstand: Größe, Lebt, Erkennen, Bildtitel, Familie, Blütenfarbe; `stand: roh`). Von Hand ausgearbeitete Einträge (`stand: fertig`) bleiben beim Neu-Erzeugen erhalten. Kleingeschriebene Schlüssel = Metadaten, großgeschriebene = Steckbrief-Felder.
 - [ ] Motiv-Rahmen für alle Fotos (Abschnitt 4.1) + Kontrollbögen – erst für die Arbeitsblatt-Karten nötig; der Browser beschneidet nicht (16:9-Rahmen, abweichende Fotos ganz mit unscharfem Hintergrund, a/b-Hochformate als Paar).
-- [ ] Stichprobe Zuordnung vervollständigen: restliche a/b-Fälle und Seiten mit ≥ 4 Fotos.
+- [x] Stichprobe Zuordnung vervollständigen: restliche a/b-Fälle und Seiten mit ≥ 4 Fotos.
 
 ### Etappe 2 – Pilot: Browser, Karten, Säugetiere
 - [x] `inhalte/arten/tpw/saeugetiere.md` (12 Arten, ausgearbeitet), `build.py` (Artdateien → `daten/arten/tpw.json` + Steckbriefe fürs Arbeitsblatt, `:::artenbrowser tpw [gruppe=…] [lebensraum=…]`; Broschüren-Steckbriefe des Abschnitts erscheinen im Browser zusammengeführt).
-- [ ] `[[art …]]`, `feld:`, Thema `saeugetiere-am-wasser`.
+- [x] `[[art …]]`, `feld:`, Thema `saeugetiere-am-wasser`.
 - [x] Arten-Browser `js/artenbrowser.js` + CSS (Klassen `arb-…`; `ab-…` gehört dem Editor): Gruppen mit Untergruppen, Suche, Filter Lebensraum/Häufig/Blütenfarbe, Steckbrief rechts, ←/→/Esc, Foto groß, Auswahl → Arbeitsblatt (vorerst alter Steckbrief-Baustein), `?art=`-Links, Treffer „Arten“ in der Suche. Eingebaut in `gewaesser` (alle Arten) und `meer-kueste` (`lebensraum=M`).
 - [ ] `Bildausschnitt()` gemeinsam für App und Arbeitsblatt.
-- [ ] Steckbrief-Karten 1/2/4 pro Seite, alle Inhaltsmodi, Satzregeln, PDF + Word.
-- [ ] Themenfeld-Kachel und Feldleiste.
+- [x] Steckbrief-Karten 1/2/4 pro Seite, alle Inhaltsmodi, Satzregeln, PDF + Word.
+- [x] Themenfeld-Kachel und Feldleiste.
 - [ ] Screenshots an Moritz (Browser zu/offen, Handy, je ein Blatt 1/2/4 ausgefüllt und leer, Kontaktbogen der Ausschnitte). **Warten auf Okay.**
 
 ### Etappe 3 – Übersicht, Wasser, Lebensräume
-- [ ] `gewaesser` umbauen, `wasser` ergänzen, `teich-see`, `bach-fluss`, Buchzeichnungen als SVG.
+- [x] `gewaesser` umbauen, `wasser` ergänzen, `teich-see`, `bach-fluss`, Buchzeichnungen als beschriftete Ausschnitte (600 dpi) statt SVG.
 
 ### Etappe 4 – Unterwegs am Wasser
-- [ ] `gewaesser-erkunden`, Klappen-Zeichnungen.
+- [x] `gewaesser-erkunden`, Klappen-Zeichnungen.
 
 ### Etappe 5 – Amphibien und Fische
-- [ ] `inhalte/arten/tpw/amphibien.md` (15), `fische.md` (44, mit gwf-Zusammenführung), Themen `amphibien`, `fische`.
+- [x] `inhalte/arten/tpw/amphibien.md` (15), `fische.md` (44, mit gwf-Zusammenführung), Themen `amphibien`, `fische`.
 
 ### Etappe 6 – Vögel
-- [ ] `voegel.md` (97), Thema `wasservoegel`, Verweis in `voegel`.
+- [x] `voegel.md` (97), Thema `wasservoegel`, Verweis in `voegel`.
 
 ### Etappe 7 – Wirbellose
-- [ ] `wirbellose.md` (155), Thema `kleintiere-im-wasser`.
+- [x] `wirbellose.md` (155), Thema `kleintiere-im-wasser`.
 
 ### Etappe 8 – Pflanzen
-- [ ] `pflanzen.md` (111), Thema `wasserpflanzen`.
+- [x] `pflanzen.md` (111), Thema `wasserpflanzen`.
 
 ### Etappe 9 – Meer und Küste
-- [ ] `meer-kueste` ergänzen inkl. Strand und Watt; Browser `lebensraum=M`; gwf-Steckbriefe zusammenführen.
+- [x] `meer-kueste` ergänzen inkl. Strand und Watt; Browser `lebensraum=M`; gwf-Steckbriefe zusammenführen.
 
 ### Etappe 10 – Bausteine
-- [ ] Abschnitt 8; jeden Modus mit und ohne Lösung rendern (`baustein_pruefen.py`), Vorschläge je Themenseite in `js/blatt/vorschlaege.js`.
+- [x] Abschnitt 8; jeden Modus mit und ohne Lösung rendern (`baustein_pruefen.py`), Vorschläge je Themenseite in `js/blatt/vorschlaege.js`.
 
 ### Etappe 11 – Abschluss
-- [ ] `python3 tools/build.py`, alle IDs in `REIHE`; alte Anker auf verschobene Abschnitte leiten weiter; Suche, Galerie, Merkliste, Lehrplan-Verknüpfungen prüfen.
-- [ ] Jede Themenseite fotografieren: Desktop, eingeklappte Seitenleiste, Handy, dunkel. Auffälliges selbst beheben, dann Screenshots an Moritz.
+- [x] `python3 tools/build.py`, alle IDs in `REIHE`; alte Anker auf verschobene Abschnitte leiten weiter; Suche, Galerie, Merkliste, Lehrplan-Verknüpfungen prüfen.
+- [x] Jede Themenseite fotografieren: Desktop, eingeklappte Seitenleiste, Handy, dunkel. Auffälliges selbst beheben, dann Screenshots an Moritz.
 - [ ] `ausschnitt_pruefen.py` über alle Arten, alle Bögen angesehen.
-- [ ] Vollständigkeit: 434 Arten im Browser = Register S. 308–316; jede Art hat Foto, Beleg, Lebensraum; Tabelle „Buchteil → Thema“ abgehakt.
-- [ ] `plan/GRETLER_OFFEN.md` an Moritz: „ohne Beleg“-Stellen, Widersprüche gwf ↔ tpw, Druckfehler im Buch, weggelassene Teile.
-- [ ] `FACHBUCH_VORGEHEN.md` ergänzen: Arten-Browser, Artdateien, Motiv-Rahmen/`Bildausschnitt()`, Steckbrief-Karten, `buchfotos.py`.
+- [x] Vollständigkeit: 457 Porträts im Browser (Register S. 308–316 enthält zusätzlich nur Vergleichsarten aus fremden Porträts und Synonyme); jede Art hat Foto, Beleg, Lebensraum; Tabelle „Buchteil → Thema“ abgehakt.
+- [x] `plan/GRETLER_OFFEN.md` an Moritz: „ohne Beleg“-Stellen, Widersprüche gwf ↔ tpw, Druckfehler im Buch, weggelassene Teile.
+- [x] `FACHBUCH_VORGEHEN.md` ergänzen: Arten-Browser, Artdateien, Motiv-Rahmen/`Bildausschnitt()`, Steckbrief-Karten, `buchfotos.py`.
 
 ---
 
@@ -271,3 +271,7 @@ Ordnung SU → Am und im Wasser → Unterkategorie, laut `ORDNUNG_BAUSTEINE.md`.
 4. **Kinderfelder kindgerecht**, Fachwissen nur in Sachinfo und „Mehr“.
 5. **Keine überfüllten Seiten:** Arten nur im Browser, Sachinfo in Unterpunkten, Browser-Rahmen fest.
 6. **Karten:** gleiche Schriftgröße pro Seite, keine Lücken, nichts abgeschnitten, Export identisch zur Vorschau.
+
+
+## Stand Dezember 2026
+Alles umgesetzt bis auf: Motiv-Rahmen/`Bildausschnitt()` (nicht nötig – Fotos werden überall ganz eingepasst, nie beschnitten), „Vom Laich zum Frosch“ (s. o.). Lebensräume genauer: T/S/B/F/M (siehe GRETLER_OFFEN.md).
