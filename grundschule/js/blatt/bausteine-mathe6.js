@@ -299,7 +299,7 @@ baustein("messen", {
     { t: "wahl", k: "genau", l: "Genauigkeit", o: [["cm", "ganze cm"], ["halb", "halbe cm"], ["mm", "cm und mm"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true }, { t: "wuerfel" }],
   warnung: () => "Beim Drucken 100 % einstellen",
   eigen: {
-    titel: "Eigene Längen eintragen", modusK: "modus", ohne: ["n"],
+    titel: "Eigene Längen", modusK: "modus", ohne: ["n"],
     felder: [{ k: "eigMess", l: "Längen", z: 3, beispiel: "7 cm, 4 cm, 12 cm, 9 cm", platzhalter: "z. B. 7 cm, 4,5 cm, 12 cm 3 mm" }],
     hinweis: d => `3 bis ${d.modus === "lineal" ? 14 : 13} cm · Genauigkeit passt sich an`,
     apply(d) {
@@ -371,7 +371,7 @@ baustein("rechenwege", {
     { t: "an", k: "fehler", l: "Ein Weg enthält einen Fehler", wenn: d => d.modus === "vergleichen" }, { t: "wuerfel" }],
   aufgabeSetzen(d, i, neu) { const a = AB.leseAufgabe(neu); if (!a) return "Bitte so schreiben: 45 + 37"; const r = rwEigen(d, a.zs, a.op); if (typeof r === "string") return r; d.items[i] = r; return true; },
   eigen: {
-    titel: "Eigene Aufgaben schreiben", modusK: "modus", modi: ["rechnen"], ohne: ["n", "bis"],
+    titel: "Eigene Aufgaben", modusK: "modus", modi: ["rechnen"], ohne: ["n", "bis"],
     felder: [{ k: "eigRw", l: "Eigene Aufgaben", z: 5, beispiel: d => ({ plus: "45 + 37\n28 + 46\n63 + 29", minus: "82 − 37\n71 − 26\n94 − 58", mal: "23 · 4\n36 · 5\n47 · 3" })[d.op || "plus"], platzhalter: "je Zeile eine Aufgabe" }],
     hinweis: d => d.op === "mal" ? "Zweistellig mal einstellig" : "",
     apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigRw)) { const a = AB.leseAufgabe(z0), r = a && rwEigen(d, a.zs, a.op); if (r && typeof r !== "string") ok.push(r); else fehl.push(z0); } d.items = ok; return fehl; },
@@ -436,7 +436,7 @@ baustein("familie", {
     const r = famSetze(d, it, k, v); if (typeof r === "string") return r; d.items[i] = r; return true;
   },
   eigen: {
-    titel: "Eigene Aufgaben schreiben", modusK: "op", ohne: ["n", "max"],
+    titel: "Eigene Aufgaben", modusK: "modus", ohne: ["n", "max"],
     felder: [{ k: "eigFam", l: "Eigene Aufgaben", z: 4, beispiel: d => d.op === "mal" ? "3 · 7\n4 · 6\n8 · 5" : "8 + 5\n6 + 9\n12 + 7", platzhalter: "z. B. 8 + 5" }],
     hinweis: "",
     apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigFam)) { const zs = (z0.match(/\d+/g) || []).map(Number); if (zs.length !== 2 || zs.some(x => x < 1) || zs[0] === zs[1]) fehl.push(z0); else ok.push([zs[0], zs[1], d.op === "mal" ? zs[0] * zs[1] : zs[0] + zs[1]]); } d.items = ok; return fehl; },
@@ -671,7 +671,7 @@ baustein("vergroessern", {
   ic: "M4 4h8v8H4zM12 12h8v8h-8z",
   neu: () => ({ anw: "Zeichne die Figur doppelt so groß. Beginne am Punkt.", faktor: "2", figur: "mix", n: 2, start: true, items: [], anordnung: "auto", kaestchen: "5" }),
   f: [{ t: "wahl", k: "faktor", l: "Aufgabe", o: FAKTOR, gen: true },
-    { t: "an", k: "eigeneAn", l: "Eigene Figuren zeichnen", gen: true },
+    { t: "an", k: "eigeneAn", l: "Eigene Figuren", gen: true },
     { t: "wahl", k: "figur", l: "Figuren", o: [["mix", "Zufällig gemischt"], ["auswahl", "Selbst auswählen"]], gen: true, wenn: d => !d.eigeneAn },
     { t: "eigen", k: "figuren", l: "Welche Figuren?", wenn: d => !d.eigeneAn && d.figur === "auswahl", html: d => `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="figuren">${Object.entries(FIG).map(([k, v]) => `<button data-v="${k}" class="${(d.figuren || []).includes(k) ? "an" : ""}">${v[0]}</button>`).join("")}</div>` },
     { t: "eigen", k: "eigene", l: "Eigene Figuren", wenn: d => !!d.eigeneAn, html: d => {
@@ -804,7 +804,7 @@ baustein("ablesen", {
   neu: () => ({ anw: "Lies ab.", geraet: "thermo", modus: "ablesen", n: 4, items: [] }),
   f: [{ t: "wahl", k: "geraet", l: "Messgerät", o: Object.entries(GER).map(([k, v]) => [k, v[0]]), gen: true }, { t: "wahl", k: "modus", l: "Aufgabe", o: [["ablesen", "Ablesen"], ["einzeichnen", "Einzeichnen"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true }, { t: "wuerfel" }],
   eigen: {
-    titel: "Eigene Werte eintragen", modusK: "modus", ohne: ["n"],
+    titel: "Eigene Werte", modusK: "modus", ohne: ["n"],
     felder: [{ k: "eigAbl", l: "Werte", z: 3, beispiel: d => ({ thermo: "−5, 12, 21, 3", becher: "150, 400, 250", waage: "300, 750, 450" })[d.geraet || "thermo"], platzhalter: "z. B. 12, 25, −3" }],
     hinweis: d => ({ thermo: "−10 bis 30 °C", becher: "50 bis 500 ml, in 25er-Schritten", waage: "50 bis 950 g, in 25er-Schritten" })[d.geraet || "thermo"],
     apply(d) {

@@ -389,7 +389,7 @@ function sperrGrund(T, t) {
   if (!/\p{L}/u.test(s)) {
     if (def.kat !== "mathe" && !/\d/.test(s)) return "";
     if (def.zahlEdit && T.meta?.z && !(def.zahlSperre?.(b))) return "";
-    if (def.selbst && !b.eigen) return "Für eigene Zahlen im Bearbeiten-Bereich „Selbst eintragen“ wählen";
+    if (def.selbst && !b.eigen) return "Für eigene Zahlen im Bearbeiten-Bereich „Eigene Zahlen“ einschalten";
     if (b.aufbau && b.aufbau !== "zufall") return "Teil des Musters – über die Einstellungen ändern";
     if (ZUSAMMEN.has(b.typ)) return "Hängt mit den anderen Zahlen zusammen – über die Einstellungen ändern oder neu würfeln";
     return "Wird aus den Einstellungen erzeugt – dort ändern oder neu würfeln";
@@ -936,7 +936,7 @@ function mitTeilen(def) {
   return { ...def, gen: function (d, ...r) { const res = g.call(this, d, ...r); teilAnwenden.call(this, g, d, nurBild); return res; } };
 }
 function baustein(typ, def) {
-  if (def.eigen) def = mitEigenen(def);
+  if (def.eigen) def = mitEigenen(def, typ);
   if (def.selbst) def = mitSelbst(def);
   def = anzahlOffen(def);
   def = ohneDoppel(def);
@@ -952,16 +952,21 @@ function baustein(typ, def) {
    eigen: { felder: [{ k, l, z, modi?, beispiel, platzhalter? }], apply(d) → Liste nicht erkannter Zeilen, hinweis?, ohne?: ["n"], mischt?: bool, modusK?: "modus" }
    Die Eingabefelder erscheinen direkt unter der Aufgabe; Zufalls-Einstellungen (Anzahl …) verschwinden, solange eigene Einträge an sind. */
 const zeilenVon = t => String(t || "").split("\n").map(s => s.trim()).filter(Boolean);
-function mitEigenen(def) {
-  const E = def.eigen, modusK = E.modusK || "modus", std = def.neu ? def.neu()[modusK] : undefined, ohne = new Set(E.ohne || ["n"]);
+/* Schalter für eigene Einträge: überall „Eigene …“ (was man einträgt), direkt unter der Aufgabe */
+const EIGEN_TITEL = { zeitformen: "Eigene Verben und Sätze", rede: "Eigene Sätze", wortfeld: "Eigenes Wortfeld", reime: "Eigene Reime", lesemal: "Eigene Sätze", sachtext: "Eigener Text",
+  strategien: "Eigene Wörter", woerterbuch: "Eigene Wörter", nomen: "Eigene Nomen", steigern: "Eigene Adjektive", konjugieren: "Eigene Verben", satzzeichen: "Eigene Sätze",
+  zahlenstrahl: "Eigene Zahlen", hundertertafel: "Eigene Zahlen", stellenwert: "Eigene Zahlen", uhr: "Eigene Uhrzeiten", geld: "Eigene Beträge", rechenschlange: "Eigene Rechenschlangen",
+  einmaleins: "Eigene Aufgaben", zerlegen: "Eigene Zerlegungen", vergleichen: "Eigene Zahlen", ueberschlag: "Eigene Aufgaben", roemisch: "Eigene Zahlen" };
+function mitEigenen(def, typ) {
+  const E = { ...def.eigen, titel: def.eigen.titel || EIGEN_TITEL[typ] || "Eigene Einträge" }, modusK = E.modusK || "modus", std = def.neu ? def.neu()[modusK] : undefined, ohne = new Set(E.ohne || ["n"]);
   const modus = d => d[modusK] || std, an = d => !!d.eigenAn && (!E.modi || E.modi.includes(modus(d))), aktiv = (fd, d) => !fd.modi || fd.modi.includes(modus(d));
   const verb = f => (ohne.has(f.k) || (f.t === "wuerfel" && !E.mischt)) ? { ...f, wenn: d => !an(d) && (!f.wenn || f.wenn(d)) } : f;
-  const neuF = [{ t: "an", k: "eigenAn", l: E.titel || "Eigene Einträge schreiben", gen: true, wenn: E.modi ? d => E.modi.includes(modus(d)) : undefined },
-    ...E.felder.map(fd => ({ t: "lang", k: fd.k, l: fd.l, zeilen: fd.z || 6, gen: true, platzhalter: fd.platzhalter, wenn: d => an(d) && aktiv(fd, d) })),
+  const neuF = [{ t: "an", k: "eigenAn", l: E.titel, gen: true, wenn: E.modi ? d => E.modi.includes(modus(d)) : undefined },
+    ...E.felder.map(fd => ({ t: "lang", k: fd.k, l: fd.l === E.titel ? "" : fd.l, zeilen: fd.z || 6, gen: true, platzhalter: fd.platzhalter, wenn: d => an(d) && aktiv(fd, d) })),
     ...(E.extra || []).map(f => ({ ...f, wenn: d => an(d) && (!f.wenn || f.wenn(d)) })),
-    { t: "info", live: true, wenn: an, html: d => { const h = typeof E.hinweis === "function" ? E.hinweis(d) : E.hinweis || "", fehl = d.eigenFehl || [];
-      if (!h && !fehl.length) return "";
-      return `<small>${x(h)}${fehl.length ? `<br><b>Nicht erkannt:</b> ${fehl.slice(0, 4).map(z => x(z)).join(" · ")}${fehl.length > 4 ? " …" : ""}` : ""}</small>`; } }];
+    { t: "info", live: true, wenn: an, html: d => { const h = typeof E.hinweis === "function" ? E.hinweis(d) : E.hinweis || "", fehl = d.eigenFehl || [], warn = d.eigenWarn || [];
+      if (!h && !fehl.length && !warn.length) return "";
+      return `<small>${x(h)}${fehl.length ? `<br><b>Nicht erkannt:</b> ${fehl.slice(0, 4).map(z => x(z)).join(" · ")}${fehl.length > 4 ? " …" : ""}` : ""}${warn.map(w => `<br><b class="ab-achtung">Achtung:</b> ${x(w)}`).join("")}</small>`; } }];
   const f = def.f.map(verb), i = f.findIndex(q => q.k === modusK);
   f.splice(i < 0 ? 0 : i + 1, 0, ...neuF);
   const gen0 = def.gen;
@@ -969,7 +974,7 @@ function mitEigenen(def) {
     if (gen0) gen0.call(this, d);
     if (!an(d)) return;
     for (const fd of E.felder) if (aktiv(fd, d) && d[fd.k] === undefined) d[fd.k] = typeof fd.beispiel === "function" ? fd.beispiel(d) : fd.beispiel;
-    d.eigenFehl = E.apply(d) || [];
+    d.eigenWarn = []; d.eigenFehl = E.apply(d) || [];
   } };
 }
 

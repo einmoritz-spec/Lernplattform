@@ -294,7 +294,7 @@ baustein("geobrett", {
   anw: GB_ANW.nachspannen,
   f: [{ t: "wahl", k: "aufbau", l: "Aufgabe", o: [["nachspannen", "Nachspannen"], ["flaeche", "Fläche bestimmen"], ["ecken", "Ecken und Kanten zählen"], ["erfinden", "Figuren erfinden"]], gen: true },
     { t: "wahl", k: "brett", l: "Geobrett", o: [["3", "3 × 3"], ["4", "4 × 4"], ["5", "5 × 5"]], gen: true },
-    { t: "an", k: "eigeneAn", l: "Eigene Figuren spannen", gen: true, wenn: d => d.aufbau !== "erfinden" },
+    { t: "an", k: "eigeneAn", l: "Eigene Figuren", gen: true, wenn: d => d.aufbau !== "erfinden" },
     { t: "eigen", k: "gbFig", l: "Figuren auf dem Geobrett", wenn: d => d.aufbau !== "erfinden" && !!d.eigeneAn, html: d => AB.figEd.html(d, "gbFig", { w: (+d.brett || 5) - 1, h: (+d.brett || 5) - 1, wort: "Figur", brett: true }) },
     { t: "wahl", k: "stufe", l: "Figuren", o: [["leicht", "Gerade Kanten"], ["mittel", "Auch schräge Kanten"], ["knifflig", "Mit Einbuchtungen"]], gen: true, wenn: d => d.aufbau !== "erfinden" && !d.eigeneAn },
     { t: "an", k: "zEcken", l: "Zusätzlich: Ecken und Kanten zählen", gen: true, wenn: d => d.aufbau === "nachspannen" || d.aufbau === "flaeche" },
@@ -447,7 +447,7 @@ baustein("groessen", {
   gen: groessenGen,
   loeseAufgabe: loeseGroesse,
   eigen: {
-    titel: "Eigene Aufgaben schreiben", ohne: ["n", "art", "bereiche", "gross"], modusK: "eigenOben",
+    titel: "Eigene Aufgaben", ohne: ["n", "art", "bereiche", "gross"], modusK: "eigenOben",
     felder: [{ k: "eigGr", l: "Eigene Aufgaben", z: 7, beispiel: "3 m = cm\n3 m 25 cm = cm\n325 cm = m cm\n2,5 kg = g\n½ h = min\n3 m ? 250 cm", platzhalter: "je Zeile eine Aufgabe" }],
     hinweis: "Rechts nur die Einheiten: 325 cm = m cm · Vergleichen: 3 m ? 250 cm",
     apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigGr)) { const it = groesseZeile(z0); if (it) ok.push(it); else fehl.push(z0); } d.items = ok; return fehl; },

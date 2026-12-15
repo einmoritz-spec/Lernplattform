@@ -369,6 +369,38 @@ function hinweise(x, max) {
   if (x - n >= 0) out.push({ t: `Ich bin ${zahl(n)} größer als ${zahl(x - n)}.`, f: v => v === x, rang: 9 });
   return out;
 }
+/* eigene Rätsel prüfen: bekannte Hinweise verstehen und zählen, welche Zahlen passen (unbekannte Sätze werden übersprungen) */
+function hinweisTest(t) {
+  const n = s => +String(s).replace(/\D/g, ""), z0 = t.trim().replace(/\s+/g, " ");
+  let m;
+  if ((m = z0.match(/zwischen ([\d .]+) und ([\d .]+)/i))) { const a = n(m[1]), b = n(m[2]); return v => v > a && v < b; }
+  if ((m = z0.match(/(?:bin |ist )?(kleiner|größer) als ([\d .]+)\.?$/i)) && !/ziffer/i.test(z0)) { const a = n(m[2]); return m[1].toLowerCase() === "kleiner" ? v => v < a : v => v > a; }
+  if (/\bungerade\b/i.test(z0)) return v => v % 2 === 1;
+  if (/\bgerade\b/i.test(z0)) return v => v % 2 === 0;
+  if ((m = z0.match(/Einerziffer ist (\d)\b/i))) { const e = +m[1]; return v => v % 10 === e; }
+  if ((m = z0.match(/Zehnerziffer ist (\d)\b/i)) || (m = z0.match(/habe (\d+) Zehner/i))) { const e = +m[1]; return v => v >= 10 && Math.floor(v / 10) % 10 === e; }
+  if ((m = z0.match(/habe (\d+) Hunderter/i))) { const e = +m[1]; return v => Math.floor(v / 100) % 10 === e; }
+  if ((m = z0.match(/habe (\d+) Einer/i))) { const e = +m[1]; return v => v % 10 === e; }
+  if ((m = z0.match(/Quersumme ist (\d+)/i))) { const q = +m[1]; return v => quersumme(v) === q; }
+  if ((m = z0.match(/aus der (\d+)er-Reihe/i))) { const k = +m[1]; return v => v > 0 && v % k === 0 && v / k <= 10; }
+  if ((m = z0.match(/durch (\d+) teilbar/i))) { const k = +m[1]; return v => v % k === 0; }
+  if (/Einerziffer ist größer als meine Zehnerziffer/i.test(z0)) return v => v % 10 > Math.floor(v / 10) % 10;
+  if (/Zehnerziffer ist größer als meine Einerziffer/i.test(z0)) return v => v % 10 < Math.floor(v / 10) % 10;
+  if (/beiden Ziffern sind gleich/i.test(z0)) return v => v >= 10 && v < 100 && v % 11 === 0;
+  if ((m = z0.match(/([\d .]+) größer als ([\d .]+)/i))) { const z = n(m[1]) + n(m[2]); return v => v === z; }
+  if ((m = z0.match(/([\d .]+) kleiner als ([\d .]+)/i))) { const z = n(m[2]) - n(m[1]); return v => v === z; }
+  if ((m = z0.match(/(?:das )?Doppelte von ([\d .]+)/i))) { const z = 2 * n(m[1]); return v => v === z; }
+  if ((m = z0.match(/(?:die )?Hälfte von ([\d .]+)/i))) { const z = n(m[1]) / 2; return v => v === z; }
+  return null;
+}
+function raetselPruefen(it, max, nr) {
+  const tests = it.h.map(hinweisTest), bek = tests.filter(Boolean);
+  if (!bek.length) return "";
+  if (!bek.every(f => f(it.x))) return `Rätsel ${nr}: Die Hinweise passen nicht zu ${zahl(it.x)}.`;
+  if (tests.some(f => !f)) return ""; // nicht alle Sätze verstanden: keine Aussage über weitere Lösungen
+  const auch = Array.from({ length: Math.max(max, it.x) * 2 + 1 }, (_, v) => v).filter(v => v !== it.x && bek.every(f => f(v)));
+  return auch.length ? `Rätsel ${nr} passt auch auf ${auch.slice(0, 3).map(zahl).join(", ")}${auch.length > 3 ? " …" : ""}.` : "";
+}
 /* Hinweise für eine vorgegebene Zahl: so wenige, dass sie eindeutig ist */
 function wbiFuer(x, max) {
   const alleZ = Array.from({ length: max + 1 }, (_, v) => v), eindeutig = hs2 => alleZ.filter(v => hs2.every(h => h.f(v))).length === 1;
@@ -418,7 +450,8 @@ baustein("werbinich", {
         const nur = AB.eLesen.eZahl(z0);
         if (nur != null) { const it = nur >= 1 && nur < max ? wbiFuer(nur, max) : null; if (it) ok.push(it); else fehl.push(z0); continue; }
         const m = z0.match(/^(.+?)\s*=\s*(\d[\d .]*)$/); if (!m) { fehl.push(z0); continue; }
-        const h = m[1].split(/(?<=[.!?])\s+/).map(x => x.trim()).filter(Boolean); ok.push({ x: +m[2].replace(/\D/g, ""), h });
+        const h = m[1].split(/(?<=[.!?])\s+/).map(x => x.trim()).filter(Boolean), it = { x: +m[2].replace(/\D/g, ""), h }; ok.push(it);
+        const w = raetselPruefen(it, max, ok.length); if (w) (d.eigenWarn ||= []).push(w);
       }
       d.items = ok; return fehl;
     },
@@ -426,19 +459,19 @@ baustein("werbinich", {
   render(d, c) {
     if (!d.items) wbiGen(d);
     const sp = d.sp === "1" ? 1 : 2, gap = 6, bw = (c.w - (sp - 1) * gap) / sp, pad = 3, o = { fam: c.fam, size: c.size * .92 };
+    const hMin = Math.max(0, ...d.items.map(it => pad + it.h.reduce((a, h) => a + AB.txPause(() => satz("• " + h, { w: bw - 2 * pad, size: o.size, fam: c.fam, lh: 1.3 })).h, 0) + 2 + 7.5 + pad));
     let svg = "", y = 0; const br = [];
     for (let i = 0; i < d.items.length; i += sp) {
-      const reihe = d.items.slice(i, i + sp).map((it, k) => {
-        const x0 = k * (bw + gap); let yy = y + pad, s = "";
+      // allein stehende letzte Karte mittig; die Antwortzeile steht in allen Karten unten auf gleicher Höhe
+      const teil = d.items.slice(i, i + sp), versatz = (sp - teil.length) * (bw + gap) / 2;
+      const reihe = teil.map((it, k) => {
+        const x0 = versatz + k * (bw + gap); let yy = y + pad, s = "";
         it.h.forEach(h => { const t = satz("• " + h, { w: bw - 2 * pad, size: o.size, fam: c.fam, x0: x0 + pad, y0: yy, lh: 1.3 }); s += t.svg; yy += t.h; });
-        yy += 2;
-        const lab = "Ich bin die Zahl", lw = txtBreite(lab, o) + 2;
-        s += txt(x0 + pad, yy + 5.5, lab, o) + S.rect(x0 + pad + lw, yy, 16, 7.5, { d: .4 }) + (c.loes ? txt(x0 + pad + lw + 8, yy + 5.6, zahl(it.x), { ...o, anchor: "mitte", farbe: L }) : "");
-        yy += 7.5 + pad;
-        return { s, h: yy - y, x0 };
+        return { s, h: yy - y + 2 + 7.5 + pad, x0, it };
       });
-      const hh = Math.max(...reihe.map(r => r.h));
-      reihe.forEach(r => { svg += S.rect(r.x0, y, bw, hh, { d: .35, rx: 2.5, farbe: "#c3c9d0" }) + r.s; });
+      const hh = Math.max(hMin, ...reihe.map(r => r.h)), lab = "Ich bin die Zahl", lw = txtBreite(lab, o) + 2, ya = y + hh - pad - 7.5;
+      reihe.forEach(r => { svg += S.rect(r.x0, y, bw, hh, { d: .35, rx: 2.5, farbe: "#c3c9d0" }) + r.s
+        + txt(r.x0 + pad, ya + 5.5, lab, o) + S.rect(r.x0 + pad + lw, ya, 16, 7.5, { d: .4 }) + (c.loes ? txt(r.x0 + pad + lw + 8, ya + 5.6, zahl(r.it.x), { ...o, anchor: "mitte", farbe: L }) : ""); });
       y += hh + 4; br.push(y - 2);
     }
     return { h: y - 4, svg, br };
