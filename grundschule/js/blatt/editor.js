@@ -365,11 +365,13 @@ function anPlatzAnpassen(b, pz) {
 const idx = id => doc.bs.findIndex(b => b.id === id);
 function verschiebe(id, d) { const i = idx(id), j = i + d; if (i < 0 || j < 0 || j >= doc.bs.length) return; merken(); [doc.bs[i], doc.bs[j]] = [doc.bs[j], doc.bs[i]]; geaendert(false); }
 function entferneMehr() {
-  if (!mehr?.bs.size) return;
-  const fest = doc.bs.filter(b => mehr.bs.has(b.id) && b.fest).length;
-  if (fest === mehr.bs.size) { meldung(fest === 1 ? "Gesperrt – zum Löschen erst entsperren" : "Alle gesperrt – zum Löschen erst entsperren"); return; }
+  if (!mehrWas()) return;
+  const teile = mehrTeile().map(([id, s]) => [doc.bs.find(b => b.id === id), s]).filter(([b]) => b);
+  const betr = [...doc.bs.filter(b => mehr.bs.has(b.id)), ...teile.map(([b]) => b)], fest = betr.filter(b => b.fest).length;
+  if (fest === betr.length) { meldung(fest === 1 ? "Gesperrt – zum Löschen erst entsperren" : "Alle gesperrt – zum Löschen erst entsperren"); return; }
   merken();
   if (fest) meldung(`${fest} gesperrte${fest === 1 ? "r Baustein bleibt" : " Bausteine bleiben"}`);
+  for (const [b, s] of teile) if (!b.fest) aufgabenRaus(b, s); // vor dem Neuzeichnen: Lage auf dem Blatt wird noch gebraucht
   doc.bs = doc.bs.filter(b => !mehr.bs.has(b.id) || b.fest); if (mehr.bs.has(wahl)) wahl = null; mehr = null; textZiel = null; geaendert(true); zeigeEig();
 }
 function dupliziere(id) { const i = idx(id); if (i < 0) return; const b = JSON.parse(JSON.stringify(doc.bs[i])); b.id = uid(); delete b.ref; einfuegen(b, i + 1); }
@@ -552,13 +554,28 @@ function reiterWechseln() { bandPop?.zu(); baueBand(); panelZeigen(); }
 const kannWuerfeln = b => !!(B[b.typ]?.gen && B[b.typ].f?.some(f => f.t === "wuerfel"));
 AB.genFrei = d => { if (d) delete d.buch; };
 function wuerfeln(b) { if (!kannWuerfeln(b)) return false; delete b.zugSig; delete b.tx; delete b.buch; B[b.typ].gen(b); return true; }
-function alleWuerfeln(nurIds) {
+function alleWuerfeln(nurIds, teile) {
   const liste = nurIds ? doc.bs.filter(b => nurIds.has(b.id)) : doc.bs.filter(b => !b.fest);
-  if (!liste.some(kannWuerfeln)) { meldung(nurIds ? "Hier gibt es nichts zu würfeln" : "Keine Aufgaben zum Würfeln"); return; }
-  merken(); let n = 0; for (const b of liste) if (wuerfeln(b)) n++;
+  const tl = [...(teile || [])].map(([id, s]) => [doc.bs.find(b => b.id === id), s]).filter(([b]) => b && kannWuerfeln(b));
+  if (!liste.some(kannWuerfeln) && !tl.length) { meldung(nurIds ? "Hier gibt es nichts zu würfeln" : "Keine Aufgaben zum Würfeln"); return; }
+  merken(); let n = 0, na = 0; for (const b of liste) if (wuerfeln(b)) n++;
+  // einzelne Aufgaben: neu würfeln und nur diese übernehmen – bei Mustern (Entdecken o. Ä.) gehört alles zusammen, dann der ganze Baustein
+  for (const [b, s] of tl) {
+    if (b.aufbau && b.aufbau !== "zufall") { wuerfeln(b); n++; continue; }
+    // neue Aufgaben aus frisch gewürfelten Fassungen – keine, die im Baustein schon vorkommt
+    const sig = x => JSON.stringify(x), da = new Set(b.items.filter((_, i) => !s.has(i)).map(sig)), pool = [];
+    for (let v = 0; v < 6 && pool.length < s.size; v++) {
+      const k = JSON.parse(JSON.stringify(b)); wuerfeln(k);
+      if (!Array.isArray(k.items) || k.items.length < b.items.length) break;
+      for (const x of k.items) { const g = sig(x); if (!da.has(g) && pool.length < s.size) { da.add(g); pool.push(x); } }
+    }
+    if (!pool.length) { wuerfeln(b); n++; continue; }
+    [...s].sort((x, y) => x - y).forEach((i, j) => { if (pool[j]) b.items[i] = pool[j]; });
+    delete b.tx; delete b.zugSig; delete b.buch; na += s.size;
+  }
   geaendert(true);
   const fest = nurIds ? 0 : doc.bs.filter(b => b.fest && kannWuerfeln(b)).length;
-  meldung(`${n} ${n === 1 ? "Baustein" : "Bausteine"} neu gewürfelt${fest ? ` · ${fest} gesperrt` : ""}`);
+  meldung(`${[n ? `${n} ${n === 1 ? "Baustein" : "Bausteine"}` : "", na ? `${na} ${na === 1 ? "Aufgabe" : "Aufgaben"}` : ""].filter(Boolean).join(" und ")} neu gewürfelt${fest ? ` · ${fest} gesperrt` : ""}`);
 }
 
 /* Felder der aktuellen Auswahl (Baustein, Kopf oder freies Bild) */
@@ -3128,7 +3145,7 @@ function txAufraeumen(b) {
 /* Ziele für die Formatierung: Wort, ganze Textzone oder alle Texte des Bausteins */
 /* Mehrfachauswahl: Umschalt/Strg+Klick sammelt Wörter, Zahlen oder ganze Bausteine; Strg+A nimmt alles */
 let mehr = null, mehrModus = false;
-const mehrLeer = () => !mehr || (!mehr.bs.size && !mehr.tx.size);
+const mehrLeer = () => !mehr || (!mehr.bs.size && !mehr.tx.size && !mehr.it?.size);
 function mehrStart() {
   if (mehr) return;
   mehr = { bs: new Set(), tx: new Map() };
@@ -3137,7 +3154,7 @@ function mehrStart() {
 }
 function mehrUmschalten(id, n) {
   mehrStart();
-  if (n == null) { mehr.bs.has(id) ? mehr.bs.delete(id) : mehr.bs.add(id); for (const k of [...mehr.tx.keys()]) if (k.startsWith(id + ":")) mehr.tx.delete(k); }
+  if (n == null) { mehr.it?.delete(id); mehr.bs.has(id) ? mehr.bs.delete(id) : mehr.bs.add(id); for (const k of [...mehr.tx.keys()]) if (k.startsWith(id + ":")) mehr.tx.delete(k); }
   else if (mehr.bs.has(id)) { // aus einem ganz gewählten Baustein ein Element herausnehmen
     mehr.bs.delete(id); const st = stueckVon(id);
     (st?.r.tx.info || []).forEach((x, i) => { if (x && i !== n) mehr.tx.set(id + ":" + i, { id, n: i }); });
@@ -3152,6 +3169,55 @@ function allesMarkieren() {
   if (mehrLeer()) { mehr = null; return; }
   baueBand(); mehrMarken(); fmtZustand(); panelZeigen();
 }
+/* Einzelne Aufgaben eines Bausteins (data-item-Flächen der Bausteine mit items): je Aufgabe die sichtbaren
+   Rechtecke auf dem Blatt (Bildschirmkoordinaten), je Seitenstück zusammengefasst. null = keine einzelnen Aufgaben. */
+function aufgabenFlaechen(id) {
+  const b = doc.bs.find(x => x.id === id); if (!Array.isArray(b?.items) || b.items.length < 2) return null;
+  const ov = $$(`#abSeiten .ab-bs[data-id="${CSS.escape(id)}"]`).map(el => el.getBoundingClientRect()), m = new Map();
+  for (const el of $$(`#abSeiten g[data-b="${CSS.escape(id)}"] rect[data-item]`)) {
+    const i = +el.getAttribute("data-item"); if (!(i >= 0 && i < b.items.length)) continue;
+    const q = el.getBoundingClientRect();
+    ov.forEach((o, k) => {
+      const l = Math.max(q.left, o.left), t = Math.max(q.top, o.top), r = Math.min(q.right, o.right), u = Math.min(q.bottom, o.bottom);
+      if (r - l < 1 || u - t < 1) return;
+      const g = m.get(i) || m.set(i, new Map()).get(i), a = g.get(k);
+      g.set(k, a ? { left: Math.min(a.left, l), top: Math.min(a.top, t), right: Math.max(a.right, r), bottom: Math.max(a.bottom, u) } : { left: l, top: t, right: r, bottom: u });
+    });
+  }
+  const out = new Map([...m].map(([i, g]) => [i, [...g.values()]]));
+  return out.size > 1 ? out : null;
+}
+const rechteckIn2 = q => { const p = rechteckIn({ left: q.left, top: q.top, width: q.right - q.left, height: q.bottom - q.top }); return { left: p.left, top: p.top, right: p.left + p.width, bottom: p.top + p.height }; };
+/* Textnummern (data-ti) je Aufgabe – über die Lage auf dem Blatt */
+function aufgabenTexte(id, fl = aufgabenFlaechen(id)) {
+  const m = new Map(); if (!fl) return m;
+  for (const el of $$(`#abSeiten text[data-b="${CSS.escape(id)}"]`)) {
+    const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+    for (const [i, ps] of fl) if (ps.some(q => x >= q.left && x <= q.right && y >= q.top && y <= q.bottom)) { m.set(+el.dataset.ti, i); break; }
+  }
+  return m;
+}
+const anzahlAnpassen = b => { const f = (B[b.typ]?.f || []).find(f => f.t === "zahl" && ["n", "anzahl"].includes(f.k)); if (f) b[f.k] = b.items.length; };
+/* Aufgaben aus einem Baustein nehmen; eigene Textänderungen (tx) rücken mit (Nummern aus der Lage auf dem Blatt von quelle) */
+function aufgabenRaus(b, weg, quelle = b.id) {
+  const tiZuI = b.tx ? aufgabenTexte(quelle) : null;
+  b.items = b.items.filter((_, i) => !weg.has(i));
+  if (b.tx) {
+    const raus = [...tiZuI].filter(([, i]) => weg.has(i)).map(([n]) => n), neu = {};
+    for (const [n, v] of Object.entries(b.tx)) { const k = +n; if (!raus.includes(k)) neu[k - raus.filter(x => x < k).length] = v; }
+    b.tx = neu; txAufraeumen(b);
+  }
+  anzahlAnpassen(b);
+}
+/* Kopie eines Bausteins nur mit den gewählten Aufgaben (Strg+C/X) */
+function nurAufgaben(b, behalten) { const k = JSON.parse(JSON.stringify(b)); aufgabenRaus(k, new Set(b.items.map((_, i) => i).filter(i => !behalten.has(i))), b.id); return k; }
+const mehrWas = () => !!(mehr && (mehr.bs.size || mehr.it?.size));
+const mehrTeile = () => [...(mehr?.it || [])].filter(([id]) => !mehr.bs.has(id));
+function mehrText() {
+  const nb = mehr?.bs.size || 0, na = mehrTeile().reduce((n, [, s]) => n + s.size, 0);
+  return [nb ? `${nb} ${nb === 1 ? "Baustein" : "Bausteine"}` : "", na ? `${na} ${na === 1 ? "Aufgabe" : "Aufgaben"}` : ""].filter(Boolean).join(" und ");
+}
+
 /* Auswahlrechteck wie in PowerPoint/Word: auf freier Fläche mit gedrückter linker Maustaste ziehen –
    jeder Baustein, den das Rechteck berührt, ist markiert; mit Umschalt/Strg kommt er zur bisherigen Auswahl dazu.
    Ohne Ziehen bleibt es ein normaler Klick (sonst). Touch bleibt Wischen/Scrollen. */
@@ -3163,6 +3229,7 @@ function rahmenZiehen(e, sonst) {
   if (document.activeElement?.matches?.("input, textarea, select, [contenteditable], [contenteditable] *")) document.activeElement.blur();
   const dazu = e.shiftKey || e.ctrlKey || e.metaKey;
   const vorher = !dazu ? new Set() : mehr ? new Set(mehr.bs) : wahl && wahl !== "#kopf" && !wahlFrei ? new Set([wahl]) : new Set();
+  const vorherIt = new Map(dazu && mehr?.it ? [...mehr.it].map(([id, s]) => [id, new Set(s)]) : []);
   const inhalt = (x, y) => { const mr = m.getBoundingClientRect(); return { x: x - mr.left + m.scrollLeft, y: y - mr.top + m.scrollTop }; };
   const start = inhalt(e.clientX, e.clientY), sx = e.clientX, sy = e.clientY;
   let box = null, cx = sx, cy = sy, rollen = 0, plan = 0, zuletzt = "";
@@ -3170,15 +3237,26 @@ function rahmenZiehen(e, sonst) {
     plan = 0; if (!box) return;
     const p = inhalt(cx, cy), l = Math.min(start.x, p.x), t = Math.min(start.y, p.y), r = Math.max(start.x, p.x), u = Math.max(start.y, p.y);
     Object.assign(box.style, { left: l + "px", top: t + "px", width: r - l + "px", height: u - t + "px" });
-    const ids = new Set(vorher);
+    const ids = new Set(vorher), it = new Map([...vorherIt].map(([id, s]) => [id, new Set(s)])), beruehrt = new Set();
+    const trifft = q => q.left <= r && q.right >= l && q.top <= u && q.bottom >= t;
     for (const el of $$("#abSeiten .ab-bs[data-id]")) {
       if (el.dataset.kopf || el.classList.contains("umbruch")) continue;
       const q = rechteckIn(el.getBoundingClientRect());
-      if (q.left <= r && q.left + q.width >= l && q.top <= u && q.top + q.height >= t) ids.add(el.dataset.id);
+      if (trifft({ left: q.left, top: q.top, right: q.left + q.width, bottom: q.top + q.height })) beruehrt.add(el.dataset.id);
     }
-    const neu = doc.bs.filter(b => ids.has(b.id) && stueckVon(b.id)).map(b => b.id), sig = neu.join("|");
+    // Bausteine mit mehreren Aufgaben: nur die berührten Aufgaben – erst wenn alle berührt sind, zählt der ganze Baustein
+    for (const id of beruehrt) {
+      if (ids.has(id)) continue;
+      const fl = aufgabenFlaechen(id), getroffen = fl ? [...fl].filter(([, ps]) => ps.some(q => trifft(rechteckIn2(q)))).map(([i]) => i) : [];
+      if (!getroffen.length) { ids.add(id); continue; } // nur Aufgabenstellung o. Ä. berührt oder keine einzelnen Aufgaben
+      const s0 = new Set([...(it.get(id) || []), ...getroffen]);
+      if (s0.size >= fl.size) ids.add(id); else it.set(id, s0);
+    }
+    for (const id of ids) it.delete(id);
+    const neu = doc.bs.filter(b => ids.has(b.id) && stueckVon(b.id)).map(b => b.id);
+    const sig = neu.join("|") + "#" + [...it].map(([id, s0]) => id + ":" + [...s0].sort().join(",")).join("|");
     if (sig === zuletzt) return; zuletzt = sig;
-    mehr = neu.length ? { bs: new Set(neu), tx: new Map() } : null; mehrMarken();
+    mehr = neu.length || it.size ? { bs: new Set(neu), tx: new Map(), it } : null; mehrMarken();
   };
   const vormerken = () => { if (!plan) plan = requestAnimationFrame(aktualisieren); };
   // am oberen/unteren Rand des Arbeitsbereichs weiterrollen, damit man über mehrere Seiten ziehen kann
@@ -3207,7 +3285,7 @@ function rahmenZiehen(e, sonst) {
     if (!box) { if (!dazu) sonst(); return; }
     aktualisieren(); box.remove(); box = null; document.body.classList.remove("ab-zieht-rahmen");
     const ids = mehr ? [...mehr.bs] : [];
-    if (ids.length === 1) { mehr = null; wahl = ids[0]; wahlFrei = null; zeichne(); zeigeEig(); return; }
+    if (ids.length === 1 && !mehr.it?.size) { mehr = null; wahl = ids[0]; wahlFrei = null; zeichne(); zeigeEig(); return; }
     mehrMarken(); zeigeEig(); fmtZustand();
   };
   document.addEventListener("pointermove", mv, true); document.addEventListener("pointerup", up, true); document.addEventListener("pointercancel", up, true);
@@ -3219,6 +3297,14 @@ function mehrMarken() {
   if (!mehr) return;
   for (const id of mehr.bs) $$(`.ab-bs[data-id="${CSS.escape(id)}"]`).forEach(el => el.classList.add("mit"));
   const m = $("#abMitte");
+  for (const [id, s] of mehrTeile()) {
+    const fl = aufgabenFlaechen(id); if (!fl) { mehr.it.delete(id); continue; }
+    for (const i of s) for (const q of fl.get(i) || []) {
+      const p = rechteckIn2(q), d = document.createElement("div");
+      d.className = "ab-mehr aufg"; Object.assign(d.style, { left: p.left - 2 + "px", top: p.top - 2 + "px", width: p.right - p.left + 4 + "px", height: p.bottom - p.top + 4 + "px" });
+      m.appendChild(d);
+    }
+  }
   for (const [key, t] of mehr.tx) {
     const el = $(`#abSeiten text[data-b="${CSS.escape(t.id)}"][data-ti="${t.n}"]`);
     if (!el) { mehr.tx.delete(key); continue; }
@@ -3231,6 +3317,11 @@ function formatZiele() {
   if (mehr) {
     const gr = new Map();
     for (const id of mehr.bs) { const st = stueckVon(id), b = doc.bs.find(x => x.id === id); if (st && b) gr.set(id, { b, info: st.r.tx.info, ns: st.r.tx.info.map((x, n) => x ? n : -1).filter(n => n >= 0) }); }
+    for (const [id, s] of mehrTeile()) {
+      const st = stueckVon(id), b = doc.bs.find(x => x.id === id); if (!st || !b) continue;
+      const ns = [...aufgabenTexte(id)].filter(([n, i]) => s.has(i) && st.r.tx.info[n]).map(([n]) => n);
+      if (ns.length) { if (!gr.has(id)) gr.set(id, { b, info: st.r.tx.info, ns: [] }); gr.get(id).ns.push(...ns); }
+    }
     for (const { id, n } of mehr.tx.values()) {
       if (mehr.bs.has(id)) continue;
       const st = stueckVon(id), b = doc.bs.find(x => x.id === id); if (!st || !b || !st.r.tx.info[n]) continue;
@@ -3292,7 +3383,7 @@ function kontextMenue(ev) {
     const tr = z?.t === "text" ? null : textBei(id, ev.clientX, ev.clientY);
     const ie = document.elementsFromPoint(ev.clientX, ev.clientY).find(x => x.hasAttribute?.("data-item") && x.closest(".ab-seite")), bI = doc.bs.find(x => x.id === id);
     itemZiel = ie && Array.isArray(bI?.items) && bI.items.length > 1 ? { id, i: +ie.getAttribute("data-item") } : null;
-    if (mehr && (mehr.bs.has(id) || (tr && mehr.tx.has(id + ":" + tr.n)))) { menueOeffnen(ev.clientX, ev.clientY, null, null, false, true); return; }
+    if (mehr && (mehr.bs.has(id) || (itemZiel && mehr.it?.get(id)?.has(itemZiel.i)) || (tr && mehr.tx.has(id + ":" + tr.n)))) { menueOeffnen(ev.clientX, ev.clientY, null, null, false, true); return; }
     mehrAus();
     if (wahl !== id) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); }
     textZiel = z?.t === "text" ? { id, zone: +zEl.dataset.zi } : tr ? { id, n: tr.n } : { id };
@@ -3301,15 +3392,15 @@ function kontextMenue(ev) {
 }
 function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
   $(".ab-pop")?.remove(); bandPop?.zu();
-  const nMehr = mehrfach ? (mehr.bs.size + [...mehr.tx.values()].filter(t => !mehr.bs.has(t.id)).length) : 0;
+  const nMehr = mehrfach ? (mehr.bs.size + mehrTeile().reduce((n, [, s]) => n + s.size, 0) + [...mehr.tx.values()].filter(t => !mehr.bs.has(t.id)).length) : 0;
   const b = doc.bs.find(z => z.id === (textZiel?.id || wahl)), st = formatStatus() || {};
   const pop = document.createElement("div"); pop.className = "ab-pop ab-kmenue";
   const fk = (c, l, ic) => `<button class="fk ${st[c] ? "an" : ""}" data-fmt="${c}" data-tip="${l}">${ic}</button>`;
   pop.innerHTML = `<div class="ab-km-leiste">${fk("b", "Fett (Strg+B)", "<b>F</b>")}${fk("i", "Kursiv (Strg+I)", "<i>K</i>")}${fk("u", "Unterstrichen (Strg+U)", "<u>U</u>")}${fk("m", "Markieren", '<span class="mk">M</span>')}<span class="ab-km-trenn"></span>
       ${FARBEN.map(([v, n, c]) => `<button class="ab-km-farbe ${(st.farbe || "#16202b") === (v || "#16202b") ? "an" : ""}" data-farbe="${v}" data-tip="${n}" style="--f:${c}"></button>`).join("")}</div>
-    ${imText ? "" : mehrfach ? `<div class="ab-km-liste"><div class="ab-km-titel">${nMehr} ${mehr.bs.size && !mehr.tx.size ? (nMehr === 1 ? "Baustein" : "Bausteine") : "markiert"}</div>
+    ${imText ? "" : mehrfach ? `<div class="ab-km-liste"><div class="ab-km-titel">${mehrWas() && !mehr.tx.size ? mehrText() : nMehr + " markiert"}</div>
       <button data-km="weg">${IC.leeren}<span>Formatierung zurücksetzen</span></button><button data-km="alles">${IC.alle}<span>Alles markieren</span><kbd>Strg+A</kbd></button>
-      ${mehr.bs.size ? `<hr><button data-km="mloeschen" class="gefahr">${IC.muell}<span>${mehr.bs.size === 1 ? "Baustein" : mehr.bs.size + " Bausteine"} löschen</span><kbd>Entf</kbd></button>` : ""}</div>` : `<div class="ab-km-liste">
+      ${mehrWas() ? `<hr><button data-km="mloeschen" class="gefahr">${IC.muell}<span>${mehrText().replace(/^1 Baustein$/, "Baustein").replace(/^1 Aufgabe$/, "Aufgabe")} löschen</span><kbd>Entf</kbd></button>` : ""}</div>` : `<div class="ab-km-liste">
       ${tr ? (tr.info.sperre ? `<button disabled>${IC.text}<span>Text bearbeiten<small>${esc(tr.info.sperre)}</small></span></button>` : `<button data-km="bearbeiten">${IC.text}<span>Text bearbeiten</span></button>`) : zone != null ? `<button data-km="zone">${IC.text}<span>Text bearbeiten</span></button>` : ""}
       <button data-km="weg">${IC.leeren}<span>Formatierung zurücksetzen</span></button>
       ${tr || zone != null ? `<button data-km="ganz">${IC.kategorie}<span>Ganzen Baustein markieren</span></button>` : ""}<button data-km="alles">${IC.alle}<span>Alles markieren</span><kbd>Strg+A</kbd></button>
@@ -3339,8 +3430,7 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
     else if (km === "mloeschen") entferneMehr();
     else if (km === "item" && itemZiel) {
       const bb = doc.bs.find(x => x.id === itemZiel.id); if (bb?.items?.length > 1) {
-        merken(); bb.items.splice(itemZiel.i, 1);
-        const fn = (B[bb.typ]?.f || []).find(f => f.t === "zahl" && ["n", "anzahl"].includes(f.k)); if (fn) bb[fn.k] = bb.items.length;
+        merken(); aufgabenRaus(bb, new Set([itemZiel.i]));
         geaendert(true); zeigeEig();
       }
     }
@@ -4019,30 +4109,32 @@ function tasten(e) {
     if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); e.stopImmediatePropagation(); kopfAktion(e.key === "ArrowDown" ? "runter" : "hoch", e.shiftKey ? 5 : 1); return; }
   }
   if (strg && e.key.toLowerCase() === "a" && !e.altKey) { e.preventDefault(); e.stopImmediatePropagation(); allesMarkieren(); return; }
-  if (e.key === "Enter" && !strg && !e.altKey && wahl && !mehr?.bs.size) { const sb = doc.bs.find(x => x.id === wahl); if (sb?.eigen && B[sb.typ]?.selbst) { e.preventDefault(); e.stopImmediatePropagation(); selbstFertig(sb); return; } }
-  if ((e.key === "Delete" || e.key === "Backspace") && mehr?.bs.size) { e.preventDefault(); e.stopImmediatePropagation(); entferneMehr(); return; }
+  if (e.key === "Enter" && !strg && !e.altKey && wahl && !mehrWas()) { const sb = doc.bs.find(x => x.id === wahl); if (sb?.eigen && B[sb.typ]?.selbst) { e.preventDefault(); e.stopImmediatePropagation(); selbstFertig(sb); return; } }
+  if ((e.key === "Delete" || e.key === "Backspace") && mehrWas()) { e.preventDefault(); e.stopImmediatePropagation(); entferneMehr(); return; }
   if ((e.key === "Delete" || e.key === "Backspace") && (wahl || wahlFrei)) { e.preventDefault(); e.stopImmediatePropagation(); if (wahl) entferne(wahl); else { merken(); doc.frei = doc.frei.filter(x => x.id !== wahlFrei); wahlFrei = null; geaendert(true); } return; }
   if (strg && !e.altKey && { b: 1, i: 1, u: 1 }[e.key.toLowerCase()] && formatZiele()) { e.preventDefault(); e.stopImmediatePropagation(); formatAnwenden(e.key.toLowerCase()); return; }
   if (strg && !e.altKey && "cxv".includes(e.key.toLowerCase()) && e.key.length === 1) {
     const k = e.key.toLowerCase();
-    const ids = mehr?.bs.size ? doc.bs.filter(b => mehr.bs.has(b.id)).map(b => b.id) : wahl ? [wahl] : [];
+    const ids = mehrWas() ? doc.bs.filter(b => mehr.bs.has(b.id) || mehr.it?.has(b.id)).map(b => b.id) : wahl ? [wahl] : [];
     if (k === "v") {
       if (!zwischen.length) return;
       e.preventDefault(); e.stopImmediatePropagation();
       let i = ids.length ? Math.max(...ids.map(idx)) + 1 : doc.bs.length;
+      mehr = null; // danach ist nur das Eingefügte gewählt
       zwischen.forEach(j => { const b = JSON.parse(j); b.id = uid(); delete b.ref; einfuegen(b, i++); });
       return;
     }
     if (!ids.length) return;
     e.preventDefault(); e.stopImmediatePropagation();
-    zwischen = ids.map(id => JSON.stringify(doc.bs[idx(id)]));
-    if (k === "x") { if (mehr?.bs.size) entferneMehr(); else entferne(ids[0]); }
+    // einzelne Aufgaben: als Baustein nur mit diesen Aufgaben
+    zwischen = ids.map(id => { const b = doc.bs[idx(id)], s = !mehr?.bs.has(id) && mehr?.it?.get(id); return JSON.stringify(s ? nurAufgaben(b, s) : b); });
+    if (k === "x") { if (mehrWas()) entferneMehr(); else entferne(ids[0]); }
     return;
   }
   if (!strg && !e.altKey && e.key.toLowerCase() === "r") {
     e.preventDefault(); e.stopImmediatePropagation();
     if (e.shiftKey) { alleWuerfeln(); return; }
-    if (mehr?.bs.size) { alleWuerfeln(new Set(mehr.bs)); return; }
+    if (mehrWas()) { alleWuerfeln(new Set(mehr.bs), new Map(mehrTeile())); return; }
     const b = selBaustein(); if (b && kannWuerfeln(b)) { merken(); wuerfeln(b); geaendert(true); } return;
   }
   if (e.key === "Tab" && !strg && !e.altKey && doc.bs.length) {
