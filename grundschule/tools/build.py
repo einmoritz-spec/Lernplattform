@@ -50,8 +50,8 @@ def inline(t):
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?!\w)", r"<em>\1</em>", t)
     t = re.sub(r"`(.+?)`", r"<code>\1</code>", t)
-    t = re.sub(r"\[(.+?)\]\((https?://[^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', t)
-    t = re.sub(r"\[(.+?)\]\((#/thema/[a-z]+/[a-z0-9-]+)\)", r'<a class="thema-link" href="\2">\1</a>', t)
+    t = re.sub(r"(?<!\[)\[([^\[\]]+)\]\((https?://[^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', t)
+    t = re.sub(r"(?<!\[)\[([^\[\]]+)\]\((#/thema/[a-z]+/[a-z0-9-]+)\)", r'<a class="thema-link" href="\2">\1</a>', t)
     t = re.sub(r"\[\[art ([^\]|]+)(?:\|([^\]]+))?\]\]", art_link, t)
     t = re.sub(r"\[\[ohne Beleg\]\]", '<span class="ohnebeleg" data-tip="Im Fachbuch nicht belegt">ohne Beleg</span>', t)
     t = re.sub(r"\[\[(" + "|".join(["lkb", "mat"] + [k for k in _werke() if k not in ("lkb", "lkbm")]) + r")\s+([^\]]+)\]\]", quelle, t)
@@ -221,7 +221,7 @@ def belege_oben(out):
             z = re.match(r"\d+", r.split(":")[-1])
             return (w, int(z.group(0)) if z else 0)
         gesammelt.sort(key=schluessel)
-        refs = "".join(gesammelt)
+        refs = " ".join(gesammelt)
         if kopf is None:
             oben = f'<div class="quellen-oben">{refs}</div>'
         else:
@@ -339,7 +339,7 @@ def md(text):
     def flush_tabelle():
         if not tabelle:
             return
-        zeilen = [[inline(z.strip()) for z in r.strip().strip("|").split("|")] for r in tabelle if not re.match(r"^\|[\s:|-]+\|$", r.strip())]
+        zeilen = [[inline(z.strip()) for z in re.split(r"\|(?![^\[]*\]\])", r.strip().strip("|"))] for r in tabelle if not re.match(r"^\|[\s:|-]+\|$", r.strip())]
         kopf = zeilen[0]
         out.append('<table class="tab"><thead><tr>' + "".join(f"<th>{z}</th>" for z in kopf) + "</tr></thead><tbody>" +
                    "".join("<tr>" + "".join(f"<td>{z}</td>" for z in r) + "</tr>" for r in zeilen[1:]) + "</tbody></table>")
@@ -371,7 +371,7 @@ def md(text):
         if s.startswith(":::artenbrowser"):
             flush_para(); flush_liste(); flush_tabelle(); flush_steck()
             teile = s[len(":::artenbrowser"):].split()
-            werk, filt = teile[0], dict(t.split("=", 1) for t in teile[1:] if "=" in t)
+            werk, filt = teile[0], {k: v.replace("_", " ") for k, v in (t.split("=", 1) for t in teile[1:] if "=" in t)}  # „_“ = Leerzeichen
             if werk not in ARTEN_WERKE:
                 FEHLER.append(f"Arten-Browser: unbekanntes Werk „{werk}“")
             browser[0] = True; ARTEN_BROWSER.append(werk)
@@ -814,7 +814,7 @@ def main():
                                "bilder": [b["src"][len("bilder/"):] for b in a["bilder"]], "fotos": [b["foto"] for b in a["bilder"]],
                                "felder": [f for f in a["felder"] if f[0] != "Wusstest du"],
                                "text": dict(a["felder"]).get("Wusstest du", ""),
-                               "quelle": werke.get(werk, {}).get("kurz", werk) + " S. " + a["seiten"]})
+                               "lr": a["lr"], "quelle": werke.get(werk, {}).get("kurz", werk) + " S. " + a["seiten"]})
     (ROOT / "js" / "blatt" / "steckbrief-daten.js").write_text(
         "/* erzeugt von tools/build.py – nicht von Hand ändern */\nAB.STECKBRIEFE = " + json.dumps(STECK_ALLE, ensure_ascii=False) + ";\n", encoding="utf-8")
     (daten / "index.json").write_text(json.dumps(index, ensure_ascii=False), encoding="utf-8")

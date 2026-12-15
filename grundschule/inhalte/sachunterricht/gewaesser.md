@@ -2,52 +2,95 @@
 titel: Lebensraum Gewässer
 bereich: natur
 klassen: 3, 4
-kurz: Teich, See, Bach und Fluss – Pflanzen und Tiere am und im Wasser, Gewässerschutz.
+kurz: Übersicht und Einstieg: Was ein Gewässer ist, stehend und fließend, Leben im Wasser, Gewässerschutz – mit Wegweiser zu allen Unterthemen.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
-bild: sachunterricht/teich.svg
-buch: gwf 46–91
-schlagworte: Teich, See, Bach, Fluss, stehendes Gewässer, fließendes Gewässer, Frosch, Libelle, Wasserläufer, Fisch, Schilf, Seerose, Kaulquappe, Gewässerschutz, Wassergüte
+bild: sachunterricht/gewaesser-tpw/gewaesser/teich-zu-ablauf.webp
+buch: tpw 5–12, 24, 34 | gwf 46–91
+schlagworte: Gewässer, Teich, See, Bach, Fluss, Meer, stehendes Gewässer, fließendes Gewässer, Moor, Grundwasser, Speichern, Transportieren, Sauerstoff, Temperatur, Salz, Nährstoffe, Frosch, Libelle, Wasserläufer, Fisch, Schilf, Seerose, Gewässerschutz, Wassergüte
+feld: wasser
 ---
 ## Sachinfo
-Man unterscheidet **stehende Gewässer** (Tümpel, Weiher, Teich, See) und **fließende Gewässer** (Quelle, Bach, Fluss, Strom). Tümpel trocknen ab und zu aus, Teiche und Stauseen sind vom Menschen angelegt. Viele Seen entstanden nach der letzten Eiszeit; der größte See Deutschlands ist der Bodensee. [[gwf 70]] [[gwf 72]]
+### Was ist ein Gewässer?
+Das Wasser auf der Erde ist nicht gleichmäßig verteilt: Über 70 % der Erdoberfläche sind von Wasser bedeckt, doch 96,5 % aller Wasservorräte sind in den Weltmeeren gebunden, knapp 1,8 % in Eis und Schnee und rund 1,7 % im Grundwasser. Alle Oberflächengewässer zusammen (Bäche, Flüsse, Ströme, Tümpel, Weiher, Teiche, Seen) machen nur 0,013 % aus; Süßwasser ist insgesamt nur etwa 2,5 % der Vorräte. Mehr dazu, auch zum Wasserkreislauf, steht im Thema [Wasser – Zustandsformen und Wasserkreislauf](#/thema/sachunterricht/wasser). [[tpw 5–6]]
 
-### Zonen eines Sees
-- **Uferregion:** Hier leben die meisten Tiere und Pflanzen. Am Rand stehen Weiden, Moorbirken oder Erlen, darunter Seggen (Versteck für Kammmolche). An der Wassergrenze wachsen **Schilfrohr** und **Rohrkolben** (Nistplatz der Rohrdommel), im Wasser **Seerosen** und Unterwasserpflanzen. Die Uferregion reicht so weit, wie Licht auf den Boden fällt.
-- **Freiwasserzone:** lichtdurchflutet, reich an Plankton und Sauerstoff – Heimat vieler Fische. Darunter liegt ein dämmriger Bereich, in tiefen Seen ganz unten eine Schicht mit etwa 4 °C, in die sich Fische im Winter zurückziehen.
-- **Tiefenzone:** dunkler, sauerstoffarmer Boden. Abgestorbene Tiere und Pflanzen sinken hinab und sind Nahrung für Würmer und Larven. Im Frühjahr und Herbst mischt sich das Wasser, dann gelangt Sauerstoff in die Tiefe. [[gwf 72–73]]
+In Mitteleuropa gibt es Lebensräume im Meer und in Binnengewässern. Im Meer prägt der hohe Salzgehalt das Leben, die Binnengewässer sind meist Süßwasser mit sehr wenig Salz. [[tpw 10]]
 
-**Pflanzen** wie Seerose und Wasserpest geben Sauerstoff ab und bieten Tieren Versteck. [[ohne Beleg]]
+### Arten von Gewässern
+| Gruppe | Beispiele |
+|---|---|
+| **Unterirdisch** | Grundwasser, Höhlengewässer |
+| **Fließend** (oberirdisch) | Quelle, Gebirgsbach, Fluss, Strom |
+| **Stehend** (oberirdisch) | See, Weiher, Teich, Tümpel und andere kleine Gewässer, die dauerhaft bestehen oder zeitweise austrocknen; außerdem Binnensalzgewässer |
+| **Übergang und Verlandung** | Moore, Sümpfe |
 
-### Gleichgewicht im See
-Kleine Fische wie Brachse und Rotauge fressen Zooplankton, Würmer und Insektenlarven; sie selbst sind Beute von Hecht, Zander, Wels und Fischadler. Fehlen die Räuber, vermehren sich die Kleinfische stark, fressen die Wasserflöhe weg, und Algen können wuchern – es kommt zu Sauerstoffmangel. [[gwf 83]]
+Stehende Gewässer ohne Tiefenzone heißen Weiher oder Teich. Weiher sind natürlich entstanden, Teiche künstlich vom Menschen gemacht (zum Beispiel Fisch-, Löschwasser- und Gartenteiche). Wer von einem See spricht, meint ein stehendes Gewässer mit einer Tiefen- oder Freiwasserzone. Tümpel trocknen zeitweise aus; Stauseen sind vom Menschen angelegt. [[tpw 10]] [[tpw 12]] [[gwf 70]] [[gwf 72]]
 
-### Von der Quelle bis zur Mündung
-- **Quelle und Bach (Oberlauf):** schnelles, kühles (meist unter 15 °C), sauerstoffreiches, nährstoffarmes Wasser über Steinen und Kies. Hier leben Larven von Eintags- und Steinfliegen und die **Forelle**. Ein Bach wird zum Fluss, wenn er tiefer als 150 cm und breiter als 5 m ist.
-- **Mittellauf:** Die Strömung lässt nach, Kies und Sand lagern sich ab; Insektenlarven sind Nahrung für Barbe und Brachse.
-- **Unterlauf:** träge, Sand und Schlamm am Grund, weniger Sauerstoff, mehr Wasserpflanzen; Karpfen, Zander, Aal und Wels. Im Sommer über 20 °C.
-- **Mündung:** breit, langsam, trüb und manchmal leicht salzig, bis 25 °C; Kaulbarsch und Flunder. [[gwf 48–49]]
+### Speichern oder Transportieren
+> Fließgewässer **transportieren** Wasser, stehende Gewässer **speichern** es.
 
-Strömung, Sauerstoff und Temperatur bestimmen also, wer wo lebt. Manche Tiere zeigen die **Gewässergüte** an: Muscheln wie die Bachmuschel reagieren empfindlich auf Schadstoffe, der Bestand des Fischadlers zeigt die Schadstoffbelastung an. [[gwf 57]] [[gwf 91]] Steinfliegenlarven leben nur in sehr sauberem Wasser. [[ohne Beleg]]
+- In einem **Fließgewässer** bleibt das Wasser nur kurz an einer Stelle und wird ständig durchmischt. Tiere und Pflanzen brauchen Anpassungen gegen die Strömung, sonst werden sie fortgespült. Viele wirbellose Kleintiere leben deshalb am Gewässergrund; im freien Wasser kommen nur gute Schwimmer wie Fische zurecht. Eine kurze Zufuhr von Nährstoffen wirkt sich kaum aus.
+- In einem **stehenden Gewässer** wird das Wasser über Zu- und Abflüsse zwar auch erneuert, das dauert aber viel länger. Ohne Strömung können auch schwebende Kleinstlebewesen (Plankton) im freien Wasser leben. Stehende Gewässer gelten als „Nährstofffallen“.
 
-### Wanderfische
-**Lachse** schlüpfen im Fluss, wandern ins Meer und kehren zum Laichen an ihren Geburtsort zurück. **Aale** machen es umgekehrt: Sie wachsen in Flüssen auf und wandern bis zu 7.000 km zum Laichen in die Sargassosee. Staustufen versperren ihnen den Weg; **Fischtreppen** helfen. [[gwf 55]] [[gwf 65]]
+Welche Folgen das für Tiere und Pflanzen hat, steht in den Themen [Teich, Weiher, See](#/thema/sachunterricht/teich-see) und [Bach und Fluss](#/thema/sachunterricht/bach-fluss). [[tpw 10]] [[tpw 24]]
+
+### Was Wasser für Lebewesen ausmacht
+Ob ein Gewässer für eine Art geeignet ist, hängt von mehreren Bedingungen ab, die von Art zu Art verschieden sind:
+- **Temperatur:** Kaltes Wasser enthält mehr Sauerstoff als warmes. Ein Gebirgsbach ist kälter, nährstoffärmer und sauerstoffreicher als ein Weiher.
+- **Sauerstoff:** Fische nehmen ihn mit den Kiemen aus dem Wasser. Bachforellen brauchen viel davon und leben nur in kalten Gewässern, Karpfen kommen mit weniger zurecht und vertragen auch warmes Wasser (genaue Werte im Thema [Wasser](#/thema/sachunterricht/wasser)).
+- **Salz:** Eine Wellhornschnecke aus dem Meer überlebt im Süßwassersee nicht, eine Libellenlarve nicht in der salzhaltigen Nordsee.
+- **Nährstoffe:** Nährstoffarme Gewässer (Hochgebirgsseen, Quellflüsse) ernähren nur wenige Fische. Zu viele Nährstoffe lassen erst Pflanzen und Algen stark wachsen; sterben sie ab, verbrauchen Bakterien und Pilze beim Abbau Sauerstoff. Im Extremfall sterben dann Fische.
+- **Säure:** Sehr saures Wasser, etwa in vielen Moorweihern, ist für viele Wassertiere unbewohnbar; dort leben oft keine Fische.
+
+Wasserpflanzen wie Seerose und Wasserpest geben Sauerstoff ab und bieten Tieren Verstecke. [[ohne Beleg]]
+
+Außerdem trägt die Oberflächenspannung („Haut“ des Wassers) Wasserläufer und Wasserlinsen. [[tpw 7–10]]
+
+### Sicherheit am Wasser
+**Nie allein** ans Wasser, Gewässer nur mit Aufsicht erkunden, rutschige Ufer meiden, Hände waschen nach Wasserkontakt, **Rettungsregeln** besprechen. Gegen Mückenstiche helfen lange Kleidung und für Kinder geeignete Schutzmittel; gegen Juckreiz kühlen statt kratzen. [[gwf 77]] Tipps zum Erkunden stehen im Thema [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden).
+
+> In Sachsen-Anhalt fließen Elbe und Saale, in Thüringen Saale und Werra, in Hessen Main, Lahn und Fulda. [[ohne Beleg]]
+
+### Gewässerschutz
+Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Begradigte Flüsse und Deiche haben viele **Auen** zerstört, die bei Hochwasser Wasser aufnehmen und Lebensraum für über 12.000 Arten sind; heute werden Auen wiederhergestellt. Die Bachmuschel ist aus 90 % ihres früheren Gebiets verschwunden, auch wegen Nährstoffen aus der Landwirtschaft; die Wasserqualität hat sich vielerorts verbessert. An Straßen helfen **Krötenzäune** und **Amphibientunnel**: Bei 60 Autos pro Stunde können 90 % der wandernden Kröten überfahren werden. [[gwf 57]] [[gwf 61]] [[gwf 89]]
+
+Auch Bauwerke belasten Flüsse: Wehre, Schleusen und Kraftwerke unterbrechen das Gewässer, Wanderfische kommen nicht mehr zu ihren Laichplätzen, und in Mitteleuropa gibt es keinen Fluss mehr, der von der Quelle bis zur Mündung ganz naturnah ist. [[tpw 25–26]]
+
+Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen. [[ohne Beleg]]
+
+### Gewässergüte anzeigen
+Manche Tiere zeigen an, wie sauber ein Gewässer ist: Muscheln wie die Bachmuschel reagieren empfindlich auf Schadstoffe, der Bestand des Fischadlers zeigt die Schadstoffbelastung an. [[gwf 57]] [[gwf 91]] Steinfliegenlarven kommen nur in sauberen, sauerstoffreichen Fließgewässern vor und gelten als wichtige Zeigerarten für die Gewässergüte. [[tpw 222–223]]
+
+### Zusammenfassungen der Unterthemen
+Die ausführlichen Abschnitte stehen in den Unterthemen; hier jeweils das Wichtigste.
+
+**Zonen eines Sees** (mehr in [Teich, Weiher, See](#/thema/sachunterricht/teich-see)): In der **Uferregion** leben die meisten Tiere und Pflanzen (Weiden, Moorbirken und Erlen am Rand, darunter Seggen als Versteck für Kammmolche; an der Wassergrenze Schilfrohr und Rohrkolben, der Nistplatz der Rohrdommel; im Wasser Seerosen und Unterwasserpflanzen); sie reicht so weit, wie Licht auf den Boden fällt. Die **Freiwasserzone** ist lichtdurchflutet, reich an Plankton und Sauerstoff und Heimat vieler Fische; in tiefen Seen liegt ganz unten eine Schicht mit etwa 4 °C, in die sich Fische im Winter zurückziehen. Die **Tiefenzone** ist dunkel und sauerstoffarm; im Frühjahr und Herbst mischt sich das Wasser, und Sauerstoff gelangt in die Tiefe. [[gwf 72–73]] [[tpw 12]]
+
+**Gleichgewicht im See** ([Teich, Weiher, See](#/thema/sachunterricht/teich-see)): Kleine Fische wie Brachse und Rotauge fressen Zooplankton, Würmer und Insektenlarven und sind Beute von Hecht, Zander, Wels und Fischadler. Fehlen die Räuber, fressen die Kleinfische die Wasserflöhe weg, Algen wuchern, und es kommt zu Sauerstoffmangel. [[gwf 83]]
+
+**Von der Quelle bis zur Mündung** (mehr in [Bach und Fluss](#/thema/sachunterricht/bach-fluss)): Die Bedingungen ändern sich auf dem Weg zum Meer. Nach der Fibel ist das Wasser an Quelle und Bach (Oberlauf) schnell, kühl (meist unter 15 °C), sauerstoffreich und nährstoffarm und fließt über Steine und Kies (Larven von Eintags- und Steinfliegen, Forelle); im Mittellauf lässt die Strömung nach, Kies und Sand lagern sich ab, und Insektenlarven sind Nahrung für Barbe und Brachse; im Unterlauf ist das Wasser träge, im Sommer über 20 °C und sauerstoffärmer (Karpfen, Zander, Aal, Wels); an der Mündung ist es breit, trüb und manchmal leicht salzig, bis 25 °C (Kaulbarsch, Flunder). Wo ein Bach zum Fluss wird, ist fließend; meist rechnet man dazu ab einer Breite von etwa 5 m (die Fibel nennt zusätzlich eine Tiefe von 150 cm). [[gwf 48–49]] [[tpw 24–26]]
+
+**Wanderfische** ([Fische](#/thema/sachunterricht/fische)): Lachse schlüpfen im Fluss, wandern ins Meer und kehren zum Laichen an ihren Geburtsort zurück. Aale wachsen in Flüssen auf und wandern bis zu 7.000 km zum Laichen in die Sargassosee. Staustufen versperren den Weg, Fischtreppen helfen. [[gwf 55]] [[gwf 65]]
+
+**Entwicklung des Frosches** ([Frösche, Kröten, Molche](#/thema/sachunterricht/amphibien)): Laich (Eier im Wasser) → Kaulquappe mit Kiemen und Schwanz → Hinterbeine → Vorderbeine → Jungfrosch mit Lungenatmung. Die meisten Amphibien verbringen ihre erste Lebensphase im Wasser; im Frühjahr wandern die Erwachsenen zu ihren Laichgewässern. [[gwf 89]]
+
+**Angeln und Fischerei** ([Fische](#/thema/sachunterricht/fische)): Wer angeln will, braucht einen Fischereischein (meist nach einer Prüfung) und einen Erlaubnisschein für das jeweilige Gewässer. Die meisten Süßwasserfische aus Deutschland, vor allem Forellen und Karpfen, stammen aus Aquakultur (Zuchtteichen). [[gwf 59]] [[gwf 81]]
+
+**Meer** ([Meer und Küste](#/thema/sachunterricht/meer-kueste)): Salzwasser stellt andere Anforderungen als Süßwasser, Gezeiten lassen weite Strandbereiche trockenfallen, starke Strömungen erschweren das Festhalten, Stürme türmen Wellen auf. [[tpw 34]]
 
 ### Bewohner
 Neben den Fischen leben am und im Wasser Insekten (Libellen, Wasserläufer, Rückenschwimmer, Stechmücken), Muscheln, Krebse, Amphibien (Frösche, Kröten, Unken, Molche), die Ringelnatter, Vögel (Graureiher, Eisvogel, Blässhuhn, Wasseramsel, Graugans) und Säugetiere wie Fischotter und Biber. Wasservögel fetten ihr Gefieder mit dem Sekret der Bürzeldrüse; Reiher nutzen Puderdunen. [[gwf 56–57]] [[gwf 62–63]] [[gwf 66–67]] [[gwf 76–77]] [[gwf 88–89]]
 
-### Entwicklung des Frosches (Metamorphose)
-**Laich** (Eier im Wasser) → **Kaulquappe** mit Kiemen und Schwanz → Hinterbeine → Vorderbeine → **Jungfrosch** mit Lungenatmung. Die meisten Amphibien verbringen ihre erste Lebensphase im Wasser; im Frühjahr wandern die Erwachsenen zu ihren Laichgewässern. [[gwf 89]]
-
-### Gewässerschutz
-Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Begradigte Flüsse und Deiche haben viele **Auen** zerstört, die bei Hochwasser Wasser aufnehmen und Lebensraum für über 12.000 Arten sind; heute werden Auen wiederhergestellt. Die Bachmuschel ist aus 90 % ihres früheren Gebiets verschwunden, auch wegen Nährstoffen aus der Landwirtschaft; die Wasserqualität hat sich vielerorts verbessert. An Straßen helfen **Krötenzäune** und **Amphibientunnel**: Bei 60 Autos pro Stunde können 90 % der wandernden Kröten überfahren werden. [[gwf 57]] [[gwf 61]] [[gwf 89]] Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen. [[ohne Beleg]]
-
-### Angeln und Fischerei
-Wer angeln will, braucht einen **Fischereischein** (meist nach einer Prüfung) und einen **Erlaubnisschein** für das jeweilige Gewässer. Die meisten Süßwasserfische aus Deutschland – vor allem Forellen und Karpfen – stammen aus **Aquakultur** (Zuchtteichen). [[gwf 59]] [[gwf 81]]
-
-### Sicherheit
-**Nie allein** ans Wasser, Gewässer nur mit Aufsicht erkunden, rutschige Ufer meiden, Hände waschen nach Wasserkontakt, **Rettungsregeln** besprechen. Gegen Mückenstiche helfen lange Kleidung und für Kinder geeignete Schutzmittel; gegen Juckreiz kühlen statt kratzen. [[gwf 77]]
-
-> In Sachsen-Anhalt fließen Elbe und Saale, in Thüringen Saale und Werra, in Hessen Main, Lahn und Fulda.
+### Wegweiser zu den Unterthemen
+- [Teich, Weiher, See](#/thema/sachunterricht/teich-see)
+- [Bach und Fluss](#/thema/sachunterricht/bach-fluss)
+- [Meer und Küste](#/thema/sachunterricht/meer-kueste)
+- [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden)
+- [Säugetiere am Wasser](#/thema/sachunterricht/saeugetiere-am-wasser)
+- [Wasservögel](#/thema/sachunterricht/wasservoegel)
+- [Frösche, Kröten, Molche](#/thema/sachunterricht/amphibien)
+- [Fische](#/thema/sachunterricht/fische)
+- [Kleintiere im Wasser](#/thema/sachunterricht/kleintiere-im-wasser)
+- [Wasserpflanzen](#/thema/sachunterricht/wasserpflanzen)
 
 ## Steckbriefe
 :::artenbrowser tpw
@@ -196,17 +239,32 @@ Artenschutz: gefährdet; Zunahme der Bestände im Nordosten Deutschlands
 Text: Im Sturzflug greift er Fische und taucht dabei bis zu einen Meter tief. Sein Bestand zeigt an, wie sauber die Gewässer sind.
 :::
 
+
 ## Typische Fehler
+- „Alles Wasser ist gleich.“ Bach, Weiher und Meer unterscheiden sich in Temperatur, Sauerstoff, Nährstoffen und Salz, deshalb leben dort verschiedene Tiere.
+- „Ein Fluss ist einfach ein großer Bach mit festen Maßen.“ Der Übergang ist fließend, es gibt keine feste Grenze.
+- „Süßwasser gibt es überall reichlich.“ Nur etwa 2,5 % des Wassers der Erde sind Süßwasser.
 - Kaulquappen werden für Fische gehalten.
 - Wasserläufer werden für Spinnen gehalten (Insekt mit 6 Beinen).
 - Der Flussbarsch lebe nur in Flüssen – er lebt auch in Seen und Teichen.
 
 ## Für Kinder
-An einem **Teich** wächst **Schilf**, auf dem Wasser schwimmt die **Seerose**, und Frösche quaken.
+Es gibt Wasser, das **steht**, und Wasser, das **fließt**. Ein **Teich** und ein **See** stehen, ein **Bach** und ein **Fluss** fließen.
+
+Am Teich wächst **Schilf**, auf dem Wasser schwimmt die **Seerose**, und Frösche quaken. Im Bach lebt die **Forelle**, im Meer schmeckt das Wasser salzig.
+
+Jedes Tier braucht das Wasser, das zu ihm passt: kalt oder warm, mit viel oder wenig Luft zum Atmen, süß oder salzig.
 
 Aus einem **Froschei** wird eine **Kaulquappe** – und daraus ein kleiner **Frosch**!
 
 ## Bilder
+![Teich mit Zu- und Ablauf](sachunterricht/gewaesser-tpw/gewaesser/teich-zu-ablauf.webp)
+![Kleiner Gebirgsbach: Fließgewässer transportieren Wasser](sachunterricht/gewaesser-tpw/gewaesser/bachkaskade.webp)
+![Gebirgsbach](sachunterricht/gewaesser-tpw/gewaesser/gebirgsbach-gunzesrieder-ach.webp)
+![Schnell strömender Gebirgsfluss](sachunterricht/gewaesser-tpw/gewaesser/gebirgsfluss-bregenzerach.webp)
+![Moorweiher mit saurem Wasser](sachunterricht/gewaesser-tpw/gewaesser/moorweiher.webp)
+![Junge Höckerschwäne zwischen Wasserlinsen](sachunterricht/gewaesser-tpw/gewaesser/hoeckerschwaene-wasserlinsen.webp)
+![Brandung an der Ostsee](sachunterricht/gewaesser-tpw/gewaesser/ostsee-brandung.webp)
 ![Teich](sachunterricht/teich.svg)
 ![Eisvogel](sachunterricht/gewaesser/eisvogel.webp)
 ![Graureiher](sachunterricht/gewaesser/graureiher.webp)
@@ -236,29 +294,32 @@ Aus einem **Froschei** wird eine **Kaulquappe** – und daraus ein kleiner **Fro
 ## Aufgaben
 - ★ Nenne drei Tiere am Teich. => z. B. Frosch, Libelle, Ente
 - ★ Stehendes oder fließendes Gewässer: Bach, See, Fluss, Teich? => fließend, stehend, fließend, stehend
+- ★ Richtig oder falsch: Ein Bach fließt, ein Teich steht. => richtig
 - ★ Ordne die Entwicklung des Frosches. => Laich, Kaulquappe, Kaulquappe mit Beinen, Jungfrosch, Frosch
+- ★★ Richtig oder falsch: Ein Teich ist immer von allein entstanden. => falsch; Teiche hat der Mensch angelegt, Weiher sind natürlich entstanden
 - ★★ Wie atmet eine Kaulquappe, wie ein Frosch? => mit Kiemen; mit Lunge (und Haut)
 - ★★ Warum kann der Wasserläufer auf dem Wasser laufen? => Oberflächenspannung und wasserabweisende Härchen
 - ★★ Welcher Fluss fließt durch deine Region? => individuell
-- ★★★ Untersuche Kleintiere im Bach. Was verraten sie über die Wassergüte? => saubere Bäche: z. B. Steinfliegenlarven; belastete: z. B. Rote Zuckmückenlarven
-- ★★ Ab wann wird ein Bach zum Fluss? => wenn er tiefer als 150 cm und breiter als 5 m ist
 - ★★ Nenne die drei Zonen eines Sees. => Uferregion, Freiwasserzone, Tiefenzone
+- ★★ Richtig oder falsch: Eine Meeresschnecke kann im Süßwassersee leben. => falsch; Meerestiere brauchen Salzwasser
+- ★★ Welches Wasser hat mehr Luft zum Atmen für Fische, warmes oder kaltes? => kaltes Wasser
 - ★★★ Lachs und Aal wandern. Was ist der Unterschied? => Der Lachs schlüpft im Fluss und wächst im Meer auf; der Aal wächst im Fluss auf und laicht im Meer (Sargassosee).
 - ★★★ Was passiert in einem See, wenn die Raubfische fehlen? => Kleinfische vermehren sich, fressen Wasserflöhe; Algen wuchern, Sauerstoffmangel.
 - ★★★ Warum werden an Straßen im Frühling Krötenzäune aufgestellt? => Kröten wandern zu ihren Laichgewässern und werden sonst überfahren.
 
 ## Versuche
 ### Oberflächenspannung
-Eine Büroklammer vorsichtig mit einem Stück Papier auf Wasser legen. Das Papier sinkt, die Klammer schwimmt. Ein Tropfen Spülmittel – und sie geht unter.
+Eine Büroklammer vorsichtig mit einem Stück Papier auf Wasser legen. Das Papier sinkt, die Klammer schwimmt. Ein Tropfen Spülmittel – und sie geht unter. [[ohne Beleg]]
 
 ### Wasserproben
-Wasserproben von Teich und Leitungswasser in Gläsern vergleichen: Farbe, Geruch, Trübung, Schwebeteilchen unter der Lupe. Teichwasser mit Mikroskop betrachten (wenn vorhanden).
+Wasserproben von Teich und Leitungswasser in Gläsern vergleichen: Farbe, Geruch, Trübung, Schwebeteilchen unter der Lupe. Teichwasser mit Mikroskop betrachten (wenn vorhanden). [[ohne Beleg]]
 
 ### Gewässergüte mit Tieren
-Kleintiere im Bach mit Kescher fangen und mit Bestimmungskarte als **Zeigerarten** einordnen: Wer lebt hier, wie sauber ist der Bach?
+Kleintiere im Bach mit Kescher fangen und als **Zeigerarten** einordnen: Wer lebt hier, wie sauber ist der Bach? Grundlage ist das Saprobiensystem mit seinen Indikatorarten (Tabelle in [Bach und Fluss](#/thema/sachunterricht/bach-fluss)). [[tpw 32–33]]
 
 ## Unterrichtsideen
 - **Gewässerexkursion** mit Keschern und Becherlupen (Sicherheitsregeln!).
+- **Gewässer-Steckbrief:** Teich, Bach und Meer nach Temperatur, Strömung und Salz vergleichen.
 - **Schulteich oder Mini-Teich in der Wanne:** Kleines Biotop im Schulgarten.
 - **Froschentwicklung beobachten:** Laich nur im Fachhandel oder Fotoreihe, keine Entnahme aus der Natur.
 - **Bachlauf nachbauen:** Sandkasten mit Wasser, Quelle, Mündung.
@@ -270,18 +331,24 @@ Kleintiere im Bach mit Kescher fangen und mit Bestimmungskarte als **Zeigerarten
 ## Spiele und Methoden
 - **Froschhüpfen:** Entwicklung spielerisch darstellen.
 - **Gewässer-Memory.**
-- **Wer lebt hier?** Tiere und Zonen zuordnen.
+- **Wer lebt hier?** Tiere und Gewässer zuordnen.
+- **Steht oder fließt?** Bewegungsspiel: Kinder ordnen Gewässerkarten zu.
 - **Wasserkreislauf-Spiel.**
 - **Bachbewohner-Quiz.**
 
 ## Differenzierung
 - **Hilfen:** Bilderkarten, Zonenbilder, Beschriftungshilfen.
-- **Fördern:** Teich-Zonen und drei Tierarten kennen, Froschentwicklung ordnen.
+- **Fördern:** Stehend und fließend unterscheiden, drei Tierarten kennen, Froschentwicklung ordnen.
 - **Fordern:** Gewässergüte, Anpassungen von Tieren, Gewässerschutz diskutieren, Messungen (Temperatur, pH).
 - **Sicherheit:** Nur unter Aufsicht, rutschfeste Schuhe, Kinder nicht ins Wasser lassen.
 
 ## Wortschatz
+- Gewässer: Wasser in der Natur, zum Beispiel Bach, Teich, See oder Meer
 - stehendes Gewässer: Wasser ohne Strömung
+- fließendes Gewässer: Wasser, das in eine Richtung strömt
+- Grundwasser: Wasser im Boden
+- Süßwasser: Wasser mit sehr wenig Salz
+- Plankton: winzige Lebewesen, die im Wasser schweben
 - Kaulquappe: Junge Frösche mit Schwanz
 - Laich: Eier von Fröschen und Fischen
 - Metamorphose: Verwandlung
