@@ -1694,6 +1694,9 @@ const TAB_MAL = {
   },
   pruefe: (d, it, eig) => AB.propagiere(tabMalRegeln(d), eig).konflikt != null ? "widerspruch" : "",
   werte: (d, it) => AB.propagiere(tabMalRegeln(d), { ...(it.vl || {}), ...it.eig, ...(it.zus || {}) }).werte,
+  alle(d, it) { const [sp, zl] = tabMasse(d), e = { ...(it.vl || {}), ...it.eig }, C = Math.min(100, Math.max(+d.max || 10, +d.maxL || 10, ...Object.values(e).map(Number)));
+    return AB.propAlle(tabMalRegeln(d), e, [...Array.from({ length: sp }, (_, i) => "o" + i), ...Array.from({ length: zl }, (_, j) => "l" + j)], 1, C, tabFelder(d)); },
+  setze(it, x) { it.zus = x; },
 };
 const tabS = d => d.op === "·" ? TAB_MAL : TAB_PLUS, tabSig = d => "t" + (d.op === "·" ? "·" : "+") + tabMasse(d).join("x");
 function tabSelbstRender(d, c) {
@@ -1720,6 +1723,7 @@ const TAB_SELBST = {
   wort: ["Tabelle", "Tabellen"], einzeln: true, aus: ["geordnet"],
   leer: d => ({ eig: {}, sig: tabSig(d) }), passt: (d, it) => it.sig === tabSig(d), felder: tabFelder,
   fertig: (d, it) => tabS(d).fertig(d, it), offen: it => { delete it.los; delete it.zus; },
+  alle: (d, it) => tabS(d).alle(d, it), setze: (it, x, d) => tabS(d).setze(it, x),
   loesen: (d, it, opt) => tabS(d).loesen(d, it, opt), pruefe: (d, it, eig) => tabS(d).pruefe(d, it, eig), werte: (d, it) => tabS(d).werte(d, it),
 };
 baustein("rechentabelle", {
