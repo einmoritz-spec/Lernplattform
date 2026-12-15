@@ -723,7 +723,7 @@ function literaturHtml() {
   const l = (Z.lit || []);
   if (!l.length) return "";
   const zeile = b => b.pdf
-    ? `<div class="lit"><div><b>${esc(b.titel)}</b><small>${esc(b.verlag)}${b.jahr ? " " + esc(b.jahr) : ""}</small>${b.lizenz ? `<small class="lit-lizenz">${esc(b.lizenz)}</small>` : ""}</div><a class="knopf" href="${esc(b.pdf)}" target="_blank" rel="noopener">Öffnen</a></div>`
+    ? `<div class="lit"><div><b>${esc(b.titel)}</b><small>${b.autoren ? esc(b.autoren) + " · " : ""}${esc(b.verlag)}${b.jahr ? " " + esc(b.jahr) : ""}</small>${b.lizenz ? `<small class="lit-lizenz">${esc(b.lizenz)}</small>` : ""}</div><a class="knopf" href="${esc(b.pdf)}" target="_blank" rel="noopener">Öffnen</a></div>`
     : `<div class="lit"><div><b>${esc(b.titel)}</b><small>${b.autoren ? esc(b.autoren) + " · " : ""}${esc(b.verlag)} ${esc(b.jahr)}${b.isbn ? " · ISBN " + esc(b.isbn) : ""}</small></div>
     <button class="knopf" data-litpdf="${b.id}">Buch hinterlegen</button></div>`;
   const REIHEN_LIT = { bmleh: "Broschüren des Bundeslandwirtschaftsministeriums", bzfe: "Bundeszentrum für Ernährung (BZfE)" };
