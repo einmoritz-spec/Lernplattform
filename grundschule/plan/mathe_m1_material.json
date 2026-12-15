@@ -1,0 +1,132 @@
+{
+ "pkazwf:1": {
+  "titel": "Zwanzigerfeld und Plättchen zum Ausschneiden",
+  "bild": "bilder/material/pkazwf-1-1.webp",
+  "bilder": [
+   "bilder/material/pkazwf-1-1.webp",
+   "bilder/material/pkazwf-1-2.webp",
+   "bilder/material/pkazwf-1-3.webp"
+  ]
+ },
+ "pkazzs:1": {
+  "titel": "Standortbestimmung: Zahlen zerlegen – Zahlraum bis 20",
+  "bild": "bilder/material/pkazzs-1-1.webp",
+  "bilder": [
+   "bilder/material/pkazzs-1-1.webp",
+   "bilder/material/pkazzs-1-2.webp",
+   "bilder/material/pkazzs-1-3.webp",
+   "bilder/material/pkazzs-1-4.webp",
+   "bilder/material/pkazzs-1-5.webp"
+  ]
+ },
+ "pkaib10:1": {
+  "titel": "Blitzblickkartei „Immer 10“",
+  "bild": "bilder/material/pkaib10-1-1.webp",
+  "bilder": [
+   "bilder/material/pkaib10-1-1.webp",
+   "bilder/material/pkaib10-1-2.webp",
+   "bilder/material/pkaib10-1-3.webp",
+   "bilder/material/pkaib10-1-4.webp",
+   "bilder/material/pkaib10-1-5.webp",
+   "bilder/material/pkaib10-1-6.webp",
+   "bilder/material/pkaib10-1-7.webp",
+   "bilder/material/pkaib10-1-8.webp",
+   "bilder/material/pkaib10-1-9.webp",
+   "bilder/material/pkaib10-1-10.webp",
+   "bilder/material/pkaib10-1-11.webp",
+   "bilder/material/pkaib10-1-12.webp"
+  ]
+ },
+ "pka11u:1": {
+  "titel": "Einspluseins richtig üben – Übersicht über die Aufgaben",
+  "bild": "bilder/material/pka11u-1.webp"
+ },
+ "pka11v:1": {
+  "titel": "1+1-Karten: Verdopplungsaufgaben (Vorder- und Rückseite)",
+  "bild": "bilder/material/pka11v-1-1.webp",
+  "bilder": [
+   "bilder/material/pka11v-1-1.webp",
+   "bilder/material/pka11v-1-2.webp"
+  ]
+ },
+ "pkagas:1": {
+  "titel": "Standortbestimmung: Geschickte Addition – Zahlraum bis 20",
+  "bild": "bilder/material/pkagas-1.webp"
+ },
+ "pka100s:1": {
+  "titel": "Standortbestimmung: Orientierung im Zahlraum bis 100",
+  "bild": "bilder/material/pka100s-1-1.webp",
+  "bilder": [
+   "bilder/material/pka100s-1-1.webp",
+   "bilder/material/pka100s-1-2.webp"
+  ]
+ },
+ "pkahaa:1": {
+  "titel": "Arbeitsblätter: Rechenstrategien zur Addition entwickeln, nachvollziehen und anwenden",
+  "bild": "bilder/material/pkahaa-1-1.webp",
+  "bilder": [
+   "bilder/material/pkahaa-1-1.webp",
+   "bilder/material/pkahaa-1-2.webp",
+   "bilder/material/pkahaa-1-3.webp",
+   "bilder/material/pkahaa-1-4.webp",
+   "bilder/material/pkahaa-1-5.webp",
+   "bilder/material/pkahaa-1-6.webp",
+   "bilder/material/pkahaa-1-7.webp",
+   "bilder/material/pkahaa-1-8.webp",
+   "bilder/material/pkahaa-1-9.webp"
+  ]
+ },
+ "pkahas:1": {
+  "titel": "Sprachspeicher: Rechenwege beschreiben – Addition",
+  "bild": "bilder/material/pkahas-1.webp"
+ },
+ "pkahss:1": {
+  "titel": "Standortbestimmung: Halbschriftliche Subtraktion – Zahlraum bis 100",
+  "bild": "bilder/material/pkahss-1-1.webp",
+  "bilder": [
+   "bilder/material/pkahss-1-1.webp",
+   "bilder/material/pkahss-1-2.webp",
+   "bilder/material/pkahss-1-3.webp"
+  ]
+ },
+ "pkamda:1": {
+  "titel": "Arbeitsblatt: Die Malaufgabe des Tages (mit Erweiterung)",
+  "bild": "bilder/material/pkamda-1-1.webp",
+  "bilder": [
+   "bilder/material/pkamda-1-1.webp",
+   "bilder/material/pkamda-1-2.webp",
+   "bilder/material/pkamda-1-3.webp",
+   "bilder/material/pkamda-1-4.webp"
+  ]
+ },
+ "pka1x1k:1": {
+  "titel": "1·1-Karten: Kernaufgaben (Vorder- und Rückseiten)",
+  "bild": "bilder/material/pka1x1k-1-1.webp",
+  "bilder": [
+   "bilder/material/pka1x1k-1-1.webp",
+   "bilder/material/pka1x1k-1-2.webp",
+   "bilder/material/pka1x1k-1-3.webp",
+   "bilder/material/pka1x1k-1-4.webp"
+  ]
+ },
+ "pkagms:1": {
+  "titel": "Standortbestimmung: Geschickte Multiplikation – Zahlraum bis 100",
+  "bild": "bilder/material/pkagms-1.webp"
+ },
+ "pka1d1k:1": {
+  "titel": "Division: Kartensatz Kernaufgaben (Vorder- und Rückseiten)",
+  "bild": "bilder/material/pka1d1k-1-1.webp",
+  "bilder": [
+   "bilder/material/pka1d1k-1-1.webp",
+   "bilder/material/pka1d1k-1-2.webp",
+   "bilder/material/pka1d1k-1-3.webp",
+   "bilder/material/pka1d1k-1-4.webp",
+   "bilder/material/pka1d1k-1-5.webp",
+   "bilder/material/pka1d1k-1-6.webp"
+  ]
+ },
+ "pkagds:1": {
+  "titel": "Standortbestimmung: Geschickte Division – Zahlraum bis 100",
+  "bild": "bilder/material/pkagds-1.webp"
+ }
+}
