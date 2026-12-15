@@ -81,12 +81,14 @@ function griffeFuer(t) {
   if (!wurzel.classList.contains("touch")) return alle;
   return alle.filter(g => !((g === "n" || g === "s") && t.w * Z < 80) && !((g === "e" || g === "w") && t.h * Z < 80));
 }
+/* Ist das Teil kaum größer als zwei Griffe, liegen die Eckgriffe außen – die Mitte bleibt zum Verschieben frei */
+function griffeAussen(t) { return wurzel.classList.contains("touch") && Math.min(t.w, t.h) * Z < 48; }
 function zeichneUeber() {
   const ue = $(".ds-ueber", wurzel), einzel = sel.length === 1 ? teil(sel[0]) : null;
   const box = (t) => `left:${t.x * Z}px;top:${t.y * Z}px;width:${Math.max(t.w * Z, 6)}px;height:${Math.max(t.h * Z, 6)}px`;
   const c = ctx(), it = ansichtsZeile();
   ue.innerHTML = F.teile.map(t => `<div class="ds-teil${sel.includes(t.id) ? " an" : ""}${draussen(t) ? " draussen" : ""}${t.gemischt ? " gemischt" : ""}${AB.teilUeberlauf?.(t, F, t.gemischt ? gemischteZeile() : it, c) ? " ueberlauf" : ""}" data-tid="${esc(t.id)}" style="${box(t)}"></div>`).join("")
-    + (einzel ? `<div class="ds-griffe" style="${box(einzel)}">${griffeFuer(einzel).map(g => `<span class="ds-griff" data-griff="${g}"></span>`).join("")}</div>` : "")
+    + (einzel ? `<div class="ds-griffe${griffeAussen(einzel) ? " aussen" : ""}" style="${box(einzel)}">${griffeFuer(einzel).map(g => `<span class="ds-griff" data-griff="${g}"></span>`).join("")}</div>` : "")
     + ["karte-e", "karte-s", "karte-se"].map(g => `<span class="ds-griff ds-kgriff" data-griff="${g}"></span>`).join("");
 }
 function zoomAnpassen() {
@@ -539,9 +541,12 @@ function startZeigen() {
 function klassenSetzen() {
   if (!wurzel) return;
   const w = innerWidth;
+  const warHandy = wurzel.classList.contains("handy"), warTablet = wurzel.classList.contains("tablet");
   wurzel.classList.toggle("handy", w <= 700);
   wurzel.classList.toggle("tablet", w > 700 && w <= 1100);
   wurzel.classList.toggle("touch", matchMedia("(hover: none), (pointer: coarse)").matches);
+  // beim Drehen schwebende Menüs schließen – sie hängen an Knöpfen, die es im anderen Aufbau nicht mehr gibt
+  if (warHandy !== wurzel.classList.contains("handy") || warTablet !== wurzel.classList.contains("tablet")) { $(".ds-mehr", wurzel)?.remove(); $(".ds-uebernahme", wurzel)?.zu?.(); }
 }
 let groesseRO = null;
 function oeffnen(fmt) {

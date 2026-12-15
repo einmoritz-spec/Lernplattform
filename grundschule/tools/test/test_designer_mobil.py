@@ -200,3 +200,45 @@ def test_kleine_teile_nur_eckgriffe(pw):
     griffe = pg.evaluate("() => [...document.querySelectorAll('.ds-griffe .ds-griff')].map(g => g.dataset.griff).sort()")
     assert griffe == sorted(["nw", "ne", "se", "sw", "n", "s"]) or griffe == sorted(["nw", "ne", "se", "sw"]), griffe
     pg.ctx.close()
+
+
+# ---------- Befunde der Abschlussprüfung ----------
+def test_drehen_leiste_zu_felder_sichtbar(pw):
+    """Quer (Tablet-Klasse) Leisten einklappen, zurückdrehen: die Felder am Handy sind nicht leer; „Mehr“ schließt beim Drehen."""
+    pg = oeffne(pw, "nord")
+    pg.locator(".ds-daumen [data-daumen='mehr']").click()
+    assert pg.locator(".ds-mehr").count() == 1
+    pg.set_viewport_size({"width": 915, "height": 412}); pg.wait_for_timeout(400)
+    assert pg.locator(".ds-mehr").count() == 0
+    pg.locator(".ds-teile .ds-klapp").click(); pg.locator(".ds-eig .ds-klapp").click()
+    pg.set_viewport_size({"width": 412, "height": 915}); pg.wait_for_timeout(400)
+    for f, inhalt in (("teile", ".ds-teile-inhalt"), ("eig", ".ds-eig-inhalt")):
+        pg.locator(f".ds-daumen [data-daumen='{f}']").click(); pg.wait_for_timeout(300)
+        assert pg.evaluate(f"() => getComputedStyle(document.querySelector('{inhalt}')).visibility") == "visible", f
+    pg.ctx.close()
+
+
+def test_kleines_teil_verschiebbar(pw):
+    """Kleines, ausgewähltes Teil am Handy: die Mitte gehört dem Teil, nicht einem Griff."""
+    fmt = json.loads(json.dumps(FORMAT))
+    fmt["karte"] = {"w": 180, "h": 60, "rahmen": "linie", "ton": "grau"}
+    fmt["teile"] = [{"id": "k", "art": "ankreuz", "x": 80, "y": 20, "w": 7, "h": 7}]
+    pg = oeffne(pw, "nord", fmt)
+    pg.locator(".ds-teil[data-tid='k']").click(); pg.wait_for_timeout(300)
+    r = pg.locator(".ds-teil[data-tid='k']").bounding_box()
+    mitte = pg.evaluate("([x, y]) => { const e = document.elementFromPoint(x, y); return e.closest('.ds-griff') ? 'griff' : e.closest('.ds-teil') ? 'teil' : e.className }",
+                        [r["x"] + r["width"] / 2, r["y"] + r["height"] / 2])
+    assert mitte == "teil"
+    assert pg.locator(".ds-griff[data-griff='se']").count() == 1
+    pg.ctx.close()
+
+
+def test_uebernehmen_ueber_tastatur(pw):
+    """Tastatur verkleinert die Ansicht: Suchfeld im Übernehmen-Fenster bleibt sichtbar."""
+    pg = oeffne(pw, "nord")
+    pg.locator(".ds-daumen [data-daumen='inhalt']").click(); pg.wait_for_timeout(300)
+    pg.locator("[data-uebernehmen]").first.click(); pg.wait_for_timeout(300)
+    pg.set_viewport_size({"width": 412, "height": 560}); pg.wait_for_timeout(400)
+    b = pg.locator(".ds-uebernahme input[type=search]").bounding_box()
+    assert b and b["y"] >= 0 and b["y"] + b["height"] <= 560
+    pg.ctx.close()

@@ -1868,3 +1868,5 @@ body.ab-zieht-rahmen,body.ab-zieht-rahmen *{cursor:default!important;user-select
 .ab-bs.mit:hover,body.ab-dunkel .ab-bs.mit:hover{outline:2px dashed var(--akzent);outline-offset:1px}
 /* einzeln markierte Aufgaben eines Bausteins (Auswahlrechteck) */
 .ab-mehr.aufg{border-radius:4px;background:color-mix(in srgb,var(--akzent) 7%,transparent);box-shadow:none;outline:2px dashed var(--akzent);outline-offset:0}
+/* Bearbeiten ohne Unterschneidung – wie Blatt und PDF, sonst bricht der Text beim Tippen anders um */
+#abMitte [contenteditable],.ab-inline-ce{font-kerning:none}
