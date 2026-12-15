@@ -5,46 +5,69 @@ klassen: 3, 4
 kurz: Stimmhaftes und stimmloses s, ss nach kurzem Vokal, ß nach langem Vokal oder Doppellaut.
 lehrplan: lsa-d34-rs, he-d-schreibnormen, th26-d-11, th10-d-8, kmk-d-sc2
 bild: deutsch/s-laute.svg
-schlagworte: s-Laute, ß, ss, stimmhaft, stimmlos, Eszett, das, dass, Verlängern
+buch: hgr 9–10, 48–49, 53–54 | ssf 19, 26, 78 | gsg 20, 58, 116, 119–120
+schlagworte: s-Laute, ß, ss, stimmhaft, stimmlos, Eszett, das, dass, Verlängern, Auslautverhärtung
 ---
 ## Sachinfo
-### s, ss, ß
-Das Deutsche kennt das **stimmhafte** (summende) s (Rose, summen) und das **stimmlose** (zischende) s (Haus, Fuß, Gras). Geschrieben wird s, ss oder ß:
-- **s** steht für den stimmhaften s-Laut: *Rose, Hase, lesen*. Am Wortende wird verlängert: *Haus – Häuser* (summend → s).
-- **ss** steht nach **kurzem** Vokal für den stimmlosen Laut: *Wasser, Kuss, essen, Fluss*.
-- **ß** steht nach **langem** Vokal oder **Doppellaut** (au, ei, eu, äu) für den stimmlosen Laut: *Straße, Fuß, groß, Maß, heiß, draußen*.
+### Stimmhaft und stimmlos [[hgr 53–54]]
+Konsonanten unterscheidet man unter anderem in **stimmhaft/weich** und **stimmlos/hart** (*d/t, b/p, g/k, s/ß*): Die Stimmhaftigkeit spürt man am **vibrierenden Kehlkopf**; zugleich entweicht aus dem Mund weniger Luft. Im Flüstern sind alle Konsonanten stimmlos.
 
-Die Verlängerung hilft: Haus → Häuser (s), Fluss → Flüsse (ss), Fuß → Füße (ß).
+Für Kinder heißt das: Das stimmhafte s „summt“ (*Rose, Hase, lesen*), das stimmlose s „zischt“ (*Wasser, Fuß, Haus*). [[ohne Beleg]]
+
+### ss nach kurzem Vokal [[ssf 19, 26]] [[hgr 9, 48–49]]
+Nach einem kurz gesprochenen Vokal folgen mindestens zwei Konsonanten. Hört man nur ein zischendes s, wird es **verdoppelt**: **ss** gehört zu den Doppelkonsonanten (*ll, mm, nn, pp, rr, ss, tt*).
+
+Beispiele aus dem Grundwortschatz NRW: *aufpassen, besser, bisschen, essen, fressen, frisst, isst, Klasse, lässt, lassen, Messer, müssen, muss, passieren, Schloss, Schluss, Tasse, vergessen, vergisst, vermissen, Wasser, wissen*
+
+Mehr dazu: [Kurze und lange Vokale](#/thema/deutsch/doppelkonsonant-dehnung)
+
+### ß nach langem Vokal und Doppellaut [[hgr 9, 49]]
+Nach langem Vokal und nach Diphthong (Doppellaut) wird das scharfe /s/ als **ß** geschrieben: *Straße, reißen*.
+
+Beispiele aus dem Grundwortschatz NRW: *außerdem, draußen, Fuß, gießen, groß, grüßen, heißen, Spaß, Straße, süß, weiß*
+
+### Verlängern: s am Wortende [[hgr 10, 53]]
+Am Wort- oder Silbenende werden Konsonanten stimmlos gesprochen; im verlängerten Wort (oft mit *e*) oder in der Verb-Grundform werden sie stimmhaft (**Auslautverhärtung**): *Los – Lose, liest – lesen*. Weil Wortbausteine stets gleich geschrieben werden (morphematisches Prinzip), schreibt man *Los* mit s.
+
+Das Verlängern zeigt auch, ob s, ss oder ß: *Haus – Häuser* (summt → s), *Fluss – Flüsse* (kurzer Vokal → ss), *Fuß – Füße* (langer Vokal → ß). [[ohne Beleg]]
 
 ### Wechsel im Wortstamm
-Der Laut kann im Wortstamm wechseln: **lesen – las**, **essen – aß**, **fließen – floss**. Die Schreibung richtet sich nach Vokallänge: lang (aß – ß), kurz (floss – ss).
+Der s-Laut kann im Wortstamm wechseln: *essen – aß*, *fließen – floss*, *wissen – wusste*. Die Schreibung richtet sich nach dem Vokal: lang (*aß* – ß), kurz (*floss* – ss). [[ohne Beleg]]
 
-### das oder dass?
-**das** (Artikel, Pronomen) ist ersetzbar durch **dieses/welches/jenes**. **dass** ist eine Konjunktion und leitet einen Nebensatz ein: *Ich weiß, dass du kommst.* Es ist nicht ersetzbar und steht oft nach Verben wie wissen, glauben, sagen. Hilfreich ist die **Ersatzprobe**: Passt „dieses/welches“, schreibt man *das*, sonst *dass*.
+### das oder dass? [[gsg 20, 58, 116, 119–120]]
+**das** ist
+- ein **Artikel**: *das Hemd* (bestimmter Artikel: *der, die, das*),
+- ein **Demonstrativpronomen** (hinweisendes Fürwort: *der, die, das* wie *dieser, diese, dieses*): *Das wird dann besonders hervorgehoben.*
+- ein **Relativpronomen** (bezügliches Fürwort: *der, die, das*): *Dort hüpft ein Mädchen herum, das auf den Bus wartet.*
+
+**dass** ist ein **Bindewort** (Konjunktion). Es leitet einen Nebensatz ein; mit den Bindewörtern *dass* und *sodass* wird eine Folge angegeben: *Wir hoffen, dass sich der Einbau lohnt.* Die konjugierte Verbform steht im Nebensatz immer am Ende.
+
+Hilfreich ist die **Ersatzprobe**: Lässt sich *das* durch *dieses* oder *welches* ersetzen, schreibt man *das*, sonst *dass*. [[ohne Beleg]]
 
 ### In der Schweiz
-Das ß wird in der Schweiz und in Liechtenstein nicht verwendet; dort schreibt man immer ss. In Deutschland gilt die Regel mit ß. Das ist ein guter Anlass, über **Sprachunterschiede** zu sprechen.
+Das ß wird in der Schweiz und in Liechtenstein nicht verwendet; dort schreibt man immer ss. Das ist ein guter Anlass, über **Sprachunterschiede** zu sprechen. [[ohne Beleg]]
 
 > In der Schweiz wird kein ß verwendet – dort schreibt man immer ss.
 
 ## Typische Fehler
-- *Strasse, Fuss* – ß nach langem Vokal vergessen.
-- *Waßer* – ß nach kurzem Vokal.
-- *das/dass* verwechselt.
+- *Strasse, Fuss* – ß nach langem Vokal vergessen. [[ohne Beleg]]
+- *Waßer* – ß nach kurzem Vokal. [[ohne Beleg]]
+- *das/dass* verwechselt. [[ohne Beleg]]
 
 ## Für Kinder
 **Summt** das s wie eine Biene? Dann schreibst du **s**: *Rose*.
 
 **Zischt** es nach einem **kurzen** Vokal? Dann **ss**: *Wasser*.
 
-**Zischt** es nach einem **langen** Vokal? Dann **ß**: *Straße*.
+**Zischt** es nach einem **langen** Vokal oder nach **au, ei, eu**? Dann **ß**: *Straße, draußen*.
 
 ## Bilder
 ![s, ss, ß](deutsch/s-laute.svg)
 
 ## Aufgaben
+- ★ ss oder ß? Wa☐er, Stra☐e, Fu☐, Ta☐e, gro☐, Kla☐e => Wasser, Straße, Fuß, Tasse, groß, Klasse
+- ★★ Sortiere nach ss und ß: draußen, essen, grüßen, müssen, Spaß, Schloss, süß, wissen => ss: essen, müssen, Schloss, wissen; ß: draußen, grüßen, Spaß, süß
 - ★ Summt oder zischt es? Hase, Tasse, Sonne, Kuss => summt, zischt, summt, zischt
-- ★ ss oder ß? Wa☐er, Stra☐e, Fu☐, Ku☐ => Wasser, Straße, Fuß, Kuss
 - ★ s oder ß? Grä☐er, Grü☐e, Hau☐ => Gräser, Grüße, Haus
 - ★★ Verlängere: Gras, Glas, Maus, Fuß => Gräser, Gläser, Mäuse, Füße
 - ★★ Bilde die Vergangenheit: essen, wissen, beißen => aß, wusste, biss
@@ -54,34 +77,37 @@ Das ß wird in der Schweiz und in Liechtenstein nicht verwendet; dort schreibt m
 - ★★★ Schreibe 5 Sätze mit *dass*. => individuell
 
 ## Unterrichtsideen
-- **s-Laut-Ampel:** Wörter in Gruppen s, ss, ß sortieren.
-- **Summ-Zisch-Spiel:** Kinder hören, ob das s summt oder zischt, und summen oder zischen mit.
-- **das/dass-Ersatzprobe:** Detektivkarte mit „dieses/welches“.
-- **Verlängern und prüfen:** Wörter in Mehrzahl setzen.
-- **Wortfamilien:** Wasser, wässern, Wässerchen; groß, größer, Größe.
-- **Schreibrätsel:** Lückentexte mit s, ss, ß.
-- **Wortlisten:** Wörter mit ß sammeln und Merkregeln finden.
-- **Schweizer Rechtschreibung:** Unterschiede kennenlernen.
+### Aus der Handreichung [[hgr 20, 53]]
+- **Forscherstunde:** Wortkarten mit ss und ß aus dem Grundwortschatz sortieren lassen – *Erforscht die Wörter! Was fällt euch auf?* (Ablauf wie bei der Forscherstunde zu Doppelkonsonanten).
+- **Kehlkopf fühlen:** Hand an den Hals legen und *s* summen und zischen – die Stimmhaftigkeit spürt man am vibrierenden Kehlkopf; im Flüstern ist alles stimmlos.
+
+### Weitere Ideen
+- **s-Laut-Ampel:** Wörter in Gruppen s, ss, ß sortieren. [[ohne Beleg]]
+- **das/dass-Ersatzprobe:** Detektivkarte mit „dieses/welches“. [[ohne Beleg]]
+- **Verlängern und prüfen:** Wörter in die Mehrzahl setzen. [[ohne Beleg]]
+- **Wortfamilien:** Wasser, wässern, Wässerchen; groß, größer, Größe. [[ohne Beleg]]
+- **Schweizer Rechtschreibung:** Unterschiede kennenlernen. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **s-Laut-Memory:** Wort und Laut.
-- **Satzbau-Spiel:** Sätze mit das und dass bilden.
-- **Ersatzprobe-Duell:** Wer findet zuerst die richtige Schreibung?
-- **Lautjagd:** Texte nach s-Lauten durchsuchen.
-- **Bingo mit s-Wörtern.**
+- **s-Laut-Memory:** Wort und Laut. [[ohne Beleg]]
+- **Ersatzprobe-Duell:** Wer findet zuerst die richtige Schreibung? [[ohne Beleg]]
+- **Lautjagd:** Texte nach s-Lauten durchsuchen. [[ohne Beleg]]
+- **Bingo mit s-Wörtern.** [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Regelkarte, Ersatzprobe auf Karte, Beispiele mit Verlängerung.
-- **Fördern:** Erst s/ss/ß nach Vokallänge, später das/dass.
-- **Fordern:** Ausnahmen, Fremdwörter, Texte mit das/dass schreiben.
-- **Hinweis:** Rechtschreibregeln mit eigenen Fehlern verknüpfen.
+- **Fördern:** Erst ss nach kurzem Vokal (wie andere Doppelkonsonanten), dann ß, später das/dass. [[ohne Beleg]]
+- **Fordern:** Wechsel im Wortstamm, Texte mit das/dass schreiben. [[ohne Beleg]]
+- **Hinweis:** „Lang“ und „kurz“ meinen die Vokalqualität, nicht die Dauer (hgr 9).
 
 ## Wortschatz
-- stimmhaft: summend, die Stimme schwingt
-- stimmlos: Laut ohne Summen
-- ß (Eszett): scharfes s
-- Konjunktion: Bindewort
+- stimmhaft: die Stimme schwingt, man spürt den Kehlkopf vibrieren (summendes s)
+- stimmlos: ohne Schwingen der Stimme (zischendes s)
+- ß (Eszett): scharfes s nach langem Vokal oder Doppellaut
+- Doppellaut (Diphthong): ei, ai, au, äu, eu
+- Bindewort (Konjunktion): verbindet Sätze, z. B. *dass, weil*
 - Ersatzprobe: Probe mit Ersatzwort
 
 ## Bücher und Medien
+- Handreichung NRW „Hinweise und Materialien für einen systematischen Rechtschreibunterricht in der Primarstufe“ (2019), kostenlos als PDF; Wortlisten unter grundwortschatz.nrw.de
 - ANTON-App: s-Laute
