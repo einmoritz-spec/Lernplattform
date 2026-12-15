@@ -1733,7 +1733,8 @@ body.ab-dunkel .ab-bib-vs svg{filter:invert(1) hue-rotate(180deg) contrast(.78) 
 .ab-selbst-tasten span{display:flex;align-items:center;gap:6px;white-space:nowrap}
 .ab-selbst-tasten kbd{height:18px;font-size:10px}
 /* Eingabefeld im Blatt beim Selbst-Eintragen: kleiner Hinweis auf Tab und Enter */
-.ab-elinline.ab-selbst-ein::after{content:"Tab weiter · Enter fertig · ⇧ Enter nur Lösung";position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;font:600 10.5px Nunito,sans-serif;color:#fff;background:rgba(30,38,51,.86);padding:3px 8px;border-radius:6px;pointer-events:none}
+.ab-elinline.ab-selbst-ein::after{content:"Tab weiter · Enter fertig · ⇧ Enter nur Lösung";position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;font:600 10.5px Nunito,sans-serif;color:#fff;background:rgba(30,38,51,.86);padding:3px 8px;border-radius:6px;pointer-events:none;animation:abSelbstHinweis 3.2s forwards}
+@keyframes abSelbstHinweis{0%,75%{opacity:1}100%{opacity:0;visibility:hidden}}
 body.ab-dunkel .ab-selbst-k.s-fertig{background:rgba(47,138,87,.16);border-color:rgba(47,138,87,.45);color:#6fcf97}
 body.ab-dunkel .ab-selbst-fertig{background:rgba(122,165,245,.12);border-color:rgba(122,165,245,.35);color:#9dbdf7}
 body.ab-dunkel .ab-selbst-fertig.erledigt{background:none;border-color:var(--linie);color:var(--grau)}

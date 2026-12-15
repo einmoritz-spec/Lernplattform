@@ -2615,7 +2615,7 @@ function selbstFeldHtml(d) {
   if (!an) return h;
   if (S.einzeln) {
     const it = d.items?.[0], f = it && S.fertig(d, it);
-    return h + `<div class="ab-selbst">${selbstMehrHtml(d, S)}<button class="ab-selbst-fertig ${f ? "erledigt" : ""}" data-selbst-fertig><kbd>Enter</kbd><span>${f ? "Rest neu würfeln" : "Rest als Lösung ausfüllen"}</span></button><div class="ab-selbst-tasten"><span><kbd>Tab</kbd>nächstes Feld</span><span><kbd>⇧ Enter</kbd>nur in der Lösung</span></div></div>`;
+    return h + `<div class="ab-selbst">${selbstMehrHtml(d, S)}<button class="ab-selbst-fertig ${f ? "erledigt" : ""}" data-selbst-fertig><kbd>Enter</kbd><span>${f ? "Rest neu würfeln" : "Rest als Lösung ausfüllen"}</span></button><div class="ab-selbst-tasten"><span><kbd>Tab</kbd>weiter</span><span><kbd>⇧ Enter</kbd>nur Lösung</span></div></div>`;
   }
   const its = d.items || [], fertigAlle = its.length && its.every(it => S.fertig(d, it) || !Object.keys({ ...it.eig, ...it.vl }).length) && its.some(it => S.fertig(d, it));
   const kachel = (it, i) => {
@@ -2626,7 +2626,7 @@ function selbstFeldHtml(d) {
   h += `<div class="ab-selbst"><div class="ab-selbst-reihe">${its.map(kachel).join("")}<button class="ab-selbst-k plus" data-selbst-plus data-tip="${LEER_WORT[S.wort[0]] || "Leeres Feld"} dazu">${IC.plus}</button></div>`
     + selbstMehrHtml(d, S)
     + `<button class="ab-selbst-fertig ${fertigAlle ? "erledigt" : ""}" data-selbst-fertig><kbd>Enter</kbd><span>${fertigAlle ? "Rest neu würfeln" : "Rest als Lösung ausfüllen"}</span></button>`
-    + `<div class="ab-selbst-tasten"><span><kbd>Tab</kbd>nächstes Feld</span><span><kbd>⇧ Enter</kbd>nur in der Lösung</span></div></div>`;
+    + `<div class="ab-selbst-tasten"><span><kbd>Tab</kbd>weiter</span><span><kbd>⇧ Enter</kbd>nur Lösung</span></div></div>`;
   return h;
 }
 /* für Werkzeuge in Pop-ups (z. B. Würfelgebäude bauen), die später zurückmelden */
@@ -2708,7 +2708,9 @@ function selbstMehrHtml(d, S) {
 function selbstUmschalten(b, an) {
   const def = B[b.typ]; if (!def?.selbst || !!b.eigen === an) return;
   merken(); delete b.buch; delete b.tx;
-  if (an) { b.eigen = true; b.items = []; } else delete b.eigen;
+  const S = def.selbst, std = (() => { try { return def.neu?.().anw; } catch { return null; } })();
+  if (an) { b.eigen = true; b.items = []; if (S.anw && (!b.anw || b.anw === std || b.anw === def.anw)) { b.anwVorSelbst = b.anw; b.anw = S.anw; } }
+  else { delete b.eigen; if (b.anwVorSelbst != null && b.anw === S.anw) b.anw = b.anwVorSelbst; delete b.anwVorSelbst; }
   def.gen(b); geaendert(true); zeigeEig();
   if (an) setTimeout(() => selbstOeffnen(b.id, 0));
 }
@@ -2721,7 +2723,10 @@ function selbstFertig(b) {
   merken(); let fehl = 0; ziel.forEach(it => { if (!S.loesen(b, it)) fehl++; });
   geaendert(true); zeigeEig();
   const mehr = ziel.map(it => [b.items.indexOf(it), selbstAnzahl(b, it)]).filter(([, a]) => a && (a.viele || a.n > 1));
-  if (!fehl && mehr.length) meldung(`Rest ergänzt · ${mehr.map(([i, a]) => `${S.einzeln ? "" : S.wort[0] + " " + (i + 1) + ": "}${anzText(a)}`).join(" · ")}`);
+  const leerNr = b.items.map((it, i) => Object.keys({ ...it.eig, ...it.vl }).length ? 0 : i + 1).filter(Boolean);
+  const leerTxt = leerNr.length ? ` · ${leerNr.length === 1 ? `${S.wort[0]} ${leerNr[0]} ist` : `${S.wort[1]} ${leerNr.join(", ")} sind`} noch leer` : "";
+  if (!fehl && mehr.length) meldung(`Rest ergänzt · ${mehr.map(([i, a]) => `${S.einzeln ? "" : S.wort[0] + " " + (i + 1) + ": "}${anzText(a)}`).join(" · ")}${leerTxt}`);
+  else if (!fehl && leerTxt) meldung(`Rest ergänzt${leerTxt}`);
   else if (fehl) meldung(fehl === ziel.length ? "Mit diesen Zahlen lässt sich der Rest nicht ergänzen" : `Bei ${fehl} ${fehl === 1 ? S.wort[0] : S.wort[1]} lässt sich der Rest nicht ergänzen`);
   else meldung(zeigeLoes ? "Rest als Lösung ergänzt" : "Rest als Lösung ergänzt – zu sehen unter „Lösungen“");
 }
@@ -2743,7 +2748,7 @@ function selbstOeffnen(id, i, key = null, schritt = 0) {
 function felder(liste, d, ziel, pre = "abf", kompakt = false) {
   liste = artTrennen(liste, d);
   // selbst eingetragen: Einstellungen, die nur fürs Erzeugen gelten (Aufbau, Schwierigkeit …), ausblenden
-  const SB = d?.eigen && (B[d.typ]?.selbst || B[d.typ]?.aktion?.wgArt) ? B[d.typ].selbst || {} : null; if (SB) liste = liste.filter(f => f.t !== "stufe" && !SB.aus?.includes(f.k));
+  const SB = d?.eigen && (B[d.typ]?.selbst || B[d.typ]?.aktion?.wgArt) ? B[d.typ].selbst || {} : null; if (SB) liste = liste.filter(f => f.t !== "stufe" && !SB.aus?.includes(f.k) && !(f.k === "n" && B[d.typ]?.selbst));
   return liste.filter(f => !f.wenn || f.wenn(d)).map((f, i) => {
     const id = pre + i, [lt, lh] = teileLabel(f.l), lab = f.l ? `<label for="${id}">${esc(lt)}${lh ? `<small class="ab-hint">${esc(lh)}</small>` : ""}</label>` : "";
     const wert = f.ziel === "doc" ? doc[f.k] : d[f.k];
@@ -3037,6 +3042,7 @@ function gruppeDirekt(id, g, tr) {
   ce.onpaste = e => { e.preventDefault(); document.execCommand("insertText", false, e.clipboardData.getData("text/plain") || ""); };
   ce.addEventListener("blur", () => setTimeout(() => { if (elInline?.ce === ce && document.activeElement !== ce) elementZu(true); }));
 }
+const selbstHinweisGezeigt = new Set();
 function elementDirekt(id, tr) {
   inlineZu(); elementZu(false);
   const g = gruppeVon(id, tr); if (g) { gruppeDirekt(id, g, tr); return; }
@@ -3055,7 +3061,8 @@ function elementDirekt(id, tr) {
   ce.focus();
   cursorAnKlick(ce);
   const zM = tr.info.meta?.z, SB = zM && b.eigen ? B[b.typ]?.selbst : null;
-  if (SB) box.classList.add("ab-selbst-ein");
+  // Tastenhinweis nur beim ersten Feld eines Bausteins, danach steht er im Bearbeiten-Bereich
+  if (SB && !selbstHinweisGezeigt.has(b.id)) { selbstHinweisGezeigt.add(b.id); box.classList.add("ab-selbst-ein"); }
   ce.onkeydown = e => {
     if (e.key === "Enter" && e.shiftKey && SB) { e.preventDefault(); selbstVerdeckt = true; elementZu(true); selbstVerdeckt = false; }
     else if (e.key === "Enter") { e.preventDefault(); elementZu(true); if (SB) { const bb = doc.bs.find(x => x.id === id); if (bb) selbstFertig(bb); } }
