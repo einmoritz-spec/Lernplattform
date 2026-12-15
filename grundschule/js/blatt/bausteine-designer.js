@@ -15,8 +15,9 @@ const ARTEN = {
   ankreuz: {},
   auswahl: { falsch: [], anordnung: "neben" },
   zeichnen: { rahmen: true },
+  punkt: { seite: "links" },
 };
-const STD_GROESSE = { text: [40, 8], bild: [30, 24], form: [20, 14], symbol: [8, 8], antwort: [40, 8], ankreuz: [6, 6], auswahl: [50, 8], zeichnen: [40, 30] };
+const STD_GROESSE = { text: [40, 8], bild: [30, 24], form: [20, 14], symbol: [8, 8], antwort: [40, 8], ankreuz: [6, 6], auswahl: [50, 8], zeichnen: [40, 30], punkt: [4, 4] };
 const FAECHER = ["text", "schreiben", "mathe", "deutsch", "sache", "quiz", "bewertung", "material"];
 const zahl = (v, std) => Number.isFinite(+v) && v !== "" && v != null ? +v : std;
 
@@ -188,7 +189,19 @@ function auswahlTeil(t, fmt, item, c, s) {
 function zeichnenTeil(t, fmt, item, c, s) {
   return t.rahmen === false ? "" : S.rect(t.x * s, t.y * s, t.w * s, t.h * s, { farbe: FARBE.linie, d: .35, rx: 1.5 });
 }
-const ZEICHNER = { text: textTeil, bild: bildTeil, form: formTeil, symbol: symbolTeil, antwort: antwortTeil, ankreuz: ankreuzTeil, auswahl: auswahlTeil, zeichnen: zeichnenTeil };
+/* Verbindungspunkt: gefüllter Kreis in der Mitte des Teils */
+function punktTeil(t, fmt, item, c, s) {
+  return `<circle cx="${r2((t.x + t.w / 2) * s)}" cy="${r2((t.y + t.h / 2) * s)}" r="${r2(Math.min(1, Math.min(t.w, t.h) / 2) * s)}" fill="${FARBE.tinte}"/>`;
+}
+/* Verbinden: Punkt rechts oder gemischte Teile → Karten untereinander, rechte Seite in gemischter Reihenfolge */
+const formatHatVerbinden = fmt => (fmt?.teile || []).some(t => (t.art === "punkt" && t.seite === "rechts") || t.gemischt);
+/* Reihenfolge ohne Fixpunkt (bei einem Eintrag nicht möglich) */
+function verbindenReihe(n) {
+  if (n < 2) return n ? [0] : [];
+  let p; do p = mischen([...Array(n).keys()]); while (p.some((x, i) => x === i));
+  return p;
+}
+const ZEICHNER = { punkt: punktTeil, text: textTeil, bild: bildTeil, form: formTeil, symbol: symbolTeil, antwort: antwortTeil, ankreuz: ankreuzTeil, auswahl: auswahlTeil, zeichnen: zeichnenTeil };
 function teilZeichnen(t, fmt, item, c, s = 1, o = {}) {
   const z = ZEICHNER[t.art];
   return z ? z(t, fmt, item, c, s, o) : "";
@@ -205,7 +218,7 @@ function karteZeichnen(fmt, item, c, s, o) {
   const svg = rahmenZeichnen(fmt, s, o);
   const bsp = !c.loes && o.beispiel && o.karteNr === 0, ct = bsp ? { ...c, loes: true } : c;
   let teile = "";
-  for (const t of fmt.teile) teile += teilZeichnen(t, fmt, item, ct, s, o);
+  for (const t of fmt.teile) teile += teilZeichnen(t, fmt, t.gemischt ? o.item2 : item, ct, s, o);
   return svg + (bsp ? teile.split(FARBE.loes).join(FARBE.tinte) : teile);
 }
 
@@ -213,22 +226,40 @@ function karteZeichnen(fmt, item, c, s, o) {
 const ABST = 6;       // Abstand zwischen Karten (mm), rückt beim Schmalziehen bis 60 % zusammen
 const ABST_Y = 5;     // Abstand zwischen Kartenreihen
 function formatZeichnen(fmt, items, c, o = {}) {
-  const k = fmt.karte, einmal = fmt.wdh === "einmal";
+  const k = fmt.karte, einmal = fmt.wdh === "einmal", verb = formatHatVerbinden(fmt) && !einmal;
   const liste = einmal ? [null] : (items && items.length ? items : [null]);
-  const n = liste.length, fest = /^[1-6]$/.test(String(o.sp || "")) ? +o.sp : 0;
+  const n = liste.length, fest = verb ? 1 : /^[1-6]$/.test(String(o.sp || "")) ? +o.sp : 0;
   const zelleW = fest ? Math.max(k.w, (c.w - (fest - 1) * ABST) / fest) : k.w;
   const r = AB.raster(n, c.w, Math.min(zelleW, c.w), ABST);
   const s = r.sp === 1 && c.w < k.w ? c.w / k.w : 1;
   const reiheH = k.h * s + ABST_Y;
+  /* gemischte Reihenfolge: aus dem Baustein (gen), sonst um eins verschoben */
+  const perm = verb ? (Array.isArray(o.perm) && o.perm.length === n ? o.perm : liste.map((_, i) => (i + 1) % n)) : null;
   let svg = "";
+  const pos = [];
   liste.forEach((item, i) => {
     const p = r.pos(i), y = p.z * reiheH;
-    svg += `<g transform="translate(${r2(p.x)} ${r2(y)})">${karteZeichnen(fmt, item, c, s, { ...o, karteNr: i })}</g>`;
+    pos.push({ x: p.x, y });
+    svg += `<g transform="translate(${r2(p.x)} ${r2(y)})">${karteZeichnen(fmt, item, c, s, { ...o, karteNr: i, item2: perm ? liste[perm[i]] : item })}</g>`;
   });
   const reihen = Math.ceil(n / r.sp), h = reihen * reiheH - ABST_Y;
-  const br = Array.from({ length: reihen - 1 }, (_, i) => r2(i * reiheH + k.h * s + ABST_Y / 2));
+  /* Verbinden bricht nie über eine Seite um – die Linien würden sonst abreißen */
+  const br = verb ? [] : Array.from({ length: reihen - 1 }, (_, i) => r2(i * reiheH + k.h * s + ABST_Y / 2));
+  /* Lösungslinien: linker Punkt von Karte i → rechter Punkt der Karte j mit perm[j] = i */
+  const linien = [];
+  const pl = fmt.teile.find(t => t.art === "punkt" && t.seite !== "rechts"), pr = fmt.teile.find(t => t.art === "punkt" && t.seite === "rechts");
+  if (perm && pl && pr && (c.loes || o.beispiel)) {
+    const mitte = t => [(t.x + t.w / 2) * s, (t.y + t.h / 2) * s];
+    const [lx, ly] = mitte(pl), [rx, ry] = mitte(pr);
+    for (let i = 0; i < n; i++) {
+      const j = perm.indexOf(i); if (j < 0) continue;
+      if (!c.loes && i !== 0) continue;   // Beispiel: nur die erste Linie, in Tinte
+      linien.push({ von: i, nach: j });
+      svg += `<line data-loes="linie" x1="${r2(pos[i].x + lx)}" y1="${r2(pos[i].y + ly)}" x2="${r2(pos[j].x + rx)}" y2="${r2(pos[j].y + ry)}" stroke="${c.loes ? FARBE.loes : FARBE.tinte}" stroke-width=".45" stroke-linecap="round"/>`;
+    }
+  }
   if (c.editor && !(items && items.length) && !einmal) svg += AB.txt ? AB.txt(2, k.h * s / 2, "Noch keine Einträge", { fam: AB.bs(), size: c.size * .6, farbe: FARBE.grau }) : "";
-  return { h, svg, br, zonen: [], s, sp: r.sp, reiheH, anzahl: n };
+  return { h, svg, br, zonen: [], s, sp: r.sp, reiheH, anzahl: n, linien };
 }
 
 /* ---------- Baustein „eigen“ ---------- */
@@ -250,6 +281,7 @@ baustein("eigen", {
     if (d.misch) l = mischen(l);
     if (l.length && !(+d.n <= l.length)) d.n = l.length;   // Anzahl nie größer als die Liste
     d.items = l.slice(0, Math.max(0, +d.n || l.length));
+    if (formatHatVerbinden(d.fmt) && (!Array.isArray(d.perm) || d.perm.length !== d.items.length)) d.perm = verbindenReihe(d.items.length);
     const aw = (d.fmt?.teile || []).filter(t => t.art === "auswahl");
     if (aw.length) for (const it of d.items) {
       const keys = aw.flatMap(auswahlKeys);
@@ -258,7 +290,7 @@ baustein("eigen", {
   },
   render(d, c) {
     const fmt = formatNormal(d.fmt);
-    return formatZeichnen(fmt, d.items || [], c, { sp: d.sp, farbe: d.farbe !== false, beispiel: !!c.beispiel });
+    return formatZeichnen(fmt, d.items || [], c, { sp: d.sp, farbe: d.farbe !== false, beispiel: !!c.beispiel, perm: d.perm });
   },
 });
 
@@ -338,5 +370,5 @@ function fmtListeBinden(el, fmt, holen, aendern, o = {}) {
   });
 }
 
-Object.assign(AB, { teilUeberlauf, formatRahmen: rahmenZeichnen, formatHolen, formatBaustein, formatAktualisieren, formatNeuer: neuereFassung, formatExtra, fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
+Object.assign(AB, { formatHatVerbinden, teilUeberlauf, formatRahmen: rahmenZeichnen, formatHolen, formatBaustein, formatAktualisieren, formatNeuer: neuereFassung, formatExtra, fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
 })();
