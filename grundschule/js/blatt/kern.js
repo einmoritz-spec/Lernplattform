@@ -30,6 +30,7 @@ const wahl = a => a[Math.floor(Math.random() * a.length)];
 
 /* ---------- Messen ---------- */
 const cv = document.createElement("canvas").getContext("2d");
+cv.fontKerning = "none";   // wie jsPDF und Word: ohne Unterschneidung, sonst schrumpfen Wortlücken im PDF
 const messCache = new Map();
 function cssFont(fam, b, i) {
   return `${i && ECHT(fam) ? "italic " : ""}${b && ECHT(fam) ? "700 " : "400 "}100px ${fam}`;
