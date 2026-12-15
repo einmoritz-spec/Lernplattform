@@ -230,15 +230,15 @@ Das Lehrkräfteheft gliedert das Thema in drei Kapitel mit je zwei Tagen; sie la
 
 **Material:** Lebensmittelpackungen, Arbeitsblätter 3a und 3b mit Ausschneidebogen, Orangensaft, Joghurt, Studentenfutter, Zimmerthermometer, Kleber, Schere.
 
-### Projekttag „Mission: Lebensmittel retten“ [[mlr 2–8]]
+### Projekttag „Mission: Lebensmittel retten“ [[mlr 2–3, 5–6]]
 Einladung zur Mission [[mat mlr:1]].
-- **Einstieg:** Krumme Gurke, Möhre oder einen verwachsenen Apfel zeigen: Was fällt euch auf? Schmeckt das anders? Mit einem kurzen Erklärvideo raten lassen, was am meisten weggeworfen wird, und überlegen, warum Lebensmittel wertvoll sind.
+- **Einstieg:** Krumme Gurke, Möhre oder einen verwachsenen Apfel zeigen: Was fällt euch auf? Schmeckt das anders? Mit einem kurzen Erklärvideo raten lassen, was am meisten weggeworfen wird, und überlegen, warum Lebensmittel wertvoll sind. [[mlr 4]]
 - **Rettertagebuch:** Das Plakat [[mat mlr:2]] für jeden Tag der Projektwoche ausdrucken: Was haben wir weggeworfen, was gerettet – und warum? Am Ende gemeinsam auswerten.
 - **Kochen und probieren:** Ist das noch gut? [[mat mlr:3]], Reife erschmecken [[mat mlr:4]], kreative Resteküche mit Resten aus Kühlschrank, Mensa, Schulgarten oder EU-Schulprogramm [[mat mlr:5]], Besuch einer Foodsaverin oder eines Foodsavers.
 - **Erkunden und mitgestalten:** Aktionskarten „Werde aktiv!“ ziehen und erfüllen, Ergebnisse an die Pinnwand [[mat mlr:6]]; MHD auf Verpackungen suchen; Kühlschrank-Bastelbogen [[mat zgtbb:1]]; braune Äpfel erforschen.
 - **Befragen:** Umfrage unter Mitschülerinnen und Mitschülern zu Resten aus der Brotdose, mit Tonaufnahmen (vorher um Erlaubnis fragen) [[mat mlr:7]]; in der Mensa recherchieren, was übrig bleibt und warum [[mat mlr:8]].
-- **Exkursionen:** Supermärkte nach Retterboxen fragen, die Tafel besuchen, Obst bei „Gelbes Band“ oder über Mundraub selbst ernten.
-- **Abschluss:** Quiz, gerettetes Obst verschenken oder zu Marmelade kochen, Fotos der Exkursion, Rettertagebuch zeigen, kleine Aufführung aus Sicht einer krummen Möhre oder weggeworfenen Banane.
+- **Exkursionen:** Supermärkte nach Retterboxen fragen, die Tafel besuchen, Obst bei „Gelbes Band“ oder über Mundraub selbst ernten. [[mlr 7]]
+- **Abschluss:** Quiz, gerettetes Obst verschenken oder zu Marmelade kochen, Fotos der Exkursion, Rettertagebuch zeigen, kleine Aufführung aus Sicht einer krummen Möhre oder weggeworfenen Banane. [[mlr 8]]
 
 ## Spiele und Methoden
 - **Werde aktiv!** Aktionskarten ziehen: Freunde befragen, Oma oder Opa interviewen, eine Woche nichts Essbares wegwerfen, Tischaufsteller für die Mensa entwerfen. [[mat mlr:6]]

@@ -14,10 +14,10 @@ Konsonanten unterscheidet man unter anderem in **stimmhaft/weich** und **stimmlo
 
 Für Kinder heißt das: Das stimmhafte s „summt“ (*Rose, Hase, lesen*), das stimmlose s „zischt“ (*Wasser, Fuß, Haus*). [[ohne Beleg]]
 
-### ss nach kurzem Vokal [[ssf 19, 26]] [[hgr 9, 48–49]]
-Nach einem kurz gesprochenen Vokal folgen mindestens zwei Konsonanten. Hört man nur ein zischendes s, wird es **verdoppelt**: **ss** gehört zu den Doppelkonsonanten (*ll, mm, nn, pp, rr, ss, tt*).
+### ss nach kurzem Vokal [[ssf 19]] [[hgr 9, 48]]
+Nach einem kurz gesprochenen Vokal folgen mindestens zwei Konsonanten. Hört man nur ein zischendes s, wird es **verdoppelt**: **ss** gehört zu den Doppelkonsonanten (*ll, mm, nn, pp, rr, ss, tt*). [[ssf 26]]
 
-Beispiele aus dem Grundwortschatz NRW: *aufpassen, besser, bisschen, essen, fressen, frisst, isst, Klasse, lässt, lassen, Messer, müssen, muss, passieren, Schloss, Schluss, Tasse, vergessen, vergisst, vermissen, Wasser, wissen*
+Beispiele aus dem Grundwortschatz NRW: *aufpassen, besser, bisschen, essen, fressen, frisst, isst, Klasse, lässt, lassen, Messer, müssen, muss, passieren, Schloss, Schluss, Tasse, vergessen, vergisst, vermissen, Wasser, wissen* [[hgr 49]]
 
 Mehr dazu: [Kurze und lange Vokale](#/thema/deutsch/doppelkonsonant-dehnung)
 

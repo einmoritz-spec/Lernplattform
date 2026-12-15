@@ -149,15 +149,15 @@ Ein dickes Holzstück, Holzspäne oder einen dünnen Holzstab und einen Kieselst
 *Nur mit Aufsicht, Löschmittel bereit, Haare zusammenbinden, keine Stoffe mit giftigen Dämpfen.*
 
 ## Unterrichtsideen
-### Aus dem Ordner [[lfr 39, 63–66, 78–83, 143–146, 165]]
-- **Echtzeitgeschichte:** Während die Geschichte vom brennenden Papierkorb erzählt wird, holen zwei Kinder einen Eimer Wasser – bei ihrer Rückkehr ist das Feuer längst zu groß.
+### Aus dem Ordner [[lfr 39, 63–65, 79–83, 143–146, 165]]
+- **Echtzeitgeschichte:** Während die Geschichte vom brennenden Papierkorb erzählt wird, holen zwei Kinder einen Eimer Wasser – bei ihrer Rückkehr ist das Feuer längst zu groß. [[lfr 78]]
 - **Streichholz-Führerschein:** sicheres Anzünden einer Kerze in Partner- oder Gruppenarbeit unter Aufsicht. [[mat lfr:1]]
 - **Feuer mit allen Sinnen:** Bild eines Lagerfeuers, Augen schließen, Sinneswahrnehmungen sammeln; Sinnes-Memory. [[mat lfr:5]]
 - **Suchbild „Brandgefahren im Haus“.** [[mat lfr:6]]
 - **Rettungszeichen im Schulhaus suchen** und den Fluchtweg der Klasse als Plan legen. [[mat lfr:9]]
 - **Fluchtwege abgehen:** Klasse teilt sich, jede Gruppe geht im Wechsel Haupt- und Ersatzfluchtweg, Treffpunkt Sammelstelle. [[mat lfr:7]]
 - **Notruf üben** mit dem Notruf-Abfrage-Blatt und Bildkarten von Brandsituationen. [[mat lfr:11]]
-- **Rauchhaus-Vorführung** durch die Feuerwehr (Modell mit Nebelmaschine).
+- **Rauchhaus-Vorführung** durch die Feuerwehr (Modell mit Nebelmaschine). [[lfr 66]]
 - **Besuch bei der Feuerwehr:** Schutzkleidung, Atemschutz, Fahrzeugkunde, Fragen an die Feuerwehr. [[mat lfr:12]]
 ### Weitere Ideen
 - **Rauchwarnmelder-Check** zu Hause. [[ohne Beleg]]

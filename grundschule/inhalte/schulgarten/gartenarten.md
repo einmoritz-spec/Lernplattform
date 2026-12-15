@@ -10,19 +10,19 @@ buch: lkb 11–19 | gaf 6–8
 schlagworte: Schulgarten, Arbeitsgarten, Ertragsgarten, Liefergarten, Lehrgarten, Erholungsraum, Erfahrungsraum, Schulbiotop, Schulgartenbewegung, Lerngarten, Kleingarten, Nutzgarten, Ziergarten, Gartenarten
 ---
 ## Sachinfo
-### Was ist ein Schulgarten? [[lkb 11–12]]
-Im Buch bedeutet „Schulgarten“ auch das **naturnah gestaltete Schulgelände**, das vor allem Schüler absichtsvoll mitgestalten und nutzen. Im engeren Sinn ist es ein abgegrenzter Bereich, in dem Schüler **gärtnern**, also Nutz- oder Zierpflanzen anbauen (Arbeitsgarten, Ertragsgarten). In der Praxis gibt es meist **Mischformen**, kein Schulgarten gleicht dem anderen.
-- Meist liegt der Schulgarten **auf dem Schulgelände**. Wo dort kein Platz ist, gibt es **Zentralschulgärten** (zum Beispiel in Berlin) oder Gelände von Kleingartenvereinen, Gemeinden oder Privatpersonen.
-- Nur selten scheitert ein Schulgarten allein an fehlenden Flächen. Das Buch fasst es so: **Wo ein Wille ist, ist auch ein Schulgarten.**
-- Ein Beispiel aus Kanada: An der Mel Johnson School in Wabowden bestand der Schulgarten aus einem **Gewächshaus** auf dem Schulgelände, **Beeten in den Hinterhöfen** der Kinder und dem **Auto der Lehrerin** zum Besuchen der Gärten und Transport der Jungpflanzen.
+### Was ist ein Schulgarten? [[lkb 12]]
+Im Buch bedeutet „Schulgarten“ auch das **naturnah gestaltete Schulgelände**, das vor allem Schüler absichtsvoll mitgestalten und nutzen. Im engeren Sinn ist es ein abgegrenzter Bereich, in dem Schüler **gärtnern**, also Nutz- oder Zierpflanzen anbauen (Arbeitsgarten, Ertragsgarten). In der Praxis gibt es meist **Mischformen**, kein Schulgarten gleicht dem anderen. [[lkb 11]]
+- Meist liegt der Schulgarten **auf dem Schulgelände**. Wo dort kein Platz ist, gibt es **Zentralschulgärten** (zum Beispiel in Berlin) oder Gelände von Kleingartenvereinen, Gemeinden oder Privatpersonen. [[lkb 11]]
+- Nur selten scheitert ein Schulgarten allein an fehlenden Flächen. Das Buch fasst es so: **Wo ein Wille ist, ist auch ein Schulgarten.** [[lkb 11]]
+- Ein Beispiel aus Kanada: An der Mel Johnson School in Wabowden bestand der Schulgarten aus einem **Gewächshaus** auf dem Schulgelände, **Beeten in den Hinterhöfen** der Kinder und dem **Auto der Lehrerin** zum Besuchen der Gärten und Transport der Jungpflanzen. [[lkb 11]]
 
-### Drei Bereiche: Tu was! – Pflege! – Tu nichts! [[lkb 12–13]]
-Natur ist je nach menschlichem Einfluss unterschiedlich ausgeprägt. Auch im Schulgarten gibt es Bereiche, in denen man unterschiedlich handeln soll:
+### Drei Bereiche: Tu was! – Pflege! – Tu nichts! [[lkb 13]]
+Natur ist je nach menschlichem Einfluss unterschiedlich ausgeprägt. Auch im Schulgarten gibt es Bereiche, in denen man unterschiedlich handeln soll: [[lkb 12]]
 | Bereich | Aufforderung | Beispiele |
 |---|---|---|
 | Stadtnatur | **Tu was!** | Entsiegelung und Neupflanzung, Pflanzbehälter, Fassaden- und Dachbegrünung, Regenwasser sammeln, Kompostierung |
 | Kulturlandschaft | **Pflege!** | säen, pflanzen, ernten, jäten, Wiese mähen, Bäume und Hecken schneiden, Biomasse aus Teich und Bachlauf entfernen, Wege erhalten |
-| Wildnis | **Tu nichts!** | Jeder Aufwuchs wird geduldet, kein Tier wird verfolgt, Absperrung und Informationstafeln weisen auf das Nichtbetretungsgebot hin |
+| Wildnis | **Tu nichts!** | Jeder Aufwuchs wird geduldet, kein Tier wird verfolgt, Absperrung und Informationstafeln weisen auf das Nichtbetretungsgebot hin [[lkb 12]] |
 
 ### Schulgarten als Erholungsraum [[lkb 14]]
 Schüler und Lehrer verbringen viel Zeit in der Schule und sind dort hohen Anforderungen ausgesetzt. Schon **Johann Amos Comenius** forderte 1657 in seiner „Didactica Magna“ einen **Garten zur Erholung** neben dem Schulgebäude. Schüler an Schulen mit naturnahem Gelände berichten von hoher Zufriedenheit in ihrer „grünen Oase“. Ein solcher Garten hat **lauschige Winkel**, unerwartete Ein-, Durch- und Ausblicke, **Sitzplätze**, Spielmöglichkeiten, vielleicht einen Grillplatz oder eine Feuerstelle.

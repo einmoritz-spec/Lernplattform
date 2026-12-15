@@ -21,12 +21,12 @@ Ein häufiger Ablauf: Alle freuen sich auf die erste Ernte und rennen los. Am En
 - Im Schulgarten wird meist nur einmal pro Woche gearbeitet. Den Erntetermin zu treffen ist für Anfänger nicht einfach. Wartet man eine weitere Woche, kann der Termin schon überschritten sein: **Der Salat schießt, die Zucchini sind riesig und geschmacklos, die Radieschen pelzig und geplatzt.**
 - Das Buch empfiehlt, **Blatt- und Sprossgemüse lieber etwas früher** zu ernten. Ein **Anbaukalender** mit der Dauer der Kulturen hilft bei der Orientierung (siehe Gemüse anbauen).
 
-### Wurzel- und Sprossgemüse [[lkb 47–48]]
-Gemeint sind Rettich, Radieschen, Sellerie, Karotten u. a.
-- Die **Grabegabel** hilft beim Lockern, danach lässt sich das Gemüse leicht aus der Erde ziehen. Den Wurzeln haftet immer Erde an.
-- Im **Garteneimer** einsammeln und darin zum ersten Mal waschen. Das Wasser mit den Erdresten kommt zurück ins Beet oder auf den Kompost.
-- Das Grüne wird **abgeschnitten, besser abgerissen oder abgedreht**, ohne die Knollen oder Rüben zu verletzen; dann ist das Gemüse küchenfertig.
-- Auf dem Wochenmarkt gibt es oft Möhren und Radieschen mit Kraut. Das hat nur verkaufstechnische Gründe (Bund, sieht frisch aus), die Ware **welkt dadurch schneller**.
+### Wurzel- und Sprossgemüse
+Gemeint sind Rettich, Radieschen, Sellerie, Karotten u. a. [[lkb 47]]
+- Die **Grabegabel** hilft beim Lockern, danach lässt sich das Gemüse leicht aus der Erde ziehen. Den Wurzeln haftet immer Erde an. [[lkb 47]]
+- Im **Garteneimer** einsammeln und darin zum ersten Mal waschen. Das Wasser mit den Erdresten kommt zurück ins Beet oder auf den Kompost. [[lkb 47]]
+- Das Grüne wird **abgeschnitten, besser abgerissen oder abgedreht**, ohne die Knollen oder Rüben zu verletzen; dann ist das Gemüse küchenfertig. [[lkb 47]]
+- Auf dem Wochenmarkt gibt es oft Möhren und Radieschen mit Kraut. Das hat nur verkaufstechnische Gründe (Bund, sieht frisch aus), die Ware **welkt dadurch schneller**. [[lkb 48]]
 
 ### Blattgemüse [[lkb 48]]
 Kopfsalat, Feldsalat, Spinat, Rucola, Kresse (ähnlich auch Weißkohl, Rotkohl, Kohlrabi).
@@ -56,12 +56,12 @@ Es kommt auf den richtigen Reifezustand an. Die Früchte werden nacheinander rei
 - **Feldsalat, Pastinaken, Lauch und Rosenkohl** sind **winterhart** und bleiben im Beet; bei Bedarf an frostfreien Tagen ernten.
 - Wer Möglichkeiten zum Lagern hat, kann im Winter auf eigene Produkte zurückgreifen. Vorräte anzulegen war früher selbstverständlich; im Sinne der **Bildung für nachhaltige Entwicklung** ist die Verwendung **saisonaler Produkte** ein wichtiges Thema.
 
-### Lagern [[lkb 49–50]]
-- **Wurzelgemüse** überwintert in **Eimern in feuchtem Sand** an einem **kühlen, frostfreien Ort**, ideal ist ein **ungeheizter Keller**. Dort lassen sich auch **Kohlköpfe an den Strünken aufhängen**.
-- **Kartoffeln** müssen **dunkel** lagern, sonst werden sie grün und durch **Solanin giftig**.
-- Überwintertes Gemüse wie Karotten und Kartoffeln kann im Frühling wieder ins Beet gepflanzt und zum **Blühen** gebracht werden.
-- Gelagert wird nur **unverletztes, einwandfreies** Gemüse. Die Vorräte regelmäßig kontrollieren und **faulige Stücke sofort aussortieren**, damit sie anderes nicht anstecken.
-- **Scharfe Paprika** lassen sich zu Ketten auffädeln und **luftig trocknen**; **Kürbisse** sind dekorativ und lagern gut.
+### Lagern
+- **Wurzelgemüse** überwintert in **Eimern in feuchtem Sand** an einem **kühlen, frostfreien Ort**, ideal ist ein **ungeheizter Keller**. Dort lassen sich auch **Kohlköpfe an den Strünken aufhängen**. [[lkb 49]]
+- **Kartoffeln** müssen **dunkel** lagern, sonst werden sie grün und durch **Solanin giftig**. [[lkb 50]]
+- Überwintertes Gemüse wie Karotten und Kartoffeln kann im Frühling wieder ins Beet gepflanzt und zum **Blühen** gebracht werden. [[lkb 50]]
+- Gelagert wird nur **unverletztes, einwandfreies** Gemüse. Die Vorräte regelmäßig kontrollieren und **faulige Stücke sofort aussortieren**, damit sie anderes nicht anstecken. [[lkb 50]]
+- **Scharfe Paprika** lassen sich zu Ketten auffädeln und **luftig trocknen**; **Kürbisse** sind dekorativ und lagern gut. [[lkb 49]]
 
 ### Apfelringe herstellen [[mat 4.18]]
 Überschüsse und Äpfel mit kleinen Faulstellen (großzügig ausschneiden) werden zu Apfelringen. **Trocken gelagert mindestens ein Jahr haltbar.**
@@ -89,8 +89,8 @@ Für 20 Brötchen: 300 g Weizenvollkornmehl, 300 g Weizenmehl Type 550, 1 EL Sir
 Viele Supermarktprodukte sind aufbereitet und gewürzt, der Geschmack bleibt immer gleich. Wenn Schüler die eigene Ernte **putzen, schälen, schneiden und zubereiten**, üben sie Techniken der Nahrungszubereitung und Konservierung, lernen **Inhaltsstoffe** und die **Geschmacksvielfalt von Kultursorten** kennen. Wird die Schulküche beliefert, geht es auch um **Regionalität, Saisonalität und Ökonomie** und um Wertschätzung für die Arbeit in der Landwirtschaft. Das Thema verbindet Biologie, Deutsch (Rezepte lesen und schreiben), Mathematik (Mengen berechnen), Ernährungslehre, Geografie, Geschichte und Fremdsprachen.
 Beispiel: Das **Goethe-Projekt** einer Thüringer Grundschule. Die Kinder zogen historische Pflanzen aus der Goethezeit (Spargelerbsen, Erdbeerspinat, Gewürztagetes) und bereiteten sie nach Originalrezepten von Goethes Frau Christiane zu: „Goethes Kartoffelsalat“, „Radieschen-Schnee“ [[mat 4.13]] und „Himbeer-Minze-Joghurt“. In Deutsch entstanden Rezeptbücher, in Kunst Kalender.
 
-### Salat mit Kräutern [[lkb 166–167]]
-Erntefrischer Salat lässt sich mit **Essig, Öl und frischen Kräutern** aus Kräuterspirale oder -garten vor Ort zubereiten. Radieschen-, Kapuzinerkresse- oder Schnittlauchblüten sind **essbare Verzierung**. Kinder, die zu Hause keinen Salat mögen, essen ihn im Garten eher, weil er selbst angebaut und gemeinsam zubereitet ist. Mit Kartoffelsorten mit gefärbten Knollen („Blauer Schwede“, „Rote Emma“) gibt es einen **bunten Kartoffelsalat**.
+### Salat mit Kräutern [[lkb 166]]
+Erntefrischer Salat lässt sich mit **Essig, Öl und frischen Kräutern** aus Kräuterspirale oder -garten vor Ort zubereiten. Radieschen-, Kapuzinerkresse- oder Schnittlauchblüten sind **essbare Verzierung**. Kinder, die zu Hause keinen Salat mögen, essen ihn im Garten eher, weil er selbst angebaut und gemeinsam zubereitet ist. Mit Kartoffelsorten mit gefärbten Knollen („Blauer Schwede“, „Rote Emma“) gibt es einen **bunten Kartoffelsalat**. [[lkb 167]]
 
 ### Essig und Öl mit Kräutern aromatisieren [[lkb 167]]
 - Nur **hochwertiges Öl bzw. Essig** verwenden.

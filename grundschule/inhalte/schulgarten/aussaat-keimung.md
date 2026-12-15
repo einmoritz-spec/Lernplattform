@@ -19,24 +19,24 @@ Der trockene Samen enthält den pflanzlichen Embryo im Zustand ruhenden Lebens. 
 ### Keimprobe [[lkb 33]]
 10 Samen in ein mit Zellstoff ausgelegtes Schälchen legen, beschriften (Datum, Art), den Zellstoff gut befeuchten (Samen liegen im, nicht unter Wasser). Dunkelkeimer ins Dunkle, sonst an einen mäßig hellen Ort bei Zimmertemperatur. Nach ein bis zwei Wochen das Ergebnis notieren, z. B. 9/10. Keimt das Saatgut schlecht, wird dichter gesät oder neues besorgt.
 
-### Vorkultur im Klassenzimmer [[lkb 33–35]]
-Im Klassenzimmer lassen sich Keimung und Wachstum direkt beobachten; außerdem blühen und reifen die Pflanzen früher. Man braucht Aussaaterde, Gefäße (auch Eierkartons, vorsichtig gießen), Schilder, Bleistift und Saatgut.
-- **Aussaaterde:** torffreie Erde bevorzugen. Sie ist mineralstoffarm, damit die Keimlinge kräftige Wurzeln bilden. Möglich ist auch mit Sand gemischter, vorher gedämpfter Kompost (zum Hygienisieren eine Stunde erhitzen).
-- **Aussäen:** Erde einfüllen, leicht andrücken (0,5 cm Gießrand), nicht zu dicht säen. Sehr kleine Samen mit Sand mischen. Mit der Sprühflasche befeuchten, damit nichts verschwemmt. Ein Schild pro Topf: Pflanze, Datum, eigener Name.
-- **Kleinklima:** Gefäße in ein Kleingewächshaus stellen oder mit Folie abdecken. Fensterbank so hell wie möglich; Nordfenster sind ungünstig. Im Zimmer werden die Stängel oft lang und instabil.
-- **Wochenende:** Wassernachschub mit Dochten, die in ein Gefäß mit Wasser reichen.
-- **Pikieren:** Im Vier-Blatt-Stadium (Keimblätter plus erste Laubblätter) die Pflanzen einzeln in größere Gefäße setzen. Anfassen darf man sie nur am **Keimblatt**, nie am Stängel. Danach direkt am Stängel angießen.
-- **Abhärten:** vier bis acht Wochen vor dem Auspflanzen (ab 15. Mai) an einen frostfreien, vor direkter Sonne geschützten Ort stellen.
+### Vorkultur im Klassenzimmer
+Im Klassenzimmer lassen sich Keimung und Wachstum direkt beobachten; außerdem blühen und reifen die Pflanzen früher. Man braucht Aussaaterde, Gefäße (auch Eierkartons, vorsichtig gießen), Schilder, Bleistift und Saatgut. [[lkb 33]]
+- **Aussaaterde:** torffreie Erde bevorzugen. Sie ist mineralstoffarm, damit die Keimlinge kräftige Wurzeln bilden. Möglich ist auch mit Sand gemischter, vorher gedämpfter Kompost (zum Hygienisieren eine Stunde erhitzen). [[lkb 33]]
+- **Aussäen:** Erde einfüllen, leicht andrücken (0,5 cm Gießrand), nicht zu dicht säen. Sehr kleine Samen mit Sand mischen. Mit der Sprühflasche befeuchten, damit nichts verschwemmt. Ein Schild pro Topf: Pflanze, Datum, eigener Name. [[lkb 33]]
+- **Kleinklima:** Gefäße in ein Kleingewächshaus stellen oder mit Folie abdecken. Fensterbank so hell wie möglich; Nordfenster sind ungünstig. Im Zimmer werden die Stängel oft lang und instabil. [[lkb 34]]
+- **Wochenende:** Wassernachschub mit Dochten, die in ein Gefäß mit Wasser reichen. [[lkb 34]]
+- **Pikieren:** Im Vier-Blatt-Stadium (Keimblätter plus erste Laubblätter) die Pflanzen einzeln in größere Gefäße setzen. Anfassen darf man sie nur am **Keimblatt**, nie am Stängel. Danach direkt am Stängel angießen. [[lkb 34]]
+- **Abhärten:** vier bis acht Wochen vor dem Auspflanzen (ab 15. Mai) an einen frostfreien, vor direkter Sonne geschützten Ort stellen. [[lkb 35]]
 
-### Aussaat im Freiland [[lkb 35–36]]
-Kälteunempfindliche Pflanzen wie Radieschen können schon im März direkt ins Freiland, frostempfindliche erst ab 15. Mai (Eisheilige). Mit Frühbeet, Gewächshaus, Vlies oder Folie geht es früher. Größere Samen deckt man mit so viel Erde zu, wie sie dick sind; kleinere sät man 1–2 cm tief. Angießen mit der Brause, danach ein **wetterfestes Schild** mit Datum – so erkennt man die Aussaat und kann sie gießen. Beschriften mit mittelhartem Bleistift vom stumpfen Ende her; der Stift lässt sich wieder wegradieren.
+### Aussaat im Freiland
+Kälteunempfindliche Pflanzen wie Radieschen können schon im März direkt ins Freiland, frostempfindliche erst ab 15. Mai (Eisheilige). Mit Frühbeet, Gewächshaus, Vlies oder Folie geht es früher. Größere Samen deckt man mit so viel Erde zu, wie sie dick sind; kleinere sät man 1–2 cm tief. Angießen mit der Brause, danach ein **wetterfestes Schild** mit Datum – so erkennt man die Aussaat und kann sie gießen. Beschriften mit mittelhartem Bleistift vom stumpfen Ende her; der Stift lässt sich wieder wegradieren. [[lkb 35]]
 
 | Technik | So geht es |
 |---|---|
 | Reihensaat | Rille entlang einer Pflanzschnur ziehen, große Samen einzeln hineinlegen, kleine aus der Tüte streuen |
 | Lochsaat | große Samen einzeln mit dem Daumen etwa doppelt so tief wie dick eindrücken, Loch schließen |
 | Horstsaat | 3–4 Samen in ein Pflanzloch, z. B. Bohnen, Gurken |
-| Breitsaat | breit ausstreuen und leicht untergraben; v. a. für Gründüngung und Gras |
+| Breitsaat | breit ausstreuen und leicht untergraben; v. a. für Gründüngung und Gras [[lkb 36]] |
 
 ### Auspflanzen [[lkb 36]]
 Loch in der Größe des Wurzelballens graben, Jungpflanze so einsetzen, dass der Ballen bündig mit der Beetfläche abschließt, Erde von allen Seiten andrücken. Ohne Ballen die Wurzeln nicht verletzen, am besten mit dem Erdklumpen versetzen. Nur wenige Arten wie Lauch, Tomaten oder Gurken setzt man tiefer als in der Vorkultur.

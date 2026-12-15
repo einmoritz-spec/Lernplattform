@@ -10,11 +10,11 @@ laender: th
 schlagworte: Energie, Energieträger, Kraftwerk, Generator, Turbine, Kohle, Braunkohle, Erdgas, Erdöl, Windkraft, Windrad, Solarzelle, Photovoltaik, Wasserkraft, Biogas, erneuerbar, Hochspannung, Umspannwerk, Strommast, Trafostation, Hausanschluss, Stromzähler, Steckdose, Stromsparen, Stand-by, LED, Klima
 ---
 ## Sachinfo
-### Erneuerbare Energiequellen [[swk 20–21]]
-Die Lernenden kennen erneuerbare Energiequellen und wenden ihr Wissen über einfache Stromkreise auf das Entwickeln und Bauen technischer Objekte an. Ausgewählte Energiearten und -formen aus dem Lebensumfeld werden miteinander diskutiert und verglichen:
+### Erneuerbare Energiequellen
+Die Lernenden kennen erneuerbare Energiequellen und wenden ihr Wissen über einfache Stromkreise auf das Entwickeln und Bauen technischer Objekte an. Ausgewählte Energiearten und -formen aus dem Lebensumfeld werden miteinander diskutiert und verglichen: [[swk 20]]
 
-- **Erneuerbare Energiequellen:** Sonnenlicht (Photovoltaik), Sonnenwärme (Solarthermie), Wasserkraft, Windkraft, Biomasse
-- **Thematische Schwerpunkte:** Umweltfreundlichkeit, Kostenfaktor (kurz-, mittel- und langfristig), Einsatzmöglichkeiten, Effektivität, Nutzungsdauer
+- **Erneuerbare Energiequellen:** Sonnenlicht (Photovoltaik), Sonnenwärme (Solarthermie), Wasserkraft, Windkraft, Biomasse [[swk 21]]
+- **Thematische Schwerpunkte:** Umweltfreundlichkeit, Kostenfaktor (kurz-, mittel- und langfristig), Einsatzmöglichkeiten, Effektivität, Nutzungsdauer [[swk 21]]
 
 ### Vom Wasserrad zur Wasserkraftanlage [[swk 23]]
 Das Kennenlernen erneuerbarer Energiequellen wird vorangestellt, um ein Produkt herzustellen, welches eine der natürlichen Kräfte nutzt. Durch das Ergänzen eines Stromkreises kann dann die erzeugte mechanische Energie in elektrische Energie umgewandelt und sichtbar gemacht werden. Die Lernenden erleben so durch eigenes Erforschen wie beispielsweise Sonnen-, Wind- oder Wasserkraft genutzt werden kann. [[swk 21]]

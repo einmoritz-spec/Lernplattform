@@ -18,17 +18,17 @@ Getränke sollen den Durst löschen und den Körper mit **Wasser** versorgen –
 - Zu **jeder Mahlzeit** gehört ein energiefreies Getränk – beim Klassenfrühstück, beim Mittagessen und zwischendurch.
 - In der Ernährungspyramide gibt es **sechs Getränkebausteine** am Tag. [[sas 10]]
 
-### Zucker in Getränken [[mwt 2, 5]] [[cdl 1]]
-Limonaden, Eistees, Fruchtsäfte und Energydrinks enthalten sehr viel Zucker. Der Konsum zuckerhaltiger Getränke im Kindes- und Jugendalter gilt als wesentlicher Risikofaktor für Übergewicht, Diabetes, Herzerkrankungen und Karies. Viel Zucker gewöhnt Kinder außerdem an den süßen Geschmack, sodass sie immer Süßeres wünschen; wer weniger Zucker isst, nimmt Süße mit der Zeit wieder stärker wahr.
-- Zum Umrechnen: **1 Stück Würfelzucker entspricht 3 g Zucker.** Die Angabe steht auf der Verpackung unter „davon Zucker“ (pro 100 ml).
-- Eine Marktstudie von foodwatch (2024), die im Heft zitiert wird, kommt bei Kindergetränken auf durchschnittlich **6,5 Würfel Zucker pro 250-ml-Glas**.
-- Zucker kann auf der Zutatenliste **verschiedene Namen** haben.
-- **Süß-Sauer-Trick:** Wird Süßes mit Saurem (Zitronensäure, E 330) kombiniert, schmeckt es weniger süß. So „versteckt“ die Säure in Limonade, Erfrischungsgetränken, sauren Gummibärchen oder Ketchup eine große Zuckermenge.
+### Zucker in Getränken [[cdl 1]]
+Limonaden, Eistees, Fruchtsäfte und Energydrinks enthalten sehr viel Zucker. Der Konsum zuckerhaltiger Getränke im Kindes- und Jugendalter gilt als wesentlicher Risikofaktor für Übergewicht, Diabetes, Herzerkrankungen und Karies. Viel Zucker gewöhnt Kinder außerdem an den süßen Geschmack, sodass sie immer Süßeres wünschen; wer weniger Zucker isst, nimmt Süße mit der Zeit wieder stärker wahr. [[mwt 2]]
+- Zum Umrechnen: **1 Stück Würfelzucker entspricht 3 g Zucker.** Die Angabe steht auf der Verpackung unter „davon Zucker“ (pro 100 ml). [[mwt 5]]
+- Eine Marktstudie von foodwatch (2024), die im Heft zitiert wird, kommt bei Kindergetränken auf durchschnittlich **6,5 Würfel Zucker pro 250-ml-Glas**. [[mwt 2]]
+- Zucker kann auf der Zutatenliste **verschiedene Namen** haben. [[mwt 5]]
+- **Süß-Sauer-Trick:** Wird Süßes mit Saurem (Zitronensäure, E 330) kombiniert, schmeckt es weniger süß. So „versteckt“ die Säure in Limonade, Erfrischungsgetränken, sauren Gummibärchen oder Ketchup eine große Zuckermenge. [[mwt 5]]
 
-### Leitungswasser und Mineralwasser [[mwt 6, 13–14]]
-**Trinkwasser** aus der Leitung stammt aus **Grundwasser** oder **Oberflächenwasser**. Es wird über **Brunnen** gefördert, im **Wasserwerk** aufbereitet und in die Leitungen gepumpt. Abwasser wird im **Klärwerk** gereinigt.
+### Leitungswasser und Mineralwasser [[mwt 6]]
+**Trinkwasser** aus der Leitung stammt aus **Grundwasser** oder **Oberflächenwasser**. Es wird über **Brunnen** gefördert, im **Wasserwerk** aufbereitet und in die Leitungen gepumpt. Abwasser wird im **Klärwerk** gereinigt. [[mwt 13]]
 
-**Mineralwasser** entsteht, wenn Regen- und Oberflächenwasser durch **verschiedene Erdschichten** sickert und dabei **Mineralstoffe** aufnimmt. In Regionen mit **Vulkangestein** (zum Beispiel in der Eifel) steigt **Kohlensäure** auf und löst sich unter hohem Druck im Wasser – so entsteht natürliches Sprudelwasser.
+**Mineralwasser** entsteht, wenn Regen- und Oberflächenwasser durch **verschiedene Erdschichten** sickert und dabei **Mineralstoffe** aufnimmt. In Regionen mit **Vulkangestein** (zum Beispiel in der Eifel) steigt **Kohlensäure** auf und löst sich unter hohem Druck im Wasser – so entsteht natürliches Sprudelwasser. [[mwt 14]]
 
 ![Woher kommt unser Trinkwasser? (Grafik: Arnout van Son, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/trinken/trinkwasser.webp)
 ![Woher kommt unser Mineralwasser? (Grafik: Arnout van Son, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/trinken/mineralwasser.webp)

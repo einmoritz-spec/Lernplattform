@@ -81,13 +81,13 @@ Im Beet pflanzt man Kartoffeln mit etwa 70 cm Reihenabstand und 30 cm Abstand in
 - **Tipps für den Unterricht:** Im März frühe Pflanzkartoffeln mit etwa 90 Tagen Kulturdauer besorgen, zum Beispiel Erstling, Christa oder Gloria. Die Kinder zeichnen die Kartoffel mit Augen und Trieben, beschriften ein Schild mit Namen, Datum und Sorte und lassen die Kartoffeln auf der Fensterbank bis zum Pflanztermin im April **vortreiben**. Geerntet wird vor den Sommerferien. [[mat 2.2]]
 - **Varianten:** bis zu drei Kartoffeln pro Gefäß, verschiedene Sorten, eine späte Sorte im Mai pflanzen und nach den Sommerferien ernten. Der **PotatoPot®** lässt die Knollen beim Wachsen „zusehen“. [[lkb 75]]
 
-### Containerpflanzen gießen [[lkb 75–76]]
-An einem heißen Sommertag braucht eine **Feige im 70-Liter-Kübel rund zehn Liter Wasser**. Dann ist der Wasservorrat nahezu verbraucht. Das gilt auch für große Zucchini und große Kübel mit Feuerbohnen.
-- Es muss **regelmäßig und ausreichend** gegossen werden, **auch am Wochenende und in den Ferien**. Dazu organisiert man einen **Gießdienst** (Eltern, Großeltern, Schüler in der Nähe, Nachbarn, Hausmeister, Senioren) oder installiert und testet ein **Bewässerungssystem** (Tröpfchenbewässerung mit Zeitschaltuhr, eventuell Feuchtigkeitsfühler).
-- Auch nach **Regen** muss man gießen, weil die kleine Oberfläche des Gefäßes wenig abbekommt.
-- Töpfe in große Schalen mit Wasser zu stellen hilft nicht: Die meisten Pflanzen bekommen **Sauerstoffmangel im Wurzelbereich** und einen **Wurzelschaden**, sie welken, obwohl sie im Wasser stehen. Das gilt auch bei **Untersetzern** bei langem Regen. Besser **keine Untersetzer** und richtig gießen.
-- **Richtig gießen:** Erster Durchgang, bis unten Wasser herausläuft. Nach **10 Minuten** ein zweites Mal, eventuell nach weiteren 10 Minuten ein drittes Mal.
-- War der Wurzelballen **vollständig ausgetrocknet**, läuft das Wasser einfach durch. Dann hilft es, den Topf **1–2 Stunden (nicht länger)** ins Wasser zu stellen, damit sich der Ballen vollsaugt.
+### Containerpflanzen gießen
+An einem heißen Sommertag braucht eine **Feige im 70-Liter-Kübel rund zehn Liter Wasser**. Dann ist der Wasservorrat nahezu verbraucht. Das gilt auch für große Zucchini und große Kübel mit Feuerbohnen. [[lkb 75]]
+- Es muss **regelmäßig und ausreichend** gegossen werden, **auch am Wochenende und in den Ferien**. Dazu organisiert man einen **Gießdienst** (Eltern, Großeltern, Schüler in der Nähe, Nachbarn, Hausmeister, Senioren) oder installiert und testet ein **Bewässerungssystem** (Tröpfchenbewässerung mit Zeitschaltuhr, eventuell Feuchtigkeitsfühler). [[lkb 75]]
+- Auch nach **Regen** muss man gießen, weil die kleine Oberfläche des Gefäßes wenig abbekommt. [[lkb 75]]
+- Töpfe in große Schalen mit Wasser zu stellen hilft nicht: Die meisten Pflanzen bekommen **Sauerstoffmangel im Wurzelbereich** und einen **Wurzelschaden**, sie welken, obwohl sie im Wasser stehen. Das gilt auch bei **Untersetzern** bei langem Regen. Besser **keine Untersetzer** und richtig gießen. [[lkb 76]]
+- **Richtig gießen:** Erster Durchgang, bis unten Wasser herausläuft. Nach **10 Minuten** ein zweites Mal, eventuell nach weiteren 10 Minuten ein drittes Mal. [[lkb 76]]
+- War der Wurzelballen **vollständig ausgetrocknet**, läuft das Wasser einfach durch. Dann hilft es, den Topf **1–2 Stunden (nicht länger)** ins Wasser zu stellen, damit sich der Ballen vollsaugt. [[lkb 76]]
 
 ### Eine Gurke im Klassenzimmer [[mat 2.1]]
 Ab März lassen sich Gurken auf einer sonnigen Fensterbank ziehen. Sie brauchen **Sonne, Wärme, viel Wasser, Dünger** und zum Klettern ein Gerüst oder einen Stab. Der Samen keimt im warmen Zimmer innerhalb einer Woche, nach etwa drei Wochen kommt die Jungpflanze in ein großes Gefäß von etwa 10 Litern.

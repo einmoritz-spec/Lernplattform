@@ -19,11 +19,11 @@ Hinweis zur Pyramide: Das Heft (2017) zeigt eine ältere Fassung, in der Milch m
 ### Nicht jeder verträgt Milch [[mfj 5]]
 Allergien und Unverträglichkeiten vor Projektbeginn mit dem **Elternbrief** klären. Bei einer **Milcheiweißallergie** reagiert der Körper auf Eiweiße der Milch; meist wissen die Kinder selbst, welche Produkte oder Alternativen (zum Beispiel aus Soja oder Getreide) sie vertragen. Die **Laktoseintoleranz** ist keine Allergie: Es fehlt ganz oder teilweise das Enzym Laktase, das den Milchzucker spaltet; das kann zu Völlegefühl, Durchfall, Blähungen, Krämpfen, Übelkeit und Erbrechen führen. Laktosefreie Produkte sind nur bei nachgewiesener Diagnose nötig; Hart- und Schnittkäse sowie Sauermilchprodukte (Joghurt, saure Sahne, Dickmilch) werden meist gut vertragen.
 
-### Von der Weide in den Kühlschrank [[mfj 22–23]]
-Vom Kuhstall bis ins Geschäft sind viele Arbeitsschritte nötig: Die Kuh wird gemolken, die Milch fließt automatisch in einen großen Milchtank, wird abgeholt, in der Molkerei verarbeitet und im Kühlwagen ins Geschäft gebracht. Nicht nur die Verarbeitung ist aufwendig, auch die Erzeugung: Eine Kuh braucht pro Tag
-- **80 bis 120 Liter Wasser** (8 bis 12 große Eimer),
+### Von der Weide in den Kühlschrank [[mfj 22]]
+Vom Kuhstall bis ins Geschäft sind viele Arbeitsschritte nötig: Die Kuh wird gemolken, die Milch fließt automatisch in einen großen Milchtank, wird abgeholt, in der Molkerei verarbeitet und im Kühlwagen ins Geschäft gebracht. Nicht nur die Verarbeitung ist aufwendig, auch die Erzeugung: Eine Kuh braucht pro Tag [[mfj 23]]
+- **80 bis 120 Liter Wasser** (8 bis 12 große Eimer), [[mfj 23]]
 - **40 bis 60 kg Silage** bzw. Heu,
-- je nach Milchleistung **1 bis 8 kg Kraftfutter** (1 bis 8 Pakete Mehl),
+- je nach Milchleistung **1 bis 8 kg Kraftfutter** (1 bis 8 Pakete Mehl), [[mfj 23]]
 - vom Frühling bis Herbst frisches Grünfutter.
 
 ### Kleines Milchlexikon [[mfj 23]]

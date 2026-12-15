@@ -271,6 +271,19 @@ def belege_oben(out):
             oben = f'<div class="quellen-oben">{refs}</div>'
         else:
             out[kopf] = out[kopf][:-5] + refs + "</h4>"
+    # alle Seitenangaben einer Überschrift (eigene + gesammelte) nach Werk und Seite ordnen
+    A_RE = re.compile(r'\s*<a (?:data-ziele="[^"]*" )?class="quelle[^"]*" href="#" data-buch="([^"|]+)\|([^"]+)"[^>]*>.*?</a>', re.S)
+    for i, h in enumerate(out):
+        if not h.startswith("<h4>"):
+            continue
+        anker = list(A_RE.finditer(h))
+        if len(anker) < 2:
+            continue
+        def sk(m):
+            z = re.match(r"\d+", m.group(2).split(":")[-1])
+            return (m.group(1), int(z.group(0)) if z else 0)
+        rumpf = A_RE.sub("", h)[:-5]
+        out[i] = rumpf + "".join(" " + m.group(0).strip() for m in sorted(anker, key=sk)) + "</h4>"
     if oben:
         out.insert(0, oben)
 

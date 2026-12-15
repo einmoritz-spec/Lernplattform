@@ -18,10 +18,10 @@ Botanisch sind Kräuter alle **nicht oder nur wenig verholzten Pflanzen**, deren
 - **Zwergsträucher** wie Rosmarin, Thymian, Salbei und Lavendel
 - in der Küche auch Teile von Sträuchern und Bäumen, z. B. Lorbeerblätter und Wacholderbeeren
 
-### Warum Kräuter im Schulgarten? [[lkb 91–92]]
-Kräuter sind sehr vielfältig in Arten, Sorten, Standortansprüchen, Kulturformen und Nutzung. Sie eignen sich **hervorragend für Schulgartenanfänger**: Sie sind erschwinglich, brauchen wenig Platz und bereichern Unterricht, Küche und Schulbasar. Man kann sie leicht selbst vermehren und so **generative und vegetative Vermehrung** unterscheiden lernen. Das erfüllt wichtige Nachhaltigkeitskriterien.
-- Arten aus wärmeren Gebieten zieht man im zeitigen Frühjahr in Töpfen oder Schalen vor, oder vermehrt sie durch Teilung, Ableger oder Stecklinge.
-- Arten gemäßigter Klimate wie Gartenkresse oder Dill sät man meist direkt ins Beet.
+### Warum Kräuter im Schulgarten? [[lkb 91]]
+Kräuter sind sehr vielfältig in Arten, Sorten, Standortansprüchen, Kulturformen und Nutzung. Sie eignen sich **hervorragend für Schulgartenanfänger**: Sie sind erschwinglich, brauchen wenig Platz und bereichern Unterricht, Küche und Schulbasar. Man kann sie leicht selbst vermehren und so **generative und vegetative Vermehrung** unterscheiden lernen. Das erfüllt wichtige Nachhaltigkeitskriterien. [[lkb 92]]
+- Arten aus wärmeren Gebieten zieht man im zeitigen Frühjahr in Töpfen oder Schalen vor, oder vermehrt sie durch Teilung, Ableger oder Stecklinge. [[lkb 92]]
+- Arten gemäßigter Klimate wie Gartenkresse oder Dill sät man meist direkt ins Beet. [[lkb 92]]
 
 ### Ausgewählte Kräuter im Überblick [[lkb 94–95]]
 | Kraut | Lebensdauer | Standort | Verwendung |
@@ -51,12 +51,12 @@ Traditionell wachsen Kräuter in einem Kräutergarten mit mehreren Beeten, **hoh
 - Zum Schluss alle Töpfe bis zum Rand füllen und bepflanzen.
 - In jeder Etage muss ein **Pflanzstreifen von mindestens 8 cm** bleiben, damit die Wurzeln Platz haben.
 
-### Die Kräuterspirale [[lkb 93–97]]
-Das schneckenartig gewendelte Beet ist **äußerst beliebt**: Es sieht dekorativ aus, bietet auf kleiner Fläche viele Lernmöglichkeiten, braucht wenig Pflege, und frische Kräuter sind immer verfügbar. Auf engstem Raum entstehen sehr verschiedene Lebensbedingungen, vom **Feucht- bis zum Trockenstandort**. So kann man die Abhängigkeit einer Pflanze von ihrem Standort und ihre Angepasstheit unmittelbar erkunden.
-- **Standort:** sonnig und windgeschützt. Die wichtigste Größe ist die Sonneneinstrahlung. Die Trockenmauern sollen möglichst lange besonnt werden, um viel Wärme zu speichern.
-- **Größe:** mindestens **2,50 m Durchmesser** und mindestens **70 cm Höhe**, damit verschiedene Feuchtegrade entstehen. Grundfläche ca. 6 m².
-- **Ausrichtung:** Die „Nordhälfte“ liegt im Schatten der südlichen Teile und erwärmt sich weniger. Im Süden stehen die **wärmebedürftigen Arten der Mittelmeerländer**, im Norden Arten des gemäßigten Klimas.
-- **Teich:** Ein „Miniteich“ aus Maurerkübel, kleiner Teichwanne oder Teichfolie liegt am Fuß der Spirale. Dort wachsen **Brunnenkresse** und **Wasserminze** in einer ca. 15 cm dicken Sandschicht. Eine **„Rettungsrampe“**, z. B. ein Stein, verhindert, dass Insekten oder andere Tiere ertrinken.
+### Die Kräuterspirale [[lkb 94–95]]
+Das schneckenartig gewendelte Beet ist **äußerst beliebt**: Es sieht dekorativ aus, bietet auf kleiner Fläche viele Lernmöglichkeiten, braucht wenig Pflege, und frische Kräuter sind immer verfügbar. Auf engstem Raum entstehen sehr verschiedene Lebensbedingungen, vom **Feucht- bis zum Trockenstandort**. So kann man die Abhängigkeit einer Pflanze von ihrem Standort und ihre Angepasstheit unmittelbar erkunden. [[lkb 93]]
+- **Standort:** sonnig und windgeschützt. Die wichtigste Größe ist die Sonneneinstrahlung. Die Trockenmauern sollen möglichst lange besonnt werden, um viel Wärme zu speichern. [[lkb 96]]
+- **Größe:** mindestens **2,50 m Durchmesser** und mindestens **70 cm Höhe**, damit verschiedene Feuchtegrade entstehen. Grundfläche ca. 6 m². [[lkb 93]]
+- **Ausrichtung:** Die „Nordhälfte“ liegt im Schatten der südlichen Teile und erwärmt sich weniger. Im Süden stehen die **wärmebedürftigen Arten der Mittelmeerländer**, im Norden Arten des gemäßigten Klimas. [[lkb 96]]
+- **Teich:** Ein „Miniteich“ aus Maurerkübel, kleiner Teichwanne oder Teichfolie liegt am Fuß der Spirale. Dort wachsen **Brunnenkresse** und **Wasserminze** in einer ca. 15 cm dicken Sandschicht. Eine **„Rettungsrampe“**, z. B. ein Stein, verhindert, dass Insekten oder andere Tiere ertrinken. [[lkb 97]]
 
 ### Kräuterspirale bauen
 **Material** für 2,5 m Durchmesser und 0,7 m Höhe: ca. 1,5 t mittelgroße Bruchsteine, ca. 1 m³ Bauschutt oder Schotter, ca. ¼ m³ Sand, ca. ½ m³ komposthaltige Erde, ein Maurerkübel (ca. 80 cm) oder eine Teichwanne oder ca. 4 m² Teichfolie. [[lkb 96]]

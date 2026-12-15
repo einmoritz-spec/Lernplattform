@@ -7,7 +7,7 @@ ALLE belegten Blöcke eindeutig einer Seite zugeordnet werden können, wird umge
 Die Überschrift verliert die Angaben, jeder Block bekommt seine eigene ([[werk seite]]).
 build.py sammelt sie wieder hinter die Überschrift und merkt sich die Herkunft (Hover).
 
-Braucht /home/claude/pdfcache/plan.json (Werk -> lokales PDF/Webtext). Aufruf: belege_zuordnen.py [--schreiben] [dateien…]
+Aufruf: zuordnen.py [--schreiben] [dateien…]
 """
 import json, os, re, sys, glob, subprocess, collections, functools
 
@@ -103,6 +103,30 @@ def bloecke(zeilen):
     return out
 
 
+STOP = set("aber alle allem allen aller alles also auch auf aus beim bei bis dann das dass dem den der des die dies diese diesem diesen dieser doch dort durch eine einem einen einer eines einige etwa etwas für gibt haben hat hier ihre ihren immer innen ist jede jedem jeden jeder kann können man mehr mit muss nach nicht noch nur oder ohne sehr sein seine sich sie sind so sollte sowie über und unter viel viele vom von vor wann was weil wenn werden wie wird wo zum zur zwischen".split())
+
+
+@functools.lru_cache(None)
+def seiten_w(werk):
+    S = seiten(werk)
+    if S is None: return None
+    return {p: {w for g in gs for w in g} for p, gs in S.items()}
+
+
+def bewerte_w(text, kandidaten):
+    w = {x for x in norm(text) if len(x) >= 4 and x not in STOP}
+    if len(w) < 5: return None
+    erg = []
+    for werk, gedruckt in kandidaten:
+        S = seiten_w(werk)
+        if S is None: return "unbekannt"
+        ps = gedruckt + int(LIT.get(werk, {}).get("versatz", 0) or 0) if not LIT[werk].get("web") else 1
+        if ps not in S: continue
+        erg.append((len(w & S[ps]) / len(w), werk, gedruckt))
+    erg.sort(reverse=True)
+    return erg
+
+
 def bewerte(text, kandidaten):
     w = norm(text); g = list(zip(w, w[1:], w[2:]))
     if len(g) < 6: return None
@@ -150,7 +174,14 @@ for datei in DATEIEN:
             if r is None: continue   # zu kurz (z. B. „Beispiele:“) – gehört zum Abschnitt
             if not r: gut = False; break
             best = r[0][0]; zweit = r[1][0] if len(r) > 1 else 0
-            if best < 0.15 or (best < 0.4 and zweit >= best * 0.6): gut = False; break
+            if best < 0.15 or (best < 0.4 and zweit >= best * 0.6):
+                r2 = bewerte_w(text, kand)
+                if not r2 or r2 == "unbekannt": gut = False; break
+                b2 = r2[0][0]; z2 = r2[1][0] if len(r2) > 1 else 0
+                if b2 < 0.5 or z2 >= b2 - 0.15: gut = False; break
+                gew = [(r2[0][1], r2[0][2])]
+                zuord[a] = (a, b, gew); belegt += 1; STAT["per Wortschatz"] += 1
+                continue
             gew = [(w, p) for t, w, p in r if t >= max(0.15, best * 0.6)]
             zuord[a + b * 0] = (a, b, gew); belegt += 1
         if not gut or belegt == 0:
