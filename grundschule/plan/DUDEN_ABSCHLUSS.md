@@ -95,7 +95,7 @@ Quelle: `js/blatt/ssf/blaetter.js` (31 Blätter; Kopfkommentar „Nicht übernom
 | 20 | Zuordnen (Nomen-Beweise) | ssf-Blatt S. 20; `sortieren` art nomen (NOMEN_BEWEISE) | übernommen | |
 | 21 | Tabelle | ssf-Blatt S. 21 | übernommen | |
 | 22 | Fehlertext | ssf-Blatt S. 22 | übernommen | |
-| 23 | Bildaufgabe | – | entfällt | Nicht im Kopfkommentar aufgeführt (Dokumentationslücke) |
+| 23 | Lückensätze und Mehrzahl | ssf-Blatt S. 23 (Chip Nachdenken): Bilder weggelassen, Lösungswörter im Wortspeicher | übernommen | Gebaut (WB); im Dateikopf dokumentiert |
 | 24 | Tabelle (zwei Aufgaben) | ssf-Blatt S. 24; Modus „Mit Beweis“ | übernommen | |
 | 25 | Übung | ssf-Blatt S. 25 | übernommen | |
 | 26 | Markieren | ssf-Blatt S. 26 | übernommen | |
@@ -113,16 +113,16 @@ Quelle: `js/blatt/ssf/blaetter.js` (31 Blätter; Kopfkommentar „Nicht übernom
 | 42 | Lückentext | ssf-Blatt S. 42 | übernommen | |
 | 43 | Diktat Merken | ssf-Blatt S. 43 | übernommen | |
 | 44–45 | Strategieseite Nachschlagen | Seite woerterbuch (ohne Beleg) | nur Portal | Erklärtext |
-| 46 | Alphabet-Aufgabe | Baustein `abc` (ähnlich) | teilweise | Im Kopfkommentar ohne Grund aufgeführt |
+| 46 | Alphabet ergänzen, Abc zu einem Thema | ssf-Blatt S. 46 (Chip Nachschlagen) | übernommen | Gebaut (WB) |
 | 47, 51 | Bildaufgaben | – | entfällt | Wörter hängen am Bild |
 | 48 | Alphabetisch ordnen | Baustein `woerterbuch` Modus abc | übernommen | |
 | 49 | Wörterbuchreihenfolge | Modus reihe | übernommen | |
-| 50 | Nebeneintrag verbinden | – | entfällt | Ohne Grund aufgeführt; baubar wie S. 54 |
+| 50 | Nebeneintrag verbinden | ssf-Blatt S. 50 (Baustein `zuordnen`), Modus „Unter welchem Haupteintrag?“ | übernommen | Gebaut (WB); Zuordnung gegen die gwb-Daten geprüft |
 | 52 | Grundform finden | Modus grundform | übernommen | |
 | 53 | Zuordnen | ssf-Blatt S. 53 (Chip Nachschlagen) | übernommen | |
 | 54 | Zuordnen | ssf-Blatt S. 54 | übernommen | |
 | 55, 58 | Bildaufgaben | – | entfällt | Wörter hängen am Bild |
-| 56–57 | Tabellen mit Seitenzahlen | – | entfällt | Grund schwach; mit `gwb.js` baubar |
+| 56–57 | Zerlegen, Grundwort suchen | ssf-Blätter S. 56 und S. 57 (Chip Nachschlagen), Modus „Wort zerlegen“ | übernommen | Gebaut (WB); Seitenzahlen aus den Lösungen S. 76, mit `gwb.js` gegengeprüft |
 | 59 | Diktat Nachschlagen | – | entfällt | Hängt am Bild |
 | 60–61 | Strategieseite Kontrollieren | Seite rechtschreibstrategien | nur Portal | Erklärtext |
 | 62, 63, 65, 66, 67, 68 | Kontrollieren (Fehlertexte u. Ä.) | ssf-Blätter S. 62–68 (Chip Kontrollieren) | übernommen | |
@@ -140,12 +140,12 @@ Daten: `js/blatt/woerter/gwb.js` (erzeugt von `tools/duden/gwb_lesen.py`, 11 789
 |---|---|---|---|---|
 | 3 | Inhalt, Zeichen (Trennstrich, Pfeil) | Daten (Trennung, Verweise) | teilweise | Markierungen „schwieriger Anfang“, Umgangssprache nicht in den Daten |
 | 4 | Wörterbücher sind nützlich | – | entfällt | Hinweisseite |
-| 5–7 | So schlägst du nach | Baustein `woerterbuch` Modi abc, reihe, grundform; Blätter ssf53/54; Seite woerterbuch (ohne Beleg) | teilweise | Leitwörter, „Zwischen welchen Wörtern“, Zerlegen, Schwieriger Anfang nicht gebaut |
-| 8–201 | Wörterverzeichnis | `gwb.js`; `woerterbuch` mit echten Seitenzahlen; Merkwörter | teilweise | `AB.wb(wort)` (Nachschlagen für eigene Wörter) nicht gebaut; Trennung nicht an `silben.js` angebunden; Stichprobe/Fehlerquote nicht dokumentiert |
+| 5–7 | So schlägst du nach | Baustein `woerterbuch` Modi abc, reihe, grundform, nachbarn, haupt, zerlegen, anfang; Blätter ssf46/50/53/54/56/57; Seite woerterbuch (ohne Beleg) | übernommen | Leitwörter (Kopfzeile) nicht gebaut: kein Buchwortlaut |
+| 8–201 | Wörterverzeichnis | `gwb.js`; `woerterbuch` mit echten Seitenzahlen; Merkwörter | teilweise | `AB.wb(wort)` gebaut (Nomen, Wörterbuch); Trennung bewusst nicht an `silben.js` angebunden (Abschnitt 6); Stichprobe/Fehlerquote nicht dokumentiert |
 | 202–205 | Die wichtigsten Rechtschreibstrategien | Seite rechtschreibstrategien | teilweise | Wiederholung von ssf 4; nur ssf-Belege |
 | 206–207 | Merkwörter | `merkwoerter.js` (9 Listen); `sortieren` plakat „merk“; `AB.wortThemen` | übernommen | Wortgruppen („gar nicht“, „wie viel“) fehlen |
-| 208–215 | Sag es besser (Wortfelder) | `wortfelder` (`AB.WORTFELDER_GWB`, 69 Felder, Option „Auch seltene Wörter“); Baustein `wortfeld` | teilweise | Nicht in `umschreiben`/`schreibplan` (kein „Wortspeicher: Wortfeld“) |
-| 216–222 | Schwierige Verbformen | 136 Verben in den Verbdaten (`bausteine-deutsch3.js`, Block „VERBEN_MEHR“); `konjugieren`, `zeitformen` | teilweise | Karte „Verbformen-Tabelle“ nicht gebaut |
+| 208–215 | Sag es besser (Wortfelder) | `wortfelder` (`AB.WORTFELDER_GWB`, 69 Felder, Option „Auch seltene Wörter“); Baustein `wortfeld` | übernommen | Auch als „Wortspeicher: Wortfeld“ in `umschreiben` und `schreibplan` |
+| 216–222 | Schwierige Verbformen | 136 Verben in den Verbdaten (`bausteine-deutsch3.js`, Block „VERBEN_MEHR“); `konjugieren`, `zeitformen` | übernommen | Acht Karten „Schwierige Verbformen“ (Übersichten), Liste wörtlich in `verbformen-daten.js` |
 | 224–255 | Bildwörterbuch Englisch, Französisch | – | entfällt | Entscheidung E3 im Plan |
 | 256 | Fachbegriffe | Fachbegriffe-Menü | teilweise | Nur „Konsonant“ und „Synonym“; Umlaut, Doppellaut, Imperfekt u. a. fehlen |
 
@@ -278,6 +278,8 @@ Nur belegte Unterschiede. „Portal“ = Themenseite oder Baustein.
 | Silbentrennung | gwb S. 3: trennt „nach Sprechsilben“ (Daten `AB.GWB`) | `silben.js` (Hypher plus Regel „einzelner Anfangsvokal = eigene Silbe“): bei 6 134 Haupteinträgen mit Trennung 5 827 gleich, 307 abweichend. 151 davon wegen Anfangsvokal (gwb „Abend“ S. 8 gegen „A-bend“; „Abenteuer“ S. 8 „Aben-teu-er“ gegen „A-ben-teu-er“). 156 bei Fremd- und Vorsilbenwörtern: Adresse „Ad-res-se“ gegen „Adres-se“; Afrika „Af-ri-ka“ gegen „Afri-ka“; daran „da-ran“ gegen „dar-an“; aneinander „an-ei-nan-der“ gegen „an-ein-an-der“; Chirurg „Chi-rurg“ gegen „Chir-urg“; Café „Ca-fé“ gegen „Café“; April „Ap-ril“ gegen „April“ |
 | Fachbegriffe-Werkzeug | Plan Z. 64: Quellen gsg 136–139, mmg 12–13, ssf 78, gwb 256 | Enthalten sind gsg (52 Einträge) und aus gwb nur „Konsonant“, „Synonym“; ssf 78 und mmg 11–13 fehlen |
 
+**Entscheidung zur Silbentrennung (Moritz, 15.12.2026, umgesetzt von WB):** `silben.js` wird **nicht** auf die gwb-Trennung umgestellt. `silben.js` und die Silbenbögen arbeiten mit **Sprechsilben** (Schwingen, Mitsprechen): Dort ist ein einzelner Anfangsvokal eine eigene Sprechsilbe („A-bend“), und das ist für die Bögen richtig. Das Wörterbuch zeigt dagegen die **Trennstellen für die Schrift** („Abend“ ohne Trennung, „Aben-teu-er“, „Ad-res-se“), also wo man am Zeilenende trennen darf. Beides ist richtig und dient verschiedenen Zwecken; die 307 Abweichungen sind deshalb kein Fehler. Die gwb-Trennung (`AB.wb(wort).trennung`) soll nur dort verwendet werden, wo es um das **Trennen am Zeilenende** geht; ein solcher Baustein/Modus existiert bisher nicht (Stand: keiner im Code gefunden), `AB.wb` ist dafür vorbereitet.
+
 Kein Widerspruch: Die zehn Nachschlageaufgaben ssf S. 53/54 (Lösungen S. 70–77) stimmen mit den gwb-Seitenzahlen überein (fliegen S. 54, sehen S. 145, treten S. 167, sitzen S. 148, waschen S. 187, frieren S. 56, fangen S. 51, vergessen S. 176, Zimt S. 197, Stern S. 155).
 
 ## 7. Offene Entscheidungen für Moritz
@@ -288,9 +290,9 @@ Kein Widerspruch: Die zehn Nachschlageaufgaben ssf S. 53/54 (Lösungen S. 70–7
 4. **Bezeichnungen:** „Ortsangabe/Zeitangabe“ im Baustein gegen „adverbiale Bestimmung des Ortes/der Zeit“ (gsg S. 100–105); „Satzkern“ (BWGS) gegen „Satzaussage“ (gsg); Vergangenheits-Namen (1./2. Vergangenheit gegen Präteritum/Perfekt). Soll das Portal bei den Buchbegriffen bleiben und die Alternativnamen nur im Fachbegriffe-Werkzeug zeigen? **Erledigt (SA):** Felder „Bezeichnungen“ (satzglieder) und „Zeitformen benennen“ (zeitformen); Prädikat im Buchmodus „Prädikat (Satzaussage)“.
 5. **Fehlende Satzquellen:** Pronomen ersetzen, Fälle, Haupt-/Nebensätze verbinden, Relativsatz, indirekter Fragesatz, bestimmter/unbestimmter Artikel, Adjektiv-Endungen, Grund und Art und Weise bei der adverbialen Bestimmung. Sollen daraus Bausteine/Modi mit Satzquelle entstehen? Dazu: Bildergeschichten aus gsg (noch offen).
    **Erledigt (FA, Branch duden-fa):** als Modi ohne neue Bausteinzeile, Datei `js/blatt/bausteine-deutsch7.js`: Nomen „Vier Fälle“/„Fall bestimmen“ (Artikel, Adjektiv, Possessiv-/Demonstrativ-/Personalpronomen), Lückentext aus gsg (Artikel, Adjektiv-Endungen, Pronomen, Bindewörter, Relativpronomen, Fragewort), Im Text markieren (Haupt-/Nebensatz, Bindewort, Relativpronomen, Fragewort), Sätze umschreiben (indirekter Fragesatz). Bildergeschichten: gsg hat nur Einzelbilder mit Sprechblasen, keine Bildfolgen – nicht gebaut.
-6. **ssf-Lücken:** S. 23 (nicht dokumentiert), S. 46 (ohne Grund), S. 50, S. 56–57 (Grund schwach) sind mit `gwb.js` baubar. Bauen oder Begründung eintragen?
-7. **Wörterbuch-Ausbau:** `AB.wb(wort)` (Artikel, Mehrzahl, Trennung für eigene Wörter), Modi aus gwb S. 5–7, Feld „Wörterbuch: Duden / ohne Seitenzahlen“. Silbentrennung: `silben.js` oder gwb-Trennung (307 Abweichungen, Abschnitt 6)? Stichprobe von 200 Einträgen mit Fehlerquote steht nirgends dokumentiert.
-8. **Karte „Verbformen-Tabelle“** (gwb S. 216–222; Daten sind vollständig) und **Wortspeicher „Wortfeld“** für `umschreiben`/`schreibplan` (gwb S. 208–215): bauen?
+6. **ssf-Lücken (erledigt, WB):** gebaut sind S. 23, 46, 50, 56, 57 als Blätter. – Ursprüngliche Frage: S. 23 (nicht dokumentiert), S. 46 (ohne Grund), S. 50, S. 56–57 (Grund schwach) sind mit `gwb.js` baubar. Bauen oder Begründung eintragen?
+7. **Wörterbuch-Ausbau (erledigt, WB):** `AB.wb`, vier neue Modi, Feld „Wörterbuch“, Silbentrennung bleibt getrennt (Abschnitt 6). – Ursprüngliche Frage: `AB.wb(wort)` (Artikel, Mehrzahl, Trennung für eigene Wörter), Modi aus gwb S. 5–7, Feld „Wörterbuch: Duden / ohne Seitenzahlen“. Silbentrennung: `silben.js` oder gwb-Trennung (307 Abweichungen, Abschnitt 6)? Stichprobe von 200 Einträgen mit Fehlerquote steht nirgends dokumentiert.
+8. **(erledigt, WB)** **Karte „Verbformen-Tabelle“** (gwb S. 216–222; Daten sind vollständig) und **Wortspeicher „Wortfeld“** für `umschreiben`/`schreibplan` (gwb S. 208–215): bauen?
 9. **Fachbegriffe erweitern** um ssf S. 78 und mmg S. 11–13 (Alternativnamen, Imperfekt, Umlaut, Doppellaut), mit Link zur Themenseite und Lehrplan-Reihenfolge?
 10. **Lernkartei-/Merkzettel-Vorlagen** (ssf S. 36–41) und die **fünf Strategie-Zeichen** (Plan Z. 70): bauen oder streichen?
 11. **Pfeilbeschriftungen** im Modus „Mit Beweis“ („kommt von“, „Mehrzahl bilden“, „Vergleichsstufe bilden“, „also“) sind fest im Code; ein Übersetzungstreffer in `sprachen-*.js` wurde nicht gefunden, die Prüfung `sprachen_pruefen.py` meldet trotzdem „Alles übersetzt.“. Bitte in der Oberfläche prüfen, ob sie in Fremdsprachen deutsch bleiben. **Erledigt (SA):** Pfeiltexte und „also“ werden übersetzt (AB.uebersetze), `AB.festeTexte` wird von `sprachen_pruefen.py` geprüft.

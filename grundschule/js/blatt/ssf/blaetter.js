@@ -2,7 +2,8 @@
    Sie stehen bei Deutsch → Rechtschreiben in der Sammlung „Arbeitsblätter“ (Chips = die fünf Strategien des Hefts + Diktate).
    Aufgabenstellungen wörtlich aus dem Heft (Ich-Form wie dort), Wörter und Lösungen aus dem Lösungsteil S. 70–77.
    Das Heft nennt keine Klassenstufe – darum keine Klassenangabe.
-   Nicht übernommen (Aufgabe hängt an Bildern des Hefts): S. 8, 9, 13, 16, 27, 47, 51, 55, 58, 59, 69; S. 36 (Umrisse von Bildern) und S. 38 (Lernplakat „Zahl“ mit Wortbild; als Sortieren im Baustein „Sortieren“); S. 37 und 40 als leere Zettel und Karteikarten zum Ausschneiden, S. 46, 50, 56–57, 64. */
+   Nicht übernommen (Aufgabe hängt an Bildern des Hefts): S. 8, 9, 13, 16, 27, 47, 51, 55, 58, 59, 69; S. 36 (Umrisse von Bildern) und S. 38 (Lernplakat „Zahl“ mit Wortbild; als Sortieren im Baustein „Sortieren“); S. 37 und 40 als leere Zettel und Karteikarten zum Ausschneiden; S. 64 (Selbstkontrolle am Lösungsteil). S. 46: aus dem Themenkasten nur „Sport, Technik, Tiere“ (die Vorschläge „Mädchenkram/Jungenkram“ bewusst weggelassen – Geschlechterklischee).
+   S. 23 (Bilder weggelassen: die Sätze tragen die Lösung, die Wörter stehen im Wortspeicher), S. 46, 50, 56, 57 sind aus dem Heft und den Lösungen S. 70–77 gebaut (die Seitenzahlen von S. 56 stimmen mit dem Wörterverzeichnis gwb überein). */
 (() => {
 "use strict";
 const B = "Rechtschreiben", Q = "ssf", HER = "Quelle: Duden – So schreibe ich fehlerfrei in der Grundschule";
@@ -54,6 +55,11 @@ blatt({ s: 21, titel: "Groß oder klein? (S. 21)", gruppe: "Nachdenken", thema: 
 blatt({ s: 22, titel: "Groß oder klein? (S. 22)", gruppe: "Nachdenken", thema: "grossschreibung", aufgaben: [
   { name: "Freude im Hasenkäfig", typ: "fehlertext", d: { anw: "Ich untersuche den Text. Welche Wörter werden großgeschrieben? Ich kontrolliere und berichtige den Text und unterstreiche die Nomen.", anzahl: false,
     text: "**{freude|Freude} im {hasenkäfig|Hasenkäfig}**\n{nike|Nike} freut sich auf ihre beiden {hasen|Hasen}. {in|In} den {ferien|Ferien} hat {oma|Oma} auf sie {aufgepasst,|aufgepasst.} {sie|Sie} steht schon vor der {tür|Tür} und ruft: „{komm|Komm} schnell rein, mit deiner {mimi|Mimi} ist etwas passiert!“ {nikes|Nikes} {herz|Herz} {klopft,|klopft.} {sie|Sie} kriegt {angst,|Angst.} {ist|Ist} {mimi|Mimi} krank? {nike|Nike} rennt ins {haus|Haus} und läuft zum {käfig|Käfig}. {aber|Aber} der ist {leer,|leer.} {da|Da} bewegt sich das {heu|Heu}. „{oh|Oh}, wie süß! {so|So} eine {überraschung|Überraschung}!“, ruft {nike|Nike} {begeistert,|begeistert.} {oma|Oma} grinst und fragt: „{darf|Darf} ich eines der {hasenbabys|Hasenbabys} behalten?“" } },
+] });
+blatt({ s: 23, titel: "b oder p, d oder t, g oder k? (S. 23)", gruppe: "Nachdenken", thema: "rechtschreibstrategien", aufgaben: [
+  { name: "Wörter einsetzen", typ: "lueckentext", d: { anw: "Ich suche die richtigen Wörter und setze sie ein. Ich überprüfe die Schreibweise der Nomen, indem ich die Mehrzahl bilde.", speicher: true, laenge: "gleich", einmal: true,
+    text: "Im Hof bellt ein [Hund].\nWomit fange ich kleine Fische? Mit einem [Sieb].\nAn diesem Auto fehlt ein [Rad].\nDie [Burg] steht auf einem hohen [Berg].\nHinter dem Baum steht ein [Korb].\nDie Mannschaft feierte ausgelassen ihren [Sieg].\nZieh dir ein sauberes [Hemd] an!\nNicht jeden [Brand] kann man mit Wasser löschen.\nEs war ein turbulenter [Flug].\nHaltet den [Dieb]!" } },
+  { name: "Mehrzahl bilden", typ: "tabelle", d: tab("", ["Nomen", "Mehrzahl in Silben"], [["[Hund]", "[Hun-de]"], ["[Sieb]", "[Sie-be]"], ["[Rad]", "[Rä-der]"], ["[Burg]", "[Bur-gen]"], ["[Berg]", "[Ber-ge]"], ["[Korb]", "[Kör-be]"], ["[Sieg]", "[Sie-ge]"], ["[Hemd]", "[Hem-den]"], ["[Brand]", "[Brän-de]"], ["[Flug]", "[Flü-ge]"], ["[Dieb]", "[Die-be]"]], { breiten: "gleich", zh: 9 }) },
 ] });
 blatt({ s: 24, titel: "b oder p, d oder t, g oder k? (S. 24)", gruppe: "Nachdenken", thema: "rechtschreibstrategien", aufgaben: [
   { name: "Verben verlängern", typ: "tabelle", d: tab("Personalformen eines Verbs verlängere ich, indem ich die Grundform bilde. Ich trage ein.", ["", "kommt von", "also"],
@@ -144,6 +150,18 @@ blatt({ s: 43, titel: "Diktat „Tiefe Gefühle“ (S. 43)", gruppe: "Diktate", 
 ] });
 
 /* ===================== Nachschlagen ===================== */
+blatt({ s: 46, titel: "Vorne? In der Mitte? Hinten? (S. 46)", gruppe: "Nachschlagen", thema: "woerterbuch", aufgaben: [
+  { name: "Alphabet ergänzen", typ: "tabelle", d: { anw: "Ich ergänze das Alphabet. Danach wähle ich ein Thema für ein Abc aus und suche zu jedem Buchstaben ein Wort, das zum Thema passt.", ...TAB, kopf: false, align: "mitte", zh: 10, zl: 2, sp: 13,
+    zellen: [["A", "B", "[C]", "[D]", "E", "F", "[G]", "[H]", "[I]", "J", "[K]", "[L]", "M"], ["[N]", "O", "P", "[Q]", "R", "S", "[T]", "U", "[V]", "[W]", "X", "Y", "[Z]"]] } },
+  { name: "Themen", typ: "kasten", d: { titel: "Themen", stil: "tipp", text: "Sport   Technik   Tiere" } },
+  { name: "Mein Thema", typ: "tabelle", d: { ...TAB, kopf: true, zh: 9, zl: 14, sp: 4, breiten: "gleich", zellen: [["Mein Thema:", "[Tiere]", "", ""], ...(l => l.map((w, i) => [String.fromCharCode(65 + i), `[${w[0]}]`, String.fromCharCode(78 + i), w[1] ? `[${w[1]}]` : ""]))(
+    [["Aal", "Nilpferd"], ["Bär", "Ochse"], ["Chamäleon", "Pferd"], ["Dachs", "Qualle"], ["Esel", "Ratte"], ["Fuchs", "Storch"], ["Giraffe", "Tiger"], ["Hase", "Unke"], ["Igel", "Vogel"], ["Jaguar", "Wal"], ["Käfer", ""], ["Löwe", "Yak"], ["Maulwurf", "Zebra"]])] } },
+] });
+blatt({ s: 50, titel: "Einen Nebeneintrag finden (S. 50)", gruppe: "Nachschlagen", thema: "woerterbuch", aufgaben: [
+  { name: "Nebeneinträge verbinden", typ: "zuordnen", d: { anw: "Ich verbinde die Nebeneinträge mit dem passenden Haupteintrag und kontrolliere im Wörterbuch.",
+    text: [["hochkant", "hoch"], ["am höchsten", "hoch"], ["reisefertig", "reisen"], ["der Reisepass", "reisen"], ["wässrig", "das Wasser"], ["die Länge", "lang"], ["der Reiseführer", "reisen"], ["länglich", "lang"], ["hochnäsig", "hoch"], ["wasserdicht", "das Wasser"],
+      ["längst", "lang"], ["das Hochwasser", "hoch"], ["das Reisefieber", "reisen"], ["der Wasserfall", "das Wasser"], ["der Hochsprung", "hoch"], ["wasserscheu", "das Wasser"], ["der Langlauf", "lang"], ["der Wasserhahn", "das Wasser"], ["die Reise", "reisen"], ["die Wasserverschmutzung", "das Wasser"]].map(([a, b]) => `${a} = ${b}`).join("\n") } },
+] });
 blatt({ s: 53, titel: "Eine veränderte Form (S. 53)", gruppe: "Nachschlagen", thema: "woerterbuch", aufgaben: [
   { name: "Viele, viele Rekorde", typ: "text", d: { text: "**Viele, viele Rekorde**\nDas ==größte== Auge hat der Riesentintenfisch.\nDer Kaumuskel ist der ==kräftigste== Muskel des Menschen.\n868 Jugendliche schlugen gemeinsam den ==riesigsten== Purzelbaum.\nEiner der ==ältesten== Buchstaben ist das O.\nDen ==längsten== Schluckauf hatte ein Mann. Er litt 69 Jahre und 5 Monate darunter.\nDer ==höchste== Baum ist der Rieseneukalyptus.\nDer ==tiefste== deutsche See ist der Bodensee.\nDie ==kleinsten== Nester bauen die Kolibris. Sie sind etwa halb so groß wie eine Walnuss.\nDie ==dicksten== Dinosaurier waren die Ankylosauriden.\nDer ==beste== Taucher ist der Pottwal." } },
   { name: "Grundstufe", typ: "tabelle", d: tab("Ich schreibe die Grundstufe der markierten Adjektive auf und suche sie im Wörterbuch.", ["", "Grundstufe"],
@@ -152,6 +170,20 @@ blatt({ s: 53, titel: "Eine veränderte Form (S. 53)", gruppe: "Nachschlagen", t
 blatt({ s: 54, titel: "Eine veränderte Form (S. 54)", gruppe: "Nachschlagen", thema: "woerterbuch", aufgaben: [
   { name: "Form im Wörterbuch", typ: "zuordnen", d: { anw: "Ich verbinde die Nomen, Adjektive und Verbformen mit der Form, unter der ich sie im Wörterbuch finde.",
     text: "der Hechtsprung = der Hecht\ndas Lätzchen = der Latz\nder Arzttermin = der Arzt\ner bog = biegen\ner empfahl = empfehlen\nfitter = fit\ner hielt = halten\nam klügsten = klug\ndie Kräne = der Kran\ndie Nächte = die Nacht\ndie Öfen = der Ofen\nhärter = hart\ndie Schätze = der Schatz\nsie hat gesessen = sitzen\ndu verdienst = verdienen" } },
+] });
+
+blatt({ s: 56, titel: "Ein zusammengesetztes Wort (S. 56)", gruppe: "Nachschlagen", thema: "woerterbuch", aufgaben: [
+  { name: "Wörter zerlegen", typ: "tabelle", d: tab("Ich zerlege jedes Wort in die Teile, nach denen ich im Wörterbuch suchen muss. Ich trage die Seitenzahlen ein.", ["Wort", "Teile", "Seitenzahlen"], [["Zimtstern", "Zimt | stern", "S. 197 · S. 155"]].concat([
+    ["eiskalt", "eis | kalt", "S. 43 · S. 80"], ["Absprung", "Ab | sprung", "S. 8 · S. 152"], ["Löwenmähne", "Löwen | mähne", "S. 97 · S. 98"], ["Waldweg", "Wald | weg", "S. 186 · S. 188"], ["kleinkariert", "klein | kariert", "S. 85 · S. 81"],
+    ["Hinterradbremse", "Hinter | rad | bremse", "S. 74 · S. 122 · S. 30"], ["Windeleimerdeckel", "Windel | eimer | deckel", "S. 191 · S. 41 · S. 34"], ["Meerwasserbecken", "Meer | wasser | becken", "S. 100 · S. 187 · S. 21"], ["Buntspecht", "Bunt | specht", "S. 32 · S. 151"],
+    ["Kopfsteinpflaster", "Kopf | stein | pflaster", "S. 88 · S. 155 · S. 116"], ["giftgrün", "gift | grün", "S. 65 · S. 68"], ["honiggelb", "honig | gelb", "S. 75 · S. 61"], ["Scheibenwischanlage", "Scheiben | wisch | anlage", "S. 135 · S. 192 · S. 13"],
+    ["Feuersalamander", "Feuer | salamander", "S. 53 · S. 132"], ["Unterwassertaucher", "Unter | wasser | taucher", "S. 172 · S. 187 · S. 162"]].map(([w, t, n]) => [w, `[${t}]`, `[${n}]`]))) },
+] });
+blatt({ s: 57, titel: "Ein zusammengesetztes Wort (S. 57)", gruppe: "Nachschlagen", thema: "woerterbuch", aufgaben: [
+  { name: "Steht es im Wörterbuch?", typ: "tabelle", d: tab("Ich überprüfe, ob das zusammengesetzte Wort in meinem Wörterbuch steht. Wenn nicht, dann suche ich das Grundwort.", ["", "", "", "ja", "nein", ""],
+    [["ver", "schmieren", "finde ich", "", "✕", "schmieren"]].concat([["Um", "leitung", "ja"], ["Ent", "warnung", "ja"], ["los", "lassen", "ja"], ["Ab", "fahrt", "ja"], ["ver", "schieben", "nein", "schieben"], ["Zu", "fahrt", "nein", "Fahrt"], ["ent", "erben", "nein", "erben"],
+      ["zer", "fließen", "nein", "fließen"], ["ent", "führen", "ja"], ["um", "leiten", "ja"], ["auf", "stehen", "nein", "stehen"], ["Zu", "fall", "ja"], ["un", "gemütlich", "nein", "gemütlich"], ["ver", "irren", "ja"], ["zu", "zwinkern", "nein", "zwinkern"]]
+      .map(([v, w, j, g]) => [v, w, "finde ich", j === "ja" ? "[✕]" : "", j === "nein" ? "[✕]" : "", g ? `[${g}]` : ""])), { align: "links", breiten: "inhalt" }) },
 ] });
 
 /* ===================== Kontrollieren ===================== */
