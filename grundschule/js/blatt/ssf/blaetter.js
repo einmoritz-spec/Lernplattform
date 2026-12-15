@@ -2,7 +2,7 @@
    Sie stehen bei Deutsch → Rechtschreiben in der Sammlung „Arbeitsblätter“ (Chips = die fünf Strategien des Hefts + Diktate).
    Aufgabenstellungen wörtlich aus dem Heft (Ich-Form wie dort), Wörter und Lösungen aus dem Lösungsteil S. 70–77.
    Das Heft nennt keine Klassenstufe – darum keine Klassenangabe.
-   Nicht übernommen (Aufgabe hängt an Bildern des Hefts): S. 8, 9, 13, 16, 27, 47, 51, 55, 58, 59, 69; S. 36–38, 40 (Merktechniken mit Umrissen, Zetteln, Plakat, Kartei – als Methode auf der Themenseite), S. 46, 50, 56–57, 64. */
+   Nicht übernommen (Aufgabe hängt an Bildern des Hefts): S. 8, 9, 13, 16, 27, 47, 51, 55, 58, 59, 69; S. 36 (Umrisse von Bildern) und S. 38 (Lernplakat „Zahl“ mit Wortbild; als Sortieren im Baustein „Sortieren“); S. 37 und 40 als leere Zettel und Karteikarten zum Ausschneiden, S. 46, 50, 56–57, 64. */
 (() => {
 "use strict";
 const B = "Rechtschreiben", Q = "ssf", HER = "Quelle: Duden – So schreibe ich fehlerfrei in der Grundschule";
@@ -102,9 +102,30 @@ blatt({ s: 33, titel: "Diktat „Paul schwärmt für Ritter“ (S. 33)", gruppe:
 ] });
 
 /* ===================== Merken ===================== */
+blatt({ s: 37, titel: "Üben mit Merkzetteln (S. 37)", gruppe: "Merken", thema: "rechtschreibstrategien", aufgaben: [
+  { name: "Üben mit Merkzetteln", typ: "kasten", d: { titel: "Üben mit Merkzetteln", stil: "merk", text: "Ich habe verschiedene Möglichkeiten, Merkwörter auf kleine Zettel zu schreiben und sie mir damit einzuprägen." } },
+  { name: "Techniken", typ: "aufgabe", d: { anw: "Ich probiere verschiedene Techniken aus.", z: 0 } },
+  { name: "Merkwörter 1", typ: "kasten", d: { titel: "Merkwörter", stil: "tipp", text: "Hai, Kaiser, Mais, Laich, Mai" } },
+  { name: "Farbe und Größe", typ: "aufgabe", d: { anw: "Ich schreibe jedes Merkwort in unterschiedlicher Farbe und Größe auf.", z: 0 } },
+  { name: "Merkzettel 1", typ: "reflexion", d: { farbe: "beige", sp: 4, hoehe: 22, linien: false, text: "", leer: 8 } },
+  { name: "Merkwörter 2", typ: "kasten", d: { titel: "Merkwörter", stil: "tipp", text: "ihr, ihm, ihn" } },
+  { name: "Verschiedene Schriften", typ: "aufgabe", d: { anw: "Ich schreibe jedes Merkwort dreimal in verschiedenen Schriften auf.", z: 0 } },
+  { name: "Merkzettel 2", typ: "reflexion", d: { farbe: "blau", sp: 4, hoehe: 22, linien: false, text: "", leer: 3 } },
+] });
 blatt({ s: 39, titel: "Üben mit dem Lernplakat (S. 39)", gruppe: "Merken", thema: "doppelkonsonant-dehnung", aufgaben: [
   { name: "Dehnungs-h", typ: "gruppen", d: { anw: "Ich schreibe die Merkwörter mit Dehnungs-h geordnet auf das Lernplakat.", vorlage: "eigen", modus: "karten", n: 25,
     eigenSpalten: "ah/äh, eh, oh/öh, uh/üh", eigenItems: "Hahn = 1\nJahr = 1\nähnlich = 1\nkahl = 1\nGefahr = 1\nwählen = 1\nLehrerin = 2\nzehn = 2\nmehr = 2\nnehmen = 2\nVerkehr = 2\nehrlich = 2\nBohne = 3\nHöhle = 3\nwohnen = 3\nohne = 3\nSöhne = 3\nfroh = 3\nFloh = 3\nStuhl = 4\nUhr = 4\nBühne = 4\nberühmt = 4\nfühlen = 4\nfrüh = 4" } },
+] });
+blatt({ s: 40, titel: "Üben mit der Lernkartei (S. 40)", gruppe: "Merken", thema: "rechtschreibstrategien", aufgaben: [
+  { name: "Üben mit der Lernkartei", typ: "kasten", d: { titel: "Üben mit der Lernkartei", stil: "merk", text: "Auf meine Karteikarten schreibe ich zu den Merkwörtern verwandte Formen auf. So kann ich mir die Merkwörter besser merken." } },
+  { name: "Karteikarten anlegen", typ: "aufgabe", d: { anw: "Ich lege Karteikarten an.", z: 0 } },
+  { name: "Personalformen", typ: "aufgabe", d: { anw: "Ich schreibe alle sechs Personalformen auf.", z: 0 } },
+  { name: "Karte Verb", typ: "reflexion", d: { farbe: "weiss", sp: 2, hoehe: 34, linien: true, text: "verlieren", leer: 1 } },
+  { name: "Mehrzahl", typ: "aufgabe", d: { anw: "Ich schreibe die Mehrzahl und verwandte Wörter auf.", z: 0 } },
+  { name: "Karte Nomen", typ: "reflexion", d: { farbe: "weiss", sp: 2, hoehe: 34, linien: true, text: "der Vorhang", leer: 1 } },
+  { name: "Vergleichsstufen", typ: "aufgabe", d: { anw: "Ich schreibe die 1. und 2. Vergleichsstufe und verwandte Wörter auf.", z: 0 } },
+  { name: "Karte Adjektiv", typ: "reflexion", d: { farbe: "weiss", sp: 2, hoehe: 34, linien: true, text: "zahm", leer: 1 } },
+  { name: "Diktieren", typ: "kasten", d: { titel: "", stil: "tipp", text: "Ich lasse mir die Merkwörter diktieren. Richtig geschriebene dürfen ein Fach weiter." } },
 ] });
 blatt({ s: 41, titel: "Üben mit dem Merkheft (S. 41)", gruppe: "Merken", thema: "rechtschreibstrategien", aufgaben: [
   { name: "Abschreiben und auswendig", typ: "tabelle", d: tab("Ich schreibe die Wörter ab. Anschließend decke ich sie nacheinander zu und schreibe sie auswendig auf.", ["Merkwörter", "abschreiben", "auswendig aufschreiben"],

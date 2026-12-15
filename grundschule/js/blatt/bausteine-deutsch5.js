@@ -198,16 +198,41 @@ const STRAT_D = [["Verlängern", ["aufregend", "mutig", "rund", "schräg", "das 
   ["Den langen und kurzen Vokal unterscheiden", ["schwimmt", "Ritter", "stellten", "Knappe", "Wolke", "Hütte", "Katze", "Schiffe", "trennen", "Tante", "stolpern", "offen", "fassen", "Fenster"], "#d6336c"]];
 const ST = d => d.system === "duden" ? STRAT_D : STRAT;
 const STR_ANW = ["Welche Strategie hilft? Kreuze an.", "Sortiere die Wörter nach der Strategie."];
-const stAnw = d => { if (!d.anw || STR_ANW.includes(d.anw)) d.anw = d.modus === "sortieren" ? STR_ANW[1] : STR_ANW[0]; };
+const stAnw = d => { if (!d.anw || STR_ANW.includes(d.anw) || d.anw === STRAT5_ANW[0]) d.anw = d.modus === "uebersicht" ? STRAT5_ANW[0] : d.modus === "sortieren" ? STR_ANW[1] : STR_ANW[0]; };
 const SSYM = [(x, y) => S.pfad(`M${x - 5} ${y}Q${x} ${y + 6} ${x + 5} ${y}`, { d: .5, fill: "none", farbe: "#fff" }), (x, y) => S.linie(x - 5, y + 2, x + 5, y + 2, { d: .5, farbe: "#fff" }) + S.pfad(`M${x + 2} ${y - 1}L${x + 5} ${y + 2}L${x + 2} ${y + 5}`, { d: .5, fill: "none", farbe: "#fff" }), (x, y) => S.linie(x - 4, y + 5, x + 4, y - 3, { d: .5, farbe: "#fff" }) + S.pfad(`M${x} ${y - 3}H${x + 4}V${y + 1}`, { d: .5, fill: "none", farbe: "#fff" }), (x, y) => AB.stern(x, y + 1, 4.5, "#fff", "#fff")];
+/* Duden „So schreibe ich fehlerfrei“ S. 4: die fünf Rechtschreibstrategien. Eigene schlichte Zeichen (Linien-Piktogramme in einer Farbfamilie, abschaltbar) –
+   nicht die Kinderfiguren des Hefts. Wortlaut wie im Heft: „Mitsprechen – Wörter deutlich mitsprechen“ usw. */
+const STRAT5_ANW = ["Die fünf Rechtschreibstrategien heißen:", "Wörter deutlich mitsprechen", "Über Wörter gründlich nachdenken", "Wörter üben und sich merken", "Wörter im Wörterbuch nachschlagen", "Wörter genau kontrollieren"];
+const SZD_FARBE = ["#1f8a7e", "#23809f", "#2f6fb3", "#4a5eb0", "#6350a8"];
+/* Zeichen i an Mitte (x, y) mit Linienfarbe f; Mund · Denkblase · Zettel · aufgeschlagenes Buch · Lupe */
+const SZD = [
+  (x, y, f) => S.pfad(`M${x - 4.2} ${y}Q${x} ${y - 3.8} ${x + 4.2} ${y}Q${x} ${y + 3.8} ${x - 4.2} ${y}Z`, { d: .55, farbe: f }) + S.linie(x - 4.2, y, x + 4.2, y, { d: .45, farbe: f }),
+  (x, y, f) => `<ellipse cx="${r2(x)}" cy="${r2(y - 1.3)}" rx="4.6" ry="3.2" fill="none" stroke="${f}" stroke-width=".55"/>` + S.kreis(x - 2.2, y + 3.1, .95, { d: .5, farbe: f }) + S.kreis(x - 3.8, y + 4.7, .5, { d: .5, farbe: f }),
+  (x, y, f) => S.pfad(`M${x - 3.4} ${y - 4.4}H${x + 1.4}L${x + 3.4} ${y - 2.4}V${y + 4.4}H${x - 3.4}Z`, { d: .55, farbe: f }) + S.linie(x - 1.7, y - .6, x + 1.7, y - .6, { d: .45, farbe: f }) + S.linie(x - 1.7, y + 1.6, x + 1.7, y + 1.6, { d: .45, farbe: f }),
+  (x, y, f) => S.pfad(`M${x} ${y - 2.6}Q${x - 2.4} ${y - 3.8} ${x - 4.8} ${y - 2.8}V${y + 3}Q${x - 2.4} ${y + 2} ${x} ${y + 3.2}Q${x + 2.4} ${y + 2} ${x + 4.8} ${y + 3}V${y - 2.8}Q${x + 2.4} ${y - 3.8} ${x} ${y - 2.6}Z`, { d: .55, farbe: f }) + S.linie(x, y - 2.6, x, y + 3.2, { d: .45, farbe: f }),
+  (x, y, f) => S.kreis(x - 1, y - 1, 3.1, { d: .6, farbe: f }) + S.linie(x + 1.3, y + 1.3, x + 4.4, y + 4.4, { d: .8, farbe: f, rund: true }),
+];
+const SZD_NAME = ["Mitsprechen", "Nachdenken", "Merken", "Nachschlagen", "Kontrollieren"];
+/* Zeichen als Kreis mit Zeichnung; farbig = Farbfamilie, sonst grau */
+AB.strategieZeichen = (i, x, y, r = 6, farbig = true) => S.kreis(x, y, r, { fill: farbig ? SZD_FARBE[i] : "#fff", farbe: farbig ? SZD_FARBE[i] : "#6b7785", d: farbig ? 0 : .5 }) + `<g transform="translate(${r2(x)} ${r2(y)}) scale(.82) translate(${r2(-x)} ${r2(-y)})">${SZD[i](x, y, farbig ? "#fff" : "#4b5563")}</g>`;
+function strategienUebersicht(d, c) {
+  const o = { fam: c.fam, size: c.size }, farbig = d.farbig !== false, r = 5.6, nb = Math.max(...SZD_NAME.map(n => txtBreite(n, { ...o, b: true }))), dx = 2 * r + 4 + nb + 6, sp = AB.satzSprache || ((t, oo) => satz(t, oo));
+  let svg = "", y = 0; const br = [];
+  SZD_NAME.forEach((n, i) => {
+    const t = sp(STRAT5_ANW[i + 1], { w: Math.max(30, c.w - dx), size: c.size, fam: c.fam, x0: 0, y0: 0 }, c), rh = Math.max(2 * r + 3, t.h + 3);
+    svg += AB.strategieZeichen(i, r + .5, y + rh / 2, r, farbig) + txt(2 * r + 4, y + rh / 2 + K(c) * .33, n, { ...o, b: true, farbe: farbig ? SZD_FARBE[i] : T }) + g(dx, y + (rh - t.h) / 2, t.svg);
+    y += rh; if (i < 4) { svg += S.linie(0, y, c.w, y, { d: .2, farbe: "#d5dbe2" }); br.push(y); }
+  });
+  return { h: y, svg, br };
+}
 baustein("strategien", {
   name: "Rechtschreibstrategien", kat: "deutsch", such: "rechtschreibstrategien schwingen verlängern ableiten merken rechtschreibung zuordnen",
   ic: "M5 7h5M5 12h5M5 17h5M14 7l5 5-5 5",
   neu: () => ({ anw: "Welche Strategie hilft? Kreuze an.", modus: "kreuzen", system: "fresch", n: 8, umfang: "alle", items: [] }),
-  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["kreuzen", "Strategie ankreuzen"], ["sortieren", "Wörter in Spalten schreiben"]], gen: true }, { t: "wahl", k: "system", l: "Strategien nach", o: [["fresch", "FRESCH"], ["duden", "Duden (So schreibe ich fehlerfrei)"]], gen: true }, { t: "wahl", k: "umfang", l: "Strategien", o: [["alle", "Alle vier"], ["drei", "Ohne Schwingen"]], gen: true, wenn: d => d.system !== "duden" }, { t: "zahl", k: "n", l: "Wörter", min: 3, max: 16, gen: true }, { t: "wuerfel" }],
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["kreuzen", "Strategie ankreuzen"], ["sortieren", "Wörter in Spalten schreiben"], ["uebersicht", "Die fünf Strategien (Duden)"]], gen: true }, { t: "wahl", k: "system", l: "Strategien nach", o: [["fresch", "FRESCH"], ["duden", "Duden (So schreibe ich fehlerfrei)"]], gen: true, wenn: d => d.modus !== "uebersicht" }, { t: "wahl", k: "umfang", l: "Strategien", o: [["alle", "Alle vier"], ["drei", "Ohne Schwingen"]], gen: true, wenn: d => d.modus !== "uebersicht" && d.system !== "duden" }, { t: "zahl", k: "n", l: "Wörter", min: 3, max: 16, gen: true, wenn: d => d.modus !== "uebersicht" }, { t: "an", k: "farbig", l: "Farbig", wenn: d => d.modus === "uebersicht" }, { t: "wuerfel", wenn: d => d.modus !== "uebersicht" }],
   eigen: {
     ohne: ["n", "umfang"],
-    felder: [{ k: "eigenWoerter", l: "Wörter: „Wort = Strategie“ (je Zeile eins)", z: 8, platzhalter: "Hund = Verlängern", beispiel: "Sonne = Schwingen\nHund = Verlängern\nHände = Ableiten\nVogel = Merken" }],
+    felder: [{ k: "eigenWoerter", modi: ["kreuzen", "sortieren"], l: "Wörter: „Wort = Strategie“ (je Zeile eins)", z: 8, platzhalter: "Hund = Verlängern", beispiel: "Sonne = Schwingen\nHund = Verlängern\nHände = Ableiten\nVogel = Merken" }],
     hinweis: d => d.system === "duden" ? "Strategie: Verlängern, Verwandte suchen, Zerlegen oder Vokal (der Anfang genügt)." : "Strategie: Schwingen, Verlängern, Ableiten oder Merken (der Anfangsbuchstabe genügt).",
     apply(d) {
       const fehl = [];
@@ -220,8 +245,18 @@ baustein("strategien", {
     d.items = wahlN(pool, d.n || 8); stAnw(d);
   },
   render(d, c) {
+    if (d.modus === "uebersicht") return strategienUebersicht(d, c);
     const o = { fam: c.fam, size: c.size }, T = ST(d), idx = d.system !== "duden" && d.umfang === "drei" ? [1, 2, 3] : [0, 1, 2, 3], items = d.items || [];
-    const head = (cw, i) => S.rect(0, 0, cw, 10, { fill: T[i][2], d: 0, rx: 1.5 }) + (d.system === "duden" ? "" : SSYM[i](5.5, 5)) + txt(d.system === "duden" ? 2.5 : 12, 6.8, T[i][0], { ...o, size: c.size * (d.system === "duden" && T[i][0].length > 20 ? .6 : .85), b: true, farbe: "#fff" });
+    /* Name der Strategie im Kopf der Spalte: einzeilig, wenn er passt (auch etwas kleiner); sonst zweizeilig – nie abgeschnitten */
+    const kopfText = (cw, i) => {
+      const t = T[i][0], x0 = d.system === "duden" ? 2.5 : 12, avail = cw - x0 - 1.5, s0 = c.size * .85, ob = sz => ({ ...o, size: sz, b: true, farbe: "#fff" }), w0 = txtBreite(t, ob(s0)), ein = s0 * Math.min(1, avail / w0);
+      if (ein >= c.size * .6 || !t.includes(" ")) return txt(x0, 6.8, t, ob(Math.max(ein, c.size * .4)));
+      const ws = t.split(" "); let best = null;
+      for (let k = 1; k < ws.length; k++) { const a = ws.slice(0, k).join(" "), b = ws.slice(k).join(" "), w = Math.max(txtBreite(a, ob(s0)), txtBreite(b, ob(s0))); if (!best || w < best.w) best = { a, b, w }; }
+      const z = Math.min(c.size * .62, s0 * avail / best.w);
+      return txt(x0, 4.3, best.a, ob(z)) + txt(x0, 8.3, best.b, ob(z));
+    };
+    const head = (cw, i) => S.rect(0, 0, cw, 10, { fill: T[i][2], d: 0, rx: 1.5 }) + (d.system === "duden" ? "" : SSYM[i](5.5, 5)) + kopfText(cw, i);
     if (d.modus === "sortieren") {
       const cw = (c.w - 4 * (idx.length - 1)) / idx.length; let svg = "", lh = K(c) * 1.2 + 4; const mx = Math.max(...idx.map(i => items.filter(t => t[1] === i).length), 2);
       idx.forEach((i, q) => { const x = q * (cw + 4); svg += g(x, 0, head(cw, i)); for (let r = 0; r < mx; r++) { const y = 10 + (r + 1) * lh; svg += S.linie(x, y, x + cw, y, { farbe: "#aab", d: .3 }); } items.filter(t => t[1] === i).forEach((t, r) => { if (c.loes) svg += txt(x + 1, 10 + (r + 1) * lh - 1.2, t[0], { ...o, farbe: L }); }); });
