@@ -40,7 +40,7 @@ Die Unterrichtssequenzen der Handreichung zeigen, wie das Planen wächst:
 |---|---|---|
 | 1 | Material prüfen | Stahlmaßstab, Anschlagwinkel |
 | 2 | Länge messen und anreißen | Stahlmaßstab, Anschlagwinkel, Bleistift |
-| 3 | Anrisses prüfen | Schablone |
+| 3 | Anriss prüfen | Schablone |
 | 4 | auf Länge sägen | Feinsäge, Sägelade, Schraubstock |
 | 5 | Flächen und Kanten (Flügel) schleifen | Schleifklotz, Schleifpapier |
 | 6 | Material wässern und trocknen | Gefäß oder Schwamm |

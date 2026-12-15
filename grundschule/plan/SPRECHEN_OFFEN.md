@@ -50,7 +50,7 @@ Bearbeitet am 15.12.2026 (Zweig `agent-sprechen`).
 ## Fehler, Widersprüche und Druckfehler der Quelle
 - **simultan/sukzessiv:** Randnotiz S. 9 „simultan = gleichzeitig (Geburt bis 2. Lebensjahr), sukzessiv = nacheinander (ab 2. Lebensjahr)“, Text S. 10 „von Geburt an mit Deutsch und einer weiteren Familiensprache“ = simultan; S. 21 dagegen Vergleichswerte für DaZ-Kinder, „die zwischen dem 2. und 4. Geburtstag mit dem Deutscherwerb begonnen haben“. In der Literatur liegt die Grenze je nach Autor bei 2 bis 3 (teils 4) Jahren. Beides steht wörtlich im Thema; die Grenze „2. Lebensjahr“ ist eine von mehreren Festlegungen.
 - **Wortschatz zur Einschulung:** S. 6 „3.500 bis 5.000 Wörter“, S. 15/16 „3.000 bis 5.000 Wörter“ – innerer Widerspruch (nicht in den Themen verwendet).
-- **Druckfehler, wörtlich übernommen (bitte entscheiden, ob korrigiert werden darf):**
+- **Druckfehler der Quelle – mit Moritz’ Zustimmung (15.12.2026) im Portal korrigiert:**
   - S. 65 „Für mich klang es so, **also ob** …“ (statt „als ob“) – gespraechsregeln, Morgenkreis.
   - S. 82 „auf **einen ruhiges** Gesprächsverhalten“ (statt „ein ruhiges“) – gespraechsregeln, Poltern.
   - S. 83 „vermieden werden, **dass Kind** in den Aufmerksamkeitsfokus“ (statt „das Kind“) – vortragen, Mutismus.
