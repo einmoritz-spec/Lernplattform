@@ -5,31 +5,55 @@ klassen: 1, 2
 kurz: Dreieck, Viereck, Rechteck, Quadrat und Kreis erkennen, sortieren und legen.
 lehrplan: lsa-m12-figuren, lsa-m34-figuren, he-m-raum, th26-m-17, th10-m-16, kmk-m-rf2
 bild: mathe/figuren.svg
-schlagworte: Dreieck, Viereck, Rechteck, Quadrat, Kreis, Ecke, Seite, Formen, Tangram, legen, falten
+buch: pkcwef 1 | pkcwfo 1 | pkcwfi 1 | pkcmus 2–3 | pkcpeb 1–2 | pkcgag 20, 42–47
+schlagworte: Dreieck, Viereck, Rechteck, Quadrat, Kreis, Sechseck, Ecke, Seite, Formen, Tangram, Pentomino, Quadratfünfling, legen, auslegen, falten, Geobrett
 ---
 ## Sachinfo
-### Eigenschaften statt Namen
-Ebene Figuren sind flache Formen. Kinder lernen, sie zu **erkennen, zu benennen, zu sortieren** und über ihre **Eigenschaften** zu beschreiben: Zahl der Ecken und Seiten, gerade oder krumme Linien, gleiche Seitenlängen, rechte Winkel, parallele Seiten. Wer nur Namen lernt, erkennt Figuren in ungewohnter Lage (gedrehtes Quadrat, schiefes Dreieck) oft nicht.
+### Vom ganzheitlichen Sehen zum Begriff [[pkcwef 1]]
+Kinder nehmen geometrische Grundformen (Kreis, Dreieck, Viereck usw.) oft zunächst **ganzheitlich** wahr. Um die Merkmale der Objekte zu erkennen und zu unterscheiden, müssen sie ebene Figuren **selbst herstellen und mit ihnen hantieren**. Indem Kinder zunehmend komplexe ebene Figuren in unterschiedlichen Kontexten untersuchen, ihre Eigenschaften beschreiben und vergleichen, kann sich ein **geometrisches Begriffsverständnis** entwickeln.
+
+### Geometrische Formen im Anfangsunterricht [[pkcwfo 1]]
+Das Kind ist in der Lage, ...
+- geometrische (Grund-)Formen zu identifizieren.
+- sich überschneidende Formen voneinander zu unterscheiden.
+- geometrische Formen nach ihren Eigenschaften zu sortieren.
+- geometrische Formen zu zeichnen.
+- Begriffe zum Beschreiben von geometrischen Formen und ihren Eigenschaften fachgerecht zu verwenden (z. B. **Rechteck, Quadrat, Kreis, Sechseck, Seite, Ecke, Fläche, parallel, rund**).
+
+### Geometrische Figuren legen und untersuchen [[pkcwfi 1]]
+Das Kind ist in der Lage, ...
+- ebene Figuren durch Legen, Nachlegen und Auslegen, Zerlegen, Zusammensetzen und Vervollständigen herzustellen.
+- die gegebenen Grundformen in einer Figur analytisch zu untersuchen und die spezifischen Eigenschaften der jeweiligen Formen (z. B. **rechte Winkel, parallele Seiten, gleiche Seitenlängen**) zu beschreiben.
+- räumliche Lagebeziehungen der Formen zueinander zu erkennen.
+- Formenzusammensetzungen zu entdecken und Formenbeziehungen zu verstehen (z. B. **zwei Dreiecke ergeben ein Viereck**).
 
 ### Dreiecke, Vierecke, Kreis
 - **Dreieck:** 3 Ecken, 3 Seiten
-- **Viereck:** 4 Ecken, 4 Seiten – Quadrat, Rechteck, Raute, Parallelogramm, Trapez, Drachen. **Rechteck:** 4 rechte Winkel; **Quadrat:** 4 rechte Winkel und 4 gleich lange Seiten
-- **Kreis:** keine Ecken, eine gebogene Linie; jeder Punkt am Rand ist gleich weit vom Mittelpunkt entfernt
+- **Viereck:** 4 Ecken, 4 Seiten – z. B. Quadrat, Rechteck, Raute, Parallelogramm, Trapez, Drachen
+- **Rechteck:** Viereck mit 4 rechten Winkeln
+- **Quadrat:** Viereck mit 4 rechten Winkeln und 4 gleich langen Seiten
+- **Raute:** Viereck mit 4 gleich langen Seiten
+- **Kreis:** keine Ecken, eine gebogene Linie; jeder Punkt der Kreislinie ist gleich weit vom Mittelpunkt entfernt
 
-**Jedes Quadrat ist ein Rechteck** – nicht umgekehrt. Ein auf der Spitze stehendes Quadrat ist kein „Raute-Quadrat“, sondern immer noch ein Quadrat.
+**Jedes Quadrat ist ein Rechteck** (und zugleich eine Raute) – nicht umgekehrt. Ein auf der Spitze stehendes Quadrat bleibt ein Quadrat; die Lage ändert den Namen nicht. [[ohne Beleg]]
 
-### Handelnd entdecken
-Figuren legen (Tangram), auf dem **Geobrett** spannen, mit Streichhölzern bauen, falten, ausschneiden und zerlegen. Dabei entdecken Kinder: Zwei Dreiecke ergeben ein Viereck, ein Rechteck lässt sich in zwei Dreiecke zerlegen.
+### Pentominos [[pkcpeb 1–2]] [[pkcgag 20]]
+**Pentominos** (Quadratfünflinge) bestehen aus fünf Quadraten, die Seite an Seite aneinanderliegen; es gibt **zwölf verschiedene** Pentominos. Da sich erst auf der Grundlage vielfältiger Handlungserfahrungen die geometrischen Operationen allmählich auch in der Vorstellung vollziehen lassen, ist es notwendig, dass die Kinder sich intensiv handelnd mit Pentominos auseinandersetzen: (frei) legen, nachlegen, auslegen, größere Formen bzw. Muster zusammensetzen, zeichnen und spielen – so dass sie geometrische Operationen wie **Drehen, Spiegeln und Verschieben** mithilfe des Materials oder auch als mentales Operieren mit ebenen Figuren ausführen können. Voraussetzungen: Die Legeregeln (nicht über die Außenlinie legen, Pentominos dürfen sich nicht überlappen) sind bekannt, und den Kindern ist bewusst, dass sich die Lage der Pentominos durch Drehen und/oder Spiegeln verändern lässt.
 
-### Erste Begriffe
-Ecke, Seite, Winkel (rechter Winkel), parallel, senkrecht, Umfang, Fläche. Fachbegriffe werden durch **Gebrauch** gelernt, nicht durch Auswendiglernen.
+### Tangram – mehr als Puzzeln [[pkcgag 42–47]]
+Eine Puzzlekompetenz steht nicht im Lehrplan! Ungerichtetes, wahlloses Handeln mit den Tangramformen fördert weder inhalts- noch prozessbezogene Kompetenzen. Konstruktiver ist es,
+- frei zu legen und zu gestalten (z. B. „Lege und klebe ein Frühlingsbild, einen Drachen …“),
+- Formen zu erkunden und Wortschatz aufzubauen („Aus wie vielen Ecken und Kanten bestehen die Formen?“; „das kleine/mittlere/große Dreieck“, „das Parallelogramm“, „überlappen“),
+- das Auslegen zu differenzieren und Strategien zu fördern: 1. Umrissfiguren mit eingezeichneten Formen, 2. innerhalb einer Umrissfigur Teile vorgeben, 3. Umrissfiguren ohne Vorgaben,
+- über das Vorgehen zu sprechen: „Mit welchem Teil hast du angefangen?“, „Kannst du ein Teil ablegen ohne zu probieren?“, „Finde eine weitere Möglichkeit, die Figur auszulegen!“
 
-> Figuren und Körper auseinanderhalten: Der Würfel ist ein Körper, seine Seitenflächen sind Quadrate.
+> Jedes Quadrat ist ein Rechteck – aber nicht jedes Rechteck ist ein Quadrat.
 
 ## Typische Fehler
-- Ein gedrehtes Quadrat wird nicht als Quadrat erkannt.
-- Nur gleichseitige Dreiecke werden als Dreiecke anerkannt.
-- Würfel und Quadrat werden verwechselt.
+- Ein gedrehtes Quadrat wird nicht als Quadrat erkannt. [[ohne Beleg]]
+- Nur gleichseitige Dreiecke werden als Dreiecke anerkannt. [[ohne Beleg]]
+- Würfel und Quadrat werden verwechselt. [[ohne Beleg]]
+- Gedrehte oder gespiegelte Pentominos werden für verschiedene gehalten. [[ohne Beleg]]
 
 ## Für Kinder
 Ein **Dreieck** hat 3 Ecken. Ein **Viereck** hat 4 Ecken. Der **Kreis** hat gar keine Ecken!
@@ -44,48 +68,50 @@ Ein **Quadrat** hat 4 gleich lange Seiten – auch wenn es auf der Spitze steht.
 - ★ Suche im Klassenzimmer drei Rechtecke und einen Kreis. => z. B. Tafel, Fenster, Heft; Uhr
 - ★ Wie viele Ecken haben ein Dreieck, ein Quadrat und ein Kreis? => 3, 4, 0
 - ★ Male ein Haus nur aus Dreiecken und Vierecken. => Zeichnung
-- ★★ Falte ein Quadrat so, dass zwei Dreiecke entstehen. => entlang der Diagonale
+- ★★ Falte ein Quadrat so, dass zwei Dreiecke entstehen. => entlang einer Diagonale
 - ★★ Wie viele Dreiecke findest du in einem Quadrat mit beiden Diagonalen? => 8 (4 kleine, 4 große)
-- ★★ Lege mit 4 gleichen Dreiecken ein Quadrat. => Handlung, z. B. Diagonalen-Kreuz
-- ★★★ Ist jedes Quadrat ein Rechteck? Ist jedes Rechteck ein Quadrat? => Ja; nein
-- ★★★ Lege das Tangram-Quadrat aus allen 7 Teilen. => Handlung
-- ★★★ Lege mit 12 Streichhölzern ein Viereck, ein Dreieck und ein Sechseck. => z. B. 3·4, 4·3, 6·2
+- ★★ Welche Pentominos sind gleich? Male sie in der gleichen Farbe an. => siehe Lösungsblatt
+- ★★★ Ist jedes Quadrat ein Rechteck? Ist jedes Rechteck ein Quadrat? => ja; nein
+- ★★★ Finde möglichst geschickt viele verschiedene Quadratfünflinge. Wie kannst du alle finden? => 12 Pentominos, z. B. geordnet nach der längsten Reihe
+- ★★★ Lege mit 12 Streichhölzern ein Viereck, dann ein Dreieck, dann ein Sechseck. => z. B. 4 Seiten aus je 3, 3 Seiten aus je 4, 6 Seiten aus je 2 Hölzern
 
 ## Unterrichtsideen
-- **Formen-Fotosafari:** Im Schulgelände Formen fotografieren und ordnen.
-- **Fühlsäckchen:** Formen ertasten und beschreiben.
-- **Tangram** und Legeplättchen: Figuren nach Vorlage legen.
-- **Geobrett-Bilder:** Figuren spannen, abzeichnen und beschreiben.
-- **Tangram-Werkstatt:** Figuren nachlegen und eigene Bilder entwerfen.
-- **Formen-Steckbriefe:** Jede Form bekommt einen Steckbrief mit Eigenschaften.
-- **Formen-Collage:** Bilder (Haus, Stadt, Tier) nur aus Formen kleben.
-- **Falten und Schneiden:** Aus Papier Dreiecke, Rechtecke und Quadrate falten und die Eigenschaften prüfen.
-- **Formen mit dem Körper:** Gruppen bilden mit den Körpern ein Dreieck oder Quadrat.
-- **Formenrätsel:** „Ich habe vier Ecken, alle Seiten gleich lang, aber keine rechten Winkel.“
+### Aus PIKAS [[pkcwfo 1]] [[pkcwfi 1]] [[pkcmus 2–3]] [[pkcpeb 1–2]]
+- **Formen in der Umwelt:** geometrische Formen anhand ihrer Merkmale in der Umwelt entdecken, unterscheiden und sortieren; Formen mit einem Stift nachfahren bzw. (ab-)zeichnen; Eigenschaften in einem **Sprachspeicher** unter Verwendung von Fachbegriffen beschreiben.
+- **Muster-Werkstatt (Anfang Klasse 1):** grüne Angebote – „Male die Formen nach“ (Auge-Hand-Koordination), „Sortiere die Formen“, „Male alle Dreiecke aus“ (sich überschneidende Formen erkennen, Figur-Grund-Diskriminierung), „Spanne Formen auf dem Geobrett“, „Erfühle die Formen aus dem Sack“; rote Angebote – u. a. „Lege ein Parkett und eine Figur“.
+- **Figuren legen und auslegen:** Figuren durch Zusammensetzen von Formen legen, auslegen, nachlegen (u. a. Tangram); Figuren in andere Teilfiguren zerlegen; Formen beim Auslegen verschieben, spiegeln und drehen; Umrissfiguren auslegen, bei denen alle, einige oder keine Formen eingezeichnet sind; verschiedene Möglichkeiten finden und beschreiben, weshalb sich eine Figur nicht auslegen lässt; eigene Figuren erfinden und dokumentieren.
+- **Lernumgebung Pentominos (Klasse 3):** Tierfiguren mit Pentominos nachlegen, eigene Figuren erfinden, eine Fläche mit 2 Pentominos auslegen und weitere Lösungen finden, eigene Rätselkarten erstellen; Memory und Domino mit gedrehten Pentominos. [[mat pkcpab:1]]
+
+### Weitere Ideen
+- **Formen-Steckbriefe:** Jede Form bekommt einen Steckbrief mit Eigenschaften. [[ohne Beleg]]
+- **Formen-Collage:** Bilder (Haus, Stadt, Tier) nur aus Formen kleben. [[ohne Beleg]]
+- **Falten und Schneiden:** Aus Papier Dreiecke, Rechtecke und Quadrate falten und die Eigenschaften prüfen. [[ohne Beleg]]
+- **Formen mit dem Körper:** Gruppen bilden mit ihren Körpern ein Dreieck oder Quadrat. [[ohne Beleg]]
+- **Formenrätsel:** „Ich habe vier Ecken, alle Seiten gleich lang, aber keine rechten Winkel.“ (Raute) [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Fühlsack:** Formen aus Holz oder Pappe ertasten und benennen.
-- **Formen-Bingo:** Karten mit Formen, Eigenschaften werden genannt.
-- **Wer bin ich?** Quartettspiel mit Eigenschaften.
-- **Formen-Staffel:** Gruppen holen Formen nach Eigenschaften.
-- **Tangram-Wettbewerb:** Wer legt eine Figur zuerst?
+- **Tangram-Partnerdiktat:** Kinder beschreiben sich ihre selbst erfundenen Figuren gegenseitig; Fotos nachlegen und andere raten lassen, was gelegt wurde. [[pkcgag 44]]
+- **Pentomino-Memory und -Domino:** nach den bekannten Regeln; ein Domino ist schwieriger, weil die Pentominos darin gedreht sind. [[pkcpeb 1]]
+- **Spiele mit Quadratmehrlingen:** z. B. Ubongo, Penta, Callisto – Flächen schnell und vorausschauend auslegen. [[ohne Beleg]]
+- **Formen-Bingo:** Karten mit Formen, Eigenschaften werden genannt. [[ohne Beleg]]
+- **Wer bin ich?** Formen anhand ihrer Eigenschaften erraten. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Formenkarten mit Namen, Schablonen zum Nachfahren, Material zum Anfassen.
-- **Fördern:** Zuerst Kreis, Dreieck, Quadrat, Rechteck, dann weitere Vierecke; Eigenschaften in Alltagssprache.
-- **Fordern:** Figuren zerlegen und neu zusammensetzen, Vierecke systematisch ordnen, Eigenschaften begründen („Ist jedes Quadrat ein Rechteck?“).
-- **Hinweis:** Drehung und Lage variieren (Quadrat auf der Ecke), damit die Formen unabhängig von der Position erkannt werden.
+- **Hilfen:** Umrissfiguren mit eingezeichneten Formen; Formen im Fühlsäckchen ertasten und beschreiben; Material zum Anfassen. [[pkcgag 45–46]]
+- **Eigenes Tempo und eigener Weg:** Bei den Pentomino-Aufgaben wählen die Kinder Arbeitstempo und Lösungsweg (konkret oder in der Vorstellung) selbst; für Leistungsstarke sind komplexere Auslegeübungen, verschiedene Auslegevarianten und das Vorhersehen in der Vorstellung eine Herausforderung. [[pkcpeb 2]]
+- **Fordern:** Vierecke systematisch ordnen, Eigenschaften begründen („Ist jedes Quadrat ein Rechteck?“). [[ohne Beleg]]
+- **Hinweis:** Drehung und Lage variieren (Quadrat auf der Ecke), damit die Formen unabhängig von der Position erkannt werden. [[ohne Beleg]]
 
 ## Wortschatz
 - Ecke: Punkt, an dem zwei Seiten zusammentreffen
-- Seite: gerade Linie zwischen zwei Ecken
-- Quadrat: Viereck mit 4 gleichen Seiten und 4 rechten Winkeln
+- Seite: Gerade Linie zwischen zwei Ecken
+- Quadrat: Viereck mit 4 gleich langen Seiten und 4 rechten Winkeln
 - Rechteck: Viereck mit 4 rechten Winkeln
-- Winkel: Ecke, an der zwei Seiten zusammenstoßen
+- Raute: Viereck mit 4 gleich langen Seiten
 - rechter Winkel: Winkel wie bei einer Quadratecke
-- parallel: gleiche Richtung, nie treffend
-- Raute: Viereck mit vier gleich langen Seiten
+- parallel: Zwei Seiten mit überall gleichem Abstand, die sich nie treffen
+- Pentomino: Figur aus fünf Quadraten, Seite an Seite
 
 ## Bücher und Medien
+- PIKAS: Lernumgebung „Pentominos“ und „Muster-Werkstatt“ (pikas.dzlm.de)
 - *Das kleine Blau und das kleine Gelb* (Leo Lionni) – Formen und Farben
-- Tangram-Vorlagen und Geobrett-Apps
