@@ -5,44 +5,85 @@ klassen: 2
 kurz: Malaufgaben verstehen, Kernaufgaben nutzen und das kleine Einmaleins sichern.
 lehrplan: lsa-m12-rechnen, lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-3, th10-m-4, kmk-m-zo2
 bild: mathe/einmaleins.svg
+buch: pkarsv 24–29, 44–47, 53–55 | pkabk 3–4, 11 | pka1x1 1–2 | pkamdt 1–3 | pkamkh 1–2 | pkagmh 1–2 | pkaw100mv 1 | pkaw100mm 1
 werkzeug: einmaleins, rechnen:mal, hundertertafel
-schlagworte: malnehmen, multiplizieren, Punktefeld, Kernaufgaben, Einmaleinsreihen, Tauschaufgabe, Faktor, Produkt
+schlagworte: malnehmen, multiplizieren, Punktefeld, Kernaufgaben, Königsaufgaben, Quadratzahlaufgaben, Gruppensprache, Einmaleinsreihen, Tauschaufgabe, Nachbaraufgabe, Faktor, Produkt
 ---
 ## Sachinfo
-Multiplikation ist zunächst die **wiederholte Addition gleich großer Mengen**: 3 · 5 bedeutet „3-mal 5“, also 5 + 5 + 5. Ein zweites, sehr tragfähiges Bild ist das **Punktefeld** (Rechteckanordnung): 3 Reihen mit je 5 Punkten. Am Feld sieht man auch sofort die **Tauschaufgabe** 5 · 3.
+### Einmaleins und Einsdurcheins [[pkarsv 44]] [[pka1x1 1]]
+Das kleine Einmaleins und das kleine Einsdurcheins sind ebenfalls zentrale Unterrichtsinhalte des 2. Schuljahres. Mitte der Jahrgangsstufe 3 sollen dann alle Kinder die Aufgaben des kleinen Einmaleins automatisiert wiedergeben und deren Umkehrungen sicher ableiten können. Das funktioniert besser, wenn die Lernenden vorab hinreichend Gelegenheit hatten, zu verstehen und zu vernetzen.
 
-### Von der Struktur zum Auswendigwissen
-Das Einmaleins wird nicht als 100 einzelne Aufgaben gelernt, sondern über **Strukturen**: Punktefeld, Tauschaufgaben, Quadratzahlen und vor allem **Kernaufgaben** (1 · n, 2 · n, 5 · n, 10 · n). Alle anderen Aufgaben werden davon abgeleitet:
-- **Nachbaraufgabe:** 6 · 7 = 5 · 7 + 1 · 7 = 35 + 7 = 42
-- **Minus-eins-Aufgabe:** 9 · 6 = 10 · 6 − 1 · 6 = 54
-- **Verdoppeln:** 4 · 8 ist das Doppelte von 2 · 8
+Unter Multiplikation wird fälschlicherweise oft frühes Auswendiglernen und Aufsagen aller Reihen verstanden. Zunächst muss aber eine Basis für das Verständnis der Rechenoperation geschaffen werden. Erst wenn dieses grundgelegt ist, können die Reihen systematisch erarbeitet werden.
 
-Erst wenn Kinder diese Zusammenhänge verstehen, kann das **Automatisieren** gelingen.
+### Multiplikation heißt: gleich große Gruppen [[pkarsv 24, 26, 44]]
+Wichtig ist in diesem Kontext, dass die Multiplikation nicht nur als Verkürzung der wiederholten Addition verstanden werden sollte. Das wäre so, als würde die Addition nur als Verkürzung des Zählens angesehen. Multiplikation ist das Operieren mit gleichgroßen Gruppen (3 Vierer). Daher sollte gerade in Einführungsphasen diese Gruppensprache betont werden, damit die Lernenden mit 3 · 4 nicht nur eine Wortfolge verbinden, sondern ein anschauungsgestütztes Verständnis aufbauen können. Wichtig ist die Nutzung einer bedeutungsbezogenen Sprache: 3 Vierer oder 3 Vierergruppen, und erst später 3 mal 4.
 
-### Schreibweise
-In Deutschland ist üblich: **erster Faktor = Anzahl der Gruppen**, zweiter Faktor = Größe einer Gruppe. 3 · 5 = 3 Fünfer.
+Beim Wiederholen werden Gruppen gleicher Größe zusammengefasst (auch zeitlich-sukzessiv), während beim Zusammenfassen Anzahlen gleicher Größe gruppiert und deren Gesamtzahl ermittelt wird (auch räumlich-simultan). Beim Vergleichen werden zwischen Anzahlen oder Größen multiplikative Vergleiche hergestellt.
 
-### Reihenfolge der Erarbeitung
-Üblich: 10er, 5er, 2er (leicht, Kernaufgaben), dann 4er (Verdoppeln der 2er), 8er (Verdoppeln der 4er), dann 3er, 6er (Verdoppeln der 3er), 9er (10er minus 1er) und zuletzt 7er (bleiben als Rest übrig, weil die meisten schon bekannt sind). So bleibt immer weniger Neues.
+| Vorstellung | Beispiel |
+|---|---|
+| Wiederholen | Max isst jeden Tag 2 Brötchen. Wie viele Brötchen isst er an 5 Tagen? |
+| Zusammenfassen | Erdinc hat 3 Beutel. In jedem Beutel sind 4 Orangen. Wie viele Orangen hat er insgesamt? |
+| Vergleichen | Thea hat 3 Bonbons. Mila hat dreimal so viele. Wie viele Bonbons hat Mila? |
 
-### Muster am Hunderterfeld
-Wenn man die Reihen im Hunderterfeld farbig markiert, entstehen **Muster**: Die 5er-Reihe bildet zwei Spalten, die 9er-Reihe eine Diagonale, die 3er und 6er Zickzack. Quersummen der 9er-Reihe ergeben immer 9. Das fördert das Zahlverständnis.
+### Darstellungen: das Punktefeld [[pkabk 4]] [[pkarsv 25–26]]
+Multiplikationsaufgaben können mit Hilfe von Punktefeldern flächig dargestellt werden, und es reicht nicht aus, dass ein Kind die 4 und die 3 irgendwo im Punktefeld sehen kann. Vielmehr muss es verstanden haben, dass 4 mal 3 als vier Dreiergruppen gedacht werden können und das Ergebnis 12 ist. Darstellungen mit rechteckiger Anordnung von Gegenständen oder Punkten bieten die Möglichkeit zur Thematisierung der Rechteckstruktur und zum Darstellen und Erkennen von Tauschaufgaben („Ich sehe 4 Fünfer.“ „Ich sehe 5 Vierer.“).
 
-### Auswendigwissen und Verstehen
-Es genügt nicht, Reihen aufzusagen. Wichtig ist der **freie Abruf** („7 · 8?“), die **Umkehrung** („Wie oft passt 8 in 56?“) und das **Ableiten** unbekannter Aufgaben. Spiele, tägliches kurzes Üben und Kartenspiele sind besser als langes Pauken.
+Kinder achten beim Darstellungswechsel auf unterschiedliche Kriterien: Einige ordnen alle Darstellungen mit 12 Elementen – unabhängig von deren Anordnung – der Aufgabe 3 · 4 zu. Manche Kinder fokussieren einzelne Elemente; sie nehmen zum Beispiel die 4 in den Blick und wählen Darstellungen aus, bei welchen mehrmals 4 zu sehen sind.
 
-> Am Ende von Klasse 2 sollen die Kernaufgaben sicher sein; das ganze Einmaleins wird in Klasse 3 automatisiert.
+### Kernaufgaben und Ableiten [[pkarsv 44–46]] [[pka1x1 1–2]] [[pkamkh 1]]
+Die unterrichtliche Behandlung des Einmaleins orientiert sich am didaktischen Prinzip ‚vom Leichten zum Schwierigen‘. Allerdings wird hier nicht zwischen leichten und schwierigen Einmaleinsreihen unterschieden, sondern zwischen leichteren Aufgaben, die die Lernenden sich vergleichsweise schnell merken können, und schwierigeren Aufgaben. Erstere werden seit Jahrzehnten als Kern- oder Königsaufgaben bezeichnet (1mal, 2mal, 10mal und 5mal). Auch die Quadratzahl-Aufgaben wie 3 · 3 = 9, 6 · 6 = 36 oder 9 · 9 = 81 können sich die Kinder in der Regel leicht merken.
+- Aufgaben mit einem Faktor 2 stehen in einem direkten Zusammenhang mit den zugehörigen Verdopplungsaufgaben der Addition.
+- Aufgaben mit einem Faktor 10 zählen zu den einprägsameren Kernaufgaben, weil die Ergebnisse der Aufgaben mit 1 verzehnfacht werden.
+- Aufgaben mit einem Faktor 5 zählen zu den einprägsameren Kernaufgaben, weil sie die Hälfte der Aufgaben mit einem Faktor 10 ergeben.
+
+Zentrale Grundlagen für die Ableitung einzelner Aufgaben ist die Einsicht in das Kommutativ- und Distributivgesetz der Multiplikation. Mit diesem Verständnis können Kinder Tauschaufgaben, Verdoppelungsaufgaben und Nachbaraufgaben nutzen, um sich weitere Einmaleinsaufgaben zu erschließen. Ableiten in der Achterreihe:
+
+| Aufgabe | Ergebnis | Weg |
+|---|---|---|
+| 1 · 8 | 8 | Kernaufgabe |
+| 2 · 8 | 16 | Kernaufgabe |
+| 3 · 8 | 24 | weil 16 + 8 = 24 |
+| 4 · 8 | 32 | weil 16 + 16 = 32 oder 40 – 8 = 32 |
+| 5 · 8 | 40 | Kernaufgabe |
+| 6 · 8 | 48 | weil 40 + 8 = 48 |
+| 7 · 8 | 56 | weil 40 + 16 = 56 |
+| 8 · 8 | 64 | Quadratzahl-Aufgabe |
+| 9 · 8 | 72 | weil 64 + 8 = 72 oder 80 – 8 = 72 |
+| 10 · 8 | 80 | Kernaufgabe |
+
+6 Vierer(gruppen) sind 5 Vierer(gruppen) und 1 Vierer(gruppe), ist für die Lernenden leichter zu verstehen und zu kommunizieren als 6 · 4 gleich 5 · 4 plus 1 · 4. Auch hier gilt: Vor der Automatisierung einzelner Aufgaben steht die Automatisierung von Ableitungsstrategien.
+
+### Voraussetzungen [[pkarsv 46]] [[pka1x1 1]]
+Damit die Lernenden das Einmaleins durch die Vernetzung der Einzelaufgaben erlernen können, müssen sie sicher und geläufig im Hunderterraum addieren und subtrahieren sowie verdoppeln und halbieren können. Hierzu müssen sie über ein tragfähiges Zahlverständnis, insbesondere über ein sicheres Verständnis des Stellenwertsystems verfügen. Das Automatisieren des kleinen Einmaleins ist wichtig, um später die schriftliche Multiplikation bewältigen zu können.
+
+### Zentrale Unterrichtsziele [[pkaw100mv 1]] [[pkaw100mm 1]]
+Das Kind ist in der Lage, …
+- Vorstellungen zur Multiplikation (Wiederholen, Zusammenfassen, Vergleichen) in Alltagssituationen und in Multiplikationsaufgaben zu aktivieren.
+- Multiplikationsaufgaben zueinander in Beziehung zu setzen und voneinander abzuleiten.
+- Darstellungen (Handlung, Bild, Sprache, Mathesprache) zur Multiplikation kontinuierlich zu vernetzen.
+- bei der Multiplikation in gleich großen Gruppen zu denken und die Gruppensprache zu verwenden (z. B. „drei Vierer“).
+- „einfache“ Aufgaben des 1·1 zu identifizieren und zu beschreiben.
+- verschiedene Ableitungsstrategien (z. B. Nutzung von Tauschaufgaben oder Nachbaraufgaben) abhängig von der Aufgabe sicher anzuwenden.
+
+### Muster an der Hundertertafel
+Wenn man die Reihen in der Hundertertafel farbig markiert, entstehen **Muster**: Die 5er-Reihe bildet zwei Spalten, die 10er-Reihe eine Spalte, die 9er-Reihe (bis 81) eine Schrägreihe. Die Quersummen der Zahlen der 9er-Reihe bis 90 ergeben immer 9. [[ohne Beleg]]
 
 ## Typische Fehler
-- Malaufgaben werden mit Plusaufgaben verwechselt (3 · 5 = 8).
-- 0 · n wird als n gerechnet.
-- Beim Ableiten wird falsch korrigiert (6 · 7 = 5 · 7 + 6).
-- Reihen werden nur „heruntergesungen“, einzelne Aufgaben können nicht gezielt abgerufen werden.
+### Aus PIKAS [[pkabk 3–4]] [[pkarsv 26]] [[pkagmh 2]]
+- Die Fünftklässlerin Lisa ermittelte für die Aufgabe 14 · 23 das Ergebnis 212: Sie multiplizierte Zehner mit Zehnern (10 · 20 = 200) und Einer mit Einern (4 · 3 = 12) – ohne zu verstehen, dass auch Zehner mit Einern und Einer mit Zehnern multipliziert werden müssen.
+- Alle Darstellungen mit 12 Elementen werden – unabhängig von deren Anordnung – der Aufgabe 3 · 4 zugeordnet.
+- Beim Ableiten aus der Kernaufgabe wird nicht der Faktor addiert oder subtrahiert, der in beiden Aufgaben vorkommt.
+
+### Weitere
+- Malaufgaben werden mit Plusaufgaben verwechselt (3 · 5 = 8). [[ohne Beleg]]
+- 0 · n wird als n gerechnet. [[ohne Beleg]]
+- Reihen werden nur „heruntergesagt“, einzelne Aufgaben können nicht gezielt abgerufen werden. [[ohne Beleg]]
 
 ## Für Kinder
-**3 · 5** heißt: Du hast **3 Säckchen**, in jedem sind **5 Murmeln**. Zusammen sind es **15**.
+**3 · 5** heißt: **3 Fünfer**. Du hast **3 Säckchen**, in jedem sind **5 Murmeln**. Zusammen sind es **15**.
 
-Ein schwieriges Einmaleins? Nimm eine **leichte Aufgabe** zu Hilfe: 6 · 7 ist 5 · 7 (= 35) und noch einmal 7. Das ergibt **42**.
+Eine schwierige Aufgabe? Nimm eine **leichte Aufgabe** zu Hilfe: 6 · 7 ist 5 · 7 (= 35) und noch einmal 7. Das ergibt **42**.
 
 ## Bilder
 ![3 · 5 als Punktefeld](mathe/einmaleins.svg)
@@ -55,51 +96,52 @@ Ein schwieriges Einmaleins? Nimm eine **leichte Aufgabe** zu Hilfe: 6 · 7 ist 5
 - ★ Ein Auto hat 4 Räder. Wie viele Räder haben 5 Autos? => 5 · 4 = 20
 - ★★ 6 · 8, 7 · 4, 9 · 3, 8 · 7 => 48, 28, 27, 56
 - ★★ Leite ab: 9 · 7 aus 10 · 7. => 70 − 7 = 63
+- ★★ Zweierpäckchen: 10 · 8 und 9 · 8; 10 · 5 und 9 · 5 => 80 und 72; 50 und 45
 - ★★ Wie viele Beine haben 6 Spinnen? => 6 · 8 = 48
-- ★★ Finde alle Malaufgaben mit dem Ergebnis 24. => 1·24, 2·12, 3·8, 4·6 und Tauschaufgaben
-- ★★★ Welche Zahlen bis 100 kommen in keiner Einmaleinsreihe (1–10) vor, außer in der Einerreihe? => z. B. 11, 13, 17, 19, 22, 23, 26, 29, 31 …
-- ★★★ Ein Rechteck aus 36 Plättchen. Wie viele verschiedene Rechtecke kannst du legen? => 1×36, 2×18, 3×12, 4×9, 6×6 (mit Drehungen 9 Lagen)
-- ★★★ Erkläre mit einem Punktefeld, warum 7 · 6 = 5 · 6 + 2 · 6 ist. => Das Feld wird nach der 5. Reihe geteilt.
+- ★★★ Finde alle Mal-Aufgaben mit dem Ergebnis 12! Zeichne passende Punktefelder! => 1 · 12, 2 · 6, 3 · 4, 4 · 3, 6 · 2, 12 · 1
+- ★★★ Zu welchen Aufgaben hilft dir 5 · 6? Finde andere Aufgaben. => z. B. 6 · 6, 4 · 6, 6 · 5, 30 : 5, 30 : 6
+- ★★★ Erkläre mit einem Punktefeld, warum 7 · 6 = 5 · 6 + 2 · 6 ist. => Das Feld wird nach der 5. Reihe geteilt: 5 Sechser und 2 Sechser.
 
 ## Unterrichtsideen
-- **Malaufgaben im Alltag:** Eierkartons, Fensterscheiben, Schokoladentafeln fotografieren und beschreiben.
-- **Einmaleins-Plakat:** Jede Reihe in der Hundertertafel färben – welche Muster entstehen?
-- **Einmaleins-Domino** und Partnerkartei (Vorderseite Aufgabe, Rückseite Punktefeld).
-- **Malwinkel:** Mit einem Papierwinkel am 10×10-Feld Aufgaben abdecken.
-- **Einmaleins-Plakate:** Jede Reihe in Zeichnungen: 4 · 3 = vier Dreiergruppen mit Äpfeln.
-- **Rhythmische Reihen:** Reihen mit Klatschen und Stampfen aufsagen (3er: klatsch-klatsch-stampf).
-- **Einmaleins-Kartei:** Jedes Kind hat eine Kartei mit Fächern „gekonnt / noch üben / neu“.
-- **Malaufgaben-Detektive:** Im Alltag Rechtecke entdecken (Fliesen, Eierkartons, Schokoladentafel) und als Malaufgabe aufschreiben.
-- **Eigenes Einmaleinsbuch:** Zu jeder Reihe eine Seite mit Bildern, Tricks und Merkhilfen.
-- **Bilder-Geschichten:** Kinder erfinden zu 3 · 4 eine Geschichte („3 Kinder haben je 4 Murmeln“).
-- **Einmaleins-Tafel selbst bauen:** Die 10 × 10-Tafel ausfüllen; Muster markieren.
-- **Kopfrechen-Rituale:** Täglich fünf Aufgaben, Lieblingsreihe der Woche.
+### Aus PIKAS [[pkarsv 25, 27, 29, 45, 47]] [[pkamdt 1–3]] [[pkaw100mv 1]] [[pkaw100mm 1]]
+- **Mal-Situationen:** Alltägliche Situationen oder Verpackungen mit multiplikativer Struktur wie Eiswürfelformen, Pralinenschachteln, Eierkartons usw. nutzen, um passende Additionsaufgaben mit gleichen Summanden sowie Multiplikationsaufgaben zu finden.
+- **Die Malaufgabe des Tages:** Die Lernenden stellen eine Malaufgabe unterschiedlich dar (Mal- und Plusaufgabe, Punktefeld, Bild mit Alltagsgegenständen, Rechengeschichte, Kernaufgabenstreifen, Tausch- und Nachbaraufgabe, Verdoppeln/Halbieren) und tauschen sich über ihre Darstellung aus. Das Format kann später als ritualisierte Übung eingesetzt werden. [[mat pkamda:1]]
+- **Malquartett:** Die Kinder fertigen zu einer Multiplikationsaufgabe verschiedene Darstellungen an und erstellen so Spielkarten; auch als Bingo, Memory oder Domino.
+- **Aufgabe und Hilfsaufgabe:** Die Lernenden stellen verschiedene Einmaleinsaufgaben mit Punktefeldern dar und zerlegen sie in bekannte Kernaufgaben (z. B. 8 · 4 = 5 · 4 + 3 · 4). „Welche Aufgabe ist es ursprünglich? Wie wird sie zerlegt? Warum ist es schlau, so zu zerlegen?“ Auch Zerlegungen mit Hilfe der Subtraktion ansprechen: 8 · 4 ist auch 10 · 4 – 2 · 4.
+- **Ableitungsstrategien automatisieren:** Die Lernenden üben zunächst die Kernaufgaben (1mal, 2mal, 5mal und 10mal) mit Aufgabenkarten. Wenn sie diese auswendig gelernt haben, lernen sie auch die jeweilige Tauschaufgabe. [[mat pka1x1k:1]]
+- **Veränderungen untersuchen:** Zu einem 4 · 3-Punktefeld wird eine weitere Reihe mit drei Punkten gezeichnet oder gelegt („Wie lautet die Aufgabe jetzt? Wie viele kommen hinzu?“).
+- Kernaufgaben einer Reihe linear oder in einem Punktefeld darstellen und vergleichen; Quadratzahlen durch quadratische Punktefelder darstellen; Aufgabe und Tauschaufgabe (3 Fünfer und 5 Dreier) untersuchen.
+- Aufgabenkärtchen sortieren (leichte und schwierige Aufgaben); Beziehungen zwischen Nachbaraufgaben auf der Einmaleinstafel aufdecken; Mal-Plus-Häuser und Mal-Mühlen.
+- **Standortbestimmung „Geschickte Multiplikation“:** einfache Aufgabe markieren und lösen und mit ihrer Hilfe die schwierigere Aufgabe lösen. [[mat pkagms:1]]
+
+### Weitere Ideen
+- **Einmaleins-Plakat:** Jede Reihe in der Hundertertafel färben – welche Muster entstehen? [[ohne Beleg]]
+- **Malwinkel:** Mit einem Papierwinkel am Hunderterpunktefeld Aufgaben abdecken. [[ohne Beleg]]
+- **Eigenes Einmaleinsbuch:** Zu jeder Reihe eine Seite mit Bildern, Kernaufgaben und Ableitungen. [[ohne Beleg]]
+- **Kopfrechen-Rituale:** Täglich fünf Aufgaben, Lieblingsreihe der Woche. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Einmaleins-Domino:** Aufgaben- und Ergebniskarten.
-- **Würfel-Einmaleins:** Zwei Würfel, Produkt berechnen; mit zwei Zehnerwürfeln bis 100.
-- **Kartenduell:** Zwei Kinder decken je eine Karte auf, wer zuerst das Produkt nennt, gewinnt beide Karten.
-- **Einmaleins-Bingo:** Karte mit Ergebnissen, Aufgaben werden genannt.
-- **Wer bin ich?** „Ich bin 24, ich stehe in der 3er- und in der 4er-Reihe.“ Zahlen erraten.
-- **Gummitwist-Reihen:** Beim Springen die Reihe sprechen.
+- **Würfel-Einmaleins:** Zwei Würfel, Produkt berechnen; mit zwei Zehnerwürfeln bis 100. [[ohne Beleg]]
+- **Kartenduell:** Zwei Kinder decken je eine Karte auf, wer zuerst das Produkt nennt, gewinnt beide Karten. [[ohne Beleg]]
+- **Einmaleins-Bingo:** Karte mit Ergebnissen, Aufgaben werden genannt. [[ohne Beleg]]
+- **Wer bin ich?** „Ich bin 24, ich stehe in der 3er- und in der 4er-Reihe.“ Zahlen erraten. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Einmaleins-Tafel und Punktefeld als Nachschlagehilfe; Reihen langsam aufbauen, Kernaufgaben sichern; Malaufgaben mit Material legen.
-- **Fördern:** Zuerst die leichten Reihen (1, 2, 5, 10), dann Verdoppeln und Ableiten; kleine Übungen täglich, nicht lange am Stück.
-- **Fordern:** Umkehraufgaben (Teilen), Aufgaben mit mehreren Faktoren (2 · 3 · 4), Zahlen mit allen möglichen Malaufgaben finden, Einmaleins im Zahlenraum 1000 (3 · 400).
-- **Fehleranalyse:** Welche Aufgaben sind schwer? Meist 6 · 7, 7 · 8, 6 · 8, 7 · 7, 8 · 8 – hier gezielt Ableitungsstrategien üben.
+- **Beobachten:** Inwiefern ist das Kind in der Lage, Einmaleinsaufgaben von Kern- und Quadratzahlaufgaben korrekt abzuleiten und verschiedene Strategien beim Ableiten anzuwenden und zu erklären? [[pkarsv 47]]
+- **Mehr Zeit:** Kinder mit besonderen Schwierigkeiten in Mathematik benötigen oft mehr Zeit, mehr Anregung und mehr Übung als andere Schülerinnen und Schüler. Aber sie verstehen das Ableiten, wenn man in geeigneter Weise geduldig mit ihnen arbeitet. [[pkarsv 46]]
+- **Fordern:** „Finde alle Mal-Aufgaben mit dem Ergebnis 12! Zeichne passende Punktefelder! Warum kann es nicht noch mehr geben?“ [[pkarsv 55]]
+- **Hilfen:** Einmaleins-Tafel und Punktefeld als Nachschlagehilfe; Malaufgaben mit Material legen. [[ohne Beleg]]
 
 ## Wortschatz
 - Faktor: Zahl, die malgenommen wird
 - Produkt: Ergebnis einer Malaufgabe
-- Kernaufgabe: leichte Aufgabe (1·, 2·, 5·, 10·), von der man andere ableitet
-- Einmaleinsreihe: alle Vielfachen einer Zahl bis 10 ·
-- Quadratzahl: Produkt einer Zahl mit sich selbst (zum Beispiel 4 · 4)
-- Vielfaches: Zahl, die in der Reihe einer anderen Zahl vorkommt
+- Kernaufgabe: leichte Aufgabe (1 ·, 2 ·, 5 ·, 10 ·), von der man andere ableitet
+- Quadratzahlaufgabe: Aufgabe mit zwei gleichen Faktoren (4 · 4)
+- Einmaleinsreihe: alle Aufgaben mit demselben zweiten Faktor
 - Tauschaufgabe: gleiche Aufgabe mit vertauschten Faktoren
-- malnehmen, multiplizieren: wiederholt dieselbe Zahl addieren
+- Nachbaraufgabe: ein Faktor ist um 1 größer oder kleiner (6 · 8 neben 5 · 8)
+- Vierer: Gruppe aus vier Dingen („3 Vierer“)
 
 ## Bücher und Medien
+- PIKAS-Unterrichtsseiten „Multiplikation verstehen“ (pikas.dzlm.de/node/1561) und „Sicher im 1·1“ (node/1588)
 - *Blitzrechnen* (Klett) – Einmaleins-Übungen
-- PIKAS: „Einmaleins verständig üben“
-- ANTON-App, Einmaleins-Training

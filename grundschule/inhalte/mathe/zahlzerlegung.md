@@ -2,97 +2,132 @@
 titel: Zahlzerlegung und Zahlbeziehungen
 bereich: zahl
 klassen: 1
-kurz: Zahlen in Teile zerlegen, Zahlenhäuser, verdoppeln und halbieren.
+kurz: Zahlen in Teile zerlegen, Zerlegungshäuser, Zahlbeziehungen nutzen.
 lehrplan: lsa-m12-zahl, lsa-m12-rechnen, he-m-zahl, th26-m-2, th26-m-3, th10-m-2, th10-m-4, kmk-m-zo1, kmk-m-zo2
 bild: mathe/zerlegung.svg
+buch: pkarsv 22–23, 37 | pkabk 6–7 | pkazz 1–13 | pkazzh 1–4 | pkaw20zz 1
 werkzeug: zwanzigerfeld, rechnen:verdoppeln
-schlagworte: Zahlenhaus, Schüttelbox, Teile-Ganzes, Doppelte, Hälfte, Zerlegung bis 10
+schlagworte: Zahlenhaus, Zerlegungshaus, Teil-Ganzes, Teil-Teil-Ganzes, Zerlegung der 10, gegensinnige Veränderung, Wendeplättchen, Doppelte, Hälfte
 ---
 ## Sachinfo
-Die **Zerlegungen bis 10** sollen am Ende von Klasse 1 automatisiert sein, besonders die **Zehnerfreunde** (Zahlenpaare, die zusammen 10 ergeben). Sie sind die Grundlage für den Zehnerübergang.
+### Zahlbeziehungen nutzen [[pkarsv 22]]
+Die Zahl ‚8’ beispielsweise ist der Vorgänger der 9 und der Nachfolger der 7, das Doppelte der 4 und die Hälfte von 16, zwei weniger als 10, drei mehr als 5 usw. Zudem lässt sie sich zerlegen in 4 und 4, in 6 und 2, in 3 und 5 usw.
 
-### Typische Darstellungen
-- **Zahlenhaus:** oben die Zahl, in den Stockwerken alle Zerlegungen
-- **Schüttelbox:** Plättchen in einer Schachtel mit Trennwand schütteln und die Verteilung notieren
-- **Wendeplättchen:** rot/blau werfen und die Zerlegung ablesen
-- **Verdoppeln und Halbieren:** besondere Zerlegung in zwei gleiche Teile
+Gerade diese sog. Teil-Teil-Ganzes-Zahlbeziehungen (3, 5, 8), also die flexiblen mentalen Zahlvorstellungen, sind für den Unterricht von besonderer Bedeutung. Denn das Verständnis und die Nutzung der Teil-Teil-Ganzes-Beziehungen sind eine wichtige Grundlage dafür, dass die Beziehung zwischen einer Zahl (dem Ganzen) und ihren Teilen numerisch erfasst werden kann.
 
-### Warum Zerlegen so wichtig ist
-Wer Zahlen zerlegen kann, kann rechnen: Wer 7 sicher als 3 + 4, 2 + 5 oder 1 + 6 kennt, kann später beim Zehnerübergang **geschickt rechnen** (8 + 5 = 8 + 2 + 3). Zahlzerlegung ist deshalb das Fundament der Addition und Subtraktion. Wichtig ist, dass Kinder Zerlegungen nicht nur auswendig lernen, sondern **an Mengen verstehen**.
+Mit jeder Dreier-Zahlengruppe lassen sich nun vier verschiedene Grundaufgaben (3 + 5; 5 + 3; 8 – 3; 8 – 5) bilden, außerdem Variationen wie 3 + __ = 8 oder 8 – __ = 5. Denn ein fehlendes oder nur teilweise ausgeprägtes Teil-Teil-Ganzes-Verständnis ist eine häufige Fehlerquelle beim Lösen von Additions- und Subtraktionsaufgaben.
 
-### Das Teil-Ganzes-Konzept
-Die **Teile-Ganzes-Beziehung** ist eines der wichtigsten Konzepte im Anfangsunterricht: Eine Zahl ist ein **Ganzes**, das sich in zwei (oder mehr) **Teile** aufteilen lässt; aus den Teilen entsteht wieder das Ganze. Dieses Bild gilt für Plus („Teil + Teil = Ganzes“) und Minus („Ganzes − Teil = anderer Teil“) gleichermaßen und hilft, **Umkehraufgaben** und **Tauschaufgaben** zu erkennen: Aus „7 ist 5 und 2“ folgen sofort 5 + 2, 2 + 5, 7 − 2 und 7 − 5.
+### Warum Zerlegen so wichtig ist [[pkazzh 1]] [[pkabk 7]]
+Eine der Kompetenzerwartungen am Ende der Schuleingangsphase ist es, Zahlbeziehungen und Zerlegungsstrategien für vorteilhaftes Rechnen zu nutzen. Das heißt: erst wenn die Lernenden ein tragfähiges Teil-Ganzes-Verständnis entwickelt und Zerlegungen automatisiert haben, können sie das zählende Rechnen zu Gunsten operativer Rechenstrategien überwinden. Dabei ist insbesondere die Kenntnis über die Zerlegungen der Zahl 10 wichtig, um Aufgaben mit Zehnerübergang geschickt lösen zu können.
 
-### Systematisches Zerlegen
-Alle Zerlegungen einer Zahl können **systematisch** gefunden werden: 6 = 0+6, 1+5, 2+4, 3+3, 4+2, 5+1, 6+0. Das Muster („ein Teil wird immer um 1 größer, der andere kleiner“) ist eine erste Entdeckung von **Gesetzmäßigkeiten** und zeigt, wie viele Möglichkeiten es gibt.
+Die Teil-Ganzes-Beziehungen sind auch in größeren Zahlräumen bedeutsam (100 sind 60 und 40, 1.000 sind 800 und 200, aber auch 165 sind 100 und 60 und 5 …). Zahlen zerlegen und zusammensetzen zu können, ist unverzichtbar, um insbesondere auch in größeren Zahlräumen rechnen zu können.
 
-### Darstellungen ineinander übersetzen
-Kinder sollen zwischen Handlung (Plättchen), Bild (Zwanzigerfeld), Zahlenhaus, Rechenhaus und Gleichung wechseln können. Genau dieses **Übersetzen** zwischen Darstellungen ist ein zentrales mathematisches Lernziel.
+### Vom Material zur Vorstellung [[pkazz 2–3]]
+Voraussetzungen sind ein kardinales Zahlverständnis sowie die Klärung des Begriffs „Zerlegung“ im mathematischen Kontext. Zahlzerlegungen können materialgestützt veranschaulicht werden:
+- Steckwürfelstangen zerlegen
+- Wendeplättchen umdrehen
+- Stift an einer Zehnerreihe verschieben
+- Fingerdarstellung (Zahlen von 6 bis 10)
+- Kugeln an der Kugelkette verschieben
+
+Wichtig: Mathesprache handlungsbegleitend verwenden, um die Verstehensprozesse zu unterstützen „Ich zerlege 8 in 5 und 3.“ Allmähliche Verinnerlichung der Materialhandlung durch (teilweise) verdeckte Materialhandlung: 8 Holzwürfel werden mit einem Tuch abgedeckt, 3 Holzwürfel werden unter dem Tuch hervorgeholt.
+
+### Systematisch zerlegen: gegensinnige Veränderung [[pkazz 4, 8, 12]] [[pkarsv 37]]
+Wendeplättchen eignen sich gut, um das Prinzip der gegensinnigen Veränderung zu entdecken, da die jeweilige Zerlegung farblich zu sehen ist und anschaulich deutlich wird, dass die Anzahl der roten Plättchen schrittweise ab und die der blauen Plättchen entsprechend zunimmt, während die Gesamtmenge gleich bleibt. Strukturelle Beziehungen zwischen Zerlegungsaufgaben sollen beschrieben werden: „Da ist eins weniger, dort ist eins mehr.“ „Der erste Summand wird um eins kleiner und der zweite Summand wird um eins größer.“
+
+Die Lehrkraft führt das Zerlegungshaus ein und erklärt, dass die Zerlegungen einer Zahl in Form von Plusaufgaben in diesem Haus gesammelt werden können. Die Zerlegungen werden sortiert ins Zerlegungshaus eingetragen, um schnell zu erkennen, dass alle gefunden und keine doppelt eingetragen wurden.
+
+Bei geraden Zahlen gibt es eine Zerlegung, zu der es keine Tauschaufgabe gibt (z. B. 6 → 3 + 3). Somit ist bei geraden Zahlen die Anzahl aller Zerlegungen ungerade, bei ungeraden Zahlen hingegen gerade. Es gibt somit zu jeder natürlichen Zahl n genau n + 1 Zerlegungen (in zwei Teile, mit 0).
+
+Aus der Zerlegung der Zahl 7 in 5 und 2 (7 = 5 + 2) lassen sich verschiedene Aufgaben erschließen: 5 + 2, 2 + 5, 5 + ? = 7, 2 + ? = 7, 7 – 5, 7 – 2. „Ich zerlege 7 und lege 5 rote und 2 blaue Plättchen. Ich wende ein blaues Plättchen. Aus 5 werden 6 rote Plättchen, aus 2 wird 1 blaues Plättchen. 5 wird um 1 größer, 2 wird um 1 kleiner. Das Ergebnis bleibt 7.“
+
+### Zentrale Unterrichtsziele [[pkaw20zz 1]] [[pkazz 1]]
+Das Kind ist in der Lage, …
+- eine Menge in mehrere Teilmengen zu zerlegen und die Handlungen (Zerlegen, Zerbrechen, Zerteilen) sprachlich zu begleiten.
+- Teilmengen einer zerlegten Menge (zunehmend symbolisch) zu bestimmen.
+
+Das Teil-Ganzes-Verständnis entwickeln und Sicherheit im Umgang mit Mengen als Zahlzusammensetzung gewinnen. Materialgestützt entdecken, dass Zahlen auf vielfältige Weise aus anderen Zahlen zusammengesetzt sind und die Vielfalt der Zahlzerlegungen begreifen. Ausgehend vom unsystematischen Vorgehen eine Systematik in die Vielfalt der Zahlzerlegungen bringen und das Prinzip der gegensinnigen Veränderung erkennen und nutzen.
+
+### Verdoppeln und Halbieren
+Verdoppeln und Halbieren sind besondere Zerlegungen in zwei gleiche Teile; nur gerade Zahlen lassen sich in zwei gleiche (ganze) Teile zerlegen. [[ohne Beleg]]
 
 > Systematisch vorgehen lohnt sich: 0 + 7, 1 + 6, 2 + 5 … So findet man alle Zerlegungen und sieht ein Muster.
 
 ## Typische Fehler
-- Zerlegungen werden unsystematisch gesucht, einige fehlen.
-- Die Null wird als Teil vergessen (7 = 7 + 0).
-- Tauschaufgaben werden nicht als zusammengehörig erkannt.
+### Aus der Standortbestimmung [[pkazzh 1, 3–4]]
+- Es werden keine weiteren möglichen Zahlzerlegungen einer Zahl gefunden – das Teil-Ganzes-Verständnis ist noch nicht gesichert oder Zerlegungsstrategien sind noch nicht automatisiert.
+- Zerlegungen mit der Zahl 0 als eine Teilmenge werden nicht berücksichtigt bzw. es bestehen Schwierigkeiten, wenn eine Teilmenge 0 ist und die zweite Teilmenge bestimmt werden soll.
+- Lange Bearbeitungszeit, zusätzliche Notizen wie Plättchen über der Abdeckung eingezeichnet, Teilmengen werden zählend bestimmt – Strukturen des Zwanzigerfeldes werden nicht zur Anzahlbestimmung genutzt.
+
+### Weitere
+- Tauschaufgaben werden nicht als zusammengehörig erkannt. [[ohne Beleg]]
 
 ## Für Kinder
 Die 7 kann man in zwei Teile zerlegen: **5 und 2**, oder **4 und 3**, oder **6 und 1**.
 
-Im **Zahlenhaus** wohnen immer zwei Zahlen in einem Stockwerk. Zusammen ergeben sie die Dachzahl.
+Im **Zerlegungshaus** wohnen immer zwei Zahlen in einem Stockwerk. Zusammen ergeben sie die Dachzahl.
 
-Die **Zehnerfreunde** sind besonders wichtig: 1 und 9, 2 und 8, 3 und 7, 4 und 6, 5 und 5.
+Die Zerlegungen der **10** sind besonders wichtig: 1 und 9, 2 und 8, 3 und 7, 4 und 6, 5 und 5.
 
 ## Bilder
 ![Zahlenhaus zur 7](mathe/zerlegung.svg)
 
 ## Aufgaben
-- ★ Fülle das Zahlenhaus zur 6 vollständig aus. => 0+6, 1+5, 2+4, 3+3, 4+2, 5+1, 6+0
+- ★ Fülle das Zerlegungshaus zur 6 vollständig aus. => 0+6, 1+5, 2+4, 3+3, 4+2, 5+1, 6+0
 - ★ Wie viele Plättchen fehlen bis 10? 7, 4, 9, 2 => 3, 6, 1, 8
 - ★ Verdopple: 3, 5, 4, 6. => 6, 10, 8, 12
 - ★ Halbiere: 8, 10, 4, 6. => 4, 5, 2, 3
-- ★★ In der Schüttelbox liegen 8 Plättchen. Links liegen 3. Wie viele liegen rechts? => 5
+- ★★ 8 Holzwürfel liegen unter einem Tuch. 3 werden hervorgeholt. Wie viele sind noch unter dem Tuch? => 5
 - ★★ Finde alle Zerlegungen der 9 und schreibe sie geordnet auf. => 0+9, 1+8, 2+7, 3+6, 4+5, 5+4, 6+3, 7+2, 8+1, 9+0 – 10 Zerlegungen
-- ★★ Welche Zahl hat genau eine Zerlegung mit zwei gleichen Teilen: 7 oder 8? => 8 (4 + 4); 7 lässt sich nicht in zwei gleiche Teile zerlegen
-- ★★★ Wie viele Zerlegungen (mit 0) hat die 10? Und die 20? Findest du eine Regel? => 11 und 21 – immer eins mehr als die Zahl
-- ★★★ Zerlege 12 in drei Teile. Finde mindestens vier Möglichkeiten. => z. B. 4+4+4, 5+5+2, 10+1+1, 6+3+3
+- ★★ Welche Zahl hat eine Zerlegung in zwei gleiche Teile: 7 oder 8? => 8 (4 + 4); 7 lässt sich nicht in zwei gleiche Teile zerlegen
+- ★★★ Vergleiche die Zerlegungen der Zahl 5 mit den Zerlegungen der Zahl 6. Was fällt dir auf? => 5 hat 6 Zerlegungen, 6 hat 7; bei der 6 gibt es 3 + 3 nur einmal (keine Tauschaufgabe).
+- ★★★ Vermute: Wie viele Möglichkeiten gibt es, die Zahl 10 (20) zu zerlegen? Begründe. => 11 und 21 – immer eins mehr als die Zahl
+- ★★★ Du bekommst beim Einkauf 10 Cent zurück. Finde verschiedene Möglichkeiten mit 5-, 2- und 1-Cent-Münzen. => z. B. 5+5, 5+2+2+1, 2+2+2+2+2, 10 × 1 Cent (insgesamt 10 Möglichkeiten)
 - ★★★ Paul legt 10 Wendeplättchen. Es sind 2 mehr rot als blau. Wie viele sind rot? => 6 rot, 4 blau
 
 ## Unterrichtsideen
-- **Schüttelbox:** Jedes Kind bekommt eine Box mit Trennwand; die Ergebnisse werden in einer Strichliste gesammelt. Welche Zerlegung kommt am häufigsten?
-- **Zehnerfreunde-Memory:** Paare finden, die zusammen 10 ergeben.
-- **Zahlenhaus-Straße:** Für jede Zahl von 2 bis 10 ein Haus an die Wand; Kinder ergänzen fehlende Stockwerke.
-- **Doppelt sehen:** Mit Spiegel und Plättchen verdoppeln.
-- **Zahlenhäuser bauen:** Aus Schuhkartons oder Papier ein „Haus“ pro Zahl; die Stockwerke zeigen Zerlegungen mit echten Mengen.
-- **Zerlegungs-Schatzkiste:** In einer Kiste liegen 8 Gegenstände; die Kinder verteilen sie auf zwei Schalen und schreiben die Zerlegung auf.
-- **Zerlegungs-Armband:** Eine Kette aus 10 Perlen (5 rot, 5 blau); Kinder verschieben eine Markierung und lesen 3 + 7, 4 + 6 ab.
-- **Handspiel:** Die Hände zeigen 10 Finger; die Hand hinter dem Rücken zeigt, wie viele fehlen.
-- **Zahlenrätsel:** „Ich habe 9 Murmeln, 4 in der linken Hand. Wie viele in der rechten?“
-- **Zerlegungs-Mandala:** Zahlenkarten im Kreis, an jeder Karte werden Zerlegungen in Farben ergänzt.
-- **Eigene Aufgaben erfinden:** Kinder zeichnen ein Bild (Tiere im Garten, Kinder auf dem Spielplatz) und schreiben Zerlegungsaufgaben dazu.
+### Aus PIKAS [[pkazz 2–5, 10–13]] [[pkarsv 23, 37]] [[pkazzh 3–4]] [[pkaw20zz 1]]
+- **Ausgangsaufgabe:** „Finde (geschickt) verschiedene Möglichkeiten, die Zahl ___ zu zerlegen.“
+- **Freies Experimentieren mit Alltagsgegenständen:** „Wie kann man diese Menge (Holzwürfel, Muscheln, o. ä.) in zwei Mengen aufteilen?“ „Nimm dir 8 Plättchen und lege sie in zwei Portionen auf den Tisch.“
+- **Zahl unter dem Tuch:** „Wie viele Holzwürfel sind noch unter dem Tuch?“, „Was verändert sich, wenn ich noch einen Würfel unter dem Tuch hervorhole?“
+- **Zerlegungshäuser:** Das Zerlegungshaus und die benötigten Kärtchen mit den Punktefeldern liegen vor den Lernenden auf dem Tisch. Sie legen die zusammengehörigen Kärtchen sortiert in das Haus. Verschiedene Zahlenhäuser können miteinander verglichen werden, z. B. unter der Frage, warum sie unterschiedlich viele Etagen haben.
+- **Zahlenkarten und Zerlegungskarten zuordnen:** als Spiel Paare finden, Domino, Passt/Passt nicht; Begründung einfordern, warum die Karten zusammenpassen.
+- **Gesprächsanlass:** „Zählen 3 und 5 sowie 5 und 3 überhaupt als zwei verschiedene Zerlegungen? Ist 8 und 0 auch eine Zerlegung?“
+- **Streifen zerschneiden:** Durch das Zerschneiden von Punktestreifen können verschiedene Zerlegungen einer Zahl gefunden und im Anschluss geordnet werden.
+- **Plättchen werfen:** Durch das Werfen von Wendeplättchen mit einem Würfelbecher werden verschiedene Zerlegungen gefunden; auch Zerlegungen mit 0 als Teilmenge.
+- **Fingerbilder zerlegen:** Verschiedene Zerlegungen der Zehn durch Legen eines Stiftes zwischen die ausgebreiteten Finger des Kindes.
+- **Blitzblickkartei „Immer 10“/„Immer 20“:** Zu Zahlzerlegungen der 10/20 sollen passende Additionsaufgaben genannt bzw. die beiden Teilmengen bestimmt werden, möglichst ohne die Plättchenmengen einzeln abzählen zu müssen. [[mat pkaib10:1]]
+- **Standortbestimmung „Zahlen zerlegen“:** Zerlegungshäuser zur 5 und 7, Zerlegungen zuordnen, fehlende Plättchen ergänzen, Anzahl verdeckter Plättchen bestimmen. [[mat pkazzs:1]]
+- **Spiele zur Zahlzerlegung:** bspw. Halli Galli, I sea ten, Bärenschlau.
+- **Zahlen in drei Teile zerlegen (Mathestärken):** „Zerlege die Zahl 6 (8) in drei Teile. Finde alle Möglichkeiten. Begründe, warum du alle Möglichkeiten gefunden hast.“
+
+### Weitere Ideen
+- **Schüttelbox:** Plättchen in einer Schachtel mit Trennwand schütteln; die Ergebnisse werden in einer Strichliste gesammelt. Welche Zerlegung kommt am häufigsten? [[ohne Beleg]]
+- **Zahlenhaus-Straße:** Für jede Zahl von 2 bis 10 ein Haus an die Wand; Kinder ergänzen fehlende Stockwerke. [[ohne Beleg]]
+- **Doppelt sehen:** Mit Spiegel und Plättchen verdoppeln. [[ohne Beleg]]
+- **Handspiel:** Die Hände zeigen 10 Finger; die Hand hinter dem Rücken zeigt, wie viele fehlen. [[ohne Beleg]]
+- **Zahlenrätsel:** „Ich habe 9 Murmeln, 4 in der linken Hand. Wie viele in der rechten?“ [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Fingerblitz:** Die Lehrkraft nennt eine Zahl (7), die Kinder zeigen blitzschnell zwei Hände mit einer Zerlegung (3 und 4).
-- **Plättchen schütteln:** Zehn zweifarbige Plättchen werden geschüttelt und gelegt – wie viele rot, wie viele gelb? Zerlegung notieren.
-- **Zerlegungs-Quartett:** Karten mit Zerlegungen sammeln; wer alle Zerlegungen einer Zahl hat, hat ein Quartett.
-- **Würfel-Zerlegungsduell:** Mit zwei Würfeln die Summe bestimmen und die Zerlegung an der Zahlenmauer eintragen.
-- **Domino mit Zerlegung:** Dominosteine als Zerlegungen lesen (Punkte links und rechts) und nach Summe sortieren.
+- **Fingerblitz:** Die Lehrkraft nennt eine Zahl (7), die Kinder zeigen blitzschnell mit beiden Händen eine Zerlegung (3 und 4). [[ohne Beleg]]
+- **Zerlegungs-Quartett:** Karten mit Zerlegungen sammeln; wer vier Zerlegungen einer Zahl hat, hat ein Quartett. [[ohne Beleg]]
+- **Domino mit Zerlegung:** Dominosteine als Zerlegungen lesen (Punkte links und rechts) und nach Summe sortieren. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Zwanzigerfeld mit Wendeplättchen, Zahlenhaus mit vorgegebenen Schlossern; Zerlegungen von 4 bis 6 zuerst sicher machen.
-- **Fördern:** Zerlegungen mit Material legen, nicht nur aufschreiben; Zerlegungen der Zahl 10 (Zehnerfreunde) besonders üben.
-- **Fordern:** Dreifach-Zerlegungen (10 = 2 + 3 + 5), Zerlegungen von Zahlen bis 100 (70 = 30 + 40), Zahlenmauern mit Unbekannten.
-- **Tipp:** Auf Zerlegungen mit 0 und gleichen Teilen (3 + 3) achten – sie werden oft vergessen.
+- **Reduktion:** kleinere Zahlen, Fokussierung auf Zerlegungen der Zahlen 5 und 10. [[pkazzh 4]]
+- **Erweiterung:** selbstgewählte größere Zahlen, Zerlegen in mehrere Teilmengen, Ergänzen von Zahlzerlegungen. [[pkazzh 4]]
+- **Mathestärken fördern:** Begründen, warum alle Möglichkeiten gefunden wurden und Anzahl der Möglichkeiten verallgemeinern; Zahlen in einem größeren Zahlenraum in zwei (oder mehr) Teilmengen zerlegen; Geldbeträge zerlegen. [[pkazz 1]]
+- **Tipp:** Auf Zerlegungen mit 0 und gleichen Teilen (3 + 3) achten – sie werden oft vergessen. [[ohne Beleg]]
 
 ## Wortschatz
-- zerlegen: eine Zahl in Teile aufteilen
-- Zehnerfreunde: zwei Zahlen, die zusammen 10 ergeben
+- zerlegen: eine Zahl in Teile aufteilen („Ich zerlege die 7 in 4 und 3.“)
+- das Ganze, der Teil: die ganze Menge und ihre Teile
+- Zerlegungshaus: Haus, in dem die Zerlegungen einer Zahl als Plusaufgaben wohnen
+- umdrehen: ein Wendeplättchen wenden („wird immer eins mehr/weniger“)
+- sortieren, ordnen: Zerlegungen so aufschreiben, dass man sieht, ob alle da sind
 - verdoppeln: eine Zahl zweimal nehmen
 - halbieren: in zwei gleich große Teile teilen
-- Zahlenhaus: Haus, in dem die Zerlegungen einer Zahl wohnen
-- Teil, Ganzes: Teil-Ganzes-Konzept
-- Summe: Ergebnis einer Addition
 
 ## Bücher und Medien
-- PIKAS: „Zahlzerlegung im Zahlenraum bis 10“ mit Schüttelbox-Material
-- *Das Zahlenbuch 1* (Klett) – Zahlenhäuser und Schüttelboxen
+- PIKAS-Unterrichtsseite „Zahlen zerlegen“ (pikas.dzlm.de/node/1544)
+- PIKAS kompakt „Zahlverständnis Anfangsunterricht – Zahlzerlegung“

@@ -5,34 +5,67 @@ klassen: 2
 kurz: Zehner und Einer, Hundertertafel, Zahlenstrahl und Stellenwerte bis 100.
 lehrplan: lsa-m12-zahl, he-m-zahl, th26-m-2, th10-m-2, kmk-m-zo1
 bild: mathe/hundertertafel.svg
+buch: pkarsv 3, 30–35 | pkabk 9–10 | pka100o 1–4 | pkaw100zd 1 | pkaw100sw 1 | pkaw100zv 1
 werkzeug: hundertertafel, zahlenstrahl:100
-schlagworte: Zehner, Einer, Stellenwert, Hundertertafel, Hunderterfeld, Nachbarzehner, gerade, ungerade, bündeln
+schlagworte: Zehner, Einer, Stellenwert, Bündeln, Entbündeln, Hundertertafel, Hunderterfeld, Hunderterkette, Rechenstrich, Nachbarzehner, Zahlwort, schnelles Sehen
 ---
 ## Sachinfo
-### Stellenwerte verstehen
-Im Zahlenraum bis 100 lernen Kinder erstmals das **Stellenwertsystem**: Die Ziffer 3 in 35 bedeutet 30, in 53 aber nur 3. Zehner und Einer werden durch **Bündeln** (10 Einer = 1 Zehner) sichtbar. Wichtig ist, dass Kinder Zahlen mit Material (Zehnerstangen, Einerwürfel), am Hunderterfeld, am Zahlenstrahl und in der Stellenwerttafel darstellen können.
+### Das Zehnersystem [[pkarsv 30]]
+Beim Stellenwertverständnis geht es nicht nur um die Zahlen selbst, sondern auch um ihre Schreibfiguren. Das Zehnersystem zeichnet sich dadurch aus, dass es allein mit 10 Ziffern von 0 bis 9 möglich ist, Zahlen in beliebiger Größe und Genauigkeit darzustellen und mit ihnen zu operieren. Drei mathematische Ideen sind für das Verständnis des Stellenwertsystems von zentraler Bedeutung:
+- **Prinzip der fortgesetzten Bündelung (und Entbündelung):** Objekte (in der Grundschule: Einerwürfel, Zehnerstangen, Hunderterplatten etc.) werden immer zu 10er-Bündeln zusammengefasst, bis kein neues Bündel mehr voll wird.
+- **Prinzip des Stellenwerts:** Die Position der Ziffer bestimmt ihren Stellenwert, indem die Bündelungseinheiten von rechts nach links ansteigen.
+- **Prinzip des Zahlenwerts:** Der Wert der Ziffer an einer bestimmten Position gibt die Anzahl der entsprechenden Bündel des zugehörigen Stellenwerts an.
 
-### Wichtige Darstellungen
-- **Hunderterfeld** (10 × 10 Punkte): zeigt die Mengen
-- **Hundertertafel:** ordnet die Zahlen zeilenweise; Muster und Nachbarschaften werden sichtbar
-- **Zahlenstrahl:** zeigt die Lage und Abstände von Zahlen
+Zum Verständnis dieser Konventionen ist einerseits die Einsicht in die Zerlegbarkeit von Zahlen (Teil-Teil-Ganzes-Beziehung) wichtig: 24 ist dasselbe wie 20 und 4 oder 2 Z(ehner) und 4 E(iner) oder 4 und 20 oder 4 E und 2 Z.
 
-### Die deutsche Sprechweise
-Im Deutschen wird die **Einerzahl zuerst gesprochen** („vierundzwanzig“ = 4 und 20), aber der **Zehner zuerst geschrieben** (24). Das ist einzigartig unter den großen europäischen Sprachen und führt zu **Zahlendrehern** (42 statt 24). Hilfreich: die Zehnerziffer zuerst schreiben lassen und laut mitdenken. Kinder brauchen viele Gelegenheiten, Zahlen zu hören, zu sprechen, zu legen und zu schreiben.
+### Bündeln und Entbündeln [[pkabk 9]]
+Im Unterricht ist es wichtig, genügend Gelegenheiten zu bieten, um am konkreten Anschauungsmaterial das Bündelungsprinzip (bündeln und entbündeln) handelnd zu erarbeiten. Dies kann z. B. durch Ordnung einer unübersichtlichen Menge passieren, im Hunderterraum beispielsweise durch das Eintauschen von zehn Einerwürfeln in eine Zehnerstange oder von zehn Plättchen in einen Zehnerstreifen. Solches Handeln allein reicht jedoch nicht aus. Wichtig ist, dass darüber gemeinsam nachgedacht und gesprochen wird.
 
-### Orientierung im Hunderterraum
-Zahlen können über **Nachbarzehner**, **Nachbarzahlen** und **Hunderterfeld** eingeordnet werden. Schätzen („Etwa wo auf dem Zahlenstrahl liegt 68?“) und Runden fördern die Zahlvorstellung. Auch **Teilbarkeitsmuster** (gerade/ungerade, Fünferreihe) werden hier erste Male entdeckt.
+### Zahlwörter: die Sprechweise [[pkarsv 30, 32]] [[pkabk 9]]
+Im Gegensatz zur Notation von Zahlen, die regelgeleitet unter Benutzung des Stellenwertsystems und der arabischen Ziffern erfolgt, ist die Zahlwortbildung im deutschen Sprachraum von Unregelmäßigkeiten betroffen. Bezogen auf zweistellige Zahlwörter ist das deutsche Zahlwortsystem beispielsweise durch Inkonsistenzen zwischen dem gesprochenen Zahlwort und der Abfolge der Ziffern in der geschriebenen Zahl (twenty-three – drei-und-zwanzig) gekennzeichnet. Lernhürden: elf statt zehn-eins oder eins-zehn; vier-und-dreißig und nicht dreißig-und-vier; siebzig statt siebenzig; drei-ßig statt drei-zig.
 
-### Vom Material zum Kopf
-Material und Bilder sind Hilfen auf dem Weg zur **Vorstellung im Kopf**. Zeichen für Zehner (Strich) und Einer (Punkt) vereinfachen die Darstellung und sind schnell zu zeichnen. Später werden sie durch Ziffern ersetzt.
+In dem Zusammenhang ist es auch bedeutsam, über die ‚unregelmäßige‘ Zahlwortbildung im Deutschen zu sprechen und die korrekten Sprechweisen materialgestützt zu veranschaulichen: 54 sind 5 Zehner und 4 Einer, also 50 + 4, und 45 sind 4 Zehner und 5 Einer, also 40 + 5.
+
+### Darstellungen vernetzen [[pkarsv 32]]
+- **Sprache:** „dreiundzwanzig“
+- **Mathesprache:** Am häufigsten Verwendung findet die sog. Normalform (23). Daneben gibt es weitere Schreibweisen wie z. B. ‚2Z 3E‘ (Schreibweise mit Zehnern und Einern) oder 20 + 3.
+- **Material:** Zur Darstellung größerer Zahlen greift man in der Regel auf didaktische Materialien zurück, welche die Strukturen unseres Dezimalsystems berücksichtigen, wie Hunderterfeld, Rechenrahmen oder das sog. Dienes-Material (Würfel, Stangen, Platten).
+- **Bilder:** bildliche Darstellungen, die die Fünfer- bzw. die Zehnerstruktur zum Ausdruck bringen, wie zum Beispiel die Quadrat-, Strich-, Punktdarstellungen oder der Zahlenstrahl.
+
+Übersetzungen können auch innerhalb einer Zahlrepräsentation stattfinden (z. B. 32 = 30 + 2 = 3Z + 2E). Von ganz zentraler Bedeutung ist stets auch der Austausch über den Darstellungswechsel: Warum passt das? Was ist gleich, was ist verschieden?
+
+### Schnelles Sehen im 100er-Raum [[pkarsv 34]] [[pkabk 10]]
+Es gibt grundsätzlich drei Typen von Darstellungen: flächige Darstellungen, lineare Darstellungen und Darstellungen mathematischer Beziehungen (z. B. „Die untere Nachbarzahl in der Hundertertafel ist um 10 größer.“). Die Lernenden müssen in der Lage sein, eine am Hunderterfeld oder an der Hunderterkette strukturiert dargebotene Zahldarstellung schnell in Zehner und Einer differenziert wahrzunehmen. Dabei wird man einen Schwerpunkt auf die flächigen Darstellungen legen, da diese normalerweise im Unterschied zu den linearen Darstellungen eine klarere zusätzliche Strukturierung in 5er und 50er aufweisen.
+
+Die Hundertertafel oder später die Stellentafel ermöglichen zwar fundamentale Einsichten ins Stellenwertsystem. Zur Steigerung der Fähigkeiten im schnellen Sehen sind sie jedoch wenig geeignet, weil sie keine anschauliche Bezugsbasis bieten. Im 100er-Raum kann als Abstraktion der Hunderterkette dann der Rechenstrich bzw. der Zahlenstrahl zum Einsatz kommen.
+
+### Orientierung im Zahlraum [[pka100o 1–2]]
+Die kardinale und ordinale Zahlvorstellung sowie ein gefestigtes Stellenwertverständnis stellen hier eine wichtige Verständnisgrundlage dar, um die Beziehungen und Strukturen auch auf höhere Zahlräume übertragen zu können. Um korrekt vorwärts- und rückwärtszählen und die jeweils nächsten Einer und Zehner bestimmen zu können, muss die allgemeine Abfolge der Zahlen bekannt und die Einsicht in das Stellenwertsystem vorhanden sein. [[mat pka100s:1]]
+
+### Zentrale Unterrichtsziele [[pkaw100sw 1]] [[pkaw100zd 1]] [[pkaw100zv 1]]
+Das Kind ist in der Lage, …
+- eine Anzahl von Objekten zu bündeln und zu entbündeln und dies sprachlich zu begleiten.
+- die Wertigkeit der Stellen und ihre Bedeutung zu erkennen und zu beschreiben.
+- mehrstellige Zahlen korrekt aufzuschreiben und zu benennen.
+- Zahlen in ihre Stellenwerte zu zerlegen und zusammenzusetzen.
+- unbesetzte Stellen und die Rolle der Null zu erklären.
+- die Unterschiedlichkeit von Schreib- und Sprechweise mehrstelliger Zahlen zu beachten.
+- Zahlen von 1 bis 100 in der richtigen Reihenfolge (der Größe nach) zu benennen und zu ordnen.
+- sich flexibel im Zahlraum bis 100 zu orientieren und Zahlen in Beziehung zueinander zu setzen.
 
 > Eine Zahl kann man auf viele Arten zeigen: 47 = 4 Zehner und 7 Einer = 40 + 7 = 3 Zehner und 17 Einer.
 
 ## Typische Fehler
-- Zahlendreher: 74 statt 47.
-- 100 wird nicht als 10 Zehner verstanden.
-- Auf dem Zahlenstrahl werden Abstände ungleichmäßig gedacht.
-- In der Hundertertafel wird nach unten mit +1 statt +10 gedacht.
+### Aus PIKAS [[pkarsv 3]] [[pka100o 3–4]]
+- Toni gibt 19 als Ergebnis der Aufgabe 12 + 34 an: Er hat 12 + 3 + 4 statt 12 + 34 gerechnet, also nicht berücksichtigt, dass die 3 an der Zehnerstelle steht.
+- Die Zahlen werden in die einzelnen Ziffern zerlegt – die Bedeutung/Wertigkeit der Ziffern einer Zahl hinsichtlich der verschiedenen Stellenwerte ist noch unklar.
+- Die Anzahl der Elemente eines Stellenwerts wird nicht an der korrekten Stelle in der Stellenwerttafel eingetragen, wenn die Reihenfolge im Zahlbild nicht konventionell dargestellt ist.
+- An der Hunderterkette werden Abschnitte abgezählt und falsch zugeordnet – der Aufbau der Hunderterkette ist unklar.
+- Zahlen am leeren Zahlenstrahl werden immer im identischen Abstand eingetragen.
+
+### Weitere
+- Zahlendreher: 74 statt 47. [[ohne Beleg]]
+- In der Hundertertafel wird nach unten mit +1 statt +10 gedacht. [[ohne Beleg]]
 
 ## Für Kinder
 **10 Einer** sind **1 Zehner**. Bei der Zahl **47** hast du 4 Zehnerstangen und 7 einzelne Würfel.
@@ -48,50 +81,53 @@ In der **Hundertertafel** ist jede Zahl unter einer anderen genau **10 größer*
 - ★ Nenne die Nachbarzehner von 46. => 40 und 50
 - ★ Welche Zahl steht in der Hundertertafel direkt unter 27? => 37
 - ★★ Ordne: 58, 85, 49, 94, 39. => 39, 49, 58, 85, 94
-- ★★ Zähle in Zehnerschritten von 7 bis 97. => 7, 17, 27, 37, 47, 57, 67, 77, 87, 97
-- ★★ Wie viele Zahlen zwischen 1 und 100 haben die Einerziffer 5? => 10 (5, 15, …, 95)
-- ★★ Ist 74 gerade oder ungerade? Woran erkennst du das? => gerade, die Einerziffer 4 ist gerade
+- ★★ Zu der Zahl 65 kommen 6 Einer hinzu. Welche Zahl ist es jetzt? Warum? => 71; 5 E + 6 E = 11 E = 1 Z und 1 E
+- ★★ Was ändert sich, wenn du zur Zahl 65 drei Zehnerstangen oder 7 Einerwürfel dazulegst? => 95; 72
+- ★★ Wie viele Z, E sind 15 E? Schreibe die Zahl 3 Z 15 E. => 1 Z 5 E; 45
 - ★★★ Lege 36 mit möglichst wenig Material (Zehnerstangen und Einerwürfel). Lege 36 auch anders. => 3Z 6E; auch 2Z 16E, 1Z 26E, 36E
 - ★★★ Ich bin eine Zahl zwischen 30 und 40. Meine Einerziffer ist doppelt so groß wie meine Zehnerziffer. => 36
 - ★★★ Wie viele Zahlen bis 100 enthalten mindestens einmal die Ziffer 7? => 19
 
 ## Unterrichtsideen
-- **Bündelungsaktion:** Eine große Menge (Bohnen, Stäbchen) wird in Zehnerbecher gebündelt und gezählt.
-- **Hundertertafel-Puzzle:** Zerschnittene Tafelausschnitte wieder zusammensetzen.
-- **Zahlen raten:** „Meine Zahl ist größer als 50, hat 3 Einer …“
-- **Zahlenstrahl-Klammer:** Wäscheklammern mit Zahlen an einer Leine an die richtige Stelle hängen.
-- **Zehnerstangen-Zauber:** Mit Steckwürfeln Zehnerstangen bauen und Zahlen legen; Partnerkind schreibt die Zahl.
-- **Zahlenstrahl-Kordel:** Eine lange Schnur durchs Klassenzimmer mit Wäscheklammern und Zahlenkarten – Zahlen einordnen.
-- **Hunderterfeld-Teppich:** Großes Feld auf dem Boden, Kinder stehen auf Zahlen („Geh auf die 47!“, „Geh 5 nach rechts“).
-- **Zahlenrätsel-Briefe:** Kinder schreiben Rätsel („Ich bin eine Zahl zwischen 40 und 50, in mir stecken 3 Einer“) und tauschen sie.
-- **Münzen und Scheine:** Mit Spielgeld Beträge legen und erkennen, dass Zehner und Einer „gebündelt“ sind.
-- **Zahlen-Steckbrief:** Zu einer Zahl (z. B. 63) alle Eigenschaften sammeln: Nachbarn, Zehner, Einer, Zerlegungen, ungerade/gerade.
-- **Die Zahl des Tages:** Täglich eine Zahl untersuchen und im Klassenzimmer ausstellen.
+### Aus PIKAS [[pkarsv 31, 33, 35]] [[pkaw100sw 1]] [[pkaw100zd 1]] [[pkaw100zv 1]]
+- **Auf einen Blick:** Ausgehend von einer unstrukturiert dargestellten Anzahl an Holzwürfeln können die Lernenden eine vorteilhafte Anordnung für die Anzahlerfassung entdecken: „Kannst du schnell sehen, wie viele Holzwürfel es sind?“
+- **Bündeln:** Zunächst verschiedene unstrukturierte Materialien (Streichhölzer, Bauklötze usw.) nutzen, um die Notwendigkeit der Zehnerbündelung zu verdeutlichen; Alltagsmaterialien bündeln (z. B. Kapla-Steine).
+- **Stellenwerttafel:** Zahlen in der Stellenwerttafel darstellen (mit Plättchen oder mit Zahlsymbolen für die Anzahl der Bündel des jeweiligen Stellenwertes: 5 Z = 5 Zehnerbündel).
+- **Zahlwörter:** Bildung der Zahlwörter verdeutlichen (inverse Zahlbildung thematisieren, Bestandteile des Zahlwortes hervorheben) und die Sprech- und Schreibweise materialgestützt klären; Unterschiede von Schreib- und Sprechweise anhand von Stellenwertkarten thematisieren und farblich markieren.
+- **Partnerarbeit:** Ein Kind legt eine Zahl mit Zehnersystemmaterial, das andere Kind nennt das Zahlwort (und umgekehrt): „Welche Zahl entsteht, wenn du 1, 2, 3, … Zehner/Einer hinzufügst oder wegnimmst?“
+- **Stellenwerte-Quartett:** Zusammenhang einer Zahl als Zahlsymbol, in der Stellenwerttafel, als additive Zerlegung sowie als bildliche Darstellung des Zehnersystemmaterials; eigene Quartettkarten erstellen.
+- **Schnelles Sehen am Hunderterfeld:** Anzahlen werden dargeboten und nach wenigen Sekunden wieder ausgeblendet. Impulsfragen: „Wie hast du das so schnell gesehen?“ „Wer hat etwas anderes gesehen?“ „Wie viele Punkte waren es höchstens? Mindestens?“
+- Zahlen in der 100er-Reihe finden, Lücken füllen; Vorgänger und Nachfolger (Nachbarzehner) bestimmen; Zahlen an linearen Materialien zeigen und einordnen.
+- **Standortbestimmung „Orientierung im Zahlraum bis 100“:** Zahlbild, Stellenwerttafel und Zahlsymbol vernetzen, Zahlen in Stellenwerte zerlegen, Zahlen an Hunderterkette, Rechenstrich und Zahlenstrahl eintragen, Nachbareiner und Nachbarzehner bestimmen. [[mat pka100s:1]]
+
+### Weitere Ideen
+- **Hundertertafel-Puzzle:** Zerschnittene Tafelausschnitte wieder zusammensetzen. [[ohne Beleg]]
+- **Zahlenstrahl-Kordel:** Eine lange Schnur durchs Klassenzimmer mit Wäscheklammern und Zahlenkarten – Zahlen einordnen. [[ohne Beleg]]
+- **Zahlen-Steckbrief:** Zu einer Zahl (z. B. 63) alle Eigenschaften sammeln: Nachbarn, Zehner, Einer, Zerlegungen, gerade/ungerade. [[ohne Beleg]]
+- **Münzen und Scheine:** Mit Spielgeld Beträge legen und erkennen, dass Zehner und Einer „gebündelt“ sind. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Hunderterfeld-Schatzsuche:** Ein Kind versteckt einen Schatz auf einer Zahl, die anderen fragen („Liegt er in der Zehnerreihe 4?“).
-- **Zahlenwürfeln:** Mit zwei Würfeln Zehner und Einer bestimmen; wer die größere Zahl hat, gewinnt (später mit Zehnerwürfel).
-- **Zahlen raten:** „Ich denke mir eine Zahl bis 100“, Ja-Nein-Fragen (maximal 7 Fragen).
-- **Zahlenkarten-Duell:** Zahlenkarten ziehen, die größere Karte gewinnt; Variante: die kleinere.
-- **Bündelspiel:** Mit Würfeln 1er-Plättchen sammeln und bei 10 gegen eine Zehnerstange tauschen.
-- **Lauf-Diktat:** Zahlen im Raum aufhängen, Kinder laufen zur genannten Zahl.
+- **Hunderterfeld-Schatzsuche:** Ein Kind versteckt einen Schatz auf einer Zahl, die anderen fragen („Liegt er zwischen 40 und 50?“). [[ohne Beleg]]
+- **Zahlenwürfeln:** Mit zwei Würfeln Zehner und Einer bestimmen; wer die größere Zahl hat, gewinnt. [[ohne Beleg]]
+- **Zahlen raten:** „Ich denke mir eine Zahl bis 100“, Ja-Nein-Fragen (mit geschickten Fragen reichen 7). [[ohne Beleg]]
+- **Bündelspiel:** Mit Würfeln Einerplättchen sammeln und bei 10 gegen eine Zehnerstange tauschen. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Zehnerstangen und Einerwürfel, Stellenwerttafel, Hunderterfeld; zuerst Zehnerzahlen, dann Zahlen mit Einern; Sprechweise langsam begleiten.
-- **Fördern:** Zahlen legen, zeichnen, sprechen, schreiben in dieser Reihenfolge; Zahlendreher gezielt thematisieren („Welche Zahl ist 42? Welche 24?“).
-- **Fordern:** Zahlen mit Bedingungen finden (Quersumme 9, nur ungerade Ziffern), Rundungen, Zahlenraum erweitern (bis 1000 erkunden).
-- **Beobachten:** Zahlendreher und Fehlstellung der Ziffern deuten auf Probleme beim Stellenwert, nicht nur beim Schreiben.
+- **Beobachten:** Inwiefern ist das Kind in der Lage, Anzahlen gezielt durch das Hinzufügen bzw. Wegnehmen zu verändern und bei der Zehnerüberschreitung die Notwendigkeit des Bündelns (bzw. Entbündelns) zu erkennen und den Vorgang zu erklären? [[pkarsv 31]]
+- **Fördern:** Zahlen mit Würfelmaterial darstellen und als Zahlbild zeichnen; Zahlen auch in der Stellentafel darstellen. [[pka100o 3]]
+- **Hilfen:** Zehnerstangen und Einerwürfel, Stellenwerttafel, Hunderterfeld; zuerst Zehnerzahlen, dann Zahlen mit Einern. [[ohne Beleg]]
+- **Fordern:** Zahlen mit Bedingungen finden (Quersumme 9, nur ungerade Ziffern), Zahlenraum erweitern (bis 1000 erkunden). [[ohne Beleg]]
 
 ## Wortschatz
 - Zehner: Bündel aus 10 Einern
-- Einer: einzelne Stelle ganz rechts
+- Einer: einzelne Stücke, die nicht gebündelt sind
+- bündeln, entbündeln: 10 Einer zu 1 Zehner zusammenfassen und umgekehrt
 - Nachbarzehner: die Zehnerzahlen davor und danach (46 → 40 und 50)
-- gerade Zahl: endet auf 0, 2, 4, 6 oder 8
 - Stellenwert: Ort einer Ziffer in der Zahl, bestimmt ihren Wert
-- Hunderterfeld: Feld mit 100 Kästchen, 10 mal 10
-- runden: Eine Zahl auf den nächsten Zehner annähern
-- Quersumme: Summe der Ziffern einer Zahl
+- Stellenwerttafel: Tafel mit Spalten für Zehner (Z) und Einer (E)
+- Hunderterfeld: Feld mit 100 Punkten, 10 mal 10
+- Hundertertafel: die Zahlen von 1 bis 100 in Zehnerreihen
 
 ## Bücher und Medien
-- PIKAS: „Zahlvorstellungen im Hunderterraum“
-- *Das Zahlenbuch 2* (Klett), *Flex und Flo 2*
+- PIKAS-Unterrichtsseiten zum Zahlraum bis 100: Zahlen darstellen (pikas.dzlm.de/node/1555), Stellenwerte (node/1558), Zahlen vergleichen und ordnen (node/1557)
+- KIRA (kira.dzlm.de/182) – Schülerlösungen zur Zahldarstellung

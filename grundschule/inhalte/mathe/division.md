@@ -5,36 +5,71 @@ klassen: 2, 3
 kurz: Aufteilen und Verteilen, Divisionsaufgaben als Umkehrung des Einmaleins.
 lehrplan: lsa-m12-rechnen, lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-3, th10-m-4, kmk-m-zo2
 bild: mathe/teilen.svg
+buch: pkarsv 24, 28, 45, 47 | pka1d1 1–5 | pkagdh 1–2 | pkadkh 1–2 | pkaw100dv 1 | pkaw100dd 1
 werkzeug: rechnen:geteilt, rechnen:rest
-schlagworte: teilen, dividieren, verteilen, aufteilen, Rest, Umkehraufgabe, Quotient, Dividend, Divisor
+schlagworte: teilen, dividieren, verteilen, aufteilen, Rest, Umkehraufgabe, Kernaufgaben, Einsdurcheins, Konstanzgesetz, Quotient, Dividend, Divisor
 ---
 ## Sachinfo
-### Zwei Vorstellungen vom Teilen
-Division hat zwei Grundvorstellungen:
-- **Verteilen:** 12 Äpfel werden gerecht auf 3 Kinder verteilt. Wie viele bekommt jedes? Gesucht ist die Menge pro Kind. (12 : 3 = 4)
-- **Aufteilen:** 12 Äpfel werden in Tüten zu je 3 gepackt. Wie viele Tüten? Gesucht ist die Anzahl der Tüten. (12 : 3 = 4)
+### Zwei Grundvorstellungen [[pkarsv 24]] [[pka1d1 1]]
+Im Unterricht ist zunächst ein tragfähiges Operationsverständnis der Division bei den Kindern aufzubauen. Dazu sind eine Verinnerlichung der beiden Grundvorstellungen (Aufteilen und Verteilen), das Beherrschen eines flexiblen Darstellungswechsels und gesammelte Erfahrungen mit dem Distributivgesetz unabdingbar.
 
-Beide Situationen führen zur selben Rechnung, sind aber kognitiv verschieden – Kinder sollten beide kennenlernen. Wichtig ist die Verbindung zur **Malaufgabe**: 12 : 3 = 4, weil 4 · 3 = 12. Division wird deshalb über die **Umkehraufgabe** gelöst.
+Beim Aufteilen ist die Größe der zu bildenden Gruppen bekannt, und deren Anzahl zu bestimmen. Beim Verteilen ist es umgekehrt. Die Anzahl der Gruppen ist bekannt und deren Größe muss ermittelt werden.
+- **Aufteilen:** In der Turnhalle sind 20 Kinder. Sie bilden Vierergruppen. Wie viele Gruppen werden gebildet?
+- **Verteilen:** In einer Tüte sind 24 Bonbons. 3 Kinder teilen sich die Bonbons. Wie viele Bonbons erhält jedes Kind?
 
-### Division als Umkehrung der Multiplikation
-Wer das Einmaleins versteht, kann dividieren: 12 : 3 heißt „Wie oft passt 3 in 12?“ oder „3 mal was ist 12?“. Aufgabenfamilien (3 · 4 = 12, 4 · 3 = 12, 12 : 3 = 4, 12 : 4 = 3) machen den Zusammenhang sichtbar.
+Grundlegend bei der Einführung der Division ist, dass Aufteil- und Verteilhandlungen aktiv von den Kindern durchgeführt werden. Dies sollte sowohl in Alltagssituationen (z. B. Gruppenbildung im Sportunterricht) sowie handelnd am homogenen Material (z. B. Perlen auf- und verteilen) stattfinden.
 
-### Besonderheiten
-- **Rest:** Nicht jede Division geht auf. 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 = 2. Der Rest ist immer **kleiner als der Divisor** (Teiler).
-- **Null:** 0 : 5 = 0, aber durch 0 darf man **nicht** teilen – 5 : 0 ist nicht definiert.
+### Division und die anderen Rechenarten [[pka1d1 1]] [[pkarsv 28]]
+Aufteil- und Verteilhandlungen stehen in enger Verbindung mit der Multiplikation, Addition und Subtraktion. Die Aufgabe 24 : 8 kann wie folgt mit Rückgriff auf die anderen Grundrechenarten gelöst werden:
+- **Umkehraufgabe:** 24 : 8 = 3, denn 3 · 8 = 24
+- **Wiederholte Subtraktion:** 24 : 8 = 3, weil 24 – 8 – 8 – 8 = 0
+- **Wiederholte Addition:** 8 + 8 + 8 = 3 · 8, also 24 : 8 = 3
 
-### Sachbezug und Rest
-In Sachaufgaben muss man überlegen, was der **Rest bedeutet**: 17 Kinder, Autos mit 5 Plätzen → man braucht 4 Autos (aufrunden, ein Auto mehr); 17 Kekse, je 5 pro Tüte → 3 volle Tüten, 2 Kekse bleiben übrig.
+Diese informellen Strategien (wiederholte Addition und Subtraktion) sind allerdings sehr fehleranfällig, ineffizient und bei größeren Dividenden und Divisoren zunehmend unpraktikabel. Die Multiplikation bildet gleichzeitig die Umkehroperation der Division, was die Lösung von Divisionsaufgaben mit Hilfe der Multiplikation zu einer häufig zu beobachtenden Lösungsstrategie macht (36 : 4 = 9, weil 9 · 4 = 36). Das Kommutativgesetz gilt nicht für die Division (8 : 4 ist ungleich 4 : 8).
 
-> Durch 0 kann man nicht teilen – keine Zahl mal 0 ergibt z. B. 5.
+### Kernaufgaben des Einsdurcheins [[pka1d1 2]] [[pkadkh 1–2]] [[pkagdh 1–2]]
+Zum Automatisieren von Divisionsaufgaben eignen sich am besten sogenannte Kernaufgaben. Dabei handelt es sich um Aufgaben, die sich die Kinder leichter merken können und aus denen die anderen Aufgaben der Reihe rekonstruiert werden können. Kernaufgaben sind die Aufgaben mit dem Ergebnis 1, 2, 5 und 10 sowie die Umkehraufgaben der Quadratzahlaufgaben – und ihre Tauschaufgaben mit dem Divisor 1, 2, 5 oder 10.
+- Bei Aufgaben mit Ergebnis 2 ist die erste Zahl genau das Doppelte der zweiten Zahl, es besteht ein Zusammenhang zu den Verdopplungsaufgaben.
+- Aufgaben mit Ergebnis 10 können sich Kinder häufig leicht merken, da die erste Zahl das Zehnfache der zweiten Zahl ist.
+- Aufgaben mit Ergebnis 5 können sich Kinder häufig leicht merken, da diese den Umkehrungen der Aufgaben mit 5 der Multiplikation entsprechen.
+- Umgekehrte Quadratzahlaufgaben (Divisor und Ergebnis sind gleich, z. B. 36 : 6 = 6) können sich Kinder in der Regel schnell merken.
+
+### Schwierige Aufgaben ableiten [[pka1d1 2–3]] [[pkagdh 1–2]]
+- **Umkehraufgabe:** 16 : 8 = 2, denn 2 · 8 = 16.
+- **Nachbaraufgabe:** Vor allem Divisionsaufgaben aus der 9er-Reihe können die Kinder gut von den 10er-Divisionsaufgaben ableiten: 80 : 8 ist bekannt. Daher gilt 72 : 8 = 9. Bei den Nachbaraufgaben ist die erste Zahl um die zweite Zahl verringert. Somit verringert sich das Ergebnis der Nachbaraufgabe um 1.
+- **Schrittweise (Distributivgesetz):** 48 : 8 ist 40 : 8 + 8 : 8, also 5 + 1, also 6.
+- **Verdoppeln:** 24 : 8 = 3 ist bekannt. 48 ist das Doppelte von 24, also ist 48 : 8 = 6, denn 6 ist das Doppelte von 3.
+- **Konstanzgesetz des Quotienten:** 250 : 5 über gleichsinniges Verändern mit Faktor 2 lösen, also 500 : 10 = 50, somit gilt 250 : 5 = 50.
+- **Analogie (Stellenrechnen):** 150 : 5 = 30, denn 15 : 5 = 3; 320 : 4 = 80, denn 32 : 4 = 8.
+
+Um Divisionsaufgaben mithilfe von Nachbaraufgaben und dem schrittweisen Rechnen lösen zu können, ist eine Einsicht in das Distributivgesetz grundlegend. Analog gilt das Distributivgesetz bei der Multiplikation auch, wenn der zweite Faktor „zerlegt“ wird. Die Zerlegung des Divisors funktioniert aber in der Regel nicht.
+
+### Zentrale Unterrichtsziele [[pkaw100dv 1]] [[pkaw100dd 1]]
+Das Kind ist in der Lage, …
+- Vorstellungen zur Division (Aufteilen, Verteilen) in Alltagssituationen und in Divisionsaufgaben zu aktivieren.
+- Divisionsaufgaben als Umkehraufgaben der Multiplikation zu verstehen und zu nutzen.
+- bei der Division in gleich großen Gruppen zu denken und die Gruppensprache zu verwenden (z. B. „drei Fünfer passen in die 15“).
+- „einfache“ Aufgaben des kleinen 1:1 zu identifizieren und zu beschreiben.
+- verschiedene Ableitungsstrategien (z. B. Nutzung von Nachbaraufgaben) abhängig von der Aufgabe sicher anzuwenden.
+
+### Division mit Rest
+Nicht jede Division geht auf. 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 = 2. Der Rest ist immer **kleiner als der Divisor** (Teiler). In Sachaufgaben muss man überlegen, was der **Rest bedeutet**: 17 Kinder, Autos mit 5 Plätzen → man braucht 4 Autos; 17 Kekse, je 5 pro Tüte → 3 volle Tüten, 2 Kekse bleiben übrig. [[ohne Beleg]]
+
+### Teilen und die Null
+0 : 5 = 0, aber durch 0 kann man **nicht** teilen – 5 : 0 ist nicht definiert, weil keine Zahl mal 0 die 5 ergibt. [[ohne Beleg]]
 
 ## Typische Fehler
-- Dividend und Divisor werden vertauscht (3 : 12).
-- Der Rest ist größer als der Divisor (17 : 5 = 2 R 7).
-- In Sachaufgaben wird der Rest ignoriert (25 Kinder, Autos mit 4 Plätzen → 6 Autos statt 7).
+### Aus PIKAS [[pka1d1 1]] [[pkarsv 47]]
+- Divisionsaufgaben werden nur über wiederholte Addition oder Subtraktion gelöst – diese informellen Strategien sind sehr fehleranfällig und bei größeren Zahlen unpraktikabel.
+- Zueinander passende Multiplikations- und Divisionsaufgaben werden nicht erkannt; Divisionsaufgaben werden nicht mit Hilfe der Umkehraufgaben gelöst.
+
+### Weitere
+- Dividend und Divisor werden vertauscht (3 : 12). [[ohne Beleg]]
+- Der Rest ist größer als der Divisor (17 : 5 = 2 R 7). [[ohne Beleg]]
+- In Sachaufgaben wird der Rest ignoriert (25 Kinder, Autos mit 4 Plätzen → 6 Autos statt 7). [[ohne Beleg]]
 
 ## Für Kinder
-**Teilen** heißt: gerecht verteilen. Wenn 3 Kinder 12 Gummibärchen bekommen, kriegt jedes **4**.
+**Teilen** heißt: gerecht verteilen oder in gleich große Gruppen aufteilen. Wenn 3 Kinder 12 Gummibärchen bekommen, kriegt jedes **4**.
 
 Manchmal bleibt etwas übrig. Das ist der **Rest**: 14 Bonbons für 3 Kinder → jedes bekommt 4, und **2 bleiben übrig**.
 
@@ -46,48 +81,51 @@ Manchmal bleibt etwas übrig. Das ist der **Rest**: 14 Bonbons für 3 Kinder →
 - ★ 20 : 4, 18 : 2, 30 : 10, 35 : 5 => 5, 9, 3, 7
 - ★ Finde die Umkehraufgabe zu 6 · 4 = 24. => 24 : 4 = 6 oder 24 : 6 = 4
 - ★★ 42 : 6, 56 : 7, 72 : 8, 63 : 9 => 7, 8, 9, 7
+- ★★ 24 Kinder sind in der Sporthalle. Die Kinder sollen sich in 3er-Gruppen aufstellen. Wie viele Gruppen entstehen? => 8 (aufteilen)
+- ★★ Vier Kinder spielen ein Kartenspiel mit 36 Karten. Alle Karten sollen verteilt werden. Wie viele Karten bekommt jeder? => 9 (verteilen)
 - ★★ 17 : 5, 26 : 4, 38 : 6, 50 : 7 => 3 R 2, 6 R 2, 6 R 2, 7 R 1
-- ★★ 28 Kinder fahren in Autos mit 4 Plätzen. Wie viele Autos? => 7
 - ★★ 30 Kinder, Autos mit 4 Plätzen. Wie viele Autos? => 8 (7 Autos reichen nicht, 2 Kinder bleiben übrig)
-- ★★★ Welche Zahlen zwischen 20 und 30 lassen beim Teilen durch 4 den Rest 3? => 23, 27
+- ★★★ Löse geschickt: 72 : 8 mit 80 : 8, 48 : 8 mit 40 : 8 => 72 : 8 = 9; 48 : 8 = 5 + 1 = 6
 - ★★★ Ich denke mir eine Zahl. Teile ich sie durch 6, bleibt Rest 5. Teile ich sie durch 7, bleibt kein Rest. Sie ist kleiner als 50. => 35
 - ★★★ Warum kann bei : 5 nie der Rest 5 oder größer sein? => Dann könnte man noch einmal 5 wegnehmen.
 
 ## Unterrichtsideen
-- **Teilen mit echten Dingen:** Kekse, Muggelsteine, Karten – erst handeln, dann aufschreiben. Murmeln, Kekse, Bausteine; Kinder verteilen und Aufteilen und erzählen, was passiert.
-- **Aufteilen vs. Verteilen:** Zwei Rechengeschichten zur gleichen Aufgabe erfinden.
-- **Rest-Detektive:** Sachaufgaben, bei denen der Rest unterschiedlich zu deuten ist (aufrunden, abrunden, übrig).
-- **Rest-Geschichten:** Zu jeder Aufgabe mit Rest eine Geschichte erfinden (Was geschieht mit dem Rest?).
-- **Divisions-Domino:** Aufgabe und Ergebnis in Dominoform.
-- **Teilen im Alltag:** Pizza, Schulbrot, Gruppen für Sport bilden – wo kommt Teilen vor?
-- **Aufgabenfamilien-Poster:** Eine Mal- und die zugehörigen Geteiltaufgaben auf Plakaten sammeln.
-- **Verpackungsspiel:** Mit Eierkartons und Schachteln Aufteilen-Situationen nachbauen.
-- **Division am Hunderterfeld:** Wie oft passt 6 in 54? Springen am Hunderterfeld.
+### Aus PIKAS [[pkarsv 45, 47]] [[pka1d1 1, 4–5]] [[pkaw100dv 1]] [[pkaw100dd 1]]
+- **Aufteilen und Verteilen nachspielen:** Situationen zum Aufteilen und Verteilen nachspielen, zeichnen und in einer Rechnung notieren, z. B. 24 Kinder stellen sich in 3er-Gruppen auf (aufteilen) oder 36 Karten werden an Hanna, Noah, Isabel und Leon verteilt (verteilen); dabei (verschiedene) mögliche Vorgehensweisen besprechen.
+- Verteil- und Aufteilsituationen mit Alltagsmaterialien (z. B. Erbsen, Legosteine, Bauklötze etc.) nachspielen.
+- Divisionsaufgaben mit Material darstellen (z. B. mit Plättchen im 100er-Feld) und die Handlung sprachlich begleiten; Beziehungen zwischen Multiplikations- und Divisionsaufgaben am Punktefeld darstellen und beschreiben.
+- **Einsdurcheins-Kartei:** Kernaufgaben und ihre Tauschaufgaben, Aufgaben zum Ableiten von Kernaufgaben, umgekehrte Quadratzahlaufgaben, Verdopplungs- und Halbierungsaufgaben, Nachbaraufgaben, Aufgaben zum Konstanzgesetz des Quotienten (16 : 4 = 8 : 2) und gemischte Aufgaben. [[mat pka1d1k:1]]
+- **Mal-Durch-Sonnen** zeichnen lassen, darüber reden: „Bei welcher Sonnen-Aufgabe findest du schnell viele Möglichkeiten, bei welcher nicht?“
+- Zu vorgegebenen Aufgaben (wie z. B. 5 · 6) andere Aufgaben finden, bei denen 5 · 6 hilft (z. B. 30 : 5; 30 : 6).
+- Divisionsaufgaben des 1:1 sortieren (z. B. in individuell einfache und schwierige Aufgaben), über die Sortierung sprechen und Kernaufgaben identifizieren.
+- **Standortbestimmung „Geschickte Division“:** Umkehraufgaben und Nachbaraufgaben von Aufgaben mit Ergebnis 2, 5 und 10 nutzen. [[mat pkagds:1]]
+
+### Weitere Ideen
+- **Rest-Detektive:** Sachaufgaben, bei denen der Rest unterschiedlich zu deuten ist (ein Auto mehr, Rest bleibt übrig). [[ohne Beleg]]
+- **Aufgabenfamilien-Poster:** Eine Mal- und die zugehörigen Geteiltaufgaben auf Plakaten sammeln. [[ohne Beleg]]
+- **Verpackungsspiel:** Mit Eierkartons und Schachteln Aufteilsituationen nachbauen. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Gerecht teilen:** Eine Handvoll Plättchen wird auf Teller verteilt; wer Rest übrig hat, benennt ihn.
-- **Divisions-Würfeln:** Produktzahl mit Würfeln bilden, dann die Umkehraufgabe nennen.
-- **Rest-Bingo:** Karten mit Ergebnissen und Rest („4 R 2“).
-- **Wer teilt gerecht?** Gruppen bilden in der Turnhalle: 20 Kinder in Gruppen zu 4.
-- **Geteilt-Memory:** Aufgabe und Ergebnis als Paare.
+- **Gerecht teilen:** Eine Handvoll Plättchen wird auf Teller verteilt; was übrig bleibt, wird als Rest benannt. [[ohne Beleg]]
+- **Rest-Bingo:** Karten mit Ergebnissen und Rest („4 R 2“). [[ohne Beleg]]
+- **Geteilt-Memory:** Aufgabe und Ergebnis als Paare. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Handlungen mit Material, Aufgabenfamilien, Einmaleins-Tafel; erst Aufgaben ohne Rest.
-- **Fördern:** Verteilen und Aufteilen mit Plättchen vergleichen; Umkehraufgaben nutzen.
-- **Fordern:** Teilen mit Rest, Sachaufgaben mit Resten, Divisionsketten, Teilen größerer Zahlen (360 : 4 über 36 : 4).
-- **Achtung:** Immer „Wie viel in jeder Gruppe?“ und „Wie viele Gruppen?“ unterscheiden lassen.
+- **Beobachten:** Inwiefern ist das Kind in der Lage, zueinander passende Multiplikations- und Divisionsaufgaben zu benennen und Divisionsaufgaben mit Hilfe der Umkehraufgaben zu lösen? [[pkarsv 47]]
+- **Ablösung vom Material:** Wurde ausreichend mit dem Material operiert, sollte eine schrittweise Ablösung von diesem stattfinden, sodass die Handlungen zunehmend mental stattfinden können. [[pka1d1 2]]
+- **Fordern:** Teilen mit Rest, Sachaufgaben mit Resten, Teilen größerer Zahlen (360 : 4 über 36 : 4). [[ohne Beleg]]
+- **Achtung:** Immer „Wie viele in jeder Gruppe?“ und „Wie viele Gruppen?“ unterscheiden lassen. [[ohne Beleg]]
 
 ## Wortschatz
-- teilen, dividieren: gerecht aufteilen oder verteilen
+- teilen, dividieren: aufteilen oder verteilen
+- aufteilen: Gruppengröße ist bekannt, gesucht ist die Anzahl der Gruppen
+- verteilen: Anzahl der Gruppen ist bekannt, gesucht ist die Größe jeder Gruppe
 - Quotient: Ergebnis einer Geteiltaufgabe
 - Dividend: Zahl, die geteilt wird
 - Divisor: Zahl, durch die geteilt wird
 - Rest: was beim Teilen übrig bleibt
-- verteilen, aufteilen: zwei Vorstellungen vom Teilen
-- Umkehraufgabe: die Mal- zur Geteiltaufgabe
-- teilbar: Ohne Rest teilen möglich
-- Aufgabenfamilie: Zusammenhängende Mal- und Geteiltaufgaben
+- Umkehraufgabe: die Malaufgabe zur Geteiltaufgabe (24 : 8 = 3, denn 3 · 8 = 24)
 
 ## Bücher und Medien
-- PIKAS: „Division – Grundvorstellungen aufbauen“
-- *Das Zahlenbuch 2/3* (Klett)
+- PIKAS-Unterrichtsseiten „Division verstehen“ (pikas.dzlm.de/node/1562) und „Sicher im 1:1“ (node/1556)
+- KIRA (kira.dzlm.de/151) – Schülerlösungen zur Multiplikation und Division

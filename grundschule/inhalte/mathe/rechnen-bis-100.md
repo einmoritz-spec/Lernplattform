@@ -5,35 +5,72 @@ klassen: 2
 kurz: Rechenstrategien im Hunderterraum: schrittweise, stellenweise, Hilfsaufgabe, Rechenstrich.
 lehrplan: lsa-m12-rechnen, he-m-zahl, th26-m-3, th10-m-5, kmk-m-zo2
 bild: mathe/rechenstrich.svg
+buch: pkarsv 40–43 | pkabk 12–13 | pkahah 1–3 | pkahap 1–4 | pkahsh 1–3 | pkahsp 1 | pkaw100ha 1 | pkaw100hs 1
 werkzeug: rechnen:plusminus100
-schlagworte: Rechenstrich, schrittweise, stellenweise, Hilfsaufgabe, ergänzen, halbschriftlich, Rechenwege
+schlagworte: Rechenstrich, schrittweise, stellenweise, Hilfsaufgabe, vereinfachen, ergänzen, halbschriftlich, Rechenwege, Zahlenblick, Aufgabenblick
 ---
 ## Sachinfo
-Im Hunderterraum lernen Kinder **halbschriftliche Strategien**. Sie notieren Zwischenschritte, rechnen aber im Kopf. Ziel ist die **flexible Wahl** des Rechenwegs je nach Aufgabe.
+### Addieren und Subtrahieren im Hunderterraum [[pkarsv 40, 42]]
+Im 2. Schuljahr bildet das additive Rechnen im Hunderterraum einen zentralen Lerninhalt. Auch hier gilt: Die Lernenden sollen sicher rechnen können. Und die beste Voraussetzung dafür ist, dass diese Sicherheit auf einer tragfähigen Verstehens- und Vernetzungsgrundlage erworben wird.
 
-### Rechenstrategien statt Rechenregeln
-Gute Rechner wählen den Weg, der zur Aufgabe passt:
-- **Schrittweise:** 47 + 25 → 47 + 20 + 5
-- **Stellenweise** (Stellenwerte getrennt): 45 + 34 → 40 + 30 = 70, 5 + 4 = 9, zusammen 79
-- **Hilfsaufgabe:** 49 + 25 = 50 + 25 − 1
-- **Vereinfachen** (gegensinniges Verändern): 46 + 29 = 45 + 30; 48 + 26 = 50 + 24
-- **Ergänzen** bei der Subtraktion: 82 − 78 → von 78 bis 82 sind es 4
+Voraussetzung zur Entwicklung nicht zählender Rechenstrategien ist das Vorhandensein von Vorkenntnissen, im Einzelnen …
+1. auswendig gewusste Aufgaben,
+2. Kennen und Nutzen von Rechengesetzen,
+3. tragfähiges Operationsverständnis,
+4. tragfähiges Stellenwertverständnis (im größeren Zahlenraum) und
+5. Zahlen- bzw. Aufgabenblick.
+
+Ein bloßes, verständnisarmes und daher nicht sinnvolles Auswendiglernen funktioniert beim Rechnen im 100er-Raum (und darüber hinaus) nicht, weil es viel zu viele Aufgaben gibt.
+
+### Halbschriftliche Hauptstrategien [[pkahah 1]] [[pkahsh 1]] [[pkarsv 40]]
+Das zentrale Kennzeichen des halbschriftlichen Rechnens ist das Zerlegen von Aufgaben in leichtere Teilaufgaben. Einzelne Rechenschritte werden notiert, bis am Schluss das Ergebnis ermittelt ist. Bei den halbschriftlichen Rechenstrategien wird kein Rechenweg verbindlich vorgegeben, es gibt aber Hauptstrategien, an denen sich die einzelnen Vorgehensweisen orientieren (je nach Literatur wird zwischen 3 und 6 Hauptstrategien unterschieden).
+
+| Strategie | Addition | Subtraktion |
+|---|---|---|
+| Schrittweise | Ein Summand wird (stellengerecht) zerlegt und schrittweise addiert. | Der Subtrahend wird (stellengerecht) zerlegt und schrittweise abgezogen. |
+| Stellenweise | Beide Summanden werden stellengerecht zerlegt und die identischen Stellenwerte miteinander addiert. Die Teilergebnisse werden anschließend addiert. | Minuend und Subtrahend werden stellengerecht zerlegt und die Stellenwerte voneinander subtrahiert. Ist ein Wert im Minuenden kleiner als im Subtrahenden, können Probleme auftreten. |
+| Hilfsaufgabe | Ergebnis der leichter zu rechnenden Aufgabe wird im zweiten Schritt korrigiert. | Ergebnis der leichter zu rechnenden Aufgabe wird im zweiten Schritt korrigiert. |
+| Vereinfachen | Konstanzgesetze werden ausgenutzt, indem Summanden gegensinnig verändert werden. | Konstanzgesetz der Differenz wird ausgenutzt, indem Minuend und Subtrahend gleichsinnig verändert werden. |
+| Ergänzen | – | Wenn Minuend und Subtrahend nah beieinander liegen, ist es einfacher, additiv zu rechnen. |
+
+Beispiel 38 + 13: stellenweise 30 + 10 = 40, 8 + 3 = 11, 40 + 11 = 51; schrittweise 38 + 10 = 48, 48 + 3 = 51; Hilfsaufgabe 40 + 13 = 53, 53 − 2 = 51.
+
+### Zahlen- und Aufgabenblick [[pkarsv 42]]
+Unter Zahlen- bzw. Aufgabenblick versteht man die Fähigkeit, zu entscheiden, ob sich eine bestimmte Rechenstrategie für eine bestimmte Aufgabe mit bestimmten Zahlenwerten eignet. Erst eine Zahl wie 100 zu addieren und dann wieder etwas zu subtrahieren, ist eine gute Strategie, wenn z. B. 98 zu addieren ist, aber nicht, wenn plus 73 zu rechnen ist. So können die Aufgaben nach ihrer Eignung für bestimmte Strategien sortiert werden, wobei es nicht auf das Ausrechnen ankommt, sondern ‚nur’ auf die Aufgabenmerkmale.
+
+### Nicht jede Strategie für jedes Kind [[pkarsv 40]] [[pkabk 13]]
+Es ist nicht das Ziel des Unterrichts, dass jedes Kind jede Aufgabe gemäß aller Hauptstrategien berechnen können soll. Das bedeutet aber nicht, dass die Vermittlung einer einzigen Vorgehensweise angestrebt wird. Die Lernenden sollten unterschiedliche Wege angeboten bekommen und dann ihren Weg wählen, um die Aufgabe richtig lösen zu können. Für manche Kinder bedeutet das, dass sie im Endeffekt jede Aufgabe mit ‚ihrer‘ verständnisbasiert erworbenen Strategie angehen.
+
+Das benötigte Sprachmaterial (Einer, Zehner, darlegen, zusammenlegen, zerlegen, plus, etc.) sollte gemeinsam erarbeitet und in einem Sprachspeicher festgehalten werden. [[mat pkahas:1]]
+
+### Zählendes Rechnen im Hunderterraum [[pkarsv 40]]
+Es gibt Kinder, die solche Aufgaben nicht rechnend lösen. Die Verfestigung des zählenden Rechnens über den Anfang des 2. Schuljahres hinaus stellt eines der Hauptmerkmale von Schülerinnen und Schülern dar, die Schwierigkeiten im Mathematikunterricht haben. Das zählende Rechnen erschwert das Erkennen von Zahlstrukturen, also von Zusammenhängen zwischen Aufgaben.
+
+### Zentrale Unterrichtsziele [[pkaw100ha 1]] [[pkaw100hs 1]]
+Das Kind ist in der Lage, …
+- Additionsaufgaben mit verschiedenen halbschriftlichen Rechenwegen zu lösen (z. B. Schrittweises Rechnen, Stellenweise Rechnen und Hilfsaufgabe).
+- Subtraktionsaufgaben mit verschiedenen halbschriftlichen Rechenwegen zu lösen (z. B. Schrittweises Rechnen, Stellenweise Rechnen, Hilfsaufgabe und Ergänzen).
+- Rechenwege auf verschiedene Weisen darzustellen und zu beschreiben (z. B. am Rechenstrich, mit Würfelmaterial und der Punkt-Strich-Darstellung).
+- halbschriftliche Additions- und Subtraktionsaufgaben stellengerecht zu notieren.
+- vorteilhafte Rechenwege für Aufgaben auszuwählen und dies zu begründen.
 
 ### Der Rechenstrich
-Der **Rechenstrich** ist ein leerer Zahlenstrahl ohne Maßstab. Auf ihm notieren Kinder ihre Sprünge: Zehner und Einer, Rückwärtssprünge, Ergänzungen. Er ist keine Rechenmaschine, sondern ein Notierwerkzeug, das **eigene Denkwege** sichtbar macht, und eignet sich besonders gut zum Vergleichen verschiedener Strategien.
+Der **Rechenstrich** ist ein leerer Zahlenstrahl ohne Maßstab. Auf ihm notieren Kinder ihre Sprünge: Zehner und Einer, Rückwärtssprünge, Ergänzungen. Er ist ein Notierwerkzeug, das eigene Denkwege sichtbar macht, und eignet sich gut zum Vergleichen verschiedener Strategien. [[ohne Beleg]]
 
 ### Überschlagen und Kontrollieren
-Kinder sollen Ergebnisse **überschlagen** (47 + 25 ≈ 50 + 25 = 75) und überprüfen („Es müssen mehr als 70 sein“). Das beugt Flüchtigkeitsfehlern und Stellenwertfehlern (47 + 25 = 612) vor.
+Kinder sollen Ergebnisse **überschlagen** (47 + 25 ≈ 50 + 25 = 75) und überprüfen („Es müssen mehr als 70 sein“). Das hilft, Stellenwertfehler (47 + 25 = 612) zu entdecken. [[ohne Beleg]]
 
-### Gute Aufgaben
-**Aufgabenfamilien**, **Zahlenmauern**, **Rechendreiecke** und **Zahlenketten** üben das Rechnen in zusammenhängenden Zusammenhängen, in denen Muster entdeckt werden können („Was passiert, wenn ich beide Zahlen um 1 erhöhe?“).
-
-> Stellenweises Rechnen bei Minus mit Übergang (52 − 27) führt oft zu Fehlern. Schrittweise oder Ergänzen ist sicherer.
+> Stellenweises Rechnen bei Minus mit Übergang (52 − 27) führt leicht zu Fehlern: Ist ein Wert im Minuenden kleiner als im Subtrahenden, können Probleme auftreten.
 
 ## Typische Fehler
-- Bei 52 − 27 stellenweise: 50 − 20 = 30, 2 − 7 = 5 (falsch, „kleinere von größerer“).
-- Bei Hilfsaufgaben wird falsch korrigiert (45 + 29 = 45 + 30 + 1).
-- Zehnerübergang im Einerbereich wird vergessen (38 + 5 = 33).
+### Aus PIKAS [[pkarsv 40]] [[pkahsh 3]]
+- Zählfehler beim Weiterzählen (38 + 13): Beginn bei 38 statt 39; Auslassen von ‚Schnapszahlen‘; Instabilität der Zahlwortreihe; Abbrechen der Zahlwortreihe.
+- Einzelne Rechenschritte werden vergessen oder nicht konsequent der gewählten Strategie entsprechend umgesetzt (z. B. Vermischung stellenweise und schrittweise); das Endergebnis wird nicht notiert oder fehlerhaft aus den Zwischenergebnissen ermittelt.
+
+### Weitere
+- Bei 52 − 27 stellenweise: 50 − 20 = 30, 2 − 7 wird als 7 − 2 = 5 gerechnet („kleinere von größerer“). [[ohne Beleg]]
+- Bei Hilfsaufgaben wird in die falsche Richtung korrigiert (45 + 29 = 45 + 30 + 1). [[ohne Beleg]]
+- Der Zehnerübergang wird vergessen (38 + 5 = 33). [[ohne Beleg]]
 
 ## Für Kinder
 Bei **45 + 34** kannst du erst die Zehner dazurechnen und dann die Einer: 45 + 30 = 75, dann 75 + 4 = **79**.
@@ -47,49 +84,55 @@ Bei **45 + 29** ist ein Trick praktisch: Rechne **+ 30** und nimm dann **1 weg**
 - ★ 34 + 20, 56 + 30, 78 − 40, 91 − 50 => 54, 86, 38, 41
 - ★ 43 + 25, 61 + 37, 87 − 24, 59 − 36 => 68, 98, 63, 23
 - ★ 38 + 5, 47 + 6, 52 − 4, 71 − 3 => 43, 53, 48, 68
+- ★★ 27 + 5, 37 + 5, 47 + 5. Was fällt dir auf? => 32, 42, 52 – immer 10 mehr
 - ★★ 47 + 36, 58 + 27, 73 − 28, 92 − 45 => 83, 85, 45, 47
 - ★★ Rechne mit Hilfsaufgabe: 36 + 19, 64 − 29 => 36 + 20 − 1 = 55; 64 − 30 + 1 = 35
 - ★★ Ergänze bis 100: 63, 48, 91, 27 => 37, 52, 9, 73
 - ★★ Im Bus sind 48 Plätze. 29 sind besetzt. Wie viele sind frei? => 19
-- ★★★ Finde den Fehler: 63 − 27 = 44. => Einer 3 − 7 wurde als 7 − 3 gerechnet. Richtig: 36
+- ★★★ Finde den Fehler: 63 − 27 = 44. => Bei den Einern wurde 7 − 3 statt 3 − 7 gerechnet. Richtig: 36
 - ★★★ Setze die Ziffern 2, 4, 6, 8 so in ☐☐ + ☐☐ ein, dass das Ergebnis möglichst groß ist. => 84 + 62 = 146 (oder 82 + 64), größter Wert 146
 - ★★★ Welche Aufgaben rechnest du mit welchem Weg? 50 − 48, 67 + 19, 35 + 42 => Ergänzen; Hilfsaufgabe; stellenweise oder schrittweise
 
 ## Unterrichtsideen
-- **Rechenwege-Galerie:** Eine Aufgabe, viele Lösungswege – Kinder hängen ihre Rechenstriche aus und vergleichen.
-- **Strategie-Detektive:** Aufgabenkarten sortieren: Bei welcher hilft eine Hilfsaufgabe?
-- **Einkaufen bis 1 €:** Mit Spielgeld und Preisschildern bis 100 ct rechnen.
-- **Rechenweg-Ausstellung:** Zu einer Aufgabe werden verschiedene Rechenwege gesammelt und an der Wand verglichen.
-- **Rechenkonferenz:** Kinder erklären sich in Kleingruppen ihre Wege und einigen sich auf den schnellsten.
-- **Fehlerdetektive:** Aufgaben mit absichtlichen Fehlern (z. B. 35 + 28 = 513) – Fehler finden, erklären, verbessern.
-- **Rechentheater:** Eine Aufgabe wird mit Spielgeld, Plättchen oder Körpern gespielt.
-- **Einkaufszettel:** Mit Preislisten (Euro und Cent) rechnen, wie viel Geld in der Börse bleibt.
-- **Rechenstrich-Tagebuch:** Jeden Tag eine Aufgabe auf einem Rechenstrich zeigen.
-- **Zahlenmauern selber bauen:** Kinder bauen Mauern, die genau 100 oben ergeben.
+### Aus PIKAS [[pkarsv 41, 43]] [[pkahap 2–4]] [[pkaw100ha 1]]
+- **Rechenstrategien entwickeln:** Die Lehrkraft stellt zwei Additionsaufgaben im Plenum und sammelt Ideen, diese zu lösen und anschaulich darzustellen. Sie wählt Aufgaben, die einen geschickten Rechenweg nahelegen, z. B. ein Summand liegt nah am nächsten Zehner. Die Kinder werden ermuntert, ihrem Rechenweg einen Namen zu geben. [[mat pkahaa:1]]
+- **Rechenstrategien nachvollziehen und anwenden:** Jeweils eine Rechenstrategie (Schrittweise, Stellenweise, Hilfsaufgabe) steht im Vordergrund. „Schau dir die Rechenstrategie von … an.“ „Wie können wir diese Strategie mit Material darstellen?“
+- **Rechenstrategien flexibel einsetzen:** Die Namen der Strategien stehen als Überschriften an der Tafel; Aufgaben werden ihnen begründet zugeordnet, zunächst ohne sie auszurechnen.
+- **Mathekonferenz:** Zusammenschluss von Kindern in heterogenen Kleingruppen zur Präsentation und Reflexion von individuellen Lösungswegen. „Welche Vor- und Nachteile gibt es für die verschiedenen Rechenwege?“
+- **Operative Serien** nutzen, um Aufgabenbeziehungen zu erkennen (27 + 5, 37 + 5, 47 + 5 etc.); jeweils eine leichtere und eine schwierigere Aufgabe vorgeben (z. B. 37 + 10 und 37 + 15).
+- Rechenstrategien gemeinsam erarbeiten (nicht mehr als eine pro Unterrichtsstunde) und ihnen einen gemeinsam vereinbarten Namen geben. [[mat pkahas:1]]
+- Die Lernenden drei Aufgaben erfinden lassen, die sich für eine bestimmte Strategie gut (oder nicht gut) eignen, und dies begründen lassen.
+- Darüber sprechen, was eine gute Beschreibung eines Rechenweges ausmacht, so dass andere diesen auch nachvollziehen können.
+- Rechenwege anderer nachvollziehen und auf weitere Aufgaben übertragen (z. B. „Rechne wie…“).
+- **Standortbestimmung „Halbschriftliche Subtraktion“** vor Beginn der Unterrichtsreihe. [[mat pkahss:1]]
+
+### Weitere Ideen
+- **Rechenwege-Galerie:** Eine Aufgabe, viele Lösungswege – Kinder hängen ihre Rechenstriche aus und vergleichen. [[ohne Beleg]]
+- **Einkaufen bis 1 €:** Mit Spielgeld und Preisschildern bis 100 ct rechnen. [[ohne Beleg]]
+- **Fehlerdetektive:** Aufgaben mit absichtlichen Fehlern (z. B. 35 + 28 = 513) – Fehler finden, erklären, verbessern. [[ohne Beleg]]
+- **Zahlenmauern selber bauen:** Kinder bauen Mauern, die genau 100 oben ergeben. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Hunderter-Wettlauf:** Auf dem Hunderterfeld ziehen Spielfiguren, die Aufgabenkarten bestimmen die Schritte.
-- **Rechen-Domino:** Aufgaben und Ergebnisse passen aneinander.
-- **Rechenkette mit Würfeln:** Das Ergebnis der Kette wird mit Zahlen bis 100 fortgeführt.
-- **Zielzahl 100:** Mit zwei Würfeln erwürfelte Zahlen werden addiert; wer genau 100 trifft, gewinnt.
-- **Zahlenmauer-Rätsel:** Eine Mauer mit zwei Lücken, Partner löst.
-- **Memory mit Rechenwegen:** Aufgabe und passender Rechenstrich zusammen.
+- **Rechen-Domino:** Aufgaben und Ergebnisse passen aneinander. [[ohne Beleg]]
+- **Zielzahl 100:** Mit zwei Würfeln erwürfelte Zahlen werden addiert; wer genau 100 trifft, gewinnt. [[ohne Beleg]]
+- **Memory mit Rechenwegen:** Aufgabe und passender Rechenstrich zusammen. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Hunderterfeld, Rechenstrich vorgezeichnet, Zehnerstangen; Aufgaben ohne Zehnerübergang zuerst; Strategie-Karte (Plakat) im Klassenraum.
-- **Fördern:** Die Rechenwege am Rechenstrich festhalten; Kernaufgaben (volle Zehner, Verdoppeln) nutzen; erst addieren, dann subtrahieren.
-- **Fordern:** Mehrere Wege finden, begründen, welcher am schnellsten ist; Aufgaben mit Bedingungen („Ergebnis genau 100“), Rechendreiecke mit Unbekannten.
-- **Wichtig:** Auf **Stellenwertfehler** (Zehner statt Einer addiert) achten und mit Material klären.
+- **Beobachten:** Inwiefern ist das Kind in der Lage, die benötigten Vorkenntnisse zu aktivieren, die Aufgaben sauber zu notieren, die Teilergebnisse so zu verknüpfen, dass das Endergebnis erhalten wird, und auch mit schwierigen Aufgabenanforderungen bei der Subtraktion (z. B. Einer im Subtrahenden größer als im Minuenden) angemessen umzugehen? [[pkarsv 41, 43]]
+- **Fördern:** Einen oder mehrere Rechenwege wiederholen und üben; das Vorgehen unterschiedlicher Strategien visualisieren. [[pkahsh 3]]
+- **Zahlraum anpassen:** Die Unterrichtsreihe kann mit angepasstem Zahlraum auch im 3. Schuljahr durchgeführt werden. [[pkahap 1]]
+- **Fordern:** Mehrere Wege finden, begründen, welcher am geschicktesten ist; Aufgaben mit Bedingungen („Ergebnis genau 100“). [[ohne Beleg]]
 
 ## Wortschatz
 - Rechenstrich: leerer Zahlenstrahl für Rechensprünge
+- schrittweise: eine Zahl zerlegen und in Schritten dazurechnen oder abziehen
+- stellenweise: Zehner und Einer getrennt rechnen
 - Hilfsaufgabe: leichtere Aufgabe, aus der man das Ergebnis ableitet
+- vereinfachen: beide Zahlen so verändern, dass die Aufgabe leichter wird
 - ergänzen: herausfinden, wie viel bis zu einer Zahl fehlt
-- schrittweise: erst Zehner, dann Einer dazurechnen
 - Rechenweg: Weg, wie man zu einem Ergebnis kommt
 - überschlagen: Ergebnis grob schätzen
-- Aufgabenfamilie: Aufgaben, die zusammengehören
 
 ## Bücher und Medien
-- KIRA: „Halbschriftliche Rechenstrategien“
-- PIKAS: „Flexibles Rechnen“
+- PIKAS-Unterrichtsseiten „(Halbschriftliche) Addition“ (pikas.dzlm.de/node/1559) und „(Halbschriftliche) Subtraktion“ (node/1560)
+- KIRA (kira.dzlm.de/103) – Quiz zu Rechenwegen von Kindern

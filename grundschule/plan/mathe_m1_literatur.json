@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "pkarsv",
+    "kurz": "PIKAS: Rechenschwierigkeiten vermeiden (Handreichung)",
+    "titel": "Rechenschwierigkeiten vermeiden – Hintergrundwissen und Unterrichtsanregungen für die Schuleingangsphase",
+    "autoren": "PIKAS-Team",
+    "verlag": "Ministerium für Schule und Bildung NRW, Düsseldorf",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 64,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/FOM/Handreichungen/handreichung_rechenschwierigkeiten.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen",
+      "verlag": "Tannhäuser",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/FOM/Handreichungen/handreichung_rechenschwierigkeiten.pdf"
+    }
+  },
+  {
+    "id": "pkabk",
+    "kurz": "PIKAS: Arithmetische Basiskompetenzen",
+    "titel": "Arithmetische Basiskompetenzen – Erläuterungen und Beispiele zum Orientierungsrahmen",
+    "autoren": "Götze, D.; Selter, C.",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 16,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/Dokumente/buch/handreichung-arithmetische-basiskompetenzen.pdf",
+    "lizenz": "CC BY-NC-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "autoren": [
+        "Götze, D.",
+        "Selter, C."
+      ],
+      "verlag": "Projekt PIKAS",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/Dokumente/buch/handreichung-arithmetische-basiskompetenzen.pdf"
+    }
+  },
+  {
+    "id": "pkazz",
+    "kurz": "PIKAS kompakt: Zahlzerlegung",
+    "titel": "Zahlverständnis Anfangsunterricht – Zahlzerlegung (PIKAS kompakt)",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 14,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/pikaskompakt/unterricht_guteaufgaben_pikaskompakt_anfangsunterricht_zahlzerlegung.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/gute_aufgaben/pikaskompakt/unterricht_guteaufgaben_pikaskompakt_anfangsunterricht_zahlzerlegung.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkazzh",
+    "kurz": "PIKAS: Zahlen zerlegen – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Zahlen zerlegen – Zahlraum bis 20",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenzerlegen_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenzerlegen_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkazzs",
+    "kurz": "PIKAS: Zahlen zerlegen – Standortbestimmung",
+    "titel": "Standortbestimmung: Zahlen zerlegen – Zahlraum bis 20",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 12,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenzerlegen_sob.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenzerlegen_sob.pdf"
+    }
+  },
+  {
+    "id": "pkaib10",
+    "kurz": "PIKAS kompakt: Blitzblickkartei „Immer 10“",
+    "titel": "Blitzblickkartei „Immer 10“",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 12,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/lernen-auf-distanz/lad-blitzblickkartei-immer10.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/lernen-auf-distanz/lad-blitzblickkartei-immer10.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkazlh",
+    "kurz": "PIKAS: Zählen – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Zählen – Zahlraum bis 20 (mündlich)",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zaehlen_hr_muendlich.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zaehlen_hr_muendlich.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkazdh",
+    "kurz": "PIKAS: Zahlen darstellen – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Zahlen darstellen – Zahlraum bis 20",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlendarstellen_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlendarstellen_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkazvh",
+    "kurz": "PIKAS: Zahlen vergleichen – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Zahlen vergleichen – Zahlraum bis 20",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenvergleichen_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenvergleichen_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkazoh",
+    "kurz": "PIKAS: Zahlen ordnen – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Zahlen ordnen – Zahlraum bis 20",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenordnen_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenordnen_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkazsh",
+    "kurz": "PIKAS: Zahlen schnell sehen – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Zahlen schnell sehen – Zahlraum bis 20 (mündlich)",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenschnellsehen_hr_muendlich.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_zahlenschnellsehen_hr_muendlich.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkazwf",
+    "kurz": "PIKAS: Zwanzigerfeld zum Ausschneiden",
+    "titel": "Zwanzigerfeld zum Ausschneiden (Lernen auf Distanz)",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/lernen-auf-distanz/lad-zwanzigerfeld-zum-ausschneiden.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/lernen-auf-distanz/lad-zwanzigerfeld-zum-ausschneiden.pdf"
+    }
+  },
+  {
+    "id": "pka11b",
+    "kurz": "PIKAS: 1+1 richtig üben – Basisinfos",
+    "titel": "Basisinfos: 1+1 richtig üben",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/1plus1_richtig_ueben/Basisinfos/H3_UM_Basisinfo_1plus1_Karten.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/1plus1_richtig_ueben/Basisinfos/H3_UM_Basisinfo_1plus1_Karten.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pka11u",
+    "kurz": "PIKAS: 1+1 richtig üben – Übersichtstabelle",
+    "titel": "Einspluseins richtig üben – Übersicht über die Aufgaben",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/1plus1_richtig_ueben/Basisinfos/H3_UM_Uebersicht_1plus1_Karten_Tabelle.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/1plus1_richtig_ueben/Basisinfos/H3_UM_Uebersicht_1plus1_Karten_Tabelle.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pka11v",
+    "kurz": "PIKAS: 1+1-Kartensatz I – Verdopplungsaufgaben",
+    "titel": "1+1-Kartensatz I: Verdopplungsaufgaben",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/1plus1_richtig_ueben/Kartensatz_1/H3_UM_1plus1_Karten_1_Verdopplung_10_rot.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/1plus1_richtig_ueben/Kartensatz_1/H3_UM_1plus1_Karten_1_Verdopplung_10_rot.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pka11t",
+    "kurz": "PIKAS: Aufgabenbeziehungen an der Einspluseinstafel",
+    "titel": "„Wenn 6 + 6 gleich 12 ergibt, dann gibt 7 + 6 = 13“ – Aufgabenbeziehungen an der Einspluseinstafel erkennen und nutzen",
+    "autoren": "Verboom, L.",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/IM/Informationstexte/h3_aufgabenbeziehungen_einspluseinstafel_200411.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "autoren": [
+        "Verboom, L."
+      ],
+      "verlag": "Projekt PIKAS",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/IM/Informationstexte/h3_aufgabenbeziehungen_einspluseinstafel_200411.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkagah",
+    "kurz": "PIKAS: Geschickte Addition – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Geschickte Addition – Zahlraum bis 20",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_geschickteaddition_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_geschickteaddition_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkagas",
+    "kurz": "PIKAS: Geschickte Addition – Standortbestimmung",
+    "titel": "Standortbestimmung: Geschickte Addition – Zahlraum bis 20",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_geschickteaddition_sob.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_geschickteaddition_sob.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaakh",
+    "kurz": "PIKAS: Addition im Kopf – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Addition im Kopf – Zahlraum bis 20",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_additionimkopf_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_additionimkopf_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaavh",
+    "kurz": "PIKAS: Addition verstehen – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Addition verstehen – Zahlraum bis 10/20",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr10_20_additionverstehen_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr10_20_additionverstehen_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkasvh",
+    "kurz": "PIKAS: Subtraktion verstehen – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Subtraktion verstehen – Zahlraum bis 10/20",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr1020_subtraktionverstehen_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr1020_subtraktionverstehen_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkagsh",
+    "kurz": "PIKAS: Geschickte Subtraktion – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Geschickte Subtraktion – Zahlraum bis 20",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_geschicktesubtraktion_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_geschicktesubtraktion_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaskh",
+    "kurz": "PIKAS: Subtraktion im Kopf – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Subtraktion im Kopf – Zahlraum bis 20",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_subtraktionimkopf_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse1/dif_zr20_subtraktionimkopf_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pka100o",
+    "kurz": "PIKAS: Orientierung im Zahlraum bis 100 – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Orientierung im Zahlraum bis 100",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_orientierungimzahlraum_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_orientierungimzahlraum_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pka100s",
+    "kurz": "PIKAS: Orientierung im Zahlraum bis 100 – Standortbestimmung",
+    "titel": "Standortbestimmung: Orientierung im Zahlraum bis 100",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_orientierungimzahlraum_sob.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_orientierungimzahlraum_sob.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkahah",
+    "kurz": "PIKAS: Halbschriftliche Addition – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Halbschriftliche Addition – Zahlraum bis 100",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_halbschriftlicheaddition_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_halbschriftlicheaddition_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkahap",
+    "kurz": "PIKAS: Halbschriftliche Addition – Unterrichtsplanung",
+    "titel": "Unterrichtsplanung: Halbschriftliche Addition",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/halbschriftliche_addition/unterricht_zo_zr100_halbschriftlicheaddition_unterrichtsplanung.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/halbschriftliche_addition/unterricht_zo_zr100_halbschriftlicheaddition_unterrichtsplanung.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkahaa",
+    "kurz": "PIKAS: Halbschriftliche Addition – Arbeitsblätter",
+    "titel": "Arbeitsblätter: Rechenstrategien entwickeln, nachvollziehen und anwenden (halbschriftliche Addition)",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 9,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/halbschriftliche_addition/unterricht_zo_zr100_halbschriftlicheaddition_arbeitsblatt_rechenstrategieentwickeln.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/halbschriftliche_addition/unterricht_zo_zr100_halbschriftlicheaddition_arbeitsblatt_rechenstrategieentwickeln.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkahas",
+    "kurz": "PIKAS: Halbschriftliche Addition – Sprachspeicher",
+    "titel": "Sprachspeicher: Rechenwege beschreiben – Addition",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/halbschriftliche_addition/unterricht_zo_zr100_halbschriftlicheaddition_sprachspeichergesamt.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/halbschriftliche_addition/unterricht_zo_zr100_halbschriftlicheaddition_sprachspeichergesamt.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkahsh",
+    "kurz": "PIKAS: Halbschriftliche Subtraktion – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Halbschriftliche Subtraktion bis 100",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_halbschriftliche_subtraktion_handreichung.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_halbschriftliche_subtraktion_handreichung.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkahsp",
+    "kurz": "PIKAS: Halbschriftliche Subtraktion – Unterrichtsplanung",
+    "titel": "Unterrichtsplanung: Halbschriftliche Subtraktion",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/halbschriftliche_subtraktion/unterricht_zo_zr100_halbschriftlichesubtraktion_unterrichtsplanung.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/halbschriftliche_subtraktion/unterricht_zo_zr100_halbschriftlichesubtraktion_unterrichtsplanung.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkahss",
+    "kurz": "PIKAS: Halbschriftliche Subtraktion – Standortbestimmung",
+    "titel": "Standortbestimmung: Halbschriftliche Subtraktion – Zahlraum bis 100",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_halbschriftlichesubtraktion_sob.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_halbschriftlichesubtraktion_sob.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pka1x1",
+    "kurz": "PIKAS: 1·1 richtig üben – Basisinfos",
+    "titel": "Basisinfos: 1·1 richtig üben",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 2,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/1x1_richtig_ueben/Basisinfos/basisinfos_1x1_ueben.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/1x1_richtig_ueben/Basisinfos/basisinfos_1x1_ueben.pdf"
+    }
+  },
+  {
+    "id": "pka1x1k",
+    "kurz": "PIKAS: 1·1-Karten Kernaufgaben",
+    "titel": "1·1-Karten: Kernaufgaben",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/multiplikation_ueben/1x1_karten_kernaufgaben.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/multiplikation_ueben/1x1_karten_kernaufgaben.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkamdt",
+    "kurz": "PIKAS: Malaufgabe des Tages – Unterrichtsplanung",
+    "titel": "Unterrichtsplanung: Malaufgabe des Tages",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 3,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/multiplikation_verstehen/unterricht_zo_zr100_multiplikationverstehen_malaufgabedestages_unterrichtsplanung.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/multiplikation_verstehen/unterricht_zo_zr100_multiplikationverstehen_malaufgabedestages_unterrichtsplanung.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkamda",
+    "kurz": "PIKAS: Malaufgabe des Tages – Arbeitsblatt",
+    "titel": "Arbeitsblatt: Die Malaufgabe des Tages",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/multiplikation_verstehen/unterricht_zo_zr100_multiplikationverstehen_malaufgabedestages_arbeitsblatt.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/unterricht_neu/zahlen_und_operationen/zr_100/multiplikation_verstehen/unterricht_zo_zr100_multiplikationverstehen_malaufgabedestages_arbeitsblatt.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkamkh",
+    "kurz": "PIKAS: Multiplikation im Kopf – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Multiplikation im Kopf – Zahlraum bis 100",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_multiplikationimkopf_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_multiplikationimkopf_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkagmh",
+    "kurz": "PIKAS: Geschickte Multiplikation – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Geschickte Multiplikation – Zahlraum bis 100",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_geschicktemultiplikation_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_geschicktemultiplikation_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkagms",
+    "kurz": "PIKAS: Geschickte Multiplikation – Standortbestimmung",
+    "titel": "Standortbestimmung: Geschickte Multiplikation – Zahlraum bis 100",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_geschicktemultiplikation_sob.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_geschicktemultiplikation_sob.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pka1d1",
+    "kurz": "PIKAS: 1:1 richtig üben – Basisinfos",
+    "titel": "Basisinfos: 1:1 richtig üben",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/basisinfo_1_1_neu.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/basisinfo_1_1_neu.pdf"
+    }
+  },
+  {
+    "id": "pka1d1k",
+    "kurz": "PIKAS: Division – Kartensatz Kernaufgaben",
+    "titel": "Division: Kartensatz Kernaufgaben",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/Division%20Kartensatz%20Kernaufgaben.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/Haus_3_-_Umgang_mit_Rechenschwierigkeiten/UM/Division%20Kartensatz%20Kernaufgaben.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkagdh",
+    "kurz": "PIKAS: Geschickte Division – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Geschickte Division – Zahlraum bis 100",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_geschicktedivision_hr.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_geschicktedivision_hr.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkagds",
+    "kurz": "PIKAS: Geschickte Division – Standortbestimmung",
+    "titel": "Standortbestimmung: Geschickte Division – Zahlraum bis 100",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_geschicktedivision_sob_231112.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/dif_zr100_geschicktedivision_sob_231112.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkadkh",
+    "kurz": "PIKAS: Division im Kopf – Handreichung zur Standortbestimmung",
+    "titel": "Handreichung zur Standortbestimmung: Division im Kopf – Zahlraum bis 100",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 5,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/zr100_divisionimkopf_hr_220831.pdf",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/sites/default/files/pikasfiles/uploads/upload/Material/diagnose_und_foerderung/klasse2/zr100_divisionimkopf_hr_220831.pdf",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw20zl",
+    "kurz": "PIKAS-Webseite: Zählen (Zahlraum bis 20)",
+    "titel": "Zählen (Zahlraum bis 20) – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1628",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1628",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw20zd",
+    "kurz": "PIKAS-Webseite: Zahlen darstellen (Zahlraum bis 20)",
+    "titel": "Zahlen darstellen (Zahlraum bis 20) – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1539",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1539",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw20ss",
+    "kurz": "PIKAS-Webseite: Zahlen schnell sehen (Zahlraum bis 20)",
+    "titel": "Zahlen schnell sehen (Zahlraum bis 20) – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1540",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1540",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw20zv",
+    "kurz": "PIKAS-Webseite: Zahlen vergleichen und ordnen (Zahlraum bis 20)",
+    "titel": "Zahlen vergleichen und ordnen (Zahlraum bis 20) – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1545",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1545",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw20zz",
+    "kurz": "PIKAS-Webseite: Zahlen zerlegen (Zahlraum bis 20)",
+    "titel": "Zahlen zerlegen (Zahlraum bis 20) – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1544",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1544",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw20av",
+    "kurz": "PIKAS-Webseite: Addition verstehen (Zahlraum bis 20)",
+    "titel": "Addition verstehen (Zahlraum bis 20) – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1548",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1548",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw20sv",
+    "kurz": "PIKAS-Webseite: Subtraktion verstehen (Zahlraum bis 20)",
+    "titel": "Subtraktion verstehen (Zahlraum bis 20) – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1549",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1549",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw20pp",
+    "kurz": "PIKAS-Webseite: Sicher im 1+1",
+    "titel": "Sicher im 1+1 – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1586",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1586",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw20mm",
+    "kurz": "PIKAS-Webseite: Sicher im 1−1",
+    "titel": "Sicher im 1−1 – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1587",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1587",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw100zd",
+    "kurz": "PIKAS-Webseite: Zahlen darstellen (Zahlraum bis 100)",
+    "titel": "Zahlen darstellen (Zahlraum bis 100) – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1555",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1555",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw100sw",
+    "kurz": "PIKAS-Webseite: Stellenwerte (Zahlraum bis 100)",
+    "titel": "Stellenwerte (Zahlraum bis 100) – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1558",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1558",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw100zv",
+    "kurz": "PIKAS-Webseite: Zahlen vergleichen und ordnen (Zahlraum bis 100)",
+    "titel": "Zahlen vergleichen und ordnen (Zahlraum bis 100) – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1557",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1557",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw100ha",
+    "kurz": "PIKAS-Webseite: (Halbschriftliche) Addition (Zahlraum bis 100)",
+    "titel": "(Halbschriftliche) Addition (Zahlraum bis 100) – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1559",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1559",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw100hs",
+    "kurz": "PIKAS-Webseite: (Halbschriftliche) Subtraktion (Zahlraum bis 100)",
+    "titel": "(Halbschriftliche) Subtraktion (Zahlraum bis 100) – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1560",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1560",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw100mv",
+    "kurz": "PIKAS-Webseite: Multiplikation verstehen",
+    "titel": "Multiplikation verstehen – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1561",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1561",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw100mm",
+    "kurz": "PIKAS-Webseite: Sicher im 1·1",
+    "titel": "Sicher im 1·1 – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1588",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1588",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw100dv",
+    "kurz": "PIKAS-Webseite: Division verstehen",
+    "titel": "Division verstehen – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1562",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1562",
+      "ohneJahr": true
+    }
+  },
+  {
+    "id": "pkaw100dd",
+    "kurz": "PIKAS-Webseite: Sicher im 1:1",
+    "titel": "Sicher im 1:1 – Unterrichtsseite",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM), TU Dortmund",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/node/1556",
+    "lizenz": "CC BY-SA 4.0 · PIKAS (DZLM)",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "url": "https://pikas.dzlm.de/node/1556",
+      "ohneJahr": true
+    }
+  }
+]
