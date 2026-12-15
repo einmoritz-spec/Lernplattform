@@ -18,7 +18,7 @@ Das Buch stellt **17 Arten** vor: 5 Frösche, 4 Kröten, 1 Unke, 4 Molche, 1 Sal
 | **Frösche** | [[art Grasfrosch]], [[art Moorfrosch]], [[art Kleiner Wasserfrosch]], [[art Teichfrosch]], [[art Europäischer Laubfrosch]] | Braunfrösche, grüne Wasserfrösche, Laubfrosch mit Haftscheiben | Ballen oder Klumpen |
 | **Kröten** | [[art Erdkröte]], [[art Wechselkröte]], [[art Kreuzkröte]], [[art Knoblauchkröte]] | kräftig, warzige Haut | Schnüre (Erd-, Wechselkröte) |
 | **Unken** | [[art Gelbbauchunke]] | klein, herzförmige Pupillen, gelbschwarze Unterseite | in Pfützen und Gräben |
-| **Molche** | [[art Bergmolch]], [[art Kammmolch]], [[art Teichmolch]], [[art Fadenmolch]] | Hochzeitskleid der Männchen | einzeln eingewickelt |
+| **Molche** | [[art Bergmolch]], [[art Kammmolch]], [[art Teichmolch]], [[art Fadenmolch]] | Hochzeitskleid der Männchen | einzeln in Pflanzen eingewickelt (Berg-, Teichmolch) |
 | **Salamander** | [[art Feuersalamander]] | schwarz-gelb, an Land | Larven ins Wasser |
 
 [[tpw 120–129]]
@@ -27,7 +27,7 @@ Genauer laut Buch:
 - **Frösche:** Grasfrosch mit stumpfer Schnauze und dunklem Schläfenfleck; Moorfrosch mit spitzer Schnauze und oft hellem Rückenstreifen; Grünfrösche grün oder bronzefarben, Männchen mit Schallblasen; Laubfrosch mit Haftscheiben an Fingern und Zehen (klettert).
 - **Kröten:** Erd- und Wechselkröte mit waagrechten Pupillen, Kreuzkröte mit gelbem Rückenstreifen, Knoblauchkröte mit senkrechten Pupillen und Scheitelhöcker.
 - **Unke:** Gelbbauchunke 3–5 cm, herzförmige Pupillen, keine Ohrdrüsen.
-- **Molche und Salamander:** Männchen der Molche mit Rückenkamm und Schwanzsaum (Fadenmolch: Schwanzfaden); Berg- und Teichmolch wickeln jedes Ei einzeln in Unterwasserpflanzen ein. Beim Feuersalamander setzt das Weibchen weit entwickelte Larven ab.
+- **Molche und Salamander:** Männchen im Hochzeitskleid je nach Art mit himmelblauen Längsbändern und schwarzweißem Rückensaum (Bergmolch), Rückenkamm und Schwanzsaum (Kammmolch), gewelltem Rückenkamm (Teichmolch) oder bis zu 1 cm langem Schwanzfaden (Fadenmolch); Berg- und Teichmolch wickeln jedes Ei einzeln in Unterwasserpflanzen ein. Beim Feuersalamander setzt das Weibchen weit entwickelte Larven ab.
 - **Rekorde:** Erdkröte = größte europäische Kröte (goldene Augen); Kammmolch = größter heimischer Molch (10–18 cm); Fadenmolch = kleinster (7–9 cm); Moorfrosch = kleinster heimischer Braunfrosch (4–8 cm); Kleiner Wasserfrosch = kleinster heimischer Grünfrosch (4,5–7,5 cm). Der Teichfrosch gilt als Hybridart aus Kleinem Wasserfrosch und Seefrosch. [[tpw 120–129]]
 
 Ob Frosch und Kröte „glatte oder warzige Haut“ genau trennt, erklärt das Buch nicht; für Kinder gilt als Faustregel nur, was beim Tier steht. [[ohne Beleg]]
@@ -41,7 +41,7 @@ Die Männchen rufen (zum Teil mit **Schallblasen**), um Weibchen anzulocken. Bes
 - **Laubfrosch:** mit seiner großen Schallblase an der Kehle die **lautesten Rufe** aller heimischen Amphibien („rraa … rraa … rra“).
 - Der **Grasfrosch** hat keine Schallblasen. [[tpw 124–129]]
 
-Mit dem Fernglas sind die Schallblasen der rufenden Männchen gut zu sehen (siehe [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden)). [[tpw 51]]
+Mit dem Fernglas sind die Schallblasen der rufenden Männchen gut zu sehen (siehe [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden)). [[tpw 51]] Das Buch nennt dort auch Grasfrösche; im Artporträt hat der Grasfrosch aber keine Schallblasen – ein Widerspruch im Buch, daher besser Grünfrösche und Laubfrosch beobachten. [[tpw 126–129]]
 
 ### Vom Laich zum Frosch (Metamorphose)
 1. **Laich:** Eier im Wasser.
@@ -70,14 +70,14 @@ Für die ungefähre Regel „Kröten: Schnüre, Frösche: Ballen“ gibt das Buc
 ### Wo laichen sie? Tümpel, Teiche, Pfützen
 **Tümpel** trocknen zeitweise aus; Fische und echte Wasserpflanzen überleben dort nicht dauerhaft, aber sie sind wichtige **Laichplätze** für seltene Amphibien. Gelbbauchunken legen ihre Eier gern in wassergefüllte Fahrspuren, Bergmolche suchen häufig Tümpel auf. In **Weihern und Teichen** (Ufer) leben Amphibien neben Fischen, Vögeln und Säugetieren. Grasfrösche laichen gern in Tümpeln, Weihern und Teichen. [[tpw 16–18]]
 
-Weitere Laichorte laut Porträts: Kreuzkröte in flachen, besonnten Kleingewässern; Wechselkröte in Tümpeln und Teichen mit flachen Ufern; Fadenmolch in Tümpeln, Weihern, Pfützen und Wagenspuren; Knoblauchkröte in nährstoffreichen Stillgewässern; Bergmolch in fischfreien Kleingewässern. [[tpw 122–127]]
+Weitere Laichorte laut Porträts: Kreuzkröte in flachen, besonnten Kleingewässern; Wechselkröte in Tümpeln und Teichen mit flachen Ufern; Fadenmolch in Tümpeln, Weihern, Pfützen und Wagenspuren; Knoblauchkröte in nährstoffreichen Stillgewässern; Bergmolch in Kleingewässern (sein Lebensraum liegt in der Nähe fischfreier Gewässer). [[tpw 122–127]]
 
 ### Wanderung zum Laichgewässer
 - **Erdkröten** versammeln sich jedes Frühjahr an ihrem **Geburtsgewässer**, um sich fortzupflanzen. Auf dem Weg zu den Sommerlebensräumen entfernen sie sich bis zu **3 km** vom Laichgewässer; dabei gehen sie meist langsam.
 - **Grasfrösche** suchen im zeitigen Frühjahr, **Moorfrösche** im März oder April Gewässer zum Laichen auf (Moorfrösche nur wenige Tage).
 - **Bergmolche** laichen im Frühjahr in Kleingewässern und verlassen sie zwischen Mai und August; **Teichmolche** verlassen sie im Sommer.
 - **Kreuzkröten** sind sehr wanderfreudig.
-- Zeitpunkt der Laichwanderung ändert sich von Jahr zu Jahr: Notizen über Jahre lohnen sich. [[tpw 48]] [[tpw 122–127]]
+- Der Zeitpunkt der Laichwanderung variiert oft von Jahr zu Jahr: Notizen über Jahre lohnen sich. [[tpw 48]] [[tpw 122–127]]
 - Männliche Erdkröten umklammern in der Paarungszeit nicht nur Weibchen, sondern auch Frösche, Fische und tote Tiere. [[tpw 126–127]]
 
 ### Krötenwanderung und Schutz an der Straße

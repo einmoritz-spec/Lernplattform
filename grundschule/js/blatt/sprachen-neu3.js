@@ -83,4 +83,17 @@ Schreibe die Zahl auf die andere Art.|Write the number the other way.|Запиш
 Lea hat 45 €.|Lea has €45.|У Леї є 45 €.|لدى ليا 45 يورو.|Lea'nın 45 €'su var.|У Леи есть 45 €.|لئا ۴۵ یورو دارد.|Lea ma 45 €.|Lea are 45 €.|لیا ۴۵ یورو لري.|لیا ٤٥ یۆرۆی هەیە.|45 € li ba Lea hene.|لیا کے پاس 45 یورو ہیں۔
 Sie kauft ein Buch für 18 €.|She buys a book for €18.|Вона купує книжку за 18 €.|تشتري كتابًا بـ 18 يورو.|18 €'ya bir kitap alıyor.|Она покупает книгу за 18 €.|او یک کتاب به قیمت ۱۸ یورو می‌خرد.|Kupuje książkę za 18 €.|Ea cumpără o carte cu 18 €.|هغه په ۱۸ یورو یو کتاب اخلي.|کتێبێک بە ١٨ یۆرۆ دەکڕێت.|Ew bi 18 € pirtûkekê dikire.|وہ 18 یورو کی ایک کتاب خریدتی ہے۔
 Wie viel Geld hat sie noch?|How much money does she have left?|Скільки грошей у неї залишилося?|كم بقي معها من المال؟|Ne kadar parası kaldı?|Сколько денег у неё осталось?|چقدر پول برایش مانده است؟|Ile pieniędzy jej zostało?|Câți bani îi mai rămân?|څومره پیسې یې پاتې دي؟|چەند پارەی ماوە؟|Çiqas pere li ba wê maye?|اس کے پاس کتنے پیسے بچے ہیں؟
+Größe|Size|Розмір|الحجم|Boyut|Размер|اندازه|Wielkość|Mărime|اندازه|قەبارە|Mezinahî|سائز
+Aussehen|Appearance|Вигляд|المظهر|Görünüş|Внешний вид|ظاهر|Wygląd|Aspect|بڼه|شێوە|Xuyang|ظاہری شکل
+Lebt|Lives|Живе|يعيش|Yaşar|Живёт|زندگی می‌کند|Żyje|Trăiește|ژوند کوي|ئەژی|Dijî|رہتا ہے
+Wächst|Grows|Росте|ينمو|Büyür|Растёт|رشد می‌کند|Rośnie|Crește|وده کوي|دەڕوێت|Şîn dibe|اگتا ہے
+Frisst|Eats|Їсть|يأكل|Yer|Ест|می‌خورد|Je|Mănâncă|خوري|دەخوات|Dixwe|کھاتا ہے
+Blüte|Flower|Квітка|الزهرة|Çiçek|Цветок|گل|Kwiat|Floarea|ګل|گوڵ|Kulîlk|پھول
+Alltag|Daily life|Повсякденне життя|الحياة اليومية|Günlük yaşam|Повседневная жизнь|زندگی روزمره|Codzienne życie|Viața de zi cu zi|ورځنی ژوند|ژیانی ڕۆژانە|Jiyana rojane|روزمرہ زندگی
+Herkunft|Origin|Походження|الأصل|Köken|Происхождение|خاستگاه|Pochodzenie|Proveniență|اصلیت|بنەچە|Eslê wê|اصل
+Achtung|Warning|Увага|تنبيه|Dikkat|Внимание|توجه|Uwaga|Atenție|پاملرنه|ئاگاداری|Hişyar be|توجہ
+Wusstest du?|Did you know?|Чи знаєш ти?|هل تعلم؟|Biliyor muydun?|Знаешь ли ты?|آیا می‌دانستی؟|Czy wiesz?|Știai că?|ایا پوهېدلې؟|ئایا دەتزانی؟|Dizanî?|کیا تم جانتے ہو؟
+Das finde ich spannend|I find this exciting|Мені це цікаво|أجد هذا مثيرًا|Bunu ilginç buluyorum|Мне это интересно|این برایم جالب است|To mnie ciekawi|Mi se pare interesant|دا راته په زړه پورې ښکاري|ئەمە بە لامەوە سەرنجڕاکێشە|Ev ji min re balkêş e|مجھے یہ دلچسپ لگتا ہے
+Male das Tier.|Paint the animal.|Намалюй тварину.|ارسم الحيوان.|Hayvanı çiz.|Нарисуй животное.|حیوان را نقاشی کن.|Namaluj zwierzę.|Pictează animalul.|حیوان رسم کړه.|ئاژەڵەکە بکێشە.|Heywan xêz bike.|جانور کی تصویر بناؤ.
+Male die Pflanze.|Paint the plant.|Намалюй рослину.|ارسم النبات.|Bitkiyi çiz.|Нарисуй растение.|گیاه را نقاشی کن.|Namaluj roślinę.|Pictează planta.|ونه رسم کړه.|ڕووەکەکە بکێشە.|Nebat xêz bike.|پودے کی تصویر بناؤ.
 `;

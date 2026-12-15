@@ -10,7 +10,7 @@ schlagworte: Biber, Biberburg, Damm, Kelle, Fischotter, Bisam, Bisamratte, Nutri
 feld: wasser
 ---
 ## Sachinfo
-Das Buch stellt **12 Säugetiere** vor, die am oder im Wasser leben: neun an Binnengewässern (Biber, Bisam, Nutria, Wanderratte, Schermaus, Wasserspitzmaus, Wasserfledermaus, Fischotter, Iltis) und drei im Meer (Seehund, Kegelrobbe, Schweinswal). Alle schwimmen gut; viele tauchen. [[tpw 56–63]]
+Das Buch stellt **12 Säugetiere** vor, die am oder im Wasser leben: neun an Binnengewässern (Biber, Bisam, Nutria, Wanderratte, Schermaus, Wasserspitzmaus, Wasserfledermaus, Fischotter, Iltis) und drei im Meer (Seehund, Kegelrobbe, Schweinswal). Fast alle schwimmen und tauchen gut; die Wasserfledermaus jagt dagegen fliegend dicht über dem Wasser. [[tpw 56–63]]
 
 ### Die Tiere im Überblick
 | Gruppe | Tiere | Fressen | Buchseiten |
@@ -72,7 +72,7 @@ Etwa 5 cm lang, 24–27 cm Flügelspannweite, braungraues Rückenfell, hellgraue
 - Im Winter hält sie mehrere Monate **Winterschlaf** in frostgeschützten Höhlen und Spalten. [[tpw 60–61]]
 
 ### Wanderratte, Schermaus und Iltis
-- **Wanderratte:** 18–28 cm, kräftig, Schwanz kürzer als der Körper. Sie lebt in Wassernähe in Dörfern, Städten und im Freiland, schwimmt und taucht sehr gut, frisst alles (auch Abfälle und Aas) und lebt in Familienverbänden mit 60 Tieren oder mehr. Sie stammt ursprünglich aus Ostasien. Die kleinere Hausratte hat einen längeren Schwanz als Körper. Das Buch vermerkt, dass die Wanderratte Krankheiten übertragen kann. [[tpw 58–59]]
+- **Wanderratte:** 18–28 cm, kräftig, Schwanz kürzer als der Körper. Sie lebt in Wassernähe in Dörfern, Städten und im Freiland, schwimmt und taucht sehr gut, frisst alles (auch Abfälle und Aas) und lebt in Familienverbänden, die aus 60 oder mehr Tieren bestehen können. Sie stammt ursprünglich aus Ostasien. Die kleinere Hausratte hat einen längeren Schwanz als Körper. Das Buch vermerkt, dass die Wanderratte Krankheiten übertragen kann. [[tpw 58–59]]
 - **Schermaus:** 14–24 cm große Wühlmaus, Fell von gelbbraun bis schwarz, Ohren im Fell versteckt. Sie baut weit verzweigte Gangsysteme, taucht 30–90 Sekunden, frisst überwiegend Pflanzen und wirft **maulwurfähnliche Erdhaufen** auf. Schwimmend nutzt sie alle 4 Füße, tauchend nur die Hinterfüße. [[tpw 58–59]]
 - **Waldiltis (Iltis):** 30–48 cm langes, marderartiges Raubtier mit weißer Gesichtsmaske und weiß umrandeten Ohren. Er lebt oft in Gewässernähe, schwimmt und taucht gut, ist Einzelgänger, frisst Kleinsäuger, Reptilien, Amphibien, Vögel samt Eiern, Insekten, Schnecken und Regenwürmer. Er markiert sein Revier mit Urin und Drüsensekret. [[tpw 60–61]]
 

@@ -858,6 +858,7 @@ h4 .quelle+.quelle{margin-left:5px}
 .arb-wahl svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
 .arb-seg{display:inline-flex;border:1px solid rgba(255,255,255,.25);border-radius:8px;overflow:hidden}
 .arb-seg button{border:0;border-radius:0;font-weight:600;opacity:.75}
+.arb-pro{opacity:.7;font-size:.92em;margin-left:-4px}
 .arb-seg button.an{background:rgba(255,255,255,.16);opacity:1;font-weight:800}
 .arb-wahl .arb-los{background:var(--akzent);border-color:var(--akzent);font-weight:800}
 .arb-wahl .arb-weg{border:0;padding:5px}
