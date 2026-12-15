@@ -144,6 +144,7 @@ const VERBEN_MEHR = [
   ["weichen", "weicht", "wich", "ist", "gewichen", 0], ["wollen", "will", "wollte", "hat", "gewollt", 0], ["fechten", "ficht", "focht", "hat", "gefochten", 0],
 ];
 const V_ALLE = { ...Object.fromEntries(VERBEN_MEHR.map(v => [v[0], v])), ...V };
+AB.VERBEN_ALLE = V_ALLE;   // auch für den Wörterbuch-Baustein („Eine veränderte Form“)
 /* du-Formen, die sich nicht aus der er-Form ableiten lassen (Stamm auf -t ohne zusätzliches -t) */
 const DU_SONDER = { halten: "hältst", raten: "rätst", braten: "brätst", treten: "trittst", laden: "lädst" };
 /* trennbare Vorsilben (Verb im Satz: „er steht auf“) – um-, durch-, über-, unter-, wieder- bewusst nicht, sie sind oft untrennbar */
@@ -394,7 +395,9 @@ const WF_GWB = () => AB.quelleAus?.("gwb") ? [] : AB.WORTFELDER_GWB || [];
 const wfWoerter = (k, alle) => { const r = WF_GWB().find(x => x[0] === k); return r ? r[1].filter((w, i) => alle || r[4][i] === "1") : WORTFELDER[k] || []; };
 const wfGruppen = () => { const l = WF_GWB(); if (!l.length) return [["Wortfelder", Object.keys(WORTFELDER).map(k => [k, k])]];
   return ["Verben", "Adjektive", "Nomen", "Zeit und Häufigkeit"].map(g => [g, l.filter(r => r[3] === g).map(r => [r[0], r[0]])]).filter(g => g[1].length); };
-function wortfeldGen(d) { const ws = wfWoerter(d.wort, d.wfAlle); d.wahl = mischen(ws).slice(0, d.strahlen || 8); }
+/* eigene Auswahl der Wörter je Wortfeld (Knöpfe am Baustein); gilt nur für das Wortfeld, zu dem sie gehört */
+const wfAuswahl = d => { const alle = wfWoerter(d.wort, true); if (d.wfFeld !== d.wort || d.wfAlleV !== !!d.wfAlle || !(d.wfWahl || []).some(w => alle.includes(w))) { d.wfWahl = wfWoerter(d.wort, d.wfAlle); d.wfFeld = d.wort; d.wfAlleV = !!d.wfAlle; } return d.wfWahl.filter(w => alle.includes(w)); };
+function wortfeldGen(d) { const ws = wfAuswahl(d); d.wahl = mischen(ws).slice(0, d.strahlen || 8); }
 baustein("wortfeld", {
   name: "Wortfeld", kat: "deutsch", such: "wortfeld wortigel treffende verben sagen gehen sehen wortschatz schreiben",
   ic: "M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8",
@@ -402,7 +405,8 @@ baustein("wortfeld", {
   anw: "Finde Wörter, die besser passen.",
   f: [{ t: "katwahl", k: "wort", l: "Wortfeld", get o() { return wfGruppen(); }, gen: true },
     { t: "zahl", k: "strahlen", l: "Strahlen", min: 4, max: 12, gen: true },
-    { t: "an", k: "wfAlle", l: "Auch seltene Wörter", gen: true, wenn: () => WF_GWB().length > 0 }, { t: "an", k: "vorgeben", l: "Wörter zur Auswahl zeigen" }, { t: "wuerfel" }],
+    { t: "an", k: "wfAlle", l: "Auch seltene Wörter", gen: true, wenn: () => WF_GWB().length > 0 },
+    { t: "eigen", k: "wfWahl", l: "Wörter", wenn: () => WF_GWB().length > 0, html: d => { const an = new Set(wfAuswahl(d)); return `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="wfWahl">${wfWoerter(d.wort, true).map(w => `<button data-v="${AB.x(w)}" class="${an.has(w) ? "an" : ""}">${AB.x(w)}</button>`).join("")}</div>`; } }, { t: "an", k: "vorgeben", l: "Wörter zur Auswahl zeigen" }, { t: "wuerfel" }],
   eigen: {
     ohne: ["wort", "strahlen"],
     felder: [{ k: "eigenWF", l: "Wort in der Mitte, darunter die Wörter (je Zeile eins)", z: 8, platzhalter: "sagen", beispiel: "sagen\nrufen\nflüstern\nfragen\nantworten\nschreien\nerzählen\nmurmeln" }],

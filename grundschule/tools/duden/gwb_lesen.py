@@ -55,12 +55,22 @@ with pdfplumber.open(PDF) as pdf:
             letzte_haupt, vorige = -1, None
             for l in zeilen_der_spalte(sw):
                 t = text(l)
-                if len(t.replace(" ", "").replace("|", "")) <= 2: continue   # Buchstaben aus Bildern, Restzeichen
+                if len(t.replace(" ", "").replace("|", "")) <= 2 and not any(fett(w) for w in l): continue   # Buchstaben aus Bildern, Restzeichen (kurze fette Haupteinträge wie „ab“, „da“ bleiben)
                 # Abschnittskopf („Bo“, „Br“): ein einzelnes fettes Wort in etwas größerer Schrift
                 if len(l) == 1 and fett(l[0]) and l[0]["size"] > 10.2 and len(l[0]["text"]) <= 3: continue
                 fortsetzung = vorige is not None and (vorige["roh"].rstrip().endswith(",") or t.startswith("oder"))
-                if fortsetzung:
-                    vorige["roh"] += " " + t; continue
+                # umbrochene Zeile: beginnt eingerückt (nicht in der Rinne) und ohne fettes Wort
+                eingerueckt = vorige is not None and not any(fett(w) for w in l) and (l[0]["x0"] > rinne + 32
+                    or (vorige.get("wort") or vorige["roh"] or "").rstrip().endswith("-") and t[:1].islower()      # „Aufenthalts-“ / „genehmigung“
+                    or re.match(r"^(dich|mich|sich|ihn|ihm|ihr)\b", t) and vorige["roh"])                         # „du benimmst“ / „dich, er benahm sich“
+                if fortsetzung or eingerueckt:
+                    feld = "roh" if (vorige["roh"] or vorige["tr"] or "," in vorige.get("wort", "")) else "wort"
+                    alt = vorige[feld].rstrip()
+                    if alt.endswith("-") and t[:1].islower(): vorige[feld] = alt[:-1] + t
+                    else: vorige[feld] = alt + " " + t
+                    if feld == "wort" and "," in vorige["wort"]:
+                        w, r = vorige["wort"].split(",", 1); vorige["wort"], vorige["roh"] = w.strip(), r.strip()
+                    continue
                 # Haupteintrag: Wort vor dem ersten fetten Wort steht in der Rinne (Artikel, „sich“, „an“ …)
                 art = l[0]["text"] if len(l) > 1 and not fett(l[0]) and fett(l[1]) and l[0]["x0"] < rinne + 14 else ""
                 rest = l[1:] if art else l
@@ -90,12 +100,14 @@ def form(roh):
     return roh
 # Nachbearbeitung: Verbformen, die als eigene Zeile ohne Komma davor stehen („du verhätschelst“), gehören zur Form des Haupteintrags;
 # Spiegelschrift aus Bildern („mrutS red“) fällt weg
+SPIEGEL = {"negasretiew", "gnudn", "gnu", "solkcewz", "rebüfpok"}   # beim Prüfen gefunden (Bildtexte)
 neu, umz = [], {}
 for i, e in enumerate(eintraege):
     w = e.get("wort") or e["tr"]
     if e["haupt"] >= 0 and re.match(r"^(du|er|sie|es|ich|wir|ihr) ", w):
         h = eintraege[e["haupt"]]; h["roh"] = (h["roh"] + ", " if h["roh"] else "") + (w + (", " + e["roh"] if e["roh"] else "")); continue
     if re.search(r"[a-zäöüß][A-ZÄÖÜ]", w.replace("|", "")): continue
+    if not re.search(r"[aeiouäöüyAEIOUÄÖÜ]", w) or w in SPIEGEL or re.fullmatch(r"(\S )+\S", w): continue      # Buchstaben und Spiegelschrift aus Bildern
     umz[i] = len(neu); neu.append(e)
 for e in neu:
     if e["haupt"] >= 0: e["haupt"] = umz.get(e["haupt"], -1)
