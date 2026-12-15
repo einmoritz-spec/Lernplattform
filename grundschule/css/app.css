@@ -71,6 +71,11 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 
 .unterleiste{height:var(--unter);background:var(--akzent-hell);display:flex;align-items:stretch;padding:0 24px;gap:2px}
 .unterleiste:empty{display:none}
+/* viele Themen in einer Leiste (Themenfeld): enger, damit nichts seitlich herausläuft */
+.unterleiste.eng{padding:0 14px;gap:0}
+.unterleiste.eng a{padding:0 clamp(5px,.62vw,12px);font-size:14px}
+.unterleiste.eng .aktiv::after{left:6px;right:6px}
+.unterleiste.eng .klassen>span{display:none}
 .unterleiste a,.unterleiste button.ul{position:relative;display:flex;align-items:center;padding:0 clamp(8px,1.1vw,14px);font-size:14.5px;font-weight:600;color:var(--grau);text-decoration:none;white-space:nowrap}
 .unterleiste a:hover,.unterleiste button.ul:hover{color:var(--tinte)}
 .unterleiste .aktiv{color:var(--akzent)!important;font-weight:800}

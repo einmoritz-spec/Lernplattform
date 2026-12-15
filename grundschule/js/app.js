@@ -130,7 +130,7 @@ function kopf(fach) {
   $("#landMenue").innerHTML = Object.entries(LAENDER).map(([k, v]) =>
     `<button data-land="${k}" class="${k === Z.land ? "aktiv" : ""}">${v[0]}${k === "alle" ? "" : `<small>${v[1]}</small>`}</button>`).join("");
 }
-function unterleiste(html) { $("#unterleiste").innerHTML = html || ""; }
+function unterleiste(html, kl = "") { const u = $("#unterleiste"); u.innerHTML = html || ""; u.classList.toggle("eng", kl === "eng"); }
 function klassenWahl() {
   return `<div class="rechts klassen"><span>Klasse</span>${[1, 2, 3, 4].map(k =>
     `<button data-klasse="${k}" class="${Z.klassen.has(k) ? "an" : ""}">${k}</button>`).join("")}</div>`;
@@ -171,7 +171,7 @@ function feldKarte(f, ts) {
 }
 function feldUnterleiste(t) {
   const ts = feldThemen(t.feld), F = FELDER[t.feld];
-  unterleiste(ts.map(x => `<a href="#/thema/${x.fach}/${x.id}" class="ul-l ${x.id === t.id ? "aktiv" : ""}">${esc(F.namen[x.id] || x.titel)}</a>`).join("") + klassenWahl());
+  unterleiste(ts.map(x => `<a href="#/thema/${x.fach}/${x.id}" class="ul-l ${x.id === t.id ? "aktiv" : ""}">${esc(F.namen[x.id] || x.titel)}</a>`).join("") + klassenWahl(), ts.length > 8 ? "eng" : "");
 }
 
 /* ---------- Ansichten ---------- */
