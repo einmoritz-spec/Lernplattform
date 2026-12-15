@@ -480,6 +480,30 @@ function geruest() {
     <section class="ds-inhalt"></section>
   </div>`;
 }
+/* ---------- Start: leer oder aus einer Vorlage ---------- */
+function vorlageSvg(fmt0) {
+  /* breite Karten (z. B. ganze Zeile) nur waagerecht auf 100 mm stauchen – sonst wäre die Schrift in der Kachel unlesbar klein */
+  const f = AB.formatNormal(fmt0), k = Math.min(1, 100 / f.karte.w);
+  if (k < 1) { f.karte.w = 100; f.teile = f.teile.map(t => ({ ...t, x: t.x * k, w: t.w * k })); }
+  const c = { ...ctx(), w: f.karte.w };
+  const it = Object.fromEntries(f.spalten.filter(s0 => s0.art === "text" || s0.art === "zahl").map(s0 => [s0.k, s0.l]));
+  let svg = AB.formatRahmen(f, 1, { farbe: true });
+  for (const t of f.teile) { try { svg += t.art === "bild" ? `<rect x="${t.x}" y="${t.y}" width="${t.w}" height="${t.h}" rx="1.5" fill="#eef0ea"/>` : AB.teilZeichnen(t, f, it, c, 1, { farbe: true }); } catch { } }
+  return `<svg viewBox="-1 -1 ${f.karte.w + 2} ${f.karte.h + 2}" xmlns="http://www.w3.org/2000/svg">${svg}</svg>`;
+}
+function startZeigen() {
+  const ks = [`<button class="ds-start-k leer" data-vorlage="leer"><span class="ds-start-bild">${svgP("M12 6v12M6 12h12")}</span><b>Leer</b></button>`,
+    ...(AB.FORMAT_VORLAGEN || []).map(v => `<button class="ds-start-k" data-vorlage="${v.id}"><span class="ds-start-bild">${vorlageSvg(v.fmt)}</span><b>${esc(v.name)}</b></button>`)];
+  $(".ds-flaeche", wurzel).insertAdjacentHTML("beforeend", `<div class="ds-start"><div class="ds-start-raster">${ks.join("")}</div></div>`);
+  $(".ds-start", wurzel).addEventListener("click", e => {
+    const k = e.target.closest("[data-vorlage]"); if (!k) return;
+    const v = (AB.FORMAT_VORLAGEN || []).find(x => x.id === k.dataset.vorlage);
+    if (v) { F = formatLaden(v.fmt); F.id = uid(); F.v = 0; }
+    $(".ds-start", wurzel).remove(); zeile = 0;
+    zoomAnpassen(); alles(); inhaltZeichnen();
+  });
+}
+
 let groesseRO = null;
 function oeffnen(fmt) {
   if (wurzel) schliessen(true);
@@ -508,6 +532,7 @@ function oeffnen(fmt) {
   window.addEventListener("keydown", taste, true);
   groesseRO = new ResizeObserver(() => zoomAnpassen()); groesseRO.observe($(".ds-flaeche", wurzel));
   zoomAnpassen(); alles();
+  if (!fmt) startZeigen();
 }
 function schliessen(ohneFrage) {
   if (!wurzel) return;
