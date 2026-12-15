@@ -43,6 +43,11 @@ baustein("einmaleins", {
     { t: "eigen", k: "reihen", l: "Reihen", html: d => `<div class="ab-seg mehr raster" style="--sp:5" data-mehrliste="reihen">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(v => `<button data-v="${v}" class="${(d.reihen || []).map(String).includes(String(v)) ? "an" : ""}">${v}</button>`).join("")}</div>` },
     { t: "zahl", k: "luecken", l: "Lücken in der Tafel (%)", min: 10, max: 100, gen: true, wenn: d => d.modus === "tafel" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true, wenn: d => d.modus !== "tafel" }, { t: "wuerfel" }],
+  eigen: {
+    felder: [{ k: "eigEm", l: "Aufgaben (je Zeile eine)", z: 5, modi: ["zerlegen", "nachbar"], beispiel: "7 · 8\n6 · 9\n8 · 4\n9 · 7", platzhalter: "z. B. 7 · 8" }],
+    hinweis: "Je Zeile eine Malaufgabe, z. B. 7 · 8 (bis 10 · 10).",
+    apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigEm)) { const m = z0.replace(/\s/g, "").match(/^(\d+)[·x×*](\d+)$/i); if (!m || +m[1] < 1 || +m[1] > 10 || +m[2] < 1 || +m[2] > 10) fehl.push(z0); else ok.push([+m[1], +m[2]]); } if (ok.length) d.items = ok; return fehl; },
+  },
   gen(d) {
     const re = (d.reihen && d.reihen.length ? d.reihen : [2, 3, 4, 5, 6, 7, 8, 9, 10]).map(Number);
     if (d.modus === "tafel") { const all = []; re.slice().sort((a, b) => a - b).forEach(r => { for (let k = 1; k <= 10; k++) all.push(r + "," + k); }); d.blank = mischen(all).slice(0, Math.round(all.length * (d.luecken || 40) / 100)); return; }
@@ -138,6 +143,18 @@ baustein("zerlegen", {
   neu: () => ({ anw: "Wie viele sind versteckt? Ergänze.", modus: "box", zahl: 8, n: 6, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["box", "Schüttelbox (Deckel)"], ["tabelle", "Zerlegungstabelle"], ["fuenf", "Kraft der Fünf"]], gen: true },
     { t: "zahl", k: "zahl", l: "Zahl", min: 3, max: 20, gen: true, wenn: d => d.modus !== "fuenf" }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true, wenn: d => d.modus !== "tabelle" }, { t: "wuerfel", wenn: d => d.modus !== "tabelle" }],
+  eigen: {
+    felder: [{ k: "eigZl", l: "Zerlegungen (je Zeile eine)", z: 5, modi: ["box"], beispiel: "8 = 3 + 5\n8 = 6 + 2\n9 = 4 + 5\n7 = 1 + 6", platzhalter: "z. B. 8 = 3 + 5" },
+      { k: "eigFuenf", l: "Zahlen von 6 bis 10", z: 2, modi: ["fuenf"], beispiel: "6, 8, 9, 7, 10", platzhalter: "z. B. 6, 8, 9" }],
+    hinweis: d => d.modus === "fuenf" ? "Zahlen von 6 bis 10." : "Je Zeile: Zahl = sichtbarer Teil + versteckter Teil, z. B. 8 = 3 + 5.",
+    apply(d) {
+      const fehl = [], ok = [];
+      if (d.modus === "fuenf") for (const t of AB.eLesen.eZahlen(d.eigFuenf)) { const v = AB.eLesen.eZahl(t); if (v == null || v < 6 || v > 10) fehl.push(t); else ok.push([v, 5]); }
+      else for (const z0 of AB.eLesen.eZeilen(d.eigZl)) { const m = z0.replace(/\s/g, "").match(/^(\d+)=(\d+)\+(\d+)$/); if (!m || +m[2] + +m[3] !== +m[1] || +m[1] > 20) fehl.push(z0); else ok.push([+m[1], +m[2]]); }
+      if (ok.length) d.items = ok;
+      return fehl;
+    },
+  },
   gen(d) {
     const n = d.n || 6, z = d.zahl || 8;
     if (d.modus === "fuenf") d.items = Array.from({ length: n }, () => { const t = zufall(6, 10); return [t, 5]; });
@@ -402,6 +419,20 @@ baustein("vergleichen", {
     { t: "wahl", k: "bis", l: "Zahlenraum", o: [["20", "bis 20"], ["100", "bis 100"], ["1000", "bis 1 000"], ["10000", "bis 10 000"], ["1000000", "bis 1 Million"]], gen: true },
     { t: "wahl", k: "schritt", l: "Auf …", o: [["10", "Zehner"], ["100", "Hunderter"], ["1000", "Tausender"]], gen: true, wenn: d => ["nachbarzehner", "runden"].includes(d.modus) },
     { t: "wahl", k: "richtung", l: "Reihenfolge", o: [["auf", "kleinste zuerst"], ["ab", "größte zuerst"]], wenn: d => d.modus === "ordnen" }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    felder: [{ k: "eigVgPaar", l: "Zahlenpaare (je Zeile zwei Zahlen)", z: 5, modi: ["zeichen"], beispiel: "345 354\n78 87\n600 599\n402 402", platzhalter: "z. B. 345 354" },
+      { k: "eigVgReihe", l: "Zahlenreihen (je Zeile die Zahlen)", z: 3, modi: ["ordnen"], beispiel: "45, 54, 405, 450, 504\n89, 98, 908, 809, 890", platzhalter: "z. B. 45, 54, 405" },
+      { k: "eigVgZahl", l: "Zahlen", z: 3, modi: ["nachbar", "nachbarzehner", "runden"], beispiel: "39, 100, 245, 701", platzhalter: "z. B. 39, 245" }],
+    hinweis: d => d.modus === "zeichen" ? "Je Zeile zwei Zahlen, das Zeichen setzen die Kinder." : d.modus === "ordnen" ? "Je Zeile eine Reihe zum Ordnen." : "Zahlen mit Komma getrennt.",
+    apply(d) {
+      const fehl = [], ok = [], st = Math.max(10, +d.schritt || 10), zl = t => String(t).split(/[,;\s]+/).map(x => x.trim()).filter(Boolean).map(AB.eLesen.eZahl);
+      if (d.modus === "zeichen") for (const z0 of AB.eLesen.eZeilen(d.eigVgPaar)) { const v = zl(z0.replace(/[<>=?]/g, " ")); if (v.length !== 2 || v.includes(null)) fehl.push(z0); else ok.push(v); }
+      else if (d.modus === "ordnen") for (const z0 of AB.eLesen.eZeilen(d.eigVgReihe)) { const v = zl(z0); if (v.length < 2 || v.includes(null)) fehl.push(z0); else ok.push(v); }
+      else for (const t of AB.eLesen.eZahlen(d.eigVgZahl)) { const v = AB.eLesen.eZahl(t); if (v == null || v < 1) fehl.push(t); else ok.push(d.modus === "nachbar" ? [v] : [v, st]); }
+      if (ok.length) d.items = ok;
+      return fehl;
+    },
+  },
   gen(d) {
     const mx = +d.bis || 100, st = +d.schritt || 10, n = d.n || 8, rz = () => nz(Math.min(10, mx - 1), mx - 1), a = [];
     for (let i = 0; i < n; i++) {
@@ -435,6 +466,16 @@ baustein("ueberschlag", {
   ic: "M4 17c3-9 5-9 8 0s5 9 8 0M4 12h16",
   neu: () => ({ anw: "Überschlage erst, rechne dann genau.", op: "plus", modus: "rechnen", n: 4, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["rechnen", "Überschlagen und genau rechnen"], ["pruefen", "Passendes Ergebnis ankreuzen"]], gen: true }, { t: "wahl", k: "op", l: "Rechenart", o: [["plus", "Plus"], ["minus", "Minus"], ["mal", "Mal"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    felder: [{ k: "eigUe", l: "Aufgaben (je Zeile eine)", z: 4, beispiel: d => d.op === "mal" ? "38 · 6\n71 · 4\n49 · 8" : d.op === "minus" ? "812 − 389\n645 − 218\n930 − 471" : "387 + 412\n259 + 638\n471 + 326", platzhalter: "z. B. 387 + 412" }],
+    modusK: "modus", hinweis: d => `Je Zeile eine Aufgabe mit ${d.op === "mal" ? "·" : d.op === "minus" ? "−" : "+"} (Rechenart oben wählen).`,
+    apply(d) {
+      const fehl = [], ok = [], zeichen = d.op === "mal" ? /[·x×*]/i : d.op === "minus" ? /[-−–]/ : /\+/;
+      for (const z0 of AB.eLesen.eZeilen(d.eigUe)) { const t = z0.replace(/\s/g, ""), m = t.match(/^(\d+)(.)(\d+)$/); if (!m || !zeichen.test(m[2]) || (d.op === "minus" && +m[3] >= +m[1])) fehl.push(z0); else ok.push([+m[1], +m[3]]); }
+      if (ok.length) d.items = ok;
+      return fehl;
+    },
+  },
   gen(d) {
     const n = d.n || 4, a = [];
     for (let i = 0; i < n * 6 && a.length < n; i++) {
@@ -818,13 +859,18 @@ baustein("roemisch", {
   ic: "M5 5v14M10 5l4 14M14 5l-4 14M19 5v14",
   neu: () => ({ anw: "Schreibe als römische Zahl.", modus: "zuRoemisch", bis: "20", n: 6, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["zuRoemisch", "In römische Zahlen"], ["zuArabisch", "In unsere Zahlen"], ["gemischt", "Gemischt"]], gen: true }, { t: "wahl", k: "bis", l: "Zahlenraum", o: [["20", "bis 20"], ["100", "bis 100"], ["1000", "bis 1 000"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "wuerfel" }],
+  eigen: {
+    felder: [{ k: "eigRom", l: "Zahlen", z: 3, beispiel: "4, 9, 14, 19, 40, 99", platzhalter: "z. B. 4, 9, 14" }],
+    hinweis: "Zahlen von 1 bis 3999.",
+    apply(d) { const fehl = [], ok = []; let i = 0; for (const t of AB.eLesen.eZahlen(d.eigRom)) { const v = AB.eLesen.eZahl(t); if (v == null || v < 1 || v > 3999) fehl.push(t); else ok.push([v, d.modus === "gemischt" ? i++ % 2 : d.modus === "zuArabisch" ? 1 : 0]); } if (ok.length) d.items = ok; return fehl; },
+  },
   gen(d) {
     const mx = +d.bis || 20, n = d.n || 8, st = new Set(); let gd = 0; while (st.size < n && gd++ < 300) st.add(mx === 20 ? zufall(2, 20) : mx === 100 ? zufall(6, 99) : zufall(21, 999));
     d.items = [...st].map((v, i) => [v, d.modus === "gemischt" ? i % 2 : d.modus === "zuArabisch" ? 1 : 0]);
     d.anw = d.modus === "zuArabisch" ? "Schreibe als Zahl." : d.modus === "gemischt" ? "Schreibe die Zahl auf die andere Art." : "Schreibe als römische Zahl.";
   },
   render(d, c) {
-    const o = { fam: c.fam, size: c.size }, bh = K(c) * 1.2 + 2.5, mx = +d.bis || 20, wR = Math.max(18, txtBreite(toRom(mx === 20 ? 18 : mx === 100 ? 88 : 888), o) + 6);
+    const o = { fam: c.fam, size: c.size }, bh = K(c) * 1.2 + 2.5, mx = +d.bis || 20, wR = Math.max(18, txtBreite(toRom(mx === 20 ? 18 : mx === 100 ? 88 : 888), o) + 6, ...(d.items || []).map(([v]) => txtBreite(toRom(v), o) + 6));
     return zellen(c, d.items || [], 24 + wR + 12, ([v, rev]) => {
       const a = String(v), r = toRom(v), wa = Math.max(14, txtBreite(a, o) + 6);
       const L1 = rev ? kasten(0, 0, wa, bh, a, c, { max: c.size }) : txt(0, bh / 2 + K(c) * .35, a, { ...o, b: true }), w1 = rev ? wa : txtBreite(a, { ...o, b: true });

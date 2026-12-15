@@ -246,6 +246,27 @@ baustein("rechenschlange", {
     { t: "zahl", k: "schritte", l: "Rechenschritte", min: 2, max: 8, gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 10, gen: true }, { t: "wuerfel" }],
   gen: rsGen,
+  eigen: {
+    felder: [{ k: "eigRs", l: "Rechenschlangen (je Zeile: Startzahl und Rechenschritte)", z: 4, beispiel: "12 +5 −3 ·2\n40 :4 +6 −9\n7 ·3 +9 :5", platzhalter: "z. B. 12 +5 −3 ·2" }],
+    modusK: "aufbau", ohne: ["n", "max", "schritte", "ops"],
+    hinweis: "Startzahl, dann die Schritte mit +, −, · oder :, z. B. 12 +5 −3 ·2. Alle Zwischenergebnisse müssen ganze Zahlen ab 0 sein.",
+    apply(d) {
+      const fehl = [], ok = [], auf = d.aufbau || "vorwaerts";
+      for (const z0 of AB.eLesen.eZeilen(d.eigRs)) {
+        const t = z0.replace(/[−–]/g, "-").replace(/[x×*]/gi, "·").replace(/[\/÷]/g, ":").match(/^\s*(\d+)((?:\s*[-+·:]\s*\d+)+)\s*$/);
+        if (!t) { fehl.push(z0); continue; }
+        let v = +t[1], gut = true; const k = [v], o = [];
+        for (const [, op, w0] of t[2].matchAll(/([-+·:])\s*(\d+)/g)) { const w = +w0, sym = op === "-" ? "−" : op; v = sym === "+" ? v + w : sym === "−" ? v - w : sym === "·" ? v * w : v / w; if (!Number.isInteger(v) || v < 0 || w === 0 && sym === ":") gut = false; o.push([sym, w]); k.push(v); }
+        if (!gut || !o.length) { fehl.push(z0); continue; }
+        const m = k.length; let zs, os;
+        if (auf === "rueckwaerts") { zs = [m - 1]; os = o.map((_, i) => i); } else if (auf === "operator") { zs = k.map((_, i) => i); os = []; }
+        else if (auf === "gemischt") { zs = [0]; os = o.map((_, i) => i); } else { zs = [0]; os = o.map((_, i) => i); }
+        ok.push({ k, o, zs, os });
+      }
+      if (ok.length) d.items = ok;
+      return fehl;
+    },
+  },
   render(d, c) {
     if (!d.items) rsGen(d);
     const stellen = String(Math.max(...d.items.flatMap(it => it.k))).length, fs = Math.min(c.size, 5.6 / PT);
