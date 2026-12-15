@@ -308,7 +308,9 @@ baustein("nomen", {
   name: "Nomen", kat: "deutsch", such: "nomen substantive einzahl mehrzahl artikel der die das zusammengesetzte nomen grundwort bestimmungswort",
   ic: "M5 18V6l8 12V6M17 6h2v12",
   neu: () => ({ anw: NO_ANW.mehrzahl, modus: "mehrzahl", n: 8, items: [] }),
-  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["mehrzahl", "Einzahl und Mehrzahl"], ["artikel", "Artikel"], ["zusammen", "Zusammengesetzte Nomen"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 16, gen: true }, { t: "wuerfel" }],
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["mehrzahl", "Einzahl und Mehrzahl"], ["artikel", "Artikel"], ["zusammen", "Zusammengesetzte Nomen"]], gen: true },
+    { t: "wahl", k: "gsg", l: "Wörter", std: "", get o() { return [["", "Zufall"], ...AB.gsgOptionen("nm", "nmMZ")]; }, gen: true, wenn: d => !d.eigenAn && AB.gsgOptionen("nm", "nmMZ").length > 0 },
+    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 16, gen: true }, { t: "wuerfel" }],
   eigen: {
     felder: [{ k: "eigenMZ", l: "Nomen: „Einzahl, Mehrzahl“ (je Zeile)", z: 6, modi: ["mehrzahl"], platzhalter: "Hund, Hunde", beispiel: "Hund, Hunde\nHaus, Häuser\nKind, Kinder\nBlume, Blumen" },
       { k: "eigenART", l: "Nomen mit Artikel (je Zeile)", z: 6, modi: ["artikel"], platzhalter: "der Hund", beispiel: "der Hund\ndie Katze\ndas Haus\ndie Sonne" },
@@ -322,7 +324,13 @@ baustein("nomen", {
       return fehl;
     },
   },
-  gen(d) { standards(d, NO_ANW, d.modus || "mehrzahl"); d.items = wahlN(d.modus === "artikel" ? ART : d.modus === "zusammen" ? ZN : MZ, d.n || 8).map((r, i) => d.modus === "mehrzahl" ? [r[0], r[1], i % 4 === 3 ? 1 : 0] : r); },
+  gen(d) {
+    standards(d, NO_ANW, d.modus || "mehrzahl");
+    const gsg = AB.gsgIst(d.gsg) ? AB.gsgWahl("nm", d.gsg, d.n || 8, { mehrzahl: "nmMZ", artikel: "nmART", zusammen: "nmZN" }[d.modus || "mehrzahl"]) : null;   // Duden Grundschulgrammatik
+    AB.gsgHerkunft(d, gsg);
+    if (gsg) { d.items = gsg.items.map((r, i) => d.modus === "mehrzahl" ? [r[0], r[1], i % 4 === 3 ? 1 : 0] : r); return; }
+    d.items = wahlN(d.modus === "artikel" ? ART : d.modus === "zusammen" ? ZN : MZ, d.n || 8).map((r, i) => d.modus === "mehrzahl" ? [r[0], r[1], i % 4 === 3 ? 1 : 0] : r);
+  },
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, bh = K(c) * 1.2 + 2.5, it = d.items || [];
     if (d.modus === "artikel") { const tb = AB.kreuzTabelle(c, it.map(([w, a]) => [w, ["der", "die", "das"].indexOf(a)]), ["der", "die", "das"], { zeile: 9 }); return { h: tb.h, svg: tb.svg, br: [] }; }
@@ -354,7 +362,9 @@ baustein("steigern", {
   name: "Adjektive steigern", kat: "deutsch", such: "adjektive steigern grundform komparativ superlativ vergleichsstufe höchststufe gegensatz gegenteil eigenschaftswörter",
   ic: "M4 19l5-5 4 3 7-10M15 7h5v5",
   neu: () => ({ anw: SG_ANW.tabelle, modus: "tabelle", n: 6, items: [], gemischt: false }),
-  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tabelle", "Steigerung"], ["gegensatz", "Gegensätze"]], gen: true }, { t: "an", k: "gemischt", l: "Auch andere Formen vorgeben", gen: true, wenn: d => d.modus === "tabelle" }, { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 14, gen: true }, { t: "wuerfel" }],
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tabelle", "Steigerung"], ["gegensatz", "Gegensätze"]], gen: true }, { t: "an", k: "gemischt", l: "Auch andere Formen vorgeben", gen: true, wenn: d => d.modus === "tabelle" },
+    { t: "wahl", k: "gsg", l: "Adjektive", std: "", get o() { return [["", "Zufall"], ...AB.gsgOptionen("st")]; }, gen: true, wenn: d => d.modus === "tabelle" && !d.eigenAn && AB.gsgOptionen("st").length > 0 },
+    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 14, gen: true }, { t: "wuerfel" }],
   eigen: {
     felder: [{ k: "eigenST", l: "Adjektive (je Zeile eins, Formen werden ergänzt)", z: 7, modi: ["tabelle"], platzhalter: "schnell", beispiel: "schnell\ngroß\nalt\nkalt" },
       { k: "eigenGG", l: "Gegensätze: „groß, klein“ (je Zeile)", z: 7, modi: ["gegensatz"], platzhalter: "groß, klein", beispiel: "groß, klein\nalt, jung\nhell, dunkel" }],
@@ -366,7 +376,13 @@ baustein("steigern", {
       return fehl;
     },
   },
-  gen(d) { standards(d, SG_ANW, d.modus || "tabelle"); d.items = wahlN(d.modus === "gegensatz" ? GEGEN : ADJ, d.n || 6).map(r => d.modus === "gegensatz" ? [r[0], r[1], zufall(0, 1)] : [...r, d.gemischt ? zufall(1, 2) : 0]); },
+  gen(d) {
+    standards(d, SG_ANW, d.modus || "tabelle");
+    const gsg = d.modus !== "gegensatz" && AB.gsgIst(d.gsg) ? AB.gsgWahl("st", d.gsg, d.n || 6) : null;   // Duden Grundschulgrammatik
+    AB.gsgHerkunft(d, gsg);
+    if (gsg) { d.items = gsg.items.map(r => [...r, d.gemischt ? zufall(1, 2) : 0]); return; }
+    d.items = wahlN(d.modus === "gegensatz" ? GEGEN : ADJ, d.n || 6).map(r => d.modus === "gegensatz" ? [r[0], r[1], zufall(0, 1)] : [...r, d.gemischt ? zufall(1, 2) : 0]);
+  },
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, it = d.items || [], bh = K(c) * 1.2 + 2.5;
     if (d.modus === "gegensatz") return zellen(c, it, 78, ([a, b, rev]) => { const sh = rev ? b : a, ant = rev ? a : b, tw = txtBreite(sh, o); return { svg: txt(0, bh / 2 + K(c) * .35, sh, { ...o, b: true }) + txt(tw + 3, bh / 2 + K(c) * .35, "↔", o) + kasten(tw + 11, 0, 34, bh, ant, c), h: bh }; }, 6, 3);
@@ -404,9 +420,13 @@ baustein("konjugieren", {
   name: "Verben konjugieren", kat: "deutsch", such: "verben konjugieren personalformen ich du er sie es wir ihr grundform infinitiv beugen verbformen",
   ic: "M5 5h6M5 10h6M5 15h6M5 20h6M14 5l5 7-5 7",
   neu: () => ({ anw: KJ_ANW.tabelle, modus: "tabelle", verben: "alle", n: 4, items: [] }),
-  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tabelle", "Personalformen"], ["grundform", "Grundform finden"]], gen: true }, { t: "wahl", k: "verben", l: "Verben", o: [["alle", "Gemischt"], ["regel", "Regelmäßig"], ["unregel", "Unregelmäßig"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 14, gen: true }, { t: "wuerfel" }],
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tabelle", "Personalformen"], ["grundform", "Grundform finden"]], gen: true }, { t: "wahl", k: "verben", l: "Verben", o: [["alle", "Gemischt"], ["regel", "Regelmäßig"], ["unregel", "Unregelmäßig"]], gen: true }, { t: "wahl", k: "gsg", l: "Verben aus", std: "", get o() { return [["", "Zufall"], ...AB.gsgOptionen("kj")]; }, gen: true, wenn: d => !d.eigenAn && AB.gsgOptionen("kj").length > 0 },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 14, gen: true }, { t: "wuerfel" }],
   gen(d) {
     standards(d, KJ_ANW, d.modus || "tabelle"); const pool = (AB.VERBEN || []).filter(v => d.verben === "regel" ? v[5] : d.verben === "unregel" ? !v[5] : true);
+    const gsg = AB.gsgIst(d.gsg) ? AB.gsgWahl("kj", d.gsg, d.modus === "grundform" ? (d.n || 6) : Math.min(d.n || 3, 5), "kj", e => pool.some(v => v[0] === e[0])) : null;   // Duden Grundschulgrammatik: Verben aus dem Verb-Kapitel
+    AB.gsgHerkunft(d, gsg);
+    if (gsg) { d.items = gsg.items.map(([inf]) => { const v = pool.find(x => x[0] === inf); return [v[0], zufall(0, 5), v[1], v[5]]; }); return; }
     d.items = wahlN(pool, d.modus === "grundform" ? (d.n || 6) : Math.min(d.n || 3, 5)).map(v => [v[0], zufall(0, 5), v[1], v[5]]);
   },
   eigen: {
@@ -445,7 +465,8 @@ baustein("satzzeichen", {
   name: "Satzarten und Satzzeichen", kat: "deutsch", such: "satzzeichen satzarten punkt fragezeichen ausrufezeichen aussagesatz fragesatz aufforderungssatz komma aufzählung",
   ic: "M8 18a1 1 0 100-2 1 1 0 000 2zM16 6v7M16 17v1M5 6c0-2 5-2 5 1s-3 3-3 6",
   neu: () => ({ anw: SZ_ANW.einsetzen, modus: "einsetzen", n: 6, items: [] }),
-  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["einsetzen", "Satzzeichen einsetzen"], ["satzart", "Satzart bestimmen"], ["komma", "Kommas bei Aufzählungen"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 12, gen: true }, { t: "wuerfel" }],
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["einsetzen", "Satzzeichen einsetzen"], ["satzart", "Satzart bestimmen"], ["komma", "Kommas bei Aufzählungen"]], gen: true }, { t: "wahl", k: "gsg", l: "Sätze", std: "", get o() { return [["", "Zufall"], ...AB.gsgOptionen("sz")]; }, gen: true, wenn: d => d.modus !== "komma" && !d.eigenAn && AB.gsgOptionen("sz").length > 0 },
+    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 12, gen: true }, { t: "wuerfel" }],
   eigen: {
     felder: [{ k: "eigenSatz", l: "Sätze (je Zeile einer, Satzzeichen am Ende)", z: 6, modi: ["einsetzen", "satzart"], platzhalter: "Wo ist mein Stift?", beispiel: "Der Hund läuft durch den Garten.\nWo ist mein Stift?\nPass auf!\nMia liest ein Buch." },
       { k: "eigenKomma", l: "Sätze mit Kommas (je Zeile einer)", z: 6, modi: ["komma"], platzhalter: "Im Zoo gibt es Löwen, Elefanten und Affen.", beispiel: "Im Zoo gibt es Löwen, Elefanten, Affen und Giraffen.\nAm Montag, am Dienstag oder am Freitag hat Tim Sport.\nIch bleibe zu Hause, weil es regnet." }],
@@ -455,7 +476,13 @@ baustein("satzzeichen", {
       d.items = zeilen(d.eigenSatz).map(z => { const m = /^(.*?)\s*([.!?])?$/.exec(z); return [m[1], m[2] || "."]; }); return [];
     },
   },
-  gen(d) { standards(d, SZ_ANW, d.modus || "einsetzen"); d.items = d.modus === "komma" ? wahlN(KOMMA, Math.min(d.n || 5, 7)) : wahlN(Object.entries(SZ).flatMap(([z, a]) => a.map(s => [s, z])), d.n || 6); },
+  gen(d) {
+    standards(d, SZ_ANW, d.modus || "einsetzen");
+    /* Duden Grundschulgrammatik: Die Satzart wird hier am Satzzeichen erkannt (. Aussage, ? Frage, ! Aufforderung): Ausrufesätze und Aufforderungen mit Punkt gibt es nur beim Einsetzen, dort ohne die Aufforderungen mit Punkt (auch „!“ wäre richtig) */
+    const gsg = d.modus !== "komma" && AB.gsgIst(d.gsg) ? AB.gsgWahl("sz", d.gsg, d.n || 6, "sz", ([, z, art]) => d.modus === "satzart" ? art < 2 || (art === 2 && z === "!") : !(art === 2 && z === ".")) : null;
+    AB.gsgHerkunft(d, gsg);
+    if (gsg) { d.items = gsg.items; return; }
+    d.items = d.modus === "komma" ? wahlN(KOMMA, Math.min(d.n || 5, 7)) : wahlN(Object.entries(SZ).flatMap(([z, a]) => a.map(s => [s, z])), d.n || 6); },
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, it = d.items || [], bh = K(c) * 1.2 + 2.5;
     if (d.modus === "satzart") { const tb = AB.kreuzTabelle(c, it.map(([s, z]) => [s + z, "?!.".indexOf(z) < 0 ? 0 : [".", "?", "!"].indexOf(z)]), ["Aussage", "Frage", "Aufforderung"], { zeile: 9 }); return { h: tb.h, svg: tb.svg, br: [] }; }
