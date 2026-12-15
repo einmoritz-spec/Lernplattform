@@ -2,9 +2,7 @@
    Sie stehen bei Deutsch → Rechtschreiben in der Sammlung „Arbeitsblätter“ (Chips = die fünf Strategien des Hefts + Diktate).
    Aufgabenstellungen wörtlich aus dem Heft (Ich-Form wie dort), Wörter und Lösungen aus dem Lösungsteil S. 70–77.
    Das Heft nennt keine Klassenstufe – darum keine Klassenangabe.
-   Nicht übernommen (Aufgabe hängt an Bildern des Hefts): S. 8, 9, 13, 16, 27, 47, 51, 55, 58, 59, 69; S. 26 (Einfärben in
-   zwei Farben – Vorschlag an Moritz offen), S. 30–31 (Markieren bzw. Abtrennen im Wort – kein passender Baustein),
-   S. 36–38, 40 (Merktechniken mit Umrissen, Zetteln, Plakat, Kartei – als Methode auf der Themenseite), S. 46, 50, 56–57, 64. */
+   Nicht übernommen (Aufgabe hängt an Bildern des Hefts): S. 8, 9, 13, 16, 27, 47, 51, 55, 58, 59, 69; S. 36–38, 40 (Merktechniken mit Umrissen, Zetteln, Plakat, Kartei – als Methode auf der Themenseite), S. 46, 50, 56–57, 64. */
 (() => {
 "use strict";
 const B = "Rechtschreiben", Q = "ssf", HER = "Quelle: Duden – So schreibe ich fehlerfrei in der Grundschule";
@@ -67,6 +65,18 @@ blatt({ s: 25, titel: "b oder p, d oder t, g oder k? (S. 25)", gruppe: "Nachdenk
   { name: "Verlängerungsprobe ankreuzen", typ: "tabelle", d: tab("Ich untersuche die Wörter, verlängere sie und kreuze die geeignete Verlängerungsprobe an.", ["", "Mehrzahl bilden", "Grundform bilden", "Vergleichsstufe bilden"],
     [["rund", L, L, X], ["es klebt", L, X, L], ["der Ausflug", X, L, L], ["schräg", L, L, X], ["das Pferd", X, L, L], ["sie lag", L, X, L], ["du trägst", L, X, L], ["der Rand", X, L, L], ["sie fragte", L, X, L],
      ["wund", L, L, X], ["sie log", L, X, L], ["der Korb", X, L, L], ["lieb", L, L, X], ["grob", L, L, X], ["der Tag", X, L, L]], { align: "mitte" }) },
+] });
+blatt({ s: 26, titel: "Ein oder zwei Konsonanten? (S. 26)", gruppe: "Nachdenken", thema: "doppelkonsonant-dehnung", aufgaben: [
+  { name: "Kurz oder lang?", typ: "markieren", d: { anw: "Ich spreche die Wörter deutlich und überprüfe: Ist der betonte Vokal kurz oder lang? Ich färbe das Wort in der entsprechenden Farbe ein und ergänze die Silbenbögen.", art: "unter", liste: true,
+    text: "[r:Wolke], [r:Hütte], [b:treten], [r:Katze], [b:Schale], [r:schwimmen], [b:Ofen], [r:Schiffe], [r:trennen], [r:Tante], [r:stolpern], [b:Kabel], [r:offen], [b:Miete], [b:Regen], [b:Biene], [b:Käfer], [r:fassen], [b:blöken], [b:baden], [r:Fenster], [r:Gänse], [r:Welle], [b:Träne], [b:Hüte], [b:Flöte], [b:leben], [r:Kinder]" } },
+] });
+blatt({ s: 30, titel: "Verschiedene Wortbausteine (S. 30)", gruppe: "Nachdenken", thema: "rechtschreibstrategien", aufgaben: [
+  { name: "Wortbausteine markieren", typ: "markieren", d: { anw: "Ich zerlege die Wörter in ihre Wortbausteine. Dazu markiere ich vorangestellte Wortbausteine grün, nachgestellte blau.", art: "unter", liste: true,
+    text: "das [g:Ver]trau[b:en], [g:ver]lier[b:en], [g:ver]liebt, [g:ver]nünft[b:ig], das [g:Vor]urteil, [g:vor]wärts, die [g:Ent]täusch[b:ung], [g:ent]deck[b:en], das [g:Un]glück, [g:un]fair, die [g:An]kunft, [g:an]nehm[b:en], die [g:Ab]fahrt, [g:ab]seits, die Frei[b:heit], die Empfehl[b:ung], die Fröhlich[b:keit], mut[b:ig], ehr[b:lich], [g:ver]schwender[b:isch]" } },
+] });
+blatt({ s: 31, titel: "Verschiedene Wortbausteine (S. 31)", gruppe: "Nachdenken", thema: "rechtschreibstrategien", aufgaben: [
+  { name: "Vorangestellte Wortbausteine abtrennen", typ: "markieren", d: { anw: "Ich trenne den vorangestellten Wortbaustein mit einem Strich ab.", art: "trennen", liste: true,
+    text: "[b:Vor]rat, [b:ver]regnet, [b:aus]sprechen, [b:ab]brechen, [b:An]nahmestelle, [b:Auf]fahrt, [b:Ver]renkung, [b:be]erdigen, [b:an]nähen, [b:ver]renken, [b:an]nehmen, [b:Aus]sage, [b:Aus]stieg, [b:Ab]biegung, [b:Vor]runde, [b:ab]bremsen, [b:Ent]täuschung, [b:be]enden, [b:Be]erdigung, [b:Aus]sicht, [b:Ver]rat, [b:ab]brennen" } },
 ] });
 blatt({ s: 28, titel: "ä oder e, äu oder eu? (S. 28)", gruppe: "Nachdenken", thema: "rechtschreibstrategien", aufgaben: [
   { name: "Verwandte Wörter verbinden", typ: "zuordnen", d: { anw: "Ich untersuche jedes Wort mit ä oder äu und verbinde es mit dem verwandten Wort mit a oder au.",

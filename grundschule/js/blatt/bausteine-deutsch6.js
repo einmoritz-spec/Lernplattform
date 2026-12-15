@@ -19,10 +19,11 @@ function mkZeichen(art, x, bl, w, d, f) {
   const sw = r2(d * .075);
   if (art === "kreis") return `<ellipse cx="${r2(x + w / 2)}" cy="${r2(bl - d * .3)}" rx="${r2(w / 2 + d * .28)}" ry="${r2(d * .66)}" fill="none" stroke="${f}" stroke-width="${sw}"/>`;
   if (art === "rahmen") return `<rect x="${r2(x - d * .15)}" y="${r2(bl - d * .9)}" width="${r2(w + d * .3)}" height="${r2(d * 1.2)}" rx="${r2(d * .12)}" fill="none" stroke="${f}" stroke-width="${sw}"/>`;
+  if (art === "trennen") return `<line x1="${r2(x + w)}" x2="${r2(x + w)}" y1="${r2(bl - d * 1.2)}" y2="${r2(bl + d * .45)}" stroke="${f}" stroke-width="${sw}"/>`;   // senkrechter Strich hinter dem markierten Teil
   if (art === "streichen") return `<line x1="${r2(x - .3)}" x2="${r2(x + w + .3)}" y1="${r2(bl - d * .3)}" y2="${r2(bl - d * .3)}" stroke="${f}" stroke-width="${sw}"/>`;
   return `<line x1="${r2(x)}" x2="${r2(x + w)}" y1="${r2(bl + d * .2)}" y2="${r2(bl + d * .2)}" stroke="${f}" stroke-width="${sw}"/>`;
 }
-const MK_ANW = { unter: "Unterstreiche die gesuchten Wörter.", kreis: "Kreise die gesuchten Wörter ein.", rahmen: "Umrande die gesuchten Wörter.", streichen: "Streiche die Wörter durch, die nicht passen." };
+const MK_ANW = { unter: "Unterstreiche die gesuchten Wörter.", kreis: "Kreise die gesuchten Wörter ein.", rahmen: "Umrande die gesuchten Wörter.", streichen: "Streiche die Wörter durch, die nicht passen.", trennen: "Trenne die markierten Teile mit einem Strich ab." };
 baustein("markieren", {
   name: "Im Text markieren", kat: "deutsch",
   such: "markieren unterstreichen einkreisen umranden durchstreichen text wörter finden suchen pronomen doppellaute umlaute satzglieder zeitangaben ortsangaben wichtige wörter",
@@ -30,7 +31,7 @@ baustein("markieren", {
   neu: () => ({ anw: "Unterstreiche alle Nomen.", text: "Der [Hund] spielt mit dem [Ball] im [Garten].", art: "unter", liste: false }),
   anw: "Unterstreiche alle Nomen.",
   f: [{ t: "lang", k: "text", l: "Text ([Wort] wird markiert; farbig: [b:…] blau, [r:…] rot, [g:…] grün, [y:…] gelb)", rich: true, zeilen: 7 },
-    { t: "wahl", k: "art", l: "Markierung", o: [["unter", "Unterstreichen"], ["kreis", "Einkreisen"], ["rahmen", "Umranden"], ["streichen", "Durchstreichen"]] },
+    { t: "wahl", k: "art", l: "Markierung", o: [["unter", "Unterstreichen"], ["kreis", "Einkreisen"], ["rahmen", "Umranden"], ["streichen", "Durchstreichen"], ["trennen", "Abtrennen (Strich dahinter)"]] },
     { t: "an", k: "liste", l: "Als Wortliste mit Abstand" }],
   render(d, c) {
     const teile = mkTeile(d.text), art = d.art || "unter";

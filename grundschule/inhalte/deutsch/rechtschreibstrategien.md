@@ -5,6 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Mitsprechen, Verlängern, Ableiten und Merken – Wörter sicher schreiben.
 lehrplan: lsa-d12-rs, lsa-d34-rs, he-d-schreibnormen, he-d-schreiben-texte, th26-d-11, th26-d-einsichten, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/strategien.svg
+buch: ssf 4, 34–35, 42
 schlagworte: Rechtschreibstrategien, Mitsprechen, Verlängern, Ableiten, Merkwörter, Auslautverhärtung, ä/äu, Wortstamm, FRESCH
 ---
 ## Sachinfo
@@ -16,6 +17,16 @@ Rechtschreibung ist nicht nur Auswendiglernen: Die deutsche Rechtschreibung folg
 2. **Verlängern:** Am Wortende hört man oft nicht, ob *d* oder *t*, *g* oder *k*, *b* oder *p* geschrieben wird (**Auslautverhärtung**). Verlängern macht es hörbar: Nomen in die Mehrzahl (*Hund – Hunde, Wald – Wälder*), Verben in die Grundform (*er lebt – leben* → b), Adjektive steigern (*klug – klüger* → g).
 3. **Ableiten:** Verwandte Wörter mit *a* oder *au* suchen: *Bälle – Ball* → ä, *Häuser – Haus* → äu, *Bäume – Baum*. Der Wortstamm bleibt erhalten (Stammprinzip).
 4. **Merken:** Merkwörter folgen keiner Regel (*Vater, Vogel, Hexe, Saal, Fahrrad*). Sie werden mit Wörterlisten, Karteien und häufigem Schreiben gelernt; schwierige Stellen farbig markieren.
+
+### Mit einfachen Strategien richtig schreiben [[ssf 4]]
+Die fünf Rechtschreibstrategien heißen:
+- **Mitsprechen** – Wörter deutlich mitsprechen
+- **Nachdenken** – Über Wörter gründlich nachdenken
+- **Merken** – Wörter üben und sich merken
+- **Nachschlagen** – Wörter im Wörterbuch nachschlagen
+- **Kontrollieren** – Wörter genau kontrollieren
+
+Um diese fünf Rechtschreibstrategien sicher und erfolgreich anwenden zu können, brauchst du sehr viel Übung. Trainiere sie also regelmäßig, zum Beispiel jeden Tag 15 Minuten.
 
 ### Fehler als Lernchancen
 Fehler zeigen, **welche Strategie fehlt**. Wer „Hunt“ schreibt, braucht Verlängern, wer „Beume“ schreibt, braucht Ableiten. Eine Fehleranalyse bildet die Basis für **gezielte Förderung**.
@@ -61,6 +72,14 @@ Hörst du **e** oder **ä**? Such ein verwandtes Wort mit **a**: *Bäume* kommt 
 - **Strategiekarten im Heft:** Als Merkzettel im Mäppchen.
 
 ## Spiele und Methoden
+Manche Wörter muss ich mir merken. Dazu muss ich sie mir mehrmals genau anschauen, richtig abschreiben, auswendig aufschreiben und kontrollieren. Das Merken fällt mir leichter, wenn ich verschiedene Techniken anwende. [[ssf 34]]
+
+- **Üben mit Merkhilfen:** Ich sammle Merkwörter und schreibe sie in einen passenden Umriss. [[ssf 34]]
+- **Üben mit Merkzetteln:** Ich schreibe Merkwörter auf kleine Zettel und hänge sie so auf, dass ich sie immer wieder sehen kann. [[ssf 34]]
+- **Üben mit dem Lernplakat:** Ich stelle Merkwörter mit ihren Wortfamilien zusammen und schreibe sie auf ein Plakat. Ich hänge es gut sichtbar auf. [[ssf 34]]
+- **Üben mit der Lernkartei:** Ich schreibe Merkwörter auf Karteikarten und ordne sie in meine Lernkartei ein. [[ssf 35]]
+- **Üben mit dem Merkheft:** Ich sammle Wörter mit schwierigen Lauten oder Buchstabenverbindungen in einem Heft. [[ssf 35]]
+- **Üben mit Reimen und Eselsbrücken:** Reime und Eselsbrücken helfen mir, etwas zu behalten. [[ssf 42]]
 - **Strategie-Bingo:** Wörter ziehen und Strategie benennen.
 - **Verlängerungs-Memory:** Wort und Verlängerung (Hund – Hunde).
 - **Silbenpuzzle:** Wörter aus Silben zusammensetzen.
