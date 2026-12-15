@@ -66,6 +66,7 @@ Beim Vorlesen hebst du die Stimme bei einem **Fragezeichen**. Mach bei einem **P
 - **Echo-Lesen:** Lehrkraft liest vor, Kinder wiederholen.
 - **Laut-leise-Lesen:** Ein Text wird in verschiedenen Lautstärken gelesen.
 - **Lesestafette:** Teams lesen Abschnitte nacheinander.
+- **Lesen und Vorlesen:** Ein Kind, das viel liest, verbessert automatisch sein Sprachgefühl. Erkunden Sie gemeinsam die Schul- oder Stadtbücherei. Lesen Sie oft vor, bspw. kuriose Nachrichten aus der Zeitung. Unbekannte Wörter können Sie dann gleich erklären. Auch Hörbücher bringen Kindern Sprache näher. [[mmg 11]]
 
 ## Differenzierung
 - **Hilfen:** Leselineal, Texte mit Silbenbögen, Wiederholung, Partnerlesen.

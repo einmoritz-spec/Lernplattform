@@ -68,6 +68,8 @@ In manchen Gegenden spricht man **Dialekt**. Und manche Menschen sprechen mit de
 - **Gebärden-Pantomime:** Wörter in Gebärden zeigen.
 - **Dialekt-Quiz:** Dialektwörter raten.
 - **Sprachenrätsel:** „Welche Sprache ist das?“ (Audio).
+- **Zungenbrecher:** Im Internet findet man eine Menge Zungenbrecher wie diese zum Ausprobieren: „Wenn Fliegen hinter Fliegen fliegen, fliegen Fliegen Fliegen nach“ – „Zehn zahme Zebras zogen zehn Zentner Zucker zum Zirkus“. Probieren Sie doch mal gemeinsam, sich eigene auszudenken! [[mmg 9]]
+- **Buchstaben- und Wörterspiele:** Wörter finden, die mit dem gleichen Buchstaben beginnen und aufhören: „nein“, „Ente“, „Tat“, „gering“ … – In kurzen Wörtern einige Buchstaben vertauschen und die Wörter erraten lassen: „Ketar“ (Kater), „Maub“ (Baum), „Trob“ (Brot) … – Sätze finden, in denen alle Wörter mit demselben Buchstaben beginnen: „Kein Kater kann Kürbis kochen.“ – Geheimsprachen erfinden, indem nach jeder Silbe zum Beispiel „bi“ eingeschoben wird: „Wasbi möchbitestbi dubi heubitebi esbisenbi?“ [[mmg 9]]
 
 ## Differenzierung
 - **Hilfen:** Bilder, Piktogramme, Übersetzungshilfen, Kinder als Sprachexperten.

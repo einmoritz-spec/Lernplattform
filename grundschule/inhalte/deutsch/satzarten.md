@@ -5,7 +5,7 @@ klassen: 1, 2, 3
 kurz: Aussage-, Frage-, Aufforderungs- und Ausrufesatz unterscheiden und richtig abschließen.
 lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, he-d-sprachformen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/satzarten.svg
-buch: gsg 106–113
+buch: gsg 106–113, mmg 10
 schlagworte: Satzarten, Aussagesatz, Fragesatz, Aufforderungssatz, Ausrufesatz, W-Fragen, Entscheidungsfrage, Satzschlusszeichen, Stellung des Verbs
 ---
 ## Sachinfo
@@ -69,6 +69,7 @@ Fragen mit **W** am Anfang: **W**er? **W**as? **W**o? **W**ann? **W**arum?
 - **Frage-Antwort-Ball:** Ball zuwerfen, Frage stellen.
 - **Befehls-Spiel:** „Simon sagt“ mit Aufforderungssätzen.
 - **Satz-Domino.**
+- **Satzarten erkennen:** Sie formulieren laut einen Frage-, Aussage- oder Aufforderungssatz und Ihr Kind gibt die Satzart und das passende Satzschlusszeichen an. Wenn Sie witzige Unsinnssätze verwenden, macht das viel Spaß, etwa: „Der Vater sprang vom Heuboden und landete mitten auf dem Marktplatz.“ – „Lass das Werfen mit Frikadellen sein!“ – „Warum darf man in der Straßenbahn nicht baden?“ [[mmg 10]]
 
 ## Differenzierung
 - **Hilfen:** Satzzeichenkarten, Beispielsätze, Satzstreifen.

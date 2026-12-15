@@ -60,6 +60,7 @@ Statt immer „und dann“ kannst du sagen: **zuerst**, **danach**, **plötzlich
 - **Bildkarten-Erzählen:** Drei Bildkarten ziehen, Geschichte erfinden.
 - **Pantomime-Geschichte:** Eine Geschichte ohne Worte vorspielen.
 - **Erzählbühne:** Im Kreis eine Geschichte mit Geräuschen und Bewegungen begleiten.
+- **Geschichten erzählen:** Der erste Mitspieler gibt einen Satz vor, etwa: „Gestern fand ich im Keller einen geheimnisvollen Koffer.“ Nun setzen die anderen Mitspieler die Geschichte mit jeweils dem nächsten Satz fort. – Bekannten Geschichten eine andere Wendung oder einen anderen Schluss geben. Was wäre zum Beispiel geschehen, wenn Pippi Langstrumpf keine Goldstücke gehabt hätte? Wie wäre das Märchen vom Froschkönig weitergegangen, wenn die Prinzessin ihr Versprechen gleich erfüllt hätte? [[mmg 10]]
 
 ## Differenzierung
 - **Hilfen:** Bilderfolge, Satzanfänge („Zuerst … Dann … Zum Schluss …“), Wortkarten zu Gefühlen und Orten.

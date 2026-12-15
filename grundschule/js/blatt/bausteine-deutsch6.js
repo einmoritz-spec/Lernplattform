@@ -38,10 +38,10 @@ baustein("markieren", {
     if (d.liste) {
       // Wortliste: Wörter mit Abstand in einem Raster (Komma oder Zeile trennt)
       /* erst an Komma/Zeile trennen, dann je Eintrag die Markierungen – so geht auch ein Teil eines Wortes (T[r]isch) */
-      const ws = String(d.text || "").split(/[,\n;]+/).map(x => x.trim()).filter(Boolean).map(x => ({ teile: mkTeile(x), t: mkTeile(x).map(q => q.t).join("") }));
+      const ws = String(d.text || "").split(d.trenn === "zeile" ? /\n+/ : /[,\n;]+/).map(x => x.trim()).filter(Boolean).map(x => ({ teile: mkTeile(x), t: mkTeile(x).map(q => q.t).join("") }));
       const o = { fam: c.fam, size: c.size }, bw = Math.max(16, ...ws.map(w => txtBreite(w.t, o))) + 6, lh = c.size * PT * 2.1, R = raster(ws.length, c.w, bw, 4);
       let svg = "", d0 = c.size * PT;
-      ws.forEach((w, i) => { const p = R.pos(i), bl = p.z * lh + lh * .62; let x = p.x + (R.zw - txtBreite(w.t, o)) / 2;
+      ws.forEach((w, i) => { const p = R.pos(i), bl = p.z * lh + lh * .62; let x = d.trenn === "zeile" ? p.x : p.x + (R.zw - txtBreite(w.t, o)) / 2;
         svg += txt(x, bl, w.t, o);
         if (c.loes) for (const q of w.teile) { const qw = txtBreite(q.t, o); if (q.f) svg += mkZeichen(art, x, bl, qw, d0, q.f); x += qw; } });
       return { h: R.zeilen * lh, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * lh) };

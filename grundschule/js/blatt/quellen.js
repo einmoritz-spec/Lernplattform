@@ -119,7 +119,9 @@ AB.quelle({ id: "mmg", cover: "Mach mit! Gram­matik", fach: "deutsch", farbe: "
   autoren: "Clausen, Raab (Hrsg.)", verlag: "Duden", jahr: "2012", pdf: "literatur/duden/mmg.pdf",
   text: "25 Trainingsrunden mit je acht kurzen Aufgaben zu Wortarten, Satzlehre, Wortfamilien und Wortfeldern sowie Vokalen, Konsonanten und Doppellauten, jeweils mit ein bis drei Sternen. Die Aufgaben stehen als Kurzaufgaben in den Sammlungen „Arbeitsblätter“ von Sprache untersuchen und Rechtschreiben.",
   inhalt: [{ name: "200 Aufgaben der Trainingsrunden", grund: "Sammlungen Sprache untersuchen und Rechtschreiben → Arbeitsblätter → Kurzaufgaben (nach Thema, Sterne-Filter)" },
-    { name: "„Die Seite für dich“ (Rätsel, Basteln, Rezepte)", grund: "noch nicht übernommen" }] });
+    { name: "Sprachrätsel (S. 21, 37, 83, 89, 101)", grund: "fertige Blätter, Chip „Rätsel“ in Sprache untersuchen und Rechtschreiben" },
+    { name: "Spielideen (S. 9–11)", grund: "Themenseiten, Abschnitt „Spiele und Methoden“" },
+    { name: "Bilderrätsel, Gitterrätsel, Wissensfragen, Basteln, Rezepte, Spiele", grund: "nicht übernommen" }] });
 
 AB.quelle({ id: "dta", cover: "Text­aufgaben 4", fach: "mathe", farbe: "#c0392b", kurz: "Textaufgaben 4. Klasse", titel: "Textaufgaben 4. Klasse",
   autoren: "", verlag: "Duden", jahr: "",

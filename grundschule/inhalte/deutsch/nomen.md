@@ -5,7 +5,7 @@ klassen: 1, 2, 3
 kurz: Namenwörter erkennen, Einzahl und Mehrzahl, Begleiter, Fälle spielerisch erkunden.
 lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, he-d-sprachformen, he-d-strukturen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/nomen.svg
-buch: gsg 8–25
+buch: gsg 8–25, mmg 9, 11
 werkzeug: wortarten
 schlagworte: Nomen, Substantiv, Hauptwort, Namenwort, Artikel, Begleiter, Einzahl, Mehrzahl, Plural, Singular, Genus, Artikelprobe, zusammengesetzte Nomen, Fälle
 ---
@@ -93,6 +93,9 @@ Vor einem Nomen kann **der, die** oder **das** stehen. Nomen schreibst du **gro�
 - **Nomen-Staffel:** Gruppen sammeln Nomen zu Kategorien.
 - **Wörterketten:** Letztes Nomen-Wort als Anfang.
 - **Pantomime mit Artikel:** Gegenstand darstellen, Artikel nennen.
+- **Stadt, Land, Fluss:** Jeder malt eine Tabelle mit sechs oder sieben Spalten auf ein Blatt, dann werden die Rubriken festgelegt. Durch stilles Auszählen wird jeweils ein Anfangsbuchstabe ermittelt, und alle füllen möglichst rasch die Spalten mit passenden Nomen aus. Wer zuerst fertig ist, ruft „Stopp!“ Nun werden die Punkte vergeben: Für jeden gefundenen Begriff gibt es fünf Punkte, wer diesen Begriff als Einziger gefunden hat, bekommt sogar 10 Punkte. Wenn man überhaupt der Einzige ist, der in einer Spalte einen Begriff gefunden hat, erhält man 20 Punkte. [[mmg 9]]
+- **Nomen mit vielen Konsonanten:** Nomen mit möglichst vielen Konsonanten suchen wie „Strumpf“, „Schwan“. [[mmg 9]]
+- **Wortarten erkennen:** Nutzen Sie alltägliche Situationen, um nach der Wortart zu fragen: Welche Wortart ist „Erdbeere“, „bezahlen“ oder „reif“? Das kann man auch mit Stoppuhr spielen: Ihr Kind soll eine Minute lang auf Zuruf möglichst viele Wortarten finden. Für jedes gefundene Wort gibt es einen Punkt. [[mmg 11]]
 
 ## Differenzierung
 - **Hilfen:** Artikel-Kartei, farbige Markierung, Bildwörterbuch, Wortlisten.

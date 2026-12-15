@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Wortstamm, Vorsilben, Nachsilben, Zusammensetzungen und Wortfamilien.
 lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, lsa-d34-rs, he-d-sprachmittel, he-d-analyse, th26-d-betrachten, th26-d-einsichten, th10-d-10, kmk-d-su2, kmk-d-sc2, kmk-d-a1
 bild: deutsch/wortfamilie.svg
-buch: gsg 72–83
+buch: gsg 72–83, mmg 9–10
 schlagworte: Wortfamilie, Wortstamm, Vorsilbe, Präfix, Nachsilbe, Suffix, Ableitung, Zusammensetzung, Wortbaustein, Morphem, Stammprinzip
 ---
 ## Sachinfo
@@ -74,6 +74,11 @@ Vorsilben wie **ver-** oder **ab-** und Nachsilben wie **-ung** oder **-lich** b
 - **Wortbaukasten-Würfeln:** Vorsilbe + Stamm würfeln und Sinn prüfen.
 - **Wortfamilien-Quartett.**
 - **Wörter-Wettlauf:** Wer findet die meisten Wörter zu „fahr“?
+- **Wörter finden:** Nach bestimmten Vorgaben neue, auch unsinnige Wörter erfinden, etwa ein Adjektiv mit drei Silben: „murmorig“, „schietmalig“, „dreisteinig“; oder zusammengesetzte Nomen mit drei Bestandteilen, wobei zwei davon eine bestimmte Bedeutung haben: „Windhundekuchen“, „Lehrerzimmerpflanze“, „Sommersprossensalat“. [[mmg 9]]
+- **Bandwurmwörter:** Einer gibt ein Wort vor, etwa „Hut“, der Nächste schließt einen Wortbaustein an, z. B. „Hutfabrik“, dann „Hutfabrikbesitzer“, „Hutfabrikbesitzerauto“ usw. Es ist schon gut, wenn vier Begriffe aneinandergereiht werden. [[mmg 9]]
+- **Gegensätze finden:** z. B. Adjektive: „hell – dunkel“, „reich – arm“; oder Verben: „schlafen – wachen“, „lachen – weinen“. [[mmg 9]]
+- **Wortschatz erweitern:** Abwechselnd überlegt sich jeder einen anderen Begriff für ein übliches Wort, bis niemandem mehr etwas einfällt. Geeignete Wörter sind u. a. „sagen“ (antworten, behaupten, flüstern, schreien, rufen, erklären, murmeln, plappern, reden, schwätzen, beteuern, wispern …) oder „schrecklich“ (abscheulich, ekelhaft, schauderhaft, widerlich, schlimm, scheußlich, fürchterlich, haarsträubend …) usw. [[mmg 10]]
+- **Teekesselchen:** Wortgleiche Begriffe, die verschiedene Bedeutungen haben, werden verbal umschrieben, ohne sie direkt zu nennen; die anderen müssen raten, z. B. „Schloss“, „Hahn“, „Wirbel“. [[mmg 10]]
 
 ## Differenzierung
 - **Hilfen:** Wortstammkarten, Beispiele, Wörterbuch.

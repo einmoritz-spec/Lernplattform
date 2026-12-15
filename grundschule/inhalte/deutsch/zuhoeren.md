@@ -62,6 +62,7 @@ Wenn du etwas nicht verstanden hast, darfst du **nachfragen**!
 - **Geräusche raten:** Mit geschlossenen Augen Geräusche erkennen.
 - **Simon sagt:** Anweisungen genau befolgen.
 - **Wo ist der Wecker?** Ein tickender Wecker wird versteckt, Kinder suchen ihn mit den Ohren.
+- **Interview:** Auf die Fragen des ersten Mitspielers darf der zweite weder mit Ja noch Nein antworten, sondern muss die Antwort zu umschreiben versuchen: „Magst du Pizza?“ – „Nicht jeden Tag.“ [[mmg 10]]
 
 ## Differenzierung
 - **Hilfen:** Bildkarten zu Hörtexten, kürzere Texte, Wiederholung, Pausen.
