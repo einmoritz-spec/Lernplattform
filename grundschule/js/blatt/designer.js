@@ -245,7 +245,7 @@ const neuerSchluessel = () => { let k; do k = "s" + uid(); while (F.spalten.some
 let listeVorher = null;
 function inhaltZeichnen() {
   const box = $(".ds-inhalt", wurzel); if (!box) return;
-  box.innerHTML = `<div class="ds-inhalt-kopf"><h3>Inhalte</h3><div class="ds-spalten">${F.spalten.map(s0 => `<div class="ds-spalte"><input type="text" data-spname="${esc(s0.k)}" value="${esc(s0.l)}" aria-label="Spaltenname"><select data-spart="${esc(s0.k)}" aria-label="Art der Spalte">${ARTEN_SP.map(([v, n]) => `<option value="${v}"${s0.art === v ? " selected" : ""}>${n}</option>`).join("")}</select><button data-spweg="${esc(s0.k)}" data-tip="Spalte löschen">×</button></div>`).join("")}<button class="ds-spalte-neu" data-spneu>+ Spalte</button></div></div>
+  box.innerHTML = `<div class="ds-inhalt-kopf"><h3>Inhalte</h3><div class="ds-spalten">${F.spalten.map(s0 => `<div class="ds-spalte"><input type="text" data-spname="${esc(s0.k)}" value="${esc(s0.l)}" aria-label="Spaltenname"><select data-spart="${esc(s0.k)}" aria-label="Art der Spalte">${ARTEN_SP.map(([v, n]) => `<option value="${v}"${s0.art === v ? " selected" : ""}>${n}</option>`).join("")}</select><button data-spweg="${esc(s0.k)}" data-tip="Spalte löschen">×</button></div>`).join("")}<button class="ds-spalte-neu" data-spneu>+ Spalte</button></div><button class="knopf ds-ue-knopf" data-uebernehmen data-tip="Bildersatz oder Wortschatz in die Liste holen">Übernehmen</button></div>
     <div class="ds-inhalt-liste">${AB.fmtListeHtml(F, F.items, { aktiv: F.items.length ? Math.min(zeile, F.items.length - 1) : -1 })}</div>`;
   const liste = $("[data-fmtliste]", box);
   if (!liste) return;
@@ -266,6 +266,10 @@ function inhaltBinden() {
   box.addEventListener("input", e => {
     const el = e.target.closest("input[data-spname]"); if (!el) return;
     const s0 = F.spalten.find(x => x.k === el.dataset.spname); if (!s0) return;
+    /* Namen müssen eindeutig sein – [Name] im Text muss genau eine Spalte meinen */
+    const doppelt = F.spalten.some(x => x !== s0 && x.l === el.value);
+    el.classList.toggle("fehler", doppelt || !el.value);
+    if (doppelt || !el.value) return;
     if (el.dataset.alt != null) { merken(); delete el.dataset.alt; }
     const alt = "[" + s0.l + "]", neu = "[" + el.value + "]";
     for (const t of F.teile) if (t.art === "text" && el.value) t.text = String(t.text || "").split(alt).join(neu);
@@ -279,6 +283,7 @@ function inhaltBinden() {
     merken(); s0.art = el.value; inhaltZeichnen(); alles();
   });
   box.addEventListener("click", e => {
+    const ue = e.target.closest("[data-uebernehmen]"); if (ue) return uebernahmeZeigen(ue);
     if (e.target.closest("[data-spneu]")) { merken(); F.spalten.push({ k: neuerSchluessel(), l: "Spalte " + (F.spalten.length + 1), art: "text" }); inhaltZeichnen(); alles(); return; }
     const w = e.target.closest("[data-spweg]"); if (!w) return;
     const s0 = F.spalten.find(x => x.k === w.dataset.spweg); if (!s0) return;
@@ -443,9 +448,10 @@ function taste(e) {
   const imFeld = e.target.closest?.("input, textarea, select, [contenteditable]");
   const strg = e.ctrlKey || e.metaKey, k = e.key.toLowerCase();
   if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation();
+    if ($(".ds-uebernahme")) return $(".ds-uebernahme").remove();
     if ($(".ds-ablage", wurzel)) return ablageZu(); if ($(".ds-vs-bg", wurzel)) return vorschauZu(); if ($(".ds-spaltenwahl")) return $(".ds-spaltenwahl").remove();
     if (imFeld) return e.target.blur(); if (sel.length) return waehle([]); return schliessen(); }
-  if ($(".ds-vs-bg, .ds-ablage", wurzel)) return;
+  if ($(".ds-vs-bg, .ds-ablage, .ds-uebernahme", wurzel)) return;
   if (imFeld) return;
   let ok = true;
   if (strg && k === "z" && !e.shiftKey) zurueck();
@@ -542,6 +548,62 @@ function schliessen(ohneFrage) {
   document.removeEventListener("pointermove", zugBewegen); document.removeEventListener("pointerup", zugEnde); zug = null;
   wurzel.remove(); wurzel = null; F = null;
 }
+/* ---------- Übernehmen: Bildersätze und Wortschätze in die Inhaltsliste ---------- */
+/* Spalte mit diesem Namen und dieser Art suchen, sonst anlegen */
+function spalteFuer(l, art) {
+  let s0 = F.spalten.find(x => x.l === l && x.art === art);
+  if (!s0) { let name = l, n = 2; while (F.spalten.some(x => x.l === name)) name = l + " " + n++; s0 = { k: neuerSchluessel(), l: name, art }; F.spalten.push(s0); }
+  return s0.k;
+}
+function bildsatzUebernehmen(id) {
+  const st = AB.bildsaetze?.[id]; if (!st) return;
+  merken();
+  const kb = spalteFuer("Bild", "bild"), kw = spalteFuer("Wort", "text");
+  const ka = st.items.some(i => i.a) ? spalteFuer("Artikel", "text") : null, kz = st.items.some(i => i.z) ? spalteFuer("Wofür", "text") : null;
+  for (const i of st.items) {
+    const it = { [kb]: st.ordner + i.f + (st.endung || ".webp"), [kw]: i.w || "" };
+    if (ka) it[ka] = i.a || ""; if (kz) it[kz] = i.z || "";
+    F.items.push(it);
+  }
+}
+function wortschatzUebernehmen(id) {
+  const t = AB.WORT?.themen?.[id]; if (!t) return;
+  merken();
+  const kw = spalteFuer("Wort", "text"), kh = t.paare.some(p => p.h) ? spalteFuer("Hinweis", "text") : null;
+  for (const p of t.paare) { const it = { [kw]: p.w }; if (kh) it[kh] = p.h || ""; F.items.push(it); }
+}
+function uebernahmeZeigen(knopf) {
+  if ($(".ds-uebernahme")) return $(".ds-uebernahme").remove();
+  const satzGr = new Map();
+  for (const [id, st] of Object.entries(AB.bildsaetze || {})) { const g = st.kat || "Weitere"; if (!satzGr.has(g)) satzGr.set(g, []); satzGr.get(g).push(`<button data-satz="${esc(id)}" data-such="${esc((st.name + " " + g).toLowerCase())}">${esc(st.name)}<small>${st.items.length} Bilder</small></button>`); }
+  const wortGr = (AB.WORT?.gruppen || []).map(g => [g.name, g.themen.map(t => `<button data-wort="${esc(t.id)}" data-such="${esc((t.name + " " + g.name).toLowerCase())}">${esc(t.name)}<small>${t.paare.length} Wörter</small></button>`)]);
+  const gruppe = ([n, ks]) => `<div class="ds-ue-gruppe"><button class="ds-ue-kopf">${esc(n)}<small>${ks.length}</small></button><div class="ds-ue-inhalt">${ks.join("")}</div></div>`;
+  const r = knopf.getBoundingClientRect(), pop = document.createElement("div");
+  pop.className = "ds-uebernahme";
+  pop.style.right = Math.max(8, innerWidth - r.right) + "px"; pop.style.bottom = Math.max(8, innerHeight - r.top + 6) + "px";
+  pop.innerHTML = `<input type="search" placeholder="Bildersatz oder Wortschatz suchen" aria-label="Suchen"><div class="ds-ue-liste">
+    <h4>Bildersätze</h4>${[...satzGr].map(gruppe).join("")}<h4>Wortschätze</h4>${wortGr.map(gruppe).join("")}</div>`;
+  wurzel.appendChild(pop);
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); };
+  const aussen = e => { if (!pop.contains(e.target) && !e.target.closest("[data-uebernehmen]")) zu(); };
+  setTimeout(() => document.addEventListener("pointerdown", aussen, true));
+  const such = $("input", pop);
+  such.addEventListener("input", () => {
+    const q = such.value.trim().toLowerCase();
+    $$(".ds-ue-gruppe", pop).forEach(g => {
+      let n = 0; $$("[data-such]", g).forEach(b => { const ok = !q || b.dataset.such.includes(q); b.hidden = !ok; n += ok; });
+      g.hidden = !!q && !n; g.classList.toggle("treffer", !!q && n > 0);
+    });
+  });
+  pop.addEventListener("click", e => {
+    const k = e.target.closest(".ds-ue-kopf"); if (k) return k.parentElement.classList.toggle("offen");
+    const b = e.target.closest("[data-satz], [data-wort]"); if (!b) return;
+    b.dataset.satz ? bildsatzUebernehmen(b.dataset.satz) : wortschatzUebernehmen(b.dataset.wort);
+    zu(); inhaltZeichnen(); alles();
+  });
+  if (matchMedia("(hover: hover)").matches) such.focus();
+}
+
 /* ---------- Vorschau: der Baustein so, wie er auf dem Blatt steht ---------- */
 const BREITEN = [["1", "Ganz"], ["0.75", "¾"], ["0.5", "½"], ["0.333", "⅓"], ["0.25", "¼"]];
 let vs = { fr: "1", loes: false, lh: false }, vsMass = null;
