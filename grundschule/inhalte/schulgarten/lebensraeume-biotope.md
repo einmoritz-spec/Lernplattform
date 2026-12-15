@@ -62,14 +62,14 @@ Tab. 13 nennt einheimische Arten nach Wuchsform: (Unter-)Wasserpflanzen (W), Sch
 | Zungen-Hahnenfuß | F, Su | 6–8 | Ausläufer, gelbe Blüten, lange zungenförmige Blätter, bis 100 cm |
 | Sumpf-Schwertlilie | F, Su | 5–6 | attraktive Blüten, auffällige Fruchtstände, bis 70 cm |
 | Gewöhnlicher Froschlöffel | F, Su | 6–9 | löffelförmige Blätter, bis 70 cm hohe Blütenstände mit vielen kleinen rosa-weißen Blüten |
-| Veränderliches Pfeilkraut | F, Su | 6–8 | pfeilförmige Blätter (Name), bis 50 cm |
 | Ästiger Igelkolben | F | 6–8 | Ausläufer, stachelige Fruchtstände (Name), bis 50 cm |
-| Kalmus | F, Su | 6–7 | Ausläufer, gelbliche Blütenähre, bis 60 cm |
 | Tannenwedel | F | 6–8 | beblätterte Sprosse unter und über Wasser, bis 40 cm, gut für Photosyntheseversuche |
 | Sumpf-Dotterblume | Su | 3–6 | gelbe Blüten, nierenförmige, glänzende Blätter, bis 30 cm |
 | Wasser-Minze | F, Su | 6–8 | Ausläufer, rosa Blütenstände, bis 40 cm |
 | Bachbungen-Ehrenpreis | F, Su | 5–10 | eher am Rand fließender Gewässer, eiförmige, glänzende Blätter, kleine blaue Blüten, bis 30 cm |
 | Fieberklee | F, Su | 5–6 | Ausläufer, dreizählige Blätter (Klee), weiße, gefranste Blüten, bis 30 cm |
+
+Das Buch nennt in der Tabelle außerdem das Veränderliche Pfeilkraut und den Kalmus. Beide sind nicht einheimisch (Nordamerika bzw. Asien) und passen nicht zur Forderung nach ausschließlich einheimischen Arten; sie sind hier weggelassen. Einheimische Alternative ist das Gewöhnliche Pfeilkraut (*Sagittaria sagittifolia*). [[ohne Beleg]]
 
 ### Pflege des Teichs [[lkb 82]]
 - Solange die Pflanzen klein sind, wachsen im neuen Teich zuerst **Algen**: Das Wasser wird grün (einzellige Grünalgen), Steine überziehen sich braun (Kieselalgen), Algenwatten (fädige Grünalgen) treiben an der Oberfläche. Das ist **völlig normal**, denn bei Licht und viel Mineralstoffen vermehren sich Algen zunächst kräftig.

@@ -219,3 +219,7 @@ Offene Entscheidungen für Moritz
 
 ## Nachtrag bienenfreundlich.md (Pflanzenlexikon)
 - korrigiert: 31 Trennfehler aus der Textübernahme in den Hinweisen (z. B. „vert rägt“, „Wurz el essbar“, „Stein gärten“, „Stick s toffsammler“, „kriechen - dem“) zusammengesetzt; Günsel „kann sich verbreiten. unkrautartig“ → „kann sich unkrautartig verbreiten“ (Quelle); falscher Zeilenbeleg [[bfp 44]] in der Ziest-Zeile entfernt (Ziest steht auf S. 45, Tabelle über die Überschrift bfp 43–45 belegt).
+
+## Entscheidungen (16.12.2026)
+- Teichpflanzen Tab. 13: Veränderliches Pfeilkraut und Kalmus (nicht einheimisch) aus der Tabelle genommen, Hinweis mit einheimischer Alternative (Gewöhnliches Pfeilkraut) ergänzt.
+- Kaiserkrone Pflanzzeit VIII–IX und Frühlings-Krokus Blüte III–IV: bestätigt (Buchangaben waren offensichtlich fehlerhaft).
