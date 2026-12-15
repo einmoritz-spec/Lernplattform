@@ -932,3 +932,13 @@ h4 .quelle+.quelle{margin-left:5px}
 .bilder figure .bild-wahl button{font:inherit;font-size:11.5px;line-height:1;padding:4px 9px;border:0;border-radius:6px;background:transparent;color:var(--hell);cursor:pointer}
 .bilder figure .bild-wahl button:hover{color:var(--tinte)}
 .bilder figure .bild-wahl button.an{background:var(--flaeche);color:var(--tinte);font-weight:600}
+
+/* Fachbegriffe (Burger-Menü) */
+.fb-box{width:820px}
+.fb-box .fb-such{height:42px;padding:0 12px;margin:4px 0 6px;border:1px solid var(--linie,#e4e0da);border-radius:10px;padding:6px 10px}
+.fb-box .fb-such input{font-size:14.5px}
+.fb-box td{padding:5px 12px 5px 0;border-bottom:1px solid rgba(0,0,0,.05)}
+.fb-box td:first-child{width:24%}.fb-box td.fb-bsp{color:var(--grau);font-style:italic;width:30%}
+.fb-box .fb-s{color:var(--grau);font-size:11px;text-decoration:none;opacity:.7;white-space:nowrap}
+.fb-box .fb-leer{color:var(--grau)}
+@media (max-width:700px){.fb-box td:last-child{display:none}.fb-box td{font-size:13px}}
