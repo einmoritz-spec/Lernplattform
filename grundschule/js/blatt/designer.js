@@ -299,6 +299,7 @@ function inhaltBinden() {
 /* ---------- Auswahl, Hinzufügen, Löschen ---------- */
 function waehle(ids) { sel = ids; zeichneUeber(); eigZeichnen(); }
 function neuesTeil(art, x, y) {
+  $(".ds-start", wurzel)?.remove();   // Startauswahl offen: gilt als „Leer“
   const t = teilNormal({ art });
   const text = F.spalten.find(s => s.art === "text"), bild = F.spalten.find(s => s.art === "bild"), rf = F.spalten.find(s => s.art === "rf");
   if (art === "text") t.text = text ? `[${text.l}]` : "Text";

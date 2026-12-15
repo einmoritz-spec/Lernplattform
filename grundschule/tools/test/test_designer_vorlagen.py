@@ -77,3 +77,10 @@ def test_vorlagen_anw_bekannt(pg):
     for vid, anw, ok, n in r:
         assert ok, (vid, anw)
         assert n == 0, vid
+
+
+def test_teil_statt_vorlage(pg):
+    neu(pg)
+    pg.locator(".ds-teile [data-neu='text']").click()
+    assert pg.locator(".ds-start").count() == 0
+    assert len(pg.evaluate("() => ABDesigner.zustand().teile")) == 1
