@@ -9,13 +9,20 @@ Ziel: Auch mit sehr viel Material findet man alles sofort. Deshalb gilt für **j
 - Fächerübergreifendes (Schulstart, Klassenleben) → Fächerleiste „Klasse“ (`fach: "material"`). Reflexion/Bewertung → „Bewerten“.
 
 ## 2. Die Liste wächst nicht mit
-In Fächern mit Kompetenzbereichen (Mathe, Deutsch) kommt fertiges Material **nicht** als einzelne Zeilen in die Liste, sondern in eine **Sammlung** je Bereich – eine Zeile mit Stapel-Symbol, Anzahl und den Themen in der Unterzeile:
+In Fächern mit Kompetenzbereichen (Mathe, Deutsch) kommt fertiges Material **nicht** als einzelne Zeilen in die Liste, sondern in eine **Sammlung** je Bereich – eine schmale graue Zeile mit Stapel-Symbol, Klasse und Anzahl am Ende des Bereichs (die Themen stehen im Hinweis beim Überfahren und im Pop-up):
 - **Textaufgaben** – fertige Aufgaben mit Wissen-Karten und Tests (`ta:…` in `js/blatt/sammlungen.js`)
 - **Kopiervorlagen** – Originalseiten/Materialblätter (`kv:fach/bereich`, entsteht automatisch aus `ORT` in `js/blatt/bausteine-material.js`, sobald ein Bereich mindestens zwei Einträge mit `thema` hat; ein einzelner Eintrag steht direkt im Bereich)
 
 Neues Material kommt **in die vorhandene Sammlung des Bereichs** (neue Gruppe = neuer Chip im Pop-up), nicht als neue Zeile. Weitere Sammlungsarten (z. B. „Arbeitsblätter“ für fertige Blätter aus mehreren Bausteinen) genauso: eine Zeile je Bereich.
 
 In Themen-Fächern (SU, SG) ist der Bereich schon das Thema; dort stehen die Einträge direkt (Sätze aus mehreren Blättern als ein Eintrag mit Stapel-Symbol).
+
+## Aussehen der Bausteinliste (Stand 15. Dez. 2026)
+- Bereiche standardmäßig zugeklappt; Klick auf die Überschrift klappt auf/zu; der zuletzt genutzte Bereich ist beim nächsten Mal offen; die Suche klappt alle Bereiche mit Treffern auf.
+- Einträge in zwei Spalten ohne Symbole, einzeilig; zu lange Namen am Ende des Bereichs über die volle Breite.
+- Keine Zähler hinter Fach und Bereich, keine Sprung-Chips.
+- Keine Schnellleiste (Titel, Text, Bild …) in der Seitenleiste – diese Bausteine stehen unter „Gestalten“ (dort auch „Symbol“); im „+“-Fenster auf dem Blatt bleibt sie.
+- Beim Überfahren mit der Maus zeigt sich neben der Leiste eine Vorschau des Bausteins (nicht am Touchgerät, nicht bei Sammlungen).
 
 ## 3. Im Pop-up
 - Gruppen als Chips (Unterthemen), Suche über Namen und Aufgabentexte, Mehrfachauswahl, Doppelklick fügt eines ein.
