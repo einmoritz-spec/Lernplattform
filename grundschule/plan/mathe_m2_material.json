@@ -1,0 +1,155 @@
+{
+ "pkbzl1000ab:1": {
+  "titel": "Zahl unter der Lupe bis 1000",
+  "bild": "bilder/material/pkbzl1000ab-1.webp"
+ },
+ "pkbsobor1000:1": {
+  "titel": "Standortbestimmung: Orientierung im Zahlraum bis 1000",
+  "bild": "bilder/material/pkbsobor1000-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbsobor1000-1-1.webp",
+   "bilder/material/pkbsobor1000-1-2.webp"
+  ]
+ },
+ "pkbzlmioab:1": {
+  "titel": "Zahl unter der Lupe bis 1 000 000",
+  "bild": "bilder/material/pkbzlmioab-1.webp"
+ },
+ "pkbsobormio:1": {
+  "titel": "Standortbestimmung: Orientierung im Zahlraum bis 1 000 000",
+  "bild": "bilder/material/pkbsobormio-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbsobormio-1-1.webp",
+   "bilder/material/pkbsobormio-1-2.webp"
+  ]
+ },
+ "pkbsobadd:1": {
+  "titel": "Standortbestimmung: Halbschriftliche Addition (bis 1000)",
+  "bild": "bilder/material/pkbsobadd-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbsobadd-1-1.webp",
+   "bilder/material/pkbsobadd-1-2.webp",
+   "bilder/material/pkbsobadd-1-3.webp"
+  ]
+ },
+ "pkbsobsub:1": {
+  "titel": "Standortbestimmung: Halbschriftliche Subtraktion (bis 1000)",
+  "bild": "bilder/material/pkbsobsub-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbsobsub-1-1.webp",
+   "bilder/material/pkbsobsub-1-2.webp",
+   "bilder/material/pkbsobsub-1-3.webp"
+  ]
+ },
+ "pkbsobmul:1": {
+  "titel": "Standortbestimmung: Halbschriftliche Multiplikation (bis 1 000 000)",
+  "bild": "bilder/material/pkbsobmul-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbsobmul-1-1.webp",
+   "bilder/material/pkbsobmul-1-2.webp",
+   "bilder/material/pkbsobmul-1-3.webp"
+  ]
+ },
+ "pkbsobdiv:1": {
+  "titel": "Standortbestimmung: Halbschriftliche Division (bis 1 000 000)",
+  "bild": "bilder/material/pkbsobdiv-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbsobdiv-1-1.webp",
+   "bilder/material/pkbsobdiv-1-2.webp",
+   "bilder/material/pkbsobdiv-1-3.webp"
+  ]
+ },
+ "pkbabadd:1": {
+  "titel": "Wir addieren halbschriftlich und schriftlich",
+  "bild": "bilder/material/pkbabadd-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbabadd-1-1.webp",
+   "bilder/material/pkbabadd-1-2.webp",
+   "bilder/material/pkbabadd-1-3.webp"
+  ]
+ },
+ "pkbzk1000:1": {
+  "titel": "Wie treffen wir die 1000?",
+  "bild": "bilder/material/pkbzk1000-1.webp"
+ },
+ "pkbabentb:1": {
+  "titel": "Wir subtrahieren halbschriftlich und schriftlich – Entbündeln (Wechsel-Trick)",
+  "bild": "bilder/material/pkbabentb-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbabentb-1-1.webp",
+   "bilder/material/pkbabentb-1-2.webp",
+   "bilder/material/pkbabentb-1-3.webp"
+  ]
+ },
+ "pkbabauff:1": {
+  "titel": "Wir subtrahieren halbschriftlich und schriftlich – Auffüllen (Ergänzen-Trick)",
+  "bild": "bilder/material/pkbabauff-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbabauff-1-1.webp",
+   "bilder/material/pkbabauff-1-2.webp",
+   "bilder/material/pkbabauff-1-3.webp"
+  ]
+ },
+ "pkbeentb:1": {
+  "titel": "Elterninfo: Schriftliche Subtraktion – Entbündeln",
+  "bild": "bilder/material/pkbeentb-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbeentb-1-1.webp",
+   "bilder/material/pkbeentb-1-2.webp"
+  ]
+ },
+ "pkbeauff:1": {
+  "titel": "Elterninfo: Schriftliche Subtraktion – Auffüllen",
+  "bild": "bilder/material/pkbeauff-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbeauff-1-1.webp",
+   "bilder/material/pkbeauff-1-2.webp"
+  ]
+ },
+ "pkbzmab:1": {
+  "titel": "Zahlenmauern: Begriffe und Zahlenmauern lösen",
+  "bild": "bilder/material/pkbzmab-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbzmab-1-1.webp",
+   "bilder/material/pkbzmab-1-2.webp"
+  ]
+ },
+ "pkbzmab:2": {
+  "titel": "Zahlenmauern systematisch verändern",
+  "bild": "bilder/material/pkbzmab-2-1.webp",
+  "bilder": [
+   "bilder/material/pkbzmab-2-1.webp",
+   "bilder/material/pkbzmab-2-2.webp",
+   "bilder/material/pkbzmab-2-3.webp",
+   "bilder/material/pkbzmab-2-4.webp",
+   "bilder/material/pkbzmab-2-5.webp",
+   "bilder/material/pkbzmab-2-6.webp"
+  ]
+ },
+ "pkbzmab:3": {
+  "titel": "Zahlen in der Grundreihe bestimmen – Zahlenmauern geschickt finden",
+  "bild": "bilder/material/pkbzmab-3-1.webp",
+  "bilder": [
+   "bilder/material/pkbzmab-3-1.webp",
+   "bilder/material/pkbzmab-3-2.webp"
+  ]
+ },
+ "pkbepab:1": {
+  "titel": "Entdecker-Päckchen: kennenlernen, ja oder nein?, erstellen",
+  "bild": "bilder/material/pkbepab-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbepab-1-1.webp",
+   "bilder/material/pkbepab-1-2.webp",
+   "bilder/material/pkbepab-1-3.webp"
+  ]
+ },
+ "pkbmwsm:1": {
+  "titel": "Muster weiterzeichnen – Fehler im Muster – Besondere Muster",
+  "bild": "bilder/material/pkbmwsm-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbmwsm-1-1.webp",
+   "bilder/material/pkbmwsm-1-2.webp",
+   "bilder/material/pkbmwsm-1-3.webp"
+  ]
+ }
+}
