@@ -24,6 +24,8 @@ Die Handreichung ordnet den Lehrplaninhalten (am Beispiel Sachsen) Ziele der **E
 | **Alltägliches Erzählen:** Erlebnisse erzählen, zusammenhängend erzählen, Meinungen über Erzähltes austauschen | Herstellen des „roten Faden“, beim Thema bleiben (Kohärenz); Beachten des Vorwissens der Zuhörer: unbekannte Personen, Orte usw. einführen |
 | **Verfahren zum sinnverstehenden Lesen** von Wörtern, Sätzen und Texten (Textinhalt mit eigenen Worten wiedergeben, Überprüfen von Gelesenem auf Stimmigkeit, Austausch über Gelesenes) | Erzählen zum Text unter Einhaltung angemessenen Tempos; Einführen der Personen; Darstellen des chronologischen Ablaufs; Finden und Nutzen geeigneter Satzverbindungen (kohäsive Mittel: Konjunktionen, Pronomen) |
 | **Formen des Miteinandersprechens** | Beim Thema bleiben (Kohärenz); Wählen sinnvoller und abwechslungsreicher Verbindungen (kohäsive Mittel) |
+| **Gesprächsregeln:** deutlich, zusammenhängend sprechen, Gesprächspartner ansehen, Äußerungen folgen, ausreden lassen | Beachten der Textkohärenz; Einsetzen kohäsiver Mittel; Berücksichtigen des Vorwissens der Anderen |
+| **Formen des Informierens:** zusammenhängend einfache Erklärungen geben; Informationen in zusammenhängenden Sätzen vor einer Gruppe wiedergeben | Beachten der Kohärenz |
 
 ### Bildergeschichten als Erzählimpuls [[sks 78]]
 Im Unterricht sollten nicht nur Erzählkreise (z. B. der Morgenkreis) genutzt werden. Für freies Erzählen sind auch andere Formen umsetzbar. Gut können **Bildergeschichten** als Impulse genutzt werden. Diese Ereignisstruktur hilft den Kindern als Orientierung.

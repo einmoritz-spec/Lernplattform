@@ -13,12 +13,15 @@ schlagworte: Satzarten, Aussagesatz, Fragesatz, Aufforderungssatz, Ausrufesatz, 
 Es gibt vier Satzarten. Sie sind unterschiedlich aufgebaut, haben verschiedene **Satzschlusszeichen** und drücken verschiedene Absichten aus (erzählen, mitteilen, fragen, bitten, auffordern, rufen): *Ich mache das Frühstück. – Wer möchte ein Ei? – Koch uns allen ein Ei. – Lecker!*
 
 ### Aussagesatz [[gsg 107]]
-Er sagt etwas aus, teilt mit oder stellt fest und ist die häufigste Satzart. Er endet mit einem **Punkt**; die **Verbform steht an zweiter Stelle** (*Sonntags frühstücken wir gemeinsam.*). Am Ende senkt sich die Stimme.
+Mit dem **Aussagesatz** wird etwas ausgesagt, mitgeteilt oder festgestellt. Er wird in unserer Sprache am häufigsten verwendet. Der Aussagesatz endet mit einem **Punkt**: *Leo kocht gerne weiche Eier.* Im Aussagesatz steht die **konjugierte Verbform an zweiter Stelle** im Satz: *Sonntags frühstücken wir gemeinsam. Alle sitzen um den Tisch. Manchmal verschläft Mama.* Am Ende eines Aussagesatzes senkt sich die Stimme.
 
-### Fragesatz [[gsg 110]]
-Er endet mit einem **Fragezeichen**; am Ende hebt sich die Stimme. [[gsg 109]]
-- **Entscheidungsfragen** beantwortet man mit *ja, nein, nie, vielleicht*; die Verbform steht meist **an erster Stelle** (*Magst du Cornflakes?*). [[gsg 108]]
-- **Ergänzungsfragen** beginnen mit einem **Fragewort**; die Verbform steht meist direkt dahinter (*Was gibt es zu trinken?*). Nach Ort fragt man mit *wo, wohin, woher*, nach Zeit mit *wann, wie oft, wie lange*, nach dem Grund mit *warum, weshalb, wozu*, nach Art und Weise mit *wie, womit, woraus*. *Wer* und *was* werden gebeugt (*wessen, wem, wen*). [[gsg 111]]
+### Fragesatz
+Mit dem **Fragesatz** kann man etwas erfragen, was man noch nicht weiß. Der Fragesatz endet mit einem **Fragezeichen**: *Wo ist Mama?* [[gsg 108]] Am Ende eines Fragesatzes hebt sich die Stimme. [[gsg 109]]
+- **Entscheidungsfragen:** Auf diese antwortet man mit *ja, nein, nie* – will man sich nicht festlegen, antwortet man mit *vielleicht* oder *mal sehen*. Die konjugierte Verbform steht bei Entscheidungsfragen meistens **an erster Stelle** (*Magst du Cornflakes? Ja. Spielt ihr nach dem Frühstück? Mal sehen.*). [[gsg 108]]
+- **Ergänzungsfragen** werden durch **Fragewörter** eingeleitet. Auf diese kann man mit einem Wort, mit mehreren Wörtern oder mit einem Satz antworten. Die konjugierte Verbform steht bei Ergänzungsfragen meistens **direkt hinter dem Fragewort** (*Was gibt es zu trinken? Orangensaft und Milch. Wem gehört dieses Glas? Mir.*). [[gsg 109]]
+- Die Fragewörter **wer** oder **was** stehen im Fragesatz als Stellvertreter eines Nomens. *Wer* steht für eine Person, *was* steht für eine Sache. Sie gehören zu den **Pronomen** und werden **dekliniert (gebeugt)**: *Wer war der Täter? Wessen Idee war das bloß? Wem fällt so etwas nur ein? Wen verhaften wir jetzt? Was brauchen wir dafür?* [[gsg 110]]
+- Die Fragewörter **welcher, welche, welches** werden auch dekliniert. Sie kommen als Begleiter (*Welche Schere nehmen wir?*) oder als Stellvertreter eines Nomens vor; als Stellvertreter ersetzen sie ein Nomen, das bereits genannt wurde (*Welche ist dafür die beste?*). [[gsg 110]]
+- Die Fragewörter, mit denen man nach Ort, Zeit, einem Grund oder nach der Art und Weise fragt, **verändern ihre Form nicht**: Ort/Richtung/Herkunft *wo, wohin, woher, wie weit*; Zeit/Dauer/Wiederholung *wann, wie oft, wie lange*; Grund/Zweck *warum, weshalb, wieso, wodurch, wozu*; Art und Weise *wie, wie viel, wie sehr, woraus, womit*. Häufig steht vor Fragewörtern noch eine Präposition, zum Beispiel: *Seit wann? Bis wann? Um wie viel? Für wie lange?* [[gsg 111]]
 
 ### Aufforderungssatz [[gsg 113]]
 Er spricht Personen direkt an und drückt Befehle, Aufforderungen oder Wünsche aus. Er endet mit einem **Punkt** – mit **Ausrufezeichen**, wenn man es sehr bestimmt sagen will (*Schau mal in den Briefkasten. Hol jetzt sofort die Zeitung!*). Meist steht das Verb in der **Befehlsform am Satzanfang**; ohne direkte Anrede steht es in der Grundform am Ende (*Bei Rot anhalten!*). [[gsg 112]]

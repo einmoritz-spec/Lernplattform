@@ -14,14 +14,14 @@ Zuhören ist mehr als Hören – es ist eine **aktive** Tätigkeit: aufmerksam s
 ### Zuhören im Lehrplan
 Die Kompetenzbereiche des Faches Deutsch bilden die sprachlichen Herausforderungen, die an Schulanfängerinnen und Schulanfänger gestellt werden, entsprechend ab: Sie sollen ihre Fähigkeiten im **Sprechen und Zuhören** verfeinern, Lesen und Schreiben lernen und Sprache sowie deren Gebrauch analysieren und reflektieren lernen. [[sks 9]]
 
-Als Kompetenz für Klasse 1/2 nennt die Handreichung (am sächsischen Lehrplan) **verstehend zuhören – z. B. gezielt nachfragen**. Zum Lehrplaninhalt **Aspekte aktiven Zuhörens** gehören als Anknüpfungspunkte zur Förderung: [[sks 14]]
-- Einhalten von Blickkontakt
-- Einhalten des Sprecherwechsels
-- Ertragen und berücksichtigen von Pausen
-- Anwenden von Repair-Strategien, wenn Passagen nicht verstanden wurden [[sks 38]]
-- Adäquates Einsetzen von nonverbalen Kommunikationsmitteln: Mimik und Gestik richtig deuten [[sks 38]]
+Als Kompetenz für Klasse 1/2 nennt die Handreichung (am sächsischen Lehrplan) **verstehend zuhören – z. B. gezielt nachfragen**. [[sks 14]]
 
-Mögliche Unterstützungsbedarfe im Bereich Kommunikation-Pragmatik werden auf ganz unterschiedliche Weise sichtbar. So kann einerseits die **Rolle als Zuhörer** nicht angemessen ausgeübt werden, andererseits kann die adäquate Verwendung von Sprache in Gesprächen und Geschichten betroffen sein. [[sks 14]]
+Zum Lehrplaninhalt **Aspekte aktiven Zuhörens: Motive und Bedingungen, verstehen** gehören als Anknüpfungspunkte zur Förderung: [[sks 38]]
+- Förderung der Basiskompetenzen: Einhalten von Blickkontakt [[sks 38]]
+- Förderung des Kommunikationsverhaltens: Einhalten des Sprecherwechsels, Ertragen und berücksichtigen von Pausen, Anwenden von Repair-Strategien, wenn Passagen nicht verstanden wurden [[sks 38]]
+- Förderung nonverbaler Kommunikation: Adäquates Einsetzen von nonverbalen Kommunikationsmitteln: Mimik und Gestik richtig deuten [[sks 38]]
+
+Mögliche Unterstützungsbedarfe im Bereich Kommunikation-Pragmatik werden auf ganz unterschiedliche Weise sichtbar, sind äußerst heterogen und können unterschiedliche Bereiche der Kommunikation betreffen. So kann einerseits die **Rolle als Zuhörer** nicht angemessen ausgeübt werden, andererseits kann die adäquate Verwendung von Sprache in Gesprächen und Geschichten betroffen sein. [[sks 14]]
 
 ### Auditive Wahrnehmung
 Besonders relevant für die sprachliche Entwicklung von Kindern ist der Teilbereich der auditiven Wahrnehmung. Fortlaufend müssen Informationen wie Geräusche oder Sprache aus der Umgebung aufgenommen, in wichtige und unwichtige Reize unterschieden und verarbeitet werden. Die auditive Wahrnehmung betrifft also nicht das Hören an sich, sondern beschreibt die Leistung, **Gehörtes zu erfassen, zu ordnen und zu interpretieren, zu verarbeiten und im Anschluss wiederzugeben**. [[sks 57]]

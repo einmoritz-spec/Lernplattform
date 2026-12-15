@@ -13,23 +13,32 @@ schlagworte: Verb, Tunwort, Zeitwort, Grundform, Infinitiv, Personalform, Präse
 ### Was Verben sind [[gsg 34]]
 Mit **Verben** (Tunwörter, Zeitwörter) drückt man aus, was jemand **tut** (*graben, pflanzen*), was **geschieht** (*regnen, wachsen*) oder in welchem **Zustand** sich jemand oder etwas befindet (*schlafen, liegen*). Im Wörterbuch stehen Verben in der **Grundform** (Infinitiv): *lachen, sitzen*. Verben bestehen aus mindestens zwei Teilen, dem **Wortstamm** und einer **Endung**: *sing-en, bastel-n*. [[gsg 35]]
 
-### Konjugation: Personalformen [[gsg 37–38]]
-Im Satz verändert das Verb seine Form, je nachdem **wer** etwas tut und **wann** etwas geschieht (**Konjugation**). **Regelmäßige** (schwache) Verben verändern sich wenig (*suchen – er suchte*), **unregelmäßige** (starke) stark (*essen – sie isst – er aß*). [[gsg 35]]
+### Konjugation: Personalformen
+Wenn man ein Verb im Satz verwendet, verändert es seine Form, je nachdem **wer** etwas tut und **wann** etwas geschieht. Diese Veränderung nennt man **Konjugation**. Manche Verben verändern sich nur wenig oder schwach. Man nennt sie **regelmäßige Verben** (*suchen – Er suchte seine Brille.*). Manche verändern sich stark. Das sind die **unregelmäßigen Verben** (*essen – Sie isst viel. Er aß wenig.*). [[gsg 35]]
+
+Bei der Konjugation unterscheidet man die 1. Person, 2. Person und 3. Person im Singular und Plural. Dadurch wird deutlich, ob man von sich spricht, jemanden direkt anspricht oder über andere spricht. In der Grammatik versteht man unter Person nicht nur Menschen, sondern auch Tiere, Gegenstände und etwas Nichtgegenständliches. [[gsg 36]]
 
 | | Singular | Plural |
 |---|---|---|
-| 1. Person (spricht von sich) | ich spiele | wir spielen |
-| 2. Person (wird angesprochen) | du spielst | ihr spielt |
-| 3. Person (über andere) | er / sie / es spielt | sie spielen [[gsg 36]] |
+| 1. Person: Eine Person meint sich selbst (Singular) oder sich selbst und andere (Plural). | ich spiele | wir spielen |
+| 2. Person: Eine Person (Singular) oder mehrere Personen (Plural) werden direkt angesprochen. | du spielst | ihr spielt |
+| 3. Person: Es wird über Personen (Singular oder Plural) gesprochen. | er / sie / es spielt | sie spielen |
 
-**Reflexive Verben** stehen mit *sich*, das sich auf das Subjekt zurückbezieht (*ich wasche mich, du wäschst dich*); **echte** reflexive Verben brauchen es immer (*sich beeilen, sich freuen, sich verspäten*). Mit dem **Imperativ** (Befehlsform) spricht man jemanden direkt an – als Bitte, Aufforderung oder Verbot, in Du-, Ihr- und Sie-Form: *Nimm bitte Rücksicht! Nehmt … ! Nehmen Sie … !* [[gsg 39]]
+Vor viele Verben kann man das Wörtchen *sich* setzen. Diese Verben nennt man **reflexive Verben**. Reflexiv bedeutet **rückbezüglich**. Das Wörtchen *sich* bezieht sich dann zurück auf das Subjekt im Satz. Es verändert seine Form: *Ich wasche mich. Du wäschst dich. Er, sie, es wäscht sich. Wir waschen uns. Ihr wascht euch. Sie waschen sich.* Verben, die man mit und ohne das Wörtchen *sich* benutzen kann, nennt man **unechte reflexive Verben**, zum Beispiel: *lieben – sich lieben, verstehen – sich verstehen, treffen – sich treffen*. [[gsg 37]]
 
-### Tempus: Zeitformen [[gsg 40–47]]
-Es gibt drei **Zeitstufen** (früher, jetzt, später) und passende **Zeitformen**:
-- **Präsens** (Gegenwart): was gerade geschieht oder immer gilt (*Köln liegt am Rhein*); mit *morgen, bald* auch für Zukünftiges. Endungen bei regelmäßigen Verben: *-e, -st, -t, -en, -t, -en* (*ich male, du malst …*). Unregelmäßige ändern den Vokal: *fahren – du fährst, lesen – sie liest, geben – er gibt*.
-- **Präteritum** (1. Vergangenheit, **Erzählzeit**): für Vergangenes, vor allem in Märchen und Geschichten. Regelmäßig mit *-te, -test, -te, -ten, -tet, -ten* (*ich malte*); unregelmäßig mit Vokalwechsel (*schreiben – schrieb, laufen – lief, kommen – kam*).
-- **Perfekt** (2. Vergangenheit, **Sprechvergangenheit**): wenn man über Vergangenes spricht; zusammengesetzt mit **haben** (*ich habe gemalt*) oder – bei Bewegung oder Veränderung – mit **sein** (*ich bin gefallen*; ebenso *fahren, rennen, laufen, fliegen, krabbeln*).
-- **Futur** (Zukunft): was noch nicht stattgefunden hat, auch Vermutung oder Absicht; mit **werden** (*ich werde malen*).
+**Echte reflexive Verben** brauchen immer das Wörtchen *sich*. Man kann es nicht weglassen. Je nachdem mit welchem Verb das Wörtchen *sich* auftritt, verändert sich der Fall, in dem es steht: Akkusativ *Ich ärgere mich. Du ärgerst dich.* – Dativ *Ich schade mir. Du schadest dir.* Echte reflexive Verben sind zum Beispiel: *sich erholen, sich beeilen, sich bedanken, sich wundern, sich verspäten, sich freuen*. [[gsg 38]]
+
+Mit dem **Imperativ** (Befehlsform) wird jemand direkt angesprochen. Man kann jemanden um etwas bitten, jemanden auffordern, etwas zu tun, oder jemandem etwas verbieten. Dafür gibt es die Du-Form, die Ihr-Form und die Höflichkeitsform Sie: Bitte *Nimm / Nehmt / Nehmen Sie bitte auf andere Rücksicht!* – Aufforderung *Beeile dich! Beeilt euch! Beeilen Sie sich!* – Verbot *Steig / Steigt / Steigen Sie nicht über die Bande!* [[gsg 39]]
+
+### Tempus: Zeitformen
+Es gibt die drei **Zeitstufen** früher, jetzt, später und dazu passende **Zeitformen** des Verbs (**Tempus**). Das Verb verändert seine Form, je nachdem in welcher Zeitstufe etwas geschieht oder stattfindet: früher *ich malte, ich habe gemalt* – jetzt *ich male* – später *ich werde malen*. [[gsg 40]]
+- Das **Präsens** (Gegenwartsform) ist eine Zeitform, die verwendet wird, wenn man ausdrücken will, was gerade geschieht oder was immer gültig ist (*Melih malt gerade ein Bild. Köln liegt am Rhein.*). Mit Zeitangaben wie *morgen, bald, später, nächstes Jahr* kann das Präsens verwendet werden, selbst wenn etwas erst in der Zukunft geschieht (*Morgen malt er weiter.*). [[gsg 41]]
+- Bei regelmäßigen Verben wird das Präsens aus dem Wortstamm und den Endungen *-e, -st, -t, -en, -t, -en* gebildet (*ich male, du malst, er/sie/es malt, wir malen, ihr malt, sie malen*). Bei den unregelmäßigen Verben ist es nicht so einfach. Sie verändern sich stark: *fahren – du fährst, dürfen – ich darf, mögen – er mag, lesen – sie liest, geben – er gibt, laufen – du läufst, wissen – er weiß*. [[gsg 42]]
+- Das **Präteritum** (1. Vergangenheitsform) ist eine Zeitform, die verwendet wird, wenn man ausdrücken will, was schon einige Zeit zurückliegt, was vorbei ist. Das Präteritum wird vor allem in Märchen, Geschichten und Erzählungen verwendet. Das Präteritum nennt man auch **Erzählzeit**. [[gsg 43]]
+- Bei regelmäßigen Verben wird das Präteritum aus dem Wortstamm und den Endungen *-te, -test, -te, -ten, -tet, -ten* gebildet (*ich malte, du maltest …*). Unregelmäßige Verben verändern sich im Präteritum stark: *schreiben – du schriebst, laufen – ich lief, fangen – er fing, lesen – sie las, mögen – er mochte, dürfen – du durftest, wissen – er wusste, fahren – wir fuhren, beginnen – es begann, fallen – ich fiel, kommen – er kam*. [[gsg 44]]
+- Das **Perfekt** (2. Vergangenheitsform) ist eine Zeitform, die meistens verwendet wird, wenn man über etwas Vergangenes spricht. Das Perfekt nennt man auch **Sprechvergangenheit** (*„Gestern hat Melih ein großes Bild gemalt.“*). [[gsg 45]]
+- Das Perfekt ist eine **zusammengesetzte Zeitform**. Sie wird mit den Hilfsverben **haben** oder **sein** gebildet (*ich habe gemalt*). Verben, die eine Bewegung oder Veränderung ausdrücken, werden im Perfekt mit dem Hilfsverb *sein* gebildet (*ich bin gefallen*). Verben, die eine Bewegung ausdrücken, sind zum Beispiel: *fallen, fahren, rennen, rasen, laufen, fliegen, krabbeln, schleichen*. [[gsg 46]]
+- Das **Futur** (Zukunftsform) ist eine Zeitform, die verwendet wird, wenn man ausdrücken will, was noch nicht stattgefunden hat. Man kann damit aber auch eine Vermutung oder eine Absicht äußern (*Sicher werden viele Eltern kommen. Ich werde bestimmt auch hingehen.*). Das Futur ist eine zusammengesetzte Zeitform. Sie wird mit dem Hilfsverb **werden** gebildet (*ich werde malen, du wirst malen …*). [[gsg 47]]
 
 ### Aktiv und Passiv [[gsg 48–49]]
 Im **Aktiv** sagt man, was jemand tut (*Sam repariert das Fahrrad*), im **Passiv**, was mit jemandem oder etwas gemacht wird (*Das Fahrrad wird von Sam repariert*). Das Passiv wird mit *werden* gebildet und gibt es in allen Zeitformen. In den Grundschul-Lehrplänen spielt es kaum eine Rolle. [[ohne Beleg]]

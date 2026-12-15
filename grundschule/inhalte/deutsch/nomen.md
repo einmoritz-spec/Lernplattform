@@ -13,36 +13,49 @@ schlagworte: Nomen, Substantiv, Hauptwort, Namenwort, Artikel, Begleiter, Einzah
 ### Was Nomen sind [[gsg 8]]
 Wörter, die mit großem Anfangsbuchstaben geschrieben werden, sind **Nomen** (Substantive, Namenwörter). Mit Nomen bezeichnet man Lebewesen, Pflanzen und Gegenstände – diese heißen **Konkreta**, weil sie etwas Sichtbares, Hörbares oder Anfassbares benennen. Dazu gehören auch **Eigennamen** (*Max, Mannheim, Rhein*), **Sammelnamen** (*Insekten, Möbel, Obst*) und **Stoffnamen** (*Wasser, Salz, Wolle*). Nomen für etwas Nichtgegenständliches, das man fühlt, denkt oder sich nur vorstellt, heißen **Abstrakta**: *die Freude, das Glück, die Klugheit, die Wut, der Traum, die Musik*. Abstrakta sind für Kinder schwerer als Nomen zu erkennen, weil man sie nicht anfassen kann. [[gsg 9]]
 
-### Genus: das Geschlecht [[gsg 10]]
-Jedes Nomen hat ein **Genus**: männlich (*der Kater*), weiblich (*die Kiste*) oder sächlich (*das Bild*). Man erkennt es am **Artikel**. Bei Menschen und Tieren passt es oft zum **natürlichen Geschlecht** (*der Hahn – die Henne*); bei den meisten Nomen gibt es aber keine Regel – das **grammatische Geschlecht** lässt sich nicht biologisch erklären (*der Stift, die Mappe, das Heft*). Manche Endungen verraten es: [[gsg 11]]
+### Genus: das Geschlecht
+Jedes Nomen hat ein **Genus**. Das Geschlecht des Nomens ist entweder **männlich**, **weiblich** oder **sächlich**. Man erkennt es an seinem **Artikel (Begleiter)**: *der Kater, der Korb – die Ärztin, die Kiste – das Kind, das Bild*. [[gsg 10]]
+
+Bei Nomen, die Menschen oder Tiere bezeichnen, kann man das Geschlecht oft leicht erkennen (**natürliches Geschlecht**): *die Frau, der Mann, die Tochter, der Sohn; der Hahn, die Henne, der Hund, die Hündin, der Stier, die Kuh*. Für die meisten Nomen gibt es aber keine Regel, die hilft, das Geschlecht des Nomens zu bestimmen. Man kann es biologisch nicht erklären. Es heißt deshalb **grammatisches Geschlecht**: *der Bus, die Straßenbahn, das Auto; der Stift, die Mappe, das Heft*. [[gsg 11]]
+
+Das Geschlecht einiger Nomen ist an bestimmten **Wortbausteinen am Ende des Wortes** zu erkennen: [[gsg 12]]
 
 | männlich | weiblich | sächlich |
 |---|---|---|
-| -ling (*der Schmetterling*) | -ei (*die Bücherei*) | -chen (*das Wäldchen*) |
-| -ig (*der König*) | -keit (*die Fröhlichkeit*) | -lein (*das Ringlein*) |
-| -ich (*der Teppich*) | -ung (*die Werbung*) | -tum (*das Eigentum*) |
-| -s (*der Fuchs*) | -heit, -in, -schaft (*die Kindheit, die Schülerin, die Freundschaft*) | -ment (*das Dokument*) [[gsg 12]] |
+| -ling (*der Schmetterling, der Liebling*) | -ei (*die Bücherei, die Gärtnerei*) | -chen (*das Wäldchen, das Schäfchen*) |
+| -ig (*der König, der Käfig*) | -keit (*die Fröhlichkeit, die Sauberkeit*) | -lein (*das Ringlein, das Männlein*) |
+| -ich (*der Rettich, der Teppich*) | -ung (*die Nahrung, die Werbung*) | -tum (*das Eigentum, das Altertum*) |
+| -s (*der Klaps, der Fuchs*) | -heit (*die Kindheit, die Schönheit*) | -ment (*das Experiment, das Dokument*) |
+| | -in (*die Schülerin, die Geigerin*), -schaft (*die Freundschaft, die Verwandtschaft*) | |
 
-Der Artikel kann die Bedeutung gleich lautender Nomen unterscheiden (*der Kiefer* – Teil des Kopfes, *die Kiefer* – Baum); manche haben bei gleichem Artikel zwei Bedeutungen (*die Bank*). Bei **zusammengesetzten Nomen** bestimmt das **Grundwort** am Ende das Geschlecht: *die Hand + der Ball → der Handball*. [[gsg 13]]
+Das Geschlecht des Nomens wird durch den Artikel angezeigt. Dieser kann die Bedeutung gleichlautender Nomen verändern: *der Kiefer* (Teil des Kopfes) – *die Kiefer* (Baum). Es gibt auch gleichlautende Nomen, die bei gleichem Geschlecht etwas Unterschiedliches bedeuten: *die Bank* (Geldinstitut) – *die Bank* (Sitzgelegenheit). [[gsg 13]]
+
+**Zusammengesetzte Nomen** bestehen aus Grund- und Bestimmungswort. Das **Grundwort** steht am Ende des zusammengesetzten Nomens und bestimmt sein Geschlecht: *die Hand + der Ball → der Handball; der Fuß + der Ball → der Fußball; das Tennis + der Ball → der Tennisball*. [[gsg 13]]
 
 ### Numerus: Einzahl und Mehrzahl
-**Singular** (Einzahl) für etwas, das einmal da ist, **Plural** (Mehrzahl) für mehrere. Die Mehrzahl wird gebildet [[gsg 14]]
-- mit den Endungen **-e, -n, -en, -er, -s**: *Briefe, Federn, Hemden, Felder, Bonbons*, [[gsg 16]]
-- mit **Umlaut**: *Äpfel, Öfen, Brüder*,
-- mit **Endung und Umlaut**: *Bücher, Bälle, Frösche, Mäuse*, [[gsg 16]]
-- manchmal nur am **Artikel** erkennbar: *der Koffer – die Koffer, das Kissen – die Kissen*. [[gsg 17]]
+Der **Numerus** eines Nomens gibt an, ob etwas nur einmal oder mehrmals vorkommt. Wenn etwas nur einmal vorhanden ist, wird der **Singular** (Einzahl) verwendet. Ist etwas mehrmals vorhanden, verwendet man den **Plural** (Mehrzahl): *ein Stuhl – viele Stühle, drei Stühle, mehrere Stühle*. [[gsg 14]]
 
-Einige **Fremdwörter** haben eigene Formen (*die Atlanten, die Kakteen, die Pizzen, die Museen*). **Keine Mehrzahl** haben meist Eigennamen, Sammelnamen (*das Obst, das Geschirr*), viele Abstrakta (*das Glück, die Wut*) und Stoffnamen (*der Zucker, die Milch*); **nur Mehrzahl** haben z. B. *die Eltern, die Leute, die Geschwister, die Ferien*. [[gsg 15]]
+Die Pluralformen von Nomen werden auf verschiedene Weise gebildet: [[gsg 16]]
+- mit den Endungen **-e, -n, -en, -er, -s**: *der Brief – die Briefe, die Feder – die Federn, das Hemd – die Hemden, das Feld – die Felder, das Bonbon – die Bonbons* [[gsg 16]]
+- mit den **Umlauten ä, ö, ü**: *der Apfel – die Äpfel, der Ofen – die Öfen, der Bruder – die Brüder* [[gsg 16]]
+- mit **Endung und Umlaut**: *das Buch – die Bücher, der Ball – die Bälle, der Frosch – die Frösche, die Maus – die Mäuse* [[gsg 16]]
+- Bei einigen Nomen kann man **nur am Artikel** erkennen, ob es sich um Singular oder Plural handelt: *der Koffer – die Koffer, der Deckel – die Deckel, das Kissen – die Kissen, das Mäuschen – die Mäuschen, das Männlein – die Männlein* [[gsg 17]]
+
+Einige **Fremdwörter** haben eine besondere Pluralform: *der Atlas – die Atlanten, der Kaktus – die Kakteen, die Pizza – die Pizzen, das Lexikon – die Lexika, das Museum – die Museen, das Album – die Alben, der Rhythmus – die Rhythmen, das Konto – die Konten*. Du kannst aber auch sagen: *die Atlasse, die Kaktusse, die Pizzas*. [[gsg 17]]
+
+Es gibt Nomen, die **keine Pluralform** haben: Eigennamen (*Mannheim, der Rhein, Frankreich*), Sammelnamen (*das Obst, das Geschirr, das Gemüse*), Abstrakta (*das Glück, das Wetter, die Wut, der Hunger*), Stoffnamen (*der Zucker, die Milch, das Wasser*). Manche Nomen werden **nur im Plural** verwendet: *die Eltern, die Leute, die Geschwister, die Ferien, die Kosten, die Alpen*. [[gsg 15]]
 
 ### Kasus: die vier Fälle
-Im Satz steht ein Nomen in einem **Fall**; diese Veränderung heißt **Deklination**. Mit der **Frageprobe** findet man den Fall: [[gsg 18]]
+Wenn ein Nomen in einem Satz verwendet wird, verändert es seine Form. Es steht dann in einem bestimmten **Kasus (Fall)**. Das nennt man **Deklination (Beugung)**. [[gsg 18]]
 
-| Fall | Frage | Beispiel |
+Mit der **Frageprobe** kann man den Fall eines Nomens herausfinden. Dazu fragt man nach dem Nomen mit bestimmten Fragewörtern: [[gsg 19]]
+
+| Fall | Fragewort | Beispiel |
 |---|---|---|
-| 1. Fall (Nominativ) | Wer? Was? | *Der Affe* ist traurig. |
-| 2. Fall (Genitiv) | Wessen? | Die Frau *des Affen* ist weg. |
-| 3. Fall (Dativ) | Wem? | Das gefällt *dem Affen* nicht. |
-| 4. Fall (Akkusativ) | Wen? Was? | Wir trösten *den Affen*. [[gsg 18–19]] |
+| 1. Fall (Nominativ) | Wer? Was? | *Der Affe* ist traurig. – Wer ist traurig? → der Affe |
+| 2. Fall (Genitiv) | Wessen? | Die Frau *des Affen* ist weg. – Wessen Frau ist weg? → des Affen |
+| 3. Fall (Dativ) | Wem? | Das gefällt *dem Affen* nicht. – Wem gefällt das nicht? → dem Affen |
+| 4. Fall (Akkusativ) | Wen? Was? | Wir trösten *den Affen*. – Wen trösten wir? → den Affen |
 
 ### Artikel als Begleiter [[gsg 20, 22–25]]
 Der **bestimmte Artikel** (*der, die, das*) steht, wenn man eine bestimmte Person oder Sache meint, der **unbestimmte** (*ein, eine, ein*), wenn man noch nichts Genaueres sagen kann: *Zu unserem Haus gehört ein Garten. Der Garten ist klein.* Die Verneinung ist *kein, keine, kein*. Der unbestimmte Artikel hat keinen Plural – stattdessen *manche, einige, viele, alle*. Zwischen Artikel und Nomen können andere Wörter stehen, oft Adjektive (*der erste Kuss*). Bei Eigennamen, Stoffnamen und Sammelnamen fällt der Artikel oft weg. [[gsg 21]]

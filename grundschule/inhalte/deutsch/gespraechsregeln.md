@@ -24,16 +24,18 @@ Im Bereich der pragmatisch-kommunikativen Fähigkeiten können weiterhin die fol
 - Berücksichtigung individueller kommunikativer Bedürfnisse verschiedener Kommunikationspartner
 - Entwicklung einer **empathischen Gesprächsführung**
 
-### Gesprächsregeln im Lehrplan [[sks 14, 38, 41]]
-Die Handreichung zeigt am sächsischen Lehrplan Deutsch, welche Fähigkeiten hinter den Lehrplaninhalten stehen:
+### Gesprächsregeln im Lehrplan
+Die Handreichung zeigt am sächsischen Lehrplan Deutsch, welche Fähigkeiten hinter den Lehrplaninhalten stehen: [[sks 38]]
 
 | Lehrplaninhalt | Anknüpfungspunkte zur Förderung |
 |---|---|
-| **Gesprächsregeln:** deutlich, zusammenhängend sprechen, Gesprächspartner ansehen, Äußerungen folgen, ausreden lassen | Einhalten von Blickkontakt; Einhalten des Sprecherwechsels (geeignete Pausen setzen, um Übergang zu zeigen); Sprechen in angemessener Lautstärke und Schnelligkeit |
+| **Gesprächsregeln:** deutlich, zusammenhängend sprechen, Gesprächspartner ansehen, Äußerungen folgen, ausreden lassen | Einhalten von Blickkontakt; Einhalten des Sprecherwechsels (geeignete Pausen setzen, um Übergang zu zeigen); Sprechen in angemessener Lautstärke und Schnelligkeit; Beachten der Textkohärenz; Einsetzen kohäsiver Mittel; Berücksichtigen des Vorwissens der Anderen |
 | **Formen des Miteinandersprechens:** alltägliches und sachbezogenes Miteinandersprechen z. B. Reflexion von Lerninhalten, offene Diskussion | Einhalten des Sprecherwechsels; Berücksichtigen des Vorwissens des Zuhörers; Sprechen in angemessener Lautstärke und angemessener Nähe oder Distanz; Einsetzen von Repair-Strategien; Deuten von Gefühlen, die durch Mimik und Gestik vermittelt werden; Beim Thema bleiben (Kohärenz) |
 | **Gebrauchsformen:** Grüßen, Entschuldigen, Bitte, Danke, Telefonieren | Nutzen angemessener Ein- und Ausstiege in Gesprächen; Aufrechterhalten von Gesprächen |
 
-Als Kompetenz für Klasse 1/2 nennt die Handreichung z. B. **sich an Gesprächen beteiligen, gemeinsam entwickelte Gesprächsregeln einhalten**. Zu den pädagogisch beeinflussbaren Faktoren der sprachlich-kommunikativen Entwicklung gehören die **Erarbeitung und Einhaltung von Gesprächsregeln** und die **Ermöglichung von Rückfragen an den Sitznachbarn**.
+Als Kompetenz für Klasse 1/2 nennt die Handreichung z. B. **sich an Gesprächen beteiligen, gemeinsam entwickelte Gesprächsregeln einhalten**. [[sks 14]]
+
+Zu den pädagogisch beeinflussbaren Faktoren der Entwicklung der sprachlich-kommunikativen Fähigkeiten eines Kindes gehören die **Erarbeitung und Einhaltung von Gesprächsregeln** und die **Ermöglichung von Rückfragen an den Sitznachbarn**. [[sks 41]]
 
 ### Typische Regeln
 Gesprächsregeln wirken am besten, wenn die Klasse sie **gemeinsam** erarbeitet (Was braucht ein gutes Gespräch?) und mit Symbolen sichtbar aufhängt. Besser als Verbote sind **positiv formulierte Regeln**: [[ohne Beleg]]

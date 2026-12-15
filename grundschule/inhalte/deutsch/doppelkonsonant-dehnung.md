@@ -43,12 +43,12 @@ Wörter mit schwierigen Lauten musst du üben und auswendig lernen: [[gwb 207]]
 Übungen dazu: [[mat ssf:4]] [[mat ssf:5]]
 
 ### Wortmaterial aus dem Grundwortschatz NRW [[hgr 48–49]]
-- **Doppelkonsonanten** (Auswahl aus 89 Wörtern): *alle, Ball, schnell, Teller, toll, kommen, schwimmen, Zimmer, dann, kennen, Sonne, Spinne, Puppe, Treppe, besser, essen, Klasse, Wasser, Bett, Mutter, Gewitter*
-- **ck:** *erschrecken, Frühstück, Glück, gucken, Jacke, pflücken, Rock, Stück, verrückt, verstecken, zurück*
-- **tz:** *jetzt, Katze, letzte, Mütze, Platz, plötzlich, schmutzig, sitzen, spritzen, verletzen*
-- **silbentrennendes h:** *Fernseher, gehen, geschehen, Kuh, Nähe, ruhig, sehen, stehen, Uhu, ziehen*
-- **Dehnungs-h (Merkwörter):** *befehlen, belohnen, erzählen, fahren, Fahrrad, fehlen, Jahr, Lehrer, mehr, nehmen, ohne, sehr, Uhr, wohnen, Zahn*
-- **Doppelvokal (Merkwörter):** *Boot, doof, Erdbeere, Haar, Idee, leer, Meer, paar, Schnee, See, Waage, Zoo*
+- **Doppelkonsonanten** (jeweils nach a, e, i, o, u) – 89 Wörter mit Markierung des Kurzvokals durch *ll, mm, nn, pp, rr, ss, tt*, Auswahl: *alle, Ball, schnell, Teller, toll, kommen, schwimmen, Zimmer, dann, kennen, Sonne, Spinne, Puppe, Treppe, besser, essen, Klasse, Wasser, Bett, Mutter, Gewitter*
+- **13 Wörter mit ck:** *erschrecken, erschrickt, Frühstück, Glück, gucken, Jacke, pflücken, Rock, schrecklich, Stück, verrückt, verstecken, zurück*
+- **10 Wörter mit tz:** *jetzt, Katze, letzte, Mütze, Platz, plötzlich, schmutzig, sitzen, spritzen, verletzen*
+- **14 Wörter mit silbentrennendem h** – ggf. in Grundform bzw. im Plural: *Fernseher, Frühstück, gehen, geschehen, Kuh, Nähe, ruhig, sehen, sieht, stehen, Uhu, Ungeheuer, Weihnachten, ziehen*
+- **25 Wörter mit sog. Dehnungs-h am Ende der betonten Silbe (Merkwörter):** *befehlen, befiehlt, belohnen, erzählen, fährt, fahren, Fahrrad, fehlen, Feuerwehr, gefährlich, ihm, ihn, ihr, Jahr, Lehrer, mehr, mitnehmen, nehmen, ohne, sehr, Uhr, Vorfahrt, wahr, wohnen, Zahn*
+- **12 Wörter mit Doppelvokal (Merkwörter):** *Boot, doof, Erdbeere, Haar, Idee, leer, Meer, paar, Schnee, See, Waage, Zoo*
 
 ### Weitere Merkhilfe
 > Nach l, n, r – das merke ja – steht nie tz und nie ck (*Wolke, Herz, Pilz*). [[ohne Beleg]]
@@ -91,9 +91,9 @@ Manche Wörter muss ich mir merken – zum Beispiel Wörter mit **Dehnungs-h** (
 - Ich schreibe die Merkwörter mit Dehnungs-h geordnet auf das Lernplakat. [[mat ssf:4]]
 - Ich suche das passende Reimwort und lerne den Spruch auswendig. [[mat ssf:5]]
 
-### Aus der Handreichung [[hgr 20]]
-- **Forscherstunde „Doppelkonsonanten erforschen“:** Forschergruppen bekommen Wörter mit zwei gleichen oder zwei unterschiedlichen Konsonanten nach dem ersten, kurzen Vokal (z. B. *besser, halb, hallo, nett, Nest, Tasse, Taste, wird, Wolke, will, willst, wollen, wollte* plus Wörter aus dem individuellen Wortschatz). Auftrag: *Erforscht die Wörter! Was fällt euch auf und was denkt ihr darüber?* Mögliche Beobachtungen: verschiedene Wortarten; Wörter mit einer und mit zwei Silben; alle haben einen kurzen Vokal; alle haben nach dem kurzen Vokal mindestens zwei Konsonanten. Die Entdeckungen werden in der Klasse diskutiert, die Lehrperson bündelt, zeigt Irrwege auf und bietet Anschlussaufgaben an.
-- **Vokale über die Mundstellung unterscheiden** statt über die Dauer: Kieferöffnung, Zungenlage, gespannte oder ungespannte Lippen (hgr 9).
+### Aus der Handreichung
+- **Forscherstunde „Doppelkonsonanten erforschen“:** Forschergruppen bekommen Wörter mit zwei gleichen oder zwei unterschiedlichen Konsonanten nach dem ersten, kurzen Vokal (z. B. *besser, halb, hallo, nett, Nest, Tasse, Taste, wird, Wolke, will, willst, wollen* und *wollte* aus dem Grundwortschatz plus Wörter aus dem individuellen Wortschatz). Auftrag: *Erforscht die Wörter! Was fällt euch auf und was denkt ihr darüber?* Mögliche Beobachtungen: Es gibt verschiedene Wortarten. Es gibt Wörter mit ein und mit zwei Silben. Alle Wörter haben einen kurzen Vokal. Alle haben nach dem kurzen Vokal mindestens zwei Konsonanten. Die Entdeckungen werden in der Klasse diskutiert; dabei sind nicht nur die erwarteten, sondern auch unterschiedliche Entdeckungen, Erklärungen und Eigenregeln der Kinder anzuerkennen. Die Lehrperson hat die Aufgabe, Erkenntnisse zu bündeln oder zu präzisieren, Irrwege aufzuzeigen und Anschlussaufgaben zur Sicherung und zum Transfer anzubieten. [[hgr 20]]
+- **Vokale über die Mundstellung unterscheiden** statt über die Dauer: Kieferöffnung, Zungenlage, gespannte oder ungespannte Lippen. [[hgr 9]]
 
 ### Weitere Ideen
 - **Silbenbögen** malen und Doppelkonsonanten einfärben. [[ohne Beleg]]

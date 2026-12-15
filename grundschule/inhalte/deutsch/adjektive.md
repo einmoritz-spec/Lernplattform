@@ -13,20 +13,30 @@ schlagworte: Adjektiv, Wiewort, Eigenschaftswort, steigern, Grundstufe, Vergleic
 ### Was Adjektive sind [[gsg 26]]
 **Adjektive** (Wiewörter, Eigenschaftswörter) sagen, **wie** etwas ist. Sie bezeichnen Eigenschaften und Merkmale von Lebewesen, Gegenständen und Gefühlen; man verwendet sie, um etwas zu **verdeutlichen**, zu **unterscheiden** und zu **bewerten**: *lang, dick, spannend, lustig, laut, schrecklich*. Adjektive werden kleingeschrieben.
 
-### Vor und nach dem Nomen [[gsg 28]]
-- **Vor dem Nomen** verändert sich das Adjektiv mit dem Nomen, es wird **dekliniert**: *der alte Esel, des alten Esels, dem alten Esel, den alten Esel* – ebenso im Plural *(die alten Esel, den alten Eseln)*. [[gsg 27]]
-- **Nach dem Nomen** steht es meist mit *sein, werden* oder *bleiben* und **verändert seine Form nicht**: *Die Suppe ist salzig. Die Gäste werden wütend. Der Koch bleibt ruhig.* [[gsg 29]]
-- Bezieht es sich auf ein **Verb**, beschreibt es dieses näher und bleibt ebenfalls unverändert: *Felix singt falsch.* [[gsg 29]]
+### Vor und nach dem Nomen
+- Das Adjektiv kann direkt **vor dem Nomen** stehen. Dann verändert es sich mit dem Nomen. Es wird **dekliniert (gebeugt)**. [[gsg 27]]
+- männlich: *Der alte Esel schreit. Das Fell des alten Esels ist struppig. Dem alten Esel fällt das Tragen schwer. Den alten Esel will keiner mehr.* [[gsg 27]]
+- weiblich: *Die alte Gans schnattert. Das Gefieder der alten Gans ist stumpf. Der alten Gans fällt das Fliegen schwer. Die alte Gans will keiner mehr.* [[gsg 27]]
+- sächlich: *Das alte Schaf blökt. Die Wolle des alten Schafes ist dünn. Dem alten Schaf fällt das Gehen schwer. Das alte Schaf will keiner mehr.* [[gsg 28]]
+- Plural in den vier Fällen: *die alten Esel/Gänse/Schafe – der alten Esel/Gänse/Schafe – den alten Eseln/Gänsen/Schafen – die alten Esel/Gänse/Schafe.* [[gsg 28]]
+- Das Adjektiv kann auch **nach dem Nomen** stehen. Dann bezieht es sich ebenfalls auf das Nomen, ist aber meistens mit dem Hilfsverb *sein, werden* oder *bleiben* verbunden. Dabei **verändert es seine Form nicht**: *Die Suppe ist salzig. Die Gäste werden wütend. Der Koch bleibt ruhig.* [[gsg 29]]
+- Das Adjektiv kann sich auf ein **Verb** beziehen und dieses näher beschreiben. Dann ist es ein Beiwort zum Verb, ein **Adverb**. Es verändert seine Form nicht: *Felix singt falsch. Der Chorleiter unterbricht zornig die Probe.* [[gsg 29]]
 
-### Steigerung [[gsg 31]]
-Mit der Steigerung drückt man Unterschiede aus und vergleicht. Es gibt drei Stufen: **Grundstufe** (Positiv) *schnell*, **1. Vergleichsstufe** (Komparativ) *schneller*, **2. Vergleichsstufe** (Superlativ) *am schnellsten* bzw. *die schnellste Strecke*. In vielen Lehrwerken heißen sie auch Höher- und Höchststufe. [[gsg 30]]
-- Die 1. Vergleichsstufe wird mit **-er**, die 2. mit **-st** gebildet; manchmal wird ein **-e-** eingeschoben, damit man das Wort besser sprechen kann (*bunt – bunter – am buntesten*). [[gsg 32]]
-- Bei manchen wechseln die Vokale **a, o, u zu ä, ö, ü** (*stark – stärker, grob – gröber, kurz – kürzer*). [[gsg 32]]
-- Einige haben **ganz besondere Formen**: *hoch – höher – am höchsten, gut – besser – am besten, viel – mehr – am meisten*. [[gsg 33]]
-- Beim Vergleichen helfen **so … wie, genauso … wie** (Grundstufe), **als** (1. Vergleichsstufe) und **am** (2. Vergleichsstufe): *Mama rennt so schnell wie ich. Opa rennt schneller als Mama.* [[gsg 32]]
-- **Nicht steigern** lassen sich Adjektive, bei denen man sich kein Mehr oder Weniger vorstellen kann (*blind, tot, stumm, rund, quadratisch, dreieckig, total, super, steinreich, eiskalt*); auch **Farbadjektive** werden meist nicht gesteigert. [[gsg 33]]
+### Steigerung
+Adjektive kann man **steigern**. Man kann damit Unterschiede ausdrücken und etwas miteinander vergleichen. Es gibt drei verschiedene Steigerungsstufen: den **Positiv (Grundstufe)**, den **Komparativ (1. Vergleichsstufe)** und den **Superlativ (2. Vergleichsstufe)**: *die schnelle Strecke – die schnellere Strecke – die schnellste Strecke; schnell rennen – schneller rennen – am schnellsten rennen*. [[gsg 30]]
 
-*gern – lieber – am liebsten* sieht aus wie eine Steigerung, *gern* ist aber ein **Adverb** (Umstandswort). [[gsg 125]]
+In vielen Lehrwerken heißen die Vergleichsstufen auch Höher- und Höchststufe. [[ohne Beleg]]
+
+Bezieht sich das Adjektiv beim Steigern auf ein **Nomen**, wird es in allen Steigerungsstufen **dekliniert (gebeugt)**: *Ich nehme die schnelle Strecke / den schnellen Bus. Tom nimmt die schnellere Strecke / den schnelleren Bus. Lea nimmt die schnellste Strecke / den schnellsten Bus.* Bezieht sich das Adjektiv beim Steigern auf ein **Verb**, dann wird es **nicht dekliniert**: *Ich renne schnell. Tom rennt schneller. Lea rennt am schnellsten.* [[gsg 31]]
+
+Die Vergleichsstufen werden unterschiedlich gebildet:
+- Die 1. Vergleichsstufe wird mit **-er** und die 2. Vergleichsstufe mit **-st** gebildet (*frech – frecher – frechsten*). Bei manchen Adjektiven wird vor -st ein **-e** eingesetzt, weil man dann das Wort besser sprechen kann (*bunt – bunter – buntesten*). [[gsg 32]]
+- Bei manchen Adjektiven wechseln beim Steigern die Vokale von **a, o, u zu ä, ö, ü** (*stark – stärker – stärksten, grob – gröber – gröbsten, kurz – kürzer – kürzesten*). [[gsg 32]]
+- Einige wenige Adjektive haben **ganz besondere Steigerungsformen**: *hoch – höher – am höchsten, gut – besser – am besten, viel – mehr – die meisten*. [[gsg 33]]
+- Wenn man mit Adjektiven etwas direkt miteinander vergleicht, benutzt man die **Vergleichswörter** *so … wie, ebenso … wie, genauso … wie, als* und *am*: *Mama rennt so schnell wie ich. Opa rennt schneller als Mama. Oma rennt am schnellsten von uns.* [[gsg 32]]
+- Nicht alle Adjektive können gesteigert werden, weil man sich ein Mehr oder Weniger davon nicht vorstellen kann. Auch **Farbadjektive** werden meistens nicht gesteigert: *blind, tot, lebendig, stumm, rund, quadratisch, dreieckig, total, super, gelb, rot, grün, arbeitslos, steinreich, eiskalt*. [[gsg 33]]
+
+*gern – lieber – am liebsten* sieht aus wie eine Steigerung, *gern* ist aber ein **Adverb** (Umstandswort). Einige wenige Adverbien kann man steigern, obwohl sie eigentlich unveränderbar sind. [[gsg 69, 125]]
 
 ### Adjektive beim Schreiben
 Treffende Adjektive machen Beschreibungen genau und Geschichten lebendig – nicht möglichst viele, sondern passende. **Wortfelder** (*kalt – eisig, kühl, frostig*) erweitern den Wortschatz; Vergleiche wie „schnell wie der Blitz“ regen zum kreativen Schreiben an. Im Arbeitsblatt-Editor sind Adjektive **grün** markiert. [[ohne Beleg]]

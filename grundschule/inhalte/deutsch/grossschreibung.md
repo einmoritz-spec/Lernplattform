@@ -49,17 +49,21 @@ Wörter mit dem Wortbaustein **ung** sind Nomen. Ich schreibe sie groß. [[ssf 6
 
 Übungen dazu: [[mat ssf:1]]
 
-### Satzinterne Großschreibung – fachlicher Hintergrund [[hgr 10, 65]]
-Das auffälligste Kennzeichen des deutschen Schriftsystems im Vergleich zu allen anderen Alphabetschriften ist die **satzinterne Großschreibung**. Sie ist ein Fehlerschwerpunkt nicht nur in Texten von Schülerinnen und Schülern. Viel leichter ist die Großschreibung am Satzanfang und von Eigennamen. Für Schreiberinnen und Schreiber ist es wichtig zu verstehen, welche Wörter groß geschrieben werden, und nicht, welche klein geschrieben werden.
+### Satzinterne Großschreibung – fachlicher Hintergrund
+Das auffälligste Kennzeichen des deutschen Schriftsystems im Vergleich zu allen anderen Alphabetschriften ist die **satzinterne Großschreibung**. Sie ist ein Fehlerschwerpunkt nicht nur in Texten von Schülerinnen und Schülern. Viel leichter ist die Großschreibung am Satzanfang und von Eigennamen. Für Schreiberinnen und Schreiber ist es wichtig zu verstehen, welche Wörter groß geschrieben werden, und nicht, welche klein geschrieben werden. [[hgr 10]]
 
-Es gibt zwei Ansätze zur Erklärung:
-1. **Über die Wortart:** Nomen bzw. Substantive werden großgeschrieben. Erschwerend ist, dass sich die Wortart nach der Funktion im Satz entscheidet: das Verb *gehen* kann auch als Nomen *beim Gehen* verwendet werden.
+Es gibt zwei Ansätze zur linguistischen Erklärung und unterrichtlichen Vermittlung der satzinternen Großschreibung: [[hgr 10]]
+1. **Über die Wortart:** Nomen bzw. Substantive werden großgeschrieben. Erschwerend ist, dass sich die Wortart nach der Funktion im Satz entscheidet: das Verb *gehen* kann auch als Nomen *beim Gehen* verwendet werden. Zur Bestimmung von Nomen gibt es verschiedene Proben, die hilfreich sein können – aber zugleich auch Schwierigkeiten enthalten:
    - **Artikelprobe:** Wenn ein Artikel vor das Wort gesetzt werden kann, ist es ein Nomen. Die Probe ist schwer, weil es bestimmte, unbestimmte und versteckte Artikel gibt (*beim*). Vor Nomen steht nicht immer ein Artikel (*Die Katze frisst __ Mäuse*) und oft nicht direkt vor dem Nomen (häufige Fehlerquelle: *Die Verrückte maus läuft weg.*).
-   - **Plural-Probe:** Wenn man die Mehrzahl bilden kann, ist es ein Nomen (*die Maus – die Mäuse*). Manche Nomen lassen sich nicht in den Plural setzen (*das Glück*).
+   - **Plural-Probe:** Wenn man die Mehrzahl bilden kann, ist es ein Nomen (*die Maus – die Mäuse*). Manche Nomen lassen sich nicht in den Plural setzen (*das Glück*). [[hgr 10]]
 2. **Über die Syntax (Nominalgruppen):** Erweiterbare Kerne von Nominalgruppen werden großgeschrieben: *Er liebt das Laufen*, weil *Laufen* erweitert werden kann: *Er liebt das schnelle Laufen.*
-   - **Erweiterungsprobe (Attribuierungsprobe):** Wenn vor ein Wort ein Attribut gesetzt werden kann, ist es ein Nomen (*Glück – großes Glück*). Am einfachsten geht sie stets mit demselben Attribut, z. B. „cool“ (*Die Katze frisst coole Mäuse*); schwierig wird es, wenn schon ein Attribut im Satz steht.
+   - **Erweiterungsprobe (Attribuierungsprobe):** Wenn vor ein Wort ein Attribut gesetzt werden kann, ist es ein Nomen und wird großgeschrieben (*Glück – großes Glück; Die Katze frisst graue Mäuse.*). Am einfachsten geht sie stets mit demselben Attribut, z. B. „cool“ (*Die Katze frisst coole Mäuse*); schwierig wird es, wenn im Satz bereits ein anderes Attribut steht (*Die Katze frisst graue Mäuse → Die Katze frisst coole Graue mäuse*). [[hgr 11]]
 
-Die richtige Anwendung der Nomen-Proben erfordert anspruchsvolle grammatische Denkoperationen und setzt beim Kind bereits eine Idee vom Begriff „Wortart“ voraus. Satzinterne Großschreibung gehört zu den **wortübergreifenden Prinzipien**: Sie dienen dazu, dass Leserinnen und Leser die Struktur von Sätzen schnell erfassen können.
+Die richtige Anwendung der Nomen-Proben erfordert anspruchsvolle grammatische, also analytische (Denk-)Operationen und setzt beim Kind bereits eine Idee vom Begriff „Wortart(en)“ voraus. [[hgr 11]]
+
+Satzinterne Großschreibung gehört zu den **wortübergreifenden Prinzipien**: Sie dienen dazu, dass Leserinnen und Leser die Struktur von Sätzen schnell erfassen können. [[hgr 10]]
+
+In der Übersicht über Strategien im Schriftspracherwerb gehört sie mit Wortzwischenräumen und Satzzeichen zu den **satzgrammatischen Markierungen** der wortübergreifenden Strategie („Satzgrammatisches Schreiben“), Beispiel: *Die kleinen Feldmäuse sammeln Körner.* [[hgr 65]]
 
 ### Wie Kinder Großschreibung lernen [[hgr 21]]
 Erst wenn die Lernenden durch Erkundungen bereits implizit eine erste Orientierung gewonnen haben, welche Wörter großgeschrieben werden, ist die satzinterne Großschreibung auch analytisch zu erschließen. Erst dann können grammatische Proben Hilfskonstrukte sein; der Unterricht sollte **verschiedene Proben** anbieten. Wichtig ist, unterschiedlichste Nomen anzubieten (Konkreta und Abstrakta, Satzanfänge und Namen), um von Anfang an eine sachangemessene Begriffsbildung anzuregen und Nomen eben nicht auf „Nomen kann man anfassen“ zu reduzieren.
@@ -70,9 +74,9 @@ Wenn ein Verb oder Adjektiv als Nomen gebraucht wird, schreibt man es groß: *da
 > Die satzinterne Großschreibung ist das auffälligste Kennzeichen der deutschen Schrift im Vergleich zu anderen Alphabetschriften.
 
 ## Typische Fehler
-### Aus dem Buch [[hgr 10]]
-- Artikel steht nicht direkt vor dem Nomen: *Die Verrückte maus läuft weg.*
-- Bei schon vorhandenem Attribut wird das falsche Wort großgeschrieben: *Die Katze frisst coole Graue mäuse.*
+### Aus dem Buch
+- Artikel steht nicht direkt vor dem Nomen: *Die Verrückte maus läuft weg.* [[hgr 10]]
+- Bei schon vorhandenem Attribut wird das falsche Wort großgeschrieben: *Die Katze frisst coole Graue mäuse.* [[hgr 11]]
 
 ### Weitere
 - Abstrakte Nomen klein (*die angst*). [[ohne Beleg]]

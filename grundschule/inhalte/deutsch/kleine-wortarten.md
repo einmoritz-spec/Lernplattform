@@ -20,14 +20,40 @@ Präpositionen treten immer mit einem anderen Wort auf und beschreiben, in welch
 
 Bei *auf, an, hinter, neben, zwischen, vor, über, unter* entscheidet die Frage: **Wo?** (Ort, Lage) → **3. Fall**, **Wohin?** (Richtung) → **4. Fall**: *Tim klettert auf den Turm. Er steht auf dem Turm.*
 
-### Adverb (Umstandswort) [[gsg 29, 66–69]]
-Adverbien liefern zusätzliche Informationen über **Ort** (*oben, links, draußen, hier, überall*), **Zeit** (*jetzt, morgens, oft, immer, gestern*), **Grund** (*deshalb, darum, also, sonst*) und **Art und Weise** (*sehr, gern, bestimmt, nebenbei*). Sie stehen oft beim Verb und **verändern ihre Form nicht**. Einige wenige lassen sich trotzdem steigern: *gern – lieber – am liebsten, oft – häufiger – am häufigsten, viel – mehr – am meisten*. Verwechslungsgefahr: **Adjektive** beziehen sich auf ein Nomen (*kopflose Menschen*), Adverbien auf das Verb (*kopflos herumrennen*).
+### Adverb (Beiwort / Umstandswort)
+**Adverbien** liefern im Satz zusätzliche Informationen: *Ich bin sehr müde. Ich gehe jetzt ins Bett. Also mache ich das Licht aus.* [[gsg 66]]
 
-### Zahlwort (Numerale) [[gsg 70]]
-Zahlwörter geben **Zahl oder Menge** an und kommen in verschiedenen Wortarten vor: *die Fünf* (Nomen), *fünf Wünsche* (Adjektiv), *zehnmal, erstens* (Adverb). **Bestimmte** Zahlwörter nennen die genaue Zahl – Grundzahlen (*eins, zwei, tausend*), Ordnungszahlen (*der Zweite*: Zahl + *-te/-ste*), Bruchzahlen (*ein Viertel*: + *-tel*), Vervielfältigungszahlen (*zweifach*), Wiederholungszahlen (*dreimal*), Einteilungszahlen (*je zwei*). **Unbestimmte** Zahlwörter bezeichnen eine ungenaue Menge: *wenig, einige, viele, ein paar, mehr, zahlreich*. [[gsg 71]]
+Adverbien geben den Ort, die Zeit, den Grund und die Art und Weise an. Sie stehen oft beim Verb. [[gsg 67]]
+- Die Adverbien des **Ortes** geben einen Ort an, ein Ziel oder die Herkunft (*Wo? Wohin? Woher?*): *herauf, überall, unten, oben, links, rechts, draußen, hinten, hier, dort, bergauf, nirgends* – *überall suchen, draußen spielen, links abbiegen*. [[gsg 67]]
+- Die Adverbien der **Zeit** geben einen Zeitpunkt, eine Dauer oder eine Wiederholung an (*Wann? Wie lange? Wie oft?*): *jetzt, abends, oft, gerade, morgens, immer, niemals, damals, endlich, gestern, heute* – *morgens frühstücken, oft lachen, niemals streiten*. [[gsg 67]]
+- Die Adverbien des **Grundes** geben den Grund oder die Ursache einer Handlung oder eines Geschehens an (*Warum? Weshalb? Wieso?*): *daher, darum, deshalb, deswegen, sonst, also* – *darum üben, deshalb feiern, sonst verdursten*. [[gsg 68]]
+- Die Adverbien der **Art und Weise** geben die Art und Weise an, wie etwas geschieht oder vorkommt (*Wie? Auf welche Weise?*): *sehr, kopflos, gern, genauso, haufenweise, nebenbei, bestimmt* – *gern singen, bestimmt gewinnen, kopflos herumrennen*. [[gsg 68]]
 
-### Konjunktion (Bindewort) [[gsg 115–119]]
-Konjunktionen verbinden Wörter und Sätze. Hauptsätze verbinden *und* oder *oder* (dann entfällt das Komma). Nebensätze werden mit Bindewörtern eingeleitet, die den Inhalt bestimmen: Ort (*wo, wohin*), Zeit (*als, nachdem, während, bevor, seit*), Grund (*weil, da*), Art und Weise (*wie, indem*), Gegengrund (*obwohl*), Zweck (*damit*), Folge (*dass, sodass*), Bedingung (*wenn, falls*). → [Haupt- und Nebensatz](#/thema/deutsch/satzgefuege)
+Adverbien **verändern ihre Form nicht**. Einige wenige Adverbien kann man steigern, obwohl sie eigentlich unveränderbar sind: *gern – lieber – am liebsten, oft – häufiger – am häufigsten, viel – mehr – am meisten*. Adjektiv und Adverb kann man leicht verwechseln. **Adjektive** beziehen sich aber immer auf ein Nomen (*Kopflose Menschen können, wenn es brenzlig wird, kopflos herumrennen.*). [[gsg 69]]
+
+Auch ein Adjektiv kann sich auf ein Verb beziehen und dieses näher beschreiben. Dann ist es ein Beiwort zum Verb, ein Adverb: *Felix singt falsch.* [[gsg 29]]
+
+### Zahlwort (Numerale)
+**Numeralien** geben die Zahl oder die Menge an, in der etwas vorkommt oder gemacht wird. Zahlwörter werden in verschiedenen Wortarten verwendet: **Zahlnomen** (*Die Fünf ist meine Lieblingszahl.*), **Zahladjektiv** (*Ich habe fünf Wünsche.*), **Zahladverb** (*zehnmal, erstens, zweitens*). [[gsg 70]]
+
+Es gibt **bestimmte** und **unbestimmte** Zahlwörter. Die bestimmten Zahlwörter geben die genaue Zahl an. Die unbestimmten Zahlwörter bezeichnen eine nicht genaue, unbestimmte Menge. [[gsg 71]]
+- **Kardinalzahlen** (Grundzahlen): *null, eins, zwei, tausend* [[gsg 71]]
+- **Ordinalzahlen** (Ordnungszahlen), Zahl + *-te* oder *-ste*: *der Zweite, der Elfte, der Hundertste* [[gsg 71]]
+- **Bruchzahlen**, Zahl + *-tel*: *ein Viertel, drei Viertel* [[gsg 71]]
+- **Vervielfältigungszahlen**, Zahl + *-fach*: *zweifach, dreifach* [[gsg 71]]
+- **Wiederholungszahlen**, Zahl + *-mal*: *zweimal, tausendmal* [[gsg 71]]
+- **Einteilungszahlen**, *je* + Zahl: *je zwei, je sechs* [[gsg 71]]
+- **Unbestimmte Zahlwörter:** *wenig, einige, viele, andere, ganz, ein paar, mehr, zahllos, zahlreich* [[gsg 71]]
+
+### Konjunktion (Bindewort)
+Hauptsätze können durch Kommas verbunden sein oder durch **Konjunktionen** (Bindewort), zum Beispiel *und* oder *oder*. Dann entfällt das Komma. [[gsg 115]]
+
+Der Nebensatz wird durch ein Bindewort mit einem Hauptsatz verknüpft. Es gibt viele verschiedene Bindewörter. Je nachdem durch welches Bindewort ein Nebensatz eingeleitet wird, ändert sich der Inhalt des ganzen Satzgefüges: [[gsg 116, 117]]
+- Ort oder Richtung: *wo, woher, wohin*; Zeit: *seit, als, nachdem, während, bevor* [[gsg 117]]
+- Grund oder Ursache: *weil, da*; Art und Weise, wie etwas geschieht: *wie, indem*; Gegengrund (warum trotzdem etwas stattfindet): *obwohl, auch wenn* [[gsg 118]]
+- Zweck oder Absicht: *damit*; Folge: *dass, sodass*; Bedingung: *falls, wenn, sofern* [[gsg 119]]
+
+→ [Haupt- und Nebensatz](#/thema/deutsch/satzgefuege)
 
 ### Auf einen Blick: Wörter, die sich nicht verändern [[gsg 125]]
 | Wortart | Beispiele |
