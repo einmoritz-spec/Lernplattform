@@ -2001,5 +2001,25 @@
  "gaf:1": {
   "titel": "Süppchen gefällig? (Brennnessel-Giersch-Suppe)",
   "bild": "bilder/material/gaf-1.webp"
+ },
+ "kirsd:1": {
+  "titel": "KIRA: Schriftliche Division – Fassung A",
+  "bild": "bilder/material/kirsd-1-1.webp",
+  "bilder": [
+   "bilder/material/kirsd-1-1.webp",
+   "bilder/material/kirsd-1-2.webp",
+   "bilder/material/kirsd-1-3.webp",
+   "bilder/material/kirsd-1-4.webp"
+  ]
+ },
+ "kirsd:2": {
+  "titel": "KIRA: Schriftliche Division – Fassung B",
+  "bild": "bilder/material/kirsd-2-1.webp",
+  "bilder": [
+   "bilder/material/kirsd-2-1.webp",
+   "bilder/material/kirsd-2-2.webp",
+   "bilder/material/kirsd-2-3.webp",
+   "bilder/material/kirsd-2-4.webp"
+  ]
  }
 }

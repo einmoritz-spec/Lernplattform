@@ -5,7 +5,7 @@ klassen: 4
 kurz: Schrittweise dividieren durch einstellige Zahlen und Zehnerzahlen – vom schrittweisen Teilen zum Verfahren.
 lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6, kmk-m-zo2
 bild: mathe/schriftlich-geteilt.svg
-buch: pkbsr 2, 6 | pkbsmdm 5–6 | pkemhdivw 1 | pkemhdiv1 1–6 | pkemhdiv2 1–4 | pkemhdiv3 1–4 | pkemhdiv4 1–4 | kirsd 1–8 | mat pkemhdiv1:1, pkemhdiv2:1, pkemhdiv3:1, pkemhdiv4:1
+buch: pkbsr 2, 6 | pkbsmdm 5–6 | pkemhdivw 1 | pkemhdiv1 1–6 | pkemhdiv2 1–4 | pkemhdiv3 1–4 | pkemhdiv4 1–4 | kirsd 1–8 | mat kirsd:1, kirsd:2, pkemhdiv1:1, pkemhdiv2:1, pkemhdiv3:1, pkemhdiv4:1
 werkzeug: rechnen:schriftlich-geteilt, rechnen:rest
 schlagworte: schriftlich dividieren, teilen, Rest, herunterholen, Entbündeln, Schrittweise, Probe, Divisor, Dividend, Quotient
 ---
@@ -106,7 +106,7 @@ Passt der Divisor gar nicht hinein, schreibst du eine **0** ins Ergebnis.
 - **Finde den Fehler:** Kinderrechnungen mit typischen Fehlern untersuchen: „Wo hat sich dieses Kind vertan?“ „Welchen Tipp würdest du ihm geben?“ [[mat pkemhdiv4:1]]
 
 ### Aus KIRA: Aufgabenblatt „Schriftliche Division“ [[kirsd 1–8]]
-Das Blatt von KIRA (Kinder rechnen anders, TU Dortmund) liegt in zwei Fassungen vor (S. 1–4 und S. 5–8) – mit denselben Aufgaben in anderer Reihenfolge. Es eignet sich zur Diagnose, weil neben dem Rechnen auch Erklären, Fehlersuche und die Wahl des Rechenwegs verlangt werden:
+Das Blatt von KIRA (Kinder rechnen anders, TU Dortmund) liegt in zwei Fassungen vor (S. 1–4 und S. 5–8) – mit denselben Aufgaben in anderer Reihenfolge. Es eignet sich zur Diagnose, weil neben dem Rechnen auch Erklären, Fehlersuche und die Wahl des Rechenwegs verlangt werden: [[mat kirsd:1]] [[mat kirsd:2]]
 - **Aufgabe 1:** Rechne aus. (936 : 4, 25 396 : 7, 21 612 : 6, 22 545 : 5, 5 472 : 12, 13 780 : 20, 3 120 : 6, 4 860 : 9)
 - **Aufgabe 2:** 1249 Euro sollen gerecht auf 4 Kinder aufgeteilt werden. Frage: Wie viel Geld bekommt jedes Kind? Antwort: …
 - **Aufgabe 3:** Rechne aus. (5 218 : 8)
