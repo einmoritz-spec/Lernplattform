@@ -110,6 +110,7 @@ const ZUORD = {
   konjugieren: d => d.modus === "grundform" ? "verb-grundform" : "verb-personal",
   zeitformen: d => d.modus === "saetze" ? ({ praeteritum: "verb-praeteritum", perfekt: "verb-perfekt", futur: "verb-futur" })[d.nach] || "verb-zeitformen" : "verb-zeitformen",
   satzglieder: d => d.modus === "bestimmen" ? "satz-fragen" : "satz-umstellen",
+  satzbau: () => "satz-umstellen",
   wortarten: () => "wortarten",
   satzzeichen: d => d.modus === "komma" ? null : "satzarten",
   wortbausteine: () => "wortbausteine",
@@ -133,10 +134,24 @@ function regelKasten(r, c, o = {}) {
 }
 AB.regelKasten = regelKasten;
 
-/* einen gerenderten Baustein um den Merkkasten ergänzen (darüber, 3 mm Abstand) */
-function mitRegel(b, c, r) {
-  const id = b.regel && AB.regelFuer(b.typ, b); if (!id || !r) return r;
-  const k = regelKasten(R[id], c, { klein: true, farbig: b.wafarb !== false, aus: b.waAus }), off = k.h + 3, sh = z => ({ ...z, y: (z.y || 0) + off });
+/* Stellung des Merkkastens: "" aus · "oben" über der Aufgabe · "neben" rechts daneben (ältere Blätter: regel: true = oben) */
+const merkPos = b => b.merk != null ? b.merk : b.regel ? "oben" : "";
+/* Bausteine, deren Lösung in der schmaleren Spalte sonst abgeschnitten würde, bekommen daneben eine zweite Schreibzeile */
+const NEBEN_D = { satzglieder: d => d.modus === "umstellen" && (d.zl || 1) < 2 ? { ...d, zl: 2 } : d };
+const NEBEN_MIN = 140;  // mm: schmaler als das, lieber über der Aufgabe als eine zu enge Spalte
+AB.merkFeld = typ => [{ t: "wahl", k: "merk", l: "Merkkasten", o: [["", "Aus"], ["oben", "Über der Aufgabe"], ["neben", "Daneben"]], std: "", wenn: d => !!AB.regelFuer(typ, d) },
+  { t: "an", k: "wafarb", l: "Wortarten farbig", wenn: d => !!(merkPos(d) && AB.regelFuer(typ, d)) }];
+
+/* einen gerenderten Baustein um den Merkkasten ergänzen (darüber, 3 mm Abstand – oder rechts daneben) */
+function mitRegel(b, c, r, orig) {
+  const pos = merkPos(b), id = pos && AB.regelFuer(b.typ, b); if (!id || !r) return r;
+  const o = { klein: true, farbig: b.wafarb !== false, aus: b.waAus };
+  if (pos === "neben" && c.w >= NEBEN_MIN) {
+    const gap = 5, kw = Math.round(c.w * .34), mw = c.w - kw - gap, k = regelKasten(R[id], { ...c, w: kw }, o), m = orig({ ...c, w: mw }, NEBEN_D[b.typ]?.(b));
+    if (m) { const dx = mw + gap;
+      return { ...m, h: Math.max(m.h, k.h), svg: m.svg + `<g transform="translate(${r2(dx)} 0)">${k.svg}</g>`, br: (m.br || []).filter(y => y >= k.h), zonen: [...(m.zonen || []), ...k.zonen.map(z => ({ ...z, x: (z.x || 0) + dx }))] }; }
+  }
+  const k = regelKasten(R[id], c, o), off = k.h + 3, sh = z => ({ ...z, y: (z.y || 0) + off });
   return { ...r, h: r.h + off, svg: k.svg + `<g transform="translate(0 ${r2(off)})">${r.svg}</g>`, br: (r.br || []).map(y => y + off), zonen: [...k.zonen, ...(r.zonen || []).map(sh)] };
 }
 const wordKasten = (rg, W, farbig = true) => { const L = l => l.map(({ ziel, ...x }) => x).map(x => x.farbe ? x : { ...x, farbe: x.b ? "#7a5a00" : undefined });
@@ -146,12 +161,11 @@ const wordKasten = (rg, W, farbig = true) => { const L = l => l.map(({ ziel, ...
 for (const typ of Object.keys(ZUORD)) {
   const def = AB.B[typ]; if (!def || def.regelDran) continue; def.regelDran = true;
   const w = def.f.findIndex(x => x.t === "wuerfel");
-  def.f.splice(w < 0 ? def.f.length : w, 0, { t: "an", k: "regel", l: "Merkkasten", wenn: d => !!AB.regelFuer(typ, d) },
-    { t: "an", k: "wafarb", l: "Wortarten farbig", wenn: d => !!(d.regel && AB.regelFuer(typ, d)) });
+  def.f.splice(w < 0 ? def.f.length : w, 0, ...AB.merkFeld(typ));
   if (def.neu) { const on = def.neu; def.neu = () => ({ ...on(), wafarb: true }); }
   const orig = def.render;
-  def.render = function (d, c) { return mitRegel(d, c, orig.call(this, d, c)); };
-  if (def.word) { const ow = def.word; def.word = function (d, c, W) { const id = d.regel && AB.regelFuer(typ, d), out = ow.call(this, d, c, W); return id ? [wordKasten(R[id], W, d.wafarb === false ? false : d.waAus?.length ? d.waAus : true), ...out] : out; }; }
+  def.render = function (d, c) { return mitRegel(d, c, orig.call(this, d, c), (cc, dd) => orig.call(this, dd || d, cc)); };
+  if (def.word) { const ow = def.word; def.word = function (d, c, W) { const id = merkPos(d) && AB.regelFuer(typ, d), out = ow.call(this, d, c, W); return id ? [wordKasten(R[id], W, d.wafarb === false ? false : d.waAus?.length ? d.waAus : true), ...out] : out; }; }
 }
 
 /* ---------- Baustein „Regel“ (nur über Sammlungen erreichbar) ---------- */
