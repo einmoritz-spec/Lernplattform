@@ -12,17 +12,20 @@ schlagworte: Getreide, Weizen, Roggen, Gerste, Hafer, Mais, Korn, Mehl, Brot, M�
 ### Von der Pflanze zur Nahrung
 **Nutzpflanzen** liefern Nahrung, Futter, Rohstoffe oder Energie. [[ohne Beleg]]
 
-### Getreide [[laf 8, 10, 12, 14–15]]
+### Getreide
 Getreide sind **Gräser**, deren Körner wir essen. Aus ihnen entstehen **Mehl, Brot, Nudeln, Flocken, Bier**. [[ohne Beleg]]
 
 Die wichtigsten Arten in der Landfibel:
-- **Weichweizen:** meist ohne Grannen (sortenabhängig); Verwendung: Brot, Gebäck, Grieß, Futtermittel
-- **Hartweizen:** gelbliche und glasige Körner, kürzere und rundlichere Ähren als Weichweizen; Verwendung: Nudeln, andere Teigwaren, Grieß
-- **Dinkel:** zwei bis drei Körner sind jeweils fest mit einer umhüllenden Spelze verwachsen
-- **Roggen:** mittellange Grannen, blaugrüne Färbung; Verwendung: Schwarzbrot, als Flocken und Schrot im Müsli
-- **Gerste:** lange Grannen; Verwendung: Graupen, Müsli, Bier, Futtermittel
-- **Hafer:** keine Ähren, sondern verzweigte Rispen, die sich nach unten neigen; Verwendung: Haferflocken, Gebäck, Brot, Knäckebrot, Hafergetränk
-- **Mais:** Mais bildet Kolben, keine Ähren; Nutzung: Cornflakes, Popcorn, Futtermittel, Biogas, Biokunststoffe
+- **Weichweizen:** Haupterntezeit Juli bis August; meist ohne Grannen (sortenabhängig); Verwendung: Brot, Gebäck, Grieß, Futtermittel. Kreuzungen aus Weizen und Roggen heißen Triticale. [[laf 8]]
+- **Hartweizen:** gelbliche und glasige Körner, kürzere und rundlichere Ähren als Weichweizen; Verwendung: Nudeln, andere Teigwaren, Grieß [[laf 15]]
+- **Dinkel:** zwei bis drei Körner sind jeweils fest mit einer umhüllenden Spelze verwachsen; Verwendung: Brot, Gebäck, Nudeln, Dinkelreis, als Grünkern zum Kochen, als Flocken im Müsli [[laf 14]]
+- **Einkorn:** bauchiges, weiches Korn, es wächst jeweils nur ein Korn pro Spindel, gelbliches Mehl; Verwendung: Suppe, Brot, Gebäck, Schrot. Dinkel und Einkorn sind „Urgetreide“, die ein Comeback erleben. [[laf 14–15]]
+- **Roggen:** mittellange Grannen, blaugrüne Färbung; Verwendung: Schwarzbrot, als Flocken und Schrot im Müsli [[laf 14]]
+- **Gerste:** Erntezeit Juli; lange Grannen; Verwendung: Graupen, Müsli, Bier, Futtermittel. Zum Backen wenig geeignet, weil ihr das Kleber-Eiweiß fehlt; Graupen sind eine heimische Alternative zu Reis. [[laf 10]]
+- **Hafer:** keine Ähren, sondern verzweigte Rispen, die sich nach unten neigen; Verwendung: Haferflocken, Gebäck, Brot, Knäckebrot, Hafergetränk [[laf 14]]
+- **Mais:** Erntezeit September bis November; Mais bildet Kolben, keine Ähren, mit immer einer geraden Zahl an Kornreihen (12, 14, 16 oder 18); Nutzung: Cornflakes, Popcorn, Futtermittel, Biogas, Biokunststoffe [[laf 12]]
+
+**Brotvielfalt:** Rund 300 Brotsorten und mehr als 3.000 Brotspezialitäten gibt es in Deutschland – von der deutschen UNESCO-Kommission zum immateriellen Kulturerbe erklärt. Ein Grund ist der Roggen: Er wächst auf den hiesigen Böden und im kühleren Klima besser als in Südeuropa und wurde so zum zweiten Brotgetreide neben dem Weizen; die Mischung beider ist typisch für deutsche Brote. [[laf 15]]
 
 Mehr zu Anbau, Ernte und Landtechnik: [Landwirtschaft und Bauernhof](#/thema/sachunterricht/landwirtschaft).
 
@@ -447,8 +450,8 @@ gruppe: Salate
 
 Die Leckerfibel nennt keine Mengen, Hygiene- oder Allergiehinweise. Für die Praxis: vorher Allergien und Unverträglichkeiten bei den Eltern erfragen, Hände waschen, am Herd und mit heißem Essigwasser oder kochendem Fruchtaufstrich arbeiten nur Erwachsene. [[ohne Beleg]]
 
-### Projekttag: Mission Hülsenfrüchte entdecken [[mhf 4–7]]
-Hülsenfrüchte benennen [[mat mhf:2]]; Kurzfilme zum Anbau von Linse und Ackerbohne als bewegte Fragerunde [[mat mhf:3]]; Hörexperiment; Salatbar mit verschiedenen Hülsenfrüchten [[mat mhf:4]] und Probierbogen [[mat mhf:6]]; Hummus und Linsen-Möhren-Aufstrich als Pausensnack für Mitschüler anbieten; Umfrage „Wer mag was?“; Mensa-Check [[mat mhf:9]]; Exkursion zum Schulcaterer; Klimahelden im Schulgarten anpflanzen. Einladung: [[mat mhf:1]]
+### Projekttag: Mission Hülsenfrüchte entdecken
+Hülsenfrüchte benennen [[mat mhf:2]]; Kurzfilme zum Anbau von Linse („Gibt es Linsenbäume?“) und Ackerbohne als bewegte Fragerunde – die Kinder kreuzen nicht an, sondern stellen sich an die Stelle der gewählten Antwort und begründen [[mat mhf:3]]; Hörexperiment „Was rappelt da?“ (gleiche Hülsenfrüchte in je zwei blickdichten Dosen, Paare durch Schütteln finden und der Bildkarte zuordnen); Salatbar „Bunte Bohnenbande“ mit verschiedenen Hülsenfrüchten [[mat mhf:4]] und Probierbogen [[mat mhf:6]]; Hummus und Linsen-Möhren-Aufstrich als Pausensnack für Mitschüler anbieten und Rückmeldungen sammeln; Umfrage „Wer mag was?“; Mensa-Check [[mat mhf:9]] und die Wünsche an die Verantwortlichen weitergeben; Exkursion zum Schulcaterer mit Experteninterview; Klimahelden (Buschbohnen, dicke Bohnen, Erbsen, Stangenbohnen) im Schulgarten anpflanzen. Zum Abschluss z. B. Aufstriche zum Probieren, Rezepte zum Mitnehmen, Umfrageergebnisse, Fotocollage oder ein Quiz. Einladung: [[mat mhf:1]] [[mhf 4–7]]
 
 ### Weitere Ideen
 - **Kartoffeln anpflanzen im Schulgarten oder in einem Eimer:** Pflanzen, häufeln, ernten. [[ohne Beleg]]

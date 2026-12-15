@@ -9,22 +9,22 @@ buch: mfj 4–39 | sas 20–21 | laf 34–35 | lef 42–45
 schlagworte: Milch, Milchprodukte, Joghurt, Quark, Käse, Butter, Buttermilch, Molke, Sahne, Kuh, Molkerei, Frischmilch, H-Milch, ESL-Milch, Rohmilch, pasteurisieren, homogenisieren, Laktose, Milchzucker, Milcheiweiß, Kakao, Schulmilch, Kühlschrank, MHD, Nudging, Werbung
 ---
 ## Sachinfo
-### Milch in der Ernährung [[mfj 15–16, 19]] [[mfj 44]]
-Milch ist **kein Durstlöscher**: Sie liefert Eiweiß (für Muskeln und Wachstum), Kalzium (für Knochen), Vitamine, Fett (Geschmack) und Milchzucker (Energie). In der Ernährungspyramide hat sie deshalb eine eigene Gruppe. Das Heft rechnet mit drei Milchportionen am Tag (Frühstück, zum Beispiel über das EU-Schulprogramm, Mittagessen, abends oder zwischendurch); die aktuelle Ernährungspyramide des BZfE zeigt zwei Milchbausteine. Ideale „Milchverstecke“ sind Kräuterquark, selbst gemachter Obstquark, Obstjoghurt, Ayran und Lassi.
-- **Nur eine süße Milchportion am Tag:** Kakao, Milchmischgetränke, Milchreis und Pudding liefern viel Milch, aber auch Zucker.
-- **Keine Milchportion, sondern Süßigkeiten:** Speiseeis, Schokowaffeln, Milchsnacks und Milchschokolade – wenig Milch, viel Zucker und Fett. Milchdesserts speziell für Kinder sind oft süßer, fetter und teurer.
+### Milch in der Ernährung
+Milch ist **kein Durstlöscher**: Sie liefert Eiweiß (für Muskeln und Wachstum), Kalzium (für starke Knochen), Vitamine (zum Denken und Sehen), Fett (Geschmack) und Milchzucker (Energie). [[mfj 44]] In der Ernährungspyramide hat sie deshalb eine eigene Gruppe. Das Heft rechnet mit drei Milchportionen am Tag (Frühstück, zum Beispiel über das EU-Schulprogramm, Mittagessen, abends oder zwischendurch); die aktuelle Ernährungspyramide des BZfE zeigt zwei Milchbausteine. Für das Frühstück gilt: zweimal frühstücken – ein kleines Frühstück zu Hause und später ein größeres oder umgekehrt. [[mfj 15]] Ideale „Milchverstecke“ sind Kräuterquark, selbst gemachter Obstquark, Obstjoghurt, Ayran und Lassi; eine Portion davon entspricht etwa einem Milchbaustein. Käse lässt sich in Pizza, überbackenem Toast und Gemüseauflauf verstecken. Keine Milch steckt in Tomaten, Schinkenbrot und Hühnerei. [[mfj 19]]
+- **Nur eine süße Milchportion am Tag:** Kakao, Milchmischgetränke, Milchreis und Pudding liefern viel Milch, aber auch Zucker. [[mfj 19]]
+- **Keine Milchportion, sondern Süßigkeiten:** Speiseeis, Schokowaffeln, Milchsnacks und Milchschokolade – wenig Milch, viel Zucker und Fett. Milchdesserts speziell für Kinder sind nicht besser als herkömmliche Produkte, oft sogar süßer, fetter und teurer. [[mfj 19]]
 
 Hinweis zur Pyramide: Das Heft (2017) zeigt eine ältere Fassung, in der Milch mit Fisch, Fleisch, Wurst und Eiern auf einer Ebene steht; im aktuellen Poster hat Milch eine eigene Ebene (siehe [Gesunde Ernährung](#/thema/sachunterricht/ernaehrung)).
 
 ### Nicht jeder verträgt Milch [[mfj 5]]
 Allergien und Unverträglichkeiten vor Projektbeginn mit dem **Elternbrief** klären. Bei einer **Milcheiweißallergie** reagiert der Körper auf Eiweiße der Milch; meist wissen die Kinder selbst, welche Produkte oder Alternativen (zum Beispiel aus Soja oder Getreide) sie vertragen. Die **Laktoseintoleranz** ist keine Allergie: Es fehlt ganz oder teilweise das Enzym Laktase, das den Milchzucker spaltet; das kann zu Völlegefühl, Durchfall, Blähungen, Krämpfen, Übelkeit und Erbrechen führen. Laktosefreie Produkte sind nur bei nachgewiesener Diagnose nötig; Hart- und Schnittkäse sowie Sauermilchprodukte (Joghurt, saure Sahne, Dickmilch) werden meist gut vertragen.
 
-### Von der Weide in den Kühlschrank [[mfj 22]]
-Vom Kuhstall bis ins Geschäft sind viele Arbeitsschritte nötig: Die Kuh wird gemolken, die Milch fließt automatisch in einen großen Milchtank, wird abgeholt, in der Molkerei verarbeitet und im Kühlwagen ins Geschäft gebracht. Nicht nur die Verarbeitung ist aufwendig, auch die Erzeugung: Eine Kuh braucht pro Tag [[mfj 23]]
+### Von der Weide in den Kühlschrank
+Vom Kuhstall bis ins Geschäft sind viele Arbeitsschritte nötig: Die Kuh muss jedes Jahr ein Kalb bekommen – nur dann kann sie viel Milch geben. Sie wird im Melkstand gemolken, die Milch fließt automatisch in einen großen Milchtank und wird dort gekühlt, der Milchtankwagen holt sie ab, in der Molkerei wird sie genau untersucht und weiterbehandelt (hier entstehen Butter, Sahne, Joghurt, Quark und andere Milchprodukte), und im Kühlwagen kommt sie ins Geschäft. [[mfj 23]] Nicht nur die Verarbeitung ist teuer, auch die Erzeugung, denn die Kühe brauchen viel Futter und Wasser. Abschlussfrage für die Kinder: Wie gehst du in Zukunft mit der Milch um? [[mfj 22]] Eine Kuh braucht pro Tag [[mfj 23]]
 - **80 bis 120 Liter Wasser** (8 bis 12 große Eimer), [[mfj 23]]
-- **40 bis 60 kg Silage** bzw. Heu,
+- **40 bis 60 kg Silage** bzw. Heu, [[mfj 23]]
 - je nach Milchleistung **1 bis 8 kg Kraftfutter** (1 bis 8 Pakete Mehl), [[mfj 23]]
-- vom Frühling bis Herbst frisches Grünfutter.
+- vom Frühling bis Herbst frisches Grünfutter. [[mfj 23]]
 
 ### Kleines Milchlexikon [[mfj 23]]
 | Milchsorte | Erklärung |
@@ -42,15 +42,17 @@ Vom Kuhstall bis ins Geschäft sind viele Arbeitsschritte nötig: Die Kuh wird g
 **Homogenisieren:** Die großen Fetttropfen der frisch gemolkenen Milch werden durch eine Düse gedrückt, dadurch kleiner und fein verteilt – die Milch „rahmt“ nicht mehr auf. [[mfj 48]]
 
 ### Milch richtig lagern [[mfj 7]]
-Milch und Milchprodukte verderben leicht und gehören in den Kühlschrank – ausgenommen verschlossene H-Milch und H-Milchprodukte. Optimal ist das **mittlere Fach bei etwa 5 °C**, geöffnete Milchtüten stehen gut in der Tür. Geöffnete Packungen immer gut verschließen, weil Milch Fremdgerüche annimmt. Das **Mindesthaltbarkeitsdatum** gilt nur für die original verschlossene Packung; ist es abgelaufen, ist das Produkt nicht zwangsläufig verdorben, sollte aber mit Nase und Zunge geprüft werden.
-- Frischmilch geöffnet und gekühlt: bis zu 5 Tage
-- H-Milch geöffnet und gekühlt: etwa 7 Tage; ungeöffnet ungekühlt 3 bis 6 Monate
-- Butter gekühlt: bis zu 3 Wochen
+Milch und Milchprodukte verderben leicht und gehören in den Kühlschrank – ausgenommen verschlossene H-Milch und H-Milchprodukte. Optimal ist das **mittlere Fach bei etwa 5 °C**, geöffnete Milchtüten stehen gut in der Tür. Geöffnete Packungen immer gut verschließen, weil Milch Fremdgerüche annimmt. Das **Mindesthaltbarkeitsdatum** gilt nur für die original verschlossene Packung; ist es abgelaufen, ist das Produkt nicht zwangsläufig verdorben, sollte aber mit Nase und Zunge geprüft werden. Angebrochene Milch zügig verbrauchen. Übrigens mögen die meisten Kinder gekühlte Milch (auch H-Milch) lieber.
+- Frischmilch (pasteurisiert): ungeöffnet gekühlt 7 bis 10 Tage haltbar, geöffnet gekühlt bis zu 5 Tage
+- ESL-Milch, „länger frische Milch“ (hocherhitzt und pasteurisiert): gekühlt bis zu 3 Wochen haltbar
+- H-Milch (ultrahocherhitzt): ungeöffnet ungekühlt 3 bis 6 Monate, geöffnet und gekühlt etwa 7 Tage
 
-### Wie aus Milch Joghurt, Quark und Käse werden [[mfj 9, 27, 47]]
-Zitronensäure lässt das **Milcheiweiß gerinnen** – es bilden sich weiße Flocken. So entsteht im Schulversuch Quark; die übrig bleibende Flüssigkeit ist die **Molke**. In der Industrie verwendet man für Joghurt **Milchsäurebakterien**, für Käse **Labenzyme**. **Frischkäse** ist der Sammelbegriff für Käse ohne Reifung (Speisequark, Schichtkäse, Rahm- und Doppelrahmfrischkäse, körniger Frischkäse). Aus 200 ml Milch entstehen etwa 2 Esslöffel Quark.
+### Wie aus Milch Joghurt, Quark und Käse werden
+Zitronensäure lässt das **Milcheiweiß gerinnen** – es bilden sich weiße Flocken. So entsteht im Schulversuch Quark; die übrig bleibende Flüssigkeit ist die **Molke**. In der Industrie verwendet man für Joghurt **Milchsäurebakterien**, für Käse **Labenzyme**. [[mfj 27]] [[mfj 47]] Aus 200 ml Milch entstehen etwa 2 Esslöffel Quark; durch die Zitrone schmeckt er pur etwas sauer. [[mfj 26]]
 
-**Butter:** In Sahne sind Fettkügelchen mit einer dünnen Eiweißhülle fein im Wasser verteilt (Öl-in-Wasser-Emulsion). Beim Schütteln platzt die Hülle, zuerst entsteht steife Schlagsahne, dann lagern sich die Fettteilchen dichter zusammen: Butter, eine Wasser-in-Öl-Emulsion. Übrig bleibt Buttermilch. [[mfj 37]]
+Die Vielfalt ist groß: Bei Trinkmilch gibt es vier Fettgehaltsstufen und drei Varianten der Haltbarkeit, dazu Bio- und konventionelle Milch. Milchprodukte umfassen **Sauermilchprodukte** (mit Milchsäurebakterien und/oder Lab – einem Enzymgemisch für die Käseherstellung – dick gelegt), **Frischkäse** als Sammelbegriff für Käsesorten ohne Reifung (Speisequark, Schichtkäse, Rahm- und Doppelrahmfrischkäse, körniger Frischkäse) und **gereiften Käse**; hinzu kommen viele Varianten mit Früchten oder Kräutern. [[mfj 9]]
+
+**Butter:** In Sahne sind Fettkügelchen mit einer dünnen Eiweißhülle fein im Wasser verteilt (Öl-in-Wasser-Emulsion). Beim Schütteln platzt die Hülle, die Fettteilchen lagern sich zusammen und schließen Luft ein: Zuerst entsteht steife Schlagsahne. Wird weitergeschüttelt, entweicht die Luft wieder, die Fettteilchen lagern sich dichter zusammen und der wässrige Anteil trennt sich ab: Butter, eine Wasser-in-Öl-Emulsion. Übrig bleibt Buttermilch. [[mfj 37]]
 
 ### Zucker in Milchprodukten [[mfj 29]]
 Süße Milchprodukte wie Fruchtjoghurt, Pudding-Dessert, Obstquark und Milchmischgetränke enthalten **9 bis 18 % Zucker** – pro Becher oder Glas etwa **5 bis 7 Zuckerwürfel**. Auf der Verpackung stehen verschiedene Zuckerarten, zum Beispiel Milchzucker (Laktose), Traubenzucker (Dextrose), Fruchtzucker (Fruktose) und Kristallzucker (Saccharose). **Milchzucker** steckt von Natur aus in der Milch (rund 4,8 g in 100 ml) – man schmeckt ihn kaum. Um mit Kindermilchsnacks 200 ml Milch aufzunehmen, müsste man etwa 20 Stück essen – mit je nach Produkt rund 75 Würfeln Zucker und 160 g Fett. Fertige Fruchtjoghurts enthalten meist wenig Frucht, dafür viel Zucker und Aromen. [[mfj 20]]
@@ -60,11 +62,13 @@ Süße Milchprodukte wie Fruchtjoghurt, Pudding-Dessert, Obstquark und Milchmisc
 ### Kakao [[mfj 30]]
 Kakao wächst an Bäumen, vor allem in Nigeria, Ghana und der Elfenbeinküste. Die harten Früchte werden geöffnet, die Bohnen mit dem Fruchtfleisch herausgelöst, mehrere Tage fermentiert, in der Sonne getrocknet und in den Verarbeitungsländern zu Kakaopulver verarbeitet. **Kakao ist von Natur aus nicht süß.** Instant-Kakaopulver besteht zu etwa vier Fünfteln aus Zucker (bis zu 76 g Zucker in 100 g). Schulkakao ist oft weniger gezuckert als herkömmliche Schokodrinks. Viele Kakaobauern sind so arm, dass ihre Kinder mitarbeiten müssen; fairer Handel sorgt für mehr Gerechtigkeit. [[mfj 31]]
 
-### Werbung und Nudging [[mfj 32–33]]
-Kindermilchprodukte locken mit bunten Verpackungen, lustigen Namen, besonderen Formen und Zugaben (Sticker, Spielzeug). **Nudging** („Anstupsen“) nutzt solche Mittel für die gewünschte Wahl: schöne Farben, gute Platzierung, leichte Erreichbarkeit, bunte Becher, Plakate – ohne Zwang und Verbote. Kinder können damit eigene Ideen für die Schulmilch entwickeln.
+### Werbung und Nudging
+Kindermilchprodukte locken mit bunten Verpackungen, lustigen Namen, besonderen Formen und Zugaben (Sticker, Spielzeug); im Vergleich mit einem „blassen“ Naturjoghurt wird schnell deutlich, was das Kinderprodukt so attraktiv macht. Auch Plakate, die gar nicht zu Milch passen, sollen positive Gefühle wecken, die man dann mit dem Produkt verknüpft – „So macht es auch die Werbung.“ Im Supermarkt lässt sich erkunden, wie Geschäfte den Verkauf fördern (Platzierung, Sonderangebote, Give-Aways, Produktgestaltung). [[mfj 32]]
+
+„Nudging ist ein Ansatz zum Beispiel in der Gemeinschaftsverpflegung und wird mit „Anstupsen“ übersetzt.“ Die erwünschten Produkte werden verführerisch gestaltet und leicht zugänglich platziert, um die Entscheidung für „gesündere“ Speisen zu erleichtern, „und zwar ohne Zwang und Verbote“: schöne Farben, bevorzugte Platzierung auf Speiseplan und Infowand, leichte Erreichbarkeit, bunte Becher, mehrere Ausgabestellen, Plakate, Werbesprüche wie „Milch macht Muckis!“. Kinder können damit eigene Ideen für die Schulmilch entwickeln. [[mfj 33]]
 
 ### Hygiene beim Zubereiten [[mfj 35]]
-Vorher gründlich Hände waschen, sauber arbeiten, Milchprodukte gut kühlen (mitgebrachte Produkte zu Schulbeginn einsammeln und kühl stellen), ungewaschenes und gewaschenes Obst und Gemüse trennen. **Keine frische Kiwi, Ananas oder Papaya** in Milchspeisen: Ihre Enzyme spalten Milcheiweiß, die Speise wird bitter. Sicher schneiden mit dem Krallengriff.
+Vorher gründlich Hände waschen, sauber arbeiten, Milchprodukte gut kühlen (mitgebrachte Produkte zu Schulbeginn einsammeln und kühl stellen), ungewaschenes und gewaschenes Obst und Gemüse trennen. **Keine frische Kiwi, Ananas oder Papaya** in Milchspeisen: Ihre Enzyme spalten Milcheiweiß, die Speise wird bitter. Sicher schneiden mit dem Krallengriff. Mit allen Lebensmitteln sorgsam umgehen, Reste verwerten, Milchprodukte, Rezepte und Gewohnheiten aller Kinder einbeziehen und die Kinder am Aufräumen beteiligen.
 
 ### Die Milchkuh [[laf 34]]
 Die „Deutsche Holstein Schwarzbunt“ ist mit rund 4,3 Millionen Tieren das häufigste Rind in Deutschland und wird zur Milcherzeugung genutzt. Rinder sind Herdentiere, die sich gerne viel bewegen und auf der Weide selbst ihr Futter suchen. In Deutschland werden die Rinder überwiegend im Laufstall oder auf der Weide gehalten, hier können sich die Tiere frei bewegen. [[laf 35]]
@@ -83,7 +87,7 @@ Manche Erwachsene nennen kleine Kinder scherzhaft „Dreikäsehoch“. Damit mac
 Die Fibel erklärt die Löcher im Käse mit Gas der Milchsäurebakterien. Bei Käse wie Emmentaler bilden aber Propionsäurebakterien das Gas (Kohlenstoffdioxid). [[ohne Beleg]]
 
 ### Milch weltweit [[mfj 4]]
-Milch und Milchprodukte gibt es überall, aber verschieden: In einem Dorf in Nigeria wurde Kuh- und Ziegenmilch gemischt und dick gelegt (ähnlich wie Joghurt) gegessen; in Sri Lanka gibt es Milchbreie, Pfannkuchen mit Milch oder herzhaften Milchreis, und übrige Milch wird mit Zitronensaft zu „Quark“ dick gelegt. Kinder können hier viel voneinander lernen.
+Milch und Milchprodukte gibt es überall, aber verschieden: In einem Dorf in Nigeria gab es zum Frühstück Kakao oder Tee mit Milch aus Milchpulver; die Milch der eigenen Kühe und Ziegen wurde gemischt, dick gelegt und mit dem Löffel gegessen (ähnlich wie Joghurt) – Käse, wie wir ihn kennen, gibt es dort nicht. In einem Dorf in Sri Lanka hat fast jede Familie eine eigene Kuh, oft auch eine Ziege; die Milch wird immer abgekocht. Es gibt Milchbreie mit Obst, Pfannkuchen aus Bananen, Mehl und Milch, in gesüßte Milch getauchte Brotfladen oder herzhaften Milchreis, dazu Tee mit Milch; übrige Milch wird mit Zitronensaft zu „Quark“ dick gelegt. Kinder können hier viel voneinander lernen.
 
 ## Typische Fehler
 - „Milch ist ein Getränk.“ – Sie ist ein Lebensmittel mit eigener Pyramidengruppe, kein Durstlöscher. [[mfj 44]]
@@ -111,21 +115,23 @@ Milch macht stark, aber sie löscht nicht den Durst – dafür gibt es Wasser.
 In zwei flache Schalen je 2 Esslöffel Milch geben. In Schale 1 zwei Tropfen Zitronensaft, in Schale 2 zwei Tropfen Wasser oder Tee. Beobachten: Nur in Schale 1 bilden sich weiße Flocken – das Milcheiweiß gerinnt. [[mfj 13, 47]]
 
 ### Aus Milch wird Quark [[mat mfj:26]]
-200 ml Milch ins Glas, 4 Esslöffel Zitronensaft dazu, rühren, bis Flocken entstehen, 5 Minuten warten, durch einen Kaffee- oder Teefilter gießen (dauert etwa 25 Minuten). Im Filter bleibt Quark, durchgelaufen ist die Molke. Quark verfeinern (zum Beispiel Piratenbrot), Molke nicht wegschütten, sondern pur kosten oder mit Saft mischen. [[mfj 26–27]]
+200 ml Milch ins Glas, 4 Esslöffel Zitronensaft dazu, rühren, bis Flocken entstehen, 5 Minuten warten, durch einen Kaffee- oder Teefilter gießen (dauert etwa 25 Minuten). Im Filter bleibt Quark, durchgelaufen ist die Molke. Durch die Zitrone schmeckt der Quark pur etwas sauer – deshalb verfeinern (Fruchtquark oder Grünes Piratenbrot), Molke nicht wegschütten, sondern pur kosten oder mit Saft mischen. [[mfj 26–27]]
 
 ### Butter selber machen [[mat mfj:33]] [[lef 43]]
 Auch Butter und Schlagsahne werden aus Milch gemacht. Butter kann man ganz einfach selbst herstellen, indem man flüssige Sahne mit einem Rührgerät lange kräftig schlägt.
 
-100 ml Sahne (30 %) in ein Schraubglas, fest zuschrauben und etwa 10 Minuten kräftig schütteln, bis sich Klümpchen bilden; abgießen, Butter kühl stellen, Buttermilch probieren. Variante: Die Hälfte der Klasse schüttelt, die andere rührt mit dem Handrührgerät; Kräuter einschütteln für Kräuterbutter. [[mfj 37]]
+100 ml Sahne (30 %) in ein Schraubglas, fest zuschrauben und etwa 10 Minuten kräftig schütteln, bis sich Klümpchen bilden; ins Sieb gießen und 5 Minuten warten, Butter auf einen Teller geben und kühl stellen. Ein Vollkornbrot dünn mit der Butter bestreichen und Kräuter darüberschneiden – wie schmeckt das Brot, wie die Buttermilch? Variante: Die Hälfte der Klasse schüttelt, die andere rührt mit dem Handrührgerät; gut getrocknete, klein geschnittene Kräuter einschütteln für Kräuterbutter; die Buttermilch mit pürierten Früchten zum Drink verarbeiten. [[mfj 37]]
 
 ### Was heißt homogenisieren? [[mat mfj:11]]
 Dasselbe Wasser-Öl-Gemisch einmal im Schraubglas schütteln, einmal mit der Sprühflasche in ein Glas sprühen. Im Schraubglas setzt sich das Fett oben ab, im gesprühten Glas entsteht eine dünne weiße Schicht: Die Düse macht die Fettkugeln kleiner. [[mfj 48]]
 
 ### Wie schmeckt das? [[mat mfj:20]]
-Drei selbst gemachte Fruchtjoghurts (mit frischem Obst, mit Fruchtaufstrich, mit Smoothie – ähnliche Obstarten) nach den SinnExperiment-Regeln probieren und mit Beschreibungshilfen [[mat mfj:21]] beschreiben. Schnelle Variante: drei Fertigjoghurts – schmecken die Kinder die Sorte heraus? [[mfj 20]]
+Drei selbst gemachte Fruchtjoghurts (mit frischem Obst, mit Fruchtaufstrich, mit Smoothie – ähnliche Obstarten) nach den SinnExperiment-Regeln probieren und mit Beschreibungshilfen [[mat mfj:21]] beschreiben. Probe 1 gemeinsam im Klassengespräch, Proben 2 und 3 selbstständig; danach mit den neuen Adjektiven auswerten (Gegenteile suchen: cremig – körnig, süß – sauer). Schnelle Variante: drei Fertigjoghurts (z. B. Erdbeer, Himbeer, Heidelbeer) – schmecken die Kinder die Sorte heraus? Warum schmecken sie so ähnlich? Fertige Fruchtjoghurts enthalten meist wenig Frucht (z. B. 1 Erdbeere), dafür viel Zucker und Aromen. [[mfj 20]]
+
+Spielregeln fürs SinnExperimentieren (Tafelanschrift): 1. Wir setzen alle Sinne ein. 2. Wir kosten die Lebensmittel in Ruhe und probieren alles. 3. Alle können in Ruhe testen, niemand verrät seine Ergebnisse vorab. 4. Abfällige Bemerkungen sind nicht erlaubt. 5. Wir schreiben unsere Ergebnisse in die Tabelle. Erst wenn alle Sinneseindrücke aufgespürt sind, folgt die Frage „Wie schmeckt es dir?“ – dabei gibt es kein Richtig oder Falsch. [[mfj 21]]
 
 ### Wie süß und schokoladig schmeckt der Kakao? [[mat mfj:28]]
-Etwas echtes Kakaopulver auf den Handrücken streuen und kosten: nicht süß. Dann drei Getränke vergleichen: echter Kakao mit wenig Zucker, Schulkakao, Instantgetränk. [[mfj 30]]
+Echtes Kakaopulver und Instantpulver ansehen und die Zutatenlisten vergleichen. Etwas echtes Kakaopulver auf den Handrücken streuen und kosten: Kakao schmeckt von Natur aus nicht süß; Instantpulver ist süß, weil es zu etwa vier Fünfteln aus Zucker besteht. Dann drei Getränke vergleichen: echter Kakao mit wenig Zucker (1 Liter Milch, 2 EL Kakaopulver, 2 EL Zucker), Schulkakao (manchmal weniger Zucker als Instantgetränke), Instantgetränk (viel Zucker). Zum Schluss Ideen sammeln, wie man weniger Zucker „trinkt“: weniger fertige Schokomilch, weniger Pulver einrühren, echten Kakao sparsam zuckern, Schulkakao und Milch im Wechsel trinken. [[mfj 30]]
 
 ## Rezepte
 :::rezept Schüttel-Shake [[mat mfj:30]]
@@ -178,10 +184,10 @@ gruppe: Frühstück und Müsli
 
 ## Unterrichtsideen
 ### Modul 1: Das Forscherabenteuer beginnt [[mfj 8–9]]
-Kinder bringen leere, ausgespülte Verpackungen von Milchprodukten mit. Im Sitzkreis äußern sie sich zu „ihrem“ Produkt, sammeln in einer Murmelphase Vorwissen und schreiben Milch-Fragen auf Karten für einen Fragenspeicher. Lernplakat „Unsere Milchwörter“ einführen. Elternbrief vorab (Allergien, Unverträglichkeiten) [[mat mfj:1]].
+Kinder bringen vor und während der Reihe leere, ausgespülte Verpackungen von Milchprodukten mit, die sie zu Hause essen (z. B. Joghurt, Käse, Kefir, Ayran, Buttermilch, Feta, Mozzarella, beliebte Kindermilchprodukte); dazu Bilder vom Bauernhof – auf eine realistische Darstellung achten, keine Bilderbuchidylle. Im Sitzkreis äußern sie sich zu „ihrem“ Produkt, sammeln in einer Murmelphase Vorwissen und schreiben Milch-Fragen auf Karten für einen Fragenspeicher (beantwortete Fragen werden abgehakt). Lernplakat „Unsere Milchwörter“ einführen. Elternbrief vorab (Allergien, Unverträglichkeiten; auch in Arabisch, Türkisch, Russisch, Englisch und Französisch) [[mat mfj:1]].
 
 ### Modul 2: Milchexperten gesucht – Stationen [[mfj 10–13]]
-Pflichtstationen: Hände waschen [[mat mfj:2]], Fühlsack, Bildausschnitte erkennen [[mat mfj:4]], Satzpuzzle „Milch macht munter“ [[mat mfj:6]], Vielfalt sortieren (Das mag ich / kenne ich nicht / möchte ich probieren) [[mat mfj:7]], Rezept in die richtige Reihenfolge, Chefkochprobe (hygienisch abschmecken mit zwei Löffeln) [[mat mfj:9]]. Wahlstationen: Eiweißdetektiv [[mat mfj:10]], Homogenisieren [[mat mfj:11]]. Laufzettel [[mat mfj:12]] [[mat mfj:13]]. Fotos für Bildkarten und Bildausschnitte: [[mat mfj:fotos]]
+Pflichtstationen: Hände waschen [[mat mfj:2]], Fühlsack, Bildausschnitte erkennen [[mat mfj:4]], Satzpuzzle „Milch macht munter“ [[mat mfj:6]], Vielfalt sortieren (Das mag ich / kenne ich nicht / möchte ich probieren) [[mat mfj:7]], Rezept in die richtige Reihenfolge, Chefkochprobe (hygienisch abschmecken mit zwei Löffeln) [[mat mfj:9]]. Wahlstationen: Eiweißdetektiv [[mat mfj:10]], Homogenisieren [[mat mfj:11]]. Einstieg mit einer Ideensonne zu „Milch“; die Kinder arbeiten zu zweit oder in Kleingruppen und kontrollieren ihre Ergebnisse nach jeder Station selbst, bei großen Klassen jede Station zweimal anbieten. Laufzettel [[mat mfj:12]] [[mat mfj:13]]. Fotos für Bildkarten und Bildausschnitte: [[mat mfj:fotos]]
 
 ### Module 3 und 4: Frühstück [[mfj 14–17]]
 Pyramidenfrühstück aus vier Bausteinen: Getreide (am besten Vollkorn), Milchprodukt, Gemüse oder Obst der Saison, Getränk. „Müsli Kunterbunt“ selbst mischen und mit allen Sinnen probieren; das eigene Pausenfrühstück nach der Formel untersuchen [[mat mfj:14]]. Zweimal frühstücken: ein kleines Frühstück zu Hause und ein größeres in der Schule – oder umgekehrt. Fingerfood schnippeln und das Klassenfrühstück planen [[mat mfj:15]] [[mat mfj:16]] [[mat mfj:17]].
@@ -193,16 +199,16 @@ Zwei Gruppen nennen abwechselnd Speisen mit Milch; Steckbriefe zu Milchprodukten
 Bild einer Kuh und eine Milchpackung: Wie kommt die Milch in den Kühlschrank? Filme zu Bauernhof und Molkerei, Schätzfrage (Futter und Wasser pro Tag), Zuordnung „Woher kommt die Milch?“ [[mat mfj:22]], Milch-Rap [[mat mfj:23]]. Exkursion zu Milchbauern oder Molkerei.
 
 ### Modul 8: Was gehört in den Kühlschrank? [[mfj 7, 24–25]]
-Leerverpackungen (Joghurt, Frischmilch, Käse, geöffnete und ungeöffnete H-Milch, H-Sahne) einem großen gemalten Kühlschrank zuordnen [[mat mfj:25]]; vorher zu Hause oder im Supermarkt die Lagerung erkunden.
+Einstieg mit einer Geschichte: Emma und Enes zelten zwei Tage im Garten, der Lebensmittelkorb mit einem Liter Frischmilch steht im Zelt – am nächsten Morgen schmeckt das Müsli mit Milch anders. Was ist passiert? Dann Leerverpackungen (Joghurt, Frischmilch, Käse, geöffnete und ungeöffnete H-Milch, H-Sahne) einem großen gemalten Kühlschrank zuordnen und die Entscheidung begründen [[mat mfj:25]]; vorher zu Hause oder im Supermarkt die Lagerung erkunden. Reflexion: Wie findet man heraus, ob ein Lebensmittel in den Kühlschrank gehört (Verpackungshinweise lesen, im Geschäft nachschauen)? Für Forscher: Was ist eine Kühlkette?
 
 ### Module 10 bis 12: Zuckerjagd, Kakao, Werbung [[mfj 28–33]]
-Zuckerwürfel zu Milchprodukten schätzen und aufbauen, Museumsgang, „interaktive“ Zuckerausstellung [[mat mfj:27]]; Kakao-Verkostung [[mat mfj:28]]; bunte Kinderprodukte mit „blassem“ Naturjoghurt vergleichen und eigene Werbung für die Schulmilch gestalten [[mat mfj:29]].
+Zuckerwürfel zu Milchprodukten schätzen und aufbauen, Museumsgang, die Produkte nach Zuckergehalt sortieren und die zuckerreichen als Süßigkeiten in die Pyramidenspitze einordnen, Ideen zum Zuckersparen sammeln, „interaktive“ Zuckerausstellung [[mat mfj:27]] (Differenzierung: Würfelzahl aus der Nährwertangabe berechnen, 1 Würfel = 3 g; Erweiterung: Zucker hat viele Namen) [[mfj 28–29]]; Kakao-Verkostung [[mat mfj:28]]; bunte Kinderprodukte mit „blassem“ Naturjoghurt vergleichen und eigene Werbung für die Schulmilch gestalten [[mat mfj:29]].
 
 ### Module 13 und 14: Rezepte und Milch-Kostbar [[mfj 34–37]]
-Rezepte in Kleingruppen zubereiten, gemeinsam essen, aufräumen; zum Abschluss ein Fest „Unsere Milch-Kostbar“ mit Milchshake-Bar, Quiz und Ausstellung planen (Mitbringliste [[mat mfj:40]]).
+Rezepte in Kleingruppen zubereiten, gemeinsam essen, aufräumen; zum Abschluss ein Fest „Unsere Milch-Kostbar“ mit Milchshake-Bar, Quiz und Ausstellung planen (Mitbringliste [[mat mfj:40]]). „Kostbar“ steht für Kosten = Probieren, aber auch dafür, dass Milch etwas Kostbares = Wertvolles ist. Die Planung klärt Gäste (Parallelklasse oder Eltern), Einladungen, Ort und Zeit, Rezepte (bekannte, süß und herzhaft), Helfer und Programm; danach auswerten, was gut geklappt hat. [[mfj 36]]
 
 ### Modul 15: Das kann ich jetzt! [[mfj 38–39]]
-Blitzlicht mit Wort-Bildkarten [[mat mfj:wbk]], Reflexion der Fragen aus Modul 1, Sprachspiele und Memo.
+Blitzlicht mit Wort-Bildkarten [[mat mfj:wbk]] (jedes Kind wählt eine Karte und sagt einen Satz dazu), Reflexion mit Leitfragen (Drei neue Dinge? Was hat gefallen, was nicht? Was willst du noch lernen? Wie sieht dein Frühstück jetzt aus? Worauf willst du achten?) und der Fragen aus Modul 1. Sprachspiele mit den Wort-Bildkarten: Memo, Pantomime, Ruder-Wettbewerb, Lese-Lückentext in Sprachtandems, Nomen nach Geschlecht oder Wortart ordnen, Milchwörter in andere Sprachen übersetzen.
 
 ## Spiele und Methoden
 - **Chefkochprobe:** Mit einem Löffel aus der Schüssel nehmen, auf einen zweiten Löffel geben und davon probieren – Spucke darf nicht ins Essen. [[mat mfj:9]]

@@ -28,7 +28,9 @@ Ab etwa 6 Jahren beginnt der **Zahnwechsel**: Die Wurzeln der Milchzähne lösen
 ### Ernährung und Zähne
 **Zuckerhaltige Getränke** (Limo, Saft) und **häufiges Naschen** schaden. Wasser, Milch, Obst und Gemüse sind gut. **Zahngesund essen** bedeutet: Zucker nur zu Mahlzeiten, nicht nebenbei.
 
-Zähne wollen kauen und beißen – knackiges Obst und Gemüse und Vollkornbrot halten sie fit; Milch und Käse machen Knochen und Zähne stark, Wasser spült die Zähne sauber. Zähne brauchen **Esspausen**, und vor dem Einschlafen wird kein Bonbon mehr gelutscht. Auch Essen enthält Säuren, süße Sachen besonders viele. [[mes 18]]
+Zähne wollen kauen und beißen – knackiges Obst und Gemüse und Vollkornbrot halten sie fit; Milch und Käse machen Knochen und Zähne stark, Wasser spült die Zähne sauber. Zähne brauchen **Esspausen**, und vor dem Einschlafen wird kein Bonbon mehr gelutscht. Zähneputzen nicht vergessen! „Unser Essen enthält auch Säuren“ – „Schütze deshalb deine Zähne. Putze sie morgens und abends gründlich. Süßes und Limo bitte nur ganz selten!“ [[mes 18]]
+
+Zucker schadet den Zähnen vor allem, weil Bakterien im Zahnbelag daraus Säuren bilden. [[ohne Beleg]]
 
 > Gesunde Milchzähne sind wichtig – sie halten den Platz für die bleibenden Zähne frei.
 
@@ -57,7 +59,9 @@ Putz deine Zähne **zweimal am Tag** nach **KAI**: Kauflächen, Außenflächen, 
 
 ## Versuche
 ### Zahnschmelz und Säure (Ei-Versuch) [[mat mes:16]]
-Eierschale besteht aus Kalk, ähnlich wie Zahnschmelz. Ein hartgekochtes Ei über Nacht in Cola legen, ein zweites in Essig, ein drittes in Wasser (Vergleich). Am nächsten Tag vergleichen: verfärbt, angegriffen? Im Essig löst sich die Schale auf. Ergebnis: Säure greift Kalk an – und schadet dem Zahnschmelz. **Variante mit Zahnpasta:** Ein rohes Ei zur Hälfte mit Fluorid-Zahnpasta einreiben, 15 Minuten warten, die Zahnpasta abwaschen und das Ei in ein Glas mit Essig legen. Vorher vermuten (verfärbt sich, Bläschen, nichts), dann beobachten und erklären. [[mes 18]]
+Eierschale besteht aus Kalk, ähnlich wie Zahnschmelz. Ein hartgekochtes Ei über Nacht in Cola legen, ein zweites in Essig, ein drittes in Wasser (Vergleich). Am nächsten Tag vergleichen: verfärbt, angegriffen? Im Essig löst sich die Schale auf. Ergebnis: Säure greift Kalk an – und schadet dem Zahnschmelz. [[ohne Beleg]]
+
+**Variante mit Zahnpasta** („Warum ist Zähneputzen so wichtig?“): Ein rohes Ei zur Hälfte mit Fluorid-Zahnpasta einreiben, 15 Minuten warten, die Zahnpasta abwaschen und das Ei für 5 Minuten in ein Glas mit Essig legen. Vorher vermuten (Die Eischale verfärbt sich. / Es bilden sich Bläschen. / Es passiert nichts.), dann beobachten, die Vermutung überprüfen und erklären. [[mes 18]]
 
 ### Plaque sichtbar machen
 Mit Plaque-Färbetabletten (Apotheke, mit Zahnarztfreigabe) zeigen sich Beläge an den Zähnen. Anschließend gründlich putzen.

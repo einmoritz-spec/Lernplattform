@@ -59,13 +59,17 @@ Das Begleitheft zur Posterserie „Unsere Waldbäume“ (Stand 2019) beschreibt 
 **Jahresringe als Kalender:** Weil jedes Jahr ein Ring dazukommt und breite und schmale Ringe sich mit dem Wetter abwechseln, lässt sich mit Ringfolgen alter Hölzer bestimmen, wann ein Holz gewachsen ist (**Dendrochronologie**).
 
 ### Wuchs und Leben
-Ein Baum wächst **jährlich** in Länge und Dicke. Im Frühjahr bildet er helles, großes **Frühholz**, zum Herbst hin dunkles, schmales **Spätholz**: Ein **Jahresring** zeigt ein Jahr. Breite Ringe bedeuten ein gutes Wachstumsjahr [[wf 31]]. Bäume geben durch **Fotosynthese** **Sauerstoff** ab, binden **Kohlenstoffdioxid**, spenden Schatten und sind Lebensraum.
+Ein Baum wächst **jährlich** in Länge und Dicke. Im Frühjahr bildet er helles, großes **Frühholz**, zum Herbst hin dunkles, schmales **Spätholz**: Ein **Jahresring** zeigt ein Jahr. An den Jahresringen lässt sich ablesen, wie alt der Baum wurde und wie er gelebt hat: Breite Ringe bedeuten ein gutes Jahr, schmale Ringe magere Jahre mit Trockenheit oder Schädlingen [[wf 31]]. Bäume geben durch **Fotosynthese** **Sauerstoff** ab, binden **Kohlenstoffdioxid**, spenden Schatten und sind Lebensraum.
 
 ### Wie alt werden Bäume? [[wb 80–81]]
 Sehr alte Bäume sind Ausnahmen: Der älteste Baum Deutschlands soll die Tanzlinde in Schenklengsfeld (Hessen) mit rund 1.120 Jahren sein. Im Wirtschaftswald werden die meisten Bäume geerntet, lange bevor sie an Altersschwäche sterben. Schon als Keimling ist die Konkurrenz groß: In einer Buchen-Naturverjüngung überleben im Durchschnitt nur drei von 10.000 Sämlingen die ersten 50 Jahre.
 
 ### Bäume im Klimawandel
-Trockenjahre, Hitze und Schädlinge (Borkenkäfer) setzen Fichten und Buchen zu. **Mischwälder** gelten als robuster als reine Fichtenwälder [[wf 80–81]]. Die Broschüren nennen noch die Fichte als häufigsten Baum (Bundeswaldinventur 2012). Nach der Bundeswaldinventur 2022 ist es inzwischen die Kiefer (22 %), vor Fichte (21 %), Buche (17 %) und Eiche (12 %); die Fichte hat seit 2012 rund 460.000 Hektar verloren. [[ohne Beleg]]
+Ob Fichte, Kiefer, Buche oder Eiche: Dürre und Hitze erschweren die Wasserversorgung der Bäume und führen zu Stress, das schwächt ihre Abwehr. Borkenkäfer befallen geschwächte Bäume, nagen unter der Rinde ihre Gänge und zerstören dadurch die lebensnotwendigen Wasserleitungen – die Bäume sterben. Gesunde Fichten wehren Borkenkäfer mit reichlich klebrigem Harz leichter ab. [[wf 80]]
+
+„Mischwälder sind widerstandsfähiger gegen die Klimakrise als Monokulturen.“ Verschiedene Baumarten haben unterschiedliche Überlebensstrategien (flache oder tiefe Wurzeln, Schatten oder Sonne), so überstehen Mischwälder Dürren und Stürme besser und sind besser vor Schädlingen wie dem Borkenkäfer geschützt. „Eine breite Palette an Baumarten schafft zudem einen abwechslungsreichen Lebensraum für eine Vielzahl an Pflanzen und Tieren – das nennt man Biodiversität.“ Försterinnen und Förster helfen durch Bewirtschaftung, **Waldumbau** und Pflanzungen. [[wf 80–81]]
+
+Die Broschüren nennen noch die Fichte als häufigsten Baum (Bundeswaldinventur 2012). Nach der Bundeswaldinventur 2022 ist es inzwischen die Kiefer (22 %), vor Fichte (21 %), Buche (17 %) und Eiche (12 %); die Fichte hat seit 2012 rund 460.000 Hektar verloren. [[ohne Beleg]]
 
 > Merkhilfe Fichte/Tanne: „Die Fichte sticht, die Tanne nicht.“ Fichtenzapfen hängen, Tannenzapfen stehen.
 

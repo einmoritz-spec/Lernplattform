@@ -25,6 +25,8 @@ Die Ernährungspyramide des BZfE zeigt, wie ausgewogenes Essen und Trinken aussi
 
 Das sind Orientierungswerte: War ein Tag nicht optimal, lässt sich das im Lauf der Woche ausgleichen. Auch gemeinsame, geplante Mahlzeiten und viel Bewegung spielen eine große Rolle. Die Pyramide beruht auf den Empfehlungen der Deutschen Gesellschaft für Ernährung (DGE) von 2024 für gesunde Erwachsene, die pflanzliche und tierische Lebensmittel essen; die BZfE-Kinderhefte nutzen sie als Orientierung für Kinder.
 
+Im Entdeckerheft für Kinder heißt es: „Wenn du alle Bausteine mit gleichen Lebensmitteln zählst, weißt du, wie viele Portionen für dich an einem Tag gut sind.“ und „Iss viel Gemüse und viel Pflanzliches. Lebensmittel von Tieren ergänzen dein Essen.“ [[mes 6]]
+
 Ältere Hefte (*Schmecken mit allen Sinnen* 2019, *Milchforscher* 2017) zeigen eine frühere Fassung, in der Milch, Fisch, Fleisch, Wurst und Eier eine gemeinsame Ebene bilden und andere Bausteinzahlen gelten (zum Beispiel drei Milchportionen).
 
 ### Was der Körper braucht
@@ -39,8 +41,10 @@ Sechs Getränkebausteine am Tag, am besten Wasser und ungesüßte Tees – Detai
 ### Süßes als Extra [[sas 22]] [[mfj 19, 29]]
 Die Vorliebe für Süßes ist angeboren, Zucker muss nicht tabu sein. Problematisch ist, dass viele Lebensmittel wie Fruchtjoghurts, Kinderquarks, Milchmischgetränke, Fruchtsaftgetränke und Fertigmüslis viel Zucker enthalten und oft als gesund gelten. Wer sie täglich isst, gewöhnt sich an den Süßgeschmack. Zwei Stücke Schokolade entsprechen etwa der Portion zum Genießen in der Pyramidenspitze. Speiseeis, Schokowaffeln, Milchsnacks und Milchschokolade sind Süßigkeiten, keine Milchportion.
 
-### Gut für dich und die Umwelt [[mog 2]]
-Klimafreundlich essen heißt: reichlich Gemüse, Obst und Getreideprodukte, Gemüse und Obst aus der Nähe, Pausenbrot ohne Plastik, auch Obst essen, das nicht schön aussieht, Leitungswasser trinken, mittags das Essen mit viel Gemüse wählen, nur so viel nehmen, wie man essen kann, Reste aus der Brotdose später essen und kurze Wege zu Fuß oder mit dem Rad gehen. Gemüse verursacht viel weniger Treibhausgase als Fleisch. Mehr: [Saison, Region und Klima](#/thema/sachunterricht/saison-region). [[mes 15]]
+### Gut für dich und die Umwelt
+Klimafreundlich essen heißt: reichlich Gemüse, Obst und Getreideprodukte, Gemüse und Obst aus der Nähe, Pausenbrot ohne Plastik, auch Obst essen, das nicht schön aussieht, Leitungswasser trinken, mittags das Essen mit viel Gemüse wählen, nur so viel nehmen, wie man essen kann, Reste aus der Brotdose später essen und kurze Wege zu Fuß oder mit dem Rad gehen. Die Gründe im Entdeckerheft: Ist der Weg in den Mund kurz, entsteht weniger CO2; Gemüse verursacht viel weniger Treibhausgase als Fleisch; die Müllberge sind schon jetzt riesig und die Meere voller Plastik; Lebensmittel sind zu wertvoll für die Tonne; zu Fuß und mit dem Rad bleibt die Luft sauber und man hält sich fit. Mehr: [Saison, Region und Klima](#/thema/sachunterricht/saison-region). [[mes 15]]
+
+Am besten das kaufen, was aus heimischem Anbau verfügbar ist: Frisch geerntetes Obst und Gemüse ist besonders lecker, und die kürzeren Transportwege schonen die Umwelt. [[mog 2]]
 
 ### Lebensmittelkennzeichnung
 Zutatenlisten, Nährwerttabelle, Bio-Siegel, Haltungsform-Kennzeichnung, Nutri-Score. Kinder lernen, einfache Angaben zu lesen. **Allergene** müssen gekennzeichnet sein. [[ohne Beleg]]
@@ -80,10 +84,12 @@ Aus Meeren und in Bergwerken gewinnen wir Salz. Pro Tag sollten wir nicht mehr a
 
 Umgeben von Wasser verdursten Schiffbrüchige auf dem Ozean. Denn Salzwasser können Menschen nicht trinken. Möwen hingegen stillen ihren Durst mit Meerwasser. Die Natur hat ihnen eine innere Entsalzungsanlage gegeben, die Salzdrüsen. Zu viel Salz ist also ungesund für Menschen. Wenn wir sehr salzig essen, bekommen wir großen Durst. [[lef 63]]
 
-### Haltbar und sicher [[lef 45, 47, 49]]
-Ob man ein hart gekochtes Ei noch essen kann, zeigt der Sinnestest: Was gut aussieht, riecht und schmeckt, ist meist noch gut. Das gilt auch für andere Lebensmittel. Sogar wenn „mindestens haltbar bis“ mit einem Datum auf der Packung steht und dieses Datum überschritten ist. Nur wenn „verbrauchen bis“ draufsteht – meistens bei rohem Fleisch oder Fisch –, sollte man es nach dem Datum wegwerfen. Wer es isst, kann krank werden.
+### Haltbar und sicher
+Wie frisch ein rohes Ei ist, zeigt der **Schwimmtest** im Wasserglas: Ein frisches Ei bleibt am Boden. Schwimmt das Ei an der Oberfläche, sollte man es nicht mehr essen. Das liegt an der Luft im Ei: Sie wird beim Altern mehr, weil mit der Zeit Flüssigkeit aus dem Ei verdunstet. Ob man ein hart gekochtes Ei noch essen kann, zeigt der Sinnestest: Was gut aussieht, riecht und schmeckt, ist meist noch gut. Das gilt auch für andere Lebensmittel. Sogar wenn „mindestens haltbar bis“ mit einem Datum auf der Packung steht und dieses Datum überschritten ist. Nur wenn „verbrauchen bis“ draufsteht – meistens bei rohem Fleisch oder Fisch –, sollte man es nach dem Datum wegwerfen. Wer es isst, kann krank werden. [[lef 47]]
 
-Schimmel kann sich unsichtbar im ganzen Lebensmittel ausbreiten. Deshalb müssen wir verschimmelte Lebensmittel leider ganz wegwerfen, am besten in die Bio-Tonne. Bei Hartkäsesorten wie Parmesan kann die befallene Stelle bei leichtem Schimmelbefall auf der Oberfläche großzügig herausgeschnitten werden. Bakterien können sich bei Kälte nicht oder nur langsam vermehren, deshalb bleibt gefrorenes Essen länger haltbar.
+Schimmel ist weiß, grau oder grün-bläulich und riecht nach Erde; falsch gelagerte Lebensmittel bekommen ihn. Wer aus Versehen etwas Angeschimmeltes isst, wird meistens nicht sofort krank davon. Essen sollte man Schimmel trotzdem nicht, denn je nach Art und Menge des Schimmels kann dieser der Gesundheit schaden. Schimmel kann sich unsichtbar im ganzen Lebensmittel ausbreiten. Deshalb müssen wir verschimmelte Lebensmittel leider ganz wegwerfen, am besten in die Bio-Tonne. Bei Hartkäsesorten wie Parmesan kann die befallene Stelle bei leichtem Schimmelbefall auf der Oberfläche großzügig herausgeschnitten werden. [[lef 45]]
+
+Bakterien können sich bei Kälte nicht oder nur langsam vermehren, deshalb bleibt gefrorenes Essen länger haltbar. Fischfleisch wird deshalb schon auf dem Meer tiefgekühlt. [[lef 49]]
 
 Auf der Packung steht genau „zu verbrauchen bis“ (Verbrauchsdatum). [[ohne Beleg]]
 
@@ -112,8 +118,10 @@ Die Lust auf Süßes ist uns angeboren. Denn Süßes ist in der Natur nur selten
 
 > Über Essen wird nicht wertend gesprochen. Jedes Kind hat seinen eigenen Geschmack – und wer etwas nicht mag, probiert vielleicht beim nächsten Mal.
 
-### Projekttage Ernährung [[ptg 2–6]]
-Projekttage, Aktionswochen, Ferienbetreuung oder AGs eignen sich gut für Ernährungsthemen: Essen und Trinken gehören zum Alltag jedes Kindes, Lebensmittel sind greifbar und mit allen Sinnen erlebbar. Einzelne Projekttage können Ernährungsbildung nicht ersetzen, aber bereichern und Impulse setzen. Sechs **Missionen** des BZfE liefern Ideen, Rezepte, Arbeitsaufträge und Exkursionen in drei Bereichen: **Ins Thema einsteigen**, **Kochen und probieren**, **Erkunden und (mit)gestalten** – jeweils mit Zeitangabe und einer Einladungsvorlage.
+### Projekttage Ernährung
+Projekttage, Aktionswochen, Ferienbetreuung oder AGs eignen sich gut für Ernährungsthemen: Essen und Trinken gehören zum Alltag jedes Kindes, Lebensmittel sind greifbar und mit allen Sinnen erlebbar. Einzelne Projekttage können Ernährungsbildung nicht ersetzen, aber bereichern und Impulse setzen. „Ziel einer gelungenen Ernährungsbildung ist es, die Kinder zu befähigen, ihr Essen und Trinken reflektiert, selbstbestimmt und verantwortungsbewusst zu gestalten.“ Projekttage sind fächer- und teilweise jahrgangsübergreifend angelegt und setzen auf Reflexion und Meinungsbildung. [[ptg 2]]
+
+Sechs **Missionen** des BZfE liefern Ideen, Rezepte, Arbeitsaufträge und Exkursionen in drei Bereichen: **Ins Thema einsteigen**, **Kochen und probieren**, **Erkunden und (mit)gestalten** – jeweils mit Zeitangabe und einer Einladungsvorlage. [[ptg 3]]
 
 | Mission | Thema im Portal |
 |---|---|
@@ -124,9 +132,11 @@ Projekttage, Aktionswochen, Ferienbetreuung oder AGs eignen sich gut für Ernäh
 | Lebensmittel einkaufen | [Konsum, Geld und Werbung](#/thema/sachunterricht/konsum-werbung) |
 | Lebensmittel retten | [Lebensmittel wertschätzen](#/thema/sachunterricht/lebensmittel-wertschaetzen) |
 
-**Schritt für Schritt:** Rahmenbedingungen prüfen (Gruppe, Zeit, Schulküche, digitale Geräte und Filmregeln, Exkursionen und Erlaubnisse, Budget – etwa EU-Schulprogramm oder Spenden), Mission wählen und Unterthemen festlegen, den **Abschluss von Anfang an mitplanen** (Poster, Filme, Vorträge, SinnExperimente, Probierhäppchen) und die Ergebnisse feiern.
+**Schritt für Schritt:** Rahmenbedingungen prüfen (besondere Ernährungsexpertise ist nicht nötig; Gruppe, Zeit, Schulküche – die meisten Rezepte gehen auch im Klassenzimmer –, digitale Geräte und Filmregeln, Exkursionen und Erlaubnisse, Budget – etwa EU-Schulprogramm oder Spenden), Mission wählen und Unterthemen festlegen, den **Abschluss von Anfang an mitplanen** (Poster, Filme, Vorträge, SinnExperimente, Probierhäppchen) und die Ergebnisse feiern – mit allen, die zum Gelingen beigetragen haben. Die Ergebnisse lassen sich auch für Schulzeitung oder Schulwebsite nutzen. [[ptg 4]]
 
-**Spuren hinterlassen:** Aus Projekttagen kann mehr werden – eine Koch-AG im Ganztag, Wasserkaraffen für die Mensa, ein Verpflegungsausschuss, eine Fortbildung im Kollegium oder mehr regionales Gemüse auf dem Speiseplan. Wenn eine Schule Ernährung bei allen Entscheidungen mitdenkt, spricht man vom *Whole Institution Food Approach* (WIFA).
+**Beispielpläne:** eine Woche „Wir retten Obst und Gemüse“ (altersgemischt; Missionen Lebensmittel retten sowie Obst und Gemüse erkunden), ein Tag „Besser essen in unserer Schule“ (Klasse 1 Gemüse, Klasse 2 Getreide, Klasse 3 Wasser, Klasse 4 Hülsenfrüchte) und zwei Tage „Lebensmittelwerbung“ für die dritte Klasse (Missionen Lebensmittel einkaufen und Wasser trinken). [[ptg 5]]
+
+**Spuren hinterlassen:** Aus Projekttagen kann mehr werden – eine Koch-AG im Ganztag, Wasserkaraffen für die Mensa, ein Verpflegungsausschuss, eine Fortbildung im Kollegium oder mehr regionales Gemüse auf dem Speiseplan. „Wenn eine Schule sich das Thema „Ernährung“ bewusst auf jede Fahne schreibt und bei allen ihren Entscheidungen die Stärkung von Ernährungskompetenzen mitdenkt und anstrebt, spricht man vom Whole Institution Food Approach (WIFA). Ziel ist es, allen, die dort lernen und arbeiten ein besseres Essen und Trinken zu ermöglichen.“ [[ptg 6]]
 
 ## Steckbriefe
 
@@ -332,6 +342,8 @@ Jedes Kind bekommt zwei Stücke Schokolade. Das erste isst es wie gewohnt, das z
 
 ### Entdeckerheft „So macht Essen Spaß“ (Klasse 1–2) [[mes 2]]
 Malaufgaben und Rätsel zum selbstständigen Arbeiten, mit „Forsche nach!“-Fragen zum Weiterdenken: Ein guter Morgen [[mat mes:2]], Pausenbrote [[mat mes:3]], das Geheimnis der Pyramide [[mat mes:4]] [[mat mes:5]], Bewegung auf dem Schulhof [[mat mes:6]], Pyramide fertig malen [[mat mes:12]], Klima-Check für Kind und Eltern [[mat mes:13]]. Zum Start ein Steckbrief „Das bin ich!“ [[mat mes:1]]; zu Obst und Gemüse „Was wächst denn da?“ (Kirschen und Kartoffeln im Jahreslauf) [[mat mes:7]] und „Wie sehen die Lebensmittel innen aus?“ [[mat mes:11]].
+
+Die meisten Aufgaben lösen die Kinder selbstständig; die „Forsche nach!“-Fragen „fordern die Kinder heraus zum Reflektieren, Weiterdenken, Beurteilen und Handeln.“ Ziel ist zu entdecken, dass das eigene Essen gleichzeitig gesund, umweltfreundlich und lecker sein kann. „Nur wer die Vielfalt mit allen Sinnen erfasst hat, kann neue Vorlieben entwickeln. Und wenn etwas nicht so lecker ist, dann ist das auch okay.“ Gemeinsam mit den Kindern Wissen in Handeln umsetzen, zum Beispiel öfter Wasser trinken, Fitmacher-Pausenbrote essen, Reste auf dem Teller vermeiden. Passend dazu: sechs Hörspiele mit dem Hasen Kasimir (Fitmachermüsli, Vollkornbrot, Getränke, Rohkost, Gemüse und Obst). [[mes 2]]
 
 ### Projekttage planen [[ptg 5]]
 Beispiele aus dem Heft: eine **Woche** „Wir retten Obst und Gemüse“ (altersgemischt) [[mat ptg:1]]; ein **Tag** „Besser essen in unserer Schule“ mit getrennten Altersgruppen (Klasse 1 Gemüse, Klasse 2 Getreide, Klasse 3 Wasser, Klasse 4 Hülsenfrüchte); **zwei Tage** „Lebensmittelwerbung“ für Klasse 3 (Verpackungen und Fertigprodukte hinterfragen, Rollenspiel zu Lockangeboten, Zucker in Getränken, Exkursion, eigene Getränke und Werbeplakate).

@@ -44,11 +44,11 @@ Die Waldfibel nennt viele Nahrungsbeziehungen, aus denen sich ein Nahrungsnetz d
 
 | Lebewesen | Nahrung bzw. Fressfeind (nach der Waldfibel) |
 |---|---|
-| **Pflanzen als Nahrungsquelle** | Eberesche: Dutzende Insekten-, Säugetier- und Vogelarten fressen die kleinen, kugelförmigen Früchte. Haselnuss: Bereits im Februar versorgt sie hungrige Bienen mit ihren Pollen. Im Herbst stürzen sich Mäuse, Eichhörnchen und Vögel auf die Nüsse. Vogelkirsche: Ihre Blüten sind ein Festmahl für Insekten, im Sommer fressen die Vögel ihre kleinen Kirschen. Vögel, Nagetiere und Wildschweine schätzen die Bucheckern. Im Sommer ziehen die blühenden Linden zahllose Hummeln an. |
-| **Maikäfer** | bevorzugt das Laub der Vogelkirsche |
+| **Pflanzen als Nahrungsquelle** | Eberesche: Dutzende Insekten-, Säugetier- und Vogelarten fressen die kleinen, kugelförmigen Früchte. Haselnuss: Bereits im Februar versorgt sie hungrige Bienen mit ihren Pollen. Im Herbst stürzen sich Mäuse, Eichhörnchen und Vögel auf die Nüsse. Vogelkirsche: Ihre Blüten sind ein Festmahl für Insekten, im Sommer fressen die Vögel ihre kleinen Kirschen. Vögel, Nagetiere und Wildschweine schätzen die Bucheckern; das Buchenlaub ist ein wichtiger Nährstofflieferant für den Waldboden. Im Sommer ziehen die blühenden Linden zahllose Hummeln an – die Konkurrenz um den Nektar ist oft so groß, dass nicht alle satt werden. |
+| **Maikäfer** | bevorzugt das Laub der Vogelkirsche; die meisten Bäume erholen sich von den Fressattacken |
 | **Biber** | Rinde und Holz der Eberesche und anderer Gehölze |
 | **Buntspecht** | pickt Käfer und Larven aus der Rinde, hackt Nüsse auf |
-| **Eichhörnchen** | Samen und Nüsse (Wintervorrat); Baummarder zählen zu den Feinden des Eichhörnchens |
+| **Eichhörnchen** | Samen und Nüsse, vor allem Eicheln, Bucheckern und Fichtenzapfen – mehrere Kilo pro Jahr als Wintervorrat vergraben; nur etwa die Hälfte wird wieder ausgegraben, der Rest kann keimen und verjüngt den Wald. Baummarder zählen zu den Feinden des Eichhörnchens |
 | **Dachs** | Pilze, Früchte, Blindschleichen, Regenwürmer – der Dachs ist ein Allesfresser |
 | **Rotfuchs** | Mäuse, Kaninchen, Regenwürmer, Früchte – Füchse sind nicht wählerisch. Ein ausgewachsener Hase ist als Beute zu schnell für den Fuchs. |
 | **Wildschwein** | Mäuse, Schnecken oder Feldfrüchte – ein Allesfresser; Zecken lauern auf Frischlinge ebenso wie auf Menschen |

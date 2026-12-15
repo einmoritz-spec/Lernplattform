@@ -64,11 +64,11 @@ Vögel füttern (nur im Winter, sauberes Futter), Laub- und Reisighaufen im Gart
 ### Falsche Vorstellungen
 Nicht alle Tiere halten Winterschlaf; „Winterruhe“ ist etwas anderes. Und nicht jeder Vogel fliegt weg (viele bleiben). [[ohne Beleg]]
 
-### Winterhilfe im Garten [[gaf 51, 69–70]]
-- **Laubhaufen:** Einfachstes und kostengünstigstes Winterquartier für Igel und Co.
-- **Vögel füttern:** Viele heimische Vogelarten überwintern hier und freuen sich über ein zusätzliches Nahrungsangebot. Finken und Spatzen sind ausgesprochene Körnerfresser, Amsel und Rotkehlchen mögen es etwas weicher und freuen sich über Haferflocken und Rosinen.
-- **Stauden stehen lassen:** Wer abgeblühte Stauden im Herbst stehen lässt, sorgt ganz automatisch für eine Erweiterung des winterlichen Futterangebots.
-- **Wespen:** Wespennester werden nur für ein Jahr „bewohnt“. Sterben die Wespen im Winter ab, kann man die Nester ohne Gefahr selbst entfernen.
+### Winterhilfe im Garten
+- **Laubhaufen:** Einfachstes und kostengünstigstes Winterquartier für Igel und Co. Ein **Reisighaufen** ist perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel. [[gaf 70]]
+- **Vögel füttern:** Viele heimische Vogelarten überwintern hier und freuen sich über ein zusätzliches Nahrungsangebot. Finken und Spatzen sind ausgesprochene Körnerfresser, Amsel und Rotkehlchen mögen es etwas weicher und freuen sich über Haferflocken und Rosinen. Es muss nicht bei Meisenknödeln bleiben – jede Vogelart hat ihre Eigenheiten und Vorlieben. [[gaf 51]]
+- **Stauden stehen lassen:** Wer abgeblühte Stauden im Herbst stehen lässt, sorgt ganz automatisch für eine Erweiterung des winterlichen Futterangebots. Laub, auf freie Beetstellen oder unter Sträucher verteilt, schützt die Pflanzen im Winter und erhöht die Bodenvitalität. [[gaf 51]]
+- **Wespen:** Wespennester werden nur für ein Jahr „bewohnt“. Sterben die Wespen im Winter ab, kann man die Nester ohne Gefahr selbst entfernen. Vorher ist meist eine friedliche Koexistenz möglich; lässt sich die Entfernung nicht vermeiden, helfen Fachleute bei der Umsiedlung. Wespen sind nützlich: Ein Wespenstaat jagt bis zu einem halben Kilogramm Insekten pro Tag. [[gaf 69]]
 
 > Igel, die im Herbst unter 500 g wiegen, haben es schwer. Hilfe gibt es bei Igelstationen – nicht einfach mit nach Hause nehmen.
 
@@ -98,12 +98,12 @@ Das **Eichhörnchen** wacht zwischendurch auf und holt sich Nüsse aus seinem **
 ## Versuche
 ### Experiment: Winterfell [[hdw 15]]
 **Material:** 2 kleine verschließbare Gefäße (z. B. Filmdosen), Thermometer, das in die Gefäße passt, Isoliermaterial (Watte, Stoffe, Laub …) und Schnur, warmes Wasser, Uhr, Stift und Papier; ein kalter Tag (um 0 °C) [[hdw 14]]
-1. Warmes (nicht zu heißes!) Wasser in beide Gefäße füllen, Temperatur messen und notieren, Gefäße verschließen. [[hdw 16]]
+1. Warmes Wasser aus dem Hahn („nicht zu heißes, (Verletzungsgefahr!)“) in beide Gefäße füllen, Temperatur messen und notieren, Gefäße verschließen. [[hdw 16]]
 2. Die Dosen stellen kleine Mäuse dar. Eine „Maus“ bekommt ein Winterfell: mit Watte, Stoff, Laub o. Ä. fest einwickeln und mit Schnur fixieren. [[hdw 17]]
 3. Beide „Mäuse“ draußen auf den Boden legen und eine halbe bis ganze Stunde liegen lassen. [[hdw 18]]
-4. Zuerst bei der „nackigen“ Maus, dann bei der eingepackten die Wassertemperatur messen, notieren und vergleichen: Was fällt euch auf? Wie sind die Unterschiede entstanden? [[hdw 19]]
+4. Zuerst bei der „nackigen“ Maus, dann bei der eingepackten die Wassertemperatur messen, notieren und vergleichen: Was fällt euch auf? Wie sind die Unterschiede entstanden? Was schlussfolgert ihr daraus? [[hdw 19]]
 
-**Auflösung:** Die Wassertemperatur der nicht verpackten Maus hat sich etwa an die Umgebung angeglichen; die der eingepackten ist nur etwas gesunken. Das Winterfell sorgt dafür, dass der Körper nicht auskühlt. [[hdw 20]]
+**Auflösung:** Die Wassertemperatur der nicht verpackten Maus hat sich etwa an die Umgebung angeglichen; die der eingepackten ist nur etwas gesunken. Das Experiment zeigt, wie wichtig das Winterfell für die Tiere in freier Wildbahn ist: Es hilft gegen die Kälte und sorgt dafür, dass der Körper nicht auskühlt. [[hdw 20]]
 
 ### Ein Winterquartier für den Igel [[wrb 266–267, 277]]
 **Material:** Laub, Reisig und anderes Naturmaterial, Thermoskanne mit warmem Wasser, Thermometer, je Gruppe ein Döschen

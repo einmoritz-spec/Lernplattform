@@ -40,12 +40,12 @@ Würden alle Frühblüher gleichzeitig blühen, wären sie in starker Konkurrenz
 Frühblüher sind (nach dieser Handreichung) niemals einjährige Pflanzen: Die Schwankungen im frühen Frühjahr sind für Sämlinge zu gefährlich, und Sämlinge brauchen zu lange, bis sie Wurzeln, Blätter und Blüten gebildet haben. [[bgbm 7]]
 
 ### Frühe, mittlere und späte Frühblüher
-Die Blütezeit hängt von Witterung, Temperatur und Sonneneinstrahlung ab; die Monatsangaben sind nur ein grober Richtwert. Nach milden Wintern blühen die ersten schon im Januar, nach langen Wintern erst im April. [[bgbm 1]]
-- **Die ersten (ca. Februar–März):** Schneeglöckchen, Winterling, Frühlingsknotenblume (Märzenbecher), Karnevalsprimel, Schneeheide, Stinkende Nieswurz, Winterjasmin [[bgbm 2]]
-- **Die mittleren (ca. März–April):** Scharbockskraut, Buschwindröschen, Gefingerter Lerchensporn, Frühlings-Schlüsselblume, Zweiblättriger Blaustern, Gelbe Narzisse, Elfenkrokus, Geflecktes Lungenkraut, Leberblümchen [[bgbm 2]]
+Die Blütezeit hängt von Witterung, Temperatur und Sonneneinstrahlung ab; die Monatsangaben sind nur ein grober Richtwert. Nach milden Wintern blühen die ersten schon im Januar, nach langen Wintern erst im April; „erste“ und „mittlere“ Frühblüher können auch gleichzeitig blühen. Die Auswahl deshalb flexibel an die aktuellen Bedingungen anpassen, ein Vorbereitungsbesuch kurz vorher hilft. Die Handreichung stellt 25 Frühblüher vor. [[bgbm 1]]
+- **Die ersten (ca. Februar–März):** Schneeglöckchen, Elwes-Schneeglöckchen, Winterling, Frühlingsknotenblume (Märzenbecher), Karnevalsprimel, Schneeheide, Stinkende Nieswurz, Winterjasmin [[bgbm 2]]
+- **Die mittleren (ca. März–April):** Scharbockskraut, Buschwindröschen, Gefingerter Lerchensporn, Frühlings-Schlüsselblume, Zweiblättriger Blaustern, Gelbe Narzisse, Elfenkrokus, Geflecktes Lungenkraut, Leberblümchen, Amerikanischer Riesenaronstab (im Botanischen Garten als besonders auffälliger Frühblüher) [[bgbm 2]]
 - **Die späten (ca. April–Mai):** Bärlauch, Frühlingsplatterbse, Gefleckter Aronstab, Weiße Narzisse, Tulpe, Waldmeister, Maiglöckchen [[bgbm 2]]
 
-Darunter sind ursprünglich heimische und eingeführte Arten, die in Gärten kultiviert werden und heute verwildert vorkommen. Es sind vorrangig krautige Pflanzen; Schneeheide und Winterjasmin wachsen strauchig. [[bgbm 2]]
+Darunter sind ursprünglich heimische und eingeführte Arten, die in Gärten kultiviert werden und heute verwildert vorkommen. Manche Einträge behandeln eine einzelne Art, andere eine Gattung. Es sind vorrangig krautige Pflanzen; Schneeheide und Winterjasmin wachsen strauchig. [[bgbm 2]]
 
 ### Erkennungsmerkmale einiger Frühblüher
 - **Schneeglöckchen:** weiß, hängende Blüten, oft Februar.
@@ -89,10 +89,10 @@ Eine Hyazinthen-, Krokus- oder Küchenzwiebel auf ein Glas mit Wasser setzen (nu
 Eine Tulpen- oder Narzissenzwiebel aufschneiden (Erwachsener): Man sieht die kleine Pflanze mit Blattanlagen und die Nährstoffschichten.
 
 ## Unterrichtsideen
-### Aus der Handreichung [[bgbm 5]]
-- **Frühlings-Erkundungsgang als Rallye** (Original im Botanischen Garten Berlin, übertragbar auf Park oder Schulgelände): Pro Pflanze ein Arbeitsblatt mit Zeichnung, kurzem Informationstext und mindestens einer Aufgabe – Beobachtungsaufgabe, Malaufgabe oder Frage zum Pflanzenschild. Dauer je nach Alter und Auswahl 1 bis 3 Zeitstunden. [[bgbm 3]]
-- **Drei Organisationsformen:** (1) Kleingruppen à 3–5 bearbeiten alle Pflanzen im eigenen Tempo, danach Besprechung im Plenum; (2) die ganze Klasse sucht gemeinsam eine Pflanze nach der anderen und bearbeitet sie unter Anleitung; (3) Expertengruppen zu je einer Pflanze stellen sie anschließend der Klasse vor (gallery walk). [[bgbm 4]]
-- **Verhaltensregeln vorher besprechen:** keine Pflanzen oder Pflanzenteile entnehmen, weder Pilze noch Früchte oder Samen sammeln, keine Giftpflanzen berühren, Beete und Wiesen nicht betreten, Tiere nicht füttern. [[bgbm 4]]
+### Aus der Handreichung
+- **Frühlings-Erkundungsgang als Rallye** für das Grundschulalter (6 bis 12 Jahre; auch Hort und Familien), halb- bis ganztägig mit zwei Begleitpersonen. Die Materialien sind für den Botanischen Garten Berlin gemacht und nur dort vor Ort nutzbar; die Idee lässt sich auf Park oder Schulgelände übertragen. [[bgbm 1]] Je Zeitspanne 7 bis 10 Pflanzen-Arbeitsblätter, ein Begrüßungsschreiben und ein Gartenplan mit den Standorten. [[bgbm 2]] Pro Pflanze ein Arbeitsblatt mit Zeichnung, kurzem Informationstext und mindestens einer Aufgabe – Beobachtungsaufgabe, Malaufgabe oder Frage zum Pflanzenschild. Mitbringen: Schreibunterlage, Stifte (Buntstifte und Bleistift oder Füller), evtl. Sitzunterlage, wettergerechte Kleidung, ausgedruckte Pläne und Arbeitsblätter. Vor Ort Standort auf dem Plan zeigen, Treffpunkt vereinbaren und beim Arbeiten einen Durchgang für andere Besucher frei lassen. [[bgbm 3]]
+- **Drei Organisationsformen:** (1) Kleingruppen à 3–5 bearbeiten alle Pflanzen im eigenen Tempo, danach Besprechung im Plenum; (2) die ganze Klasse sucht gemeinsam eine Pflanze nach der anderen und bearbeitet sie unter Anleitung; (3) Expertengruppen zu je einer Pflanze stellen sie anschließend der Klasse vor (gallery walk). Dauer je nach Alter, Tempo, Pflanzenauswahl und Durchführung 1 bis 3 Zeitstunden. Die Aufsichtspflicht bleibt bei der Lehrkraft, auch wenn Kleingruppen selbstständig unterwegs sind. [[bgbm 4]]
+- **Verhaltensregeln vorher besprechen:** keine Pflanzen oder Pflanzenteile entnehmen, weder Pilze noch Früchte oder Samen sammeln, keine Giftpflanzen berühren, Beete, Wiesenflächen und gesperrte Wege nicht betreten, keine Schilder versetzen oder entfernen, Anlagen nicht beschädigen, Abfälle in die Behälter, Tiere nicht füttern (das macht sie oft krank und lockt Ratten, Mäuse und Wildkaninchen an). [[bgbm 4–5]]
 - **Speicherorgane untersuchen:** Zwiebel, Knolle und Erdspross im Längs- und Querschnitt vergleichen (Zwiebelschuppen, Zwiebelscheibe, Sprossknospe). [[bgbm 6]]
 
 ### Weitere Ideen

@@ -9,22 +9,22 @@ buch: fdk 2–26 | efa 1–2 | mot 2, 11 | sas 13 | mfj 35
 schlagworte: Kochen, Küche, Ernährungsführerschein, Kater Cook, Hygiene, Hände waschen, Schürze, Krallengriff, Arbeitsgeräte, Messbecher, Küchenwaage, Esslöffel, Teelöffel, Prise, Tisch decken, Besteck, Tischmanieren, Rezepte, Büfett
 ---
 ## Sachinfo
-### Der Ernährungsführerschein [[fdk 2–3]] [[cdl 7]]
-Mit dem Ernährungsführerschein kommt die Küche ins Klassenzimmer: In **sechs bis sieben Doppelstunden** lernen Kinder der **Klassen 3 und 4** den Umgang mit frischen Lebensmitteln und Küchengeräten, nehmen Lebensmittel mit allen Sinnen wahr, hinterfragen ihre Essgewohnheiten und stärken ihre Teamfähigkeit. Das Lehrkräfte-Material (Ringordner mit Unterrichtsverläufen, Prüfungsbögen und Führerscheindokumenten) ist für Lehrkräfte ohne Ernährungsexpertise gemacht und auch für inklusive Lerngruppen geeignet. Durch das Schülerheft *Fit für die Küche* begleitet **Kater Cook**. Am Ende erhalten die Kinder ihren **Ernährungsführerschein** [[mat efa:1]]. Der Lehrkräfte-Ordner liegt hier nicht vor.
+### Der Ernährungsführerschein
+Mit dem Ernährungsführerschein kommt die Küche ins Klassenzimmer: In **sechs bis sieben Doppelstunden** lernen Kinder der **Klassen 3 und 4** den Umgang mit frischen Lebensmitteln und Küchengeräten, nehmen Lebensmittel mit allen Sinnen wahr, hinterfragen ihre Essgewohnheiten und stärken ihre Teamfähigkeit. Das Lehrkräfte-Material (Ringordner mit Unterrichtsverläufen, differenzierten Materialien, Postern sowie je 30 Prüfungsbögen und Führerscheindokumenten) ist für Lehrkräfte ohne Ernährungsexpertise gemacht und auch für inklusive Lerngruppen geeignet. [[cdl 7]] Durch das Schülerheft *Fit für die Küche* begleitet **Kater Cook**. Am Ende erhalten die Kinder ihren **Ernährungsführerschein** [[mat efa:1]]. Der Lehrkräfte-Ordner liegt hier nicht vor. [[fdk 2]]
 
-**Selbsteinschätzung „Was kannst du?“** [[mat fdk:1]] – zu Beginn und am Ende ausfüllen: ein Pyramidenfrühstück zusammenstellen, mit allen Sinnen genießen, Hygieneregeln beachten, Obst waschen und putzen, Gemüse schälen und schneiden, mit scharfen Messern umgehen, Zutaten abmessen und abwiegen, Gerichte nach Rezept zubereiten, Speisen abschmecken, einen Tisch eindecken, ein Büfett aufbauen.
+**Selbsteinschätzung „Was kannst du?“** [[mat fdk:1]] – zu Beginn und am Ende ausfüllen (klappt super / kann ich gut / will ich noch üben / weiß nicht): ein Pyramidenfrühstück zusammenstellen, mit allen Sinnen genießen, Hygieneregeln beachten, Obst waschen und putzen, Gemüse schälen und schneiden, mit scharfen Messern umgehen, Zutaten abmessen und abwiegen, Gerichte nach Rezept zubereiten, Speisen abschmecken, einen Tisch eindecken, ein Büfett aufbauen. [[fdk 3]]
 
 | Einheit im Heft | Inhalte |
 |---|---|
-| **1** | Brot testen, Lustige Brotgesichter, Fit mit der Pyramide, Aufräum-Check „Fertig?“ |
+| **1** | Brot testen, Lustige Brotgesichter, Fit mit der Pyramide, Wer ist der echte Kater Cook? (Unterschiede finden), Aufräum-Check „Fertig?“ |
 | **2** | „Startklar?“-Check, Hände waschen, Knabbergemüse, Schnittlauchquark, Hummus |
 | **3** | Rätselhafte Rezepte, Frischer Obstsalat, Kunterbunter Nudelsalat, Messen und Wiegen |
 | **4** | Fruchtiger Schlemmerquark, Milchmix mit Obst, Am Frühstückstisch |
 | **5** | Tischmanieren („Lügengeschichten“), Tisch decken |
 | ohne Einheit | Backofenkartoffeln, Kartoffelbrei, Knackiger Salat, Kräuterdip |
 
-### Hygiene: startklar? [[fdk 9–10]] [[mot 3]] [[mfj 35]]
-Vor dem Zubereiten: Uhr und Schmuck ablegen, lange Haare zusammenbinden, Schürze anziehen, Ärmel hochkrempeln – und gründlich **Hände waschen**:
+### Hygiene: startklar?
+„Startklar?“-Check vor dem Zubereiten: gesund? Ringe, Uhr, Armbänder abgelegt? Lange Haare zusammengebunden? Lange Ärmel hochgekrempelt? Saubere Hände? Saubere Schürze? Geschirrtuch bereit? [[fdk 9]] Dann gründlich **Hände waschen**:
 1. Uhr und Schmuck ablegen.
 2. Ärmel hochkrempeln.
 3. Hände nass machen und einseifen.
@@ -33,9 +33,11 @@ Vor dem Zubereiten: Uhr und Schmuck ablegen, lange Haare zusammenbinden, Schürz
 6. Zwischen den Fingern reinigen.
 7. Unterarme reinigen.
 8. Abspülen.
-9. Mit einem sauberen Tuch abtrocknen.
+9. Mit einem sauberen Tuch abtrocknen. [[fdk 10]]
 
-Sauber an einem sauberen Platz arbeiten, Milchprodukte kühlen, ungewaschenes und gewaschenes Obst und Gemüse trennen. Beim Abschmecken gilt die **Chefkochprobe**: Mit einem Löffel aus der Schüssel nehmen, auf einen zweiten Löffel geben und davon probieren – Spucke darf nicht ins Essen. [[mfj 13, 46]] Zum Schluss gehört **Aufräumen** dazu: Abfall weg, Arbeitsplatz sauber, Geschirr gespült, Lappen ausgewaschen [[mat fdk:3]].
+„Gründliches Händewaschen ist beim Umgang mit Lebensmitteln ein Muss.“ Die Schritte zuerst als Trockenübung nachmachen, dann im Waschraum mit Wasser und Seife; die Karte bunt und laminiert im Waschraum aufhängen. [[mot 3]]
+
+Sauber an einem sauberen Platz arbeiten; Milchprodukte kühlen (von Kindern mitgebrachte zu Schulbeginn einsammeln und kühl stellen); ungewaschenes und gewaschenes Obst und Gemüse trennen, damit Schmutz nicht auf gewaschene Lebensmittel übergeht; mit allen Lebensmitteln sorgsam umgehen, Reste verwerten, Gewohnheiten aller Kinder einbeziehen, die Kinder am Aufräumen beteiligen. [[mfj 35]] Beim Abschmecken gilt die **Chefkochprobe**: Mit einem großen Löffel aus der Schüssel nehmen, etwas davon auf einen kleinen Löffel geben (die Löffel berühren sich nicht) und nur den kleinen Löffel in den Mund stecken – „Deine Spucke darf nicht ins Essen kommen.“ [[mfj 13, 46]] Zum Schluss gehört **Aufräumen** dazu: Abfall weg, Arbeitsplatz sauber, Geschirr gespült, Lappen ausgewaschen [[mat fdk:3]].
 
 ### Sicher schneiden [[sas 13]] [[mot 2]]
 Das Gemüse liegt immer auf dem Brett, ein feuchtes Tuch darunter verhindert das Rutschen. Die haltende Hand bildet eine **Kralle**, das Messer schneidet vor den Fingerknöcheln. Hartes, großes Gemüse (zum Beispiel Kohlrabi) mit Hilfe eines Erwachsenen teilen; auf der Schnittfläche liegend lässt es sich leichter schneiden. Sehr scharfe und sehr stumpfe Messer erhöhen beide die Verletzungsgefahr. Vor der Praxis Schälen und Krallengriff vormachen.
@@ -49,11 +51,13 @@ Rezepte verwenden Abkürzungen: **EL** (Esslöffel), **TL** (Teelöffel), **g**,
 
 Querbezug Mathematik: [Gewichte](#/thema/mathe/gewichte) und [Hohlmaße](#/thema/mathe/hohlmasse) – Lebensmittel wiegen, mit dem Messbecher nachmessen, Packungsangaben lesen, Mengen im Rezept umrechnen.
 
-### Gemeinsam essen und Tisch decken [[fdk 20, 25–26]]
-Essen soll Spaß machen und in guter Stimmung stattfinden: beim Tischdecken helfen, warten, bis alle sich bedient haben, nicht mit vollem Mund sprechen, nicht über den Tisch greifen, in die Armbeuge niesen, nicht übers Essen meckern, Neues probieren, beim Abräumen helfen, Reste nicht einfach wegwerfen. Beim Tischdecken liegt das **Messer rechts, die Gabel links**; wie man das Besteck ablegt, wenn man satt ist, klärt das Blatt „Messer rechts, Gabel links“.
+### Gemeinsam essen und Tisch decken
+Essen soll Spaß machen und in guter Stimmung stattfinden. [[fdk 20]] Kater Cooks Regeln: beim Tischdecken helfen, warten, bis alle sich bedient haben, nicht mit vollem Mund sprechen, nicht mit dem eigenen Besteck aus der Schüssel essen, nicht immer die größte Portion nehmen, nicht über den Tisch greifen, sich abwenden und in die Armbeuge niesen, nicht übers Essen meckern, gern lustige Sachen erzählen, Neues probieren, erst aufstehen, wenn alle fertig sind, beim Abräumen helfen, Reste nicht einfach wegwerfen. [[fdk 25]] Beim Tischdecken liegt das **Messer rechts, die Gabel links**; wie man das Besteck ablegt, wenn man satt ist, klärt das Blatt „Messer rechts, Gabel links“, dazu eine Serviette falten. [[fdk 26]]
 
-### Rezepte für die Schulküche [[mfj 34–35]] [[mgt 6]]
-Viele Rezepte gelingen ohne Herd im Klassenzimmer. Rezepte gemeinsam lesen, Arbeitsgeräte und Zutaten bereitstellen, in Kleingruppen zubereiten, den Essplatz einrichten, gemeinsam essen und aufräumen. Eltern lassen sich gut als Helfer einbinden. Als Differenzierung eignen sich reine Bildrezepte; als Abschluss ein Büfett oder ein eigenes Rezeptbuch der Klasse.
+### Rezepte für die Schulküche
+Viele Rezepte gelingen ohne Herd im Klassenzimmer; fast alle Milchrezepte werden „kalt“ zubereitet. Sie beginnen mit „Hände waschen“ und enden mit „Aufräumen“. „Hinweis: Keine frische Kiwi, Ananas oder Papaya für die Milchspeisen verwenden. Sie enthalten Enzyme, die Milchproteine spalten. Die Speise schmeckt bitter.“ [[mfj 35]]
+
+Rezepte gemeinsam lesen, sichere Schnitttechniken (z. B. Krallengriff) vorführen, Arbeitsgeräte und Zutaten bereitstellen, in Kleingruppen zubereiten, den Essplatz einrichten, gemeinsam essen und aufräumen; danach überlegen, wann man das Rezept zu Hause ausprobiert. Wer am EU-Schulprogramm teilnimmt, kann dessen Produkte verwenden. Eltern lassen sich gut als Helfer einbinden. Als Differenzierung eignen sich reine Bildrezepte oder gekürzte Texte, zur Sprachförderung Wort-Bildkarten (Küchengeräte, Tätigkeiten). [[mfj 34]] Als Abschluss ein Büfett oder ein eigenes Rezeptbuch der Klasse. [[mgt 6]]
 
 ## Typische Fehler
 - „Hände kurz abspülen reicht.“ – Gründlich mit Seife, auch zwischen den Fingern, Nägel und Unterarme. [[fdk 10]]
@@ -135,7 +139,7 @@ gruppe: Aufstriche und Dips
 ## Unterrichtsideen
 ### Ernährungsführerschein (6–7 Doppelstunden, Klasse 3–4) [[fdk 2–26]]
 - **Start:** Kater Cook vorstellen, Selbsteinschätzung [[mat fdk:1]].
-- **Einheit 1:** Brot mit allen Sinnen testen [[mat fdk:2]], Brotgesichter [[mat fdk:4]], Lebensmittel den Pyramidenbausteinen zuordnen [[mat fdk:5]], Aufräum-Check [[mat fdk:3]].
+- **Einheit 1:** Brot mit allen Sinnen testen [[mat fdk:2]], Brotgesichter [[mat fdk:4]], Lebensmittel den Pyramidenbausteinen zuordnen und das Lieblingsfrühstück zum Pyramidenfrühstück machen [[mat fdk:5]], Suchbild „Wer ist der echte Kater Cook?“, Aufräum-Check [[mat fdk:3]].
 - **Einheit 2:** „Startklar?“ [[mat fdk:7]], Hände waschen [[mat fdk:8]], Knabbergemüse, Schnittlauchquark, Hummus.
 - **Einheit 3:** Rätselhafte Rezepte (Arbeitsgeräte ergänzen, Obst raten, Abkürzungen) [[mat fdk:12]], Obstsalat, Nudelsalat, Küche erforschen [[mat fdk:15]].
 - **Einheit 4:** Schlemmerquark, Milchmix, Frühstückstisch [[mat fdk:18]].

@@ -26,10 +26,11 @@ Wertstoffe werden **sortiert**, **zerkleinert**, **eingeschmolzen** und zu neuen
 ### Vermeiden ist am besten
 Die **5 R**: Refuse (ablehnen), Reduce (reduzieren), Reuse (wiederverwenden), Repair (reparieren), Recycle. Beispiele: Brotdose statt Alufolie, Trinkflasche und Leitungswasser statt Einwegflaschen, Stoffbeutel, Mehrweg und **Pfand**, reparieren statt wegwerfen (Reparatur-Café), Second-Hand. Auch Lebensmittel gehören nicht in den Müll: [Lebensmittel wertschätzen](#/thema/sachunterricht/lebensmittel-wertschaetzen).
 
-### Getränke- und Lebensmittelverpackungen [[mle 6]]
+### Getränke- und Lebensmittelverpackungen
 - **Trinkflaschen** haben ein langes Leben und sind mit Leitungswasser befüllt die beste Wahl; **Mehrwegflaschen** können häufig wieder befüllt werden (Glas ist besser als Kunststoff, am besten aus der Region). [[mwt 15]]
-- **Getränkekartons** (Karton, Kunststoff, Aluminium) sind aufwendig zu recyceln; **Einwegflaschen** aus Kunststoff können nur einmal befüllt werden und ihre Herstellung kostet viel Energie; **Dosen** aus Aluminium belasten die Umwelt sehr. [[mwt 15]]
-- Viele Lebensmittel lassen sich **unverpackt** kaufen – mit eigenem Beutel, Netz oder Dose. Unverpackte Möhren aus der Nähe sind besser fürs Klima als verpackte. [[akl 4]]
+- **Getränkekartons** (Karton, Kunststoff, Aluminium) haben eine kurze Lebensdauer und sind aufwendig zu recyceln; **Einwegflaschen** aus Kunststoff können nur einmal befüllt werden und ihre Herstellung kostet viel Energie; **Dosen** aus Aluminium haben eine kurze Lebensdauer, Herstellung und Recycling kosten sehr viel Energie und Rohstoffe – das belastet die Umwelt sehr. [[mwt 15]]
+- Viele Lebensmittel lassen sich **unverpackt** kaufen – mit eigenem Beutel, Netz oder Dose. [[mle 6]]
+- Im Supermarkt liegen regionale Möhren oft neben Möhren aus Spanien, manche lose, andere in Plastik: „Wenn du die Wahl hast, dann sind unverpackte Möhren aus der Nähe besser fürs Klima.“ Bananen am besten unverpackt und mit Fairtrade-Aufkleber kaufen. [[akl 4]]
 - Mehr: [Trinken](#/thema/sachunterricht/trinken), [Saison, Region und Klima](#/thema/sachunterricht/saison-region).
 
 ### Müll und Umwelt

@@ -95,10 +95,10 @@ Beim **Vollkorn** wird das ganze Korn verwendet. Das macht lange satt.
 Nackthafer über Nacht in einer Schüssel mit Wasser einweichen und die Körner mit dem Nudelholz plattwalzen. Mit Flockenquetsche geht es direkt aus trockenem Hafer (pro Kind etwa eine Handvoll, ca. 50 g); ersatzweise im Mörser stampfen. Flocken pur probieren oder mit Milch und Banane als Müsli. Dazu passt die Sachgeschichte „Haferflocken“ (Die Sendung mit der Maus). [[sas 16–17]]
 
 ### Was bedeutet Vollkorn? [[mgt 6]]
-Weizenvollkornmehl (am besten in einer Handmühle selbst gemahlen) und Weizenmehl Type 405 mit der Lupe vergleichen. Das Vollkornmehl danach gleich verbacken, zum Beispiel für Waffeln oder Brötchen.
+Weizenvollkornmehl (am besten in einer Handmühle selbst gemahlen) und Weizenmehl Type 405 (Auszugsmehl) mit der Lupe vergleichen. Das Vollkornmehl danach gleich verbacken, zum Beispiel für Waffeln oder Brötchen.
 
 ### Ich teste Brot [[mat mgt:7]] [[mat fdk:2]]
-Drei Brote (zum Beispiel fein vermahlenes Vollkornbrot, helles Brot, Mehrkornbrot) mit allen Sinnen beschreiben: ansehen, mit geschlossenen Augen riechen, probieren. Welches ist echtes Vollkornbrot, welches nur dunkel gefärbt? Die Zutatenliste klärt es. [[mgt 5]]
+Drei Brote (zum Beispiel fein vermahlenes Vollkornbrot, helles Brot, Mehrkornbrot) mit allen Sinnen beschreiben: ansehen, mit geschlossenen Augen riechen, probieren. Welches ist echtes Vollkornbrot, welches nur dunkel gefärbt? Die Zutatenliste klärt es: „Wenn nicht mind. 90 % Vollkorn drin ist, ist es keins und Zutaten wie Malz etc. färben es dunkel.“ [[mgt 5]]
 
 ### Vollkorn oder nicht? [[mgt 5]]
 Je eine gekochte Vollkornnudel und eine helle Nudel in blickdichten Gefäßen. Zu zweit: Ein Kind verbindet sich (freiwillig) die Augen und beschreibt Geruch, Geschmack und Mundgefühl beider Nudeln, dann Rollentausch. So wird erlebbar, wie stark das Sehen den Geschmack beeinflusst.
@@ -129,11 +129,11 @@ gruppe: Frühstück und Müsli
 :::
 
 ## Unterrichtsideen
-### Projekttag: Mission Getreide aufspüren [[mgt 4–7]]
-- **Ins Thema einsteigen:** Welche Getreidearten gibt es? Getreidearten vergleichen [[mat mgt:2]], wenn möglich mit echten Körnern und Ähren; Lebensmittel den Getreidearten zuordnen [[mat mgt:3]]; Getreide global – Produkte den Kontinenten auf der Weltkarte zuordnen.
-- **Kochen und probieren:** Power-Waffeln mit Vollkornmehl, Frühstücksbrötchen backen (währenddessen die Sachgeschichte „Brot backen“ schauen), Haferflocken selbst machen, Hirsesalat, Brot testen, Vollkorn-Nudeltest.
-- **Erkunden:** Mehltypen untersuchen; Mühle oder Bäckerei besuchen (Fragen vorab: Welche Maschinen nutzen Sie? Woher kommt das Getreide? Was passiert abends mit übrigen Brötchen?); Mensaplan nach Getreideprodukten durchsuchen und Wünsche formulieren; eigenes Getreide-Kochbuch in Gruppen (Dinkel, Hirse, Maisgrieß, Haferflocken, Couscous, Reis …).
-- **Abschluss:** Müsli aus etwa sechs Zutaten in Gläsern schichten, verzieren und verschenken oder verkaufen; Rezeptbuch ausstellen; Mitmach-Quiz; Brot-SinnExperimente für Gäste.
+### Projekttag: Mission Getreide aufspüren
+- **Ins Thema einsteigen:** Welche Getreidearten gibt es? Getreidearten vergleichen [[mat mgt:2]], wenn möglich mit echten Körnern und Ähren; Lebensmittel den Getreidearten zuordnen [[mat mgt:3]]; Getreide global – Produkte den Kontinenten auf der Weltkarte zuordnen; die Kinder erarbeiten, dass sich in verschiedenen Kulturen verschiedene Essgewohnheiten entwickelt haben, weil das jeweilige Getreide dort gut wächst und verfügbar ist. Symbole geben die Zeit an (etwa 30 Minuten, 30–60 Minuten, länger als 60 Minuten). [[mgt 4]]
+- **Kochen und probieren** (auf Hygiene achten): Power-Waffeln mit Vollkornmehl, Frühstücksbrötchen backen (währenddessen die Sachgeschichte „Brot backen“ schauen) [[mgt 4]]; Haferflocken selbst machen (Nackthafer über Nacht in Wasser einweichen, mit dem Nudelholz plattwalzen), bunter Hirsesalat, Brot testen, Vollkorn-Nudeltest. [[mgt 5]]
+- **Erkunden:** Mehltypen untersuchen; Mühle oder Bäckerei besuchen (Fragen vorab: Welche Maschinen nutzen Sie? An wen verkaufen Sie das Mehl? Woher kommt das Getreide? Wie viele verschiedene Brote haben Sie? Was passiert am Ende des Tages mit überschüssigen Brötchen?); Mensaplan nach Getreideprodukten durchsuchen und Wünsche formulieren (Haben Kinder die Möglichkeit, Wünsche zu äußern? An wen können sie sich wenden?); eigenes Getreide-Kochbuch in Gruppen (Dinkel, Hirse, Vollkorn, Maisgrieß, Haferflocken, Couscous, Weizenmehl, Reis), als Rezeptbuch für alle kopiert. [[mgt 6]]
+- **Abschluss:** Müsli aus etwa sechs Zutaten in Gläsern schichten, verzieren und verschenken oder verkaufen; Rezeptbuch ausstellen; Mitmach-Quiz (Getreidearten erraten, Produkte zuordnen); Brot-SinnExperimente für Gäste („Wer erschmeckt das Vollkornbrot?“). [[mgt 7]]
 - Einladungsvorlage: [[mat mgt:1]]
 
 ### Feinschmeckerstunde Getreide: Die Sattmacher (Kita, Klasse 1–2) [[sas 16–17]]

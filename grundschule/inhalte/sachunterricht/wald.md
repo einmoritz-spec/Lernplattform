@@ -92,7 +92,11 @@ Die Waldfibel nennt elf Waldregeln [[wf 10–11]]:
 Das Betreten des Waldes zur Erholung ist erlaubt, geschieht aber auf eigene Gefahr. Bei Gewitter nicht unter Bäumen Schutz suchen [[ohne Beleg]]. Für Notfälle gibt es **Forst-Rettungspunkte**, die den Rettungsdiensten bekannt sind; die kostenlose App „Hilfe im Wald“ zeigt den nächsten an. Jedes Jahr verbrennen in Deutschland rund 700 Hektar Wald, fast immer durch Menschen verursacht [[wb 29]].
 
 ### Sammeln im Wald
-Für den eigenen Bedarf dürfen Blumen, Kräuter, Beeren und Pilze in geringen Mengen gesammelt werden („Handstraußregelung“); in Naturschutzgebieten ist es verboten [[wf 45]]. Waldbeeren vor dem Essen gründlich waschen oder erhitzen, wegen des Fuchsbandwurms [[wf 47]]. Der **Knollenblätterpilz** ist tödlich giftig, der **Fliegenpilz** giftig [[wf 48–49]]; Pilze nur mit sicherem Fachwissen sammeln.
+Grundsätzlich gehört alles, was im Wald wächst, den Waldbesitzern. Für den eigenen Bedarf dürfen aber wildwachsende Blumen, Kräuter, Beeren und Pilze in geringen Mengen gesammelt werden („Handstraußregelung“ im Bundesnaturschutzgesetz): „Eine Handvoll Waldmeister ist also erlaubt, ein Sack voll nicht.“ In Naturschutzgebieten ist es verboten, Pflanzen und Früchte zu pflücken. [[wf 45]]
+
+Waldbeeren vor dem Essen gründlich waschen, wegen des Fuchsbandwurms: Füchse, aber auch Marder oder Hunde scheiden seine Eier mit dem Kot aus; eine Infektion hat schwerwiegende gesundheitliche Folgen. „Wer ganz sichergehen will, genießt sie nur erhitzt, zum Beispiel als Marmelade.“ Holunderbeeren sind nur nach Erhitzen genießbar. [[wf 47]]
+
+Der **Knollenblätterpilz** ist tödlich giftig, der **Fliegenpilz** giftig. „Pilze sammeln sollte nur, wer sich wirklich auskennt. Denn einige Speisepilze sehen Pilzen zum Verwechseln ähnlich, die giftig oder gar tödlich giftig sind.“ [[wf 48–49]]
 
 ## Steckbriefe
 

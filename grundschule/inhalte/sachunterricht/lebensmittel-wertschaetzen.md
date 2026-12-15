@@ -63,8 +63,10 @@ In den weiten Ebenen Nordamerikas lebten einst die Ureinwohnerinnen und Ureinwoh
 ### Mit den Sinnen prüfen [[mat mlr:3]] [[mlr 5]]
 Ob ein Lebensmittel noch essbar ist, lässt sich in drei Schritten prüfen:
 - **Sehen:** Sieht es aus wie immer – oder gibt es Flecken, Schädlinge, Flocken, faule oder schmierige Stellen, Schimmel? Dann wegwerfen.
-- **Riechen:** Riecht es wie immer – oder muffig, ranzig, faulig, stechend, vergoren? Dann wegwerfen.
-- **Schmecken:** Schmeckt es wie immer – oder sauer, ranzig, muffig, schal, untypisch bitter? Dann wegwerfen.
+- **Riechen:** Riecht es wie immer – oder muffig, ranzig, faulig, stechend, streng, vergoren, süßlich, unangenehm? Dann wegwerfen.
+- **Schmecken:** Schmeckt es wie immer – oder sauer, ranzig, muffig, schal, untypisch bitter, verändert? Dann wegwerfen.
+
+„Das Mindesthaltbarkeitsdatum ist kein Wegwerfdatum! Viele Lebensmittel sind nach Ablauf des MHD noch genießbar.“ [[mlr 11]]
 
 ### Mindesthaltbarkeitsdatum und Verbrauchsdatum [[zgt 8]]
 - **„Mindestens haltbar bis“ (MHD):** Der Hersteller garantiert bis zu diesem Datum Farbe, Konsistenz und Geschmack – wenn das Lebensmittel ungeöffnet und richtig gelagert ist. Es ist **kein Wegwerfdatum**: Danach selbst prüfen – was gut aussieht, riecht und schmeckt, ist meist noch gut.
@@ -93,12 +95,12 @@ Wie frisch ein rohes Ei ist, zeigt der Schwimmtest im Wasserglas: Ein frisches E
 
 Mehr zum Lagern und zur Haltbarkeit einzelner Lebensmittel: [Ernährung](#/thema/sachunterricht/ernaehrung). Zu Müll und Vermeiden allgemein: [Müll und Recycling](#/thema/sachunterricht/muell).
 
-### Wer rettet Lebensmittel? [[mlr 2, 5, 7–8]]
-- **Zu gut für die Tonne!** – Initiative mit Tipps, Rezepten und Material.
-- **Foodsharing:** Privatpersonen holen bei Supermärkten, Bäckereien und Cafés Lebensmittel ab, die sonst weggeworfen würden.
-- **Retterboxen und Rettertüten:** Manche Geschäfte verkaufen Lebensmittel mit kleinen Schönheitsfehlern oder kurzer Resthaltbarkeit günstiger.
-- **Tafeln** geben Lebensmittel an Bedürftige weiter.
-- **Selbst ernten:** Bei der Aktion **„Gelbes Band“** sind Obstbäume und -sträucher markiert, an denen man kostenlos und ohne Rückfrage für den Eigenbedarf ernten darf. Die Online-Gemeinschaft **Mundraub** zeigt frei wachsende Obstbäume, Nüsse und Kräuter auf einer Karte. Manche Landwirte laden nach Absprache zur **Nachernte** ein.
+### Wer rettet Lebensmittel?
+- **Zu gut für die Tonne!** – Initiative mit Tipps, Rezepten und Material. [[mlr 2]]
+- **Foodsharing:** Privatpersonen holen bei Supermärkten, Bäckereien und Cafés Lebensmittel ab, die sonst weggeworfen würden. Foodsaverinnen und Foodsaver in der Nähe findet man über die Karte auf foodsharing.de. [[mlr 5]]
+- **Retterboxen und Rettertüten:** Manche Geschäfte verkaufen Lebensmittel mit kleinen Schönheitsfehlern oder kurzer Resthaltbarkeit günstiger. [[mlr 7]]
+- **Tafeln** geben Lebensmittel an Bedürftige weiter. [[mlr 8]]
+- **Selbst ernten:** Bei der Aktion **„Gelbes Band“** sind Obstbäume und -sträucher markiert, an denen man kostenlos und ohne Rückfrage für den Eigenbedarf ernten darf. Die Online-Gemeinschaft **Mundraub** zeigt frei wachsende Obstbäume, Nüsse und Kräuter auf einer Karte. Manche Landwirte laden zur **Nachernte** ein: Nach Absprache darf man nach der Ernte übriggebliebene Kartoffeln, Gemüse usw. kostenlos auf den Feldern ernten. [[mlr 7]]
 
 ### So gelingt der Projekttag [[mlr 3]]
 Die Ideen sind ein Fundus, aus dem man nach Zeit und Gruppe auswählt. Wichtig sind: an Esserfahrungen und Wünsche anknüpfen, offen sein und nicht vorschnell werten („Wie schmeckt es *dir*?“), alle Lebensmittel und die Umwelt wertschätzen („Der schrumpelige Apfel ist zu schade für den Müll“), die Kinder möglichst viel selbst machen lassen, positives Erleben ermöglichen und zum Weitermachen zu Hause und in der Schule motivieren. Weitere Projekttage derselben Reihe stehen in [Ernährung](#/thema/sachunterricht/ernaehrung) unter „Projekttage Ernährung“.
@@ -146,7 +148,7 @@ Bevor du etwas wegwirfst: **Schau es an, riech daran, probiere vorsichtig.** Das
 Fallbeispiel: Im Kühlschrank steht ein verschlossener Joghurt, dessen Mindesthaltbarkeitsdatum abgelaufen ist – wie geht ihr vor? Die Infografik besprechen, kleine Portionen austeilen und die drei Schritte (sehen, riechen, schmecken) gemeinsam nacheinander durchführen.
 
 ### Was bedeutet „reif“? [[mlr 5]] [[mat mlr:4]]
-Zu zweit zwei gleiche, aber unterschiedlich reife Früchte mit verbundenen Augen vergleichen: fühlen, riechen, hören, schmecken, dann ansehen und im Bogen festhalten (süß, sauer, mehlig, saftig, hart, glatt). Danach Rollen tauschen und die Ergebnisse besprechen.
+Obst schmeckt am besten, wenn es den richtigen Reifegrad hat. Zu zweit zwei gleiche, aber unterschiedlich reife Früchte (z. B. eine Banane mit vielen braunen Stellen und eine mit gelb-grüner Schale, eine sehr reife und eine harte Pflaume oder Aprikose, eine ganz rote und eine noch grün-weiße Erdbeere) mit verbundenen Augen vergleichen: fühlen, riechen, hören, schmecken, dann ansehen und im Bogen festhalten (süß, sauer, mehlig, saftig, hart, glatt). Danach Rollen tauschen und die Ergebnisse besprechen.
 
 ### Braune Äpfel [[mlr 6]]
 Hände waschen. Die Hälfte der Äpfel in Stücke schneiden, Kerngehäuse entfernen, auf zwei Teller legen und eine Viertelstunde beobachten. Dann die übrigen Äpfel schneiden und braune und helle Stücke mit geschlossenen Augen verkosten: Schmeckt jemand einen Unterschied? Pro Kind zwei Apfelstücke, 2–4 Schneidebretter und Messer, 4 Teller.
@@ -230,15 +232,16 @@ Das Lehrkräfteheft gliedert das Thema in drei Kapitel mit je zwei Tagen; sie la
 
 **Material:** Lebensmittelpackungen, Arbeitsblätter 3a und 3b mit Ausschneidebogen, Orangensaft, Joghurt, Studentenfutter, Zimmerthermometer, Kleber, Schere.
 
-### Projekttag „Mission: Lebensmittel retten“ [[mlr 2–3, 5–6]]
+### Projekttag „Mission: Lebensmittel retten“
 Einladung zur Mission [[mat mlr:1]].
-- **Einstieg:** Krumme Gurke, Möhre oder einen verwachsenen Apfel zeigen: Was fällt euch auf? Schmeckt das anders? Mit einem kurzen Erklärvideo raten lassen, was am meisten weggeworfen wird, und überlegen, warum Lebensmittel wertvoll sind. [[mlr 4]]
-- **Rettertagebuch:** Das Plakat [[mat mlr:2]] für jeden Tag der Projektwoche ausdrucken: Was haben wir weggeworfen, was gerettet – und warum? Am Ende gemeinsam auswerten.
-- **Kochen und probieren:** Ist das noch gut? [[mat mlr:3]], Reife erschmecken [[mat mlr:4]], kreative Resteküche mit Resten aus Kühlschrank, Mensa, Schulgarten oder EU-Schulprogramm [[mat mlr:5]], Besuch einer Foodsaverin oder eines Foodsavers.
-- **Erkunden und mitgestalten:** Aktionskarten „Werde aktiv!“ ziehen und erfüllen, Ergebnisse an die Pinnwand [[mat mlr:6]]; MHD auf Verpackungen suchen; Kühlschrank-Bastelbogen [[mat zgtbb:1]]; braune Äpfel erforschen.
-- **Befragen:** Umfrage unter Mitschülerinnen und Mitschülern zu Resten aus der Brotdose, mit Tonaufnahmen (vorher um Erlaubnis fragen) [[mat mlr:7]]; in der Mensa recherchieren, was übrig bleibt und warum [[mat mlr:8]].
-- **Exkursionen:** Supermärkte nach Retterboxen fragen, die Tafel besuchen, Obst bei „Gelbes Band“ oder über Mundraub selbst ernten. [[mlr 7]]
-- **Abschluss:** Quiz, gerettetes Obst verschenken oder zu Marmelade kochen, Fotos der Exkursion, Rettertagebuch zeigen, kleine Aufführung aus Sicht einer krummen Möhre oder weggeworfenen Banane. [[mlr 8]]
+- **Gelingensfaktoren:** an Esserfahrungen und Wünschen anknüpfen; offen sein und nicht vorschnell werten („Gesund“ ist für Kinder kein Grund, etwas zu essen oder zu trinken – lieber zeigen, wie gut es schmeckt); alle Lebensmittel und die Umwelt wertschätzen; die Kinder möglichst viel selbst machen lassen (das Ergebnis muss nicht perfekt sein); positives Erleben ermöglichen; zum Weitermachen zu Hause motivieren. [[mlr 3]]
+- **Einstieg:** Krumme Gurke, Möhre oder einen verwachsenen Apfel zeigen: Was fällt euch auf? Schmeckt das anders? Mit einem kurzen Erklärvideo raten lassen, was am meisten weggeworfen wird, (Obst und Gemüse, an zweiter Stelle Brot und Backwaren), und überlegen, warum Lebensmittel wertvoll sind: Für ihre Herstellung wurden Wasser, Ackerfläche, Energie, Zeit und menschliche Arbeit eingesetzt. [[mlr 4]]
+- **Rettertagebuch:** Das Plakat [[mat mlr:2]] für jeden Tag der Projektwoche ausdrucken: Was haben wir weggeworfen, was gerettet – und warum? Am Ende gemeinsam auswerten: Was haben wir richtig gut gemacht? Wo können wir uns noch verbessern? [[mlr 4]]
+- **Kochen und probieren:** Ist das noch gut? [[mat mlr:3]], Reife erschmecken [[mat mlr:4]], kreative Resteküche mit Resten aus Kühlschrank, Mensa, Schulgarten oder EU-Schulprogramm [[mat mlr:5]], Besuch einer Foodsaverin oder eines Foodsavers. [[mlr 5]]
+- **Erkunden und mitgestalten:** Aktionskarten „Werde aktiv!“ ziehen und erfüllen, Ergebnisse an die Pinnwand [[mat mlr:6]]; MHD auf Verpackungen suchen (Zusatzfrage: Was bedeutet Verbrauchsdatum?); Kühlschrank-Bastelbogen [[mat zgtbb:1]], dazu ggf. Etiketten „Iss mich zuerst“; braune Äpfel erforschen (halbe Äpfel eine Viertelstunde liegen lassen, dann braune und helle Stücke blind verkosten – welchen Einfluss hat das Aussehen auf den Geschmack?). [[mlr 6]]
+- **Befragen:** Umfrage unter Mitschülerinnen und Mitschülern zu Resten aus der Brotdose (Einstieg: Musikvideo „Herr Jan: Ich bin der Rand von einem Butterbrot“), mit Tonaufnahmen (vorher um Erlaubnis fragen) [[mat mlr:7]]; in der Mensa recherchieren, was übrig bleibt und warum (vorher klären, ob Fotos erlaubt sind) [[mat mlr:8]]. [[mlr 7]]
+- **Exkursionen:** Supermärkte nach Retterboxen fragen (Gibt es solche Angebote? Wenn nein, was passiert mit Lebensmitteln, die nicht mehr verkauft werden?), die Tafel besuchen (vorher nachfragen), Obst bei „Gelbes Band“ oder über Mundraub selbst ernten. [[mlr 7]]
+- **Abschluss:** Quiz, gerettetes Obst verschenken oder zu Marmelade kochen, Fotos der Exkursion, Rettertagebuch zeigen, kleine Aufführung aus Sicht einer krummen Möhre oder weggeworfenen Banane mit Tipps, Informationsmaterial auslegen. [[mlr 8]]
 
 ## Spiele und Methoden
 - **Werde aktiv!** Aktionskarten ziehen: Freunde befragen, Oma oder Opa interviewen, eine Woche nichts Essbares wegwerfen, Tischaufsteller für die Mensa entwerfen. [[mat mlr:6]]
