@@ -28,7 +28,8 @@ Der Boden wird schon vor der Bepflanzung gelockert (Gabelspaten, Sauzahn; die Ha
 - **Lockerer, sandiger Boden:** darf auch umgegraben werden.
 - **Bestehendes Beet:** im Frühjahr ebenfalls tiefgründig lockern. Gründüngung aus dem Herbst wird oberflächlich eingearbeitet.
 - **Danach:** Wildkräuter mit dem Rechen entfernen, die Erde fein zerkrümeln und glatt ziehen.
-- **Düngen:** ohne Gründüngung im Vorjahr vor der Bepflanzung gesiebten Kompost (ca. 10 Liter pro m²) gleichmäßig verteilen und mit den obersten 5 cm mischen, mit Harke oder kleinem Krail.
+- **Während der Wachstumszeit:** den Boden nach Bedarf mit Hacke, Grubber oder kleinem Krail lockern, denn regelmäßiges Hacken spart Gießen; Wurzeln und unterirdische Speicherorgane dabei nicht beschädigen.
+- **Düngen:** ohne Gründüngung im Vorjahr vor der Bepflanzung gesiebten Kompost (ca. 10 Liter pro m²) gleichmäßig verteilen und mit den obersten 5 cm mischen, mit Harke oder kleinem Krail wie mit einer Schlaghacke.
 - **Arbeitsweise:** von hinten nach vorne und vom Weg aus, damit die gelockerte Erde nicht gleich wieder festgetreten wird.
 
 ### Stark-, Mittel- und Schwachzehrer [[lkb 39]]
@@ -45,8 +46,8 @@ Nicht jede Kultur braucht Dünger:
 - **Dauerkulturen** (viele Gewürz- und Teepflanzen, Erdbeeren, Rhabarber) bleiben über mehrere Jahre auf dem Beet.
 
 ### Fruchtfolge [[lkb 39–40]]
-In Landwirtschaft und Ertragsgartenbau wachsen Nutzpflanzen meist in Monokulturen. Weil dieselbe Art dem Boden immer dieselben Stoffe entzieht, wechselt man die Anbaufläche im **Zwei-, Drei- oder Vier-Jahresrhythmus** (**Fruchtwechsel**), um **Bodenmüdigkeit** vorzubeugen.
-In intensiv genutzten Kleingärten wird daraus eine **Fruchtfolge** innerhalb einer Vegetationsperiode: **Vorkultur, Hauptkultur, Nachkultur**. Beispiel: Radieschen im März, nach der Ernte Mitte Mai vorgezogene Tomaten, im September nach der Tomatenernte Feldsalat. So folgen Mittel-, Stark- und Schwachzehrer aufeinander. Auch der Wechsel von Wurzel-, Frucht- und Blattgemüse beugt der Bodenmüdigkeit vor, und die Folge von Pflanzen aus verschiedenen Familien nimmt Schädlingen die Nahrungsgrundlage.
+In Landwirtschaft und Ertragsgartenbau wachsen Nutzpflanzen meist in Monokulturen. Weil dieselbe Art dem Boden immer dieselben Stoffe entzieht bzw. an ihn abgibt, wechselt man die Anbaufläche im **Zwei-, Drei- oder Vier-Jahresrhythmus** (**Fruchtwechsel**), um **Bodenmüdigkeit** vorzubeugen.
+In intensiv genutzten Kleingärten wird daraus eine **Fruchtfolge** innerhalb einer Vegetationsperiode: **Vorkultur, Hauptkultur, Nachkultur**. Beispiel: Radieschen im März, nach der Ernte Mitte Mai vorgezogene Tomaten, im September nach der Tomatenernte Feldsalat. So folgen Mittel-, Stark- und Schwachzehrer aufeinander. Auch der Wechsel von Wurzel-, Frucht- und Blattgemüse beugt der Bodenmüdigkeit vor, und die Folge von Pflanzen aus verschiedenen Familien nimmt Schädlingen die Nahrungsgrundlage – so erkennen die Kinder, wie nützlich Wissen über Pflanzenfamilien ist.
 
 | Vorkultur | Hauptkultur | Nachkultur |
 |---|---|---|
@@ -57,17 +58,17 @@ In intensiv genutzten Kleingärten wird daraus eine **Fruchtfolge** innerhalb ei
 | Radieschen | Lauch, Zwiebeln | Spinat (w) |
 | Spinat | Tomaten, Paprika | Winterzwiebel (w) |
 
-(w) = winterhart. Im Schulgarten wird selten über mehrere Jahre geplant, und die Ferien takten die Kulturen; deshalb wächst meist **Mischkultur**.
+(w) = winterhart. Im Schulgarten wird selten über mehrere Jahre geplant; besonders wenn die Kinder ihre Pflanzen selbst wählen, ist schon die Fruchtfolge innerhalb eines Jahres schwierig, und die Ferien takten die Kulturen. Deshalb wächst meist **Mischkultur**.
 
 ### Mischkultur [[lkb 40]]
-Die Mischkultur im Schulgarten wird vorher genau geplant. Idealerweise stellen die Nachbarn unterschiedliche Ansprüche an den Boden. Vorteile:
+Die Mischkultur im Schulgarten wird vorher genau geplant. Idealerweise stellen die Nachbarn unterschiedliche Ansprüche an den Boden, sodass er optimal genutzt wird. Vorteile:
 - **Flach- und Tiefwurzler** holen Wasser und Mineralstoffe aus verschiedenen Bodenschichten.
 - **Unterschiedliche Wuchshöhen** beschatten den Boden und schaffen ein günstiges Kleinklima.
 - **Stark-, Mittel- und Schwachzehrer** machen sich keine Mineralstoffkonkurrenz.
 - **Unterschiedliche Wachstumsgeschwindigkeiten** halten den Boden dauernd durchwurzelt.
 - **Schutz vor Schädlingen:** Tagetes schützen Tomaten vor Nematoden an den Wurzeln.
 
-### Gute und schlechte Nachbarn [[lkb 41]]
+### Gute und schlechte Nachbarn
 Langjährige Beobachtung zeigt, dass sich manche Pflanzen im Wachstum fördern oder hemmen: Kartoffeln mit Kümmel als Nachbarn verbessern ihr Aroma, Bohnenkraut hält schwarze Läuse von Bohnen fern. Die Angaben gelten nicht für jeden Standort gleich; durch genaues Beobachten findet man die Mischkulturen, die im eigenen Schulgarten gut klappen. [[lkb 40]]
 
 | Kultur | Gute Nachbarn | Schlechte Nachbarn |
@@ -105,23 +106,36 @@ Richtwerte, die je nach Standort und Klima schwanken.
 
 | Kultur | Reihen-abstand | Abstand in der Reihe | Saat-tiefe | Vorkultur / Frühbeet | Aussaat Freiland | Tage bis zur Ernte | Zehrer |
 |---|---|---|---|---|---|---|---|
-| Radieschen | 10 cm | 3 cm | 1 cm | – | E2–A6 | 45–60 | 1–2 |
-| Kresse | 10 cm | 0,5 cm | 1 cm | – | 3–10 | 10–20 | 1 |
-| Kopfsalat | 25 cm | 25 cm | 2 cm | V/F A2–E3 | A4–E9 | 35–50 | 2 |
-| Pflücksalat | 25 cm | 10 cm | 2 cm | – | E3–A8 | 45–120 | 2 |
-| Spinat | 20 cm | 5 cm | 3 cm | – | E2, E8–A10 | 45–60 | 1–2 |
-| Feldsalat | 10 cm | 5 cm | 1 cm | – | E2–E4, A8–E9 | 75–90 | 1 |
-| Mangold | 30 cm | 40 cm | 3 cm | F A3–M3 | A3–A6, E8–A9 | 60–70 | 2 |
-| Möhren | 20 cm | 4 cm | 3 cm | – | A3–A7 | 150–240 | 2 |
-| Rote Bete | 30 cm | 10 cm | 3 cm | – | M4–A7 | 85–120 | 2 |
-| Kohlrabi | 25 cm | 25 cm | 2 cm | V/F M3–E3 | A4–A7 | 60–85 | 2 |
-| Zuckererbsen | 40 cm | 5 cm | 5 cm | – | E2–E4 | 60–90 | 1, N |
+| Blumenkohl | 50 cm | 50 cm | 2 cm | V/F A3–E4 | M5–A7 | 60–160 | 3 |
 | Buschbohne | 40 cm | 5 cm | 2 cm | V A4–M5 | A5–M7 | 60–90 | 1, N |
 | Stangenbohne | 80 cm | 50 cm | 3 cm | V M3–E4 | 5 | 60–90 | 1, N |
+| Brokkoli | 50 cm | 50 cm | 2 cm | V/F A3–E4 | A5–A7 | 60–100 | 3 |
+| Zuckererbsen | 40 cm | 5 cm | 5 cm | – | E2–E4 | 60–90 | 1, N |
+| Markerbsen | 40 cm | 5 cm | 5 cm | – | E3–A7 | 60–90 | 1, N |
+| Schalerbsen | 40 cm | 5 cm | 5 cm | – | E2–E4 | 60–90 | 1, N |
+| Feldsalat | 10 cm | 5 cm | 1 cm | – | E2–E4, A8–E9 | 75–90 | 1 |
+| Gurken (Freiland) | 90 cm | 30 cm | 2 cm | V E2–E5 | E5–E6 | 100 | 3 |
 | Kartoffeln | 70 cm | 30 cm | 5 cm | – | E3–A5 | 100–120 | 3 |
-| Zucchini | 100 cm | 100 cm | 2 cm | V A3–M6 | E5 | 60–95 | 3 |
+| Knoblauch | 15 cm | 10 cm | 4 cm | – | A3–E4 | 90–120 | 2 |
+| Kohlrabi | 25 cm | 25 cm | 2 cm | V/F M3–E3 | A4–A7 | 60–85 | 2 |
+| Kopfkohl | 45 cm | 45 cm | 2 cm | V/F A2–E3 | A4–E5 | 120–160 | 3 |
+| Kopfsalat | 25 cm | 25 cm | 2 cm | V/F A2–E3 | A4–E9 | 35–50 | 2 |
+| Kresse | 10 cm | 0,5 cm | 1 cm | – | 3–10 | 10–20 | 1 |
 | Kürbis | 100 cm | 100 cm | 3 cm | V M4–M5 | E5–A6 | 140 | 3 |
+| Lauch | 25 cm | 15 cm | 3 cm | – | A4–A7 | 120–170 | 3 |
+| Mangold | 30 cm | 40 cm | 3 cm | F A3–M3 | A3–A6, E8–A9 | 60–70 | 2 |
+| Möhren | 20 cm | 4 cm | 3 cm | – | A3–A7 | 150–240 | 2 |
+| Paprika | 80 cm | 40 cm | 3 cm | V E2–E5 | – | 75–120 | 2 |
+| Pflücksalat | 25 cm | 10 cm | 2 cm | – | E3–A8 | 45–120 | 2 |
+| Radieschen | 10 cm | 3 cm | 1 cm | – | E2–A6 | 45–60 | 1–2 |
+| Rettich | 25 cm | 15 cm | 1 cm | – | M4–A9 | 45–60 | 2 |
+| Rosenkohl | 50 cm | 50 cm | 2 cm | V A2–E3 | A3–A5 | 150–250 | 3 |
+| Rote Bete | 30 cm | 10 cm | 3 cm | – | M4–A7 | 85–120 | 2 |
+| Sellerie | 40 cm | 40 cm | Lichtkeimer | V M3–E3 | – | 140–160 | 2–3 |
+| Spinat | 20 cm | 5 cm | 3 cm | – | E2, E8–A10 | 45–60 | 1–2 |
 | Tomaten | 80 cm | 50 cm | 3 cm | V E2–E3 | – | 75–120 | 3 |
+| Zucchini | 100 cm | 100 cm | 2 cm | V A3–M6 | E5 | 60–95 | 3 |
+| Zuckermais | 75 cm | 30 cm | 5 cm | V A4–M5 | M5–E5 | 75–130 | 3 |
 | Zwiebeln (Steck-) | 20 cm | 10 cm | – | – | A3–E4 | 120 | 1–2 |
 
 **A** = Anfang, **M** = Mitte, **E** = Ende, die Zahl ist der Monat (A4–M5 = Anfang April bis Mitte Mai). **V** = Vorkultur im Haus, **F** = Frühbeet. Zehrer: 3 stark, 2 mittel, 1 schwach; **N** = bindet Stickstoff, kein stickstoffhaltiger Dünger nötig.
@@ -135,14 +149,14 @@ Vor der ersten Aussaat entsteht ein **Plan**: Was wächst gleichzeitig, was nach
 ### Pflegeplan [[lkb 41–42]]
 Pflege ist wichtig, solange die Pflanzen klein sind; später sind Eingriffe seltener. Für die Kulturdauer gibt es einen **Pflegeplan** mit Schneckenkontrolle, Jäten, Hacken, Düngen und Gießen. Dazu kommt bei Bedarf das **Mulchen** rund um die Pflanzen, um Wasser zu sparen und Wildpflanzen zu unterdrücken. Der Plan steht auf einem folierten Blatt mit Kästchen zum Abhaken, so werden die Arbeiten zur Routine. [[mat 1.12]]
 
-### Schneckenkontrolle [[lkb 44–45]]
-Kontrolliert wird von Saisonbeginn an. Schon beim Vorbereiten werden Schneckeneier entfernt. [[lkb 42]]
+### Schneckenkontrolle
+Die Enttäuschung ist groß, wenn frisch gesetzter Salat schon am nächsten Tag weggefressen ist. Kontrolliert wird deshalb von Saisonbeginn an. Schon beim Vorbereiten werden Schneckeneier entfernt. [[lkb 42]]
 - **Absammeln:** alle Schnecken, auch kleine Ackerschnecken, in einen Eimer und mindestens **100 Meter** von den Beeten entfernt freilassen. [[lkb 42]]
 - **Schneckenzaun:** muss sorgfältig und ohne Lücken aufgebaut werden; gefalzte, verzinkte Bleche kosten etwa 5 € pro laufendem Meter. [[lkb 43]]
 - **Brett als Versteck:** darunter lassen sich Schnecken leicht absammeln, noch attraktiver mit feuchtem Lappen und Hundekuchen. [[lkb 43]]
 - **Bierfalle:** für den Schulgarten weniger geeignet, denn die Tiere ertrinken, und der Biergeruch lockt Schnecken von weit her an. [[lkb 43]]
 - **Köder** (z. B. Eisenpräparate), die im biologischen Gartenbau zugelassen sind, sind unter Umständen vertretbar. [[lkb 43]]
-- **Mit Pflanzen im Beet:** weiter kontrollieren, besonders zwischen den Pflanzen, auf Blattunterseiten und in Blattrosetten. Am besten bei Tagesanbruch, wenn die Schnecken zu ihren Verstecken unterwegs sind. [[lkb 43]]
+- **Mit Pflanzen im Beet:** weiter kontrollieren, besonders zwischen den Pflanzen, auf Blattunterseiten und in Blattrosetten. Am besten bei Tagesanbruch, wenn die Schnecken zu ihren Verstecken unterwegs sind. [[lkb 43–45]]
 
 ### Jäten [[lkb 45]]
 Beim Jäten wird die wild gewachsene Konkurrenz der Kulturpflanzen verringert. Es beginnt erst, wenn Jungpflanzen angewachsen oder gesäte Pflanzen sicher zu erkennen sind (mindestens **4-Blatt-Stadium**). Wer die Pflanzen noch nicht sicher kennt, beschriftet Kulturpflanzen beispielhaft, um sich typische Merkmale einzuprägen. Mit Erfahrung dürfen bestimmte Wildkräuter auch stehen bleiben. Zu Beginn arbeiten die Kinder mit Kleingeräten, später mit Handgeräten mit Stiel (kleinere Hacken, Grubber), die schneller und rückenschonender sind.
@@ -158,16 +172,16 @@ Beim Jäten wird die wild gewachsene Konkurrenz der Kulturpflanzen verringert. E
 ### Richtig gießen [[lkb 46–47]]
 Fünf Liter aus der Gießkanne, gleichmäßig auf 1 m² trockenen Boden verteilt, machen nur die obersten **2 cm** feucht – zu wenig, um die Wurzeln zu erreichen. Als Faustregel brauchen bewachsene Flächen mindestens **10–12 Liter pro m²**. Rechnung: 1 Liter = 1000 cm³; ein m² hat 10 000 cm²; ein Liter steht auf einem m² also nur **1 mm** hoch. Das Wasser verteilt sich zwischen den Bodenteilchen und dringt deshalb etwas tiefer ein.
 - **Wann:** am besten **früh morgens**, damit Boden und Blätter abtrocknen. Das macht Pilzinfektionen unwahrscheinlich, und die nachtaktiven Schnecken sind weg. Gießen am späten Nachmittag oder Abend bietet Schnecken beste Bedingungen.
-- **Wie:** beim Angießen von Jungpflanzen ohne Brause vorsichtig direkt am Stängel; sonst nur mit der Brause zwischen den Pflanzen. Gießen ohne Brause verschlämmt sonst den Boden und zerstört die Krümelstruktur. Die Blätter sollten trocken bleiben; Tomaten werden bei regelmäßigem Beregnen nahezu sicher von Braunfäule befallen.
+- **Wie:** beim Angießen von Jungpflanzen ohne Brause vorsichtig direkt am Stängel; sonst nur mit der Brause zwischen den Pflanzen. Gießen ohne Brause verschlämmt sonst den Boden und zerstört die Krümelstruktur. Die Blätter sollten trocken bleiben, um Pilzinfektionen vorzubeugen – auch Brause und Beregnung sind deshalb kritisch zu sehen; Tomaten werden bei regelmäßigem Beregnen nahezu sicher von Braunfäule befallen. Grundschulkinder kommen mit 2,5–5-Liter-Kannen am besten zurecht.
 - **Wie viel:** entscheidend sind der aktuelle Wasserbedarf der Pflanze, das schon im Boden vorhandene pflanzenverfügbare Wasser und die Durchlüftung des Bodens. Bei **zu viel Wasser** ersticken Feinwurzeln, die Pflanze bekommt kein Wasser mehr und welkt ebenfalls.
-- **Organisation:** Im Pflegeplan stehen alle Bereiche, die gegossen werden müssen, ggf. mit Gießmenge; Schilder kennzeichnen Bereiche mit besonderem Wasserbedarf, z. B. neue Aussaaten. Auch für Wochenenden und Ferien braucht es eine Lösung (Gießdienst, manche Schulgärten arbeiten mit engagierten Senioren; Tropfbewässerung mit Zeitschaltuhr).
-- **Wasser sparen:** Leitungswasser sparsam verwenden; Regenwasser auffangen. Die **Tropfbewässerung** ist die beste Möglichkeit, kostet aber in der Anschaffung.
+- **Organisation:** Im Pflegeplan stehen alle Bereiche, die gegossen werden müssen, ggf. mit Gießmenge; Schilder kennzeichnen Bereiche mit besonderem Wasserbedarf, z. B. neue Aussaaten. Auch für Wochenenden und Ferien braucht es eine Lösung (Gießdienst, manche Schulgärten arbeiten mit engagierten Senioren; Tropfbewässerung mit Zeitschaltuhr); längere Ferien schon bei der Planung der Kulturen berücksichtigen.
+- **Wasser sparen:** Leitungswasser sparsam verwenden; Regenwasser auffangen – manche Pflanzen wie Zitrusgewächse gedeihen damit auch besser. Die **Tropfbewässerung** ist die beste Möglichkeit, kostet aber in der Anschaffung.
 
-### Wasser im Garten [[lkb 67]]
-- **Leitung:** Beim Anlegen des Schulgartens werden vor dem Wegebau in ca. 50 cm Tiefe Rohre verlegt und gut erreichbare **Zapfstellen** eingerichtet. Die Anlage wird vor dem ersten Frost abgestellt und entleert. [[lkb 68]]
+### Wasser im Garten
+- **Leitung:** Wasser ist ein Lebenselixier; die Versorgung soll sparsam und zugleich bequem sein. Damit niemand Kannen durch den Garten schleppen muss, werden beim Anlegen des Schulgartens vor dem Wegebau in ca. 50 cm Tiefe Kunststoffrohre verlegt und gut erreichbare **Zapfstellen** eingerichtet. Die Anlage wird vor dem ersten Frost abgestellt und entleert. [[lkb 67–68]]
 - **Wassertonnen** an den Zapfstellen lassen das Leitungswasser abstehen und sich erwärmen. Damit keine Stechmücken brüten, wird das Wasser innerhalb einer Woche verbraucht oder die Tonne mit einem dicht schließenden **Deckel** verschlossen. Das verhindert auch, dass Tonnen zur lebensgefährlichen Falle für Insekten, Vögel und Menschen werden. Offene Tonnen bekommen schwimmende „Rettungsinseln“ aus Holz. [[lkb 68]]
-- **Tropfbewässerung** für Dauerkulturen (Rabatten, Beerenhecken, Staudenbeete) und Kübel: spart bis zu 60 % Wasser gegenüber Beregnung, die Blätter bleiben trocken. Mit Zeitschaltuhr und Feuchtefühler bedarfsgerecht; je komplexer, desto eher gibt es Störungen. Dann ist vielleicht ein Gießdienst besser. [[lkb 68]]
-- **Regenwasser** ist kostenlos, entlastet Trinkwasseraufbereitung und Kanalisation und ist kalkarm und temperiert. Im Sommerhalbjahr kommen im Mittel **300 Liter pro m² Dachfläche** zusammen. Das Dach der Gartenhütte liefert wenig, ein Fallrohr vom Schulgebäude deutlich mehr (die Schulleitung wendet sich dafür ans Bauamt). Für eine fast drucklose Tropfbewässerung muss die Tonne **1,5 m erhöht** stehen. [[lkb 68]]
+- **Tropfbewässerung** für Dauerkulturen (Rabatten, Beerenhecken, Staudenbeete) und Kübel: spart bis zu 60 % Wasser gegenüber Beregnung, die Blätter bleiben trocken, Pilzbefall wird minimiert. Mit Zeitschaltuhr und Feuchtefühler bedarfsgerecht, mit Einzeltropfern auch für Kübelpflanzen; je komplexer, desto eher gibt es technische Störungen oder „menschliches Versagen“. Dann ist vielleicht ein Gießdienst besser. [[lkb 68]]
+- **Regenwasser** ist kostenlos, entlastet Trinkwasseraufbereitung und Kanalisation und ist kalkarm und temperiert. Im Sommerhalbjahr kommen im Mittel **300 Liter pro m² Dachfläche** zusammen. Das Dach der Gartenhütte liefert wenig, ein Fallrohr vom Schulgebäude deutlich mehr (die Schulleitung wendet sich ans Bauamt, damit ein Wassersammler ins Fallrohr eingebaut wird; manche Systeme stoppen den Zufluss bei voller Tonne). Auch beim Sammeln von Regenwasser gilt: Tonnen mit Deckel oder geschlossene Zisternen verwenden. Das Wasser wird aus einem Hahn in die Kannen gezapft oder per Schlauch oder Tropfbewässerung verteilt; für eine fast drucklose Tropfbewässerung muss die Tonne **1,5 m erhöht** stehen. [[lkb 68]]
 
 ### Gemüse nach Pflanzenteilen
 | Pflanzenteil | Gemüse |

@@ -10,56 +10,100 @@ buch: lkb 150–155, 176–183 | mat 4.2, 4.3, 4.4, 4.5, 4.6, 4.8, 4.9, 4.10, 4.
 schlagworte: Sinne, Sehen, Hören, Riechen, Schmecken, Tasten, Duftbeet, Duftpflanzen, Duftsäckchen, Duftmemory, Fühlpfad, Barfußpfad, Tastkasten, Fühlsäckchen, Naturgeräusche, NaturGalerie, Schatzsuche, Natur-Memory, Tarnfarben, Warnfarben, Tierspuren, Herbarium, Kunst, Garten-Kunst, Elfchen, Märchenpflanzen, Englisch, Pflanzennamen
 ---
 ## Sachinfo
-### Lernen mit allen Sinnen [[lkb 151]]
+### Lernen mit allen Sinnen
 „Nichts ist im Verstand, was nicht zuvor in den Sinnen war“ (John Locke). Mit den Sinnesorganen nehmen wir die Umwelt auf, im Gehirn entstehen daraus Begriffe und Vorstellungen. **Je mehr Sinne gleichzeitig aktiv sind, desto besser** wird eine Erfahrung verankert und behalten. In einer Welt voller Bilder und Geräusche kommen Tasten, Riechen und Schmecken oft zu kurz. Der Schulgarten bietet ganzheitliche Naturerfahrungen und Angebote für einzelne Sinne. Das Schulen der Sinne regt Kreativität und Fantasie an und steigert die Konzentration. [[lkb 150]]
 
-### Sehen [[lkb 151]]
-- Eine bunte Blumenwiese oder Rabatte lenkt den Blick auf **Vielfalt**. [[mat 4.2]] [[mat 4.4]]
-- **NaturGalerie:** Mit selbst gebauten, bunten Rahmen werden Pflanzen im Garten eingerahmt. Die Rahmen lenken den Blick auf Veränderungen in den Jahreszeiten. Wer die gerahmte Pflanze abzeichnet, achtet auf Details. [[mat 4.3]]
-- Ein **Herbarium** hat eine ähnliche Wirkung: Beim Vergleichen und Ordnen werden Unterschiede und Gemeinsamkeiten entdeckt.
-- **Tiere beobachten:** Insekten auf Nahrungssuche, Raupen beim Fressen, eine Maus. [[mat 4.5]] Es gibt auch viele **Spuren**, ohne dass man die Tiere sieht: ein angefressener Zapfen, ein rundes Loch in einer Haselnuss, Fährten im Schnee, Kot oder die leere Larvenhülle (Exuvie) einer Libelle.
+### Sehen
+- Menschen sind in erster Linie visuelle Wesen: Eine bunte Blumenwiese oder Rabatte lenkt den Blick auf **Vielfalt**. [[mat 4.2]] [[mat 4.4]] [[lkb 150]]
+- **NaturGalerie:** Mit selbst gebauten, bunten Rahmen werden Pflanzen im Garten eingerahmt und so in den Fokus der Aufmerksamkeit gerückt. Die Rahmen lenken den Blick auf Veränderungen in den Jahreszeiten und auf die Lebenszyklen. Wer die gerahmte Pflanze abzeichnet, achtet auf Details, die für den Aufbau von Formenkenntnis nötig sind. [[mat 4.3]] [[lkb 150]]
+- Ein **Herbarium** hat eine ähnliche Wirkung: Beim Vergleichen und Ordnen werden Unterschiede und Gemeinsamkeiten entdeckt. [[lkb 150]]
+- **Tiere beobachten:** Insekten auf Nahrungssuche, Raupen beim Abweiden von Pflanzen, eine schnell davonhuschende Maus. [[mat 4.5]] Es gibt auch viele **Spuren**, ohne dass man die Tiere sieht: ein angefressener Zapfen, ein rundes Loch in einer Haselnuss, Fährten im Schnee, eine Kotspur oder die Larvenhülle (Exuvie) einer Libelle. Genaues Hinschauen lässt viele solcher Hinterlassenschaften entdecken; Bestimmungsliteratur hilft herauszufinden, wer die „unsichtbaren“ Gartenbewohner sind. [[lkb 151]]
 
 ### Hören [[lkb 151]]
-Mit geschlossenen Augen lauschen die Kinder **Naturgeräuschen**: Summen von Bienen, Vogelgesang, Plätschern des Bachlaufs, Rauschen des Regens. Dafür eignen sich nur ruhige Stellen ohne Straßenlärm. Eine **Geräuschelandkarte** mit Symbolen zeigt, wie viele Geräusche von Menschen und Technik stammen. Aufgenommene Gartengeräusche werden zum **Hörquiz**.
+Als Alternative zur täglichen Dauerbeschallung lauschen die Kinder mit geschlossenen Augen **Naturgeräuschen**: Summen von Bienen, Vogelgesang, Plätschern des Bachlaufs, Rauschen des Regens. Dafür eignen sich nur ruhige Stellen ohne Straßenlärm. Eine **Geräuschelandkarte** mit Symbolen zeigt, wie viele Geräusche von Menschen und Technik stammen. Aufgenommene Gartengeräusche werden zum **Hörquiz**.
 
-### Riechen [[lkb 151–154]]
-- **Blütendufter** locken mit ihrem Duft Bestäuber an: Rosen duften blumig für Bienen und Käfer, der Aronstab riecht nach Aas für Fliegen. Bei anderen Pflanzen duften die **Blätter**, wenn man sie berührt oder zwischen den Fingern reibt (ätherische Öle). [[mat 4.12]]
-- **Duftbeete** können einer Duftnote folgen, zum Beispiel Zitrone. Bei verschiedenen Duftnoten braucht es genug Abstand. **Hochbeete** eignen sich gut, weil die Pflanzen in Nasenhöhe stehen. Mit geschlossenen Augen wird das Riechen intensiver.
-- Gerüche mit passenden **Adjektiven** zu beschreiben ist nicht leicht.
-- Es gibt viele Duftsorten, zum Beispiel Ananas-Salbei, Schokoladen-Kosmee, Pfefferminze, Schokominze, Ananas-, Apfel- und Erdbeer-Minze. **Minze** breitet sich mit unterirdischen Sprossen stark aus und wird deshalb in einen Kübel gepflanzt.
-- **Duftsäckchen** aus getrocknetem Lavendel oder Zitronen-Verbene, **Duftmemory** in Filmdöschen mit etwas Watte darüber (nur Pflanzen, die ohne Zerreiben duften) und ein **Duftquiz** am Beet: mit geschlossenen Augen riechen und die Pflanze suchen. [[mat 4.8]]
+### Riechen
+- **Blütendufter** locken mit ihrem Duft Bestäuber an; die Duftnote richtet sich nach der Art des Bestäubers: Rosen duften blumig für Bienen und Käfer, der Aronstab riecht nach Aas für Fliegen. Bei anderen Pflanzen duften die **Blätter**, wenn man sie berührt oder zwischen den Fingern reibt (ätherische Öle). [[mat 4.12]] [[lkb 151]]
+- **Duftbeete** mit duftenden, aber auch stinkenden Pflanzen differenzieren den Geruchssinn. Sie können einer Duftnote folgen, zum Beispiel Zitrone. Bei verschiedenen Duftnoten braucht es genug Abstand, damit sich die Düfte nicht vermischen. **Hochbeete** eignen sich gut, weil die Pflanzen in Nasenhöhe stehen. Mit geschlossenen Augen wird das Riechen intensiver. [[lkb 151]]
+- Gerüche mit passenden **Adjektiven** zu beschreiben ist nicht leicht, denn schnell fehlen die Worte. [[lkb 151]]
+- Besonders geeignet sind Gewürzpflanzen, die in unterschiedlichen Duftrichtungen gezüchtet werden, zum Beispiel Ananas- oder Honigmelonen-Salbei, Schokoladen-Kosmee (*Cosmos atrosanguineus* „Chocamocha“), Gewürztagetes (*Tagetes tenuifolia* „Lemon Gem“), Pfefferminze, Schokominze, Ananas-, Apfel- und Erdbeer-Minze. **Minze** breitet sich mit unterirdischen Sprossen stark aus und wird deshalb in einen Kübel gepflanzt. Im Winter zieht sie ein und treibt im Frühjahr am Kübelrand aus; dann wird sie umgetopft und wieder in die Mitte gesetzt. [[lkb 151–153]]
+- Um die Duftbeete herum entstehen mit Kübelpflanzen wie Zitronen-Verbene (*Aloysia triphylla*) und wohlriechenden Sträuchern ein **Duftgarten**. [[lkb 153]]
+- **Duftsäckchen** aus getrockneten Lavendelblüten oder Zitronen-Verbenen-Blättern (selbst genäht oder als kleine Schmuckbeutel), **Duftmemory** in Filmdöschen mit etwas Watte darüber (nur Pflanzen, die ohne Zerreiben duften) und ein **Duftquiz** am Beet: mit geschlossenen Augen riechen und die Pflanze suchen. [[mat 4.8]] [[lkb 153–154]]
 
-| Duftpflanze | Was duftet? | Duftnote |
-|---|---|---|
-| Anis-Ysop | Blatt | Anis, Lakritz |
-| Apfelduft-Pelargonie | Blatt | Apfel |
-| Cola-Duftgeranie | Blatt | Cola |
-| Gummibärchen-Pflanze | Blüte, Blatt | Gummibärchen |
-| Echter Lavendel | Blüte, Blätter | Lavendel |
-| Gewöhnliches Maiglöckchen | Blüte | intensiv, süßlich |
-| Pfefferminze | Blatt | Pfefferminz |
-| Wohlriechendes Veilchen | Blüte | Veilchen |
-| Zitronen-Melisse, Zitronen-Thymian, Zitronen-Basilikum | Blatt | Zitrone |
-| Duftende Nachtkerze, Gewöhnliche Nachtviole | Blüte | süß, duftet abends |
+**Auswahl an Duftpflanzen** [[lkb 152]]
+
+| Duftpflanze | Botanischer Name | Höhe (cm) | Was duftet? | Duftnote |
+|---|---|---|---|---|
+| Anis-Ysop | *Agastache foeniculum* | 100 | Blatt | Anis, Lakritz |
+| Apfelduft-Pelargonie | *Pelargonium odoratissimum* | 40 | Blatt | Apfel-Cidre |
+| Cola-Duftgeranie | *Pelargonium* spec. „Torento“ | 80 | Blatt | Cola-Aroma |
+| Portland-Rose | *Rosa × damascena* | 150 | Blüte | süß, blumig, betörend |
+| Rosenduft-Pelargonie | *Pelargonium capitatum* | 90 | Blüte, Blatt | Rosenduft |
+| Duftgoldlack | *Erysimum* spec. „Rufus“ | 50 | Blüte | lieblich |
+| Duftende Nachtkerze | *Oenothera odorata* | 60 | Blüte | süß, duftet abends |
+| Duftraute | *Artemisia santonica* | 60 | Blatt | süß |
+| Duftsteinrich | *Lobularia maritima* | 10 | Blüte | Honigduft |
+| Duftwicke | *Lathyrus odoratus* | 100 | Blüte | betörend, samtig |
+| Garten-Resede | *Reseda odorata* | 30 | Blüte | süß |
+| Japanisches Geißblatt | *Lonicera japonica* | > 100, rankend | Blüte | Honigduft |
+| Gewürz-Tagetes | *Tagetes tenuifolia* „Red Gem“ | 30 | Blüte, Blätter | würzig |
+| Gummibärchen-Pflanze | *Cephalophora aromatica* | 30 | Blüte, Blatt | Gummibärchen |
+| Echter Lavendel | *Lavandula angustifolia* | 80 | Blüte, Blätter | Lavendelduft |
+| Garten-Levkoje | *Matthiola incana* | 40 | Blüte, Blatt | Gewürznelke |
+| Gewöhnliches Maiglöckchen | *Convallaria majalis* | 30 | Blüte | intensiv, süßlich |
+| Muskateller-Salbei | *Salvia sclarea* | 140 | Blüte, Blätter | herb, nach Schweiß |
+| Gewöhnliche Nachtviole | *Hesperis matronalis* | 90 | Blüte | süß, duftet abends |
+| Pfefferminze | *Mentha aquatica × M. spicata* subsp. *spicata* | 80 | Blatt | Pfefferminz |
+| Pracht-Nelke | *Dianthus superbus* | 40 | Blüte | Fliederduft |
+| Rosen-Pelargonie | *Pelargonium graveolens* | 80 | Blüte, Blatt | Rosenduft |
+| Scharlach-Indianernessel | *Monarda didyma* | 100 | Blüte, Blatt | Bergamotte |
+| Seifenkraut | *Saponaria officinalis* | 80 | Blüte | erfrischend, leicht pfefferig |
+| Strauchige Sonnenwende | *Heliotropium arborescens* | 100 | Blüte | Honigduft, Vanille |
+| Ährige Minze „Spearmint“ | *Mentha spicata* | 80 | Blatt | Kaugummi |
+| Wohlriechender Lauch | *Allium suaveolens* | bis 50 | | Honigduft |
+| Wohlriechendes Veilchen | *Viola odorata* | 20 | Blüte | Veilchenduft |
+| Zitronen-Basilikum | *Ocimum* sp. | 70 | Blatt | Zitronenduft |
+| Zitronen-Melisse | *Melissa officinalis* | 120 | Blatt | Zitronenduft |
+| Zitronen-Thymian | *Thymus citriodorus* | 10 | Blatt | Zitronenduft |
+
+**Sträucher und Gehölze mit besonderem Duft** [[lkb 153]]
+
+| Strauch | Botanischer Name | Duftzeit (Monat) | Höhe (cm) | Was duftet? | Duftnote |
+|---|---|---|---|---|---|
+| Duftender Schneeball | *Viburnum farreri* | Vorfrühling | 250 | Blüte | Mandel und Veilchen |
+| Gewöhnlicher Flieder | *Syringa vulgaris* | 5–6 | 500 | Blüte | süß, betörend |
+| Echter Gewürzstrauch | *Calycanthus floridus* | 5–7 | 300 | Blüte | würzig, schwer, abends |
+| Sommerflieder | *Buddleja davidii* | 7–10 | 300 | Blüte | süß |
+| Wein-Rose | *Rosa rubiginosa* | 5–10 | 300, rankend | Blüte | Rosenduft |
 
 ### Schmecken [[lkb 154]]
-Kinder entdecken den **natürlichen Geschmack** von Obst und Gemüse. Beeren mit verbundenen Augen am Geschmack zu erkennen ist eine Herausforderung. Stehen im Duftbeet nur **essbare Pflanzen**, wird es zum Geschmackserlebnis: riechen, kosten, Empfindungen beschreiben. Teeaufgüsse laden zum Vergleichen ein: Schmeckt Zitronen-Thymian-Tee anders als Orangen-Thymian-Tee? Ist süß gleich süß? [[mat 4.6]] [[mat 4.9]] [[mat 4.10]]
+Kinder entdecken den **natürlichen Geschmack** von Obst und Gemüse. Beeren mit verbundenen Augen am Geschmack zu erkennen ist eine Herausforderung. Stachelbeeren scheinen nur noch Kinder zu kennen, deren (Groß-)Eltern sie im eigenen Garten anbauen. Stehen im Duftbeet nur **essbare Pflanzen**, wird es zum Geschmackserlebnis: riechen, kosten, Empfindungen beschreiben. Teeaufgüsse aus essbaren Gewürzpflanzen laden zum Vergleichen ein: Wie schmeckt Tee aus Ananas-Salbei? Schmeckt Zitronen-Thymian-Tee anders als Orangen-Thymian-Tee? Ist süß gleich süß? [[mat 4.6]] [[mat 4.9]] [[mat 4.10]]
 
 ### Tasten
-- **Fühlsäckchen** mit Naturmaterial wie Bucheckern, Eicheln oder Kastanien sind die einfachste Möglichkeit. [[lkb 154]]
-- Besondere Blätter: die **samtweichen Blätter des Woll-Ziests** (Eselsohren) im Vergleich zu den harten Blättern des Lorbeers. [[lkb 154]]
-- **Tastkästen** aus Holz mit Eingriffsloch, zum Schutz vor Regen mit Dachpappe beklebt oder nur bei Bedarf aufgestellt. [[lkb 154]]
-- **Fühlpfad:** mit bloßen Füßen erkunden, ob der Untergrund spitz, glatt, kalt, weich oder stachelig ist. Wer sich mit verbundenen Augen führen lässt, übt Tast- und Gleichgewichtssinn und lernt, dem Partner zu vertrauen. [[lkb 154]]
-- **Bau des Fühlpfads:** sonniger Platz, nicht zu nah an Bäumen. Felder von **mindestens 1 m²** werden 5–10 cm ausgehoben, mit Sand und/oder wasserdurchlässigem Vlies ausgelegt und mit Sand, Kies, Holzscheiben, Holzspänen, Rasen, Laub, Rindenmulch oder Zapfen gefüllt. Steine oder Hölzer trennen die Felder. Ein Handlauf macht den Weg auch mit geschlossenen Augen begehbar. Besonderes Erlebnis am Ende: eine **Lehmgrube** auf Teichfolie, die feucht gehalten wird. [[lkb 155]]
+- **Fühlsäckchen** mit Naturmaterial wie Bucheckern, Eicheln oder Kastanien sind die einfachste Möglichkeit, den Tastsinn zu erproben. [[lkb 154]]
+- Besondere Blätter: die **samtweichen Blätter des Woll-Ziests** (Eselsohren) im Vergleich zu Blättern von Hartlaubgewächsen wie dem Lorbeer. [[lkb 154]]
+- **Tastkästen** aus Holz mit Eingriffsloch: Mit verbundenen Augen greifen die Kinder hinein und ertasten den Inhalt. Zum Schutz vor Regen mit Dachpappe bekleben oder nur bei Bedarf aufstellen. [[lkb 154]]
+- **Fühlpfad:** mit bloßen Füßen erkunden, ob der Untergrund spitz, glatt, kalt, weich oder stachelig ist; auf weichem Sand geht man anders als auf stacheligen Zapfen. Wer sich mit verbundenen Augen führen lässt, übt Tast- und Gleichgewichtssinn und lernt, dem Partner zu vertrauen. [[lkb 154]]
+- **Bau des Fühlpfads:** sonniger Platz, nicht zu nah an Bäumen oder Sträuchern, damit keine Wurzeln den Pfad zerstören und kein Laub die Felder bedeckt; gerade oder in leichten Kurven, seitlich begrenzt mit Steinen, Brettern oder Rundhölzern. Ein Handlauf macht den Weg auch allein mit geschlossenen Augen begehbar. [[lkb 154]]
+- **Felder:** Felder von **mindestens 1 m²** werden 5–10 cm ausgehoben und mit Sand und/oder wasserdurchlässigem Vlies ausgelegt, damit keine Wildpflanzen von unten hineinwachsen und Bodentiere den Inhalt nicht zu schnell zersetzen. Gefüllt wird mit Sand, Kies, dünnen Holzscheiben, Holzspänen, Rasen, Laub, Rindenmulch oder Zapfen; Laub und Späne verrotten schnell und müssen öfter erneuert werden. Steine oder Hölzer trennen die Felder, damit sich die Materialien nicht vermischen. Besonderes Erlebnis am Ende: eine **Lehmgrube** auf Teichfolie; weil der Lehm in der Sonne schnell austrocknet, häufiger Wasser untermischen. Zum Füßewaschen einen Eimer Wasser bereitstellen oder mit Schlauch oder Gießkanne abbrausen. [[lkb 155]]
 
-### Kunst im Garten [[lkb 177–179]] [[mat 4.26]]
-Ein Garten spricht mit **Farben, Formen, Gerüchen und Geräuschen** unmittelbar die Sinne an. Gärten gehören zu den großen Kulturleistungen der Menschheit. **Gartenkunst** gestaltet eine Fläche unter freiem Himmel nach den Regeln der Kunst. Für den Unterricht ist der Schulgarten Inspirationsquelle: Farben und Formen regen zu malerischen und plastischen Experimenten an, Zeichnungen sind Studien für weitere Arbeiten, Geräusche regen Klangexperimente an, Gerüche wecken Erinnerungen.
+### Kunst im Garten [[mat 4.26]]
+Ein Garten spricht mit **Farben, Formen, Gerüchen und Geräuschen** unmittelbar die Sinne an; meist erkennt man nach wenigen Augenblicken, ob es ein Nutzgarten oder ein Ziergarten ist, der zu Muße und Entspannung einlädt. Gärten gehören zu den größten Kulturleistungen der Menschheit: Sie sind Zeugen ihrer Zeit, und in ihrer Gestaltung zeigt sich das Verhältnis des Menschen zur Natur – im historischen Park ebenso wie im Bauern- oder Schrebergarten. [[lkb 177]]
 
-### Sprache und Literatur im Garten [[lkb 180–183]]
-- **Märchenpflanzenbeet:** Pflanzen aus Märchen wie Rapunzel (Feldsalat oder Rapunzel-Glockenblume), Erbse, Erdbeere, Lein (Flachs), Lilie, Narzisse oder Nelke. Viele verdanken ihre Bedeutung im Märchen ihren biologischen Eigenschaften oder alten Nutzungen.
-- **Kreatives Schreiben:** ein **Elfchen** zu einer Pflanze, einem Tier, einer Gartenarbeit oder einem Naturerlebnis, eine Geschichte aus Sicht eines Baumes, eigene Naturgedichte.
-- **Sachbücher:** Naturerfahrungen fördern, dass Kinder häufiger Sachbücher lesen.
-- **Fremdsprachen:** Pflanzen- und Tiernamen eignen sich gut zum Sprachenlernen, zum Beispiel ein englisches Schild „rosemary“ an der Kräuterspirale. Der **Löwenzahn** heißt englisch „dandelion“, abgeleitet vom französischen „dent-de-lion“ (Löwenzahn).
+„Unter Gartenkunst versteht man die Verwendung von organischem und anorganischem Material für die Gestaltung einer abgegrenzten Fläche unter freiem Himmel nach den Regeln und mit den Formen der Kunst.“ Sie gilt als anspruchsvollste aller Künste, weil sie ihre Ausdrucksformen zu einem Gesamtkunstwerk verbindet. Ein reiner Nutzgarten zählt nicht dazu, hat aber auch eine ästhetische Seite: Exakt gezogene Gräben und Pflanzreihen finden sich als Ordnungsprinzip auch in Kunstgärten. [[lkb 177]]
+
+Ein künstlerisch gestalteter Garten muss wie jedes Kunstwerk „gelesen“ werden; er ereignet sich wie Musik in Raum und Zeit und verändert sich mit Jahreszeiten und Jahrzehnten. Seit den Anfängen der Gartenkunst ist der Garten Symbol des Ursprungs und des „verlorenen Paradieses“. Zeitgenössische Kunst arbeitet mit dem Garten an der Schnittstelle von Kunst, Ökologie und Politik, etwa Lois Weinberger mit ausgewilderten Pflanzen auf Brachflächen, Claire Pentecost zum Erdboden und zur Selbstversorgung in Städten oder das „Guerilla-Gardening“. [[lkb 178]]
+
+Für den Unterricht ist der Schulgarten Inspirationsquelle ästhetischer Forschung: Erste Eindrücke gewinnt man bei einem individuellen Rundgang; Farben und Formen regen zu malerischen und plastischen Experimenten an, Zeichnungen stehen für sich oder sind Studien für weitere Arbeiten, Geräusche regen Klangexperimente an, Gerüche erzeugen Stimmungen und wecken Erinnerungen. Naturwissenschaftliche Betrachtung kann die gestalterische Auseinandersetzung ergänzen und vertiefen. Eine künstlerische Gartenpädagogik erweitert die rational-analytische Welterklärung um sinnliche, fantasievolle und utopische Zugänge und weckt die Einsicht, dass wir für den „globalen Garten“ gemeinsam Verantwortung tragen. [[lkb 179]]
+
+### Sprache und Literatur im Garten
+- **Naturerfahrung und Literatur:** Spielen in der freien Natur und der selbstverständliche Umgang mit Tieren und Pflanzen sind für Kinder heute eher die Ausnahme. Deshalb fällt es ihnen oft schwer, Natursymbolik in literarischen Texten zu verstehen. Schulgärten werden zur unmittelbaren Quelle für Naturerfahrungen; umgekehrt stellt ökologisch orientierte Kinder- und Jugendliteratur Naturerfahrungen in größere Zusammenhänge. So wird Deutschunterricht anschaulicher und Schulgartenarbeit reflexiver. Ein Beispiel ist das Gedicht „Grün“ von Arthur Steiner („Wenn ich ein Haus hätte, müsste es grün sein.“). [[lkb 180–181]]
+- **Märchenpflanzenbeet:** Pflanzen aus Märchen wie Rapunzel (Feldsalat oder Rapunzel-Glockenblume), Erbse, Erdbeere, Lein (Flachs), Lilie, Narzisse oder Nelke. Viele verdanken ihre Symbolik biologischen Eigenschaften, alten Nutzungsformen oder dem Umgang mit der belebten Natur; die vielen Arten brauchen heute oft Erklärung und Anschauung. Auch Naturlyrik wird mit Gartenerfahrungen besser verständlich, und der Garten bietet die passende Kulisse – von romantischen Gedichten bis zu Ökolyrik. [[lkb 180]]
+- **Kreatives Schreiben:** ein **Elfchen** zu einer Pflanze, einem Tier, einer Gartenarbeit oder einem Naturerlebnis, eine Geschichte aus Sicht eines Baumes, eigene Naturgedichte. [[lkb 180]]
+- **Sachbücher:** Naturerfahrungen fördern, dass Kinder häufiger Sachbücher lesen. [[lkb 181]]
+- **Fremdsprachen:** Wer Sachen in einer fremden Sprache betrachtet, erlebt sie oft differenzierter, und Begriffe werden in einem sinnvollen Zusammenhang leichter gelernt – im Englischen unterscheidet man z. B. *dig*, *lift* und *bury*. Ziel von **CLIL** (Content and Language Integrated Learning) ist es, Fachliches und Sprachliches zu verknüpfen. Pflanzen- und Tiernamen eignen sich gut und geben Einblick in die Kultur eines Landes, zum Beispiel ein englisches Schild „rosemary“ an der Kräuterspirale; auch bilinguale Bestimmungsschlüssel helfen. [[lkb 181–182]]
+- **Kleine Sprachecke:** Der **Löwenzahn** heißt englisch „lion’s tooth“ oder häufiger „dandelion“, abgeleitet vom französischen „dents-de-lion“; im französischen Alltag heißt er „pissenlit“, weil er harntreibend wirkt. Das Kleinblütige Knopfkraut heißt „Franzosenkraut“, weil man Napoleons Soldaten unterstellte, es auf dem Rückzug zurückgelassen zu haben; in England heißt es „Gallant Soldier“ (Wortspiel zu *Galinsoga*). Es stammt aus Peru und entwich 1796 aus dem botanischen Garten in London. [[lkb 182]]
+- **Pflanzen und Rezepte anderer Länder:** Warum kommen im Lied „Scarborough Fair“ Petersilie, Salbei, Rosmarin und Thymian vor? Aus Pfefferminze kocht man in Deutschland Tee, in England Mint-Sauce, in Frankreich mischt man Pfefferminzsirup mit Wasser (diabolo menthe) oder gibt sie in Taboulé. Rezepte werden recherchiert, mehrsprachig aufgeschrieben und gemeinsam umgesetzt; Marokkanische Minze wird angebaut und als Tee mit Pfefferminze verglichen. [[lkb 182]]
 
 ## Typische Fehler
 - Man lerne vor allem mit Augen und Ohren. Je mehr Sinne beteiligt sind, desto besser wird behalten. [[lkb 150–151]]

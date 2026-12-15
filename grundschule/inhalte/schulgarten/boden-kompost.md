@@ -10,11 +10,17 @@ buch: lkb 23–28, 58–62 | mat 1.1–1.8, 1.16–1.18 | gaf 44–47, 56–57
 schlagworte: Boden, Erde, Humus, Sand, Lehm, Ton, Regenwurm, Kompost, Bodenlebewesen, Zersetzung, Mulch, Nährstoffe, Kreislauf
 ---
 ## Sachinfo
-### Was ist Boden? [[lkb 23]]
-Der Boden ist nur wenige Dezimeter dick und bietet den Pflanzen **Wurzelraum**, **Wasser**, **Mineralstoffe** und **Luft** für Wurzelatmung und Keimung. Er besteht aus den Verwitterungsprodukten der Gesteine, **Humus**, **Lebewesen**, Luft, Wasser und gelösten Mineralstoffen. Gute Gartenerde ist **krümelig**: Bakterien und Pilze verkitten Mineralteilchen und Humus zu stabilen Krümeln.
+### Was ist Boden?
+Der Boden ist in den meisten Lebensräumen nur wenige Dezimeter dick und doch die Grund-Lage des gesamten Lebens auf dem Land. Er bietet den Pflanzen **Wurzelraum** zur Verankerung, **Wasser**, **Mineralstoffe** und **Luft** für Wurzelatmung und Keimung. Der Boden ist Bestandteil komplexer Ökosysteme, z. B. eines Waldes, und selbst ein komplexes Ökosystem. Natürliche Böden entstehen durch Verwitterung der Gesteine (geologische Unterlage); sie enthalten neben den Verwitterungsprodukten in der Regel **Humus**, der aus Zwischenprodukten des biologischen Abbaus organischer Materialien entsteht, außerdem zahlreiche **Lebewesen**, Luft, Wasser und darin gelöste Mineralstoffe. [[lkb 23]]
 
-### Bodenarten [[lkb 23–24]]
-Der Boden besteht aus unterschiedlich großen Körnern. Je feiner die Körner, desto mehr Wasser kann der Boden binden.
+Gute Gartenerde ist **krümelig**: Bakterien und Pilze verkitten Mineralteilchen und Humus zu stabilen Krümeln. [[ohne Beleg]]
+
+### Bodenarten
+Für den Wasserhaushalt eines Bodens ist vor allem seine Korngrößenstruktur wichtig. Die Körner entstehen durch Verwitterung und entwickeln unterschiedliche **Kapillarkräfte**: Je feiner die Bodenpartikel, desto höher steigt das Wasser und desto mehr Wasser kann der Boden binden (in einer Röhre von 3 mm Durchmesser 1 cm hoch, bei 3 Mikrometern 10 m). Nach den Anteilen von **Sand**, **Schluff** und **Ton** werden die Bodenarten benannt (Bodenartendreieck). [[lkb 23–24]]
+
+Pflanzen können dem Boden zwischen einer Wasserspannung (**pF-Wert**) von etwa 2 (**Feldkapazität**) und 4,2 (**Permanenter Welkepunkt**) Wasser entziehen. Die Feldkapazität ist der Wassergehalt, den ein Boden nach Durchnässung gegen die Schwerkraft noch halten kann. [[lkb 24]]
+
+**Fühlprobe** [[mat 1.1]]
 
 | Körnung | Fühlprobe |
 |---|---|
@@ -23,31 +29,48 @@ Der Boden besteht aus unterschiedlich großen Körnern. Je feiner die Körner, d
 | Ton | extrem fein, feucht glatt und butterartig |
 | Lehm | Mischung aus Sand, Schluff und Ton |
 
-Humus speichert Wasser und Mineralstoffe; je dunkler der Boden, desto mehr Humus enthält er. Für die Humusbildung und stabile Bodenkrümel sind **Regenwürmer** von allergrößter Bedeutung.
+Humus bindet Wasser und Mineralstoffe: Böden mit viel organischer Substanz speichern durch die Quellungseigenschaften des Humus mehr Wasser als rein mineralische Böden, sind lockerer und haben stabilere Krümel. Den Humusgehalt schätzt man grob an Farbe und Geruch eines leicht feuchten Bodens; je dunkler, desto mehr Humus. Für die Humusbildung und die Verbindung von organischen und mineralischen Bestandteilen (**Ton-Humus-Komplexe**) sind Bodenorganismen, vor allem **Regenwürmer**, von allergrößter Bedeutung: Durch ihre Aktivität bilden sich stabile Bodenkrümel. [[lkb 24]]
 
-### Bodentiere [[lkb 27]]
-Pflanzen- und Detritusfresser (**Destruenten**) zerkleinern abgestorbenes Material und beschleunigen den Abbau stark. Andere Tiere graben und schichten um und durchmischen so den Boden (**Bioturbation**) – besonders **Regenwürmer** und **Asseln**. Regenwürmer lockern den Boden und verarbeiten pflanzliche Abfälle. Es gibt verschiedene Arten: der **Tauwurm** (*Lumbricus terrestris*) und der kleine, rötliche **Dungwurm** (*Eisenia foetida*) vom Kompost.
+Die für den Anbau optimale Bodenstruktur heißt **Bodengare**. Beschattung gleicht Klimaextreme aus und sorgt für einen ausgeglichenen Wasserhaushalt (**Schattengare**); Frost lockert den Boden, weil sich gefrierendes Wasser ausdehnt (**Frostgare**). Ein gut durchlüfteter Boden mit stabiler Krümelstruktur erleichtert das Wurzelwachstum und die Wurzelatmung. Ungünstig sind **Bodenverdichtungen**, etwa durch Betreten der Beete. [[lkb 25]]
 
-### Kompost [[lkb 58–59]]
-Der Kompost ist die „Recyclingstation“ des Gartens und eine Schlüsselstelle im **Stoffkreislauf**: Ernte- und Schnittabfälle werden gesammelt und kontrolliert verrottet. Dazu braucht der Kompost Luft, einen Wassergehalt von etwa 50–60 % und eine gute Mischung der Ausgangsmaterialien.
-- **Vorrotte:** Bakterien und Pilze bauen zuerst leicht verwertbare Stoffe ab; der Haufen erwärmt sich mehrere Tage auf über 60 °C. Das „Hygienisieren“ vernichtet Krankheitserreger. Die Vorrotte dauert etwa drei bis sechs Wochen.
-- **Nachrotte:** Bodentiere und weitere Mikroorganismen bauen weiter ab und bilden Humusstoffe. Sie dauert etwa ein halbes bis ein Jahr, dann ist es **Reifkompost**.
-- **Nahrungspyramide:** Pflanzenreste ernähren Bakterien, Pilze und Tiere; diese werden von anderen Tieren gefressen, diese wieder von weiteren.
-- **Gute Rotte:** Material zerkleinern, weiche und holzige Teile mischen, regelmäßig umsetzen.
-- **Kreislauf:** Pflanzen wachsen – werden geerntet – Reste kommen auf den Kompost – der Reifkompost bringt Mineralstoffe teilweise in den Boden zurück. Die Natur kennt keine Abfälle.
+### Bodentiere
+Die Bodenorganismen bilden artenreiche, weit verzweigte Nahrungsnetze, die für die Entwicklung des Bodens wesentlich sind. Bakterien, Pilze und Actinomyceten („Strahlenpilze“) bauen organische Substanz ab und bauen zugleich die hochmolekularen Stoffe auf, die wir als Humus bezeichnen. Die Tiere reichen von der **Mikrofauna** (v. a. Einzeller, Rädertierchen, kleine Fadenwürmer) über die **Mesofauna** (kleine Gliederfüßer bis 2 mm, kleine Würmer wie Enchytraeen) bis zur **Makrofauna** (größere Gliedertiere und Regenwürmer). [[lkb 25–26]]
 
-### Was auf den Kompost darf [[lkb 60]]
-- **Darf drauf:** rohe Gemüse- und Obstreste, Eierschalen, Teebeutel, Kaffeefilter, Pflanzen vom Jäten, Blumen- und Staudenschnitt, Ernteabfälle [[lkb 59]]
-- **Mit Vorsicht:** Rasenschnitt nur dünn oder gut gemischt (er klebt und fault); Laub nur in kleinen Mengen, Eiche und Walnuss verrotten sehr langsam [[lkb 59]]
-- **Zerkleinern:** verholzte Teile in etwa 5 cm große Stücke, Stroh in etwa 10 cm lange Stücke; ein Häcksler darf nur von Erwachsenen bedient werden [[lkb 59]]
-- **Nicht drauf:** Fleisch und gekochte Essensreste (sie locken Ratten an), kranke Pflanzenteile; Kunststoffe bleiben sehr lange unverändert [[lkb 59]]
+Wichtige Bodentiere sind z. B. Rädertiere, beschalte Amöben, Fadenwürmer (Nematoden), Schnecken, kleine Borstenwürmer (Enchytraeen), Regenwürmer, Bärtierchen, Milben, Spinnen, Pseudoskorpione, Hundertfüßer, Schnurfüßer, Zwergfüßer, Saftkugler, Springschwänze, Doppelschwänze und unterschiedlichste Käfer. [[lkb 26]]
+
+Pflanzen- und Detritusfresser (**Destruenten**) zerkleinern abgestorbenes Material und beschleunigen den Abbau stark; daneben gibt es räuberische Arten, Parasiten und Aasfresser. Viele sind an der „**Lebendverbauung**“ beteiligt, der Verbindung von Ton- und Humusbestandteilen (Ton-Humus-Komplexe). Andere graben und schichten um und durchmischen so den Boden (**Bioturbation**) – besonders **Regenwürmer** und **Asseln**. [[lkb 27]]
+
+Regenwürmer lockern den Boden und verarbeiten pflanzliche Abfälle. Es gibt verschiedene Arten: der **Tauwurm** (*Lumbricus terrestris*) und der kleine, rötliche **Dungwurm** (*Eisenia foetida*) vom Kompost. [[ohne Beleg]]
+
+### Der Kompost
+Der Kompost ist die „Recyclingstation“ des Gartens und eine Schlüsselstelle im **Stoffkreislauf**: Ernte- und Schnittabfälle werden gesammelt und kontrolliert verrottet. Die Kompostierung nutzt die natürlichen Abbauvorgänge im Boden und lässt sie unter kontrollierten Bedingungen verstärkt ablaufen, und zwar unter Luftzutritt (**aerob**): erst eine Phase starker Erwärmung, dann die Ausreifung. Dazu braucht der Kompost die richtige Zusammensetzung der Ausgangsmaterialien (Struktur, Art der Abfälle), einen Wassergehalt von etwa 50–60 % und ausreichend Luft. [[lkb 58]]
+- **Vorrotte:** Bakterien und Pilze besiedeln die Abfälle und bauen zuerst leicht verwertbare Stoffe wie Zucker und andere Kohlenhydrate sowie Eiweiße ab und veratmen sie; der Haufen erwärmt sich mehrere Tage auf über 60 °C. Diese „**Hygienisierung**“ vernichtet weitgehend Krankheitserreger für Pflanze, Tier und Mensch. Die Vorrotte bis zum Abklingen der heißen Phase dauert etwa drei bis sechs Wochen. [[lkb 58–59]]
+- **Nachrotte:** Bodentiere und weitere Mikroorganismen zerkleinern gleichmäßig, spalten schwerer abbaubare Verbindungen und bauen sie zum Teil zu **Humusstoffen** um, die für eine gesunde Bodenstruktur und ein intaktes Bodenleben wichtig sind. Die Nachrotte (Ausreifung) dauert etwa ein halbes bis ein Jahr, dann ist es **Reifkompost**. [[lkb 59]]
+- **Nahrungspyramide:** Wie bei der Streuzersetzung im Wald, nur dichter und schneller: Von den Pflanzenresten (Pflanzen als **Produzenten**) ernähren sich Bakterien, Pilze und einige Tiere (**Konsumenten 1. Ordnung**); andere Tiere fressen diese (**Konsumenten 2. Ordnung**) und werden wiederum gefressen (**Konsumenten 3. Ordnung**). [[lkb 59]]
+- **Gute Rotte:** Material zerkleinern, weiche (strukturschwache) und holzige (strukturreiche) Teile mischen, für genug Wasser sorgen und für die Luftversorgung regelmäßig umsetzen. [[lkb 59]]
+- **Kreislauf:** Pflanzen wachsen – werden geerntet – Reste kommen auf den Kompost – der Reifkompost bringt die mit der Ernte entnommenen Mineralstoffe teilweise in den Boden zurück; den Rest gleicht eine gezielte Düngung (**Entzugsdüngung**) aus. [[lkb 59]]
+- **Die Natur kennt keine Abfälle:** Im Vergleich der Abfallverwertung des Menschen mit den Kreisprozessen in der Natur wird das besonders deutlich. [[lkb 61]]
+
+### Was auf den Kompost darf
+- **Darf drauf:** rohe Gemüse- und Obstreste (größere Teile zerkleinert), Eierschalen, Teebeutel, Kaffeefilter, Pflanzen vom Jäten, Blumen- und Staudenschnitt, Ernteabfälle (Gemüsestängel und -blätter); Stroh lockert den Kompost auf [[lkb 59]]
+- **Mit Vorsicht:** Rasenschnitt nur dünn oder gut gemischt (er klebt leicht zusammen und fault); Laub nur in kleinen Mengen, besonders Eiche und Walnuss verrotten nur langsam. Besser verteilt man Laub und Rasenschnitt in dünner Schicht unter Hecken und Büschen und deckt so den Boden ab [[lkb 59]]
+- **Zerkleinern:** Kleinere krautige (grüne) Teile und Laub muss man nicht zerkleinern; größere und verholzte Teile, Zweige und Äste in etwa 5 cm große Stücke, Stroh in etwa 10 cm lange Stücke – mit Gartenscheren oder einem Häcksler, der von einer erwachsenen Person bedient werden muss [[lkb 59]]
+- **Nicht drauf:** Fleisch und gekochte Essensreste (sie locken Ratten an) [[lkb 59]]
+- **Kunststoffe:** bleiben sehr lange unverändert und gehören nicht auf den Kompost [[lkb 60]]
+- Kranke Pflanzenteile gehören besser nicht auf den Kompost [[ohne Beleg]]
 - Wurst, Knochen, Käse, Katzenstreu, Glas und Glanzpapier gehören ebenfalls nicht auf den Kompost [[ohne Beleg]]
 
-### Kompost anlegen [[lkb 60–61]]
-Eine **Miete** sollte mindestens 1 m hoch, 1 m breit und 1 bis mehrere Meter lang sein; das lohnt sich bei mindestens 3 m³ kompostierbarem Material im Jahr. Kleinere Mengen kommen in ein **Kompostsilo**. Faustregel: etwa **10 % der Gartenfläche** für den Kompost einplanen. Reifkompost wird gesiebt und in den oberen Boden eingearbeitet; günstig sind etwa **10 Liter (ein Eimer) je m² und Jahr**. [[lkb 59]]
+### Kompost anlegen
+Am besten gelingt der Kompost, wenn alle Rohstoffe gut gemischt locker aufgesetzt oder in dünnen Schichten übereinandergelagert werden. Mit dem Gabelspaten setzt man eine **Miete** auf, die mindestens 1 m hoch, 1 m breit und 1 bis mehrere Meter lang sein sollte; das lohnt sich bei mindestens 3 m³ kompostierbarem Material im Schulgartenjahr. [[lkb 59]]
 
-### Bodenpflege [[lkb 27]]
-Schwere, lehmige Böden nur vorsichtig mit dem Gabelspaten **lockern**, nicht umgraben – so werden die Bodenlebewesen geschont. **Mulchen** (Abdecken mit organischem Material) schafft eine gute Schattengare. Über den Winter werden Beete mit Laub abgedeckt oder mit **Gründüngung** eingesät. Möglichst wenig Boden soll unbedeckt bleiben: Regentropfen prallen weniger auf, die Bodenlebewesen finden Nahrung und der Wasserhaushalt bleibt ausgeglichen. Stroh enthält kaum Stickstoff und entzieht ihn beim Verrotten sogar dem Boden; Holzhäcksel und Rindenmulch sind im Gemüsebau ungünstig. **Fruchtwechsel** hilft, den Boden nicht einseitig zu belasten.
+Kleinere Mengen kommen in ein **Kompostsilo** – das empfiehlt sich für die meisten Schulgärten; man geht wie bei einer Miete vor. Welche Methode man wählt, hängt von der Gartengröße ab. Faustregel: etwa **10 % der Gartenfläche** für den Kompost einplanen. [[lkb 61]]
+
+Reifkompost wird gesiebt und in den oberen Boden eingearbeitet; günstig sind etwa **10 Liter (ein Eimer) je m² und Jahr**. [[lkb 60]]
+
+### Bodenpflege
+Schwere, lehmige Böden nur vorsichtig mit dem Gabelspaten **lockern**, nicht umgraben – so werden die Bodenlebewesen geschont. **Mulchen** (Abdecken mit organischem Material) schafft eine gute Schattengare. Über den Winter werden Beete mit Laub abgedeckt oder mit **Gründüngung** eingesät; in der Vegetationsperiode deckt man freie Flächen zwischen den Kulturen z. B. mit Stroh ab. Möglichst wenig Boden soll unbedeckt bleiben: Regentropfen prallen weniger auf, die Bodenlebewesen finden Nahrung und der Wasserhaushalt bleibt ausgeglichen. Stroh enthält kaum Stickstoff und entzieht ihn beim Verrotten sogar dem Boden – deshalb auf eine gleichmäßige Stickstoffdüngung, z. B. mit Hornspänen, achten. Holzhäcksel und Rindenmulch sind im Gemüsebau sehr ungünstig, weil sie dem Boden Stickstoff entziehen („Holz macht den Boden stolz“). Kompost und Dünger zu Saisonbeginn nach Bedarf der Kulturen dosiert aufbringen und oberflächlich mit Grubber oder kleinem Krail einarbeiten. [[lkb 27]]
+
+**Fruchtwechsel** hilft, den Boden nicht einseitig zu belasten. [[lkb 39]]
 
 ### Torf und torffreie Erde [[lkb 27]]
 Käufliche Blumenerde besteht meist aus **Torf**. Er stammt aus Hochmooren, die als Lebensräume bedroht sind; mit ihnen verschwinden Arten wie der Sonnentau. Schulgärtner sollen auf Torfprodukte verzichten.
@@ -73,6 +96,8 @@ Kompost ist die umweltfreundlichste und günstigste Möglichkeit, dem Boden Näh
 - **Asseln:** Modernde Pflanzenteile sind ihre Hauptnahrung, deshalb sind sie beispielsweise im Kompost sehr nützlich.
 - **Springschwänze:** Sie ernähren sich von abgestorbenen Pflanzenteilen, nur bei starker Vermehrung fressen sie auch zarte Wurzeln an.
 - **Ameisen:** Sie halten natürliche Fressfeinde von Blattläusen ab, wälzen aber auch den Boden um und tragen Samen weiter.
+- **Ohrwürmer:** Sie fressen gerne Blattläuse, Milben oder Pilzgeflechte, knabbern aber auch süßes Obst, zarte Gemüsepflänzchen und Blüten. Ihr Name stammt vermutlich aus der Naturheilkunde: Getrocknet und pulverisiert wurden sie von der Antike bis in die frühe Neuzeit gegen Ohrenleiden verabreicht. Dass sie nachts in den Gehörgang kriechen und das Trommelfell zerstören, ist ein Mythos.
+- **Spinnen:** Es gibt etwa 46.000 Arten weltweit. Spinnen sind ausgesprochen nützlich, da sie große Mengen uns häufig lästiger Insekten fangen.
 
 Steckbriefe dieser Tiere stehen unter [Nützlinge und naturnaher Garten](#/thema/schulgarten/nuetzlinge).
 
@@ -142,12 +167,15 @@ In einem flachen Rahmen mit zwei Plexiglasscheiben Kompost und Sand schichten un
 Ein großes Glas abwechselnd mit Sand und dunkler Erde schichten, Laub obenauf, 2–3 Regenwürmer hinein, dunkel und feucht halten. Nach einigen Tagen sind die Schichten vermischt; die Würmer danach in den Garten zurücksetzen. [[ohne Beleg]]
 
 ## Unterrichtsideen
-### Mit dem Kompost arbeiten [[lkb 60–61]]
-- **Komposthaufen gemeinsam anlegen:** Abfälle auswählen, zerkleinern, aufsetzen; den Verlauf auf Protokollbögen festhalten, auch mit regelmäßigen Temperaturmessungen. Jüngere Kinder haben oft noch nicht genug Kraft.
-- **Komposttiere fangen und beobachten:** mit Marmeladegläsern fangen, mit der Lupe betrachten; Springschwänze, Milben, Asseln, Dungwürmer, Steinläufer.
-- **Zwei Komposte vergleichen:** nebeneinander liegende, unterschiedlich reife Haufen beschreiben.
-- **Mit allen Sinnen:** Geruch (erdig am Ende der heißen Phase), Wärme eines frischen Haufens, Tastsinn – von frisch und geformt bis feinkrümelig-erdig.
-- **Reifkompost einsetzen:** sieben und in den oberen Boden einarbeiten, günstig ist ein Eimer je m².
+### Mit dem Kompost arbeiten
+- **Komposthaufen gemeinsam anlegen:** Abfälle auswählen, zerkleinern, aufsetzen; den Verlauf auf Protokollbögen festhalten, mit Sinneserfahrungen und regelmäßigen Temperaturmessungen. Jüngere Kinder haben oft noch nicht genug Kraft. [[lkb 60]]
+- **Messen:** Messgeräte dienen als „Sinneskrücken“; Temperaturmessungen lohnen sich besonders nach dem Aufsetzen eines Komposthaufens. [[lkb 60]]
+- **Komposttiere fangen und beobachten:** mit Marmeladegläsern fangen, eine kleine Probe in einem flachen Behältnis mit der Lupe betrachten (in höheren Jahrgängen auch Mikroorganismen unter dem Mikroskop); Springschwänze, Milben, Asseln, Dungwürmer, Steinläufer. Die Beschäftigung mit den Tieren baut Vorbehalte gegenüber Insekten und anderen Gliederfüßern ab. [[lkb 60–61]]
+- **Versuche:** Kompostierbarkeit verschiedener Materialien prüfen und Asseln vorübergehend halten (siehe Versuche). [[lkb 60]]
+- **Zwei Komposte vergleichen:** einen Komposthaufen im Schulgarten oder in einer Gärtnerei erkunden und das Material beschreiben, ideal zwei nebeneinander liegende, unterschiedlich reife Haufen. [[lkb 60]]
+- **Mit allen Sinnen:** Geruch – erst nach Rasenschnitt oder Bioabfall, dann typischer „Rottegeruch“, am Ende der heißen Phase „erdig“ wie Walderde (durch den Stoff **Geosmin** von Bodenmikroorganismen, den Aktinomyceten); Wärme eines frisch aufgesetzten Haufens; Tastsinn – von frisch und geformt über weich und zum Teil schmierig bis feinkrümelig-erdig. [[lkb 61]]
+- **Reifkompost einsetzen:** als Bodenverbesserungsmittel und Dünger macht er den Stoffkreislauf anschaulich; sieben und in den oberen Boden einarbeiten, günstig ist ein Eimer (etwa 10 Liter) je m² und Jahr. [[lkb 60]]
+- **Vorstellungen der Kinder:** Sie wissen oft, dass Regenwürmer im Kompost leben und dass er so etwas wie der „Abfallhaufen des Gartens“ ist, können „Komposterde“ aber kaum auf das Ausgangsmaterial beziehen; das hängt mehr von häuslichen Erfahrungen als vom Alter ab. [[lkb 61]]
 ### Weitere Ideen
 - **Kompost-Ampel:** Bildkarten sortieren (darf drauf / mit Vorsicht / darf nicht drauf). [[ohne Beleg]]
 - **Bodenprofil graben (Spatenstich) und zeichnen.** [[ohne Beleg]]
