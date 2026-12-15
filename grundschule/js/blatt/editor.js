@@ -3306,10 +3306,9 @@ function bindeFelder(box, d, istBaustein) {
   $$(".ab-seg[data-k]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; setze(seg, seg.dataset.k, bt.dataset.v, false, true); });
   /* Inhaltsliste eigener Formate: Tippen ändert die Karten sofort, Zeilen hinzu/weg zeichnen die Liste neu; die Anzahl folgt, solange alle gezeigt werden */
   $$("[data-fmtliste]", box).forEach(el => AB.fmtListeBinden(el, d.fmt || {}, () => ({ liste: d.liste ||= [], ohne: d.ohne ||= [] }), (struktur, vorher) => {
-    merken(!struktur);
     if (struktur && vorher != null && (+d.n || 0) >= vorher) d.n = Math.max(1, d.liste.length - d.ohne.length);
     delete d.buch; def?.gen?.(d); geaendert(struktur);
-  }, { galerie: fertig => galerie(fertig) }));
+  }, { galerie: fertig => galerie(fertig, true), vorher: struktur => merken(!struktur) }));
   $$("[data-mehrliste]", box).forEach(seg => seg.onclick = e => {
     const bt = e.target.closest("button"); if (!bt) return; merken();
     const k = seg.dataset.mehrliste, set = new Set(d[k] || []); set.has(bt.dataset.v) ? set.delete(bt.dataset.v) : set.add(bt.dataset.v);

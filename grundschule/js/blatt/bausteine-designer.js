@@ -84,21 +84,27 @@ function textLaeufe(t, fmt, item, c, size) {
   }
   return runs;
 }
-function textTeil(t, fmt, item, c, s) {
+/* Schriftgröße für ein Textteil: von 100 % in 5-%-Schritten bis 60 %, bis die Höhe passt */
+function textMass(t, fmt, item, c, s) {
   const x0 = t.x * s, y0 = t.y * s, w = t.w * s, h = t.h * s;
-  if (!String(t.text || "").trim() || !textLaeufe(t, fmt, item, c, c.size).some(r => r.luecke != null || String(r.t || "").trim())) return "";
+  if (!String(t.text || "").trim() || !textLaeufe(t, fmt, item, c, c.size).some(r => r.luecke != null || String(r.t || "").trim())) return null;
   const basis = c.size * (+t.gr || 1) * s, o0 = { w, fam: c.fam, lh: 1.25, align: t.align, x0, loes: c.loes };
   let sz = basis, st = null;
-  /* Größe erst ohne Direktbearbeitungs-Zähler ausprobieren, dann einmal richtig setzen */
-  AB.txPause(() => {
+  AB.txPause(() => {   // ohne Direktbearbeitungs-Zähler ausprobieren
     for (let f = 1; f >= .6 - 1e-9; f -= .05) {
       sz = basis * f;
       st = satz(textLaeufe(t, fmt, item, c, sz), { ...o0, size: sz, y0 });
       if (st.h <= h + .01) break;
     }
   });
-  return satz(textLaeufe(t, fmt, item, c, sz), { ...o0, size: sz, y0: y0 + Math.max(0, (h - st.h) / 2) }).svg;
+  return { sz, o0, y0, h, stH: st.h, ueber: st.h > h + .01 };
 }
+function textTeil(t, fmt, item, c, s) {
+  const m = textMass(t, fmt, item, c, s); if (!m) return "";
+  return satz(textLaeufe(t, fmt, item, c, m.sz), { ...m.o0, size: m.sz, y0: m.y0 + (m.ueber ? 0 : Math.max(0, (m.h - m.stH) / 2)) }).svg;
+}
+/* läuft ein Textteil auch verkleinert über? (Designer markiert es rot) */
+const teilUeberlauf = (t, fmt, item, c) => t.art === "text" && !!textMass(t, fmt, item, c, 1)?.ueber;
 function bildTeil(t, fmt, item, c, s) {
   const src = t.sp ? wert(fmt, item, t.sp) : t.src;
   const x0 = t.x * s, y0 = t.y * s, w = t.w * s, h = t.h * s;
@@ -308,9 +314,10 @@ function fmtListeHtml(fmt, liste, o = {}) {
 function fmtListeBinden(el, fmt, holen, aendern, o = {}) {
   const sp = fmt.spalten || [];
   const anzahlFolgt = (fn) => { const { liste, ohne } = holen(), vorher = liste.length - ohne.length; fn(liste, ohne); return vorher; };
-  const strukturell = (fn) => { const vorher = anzahlFolgt(fn); aendern(true, vorher); };
+  const strukturell = (fn) => { o.vorher?.(true); const vorher = anzahlFolgt(fn); aendern(true, vorher); };
   el.addEventListener("input", e => {
     const i = e.target.closest("input[data-r]"); if (!i) return;
+    o.vorher?.(false);
     const { liste } = holen(), r = +i.dataset.r, it = liste[r] || (liste[r] = {});
     it[i.dataset.sp] = i.type === "checkbox" ? i.checked : i.value;
     aendern(false);
@@ -320,7 +327,7 @@ function fmtListeBinden(el, fmt, holen, aendern, o = {}) {
     if (b.dataset.ohne != null) return strukturell((l, ohne) => { const r = +b.dataset.ohne, k = ohne.indexOf(r); k < 0 ? ohne.push(r) : ohne.splice(k, 1); ohne.sort((a, c) => a - c); });
     if (b.dataset.weg != null) return strukturell((l, ohne) => { const r = +b.dataset.weg; l.splice(r, 1); const neu = ohne.filter(x => x !== r).map(x => x > r ? x - 1 : x); ohne.length = 0; ohne.push(...neu); });
     if (b.hasAttribute("data-neu")) return strukturell(l => l.push({}));
-    if (b.hasAttribute("data-bild") && o.galerie) o.galerie(res => { if (!res?.src) return; const { liste } = holen(), r = +b.dataset.r; (liste[r] ||= {})[b.dataset.sp] = res.src; aendern(true); });
+    if (b.hasAttribute("data-bild") && o.galerie) o.galerie(res => { if (!res?.src) return; o.vorher?.(true); const { liste } = holen(), r = +b.dataset.r; (liste[r] ||= {})[b.dataset.sp] = res.src; aendern(true); });
   });
   el.addEventListener("paste", e => {
     const t = e.clipboardData?.getData("text/plain") || "";
@@ -331,5 +338,5 @@ function fmtListeBinden(el, fmt, holen, aendern, o = {}) {
   });
 }
 
-Object.assign(AB, { formatRahmen: rahmenZeichnen, formatHolen, formatBaustein, formatAktualisieren, formatNeuer: neuereFassung, formatExtra, fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
+Object.assign(AB, { teilUeberlauf, formatRahmen: rahmenZeichnen, formatHolen, formatBaustein, formatAktualisieren, formatNeuer: neuereFassung, formatExtra, fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
 })();

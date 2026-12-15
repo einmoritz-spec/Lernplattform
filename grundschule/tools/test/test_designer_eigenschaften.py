@@ -105,7 +105,7 @@ def test_spalte_einsetzen(ds):
 
 
 def test_spalte_umbenennen(ds):
-    feld = ds.locator(".ds-inhalt .ds-spalte input[data-sp='s1']")
+    feld = ds.locator(".ds-inhalt .ds-spalte input[data-spname='s1']")
     feld.fill("Nomen")
     assert teil(ds, "text")["text"] == "Der Hund bellt [Nomen]"
     assert ds.evaluate("() => ABDesigner.zustand().spalten[0].l") == "Nomen"
@@ -177,3 +177,33 @@ def test_grosses_bild(ds, tmp_path):
     assert breite <= 1800
     svg = ds.locator(".ds-karte").inner_html()
     assert 'preserveAspectRatio="xMidYMid meet"' in svg
+
+
+def test_zelle_tippen_benennt_spalte_nicht(ds):
+    z = ds.locator(".ds-inhalt input[data-r='1'][data-sp='s1']")
+    z.click()
+    z.press("End")
+    z.type("X")
+    f = ds.evaluate("() => ABDesigner.zustand()")
+    assert [s["l"] for s in f["spalten"]] == ["Wort", "Bild", "Stimmt", "Falsch"]
+    assert next(t for t in f["teile"] if t["id"] == "text")["text"] == "Der Hund bellt [Wort]"
+    assert f["items"][1]["s1"] == "SpatenX"
+
+
+def test_spalte_schluessel_nie_wieder(ds):
+    ds.on("dialog", lambda d: d.accept())
+    ds.locator(".ds-inhalt [data-spweg='s4']").click()
+    ds.locator(".ds-inhalt [data-spneu]").click()
+    k = ds.evaluate("() => ABDesigner.zustand().spalten.at(-1).k")
+    assert k not in ("s1", "s2", "s3", "s4")
+
+
+def test_ueberlauf_markiert(ds):
+    waehle(ds, "text")
+    ta = ds.locator(".ds-eig-inhalt textarea[data-e='text']")
+    ta.fill("Ein sehr langer Satz, der in dieses kleine Feld auch verkleinert ganz sicher nicht mehr hineinpasst und deshalb überläuft.")
+    ds.wait_for_timeout(150)
+    assert ds.locator(".ds-teil[data-tid='text'].ueberlauf").count() == 1
+    ta.fill("Kurz")
+    ds.wait_for_timeout(150)
+    assert ds.locator(".ds-teil[data-tid='text'].ueberlauf").count() == 0

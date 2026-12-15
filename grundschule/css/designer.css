@@ -208,3 +208,4 @@ body.ab-dunkel .ds-vs-seite svg image{filter:brightness(.66) contrast(1.282) hue
   .ds-vs-kopf{flex-wrap:wrap;gap:8px}
   .ds-ablage{right:8px!important;left:8px;width:auto}
 }
+.ds-teil.ueberlauf{outline:1.5px dashed #d22f27;outline-offset:1px}

@@ -116,3 +116,30 @@ def test_pdf_und_word(ed):
     xml = zipfile.ZipFile(io.BytesIO(docx)).read("word/document.xml").decode("utf8")
     assert "Harke" in xml and "abText" in xml
     assert not ed.fehler
+
+
+def test_rueckgaengig_liste(ed):
+    ed.oeffne()
+    zelle = ed.locator("[data-fmtliste] input[data-r='0'][data-sp='s1']")
+    zelle.click(); zelle.press("End"); zelle.type("Q")
+    ed.wait_for_timeout(400)
+    assert baustein(ed)["liste"][0]["s1"] == "SpatenQ"
+    ed.locator("#abMitte").click(position={"x": 5, "y": 5})
+    ed.keyboard.press("Control+z")
+    ed.wait_for_timeout(400)
+    assert baustein(ed)["liste"][0]["s1"] == "Spaten"
+    ed.keyboard.press("Tab")
+    ed.wait_for_timeout(500)
+    ed.locator("[data-fmtliste] [data-weg='0']").click(force=True)
+    ed.wait_for_timeout(400)
+    assert len(baustein(ed)["liste"]) == 2
+    ed.locator("#abMitte").click(position={"x": 5, "y": 5})
+    ed.keyboard.press("Control+z")
+    ed.wait_for_timeout(400)
+    assert len(baustein(ed)["liste"]) == 3
+
+
+def test_bildzelle_mit_hochladen(ed):
+    ed.oeffne()
+    ed.locator("[data-fmtliste] button[data-bild][data-r='0']").click()
+    ed.wait_for_selector(".bb-kn[data-a='hochladen']", timeout=5000)

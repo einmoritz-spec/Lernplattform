@@ -164,3 +164,30 @@ def test_leisten_einklappbar(ds):
     ds.wait_for_timeout(300)
     assert ds.locator(".ds-flaeche").bounding_box()["width"] > w0 + 300
     assert ds.locator(".ds.links-zu.rechts-zu").count() == 1
+
+
+def test_portal_tasten_gesperrt(ds):
+    ds.oeffne(ZWEI)
+    hash0 = ds.evaluate("() => location.hash")
+    ds.mouse.click(*mm(ds, 60, 2))
+    for k in ("m", "f", "h", "a", "Control+ArrowRight", "Control+ArrowLeft"):
+        ds.keyboard.press(k)
+        ds.wait_for_timeout(100)
+    assert ds.evaluate("() => location.hash") == hash0 and ds.locator(".ds").count() == 1
+    assert ds.evaluate("() => document.querySelector('#suche').hidden")
+
+
+def test_schliessen_waehrend_ziehen(ds):
+    ds.oeffne(ZWEI)
+    ds.mouse.click(*mm(ds, 15, 9))
+    ds.keyboard.press("ArrowRight")   # geändert → Rückfrage
+    ds.on("dialog", lambda d: d.accept())
+    ds.mouse.move(*mm(ds, 15, 9))
+    ds.mouse.down()
+    ds.mouse.move(*mm(ds, 25, 15), steps=4)
+    ds.keyboard.press("Escape")
+    ds.keyboard.press("Escape")
+    ds.mouse.move(300, 300, steps=4)
+    ds.mouse.up()
+    ds.wait_for_timeout(200)
+    assert ds.locator(".ds").count() == 0 and not ds.fehler
