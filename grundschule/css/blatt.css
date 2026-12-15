@@ -889,7 +889,12 @@ body.ab-zieht-hoehe .ab-lgriff::before{display:none}
 .ab-pop .ab-kacheln button{display:flex;flex-direction:column;align-items:center;gap:5px;padding:9px 6px 8px;border:1.5px solid var(--linie);border-radius:11px;font-size:12.5px;font-weight:800;color:var(--grau);text-align:center}
 .ab-pop .ab-kacheln button svg{width:24px;height:24px}
 .ab-pop .ab-kacheln button.an{border-color:var(--akzent);background:var(--akzent-hell);color:var(--akzent)}
-.ab-lh-vorschau{background:#faf8f4;border-radius:10px;padding:6px 10px;margin-bottom:12px}
+.ab-lh-vorschau{position:relative;background:#faf8f4;border-radius:10px;padding:6px 10px;margin-bottom:12px}
+.ab-lh-bild.mitspr{height:64px}
+.ab-pop .ab-lh-weg{position:absolute;top:6px;right:6px;width:28px;height:28px;padding:0;display:grid;place-items:center;border:0;border-radius:8px;background:transparent;color:#8a8f96;cursor:pointer}
+.ab-pop .ab-lh-weg:hover{background:#ece8e1;color:#c0392b}
+.ab-lh-weg[data-tip]::after{left:auto;right:0;transform:none}
+.ab-lh-weg svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ab-lh-bild{display:block;width:100%;height:58px;fill:#16202b;stroke:none;stroke-width:0}
 .ab-lhpop .ab-link{margin-top:2px}
 .ab-grpop .ab-felder{width:220px}
