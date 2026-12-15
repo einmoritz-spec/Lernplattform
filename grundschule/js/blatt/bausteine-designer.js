@@ -237,6 +237,7 @@ baustein("eigen", {
     { t: "an", k: "farbe", l: "Farben", standard: true },
   ],
   gen(d) {
+    if (d.fmtId) { const f = formatHolen(d.fmtId); delete d.fmtId; if (f) Object.assign(d, formatBaustein(f)); }
     const ohne = new Set(d.ohne || []);
     let l = (d.liste || []).filter((_, i) => !ohne.has(i));
     if (d.misch) l = mischen(l);
@@ -253,6 +254,37 @@ baustein("eigen", {
     return formatZeichnen(fmt, d.items || [], c, { sp: d.sp, farbe: d.farbe !== false, beispiel: !!c.beispiel });
   },
 });
+
+/* ---------- Gespeicherte Formate (ABSpeicher, art "format") ---------- */
+const formate = () => (window.ABSpeicher?.eigene?.("format") || []);
+const formatHolen = id => formate().find(f => f.id === id) || null;
+/* fertiger Baustein (ohne id/typ) aus einem Format: Inhaltsliste = Startinhalte, alle gezeigt */
+function formatBaustein(f0) {
+  const fmt = formatNormal(f0); delete fmt.aus;
+  const liste = JSON.parse(JSON.stringify(fmt.items));
+  return { typ: "eigen", fmt, liste, items: JSON.parse(JSON.stringify(liste)), ohne: [], n: Math.max(1, liste.length), misch: false, sp: "auto", farbe: true, anw: fmt.anw };
+}
+/* neue Fassung übernehmen: Inhalte bleiben, soweit ihre Spalten noch existieren */
+function formatAktualisieren(b, f0) {
+  const fmt = formatNormal(f0); delete fmt.aus;
+  const keys = new Set(fmt.spalten.map(s0 => s0.k));
+  b.fmt = fmt;
+  b.liste = (b.liste || []).map(it => Object.fromEntries(Object.entries(it).filter(([k]) => keys.has(k))));
+  b.items?.forEach(it => delete it._o);
+  return b;
+}
+const neuereFassung = b => { const f = b?.typ === "eigen" && b.fmt?.id ? formatHolen(b.fmt.id) : null; return f && (+f.v || 1) > (+b.fmt.v || 1) ? f : null; };
+/* Zeilen für die Bausteinliste: je Fach die Bereiche mit ihren Formaten; ohne Bereich → „Eigene Formate“ */
+function formatExtra(fach) {
+  const gr = new Map();
+  for (const f of formate()) {
+    if (f.aus || (f.fach || "text") !== fach) continue;
+    const ber = f.bereich || "Eigene Formate", name = f.name || "Ohne Namen";
+    if (!gr.has(ber)) gr.set(ber, []);
+    gr.get(ber).push({ art: "rec", rec: { typ: "eigen", vor: JSON.stringify({ fmtId: f.id }), name, kl: f.kl || "", eigenFmt: f.id, such: (name + " eigenes format").toLowerCase() } });
+  }
+  return [...gr].map(([bereich, zeilen]) => ({ bereich, kl: "", zeilen }));
+}
 
 /* ---------- Inhaltsliste (Seitenleiste am Baustein und Designer) ----------
    Spalten aus fmt.spalten; Häkchen „verwenden“ je Zeile (ohne = Indizes), Einfügen aus Tabellen (Tab = Spalte, Zeile = Eintrag) */
@@ -298,5 +330,5 @@ function fmtListeBinden(el, fmt, holen, aendern, o = {}) {
   });
 }
 
-Object.assign(AB, { fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
+Object.assign(AB, { formatHolen, formatBaustein, formatAktualisieren, formatNeuer: neuereFassung, formatExtra, fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
 })();
