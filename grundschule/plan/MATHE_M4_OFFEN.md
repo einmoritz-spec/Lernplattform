@@ -55,3 +55,8 @@ Alle PDFs liegen unter `/home/claude/pikas/m4/pdf/` (Text: `…/txt/`). Die Link
 - Webseiten sind als eigene Quellen mit `seiten: 1` angelegt; „S. 1“ öffnet die Webseite.
 - zufall hat 5 Material-Pop-ups (eins über dem Richtwert 4).
 - material_seite.py speichert WebP mit quality 88 (nicht verlustfrei, wie FACHBUCH_VORGEHEN verlangt) – Werkzeug nicht geändert.
+
+## Nachtrag M5 (15.12.2026)
+- Größen jetzt mit primakom (Größenvorstellungen, Messkompetenz, Unterrichtseinheiten) und PIKAS inklusiv (Längen, Geld) belegt: Messen, Umwandeln, Stützpunktvorstellungen, Schätzen (laengen), Gewicht/Balkenwaage/Repräsentanten (gewichte), Einheitswürfel/Invarianz/Umschütten (hohlmasse), Zeitspannen/Uhr zeichnen/Zeitmesser (zeit-uhr), Besonderheiten Geldwerte (geld).
+- brueche-komma: Bruchvorstellungen aus PIKAS inklusiv (Bruch als Anteil, Darstellungen, Schwierigkeiten, Sprachspeicher-Pop-up). zuordnungen: primakom „Mogelpackung oder Sonderangebot?“ (Pop-up). programmieren: PIKAS digi „Formenmuster“ (Pop-up KV01).
+- Uhr lesen bleibt ohne Beleg. Details, Fehler der Quellen und Lizenzen: `MATHE_M5_OFFEN.md`.

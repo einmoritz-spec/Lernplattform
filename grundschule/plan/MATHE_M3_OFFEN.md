@@ -50,3 +50,7 @@ Quelle: PIKAS (pikas.dzlm.de), Lizenz CC BY-SA 4.0. Alle genutzten PDFs vollstä
 ## Blockierte Hosts (HTTP 403 vom Proxy)
 - pikas-digi.dzlm.de, pikas-mi.dzlm.de, mahiko.dzlm.de – Partnerseiten (Apps, Tangram-Modul, inklusives Material) nicht gelesen.
 - Nicht genutzt, obwohl erreichbar: Aufsatz „Geometrie mit Vierlingen“ (Carniel/Spiegel, Scan ohne Textebene, Zeitschriftenbeitrag mit unklarer Lizenz), Mathekartei-Karten (Aktivität 48, 50) und Kartei „Mathematik am Schulanfang“ (nur als Verweis genannt).
+
+## Nachtrag M5 (15.12.2026)
+- **geodreieck-zirkel:** primakom „Zeichnen im Geometrieunterricht“ eingearbeitet (Zeichengeräte mit Knackpunkten, Zeichenpapiere, Zeichenuhr als Pop-up). Geodreieck-Anleitung und Kreis bleiben ohne Beleg.
+- **vergroessern-parkette, umfang-flaeche:** auch in den neu freigegebenen DZLM-Seiten nichts Geeignetes (Gulliver-Einheit widersprüchlich) – unverändert. Siehe `MATHE_M5_OFFEN.md`.
