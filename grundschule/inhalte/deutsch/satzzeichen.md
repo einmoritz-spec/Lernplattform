@@ -20,12 +20,12 @@ In der Grundschule sind vor allem folgende Phänomene relevant:
 
 Es ist wichtig, geschriebene Texte hinsichtlich der Zeichensetzung zu erforschen und beim Vorlesen die wörtliche Rede immer durch geeignete Mittel zu verdeutlichen (z. B. Stimmgestaltung, verteilte Rollen).
 
-### Satzschlusszeichen [[gsg 106–109, 112–113]]
-Es gibt vier Satzarten. Sie sind unterschiedlich aufgebaut und haben verschiedene Satzschlusszeichen.
-- **Aussagesatz:** Der Aussagesatz endet mit einem **Punkt**. Am Ende eines Aussagesatzes senkt sich die Stimme. *Ich mache das Frühstück.*
-- **Fragesatz:** Der Fragesatz endet mit einem **Fragezeichen**. Am Ende eines Fragesatzes hebt sich die Stimme. *Wer möchte ein Ei?*
-- **Aufforderungssatz:** Er endet mit einem **Punkt**. Mit einem **Ausrufezeichen** endet er, wenn man etwas sehr bestimmt ausdrücken will. *Schau mal in den Briefkasten.* – *Hol jetzt sofort die Sonntagszeitung!*
-- **Ausrufesatz:** Der Ausrufesatz endet immer mit einem **Ausrufezeichen**. *Wie schnell die Zeit vergeht!*
+### Satzschlusszeichen
+Es gibt vier Satzarten. Sie sind unterschiedlich aufgebaut und haben verschiedene Satzschlusszeichen. [[gsg 106]]
+- **Aussagesatz:** Der Aussagesatz endet mit einem **Punkt**. Am Ende eines Aussagesatzes senkt sich die Stimme. *Ich mache das Frühstück.* [[gsg 106, 107]]
+- **Fragesatz:** Der Fragesatz endet mit einem **Fragezeichen**. Am Ende eines Fragesatzes hebt sich die Stimme. *Wer möchte ein Ei?* [[gsg 108, 109]]
+- **Aufforderungssatz:** Er endet mit einem **Punkt**. Mit einem **Ausrufezeichen** endet er, wenn man etwas sehr bestimmt ausdrücken will. *Schau mal in den Briefkasten.* – *Hol jetzt sofort die Sonntagszeitung!* [[gsg 112]]
+- **Ausrufesatz:** Der Ausrufesatz endet immer mit einem **Ausrufezeichen**. *Wie schnell die Zeit vergeht!* [[gsg 113]]
 
 Mehr dazu: [Satzarten](#/thema/deutsch/satzarten)
 

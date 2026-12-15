@@ -10,8 +10,8 @@ laender: th
 schlagworte: Oberfläche, Holzschutz, Ölen, Leinöl, Wachsen, Bienenwachs, Beizen, Lasieren, Lasur, Lackieren, Lack, Wasserbasis, Pinsel, Maserung, Selbstentzündung, Lappen, Lüften, Schleifen
 ---
 ## Sachinfo
-### Schleifen, Entgraten, Beschichten [[swk 22, 28–31, 33, 39, 41]]
-Die Handreichung fasst unter **Oberflächenbearbeitung** drei Arbeitsschritte zusammen: **schleifen, entgraten, beschichten**.
+### Schleifen, Entgraten, Beschichten
+Die Handreichung fasst unter **Oberflächenbearbeitung** drei Arbeitsschritte zusammen: **schleifen, entgraten, beschichten**. [[swk 28, 29]]
 
 | Arbeitsschritt | Werkzeuge/Material |
 |---|---|
@@ -19,11 +19,11 @@ Die Handreichung fasst unter **Oberflächenbearbeitung** drei Arbeitsschritte zu
 | entgraten | Feile, Ziehklinge |
 | beschichten | Pinsel für Farbe, Lappen für Wachs |
 
-- **Ziehklinge:** Entgratung von Kunststoffkanten und Rundungen. Hinweis: ständige Aufsicht und Extrabelehrung erforderlich. Lernende mit feinmotorischen Stärken dürfen unter Aufsicht das Entgraten der Kanten mit der Ziehklinge durchführen.
-- **Raspel:** Effektives Abtragen größerer Materialmengen, raue Oberfläche, die durch Feilen geglättet werden kann.
-- **Wasserrad:** Material wässern und trocknen (Gefäß oder Schwamm); Oberflächenbehandlung mit wasserlöslichem Lack, Pinsel, Unterlage.
-- **Labyrinth:** Leisten mit Beize beschichten (Pinsel, Beize, Schleifpapier). Bei Beize: Gefahrstoffverordnung beachten!
-- **Bildhalter aus Acrylglas:** durch Schleifen entgraten – Schleifpapier mit Körnung 480.
+- **Ziehklinge:** Entgratung von Kunststoffkanten und Rundungen. Hinweis: ständige Aufsicht und Extrabelehrung erforderlich. Lernende mit feinmotorischen Stärken dürfen unter Aufsicht das Entgraten der Kanten mit der Ziehklinge durchführen. [[swk 33, 41]]
+- **Raspel:** Effektives Abtragen größerer Materialmengen, raue Oberfläche, die durch Feilen geglättet werden kann. **Flachfeile Hieb 2:** Feilen von Rundungen oder Schrägen, Abtragen von überstehendem Material, Entgraten und Glätten. [[swk 39]]
+- **Wasserrad:** Flächen und Kanten schleifen (Schleifklotz, Schleifpapier); Material wässern und trocknen (Gefäß oder Schwamm); Oberflächenbehandlung mit wasserlöslichem Lack, Pinsel, Unterlage. [[swk 22]]
+- **Labyrinth:** Leisten mit Beize beschichten (Pinsel, Beize, Schleifpapier). Bei Beize: Gefahrstoffverordnung beachten! [[swk 30, 31]]
+- **Bildhalter aus Acrylglas:** durch Schleifen entgraten – Schleifpapier mit Körnung 480. [[swk 33]]
 
 ### Warum Holz behandelt wird
 Unbehandeltes Holz nimmt Feuchtigkeit und Schmutz auf, wird fleckig, kann quellen, reißen oder grau werden. Eine **Oberflächenbehandlung** schützt das Holz und macht Werkstücke **langlebiger** (BNE). Sie hebt außerdem die **Maserung** hervor oder gibt dem Werkstück Farbe. [[ohne Beleg]]
@@ -71,9 +71,10 @@ Holz bekommt zum Schluss einen **Schutz**: Öl, Wachs, Lasur oder Lack. Vorher w
 ### Wassertropfen-Test
 Ein Brett in Felder teilen: unbehandelt, geölt, gewachst, lasiert, lackiert. Nach dem Trocknen auf jedes Feld einen Wassertropfen setzen: Wo perlt er ab, wo zieht er ein? [[ohne Beleg]]
 
-### Stationenlernen: Oberflächenbearbeitung [[swk 28–29]]
-An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften von Holz und Kunststoffen. Prüfe, welche Arbeitsmittel besonders gut für welchen Werkstoff geeignet sind. Vervollständige die Tabelle.
-- **Station 4 – Oberflächenbearbeitung (schleifen, entgraten, beschichten):** Schleifpapier mit verschiedener Körnung; Feile, Raspel; Farbe, Wachs, Pinsel.
+### Stationenlernen: Oberflächenbearbeitung
+An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften von Holz und Kunststoffen. Prüfe, welche Arbeitsmittel besonders gut für welchen Werkstoff geeignet sind. Vervollständige die Tabelle. [[swk 29]]
+- **Station 4 – Oberflächenbearbeitung (schleifen, entgraten, beschichten):** Schleifpapier mit verschiedener Körnung; Feile, Raspel; Farbe, Wachs, Pinsel. [[swk 28]]
+- **Tabelle auf dem Arbeitsblatt:** schleifen (Schleifpapier grob, Schleifpapier fein), entgraten (Feile, Ziehklinge), beschichten (Pinsel für Farbe, Lappen für Wachs). [[swk 29]]
 
 Die anderen Stationen: [Sägen, Raspeln, Feilen, Schleifen](#/thema/werken/saegen-feilen-schleifen), [Bohren, Nageln, Schrauben, Leimen](#/thema/werken/bohren-nageln-leimen).
 

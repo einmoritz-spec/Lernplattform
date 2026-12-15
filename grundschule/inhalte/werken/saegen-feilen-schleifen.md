@@ -85,12 +85,12 @@ Drei Holzstücke mit Körnung 80, 120 und 180 schleifen und mit geschlossenen Au
 ### Säge auf Stoß oder Zug?
 Zahnform mit der Lupe betrachten und zeichnen: In welche Richtung „beißen“ die Zähne? [[ohne Beleg]]
 
-### Stationenlernen zu Werkstoffeigenschaften [[swk 28–29]]
-An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften von Holz und Kunststoffen. Prüfe, welche Arbeitsmittel besonders gut für welchen Werkstoff geeignet sind. Vervollständige die Tabelle.
-- **Station 1 – Trennbarkeit (sägen, schneiden, bohren):** Laubsäge, Puksäge, Feinsäge, Fuchsschwanz, Sägelade, Schraubstock; Schere, Handhebelschere, Handbohrer; Sperrholz, Vollholz, Acrylglas, Polystyrolschaumstoff. Für den Lehrenden: Tischbohrmaschine/Forstnerbohrer.
-- **Station 2 – Umformbarkeit (biegen):** Sperrholz, Vollholz, Acrylglas, Polystyrolschaumstoff. Für den Lehrenden: Warmverformungsgerät, Heißdrahtschneidegerät.
-- **Station 4 – Oberflächenbearbeitung (schleifen, entgraten, beschichten):** Schleifpapier mit verschiedener Körnung; Feile, Raspel; Farbe, Wachs, Pinsel.
-- **Tabelle auf dem Arbeitsblatt:** Arbeitsschritt – Werkzeuge/Material – geeignet für … – Bemerkung; Zeilen u. a. sägen (Feinsäge, Puksäge, Laubsäge), schleifen (Schleifpapier grob, Schleifpapier fein), entgraten (Feile, Ziehklinge).
+### Stationenlernen zu Werkstoffeigenschaften
+An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften von Holz und Kunststoffen. Prüfe, welche Arbeitsmittel besonders gut für welchen Werkstoff geeignet sind. Vervollständige die Tabelle. [[swk 29]]
+- **Station 1 – Trennbarkeit (sägen, schneiden, bohren):** Laubsäge, Puksäge, Feinsäge, Fuchsschwanz, Sägelade, Schraubstock; Schere, Handhebelschere, Handbohrer; Sperrholz, Vollholz, Acrylglas, Polystyrolschaumstoff. Für den Lehrenden: Tischbohrmaschine/Forstnerbohrer. [[swk 28]]
+- **Station 2 – Umformbarkeit (biegen):** Sperrholz, Vollholz, Acrylglas, Polystyrolschaumstoff. Für den Lehrenden: Warmverformungsgerät, Heißdrahtschneidegerät. [[swk 28]]
+- **Station 4 – Oberflächenbearbeitung (schleifen, entgraten, beschichten):** Schleifpapier mit verschiedener Körnung; Feile, Raspel; Farbe, Wachs, Pinsel. [[swk 28]]
+- **Tabelle auf dem Arbeitsblatt:** Arbeitsschritt – Werkzeuge/Material – geeignet für … – Bemerkung; Zeilen u. a. sägen (Feinsäge, Puksäge, Laubsäge), schneiden (Schere, Handhebelschere), bohren (Drillbohrer, Nagelbohrer), umformen (Heißdrahtschneidegerät, Warmverformungsgerät), schleifen (Schleifpapier grob, Schleifpapier fein), entgraten (Feile, Ziehklinge). [[swk 29]]
 
 Station 3 (Fügbarkeit) steht bei [Bohren, Nageln, Schrauben, Leimen](#/thema/werken/bohren-nageln-leimen).
 

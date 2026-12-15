@@ -14,17 +14,30 @@ Ein Satz besteht aus **Satzgliedern**. Ein Satzglied kann ein einzelnes Wort ode
 
 *Das Eichhörnchen | sammelt | im Herbst | viele Nüsse.* → *Im Herbst | sammelt | das Eichhörnchen | viele Nüsse.* [[gsg 85]]
 
-### Prädikat [[gsg 86–89]]
-Das **Prädikat** (Satzaussage) ist der wichtigste Teil des Satzes; mit ihm fragt man nach den anderen Satzgliedern. Es wird immer mit einem **Verb** gebildet und antwortet auf *Was tut jemand? Was geschieht?* Es **stimmt in Person und Zahl mit dem Subjekt überein** (*Mario und sein Hund verfolgen den Dieb*). Im **Aussagesatz** steht es immer an **zweiter Stelle** – auch wenn man umstellt. Ein **mehrteiliges Prädikat** bildet eine **Satzklammer**: ein Teil bleibt an zweiter Stelle, der andere rutscht ans Ende – im Perfekt (*hat … gelegen*), im Futur (*wird … wiederfinden*), im Passiv, mit Modalverben (*muss … finden*; *müssen, dürfen, können, mögen, sollen, wollen*) und bei trennbaren Verben (*zieht … hervor*).
+### Prädikat (Satzaussage)
+Das **Prädikat** ist der wichtigste Teil eines Satzes. Mit ihm fragt man nach den einzelnen Satzgliedern. Manche Prädikate verlangen nur eine Wer-Ergänzung, ein Subjekt (Satzgegenstand). Andere haben weitere Ergänzungen: *Mario schreibt. Mario schreibt seinem Opa. Mario schreibt seinem Opa einen Krimi.* [[gsg 86]]
 
-### Subjekt [[gsg 91]]
-Das **Subjekt** (Satzgegenstand) kann mit dem Prädikat schon einen vollständigen Satz bilden; man fragt mit **Wer oder was?** (*Der Astronaut trainiert.*). Es steht im 1. Fall und kann ein Nomen mit oder ohne Artikel, ein Nomen mit Adjektiv, ein Pronomen, eine Aufzählung oder ein Zahlwort sein. [[gsg 90]]
+Das Prädikat wird immer mit einem **Verb** gebildet. Es kann eine Handlung, einen Vorgang oder einen Zustand ausdrücken. Das Prädikat gibt Antworten auf die Fragen: *Was tut jemand? Was geschieht?* Das Prädikat **stimmt in Person und Singular und Plural mit dem Subjekt überein** (*Mario und sein Hund verfolgen den Dieb.*). [[gsg 87]]
 
-### Objekte [[gsg 92–99]]
-Oft brauchen Subjekt und Prädikat eine **Ergänzung**, ein **Objekt**. Das **Verb bestimmt**, ob, welche und wie viele Objekte nötig sind (*Nic bastelt.* – *Er braucht eine Säge.* – *Lisa leiht ihrem Freund eine Säge.*).
-- **Akkusativobjekt** (4. Fall): *Wen oder was?* – sehr häufig (*kaufen, treffen, loben*).
-- **Dativobjekt** (3. Fall): *Wem?* – bezeichnet meist Personen (*helfen, danken, gratulieren, gehören*).
-- **Genitivobjekt** (2. Fall): *Wessen?* – nur noch selten (*gedenken, bedürfen, sich erinnern*), oft ersetzt (*sich an etwas erinnern*).
+Das Prädikat steht im **Aussagesatz immer an der zweiten Stelle**, unabhängig von der Länge des Satzes. Auch wenn man Satzglieder umstellt oder verschiebt, bleibt das Prädikat immer an der zweiten Stelle stehen: *Zoe sucht ihre Katze unterm Bett. Unterm Bett sucht Zoe ihre Katze.* [[gsg 88]]
+
+Das Prädikat kann aus einem einzigen Wort bestehen (*Die Katze liegt unter dem Bett.*). Das Prädikat kann auch aus mehreren Teilen bestehen. Dann bleibt der eine Teil an der zweiten Stelle stehen. Der andere Teil rutscht an das Satzende. Man spricht dann von einer **Satzklammer**. Das mehrteilige Prädikat wird verwendet: im Perfekt (*Die Katze hat unter dem Bett gelegen.*), im Futur (*Zoe wird sicher ihre Katze wiederfinden.*), im Passiv (*Die Katze wird von Zoe gesucht.*), bei Modalverben (*Zoe muss ihre Katze unbedingt finden.*) und bei trennbaren Verben (*Zoe zieht ihre Katze unter dem Bett hervor.*). Es gibt sechs **Modalverben**: *müssen, dürfen, können, mögen, sollen, wollen*. [[gsg 89]]
+
+### Subjekt (Satzgegenstand)
+Das **Subjekt** ist ein Satzglied. Es kann zusammen mit dem Prädikat einen vollständigen Satz bilden. Nach dem Subjekt fragt man mit **wer oder was**: *Der Astronaut trainiert. Wer trainiert? → der Astronaut* [[gsg 90]]
+
+Ein Subjekt kann aus verschiedenen Wörtern oder einer Wortgruppe bestehen: Nomen mit Artikel (*Die Erde gehört zu den Planeten.*), Nomen ohne Artikel (*Planeten sind verschieden groß.*), Nomen mit Artikel und Adjektiv (*Der kleine Pluto …*), Pronomen (*Er gehört zu den Zwergplaneten.*), Aufzählung von Nomen (*Makemake, Ceres und Eris …*), Zahlwort (*Alle kreisen um die Sonne.*). Das Subjekt steht im **1. Fall (Nominativ)**. Je nach Bedeutung und Betonung steht es an verschiedenen Stellen. [[gsg 91]]
+
+### Objekte (Satzergänzungen)
+Oft reichen Subjekt und Prädikat für einen sinnvollen Satz nicht aus. Dann brauchen sie eine **Ergänzung**. Erst dann wirkt der Satz vollständig. Diese Ergänzungen nennt man **Objekte**. Das Prädikat bestimmt, ob, welche und wie viele Objekte notwendig sind, damit ein vollständiger Satz entsteht. Denn manche Verben verlangen kein Objekt (*Nic bastelt.*), nur ein Objekt (*Er braucht eine Säge.*) oder ein zweites Objekt (*Lisa leiht ihrem Freund eine Säge.*). Verben, die kein Objekt brauchen, sind zum Beispiel: *bellen, schlafen, laufen, blühen, leuchten, brennen, telefonieren, weinen, lesen, regnen*. [[gsg 92]]
+
+Das Objekt ist ein Satzglied. Es ergänzt das Subjekt und das Prädikat und gibt weitere Auskünfte. Zu einem Satz können ein oder mehrere Objekte gehören. Es gibt verschiedene Arten von Objekten. Je nach Verb stehen sie im 2. Fall (Genitiv), im 3. Fall (Dativ) oder im 4. Fall (Akkusativ). [[gsg 93]]
+- **Akkusativobjekt** (Satzergänzung im 4. Fall): wird in unserer Sprache häufig verwendet. Nach ihm fragt man mit **wen oder was** (*Ich kenne den Brezelbäcker. Wen kenne ich?*). Verben, die ein Akkusativobjekt verlangen, sind zum Beispiel: *besuchen, holen, kaufen, treffen, mieten, loben*; mit Präposition: *achten auf, sich freuen über, sich freuen auf, hoffen auf, sich kümmern um, denken an*. [[gsg 94, 95]]
+- **Dativobjekt** (Satzergänzung im 3. Fall): bezeichnet hauptsächlich Personen. Nach ihm fragt man mit **wem** (*Die Feuerwehr hilft Menschen und Tieren. Wem hilft die Feuerwehr?*). Verben, die ein Dativobjekt verlangen, sind zum Beispiel: *antworten, helfen, gratulieren, schaden, schmecken, verzeihen, gehören, nützen, danken*; mit Präposition: *sich freuen mit, fragen nach, sich fürchten vor*. [[gsg 96, 97]]
+- **Genitivobjekt** (Satzergänzung im 2. Fall): wird in unserer Sprache nur noch selten benutzt. Nach ihm fragt man mit **wessen** (*Meine Oma erinnert sich ihrer Schulzeit.*). Es gibt nur wenige Verben, die ein Genitivobjekt verlangen, zum Beispiel: *gedenken, bedürfen, sich erinnern, sich annehmen, sich enthalten, sich erbarmen, sich rühmen*. [[gsg 98]]
+- Das Genitivobjekt wird oft durch eine andere Satzbildung ersetzt, weil es altmodisch klingt (*Oma und Opa erinnern sich an ihre Jugendzeit. Opa denkt an seine erste Liebe.*). Der 2. Fall wird aber häufig verwendet, wenn es sich um Besitz oder Zugehörigkeit handelt; dann bezieht sich *wessen* nicht auf ein Verb, sondern auf ein Nomen (*Die große Liebe meines Opas ist Oma.*). [[gsg 99]]
+
+Alle Objekte können, je nachdem was man betonen will, an verschiedenen Stellen im Satz stehen. Ein Akkusativ- oder Dativobjekt kann – wie das Subjekt – aus Nomen mit oder ohne Artikel, Nomen mit Adjektiv, Pronomen, Aufzählung oder Zahlwort bestehen. [[gsg 94–97]]
 
 ### Adverbiale Bestimmungen [[gsg 101, 104]]
 Sie ergänzen Angaben über **Ort, Zeit, Grund** sowie **Art und Weise**; oft beginnen sie mit einer Präposition: [[gsg 100]]

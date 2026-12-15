@@ -10,11 +10,11 @@ laender: th
 schlagworte: Weben, Webrahmen, Kette, Kettfaden, Schuss, Schussfaden, Webnadel, Webkamm, Leinwandbindung, Stopfweben, Fach, Webstuhl, Muster, Streifen, Kartonwebrahmen
 ---
 ## Sachinfo
-### Weben im Fach Technik und Design (Österreich) [[oot 18, 22, 40, 47]]
+### Weben im Fach Technik und Design (Österreich)
 Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach **Technik und Design** in der **Volksschule** (entspricht der Grundschule); die **Schulstufe** entspricht der Klassenstufe.
-- **2. Schulstufe:** textile Flächen erkunden z.B. gewebte, gestrickte Flächen; mit jeweils geeigneten Materialien u. a. flechten und weben. Beispielhafte Bewertungskriterien: „gewebte, gestrickte Flächen erkennen“, „weben, flechten“.
-- **4. Schulstufe – Textile Flächen verarbeiten:** mit verschiedenen Materialien weben.
-- **Ausstattung:** Das Basispaket für 4 Unterrichtsjahre nennt 16 Webrahmen und 16 Webnadeln.
+- **2. Schulstufe:** textile Flächen erkunden z.B. gewebte, gestrickte Flächen; mit jeweils geeigneten Materialien u. a. flechten und weben. Beispielhafte Bewertungskriterien: „gewebte, gestrickte Flächen erkennen“, „weben, flechten“. [[oot 18, 40]]
+- **4. Schulstufe – Textile Flächen verarbeiten:** mit verschiedenen Materialien weben. [[oot 22]]
+- **Ausstattung:** Das Basispaket für 4 Unterrichtsjahre nennt 16 Webrahmen und 16 Webnadeln (Werkraum – Reinbereich). [[oot 47]]
 
 ### Wie ein Gewebe entsteht
 Ein **Gewebe** besteht aus zwei Fadensystemen, die sich rechtwinklig kreuzen: [[ohne Beleg]]
@@ -67,9 +67,9 @@ Die eingeschnittenen Streifen entsprechen der Kette, die eingewebten Papierstrei
 Ein grobes Gewebe ausfransen: Welche Fäden sind Kette, welche Schuss? (Kette läuft parallel zur festen Webkante.) [[ohne Beleg]]
 
 ## Unterrichtsideen
-### Aus der Handreichung [[oot 11, 31]]
-- **Papier weben und falten – Tiere** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten, Anwendungsbereich Spiele): Kleinmotorik kontrollieren und steuern, Papier erkunden, mit Papier weben, falten. Material: Papierstreifen, Klebstoff, Klebeband; Werkzeug: Schere; Verfahren: weben, falten, kleben.
-- **Papierwerkstatt, Station 3 „Papier verbinden/ weben“** (siehe Versuch „Papierweben“); die Quadrate werden am Ende auf Fotokarton (50 × 70 cm) zu einer Collage aufgeklebt (Gemeinschaftsarbeit). Alle Stationen bei [Papier – Herstellung, Sorten, Eigenschaften](#/thema/werken/papier-sorten).
+### Aus der Handreichung
+- **Papier weben und falten – Tiere** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten, Anwendungsbereich Spiele): Kleinmotorik kontrollieren und steuern, Papier erkunden, mit Papier weben, falten. Material: Papierstreifen, Klebstoff, Klebeband; Werkzeug: Schere; Verfahren: weben, falten, kleben. [[oot 11]]
+- **Papierwerkstatt, Station 3 „Papier verbinden/ weben“:** in ein Quadrat (10 × 10 cm) Streifen einschneiden (an der Oberkante einen Rand lassen), Papierstreifen einweben, Webfläche mit Papier hinterkleben und ev. eine Form ausschneiden (siehe Versuch „Papierweben“); die Quadrate werden am Ende auf Fotokarton (50 × 70 cm) zu einer Collage aufgeklebt (Gemeinschaftsarbeit). [[oot 31]] Alle Stationen bei [Papier – Herstellung, Sorten, Eigenschaften](#/thema/werken/papier-sorten).
 
 ### Weitere Ideen
 - **Kartonwebrahmen bauen** und ein kleines Webbild (Untersetzer, Puppenteppich) weben. [[ohne Beleg]]

@@ -15,8 +15,14 @@ schlagworte: Alphabet, Abc, nachschlagen, Wörterbuch, Grundform, Leitwort, Haup
 
 Alle 11 500 Wörter, die im Grundschulwörterbuch stehen, hat niemand im Kopf. Mit den Rechtschreibstrategien kann man sich bei sehr vielen Wörtern selbst herleiten, wie man sie richtig schreibt – aber **ohne Wörterbuch kommt man nicht aus**. Das Wichtigste an einem Wörterbuch ist, dass man sich beim Schreiben **immer selbst helfen** kann. Nur wer viel mit dem Wörterbuch arbeitet, wird ein **schneller Nachschlager** – wie beim Training im Sport. Das richtige Nachschlagen muss aber nicht nur geübt werden: Erst einmal muss man wissen, wie es geht. [[gwb 4]]
 
-### Nachschlagen und Kontrollieren [[gwb 204–205]]
-**Nachschlagen** ist die vierte der fünf Rechtschreibstrategien (Mitsprechen, Nachdenken, Merken, Nachschlagen, Kontrollieren). Beim **Kontrollieren** eigener Texte gehört es dazu: Wörter kennzeichnen, bei denen man unsicher ist, eine Strategie suchen – und im Wörterbuch nachschlagen (*das Känguru – die Kängurus*).
+### Nachschlagen und Kontrollieren
+**Nachschlagen** ist die vierte der fünf Rechtschreibstrategien (Mitsprechen, Nachdenken, Merken, Nachschlagen, Kontrollieren): Bist du unsicher, wie ein Wort geschrieben wird, hilft dir das Nachschlagen im Wörterbuch. Hier findest du alle wichtigen Wörter in korrekter Schreibweise. [[gwb 204]]
+
+**Kontrollieren:** Kontrolliere, was du geschrieben hast. Wenn du Fehler entdeckst, musst du die Wörter verbessern. [[gwb 205]]
+- Lies deinen Text nach dem Schreiben noch einmal genau durch. *Fehlt ein Buchstabe? Fehlt ein Wort? Fehlt ein Satzzeichen?* [[gwb 205]]
+- Decke den Text ab und kontrolliere Wort für Wort, auch rückwärts. *Fehlt ein Buchstabe? Stimmt die Reihenfolge der Buchstaben?* [[gwb 205]]
+- Kennzeichne die Wörter, bei denen du unsicher bist. Suche nach einer Strategie. *Ist das Wort ein Nomen? Kann ich das Wort verlängern? Kann ich das Wort zerlegen? Gibt es ein verwandtes Wort?* Schlage im Wörterbuch nach (*das Känguru – die Kängurus*). [[gwb 205]]
+- Fehler verbessern: Ergänze ausgelassene Buchstaben. Ergänze fehlende Wörter. Verbessere falsch geschriebene Wörter. Ergänze fehlende Satzzeichen. [[gwb 205]]
 
 ### So schlägst du nach [[gwb 5–7]]
 | Tipp | Beispiel |
@@ -37,9 +43,9 @@ Alle 11 500 Wörter, die im Grundschulwörterbuch stehen, hat niemand im Kopf. M
 ### Die Zeichen im Wörterbuch [[gwb 3]]
 - **→** Dieser Pfeil führt bei einigen Zeitwörtern zum **Grundwort**. Dort stehen die verschiedenen Formen (*abfahren → fahren*).
 - **|** Dieser Strich zeigt, wie ein Wort **getrennt** werden kann – wo möglich nach Sprechsilben (*Fens|ter*).
-- Eigene Zeichen markieren Wörter, die **sehr schwierig zu finden** sind, weil sie am Wortanfang anders ausgesprochen als geschrieben werden, und Wörter aus der **Umgangssprache**.
+- Eigene Zeichen markieren Wörter, die **sehr schwierig zu finden** sind, weil sie am Wortanfang anders ausgesprochen als geschrieben werden, und Wörter, die in der **Umgangssprache** häufig verwendet werden – ob man sie auch schreiben sollte, darüber kann man verschiedener Meinung sein.
 
-Hinten im Buch stehen außerdem die Rechtschreibstrategien, Merkwörter, „Sag es besser“ (Wortfelder), schwierige Verbformen und die Fachbegriffe.
+Hinten im Buch stehen außerdem die Rechtschreibstrategien, Merkwörter, „Sag es besser“ (Wortfelder), schwierige Verbformen, je ein Bildwörterbuch Englisch und Französisch und die Fachbegriffe.
 
 ### Im Unterricht
 Voraussetzung fürs Nachschlagen ist ein sicheres **Alphabet** (vorwärts und rückwärts, Vorgänger und Nachfolger von Buchstaben). Die **Leitwörter** oben auf der Seite zeigen das erste und letzte Wort der Seite und sparen Blättern. Digitale Wörterbücher helfen schnell, oft mit Vorlesefunktion; auch dort gilt: Grundform eingeben, Ergebnis prüfen – und man muss ungefähr wissen, wie das Wort beginnt. [[ohne Beleg]]
