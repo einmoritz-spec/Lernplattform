@@ -25,7 +25,7 @@ AB.dreBlatt = def => {
 /* ---------- Hilfen für die Aufgaben ---------- */
 const D = AB.DREH = {};
 /* Rechenpäckchen mit eigenen Aufgaben: „765 + 229“ (Ergebnis rechnet der Baustein), „30{3} + 309 = 612“ (Lücke mit Lösung) */
-D.p = (name, anw, zeilen, o = {}) => ({ name, typ: "paeckchen", d: { anw, aufbau: "zufall", art: "eigene", eigene: zeilen.join("\n"), n: zeilen.length, sp: o.sp ?? (zeilen.length > 5 ? 2 : 1), form: o.form || "linie", reihe: 0 } });
+D.p = (name, anw, zeilen, o = {}) => ({ name, typ: "paeckchen", d: { anw, aufbau: "zufall", art: "plus20", eigenAn: true, eigene: zeilen.join("\n"), n: zeilen.length, sp: o.sp ?? (zeilen.length > 5 ? 2 : 1), form: o.form || "linie", reihe: 0 } });
 /* schriftlich: Aufgaben als Zahlenlisten; Kommazahlen als Text („2,48“) – k Nachkommastellen, e Einheit */
 D.s = (name, anw, op, aufgaben, o = {}) => {
   const items = aufgaben.map(a0 => {

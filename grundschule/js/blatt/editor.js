@@ -496,7 +496,10 @@ function groesse() {
 }
 function migrieren(d) { // ältere Einträge (z, Lineatur „Blatt“) bleiben gültig
   d.frei ||= []; d.s.kopf ||= { name: true, datum: true };
-  for (const b of d.bs) if (!b.id) b.id = uid();
+  for (const b of d.bs) {
+    if (!b.id) b.id = uid();
+    if (b.typ === "paeckchen" && b.art === "eigene") { b.art = "plus20"; b.eigenAn = true; } // „Eigene Aufgaben“ ist jetzt ein Schalter
+  }
 }
 
 /* ---------- Kopf des Editors: eine Leiste fürs ganze Blatt, rechts nur der gewählte Baustein ---------- */
@@ -3065,15 +3068,20 @@ function elementDirekt(id, tr) {
   const g = gruppeVon(id, tr); if (g) { gruppeDirekt(id, g, tr); return; }
   const b = doc.bs.find(x => x.id === id); if (!b) return;
   const vlW = tr.info.meta?.z && b.eigen && B[b.typ]?.selbst ? b.items?.[tr.info.meta.z[0]]?.vl?.[selbstKey(b, tr.info.meta.z)] : null;
-  const info = tr.info.meta?.leer ? { ...tr.info, farbe: "#16202b" } : tr.info, alt = vlW != null ? String(vlW) : tr.info.meta?.leer ? "" : b.tx?.[tr.n]?.o === info.t ? b.tx[tr.n].t ?? info.t : info.t;
-  const p = rechteckIn(tr.rect), box = document.createElement("div");
+  const info = tr.info.meta?.leer ? { ...tr.info, farbe: "#16202b" } : tr.info, alt = tr.info.meta?.alt != null ? String(tr.info.meta.alt) : vlW != null ? String(vlW) : tr.info.meta?.leer ? "" : b.tx?.[tr.n]?.o === info.t ? b.tx[tr.n].t ?? info.t : info.t;
+  // eine Zahl aus mehreren Ziffern (schriftlich rechnen): das Feld liegt über der ganzen Zahl
+  let rect = tr.rect, ziffern = null;
+  if (tr.info.meta?.alt != null && tr.info.meta.z) { const st = stueckVon(id), key = JSON.stringify(tr.info.meta.z);
+    const ns = st ? st.r.tx.info.map((x, n) => x?.meta?.z && JSON.stringify(x.meta.z) === key ? n : -1).filter(n => n >= 0) : [];
+    const gr = ns.length > 1 ? gruppeRect(id, ns) : null; if (gr) { rect = gr; ziffern = ns; } }
+  const p = rechteckIn(rect), box = document.createElement("div");
   box.className = "ab-elinline";
   const fs = info.size * AB.PT * k;
   Object.assign(box.style, { left: p.left - 3 + "px", top: p.top + p.height / 2 - fs * .72 + "px", minWidth: p.width + 6 + "px" });
   box.innerHTML = `<span contenteditable="true" spellcheck="true" style="font-family:${info.fam},Andika;font-size:${fs}px;color:${info.farbe};${info.b ? (AB.ECHT(info.fam) ? "font-weight:700;" : "-webkit-text-stroke:" + (fs * .045) + "px " + info.farbe + ";") : ""}${info.i ? "font-style:italic;" : ""}${info.u ? "text-decoration:underline;" : ""}${info.m ? "background:#fff0a0;" : ""}">${esc(alt.trim())}</span>`;
   $("#abMitte").appendChild(box);
   const ce = box.firstElementChild;
-  elInline = { id, n: tr.n, info, box, ce, alt: alt.trim(), rect: tr.rect, warVl: vlW != null };
+  elInline = { id, n: tr.n, info, box, ce, alt: alt.trim(), rect: tr.rect, warVl: vlW != null, ziffern };
   elPos();
   ce.focus();
   cursorAnKlick(ce);
@@ -3094,7 +3102,7 @@ function elPos() {
   if (!elInline) return;
   if (elInline.gruppe) { const rr = gruppeRect(elInline.id, elInline.gruppe.ns); if (rr) { const p = rechteckIn(rr), fs = elInline.info.size * AB.PT * k; Object.assign(elInline.box.style, { left: p.left - 4 + "px", top: p.top - fs * .25 + "px" }); } return; }
   const el = $(`#abSeiten text[data-b="${CSS.escape(elInline.id)}"][data-ti="${elInline.n}"]`); if (!el) return;
-  const r = el.getBoundingClientRect(), p = rechteckIn(r), fs = elInline.info.size * AB.PT * k;
+  const r = (elInline.ziffern && gruppeRect(elInline.id, elInline.ziffern)) || el.getBoundingClientRect(), p = rechteckIn(r), fs = elInline.info.size * AB.PT * k;
   Object.assign(elInline.box.style, { left: p.left - 3 + "px", top: p.top + p.height / 2 - fs * .72 + "px", minWidth: p.width + 6 + "px" });
   elInline.rect = r;
 }
@@ -3118,18 +3126,23 @@ function elementZu(speichern) {
   const b = doc.bs.find(x => x.id === e.id); if (!b) return;
   // Zahl in einem Baustein mit Zusammenhang (Mauer, Haus …): die übrigen Zahlen rechnen sich mit
   if (e.info.meta?.z && B[b.typ]?.zahlEdit) {
-    const v = neu === "" ? null : +neu.replace(/\./g, "").replace(",", ".");
+    const v = neu === "" ? null : +neu.replace(/[\s.]/g, "").replace(",", ".");
     merken();
     const r = B[b.typ].zahlEdit(b, e.info.meta.z, v, { verdeckt: selbstVerdeckt });
     if (r === true) { b.tx && txAufraeumen(b); geaendert(true); if (b.eigen) zeigeEig(); return; }
     gesperrt({ rect: e.rect, info: e.info }, typeof r === "string" ? r : "So passt es nicht zu den anderen Zahlen – andere Zahl wählen"); return;
   }
   // Rechenaufgabe: Zahl ändern und die Lösung neu ausrechnen
+  if (e.info.meta?.aufgabe != null && B[b.typ]?.aufgabeSetzen) {
+    merken(); const r = B[b.typ].aufgabeSetzen(b, e.info.meta.aufgabe, neu, e.info.t);
+    if (r === true) { geaendert(true); return; }
+    gesperrt({ rect: e.rect, info: e.info }, typeof r === "string" ? r : "So lässt sich die Aufgabe nicht ausrechnen"); return;
+  }
   if (e.info.meta?.aufgabe != null && b.items?.[e.info.meta.aufgabe]) {
     const it = b.items[e.info.meta.aufgabe], teil = e.info.t.trim();
-    const tNeu = it.t.includes(teil) ? it.t.replace(teil, neu) : null, l = tNeu ? AB.loeseAufgabe(tNeu) : null;
+    const tNeu = it.t.includes(teil) ? it.t.replace(teil, neu) : null, l = tNeu ? (B[b.typ]?.loeseAufgabe || AB.loeseAufgabe)(tNeu) : null;
     if (l == null) { gesperrt({ rect: e.rect, info: e.info }, "So lässt sich die Aufgabe nicht ausrechnen"); return; }
-    merken(); it.t = tNeu; it.l = [l]; geaendert(true); return;
+    merken(); it.t = tNeu; it.l = Array.isArray(l) ? l : [l]; geaendert(true); return;
   }
   merken();
   b.tx ||= {};

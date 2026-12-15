@@ -31,6 +31,18 @@ function rsAufgabe(d) {
   }
   return { a: 34, b: 28, minus: false, st: "schritt" };
 }
+/* eigene oder auf dem Blatt geänderte Aufgabe: Strategie wie eingestellt (Ergänzen nur beim Minus) */
+function rsEigen(d, zs, op) {
+  if (zs.length !== 2 || (op !== "+" && op !== "−")) return "Am Rechenstrich nur Plus und Minus mit zwei Zahlen";
+  const [a, b] = zs, minus = op === "−";
+  if (!(a > 0 && b > 0)) return "Bitte Zahlen größer als 0";
+  if (minus && a <= b) return "Beim Minus muss die erste Zahl größer sein";
+  if (a > 100000 || b > 100000) return "Höchstens 100 000";
+  let st = d.strategie === "gemischt" ? wahl(minus ? ["schritt", "ergaenzen", "hilfs"] : ["schritt", "hilfs"]) : d.strategie || "schritt";
+  if (st === "ergaenzen" && !minus) st = "schritt";
+  if (st === "hilfs" && b % 10 === 0) st = "schritt";
+  return { a, b, minus, st };
+}
 /* Sprünge einer Aufgabe: Startzahl, Sprünge (mit Vorzeichen), Ziel */
 function rsSpruenge(it, st = it.st) {
   const { a, b, minus } = it, sp = [];
@@ -82,9 +94,16 @@ baustein("rechenstrich", {
     { t: "wahl", k: "strategie", l: "Strategie (Lösung)", o: [["schritt", "Schrittweise"], ["ergaenzen", "Ergänzen"], ["hilfs", "Hilfsaufgabe"], ["gemischt", "Gemischt"]], gen: true },
     { t: "wahl", k: "bis", l: "Zahlenraum", o: [["100", "bis 100"], ["1000", "bis 1000"]], gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true }, { t: "wuerfel" }],
+  aufgabeSetzen(d, i, neu) { const a = AB.leseAufgabe(neu); if (!a) return "Bitte so schreiben: 34 + 28"; const it = rsEigen(d, a.zs, a.op); if (typeof it === "string") return it; d.items[i] = it; return true; },
+  eigen: {
+    titel: "Eigene Aufgaben schreiben", modusK: "modus", ohne: ["n", "bis"],
+    felder: [{ k: "eigRs", l: "Eigene Aufgaben", z: 4, beispiel: "34 + 28\n72 − 35\n56 + 39", platzhalter: "je Zeile eine Aufgabe" }],
+    hinweis: d => d.modus === "wege" ? "Plus oder Minus, höchstens drei Aufgaben" : "Plus oder Minus",
+    apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigRs)) { const a = AB.leseAufgabe(z0), it = a && rsEigen(d, a.zs, a.op); if (it && typeof it !== "string") ok.push(it); else fehl.push(z0); } d.items = d.modus === "wege" ? ok.slice(0, 3) : ok; return fehl; },
+  },
   gen(d) { d.items = Array.from({ length: d.modus === "wege" ? Math.min(d.n, 3) : d.n }, () => rsAufgabe(d)); if (!d.anw || Object.values(RS_ANW).includes(d.anw)) d.anw = RS_ANW[d.modus] || RS_ANW.leer; },
   render(d, c) {
-    if (!d.items || d.items.length !== (d.modus === "wege" ? Math.min(d.n, 3) : d.n)) this.gen(d);
+    if (!d.items || (!d.eigenAn && d.items.length !== (d.modus === "wege" ? Math.min(d.n, 3) : d.n))) this.gen(d);
     const o = { fam: c.fam, size: c.size };
     let y = 0, svg = ""; const br = [];
     d.items.forEach((it, i) => {
@@ -98,7 +117,7 @@ baustein("rechenstrich", {
         svg += g(y + 7, s.svg); y += 7 + s.h + 4;
       } else if (d.modus === "wege") {
         const aufg = `${zahl(it.a)} ${op} ${zahl(it.b)} = `;
-        svg += txt(8, y + 4.6, aufg, o); svg += antwort(8 + txtBreite(aufg, o) + 1, y + 5.2, 16, c.loes ? zahl(j.erg) : null, c);
+        AB.txMeta({ frei: true, aufgabe: i }); svg += txt(8, y + 4.6, aufg, o); AB.txMeta(null); svg += antwort(8 + txtBreite(aufg, o) + 1, y + 5.2, 16, c.loes ? zahl(j.erg) : null, c);
         y += 8;
         const zweit = it.minus ? (it.st === "ergaenzen" ? "schritt" : "ergaenzen") : (it.st === "hilfs" ? "schritt" : "hilfs");
         [[it.st, "Weg 1"], [zweit, "Weg 2"]].forEach(([st, lab]) => {
@@ -109,7 +128,7 @@ baustein("rechenstrich", {
         y += 3;
       } else {
         const aufg = `${zahl(it.a)} ${op} ${zahl(it.b)} = `;
-        svg += txt(8, y + 4.6, aufg, o); svg += antwort(8 + txtBreite(aufg, o) + 1, y + 5.2, 16, c.loes ? zahl(j.erg) : null, c);
+        AB.txMeta({ frei: true, aufgabe: i }); svg += txt(8, y + 4.6, aufg, o); AB.txMeta(null); svg += antwort(8 + txtBreite(aufg, o) + 1, y + 5.2, 16, c.loes ? zahl(j.erg) : null, c);
         const s = rsStrich(c.w, j, { zeige: c.loes, fam: c.fam, size: c.size, farbe: L, nurLoes: true });
         svg += g(y + 5, s.svg); y += 5 + s.h + 3;
       }
@@ -264,14 +283,28 @@ baustein("daten", {
     { t: "wahl", k: "max", l: "Höchstens je Kategorie", o: [["5", "5"], ["10", "10"], ["20", "20"]], gen: true, wenn: d => d.modus !== "umfrage" },
     { t: "an", k: "fragen", l: "Fragen zum Auswerten", wenn: d => d.modus !== "lesen" }, { t: "wuerfel", wenn: d => d.modus !== "umfrage" }],
   gen(d) { datenGen(d); if (!d.anw || Object.values(DATEN_ANW).includes(d.anw)) d.anw = DATEN_ANW[d.modus] || DATEN_ANW.strichliste; },
+  eigen: {
+    titel: "Eigene Daten eintragen", modusK: "modus", modi: ["strichliste", "diagramm", "lesen"], ohne: ["thema", "kategorien", "max"],
+    felder: [{ k: "eigDaten", l: "Antworten und Anzahlen", z: 6, beispiel: "Apfel 7\nBanane 4\nErdbeere 9\nMango 3", platzhalter: "z. B. Apfel 7" }],
+    extra: [{ t: "text", k: "eigFrage", l: "Frage", platzhalter: "Welches Obst essen die Kinder am liebsten?" }, { t: "text", k: "eigWer", l: "Gezählt wurden", platzhalter: "Kinder" }],
+    hinweis: "2 bis 6 Antworten, je höchstens 25",
+    apply(d) {
+      const fehl = [], kat = [], werte = [];
+      for (const z0 of AB.eLesen.eZeilen(d.eigDaten)) { const m = z0.match(/^(.+?)[\s:=–-]+(\d+)$/); if (!m || +m[2] > 25 || kat.length >= 6) fehl.push(z0); else { kat.push(m[1].trim()); werte.push(+m[2]); } }
+      if (kat.length >= 2) { d.kat = kat; d.werte = werte; } else if (!fehl.length) fehl.push("mindestens zwei Zeilen");
+      if (d.eigFrage == null) d.eigFrage = "Welches Obst essen die Kinder am liebsten?";
+      return fehl;
+    },
+  },
   render(d, c) {
-    if (!d.werte || d.werte.length !== Math.min(+d.kategorien || 4, (DATEN.find(x => x.id === d.thema) || DATEN[0]).kat.length)) datenGen(d);
-    const t = DATEN.find(x => x.id === d.thema) || DATEN[0], o = { fam: c.fam, size: c.size };
+    const eig = d.eigenAn && d.modus !== "umfrage" && d.kat?.length >= 2;
+    if (!eig && (!d.werte || d.werte.length !== Math.min(+d.kategorien || 4, (DATEN.find(x => x.id === d.thema) || DATEN[0]).kat.length))) datenGen(d);
+    const t0 = DATEN.find(x => x.id === d.thema) || DATEN[0], t = eig ? { frage: d.eigFrage || "", wer: (d.eigWer || "").trim() || "Kinder" } : t0, o = { fam: c.fam, size: c.size };
     let y = 0, svg = ""; const br = [];
     const umfrage = d.modus === "umfrage", kat = umfrage ? Array(+d.kategorien || 4).fill("") : d.kat, werte = umfrage ? kat.map(() => null) : d.werte;
     // Frage der Umfrage
     if (umfrage) { const lw = txtBreite("Unsere Frage:", { ...o, b: true }) + 3, Lz = linien(c, 1, c.w - lw); svg += g(y, Lz.svg, lw) + txt(0, y + Lz.grund[0], "Unsere Frage:", { ...o, b: true }); y += Lz.h + 3; }
-    else { const s = satz([{ t: t.frage, b: true }], { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += s.svg; y += s.h + 2; }
+    else if (t.frage) { const s = satz([{ t: t.frage, b: true }], { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += s.svg; y += s.h + 2; }
     // Tabelle (Strichliste/Anzahl)
     if (d.modus !== "lesen") {
       const sp = [Math.min(46, c.w * .35), Math.min(60, c.w * .4), 22], zh = 9, x0 = 0, cols = [["Antwort", sp[0]], ["Strichliste", sp[1]], ["Anzahl", sp[2]]];
@@ -288,7 +321,7 @@ baustein("daten", {
     }
     // Diagramm
     if (d.modus !== "strichliste" || umfrage) {
-      const D = diagrammSvg(c, kat.map(k => k || ""), werte, { leer: d.modus !== "lesen", loes: c.loes, skalaMax: umfrage ? 12 : (+d.max || 10) });
+      const D = diagrammSvg(c, kat.map(k => k || ""), werte, { leer: d.modus !== "lesen", loes: c.loes, skalaMax: umfrage ? 12 : eig ? 0 : (+d.max || 10) });
       svg += g(y, D.svg); y += D.h + 4; br.push(y - 1);
     }
     // Fragen
