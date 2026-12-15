@@ -755,7 +755,8 @@ baustein("beschriften", {
   render(d, c) {
     kurzLin(d);
     const o = { fam: c.fam, size: c.size }, P = pktVon(d), eigen = d.bildart === "eigen", ratio = eigen ? (d.ratio || .75) : .8, art = kurzArt(d, c);
-    let ih = Math.min(105, c.w * (ratio > 1 ? .6 : .5) / ratio), iw = ih * ratio;   // breite Bilder (Szenen) dürfen größer sein if (iw > c.w - 80) { iw = Math.max(30, c.w - 80); ih = iw / ratio; }
+    let ih = Math.min(105, c.w * (ratio > 1 ? .6 : .5) / ratio), iw = ih * ratio;   // breite Bilder (Szenen) dürfen größer sein
+    if (iw > c.w - 90) { iw = Math.max(30, c.w - 90); ih = iw / ratio; }   // Platz für die Schreiblinien links und rechts
     const ix = (c.w - iw) / 2, lw = (c.w - iw) / 2 - 7, nm = d.modus === "nummern";
     let svg = "";
     if (!eigen) svg += g(ix, 0, PFLANZE(iw, ih));

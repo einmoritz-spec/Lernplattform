@@ -135,7 +135,7 @@ function regelKasten(r, c, o = {}) {
 AB.regelKasten = regelKasten;
 
 /* Stellung des Merkkastens: "" aus · "oben" über der Aufgabe · "neben" rechts daneben (ältere Blätter: regel: true = oben) */
-const merkPos = b => b.merk != null ? b.merk : b.regel ? "oben" : "";
+const merkPos = b => { if (b.merk == null && b.regel === true) b.merk = "oben"; return b.merk || ""; };   // ältere Blätter (regel: true) zeigen im Feld „Über der Aufgabe“
 /* Bausteine, deren Lösung in der schmaleren Spalte sonst abgeschnitten würde, bekommen daneben eine zweite Schreibzeile */
 const NEBEN_D = { satzglieder: d => d.modus === "umstellen" && (d.zl || 1) < 2 ? { ...d, zl: 2 } : d };
 const NEBEN_MIN = 140;  // mm: schmaler als das, lieber über der Aufgabe als eine zu enge Spalte
