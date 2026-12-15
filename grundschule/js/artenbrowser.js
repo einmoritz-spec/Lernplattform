@@ -183,6 +183,9 @@ function init(el) {
       const i = liste.indexOf(Zs.akt), n = liste[(i + s + liste.length) % liste.length]; zeige(n);
     }
     el._blaettern = blaettern; el._zu = () => zeige(null);
+    el._oeffne = id => { const a = basisListe.find(x => x.id === id); if (!a) return false;
+      Zs.gruppe = eineGruppe ? "" : a.gruppe; Zs.unter = ""; Zs.q = ""; Zs.lr.clear(); Zs.kern = false; Zs.farbe.clear(); such.value = "";
+      alles(); zeige(a); el.scrollIntoView({ block: "start", behavior: "smooth" }); return true; };
     function alles() { zeichneNav(); zeichneChips(); zeichneRaster(); zeichneWahl(); if (Zs.akt && !liste.includes(Zs.akt)) zeige(null); else zeichneDetail(); }
     alles();
 
@@ -259,6 +262,13 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); e.stopImmediatePropagation(); el._blaettern(e.key === "ArrowRight" ? 1 : -1); }
   else if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); el._zu(); }
 }, true);
+
+/* [[art …]]-Links im Text: Steckbrief im Browser derselben Seite öffnen, sonst zur Übersicht */
+document.addEventListener("click", e => {
+  const l = e.target.closest?.("a.art-link"); if (!l || e.ctrlKey || e.metaKey) return;
+  const el = [...document.querySelectorAll(".artenbrowser")].find(x => x._oeffne);
+  if (el && el._oeffne(l.dataset.art)) e.preventDefault();
+});
 
 new MutationObserver(m => {
   for (const x of m) for (const n of x.addedNodes) if (n.nodeType === 1) {

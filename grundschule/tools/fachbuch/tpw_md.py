@@ -94,6 +94,16 @@ LR = {"S": "Teich/See", "F": "Bach/Fluss", "M": "Meer"}
 NAME_FIX = {"Berg-Sandglöckchena": "Berg-Sandglöckchen"}
 
 
+DATEIEN = ["saeugetiere", "voegel", "amphibien", "fische", "wirbellose", "insekten", "pflanzen", "blumen"]
+
+
+def datei(a):
+    """Eine Datei je Gruppe; Insekten/Spinnen und Blumen eigene Dateien (sonst zu lang)."""
+    if a["gruppe"] == "Wirbellose" and a["seite"] >= 210: return "insekten"
+    if a["gruppe"] == "Pflanzen" and a["kopf"] == "Blumen": return "blumen"
+    return ORDNER[a["gruppe"]]
+
+
 def name_sauber(n):
     n = NAME_FIX.get(n, n)
     return re.sub(r"(\w)-([a-zäöü])", r"\1\2", n)  # Zeilenumbruch im Namen („Sumpf-schildkröte“)
@@ -157,7 +167,7 @@ def block(a):
 def main():
     roh = json.loads(Path("/tmp/tpw_roh.json").read_text(encoding="utf-8"))
     ziel = ROOT / "inhalte" / "arten" / "tpw"; ziel.mkdir(parents=True, exist_ok=True)
-    for g, o in ORDNER.items():
+    for o in DATEIEN:
         p = ziel / f"{o}.md"
         fertig = {}
         if p.exists():
@@ -166,7 +176,7 @@ def main():
             for b in re.findall(r":::steckbrief .*?\n:::", p.read_text(encoding="utf-8"), re.S):
                 if "\nstand: fertig" in b:
                     fertig[re.search(r"\nid: (\S+)", b).group(1)] = b
-        l = [a for a in roh if a["gruppe"] == g]
+        l = [a for a in roh if datei(a) == o]; g = l[0]["gruppe"]
         kopf = f"<!-- Artporträts aus Gretler, Tiere und Pflanzen am Wasser (tpw), Gruppe {g}: {len(l)} Arten. Erzeugt mit tools/fachbuch/tpw_md.py; Einträge mit stand: fertig sind von Hand ausgearbeitet und bleiben beim Neu-Erzeugen erhalten. -->\n\n"
         p.write_text(kopf + "\n\n".join(fertig.get(a["id"]) or block(a) for a in l) + "\n", encoding="utf-8")
         print(p.name, len(l), "Arten,", sum(1 for a in l if name_sauber(a["name"]) in KERN), "Kernarten")
