@@ -225,3 +225,22 @@ body.ab-dunkel .ds-vs-seite svg image{filter:brightness(.66) contrast(1.282) hue
 body.ab-dunkel .ds-start-bild:not(.leer .ds-start-bild){background:#262626}
 body.ab-dunkel .ds-start-k:not(.leer) .ds-start-bild svg{filter:invert(1) hue-rotate(180deg) contrast(.78) brightness(1.36)}
 @media (max-width:900px){.ds-start-raster{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Übernehmen: Bildersätze und Wortschätze */
+.ds-inhalt-kopf .ds-ue-knopf{margin-left:auto;flex:none;height:28px;font-size:12.5px}
+.ds-spalte input.fehler{background:#fdecea;color:#c0392b;box-shadow:inset 0 0 0 1px #e8a39b}
+.ds-uebernahme{position:fixed;z-index:40;width:340px;max-height:min(520px,70vh);display:flex;flex-direction:column;background:var(--karte);border-radius:14px;box-shadow:0 12px 40px rgba(30,38,51,.22);padding:10px}
+.ds-uebernahme input{width:100%;border:1px solid var(--linie);border-radius:8px;padding:7px 9px;font:600 14px Nunito;color:var(--tinte);background:var(--karte);outline:0;margin-bottom:6px}
+.ds-uebernahme input:focus{border-color:var(--akzent)}
+.ds-ue-liste{overflow:auto;scrollbar-width:thin;scrollbar-color:var(--linie) transparent;padding-right:2px}
+.ds-ue-liste h4{margin:10px 4px 4px;font:700 12px Nunito;color:var(--grau)}
+.ds-ue-liste h4:first-child{margin-top:2px}
+.ds-ue-kopf{width:100%;display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;font:700 13.5px Nunito;color:var(--tinte);text-align:left}
+.ds-ue-kopf:hover{background:var(--flaeche)}
+.ds-ue-kopf::before{content:"";width:6px;height:6px;border-right:1.6px solid var(--hell);border-bottom:1.6px solid var(--hell);transform:rotate(-45deg);transition:transform .15s;margin-right:3px;flex:none}
+.ds-ue-gruppe.offen>.ds-ue-kopf::before,.ds-ue-gruppe.treffer>.ds-ue-kopf::before{transform:rotate(45deg)}
+.ds-ue-kopf small,.ds-ue-inhalt small{margin-left:auto;font:600 11.5px Nunito;color:var(--hell)}
+.ds-ue-inhalt{display:none;padding:2px 0 4px 18px}
+.ds-ue-gruppe.offen>.ds-ue-inhalt,.ds-ue-gruppe.treffer>.ds-ue-inhalt{display:block}
+.ds-ue-inhalt button{width:100%;display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;font:600 13px Nunito;color:var(--tinte);text-align:left}
+.ds-ue-inhalt button:hover{background:var(--akzent-hell);color:var(--akzent)}
