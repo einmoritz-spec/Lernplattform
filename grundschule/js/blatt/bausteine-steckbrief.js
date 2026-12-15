@@ -392,7 +392,9 @@ function kTabelle(rows, W, fs, P, stil) {
         const hh = z.h + e;
         for (const ce of z.cells) s += ce.m.zeichne(x + ce.x, y, hh, z.h);
         if (z.cells.length > 1) s += S.linie(x + z.cells[1].x - gut / 2, y + hh * .14, x + z.cells[1].x - gut / 2, y + hh * .86, { farbe: KLINIE, d: .2 });
-        y += hh; s += S.linie(x, y, x + W, y, { farbe: KLINIE, d: .22 });
+        y += hh;
+        /* Trennlinie nur zwischen ausgefüllten Feldern – bei Schreibzeilen trennen die Zeilen selbst, eine zweite Linie stört */
+        if (!z.cells.every(ce => ce.r.leer)) s += S.linie(x, y, x + W, y, { farbe: KLINIE, d: .22 });
       });
       return s;
     },
@@ -507,7 +509,11 @@ function kSeite(cards, G, P) {
 }
 function kSeiteFertig(cards, G, P, fs, pl, bau, drs) {
   if (!G.quer && G.ps > 1 && pl.length > 1 && pl.every(p => p.ok) && P.modus !== "ohnefoto") {
-    const ph = Math.min(Math.min(...pl.map(p => p.budget)), Math.max(...pl.map(p => p.nat))), pl2 = cards.map((cd, i) => bau(cd, fs, drs[i], undefined, ph));
+    /* gleiche Fotohöhe je Reihe (nebeneinander stehende Karten), damit freier Platz dem Foto zugutekommt statt Lücken */
+    const reihe = i => G.ps === 4 ? Math.floor(i / 2) : 0, pl2 = cards.map((cd, i) => {
+      const r = pl.filter((_, j) => reihe(j) === reihe(i));
+      return bau(cd, fs, drs[i], undefined, Math.min(Math.min(...r.map(p => p.budget)), Math.max(...r.map(p => p.nat))));
+    });
     if (pl2.every(p => p.ok)) pl = pl2;
   }
   if (G.quer && pl.length > 1 && pl.every(p => p.ok)) {
