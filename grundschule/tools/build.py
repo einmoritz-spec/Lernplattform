@@ -89,6 +89,9 @@ def quelle(m):
     """[[lkb 23]] / [[wf 12–13]] = Buch S., [[mat 1.2]] = Material im Materialband, [[mat wkk:1]] = Material eines anderen Werks."""
     art, ref = m.group(1), m.group(2).strip()
     werke = _werke()
+    for w in werke.values():   # Angaben für den Knopf „Quellen“ (APA) – Details: tools/quellen_pruefen.py
+        if not w.get("apa"):
+            FEHLER.append(f"literatur.json {w['id']}: Feld „apa“ fehlt (Quellen-Knopf, siehe plan/FACHBUCH_VORGEHEN.md)")
     if art == "mat":
         if ":" in ref:
             wid, nr = ref.split(":", 1)
@@ -748,6 +751,10 @@ def baue_zeitschriften(themen_ids):
                     a["themen"] = liste(z[7:])
                 elif z.startswith("material:"):
                     a["material"] = z[9:].strip()
+                elif z.startswith("autor:"):   # für das APA-Verzeichnis; „-“ = Beitrag ohne Autor:in
+                    a["autor"] = z[6:].strip()
+                elif z.startswith("druck:"):   # gedruckte Seiten, falls sie von „seite“/„bis“ abweichen (z. B. 25–27)
+                    a["druck"] = z[6:].strip()
                 elif z.strip():
                     text.append(z.strip())
             a["text"] = inline(" ".join(text))
@@ -833,6 +840,13 @@ def main():
         for a in h["artikel"]:
             if a["seite"] in voll.get(h["id"], ()):
                 a["voll"] = 1
+                vt = json.loads((daten / "volltext" / h["id"] / f"{a['seite']}.json").read_text(encoding="utf-8"))
+                if not a.get("autor") and vt.get("autor"):
+                    a["autor"] = vt["autor"]
+                if vt.get("untertitel"):
+                    a["ut"] = vt["untertitel"]
+            if not a.get("autor"):
+                FEHLER.append(f"{h['id']} S. {a['seite']} „{a['titel'][:30]}“: Autor:in fehlt (für APA; „autor: -“ wenn ohne)")
     (daten / "zeitschriften.json").write_text(json.dumps(hefte, ensure_ascii=False), encoding="utf-8")
     print("Hefte:", len(hefte), "Artikel:", sum(len(h["artikel"]) for h in hefte))
     (daten / "lehrplaene.json").write_text(json.dumps(lehrplaene, ensure_ascii=False), encoding="utf-8")

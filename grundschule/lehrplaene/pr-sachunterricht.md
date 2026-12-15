@@ -2,6 +2,11 @@
 land: pr
 fach: sachunterricht
 stand: Gesellschaft für Didaktik des Sachunterrichts (GDSU, Hrsg.): Perspektivrahmen Sachunterricht. Vollständig überarbeitete und erweiterte Ausgabe. Bad Heilbrunn: Klinkhardt 2013
+apa_hrsg: Gesellschaft für Didaktik des Sachunterrichts (Hrsg.)
+apa_jahr: 2013
+apa_titel: Perspektivrahmen Sachunterricht
+apa_zusatz: vollständig überarbeitete und erweiterte Ausgabe
+apa_verlag: Klinkhardt
 
 ## Grundlagen
 ### Konzeption | Kap. 1: Die Konzeption des Perspektivrahmens

@@ -2,6 +2,11 @@
 land: kmk
 fach: deutsch
 stand: Kultusministerkonferenz: Bildungsstandards für das Fach Deutsch Primarbereich (Beschluss vom 15.10.2004, i.d.F. vom 23.06.2022)
+apa_hrsg: Kultusministerkonferenz
+apa_jahr: 2022
+apa_titel: Bildungsstandards für das Fach Deutsch Primarbereich
+apa_zusatz: Beschluss der Kultusministerkonferenz vom 15.10.2004, i. d. F. vom 23.06.2022
+apa_url: https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Deutsch.pdf
 
 ## Grundlagen
 ### Beitrag des Faches | Abschnitt 1: Der Beitrag des Faches Deutsch zur Bildung

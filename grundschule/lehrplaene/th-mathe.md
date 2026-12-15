@@ -4,6 +4,10 @@ fach: mathe
 stand: Thüringer Lehrplan für die Grundschule Mathematik 2026 (in Kraft ab 2026/27 für das 1. Schulbesuchsjahr und Kl. 3, ab 2027/28 für das 2. Schulbesuchsjahr und Kl. 4)
 url: https://www.schulportal-thueringen.de/lehrplaene
 fassung: 2026
+apa_hrsg: Thüringer Ministerium für Bildung, Wissenschaft und Kultur
+apa_jahr: 2026
+apa_titel: Lehrplan für die Grundschule – Mathematik
+apa_url: https://www.schulportal-thueringen.de/lehrplaene
 
 ## Grundlagen
 ### Kompetenzentwicklung im Fach

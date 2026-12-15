@@ -26,6 +26,8 @@ python3 tools/build.py
 
 Das Skript prüft auch, ob jeder Lehrplan-Verweis existiert – und bricht ab, wenn in einem Abschnitt eine Zwischenüberschrift, ein Listenpunkt oder ein Absatz doppelt vorkommt. Neue Inhalte immer in die vorhandenen Unterpunkte einarbeiten, nie unten anhängen.
 
+**Quellen (APA):** Der Knopf „Quellen“ unten auf jeder Themenseite baut mit `js/apa.js` das Literaturverzeichnis des Themas (Fachliteratur, Zeitschriftenbeiträge, Lehrpläne des gewählten Landes, Perspektivrahmen, Bildungsstandards). Bei jeder neuen Quelle die APA-Angaben mitliefern (siehe `plan/FACHBUCH_VORGEHEN.md`, Abschnitt „Quellen-Knopf“) und danach `python3 tools/quellen_pruefen.py` laufen lassen.
+
 ### Perspektivrahmen Sachunterricht
 `lehrplaene/pr-sachunterricht.md` (`land: pr`) wird wie ein Lehrplan angezeigt (vierter Punkt in der Unterleiste, unabhängig vom Bundesland). Erzeugt aus dem PDF mit `tools/perspektivrahmen.py` (Textblöcke) und `tools/perspektivrahmen_md.py` (Markdown). Verweise von Themen: Kürzel `pr-…` in `tools/zuordnung.py` (Dict `PR`), Abschnitt „Perspektivrahmen“ auf der Themenseite. Plan: `plan/PERSPEKTIVRAHMEN_PLAN.md`.
 

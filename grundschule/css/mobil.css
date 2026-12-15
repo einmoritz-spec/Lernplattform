@@ -302,3 +302,8 @@ html.reiter-eng body.start:not(.gescrollt) .m-fach{color:#fff}
   .fach-karte h2{font-size:15.5px}
 }
 @media (hover:none){.fw-knopf{width:30px;height:40px}}
+@media (max-width:700px){
+  .quellen-box .mat-kopf{flex-wrap:nowrap}
+  .quellen-box .mat-kopf b{flex-basis:auto;font-size:14px}
+  .apa-liste{padding:14px 16px 18px;font-size:15px}
+}
