@@ -19,7 +19,7 @@ blatt({ s: 101, titel: "Wetter-Silbenrätsel (S. 101)", bereich: "Sprache unters
     zeilen: 6, text: "Ge|wit|ter\nHa|gel\nWol|ken|bruch\nBlitz|eis\nSon|nen|schein\nHit|ze|wel|le" } },
 ] });
 blatt({ s: 83, titel: "Noch mehr Theater (S. 83)", bereich: "Sprache untersuchen", thema: "wortfamilien", aufgaben: [
-  { name: "Noch mehr Theater", typ: "markieren", d: { anw: "In diesen Buchstabenreihen haben sich fünf Begriffe versteckt, die zum Theater gehören. Findest du sie? Kreise sie ein.", art: "rahmen", liste: true,
+  { name: "Noch mehr Theater", typ: "markieren", d: { lhAus: true, anw: "In diesen Buchstabenreihen haben sich fünf Begriffe versteckt, die zum Theater gehören. Findest du sie? Kreise sie ein.", art: "rahmen", liste: true,
     text: "HISNRUHWTOMITEWERPF[MASKE]LODA\nBRUSOPSCHNELSI[VORHANG]HOPMNOM\nGELK[PUBLIKUM]AMIDREISÖLZTZIWORE\nLEEWIKENDORE[BÜHNE]SSOTROPBNISOW\nMUSDREOJOGUEORISMALIW[ROLLE]ESRTB" } },
 ] });
 
@@ -40,17 +40,17 @@ blatt({ s: 73, titel: "Rätselkamm (S. 73)", bereich: "Sprache untersuchen", the
 
 /* ---------- Rechtschreiben ---------- */
 blatt({ s: 37, titel: "Buchstaben vertauscht (S. 37)", bereich: "Rechtschreiben", thema: "rechtschreibstrategien", aufgaben: [
-  { name: "Buchstaben vertauscht", typ: "tabelle", d: { anw: "Erkennst du, wie diese Nomen richtig lauten? Ein Tipp: Nur die Vokale sind am falschen Platz.", ...TAB,
+  { name: "Buchstaben vertauscht", typ: "tabelle", d: { lhAus: true, anw: "Erkennst du, wie diese Nomen richtig lauten? Ein Tipp: Nur die Vokale sind am falschen Platz.", ...TAB,
     zellen: [["BERNI", "[Birne]"], ["POLIT", "[Pilot]"], ["TESSA", "[Tasse]"], ["NEDUL", "[Nudel]"], ["LEMPA", "[Lampe]"], ["GIMMU", "[Gummi]"]], zl: 6, sp: 2 } },
   { name: "Selbst noch mehr", typ: "aufgabe", d: { anw: "Findest du selbst noch mehr Wörter, die du nach diesem Muster verwandeln kannst?", z: 2, loesung: "" } },
 ] });
 blatt({ s: 101, t: "b", titel: "Regengedicht (S. 101)", bereich: "Rechtschreiben", thema: "rechtschreibstrategien", aufgaben: [
-  { name: "Regengedicht", typ: "markieren", d: { anw: "In dieses Gedicht haben sich genau fünf falsche Buchstaben eingeschlichen. Wenn du sie einkreist und hintereinander liest, erfährst du, was sich jetzt jeder wünscht.", art: "kreis", liste: true, trenn: "zeile",
+  { name: "Regengedicht", typ: "markieren", d: { lhAus: true, anw: "In dieses Gedicht haben sich genau fünf falsche Buchstaben eingeschlichen. Wenn du sie einkreist und hintereinander liest, erfährst du, was sich jetzt jeder wünscht.", art: "kreis", liste: true, trenn: "zeile",
     text: "ES REGNET, ES REGN[S]ET,\nES REGNET SEIN[O]EN LAUF,\nUN[N]D WENN’S GENUG GEREGN[N]ET HAT,\nDANN HÖRT ES WIEDER AUF[E]." } },
   { name: "Lösungswort", typ: "aufgabe", d: { anw: "", z: 1, loesung: "Sonne" } },
 ] });
 blatt({ s: 89, titel: "Gedicht versteckt (S. 89)", bereich: "Rechtschreiben", thema: "rechtschreibstrategien", aufgaben: [
-  { name: "Gedicht versteckt", typ: "text", d: { anw: "Ordne die Buchstaben richtig zu Wörtern. Dann kannst du ein Gedicht über ein Krokodil lesen.",
+  { name: "Gedicht versteckt", typ: "text", d: { lhAus: true, anw: "Ordne die Buchstaben richtig zu Wörtern. Dann kannst du ein Gedicht über ein Krokodil lesen.",
     text: "MIT TE NAU FDERE LBE\nSC HW IM MTEI NKR OKO DIL,\nWAC KELTM ITDE MSC HWA NZE,\nWE ISSNIC HT, WA SESW ILL.\nGE HNS IEN ICHT IN SWA SSER,\nHAL TENSIES ICHLI NKS,\nDEN NSOE INKR OK ODIL\nISTE INGE FÄHR LICHDI NGS." } },
   { name: "Gedicht aufschreiben", typ: "aufgabe", d: { anw: "", z: 8, loesung: "Mitten auf der Elbe schwimmt ein Krokodil, wackelt mit dem Schwanze, weiß nicht, was es will. Gehn Sie nicht ins Wasser, halten Sie sich links, denn so ein Krokodil ist ein gefährlich Dings." } },
 ] });
