@@ -376,6 +376,8 @@ function konj(v) {
   const inf = v[0], er = v[1];
   if (/eln$/.test(inf) && er === inf.slice(0, -1) + "t") { const b = inf.slice(0, -1); return [b.slice(0, -2) + "le", b + "st", b + "t", inf, b + "t", inf]; }
   if (/ern$/.test(inf) && er === inf.slice(0, -1) + "t") { const b = inf.slice(0, -1); return [b + "e", b + "st", b + "t", inf, b + "t", inf]; }
+  const MODAL = { dürfen: "darf", können: "kann", mögen: "mag", müssen: "muss", sollen: "soll", wollen: "will", wissen: "weiß" };
+  if (MODAL[inf]) { const m = MODAL[inf], st = inf.slice(0, -2); return [m, m + (/[sß]$/.test(m) ? "t" : "st"), m, inf, st + "t", inf]; }
   if (inf === "basteln") return ["bastle", "bastelst", "bastelt", "basteln", "bastelt", "basteln"];
   if (inf === "klettern") return ["klettere", "kletterst", "klettert", "klettern", "klettert", "klettern"];
   const stamm = inf.slice(0, -2), reg = er === stamm + "t" || er === stamm + "et";

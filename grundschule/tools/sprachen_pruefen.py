@@ -20,7 +20,14 @@ for f in glob.glob("js/blatt/sprachen-neu*.js"):
     for z in open(f, encoding="utf8").read().split("\n"):
         t = z.split("|")
         if len(t) == 13: wb.setdefault(norm(t[0]), set()).update(NEU)
-saetze = lambda x: [s for s in ([x] if "{" in x else []) + re.split(r"(?<=[.?!])\s+", norm(x.replace("\\n", " "))) if s]
+ORDNUNG = re.compile(r"^(Fall|Vergleichsstufe|Vergangenheitsform|Vergangenheit|Steigerungsstufe|Person|Stelle)\b")
+def teilen(x):
+    l = []
+    for t in re.split(r"(?<=[.?!])\s+", x):
+        if l and re.search(r"\d\.$", l[-1]) and ORDNUNG.match(t): l[-1] += " " + t
+        else: l.append(t)
+    return l
+saetze = lambda x: [s for s in ([x] if "{" in x else []) + teilen(norm(x.replace("\\n", " "))) if s]
 texte = set()
 for f in glob.glob("js/blatt/*.js") + glob.glob("js/blatt/bwgs/*.js"):
     if "sprachen" in f: continue
@@ -68,7 +75,7 @@ try:
             b = await p.chromium.launch(); pg = await b.new_page()
             await pg.goto("http://localhost:8799/grundschule/index.html#/arbeitsblatt"); await pg.wait_for_timeout(3000)
             texte = await pg.evaluate(JS)
-            r = await pg.evaluate("""(T)=>{ const out={}; for(const t of T){ if(/^Lea hat/.test(t)) continue; for(const s of t.replace(/\\s+/g,' ').trim().split(/(?<=[.?!])\\s+/)){ const w=AB.SPRACHEN.map(x=>x[0]).filter(c=>{const u=AB.uebersetze(s,c); return !u||!u.voll;}); if(w.length) out[s]=w; } } return out; }""", texte)
+            r = await pg.evaluate("""(T)=>{ const out={}; for(const t of T){ if(/^Lea hat/.test(t)) continue; for(const s of t.replace(/\\s+/g,' ').trim().split(/(?<=[.?!])\\s+/).reduce((l,x)=>{ if(l.length&&/\\d\\.$/.test(l[l.length-1])&&/^(Fall|Vergleichsstufe|Vergangenheitsform|Vergangenheit|Steigerungsstufe|Person|Stelle)\\b/.test(x)) l[l.length-1]+=' '+x; else l.push(x); return l; },[])){ const w=AB.SPRACHEN.map(x=>x[0]).filter(c=>{const u=AB.uebersetze(s,c); return !u||!u.voll;}); if(w.length) out[s]=w; } } return out; }""", texte)
             await b.close(); return r
     for s, w in asyncio.run(lauf()).items(): fehlt.setdefault(s, w)
     srv.terminate()

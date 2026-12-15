@@ -133,6 +133,15 @@ const VERBEN_MEHR = [
   ["wenden", "wendet", "wendete", "hat", "gewendet", 1], ["hängen", "hängt", "hängte", "hat", "gehängt", 1], ["kleiden", "kleidet", "kleidete", "hat", "gekleidet", 1], ["reisen", "reist", "reiste", "ist", "gereist", 1],
   ["wandern", "wandert", "wanderte", "ist", "gewandert", 1], ["landen", "landet", "landete", "ist", "gelandet", 1], ["folgen", "folgt", "folgte", "ist", "gefolgt", 1], ["rutschen", "rutscht", "rutschte", "ist", "gerutscht", 1],
   ["stolpern", "stolpert", "stolperte", "ist", "gestolpert", 1], ["joggen", "joggt", "joggte", "ist", "gejoggt", 1], ["segeln", "segelt", "segelte", "ist", "gesegelt", 1], ["passieren", "passiert", "passierte", "ist", "passiert", 1],
+  /* ergänzt aus Duden Grundschulwörterbuch S. 216–222 („Schwierige Verbformen“) */
+  ["befehlen", "befiehlt", "befahl", "hat", "befohlen", 0], ["betrügen", "betrügt", "betrog", "hat", "betrogen", 0], ["biegen", "biegt", "bog", "hat", "gebogen", 0], ["dürfen", "darf", "durfte", "hat", "gedurft", 0],
+  ["empfangen", "empfängt", "empfing", "hat", "empfangen", 0], ["empfehlen", "empfiehlt", "empfahl", "hat", "empfohlen", 0], ["empfinden", "empfindet", "empfand", "hat", "empfunden", 0], ["erschrecken", "erschrickt", "erschrak", "ist", "erschrocken", 0],
+  ["gelten", "gilt", "galt", "hat", "gegolten", 0], ["gleiten", "gleitet", "glitt", "ist", "geglitten", 0], ["kneifen", "kneift", "kniff", "hat", "gekniffen", 0], ["können", "kann", "konnte", "hat", "gekonnt", 0],
+  ["melken", "melkt", "molk", "hat", "gemolken", 0], ["mögen", "mag", "mochte", "hat", "gemocht", 0], ["müssen", "muss", "musste", "hat", "gemusst", 0], ["reiben", "reibt", "rieb", "hat", "gerieben", 0],
+  ["ringen", "ringt", "rang", "hat", "gerungen", 0], ["saugen", "saugt", "saugte", "hat", "gesaugt", 1], ["schleifen", "schleift", "schliff", "hat", "geschliffen", 0], ["schlingen", "schlingt", "schlang", "hat", "geschlungen", 0],
+  ["schwellen", "schwillt", "schwoll", "ist", "geschwollen", 0], ["schwören", "schwört", "schwor", "hat", "geschworen", 0], ["sollen", "soll", "sollte", "hat", "gesollt", 0], ["sprießen", "sprießt", "spross", "ist", "gesprossen", 0],
+  ["stinken", "stinkt", "stank", "hat", "gestunken", 0], ["vergleichen", "vergleicht", "verglich", "hat", "verglichen", 0], ["verschwinden", "verschwindet", "verschwand", "ist", "verschwunden", 0], ["verzeihen", "verzeiht", "verzieh", "hat", "verziehen", 0],
+  ["weichen", "weicht", "wich", "ist", "gewichen", 0], ["wollen", "will", "wollte", "hat", "gewollt", 0], ["fechten", "ficht", "focht", "hat", "gefochten", 0],
 ];
 const V_ALLE = { ...Object.fromEntries(VERBEN_MEHR.map(v => [v[0], v])), ...V };
 /* du-Formen, die sich nicht aus der er-Form ableiten lassen (Stamm auf -t ohne zusätzliches -t) */
@@ -380,14 +389,20 @@ const WORTFELDER = {
   lachen: ["kichern", "grinsen", "lächeln", "schmunzeln", "prusten", "glucksen", "strahlen"],
   machen: ["bauen", "basteln", "malen", "kochen", "backen", "schreiben", "reparieren", "herstellen", "erledigen"],
 };
-function wortfeldGen(d) { const ws = WORTFELDER[d.wort] || []; d.wahl = mischen(ws).slice(0, d.strahlen || 8); }
+/* Wortfelder aus dem Duden Grundschulwörterbuch (wortfelder-daten.js); die eigene kleine Liste oben nur, wenn das Buch ausgeblendet ist */
+const WF_GWB = () => AB.quelleAus?.("gwb") ? [] : AB.WORTFELDER_GWB || [];
+const wfWoerter = (k, alle) => { const r = WF_GWB().find(x => x[0] === k); return r ? r[1].filter((w, i) => alle || r[4][i] === "1") : WORTFELDER[k] || []; };
+const wfGruppen = () => { const l = WF_GWB(); if (!l.length) return [["Wortfelder", Object.keys(WORTFELDER).map(k => [k, k])]];
+  return ["Verben", "Adjektive", "Nomen", "Zeit und Häufigkeit"].map(g => [g, l.filter(r => r[3] === g).map(r => [r[0], r[0]])]).filter(g => g[1].length); };
+function wortfeldGen(d) { const ws = wfWoerter(d.wort, d.wfAlle); d.wahl = mischen(ws).slice(0, d.strahlen || 8); }
 baustein("wortfeld", {
   name: "Wortfeld", kat: "deutsch", such: "wortfeld wortigel treffende verben sagen gehen sehen wortschatz schreiben",
   ic: "M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8",
   neu: () => ({ anw: "Finde Wörter, die besser passen.", wort: "sagen", strahlen: 8, vorgeben: false }),
   anw: "Finde Wörter, die besser passen.",
-  f: [{ t: "wahl", k: "wort", l: "Wortfeld", o: Object.keys(WORTFELDER).map(k => [k, k]), gen: true },
-    { t: "zahl", k: "strahlen", l: "Strahlen", min: 4, max: 12, gen: true }, { t: "an", k: "vorgeben", l: "Wörter zur Auswahl zeigen" }, { t: "wuerfel" }],
+  f: [{ t: "katwahl", k: "wort", l: "Wortfeld", get o() { return wfGruppen(); }, gen: true },
+    { t: "zahl", k: "strahlen", l: "Strahlen", min: 4, max: 12, gen: true },
+    { t: "an", k: "wfAlle", l: "Auch seltene Wörter", gen: true, wenn: () => WF_GWB().length > 0 }, { t: "an", k: "vorgeben", l: "Wörter zur Auswahl zeigen" }, { t: "wuerfel" }],
   eigen: {
     ohne: ["wort", "strahlen"],
     felder: [{ k: "eigenWF", l: "Wort in der Mitte, darunter die Wörter (je Zeile eins)", z: 8, platzhalter: "sagen", beispiel: "sagen\nrufen\nflüstern\nfragen\nantworten\nschreien\nerzählen\nmurmeln" }],
@@ -410,7 +425,7 @@ baustein("wortfeld", {
     }
     svg += `<ellipse cx="${r2(cx)}" cy="${r2(cy)}" rx="${r2(ew / 2)}" ry="7" fill="#fff8de" stroke="#e0a400" stroke-width=".5"/>` + txt(cx, cy + 1.8, wort, { ...o, b: true, anchor: "mitte" });
     let h = H + 4;
-    if (d.vorgeben) { const andere = mischen(Object.entries(WORTFELDER).filter(([k]) => k !== wort).flatMap(([, w]) => w)).slice(0, 3); const kk = kaertchen(mischen([...d.wahl, ...andere]), h + 1, c); svg += kk.svg; h += kk.h + 1; }
+    if (d.vorgeben) { const andere = mischen((WF_GWB().length ? WF_GWB().map(r => [r[0], wfWoerter(r[0])]) : Object.entries(WORTFELDER)).filter(([k]) => k !== wort).flatMap(([, w]) => w).filter(w => !d.wahl.includes(w))).slice(0, 3); const kk = kaertchen(mischen([...d.wahl, ...andere]), h + 1, c); svg += kk.svg; h += kk.h + 1; }
     return { h, svg, br: [h] };
   },
 });
