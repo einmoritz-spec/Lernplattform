@@ -11,19 +11,20 @@ schlagworte: Obst, Apfel, Birne, Kirsche, Obstbaum, Hochstamm, Spindel, Unterlag
 ---
 ## Sachinfo
 ### Obstbäume und Schule [[lkb 97–98]]
-Für Unterricht, der auf Anschauung und Erprobung setzt, und für fächerübergreifende Projekte gibt es **kaum etwas Besseres als Obstbäume**. Kinder mögen sie wegen der Früchte. Das motiviert für viele Vorhaben in verschiedenen Fächern. Häufig setzt eine Abschlussklasse einen **Jahrgangsbaum** auf das Schulgelände, meist einen Obstbaum.
+Für Unterricht, der auf Authentizität und Anschauung setzt, für naturwissenschaftliche Arbeitsweisen und für fächerübergreifende Projekte gibt es **kaum etwas Besseres als Obstbäume**; sind sie gut erreichbar, führt kein Weg an ihnen vorbei. Kinder mögen sie wegen der Früchte. Das motiviert für viele Vorhaben in verschiedenen Fächern. Häufig setzt eine Abschlussklasse einen **Jahrgangsbaum** auf das Schulgelände, meist einen Obstbaum – wie Herr von Ribbeck sorgt sie so für nachfolgende Generationen vor. Je nach Absicht und Platz pflanzt man Hochstämme (auf einer Obstwiese) oder Spindeln, und zwar bewährte, robuste, schulgeeignete Sorten, die zum Klima am Standort passen.
 - Tafeläpfel werden vermarktet oder im Schulkiosk als kostenlose Ergänzung zum Pausenbrot angeboten.
 - Im Herbst gibt es Erntefeste, bei denen Apfelsaft aus dem Streuobstanbau gekeltert und ausgeschenkt wird.
-- Beim Schulbasar oder Weihnachtsmarkt werden Gelees, Marmeladen, Nüsse oder Trockenfrüchte verkauft.
+- Beim Schulbasar oder Weihnachtsmarkt werden Gelees, Marmeladen, Nüsse oder Trockenfrüchte verkauft und bringen Geld in die Schul- oder Schulgartenkasse.
 - Bei der Sortenwahl bedenken: Fällt die Haupternte in die **Sommerferien**, kann niemand ernten.
 
 ### Große und kleine Obstbäume
 Bei der Anlage fragt man zuerst: Wann kann ich mit einem nennenswerten Ertrag rechnen? [[lkb 98]]
 - **Spindelbüsche** sind bis 3 m hohe Obstbäume auf **schwach wachsenden Unterlagen**, die in ihrer Form an eine Spindel erinnern. Erste Erträge kommen 2 bis 3 Jahre nach der Pflanzung. Im Erwerbsobstbau und im kleinen Hausgarten spielen sie die wichtigste Rolle. [[lkb 98]]
-- **Hochstämme** stehen auf **stark wachsenden Unterlagen**. Die erste, bescheidene Ernte kommt frühestens nach 10 Jahren. Sie werden bevorzugt auf einer Obstwiese gepflanzt. [[lkb 98]]
-- Für die ersten Schritte im Schulgarten empfiehlt das Buch ein **Bäumchen auf schwach wachsender Unterlage**: Es blüht eventuell schon ein Jahr nach der Pflanzung und ist für Beobachtungen leicht zugänglich. Für kleinere Kirschbäume (Pflanzabstand ab 4 m) wird die Unterlage GiSelA 5 empfohlen, Ertrag nach etwa 5 Jahren. [[lkb 98]]
+- **Hochstämme** stehen auf **stark wachsenden Unterlagen**. Die erste, bescheidene Ernte kommt frühestens nach 10 Jahren, bis dahin gibt es höchstens einen Apfel zum Kosten. Sie werden bevorzugt auf einer Obstwiese gepflanzt. [[lkb 97–98]]
+- Im Erwerbsobstbau haben sich trotz des höheren Pflegeaufwands kleinwüchsige Bäume durchgesetzt; weil Sorten „Moden“ unterliegen, ist ihre kurze Lebensdauer eher ein Vorteil. [[lkb 98]]
+- Für die ersten Schritte im Schulgarten („Fangen Sie klein und überschaubar an“) empfiehlt das Buch ein **Bäumchen auf schwach wachsender Unterlage**: Es blüht eventuell schon ein Jahr nach der Pflanzung und ist für Beobachtungen leicht zugänglich. Für kleinere Kirschbäume (Pflanzabstand ab 4 m) wird die Unterlage GiSelA 5 empfohlen, Ertrag nach etwa 5 Jahren. [[lkb 98]]
 
-| | Schwach wachsende Unterlage (z. B. M9) | Stark wachsende Unterlage |
+| | Schwach wachsende Unterlage (z. B. M9) | Stark wachsende Unterlage (z. B. A2 oder Sämling) |
 |---|---|---|
 | Bewirtschaftung | eher intensiv | eher extensiv |
 | Erster Ertrag nach | 2 bis 3 Jahren | 10 Jahren |
@@ -41,24 +42,41 @@ Bei der Anlage fragt man zuerst: Wann kann ich mit einem nennenswerten Ertrag re
 - Damit die Sortenwahl keine Einzelentscheidung wird, kann eine **Apfelverkostung** stattfinden. [[mat 4.15]] Im Lerngarten des Buches war die Sorte „Rubinola“ der klare Favorit.
 - Im Schulgarten ohne Pflanzenschutzmittel eignen sich vor allem Sorten, die **wenig anfällig für Pilzkrankheiten** sind. [[lkb 99]]
 
-### Einen Obstbaum pflanzen [[lkb 99–101]]
-Pflanzzeit ist in der Regel der **Herbst**. Die Bäume bilden vor dem Austrieb im Frühling schon Faserwurzeln und wachsen schneller an. Die Anleitung gilt für **wurzelnackte** Bäume aus Baumschule oder Versand. Containerpflanzen gibt es ganzjährig, sie sind deutlich teurer. [[mat 4.16]]
-- Den Bewuchs entfernen und mit dem Spaten das **Pflanzloch** ausheben (für eine Spindel 50 cm Durchmesser und 50 cm Tiefe). Die Wurzeln dürfen nicht anstoßen oder umknicken. Die Sohle mit der Grabegabel lockern.
-- Der Baum soll etwa so tief sitzen wie in der Baumschule. Die **Veredelungsstelle** liegt etwa eine Handbreit (10 bis 15 cm) über dem Boden.
-- Beschädigte Wurzeln so abschneiden, dass die Schnittfläche nach unten zeigt.
-- Den **Baumpfahl** etwa 15 cm vom Stamm entfernt setzen, idealerweise in **Hauptwindrichtung**, also westlich. Den Baum dazu kurz herausnehmen und den Pfahl mit schwerem Hammer oder Pfahlramme einschlagen.
-- Eine Person hält den Baum, die andere füllt Pflanzerde zwischen die Wurzeln und rüttelt dabei etwas am Baum. Die Erde antreten, damit die Wurzeln Bodenschluss bekommen.
-- Einen **Gießrand** formen und mit etwa 20 l Wasser angießen.
-- Den Baum etwa eine Handbreit unter den Verzweigungen mit **Kokosschnur** (ca. 2 m) am Pfahl anbinden: mehrfach in Form einer Acht um Stamm und Pfahl, verknoten und mit Nagel oder Krampe am Pfahl sichern.
-- Als Letztes folgt der **Pflanzschnitt**.
+**Schulgartengeeignete Obstsorten (Auswahl)** – S = Sortenschutz [[lkb 100]]
 
-### Obstbäume schneiden [[lkb 100]]
-Nach dem Pflanzschnitt wird die Krone in den nächsten Jahren aufgebaut: vor jedem Laubaustrieb ein **Erziehungsschnitt**, später ein **Ertragsschnitt**. Gute Anleitungen gibt es in Fachbüchern, oder man sucht fachmännische Unterstützung. Geschnitten wird im Spätwinter oder Vorfrühling bei Temperaturen über 4 °C. [[mat 4.17]]
-- Beim Schnitt muss man in die Zukunft schauen: An waagerechten oder leicht aufwärts wachsenden einjährigen Zweigen entstehen Kurztriebe, an deren Enden sich ab Sommer die Blütenknospen für das nächste Frühjahr bilden. Bis dort Äpfel hängen, dauert es etwa 1½ Jahre.
-- Einjährige Zweige sind am dünnsten, haben hellere Rinde und eine Endknospe. Zweijährige sind dicker und dunkler. Am Übergang zum nächsten Jahrgang sitzen „Ringelchen“, die Narben der Knospenschuppen.
-- **Einkürzen:** etwa 2 mm über einer Knospe, leicht schräg von der Knospe abfallend.
-- **Einen Zweig wegschneiden:** Die Klinge nahe am Ast führen, es bleibt ein kleiner Wulst (Astring), der schnell überwächst.
-- **Einen Ast absägen:** in drei Schritten, damit die Rinde am Stamm unverletzt bleibt.
+| Sorte | Ernte / Genussreife | Bemerkung | Befruchtersorte |
+|---|---|---|---|
+| Apfel James Grieve | Aug. / Aug.–Sept. | Sommerferien? | Klarapfel |
+| Klarapfel | Juli | Sommerferien? | James Grieve |
+| Apfel Pinova (S) | Okt. / Okt.–Jan. | wenig anfällig | Pilot |
+| Apfel Topaz (S) | Sept. / Sept.–Jan. | wenig anfällig | Rubinola |
+| Apfel Rubinola (S) | Sept. / Sept.–Jan. | wenig anfällig | Pinova |
+| Birne Conference | Sept. / Sept.–Dez. | | Vereinsdechant |
+| Birne Harrow Sweet | Sept. / Sept.–Okt. | wenig anfällig | Conference |
+| Birne Vereinsdechant | Sept. / Sept.–Okt. | | Conference |
+| Kirsche Burlat | 1.–2. Kirschwoche (ca. Mitte Mai) | madenfrei, Problem: Vögel | Hedelfinger |
+| Kirsche Celeste (S) | 3. Kirschwoche (ca. Anfang Juni) | meist madenfrei | selbstfruchtbar |
+
+### Einen Obstbaum pflanzen
+Pflanzzeit ist in der Regel der **Herbst**. Die Bäume bilden vor dem Austrieb im Frühling schon Faserwurzeln und wachsen schneller an. Die Anleitung gilt für **wurzelnackte** Bäume aus Baumschule oder Versand. Containerpflanzen gibt es ganzjährig, sie sind deutlich teurer. [[lkb 99]] [[mat 4.16]]
+- Den Bewuchs entfernen und mit dem Spaten das **Pflanzloch** ausheben (für eine Spindel 50 cm Durchmesser und 50 cm Tiefe [[mat 4.16]]). Die Wurzeln dürfen nicht anstoßen oder umknicken. Die Sohle mit der Grabegabel lockern. [[lkb 99]]
+- Der Baum soll etwa so tief sitzen wie in der Baumschule. Die **Veredelungsstelle** liegt etwa eine Handbreit (10 bis 15 cm) über dem Boden. [[lkb 99]] [[mat 4.16]]
+- Abgeknickte oder beschädigte Wurzeln mit einer scharfen Schere so abschneiden, dass die Schnittfläche nach unten zeigt. [[lkb 99]]
+- Den **Baumpfahl** etwa 15 cm vom Stamm entfernt setzen, idealerweise in **Hauptwindrichtung**, also westlich. Den Baum dazu kurz herausnehmen und den Pfahl mit schwerem Hammer oder Pfahlramme einschlagen; eine Stehleiter hilft, damit der Hammerkopf flach auftrifft. [[lkb 99]]
+- Eine Person hält den Baum, die andere füllt Pflanzerde zwischen die Wurzeln und rüttelt dabei etwas am Baum. Die Erde antreten, damit die Wurzeln Bodenschluss bekommen. [[lkb 99–100]]
+- Einen **Gießrand** formen und mit etwa 20 l Wasser angießen. [[lkb 100]]
+- Den Baum etwa eine Handbreit unter den Verzweigungen mit **Kokosschnur** (ca. 2 m) am Pfahl anbinden: mehrfach in Form einer Acht um Stamm und Pfahl, verknoten und mit Nagel oder Krampe am Pfahl sichern, damit die Befestigung nicht nach unten rutscht. [[lkb 100]]
+- Als Letztes folgt der **Pflanzschnitt**: Beim Hochstamm werden alle Kronentriebe auf ein Außenauge zurückgeschnitten, der Konkurrenztrieb der Stammverlängerung entfernt und die Leittriebe gleich lang geschnitten („Saftwaage“); die Wurzel wird um ein Drittel eingekürzt, zum Pflanzen Gartenerde verwendet und oben Komposterde aufgebracht. [[lkb 101]]
+
+### Obstbäume schneiden
+Nach dem Pflanzschnitt wird die Krone in den nächsten Jahren aufgebaut: vor jedem Laubaustrieb ein **Erziehungsschnitt**, später ein **Ertragsschnitt**. Gute Anleitungen gibt es in Fachbüchern, oder man sucht fachmännische Unterstützung. [[lkb 100]]
+
+Geschnitten wird im Spätwinter oder Vorfrühling bei Temperaturen über 4 °C. [[mat 4.17]]
+- Beim Schnitt muss man in die Zukunft schauen: An waagerechten oder leicht aufwärts wachsenden einjährigen Zweigen entstehen Kurztriebe, an deren Enden sich ab Sommer die Blütenknospen für das nächste Frühjahr bilden. Bis dort Äpfel hängen, dauert es etwa 1½ Jahre. [[mat 4.17]]
+- Einjährige Zweige sind am dünnsten, haben hellere Rinde und eine Endknospe. Zweijährige sind dicker und dunkler. Am Übergang zum nächsten Jahrgang sitzen „Ringelchen“, die Narben der Knospenschuppen. [[mat 4.17]]
+- **Einkürzen:** etwa 2 mm über einer Knospe, leicht schräg von der Knospe abfallend. [[mat 4.17]]
+- **Einen Zweig wegschneiden:** Die Klinge nahe am Ast führen, es bleibt ein kleiner Wulst (Astring), der schnell überwächst. [[mat 4.17]]
+- **Einen Ast absägen:** in drei Schritten, damit die Rinde am Stamm unverletzt bleibt. [[mat 4.17]]
 
 ### Ernte und Verwertung
 Die erste Ernte an jungen Bäumen sollte angemessen gefeiert werden, der kleine Ertrag gibt zumindest eine Kostprobe für alle. [[lkb 100]]
@@ -68,7 +86,7 @@ Die erste Ernte an jungen Bäumen sollte angemessen gefeiert werden, der kleine 
 - Warum ungespritzte Äpfel schneller faulen: Fäulnis entsteht durch **Pilze**, deren Fäden (Hyphen) in die Frucht eindringen. Fungizide Spritzmittel verhindern das Auskeimen der Sporen, aber es bleiben immer Reste der Gifte in oder an den Früchten. [[lkb 101]]
 
 ### Beerenobst: Vitamin-C-Bomben
-Obst enthält Vitamine, Mineralstoffe, Ballaststoffe, sekundäre Pflanzenstoffe und Kohlenhydrate, die ihm die Süße geben. Beerenobst ist bei Kindern äußerst beliebt und enthält viel mehr Vitamin C als Äpfel und Birnen. Man isst es am besten **roh**, direkt von der Hand in den Mund. Das klappt gut, wenn die Sträucher entlang der Wege stehen. [[lkb 101]]
+Obst enthält Vitamine, Mineralstoffe, Ballaststoffe, sekundäre Pflanzenstoffe und Kohlenhydrate, die ihm die Süße geben. Beerenobst ist bei Kindern äußerst beliebt und enthält viel mehr Vitamin C als Äpfel und Birnen. Man isst es am besten **roh**, direkt von der Hand in den Mund. Das klappt gut, wenn die Sträucher entlang der Wege stehen. Bei der Sortenwahl die Sommerferien beachten. [[lkb 101–102]]
 
 | Obst | Vitamin C in mg pro 100 g |
 |---|---|
@@ -90,7 +108,7 @@ Alltagssprachlich sind Beeren kleine, saftige, meist intensiv gefärbte Früchte
 - Dafür zählen Biologen Bananen, Melonen, Gurken, Tomaten, Zucchini und Kürbis zu den Beeren. Kürbis nennt man wegen der harten Schale „Panzerbeere“.
 
 ### Erdbeeren [[lkb 102–103]]
-„Es gibt kaum ein Kind, das Erdbeeren nicht mag.“ Alle Kulturmaßnahmen und die Ernte passen in die Schulzeit.
+„Es gibt kaum ein Kind, das Erdbeeren nicht mag.“ Deshalb gehören sie in jeden Schulgarten; alle Kulturmaßnahmen und die Ernte passen in die Schulzeit.
 - Im **August oder September** wird ein neues Beet angelegt, mit Pflanzen aus dem Handel oder Ablegern vorhandener Kulturen. Reihenabstand **60 cm**, Pflanzabstand **30 cm**. Dazwischen kann Knoblauch gesteckt werden.
 - Gedüngt wird mit Kompost und Hornmehl. Bei Bedarf gießen, Wildkräuter jäten, abgestorbene Blätter entfernen.
 - Nach der Blüte im Mai wird nach gründlicher **Schneckenkontrolle** Stroh oder Holzwolle um die Pflanzen gelegt.
@@ -98,19 +116,19 @@ Alltagssprachlich sind Beeren kleine, saftige, meist intensiv gefärbte Früchte
 - Eine Kultur startet mit je sechs Pflanzen von etwa vier Sorten. Im nächsten Jahr bewerten die Kinder Geschmack, Ertrag und Wüchsigkeit, die bevorzugten Sorten werden vermehrt. Besonders schmackhaft sind „Lambada“ und „Senga Sengana“.
 - Spätestens im 3. Jahr lässt der Ertrag nach, dann zieht das Erdbeerbeet um.
 
-### Himbeeren und Brombeeren [[lkb 104]]
-- **Himbeeren** sind Wald(rand)pflanzen. Sie brauchen ständige Bodenbedeckung mit Mulch, einen sonnigen bis halbschattigen Standort und eine **Rankhilfe** (Drahtspalier). Pflanzen kauft man oder gewinnt sie durch Ausläufer. Pflanzzeit Herbst oder zeitiges Frühjahr, Abstand **1,5 m** zwischen den Reihen und **0,4 m** zwischen den Pflanzen. Die jungen Ruten werden auf vier bis fünf Augen zurückgeschnitten, später bleiben vier junge Ruten pro Pflanze, die angebunden werden. [[lkb 103]]
+### Himbeeren und Brombeeren
+- **Himbeeren** sind Wald(rand)pflanzen. Sie brauchen ständige Bodenbedeckung mit Mulch, einen sonnigen bis halbschattigen Standort und eine **Rankhilfe** (Drahtspalier). Pflanzen kauft man oder gewinnt sie durch Ausläufer. Pflanzzeit Herbst oder zeitiges Frühjahr, Abstand **1,5 m** zwischen den Reihen und **0,4 m** zwischen den Pflanzen. Die jungen Ruten werden auf vier bis fünf Augen zurückgeschnitten, später bleiben vier junge Ruten pro Pflanze, die sorgfältig angebunden und handbreit über dem obersten Draht gekürzt werden. [[lkb 103]]
 - **Sorten und Ferien:** Frühtragende Sorten wie „Meeker“, „Willamette“ oder „Tulameen“ kann man in günstigen Lagen ab Anfang Juli ernten. Beginnen die Sommerferien nicht regelmäßig im August, sind **herbsttragende Sorten** wie „Autumn Bliss“ besser: Sie wachsen ohne Stütze, brauchen weniger Pflege und bekommen keine Rutenkrankheit, denn die Ruten tragen noch im selben Jahr und werden nach der letzten Ernte Ende Oktober bodennah abgeschnitten. Sie schmecken aber nicht so aromatisch. [[lkb 103]]
-- **Brombeeren** stellen ähnliche Standortansprüche, der Abstand zwischen den Pflanzen beträgt mindestens 1 m. Sie tragen an den **zweijährigen Trieben**. Pro Pflanze bleiben zwei (höchstens vier) neue Triebe, die am Rankgerüst mehrfach befestigt werden. [[mat 4.25]] Im Herbst werden sie auf etwa 3 m gekürzt, die Seitentriebe auf zwei Knospen. Alte, abgetragene Triebe werden nach der Ernte bodennah abgeschnitten. Jungpflanzen gibt es im Container, oder man vermehrt sie durch Absenker. Empfehlenswert sind „Theodor Reimers“ (Ernte Ende Juli bis Mitte September) und die späte stachellose „Oregon Thornless“ (August bis Oktober).
+- **Brombeeren** stellen ähnliche Standortansprüche, der Abstand zwischen den Pflanzen beträgt mindestens 1 m. Sie tragen an den **zweijährigen Trieben**. Pro Pflanze bleiben zwei (höchstens vier) neue Triebe, die am Rankgerüst mehrfach befestigt werden; sie wachsen schon vor der Blüte und müssen unbedingt erhalten bleiben, weil sie im nächsten Jahr die Früchte bringen. [[mat 4.25]] Im Herbst werden sie auf etwa 3 m gekürzt, die etwa 10 cm langen Seitentriebe auf zwei Knospen; daraus wachsen im nächsten Frühjahr die Blüten. Alte, abgetragene Triebe werden nach der Ernte bodennah abgeschnitten. Jungpflanzen gibt es im Container, oder man vermehrt sie durch Absenker. Empfehlenswert sind „Theodor Reimers“ (Ernte Ende Juli bis Mitte September, kann mit den Sommerferien kollidieren) und die späte stachellose „Oregon Thornless“ (August bis Oktober). [[lkb 103–105]]
 
-### Johannisbeeren, Stachelbeeren und Jostabeeren [[lkb 104]]
-Die Beeren reifen etwa zum Johannistag (24. Juni), im Norden und in höheren Lagen zwei bis drei Wochen später. Wegen der Sommerferien pflanzt man dort besser späte Sorten.
-- Sie gehören zu den **Stachelbeergewächsen** und mögen einen sonnigen bis halbschattigen Standort mit lockerem Boden, viel Humus und Mulchdecke. Gepflanzt wird im Abstand von etwa 1,5 m im Herbst oder Frühling. Beim Pflanzschnitt werden die Triebe um zwei Drittel eingekürzt.
-- **Schwarze Johannisbeeren** tragen am einjährigen Holz. Abgetragene Ruten werden dicht am Boden abgeschnitten, an jeder Pflanze bleiben höchstens acht Hauptäste.
-- **Rote, rosa und weiße Johannisbeeren** und **Stachelbeeren** tragen die besten Früchte an zwei- und dreijährigen Trieben. Vierjährige (dunkle) Triebe werden nach der Ernte herausgeschnitten, zwei bis drei kräftige Jungtriebe dürfen nachwachsen.
-- **Jostabeeren** sind eine stark wachsende Kreuzung aus Schwarzer Johannisbeere und Stachelbeere, bis zwei Meter hoch.
-- Das Buch hält **Sträucher** für schulgartengeeigneter als Stämmchen: preiswerter, robuster, ohne Anbinden. Vermehrung meist durch Steckhölzer oder Absenker.
-- Empfohlene Sorten: Johannisbeeren „Jonkheer van Tets“ (rot, früh), „Junifer“ (rot, spät), „Rosalinn“ (rosa) und „Weiße Versailler“ (weiß). Bei Stachelbeeren sind mehltauunempfindliche Sorten wie „Invicta“, „Hinnonmäki“ oder „Redeva“ eine gute Wahl.
+### Johannisbeeren, Stachelbeeren und Jostabeeren [[lkb 105]]
+Die Beeren reifen etwa zum Johannistag (24. Juni) – das gilt für frühe Sorten in günstigen Lagen; im Norden und in höheren Lagen zwei bis drei Wochen später. Wegen der Sommerferien pflanzt man dort besser späte Sorten.
+- Sie gehören zu den **Stachelbeergewächsen** (Grossulariaceae) und mögen einen sonnigen bis halbschattigen Standort mit lockerem Boden, viel Humus (Kompost) und Mulchdecke. Gepflanzt wird im Abstand von etwa 1,5 m im Herbst oder Frühling. Beim Pflanzschnitt werden die Triebe um zwei Drittel eingekürzt.
+- **Schwarze Johannisbeeren** tragen am einjährigen Holz. Abgetragene Ruten werden dicht am Boden abgeschnitten, an jeder Pflanze bleiben höchstens acht Hauptäste mit diesjährigem Zuwachs. Für den Frischverzehr eine süß schmeckende Sorte wählen.
+- **Rote, rosa und weiße Johannisbeeren** und **Stachelbeeren** tragen die besten Früchte an zwei- und dreijährigen Trieben. Vierjährige (dunkle) Triebe werden nach der Ernte herausgeschnitten, zwei bis drei kräftige Jungtriebe dürfen nachwachsen, alle anderen Jungtriebe werden bodennah abgeschnitten.
+- **Jostabeeren** sind eine stark wachsende Kreuzung aus Schwarzer Johannisbeere und Stachelbeere, bis zwei Meter hoch. Sie werden bei Bedarf ausgelichtet, bevorzugt wird das mehr als sechs Jahre alte, dunkle Holz entfernt.
+- Viele Sorten gibt es auch als Stämmchen, auf Goldjohannisbeere veredelt; das Buch hält aber **Sträucher** für schulgartengeeigneter: preiswerter, robuster, ohne Anbinden. Vermehrung meist durch Steckhölzer oder Absenker.
+- Empfohlene Sorten: Johannisbeeren „Jonkheer van Tets“ (rot, früh), „Junifer“ (rot, spät), „Rosalinn“ (rosa, mittelfrüh) und „Weiße Versailler“ (weiß, mittelfrüh). Bei Stachelbeeren sind mehltauunempfindliche Sorten wie „Invicta“ (gelb, mittelfrüh), „Hinnonmäki“ oder „Redeva“ (rot, mittelfrüh) eine gute Wahl.
 
 ### Beeren des Gartens
 Beerenobst ist gesund, recht einfach in der Pflege und selbst in kleinen Gärten findet sich leicht noch eine freie Ecke – kein Wunder, dass es bei Hobbygärtnerinnen und -gärtnern so beliebt ist. [[gaf 22]]
@@ -297,8 +315,8 @@ Spalier von 2 m Länge aus zwei Pfosten in Bodenhülsen und einer Latte mit Drah
 ### Apfelringe herstellen [[mat 4.18]]
 Äpfel in Ringe schneiden und trocknen.
 
-### Faulende Äpfel beobachten [[lkb 101]]
-Ungespritzte Äpfel lagern, zweimal pro Woche kontrollieren, Faulstellen suchen und die Entwicklung festhalten. [[lkb 100]]
+### Faulende Äpfel beobachten [[lkb 100–101]]
+Ungespritzte Äpfel lagern, zweimal pro Woche kontrollieren, Faulstellen suchen und die Entwicklung festhalten. Dabei besprechen, warum ungespritzte Äpfel schneller faulen (Pilzhyphen, Fungizide).
 
 ### Erdbeersorten vergleichen [[lkb 103]]
 Vier Sorten mit je sechs Pflanzen anbauen und im nächsten Jahr nach Geschmack, Ertrag und Wüchsigkeit bewerten. Die besten vermehren.

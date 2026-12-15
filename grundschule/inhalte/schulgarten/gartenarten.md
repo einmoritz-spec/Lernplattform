@@ -10,19 +10,19 @@ buch: lkb 11–19 | gaf 6–8
 schlagworte: Schulgarten, Arbeitsgarten, Ertragsgarten, Liefergarten, Lehrgarten, Erholungsraum, Erfahrungsraum, Schulbiotop, Schulgartenbewegung, Lerngarten, Kleingarten, Nutzgarten, Ziergarten, Gartenarten
 ---
 ## Sachinfo
-### Was ist ein Schulgarten? [[lkb 12]]
-Im Buch bedeutet „Schulgarten“ auch das **naturnah gestaltete Schulgelände**, das vor allem Schüler absichtsvoll mitgestalten und nutzen. Im engeren Sinn ist es ein abgegrenzter Bereich, in dem Schüler **gärtnern**, also Nutz- oder Zierpflanzen anbauen (Arbeitsgarten, Ertragsgarten). In der Praxis gibt es meist **Mischformen**, kein Schulgarten gleicht dem anderen. [[lkb 11]]
-- Meist liegt der Schulgarten **auf dem Schulgelände**. Wo dort kein Platz ist, gibt es **Zentralschulgärten** (zum Beispiel in Berlin) oder Gelände von Kleingartenvereinen, Gemeinden oder Privatpersonen. [[lkb 11]]
+### Was ist ein Schulgarten?
+Im Buch bedeutet „Schulgarten“ auch das **naturnah gestaltete Schulgelände**, das vor allem Schüler absichtsvoll mitgestalten und nutzen. Im engeren Sinn ist es ein abgegrenzter Bereich, in dem Schüler **gärtnern**, also Nutz- oder Zierpflanzen anbauen (Arbeitsgarten, Ertragsgarten). In der Praxis gibt es meist **Mischformen**, die je nach Lage, Klima und Zielen sehr individuell gestaltet sind; kein Schulgarten gleicht dem anderen. Viele Schulgartentypen sind „Kinder“ ihrer Zeit. [[lkb 11]]
+- Meist liegt der Schulgarten **auf dem Schulgelände**. Vielerorts reicht der Platz dort gerade für den Pausenhof. Deshalb gibt es an einigen städtischen Schulen **Zentralschulgärten** (zum Beispiel in Berlin) oder Gelände von Kleingartenvereinen, Gemeinden oder Privatpersonen. [[lkb 11]]
 - Nur selten scheitert ein Schulgarten allein an fehlenden Flächen. Das Buch fasst es so: **Wo ein Wille ist, ist auch ein Schulgarten.** [[lkb 11]]
-- Ein Beispiel aus Kanada: An der Mel Johnson School in Wabowden bestand der Schulgarten aus einem **Gewächshaus** auf dem Schulgelände, **Beeten in den Hinterhöfen** der Kinder und dem **Auto der Lehrerin** zum Besuchen der Gärten und Transport der Jungpflanzen. [[lkb 11]]
+- Ein Beispiel aus Kanada: An der Mel Johnson School in Wabowden bestand der Schulgarten aus einem **Gewächshaus** auf dem Schulgelände, **Beeten in den Hinterhöfen** der Kinder und dem **Auto der Lehrerin** zum Besuchen der Gärten und Transport der Jungpflanzen. Das Projekt begann 2006, wurde von der Nachhaltigkeits-Kommission der Vereinten Nationen ausgezeichnet; die Kinder zogen Gemüse und Salat für die eigene Ernährung und entwickelten Verantwortung für ihre Pflanzen, ihre Umgebung und sich selbst. [[lkb 11]]
 
-### Drei Bereiche: Tu was! – Pflege! – Tu nichts! [[lkb 13]]
-Natur ist je nach menschlichem Einfluss unterschiedlich ausgeprägt. Auch im Schulgarten gibt es Bereiche, in denen man unterschiedlich handeln soll: [[lkb 12]]
+### Drei Bereiche: Tu was! – Pflege! – Tu nichts! [[lkb 12]]
+Natur ist je nach menschlichem Einfluss unterschiedlich ausgeprägt – von der Wildnis bis zur Natur in der Großstadt. Auch im Schulgarten gibt es Bereiche, in denen man unterschiedlich handeln soll:
 | Bereich | Aufforderung | Beispiele |
 |---|---|---|
-| Stadtnatur | **Tu was!** | Entsiegelung und Neupflanzung, Pflanzbehälter, Fassaden- und Dachbegrünung, Regenwasser sammeln, Kompostierung |
-| Kulturlandschaft | **Pflege!** | säen, pflanzen, ernten, jäten, Wiese mähen, Bäume und Hecken schneiden, Biomasse aus Teich und Bachlauf entfernen, Wege erhalten |
-| Wildnis | **Tu nichts!** | Jeder Aufwuchs wird geduldet, kein Tier wird verfolgt, Absperrung und Informationstafeln weisen auf das Nichtbetretungsgebot hin [[lkb 12]] |
+| Stadtnatur (Gebäude, Technik, Bodenversiegelung und Beton dominieren) | **Tu was!** | Entsiegelung und Neupflanzung, Pflanzbehälter, Fassaden- und Dachbegrünung, Regenwasser sammeln, Kompostierung |
+| Kulturlandschaft (intensiv und extensiv genutzte Flächen) | **Pflege!** | säen, pflanzen, ernten, jäten, Wiese mähen, Bäume und Hecken schneiden, Biomasse aus Teich und Bachlauf entfernen, Wege erhalten |
+| Wildnis | **Tu nichts!** | Jeder Aufwuchs wird geduldet, kein Tier wird verfolgt, Absperrung und Informationstafeln weisen auf das Nichtbetretungsgebot hin. Nur im Rahmen der Verkehrssicherungspflicht darf die Wildnis betreten und erkennbare Gefahren beseitigt werden. |
 
 ### Schulgarten als Erholungsraum [[lkb 14]]
 Schüler und Lehrer verbringen viel Zeit in der Schule und sind dort hohen Anforderungen ausgesetzt. Schon **Johann Amos Comenius** forderte 1657 in seiner „Didactica Magna“ einen **Garten zur Erholung** neben dem Schulgebäude. Schüler an Schulen mit naturnahem Gelände berichten von hoher Zufriedenheit in ihrer „grünen Oase“. Ein solcher Garten hat **lauschige Winkel**, unerwartete Ein-, Durch- und Ausblicke, **Sitzplätze**, Spielmöglichkeiten, vielleicht einen Grillplatz oder eine Feuerstelle.
@@ -44,17 +44,21 @@ Wenn Schüler Beete bearbeiten und Nutz- oder Zierpflanzen kultivieren, lernen s
 - Der Arbeitsgarten entstand mit der **Arbeitsschulbewegung**: Lernen durch Tätigsein. Heinrich Grupe schrieb: „Arbeite – Bildung kommt von alleine“. [[lkb 16]]
 
 ### Schulgarten als Ertragsgarten [[lkb 16–17]]
-Idealerweise werden Gartenprodukte wie Kräuter, Kartoffeln, Salat oder Obst direkt in der **Schulküche** verarbeitet oder in der **Schulmensa** serviert. Initiativen wie **Slow Food** unterstützen bewusste Ernährung, ein „Slow-Mobil“ mit Küche kommt an die Schule und kocht mit den Kindern. So erleben die jungen Gärtner **Wertschätzung** für ihre Arbeit und die Pflanze von der Aussaat bis in die Küche.
-- Manche Schulen betreiben eine **Imkerei**, bauen Obst an oder bewirtschaften einen Weinberg. Die Vermarktung kann den Schuletat deutlich aufbessern.
-- Eine **Schülerfirma** bringt Wirtschaftslehre, Mathematik und Technik in den Unterricht.
-- Der Ertragsgarten hat für eine Bildung für nachhaltige Entwicklung das größte Potenzial. Er ist „eine Miniatur der Welt“.
-- Ertragsgärten gab es vor allem in **Notzeiten**. In der **DDR** war der Schulgarten in den Klassen 1 bis 4 Teil des regulären Unterrichts, Ziel war auch eine reiche Ernte. An **Waldorfschulen** wird Gartenbau ab Klasse 3 unterrichtet.
+Idealerweise werden Gartenprodukte wie Kräuter, Kartoffeln, Salat oder Obst direkt in der **Schulküche** verarbeitet oder in der **Schulmensa** serviert. Das gelingt z. B., wenn sich eine Elterninitiative für die Verpflegung engagiert und der Schulträger eine solche Mensa unterstützt, statt wie meist einem Catering-Unternehmen mit Convenience-Produkten den Vorzug zu geben. Außerschulische Initiativen wie **Slow Food** unterstützen bewusste Ernährung, ein „Slow-Mobil“ mit Küche kommt an die Schule und kocht mit den Kindern. So erleben die jungen Gärtner **Wertschätzung** für ihre Arbeit und die Pflanze von der Aussaat bis in die Küche.
+- Manche Schulen betreiben eine **Imkerei**, bauen Obst an oder bewirtschaften einen Weinberg. Die Vermarktung kann den Schuletat deutlich aufbessern (Beispiel: Frauenwaldschule in Bad Nauheim).
+- Trifft eine **Schülerfirma** die ökonomischen Entscheidungen, kommt ein weiteres Stück Lebenswirklichkeit in die Schule, und Wirtschaftslehre, Mathematik und Technik erhalten Möglichkeiten zu handlungsorientiertem Unterricht.
+- Der Ertragsgarten hat für eine Bildung für nachhaltige Entwicklung das größte Potenzial. Er ist „eine Miniatur der Welt“, in der die Schüler handeln und gestalten können.
+- Ertragsgärten gab es vor allem in **Notzeiten**, in denen die Bevölkerung hungerte oder mangelernährt war: Sie vermittelten Know-how für die Selbstversorgung und erzeugten selbst Nahrungsmittel. Obstgärten waren die ersten gärtnerischen Elemente in Schulgärten, um das Wissen über Obstbau zu verbreiten und die Ernährungslage zu verbessern. In der **DDR** war der Schulgarten in den Klassen 1 bis 4 Teil des regulären Unterrichts; neben der Erziehung zu kollektiver Arbeit war eine reiche Ernte das Ziel, die z. B. im Kindergarten, im Patenbetrieb oder in der Schulküche verwendet wurde. An **Waldorfschulen** wird Gartenbau ab Klasse 3 unterrichtet.
 
 ### Schulgarten als Lebensraum: Schulbiotope [[lkb 18]]
 Zu Beginn der **1980er Jahre** erlebten Schulgärten in der Bundesrepublik mit der „**Dritten Schulgartenbewegung**“ einen Aufschwung. Die Bedrohung der Umwelt und der Verlust natürlicher Lebensräume motivierten dazu, „etwas zu tun“. Typisch wurden **Schulteiche, Kräuterspiralen, Insektenhotels, Wildwiesen, Hecken, begrünte Wände, Gartenarchen und Totholzstapel**. Im deutschsprachigen Raum heißen sie meist **Schulbiotope**. Vor dem Anlegen stimmt man sich mit dem Grünflächenamt oder Gartenbauamt ab. Teilbereiche kann man auch **sich selbst überlassen** und die Veränderung über die Zeit dokumentieren (**Sukzessionsversuche**). [[lkb 17]]
 
 ### Der Lerngarten in Karlsruhe [[lkb 12–13]]
-Der Ökologische Lerngarten der Pädagogischen Hochschule Karlsruhe ist ein **Modell für einen Schulgarten** mit Gewächshaus, Beeten mit einjährigen Kulturen, Teich, Kräuterspirale, Streuobstwiese, Hecken, Totholz, Wildbienen, Honigbienen, Kompost, Geräteschuppen, Backhaus, grünem Klassenzimmer und Sukzessionsflächen („Wildnis“). Wege mit wassergebundenem Belag sind auch rollstuhlgeeignet.
+Der Ökologische Lerngarten der Pädagogischen Hochschule Karlsruhe ist ein **Modell für einen Schulgarten**; vieles, was das Buch beschreibt, findet sich dort:
+- **Gebäude:** grünes Klassenzimmer, Wirtschaftsgebäude mit Toilette, kleiner Küche, Garten-Bibliothek und Materialsammlung; Backhaus mit Holzbackofen; Geräteschuppen für Hand- und Großgeräte (Schubkarren, Häcksler, Mäher); Gewächshaus als Kalthaus für Kübelpflanzen, für die Anzucht und für wärmeliebende Kulturen wie Melonen.
+- **Anbau:** Beete mit einjährigen Kulturen (Gemüse, Salat, Kräuter, Sommerblumen), Kompostmieten mit Sieb und Erdedämpfer, „Urban Gardening“ mit Hochbeeten, Pflanzkübeln, Kartoffel im Eimer, Trockenbiotop, Kräuterspirale und Kletterpflanzen, Rabatten mit Beerensträuchern, Rosen, Stauden und Sommerblumen, Obstspindeln (Äpfel auf schwach wachsenden Unterlagen), Streuobst- und Blumenwiese, „Baumschule“ und Erdbeerbeet zum Vermehren und Veredeln.
+- **Natur:** Teich mit Bachlauf, Hügel und Landschaftshecke, extensiv gepflegte Biotopbereiche mit Färbepflanzen, Stauden und Wildobst, Totholz als Lebensraum für Kleinsäuger, Reptilien, Amphibien und Gliedertiere, Laubwald mit Frühblühern, Wildbienen (Infowand und Nisthilfen), Honigbienen (9 Völker am Waldrand, Fluglöcher vom Weg abgewandt), Nisthilfen für Vögel.
+- **Weiteres:** Garten für die Sinne mit Barfußpfad, Duft- und Tastbeeten; Feuerstelle und Kommunikationsinsel; Regenwasser-Sammelbehälter und Tröpfchenbewässerung; Trinkwasserleitung abstellbar und frostsicher zu entleeren; Wege mit wassergebundenem Belag, auch rollstuhlgeeignet.
 
 ### Gartenarten im Vergleich
 | Gartenart | Merkmal |

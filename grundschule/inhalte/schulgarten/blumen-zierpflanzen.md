@@ -10,14 +10,14 @@ buch: lkb 54, 109–115 | mat 1.13 | gaf 10–13, 30–33
 schlagworte: Blumen, Zierpflanzen, Rabatte, Sommerblumen, einjährig, zweijährig, Staude, Zwiebel, Knolle, Tulpe, Narzisse, Krokus, Dahlie, Sonnenblume, Ringelblume, Kapuzinerkresse, Löwenmäulchen, Tastpflanze, Duftpflanze, Trockenblume, Schnittblume, ungefüllt, Vorkultur, Samentüte
 ---
 ## Sachinfo
-### Blumenbeete und Rabatten [[lkb 109]]
-Wie in alten Bauerngärten blühen im Schulgarten vielgestaltige **Sommerblumen und Stauden** die ganze Saison hindurch. Sie stehen in Zierpflanzenbeeten oder umranden als **Rabatten** die Nutzpflanzenbeete.
+### Blumenbeete und Rabatten
+Wie in alten Bauerngärten blühen im Schulgarten vielgestaltige **Sommerblumen und Stauden** die ganze Saison hindurch. Sie stehen in Zierpflanzenbeeten oder umranden als **Rabatten** die Nutzpflanzenbeete. [[lkb 109]]
 - Die Vielfalt der Pflanzen lockt eine Vielfalt von Tieren an: Blüten sind **Nahrungsquelle für Bestäuber**.
-- Rabattenpflanzen, die bestimmte Schädlinge anlocken, **lenken** diese von den Nutzpflanzenbeeten **ab**.
-- Bei der Bepflanzung berücksichtigt man **Blütenfarbe, Blütezeit, Wuchshöhe** und die **Lebensdauer** der Pflanzen, denn manche müssen jedes Jahr neu ausgesät werden.
+- Rabattenpflanzen, die bestimmte Schädlinge anlocken, **lenken** diese von den Nutzpflanzenbeeten **ab**. [[lkb 109]]
+- Bei der Bepflanzung berücksichtigt man **Blütenfarbe, Blütezeit, Wuchshöhe** und die **Lebensdauer** der Pflanzen, denn manche müssen jedes Jahr neu ausgesät werden. Die Lebensdauer reicht von einjährigen Sommerblumen über Zweijährige bis zu mehrjährigen Stauden, zu denen auch Zwiebel- und Knollenpflanzen gehören. [[lkb 111]]
 
 ### Ungefüllt und besonders [[lkb 111]]
-Im naturnahen Garten bevorzugt man **ungefüllte Sorten**, da **gefüllte keinen Pollen** für Insekten bereithalten. Für den Schulgarten zählen auch Auffälligkeiten und Besonderheiten:
+Im naturnahen Garten bevorzugt man **ungefüllte Sorten**, da **gefüllte keinen Pollen** für Insekten bereithalten. Für den Schulgarten zählen nicht nur Blütenpracht und Nahrungsangebot für Tiere, sondern auch Auffälligkeiten und Besonderheiten:
 - **Maskenblumen** wie das Löwenmäulchen: Beim seitlichen Zusammendrücken öffnet es sein „Mäulchen“.
 - **Essbare Blüten** wie die Kapuzinerkresse.
 - **Blüten für Salben** und Ähnliches, z. B. Ringelblumen.
@@ -39,23 +39,99 @@ Stauden wachsen **jahrelang am gleichen Standort**. Auch hier regt das Entfernen
 - Viele kann man im Winter **handbreit über dem Boden zurückschneiden**, sie treiben im Frühjahr neu aus. Im naturnahen Garten lässt man **einige als Überwinterungsort für Insekten** stehen und schneidet sie erst im Frühjahr.
 - Lässt die Wuchskraft nach, wechselt man den Standort. Gelegentlich kann man Stauden **teilen**, das fördert den Wuchs.
 
-### Zwiebeln und Knollen [[lkb 113–114]]
-Manche Pflanzen besitzen **Speicherorgane** wie Zwiebeln oder Knollen, mit denen sie im Boden überwintern. Damit die **Frühblüher** früh blühen und eine erste Nahrungsquelle für Insekten darstellen, werden sie schon **im Herbst** in die Erde gesteckt.
-- **Sommerblühende** Zwiebel- oder Knollenpflanzen wie **Dahlien** überstehen den Winter im Freiland nicht. Sie werden **Anfang Mai gepflanzt**, vorher einige Stunden in Wasser gelegt, nach dem Abblühen im Herbst **ausgegraben** und an einem kühlen, aber frostfreien Ort aufbewahrt. Dahlien sind hervorragende Schnittblumen.
-- Winterharte Zwiebelpflanzen mit Pflanzzeit September bis Dezember: Armenische Traubenhyazinthe, Märzenbecher, Kaiserkrone, Frühlings-Krokus, Gelbe Narzisse (Osterglocke), Kleines Schneeglöckchen und Gesners Tulpe (Tab. 24).
+### Zwiebeln und Knollen
+Manche Pflanzen besitzen **Speicherorgane** wie Zwiebeln oder Knollen, mit denen sie im Boden überwintern. Damit die **Frühblüher** früh blühen und eine erste Nahrungsquelle für Insekten darstellen, werden sie schon **im Herbst** in die Erde gesteckt. [[lkb 113–114]]
+- **Sommerblühende** Zwiebel- oder Knollenpflanzen wie **Dahlien** überstehen den Winter im Freiland nicht. Sie werden **Anfang Mai gepflanzt**, vorher einige Stunden in Wasser gelegt, nach dem Abblühen im Herbst **ausgegraben** und an einem kühlen, aber frostfreien Ort aufbewahrt. Dahlien sind hervorragende Schnittblumen. [[lkb 114]]
+- Winterharte Zwiebelpflanzen mit Pflanzzeit im Herbst: Armenische Traubenhyazinthe, Märzenbecher, Kaiserkrone, Frühlings-Krokus, Gelbe Narzisse (Osterglocke), Kleines Schneeglöckchen und Gesners Tulpe (Tabelle unten). [[lkb 115]]
 
 ### Frühblüher vermehren [[lkb 54]]
 Die meisten Frühblüher wie Tulpen, Narzissen oder Traubenhyazinthen lassen sich vermehren: Nach der Blüte, wenn die Blätter gelblich oder welk sind, werden die Pflanzen ausgegraben. Man findet große **Ersatzzwiebeln** und kleine **Brutzwiebeln**. Am besten pflanzt man sie gleich wieder in verbesserte, mit Kompost versetzte und gedüngte Erde, oder hebt sie bis zum Herbst auf. Aus kleinen Brutzwiebeln werden meist erst nach mehr als 3 Jahren wieder große blühende Pflanzen. Nur Tulpen aus Brut- oder Tochterzwiebeln haben die gleichen Eigenschaften wie die Mutterpflanze, aus Samen entstehen sehr unterschiedlich blühende Pflanzen.
 
-### Auswahl für den Schulgarten [[lkb 112–114]]
-Die Tabellen des Buches nennen für jede Gruppe geeignete Arten mit Farbe, Blühzeit, Höhe und Verwendung (Schnittblume, Duft-, Tast- oder Trockenblume).
-| Gruppe | Beispiele aus den Tabellen |
-|---|---|
-| Einjährig | Sonnenblume, Garten-Ringelblume, Kornblume, Zinnie, Garten-Löwenmaul, Große Kapuzinerkresse, Jungfer im Grünen |
-| Zweijährig | Bart-Nelke, Goldlack, Gewöhnliche Nachtkerze, Wald-Vergissmeinnicht, Muskateller-Salbei |
-| Staude | Gewöhnliche Akelei, Weicher Frauenmantel, Karthäuser-Nelke, Magerwiesen-Margerite, Roter Scheinsonnenhut, Woll-Ziest |
-| Zwiebel oder Knolle | Frühlings-Krokus, Gelbe Narzisse, Gesners Tulpe, Kleines Schneeglöckchen, Dahlie (sommerblühend) |
-Einige Stauden der Tabelle sind als **giftig** gekennzeichnet. Rosen und Zwergsträucher behandelt das Buch an dieser Stelle nicht.
+### Auswahl für den Schulgarten
+Die Tabellen nennen für den Schulgarten besonders geeignete Arten und Sorten. Verwendung: S = Schnittblume, D = Duftpflanze, T = Tastpflanze, Tr = zum Trocknen; Monate in römischen Ziffern. Rosen und Zwergsträucher, die ebenfalls für Rabatten geeignet sind, behandelt das Buch hier nicht. [[lkb 111]]
+
+**Einjährige Sommerblumen** [[lkb 112]]
+
+| Name | Botanischer Name | Farbe / Blühzeit | Höhe (cm) | Aussaat | Verwendung |
+|---|---|---|---|---|---|
+| Leberbalsam | *Ageratum houstonianum* | blau, rosa, weiß / V–X | 15–60 | Vorkultur | S |
+| Gewöhnliche Stockrose | *Alcea rosea* | gelb, rosa, weiß / VII–X | 50–200 | Freiland | S |
+| Garten-Fuchsschwanz | *Amaranthus caudatus* | rot, weiß / VII–X | > 100 | Freiland ab Ende IV | S |
+| Garten-Löwenmaul | *Antirrhinum majus* | rot, gelb, weiß / VI–XI | 20–50 | Vorkultur | S |
+| Garten-Ringelblume | *Calendula officinalis* | gelb, orange / IV–X | 40–60 | Freiland | S |
+| Sommeraster | *Callistephus chinensis* | blau, rot / VIII–X | 30–50 | Vorkultur | S |
+| Kornblume | *Centaurea cyanus* | blau / V–VIII | 20–50 | Freiland | S |
+| Fiederblättriges Schmuckkörbchen | *Cosmos bipinnatus* | rosa, rot, weiß / VII–X | 30–120 | Vorkultur | S |
+| Gewöhnliche Hundszunge | *Cynoglossum officinale* | blau, rosa, rot / VII–IX | 30–60 | Vorkultur, ab IV ins Freiland | T |
+| Geäugte Gazanie (Mittagsgold) | *Gazania rigens* | bunt / V–VIII | 20–30 | Vorkultur | S |
+| Sonnenblume | *Helianthus annuus* | gelb, rot / VII–X | 30–400 | Vorkultur, ab IV ins Freiland | S |
+| Garten-Strohblume | *Helichrysum bracteatum* | gelb, rot, weiß / VII–X | 20–100 | Vorkultur, ab IV ins Freiland | S, Tr |
+| Strauchige Sonnenwende | *Heliotropium arborescens* | dunkelviolett / V–IX | 30–50 | Vorkultur, Lichtkeimer! | D |
+| Doldige Schleifenblume | *Iberis umbellata* | rosa, violett, weiß / V–VIII | 20–50 | Vorkultur, Lichtkeimer! | S |
+| Fleißiges Lieschen | *Impatiens walleriana* | rosa, rot, weiß / V–IX | 5–30 | Vorkultur | |
+| Becher-Malve | *Lavatera trimestris* | rosa, weiß / VII–X | 50–120 | Vorkultur | S |
+| Strandflieder | *Limonium sinuatum* | blau, rot / VII–IX | 15–90 | Vorkultur | S, Tr |
+| Männertreu | *Lobelia erinus* | blau / VI–IX | 15–30 | Vorkultur | |
+| Einjähriger Sommerphlox | *Phlox drummondii* | rot, rosa, weiß / VII–X | 20–60 | Vorkultur | S |
+| Garten-Levkoje | *Matthiola incana* | bunt / VI–XI | 20–90 | Vorkultur | S, D |
+| Wunderblume | *Mirabilis jalapa* | rot, rosa, gelb, bunt / VI–X | 40–100 | Vorkultur | S |
+| Jungfer im Grünen | *Nigella damascena* | blau, rosa, weiß / VI–IX | 30–50 | Freiland | S |
+| Rauer Sonnenhut | *Rudbeckia hirta* | gelb, rot / VII–X | 40–100 | Vorkultur | S |
+| Pracht-Salbei | *Salvia splendens* | rot / V–X | 20–40 | Vorkultur | S |
+| Große Kapuzinerkresse | *Tropaeolum majus* | gelb, orange, rot / VII–X | 200–400 | Vorkultur | S |
+| Gestreifte Mexikanische Studentenblume | *Tagetes tenuifolia* | gelb, orange / VII–X | 20–30 | Vorkultur | S, D |
+| Eisenkraut (Steife Verbene) | *Verbena rigida* | blau / VII–X | 30–120 | Vorkultur | S |
+| Zinnie | *Zinnia elegans* | bunt / V–X | 35–70 | Vorkultur | S |
+
+**Zweijährige** [[lkb 113]]
+
+| Name | Botanischer Name | Farbe / Blühzeit | Höhe (cm) | Verwendung |
+|---|---|---|---|---|
+| Bart-Nelke | *Dianthus barbatus* | rot / VI–VIII | 20–60 | S |
+| Goldlack | *Erysimum cheiri* | rotbraun, orange / IV–VI | 20–70 | S |
+| Großblütige Königskerze | *Verbascum densiflorum* | gelb / VII–IX | 50–200 | S |
+| Gewöhnliche Mariendistel | *Silybum marianum* | rot / V–VIII | 30–150 | S, Tr |
+| Muskateller-Salbei | *Salvia sclarea* | violett / VI–VII | 50–110 | T, D |
+| Gewöhnliche Nachtkerze | *Oenothera biennis* | gelb / VI–X | 20–200 | D |
+| Wald-Vergissmeinnicht | *Myosotis sylvatica* | blau / III–V | 20–40 | S |
+
+**Mehrjährige Stauden** – Akelei und Rittersporn sind giftig. [[lkb 114]]
+
+| Name | Botanischer Name | Farbe / Blühzeit | Höhe (cm) | Verwendung |
+|---|---|---|---|---|
+| Gewöhnliche Akelei | *Aquilegia vulgaris* | blau, rosa, weiß / V–VI | 40–80 | **giftig** |
+| Blauweiderich | *Pseudolysimachion spicatum* | blau / VII–IX | 10–35 | S |
+| Weicher Frauenmantel | *Alchemilla mollis* | hellgelb / V–VII | 20–40 | S, T |
+| Pfirsichblättrige Glockenblume | *Campanula persicifolia* | blau, weiß / VI–VII | 40–100 | S |
+| Scharlach-Indianernessel | *Monarda didyma* | rot / VII–IX | 80–110 | S, D, Tr |
+| Wilde Karde | *Dipsacus fullonum* | lila / VII–VIII | 100–200 | Tr |
+| Karthäuser-Nelke | *Dianthus carthusianorum* | rot / VI–IX | 10–15 | S |
+| Großblumige Kokardenblume | *Gaillardia grandiflora* | gelb-rot / VI–X | 20–70 | S |
+| Kugeldistel | *Echinops ritro* | blau / VII–IX | 50–100 | S, Tr |
+| Quirlblättriges Mädchenauge | *Coreopsis verticillata* | gelb / VI–IX | 20–80 | S |
+| Magerwiesen-Margerite | *Leucanthemum vulgare* | weiß / V–VII | 20–90 | S |
+| Gewöhnliche Pfingstrose | *Paeonia officinalis* | rot / V–VI | 50–60 | S |
+| Rittersporn | *Delphinium elatum* | blau, weiß / VI–VII | 50–80 | **giftig** |
+| Deutsche Schwertlilie | *Iris germanica* | blau / V–VI | 30–80 | S |
+| Silberimmortelle | *Anaphalis margaritacea* | weiß / VII–IX | 30–60 | Tr |
+| Sonnenauge | *Heliopsis helianthoides* | gelb / VII–IX | 40–120 | S |
+| Gewöhnliche Sonnenbraut | *Helenium autumnale* | rot-gelb-braun / VII–IX | 20–150 | S |
+| Roter Scheinsonnenhut | *Echinacea purpurea* | rosa-rot / VII–IX | 40–100 | S |
+| Blutroter Storchschnabel | *Geranium sanguineum* | rot / V–VII | 30–50 | |
+| Tränendes Herz | *Dicentra spectabilis* | hellrosa-weiß / IV–V | 50–80 | S |
+| Woll-Ziest | *Stachys byzantina* | rosa / VI–VIII | 15–40 | T |
+
+**Winterharte Zwiebel- und Knollenpflanzen** [[lkb 115]]
+
+| Name | Botanischer Name | Farbe / Blühzeit | Höhe (cm) | Pflanzzeit |
+|---|---|---|---|---|
+| Armenische Traubenhyazinthe | *Muscari armeniacum* | blau / III–IV | 15–25 | IX–XII |
+| Märzenbecher | *Leucojum vernum* | weiß / III–IV | 20–40 | IX–XII |
+| Kaiserkrone | *Fritillaria imperialis* | orange, rot, gelb / IV | 40–80 | VIII–IX |
+| Frühlings-Krokus | *Crocus vernus* | weiß, violett / III–IV | 5–15 | IX–XII |
+| Gelbe Narzisse, Osterglocke | *Narcissus pseudonarcissus* | gelb / III–IV | 25–30 | IX–XII |
+| Kleines Schneeglöckchen | *Galanthus nivalis* | weiß / II–III | 12–15 | IX–XII |
+| Gesners Tulpe | *Tulipa gesneriana* | gelb, rot, bunt / IV–VI | 15–60 | IX–XII |
 
 ### Fleißige Wanderinnen [[gaf 12]]
 Abwechslung im Garten gesucht? Mit Sommerblumen sind jedes Jahr neue Kombinationen möglich. Viele ein- und zweijährige Pflanzen wandern durch den Garten, wenn die Samenstände ausreifen dürfen und die verwelkten Blüten nicht zu früh abgeschnitten werden. Dadurch erhält der Garten ein lebendiges Bild, das in jedem Jahr ein wenig anders aussieht. Noch ein Vorteil: Man spart sich viel gärtnerische Mühe, weil die Pflanzen die Aussaat selbst übernehmen und sich im Garten verbreiten. Für Wildbienen, Hummeln und andere Insekten wird so eine feste Nahrungsquelle geschaffen, die ausgiebig genutzt wird und den heimischen Garten zu einem dauerhaften Treffpunkt für die Tiere werden lässt. [[gaf 13]]
@@ -206,7 +282,7 @@ Wissenswert: Bienen lieben die Pflanze wegen der langen Blütezeit.
 ### Samen sammeln und Samentüten gestalten [[mat 1.13]]
 Im Herbst Samen von Sommerblumen sammeln, trocknen und in selbst gestalteten Samentüten aufbewahren. Das Schnittmuster steht im Materialband.
 
-### Vom Samen zur Blüte beobachten [[lkb 112]]
+### Vom Samen zur Blüte beobachten [[lkb 113]]
 Den Entwicklungszyklus einer Sommerblume im Jahreslauf verfolgen: Vorkultur im März, Auspflanzen Mitte Mai, Blüte, Samenbildung, Samen sammeln.
 
 ### Löwenmäulchen öffnen [[lkb 111]]

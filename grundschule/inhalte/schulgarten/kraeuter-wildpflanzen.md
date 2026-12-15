@@ -18,44 +18,64 @@ Botanisch sind Kräuter alle **nicht oder nur wenig verholzten Pflanzen**, deren
 - **Zwergsträucher** wie Rosmarin, Thymian, Salbei und Lavendel
 - in der Küche auch Teile von Sträuchern und Bäumen, z. B. Lorbeerblätter und Wacholderbeeren
 
-### Warum Kräuter im Schulgarten? [[lkb 91]]
-Kräuter sind sehr vielfältig in Arten, Sorten, Standortansprüchen, Kulturformen und Nutzung. Sie eignen sich **hervorragend für Schulgartenanfänger**: Sie sind erschwinglich, brauchen wenig Platz und bereichern Unterricht, Küche und Schulbasar. Man kann sie leicht selbst vermehren und so **generative und vegetative Vermehrung** unterscheiden lernen. Das erfüllt wichtige Nachhaltigkeitskriterien. [[lkb 92]]
+### Warum Kräuter im Schulgarten?
+Kräuter sind sehr vielfältig in Arten, Sorten, Standortansprüchen, Kulturformen und Nutzung. Sie eignen sich **hervorragend für Schulgartenanfänger** und für erste Erfahrungen mit biologischer Vielfalt. [[lkb 91–92]]
+
+Ebenso vielfältig sind ihre **Inhaltsstoffe**. Man ordnet sie nach chemischen Stoffgruppen (z. B. Terpene, Phenole, aromatische Verbindungen), nach Verwendung (Speisenaromatisierung, Getränke, Pharmakologie, Naturheilkunde, Hygiene, Parfüm, Kosmetik, Konservierung), nach Geruch (z. B. blumig, fruchtig, zitronig, würzig, harzig, erdig, herb, bis zu Aas- und Fäkaldüften) und nach der Gewinnung (Destillate, Extrakte, Essenzen, Presssäfte, Harze und Balsame, Mazerate in fetten Ölen, Tinkturen mit Ethanol-Wasser, Enfleurage mit Fetten). [[lkb 92]]
+
+Kräuter sind erschwinglich, brauchen wenig Platz und bereichern Unterricht, Küche und Schulbasar. Man kann sie leicht selbst vermehren und so **generative und vegetative Vermehrung** unterscheiden lernen; wer die Techniken beherrscht und mehrere Jahre plant, kommt mit ein paar Samentüten und wenigen Pflanzen aus. Das erfüllt wichtige Nachhaltigkeitskriterien. [[lkb 92]]
 - Arten aus wärmeren Gebieten zieht man im zeitigen Frühjahr in Töpfen oder Schalen vor, oder vermehrt sie durch Teilung, Ableger oder Stecklinge. [[lkb 92]]
 - Arten gemäßigter Klimate wie Gartenkresse oder Dill sät man meist direkt ins Beet. [[lkb 92]]
 
 ### Ausgewählte Kräuter im Überblick [[lkb 94–95]]
-| Kraut | Lebensdauer | Standort | Verwendung |
-|---|---|---|---|
-| Schnittlauch | Zwiebelpflanze | wechselfeucht, sonnig | Frischkäse, Salate, Gemüse |
-| Petersilie | zweijährig | frisch | milde Kräuterbeilage zu vielen Gerichten |
-| Dill | einjährig | frisch bis mäßig trocken | Gurken, Fisch; Futterpflanze für Schwalbenschwanz-Raupen |
-| Basilikum | meist einjährig | frisch, sonnig | roh, Soßen, Pizza; Lichtkeimer |
-| Gartenkerbel | einjährig | frisch, halbschattig | Suppen, Salate, „Frankfurter Grüne Soße“ |
-| Pfefferminze | Staude | frisch, sonnig | Tee; wanderndes Rhizom, Teilung im Herbst oder Frühjahr |
-| Zitronenmelisse | Staude | frisch, sonnig | Tee, Desserts; Bienenweide |
-| Liebstöckel | Staude | frisch | Suppenwürze („Maggikraut“) |
-| Echte Kamille | einjährig | frisch | Blüten für Tee |
-| Majoran | einjährig | frisch, sonnig | Fleischgerichte, Wurst |
-| Thymian | Staude, verholzend | sonnig, mäßig trocken | Fleisch, Soßen; Stecklinge im Sommer |
-| Salbei | Halbstrauch | sonnig, mäßig trocken | Fleisch, Tee, Gurgelmittel |
-| Rosmarin | Halbstrauch | sonnig, mäßig trocken | zu Fleisch und Kartoffeln; nur bedingt winterhart |
-| Lavendel | Staude, verholzend | sonnig, mäßig trocken | Duftkissen, Bäder, Parfüm; Stecklinge im Sommer |
+Für den Schulgarten geeignete Kräuter, ihre Vermehrung und Kultur (Tab. 16). Aussaat: Frj = Frühjahr, FrSo = Frühsommer, So = Sommer, FrHe = Frühherbst, He = Herbst.
 
-- **Petersilie** sät man nicht mehrfach an derselben Stelle aus.
-- **Knoblauch**: Brutzwiebeln oder Zehen werden im Herbst gesteckt.
-- **Rosmarin** ist nur bedingt winterhart, **Lorbeer** nicht winterhart (Kübel).
+| Kraut | Familie | Wuchsform | Höhe (cm) | Standort | Kultur, Aussaat | Verwendung | Besonderheiten, Vermehrung |
+|---|---|---|---|---|---|---|---|
+| Anis *Pimpinella anisum* | Apiaceae | einjährig | 10–50 | frisch | Beet, Frj | Früchte für Brot, Gebäck, Süßspeisen |  |
+| Bärlauch *Allium ursinum* | Alliaceae | Zwiebelpflanze, Frühblüher | 20–40 | feuchte Laubwälder | Beet, Frj | z. B. Blätter für Suppen, Frischkäsezubereitungen | konkurrenzstark, vermehrt sich durch Brutzwiebeln und Selbstaussaat |
+| Basilikum *Ocimum basilicum* | Lamiaceae | meist einjährig | 20–45 | frisch, sonnig | Beet, Frj | Blätter roh, Soßen, Pizza | zahlreiche Sorten, Lichtkeimer, Aussaat in Saatschalen |
+| Borretsch *Borago officinalis* | Boraginaceae | einjährig | 30–45 | frisch, sonnig | Beet, Frj, He | Blätter, Blüten für Salate; Borretschöl | grüne Soße |
+| Dill *Anethum graveolens* | Apiaceae | einjährig | 50–120 | frisch bis mäßig trocken | Beet, Frj | Speisewürze v. a. für Gurken, Fisch | Futterpflanze für Schmetterlingsraupen (z. B. Schwalbenschwanz) |
+| Estragon *Artemisia dracunculus* | Asteraceae | Staude | 50–120 | frisch bis mäßig trocken | Beet, Frj | Speisewürze, zum Aromatisieren von Essig | nur die Varietät *sativa* hat das typische Aroma; Teilung und Stecklinge im Herbst |
+| Fenchel *Foeniculum vulgare* | Apiaceae | zweijährig | 80–180 | mäßig trocken | Beet, Frj | Früchte für Tee, Brotgewürz | die Varietät *azoricum* bildet Knollen: Gemüsefenchel |
+| Johanniskraut *Hypericum perforatum* | Hypericaceae | Staude | 15–80 | frisch bis trocken, halbschattig | Beet, He, Frj | arzneilich bei leichten Depressionen | Blüten enthalten das rot färbende Hypericin; Teilung im Herbst oder Frühjahr |
+| Echte Kamille *Chamomilla recutita* | Asteraceae | einjährig | 10–40 | frisch | Beet, He, Frj | Blüten für Tee, arzneilich für Umschläge u. v. m. |  |
+| Garten-Kerbel *Anthriscus cerefolium* | Apiaceae | einjährig | 20–70 | frisch, halbschattig | Beet, FrHe | Suppen, Salate, Saucen, „Frankfurter Grüne Soße“ |  |
+| Koriander *Coriandrum sativum* | Apiaceae | einjährig | 30–60 | sonnig, mäßig trocken | Beet, Frj | frisch gemahlene Früchte und Blätter als Speisenwürze | Blätter sehr herb – „Wanzenkraut“ |
+| Knoblauch *Allium sativum* | Alliaceae | Staude | 30–50 | sonnig | Beet | Knollen als Speisewürze | Brutzwiebeln oder „Zehen“ werden im Herbst „gesteckt“ |
+| Garten-Kresse *Lepidium sativum* | Brassicaceae | ein- bis zweijährig | 20–40 | frisch | Beet, Keimbeet, Frj bis FrHe | oberirdische Teile der Keimlinge, Salate |  |
+| Kümmel *Carum carvi* | Apiaceae | zweijährig | 30–80 | frisch | Beet, Frj, FrHe | Früchte als Speisenwürze, Heilkunde |  |
+| Lavendel *Lavandula angustifolia* | Lamiaceae | Staude, verholzend | 20–60 | sonnig, mäßig trocken | Beet, He | Duftkissen, Bäder, Parfüm, Kosmetik, mediterrane Fleischgerichte | vielfältig in Kosmetik, Heilkunde und Küche genutzt, Ölgewinnung; Stecklinge im Sommer |
+| Liebstöckel *Levisticum officinale* | Apiaceae | Staude | 100–200 | frisch | Beet, He | Suppenwürze | „Maggikraut“; Teilen der Staude im Herbst |
+| Lorbeer *Laurus nobilis* | Lauraceae | Strauch, Baum | 100–500 | sonnig | Kübel, He | Fleisch- und Gemüsegerichte, Eintöpfe | nicht winterhart; Stecklinge oder Absenker im Sommer oder Herbst |
+| Majoran *Majorana hortensis* | Lamiaceae | einjährig | 20–50 | frisch, sonnig | Beet, He | Fleischgerichte, Wurst | verwandt mit dem Dost (*Origanum vulgare*); Teilung (He oder Frj), Stecklinge im Frühsommer |
+| Pfefferminze *Mentha × piperita* | Lamiaceae | Staude | 30–90 | frisch, sonnig | Beet, Frj | Tee, arzneiliche Nutzung, Speisenwürze | „wanderndes“ Rhizom, zahlreiche Sorten und verwandte Arten, Teilung im Herbst oder Frühjahr |
+| Muskatellersalbei *Salvia sclarea* | Lamiaceae | zwei- bis mehrjährig | 40–80 | sonnig, mäßig trocken | Beet, Frj | Blätter und Blüten essbar | sehr herb, „Schweißgeruch“, Bienenweide; Teilung im Herbst oder Frj, Stecklinge im Frj oder So |
+| Petersilie *Petroselinum crispum* | Apiaceae | zweijährig | 40–80 | frisch | Beet, Frj bis FrSo | milde Kräuterbeilage zu verschiedensten Gerichten | nicht mehrfach an derselben Stelle aussäen |
+| Rosmarin *Rosmarinus officinalis* | Lamiaceae | Halbstrauch | 40–160 | sonnig, mäßig trocken | Beet, Kübel, Frj | zerkleinerte Blätter zu Fleisch, Kartoffeln u. a. | nur bedingt winterhart; Stecklinge im Sommer |
+| Salbei *Salvia officinalis* | Lamiaceae | Halbstrauch | 30–80 | sonnig, mäßig trocken | Beet, Kübel, Frj | Blätter zu Fleisch, Tee, auch als Gurgelmittel | Teilung im Herbst oder Frj; Stecklinge im Frj oder So |
+| Schnittlauch *Allium schoenoprasum* | Alliaceae | Zwiebelpflanze | 15–50 | wechselfeucht, sonnig | Beet, Frj | zu Frischkäse, Salaten, Gemüse | Teilung im Frj oder Herbst |
+| Schwarzkümmel *Nigella sativa* | Ranunculaceae | einjährig | 20–40 | auf Kalk, sonnig | Beet, He, Frj | Samen als Brotgewürz | Aussaat unter Glas |
+| Sommerbohnenkraut *Satureja hortensis* | Lamiaceae | einjährig | 10–25 | frisch, sonnig | Beet, Frj | Blätter in Bohnengerichten | milder als *S. montana* |
+| Thymian *Thymus vulgaris* | Lamiaceae | Staude, verholzend | 20–40 | sonnig, mäßig trocken | Beet, Steingarten, Frj | Fleisch, Soßen, mediterrane Gerichte | verschiedene Sorten, Stecklinge im Sommer, Anhäufeln und Teilen im Frj |
+| Winterbohnenkraut *Satureja montana* | Lamiaceae | Zwergstrauch | 10–50 | sonnig, mäßig trocken | Beet, Frj | Bohnengerichte | schärfer als *S. hortensis*; Teilen im Herbst oder Frühjahr, Stecklinge im Sommer |
+| Ysop *Hyssopus officinalis* | Lamiaceae | Staude | 20–60 | sonnig, trocken | Beet, Steingarten, He, Frj | Fleischgerichte | Bienenweide; Stecklinge im Sommer |
+| Zitronenmelisse *Melissa officinalis* | Lamiaceae | Staude | 30–80 | frisch, sonnig | Beet, He, Frj | Tee, Desserts | Bienenweide; Teilen im Herbst oder Frühjahr |
+| Zitronenstrauch *Aloysia triphylla* | Verbenaceae | Strauch | 50–150 | sonnig | Kübel | Salate, Süßspeisen, Tee, Kosmetik, Duftkissen | nicht winterhart, Stecklinge im Frühjahr bis Sommer |
 
 ### Kräutertürme und Reihen [[lkb 93]]
-Traditionell wachsen Kräuter in einem Kräutergarten mit mehreren Beeten, **hohe Arten hinten, niedrige am Weg**. Für größere Mengen legt man lange Reihen an. Bei wenig Platz baut man einen **Kräuterturm** aus Töpfen.
+Traditionell wachsen Kräuter in einem Kräutergarten mit mehreren Beeten, übersichtlich und gut zugänglich: **hohe Arten hinten, niedrige am Weg**; beim Zuschnitt der Beete sind der Fantasie keine Grenzen gesetzt. Für größere Mengen legt man lange Reihen an. Bei wenig Platz baut man einen **Kräuterturm** aus Töpfen.
 - Mehrere Blumentöpfe in unterschiedlicher Größe: jeden halb mit Pflanzerde füllen, den nächst kleineren daraufsetzen, wieder halb füllen und so weiter.
 - Zum Schluss alle Töpfe bis zum Rand füllen und bepflanzen.
-- In jeder Etage muss ein **Pflanzstreifen von mindestens 8 cm** bleiben, damit die Wurzeln Platz haben.
+- In jeder Etage muss ein **Pflanzstreifen von mindestens 8 cm** bleiben, damit die Kräuter sich ausbreiten können und genug Bodenvolumen für ihre Wurzeln haben.
 
-### Die Kräuterspirale [[lkb 94–95]]
-Das schneckenartig gewendelte Beet ist **äußerst beliebt**: Es sieht dekorativ aus, bietet auf kleiner Fläche viele Lernmöglichkeiten, braucht wenig Pflege, und frische Kräuter sind immer verfügbar. Auf engstem Raum entstehen sehr verschiedene Lebensbedingungen, vom **Feucht- bis zum Trockenstandort**. So kann man die Abhängigkeit einer Pflanze von ihrem Standort und ihre Angepasstheit unmittelbar erkunden. [[lkb 93]]
-- **Standort:** sonnig und windgeschützt. Die wichtigste Größe ist die Sonneneinstrahlung. Die Trockenmauern sollen möglichst lange besonnt werden, um viel Wärme zu speichern. [[lkb 96]]
+### Die Kräuterspirale
+Das schneckenartig gewendelte Beet ist **äußerst beliebt**: Es sieht dekorativ aus, bietet auf kleiner Fläche viele Lernmöglichkeiten, braucht fertig bepflanzt wenig Pflege, und frische Kräuter sind immer verfügbar. Der Bau ist eine Herausforderung, aber alle sind stolz, wenn sie es geschafft haben. Auf engstem Raum entstehen sehr verschiedene Lebensbedingungen, vom **Feucht- bis zum Trockenstandort**. Die kleinräumig wechselnden Temperatur- und Feuchteverhältnisse lassen sich an heißen Sommertagen am besten erfassen; so kann man die Abhängigkeit einer Pflanze von ihrem Standort und ihre Angepasstheit unmittelbar erkunden. [[lkb 93]]
+- **Standort:** sonnig und windgeschützt. Die wichtigste Größe ist die Sonneneinstrahlung. [[lkb 93]]
 - **Größe:** mindestens **2,50 m Durchmesser** und mindestens **70 cm Höhe**, damit verschiedene Feuchtegrade entstehen. Grundfläche ca. 6 m². [[lkb 93]]
-- **Ausrichtung:** Die „Nordhälfte“ liegt im Schatten der südlichen Teile und erwärmt sich weniger. Im Süden stehen die **wärmebedürftigen Arten der Mittelmeerländer**, im Norden Arten des gemäßigten Klimas. [[lkb 96]]
+- **Ausrichtung:** Die Trockenmauern sollen möglichst lange besonnt werden, um viel Wärme zu speichern. Die „Nordhälfte“ liegt im Schatten der südlichen Teile, erwärmt sich nur mäßig und trocknet weniger aus. Im Süden stehen die **wärmebedürftigen Arten der Mittelmeerländer**, im Norden Arten des gemäßigten Klimas. [[lkb 96]]
+- **Aufbau:** meist aus Natursteinen; innen, vor allem im mittleren, höheren Teil, eine Drainageschicht aus Bauschutt oder Schotter, darüber Sand und schließlich komposthaltige Gartenerde, in der die Pflanzen wachsen. [[lkb 96]]
 - **Teich:** Ein „Miniteich“ aus Maurerkübel, kleiner Teichwanne oder Teichfolie liegt am Fuß der Spirale. Dort wachsen **Brunnenkresse** und **Wasserminze** in einer ca. 15 cm dicken Sandschicht. Eine **„Rettungsrampe“**, z. B. ein Stein, verhindert, dass Insekten oder andere Tiere ertrinken. [[lkb 97]]
 
 ### Kräuterspirale bauen
@@ -76,7 +96,9 @@ Viele Küchenkräuter stammen aus den **Ländern rund um das Mittelmeer**. An he
 Die 1696 in einem Garten in England entdeckte **Pfefferminze** ist wohl aus drei Arten entstanden: **Wasserminze, Rossminze und Rundblättrige Minze**. Jede Minze duftet und schmeckt anders, und die Blätter unterscheiden sich auch im Aussehen. Es gibt Schokominze, Bananenminze, Erdbeerminze und viele andere.
 
 ### Geschmack erforschen [[lkb 91]]
-Mit selbst angebauten Arten und Sorten lassen sich „**Schmecksperimente**“ machen: Radieschensorten, Apfelsorten, verschiedene Kressen (Brunnenkresse, Gartenkresse, Kapuzinerkresse) oder Kräutertee aus **Zitronenmelisse, Zitronenstrauch (Zitronenverbene), Zitronenthymian und Zitronengras**, die alle nach Zitrone schmecken. [[mat 4.10]] Auch Süße ist nicht gleich Süße: Pfefferminztee mit Honig, Haushaltszucker, Kandiszucker und Stevia schmeckt verschieden. [[mat 4.6]]
+Kinder und Jugendliche essen oft weniger Gemüse als für eine gesunde Ernährung empfohlen. Der Anbau verschiedener Arten und Sorten ermuntert sie, Unbekanntes oder Verschmähtes zu probieren, denn die Bereitschaft, selbst Angepflanztes zu kosten, ist sehr groß. Radieschensorten wie „Eiszapfen“, „Neckarperle“ oder „Riesenbutter“ sehen weder gleich aus noch schmecken sie gleich – die Aussage „Ich mag Radieschen nicht, weil die immer so scharf sind“ muss nach dem Vergleich präzisiert werden. Ein Butterbrot mit Kapuzinerkresseblüten zeigt, dass Gesundes auch gut schmecken kann. Kinder werden so zu wahren „Geschmacksexperten“. Mit selbst angebauten Arten und Sorten lassen sich „**Schmecksperimente**“ machen: Radieschensorten, Apfelsorten [[mat 4.15]], verschiedene Kressen (Brunnenkresse, Gartenkresse, Kapuzinerkresse) oder Kräutertee aus **Zitronenmelisse, Zitronenstrauch (Zitronenverbene), Zitronenthymian und Zitronengras**, die alle nach Zitrone schmecken. [[mat 4.10]] Auch Süße ist nicht gleich Süße: Pfefferminztee mit Honig, Haushaltszucker, Kandiszucker und Stevia schmeckt verschieden. [[mat 4.6]]
+
+Je nach Verwendung baut man unterschiedliche Kürbisse an: Riesenkürbis für den Wettbewerb „Wer hat den dicksten Kürbis?“, Hokkaido, Muskatkürbis oder Butternut für die Suppe, Zierkürbisse zum Dekorieren, Flaschenkürbisse (Kalebassen) für Gefäße oder Musikinstrumente. Etwa drei Viertel der alten Kulturpflanzensorten, die geschmacklich den heutigen oft überlegen waren, sind durch Mechanisierung, Sortenzulassung und veränderte Ernährung verschwunden. Im Schulgarten können wieder alte Sorten wachsen und so zum Erhalt der Sortenvielfalt beitragen; sie sind oft weniger anfällig für Schädlinge und Krankheiten und enthalten häufig mehr gesundheitsfördernde Wirkstoffe. [[lkb 91]]
 
 ### Aus dem Kräutergarten in die Küche [[mat 4.11]]
 **Pesto alla Genovese** ist in 20 Minuten fertig, wenn viele beim Kleinschneiden helfen. Zutaten für 20 Personen: ca. 200 g Basilikumblätter, ca. 200 ml kalt gepresstes Olivenöl, 20 g angeröstete Pinienkerne, 20 g Knoblauch (eine kleine Knolle), 10 g grobes Salz, dazu ca. 2 kg Spaghetti und 200 g geriebener Parmesan.
@@ -90,44 +112,78 @@ Mit selbst angebauten Arten und Sorten lassen sich „**Schmecksperimente**“ m
 Aus ausgesäten Samen wachsen Pflanzen, die wieder Samen bilden. Mit einem Beobachtungsprotokoll hält man den Kreislauf fest: Samen, zwei Blätter, vier Blätter, Knospe, Blüte (mit Insektenbesuch), Frucht, Samen aus der Frucht. Die Pflanze wird dabei immer wieder gezeichnet.
 
 ### „In der Natur gibt es kein Unkraut“ [[lkb 117–118]]
-Spontan wachsende Wildpflanzen werden als „Unkraut“ bekämpft. **In der Natur gibt es kein Unkraut.** Man jätet, um den Nutzpflanzen bessere Bedingungen zu verschaffen: Wildpflanzen konkurrieren mit ihnen um **Wasser, Mineralstoffe und Licht**. Besonders die Arten, die Stickstoff anzeigen, wachsen sehr schnell.
+**Biodiversität** umfasst die genetische Vielfalt innerhalb der Arten (im Garten z. B. Sorten der Roten Johannisbeere), die Vielfalt der Arten (z. B. Steinobst der Gattung *Prunus*: Pflaume, Pfirsich, Aprikose, Kirschen, Schlehe) und die Vielfalt der Lebensräume (z. B. Teich, Wiese, Trockenmauer, Beet, Kompost, Totholzhaufen, Hecke). Sie ist weltweit gefährdet, doch viele Menschen – vor allem in Städten – nehmen das Verschwinden von Arten kaum wahr; Pflanzen erscheinen oft nur als undifferenziertes Hintergrundgrün („**Pflanzenblindheit**“). Wer sich häufig mit Pflanzen beschäftigt, entwickelt einen Blick für die Formenvielfalt: Nur was ich kenne, kann ich auch schützen. Das Grundschulalter ist dafür eine besonders sensible Phase.
+
+Spontan wachsende Wildpflanzen werden als „Unkraut“ bekämpft. **In der Natur gibt es kein Unkraut.** Man jätet, um den Nutzpflanzen bessere Bedingungen zu verschaffen: Wildpflanzen konkurrieren mit ihnen um **Wasser, Mineralstoffe und Licht**. Besonders die Arten, die Stickstoff anzeigen, wachsen sehr schnell, andere vermehren sich stark.
 - Viele Wildpflanzen sind **Bioindikatoren** (Zeigerpflanzen): Sie geben Hinweise auf Standort- und Wachstumsbedingungen. Manche sind essbar, z. B. Vogelmiere und Portulak.
-- **Saatreihen beschildern**, damit man aufkeimende Kultur- und Wildpflanzen unterscheiden kann. Wer unsicher ist, wartet, bis die Pflanzen groß genug sind, und jätet dann gezielt um die Nutzpflanzen herum.
-- **Samenbank:** Welche Wildpflanzensamen im Boden stecken, zeigt eine Bodenprobe in Töpfen, regelmäßig, aber nicht zu stark gegossen und anfangs mit einer Plastiktüte abgedeckt. Die Keimlinge sind nicht einfach zu bestimmen.
+- **Saatreihen beschildern**, damit man aufkeimende Kultur- und Wildpflanzen unterscheiden und anhand der Anordnung entscheiden kann, was erwünscht ist. Wer unsicher ist, wartet, bis die Pflanzen groß genug sind, und jätet dann gezielt um die Nutzpflanzen herum.
+- **Samenbank:** Welche Wildpflanzensamen im Boden stecken, zeigt eine Bodenprobe in Töpfen, regelmäßig, aber nicht zu stark gegossen und anfangs mit einer Plastiktüte abgedeckt. Die Samen keimen nach und nach; die Keimlinge sind nicht einfach zu bestimmen.
 
 ### Wildpflanzen und ihre Eigenschaften [[lkb 118]]
 | Wildpflanze | Zeigt an | Besonderheiten |
 |---|---|---|
-| Giersch | Stickstoff | bildet unterirdische Ausläufer, junge Blätter essbar |
-| Knoblauchsrauke | Stickstoff, lockeren Boden | Wildsalatpflanze, Größe zeigt den Stickstoffgehalt |
+| Giersch | Stickstoff | bildet unterirdische Ausläufer, hohes Ausbreitungspotenzial, junge Blätter essbar |
+| Knoblauchsrauke | Stickstoff, lockeren Boden | Wildsalatpflanze, Größe (5 cm bis 1 m) zeigt den Stickstoffgehalt |
 | Zurückgekrümmter Fuchsschwanz | Stickstoff, Wärme | gutes Wildgemüse, eiweißreiche Körner |
-| Gänseblümchen | | Rosettenpflanze, blüht fast das ganze Jahr, Blätter und Blüten essbar, Knospen als Kapernersatz |
+| Acker-Gauchheil | mäßig Stickstoff | früher als Arzneipflanze gegen Dummheit verwendet (Name!) |
+| Gänseblümchen | | Rosettenpflanze, blüht fast das ganze Jahr (*Bellis perennis*), junge Blätter und Blüten essbar, Knospen als Kapernersatz |
 | Viermänniges Schaumkraut | Stickstoff | weit ausgeschleuderte Samen, Blätter wie Kresse verwendbar |
 | Garten-Wolfsmilch | Stickstoff, Lehmboden | **stark giftig und hautreizend** |
 | Kleinblütiges Knopfkraut | Stickstoff, Bodengare | bis zu 300.000 Früchte pro Pflanze, junge Blätter essbar |
 | Weicher Storchschnabel | Trockenheit bis Wechselfeuchte, Magerkeit | Schleuderfrüchte mit großer Reichweite |
-| Gewöhnlicher Gundermann | Stickstoff | Bodenkriecher, in geringen Mengen als Würze, schwach giftig |
+| Gewöhnlicher Gundermann | Stickstoff | Bodenkriecher, in geringen Mengen als Würze in Salaten, schwach giftig |
+| Einjähriges Rispengras | Stickstoff, Überdüngung, Tritt | blüht ganzjährig |
 | Gewöhnliches Greiskraut | Stickstoff, Bodengare | **stark giftig** |
 | Vogelmiere | Stickstoff, Überdüngung | Wildgemüse |
 
 ### Attraktive Wildpflanzen [[lkb 119]]
-Es gibt auch **attraktive Wildpflanzen**. Einheimische Wildpflanzen
+Es gibt auch **attraktive Wildpflanzen**! Empfohlen wird, bevorzugt einheimische Wildpflanzen statt exotischer Zierpflanzen zu verwenden. Einheimische Wildpflanzen
 - sind in der Natur oft gefährdet und bekommen im Garten eine Chance zum Überleben,
 - kommen häufig mit den Standortbedingungen besser zurecht als Exoten,
 - bieten zahlreichen Insektenarten Nahrung, z. B. Wildbienen, und einheimischen Nutzinsekten Lebensraum,
 - haben bei guter Auswahl einen reizvollen gestalterischen Wert.
-Beispiele: Wilde Möhre, Karthäuser-Nelke, Gewöhnlicher Natternkopf, Wiesen-Salbei, Scharfer Mauerpfeffer, Echtes Seifenkraut. Saatgut und Jungpflanzen gibt es in Wildpflanzen-Gärtnereien, oft im Versand.
+Saatgut und Jungpflanzen gibt es in Wildpflanzen-Gärtnereien, oft im Versand.
+
+| Attraktive Wildpflanze | Standort im Garten |
+|---|---|
+| Färber-Hundskamille | Trockenstandort |
+| Pfirsichblättrige Glockenblume | Rabatte |
+| Gewöhnlicher Blasenstrauch | Hecke |
+| Besenginster | Trockenstandort |
+| Wilde Möhre | Rabatte, Saumbiotop |
+| Karthäuser-Nelke | Rabatte, Trockenstandort |
+| Wilde Karde | Rabatte, Trockenstandort |
+| Diptam | Rabatte, Trockenstandort |
+| Gewöhnlicher Natternkopf | Rabatte, Trockenstandort |
+| Färber-Ginster | Rabatte, Trockenstandort |
+| Blutroter Storchschnabel | Rabatte |
+| Gewöhnliches Sonnenröschen | Rabatte, Trockenstandort |
+| Echte Goldnessel | Rabatte, Saumbiotop |
+| Gefleckte Taubnessel | Rabatte, Saumbiotop |
+| Gewöhnliches Leinkraut | Rabatte, Trockenstandort |
+| Dornige Hauhechel | Rabatte, Trockenstandort |
+| Blauweiderich | Rabatte |
+| Hunds-Rose | Strauchrose, Rosenbeet, Hecke |
+| Essig-Rose | Strauchrose, Rosenbeet, Hecke |
+| Wiesen-Salbei | Wiese, Saumbiotop |
+| Echtes Seifenkraut | Rabatte |
+| Scharfer Mauerpfeffer | Trockenstandort, Rabatte, Dachbegrünung |
+| Kuckucks-Lichtnelke | Feuchtbiotop, feuchte Wiese |
+| Aufrechter Ziest | Rabatte, Trockenstandort |
+| Edel-Gamander | Rabatte, Trockenstandort |
+| Großblütige Königskerze | Rabatte, Trockenstandort |
+| Echtes Eisenkraut | Rabatte |
 
 ### Vorsicht: Giftpflanzen [[lkb 115–116]]
-Die Gefahr, sich an Pflanzen zu vergiften, sollte man **weder über- noch unterschätzen**. Kleine Kinder stecken alles in den Mund, ältere naschen aus Neugier. **Tödliche Vergiftungen entstehen eher durch Verwechslungen**, z. B. wenn **Herbstzeitlose oder Maiglöckchen mit Bärlauch** verwechselt und in großer Menge gegessen werden.
+Die Gefahr, sich an Pflanzen zu vergiften, sollte man **weder über- noch unterschätzen**. Mit zunehmender Naturentfremdung geht das Wissen über den richtigen Umgang verloren, und es entsteht leicht Hysterie. Kleine Kinder stecken alles in den Mund (das kann nur eine Aufsichtsperson verhindern), ältere naschen aus Neugier eine giftige Beere, Jugendliche „experimentieren“ z. B. mit Engelstrompete oder Stechapfel. **Tödliche Vergiftungen entstehen eher durch Verwechslungen**, z. B. wenn **Herbstzeitlose oder Maiglöckchen mit Bärlauch** verwechselt und in großer Menge gegessen werden.
 - Alle giftigen Pflanzen aus dem Schulgarten zu entfernen, ist wenig sinnvoll. Die Kinder sollen sie **kennenlernen**, um Gefahren realistisch einzuschätzen.
 - Man isst nur, was man **sicher kennt**. Für den Rest gilt: **Nur schauen, nicht kauen!**
 - Die Aussage von Paracelsus, dass **allein die Dosis das Gift macht**, weist auf den fließenden Übergang von der Heil- zur Giftpflanze hin.
 - Beispiel **Gewöhnliche Kornrade** (Agrostemma githago): Ihre giftigen Samen wurden früher mit dem Getreide geerntet und gemahlen, das führte zu Massenvergiftungen durch verunreinigtes Brotmehl. Durch bessere Saatgutreinigung verschwanden die Vergiftungsfälle und die Kornrade selbst fast.
 - Ein **klar begrenzter, gut beschilderter Giftpflanzengarten** kann sinnvoll sein, um heimische Giftpflanzen und ihre tatsächlichen Gefahren kennenzulernen.
 - Auch rohe Bohnenkerne, Beeren von Kartoffelpflanzen und grün gewordene Kartoffeln sind giftig.
-- Bei Augen- oder Hautkontakt reichlich mit Wasser spülen. Bei Vergiftung ruhig bleiben, kein Erbrechen mit Salzwasser herbeiführen und **keine Milch** geben. Die Telefonnummer der nächsten Giftnotrufzentrale vorab notieren.
-- Für die Beratung wichtig: Wer (Alter, Gewicht), was (Name der Pflanze), wann, welche Menge, was wurde unternommen, wie geht es dem Kind, Rückrufnummer.
+- Bei Vergiftungen gilt es vor allem Ruhe zu bewahren: Es darf weder mit Salzwasser Erbrechen herbeigeführt, noch Milch zum Trinken verabreicht werden, denn Milch ermöglicht erst die Aufnahme von fettlöslichen Giften! Nach Augen- oder Hautkontakt wird die betroffene Stelle mit reichlich Wasser abgespült. Die Telefonnummer der nächsten Giftnotrufzentrale vorab notieren.
+- Für die Beratung wichtig: Wer (Alter, Gewicht), was (genauer Name von Giftstoff bzw. Pflanze), wann (genauer Zeitpunkt), welche Menge (genau oder höchstens mögliche Menge), was wurde unternommen, wie geht es dem Kind, Rückrufnummer. Pflanzenporträts und Vergiftungserscheinungen beschreibt z. B. der „Taschenatlas Giftpflanzen“.
 
 ### Bloß keine Zeit verlieren! [[gaf 24]]
 Manche Pflanzen sehen nicht nur schön aus, sie können auch extrem giftig sein. Daher ist Vorsicht geboten. Im Fall einer Vergiftung muss sofort gehandelt werden: Entweder eine Giftinformationszentrale in der Nähe oder einen ärztlichen Notdienst rufen. Wer von einer giftigen Frucht genascht hat, sollte Ruhe bewahren und als Erstes restliche Pflanzenteile aus dem Mund entfernen. Die Reste oder zusätzliche Pflanzenteile sollten mit zur ärztlichen Untersuchung genommen werden, insbesondere wenn die Pflanze unbekannt ist. Weitere Informationen und die App „Vergiftungsunfälle bei Kindern“ zum Download gibt es beim Bundesinstitut für Risikobewertung. [[gaf 25]]
