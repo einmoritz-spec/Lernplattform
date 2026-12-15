@@ -108,6 +108,13 @@ AB.quelle({ id: "gwb", cover: "Grund­schul­wörter­buch", fach: "deutsch", fa
     { name: "Schwierige Verbformen (S. 216–222)", grund: "Verbformen für eigene Eingaben bei Zeitformen und Konjugieren" },
     { name: "Fachbegriffe (S. 256)", grund: "Fachbegriffe Konsonant und Synonym" }] });
 
+AB.quelle({ id: "ssf", cover: "So schreibe ich fehler­frei", fach: "deutsch", farbe: "#2b8a3e", kurz: "So schreibe ich fehlerfrei", titel: "So schreibe ich fehlerfrei in der Grundschule",
+  autoren: "Holzwarth-Raether, Neidthardt", verlag: "Duden", jahr: "2016", pdf: "literatur/duden/ssf.pdf",
+  text: "Übungsheft zu fünf Rechtschreibstrategien: Mitsprechen, Nachdenken, Merken, Nachschlagen und Kontrollieren, mit Diktaten. Die Übungen stehen als fertige Blätter bei Deutsch → Rechtschreiben, die Nachschlage-Übungen im Baustein „Im Wörterbuch nachschlagen“, die Strategien des Hefts im Baustein „Rechtschreibstrategien“.",
+  inhalt: [{ name: "Übungsseiten und Diktate", grund: "Sammlung Rechtschreiben → Arbeitsblätter (Chips Mitsprechen, Nachdenken, Merken, Nachschlagen, Kontrollieren, Diktate)" },
+    { name: "Nachschlagen (S. 48, 49, 52)", grund: "Baustein „Im Wörterbuch nachschlagen“" },
+    { name: "Seiten, die an Bildern des Hefts hängen", grund: "nicht übernommen (S. 8, 9, 13, 16, 27, 47, 51, 55, 58, 59, 69)" }] });
+
 AB.quelle({ id: "dta", cover: "Text­aufgaben 4", fach: "mathe", farbe: "#c0392b", kurz: "Textaufgaben 4. Klasse", titel: "Textaufgaben 4. Klasse",
   autoren: "", verlag: "Duden", jahr: "",
   text: "Wissen, Üben und Testen zu Textaufgaben mit Zahlen, Geld, Längen, Gewichten, Rauminhalten und Zeit. Steht in Mathe unter „Textaufgaben“ der Bereiche Rechnen, Größen und Messen und Sachrechnen.",

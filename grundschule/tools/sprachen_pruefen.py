@@ -29,10 +29,11 @@ def teilen(x):
     return l
 saetze = lambda x: [s for s in ([x] if "{" in x else []) + teilen(norm(x.replace("\\n", " "))) if s]
 texte = set()
-for f in glob.glob("js/blatt/*.js") + glob.glob("js/blatt/bwgs/*.js"):
+for f in glob.glob("js/blatt/*.js") + glob.glob("js/blatt/bwgs/*.js") + glob.glob("js/blatt/ssf/*.js"):
     if "sprachen" in f: continue
     s = open(f, encoding="utf8").read()
     texte.update(re.findall(r'anw:\s*"([^"]+)"', s))
+    texte.update(re.findall(r'\btab\("([^"]+)"', s))   # ssf/blaetter.js: Tabellen-Aufgaben tab(anw, …)
     for m in re.finditer(r'[A-Z_]*(?:ANW|FRAGE)[A-Z_]*\s*=\s*[\[{](.*?)[\]}];', s, re.S):
         texte.update(x for x in re.findall(r'"([^"]{6,})"', m.group(1)) if x[0].isupper())
     texte.update(re.findall(r'text:\s*(?:d\s*=>\s*)?(?:[^"]*\?\s*)?"([A-ZÄÖÜ][^"]{8,}[.?!])"', s) if "erklaer" in f else [])
