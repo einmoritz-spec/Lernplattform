@@ -158,6 +158,7 @@ function textfeldXml(tx, dy, mitTyp) {
 }
 
 AB.exportWord = async (doc, art) => {
+  try { await AB.sprachenBereit(doc); } catch (err) { console.error(err); }
   await lade(lib("gemeinsam/lib/docx.iife.js"));
   const D = window.docx;
   const s = doc.s, m = s.rand ?? 14, heft = s.loch ? Math.max(0, (s.heft ?? 25) - m) : 0, heftOben = s.lochSeite === "oben";

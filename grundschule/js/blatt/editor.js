@@ -387,6 +387,7 @@ async function zeige(a, teil) {
   else if (teil?.[0] && ABSpeicher.holen(teil[0])) ABSpeicher.setze(teil[0]);
   doc = ABSpeicher.aktuell();
   migrieren(doc);
+  try { await AB.sprachenBereit(doc); } catch (err) { console.error(err); }
   if (!geteilt && !dateiSeite) { doc.geoeffnet = Date.now(); ABSpeicher.speichere(doc); }
   if (wahl && !doc.bs.find(b => b.id === wahl)) wahl = null;
   document.body.classList.toggle("ab-geteilt", geteilt);
@@ -861,7 +862,7 @@ function bandAktion(a, el) {
       ${s.sprache ? `<div class="ab-felder">${felder([{ t: "an", k: "spracheNur", l: "Nur Übersetzung (ohne Deutsch)" }], s, "s", "spa")}</div>` : ""}</div></div>`,
     pop => { bindeFelder(pop, s, false); pop.addEventListener("click", e => {
       if (e.target.closest("[data-sprauf]")) { sprOffen = !pop.querySelector(".ab-spr").classList.toggle("offen") ? false : true; return; }
-      const k = e.target.closest("[data-spr]"); if (!k) return; merken(); /* zweiter Klick auf die gewählte Sprache schaltet sie wieder aus */ if (k.dataset.spr && k.dataset.spr !== s.sprache) s.sprache = k.dataset.spr; else delete s.sprache; sprOffen = true; geaendert(true); bandPop?.neu?.(); }); }, "ab-lhpop");
+      const k = e.target.closest("[data-spr]"); if (!k) return; merken(); /* zweiter Klick auf die gewählte Sprache schaltet sie wieder aus */ if (k.dataset.spr && k.dataset.spr !== s.sprache) s.sprache = k.dataset.spr; else delete s.sprache; sprOffen = true; Promise.resolve(AB.sprachenBereit(doc)).catch(() => {}).then(() => { geaendert(true); bandPop?.neu?.(); }); }); }, "ab-lhpop");
   if (a === "export") return bandPopup(el, a, () => `<div class="ab-exp-art">${[["blatt", "Arbeitsblatt"], ["beide", "Mit Lösungen"], ["loes", "Nur Lösungen"]].map(([v, n]) => `<button data-art="${v}" class="${expArt === v ? "an" : ""}">${n}</button>`).join("")}</div>
       <button data-ex="pdf">${IC.pdf}<span>PDF<small>zum Drucken und Verschicken</small></span></button>
       <button data-ex="word">${IC.word}<span>Word<small>zum Weiterbearbeiten</small></span></button>
@@ -3919,5 +3920,5 @@ function ausgabeIn(h, seite) {
     : `<h2>Exportieren</h2>${reihe("pdf", "PDF", IC.pdf)}${reihe("word", "Word (bearbeitbar)", IC.word)}`;
   h.onclick = e => { const b = e.target.closest(".ab-ausgabe"); if (!b) return; const { wie, art } = b.dataset; if (wie === "druck") drucken(art); else exportieren(wie, art); };
 }
-return { zeige, weg };
+return { zeige, weg, neuZeichnen: () => { try { zeichne(); } catch (err) { console.error(err); } } };
 })();
