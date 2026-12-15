@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Wer frisst wen? Nahrungsbeziehungen, Gleichgewicht in der Natur und Schutz bedrohter Arten.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb5, pr-nawi-dah3
 bild: sachunterricht/nahrungskette.svg
-buch: lkb 132–133 | wrb 96–97, 130–131 | wf 13, 17, 21, 29, 33, 37, 41, 53, 55, 57, 61, 65, 69, 71, 73, 75, 76, 80–81, 89
+buch: lkb 132–133 | wrb 96–97, 130–131 | wf 13, 17, 21, 29, 33, 37, 41, 53, 55, 57, 61, 65, 69, 71, 73, 75, 76, 80–81, 89 | gaf 55, 57–58, 65, 69, 76–77
 schlagworte: Nahrungskette, Nahrungsnetz, Produzent, Pflanzenfresser, Fleischfresser, Allesfresser, Räuber, Beute, Gleichgewicht, Artenschutz, Rote Liste, Biodiversität, Wolf, Luchs
 ---
 ## Sachinfo
@@ -24,6 +24,14 @@ Gärten sind Ökosysteme, in denen Pflanzen mit Hilfe der Sonnenenergie aus Wass
 - **Konsumenten 3. Ordnung:** Greifvögel und Marder
 
 Zu den **Destruenten** gehören abbauende Organismen, die sich von abgestorbener, organischer Substanz ernähren; Bakterien und Pilze verarbeiten die Abbauprodukte zu anorganischen Endprodukten. Eine Sonderstellung hat der **Mensch**: Er greift als Konsument regelmäßig ein. Ohne seine Eingriffe stünde am Ende der natürlichen Entwicklung (Sukzession) in Mitteleuropa ein Wald. Im Schulgarten lassen sich die oft abstrakt bleibenden Begriffe mit konkreten Vorstellungen verbinden.
+
+### Wer frisst wen im Garten? [[gaf 55, 57–58, 65, 69, 76–77]]
+- **Spanische Wegschnecke:** Mit Vorliebe macht sie sich über junge Salatpflanzen her. Aber: Als Pflanzenfresserin trägt sie auch wesentlich zur Humusbildung bei. Zudem fördert sie die biologische Vielfalt, weil sie vielen anderen Arten wie dem Igel, den Käfern, Kröten, Schlangen oder verschiedenen Vogelarten als Nahrung dient.
+- **Amsel:** Als Schneckenfresserin ist die Amsel im Garten sehr nützlich.
+- **Maulwurf:** Maulwürfe sind nützliche Tiere, da sie Schädlinge wie Schnecken und Engerlinge fressen. Natürliche Feinde: Eule, Raubvögel, Fuchs, Wildschwein.
+- **Spinnen:** Spinnen sind ausgesprochen nützlich, da sie große Mengen uns häufig lästiger Insekten fangen.
+- **Wespen:** Einzelne Wespenstaaten jagen bis zu einem halben Kilogramm Insekten pro Tag.
+- **Feinde der Blattlaus:** Ein einziger Marienkäfer vertilgt pro Tag durchschnittlich 50 Blattläuse. Auch die Larven der Florfliege haben Blattläuse zum Fressen gern. Die Schlupfwespe sticht die Blattlaus und deponiert ihren eigenen Nachwuchs in deren Körper. Die Larve frisst die Laus dann innerlich auf.
 
 ### Nahrungsnetz
 In der Natur sind Ketten **verknüpft**: Ein Tier hat mehrere Nahrungsquellen und mehrere Fressfeinde. Das **Nahrungsnetz** zeigt Abhängigkeiten. Fällt eine Art weg, hat das Folgen für viele andere. [[ohne Beleg]]

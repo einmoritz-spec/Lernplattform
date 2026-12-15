@@ -6,7 +6,7 @@ kurz: Arbeiten im Jahreslauf, Wetter beobachten, Wasser sparen und Folgen des Kl
 lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, th10-sg-4, pr-geo-tb1, pr-nawi-tb5
 bild: schulgarten/gartenjahr.svg
 laender: th
-buch: lkb 147, 159–162, 183–188 | mat 6.1, 4.7 | gaf 40–43, 48–51
+buch: lkb 147, 159–162, 183–188 | mat 6.1, 4.7 | gaf 3, 40–43, 48–51
 schlagworte: Gartenjahr, Jahreszeiten, Frühling, Sommer, Herbst, Winter, Arbeitskalender, Frost, Eisheilige, Wetter, Regenmesser, Gießen, Regenwasser, Wasser sparen, Mulchen, Klimawandel, Trockenheit, Hitze
 ---
 ## Sachinfo
@@ -79,11 +79,30 @@ Temperatur, Niederschlag, Wind und Sonne wirken auf Pflanzen. Eine Wetterstation
 ### Klimawandel im Garten [[ohne Beleg]]
 Längere Hitze- und Trockenperioden, Starkregen, mildere Winter und Spätfröste nach früher Blüte werden häufiger. Der Wasserbedarf steigt. Mulch, Wasserspeicher, Schattenplätze, Hecken als Windschutz, angepasste Pflanzen und humusreicher Boden helfen.
 
-### Gartenarbeit im Jahreslauf [[gaf 40–43]] [[gaf 48–51]]
-- **Winter:** Beete planen (Fruchtfolge, Nachbarn), Gehölze im Februar und März schneiden – danach brüten die Vögel. Ab März Kompost umsetzen, Anzucht von Tomaten und Zucchini auf der Fensterbank, Nistkästen reinigen.
-- **Frühling:** Rosen schneiden, sobald die Forsythien blühen; nach dem letzten Frost Tomaten, Gurken, Kürbis und Salat pflanzen; Wildkräuter im Gemüsebeet jäten.
-- **Sommer:** morgens gießen, nicht in der Mittagssonne; mit Rasenschnitt mulchen; ernten, nachpflanzen oder Gründünger wie Phacelia säen; Stecklinge vermehren.
-- **Herbst:** Wintergemüse wie Grünkohl, Rosenkohl und Feldsalat; Regentonnen leeren, Werkzeug reinigen, empfindliche Pflanzen ins Winterquartier; Laub als Winterschutz verteilen, Stauden für Vögel und Insekten stehen lassen.
+### Was mache ich im Winter? [[gaf 40–41]]
+- **Gemüsebeet planen:** Die ruhige Jahreszeit kann gut dazu genutzt werden, sich zu überlegen, welches Beet im kommenden Jahr mit welcher Gemüsesorte bepflanzt wird.
+- **Gehölze schneiden:** Der späte Winter bildet den Auftakt für das kommende Gartenjahr. Im Februar und März tragen Obstbäume und Wildgehölze kein Laub und können gut geschnitten werden. Später sollte man die Gewächse in Ruhe lassen, da ab dann viele Vögel mit der Brut beginnen.
+- **Kompost umsetzen:** Sobald im März der letzte Frost weg ist, können die Komposthaufen umgesetzt werden. Jetzt ist der ideale Zeitpunkt, um den Humus in den Gemüsegarten und die Staudenbeete auszubringen.
+- **Gartenjahr vorbereiten:** Ende Februar, Anfang März ist es an der Zeit, mit der Anzucht von Tomaten, Zucchini oder einjährigen Blumen wie Kosmeen oder Sonnenblumen zu beginnen. Meist werden dazu die Samen in kleinen Anzuchtgewächshäusern ausgebracht, die auf der heimischen Fensterbank einen guten Platz finden.
+- **Reparaturen:** Der späte Winter ist auch eine gute Reparaturzeit. Wer einen Nistkasten im Garten hat, kann diesen im Februar oder März reinigen und aufhängen. Im März können die Beete geputzt werden.
+
+### Was mache ich im Frühling? [[gaf 42–43]]
+- **Rosen pflegen:** Sobald die Forsythien im April blühen, dürfen die Rosen wieder in Form gebracht werden. Totes Holz und verletzte Triebe werden entfernt.
+- **Frühlingsboten:** Wer über einen Balkon verfügt, darf ab April langsam die Winterbepflanzung herausnehmen und die Blumenkästen mit frischen Frühlingsboten bestücken – beispielsweise Hyazinthen. Wer seine Pflanzen umtopfen will, weil sie mal wieder frische Erde brauchen, erledigt das am besten auch im Frühjahr – bevor die Pflanzen zu wachsen beginnen.
+- **Gemüse pflanzen:** Ist der letzte Frost vorüber, kann der Garten mit Tomate, Gurke, Kürbis und Salaten bestückt werden. Viele einjährige Pflanzen wie Kartoffeln oder Tomaten haben einen hohen Nährstoffbedarf und freuen sich über Kompost oder organischen Dünger. Auch sollten die Pflanzen nicht zu dicht stehen, damit sie ordentlich Platz zum Wachsen haben. Und die meisten Pflanzen im Gemüsegarten mögen Nahrungskonkurrenz gar nicht. Daher sollten gerade im Gemüsegarten Wildkräuter regelmäßig gejätet werden.
+- **Rasenpflege:** Einmal im Jahr sollte der Rasen im Garten durchlüftet werden, in der Gärtnersprache „vertikutieren“ genannt.
+
+### Was mache ich im Sommer? [[gaf 48–49]]
+- **Richtig gießen:** Vor allem bei Hitze brauchen Rasen, Pflanzen und Co. reichlich Wasser. Um Geld zu sparen, sollte man die Pflanzen möglichst effizient und angemessen gießen. Das heißt: in den Morgenstunden und nicht in der prallen Sonne. Schlaue Gärtnerinnen und Gärtner mulchen ihre Beete mit Rasenschnitt. Das reduziert die Verdunstung und das Wasser bleibt länger im Boden.
+- **Die erste Ernte:** Allmählich werden die ersten Salate reif, Erdbeeren oder auch Johannisbeeren. Wenn im Gemüsegarten Felder abgeerntet sind, sollte man sich überlegen, was man nachpflanzt – beispielsweise Grünkohl oder Endiviensalat. Beerensträucher sollten direkt nach der Ernte beschnitten werden. Wer nichts mehr pflanzen oder säen möchte, sollte Gründünger wie Phacelia aussäen. Über deren Blüten freuen sich Wildbienen und andere Insekten.
+- **Stecklinge vermehren:** Ob Buchs, Lavendel, Hortensien, Flieder oder Salbei – viele Pflanzen kann man als sogenannte Stecklinge vermehren.
+- **Garten gestalten:** Wer einen Teich anlegen, einen Springbrunnen oder eine Trockenmauer bauen will, wartet sehnsüchtig auf die warme Jahreszeit. Während man im Winter plant, geht es im frostfreien Frühjahr und im Sommer an die Umsetzung.
+
+### Was mache ich im Herbst? [[gaf 50–51]]
+- **Weiterpflanzen erlaubt:** Solange der Boden frostfrei ist, kann man pflanzen. Auch im Gemüsegarten geht es weiter. Jetzt schlägt die große Stunde des Wintergemüses wie Grünkohl, Rosenkohl, Feldsalat, Pastinaken oder Topinambur.
+- **Winterfest machen:** Wasserbehälter und Regentonnen müssen geleert werden, damit der Frost sie nicht beschädigt; der Gartenschlauch sollte ebenfalls ins Winterquartier ziehen. Die Werkzeuge können gereinigt und das Gewächshaus für die nächste Gartensaison auf Vordermann gebracht werden.
+- **Pflanzen schützen:** Wenn der erste Frost droht, ist es an der Zeit, die empfindlichen Kübelpflanzen wie Oleander, Rosmarin oder Agaven ins Winterlager zu schaffen. Auch müssen die Dahlien und Gladiolen aus der Erde geholt werden. Wer Laub im Garten hat, verteilt es auf freie Stellen in Beeten oder unter Sträuchern und gönnt den Pflanzen so einen guten Winterschutz, der zudem die Bodenvitalität erhöht.
+- **Vögel füttern:** Viele heimische Vogelarten überwintern hier und freuen sich über ein zusätzliches Nahrungsangebot. Übrigens: Wer abgeblühte Stauden im Herbst stehen lässt, sorgt ganz automatisch für eine Erweiterung des winterlichen Futterangebots.
 
 ## Typische Fehler
 - Im Winter gebe es im Garten nichts zu tun. Man plant, sortiert Saatgut, pflegt Geräte und baut Nisthilfen. [[mat 6.1]]
@@ -136,6 +155,10 @@ Zwei Töpfe mit gleicher Erde gleich gießen, einen mit Rasenschnitt abdecken. N
 - **Wasser sparen:** Gießen am Morgen, Mulchen, Regenwasser sammeln. [[lkb 161]]
 - **Regentonne aufstellen und Wasserverbrauch messen.** [[ohne Beleg]]
 - **Wetterstation** im Schulgarten mit Wetterprotokoll. [[ohne Beleg]]
+
+### Aus der Gartenfibel [[gaf 3, 40]]
+- **Fragen zum Gartenjahr:** Was wächst alles in einem Garten und wann kann welches Gemüse oder Obst geerntet werden? Und was ist in den verschiedenen Jahreszeiten zu tun?
+- **Gemüsebeet planen:** Was stand letztes Jahr auf der Fläche? Wie sieht eine gute Fruchtfolge aus, welche Pflanzen vertragen sich gut?
 
 ## Differenzierung
 - **Hilfen:** Kalendervorlage, Symbole, Wetterprotokoll mit Ankreuzen.

@@ -42,47 +42,48 @@ Etwa drei Viertel der Wildbienenarten nisten im Boden und brauchen sonnige, weni
 ### Was Bestäuber an Blüten lieben [[bfp 18–19]]
 Mit dem Rüssel saugen Bienen Nektar; wie gut sie herankommen, hängt von der Blütenform ab – die Rüssel sind 1 mm (Maskenbienen) bis 21 mm (Pelzbienen) lang. Pollen tragen sie in Haarbürsten oder Körbchen an den Beinen oder in einer Bauchbürste. Hummeln schütteln Pollen durch Vibration aus der Blüte. Honigbienen verarbeiten Nektar im Stock zu Honig; einzeln lebende Wildbienen legen in jede Brutzelle ein Pollenpaket mit einem Ei.
 
-> Ohne Wildbienen geht nichts: In Deutschland gibt es mehr als 500 Arten, viele davon sind bedroht. [[gaf 66]]
+### Wild und wichtig [[gaf 66]]
+Ohne Wildbienen geht nichts. Als Bestäuberinnen gehören sie zu den wichtigsten Arbeitskräften im Garten und in der Landwirtschaft. Allein in Deutschland gibt es mehr als 500 Arten, viele davon sind bedroht.
 
 ## Steckbriefe
 :::steckbrief Erdhummel [[gaf 66]]
 Latein: Bombus terrestris
 bild: schulgarten/fibel/erdhummel.webp
 gruppe: Wildbienen aus der Gartenfibel
-Größe: Weibchen 11 bis 17 mm, Männchen 14 bis 16 mm
-Nest: in verlassenen Mäusenestern und Maulwurfsbauten, manchmal unter Dielen in Schuppen
+Größe: 11 bis 17 mm (w), 14 bis 16 mm (m)
+Wissenswert: Sie nistet in verlassenen Mäusenestern und Maulwurfsbauten, manchmal auch unter Dielen in Schuppen.
 :::
 
 :::steckbrief Gehörnte Mauerbiene [[gaf 66]]
 Latein: Osmia cornuta
 bild: schulgarten/fibel/gehoernte-mauerbiene.webp
 gruppe: Wildbienen aus der Gartenfibel
-Größe: Weibchen 12 bis 15 mm, Männchen 11 bis 13 mm
-Nest: in Hohlräumen wie Pflanzenstängeln, Spalten und Mauerritzen
+Größe: 12 bis 15 mm (w), 11 bis 13 mm (m)
+Wissenswert: Sie nistet in Hohlräumen wie Pflanzenstängeln, Spalten und Mauerritzen.
 :::
 
 :::steckbrief Graue Sandbiene [[gaf 66]]
 Latein: Andrena cineraria
 bild: schulgarten/fibel/graue-sandbiene.webp
 gruppe: Wildbienen aus der Gartenfibel
-Größe: Weibchen 13 bis 15 mm, Männchen 10 bis 13 mm
-Nest: einzeln oder in kleinen Gruppen in Erdnestern
+Größe: 13 bis 15 mm (w), 10 bis 13 mm (m)
+Vorkommen: Sie nistet einzeln oder in kleineren Gruppen in Erdnestern.
 :::
 
 :::steckbrief Hosenbiene [[gaf 67]]
 Latein: Dasypoda hirtipes
 bild: schulgarten/fibel/hosenbiene.webp
 gruppe: Wildbienen aus der Gartenfibel
-Größe: Weibchen 13 bis 15 mm, Männchen 11 bis 14 mm
-Nest: in selbst gegrabenen Gängen in Sand oder lockerer Erde
+Größe: 13 bis 15 mm (w), 11 bis 14 mm (m)
+Vorkommen: Sie nistet in selbst gegrabenen Hohlräumen im Sand bzw. in lockerer Erde.
 :::
 
 :::steckbrief Blutbiene [[gaf 67]]
 Latein: Sphecodes albilabris
 bild: schulgarten/fibel/blutbiene.webp
 gruppe: Wildbienen aus der Gartenfibel
-Größe: Weibchen 11 bis 15 mm, Männchen 10 bis 14 mm
-Lebensweise: Kuckucksbiene: Sie legt ihre Eier in die Brutzellen anderer Bienen.
+Größe: 11 bis 15 mm (w), 10 bis 14 mm (m)
+Wissenswert: Sie lebt als Kuckucksbiene bei anderen Bienen und nutzt deren Brutzellen.
 :::
 
 ## Pflanzenlexikon

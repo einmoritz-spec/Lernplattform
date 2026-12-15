@@ -6,7 +6,7 @@ kurz: Woraus Gartenerde besteht, warum Regenwürmer wichtig sind und wie Kompost
 lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, pr-nawi-tb5, pr-geo-tb1, pr-ne
 bild: schulgarten/kompost.svg
 laender: th
-buch: lkb 23–28, 58–62 | mat 1.1–1.8, 1.16–1.18 | gaf 44–47
+buch: lkb 23–28, 58–62 | mat 1.1–1.8, 1.16–1.18 | gaf 44–47, 56–57
 schlagworte: Boden, Erde, Humus, Sand, Lehm, Ton, Regenwurm, Kompost, Bodenlebewesen, Zersetzung, Mulch, Nährstoffe, Kreislauf
 ---
 ## Sachinfo
@@ -56,10 +56,25 @@ Käufliche Blumenerde besteht meist aus **Torf**. Er stammt aus Hochmooren, die 
 Mit einfachen Feldmethoden lassen sich Bodeneigenschaften erkunden. Für Kinder der Grundschule eignen sich besonders die **Fingerprobe**, die **Schlämmprobe**, die **Gießprobe** zum Wassergehalt, das Abschätzen von **Humus** an der Farbe und die **Krümelstabilität**. Das „Bodenlabor“ ist im Buch für die Sekundarstufe I gedacht; die pH-Messung (Testset) und die Bodenluft-Messung lassen sich in der Grundschule höchstens vorführen.
 
 ### Gärtnern ohne Torf [[gaf 44–45]]
-In Deutschland werden jedes Jahr schätzungsweise zehn Millionen Kubikmeter Torf für den Gartenbau verbraucht. Beim Abbau werden viele Klimagase frei, und Moore als Lebensraum gehen verloren. Moore bedecken nur drei Prozent der Erde, speichern aber doppelt so viel Kohlenstoff wie alle Wälder zusammen. Besser: eigener Kompost oder torffreie Erde (aus Grünschnitt-Kompost, Rindenhumus, Holz- und Kokosfasern).
+Jedes Frühjahr stapeln sich in Gartencentern und Baumärkten die Säcke mit frischer Blumenerde. Vielen Menschen ist dabei nicht bewusst, dass sich in den Säcken mit der Aufschrift „Erde“ zu einem großen Teil Torf befindet – der Stoff, aus dem unsere Moore bestehen. Schätzungsweise zehn Millionen Kubikmeter Torf werden in Deutschland jedes Jahr für den Gartenbau verbraucht. Das Problem: Der Abbau von Torf setzt enorme Mengen Klimagase frei. Das geschieht nicht nur bei uns, sondern überall in Europa, wo der Torf für den deutschen Markt abgebaut wird. Werden dort auch noch intakte Moore zerstört, bedeutet das den Verlust einer großen Artenvielfalt, wertvoller Lebensräume und wichtiger Kohlenstoffspeicher. Moore bedecken nur drei Prozent der Erde, speichern jedoch doppelt so viel Kohlenstoff wie alle Wälder zusammengenommen.
 
-### Kompost Schicht für Schicht [[gaf 46–47]]
-Unten etwa 30 cm klein geschnittene Gartenabfälle, darauf 10 cm Gartenerde zum „Impfen“ mit Mikroorganismen. Dann trockene und feuchte Lagen abwechseln: Laub, Rasen-, Hecken- und Baumschnitt, Obst- und Gemüsereste, Kaffee- und Teesatz. **Keine Fleischreste.** Ist der Haufen auf ein Drittel geschrumpft, wird er umgesetzt. Nach etwa einem Dreivierteljahr ist der Kompost reif, krümelig und riecht nach Walderde; vor dem Ausbringen sieben.
+Als kostengünstige Alternative eignet sich vor allem Kompost aus dem eigenen Garten. Er belebt den Boden und gibt ihm wichtige Nährstoffe zurück. Wer keinen Kompost besitzt, kann auch auf torffreie Erde aus dem Baumarkt oder Gartencenter zurückgreifen. Sie wird meist auf Basis von Kompost aus Grünschnitt und Rinden, Rindenhumus oder Holzfasern aus Nadelhölzern und Kokos hergestellt. Also: Es geht auch ohne Torf!
+
+### Kompost: Turbo für den Garten [[gaf 46–47]]
+Kompost ist die umweltfreundlichste und günstigste Möglichkeit, dem Boden Nährstoffe zuzuführen und seine Struktur zu verbessern. Die Optik ist nicht so entscheidend, solange von allen Seiten Luft an den Inhalt gelangt.
+- **Erste Schicht:** Die erste Schicht besteht aus klein geschnittenen Gartenabfällen. Sie kommt direkt auf die Erde und sollte etwa 30 Zentimeter hoch sein.
+- **„Impfen“:** Da ohne Mikroorganismen nichts passiert, folgt eine zehn Zentimeter dicke Schicht Gartenerde. Fachleute nennen das „impfen“.
+- **Was auf den Haufen kommt:** Im Grunde fast alles, was im Garten und Haushalt an organischen Abfällen zu finden ist. Das reicht von Laub sowie Rasen-, Hecken- und Baumschnitt über Reste von Obst, Gemüse bis zu Kaffee- und Teeresten, Holzasche und in kleinen Mengen auch Zeitungspapier. Im besten Fall wechseln sich trockene und feuchte Lagen ab. **Wichtig: Fleischreste gehören nicht auf den Kompost.**
+- **Schließen und umgraben:** Ist der Kompost voll, wird er geschlossen. Entweder mit einem Deckel oder einer Schicht Grasschnitt. Alternativ helfen auch Gurken oder Kürbisse. Mit ihren großen Blättern decken sie den Kompost auf natürliche Weise ab. Ist der Inhalt auf ein Drittel zusammengeschrumpft, muss der Kompost umgegraben werden. So wird die Durchlüftung gefördert. Außerdem wird deutlich, ob der Kompost zu feucht ist und Fäulnis droht. In diesem Fall hilft das Einarbeiten von grobem und trockenem Material.
+- **Reifer Kompost:** Nach etwa einem Dreivierteljahr ist der Kompost reif; er besitzt eine krümelige Struktur und riecht nach Walderde. Bevor man ihn als Dünger in Beete einarbeitet, sollte er jedoch durch ein Wurfgitter gesiebt werden. Grobe Reste kommen auf einen neuen Komposthaufen und das Spiel beginnt von vorne.
+
+### Kleine Tierchen im Boden [[gaf 56–57]]
+- **Regenwürmer:** Sie sind taub, blind und atmen durch ihre Haut. Sie sorgen dafür, dass die Gartenerde locker und nährstoffreich ist.
+- **Asseln:** Modernde Pflanzenteile sind ihre Hauptnahrung, deshalb sind sie beispielsweise im Kompost sehr nützlich.
+- **Springschwänze:** Sie ernähren sich von abgestorbenen Pflanzenteilen, nur bei starker Vermehrung fressen sie auch zarte Wurzeln an.
+- **Ameisen:** Sie halten natürliche Fressfeinde von Blattläusen ab, wälzen aber auch den Boden um und tragen Samen weiter.
+
+Steckbriefe dieser Tiere stehen unter [Nützlinge und naturnaher Garten](#/thema/schulgarten/nuetzlinge).
 
 ## Typische Fehler
 - Erde sei „nur Dreck“ – sie ist die Lebensgrundlage und voller Leben.

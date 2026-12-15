@@ -112,14 +112,20 @@ Die Beeren reifen etwa zum Johannistag (24. Juni), im Norden und in höheren Lag
 - Das Buch hält **Sträucher** für schulgartengeeigneter als Stämmchen: preiswerter, robuster, ohne Anbinden. Vermehrung meist durch Steckhölzer oder Absenker.
 - Empfohlene Sorten: Johannisbeeren „Jonkheer van Tets“ (rot, früh), „Junifer“ (rot, spät), „Rosalinn“ (rosa) und „Weiße Versailler“ (weiß). Bei Stachelbeeren sind mehltauunempfindliche Sorten wie „Invicta“, „Hinnonmäki“ oder „Redeva“ eine gute Wahl.
 
-### Erdbeere: keine echte Beere [[gaf 23]]
-Botanisch ist die Erdbeere eine **Sammelnussfrucht**: Die kleinen gelben Punkte sind die eigentlichen Früchte (Nüsschen). Das rote Fruchtfleisch ist eine **Scheinfrucht**. Erdbeeren gehören zu den Rosengewächsen.
+### Beeren des Gartens [[gaf 22–23]]
+Beerenobst ist gesund, recht einfach in der Pflege und selbst in kleinen Gärten findet sich leicht noch eine freie Ecke – kein Wunder, dass es bei Hobbygärtnerinnen und -gärtnern so beliebt ist.
 
-### Echter Mehltau [[gaf 21]]
-Weißer, später bräunlicher Belag zeigt die Pilzkrankheit, die auch Johannisbeeren befällt. Befallene Teile zurückschneiden und nicht auf den Kompost geben; beim Neukauf mehltauresistente Sorten wählen.
+**Und was ist mit der Erdbeere?** Eine der beliebtesten Beeren ist die Erdbeere. Doch aus botanischer Sicht ist sie gar keine Beere, sondern zählt zu den sogenannten **Sammelnussfrüchten**. Die kleinen gelben Punkte der Erdbeere sind die wirklichen Einzelfrüchte. Es handelt sich um kleine Nüsschen, die die Samen der Erdbeere bilden und mit der sie sich fortpflanzen kann. Das rote Fruchtfleisch der Erdbeere dient lediglich zur Verbreitung der Samen. Fachleute nennen so etwas eine **Scheinfrucht**. Um es noch verwirrender zu machen: Erdbeeren gehören zur Familie der Rosengewächse. Somit haben sie viel mehr Ähnlichkeit mit Hagebutten als etwa mit einer Johannisbeere, deren Frucht sich aus einem einzigen Fruchtknoten bildet.
 
-### Säulenobst und Wildobst [[gaf 35]] [[gaf 37]]
-Säulenobst wächst schlank ohne Krone und passt in kleine Gärten oder Kübel. Wildobst wie Felsenbirne oder Apfelbeere ist Nahrung für Wildbienen und im Winter für Vögel.
+### Erst weiß, später braun: Echter Mehltau [[gaf 21]]
+Echter Mehltau trübt regelmäßig die Freude an Gemüse, Obst und Co. Zu erkennen ist die Pilzkrankheit als weißer, später bräunlicher Belag, der auch die Früchte der Johannisbeere angreift. Als Sofortmaßnahme empfiehlt sich: Pflanze zurückschneiden. Die befallenen Teile aber nicht auf dem Kompost entsorgen, damit die Erreger nicht im Garten bleiben. Offiziell gelistete Pflanzenstärkungsmittel helfen außerdem unterstützend und vorbeugend gegen pilzliche Schaderreger. Beim Kauf von neuen Pflanzen am besten gleich auf mehltauresistente Sorten achten.
+
+### Säulenobst und Wildobst [[gaf 35–37]]
+Ein ordentlicher Obstbaum sollte in keinem Garten fehlen.
+
+**Essbarer Sichtschutz:** Viele Obstbäume brauchen Platz. Doch was tun, wenn es im heimischen Garten genau daran mangelt? Wer dennoch eine große Pflanzenvielfalt unterbringen will, sollte auf Säulenobst zurückgreifen. Kennzeichnend ist eine schlanke und aufrechte Wuchsform. Zudem fehlt die Krone. Aufgrund der begrenzten Größe ist der Ertrag in der Regel zwar geringer als bei einem „normalen“ Obstbaum, zum Naschen reicht es aber allemal. Neuere Züchtungen lassen sich übrigens auch in Kübeln kultivieren, sodass sie selbst für Terrassen und Balkone geeignet sind.
+
+**Die wilde Verwandtschaft:** Neben den „klassischen“ Obstarten wie Apfel, Birne oder Zwetschge gibt es eine Vielzahl von Pflanzen mit genießbaren Früchten, die als „Wildobst“ bezeichnet werden. Für den Garten können diese Arten dennoch sehr interessant sein. Zum einen sind sie, wie etwa die Felsenbirne oder Apfelbeere, schön anzuschauen, zum anderen sind sie eine äußerst wertvolle Nahrungsquelle für Wildbienen und Insekten. Im Herbst und Winter stellen sie mit ihren Früchten zudem eine wichtige Nahrungsquelle für heimische Vogelarten dar.
 
 ## Steckbriefe
 :::steckbrief Johannisbeere [[gaf 20–21]]
@@ -130,7 +136,7 @@ gruppe: Beerenobst
 Erntezeit: ab etwa dem Johannistag (24. Juni) bis August, je nach Sorte [[ohne Beleg]]
 Standort: hell, verträgt aber auch Schatten
 Boden: locker, tiefgründig
-Text: Sie ist reich an Vitamin C; die Schwarze Johannisbeere enthält noch mehr. Ihren Namen hat sie vom Johannistag, ab dem die Beeren reif werden.
+Text: Die Rote Johannisbeere ist wegen ihrer Früchte eine beliebte Gartenpflanze. Weiß, schwarz oder rot – die Johannisbeere gibt es in verschiedenen Varianten. Sie mag relativ trockene und humusreiche Böden. Und sie mag Sonne. Je mehr Sonne, desto mehr rote Beeren. Diese sind sehr gesund, da sie viel Vitamin C enthalten, aber auch reichlich Mineral- und Ballaststoffe. Doch woher haben die Beeren eigentlich ihren Namen? Ganz einfach: Sie erreichen ungefähr ab dem Johannistag am 24. Juni ihre optimale Reife. Die Früchte der Schwarzen Johannisbeere enthalten übrigens noch mehr Vitamin C.
 :::
 
 :::steckbrief Zwetschge [[gaf 34–35]]
@@ -141,7 +147,7 @@ gruppe: Baumobst
 Höhe: 4 bis 10 Meter
 Blütezeit: März bis Mai
 Erntezeit: Mitte Juli bis Oktober (je nach Sorte)
-Text: Zwetschgen sind länglich mit deutlicher Bauchnaht, Pflaumen eher rund. Auch Mirabelle und Reneklode gehören zu den Pflaumen.
+Text: Zwetschgen besitzen einen süßsäuerlichen Geschmack. Die Zwetschge und die Pflaume sind nahe miteinander verwandt. Sichtbarer Unterschied: Zwetschgen sind länglich und haben eine deutliche Bauchnaht, Pflaumen sind eher gleichmäßig rund. Trockenobst, Fruchtaufstrich, Kuchen oder Kompott – Zwetschgen lassen sich ungemein vielseitig verarbeiten. Tipp: Wer nach einer Alternative sucht, kann den Garten auch mit einer anderen Unterart der Pflaume verschönern – etwa der Reneklode oder der Mirabelle.
 :::
 
 :::steckbrief Stachelbeere [[gaf 22]]
@@ -195,7 +201,7 @@ bild: schulgarten/fibel/kirsche.webp
 gruppe: Baumobst
 Sorten: 500 (Süß-, Sauer-, Wildkirsche)
 Erntezeit: Mai bis August (je nach Sorte)
-Wissenswert: In Japan wird die Kirschblüte mit dem Fest Hanami gefeiert.
+Wissenswert: In Japan ist Hanami, das Fest zur Feier der Kirschblüte, ein wichtiges Ereignis.
 :::
 
 :::steckbrief Birne [[gaf 36]]
@@ -213,7 +219,7 @@ bild: schulgarten/fibel/apfel.webp
 gruppe: Baumobst
 Sorten: etwa 20.000
 Erntezeit: Juli bis Oktober (je nach Sorte)
-Wissenswert: Rund 20 Kilo isst jede Person in Deutschland im Jahr – kein Obst ist beliebter.
+Wissenswert: Rund 20 Kilo werden durchschnittlich pro Person und Jahr in Deutschland verzehrt. Kein Obst ist beliebter. Es gibt Sorten, die gegen Schorf, Mehltau und Feuerbrand resistent sind.
 :::
 
 ## Typische Fehler

@@ -129,11 +129,16 @@ Die Gefahr, sich an Pflanzen zu vergiften, sollte man **weder über- noch unters
 - Bei Augen- oder Hautkontakt reichlich mit Wasser spülen. Bei Vergiftung ruhig bleiben, kein Erbrechen mit Salzwasser herbeiführen und **keine Milch** geben. Die Telefonnummer der nächsten Giftnotrufzentrale vorab notieren.
 - Für die Beratung wichtig: Wer (Alter, Gewicht), was (Name der Pflanze), wann, welche Menge, was wurde unternommen, wie geht es dem Kind, Rückrufnummer.
 
-### Erste Hilfe bei Vergiftung [[gaf 25]]
-Sofort Giftinformationszentrale oder ärztlichen Notdienst anrufen, Ruhe bewahren, Pflanzenreste aus dem Mund entfernen und die Pflanze zur Untersuchung mitnehmen. Wasser trinken lassen, **keine Milch**. Das Bundesinstitut für Risikobewertung bietet die App „Vergiftungsunfälle bei Kindern“.
+### Bloß keine Zeit verlieren! [[gaf 24–25]]
+Manche Pflanzen sehen nicht nur schön aus, sie können auch extrem giftig sein. Daher ist Vorsicht geboten. Im Fall einer Vergiftung muss sofort gehandelt werden: Entweder eine Giftinformationszentrale in der Nähe oder einen ärztlichen Notdienst rufen. Wer von einer giftigen Frucht genascht hat, sollte Ruhe bewahren und als Erstes restliche Pflanzenteile aus dem Mund entfernen. Die Reste oder zusätzliche Pflanzenteile sollten mit zur ärztlichen Untersuchung genommen werden, insbesondere wenn die Pflanze unbekannt ist. Wer sich vergiftet hat, sollte reichlich Wasser trinken, allerdings keinesfalls Milch, da diese die Aufnahme mancher Substanzen begünstigen kann. Weitere Informationen und die App „Vergiftungsunfälle bei Kindern“ zum Download gibt es beim Bundesinstitut für Risikobewertung.
 
-### Kräuter auf dem Balkon [[gaf 29]]
-Rosmarin, Thymian und Lavendel brauchen viel Sonne. Auf schattigen Balkonen gedeihen eher Farn, Fuchsie oder Fleißiges Lieschen.
+### Die richtige Würze [[gaf 28–29]]
+Frische Kräuter aus dem Beet gehören in jeden Garten. Viele sind eher anspruchslos und demzufolge pflegeleicht.
+
+**Alles eine Frage des Blickwinkels:** Die Bepflanzung des eigenen Balkons hängt stark von der Größe und der Ausrichtung des Balkons ab. Klassische Gewürzpflanzen wie Rosmarin, Thymian oder Lavendel kommen mit viel Sonne gut klar. Liegt der Balkon im Schatten oder Halbschatten, eignet sich eher ein Bambus oder Farn, aber auch dankbare Blüher wie Fuchsie oder Fleißiges Lieschen.
+
+### Giersch und Co.: Unterschätzte Wildkräuter [[gaf 38]]
+Wildkräuter scheinen immer etwas schneller zu wachsen als Blumen oder Nutzpflanzen – sehr zum Ärger vieler Hobbygärtnerinnen und -gärtner. Dabei sind einige Beikräuter durchaus lecker und gesund.
 
 ## Steckbriefe
 :::steckbrief Pfefferminze [[gaf 26–27]]
@@ -144,15 +149,15 @@ gruppe: Küchenkräuter
 Ernte: laufend vom Frühjahr bis in den Herbst [[ohne Beleg]]
 Standort: hell, sonnig bis Halbschatten
 Boden: sandig
-Text: Wichtigster Inhaltsstoff ist Menthol, vor allem in älteren Blättern. Minze breitet sich stark aus – am besten mit Wurzelsperre oder im Topf.
+Text: Wichtigster Inhaltsstoff der Pfefferminze ist das Menthol. Es ist vermehrt in den älteren Blättern zu finden. Es gibt unendlich viele Variationen: von der Ananasminze über Erdbeerminze bis hin zu Schokoladen- oder Orangenminze. Der Klassiker ist jedoch die Pfefferminze. Kleiner Tipp: Pfefferminze verbreitet sich ziemlich gerne im ganzen Garten. Daher ist eine Wurzelsperre oder das Auspflanzen im Topf empfehlenswert, sollte im Beet nicht genügend Platz für das Wachstumswunder vorhanden sein. In arabischen und nordafrikanischen Ländern ist Pfefferminztee ein Nationalgetränk.
 :::
 
 :::steckbrief Basilikum [[gaf 28]]
 Latein: Ocimum basilicum
 bild: schulgarten/fibel/basilikum.webp
 gruppe: Küchenkräuter
-Standort: warm und sonnig
-Wissenswert: Wird auch Königskraut genannt (griechisch „Basileus“ = König).
+Standort: mag es warm und sonnig
+Wissenswert: Basilikum wird auch Königskraut genannt. Der Name geht auf das griechische Wort „Basileus“ zurück, das mit „König“ übersetzt werden kann.
 :::
 
 :::steckbrief Petersilie [[gaf 28]]
@@ -160,46 +165,45 @@ Latein: Petroselinum crispum
 bild: schulgarten/fibel/petersilie.webp
 gruppe: Küchenkräuter
 Standort: Halbschatten oder Schatten
-Wissenswert: Sobald sie blüht, die Blätter nicht mehr essen: Das ätherische Öl Apiol ist dann giftig.
 :::
 
 :::steckbrief Rosmarin [[gaf 28]]
 Latein: Rosmarinus officinalis
 bild: schulgarten/fibel/rosmarin.webp
 gruppe: Küchenkräuter
-Standort: volle Sonne
-Wissenswert: Im alten Griechenland trugen Studenten Rosmarinkränze, um ihr Gedächtnis zu stärken.
+Standort: Sonne, Sonne, Sonne
+Wissenswert: Studenten im antiken Griechenland trugen häufig einen Rosmarinkranz auf dem Kopf, um ihr Gedächtnis zu stärken.
 :::
 
 :::steckbrief Salbei [[gaf 29]]
 Latein: Salvia officinalis
 bild: schulgarten/fibel/salbei.webp
 gruppe: Küchenkräuter
-Standort: warm und sonnig
-Wissenswert: Wirkt entzündungshemmend und antibakteriell.
+Standort: am besten warm und sonnig
+Wissenswert: Salbei wirkt entzündungshemmend und antibakteriell.
 :::
 
 :::steckbrief Schnittlauch [[gaf 29]]
 Latein: Allium schoenoprasum
 bild: schulgarten/fibel/schnittlauch.webp
 gruppe: Küchenkräuter
-Standort: bevorzugt Halbschatten
-Wissenswert: Auch blühender Schnittlauch kann gegessen werden.
+Standort: bevorzugt halbschattige Plätze
+Wissenswert: Auch blühender Schnittlauch kann noch gegessen werden.
 :::
 
 :::steckbrief Thymian [[gaf 29]]
 Latein: Thymus vulgaris
 bild: schulgarten/fibel/thymian.webp
 gruppe: Küchenkräuter
-Standort: Wärme und Sonne
-Wissenswert: Heißt auch Bienenkraut, Immenkraut oder Kuddelkraut.
+Standort: schätzt Wärme und Sonne
+Wissenswert: Thymian ist auch als Bienenkraut, Wilder Quendel, Immenkraut oder Kuddelkraut bekannt.
 :::
 
 :::steckbrief Giersch [[gaf 38]]
 Latein: Aegopodium podagraria
 bild: schulgarten/fibel/giersch.webp
 gruppe: Wildkräuter
-Geschmack: entfernt nach Petersilie, gekocht nach Spinat; essbar sind junge Blätter, Blattstiele und Stängel
+Geschmack: entfernt nach Petersilie, gekocht nach Spinat; essbar sind die jungen Blätter, Blattstiele und Stängel
 Verwendung: Salat, Spinat-Ersatz, Suppe, Pesto, Smoothies
 :::
 
@@ -207,24 +211,24 @@ Verwendung: Salat, Spinat-Ersatz, Suppe, Pesto, Smoothies
 Latein: Taraxacum sect. Ruderalia
 bild: schulgarten/fibel/loewenzahn.webp
 gruppe: Wildkräuter
-Geschmack: würzig-herb bis leicht bitter; essbar sind junge Blätter, Stiele und Blüten
-Verwendung: Salat, Kräuterquark und -butter, Gemüsesuppe, Eintopf
+Geschmack: würzig-herb bis leicht bitter; essbar sind die jungen Blätter, Stiele und Blüten
+Verwendung: Salat, Kräuterquark und -butter, Gemüsesuppe, Eintöpfe, Smoothies
 :::
 
 :::steckbrief Brennnessel [[gaf 39]]
 Latein: Urtica dioica, Urtica urens
 bild: schulgarten/fibel/brennnessel.webp
 gruppe: Wildkräuter
-Geschmack: würzig, nussig; vor allem junge Blätter und grüne Samen
-Verwendung: Tee, Suppe, Spinat-Ersatz, Pesto, Eintopf
+Geschmack: würzig, nussig; empfehlenswert sind vor allem die jungen Blätter und die grünen Samen.
+Verwendung: Tee, Suppe, Spinat-Ersatz, Brennnesselpesto, Eintöpfe, Smoothies
 :::
 
 :::steckbrief Wilde Möhre [[gaf 39]]
 Latein: Daucus carota subsp. carota
 bild: schulgarten/fibel/wilde-moehre.webp
 gruppe: Wildkräuter
-Geschmack: Wurzel wie Karotte, Blätter und Samen petersilien- bis anisartig
-Verwendung: Wurzel wie Karotten; Blätter, Blüten und Samen in Wildkräutergerichten
+Geschmack: Wurzel ähnlich wie Karotte, Blätter und Samen petersilien- bis anisartig
+Verwendung: Wurzel verwendbar wie Karotten; Blätter, Blüten und Samen zu Wildkräutermenüs
 :::
 
 :::steckbrief Herbstzeitlose [[gaf 24]]
@@ -359,6 +363,9 @@ An heißen Sommertagen Temperatur und Feuchte an verschiedenen Stellen der Spira
 - **Wildpflanzenbeet** mit einheimischen Arten anlegen. [[lkb 119]]
 - **Kräuter-Duftkissen** füllen. [[ohne Beleg]]
 - **Wildkräuter-Steckbriefe.** [[ohne Beleg]]
+
+### Aus der Gartenfibel [[gaf 39]]
+- **Süppchen gefällig? (für vier Personen):** Eine Zwiebel und drei Knoblauchzehen abziehen, würfeln und in etwas Olivenöl andünsten. 400 Gramm gewaschene Brennnesseln und 100 Gramm Gierschblätter hinzugeben und dünsten. Ein Kilogramm geschälte und geschnittene Kartoffeln dazugeben, mit Wasser auffüllen, bis sie bedeckt sind. Etwas Salz nicht vergessen. Bei niedriger Hitze köcheln lassen, bis die Kartoffeln gar sind. Anschließend pürieren sowie mit Salz und Pfeffer abschmecken. Auf dem Teller noch mit einem Crème-fraîche-Tupfer dekorieren. Fertig!
 
 ## Spiele und Methoden
 - **Duft-Memory** mit Döschen. [[mat 4.8]]

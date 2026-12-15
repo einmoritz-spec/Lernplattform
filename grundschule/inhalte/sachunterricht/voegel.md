@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Körperbau, Federn, Nestbau, heimische Vögel, Zugvögel und Vogelschutz.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/vogel.svg
-buch: gaf 64–65, 72–73, 78–79 | wrb 24, 36–39, 47–50, 118–119, 122–123, 129–131, 136–142, 185, 199, 243, 260, 262
+buch: gaf 40–41, 51, 64–65, 70–73, 78–79 | wrb 24, 36–39, 47–50, 118–119, 122–123, 129–131, 136–142, 185, 199, 243, 260, 262
 schlagworte: Vögel, Federn, Schnabel, Nest, Ei, Amsel, Meise, Spatz, Rotkehlchen, Stieglitz, Distelfink, Neuntöter, Grünspecht, Buntspecht, Waldrand, Gesang, Zugvögel, Standvögel, Vogelschutz, Nistkasten, Vogelzug
 ---
 ## Sachinfo
@@ -66,8 +66,17 @@ Vögel, die im Winter nicht wegziehen, sind auf Futterquellen wie Früchte und B
 
 Hagebutten und Weißdornbeeren sind wichtige Nahrungsquelle für Vögel und einige Säugetiere. Mit ihren leuchtend roten Früchten locken die Heckenrose und der Weißdorn viele Tiere an. Expertinnen und Experten haben über 25 fruchtfressende Vogelarten an der Heckenrose nachgewiesen. Am Weißdorn sind es mehr als 30. Die fruchtfressenden Vögel verbreiten die Samen von der Heckenrose und dem Weißdorn. Die Beeren des Holunders sind für viele Vögel echte Leckerbissen. Expertinnen und Experten haben herausgefunden, dass sich über 60 Vogelarten von Holunderbeeren ernähren.
 
-### Vögel im Garten füttern [[gaf 51]] [[gaf 73]]
-Finken und Spatzen fressen Körner, Amsel und Rotkehlchen lieber Weiches wie Haferflocken und Rosinen. Abgeblühte Stauden im Herbst stehen lassen – ihre Samen sind Winterfutter. Eine Wassertränke nutzen Rotkehlchen gern zum Baden.
+### Vögel im Garten [[gaf 40–41, 51, 70–71]]
+- **Vögel füttern:** Viele heimische Vogelarten überwintern hier und freuen sich über ein zusätzliches Nahrungsangebot. Dabei muss es nicht bei den berühmten Meisenknödeln bleiben. Jede Vogelart hat ihre Eigenheiten und Vorlieben. Finken und Spatzen sind ausgesprochene Körnerfresser, Amsel und Rotkehlchen mögen es etwas weicher und freuen sich über Haferflocken und Rosinen. Übrigens: Wer abgeblühte Stauden im Herbst stehen lässt, sorgt ganz automatisch für eine Erweiterung des winterlichen Futterangebots.
+- **Brutzeit:** Im Februar und März tragen Obstbäume und Wildgehölze kein Laub und können gut geschnitten werden. Später sollte man die Gewächse in Ruhe lassen, da ab dann viele Vögel mit der Brut beginnen. Wer einen Nistkasten im Garten hat, kann diesen im Februar oder März reinigen und aufhängen.
+- **Nistkasten:** Mindert die Wohnungsnot von Meisen, Hausrotschwanz oder Spatz.
+- **Reisighaufen:** Perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel.
+
+### Für den Nachwuchs nur das Beste [[gaf 65]]
+Wenn es um die Ausstattung ihrer Nester geht, können Vogeleltern erstaunlich kreativ werden: Egal ob Federn oder Tierhaare, Hauptsache es ist gemütlich. Für ihren Nachwuchs ist den Singvögeln kein Aufwand zu groß. In Städten haben manche Vögel zudem eine besondere Strategie entwickelt, um Milben und andere Parasiten von ihren Kleinsten fernzuhalten: Sie bauen abgebrannte Zigarettenstummel in die Kinderstuben ein. Forscherinnen und Forscher vermuten, dass das Nikotin viele Schmarotzer abschreckt. Ein ähnlicher Effekt lässt sich erzielen, wenn speziell duftende Pflanzen eingeflochten werden. Auch auf diesen Trick sind viele Vogelarten bereits gekommen.
+
+### Der sechste Sinn [[gaf 73]]
+Ihr Gespür für das Erdmagnetfeld hilft Vögeln, aus großen Entfernungen nach Hause zu finden. Bis heute ist nicht vollständig geklärt, wie dieser Magnetsinn funktioniert. Dass er existiert, konnten Experimente mit Rotkehlchen nachweisen. Dafür wurden die Vögel in einen Käfig gesetzt und beobachtet, in welche Richtung die Tiere zur Zugzeit hüpften. Im Herbst bevorzugten sie den Südwesten. Daraufhin wurde ein Magnetfeld um den Käfig gelegt. Das Ergebnis: Verändert sich die Ausrichtung des Magnetfelds, ändert sich auch die bevorzugte Richtung der Rotkehlchen.
 
 ## Steckbriefe
 :::steckbrief Amsel [[gaf 64–65]]
@@ -78,7 +87,7 @@ gruppe: Gartenvögel
 Größe: 24 bis 29 cm [[ohne Beleg]]
 Alter: bis zu 6 Jahre
 Nahrung: Beeren, Schnecken, Spinnen, Würmer
-Text: Das Männchen ist schwarz mit gelbem Schnabel, das Weibchen braun. Sie variiert ihren Gesang besonders erfinderisch und frisst gern Schnecken.
+Text: Was den Gesang betrifft, gilt die Amsel als besonders kreativ in der Erfindung und Variation von Motiven. Die Amsel ist wegen ihrer hohen Anpassungsfähigkeit fast überall anzutreffen. Sie mag Laubwälder genauso wie Parkanlagen, Gärten, aber auch Industriegebiete. Sie braucht lediglich eine gute Versteckmöglichkeit und etwas Dickicht für ihr Nest und schon fühlt sie sich zu Hause. Das kann eine Hecke sein, eine mit Efeu berankte Wand oder ein dichter Strauch. Als Schneckenfresserin ist die Amsel im Garten sehr nützlich. In den frühen Morgenstunden hört man oft den schönen Gesang der schwarz gefiederten Männchen. Das braune Amselweibchen sieht anderen Drosselarten zum Verwechseln ähnlich.
 :::
 
 :::steckbrief Rotkehlchen [[gaf 72–73]]
@@ -89,7 +98,7 @@ gruppe: Gartenvögel
 Größe: bis zu 15 cm
 Alter: bis zu 6 Jahre
 Nahrung: Regenwürmer, Käfer, Spinnen
-Text: Männchen und Weibchen sehen gleich aus; Jungvögel bekommen die rote Kehle erst nach und nach. Am Rotkehlchen wurde der Magnetsinn der Vögel nachgewiesen.
+Text: Das lateinische Wort „rubecula“ stellt die verkleinerte Form von „ruber“ dar und bedeutet „Rötchen“. Das Rotkehlchen ist ein treuer Freund bei der Gartenarbeit: Werden Wildkräuter gejätet oder etwas Neues gepflanzt, kommt der neugierige Vogel gerne dazu und durchsucht die aufgeworfene Erde nach Nahrung. Zu erkennen ist das Rotkehlchen an seinem olivbraunen Federkleid auf dem Rücken, einem grauen Bauch und einem markanten Fleck im Gesicht sowie an der Brust, der rot bis orangefarben leuchtet. Übrigens sehen Männchen und Weibchen gleich aus. Gerade flügge gewordene Rotkehlchen machen ihrem Namen noch keine Ehre. Die rot gefärbte Kehle bekommen sie erst nach und nach. Das Rotkehlchen besucht wie die Amsel sehr gerne winterliche Futterstellen und lässt sich daher das ganze Jahr über beobachten.
 :::
 
 :::steckbrief Blaumeise [[gaf 78–79]]
@@ -97,7 +106,7 @@ Latein: Cyanistes caeruleus (früher Parus caeruleus)
 bild: schulgarten/fibel/blaumeise.webp
 gruppe: Gartenvögel
 Größe: 10 bis 12 cm
-Merkmale: blauer Kopf mit mehr Weiß als bei der größeren Kohlmeise
+Merkmale: blauer Kopf mit mehr Weiß als bei der etwas größeren Kohlmeise
 :::
 
 :::steckbrief Kohlmeise [[gaf 78–79]]
@@ -105,7 +114,7 @@ Latein: Parus major
 bild: schulgarten/fibel/kohlmeise.webp
 gruppe: Gartenvögel
 Größe: 15 cm
-Merkmale: schwarzer Kopf mit weißen Wangen, gelbe Unterseite
+Merkmale: schwarzer Kopf mit weißen Wangen, dazu eine gelbe Unterseite
 :::
 
 :::steckbrief Tannenmeise [[gaf 78–79]]
@@ -113,7 +122,7 @@ Latein: Periparus ater (früher Parus ater)
 bild: schulgarten/fibel/tannenmeise.webp
 gruppe: Gartenvögel
 Größe: 11 cm
-Merkmale: schwarz-weißer Kopf, blaugrauer Rücken und Flügel, beige Unterseite
+Merkmale: schwarz-weißer Kopf, blaugrauer Rücken und Flügel sowie beige Unterseite
 :::
 
 :::steckbrief Weidenmeise [[gaf 78–79]]
@@ -121,7 +130,7 @@ Latein: Poecile montanus (früher Parus montanus)
 bild: schulgarten/fibel/weidenmeise.webp
 gruppe: Gartenvögel
 Größe: 12 cm
-Merkmale: braune Grundfarbe, schwarze Kopfoberseite und schwarzer Kinnfleck
+Merkmale: braune Grundfärbung, schwarze Kopfoberseite und schwarzer Kinnfleck
 :::
 
 :::steckbrief Schwanzmeise [[gaf 78–79]]
@@ -129,7 +138,7 @@ Latein: Aegithalos caudatus
 bild: schulgarten/fibel/schwanzmeise.webp
 gruppe: Gartenvögel
 Größe: 15 cm
-Merkmale: keine echte Meise; langer Schwanz, weiß mit schwarzen Streifen, oft etwas rötlich braun
+Merkmale: keine echte Meise, langer Schwanz, weiß mit schwarzen Streifen, oft etwas rötlich braun
 :::
 
 :::steckbrief Stieglitz [[wrb 47, 138]]
@@ -224,6 +233,11 @@ Verschiedene „Schnäbel“ (Pinzette, Zange, Löffel, Sieb) probieren, Futter 
 - **Vogel-Steckbriefe:** Merkmale, Nahrung, Nest. [[ohne Beleg]]
 - **Zugvogelweg:** Strecke auf der Karte nachzeichnen, Kilometer berechnen. [[ohne Beleg]]
 - **Federsammlung:** Federn sammeln (nur Funde, keine Wildvögel stören). [[ohne Beleg]]
+
+### Aus der Gartenfibel [[gaf 73, 78–79]]
+- **Wassertränke für das Rotkehlchen:** Wer ihm etwas Gutes tun will, stellt eine Wassertränke auf. Der Vogel liebt es, sein Gefieder in einer Tränke ausgiebig zu reinigen.
+- **Meise ist nicht gleich Meise:** Kleiner Vogel mit kräftigem Schnabel – die Meise ist ein oft gesehener Gast in unseren Gärten. Doch welche Art zwitschert gerade?
+- **Bei dir piept’s wohl (Redewendungen):** „Du hast wohl ’ne Meise!“ Jeder weiß, dass mit diesem Ausspruch nicht der Vogel, sondern ein gewisser Geisteszustand gemeint ist. Was hat die Meise also in dem Spruch zu suchen? Die Gesellschaft für deutsche Sprache hat das geflügelte Wort untersucht und sieht seinen Ursprung in einem uralten Volksglauben. Nach früherer Vorstellung wurden Verrücktheit und Geistesstörung dadurch verursacht, dass bei den Betroffenen Vögel im Kopf nisten. Diese Vorstellung spiegelt sich auch in anderen Vergleichen wider wie etwa „einen Vogel haben“ oder „bei dir piept’s wohl“.
 
 ## Spiele und Methoden
 - **Fangspiel Grünspecht – Ameise:** Die Nahrungskette Ameise – Grünspecht – Uhu besprechen und mit Spieltieren nachlegen. Dann ist ein Kind der Grünspecht, die anderen sind Ameisen. Eine gefangene Ameise verwandelt sich in einen Grünspecht und fängt nun fleißig Ameisen. Das Spiel ist beendet, wenn alle Ameisen zu Grünspechten geworden sind. [[wrb 131]]
