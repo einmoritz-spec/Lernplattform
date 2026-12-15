@@ -838,7 +838,7 @@ h4 .quelle+.quelle{margin-left:5px}
 .arb-trenn{width:1px;height:20px;background:var(--linie);margin:0 2px}
 .arb-zahl{margin-left:auto;font-size:12.5px;color:var(--hell);font-weight:700;white-space:nowrap}
 .arb-raster{flex:1;overflow:auto;padding:12px 14px 70px;display:grid;grid-auto-rows:max-content;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px;align-content:start;scrollbar-width:thin;outline:0}
-.arb-k{position:relative;display:flex;flex-direction:column;border-radius:10px;overflow:hidden;background:var(--flaeche);cursor:pointer;box-shadow:0 0 0 1px var(--linie);transition:box-shadow .12s}
+.arb-k{content-visibility:auto;contain-intrinsic-size:auto 150px;position:relative;display:flex;flex-direction:column;border-radius:10px;overflow:hidden;background:var(--flaeche);cursor:pointer;box-shadow:0 0 0 1px var(--linie);transition:box-shadow .12s}
 .arb-k:hover{box-shadow:0 0 0 1px var(--linie),0 4px 14px rgba(30,38,51,.12)}
 .arb-k.akt{box-shadow:0 0 0 3px var(--arb-g)}
 .arb-k.gew{box-shadow:0 0 0 3px var(--akzent)}

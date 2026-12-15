@@ -157,3 +157,10 @@ Strg+Z im vollen Blatt: 0,12 s (gut).
 - Gesamtstand Arbeitsblatt (leer), Stand nach Etappe 1 → jetzt: Desktop 268 → 239 Anfragen, 11,8 → 8,8 MB, RAM 548 → 495 MB; Handy (Desktop-Ansicht) 302 → 240 Anfragen, 14,5 → 9,4 MB, Ladezeit 3,4 → 3,0 s.
 - Bewusst noch nicht gemacht: `woerter/gwb.js` (494 KB) nur bei Wörterbuch-Bausteinen laden und `steckbrief-daten.js`/`tpw.json` nur bei Steckbrief-Bausteinen – beide werden von mehreren Bausteinen synchron gelesen; dafür braucht es dieselben „Bereit“-Haken wie bei den Sprachen an jeder Stelle, die einen solchen Baustein erzeugt. Lohnt sich erst nach Etappe 5.
 
+
+## Ergebnis Etappe 4 (nur Sichtbares zeichnen)
+
+- Artenkacheln (`.arb-k`) bekommen `content-visibility:auto` mit geschätzter Höhe; der Browser zeichnet und berechnet das Layout nur für Kacheln im und nahe am Bild. Aussehen unverändert (Screenshot des gescrollten Artenrasters geprüft).
+- Messung Thema Wasservögel: RAM Desktop 699 → 673 MB, Handy 677 MB. Das liegt im Messrauschen (±25 MB). Die Zahl der DOM-Knoten ändert sich nicht, weil die Kacheln im DOM bleiben.
+- Ein echtes virtuelles Raster lohnt sich hier nicht: Die Themenseite zeigt nur etwa 100 Arten (rund 3.900 Knoten), der Bildbrowser lädt bereits portionsweise nach. Der Aufwand und das Risiko (Tastaturnavigation, Auswahl, Fokus) stehen nicht im Verhältnis zum Gewinn.
+- Offen: Editor mit sehr vielen Seiten (bis ca. 40.000 Knoten) wurde in dieser Etappe nicht angefasst.
