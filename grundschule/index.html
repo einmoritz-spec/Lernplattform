@@ -13,8 +13,11 @@
 <link rel="stylesheet" href="css/bildbrowser.css">
 <link rel="stylesheet" href="css/zettel.css">
 <link rel="stylesheet" href="../gemeinsam/fachwahl.css">
+<link rel="stylesheet" href="css/dunkel.css">
+<script>/* Darstellung sofort setzen (kein helles Aufblitzen): dunkler Modus, Akzentfarbe */try{const d=document.documentElement,a=localStorage.getItem("gsp.akzent");if(localStorage.getItem("gsp.dunkel")==="1"){d.classList.add("gs-dunkel");document.querySelector('meta[name="theme-color"]').content="#1b1d20"}if(/^#[0-9a-f]{6}$/i.test(a||"")){d.dataset.akzent="frei";d.style.setProperty("--akzent-wahl",a)}}catch{}</script>
 </head>
 <body>
+<script>if(document.documentElement.classList.contains("gs-dunkel"))document.body.classList.add("ab-dunkel")</script>
 <header id="kopf">
   <div class="kopf-zeile">
     <div class="logo-wahl">
@@ -26,6 +29,8 @@
     <div class="knoepfe">
       <a class="blatt-chip" id="blattChip" href="#/arbeitsblatt" data-tip="Arbeitsblatt weiterbearbeiten" hidden><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/></svg><span id="blattChipName"></span><b id="blattChipZahl"></b></a>
       <button data-tip="Suche (f)" id="kSuche"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+      <button class="gsd-akzent" data-gs-akzent data-tip="Akzentfarbe" aria-label="Akzentfarbe" aria-haspopup="true" aria-expanded="false"><i class="gsd-punkt fach"></i></button>
+      <button data-gs-dunkel data-tip="Dunkler Modus (d)" aria-label="Dunkler Modus"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
       <button data-tip="Menü" id="kMenue" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="menue-punkt" id="menuePunkt" hidden></span></button>
     </div>
     <nav class="gs-menue" id="gsMenue" hidden>
@@ -59,6 +64,7 @@ const q=matchMedia("(orientation: landscape)").matches,w=q?Math.max(screen.width
 <div class="overlay" id="info" hidden><div class="info-box" id="infoInhalt"></div></div>
 <div class="overlay" id="lupe" hidden><figure id="lupeBild"></figure></div>
 <input type="file" id="pdfDatei" accept="application/pdf" hidden>
+<script src="js/darstellung.js"></script>
 <script src="../gemeinsam/fachwahl.js" data-fach="grundschule"></script>
 <script src="../gemeinsam/offline.js" defer></script>
 <script src="daten/vorschau.js"></script>
