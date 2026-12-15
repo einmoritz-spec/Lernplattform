@@ -1861,7 +1861,7 @@ function zeichne() {
   $$(".ab-fmt", box).forEach(b => { b.onpointerdown = e => e.stopPropagation(); b.onclick = e => { e.stopPropagation(); if (b.dataset.seiteweg != null) seiteLoeschen(+b.dataset.seiteweg); else seiteFormat(+b.dataset.fmtseite); }; });
   zonenEngen(box);
   inlinePos(); elPos(); mehrMarken(); a4Knopf(); linGriffe(); bibZiel();
-  fmtZustand();
+  fmtZustand(); selbstVerdecktZeigen();
 }
 /* Klickflächen für Texte nur so breit wie der Text selbst (nicht über die ganze Zeile) */
 function zonenEngen(box) {
@@ -2564,18 +2564,69 @@ function selbstFeldHtml(d) {
   if (!an) return h;
   if (S.einzeln) {
     const it = d.items?.[0], f = it && S.fertig(d, it);
-    return h + `<div class="ab-selbst"><button class="ab-selbst-fertig ${f ? "erledigt" : ""}" data-selbst-fertig><kbd>Enter</kbd><span>${f ? "Rest neu würfeln" : "Rest als Lösung ausfüllen"}</span></button><div class="ab-selbst-tasten"><span><kbd>Tab</kbd>nächstes Feld</span></div></div>`;
+    return h + `<div class="ab-selbst"><button class="ab-selbst-fertig ${f ? "erledigt" : ""}" data-selbst-fertig><kbd>Enter</kbd><span>${f ? "Rest neu würfeln" : "Rest als Lösung ausfüllen"}</span></button><div class="ab-selbst-tasten"><span><kbd>Tab</kbd>nächstes Feld</span><span><kbd>⇧ Enter</kbd>nur in der Lösung</span></div></div>`;
   }
-  const its = d.items || [], fertigAlle = its.length && its.every(it => S.fertig(d, it) || !Object.keys(it.eig || {}).length) && its.some(it => S.fertig(d, it));
+  const its = d.items || [], fertigAlle = its.length && its.every(it => S.fertig(d, it) || !Object.keys({ ...it.eig, ...it.vl }).length) && its.some(it => S.fertig(d, it));
   const kachel = (it, i) => {
-    const n = Object.keys(it.eig || {}).length, f = S.fertig(d, it), z = f ? "s-fertig" : n ? "s-teil" : "s-leer";
+    const n = Object.keys(it.eig || {}).length + Object.keys(it.vl || {}).length, f = S.fertig(d, it), z = f ? "s-fertig" : n ? "s-teil" : "s-leer";
     const tip = f ? "Fertig – der Rest steht in der Lösung" : n ? `${n} ${n === 1 ? "Zahl" : "Zahlen"} eingetragen` : "Noch leer";
     return `<button class="ab-selbst-k ${z}" data-selbst-i="${i}" data-tip="${tip}"><svg viewBox="0 0 24 24"><path d="${def.ic}"/></svg><b>${i + 1}</b>${f ? `<s class="ok">${IC.haken}</s>` : ""}${its.length > 1 ? `<i data-selbst-weg="${i}" data-tip="Entfernen">${IC.zu}</i>` : ""}</button>`;
   };
   h += `<div class="ab-selbst"><div class="ab-selbst-reihe">${its.map(kachel).join("")}<button class="ab-selbst-k plus" data-selbst-plus data-tip="${LEER_WORT[S.wort[0]] || "Leeres Feld"} dazu">${IC.plus}</button></div>`
     + `<button class="ab-selbst-fertig ${fertigAlle ? "erledigt" : ""}" data-selbst-fertig><kbd>Enter</kbd><span>${fertigAlle ? "Rest neu würfeln" : "Rest als Lösung ausfüllen"}</span></button>`
-    + `<div class="ab-selbst-tasten"><span><kbd>Tab</kbd>nächstes Feld</span></div></div>`;
+    + `<div class="ab-selbst-tasten"><span><kbd>Tab</kbd>nächstes Feld</span><span><kbd>⇧ Enter</kbd>nur in der Lösung</span></div></div>`;
   return h;
+}
+let selbstVerdeckt = false;
+const selbstKey = (b, z) => String(B[b.typ].selbst.zKey(z));
+/* „nur in der Lösung“ eingetragene Zahlen im Editor blass zeigen (Druck und Export bleiben leer) */
+function selbstVerdecktZeigen() {
+  if (zeigeLoes) return;
+  for (const b of doc.bs) {
+    if (!b.eigen || !B[b.typ]?.selbst || !b.items?.some(it => it.vl)) continue;
+    const st = stueckVon(b.id); if (!st) continue;
+    for (const el of $$(`#abSeiten text[data-b="${CSS.escape(b.id)}"]`)) {
+      const z = st.r.tx.info[+el.dataset.ti]?.meta?.z; if (!z) continue;
+      const v = b.items[z[0]]?.vl?.[selbstKey(b, z)]; if (v == null) continue;
+      el.textContent = AB.zahl ? AB.zahl(v) : String(v); el.setAttribute("fill", "#9aa1ab"); el.style.fill = "#9aa1ab"; el.classList.add("ab-verdeckt");
+    }
+  }
+}
+/* „+“ unter den Figuren: leer, Kopie, Kopie mit Veränderung (operative Reihen nach PIKAS) */
+let selbstWahl = null;
+const SCHRITTE = [1, 2, 5, 10, -1];
+function selbstPlusMenue(knopf, d) {
+  const S = B[d.typ].selbst, its = d.items || [], letzte = its.length - 1, voll = letzte >= 0 && Object.keys({ ...its[letzte].eig, ...its[letzte].vl }).length;
+  const r = d.reihe, chip = n => `<button data-sch="${n}">${n > 0 ? "+" : "−"}${Math.abs(n)}</button>`;
+  bandPopup(knopf, "selbstPlus", () => `<div class="ab-selbst-menue">
+      <button data-m="leer">${IC.plus}<span>${LEER_WORT[S.wort[0]] || "Leere Figur"}</span></button>
+      ${voll ? `<button data-m="kopie">${IC.kopie}<span>Kopie von ${letzte + 1}</span></button>` : ""}
+      ${voll && r ? `<button data-m="weiter">${IC.kopie}<span>Weiter wie eben</span><small>${r.schritt > 0 ? "+" : "−"}${Math.abs(r.schritt)}</small></button>` : ""}
+      ${voll ? `<div class="ab-selbst-sch"><span>Kopie, eine Zahl verändern</span><div>${SCHRITTE.map(chip).join("")}</div></div>` : ""}
+    </div>`, pop => {
+    pop.onclick = e => {
+      const bt = e.target.closest("[data-m], [data-sch]"); if (!bt) return; bandPop?.zu();
+      if (bt.dataset.m === "leer") { merken(); d.n = its.length + 1; B[d.typ].gen(d); geaendert(true); zeigeEig(); setTimeout(() => selbstOeffnen(d.id, d.items.length - 1)); return; }
+      const kopie = () => { merken(); const neu = JSON.parse(JSON.stringify(its[letzte])); d.items.push(neu); d.n = d.items.length; return neu; };
+      if (bt.dataset.m === "kopie") { kopie(); geaendert(true); zeigeEig(); return; }
+      if (bt.dataset.m === "weiter") { const neu = kopie(); if (!selbstVeraendern(d, neu, r.key, r.schritt)) { d.items.pop(); d.n = d.items.length; } geaendert(true); zeigeEig(); return; }
+      const sch = +bt.dataset.sch; kopie(); geaendert(true); zeigeEig();
+      selbstWahl = { id: d.id, i: d.items.length - 1, schritt: sch };
+      meldung(`Klicke in der neuen Figur die Zahl an, die sich um ${sch > 0 ? "+" : "−"}${Math.abs(sch)} verändern soll`);
+    };
+  }, "ab-selbst-pop");
+}
+/* eine selbst eingetragene Zahl verändern; der Rest bleibt, soweit er kann, und rechnet sich mit */
+function selbstVeraendern(d, it, key, schritt) {
+  const S = B[d.typ].selbst, inVl = it.vl?.[key] != null, alt = inVl ? it.vl[key] : it.eig[key];
+  if (alt == null) { meldung("Nur selbst eingetragene Zahlen lassen sich verändern"); return false; }
+  const neuE = { ...it.eig }, neuV = { ...(it.vl || {}) }; (inVl ? neuV : neuE)[key] = alt + schritt;
+  if (alt + schritt < (S.min ?? 0)) { meldung("Die Zahl würde zu klein"); return false; }
+  const f = S.pruefe(d, it, { ...neuV, ...neuE }); if (f) { meldung(f === "widerspruch" ? "So passt es nicht zu den anderen Zahlen" : "Damit geht es nicht mit ganzen Zahlen ab 0 auf"); return false; }
+  it.eig = neuE; if (Object.keys(neuV).length) it.vl = neuV;
+  if (S.fertig(d, it) && !S.loesen(d, it, { pref: true })) S.offen?.(it);
+  d.reihe = { key, schritt };
+  return true;
 }
 function selbstUmschalten(b, an) {
   const def = B[b.typ]; if (!def?.selbst || !!b.eigen === an) return;
@@ -2587,7 +2638,7 @@ function selbstUmschalten(b, an) {
 /* Enter: alle Figuren mit eigenen Zahlen, die noch nicht fertig sind, bekommen den Rest als Lösung (nochmal Enter = neu würfeln) */
 function selbstFertig(b) {
   const S = B[b?.typ]?.selbst; if (!S || !b.eigen) return;
-  const mit = b.items.filter(it => Object.keys(it.eig || {}).length); if (!mit.length) { meldung("Erst Zahlen ins Blatt eintragen"); return; }
+  const mit = b.items.filter(it => Object.keys(it.eig || {}).length + Object.keys(it.vl || {}).length); if (!mit.length) { meldung("Erst Zahlen ins Blatt eintragen"); return; }
   const ziel = mit.some(it => !S.fertig(b, it)) ? mit.filter(it => !S.fertig(b, it)) : mit;
   merken(); let fehl = 0; ziel.forEach(it => { if (!S.loesen(b, it)) fehl++; });
   geaendert(true); zeigeEig();
@@ -2909,7 +2960,8 @@ function elementDirekt(id, tr) {
   inlineZu(); elementZu(false);
   const g = gruppeVon(id, tr); if (g) { gruppeDirekt(id, g, tr); return; }
   const b = doc.bs.find(x => x.id === id); if (!b) return;
-  const info = tr.info.meta?.leer ? { ...tr.info, farbe: "#16202b" } : tr.info, alt = tr.info.meta?.leer ? "" : b.tx?.[tr.n]?.o === info.t ? b.tx[tr.n].t ?? info.t : info.t;
+  const vlW = tr.info.meta?.z && b.eigen && B[b.typ]?.selbst ? b.items?.[tr.info.meta.z[0]]?.vl?.[selbstKey(b, tr.info.meta.z)] : null;
+  const info = tr.info.meta?.leer ? { ...tr.info, farbe: "#16202b" } : tr.info, alt = vlW != null ? String(vlW) : tr.info.meta?.leer ? "" : b.tx?.[tr.n]?.o === info.t ? b.tx[tr.n].t ?? info.t : info.t;
   const p = rechteckIn(tr.rect), box = document.createElement("div");
   box.className = "ab-elinline";
   const fs = info.size * AB.PT * k;
@@ -2917,14 +2969,15 @@ function elementDirekt(id, tr) {
   box.innerHTML = `<span contenteditable="true" spellcheck="true" style="font-family:${info.fam},Andika;font-size:${fs}px;color:${info.farbe};${info.b ? (AB.ECHT(info.fam) ? "font-weight:700;" : "-webkit-text-stroke:" + (fs * .045) + "px " + info.farbe + ";") : ""}${info.i ? "font-style:italic;" : ""}${info.u ? "text-decoration:underline;" : ""}${info.m ? "background:#fff0a0;" : ""}">${esc(alt.trim())}</span>`;
   $("#abMitte").appendChild(box);
   const ce = box.firstElementChild;
-  elInline = { id, n: tr.n, info, box, ce, alt: alt.trim(), rect: tr.rect };
+  elInline = { id, n: tr.n, info, box, ce, alt: alt.trim(), rect: tr.rect, warVl: vlW != null };
   elPos();
   ce.focus();
   cursorAnKlick(ce);
   const zM = tr.info.meta?.z, SB = zM && b.eigen ? B[b.typ]?.selbst : null;
   if (SB) box.classList.add("ab-selbst-ein");
   ce.onkeydown = e => {
-    if (e.key === "Enter") { e.preventDefault(); elementZu(true); if (SB) { const bb = doc.bs.find(x => x.id === id); if (bb) selbstFertig(bb); } }
+    if (e.key === "Enter" && e.shiftKey && SB) { e.preventDefault(); selbstVerdeckt = true; elementZu(true); selbstVerdeckt = false; }
+    else if (e.key === "Enter") { e.preventDefault(); elementZu(true); if (SB) { const bb = doc.bs.find(x => x.id === id); if (bb) selbstFertig(bb); } }
     else if (e.key === "Tab" && SB) { e.preventDefault(); const key = SB.zKey(zM), sch = e.shiftKey ? -1 : 1; elementZu(true); setTimeout(() => selbstOeffnen(id, zM[0], key, sch)); }
     else if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); elementZu(false); }
     e.stopPropagation();
@@ -2956,13 +3009,13 @@ function elementZu(speichern) {
     geaendert(true); zeigeEig(); return;
   }
   const neu = e.ce.textContent.replace(/\s+/g, " ").trim();
-  if (neu === e.alt) return;
+  if (neu === e.alt && !(e.info.meta?.z && (selbstVerdeckt || e.warVl))) return; // Shift+Enter bzw. Enter schaltet „nur in der Lösung“ um
   const b = doc.bs.find(x => x.id === e.id); if (!b) return;
   // Zahl in einem Baustein mit Zusammenhang (Mauer, Haus …): die übrigen Zahlen rechnen sich mit
   if (e.info.meta?.z && B[b.typ]?.zahlEdit) {
     const v = neu === "" ? null : +neu.replace(/\./g, "").replace(",", ".");
     merken();
-    const r = B[b.typ].zahlEdit(b, e.info.meta.z, v);
+    const r = B[b.typ].zahlEdit(b, e.info.meta.z, v, { verdeckt: selbstVerdeckt });
     if (r === true) { b.tx && txAufraeumen(b); geaendert(true); if (b.eigen) zeigeEig(); return; }
     gesperrt({ rect: e.rect, info: e.info }, typeof r === "string" ? r : "So passt es nicht zu den anderen Zahlen – andere Zahl wählen"); return;
   }
@@ -3392,7 +3445,7 @@ function bindeFelder(box, d, istBaustein) {
       selbstOeffnen(d.id, +bt.dataset.selbstI);
     });
     const plus = $("[data-selbst-plus]", box);
-    if (plus) plus.onclick = () => { merken(); d.n = (d.items?.length || 0) + 1; B[d.typ].gen(d); geaendert(true); zeigeEig(); setTimeout(() => selbstOeffnen(d.id, d.items.length - 1)); };
+    if (plus) plus.onclick = () => selbstPlusMenue(plus, d);
     const fe = $("[data-selbst-fertig]", box); if (fe) fe.onclick = () => selbstFertig(d);
   }
   async function knopf(bt) {
@@ -3739,6 +3792,10 @@ function binden() {
         if (erst && tn() && istHandy()) return;
         // Textzonen (Anweisung, Texte) zuerst, sonst das angeklickte Wort bzw. die Zahl direkt bearbeiten
         if (z && z.t !== "feld") { textZiel = { id, zone: zi }; zoneOeffnen(id, zi, pt); return; }
+        if (tr && selbstWahl && selbstWahl.id === id && tr.info.meta?.z) {
+          const b = doc.bs.find(x => x.id === id), z = tr.info.meta.z, w = selbstWahl;
+          if (b && z[0] === w.i) { selbstWahl = null; merken(); selbstVeraendern(b, b.items[w.i], selbstKey(b, z), w.schritt); geaendert(true); zeigeEig(); return; }
+        }
         if (tr) { textZiel = { id, n: tr.n }; if (reiter === "start" && !kontextReiter) baueBand(); if (tr.info.sperre) gesperrt({ ...tr, el: null, id }); else elementDirekt(id, tr); return; }
         textZiel = null;
         // Klick auf Schreiblinien (in jedem Baustein): Lineatur direkt wechseln

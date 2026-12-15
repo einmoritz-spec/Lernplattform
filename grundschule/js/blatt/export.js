@@ -131,6 +131,7 @@ function textAuszug(inhalt, w, h) {
       if (el.closest("defs, clipPath, mask, pattern, symbol")) continue;
       const fam = el.getAttribute("font-family") || "GS"; if (!OBERLAENGE[fam]) continue;   // Bildzeichen bleiben im Bild
       if (el.querySelector("tspan")) continue;                                              // farbige Silben (Lesehilfe) bleiben im Bild
+      if (/transparent/.test(el.getAttribute("fill") || "") || el.getAttribute("fill-opacity") === "0") continue;   // unsichtbare Platzhalter (Selbst eintragen)
       const t = el.textContent.replace(/\s+/g, " ").trim(); if (!t) continue;
       const m = wurzel.multiply(el.getScreenCTM());
       if (Math.abs(m.b) > .01 || m.a <= 0 || m.d <= 0) continue;                           // gedrehte Schrift bleibt im Bild
