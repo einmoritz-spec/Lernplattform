@@ -5,7 +5,7 @@ klassen: 1, 2, 3
 kurz: Aussage-, Frage-, Aufforderungs- und Ausrufesatz unterscheiden und richtig abschließen.
 lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, he-d-sprachformen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/satzarten.svg
-buch: gsg 106–113, mmg 10
+buch: gsg 106–113 | mmg 10
 schlagworte: Satzarten, Aussagesatz, Fragesatz, Aufforderungssatz, Ausrufesatz, W-Fragen, Entscheidungsfrage, Satzschlusszeichen, Stellung des Verbs
 ---
 ## Sachinfo

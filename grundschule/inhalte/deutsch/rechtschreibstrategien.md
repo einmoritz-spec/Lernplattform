@@ -5,18 +5,18 @@ klassen: 1, 2, 3, 4
 kurz: Mitsprechen, Verlängern, Ableiten und Merken – Wörter sicher schreiben.
 lehrplan: lsa-d12-rs, lsa-d34-rs, he-d-schreibnormen, he-d-schreiben-texte, th26-d-11, th26-d-einsichten, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/strategien.svg
-buch: ssf 4, 34–35, 42
+buch: ssf 4, 33, 34–35, 42 | gwb 202–205
 schlagworte: Rechtschreibstrategien, Mitsprechen, Verlängern, Ableiten, Merkwörter, Auslautverhärtung, ä/äu, Wortstamm, FRESCH
 ---
 ## Sachinfo
 ### Rechtschreiben ist Denken
 Rechtschreibung ist nicht nur Auswendiglernen: Die deutsche Rechtschreibung folgt Prinzipien, die Kinder entdecken können – dem **phonologischen** (so wie man spricht), dem **morphologischen** (Wortstamm bleibt gleich: Hand – Hände) und dem **orthografischen** (Besonderheiten wie ie, Doppelkonsonanten, ß). Viele Schreibungen lassen sich mit **Strategien** erschließen statt auswendig lernen.
 
-### Die vier Grundstrategien
+### Die vier Grundstrategien im Unterricht (FRESCH)
 1. **Mitsprechen (Silben):** Wörter deutlich in Silben sprechen und jeden Laut schreiben (*Ta-fel, Kin-der-gar-ten*). Hilft bei lautgetreuen Wörtern.
 2. **Verlängern:** Am Wortende hört man oft nicht, ob *d* oder *t*, *g* oder *k*, *b* oder *p* geschrieben wird (**Auslautverhärtung**). Verlängern macht es hörbar: Nomen in die Mehrzahl (*Hund – Hunde, Wald – Wälder*), Verben in die Grundform (*er lebt – leben* → b), Adjektive steigern (*klug – klüger* → g).
 3. **Ableiten:** Verwandte Wörter mit *a* oder *au* suchen: *Bälle – Ball* → ä, *Häuser – Haus* → äu, *Bäume – Baum*. Der Wortstamm bleibt erhalten (Stammprinzip).
-4. **Merken:** Merkwörter folgen keiner Regel (*Vater, Vogel, Hexe, Saal, Fahrrad*). Sie werden mit Wörterlisten, Karteien und häufigem Schreiben gelernt; schwierige Stellen farbig markieren.
+4. **Merken:** Merkwörter folgen keiner Regel (*Vater, Vogel, Hexe, Saal, Fahrrad*). Sie werden mit Wörterlisten, Karteien und häufigem Schreiben gelernt; schwierige Stellen farbig markieren. [[ohne Beleg]]
 
 ### Mit einfachen Strategien richtig schreiben [[ssf 4]]
 Die fünf Rechtschreibstrategien heißen:
@@ -27,6 +27,28 @@ Die fünf Rechtschreibstrategien heißen:
 - **Kontrollieren** – Wörter genau kontrollieren
 
 Um diese fünf Rechtschreibstrategien sicher und erfolgreich anwenden zu können, brauchst du sehr viel Übung. Trainiere sie also regelmäßig, zum Beispiel jeden Tag 15 Minuten.
+
+### Die wichtigsten Rechtschreibstrategien [[gwb 202–205]]
+Die folgenden Strategien helfen dir dabei, richtig zu schreiben. Schau sie dir genau an und entscheide bei jedem Wort, das du schreiben willst, welche Strategie dir hilft.
+1. **Mitsprechen:** Bei vielen Wörtern kannst du hören, wie man sie schreibt, wenn du sie deutlich sprichst.
+2. **Nachdenken:** Nachdenken und Knobeln helfen dir, wenn du nicht genau weißt, wie ein Wort geschrieben wird.
+3. **Merken:** Manche Wörter musst du dir merken.
+4. **Nachschlagen:** Bist du unsicher, wie ein Wort geschrieben wird, hilft dir das Nachschlagen im Wörterbuch.
+5. **Kontrollieren:** Kontrolliere, was du geschrieben hast. Wenn du Fehler entdeckst, musst du die Wörter verbessern.
+
+Beim Nachdenken fragt das Wörterbuch: Groß oder klein? – b oder p, d oder t, g oder k? – Ein oder zwei Konsonanten? – ä oder e, äu oder eu? – Verschiedene Wortbausteine?
+
+### FRESCH und Duden nebeneinander
+Zuordnung für den Unterricht [[ohne Beleg]]
+
+| FRESCH | Duden (So schreibe ich fehlerfrei, Wörterbuch) |
+|---|---|
+| Schwingen (Silben sprechen) | Mitsprechen |
+| Verlängern | Nachdenken: Verlängern |
+| Ableiten | Nachdenken: Verwandte suchen (ä/äu) |
+| Merken | Merken |
+| – | Nachdenken: Zerlegen, den langen und kurzen Vokal unterscheiden |
+| – | Nachschlagen, Kontrollieren |
 
 ### Fehler als Lernchancen
 Fehler zeigen, **welche Strategie fehlt**. Wer „Hunt“ schreibt, braucht Verlängern, wer „Beume“ schreibt, braucht Ableiten. Eine Fehleranalyse bildet die Basis für **gezielte Förderung**.
