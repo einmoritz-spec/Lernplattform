@@ -56,3 +56,9 @@ Stand 13.12.2026: Geld komplett, Material 64 von 82 umgewandelt; Rest (Material 
 - Zahlen aus älteren Heften mit Jahr nennen und mit aktuellen amtlichen Zahlen abgleichen (Beispiel: Baumartenanteile BWI 2012 → BWI 2022); Abweichungen und Fehler der Hefte in `plan/BMLEH_OFFEN.md` (bzw. einer eigenen Liste je Reihe) festhalten.
 - Wertungen eines Herausgebers (z. B. Sicht der Forstwirtschaft) als solche kennzeichnen und die Gegenposition in einem Satz nennen.
 
+
+## PDFs: Lesefassung oder Original (Moritz, 15.12.2026)
+- **Zum Nachlesen** (PDF unter `literatur/`, geöffnet per „S.“): als Lesefassung verkleinern – `python3 tools/pdf_lesefassung.py <original.pdf> literatur/<reihe>/<id>.pdf` (150 dpi, JPEG 70). Gut lesbar, muss nicht hochauflösend sein. Gedruckt wird über die Bausteine.
+- **Material, das einzeln gedruckt wird** (Pop-up mit „Drucken“/„PDF speichern“, Seiten unter `bilder/material/`): immer volle Qualität, nie verkleinern.
+- Reihenfolge: erst alle Bilder, Cover und Material-Seiten aus dem **Original** erzeugen, dann die Lesefassung ablegen. Aus einer Lesefassung nie Material oder Bilder erzeugen.
+- Nachholen für Vorhandenes: `literatur/bzfe` (99 MB) und `literatur/bmleh` (28 MB) – je PDF prüfen, ob noch Material daraus erzeugt werden soll (offene Punkte in `BZFE_PLAN.md`/`BMLEH_PLAN.md`); wenn nicht, verkleinern und Größe vorher/nachher notieren. Seitenzahlen und „S.“-Links bleiben gleich (Seiten werden nicht verändert).

@@ -34,7 +34,7 @@ Texterkennung für `mmg`: `tesseract -l deu` ist installiert; jede Aufgabe danac
 ## 4. Portal
 
 ### 4.1 Literatur
-- [ ] `gsg`, `ssf`, `gwb`, `mmg` in `daten/literatur.json` (fach `deutsch`) mit `"pdf"`: Original-PDFs nach `literatur/duden/<id>.pdf` (E1), „S.“ öffnet die Stelle direkt. Ist eine Datei zu groß für GitHub (>100 MB; `mmg` hat 73 MB, passt), verkleinern ohne sichtbaren Qualitätsverlust oder aufteilen. `versatz` je Buch am PDF prüfen (`gsg`: PDF-Seite = Buchseite + 3; `gwb`: + 2; `ssf` und `mmg` nachzählen).
+- [ ] `gsg`, `ssf`, `gwb`, `mmg` in `daten/literatur.json` (fach `deutsch`) mit `"pdf"`: **Lesefassung** nach `literatur/duden/<id>.pdf` (E1), „S.“ öffnet die Stelle direkt. Lesefassung mit `tools/pdf_lesefassung.py` (150 dpi, JPEG 70; Text und Vektoren bleiben): getestet 15.12.2026 – mmg 70 → 11 MB, gsg 11 → 5,4 MB, gwb 17 → 7,9 MB, ssf 18 → 12 MB, Schrift im Vergleich gleich gut lesbar. **Vorher** alle Bilder, Cover und Seitenausschnitte aus dem **Original** holen, nie aus der Lesefassung. `versatz` je Buch am PDF prüfen (`gsg`: PDF-Seite = Buchseite + 3; `gwb`: + 2; `ssf` und `mmg` nachzählen).
 
 ### 4.2 Themenseiten (Sachinfo aus `gsg`, Strategien aus `ssf`)
 Vorgehen wie in `FACHBUCH_VORGEHEN.md`: Inhalt gründlich aus dem Buch, in eigenen Worten, Belege gebündelt hinter `###`, eigene Zusätze `[[ohne Beleg]]`. Die vorhandene Sachinfo wird **geprüft und ergänzt, nicht weggeworfen**; wo sie dem Buch widerspricht, notieren und Moritz zeigen.
@@ -140,7 +140,7 @@ Maßstab: Was in den Büchern steht und auf einem Arbeitsblatt Sinn ergibt, muss
 
 - [ ] **Sprachmaterial der Grammatik als Inhalte:** Die Beispielsätze und -wörter aus `gsg` (je Kapitel) werden auswählbare Inhaltssätze in den vorhandenen Bausteinen – Satzglieder bestimmen/umstellen, Zeitformen umsetzen, Wortarten markieren, Fälle, Steigerung, Pronomen ersetzen, Satzarten, Haupt-/Nebensatz verbinden. Auswahl im Baustein: „Sätze: Zufall · Duden Grammatik: <Kapitel> · eigene“. Lösung kommt aus dem Baustein, mit dem Buch gegengeprüft.
 - [ ] **Szenenbilder als Bildaufgaben:** Bilder mit beschrifteten Dingen (z. B. Wartezimmer mit Nomen, gsg 10) als Bildsätze für „Bild und Wort“/Beschriften (Wörter mit Artikel aus dem Buch) und als Schreibanlass (`bild` + `linien`); Bildergeschichten-Bilder für `bildergeschichte`.
-- [ ] **Originalseiten zusätzlich:** Weil die Originale im Repo liegen (E1), gibt es jede Übungsseite aus `ssf` und jede Runde aus `mmg` auch als Originalseite (Umschalter „Einzeln | Ganze Seiten“ im Pop-up, wie bei den Textaufgaben). Die nachgebauten Bausteine bleiben der Standard.
+- [ ] **Originalseiten nur zum Nachlesen (Moritz, 15.12.2026):** keine Seitenbilder als WebP und keine „Ganze Seiten“-Ansicht – zum Drucken gibt es die Bausteine. Jede Karte im Pop-up hat klein „S.“, das die Stelle in der Lesefassung öffnet. Spart rund 60 MB.
 - [ ] **Jede Kartei-Aufgabe aus `mmg` einzeln:** in der Sammlung ihres Bereichs frei auswählbar und – wo sie genau einem vorhandenen Format entspricht – zusätzlich als dieses Format einfügbar (gleiche Daten, kein Doppelbau).
 - [ ] **Wörterbuch-Daten überall, wo Wörter gebraucht werden:** Nachschlagen für eigene Wörter (5.3) in allen Deutsch-Bausteinen mit Wortlisten, nicht nur in den genannten.
 - [ ] **Abschluss-Abgleich Baustein für Baustein:** Tabelle je Buch mit jedem Kapitel bzw. jeder Übung → welcher Baustein/Modus/Inhaltssatz, oder „nur Portal, weil …“ bzw. „entfällt, weil …“. Diese Liste bekommt Moritz zur Prüfung; was dort ohne guten Grund „nur Portal“ ist, wird nachgebaut.
