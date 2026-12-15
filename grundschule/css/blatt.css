@@ -1442,6 +1442,22 @@ body.ab-dunkel .ab-satz-bild.vs svg{filter:invert(1) hue-rotate(180deg) contrast
 .ab-bro-karte b .ab-satz-n{font-weight:700}
 @media (max-width:600px){.ab-satz.gross{height:calc(100vh - 20px)}.ab-satz-suche{width:100%;order:5}.ab-satz-inhalt{padding:4px 12px 12px}.ab-satz-filter{padding:8px 12px 2px}}
 .ab-satz-k.zeile{grid-column-start:1}
+/* Sammlungs-Fenster am Handy: auch mit großer Systemschrift nie breiter als der Bildschirm; Höhe nach dem sichtbaren Bereich (Adressleiste) */
+.ab-satz-bg{height:100dvh;bottom:auto}
+.ab-satz{max-height:calc(100dvh - 48px)}
+.ab-satz.gross{height:calc(100dvh - 48px)}
+.ab-satz-raster{grid-template-columns:repeat(auto-fill,minmax(min(168px,100%),1fr))}
+.ab-satz-k{min-width:0}
+.ab-satz-k b,.ab-satz-k small,.ab-satz-titel b,.ab-satz-titel small{overflow-wrap:break-word;hyphens:auto}
+.ab-satz-inhalt{overflow-x:hidden}
+@media (max-width:600px){
+  .ab-satz-bg{padding:8px}
+  .ab-satz{max-height:calc(100dvh - 16px)}
+  .ab-satz.gross{height:calc(100dvh - 16px)}
+  .ab-satz-raster{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ab-satz-inhalt{padding:4px 10px 12px}
+  .ab-satz-fuss{padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+}
 @media (max-width:600px){.ab-satz-filter>:first-child{flex-basis:100%}}
 
 /* ---------- Touch-Bedienung (Dez. 2026, plan/TOUCH_PLAN.md) – alles unter .tn, abschaltbar ---------- */
