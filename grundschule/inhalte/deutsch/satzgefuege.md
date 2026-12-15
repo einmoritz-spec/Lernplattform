@@ -54,6 +54,10 @@ Ein **Hauptsatz** kann allein stehen: *Ich bleibe drinnen.*
 
 Ein **Nebensatz** braucht einen Hauptsatz. Er beginnt mit einem **Bindewort** wie *weil* oder *dass*, und das **Verb steht am Ende**: *…, weil es **regnet**.* Dazwischen steht ein **Komma**.
 
+## Bilder
+![Das Haus der Sätze (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-saetze.webp)
+![Hauptsatz, Nebensatz, Relativsatz erklärt (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-saetze-erklaert.webp)
+
 ## Aufgaben
 - ★ Hauptsatz oder Nebensatz? Wir gehen raus. – weil die Sonne scheint => Hauptsatz; Nebensatz
 - ★★ Verbinde mit weil: Lisa lacht. Der Clown stolpert. => Lisa lacht, weil der Clown stolpert.
