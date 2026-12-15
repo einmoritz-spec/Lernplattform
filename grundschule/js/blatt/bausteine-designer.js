@@ -89,13 +89,15 @@ function textTeil(t, fmt, item, c, s) {
   if (!String(t.text || "").trim() || !textLaeufe(t, fmt, item, c, c.size).some(r => r.luecke != null || String(r.t || "").trim())) return "";
   const basis = c.size * (+t.gr || 1) * s, o0 = { w, fam: c.fam, lh: 1.25, align: t.align, x0, loes: c.loes };
   let sz = basis, st = null;
-  for (let f = 1; f >= .6 - 1e-9; f -= .05) {
-    sz = basis * f;
-    st = satz(textLaeufe(t, fmt, item, c, sz), { ...o0, size: sz, y0 });
-    if (st.h <= h + .01) break;
-  }
-  if (st.h < h) st = satz(textLaeufe(t, fmt, item, c, sz), { ...o0, size: sz, y0: y0 + (h - st.h) / 2 });
-  return st.svg;
+  /* Größe erst ohne Direktbearbeitungs-Zähler ausprobieren, dann einmal richtig setzen */
+  AB.txPause(() => {
+    for (let f = 1; f >= .6 - 1e-9; f -= .05) {
+      sz = basis * f;
+      st = satz(textLaeufe(t, fmt, item, c, sz), { ...o0, size: sz, y0 });
+      if (st.h <= h + .01) break;
+    }
+  });
+  return satz(textLaeufe(t, fmt, item, c, sz), { ...o0, size: sz, y0: y0 + Math.max(0, (h - st.h) / 2) }).svg;
 }
 function bildTeil(t, fmt, item, c, s) {
   const src = t.sp ? wert(fmt, item, t.sp) : t.src;
@@ -126,7 +128,7 @@ function symbolTeil(t, fmt, item, c, s) {
 /* Lösungstext (rot) zentriert in eine Fläche, Größe passend */
 function loesText(text, x0, y0, w, h, c, size, align = "mitte") {
   if (text == null || text === "") return "";
-  const st = satz(schuetze(String(text)), { w, size, fam: c.fam, lh: 1.2, align, x0, y0, farbe: FARBE.loes, ohneHilfe: true, ohneTx: true });
+  const st = AB.txPause(() => satz(schuetze(String(text)), { w, size, fam: c.fam, lh: 1.2, align, x0, y0, farbe: FARBE.loes, ohneHilfe: true, ohneTx: true }));
   return satz(schuetze(String(text)), { w, size, fam: c.fam, lh: 1.2, align, x0, y0: y0 + Math.max(0, (h - st.h) / 2), farbe: FARBE.loes, ohneHilfe: true, ohneTx: true }).svg;
 }
 const loesWert = (fmt, item, k) => { const v = wert(fmt, item, k); return v == null || typeof v === "boolean" ? "" : String(v); };
@@ -227,11 +229,18 @@ baustein("eigen", {
   name: "Eigenes Format", kat: "text", versteckt: true, ic: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM15 15l4 4M13 17.5h4",
   neu: () => ({ fmt: formatNormal({}), liste: [], ohne: [], n: 12, misch: false, sp: "auto", farbe: true }),
   anw: "",
-  f: [],
+  f: [
+    { t: "fmtliste", k: "liste", l: "Inhalte", wenn: d => d.fmt?.wdh !== "einmal" },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 200, gen: true, wenn: d => d.fmt?.wdh !== "einmal" },
+    { t: "an", k: "misch", l: "Mischen", gen: true, wenn: d => d.fmt?.wdh !== "einmal" },
+    { t: "wahl", k: "sp", l: "Karten pro Reihe", o: [["auto", "Auto"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"], ["5", "5"], ["6", "6"]], wenn: d => d.fmt?.wdh !== "einmal" },
+    { t: "an", k: "farbe", l: "Farben", standard: true },
+  ],
   gen(d) {
     const ohne = new Set(d.ohne || []);
     let l = (d.liste || []).filter((_, i) => !ohne.has(i));
     if (d.misch) l = mischen(l);
+    if (l.length && !(+d.n <= l.length)) d.n = l.length;   // Anzahl nie größer als die Liste
     d.items = l.slice(0, Math.max(0, +d.n || l.length));
     const aw = (d.fmt?.teile || []).filter(t => t.art === "auswahl");
     if (aw.length) for (const it of d.items) {
@@ -245,5 +254,49 @@ baustein("eigen", {
   },
 });
 
-Object.assign(AB, { formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
+/* ---------- Inhaltsliste (Seitenleiste am Baustein und Designer) ----------
+   Spalten aus fmt.spalten; Häkchen „verwenden“ je Zeile (ohne = Indizes), Einfügen aus Tabellen (Tab = Spalte, Zeile = Eintrag) */
+const ex = AB.x;
+function fmtListeHtml(fmt, liste, o = {}) {
+  const sp = fmt.spalten || [], ohne = new Set(o.ohne || []), mitOhne = o.ohne !== undefined;
+  const zelle = (it, r, s0) => {
+    const v = it?.[s0.k];
+    if (s0.art === "rf") return `<td class="rf"><input type="checkbox" data-r="${r}" data-sp="${ex(s0.k)}" ${v === true ? "checked" : ""} aria-label="${ex(s0.l)}"></td>`;
+    if (s0.art === "bild") return `<td class="bild"><button data-bild data-r="${r}" data-sp="${ex(s0.k)}" data-tip="Bild wählen">${v ? `<img src="${ex(v)}" alt="">` : "+"}</button></td>`;
+    return `<td><input type="text"${s0.art === "zahl" ? ' inputmode="decimal"' : ""} data-r="${r}" data-sp="${ex(s0.k)}" value="${ex(v ?? "")}" aria-label="${ex(s0.l)}"></td>`;
+  };
+  if (!sp.length) return `<div class="ab-fmtliste" data-fmtliste><p class="leer">Keine Spalten</p></div>`;
+  return `<div class="ab-fmtliste" data-fmtliste tabindex="-1"><div class="ab-fmtliste-box"><table>
+    <thead><tr>${mitOhne ? "<th></th>" : ""}${sp.map(s0 => `<th>${ex(s0.l)}</th>`).join("")}<th></th></tr></thead>
+    <tbody>${liste.map((it, r) => `<tr data-r="${r}" class="${ohne.has(r) ? "aus" : ""}${o.aktiv === r ? " aktiv" : ""}">${mitOhne ? `<td class="ein"><button data-ohne="${r}" class="${ohne.has(r) ? "" : "an"}" data-tip="${ohne.has(r) ? "Verwenden" : "Nicht verwenden"}"></button></td>` : ""}${sp.map(s0 => zelle(it, r, s0)).join("")}<td class="weg"><button data-weg="${r}" data-tip="Zeile löschen">×</button></td></tr>`).join("")}</tbody>
+  </table></div><button class="ab-fmtliste-neu" data-neu>+ Zeile</button></div>`;
+}
+/* holen() → { liste, ohne }; aendern(struktur) nach jeder Änderung (struktur: Zeilen hinzu/weg → Liste neu zeichnen) */
+function fmtListeBinden(el, fmt, holen, aendern, o = {}) {
+  const sp = fmt.spalten || [];
+  const anzahlFolgt = (fn) => { const { liste, ohne } = holen(), vorher = liste.length - ohne.length; fn(liste, ohne); return vorher; };
+  const strukturell = (fn) => { const vorher = anzahlFolgt(fn); aendern(true, vorher); };
+  el.addEventListener("input", e => {
+    const i = e.target.closest("input[data-r]"); if (!i) return;
+    const { liste } = holen(), r = +i.dataset.r, it = liste[r] || (liste[r] = {});
+    it[i.dataset.sp] = i.type === "checkbox" ? i.checked : i.value;
+    aendern(false);
+  });
+  el.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) { const tr = e.target.closest("tr[data-r]"); if (tr && o.zeile) o.zeile(+tr.dataset.r); return; }
+    if (b.dataset.ohne != null) return strukturell((l, ohne) => { const r = +b.dataset.ohne, k = ohne.indexOf(r); k < 0 ? ohne.push(r) : ohne.splice(k, 1); ohne.sort((a, c) => a - c); });
+    if (b.dataset.weg != null) return strukturell((l, ohne) => { const r = +b.dataset.weg; l.splice(r, 1); const neu = ohne.filter(x => x !== r).map(x => x > r ? x - 1 : x); ohne.length = 0; ohne.push(...neu); });
+    if (b.hasAttribute("data-neu")) return strukturell(l => l.push({}));
+    if (b.hasAttribute("data-bild") && o.galerie) o.galerie(res => { if (!res?.src) return; const { liste } = holen(), r = +b.dataset.r; (liste[r] ||= {})[b.dataset.sp] = res.src; aendern(true); });
+  });
+  el.addEventListener("paste", e => {
+    const t = e.clipboardData?.getData("text/plain") || "";
+    if (!/[\t\n]/.test(t.trim())) return;
+    e.preventDefault();
+    const zeilen = t.replace(/\r/g, "").split("\n").filter(z => z.trim());
+    strukturell(l => { for (const z of zeilen) { const it = {}; z.split("\t").forEach((v, i) => { const s0 = sp[i]; if (!s0) return; it[s0.k] = s0.art === "rf" ? /^(ja|x|1|wahr|richtig|stimmt)$/i.test(v.trim()) : v.trim(); }); l.push(it); } });
+  });
+}
+
+Object.assign(AB, { fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
 })();
