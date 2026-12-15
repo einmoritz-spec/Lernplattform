@@ -2615,7 +2615,7 @@ function selbstFeldHtml(d) {
   if (!an) return h;
   if (S.einzeln) {
     const it = d.items?.[0], f = it && S.fertig(d, it);
-    return h + `<div class="ab-selbst"><button class="ab-selbst-fertig ${f ? "erledigt" : ""}" data-selbst-fertig><kbd>Enter</kbd><span>${f ? "Rest neu würfeln" : "Rest als Lösung ausfüllen"}</span></button><div class="ab-selbst-tasten"><span><kbd>Tab</kbd>nächstes Feld</span><span><kbd>⇧ Enter</kbd>nur in der Lösung</span></div></div>`;
+    return h + `<div class="ab-selbst">${selbstMehrHtml(d, S)}<button class="ab-selbst-fertig ${f ? "erledigt" : ""}" data-selbst-fertig><kbd>Enter</kbd><span>${f ? "Rest neu würfeln" : "Rest als Lösung ausfüllen"}</span></button><div class="ab-selbst-tasten"><span><kbd>Tab</kbd>nächstes Feld</span><span><kbd>⇧ Enter</kbd>nur in der Lösung</span></div></div>`;
   }
   const its = d.items || [], fertigAlle = its.length && its.every(it => S.fertig(d, it) || !Object.keys({ ...it.eig, ...it.vl }).length) && its.some(it => S.fertig(d, it));
   const kachel = (it, i) => {
@@ -2624,6 +2624,7 @@ function selbstFeldHtml(d) {
     return `<button class="ab-selbst-k ${z}" data-selbst-i="${i}" data-tip="${tip}"><svg viewBox="0 0 24 24"><path d="${def.ic}"/></svg><b>${i + 1}</b>${f ? `<s class="ok">${IC.haken}</s>` : ""}${its.length > 1 ? `<i data-selbst-weg="${i}" data-tip="Entfernen">${IC.zu}</i>` : ""}</button>`;
   };
   h += `<div class="ab-selbst"><div class="ab-selbst-reihe">${its.map(kachel).join("")}<button class="ab-selbst-k plus" data-selbst-plus data-tip="${LEER_WORT[S.wort[0]] || "Leeres Feld"} dazu">${IC.plus}</button></div>`
+    + selbstMehrHtml(d, S)
     + `<button class="ab-selbst-fertig ${fertigAlle ? "erledigt" : ""}" data-selbst-fertig><kbd>Enter</kbd><span>${fertigAlle ? "Rest neu würfeln" : "Rest als Lösung ausfüllen"}</span></button>`
     + `<div class="ab-selbst-tasten"><span><kbd>Tab</kbd>nächstes Feld</span><span><kbd>⇧ Enter</kbd>nur in der Lösung</span></div></div>`;
   return h;
@@ -2682,6 +2683,28 @@ function selbstVeraendern(d, it, key, schritt) {
   d.reihe = { key, schritt };
   return true;
 }
+/* wie viele Lösungen lassen die eigenen Zahlen zu? (zwischengespeichert, neu bei jeder Änderung) */
+function selbstAnzahl(b, it) {
+  const S = B[b.typ]?.selbst; if (!S?.alle || !S.fertig(b, it)) return null;
+  const key = JSON.stringify([it.eig, it.vl || {}, it.sig || "", b.op || "", b.stufen || "", b.zeilen || "", b.zsumme || "", b.spalten || ""]);
+  if (it._ak !== key) { const r = S.alle(b, it); it.anz = { n: r.anzahl, viele: r.viele }; it._ak = key; }
+  return it.anz;
+}
+const MAX_ALLE = 3;
+const anzText = a => a.viele ? "sehr viele Lösungen" : `${a.n} ${a.n === 1 ? "Lösung" : "Lösungen"}`;
+/* „Alle aufs Blatt“: die Figur so oft, wie es Lösungen gibt – gleiche Vorgaben, in der Lösung jeweils eine andere */
+function selbstAlle(b, i) {
+  const S = B[b.typ].selbst, it = b.items[i], r = S.alle(b, it); if (r.viele || r.anzahl < 2 || r.anzahl > MAX_ALLE) return;
+  merken();
+  const neu = r.los.slice(0, r.anzahl).map(w => { const c = JSON.parse(JSON.stringify(it)); S.setze(c, w, b); c.fest = true; return c; });
+  b.items.splice(i, 1, ...neu); b.n = b.items.length;
+  geaendert(true); zeigeEig(); meldung(`${r.anzahl} ${S.wort[1]} mit allen Lösungen auf dem Blatt`);
+}
+function selbstMehrHtml(d, S) {
+  const zeilen = (d.items || []).map((it, i) => [it, i, selbstAnzahl(d, it)]).filter(([it, , a]) => a && (a.viele || a.n > 1) && !it.fest);
+  if (!zeilen.length) return "";
+  return `<div class="ab-selbst-mehr">${zeilen.map(([, i, a]) => `<div><b>${S.einzeln ? "" : i + 1}</b><span>${anzText(a)}</span>${!S.einzeln && !a.viele && a.n <= MAX_ALLE ? `<button data-selbst-alle="${i}">Alle ${a.n} aufs Blatt</button>` : ""}</div>`).join("")}</div>`;
+}
 function selbstUmschalten(b, an) {
   const def = B[b.typ]; if (!def?.selbst || !!b.eigen === an) return;
   merken(); delete b.buch; delete b.tx;
@@ -2693,10 +2716,13 @@ function selbstUmschalten(b, an) {
 function selbstFertig(b) {
   const S = B[b?.typ]?.selbst; if (!S || !b.eigen) return;
   const mit = b.items.filter(it => Object.keys(it.eig || {}).length + Object.keys(it.vl || {}).length); if (!mit.length) { meldung("Erst Zahlen ins Blatt eintragen"); return; }
-  const ziel = mit.some(it => !S.fertig(b, it)) ? mit.filter(it => !S.fertig(b, it)) : mit;
+  const offen = mit.filter(it => !it.fest), ziel = offen.some(it => !S.fertig(b, it)) ? offen.filter(it => !S.fertig(b, it)) : offen;
+  if (!ziel.length) { meldung("Alle Lösungen stehen schon fest – Zahl ändern, um neu zu rechnen"); return; }
   merken(); let fehl = 0; ziel.forEach(it => { if (!S.loesen(b, it)) fehl++; });
   geaendert(true); zeigeEig();
-  if (fehl) meldung(fehl === ziel.length ? "Mit diesen Zahlen lässt sich der Rest nicht ergänzen" : `Bei ${fehl} ${fehl === 1 ? S.wort[0] : S.wort[1]} lässt sich der Rest nicht ergänzen`);
+  const mehr = ziel.map(it => [b.items.indexOf(it), selbstAnzahl(b, it)]).filter(([, a]) => a && (a.viele || a.n > 1));
+  if (!fehl && mehr.length) meldung(`Rest ergänzt · ${mehr.map(([i, a]) => `${S.einzeln ? "" : S.wort[0] + " " + (i + 1) + ": "}${anzText(a)}`).join(" · ")}`);
+  else if (fehl) meldung(fehl === ziel.length ? "Mit diesen Zahlen lässt sich der Rest nicht ergänzen" : `Bei ${fehl} ${fehl === 1 ? S.wort[0] : S.wort[1]} lässt sich der Rest nicht ergänzen`);
   else meldung(zeigeLoes ? "Rest als Lösung ergänzt" : "Rest als Lösung ergänzt – zu sehen unter „Lösungen“");
 }
 /* Feld einer Figur zum Eintippen öffnen: ohne key das erste leere, sonst das nächste in Tab-Reihenfolge */
@@ -3509,6 +3535,7 @@ function bindeFelder(box, d, istBaustein) {
     const plus = $("[data-selbst-plus]", box);
     if (plus) plus.onclick = () => selbstPlusMenue(plus, d);
     const fe = $("[data-selbst-fertig]", box); if (fe) fe.onclick = () => selbstFertig(d);
+    $$("[data-selbst-alle]", box).forEach(bt => bt.onclick = () => selbstAlle(d, +bt.dataset.selbstAlle));
   }
   async function knopf(bt) {
     const a = bt.dataset.a;

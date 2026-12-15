@@ -1729,8 +1729,8 @@ body.ab-dunkel .ab-bib-vs svg{filter:invert(1) hue-rotate(180deg) contrast(.78) 
 .ab-selbst-fertig:hover{background:rgba(45,108,223,.13)}
 .ab-selbst-fertig.erledigt{border-color:var(--linie);background:none;color:var(--grau);font-weight:600}
 .ab-selbst kbd{display:inline-grid;place-items:center;min-width:22px;height:20px;padding:0 6px;border-radius:5px;border:1px solid currentColor;border-bottom-width:2px;font:700 10.5px Nunito,sans-serif;opacity:.85;flex:none}
-.ab-selbst-tasten{display:flex;gap:14px;font:600 12px Nunito,sans-serif;color:var(--hell)}
-.ab-selbst-tasten span{display:flex;align-items:center;gap:6px}
+.ab-selbst-tasten{display:flex;flex-wrap:wrap;gap:6px 14px;font:600 12px Nunito,sans-serif;color:var(--hell)}
+.ab-selbst-tasten span{display:flex;align-items:center;gap:6px;white-space:nowrap}
 .ab-selbst-tasten kbd{height:18px;font-size:10px}
 /* Eingabefeld im Blatt beim Selbst-Eintragen: kleiner Hinweis auf Tab und Enter */
 .ab-elinline.ab-selbst-ein::after{content:"Tab weiter · Enter fertig · ⇧ Enter nur Lösung";position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;font:600 10.5px Nunito,sans-serif;color:#fff;background:rgba(30,38,51,.86);padding:3px 8px;border-radius:6px;pointer-events:none}
@@ -1761,7 +1761,7 @@ body.ab-dunkel .ab-selbst-fertig.erledigt{background:none;border-color:var(--lin
 .wg-ik{width:34px;height:34px;display:grid;place-items:center;border-radius:9px;color:var(--grau)}
 .wg-ik:hover{background:var(--flaeche);color:var(--tinte)}
 .wg-ik svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.wg-haupt{display:grid;grid-template-columns:1fr 240px;min-height:0}
+.wg-haupt{display:grid;grid-template-columns:300px 1fr;min-height:0}
 .wg-buehne{position:relative;min-height:0;background:var(--papier)}
 .wg-buehne canvas{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;touch-action:none}
 .wg-leiste{position:absolute;left:12px;top:12px;display:flex;gap:8px;align-items:center}
@@ -1772,10 +1772,10 @@ body.ab-dunkel .ab-selbst-fertig.erledigt{background:none;border-color:var(--lin
 .wg-modus button.an[data-m="weg"]{color:#c0392b}
 .wg-fuss{margin-right:auto;align-self:center;font:600 12px Nunito,sans-serif;color:var(--hell)}
 .wg-tipp{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:600 12px Nunito,sans-serif;color:var(--hell);pointer-events:none}
-.wg-ed aside{border-left:1px solid var(--linie);padding:18px;display:flex;flex-direction:column;gap:10px;min-height:0}
+.wg-ed aside{border-right:1px solid var(--linie);padding:20px;display:flex;flex-direction:column;gap:10px;min-height:0}
 .wg-titel{font:800 11px Nunito,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--hell)}
-.wg-plan{display:grid;gap:0;border:1.5px solid var(--tinte);align-self:center;width:min(100%,200px)}
-.wg-plan button{aspect-ratio:1;border:.5px solid var(--tinte);font:700 20px Nunito,sans-serif;color:var(--tinte)}
+.wg-plan{display:grid;gap:0;border:1.5px solid var(--tinte);align-self:center;width:min(100%,250px);margin-top:6px}
+.wg-plan button{aspect-ratio:1;border:.5px solid var(--tinte);font:700 24px Nunito,sans-serif;color:var(--tinte);user-select:none}
 .wg-plan button.voll{background:rgba(45,108,223,.08)}
 .wg-plan button:hover{background:rgba(45,108,223,.16)}
 .wg-vorne{text-align:center;font:600 12px Nunito,sans-serif;color:var(--grau);margin-top:-4px}
@@ -1788,7 +1788,7 @@ body.ab-dunkel .ab-selbst-fertig.erledigt{background:none;border-color:var(--lin
 .wg-ed footer .wg-k{flex:none;min-width:110px}
 .wg-k.haupt{background:var(--akzent);border-color:var(--akzent);color:#fff}
 .wg-k.haupt:hover{filter:brightness(1.08);color:#fff}
-@media (max-width:700px){.wg-haupt{grid-template-columns:1fr;grid-template-rows:1fr auto}.wg-ed aside{border-left:0;border-top:1px solid var(--linie);flex-direction:row;flex-wrap:wrap;align-items:center}.wg-plan{width:120px}.wg-knoepfe{margin-top:0}}
+@media (max-width:700px){.wg-haupt{grid-template-columns:1fr;grid-template-rows:auto 1fr}.wg-ed aside{border-right:0;border-bottom:1px solid var(--linie);flex-direction:row;flex-wrap:wrap;align-items:center}.wg-plan{width:120px}.wg-knoepfe{margin-top:0}}
 /* Würfelgebäude im Bearbeiten-Bereich: Kacheln mit kleinem Schrägbild */
 .wg-kacheln{display:flex;flex-wrap:wrap;gap:7px;margin:2px 0 14px}
 .wg-kachel{position:relative;width:64px;height:64px;border:1px solid var(--linie);border-radius:11px;background:var(--karte);display:grid;place-items:center;padding:6px}
@@ -1815,6 +1815,16 @@ span:hover>.wg-kachel-weg{display:grid}
 .wg-pe-ok.an i::after{content:"";width:5px;height:3px;border:solid #fff;border-width:0 0 1.6px 1.6px;transform:rotate(-45deg) translate(.5px,-.5px)}
 .wg-pe-ok.hand{border-style:dashed}
 body.ab-dunkel .wg-pe-ok.an{background:rgba(47,138,87,.16);border-color:rgba(47,138,87,.45);color:#6fcf97}
+/* mehrere Lösungen beim Selbst-Eintragen */
+.ab-selbst-mehr{display:grid;gap:4px;padding:8px 10px;border-radius:10px;background:rgba(224,164,0,.09);border:1px solid rgba(224,164,0,.3)}
+.ab-selbst-mehr div{display:flex;align-items:center;gap:8px;font:600 12.5px Nunito,sans-serif;color:var(--tinte)}
+.ab-selbst-mehr b{min-width:12px;color:var(--hell);font-size:11px}
+.ab-selbst-mehr button{margin-left:auto;padding:3px 9px;border-radius:7px;border:1px solid rgba(224,164,0,.5);font:700 12px Nunito,sans-serif;color:#9a6a00;background:var(--karte)}
+.ab-selbst-mehr button:hover{background:#fff6e0}
+body.ab-dunkel .ab-selbst-mehr button{color:#f0c25a}
+.wg-zurueck{position:absolute;left:12px;top:12px;background:var(--karte);border:1px solid var(--linie)}
+.wg-plan-tipp{text-align:center;font:600 12px Nunito,sans-serif;color:var(--hell)}
+.wg-buehne canvas{cursor:grab}.wg-buehne canvas:active{cursor:grabbing}
 
 /* ---------- Inhaltsliste eigener Formate (Baustein-Designer) ---------- */
 .ab-fmtliste{display:flex;flex-direction:column;gap:6px}

@@ -1070,6 +1070,49 @@ function linLoesen(n, gl, lo, hi, ok, versuche = 800, pref = null) {
   return { grund: frei.length ? "" : "unmoeglich" };
 }
 const skalar = (v, u) => v.reduce((a, x, i) => a + x * u[i], 0);
+/* Alle Lösungen zählen (für „mehrere Lösungen“): freie Unbekannte von 0 bis C durchgehen.
+   viele = Grenze erreicht (Zahlen könnten beliebig groß werden) oder zu viele Fälle */
+function linAlle(n, gl, ok, C) {
+  const M = gl.map(([v, w]) => [...v, +w]), piv = []; let r = 0;
+  for (let c = 0; c < n && r < M.length; c++) {
+    let p = r; for (let i = r + 1; i < M.length; i++) if (Math.abs(M[i][c]) > Math.abs(M[p][c])) p = i;
+    if (Math.abs(M[p][c]) < 1e-9) continue;
+    [M[r], M[p]] = [M[p], M[r]]; const f = M[r][c]; M[r] = M[r].map(x => x / f);
+    for (let i = 0; i < M.length; i++) if (i !== r && Math.abs(M[i][c]) > 1e-12) { const g = M[i][c]; M[i] = M[i].map((x, j) => x - g * M[r][j]); }
+    piv.push(c); r++;
+  }
+  if (M.slice(r).some(z => Math.abs(z[n]) > 1e-6)) return { anzahl: 0, los: [], viele: false };
+  const frei = [...Array(n).keys()].filter(c => !piv.includes(c)), u = Array(n).fill(0);
+  let schritte = 0, anzahl = 0, viele = false; const los = [];
+  const blatt = () => {
+    piv.forEach((c, i) => { u[c] = M[i][n] - frei.reduce((a, f) => a + M[i][f] * u[f], 0); });
+    if (!u.every(v => Math.abs(v - Math.round(v)) < 1e-6)) return;
+    const w = u.map(Math.round); if (!ok(w)) return;
+    anzahl++; if (los.length < 10) los.push(w);
+    if (frei.some(c => w[c] >= C)) viele = true;
+  };
+  const rek = i => { if (viele) return; if (i === frei.length) { if (++schritte > 400000 || anzahl > 9999) { viele = true; return; } blatt(); return; } for (let v = 0; v <= C && !viele; v++) { u[frei[i]] = v; rek(i + 1); } };
+  rek(0);
+  return { anzahl, los, viele };
+}
+/* dasselbe für Formate mit Regeln (Mal-Plus-Haus, Maltabelle): freie Felder nacheinander belegen und weiterrechnen */
+function propAlle(regeln, eig, freie, lo, C, alleK, pruefen) {
+  let schritte = 0, anzahl = 0, viele = false; const los = [];
+  const rek = extra => {
+    if (viele) return;
+    const E = propagiere(regeln, { ...eig, ...extra }); if (E.konflikt) return;
+    const offen = freie.find(k => E.werte[k] == null);
+    if (offen == null) {
+      if (++schritte > 200000 || anzahl > 9999) { viele = true; return; }
+      if (alleK.every(k => E.werte[k] != null) && (!pruefen || pruefen(E.werte))) { anzahl++; if (los.length < 10) los.push({ ...extra }); if (Object.values(extra).some(v => v >= C)) viele = true; }
+      return;
+    }
+    for (let v = lo; v <= C && !viele; v++) rek({ ...extra, [offen]: v });
+  };
+  rek({});
+  return { anzahl, los, viele };
+}
+
 /* Formate, deren Felder lineare Ausdrücke in wenigen Unbekannten sind (Mauer, Dreieck, Quadrat, Zahlenhaus) */
 function linSelbst(o) {
   const min = o.min ?? 0;
@@ -1084,6 +1127,8 @@ function linSelbst(o) {
     loesen(d, it, opt = {}) { const e = { ...(it.vl || {}), ...it.eig }, r = linLoesen(o.vars(d), sys(d, e), o.lo ?? 1, o.hi(d, e), gut(d), 800, opt.pref && it.los?.length === o.vars(d) ? it.los : null); if (r.u) { it.los = r.u; return true; } delete it.los; return false; },
     pruefe(d, it, eig) { const r = linLoesen(o.vars(d), sys(d, eig), o.lo ?? 1, o.hi(d, eig), gut(d), 120); return r.grund; },
     werte(d, it) { const Z = o.zellen(d), w = {}; for (const k in Z) w[k] = it.los ? skalar(Z[k], it.los) : it.eig[k] ?? it.vl?.[k] ?? null; return w; },
+    alle(d, it) { const e = { ...(it.vl || {}), ...it.eig }, gr = Math.max(0, ...Object.values(e).map(Number)); return linAlle(o.vars(d), sys(d, e), gut(d), Math.min(300, Math.max(20, 2 * gr))); },
+    setze(it, w) { it.los = w; },
   };
 }
 const SELBST_GRUND = { widerspruch: "Passt nicht zu den anderen Zahlen", unmoeglich: "Damit geht es nicht mit ganzen Zahlen ab 0 auf" };
@@ -1096,7 +1141,7 @@ function mitSelbst(def) {
       const n = Math.max(1, d.n || 1), alt = Array.isArray(d.items) ? d.items : [];
       d.items = Array.from({ length: n }, (_, i) => { const it = alt[i]; return it?.eig && S.passt(d, it) ? it : S.leer(d); });
       // fertige Elemente bekommen bei „Neu würfeln“ und anderen Einstellungen einen neuen zufälligen Rest
-      d.items.forEach(it => { if (S.fertig(d, it)) S.loesen(d, it); });
+      d.items.forEach(it => { if (S.fertig(d, it) && !it.fest) S.loesen(d, it); });
     },
     zahlSperre: d => d.eigen ? false : zs ? zs(d) : !ze,
     /* o.verdeckt: Zahl steht nur in der Lösung (Lückenaufgabe mit fester Lösung) */
@@ -1107,7 +1152,7 @@ function mitSelbst(def) {
       delete neu[k]; delete vl[k];
       if (v != null) { if (!Number.isInteger(v)) return "Bitte eine ganze Zahl eintragen"; if (v < (S.min ?? 0)) return S.min ? `Nur Zahlen ab ${S.min}` : "Keine negativen Zahlen"; (o.verdeckt ? vl : neu)[k] = v; }
       const f = S.pruefe(d, it, { ...vl, ...neu }); if (f) return SELBST_GRUND[f] || f;
-      const war = S.fertig(d, it); it.eig = neu; if (Object.keys(vl).length) it.vl = vl; else delete it.vl;
+      const war = S.fertig(d, it); it.eig = neu; if (Object.keys(vl).length) it.vl = vl; else delete it.vl; delete it.fest;
       if (war && !S.loesen(d, it)) S.offen?.(it);
       return true;
     } };
@@ -1120,6 +1165,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { linLoesen, linSelbst, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
+return { linLoesen, linSelbst, linAlle, propAlle, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();
