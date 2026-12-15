@@ -181,19 +181,25 @@ const KREIS = {
 };
 const stationen = d => d.vorlage === "eigen" ? String(d.eigenSt || "").split(",").map(s => s.trim()).filter(Boolean) : (KREIS[d.vorlage] || KREIS.wasser).st;
 const PFEIL = "#8f9ba7";
-/* Farbfamilien: Ränder von hell nach kräftig, Füllung ein sehr heller Ton davon; Pfeile und Titel gedeckt */
+/* Farbfamilien: eine Grundfarbe (Farbton h, Sättigung s), die Kästen werden gleichmäßig in der Helligkeit abgestuft –
+   Füllung von sehr hell nach mittelhell, Rand jeweils deutlich dunkler als die eigene Füllung, damit jede Stufe gleich weit springt. */
 const FAMILIEN = {
-  salbei: { name: "Grün", von: "#a9c9a4", bis: "#4e8461", pfeil: "#8aa290", titel: "#6f8a76" },
-  blau: { name: "Blau", von: "#a9c6e3", bis: "#3f6e9c", pfeil: "#8b9db0", titel: "#6b8096" },
-  rose: { name: "Rot (Altrosa)", von: "#e8b8c2", bis: "#a45a6d", pfeil: "#b0979d", titel: "#937a81" },
-  gelb: { name: "Gelb", von: "#efd58a", bis: "#b08430", pfeil: "#ad9e78", titel: "#8f8058" },
+  salbei: { name: "Grün", h: 135, s: 26, pfeil: "#8aa290", titel: "#6f8a76" },
+  blau: { name: "Blau", h: 210, s: 42, pfeil: "#8b9db0", titel: "#6b8096" },
+  rose: { name: "Rot (Altrosa)", h: 350, s: 40, pfeil: "#b0979d", titel: "#937a81" },
+  gelb: { name: "Gelb", h: 42, s: 62, pfeil: "#ad9e78", titel: "#8f8058" },
 };
 const hexMix = (a, b, t) => "#" + [0, 2, 4].map(k => Math.round(parseInt(a.slice(1 + k, 3 + k), 16) * (1 - t) + parseInt(b.slice(1 + k, 3 + k), 16) * t).toString(16).padStart(2, "0")).join("");
+const hsl = (h, s2, l) => { s2 /= 100; l /= 100; const k = n => (n + h / 30) % 12, a = s2 * Math.min(l, 1 - l), f = n => l - a * Math.max(-1, Math.min(k(n) - 3, 9 - k(n), 1));
+  return "#" + [f(0), f(8), f(4)].map(x => Math.round(x * 255).toString(16).padStart(2, "0")).join(""); };
 function farbVerlauf(fam, n) {
   const F = FAMILIEN[fam];
   if (!F) return { rand: Array(n).fill("#5b6670"), fuell: Array(n).fill("#fff"), pfeil: "#8a939d", titel: G };
-  const rand = [...Array(n).keys()].map(i => hexMix(F.von, F.bis, n > 1 ? i / (n - 1) : .5));
-  return { rand, fuell: rand.map(r => hexMix(r, "#ffffff", .88)), pfeil: F.pfeil, titel: F.titel };
+  /* gleich große Helligkeitsschritte: Füllung 95 % → 80 %, Rand 30 Punkte dunkler, Sättigung steigt leicht mit */
+  const t = i => n > 1 ? i / (n - 1) : .5;
+  const fuell = [...Array(n).keys()].map(i => hsl(F.h, F.s * (.75 + .35 * t(i)), 95 - 15 * t(i)));
+  const rand = [...Array(n).keys()].map(i => hsl(F.h, F.s * (.85 + .3 * t(i)), 66 - 16 * t(i)));
+  return { rand, fuell, pfeil: F.pfeil, titel: F.titel };
 }
 Object.assign(AB, { farbVerlauf, FARBFAMILIEN: FAMILIEN });
 /* gerader Pfeil von Kasten a nach Kasten b (Mittelpunkte, halbe Maße), an den Kastenrändern gekürzt */
