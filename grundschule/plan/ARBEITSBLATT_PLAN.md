@@ -56,5 +56,8 @@ Bei allen Mathe-Bausteinen einstellbar statt nur Zufall (Grundlage: Wittmann & M
 - [x] Word: Rechentabelle, Hundertertafel, Richtig/falsch, Wörter sortieren, Größen als echte Tabellen; direkt formatierte Wörter bleiben Text
 - [x] Neue Bausteine: Satzglieder (trennen, Umstellprobe, bestimmen), Bildergeschichte (Bilder, ordnen, Stichwörter, malen), Bruchteile (nur ½, ¼, ¾ – Lehrplan Sachsen-Anhalt 2026: Brüche nur als ¼, ½, ¾ bei Größen)
 
+## Baustein-Designer (Dez. 2026)
+- [x] Eigene Aufgabenformate gestalten (Karte mit Teilen, Inhaltsliste, Lösung automatisch), Start über „Designer“ in der Bausteinliste und im Browser – Entwurf: BAUSTEINDESIGNER_PLAN.md, Etappe 3/4 offen
+
 ## Ideen für später
 - Rechtschreibprüfung beim direkten Bearbeiten
