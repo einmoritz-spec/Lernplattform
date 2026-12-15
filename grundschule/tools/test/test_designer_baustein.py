@@ -143,3 +143,18 @@ def test_bildzelle_mit_hochladen(ed):
     ed.oeffne()
     ed.locator("[data-fmtliste] button[data-bild][data-r='0']").click()
     ed.wait_for_selector(".bb-kn[data-a='hochladen']", timeout=5000)
+
+
+def test_verbinden_neu_mischen(ed):
+    from test_designer_verbinden import VERB
+    f = json.loads(json.dumps(VERB))
+    f["items"] = [{"s1": w, "s2": ""} for w in ["Ast", "Baum", "Blatt", "Blüte", "Wurzel"]]
+    ed.oeffne(f)
+    p0 = baustein(ed)["perm"]
+    for _ in range(8):
+        ed.locator("#abEig [data-a='wuerfel']").click()
+        ed.wait_for_timeout(250)
+        if baustein(ed)["perm"] != p0:
+            break
+    p1 = baustein(ed)["perm"]
+    assert p1 != p0 and sorted(p1) == [0, 1, 2, 3, 4] and all(p != i for i, p in enumerate(p1))

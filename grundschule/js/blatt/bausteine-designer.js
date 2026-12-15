@@ -15,8 +15,9 @@ const ARTEN = {
   ankreuz: {},
   auswahl: { falsch: [], anordnung: "neben" },
   zeichnen: { rahmen: true },
+  punkt: { seite: "links" },
 };
-const STD_GROESSE = { text: [40, 8], bild: [30, 24], form: [20, 14], symbol: [8, 8], antwort: [40, 8], ankreuz: [6, 6], auswahl: [50, 8], zeichnen: [40, 30] };
+const STD_GROESSE = { text: [40, 8], bild: [30, 24], form: [20, 14], symbol: [8, 8], antwort: [40, 8], ankreuz: [6, 6], auswahl: [50, 8], zeichnen: [40, 30], punkt: [4, 4] };
 const FAECHER = ["text", "schreiben", "mathe", "deutsch", "sache", "quiz", "bewertung", "material"];
 const zahl = (v, std) => Number.isFinite(+v) && v !== "" && v != null ? +v : std;
 
@@ -29,7 +30,7 @@ function formatNormal(f0) {
     ton: TOENE[k0.ton] ? k0.ton : "grau",
   };
   const spalten = (Array.isArray(f.spalten) ? f.spalten : []).filter(s => s && s.k).map(s => ({ k: String(s.k), l: String(s.l || s.k), art: ["text", "bild", "zahl", "rf"].includes(s.art) ? s.art : "text" }));
-  const teile = (Array.isArray(f.teile) ? f.teile : []).filter(t => t && ARTEN[t.art]).map(t => {
+  const teile = (Array.isArray(f.teile) ? f.teile : []).filter(t => t && typeof t === "object" && Object.hasOwn(ARTEN, t.art)).map(t => {
     const [sw, sh] = STD_GROESSE[t.art];
     const w = Math.max(1, Math.min(karte.w, zahl(t.w, sw))), h = Math.max(0, Math.min(karte.h, zahl(t.h, sh)));
     return { ...ARTEN[t.art], ...t, id: t.id || uid(), w, h,
@@ -188,7 +189,19 @@ function auswahlTeil(t, fmt, item, c, s) {
 function zeichnenTeil(t, fmt, item, c, s) {
   return t.rahmen === false ? "" : S.rect(t.x * s, t.y * s, t.w * s, t.h * s, { farbe: FARBE.linie, d: .35, rx: 1.5 });
 }
-const ZEICHNER = { text: textTeil, bild: bildTeil, form: formTeil, symbol: symbolTeil, antwort: antwortTeil, ankreuz: ankreuzTeil, auswahl: auswahlTeil, zeichnen: zeichnenTeil };
+/* Verbindungspunkt: gefüllter Kreis in der Mitte des Teils */
+function punktTeil(t, fmt, item, c, s) {
+  return `<circle cx="${r2((t.x + t.w / 2) * s)}" cy="${r2((t.y + t.h / 2) * s)}" r="${r2(Math.min(1, Math.min(t.w, t.h) / 2) * s)}" fill="${FARBE.tinte}"/>`;
+}
+/* Verbinden: Punkt rechts oder gemischte Teile → Karten untereinander, rechte Seite in gemischter Reihenfolge */
+const formatHatVerbinden = fmt => (fmt?.teile || []).some(t => (t.art === "punkt" && t.seite === "rechts") || t.gemischt);
+/* Reihenfolge ohne Fixpunkt (bei einem Eintrag nicht möglich) */
+function verbindenReihe(n) {
+  if (n < 2) return n ? [0] : [];
+  let p; do p = mischen([...Array(n).keys()]); while (p.some((x, i) => x === i));
+  return p;
+}
+const ZEICHNER = { punkt: punktTeil, text: textTeil, bild: bildTeil, form: formTeil, symbol: symbolTeil, antwort: antwortTeil, ankreuz: ankreuzTeil, auswahl: auswahlTeil, zeichnen: zeichnenTeil };
 function teilZeichnen(t, fmt, item, c, s = 1, o = {}) {
   const z = ZEICHNER[t.art];
   return z ? z(t, fmt, item, c, s, o) : "";
@@ -205,7 +218,7 @@ function karteZeichnen(fmt, item, c, s, o) {
   const svg = rahmenZeichnen(fmt, s, o);
   const bsp = !c.loes && o.beispiel && o.karteNr === 0, ct = bsp ? { ...c, loes: true } : c;
   let teile = "";
-  for (const t of fmt.teile) teile += teilZeichnen(t, fmt, item, ct, s, o);
+  for (const t of fmt.teile) teile += teilZeichnen(t, fmt, t.gemischt ? o.item2 : item, ct, s, o);
   return svg + (bsp ? teile.split(FARBE.loes).join(FARBE.tinte) : teile);
 }
 
@@ -213,27 +226,72 @@ function karteZeichnen(fmt, item, c, s, o) {
 const ABST = 6;       // Abstand zwischen Karten (mm), rückt beim Schmalziehen bis 60 % zusammen
 const ABST_Y = 5;     // Abstand zwischen Kartenreihen
 function formatZeichnen(fmt, items, c, o = {}) {
-  const k = fmt.karte, einmal = fmt.wdh === "einmal";
+  const k = fmt.karte, einmal = fmt.wdh === "einmal", verb = formatHatVerbinden(fmt) && !einmal;
   const liste = einmal ? [null] : (items && items.length ? items : [null]);
-  const n = liste.length, fest = /^[1-6]$/.test(String(o.sp || "")) ? +o.sp : 0;
+  const n = liste.length, fest = verb ? 1 : /^[1-6]$/.test(String(o.sp || "")) ? +o.sp : 0;
   const zelleW = fest ? Math.max(k.w, (c.w - (fest - 1) * ABST) / fest) : k.w;
   const r = AB.raster(n, c.w, Math.min(zelleW, c.w), ABST);
   const s = r.sp === 1 && c.w < k.w ? c.w / k.w : 1;
   const reiheH = k.h * s + ABST_Y;
+  /* Verbinden in Gruppen, die sicher auf eine Seite passen: zwischen den Gruppen darf umbrochen werden,
+     die Linien bleiben innerhalb ihrer Gruppe */
+  let gruppen = [[0, n]];
+  if (verb) {
+    const sd = c.doc?.s || {}, H = (AB.masse ? AB.masse(sd).H : 297) || 297, nutz = H - 2 * (sd.rand ?? 14) - 40;
+    const G = Math.max(2, Math.floor((nutz + ABST_Y) / reiheH));
+    if (n > G) {
+      /* Seiten möglichst füllen: volle Gruppen, Rest am Ende; ein einzelner Rest bekommt einen Partner aus der Gruppe davor */
+      gruppen = [];
+      for (let a = 0; a < n; a += G) gruppen.push([a, Math.min(n, a + G)]);
+      const l = gruppen[gruppen.length - 1];
+      if (l[1] - l[0] === 1) { gruppen[gruppen.length - 2][1]--; l[0]--; }
+    }
+  }
+  /* gemischte Reihenfolge je Gruppe: aus dem Baustein (gen), sonst um eins verschoben; bei mehreren Gruppen
+     bestimmt perm nur die Reihenfolge, daraus wird je Gruppe ein Ring (nie ein Eintrag auf seinem Platz) */
+  let perm = null;
+  if (verb) {
+    const gueltig = Array.isArray(o.perm) && o.perm.length === n;
+    if (gruppen.length === 1 && gueltig) perm = o.perm;
+    else {
+      perm = [];
+      for (const [a, b] of gruppen) {
+        const idx = Array.from({ length: b - a }, (_, i) => a + i);
+        const sig = gueltig ? [...idx].sort((x, y) => o.perm[x] - o.perm[y]) : idx;
+        sig.forEach((i, kk) => { perm[i] = sig[(kk + 1) % sig.length]; });
+      }
+    }
+  }
   let svg = "";
+  const pos = [];
   liste.forEach((item, i) => {
     const p = r.pos(i), y = p.z * reiheH;
-    svg += `<g transform="translate(${r2(p.x)} ${r2(y)})">${karteZeichnen(fmt, item, c, s, { ...o, karteNr: i })}</g>`;
+    pos.push({ x: p.x, y });
+    svg += `<g transform="translate(${r2(p.x)} ${r2(y)})">${karteZeichnen(fmt, item, c, s, { ...o, karteNr: i, item2: perm ? liste[perm[i]] : item })}</g>`;
   });
   const reihen = Math.ceil(n / r.sp), h = reihen * reiheH - ABST_Y;
-  const br = Array.from({ length: reihen - 1 }, (_, i) => r2(i * reiheH + k.h * s + ABST_Y / 2));
+  /* Umbruch: normal nach jeder Kartenreihe, bei Verbinden nur zwischen den Gruppen */
+  const br = verb ? gruppen.slice(0, -1).map(([, b]) => r2(b * reiheH - ABST_Y / 2)) : Array.from({ length: reihen - 1 }, (_, i) => r2(i * reiheH + k.h * s + ABST_Y / 2));
+  /* Lösungslinien: linker Punkt von Karte i → rechter Punkt der Karte j mit perm[j] = i */
+  const linien = [];
+  const pl = fmt.teile.find(t => t.art === "punkt" && t.seite !== "rechts"), pr = fmt.teile.find(t => t.art === "punkt" && t.seite === "rechts");
+  if (perm && pl && pr && items && items.length && (c.loes || o.beispiel)) {
+    const mitte = t => [(t.x + t.w / 2) * s, (t.y + t.h / 2) * s];
+    const [lx, ly] = mitte(pl), [rx, ry] = mitte(pr);
+    for (let i = 0; i < n; i++) {
+      const j = perm.indexOf(i); if (j < 0) continue;
+      if (!c.loes && i !== 0) continue;   // Beispiel: nur die erste Linie, in Tinte
+      linien.push({ von: i, nach: j });
+      svg += `<line data-loes="linie" x1="${r2(pos[i].x + lx)}" y1="${r2(pos[i].y + ly)}" x2="${r2(pos[j].x + rx)}" y2="${r2(pos[j].y + ry)}" stroke="${c.loes ? FARBE.loes : FARBE.tinte}" stroke-width=".45" stroke-linecap="round"/>`;
+    }
+  }
   if (c.editor && !(items && items.length) && !einmal) svg += AB.txt ? AB.txt(2, k.h * s / 2, "Noch keine Einträge", { fam: AB.bs(), size: c.size * .6, farbe: FARBE.grau }) : "";
-  return { h, svg, br, zonen: [], s, sp: r.sp, reiheH, anzahl: n };
+  return { h, svg, br, zonen: [], s, sp: r.sp, reiheH, anzahl: n, linien, gruppen };
 }
 
 /* ---------- Baustein „eigen“ ---------- */
 baustein("eigen", {
-  name: "Eigenes Format", kat: "text", versteckt: true, ic: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM15 15l4 4M13 17.5h4",
+  name: "Eigenes Format", kat: "text", versteckt: true, beispiel: true, ic: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM15 15l4 4M13 17.5h4",
   neu: () => ({ fmt: formatNormal({}), liste: [], ohne: [], n: 12, misch: false, sp: "auto", farbe: true }),
   anw: "",
   f: [
@@ -242,6 +300,7 @@ baustein("eigen", {
     { t: "an", k: "misch", l: "Mischen", gen: true, wenn: d => d.fmt?.wdh !== "einmal" },
     { t: "wahl", k: "sp", l: "Karten pro Reihe", o: [["auto", "Auto"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"], ["5", "5"], ["6", "6"]], wenn: d => d.fmt?.wdh !== "einmal" },
     { t: "an", k: "farbe", l: "Farben", standard: true },
+    { t: "wuerfel", l: "Neu mischen", wenn: d => formatHatVerbinden(d.fmt) || !!d.misch },
   ],
   gen(d) {
     if (d.fmtId) { const f = formatHolen(d.fmtId); delete d.fmtId; if (f) Object.assign(d, formatBaustein(f)); }
@@ -250,6 +309,7 @@ baustein("eigen", {
     if (d.misch) l = mischen(l);
     if (l.length && !(+d.n <= l.length)) d.n = l.length;   // Anzahl nie größer als die Liste
     d.items = l.slice(0, Math.max(0, +d.n || l.length));
+    if (formatHatVerbinden(d.fmt) && (!Array.isArray(d.perm) || d.perm.length !== d.items.length)) d.perm = verbindenReihe(d.items.length);
     const aw = (d.fmt?.teile || []).filter(t => t.art === "auswahl");
     if (aw.length) for (const it of d.items) {
       const keys = aw.flatMap(auswahlKeys);
@@ -258,9 +318,33 @@ baustein("eigen", {
   },
   render(d, c) {
     const fmt = formatNormal(d.fmt);
-    return formatZeichnen(fmt, d.items || [], c, { sp: d.sp, farbe: d.farbe !== false, beispiel: !!c.beispiel });
+    return formatZeichnen(fmt, d.items || [], c, { sp: d.sp, farbe: d.farbe !== false, beispiel: !!c.beispiel, perm: d.perm });
   },
 });
+
+/* ---------- Startvorlagen: nur Aufbau (Spalten, Teile, Aufgabenstellung), keine Inhalte ----------
+   Aufgabenstellungen nur aus den schon übersetzten Sätzen (sprachen-*.js), damit sie mitübersetzt werden */
+const V = (id, name, anw, karte, spalten, teile) => ({ id, name, fmt: { id: "vorlage-" + id, v: 0, name: "", anw, wdh: "eintrag", karte: { rahmen: "linie", ton: "grau", ...karte }, spalten, items: [], teile } });
+const SP = (k, l, art = "text") => ({ k, l, art });
+const FORMAT_VORLAGEN = [
+  V("bildwort", "Bild und Wort schreiben", "Schreibe das Wort unter das Bild.", { w: 50, h: 44 }, [SP("bild", "Bild", "bild"), SP("wort", "Wort")], [
+    { id: "b", art: "bild", x: 5, y: 3, w: 40, h: 26, sp: "bild" },
+    { id: "a", art: "antwort", x: 5, y: 34, w: 40, h: 8, sp: "wort", stil: "linie" }]),
+  V("frage", "Frage und Antwort", "Beantworte die Fragen.", { w: 180, h: 34 }, [SP("frage", "Frage"), SP("antwort", "Antwort")], [
+    { id: "f", art: "text", x: 2, y: 2, w: 176, h: 8, text: "[Frage]" },
+    { id: "a", art: "antwort", x: 2, y: 12, w: 176, h: 20, sp: "antwort", stil: "lineatur" }]),
+  V("richtigfalsch", "Richtig oder falsch", "Kreuze an.", { w: 180, h: 12, rahmen: "ohne" }, [SP("satz", "Satz"), SP("stimmt", "Stimmt", "rf")], [
+    { id: "s", art: "text", x: 2, y: 2, w: 160, h: 8, text: "[Satz]" },
+    { id: "k", art: "ankreuz", x: 168, y: 2.5, w: 7, h: 7, sp: "stimmt" }]),
+  V("einkreisen", "Wort einkreisen", "Kreise ein.", { w: 120, h: 26 }, [SP("bild", "Bild", "bild"), SP("wort", "Wort"), SP("f1", "Falsch 1"), SP("f2", "Falsch 2")], [
+    { id: "b", art: "bild", x: 2, y: 2, w: 22, h: 22, sp: "bild" },
+    { id: "w", art: "auswahl", x: 30, y: 8, w: 86, h: 10, richtig: "wort", falsch: ["f1", "f2"], anordnung: "neben" }]),
+  V("verbinden", "Bild und Wort verbinden", "Verbinde das Bild mit dem passenden Wort.", { w: 120, h: 22, rahmen: "ohne" }, [SP("bild", "Bild", "bild"), SP("wort", "Wort")], [
+    { id: "b", art: "bild", x: 2, y: 2, w: 18, h: 18, sp: "bild" },
+    { id: "pl", art: "punkt", x: 26, y: 9, w: 4, h: 4, seite: "links" },
+    { id: "pr", art: "punkt", x: 78, y: 9, w: 4, h: 4, seite: "rechts" },
+    { id: "t", art: "text", x: 84, y: 6, w: 34, h: 10, text: "[Wort]", align: "links", gemischt: true }]),
+];
 
 /* ---------- Gespeicherte Formate (ABSpeicher, art "format") ---------- */
 const formate = () => (window.ABSpeicher?.eigene?.("format") || []);
@@ -338,5 +422,5 @@ function fmtListeBinden(el, fmt, holen, aendern, o = {}) {
   });
 }
 
-Object.assign(AB, { teilUeberlauf, formatRahmen: rahmenZeichnen, formatHolen, formatBaustein, formatAktualisieren, formatNeuer: neuereFassung, formatExtra, fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
+Object.assign(AB, { FORMAT_VORLAGEN, formatHatVerbinden, teilUeberlauf, formatRahmen: rahmenZeichnen, formatHolen, formatBaustein, formatAktualisieren, formatNeuer: neuereFassung, formatExtra, fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
 })();
