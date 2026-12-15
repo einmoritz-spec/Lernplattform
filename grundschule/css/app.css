@@ -624,31 +624,39 @@ html:has(.overlay:not([hidden])){overflow:hidden}
 .lader.fehler .z{animation:none;stroke-dashoffset:0;stroke:var(--hell)}
 @media (prefers-reduced-motion:reduce){.lader-bild .z{animation:none;stroke-dashoffset:0}.lader-balken.unbestimmt i{animation-duration:3s}}
 
-/* ---------- Startseite: Einstieg Arbeitsblätter ---------- */
-.ab-start{display:grid;grid-template-columns:minmax(300px,38%) 1fr minmax(260px,330px);align-items:stretch;max-width:calc(max(1500px,min(72vw,1680px)) - 80px);margin:26px auto 0;padding:0;box-sizing:border-box;width:calc(100% - 80px);background:var(--karte);border-radius:20px;overflow:hidden;box-shadow:0 12px 40px rgba(30,38,51,.12)}
-.ab-start-bild{display:block;min-height:210px;overflow:hidden;background:#eef3fe}
-.ab-start-bild img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
-.ab-start:hover .ab-start-bild img{transform:scale(1.03)}
-.ab-start-text{padding:26px 30px;display:flex;flex-direction:column;justify-content:center}
-.ab-start-text h2{margin:0;font-size:26px;font-weight:800;color:var(--tinte)}
-.ab-start-text p{margin:4px 0 18px;color:var(--grau);font-size:14.5px;font-weight:600}
-.ab-start-knoepfe{display:flex;flex-wrap:wrap;gap:10px}
-.ab-start-knopf{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px 0 14px;border-radius:12px;background:var(--flaeche);color:var(--tinte);font-weight:800;font-size:14.5px;text-decoration:none;transition:background .15s,transform .15s}
+/* ---------- Startseite: Einstieg Arbeitsblätter (flache Leiste) ---------- */
+.ab-start{display:grid;grid-template-columns:200px max-content minmax(300px,1fr);align-items:stretch;max-width:calc(max(1500px,min(72vw,1680px)) - 80px);margin:26px auto 0;box-sizing:border-box;width:calc(100% - 80px);background:var(--karte);border-radius:18px;overflow:hidden;box-shadow:0 10px 32px rgba(30,38,51,.1)}
+.ab-start.ohne-liste{grid-template-columns:200px minmax(0,1fr)}
+.ab-start-text{padding-right:32px}
+.ab-start-bild{display:block;overflow:hidden;background:#eef3fe;min-height:118px}
+.ab-start-bild img{width:100%;height:100%;object-fit:cover;object-position:60% 35%;display:block;transition:transform .4s}
+.ab-start:hover .ab-start-bild img{transform:scale(1.04)}
+.ab-start-text{padding:16px 24px;display:flex;flex-direction:column;justify-content:center;gap:11px;min-width:0}
+.ab-start-text h2{margin:0;font-size:21px;font-weight:800;color:var(--tinte)}
+.ab-start-knoepfe{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ab-start-knopf{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 14px 0 11px;border-radius:11px;background:var(--flaeche);color:var(--tinte);font-weight:800;font-size:14px;text-decoration:none;white-space:nowrap;transition:background .15s,transform .15s}
 .ab-start-knopf:hover{background:var(--linie)}
-.ab-start-knopf svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2}
+.ab-start-knopf svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
 .ab-start-knopf span{font-size:12px;font-weight:800;color:var(--grau);background:#fff;border-radius:20px;padding:1px 8px;margin-left:2px}
-.ab-start-knopf.haupt{background:var(--akzent);color:#fff;box-shadow:0 6px 16px rgba(45,108,223,.3)}
+.ab-start-knopf.haupt{background:var(--akzent);color:#fff;box-shadow:0 5px 14px rgba(45,108,223,.28)}
 .ab-start-knopf.haupt:hover{background:#235ac2;transform:translateY(-1px)}
-.ab-start-liste{padding:22px 22px 18px;border-left:1px solid var(--linie);background:#fcfbf8;display:flex;flex-direction:column;gap:4px;justify-content:center}
-.ab-start-liste h4{margin:0 0 6px 8px;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell)}
-.ab-start-liste a{display:flex;align-items:center;gap:11px;padding:9px 10px;border-radius:12px;text-decoration:none;color:var(--tinte)}
+.ab-start-kl{position:relative;display:inline-flex;align-items:center;height:38px;padding:0 4px 0 11px;border-radius:11px;background:var(--akzent-hell);gap:2px}
+.ab-start-kl small{font-size:12.5px;font-weight:800;color:var(--akzent);margin-right:5px}
+.ab-start-kl a{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;color:var(--akzent);font-weight:800;font-size:14px;text-decoration:none;transition:background .15s,color .15s}
+.ab-start-kl a:hover{background:var(--akzent);color:#fff}
+.ab-start-liste{padding:10px 12px;border-left:1px solid var(--linie);background:#fcfbf8;display:flex;flex-direction:column;justify-content:center;gap:4px;min-width:0}
+.ab-start-liste h4{margin:0 0 2px 8px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell)}
+.ab-start-raster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 6px}
+.ab-start-liste a{display:flex;align-items:center;gap:9px;padding:5px 8px;border-radius:10px;text-decoration:none;color:var(--tinte);min-width:0}
 .ab-start-liste a:hover{background:#fff;box-shadow:var(--schatten)}
-.ab-start-liste a>svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--akzent);stroke-width:1.8}
+.ab-start-liste a>svg{width:18px;height:18px;flex:none;fill:none;stroke:var(--akzent);stroke-width:1.8}
 .ab-start-liste span{display:flex;flex-direction:column;min-width:0;flex:1}
-.ab-start-liste b{font-size:14px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ab-start-liste small{font-size:12px;color:var(--hell);font-weight:700}
-.ab-start-liste em{font-style:normal;font-size:11px;font-weight:800;color:#fff;background:var(--akzent);border-radius:20px;padding:2px 8px;flex:none}
+.ab-start-liste b{font-size:13.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ab-start-liste small{font-size:11.5px;color:var(--hell);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ab-start-liste a.aktiv{background:#fff;box-shadow:0 0 0 1.5px var(--akzent-hell),var(--schatten)}
+@media (max-width:1400px){.ab-start{grid-template-columns:max-content minmax(300px,1fr)}.ab-start-bild{display:none}}
+@media (max-width:1000px){.ab-start{grid-template-columns:minmax(0,1fr)}.ab-start-liste{grid-column:1/-1;border-left:0;border-top:1px solid var(--linie)}}
+@media (max-width:640px){.ab-start{grid-template-columns:1fr;width:calc(100% - 24px)}.ab-start-bild{display:none}.ab-start-raster{grid-template-columns:1fr}}
 
 /* ---------- Kopfzeile: aktuelles Arbeitsblatt ---------- */
 .blatt-chip{position:relative;display:flex;align-items:center;gap:7px;height:34px;margin:2px 6px 0 0;padding:0 5px 0 11px;border-radius:20px;background:var(--akzent-hell);color:var(--akzent);text-decoration:none;font-size:13.5px;font-weight:800;max-width:240px;transition:background .15s}

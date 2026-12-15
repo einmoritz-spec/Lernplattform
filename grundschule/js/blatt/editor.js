@@ -381,6 +381,12 @@ async function zeige(a, teil) {
   await ABSpeicher.init();
   await AB.schriftenLaden();
   geteilt = false; dateiSeite = null;
+  // direkt ein neues Blatt (von der Startseite): leer oder mit Voreinstellungen einer Klasse
+  if (teil?.[0] === "neu" && teil[1]) {
+    const n = ABSpeicher.leer("Arbeitsblatt " + (ABSpeicher.liste().length + 1)), k = (teil[1].match(/^k([1-4])$/) || [])[1];
+    if (k) { n.s.klasse = k; if (AB.KLASSE_BLATT?.[k]) Object.assign(n.s, AB.KLASSE_BLATT[k]); }
+    const d = await ABSpeicher.neu(n); wahl = null; history.replaceState(null, "", "#/arbeitsblatt/" + d.id); teil = [d.id];
+  }
   if (teil?.[0] === "alle") dateiSeite = "blaetter";
   else if (teil?.[0] === "neu") dateiSeite = "neu";
   else if (teil?.[0] === "teilen" && teil[1]) { await teilenOeffnen(teil[1]); geteilt = true; }
