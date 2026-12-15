@@ -112,7 +112,17 @@ Vorbild: so lösen es Lese- und Nachschlage-Apps (Wikipedia-App „Inhalt“, Ap
 3. „S.“-Links/PDFs: eingebauter PDF-Leser.
 4. Zettel am Handy: eingeklappt als Ohr.
 
-## Noch offen
+5. Schalter „Desktop-Ansicht“ im Burger-Menü bleibt.
 
-- Schalter „Desktop-Ansicht“ im Burger-Menü behalten (Empfehlung: ja).
-- Seine Geräte (iPhone/iPad oder Android, Größe), damit die Prüfgrößen passen.
+## Zielgeräte (15. Dez. 2026)
+
+Seine Geräte: Samsung Galaxy Tab (Android) und OnePlus Nord (Android 13). Es soll aber genauso auf iPad und iPhone gut laufen.
+
+Prüfgrößen in `mobil_pruefen.py` (CSS-Pixel, Hoch- und Querformat):
+- OnePlus Nord: 412 × 915 – Chromium (Chrome bzw. Samsung Internet).
+- Galaxy Tab: 800 × 1280 – Chromium.
+- iPhone: 375 × 667 (SE), 390 × 844 (Standard), 430 × 932 (Max) – WebKit.
+- iPad: 768 × 1024 (mini/ältere), 820 × 1180 (Air), 1024 × 1366 (Pro) – WebKit.
+- PC: 1440 × 900.
+
+Jede Etappe wird in Chromium **und** WebKit (Playwright) geprüft, weil Safari bei Viewport, `100dvh`, Notch-Rändern, Drucken und PDFs eigene Wege geht. Bekannte Fallen: iOS zoomt bei Eingabefeldern unter 16 px, Galaxy Tab im Querformat (1280 px) muss als Tablet mit Touch erkannt werden, nicht als PC.
