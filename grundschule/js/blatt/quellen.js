@@ -21,8 +21,13 @@ AB.quelleVonBildsatz = (id, def) => { if (satzQ()[id]) return [satzQ()[id]]; ret
 
 /* ausgeblendete Bücher: der Editor setzt AB.buecherAus (Baustein-Verzeichnis); auf den Themenseiten aus dem Speicher gelesen */
 AB.buecherAus = AB.buecherAus || (() => { try { return JSON.parse(localStorage.getItem("gsp.abBausteine") || "{}").buecher || []; } catch { return []; } });
+/* Bücher mit „standardAus“ sind ausgeblendet, bis man sie im Baustein-Verzeichnis einblendet (Liste buecherAn) */
+AB.buecherAn = AB.buecherAn || (() => { try { return JSON.parse(localStorage.getItem("gsp.abBausteine") || "{}").buecherAn || []; } catch { return []; } });
+AB.quelleStandardAus = id => !!Q.find(q => q.id === id)?.standardAus;
 /* ausgeblendet? Hefte einer Reihe: „bmleh:Waldfibel“ – aus, wenn das Heft oder die ganze Reihe aus ist */
-AB.quelleAus = id => { if (!id) return false; const aus = AB.buecherAus?.() || []; return aus.includes(id) || (id.includes(":") && aus.includes(id.split(":")[0])); };
+AB.quelleAus = id => { if (!id) return false; const aus = AB.buecherAus?.() || [], h = id.split(":")[0];
+  if (aus.includes(id) || (id.includes(":") && aus.includes(h))) return true;
+  return AB.quelleStandardAus(h) && !(AB.buecherAn?.() || []).includes(h); };
 AB.typBuchAus = t => AB.quelleAus(AB.quelleVonTyp(t));
 AB.bildsatzAus = (id, def) => { const qs = AB.quelleVonBildsatz(id, def); return qs.length > 0 && qs.every(AB.quelleAus); };
 AB.steckbriefAus = s => AB.quelleAus(AB.quelleVonSteckbrief(s));
@@ -128,6 +133,12 @@ AB.quelle({ id: "dta", cover: "Text­aufgaben 4", fach: "mathe", farbe: "#c0392b
   text: "Wissen, Üben und Testen zu Textaufgaben mit Zahlen, Geld, Längen, Gewichten, Rauminhalten und Zeit. Steht in Mathe unter „Textaufgaben“ der Bereiche Rechnen, Größen und Messen und Sachrechnen.",
   textaufgaben: true, material: ["Duden – Textaufgaben 4. Klasse"],
   samml: k => ({ "Zahlenrätsel und Anzahlen": "ta:rechnen", "Lösungshilfen": "ta:sachrechnen", "Abschlusstest": "ta:sachrechnen" })[k] || "ta:groessen" });
+
+AB.quelle({ id: "dre", standardAus: true, cover: "150 Rechen­übungen", fach: "mathe", farbe: "#1b8fd0", kurz: "150 Rechenübungen 2. bis 4. Klasse", titel: "150 Rechenübungen – Regeln und Aufgaben zum Üben, 2. bis 4. Klasse",
+  autoren: "", verlag: "Duden", jahr: "2011",
+  text: "150 Übungen mit kurzen Regeln in Merkkästen zu Zahlen, Grundrechenarten, Mustern, Größen und Sachaufgaben, nach Klassenstufen geordnet. Jede Buchseite ist ein fertiges Blatt (Merkkasten und Übungen) in der Mathe-Sammlung „Arbeitsblätter“ des passenden Bereichs.",
+  blaetter: () => AB.DRE || [], samml: g => "ab:mathe/" + g.split(" · ")[0],
+  inhalt: [{ name: "Vorwort und Lerntipps (S. 8–13)", grund: "für Eltern und Kinder – kein Arbeitsblatt" }, { name: "Lösungen (S. 140–159)", grund: "stecken in den Lösungsblättern der Bausteine" }] });
 
 AB.quelle({ id: "pg", cover: "Praxis Grund­schule", fach: "material", farbe: "#6b4fa3", kurz: "Praxis Grundschule 4/2025", titel: "Praxis Grundschule 4/2025",
   autoren: "", verlag: "Westermann", jahr: "2025",

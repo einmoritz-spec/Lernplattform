@@ -68,6 +68,7 @@ function nummer(nr, c, d = c.size * PT) {
 function anweisung(b, c, nr) {
   const def = B[b.typ]; if (def.anw === undefined) return null;
   const text = (b.anw || "").trim();
+  if (def.nummer && !text) return null;   // Bausteine mit eigener Nummer (Textaufgabe): Kopfzeile nur mit Aufgabenstellung
   if (!text && !nr && !(b.sym || []).length && !b.niveau) return null;
   const d = c.size * PT, r = d * .56;
   let xx = 0, svg = "";

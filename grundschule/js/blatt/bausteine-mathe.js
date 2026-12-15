@@ -249,66 +249,81 @@ function schriftGen(d) {
   }).map(it => (it.rest ? { zs: [it.zs[0] + it.rest, it.zs[1]] } : it));
 }
 /* Gitterbelegung einer Aufgabe: Liste von {r, c, t, farbe, klein} und Linien */
+/* Kommazahlen (Geld, Längen, Gewichte): it.k Nachkommastellen – die Zahlen stehen ganzzahlig in der kleinsten Einheit
+   (2,48 € → 248); das Komma sitzt ohne eigenes Kästchen auf der Kästchengrenze; it.e Einheit hinter der Zahl */
+const mitNull = (n, k) => k ? String(n).padStart(k + 1, "0") : String(n);
 function schriftZellen(it, op, loes) {
-  const out = [], linien = [];
-  const setzeZahl = (r, endC, n, o = {}) => ziff(n).reverse().forEach((dg, i) => out.push({ r, c: endC - i, t: String(dg), ...o }));
+  const out = [], linien = [], k = it.k || 0;
+  const setzeZahl = (r, endC, n, o = {}) => { const t = mitNull(n, o.k ?? k); [...t].reverse().forEach((dg, i) => out.push({ r, c: endC - i, t: dg, ...o })); if ((o.k ?? k) && !o.ohneKomma) out.push({ r, c: endC - (o.k ?? k) + 1, komma: true, farbe: o.farbe }); };
+  const einheit = (r, c0, o = {}) => { if (it.e) out.push({ r, c: c0, t: it.e, links: true, ...o }); };
+  const lang = n => mitNull(n, k).length;
   if (op === "+" || op === "−") {
-    const zs = it.zs, e = op === "+" ? zs.reduce((a, b) => a + b, 0) : zs[0] - zs[1];
-    const breite = Math.max(...zs.map(n => String(n).length), String(e).length) + 1, end = breite;
-    zs.forEach((n, i) => setzeZahl(i, end, n));
-    out.push({ r: zs.length - 1, c: end - String(zs[zs.length - 1]).length - 1 < 0 ? 0 : 0, t: op });
+    const zs = it.zs, e = op === "+" ? zs.reduce((a, b) => a + b, 0) : zs.slice(1).reduce((a, b) => a - b, zs[0]);
+    const breite = Math.max(...zs.map(lang), lang(e)) + 1, end = breite;
+    zs.forEach((n, i) => { setzeZahl(i, end, n); einheit(i, end + 1); });
+    out.push({ r: zs.length - 1, c: 0, t: op });
+    if (op === "−" && zs.length > 2) for (let i = 1; i < zs.length - 1; i++) out.push({ r: i, c: 0, t: op });
     const rU = zs.length, rE = zs.length + 1;
     linien.push({ r: rE, von: 0, bis: end + 1 });
     if (loes) {
-      setzeZahl(rE, end, e, { farbe: L });
-      // Überträge
-      if (op === "+") { let u = 0; for (let i = 0; i < breite; i++) { const s = zs.reduce((a, n) => a + (ziff(n).reverse()[i] || 0), 0) + u; u = Math.floor(s / 10); if (u && i + 1 < String(e).length) out.push({ r: rU, c: end - i - 1, t: String(u), farbe: L, klein: true }); } }
-      else { let u = 0; const a = ziff(zs[0]).reverse(), b = ziff(zs[1]).reverse(); for (let i = 0; i < a.length; i++) { const bb = (b[i] || 0) + u; u = a[i] < bb ? 1 : 0; if (u && i + 1 < a.length) out.push({ r: rU, c: end - i - 1, t: "1", farbe: L, klein: true }); } }
+      setzeZahl(rE, end, e, { farbe: L }); einheit(rE, end + 1, { farbe: L });
+      // Überträge (beim Minus mit mehreren Zahlen: Ergänzungsverfahren, Übertrag kann 2 und mehr sein)
+      const st = n => [...mitNull(n, k)].reverse().map(Number);
+      if (op === "+") { let u = 0; for (let i = 0; i < breite; i++) { const s = zs.reduce((a, n) => a + (st(n)[i] || 0), 0) + u; u = Math.floor(s / 10); if (u && i + 1 < lang(e)) out.push({ r: rU, c: end - i - 1, t: String(u), farbe: L, klein: true }); } }
+      else { let u = 0; const a = st(zs[0]); for (let i = 0; i < a.length; i++) { const bb = zs.slice(1).reduce((s, n) => s + (st(n)[i] || 0), 0) + u; u = a[i] < bb ? Math.ceil((bb - a[i]) / 10) : 0; if (u && i + 1 < a.length) out.push({ r: rU, c: end - i - 1, t: String(u), farbe: L, klein: true }); } }
     }
-    return { out, linien, rows: rE + 1, cols: end + 1 };
+    return { out, linien, rows: rE + 1, cols: end + 1 + (it.e ? 2 : 0) };
   }
   if (op === "·") {
-    const [a, b] = it.zs, la = String(a).length, lb = String(b).length, off = 1;
-    String(a).split("").forEach((t, i) => out.push({ r: 0, c: off + i, t }));
-    out.push({ r: 0, c: off + la, t: "·" });
-    String(b).split("").forEach((t, i) => out.push({ r: 0, c: off + la + 1 + i, t }));
-    const end = off + la + lb;
+    const [a, b] = it.zs, sa = mitNull(a, k), la = sa.length, lb = String(b).length, off = 1;
+    [...sa].forEach((t, i) => out.push({ r: 0, c: off + i, t }));
+    if (k) out.push({ r: 0, c: off + la - k, komma: true });
+    let x = off + la; if (it.e) { out.push({ r: 0, c: x, t: it.e, links: true }); x += it.e.length > 1 ? 2 : 1; }
+    out.push({ r: 0, c: x, t: "·" });
+    String(b).split("").forEach((t, i) => out.push({ r: 0, c: x + 1 + i, t }));
+    const end = x + lb;
     linien.push({ r: 1, von: 0, bis: end + 1 });
     let r = 1;
-    if (lb === 1) { if (loes) setzeZahl(1, end, a * b, { farbe: L }); return { out, linien, rows: 2, cols: end + 1 }; }
-    ziff(b).forEach((dg, k) => { if (loes) setzeZahl(r, off + la + 1 + k, a * dg, { farbe: L }); r++; });
+    if (lb === 1) { if (loes) { setzeZahl(1, end, a * b, { farbe: L }); einheit(1, end + 1, { farbe: L }); } return { out, linien, rows: 2, cols: end + 1 + (it.e ? 2 : 0) }; }
+    ziff(b).forEach((dg, j) => { if (loes) setzeZahl(r, x + 1 + j, a * dg, { farbe: L, k: 0 }); r++; });
     linien.push({ r, von: 0, bis: end + 1 });
-    if (loes) setzeZahl(r, end, a * b, { farbe: L });
-    return { out, linien, rows: r + 1, cols: end + 1 };
+    if (loes) { setzeZahl(r, end, a * b, { farbe: L }); einheit(r, end + 1, { farbe: L }); }
+    return { out, linien, rows: r + 1, cols: end + 1 + (it.e ? 2 : 0) };
   }
   // Division
-  const [a, b] = it.zs, sa = String(a), q = Math.floor(a / b), rest = a % b;
-  sa.split("").forEach((t, i) => out.push({ r: 0, c: i, t }));
-  const eq = sa.length + String(b).length + 1;
-  out.push({ r: 0, c: sa.length, t: ":" });
-  String(b).split("").forEach((t, i) => out.push({ r: 0, c: sa.length + 1 + i, t }));
+  const [a, b] = it.zs, sa = mitNull(a, k), q = Math.floor(a / b), rest = a % b, sq = mitNull(q, k);
+  [...sa].forEach((t, i) => out.push({ r: 0, c: i, t }));
+  if (k) out.push({ r: 0, c: sa.length - k, komma: true });
+  let x = sa.length; if (it.e) { out.push({ r: 0, c: x, t: it.e, links: true }); x += it.e.length > 1 ? 2 : 1; }
+  const eq = x + String(b).length + 1;
+  out.push({ r: 0, c: x, t: ":" });
+  String(b).split("").forEach((t, i) => out.push({ r: 0, c: x + 1 + i, t }));
   out.push({ r: 0, c: eq, t: "=" });
-  if (!loes) return { out, linien, rows: 2 * String(q).length + 2, cols: eq + String(q).length + (rest ? 4 : 1) };
-  String(q).split("").forEach((t, i) => out.push({ r: 0, c: eq + 1 + i, t, farbe: L }));
-  if (rest) { out.push({ r: 0, c: eq + String(q).length + 1, t: "R", farbe: L }); String(rest).split("").forEach((t, i) => out.push({ r: 0, c: eq + String(q).length + 2 + i, t, farbe: L })); }
+  const qEnde = eq + sq.length + (it.e ? (it.e.length > 1 ? 2 : 1) : 0);
+  if (!loes) return { out, linien, rows: 2 * String(q).length + 2, cols: qEnde + (rest ? 4 : 1) };
+  [...sq].forEach((t, i) => out.push({ r: 0, c: eq + 1 + i, t, farbe: L }));
+  if (k) out.push({ r: 0, c: eq + 1 + sq.length - k, komma: true, farbe: L });
+  if (it.e) out.push({ r: 0, c: eq + 1 + sq.length, t: it.e, links: true, farbe: L });
+  if (rest) { out.push({ r: 0, c: qEnde + 1, t: "R", farbe: L }); String(rest).split("").forEach((t, i) => out.push({ r: 0, c: qEnde + 2 + i, t, farbe: L })); }
   // Schritte
   let pos = 0, cur = 0, r = 1;
-  const digits = sa.split("").map(Number);
+  const digits = [...String(a)].map(Number), vor = sa.length - String(a).length;
   while (pos < digits.length && cur * 10 + digits[pos] < b) { cur = cur * 10 + digits[pos]; pos++; }
-  if (pos >= digits.length) return { out, linien, rows: 2, cols: eq + 6 };
+  if (pos >= digits.length) return { out, linien, rows: 2, cols: qEnde + 6 };
   cur = cur * 10 + digits[pos];
   let ende = pos;
+  const S0 = { farbe: L, k: 0, ohneKomma: true };
   while (true) {
-    const p = Math.floor(cur / b) * b;
-    out.push({ r, c: ende - String(p).length, t: "−", farbe: L });
-    setzeZahl(r, ende, p, { farbe: L });
-    linien.push({ r: r + 1, von: ende - String(Math.max(p, cur)).length, bis: ende + 1, farbe: L });
+    const p = Math.floor(cur / b) * b, e0 = ende + vor;
+    out.push({ r, c: e0 - String(p).length, t: "−", farbe: L });
+    setzeZahl(r, e0, p, S0);
+    linien.push({ r: r + 1, von: e0 - String(Math.max(p, cur)).length, bis: e0 + 1, farbe: L });
     const rr = cur - p; r++;
     pos++;
-    if (pos < digits.length) { cur = rr * 10 + digits[pos]; ende = pos; setzeZahl(r, ende, cur, { farbe: L }); r++; }
-    else { setzeZahl(r, ende, rr, { farbe: L }); r++; break; }
+    if (pos < digits.length) { cur = rr * 10 + digits[pos]; ende = pos; setzeZahl(r, ende + vor, cur, S0); r++; }
+    else { setzeZahl(r, e0, rr, S0); r++; break; }
   }
-  return { out, linien, rows: r, cols: eq + String(q).length + (rest ? 4 : 1) };
+  return { out, linien, rows: r, cols: qEnde + (rest ? 4 : 1) };
 }
 baustein("schriftlich", {
   name: "Schriftlich rechnen", kat: "mathe", such: "addieren subtrahieren multiplizieren dividieren karo", ic: "M5 4h14v16H5zM9 8h6M12 5v6M9 15h6M7 18h10",
@@ -333,7 +348,10 @@ baustein("schriftlich", {
     const fs = k * .78 / PT;
     ops.forEach((o, i) => {
       const gx = (i % proZ) * cols + 1, gy = Math.floor(i / proZ) * rows + 1;
-      for (const e of o.out) svg += txt((gx + e.c + .5) * k, (gy + e.r + (e.klein ? .55 : .8)) * k, e.t, { fam: c.fam, size: e.klein ? fs * .6 : fs, farbe: e.farbe || FARBE.tinte, anchor: "mitte" });
+      for (const e of o.out) {
+        if (e.komma) { const xk = (gx + e.c) * k, yk = (gy + e.r + .8) * k; svg += `<path d="M${r2(xk + .1)} ${r2(yk - .45)}c.28.32.22.98-.55 1.45" fill="none" stroke="${e.farbe || FARBE.tinte}" stroke-width=".5" stroke-linecap="round"/>`; continue; }
+        svg += txt((gx + e.c + (e.links ? .12 : .5)) * k, (gy + e.r + (e.klein ? .55 : .8)) * k, e.t, { fam: c.fam, size: e.klein ? fs * .6 : e.links && e.t.length > 1 ? fs * .8 : fs, farbe: e.farbe || FARBE.tinte, anchor: e.links ? undefined : "mitte" });
+      }
       for (const l of o.linien) svg += S.linie((gx + l.von) * k + .3, (gy + l.r) * k, (gx + l.bis) * k - .3, (gy + l.r) * k, { d: .45, farbe: l.farbe || FARBE.tinte });
     });
     const br = []; for (let i = 1; i <= zeilen; i++) br.push(i * rows * k + (i === zeilen ? k : 0));
