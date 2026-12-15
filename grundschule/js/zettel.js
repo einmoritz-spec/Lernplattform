@@ -207,10 +207,36 @@
       if (d.contains(document.activeElement)) return;
       if (!(n.t || "").trim() && Z.includes(n)) { Z = Z.filter(x => x !== n); speichern(true); zeichne(); return; }
       if (aktiv === d) setAktiv(null);
+      anpassen(n, d);
     }, 120));
     d.addEventListener("pointerdown", e => druecken(e, n, d));
     return d;
   }
+  /* nach dem Schreiben: Größe ans Geschriebene anpassen (Breite nur, solange nie von Hand gezogen) */
+  function anpassen(n, d) {
+    const ta = $(".zt-text", d), bl = $(".zt-blatt", d); if (!ta || !bl || n.zu) return;
+    const cs = getComputedStyle(bl), padX = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight), padY = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+    const fuss = $(".zt-fuss", d), fussH = fuss && fuss.textContent ? fuss.offsetHeight + 3 : 0;
+    const m = document.createElement("div");
+    m.style.cssText = "position:absolute;left:-9999px;top:0;visibility:hidden;white-space:pre-wrap;overflow-wrap:anywhere";
+    document.body.append(m);
+    const mess = (klein, breite) => {
+      m.style.font = klein ? "12px/1.32 Andika,Nunito,sans-serif" : "14px/1.38 Andika,Nunito,sans-serif";
+      m.style.width = breite ? breite + "px" : "max-content"; m.style.maxWidth = breite ? "" : "260px";
+      m.textContent = (n.t || "") + "\u200b";
+      return m.getBoundingClientRect();
+    };
+    let w = n.w;
+    if (!n.wFest) {
+      w = Math.max(MIN_W, Math.min(280, Math.ceil(mess(n.w < 150).width + padX + 4)));
+      if ((w < 150) !== (n.w < 150)) w = Math.max(MIN_W, Math.min(280, Math.ceil(mess(w < 150).width + padX + 4)));
+    }
+    const h = Math.max(MIN_H, Math.min(480, Math.ceil(mess(w < 150, w - padX).height + padY + fussH + 2)));
+    m.remove();
+    if (w === n.w && h === n.h) return;
+    n.w = w; n.h = h; speichern(true); zeichne();
+  }
+
   function setAktiv(d) {
     if (aktiv && aktiv !== d) aktiv.classList.remove("aktiv");
     aktiv = d; if (!d) return;
@@ -350,7 +376,7 @@
       if (raf) { cancelAnimationFrame(raf); anwenden(); }
       delete d.dataset.zieht; delete d.dataset.g; d.classList.remove("zieht");
       if (!bewegt) { klick?.(); return; }
-      if (g) { n.w = Math.round(w); n.h = Math.round(h); }
+      if (g) { n.w = Math.round(w); n.h = Math.round(h); if (/[ew]/.test(g)) n.wFest = true; }
       if (!g) {
         const neu = ankerBei(l + 2, t + 2);
         if (neu) { const r = neu.ziel.getBoundingClientRect(); neu.a.fx = (l - r.left) / (r.width || 1); neu.a.fy = (t - r.top) / (r.height || 1); n.a = neu.a; n.wo = woVon(neu.a, neu.ziel); n.h_ = sprung(neu.a); n.weg = false; }
