@@ -1,6 +1,6 @@
 # Baustein-Designer (Arbeitsblatt-Editor)
 
-Stand: 15. Dez. 2026 – Entwurf zur Freigabe. „(Vorschlag)“ = von Claude festgelegt, noch nicht von Moritz bestätigt.
+Stand: 15. Dez. 2026 – freigegeben; Etappe 1 und 2 umgesetzt (Umsetzung: BAUSTEINDESIGNER_UMSETZUNG.md). „(Vorschlag)“ = von Claude festgelegt, noch nicht von Moritz bestätigt.
 
 ## Wozu
 Neue Aufgabenformate selbst bauen, ohne dass sie programmiert werden müssen. Ein selbst gebauter Baustein soll sich auf dem Blatt genauso verhalten wie ein eingebauter.
@@ -98,8 +98,8 @@ Tablet: ziehen mit dem Finger, Leisten als Schubladen. Handy: Teile antippen sta
 - Vor jedem Push: `tools/sprachen_pruefen.py`, Screenshots (Desktop, Handy 390 px, eingeklappte Leisten, dunkler Modus), PDF- und Word-Export prüfen.
 
 ## Etappen
-1. Zeichner für Formate + Bausteintyp, per Hand geschriebenes Beispielformat, Lösung, Schmalziehen, PDF/Word.
-2. Designer-Oberfläche: Karte, freie Teile, Antwortfeld/Lücke/Ankreuzfeld/Auswahl/Zeichenfeld, Inhaltsliste, Vorschau, Speichern, Einstieg in Liste und Browser.
+1. [x] Zeichner für Formate + Bausteintyp, per Hand geschriebenes Beispielformat, Lösung, Schmalziehen, PDF/Word.
+2. [x] Designer-Oberfläche: Karte, freie Teile, Antwortfeld/Lücke/Ankreuzfeld/Auswahl/Zeichenfeld, Inhaltsliste, Vorschau, Speichern, Einstieg in Liste und Browser.
 3. Verbinden, Startvorlagen, Bildersätze/Wörterlisten übernehmen, Datei sichern/laden, „aktualisieren“.
 4. Tablet/Handy.
 5. Später, nur bei Bedarf: Zufallszahlen und Rechenregeln.
