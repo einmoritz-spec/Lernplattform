@@ -7280,5 +7280,25 @@
       "url": "https://kira.dzlm.de/kirafiles/uploads/doc/schrDiv_Link_1.pdf",
       "ohneJahr": true
     }
+  },
+  {
+    "id": "bfrgp",
+    "kurz": "BfR: Giftpflanzen – was tun?",
+    "titel": "Giftpflanzen – Wie kann man sich schützen, und was ist bei einer Vergiftung zu tun? (Fragen und Antworten)",
+    "autoren": "",
+    "verlag": "Bundesinstitut für Risikobewertung (BfR), Berlin",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bfr.bund.de/fragen-und-antworten/thema/giftpflanzen-wie-kann-man-sich-schuetzen-und-was-ist-bei-einer-vergiftung-zu-tun/",
+    "apa": {
+      "org": "Bundesinstitut für Risikobewertung",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/giftpflanzen-wie-kann-man-sich-schuetzen-und-was-ist-bei-einer-vergiftung-zu-tun/",
+      "zusatz": "Fragen und Antworten, Stand: 14. März 2025"
+    },
+    "web": true
   }
 ]

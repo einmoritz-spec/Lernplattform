@@ -1,2001 +1,2005 @@
 {
-  "1.1": {
-    "titel": "Wir bestimmen die Bodenart",
-    "bild": "bilder/material/lkbm-1.1.webp"
-  },
-  "1.2": {
-    "titel": "Schlämmprobe",
-    "bild": "bilder/material/lkbm-1.2.webp"
-  },
-  "1.3": {
-    "titel": "Bodenwassergehalt",
-    "bild": "bilder/material/lkbm-1.3.webp"
-  },
-  "1.4": {
-    "titel": "Humusgehalt und Humusform",
-    "bild": "bilder/material/lkbm-1.4.webp"
-  },
-  "1.5": {
-    "titel": "Krümelstabilität",
-    "bild": "bilder/material/lkbm-1.5.webp"
-  },
-  "1.16": {
-    "titel": "Biologisch abbaubar?",
-    "bild": "bilder/material/lkbm-1.16.webp"
-  },
-  "1.17": {
-    "titel": "Was machen Asseln im Kompost?",
-    "bild": "bilder/material/lkbm-1.17.webp"
-  },
-  "1.18": {
-    "titel": "Recyclingspezialisten bei der Arbeit",
-    "bild": "bilder/material/lkbm-1.18.webp"
-  },
-  "1.9": {
-    "titel": "Für jede Arbeit das richtige Werkzeug",
-    "bild": "bilder/material/lkbm-1.9.webp"
-  },
-  "1.10": {
-    "titel": "Ein Keimungskarussell",
-    "bild": "bilder/material/lkbm-1.10.webp"
-  },
-  "1.11": {
-    "titel": "Samen am laufenden Band",
-    "bild": "bilder/material/lkbm-1.11.webp"
-  },
-  "5.1": {
-    "titel": "Tipps zum Experimentieren",
-    "bild": "bilder/material/lkbm-5.1.webp"
-  },
-  "5.2": {
-    "titel": "Wie tief soll gesät werden?",
-    "bild": "bilder/material/lkbm-5.2.webp"
-  },
-  "5.3": {
-    "titel": "Der richtige Abstand",
-    "bild": "bilder/material/lkbm-5.3.webp"
-  },
-  "1.12": {
-    "titel": "Pflegeplan",
-    "bild": "bilder/material/lkbm-1.12.webp"
-  },
-  "1.14": {
-    "titel": "Beet im Frühjahr vorbereiten",
-    "bild": "bilder/material/lkbm-1.14.webp"
-  },
-  "1.15": {
-    "titel": "Plan für ein Gemüsebeet erstellen",
-    "bild": "bilder/material/lkbm-1.15.webp"
-  },
-  "4.23": {
-    "titel": "Ein Bohnentipi bauen",
-    "bild": "bilder/material/lkbm-4.23.webp"
-  },
-  "1.13": {
-    "titel": "Schnittmuster für eine Samentüte",
-    "bild": "bilder/material/lkbm-1.13.webp"
-  },
-  "2.2": {
-    "titel": "Kartoffeln im Eimer",
-    "bild": "bilder/material/lkbm-2.2.webp"
-  },
-  "5.5": {
-    "titel": "Früchte ohne Bestäuber?",
-    "bild": "bilder/material/lkbm-5.5.webp"
-  },
-  "4.18": {
-    "titel": "Apfelringe herstellen",
-    "bild": "bilder/material/lkbm-4.18.webp"
-  },
-  "4.19": {
-    "titel": "Apfelkompott kochen",
-    "bild": "bilder/material/lkbm-4.19.webp"
-  },
-  "4.20": {
-    "titel": "Im Holzbackofen backen",
-    "bild": "bilder/material/lkbm-4.20.webp"
-  },
-  "4.21": {
-    "titel": "Einfaches Flammkuchenrezept",
-    "bild": "bilder/material/lkbm-4.21.webp"
-  },
-  "4.22": {
-    "titel": "Schnelle Brötchen mit Vollkorn",
-    "bild": "bilder/material/lkbm-4.22.webp"
-  },
-  "5.4": {
-    "titel": "Vitamin-C-Gehalte verändern sich",
-    "bild": "bilder/material/lkbm-5.4.webp"
-  },
-  "3.1": {
-    "titel": "Wildnis unter unseren Füßen – Tiere im Boden",
-    "bild": "bilder/material/lkbm-3.1-1.webp",
-    "bilder": [
-      "bilder/material/lkbm-3.1-1.webp",
-      "bilder/material/lkbm-3.1-2.webp",
-      "bilder/material/lkbm-3.1-3.webp"
-    ]
-  },
-  "3.2": {
-    "titel": "Geräte zum Fangen und zur Untersuchung kleiner Tiere",
-    "bild": "bilder/material/lkbm-3.2-1.webp",
-    "bilder": [
-      "bilder/material/lkbm-3.2-1.webp",
-      "bilder/material/lkbm-3.2-2.webp"
-    ]
-  },
-  "3.3": {
-    "titel": "Wer lebt an der Stockrose?",
-    "bild": "bilder/material/lkbm-3.3.webp"
-  },
-  "3.4": {
-    "titel": "Bau eines Insekten-Keschers",
-    "bild": "bilder/material/lkbm-3.4-1.webp",
-    "bilder": [
-      "bilder/material/lkbm-3.4-1.webp",
-      "bilder/material/lkbm-3.4-2.webp"
-    ]
-  },
-  "3.7": {
-    "titel": "Einfache Nisthilfen aus Holz",
-    "bild": "bilder/material/lkbm-3.7.webp"
-  },
-  "3.8": {
-    "titel": "Ein Haus für Wildbienen",
-    "bild": "bilder/material/lkbm-3.8.webp"
-  },
-  "3.9": {
-    "titel": "Die Beobachtungskiste",
-    "bild": "bilder/material/lkbm-3.9.webp"
-  },
-  "3.10": {
-    "titel": "Wir beobachten Wildbienen an ihrem Nest",
-    "bild": "bilder/material/lkbm-3.10.webp"
-  },
-  "3.11": {
-    "titel": "Markieren einzelner Wildbienen",
-    "bild": "bilder/material/lkbm-3.11.webp"
-  },
-  "3.12": {
-    "titel": "Wildbienen kann man dressieren",
-    "bild": "bilder/material/lkbm-3.12.webp"
-  },
-  "4.6": {
-    "titel": "Süß ist nicht gleich süß",
-    "bild": "bilder/material/lkbm-4.6.webp"
-  },
-  "4.8": {
-    "titel": "Duftwelt des Mittelmeers",
-    "bild": "bilder/material/lkbm-4.8.webp"
-  },
-  "4.9": {
-    "titel": "Minze ist nicht gleich Minze",
-    "bild": "bilder/material/lkbm-4.9.webp"
-  },
-  "4.10": {
-    "titel": "Alles Zitrone? – Teetest mit Kräutern",
-    "bild": "bilder/material/lkbm-4.10.webp"
-  },
-  "4.11": {
-    "titel": "Vom Kräutergarten in die Schulküche",
-    "bild": "bilder/material/lkbm-4.11.webp"
-  },
-  "4.12": {
-    "titel": "Woher kommt der Duft?",
-    "bild": "bilder/material/lkbm-4.12.webp"
-  },
-  "4.7": {
-    "titel": "Vom Samen zum Samen",
-    "bild": "bilder/material/lkbm-4.7-1.webp",
-    "bilder": [
-      "bilder/material/lkbm-4.7-1.webp",
-      "bilder/material/lkbm-4.7-2.webp",
-      "bilder/material/lkbm-4.7-3.webp"
-    ]
-  },
-  "4.15": {
-    "titel": "Mein Lieblingsapfel",
-    "bild": "bilder/material/lkbm-4.15.webp"
-  },
-  "4.16": {
-    "titel": "Eine Obstspindel pflanzen",
-    "bild": "bilder/material/lkbm-4.16.webp"
-  },
-  "4.17": {
-    "titel": "Eine Apfel-Spindel schneiden",
-    "bild": "bilder/material/lkbm-4.17-1.webp",
-    "bilder": [
-      "bilder/material/lkbm-4.17-1.webp",
-      "bilder/material/lkbm-4.17-2.webp"
-    ]
-  },
-  "4.13": {
-    "titel": "Radieschen-Schnee",
-    "bild": "bilder/material/lkbm-4.13.webp"
-  },
-  "4.14": {
-    "titel": "Gebackene Brennnessel-Chips",
-    "bild": "bilder/material/lkbm-4.14.webp"
-  },
-  "4.24": {
-    "titel": "Einen Rosenbogen bauen",
-    "bild": "bilder/material/lkbm-4.24.webp"
-  },
-  "4.25": {
-    "titel": "Ein Rankgerüst für Himbeeren oder Brombeeren",
-    "bild": "bilder/material/lkbm-4.25.webp"
-  },
-  "4.26": {
-    "titel": "Garten-Kunst – was du alles machen kannst",
-    "bild": "bilder/material/lkbm-4.26-1.webp",
-    "bilder": [
-      "bilder/material/lkbm-4.26-1.webp",
-      "bilder/material/lkbm-4.26-2.webp"
-    ]
-  },
-  "4.27": {
-    "titel": "Fasern aus Brennnesseln",
-    "bild": "bilder/material/lkbm-4.27.webp"
-  },
-  "4.28": {
-    "titel": "Ein Suppenprojekt",
-    "bild": "bilder/material/lkbm-4.28.webp"
-  },
-  "3.5": {
-    "titel": "Tiere im Teich",
-    "bild": "bilder/material/lkbm-3.5.webp"
-  },
-  "3.6": {
-    "titel": "Exuvien am Teich",
-    "bild": "bilder/material/lkbm-3.6.webp"
-  },
-  "2.1": {
-    "titel": "Eine Gurke im Klassenzimmer",
-    "bild": "bilder/material/lkbm-2.1.webp"
-  },
-  "2.3": {
-    "titel": "Radieschen in der Kiste",
-    "bild": "bilder/material/lkbm-2.3.webp"
-  },
-  "2.4": {
-    "titel": "Mini-Hochbeet",
-    "bild": "bilder/material/lkbm-2.4.webp"
-  },
-  "2.5": {
-    "titel": "Pflanzquadrate",
-    "bild": "bilder/material/lkbm-2.5.webp"
-  },
-  "6.1": {
-    "titel": "Lerngartenkalender",
-    "bild": "bilder/material/lkbm-6.1-1.webp",
-    "bilder": [
-      "bilder/material/lkbm-6.1-1.webp",
-      "bilder/material/lkbm-6.1-2.webp",
-      "bilder/material/lkbm-6.1-3.webp",
-      "bilder/material/lkbm-6.1-4.webp",
-      "bilder/material/lkbm-6.1-5.webp",
-      "bilder/material/lkbm-6.1-6.webp"
-    ]
-  },
-  "1.6": {
-    "titel": "Bodendichte und Boden-pH-Wert",
-    "bild": "bilder/material/lkbm-1.6.webp"
-  },
-  "1.8": {
-    "titel": "Bodenluft",
-    "bild": "bilder/material/lkbm-1.8.webp"
-  },
-  "1.7": {
-    "titel": "Bodendichte und Boden-pH-Wert",
-    "bild": "bilder/material/lkbm-1.7.webp"
-  },
-  "4.1": {
-    "titel": "Tipps zur Beschilderung",
-    "bild": "bilder/material/lkbm-4.1.webp"
-  },
-  "4.2": {
-    "titel": "Einen Schatz suchen – Vielfalt im Garten",
-    "bild": "bilder/material/lkbm-4.2.webp"
-  },
-  "4.3": {
-    "titel": "Natur-Galerie",
-    "bild": "bilder/material/lkbm-4.3.webp"
-  },
-  "4.4": {
-    "titel": "Natur-Memory",
-    "bild": "bilder/material/lkbm-4.4.webp"
-  },
-  "4.5": {
-    "titel": "Vögel auf Futtersuche",
-    "bild": "bilder/material/lkbm-4.5.webp"
-  },
-  "wkk:1": {
-    "titel": "Klammerkarten: Bäume, Tiere und Pflanzen im Wald",
-    "bild": "bilder/material/wkk-1-1.webp",
-    "bilder": [
-      "bilder/material/wkk-1-1.webp",
-      "bilder/material/wkk-1-2.webp",
-      "bilder/material/wkk-1-3.webp",
-      "bilder/material/wkk-1-4.webp",
-      "bilder/material/wkk-1-5.webp",
-      "bilder/material/wkk-1-6.webp"
-    ]
-  },
-  "wdo:1": {
-    "titel": "Wald-Domino",
-    "bild": "bilder/material/wdo-1-1.webp",
-    "bilder": [
-      "bilder/material/wdo-1-1.webp",
-      "bilder/material/wdo-1-2.webp",
-      "bilder/material/wdo-1-3.webp",
-      "bilder/material/wdo-1-4.webp",
-      "bilder/material/wdo-1-5.webp",
-      "bilder/material/wdo-1-6.webp",
-      "bilder/material/wdo-1-7.webp",
-      "bilder/material/wdo-1-8.webp"
-    ]
-  },
-  "whb:1": {
-    "titel": "Mein Blattalbum (Wald-Herbarium)",
-    "bild": "bilder/material/whb-1-1.webp",
-    "bilder": [
-      "bilder/material/whb-1-1.webp",
-      "bilder/material/whb-1-2.webp",
-      "bilder/material/whb-1-3.webp",
-      "bilder/material/whb-1-4.webp",
-      "bilder/material/whb-1-5.webp",
-      "bilder/material/whb-1-6.webp"
-    ]
-  },
-  "wbp:1": {
-    "titel": "Poster Eiche",
-    "bild": "bilder/material/wbp-1.webp"
-  },
-  "wbp:2": {
-    "titel": "Poster Kiefer",
-    "bild": "bilder/material/wbp-2.webp"
-  },
-  "wbp:3": {
-    "titel": "Poster Fichte",
-    "bild": "bilder/material/wbp-3.webp"
-  },
-  "wbp:4": {
-    "titel": "Poster Buche",
-    "bild": "bilder/material/wbp-4.webp"
-  },
-  "wbp:5": {
-    "titel": "Poster Tanne",
-    "bild": "bilder/material/wbp-5.webp"
-  },
-  "wbp:6": {
-    "titel": "Poster Kirsche",
-    "bild": "bilder/material/wbp-6.webp"
-  },
-  "wbp:7": {
-    "titel": "Poster Stockwerke des Waldes",
-    "bild": "bilder/material/wbp-7.webp"
-  },
-  "htp:1": {
-    "titel": "Tierfibel-Poster Hund",
-    "bild": "bilder/material/htp-1.webp"
-  },
-  "htp:2": {
-    "titel": "Tierfibel-Poster Katze",
-    "bild": "bilder/material/htp-2.webp"
-  },
-  "hta:1": {
-    "titel": "Arbeitsblatt 1: Der Hund",
-    "bild": "bilder/material/hta-1.webp"
-  },
-  "hta:2": {
-    "titel": "Arbeitsblatt 2: Die Katze",
-    "bild": "bilder/material/hta-2.webp"
-  },
-  "hta:3": {
-    "titel": "Arbeitsblatt 3: Meerschweinchen, Ratte und Co.",
-    "bild": "bilder/material/hta-3.webp"
-  },
-  "hta:4": {
-    "titel": "Arbeitsblatt 4: Fische und Vögel",
-    "bild": "bilder/material/hta-4.webp"
-  },
-  "zgtab:1": {
-    "titel": "Arbeitsblatt Thema 1: Warum werfen wir Lebensmittel weg?",
-    "bild": "bilder/material/zgtab-1.webp"
-  },
-  "zgtab:2": {
-    "titel": "Arbeitsblätter Thema 2: Was sind Lebensmittel wert?",
-    "bild": "bilder/material/zgtab-2-1.webp",
-    "bilder": [
-      "bilder/material/zgtab-2-1.webp",
-      "bilder/material/zgtab-2-2.webp"
-    ]
-  },
-  "zgtab:3": {
-    "titel": "Arbeitsblätter Thema 3: Wie lagern wir Lebensmittel richtig? (mit Material zu 3B)",
-    "bild": "bilder/material/zgtab-3-1.webp",
-    "bilder": [
-      "bilder/material/zgtab-3-1.webp",
-      "bilder/material/zgtab-3-2.webp",
-      "bilder/material/zgtab-3-3.webp"
-    ]
-  },
-  "zgtab:4": {
-    "titel": "Zusatzarbeitsblatt: Wie rettest du Lebensmittel?",
-    "bild": "bilder/material/zgtab-4.webp"
-  },
-  "zgtab:5": {
-    "titel": "Plakat: Zu gut für die Tonne",
-    "bild": "bilder/material/zgtab-5.webp"
-  },
-  "zgtas:1": {
-    "titel": "Ausschneidebogen",
-    "bild": "bilder/material/zgtas-1.webp"
-  },
-  "zgtbb:1": {
-    "titel": "Bastelbogen: Was gehört wohin?",
-    "bild": "bilder/material/zgtbb-1-1.webp",
-    "bilder": [
-      "bilder/material/zgtbb-1-1.webp",
-      "bilder/material/zgtbb-1-2.webp"
-    ]
-  },
-  "tiw:1": {
-    "titel": "Spiele für kleine Entdecker",
-    "bild": "bilder/material/tiw-1-1.webp",
-    "bilder": [
-      "bilder/material/tiw-1-1.webp",
-      "bilder/material/tiw-1-2.webp"
-    ]
-  },
-  "cdl:1": {
-    "titel": "AB 1: Meine Trinkgewohnheiten",
-    "bild": "bilder/material/cdl-1.webp"
-  },
-  "cdl:2": {
-    "titel": "AB 2: Warum ist Trinken so wichtig?",
-    "bild": "bilder/material/cdl-2.webp"
-  },
-  "cdl:3": {
-    "titel": "AB 3: Wie schmeckt Wasser? · AB 4: Trinken in der Schule",
-    "bild": "bilder/material/cdl-3.webp"
-  },
-  "cdl:4": {
-    "titel": "AB 5: Mein Schorlentest",
-    "bild": "bilder/material/cdl-4.webp"
-  },
-  "mot:1": {
-    "titel": "M1: Möhrenacker",
-    "bild": "bilder/material/mot-1.webp"
-  },
-  "mot:2": {
-    "titel": "M2: Mitbringauftrag – Wir machen Möhrenpommes!",
-    "bild": "bilder/material/mot-2.webp"
-  },
-  "mot:3": {
-    "titel": "M3: Fotokarten Möhrensorten",
-    "bild": "bilder/material/mot-3-1.webp",
-    "bilder": [
-      "bilder/material/mot-3-1.webp",
-      "bilder/material/mot-3-2.webp",
-      "bilder/material/mot-3-3.webp",
-      "bilder/material/mot-3-4.webp"
-    ]
-  },
-  "mot:4": {
-    "titel": "Richtig Hände waschen",
-    "bild": "bilder/material/mot-4.webp"
-  },
-  "mot:5": {
-    "titel": "A1: Arbeitsauftrag zum Film „Möhren im Winter?“",
-    "bild": "bilder/material/mot-5.webp"
-  },
-  "mot:6": {
-    "titel": "A2a: Der Weg der Möhre – Wort-Bild-Karten",
-    "bild": "bilder/material/mot-6-1.webp",
-    "bilder": [
-      "bilder/material/mot-6-1.webp",
-      "bilder/material/mot-6-2.webp"
-    ]
-  },
-  "mot:7": {
-    "titel": "A2b: Der Weg der Möhre – Was passt zusammen?",
-    "bild": "bilder/material/mot-7-1.webp",
-    "bilder": [
-      "bilder/material/mot-7-1.webp",
-      "bilder/material/mot-7-2.webp"
-    ]
-  },
-  "mot:8": {
-    "titel": "A3: SinnExperiment",
-    "bild": "bilder/material/mot-8.webp"
-  },
-  "mot:9": {
-    "titel": "A4: Rezept Möhrenpommes",
-    "bild": "bilder/material/mot-9.webp"
-  },
-  "oss:1": {
-    "titel": "A1: Wo wächst unser Obst?",
-    "bild": "bilder/material/oss-1.webp"
-  },
-  "oss:2": {
-    "titel": "A2: Ich untersuche einen Apfel",
-    "bild": "bilder/material/oss-2.webp"
-  },
-  "oss:3": {
-    "titel": "A3: Warum werden Apfelstücke braun?",
-    "bild": "bilder/material/oss-3.webp"
-  },
-  "oss:4": {
-    "titel": "M1: Obst-Memo",
-    "bild": "bilder/material/oss-4-1.webp",
-    "bilder": [
-      "bilder/material/oss-4-1.webp",
-      "bilder/material/oss-4-2.webp"
-    ]
-  },
-  "oss:5": {
-    "titel": "M2: Frischer Obstsalat",
-    "bild": "bilder/material/oss-5.webp"
-  },
-  "oss:6": {
-    "titel": "M3: Das Geheimnis der Apfelschale",
-    "bild": "bilder/material/oss-6.webp"
-  },
-  "oss:7": {
-    "titel": "M4: Forscherfragen",
-    "bild": "bilder/material/oss-7.webp"
-  },
-  "ods:1": {
-    "titel": "A1: Was brauchen Samen zum Wachsen?",
-    "bild": "bilder/material/ods-1.webp"
-  },
-  "ods:2": {
-    "titel": "A2: Was heißt Saison?",
-    "bild": "bilder/material/ods-2.webp"
-  },
-  "ods:3": {
-    "titel": "A3: Der Obstkalender",
-    "bild": "bilder/material/ods-3.webp"
-  },
-  "ods:4": {
-    "titel": "A4: Mit Obst durchs Jahr",
-    "bild": "bilder/material/ods-4.webp"
-  },
-  "ods:5": {
-    "titel": "M1: Mein Fachwortschatz",
-    "bild": "bilder/material/ods-5.webp"
-  },
-  "ods:6": {
-    "titel": "M2: Die Quizrunde",
-    "bild": "bilder/material/ods-6.webp"
-  },
-  "ods:7": {
-    "titel": "M3: Wer schmeckt den Unterschied? Blinde Kostproben",
-    "bild": "bilder/material/ods-7.webp"
-  },
-  "ods:8": {
-    "titel": "M4: Forscherfragen",
-    "bild": "bilder/material/ods-8.webp"
-  },
-  "ods:9": {
-    "titel": "M5: Nüsse sind auch Obst! · So oder so?",
-    "bild": "bilder/material/ods-9.webp"
-  },
-  "akl:1": {
-    "titel": "A1: Welches Obst ist gut für mich und für unser Klima?",
-    "bild": "bilder/material/akl-1.webp"
-  },
-  "akl:2": {
-    "titel": "A2: Was hat mein Obst mit dem Klima zu tun?",
-    "bild": "bilder/material/akl-2.webp"
-  },
-  "akl:3": {
-    "titel": "M1: Woher kommen unsere Äpfel?",
-    "bild": "bilder/material/akl-3-1.webp",
-    "bilder": [
-      "bilder/material/akl-3-1.webp",
-      "bilder/material/akl-3-2.webp",
-      "bilder/material/akl-3-3.webp",
-      "bilder/material/akl-3-4.webp"
-    ]
-  },
-  "akl:4": {
-    "titel": "M2: Mein Fachwortschatz – Was heißt …?",
-    "bild": "bilder/material/akl-4-1.webp",
-    "bilder": [
-      "bilder/material/akl-4-1.webp",
-      "bilder/material/akl-4-2.webp",
-      "bilder/material/akl-4-3.webp",
-      "bilder/material/akl-4-4.webp"
-    ]
-  },
-  "akl:5": {
-    "titel": "Der Obstkalender für unser heimisches Obst",
-    "bild": "bilder/material/akl-5.webp"
-  },
-  "akl:6": {
-    "titel": "M5: Fragen für das Bewegungsquiz",
-    "bild": "bilder/material/akl-6.webp"
-  },
-  "akl:7": {
-    "titel": "M6: Lose oder verpackt? · Tomaten · Bananen",
-    "bild": "bilder/material/akl-7-1.webp",
-    "bilder": [
-      "bilder/material/akl-7-1.webp",
-      "bilder/material/akl-7-2.webp"
-    ]
-  },
-  "akl:8": {
-    "titel": "M6: Mein Klimafrühstück",
-    "bild": "bilder/material/akl-8.webp"
-  },
-  "ptg:1": {
-    "titel": "Wochenplan: Wir retten Obst und Gemüse",
-    "bild": "bilder/material/ptg-1.webp"
-  },
-  "mle:1": {
-    "titel": "Einladung zur Mission",
-    "bild": "bilder/material/mle-1.webp"
-  },
-  "mle:2": {
-    "titel": "AB 1: Wer kennt sich aus?",
-    "bild": "bilder/material/mle-2.webp"
-  },
-  "mle:3": {
-    "titel": "AB 2: Einkaufs-Bingo",
-    "bild": "bilder/material/mle-3.webp"
-  },
-  "mle:4": {
-    "titel": "AB 3: Rezept Fruchtiger Milchreis",
-    "bild": "bilder/material/mle-4.webp"
-  },
-  "mle:5": {
-    "titel": "AB 4: SinnExperiment: Frisch oder aus dem Kühlregal?",
-    "bild": "bilder/material/mle-5.webp"
-  },
-  "mle:6": {
-    "titel": "AB 5: Wie könnt ihr Verpackungen sparen?",
-    "bild": "bilder/material/mle-6.webp"
-  },
-  "mle:7": {
-    "titel": "AB 6: Geschickt platziert",
-    "bild": "bilder/material/mle-7.webp"
-  },
-  "mwt:1": {
-    "titel": "Einladung zur Mission",
-    "bild": "bilder/material/mwt-1.webp"
-  },
-  "mwt:2": {
-    "titel": "AB 1: Warum ist Trinken so wichtig?",
-    "bild": "bilder/material/mwt-2.webp"
-  },
-  "mwt:3": {
-    "titel": "AB 2: Schmeckt jedes Wasser gleich?",
-    "bild": "bilder/material/mwt-3.webp"
-  },
-  "mwt:4": {
-    "titel": "AB 3: Wie viel Zucker steckt in unseren Getränken?",
-    "bild": "bilder/material/mwt-4.webp"
-  },
-  "mwt:5": {
-    "titel": "AB 4: Ist saure Limo süß?",
-    "bild": "bilder/material/mwt-5.webp"
-  },
-  "mwt:6": {
-    "titel": "AB 5: Woher kommt unser Trinkwasser?",
-    "bild": "bilder/material/mwt-6.webp"
-  },
-  "mwt:7": {
-    "titel": "AB 6: Woher kommt unser Mineralwasser?",
-    "bild": "bilder/material/mwt-7.webp"
-  },
-  "mwt:8": {
-    "titel": "AB 7: Verpackungen (Karten)",
-    "bild": "bilder/material/mwt-8.webp"
-  },
-  "mwt:9": {
-    "titel": "AB 8: Einen Dokumentationsfilm drehen",
-    "bild": "bilder/material/mwt-9.webp"
-  },
-  "mog:1": {
-    "titel": "Einladung zur Mission",
-    "bild": "bilder/material/mog-1.webp"
-  },
-  "mog:2": {
-    "titel": "AB 1: Was ist das? Obstarten",
-    "bild": "bilder/material/mog-2.webp"
-  },
-  "mog:3": {
-    "titel": "AB 2: Was ist das? Gemüsearten",
-    "bild": "bilder/material/mog-3.webp"
-  },
-  "mog:4": {
-    "titel": "AB 3: Oben oder unten? Welche Teile essen wir?",
-    "bild": "bilder/material/mog-4.webp"
-  },
-  "mog:5": {
-    "titel": "AB 4: Wie sieht Gemüse von innen aus?",
-    "bild": "bilder/material/mog-5.webp"
-  },
-  "mog:6": {
-    "titel": "AB 5: Wer bin ich?",
-    "bild": "bilder/material/mog-6.webp"
-  },
-  "mog:7": {
-    "titel": "AB 6: Wächst Gemüse und Obst das ganze Jahr über?",
-    "bild": "bilder/material/mog-7.webp"
-  },
-  "mog:8": {
-    "titel": "AB 7: Rezept Gemüsesticks",
-    "bild": "bilder/material/mog-8.webp"
-  },
-  "mog:9": {
-    "titel": "AB 8: Rezept Obstsalat der Saison",
-    "bild": "bilder/material/mog-9.webp"
-  },
-  "mog:10": {
-    "titel": "AB 9: Rezept Roter Lassi",
-    "bild": "bilder/material/mog-10.webp"
-  },
-  "mog:11": {
-    "titel": "AB 10: Rezept Köstlicher Karottensalat",
-    "bild": "bilder/material/mog-11.webp"
-  },
-  "mog:12": {
-    "titel": "AB 11: Rezept Konfettiquark der Jahreszeit",
-    "bild": "bilder/material/mog-12.webp"
-  },
-  "mog:13": {
-    "titel": "AB 12: Aufsteller für die Stationen",
-    "bild": "bilder/material/mog-13-1.webp",
-    "bilder": [
-      "bilder/material/mog-13-1.webp",
-      "bilder/material/mog-13-2.webp"
-    ]
-  },
-  "mog:14": {
-    "titel": "AB 13: Laufzettel: Mit allen Sinnen essen und trinken",
-    "bild": "bilder/material/mog-14.webp"
-  },
-  "mgt:1": {
-    "titel": "Einladung zur Mission",
-    "bild": "bilder/material/mgt-1.webp"
-  },
-  "mgt:2": {
-    "titel": "AB 1: Getreidearten",
-    "bild": "bilder/material/mgt-2.webp"
-  },
-  "mgt:3": {
-    "titel": "AB 2: Getreideprodukte",
-    "bild": "bilder/material/mgt-3-1.webp",
-    "bilder": [
-      "bilder/material/mgt-3-1.webp",
-      "bilder/material/mgt-3-2.webp",
-      "bilder/material/mgt-3-3.webp",
-      "bilder/material/mgt-3-4.webp"
-    ]
-  },
-  "mgt:4": {
-    "titel": "AB 3: Rezept Power-Waffeln",
-    "bild": "bilder/material/mgt-4.webp"
-  },
-  "mgt:5": {
-    "titel": "AB 4: Rezept Knusprige Frühstücksbrötchen",
-    "bild": "bilder/material/mgt-5.webp"
-  },
-  "mgt:6": {
-    "titel": "AB 5: Rezept Bunter Hirsesalat",
-    "bild": "bilder/material/mgt-6.webp"
-  },
-  "mgt:7": {
-    "titel": "AB 6: Ich teste Brot",
-    "bild": "bilder/material/mgt-7.webp"
-  },
-  "mhf:1": {
-    "titel": "Einladung zur Mission",
-    "bild": "bilder/material/mhf-1.webp"
-  },
-  "mhf:2": {
-    "titel": "AB 1: So vielseitig sind Hülsenfrüchte",
-    "bild": "bilder/material/mhf-2.webp"
-  },
-  "mhf:3": {
-    "titel": "AB 2/3: Gibt es Linsenbäume?",
-    "bild": "bilder/material/mhf-3.webp"
-  },
-  "mhf:4": {
-    "titel": "AB 4: Salatbar: Bunte Bohnenbande",
-    "bild": "bilder/material/mhf-4.webp"
-  },
-  "mhf:5": {
-    "titel": "AB 5: Rezept Salatsoße",
-    "bild": "bilder/material/mhf-5.webp"
-  },
-  "mhf:6": {
-    "titel": "AB 6: Meine bunte Bohnenbande",
-    "bild": "bilder/material/mhf-6.webp"
-  },
-  "mhf:7": {
-    "titel": "AB 7: Rezept Hummus",
-    "bild": "bilder/material/mhf-7.webp"
-  },
-  "mhf:8": {
-    "titel": "AB 8: Rezept Linsen-Möhren-Aufstrich",
-    "bild": "bilder/material/mhf-8.webp"
-  },
-  "mhf:9": {
-    "titel": "AB 9: Hülsenfrüchte-Check in der Mensa",
-    "bild": "bilder/material/mhf-9.webp"
-  },
-  "mlr:1": {
-    "titel": "Einladung zur Mission",
-    "bild": "bilder/material/mlr-1.webp"
-  },
-  "mlr:2": {
-    "titel": "AB 1: Lebensmittelretter-Tagebuch",
-    "bild": "bilder/material/mlr-2.webp"
-  },
-  "mlr:3": {
-    "titel": "AB 2: Wie überprüfe ich, ob ein Lebensmittel noch essbar ist?",
-    "bild": "bilder/material/mlr-3.webp"
-  },
-  "mlr:4": {
-    "titel": "AB 3: Wie schmeckt ausgereiftes Obst?",
-    "bild": "bilder/material/mlr-4.webp"
-  },
-  "mlr:5": {
-    "titel": "AB 4: Kreative Resteküche",
-    "bild": "bilder/material/mlr-5.webp"
-  },
-  "mlr:6": {
-    "titel": "AB 5: Werde aktiv!",
-    "bild": "bilder/material/mlr-6.webp"
-  },
-  "mlr:7": {
-    "titel": "AB 6: Welche Lebensmittel landen bei euch im Müll?",
-    "bild": "bilder/material/mlr-7.webp"
-  },
-  "mlr:8": {
-    "titel": "AB 7: Was landet in der Mensa im Müll?",
-    "bild": "bilder/material/mlr-8.webp"
-  },
-  "mes:1": {
-    "titel": "Das bin ich!",
-    "bild": "bilder/material/mes-1.webp"
-  },
-  "mes:2": {
-    "titel": "Guten Morgen!",
-    "bild": "bilder/material/mes-2.webp"
-  },
-  "mes:3": {
-    "titel": "Prima Pausenbrote",
-    "bild": "bilder/material/mes-3.webp"
-  },
-  "mes:4": {
-    "titel": "Das Geheimnis der Pyramide",
-    "bild": "bilder/material/mes-4.webp"
-  },
-  "mes:5": {
-    "titel": "Was passt nicht in die Reihe?",
-    "bild": "bilder/material/mes-5.webp"
-  },
-  "mes:6": {
-    "titel": "Hier ist was los!",
-    "bild": "bilder/material/mes-6.webp"
-  },
-  "mes:7": {
-    "titel": "Was wächst denn da?",
-    "bild": "bilder/material/mes-7.webp"
-  },
-  "mes:8": {
-    "titel": "Wann sind Gemüse und Obst bei uns reif?",
-    "bild": "bilder/material/mes-8.webp"
-  },
-  "mes:9": {
-    "titel": "Schon gewusst?",
-    "bild": "bilder/material/mes-9.webp"
-  },
-  "mes:10": {
-    "titel": "Wie entsteht ein Radieschen?",
-    "bild": "bilder/material/mes-10.webp"
-  },
-  "mes:11": {
-    "titel": "Wie sehen die Lebensmittel innen aus?",
-    "bild": "bilder/material/mes-11.webp"
-  },
-  "mes:12": {
-    "titel": "Gut für dich …",
-    "bild": "bilder/material/mes-12.webp"
-  },
-  "mes:13": {
-    "titel": "… und gut für die Umwelt!",
-    "bild": "bilder/material/mes-13.webp"
-  },
-  "mes:14": {
-    "titel": "Rezept: Beerentraum",
-    "bild": "bilder/material/mes-14.webp"
-  },
-  "mes:15": {
-    "titel": "Rezept: Lust auf Gemüsepommes?",
-    "bild": "bilder/material/mes-15.webp"
-  },
-  "mes:16": {
-    "titel": "Was ist gut für deine Zähne?",
-    "bild": "bilder/material/mes-16.webp"
-  },
-  "fdk:1": {
-    "titel": "Was kannst du?",
-    "bild": "bilder/material/fdk-1.webp"
-  },
-  "fdk:2": {
-    "titel": "Einheit 1: Ich teste Brot",
-    "bild": "bilder/material/fdk-2.webp"
-  },
-  "fdk:3": {
-    "titel": "Einheit 1: Fertig?",
-    "bild": "bilder/material/fdk-3.webp"
-  },
-  "fdk:4": {
-    "titel": "Einheit 1: Rezept Lustige Brotgesichter",
-    "bild": "bilder/material/fdk-4.webp"
-  },
-  "fdk:5": {
-    "titel": "Einheit 1: Fit mit der Pyramide",
-    "bild": "bilder/material/fdk-5.webp"
-  },
-  "fdk:6": {
-    "titel": "Einheit 1: Wer ist der echte Kater Cook?",
-    "bild": "bilder/material/fdk-6.webp"
-  },
-  "fdk:7": {
-    "titel": "Einheit 2: Startklar?",
-    "bild": "bilder/material/fdk-7.webp"
-  },
-  "fdk:8": {
-    "titel": "Einheit 2: Hände waschen mit Kater Cook",
-    "bild": "bilder/material/fdk-8.webp"
-  },
-  "fdk:9": {
-    "titel": "Einheit 2: Rezept Knabbergemüse",
-    "bild": "bilder/material/fdk-9.webp"
-  },
-  "fdk:10": {
-    "titel": "Einheit 2: Rezept Schnittlauchquark",
-    "bild": "bilder/material/fdk-10.webp"
-  },
-  "fdk:11": {
-    "titel": "Einheit 2: Rezept Hummus",
-    "bild": "bilder/material/fdk-11.webp"
-  },
-  "fdk:12": {
-    "titel": "Einheit 3: Rätselhafte Rezepte",
-    "bild": "bilder/material/fdk-12.webp"
-  },
-  "fdk:13": {
-    "titel": "Einheit 3: Rezept Frischer Obstsalat",
-    "bild": "bilder/material/fdk-13.webp"
-  },
-  "fdk:14": {
-    "titel": "Einheit 3: Rezept Kunterbunter Nudelsalat",
-    "bild": "bilder/material/fdk-14.webp"
-  },
-  "fdk:15": {
-    "titel": "Einheit 3: Erforsche die Küche",
-    "bild": "bilder/material/fdk-15.webp"
-  },
-  "fdk:16": {
-    "titel": "Einheit 4: Rezept Fruchtiger Schlemmerquark",
-    "bild": "bilder/material/fdk-16.webp"
-  },
-  "fdk:17": {
-    "titel": "Einheit 4: Rezept Milchmix mit Obst",
-    "bild": "bilder/material/fdk-17.webp"
-  },
-  "fdk:18": {
-    "titel": "Einheit 4: Am Frühstückstisch",
-    "bild": "bilder/material/fdk-18.webp"
-  },
-  "fdk:19": {
-    "titel": "Rezept: Knusprige Backofenkartoffeln",
-    "bild": "bilder/material/fdk-19.webp"
-  },
-  "fdk:20": {
-    "titel": "Rezept: Cremiger Kartoffelbrei",
-    "bild": "bilder/material/fdk-20.webp"
-  },
-  "fdk:21": {
-    "titel": "Rezept: Knackiger Salat",
-    "bild": "bilder/material/fdk-21.webp"
-  },
-  "fdk:22": {
-    "titel": "Rezept: Kräuterdip",
-    "bild": "bilder/material/fdk-22.webp"
-  },
-  "fdk:23": {
-    "titel": "Einheit 5: Lügengeschichten",
-    "bild": "bilder/material/fdk-23.webp"
-  },
-  "fdk:24": {
-    "titel": "Einheit 5: Messer rechts, Gabel links",
-    "bild": "bilder/material/fdk-24.webp"
-  },
-  "efa:1": {
-    "titel": "Mein Ernährungsführerschein – Ausweis",
-    "bild": "bilder/material/efa-1-1.webp",
-    "bilder": [
-      "bilder/material/efa-1-1.webp",
-      "bilder/material/efa-1-2.webp"
-    ]
-  },
-  "mfj:1": {
-    "titel": "M01: Elternbrief",
-    "bild": "bilder/material/mfj-1.webp"
-  },
-  "mfj:2": {
-    "titel": "M02 Station 1: Hände waschen · M03 Station 2: Was fühlst du?",
-    "bild": "bilder/material/mfj-2.webp"
-  },
-  "mfj:4": {
-    "titel": "M04 Station 3: Was ist das? · M05 Station 4: Milch macht munter!",
-    "bild": "bilder/material/mfj-4.webp"
-  },
-  "mfj:6": {
-    "titel": "M06 Station 4: Satzpuzzle",
-    "bild": "bilder/material/mfj-6.webp"
-  },
-  "mfj:7": {
-    "titel": "M07 Station 5: So eine Vielfalt! · M08 Station 6: Selber machen!",
-    "bild": "bilder/material/mfj-7.webp"
-  },
-  "mfj:9": {
-    "titel": "M09 Station 7: Die Chefkochprobe",
-    "bild": "bilder/material/mfj-9.webp"
-  },
-  "mfj:10": {
-    "titel": "M10 Station 8: Der Eiweißdetektiv",
-    "bild": "bilder/material/mfj-10.webp"
-  },
-  "mfj:11": {
-    "titel": "M11 Station 9: Was heißt homogenisieren?",
-    "bild": "bilder/material/mfj-11.webp"
-  },
-  "mfj:12": {
-    "titel": "M12: Laufzettel – Milchexperten gesucht",
-    "bild": "bilder/material/mfj-12.webp"
-  },
-  "mfj:13": {
-    "titel": "M13: Milchexperten gesucht",
-    "bild": "bilder/material/mfj-13.webp"
-  },
-  "mfj:14": {
-    "titel": "M14: Mein Wunsch-Frühstück",
-    "bild": "bilder/material/mfj-14.webp"
-  },
-  "mfj:15": {
-    "titel": "M15: Knackiges Fingerfood",
-    "bild": "bilder/material/mfj-15.webp"
-  },
-  "mfj:16": {
-    "titel": "M16: Hast du an alles gedacht?",
-    "bild": "bilder/material/mfj-16.webp"
-  },
-  "mfj:17": {
-    "titel": "M17: Wie sieht euer Klassenfrühstück aus?",
-    "bild": "bilder/material/mfj-17.webp"
-  },
-  "mfj:18": {
-    "titel": "M18: Steckbrief",
-    "bild": "bilder/material/mfj-18.webp"
-  },
-  "mfj:19": {
-    "titel": "M19: Wo versteckt sich die Milch?",
-    "bild": "bilder/material/mfj-19.webp"
-  },
-  "mfj:20": {
-    "titel": "M20: Forscher aufgepasst – Wie schmeckt das?",
-    "bild": "bilder/material/mfj-20.webp"
-  },
-  "mfj:21": {
-    "titel": "M21: Beschreibungshilfen",
-    "bild": "bilder/material/mfj-21.webp"
-  },
-  "mfj:22": {
-    "titel": "M22: Woher kommt die Milch?",
-    "bild": "bilder/material/mfj-22.webp"
-  },
-  "mfj:23": {
-    "titel": "M23: Das Pyramidenlied · M24: Milch-Rap",
-    "bild": "bilder/material/mfj-23.webp"
-  },
-  "mfj:25": {
-    "titel": "M25: Was gehört in den Kühlschrank?",
-    "bild": "bilder/material/mfj-25.webp"
-  },
-  "mfj:26": {
-    "titel": "M26: Aus Milch wird Quark",
-    "bild": "bilder/material/mfj-26.webp"
-  },
-  "mfj:27": {
-    "titel": "M27: Auf Zuckerjagd",
-    "bild": "bilder/material/mfj-27.webp"
-  },
-  "mfj:28": {
-    "titel": "M28: Wie süß und schokoladig schmeckt der Kakao?",
-    "bild": "bilder/material/mfj-28.webp"
-  },
-  "mfj:29": {
-    "titel": "M29: Wir machen Werbung",
-    "bild": "bilder/material/mfj-29.webp"
-  },
-  "mfj:30": {
-    "titel": "M30: Rezept Schüttel-Shake",
-    "bild": "bilder/material/mfj-30.webp"
-  },
-  "mfj:31": {
-    "titel": "M31: Rezept Fruchtiger Joghurt",
-    "bild": "bilder/material/mfj-31.webp"
-  },
-  "mfj:32": {
-    "titel": "M32: Rezept Konfettiquark der Jahreszeit",
-    "bild": "bilder/material/mfj-32.webp"
-  },
-  "mfj:33": {
-    "titel": "M33: Butter selber machen",
-    "bild": "bilder/material/mfj-33.webp"
-  },
-  "mfj:34": {
-    "titel": "M34: Rezept Milchsmoothie · M35: Roter Lassi",
-    "bild": "bilder/material/mfj-34.webp"
-  },
-  "mfj:36": {
-    "titel": "M36: Rezept Mein Schokotraum · M37: Ayran",
-    "bild": "bilder/material/mfj-36.webp"
-  },
-  "mfj:38": {
-    "titel": "M38: Rezept Grünes Piratenbrot · M39: Power-Türmchen",
-    "bild": "bilder/material/mfj-38.webp"
-  },
-  "mfj:40": {
-    "titel": "M40/M41: Blankovorlagen Mein Rezept · Das wollen wir zubereiten",
-    "bild": "bilder/material/mfj-40.webp"
-  },
-  "mfj:wbk": {
-    "titel": "Wort-Bildkarten (Auszug)",
-    "bild": "bilder/material/mfj-wbk.webp"
-  },
-  "mfj:fa": {
-    "titel": "Forscheraufträge (Auszug)",
-    "bild": "bilder/material/mfj-fa.webp"
-  },
-  "mfj:fotos": {
-    "titel": "Fotos (Auszug)",
-    "bild": "bilder/material/mfj-fotos.webp"
-  },
-  "sas:1": {
-    "titel": "Die Ernährungspyramide zum Ausmalen",
-    "bild": "bilder/material/sas-1.webp"
-  },
-  "sas:2": {
-    "titel": "Geschichte zum Vorlesen: Ein Getreidekorn erzählt",
-    "bild": "bilder/material/sas-2.webp"
-  },
-  "sas:3": {
-    "titel": "Fantasiegeschichte mit Sinnesübung: Auf der Schokoladen-Insel",
-    "bild": "bilder/material/sas-3.webp"
-  },
-  "sas:4": {
-    "titel": "Bewegungsgeschichte für Kitakinder: Mein Kita-Tag",
-    "bild": "bilder/material/sas-4.webp"
-  },
-  "sas:5": {
-    "titel": "Bewegungsgeschichte für Schulkinder: Mein Schultag",
-    "bild": "bilder/material/sas-5.webp"
-  },
-  "sas:6": {
-    "titel": "Vom Acker zum Teller – Ausmalbilder (Übersicht)",
-    "bild": "bilder/material/sas-6.webp"
-  },
-  "epp:1": {
-    "titel": "Die Ernährungspyramide – Poster",
-    "bild": "bilder/material/epp-1.webp"
-  },
-  "lfr:1": {
-    "titel": "Der richtige Umgang mit dem Feuer",
-    "bild": "bilder/material/lfr-1-1.webp",
-    "bilder": [
-      "bilder/material/lfr-1-1.webp",
-      "bilder/material/lfr-1-2.webp"
-    ]
-  },
-  "lfr:2": {
-    "titel": "Löschversuche: Verbrauchte Luft",
-    "bild": "bilder/material/lfr-2-1.webp",
-    "bilder": [
-      "bilder/material/lfr-2-1.webp",
-      "bilder/material/lfr-2-2.webp",
-      "bilder/material/lfr-2-3.webp",
-      "bilder/material/lfr-2-4.webp"
-    ]
-  },
-  "lfr:3": {
-    "titel": "Löschversuche: Feuer löschen mit Kohlenstoffdioxid",
-    "bild": "bilder/material/lfr-3-1.webp",
-    "bilder": [
-      "bilder/material/lfr-3-1.webp",
-      "bilder/material/lfr-3-2.webp",
-      "bilder/material/lfr-3-3.webp",
-      "bilder/material/lfr-3-4.webp"
-    ]
-  },
-  "lfr:4": {
-    "titel": "Was braucht Feuer zum Brennen?",
-    "bild": "bilder/material/lfr-4-1.webp",
-    "bilder": [
-      "bilder/material/lfr-4-1.webp",
-      "bilder/material/lfr-4-2.webp",
-      "bilder/material/lfr-4-3.webp",
-      "bilder/material/lfr-4-4.webp"
-    ]
-  },
-  "lfr:5": {
-    "titel": "Sinnes-Memory",
-    "bild": "bilder/material/lfr-5-1.webp",
-    "bilder": [
-      "bilder/material/lfr-5-1.webp",
-      "bilder/material/lfr-5-2.webp"
-    ]
-  },
-  "lfr:6": {
-    "titel": "Brandgefahren im Haus (Suchbild)",
-    "bild": "bilder/material/lfr-6-1.webp",
-    "bilder": [
-      "bilder/material/lfr-6-1.webp",
-      "bilder/material/lfr-6-2.webp"
-    ]
-  },
-  "lfr:7": {
-    "titel": "Evakuierung der Schule im Falle eines Alarms",
-    "bild": "bilder/material/lfr-7-1.webp",
-    "bilder": [
-      "bilder/material/lfr-7-1.webp",
-      "bilder/material/lfr-7-2.webp"
-    ]
-  },
-  "lfr:8": {
-    "titel": "Feuer und Rauch sind zwei dicke Freunde",
-    "bild": "bilder/material/lfr-8-1.webp",
-    "bilder": [
-      "bilder/material/lfr-8-1.webp",
-      "bilder/material/lfr-8-2.webp"
-    ]
-  },
-  "lfr:9": {
-    "titel": "Wie ist unser Fluchtweg gekennzeichnet?",
-    "bild": "bilder/material/lfr-9-1.webp",
-    "bilder": [
-      "bilder/material/lfr-9-1.webp",
-      "bilder/material/lfr-9-2.webp"
-    ]
-  },
-  "lfr:10": {
-    "titel": "So verhalte ich mich richtig, wenn’s brennt!",
-    "bild": "bilder/material/lfr-10-1.webp",
-    "bilder": [
-      "bilder/material/lfr-10-1.webp",
-      "bilder/material/lfr-10-2.webp",
-      "bilder/material/lfr-10-3.webp",
-      "bilder/material/lfr-10-4.webp"
-    ]
-  },
-  "lfr:11": {
-    "titel": "Mein Notruf-Abfrage-Blatt",
-    "bild": "bilder/material/lfr-11-1.webp",
-    "bilder": [
-      "bilder/material/lfr-11-1.webp",
-      "bilder/material/lfr-11-2.webp"
-    ]
-  },
-  "lfr:12": {
-    "titel": "Aufgaben der Feuerwehr",
-    "bild": "bilder/material/lfr-12-1.webp",
-    "bilder": [
-      "bilder/material/lfr-12-1.webp",
-      "bilder/material/lfr-12-2.webp"
-    ]
-  },
-  "ssf:1": {
-    "titel": "Groß oder klein? Beweise für Nomen",
-    "bild": "bilder/material/ssf-1-1.webp",
-    "bilder": [
-      "bilder/material/ssf-1-1.webp",
-      "bilder/material/ssf-1-2.webp",
-      "bilder/material/ssf-1-3.webp"
-    ]
-  },
-  "ssf:2": {
-    "titel": "b oder p, d oder t, g oder k?",
-    "bild": "bilder/material/ssf-2-1.webp",
-    "bilder": [
-      "bilder/material/ssf-2-1.webp",
-      "bilder/material/ssf-2-2.webp",
-      "bilder/material/ssf-2-3.webp"
-    ]
-  },
-  "ssf:3": {
-    "titel": "Ein oder zwei Konsonanten?",
-    "bild": "bilder/material/ssf-3-1.webp",
-    "bilder": [
-      "bilder/material/ssf-3-1.webp",
-      "bilder/material/ssf-3-2.webp"
-    ]
-  },
-  "ssf:4": {
-    "titel": "Üben mit dem Lernplakat: Merkwörter mit Dehnungs-h",
-    "bild": "bilder/material/ssf-4.webp"
-  },
-  "ssf:5": {
-    "titel": "Üben mit Reimen und Eselsbrücken",
-    "bild": "bilder/material/ssf-5.webp"
-  },
-  "lsb:1": {
-    "titel": "Mögliche Impulsfragen für das dialogische Lesen",
-    "bild": "bilder/material/lsb-1.webp"
-  },
-  "lsb:2": {
-    "titel": "So geht’s: Mono- und Stereolesen",
-    "bild": "bilder/material/lsb-2.webp"
-  },
-  "lsb:3": {
-    "titel": "So geht’s: Ich-Du-Wir-Würfeln",
-    "bild": "bilder/material/lsb-3.webp"
-  },
-  "lsb:4": {
-    "titel": "So geht’s: Lautlesetandem",
-    "bild": "bilder/material/lsb-4-1.webp",
-    "bilder": [
-      "bilder/material/lsb-4-1.webp",
-      "bilder/material/lsb-4-2.webp"
-    ]
-  },
-  "lsb:5": {
-    "titel": "So geht’s: Chorisches Lesen",
-    "bild": "bilder/material/lsb-5.webp"
-  },
-  "lsb:6": {
-    "titel": "So geht’s: Mitlesen",
-    "bild": "bilder/material/lsb-6.webp"
-  },
-  "lsb:7": {
-    "titel": "So geht’s: Lesetheater",
-    "bild": "bilder/material/lsb-7.webp"
-  },
-  "lsb:8": {
-    "titel": "Expertenkärtchen: Reziprokes Lesen",
-    "bild": "bilder/material/lsb-8.webp"
-  },
-  "pkazwf:1": {
-    "titel": "Zwanzigerfeld und Plättchen zum Ausschneiden",
-    "bild": "bilder/material/pkazwf-1-1.webp",
-    "bilder": [
-      "bilder/material/pkazwf-1-1.webp",
-      "bilder/material/pkazwf-1-2.webp",
-      "bilder/material/pkazwf-1-3.webp"
-    ]
-  },
-  "pkazzs:1": {
-    "titel": "Standortbestimmung: Zahlen zerlegen – Zahlraum bis 20",
-    "bild": "bilder/material/pkazzs-1-1.webp",
-    "bilder": [
-      "bilder/material/pkazzs-1-1.webp",
-      "bilder/material/pkazzs-1-2.webp",
-      "bilder/material/pkazzs-1-3.webp",
-      "bilder/material/pkazzs-1-4.webp",
-      "bilder/material/pkazzs-1-5.webp"
-    ]
-  },
-  "pkaib10:1": {
-    "titel": "Blitzblickkartei „Immer 10“",
-    "bild": "bilder/material/pkaib10-1-1.webp",
-    "bilder": [
-      "bilder/material/pkaib10-1-1.webp",
-      "bilder/material/pkaib10-1-2.webp",
-      "bilder/material/pkaib10-1-3.webp",
-      "bilder/material/pkaib10-1-4.webp",
-      "bilder/material/pkaib10-1-5.webp",
-      "bilder/material/pkaib10-1-6.webp",
-      "bilder/material/pkaib10-1-7.webp",
-      "bilder/material/pkaib10-1-8.webp",
-      "bilder/material/pkaib10-1-9.webp",
-      "bilder/material/pkaib10-1-10.webp",
-      "bilder/material/pkaib10-1-11.webp",
-      "bilder/material/pkaib10-1-12.webp"
-    ]
-  },
-  "pka11u:1": {
-    "titel": "Einspluseins richtig üben – Übersicht über die Aufgaben",
-    "bild": "bilder/material/pka11u-1.webp"
-  },
-  "pka11v:1": {
-    "titel": "1+1-Karten: Verdopplungsaufgaben (Vorder- und Rückseite)",
-    "bild": "bilder/material/pka11v-1-1.webp",
-    "bilder": [
-      "bilder/material/pka11v-1-1.webp",
-      "bilder/material/pka11v-1-2.webp"
-    ]
-  },
-  "pkagas:1": {
-    "titel": "Standortbestimmung: Geschickte Addition – Zahlraum bis 20",
-    "bild": "bilder/material/pkagas-1.webp"
-  },
-  "pka100s:1": {
-    "titel": "Standortbestimmung: Orientierung im Zahlraum bis 100",
-    "bild": "bilder/material/pka100s-1-1.webp",
-    "bilder": [
-      "bilder/material/pka100s-1-1.webp",
-      "bilder/material/pka100s-1-2.webp"
-    ]
-  },
-  "pkahaa:1": {
-    "titel": "Arbeitsblätter: Rechenstrategien zur Addition entwickeln, nachvollziehen und anwenden",
-    "bild": "bilder/material/pkahaa-1-1.webp",
-    "bilder": [
-      "bilder/material/pkahaa-1-1.webp",
-      "bilder/material/pkahaa-1-2.webp",
-      "bilder/material/pkahaa-1-3.webp",
-      "bilder/material/pkahaa-1-4.webp",
-      "bilder/material/pkahaa-1-5.webp",
-      "bilder/material/pkahaa-1-6.webp",
-      "bilder/material/pkahaa-1-7.webp",
-      "bilder/material/pkahaa-1-8.webp",
-      "bilder/material/pkahaa-1-9.webp"
-    ]
-  },
-  "pkahas:1": {
-    "titel": "Sprachspeicher: Rechenwege beschreiben – Addition",
-    "bild": "bilder/material/pkahas-1.webp"
-  },
-  "pkahss:1": {
-    "titel": "Standortbestimmung: Halbschriftliche Subtraktion – Zahlraum bis 100",
-    "bild": "bilder/material/pkahss-1-1.webp",
-    "bilder": [
-      "bilder/material/pkahss-1-1.webp",
-      "bilder/material/pkahss-1-2.webp",
-      "bilder/material/pkahss-1-3.webp"
-    ]
-  },
-  "pkamda:1": {
-    "titel": "Arbeitsblatt: Die Malaufgabe des Tages (mit Erweiterung)",
-    "bild": "bilder/material/pkamda-1-1.webp",
-    "bilder": [
-      "bilder/material/pkamda-1-1.webp",
-      "bilder/material/pkamda-1-2.webp",
-      "bilder/material/pkamda-1-3.webp",
-      "bilder/material/pkamda-1-4.webp"
-    ]
-  },
-  "pka1x1k:1": {
-    "titel": "1·1-Karten: Kernaufgaben (Vorder- und Rückseiten)",
-    "bild": "bilder/material/pka1x1k-1-1.webp",
-    "bilder": [
-      "bilder/material/pka1x1k-1-1.webp",
-      "bilder/material/pka1x1k-1-2.webp",
-      "bilder/material/pka1x1k-1-3.webp",
-      "bilder/material/pka1x1k-1-4.webp"
-    ]
-  },
-  "pkagms:1": {
-    "titel": "Standortbestimmung: Geschickte Multiplikation – Zahlraum bis 100",
-    "bild": "bilder/material/pkagms-1.webp"
-  },
-  "pka1d1k:1": {
-    "titel": "Division: Kartensatz Kernaufgaben (Vorder- und Rückseiten)",
-    "bild": "bilder/material/pka1d1k-1-1.webp",
-    "bilder": [
-      "bilder/material/pka1d1k-1-1.webp",
-      "bilder/material/pka1d1k-1-2.webp",
-      "bilder/material/pka1d1k-1-3.webp",
-      "bilder/material/pka1d1k-1-4.webp",
-      "bilder/material/pka1d1k-1-5.webp",
-      "bilder/material/pka1d1k-1-6.webp"
-    ]
-  },
-  "pkagds:1": {
-    "titel": "Standortbestimmung: Geschickte Division – Zahlraum bis 100",
-    "bild": "bilder/material/pkagds-1.webp"
-  },
-  "pkbzl1000ab:1": {
-    "titel": "Zahl unter der Lupe bis 1000",
-    "bild": "bilder/material/pkbzl1000ab-1.webp"
-  },
-  "pkbsobor1000:1": {
-    "titel": "Standortbestimmung: Orientierung im Zahlraum bis 1000",
-    "bild": "bilder/material/pkbsobor1000-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbsobor1000-1-1.webp",
-      "bilder/material/pkbsobor1000-1-2.webp"
-    ]
-  },
-  "pkbzlmioab:1": {
-    "titel": "Zahl unter der Lupe bis 1 000 000",
-    "bild": "bilder/material/pkbzlmioab-1.webp"
-  },
-  "pkbsobormio:1": {
-    "titel": "Standortbestimmung: Orientierung im Zahlraum bis 1 000 000",
-    "bild": "bilder/material/pkbsobormio-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbsobormio-1-1.webp",
-      "bilder/material/pkbsobormio-1-2.webp"
-    ]
-  },
-  "pkbsobadd:1": {
-    "titel": "Standortbestimmung: Halbschriftliche Addition (bis 1000)",
-    "bild": "bilder/material/pkbsobadd-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbsobadd-1-1.webp",
-      "bilder/material/pkbsobadd-1-2.webp",
-      "bilder/material/pkbsobadd-1-3.webp"
-    ]
-  },
-  "pkbsobsub:1": {
-    "titel": "Standortbestimmung: Halbschriftliche Subtraktion (bis 1000)",
-    "bild": "bilder/material/pkbsobsub-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbsobsub-1-1.webp",
-      "bilder/material/pkbsobsub-1-2.webp",
-      "bilder/material/pkbsobsub-1-3.webp"
-    ]
-  },
-  "pkbsobmul:1": {
-    "titel": "Standortbestimmung: Halbschriftliche Multiplikation (bis 1 000 000)",
-    "bild": "bilder/material/pkbsobmul-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbsobmul-1-1.webp",
-      "bilder/material/pkbsobmul-1-2.webp",
-      "bilder/material/pkbsobmul-1-3.webp"
-    ]
-  },
-  "pkbsobdiv:1": {
-    "titel": "Standortbestimmung: Halbschriftliche Division (bis 1 000 000)",
-    "bild": "bilder/material/pkbsobdiv-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbsobdiv-1-1.webp",
-      "bilder/material/pkbsobdiv-1-2.webp",
-      "bilder/material/pkbsobdiv-1-3.webp"
-    ]
-  },
-  "pkbabadd:1": {
-    "titel": "Wir addieren halbschriftlich und schriftlich",
-    "bild": "bilder/material/pkbabadd-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbabadd-1-1.webp",
-      "bilder/material/pkbabadd-1-2.webp",
-      "bilder/material/pkbabadd-1-3.webp"
-    ]
-  },
-  "pkbzk1000:1": {
-    "titel": "Wie treffen wir die 1000?",
-    "bild": "bilder/material/pkbzk1000-1.webp"
-  },
-  "pkbabentb:1": {
-    "titel": "Wir subtrahieren halbschriftlich und schriftlich – Entbündeln (Wechsel-Trick)",
-    "bild": "bilder/material/pkbabentb-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbabentb-1-1.webp",
-      "bilder/material/pkbabentb-1-2.webp",
-      "bilder/material/pkbabentb-1-3.webp"
-    ]
-  },
-  "pkbabauff:1": {
-    "titel": "Wir subtrahieren halbschriftlich und schriftlich – Auffüllen (Ergänzen-Trick)",
-    "bild": "bilder/material/pkbabauff-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbabauff-1-1.webp",
-      "bilder/material/pkbabauff-1-2.webp",
-      "bilder/material/pkbabauff-1-3.webp"
-    ]
-  },
-  "pkbeentb:1": {
-    "titel": "Elterninfo: Schriftliche Subtraktion – Entbündeln",
-    "bild": "bilder/material/pkbeentb-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbeentb-1-1.webp",
-      "bilder/material/pkbeentb-1-2.webp"
-    ]
-  },
-  "pkbeauff:1": {
-    "titel": "Elterninfo: Schriftliche Subtraktion – Auffüllen",
-    "bild": "bilder/material/pkbeauff-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbeauff-1-1.webp",
-      "bilder/material/pkbeauff-1-2.webp"
-    ]
-  },
-  "pkbzmab:1": {
-    "titel": "Zahlenmauern: Begriffe und Zahlenmauern lösen",
-    "bild": "bilder/material/pkbzmab-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbzmab-1-1.webp",
-      "bilder/material/pkbzmab-1-2.webp"
-    ]
-  },
-  "pkbzmab:2": {
-    "titel": "Zahlenmauern systematisch verändern",
-    "bild": "bilder/material/pkbzmab-2-1.webp",
-    "bilder": [
-      "bilder/material/pkbzmab-2-1.webp",
-      "bilder/material/pkbzmab-2-2.webp",
-      "bilder/material/pkbzmab-2-3.webp",
-      "bilder/material/pkbzmab-2-4.webp",
-      "bilder/material/pkbzmab-2-5.webp",
-      "bilder/material/pkbzmab-2-6.webp"
-    ]
-  },
-  "pkbzmab:3": {
-    "titel": "Zahlen in der Grundreihe bestimmen – Zahlenmauern geschickt finden",
-    "bild": "bilder/material/pkbzmab-3-1.webp",
-    "bilder": [
-      "bilder/material/pkbzmab-3-1.webp",
-      "bilder/material/pkbzmab-3-2.webp"
-    ]
-  },
-  "pkbepab:1": {
-    "titel": "Entdecker-Päckchen: kennenlernen, ja oder nein?, erstellen",
-    "bild": "bilder/material/pkbepab-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbepab-1-1.webp",
-      "bilder/material/pkbepab-1-2.webp",
-      "bilder/material/pkbepab-1-3.webp"
-    ]
-  },
-  "pkbmwsm:1": {
-    "titel": "Muster weiterzeichnen – Fehler im Muster – Besondere Muster",
-    "bild": "bilder/material/pkbmwsm-1-1.webp",
-    "bilder": [
-      "bilder/material/pkbmwsm-1-1.webp",
-      "bilder/material/pkbmwsm-1-2.webp",
-      "bilder/material/pkbmwsm-1-3.webp"
-    ]
-  },
-  "pkcwn11:1": {
-    "titel": "11 Würfelnetze",
-    "bild": "bilder/material/pkcwn11-1.webp"
-  },
-  "pkcwnan:1": {
-    "titel": "Falsche Würfelnetze erkennen („Anna“)",
-    "bild": "bilder/material/pkcwnan-1.webp"
-  },
-  "pkcwnmu:1": {
-    "titel": "Würfelnetze mit Mustern",
-    "bild": "bilder/material/pkcwnmu-1.webp"
-  },
-  "pkcwntk:1": {
-    "titel": "Tipp-Karten – Würfelnetze entdecken",
-    "bild": "bilder/material/pkcwntk-1-1.webp",
-    "bilder": [
-      "bilder/material/pkcwntk-1-1.webp",
-      "bilder/material/pkcwntk-1-2.webp"
-    ]
-  },
-  "pkcfa2:1": {
-    "titel": "Faltschnitte erkennen (A2)",
-    "bild": "bilder/material/pkcfa2-1.webp"
-  },
-  "pkcfa3:1": {
-    "titel": "Faltschnitte und ihre aufgeklappten Figuren zuordnen (A3)",
-    "bild": "bilder/material/pkcfa3-1.webp"
-  },
-  "pkcfa5:1": {
-    "titel": "Aufgeklappte Figuren der Faltschnitte selbst zeichnen (A5)",
-    "bild": "bilder/material/pkcfa5-1.webp"
-  },
-  "pkcw15:1": {
-    "titel": "Mit 4 Würfeln 15 Würfelgebäude bauen",
-    "bild": "bilder/material/pkcw15-1.webp"
-  },
-  "pkcwgbp:1": {
-    "titel": "Architekten-Bauplan",
-    "bild": "bilder/material/pkcwgbp-1-1.webp",
-    "bilder": [
-      "bilder/material/pkcwgbp-1-1.webp",
-      "bilder/material/pkcwgbp-1-2.webp"
-    ]
-  },
-  "pkcgab:1": {
-    "titel": "Würfelgebäude ordnen",
-    "bild": "bilder/material/pkcgab-1.webp"
-  },
-  "pkcwgws:1": {
-    "titel": "Wortspeicher Körper und Würfel",
-    "bild": "bilder/material/pkcwgws-1-1.webp",
-    "bilder": [
-      "bilder/material/pkcwgws-1-1.webp",
-      "bilder/material/pkcwgws-1-2.webp"
-    ]
-  },
-  "pkcwgws:2": {
-    "titel": "Wortspeicher Bauen mit Würfeln",
-    "bild": "bilder/material/pkcwgws-2.webp"
-  },
-  "pkcpab:1": {
-    "titel": "Gleiche Pentominos anmalen (mit Lösungen)",
-    "bild": "bilder/material/pkcpab-1-1.webp",
-    "bilder": [
-      "bilder/material/pkcpab-1-1.webp",
-      "bilder/material/pkcpab-1-2.webp",
-      "bilder/material/pkcpab-1-3.webp",
-      "bilder/material/pkcpab-1-4.webp"
-    ]
-  },
-  "pkdbrieflin:1": {
-    "titel": "Mathebrief: Ein Lineal zeichnen",
-    "bild": "bilder/material/pkdbrieflin-1.webp"
-  },
-  "pkdbriefuhr:1": {
-    "titel": "Mathebrief: Eine analoge Uhr zeichnen",
-    "bild": "bilder/material/pkdbriefuhr-1.webp"
-  },
-  "pkdcheck:1": {
-    "titel": "Säulendiagramm-Checkliste",
-    "bild": "bilder/material/pkdcheck-1.webp"
-  },
-  "pkddiakds:1": {
-    "titel": "Betrachte die Diagramme. Kann das stimmen?",
-    "bild": "bilder/material/pkddiakds-1.webp"
-  },
-  "pkdfehler:1": {
-    "titel": "Finde den Fehler in den Säulendiagrammen",
-    "bild": "bilder/material/pkdfehler-1.webp"
-  },
-  "pkdmanip:1": {
-    "titel": "Betrachte die Diagramme. Was fällt dir auf?",
-    "bild": "bilder/material/pkdmanip-1.webp"
-  },
-  "pkddomgew:1": {
-    "titel": "Domino „Gewichte“",
-    "bild": "bilder/material/pkddomgew-1-1.webp",
-    "bilder": [
-      "bilder/material/pkddomgew-1-1.webp",
-      "bilder/material/pkddomgew-1-2.webp"
-    ]
-  },
-  "pkddomhohl:1": {
-    "titel": "Domino „Hohlmaße“",
-    "bild": "bilder/material/pkddomhohl-1-1.webp",
-    "bilder": [
-      "bilder/material/pkddomhohl-1-1.webp",
-      "bilder/material/pkddomhohl-1-2.webp"
-    ]
-  },
-  "pkddomlaengen:1": {
-    "titel": "Domino „Längen“",
-    "bild": "bilder/material/pkddomlaengen-1-1.webp",
-    "bilder": [
-      "bilder/material/pkddomlaengen-1-1.webp",
-      "bilder/material/pkddomlaengen-1-2.webp"
-    ]
-  },
-  "pkddomzeit:1": {
-    "titel": "Domino „Zeit“",
-    "bild": "bilder/material/pkddomzeit-1-1.webp",
-    "bilder": [
-      "bilder/material/pkddomzeit-1-1.webp",
-      "bilder/material/pkddomzeit-1-2.webp"
-    ]
-  },
-  "pkdfriang:1": {
-    "titel": "Beim Friseur: Kleine Preise für kleine Leute",
-    "bild": "bilder/material/pkdfriang-1.webp"
-  },
-  "pkdfriaufg:1": {
-    "titel": "Beim Friseur: Aufgaben zu Schnipp-Schnapp",
-    "bild": "bilder/material/pkdfriaufg-1.webp"
-  },
-  "pkdgeldab:1": {
-    "titel": "Immer … Euro. Lege und schreibe.",
-    "bild": "bilder/material/pkdgeldab-1-1.webp",
-    "bilder": [
-      "bilder/material/pkdgeldab-1-1.webp",
-      "bilder/material/pkdgeldab-1-2.webp"
-    ]
-  },
-  "pkdgeldpaare:1": {
-    "titel": "Geldmemory – Kartenpaare",
-    "bild": "bilder/material/pkdgeldpaare-1.webp"
-  },
-  "pkdgsab1:1": {
-    "titel": "Aufgabenblatt 1: Würfle 30-mal",
-    "bild": "bilder/material/pkdgsab1-1.webp"
-  },
-  "pkdgsab3:1": {
-    "titel": "Aufgabenblatt 3: Summen aus Würfelzahlen finden",
-    "bild": "bilder/material/pkdgsab3-1.webp"
-  },
-  "pkdgsab4:1": {
-    "titel": "Aufgabenblatt 4: Glücksräder",
-    "bild": "bilder/material/pkdgsab4-1-1.webp",
-    "bilder": [
-      "bilder/material/pkdgsab4-1-1.webp",
-      "bilder/material/pkdgsab4-1-2.webp"
-    ]
-  },
-  "pkdgsrad:1": {
-    "titel": "Glücksrad und Gewinnkarten",
-    "bild": "bilder/material/pkdgsrad-1.webp"
-  },
-  "pkdkdsdusche:1": {
-    "titel": "Wasserverbrauch unter der Dusche",
-    "bild": "bilder/material/pkdkdsdusche-1.webp"
-  },
-  "pkdkdsexp:1": {
-    "titel": "Ergebnisblätter: Experimente mit Wasser",
-    "bild": "bilder/material/pkdkdsexp-1-1.webp",
-    "bilder": [
-      "bilder/material/pkdkdsexp-1-1.webp",
-      "bilder/material/pkdkdsexp-1-2.webp",
-      "bilder/material/pkdkdsexp-1-3.webp",
-      "bilder/material/pkdkdsexp-1-4.webp"
-    ]
-  },
-  "pkdkdsstart:1": {
-    "titel": "Kleiner als ein Hochhaus – Kann das stimmen?",
-    "bild": "bilder/material/pkdkdsstart-1.webp"
-  },
-  "pkdkdstipp:1": {
-    "titel": "Tipps für „Kann das stimmen?“-Aufgaben",
-    "bild": "bilder/material/pkdkdstipp-1-1.webp",
-    "bilder": [
-      "bilder/material/pkdkdstipp-1-1.webp",
-      "bilder/material/pkdkdstipp-1-2.webp"
-    ]
-  },
-  "pkdkdsvol:1": {
-    "titel": "Plakatvorlage: Liter und Milliliter",
-    "bild": "bilder/material/pkdkdsvol-1-1.webp",
-    "bilder": [
-      "bilder/material/pkdkdsvol-1-1.webp",
-      "bilder/material/pkdkdsvol-1-2.webp"
-    ]
-  },
-  "pkdpikofoto:1": {
-    "titel": "Geburtstagsfotos mit Pikos Freunden",
-    "bild": "bilder/material/pkdpikofoto-1-1.webp",
-    "bilder": [
-      "bilder/material/pkdpikofoto-1-1.webp",
-      "bilder/material/pkdpikofoto-1-2.webp",
-      "bilder/material/pkdpikofoto-1-3.webp",
-      "bilder/material/pkdpikofoto-1-4.webp"
-    ]
-  },
-  "pkdpikogesch:1": {
-    "titel": "Geschenke für Piko",
-    "bild": "bilder/material/pkdpikogesch-1-1.webp",
-    "bilder": [
-      "bilder/material/pkdpikogesch-1-1.webp",
-      "bilder/material/pkdpikogesch-1-2.webp",
-      "bilder/material/pkdpikogesch-1-3.webp",
-      "bilder/material/pkdpikogesch-1-4.webp"
-    ]
-  },
-  "pkdpikotorte:1": {
-    "titel": "Geburtstagstorte für Piko",
-    "bild": "bilder/material/pkdpikotorte-1-1.webp",
-    "bilder": [
-      "bilder/material/pkdpikotorte-1-1.webp",
-      "bilder/material/pkdpikotorte-1-2.webp",
-      "bilder/material/pkdpikotorte-1-3.webp",
-      "bilder/material/pkdpikotorte-1-4.webp",
-      "bilder/material/pkdpikotorte-1-5.webp"
-    ]
-  },
-  "pkdptera:1": {
-    "titel": "Tipp-Karte: Spannbreiten",
-    "bild": "bilder/material/pkdptera-1.webp"
-  },
-  "pkdradtour:1": {
-    "titel": "Eine Radtour in den Ferien",
-    "bild": "bilder/material/pkdradtour-1-1.webp",
-    "bilder": [
-      "bilder/material/pkdradtour-1-1.webp",
-      "bilder/material/pkdradtour-1-2.webp"
-    ]
-  },
-  "pkdsabina:1": {
-    "titel": "Die Schnecke Sabina",
-    "bild": "bilder/material/pkdsabina-1-1.webp",
-    "bilder": [
-      "bilder/material/pkdsabina-1-1.webp",
-      "bilder/material/pkdsabina-1-2.webp"
-    ]
-  },
-  "pkdstego:1": {
-    "titel": "Tipp-Karte: Gewichte von Tieren",
-    "bild": "bilder/material/pkdstego-1.webp"
-  },
-  "pkdzzregeln:1": {
-    "titel": "Spielregeln „Ziffernkarten ziehen“",
-    "bild": "bilder/material/pkdzzregeln-1.webp"
-  },
-  "pkemhdiv1:1": {
-    "titel": "Vergleich von schrittweiser und schriftlicher Division",
-    "bild": "bilder/material/pkemhdiv1-1-1.webp",
-    "bilder": [
-      "bilder/material/pkemhdiv1-1-1.webp",
-      "bilder/material/pkemhdiv1-1-2.webp",
-      "bilder/material/pkemhdiv1-1-3.webp",
-      "bilder/material/pkemhdiv1-1-4.webp"
-    ]
-  },
-  "pkemhdiv2:1": {
-    "titel": "Aufgabenpool „Schriftlich dividieren“",
-    "bild": "bilder/material/pkemhdiv2-1.webp"
-  },
-  "pkemhdiv3:1": {
-    "titel": "Achte auf die Nullen",
-    "bild": "bilder/material/pkemhdiv3-1.webp"
-  },
-  "pkemhdiv4:1": {
-    "titel": "Finde den Fehler (mit Lösungsblatt)",
-    "bild": "bilder/material/pkemhdiv4-1-1.webp",
-    "bilder": [
-      "bilder/material/pkemhdiv4-1-1.webp",
-      "bilder/material/pkemhdiv4-1-2.webp",
-      "bilder/material/pkemhdiv4-1-3.webp"
-    ]
-  },
-  "pkemhue1:1": {
-    "titel": "Überschlagsrechnen: Aufgabenkarten mit Aussagen",
-    "bild": "bilder/material/pkemhue1-1-1.webp",
-    "bilder": [
-      "bilder/material/pkemhue1-1-1.webp",
-      "bilder/material/pkemhue1-1-2.webp",
-      "bilder/material/pkemhue1-1-3.webp",
-      "bilder/material/pkemhue1-1-4.webp",
-      "bilder/material/pkemhue1-1-5.webp"
-    ]
-  },
-  "pkemhue3:1": {
-    "titel": "Sachaufgaben mit indirekten und direkten Überschlagsfragen",
-    "bild": "bilder/material/pkemhue3-1-1.webp",
-    "bilder": [
-      "bilder/material/pkemhue3-1-1.webp",
-      "bilder/material/pkemhue3-1-2.webp"
-    ]
-  },
-  "pkepkeinh:1": {
-    "titel": "Welche Maßeinheit?",
-    "bild": "bilder/material/pkepkeinh-1.webp"
-  },
-  "pkepkmogm:1": {
-    "titel": "Was würdest du kaufen? Begründe!",
-    "bild": "bilder/material/pkepkmogm-1-1.webp",
-    "bilder": [
-      "bilder/material/pkepkmogm-1-1.webp",
-      "bilder/material/pkepkmogm-1-2.webp"
-    ]
-  },
-  "pkepkzuhr:1": {
-    "titel": "Zeichenuhr",
-    "bild": "bilder/material/pkepkzuhr-1.webp"
-  },
-  "pkemibrsp:1": {
-    "titel": "Sprachspeicher „Der Bruch“",
-    "bild": "bilder/material/pkemibrsp-1.webp"
-  },
-  "pkedformkv:1": {
-    "titel": "Muster programmieren: Programmierblöcke (KV01)",
-    "bild": "bilder/material/pkedformkv-1-1.webp",
-    "bilder": [
-      "bilder/material/pkedformkv-1-1.webp",
-      "bilder/material/pkedformkv-1-2.webp"
-    ]
-  },
-  "pkemhzf:1": {
-    "titel": "Zahlenfolgen zum Fortsetzen; fehlerhafte Zahlenfolgen",
-    "bild": "bilder/material/pkemhzf-1-1.webp",
-    "bilder": [
-      "bilder/material/pkemhzf-1-1.webp",
-      "bilder/material/pkemhzf-1-2.webp"
-    ]
-  }
+ "1.1": {
+  "titel": "Wir bestimmen die Bodenart",
+  "bild": "bilder/material/lkbm-1.1.webp"
+ },
+ "1.2": {
+  "titel": "Schlämmprobe",
+  "bild": "bilder/material/lkbm-1.2.webp"
+ },
+ "1.3": {
+  "titel": "Bodenwassergehalt",
+  "bild": "bilder/material/lkbm-1.3.webp"
+ },
+ "1.4": {
+  "titel": "Humusgehalt und Humusform",
+  "bild": "bilder/material/lkbm-1.4.webp"
+ },
+ "1.5": {
+  "titel": "Krümelstabilität",
+  "bild": "bilder/material/lkbm-1.5.webp"
+ },
+ "1.16": {
+  "titel": "Biologisch abbaubar?",
+  "bild": "bilder/material/lkbm-1.16.webp"
+ },
+ "1.17": {
+  "titel": "Was machen Asseln im Kompost?",
+  "bild": "bilder/material/lkbm-1.17.webp"
+ },
+ "1.18": {
+  "titel": "Recyclingspezialisten bei der Arbeit",
+  "bild": "bilder/material/lkbm-1.18.webp"
+ },
+ "1.9": {
+  "titel": "Für jede Arbeit das richtige Werkzeug",
+  "bild": "bilder/material/lkbm-1.9.webp"
+ },
+ "1.10": {
+  "titel": "Ein Keimungskarussell",
+  "bild": "bilder/material/lkbm-1.10.webp"
+ },
+ "1.11": {
+  "titel": "Samen am laufenden Band",
+  "bild": "bilder/material/lkbm-1.11.webp"
+ },
+ "5.1": {
+  "titel": "Tipps zum Experimentieren",
+  "bild": "bilder/material/lkbm-5.1.webp"
+ },
+ "5.2": {
+  "titel": "Wie tief soll gesät werden?",
+  "bild": "bilder/material/lkbm-5.2.webp"
+ },
+ "5.3": {
+  "titel": "Der richtige Abstand",
+  "bild": "bilder/material/lkbm-5.3.webp"
+ },
+ "1.12": {
+  "titel": "Pflegeplan",
+  "bild": "bilder/material/lkbm-1.12.webp"
+ },
+ "1.14": {
+  "titel": "Beet im Frühjahr vorbereiten",
+  "bild": "bilder/material/lkbm-1.14.webp"
+ },
+ "1.15": {
+  "titel": "Plan für ein Gemüsebeet erstellen",
+  "bild": "bilder/material/lkbm-1.15.webp"
+ },
+ "4.23": {
+  "titel": "Ein Bohnentipi bauen",
+  "bild": "bilder/material/lkbm-4.23.webp"
+ },
+ "1.13": {
+  "titel": "Schnittmuster für eine Samentüte",
+  "bild": "bilder/material/lkbm-1.13.webp"
+ },
+ "2.2": {
+  "titel": "Kartoffeln im Eimer",
+  "bild": "bilder/material/lkbm-2.2.webp"
+ },
+ "5.5": {
+  "titel": "Früchte ohne Bestäuber?",
+  "bild": "bilder/material/lkbm-5.5.webp"
+ },
+ "4.18": {
+  "titel": "Apfelringe herstellen",
+  "bild": "bilder/material/lkbm-4.18.webp"
+ },
+ "4.19": {
+  "titel": "Apfelkompott kochen",
+  "bild": "bilder/material/lkbm-4.19.webp"
+ },
+ "4.20": {
+  "titel": "Im Holzbackofen backen",
+  "bild": "bilder/material/lkbm-4.20.webp"
+ },
+ "4.21": {
+  "titel": "Einfaches Flammkuchenrezept",
+  "bild": "bilder/material/lkbm-4.21.webp"
+ },
+ "4.22": {
+  "titel": "Schnelle Brötchen mit Vollkorn",
+  "bild": "bilder/material/lkbm-4.22.webp"
+ },
+ "5.4": {
+  "titel": "Vitamin-C-Gehalte verändern sich",
+  "bild": "bilder/material/lkbm-5.4.webp"
+ },
+ "3.1": {
+  "titel": "Wildnis unter unseren Füßen – Tiere im Boden",
+  "bild": "bilder/material/lkbm-3.1-1.webp",
+  "bilder": [
+   "bilder/material/lkbm-3.1-1.webp",
+   "bilder/material/lkbm-3.1-2.webp",
+   "bilder/material/lkbm-3.1-3.webp"
+  ]
+ },
+ "3.2": {
+  "titel": "Geräte zum Fangen und zur Untersuchung kleiner Tiere",
+  "bild": "bilder/material/lkbm-3.2-1.webp",
+  "bilder": [
+   "bilder/material/lkbm-3.2-1.webp",
+   "bilder/material/lkbm-3.2-2.webp"
+  ]
+ },
+ "3.3": {
+  "titel": "Wer lebt an der Stockrose?",
+  "bild": "bilder/material/lkbm-3.3.webp"
+ },
+ "3.4": {
+  "titel": "Bau eines Insekten-Keschers",
+  "bild": "bilder/material/lkbm-3.4-1.webp",
+  "bilder": [
+   "bilder/material/lkbm-3.4-1.webp",
+   "bilder/material/lkbm-3.4-2.webp"
+  ]
+ },
+ "3.7": {
+  "titel": "Einfache Nisthilfen aus Holz",
+  "bild": "bilder/material/lkbm-3.7.webp"
+ },
+ "3.8": {
+  "titel": "Ein Haus für Wildbienen",
+  "bild": "bilder/material/lkbm-3.8.webp"
+ },
+ "3.9": {
+  "titel": "Die Beobachtungskiste",
+  "bild": "bilder/material/lkbm-3.9.webp"
+ },
+ "3.10": {
+  "titel": "Wir beobachten Wildbienen an ihrem Nest",
+  "bild": "bilder/material/lkbm-3.10.webp"
+ },
+ "3.11": {
+  "titel": "Markieren einzelner Wildbienen",
+  "bild": "bilder/material/lkbm-3.11.webp"
+ },
+ "3.12": {
+  "titel": "Wildbienen kann man dressieren",
+  "bild": "bilder/material/lkbm-3.12.webp"
+ },
+ "4.6": {
+  "titel": "Süß ist nicht gleich süß",
+  "bild": "bilder/material/lkbm-4.6.webp"
+ },
+ "4.8": {
+  "titel": "Duftwelt des Mittelmeers",
+  "bild": "bilder/material/lkbm-4.8.webp"
+ },
+ "4.9": {
+  "titel": "Minze ist nicht gleich Minze",
+  "bild": "bilder/material/lkbm-4.9.webp"
+ },
+ "4.10": {
+  "titel": "Alles Zitrone? – Teetest mit Kräutern",
+  "bild": "bilder/material/lkbm-4.10.webp"
+ },
+ "4.11": {
+  "titel": "Vom Kräutergarten in die Schulküche",
+  "bild": "bilder/material/lkbm-4.11.webp"
+ },
+ "4.12": {
+  "titel": "Woher kommt der Duft?",
+  "bild": "bilder/material/lkbm-4.12.webp"
+ },
+ "4.7": {
+  "titel": "Vom Samen zum Samen",
+  "bild": "bilder/material/lkbm-4.7-1.webp",
+  "bilder": [
+   "bilder/material/lkbm-4.7-1.webp",
+   "bilder/material/lkbm-4.7-2.webp",
+   "bilder/material/lkbm-4.7-3.webp"
+  ]
+ },
+ "4.15": {
+  "titel": "Mein Lieblingsapfel",
+  "bild": "bilder/material/lkbm-4.15.webp"
+ },
+ "4.16": {
+  "titel": "Eine Obstspindel pflanzen",
+  "bild": "bilder/material/lkbm-4.16.webp"
+ },
+ "4.17": {
+  "titel": "Eine Apfel-Spindel schneiden",
+  "bild": "bilder/material/lkbm-4.17-1.webp",
+  "bilder": [
+   "bilder/material/lkbm-4.17-1.webp",
+   "bilder/material/lkbm-4.17-2.webp"
+  ]
+ },
+ "4.13": {
+  "titel": "Radieschen-Schnee",
+  "bild": "bilder/material/lkbm-4.13.webp"
+ },
+ "4.14": {
+  "titel": "Gebackene Brennnessel-Chips",
+  "bild": "bilder/material/lkbm-4.14.webp"
+ },
+ "4.24": {
+  "titel": "Einen Rosenbogen bauen",
+  "bild": "bilder/material/lkbm-4.24.webp"
+ },
+ "4.25": {
+  "titel": "Ein Rankgerüst für Himbeeren oder Brombeeren",
+  "bild": "bilder/material/lkbm-4.25.webp"
+ },
+ "4.26": {
+  "titel": "Garten-Kunst – was du alles machen kannst",
+  "bild": "bilder/material/lkbm-4.26-1.webp",
+  "bilder": [
+   "bilder/material/lkbm-4.26-1.webp",
+   "bilder/material/lkbm-4.26-2.webp"
+  ]
+ },
+ "4.27": {
+  "titel": "Fasern aus Brennnesseln",
+  "bild": "bilder/material/lkbm-4.27.webp"
+ },
+ "4.28": {
+  "titel": "Ein Suppenprojekt",
+  "bild": "bilder/material/lkbm-4.28.webp"
+ },
+ "3.5": {
+  "titel": "Tiere im Teich",
+  "bild": "bilder/material/lkbm-3.5.webp"
+ },
+ "3.6": {
+  "titel": "Exuvien am Teich",
+  "bild": "bilder/material/lkbm-3.6.webp"
+ },
+ "2.1": {
+  "titel": "Eine Gurke im Klassenzimmer",
+  "bild": "bilder/material/lkbm-2.1.webp"
+ },
+ "2.3": {
+  "titel": "Radieschen in der Kiste",
+  "bild": "bilder/material/lkbm-2.3.webp"
+ },
+ "2.4": {
+  "titel": "Mini-Hochbeet",
+  "bild": "bilder/material/lkbm-2.4.webp"
+ },
+ "2.5": {
+  "titel": "Pflanzquadrate",
+  "bild": "bilder/material/lkbm-2.5.webp"
+ },
+ "6.1": {
+  "titel": "Lerngartenkalender",
+  "bild": "bilder/material/lkbm-6.1-1.webp",
+  "bilder": [
+   "bilder/material/lkbm-6.1-1.webp",
+   "bilder/material/lkbm-6.1-2.webp",
+   "bilder/material/lkbm-6.1-3.webp",
+   "bilder/material/lkbm-6.1-4.webp",
+   "bilder/material/lkbm-6.1-5.webp",
+   "bilder/material/lkbm-6.1-6.webp"
+  ]
+ },
+ "1.6": {
+  "titel": "Bodendichte und Boden-pH-Wert",
+  "bild": "bilder/material/lkbm-1.6.webp"
+ },
+ "1.8": {
+  "titel": "Bodenluft",
+  "bild": "bilder/material/lkbm-1.8.webp"
+ },
+ "1.7": {
+  "titel": "Bodendichte und Boden-pH-Wert",
+  "bild": "bilder/material/lkbm-1.7.webp"
+ },
+ "4.1": {
+  "titel": "Tipps zur Beschilderung",
+  "bild": "bilder/material/lkbm-4.1.webp"
+ },
+ "4.2": {
+  "titel": "Einen Schatz suchen – Vielfalt im Garten",
+  "bild": "bilder/material/lkbm-4.2.webp"
+ },
+ "4.3": {
+  "titel": "Natur-Galerie",
+  "bild": "bilder/material/lkbm-4.3.webp"
+ },
+ "4.4": {
+  "titel": "Natur-Memory",
+  "bild": "bilder/material/lkbm-4.4.webp"
+ },
+ "4.5": {
+  "titel": "Vögel auf Futtersuche",
+  "bild": "bilder/material/lkbm-4.5.webp"
+ },
+ "wkk:1": {
+  "titel": "Klammerkarten: Bäume, Tiere und Pflanzen im Wald",
+  "bild": "bilder/material/wkk-1-1.webp",
+  "bilder": [
+   "bilder/material/wkk-1-1.webp",
+   "bilder/material/wkk-1-2.webp",
+   "bilder/material/wkk-1-3.webp",
+   "bilder/material/wkk-1-4.webp",
+   "bilder/material/wkk-1-5.webp",
+   "bilder/material/wkk-1-6.webp"
+  ]
+ },
+ "wdo:1": {
+  "titel": "Wald-Domino",
+  "bild": "bilder/material/wdo-1-1.webp",
+  "bilder": [
+   "bilder/material/wdo-1-1.webp",
+   "bilder/material/wdo-1-2.webp",
+   "bilder/material/wdo-1-3.webp",
+   "bilder/material/wdo-1-4.webp",
+   "bilder/material/wdo-1-5.webp",
+   "bilder/material/wdo-1-6.webp",
+   "bilder/material/wdo-1-7.webp",
+   "bilder/material/wdo-1-8.webp"
+  ]
+ },
+ "whb:1": {
+  "titel": "Mein Blattalbum (Wald-Herbarium)",
+  "bild": "bilder/material/whb-1-1.webp",
+  "bilder": [
+   "bilder/material/whb-1-1.webp",
+   "bilder/material/whb-1-2.webp",
+   "bilder/material/whb-1-3.webp",
+   "bilder/material/whb-1-4.webp",
+   "bilder/material/whb-1-5.webp",
+   "bilder/material/whb-1-6.webp"
+  ]
+ },
+ "wbp:1": {
+  "titel": "Poster Eiche",
+  "bild": "bilder/material/wbp-1.webp"
+ },
+ "wbp:2": {
+  "titel": "Poster Kiefer",
+  "bild": "bilder/material/wbp-2.webp"
+ },
+ "wbp:3": {
+  "titel": "Poster Fichte",
+  "bild": "bilder/material/wbp-3.webp"
+ },
+ "wbp:4": {
+  "titel": "Poster Buche",
+  "bild": "bilder/material/wbp-4.webp"
+ },
+ "wbp:5": {
+  "titel": "Poster Tanne",
+  "bild": "bilder/material/wbp-5.webp"
+ },
+ "wbp:6": {
+  "titel": "Poster Kirsche",
+  "bild": "bilder/material/wbp-6.webp"
+ },
+ "wbp:7": {
+  "titel": "Poster Stockwerke des Waldes",
+  "bild": "bilder/material/wbp-7.webp"
+ },
+ "htp:1": {
+  "titel": "Tierfibel-Poster Hund",
+  "bild": "bilder/material/htp-1.webp"
+ },
+ "htp:2": {
+  "titel": "Tierfibel-Poster Katze",
+  "bild": "bilder/material/htp-2.webp"
+ },
+ "hta:1": {
+  "titel": "Arbeitsblatt 1: Der Hund",
+  "bild": "bilder/material/hta-1.webp"
+ },
+ "hta:2": {
+  "titel": "Arbeitsblatt 2: Die Katze",
+  "bild": "bilder/material/hta-2.webp"
+ },
+ "hta:3": {
+  "titel": "Arbeitsblatt 3: Meerschweinchen, Ratte und Co.",
+  "bild": "bilder/material/hta-3.webp"
+ },
+ "hta:4": {
+  "titel": "Arbeitsblatt 4: Fische und Vögel",
+  "bild": "bilder/material/hta-4.webp"
+ },
+ "zgtab:1": {
+  "titel": "Arbeitsblatt Thema 1: Warum werfen wir Lebensmittel weg?",
+  "bild": "bilder/material/zgtab-1.webp"
+ },
+ "zgtab:2": {
+  "titel": "Arbeitsblätter Thema 2: Was sind Lebensmittel wert?",
+  "bild": "bilder/material/zgtab-2-1.webp",
+  "bilder": [
+   "bilder/material/zgtab-2-1.webp",
+   "bilder/material/zgtab-2-2.webp"
+  ]
+ },
+ "zgtab:3": {
+  "titel": "Arbeitsblätter Thema 3: Wie lagern wir Lebensmittel richtig? (mit Material zu 3B)",
+  "bild": "bilder/material/zgtab-3-1.webp",
+  "bilder": [
+   "bilder/material/zgtab-3-1.webp",
+   "bilder/material/zgtab-3-2.webp",
+   "bilder/material/zgtab-3-3.webp"
+  ]
+ },
+ "zgtab:4": {
+  "titel": "Zusatzarbeitsblatt: Wie rettest du Lebensmittel?",
+  "bild": "bilder/material/zgtab-4.webp"
+ },
+ "zgtab:5": {
+  "titel": "Plakat: Zu gut für die Tonne",
+  "bild": "bilder/material/zgtab-5.webp"
+ },
+ "zgtas:1": {
+  "titel": "Ausschneidebogen",
+  "bild": "bilder/material/zgtas-1.webp"
+ },
+ "zgtbb:1": {
+  "titel": "Bastelbogen: Was gehört wohin?",
+  "bild": "bilder/material/zgtbb-1-1.webp",
+  "bilder": [
+   "bilder/material/zgtbb-1-1.webp",
+   "bilder/material/zgtbb-1-2.webp"
+  ]
+ },
+ "tiw:1": {
+  "titel": "Spiele für kleine Entdecker",
+  "bild": "bilder/material/tiw-1-1.webp",
+  "bilder": [
+   "bilder/material/tiw-1-1.webp",
+   "bilder/material/tiw-1-2.webp"
+  ]
+ },
+ "cdl:1": {
+  "titel": "AB 1: Meine Trinkgewohnheiten",
+  "bild": "bilder/material/cdl-1.webp"
+ },
+ "cdl:2": {
+  "titel": "AB 2: Warum ist Trinken so wichtig?",
+  "bild": "bilder/material/cdl-2.webp"
+ },
+ "cdl:3": {
+  "titel": "AB 3: Wie schmeckt Wasser? · AB 4: Trinken in der Schule",
+  "bild": "bilder/material/cdl-3.webp"
+ },
+ "cdl:4": {
+  "titel": "AB 5: Mein Schorlentest",
+  "bild": "bilder/material/cdl-4.webp"
+ },
+ "mot:1": {
+  "titel": "M1: Möhrenacker",
+  "bild": "bilder/material/mot-1.webp"
+ },
+ "mot:2": {
+  "titel": "M2: Mitbringauftrag – Wir machen Möhrenpommes!",
+  "bild": "bilder/material/mot-2.webp"
+ },
+ "mot:3": {
+  "titel": "M3: Fotokarten Möhrensorten",
+  "bild": "bilder/material/mot-3-1.webp",
+  "bilder": [
+   "bilder/material/mot-3-1.webp",
+   "bilder/material/mot-3-2.webp",
+   "bilder/material/mot-3-3.webp",
+   "bilder/material/mot-3-4.webp"
+  ]
+ },
+ "mot:4": {
+  "titel": "Richtig Hände waschen",
+  "bild": "bilder/material/mot-4.webp"
+ },
+ "mot:5": {
+  "titel": "A1: Arbeitsauftrag zum Film „Möhren im Winter?“",
+  "bild": "bilder/material/mot-5.webp"
+ },
+ "mot:6": {
+  "titel": "A2a: Der Weg der Möhre – Wort-Bild-Karten",
+  "bild": "bilder/material/mot-6-1.webp",
+  "bilder": [
+   "bilder/material/mot-6-1.webp",
+   "bilder/material/mot-6-2.webp"
+  ]
+ },
+ "mot:7": {
+  "titel": "A2b: Der Weg der Möhre – Was passt zusammen?",
+  "bild": "bilder/material/mot-7-1.webp",
+  "bilder": [
+   "bilder/material/mot-7-1.webp",
+   "bilder/material/mot-7-2.webp"
+  ]
+ },
+ "mot:8": {
+  "titel": "A3: SinnExperiment",
+  "bild": "bilder/material/mot-8.webp"
+ },
+ "mot:9": {
+  "titel": "A4: Rezept Möhrenpommes",
+  "bild": "bilder/material/mot-9.webp"
+ },
+ "oss:1": {
+  "titel": "A1: Wo wächst unser Obst?",
+  "bild": "bilder/material/oss-1.webp"
+ },
+ "oss:2": {
+  "titel": "A2: Ich untersuche einen Apfel",
+  "bild": "bilder/material/oss-2.webp"
+ },
+ "oss:3": {
+  "titel": "A3: Warum werden Apfelstücke braun?",
+  "bild": "bilder/material/oss-3.webp"
+ },
+ "oss:4": {
+  "titel": "M1: Obst-Memo",
+  "bild": "bilder/material/oss-4-1.webp",
+  "bilder": [
+   "bilder/material/oss-4-1.webp",
+   "bilder/material/oss-4-2.webp"
+  ]
+ },
+ "oss:5": {
+  "titel": "M2: Frischer Obstsalat",
+  "bild": "bilder/material/oss-5.webp"
+ },
+ "oss:6": {
+  "titel": "M3: Das Geheimnis der Apfelschale",
+  "bild": "bilder/material/oss-6.webp"
+ },
+ "oss:7": {
+  "titel": "M4: Forscherfragen",
+  "bild": "bilder/material/oss-7.webp"
+ },
+ "ods:1": {
+  "titel": "A1: Was brauchen Samen zum Wachsen?",
+  "bild": "bilder/material/ods-1.webp"
+ },
+ "ods:2": {
+  "titel": "A2: Was heißt Saison?",
+  "bild": "bilder/material/ods-2.webp"
+ },
+ "ods:3": {
+  "titel": "A3: Der Obstkalender",
+  "bild": "bilder/material/ods-3.webp"
+ },
+ "ods:4": {
+  "titel": "A4: Mit Obst durchs Jahr",
+  "bild": "bilder/material/ods-4.webp"
+ },
+ "ods:5": {
+  "titel": "M1: Mein Fachwortschatz",
+  "bild": "bilder/material/ods-5.webp"
+ },
+ "ods:6": {
+  "titel": "M2: Die Quizrunde",
+  "bild": "bilder/material/ods-6.webp"
+ },
+ "ods:7": {
+  "titel": "M3: Wer schmeckt den Unterschied? Blinde Kostproben",
+  "bild": "bilder/material/ods-7.webp"
+ },
+ "ods:8": {
+  "titel": "M4: Forscherfragen",
+  "bild": "bilder/material/ods-8.webp"
+ },
+ "ods:9": {
+  "titel": "M5: Nüsse sind auch Obst! · So oder so?",
+  "bild": "bilder/material/ods-9.webp"
+ },
+ "akl:1": {
+  "titel": "A1: Welches Obst ist gut für mich und für unser Klima?",
+  "bild": "bilder/material/akl-1.webp"
+ },
+ "akl:2": {
+  "titel": "A2: Was hat mein Obst mit dem Klima zu tun?",
+  "bild": "bilder/material/akl-2.webp"
+ },
+ "akl:3": {
+  "titel": "M1: Woher kommen unsere Äpfel?",
+  "bild": "bilder/material/akl-3-1.webp",
+  "bilder": [
+   "bilder/material/akl-3-1.webp",
+   "bilder/material/akl-3-2.webp",
+   "bilder/material/akl-3-3.webp",
+   "bilder/material/akl-3-4.webp"
+  ]
+ },
+ "akl:4": {
+  "titel": "M2: Mein Fachwortschatz – Was heißt …?",
+  "bild": "bilder/material/akl-4-1.webp",
+  "bilder": [
+   "bilder/material/akl-4-1.webp",
+   "bilder/material/akl-4-2.webp",
+   "bilder/material/akl-4-3.webp",
+   "bilder/material/akl-4-4.webp"
+  ]
+ },
+ "akl:5": {
+  "titel": "Der Obstkalender für unser heimisches Obst",
+  "bild": "bilder/material/akl-5.webp"
+ },
+ "akl:6": {
+  "titel": "M5: Fragen für das Bewegungsquiz",
+  "bild": "bilder/material/akl-6.webp"
+ },
+ "akl:7": {
+  "titel": "M6: Lose oder verpackt? · Tomaten · Bananen",
+  "bild": "bilder/material/akl-7-1.webp",
+  "bilder": [
+   "bilder/material/akl-7-1.webp",
+   "bilder/material/akl-7-2.webp"
+  ]
+ },
+ "akl:8": {
+  "titel": "M6: Mein Klimafrühstück",
+  "bild": "bilder/material/akl-8.webp"
+ },
+ "ptg:1": {
+  "titel": "Wochenplan: Wir retten Obst und Gemüse",
+  "bild": "bilder/material/ptg-1.webp"
+ },
+ "mle:1": {
+  "titel": "Einladung zur Mission",
+  "bild": "bilder/material/mle-1.webp"
+ },
+ "mle:2": {
+  "titel": "AB 1: Wer kennt sich aus?",
+  "bild": "bilder/material/mle-2.webp"
+ },
+ "mle:3": {
+  "titel": "AB 2: Einkaufs-Bingo",
+  "bild": "bilder/material/mle-3.webp"
+ },
+ "mle:4": {
+  "titel": "AB 3: Rezept Fruchtiger Milchreis",
+  "bild": "bilder/material/mle-4.webp"
+ },
+ "mle:5": {
+  "titel": "AB 4: SinnExperiment: Frisch oder aus dem Kühlregal?",
+  "bild": "bilder/material/mle-5.webp"
+ },
+ "mle:6": {
+  "titel": "AB 5: Wie könnt ihr Verpackungen sparen?",
+  "bild": "bilder/material/mle-6.webp"
+ },
+ "mle:7": {
+  "titel": "AB 6: Geschickt platziert",
+  "bild": "bilder/material/mle-7.webp"
+ },
+ "mwt:1": {
+  "titel": "Einladung zur Mission",
+  "bild": "bilder/material/mwt-1.webp"
+ },
+ "mwt:2": {
+  "titel": "AB 1: Warum ist Trinken so wichtig?",
+  "bild": "bilder/material/mwt-2.webp"
+ },
+ "mwt:3": {
+  "titel": "AB 2: Schmeckt jedes Wasser gleich?",
+  "bild": "bilder/material/mwt-3.webp"
+ },
+ "mwt:4": {
+  "titel": "AB 3: Wie viel Zucker steckt in unseren Getränken?",
+  "bild": "bilder/material/mwt-4.webp"
+ },
+ "mwt:5": {
+  "titel": "AB 4: Ist saure Limo süß?",
+  "bild": "bilder/material/mwt-5.webp"
+ },
+ "mwt:6": {
+  "titel": "AB 5: Woher kommt unser Trinkwasser?",
+  "bild": "bilder/material/mwt-6.webp"
+ },
+ "mwt:7": {
+  "titel": "AB 6: Woher kommt unser Mineralwasser?",
+  "bild": "bilder/material/mwt-7.webp"
+ },
+ "mwt:8": {
+  "titel": "AB 7: Verpackungen (Karten)",
+  "bild": "bilder/material/mwt-8.webp"
+ },
+ "mwt:9": {
+  "titel": "AB 8: Einen Dokumentationsfilm drehen",
+  "bild": "bilder/material/mwt-9.webp"
+ },
+ "mog:1": {
+  "titel": "Einladung zur Mission",
+  "bild": "bilder/material/mog-1.webp"
+ },
+ "mog:2": {
+  "titel": "AB 1: Was ist das? Obstarten",
+  "bild": "bilder/material/mog-2.webp"
+ },
+ "mog:3": {
+  "titel": "AB 2: Was ist das? Gemüsearten",
+  "bild": "bilder/material/mog-3.webp"
+ },
+ "mog:4": {
+  "titel": "AB 3: Oben oder unten? Welche Teile essen wir?",
+  "bild": "bilder/material/mog-4.webp"
+ },
+ "mog:5": {
+  "titel": "AB 4: Wie sieht Gemüse von innen aus?",
+  "bild": "bilder/material/mog-5.webp"
+ },
+ "mog:6": {
+  "titel": "AB 5: Wer bin ich?",
+  "bild": "bilder/material/mog-6.webp"
+ },
+ "mog:7": {
+  "titel": "AB 6: Wächst Gemüse und Obst das ganze Jahr über?",
+  "bild": "bilder/material/mog-7.webp"
+ },
+ "mog:8": {
+  "titel": "AB 7: Rezept Gemüsesticks",
+  "bild": "bilder/material/mog-8.webp"
+ },
+ "mog:9": {
+  "titel": "AB 8: Rezept Obstsalat der Saison",
+  "bild": "bilder/material/mog-9.webp"
+ },
+ "mog:10": {
+  "titel": "AB 9: Rezept Roter Lassi",
+  "bild": "bilder/material/mog-10.webp"
+ },
+ "mog:11": {
+  "titel": "AB 10: Rezept Köstlicher Karottensalat",
+  "bild": "bilder/material/mog-11.webp"
+ },
+ "mog:12": {
+  "titel": "AB 11: Rezept Konfettiquark der Jahreszeit",
+  "bild": "bilder/material/mog-12.webp"
+ },
+ "mog:13": {
+  "titel": "AB 12: Aufsteller für die Stationen",
+  "bild": "bilder/material/mog-13-1.webp",
+  "bilder": [
+   "bilder/material/mog-13-1.webp",
+   "bilder/material/mog-13-2.webp"
+  ]
+ },
+ "mog:14": {
+  "titel": "AB 13: Laufzettel: Mit allen Sinnen essen und trinken",
+  "bild": "bilder/material/mog-14.webp"
+ },
+ "mgt:1": {
+  "titel": "Einladung zur Mission",
+  "bild": "bilder/material/mgt-1.webp"
+ },
+ "mgt:2": {
+  "titel": "AB 1: Getreidearten",
+  "bild": "bilder/material/mgt-2.webp"
+ },
+ "mgt:3": {
+  "titel": "AB 2: Getreideprodukte",
+  "bild": "bilder/material/mgt-3-1.webp",
+  "bilder": [
+   "bilder/material/mgt-3-1.webp",
+   "bilder/material/mgt-3-2.webp",
+   "bilder/material/mgt-3-3.webp",
+   "bilder/material/mgt-3-4.webp"
+  ]
+ },
+ "mgt:4": {
+  "titel": "AB 3: Rezept Power-Waffeln",
+  "bild": "bilder/material/mgt-4.webp"
+ },
+ "mgt:5": {
+  "titel": "AB 4: Rezept Knusprige Frühstücksbrötchen",
+  "bild": "bilder/material/mgt-5.webp"
+ },
+ "mgt:6": {
+  "titel": "AB 5: Rezept Bunter Hirsesalat",
+  "bild": "bilder/material/mgt-6.webp"
+ },
+ "mgt:7": {
+  "titel": "AB 6: Ich teste Brot",
+  "bild": "bilder/material/mgt-7.webp"
+ },
+ "mhf:1": {
+  "titel": "Einladung zur Mission",
+  "bild": "bilder/material/mhf-1.webp"
+ },
+ "mhf:2": {
+  "titel": "AB 1: So vielseitig sind Hülsenfrüchte",
+  "bild": "bilder/material/mhf-2.webp"
+ },
+ "mhf:3": {
+  "titel": "AB 2/3: Gibt es Linsenbäume?",
+  "bild": "bilder/material/mhf-3.webp"
+ },
+ "mhf:4": {
+  "titel": "AB 4: Salatbar: Bunte Bohnenbande",
+  "bild": "bilder/material/mhf-4.webp"
+ },
+ "mhf:5": {
+  "titel": "AB 5: Rezept Salatsoße",
+  "bild": "bilder/material/mhf-5.webp"
+ },
+ "mhf:6": {
+  "titel": "AB 6: Meine bunte Bohnenbande",
+  "bild": "bilder/material/mhf-6.webp"
+ },
+ "mhf:7": {
+  "titel": "AB 7: Rezept Hummus",
+  "bild": "bilder/material/mhf-7.webp"
+ },
+ "mhf:8": {
+  "titel": "AB 8: Rezept Linsen-Möhren-Aufstrich",
+  "bild": "bilder/material/mhf-8.webp"
+ },
+ "mhf:9": {
+  "titel": "AB 9: Hülsenfrüchte-Check in der Mensa",
+  "bild": "bilder/material/mhf-9.webp"
+ },
+ "mlr:1": {
+  "titel": "Einladung zur Mission",
+  "bild": "bilder/material/mlr-1.webp"
+ },
+ "mlr:2": {
+  "titel": "AB 1: Lebensmittelretter-Tagebuch",
+  "bild": "bilder/material/mlr-2.webp"
+ },
+ "mlr:3": {
+  "titel": "AB 2: Wie überprüfe ich, ob ein Lebensmittel noch essbar ist?",
+  "bild": "bilder/material/mlr-3.webp"
+ },
+ "mlr:4": {
+  "titel": "AB 3: Wie schmeckt ausgereiftes Obst?",
+  "bild": "bilder/material/mlr-4.webp"
+ },
+ "mlr:5": {
+  "titel": "AB 4: Kreative Resteküche",
+  "bild": "bilder/material/mlr-5.webp"
+ },
+ "mlr:6": {
+  "titel": "AB 5: Werde aktiv!",
+  "bild": "bilder/material/mlr-6.webp"
+ },
+ "mlr:7": {
+  "titel": "AB 6: Welche Lebensmittel landen bei euch im Müll?",
+  "bild": "bilder/material/mlr-7.webp"
+ },
+ "mlr:8": {
+  "titel": "AB 7: Was landet in der Mensa im Müll?",
+  "bild": "bilder/material/mlr-8.webp"
+ },
+ "mes:1": {
+  "titel": "Das bin ich!",
+  "bild": "bilder/material/mes-1.webp"
+ },
+ "mes:2": {
+  "titel": "Guten Morgen!",
+  "bild": "bilder/material/mes-2.webp"
+ },
+ "mes:3": {
+  "titel": "Prima Pausenbrote",
+  "bild": "bilder/material/mes-3.webp"
+ },
+ "mes:4": {
+  "titel": "Das Geheimnis der Pyramide",
+  "bild": "bilder/material/mes-4.webp"
+ },
+ "mes:5": {
+  "titel": "Was passt nicht in die Reihe?",
+  "bild": "bilder/material/mes-5.webp"
+ },
+ "mes:6": {
+  "titel": "Hier ist was los!",
+  "bild": "bilder/material/mes-6.webp"
+ },
+ "mes:7": {
+  "titel": "Was wächst denn da?",
+  "bild": "bilder/material/mes-7.webp"
+ },
+ "mes:8": {
+  "titel": "Wann sind Gemüse und Obst bei uns reif?",
+  "bild": "bilder/material/mes-8.webp"
+ },
+ "mes:9": {
+  "titel": "Schon gewusst?",
+  "bild": "bilder/material/mes-9.webp"
+ },
+ "mes:10": {
+  "titel": "Wie entsteht ein Radieschen?",
+  "bild": "bilder/material/mes-10.webp"
+ },
+ "mes:11": {
+  "titel": "Wie sehen die Lebensmittel innen aus?",
+  "bild": "bilder/material/mes-11.webp"
+ },
+ "mes:12": {
+  "titel": "Gut für dich …",
+  "bild": "bilder/material/mes-12.webp"
+ },
+ "mes:13": {
+  "titel": "… und gut für die Umwelt!",
+  "bild": "bilder/material/mes-13.webp"
+ },
+ "mes:14": {
+  "titel": "Rezept: Beerentraum",
+  "bild": "bilder/material/mes-14.webp"
+ },
+ "mes:15": {
+  "titel": "Rezept: Lust auf Gemüsepommes?",
+  "bild": "bilder/material/mes-15.webp"
+ },
+ "mes:16": {
+  "titel": "Was ist gut für deine Zähne?",
+  "bild": "bilder/material/mes-16.webp"
+ },
+ "fdk:1": {
+  "titel": "Was kannst du?",
+  "bild": "bilder/material/fdk-1.webp"
+ },
+ "fdk:2": {
+  "titel": "Einheit 1: Ich teste Brot",
+  "bild": "bilder/material/fdk-2.webp"
+ },
+ "fdk:3": {
+  "titel": "Einheit 1: Fertig?",
+  "bild": "bilder/material/fdk-3.webp"
+ },
+ "fdk:4": {
+  "titel": "Einheit 1: Rezept Lustige Brotgesichter",
+  "bild": "bilder/material/fdk-4.webp"
+ },
+ "fdk:5": {
+  "titel": "Einheit 1: Fit mit der Pyramide",
+  "bild": "bilder/material/fdk-5.webp"
+ },
+ "fdk:6": {
+  "titel": "Einheit 1: Wer ist der echte Kater Cook?",
+  "bild": "bilder/material/fdk-6.webp"
+ },
+ "fdk:7": {
+  "titel": "Einheit 2: Startklar?",
+  "bild": "bilder/material/fdk-7.webp"
+ },
+ "fdk:8": {
+  "titel": "Einheit 2: Hände waschen mit Kater Cook",
+  "bild": "bilder/material/fdk-8.webp"
+ },
+ "fdk:9": {
+  "titel": "Einheit 2: Rezept Knabbergemüse",
+  "bild": "bilder/material/fdk-9.webp"
+ },
+ "fdk:10": {
+  "titel": "Einheit 2: Rezept Schnittlauchquark",
+  "bild": "bilder/material/fdk-10.webp"
+ },
+ "fdk:11": {
+  "titel": "Einheit 2: Rezept Hummus",
+  "bild": "bilder/material/fdk-11.webp"
+ },
+ "fdk:12": {
+  "titel": "Einheit 3: Rätselhafte Rezepte",
+  "bild": "bilder/material/fdk-12.webp"
+ },
+ "fdk:13": {
+  "titel": "Einheit 3: Rezept Frischer Obstsalat",
+  "bild": "bilder/material/fdk-13.webp"
+ },
+ "fdk:14": {
+  "titel": "Einheit 3: Rezept Kunterbunter Nudelsalat",
+  "bild": "bilder/material/fdk-14.webp"
+ },
+ "fdk:15": {
+  "titel": "Einheit 3: Erforsche die Küche",
+  "bild": "bilder/material/fdk-15.webp"
+ },
+ "fdk:16": {
+  "titel": "Einheit 4: Rezept Fruchtiger Schlemmerquark",
+  "bild": "bilder/material/fdk-16.webp"
+ },
+ "fdk:17": {
+  "titel": "Einheit 4: Rezept Milchmix mit Obst",
+  "bild": "bilder/material/fdk-17.webp"
+ },
+ "fdk:18": {
+  "titel": "Einheit 4: Am Frühstückstisch",
+  "bild": "bilder/material/fdk-18.webp"
+ },
+ "fdk:19": {
+  "titel": "Rezept: Knusprige Backofenkartoffeln",
+  "bild": "bilder/material/fdk-19.webp"
+ },
+ "fdk:20": {
+  "titel": "Rezept: Cremiger Kartoffelbrei",
+  "bild": "bilder/material/fdk-20.webp"
+ },
+ "fdk:21": {
+  "titel": "Rezept: Knackiger Salat",
+  "bild": "bilder/material/fdk-21.webp"
+ },
+ "fdk:22": {
+  "titel": "Rezept: Kräuterdip",
+  "bild": "bilder/material/fdk-22.webp"
+ },
+ "fdk:23": {
+  "titel": "Einheit 5: Lügengeschichten",
+  "bild": "bilder/material/fdk-23.webp"
+ },
+ "fdk:24": {
+  "titel": "Einheit 5: Messer rechts, Gabel links",
+  "bild": "bilder/material/fdk-24.webp"
+ },
+ "efa:1": {
+  "titel": "Mein Ernährungsführerschein – Ausweis",
+  "bild": "bilder/material/efa-1-1.webp",
+  "bilder": [
+   "bilder/material/efa-1-1.webp",
+   "bilder/material/efa-1-2.webp"
+  ]
+ },
+ "mfj:1": {
+  "titel": "M01: Elternbrief",
+  "bild": "bilder/material/mfj-1.webp"
+ },
+ "mfj:2": {
+  "titel": "M02 Station 1: Hände waschen · M03 Station 2: Was fühlst du?",
+  "bild": "bilder/material/mfj-2.webp"
+ },
+ "mfj:4": {
+  "titel": "M04 Station 3: Was ist das? · M05 Station 4: Milch macht munter!",
+  "bild": "bilder/material/mfj-4.webp"
+ },
+ "mfj:6": {
+  "titel": "M06 Station 4: Satzpuzzle",
+  "bild": "bilder/material/mfj-6.webp"
+ },
+ "mfj:7": {
+  "titel": "M07 Station 5: So eine Vielfalt! · M08 Station 6: Selber machen!",
+  "bild": "bilder/material/mfj-7.webp"
+ },
+ "mfj:9": {
+  "titel": "M09 Station 7: Die Chefkochprobe",
+  "bild": "bilder/material/mfj-9.webp"
+ },
+ "mfj:10": {
+  "titel": "M10 Station 8: Der Eiweißdetektiv",
+  "bild": "bilder/material/mfj-10.webp"
+ },
+ "mfj:11": {
+  "titel": "M11 Station 9: Was heißt homogenisieren?",
+  "bild": "bilder/material/mfj-11.webp"
+ },
+ "mfj:12": {
+  "titel": "M12: Laufzettel – Milchexperten gesucht",
+  "bild": "bilder/material/mfj-12.webp"
+ },
+ "mfj:13": {
+  "titel": "M13: Milchexperten gesucht",
+  "bild": "bilder/material/mfj-13.webp"
+ },
+ "mfj:14": {
+  "titel": "M14: Mein Wunsch-Frühstück",
+  "bild": "bilder/material/mfj-14.webp"
+ },
+ "mfj:15": {
+  "titel": "M15: Knackiges Fingerfood",
+  "bild": "bilder/material/mfj-15.webp"
+ },
+ "mfj:16": {
+  "titel": "M16: Hast du an alles gedacht?",
+  "bild": "bilder/material/mfj-16.webp"
+ },
+ "mfj:17": {
+  "titel": "M17: Wie sieht euer Klassenfrühstück aus?",
+  "bild": "bilder/material/mfj-17.webp"
+ },
+ "mfj:18": {
+  "titel": "M18: Steckbrief",
+  "bild": "bilder/material/mfj-18.webp"
+ },
+ "mfj:19": {
+  "titel": "M19: Wo versteckt sich die Milch?",
+  "bild": "bilder/material/mfj-19.webp"
+ },
+ "mfj:20": {
+  "titel": "M20: Forscher aufgepasst – Wie schmeckt das?",
+  "bild": "bilder/material/mfj-20.webp"
+ },
+ "mfj:21": {
+  "titel": "M21: Beschreibungshilfen",
+  "bild": "bilder/material/mfj-21.webp"
+ },
+ "mfj:22": {
+  "titel": "M22: Woher kommt die Milch?",
+  "bild": "bilder/material/mfj-22.webp"
+ },
+ "mfj:23": {
+  "titel": "M23: Das Pyramidenlied · M24: Milch-Rap",
+  "bild": "bilder/material/mfj-23.webp"
+ },
+ "mfj:25": {
+  "titel": "M25: Was gehört in den Kühlschrank?",
+  "bild": "bilder/material/mfj-25.webp"
+ },
+ "mfj:26": {
+  "titel": "M26: Aus Milch wird Quark",
+  "bild": "bilder/material/mfj-26.webp"
+ },
+ "mfj:27": {
+  "titel": "M27: Auf Zuckerjagd",
+  "bild": "bilder/material/mfj-27.webp"
+ },
+ "mfj:28": {
+  "titel": "M28: Wie süß und schokoladig schmeckt der Kakao?",
+  "bild": "bilder/material/mfj-28.webp"
+ },
+ "mfj:29": {
+  "titel": "M29: Wir machen Werbung",
+  "bild": "bilder/material/mfj-29.webp"
+ },
+ "mfj:30": {
+  "titel": "M30: Rezept Schüttel-Shake",
+  "bild": "bilder/material/mfj-30.webp"
+ },
+ "mfj:31": {
+  "titel": "M31: Rezept Fruchtiger Joghurt",
+  "bild": "bilder/material/mfj-31.webp"
+ },
+ "mfj:32": {
+  "titel": "M32: Rezept Konfettiquark der Jahreszeit",
+  "bild": "bilder/material/mfj-32.webp"
+ },
+ "mfj:33": {
+  "titel": "M33: Butter selber machen",
+  "bild": "bilder/material/mfj-33.webp"
+ },
+ "mfj:34": {
+  "titel": "M34: Rezept Milchsmoothie · M35: Roter Lassi",
+  "bild": "bilder/material/mfj-34.webp"
+ },
+ "mfj:36": {
+  "titel": "M36: Rezept Mein Schokotraum · M37: Ayran",
+  "bild": "bilder/material/mfj-36.webp"
+ },
+ "mfj:38": {
+  "titel": "M38: Rezept Grünes Piratenbrot · M39: Power-Türmchen",
+  "bild": "bilder/material/mfj-38.webp"
+ },
+ "mfj:40": {
+  "titel": "M40/M41: Blankovorlagen Mein Rezept · Das wollen wir zubereiten",
+  "bild": "bilder/material/mfj-40.webp"
+ },
+ "mfj:wbk": {
+  "titel": "Wort-Bildkarten (Auszug)",
+  "bild": "bilder/material/mfj-wbk.webp"
+ },
+ "mfj:fa": {
+  "titel": "Forscheraufträge (Auszug)",
+  "bild": "bilder/material/mfj-fa.webp"
+ },
+ "mfj:fotos": {
+  "titel": "Fotos (Auszug)",
+  "bild": "bilder/material/mfj-fotos.webp"
+ },
+ "sas:1": {
+  "titel": "Die Ernährungspyramide zum Ausmalen",
+  "bild": "bilder/material/sas-1.webp"
+ },
+ "sas:2": {
+  "titel": "Geschichte zum Vorlesen: Ein Getreidekorn erzählt",
+  "bild": "bilder/material/sas-2.webp"
+ },
+ "sas:3": {
+  "titel": "Fantasiegeschichte mit Sinnesübung: Auf der Schokoladen-Insel",
+  "bild": "bilder/material/sas-3.webp"
+ },
+ "sas:4": {
+  "titel": "Bewegungsgeschichte für Kitakinder: Mein Kita-Tag",
+  "bild": "bilder/material/sas-4.webp"
+ },
+ "sas:5": {
+  "titel": "Bewegungsgeschichte für Schulkinder: Mein Schultag",
+  "bild": "bilder/material/sas-5.webp"
+ },
+ "sas:6": {
+  "titel": "Vom Acker zum Teller – Ausmalbilder (Übersicht)",
+  "bild": "bilder/material/sas-6.webp"
+ },
+ "epp:1": {
+  "titel": "Die Ernährungspyramide – Poster",
+  "bild": "bilder/material/epp-1.webp"
+ },
+ "lfr:1": {
+  "titel": "Der richtige Umgang mit dem Feuer",
+  "bild": "bilder/material/lfr-1-1.webp",
+  "bilder": [
+   "bilder/material/lfr-1-1.webp",
+   "bilder/material/lfr-1-2.webp"
+  ]
+ },
+ "lfr:2": {
+  "titel": "Löschversuche: Verbrauchte Luft",
+  "bild": "bilder/material/lfr-2-1.webp",
+  "bilder": [
+   "bilder/material/lfr-2-1.webp",
+   "bilder/material/lfr-2-2.webp",
+   "bilder/material/lfr-2-3.webp",
+   "bilder/material/lfr-2-4.webp"
+  ]
+ },
+ "lfr:3": {
+  "titel": "Löschversuche: Feuer löschen mit Kohlenstoffdioxid",
+  "bild": "bilder/material/lfr-3-1.webp",
+  "bilder": [
+   "bilder/material/lfr-3-1.webp",
+   "bilder/material/lfr-3-2.webp",
+   "bilder/material/lfr-3-3.webp",
+   "bilder/material/lfr-3-4.webp"
+  ]
+ },
+ "lfr:4": {
+  "titel": "Was braucht Feuer zum Brennen?",
+  "bild": "bilder/material/lfr-4-1.webp",
+  "bilder": [
+   "bilder/material/lfr-4-1.webp",
+   "bilder/material/lfr-4-2.webp",
+   "bilder/material/lfr-4-3.webp",
+   "bilder/material/lfr-4-4.webp"
+  ]
+ },
+ "lfr:5": {
+  "titel": "Sinnes-Memory",
+  "bild": "bilder/material/lfr-5-1.webp",
+  "bilder": [
+   "bilder/material/lfr-5-1.webp",
+   "bilder/material/lfr-5-2.webp"
+  ]
+ },
+ "lfr:6": {
+  "titel": "Brandgefahren im Haus (Suchbild)",
+  "bild": "bilder/material/lfr-6-1.webp",
+  "bilder": [
+   "bilder/material/lfr-6-1.webp",
+   "bilder/material/lfr-6-2.webp"
+  ]
+ },
+ "lfr:7": {
+  "titel": "Evakuierung der Schule im Falle eines Alarms",
+  "bild": "bilder/material/lfr-7-1.webp",
+  "bilder": [
+   "bilder/material/lfr-7-1.webp",
+   "bilder/material/lfr-7-2.webp"
+  ]
+ },
+ "lfr:8": {
+  "titel": "Feuer und Rauch sind zwei dicke Freunde",
+  "bild": "bilder/material/lfr-8-1.webp",
+  "bilder": [
+   "bilder/material/lfr-8-1.webp",
+   "bilder/material/lfr-8-2.webp"
+  ]
+ },
+ "lfr:9": {
+  "titel": "Wie ist unser Fluchtweg gekennzeichnet?",
+  "bild": "bilder/material/lfr-9-1.webp",
+  "bilder": [
+   "bilder/material/lfr-9-1.webp",
+   "bilder/material/lfr-9-2.webp"
+  ]
+ },
+ "lfr:10": {
+  "titel": "So verhalte ich mich richtig, wenn’s brennt!",
+  "bild": "bilder/material/lfr-10-1.webp",
+  "bilder": [
+   "bilder/material/lfr-10-1.webp",
+   "bilder/material/lfr-10-2.webp",
+   "bilder/material/lfr-10-3.webp",
+   "bilder/material/lfr-10-4.webp"
+  ]
+ },
+ "lfr:11": {
+  "titel": "Mein Notruf-Abfrage-Blatt",
+  "bild": "bilder/material/lfr-11-1.webp",
+  "bilder": [
+   "bilder/material/lfr-11-1.webp",
+   "bilder/material/lfr-11-2.webp"
+  ]
+ },
+ "lfr:12": {
+  "titel": "Aufgaben der Feuerwehr",
+  "bild": "bilder/material/lfr-12-1.webp",
+  "bilder": [
+   "bilder/material/lfr-12-1.webp",
+   "bilder/material/lfr-12-2.webp"
+  ]
+ },
+ "ssf:1": {
+  "titel": "Groß oder klein? Beweise für Nomen",
+  "bild": "bilder/material/ssf-1-1.webp",
+  "bilder": [
+   "bilder/material/ssf-1-1.webp",
+   "bilder/material/ssf-1-2.webp",
+   "bilder/material/ssf-1-3.webp"
+  ]
+ },
+ "ssf:2": {
+  "titel": "b oder p, d oder t, g oder k?",
+  "bild": "bilder/material/ssf-2-1.webp",
+  "bilder": [
+   "bilder/material/ssf-2-1.webp",
+   "bilder/material/ssf-2-2.webp",
+   "bilder/material/ssf-2-3.webp"
+  ]
+ },
+ "ssf:3": {
+  "titel": "Ein oder zwei Konsonanten?",
+  "bild": "bilder/material/ssf-3-1.webp",
+  "bilder": [
+   "bilder/material/ssf-3-1.webp",
+   "bilder/material/ssf-3-2.webp"
+  ]
+ },
+ "ssf:4": {
+  "titel": "Üben mit dem Lernplakat: Merkwörter mit Dehnungs-h",
+  "bild": "bilder/material/ssf-4.webp"
+ },
+ "ssf:5": {
+  "titel": "Üben mit Reimen und Eselsbrücken",
+  "bild": "bilder/material/ssf-5.webp"
+ },
+ "lsb:1": {
+  "titel": "Mögliche Impulsfragen für das dialogische Lesen",
+  "bild": "bilder/material/lsb-1.webp"
+ },
+ "lsb:2": {
+  "titel": "So geht’s: Mono- und Stereolesen",
+  "bild": "bilder/material/lsb-2.webp"
+ },
+ "lsb:3": {
+  "titel": "So geht’s: Ich-Du-Wir-Würfeln",
+  "bild": "bilder/material/lsb-3.webp"
+ },
+ "lsb:4": {
+  "titel": "So geht’s: Lautlesetandem",
+  "bild": "bilder/material/lsb-4-1.webp",
+  "bilder": [
+   "bilder/material/lsb-4-1.webp",
+   "bilder/material/lsb-4-2.webp"
+  ]
+ },
+ "lsb:5": {
+  "titel": "So geht’s: Chorisches Lesen",
+  "bild": "bilder/material/lsb-5.webp"
+ },
+ "lsb:6": {
+  "titel": "So geht’s: Mitlesen",
+  "bild": "bilder/material/lsb-6.webp"
+ },
+ "lsb:7": {
+  "titel": "So geht’s: Lesetheater",
+  "bild": "bilder/material/lsb-7.webp"
+ },
+ "lsb:8": {
+  "titel": "Expertenkärtchen: Reziprokes Lesen",
+  "bild": "bilder/material/lsb-8.webp"
+ },
+ "pkazwf:1": {
+  "titel": "Zwanzigerfeld und Plättchen zum Ausschneiden",
+  "bild": "bilder/material/pkazwf-1-1.webp",
+  "bilder": [
+   "bilder/material/pkazwf-1-1.webp",
+   "bilder/material/pkazwf-1-2.webp",
+   "bilder/material/pkazwf-1-3.webp"
+  ]
+ },
+ "pkazzs:1": {
+  "titel": "Standortbestimmung: Zahlen zerlegen – Zahlraum bis 20",
+  "bild": "bilder/material/pkazzs-1-1.webp",
+  "bilder": [
+   "bilder/material/pkazzs-1-1.webp",
+   "bilder/material/pkazzs-1-2.webp",
+   "bilder/material/pkazzs-1-3.webp",
+   "bilder/material/pkazzs-1-4.webp",
+   "bilder/material/pkazzs-1-5.webp"
+  ]
+ },
+ "pkaib10:1": {
+  "titel": "Blitzblickkartei „Immer 10“",
+  "bild": "bilder/material/pkaib10-1-1.webp",
+  "bilder": [
+   "bilder/material/pkaib10-1-1.webp",
+   "bilder/material/pkaib10-1-2.webp",
+   "bilder/material/pkaib10-1-3.webp",
+   "bilder/material/pkaib10-1-4.webp",
+   "bilder/material/pkaib10-1-5.webp",
+   "bilder/material/pkaib10-1-6.webp",
+   "bilder/material/pkaib10-1-7.webp",
+   "bilder/material/pkaib10-1-8.webp",
+   "bilder/material/pkaib10-1-9.webp",
+   "bilder/material/pkaib10-1-10.webp",
+   "bilder/material/pkaib10-1-11.webp",
+   "bilder/material/pkaib10-1-12.webp"
+  ]
+ },
+ "pka11u:1": {
+  "titel": "Einspluseins richtig üben – Übersicht über die Aufgaben",
+  "bild": "bilder/material/pka11u-1.webp"
+ },
+ "pka11v:1": {
+  "titel": "1+1-Karten: Verdopplungsaufgaben (Vorder- und Rückseite)",
+  "bild": "bilder/material/pka11v-1-1.webp",
+  "bilder": [
+   "bilder/material/pka11v-1-1.webp",
+   "bilder/material/pka11v-1-2.webp"
+  ]
+ },
+ "pkagas:1": {
+  "titel": "Standortbestimmung: Geschickte Addition – Zahlraum bis 20",
+  "bild": "bilder/material/pkagas-1.webp"
+ },
+ "pka100s:1": {
+  "titel": "Standortbestimmung: Orientierung im Zahlraum bis 100",
+  "bild": "bilder/material/pka100s-1-1.webp",
+  "bilder": [
+   "bilder/material/pka100s-1-1.webp",
+   "bilder/material/pka100s-1-2.webp"
+  ]
+ },
+ "pkahaa:1": {
+  "titel": "Arbeitsblätter: Rechenstrategien zur Addition entwickeln, nachvollziehen und anwenden",
+  "bild": "bilder/material/pkahaa-1-1.webp",
+  "bilder": [
+   "bilder/material/pkahaa-1-1.webp",
+   "bilder/material/pkahaa-1-2.webp",
+   "bilder/material/pkahaa-1-3.webp",
+   "bilder/material/pkahaa-1-4.webp",
+   "bilder/material/pkahaa-1-5.webp",
+   "bilder/material/pkahaa-1-6.webp",
+   "bilder/material/pkahaa-1-7.webp",
+   "bilder/material/pkahaa-1-8.webp",
+   "bilder/material/pkahaa-1-9.webp"
+  ]
+ },
+ "pkahas:1": {
+  "titel": "Sprachspeicher: Rechenwege beschreiben – Addition",
+  "bild": "bilder/material/pkahas-1.webp"
+ },
+ "pkahss:1": {
+  "titel": "Standortbestimmung: Halbschriftliche Subtraktion – Zahlraum bis 100",
+  "bild": "bilder/material/pkahss-1-1.webp",
+  "bilder": [
+   "bilder/material/pkahss-1-1.webp",
+   "bilder/material/pkahss-1-2.webp",
+   "bilder/material/pkahss-1-3.webp"
+  ]
+ },
+ "pkamda:1": {
+  "titel": "Arbeitsblatt: Die Malaufgabe des Tages (mit Erweiterung)",
+  "bild": "bilder/material/pkamda-1-1.webp",
+  "bilder": [
+   "bilder/material/pkamda-1-1.webp",
+   "bilder/material/pkamda-1-2.webp",
+   "bilder/material/pkamda-1-3.webp",
+   "bilder/material/pkamda-1-4.webp"
+  ]
+ },
+ "pka1x1k:1": {
+  "titel": "1·1-Karten: Kernaufgaben (Vorder- und Rückseiten)",
+  "bild": "bilder/material/pka1x1k-1-1.webp",
+  "bilder": [
+   "bilder/material/pka1x1k-1-1.webp",
+   "bilder/material/pka1x1k-1-2.webp",
+   "bilder/material/pka1x1k-1-3.webp",
+   "bilder/material/pka1x1k-1-4.webp"
+  ]
+ },
+ "pkagms:1": {
+  "titel": "Standortbestimmung: Geschickte Multiplikation – Zahlraum bis 100",
+  "bild": "bilder/material/pkagms-1.webp"
+ },
+ "pka1d1k:1": {
+  "titel": "Division: Kartensatz Kernaufgaben (Vorder- und Rückseiten)",
+  "bild": "bilder/material/pka1d1k-1-1.webp",
+  "bilder": [
+   "bilder/material/pka1d1k-1-1.webp",
+   "bilder/material/pka1d1k-1-2.webp",
+   "bilder/material/pka1d1k-1-3.webp",
+   "bilder/material/pka1d1k-1-4.webp",
+   "bilder/material/pka1d1k-1-5.webp",
+   "bilder/material/pka1d1k-1-6.webp"
+  ]
+ },
+ "pkagds:1": {
+  "titel": "Standortbestimmung: Geschickte Division – Zahlraum bis 100",
+  "bild": "bilder/material/pkagds-1.webp"
+ },
+ "pkbzl1000ab:1": {
+  "titel": "Zahl unter der Lupe bis 1000",
+  "bild": "bilder/material/pkbzl1000ab-1.webp"
+ },
+ "pkbsobor1000:1": {
+  "titel": "Standortbestimmung: Orientierung im Zahlraum bis 1000",
+  "bild": "bilder/material/pkbsobor1000-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbsobor1000-1-1.webp",
+   "bilder/material/pkbsobor1000-1-2.webp"
+  ]
+ },
+ "pkbzlmioab:1": {
+  "titel": "Zahl unter der Lupe bis 1 000 000",
+  "bild": "bilder/material/pkbzlmioab-1.webp"
+ },
+ "pkbsobormio:1": {
+  "titel": "Standortbestimmung: Orientierung im Zahlraum bis 1 000 000",
+  "bild": "bilder/material/pkbsobormio-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbsobormio-1-1.webp",
+   "bilder/material/pkbsobormio-1-2.webp"
+  ]
+ },
+ "pkbsobadd:1": {
+  "titel": "Standortbestimmung: Halbschriftliche Addition (bis 1000)",
+  "bild": "bilder/material/pkbsobadd-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbsobadd-1-1.webp",
+   "bilder/material/pkbsobadd-1-2.webp",
+   "bilder/material/pkbsobadd-1-3.webp"
+  ]
+ },
+ "pkbsobsub:1": {
+  "titel": "Standortbestimmung: Halbschriftliche Subtraktion (bis 1000)",
+  "bild": "bilder/material/pkbsobsub-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbsobsub-1-1.webp",
+   "bilder/material/pkbsobsub-1-2.webp",
+   "bilder/material/pkbsobsub-1-3.webp"
+  ]
+ },
+ "pkbsobmul:1": {
+  "titel": "Standortbestimmung: Halbschriftliche Multiplikation (bis 1 000 000)",
+  "bild": "bilder/material/pkbsobmul-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbsobmul-1-1.webp",
+   "bilder/material/pkbsobmul-1-2.webp",
+   "bilder/material/pkbsobmul-1-3.webp"
+  ]
+ },
+ "pkbsobdiv:1": {
+  "titel": "Standortbestimmung: Halbschriftliche Division (bis 1 000 000)",
+  "bild": "bilder/material/pkbsobdiv-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbsobdiv-1-1.webp",
+   "bilder/material/pkbsobdiv-1-2.webp",
+   "bilder/material/pkbsobdiv-1-3.webp"
+  ]
+ },
+ "pkbabadd:1": {
+  "titel": "Wir addieren halbschriftlich und schriftlich",
+  "bild": "bilder/material/pkbabadd-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbabadd-1-1.webp",
+   "bilder/material/pkbabadd-1-2.webp",
+   "bilder/material/pkbabadd-1-3.webp"
+  ]
+ },
+ "pkbzk1000:1": {
+  "titel": "Wie treffen wir die 1000?",
+  "bild": "bilder/material/pkbzk1000-1.webp"
+ },
+ "pkbabentb:1": {
+  "titel": "Wir subtrahieren halbschriftlich und schriftlich – Entbündeln (Wechsel-Trick)",
+  "bild": "bilder/material/pkbabentb-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbabentb-1-1.webp",
+   "bilder/material/pkbabentb-1-2.webp",
+   "bilder/material/pkbabentb-1-3.webp"
+  ]
+ },
+ "pkbabauff:1": {
+  "titel": "Wir subtrahieren halbschriftlich und schriftlich – Auffüllen (Ergänzen-Trick)",
+  "bild": "bilder/material/pkbabauff-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbabauff-1-1.webp",
+   "bilder/material/pkbabauff-1-2.webp",
+   "bilder/material/pkbabauff-1-3.webp"
+  ]
+ },
+ "pkbeentb:1": {
+  "titel": "Elterninfo: Schriftliche Subtraktion – Entbündeln",
+  "bild": "bilder/material/pkbeentb-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbeentb-1-1.webp",
+   "bilder/material/pkbeentb-1-2.webp"
+  ]
+ },
+ "pkbeauff:1": {
+  "titel": "Elterninfo: Schriftliche Subtraktion – Auffüllen",
+  "bild": "bilder/material/pkbeauff-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbeauff-1-1.webp",
+   "bilder/material/pkbeauff-1-2.webp"
+  ]
+ },
+ "pkbzmab:1": {
+  "titel": "Zahlenmauern: Begriffe und Zahlenmauern lösen",
+  "bild": "bilder/material/pkbzmab-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbzmab-1-1.webp",
+   "bilder/material/pkbzmab-1-2.webp"
+  ]
+ },
+ "pkbzmab:2": {
+  "titel": "Zahlenmauern systematisch verändern",
+  "bild": "bilder/material/pkbzmab-2-1.webp",
+  "bilder": [
+   "bilder/material/pkbzmab-2-1.webp",
+   "bilder/material/pkbzmab-2-2.webp",
+   "bilder/material/pkbzmab-2-3.webp",
+   "bilder/material/pkbzmab-2-4.webp",
+   "bilder/material/pkbzmab-2-5.webp",
+   "bilder/material/pkbzmab-2-6.webp"
+  ]
+ },
+ "pkbzmab:3": {
+  "titel": "Zahlen in der Grundreihe bestimmen – Zahlenmauern geschickt finden",
+  "bild": "bilder/material/pkbzmab-3-1.webp",
+  "bilder": [
+   "bilder/material/pkbzmab-3-1.webp",
+   "bilder/material/pkbzmab-3-2.webp"
+  ]
+ },
+ "pkbepab:1": {
+  "titel": "Entdecker-Päckchen: kennenlernen, ja oder nein?, erstellen",
+  "bild": "bilder/material/pkbepab-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbepab-1-1.webp",
+   "bilder/material/pkbepab-1-2.webp",
+   "bilder/material/pkbepab-1-3.webp"
+  ]
+ },
+ "pkbmwsm:1": {
+  "titel": "Muster weiterzeichnen – Fehler im Muster – Besondere Muster",
+  "bild": "bilder/material/pkbmwsm-1-1.webp",
+  "bilder": [
+   "bilder/material/pkbmwsm-1-1.webp",
+   "bilder/material/pkbmwsm-1-2.webp",
+   "bilder/material/pkbmwsm-1-3.webp"
+  ]
+ },
+ "pkcwn11:1": {
+  "titel": "11 Würfelnetze",
+  "bild": "bilder/material/pkcwn11-1.webp"
+ },
+ "pkcwnan:1": {
+  "titel": "Falsche Würfelnetze erkennen („Anna“)",
+  "bild": "bilder/material/pkcwnan-1.webp"
+ },
+ "pkcwnmu:1": {
+  "titel": "Würfelnetze mit Mustern",
+  "bild": "bilder/material/pkcwnmu-1.webp"
+ },
+ "pkcwntk:1": {
+  "titel": "Tipp-Karten – Würfelnetze entdecken",
+  "bild": "bilder/material/pkcwntk-1-1.webp",
+  "bilder": [
+   "bilder/material/pkcwntk-1-1.webp",
+   "bilder/material/pkcwntk-1-2.webp"
+  ]
+ },
+ "pkcfa2:1": {
+  "titel": "Faltschnitte erkennen (A2)",
+  "bild": "bilder/material/pkcfa2-1.webp"
+ },
+ "pkcfa3:1": {
+  "titel": "Faltschnitte und ihre aufgeklappten Figuren zuordnen (A3)",
+  "bild": "bilder/material/pkcfa3-1.webp"
+ },
+ "pkcfa5:1": {
+  "titel": "Aufgeklappte Figuren der Faltschnitte selbst zeichnen (A5)",
+  "bild": "bilder/material/pkcfa5-1.webp"
+ },
+ "pkcw15:1": {
+  "titel": "Mit 4 Würfeln 15 Würfelgebäude bauen",
+  "bild": "bilder/material/pkcw15-1.webp"
+ },
+ "pkcwgbp:1": {
+  "titel": "Architekten-Bauplan",
+  "bild": "bilder/material/pkcwgbp-1-1.webp",
+  "bilder": [
+   "bilder/material/pkcwgbp-1-1.webp",
+   "bilder/material/pkcwgbp-1-2.webp"
+  ]
+ },
+ "pkcgab:1": {
+  "titel": "Würfelgebäude ordnen",
+  "bild": "bilder/material/pkcgab-1.webp"
+ },
+ "pkcwgws:1": {
+  "titel": "Wortspeicher Körper und Würfel",
+  "bild": "bilder/material/pkcwgws-1-1.webp",
+  "bilder": [
+   "bilder/material/pkcwgws-1-1.webp",
+   "bilder/material/pkcwgws-1-2.webp"
+  ]
+ },
+ "pkcwgws:2": {
+  "titel": "Wortspeicher Bauen mit Würfeln",
+  "bild": "bilder/material/pkcwgws-2.webp"
+ },
+ "pkcpab:1": {
+  "titel": "Gleiche Pentominos anmalen (mit Lösungen)",
+  "bild": "bilder/material/pkcpab-1-1.webp",
+  "bilder": [
+   "bilder/material/pkcpab-1-1.webp",
+   "bilder/material/pkcpab-1-2.webp",
+   "bilder/material/pkcpab-1-3.webp",
+   "bilder/material/pkcpab-1-4.webp"
+  ]
+ },
+ "pkdbrieflin:1": {
+  "titel": "Mathebrief: Ein Lineal zeichnen",
+  "bild": "bilder/material/pkdbrieflin-1.webp"
+ },
+ "pkdbriefuhr:1": {
+  "titel": "Mathebrief: Eine analoge Uhr zeichnen",
+  "bild": "bilder/material/pkdbriefuhr-1.webp"
+ },
+ "pkdcheck:1": {
+  "titel": "Säulendiagramm-Checkliste",
+  "bild": "bilder/material/pkdcheck-1.webp"
+ },
+ "pkddiakds:1": {
+  "titel": "Betrachte die Diagramme. Kann das stimmen?",
+  "bild": "bilder/material/pkddiakds-1.webp"
+ },
+ "pkdfehler:1": {
+  "titel": "Finde den Fehler in den Säulendiagrammen",
+  "bild": "bilder/material/pkdfehler-1.webp"
+ },
+ "pkdmanip:1": {
+  "titel": "Betrachte die Diagramme. Was fällt dir auf?",
+  "bild": "bilder/material/pkdmanip-1.webp"
+ },
+ "pkddomgew:1": {
+  "titel": "Domino „Gewichte“",
+  "bild": "bilder/material/pkddomgew-1-1.webp",
+  "bilder": [
+   "bilder/material/pkddomgew-1-1.webp",
+   "bilder/material/pkddomgew-1-2.webp"
+  ]
+ },
+ "pkddomhohl:1": {
+  "titel": "Domino „Hohlmaße“",
+  "bild": "bilder/material/pkddomhohl-1-1.webp",
+  "bilder": [
+   "bilder/material/pkddomhohl-1-1.webp",
+   "bilder/material/pkddomhohl-1-2.webp"
+  ]
+ },
+ "pkddomlaengen:1": {
+  "titel": "Domino „Längen“",
+  "bild": "bilder/material/pkddomlaengen-1-1.webp",
+  "bilder": [
+   "bilder/material/pkddomlaengen-1-1.webp",
+   "bilder/material/pkddomlaengen-1-2.webp"
+  ]
+ },
+ "pkddomzeit:1": {
+  "titel": "Domino „Zeit“",
+  "bild": "bilder/material/pkddomzeit-1-1.webp",
+  "bilder": [
+   "bilder/material/pkddomzeit-1-1.webp",
+   "bilder/material/pkddomzeit-1-2.webp"
+  ]
+ },
+ "pkdfriang:1": {
+  "titel": "Beim Friseur: Kleine Preise für kleine Leute",
+  "bild": "bilder/material/pkdfriang-1.webp"
+ },
+ "pkdfriaufg:1": {
+  "titel": "Beim Friseur: Aufgaben zu Schnipp-Schnapp",
+  "bild": "bilder/material/pkdfriaufg-1.webp"
+ },
+ "pkdgeldab:1": {
+  "titel": "Immer … Euro. Lege und schreibe.",
+  "bild": "bilder/material/pkdgeldab-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdgeldab-1-1.webp",
+   "bilder/material/pkdgeldab-1-2.webp"
+  ]
+ },
+ "pkdgeldpaare:1": {
+  "titel": "Geldmemory – Kartenpaare",
+  "bild": "bilder/material/pkdgeldpaare-1.webp"
+ },
+ "pkdgsab1:1": {
+  "titel": "Aufgabenblatt 1: Würfle 30-mal",
+  "bild": "bilder/material/pkdgsab1-1.webp"
+ },
+ "pkdgsab3:1": {
+  "titel": "Aufgabenblatt 3: Summen aus Würfelzahlen finden",
+  "bild": "bilder/material/pkdgsab3-1.webp"
+ },
+ "pkdgsab4:1": {
+  "titel": "Aufgabenblatt 4: Glücksräder",
+  "bild": "bilder/material/pkdgsab4-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdgsab4-1-1.webp",
+   "bilder/material/pkdgsab4-1-2.webp"
+  ]
+ },
+ "pkdgsrad:1": {
+  "titel": "Glücksrad und Gewinnkarten",
+  "bild": "bilder/material/pkdgsrad-1.webp"
+ },
+ "pkdkdsdusche:1": {
+  "titel": "Wasserverbrauch unter der Dusche",
+  "bild": "bilder/material/pkdkdsdusche-1.webp"
+ },
+ "pkdkdsexp:1": {
+  "titel": "Ergebnisblätter: Experimente mit Wasser",
+  "bild": "bilder/material/pkdkdsexp-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdkdsexp-1-1.webp",
+   "bilder/material/pkdkdsexp-1-2.webp",
+   "bilder/material/pkdkdsexp-1-3.webp",
+   "bilder/material/pkdkdsexp-1-4.webp"
+  ]
+ },
+ "pkdkdsstart:1": {
+  "titel": "Kleiner als ein Hochhaus – Kann das stimmen?",
+  "bild": "bilder/material/pkdkdsstart-1.webp"
+ },
+ "pkdkdstipp:1": {
+  "titel": "Tipps für „Kann das stimmen?“-Aufgaben",
+  "bild": "bilder/material/pkdkdstipp-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdkdstipp-1-1.webp",
+   "bilder/material/pkdkdstipp-1-2.webp"
+  ]
+ },
+ "pkdkdsvol:1": {
+  "titel": "Plakatvorlage: Liter und Milliliter",
+  "bild": "bilder/material/pkdkdsvol-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdkdsvol-1-1.webp",
+   "bilder/material/pkdkdsvol-1-2.webp"
+  ]
+ },
+ "pkdpikofoto:1": {
+  "titel": "Geburtstagsfotos mit Pikos Freunden",
+  "bild": "bilder/material/pkdpikofoto-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdpikofoto-1-1.webp",
+   "bilder/material/pkdpikofoto-1-2.webp",
+   "bilder/material/pkdpikofoto-1-3.webp",
+   "bilder/material/pkdpikofoto-1-4.webp"
+  ]
+ },
+ "pkdpikogesch:1": {
+  "titel": "Geschenke für Piko",
+  "bild": "bilder/material/pkdpikogesch-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdpikogesch-1-1.webp",
+   "bilder/material/pkdpikogesch-1-2.webp",
+   "bilder/material/pkdpikogesch-1-3.webp",
+   "bilder/material/pkdpikogesch-1-4.webp"
+  ]
+ },
+ "pkdpikotorte:1": {
+  "titel": "Geburtstagstorte für Piko",
+  "bild": "bilder/material/pkdpikotorte-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdpikotorte-1-1.webp",
+   "bilder/material/pkdpikotorte-1-2.webp",
+   "bilder/material/pkdpikotorte-1-3.webp",
+   "bilder/material/pkdpikotorte-1-4.webp",
+   "bilder/material/pkdpikotorte-1-5.webp"
+  ]
+ },
+ "pkdptera:1": {
+  "titel": "Tipp-Karte: Spannbreiten",
+  "bild": "bilder/material/pkdptera-1.webp"
+ },
+ "pkdradtour:1": {
+  "titel": "Eine Radtour in den Ferien",
+  "bild": "bilder/material/pkdradtour-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdradtour-1-1.webp",
+   "bilder/material/pkdradtour-1-2.webp"
+  ]
+ },
+ "pkdsabina:1": {
+  "titel": "Die Schnecke Sabina",
+  "bild": "bilder/material/pkdsabina-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdsabina-1-1.webp",
+   "bilder/material/pkdsabina-1-2.webp"
+  ]
+ },
+ "pkdstego:1": {
+  "titel": "Tipp-Karte: Gewichte von Tieren",
+  "bild": "bilder/material/pkdstego-1.webp"
+ },
+ "pkdzzregeln:1": {
+  "titel": "Spielregeln „Ziffernkarten ziehen“",
+  "bild": "bilder/material/pkdzzregeln-1.webp"
+ },
+ "pkemhdiv1:1": {
+  "titel": "Vergleich von schrittweiser und schriftlicher Division",
+  "bild": "bilder/material/pkemhdiv1-1-1.webp",
+  "bilder": [
+   "bilder/material/pkemhdiv1-1-1.webp",
+   "bilder/material/pkemhdiv1-1-2.webp",
+   "bilder/material/pkemhdiv1-1-3.webp",
+   "bilder/material/pkemhdiv1-1-4.webp"
+  ]
+ },
+ "pkemhdiv2:1": {
+  "titel": "Aufgabenpool „Schriftlich dividieren“",
+  "bild": "bilder/material/pkemhdiv2-1.webp"
+ },
+ "pkemhdiv3:1": {
+  "titel": "Achte auf die Nullen",
+  "bild": "bilder/material/pkemhdiv3-1.webp"
+ },
+ "pkemhdiv4:1": {
+  "titel": "Finde den Fehler (mit Lösungsblatt)",
+  "bild": "bilder/material/pkemhdiv4-1-1.webp",
+  "bilder": [
+   "bilder/material/pkemhdiv4-1-1.webp",
+   "bilder/material/pkemhdiv4-1-2.webp",
+   "bilder/material/pkemhdiv4-1-3.webp"
+  ]
+ },
+ "pkemhue1:1": {
+  "titel": "Überschlagsrechnen: Aufgabenkarten mit Aussagen",
+  "bild": "bilder/material/pkemhue1-1-1.webp",
+  "bilder": [
+   "bilder/material/pkemhue1-1-1.webp",
+   "bilder/material/pkemhue1-1-2.webp",
+   "bilder/material/pkemhue1-1-3.webp",
+   "bilder/material/pkemhue1-1-4.webp",
+   "bilder/material/pkemhue1-1-5.webp"
+  ]
+ },
+ "pkemhue3:1": {
+  "titel": "Sachaufgaben mit indirekten und direkten Überschlagsfragen",
+  "bild": "bilder/material/pkemhue3-1-1.webp",
+  "bilder": [
+   "bilder/material/pkemhue3-1-1.webp",
+   "bilder/material/pkemhue3-1-2.webp"
+  ]
+ },
+ "pkepkeinh:1": {
+  "titel": "Welche Maßeinheit?",
+  "bild": "bilder/material/pkepkeinh-1.webp"
+ },
+ "pkepkmogm:1": {
+  "titel": "Was würdest du kaufen? Begründe!",
+  "bild": "bilder/material/pkepkmogm-1-1.webp",
+  "bilder": [
+   "bilder/material/pkepkmogm-1-1.webp",
+   "bilder/material/pkepkmogm-1-2.webp"
+  ]
+ },
+ "pkepkzuhr:1": {
+  "titel": "Zeichenuhr",
+  "bild": "bilder/material/pkepkzuhr-1.webp"
+ },
+ "pkemibrsp:1": {
+  "titel": "Sprachspeicher „Der Bruch“",
+  "bild": "bilder/material/pkemibrsp-1.webp"
+ },
+ "pkedformkv:1": {
+  "titel": "Muster programmieren: Programmierblöcke (KV01)",
+  "bild": "bilder/material/pkedformkv-1-1.webp",
+  "bilder": [
+   "bilder/material/pkedformkv-1-1.webp",
+   "bilder/material/pkedformkv-1-2.webp"
+  ]
+ },
+ "pkemhzf:1": {
+  "titel": "Zahlenfolgen zum Fortsetzen; fehlerhafte Zahlenfolgen",
+  "bild": "bilder/material/pkemhzf-1-1.webp",
+  "bilder": [
+   "bilder/material/pkemhzf-1-1.webp",
+   "bilder/material/pkemhzf-1-2.webp"
+  ]
+ },
+ "gaf:1": {
+  "titel": "Süppchen gefällig? (Brennnessel-Giersch-Suppe)",
+  "bild": "bilder/material/gaf-1.webp"
+ }
 }
