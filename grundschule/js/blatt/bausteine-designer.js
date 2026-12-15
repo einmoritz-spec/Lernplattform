@@ -294,6 +294,30 @@ baustein("eigen", {
   },
 });
 
+/* ---------- Startvorlagen: nur Aufbau (Spalten, Teile, Aufgabenstellung), keine Inhalte ----------
+   Aufgabenstellungen nur aus den schon übersetzten Sätzen (sprachen-*.js), damit sie mitübersetzt werden */
+const V = (id, name, anw, karte, spalten, teile) => ({ id, name, fmt: { id: "vorlage-" + id, v: 0, name: "", anw, wdh: "eintrag", karte: { rahmen: "linie", ton: "grau", ...karte }, spalten, items: [], teile } });
+const SP = (k, l, art = "text") => ({ k, l, art });
+const FORMAT_VORLAGEN = [
+  V("bildwort", "Bild und Wort schreiben", "Schreibe das Wort unter das Bild.", { w: 50, h: 44 }, [SP("bild", "Bild", "bild"), SP("wort", "Wort")], [
+    { id: "b", art: "bild", x: 5, y: 3, w: 40, h: 26, sp: "bild" },
+    { id: "a", art: "antwort", x: 5, y: 34, w: 40, h: 8, sp: "wort", stil: "linie" }]),
+  V("frage", "Frage und Antwort", "Beantworte die Fragen.", { w: 180, h: 34 }, [SP("frage", "Frage"), SP("antwort", "Antwort")], [
+    { id: "f", art: "text", x: 2, y: 2, w: 176, h: 8, text: "[Frage]" },
+    { id: "a", art: "antwort", x: 2, y: 12, w: 176, h: 20, sp: "antwort", stil: "lineatur" }]),
+  V("richtigfalsch", "Richtig oder falsch", "Kreuze an.", { w: 180, h: 12, rahmen: "ohne" }, [SP("satz", "Satz"), SP("stimmt", "Stimmt", "rf")], [
+    { id: "s", art: "text", x: 2, y: 2, w: 160, h: 8, text: "[Satz]" },
+    { id: "k", art: "ankreuz", x: 168, y: 2.5, w: 7, h: 7, sp: "stimmt" }]),
+  V("einkreisen", "Wort einkreisen", "Kreise ein.", { w: 120, h: 26 }, [SP("bild", "Bild", "bild"), SP("wort", "Wort"), SP("f1", "Falsch 1"), SP("f2", "Falsch 2")], [
+    { id: "b", art: "bild", x: 2, y: 2, w: 22, h: 22, sp: "bild" },
+    { id: "w", art: "auswahl", x: 30, y: 8, w: 86, h: 10, richtig: "wort", falsch: ["f1", "f2"], anordnung: "neben" }]),
+  V("verbinden", "Bild und Wort verbinden", "Verbinde das Bild mit dem passenden Wort.", { w: 120, h: 22, rahmen: "ohne" }, [SP("bild", "Bild", "bild"), SP("wort", "Wort")], [
+    { id: "b", art: "bild", x: 2, y: 2, w: 18, h: 18, sp: "bild" },
+    { id: "pl", art: "punkt", x: 26, y: 9, w: 4, h: 4, seite: "links" },
+    { id: "pr", art: "punkt", x: 78, y: 9, w: 4, h: 4, seite: "rechts" },
+    { id: "t", art: "text", x: 84, y: 6, w: 34, h: 10, text: "[Wort]", align: "links", gemischt: true }]),
+];
+
 /* ---------- Gespeicherte Formate (ABSpeicher, art "format") ---------- */
 const formate = () => (window.ABSpeicher?.eigene?.("format") || []);
 const formatHolen = id => formate().find(f => f.id === id) || null;
@@ -370,5 +394,5 @@ function fmtListeBinden(el, fmt, holen, aendern, o = {}) {
   });
 }
 
-Object.assign(AB, { formatHatVerbinden, teilUeberlauf, formatRahmen: rahmenZeichnen, formatHolen, formatBaustein, formatAktualisieren, formatNeuer: neuereFassung, formatExtra, fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
+Object.assign(AB, { FORMAT_VORLAGEN, formatHatVerbinden, teilUeberlauf, formatRahmen: rahmenZeichnen, formatHolen, formatBaustein, formatAktualisieren, formatNeuer: neuereFassung, formatExtra, fmtListeHtml, fmtListeBinden, formatNormal, formatLuecken, teilZeichnen, formatZeichnen, FORMAT_TOENE: TOENE, FORMAT_ARTEN: ARTEN, FORMAT_GROESSE: STD_GROESSE });
 })();
