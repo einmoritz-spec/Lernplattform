@@ -105,7 +105,7 @@ for (const [id, r] of Object.entries(R)) r.id = id;
 
 /* welche Regel passt zu Baustein und Modus? */
 const ZUORD = {
-  nomen: d => ({ mehrzahl: "nomen-mehrzahl", artikel: "nomen-artikel", zusammen: "nomen-zusammen" })[d.modus],
+  nomen: d => ({ mehrzahl: "nomen-mehrzahl", artikel: "nomen-artikel", zusammen: "nomen-zusammen", faelle: "nomen-faelle", fallbest: "nomen-faelle" })[d.modus],
   steigern: d => d.modus === "gegensatz" ? "adj-was" : "adj-steigern",
   konjugieren: d => d.modus === "grundform" ? "verb-grundform" : "verb-personal",
   zeitformen: d => d.modus === "saetze" ? ({ praeteritum: "verb-praeteritum", perfekt: "verb-perfekt", futur: "verb-futur" })[d.nach] || "verb-zeitformen" : "verb-zeitformen",
