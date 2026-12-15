@@ -24,7 +24,7 @@ const WORTTHEMEN = {
   "schulgarten/gartenjahr-klima": ["fruehling", "sommer", "herbst", "winter"], "schulgarten/boden-kompost": ["garten", "umwelt"],
   "schulgarten/saatgut-vermehrung": ["pflanzenteile"], "schulgarten/gartenarten": ["garten"], "schulgarten/garten-sinne": ["garten", "blumen"], "schulgarten/forschen-im-garten": ["pflanzenteile", "garten"], "schulgarten/gaertnern-ohne-garten": ["garten", "gemuese"],
   "deutsch/maerchen": ["maerchen"], "deutsch/fabeln-sagen": ["maerchen", "ritter"], "deutsch/anlaute": ["haustiere", "obst"],
-  "deutsch/nomen": ["schule", "haus"], "deutsch/woerterbuch": ["zoo"], "deutsch/lesen-lernen": ["haustiere"],
+  "deutsch/nomen": ["schule", "haus"], "deutsch/lesen-lernen": ["haustiere"],
   "mathe/ebene-figuren": ["formen"], "mathe/koerper": ["formen"], "mathe/laengen": ["messen"], "mathe/gewichte": ["messen"],
   "mathe/hohlmasse": ["messen"], "mathe/zahlen-bis-20": ["zahlwoerter"], "mathe/zeit-uhr": ["zeit"],
 };
@@ -79,7 +79,7 @@ const SPEZIAL = {
   "deutsch/pronomen": [LT("Lena malt ein Bild. [Sie] malt eine Sonne. Tim und Ben spielen. [Sie] spielen Fußball. Der Hund bellt. [Er] ist laut.")],
   "deutsch/satzglieder": [["satzglieder", { modus: "bestimmen", merk: "oben" }, "mit Merkkasten"], ["satzglieder", { modus: "umstellen", merk: "oben" }, "mit Merkkasten"], ["satzbau", {}]], "deutsch/satzarten": [["satzbau", {}]],
   "deutsch/satzzeichen": [["fehlertext", {}]],
-  "deutsch/woerterbuch": [["abc", {}]],
+  "deutsch/woerterbuch": [["woerterbuch", { modus: "abc" }, "Nach dem Abc ordnen, Seite finden"], ["woerterbuch", { modus: "grundform" }, "Grundform und Seite finden"], ["woerterbuch", { modus: "haupt" }, "Unter welchem Haupteintrag?"], ["woerterbuch", { modus: "zerlegen" }, "Wort zerlegen"], ["woerterbuch", { modus: "anfang" }, "Schwieriger Anfang"]],
   "deutsch/anlaute": [["anlaut", { modus: "anlaut" }, "Anlaut finden"], ["anlaut", { modus: "woerter" }, "Wörter lesen"]],
   "deutsch/lesen-lernen": [["anlaut", { modus: "woerter" }, "Wörter lesen"], ["silben", {}]],
   "deutsch/handschrift": [["linien", { z: 6 }]],
