@@ -55,12 +55,6 @@ Achte zuerst auf den **Anfangsbuchstaben** deines Wortes. Sieh dir dann den **zw
 
 Suche Verben in der **Grundform**: *er sagte* steht bei *sagen*. **Gib nicht auf**, wenn du ein Wort nicht gleich findest! [[gwb 5–7]]
 
-## Bilder
-![Achte zuerst auf den Anfangsbuchstaben (Duden Grundschulwörterbuch)](deutsch/duden/gwb/nachschlagen-anfangsbuchstabe.webp)
-![Haupteinträge sind fett gedruckt (Duden Grundschulwörterbuch)](deutsch/duden/gwb/nachschlagen-haupteintraege.webp)
-![Zusammengesetzte Wörter zerlegen (Duden Grundschulwörterbuch)](deutsch/duden/gwb/nachschlagen-zerlegen.webp)
-![Umlaute wie Vokale einordnen (Duden Grundschulwörterbuch)](deutsch/duden/gwb/nachschlagen-umlaute.webp)
-![Gib nicht auf! (Duden Grundschulwörterbuch)](deutsch/duden/gwb/nachschlagen-nicht-aufgeben.webp)
 
 ## Aufgaben
 - ★ Sage das Abc auf. Welcher Buchstabe kommt nach K? => L
