@@ -10,9 +10,9 @@ const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ
 const LR = { S: ["Teich/See", "see"], F: ["Bach/Fluss", "fluss"], M: ["Meer", "meer"] };
 const BLUETE = [["grün", "grün-unscheinbar", "#7f9f62"], ["weiß", "weiß", "#f4f1e8"], ["gelb", "gelb", "#f2c230"], ["rot", "rot-rosa", "#d9577a"], ["blau", "blau-violett", "#6a6fd0"]];
 const IC = {
-  see: '<svg viewBox="0 0 24 24"><ellipse cx="12" cy="13" rx="9" ry="5"/><path d="M7 13c2-1 3 1 5 0s3 1 5 0"/></svg>',
-  fluss: '<svg viewBox="0 0 24 24"><path d="M3 7c4-2 5 2 9 0s5 2 9 0M3 12c4-2 5 2 9 0s5 2 9 0M3 17c4-2 5 2 9 0s5 2 9 0"/></svg>',
-  meer: '<svg viewBox="0 0 24 24"><path d="M2 16c3 0 3-3 6-3s3 3 6 3 3-3 6-3M5 9l3-4 3 4"/></svg>',
+  see: '<svg viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="10" ry="4.5"/><path d="M9 16V6"/><rect x="7.7" y="3" width="2.6" height="5" rx="1.3"/><path d="M14 15c0-3 1-5 3-7"/></svg>',
+  fluss: '<svg viewBox="0 0 24 24"><path d="M3 7c3-2 5 2 9 0s6-2 9 0"/><path d="M3 12c3-2 5 2 9 0s6-2 9 0"/><path d="M15 17h6m-2-2 2 2-2 2"/></svg>',
+  meer: '<svg viewBox="0 0 24 24"><path d="M2 18c2.5 0 3.5-1.5 5-1.5S9.5 18 12 18s3.5-1.5 5-1.5 2.5 1.5 5 1.5"/><path d="M3 14c1-5 5-9 10-9 4 0 6 3 4.5 5.5-1 1.6-3.5 1.6-4-.5"/></svg>',
   suche: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
   zu: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
   links: '<svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg>',
@@ -45,7 +45,7 @@ function laden(werk) {
         seiten: "", bilder: [], felder: f.felder, erkennen: [], mehr: "", fibel: [fib], nurFibel: true, fertig: true });
     }
     d.arten.sort((x, y) => REIHE.indexOf(x.gruppe) - REIHE.indexOf(y.gruppe));
-    d.arten.forEach((a, i) => { a.i = i; a.such = norm([a.name, ...a.alias, a.latein, a.untergruppe].join(" ")); });
+    d.arten.forEach((a, i) => { a.i = i; a.lr.sort((x, y) => "SFM".indexOf(x) - "SFM".indexOf(y)); a.such = norm([a.name, ...a.alias, a.latein, a.untergruppe].join(" ")); });
     d.gruppen = gruppen;
     return d;
   });
@@ -113,7 +113,7 @@ function init(el) {
     function zeichneChips() {
       let h = "";
       if (!basis.lebensraum) h += Object.entries(LR).filter(([k]) => basisListe.some(a => a.lr.includes(k)))
-        .map(([k, [n, ic]]) => `<button class="arb-chip ${Zs.lr.has(k) ? "an" : ""}" data-lr="${k}">${IC[ic]}${n}</button>`).join("");
+        .map(([k, [n, ic]]) => `<button class="arb-chip lr-${k} ${Zs.lr.has(k) ? "an" : ""}" data-lr="${k}">${IC[ic]}${n}</button>`).join("");
       h += `<button class="arb-chip ${Zs.kern ? "an" : ""}" data-kern="1" data-tip="Arten, die Kinder bei uns gut beobachten können">${IC.stern}Häufig</button>`;
       const l = basisListe.filter(a => (!Zs.gruppe || a.gruppe === Zs.gruppe));
       if ((Zs.gruppe === "Pflanzen" || l.every(a => a.gruppe === "Pflanzen")) && l.some(a => a.bluete)) h += `<span class="arb-trenn"></span>` + BLUETE.map(([k, n, f]) => `<button class="arb-chip farbe ${Zs.farbe.has(k) ? "an" : ""}" data-farbe="${k}" data-tip="Blütenfarbe ${n}"><i style="background:${f}"></i></button>`).join("");
@@ -125,7 +125,7 @@ function init(el) {
       $(".arb-zahl").textContent = liste.length === 1 ? "1 Art" : liste.length + " Arten";
       raster.innerHTML = liste.length ? liste.map(a => `<div class="arb-k ${Zs.akt === a ? "akt" : ""} ${Zs.wahl.has(a.id) ? "gew" : ""}" data-id="${esc(a.id)}" role="button" tabindex="0">
           ${bildHtml(a)}<button class="arb-haken" data-tip="Auswählen" aria-label="Auswählen">${IC.haken}</button>
-          <span class="arb-lr">${a.lr.map(x => `<i data-tip="${LR[x][0]}">${IC[LR[x][1]]}</i>`).join("")}</span>
+          <span class="arb-lr">${a.lr.map(x => `<i class="lr-${x}" data-tip="${LR[x][0]}">${IC[LR[x][1]]}</i>`).join("")}</span>
           <b>${esc(a.name)}</b></div>`).join("") : `<div class="arb-nix">Keine Art gefunden.</div>`;
     }
     function zeichneWahl() {
@@ -155,7 +155,7 @@ function init(el) {
           <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(a.name)}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.alias.length ? `<small>auch: ${esc(a.alias.join(", "))}</small>` : ""}</div>
           <div class="arb-dknopf">${seite}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
         <div class="arb-dinhalt">${fotos}
-          <div class="arb-marken">${Object.entries(LR).map(([k, [n, ic]]) => `<span class="${a.lr.includes(k) ? "an" : ""}">${IC[ic]}${n}</span>`).join("")}${a.familie ? `<span class="fam">${esc(a.familie)}</span>` : ""}</div>
+          <div class="arb-marken">${Object.entries(LR).map(([k, [n, ic]]) => `<span class="lr-${k} ${a.lr.includes(k) ? "an" : ""}">${IC[ic]}${n}</span>`).join("")}${a.familie ? `<span class="fam">${esc(a.familie)}</span>` : ""}</div>
           ${fd.length ? `<dl class="arb-felder">${fd.map(([k, v]) => feld(k, v)).join("")}</dl>` : ""}
           ${wus ? `<div class="arb-wuss">${IC.idee}<b>Wusstest du?</b> ${esc(wus)}</div>` : ""}
           ${a.erkennen.length ? `<div class="arb-erk"><b>Kennzeichen</b><ul>${a.erkennen.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
