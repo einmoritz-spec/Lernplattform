@@ -13,13 +13,14 @@ schlagworte: Muster, Zahlenfolge, Figurenfolge, Regel, fortsetzen, Plättchenmus
 ### Muster als Grundidee der Mathematik
 Mathematik wird oft als **„Wissenschaft von den Mustern“** bezeichnet. Kinder sollen Regelmäßigkeiten **erkennen, beschreiben, fortsetzen, begründen** und **selbst erfinden**. Das schult genaues Hinsehen und Begründen. In der Grundschule sind das **Farb- und Formenfolgen**, **Zahlenfolgen** und **Muster in Rechnungen**. [[ohne Beleg]]
 
-### Folgen mit Farben und Formen [[pkbmw 2]]
+### Folgen mit Farben und Formen
 Die PIKAS-Reihe „Wir erfinden Folgen mit Farben und Formen“ (Beginn der Klasse 1) führt über das Finden von Mustern in der Lebenswirklichkeit (Klassenraum, Schulhof, Schulweg, zu Hause …) sowie das Beschreiben und Entwickeln verschiedener Folgen zur Einsicht in den Aufbau und die Struktur von Folgen. In einer **Muster-Werkstatt** arbeiten die Kinder an Angeboten wie: [[pkbmw 1]]
 - **Fädle die Perlenketten weiter:** Erkennen der Struktur von Folgen, Fortsetzen von Folgen, eigene Erfindungen [[pkbmw 3]]
 - **Lege Muster aus verschiedenen Materialien. Dein Partner legt das Muster weiter.** [[pkbmw 3]]
 - **Zeichne die Muster weiter:** Auswählen eines entsprechenden Schwierigkeitsniveaus, Erkennen der Struktur von Folgen [[pkbmw 3]]
 - **Was ist hier falsch?** Erkennen der Struktur von Folgen, Überprüfung von Folgen, Markieren der Fehler [[pkbmw 3]]
 - **Besondere Muster:** Kennenlernen figurierter Zahlen, Fortsetzen dieser besonderen Folgen [[pkbmw 3]]
+- **Mein Muster-Mini-Heft:** Weiterführen verschiedener Muster, Übung des Freihandzeichnens [[pkbmw 3]]
 - **Erfinde ein leichtes und ein schwieriges Muster:** selbstständige Bestimmung des Schwierigkeitsgrades bezüglich des Aufbaus und der Anzahl der Glieder einer Folge [[pkbmw 3]]
 
 Zum Abschluss erfindet jedes Kind eine eigene Folge für die **Knobelleine**; die anderen Kinder setzen diese Folgen fort. [[mat pkbmwsm:1]]
@@ -34,13 +35,15 @@ Im PIKAS-digi-Material „Formenmuster“ werden als Merkmale eines (mathematisc
 - Inwieweit kann das Kind erkannte Strukturen in Mustern fortsetzen? [[pkedform 4]]
 - Inwieweit ist das Kind in der Lage, einfache oder komplexe Muster selbst zu erstellen? [[pkedform 4]]
 
+Arbeitsaufträge setzen den Schwerpunkt auf das Herausstellen von Sequenzen (Sequenz = immer wiederkehrende Abfolge) in Mustern: Sequenzen in einer Reihe von geometrischen Formen erkennen, markieren und fortsetzen, die Sequenz einzeln herausarbeiten und aufzeichnen, eigene fortsetzbare Muster entwickeln. [[pkedform 5]] Die Kinder lernen außerdem, Muster fortzusetzen (z. B. Bandornamente, Parkettierungen), zu beschreiben und eigene Muster zu erfinden. [[pkedform 3]]
+
 Die immer wiederkehrende Sequenz lässt sich auch als Programm mit einer **Schleife** beschreiben (siehe [Algorithmen und erstes Programmieren](#/thema/mathe/programmieren)). [[mat pkedformkv:1]]
 
 ### Zahlenfolgen erkunden [[pkemhzf 1–3]]
 In der Mahiko-Übung „Zahlenfolgen erkunden“ (Zahlraum bis 1 Million) sollen Muster in Zahlenfolgen entdeckt und fortgesetzt bzw. Lücken gefüllt werden. Dabei sollen die Zahlen der Zahlenfolge(n) in Beziehung zueinander gesetzt werden. Wichtig ist, dass das Kind Bezug zu den Abständen der bereits vorhandenen Zahlen nimmt. Zunächst werden Folgen gewählt, bei denen die Muster der Abstände durch die Addition entstehen, anschließend auch Zahlenfolgen, bei denen subtrahiert, multipliziert oder dividiert worden ist, oder bei denen jeder zweite Abstand immer gleich ist (z. B. +100 +40 +100 +40). Lücken können am Anfang, am Ende oder mitten in der Zahlenfolge sein. Impulse: „Beschreibe die Abstände zwischen den Zahlen der Zahlenfolge.“ „Welche Zahl müsstest du als nächstes eintragen? Warum?“ Wenn das Kind Schwierigkeiten hat, Muster zu entdecken, können Forschermittel wie Pfeile oder Farben helfen, Auffälligkeiten zu markieren. [[mat pkemhzf:1]]
 
 ### Muster mit Würfelmaterial [[pkbkzl 12]]
-Für die Ergebnisse der Neunerreihe benötigt man mit Würfelmaterial immer 9 Teile, denn es wird immer ein Zehner weniger und ein Einer mehr (−10 + 1 = −9). Bei jedem dritten Ergebnis der Dreierreihe benötigt man drei Teile; dazwischen sind es 6 und 9 Teile.
+„Lege die Ergebnisse der Neunerreihe. Wie viele Teile des Legematerials brauchst du? Begründe.“ Für die Ergebnisse der Neunerreihe (bis 90) benötigt man mit Würfelmaterial immer 9 Teile, denn von Ergebnis zu Ergebnis kommt ein Zehner dazu und ein Einer weg (+10 − 1 = +9). Für die Ergebnisse der Dreierreihe benötigt man zuerst 3, dann 6, dann 9 und dann wieder 3 Teile – jedes dritte Ergebnis besteht also aus 3 Teilen. Weiterführend: „Gibt es weitere Einmaleins-Reihen, bei denen die Ergebnisse durch die Anzahl der Teile geteilt werden können? Begründe.“
 
 ### Beschreiben und Begründen
 Kinder lernen, Regeln in Worten auszudrücken („Es kommen immer 3 dazu“) und vorherzusagen („Das 10. Muster hat … Plättchen“). Gute Muster-Aufgaben fragen nicht nur nach dem nächsten Glied, sondern nach der **Regel** und nach der **Begründung** („Warum bleibt die Summe immer 10?“). Bei wachsenden Figuren hilft die Frage: **Was bleibt gleich, was kommt dazu?** So lernen Kinder, Vermutungen aufzustellen und zu prüfen. Sprache und Zeichnung unterstützen. [[ohne Beleg]]
@@ -53,6 +56,7 @@ Muster eignen sich für **natürliche Differenzierung**: Alle Kinder können ein
 ## Typische Fehler
 ### Aus PIKAS digi [[pkedform 8]]
 - Muster werden als beliebige Anordnungen von Farben und Formen gesehen; die wiederkehrende Sequenz wird nicht erkannt. [[pkedform 4]]
+- Um das Programmieren von Mustern mit Blöcken verstehen zu können, müssen die Lernenden verstanden haben, dass ein mathematisches Muster aus einer immer wiederkehrenden Sequenz besteht; die häufigen Darstellungswechsel (ikonisch – symbolisch – sprachlich) sind vor allem zu Beginn eine nicht zu vernachlässigende Herausforderung. [[pkedform 8]]
 
 ### Weitere
 - Nur das nächste Glied wird betrachtet, die Regel nicht verallgemeinert. [[ohne Beleg]]
@@ -82,10 +86,11 @@ Erfinde selbst ein Muster und lass deinen Partner die Regel raten!
 - ★★★ Setze fort: 1, 1, 2, 3, 5, 8, … => 13, 21 (die beiden vorigen addieren)
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkbmw 1–3]]
-- **Formen- und Farbendetektive:** Formen und Farben im Klassenraum finden.
-- **Muster-Werkstatt** mit grünen, roten und blauen Angeboten; Expertenkinder helfen.
-- **Knobelleine:** Jedes Kind erfindet eine Musterschlange, die anderen setzen sie fort.
+### Aus PIKAS
+- **Reihenaufbau:** Eingangs-Standortbestimmung – „Wir sind Formen- und Farbendetektive“ – „Wir sprechen über Muster“ – Muster-Werkstatt kennenlernen und Expertenkinder bestimmen – in der Muster-Werkstatt arbeiten (mehrere Stunden) – eigene Musterschlangen erfinden – über die Muster-Werkstatt sprechen; danach Abschluss-Standortbestimmung und Kindersprechstunde. [[pkbmw 1]]
+- **Formen- und Farbendetektive:** Formen und Farben im Klassenraum finden, um ein Bewusstsein für die Allgegenwärtigkeit von Formen und Farben in der Lebenswirklichkeit anzubahnen. [[pkbmw 1]]
+- **Muster-Werkstatt** mit grünen, roten und blauen Angeboten und einem gelben Bereich; Expertenkinder helfen. [[pkbmw 2–3]]
+- **Knobelleine:** Jedes Kind erfindet eine Musterschlange, die anderen setzen sie fort – zur Würdigung der Werkstattarbeit und zur Förderung des Zusammenhalts der Klasse. [[pkbmw 1]]
 
 ### Aus Mahiko [[pkemhzf 1–3]]
 - **Fehlerhafte Zahlenfolgen:** Das Kind findet die Zahl, die nicht dem Muster entspricht, begründet mit Forschermitteln und korrigiert den Fehler. „Welche Zahl müsste dort stehen, damit sie in das Muster der Zahlenfolge passt?“ In den Folgen kann sich ein Fehler verstecken oder auch mehrere. [[mat pkemhzf:1]]

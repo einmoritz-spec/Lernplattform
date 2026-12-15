@@ -65,7 +65,7 @@ Nicht jede Division geht auf. 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 
 
 ## Typische Fehler
 ### Aus PIKAS
-- Divisionsaufgaben werden nur über wiederholte Addition oder Subtraktion gelöst – diese informellen Strategien sind sehr fehleranfällig und bei größeren Zahlen unpraktikabel. [[pka1d1 1]]
+- Divisionsaufgaben werden nur über wiederholte Addition oder Subtraktion gelöst – diese informellen Strategien sind sehr fehleranfällig, ineffizient und bei größeren Dividenden und Divisoren zunehmend unpraktikabel; sie sollen daher bald durch heuristische Strategien abgelöst werden. [[pka1d1 1]]
 - Zueinander passende Multiplikations- und Divisionsaufgaben werden nicht erkannt; Divisionsaufgaben werden nicht mit Hilfe der Umkehraufgaben gelöst. [[pkarsv 47]]
 
 ### Weitere

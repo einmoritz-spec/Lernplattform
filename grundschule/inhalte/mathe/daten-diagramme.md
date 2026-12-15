@@ -73,14 +73,18 @@ Im **Säulendiagramm** zeigt die höchste Säule, was am häufigsten vorkommt. A
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkdkosammeln 4–10]] [[pkdkolesen 3–15]] [[pkdschulzahl 1–3]] [[pkdwsammeln 1]]
-- **Lieblingsobst der Klasse:** Antworten mit Muggelsteinen in Schalen, Klebezetteln an der Tafel, Steckwürfeln, Perlenstäben oder auf weißem Papier sammeln; Darstellungen vergleichen („Bei welcher Darstellung kannst du die Ergebnisse der Umfrage besonders gut / schlecht ablesen? Begründe.“); Perlenstäbe und Säulendiagramm vergleichen.
+- **Lieblingsobst der Klasse:** Antworten mit Muggelsteinen in Schalen, Klebezetteln an der Tafel, Steckwürfeln, Perlenstäben oder auf weißem Papier sammeln; Darstellungen vergleichen („Bei welcher Darstellung kannst du die Ergebnisse der Umfrage besonders gut / schlecht ablesen? Begründe.“); Perlenstäbe und Säulendiagramm vergleichen. Markierungen nach 5 und 10 Perlen/Würfeln/Klebezetteln, verschiedene Farben pro Sorte und Beschriftungen führen zur Skalierung und Beschriftung hin; bei großen Datensätzen (Parallelklasse, ganze Schule) stoßen viele Materialien an ihre Grenzen, was die Bedeutung des Säulendiagramms unterstreicht. [[pkdkosammeln 5–6]]
+- **Lernwörterplakat:** Fachausdrücke wie das Säulendiagramm, die Säule, die x-Achse, die y-Achse, die Beschriftung, die Überschrift gemeinsam erarbeiten, z. B. indem die Lehrkraft am Klebezettel-Diagramm zunächst die Beschriftungen weglässt. [[pkdkosammeln 7–8]]
+- **Ablesen erleichtern:** Lineal oder Folie mit Linie auflegen, Werte in die Säulen eintragen, Säulen einzeln verschiebbar machen; zunächst einzelne Säulen betrachten. Passende Überschrift auswählen, Tabellen bzw. Strichlisten dem passenden Diagramm zuordnen, Fragen formulieren, die mit dem Diagramm beantwortet werden können oder nicht. [[pkdkolesen 3–6]]
+- **Diagramm nach Sätzen zeichnen:** Ein Kind liest seine Sätze zu einem Diagramm vor, das andere zeichnet ein passendes Diagramm; anschließend vergleichen. [[pkdkolesen 7]]
 - **Checkliste erarbeiten:** Kriterien zum Zeichnen eines Säulendiagrammes sammeln. [[mat pkdcheck:1]]
 - **Fehler finden:** „Finde den Fehler. Markiere den Fehler und beschreibe ihn.“ [[mat pkdfehler:1]]
 - **Kann das stimmen?** Aussagen zu Diagrammen ankreuzen: stimmt, stimmt nicht oder nicht zu beurteilen. [[mat pkddiakds:1]]
 - **Manipulierte Diagramme:** „Betrachte die Diagramme. Was fällt dir auf? Was bewirkt diese Darstellung?“ und selbst ein Diagramm manipulieren. [[mat pkdmanip:1]]
 - **Diagramm beschreiben lassen:** Ein Kind beschreibt möglichst genau ein Diagramm aus einer Sammlung, das andere findet heraus, welches gemeint ist.
-- **Unsere Schule in Zahlen:** Ausgehend vom Zeitungsartikel „Ein halber Schüler weniger“ Umfragen in der Klasse und Schule planen, in Tabellen und Säulendiagrammen festhalten und beim Schulfest oder Tag der offenen Tür präsentieren.
-- **Zweites Merkmal:** Jungen und Mädchen bei jeder Obstauswahl in einer eigenen Säule darstellen; Streudiagramme kennenlernen.
+- **Unsere Schule in Zahlen:** Ausgehend vom Zeitungsartikel „Ein halber Schüler weniger“ die durchschnittliche Schülerzahl in den Klassen der eigenen Schule berechnen, Umfragen in der Klasse (z. B. „Unsere Lieblingsfächer“) und Schule planen, in Tabellen und Säulendiagrammen festhalten und beim Schulfest oder Tag der offenen Tür präsentieren. [[pkdschulzahl 1–3]]
+- **Zweites Merkmal:** Jungen und Mädchen bei jeder Obstauswahl in einer eigenen Säule darstellen; Daten in einem anderen Diagrammtyp darstellen oder eine eigene Datenerhebung durchführen. [[pkdkolesen 13]]
+- **Umfragen vergleichen, Streudiagramme:** Lieblingsobst der Schule bzw. der Jahrgänge und den Obstverbrauch in Deutschland mit dem der Klasse vergleichen. In Streudiagrammen wird deutlich, ob zwei Merkmale eines Merkmalsträgers in einer Beziehung zueinanderstehen (z. B. Lieblingsfach und Hobby, Alter und Schuhgröße); jedes Kind kann sich als Punkt im Diagramm wiederfinden. [[pkdkolesen 15]]
 
 ### Weitere Ideen
 - **Wetterbeobachtung:** Einen Monat Temperatur messen und als Liniendiagramm zeichnen. [[ohne Beleg]]

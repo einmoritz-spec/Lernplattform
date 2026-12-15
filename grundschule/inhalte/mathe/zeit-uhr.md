@@ -52,13 +52,16 @@ Zeitspannen werden durch **Ergänzen** berechnet, am besten in Schritten am **Ze
 > Achtung: Zeit wird nicht im Zehnersystem gerechnet – 1 h 30 min sind nicht 1,30 h!
 
 ## Typische Fehler
-### Aus PIKAS [[pkdkdszeit 2]]
+### Aus PIKAS
+- Kinder wissen nicht, wie viele Wochen ein Jahr hat; das Aufgabenformat bietet dann die Chance, das Sachwissen zu erweitern (wo kann man das nachschlagen?). [[pkdkdszeit 2]]
+- Manche Kinder deuten „Kann das stimmen?“ anders als intendiert (z. B. „so viele Sendungen wären langweilig“). Das ist nicht falsch, sondern eine Umdeutung; im Gespräch kann herausgestellt werden, dass man durch eine Überprüfung der Zahlen ein wirklich stichhaltiges Argument findet. [[pkdkdszeit 3–4]]
 - Bei einer „Kann das stimmen?“-Aufgabe rechnet ein Kind mit 56 Wochen im Jahr: Ein Grundschulkind sollte schon wissen, dass ein Jahr 52 und nicht 56 Wochen hat. Ein solches Kind kann man anregen, diese Angabe nachzuschlagen bzw. zu recherchieren. [[pkdkdszeit 3]]
 
 ### Weitere
 - „Halb 4“ wird als 4:30 Uhr verstanden. [[ohne Beleg]]
 - Stunden- und Minutenzeiger werden verwechselt. [[ohne Beleg]]
-- Auf einer gezeichneten Uhr werden nur Zahlen notiert, die Abstände nicht als Einheiten verstanden. [[pkepkmku 1]]
+- Auf einer gezeichneten Uhr werden nur Zahlen (allenfalls mit einzelnen Strichen) notiert: Die Kinder interpretieren die Zeichen auf der Uhr im arithmetischen Sinn und erkennen die Abstände nicht als Längeneinheiten; andere zeichnen nur einen Zeiger oder verteilen die 12 Stunden ungleichmäßig. Diese Kinder benötigen konkrete Messerfahrungen und das selbstständige Erstellen von Skalen. [[pkepkmku 1]]
+- Zeitpunkte und Zeitspannen werden nicht unterschieden – für Zeitpunkte braucht man andere Messgeräte als für Zeitspannen (Analoguhr vs. Stopp- oder Sanduhr). [[pkepkmku 1]]
 - Zeitspannen werden wie Dezimalzahlen berechnet (9:10 − 7:45 = 1:65). [[ohne Beleg]]
 
 ## Für Kinder
@@ -91,12 +94,12 @@ Der **kleine Zeiger** zeigt die Stunde. Der **große Zeiger** zeigt die Minuten.
 - **Ausflug mit öffentlichen Verkehrsmitteln planen:** Zeitpunkte und Zeitspannen aus Fahrplänen entnehmen und interpretieren. [[pkdsach 3]]
 - **Domino „Zeit“** zu zweit oder alleine. [[mat pkddomzeit:1]]
 
-### Aus primakom [[pkepkzeit 1]] [[pkepkzm 1]] [[pkepkmku 1]]
-- **Schätzen und Messen:** „Wie lange kannst du auf einem Bein stehen?“ „Wie lange brauchst du, um deinen Bleistift anzuspitzen?“ „Wie oft kannst du deinen Namen in 2 Minuten schreiben?“ Die Schätzungen bzw. Vermutungen sollten immer mit einer Stoppuhr oder einer Analoguhr überprüft werden; dazu den Sekundentakt laut mitzählen oder -klatschen.
-- **Längere Zeitspannen gliedern:** Pablo und Agathe kaufen eine Karte für zwei Stunden Aufenthaltsdauer im Schwimmbad. Sie wollen vom Dreimeterbrett springen, einige Bahnen schwimmen und auf die Wasserrutsche. Mache Vorschläge für die Zeiteinteilung! (Zeit für Umkleiden, Duschen und Föhnen berücksichtigen.)
-- **Kann das stimmen?** „Julia kann 10 Minuten die Luft anhalten.“ „Ein Monat hat mehr als 1000 Stunden.“ „36 000 Sekunden sind mehr als 6 Stunden.“
-- **Eigene Zeitmesser bauen (Klasse 2):** Sanduhr aus zwei Flaschen, deren Schraubverschlüsse zusammengeklebt und durchbohrt werden; Wasseruhr aus einem Plastikbecher mit Loch über einem Glas. Nach jeder Minute den Wasserstand markieren. Vorher vergleichen: Was dauert länger – rückwärts zählen von 50 bis 0 oder 50-mal in die Hände klatschen?
-- **Messgeräte für die Zeit:** „Womit misst du die Zeit beim Zähneputzen?“ „… beim 100-Meter-Lauf?“ „Wo schaust du nach, wenn du wissen willst, wie viel Zeit es noch bis Weihnachten ist?“ Auswählen und begründen.
+### Aus primakom
+- **Schätzen und Messen:** „Wie lange kannst du auf einem Bein stehen?“ „Wie lange brauchst du, um deinen Bleistift anzuspitzen?“ „Wie oft kannst du deinen Namen in 2 Minuten schreiben?“ Die Schätzungen bzw. Vermutungen sollten immer mit einer Stoppuhr oder einer Analoguhr überprüft werden; dazu den Sekundentakt laut mitzählen oder -klatschen. Die Zeit ist zwar messbar, aber nicht sichtbar, und ihre Wahrnehmung ist sehr subjektiv; deshalb immer wieder kurze Übungssequenzen über das Schuljahr verteilt einbauen. [[pkepkzeit 1]]
+- **Längere Zeitspannen gliedern:** Pablo und Agathe kaufen eine Karte für zwei Stunden Aufenthaltsdauer im Schwimmbad. Sie wollen vom Dreimeterbrett springen, einige Bahnen schwimmen und auf die Wasserrutsche. Mache Vorschläge für die Zeiteinteilung! (Zeit für Umkleiden, Duschen und Föhnen berücksichtigen.) Zeitspannen auch über vergleichbare Handlungsdauern angeben („Ich benötige für das Essen eines Apfels so lange wie zum Zähneputzen.“); Hausaufgabenheft, Dienstpläne und Wandkalender festigen größere Zeiteinheiten wie Jahr, Monat und Woche. [[pkepkzeit 1]]
+- **Kann das stimmen?** „Julia kann 10 Minuten die Luft anhalten.“ „Ein Monat hat mehr als 1000 Stunden.“ „36 000 Sekunden sind mehr als 6 Stunden.“ „In deinem Leben hast du insgesamt schon drei Jahre mit Schlafen verbracht.“ [[pkepkzeit 1]]
+- **Eigene Zeitmesser bauen (Klasse 2):** Sanduhr aus zwei Flaschen, deren Schraubverschlüsse zusammengeklebt und durchbohrt werden; Wasseruhr aus einem Plastikbecher mit Loch über einem Glas. Nach jeder Minute den Wasserstand markieren. Vorher vergleichen: Was dauert länger – rückwärts zählen von 50 bis 0 oder 50-mal in die Hände klatschen? Dann recherchieren, wie Menschen ohne Uhren Zeit gemessen haben (Sanduhren im Mittelalter, Wasseruhren bei Babyloniern und Ägyptern). Durch die Sandmenge lassen sich Sanduhren für verschiedene Zeitspannen herstellen (z. B. so lange, wie die Klasse braucht, um bis 100 zu zählen, oder 1, 2, 3 Minuten). So wird mit nicht-standardisierten Einheiten das Messprinzip verdeutlicht. [[pkepkzm 1]]
+- **Messgeräte für die Zeit:** „Womit misst du die Zeit beim Zähneputzen?“ „… beim 100-Meter-Lauf?“ „Wo schaust du nach, wenn du wissen willst, wie viel Zeit es noch bis Weihnachten ist?“ Auswählen und begründen. [[pkepkmku 1]]
 
 ### Weitere Ideen
 - **Lernuhr** (siehe Ausprobieren) und Bastel-Uhren aus Papptellern. [[ohne Beleg]]

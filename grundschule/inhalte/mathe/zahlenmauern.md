@@ -65,11 +65,13 @@ Rechne die **Entdecker-Päckchen** und schau genau hin: Was verändert sich? War
 - ★★★ Finde eine Zahlenkette mit der Zielzahl 50. => z. B. 10, 10, 20, 30, 50 (2a + 3b = 50)
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkbzm 1–9]] [[pkbep 1]]
-- **Unterrichtsreihe Zahlenmauern (ca. 8 Einheiten):** Zahlenmauern verstehen – systematisch verändern (vertauschen, linke/rechte/mittlere Grundzahl erhöhen) – Zahlen geschickt in die Grundreihe eintragen – Zahlenmauern vervollständigen – Zahlenmauern geschickt finden. [[mat pkbzmab:2]] [[mat pkbzmab:3]]
-- **Vermuten vor dem Rechnen:** „Vermute zunächst und rechne noch nicht aus: Wie ändert sich die Zahl im Deckstein, wenn …“
-- **Sprachspeicher:** gemeinsam anlegen und in jeder Einheit erweitern; die Lehrkraft ist Sprachvorbild.
-- **Unterrichtsreihe Entdecker-Päckchen:** kennenlernen – Plättchen als Mittel zum Forschen – fortsetzen – „ja oder nein?“ prüfen – eigene Päckchen und passende Beschreibungen erfinden. [[mat pkbepab:1]]
+### Aus PIKAS
+- **Unterrichtsreihe Zahlenmauern (ca. 8 Einheiten):** Zahlenmauern verstehen – systematisch verändern (vertauschen, linke/rechte/mittlere Grundzahl erhöhen) – Zahlen geschickt in die Grundreihe eintragen – Zahlenmauern vervollständigen – Zahlenmauern geschickt finden. Voraussetzungen sind Operationsverständnis (Addition und Subtraktion) und Zahlverständnis (Teil-Ganzes-Beziehungen); zur Sicherung des Aufgabenverständnisses können die Mauern auf 2 Ebenen reduziert, für höhere Jahrgänge auf vier Stufen und größere Zahlenräume erweitert werden. [[mat pkbzmab:2]] [[mat pkbzmab:3]] [[pkbzm 1]]
+- **Zwei Blickweisen sprachlich begleiten:** Von unten nach oben ergeben die Zahlen in nebeneinanderliegenden Steinen jeweils die Zahl im Stein darüber („nebeneinander“, „darüber“, „ergeben zusammen“); von oben nach unten besteht die Zahl in einem Stein jeweils aus den Zahlen in den Steinen darunter („7 besteht aus 3 und 4“, „In 7 stecken 3 und 4“). [[pkbzm 2]]
+- **Mittel zum Forschen:** Plättchen machen das Aufgabenformat verständlich; Pfeile und Farben helfen, Entdeckungen zu machen und sie in Beschreibungen und Begründungen auszudrücken; Schablonen lenken den Fokus auf bestimmte Steine oder Zusammenhänge. [[pkbzm 3]]
+- **Vermuten vor dem Rechnen:** „Vermute zunächst und rechne noch nicht aus: Wie ändert sich die Zahl im Deckstein, wenn …“ „Wo steckt die Grundzahl in den anderen Zahlen der Zahlenmauer?“ [[pkbzm 5]]
+- **Sprachspeicher:** gemeinsam anlegen und in jeder Einheit erweitern; die Lehrkraft ist Sprachvorbild. [[pkbzm 4–5]]
+- **Unterrichtsreihe Entdecker-Päckchen:** kennenlernen – Plättchen als Mittel zum Forschen – fortsetzen – „ja oder nein?“ prüfen – eigene Päckchen und passende Beschreibungen erfinden; mit variiertem Zahlenmaterial auch in Klasse 3 und 4 einsetzbar. [[mat pkbepab:1]] [[pkbep 1]]
 
 ### Weitere Ideen
 - **Pyramiden im Schulhof:** Mit Kreide große Zahlenmauern malen, Kinder besetzen Steine. [[ohne Beleg]]

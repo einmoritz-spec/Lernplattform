@@ -52,17 +52,19 @@ Preise werden auf zwei Arten geschrieben: **2,50 €** (mit Komma) und **2 € 5
 - Beträge auf verschiedene Weise legen (Geldbeträge wechseln und darstellen) [[pkemige2 1]]
 - **Wechselgeld** bestimmen: Beim Herausgeben wird oft **ergänzt** – bei 3,70 € Preis und 5 € Zahlung legt man zum Preis dazu, bis 5 € erreicht sind. [[ohne Beleg]]
 
-### Verantwortungsvoller Umgang mit Geld [[pkdfrivergl 1–5]] [[pkdfrisach 1]]
-Bereits in der Grundschule sollen Kinder den verantwortungsvollen Umgang mit Geld erlernen. Sie sollen Planungskompetenz aufbauen und kritisches Konsumverhalten so früh wie möglich entwickeln.
+### Verantwortungsvoller Umgang mit Geld
+Bereits in der Grundschule sollen Kinder den verantwortungsvollen Umgang mit Geld erlernen. Sie sollen Planungskompetenz aufbauen und kritisches Konsumverhalten so früh wie möglich entwickeln. Zu den Zielvorstellungen gehört u. a. die kritische Auseinandersetzung mit Werbung bzw. eine vergleichende Bewertung von Preisangeboten mit dem Ziel fiskalisch richtiger Entscheidungen. [[pkdfrivergl 1]]
 
-„Friseurbesuch“ ist ein Erfahrungsfeld, auf das fast alle Kinder eines 4. Schuljahres zurückgreifen können. Ein Preisvergleich lohnt sich, ein genaues Analysieren der spezifischen Leistungen offenbart, dass manche „Lockangebote“ gar nicht unbedingt so günstig sind. Die Auseinandersetzung mit dem Sachkontext des Aufgabenbeispiels vermag – exemplarisch – zu einer kritischeren Konsumhaltung beizutragen. Bei Schülerinnen und Schülern der vierten Klassen sind Werbung und „Lockangebote“ Teil ihrer Erfahrungswelt. Sie verfügen über adäquate Vorstellungen von angemessenen Preisen (z. B. für Friseurbesuche, Eintrittspreise für das Schwimmbad oder den Zoo, Fahrpreise für Bus und Bahn, Preise einiger Lebensmittel) und sind dafür sensibilisiert, dass man durch Werbung manchmal übervorteilt werden soll. Ausführlich: [Zuordnungen](#/thema/mathe/zuordnungen).
+„Friseurbesuch“ ist ein Erfahrungsfeld, auf das fast alle Kinder eines 4. Schuljahres zurückgreifen können. Ein Preisvergleich lohnt sich, ein genaues Analysieren der spezifischen Leistungen offenbart, dass manche „Lockangebote“ gar nicht unbedingt so günstig sind. Die Auseinandersetzung mit dem Sachkontext des Aufgabenbeispiels vermag – exemplarisch – zu einer kritischeren Konsumhaltung beizutragen. Bei Schülerinnen und Schülern der vierten Klassen sind Werbung und „Lockangebote“ Teil ihrer Erfahrungswelt. Sie verfügen über adäquate Vorstellungen von angemessenen Preisen (z. B. für Friseurbesuche, Eintrittspreise für das Schwimmbad oder den Zoo, Fahrpreise für Bus und Bahn, Preise einiger Lebensmittel) und sind dafür sensibilisiert, dass man durch Werbung manchmal übervorteilt werden soll. [[pkdfrivergl 3]]
+
+Die Lösung verlangt neben Kenntnissen und Fertigkeiten beim Umgang mit Größen (Längen und Geldbeträge) vor allem die Fähigkeit, mehreren Darstellungen von Sachkontexten (Textform, Tabelle, Liste) die relevanten Informationen zu entnehmen und diese miteinander zu vergleichen. Den Preisangeboten liegen unterschiedliche mathematische Strukturen zugrunde (Körpergröße und Preis bzw. Alter und Preis); deshalb ist das Beispiel eher für ein 4. Schuljahr geeignet. [[pkdfrisach 1]] Ausführlich: [Zuordnungen](#/thema/mathe/zuordnungen).
 
 > Das Komma trennt Euro und Cent. Nach dem Komma stehen immer **zwei** Stellen: 3,05 € (nicht 3,5 € für 3 € 5 ct).
 
 ## Typische Fehler
 ### Aus PIKAS
 - Sollten die Ergebnisse zeigen, dass ein Kind Schwierigkeiten mit der Darstellung des Geldes hat, sollten mit diesem zunächst die Münzen und Scheine, dann das Bestimmen von Geldwerten erneut thematisiert werden. [[pkdgeldinfo 3]]
-- Eine Aufgabe zum Preis je cm Körpergröße verlangt ggf. als Lösungsweg die Multiplikation zweier verschiedener Größen. Da dies mathematisch nicht möglich ist, sollte bei der Notation der Rechenaufgabe auf Größenbezeichnungen ganz verzichtet oder lediglich die für Geld verwendet werden. [[pkdfrihinw 2]]
+- Eine Aufgabe zum Preis je cm Körpergröße verlangt ggf. als Lösungsweg die Multiplikation zweier verschiedener Größen. Da dies mathematisch nicht möglich ist, sollte bei der Notation der Rechenaufgabe auf Größenbezeichnungen ganz verzichtet oder lediglich die für Geld verwendet werden. [[pkdfrihinw 2]] Fachlich genauer: „0,08 € je cm“ ist eine zusammengesetzte Größe (€/cm); 148 cm · 0,08 €/cm = 11,84 € ist korrekt – nicht multiplizierbar sind nur zwei Größen wie cm und € ohne Bezug aufeinander. In der Grundschule wird deshalb 148 · 8 ct = 1184 ct gerechnet. [[ohne Beleg]]
 
 ### Weitere
 - Größere Münzen werden für wertvoller gehalten (die 10-Cent-Münze ist kleiner als die 5-Cent-Münze). [[ohne Beleg]]
@@ -93,17 +95,18 @@ Auf dem Preisschild steht **2,50 €**. Das sind 2 Euro und 50 Cent.
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkdgeldinfo 1–3]] [[pkdwrechnen 1]]
+- **Geldmemory (Klasse 1 oder 1/2):** 40 Karten, also 20 Paare mit den Geldwerten von 1 € bis 20 €; ein Paar besteht aus einer Zahl-Darstellung und einer Bargeld-Abbildung (größtmögliche Zerlegung). Die Kinder lernen dabei, dass sich Geldbeträge nicht immer durch Auszählen bestimmen lassen, sondern dass ein Rechnen in größeren Einheiten notwendig ist. Voraussetzung: Das Bargeld wurde bereits eingeführt (Aussehen und Wertigkeit, Eurozeichen). [[pkdgeldinfo 1]]
 - **Geldmemory selbst entwickeln:** Unter der Problemstellung „Immer … Euro“ wählen die Kinder mehrere Bargeld-Abbildungen für eine Zahl-Darstellung oder zwei Karten mit Bargeld-Abbildung, die ein Paar bilden (oder 3 Karten für ein Trio, 4 Karten für ein Quartett). [[mat pkdgeldab:1]]
-- **Mathekonferenz zu Zerlegungen:** Kinder tauschen sich über entwickelte Strategien aus, anschließend Plenumsreflexion über die Strategien.
+- **Mathekonferenz zu Zerlegungen:** Kinder tauschen sich über entwickelte Strategien aus („Gibt es einen Trick/eine Strategie, wie du alle Möglichkeiten finden kannst? Warum bist du dir sicher, dass du alle gefunden hast?“), anschließend Plenumsreflexion über die Strategien. Mögliche Strategien für alle Zerlegungen von 5 Euro: „Von klein nach groß“ (11111, 1112, 122, 5), „Von groß nach klein“ (5, 221, 2111, 11111), „Weniger wird mehr“ (aus den Zerlegungen des Vorgänger-Betrags 4 Euro je eine 1 anhängen und die 5 ergänzen). [[pkdgeldinfo 2]]
 - **Karten zuordnen:** Alle Karten werden gemischt und mit der Bildseite nach oben ausgelegt; die Übersicht der Kartenpaare dient zur Selbstkontrolle. [[mat pkdgeldpaare:1]]
 - **Klassisches Memory** mit einer Kartenauswahl, z. B. 10 Kartenpärchen.
-- **Wer hat die passende Karte?** Ein Spielleiter behält die Zahl-Karten und fragt: „Wer braucht die 8 €-Karte?“; Variante wie beim Blitzrechnen: Bargeld-Karten zeigen, die Kinder erkennen möglichst schnell, wie viel Euro abgebildet sind.
+- **Wer hat die passende Karte?** Ein Spielleiter behält die Zahl-Karten und fragt: „Wer braucht die 8 €-Karte?“; Variante wie beim Blitzrechnen: Bargeld-Karten zeigen, die Kinder erkennen möglichst schnell, wie viel Euro abgebildet sind. [[pkdgeldinfo 3]]
 - **Karten tauschen:** „Gibst du mir deine 7 Euro-Karte? Dafür gebe ich dir diese 5 Euro-Karte.“
-- **Einkaufssituationen nachspielen:** Preise vergleichen, Geld wechseln, Gesamtpreise überschlagen.
+- **Einkaufssituationen nachspielen:** Preise vergleichen, Geld wechseln, Gesamtpreise überschlagen. [[pkdwrechnen 1]]
 
 ### Aus primakom und PIKAS inklusiv [[pkepkgv 1]] [[pkemige2 1]]
 - **Klassenladen:** Die Einrichtung eines Klassenladens bietet für die Kinder eine motivierende Möglichkeit, eigene Geldbeträge zu verwalten, auszugeben, Geld zu wechseln und Rückgeld zu überprüfen. Hierbei kann der Unterschied zwischen Anzahl und Wert von Münzen erfahren und das Rechnen mit Geldbeträgen geübt werden.
-- **Preise einschätzen:** Stützpunkte in Preisstufen sammeln, z. B. 10 ct bis 1 €: Kugel Eis, Bleistift, Brötchen; 5 € bis 10 €: Taschenbuch, Eintritt ins Schwimmbad; 100 € bis 500 €: Fahrrad. Die Kinder bei der Auswahl der Repräsentanten beteiligen; den sozialen und kulturellen Kontext der Kinder beachten.
+- **Preise einschätzen:** Stützpunkte in Preisstufen sammeln, z. B. 10 ct bis 1 €: Kugel Eis, Bleistift, Brötchen; 5 € bis 10 €: Taschenbuch, Eintritt ins Schwimmbad; 100 € bis 500 €: Fahrrad. Die Kinder bei der Auswahl der Repräsentanten beteiligen; den sozialen und kulturellen Kontext der Kinder beachten. Anders als bei Längen oder Gewichten ist eine genaue Zuordnung nicht möglich, denn die Preise von Waren sind von unterschiedlichen Faktoren abhängig und unterliegen Schwankungen. Wichtig kann es sein, direkte Beziehungen zwischen den Preisen verschiedener Waren herzustellen: So kosten beispielsweise 10 Kugeln Eis ungefähr soviel wie ein Taschenbuch. [[pkemige2 1]]
 
 ### Weitere Ideen
 - **Prospektrechnen:** Einkaufsliste mit 10 € Budget planen. [[ohne Beleg]]

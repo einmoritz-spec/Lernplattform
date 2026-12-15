@@ -65,10 +65,10 @@ Ein **Parkett** ist wie ein Fliesenboden: Keine Lücke, nichts liegt übereinand
 - ★★★ Lege mit allen 12 Pentominos ein Rechteck 6 × 10. => Knobelaufgabe, viele Lösungen
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkcsy2 2]]
-- **Muster nachlegen, erkennen, fortsetzen:** Muster, Bandornamente und Parkette nachlegen, die sich wiederholende Grundeinheit identifizieren, angefangene oder lückenhafte Muster fortsetzen bzw. vervollständigen. [[pkcwmu 1]]
+### Aus PIKAS
+- **Muster nachlegen, erkennen, fortsetzen:** Muster, Bandornamente und Parkette nachlegen, die sich wiederholende Grundeinheit identifizieren, angefangene oder lückenhafte Muster fortsetzen bzw. vervollständigen; Fehler in Musterfolgen identifizieren und beschreiben; eigene Muster auch mit digitalen Mathematikwerkzeugen herstellen. [[pkcwmu 1]]
 - **Muster beschreiben hinter der Trennwand:** Ein Kind beschreibt ein Muster, das andere legt nach und setzt fort. [[pkcwmu 1]]
-- **Bandornamente drucken:** ein Motiv in eine Walze schneiden (oder stempeln) und durch Abrollen ein Bandornament drucken; Bandornamente in der Umwelt suchen (Friese, Borten, Geschenkband, Tierspuren) und auf ihre Symmetrien untersuchen. [[pkcsy2 3]]
+- **Bandornamente drucken:** ein Motiv in eine Walze schneiden (oder stempeln) und durch Abrollen ein Bandornament drucken; Bandornamente in der Umwelt suchen (Friese, Borten, Geschenkband, Schlüssel- und Freundschaftsbänder, Zopfmuster, Tierspuren) und auf ihre Symmetrien untersuchen. [[pkcsy2 2–3]]
 - **Escher:** „Im Bild ‚Butterfly‘ (No. 70) des Künstlers M. C. Escher kannst du mithilfe des gelben Schmetterlings Verschiebungen finden.“ [[pkcsy1 3]]
 - **App:** Eine App von PIKAS digi zur Untersuchung und Veränderung von Mustern (Klasse 2–4). [[pkcwmu 1]]
 

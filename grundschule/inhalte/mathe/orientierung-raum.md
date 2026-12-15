@@ -22,13 +22,13 @@ Raumvorstellung als räumliches Vorstellungsvermögen umfasst **Raumwahrnehmung 
 
 ### Fünf Teilaspekte der Raumvorstellung
 Nach Grassmann u. a. lassen sich fünf Teilaspekte unterscheiden: [[pkcsom 2]]
-1. Die **„räumliche Wahrnehmung“** betrifft alle Fähigkeiten, „Objekte, Lagebeziehungen zwischen Objekten und […] Lagebeziehungen von Objekten bezüglich des eigenen Körpers wahrzunehmen“. [[pkcsom 1–2]]
+1. Die **„räumliche Wahrnehmung“** betrifft alle Fähigkeiten, „Objekte, Lagebeziehungen zwischen Objekten und […] Lagebeziehungen von Objekten bezüglich des eigenen Körpers wahrzunehmen“. Sie umfasst die fünf Bereiche nach Frostig. [[pkcsom 1–2]]
 2. Die Teilfähigkeit **„räumliche Beziehungen“** umfasst das Vorstellen und Beschreiben von räumlichen Lagebeziehungen unbewegter Objekte, wie z. B. darüber – darunter, dahinter – davor. Der Standort der Betrachterin bzw. des Betrachters befindet sich bei dieser Teilkomponente außerhalb der räumlichen Situation. [[pkcsom 2]]
 3. Die **„räumliche Orientierung“** beinhaltet die „Fähigkeit, die eigene Person gedanklich richtig in eine räumliche Situation einzuordnen, sich real und mental im Raum zurechtzufinden.“ [[pkcsom 2]]
 4. Fähigkeiten wie das gedankliche Falten oder Zerschneiden von Objekten, also das mentale Operieren mit Teilen eines Objektes, werden dem Bereich der **„räumlichen Visualisierung“** oder auch „Veranschaulichung“ zugeordnet. [[pkcsom 2]]
 5. Die Teilkomponente **„mentale Rotation“** umfasst die Fähigkeit, sich Rotationen eines Objektes als Ganzes „schnell und präzise“ vorstellen zu können. [[pkcsom 2]]
 
-Raumvorstellung ist im Alltag von zentraler Bedeutung – etwa „wenn man gedanklich vorwegnimmt, wie Objekte eingepackt, eingeräumt oder transportiert werden“ oder wenn ein zugeworfener Ball gefangen werden soll. [[pkcsom 1]]
+Raumvorstellung ist im Alltag von zentraler Bedeutung – etwa „wenn man gedanklich vorwegnimmt, wie Objekte eingepackt, eingeräumt oder transportiert werden“ oder wenn ein zugeworfener Ball gefangen werden soll. Es herrscht allgemein Einigkeit darüber, dass die Raumvorstellung „eine Basiskomponente der Intelligenz“ ist; sie entwickelt sich zwischen dem 7. und dem 13. Lebensjahr besonders stark („sensible Phase“). Der Begriff wird in der Fachliteratur jedoch nicht einheitlich definiert. [[pkcsom 1]]
 
 ### Ziele im Unterricht
 Das Kind ist in der Lage, ...
@@ -52,6 +52,7 @@ Links und rechts sind für viele Kinder lange schwierig. Hilfen: Körperbezug (l
 ## Typische Fehler
 ### Aus PIKAS [[pkckbes 4]]
 - „Daneben“ wird ungenau verwendet: Es bleibt offen, ob links oder rechts neben welchem Würfel.
+- Bauanleitungen sind unvollständig: Gesamtzahl der Würfel, Platz des ersten Würfels oder die Reihenfolge fehlen. Mögliche Kriterien: langsam und deutlich sprechen, mit der Gesamtanzahl der Würfel beginnen, in der „Ich“-Form und in der richtigen Reihenfolge beschreiben („zu Beginn“, „danach“, „zuletzt“).
 
 ### Weitere
 - Links und rechts werden aus der Sicht des Gegenübers vertauscht. [[ohne Beleg]]

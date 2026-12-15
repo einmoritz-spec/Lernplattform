@@ -48,19 +48,20 @@ Wie bei der Hilfsaufgabe wird auch beim Vereinfachen die Aufgabe so abgewandelt,
 Bei der Subtraktion kommt das **Ergänzen** als eigene Strategie hinzu: Wenn Minuend und Subtrahend nah beieinander liegen, ist es einfacher, additiv zu rechnen.
 
 ### Material und Darstellung [[pkbhr 3]]
-Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strategien stets anschaulich mithilfe von passendem Material erarbeitet werden (Würfelmaterial, Rechenstrich, Punktefeld, Punktestreifen). Außerdem sollten auch die Vorzüge bzw. Nachteile der jeweiligen Strategie aktiv thematisiert werden. Im Falle von Verständnisschwierigkeiten bietet es sich an, die Förderung zunächst im kleineren Zahlraum anzusetzen. [[pkbhr 2]]
+Um das inhaltliche Verständnis zu sichern, sollten die unterschiedlichen Strategien stets anschaulich mithilfe von passendem Material erarbeitet werden (Würfelmaterial, Rechenstrich, Punktefeld, Punktestreifen). Außerdem sollten auch die Vorzüge bzw. Nachteile der jeweiligen Strategie aktiv thematisiert werden, um den sinnvollen Einsatz in Abhängigkeit von den Merkmalen einzelner Aufgaben zu fördern. Im Falle von Verständnisschwierigkeiten bietet es sich an, die Förderung zunächst im kleineren Zahlraum anzusetzen. [[pkbhr 2]]
 
 > Bei den halbschriftlichen Rechenstrategien wird kein Rechenweg verbindlich vorgegeben. [[pkbhr 2]]
 
 ## Typische Fehler
-### Aus den Standortbestimmungen [[pkbhsadd 3–6]] [[pkbhssub 1–2]]
-- Rechenfehler bei der Berechnung der Teilergebnisse (Operationsverständnis nicht ausreichend ausgebildet).
-- Einzelne Rechenschritte werden vergessen oder nicht konsequent der gewählten Strategie entsprechend umgesetzt.
-- Das Endergebnis wird nicht notiert oder fehlerhaft aus den Zwischenergebnissen ermittelt.
-- Teilsummanden/-ergebnisse werden nicht stellengerecht verrechnet oder notiert.
-- Probleme bei Rechenschritten, bei denen ein Stellenwertübergang erforderlich ist; Probleme beim Rechnen mit 0.
-- Bei der Subtraktion: Vermischung von stellenweisem und schrittweisem Rechnen; fehlerhafte Korrektur bei der Hilfsaufgabe; der „Größer-minus-kleiner-Fehler“.
-- Einseitige Nutzung einer bestimmten Strategie über alle Aufgaben hinweg.
+### Aus den Standortbestimmungen
+- Rechenfehler bei der Berechnung der Teilergebnisse (Operationsverständnis nicht ausreichend ausgebildet, Strukturen zwischen Aufgaben können nicht zur Ableitung genutzt werden oder das kleine 1+1 wurde noch nicht automatisiert). [[pkbhsadd 3]]
+- Einzelne Rechenschritte werden vergessen oder nicht konsequent der gewählten Strategie entsprechend umgesetzt (fehlendes inhaltliches Verständnis der Rechenschritte einzelner Strategien). [[pkbhsadd 4]]
+- Das Endergebnis wird nicht notiert oder fehlerhaft aus den Zwischenergebnissen ermittelt. [[pkbhsadd 4]]
+- Teilsummanden/-ergebnisse werden nicht stellengerecht verrechnet oder notiert (Stellenwertübergang noch unklar, Probleme im Stellenwertverständnis). [[pkbhsadd 4]]
+- Probleme bei Rechenschritten, bei denen ein Stellenwertübergang erforderlich ist; Probleme beim Rechnen mit 0 (Probleme bei der Deutung der Null, möglicherweise durch falsche Übertragung der Multiplikation mit Null auf die Addition von Null). [[pkbhsadd 5]]
+- Die Strategie Hilfsaufgabe wird nicht korrekt beschrieben, oder es werden Aufgaben ausgewählt, die sich für sie offensichtlich nicht anbieten (Vorteile der Hilfsaufgabe noch nicht erkannt). [[pkbhsadd 5–6]]
+- Bei der Subtraktion: Vermischung von stellenweisem und schrittweisem Rechnen; fehlende oder fehlerhafte Korrektur bei der Hilfsaufgabe; Probleme bei Teilaufgaben mit negativem Ergebnis (sogenannter „Größer-minus-kleiner-Fehler“). [[pkbhssub 4–6]]
+- Eine Aufgabe kann nur mit einer Strategie gelöst werden; einseitige Nutzung einer bestimmten Strategie über alle Aufgaben hinweg. [[pkbhsadd 6]]
 
 ## Für Kinder
 Beim halbschriftlichen Rechnen zerlegst du eine schwere Aufgabe in **leichte Teilaufgaben**. Schreib dir die Zwischenergebnisse auf.
@@ -86,10 +87,10 @@ Schau dir die Zahlen genau an: Liegt eine Zahl nah an einem glatten Hunderter, h
 
 ## Unterrichtsideen
 ### Aus PIKAS [[pkbhsplanadd 1–4]] [[pkbhsplansub 1–4]]
-- **Rechenstrategien entwickeln:** Die Lehrkraft stellt zwei Aufgaben und sammelt Ideen, diese zu lösen und anschaulich darzustellen; die Kinder geben ihrem Rechenweg einen Namen und tauschen sich in einer Mathekonferenz aus.
-- **Rechenstrategien nachvollziehen und anwenden:** Je Stunde steht eine Strategie (Schrittweise, Stellenweise, Ergänzen, Hilfsaufgabe) im Vordergrund; neben der Notation wird die Darstellung mit Material eingefordert.
-- **Rechenstrategien flexibel einsetzen:** Die Namen der Strategien stehen als Überschriften an der Tafel; darunter werden Aufgaben begründet zugeordnet – zunächst ohne sie auszurechnen.
-- **Strategie eines fiktiven Kindes prüfen:** Die Kinder überprüfen Zuordnung und Begründung und schlagen ggf. eine besser geeignete Strategie vor.
+- **Rechenstrategien entwickeln:** Die Lehrkraft stellt zwei Aufgaben und sammelt Ideen, diese zu lösen und anschaulich darzustellen; sie wählt Aufgaben, die einen geschickten Rechenweg nahelegen (z. B. ein Summand bzw. Minuend oder Subtrahend liegt nah am nächsten Zehner). Die Kinder geben ihrem Rechenweg einen Namen und tauschen sich in einer Mathekonferenz aus, die die Lehrkraft durch gezielte Arbeitsaufträge und Impulse strukturiert („Welche Vor- und Nachteile gibt es für die verschiedenen Rechenwege?“). Vor der Reihe eine Standortbestimmung durchführen und die Eltern über die gewünschte Verwendung verschiedener Rechenwege informieren. [[pkbhsplanadd 1–2]]
+- **Rechenstrategien nachvollziehen und anwenden:** Je Stunde steht eine Strategie (Schrittweise, Stellenweise, Ergänzen, Hilfsaufgabe) im Vordergrund; neben der Notation wird die Darstellung mit Material eingefordert. Die Kinder erklären sich die Strategie gegenseitig und geben sich Rückmeldung; anschließend werden Vor- und Nachteile besprochen. [[pkbhsplanadd 3]] [[pkbhsplansub 3]]
+- **Rechenstrategien flexibel einsetzen:** Die Namen der Strategien stehen als Überschriften an der Tafel; darunter werden Aufgaben begründet zugeordnet – zunächst ohne sie auszurechnen; die Kinder versprachlichen die Aufgabenmerkmale und zeigen sie ggf. am Material. [[pkbhsplanadd 4]]
+- **Strategie eines fiktiven Kindes prüfen:** Die Kinder überprüfen Zuordnung und Begründung und schlagen ggf. eine besser geeignete Strategie vor; in der Reflexion werden vor allem die Aufgaben aufgegriffen, bei denen die Kinder mit der Wahl nicht einverstanden waren. [[pkbhsplanadd 4]]
 - **Standortbestimmung vor der Reihe:** [[mat pkbsobadd:1]] [[mat pkbsobsub:1]] [[mat pkbsobmul:1]] [[mat pkbsobdiv:1]]
 
 ### Weitere Ideen

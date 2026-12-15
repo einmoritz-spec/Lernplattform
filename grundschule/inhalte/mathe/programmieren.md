@@ -85,19 +85,20 @@ Wiederholt sich etwas, kannst du sagen: **„4-mal: vor, rechts drehen.“** Das
 - ★★★ Schreibe eine Faltanleitung für einen Papierflieger so genau, dass ein anderes Kind ihn ohne Hilfe falten kann. => individuell
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkdinfsteck 1]] [[pkdinfstat 41–54]]
-- **Alltagsalgorithmus erstellen**, um einen Zugang mit Alltagsbezug zum Thema zu ermöglichen.
-- **Bee-Bot-Aufgaben:** Rechteck fahren, kürzesten Weg im Programmiercode beschreiben, Code nachvollziehen, Fehler finden.
-- **Muster und Code:** Formenmuster (analog) und Wiederholungsschleifen (digital) vergleichen, z. B. mit der Muster-App.
-- **Faltanleitungen mit Wortspeicher** schreiben und mit Programmiersprache vergleichen.
-- **Würfelgebäude programmieren** mit der Klötzchen-App und den Code mit Schleifen verkürzen.
-- **Diagramme digital erstellen**, dabei Lernhürden ermitteln und diskutieren. Siehe [Daten und Diagramme](#/thema/mathe/daten-diagramme).
+### Aus PIKAS
+- **Alltagsalgorithmus erstellen**, um einen Zugang mit Alltagsbezug zum Thema zu ermöglichen: Wenn Kinder Möglichkeiten erhalten, erste Erfahrungen mit Algorithmen mit ihren Alltagserfahrungen zu verknüpfen, kann dies eine wichtige Grundlage für ein Verständnis formalerer mathematischer und informatischer Algorithmen darstellen. [[pkdinfsteck 1]]
+- **Bee-Bot-Aufgaben:** Rechteck fahren, kürzesten Weg im Programmiercode beschreiben, Code nachvollziehen, Fehler finden; dabei überlegen, welche Schwierigkeiten Kinder haben könnten. [[pkdinfstat 42]]
+- **Muster und Code:** Formenmuster (analog) und Wiederholungsschleifen (digital) vergleichen, z. B. mit der Muster-App [[pkdinfsteck 1]]; ein Muster auf Karopapier zeichnen und in einen Programmcode übertragen, einen Code in ein Muster übersetzen, zu einem Muster zwei verschiedene Programmcodes erstellen. [[pkdinfstat 44]]
+- **Faltanleitungen mit Wortspeicher** schreiben und mit Programmiersprache vergleichen („Welche Begriffe / Satzphrasen werden benötigt?“). [[pkdinfstat 46]]
+- **Würfelgebäude programmieren** mit der Klötzchen-App und den Code mit Schleifen verkürzen. [[pkdinfstat 50]]
+- **Programmierumgebungen und Roboter erproben:** formal reduzierte, blockbasierte Programmierumgebungen (z. B. Ronjas Roboter/Lightbot, Tynker, Scratch Junior, Bee-Bot-App) verdeutlichen grundlegende Konzepte und erleichtern es, die Funktionsweise von Programmen im Alltag nachzuvollziehen; außerdem Ozobot (farbsensorgesteuerter Roboter, der Geschwindigkeits- und Richtungsanweisungen umsetzen kann) und Roboter mit Sensoren, die mit einer Blockprogrammierumgebung programmiert werden. [[pkdinfsteck 1]] [[pkdinfstat 47–54]]
+- **Diagramme digital erstellen**, dabei Lernhürden ermitteln und diskutieren. Siehe [Daten und Diagramme](#/thema/mathe/daten-diagramme). [[pkdinfsteck 1]]
 
-### Aus PIKAS digi: Formenmuster [[pkedform 6]]
+### Aus PIKAS digi: Formenmuster
 - **Einheit 1 – Erfahrungen mit Mustern:** Sequenzen in einer Reihe von geometrischen Formen erkennen, markieren und fortsetzen; die Sequenz einzeln herausarbeiten und aufzeichnen; eigene fortsetzbare Muster entwickeln. Leitfrage: Inwieweit hat das Kind erfasst, dass Muster nicht beliebige Anordnungen von Farben und Formen sind, sondern dass in Mustern wiederholte Strukturen enthalten sind? [[pkedform 4–5]]
-- **Einheit 2 – Erster Einsatz von „Programmiersprache“:** ein Muster Anweisung für Anweisung beschreiben; mit der Kopiervorlage KV01 eine blockbasierte „Programmierumgebung“ ausschneiden und Codeblöcke enaktiv schieben. Partnerarbeit: Ein Kind legt oder zeichnet ein Formenmuster, das andere Kind erstellt den Code und umgekehrt. [[mat pkedformkv:1]]
-- **Schleifen einführen:** „Mache ___ mal { … }“ – alle Anweisungen innerhalb der Schleife werden so oft ausgeführt, wie dies vorgesehen ist. [[pkedform 7]]
-- **Einheit 3 – Abstrahieren:** Stützstrukturen der Blockprogrammierung reduzieren; Codes durch Schleifen vereinfachen oder Schleifen verschachteln (natürliche Differenzierung). [[pkedform 7]]
+- **Einheit 2 – Erster Einsatz von „Programmiersprache“:** ein Muster Anweisung für Anweisung beschreiben – zunächst einfarbige Formen, von links nach rechts gebaut, jedes Element als Anweisung in einer eigenen Zeile; Fachbegriffe wie „die Anweisung“ im Wortspeicher verankern [[pkedform 5–6]]; mit der Kopiervorlage KV01 eine blockbasierte „Programmierumgebung“ ausschneiden und Codeblöcke enaktiv schieben. Partnerarbeit: Ein Kind legt oder zeichnet ein Formenmuster, das andere Kind erstellt den Code und umgekehrt. [[mat pkedformkv:1]]
+- **Schleifen einführen:** „Mache ___ mal { … }“ – alle Anweisungen innerhalb der Schleife werden so oft ausgeführt, wie dies vorgesehen ist. Dafür braucht es im Wesentlichen zweierlei Teilkompetenzen: erkennen, welcher Teil des Musters sich wiederholt (die Sequenz erkennen), und diese Sequenz präzise als Block aus Anweisungen übertragen; zudem die Kontrollstruktur „Schleife“ verstehen und einsetzen. [[pkedform 7]]
+- **Einheit 3 – Abstrahieren:** Stützstrukturen der Blockprogrammierung reduzieren; Codes durch Schleifen vereinfachen oder Schleifen verschachteln (natürliche Differenzierung). Ausblick: blockbasierte Programmierung in Scratch Jr. (App) oder Scratch (webbasiert), zum Steuern von Robotern wie MBot oder Ozobot; blockbasierte textorientierte Programmierung in der App Klötzchen. [[pkedform 7–8]]
 - **Algorithmen im Schulalltag:** Viele tägliche Rituale lassen sich in Form von Anweisungen, Anweisungsblöcken und Schleifen darstellen – Programmcodes zu Situationen im Schulalltag erstellen lassen. [[pkedform 7]]
 - **Wortspeicher** mit geometrischen Begriffen und Begriffen wie Sequenz, Anweisung, Block, Schleife. [[pkedform 8]]
 

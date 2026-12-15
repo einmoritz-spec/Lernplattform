@@ -32,7 +32,13 @@ Beispiel **984 : 8** (Sprechweise aus dem Mahiko-Material):
 
 > „Ich beginne mit der größten Stelle (ganz links). 8 passt 1-mal in die 9. Schreibe 1. 1 · 8 = 8, schreibe 8. 9 – 8 = 1, schreibe 1. 8 Zehner dazu. 8 passt 2-mal in die 18. Schreibe 2. 2 · 8 = 16, schreibe 16. 18 – 16 = 2, schreibe 2. 4 Einer dazu. 8 passt 3-mal in die 24. Schreibe 3. 3 · 8 = 24, schreibe 24. 24 – 24 = 0, schreibe 0.“
 
-Bei manchen Aufgaben ist die erste Ziffer der ersten Stelle des Dividenden nicht durch den Divisor teilbar, da diese kleiner ist (2257 : 7). In diesem Fall muss daher direkt im ersten Schritt entbündelt und die Ziffer der nächst kleineren Stelle dazu genommen werden: „7 passt 0-mal in die 2, also nehme ich die Hunderter dazu.“ Bei zunehmender Sicherheit können die Hilfestellungen (Stellenwerte und Pfeile) auch weggelassen werden. Abschließend kann als **Probe** schriftlich multipliziert werden. Die Umkehraufgabe der Divisionsaufgabe dient der Kontrolle, ob die schriftliche Division korrekt ausgeführt wurde. [[mat pkemhdiv2:1]]
+Zu Beginn kann es hilfreich sein, die Stellenwerte (T H Z E) und Pfeile zur Orientierung zu notieren. [[pkemhdiv2 1]]
+
+Division mit Rest, **2257 : 7** = 322 Rest 3:
+
+> „Ich beginne mit der größten Stelle (ganz links). 7 passt 0-mal in die 2, also nehme ich die Hunderter dazu. 7 passt 3-mal in die 21. Schreibe 3. 3 · 7 = 21, schreibe 21. 22 – 21 = 1, schreibe 1. 5 Zehner dazu. 7 passt 2-mal in die 15. Schreibe 2. 2 · 7 = 14, schreibe 14. 15 – 14 = 1, schreibe 1. 7 Einer dazu. 7 passt 2-mal in die 17. Schreibe 2. 2 · 7 = 14, schreibe 14. 17 – 14 = 3, schreibe 3. 3 bleiben übrig. Schreibe Rest 3.“
+
+Bei manchen Aufgaben ist die erste Ziffer der ersten Stelle des Dividenden nicht durch den Divisor teilbar, da diese kleiner ist (2257 : 7). In diesem Fall muss daher direkt im ersten Schritt entbündelt und die Ziffer der nächst kleineren Stelle dazu genommen werden: „7 passt 0-mal in die 2, also nehme ich die Hunderter dazu.“ Bei zunehmender Sicherheit können die Hilfestellungen (Stellenwerte und Pfeile) auch weggelassen werden. Abschließend kann als **Probe** schriftlich multipliziert werden. Die Umkehraufgabe der Divisionsaufgabe dient der Kontrolle, ob die schriftliche Division korrekt ausgeführt wurde („Vergleiche die schriftliche Rechnung und die Probe. Was fällt auf?“). Impulse bei kleinerer erster Stelle: „Wie musst du vorgehen, wenn die 7 nicht in die erste Stelle passt?“ „Warum musst du hier direkt die ersten beiden Stellen teilen?“ [[mat pkemhdiv2:1]] [[pkemhdiv2 2–3]]
 
 ### Nullen im Dividenden und im Ergebnis [[pkemhdiv3 1–3]]
 Dem Kind soll bewusst werden, dass die Rechnung noch nicht beendet ist, wenn die vorletzte Ziffer des Dividenden ausgerechnet wurde – auch wenn die Division genau aufging und nun „nur“ noch eine Null an der Einerstelle steht (8760 : 4 = 2190: die 4 passt 0-mal in 0 Einer, also wird eine 0 bei den Einern im Ergebnis notiert). Nullen an anderen Stellen im Dividenden müssen – wie alle anderen Ziffern bei der schriftlichen Division – mitgerechnet bzw. heruntergeholt werden (2002 : 7 = 286). Treten innerhalb der Rechnung Ziffern auf, die 0-mal durch den Divisor teilbar sind (12246 : 6 = 2041), lassen Kinder die Null, die dabei im Ergebnis an der passenden Stelle notiert werden muss, häufig weg. [[mat pkemhdiv3:1]]
@@ -103,7 +109,7 @@ Passt der Divisor gar nicht hinein, schreibst du eine **0** ins Ergebnis.
 ### Aus Mahiko [[pkemhdiv1 1–6]] [[pkemhdiv4 1]]
 - **Schrittweises und schriftliches Dividieren vergleichen:** Timo rechnet 852 : 3 schrittweise (600 : 3, 240 : 3, 12 : 3), Aiko schriftlich. „Was ist bei Timos und Aikos Rechnung gleich? Was ist verschieden?“ „Wo findest du Timos Rechenschritte in Aikos Rechnung wieder?“ „Was rechnet Aiko statt 600 : 3 = 200? Warum geht das auch?“ Danach 5368 : 4 und 7499 : 6 (mit Rest): Wo ist der Rest in beiden Rechnungen genau wiederzufinden? [[mat pkemhdiv1:1]]
 - **Vielfachenliste:** Für einen ersten Zugang kann es dem Kind helfen, wenn es sich eine Vielfachenliste (z. B. 0 · 7 = 0, 1 · 7 = 7, 2 · 7 = 14, 3 · 7 = 21, …) anfertigt. Zeigt es mit zunehmender Geläufigkeit immer noch häufig Schwierigkeiten mit dem 1 · 1 bzw. 1 : 1, ist das keine Dauerlösung – dann zuerst das 1 · 1 bzw. 1 : 1 wiederholen. [[pkemhdiv2 3]]
-- **Finde den Fehler:** Kinderrechnungen mit typischen Fehlern untersuchen: „Wo hat sich dieses Kind vertan?“ „Welchen Tipp würdest du ihm geben?“ [[mat pkemhdiv4:1]]
+- **Finde den Fehler:** Kinderrechnungen mit typischen Fehlern untersuchen: „Wo hat sich dieses Kind vertan?“ „Welchen Tipp würdest du ihm geben?“ Findet das Kind keine Fehler: „Überprüfe Schritt für Schritt (Sprich die Rechenschritte laut mit).“ „Hat dieses Kind die Teilergebnisse richtig notiert?“ „Wurden alle Ergebnisse der Teilrechnungen notiert?“ Evtl. hilft es, die Stellenwerte (T H Z E) über den Dividenden und das Ergebnis zu schreiben. [[mat pkemhdiv4:1]] [[pkemhdiv4 1]]
 
 ### Aus KIRA: Aufgabenblatt „Schriftliche Division“ [[kirsd 1–8]]
 Das Blatt von KIRA (Kinder rechnen anders, TU Dortmund) liegt in zwei Fassungen vor (S. 1–4 und S. 5–8) – mit denselben Aufgaben in anderer Reihenfolge. Es eignet sich zur Diagnose, weil neben dem Rechnen auch Erklären, Fehlersuche und die Wahl des Rechenwegs verlangt werden: [[mat kirsd:1]] [[mat kirsd:2]]
@@ -120,7 +126,7 @@ Das Blatt enthält keine Lösungen und keine Hinweise zur Auswertung. Was die Au
 ### Weitere Ideen
 - **Teilen mit Geld:** 846 € (Scheine und Münzen) auf 3 Personen aufteilen; Hunderter müssen gewechselt werden. [[ohne Beleg]]
 - **Verteilen mit Dienes-Material:** Hunderter, Zehner, Einer auf Gruppen verteilen und entbündeln. [[ohne Beleg]]
-- **Verfahren vergleichen:** Dieselbe Aufgabe schrittweise und schriftlich lösen; die Teilrechnungen einander zuordnen. [[pkbsmdm 6]]
+- **Verfahren vergleichen:** Dieselbe Aufgabe schrittweise und schriftlich lösen; die Teilrechnungen einander zuordnen (624 : 4: 600 : 4 = 150, 20 : 4 = 5, 4 : 4 = 1, zusammen 156). Die Zerlegung des Dividenden kann beim halbschriftlichen Rechnen frei gewählt werden, beim schriftlichen Verfahren sind die Teildividenden durch das systematische Vorgehen vorgegeben. [[pkbsmdm 6]]
 - **Probe-Partner:** Ein Kind dividiert, das andere prüft mit der Malaufgabe. [[ohne Beleg]]
 
 ## Spiele und Methoden

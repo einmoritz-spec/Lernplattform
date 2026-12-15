@@ -54,10 +54,11 @@ Verdoppeln und Halbieren sind besondere Zerlegungen in zwei gleiche Teile; nur g
 > Systematisch vorgehen lohnt sich: 0 + 7, 1 + 6, 2 + 5 … So findet man alle Zerlegungen und sieht ein Muster.
 
 ## Typische Fehler
-### Aus der Standortbestimmung [[pkazzh 1, 3–4]]
-- Es werden keine weiteren möglichen Zahlzerlegungen einer Zahl gefunden – das Teil-Ganzes-Verständnis ist noch nicht gesichert oder Zerlegungsstrategien sind noch nicht automatisiert.
-- Zerlegungen mit der Zahl 0 als eine Teilmenge werden nicht berücksichtigt bzw. es bestehen Schwierigkeiten, wenn eine Teilmenge 0 ist und die zweite Teilmenge bestimmt werden soll.
-- Lange Bearbeitungszeit, zusätzliche Notizen wie Plättchen über der Abdeckung eingezeichnet, Teilmengen werden zählend bestimmt – Strukturen des Zwanzigerfeldes werden nicht zur Anzahlbestimmung genutzt.
+### Aus der Standortbestimmung
+- Es werden keine weiteren möglichen Zahlzerlegungen einer Zahl gefunden – das Teil-Ganzes-Verständnis ist noch nicht gesichert oder Zerlegungsstrategien sind noch nicht automatisiert. [[pkazzh 3]]
+- Schwierigkeiten bei Zerlegungen der 5/10/15 (Teil-Ganzes-Verständnis noch nicht gesichert). [[pkazzh 4]]
+- Zerlegungen mit der Zahl 0 als eine Teilmenge werden nicht berücksichtigt bzw. es bestehen Schwierigkeiten, wenn eine Teilmenge 0 ist und die zweite Teilmenge bestimmt werden soll. [[pkazzh 4]]
+- Lange Bearbeitungszeit, zusätzliche Notizen wie Plättchen über der Abdeckung eingezeichnet, Teilmengen werden zählend bestimmt – Strukturen des Zwanzigerfeldes werden nicht zur Anzahlbestimmung genutzt. [[pkazzh 5]]
 
 ### Weitere
 - Tauschaufgaben werden nicht als zusammengehörig erkannt. [[ohne Beleg]]
@@ -86,9 +87,11 @@ Die Zerlegungen der **10** sind besonders wichtig: 1 und 9, 2 und 8, 3 und 7, 4 
 - ★★★ Paul legt 10 Wendeplättchen. Es sind 2 mehr rot als blau. Wie viele sind rot? => 6 rot, 4 blau
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkazz 2–5, 10–13]] [[pkarsv 23, 37]] [[pkazzh 3–4]] [[pkaw20zz 1]]
+### Aus PIKAS [[pkazz 3, 5, 10–13]] [[pkarsv 23, 37]] [[pkazzh 3–4]] [[pkaw20zz 1]]
 - **Ausgangsaufgabe:** „Finde (geschickt) verschiedene Möglichkeiten, die Zahl ___ zu zerlegen.“
 - **Freies Experimentieren mit Alltagsgegenständen:** „Wie kann man diese Menge (Holzwürfel, Muscheln, o. ä.) in zwei Mengen aufteilen?“ „Nimm dir 8 Plättchen und lege sie in zwei Portionen auf den Tisch.“
+- **Materialgestützt und sprachlich begleitet zerlegen:** Voraussetzungen sind ein kardinales Zahlverständnis und die Klärung des Begriffs „Zerlegung“; die Gesamtanzahl bleibt bestehen, nur die Aufteilung variiert. Steckwürfelstangen zerlegen, Wendeplättchen umdrehen, Stift an einer Zehnerreihe verschieben, Kugeln an der Kugelkette verschieben; Mathesprache handlungsbegleitend verwenden („Ich zerlege 8 in 5 und 3.“). [[pkazz 2]]
+- **Gegensinnige Veränderung entdecken:** Beim schrittweisen Umdrehen von Wendeplättchen nimmt die Anzahl der roten Plättchen ab und die der blauen entsprechend zu, während die Gesamtmenge gleich bleibt („Der erste Summand wird um eins kleiner und der zweite Summand wird um eins größer.“); Zerlegungen ordnen und systematisch im Zerlegungshaus dokumentieren. [[pkazz 4]]
 - **Zahl unter dem Tuch:** „Wie viele Holzwürfel sind noch unter dem Tuch?“, „Was verändert sich, wenn ich noch einen Würfel unter dem Tuch hervorhole?“
 - **Zerlegungshäuser:** Das Zerlegungshaus und die benötigten Kärtchen mit den Punktefeldern liegen vor den Lernenden auf dem Tisch. Sie legen die zusammengehörigen Kärtchen sortiert in das Haus. Verschiedene Zahlenhäuser können miteinander verglichen werden, z. B. unter der Frage, warum sie unterschiedlich viele Etagen haben.
 - **Zahlenkarten und Zerlegungskarten zuordnen:** als Spiel Paare finden, Domino, Passt/Passt nicht; Begründung einfordern, warum die Karten zusammenpassen.
