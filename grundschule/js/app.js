@@ -197,22 +197,24 @@ function zeigeStart() {
   $("#suchStart").onclick = sucheAuf;
 }
 
-/* Einstieg zum Arbeitsblatt-Editor auf der Startseite */
+/* Einstieg zum Arbeitsblatt-Editor auf der Startseite: flache Leiste – neu (leer oder je Klasse), Vorlagen, Meine Blätter, zuletzt bearbeitete Blätter */
 function blattStart() {
   if (!window.ABSpeicher) return "";
   const docs = ABSpeicher.liste(), akt = ABSpeicher.aktuell();
-  const n = akt?.bs?.length || 0, datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short" }) : "";
-  const zuletzt = docs.filter(d => d.bs?.length && d.id !== akt?.id).sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, n ? 2 : 3);
-  const zeile = (d, aktiv) => `<a href="#/arbeitsblatt/${d.id}" class="${aktiv ? "aktiv" : ""}"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/></svg><span><b>${esc(d.name || "Arbeitsblatt")}</b><small>${[d.s?.klasse ? "Klasse " + d.s.klasse : "", d.bs.length + (d.bs.length === 1 ? " Aufgabe" : " Aufgaben"), datum(d.geaendert)].filter(Boolean).join(" · ")}</small></span>${aktiv ? "<em>Offen</em>" : ""}</a>`;
-  const liste = [...(n ? [zeile(akt, true)] : []), ...zuletzt.map(d => zeile(d, false))];
-  return `<section class="ab-start">
-    <a class="ab-start-bild" href="#/arbeitsblatt/neu" aria-label="Neues Arbeitsblatt"><img src="bilder/start-arbeitsblatt.svg" alt=""></a>
-    <div class="ab-start-text"><h2>Arbeitsblätter</h2><p>Aufgaben zusammenstellen und als PDF oder Word ausgeben.</p>
+  const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short" }) : "";
+  const zuletzt = docs.filter(d => d.bs?.length).sort((a, b) => (b.id === akt?.id) - (a.id === akt?.id) || (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, 4);
+  const ic = d => `<svg viewBox="0 0 24 24"><path d="${d}"/></svg>`;
+  const zeile = d => `<a href="#/arbeitsblatt/${d.id}" class="${d.id === akt?.id ? "aktiv" : ""}">${ic("M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h6")}<span><b>${esc(d.name || "Arbeitsblatt")}</b><small>${[d.s?.klasse ? "Kl. " + d.s.klasse : "", d.bs.length + (d.bs.length === 1 ? " Aufgabe" : " Aufgaben"), datum(d.geaendert)].filter(Boolean).join(" · ")}</small></span></a>`;
+  return `<section class="ab-start${zuletzt.length ? "" : " ohne-liste"}">
+    <a class="ab-start-bild" href="#/arbeitsblatt/neu/leer" aria-label="Neues Arbeitsblatt"><img src="bilder/start-arbeitsblatt.svg" alt=""></a>
+    <div class="ab-start-text"><h2>Arbeitsblätter</h2>
       <div class="ab-start-knoepfe">
-        <a class="ab-start-knopf haupt" href="#/arbeitsblatt/neu"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Neues Blatt</a>
-        <a class="ab-start-knopf" href="#/arbeitsblatt/alle"><svg viewBox="0 0 24 24"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg>Meine Blätter${docs.length ? `<span>${docs.length}</span>` : ""}</a>
+        <a class="ab-start-knopf haupt" href="#/arbeitsblatt/neu/leer">${ic("M12 5v14M5 12h14")}Neues Blatt</a>
+        <div class="ab-start-kl" data-tip="Neues Blatt für eine Klasse"><small>Klasse</small>${[1, 2, 3, 4].map(k => `<a href="#/arbeitsblatt/neu/k${k}" aria-label="Neues Blatt für Klasse ${k}">${k}</a>`).join("")}</div>
+        <a class="ab-start-knopf" href="#/arbeitsblatt/neu">${ic("M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z")}Vorlagen</a>
+        <a class="ab-start-knopf" href="#/arbeitsblatt/alle">${ic("M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z")}Meine Blätter${docs.length ? `<span>${docs.length}</span>` : ""}</a>
       </div></div>
-    ${liste.length ? `<div class="ab-start-liste"><h4>${n ? "Weiterbearbeiten" : "Zuletzt bearbeitet"}</h4>${liste.join("")}</div>` : ""}
+    ${zuletzt.length ? `<div class="ab-start-liste"><h4>Zuletzt bearbeitet</h4><div class="ab-start-raster">${zuletzt.map(zeile).join("")}</div></div>` : ""}
   </section>`;
 }
 
