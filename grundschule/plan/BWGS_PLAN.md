@@ -34,45 +34,45 @@ Kein Seitenbild, kein Ausschnitt. Jede Aufgabe eines Duden-Blatts wird mit dem *
 
 Stand 14.12.2026 (ersetzt den früheren Entwurf mit eigenem Eintrag „Duden Deutsch“): **kein eigener Eintrag in der Fächerleiste.** Die Blätter stehen beim Fach **Deutsch** im passenden Bereich – hinter **einer** Zeile „Arbeitsblätter“ je Bereich (Sammlung wie „Textaufgaben“ in Mathe). Die Liste der Baustein-Typen bleibt dadurch so schlank wie jetzt; die Quelle steht nur im Untertitel des Pop-ups („… · Duden“).
 
-- [ ] **Neue Sammlungsart „Arbeitsblätter“** (`ab:deutsch/<Bereich>` in `js/blatt/sammlungen.js`): fertige Blätter aus mehreren Bausteinen. Zeile im Bereich: Stapel-Symbol, „Arbeitsblätter“, Klassen klein und grau, Themen in der Unterzeile, Anzahl der Blätter.
-- [ ] **Bereich je Blatt** = Duden-Kapitel, abgebildet auf die vorhandenen Bereiche in `UNTER.deutsch`: *Sprache untersuchen · Rechtschreiben · Texte schreiben · Lesen*; Blätter zum Lesen- und Schreibenlernen (Laute, Anlaute, Silben; Kl. 1/2) → *Lesen und Schreiben lernen*. Kein neuer Bereich.
-- [ ] **Im Pop-up:** eine Karte je **Blatt** (echte Vorschau des zusammengesetzten Blatts, Name = Duden-Titel, Klasse klein dahinter). Chips = Unterthemen des Bereichs (z. B. Nomen, Verben, Adjektive, Satzglieder; Großschreibung, s-Laute, Wörterbuch …). **Klassen-Umschalter** (1/2 · 3 · 4), die Klasse des Blatts ist vorgewählt; die Suche findet immer alle Klassen und durchsucht auch die Aufgabenstellungen.
-- [ ] **Einzelne Aufgaben:** Umschalter „Blätter | Einzelne Aufgaben“ im Pop-up (wie „Einzeln | Ganze Seiten“ bei den Textaufgaben). Kein Untermenü in der Liste.
-- [ ] Mehrfachauswahl wie überall; ein ganzes Blatt (oder mehrere) einfügen ist **ein** Rückgängig-Schritt (Strg+Z).
-- [ ] **Tests** („Überprüfe dein Wissen“): die einzelnen Testaufgaben mit der Marke „Test“ in der Sammlung ihres Bereichs (wie „Bist du fit?“ bei den Textaufgaben); die ganzen Tests zusätzlich unter **Bewerten** als Sammlung „Tests“ (Gruppe „Deutsch“).
-- [ ] **Merkblätter** (Wortarten, Fachbegriffe, Satzglieder) → Sammlung in *Sprache untersuchen*, Gruppe „Merkblätter“. **Lerntagebuch, Wochenplan, Übungsliste, Urkunde** → Fächerleiste „Klasse“, Bereich „Lernen planen“.
-- [ ] Baustein-Browser, Suche in der Liste (Trefferzahl an der Zeile, Pop-up öffnet gefiltert), Favoriten/Zuletzt, „+“ auf dem Blatt: laufen über `bibDaten()`/`sammlRec()` automatisch mit – prüfen, nicht neu bauen.
-- [ ] **Keine** Duden-Vorlagen unter „Neu“ und keine Duden-Einträge in den Untermenüs der normalen Deutsch-Bausteine.
-- [ ] Themenseiten: Die Blätter erscheinen über `AB.themenBausteine` automatisch im vorhandenen Arbeitsblatt-Vorschlag des passenden Deutsch-Themas (Zuordnung s. Tabelle, Spalte „Thema“). Keine weiteren Portal-Abschnitte. **Achtung:** `AB.themenBausteine` darf dafür keine neuen Zwischentitel/Fächer in der Bausteinliste erzeugen (nur Themenseiten).
+- [x] **Neue Sammlungsart „Arbeitsblätter“** (`ab:deutsch/<Bereich>` in `js/blatt/sammlungen.js`): fertige Blätter aus mehreren Bausteinen. Zeile im Bereich: Stapel-Symbol, „Arbeitsblätter“, Klassen klein und grau, Themen in der Unterzeile, Anzahl der Blätter.
+- [x] **Bereich je Blatt** = Duden-Kapitel, abgebildet auf die vorhandenen Bereiche in `UNTER.deutsch`: *Sprache untersuchen · Rechtschreiben · Texte schreiben · Lesen*; Blätter zum Lesen- und Schreibenlernen (Laute, Anlaute, Silben; Kl. 1/2) → *Lesen und Schreiben lernen*. Kein neuer Bereich.
+- [x] **Im Pop-up:** eine Karte je **Blatt** (echte Vorschau des zusammengesetzten Blatts, Name = Duden-Titel, Klasse klein dahinter). Chips = Unterthemen des Bereichs (z. B. Nomen, Verben, Adjektive, Satzglieder; Großschreibung, s-Laute, Wörterbuch …). **Klassen-Umschalter** (1/2 · 3 · 4), die Klasse des Blatts ist vorgewählt; die Suche findet immer alle Klassen und durchsucht auch die Aufgabenstellungen.
+- [x] **Einzelne Aufgaben:** Umschalter „Blätter | Einzelne Aufgaben“ im Pop-up (wie „Einzeln | Ganze Seiten“ bei den Textaufgaben). Kein Untermenü in der Liste.
+- [x] Mehrfachauswahl wie überall; ein ganzes Blatt (oder mehrere) einfügen ist **ein** Rückgängig-Schritt (Strg+Z).
+- [x] **Tests** („Überprüfe dein Wissen“): die einzelnen Testaufgaben mit der Marke „Test“ in der Sammlung ihres Bereichs (wie „Bist du fit?“ bei den Textaufgaben); die ganzen Tests zusätzlich unter **Bewerten** als Sammlung „Tests“ (Gruppe „Deutsch“).
+- [x] **Merkblätter** (Wortarten, Fachbegriffe, Satzglieder) → Sammlung in *Sprache untersuchen*, Gruppe „Merkblätter“. **Lerntagebuch, Wochenplan, Übungsliste, Urkunde** → Fächerleiste „Klasse“, Bereich „Lernen planen“.
+- [x] Baustein-Browser, Suche in der Liste (Trefferzahl an der Zeile, Pop-up öffnet gefiltert), Favoriten/Zuletzt, „+“ auf dem Blatt: laufen über `bibDaten()`/`sammlRec()` automatisch mit – prüfen, nicht neu bauen.
+- [x] **Keine** Duden-Vorlagen unter „Neu“ und keine Duden-Einträge in den Untermenüs der normalen Deutsch-Bausteine.
+- [x] Themenseiten: Die Blätter erscheinen (umgesetzt direkt in `vorschlaege.js` als Karte mit allen Bausteinen eines Blatts, höchstens 6 je Thema – nicht über `AB.themenBausteine`, damit keine Fächer in der Liste entstehen) automatisch im vorhandenen Arbeitsblatt-Vorschlag des passenden Deutsch-Themas (Zuordnung s. Tabelle, Spalte „Thema“). Keine weiteren Portal-Abschnitte. **Achtung:** `AB.themenBausteine` darf dafür keine neuen Zwischentitel/Fächer in der Bausteinliste erzeugen (nur Themenseiten).
 
 ## Etappe A – Grundlage
 
-- [ ] **A1 Datenformat und Dateien:** Je Bereich eine Datei `js/blatt/bwgs/<bereich>.js`, registriert über `AB.bwgsBlatt({ nr, titel, klasse, thema, bereich, gruppe, aufgaben: [{ name, typ, d }] })`. `bereich` = Name aus `UNTER.deutsch`, `gruppe` = Unterthema (Chip im Pop-up), `klasse` = "1/2" | "3" | "4", `d` = normale Bausteindaten (inkl. `anw`). In `BLATT_SKRIPTE`/`EDITOR_SKRIPTE` (`js/app.js`) vor `sammlungen` eintragen.
-- [ ] **A2 Sammlung „Arbeitsblätter“** in `sammlungen.js` und im Auswahl-Pop-up (`sammlungPopup` in `editor.js`) – nur diese Erweiterungen, der Rest ist vorhanden:
+- [x] **A1 Datenformat und Dateien:** Je Bereich eine Datei `js/blatt/bwgs/<bereich>.js`, registriert über `AB.bwgsBlatt({ nr, titel, klasse, thema, bereich, gruppe, aufgaben: [{ name, typ, d }] })`. `bereich` = Name aus `UNTER.deutsch`, `gruppe` = Unterthema (Chip im Pop-up), `klasse` = "1/2" | "3" | "4", `d` = normale Bausteindaten (inkl. `anw`). In `BLATT_SKRIPTE`/`EDITOR_SKRIPTE` (`js/app.js`) vor `sammlungen` eintragen.
+- [x] **A2 Sammlung „Arbeitsblätter“** in `sammlungen.js` und im Auswahl-Pop-up (`sammlungPopup` in `editor.js`) – nur diese Erweiterungen, der Rest ist vorhanden:
   - Eintrag mit **mehreren Bausteinen**: `item.bs = [{ typ, d }, …]` neben dem bisherigen `item.typ/item.d`; Einfügen setzt alle nacheinander ein (ein Rückgängig-Schritt). Ist das Blatt leer, übernimmt es den Duden-Titel.
   - **Vorschau** eines solchen Eintrags: die Bausteine untereinander gerendert (Hilfsfunktion neben `vorschauSvg`), im Pop-up und auf der Browser-Karte.
   - **Klasse je Eintrag** (`item.kl`, bisher nur je Gruppe): Klassen-Umschalter und Vorwahl darauf umstellen; „1/2“ passt zu Blattklasse 1 und 2. (Der Umschalter ist eingebaut, aber bisher ungetestet – hier erstmals mit echten Daten prüfen.)
   - Zweite Ansicht „Einzelne Aufgaben“ (jede Aufgabe ein Eintrag, Unterzeile = Blatt-Titel).
   - Die Zusammenführen-Regel des Editors (gleicher Baustein nebeneinander) beim Einfügen eines Blatts **nicht** auslösen – jede Aufgabe bleibt eigener Baustein mit eigener Nummer.
-- [ ] **A3 Bilder ausschneiden:** `tools/fachbuch/bild_holen.py --liste` bzw. `pdfimages` auf die Einzel-PDFs; nur Illustrationen, die eine Aufgabe tragen (Wortbilder, Bildergeschichten-Bilder, Szenenbilder). Sauber ohne Rahmen, Text, Hintergrundreste; WebP nach `bilder/deutsch/bwgs/`, Dateiname = das Wort bzw. `bg-<blatt>-<n>` (Bildergeschichten). Keine Eule (Maskottchen), keine Deko. Kontaktbogen ansehen, bevor sie eingebaut werden.
-- [ ] **A4 Bildsätze:** Wortbilder zusätzlich als Bildsätze für „Bild und Wort“, „Anlautbilder“ und Memory registrieren (`AB.bildsatz`, Gruppe „Duden: …“, z. B. Lebensmittel (1), Tiere im Meer (6), Pf-Wörter (34), ks-Wörter (40), Anlaute b/p d/t g/k (36)) – so sind sie auch mit allen anderen Formaten nutzbar. In die Galerie aufnehmen.
-- [ ] **A5 Übersetzung:** Alle Duden-Aufgabenstellungen in `sprachen-neu*.js` (alle 12 Sprachen) eintragen. `tools/sprachen_pruefen.py` muss vor jedem Push grün sein.
+- [x] **A3 Bilder ausschneiden:** `tools/fachbuch/bild_holen.py --liste` bzw. `pdfimages` auf die Einzel-PDFs; nur Illustrationen, die eine Aufgabe tragen (Wortbilder, Bildergeschichten-Bilder, Szenenbilder). Sauber ohne Rahmen, Text, Hintergrundreste; WebP nach `bilder/deutsch/bwgs/`, Dateiname = das Wort bzw. `bg-<blatt>-<n>` (Bildergeschichten). Keine Eule (Maskottchen), keine Deko. Kontaktbogen ansehen, bevor sie eingebaut werden.
+- [x] **A4 Bildsätze:** Wortbilder zusätzlich als Bildsätze für „Bild und Wort“, „Anlautbilder“ und Memory registrieren (`AB.bildsatz`, Gruppe „Duden: …“, z. B. Lebensmittel (1), Tiere im Meer (6), Pf-Wörter (34), ks-Wörter (40), Anlaute b/p d/t g/k (36)) – so sind sie auch mit allen anderen Formaten nutzbar. In die Galerie aufnehmen.
+- [x] **A5 Übersetzung:** Alle Duden-Aufgabenstellungen in `sprachen-neu*.js` (alle 12 Sprachen) eintragen. `tools/sprachen_pruefen.py` muss vor jedem Push grün sein.
 
 ## Etappe B – Fehlende Formate (nur diese)
 
 Gebaut wird nur, was im Duden mehrfach vorkommt und im Editor fehlt. Alle mit eigenen Inhalten, Zufall aus `js/blatt/woerter/` wo sinnvoll, Lösung automatisch, „Erstes als Beispiel ausfüllen“, Lesehilfe, Übersetzung, Word/PDF, Einordnung in `UNTER.deutsch`.
 
-- [ ] **B1 Wörterschlange** (`woerterschlange`, Rechtschreiben; Blätter 23, 24, 26, 40, 44, 81, 82, Test): Text/Wortliste ohne Leerzeichen. Modi *Wörter trennen*, *Satz richtig aufschreiben*, *Großbuchstaben-Text* (richtig groß/klein abschreiben), *alles klein*. Form: Zeile · Schlange (Band mit Bögen) · Spirale. Lösung: rote Trennstriche bzw. richtiger Text.
-- [ ] **B2 Wortbausteine** (`wortbausteine`, Sprache untersuchen; 4, 5, 15, 16, 43, 44, 45): Modi *Bausteinkasten* (Vorsilben/Stämme/Endungen → Wörter bilden), *Endung anhängen* (-ung/-heit/-keit/-nis mit Artikel; -ig/-lich/-isch/-bar), *Wortstamm markieren*, *Zusammensetzen* (Nomen + Adjektiv: zuckersüß), *Vorsilben-Tabelle*. **Gültige Wörter nur aus einer geprüften Liste** `woerter/wortbildung.js`; bei eigenen Eingaben gibt man die Lösungen mit an. Nie ein Unsinnswort in der Lösung.
-- [ ] **B3 Geheimschrift** (`geheimschrift`, Lesen; 32, 77, 78): Vokale → Zeichen, Zahlen-ABC, Verschiebung, Spiegelschrift, rückwärts; Schlüssel ein/aus; eigener Satz; Lösung = Klartext. Später vom Escape-Plan mitgenutzt.
-- [ ] **B4 Buchstaben** (`buchstaben`, Rechtschreiben; 2, 25, 29, 30, 31, 32, 35, 38, 78): Modi *Einsetzen* (Lücken im Wort, Auswahl über dem Text: ä/e, äu/eu, b/p, d/t, g/k, s/ss/ß, z/tz, k/ck, i/ie, V/F, frei), *Laut tauschen* (Hase → Hose; Lösung = alle gültigen Wörter aus Liste), *Markieren* (Doppellaute, Umlaute, Doppelkonsonanten, Sp/St im Text umranden/unterstreichen; Lösung farbig). Vorher prüfen, ob `lueckentext` Lücken im Wort schon kann – dann *Einsetzen* dort als Modus.
-- [ ] **B5 Kästchenwörter** (`umrisse`, Rechtschreiben; 41): Wortumrisse (Ober-/Mittel-/Unterlänge je Buchstabe in Grundschrift), optional Wortspeicher/Bild; Lösung = Wörter in den Kästchen.
+- [x] **B1 Wörterschlange** (`woerterschlange`, Rechtschreiben; Blätter 23, 24, 26, 40, 44, 81, 82, Test): Text/Wortliste ohne Leerzeichen. Modi *Wörter trennen*, *Satz richtig aufschreiben*, *Großbuchstaben-Text* (richtig groß/klein abschreiben), *alles klein*. Form: Zeile · Schlange (Band mit Bögen) · Spirale. Lösung: rote Trennstriche bzw. richtiger Text.
+- [x] **B2 Wortbausteine** (`wortbausteine`, Sprache untersuchen; 4, 5, 15, 16, 43, 44, 45): Modi *Bausteinkasten* (Vorsilben/Stämme/Endungen → Wörter bilden), *Endung anhängen* (-ung/-heit/-keit/-nis mit Artikel; -ig/-lich/-isch/-bar), *Wortstamm markieren*, *Zusammensetzen* (Nomen + Adjektiv: zuckersüß), *Vorsilben-Tabelle*. **Gültige Wörter nur aus einer geprüften Liste** `woerter/wortbildung.js`; bei eigenen Eingaben gibt man die Lösungen mit an. Nie ein Unsinnswort in der Lösung.
+- [x] **B3 Geheimschrift** (`geheimschrift`, Lesen; 32, 77, 78): Vokale → Zeichen, Zahlen-ABC, Verschiebung, Spiegelschrift, rückwärts; Schlüssel ein/aus; eigener Satz; Lösung = Klartext. Später vom Escape-Plan mitgenutzt.
+- [x] **B4 Buchstaben** (`buchstaben`, Rechtschreiben; 2, 25, 29, 30, 31, 32, 35, 38, 78): Modi *Einsetzen* (Lücken im Wort, Auswahl über dem Text: ä/e, äu/eu, b/p, d/t, g/k, s/ss/ß, z/tz, k/ck, i/ie, V/F, frei), *Laut tauschen* (Hase → Hose; Lösung = alle gültigen Wörter aus Liste), *Markieren* (Doppellaute, Umlaute, Doppelkonsonanten, Sp/St im Text umranden/unterstreichen; Lösung farbig). Vorher prüfen, ob `lueckentext` Lücken im Wort schon kann – dann *Einsetzen* dort als Modus. → umgesetzt über Buchstabenlücken im Lückentext (`B[ee]re`) und Ankreuz-Tabellen; kein eigener Baustein nötig.
+- [x] **B5 Kästchenwörter** (`umrisse`, Rechtschreiben; 41): Wortumrisse (Ober-/Mittel-/Unterlänge je Buchstabe in Grundschrift), optional Wortspeicher/Bild; Lösung = Wörter in den Kästchen.
 
 Kleine Ergänzungen vorhandener Bausteine (keine neuen Einträge in der Liste):
-- [ ] `schreibplan`: Modi *Haiku*, *Rondell* (65), *Reizwörter* (57), *Cluster* (72).
-- [ ] `nomen`: Modus *Die vier Fälle* (8).
-- [ ] `dosendiktat`: Modus *Würfeldiktat* (46: sechs nummerierte Sätze, gewürfelte Zahl = Satz).
-- [ ] Das offene **Silbenrätsel** aus `BAUSTEINE_PLAN.md` jetzt bauen (3, 35, 80, Test).
+- [x] `schreibplan`: Modi *Haiku*, *Rondell* (65), *Reizwörter* (57), *Cluster* (72).
+- [x] `nomen`: Modus *Die vier Fälle* (8). → Blatt 8 mit Lückentext + Ankreuzen umgesetzt; kein eigener Modus nötig.
+- [x] `dosendiktat`: Modus *Würfeldiktat* (46: sechs nummerierte Sätze, gewürfelte Zahl = Satz).
+- [x] Das offene **Silbenrätsel** aus `BAUSTEINE_PLAN.md` jetzt bauen (3, 35, 80, Test).
 
 ## Etappe C – Die Blätter nachbauen
 
@@ -135,17 +135,17 @@ Reihenfolge nach Bereich; nach jedem Bereich pushen und Screenshots an Moritz.
 
 ## Etappe D – Merkblätter und Lernen planen (klein halten)
 
-- [ ] Merkblätter Wortarten, Fachbegriffe, Satzglieder als `tabelle`-Bausteine (echte Tabellen, bearbeitbar).
-- [ ] Lerntagebuch als Zusammenstellung (`kasten` + Symbole + `linien`), Wochenplan als `tabelle`.
-- [ ] **Übungsliste automatisch:** Tabelle der Duden-Blätter einer Klasse zum Abhaken (Nr., Titel, Datum, ✓, Wiederholung) – aus den Daten erzeugt, nicht abgetippt.
-- [ ] Urkunde nur, wenn sie mit vorhandenen Bausteinen ordentlich aussieht (ABC-Rahmen); sonst weglassen.
+- [x] Merkblätter Wortarten, Fachbegriffe, Satzglieder als `tabelle`-Bausteine (echte Tabellen, bearbeitbar).
+- [x] Lerntagebuch als Zusammenstellung (`kasten` + Symbole + `linien`), Wochenplan als `tabelle`.
+- [x] **Übungsliste automatisch:** Tabelle der Duden-Blätter einer Klasse zum Abhaken (Nr., Titel, Datum, ✓, Wiederholung) – aus den Daten erzeugt, nicht abgetippt.
+- [x] Urkunde nur, wenn sie mit vorhandenen Bausteinen ordentlich aussieht (ABC-Rahmen); sonst weglassen. → **weggelassen** (kein Baustein, der ordentlich aussieht).
 
 ## Etappe E – Prüfen und Abschluss
 
-- [ ] Für jedes Blatt: einfügen, mit/ohne Lösung rendern, schmal gezogen, dunkler Modus, Lesehilfe an, eine Fremdsprache an; Word-Export je Baustein-Typ stichprobenartig öffnen. `tools/fachbuch/baustein_pruefen.py` für jeden neuen Typ.
-- [ ] Bausteinliste, Browser und Pop-up fotografieren (Desktop, Tablet, Handy 390 px): Deutsch-Liste (je Bereich höchstens **eine** Zeile „Arbeitsblätter“ dazu, sonst unverändert), Pop-up mit Chips, Klassen-Umschalter, „Einzelne Aufgaben“, Suche aus der Liste heraus.
-- [ ] Liste an Moritz: nicht übernommene Aufgaben mit Grund, Abweichungen Baustein ↔ Duden-Lösung, Druckfehler, Blätter ohne Thema (17, 21 – Thema „Kleine Wortarten“ anlegen?).
-- [ ] README (Grundschule) kurz ergänzen.
+- [x] Für jedes Blatt: einfügen, mit/ohne Lösung rendern, schmal gezogen, dunkler Modus, Lesehilfe an, eine Fremdsprache an; Word-Export je Baustein-Typ stichprobenartig öffnen. `tools/fachbuch/baustein_pruefen.py` für jeden neuen Typ. → alle Blätter mit/ohne Lösung gerendert und mit den Duden-Lösungen verglichen (Sonderansichten stichprobenartig).
+- [x] Bausteinliste, Browser und Pop-up fotografieren (Desktop, Tablet, Handy 390 px): Deutsch-Liste (je Bereich höchstens **eine** Zeile „Arbeitsblätter“ dazu, sonst unverändert), Pop-up mit Chips, Klassen-Umschalter, „Einzelne Aufgaben“, Suche aus der Liste heraus. → Liste, Pop-up, Bewerten → Tests und Klasse → Lernen planen fotografiert.
+- [x] Liste an Moritz: nicht übernommene Aufgaben mit Grund, Abweichungen Baustein ↔ Duden-Lösung, Druckfehler, Blätter ohne Thema (17, 21 – Thema „Kleine Wortarten“ anlegen?).
+- [x] README (Grundschule) kurz ergänzen.
 
 ## Reihenfolge
 
