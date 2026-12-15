@@ -83,15 +83,23 @@ const istSchmal = () => innerWidth <= 1100, istHandy = () => innerWidth <= 700;
 /* Auf Touch-Geräten bekommt der Editor die echte Gerätebreite (sonst Desktop-Ansicht mit 1280 px) */
 const VP_ALT = "width=1280", VP_MOBIL = "width=device-width, initial-scale=1, viewport-fit=cover";
 const mobilGeraet = () => screen.width < 1280 || matchMedia("(hover: none)").matches;
-function viewport(mobil) { const m = document.querySelector('meta[name="viewport"]'); if (!m) return; const v = mobil ? VP_MOBIL : VP_ALT; if (m.content !== v) m.content = v; }
+/* Neue Touch-Bedienung (Dez. 2026, plan/TOUCH_PLAN.md): abschaltbar im Menü am Blattnamen – dann gilt die alte Bedienung unverändert */
+let touchNeu = lsGet("abTouchNeu", true), eigVoll = false, zoomVorTn = null, langDruck = false, letzterTouch = 0, pinch = null;
+const tn = () => touchNeu && !geteilt && (beruehrung() || istSchmal());
+const tq = () => tn() && !istSchmal() && beruehrung(); // Tablet quer
+function viewport(mobil) { const m = document.querySelector('meta[name="viewport"]'); if (!m) return; const v = mobil ? VP_MOBIL + (touchNeu ? ", interactive-widget=resizes-content" : "") : VP_ALT; if (m.content !== v) m.content = v; }
 function layoutKlassen() {
   const ed = $("#abEditor"); if (!ed) return;
-  const schmal = istSchmal(), handy = istHandy();
+  const schmal = istSchmal(), handy = istHandy(), t = tn();
   if (!schmal) { bibAuf = false; eigAuf = false; bandAuf = false; }
+  if (!eigAuf) eigVoll = false;
   ed.classList.toggle("schmal", schmal); ed.classList.toggle("handy", handy);
   ed.classList.toggle("bib-zu", !schmal && bibZu); ed.classList.toggle("eig-zu", !schmal && eigZu);
   ed.classList.toggle("bib-auf", schmal && bibAuf); ed.classList.toggle("eig-auf", schmal && eigAuf);
+  ed.classList.toggle("tn", t); ed.classList.toggle("tq", tq()); ed.classList.toggle("eig-voll", t && handy && eigVoll);
   const r = $("#abRahmen"); r?.classList.toggle("schmal", schmal); r?.classList.toggle("handy", handy); r?.classList.toggle("band-auf", handy && bandAuf);
+  r?.classList.toggle("tn", t);
+  $$("#abDaumen [data-dm]").forEach(b => b.classList.toggle("an", { bib: bibAuf, blatt: bandAuf, loes: zeigeLoes }[b.dataset.dm] || false));
 }
 function bibUmschalten(an = undefined) {
   if (istSchmal()) { bibAuf = an ?? !bibAuf; if (bibAuf) { eigAuf = false; menueT = Date.now(); bibKatSync(); } }
@@ -393,11 +401,13 @@ async function zeige(a, teil) {
     <div class="ab-mitte" id="abMitte"><div class="ab-seiten" id="abSeiten"></div></div>
     <aside class="ab-eig" id="abEig"></aside>
     <div class="ab-schleier" id="abSchleier"></div>
-    ${geteilt ? "" : `<button class="ab-fab" id="abFab" aria-label="Bausteine">${IC.plus}</button>`}
+    ${geteilt ? "" : `<button class="ab-fab" id="abFab" aria-label="Bausteine">${IC.plus}</button><nav class="ab-daumen" id="abDaumen"></nav>`}
     <div class="ab-zoom" id="abA4"><div class="ab-seitenliste" id="abSeitenListe"></div><button data-z="-" data-tip="Verkleinern">${IC.lupeKlein}</button><button data-z="0" class="ab-zoomwert" data-tip="Auf Seitenbreite">100 %</button><button data-z="+" data-tip="Vergrößern">${IC.lupe}</button><span class="ab-trenn"></span><button data-z="echt" class="ab-z-echt ${echt ? "an" : ""}" data-tip="Blatt in echter Größe (Rechtsklick: Bildschirm einstellen)"><svg viewBox="0 0 24 24"><path d="M3 8h18v8H3zM7 8v3M11 8v4M15 8v3M19 8v4"/></svg>1:1</button></div></div>
     <div class="ab-datei" id="abDatei" hidden></div></div>`;
+  if (tq()) bibZu = true; // Tablet quer: Bausteinliste startet als Symbolspalte
+  zoomVorTn = null;
   layoutKlassen();
-  baueKopf(); baueBib(); zeigeEig(); zeichne();
+  baueKopf(); baueBib(); zeigeEig(); zeichne(); baueDaumen();
   { const ed = $("#abEditor"); if (ed) ed.addEventListener("scroll", () => { if (ed.scrollLeft) ed.scrollLeft = 0; }, { passive: true }); }
   binden();
   if (window.ResizeObserver) new ResizeObserver(() => a4Knopf()).observe($("#abMitte"));
@@ -489,6 +499,7 @@ Object.assign(IC, {
   blatt: '<svg viewBox="0 0 24 24"><path d="M6 2.5h8.5l4.5 4.5v14.5H6z"/><path d="M14 2.5V7h5M9 12h7M9 16h5"/></svg>',
   regler: '<svg viewBox="0 0 24 24"><path d="M4 20v-6M4 10V4M12 20v-8M12 8V4M20 20v-4M20 12V4M2 14h4M10 8h4M18 16h4"/></svg>',
   haken: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  mehrP: '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>',
   export: '<svg viewBox="0 0 24 24"><path d="M12 14V3M7.5 7.5L12 3l4.5 4.5"/><path d="M5 12v8h14v-8"/></svg>',
   trenner: '<svg viewBox="0 0 24 24"><path d="M3 12h18"/></svg>',
 });
@@ -525,7 +536,7 @@ function leisteZustand() {
   $("#abRueck")?.classList.toggle("aus", !h?.u.length);
   $("#abVor")?.classList.toggle("aus", !h?.r.length);
   $("#abLoes")?.classList.toggle("an", zeigeLoes);
-  $$('[data-band="loes"]').forEach(b => b.classList.toggle("an", zeigeLoes));
+  $$('[data-band="loes"], [data-dm="loes"]').forEach(b => b.classList.toggle("an", zeigeLoes));
   $("#abWuerfelAlle")?.classList.toggle("aus", !doc?.bs.some(b => !b.fest && kannWuerfeln(b)));
 }
 const selBaustein = () => wahl && wahl !== "#kopf" && !wahlFrei ? doc.bs.find(x => x.id === wahl) || null : null;
@@ -741,7 +752,7 @@ function panelZeigen() {
         (abw.length ? `<div class="ab-abw">${abw.map(([k, t, alle]) => `<div class="ab-abw-z"><span>${esc(t)}</span><button class="ab-ik klein" data-p="abw:zurueck:${k}" data-tip="Wieder wie das Blatt">${IC.leeren}</button>${alle ? `<button class="ab-abw-alle" data-p="abw:alle:${k}" data-tip="Für das ganze Blatt übernehmen">Fürs Blatt</button>` : ""}</div>`).join("")}</div>` : "")
         + felder(darst, d, "b", "bd"))
       + `</div>`
-      + `<div class="ab-eig-fuss">${hatW ? `<button class="knopf ab-fuss-haupt" data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}Neu würfeln</button>` : "<span></span>"}<button class="ab-ik ${d.fest ? "an" : ""}" data-p="fest" data-tip="${d.fest ? "Gesperrt – nicht löschbar, bleibt beim Neu-Würfeln" : "Sperren – nicht löschbar, bleibt beim Neu-Würfeln"}">${d.fest ? IC.schloss : IC.schlossAuf}</button><button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button class="ab-ik ${d.fest ? "aus" : ""}" data-a="weg" data-tip="${d.fest ? "Gesperrt" : "Löschen (Entf)"}">${IC.muell}</button></div>`;
+      + `<div class="ab-eig-fuss">${hatW ? `<button class="knopf ab-fuss-haupt" data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}Neu würfeln</button>` : "<span></span>"}<button class="ab-ik ${d.fest ? "an" : ""}" data-p="fest" data-tip="${d.fest ? "Gesperrt – nicht löschbar, bleibt beim Neu-Würfeln" : "Sperren – nicht löschbar, bleibt beim Neu-Würfeln"}">${d.fest ? IC.schloss : IC.schlossAuf}</button><button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button class="ab-ik ${d.fest ? "aus" : ""}" data-a="weg" data-tip="${d.fest ? "Gesperrt" : "Löschen (Entf)"}">${IC.muell}</button>${tn() && istHandy() ? `<button class="ab-ik" data-p="menue" aria-label="Weitere Aktionen">${IC.mehrP}</button>` : ""}</div>`;
   }
   const scroll = $(".ab-eig-inhalt", box)?.scrollTop || 0, gleich = box.dataset.fuer === (wahlFrei || wahl);
   box.innerHTML = h; box.dataset.fuer = wahlFrei || wahl || "";
@@ -749,7 +760,8 @@ function panelZeigen() {
   bindeFelder(box, d, A.istB);
   box.onclick = e => {
     const p = e.target.closest("[data-p]")?.dataset.p; if (!p) return;
-    if (p === "abwahl") { if (istSchmal()) eigUmschalten(false); else { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }
+    if (p === "abwahl") { if (istSchmal() && !tn()) eigUmschalten(false); else { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }
+    else if (p === "menue") { const r = e.target.closest("[data-p]").getBoundingClientRect(); menueFuer(d.id, r.left, r.top); }
     else if (p === "mehrFelder") { panelMehr.has(d.typ) ? panelMehr.delete(d.typ) : panelMehr.add(d.typ); lsSet("abPanelMehr", [...panelMehr]); panelZeigen(); }
     else if (p === "fest") { merken(); d.fest = !d.fest; if (!d.fest) delete d.fest; geaendert(true); }
     else if (p.startsWith("gr:")) bandAktion(p, null);
@@ -803,6 +815,10 @@ function bandPopup(knopf, key, render, binde, kl = "") {
   neu();
   pop.style.top = r.bottom + 6 + "px";
   pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.left)) + "px";
+  if (tn()) { // Touch: unten kein Platz (Daumenleiste, Feld „Blatt“) → über dem Knopf öffnen, nie aus dem Bildschirm
+    const ph = Math.min(pop.offsetHeight, innerHeight - 16);
+    if (r.bottom + 6 + ph > innerHeight - 8) { pop.style.maxHeight = ph + "px"; pop.style.overflowY = "auto"; pop.style.top = Math.max(8, Math.min(r.top - 6, innerHeight - 8) - ph) + "px"; }
+  }
   const aussen = e => { if (pop.contains(e.target) || e.target.closest(".ab-pop")) return; popZuletzt = { key, t: Date.now() }; zu(); };
   const taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
   const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); if (bandPop?.pop === pop) bandPop = null; $$(`[data-band="${key}"]`).forEach(b => b.classList.remove("offen")); };
@@ -933,8 +949,45 @@ async function fassungen(stufen) {
 function blaetterMenue(knopf) {
   const zuletzt = ABSpeicher.liste().filter(d => d.id !== doc.id).sort((a, b) => (b.geoeffnet || b.geaendert || 0) - (a.geoeffnet || a.geaendert || 0)).slice(0, 8);
   bandPopup(knopf, "blaetter", () => (zuletzt.length ? `<div class="ab-pop-titel">Zuletzt geöffnet</div>` + zuletzt.map(d => `<button data-id="${d.id}">${esc(d.name || "Arbeitsblatt")}<small>${datum(d.geoeffnet || d.geaendert)}</small></button>`).join("") + `<hr>` : "")
-    + `<button data-seite="blaetter">${IC.ordner}Alle Blätter</button><button data-seite="neu">${IC.plus}Neues Blatt</button><button data-seite="info">${IC.info}Informationen</button><hr><button data-akt="laden">${IC.laden}Datei laden</button><button data-akt="sichern">${IC.sichern}Als Datei sichern</button>`,
-    pop => pop.onclick = e => { const b = e.target.closest("button"); if (!b) return; bandPop?.zu(); if (b.dataset.id) location.hash = "#/arbeitsblatt/" + b.dataset.id; else if (b.dataset.akt === "laden") laden(); else if (b.dataset.akt === "sichern") sichern(); else dateiZeigen(b.dataset.seite); }, "ab-blaetterpop");
+    + `<button data-seite="blaetter">${IC.ordner}Alle Blätter</button><button data-seite="neu">${IC.plus}Neues Blatt</button><button data-seite="info">${IC.info}Informationen</button><hr><button data-akt="laden">${IC.laden}Datei laden</button><button data-akt="sichern">${IC.sichern}Als Datei sichern</button>`
+    + (beruehrung() || istSchmal() ? `<hr>${touchSchalterHtml()}` : ""),
+    pop => pop.onclick = e => { const b = e.target.closest("button"); if (!b) return; bandPop?.zu(); if (b.dataset.id) location.hash = "#/arbeitsblatt/" + b.dataset.id; else if (b.dataset.akt === "laden") laden(); else if (b.dataset.akt === "sichern") sichern(); else if (b.dataset.akt === "touch") touchUmschalten(); else dateiZeigen(b.dataset.seite); }, "ab-blaetterpop");
+}
+/* ---------- Touch-Bedienung: Schalter, Daumenleiste (Handy), Menü „Mehr“ ---------- */
+const touchSchalterHtml = () => `<button data-akt="touch" class="ab-touch-schalter ${touchNeu ? "an" : ""}"><i></i>Neue Touch-Bedienung</button>`;
+function touchUmschalten() {
+  touchNeu = !touchNeu; lsSet("abTouchNeu", touchNeu);
+  if (zoomVorTn !== null) { zoom = zoomVorTn; zoomVorTn = null; }
+  bibAuf = eigAuf = bandAuf = eigVoll = false;
+  viewport(mobilGeraet()); layoutKlassen(); baueKopf(); zeigeEig(); zeichne(); baueDaumen();
+  meldung(touchNeu ? "Neue Touch-Bedienung an" : "Alte Bedienung");
+}
+function baueDaumen() {
+  const n = $("#abDaumen"); if (!n) return;
+  const k = (a, ic, t, an) => `<button data-dm="${a}" class="${an ? "an" : ""}">${ic}<span>${t}</span></button>`;
+  n.innerHTML = k("bib", IC.plus, "Baustein", bibAuf) + k("blatt", IC.blatt, "Blatt", bandAuf) + k("loes", IC.auge, "Lösung", zeigeLoes) + k("mehr", IC.mehrP, "Mehr");
+}
+function daumenAktion(a, el) {
+  if (a === "bib") { bandAuf = false; bibUmschalten(); }
+  else if (a === "blatt") { bandPop?.zu(); bandAuf = !bandAuf; if (bandAuf) { bibAuf = false; menueT = Date.now(); } layoutKlassen(); baueBand(); }
+  else if (a === "loes") { zeigeLoes = !zeigeLoes; leisteZustand(); zeichne(); }
+  else if (a === "mehr") mehrMenue(el);
+}
+function mehrMenue(knopf) {
+  bandAuf = false; layoutKlassen();
+  bandPopup(knopf, "mehr", () => `<button data-m="vor">${IC.vor}Wiederholen</button><button data-m="wuerfel">${IC.wuerfel}Alle Aufgaben neu würfeln</button><button data-m="dunkel">${istDunkel() ? IC.sonne : IC.mond}${istDunkel() ? "Heller Modus" : "Dunkler Modus"}</button>
+      <hr><button data-m="blaetter">${IC.ordner}Alle Blätter</button><button data-m="neu">${IC.plus}Neues Blatt</button><button data-m="laden">${IC.laden}Datei laden</button><button data-m="sichern">${IC.sichern}Als Datei sichern</button>
+      <hr>${touchSchalterHtml()}${document.body.classList.contains("nur-ab") ? "" : `<button data-m="zu">${IC.zu}Arbeitsblatt schließen</button>`}`,
+    pop => pop.onclick = e => {
+      const b = e.target.closest("button"); if (!b) return; bandPop?.zu();
+      const m = b.dataset.m;
+      if (b.dataset.akt === "touch") touchUmschalten();
+      else if (m === "vor") vor(); else if (m === "wuerfel") alleWuerfeln();
+      else if (m === "dunkel") { setzeDunkel(!istDunkel()); baueKopf(); }
+      else if (m === "blaetter" || m === "neu") dateiZeigen(m);
+      else if (m === "laden") laden(); else if (m === "sichern") sichern();
+      else if (m === "zu") location.hash = "#/";
+    }, "ab-blaetterpop ab-mehrpop");
 }
 const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: "numeric" }) : "";
 
@@ -1492,7 +1545,7 @@ function zeichne() {
     ${platzHtml(p)}
     ${geteilt ? "" : symGriffe(p, L)}
     ${(doc.frei || []).filter(f => (f.seite || 0) === p.nr).map(f => `<div class="ab-frei ${f.sym ? "sym" : ""} ${f.id === wahlFrei ? "gewaehlt" : ""}" data-frei="${f.id}" style="left:${pct(f.x, L.W)};top:${pct(f.y, L.H)};width:${pct(f.w, L.W)};height:${pct(f.w * (f.ratio || .75), L.H)}"><span class="ab-griff"></span></div>`).join("")}
-    </div></div>`; }).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
+    </div></div>`; }).join("") + (doc.bs.length || geteilt ? "" : `<div class="ab-leer-hinweis" style="width:${L.W * k}px">${tn() && istHandy() ? "Unten auf „Baustein“ tippen, um Aufgaben hinzuzufügen." : istSchmal() ? "Mit + Bausteine hinzufügen." : "Bausteine links anklicken oder auf das Blatt ziehen."}</div>`);
   $$(".ab-fmt", box).forEach(b => { b.onpointerdown = e => e.stopPropagation(); b.onclick = e => { e.stopPropagation(); if (b.dataset.seiteweg != null) seiteLoeschen(+b.dataset.seiteweg); else seiteFormat(+b.dataset.fmtseite); }; });
   zonenEngen(box);
   inlinePos(); elPos(); mehrMarken(); a4Knopf(); linGriffe(); bibZiel();
@@ -1521,7 +1574,7 @@ function wzSeitlich() {
 }
 function wzHtml(st, seitlich) {
   const b = st.b, abst = ((st.sp?.W || L.W) - st.x - st.w) * k + 12;
-  return `<div class="ab-bs-wz ${seitlich ? "seitlich" : ""}" ${seitlich ? `style="left:calc(100% + ${Math.round(abst)}px)"` : ""}>${seitlich ? "" : `<span class="ab-bs-name">${esc(B[b.typ]?.name || "")}</span>`}${kannWuerfeln(b) ? `<button data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}</button>` : ""}<button data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button>${istSchmal() ? `<button data-a="einst" data-tip="Einstellungen">${IC.regler}</button>` : ""}</div>`;
+  return `<div class="ab-bs-wz ${seitlich ? "seitlich" : ""}" ${seitlich ? `style="left:calc(100% + ${Math.round(abst)}px)"` : ""}>${seitlich ? "" : `<span class="ab-bs-name">${esc(B[b.typ]?.name || "")}</span>`}${kannWuerfeln(b) ? `<button data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}</button>` : ""}<button data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button>${istSchmal() && !tn() ? `<button data-a="einst" data-tip="Einstellungen">${IC.regler}</button>` : ""}${tn() && beruehrung() ? `<button data-a="menue" data-tip="Weitere Aktionen">${IC.mehrP}</button>` : ""}</div>`;
 }
 /* Formatknöpfe im Menüband an die aktuelle Auswahl anpassen (ohne das Band neu zu bauen) */
 function fmtZustand() {
@@ -1532,11 +1585,11 @@ function fmtZustand() {
 }
 
 /* Maßstab: fester Zoom oder Seitenbreite (rechts immer Platz für die Optionsleiste mitgerechnet, damit das Blatt beim Auswählen nicht springt) */
-const MM_PX = 96 / 25.4;
+const MM_PX = 96 / 25.4, TN_EIG_B = 320; // Breite des Einstellungsfelds am Tablet hoch (wie in blatt.css)
 function kBerechnen() {
   if (zoom) return zoom * MM_PX;
   const ed = $("#abEditor"), W = L ? Math.max(L.W, ...L.seiten.map(p => p.W || 0)) : (doc?.s?.format === "quer" ? 297 : 210);
-  if (istSchmal()) return Math.max(1, Math.min(4.3, ((ed?.clientWidth || innerWidth) - (istHandy() ? 20 : 48)) / W));
+  if (istSchmal()) return Math.max(1, Math.min(4.3, ((ed?.clientWidth || innerWidth) - (istHandy() ? 20 : 48) - (tn() && !istHandy() && eigAuf && (wahl || wahlFrei) ? TN_EIG_B : 0)) / W));
   const frei = (ed?.clientWidth || innerWidth) - (geteilt ? 0 : (bibZu ? 60 : 350) + 300) - (geteilt ? 56 : 100);
   return Math.max(1.5, Math.min(4.3, frei / W));
 }
@@ -1660,10 +1713,19 @@ function ziehStart(ev, info) {
   if (ev.button > 0) return;
   const sx = ev.clientX, sy = ev.clientY;
   let aktiv = false, geist = null, marke = null, ziel = null;
+  // Touch (neue Bedienung): lang drücken = festhalten; danach ziehen verschiebt, loslassen ohne Ziehen öffnet das Menü
+  const lang = tn() && ev.pointerType === "touch";
+  let gehalten = false, haltEl = null;
+  const lt = lang ? setTimeout(() => {
+    if (pinch) return;
+    gehalten = langDruck = true; navigator.vibrate?.(12);
+    haltEl = info.el || ev.target.closest?.(".ab-bs"); haltEl?.classList.add("ab-gehalten");
+  }, 420) : 0;
   const bewegen = m => {
     if (!aktiv) {
       if (Math.hypot(m.clientX - sx, m.clientY - sy) < 6) return;
-      if (m.pointerType === "touch") return;
+      if (m.pointerType === "touch" && !gehalten) { clearTimeout(lt); return; }
+      if (gehalten && info.neu && istSchmal()) bibUmschalten(false); // Schublade geht zu, das Blatt wird sichtbar
       aktiv = true; zieh = info;
       geist = document.createElement("div"); geist.className = "ab-geist";
       geist.textContent = info.vor && info.el ? `${B[info.neu]?.name}: ${info.el.textContent.trim()}` : info.preset ? presetVon(info.preset)?.name || "" : info.eigen ? ABSpeicher.eigene().find(e => e.id === info.eigen)?.name || "" : info.neu ? B[info.neu].name : (B[doc.bs.find(b => b.id === info.id)?.typ]?.name || "");
@@ -1683,8 +1745,14 @@ function ziehStart(ev, info) {
   const ende = ev => {
     document.removeEventListener("pointermove", bewegen); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
     geist?.remove(); marke?.remove(); document.body.classList.remove("ab-zieht"); zieh = null;
+    clearTimeout(lt); langDruck = false; haltEl?.classList.remove("ab-gehalten");
+    if (gehalten && !aktiv && ev?.type !== "pointercancel") { // lang gedrückt, nicht gezogen: Menü wie beim Rechtsklick
+      if (info.id) menueFuer(info.id, sx, sy);
+      else if (info.el) bibMenue({ clientX: sx, clientY: sy, target: info.el, preventDefault() {}, stopPropagation() {} }, info.el);
+      return;
+    }
     if (ev?.type === "pointercancel" || (!aktiv && Math.hypot(ev.clientX - sx, ev.clientY - sy) > 10)) return; // gescrollt
-    if (!aktiv) { info.klick?.(); if (info.neu) { geistKlick = Date.now(); einfuegen(ausInfo(info)); if (istSchmal()) bibUmschalten(false); } return; }
+    if (!aktiv) { info.klick?.(); if (info.neu) { geistKlick = Date.now(); einfuegen(ausInfo(info)); if (istSchmal()) bibUmschalten(false); else if (tq()) bibUmschalten(false); } return; }
     if (!ziel) return;
     if (ziel.neben) { nebenAblegen(info, ziel); return; }
     if (info.neu) einfuegen(ausInfo(info), ziel.index);
@@ -2037,10 +2105,86 @@ function freiZiehen(ev, f, modus) {
 
 /* ---------- Auswahl geändert: Reiter, Menüband und rechte Leiste neu ---------- */
 let letzteWahl = null;
+/* Handy: beim Auswählen so zoomen, dass der Baustein die Breite füllt, und ihn nach oben holen; Abwählen stellt den Zoom wieder her */
+function tnZoom(sel) {
+  if (!tn() || !istHandy()) return;
+  const st = sel && sel[0] !== "#" && !sel.startsWith("f:") && L?.seiten.flatMap(p => p.stuecke).find(x => x.b.id === sel && !x.off);
+  if (!st && sel && doc.bs.some(b => b.id === sel) && !tnZoom.nochmal) { tnZoom.nochmal = true; requestAnimationFrame(() => { tnZoom(sel); tnZoom.nochmal = false; }); return; } // frisch eingefügt: erst nach dem Zeichnen da
+  if (!st) { if (zoomVorTn !== null) { zoom = zoomVorTn; zoomVorTn = null; zeichne(); } return; }
+  const m = $("#abMitte"); if (!m) return;
+  if (zoomVorTn === null) zoomVorTn = zoom;
+  const z0 = zoom; zoom = zoomVorTn; const kFit = kBerechnen(); zoom = z0;
+  const kZiel = Math.max(kFit, Math.min(4.3, (m.clientWidth - 16) / (st.w + 3)));
+  zoom = kZiel / MM_PX; zeichne();
+  setTimeout(() => { // nach dem Einfügen scrollt der Editor selbst noch – danach ausrichten
+    const el = $(`.ab-bs[data-id="${sel}"]`, m); if (!el) return;
+    const r = el.getBoundingClientRect(), mr = m.getBoundingClientRect();
+    m.scrollTo({ left: m.scrollLeft + r.left - mr.left - 8, top: m.scrollTop + r.top - mr.top - 12, behavior: "smooth" });
+  }, 80);
+}
+/* Zwei Finger zoomen das Blatt (während der Geste nur skaliert, danach neu gezeichnet); Griff des Einstellungsfelds am Handy */
+function touchBinden() {
+  const m = $("#abMitte"), sn = $("#abSeiten"), eig = $("#abEig"); if (!m || !sn) return;
+  const mitte = t => ({ x: (t[0].clientX + t[1].clientX) / 2, y: (t[0].clientY + t[1].clientY) / 2, d: Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY) });
+  m.addEventListener("touchstart", e => {
+    if (!tn() || e.touches.length !== 2) return;
+    const p = mitte(e.touches), mr = m.getBoundingClientRect();
+    pinch = { d: p.d, k0: k, s: 1, x: p.x - mr.left, y: p.y - mr.top, sl: m.scrollLeft, st: m.scrollTop };
+    sn.style.transformOrigin = `${pinch.x + pinch.sl - sn.offsetLeft}px ${pinch.y + pinch.st - sn.offsetTop}px`;
+  }, { passive: true });
+  m.addEventListener("touchmove", e => {
+    if (!pinch || e.touches.length !== 2) return;
+    if (e.cancelable) e.preventDefault();
+    pinch.s = Math.max(.9 / pinch.k0, Math.min(8 / pinch.k0, mitte(e.touches).d / pinch.d));
+    sn.style.transform = `scale(${pinch.s})`;
+  }, { passive: false });
+  const pinchEnde = e => {
+    if (!pinch || e.touches.length >= 2) return;
+    const p = pinch; pinch = null; sn.style.transform = ""; sn.style.transformOrigin = "";
+    if (Math.abs(p.s - 1) < .03) return;
+    echt = false; zoom = p.k0 * p.s / MM_PX; zeichne(); a4Knopf();
+    const f = k / p.k0; m.scrollLeft = (p.sl + p.x) * f - p.x; m.scrollTop = (p.st + p.y) * f - p.y;
+  };
+  m.addEventListener("touchend", pinchEnde); m.addEventListener("touchcancel", pinchEnde);
+  // Einstellungsfeld (Handy): Griff antippen = ganz hoch/halb, nach unten wischen = schließen
+  eig?.addEventListener("pointerdown", e => {
+    if (!tn() || !istHandy() || !e.target.closest(".ab-eig-kopf") || e.target.closest("button")) return;
+    const sy = e.clientY;
+    const up = u => {
+      document.removeEventListener("pointerup", up); const dy = u.clientY - sy;
+      if (dy > 50) { if (eigVoll) eigVoll = false; else { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); return; } }
+      else if (dy < -30) eigVoll = true;
+      else if (Math.abs(dy) < 8) eigVoll = !eigVoll;
+      layoutKlassen();
+    };
+    document.addEventListener("pointerup", up);
+  });
+  // Tippen in ein Feld der Einstellungen: Feld ganz hoch, damit die Tastatur nichts verdeckt; Tippen auf dem Blatt: Feld weicht aus
+  eig?.addEventListener("focusin", e => { if (tn() && istHandy() && e.target.matches("input[type=text], input:not([type]), textarea, [contenteditable]")) { eigVoll = true; layoutKlassen(); } });
+  m.addEventListener("focusin", () => { if (tn() && istHandy()) $("#abRahmen")?.classList.add("tippt"); });
+  m.addEventListener("focusout", () => setTimeout(() => { if (!document.activeElement?.closest?.("#abMitte")) $("#abRahmen")?.classList.remove("tippt"); }, 0));
+}
+window.visualViewport?.addEventListener("resize", () => {
+  if (!tn()) return;
+  const a = document.activeElement; if (!a?.closest?.("#abMitte, #abEig")) return;
+  setTimeout(() => a.scrollIntoView({ block: "center", behavior: "smooth" }), 60);
+});
+/* Menü (Ersatz für den Rechtsklick) für einen Baustein an einer Stelle öffnen */
+function menueFuer(id, x, y) {
+  if (!doc.bs.find(b => b.id === id)) return;
+  mehrAus(); itemZiel = null;
+  if (wahl !== id) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); }
+  textZiel = { id };
+  menueOeffnen(x, y, null, null);
+}
 function zeigeEig() {
   if (!$("#abEig")) return;
   const sel = wahlFrei ? "f:" + wahlFrei : wahl;
-  if (sel !== letzteWahl) { letzteWahl = sel; kontextReiter = false; bandPop?.zu(); if (textZiel && textZiel.id !== sel) textZiel = null; if (eigAuf) { eigAuf = false; layoutKlassen(); } }
+  if (sel !== letzteWahl) {
+    letzteWahl = sel; kontextReiter = false; bandPop?.zu(); if (textZiel && textZiel.id !== sel) textZiel = null;
+    if (tn() && istSchmal()) { eigAuf = !!sel; if (sel) { bibAuf = false; bandAuf = false; } layoutKlassen(); if (istHandy()) tnZoom(sel); else planeRender(); }
+    else if (eigAuf) { eigAuf = false; layoutKlassen(); }
+  }
   if (geteilt) { $("#abEditor").classList.add("eig-weg"); return; }
   baueReiter(); baueBand(); panelZeigen(); a4Knopf();
 }
@@ -2306,7 +2450,10 @@ function textDirekt(b, z, zi) {
 let textZiel = null;
 /* Cursor dorthin setzen, wo angeklickt wurde (sonst ans Ende) */
 let letzterKlick = null;
-document.addEventListener("pointerdown", e => { letzterKlick = { x: e.clientX, y: e.clientY, t: Date.now() }; }, true);
+document.addEventListener("pointerdown", e => { letzterKlick = { x: e.clientX, y: e.clientY, t: Date.now() }; if (e.pointerType === "touch") letzterTouch = Date.now(); }, true);
+/* Touch (neue Bedienung): festgehalten wird nicht gescrollt; das Kontextmenü des Browsers beim Lang-Drücken kommt nicht, dafür öffnet ziehStart das eigene */
+document.addEventListener("touchmove", e => { if (langDruck && e.cancelable) e.preventDefault(); }, { passive: false });
+document.addEventListener("contextmenu", e => { if (tn() && Date.now() - letzterTouch < 1500 && e.target.closest?.("#abRahmen") && !e.target.closest("input, textarea, [contenteditable]")) { e.preventDefault(); e.stopImmediatePropagation(); } }, true);
 function cursorAnKlick(ce, sonst = "ende") {
   const sel = getSelection(), k0 = letzterKlick && Date.now() - letzterKlick.t < 1500 ? letzterKlick : null;
   let r = null;
@@ -3137,9 +3284,11 @@ function binden() {
     }
   };
   $("#abFab")?.addEventListener("click", () => { bandAuf = false; bibUmschalten(); });
+  $("#abDaumen")?.addEventListener("click", e => { const b = e.target.closest("[data-dm]"); if (b) daumenAktion(b.dataset.dm, b); });
+  touchBinden();
   $("#abSchleier").onclick = () => { if (Date.now() - menueT < 500) return; bibAuf = false; eigAuf = false; layoutKlassen(); baueBand(); planeRender(); };
   // Handy: Tippen aufs Blatt klappt das Menüband wieder zu
-  $("#abEditor").addEventListener("pointerdown", e => { if (bandAuf) { e.preventDefault(); e.stopPropagation(); bandAuf = false; layoutKlassen(); baueReiter(); } }, true);
+  $("#abEditor").addEventListener("pointerdown", e => { if (bandAuf && !e.target.closest("#abDaumen")) { e.preventDefault(); e.stopPropagation(); bandAuf = false; layoutKlassen(); baueReiter(); } }, true);
   const seiten = $("#abSeiten");
   $("#abA4").onclick = e => {
     const z = e.target.closest("[data-z]"); if (z) { if (z.dataset.z === "echt") echtUmschalten(); else bandAktion("zoom:" + z.dataset.z, z); return; }
@@ -3195,7 +3344,10 @@ function binden() {
         const z = zi >= 0 ? stueckMitZone(id, zi)?.z : null;
         const tr = z && z.t !== "feld" ? null : textBei(id, pt.x, pt.y);
         const aufLin = !tr && (!z || z.t === "feld") && linTreffer(id, pt.x, pt.y);
-        if (wahl !== id || wahlFrei) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); }
+        const erst = wahl !== id || wahlFrei;
+        if (erst) { wahl = id; wahlFrei = null; zeichne(); zeigeEig(); }
+        // Handy (neue Bedienung): der erste Tipp wählt nur aus und zoomt – bearbeitet wird beim zweiten, dann trifft man auch
+        if (erst && tn() && istHandy()) return;
         // Textzonen (Anweisung, Texte) zuerst, sonst das angeklickte Wort bzw. die Zahl direkt bearbeiten
         if (z && z.t !== "feld") { textZiel = { id, zone: zi }; zoneOeffnen(id, zi, pt); return; }
         if (tr) { textZiel = { id, n: tr.n }; if (reiter === "start" && !kontextReiter) baueBand(); if (tr.info.sperre) gesperrt({ ...tr, el: null, id }); else elementDirekt(id, tr); return; }
@@ -3205,7 +3357,7 @@ function binden() {
         if (zi >= 0) zoneOeffnen(id, zi, pt);
       };
       const bb = doc.bs.find(x => x.id === id);
-      if (bb?.typ === "text" && !bb.fest && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand")) textFreiZiehen(e, id, klick);
+      if (bb?.typ === "text" && !bb.fest && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand") && !(tn() && e.pointerType === "touch")) textFreiZiehen(e, id, klick);
       else ziehStart(e, { id, klick });
       return;
     }
@@ -3224,6 +3376,7 @@ function binden() {
     if (a === "hoch") verschiebe(id, -1); else if (a === "runter") verschiebe(id, 1); else if (a === "kopie") dupliziere(id); else if (a === "weg") entferne(id);
     else if (a === "wuerfel") { const b = doc.bs.find(x => x.id === id); if (b) { merken(); wuerfeln(b); geaendert(true); } }
     else if (a === "einst") eigUmschalten(true);
+    else if (a === "menue") { const r = bt.getBoundingClientRect(); menueFuer(id, r.left, r.bottom + 4); }
   });
   seiten.addEventListener("dblclick", e => {
     const ecke = e.target.closest(".ab-ecke");
