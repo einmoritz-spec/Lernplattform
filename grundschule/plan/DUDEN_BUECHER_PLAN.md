@@ -60,7 +60,7 @@ Vorgehen wie in `FACHBUCH_VORGEHEN.md`: Inhalt gründlich aus dem Buch, in eigen
 - [ ] Lehrplanpunkte aus `daten/lehrplaene.json` für die zwei neuen Themen eintragen; neue IDs in `tools/build.py` (REIHE).
 
 ### 4.3 Übersichten und Fachbegriffe
-- [ ] **Übersichten** (gsg 124–135: veränderliche/unveränderliche Wörter, Zeitformen, Satzglieder, Satzarten, Satzformen): je Thema ein Abschnitt „Auf einen Blick“ als echte, eigene Grafik im Portal-Stil (SVG, bearbeitbar als Baustein, s. 5.2) – nicht das Buchbild. Daneben klein „S.“ zum Original (Originalseite als Pop-up).
+- [x] **Übersichten** (gsg 124–135: veränderliche/unveränderliche Wörter, Zeitformen, Satzglieder, Satzarten, Satzformen): je Thema ein Abschnitt „Auf einen Blick“ als echte, eigene Grafik im Portal-Stil (SVG, bearbeitbar als Baustein, s. 5.2) – nicht das Buchbild. Daneben klein „S.“ zum Original (Originalseite als Pop-up). **Stand 15.12.2026 (UE):** als Markdown-Tabellen „Auf einen Blick“ (wörtlich, [[gsg S.]]) in kleine-wortarten, verben, wortfamilien, satzglieder, satzarten, satzgefuege; Zeitformen stehen in gsg 124–135 nicht (stattdessen „Haus der Wörter“ = Wortbildung); „eigene Grafik als SVG“ nicht gebaut – Tabellen reichen.
 - [ ] **Fachbegriffe** als kleines Werkzeug im Burger-Menü (kein Kachel-Eintrag): Tabelle lateinisch ↔ deutsch ↔ Beispiel aus gsg 136–139, mmg 12–13, ssf 78, gwb 256; durchsuchbar, jeder Begriff verlinkt aufs Thema. Dieselben Daten speisen den Merkkasten (5.1) und einen Modus „Fachbegriffe zuordnen“ in `zuordnen`. Welcher Begriff im Unterricht gilt, hängt am Bundesland: Lehrplan-Begriff zuerst, die anderen klein dahinter.
 
 ### 4.4 Bilder
@@ -81,7 +81,7 @@ Die Szenenbilder der Grammatik erklären etwas (Wartezimmer mit beschrifteten No
 - [ ] Derselbe Kasten ist als eigenständiger Baustein nutzbar – **nicht** als neue Zeile, sondern als Karten mit Marke „Regel“ in den vorhandenen Sammlungen „Arbeitsblätter“ von *Sprache untersuchen* und *Rechtschreiben* (wie die „Wissen“-Karten bei den Textaufgaben; beginnen im Pop-up eine neue Zeile je Gruppe).
 
 ### 5.2 Übersichten als Bausteine
-- [ ] Die fünf Übersichten aus 4.3 als bearbeitbare Schaubild-Karten (Marke „Übersicht“) in der Sammlung von *Sprache untersuchen*, Gruppe „Merkblätter“ (dort liegen schon die BWGS-Merkblätter). Varianten: ausgefüllt (Plakat/Heft) · mit Lücken zum Selbst-Ausfüllen; Lösung automatisch.
+- [x] Die fünf Übersichten aus 4.3 als bearbeitbare Schaubild-Karten (Marke „Übersicht“) in der Sammlung von *Sprache untersuchen*, Gruppe „Merkblätter“ (dort liegen schon die BWGS-Merkblätter). Varianten: ausgefüllt (Plakat/Heft) · mit Lücken zum Selbst-Ausfüllen; Lösung automatisch. **Umgesetzt (UE, 15.12.2026):** `js/blatt/uebersichten-deutsch.js`, sieben Übersichten (Wörter, die sich (nicht) verändern · Wortbildung · Wortbausteine · Haus der Satzglieder · Satzglieder und ihre Fragen · Satzarten · Satzformen) je ausgefüllt und mit Lücken, Baustein „tabelle“ (Lücken = [x]); Gruppe „Übersichten“ in der Ansicht „Regeln und Übersichten“.
 
 ### 5.3 Wörterbuch als Datengrundlage (`gwb`)
 - [ ] `tools/duden/gwb_lesen.py`: Wörterverzeichnis (S. 8–201) aus der Textebene lesen → je Eintrag `{ wort, artikel, mehrzahl, trennung, verbform, haupt (bei Nebeneinträgen), seite, spalte }`. Zweispaltiges Layout und Kopfzeilen (Leitwörter) beachten; Stichprobe von 200 Einträgen am Seitenbild prüfen, Fehlerquote notieren.
@@ -154,7 +154,7 @@ Maßstab: Was in den Büchern steht und auf einem Arbeitsblatt Sinn ergibt, muss
 ## 8. Damit es übersichtlich bleibt
 
 - Bausteinliste Deutsch: **unverändert lang**. Sammlungen wachsen innen: *Sprache untersuchen* bekommt Gruppen „Regeln“, „Rätsel“ und mehr „Merkblätter“; *Rechtschreiben* bekommt die Strategie-Chips und „Üben und Kontrollieren“.
-- [ ] Im Sammlungs-Pop-up dritte Ansicht **„Regeln und Übersichten“** neben „Blätter | Einzelne Aufgaben“, damit Karten und Blätter nicht durcheinanderstehen. Bei mehr als einer Quelle in einer Sammlung: kleiner Quellen-Filter rechts neben der Suche (Standard: alle) – die Ordnung bleibt Bereich → Unterthema.
+- [~] Im Sammlungs-Pop-up dritte Ansicht **„Regeln und Übersichten“** neben „Blätter | Einzelne Aufgaben“, damit Karten und Blätter nicht durcheinanderstehen. (Ansicht umbenannt und um Gruppe „Übersichten“ ergänzt, UE 15.12.2026; Quellen-Filter offen.) Bei mehr als einer Quelle in einer Sammlung: kleiner Quellen-Filter rechts neben der Suche (Standard: alle) – die Ordnung bleibt Bereich → Unterthema.
 - [ ] `vorschlaege.js`: je Deutsch-Thema höchstens 6 Vorschläge insgesamt; Reihenfolge Merkkasten-Blatt → Übungsblatt → Kurzaufgaben.
 - [ ] Themenseite: im Abschnitt „Aufgaben“ ein Knopf „Arbeitsblatt mit Merkkasten“ (legt Baustein mit eingeschaltetem Kasten an).
 - [ ] Keine Vorlagen unter „Neu“, keine zusätzlichen Untermenüs in der Liste.
