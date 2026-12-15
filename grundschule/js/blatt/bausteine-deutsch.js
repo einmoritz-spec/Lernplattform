@@ -21,7 +21,7 @@ const wNorm = w => w.toUpperCase().replace(/ß/g, "SS").replace(/[^A-ZÄÖÜ]/g,
 /* alle passenden Wörter der gewählten Themen (ohne Doppelte) */
 function wortPool(d, maxLen = 99) {
   const [a, b] = WLAENGE[d.laenge] || WLAENGE.alle, gesehen = new Set(), out = [];
-  for (const id of d.themen || []) for (const p of AB.WORT.themen[id]?.paare || []) {
+  for (const id of d.themen || []) for (const p of (AB.quelleAus?.(AB.WORT.themen[id]?.q) ? [] : AB.WORT.themen[id]?.paare || [])) {
     const n = wNorm(p.w); if (n.length < a || n.length > Math.min(b, maxLen) || gesehen.has(n)) continue;
     gesehen.add(n); out.push(p);
   }

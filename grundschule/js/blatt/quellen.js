@@ -95,6 +95,15 @@ AB.quelle({ id: "gsg", cover: "Grund­schul­gram­matik", fach: "deutsch", farb
   regeln: true, inhalt: [{ name: "Sachinfo und Bilder im Portal", grund: "Themenseiten Nomen, Verben, Adjektive, Pronomen, Kleine Wortarten, Wortfamilien, Satzglieder, Satzarten, Satzgefüge" },
     { name: "Fachbegriffe", grund: "Merkblätter und Übungen; Nachschlagen im Menü" }] });
 
+AB.quelle({ id: "gwb", cover: "Grund­schul­wörter­buch", fach: "deutsch", farbe: "#c0392b", kurz: "Das Grundschulwörterbuch", titel: "Das Grundschulwörterbuch",
+  autoren: "", verlag: "Duden", jahr: "2012", pdf: "literatur/duden/gwb.pdf",
+  text: "Wörterbuch für die Grundschule mit rund 6000 Stichwörtern. Daraus stammen die echten Seitenzahlen der Wörterbuch-Aufgaben, die Wortfelder („Sag es besser!“), die Merkwörter und die schwierigen Verbformen.",
+  inhalt: [{ name: "Wörterverzeichnis (S. 8–201)", grund: "Seitenzahlen und Wörter der Aufgaben im Baustein „Im Wörterbuch nachschlagen“" },
+    { name: "Merkwörter (S. 206–207)", grund: "Wortlisten für Suchsel, Rätsel und andere Wort-Bausteine" },
+    { name: "Sag es besser! (S. 208–215)", grund: "Wortfelder im Baustein „Wortfeld“" },
+    { name: "Schwierige Verbformen (S. 216–222)", grund: "Verbformen für eigene Eingaben bei Zeitformen und Konjugieren" },
+    { name: "Fachbegriffe (S. 256)", grund: "Fachbegriffe Konsonant und Synonym" }] });
+
 AB.quelle({ id: "dta", cover: "Text­aufgaben 4", fach: "mathe", farbe: "#c0392b", kurz: "Textaufgaben 4. Klasse", titel: "Textaufgaben 4. Klasse",
   autoren: "", verlag: "Duden", jahr: "",
   text: "Wissen, Üben und Testen zu Textaufgaben mit Zahlen, Geld, Längen, Gewichten, Rauminhalten und Zeit. Steht in Mathe unter „Textaufgaben“ der Bereiche Rechnen, Größen und Messen und Sachrechnen.",

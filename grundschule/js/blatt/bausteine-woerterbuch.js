@@ -31,17 +31,22 @@ function gen(d) {
   const H = haupt(d), n = d.n || 8;
   if (d.modus === "abc") d.items = mischen(H).slice(0, n).map(i => [mitArtikel(E[i]), E[i][0], E[i][5]]);
   else if (d.modus === "reihe") {
-    /* eine Folge aufeinanderfolgender Haupteinträge mit gleichem Anfang; jedes zweite Wort fehlt */
-    const HE = E.map((e, i) => i).filter(i => E[i][4] === -1 && !/ /.test(E[i][0])), lang = Math.max(5, Math.min(n, 8) * 2 - 1), pos = new Map(HE.map((j, k) => [j, k]));
-    const gleich = p => HE.slice(p, p + lang).every(j => E[j][0].slice(0, 2).toLowerCase() === E[HE[p]][0].slice(0, 2).toLowerCase());
-    const starts = H.map(i => pos.get(i)).filter(p => p !== undefined && p + lang <= HE.length && gleich(p));
-    const p = starts.length ? starts[Math.floor(Math.random() * starts.length)] : Math.floor(Math.random() * (HE.length - lang));
-    d.items = HE.slice(p, p + lang).map((j, k) => [E[j][0], k % 2 === 1 ? 1 : 0, E[j][5]]);
+    /* wie ssf S. 49: Wörter mit gleichem Anfang – es kommt auf den zweiten und dritten Buchstaben an. Bekannte Stichwörter mit
+       denselben zwei Anfangsbuchstaben, nach dem Abc geordnet; jedes zweite fehlt und steht im Wortspeicher */
+    const lang = Math.max(5, Math.min(n, 8) * 2 - 1), gruppen = {};
+    H.forEach(i => { const k = E[i][0].slice(0, 2).toLowerCase(); (gruppen[k] ||= []).push(i); });
+    const gut = Object.values(gruppen).filter(g => g.length >= lang), g = gut.length ? gut[Math.floor(Math.random() * gut.length)] : Object.values(gruppen).sort((a, b) => b.length - a.length)[0] || [];
+    d.items = mischen(g).slice(0, lang).sort((a, b) => vergleich(E[a][0], E[b][0]) || a - b).map((j, k) => [E[j][0], k % 2 === 1 ? 1 : 0, E[j][5]]);
   } else {
+    /* wie ssf S. 52: Personalformen (Gegenwart, 1. und 2. Vergangenheit) → Grundform; Formen aus der Verbliste des Portals
+       (darin die „Schwierigen Verbformen“ des Wörterbuchs), Seite aus dem Wörterbuch. Bevorzugt unregelmäßige Verben. */
+    const seite = new Map(); E.forEach(e => { if (e[4] === -1 && !seite.has(e[0])) seite.set(e[0], e[5]); });
+    const PR = ["ich", "du", "er", "sie", "es", "wir", "ihr"], du = v => { const e = E.find(x => x[0] === v[0] && x[4] === -1); const m = e && /^du ([^ ,]+)(?:,|$)/.exec(e[3]); return m ? "du " + m[1] : ""; };
     const ok = [];
-    E.forEach(e => { if (e[4] !== -1 || !/en$|ern$|eln$/.test(e[0]) || !/^(du|er|sie|es|ich) /.test(e[3])) return; if (!d.wbAlle && !bekannt().has(e[0].toLowerCase())) return;
-      e[3].split(/,\s*/).forEach(f => { const w = f.trim().split(" "); const inf = e[0].toLowerCase(), passt = w.length === 2 ? inf[0] === w[1][0] : inf.startsWith(w[2]) && inf.includes(w[1].slice(0, 2));   // trennbare Verben: „du blockst ab“ → abblocken
-        if (w.length >= 2 && w.length <= 3 && /^(du|er|sie|es|ich)$/.test(w[0]) && !w.slice(1).some(x => /^[A-ZÄÖÜ]/.test(x)) && !/^(hat|ist|haben|sind)$/.test(w[w.length - 1]) && passt) ok.push([f.trim(), e[0], e[5]]); }); });
+    (d.wbAlle ? Object.values(AB.VERBEN_ALLE || {}) : AB.VERBEN || []).forEach(v => { if (v[5] || !seite.has(v[0])) return;   // Standard: Grundverbliste des Portals, „seltene“: alle
+      const p = PR[Math.floor(Math.random() * PR.length)], r = Math.random(), z = r < .25 ? 0 : r < .62 ? 1 : 2;   // wie im Buch: meist Vergangenheitsformen
+      const f = z === 0 ? du(v) : z === 1 ? (["er", "sie", "es"].includes(p) ? p + " " + v[2] : "er " + v[2]) : "sie " + v[3] + " " + v[4];
+      if (f) ok.push([f, v[0], seite.get(v[0])]); });
     const seen = new Set(); d.items = mischen(ok).filter(r => !seen.has(r[1]) && seen.add(r[1])).slice(0, n);
   }
 }
@@ -56,7 +61,7 @@ function tabelle(d) {
   return tab(["Personalform", "Grundform", "Seitenzahl"], it.map(r => [ohneKl(r[0]), `[${ohneKl(r[1])}]`, `[${r[2]}]`]));
 }
 function reihe(d, c) {
-  const it = d.items || [], o = { fam: c.fam, size: c.size }, zh = K(c) * 1.25 + 4, fehlt = [...it.filter(r => r[1]).map(r => r[0])].sort((a, b) => a.length - b.length || vergleich(b, a));
+  const it = d.items || [], o = { fam: c.fam, size: c.size }, zh = K(c) * 1.2 + 2.5, fehlt = [...it.filter(r => r[1]).map(r => r[0])].sort((a, b) => a.length - b.length || vergleich(b, a));
   let svg = "", x = 0, y = 0; const hk = K(c) * 1.2 + 3;
   fehlt.forEach(w => { const bw = txtBreite(w, o) + 6; if (x + bw > c.w) { x = 0; y += hk + 2; } svg += S.rect(x, y, bw, hk, { d: .35, rx: 1.2, fill: "#f4f6f8" }) + txt(x + 3, y + hk / 2 + K(c) * .35, w, o); x += bw + 3; });
   y += hk + 5;
