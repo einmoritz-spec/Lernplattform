@@ -41,8 +41,6 @@ Stand 13.12.2026: Geld komplett, Material 64 von 82 umgewandelt; Rest (Material 
 
 ## Lizenzen (seit BZfE, Dezember 2026)
 - Hefte mit freier Lizenz (z. B. CC BY-NC-SA 4.0): PDF nach `literatur/<reihe>/<id>.pdf`, in `literatur.json` `"pdf"` und `"lizenz"` eintragen (erscheint klein unter dem Werk). Zeichnungen und eigene Fotos daraus dürfen mit Lizenzangabe ins Portal.
-- Werke ohne freie Lizenz: kein PDF ins Repo (lokal hinterlegen), keine Bilder daraus ausschneiden, Material nur als Pop-up der Originalseite.
-- Nie übernehmen, auch aus CC-Heften: Fotos mit Stock-Vermerk (stock.adobe, Fotolia, iStock …), Fotos mit Personen, Liedtexte.
 - Voucher-/Download-Zugänge (Links, Passwörter) nie ins Repo schreiben.
 
 ## Rezepte und Verweise
