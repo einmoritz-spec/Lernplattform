@@ -110,6 +110,9 @@ const ZF_SAETZE = [["Lena", "spielen", "im Garten"], ["Tim", "lesen", "ein spann
   ["Der Vogel", "fliegen", "auf den Baum"], ["Jonas", "finden", "einen Stein"], ["Lisa", "malen", "ein Bild"], ["Der Frosch", "springen", "in den Teich"], ["Mama", "kaufen", "Äpfel"],
   ["Leon", "essen", "eine Banane"], ["Anna", "helfen", "ihrer Freundin"], ["Das Baby", "lachen", "laut"], ["Max", "werfen", "den Ball"], ["Sara", "gehen", "in den Park"]];
 const ZF = { praesens: "Präsens", praeteritum: "Präteritum", perfekt: "Perfekt", futur: "Futur" };
+/* Feld „Zeitformen benennen“: Präteritum/Perfekt (Standard) · 1./2. Vergangenheit (mmg S. 12–13, gwb S. 256) · beides (gsg S. 43–47: „Präteritum (1. Vergangenheitsform)“, „Perfekt (2. Vergangenheitsform)“) */
+const ZF_NAMEN = { std: ZF, verg: { ...ZF, praeteritum: "1. Vergangenheit", perfekt: "2. Vergangenheit" }, beide: { ...ZF, praeteritum: "Präteritum (1. Vergangenheitsform)", perfekt: "Perfekt (2. Vergangenheitsform)" } };
+const zfn = d => ZF_NAMEN[d?.zfname] || ZF;
 const zfSatz = ([s, inf, rest], zf, ev) => { const v = ev?.[inf] || V[inf], t = v[6] ? " " + v[6] : ""; return (zf === "praesens" ? `${s} ${v[1]} ${rest}${t}.` : zf === "praeteritum" ? `${s} ${v[2]} ${rest}${t}.` : zf === "perfekt" ? `${s} ${v[3]} ${rest} ${v[4]}.` : `${s} wird ${rest} ${inf}.`).replace(/ +/g, " ").replace(" .", "."); };
 /* Weitere Verben nur zum Erkennen eigener Eingaben (nicht im Zufallsvorrat): starke Verben und häufige Grundverben,
    damit auch zusammengesetzte Verben (aufstehen, einkaufen, verstehen …) richtig gebildet werden. */
@@ -253,17 +256,18 @@ function zfGen(d) {
 baustein("zeitformen", {
   name: "Zeitformen", kat: "deutsch", such: "zeitformen präsens präteritum perfekt futur gegenwart vergangenheit zukunft verben grammatik",
   ic: "M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 8v4l3 2M3 12h2M19 12h2",
-  neu: () => ({ anw: ZF_ANW.tabelle, modus: "tabelle", verben: "alle", formen: ["praesens", "praeteritum", "perfekt"], personen: ["3s"], folge: "reihe", gemischt: false, von: "praesens", nach: "praeteritum", n: 6 }),
+  neu: () => ({ anw: ZF_ANW.tabelle, modus: "tabelle", zfname: "std", verben: "alle", formen: ["praesens", "praeteritum", "perfekt"], personen: ["3s"], folge: "reihe", gemischt: false, von: "praesens", nach: "praeteritum", n: 6 }),
   anw: ZF_ANW.tabelle,
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tabelle", "Verbtabelle"], ["saetze", "Sätze umformen"]], gen: true },
     { t: "wahl", k: "gsg", l: "Sätze", std: "", get o() { return [["", "Zufall"], ...AB.gsgOptionen("zf")]; }, gen: true, wenn: d => d.modus === "saetze" && !d.eigenAn && AB.gsgOptionen("zf").length > 0 },
     { t: "wahl", k: "verben", l: "Verben", o: [["alle", "Gemischt"], ["regel", "Regelmäßig"], ["unregel", "Unregelmäßig"]], gen: true },
-    { t: "eigen", k: "formen", l: "Zeitformen", wenn: d => d.modus !== "saetze", html: d => `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="formen">${Object.entries(ZF).map(([v, n]) => `<button data-v="${v}" class="${(d.formen || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
+    { t: "eigen", k: "formen", l: "Zeitformen", wenn: d => d.modus !== "saetze", html: d => `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="formen">${Object.entries(zfn(d)).map(([v, n]) => `<button data-v="${v}" class="${(d.formen || []).includes(v) ? "an" : ""}">${n}</button>`).join("")}</div>` },
     { t: "eigen", k: "personen", l: "Personen", wenn: d => d.modus !== "saetze", html: d => `<div class="ab-seg mehr raster" style="--sp:3" data-mehrliste="personen">${PERS.map((v, i) => `<button data-v="${v}" class="${(d.personen || ["3s"]).includes(v) ? "an" : ""}" title="${PERS_KOPF[i]}">${PRON_ZEIGE[i]}</button>`).join("")}</div>
       <div class="ab-seg" style="margin-top:6px">${[["Singular", ["1s", "2s", "3s"]], ["Plural", ["1p", "2p", "3p"]], ["Alle", PERS]].map(([n, l]) => `<button data-a="zfPers" data-l="${l.join(",")}">${n}</button>`).join("")}</div>` },
     { t: "wahl", k: "folge", l: "Reihenfolge der Personen", o: [["reihe", "Aufeinander aufbauend (ich, du, er …)"], ["verb", "Ein Verb durch alle Personen"], ["zufall", "Gemischt"]], gen: true, wenn: d => d.modus !== "saetze" && (d.personen || ["3s"]).length > 1 },
     { t: "an", k: "gemischt", l: "Auch andere Formen vorgeben", gen: true, wenn: d => d.modus !== "saetze" },
-    { t: "wahl", k: "von", l: "Von", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" && !(AB.gsgIst(d.gsg) && !d.eigenAn) }, { t: "wahl", k: "nach", l: "Nach", o: Object.entries(ZF), gen: true, wenn: d => d.modus === "saetze" },
+    { t: "wahl", k: "zfname", l: "Zeitformen benennen", o: [["std", "Präteritum / Perfekt"], ["verg", "1. / 2. Vergangenheit"], ["beide", "Beides (Präteritum (1. Vergangenheitsform))"]], std: "std" },
+    { t: "wahl", k: "von", l: "Von", o: d => Object.entries(zfn(d)), gen: true, wenn: d => d.modus === "saetze" && !(AB.gsgIst(d.gsg) && !d.eigenAn) }, { t: "wahl", k: "nach", l: "Nach", o: d => Object.entries(zfn(d)), gen: true, wenn: d => d.modus === "saetze" },
     { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "saetze" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 20, gen: true, wenn: d => d.folge !== "verb" || d.modus === "saetze" || (d.personen || ["3s"]).length < 2 },
     { t: "zahl", k: "n", l: "Anzahl Verben", min: 1, max: 10, gen: true, wenn: d => d.folge === "verb" && d.modus !== "saetze" && (d.personen || ["3s"]).length > 1 }, { t: "wuerfel" }],
@@ -290,7 +294,7 @@ baustein("zeitformen", {
     if (d.modus === "saetze") {
       const art = linArt(d, c);
       d.items.forEach((it, i) => {
-        const s = satz([{ t: `${i + 1}. `, b: true }, { t: zfSatz(it.s, it.von, d.ev) }, { t: `  → ${ZF[it.nach]}`, grau: true }], { w: c.w, size: c.size, fam: c.fam, y0: y });
+        const s = satz([{ t: `${i + 1}. `, b: true }, { t: zfSatz(it.s, it.von, d.ev) }, { t: `  → ${zfn(d)[it.nach]}`, grau: true }], { w: c.w, size: c.size, fam: c.fam, y0: y });
         svg += s.svg; y += s.h + 1;
         const Lz = lineatur(art, c.w, 1); svg += gT(y, Lz.svg + (c.loes ? AB.loesAufLinien(zfSatz(it.s, it.nach, d.ev), Lz, art, c) : "")); y += Lz.h + 3; br.push(y);
       });
@@ -301,7 +305,7 @@ baustein("zeitformen", {
     const sp = d.spalten || ["inf", ...(d.formen || [])], pers = d.items.map(it => it.p ?? 2), eine = pers.every(q => q === pers[0]);
     const spalten = eine ? sp.map((k, i) => ({ k, i })) : [{ k: "inf", i: 0 }, { k: "pers", i: -1 }, ...sp.slice(1).map((k, i) => ({ k, i: i + 1 }))];
     const zh = c.size * PT * 1.9;
-    const kopf = { inf: "Grundform", pers: "Person", praesens: "Präsens", praeteritum: "Präteritum", perfekt: "Perfekt", futur: "Futur" };
+    const kopf = { inf: "Grundform", pers: "Person", ...zfn(d) };
     const kopfText = k => k === "inf" || k === "pers" || !eine ? kopf[k] : `${PERS_KOPF[pers[0]]} ${kopf[k]}`;
     const formen = d.items.map((it, r) => { const v = d.ev?.[it.v] || V_ALLE[it.v], form = { ...zfFormen(v, pers[r]), pers: PRON_ZEIGE[pers[r]] }; if (it.grp != null && !it.erst) form.inf = ""; return form; });
     // Spaltenbreite nach Platzbedarf (längste Form, mindestens das längste Wort im Kopf); was übrig ist, gleichmäßig verteilen

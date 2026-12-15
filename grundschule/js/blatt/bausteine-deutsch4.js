@@ -11,12 +11,16 @@ const gT = (y, inner, x = 0) => `<g transform="translate(${r2(x)} ${r2(y)})">${i
 /* =====================================================================
    Satzglieder: Umstellprobe, Satzglieder trennen, Satzglieder bestimmen
    Ein Satz: Satzglieder mit | getrennt, die Art in geschweiften Klammern
-   S Subjekt, P Prädikat, D Dativobjekt, A Akkusativobjekt, O Ortsangabe, Z Zeitangabe
+   S Subjekt, P Prädikat, D Dativobjekt, A Akkusativobjekt, G Genitivobjekt, O Ortsangabe, Z Zeitangabe, B Grund, W Art und Weise
+   Feld „Bezeichnungen“: Standard „Ortsangabe/Zeitangabe“, alternativ „adverbiale Bestimmung des Ortes/der Zeit/des Grundes/der Art und Weise“ (Duden Grundschulgrammatik S. 100–105; Prädikat dort „Prädikat (Satzaussage)“)
    ===================================================================== */
 const ROLLE = {
   S: ["Subjekt", "Wer oder was?"], P: ["Prädikat", "Was tut …?"], D: ["Dativobjekt", "Wem?"],
-  A: ["Akkusativobjekt", "Wen oder was?"], O: ["Ortsangabe", "Wo?"], Z: ["Zeitangabe", "Wann?"],
+  A: ["Akkusativobjekt", "Wen oder was?"], G: ["Genitivobjekt", "Wessen?"], O: ["Ortsangabe", "Wo?"], Z: ["Zeitangabe", "Wann?"], B: ["Grund", "Warum?"], W: ["Art und Weise", "Wie?"],
 };
+const ROLLE_ADV = { P: ["Prädikat (Satzaussage)"], O: ["adverbiale Bestimmung des Ortes"], Z: ["adverbiale Bestimmung der Zeit"], B: ["adverbiale Bestimmung des Grundes"], W: ["adverbiale Bestimmung der Art und Weise"] };
+/* Name einer Satzglied-Art in Zeilen (lange Namen werden vor „des/der“ umbrochen, damit die Kärtchen schmal bleiben) und die Frage dazu */
+const rolle = (d, r) => { const a = d.bez === "adverbial" && ROLLE_ADV[r] ? ROLLE_ADV[r][0] : ROLLE[r]?.[0] || "", m = /^(adverbiale Bestimmung) (d.*)$/.exec(a); return { zl: m ? [m[1], m[2]] : [a], name: a, frage: ROLLE[r]?.[1] || "" }; };
 const SG_SAETZE = {
   leicht: [
     "Die Katze {S} | fängt {P} | eine Maus {A}.", "Lena {S} | liest {P} | ein spannendes Buch {A}.", "Der kleine Igel {S} | schläft {P} | im Laub {O}.",
@@ -37,10 +41,10 @@ const SG_SAETZE = {
   ],
 };
 const SG_ANW = { trennen: "Trenne die Satzglieder durch Striche.", umstellen: "Stelle die Satzglieder um. Schreibe den neuen Satz auf.", bestimmen: "Bestimme die Satzglieder. Frage danach." };
-const KLEIN = new Set("der die das den dem des ein eine einen einem einer wir ich du er sie es ihr am im nach heute in auf vor unter meine mein seine sein ihre alle manchmal unterm".split(" "));
+const KLEIN = new Set("der die das den dem des ein eine einen einem einer wir ich du er sie es ihr am im nach heute in auf vor unter meine mein seine sein ihre alle manchmal unterm aus wegen aufgrund geduldig".split(" "));
 function sgParse(s) {
   const m = /([.!?])\s*$/.exec(s), punkt = m ? m[1] : ".", rumpf = m ? s.slice(0, m.index) : s;
-  const teile = rumpf.split("|").map(t => { const r = /\{([SPDAOZ])\}/.exec(t); return { t: t.replace(/\{[A-Z]\}/g, "").trim(), r: r ? r[1] : "" }; }).filter(t => t.t);
+  const teile = rumpf.split("|").map(t => { const r = /\{([SPDAGOZBW])\}/.exec(t); return { t: t.replace(/\{[A-Z]\}/g, "").trim(), r: r ? r[1] : "" }; }).filter(t => t.t);
   return { teile, punkt };
 }
 const gross1 = t => t.charAt(0).toUpperCase() + t.slice(1);
@@ -49,7 +53,7 @@ const klein1 = t => { const w = t.split(" ")[0]; return KLEIN.has(w.toLowerCase(
 function umgestellt(p) {
   const t = p.teile; if (t.length < 3) return "";
   const pi = t.findIndex(x => x.r === "P"), verb = pi >= 0 ? pi : 1;
-  const kand = (t[0].r === "S" ? ["Z", "O", "D", "A"] : ["S", "Z", "O", "D", "A"]).map(r => t.findIndex((x, i) => i !== 0 && i !== verb && x.r === r)).find(i => i >= 0) ?? t.findIndex((_, i) => i !== 0 && i !== verb);
+  const kand = (t[0].r === "S" ? ["Z", "B", "W", "O", "D", "A", "G"] : ["S", "Z", "B", "W", "O", "D", "A", "G"]).map(r => t.findIndex((x, i) => i !== 0 && i !== verb && x.r === r)).find(i => i >= 0) ?? t.findIndex((_, i) => i !== 0 && i !== verb);
   if (kand < 0) return "";
   const rest = t.filter((_, i) => i !== kand && i !== verb).map((x, i) => i === 0 && t[0] === x ? klein1(x.t) : x.t);
   return [gross1(t[kand].t), t[verb].t, ...rest].join(" ") + p.punkt;
@@ -63,16 +67,17 @@ function sgGen(d) {
   d.liste = d.saetze === "eigen" ? pool.slice(0, d.n || 4) : mischen(pool.slice()).slice(0, Math.min(d.n || 4, pool.length));
 }
 baustein("satzglieder", {
-  name: "Satzglieder", kat: "deutsch", such: "satzglieder umstellprobe subjekt prädikat objekt satz grammatik ortsangabe zeitangabe",
+  name: "Satzglieder", kat: "deutsch", such: "satzglieder umstellprobe subjekt prädikat objekt satz grammatik ortsangabe zeitangabe adverbiale bestimmung genitivobjekt grund art und weise satzaussage",
   ic: "M3 8h5v8H3zM10 8h4v8h-4zM16 8h5v8h-5z",
-  neu: () => ({ anw: SG_ANW.trennen, modus: "trennen", saetze: "leicht", n: 4, zl: 1, hilfe: true, text: "Die Katze {S} | fängt {P} | eine Maus {A}.\nIm Garten {O} | blühen {P} | die Tulpen {S}." }),
+  neu: () => ({ anw: SG_ANW.trennen, modus: "trennen", bez: "ortzeit", saetze: "leicht", n: 4, zl: 1, hilfe: true, text: "Die Katze {S} | fängt {P} | eine Maus {A}.\nIm Garten {O} | blühen {P} | die Tulpen {S}." }),
   anw: SG_ANW.trennen,
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["trennen", "Satzglieder trennen"], ["umstellen", "Umstellprobe"], ["bestimmen", "Satzglieder bestimmen"]], gen: true },
     { t: "wahl", k: "saetze", l: "Sätze", get o() { return [["leicht", "Drei Satzglieder"], ["mittel", "Mit Objekten"], ["knifflig", "Mit Orts- und Zeitangaben"], ...AB.gsgOptionen("sg"), ["eigen", "Eigene Sätze"]]; }, gen: true },
-    { t: "lang", k: "text", l: "Sätze (Satzglieder mit | trennen, Art in Klammern: {S} {P} {D} {A} {O} {Z})", zeilen: 5, gen: true, wenn: d => d.saetze === "eigen" },
+    { t: "lang", k: "text", l: "Sätze (Satzglieder mit | trennen, Art in Klammern: {S} {P} {D} {A} {G} {O} {Z} {B} {W})", zeilen: 5, gen: true, wenn: d => d.saetze === "eigen" },
     { t: "zahl", k: "n", l: "Anzahl Sätze", min: 1, max: 8, gen: true },
     { t: "zahl", k: "zl", l: "Zeilen je Satz", min: 1, max: 3, wenn: d => d.modus === "umstellen" },
-    { t: "an", k: "hilfe", l: "Fragen als Hilfe", wenn: d => d.modus === "bestimmen" }, { t: "wuerfel" }],
+    { t: "an", k: "hilfe", l: "Fragen als Hilfe", wenn: d => d.modus === "bestimmen" },
+    { t: "wahl", k: "bez", l: "Bezeichnungen", o: [["ortzeit", "Ortsangabe / Zeitangabe"], ["adverbial", "adverbiale Bestimmung des Ortes / der Zeit"]], std: "ortzeit", wenn: d => d.modus === "bestimmen" }, { t: "wuerfel" }],
   stufen: { leicht: { saetze: "leicht", modus: "trennen" }, mittel: { saetze: "mittel", modus: "umstellen" }, knifflig: { saetze: "knifflig", modus: "bestimmen" } },
   gen: sgGen,
   render(d, c) {
@@ -80,8 +85,8 @@ baustein("satzglieder", {
     const o = { fam: c.fam, size: c.size }, fs = c.size * PT, saetze = d.liste.map(sgParse);
     let y = 0, svg = ""; const br = [];
     if (d.modus === "bestimmen" && d.hilfe !== false) {
-      const da = [..."SPDAOZ"].filter(r => saetze.some(p => p.teile.some(t => t.r === r)));
-      const text = da.map(r => `${ROLLE[r][0]}: ${ROLLE[r][1]}`).join("   ·   ");
+      const da = [..."SPDAGOZBW"].filter(r => saetze.some(p => p.teile.some(t => t.r === r)));
+      const text = da.map(r => `${rolle(d, r).name}: ${ROLLE[r][1]}`).join("   ·   ");
       const s = satz(text, { w: c.w, size: c.size * .72, fam: c.fam, farbe: FARBE.grau, y0: 0 });
       svg += s.svg; y = s.h + 2.5; br.push(y);
     }
@@ -100,16 +105,16 @@ baustein("satzglieder", {
         y = zy + lh * .35;
       } else {
         // Satzglieder als Kärtchen
-        const pad = 2.2, ch = fs * 1.65, lab = c.size * .72, unter = d.modus === "bestimmen" ? fs * 1.9 : 0;
+        const pad = 2.2, ch = fs * 1.65, lab = c.size * .72, lh = lab * PT * 1.15, nl = Math.max(1, ...p.teile.map(t => rolle(d, t.r).zl.length)), unter = d.modus === "bestimmen" ? fs * 1.9 + (nl - 1) * lh : 0;
         let xx = 0, zy = y;
         p.teile.forEach((t, ti) => {
-          const tt = t.t + (ti === p.teile.length - 1 ? p.punkt : ""), labW = d.modus === "bestimmen" ? txtBreite(ROLLE[t.r]?.[0] || "", { fam: c.fam, size: lab }) + 2 : 0;
+          const tt = t.t + (ti === p.teile.length - 1 ? p.punkt : ""), labW = d.modus === "bestimmen" ? Math.max(0, ...rolle(d, t.r).zl.map(z => txtBreite(z, { fam: c.fam, size: lab }))) + 2 : 0;
           const w = Math.max(txtBreite(tt, o) + 2 * pad, labW, 12);
           if (xx + w > c.w && xx > 0) { xx = 0; zy += ch + unter + 3; }
           svg += S.rect(xx, zy, w, ch, { d: .35, rx: 1.5, fill: "#fbfaf6", farbe: "#9aa3ad" }) + txt(xx + w / 2, zy + ch * .68, tt, { ...o, anchor: "mitte" });
           if (unter) {
             svg += S.linie(xx + 1, zy + ch + unter - 1.5, xx + w - 1, zy + ch + unter - 1.5, { farbe: "#9aa3ad", d: .25 });
-            if (c.loes && t.r) svg += txt(xx + w / 2, zy + ch + unter - 2.6, ROLLE[t.r][0], { fam: c.fam, size: lab, anchor: "mitte", farbe: L });
+            if (c.loes && t.r) rolle(d, t.r).zl.forEach((z, zi, za) => { svg += txt(xx + w / 2, zy + ch + unter - 2.6 - (za.length - 1 - zi) * lh, z, { fam: c.fam, size: lab, anchor: "mitte", farbe: L }); });
           }
           xx += w + 2.5;
         });

@@ -8,12 +8,13 @@ bild: deutsch/satzzeichen.svg
 schlagworte: Satzzeichen, Punkt, Fragezeichen, Ausrufezeichen, Komma, Aufzählung, wörtliche Rede, Redezeichen, Anführungszeichen, Begleitsatz, Doppelpunkt
 ---
 ## Sachinfo
-Satzzeichen gliedern Texte und machen sie verständlich: Sie zeigen, wo ein Satz endet, welche Satzart vorliegt (Aussage, Frage, Aufforderung) und wann jemand spricht. Sie sind **Lesehilfen** – wer vorliest, braucht Punkt, Frage- und Ausrufezeichen und Komma.
+Satzzeichen gliedern Texte und machen sie verständlich: Sie zeigen, wo ein Satz endet, welche Satzart vorliegt (Aussagesatz, Fragesatz, Aufforderungssatz, Ausrufesatz) und wann jemand spricht. Sie sind **Lesehilfen** – wer vorliest, braucht Punkt, Frage- und Ausrufezeichen und Komma.
 
-### Satzschlusszeichen
-- **Punkt** nach Aussagesätzen
+### Satzschlusszeichen [[gsg 106, 112–113]]
+Es gibt vier Satzarten. Sie sind unterschiedlich aufgebaut und haben verschiedene Satzschlusszeichen.
+- **Punkt** nach Aussagesätzen und nach Aufforderungssätzen
 - **Fragezeichen** nach Fragesätzen
-- **Ausrufezeichen** nach Aufforderungen und Ausrufen
+- **Ausrufezeichen** nach Ausrufesätzen („Der Ausrufesatz endet immer mit einem Ausrufezeichen.“) und nach Aufforderungssätzen, „wenn man etwas sehr bestimmt ausdrücken will“
 
 Nach dem Satzzeichen beginnt der nächste Satz mit einem **Großbuchstaben**.
 
@@ -36,7 +37,7 @@ Das Zeichensetzen bei wörtlicher Rede ist eine typische Hürde und wird mit **C
 - Doppelpunkt beim vorangestellten Begleitsatz fehlt.
 
 ## Für Kinder
-Am Ende eines Satzes steht ein Zeichen: **.** bei Aussagen, **?** bei Fragen, **!** bei Ausrufen.
+Am Ende eines Satzes steht ein Zeichen: **.** bei Aussagesätzen, **?** bei Fragesätzen, **!** bei Ausrufesätzen; bei Aufforderungssätzen **.** oder, wenn man es sehr bestimmt sagen will, **!**.
 
 Wenn jemand spricht, setzt du die Worte in **Redezeichen**: Mia ruft: **„**Hallo!**“**
 

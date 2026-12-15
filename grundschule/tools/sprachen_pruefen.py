@@ -74,6 +74,8 @@ try:
    if(def.stufen) for(const st of Object.values(def.stufen)){ const b={...JSON.parse(JSON.stringify(basis)),...JSON.parse(JSON.stringify(st))}; delete b.anw; probe(typ,b); }
  }
  for(const t of AB.themenBausteine||[]) for(const e of (Array.isArray(t.eintraege)?t.eintraege:(typeof t.eintraege==='function'?t.eintraege():[]))){ const def=B[e.typ]; if(!def) continue; let b; try{ b={typ:e.typ,...(def.neu?def.neu():{}),...JSON.parse(JSON.stringify(e.d||{}))}; }catch{continue} add(b.anw); probe(e.typ,b); }
+ /* feste Zeichentexte in Bausteinen (z. B. Pfeilbeschriftungen „kommt von“): als Liste AB.festeTexte angemeldet */
+ for(const t of AB.festeTexte||[]) add(t);
  /* fertige Buchblätter (Duden 150 Rechenübungen): Aufträge und Merkkästen (Titel, Text, Absätze p) */
  const ohneM=t=>String(t||'').replace(/\{c\|([^}]*)\}/g,'$1').replace(/\*\*/g,'');
  for(const x of AB.DRE||[]) for(const a of x.aufgaben) add(a.d&&a.d.anw);
