@@ -22,7 +22,7 @@ const NEU = {
   reihe: "Ich trage die Wörter an der richtigen Stelle ein. Anschließend kontrolliere ich die Reihenfolge im Wörterbuch.",
   grundform: "Ich bilde die Grundform und schreibe sie auf. Dann suche ich die Grundform im Wörterbuch und suche dort den Nebeneintrag. Ich schreibe die Seitenzahl auf.",
   /* wörtlich aus gwb S. 5 und ssf S. 44, 45, 56 */
-  nachbarn: "Sieh dir dann den zweiten und den dritten Buchstaben an. Vielleicht sogar den vierten und fünften.",
+  nachbarn: "Sieh dir dann den zweiten und den dritten Buchstaben an. Vielleicht sogar den vierten und fünften. Kino steht nach Kilo und vor Kiosk.",
   haupt: "Unter welchem Haupteintrag könnte das Wort stehen?",
   zerlegen: "Ich zerlege jedes Wort in die Teile, nach denen ich im Wörterbuch suchen muss. Ich trage die Seitenzahlen ein.",
   anfang: "Für einige Laute gibt es verschiedene Schreibmöglichkeiten. Deshalb suche ich nach der richtigen Schreibweise an verschiedenen Stellen." };
