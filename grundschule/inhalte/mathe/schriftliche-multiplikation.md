@@ -2,91 +2,101 @@
 titel: Schriftliche Multiplikation
 bereich: zahl
 klassen: 4
-kurz: Mehrstellige Zahlen schriftlich multiplizieren – mit einstelligen und zweistelligen Faktoren.
+kurz: Mehrstellige Zahlen schriftlich multiplizieren – über das Malkreuz verstehen.
 lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6, kmk-m-zo2
 bild: mathe/schriftlich-mal.svg
+buch: pkbsr 2, 5 | pkbsmdm 2–4 | pkbhsm 1–4 | pkbmsk8a 153–156
 werkzeug: rechnen:schriftlich-mal, rechnen:halbschriftlich
-schlagworte: schriftlich multiplizieren, Teilprodukte, Stellenwert, Übertrag, Faktor, Produkt
+schlagworte: schriftlich multiplizieren, Malkreuz, Teilprodukte, Stellenwert, Übertrag, Nepersche Streifen, Faktor, Produkt
 ---
 ## Sachinfo
-### Vom Malkreuz zur Normalform
-Die schriftliche Multiplikation beruht auf dem **Verteilungsgesetz**: 243 · 21 = 243 · 20 + 243 · 1. Sie baut auf dem **Malkreuz** auf (Zerlegen in Hunderter, Zehner, Einer und Teilprodukte). Jede Ziffer des zweiten Faktors erzeugt ein **Teilprodukt**, das stellengerecht **versetzt** notiert wird; die Teilprodukte werden anschließend schriftlich addiert. Wer das Malkreuz verstanden hat, versteht, warum man beim Zehner eine Stelle „einrückt“.
+### So geht das Verfahren [[pkbsr 5]] [[pkbsmdm 3–4]]
+Bei der schriftlichen Multiplikation werden die Faktoren in einer Zeile nebeneinander notiert. Anschließend muss jede Ziffer des zweiten Faktors mit jeder Ziffer des ersten Faktors multipliziert werden. Dabei wird mit der Multiplikation des größten Stellenwerts des zweiten Faktors mit der Einerstelle des ersten Faktors begonnen. Die Teilprodukte werden entsprechend ihrer Stellenwerte unter dem zweiten Faktor angeordnet. So muss lediglich im kleinen Einmaleins gerechnet werden.
 
-### Ablauf (Beispiel 243 · 21)
-1. Mit der Zehnerziffer des zweiten Faktors beginnen: 243 · 2 (eigentlich 243 · 20) = 486, eine Stelle nach links versetzt notieren → 4 860
-2. Mit der Einerziffer: 243 · 1 = 243, unter die Einerstelle schreiben
-3. Teilprodukte addieren: 4 860 + 243 = 5 103
+Bei der Beispielaufgabe **14 · 13** wird somit bei der Zehnerstelle des zweiten Faktors begonnen. Dieser wird mit der Einerstelle des ersten Faktors multipliziert: 1 · 4 ist gleich 4. Das Teilprodukt 4 wird stellengerecht als Ziffer an der Zehnerstelle notiert. Nun wird die 1 (Zehnerziffer des zweiten Faktors) mit der nächstgrößeren Stelle des ersten Faktors multipliziert: 1 · 1 ist gleich 1. Das Teilprodukt 1 wird stellengerecht an der Hunderterstelle notiert. An den leerbleibenden Stellen kann sich eine 0 gedacht werden, die in der Regel jedoch nicht notiert wird.
 
-Die nach links verschobene Stelle entspricht einer Null (**Stellenwert beachten**). Voraussetzung ist ein sicheres **Einmaleins**. Vorher sollte das Verfahren halbschriftlich (Malkreuz) vorbereitet werden, damit die Versetzung verstanden wird.
+Danach wird mit dem nächstkleineren Stellenwert des zweiten Faktors fortgefahren (im Beispiel 3 Einer), der mit jeder Stelle des ersten Faktors multipliziert wird. Bei der Teilrechnung 3 · 4 entsteht das zweistellige Ergebnis 12. Die 2 wird an der Einerstelle notiert und die 1 wird als **Übertrag** für die Zehnerstelle im Sinn behalten. Zu dem Teilprodukt 3 · 1 = 3 muss noch die 1 aus dem Übertrag addiert werden, sodass eine 4 stellengerecht im Teilergebnis notiert wird. Zuletzt müssen die Teilergebnisse schriftlich untereinander addiert werden (140 + 42 = 182).
 
-### Überschlag
-Vorher überschlagen: 243 · 21 ≈ 250 · 20 = 5000. So erkennt man grobe Fehler wie Stellenverschiebungen.
+### Malkreuz und schriftliches Verfahren [[pkbsr 5]] [[pkbsmdm 4]] [[pkbmsk8a 153]]
+Das schriftliche Rechenverfahren der Multiplikation knüpft an die halbschriftliche Strategie „Stellenweise“ an. Um die Anknüpfung an einzelne Teilrechnungen zu erleichtern, bietet sich eine Gegenüberstellung mit der Notationsweise im **Malkreuz** an. Allerdings werden die Teilaufgaben und -ergebnisse beim halbschriftlichen Rechnen im Malkreuz jeweils als Zahlganzheit notiert, während die Notation beim schriftlichen Rechnen ziffernweise erfolgt. Das Malkreuz eignet sich zur Gegenüberstellung beider Rechenmethoden, da daran verdeutlicht werden kann, dass jede Ziffer des ersten Faktors mit jeder Ziffer des zweiten Faktors multipliziert werden muss.
 
-### Fehlerquellen
-- Teilprodukt nicht versetzt
-- Übertrag in der Multiplikation vergessen oder falsch addiert
-- Einmaleins-Fehler (Basiswissen unsicher)
-- Faktoren mit Null (305 · 4) – Null in der Mitte wird vergessen
+Bei 14 · 13 sind die entsprechenden Teilrechnungen beim halbschriftlichen Verfahren 3 · 4 = 12 und 3 · 10 = 30, welche anschließend zu 42 addiert werden; insgesamt werden alle Teilergebnisse zum Gesamtergebnis addiert (100 + 30 + 40 + 12).
 
-> In Sachsen-Anhalt ist ein Faktor höchstens zweistellig.
+Auch wenn eine direkte Herleitung des schriftlichen Verfahrens aus den halbschriftlichen Strategien (schon allein aufgrund der vertauschten Rollen von Multiplikator und Multiplikand) nicht möglich ist, können doch durch Vergleich des halbschriftlichen und schriftlichen Rechnens Einsichten in den Multiplikationsalgorithmus gewonnen werden. Dazu werden Besonderheiten des schriftlichen Algorithmus thematisiert, wie beispielsweise: „Warum kann man im Vergleich zum halbschriftlichen Rechnen die Nullen weglassen?“ oder „Wieso schreibt man die Produkte versetzt untereinander?“
+
+### Komplexer als Addition und Subtraktion [[pkbmsk8a 153]]
+Bei der Multiplikation ist das Verfahren jedoch um einiges komplexer als bei Addition und Subtraktion, da die multiplikative Verrechnung der Stellenwerte nicht direkt sichtbar bleibt. Da die Notation der Überträge in der Rechnung (wie es bei Addition oder Subtraktion üblich ist) zu Schwierigkeiten führen kann, empfiehlt Gerster (1982), sich die Überträge bloß durch ein Zeigen mit den Fingern zu merken.
+
+### Vier Vorgehensweisen [[pkbhsm 1–3]]
+Für die Multiplikation großer Zahlen bieten sich im Grunde vier verschiedene Vorgehensweisen an, von denen die beiden halbschriftlichen und die beiden schriftlichen jeweils eng miteinander verwandt sind:
+- **Schrittweise:** Hier wird einer bzw. werden beide Faktoren zerlegt, die Teilprodukte werden berechnet und untereinander notiert. Zum Schluss erfolgt eine Addition aller Teilsummanden.
+- **Malkreuz:** Die beiden Faktoren werden in zwei oder mehr Teilsummanden zerlegt, die in Tabellenform notiert werden. Jeder Teilsummand wird mit jedem anderen multipliziert, und die so entstehenden Teilprodukte werden zeilen- oder spaltenweise addiert.
+- **Nepersche Streifen:** Der schottische Mathematiker John Neper (1550–1617) erfand ein Rechenmittel aus Holzstäben, dessen heutzutage einsetzbare Papierversion einerseits mit dem Malkreuz in Einklang zu bringen ist, andererseits jedoch ein schriftliches Verfahren darstellt.
+- **Schriftliches Normalverfahren**
+
+Schriftliche Rechenverfahren sind Konventionen, die von den Schülern in der Regel nicht – oder nur bei starker Steuerung durch die Lehrerin – entdeckt werden können. Schließlich sollte der schriftliche Algorithmus nicht die Krönung, sondern eine Rechenmethode unter mehreren darstellen.
+
+> Jede Ziffer des zweiten Faktors muss mit jeder Ziffer des ersten Faktors multipliziert werden.
 
 ## Typische Fehler
-- Teilprodukte nicht stellengerecht versetzt.
-- Übertrag bei der Multiplikation vergessen oder mit dem Übertrag der Addition vermischt.
-- Einmaleinsfehler (7 · 8 = 54).
+### Aus Mathe sicher können [[pkbmsk8a 155–156]]
+- Fehler beim Abrufen des kleinen Einmaleins.
+- Teilergebnisse werden nicht stellengerecht notiert und verrechnet.
+- Vertauschen der Stellenwerte bei der Notation der Teilergebnisse.
+- Additionsfehler beim Zusammenrechnen der Teilergebnisse.
+- Fehlvorstellung, dass eine Multiplikation mit dem Faktor 1 immer 1 ergibt.
+- Überträge werden nicht mit den entsprechenden Stellenwerten verrechnet oder vergessen.
+- Fehlende Verrechnung des Übertrags aufgrund der Multiplikation mit Null.
+- Die Multiplikation mit Null wird nicht stellenwertgerecht interpretiert; das Teilergebnis wird um eine Stelle zu viel oder zu wenig verschoben.
+- Die Multiplikation mit der Null wird der Multiplikation mit der Eins gleichgesetzt.
 
 ## Für Kinder
-Bei **243 · 21** rechnest du erst mit der **2**, dann mit der **1**. Das Ergebnis mit der 2 rückt **eine Stelle nach links**, weil die 2 eigentlich eine 20 ist.
+Bei **14 · 13** rechnest du erst mit der **1** (das ist ein Zehner), dann mit der **3**. Jede Ziffer der zweiten Zahl wird mit jeder Ziffer der ersten Zahl malgenommen.
 
-Zum Schluss zählst du die beiden Zeilen zusammen.
+Zum Schluss addierst du die Zeilen: 140 + 42 = 182.
 
 ## Bilder
 ![243 · 21 schriftlich](mathe/schriftlich-mal.svg)
 
 ## Aufgaben
 - ★ 312 · 3 => 936
-- ★ 427 · 2 => 854
-- ★ 1 253 · 4 => 5 012
+- ★ 14 · 13 => 182
 - ★★ 368 · 7 => 2 576
 - ★★ 243 · 21 => 5 103
 - ★★ 456 · 38 => 17 328
-- ★★ Mache einen Überschlag: 498 · 19. => ca. 500 · 20 = 10 000; genau 9 462
+- ★★ 305 · 24 => 7 320
+- ★★ Rechne 14 · 13 auch im Malkreuz. Wo findest du 42 und 140? => 3 · 10 + 3 · 4 = 42; 10 · 10 + 10 · 4 = 140
+- ★★★ Finde den Fehler: 523 · 14 = 2 615. => Das Teilprodukt mit der Zehnerziffer wurde nicht versetzt; richtig: 7 322
 - ★★★ Ein Kino hat 28 Reihen mit je 36 Plätzen. Wie viele Plätze? => 1 008
-- ★★★ Finde den Fehler: 523 · 14 = 2 615. => Das Teilprodukt 523 · 1 wurde nicht versetzt; richtig: 7 322
-- ★★★ Welche zweistellige Zahl ergibt mit 37 multipliziert 999? => 27
 
 ## Unterrichtsideen
-- **Malkreuz → Normalverfahren:** Beide Darstellungen nebeneinander und Teilprodukte farbig markieren.
-- **Ergebnis-Bingo:** Kinder rechnen Aufgaben, Treffer werden auf dem Bingofeld markiert.
-- **Zahlenzauber mit 37:** 37 · 3, 37 · 6, 37 · 9 … welches Muster entsteht?
-- **Rechteck-Modell:** Multiplikation als Flächeninhalt (24 · 13 als Rechteck mit Teilflächen).
-- **Malkreuz-Plakat:** Kinder zeichnen ein Malkreuz und zeigen Stellenwerte in Farben.
-- **Verfahren vergleichen:** Aufgaben erst mit Malkreuz, dann schriftlich lösen und Gemeinsamkeiten finden.
-- **Fehlersuche:** Rechenwege mit Fehlern korrigieren („Wo ist das Teilprodukt verrutscht?“).
-- **Spiel „Kleiner Gauß“:** Zahlen mit besonderem Ergebnis (z. B. 37 · 3 = 111) entdecken.
-- **Anwendungen:** Preise, Wegstrecken, Verpackungseinheiten (Ein Karton mit 24 Dosen, 36 Kartons?).
-- **Kopfrechnen als Kontrolle:** Wer überschlägt, bevor er rechnet?
+### Aus PIKAS [[pkbhsm 2–4]]
+- **Eigene Wege zuerst:** Die Kinder lösen selbst gestellte Aufgaben so, wie sie wollen; meist werden die Strategien „Schrittweise“ und „Malkreuz“ genutzt.
+- **Nepersche Streifen:** als historisches Rechenverfahren vorstellen und mit dem Malkreuz vergleichen.
+- **Normalverfahren:** erklären und mit den Neperschen Streifen vergleichen.
+- **Wie geht es am leichtesten?** Die Kinder suchen sich Aufgaben aus und rechnen sie mit der Methode, die ihnen am leichtesten erscheint; eine Aufgabe nach allen vier Vorgehensweisen rechnen und vergleichen.
+
+### Weitere Ideen
+- **Teilprodukte farbig markieren:** Malkreuz und Normalverfahren nebeneinander, gleiche Teilprodukte in derselben Farbe. [[pkbmsk8a 153]]
+- **Produktive Übungen mit Ziffernkarten:** Ziffern tauschen und die Auswirkungen auf die Produkte untersuchen. [[pkbmsk8a 153]]
+- **Anwendungen:** Preise, Wegstrecken, Verpackungseinheiten. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Ergebnis-Bingo:** Karten mit Produkten.
-- **Würfel-Multiplikation:** Zwei Würfel für Faktoren, zwei weitere für die zweite Zahl.
-- **Schatzkarte:** Rechenaufgaben führen zur nächsten Station.
-- **Rechenstaffel:** Teams lösen nacheinander Teilaufgaben.
-- **Multiplikations-Memory:** Aufgabe und Ergebnis mit Malkreuz.
+- **Ergebnis-Bingo:** Karten mit Produkten. [[ohne Beleg]]
+- **Multiplikations-Memory:** Aufgabe und Ergebnis mit Malkreuz. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Malkreuz-Vorlage, kariertes Heft, Einmaleins-Tafel; zuerst einstellige Multiplikatoren.
-- **Fördern:** Erst Aufgaben mit zweistelligem Multiplikator ohne Übertrag, dann mit Übertrag.
-- **Fordern:** Dreistellige Multiplikatoren, Aufgaben mit Nullen, Rechenvorteile (25 · 4 · 8), Sachaufgaben mit mehreren Schritten.
-- **Achtung:** Einmaleins sichern, sonst scheitern Kinder am Verfahren statt am Verständnis.
+- **Aufbau:** erst ohne Übertrag, dann mit Übertrag, dann mit Null im Faktor. [[pkbmsk8a 154]]
+- **Kontrolle:** Eine Berechnung derselben Aufgabe mit Hilfe des Malkreuzes und anschließend mit dem schriftlichen Verfahren dient zur Kontrolle der Teilprodukte und des Ergebnisses. [[pkbmsk8a 153]]
+- **Voraussetzung:** ein verständiger sicherer Umgang mit dem Malkreuz. [[pkbmsk8a 153]]
 
 ## Wortschatz
-- Teilprodukt: Ergebnis mit einer einzelnen Ziffer
-- versetzt: eine Stelle nach links verschoben notiert
-- Produkt: Ergebnis der Multiplikation
 - Faktor: Zahl, die multipliziert wird
-- Malkreuz: Schema zur Zerlegung bei der Multiplikation
+- Produkt: Ergebnis der Multiplikation
+- Teilprodukt: Ergebnis einer Teilrechnung
+- Malkreuz: Tabelle zum stellenweisen Multiplizieren
+- Übertrag: wird im Sinn behalten und im nächsten Schritt dazugerechnet
 
 ## Bücher und Medien
-- KIRA: „Schriftliche Multiplikation“
-- *Das Zahlenbuch 4* (Klett)
+- PIKAS: Von der halbschriftlichen zur schriftlichen Multiplikation (Haus 5)
+- Mathe sicher können, Baustein N8 A „Ich kann schriftlich multiplizieren und das Rechenverfahren erklären“

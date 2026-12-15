@@ -2,37 +2,50 @@
 titel: Zahlenraum bis 1000
 bereich: zahl
 klassen: 3
-kurz: Hunderter, Zehner, Einer – Zahlen bis 1000 darstellen, ordnen und vergleichen.
+kurz: Hunderter, Zehner, Einer – Zahlen bis 1000 darstellen, bündeln, ordnen und vergleichen.
 lehrplan: lsa-m34-zahl, he-m-zahl, th26-m-2, th10-m-2, kmk-m-zo1
 bild: mathe/tausenderbuch.svg
+buch: pkbor1000 1–7 | pkbkzl 1–12 | pkbzl1000 1–2
 werkzeug: stellenwerttafel, zahlenstrahl:1000, rechnen:plusminus1000
-schlagworte: Hunderter, Tausenderbuch, Zahlenstrahl, Stellenwerttafel, Nachbarhunderter, Dienes, bündeln
+schlagworte: Hunderter, Tausenderbuch, Zahlenstrahl, Rechenstrich, Stellenwerttafel, Nachbarhunderter, Würfelmaterial, bündeln, entbündeln, Zahl unter der Lupe
 ---
 ## Sachinfo
-### Darstellungen
-- **Dienes-Material:** Würfel (E), Stangen (Z), Platten (H), großer Würfel (T)
-- **Tausenderbuch:** 10 Hundertertafeln hintereinander
-- **Tausenderfeld** und **Zahlenstrahl** mit Hunderter- und Zehnermarken
-- **Stellenwerttafel** H | Z | E
+### Zahlvorstellungen im Zahlraum bis 1000 [[pkbor1000 1]]
+Die kardinale und ordinale Zahlvorstellung sowie ein gefestigtes Stellenwertverständnis stellen eine wichtige Verständnisgrundlage dar, um die Beziehungen und Strukturen auch auf höhere Zahlräume übertragen zu können. Darüber hinaus ist die Vernetzung verschiedener Darstellungsebenen wichtig, um mentale Vorstellungsbilder zu entwickeln, weshalb im Unterricht verschiedene Darstellungsmittel eingesetzt werden sollten. Da der Zahlraum sukzessiv erweitert wird, ist es von zentraler Bedeutung, dass zunächst ein fundiertes Zahlverständnis im kleineren Zahlraum aufgebaut wird, bevor größere Zahlräume in den Blick genommen werden.
 
-### Erweiterung des Stellenwertsystems
-Im dritten Schuljahr wird das Stellenwertsystem um die **Hunderterstelle** erweitert. Der Hunderter ist die neue Bündelungseinheit: 10 Zehner = 1 Hunderter, 10 Hunderter = 1 Tausender. Kinder erkennen, dass das System sich **wiederholt**: Aus Einern werden Zehner, aus Zehnern Hunderter, aus Hundertern Tausender. Wer dieses **Bündelungsprinzip** verstanden hat, kann es auf jeden Zahlenraum übertragen – diese Einsicht ist wichtiger als jedes einzelne Zahlbild.
+### Darstellungen vernetzen [[pkbor1000 1–2]]
+Die Vernetzung verschiedener Darstellungsformen ist wichtig für ein fundiertes Zahl- und Stellenwertverständnis: **Würfelmaterial**, **Stellenwerttafel** und **Zahlsymbol** werden miteinander verknüpft. Das Würfelmaterial greift ebenso wie die Stellenwerttafel die dekadische Struktur des Stellenwertsystems auf, sodass eine direkte Übertragung möglich ist. Liegen mehr als 9 Elemente in einem Stellenwert vor, wird beim Zahlsymbol zum nächsthöheren Stellenwert **gebündelt**.
 
-### Stellenwerttafel und Platzhalter-Null
-In der **Stellenwerttafel** (H | Z | E) steht jede Ziffer auf ihrem Platz. Die **Null** ist der Platzhalter für „keine Zehner“ oder „keine Einer“: 305 hat 3 H, 0 Z, 5 E. Typischer Fehler: 305 wird als „dreihundertfünf“ gesprochen, aber „3005“ geschrieben (Zahlwort wird 1 zu 1 hingeschrieben).
+Das Ordnen von Zahlen gibt Aufschluss über die ordinale Zahlvorstellung, da jede Zahl einen zugewiesenen Rang in der Zahlenfolge besitzt. Zahlen werden an der Zahlenkette eingetragen, am **Rechenstrich** (ohne Skalierung) ungefähr und am **Zahlenstrahl** genau eingeordnet. Die Nennung der Nachbarzahlen überprüft sowohl die ordinale Zahlvorstellung als auch das Stellenwertverständnis.
 
-### Zahlbeziehungen
-Zahlen werden verglichen, geordnet, am Strahl verortet und auf Zehner und Hunderter gerundet. **Nachbarzehner** und **Nachbarhunderter** unterstützen Schätzen und Überschlagen. Strukturen wie „Die Hunderterzahl 400 liegt zwischen 300 und 500“ übertragen das Wissen aus dem Hunderterraum. Das **Schätzen** großer Mengen („Wie viele Kinder passen in eine Turnhalle?“) baut Zahlvorstellung auf.
+### Stellenwertprinzip und additives Prinzip [[pkbkzl 2–3]]
+Das **Stellenwertprinzip** (Position der Ziffer) besagt, dass die Position der Ziffer innerhalb einer Zahl die Mächtigkeit (Einer, Zehner, …) angibt. Der Wert der Ziffer verändert sich durch die Position der Ziffer in einer mehrstelligen Zahl: 540 und 504 mit Material legen und an der Stellenwerttafel verdeutlichen. Nach dem **additiven Prinzip** setzt sich die gesamte Zahl aus Einern, Zehnern, Hundertern und Tausendern zusammen: 3000 + 200 + 50 + 4 = 3254.
 
-### Zahlenstrahl als zentrales Bild
-Der Zahlenstrahl bis 1000 wird mit Unterteilungen (Hunderter, Fünfziger, Zehner) gelesen und beschriftet. Zahlen können geschätzt eingeordnet werden („Wo ungefähr liegt 640?“). Das stärkt das Zahlverständnis.
+Die farbliche Unterscheidung der Stellenwerte kann zunächst eine Hilfe sein; später sollte eine Ablösung erfolgen, sodass Stellenwerte aufgrund ihrer Position und nicht nur durch die Färbung interpretiert werden. Bündeln und Entbündeln werden handelnd durchgeführt: „Ich tausche zehn Zehnerstangen in eine Hunderterplatte.“
 
-> Die Null ist ein Platzhalter: In 305 gibt es keine Zehner – trotzdem muss die Stelle besetzt werden.
+### Zahlen mit genau 7 Teilen [[pkbkzl 1, 5–7, 12]]
+Ausgangsaufgabe: „Nimm Tausenderwürfel, Hunderterplatten, Zehnerstangen und Einerwürfel. Finde geschickt verschiedene Zahlen mit genau 7 Teilen. Übertrage in die Stellenwerttafel und notiere die Zahlen.“ Es dürfen auch alle Teile gleich sein, wie z. B. sieben Tausenderwürfel. Insgesamt gibt es 120 mögliche Zahlen; bei 3 Tausenderwürfeln gibt es 15, bei 2 Tausendern 21, bei 1 Tausender 28 und bei 0 Tausendern 36 verschiedene Zahlen – die Anzahlen stimmen mit den Dreieckszahlen überein. In einer dreistelligen Stellenwerttafel gibt es 36 mögliche Zahlen mit 7 Teilen.
+
+Für die Ergebnisse der Neunerreihe benötigt man immer 9 Teile, denn es wird immer ein Zehner weniger und ein Einer mehr (−10 + 1 = −9).
+
+### Schreib- und Sprechweise [[pkbkzl 2–3]]
+Zahlen werden geordnet („Lege zwei Hunderter, drei Zehner und fünf Einer.“), ungeordnet („Lege drei Zehner, zwei Hunderter und fünf Einer.“) und in konventioneller Sprechweise („Lege die Zahl Zweihundertfünfunddreißig.“) diktiert. Falls das Kind zu Zahlendrehern neigt, dann zunächst nur die Stellenwertsprechweise nutzen. „Wie notiere ich die Zahl stellengerecht? Wie notiere ich die Zahl, wenn es z. B. 0 Zehnerstangen gibt?“
+
+> Der Wert der Ziffer verändert sich durch die Position der Ziffer in einer mehrstelligen Zahl.
 
 ## Typische Fehler
-- Null als Platzhalter wird weggelassen (35 statt 305).
-- Zahlwörter wie „dreihundertfünf“ werden als 3005 notiert.
-- Beim Weiterzählen über Hunderter: 299, 300 wird zu 299, 2100.
+### Aus der Standortbestimmung [[pkbor1000 3–7]]
+- Bei der Übersetzung ins Zahlsymbol werden keine Nullen notiert (Bedeutung der Stellenwerte noch unklar).
+- Die Anzahl der Elemente eines Stellenwertes wird nicht an der korrekten Stelle in der Stellenwerttafel eingetragen, wenn Stellenwerte nicht besetzt sind.
+- Die Zahlen werden in die einzelnen Ziffern zerlegt statt in Stellenwerte.
+- Es wird nicht gebündelt, wenn die Anzahl an Elementen eines Stellenwertes die Bündelungseinheit überschreitet (zwei Ziffern an einer Stelle).
+- Am Zahlenstrahl wird z. B. 14 beim 14. Strich eingetragen, der 140 bedeutet (Skalierung unklar).
+- Die Zahlen werden nur nach dem Wert der Ziffern (ungeachtet ihres Stellenwertes) geordnet, z. B. 99 hinter 901 vor 1000.
+- Nachbarzahlen, deren Angabe einen Stellenwertübergang erfordert, werden nicht oder falsch notiert.
+
+### Weitere
+- Zahlwörter wie „dreihundertfünf“ werden als 3005 notiert. [[ohne Beleg]]
+- Beim Weiterzählen über Hunderter: Auf 299 folgt „2100“ statt 300. [[ohne Beleg]]
 
 ## Für Kinder
 **10 Hunderter** sind **1 Tausender**. Die Zahl **463** hat 4 Hunderter, 6 Zehner und 3 Einer.
@@ -45,51 +58,50 @@ Steht eine **0** in der Zahl, ist an dieser Stelle nichts. Bei **305** gibt es k
 
 ## Aufgaben
 - ★ Schreibe als Zahl: 5 H, 2 Z, 8 E. => 528
-- ★ Zerlege 706 in H, Z, E. => 7 H, 0 Z, 6 E
-- ★ Nenne die Nachbarhunderter von 463. => 400 und 500
-- ★ Zähle in Hunderterschritten von 50 bis 950. => 50, 150, 250, …, 950
+- ★ Zerlege in Hunderter, Zehner und Einer: 527, 314, 692. => 500 + 20 + 7, 300 + 10 + 4, 600 + 90 + 2
+- ★ Nenne Nachbarzehner und Nachbarhunderter von 423. => 420 und 430; 400 und 500
+- ★★ 2 H, 13 Z, 5 E – welche Zahl ist das? => 335
 - ★★ Ordne: 504, 450, 405, 540, 454. => 405, 450, 454, 504, 540
 - ★★ Welche Zahl liegt genau in der Mitte zwischen 300 und 400? => 350
-- ★★ Wie heißt die größte und die kleinste dreistellige Zahl? => 999 und 100
-- ★★ Runde auf Hunderter: 349, 651, 950. => 300, 700, 1000
-- ★★★ Bilde mit den Ziffernkarten 3, 0, 7 alle dreistelligen Zahlen. => 307, 370, 703, 730 (0 vorne zählt nicht)
-- ★★★ Ich habe 6 H, meine Zehnerziffer ist 3 kleiner, meine Einerziffer ist die Summe aus beiden. => 639
+- ★★ Bilde aus den Ziffern 3, 0, 7 die größte und die kleinste dreistellige Zahl. => 730 und 307
+- ★★★ Lege Zahlen mit genau 7 Teilen in eine dreistellige Stellenwerttafel. Wie viele findest du? => 36 (z. B. 700, 610, 601, …, 7)
+- ★★★ Lege 9, 18, 27, 36 mit Würfelmaterial. Wie viele Teile brauchst du? => immer 9 Teile
 - ★★★ Wie viele Zehner hat 1000? Wie viele Einer? => 100 Zehner, 1000 Einer
 
 ## Unterrichtsideen
-- **Tausend sammeln:** Die Klasse sammelt 1000 Dinge (Kronkorken, Büroklammern) und bündelt sie in Zehnerbecher und Hunderterkisten.
-- **Schätzglas:** Wöchentlich schätzen, wie viele Bohnen im Glas sind, dann bündelnd zählen.
-- **Zahlenstrahl im Flur:** Ein 10 m langer Strahl, jeder Meter ein Hunderter.
-- **Tausender-Buch:** Ein Buch mit 1000 Punkten – zehn Seiten zu je 100. Wie lange würde es dauern, alle zu zählen?
-- **Hunderter-Hüpfen:** Auf dem Schulhof einen Zahlenstrahl in Hunderter- und Zehnerschritten abschreiten.
-- **Zahlenrätsel für den Nachbarn:** „Ich liege zwischen 400 und 500, meine Einer sind 4 und meine Zehner 7.“
-- **Stellenwertkarten legen:** Mit großen Karten (100, 10, 1) Zahlen legen und „zusammenschieben“.
-- **Zahlen im Alltag:** Entfernungen, Seitenzahlen, Gewichte, Eintrittspreise bis 1000 sammeln.
-- **Schätzen und Zählen:** Mit Erbsen, Büroklammern oder Perlen Mengen von 100 und 1000 erfahrbar machen.
-- **Zahlenzauberer-Tricks:** „Denk dir eine dreistellige Zahl …“ – Zahlen verwandeln.
+### Aus PIKAS [[pkbzl1000 1–2]] [[pkbkzl 2–12]]
+- **Zahl unter der Lupe:** Die Kinder schlüpfen in die Rolle eines Zahlendetektivs und untersuchen eine Zahl (Einstieg mit 125): Zahlwort, Stellenwerttafel, 100 vor und zurück, Rechenstrich, Nachbarzahlen, bis 1000 ergänzen, Aufgaben, mit Geld legen. Möglichst wöchentlich. [[mat pkbzl1000ab:1]]
+- **Zahlendiktat zu zweit:** Ein Kind nennt eine Zahl, das andere legt sie mit Würfelmaterial und/oder zeichnet ein Zahlenbild.
+- **Mathekette:** „Ich habe die Startkarte. Wer hat 3 Hunderter und 4 Zehner?“ – „Ich habe die 340. Wer hat 2 H, 5 Z und 3 E?“
+- **Zahlen mit 7 Teilen:** gefundene Zahlen auf einzelne Kärtchen schreiben, sortieren (z. B. nach der Anzahl der Tausender) und Strategien beschreiben.
+- **Zahlen verändern:** „Die Zahl heißt … . Lege 8 Zehner/8 Einer dazu. Wie verändert sich die Zahl?“; Plättchen in der Stellenwerttafel verschieben.
+- **Standortbestimmung:** Orientierung im Zahlraum bis 1000. [[mat pkbsobor1000:1]]
+
+### Weitere Ideen
+- **Tausend sammeln:** Die Klasse sammelt 1000 Dinge und bündelt sie in Zehnerbecher und Hunderterkisten. [[ohne Beleg]]
+- **Zahlenstrahl im Flur:** Ein 10 m langer Strahl, jeder Meter ein Hunderter. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Zahlenjagd:** Zahlenkarten im Raum verstecken, Aufgaben wie „Finde die Zahl 758“.
-- **Wer ist näher dran?** Eine Zielzahl, Schätzwerte der Kinder, wer liegt am nächsten.
-- **Kartenspiel „Größte Zahl“:** Aus drei Ziffernkarten die größte oder kleinste Zahl legen.
-- **Stellenwert-Bingo:** „Eine Zahl mit 4 Hundertern und 0 Zehnern“.
-- **Zahlenfangen am Zahlenstrahl:** Ein Kind ist „Zahl“, die anderen raten durch Ja/Nein-Fragen.
+- **Hausnummern würfeln:** Mit dem Würfel Ziffern erzeugen und in H, Z, E eintragen (Mathekartei Nr. 37). [[pkbkzl 4]]
+- **Größte Zahl:** Mit … Teilen die größtmögliche Zahl legen und erklären, warum es die größte ist. [[pkbkzl 4]]
+- **Zahlenjagd:** Zahlenkarten im Raum verstecken, Aufgaben wie „Finde die Zahl 758“. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Dienes-Material, Stellenwerttafel, Zahlenstrahl mit Zehnerstrichen; zuerst Zahlen ohne Null, dann mit Null.
-- **Fördern:** Zahlen am Material legen, schreiben, sprechen; Zahlbilder und Zahlwort immer zusammen üben.
-- **Fordern:** Zahlen mit Bedingungen, Rundungsregeln, Zahlen über 1000 entdecken, Zahlenfolgen mit Mustern.
-- **Beobachten:** Die Platzhalter-Null und Zahlen wie 700, 070 prüfen, ob Kinder den Stellenwert verstanden haben.
+- **Zuerst kleinerer Zahlraum:** Lernende, die noch Schwierigkeiten bei der Übertragung in den höheren Zahlenraum haben, vorab durch eine konkrete Thematisierung der Struktur des Zahlaufbaus und strukturiertes Anschauungsmaterial unterstützen. [[pkbkzl 2]]
+- **Material:** Rechengeld, Tausenderbuch, Würfelmaterial stehen stets zur Verfügung. [[pkbzl1000 1]]
+- **Fordern:** Zahlen mit 7 Teilen in drei-, vier- und fünfstelligen Stellenwerttafeln vergleichen und allgemeine Aussagen begründen. [[pkbkzl 12]]
+- **Sprache:** Sprachspeicher mit den Kindern erarbeiten (der Tausenderwürfel, die Hunderterplatte, die Zehnerstange, der Einerwürfel, die Stellenwerttafel). [[pkbkzl 8–9]]
 
 ## Wortschatz
 - Hunderter: Bündel aus 10 Zehnern
 - Tausender: Bündel aus 10 Hundertern
 - Nachbarhunderter: die Hunderterzahlen davor und danach
-- Platzhalter-Null: zeigt, dass eine Stelle leer ist
-- dreistellig: Zahl mit Hundertern, Zehnern, Einern
-- Stellenwerttafel: Tabelle für H, Z, E
-- runden: Auf einen Stellenwert annähern
+- Stellenwerttafel: Tabelle für T, H, Z, E
+- bündeln: 10 gleiche Teile zum nächstgrößeren Teil tauschen
+- entbündeln: ein Teil in 10 kleinere Teile tauschen
+- Rechenstrich: Strich ohne Skalierung zum ungefähren Einordnen
 
 ## Bücher und Medien
-- PIKAS: „Zahlvorstellungen im Tausenderraum“
-- *Das Zahlenbuch 3* (Klett), *Flex und Flo 3*
+- PIKAS: Zahl unter der Lupe (Zahlraum bis 1000)
+- PIKAS kompakt: Zahlraumerweiterung – Zahlen legen
+- Mathe sicher können, Bausteine N1 A, N1 B, N2 A–C

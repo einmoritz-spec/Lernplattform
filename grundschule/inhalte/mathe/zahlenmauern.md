@@ -2,83 +2,99 @@
 titel: Zahlenmauern, Rechendreiecke und Entdeckerpäckchen
 bereich: muster
 klassen: 1, 2, 3, 4
-kurz: Substanzielle Aufgabenformate: rechnen, Muster entdecken, begründen.
+kurz: Substanzielle Aufgabenformate: rechnen, Muster entdecken, beschreiben und begründen.
 lehrplan: lsa-m12-muster, lsa-m12-funk, lsa-m34-muster, he-m-muster, th26-m-7, th10-m-5, kmk-m-ms1, kmk-m-p2, kmk-m-p3
 bild: mathe/zahlenmauer.svg
+buch: pkbzm 1–9 | pkbep 1–3 | pkbzket 1–2
 werkzeug: zahlenmauer
-schlagworte: Zahlenmauer, Rechendreieck, Entdeckerpäckchen, schöne Päckchen, operatives Üben, Zielzahl, substanzielle Aufgabenformate
+schlagworte: Zahlenmauer, Deckstein, Grundreihe, Grundzahl, Rechendreieck, Entdecker-Päckchen, schöne Päckchen, Zahlenketten, operatives Üben, Mittel zum Forschen, Konstanz der Summe
 ---
 ## Sachinfo
-Diese **substanziellen Aufgabenformate** verbinden Üben mit Entdecken. Sie haben eine einfache Regel, lassen aber tiefe Fragen zu.
+### Zahlenmauern [[pkbzm 2]]
+Zahlenmauern stellen ein vergleichsweise leicht zugängliches Aufgabenformat insbesondere für Kinder aus den unteren Jahrgangsstufen zum Entdecken, Beschreiben und Begründen mathematischer Zusammenhänge dar. Die Lernenden können durch Zahlenmauern Einsicht in Zahlbeziehungen erlangen und ihr Operationsverständnis (z. B. der Addition) vertiefen.
 
-### Zahlenmauern
-Je zwei benachbarte Steine ergeben addiert die Zahl im Stein darüber. Zahlenmauern üben **Addition und Subtraktion** und führen zu **Gleichungen mit Unbekannten** (propädeutisch). Beim Ergänzen ist Subtraktion nötig – ein natürlicher Anlass für Umkehraufgaben. Forscherfrage: Was passiert mit dem Deckstein, wenn ein Grundstein um 1 größer wird? (Der mittlere Grundstein wirkt in einer 3er-Mauer doppelt!)
+Die Zahlenmauern greifen auf additive Zusammenhänge (insbesondere auf das Teil-Ganzes-Verständnis) zurück. Die Zahlen in zwei nebeneinanderliegenden Steinen („Teile“) ergeben zusammen die Zahl im Stein darüber („Ganzes“). In der Auseinandersetzung mit den Zahlenmauern sind zwei Blickweisen zentral:
+- **Von unten nach oben** betrachtet, ergeben die Zahlen in nebeneinanderliegenden Steinen jeweils die Zahlen im Stein darüber, wodurch schließlich die **Deckzahl** ermittelt werden kann.
+- **Von oben nach unten** betrachtet, besteht die Zahl in einem Stein jeweils aus den Zahlen in den Steinen darunter. Ausdrücke wie „7 besteht aus 3 und 4“ oder „In 7 stecken 3 und 4“ können dabei unterstützen, dieses Verständnis auszudrücken.
+
+### Zahlenmauern systematisch verändern [[pkbzm 5–9]]
+Die Lernenden setzen sich mit systematischen Veränderungen an Zahlenmauern auseinander (z. B. Vertauschen oder Erhöhen von Zahlen in der Grundreihe) und entwickeln so ein vertieftes und vernetztes Verständnis für die zugrundeliegenden Zusammenhänge. „Wenn die größte Zahl in der Mitte steht, wird die Deckzahl am größten, denn die mittlere Grundzahl steckt zweimal in der Deckzahl.“
+
+Zu vorgegebenen Zahlen in der 2. und 3. Reihe finden die Kinder passende Zahlen für die Grundreihe und erkennen, dass es mehrere Möglichkeiten gibt. Zu einer vorgegebenen Deckzahl (z. B. 7) sollen möglichst viele verschiedene Zahlenmauern gefunden werden; dabei hilft ein systematisches Vorgehen: „Zuerst habe ich 7 + 0. Wenn ich ein Plättchen umdrehe, komme ich zu 6 + 1. Das mache ich so lange, bis alle umgedreht sind.“
+
+### Fachbegriffe und Mittel zum Forschen [[pkbzm 1–3, 6]]
+Wichtige Sprachmittel sind **Deckzahl**, **linke/mittlere/rechte Grundzahl**, Grundreihe, „nebeneinander“, „darüber“, „ergeben zusammen“. Mit **Plättchen** kann insbesondere das Verständnis für das Aufgabenformat ermöglicht werden. Mittel zum Markieren wie **Pfeile und Farben** können Lernenden helfen, eigene Entdeckungen zu machen und diese Entdeckungen in Beschreibungen und Begründungen auszudrücken. Mit Schablonen kann der Fokus auf bestimmte Entdeckungen gelenkt werden. [[mat pkbzmab:1]]
+
+### Entdecker-Päckchen [[pkbep 2–3]]
+Unter Entdecker-Päckchen (oder schönen Päckchen) werden operative Aufgabenserien verstanden, welche die Kinder zum Entdecken, Erforschen und Erklären anregen (z. B. 4 + 1, 5 + 2, 6 + 3, usw.). Entdecker-Päckchen mit Plusaufgaben bestehen aus kleinen, beziehungshaltigen Serien von zumeist vier bis fünf Rechenaufgaben, deren Summanden sich in konstanter Weise (z. B. immer um 1 größer/kleiner) verändern. Bei Päckchen mit Plusaufgaben, deren Summanden sich gegensinnig um den gleichen Wert verändern (z. B. aus 5 + 7 = 12 wird 4 + 8 = 12), bleibt das Ergebnis immer gleich (**Konstanz der Summe**).
+
+Die Schulung der Addition steht bei diesem Aufgabenformat jedoch nicht im Mittelpunkt. Vielmehr ist es notwendig, dass die Kinder bereits sicher im entsprechenden Zahlenraum rechnen können, um Entdeckungen machen und insbesondere auch begründen zu können. Grundsätzlich können Entdecker-Päckchen zu allen Operationen und in allen Zahlräumen eingesetzt werden. Zwei Blickweisen: **Von oben nach unten** verändern sich die einzelnen Zahlen immer in konstanter Weise oder bleiben gleich; **von links nach rechts** können die Auswirkungen der ersten und zweiten Zahl auf das Ergebnis in den Blick genommen werden.
+
+### Zahlenketten [[pkbzket 2]]
+Unter dem Aufgabenformat „Zahlenketten“ wird eine Kette von Zahlen verstanden, deren Zahlen sich durch wiederholte Addition einzelner Kettenglieder ergeben. Zunächst werden zwei beliebige Startzahlen ausgewählt; die Summe der beiden Startzahlen ergibt die dritte Zahl, die vierte ist die Summe der zweiten Startzahl und der dritten Zahl. Die letzte Zahl wird **Zielzahl** genannt. Allgemein gilt in einer Fünferkette: a, b, a+b, a+2b, 2a+3b (z. B. 6, 2, 8, 10, 18).
 
 ### Rechendreiecke
-Innen liegen Plättchen oder Zahlen in den drei Feldern, außen steht die Summe der beiden angrenzenden Felder. Rechendreiecke können vorwärts (innen → außen) und rückwärts (aus den Außenzahlen die Innenzahlen finden) gelöst werden. Rückwärts ist anspruchsvoller und lädt zum Probieren und systematischen Denken ein.
+Innen liegen Plättchen oder Zahlen in den drei Feldern, außen steht die Summe der beiden angrenzenden Felder. Rechendreiecke können vorwärts (innen → außen) und rückwärts (aus den Außenzahlen die Innenzahlen finden) gelöst werden. Rückwärts ist anspruchsvoller und lädt zum Probieren und systematischen Denken ein. [[ohne Beleg]]
 
-### Entdeckerpäckchen
-Aufgabenserien mit System, z. B. 3 + 7, 4 + 8, 5 + 9 … oder 23 + 15, 24 + 14, 25 + 13 … Kinder rechnen, entdecken Beziehungen, beschreiben die Veränderung und begründen sie („Beide Summanden werden um 1 größer, also wird das Ergebnis um 2 größer“; „Wenn ein Summand größer wird und der andere kleiner, bleibt die Summe gleich“). Das schult algebraisches Denken.
-
-### Forscherhefte
-In **Forscherheften** halten Kinder ihre Entdeckungen fest: Aufgabe, Beobachtung, Vermutung, Begründung. So entstehen Mathematik als **Denkprozess**, nicht als Rechenübung.
-
-> Das Ziel ist nicht nur das Ausrechnen, sondern das Begründen: „Warum ist das so?“
+> Um das Aufgabenformat ergiebig einzusetzen, ist es wichtig, die Lernenden nicht das gesamte Übungsformat durchrechnen zu lassen, sondern sie zum Entdecken, Beschreiben und Begründen anzuregen.
 
 ## Typische Fehler
-- Beim Rückwärtsrechnen in der Mauer wird addiert statt subtrahiert.
-- Entdeckerpäckchen werden gerechnet, aber das Muster wird nicht beschrieben.
+### Weitere
+- Beim Rückwärtsrechnen in der Mauer wird addiert statt subtrahiert. [[ohne Beleg]]
+- Entdeckerpäckchen werden gerechnet, aber das Muster wird nicht beschrieben. [[ohne Beleg]]
 
 ## Für Kinder
-In einer **Zahlenmauer** ergeben zwei Steine zusammen den Stein darüber.
+In einer **Zahlenmauer** ergeben zwei Steine, die nebeneinander liegen, zusammen die Zahl im Stein darüber.
 
-Rechne die **Entdeckerpäckchen** und schau genau hin: Was verändert sich? Was fällt dir auf?
+Rechne die **Entdecker-Päckchen** und schau genau hin: Was verändert sich? Warum ist das so?
 
 ## Bilder
 ![Zahlenmauer](mathe/zahlenmauer.svg)
 
 ## Aufgaben
-- ★ Zahlenmauer mit Grundsteinen 2, 5, 3. Deckstein? => 15 (7 und 8)
-- ★ Rechne: 2 + 8, 3 + 7, 4 + 6, 5 + 5. Was fällt dir auf? => immer 10; erster Summand +1, zweiter −1
-- ★ Ergänze die Mauer: oben 10, unten links 4. Mitte? => 6
-- ★★ Rechne und setze fort: 12 + 9, 13 + 9, 14 + 9 … => 21, 22, 23 … das Ergebnis wird immer um 1 größer
-- ★★ Grundsteine 1, 2, 3. Tausche die Reihenfolge. Wann wird der Deckstein am größten? => wenn die größte Zahl in der Mitte steht: 1, 3, 2 → 4 und 5 → 9
+- ★ Zahlenmauer mit den Grundzahlen 6, 4 und 3. Wie lautet die Deckzahl? => 17 (10 und 7)
+- ★ Rechne: 4 + 1, 5 + 2, 6 + 3, 7 + 4. Setze fort. => 5, 7, 9, 11; 8 + 5 = 13 (das Ergebnis wird immer um 2 größer)
+- ★ Ergänze die Mauer: oben 10, unten links 4. Was steht rechts? => 6
+- ★★ Rechne: 5 + 7, 4 + 8, 3 + 9, 2 + 10. Was fällt dir auf? => immer 12: die erste Zahl wird um 1 kleiner, die zweite um 1 größer
+- ★★ Grundzahlen 2, 3, 5: Wie musst du sie legen, damit die Deckzahl am größten wird? => 5 in die Mitte: 2, 5, 3 → 7 und 8 → 15
+- ★★ Finde alle zweistöckigen Zahlenmauern mit der Deckzahl 7. => 7+0, 6+1, 5+2, 4+3, 3+4, 2+5, 1+6, 0+7
+- ★★ Zahlenkette mit den Startzahlen 6 und 2. => 6, 2, 8, 10, 18
 - ★★ Rechendreieck: Außenzahlen 7, 9, 10. Innenzahlen? => 3, 4, 6
-- ★★★ Finde eine Dreiermauer mit Deckstein 20, bei der alle Grundsteine verschieden sind. => z. B. 2, 7, 4 (9, 11 → 20)
-- ★★★ Warum ist der Deckstein einer Dreiermauer immer: links + 2 · Mitte + rechts? => Der mittlere Stein geht in beide Steine der zweiten Reihe ein.
-- ★★★ Rechendreieck: Warum ist die Summe der Außenzahlen immer gerade? => Jede Innenzahl wird zweimal gezählt.
+- ★★★ Die linke Grundzahl wird um 1 größer. Was passiert mit der Deckzahl einer Dreiermauer? => Sie wird um 1 größer.
+- ★★★ Die mittlere Grundzahl wird um 1 größer. Was passiert mit der Deckzahl? => Sie wird um 2 größer, weil die mittlere Grundzahl zweimal in der Deckzahl steckt.
+- ★★★ Finde eine Zahlenkette mit der Zielzahl 50. => z. B. 10, 10, 20, 30, 50 (2a + 3b = 50)
 
 ## Unterrichtsideen
-- **Forscherhefte:** Kinder notieren Entdeckungen zu einer Mauer, begründen sie und stellen sie einander vor.
-- **Zielzahl-Wettbewerb:** Wer findet die meisten Mauern mit dem Deckstein 20?
-- **Rechendreieck-Rätsel:** Kinder stellen sich Rätsel mit fehlenden Zahlen.
-- **Mauern mit Material:** Aus Bechern oder Kartons Zahlenmauern bauen.
-- **Mauern in Familien:** Verschiedene Mauern mit gleichem Deckstein vergleichen.
-- **Zahlenmauern mit Zehnern/Hundertern:** Zahlenraum erweitern.
-- **Geschichten zu Mauern:** „Wie viele Murmeln liegen insgesamt?“
-- **Pyramiden im Schulhof:** Mit Kreide große Zahlenmauern malen, Kinder besetzen Steine.
+### Aus PIKAS [[pkbzm 1–9]] [[pkbep 1]]
+- **Unterrichtsreihe Zahlenmauern (ca. 8 Einheiten):** Zahlenmauern verstehen – systematisch verändern (vertauschen, linke/rechte/mittlere Grundzahl erhöhen) – Zahlen geschickt in die Grundreihe eintragen – Zahlenmauern vervollständigen – Zahlenmauern geschickt finden. [[mat pkbzmab:2]] [[mat pkbzmab:3]]
+- **Vermuten vor dem Rechnen:** „Vermute zunächst und rechne noch nicht aus: Wie ändert sich die Zahl im Deckstein, wenn …“
+- **Sprachspeicher:** gemeinsam anlegen und in jeder Einheit erweitern; die Lehrkraft ist Sprachvorbild.
+- **Unterrichtsreihe Entdecker-Päckchen:** kennenlernen – Plättchen als Mittel zum Forschen – fortsetzen – „ja oder nein?“ prüfen – eigene Päckchen und passende Beschreibungen erfinden. [[mat pkbepab:1]]
+
+### Weitere Ideen
+- **Pyramiden im Schulhof:** Mit Kreide große Zahlenmauern malen, Kinder besetzen Steine. [[ohne Beleg]]
+- **Zahlenmauern mit Zehnern/Hundertern:** Zahlenraum erweitern; vierstufige Mauern. [[pkbzm 1]]
 
 ## Spiele und Methoden
-- **Zahlenmauer-Memory:** Mauer und passender Deckstein.
-- **Wer erreicht die Zielzahl?** Mit Würfeln Basissteine bestimmen, Deckstein berechnen.
-- **Mauer-Duell:** Zwei Kinder füllen eine Mauer abwechselnd aus.
-- **Rechenpyramide:** Gruppen bauen eine große Zahlenmauer aus Karten.
-- **Ratespiel:** „Mein Deckstein ist 15, welche Basissteine?“
+- **Mathekonferenz:** Strategien zum Finden aller Zahlenmauern zur Deckzahl 7 austauschen und vergleichen. [[pkbzm 9]]
+- **Zahlenkarten legen:** Zahlenkarten in eine laminierte Zahlenmauer legen und mit Folienstift rechnen. [[pkbzm 7]]
+- **Ratespiel:** „Mein Deckstein ist 15, welche Grundzahlen?“ [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Mauern mit mehr Vorgaben, Zahlenraum bis 10, Plättchen zum Legen.
-- **Fördern:** Mauern mit 3 Steinen in der Basis; erst Vorwärts-, dann Rückwärtsrechnen.
-- **Fordern:** Mauern mit 5 oder 6 Steinen, Zahlen über 100, Mauern mit mehreren Lösungen, Begründungen („Warum geht es nicht?“).
-- **Hinweis:** Gleichungen mit Unbekannten können hier handelnd und nicht formal eingeführt werden.
+- **Reduktion** der Zahlenmauern auf 2 Ebenen zur Sicherung des Aufgabenverständnisses. [[pkbzm 1]]
+- **Erweiterung** der Zahlenmauern (z. B. vierstufige Zahlenmauern) und des Zahlenraums für höhere Jahrgangsstufen. [[pkbzm 1]]
+- **Fordern:** dreistöckige Zahlenmauern zur Deckzahl 7 finden. [[pkbzm 9]]
+- **Entdecker-Päckchen:** Mit variiertem Zahlenmaterial und zunehmend komplexeren Entdeckungen ist auch ein Einsatz in Klasse 3 und 4 möglich. [[pkbep 1]]
 
 ## Wortschatz
 - Zahlenmauer: Mauer aus Zahlensteinen
-- Deckstein: Stein ganz oben
-- Entdeckerpäckchen: Aufgabenfolge mit Muster
-- Basisstein: Stein in der untersten Reihe
-- Rechendreieck: Dreieck mit Zahlen in Ecken und Seiten
+- Deckzahl: Zahl im obersten Stein (Deckstein)
+- Grundreihe: unterste Reihe mit linker, mittlerer und rechter Grundzahl
+- Entdecker-Päckchen: Aufgabenfolge mit Muster
+- Zahlenkette: Startzahlen, Summen und Zielzahl
+- Rechendreieck: Dreieck mit Innen- und Außenzahlen
 - Vermutung: Annahme, die geprüft wird
 
 ## Bücher und Medien
-- PIKAS: „Zahlenmauern“, „Rechendreiecke“, „Entdeckerpäckchen“
+- PIKAS: Unterrichtsreihen Zahlenmauern, Entdecker-Päckchen und Zahlenketten (Gute Aufgaben)
 - *Das Zahlenbuch* (Klett) – substanzielle Aufgabenformate
