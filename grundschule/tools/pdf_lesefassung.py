@@ -15,6 +15,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("ein"); ap.add_argument("aus")
 ap.add_argument("--dpi", type=int, default=150)
 ap.add_argument("--qualitaet", type=int, default=70)
+ap.add_argument("--auslassen", default="", help="PDF-Seiten (z. B. 110,234), deren Bilder unverändert bleiben (Farbabweichung)")
 ap.add_argument("--behalten", action="store_true", help="Ausgabe auch bei Abweichungen behalten (nur zum Ansehen)")
 a = ap.parse_args()
 
@@ -71,6 +72,10 @@ def pruefen(ein, aus, seiten):
 
 pdf = pikepdf.open(a.ein)
 gesehen, neu, alt = set(), 0, 0
+auslassen = {int(x) for x in a.auslassen.split(",") if x.strip()}
+for nr, seite in enumerate(pdf.pages, 1):  # Bilder ausgelassener Seiten zuerst als „gesehen“ markieren
+    if nr in auslassen:
+        for roh in seite.images.values(): gesehen.add(roh.objgen)
 for seite in pdf.pages:
     breite_pt = float(seite.mediabox[2]) - float(seite.mediabox[0])
     for name, roh in seite.images.items():
