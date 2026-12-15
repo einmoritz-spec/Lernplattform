@@ -1049,7 +1049,7 @@ function ergaenzeZufall(regeln, eig, freie, lo, hi, alle, pruefen) {
    Ein Format gibt def.selbst = { wort, leer, passt, felder, loesen, pruefe, fertig, zKey?, aus? } an. */
 /* lineares System: Gleichungen [Koeffizienten, Wert] → ganzzahlige Lösung ≥ min für alle Zellen.
    Freie Unbekannte werden zufällig belegt; grund: "widerspruch" | "unmoeglich" (eindeutig, aber nicht ganz/negativ) | "" */
-function linLoesen(n, gl, lo, hi, ok, versuche = 800) {
+function linLoesen(n, gl, lo, hi, ok, versuche = 800, pref = null) {
   const M = gl.map(([v, w]) => [...v, +w]), piv = []; let r = 0;
   for (let c = 0; c < n && r < M.length; c++) {
     let p = r; for (let i = r + 1; i < M.length; i++) if (Math.abs(M[i][c]) > Math.abs(M[p][c])) p = i;
@@ -1062,7 +1062,8 @@ function linLoesen(n, gl, lo, hi, ok, versuche = 800) {
   const frei = [...Array(n).keys()].filter(c => !piv.includes(c));
   for (let t = 0; t < (frei.length ? versuche : 1); t++) {
     const l = t > versuche * .6 ? 0 : lo, h = t < versuche * .4 ? hi : Math.ceil(hi * (1 + t / 100));
-    const u = Array(n).fill(0); frei.forEach(c => u[c] = zufall(l, Math.max(l, h)));
+    // erster Versuch mit den bisherigen Werten (Kopie mit Veränderung: nur ändern, was sich ändern muss)
+    const u = Array(n).fill(0); frei.forEach(c => u[c] = t === 0 && pref ? pref[c] : zufall(l, Math.max(l, h)));
     piv.forEach((c, i) => { u[c] = M[i][n] - frei.reduce((a, f) => a + M[i][f] * u[f], 0); });
     if (u.every(v => Math.abs(v - Math.round(v)) < 1e-6)) { const w = u.map(Math.round); if (ok(w)) return { u: w, grund: "" }; }
   }
@@ -1075,14 +1076,14 @@ function linSelbst(o) {
   const sys = (d, eig) => { const Z = o.zellen(d); return [...(o.regeln?.(d) || []), ...Object.entries(eig).filter(([k, v]) => Z[k] && v != null).map(([k, v]) => [Z[k], v])]; };
   const gut = d => { const Z = Object.values(o.zellen(d)); return u => Z.every(v => skalar(v, u) >= min) && (!o.ok || o.ok(d, u)); };
   return {
-    wort: o.wort, aus: o.aus, zKey: o.zKey, min,
+    wort: o.wort, aus: o.aus, zKey: o.zKey, min, offen: it => { delete it.los; },
     leer: d => ({ eig: {}, sig: o.sig(d), ...(o.extra?.(d) || {}) }),
     passt: (d, it) => it.sig === o.sig(d),
     felder: d => o.felder ? o.felder(d) : Object.keys(o.zellen(d)),
     fertig: (d, it) => !!it.los,
-    loesen(d, it) { const r = linLoesen(o.vars(d), sys(d, it.eig), o.lo ?? 1, o.hi(d, it.eig), gut(d)); if (r.u) { it.los = r.u; return true; } delete it.los; return false; },
+    loesen(d, it, opt = {}) { const e = { ...(it.vl || {}), ...it.eig }, r = linLoesen(o.vars(d), sys(d, e), o.lo ?? 1, o.hi(d, e), gut(d), 800, opt.pref && it.los?.length === o.vars(d) ? it.los : null); if (r.u) { it.los = r.u; return true; } delete it.los; return false; },
     pruefe(d, it, eig) { const r = linLoesen(o.vars(d), sys(d, eig), o.lo ?? 1, o.hi(d, eig), gut(d), 120); return r.grund; },
-    werte(d, it) { const Z = o.zellen(d), w = {}; for (const k in Z) w[k] = it.los ? skalar(Z[k], it.los) : it.eig[k] ?? null; return w; },
+    werte(d, it) { const Z = o.zellen(d), w = {}; for (const k in Z) w[k] = it.los ? skalar(Z[k], it.los) : it.eig[k] ?? it.vl?.[k] ?? null; return w; },
   };
 }
 const SELBST_GRUND = { widerspruch: "Passt nicht zu den anderen Zahlen", unmoeglich: "Damit geht es nicht mit ganzen Zahlen ab 0 auf" };
@@ -1098,14 +1099,15 @@ function mitSelbst(def) {
       d.items.forEach(it => { if (S.fertig(d, it)) S.loesen(d, it); });
     },
     zahlSperre: d => d.eigen ? false : zs ? zs(d) : !ze,
-    zahlEdit(d, z, v) {
+    /* o.verdeckt: Zahl steht nur in der Lösung (Lückenaufgabe mit fester Lösung) */
+    zahlEdit(d, z, v, o = {}) {
       const it = d.items?.[z[0]];
       if (!(d.eigen && it?.eig)) return ze ? ze.call(this, d, z, v) : false;
-      const k = zKey(z), neu = { ...it.eig };
-      if (v == null) delete neu[k];
-      else { if (!Number.isInteger(v)) return "Bitte eine ganze Zahl eintragen"; if (v < (S.min ?? 0)) return S.min ? `Nur Zahlen ab ${S.min}` : "Keine negativen Zahlen"; neu[k] = v; }
-      const f = S.pruefe(d, it, neu); if (f) return SELBST_GRUND[f] || f;
-      const war = S.fertig(d, it); it.eig = neu;
+      const k = zKey(z), neu = { ...it.eig }, vl = { ...(it.vl || {}) };
+      delete neu[k]; delete vl[k];
+      if (v != null) { if (!Number.isInteger(v)) return "Bitte eine ganze Zahl eintragen"; if (v < (S.min ?? 0)) return S.min ? `Nur Zahlen ab ${S.min}` : "Keine negativen Zahlen"; (o.verdeckt ? vl : neu)[k] = v; }
+      const f = S.pruefe(d, it, { ...vl, ...neu }); if (f) return SELBST_GRUND[f] || f;
+      const war = S.fertig(d, it); it.eig = neu; if (Object.keys(vl).length) it.vl = vl; else delete it.vl;
       if (war && !S.loesen(d, it)) S.offen?.(it);
       return true;
     } };

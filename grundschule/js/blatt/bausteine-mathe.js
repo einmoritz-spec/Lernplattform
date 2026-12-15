@@ -1604,14 +1604,15 @@ const tabMalRegeln = d => { const [sp, zl] = tabMasse(d), R = []; for (let j = 0
 const TAB_MAL = {
   sig: d => "t·" + tabMasse(d).join("x"),
   fertig: (d, it) => !!it.zus,
-  loesen(d, it) {
+  loesen(d, it, opt = {}) {
+    if (opt.pref && it.zus) { const E = AB.propagiere(tabMalRegeln(d), { ...(it.vl || {}), ...it.eig, ...it.zus }); if (!E.konflikt && tabFelder(d).every(k => E.werte[k] != null)) return true; }
     const [sp, zl] = tabMasse(d), frei = [...Array.from({ length: sp }, (_, i) => "o" + i), ...Array.from({ length: zl }, (_, j) => "l" + j)], alle = tabFelder(d);
     const hi = Math.max(2, Math.min(+d.max || 10, +d.maxL || 10)), rand = w => tabVerschieden(Array.from({ length: sp }, (_, i) => w["o" + i])) && tabVerschieden(Array.from({ length: zl }, (_, j) => w["l" + j]));
-    const ex = AB.ergaenzeZufall(tabMalRegeln(d), it.eig, frei, 1, Math.max(hi, sp, zl), alle, rand) || AB.ergaenzeZufall(tabMalRegeln(d), it.eig, frei, 1, Math.max(hi, sp, zl), alle);
+    const ex = AB.ergaenzeZufall(tabMalRegeln(d), { ...(it.vl || {}), ...it.eig }, frei, 1, Math.max(hi, sp, zl), alle, rand) || AB.ergaenzeZufall(tabMalRegeln(d), { ...(it.vl || {}), ...it.eig }, frei, 1, Math.max(hi, sp, zl), alle);
     if (ex) { it.zus = ex; return true; } delete it.zus; return false;
   },
   pruefe: (d, it, eig) => AB.propagiere(tabMalRegeln(d), eig).konflikt != null ? "widerspruch" : "",
-  werte: (d, it) => AB.propagiere(tabMalRegeln(d), { ...it.eig, ...(it.zus || {}) }).werte,
+  werte: (d, it) => AB.propagiere(tabMalRegeln(d), { ...(it.vl || {}), ...it.eig, ...(it.zus || {}) }).werte,
 };
 const tabS = d => d.op === "·" ? TAB_MAL : TAB_PLUS, tabSig = d => "t" + (d.op === "·" ? "·" : "+") + tabMasse(d).join("x");
 function tabSelbstRender(d, c) {
@@ -1638,7 +1639,7 @@ const TAB_SELBST = {
   wort: ["Tabelle", "Tabellen"], einzeln: true, aus: ["geordnet"],
   leer: d => ({ eig: {}, sig: tabSig(d) }), passt: (d, it) => it.sig === tabSig(d), felder: tabFelder,
   fertig: (d, it) => tabS(d).fertig(d, it), offen: it => { delete it.los; delete it.zus; },
-  loesen: (d, it) => tabS(d).loesen(d, it), pruefe: (d, it, eig) => tabS(d).pruefe(d, it, eig), werte: (d, it) => tabS(d).werte(d, it),
+  loesen: (d, it, opt) => tabS(d).loesen(d, it, opt), pruefe: (d, it, eig) => tabS(d).pruefe(d, it, eig), werte: (d, it) => tabS(d).werte(d, it),
 };
 baustein("rechentabelle", {
   name: "Rechentabelle", kat: "mathe", such: "plustabelle maltabelle einmaleins", ic: "M4 4h16v16H4zM4 9h16M9 4v16M5.5 6.5h2M6.5 5.5v2",

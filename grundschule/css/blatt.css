@@ -1733,7 +1733,19 @@ body.ab-dunkel .ab-bib-vs svg{filter:invert(1) hue-rotate(180deg) contrast(.78) 
 .ab-selbst-tasten span{display:flex;align-items:center;gap:6px}
 .ab-selbst-tasten kbd{height:18px;font-size:10px}
 /* Eingabefeld im Blatt beim Selbst-Eintragen: kleiner Hinweis auf Tab und Enter */
-.ab-elinline.ab-selbst-ein::after{content:"Tab weiter · Enter fertig";position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;font:600 10.5px Nunito,sans-serif;color:#fff;background:rgba(30,38,51,.86);padding:3px 8px;border-radius:6px;pointer-events:none}
+.ab-elinline.ab-selbst-ein::after{content:"Tab weiter · Enter fertig · ⇧ Enter nur Lösung";position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;font:600 10.5px Nunito,sans-serif;color:#fff;background:rgba(30,38,51,.86);padding:3px 8px;border-radius:6px;pointer-events:none}
 body.ab-dunkel .ab-selbst-k.s-fertig{background:rgba(47,138,87,.16);border-color:rgba(47,138,87,.45);color:#6fcf97}
 body.ab-dunkel .ab-selbst-fertig{background:rgba(122,165,245,.12);border-color:rgba(122,165,245,.35);color:#9dbdf7}
 body.ab-dunkel .ab-selbst-fertig.erledigt{background:none;border-color:var(--linie);color:var(--grau)}
+/* „+“-Menü beim Selbst-Eintragen */
+.ab-selbst-pop{padding:6px}
+.ab-selbst-menue{display:grid;gap:2px;min-width:230px}
+.ab-selbst-menue>button{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;font:600 13.5px Nunito,sans-serif;color:var(--tinte);text-align:left}
+.ab-selbst-menue>button:hover{background:var(--flaeche)}
+.ab-selbst-menue>button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;color:var(--grau)}
+.ab-selbst-menue>button small{margin-left:auto;font:700 12px Nunito,sans-serif;color:var(--akzent)}
+.ab-selbst-sch{padding:8px 10px 6px;border-top:1px solid var(--linie);margin-top:4px}
+.ab-selbst-sch span{display:block;font:600 12px Nunito,sans-serif;color:var(--grau);margin-bottom:7px}
+.ab-selbst-sch div{display:flex;gap:5px}
+.ab-selbst-sch button{flex:1;display:grid;place-items:center;padding:5px 0;border-radius:7px;border:1px solid var(--linie);font:700 13px Nunito,sans-serif;color:var(--akzent)}
+.ab-selbst-sch button:hover{background:rgba(45,108,223,.08);border-color:rgba(45,108,223,.4)}

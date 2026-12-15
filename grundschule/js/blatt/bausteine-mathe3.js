@@ -288,9 +288,10 @@ const MPH_SELBST = {
   leer: () => ({ h: [null, null, null, null, null, null], sicht: [], eig: {} }),
   passt: () => true, felder: () => ["0", "1", "2", "3", "4", "5"],
   fertig: (d, it) => !!it.zus, offen: it => { delete it.zus; },
-  loesen(d, it) {
-    const k = +d.keller || 9, gross = Math.max(k, ...Object.values(it.eig));
-    const ex = AB.ergaenzeZufall(hausRegeln, it.eig, [0, 1, 2], 1, k, [0, 1, 2, 3, 4, 5]) || AB.ergaenzeZufall(hausRegeln, it.eig, [0, 1, 2], 1, gross, [0, 1, 2, 3, 4, 5]);
+  loesen(d, it, opt = {}) {
+    if (opt.pref && it.zus) { const E = AB.propagiere(hausRegeln, { ...(it.vl || {}), ...it.eig, ...it.zus }); if (!E.konflikt && [0, 1, 2, 3, 4, 5].every(k => E.werte[k] != null)) return true; }
+    const k = +d.keller || 9, gross = Math.max(k, ...Object.values(it.eig), ...Object.values(it.vl || {}));
+    const e = { ...(it.vl || {}), ...it.eig }, ex = AB.ergaenzeZufall(hausRegeln, e, [0, 1, 2], 1, k, [0, 1, 2, 3, 4, 5]) || AB.ergaenzeZufall(hausRegeln, e, [0, 1, 2], 1, gross, [0, 1, 2, 3, 4, 5]);
     if (ex) { it.zus = ex; return true; } delete it.zus; return false;
   },
   pruefe: (d, it, eig) => AB.propagiere(hausRegeln, eig).konflikt != null ? "widerspruch" : "",
@@ -329,7 +330,7 @@ baustein("malplushaus", {
     let svg = "";
     d.items.forEach((it, i) => {
       const p = R.pos(i), ox = p.x + (R.zw - hw) / 2, oy = p.z * (ih + gap);
-      const E = it.eig ? AB.propagiere(hausRegeln, { ...it.eig, ...(it.zus || {}) }) : null, hv = E ? [0, 1, 2, 3, 4, 5].map(k => E.werte[k] ?? null) : it.h;
+      const E = it.eig ? AB.propagiere(hausRegeln, { ...(it.vl || {}), ...it.eig, ...(it.zus || {}) }) : null, hv = E ? [0, 1, 2, 3, 4, 5].map(k => E.werte[k] ?? null) : it.h;
       const [a, b, cc, w1, w2, dach] = hv, s = k => E ? it.eig[k] != null : it.sicht.includes(k);
       svg += S.pfad(`M${r2(ox - 2)} ${r2(oy + dachH)}L${r2(ox + hw / 2)} ${r2(oy + .5)}L${r2(ox + hw + 2)} ${r2(oy + dachH)}Z`, { d: .45, fill: "#fff" });
       const dw = Math.max(kw, stellen * 3 + 5);
