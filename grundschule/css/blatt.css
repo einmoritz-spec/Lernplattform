@@ -1604,7 +1604,8 @@ body.ab-dunkel .ab-bbv-blatt>svg{filter:invert(1) hue-rotate(180deg) contrast(.7
 body.ab-dunkel .ab-bbv-blatt>svg image{filter:brightness(.66) contrast(1.282) hue-rotate(180deg) invert(1)}
 @media screen{
 body.ab-dunkel .ab-rahmen.handy .ab-datei-leiste,body.ab-dunkel .ab-rahmen.handy .ab-datei-nav>button,body.ab-dunkel .ab-rahmen.handy .ab-datei-nav>button.an,body.ab-dunkel .ab-rahmen.handy .ab-datei-nav>button:hover,
-body.ab-dunkel .ab-rahmen.handy .ab-ausgabe-reihe,body.ab-dunkel .ab-rahmen.handy .ab-ausgabe,body.ab-dunkel .ab-rahmen.schmal .ab-alle-leiste .ab-bib-suche{background:var(--karte);color:var(--tinte)}
+body.ab-dunkel .ab-rahmen.handy .ab-ausgabe-reihe,body.ab-dunkel .ab-rahmen.handy .ab-ausgabe{background:var(--karte);color:var(--tinte)}
+body.ab-dunkel .ab-rahmen.schmal .ab-alle-leiste .ab-bib-suche{background:#24272b;border-color:var(--linie)}
 body.ab-dunkel .ab-rahmen.handy .ab-datei-nav>button,body.ab-dunkel .ab-rahmen.handy .ab-ausgabe{border-bottom-color:var(--linie)}
 body.ab-dunkel .ab-rahmen.handy .ab-ausgabe:active,body.ab-dunkel .ab-rahmen.handy .ab-datei-nav>button:active{background:var(--flaeche)}
 body.ab-dunkel .ab-rahmen.handy .ab-ausgabe:hover{box-shadow:none}
@@ -1620,3 +1621,5 @@ body.ab-dunkel .ab-rahmen.handy .ab-karte-wz .ab-ik{background:rgba(46,50,55,.92
 .ab-rahmen.schmal .ab-alle-leiste [data-bbf]{flex:1 1 0;min-width:0;display:flex}
 .ab-rahmen.schmal .ab-alle-leiste [data-bbf] button{flex:auto;padding:0 6px;white-space:nowrap}
 .ab-rahmen.schmal .ab-alle-leiste:has([data-bbf])>.ab-bbk-knopf{flex:none;align-self:stretch;height:auto;padding:0 10px;border-radius:10px}
+/* Suchfelder im dunklen Modus: das Eingabefeld liegt ohne eigenen Kasten im Suchrahmen */
+body.ab-dunkel .ab-bib-suche input:not([type=range]):not([type=checkbox]),body.ab-dunkel .ab-bro-kopf input{background:none!important;border:0!important;box-shadow:none;color:var(--tinte)}
