@@ -459,17 +459,70 @@ function wgAnsichten(h) {
   return { vorne: [n, hm, (a, b) => vorne[a] > hm - 1 - b], rechts: [n, hm, (a, b) => rechts[a] > hm - 1 - b], oben: [n, n, (a, b) => h[b][a] > 0] };
 }
 const ANSICHT_WORT = { vorne: "vorne", rechts: "rechts", oben: "oben" };
-/* Ablenker und Fehler je Gebäude (fest gespeichert, damit das Blatt beim Neuzeichnen gleich bleibt) */
-function wgVariante(h) {
-  const n = h.length, gleich = (a, b) => JSON.stringify(a) === JSON.stringify(b), kopie = () => h.map(r => r.slice());
-  // im Schrägbild sicher sichtbar: vordere Reihe und rechte Spalte
-  const sicht = []; for (let s = 0; s < n; s++) sicht.push([n - 1, s]); for (let r = 0; r < n - 1; r++) sicht.push([r, n - 1]);
-  const aendern = (verbot = []) => { for (let t = 0; t < 80; t++) { const x = kopie(), [r, s] = sicht[z(0, sicht.length - 1)], dv = wahl([-1, 1, 1]); x[r][s] = Math.max(0, Math.min(4, x[r][s] + dv)); if (!gleich(x, h) && !verbot.some(v => gleich(v, x))) return x; } const x = kopie(); x[n - 1][0] = Math.min(4, x[n - 1][0] + 1); return x; };
-  const spiegel = h.map(r => r.slice().reverse()), a1 = gleich(spiegel, h) ? aendern() : spiegel, a2 = aendern([a1]);
-  const plaene = mischen([h, a1, a2]);
-  let fehler; for (let t = 0; t < 80; t++) { const [r, s] = sicht[z(0, sicht.length - 1)], v = h[r][s] + wahl([-1, 1, 2]); if (v >= 0 && v <= 4 && v !== h[r][s]) { fehler = { r, s, v }; break; } }
-  return { plaene, richtig: plaene.findIndex(p => gleich(p, h)), fehler: fehler || { r: n - 1, s: 0, v: h[n - 1][0] + 1 }, ans: mischen(["vorne", "rechts", "oben"]) };
+/* ---------- Gebäude aus beliebigem Blickwinkel (wie im Bauwerkzeug: Axonometrie mit yaw/pitch) ---------- */
+const RAD = Math.PI / 180, WG_FARBE = { o: "#ffffff", v: "#dbe7f7", h: "#dbe7f7", l: "#c3d5ef", r: "#a9c2e6" };
+/* Flächen in Zeichenreihenfolge (hinten → vorne); ohne blick: Schrägbild (Kavalier wie wgSvg); o.fest: feste Höhe 4 (Vergleich) */
+function wgFlaechen(h, k, blick, o = {}) {
+  const n = h.length, F = [], nb = (r, s) => r < 0 || s < 0 || r >= n || s >= n ? 0 : h[r][s];
+  if (!blick) {
+    const t = .42, dx = k * t, dy = k * t, hmax = o.fest ? 4 : Math.max(1, ...h.flat()), P = (s, r, zz) => [s * k + (n - 1 - r) * dx, (hmax - zz) * k + r * dy];
+    const w = []; for (let r = 0; r < n; r++) for (let s = 0; s < n; s++) for (let zz = 0; zz < h[r][s]; zz++) w.push([s, r, zz]);
+    w.sort((a, b) => a[1] - b[1] || a[2] - b[2] || a[0] - b[0]);
+    for (const [s, r, zz] of w) { const [x, y] = P(s, r, zz + 1);
+      F.push({ id: `${s},${r},${zz},o`, seite: "o", q: [[x, y], [x + dx, y - dy], [x + k + dx, y - dy], [x + k, y]] }, { id: `${s},${r},${zz},r`, seite: "r", q: [[x + k, y], [x + k + dx, y - dy], [x + k + dx, y + k - dy], [x + k, y + k]] }, { id: `${s},${r},${zz},v`, seite: "v", q: [[x, y], [x + k, y], [x + k, y + k], [x, y + k]] }); }
+    return F;
+  }
+  const cy = Math.cos(blick.yaw * RAD), sy = Math.sin(blick.yaw * RAD), cp = Math.cos(blick.pitch * RAD), sp = Math.sin(blick.pitch * RAD);
+  const pr = (x, y, z) => { const X = x - n / 2, Z = z - n / 2, x1 = X * cy - Z * sy, z1 = X * sy + Z * cy; return [x1 * k, -(y * cp - z1 * sp) * k, y * sp + z1 * cp]; };
+  const NV = { o: [0, 1, 0], v: [0, 0, 1], h: [0, 0, -1], l: [-1, 0, 0], r: [1, 0, 0] }, sicht = v => v[1] * sp + (v[0] * sy + v[2] * cy) * cp > 1e-6;
+  for (let r = 0; r < n; r++) for (let s = 0; s < n; s++) for (let z = 0; z < h[r][s]; z++) {
+    const frei = { o: z === h[r][s] - 1, v: nb(r + 1, s) <= z, h: nb(r - 1, s) <= z, l: nb(r, s - 1) <= z, r: nb(r, s + 1) <= z };
+    const P = { o: [[s, z + 1, r], [s + 1, z + 1, r], [s + 1, z + 1, r + 1], [s, z + 1, r + 1]], v: [[s, z, r + 1], [s + 1, z, r + 1], [s + 1, z + 1, r + 1], [s, z + 1, r + 1]], h: [[s, z, r], [s + 1, z, r], [s + 1, z + 1, r], [s, z + 1, r]], l: [[s, z, r], [s, z, r + 1], [s, z + 1, r + 1], [s, z + 1, r]], r: [[s + 1, z, r], [s + 1, z, r + 1], [s + 1, z + 1, r + 1], [s + 1, z + 1, r]] };
+    for (const seite of "ovhlr") if (frei[seite] && sicht(NV[seite])) { const q = P[seite].map(v => pr(...v)); F.push({ id: `${s},${r},${z},${seite}`, seite, q: q.map(p => [p[0], p[1]]), t: q.reduce((a, p) => a + p[2], 0) / 4 }); }
+  }
+  return F.sort((a, b) => a.t - b.t);
 }
+/* Bild fürs Blatt: mit Blick wie im Bauwerkzeug gedreht, sonst klassisches Schrägbild */
+function wgBild(h, k, blick, farbe) {
+  if (!blick) return wgSvg(h, k, farbe);
+  const F = wgFlaechen(h, k, blick), xs = F.flatMap(f => f.q.map(p => p[0])), ys = F.flatMap(f => f.q.map(p => p[1]));
+  if (!F.length) return { svg: "", w: k, h: k, y0: 0 };
+  const x0 = Math.min(...xs), y0 = Math.min(...ys);
+  const svg = F.map(f => `<path d="M${f.q.map(p => r2(p[0] - x0) + " " + r2(p[1] - y0)).join("L")}Z" fill="${f.seite === "v" || f.seite === "h" ? (farbe || WG_FARBE.v) : WG_FARBE[f.seite]}" stroke="#2f3a46" stroke-width=".3" stroke-linejoin="round"/>`).join("");
+  return { svg, w: Math.max(...xs) - x0, h: Math.max(...ys) - y0, y0: 0 };
+}
+/* Sehen zwei Baupläne im Bild gleich aus? (verdeckte Würfel) – Abtasten: vorderste Fläche je Punkt vergleichen */
+function wgGleich(h1, h2, blick) {
+  if (JSON.stringify(h1) === JSON.stringify(h2)) return true;
+  if (h1.length !== h2.length) return false;
+  const A = wgFlaechen(h1, 1, blick, { fest: true }), B = wgFlaechen(h2, 1, blick, { fest: true });
+  const box = L => L.forEach(f => { f.bx = [Math.min(...f.q.map(p => p[0])), Math.max(...f.q.map(p => p[0])), Math.min(...f.q.map(p => p[1])), Math.max(...f.q.map(p => p[1]))]; });
+  box(A); box(B);
+  const alle = [...A, ...B]; if (!alle.length) return true;
+  const X0 = Math.min(...alle.map(f => f.bx[0])), X1 = Math.max(...alle.map(f => f.bx[1])), Y0 = Math.min(...alle.map(f => f.bx[2])), Y1 = Math.max(...alle.map(f => f.bx[3]));
+  const oben = (L, x, y) => { for (let i = L.length - 1; i >= 0; i--) { const f = L[i], b = f.bx; if (x < b[0] || x > b[1] || y < b[2] || y > b[3]) continue; const q = f.q; let d = false; for (let a = 0, c = q.length - 1; a < q.length; c = a++) if ((q[a][1] > y) !== (q[c][1] > y) && x < (q[c][0] - q[a][0]) * (y - q[a][1]) / (q[c][1] - q[a][1]) + q[a][0]) d = !d; if (d) return f.id; } return ""; };
+  const N = 64;
+  for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) { const x = X0 + (i + .5) / N * (X1 - X0), y = Y0 + (j + .5) / N * (Y1 - Y0); if (oben(A, x, y) !== oben(B, x, y)) return false; }
+  return true;
+}
+/* Ablenker und Fehler je Gebäude (fest gespeichert, damit das Blatt beim Neuzeichnen gleich bleibt).
+   „passt“: anz Baupläne, davon einer das Gebäude; ok[j] = von Hand gesetzt (true/false) oder null = automatisch (sieht gleich aus) */
+const wgSchluessel = (h, blick) => JSON.stringify([h, blick || null]);
+function wgVariante(h, blick, anz = 3) {
+  const n = h.length, gleich = (a, b) => JSON.stringify(a) === JSON.stringify(b), kopie = () => h.map(r => r.slice());
+  const zellen = []; for (let r = 0; r < n; r++) for (let s = 0; s < n; s++) zellen.push([r, s]);
+  // ohne Blick (Schrägbild) sicher sichtbar: vordere Reihe und rechte Spalte; mit Blick: geprüft, dass das Bild anders aussieht
+  const sicht = blick ? zellen : (() => { const a = []; for (let s = 0; s < n; s++) a.push([n - 1, s]); for (let r = 0; r < n - 1; r++) a.push([r, n - 1]); return a; })();
+  const anders = x => !gleich(x, h) && (!blick || !wgGleich(x, h, blick));
+  const aendern = (verbot = []) => { for (let t = 0; t < 60; t++) { const x = kopie(), [r, s] = sicht[z(0, sicht.length - 1)], dv = wahl([-1, 1, 1]); x[r][s] = Math.max(0, Math.min(4, x[r][s] + dv)); if (!verbot.some(v => gleich(v, x)) && anders(x)) return x; } const x = kopie(); x[n - 1][0] = Math.min(4, x[n - 1][0] + 1); return x; };
+  const spiegel = h.map(r => r.slice().reverse()), abl = [];
+  if (anders(spiegel)) abl.push(spiegel);
+  while (abl.length < anz - 1) abl.push(aendern(abl));
+  const plaene = mischen([h, ...abl.slice(0, anz - 1)]);
+  let fehler; for (let t = 0; t < 80; t++) { const [r, s] = sicht[z(0, sicht.length - 1)], v = h[r][s] + wahl([-1, 1, 2]); if (v < 0 || v > 4 || v === h[r][s]) continue; const x = kopie(); x[r][s] = v; if (anders(x)) { fehler = { r, s, v }; break; } }
+  return { fuer: wgSchluessel(h, blick), plaene, ok: plaene.map(() => null), auto: plaene.map(p => gleich(p, h) || (blick ? wgGleich(p, h, blick) : wgGleich(p, h, null))), fehler: fehler || { r: n - 1, s: 0, v: h[n - 1][0] + 1 }, ans: mischen(["vorne", "rechts", "oben"]) };
+}
+const wgRichtig = (v, j) => v.ok?.[j] ?? v.auto?.[j] ?? false;
 const wgQuader = h => {
   const n = h.length, rs = [], ss = []; for (let r = 0; r < n; r++) for (let s = 0; s < n; s++) if (h[r][s]) { rs.push(r); ss.push(s); }
   if (!rs.length) return { fehlt: 0, q: [0, 0, 0] };
@@ -479,13 +532,13 @@ const wgQuader = h => {
 
 /* ---------- eigene Gebäude (gemeinsam für „Würfelgebäude“ und „Ansichten“) ----------
    key: Liste der Gebäude im Baustein (d.geb bzw. d.items); im Bearbeiten-Bereich als Kacheln mit kleinem Schrägbild */
-const wgMini = h => { const W = wgSvg(h, 6, "#dbe7f7", { d: .5 }); return `<svg viewBox="${r2(-1)} ${r2(W.y0 - 1)} ${r2(W.w + 2)} ${r2(W.h + 2)}">${W.svg}</svg>`; };
+const wgMini = (h, blick) => { const W = blick ? wgBild(h, 6, blick) : wgSvg(h, 6, "#dbe7f7", { d: .5 }); return `<svg viewBox="${r2(-1)} ${r2(W.y0 - 1)} ${r2(W.w + 2)} ${r2(W.h + 2)}">${W.svg}</svg>`; };
 const PLUS_IC = '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>';
 const wgEigen = key => ({
   feld: { t: "eigen", k: "wgEig", l: "Gebäude", html: d => {
     const an = !!d.eigen, liste = Array.isArray(d[key]) ? d[key] : [];
     let h = `<div class="ab-seg" style="margin-bottom:10px"><button data-a="wgArt" data-v="0" class="${an ? "" : "an"}">Zufällig</button><button data-a="wgArt" data-v="1" class="${an ? "an" : ""}">Selbst bauen</button></div>`;
-    if (an) h += `<div class="wg-kacheln">${liste.map((g, i) => `<span style="position:relative"><button class="wg-kachel" data-a="wgBauen" data-i="${i}" data-tip="Gebäude ${i + 1} bauen"><b>${i + 1}</b>${wgMini(g)}</button>${liste.length > 1 ? `<button class="wg-kachel-weg" data-a="wgWeg" data-i="${i}" data-tip="Entfernen">×</button>` : ""}</span>`).join("")}<button class="wg-kachel plus" data-a="wgBauen" data-i="neu" data-tip="Neues Gebäude bauen">${PLUS_IC}</button></div>`;
+    if (an) h += `<div class="wg-kacheln">${liste.map((g, i) => `<span style="position:relative"><button class="wg-kachel" data-a="wgBauen" data-i="${i}" data-tip="Gebäude ${i + 1} bauen"><b>${i + 1}</b>${wgMini(g, d[key + "Blick"]?.[i])}</button>${liste.length > 1 ? `<button class="wg-kachel-weg" data-a="wgWeg" data-i="${i}" data-tip="Entfernen">×</button>` : ""}</span>`).join("")}<button class="wg-kachel plus" data-a="wgBauen" data-i="neu" data-tip="Neues Gebäude bauen">${PLUS_IC}</button></div>`;
     return h;
   } },
   aktion: {
@@ -495,21 +548,21 @@ const wgEigen = key => ({
       else { delete d.eigen; }
       AB.B[d.typ].gen(d);
     },
-    wgWeg(d, ds) { if (d[key]?.length > 1) { d[key].splice(+ds.i, 1); d.n = d[key].length; AB.B[d.typ].gen(d); } },
+    wgWeg(d, ds) { if (d[key]?.length > 1) { d[key].splice(+ds.i, 1); d[key + "Blick"]?.splice(+ds.i, 1); d.n = d[key].length; AB.B[d.typ].gen(d); } },
     wgBauen(d, ds) {
-      const neu = ds.i === "neu", i = neu ? d[key].length : +ds.i, alt = neu ? null : d[key][i];
-      AB.wuerfelEd?.oeffnen(alt, { n: alt?.length || d[key][d[key].length - 1]?.length || 3, titel: `Würfelgebäude ${i + 1}`, fertig: h => {
-        AB.blattMerken?.(); d[key][i] = h; d.n = d[key].length; AB.B[d.typ].gen(d); AB.blattGeaendert?.();
+      const neu = ds.i === "neu", i = neu ? d[key].length : +ds.i, alt = neu ? null : d[key][i], bk = key + "Blick";
+      AB.wuerfelEd?.oeffnen(alt, { n: alt?.length || d[key][d[key].length - 1]?.length || 3, blick: neu ? null : d[bk]?.[i], titel: `Würfelgebäude ${i + 1}`, fertig: (h, blick) => {
+        AB.blattMerken?.(); d[key][i] = h; (d[bk] ||= [])[i] = blick; d.n = d[key].length; AB.B[d.typ].gen(d); AB.blattGeaendert?.();
       } });
     },
   },
 });
-AB.wgEigen = wgEigen;
+AB.wgEigen = wgEigen; AB.wuerfelBild = wgBild; AB.wuerfelGleich = wgGleich;
 const WG_EIG = wgEigen("geb");
 
 function wgTeil(d, c, h, v, i) {
-  const k = 7.5, n = h.length, modus = d.modus || "bauplan", o = { fam: c.fam, size: c.size * .9 };
-  const sb = (kk = k, x = 0, y = 0) => { const W = wgSvg(h, kk); return { svg: g(y - W.y0, W.svg, x), w: W.w, h: W.h - W.y0 }; };
+  const k = 7.5, n = h.length, modus = d.modus || "bauplan", o = { fam: c.fam, size: c.size * .9 }, blick = d.eigen ? d.gebBlick?.[i] : null;
+  const sb = (kk = k, x = 0, y = 0) => { const W = wgBild(h, kk, blick); return { svg: g(y - W.y0, W.svg, x), w: W.w, h: W.h - W.y0 }; };
   let svg = "", y = 0, w = 0;
   const zeile = (t, wert, x = 0) => { const lw = txtBreite(t, o); svg += txt(x, y + 4.5, t, o) + antwort(x + lw, y + 5, 12, c.loes ? wert : null, c); w = Math.max(w, x + lw + 14); y += 8; };
   const plan = (werte, zeige, x, yy, bk = 9) => g(yy, bauplanSvg(h, bk, { werte, zeige, loes: c.loes, fam: c.fam }), x);
@@ -524,11 +577,11 @@ function wgTeil(d, c, h, v, i) {
   else if (modus === "zaehlen") zeile("Würfel: ", summe);
   else if (modus === "quader") { const Q = wgQuader(h); zeile("Es fehlen: ", Q.fehlt); }
   else if (modus === "passt" && v) {
-    const bk = 6.5, ab = 5, gw = 3 * n * bk + 2 * ab, x0 = Math.max(0, (w - gw) / 2); w = Math.max(w, gw);
+    const np = v.plaene.length, bk = np > 3 ? 5.5 : 6.5, ab = 5, gw = np * n * bk + (np - 1) * ab, x0 = Math.max(0, (w - gw) / 2); w = Math.max(w, gw);
     v.plaene.forEach((p, j) => {
       const x = x0 + j * (n * bk + ab); svg += g(y, bauplanSvg(p, bk, { werte: p, zeige: true, fam: c.fam, ohneVorne: true }), x);
       const kx = x + n * bk / 2 - 1.8, ky = y + n * bk + 2; svg += S.rect(kx, ky, 3.6, 3.6, { d: .35, rx: .5 });
-      if (c.loes && j === v.richtig) svg += `<path d="M${r2(kx + .6)} ${r2(ky + 1.9)}l1.1 1.2 2-2.6" fill="none" stroke="${L}" stroke-width=".6" stroke-linecap="round" stroke-linejoin="round"/>`;
+      if (c.loes && wgRichtig(v, j)) svg += `<path d="M${r2(kx + .6)} ${r2(ky + 1.9)}l1.1 1.2 2-2.6" fill="none" stroke="${L}" stroke-width=".6" stroke-linecap="round" stroke-linejoin="round"/>`;
     });
     y += n * bk + 8;
   }
@@ -559,21 +612,47 @@ function wgTeil(d, c, h, v, i) {
   }
   return { svg, w: Math.max(w, 30), h: y, hBild };
 }
+/* „Welcher Bauplan passt?“: Baupläne im Bearbeiten-Bereich ändern (Klick = +1, nach 4 wieder leer) und als richtig markieren.
+   Automatisch richtig ist ein Plan, der im Bild genauso aussieht (verdeckte Würfel); von Hand lässt sich jeder umstellen. */
+function wgPassHtml(d) {
+  if (!Array.isArray(d.var) || !d.var.length) return "";
+  const gi = Math.min(d.var.length - 1, +d.passIdx || 0), v = d.var[gi];
+  const chips = d.var.length > 1 ? `<div class="ab-seg" style="margin-bottom:8px">${d.var.map((_, i) => `<button data-a="wgPassWahl" data-i="${i}" class="${i === gi ? "an" : ""}">Gebäude ${i + 1}</button>`).join("")}</div>` : "";
+  const plan = (p, j) => { const n = p.length, ok = wgRichtig(v, j), hand = v.ok?.[j] != null;
+    return `<div class="wg-pe"><div class="wg-pe-plan" style="grid-template-columns:repeat(${n},${Math.floor(84 / n)}px);grid-auto-rows:${Math.floor(84 / n)}px">${p.map((z, r) => z.map((x, s) => `<button data-a="wgPlanZelle" data-p="${j}" data-r="${r}" data-s="${s}">${x || ""}</button>`).join("")).join("")}</div>
+      <button class="wg-pe-ok ${ok ? "an" : ""} ${hand ? "hand" : ""}" data-a="wgPlanOk" data-p="${j}" data-tip="${hand ? "Von Hand festgelegt – klicken zum Umschalten" : ok ? "Sieht im Bild gleich aus – passt" : "Passt nicht – klicken, um ihn trotzdem als richtig zu zählen"}"><i></i>${ok ? "passt" : "passt nicht"}</button></div>`; };
+  return chips + `<div class="wg-pe-reihe">${v.plaene.map(plan).join("")}</div><button class="knopf" data-a="wgPlanNeu" style="margin-top:8px">Andere Ablenker würfeln</button>`;
+}
+const WG_PASS_AKTION = {
+  wgPassWahl(d, ds) { d.passIdx = +ds.i; },
+  wgPlanZelle(d, ds) {
+    const gi = Math.min(d.var.length - 1, +d.passIdx || 0), v = d.var[gi], p = v.plaene[+ds.p], r = +ds.r, s0 = +ds.s, h = d.geb[gi];
+    p[r][s0] = (p[r][s0] + 1) % 5;
+    v.auto[+ds.p] = wgGleich(p, h, d.eigen ? d.gebBlick?.[gi] : null); v.ok[+ds.p] = null;
+  },
+  wgPlanOk(d, ds) { const gi = Math.min(d.var.length - 1, +d.passIdx || 0), v = d.var[gi], j = +ds.p, neu = !wgRichtig(v, j); v.ok[j] = neu === !!v.auto[j] ? null : neu; },
+  wgPlanNeu(d) { const gi = Math.min(d.var.length - 1, +d.passIdx || 0), h = d.geb[gi]; d.var[gi] = wgVariante(h, d.eigen ? d.gebBlick?.[gi] : null, +d.planN || 3); },
+};
 baustein("wuerfelbau", {
   name: "Würfelgebäude", kat: "mathe", such: "würfel bauplan schrägbild raumvorstellung geometrie bauen quader ansichten selbst bauen 3d",
   ic: "M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5",
-  neu: () => ({ anw: WG_ANW.bauplan, modus: "bauplan", feld: "3", n: 3, stufe: "mittel" }),
+  neu: () => ({ anw: WG_ANW.bauplan, modus: "bauplan", feld: "3", n: 3, stufe: "mittel", planN: "3" }),
   anw: WG_ANW.bauplan,
   f: [WG_EIG.feld,
     { t: "katwahl", k: "modus", l: "Aufgabe", o: [["Bauen und zählen", [["bauplan", "Bauplan schreiben"], ["bauen", "Nach Bauplan bauen"], ["zaehlen", "Würfel zählen"], ["quader", "Zum Quader ergänzen"]]],
       ["Vergleichen", [["passt", "Welcher Bauplan passt?"], ["fehler", "Fehler im Bauplan finden"], ["zuordnen", "Ansichten zuordnen"]]], ["Zeichnen", [["schraeg", "Schrägbild zeichnen"]]]], gen: true },
+    { t: "wahl", k: "planN", l: "Baupläne zur Auswahl", o: [["2", "2"], ["3", "3"], ["4", "4"], ["5", "5"]], gen: true, wenn: d => d.modus === "passt" },
+    { t: "eigen", k: "wgPassEd", l: "Baupläne", wenn: d => d.modus === "passt", html: wgPassHtml },
     { t: "wahl", k: "feld", l: "Grundfläche", o: [["2", "2 × 2"], ["3", "3 × 3"], ["4", "4 × 4"]], gen: true, wenn: d => !d.eigen },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 6, gen: true, wenn: d => !d.eigen }, { t: "wuerfel" }],
-  aktion: WG_EIG.aktion,
+  aktion: { ...WG_EIG.aktion, ...WG_PASS_AKTION },
   gen(d) {
-    if (d.eigen && Array.isArray(d.geb) && d.geb.length) d.n = d.geb.length;
+    const eigen = d.eigen && Array.isArray(d.geb) && d.geb.length;
+    if (eigen) d.n = d.geb.length;
     else { delete d.eigen; d.geb = Array.from({ length: d.n }, () => wgGen(d)); }
-    d.var = d.geb.map(wgVariante);
+    // bearbeitete Baupläne bleiben, solange Gebäude, Blick und Anzahl gleich sind
+    const anz = +d.planN || 3, alt = Array.isArray(d.var) ? d.var : [];
+    d.var = d.geb.map((h, i) => { const bl = eigen ? d.gebBlick?.[i] : null, v = alt[i]; return eigen && v?.fuer === wgSchluessel(h, bl) && v.plaene?.length === anz ? v : wgVariante(h, bl, anz); });
     if (!d.anw || Object.values(WG_ANW).includes(d.anw)) d.anw = WG_ANW[d.modus] || WG_ANW.bauplan;
   },
   render(d, c) {

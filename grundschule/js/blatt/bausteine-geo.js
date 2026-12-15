@@ -116,8 +116,8 @@ baustein("ansichten", {
     const k = 5.5, gk = 5, o = { fam: c.fam, size: c.size * .75 };
     if (d.anw === AN_ANW_ALT) d.anw = AN_ANW; // alte Blätter: zweiter Satz in eine neue Zeile
     // jedes Gebäude mit seinen drei Ansichten als Einheit; so viele Einheiten nebeneinander, wie hineinpassen
-    const teile = d.items.map(h => {
-      const n = h.length, hm = Math.max(1, ...h.flat()), sb = AB.wuerfelSvg(h, k);
+    const teile = d.items.map((h, i) => {
+      const n = h.length, hm = Math.max(1, ...h.flat()), sb = AB.wuerfelBild(h, k, d.eigen ? d.itemsBlick?.[i] : null);
       let s = `<g transform="translate(0 ${r2(-sb.y0)})">${sb.svg}</g>`;
       // Ansichten: vorne = Spalten (max über Reihen), rechts = Reihen von vorne nach hinten (max über Spalten), oben = belegte Felder
       const vorne = Array.from({ length: n }, (_, sp) => Math.max(...h.map(r => r[sp])));
