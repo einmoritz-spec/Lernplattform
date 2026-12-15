@@ -5,16 +5,71 @@ klassen: 1, 2, 3, 4
 kurz: Methodische Reihe, Arbeitsablaufplan, Piktogramme, technische Skizze und Stückliste lesen und nutzen.
 lehrplan: th26-we-2, th26-we-5, th26-we-8, th26-we-11, th10-we-2, th10-we-3, th10-we-6, th10-we-10, th10-we-11, th10-we-14, pr-te-dah1, pr-te-dah5
 bild: werken/methodische-reihe.svg
+buch: swk 5, 7, 11, 20, 22, 27, 30–33, 37, 41
 werkzeug: reihe
 laender: th
 schlagworte: Planen, Arbeitsplan, Arbeitsablaufplan, Methodische Reihe, Piktogramm, technische Skizze, Stückliste, Original, Bauanleitung, Arbeitsschritte, Reihenfolge, Werkzeuge auswählen
 ---
 ## Sachinfo
+### Planen in der Handreichung [[swk 5, 7, 11, 20, 27, 37]]
+Bei der **Fertigung** steht das präzise Herstellen oder Zusammenfügen bestimmter Teile mit Hilfe einer detaillierten Anleitung im Vordergrund. Arbeitsschwerpunkte der Fertigung sind:
+- Planungsunterlagen wie Skizzen, Zeichnungen, Stücklisten lesen und anfertigen
+- technologischen Ablaufplan erstellen
+- Fertigung nach technischen und ökonomischen Kriterien organisieren
+- sorgfältig und genau nach Plan arbeiten
+- feinmotorische Fertigkeiten und Fähigkeiten entwickeln
+- Sicherheitsvorschriften beachten
+
+Die Unterrichtssequenzen der Handreichung zeigen, wie das Planen wächst:
+- **Klasse 1/2:** Visualisieren der Handlungsschritte; Planen der Arbeitsschritte mit passenden Bildsymbolen; Anfertigen eigener Skizzen zur Lösungsidee oder Lesen und Besprechen vorgegebener Skizzen des Produktes; Organisieren der Fertigung: Arbeitsplatz einrichten, Werkzeuge bereitlegen; Arbeitsschutz beachten.
+- **Klasse 3:** Lesen unterschiedlicher Planungsunterlagen vom zu fertigenden Objekt wie Stücklisten und Skizzen; Anwenden des Wissens über den technischen Planungsprozess: Auswahl der Werkstoffe und geeigneter Werkzeuge auf Grundlage der bereitgestellten Planungsunterlagen; Erstellen eines Arbeitsablaufplanes; Einrichten des Arbeitsplatzes.
+- **Klasse 4:** Planen der Arbeitsschritte zur Realisierung der Lösungsidee (Arbeitsablaufplan); Anwenden des Wissens über den technischen Herstellungsprozess: Anfertigen einer technischen Skizze und einer Stückliste; Einrichten des Arbeitsplatzes; Fertigen des Produktes.
+
+### Wasserrad: Stückliste und Arbeitsablaufplan [[swk 22]]
+**Stückliste** (Maße sind individuell nach vorhandenen Materialien festzulegen)
+
+| Nr. | Anzahl | Material | Benennung | Maße |
+|---|---|---|---|---|
+| 1 | 4 | Kiefernholz | Flügel | individuell |
+| 2 | 1 | Kiefernholz | Flügelträger | individuell |
+| 3 | 1 | Metall | Auflagestift/Welle | individuell |
+
+**Arbeitsablaufplan**
+
+| Nr. | Arbeitsschritt | Arbeitsmittel |
+|---|---|---|
+| 1 | Material prüfen | Stahlmaßstab, Anschlagwinkel |
+| 2 | Länge messen und anreißen | Stahlmaßstab, Anschlagwinkel, Bleistift |
+| 3 | Anrisses prüfen | Schablone |
+| 4 | auf Länge sägen | Feinsäge, Sägelade, Schraubstock |
+| 5 | Flächen und Kanten (Flügel) schleifen | Schleifklotz, Schleifpapier |
+| 6 | Material wässern und trocknen | Gefäß oder Schwamm |
+| 7 | Flächen und Kanten (Flügelträger) schleifen | Schleifklotz, Schleifpapier |
+| 8 | Bohren (durch den Lehrenden) | Bohrmaschine, Maschinenschraubstock |
+| 9 | Teile verbinden | Unterlage, Holzleim, Pinsel, Schraubzwingen |
+| 10 | Oberflächenbehandlung | Wasserlöslicher Lack, Pinsel, Unterlage |
+| 11 | Endkontrolle durch Funktionsprobe | Wasserschlauch, Wanne |
+
+### Bildhalter aus Acrylglas [[swk 33, 41]]
+**Stückliste:** Nr. 1 – Anzahl 1 – Acrylglas – Acrylglasstreifen – 40 x 140 x 3
+
+| Nr. | Arbeitsschritt | Arbeitsmittel |
+|---|---|---|
+| 1 | Material prüfen | Stahlmaßstab, Anschlagwinkel |
+| 2 | Länge messen und anreißen | Stahlmaßstab, Anschlagwinkel, Stift |
+| 3 | auf Länge sägen | Laubsäge |
+| 4 | durch Schleifen entgraten | Schleifpapier |
+| 5 | Biegelinie messen und anreißen | Stahlmaßstab, Anschlagwinkel, Stift |
+| 6 | Bildhalterung biegen | Warmverformungsgerät |
+| 7 | Biegen des Fußes; Biegewinkel < 90° | Warmverformungsgerät |
+
+Zum Biegen: Biegelinie auf den Heizdraht legen – ca. 5 min; bis zum Erkalten halten (Biegelinie/Anriss auf der Außenseite). Das Warmverformungsgerät dient der linearen Erhitzung von Kunststoff bis 3 mm als Vorbereitung für das Biegen.
+
 ### Warum planen?
-Bevor ein Werkstück entsteht, klären die Kinder: **Was soll es können?** (Verwendungszweck) – **Welches Material passt?** – **Welche Schritte in welcher Reihenfolge?** – **Welche Werkzeuge und Hilfsmittel?** Wer plant, verschwendet weniger Material und kann seine Arbeit selbst kontrollieren. In der Schuleingangsphase ordnen die Kinder vorgegebene Schritte mit Hilfe, bis Klasse 4 planen sie den Ablauf weitgehend selbstständig.
+Bevor ein Werkstück entsteht, klären die Kinder: **Was soll es können?** (Verwendungszweck) – **Welches Material passt?** – **Welche Schritte in welcher Reihenfolge?** – **Welche Werkzeuge und Hilfsmittel?** Wer plant, verschwendet weniger Material und kann seine Arbeit selbst kontrollieren. In der Schuleingangsphase ordnen die Kinder vorgegebene Schritte mit Hilfe, bis Klasse 4 planen sie den Ablauf weitgehend selbstständig. [[ohne Beleg]]
 
 ### Die Orientierungshilfen
-| Hilfe | Was zeigt sie? | Wann? |
+| Hilfe [[ohne Beleg]] | Was zeigt sie? | Wann? |
 |---|---|---|
 | **Original** | das fertige Werkstück zum Anschauen und Anfassen | von Anfang an |
 | **Methodische Reihe** | jedes Zwischenstadium als echtes Teil oder Foto nebeneinander, Schritt für Schritt | ab Klasse 1, auch digital |
@@ -24,22 +79,22 @@ Bevor ein Werkstück entsteht, klären die Kinder: **Was soll es können?** (Ver
 | **Stückliste** | Tabelle aller Teile: Nummer, Anzahl, Benennung, Maße, Werkstoff | Klasse 3/4 (Holz) |
 
 ### Methodische Reihe
-Die Methodische Reihe ist die wichtigste Hilfe im Werkunterricht der Grundschule: Kinder sehen, wie das Werkstück nach Schritt 1, 2, 3 … aussehen muss, und vergleichen ihr eigenes Teil damit (**Selbstkontrolle**). Sie kann an der Tafel hängen, auf einem Tisch liegen oder als Fotostrecke auf dem Tablet gezeigt werden.
+Die Methodische Reihe ist die wichtigste Hilfe im Werkunterricht der Grundschule: Kinder sehen, wie das Werkstück nach Schritt 1, 2, 3 … aussehen muss, und vergleichen ihr eigenes Teil damit (**Selbstkontrolle**). Sie kann an der Tafel hängen, auf einem Tisch liegen oder als Fotostrecke auf dem Tablet gezeigt werden. [[ohne Beleg]]
 
 ### Technische Skizze
-Eine einfache technische Skizze zeigt das Teil **in einer Ansicht** mit **Maßangaben** in mm (bei Holz) oder cm. Maßlinien enden mit Pfeilen, die Maßzahl steht über der Linie. Im Lehrplan 2026 ist das Lesen verbindlich, das eigene Erstellen in Klasse 3/4 fakultativ.
+Eine einfache technische Skizze zeigt das Teil **in einer Ansicht** mit **Maßangaben** in mm (bei Holz) oder cm. Maßlinien enden mit Pfeilen, die Maßzahl steht über der Linie. Im Lehrplan 2026 ist das Lesen verbindlich, das eigene Erstellen in Klasse 3/4 fakultativ. [[ohne Beleg]]
 
 ### Stückliste
-| Pos. | Anzahl | Benennung | Maße (mm) | Werkstoff |
+| Pos. [[ohne Beleg]] | Anzahl | Benennung | Maße (mm) | Werkstoff |
 |---|---|---|---|---|
 | 1 | 1 | Grundbrett | 200 × 80 × 18 | Kiefer |
 | 2 | 2 | Seitenleiste | 80 × 20 × 10 | Kiefer |
 | 3 | 4 | Nagel | 30 | Stahl |
 
 ## Typische Fehler
-- Sofort losarbeiten, ohne das Original genau anzusehen – dann fehlt später ein Teil.
-- Arbeitsschritte vertauschen (z. B. erst kleben, dann ausschneiden).
-- Maße aus der Skizze in der falschen Einheit übernehmen (cm statt mm).
+- Sofort losarbeiten, ohne das Original genau anzusehen – dann fehlt später ein Teil. [[ohne Beleg]]
+- Arbeitsschritte vertauschen (z. B. erst kleben, dann ausschneiden). [[ohne Beleg]]
+- Maße aus der Skizze in der falschen Einheit übernehmen (cm statt mm). [[ohne Beleg]]
 
 ## Für Kinder
 Bevor du baust, schaust du dir das **fertige Werkstück** und die **Schritte** an. Die Bilder der Methodischen Reihe zeigen dir, wie dein Teil nach jedem Schritt aussehen muss. So kannst du selbst prüfen, ob alles stimmt.
@@ -59,10 +114,15 @@ Bevor du baust, schaust du dir das **fertige Werkstück** und die **Schritte** a
 - ★★★ Schreibe einen Arbeitsablaufplan für eine Faltschachtel aus Karton. => z. B. 1. anreißen (Bleistift, Stahlmaßstab), 2. falzen (Falzbein), 3. schneiden (Schere), 4. falten, 5. kleben (Klebstoff)
 
 ## Unterrichtsideen
-- **Methodische Reihe selbst erstellen:** Kinder fotografieren ihre Zwischenstände und legen eine digitale Reihe an (MB).
-- **Durcheinander-Reihe:** Zwischenstände vertauschen, Kinder bringen sie in die richtige Reihenfolge.
-- **Piktogramm-Werkstatt:** eigene Bildzeichen für Tätigkeiten erfinden und als Arbeitsplan verwenden.
-- **Vom Original zur Skizze:** ein einfaches Holzteil messen und skizzieren (Kl. 3/4).
+### Aus der Handreichung [[swk 7, 30–32]]
+- **Planen mit Bildsymbolen** (Klasse 1/2): Planen der Arbeitsschritte mit passenden Bildsymbolen, Visualisieren der Handlungsschritte.
+- **Labyrinth** (Klasse 4): Stückliste mit Grundplatte, zwei Zwischenplatten und Deckplatte (je 100 x 100), 8 Holzleisten (Außenkanten), 10 Labyrinthwände aus Polystyrolschaumstoff und 2 Fangkörben aus textilem Werkstoff (20 x 20); Arbeitsablaufplan mit 19 Schritten von „Material prüfen“ bis „Fangkörbe an beide Ausgänge fügen“; technische Skizzen von Grund-, Zwischen- und Deckplatte. Die Lernenden entscheiden entsprechend ihrer Fertigkeiten und Fähigkeiten selbst über die Auswahl der Werkstoffe und den Umfang ihres Werkstücks in Bezug auf die Höhe des Labyrinths, die Anzahl der Ebenen, die Anzahl und Gestaltung der Labyrinthgänge und die Art und Weise der Beschichtung.
+
+### Weitere Ideen
+- **Methodische Reihe selbst erstellen:** Kinder fotografieren ihre Zwischenstände und legen eine digitale Reihe an (MB). [[ohne Beleg]]
+- **Durcheinander-Reihe:** Zwischenstände vertauschen, Kinder bringen sie in die richtige Reihenfolge. [[ohne Beleg]]
+- **Piktogramm-Werkstatt:** eigene Bildzeichen für Tätigkeiten erfinden und als Arbeitsplan verwenden. [[ohne Beleg]]
+- **Vom Original zur Skizze:** ein einfaches Holzteil messen und skizzieren (Kl. 3/4). [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Reihen-Domino:** Karten mit Arbeitsschritten aneinanderlegen.
