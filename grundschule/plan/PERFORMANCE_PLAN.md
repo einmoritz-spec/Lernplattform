@@ -150,3 +150,10 @@ Strg+Z im vollen Blatt: 0,12 s (gut).
   4. `woerter/gwb.js` 494 KB (Duden-Wörterbuch) → nur laden, wenn ein Wörterbuch-Baustein im Blatt ist oder eingefügt wird.
   5. `daten/zeitschriften.json` 323 KB, danach die Fach- und Buchpakete (je 10–130 KB).
 
+### Etappe 3b – Schriften nur bei Bedarf (15. Dez. 2026, umgesetzt)
+- `schriftenLaden(doc)` (kern.js) lädt die Grundausstattung (Grundschrift, Noto, Andika, Source Serif …) immer; **Times (4 Dateien, 1,5 MB)** und **Noto Arabisch** nur, wenn das Blatt Times als Schrift (oder an einem Baustein) bzw. eine Sprache in arabischer Schrift (ar, fa, ps, ckb, ur) hat. `AB.sprachenBereit(doc)` lädt jetzt Daten und Schriften.
+  Wird eine solche Schrift früher zum Messen gebraucht, lädt `mess()` sie nach und zeichnet den Editor neu.
+- Geprüft: ohne Times keine Times-Datei; Blatt auf Times gestellt bzw. nach Neuladen: Dateien werden geladen, Blatt wird gezeichnet, keine Fehler.
+- Gesamtstand Arbeitsblatt (leer), Stand nach Etappe 1 → jetzt: Desktop 268 → 239 Anfragen, 11,8 → 8,8 MB, RAM 548 → 495 MB; Handy (Desktop-Ansicht) 302 → 240 Anfragen, 14,5 → 9,4 MB, Ladezeit 3,4 → 3,0 s.
+- Bewusst noch nicht gemacht: `woerter/gwb.js` (494 KB) nur bei Wörterbuch-Bausteinen laden und `steckbrief-daten.js`/`tpw.json` nur bei Steckbrief-Bausteinen – beide werden von mehreren Bausteinen synchron gelesen; dafür braucht es dieselben „Bereit“-Haken wie bei den Sprachen an jeder Stelle, die einen solchen Baustein erzeugt. Lohnt sich erst nach Etappe 5.
+

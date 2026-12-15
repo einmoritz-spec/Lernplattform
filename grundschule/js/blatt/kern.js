@@ -36,14 +36,42 @@ function cssFont(fam, b, i) {
 }
 function mess(t, fam, size, b, i) {   // Breite in mm, size in pt
   if (!t) return 0;
+  if (SPAET[fam] && !SPAET[fam].da) schriftSpaet(fam, true);
   const k = fam + "|" + (b ? 1 : 0) + (i ? 1 : 0) + "|" + t;
   let w = messCache.get(k);
   if (w == null) { cv.font = cssFont(fam, b, i); w = cv.measureText(t).width / 100; messCache.set(k, w); if (messCache.size > 20000) messCache.clear(); }
   return w * size * PT * (b && !ECHT(fam) ? 1.02 : 1);
 }
-async function schriftenLaden() {
-  await Promise.all(["400 10px GS", "400 10px Noto", "400 10px NotoAr", "400 10px GSL", "400 10px GSB", "400 10px Andika", "700 10px Andika", "italic 400 10px Andika", "italic 700 10px Andika", "400 10px Times", "700 10px Times", "italic 400 10px Times", "italic 700 10px Times", "400 10px Serif4", "italic 400 10px Serif4"].map(f => document.fonts.load(f).catch(() => {})));
-  messCache.clear();
+/* Schriften: die Grundausstattung wird immer geladen; Times (4 Dateien, 1,5 MB) und Noto Arabisch nur, wenn ein Blatt sie braucht.
+   Wird eine davon trotzdem früher zum Messen gebraucht, lädt mess() sie nach, verwirft die Zwischenergebnisse und zeichnet den Editor neu. */
+const SCHRIFTEN_BASIS = ["400 10px GS", "400 10px Noto", "400 10px GSL", "400 10px GSB", "400 10px Andika", "700 10px Andika", "italic 400 10px Andika", "italic 700 10px Andika", "400 10px Serif4", "italic 400 10px Serif4"];
+const SPAET = {
+  Times: { f: ["400 10px Times", "700 10px Times", "italic 400 10px Times", "italic 700 10px Times"], da: false, p: null },
+  NotoAr: { f: ["400 10px NotoAr"], da: false, p: null },
+};
+const RTL_SPRACHEN = new Set(["ar", "fa", "ps", "ckb", "ur"]);
+function schriftSpaet(fam, neuZeichnen) {
+  const L = SPAET[fam]; if (!L || L.da) return Promise.resolve();
+  const erste = !L.p;
+  L.p ||= Promise.all(L.f.map(f => document.fonts.load(f).catch(() => {}))).then(() => { L.da = true; messCache.clear(); });
+  if (neuZeichnen && erste) L.p.then(() => { AB.cacheLeeren?.(); window.ABEditor?.neuZeichnen?.(); });
+  return L.p;
+}
+/* welche Schriften braucht dieses Blatt zusätzlich? */
+function spaetFuer(doc) {
+  const out = [];
+  if (!doc) return out;
+  if (doc.s?.schrift === "times" || (doc.bs || []).some(b => b.fam === "times" || b.fam === "Times")) out.push("Times");
+  if (RTL_SPRACHEN.has(doc.s?.sprache)) out.push("NotoAr");
+  return out;
+}
+let basisDa = null;
+async function schriftenLaden(doc) {
+  const neu = !basisDa;
+  basisDa ||= Promise.all(SCHRIFTEN_BASIS.map(f => document.fonts.load(f).catch(() => {})));
+  await basisDa;
+  await Promise.all(spaetFuer(doc).map(f => schriftSpaet(f)));
+  if (neu) messCache.clear();
 }
 
 /* ---------- Auszeichnung: **fett**  *kursiv*  __unterstrichen__  ==markiert== ---------- */
