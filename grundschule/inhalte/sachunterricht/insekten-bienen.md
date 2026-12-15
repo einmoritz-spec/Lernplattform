@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Körperbau der Insekten, das Bienenvolk, Bestäubung und Insektenschutz.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/biene.svg
-buch: bfp 4–19
+buch: bfp 4–19 | gaf 66–67, 74–77
 schlagworte: Insekten, sechs Beine, Kopf Brust Hinterleib, Honigbiene, Wildbiene, Hummel, Bienenvolk, Königin, Drohne, Arbeiterin, Bestäubung, Honig, Insektensterben, Insektenhotel, Schmetterling, Metamorphose
 ---
 ## Sachinfo
@@ -38,6 +38,17 @@ Rund 80 Prozent der Pflanzenarten, die uns Nahrung liefern, sind auf Bestäubung
 
 ### Pollen sammeln und Honig [[bfp 18–19]]
 Bienen saugen Nektar mit dem Rüssel; die Rüssellänge reicht von etwa 1 mm (Maskenbienen) bis 21 mm (Pelzbienen). Pollen tragen sie in Bürsten oder „Körbchen“ an den Beinen. Honigbienen geben den Nektar im Stock „von Rüssel zu Rüssel“ weiter und machen daraus Honig als Wintervorrat. Wildbienenweibchen legen in jede Brutzelle ein Pollenpaket mit einem Ei.
+
+### Wild und wichtig [[gaf 66–67]]
+Ohne Wildbienen geht nichts. Als Bestäuberinnen gehören sie zu den wichtigsten Arbeitskräften im Garten und in der Landwirtschaft. Allein in Deutschland gibt es mehr als 500 Arten, viele davon sind bedroht. Steckbriefe einzelner Wildbienen (Erdhummel, Gehörnte Mauerbiene, Graue Sandbiene, Hosenbiene, Blutbiene) stehen unter [Bienenfreundlich gärtnern](#/thema/schulgarten/bienenfreundlich).
+
+**Und sie fliegt doch!** Eigentlich dürfte die Hummel gar nicht fliegen können. Viel zu dick, viel zu kleine Flügel, heißt es. Und trotzdem fliegt sie. Das Geheimnis liegt in der Art und Weise, wie die Hummel ihre Flügel bewegt. Sie macht das ähnlich wie Nachtfalter. Dabei schlägt die Hummel ihre Flügel schräg von hinten nach vorne. Dann werden die Flügel gedreht, sodass Ober- und Unterseite wechseln und dann geht die Bewegung wieder zurück. Und das Ganze 240-mal pro Sekunde! So entstehen die wichtigen Wirbel zum sicheren Abflug.
+
+### Zauberhafte Falter [[gaf 74–75]]
+Mit den richtigen Pflanzen kommen Schmetterlinge von alleine in den Garten: Brennnesseln zum Beispiel. Rund die Hälfte der heimischen Falter haben sie als Raupen zum Fressen gern. Steckbriefe von Schwalbenschwanz, Tagpfauenauge, Kleinem Kohlweißling, Hauhechel-Bläuling, Kleinem Fuchs und Zitronenfalter stehen unter [Nützlinge und naturnaher Garten](#/thema/schulgarten/nuetzlinge).
+
+### Die vielen Feinde der Blattlaus [[gaf 76–77]]
+Blattläuse sind wohl die häufigsten und lästigsten Pflanzenschädlinge überhaupt. In Europa kommen etwa 800 verschiedene Arten vor. Es gibt jedoch Hilfe: Ein einziger Marienkäfer vertilgt pro Tag durchschnittlich 50 Blattläuse. Auch die Larven der Florfliege haben Blattläuse zum Fressen gern. Genau genommen saugen sie die Läuse aus.
 
 ## Typische Fehler
 - Alle Bienen machen Honig (nur Honigbienen).

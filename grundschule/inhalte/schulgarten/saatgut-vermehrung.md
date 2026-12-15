@@ -6,7 +6,7 @@ kurz: Samen ernten und aufbewahren, Sorten, Stecklinge, Ableger, Ausläufer, Tei
 lehrplan: th26-sg-4, th26-sg-6, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5
 bild: schulgarten/samentuete.svg
 laender: th
-buch: lkb 50–58 | mat 1.13, 2.2, 5.5
+buch: lkb 50–58 | mat 1.13, 2.2, 5.5 | gaf 13, 49
 schlagworte: Saatgut, Samen ernten, Samentüte, samenfest, F1-Hybride, Steckling, Steckholz, Absenker, Ableger, Ausläufer, Teilung, Okulieren, Veredlung, Bestäubung, Befruchtung, Sortenvielfalt, generativ, vegetativ
 ---
 ## Sachinfo
@@ -105,6 +105,12 @@ Die gärtnerischen Wörter darf man oft wörtlich nehmen: **Ausläufer** laufen 
 | Steckholz | Johannisbeere, Forsythie, Weide | Spätherbst |
 | Absenker | Eibe, Wacholder, Rhododendron | Frühling, Abtrennen im Herbst |
 | Okulieren | Apfel, Birne, Pflaume, Rose | Juli |
+
+### Stecklinge vermehren [[gaf 49]]
+Ob Buchs, Lavendel, Hortensien, Flieder oder Salbei – viele Pflanzen kann man als sogenannte Stecklinge vermehren. Dabei wird ein 10 bis 15 cm großes Stück von einem einjährigen Trieb abgeschnitten. Anschließend wird der Steckling in einen kleinen Pflanztopf gesteckt – daher auch der Name. Die Erde sollte immer leicht feucht sein. Mit etwas Glück und guter Pflege zeigen sich schon nach wenigen Wochen die ersten Austriebe.
+
+### Fleißige Wanderinnen [[gaf 13]]
+Viele ein- und zweijährige Pflanzen wandern durch den Garten, wenn die Samenstände ausreifen dürfen und die verwelkten Blüten nicht zu früh abgeschnitten werden. Noch ein Vorteil: Man spart sich viel gärtnerische Mühe, weil die Pflanzen die Aussaat selbst übernehmen und sich im Garten verbreiten.
 
 ## Werkzeug
 okulieren

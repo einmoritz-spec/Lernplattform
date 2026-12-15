@@ -6,7 +6,7 @@ kurz: Was ein Samen zum Keimen braucht, wie man richtig sät und Pflanzen vorzie
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5, pr-nawi-dah2
 bild: schulgarten/keimung.svg
 laender: th
-buch: lkb 32–36 | mat 1.10–1.11, 5.1–5.3
+buch: lkb 32–36 | mat 1.10–1.11, 5.1–5.3 | gaf 18, 41, 43
 schlagworte: Samen, Saatgut, Keimung, Keimling, Keimblätter, Aussaat, Saattiefe, Reihensaat, Breitsaat, Vorziehen, Pikieren, Lichtkeimer, Dunkelkeimer, Kresse, Bohne
 ---
 ## Sachinfo
@@ -40,6 +40,9 @@ Kälteunempfindliche Pflanzen wie Radieschen können schon im März direkt ins F
 
 ### Auspflanzen [[lkb 36]]
 Loch in der Größe des Wurzelballens graben, Jungpflanze so einsetzen, dass der Ballen bündig mit der Beetfläche abschließt, Erde von allen Seiten andrücken. Ohne Ballen die Wurzeln nicht verletzen, am besten mit dem Erdklumpen versetzen. Nur wenige Arten wie Lauch, Tomaten oder Gurken setzt man tiefer als in der Vorkultur.
+
+### Anzucht und Frühbeet [[gaf 18, 41, 43]]
+Ende Februar, Anfang März ist es an der Zeit, mit der Anzucht von Tomaten, Zucchini oder einjährigen Blumen wie Kosmeen oder Sonnenblumen zu beginnen. Meist werden dazu die Samen in kleinen Anzuchtgewächshäusern ausgebracht, die auf der heimischen Fensterbank einen guten Platz finden. Frühbeetkästen helfen, das Gartenjahr zu verlängern und frostige Nächte zu überbrücken. Mit ihnen kann die Kraft der ersten Sonnenstrahlen genutzt werden und bereits ab Februar oder März kann die Aussaat beginnen. Ist der letzte Frost vorüber, kann der Garten mit Tomate, Gurke, Kürbis und Salaten bestückt werden.
 
 ### Aufbau eines Samens
 Samenschale, Keimling (Würzelchen, Sprossknospe) und Nährgewebe oder dicke Keimblätter mit Vorrat. [[ohne Beleg]]

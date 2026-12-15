@@ -6,7 +6,7 @@ kurz: Werkzeuge kennen, richtig benutzen, pflegen – und Regeln für die Sicher
 lehrplan: th26-sg-4, th10-sg-2, pr-te-tb2
 bild: schulgarten/buch/geraete-lkb29.webp
 laender: th
-buch: lkb 22, 29–31, 115–116 | mat 1.9
+buch: lkb 22, 29–31, 115–116 | mat 1.9 | gaf 43, 51
 schlagworte: Gartengeräte, Spaten, Grabegabel, Harke, Rechen, Hacke, Pflanzkelle, Gießkanne, Schubkarre, Gartenschere, Sicherheit, Handschuhe, Giftpflanzen, Unfall
 ---
 ## Sachinfo
@@ -60,6 +60,10 @@ Alle giftigen Pflanzen zu entfernen ist wenig sinnvoll. Besser lernen die Kinder
 
 ### Aufbewahren und pflegen [[lkb 32]]
 Mit Wort und Bild beschilderte Aufhängevorrichtungen (Piktogramme) halten die Ordnung auch mit großen Gruppen. Nach Gebrauch gründlich reinigen; Bürste und Handfeger liegen bereit. Zum Saisonende im Oktober die Geräte mit einem leicht mit Speiseöl getränkten Tuch abreiben, das verhindert Rost. Scherenklingen einmal jährlich abschrauben, schärfen und fetten.
+
+### Vertikutierer und Winterquartier [[gaf 43, 51]]
+- **Vertikutieren:** Einmal im Jahr sollte der Rasen im Garten durchlüftet werden, in der Gärtnersprache „vertikutieren“ genannt. Häufig verfilzen Graswurzeln, Moos und allerlei Wildkräuter und bilden eine sehr feste Deckschicht, durch die junges Gras kaum noch durchdringen kann. Der Vertikutierer funktioniert ähnlich wie ein Rechen, nur mit scharfen Messern bestückt. Die oberste Rasenschicht wird durchschnitten und das Moos aus dem Rasen gezogen.
+- **Winterfest machen:** Wasserbehälter und Regentonnen müssen geleert werden, damit der Frost sie nicht beschädigt; der Gartenschlauch sollte ebenfalls ins Winterquartier ziehen. Die Werkzeuge können gereinigt und das Gewächshaus für die nächste Gartensaison auf Vordermann gebracht werden.
 
 ## Typische Fehler
 - Die Harke liegt mit den Zinken nach oben – Verletzungsgefahr.
