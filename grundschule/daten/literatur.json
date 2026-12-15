@@ -7320,5 +7320,44 @@
       "zusatz": "Fragen und Antworten, Stand: 14. März 2025"
     },
     "web": true
+  },
+  {
+    "id": "bfrsol",
+    "kurz": "BfR: Solanin in Kartoffeln",
+    "titel": "Speisekartoffeln sollten niedrige Gehalte an Glykoalkaloiden (Solanin) enthalten. Stellungnahme Nr. 010/2018",
+    "autoren": "",
+    "verlag": "Bundesinstitut für Risikobewertung (BfR), Berlin",
+    "jahr": "2018",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 12,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bfr.bund.de/cm/343/speisekartoffeln-sollten-niedrige-gehalte-an-glykoalkaloiden-solanin-enthalten.pdf",
+    "apa": {
+      "org": "Bundesinstitut für Risikobewertung",
+      "url": "https://www.bfr.bund.de/cm/343/speisekartoffeln-sollten-niedrige-gehalte-an-glykoalkaloiden-solanin-enthalten.pdf",
+      "zusatz": "Stellungnahme Nr. 010/2018 vom 23. April 2018"
+    }
+  },
+  {
+    "id": "ubaoeko",
+    "kurz": "UBA: Ökologischer Landbau",
+    "titel": "Ökologischer Landbau (Daten zur Umwelt)",
+    "autoren": "",
+    "verlag": "Umweltbundesamt, Dessau-Roßlau",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/land-forstwirtschaft/oekologischer-landbau",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/land-forstwirtschaft/oekologischer-landbau",
+      "zusatz": "Webseite, abgerufen am 15.12.2026"
+    },
+    "web": true
   }
 ]

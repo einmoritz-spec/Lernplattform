@@ -94,3 +94,11 @@ Nicht übernommen (kein Schulgarten, nicht ergiebig oder Bereich des anderen Age
 ## Prüfung
 - `python3 tools/build.py` ohne Fehler, `python3 tools/quellen_pruefen.py`: „alles vollständig“ (mit eingemischtem `plan/land_literatur.json`, danach `daten/` zurückgesetzt).
 - Screenshots 1400 × 1000 (ganze Seite): `/tmp/la_<id>.png` für landwirtschaft, nutzpflanzen, ernaehrung, getreide-brot, milch, trinken, obst-gemuese, saison-region, lebensmittel-wertschaetzen, berufe, schriftliche-division; `pageerror` überall leer.
+
+## Entscheidungen (15.12.2026, nach Recherche)
+- **Tierhaltungskennzeichnung (laf 41):** Satz „wird es in Zukunft … geben“ bleibt, er stimmt weiterhin. Kein Startdatum ins Thema, weil der Start mehrfach verschoben wurde.
+- **30 % Ökolandbau bis 2030 (laf 88):** Das Ziel steht weiter in der Deutschen Nachhaltigkeitsstrategie (UBA). Neuer Abschnitt „Ökolandbau heute“ mit dem UBA-Wortlaut (2025: 11,4 %), Quelle `ubaoeko`.
+- **Kartoffelschale (lef 14):** Fibel-Satz „sollte man nicht mitessen“ ersetzt durch die genauere BfR-Empfehlung (Stellungnahme 010/2018, Quelle `bfrsol`): mit Schale nur unverletzte, frische Kartoffeln; kleine Kinder nur geschälte.
+- **Fruchtsaftgetränk 6 % / Fruchtnektar 25 % (lef 40):** Fibel-Satz bleibt; ergänzt, dass es Mindestwerte je nach Frucht sind (Zitrus 6 %, andere 10 %, Kernobst/Trauben 30 %; Nektar 25–50 %) – `[[ohne Beleg]]`, weil der aktuelle Leitsatztext (2024) online nicht frei einsehbar war.
+- **Kleingruppenhaltung:** bestätigt (TierSchNutztV: bis 31.12.2025, Härtefall-Genehmigung längstens bis 31.12.2028); Satz auf den heutigen Stand gebracht.
+- **KIRA:** Lizenz CC BY-SA 4.0 laut kira.dzlm.de/nutzungsbedingungen (Fotos/Videos ausgenommen); `lizenz` gesetzt, zwei Pop-ups (Fassung A und B).

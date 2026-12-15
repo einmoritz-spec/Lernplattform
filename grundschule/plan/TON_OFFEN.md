@@ -54,3 +54,10 @@ Hinweis: **Plattentechnik** und **Daumenschalentechnik** nennt nur oot (als Name
 2. **Lehrplan:** Kein Thüringer Lehrplanpunkt nennt Ton; eingetragen sind die allgemeinen Kompetenzen (th26-we-g1 bis g4, th10-we-g1, th10-we-g3) und Perspektivrahmen pr-te-dah1, pr-nawi-tb1.
 3. VBG-Schrift als eigene Quelle aufnehmen (für den Staub-Abschnitt)?
 4. Status der DGUV 213-041 auf der DGUV-Seite selbst bestätigen.
+
+## Entscheidungen (15.12.2026)
+- Bereich bleibt `modelle` (eigener Reiter mit nur einem Thema lohnt nicht).
+- Lehrplan: allgemeine Kompetenzen bleiben so.
+- VBG-Schrift und DGUV-Status: siehe unten bzw. Bericht an Moritz.
+- DGUV 213-041: wird von der DGUV weiter als 213-041 zum Download angeboten (publikationen.dguv.de/widgets/pdf/download/article/1398), kein Rückzug gefunden → bleibt Quelle; veraltete Stellen sind schon ausgelassen.
+- VBG „Sicheres und gesundes Arbeiten in Töpfereien und Keramikwerkstätten“ (04/2026) soll Quelle für den Staub-Abschnitt werden; cdn.vbg.de ist gesperrt → Moritz lädt das PDF hoch.

@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Vom Korn zum Brot, von der Knolle auf den Teller – Anbau, Herkunft und Verarbeitung.
 lehrplan: lsa-s12-tiere, lsa-s34-konsum, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-ne
 bild: sachunterricht/getreide.svg
-buch: mhf 2, 4–7 | laf 8–15, 23, 50–75 | lef 14–35
+buch: mhf 2, 4–7 | laf 8–15, 23, 50–75 | lef 14–35 | bfrsol 1–2
 schlagworte: Getreide, Weizen, Roggen, Gerste, Hafer, Mais, Korn, Mehl, Brot, Mühle, Kartoffel, Knolle, Ernte, Landwirtschaft, Saatgut, regional, saisonal, Hülsenfrüchte, Linsen, Bohnen, Erbsen, Kichererbsen, Sojabohnen, Erdnüsse
 ---
 ## Sachinfo
@@ -35,9 +35,12 @@ Einst galt die Kartoffel als „Teufelskraut“, weil man sich von den Blättern
 
 Noch 1950 wurden auf mehr als einer Million Hektar Kartoffeln angebaut, heute sind es weniger als 300.000 Hektar. Fast 60 Kilogramm Kartoffeln werden in Deutschland heute jährlich pro Person gegessen, mehr als die Hälfte in verarbeiteter Form als Püreeflocken und -pulver, Pommes frites oder Chips. Die Kartoffel wird übrigens nicht zum Gemüse gezählt. Sie nimmt insgesamt fast doppelt so viel Anbaufläche wie das gesamte Gemüse in Deutschland ein.
 
-Grumbeere, Erdapfel oder Tüfte: Für die Kartoffel gibt es zahlreiche regionale Bezeichnungen und noch viel mehr Sorten. Unterteilt werden diese nach Reifezeit. Frühe Kartoffeln sind schon ab Juli auf dem Markt, späte dagegen erst ab Oktober. Bei den Speisekartoffeln wird zudem nach Verwendung in mehlige, vorwiegend festkochende und festkochende Sorten unterschieden; bei Ersteren platzt die Schale beim Kochen stark auf, Letztere eignen sich gut für Pellkartoffeln. Egal ob in Säcken, Horden oder Kisten gelagert: Die Kartoffelknollen mögen es am liebsten kühl, trocken, frostfrei und abgedunkelt. Dann können sie sich monatelang halten. Die Kartoffelschale sollte man nicht mitessen. Sie enthält z. B. Solanin, das in größeren Mengen giftig ist.
+Grumbeere, Erdapfel oder Tüfte: Für die Kartoffel gibt es zahlreiche regionale Bezeichnungen und noch viel mehr Sorten. Unterteilt werden diese nach Reifezeit. Frühe Kartoffeln sind schon ab Juli auf dem Markt, späte dagegen erst ab Oktober. Bei den Speisekartoffeln wird zudem nach Verwendung in mehlige, vorwiegend festkochende und festkochende Sorten unterschieden; bei Ersteren platzt die Schale beim Kochen stark auf, Letztere eignen sich gut für Pellkartoffeln. Egal ob in Säcken, Horden oder Kisten gelagert: Die Kartoffelknollen mögen es am liebsten kühl, trocken, frostfrei und abgedunkelt. Dann können sie sich monatelang halten.
 
 Botanisch ist die Knolle ein Speicherorgan an unterirdischen Ausläufern, nicht die Frucht. Auch die grünen Beeren, grünen Pflanzenteile und grünen Stellen der Knolle sind **giftig** (Solanin). Im Frühjahr werden **Saatkartoffeln** gelegt; aus einer wachsen viele neue Knollen, die im Spätsommer und Herbst geerntet werden. [[ohne Beleg]]
+
+### Kartoffeln mit Schale? [[bfrsol 1–2]]
+Wenn Verbraucherinnen und Verbraucher Kartoffeln mit Schalen verzehren möchten, sollten sie hierfür grundsätzlich nur unverletzte, frische Kartoffeln verwenden. Insbesondere kleine Kinder sollten keine ungeschälten Kartoffeln essen. Verbraucherinnen und Verbraucher sollten das Kochwasser von Kartoffeln nicht wieder verwenden und Frittierfett für Kartoffelprodukte regelmäßig wechseln. Das BfR empfiehlt zudem, Kartoffelgerichte nicht zu verzehren, wenn diese einen bitteren Geschmack aufweisen.
 
 ### Weitere Nutzpflanzen
 **Zuckerrübe** (Zucker), **Raps** (Öl), **Sonnenblume** (Öl), **Lein** (Leinöl, Stoff), **Hülsenfrüchte** (Erbse, Bohne, Linse – Eiweiß). Auch Gemüse und Obst, Kräuter, Gewürze, Tee. [[ohne Beleg]]

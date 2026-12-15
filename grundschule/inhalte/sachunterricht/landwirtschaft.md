@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Getreide und andere Nutzpflanzen, Grünland und Ackerkräuter, Tiere auf dem Bauernhof, Landtechnik, Ökolandbau und Landwirtschaft in Zahlen.
 lehrplan: lsa-s12-tiere, lsa-s34-konsum, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-ne
 bild: sachunterricht/landwirtschaft/maehdrescher.webp
-buch: laf 6–50, 66, 76–94 | lef 43, 47
+buch: laf 6–50, 66, 76–94 | lef 43, 47 | ubaoeko 1
 schlagworte: Landwirtschaft, Bauernhof, Getreide, Weizen, Gerste, Roggen, Hafer, Mais, Dinkel, Zuckerrübe, Raps, Sonnenblume, Grünland, Ackerkräuter, Beikraut, Feldtiere, Nutztiere, Rind, Schwein, Huhn, Honigbiene, Schaf, Ziege, Rassen, Haltungsform, Eiercode, Tierwohl, Mähdrescher, Traktor, Ökolandbau, Bio-Siegel, Wein, Hopfen, Wintergetreide
 ---
 ## Sachinfo
@@ -71,7 +71,7 @@ Bis auf wenige Ausnahmen trägt jedes Ei in der EU einen aufgedruckten Code, üb
 - 1 bedeutet Freilandhaltung, auch hier teilen sich 9 Hennen 1 m² Stallfläche, haben aber zusätzlich 4 m² Auslauf im Freien.
 - 0 steht für ökologische Haltung. Die Bio-Hennen haben 4 m² Auslauf und mit 6 Tieren je 1 m² den meisten Platz im Stall.
 
-Die Kleingruppenhaltung ist in Deutschland nur noch übergangsweise erlaubt (bis Ende 2025, in Härtefällen bis Ende 2028). [[ohne Beleg]]
+Seit dem 1. Januar 2026 ist die Kleingruppenhaltung in Deutschland nicht mehr erlaubt; nur mit einer behördlichen Härtefall-Genehmigung dürfen bestehende Anlagen noch höchstens bis Ende 2028 genutzt werden (Tierschutz-Nutztierhaltungsverordnung). [[ohne Beleg]]
 
 ### Tierwohl und Tierschutz [[laf 37, 39, 41, 45]]
 Seit 2002 ist der Tierschutz als Staatsziel im Grundgesetz verankert. Der Mensch ist den Tieren zu Schutz und Fürsorge verpflichtet – das gilt für alle Tiere, für Haus-, Wildtiere wie für Tiere aus landwirtschaftlicher Haltung.
@@ -110,6 +110,9 @@ Eine gute Methode, den Boden langfristig und natürlich mit Nährstoffen zu vers
 
 Die Landfibel nennt den Ökolandbau „eine besonders nachhaltige Anbauweise“ – das ist die Sicht des herausgebenden Ministeriums. Kritisch wird angemerkt, dass der Ökolandbau je Hektar meist weniger erntet und für dieselbe Menge Lebensmittel mehr Fläche braucht. [[ohne Beleg]]
 
+
+### Ökolandbau heute [[ubaoeko 1]]
+2025 wurden 11,4 % der gesamten landwirtschaftlich genutzten Fläche in Deutschland ökologisch bewirtschaftet. Damit liegt der Flächenanteil weiterhin deutlich unter dem 30 %-Ziel der Deutschen Nachhaltigkeitsstrategie.
 ## Steckbriefe
 :::steckbrief Weichweizen [[laf 8–9]]
 Art: Der

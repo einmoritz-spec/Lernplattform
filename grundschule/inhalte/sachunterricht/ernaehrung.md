@@ -69,6 +69,8 @@ Sie geben unseren Speisen und Getränken erst die richtige Würze, das besagt sc
 ### Was steckt in Getränken? [[lef 39–41]]
 In Getränken sind Früchte zum Beispiel als Fruchtmark enthalten. Das ist eine Art Fruchtpüree. So viel Fruchtanteil ist mindestens in: Limonade 0 %, Fruchtsaftgetränk 6 %, Fruchtnektar 25 %, Fruchtsaft 100 %.
 
+Die Werte für Fruchtsaftgetränk und Fruchtnektar sind jeweils der niedrigste Mindestanteil; er hängt von der Frucht ab. Ein Fruchtsaftgetränk aus Zitrusfrüchten enthält mindestens 6 %, aus anderen Früchten mindestens 10 %, aus Kernobst (Äpfel, Birnen) oder Trauben mindestens 30 % (Leitsätze für Erfrischungsgetränke). Bei Fruchtnektar liegt der Mindestanteil je nach Frucht zwischen 25 und 50 %, bei Apfel und Birne bei 50 %. [[ohne Beleg]]
+
 Übrigens: Wenn „100 Prozent Frucht“ auf der Packung steht, ist auch nur der Saft von Früchten enthalten. Allerdings ist der Saft deshalb nicht zuckerfrei. Es wurde dann zwar kein Zucker zugesetzt, aber der natürliche (Frucht-)Zuckergehalt des Obstes kann ebenfalls hoch sein. Also in Maßen genießen! Am besten mischt man den Saft mit Wasser zur Schorle. Wenn Kinder und Jugendliche regelmäßig zu viel Koffein trinken, können sie Konzentrationsschwierigkeiten und Schlafprobleme bekommen.
 
 In Milchschokolade steckt nicht die flüssige Milch, die wir trinken, sondern ein Pulver, das aus Milch gemacht wird. Die Fibel zeigt für eine Tafel (100 g): 14 g Milchpulver (entspricht 0,2 l Milch), 25 g Kakaotrockenmasse, 25 g Fette aus Teilen der Kakaobohne und Milch und 12 Zuckerwürfel (je 3 g).
