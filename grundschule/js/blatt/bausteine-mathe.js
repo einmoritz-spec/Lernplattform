@@ -867,6 +867,12 @@ baustein("stellenwert", {
     { t: "eigen", k: "stwFarben", l: "Farbe je Stelle", wenn: d => d.farben && d.farben !== "aus", html: d => (STELLEN[d.stellen] || STELLEN.HZE).map(x => `<div class="ab-f reihe"><label style="min-width:28px">${x}</label><div class="ab-seg ab-farbseg" data-k="f${x}">${STW_PALETTE.map(([v, n]) => `<button data-v="${v}" data-tip="${n}" class="${stwFarbe(d, x) === v ? "an" : ""}" style="--f:${v}"></button>`).join("")}</div></div>`).join("") },
     { t: "wuerfel" }],
   gen: stwGen,
+  eigen: {
+    felder: [{ k: "eigStw", l: "Zahlen", z: 3, modi: ["zahl", "ziffern", "punkte"], beispiel: d => ({ ZE: "47, 80, 36", HZE: "352, 407, 690", THZE: "2 418, 3 056, 7 300" }[d.stellen] || "45 213, 70 806"), platzhalter: "z. B. 352, 407" }],
+    modusK: "modus", ohne: ["n"],
+    hinweis: d => `Zahlen mit höchstens ${(STELLEN[d.stellen] || STELLEN.HZE).length} Stellen.`,
+    apply(d) { const n = (STELLEN[d.stellen] || STELLEN.HZE).length, fehl = [], ok = []; for (const t of AB.eLesen.eZahlen(d.eigStw)) { const v = AB.eLesen.eZahl(t); if (v == null || v < 1 || v >= 10 ** n) fehl.push(t); else ok.push(v); } if (ok.length) d.items = ok; return fehl; },
+  },
   render(d, c) {
     if (!d.items) stwGen(d);
     const st = STELLEN[d.stellen] || STELLEN.HZE, n = st.length, m = d.modus || "zahl";
@@ -992,6 +998,7 @@ const eZahl = t => { const m = String(t).replace(/\s/g, "").replace(/\.(?=\d{3}\
 const eCent = t => { const s = String(t).trim().toLowerCase().replace(/\s+/g, ""); let m = s.match(/^(\d+)(?:ct|cent)$/); if (m) return +m[1];
   m = s.match(/^(\d+)(?:[,.](\d{1,2}))?(?:€|euro)?$/); if (!m) return null; return +m[1] * 100 + (m[2] ? +(m[2].length === 1 ? m[2] + "0" : m[2]) : 0); };
 const eZeit = t => { const m = String(t).trim().match(/^(\d{1,2})(?:[:.](\d{2}))?\s*(?:uhr)?$/i); if (!m) return null; const h = +m[1], mi = +(m[2] || 0); return h <= 24 && mi < 60 ? [h, mi] : null; };
+AB.eLesen = { eZeilen, eZahlen, eZahl, eCent, eZeit };
 baustein("uhr", {
   name: "Uhr", kat: "mathe", such: "uhrzeit zeit ablesen", ic: "M12 3a9 9 0 1 0 .01 0M12 7v5l3 2",
   neu: () => ({ anw: "Wie spät ist es?", n: 6, genau: "halb", modus: "ablesen", text: "wort", sprech: "", satz: true, groesse: 32 }),
