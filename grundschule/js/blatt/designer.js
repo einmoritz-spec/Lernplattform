@@ -28,9 +28,10 @@ const svgP = d => `<svg viewBox="0 0 24 24"><path d="${d}"/></svg>`;
 let F = null, wurzel = null, Z = 6, sel = [], hist = [], zukunft = [], dirty = false, zeile = 0, ablage = null, zug = null;
 
 /* ---------- Format ---------- */
+const zahlOder = (v, std) => Number.isFinite(+v) && v !== "" && v != null ? +v : std;
 const teilNormal = t => {
   const [w, h] = AB.FORMAT_GROESSE[t.art] || [20, 10];
-  return { ...AB.FORMAT_ARTEN[t.art], w, h, x: 0, y: 0, ...t, id: t.id || uid() };
+  return { ...AB.FORMAT_ARTEN[t.art], ...t, w: zahlOder(t.w, w), h: zahlOder(t.h, h), x: zahlOder(t.x, 0), y: zahlOder(t.y, 0), id: t.id || uid() };
 };
 function formatLaden(fmt) {
   const roh = fmt ? JSON.parse(JSON.stringify(fmt)) : { spalten: [{ k: "s1", l: "Wort", art: "text" }], karte: { w: 80, h: 50, rahmen: "linie", ton: "grau" } };
@@ -98,7 +99,7 @@ function knoepfe() {
   $('[data-ds="undo"]', wurzel).disabled = !hist.length;
   $('[data-ds="redo"]', wurzel).disabled = !zukunft.length;
 }
-function alles() { buehne(); zeichneKarte(); zeichneUeber(); eigZeichnen(); knoepfe(); }
+function alles() { const n = wurzel && $(".ds-name", wurzel); if (n && document.activeElement !== n) n.value = F.name; buehne(); zeichneKarte(); zeichneUeber(); eigZeichnen(); knoepfe(); }
 function nurAnsicht() { zeichneKarte(); zeichneUeber(); knoepfe(); }
 
 /* ---------- Eigenschaften (rechts) ---------- */
@@ -478,6 +479,8 @@ function geruest() {
       <span class="ds-luft"></span>
       <button class="ab-ik" data-ds="undo" data-tip="Rückgängig (Strg+Z)">${svgP(IC.undo)}</button>
       <button class="ab-ik" data-ds="redo" data-tip="Wiederholen (Strg+Y)">${svgP(IC.redo)}</button>
+      <button class="ab-ik" data-ds="sichern" data-tip="Als Datei sichern">${svgP("M12 4v11M7 10l5 5 5-5M5 20h14")}</button>
+      <button class="ab-ik" data-ds="laden" data-tip="Datei laden">${svgP("M12 20V9M7 14l5-5 5 5M5 4h14")}</button>
       <button class="knopf" data-ds="vorschau">Vorschau</button>
       <button class="knopf primaer" data-ds="speichern">Speichern</button>
     </header>
@@ -522,6 +525,8 @@ function oeffnen(fmt) {
     if (a === "zurueck") schliessen();
     else if (a === "undo") zurueck();
     else if (a === "redo") vor();
+    else if (a === "sichern") dateiSichern();
+    else if (a === "laden") dateiLaden();
     else if (a === "vorschau") vorschau();
     else if (a === "speichern") speichern();
   });
@@ -602,6 +607,32 @@ function uebernahmeZeigen(knopf) {
     zu(); inhaltZeichnen(); alles();
   });
   if (matchMedia("(hover: hover)").matches) such.focus();
+}
+
+/* ---------- Datei: Format sichern und laden ---------- */
+const DATEI_ART = "lernplattform-format";
+function dateiSichern() {
+  const { v, ...format } = JSON.parse(JSON.stringify(F));
+  const blob = new Blob([JSON.stringify({ art: DATEI_ART, version: 1, format }, null, 1)], { type: "application/json" });
+  const name = (F.name || "").replace(/[^\p{L}\p{N} ._-]/gu, "").trim() || "Format";
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name + ".format.json";
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+function dateiLaden() {
+  const inp = document.createElement("input"); inp.type = "file"; inp.accept = ".json,application/json";
+  inp.onchange = async () => {
+    const datei = inp.files?.[0]; if (!datei) return;
+    let d = null; try { d = JSON.parse(await datei.text()); } catch { }
+    if (!d || d.art !== DATEI_ART || !d.format || typeof d.format !== "object") return meldung("Keine Formatdatei");
+    merken();
+    const f = formatLaden(d.format);
+    if (AB.formatHolen?.(f.id)) f.id = uid();   // vorhandenes Format nie überschreiben
+    f.v = 0; F = f; sel = []; zeile = 0;
+    $(".ds-start", wurzel)?.remove();
+    $(".ds-name", wurzel).value = F.name;
+    zoomAnpassen(); alles(); inhaltZeichnen(); meldung("Geladen");
+  };
+  inp.click();
 }
 
 /* ---------- Vorschau: der Baustein so, wie er auf dem Blatt steht ---------- */
