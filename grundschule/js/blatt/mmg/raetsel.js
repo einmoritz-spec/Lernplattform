@@ -1,7 +1,7 @@
 /* Duden „Mach mit! Grammatik 3./4. Klasse“ (mmg): Sprachrätsel von „Die Seite für dich: Mach mit!“ als fertige Blätter (Chip „Rätsel“).
    Nur Rätsel, für die es einen Baustein gibt; Aufgabenstellungen wörtlich, Lösungen aus dem Lösungsteil S. 110–113.
    Nicht übernommen: Rätsel, die an Bildern hängen (Bilderrätsel, Den Zwilling suchen, Wer tut was?, Zwei gehören zusammen, Suchbilder, Was passt zu diesem Schuh?),
-   Gitter-Rätsel ohne passenden Baustein (Treppenrätsel, Rätselkamm, Reiseziele, Märchenraten, Mini-Sudoku), Wissensfragen (Scherzfragen, Was ist das?, Quiz),
+   Gitter-Rätsel ohne passenden Baustein (Reiseziele, Märchenraten, Mini-Sudoku), Wissensfragen (Scherzfragen, Was ist das?, Quiz),
    Basteln, Rezepte, Spiele und Bewegung. */
 (() => {
 "use strict";
@@ -21,6 +21,21 @@ blatt({ s: 101, titel: "Wetter-Silbenrätsel (S. 101)", bereich: "Sprache unters
 blatt({ s: 83, titel: "Noch mehr Theater (S. 83)", bereich: "Sprache untersuchen", thema: "wortfamilien", aufgaben: [
   { name: "Noch mehr Theater", typ: "markieren", d: { anw: "In diesen Buchstabenreihen haben sich fünf Begriffe versteckt, die zum Theater gehören. Findest du sie? Kreise sie ein.", art: "rahmen", liste: true,
     text: "HISNRUHWTOMITEWERPF[MASKE]LODA\nBRUSOPSCHNELSI[VORHANG]HOPMNOM\nGELK[PUBLIKUM]AMIDREISÖLZTZIWORE\nLEEWIKENDORE[BÜHNE]SSOTROPBNISOW\nMUSDREOJOGUEORISMALIW[ROLLE]ESRTB" } },
+] });
+
+/* ---------- Gitter-Rätsel (festes Gitter wie im Buch) ---------- */
+blatt({ s: 53, titel: "Treppenrätsel (S. 53)", bereich: "Rechtschreiben", thema: "rechtschreibstrategien", aufgaben: [
+  { name: "Treppenrätsel", typ: "kreuzwort", d: { anw: "Jedes Lösungswort besteht aus den Buchstaben der Reihe darüber und einem neuen Buchstaben. Dabei kannst du die Reihenfolge der Buchstaben beliebig verändern.", lw: false, text: "",
+    fest: { w: 7, h: 7, vor: [{ x: 0, y: 0, ch: "E" }], woerter: [
+      { w: "EI", x: 0, y: 1, q: true, nr: 1, h: "Das legen die Hühner." }, { w: "EIS", x: 0, y: 2, q: true, nr: 2, h: "Das schmeckt besonders gut im Sommer." },
+      { w: "SEIL", x: 0, y: 3, q: true, nr: 3, h: "Damit kannst du etwas festbinden." }, { w: "LEISE", x: 0, y: 4, q: true, nr: 4, h: "So soll es in der Klasse während des Unterrichts sein." },
+      { w: "NIESEL", x: 0, y: 5, q: true, nr: 5, h: "Einen ganz feinen Regen nennt man so." }, { w: "LESERIN", x: 0, y: 6, q: true, nr: 6, h: "Dies ist eine Frau, die ein Buch liest." }] } } },
+] });
+blatt({ s: 73, titel: "Rätselkamm (S. 73)", bereich: "Sprache untersuchen", thema: "wortfamilien", aufgaben: [
+  { name: "Rätselkamm", typ: "kreuzwort", d: { anw: "Trage die gesuchten Wörter von oben nach unten richtig ein. In den farbigen Kreisen kannst du dann das Lösungswort lesen.", lw: true, text: "",
+    fest: { w: 7, h: 4, kreise: true, schwarz: ["1,0", "3,0", "5,0"], loes: { wort: "NASE", zellen: ["0,3", "2,1", "4,3", "6,0"] }, woerter: [
+      { w: "KINN", x: 0, y: 0, q: false, nr: 1, h: "Ist unterhalb deines Mundes am Kopf." }, { w: "WALD", x: 2, y: 0, q: false, nr: 2, h: "Dort haben sich Hänsel und Gretel verirrt." },
+      { w: "KUSS", x: 4, y: 0, q: false, nr: 3, h: "Geben sich Verliebte gern." }, { w: "ESEL", x: 6, y: 0, q: false, nr: 4, h: "Reittier, das als besonders störrisch gilt." }] } } },
 ] });
 
 /* ---------- Rechtschreiben ---------- */

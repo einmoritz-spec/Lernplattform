@@ -553,6 +553,7 @@ baustein("suchsel", {
 
 /* ---------- Kreuzworträtsel ---------- */
 function kwGen(d) {
+  if (d.fest) { d.kw = JSON.parse(JSON.stringify(d.fest)); return; }   // festes Gitter aus einem Buch (Treppenrätsel, Rätselkamm …)
   if (ausThemen(d)) {
     const sig = wortSig(d, 14);
     if (d.zugSig !== sig) { d.text = wortZiehen(d, 14, d.anzahl || 8).map(p => `${p.w} = ${p.h}`).join("\n"); d.zugSig = sig; }
@@ -570,7 +571,7 @@ function kwGen(d) {
   kwLegen(d);
 }
 /* Wörter, die im Kreuzworträtsel keinen Platz gefunden haben */
-const kwFehlt = d => { if (!d.kw) return []; const drin = d.kw.woerter.map(q => q.w); return String(d.text || "").split("\n").map(z => z.trim()).filter(Boolean).map(z => z.split("=")[0].trim()).filter(w => { const n = wNorm(w), i = drin.indexOf(n); if (i < 0) return n.length > 1; drin.splice(i, 1); return false; }); };
+const kwFehlt = d => { if (!d.kw || d.fest) return []; const drin = d.kw.woerter.map(q => q.w); return String(d.text || "").split("\n").map(z => z.trim()).filter(Boolean).map(z => z.split("=")[0].trim()).filter(w => { const n = wNorm(w), i = drin.indexOf(n); if (i < 0) return n.length > 1; drin.splice(i, 1); return false; }); };
 function kwLegen(d) {
   const paare = String(d.text || "").split("\n").map(s => s.trim()).filter(Boolean).map(s => { const [w, ...h] = s.split("="); return { w: w.trim().toUpperCase().replace(/ß/g, "SS").replace(/[^A-ZÄÖÜ]/g, ""), h: h.join("=").trim() }; }).filter(p => p.w.length > 1);
   let best = null;
@@ -677,6 +678,7 @@ function kwLoesung(d) {
 const kwLwWarnung = d => d.lw !== false && d.kw?.loes && !d.kw.loes.zellen ? `Das Lösungswort „${d.kw.loes.wort}“ passt nicht: Nicht alle Buchstaben kommen oft genug im Rätsel vor (Kreuzungsfelder zählen nicht).${d.kw.loes.wort.length > kwMaxLw(d) ? ` Höchstens ${kwMaxLw(d)} Buchstaben.` : ""}` : "";
 /* Lösungswort an/aus oder eigenes Wort: Rätsel bleibt gleich, bekannte Lösungswörter werden wiederverwendet */
 function kwLwPruefen(d) {
+  if (d.fest) return;
   const sig = (d.lw !== false) + "|" + wNorm(d.lwort || "");
   if (d.kw.loes !== undefined && d.kw.lwSig === sig) return;
   const cache = d.kw.lwCache ||= {};
@@ -695,17 +697,21 @@ baustein("kreuzwort", {
   warnung: d => { if (kwLwWarnung(d)) return "Lösungswort passt nicht"; const n = kwFehlt(d).length; return n ? (n === 1 ? "1 Wort passt nicht ins Rätsel" : n + " Wörter passen nicht ins Rätsel") : ""; },
   gen(d) { kwGen(d); kwLwPruefen(d); },
   render(d, c) {
-    if (!d.kw) { kwGen(d); }
+    if (!d.kw || (d.fest && d.kw.w !== d.fest.w)) { kwGen(d); }
     kwLwPruefen(d);
     const { w, h, woerter } = d.kw, fz = c.size * PT, k = Math.min(Math.max(8, fz * 1.6), c.w / w), ox = (c.w - w * k) / 2;
     let svg = ""; const zellen = new Map(); const nrBei = new Map();
     for (const q of woerter) { for (let i = 0; i < q.w.length; i++) zellen.set((q.x + (q.q ? i : 0)) + "," + (q.y + (q.q ? 0 : i)), q.w[i]); nrBei.set(q.x + "," + q.y, q.nr); }
     const lz = d.lw !== false && d.kw.loes?.zellen ? d.kw.loes.zellen : [];
+    const vor = new Map((d.kw.vor || []).map(v => [v.x + "," + v.y, v.ch]));
+    for (const [key, ch] of vor) if (!zellen.has(key)) zellen.set(key, ch);
+    for (const key of d.kw.schwarz || []) { const [x, y] = key.split(",").map(Number); svg += S.rect(ox + x * k, y * k, k, k, { d: .4, fill: "#2f3a46" }); }
     for (const [key, ch] of zellen) {
       const [x, y] = key.split(",").map(Number), li = lz.indexOf(key);
-      svg += S.rect(ox + x * k, y * k, k, k, { d: .4, fill: li >= 0 ? "#e3e8ee" : "#fff" });
+      svg += S.rect(ox + x * k, y * k, k, k, { d: .4, fill: li >= 0 && !d.kw.kreise ? "#e3e8ee" : "#fff" });
+      if (li >= 0 && d.kw.kreise) svg += S.kreis(ox + x * k + k / 2, y * k + k / 2, k * .42, { d: .45, farbe: "#6f8fb3" });   // Lösungsfelder als Kreise (wie im Buch)
       if (li >= 0) svg += txt(ox + x * k + k - k * .17, y * k + k - k * .12, String(li + 1), { fam: AB.bs(), size: k * .2 / PT, anchor: "mitte", farbe: FARBE.grau });
-      if (c.loes) svg += txt(ox + x * k + k / 2, y * k + k * .74, ch, { fam: AB.bs(), size: k * .55 / PT, anchor: "mitte", farbe: L });
+      if (c.loes || vor.has(key)) svg += txt(ox + x * k + k / 2, y * k + k * .74, ch, { fam: AB.bs(), size: k * .55 / PT, anchor: "mitte", farbe: vor.has(key) ? FARBE.tinte : L });
     }
     for (const [key, nr] of nrBei) { const [x, y] = key.split(",").map(Number); svg += txt(ox + x * k + k * .08, y * k + k * .28, String(nr), { fam: AB.bs(), size: k * .26 / PT, farbe: FARBE.grau }); }
     let y = h * k + Math.max(6, fz * 1.2);
@@ -728,7 +734,12 @@ baustein("kreuzwort", {
       for (const q of ws.sort((a, b) => a.nr - b.nr)) { const t = satz(`${q.nr}. ${q.h}`, { w: breite, size: o.size, fam: c.fam, x0: xx, y0: yy, lh: 1.3 }); s += t.svg; yy += t.h; }
       return { s, h: yy - y };
     };
-    const a = spalte("Waagerecht", woerter.filter(q => q.q), 0, c.w / 2 - 4), b = spalte("Senkrecht", woerter.filter(q => !q.q), c.w / 2 + 4, c.w / 2 - 4);
+    const wq = woerter.filter(q => q.q), ws = woerter.filter(q => !q.q);
+    if (d.fest && (!wq.length || !ws.length)) {   // nur eine Richtung (wie im Buch): Hinweise ohne Überschrift über die volle Breite
+      let yy = y; for (const q of [...wq, ...ws].sort((a, b) => a.nr - b.nr)) { const t = satz(`${q.nr}. ${q.h}`, { w: c.w, size: o.size, fam: c.fam, x0: 0, y0: yy, lh: 1.3 }); svg += t.svg; yy += t.h; }
+      return { h: yy, svg };
+    }
+    const a = spalte("Waagerecht", wq, 0, c.w / 2 - 4), b = spalte("Senkrecht", ws, c.w / 2 + 4, c.w / 2 - 4);
     svg += a.s + b.s;
     return { h: y + Math.max(a.h, b.h), svg };
   },
