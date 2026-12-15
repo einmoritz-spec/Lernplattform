@@ -17,7 +17,9 @@ const bereichVon = a => a.r === "v" ? "Rechtschreiben" : "Sprache untersuchen";
 const zufall = l => l[Math.floor(Math.random() * l.length)];
 const mischen = l => { l = [...l]; for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; } return l; };
 /* Wörter für die Lücken (aus der Lösung im Buch) */
-const LUECKEN = { "4-3": ["kälter"], "16-1": ["diesem"], "18-6": ["seinem"], "25-1": ["größer"], "25-2": ["fressen"], "11-1": ["den", "das", "den", "das"] };
+const LUECKEN = { "4-3": ["kälter"], "16-1": ["diesem"], "18-6": ["seinem"], "25-1": ["größer"], "25-2": ["fressen"], "11-1": ["den", "das", "den", "das"], "7-1": ["?"], "18-3": ["!"] };
+/* Lücken, bei denen zusätzlich der Lösungssatz des Buchs unter der Aufgabe steht */
+const LOES_ZUSATZ = new Set(["7-1", "18-3"]);
 
 /* Auswahl erneuern: Mischen, Fassung (Sterne), Tauschen */
 function gen(d) {
@@ -61,8 +63,8 @@ const hatLuecke = a => a.b.some(b => b[0] !== "l" && b[0] !== "h" && b[1].includ
 /* Schreibzeilen: automatisch nach Länge der Lösung im Buch; Lückenaufgaben brauchen keine */
 function zeilenAuto(a, w, c) {
   if (hatLuecke(a) && LUECKEN[a.id]) return 0;
-  const t = a.b.filter(b => b[0] === "l").map(b => b[1].replace(/\[|\]/g, "")).join("\n"), proZeile = Math.max(20, w / (c.size * PT * .5));
-  return Math.max(1, Math.min(5, t.split("\n").reduce((n, z) => n + Math.ceil(Math.max(1, z.length) / proZeile), 0)));
+  const t = a.b.filter(b => b[0] === "l" || b[0] === "h").map(b => b[1].replace(/\[|\]/g, "")).join("\n"), proZeile = Math.max(20, w / (c.size * PT * .5));
+  return Math.max(1, Math.min(7, t.split("\n").reduce((n, z) => n + Math.ceil(Math.max(1, z.length) / proZeile), 0)));
 }
 /* eine Aufgabe zeichnen: ab x0, Breite w, ab y0 */
 function aufgabe(a, d, c, x0, w, y0, lab) {
@@ -84,7 +86,7 @@ function aufgabe(a, d, c, x0, w, y0, lab) {
     const L = lineatur(art, wt, z);
     svg += `<g transform="translate(${xs.toFixed(2)} ${y.toFixed(2)})">${L.svg}${c.loes && loesText(a) ? AB.loesAufLinien(loesText(a), L, art, { ...c, w: wt }) : ""}</g>`;
     y += L.h;
-  } else if (c.loes && !LUECKEN[a.id] && loesText(a)) {
+  } else if (c.loes && (!LUECKEN[a.id] || LOES_ZUSATZ.has(a.id)) && loesText(a)) {
     const s = satz([{ t: loesText(a), farbe: FARBE.loes }], { w: wt, size: sz, fam: c.fam, x0: xs, y0: y }); svg += s.svg; y += s.h;
   }
   return { svg, h: y - y0 };
