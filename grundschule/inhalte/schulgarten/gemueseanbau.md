@@ -180,21 +180,22 @@ Fünf Liter aus der Gießkanne, gleichmäßig auf 1 m² trockenen Boden verteilt
 | Frucht | Tomate, Gurke, Kürbis, Zucchini, Paprika |
 | Samen | Erbse, Bohnenkerne, Mais |
 
-### Frühbeet, Hochbeet, Gewächshaus [[gaf 18–19]]
-- **Frühbeet:** verlängert das Gartenjahr; Aussaat schon ab Februar oder März.
-- **Hochbeet:** durch die Schichten besonders nährstoffreich, höhere Erträge, weniger Schnecken, rückenschonend.
-- **Gewächshaus:** Schutz vor Wind, Regen und Schnee; Platz zum Überwintern und für wärmeliebende Pflanzen.
+### Beet ist nicht gleich Beet [[gaf 18–19]]
+Wo ziehe ich mein Gemüse vor und wie sorge ich trotz mäßigen Bodens für eine üppige Ernte? Alles eine Frage des richtigen Beets.
+- **Frühbeet:** Frühbeetkästen helfen, das Gartenjahr zu verlängern und frostige Nächte zu überbrücken. Mit ihnen kann die Kraft der ersten Sonnenstrahlen genutzt werden und bereits ab Februar oder März kann die Aussaat beginnen.
+- **Hochbeet:** Werden sie regelmäßig neu aufgesetzt, sind Hochbeete dank unterschiedlicher Schichten besonders nährstoffreich. Die Erträge sind so höher als bei einem normalen Beet. Schnecken haben es zudem schwerer, außerdem sind Hochbeete rückenschonender.
+- **Gewächshaus:** Wer ein Gewächshaus besitzt, macht sich unabhängig. Nicht winterharte Pflanzen können zum Überwintern eingestellt werden, zudem bieten die Häuser Schutz vor Wind, Regen und Schnee. Nicht zuletzt können hier viel leichter wärmeliebende Gewächse angebaut werden.
 
 ### Sechs Tipps für das Gemüsebeet [[gaf 19]]
-1. Gesunden Boden selten oder gar nicht umgraben – sonst fließt Wasser schneller ab oder verdunstet.
-2. Einen Gießrand (Senke oder Erdring) um die Pflanze anlegen, damit das Wasser an den Wurzeln bleibt.
-3. Genug Abstand lassen, sonst konkurrieren die Pflanzen um Wasser und Nährstoffe.
-4. Arten mischen: In Monokulturen breiten sich Krankheiten schneller aus.
-5. Arten kombinieren, die sich helfen: Mais ist Rankhilfe für Bohnen, Kürbisblätter beschatten den Boden.
-6. In den Wurzeln von Hülsenfrüchten leben Bakterien, die natürlichen Dünger bilden.
+1. Wenn der Boden zu oft bearbeitet wird, fließt das Wasser schnell ab oder verdunstet. Deshalb sollte ein gesunder Boden selten bis gar nicht bearbeitet werden.
+2. Um das Wasser dahin zu bekommen, wo es gebraucht wird – nämlich zu den Wurzeln – sollte eine Senke, ein Graben oder ein Erdring rund um die Pflanze angelegt werden. Dann bleibt das Wasser nach dem Gießen bei der Pflanze.
+3. Gemüsepflanzen brauchen genug Platz, sonst konkurrieren sie um Nährstoffe und Wasser.
+4. In Monokulturen verbreiten sich Krankheiten schneller, deshalb ist eine gesunde Mischung von Arten wichtig.
+5. Arten sollten so gewählt werden, dass sie sich gegenseitig begünstigen. Zuckermais wächst zum Beispiel schnell und gibt Bohnen eine natürliche Rankhilfe, während Kürbisse mit ihren großen Blättern das Erdreich vor Verdunstung schützen.
+6. Apropos Bohne: In den Wurzeln von Hülsenfrüchten leben Bakterien, die natürlichen Dünger erzeugen.
 
-### Nachbarn laut Gartenfibel [[gaf 17]]
-Bohnen vertragen Kartoffeln, Sellerie und Tomaten, aber nicht Zwiebeln, Lauch oder Fenchel. Erdbeeren mögen Salat, Knoblauch und Radieschen, aber keinen Kohl. Kartoffeln passen zu Spinat und Kohlrabi, weniger zu Tomaten und Gurken.
+### Auf eine gute Nachbarschaft! [[gaf 17]]
+Pflanzen, die miteinander harmonieren, nutzen die Nährstoffe aus dem Boden optimal, wirken gegenseitig gegen Schädlinge und Krankheiten und gehen sich mit Wurzeln und Blättern aus dem Weg. Die richtige Anordnung der Gemüsebeete beeinflusst somit den Ernteerfolg maßgeblich. Doch welche Pflanzen verstehen sich besonders gut? Bohnen beispielsweise tolerieren Kartoffeln, Sellerie und Tomaten, kommen jedoch mit Zwiebeln, Lauch oder Fenchel nicht zurecht. Erdbeeren wiederum mögen keine Kohlsorten neben sich, dafür aber Salate, Knoblauch und Radieschen. Kartoffeln vertragen sich mit Spinat und Kohlrabi, jedoch weniger mit Tomaten und Gurken.
 
 ## Werkzeug
 nachbarn
@@ -208,7 +209,7 @@ gruppe: Gemüse
 Erntezeit: Mitte August bis Oktober (je nach Sorte)
 Standort: hell, sonnig, nicht zu trocken
 Boden: frisch, nährstoffreich
-Text: Weltweit gibt es über 800 Sorten. Ausgepflanzt wird ab Mai nach dem Frost. Bitter schmeckende Kürbisse, Zucchini oder Gurken nicht essen (giftiges Cucurbitacin).
+Text: Die Kürbisvielfalt ist riesig. Weltweit gibt es über 800 Sorten. Neben Zucchini gehören auch Gurken und Melonen zu den Kürbisgewächsen. Er mag es frostfrei und ist sonnenliebend. Außerdem braucht er ordentlich Feuchtigkeit, da die Früchte zu 90 Prozent aus Wasser bestehen. Ausgepflanzt wird ab Mai, wenn der Frost vorbei ist. Bei trockener und kühler Lagerung halten unversehrte und ausgereifte Kürbisse locker mehrere Monate. Wie bitter! Schmecken Zucchini, Gurken und Kürbis bitter, ist Vorsicht geboten. Das Gemüse könnte die giftige Substanz Cucurbitacin enthalten. Eigentlich ist der Stoff aus Kürbisgewächsen herausgezüchtet worden. In Einzelfällen können sie das Gift durch Rückmutationen und Rückkreuzungen – etwa mit Zierkürbissen – wieder enthalten. Deshalb sollten nur handelsübliche Samen verwendet werden.
 :::
 
 :::steckbrief Feldsalat [[gaf 16]]

@@ -6,7 +6,7 @@ kurz: Totholz, Teich, Hecke, Trockenmauer und Kalkschotterbeet: Lebensräume anl
 lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
 bild: schulgarten/lebensraeume.svg
 laender: th
-buch: lkb 78–90 | mat 3.5, 3.6
+buch: lkb 78–90 | mat 3.5, 3.6 | gaf 70–71
 schlagworte: Biotop, Lebensraum, Totholz, Holzbiene, Gartenteich, Schulteich, Folienteich, Flachwasserzone, Sumpfzone, Teichtiere, Teichpflanzen, Libelle, Exuvie, Hecke, Wildobst, Trockenmauer, Zimbelkraut, Eidechse, Kalkschotterbeet, Blumenwiese, Extremstandort
 ---
 ## Sachinfo
@@ -116,6 +116,15 @@ Wenig Substrat und Trockenheit lassen anspruchsvolle Pflanzen schlecht wachsen. 
 - **Geeignete Arten:** Natternkopf, Rundblättrige Glockenblume, Karthäusernelke, Kleines und Orangerotes Habichtskraut, Felsennelke, Gewöhnlicher Thymian, Scharfer Mauerpfeffer, am Rand Hauswurzarten. Die Wildarten gibt es im Fachhandel für Wildpflanzen, meist per Versand.
 - Die Pflanzen haben **Anpassungsmerkmale** wie besondere Wuchsformen, starke Behaarung oder Wachsschichten.
 - Nicht verwechseln mit artenarmen Flächen aus Kieselsteinen oder gefärbtem Schotter mit wenigen Zierpflanzen. Gemeinsam ist nur: wenig Pflege.
+
+### Mehr Artenvielfalt im Garten [[gaf 70–71]]
+- **Nistkasten:** Mindert die Wohnungsnot von Meisen, Hausrotschwanz oder Spatz
+- **Bienenweide:** Paradies für Bienen und Schmetterlinge
+- **Laubhaufen:** Einfachstes und kostengünstigstes Winterquartier für Igel und Co.
+- **Reisighaufen:** Perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel
+- **Insektenhotel:** Schafft Lebensräume für unzählige Insekten
+- **Teich:** Vogeltränke und Zuhause von Fröschen und Libellen
+- **Steinhaufen:** Biotop für Wildbienen, Eidechsen und Spinnen
 
 ## Typische Fehler
 - Man müsse für eine Blumenwiese nur aufhören zu mähen. Der Boden muss abgemagert werden. [[lkb 78]]

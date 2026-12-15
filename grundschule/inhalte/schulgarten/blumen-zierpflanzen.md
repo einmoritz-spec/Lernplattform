@@ -57,11 +57,13 @@ Die Tabellen des Buches nennen für jede Gruppe geeignete Arten mit Farbe, Blüh
 | Zwiebel oder Knolle | Frühlings-Krokus, Gelbe Narzisse, Gesners Tulpe, Kleines Schneeglöckchen, Dahlie (sommerblühend) |
 Einige Stauden der Tabelle sind als **giftig** gekennzeichnet. Rosen und Zwergsträucher behandelt das Buch an dieser Stelle nicht.
 
-### Wandernde Sommerblumen [[gaf 13]]
-Lässt man die Samenstände ein- und zweijähriger Blumen ausreifen, säen sie sich selbst aus und „wandern“ durch den Garten. Das spart Arbeit und bietet Wildbienen und Hummeln eine feste Nahrungsquelle.
+### Fleißige Wanderinnen [[gaf 12–13]]
+Abwechslung im Garten gesucht? Mit Sommerblumen sind jedes Jahr neue Kombinationen möglich. Viele ein- und zweijährige Pflanzen wandern durch den Garten, wenn die Samenstände ausreifen dürfen und die verwelkten Blüten nicht zu früh abgeschnitten werden. Dadurch erhält der Garten ein lebendiges Bild, das in jedem Jahr ein wenig anders aussieht. Noch ein Vorteil: Man spart sich viel gärtnerische Mühe, weil die Pflanzen die Aussaat selbst übernehmen und sich im Garten verbreiten. Für Wildbienen, Hummeln und andere Insekten wird so eine feste Nahrungsquelle geschaffen, die ausgiebig genutzt wird und den heimischen Garten zu einem dauerhaften Treffpunkt für die Tiere werden lässt.
 
-### Stauden richtig düngen [[gaf 32–33]]
-Stauden sind mehrjährige, winterharte Pflanzen, die kaum verholzen und jedes Jahr aus Zwiebel, Wurzelstock oder einem anderen Speicher neu austreiben. Im Frühling freuen sie sich über organischen Langzeitdünger wie Kompost oder Hornspäne; mineralischer Dünger wird leicht überdosiert und macht Pflanzen krankheitsanfällig.
+### Jahr für Jahr eine Schönheit: Die Staude [[gaf 32–33]]
+Stauden sind mehrjährige, winterharte Pflanzen, deren oberirdischer Pflanzenteil nicht oder nur gering verholzt. Sie unterscheiden sich von anderen krautigen Pflanzen darin, dass sie nach dem Winter immer wieder aus einer Zwiebel, einem Wurzelstock oder einem anderen Wurzelspeicher austreiben und nicht wieder ausgesät werden müssen.
+
+**Düngen, aber richtig:** Mit dem Düngen sollte man immer etwas vorsichtig sein. Viele Stauden freuen sich jedoch im Frühling über etwas organischen Langzeitdünger und belohnen diese Aufmerksamkeit über viele Jahre hinweg mit üppiger Blüte. Als organischer Dünger eignen sich zum Beispiel Kompost und Hornspäne. Sie geben die Nährstoffe über einen längeren Zeitraum ab. Weil die Pflanzen nach ihren Nährstoffen „suchen“ müssen, bilden sie ein kräftiges Wurzelwerk aus und sind damit standfester. Mineralische Dünger sind hingegen nicht empfehlenswert. Sie werden häufig überdosiert und führen zu übergroßen, krankheitsanfälligen Pflanzen.
 
 ## Steckbriefe
 :::steckbrief Stiefmütterchen [[gaf 10–11]]
@@ -72,7 +74,7 @@ gruppe: Gartenblumen
 Blütezeit: Frühjahr bis Herbst
 Standort: sonnig bis halbschattig
 Bodenart: sandig bis lehmig
-Text: Die Blütenblätter sind essbar. Es gilt als Symbol des Andenkens und der Erinnerung.
+Text: Das Stiefmütterchen gilt als Symbol des Andenkens und der Erinnerung. Die Blütenblätter der Stiefmütterchen sind essbar. Stiefmütterchen sind für viele Hobbygärtnerinnen und -gärtner die Frühlingsbotinnen schlechthin. Ab April schmücken sie Gärten, Beete und Töpfe; kaum eine Pflanze ist an Beliebtheit zu übertreffen. Sie passen gut zu weiteren Klassikern des Frühlingsgartens wie Schneeglöckchen, Narzissen oder Tulpen. Der Name des Stiefmütterchens erinnert an Märchen mit der angeblich „bösen Stiefmutter“. Sein wirklicher Ursprung ist aber nicht eindeutig geklärt.
 :::
 
 :::steckbrief Pfingstrose [[gaf 30–31]]
@@ -83,7 +85,7 @@ gruppe: Gartenblumen
 Blühzeit: Mai bis Juni
 Standort: sonnig
 Boden: humusreich, lehmhaltig, nicht zu trocken
-Text: Eine Blüte der ungefüllten Sorten bildet etwa 3,6 Millionen Pollenkörner – beliebt bei Insekten. Mit Rosen ist sie nicht verwandt; sie zieht ungern um.
+Text: Bei bestimmten Sorten können die Blüten eine Größe von bis zu zwanzig Zentimetern erreichen. Pfingstrosen sind wahre Pollen-Weltmeister: Eine einzelne Blüte der ungefüllten Sorten produziert etwa 3,6 Millionen Pollenkörner, ein Rekord unter den Blütenpflanzen. Entsprechend beliebt ist die Pflanze bei Insekten. Mit „echten“ Rosen haben sie übrigens nichts zu tun. Für Hobbygärtnerinnen und -gärtner außerdem wichtig: Pfingstrosen ziehen nicht gerne um. Man sollte sich also gut überlegen, wo man die Stauden pflanzt.
 :::
 
 :::steckbrief Kornblume [[gaf 12]]
@@ -118,7 +120,7 @@ Latein: Echium vulgare
 bild: schulgarten/fibel/natternkopf.webp
 gruppe: Sommerblumen
 Höhe: 60 bis 80 cm
-Aussaat: Februar/März oder September/Oktober (zweijährig)
+Aussaat: Februar, März oder September, Oktober (zweijährig)
 Blütezeit: Mai bis Oktober
 :::
 
@@ -146,7 +148,7 @@ bild: schulgarten/fibel/buschwindroeschen.webp
 gruppe: Stauden
 Höhe: 15 cm
 Blütezeit: März bis April
-Wissenswert: Füllt gut kahle Stellen im Garten.
+Wissenswert: Die Pflanze ist perfekt dafür geeignet, kahle Stellen im Garten zu füllen.
 :::
 
 :::steckbrief Schafgarbe [[gaf 33]]
@@ -155,7 +157,7 @@ bild: schulgarten/fibel/schafgarbe.webp
 gruppe: Stauden
 Höhe: 30 bis 60 cm
 Blütezeit: Juni bis Juli, September
-Wissenswert: Unverwechselbar ist der süßliche Geruch.
+Wissenswert: Unverwechselbar ist der angenehm süßliche Geruch.
 :::
 
 :::steckbrief Purpurdost [[gaf 33]]
@@ -164,7 +166,7 @@ bild: schulgarten/fibel/purpurdost.webp
 gruppe: Stauden
 Höhe: 150 bis 200 cm
 Blütezeit: Juli bis September
-Wissenswert: Bienen lieben die lange Blütezeit.
+Wissenswert: Bienen lieben die Pflanze wegen der langen Blütezeit.
 :::
 
 ## Typische Fehler

@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Winterschlaf, Winterruhe, Winterstarre und Winteraktivität – wie Tiere den Winter überstehen.
 lehrplan: lsa-s12-tiere, he-s-natur, th15-s-4, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb1
 bild: sachunterricht/igel.svg
-buch: hdw 2–21 | wrb 210–211, 217–220, 243, 260, 264–267, 276–279, 283, 286, 289
+buch: hdw 2–21 | wrb 210–211, 217–220, 243, 260, 264–267, 276–279, 283, 286, 289 | gaf 51, 69–70
 schlagworte: Winterschlaf, Winterruhe, Winterstarre, winteraktiv, Igel, Siebenschläfer, Haselmaus, Fledermaus, Eichhörnchen, Kobel, Dachs, Fuchs, Feldhase, Weinbergschnecke, Frosch, Eidechse, Zugvögel, Fell, Vorrat
 ---
 ## Sachinfo
@@ -63,6 +63,12 @@ Vögel füttern (nur im Winter, sauberes Futter), Laub- und Reisighaufen im Gart
 
 ### Falsche Vorstellungen
 Nicht alle Tiere halten Winterschlaf; „Winterruhe“ ist etwas anderes. Und nicht jeder Vogel fliegt weg (viele bleiben). [[ohne Beleg]]
+
+### Winterhilfe im Garten [[gaf 51, 69–70]]
+- **Laubhaufen:** Einfachstes und kostengünstigstes Winterquartier für Igel und Co.
+- **Vögel füttern:** Viele heimische Vogelarten überwintern hier und freuen sich über ein zusätzliches Nahrungsangebot. Finken und Spatzen sind ausgesprochene Körnerfresser, Amsel und Rotkehlchen mögen es etwas weicher und freuen sich über Haferflocken und Rosinen.
+- **Stauden stehen lassen:** Wer abgeblühte Stauden im Herbst stehen lässt, sorgt ganz automatisch für eine Erweiterung des winterlichen Futterangebots.
+- **Wespen:** Wespennester werden nur für ein Jahr „bewohnt“. Sterben die Wespen im Winter ab, kann man die Nester ohne Gefahr selbst entfernen.
 
 > Igel, die im Herbst unter 500 g wiegen, haben es schwer. Hilfe gibt es bei Igelstationen – nicht einfach mit nach Hause nehmen.
 
