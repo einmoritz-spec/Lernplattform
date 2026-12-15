@@ -5,13 +5,20 @@ klassen: 1, 2, 3
 kurz: Uhrzeiten ablesen und einstellen, Zeitpunkte und Zeitspannen berechnen, Kalender nutzen.
 lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/uhr.svg
-buch: pkdsach 3 | pkdwmessen 1 | pkdwrechnen 1 | pkdwbrief 1 | pkddomzeit 1–2 | pkdkdszeit 1–4
+buch: pkdsach 3 | pkdwmessen 1 | pkdwrechnen 1 | pkdwbrief 1 | pkddomzeit 1–2 | pkdkdszeit 1–4 | pkepkgv 1 | pkepkmk 1 | pkepkmku 1 | pkepkzeit 1 | pkepkzm 1
 werkzeug: uhr
 schlagworte: Uhr, Uhrzeit, Stunde, Minute, Sekunde, Zeitpunkt, Zeitspanne, Kalender, Datum, Viertel, halb, analog, digital
 ---
 ## Sachinfo
 ### Zeit als Größe
 Zeit ist eine besonders abstrakte Größe: Man kann sie nicht sehen oder anfassen. Kinder unterscheiden **Zeitpunkte** (Wann? – Uhrzeit, Datum: 8:15 Uhr) und **Zeitspannen** (Wie lange? – Dauer: 45 Minuten). Erste Zugänge sind Rhythmen: Tagesablauf, Wochentage, Jahreszeiten. [[ohne Beleg]]
+
+### Zeitspannen als Größe [[pkepkgv 1]] [[pkepkmk 1]] [[pkepkmku 1]]
+Größen desselben Bereichs können verglichen, addiert und vervielfacht werden. „13.15 Uhr“ ist dagegen keine Größe: Dabei handelt es sich um einen Punkt auf einer Skala, genauer gesagt um einen **Zeitpunkt**. Rechnen kann man aber nur mit **Zeitspannen**, also der Spanne zwischen zwei Zeitpunkten. Die Uhr ist eigentlich nicht dazu da, Zeitspannen zu messen, sondern sie gibt Zeitpunkte an. Durch Differenzbildung kann aber eine Zeitspanne zwischen zwei Zeitpunkten berechnet werden – üblicherweise verwenden wir für Zeitspannen Stopp- oder Sanduhren.
+
+Kinder müssen begreifen, dass Vorstellungen über die Dauer von Vorgängen höchst subjektiv sind. Während ein spannender Kinofilm wie im Flug vergeht, kann die Wartezeit beim Arzt sehr lang werden. Für den Grundschulunterricht ist es daher wichtig, **Stützpunkte** für überschaubare Zeitspannen festzulegen: ausgehend von der Vorstellung über die Dauer einer Sekunde („Ich zähle immer 21, 22, …“) kurze alltägliche Abläufe (Zähneputzen, Frühstück), aber auch Zeitspannen im Schulalltag (Schulstunde, große Pause).
+
+Für den Größenbereich Zeit werden keine Zehnerpotenzen genutzt, weshalb hier ein völlig anderes System an Einheiten gelernt werden muss als bei Längen, Gewichten und Volumina.
 
 ### Zeitpunkte und Zeitspannen im Sachrechnen [[pkdsach 3]] [[pkdwmessen 1]] [[pkdwrechnen 1]]
 Fahrpläne, Preislisten, Tabellen etc. sind gebräuchliche Darstellungen, in denen Daten übersichtlich festgehalten werden. Innerhalb eines sinnstiftenden Kontextes (z. B. Kinder planen einen Ausflug mit öffentlichen Verkehrsmitteln) müssen relevante Daten (Zeitpunkte, Zeitspannen, Preise) entnommen und interpretiert werden.
@@ -23,6 +30,9 @@ Im Mathebrief „Zeichne möglichst genau ein Bild von einer Uhr!“ (Klasse 2) 
 
 ### Wörter zur Zeit [[pkddomzeit 1–2]]
 Das Domino „Zeit“ der PIKAS-Sprachförderung verbindet Uhrbilder mit **„Es ist halb 1.“**, **„Es ist viertel nach 12.“**, **„Es ist viertel vor 1.“**, **„Es ist 12 Uhr.“** und Zeitspannen: eine halbe Minute = 30 s, 1 Stunde = 60 min, eine halbe Stunde = 30 min, ein Tag = 24 Stunden, eine Viertelstunde. [[mat pkddomzeit:1]]
+
+### Die Uhr als Messgerät zeichnen [[pkepkmku 1]]
+Auf die Aufgabe „Stell dir vor, dies sei eine Uhr. Zeichne ein, was noch fehlt, damit es aussieht wie eine richtige Uhr“ zeigen sich in einer vierten Klasse unterschiedliche Niveaustufen: Die erste Uhr hat nur einen Zeiger und es werden so lange Zahlen in das Ziffernblatt eingetragen, bis die Uhr „voll“ ist. Die zweite verfügt schon über Minuten- und Stundenzeiger, die 12 Stunden sind aber nicht gleichmäßig verteilt. Bei der dritten ist die Gleichmäßigkeit erfüllt, bei der vierten sind auch Minutenstriche zwischen den Stunden eingetragen. Kinder, die nur Zahlen notieren, interpretieren die Zeichen auf der Uhr im arithmetischen Sinn und erkennen die Abstände nicht als Einheiten – gerade sie benötigen konkrete Messerfahrungen.
 
 ### Die Uhr lesen lernen
 - Ein Tag hat 24 Stunden; die Uhr zeigt 12 – also kann 3 Uhr morgens oder 15 Uhr nachmittags gemeint sein. [[ohne Beleg]]
@@ -48,6 +58,7 @@ Zeitspannen werden durch **Ergänzen** berechnet, am besten in Schritten am **Ze
 ### Weitere
 - „Halb 4“ wird als 4:30 Uhr verstanden. [[ohne Beleg]]
 - Stunden- und Minutenzeiger werden verwechselt. [[ohne Beleg]]
+- Auf einer gezeichneten Uhr werden nur Zahlen notiert, die Abstände nicht als Einheiten verstanden. [[pkepkmku 1]]
 - Zeitspannen werden wie Dezimalzahlen berechnet (9:10 − 7:45 = 1:65). [[ohne Beleg]]
 
 ## Für Kinder
@@ -67,6 +78,8 @@ Der **kleine Zeiger** zeigt die Stunde. Der **große Zeiger** zeigt die Minuten.
 - ★★ Wie lange dauert es von 7:45 Uhr bis 9:10 Uhr? => 1 h 25 min
 - ★★ Wie viele Stunden haben zwei Tage? => 48 h
 - ★★ Welcher Wochentag ist in 10 Tagen, wenn heute Dienstag ist? => Freitag
+- ★★ Kann das stimmen? Ein Monat hat mehr als 1000 Stunden. => Nein: 31 · 24 h = 744 h
+- ★★ Kann das stimmen? 36 000 Sekunden sind mehr als 6 Stunden. => Ja: 36 000 s = 600 min = 10 h
 - ★★★ Heute wird zum 1000. Mal eine Kindersendung ausgestrahlt. Sie läuft seit knapp 10 Jahren einmal pro Woche. Kann das stimmen? => Nein: 52 · 10 = 520 Sendungen
 - ★★★ Eine Fahrt beginnt um 22:40 Uhr und dauert 2 h 35 min. Ankunft? => 1:15 Uhr am nächsten Tag
 - ★★★ Wie viele Stunden hat eine Woche? => 168 h
@@ -77,6 +90,13 @@ Der **kleine Zeiger** zeigt die Stunde. Der **große Zeiger** zeigt die Minuten.
 - **„Kann das stimmen?“ mit Zeitangaben:** z. B. die Sendung „Blinky“ – 1000 Sendungen in knapp 10 Jahren bei einer Sendung pro Woche; anschließend: „Ändere den Zeitungstext so ab, dass er stimmt!“
 - **Ausflug mit öffentlichen Verkehrsmitteln planen:** Zeitpunkte und Zeitspannen aus Fahrplänen entnehmen und interpretieren.
 - **Domino „Zeit“** zu zweit oder alleine. [[mat pkddomzeit:1]]
+
+### Aus primakom [[pkepkzeit 1]] [[pkepkzm 1]] [[pkepkmku 1]]
+- **Schätzen und Messen:** „Wie lange kannst du auf einem Bein stehen?“ „Wie lange brauchst du, um deinen Bleistift anzuspitzen?“ „Wie oft kannst du deinen Namen in 2 Minuten schreiben?“ Die Schätzungen bzw. Vermutungen sollten immer mit einer Stoppuhr oder einer Analoguhr überprüft werden; dazu den Sekundentakt laut mitzählen oder -klatschen.
+- **Längere Zeitspannen gliedern:** Pablo und Agathe kaufen eine Karte für zwei Stunden Aufenthaltsdauer im Schwimmbad. Sie wollen vom Dreimeterbrett springen, einige Bahnen schwimmen und auf die Wasserrutsche. Mache Vorschläge für die Zeiteinteilung! (Zeit für Umkleiden, Duschen und Föhnen berücksichtigen.)
+- **Kann das stimmen?** „Julia kann 10 Minuten die Luft anhalten.“ „Ein Monat hat mehr als 1000 Stunden.“ „36 000 Sekunden sind mehr als 6 Stunden.“
+- **Eigene Zeitmesser bauen (Klasse 2):** Sanduhr aus zwei Flaschen, deren Schraubverschlüsse zusammengeklebt und durchbohrt werden; Wasseruhr aus einem Plastikbecher mit Loch über einem Glas. Nach jeder Minute den Wasserstand markieren. Vorher vergleichen: Was dauert länger – rückwärts zählen von 50 bis 0 oder 50-mal in die Hände klatschen?
+- **Messgeräte für die Zeit:** „Womit misst du die Zeit beim Zähneputzen?“ „… beim 100-Meter-Lauf?“ „Wo schaust du nach, wenn du wissen willst, wie viel Zeit es noch bis Weihnachten ist?“ Auswählen und begründen.
 
 ### Weitere Ideen
 - **Lernuhr** (siehe Ausprobieren) und Bastel-Uhren aus Papptellern. [[ohne Beleg]]

@@ -5,12 +5,19 @@ klassen: 3, 4
 kurz: Massen vergleichen, wiegen, schätzen und umrechnen.
 lehrplan: lsa-m34-groessen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/waage.svg
-buch: pkdwgm 1 | pkdwgroessen 1 | pkdwmessen 1 | pkddinohinw 1–3 | pkdstego 1 | pkddomgew 1–2 | pkdkdsup3 1
+buch: pkdwgm 1 | pkdwgroessen 1 | pkdwmessen 1 | pkddinohinw 1–3 | pkdstego 1 | pkddomgew 1–2 | pkdkdsup3 1 | pkepkgv 1 | pkepkmk 1 | pkepkgew 1 | pkemila5 1
 werkzeug: rechnen:gewicht
 schlagworte: Gewicht, Masse, wiegen, Waage, Gramm, Kilogramm, Tonne, Balkenwaage, Küchenwaage, schätzen
 ---
 ## Sachinfo
 Wie bei den Längen geht der Weg vom **direkten Vergleich** (in den Händen abwägen) über die **Balkenwaage** zum Wiegen mit **Standardeinheiten**. [[ohne Beleg]]
+
+### Die Besonderheit des Gewichts [[pkepkgv 1]] [[pkepkmk 1]]
+Ab der dritten Klasse wird der Größenbereich Gewicht (in der Physik als „Masse“ bekannt) systematischer betrachtet. Die Besonderheit dieses Größenbereiches ist, dass nicht alleine über das Volumen auf die Masse eines Gegenstandes geschlossen werden kann. Somit gewinnen hier haptische Erfahrungen für die Kinder an Bedeutung. Wichtige Stützpunktvorstellungen sind beispielsweise das eigene Körpergewicht, das jedoch keine direkt wahrnehmbare Größe darstellt, das Gewicht des Schulranzens sowie das Gewicht alltäglicher Gegenstände, die in der Regel in gleichen Größen abgepackt bzw. angeboten werden (Paket Mehl).
+
+Das Messprinzip lässt sich für die Größe Gewicht an einer **Balkenwaage** erläutern: Das zu wiegende Objekt liegt auf der einen Seite. Und es werden so lange gleich schwere Wägestücke auf die andere Seite gestellt, bis ein Gleichgewicht herrscht. Beim Auswählen der Messgeräte gilt: Das Gewicht des Schulranzens wird eher mit der Personenwaage als mit der Briefwaage ermittelt.
+
+Vorsicht bei den Vorsilben: Bei Längen und Volumina wird mit „Milli“ das Tausendstel der Basiseinheit bezeichnet, bei der Masse hingegen nicht (hier ist das Kilogramm die Basiseinheit).
 
 ### Messen und Größenvorstellungen [[pkdwgm 1]] [[pkdwgroessen 1]] [[pkdwmessen 1]]
 Ein wichtiges Ziel des Mathematikunterrichts der Grundschule ist der Aufbau tragfähiger Größenvorstellungen. Somit müssen die Kinder vor allem in unterschiedlichen Sachkontexten Vorstellungen zu zentralen Größen wie Längen, Gewicht, Zeit, Geld oder Volumen entwickeln und dabei auch mit ihren Maßzahlen und Einheiten umgehen, diese verwenden und mit ihnen rechnen. Dem Schätzen und vielfältigen Messprozessen kommt dabei eine zentrale Bedeutung zu. Durch (zunehmend exakte) Messungen sollen Größen bestimmt und Schätzungen validiert werden, um so die Größenvorstellungen zu vertiefen und zu festigen.
@@ -27,7 +34,10 @@ Im Alltag sagen wir „Gewicht“, fachlich meint man die **Masse** (in g, kg, t
 - 1 kg = 1 000 g (½ kg = 500 g, ¼ kg = 250 g) [[ohne Beleg]]
 - 1 t = 1 000 kg [[ohne Beleg]]
 
-Stützpunkte: 1 g ≈ eine Büroklammer, 100 g ≈ eine Tafel Schokolade, 1 kg ≈ eine Packung Mehl oder Zucker, 1 t ≈ ein kleines Auto. Mit solchen Beispielen können Kinder **schätzen** und Ergebnisse prüfen. [[ohne Beleg]]
+### Repräsentanten selbst auswiegen [[pkepkgew 1]]
+Zu den Maßeinheiten (g, kg, t), Teilen und Vielfachen davon könnte gemeinsam mit der Klasse eine Tabelle mit Repräsentanten angelegt werden. Wichtig ist, dass es sich um Gegenstände aus dem Erfahrungsbereich der Kinder handelt und die Gegenstände von den Schülerinnen und Schülern eigenständig ausgewogen wurden. Beispiele aus der primakom-Tabelle: 1 g – Tintenpatrone; 10 g – einfacher Kugelschreiber; 100 g – Tafel Schokolade; 250 g – Päckchen Butter; 500 g – Packung Spaghetti; 10 kg – Eimer Wasser; 1 t – PKW.
+
+Das Auswiegen von Gegenständen ist ein Massenvergleich mit standardisierten Gewichtsstücken, dies wird besonders beim Umgang mit Tafel- und Balkenwaagen deutlich. Die Funktionsweise solcher Waagen im Vergleich zu der in den meisten Haushalten vorhandenen Digitalwaage ist im Unterricht zu thematisieren. Bei Aufgaben, in denen die Gewichte zunächst mit den Händen verglichen werden sollen, ist es sinnvoll, Gegenstände mit ähnlichen Gewichten zu wählen, damit das Nachwiegen eine sinnvolle Tätigkeit darstellt.
 
 ### Vergleichsgewichte aus dem Tierreich [[pkddinohinw 1–3]] [[pkdstego 1]]
 Im Sachkontext „Dinosaurier“ vergleichen Kinder das Gewicht des Stegosaurus mit Tieren, deren Gewicht sie sich vorstellen können; die Tipp-Karte nennt: Ein Schäferhund 25 kg, eine Katze 5 kg, ein Schwein 350 kg, eine Kuh 600 kg, ein Nashorn 3500 kg, ein Elefant 6000 kg, ein Flusspferd 3000 kg. [[mat pkdstego:1]] Beim Aufgreifen der Thematik unter mathematischen Aspekten kann die Information über die Sache durch die Auseinandersetzung mit Zahlen und Größen anschaulicher und verständlicher werden. Die Kinder geben Größen von vertrauten Objekten an und nutzen diese als Bezugsgrößen beim Schätzen.
@@ -46,6 +56,7 @@ Schwer bedeutet nicht groß: Ein Wattebausch ist groß und leicht, ein Stein kle
 - Größe wird mit Gewicht gleichgesetzt. [[ohne Beleg]]
 - Skalen werden falsch abgelesen (Zwischenstriche). [[ohne Beleg]]
 - Beim Umrechnen fehlen Nullen (2 kg 50 g wird als 250 g geschrieben statt 2 050 g). [[ohne Beleg]]
+- Aus dem Volumen wird auf das Gewicht geschlossen – das geht beim Gewicht nicht alleine. [[pkepkgv 1]]
 
 ## Für Kinder
 Eine Packung **Mehl** wiegt **1 kg**. Das sind **1 000 g**. Eine Tafel Schokolade wiegt **100 g**.
@@ -75,12 +86,16 @@ Ein kleines Auto wiegt ungefähr **1 Tonne** – das sind 1 000 kg!
 - **„Kann das stimmen?“ zum Körpergewicht:** Die Personen in einem Aufzug dürfen zusammen höchstens 300 Kilogramm wiegen. Damit die ganze Klasse mit dem Aufzug fahren kann, muss dieser mehr als zehnmal fahren. Kann das stimmen?
 - **Domino „Gewichte“** zu zweit oder alleine spielen; die Bilder benennen, die Wörter vorlesen. [[mat pkddomgew:1]]
 
+### Aus primakom [[pkepkgew 1]] [[pkepkgv 1]]
+- **Kleiderbügelwaage bauen:** Ein Kleiderbügel wird an einem Kartenhalter (oder Ähnlichem) befestigt. An die Enden des Bügels werden Plastiktüten gehängt. Nun können Gegenstände hineingelegt und ihre Gewichte miteinander verglichen werden.
+- **„Schätzaufgabe des Tages“:** Jeden Tag bringt ein anderes Kind der Klasse einen Gegenstand mit, dessen Gewicht geschätzt werden soll. Im Laufe des Tages werden die Vermutungen auf Zettel geschrieben. Kurz vor Schulschluss wird der Gegenstand gewogen. Schätzkönig/Schätzkönigin wird, wer mit seiner Schätzung dem tatsächlichen Gewicht am nächsten gekommen ist.
+- **Schwergewichte:** Sehr schwere Gewichte üben auf Kinder eine große Faszination aus; für solche Aufgaben sollten Stützpunktvorstellungen zur Einheit Tonne vorhanden sein.
+
 ### Weitere Ideen
 - **Wiegestationen:** Schulsachen schätzen, wiegen und nach Gewicht ordnen. [[ohne Beleg]]
 - **1-kg-Tüten packen:** Mit Sand, Reis oder Kastanien genau 1 kg abfüllen. [[ohne Beleg]]
-- **Balkenwaage bauen:** Kleiderbügel mit Bechern als Waage. [[ohne Beleg]]
 - **Rezepte wiegen:** Backen und Kochen mit Mengenangaben in g und kg. [[ohne Beleg]]
-- **Schulranzen wiegen:** Wie schwer ist der Ranzen? [[ohne Beleg]]
+- **Schulranzen wiegen:** Wie schwer ist der Ranzen? Welche Waage passt? [[pkepkmk 1]]
 - **Briefwaage:** Briefe wiegen, Portotabelle lesen. [[ohne Beleg]]
 
 ## Spiele und Methoden

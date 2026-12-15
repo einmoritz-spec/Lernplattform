@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Tauschen, Zusammenfassen, Verteilen, Konstanzgesetze, Punkt vor Strich und Klammern.
 lehrplan: lsa-m12-rechnen, lsa-m34-rechnen, he-m-zahl, he-m-muster, th26-m-3, th26-m-7, th10-m-3, kmk-m-zo2, kmk-m-ms1, kmk-m-p1
 bild: mathe/rechengesetze.svg
-buch: pkarsv 28–29, 38, 40, 53 | pkabk 3–4, 8–9 | pka1x1 2 | pka1d1 2–3
+buch: pkarsv 28–29, 38, 40, 53 | pkabk 3–4, 8–9 | pka1x1 2 | pka1d1 2–3 | pkepkov 1
 schlagworte: Kommutativgesetz, Assoziativgesetz, Distributivgesetz, Konstanzgesetz, Tauschaufgabe, gegensinniges Verändern, gleichsinniges Verändern, Punkt vor Strich, Klammern, geschickt rechnen
 ---
 ## Sachinfo
@@ -52,7 +52,7 @@ Was in **Klammern** steht, wird zuerst gerechnet. **Punkt vor Strich** bedeutet:
 - Lisa rechnet 14 · 23 = 212: Sie überträgt eine Vorgehensweise auf die Multiplikation, die bei der Addition gut funktioniert, nämlich die Verrechnung von Zehnern mit Zehnern und Einern mit Einern. Nach dem Distributivgesetz müssen aber auch Zehner mit Einern und Einer mit Zehnern multipliziert werden (vier Teilprodukte).
 
 ### Weitere
-- Tauschen bei Minus: 3 − 8 = 8 − 3. [[ohne Beleg]]
+- Tauschen bei Minus: 3 − 8 = 8 − 3. Es kommt häufig vor, dass Kinder das Kommutativgesetz der Addition auf die Subtraktion übertragen; sie müssen inhaltlich verstehen, warum das Vertauschen bei der Subtraktion (7 − 5 ist nicht das gleiche wie 5 − 7) „nicht geht“, und es nicht einfach auswendig lernen. [[pkepkov 1]]
 - Punkt vor Strich wird missachtet (3 + 4 · 5 = 35). [[ohne Beleg]]
 - Beim Verteilen wird ein Teil vergessen: 7 · 16 = 70 + 6. [[ohne Beleg]]
 

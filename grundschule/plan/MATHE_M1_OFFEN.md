@@ -54,3 +54,8 @@ Stand: 15.12.2026. Neue Quellen in `plan/mathe_m1_literatur.json` (62 Einträge,
 - **Division mit Rest** und **Punkt vor Strich/Klammern** kommen in den gelesenen PIKAS-Texten nicht fachlich vor (nur „Divisionsaufgaben mit und ohne Rest thematisieren“) – bleiben ohne Beleg; ggf. andere freie Quelle suchen.
 - Mahiko-/Mathe-inklusiv-Übungen (verlinkt aus den Handreichungen) konnten wegen blockierter Hosts nicht gelesen werden.
 - Material-Pop-ups: `material_seite.py` speichert mit quality 88 (nicht verlustfrei, wie es FACHBUCH_VORGEHEN für Kopiervorlagen verlangt) – Skript nicht geändert.
+
+## Nachtrag M5 (15.12.2026)
+- mahiko.dzlm.de, pikas-mi.dzlm.de, primakom.dzlm.de, pikas-digi.dzlm.de sind inzwischen freigegeben (alle CC BY-SA 4.0); nur kira.dzlm.de bleibt blockiert. Siehe `MATHE_M5_OFFEN.md`.
+- **Division mit Rest** jetzt teilweise belegt (Mahiko: R-Schreibweise, 14 Äpfel auf 3 Kinder, 123 : 4 = 30 R 3); „Rest < Divisor“ und Rest deuten bleiben ohne Beleg.
+- rechengesetze: Fehler „Tauschen bei Minus“ jetzt mit primakom belegt. **Punkt vor Strich/Klammern** weiterhin ohne Quelle.

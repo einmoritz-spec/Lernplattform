@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Anweisungen in genauer Reihenfolge – analog, mit Bildsprache und mit kleinen Robotern.
 lehrplan: lsa-m34-muster, he-m-muster, th26-m-7, kmk-m-ms1, kmk-m-p6
 bild: mathe/programmieren.svg
-buch: pkdinfsteck 1 | pkdinfstat 41–54
+buch: pkdinfsteck 1 | pkdinfstat 41–54 | pkedform 1–8 | mat pkedformkv:1
 schlagworte: Algorithmus, programmieren, Befehle, Schleife, Bedingung, Bee-Bot, Scratch Jr, Ozobot, Calliope, informatische Bildung
 ---
 ## Sachinfo
@@ -20,6 +20,18 @@ Die PIKAS-Fortbildung „Informatische Bildung“ zeigt Schnittmengen von Zielen
 - Zum Kennenlernen von Programmiersprachen bieten sich formal reduzierte Anwendungen an, die grundlegende Konzepte verdeutlichen. Wenn Kinder die Möglichkeit erhalten, in solchen blockbasierten Programmierumgebungen Erfahrungen zu sammeln, kann es ihnen leichter fallen, die Funktionsweise von Programmen im Alltag nachzuvollziehen.
 
 Durchgehend wird bei der Erarbeitung im Unterricht darauf geachtet, an die Alltagserfahrungen der Kinder anzuknüpfen und einen verständnisbasierten Zugang zum Thema zu ermöglichen. Ein Einstieg ist ein **Alltagsalgorithmus**, um einen Zugang mit Alltagsbezug zum Thema zu ermöglichen.
+
+### Formenmuster programmieren [[pkedform 1–8]]
+Das Programmieren in der Grundschule muss nicht zwangsläufig als neuer Inhalt verstanden werden. Im Gegenteil, es kann ein hilfreiches Mittel sein, um bereits bekannte Inhalte aufzugreifen und zu vertiefen. Im PIKAS-digi-Unterrichtsbeispiel „Formenmuster“ (Jahrgang 2–4, analog, keine Software nötig) werden weniger komplexe Aspekte des Programmierens (Anweisungen, Blöcke und Schleifen) mit den sehr anschaulichen Aspekten des Erstellens von Mustern mit geometrischen Formen und Farben verknüpft. Formenmuster veranschaulichen Algorithmen auf eine deutliche und gut erkennbare Weise.
+
+Begriffe des Programmierens (aus dem Material):
+- **Anweisung:** Eine Anweisung ist eine Vorschrift, die im Rahmen der Abarbeitung eines Programms auszuführen ist, z. B. „zeichne Quadrat“.
+- **Block:** Mehrere Anweisungen (Sequenzen von Anweisungen) stellen einen Block dar. Um ein blaues Dreieck zu erstellen, benötigt man die beiden Anweisungen „zeichne Dreieck“ und „färbe blau“; sie können als Block „zeichne blaues Dreieck“ zusammengefasst werden.
+- **Schleife:** Schleifen ermöglichen, Anweisungen oder Blöcke mehrfach hintereinander auszuführen, z. B. „mache – zeichne Dreieck – färbe blau – viermal“. Das macht insbesondere bei geometrischen Mustern Sinn, bei denen sich eine festgelegte Sequenz immer wiederholt.
+
+Ein Computerprogramm arbeitet alle Anweisungen und Blöcke der Reihe nach ab und führt sie aus – von oben nach unten und von links nach rechts, entsprechend der Schreib- und Leserichtung, die die Kinder bereits kennen. Die Programmiersprache hat eine feste Syntax: Sachverhalte sind mit einem vordefinierten (und begrenzten) Wortschatz zu beschreiben, der nicht zwingend den grammatikalischen Regeln der deutschen Sprache folgt, sondern deutlich verkürzt ist. Das kann auch eine kognitive Entlastung darstellen, wenn die sprachlichen Voraussetzungen von Kindern gering sind.
+
+Um ein Muster mittels Schleifen in einen Programmcode zu übertragen, braucht es im Wesentlichen zweierlei: Die Kinder müssen innerhalb eines Musters erkennen, welcher Teil sich wiederholt (die Sequenz erkennen), und diese Sequenz präzise als Block aus Anweisungen übertragen; zudem gilt es, die Kontrollstruktur „Schleife“ zu verstehen und einsetzen zu können. [[mat pkedformkv:1]]
 
 ### Stufen
 1. **Unplugged (analog):** ohne Computer – Kinder steuern sich gegenseitig mit Pfeilkarten durch ein Raster, Roboter-Spiele, Tanz-Algorithmen. [[ohne Beleg]]
@@ -37,7 +49,7 @@ Durchgehend wird bei der Erarbeitung im Unterricht darauf geachtet, an die Allta
 ### Grundbegriffe
 - **Befehl:** einzelne Anweisung (vor, links drehen) [[ohne Beleg]]
 - **Sequenz:** Reihenfolge der Befehle [[ohne Beleg]]
-- **Schleife:** Wiederholung („4-mal: vor, rechts“) [[ohne Beleg]]
+- **Schleife:** Wiederholung („4-mal: vor, rechts“) [[pkedform 5]]
 - **Bedingung:** wenn – dann [[ohne Beleg]]
 - **Debuggen:** Fehler finden, Programm prüfen und verbessern [[ohne Beleg]]
 
@@ -50,6 +62,7 @@ Der Fachlehrplan Mathematik Sachsen-Anhalt (Stand 01.08.2026) verlangt, „erste
 - Links/rechts-Drehungen aus Sicht des Roboters werden verwechselt. [[ohne Beleg]]
 - Drehen und Bewegen werden zu einem Befehl zusammengezogen. [[ohne Beleg]]
 - Schleifen werden nicht genutzt, Programme werden sehr lang. [[ohne Beleg]]
+- Das Programmieren von Mustern mit Blöcken setzt voraus, dass verstanden wurde, dass ein mathematisches Muster aus einer immer wiederkehrenden Sequenz besteht; die häufigen Darstellungswechsel (ikonisch – symbolisch – sprachlich) sind vor allem zu Beginn eine nicht zu vernachlässigende Herausforderung. [[pkedform 8]]
 
 ## Für Kinder
 Ein Roboter macht **genau**, was du sagst – nicht, was du meinst! Darum müssen deine Befehle ganz klar sein.
@@ -67,6 +80,7 @@ Wiederholt sich etwas, kannst du sagen: **„4-mal: vor, rechts drehen.“** Das
 - ★★ Ein Roboter soll ein Rechteck fahren (2 Felder lang, 1 Feld breit). Schreibe das Programm. => 2-mal: (vor, vor, rechts, vor, rechts)
 - ★★ Finde den Fehler: Der Roboter soll 3 Felder nach rechts, das Programm lautet: vor, vor, vor. => Erst rechts drehen fehlt
 - ★★ Zeichne ein Muster auf Karopapier und übertrage es in einen Programmcode. => individuell
+- ★★ Welcher Teil des Musters wiederholt sich: Quadrat, Kreis, Dreieck, Quadrat, Kreis, Dreieck, Quadrat, …? Schreibe das Programm mit einer Schleife. => Sequenz Quadrat, Kreis, Dreieck; z. B. mache 3-mal { zeichne Quadrat, zeichne Kreis, zeichne Dreieck }
 - ★★★ Was macht: Wiederhole 3-mal (vor, vor, links)? => Er fährt drei Seiten eines Quadrats mit Kantenlänge 2.
 - ★★★ Schreibe eine Faltanleitung für einen Papierflieger so genau, dass ein anderes Kind ihn ohne Hilfe falten kann. => individuell
 
@@ -78,6 +92,14 @@ Wiederholt sich etwas, kannst du sagen: **„4-mal: vor, rechts drehen.“** Das
 - **Faltanleitungen mit Wortspeicher** schreiben und mit Programmiersprache vergleichen.
 - **Würfelgebäude programmieren** mit der Klötzchen-App und den Code mit Schleifen verkürzen.
 - **Diagramme digital erstellen**, dabei Lernhürden ermitteln und diskutieren. Siehe [Daten und Diagramme](#/thema/mathe/daten-diagramme).
+
+### Aus PIKAS digi: Formenmuster [[pkedform 4–8]]
+- **Einheit 1 – Erfahrungen mit Mustern:** Sequenzen in einer Reihe von geometrischen Formen erkennen, markieren und fortsetzen; die Sequenz einzeln herausarbeiten und aufzeichnen; eigene fortsetzbare Muster entwickeln. Leitfrage: Inwieweit hat das Kind erfasst, dass Muster nicht beliebige Anordnungen von Farben und Formen sind, sondern dass in Mustern wiederholte Strukturen enthalten sind?
+- **Einheit 2 – Erster Einsatz von „Programmiersprache“:** ein Muster Anweisung für Anweisung beschreiben; mit der Kopiervorlage KV01 eine blockbasierte „Programmierumgebung“ ausschneiden und Codeblöcke enaktiv schieben. Partnerarbeit: Ein Kind legt oder zeichnet ein Formenmuster, das andere Kind erstellt den Code und umgekehrt. [[mat pkedformkv:1]]
+- **Schleifen einführen:** „Mache ___ mal { … }“ – alle Anweisungen innerhalb der Schleife werden so oft ausgeführt, wie dies vorgesehen ist.
+- **Einheit 3 – Abstrahieren:** Stützstrukturen der Blockprogrammierung reduzieren; Codes durch Schleifen vereinfachen oder Schleifen verschachteln (natürliche Differenzierung).
+- **Algorithmen im Schulalltag:** Viele tägliche Rituale lassen sich in Form von Anweisungen, Anweisungsblöcken und Schleifen darstellen – Programmcodes zu Situationen im Schulalltag erstellen lassen.
+- **Wortspeicher** mit geometrischen Begriffen und Begriffen wie Sequenz, Anweisung, Block, Schleife.
 
 ### Weitere Ideen
 - **Roboter-Spiel auf dem Schulhof:** Ein Kind ist Roboter, das andere programmiert. [[ohne Beleg]]
@@ -97,6 +119,8 @@ Wiederholt sich etwas, kannst du sagen: **„4-mal: vor, rechts drehen.“** Das
 - **Hinweis:** Auch ohne Geräte möglich – Unplugged-Aufgaben sind gleichwertig.
 
 ## Wortschatz
+- Anweisung: Vorschrift, die beim Abarbeiten eines Programms ausgeführt wird
+- Block: mehrere Anweisungen zusammengefasst
 - Algorithmus: genaue Schritt-für-Schritt-Anleitung
 - Befehl: einzelne Anweisung
 - Programmcode: aufgeschriebene Befehle

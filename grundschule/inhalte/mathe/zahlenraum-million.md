@@ -5,7 +5,7 @@ klassen: 4
 kurz: Große Zahlen lesen, schreiben, ordnen, am Zahlenstrahl einordnen, runden und vorstellen.
 lehrplan: lsa-m34-zahl, he-m-zahl, th26-m-2, th10-m-2, kmk-m-zo1, kmk-m-zo3
 bild: mathe/stellenwerttafel.svg
-buch: pkbormio 1–2 | pkbor1000 3–6 | pkbkzs 1–10 | pkbzlmio 1–2
+buch: pkbormio 1–2 | pkbor1000 3–6 | pkbkzs 1–10 | pkbzlmio 1–2 | pkemhuew 1 | pkepkue 1 | pkepkueu 1 | pkemhue1 1–8 | pkemhue3 1–4 | mat pkemhue1:1, pkemhue3:1
 werkzeug: stellenwerttafel, rechnen:runden
 schlagworte: Million, Stellenwerttafel, Zehntausender, Hunderttausender, Zahlenstrahl, leerer Zahlenstrahl, Hilfszahlen, Mitte, Nachbarzahlen, runden, Überschlag
 ---
@@ -28,8 +28,23 @@ Am **leeren Zahlenstrahl** benötigen die Kinder Einsicht in die räumliche Bezi
 ### Hilfszahlen und Mitte [[pkbkzs 5, 10]]
 Ein Kind ordnet 730 500 zwischen 600 000 und 800 000 ein: Es knickt den Zahlenstrahl in der Mitte (700 000) und sucht in dem Bereich zwischen 700 000 und 800 000 immer weiter die Mitte zwischen zwei Zahlen (750 000, 725 000, 737 500). „Mein Tipp ist also, dass du so lange die Mitte zwischen zwei Zahlen bilden kannst, bis die vorgegebene Zahl in der Nähe liegt.“ Die Vorgehensweise des Suchens der Mitte zwischen zwei Zahlen ist zuverlässig, je nach Zahl jedoch aufwendig. Leistungsstarke Lernende können herausgefordert werden, passendere Hilfszahlen anstelle der Mitte zu finden.
 
-### Runden und Schätzen
-Gerundet wird auf eine bestimmte Stelle: Ist die Ziffer rechts davon 0–4, wird **abgerundet**, bei 5–9 **aufgerundet**. Gerundete Zahlen braucht man für **Überschläge** und für Angaben im Alltag („rund 50 000 Zuschauer“). Große Zahlen werden durch Vergleiche vorstellbar: Eine Million Sekunden sind etwa 11,5 Tage. [[ohne Beleg]]
+### Überschlagen und Runden [[pkemhuew 1]] [[pkepkue 1]]
+Während im Mathematikunterricht meistens die genaue Lösung einer Aufgabe ermittelt wird, ist es im Alltag nicht immer nötig, möglich oder sinnvoll, das genaue Ergebnis zu berechnen. Dabei bezeichnet „Überschlagen“ das Vereinfachen der Ausgangsaufgabe mit dem Ziel, das Ergebnis einer Rechnung mit einer gewissen Näherung zu bestimmen. Im Gegensatz zum **Schätzen** sind dabei alle notwendigen Zahlen bekannt und es wird bewusst oder unbewusst auf eine genaue Rechnung verzichtet. Das Schätzen zeichnet sich hingegen dadurch aus, dass bestimmte Zahlenwerte unbekannt sind und daher abgeschätzt werden müssen.
+
+**Runden** zählt zu den bekanntesten Vorgehensweisen des Überschlagsrechnens. Dabei wird zwischen dem schematischen Runden und dem geschickten Runden unterschieden. Unter dem **schematischen Runden** versteht man das Runden nach den konventionellen Rundungsregeln (ab 5 aufrunden, bis 4 abrunden). Beim **geschickten Runden** ist hingegen kein einheitliches Verfahren vorgeschrieben: Es wird so gerundet, dass Rechenvorteile entstehen. Weitere Vorgehensweisen:
+- **Abbruchverfahren:** Rechnen nur mit den führenden Ziffern, kleinere Einheiten werden vernachlässigt („abgebrochen“). Das Verfahren ist besonders schnell, führt aber recht häufig zu sehr ungenauen Ergebnissen.
+- **Auf bekannte Aufgaben zurückgreifen:** 632 : 8 näherungsweise über 640 : 8.
+- **Kompensation:** Nach dem eigentlichen Überschlag wird die Abweichung zum genauen Ergebnis ausgeglichen, das Ergebnis somit „verfeinert“ (298 + 341 ≈ 300 + 350 = 650; es wurde zweimal aufgerundet, also liegt das genaue Ergebnis unter 650, ungefähr bei 640).
+
+Wichtig ist es, dass die Kinder lernen, dass es nicht DEN Überschlag und auch nicht DIE Notationsweise für den Überschlag gibt.
+
+### Direkte und indirekte Überschlagsfragen [[pkepkue 1]] [[pkepkueu 1]] [[pkemhue3 1]]
+Bei **direkten** Überschlagsfragen ist eine Zahl als Ergebnis gefordert („Mache den Überschlag: 276 + 68 ≈“). Bei **indirekten** Überschlagsfragen wie „Reicht das Geld?“ oder „Ist das Ergebnis größer oder kleiner als 350?“ ist keine Zahl als Ergebnis, sondern eine mathematisch begründete Entscheidung nötig. Löst man die Aufgabe durch Runden, so ist es besonders sinnvoll, beide Zahlen (unabhängig von den Rundungsregeln) aufzurunden. Denn so ist das Überschlagsergebnis in jedem Fall größer als das genaue Ergebnis.
+
+Beispiel: „Jana hat 80 €. Sie möchte sich drei Hosen zu je 26 € kaufen. Reicht das Geld?“ Jana hat für ihren Überschlag dreimal aufgerundet (90 €). Deshalb muss das genaue Ergebnis auf jeden Fall kleiner sein als das Überschlagsergebnis – es ist um 3 · 4 €, also 12 € kleiner. Das Geld reicht also doch.
+
+### Große Zahlen vorstellen
+Große Zahlen werden durch Vergleiche vorstellbar: Eine Million Sekunden sind etwa 11,5 Tage. [[ohne Beleg]]
 
 ### Zahlwort und Schreibweise
 Beim Lesen hilft die Gliederung in Dreiergruppen: 407 253 → „vierhundertsiebentausendzweihundertdreiundfünfzig“. Zahlwörter wie **zweihunderttausenddreihundertfünfzig** schreibt man 200 350. [[ohne Beleg]]
@@ -48,6 +63,10 @@ Beim Lesen hilft die Gliederung in Dreiergruppen: 407 253 → „vierhundertsieb
 - Beim Runden wird nur die nächste Ziffer verändert, die übrigen Stellen werden nicht zu Nullen. [[ohne Beleg]]
 - Beim Runden über einen Übergang (39 960 auf Hunderter → 40 000) entstehen Fehler. [[ohne Beleg]]
 
+### Beim Überschlagen [[pkemhuew 1]] [[pkepkueu 1]]
+- Überschlagsspezifische Fehler entstehen zum Beispiel durch fehlerhafte Anwendung der Rundungsregeln; überschlagsunabhängige Fehler, wenn sich das Kind verrechnet oder eine Zahl falsch notiert.
+- Bei „Reicht das Geld?“-Aufgaben schließen Kinder nicht selten direkt aus dem Überschlagsergebnis, dass das Geld nicht reiche, obwohl das genaue Ergebnis darunter liegt. Gezielt fragen: „Wann könnte das Geld reichen?“
+
 ## Für Kinder
 Beim Vergleichen schaust du zuerst auf die **Anzahl der Stellen**. Haben beide gleich viele, vergleichst du von **links** nach rechts.
 
@@ -65,8 +84,10 @@ Beim **Runden** schaust du auf die Ziffer **rechts** neben der Stelle: Bei 0, 1,
 - ★★ Welche Zahl liegt genau in der Mitte zwischen 600 000 und 800 000? => 700 000
 - ★★ Nenne Nachbartausender und Nachbarzehntausender von 111 799. => 111 000 und 112 000; 110 000 und 120 000
 - ★★ Runde 365 482 auf ZT, T und H. => 370 000, 365 000, 365 500
+- ★★ Überschlage: In einer Stadt leben 182 736 männliche und 187 410 weibliche Personen. Wie viele Menschen leben ungefähr insgesamt in der Stadt? => ungefähr 370 000 (180 000 + 190 000)
 - ★★★ Liegt 795 000 näher an 600 000 oder an 800 000? Begründe. => an 800 000: nur 5 000 entfernt, zu 600 000 sind es 195 000
 - ★★★ Welche Zahlen ergeben gerundet auf Hunderter 4 500? => 4 450 bis 4 549
+- ★★★ Tim hat 3 Euro und möchte sich ein Eishörnchen mit drei Kugeln kaufen. Jede Kugel kostet 99 Cent. Reicht sein Geld? => Ja: 3 · 1 € = 3 €, und jede Kugel kostet weniger als 1 €.
 - ★★★ Die kleinste sechsstellige Zahl mit lauter verschiedenen Ziffern? => 102 345
 
 ## Unterrichtsideen
@@ -77,6 +98,11 @@ Beim **Runden** schaust du auf die Ziffer **rechts** neben der Stelle: Bei 0, 1,
 - **Ich denke mir eine Zahl:** „Sie liegt auf dem Zahlenstrahl zwischen 100 000 und 200 000.“ Die anderen finden sie durch geschickte Fragen.
 - **Zahl unter der Lupe bis 1 000 000:** Einstieg mit der Zahl 105 250 – Zahlwort, Stellenwerttafel, Rechenstrich, Nachbarzahlen, bis 1 000 000 ergänzen, Aufgaben. [[mat pkbzlmioab:1]]
 - **Standortbestimmung:** Orientierung im Zahlraum bis 1 000 000. [[mat pkbsobormio:1]]
+
+### Aus Mahiko und primakom [[pkemhue1 1–3]] [[pkemhue3 1–2]] [[pkepkueu 1]]
+- **Vorgehensweisen kennenlernen:** Je zwei Rechenwege zu einer Aufgabe beschreiben, erklären und vergleichen (436 – 99: Gülcan 440 – 100 = 340 „Ich runde auf den nächsten Zehner“, Aileen 430 – 90 = 340 „Ich breche die Einer ab“) und Sprechtexte zuordnen. Der Rückgriff auf die Rundungsregeln sollte nicht unbedingt im Zentrum stehen, sondern vielmehr die Überlegung: „Welche vereinfachte Aufgabe ist nah an der Ursprungsaufgabe?“ [[mat pkemhue1:1]]
+- **Verschiedene Überschlagsfragen:** Sachaufgaben mit indirekten („Reicht ihr Geld?“, „Kann das stimmen?“) und direkten Überschlagsfragen („Wie viel musst du ungefähr bezahlen?“). Impuls: „Ist das Ergebnis der Überschlagsrechnung größer oder kleiner als das genaue Ergebnis? Woran siehst du das?“ [[mat pkemhue3:1]]
+- **Genau oder ungefähr?** Sachsituationen begründet auf zwei Stapel sortieren: Reicht ein Überschlag, oder ist eine genaue Rechnung notwendig?
 
 ### Weitere Ideen
 - **Große Zahlen in der Zeitung:** Artikel nach großen Zahlen durchsuchen; sind sie gerundet? [[ohne Beleg]]
@@ -99,6 +125,7 @@ Beim **Runden** schaust du auf die Ziffer **rechts** neben der Stelle: Bei 0, 1,
 - Zahlenstrahl: Strich mit gleich großen Abständen, beginnt bei 0
 - leerer Zahlenstrahl: Zahlenstrahl ohne Skalierung
 - runden: Zahl auf einen Stellenwert annähern
+- überschlagen: eine Aufgabe vereinfachen, um das Ergebnis ungefähr zu bestimmen
 - ungefähr (≈): nicht ganz genau
 
 ## Bücher und Medien

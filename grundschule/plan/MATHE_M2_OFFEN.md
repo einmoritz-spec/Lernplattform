@@ -46,3 +46,8 @@ primakom.dzlm.de, pikas-mi.dzlm.de (Mathe inklusiv), mahiko.dzlm.de, pikas-digi.
 - Webseitentexte („Zentrale Unterrichtsziele“) wurden nicht als eigene Quelle angelegt (kein PDF); Inhalte stützen sich nur auf PDFs.
 - Material-Bilder: zunächst mit `material_seite.py` (quality 88) erzeugt, dann gemäß FACHBUCH_VORGEHEN verlustfrei neu gespeichert (gleiche Dateinamen, 6,5 MB gesamt).
 - Aufgabenbausteine/Code unverändert.
+
+## Nachtrag M5 (15.12.2026)
+- **schriftliche-division** jetzt weitgehend belegt (Mahiko: Grundlagen + 4 Übungen, 4 Pop-ups); **zahlenraum-million** Runden/Überschlagen belegt (Mahiko, primakom); **muster-folgen** um Musterbegriff (PIKAS digi) und Zahlenfolgen (Mahiko) ergänzt. Siehe `MATHE_M5_OFFEN.md`.
+- teilbarkeit und roemische-zahlen: auch in Mahiko, primakom, PIKAS inklusiv und PIKAS digi nichts gefunden – unverändert.
+- Blockiert ist nur noch kira.dzlm.de.
