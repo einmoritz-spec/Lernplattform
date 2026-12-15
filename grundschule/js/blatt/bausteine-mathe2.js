@@ -721,6 +721,32 @@ function folgeGen(art) {
   else { const p = wahl([3, 4, 5]), m = z(1, p - 1), s = z(5, 20); let x = s; f = { a: Array.from({ length: 8 }, (_, i) => (i ? (x += i % 2 ? p : -m) : x)), regel: `abwechselnd + ${p} und − ${m}` }; }
   return f;
 }
+/* eigene Zahlenfolge: „3, 6, 9, 12“ oder mit Lücken „3, 6, ?, 12, ?, 18“; die Regel wird erkannt */
+function folgeRegel(a) {
+  const ix = a.map((v, i) => v == null ? -1 : i).filter(i => i >= 0), d1 = [];
+  for (let i = 1; i < a.length; i++) if (a[i] != null && a[i - 1] != null) d1.push([i, a[i] - a[i - 1]]);
+  const passt = f => a.every((v, i) => v == null || v === f(i));
+  // gleiche Schritte
+  if (d1.length) { const k = d1[0][1]; const s0 = a[ix[0]] - k * ix[0]; if (k && passt(i => s0 + k * i)) return { f: i => s0 + k * i, regel: k > 0 ? `immer + ${k}` : `immer − ${-k}` }; }
+  // Doppelte / Hälfte
+  for (const [q, r] of [[2, "immer das Doppelte"], [.5, "immer die Hälfte"]]) { const s0 = a[ix[0]] / q ** ix[0]; if (passt(i => s0 * q ** i)) return { f: i => s0 * q ** i, regel: r }; }
+  // wachsende Schritte +1, +2, +3, …
+  if (a[0] != null && a[1] != null) { const s0 = a[0], k0 = a[1] - a[0], f = i => s0 + k0 * i + i * (i - 1) / 2; if (passt(f)) return { f, regel: `+${k0}, +${k0 + 1}, +${k0 + 2}, … (immer eins mehr)` }; }
+  // abwechselnd
+  if (a[0] != null && a[1] != null && a[2] != null) { const p = a[1] - a[0], m = a[2] - a[1], f = i => a[0] + Math.ceil(i / 2) * p + Math.floor(i / 2) * m; if (p !== m && passt(f)) return { f, regel: `abwechselnd ${p > 0 ? "+ " + p : "− " + -p} und ${m > 0 ? "+ " + m : "− " + -m}` }; }
+  return null;
+}
+function folgeEigen(zeile) {
+  const t = zeile.split(/[,;]|\s{2,}|\s(?=[?_])|(?<=[?_])\s/).map(x => x.trim()).filter(Boolean);
+  if (t.length < 4 || t.length > 8) return null;
+  const a = t.map(x => /^[?_]+$/.test(x) ? null : /^-?\d+$/.test(x.replace(/[−–]/g, "-").replace(/\s/g, "")) ? +x.replace(/[−–]/g, "-").replace(/\s/g, "") : NaN);
+  if (a.some(v => Number.isNaN(v))) return null;
+  const R = folgeRegel(a), luecken = a.some(v => v == null);
+  if (luecken && !R) return null;
+  const voll = a.map((v, i) => v ?? R.f(i));
+  if (voll.some(v => !Number.isInteger(v) || v < 0)) return null;
+  return { a: voll, regel: R?.regel || "", sicht: luecken ? a.map((v, i) => v == null ? -1 : i).filter(i => i >= 0) : null };
+}
 /* wachsende Plättchenmuster: Figur n → Punkte */
 const WACHS = {
   treppe: { name: "Treppe", n: k => k * (k + 1) / 2, pkt: k => { const p = []; for (let r = 0; r < k; r++) for (let s = 0; s <= r; s++) p.push([s, r]); return p; } },
@@ -737,6 +763,12 @@ baustein("muster", {
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["formen", "Formenmuster"], ["zahlen", "Zahlenfolge"], ["fehler", "Fehler finden"], ["wachsend", "Wachsendes Muster"]], gen: true },
     { t: "wahl", k: "wachs", l: "Muster", o: Object.entries(WACHS).map(([k, v]) => [k, v.name]), wenn: d => d.modus === "wachsend" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true, wenn: d => d.modus !== "wachsend" }, { t: "wuerfel", wenn: d => d.modus !== "wachsend" }],
+  eigen: {
+    titel: "Eigene Zahlenfolgen", modusK: "modus", modi: ["zahlen"],
+    felder: [{ k: "eigFolge", l: "Zahlenfolgen", z: 4, beispiel: "3, 6, 9, 12, 15, 18, 21, 24\n50, 45, ?, 35, ?, ?, 20\n1, 2, 4, 8, 16, 32", platzhalter: "je Zeile eine Folge" }],
+    hinweis: "4 bis 8 Zahlen · ? für Lücken, sonst bleiben die ersten vier stehen",
+    apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigFolge)) { const f = folgeEigen(z0); if (f) ok.push(f); else fehl.push(z0); } d.reihen = ok; return fehl; },
+  },
   gen(d) {
     if (d.modus === "formen") d.reihen = Array.from({ length: d.n }, () => { const kern = wahl(["AB", "ABB", "ABC", "AABB", "ABCB", "AAB"]), arten = mischen(FORM).slice(0, 3), farben = mischen(FFARBE).slice(0, 3), farbig = Math.random() < .5; return { kern, el: [0, 1, 2].map(i => [arten[farbig ? 0 : i], farben[i]]) }; });
     else d.reihen = Array.from({ length: d.n }, () => { const f = folgeGen(d.modus); if (d.modus === "fehler") { const i = z(2, 6); f.fi = i; f.falsch = f.a[i] + wahl([-2, -1, 1, 2, 10]); } return f; });
@@ -761,7 +793,7 @@ baustein("muster", {
       const Lz = linien(c, 2); svg += g(y, Lz.svg); y += Lz.h;
       return { h: y, svg, br: [y] };
     }
-    if (!d.reihen || d.reihen.length !== d.n || (d.modus === "formen") !== !!d.reihen[0]?.kern) this.gen(d);
+    if (!d.reihen || (!(d.eigenAn && d.modus === "zahlen") && d.reihen.length !== d.n) || (d.modus === "formen") !== !!d.reihen[0]?.kern) this.gen(d);
     if (d.modus === "formen") {
       const r = 2.8, st = 8.2, anzahl = Math.floor((c.w - 2) / st);
       d.reihen.forEach((rh, i) => {
@@ -776,7 +808,7 @@ baustein("muster", {
       const zeigen = d.modus === "fehler" ? 8 : 4;
       f.a.forEach((v, k) => {
         const x = k * kw; svg += S.rect(x, y, kw - 2, 8, { d: .3, rx: 1 });
-        if (k < zeigen) { const wert = d.modus === "fehler" && k === f.fi ? f.falsch : v; svg += txt(x + (kw - 2) / 2, y + 5.6, zahl(wert), { ...o, size: c.size * (String(wert).length > 3 ? .8 : .95), anchor: "mitte" }); if (c.loes && d.modus === "fehler" && k === f.fi) svg += S.kreis(x + (kw - 2) / 2, y + 4, 4.6, { farbe: L, d: .45 }) + txt(x + (kw - 2) / 2, y + 12.8, zahl(v), { ...o, size: c.size * .8, anchor: "mitte", farbe: L }); }
+        if (f.sicht ? f.sicht.includes(k) : k < zeigen) { const wert = d.modus === "fehler" && k === f.fi ? f.falsch : v; svg += txt(x + (kw - 2) / 2, y + 5.6, zahl(wert), { ...o, size: c.size * (String(wert).length > 3 ? .8 : .95), anchor: "mitte" }); if (c.loes && d.modus === "fehler" && k === f.fi) svg += S.kreis(x + (kw - 2) / 2, y + 4, 4.6, { farbe: L, d: .45 }) + txt(x + (kw - 2) / 2, y + 12.8, zahl(v), { ...o, size: c.size * .8, anchor: "mitte", farbe: L }); }
         else if (c.loes) svg += txt(x + (kw - 2) / 2, y + 5.6, zahl(v), { ...o, size: c.size * (String(v).length > 3 ? .8 : .95), anchor: "mitte", farbe: L });
       });
       y += d.modus === "fehler" ? 15 : 10;

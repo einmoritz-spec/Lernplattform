@@ -369,6 +369,19 @@ function hinweise(x, max) {
   if (x - n >= 0) out.push({ t: `Ich bin ${zahl(n)} größer als ${zahl(x - n)}.`, f: v => v === x, rang: 9 });
   return out;
 }
+/* Hinweise für eine vorgegebene Zahl: so wenige, dass sie eindeutig ist */
+function wbiFuer(x, max) {
+  const alleZ = Array.from({ length: max + 1 }, (_, v) => v), eindeutig = hs2 => alleZ.filter(v => hs2.every(h => h.f(v))).length === 1;
+  for (let t = 0; t < 200; t++) {
+    const hs = hinweise(x, max).filter(h => h.rang < 9), start = hs[0], rest = mischen(hs.slice(1)).sort((a, b) => a.rang - b.rang + (Math.random() - .5) * 1.5);
+    const gew = [start]; let kand = alleZ.filter(start.f);
+    for (const h of rest) { if (kand.length === 1) break; const neu = kand.filter(h.f); if (neu.length < kand.length) { gew.push(h); kand = neu; } }
+    if (kand.length !== 1) continue;
+    for (let i = gew.length - 1; i >= 1; i--) { const ohne = gew.filter((_, j) => j !== i); if (eindeutig(ohne)) gew.splice(i, 1); }
+    if (gew.length >= 2 && gew.length <= 5) return { x, h: gew.map(h => h.t) };
+  }
+  return null;
+}
 function wbiGen(d) {
   const max = +d.max || 100, min = max > 20 ? 10 : 1;
   d.items = Array.from({ length: d.n || 4 }, () => {
@@ -395,6 +408,21 @@ baustein("werbinich", {
     { t: "wahl", k: "sp", l: "Spalten", o: [["1", "1"], ["2", "2"]] },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 10, gen: true }, { t: "wuerfel" }],
   gen: wbiGen,
+  eigen: {
+    titel: "Eigene Rätsel", modusK: "max", ohne: ["n"],
+    felder: [{ k: "eigWbi", l: "Gesuchte Zahlen oder eigene Rätsel", z: 5, beispiel: "24\n57\nIch bin gerade. Ich liege zwischen 30 und 40. Meine Einerziffer ist 6. = 36", platzhalter: "je Zeile eine Zahl oder ein Rätsel" }],
+    hinweis: "Nur eine Zahl: Hinweise entstehen von selbst · Eigenes Rätsel: Sätze, dann = Lösung",
+    apply(d) {
+      const fehl = [], ok = [], max = +d.max || 100;
+      for (const z0 of AB.eLesen.eZeilen(d.eigWbi)) {
+        const nur = AB.eLesen.eZahl(z0);
+        if (nur != null) { const it = nur >= 1 && nur < max ? wbiFuer(nur, max) : null; if (it) ok.push(it); else fehl.push(z0); continue; }
+        const m = z0.match(/^(.+?)\s*=\s*(\d[\d .]*)$/); if (!m) { fehl.push(z0); continue; }
+        const h = m[1].split(/(?<=[.!?])\s+/).map(x => x.trim()).filter(Boolean); ok.push({ x: +m[2].replace(/\D/g, ""), h });
+      }
+      d.items = ok; return fehl;
+    },
+  },
   render(d, c) {
     if (!d.items) wbiGen(d);
     const sp = d.sp === "1" ? 1 : 2, gap = 6, bw = (c.w - (sp - 1) * gap) / sp, pad = 3, o = { fam: c.fam, size: c.size * .92 };
