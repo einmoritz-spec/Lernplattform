@@ -1,8 +1,8 @@
 # Vier Duden-Bücher für Deutsch – Einbau in Portal und Arbeitsblatt-Editor
 
-> **Für die Umsetzung (Sonnet):** Erst die offenen Entscheidungen (Abschnitt 2) mit Moritz klären, dann Etappe für Etappe, Häkchen setzen, nach jeder Aufgabe committen und pushen (ohne Co-Author-/Claude-Zeilen). Vorher lesen: diese Datei ganz, `plan/ORDNUNG_BAUSTEINE.md` (verbindlich), `plan/FACHBUCH_VORGEHEN.md`, `plan/BWGS_PLAN.md` (Vorbild für „ein Blatt = Zusammenstellung echter Bausteine“ und die Sammlung „Arbeitsblätter“) und die Editor-Vorgaben im Kopf von `plan/BAUSTEINE_PLAN.md`. Nichts erfinden, bei Unklarheiten fragen.
+> **Für die Umsetzung (Sonnet):** Entscheidungen stehen in Abschnitt 2. Etappe für Etappe, Häkchen setzen, nach jeder Aufgabe committen und pushen (ohne Co-Author-/Claude-Zeilen). Vorher lesen: diese Datei ganz, `plan/ORDNUNG_BAUSTEINE.md` (verbindlich), `plan/FACHBUCH_VORGEHEN.md`, `plan/BWGS_PLAN.md` (Vorbild für „ein Blatt = Zusammenstellung echter Bausteine“ und die Sammlung „Arbeitsblätter“) und die Editor-Vorgaben im Kopf von `plan/BAUSTEINE_PLAN.md`. Nichts erfinden, bei Unklarheiten fragen.
 
-Stand: 15.12.2026 (Plan), Umsetzung offen.
+Stand: 15.12.2026 – Plan freigegeben, Umsetzung offen.
 
 ## 1. Die Bücher und wofür jedes gut ist
 
@@ -12,25 +12,17 @@ Die vier Bücher sind sehr verschieden. Deshalb bekommt jedes **eine eigene Roll
 |---|---|---|---|
 | `gsg` | Die Grundschulgrammatik (Holzwarth-Raether/Müller-Wolfangel, Duden 2013), 148 S., Textebene vorhanden | Nachschlage-Grammatik ab Kl. 2: Wortarten (S. 8–71), Wortbildung (72–83), Satzbildung (84–123), Zusammenfassungen als Schaubilder (124–135), lateinische Fachbegriffe (136–139). **Keine Aufgaben.** Viele Szenenbilder mit beschrifteten Dingen, Beispielgeschichten, gelbe Merkzettel | **Sachanalyse und Regeln:** belegte Sachinfo der Themen „Sprache untersuchen“, Merkkästen für Arbeitsblätter, Übersichten, Fachbegriffe-Werkzeug |
 | `ssf` | So schreibe ich fehlerfrei in der Grundschule (Holzwarth-Raether/Neidthardt, Duden 2016, 3. Aufl.), 80 S. A4, Textebene vorhanden | Übungsheft zu **fünf** Strategien: Mitsprechen (6–17), Nachdenken (18–33), Merken (34–43), Nachschlagen (44–59), Kontrollieren (60–69); je Strategie Doppelseite mit Erklärung, rund 50 Übungen, 5 Diktate; Lösungen (70–77), Fachbegriffe (78), Kontrollkarte (79) | **Aufgaben und Methode:** Übungen als echte Bausteine, Strategie-Doppelseiten als Sachinfo, Übetechniken (Merkzettel, Lernplakat, Lernkartei, Merkheft, Eselsbrücken) als Methoden |
-| `gwb` | Das Grundschulwörterbuch (Duden 2012, 6. Aufl.), 256 S., Textebene vorhanden | 11 500 Wörter mit Artikel, Mehrzahl, Trennstrichen, Verbform, Nebeneinträgen (Wortfamilie) (8–201); So schlägst du nach (5–7); Rechtschreibstrategien (202–205); Merkwörter (206–207); „Sag es besser“ – Wortfelder (208–215); schwierige Verbformen (216–222); Bildwörterbuch Englisch (224–239) und Französisch (240–255) | **Datengrundlage:** macht „eigene Inhalte mit automatischer Lösung“ möglich; echte Nachschlage-Aufgaben; Wortfelder, Verbformen, Merkwörter als Daten |
+| `gwb` | Das Grundschulwörterbuch (Duden 2012, 6. Aufl.), 256 S., Textebene vorhanden | 11 500 Wörter mit Artikel, Mehrzahl, Trennstrichen, Verbform, Nebeneinträgen (Wortfamilie) (8–201); So schlägst du nach (5–7); Rechtschreibstrategien (202–205); Merkwörter (206–207); „Sag es besser“ – Wortfelder (208–215); schwierige Verbformen (216–222); Bildwörterbuch Englisch/Französisch (224–255, wird nicht übernommen) | **Datengrundlage:** macht „eigene Inhalte mit automatischer Lösung“ möglich; echte Nachschlage-Aufgaben; Wortfelder, Verbformen, Merkwörter als Daten |
 | `mmg` | Mach mit! Eltern-Kind-Lerntraining Grammatik 3./4. Klasse (Clausen, Duden 2012), 112 S., **gescannt, ohne Textebene** | 25 Trainingsrunden mit je rund 8 kurzen, gemischten Aufgaben; jede mit Rubrik (Wortarten · Satzlehre · Wortfamilien/Wortfelder · Vokale/Konsonanten/Doppellaute), Schwierigkeit ★ bis ★★★ und Lösung; je Runde eine Rätsel-/Bastelseite; Elternleitfaden mit Spielideen (6–11) und Fachbegriffe-Tabelle (12–13) | **Aufgabenkartei:** rund 200 Kurzaufgaben mit drei Schwierigkeitsstufen → Differenzierung, tägliche Übung; Spielideen für die Themenseiten |
 
 Texterkennung für `mmg`: `tesseract -l deu` ist installiert; jede Aufgabe danach am Seitenbild gegenlesen (Kursivschrift und kleine Lösungszeilen sind fehleranfällig).
 
-## 2. Offene Entscheidungen (vor dem Start mit Moritz klären)
+## 2. Entscheidungen (Moritz, 15.12.2026)
 
-**E1 – Was aus den Büchern liegt im öffentlichen Repo?** Alle vier Bücher schließen den Nachdruck „auch auszugsweise“ aus, `ssf` ausdrücklich auch für die Unterrichtsgestaltung. Das Repo ist öffentlich. Zwei Wege:
-
-- **A (Empfehlung): Das Buch bleibt bei Moritz, die App holt sich alles aus dem hinterlegten PDF.** Im Repo stehen nur eigene Formulierungen, Sprachtatsachen (Regeln, Wortformen) und zu jedem Bild/jeder Originalseite die Fundstelle (Buch, Seite, Ausschnitt in PDF-Koordinaten). Sobald Moritz das Buch unter „Literatur“ hinterlegt hat (gibt es schon: `pdfSpeichern("buch", id)`), schneidet die App Bilder und Seiten im Browser aus und legt sie lokal ab. Auf dem Blatt, im Portal und im PDF-/Word-Export sind sie dann ganz normal da. Braucht einmalig pdf.js im Repo (`gemeinsam/`), nützt danach jedem weiteren Verlagsbuch.
-- **B: Wie beim Basiswissen-Zusatzmaterial** – Bilder als WebP und wortgetreue Aufgabentexte ins Repo.
-
-Der Plan ist so geschrieben, dass er mit A und mit B funktioniert; Unterschiede stehen an den Stellen als „(A) … / (B) …“.
-
-**E2 – Vier oder fünf Rechtschreibstrategien?** Das Portal und der Baustein `strategien` arbeiten mit vier (Schwingen, Verlängern, Ableiten, Merken – FRESCH). Duden hat fünf, anders geschnitten: *Nachdenken* fasst Verlängern, Ableiten, Großschreibung und Wortbausteine zusammen; *Nachschlagen* und *Kontrollieren* kommen dazu. Empfehlung: nichts ersetzen. Am Baustein `strategien` ein Feld „System“ (FRESCH · Duden), auf der Themenseite beide nebeneinander mit einer Zuordnungstabelle.
-
-**E3 – Englisch/Französisch-Bildwörterbuch (`gwb` 224–255).** Das Portal hat kein Fach Englisch. Empfehlung: jetzt nicht einbauen, nur als Idee festhalten (Szenenbilder wären fertige Bildsätze für „Bild und Wort“).
-
-**E4 – Neue Themen.** Empfehlung: zwei neue Deutsch-Themen `kleine-wortarten` (Artikel, Präposition, Adverb, Konjunktion, Zahlwort – löst auch die offene Frage aus dem BWGS-Plan zu den Blättern 17 und 21) und `satzgefuege` (Hauptsatz, Nebensatz, Bindewörter; Kl. 4). Alles andere geht in vorhandene Themen.
+- **E1 – Originale ins Repo:** Bilder (als WebP), Originalseiten und wortgetreue Aufgabentexte kommen ins Repo, wie beim Basiswissen-Zusatzmaterial. Pushen ist erlaubt, auch wenn das Repo öffentlich ist. Kein Ausschneiden aus einem hinterlegten PDF im Browser, kein pdf.js dafür.
+- **E2 – Strategien umschaltbar:** FRESCH (vier) und Duden (fünf) nebeneinander; Feld „System“ am Baustein `strategien` und an den Strategie-Zeichen, auf der Themenseite beide mit Zuordnungstabelle. Nichts wird ersetzt.
+- **E3 – Bildwörterbuch Englisch/Französisch weglassen** (gwb 224–255).
+- **E4 – Zwei neue Themen:** `kleine-wortarten` und `satzgefuege`.
 
 ## 3. Grundidee
 
@@ -42,7 +34,7 @@ Der Plan ist so geschrieben, dass er mit A und mit B funktioniert; Unterschiede 
 ## 4. Portal
 
 ### 4.1 Literatur
-- [ ] `gsg`, `ssf`, `gwb`, `mmg` in `daten/literatur.json` (fach `deutsch`, ohne `pdf` – Verlagswerke werden lokal hinterlegt). `versatz` je Buch am PDF prüfen (`gsg`: PDF-Seite = Buchseite + 3; `gwb`: + 2; `ssf` und `mmg` nachzählen).
+- [ ] `gsg`, `ssf`, `gwb`, `mmg` in `daten/literatur.json` (fach `deutsch`) mit `"pdf"`: Original-PDFs nach `literatur/duden/<id>.pdf` (E1), „S.“ öffnet die Stelle direkt. Ist eine Datei zu groß für GitHub (>100 MB; `mmg` hat 73 MB, passt), verkleinern ohne sichtbaren Qualitätsverlust oder aufteilen. `versatz` je Buch am PDF prüfen (`gsg`: PDF-Seite = Buchseite + 3; `gwb`: + 2; `ssf` und `mmg` nachzählen).
 
 ### 4.2 Themenseiten (Sachinfo aus `gsg`, Strategien aus `ssf`)
 Vorgehen wie in `FACHBUCH_VORGEHEN.md`: Inhalt gründlich aus dem Buch, in eigenen Worten, Belege gebündelt hinter `###`, eigene Zusätze `[[ohne Beleg]]`. Die vorhandene Sachinfo wird **geprüft und ergänzt, nicht weggeworfen**; wo sie dem Buch widerspricht, notieren und Moritz zeigen.
@@ -68,20 +60,20 @@ Vorgehen wie in `FACHBUCH_VORGEHEN.md`: Inhalt gründlich aus dem Buch, in eigen
 - [ ] Lehrplanpunkte aus `daten/lehrplaene.json` für die zwei neuen Themen eintragen; neue IDs in `tools/build.py` (REIHE).
 
 ### 4.3 Übersichten und Fachbegriffe
-- [ ] **Übersichten** (gsg 124–135: veränderliche/unveränderliche Wörter, Zeitformen, Satzglieder, Satzarten, Satzformen): je Thema ein Abschnitt „Auf einen Blick“ als echte, eigene Grafik im Portal-Stil (SVG, bearbeitbar als Baustein, s. 5.2) – nicht das Buchbild. Daneben klein „S.“ zum Original.
+- [ ] **Übersichten** (gsg 124–135: veränderliche/unveränderliche Wörter, Zeitformen, Satzglieder, Satzarten, Satzformen): je Thema ein Abschnitt „Auf einen Blick“ als echte, eigene Grafik im Portal-Stil (SVG, bearbeitbar als Baustein, s. 5.2) – nicht das Buchbild. Daneben klein „S.“ zum Original (Originalseite als Pop-up).
 - [ ] **Fachbegriffe** als kleines Werkzeug im Burger-Menü (kein Kachel-Eintrag): Tabelle lateinisch ↔ deutsch ↔ Beispiel aus gsg 136–139, mmg 12–13, ssf 78, gwb 256; durchsuchbar, jeder Begriff verlinkt aufs Thema. Dieselben Daten speisen den Merkkasten (5.1) und einen Modus „Fachbegriffe zuordnen“ in `zuordnen`. Welcher Begriff im Unterricht gilt, hängt am Bundesland: Lehrplan-Begriff zuerst, die anderen klein dahinter.
 
 ### 4.4 Bilder
 Die Szenenbilder der Grammatik erklären etwas (Wartezimmer mit beschrifteten Nomen, Zeitstrahl, Rotkäppchen im Präteritum) – sie gehören an die Stelle der Sachinfo, die sie erklären, nicht in eine Galerie-Halde.
 - [ ] Je Thema höchstens die Bilder, die eine Regel sichtbar machen; Kontaktbogen vorher sichten. Maskottchen, Deko und die farbigen Seitenhintergründe nicht.
-- [ ] (A) Fundstelle in `daten/buchbilder.json` (`{ id, buch, seite, box, titel, thema }`), Anzeige nur mit hinterlegtem Buch, sonst dezenter Platzhalter „Bild im Buch, S. …“. / (B) als WebP nach `bilder/deutsch/duden/`, in Galerie und Themen.
+- [ ] Als WebP nach `bilder/deutsch/duden/<buch>/` (sauber ausgeschnitten, ohne Rahmen/Text, sinnvoll benannt), in Galerie und Themen; Zeichnungen wo möglich als SVG (`tools/fachbuch/abbildung_svg.py`).
 - [ ] Die fünf Strategie-Kinder aus `ssf` nicht als Symbole übernehmen: eigene schlichte Strategie-Zeichen (wie `SSYM` in `bausteine-deutsch5.js`) für Mitsprechen, Nachdenken, Merken, Nachschlagen, Kontrollieren.
 
 ## 5. Arbeitsblatt-Editor: was sich an Vorhandenem ändert
 
 ### 5.1 Schalter „Merkkasten“ an den Deutsch-Bausteinen
 - [ ] Neues Feld „Merkkasten“ (aus · über der Aufgabe · daneben) bei: `nomen`, `steigern`, `konjugieren`, `zeitformen`, `wortarten`, `satzglieder`, `satzbau`, `satzzeichen`, `rede`, `wortbausteine`, `rechtschreibung`, `strategien`, `woerterbuch`, `abc`. Standard: aus.
-- [ ] Inhalt richtet sich nach dem **gewählten Modus** (z. B. `nomen` *Vier Fälle* → Fälle mit Fragewörtern; `zeitformen` *Präteritum* → Merksatz mit Zeitstrahl). Ein Kasten = Regel in einem bis drei Sätzen + ein Beispiel mit farbiger Markierung. Texte in eigenen Worten, sachlich nach `gsg`/`ssf` (Beleg in der Datei, nicht auf dem Blatt).
+- [ ] Inhalt richtet sich nach dem **gewählten Modus** (z. B. `nomen` *Vier Fälle* → Fälle mit Fragewörtern; `zeitformen` *Präteritum* → Merksatz mit Zeitstrahl). Ein Kasten = Regel in einem bis drei Sätzen + ein Beispiel mit farbiger Markierung. Text möglichst wortgetreu aus `gsg`/`ssf` (Merkzettel/Merksätze), Beleg in der Datei, nicht auf dem Blatt.
 - [ ] Daten in `js/blatt/regeln-deutsch.js`: `AB.regel(id, { titel, text, beispiel, begriffe, quelle })`. Text und Beispiel sind auf dem Blatt direkt bearbeitbar wie jeder Text; Lesehilfe, Übersetzung (alle Sprachen in `sprachen-neu*.js`), dunkler Modus, Word-Export wie üblich.
 - [ ] Fachbegriff im Kasten umschaltbar (lateinisch · deutsch · beides), Voreinstellung aus dem Bundesland des Blatts.
 - [ ] Derselbe Kasten ist als eigenständiger Baustein nutzbar – **nicht** als neue Zeile, sondern als Karten mit Marke „Regel“ in den vorhandenen Sammlungen „Arbeitsblätter“ von *Sprache untersuchen* und *Rechtschreiben* (wie die „Wissen“-Karten bei den Textaufgaben; beginnen im Pop-up eine neue Zeile je Gruppe).
@@ -91,9 +83,9 @@ Die Szenenbilder der Grammatik erklären etwas (Wartezimmer mit beschrifteten No
 
 ### 5.3 Wörterbuch als Datengrundlage (`gwb`)
 - [ ] `tools/duden/gwb_lesen.py`: Wörterverzeichnis (S. 8–201) aus der Textebene lesen → je Eintrag `{ wort, artikel, mehrzahl, trennung, verbform, haupt (bei Nebeneinträgen), seite, spalte }`. Zweispaltiges Layout und Kopfzeilen (Leitwörter) beachten; Stichprobe von 200 Einträgen am Seitenbild prüfen, Fehlerquote notieren.
-- [ ] (A) Derselbe Leser als Browser-Fassung: läuft einmal beim Hinterlegen des Buchs und legt den Index lokal ab; im Repo nur der Leser. / (B) Index als `js/blatt/woerter/gwb.js` (nachgeladen, nicht im Startpaket).
+- [ ] Index als `js/blatt/woerter/gwb.js` (nachgeladen, nicht im Startpaket).
 - [ ] **Nachschlagen in den Bausteinen** (`AB.wb(wort)`): `nomen` (Artikel, Mehrzahl), `silben`/Lesehilfe (Trennung – als Gegenprobe zu `silben.js`; Abweichungen in eine Liste, nicht stillschweigend überschreiben: das Buch trennt nach Sprechsilben), `konjugieren`/`zeitformen` (Verbformen), `rechtschreibung` *Wortfamilie* und `wortbausteine` (Nebeneinträge), `abc`. Unbekanntes Wort → leicht rot, Lösung selbst eintragen.
-- [ ] **`woerterbuch` (vorhanden) ausbauen** – Modi aus gwb 5–7 und ssf 46–58: *Zwischen welchen Wörtern?* (Nachbarn), *Leitwörter der Seite*, *Unter welchem Wort suchst du?* (Nebeneintrag, veränderte Form, Mehrzahl → Einzahl, gesteigertes Adjektiv → Grundstufe), *Zusammengesetztes Wort zerlegen*, *Schwieriger Anfang* (V/F/W, C/K, Ph/F, Qu). Feld „Wörterbuch“: Duden Grundschulwörterbuch (echte Seitenzahlen) · ohne Seitenzahlen (für jedes Klassenwörterbuch). Option „Wörterbuchseite zeigen“: (A) Originalausschnitt aus dem hinterlegten Buch / (B) nachgesetzte Spalte aus den Daten.
+- [ ] **`woerterbuch` (vorhanden) ausbauen** – Modi aus gwb 5–7 und ssf 46–58: *Zwischen welchen Wörtern?* (Nachbarn), *Leitwörter der Seite*, *Unter welchem Wort suchst du?* (Nebeneintrag, veränderte Form, Mehrzahl → Einzahl, gesteigertes Adjektiv → Grundstufe), *Zusammengesetztes Wort zerlegen*, *Schwieriger Anfang* (V/F/W, C/K, Ph/F, Qu). Feld „Wörterbuch“: Duden Grundschulwörterbuch (echte Seitenzahlen) · ohne Seitenzahlen (für jedes Klassenwörterbuch). Option „Wörterbuchseite zeigen“: Originalausschnitt der Spalte als Bild.
 - [ ] **Wortfelder** (gwb 208–215, rund 60 Stichwörter): Daten für `wortfeld` (bisher `WORTFELDER` mit wenigen Wörtern) und `umschreiben` *treffende Wörter*; neu am Baustein `schreibplan`/`linien`: Option „Wortspeicher: Wortfeld …“ als Schreibhilfe. Wörter, die nicht in die Grundschule passen (umgangssprachlich markierte), abwählbar; Standard-Auswahl je Wortfeld kuratieren statt alle 20 Wörter.
 - [ ] **Schwierige Verbformen** (gwb 216–222): Tabelle Grundform · Gegenwart · 1. · 2. Vergangenheit als Daten für `zeitformen`/`konjugieren` (Auswahl „unregelmäßige Verben“, eigene Auswahl per Ankreuzen) und als Karte „Verbformen-Tabelle“ (Marke „Übersicht“, Zeilenzahl wählbar, Lücken möglich).
 - [ ] **Merkwörter** (gwb 206–207; ssf 34–43): Wortliste „Merkwörter“ für `rechtschreibung`, `abschreiben`, `dosendiktat`, `umrisse`, `woerterschlange`, `sortieren`.
@@ -113,7 +105,7 @@ Vor jedem Punkt prüfen, ob der Baustein es schon kann – dann nur Daten ergän
 
 Aus `mmg`: kurze, gemischte Aufgaben in drei Schwierigkeitsstufen – genau das, was im Editor fehlt (tägliche Übung, Wochenplan, Einstieg, Differenzierung).
 
-- [ ] **Daten** `js/blatt/kartei/grammatik.js`: je Aufgabe `{ id, runde, rubrik, thema, sterne, text, loesung, form }`. `thema` = Portal-Thema, `form` = wie geantwortet wird (Zeile · mehrere Zeilen · im Satz markieren · ankreuzen · Tabelle). Aufgabentext (A) in eigener Formulierung mit demselben Sprachmaterial-Typ, (B) wortgetreu. Lösungen aus dem Buch übernehmen und gegenprüfen; Fehler/Unstimmigkeiten notieren.
+- [ ] **Daten** `js/blatt/kartei/grammatik.js`: je Aufgabe `{ id, runde, rubrik, thema, sterne, text, loesung, form }`. `thema` = Portal-Thema, `form` = wie geantwortet wird (Zeile · mehrere Zeilen · im Satz markieren · ankreuzen · Tabelle). Aufgabentext wortgetreu. Lösungen aus dem Buch übernehmen und gegenprüfen; Fehler/Unstimmigkeiten notieren.
 - [ ] **Nicht in die Kartei:** Aufgaben, die nur mündlich im Gespräch funktionieren, und Lehrerwissen ohne Grundschulbezug (Abschlussliste mit Grund).
 - [ ] **Baustein:** n Kurzaufgaben untereinander, jede mit Sternen (abschaltbar) und passender Antwortfläche. Felder: Themen (Mehrfachwahl, Standard: Thema des Blatts), Schwierigkeit (★ · ★★ · ★★★ · gemischt · aufsteigend), Anzahl, „selbst auswählen“ (Liste mit Haken), Würfel, Lösung, „Erstes als Beispiel ausfüllen“, eigene Aufgaben (Text + Lösung + Form). Alle Tool-Regeln (Schmalziehen, Lesehilfe, Übersetzung, Word).
 - [ ] **Differenzierung:** Knopf „Drei Fassungen“ erzeugt dasselbe Blatt in ★, ★★, ★★★ (gleiche Themen, gleiche Anzahl) – nutzt die vorhandene Differenzierungs-Mechanik des Editors, falls vorhanden; sonst als drei Blätter in „Meine Blätter“.
@@ -138,7 +130,7 @@ Aus `mmg`: kurze, gemischte Aufgaben in drei Schwierigkeitsstufen – genau das,
 
 ## 9. Reihenfolge
 
-1. **Grundlage:** E1–E4 klären · Literatur-Einträge · (A) pdf.js + Ausschneiden aus hinterlegtem Buch · `gwb_lesen.py` mit Stichprobe.
+1. **Grundlage:** Literatur-Einträge (mit `pdf` aus dem Repo, s. 4.1) · Bilder sichten und ausschneiden · `gwb_lesen.py` mit Stichprobe.
 2. **Merkkasten** (5.1) mit den Regeln zu `nomen`, `verben`/`zeitformen`, `adjektive`, `satzglieder` – zusammen mit der Sachinfo dieser vier Themen (4.2). Screenshots an Moritz, bevor es weitergeht (Muster für alle weiteren).
 3. Restliche Themen aus `gsg`, Übersichten (4.3, 5.2), Fachbegriffe-Werkzeug, zwei neue Themen.
 4. **Wörterbuch-Daten in die Bausteine** (5.3) – erst Nachschlagen für eigene Inhalte, dann `woerterbuch`-Modi, Wortfelder, Verbformen, Merkwörter.
@@ -150,6 +142,5 @@ Aus `mmg`: kurze, gemischte Aufgaben in drei Schwierigkeitsstufen – genau das,
 
 - [ ] Jeder neue Modus: mit/ohne Lösung, schmal gezogen, dunkler Modus, Lesehilfe an, eine Fremdsprache an (`tools/fachbuch/baustein_pruefen.py`), Word-Export stichprobenartig; `tools/sprachen_pruefen.py` vor jedem Push.
 - [ ] Liste, Baustein-Browser und Pop-ups fotografieren (Desktop, Tablet, Handy 390 px); Themenseiten mit ein- und ausgeklappter Seitenleiste.
-- [ ] (A) Alles einmal **ohne** hinterlegtes Buch prüfen: nichts darf kaputt aussehen, Platzhalter dezent.
 - [ ] Liste an Moritz: „ohne Beleg“-Stellen · Widersprüche zwischen den vier Büchern und zum Portal (z. B. Strategien, Trennung, Fachbegriffe) · nicht übernommene Aufgaben mit Grund · Erkennungsfehler aus `mmg` · Abgleich, ob jedes Kapitel aller vier Bücher irgendwo gelandet ist oder bewusst fehlt.
-- [ ] README (Grundschule) und `FACHBUCH_VORGEHEN.md` ergänzen (Abschnitt „Verlagsbücher: Inhalte aus dem hinterlegten PDF“, falls Weg A).
+- [ ] README (Grundschule) und `FACHBUCH_VORGEHEN.md` ergänzen.
