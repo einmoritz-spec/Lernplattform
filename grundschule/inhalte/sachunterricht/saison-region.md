@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Obst und Gemüse der Saison, Obst- und Gemüsekalender, regional einkaufen, Transportwege und CO₂, lose oder verpackt, fair und bio.
 lehrplan: lsa-s34-mensch, he-s-natur, he-s-beurteilen, th15-s-2, pr-ges, pr-sowi-tb4, pr-ne
 bild: sachunterricht/saison-region.svg
-buch: ods 1–2, 7–8 | akl 2–6, 15–16 | mes 10–11, 15 | sas 15
+buch: ods 1–2, 7–8 | akl 2–6, 15–16 | mes 10–11, 15 | sas 15 | laf 73, 75 | lef 34–35
 schlagworte: Saison, saisonal, regional, Region, Obstkalender, Gemüsekalender, Saisonkalender, Freiland, Gewächshaus, Folientunnel, Lagerobst, Import, Transport, CO2, Kohlendioxid, Treibhausgase, Klima, Hofladen, Wochenmarkt, lose, unverpackt, fair, Fairtrade, bio, Südfrüchte, Wetteräpfel
 ---
 ## Sachinfo
@@ -43,6 +43,14 @@ Der Kalender zeigt, wie groß das **Angebot an heimischem Obst und Gemüse** in 
 
 ### Lose, unperfekt, bio, fair – jeder Schritt zählt [[akl 2, 4]] [[sas 15]]
 Möglichst regional und saisonal, unverpackt, bio und ohne Auto nach Hause transportiert – alles auf einmal geht oft nicht, aber jeder kleine Schritt zählt. Unverpackte Möhren aus der Nähe sind besser fürs Klima; sie müssen nicht Handelsklasse I sein. Einkaufsbeutel, Gemüsenetz und Frühstücksdose ersetzen Plastiktüten und Folien; eine Gurke hat eine Schale und braucht keine Folie. Faire Bananen sind eine gute Wahl. Druckstellen sind kein Grund zum Wegwerfen – das Obst schmeckt noch im Obstsalat oder in der Bananenmilch.
+
+### Saisonal genießen [[laf 73, 75]]
+Erdbeeren sind für viele ein typisches Symbol für den Sommer. Doch auch alle anderen Gemüse- und Obstarten haben jahreszeitlich bedingte Erntezeiten und sind in bestimmten Monaten besonders reichlich verfügbar. Darauf zu achten bringt Vorteile: Wer nach dem Saisonkalender kauft, bekommt Frisches und in der Regel regional Gewachsenes. Kurze Transportwege und kurze Lagerzeiten schonen Umwelt und Klima. Dazu kommt: Der Kauf von regionalem Gemüse und Obst hilft heimischen Betrieben.
+
+Was unter freiem Himmel wächst, ist zwangsläufig Wind und Wetter ausgesetzt. Das macht die Landwirtschaft seit jeher zu einem unsicheren Geschäft, wie sich an jährlich schwankenden Erntemengen ablesen lässt. Weil sich das Wetter nicht ändern lässt, müssen Landwirtinnen und Landwirte ihre Arbeit daran anpassen und möglichst zur rechten Zeit pflanzen und säen, ernten, bewässern, düngen, Pflanzenschutz aufbringen oder gezielt Nützlinge zum Schutz einsetzen und oft blitzschnell reagieren, wenn starker Frost, Nässe, Hagel oder Sturm drohen.
+
+### Obst von nah und fern [[lef 34–35]]
+Wärme lieben nicht nur Menschen: Exotische Früchte wachsen in südlichen Ländern und halten sich in Deutschland meist besser außerhalb des Kühlschranks. Dagegen fühlt sich heimisches Obst meist im Gemüsefach des Kühlschranks wohl. Die Leckerfibel nennt als heimisch Birne (vor allem September bis Dezember), Kirsche (Juni bis August) und Traube (August bis Oktober), als eingeführt Mango (das ganze Jahr) und Orange (vor allem Dezember bis März).
 
 ### Saisonale Obstsalate [[ods 7]]
 - **Frühling:** Äpfel, Erdbeeren
@@ -96,6 +104,9 @@ Blinde Kostproben mit verschiedenen Sorten, Größen oder unperfekten Früchten 
 - **Erarbeitung:** Lesetext im Tandem (Think-Pair-Share) [[mat akl:1]], zur Differenzierung der kürzere Text [[mat akl:2]], Fachbegriffe als Hilfekarten [[mat akl:4]].
 - **Anwendung:** Obstkalender lesen [[mat akl:5]] – am Beispiel Erdbeeren und Äpfel; ideal: Erkundung von Markt, Hofladen oder Supermarkt (Welches regionale Obst gibt es? Wie ist es verpackt?). Verschiedene Apfelsorten kosten und Beschreibungen sammeln (mehlig, saftig, säuerlich, süß, knackig).
 - **Abschluss:** Bewegungsquiz in drei Ecken [[mat akl:6]]; Transfer zu Gemüse: saisonale Rohkost zur Pause mitbringen. Weitere Fotokarten: lose oder verpackt, Tomaten, Bananen [[mat akl:7]], Klimafrühstück [[mat akl:8]].
+
+### Aus der Leckerfibel [[lef 35]]
+**Das Weltreise-Spiel:** Tagelang sind manche Gemüse- und Obstarten unterwegs, bis sie auf den Tellern landen. Sie fahren mit Lastwagen, Schiffen und Zügen oder fliegen mit dem Flugzeug durch die Lüfte. Wer die weiteste „Anreise“ hatte, lässt sich leicht herausfinden: Beim Einkaufen schaut man auf der Packung oder dem Schild nach, woher das Gemüse oder Obst kommt. Zu Hause braucht man nur noch Faden und Atlas: Mit der Schnur lässt sich auf einer Landkarte abmessen, wie weit das Lebensmittel gereist ist. Leider entstehen auch auf jeder Lebensmittelreise Abgase, die schlecht für Umwelt und Klima sind. Wer etwas dagegen tun will, kauft Gemüse und Obst aus der Umgebung zur Erntezeit. Es muss nicht so weit herumgefahren werden und man verbraucht keinen Strom, um es monatelang kühl zu lagern. Das geht natürlich nur bei Arten, die auch in der Nähe wachsen.
 
 ## Spiele und Methoden
 - **Bewegungsquiz 1, 2, 3:** Drei Ecken im Raum, Frage und Antworten vorlesen, Kinder laufen zur passenden Ecke und begründen. [[akl 16]]

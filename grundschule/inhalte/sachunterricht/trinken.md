@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Warum Trinken wichtig ist, Leitungs- und Mineralwasser, Zucker in Getränken, Schorle und Verpackungen.
 lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th15-s-2, pr-ges, pr-ls-ges
 bild: sachunterricht/trinken.svg
-buch: cdl 1–2 | mwt 2–7 | sas 10–11
+buch: cdl 1–2 | mwt 2–7 | sas 10–11 | lef 36–40
 schlagworte: Trinken, Wasser, Leitungswasser, Trinkwasser, Mineralwasser, Kohlensäure, Durst, Durstlöscher, Schorle, Saftschorle, Limonade, Zucker, Zuckerwürfel, Süß-Sauer-Trick, Einweg, Mehrweg, Trinkflasche, Wasserwerk, Grundwasser
 ---
 ## Sachinfo
@@ -32,6 +32,17 @@ Limonaden, Eistees, Fruchtsäfte und Energydrinks enthalten sehr viel Zucker. De
 
 ![Woher kommt unser Trinkwasser? (Grafik: Arnout van Son, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/trinken/trinkwasser.webp)
 ![Woher kommt unser Mineralwasser? (Grafik: Arnout van Son, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/trinken/mineralwasser.webp)
+
+### Wasser und Saft in der Leckerfibel [[lef 36–40]]
+Wasser ist der Ursprung allen Lebens. Da der Körper zu einem Großteil aus Flüssigkeit besteht, ist sie in Form von Wasser oder ungesüßten Getränken für uns überlebenswichtig. Ohne sie trocknen wir aus. Deshalb können wir nur drei Tage lang überleben, ohne zu trinken. Ohne Essen halten wir es dagegen bis zu drei Wochen und länger aus. Wenn wir zu wenig trinken, schlägt unser Körper schnell Alarm: Wir bekommen Kopfweh und können uns schlecht konzentrieren. Fit bleiben Kinder zwischen vier und zwölf Jahren mit etwa einem Liter Flüssigkeit über Getränke am Tag. Wasser löscht aber nicht nur Durst. Es enthält auch Mineralstoffe wie Kalzium und Magnesium. Sie sind gut für die Knochen und Muskeln.
+
+Waschbären scheinen reinliche Tiere zu sein: Vor dem Fressen hantieren sie mit ihrem Futter im Wasser herum. Doch mit Waschen hat das nichts zu tun. Die Bären finden vor allem in Seen und Flüssen ihre Nahrung und untersuchen sie dort. Wollten die Bären ihr Essen säubern, könnten sie dafür auch Leitungswasser benutzen. Denn das ist bei uns so sauber, dass man es in der Regel trinken kann. Darüber wachen viele Expertinnen und Experten der Wasserwerke. Darum Hahn auf und mit Leitungswasser den Durst löschen!
+
+Wenn „100 Prozent Frucht“ auf der Packung steht, ist auch nur der Saft von Früchten enthalten. Allerdings ist der Saft deshalb nicht zuckerfrei. Es wurde dann zwar kein Zucker zugesetzt, aber der natürliche (Frucht-)Zuckergehalt des Obstes kann ebenfalls hoch sein. Mindest-Fruchtanteil: Limonade 0 %, Fruchtsaftgetränk 6 %, Fruchtnektar 25 %, Fruchtsaft 100 %.
+
+Manchmal ist es mit Energydrinks wie in einer verkehrten Welt. Das zeigte ein Experiment mit Computerspielerinnen und -spielern: Diejenigen, die zu viel Koffein tranken, reagierten langsamer – obwohl sie sich fitter fühlten. Denn wie Koffein wirkt, hängt von der Menge ab. Die koffeinreichen Energydrinks verursachen leicht eine Überdosis, weil sie sich anders als heißer Kaffee schnell in großen Mengen trinken lassen. Wenn Kinder und Jugendliche regelmäßig zu viel Koffein trinken, können sie Konzentrationsschwierigkeiten und Schlafprobleme bekommen.
+
+Die Leckerfibel nennt etwa einen Liter am Tag; das BZfE-Heft zählt sechs Getränkebausteine (siehe oben) – beides sind Orientierungswerte. [[ohne Beleg]]
 
 ### Getränkeverpackungen [[mwt 15]]
 | Verpackung | Bewertung im Heft |
@@ -107,6 +118,13 @@ Die Kinder hinterfragen ihre Getränkeauswahl, entdecken das Wassertrinken neu u
 
 ### Feinschmeckerstunde Wasser (Kita, Klasse 1–2) [[sas 10–11]]
 Hände waschen, Schatzsuche nach der Wasserkaraffe, Sinnesschulung mit Leitungs- und Mineralwasser, Wasser „verzaubern“ (Zitronensaft, Schorlen 1 : 3), Getränkebausteine in der Ernährungspyramide zählen. Ideen: Eiswürfel mit Minze oder Fruchtstücken einfrieren und beobachten, was im Glas passiert; im Winter Früchtetee verfeinern; bunte Becher machen Wasser attraktiver.
+
+### Aus der Leckerfibel [[lef 37–39]]
+- **Wasser verfeinern:** Wasser lässt sich sehr gut zum Beispiel mit einer Zitrone, Rosmarin oder frischen Früchten geschmacklich aufwerten.
+- **Wassereis:** Aus Fruchtsäften kann man Wassereis selber machen. Einfach in Eisförmchen mit Stiel füllen und über Nacht einfrieren.
+- **Schorle mischen:** Besonders erfrischend schmeckt ein Fruchtsaft, wenn man ihn mit Wasser mischt. Zudem enthalten Saftschorlen auch weniger Zucker.
+
+Die Leckerfibel nennt hierzu keine Hygiene- oder Allergiehinweise. Für die Praxis: Hände waschen, Früchte und Kräuter gründlich waschen, Unverträglichkeiten vorher erfragen. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Schatzsuche:** Wasserkaraffe verstecken; wer sie findet, verrät sie nicht. [[sas 10]]

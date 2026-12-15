@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Vielfalt, wo und wie es wächst, ein Apfel von innen, der Weg der Möhre, unperfektes Obst und Gemüse mit allen Sinnen.
 lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th15-s-2, pr-ges, pr-ls-ges, pr-nawi-tb4
 bild: sachunterricht/obst-gemuese.svg
-buch: mog 2–8 | oss 1–3 | mot 1–4 | mes 9–13 | sas 12–15
+buch: mog 2–8 | oss 1–3 | mot 1–4 | mes 9–13 | sas 12–15 | laf 69 | lef 17, 23, 25, 33
 schlagworte: Obst, Gemüse, Vielfalt, Apfel, Kerngehäuse, Möhre, Möhrensorten, Weg der Möhre, Ernte, unperfekt, krumm, Handelsklasse, Schönheitsfehler, Sinnesparcours, SinnExperiment, Krallengriff, Obstsalat, Rohkost, Kernobst, Steinobst, Beerenobst, Zitrusfrüchte, Exoten
 ---
 ## Sachinfo
@@ -44,6 +44,11 @@ Lebensmitteln im Geschäft sieht man nicht mehr an, wo sie herkommen und wie vie
 Nach der Ernte werden Möhren gewaschen, poliert und nach Größe und Gewicht sortiert. Im Geschäft gibt es sie verpackt oder lose: **Waschmöhren**, **Bundmöhren** mit ihrem Grün, schlanke **Snackmöhren** und **Babymöhren**, die mundgerecht geschnitten und geschält sind. **Bio-Möhren** wurden auf besondere Art angebaut. Im Supermarkt sind Möhren meist vorverpackt, im Hofladen nicht – obwohl es auch ohne Plastik geht.
 
 **Sortenvielfalt:** Weltweit gibt es viele Möhrensorten; bei uns sind orangene am weitesten verbreitet. **Weiße** Möhren schmecken sehr mild, **gelbe** weniger süß, **violette** besonders aromatisch. Krumme oder „beinige“ Möhren kommen kaum in den Handel; sie werden meist zu Tierfutter oder Saft verarbeitet.
+
+### Vitamine und sekundäre Pflanzenstoffe [[lef 17, 23, 25]] [[laf 69]]
+Manche Vitamine kann der Körper nur verwerten, wenn man sie mit Fett zu sich nimmt. Man nennt sie fettlösliche Vitamine. Andere Vitamine sind hingegen wasserlöslich.
+
+Sekundäre Pflanzenstoffe geben einem Gemüse zum Beispiel seine Farbe und sind auch in Obst enthalten. Die meisten Vitamine und sekundären Pflanzenstoffe sitzen in oder unter der Schale. Deshalb: gewaschen, aber ungeschält genießen! Gekochtes Essen lässt sich meist auch leichter verdauen als rohes. Sehr langes Kochen macht Gemüse aber matschig und zerstört manche gesunde Stoffe, zum Beispiel Vitamine.
 
 ### Muss Obst immer schön sein? [[oss 1–2]] [[mes 12]]
 Fast alle Früchte im Geschäft haben die **Handelsklasse I**. Das belastet Umwelt und Geldbeutel, weil geschmacklich einwandfreie Ware entsorgt oder weiterverarbeitet werden muss. Wer selbst erntet, kennt kleines, wurmstichiges oder „unperfektes“ Obst. Einer Studie zufolge erwarten die meisten Menschen, dass „nur Schönes schmeckt“ – eine **Blindverkostung** widerlegt das. Obst mit Flecken, ungewöhnlicher Form oder Druckstellen (aber **ohne Faulstellen**) lässt sich gut verwenden: Apfelmus, Birnensaft, Smoothies, Bananenmilch, Obstkuchen, Obstsalat. Kleine Äpfel, krumme Möhren und lustig gewachsene Kartoffeln sind genauso lecker und wertvoll wie die Ware der Handelsklasse I.
@@ -111,6 +116,11 @@ Vier Radieschen unterschiedlich lagern: mit Grün auf der Fensterbank, mit Grün
 ### SinnExperiment Möhren [[mat mot:8]]
 Eine gewohnte und eine „unperfekte“ Möhre (krumm, frisch geerntet oder andersfarbig) schälen, schneiden und nacheinander mit allen Sinnen probieren. Spielregeln vorab auf ein Plakat schreiben: alle Sinne einsetzen, in Ruhe alles probieren, Ergebnisse nicht vorab verraten, keine abfälligen Bemerkungen, Ergebnisse aufschreiben. [[mot 2, 4, 17]]
 
+### Geheimbotschaften auf Bananen [[lef 33]]
+Bananen können keine Geheimnisse für sich behalten. Sticht man mit einer Nadel Buchstaben in die Schale, sieht man erst mal nichts. Doch nach einiger Zeit enthüllt die Banane die geheime Botschaft. Das passiert, weil man beim Piksen in der Banane Stoffe durcheinanderwirbelt. An den Einstichlöchern trifft die wilde Mischung auf den Sauerstoff aus der Luft. Der färbt die Stellen braun – außer man träufelt Zitronensaft über die Löcher. Das Vitamin C der Zitrone hält das Braunwerden auf. Der Zitronen-Trick klappt auch bei geschnittenen Äpfeln oder Birnen, die man in der Brotdose mitnehmen will.
+
+Mit einer Stecknadel oder einem Zahnstocher arbeiten; nach dem Versuch die Banane bald essen. [[ohne Beleg]]
+
 ## Rezepte
 :::rezept Gemüsesticks [[mat mog:8]]
 portionen: 4 Portionen
@@ -174,6 +184,11 @@ gruppe: Süße Speisen
 ### Feinschmeckerstunden Gemüse und Obst (Kita, Klasse 1–2) [[sas 12–15]]
 - **Gemüsedetektive:** Zu zweit blind probieren (Möhre, Kohlrabi, Paprika), danach Gemüsespieße oder ein Gemüsegesicht schneiden; Rohkost nach Saison – Frühling: Möhren, Radieschen, Kohlrabi, Rettich; Sommer/Herbst zusätzlich Paprika, Gurken, Staudensellerie, Tomaten; Winter: Möhren, Staudensellerie.
 - **Apfelfeinschmecker:** Zwei Apfelsorten (zum Beispiel Elstar, Cox Orange) mit dem Apfelteiler teilen und vergleichen; Obstbauern oder Streuobstwiese besuchen.
+
+### Aus der Leckerfibel [[lef 33]]
+- **Bananenmilch:** Smoothies bestehen meist aus Obstpüree und Saft. Bananenmilch kann man ganz einfach herstellen: Frucht einfach im Küchenmixer zerkleinern und Milch dazugeben.
+
+Die Leckerfibel nennt hierzu keine Hygiene- oder Allergiehinweise. Für die Praxis: Hände waschen, Milchunverträglichkeiten vorher erfragen, den Mixer bedienen Erwachsene. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Oben oder unten?** Decken im Raum verteilen, ein Obst oder Gemüse rufen: unter der Erde → unter die Decke, am Boden → hocken, an Strauch oder Baum → stehen und Arme strecken. Danach das Arbeitsblatt [[mat mog:4]]. [[mog 4]]

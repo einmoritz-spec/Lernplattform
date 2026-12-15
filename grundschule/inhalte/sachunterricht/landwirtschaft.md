@@ -5,58 +5,110 @@ klassen: 3, 4
 kurz: Getreide und andere Nutzpflanzen, Grünland und Ackerkräuter, Tiere auf dem Bauernhof, Landtechnik, Ökolandbau und Landwirtschaft in Zahlen.
 lehrplan: lsa-s12-tiere, lsa-s34-konsum, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-ne
 bild: sachunterricht/landwirtschaft/maehdrescher.webp
-buch: laf 6–49, 76–94
+buch: laf 6–50, 66, 76–94 | lef 43, 47
 schlagworte: Landwirtschaft, Bauernhof, Getreide, Weizen, Gerste, Roggen, Hafer, Mais, Dinkel, Zuckerrübe, Raps, Sonnenblume, Grünland, Ackerkräuter, Beikraut, Feldtiere, Nutztiere, Rind, Schwein, Huhn, Honigbiene, Schaf, Ziege, Rassen, Haltungsform, Eiercode, Tierwohl, Mähdrescher, Traktor, Ökolandbau, Bio-Siegel, Wein, Hopfen, Wintergetreide
 ---
 ## Sachinfo
-Fast die Hälfte Deutschlands (46 %, rund 17 Millionen Hektar) wird landwirtschaftlich genutzt, davon rund 12 Millionen Hektar Ackerland und 5 Millionen Hektar Grünland. Auf der Fläche wachsen zu 60 % Futtermittel, zu 22 % Nahrungsmittel und zu 14 % Pflanzen für Bioenergie. Die häufigsten Ackerfrüchte sind Weizen, Silomais, Gerste und Winterraps. Rund 263.000 Betriebe und etwa 940.000 Menschen arbeiten in der Landwirtschaft, dazu 275.000 Saisonarbeitskräfte. [[laf 92–94]]
+### Landwirtschaft in Zahlen [[laf 92–94]]
+- Fast die Hälfte (46 %) des Landes, nämlich rund 17 Mio. Hektar, wird landwirtschaftlich genutzt, davon vor allem Ackerland (rund 12 Mio. ha) und Grünland (rund 5 Mio. ha).
+- Insgesamt gibt es rund 263.000 Betriebe, davon 51 % im Haupt- und Vollerwerb (durchschnittlich 100 ha Fläche) und 37 % im Nebenerwerb (durchschnittlich 25 ha Fläche).
+- Rund 940.000 Menschen arbeiten in der Landwirtschaft (durchschnittlich 2,5 feste Arbeitskräfte pro Betrieb), davon 434.000 Familienangehörige, 229.000 Angestellte und 32.000 Auszubildende. Hinzu kommen 275.000 Saisonarbeitskräfte, vorwiegend im Gemüse-, Obst- und Weinbau.
+- 213 Millionen Tiere werden landwirtschaftlich gehalten, davon hauptsächlich 160 Mio. Hühner, 26 Mio. Schweine und 11 Mio. Rinder.
+- Das bauen Bäuerinnen und Bauern in Deutschland an: 60 % Futtermittel, 22 % Nahrungsmittel, 14 % Bioenergie, 4 % Sonstiges.
+- Die vier Favoriten auf dem Acker: Weizen 25 % (3 Mio. ha), Silomais 19 % (2 Mio. ha), Gerste 13 % (2 Mio. ha), Winterraps 9 % (1 Mio. ha).
 
-### Getreide [[laf 6–15]]
-Auf mehr als der Hälfte der Äcker wächst Getreide – als Lebensmittel (Brot, Nudeln, Flocken) und als Tierfutter. **Weizen** ist mit der Hälfte der Getreidefläche am wichtigsten, danach kommt die **Gerste** mit einem Viertel. **Roggen** wächst im kühleren Klima gut und ist neben Weizen das zweite Brotgetreide; deshalb gibt es in Deutschland rund 300 Brotsorten, die als immaterielles Kulturerbe gelten. Getreide wird meist in Silos gelagert.
+Die Zahlen stammen aus der Landfibel (Stand Juni 2025).
+
+### Getreide [[laf 6, 9, 11, 13, 15]]
+Wie Meereswellen bewegen sich Ähren im Wind. Auf mehr als der Hälfte der Äcker in Deutschland wird Getreide angebaut. Getreide wird von uns Menschen gegessen als verarbeitetes Lebensmittel, wie zum Beispiel Brot oder Nudeln, oder von den Tieren als Futter gefressen.
+
+Er ist die Diva unter den Getreidearten: Der Weichweizen ist sowohl im Anbau als auch in der Lagerung anspruchsvoller als andere Getreidearten wie Roggen oder Gerste. Doch die Mühe lohnt sich: Weizen bietet große Erträge und ist deshalb heute die am meisten angebaute Getreideart in Deutschland. Er nimmt die Hälfte der gesamten Anbaufläche für Getreide ein – und damit über ein Viertel des Ackerlandes. Getreide wird zumeist in Silos gelagert. Wichtig ist eine ständige Kontrolle von Feuchtigkeit und Temperatur.
+
+Die Gerste ist eine der ältesten vom Menschen angebauten Getreidearten. Seit 5.000 vor Christus wird sie auch in Mitteleuropa angebaut und ist heute mit einem Viertel der Fläche die zweitwichtigste Getreideart im deutschen Anbau. Wintergerste enthält viel Eiweiß und wird deshalb gerne an Tiere verfüttert. Aus Sommergerste, der sogenannten Braugerste, wird vor allem Bier gemacht.
+
+Mais stammt ursprünglich aus Mittelamerika. Heute wächst Mais in Deutschland auf 2,7 Millionen Hektar – auf mehr als jedem fünften Acker. Doch der Maisanbau hat auch seine Nachteile. Der einseitige Anbau kann sich negativ auf die Artenvielfalt und die Bodenfruchtbarkeit auswirken.
+
+Rund 300 Brotsorten und mehr als 3.000 verschiedene Brotspezialitäten gibt es in Deutschland – eine weltweit einmalige Vielfalt, die von der deutschen UNESCO-Kommission zum immateriellen Kulturerbe in Deutschland erklärt wurde. Ein Grund für das reichhaltige Angebot: der Roggen. Er wächst auf den hiesigen Böden und im kühleren Klima besser als etwa in Südeuropa und wurde so zum zweiten Brotgetreide neben dem Weizen.
+
+### Getreide und Klimawandel [[laf 9]]
+Hitzerekorde und ausgetrocknete Böden – die Klimakrise sorgt in der Landwirtschaft immer öfter für Ernteausfälle. Auch der Weichweizen leidet unter Hitzestress und Dürre. Um das beliebte Getreide an die Veränderungen des Klimas anzupassen, werden neue Sorten gezüchtet, die mit extremen Klimabedingungen besser zurechtkommen.
 
 ### Wintergetreide und Sommergetreide [[laf 11]]
-**Wintergetreide** (Winterweizen, -roggen, -gerste, -triticale) wird schon ab September gesät und braucht eine Frostperiode, damit es im nächsten Jahr blüht. Es wächst länger und bringt mehr Ertrag. **Sommergetreide** (Hafer, Sommergerste, Körnermais) wird erst im Frühjahr gesät. Geerntet wird beides ab Juli.
+Ab Juli rücken die Erntemaschinen auf die Getreidefelder aus: Egal, ob für das Winter- oder das Sommergetreide, denn beides wird nun reif. Die Unterschiede liegen im Zeitpunkt der Aussaat. Sommergetreide wird erst ab dem Frühjahr gesät, Wintergetreide bereits ab September des Vorjahres. Der Grund: Wintergetreide braucht eine Frostperiode, um im nächsten Jahr Blüten und Samen zu bilden. Durch die längere Wachstumszeit ist Wintergetreide ertragreicher und wird deshalb häufiger angebaut. Die bedeutendsten Wintergetreide sind Winterweizen, -roggen, -gerste und -triticale. Bedeutsame Sommerformen sind insbesondere Hafer, Sommergerste und Körnermais.
 
-### Weitere Nutzpflanzen [[laf 16–23]]
-- **Zuckerrübe:** Aus ihr wird in Europa fast aller Zucker gewonnen; Zuckerrohr wächst bei uns nicht. Brauner Zucker kann aus Rübe oder Rohr stammen.
-- **Raps:** Öl für Küche, Biodiesel und umweltverträgliche Schmierstoffe; das eiweißreiche Rapsschrot ist Tierfutter.
-- **Sonnenblume:** Öl, Kerne und Biogas.
-- **„Teller zuerst!“:** Weil Anbauflächen knapp sind, sollen Lebensmittel Vorrang haben; Biokraftstoffe sollen möglichst aus Rest- und Abfallstoffen kommen.
+### Weitere Nutzpflanzen [[laf 16, 19, 21, 23]]
+Neben dem Getreide gibt es noch andere Nutzpflanzen, die wichtig sind für die Versorgung der Menschen und der Tiere. Das Futter für die Tiere stellen die Landwirtinnen und Landwirte meist selbst her, mit Futterpflanzen vom Acker sowie Gräsern und Kräutern vom Grünland. Aus den Pflanzen vom Feld entstehen aber auch Lebensmittel oder Rohstoffe für die Industrie.
+- **Zuckerrübe:** Zucker kann sowohl aus Zuckerrohr als auch aus Zuckerrüben gewonnen werden. In fast allen europäischen Ländern wird der Zucker aber aus Rüben hergestellt. Das liegt daran, dass das europäische Klima für Zuckerrohr nicht geeignet ist. Übrigens hat die Zuckerquelle nichts mit der Farbe zu tun: Braunen Zucker gibt es sowohl aus der Rübe als auch aus dem Rohr – er hat noch einen braunen Sirupanteil, der weiße nicht.
+- **Raps:** Im April und Mai zaubert der Raps gelbe Blütenmeere in die Landschaft. Doch sein eigentlicher Schatz steckt in den ölhaltigen Samen und dem eiweißreichen Rapsschrot. Rapsöl ist zum Beispiel auch Basis für Biodiesel oder Hydraulik-Öle.
+- **Sonnenblume:** Erst im 19. Jahrhundert entdeckte man, dass sich ihre Kerne gut zu Öl pressen lassen – und als Ölpflanze wird sie in Deutschland heute hauptsächlich angebaut.
+- **Teller zuerst!** Pflanzen wie Raps oder Mais können vielfältig genutzt werden. Sie dienen als Nahrungsmittel, als Futtermittel für Tiere oder als Energielieferant. Deswegen muss mit den Anbauflächen und Ernten behutsam umgegangen werden, damit möglichst viele Lebensmittel auf dem Teller landen.
 
 ### Grünland [[laf 24–25]]
-Wiesen und Weiden mit Gräsern, Kräutern und Klee liefern Futter: gemäht als Heu oder direkt beweidet. Grünland macht über ein Viertel der landwirtschaftlichen Fläche aus, bietet vielen Pflanzen und Tieren Lebensraum (z. B. dem Weißstorch) und speichert Kohlenstoff im Boden.
+Landwirtinnen und Landwirte nutzen Grünland für die Fütterung ihrer Tiere. Dabei werden die Gräser, Kräuter und Hülsenfrüchte auf der Wiese zum Beispiel für die Heugewinnung gemäht oder die Tiere grasen selbst auf der Weide.
 
-### Rund um den Acker [[laf 26–31]]
-**Beikräuter** wie Klatschmohn und Kornblume wachsen zwischen den Kulturpflanzen. Manche gelten als „Unkraut“, viele sind aber Heilkräuter, Zeigerpflanzen oder Nahrung für Insekten. **Feldtiere** wie Feldhase und Feldlerche sind durch mehr Maschinen und weniger Brachflächen selten geworden. Schutzgebiete nach EU-Recht umfassen in Deutschland gut 15 % der Landesfläche.
+Mit 4,7 Millionen Hektar macht Grünland über ein Viertel der landwirtschaftlichen Nutzfläche aus. In erster Linie stehen die Gräser und Kräuter Rindern als Futter zur Verfügung. Feuchtgrünland und Niedermoor sind Lebenswelt und Nahrungsquelle für viele Vogelarten wie Weißstorch und Insekten. Darüber hinaus nimmt Grünland eine wichtige Rolle für den Klimaschutz ein: Denn Böden sind wichtige Kohlenstoffspeicher und tragen dazu bei, die Erderwärmung zu verlangsamen.
 
-### Tiere in der Landwirtschaft [[laf 32–47]]
-Auf rund der Hälfte der Höfe leben Rinder, Schweine oder Geflügel – zusammen etwa 160 Millionen Hühner, 26 Millionen Schweine und 11 Millionen Rinder. Sie liefern Milch, Eier und Fleisch und verwerten Gras, das wir nicht essen können. Tierhaltung belastet aber auch die Umwelt (z. B. Nitrat aus Gülle). [[laf 93]]
-- **Rinder** sind Herdentiere. Sie haben fast einen Rundumblick (330°), sehen aber unschärfer als wir und nur Blau und Gelb. Jedes Rind trägt eine **Ohrmarke**.
-- **Schweine** leben zu über 75 % in Betrieben mit mehr als 1.000 Tieren; rund 1 % lebt im Freiland.
-- **Hühner:** Die meisten Legehennen leben in Bodenhaltung, jede sechste in Freilandhaltung, 13 % ökologisch. Neu sind **Mobilställe** auf Wiesen.
-- **Honigbienen** sind die kleinsten Nutztiere, aber sehr wichtig für die Bestäubung. In Deutschland entstehen jährlich etwa 24.000 Tonnen Honig – nur ein Drittel dessen, was hier gegessen wird.
-- Schafe, Ziegen, Pferde, Esel und Alpakas werden für Milch, Fleisch, Wolle, Landschaftspflege oder als Hobby gehalten.
+### Rund um den Acker [[laf 26, 28–31]]
+Artenvielfalt ist Grundlage unserer Ernährungssicherung. Naturverträglich bewirtschaftete Äcker weisen unter anderem eine vielfältige Flora und Fauna auf, die auch die Feldfrüchte positiv beeinflussen können.
+
+Ackerkräuter haben sich über die Jahrhunderte an die traditionellen Bewirtschaftungsmethoden angepasst und mit dem Ackerbau verbreitet. Pflanzen, die in Konkurrenz um Licht, Wasser und Nährstoffe zu den Kulturpflanzen stehen oder auch Wirtspflanzen für Schädlinge sind, werden manchmal als „Unkraut“ bezeichnet. Oft sind sogenannte „Unkräuter“, wie beispielsweise die Kamille, aber auch Heilkräuter oder sogenannte „Zeigerpflanzen“, wie der Löwenzahn, die bestimmte Bodenbedingungen anzeigen. Einige dieser Pflanzen bereichern als Nahrungspflanzen für Insekten das Ökosystem und verbessern durch Stickstoffeintrag oder Durchwurzelung den Boden. Deshalb bezeichnet man Wildpflanzen, die zwischen den Kulturpflanzen auf den Äckern oder an deren Rändern stehen, als „Beikräuter“.
+
+Äcker, Weiden und Wiesen sind Lebensräume zahlreicher Wildtiere. Einige sind durch die Entwicklung in der Landwirtschaft, wie mehr Maschineneinsatz und weniger Brachflächen, selten geworden. Seit 1992 gelten in der Europäischen Union als Gesetzesgrundlage für den Naturschutz die Flora-und-Fauna-Habitat-Richtlinie sowie die Vogelschutzrichtlinie zur Erhaltung der natürlichen Lebensräume und der wild lebenden Tiere und Pflanzen. Förderprogramme unterstützen Landwirtinnen und Landwirte bei Erhalt und Pflege der Schutzgebiete und Lebensräume.
+
+### Tiere in der Landwirtschaft [[laf 32, 35, 39, 43, 46, 49]]
+Auf rund der Hälfte aller deutschen Bauernhöfe leben Rinder, Schweine oder Geflügel. Sie versorgen uns mit Milch, Eiern und Fleisch und sie nutzen Erträge, die für Lebensmittel nicht geeignet sind, wie Gras. Mit der Tierhaltung sind aber auch Umweltbelastungen verbunden. Damit es den Tieren und der Umwelt künftig besser geht, sind Veränderungen in der Tierhaltung notwendig.
+- **Rinder:** Rinder sind Herdentiere, die sich gerne viel bewegen und auf der Weide selbst ihr Futter suchen. Von Natur aus halten sie beim Liegen zwei bis drei Meter Abstand zueinander, beim Grasen sind es neun bis zwölf Meter. Dabei nimmt das Rind seine Umgebung anders wahr als der Mensch. Durch seine seitlich liegenden Augen hat es fast einen kompletten Rundumblick mit einem Blickwinkel von 330°. Allerdings sieht das Rind deutlich unschärfer als der Mensch und kann nur die Farben blau und gelb wahrnehmen. „Ausweispflicht für Rinder“: Ohrmarken sind für diese Tiere in der Europäischen Union (EU) grundsätzlich vorgeschrieben.
+- **Wiederkäuen:** Bevor das Futter verdaut wird, kauen es die Rinder ein zweites Mal, man nennt das Wiederkäuen. Im Pansen befinden sich viele Mikroorganismen, die für den Menschen unverdauliche Pflanzenbestandteile aus Gras, Heu oder Silage abbauen können.
+- **Schweine:** Das Hausschwein stammt vom Wildschwein ab und ist, anders als viele Menschen glauben, ein intelligentes und reinliches Tier. Mehr als 75 Prozent der deutschen Schweine werden heute in Betrieben mit tausend und mehr Tieren gehalten. Rund ein Prozent der Schweine in Deutschland wird im Freiland gehalten.
+- **Hühner:** Auf dem Hof picken die Hühner: Dieses Bild gehört schon lange der Vergangenheit an. In den letzten Jahren kann man allerdings vermehrt die sogenannten Mobilställe auf Feldern und Wiesen beobachten. In Deutschland leben die meisten Legehennen in Bodenhaltung, jedes sechste Huhn pickt in einer Freilandhaltung und 13 Prozent picken in einer ökologischen Haltung.
+- **Honigbienen:** Honigbienen sind die kleinsten Tiere in der Landwirtschaft und gehören trotzdem zu den wichtigsten. Sie sorgen dafür, dass Pflanzen bestäubt werden und Früchte tragen können. Aber auch andere Insekten wie Wildbienen und Schmetterlinge tragen zur Bestäubung von Pflanzen bei. Rund 24.000 Tonnen Honig werden jährlich in Deutschland produziert. Das ist nur rund ein Drittel dessen, was die honigverliebten Deutschen verzehren.
+- **Schaf, Ziege und Co.:** Auch einige andere Tiere spielen auf dem Bauernhof eine Rolle. Manche, wie Esel oder Pferde, werden eher aus Liebhaberei gehalten. Andere haben durchaus wirtschaftliche Bedeutung für die Produktion von Milch, Fleisch, Wolle – oder auch für die Landschaftspflege.
 
 ### Der Code auf dem Ei [[laf 43]]
-Die erste Ziffer nennt die Haltungsform:
-- **0** ökologische Haltung: 6 Hennen je m² Stall, 4 m² Auslauf je Henne
-- **1** Freilandhaltung: 9 Hennen je m² Stall, 4 m² Auslauf je Henne
-- **2** Bodenhaltung: 9 Hennen je m² Stall
-- **3** Käfighaltung; bei Eiern aus Deutschland nur Kleingruppenhaltung
+Bis auf wenige Ausnahmen trägt jedes Ei in der EU einen aufgedruckten Code, über den das Ei bis in den Stall zurückverfolgt werden kann. Die erste Ziffer gibt Auskunft über die Haltungsform.
+- 3 steht EU-weit für ausgestaltete Käfige, bei Eiern aus Deutschland kennzeichnet die 3 wegen strengeren deutschen Regelungen nur noch die Kleingruppenhaltung.
+- 2 steht für Bodenhaltung, hier teilen sich 9 Hennen 1 m² Stallfläche.
+- 1 bedeutet Freilandhaltung, auch hier teilen sich 9 Hennen 1 m² Stallfläche, haben aber zusätzlich 4 m² Auslauf im Freien.
+- 0 steht für ökologische Haltung. Die Bio-Hennen haben 4 m² Auslauf und mit 6 Tieren je 1 m² den meisten Platz im Stall.
 
-### Tierwohl und Tierschutz [[laf 37]] [[laf 39]] [[laf 41]] [[laf 45]]
-Seit 2002 ist der Tierschutz Staatsziel im Grundgesetz. „Artgerecht“ ist – anders als „bio“ – kein geschützter Begriff. Eine **staatliche Tierhaltungskennzeichnung** soll beim Einkauf zeigen, wie ein Tier gehalten wurde. Antibiotika dürfen nur eingesetzt werden, wenn sie wirklich nötig sind, damit Bakterien nicht resistent werden. Welche Produkte wir kaufen, beeinflusst, wie Tiere gehalten werden.
+Die Kleingruppenhaltung ist in Deutschland nur noch übergangsweise erlaubt (bis Ende 2025, in Härtefällen bis Ende 2028). [[ohne Beleg]]
+
+### Tierwohl und Tierschutz [[laf 37, 39, 41, 45]]
+Seit 2002 ist der Tierschutz als Staatsziel im Grundgesetz verankert. Der Mensch ist den Tieren zu Schutz und Fürsorge verpflichtet – das gilt für alle Tiere, für Haus-, Wildtiere wie für Tiere aus landwirtschaftlicher Haltung.
+
+„Art- oder tiergerecht“ bezeichnet eine Haltung, die den Tieren ein ihrer Art und Bedürfnissen entsprechend natürliches Verhalten ermöglicht, etwa durch mehr Bewegungsfreiheit, Auslauf, Weide oder Beschäftigungsmaterial. Im Gegensatz zu „bio“ und „ökologische Landwirtschaft“ sind diese Begriffe nicht geschützt und können frei verwendet werden. Tierhaltung unter höheren Standards ist deutlich teurer. Welche Produkte wir kaufen, beeinflusst deshalb auch, wie Tiere gehalten werden. Damit beim Einkauf einfach zu erkennen ist, wie ein Tier gehalten wurde, wird es in Zukunft eine staatlich verpflichtende Tierhaltungskennzeichnung auf der Verpackung geben.
+
+Antibiotika sind für Menschen und Tiere das wichtigste Mittel zur Behandlung von bakteriellen Krankheiten. Mit Vorschriften wird in Deutschland und in der Europäischen Union sichergestellt, dass Antibiotika verantwortungsvoll angewendet und nur dann eingesetzt werden, wenn sie unbedingt notwendig sind. Darüber hinaus können saubere Ställe, medizinische Vorsorge und eine bessere Haltung der Tiere dazu beitragen, dass diese weniger Antibiotika benötigen.
 
 Das Thema eignet sich, um mit Kindern über **Tierwohl** und **Konsum** zu sprechen – sachlich informieren, ohne zu moralisieren oder Schuldgefühle auszulösen. [[ohne Beleg]]
 
-### Wein und Hopfen [[laf 76–81]]
-Wein wird in Deutschland seit der Römerzeit angebaut; zwei Drittel der Rebfläche tragen weiße Sorten, allen voran Riesling. Für **Eiswein** sind die Trauben bei der Lese gefroren. **Hopfen** gibt dem Bier den bitteren Geschmack, den Schaum und die Haltbarkeit; nach dem Reinheitsgebot enthält Bier nur Hopfen, Malz, Hefe und Wasser.
+### Gemüse und Obst [[laf 50, 66]]
+Bunt und gesund: Gemüse wächst in Deutschland zumeist im Freiland. Hier nimmt es zwar nur knapp ein Prozent der gesamten Ackerfläche ein. Doch die Vielfalt ist groß und reicht vom Spargel bis zum Kohl. Die Kartoffel wird übrigens nicht zum Gemüse gezählt. Sie nimmt insgesamt fast doppelt so viel Anbaufläche wie das gesamte Gemüse in Deutschland ein. Das meiste Obst in Deutschland wächst an Bäumen: Mit jährlich rund einer Million Tonnen machen Birnen, Kirschen, Pflaumen und vor allem Äpfel fast 90 Prozent der hiesigen Obsternte aus. Mehr dazu: [Nutzpflanzen](#/thema/sachunterricht/nutzpflanzen), [Saison, Region und Klima](#/thema/sachunterricht/saison-region).
 
-### Landtechnik [[laf 82–87]]
-Seit den 1950er-Jahren ersetzen Maschinen viel Handarbeit: Was früher Stunden mit Sichel und Sense dauerte, schafft der Mähdrescher in Minuten. Heute prüfen Sensoren, Drohnen und Satelliten, welche Pflanzen Wasser oder Dünger brauchen; Roboter hacken Beikraut ohne Pflanzenschutzmittel. Ein Drittel der Betriebe verdient zusätzlich Geld mit Hofläden, Biogas oder Urlaub auf dem Bauernhof.
+### Wein und Hopfen [[laf 76, 79, 81]]
+Klein, aber oho: Im Vergleich zur übrigen Landwirtschaft spielen die Sonderkulturen Wein und Hopfen beim Thema Anbaufläche nur eine untergeordnete Rolle. So gut wie alle Weintrauben aus hiesigem Anbau werden gekeltert und zu Wein vergoren. Weinbau hat in Deutschland eine mehr als zweitausendjährige Tradition und kam zur Zeit des Alten Roms hierher. Auf zwei Dritteln der Rebfläche wachsen weiße Rebsorten, allen voran der Riesling. Frostig konzentrierte Süße: Für Eiswein müssen die Weintrauben bei der Lese und Kelterung gefroren sein.
+
+Hopfen ist ein wichtiger Bestandteil des Biers. Der Hopfen gilt als die „Seele des Bieres“, denn er sorgt für den bitteren Geschmack, die Schaumbildung und dafür, dass das Bier ohne chemische Zusatzstoffe lange haltbar ist. Nach dem Deutschen Reinheitsgebot gebrautes Bier darf nichts weiter enthalten als Hopfen, Malz, Hefe und Wasser.
+
+### Landtechnik [[laf 82, 84–85]]
+Säen und ernten, dreschen, häckseln, transportieren – die landwirtschaftlichen Abläufe bleiben dieselben. Moderne Landmaschinen machen sie aber ungemein leichter. Die Mechanisierung der Landwirtschaft, die in Deutschland in den 1950er-Jahren einsetzte, brachte den landwirtschaftlichen Betrieben zahlreiche Erleichterungen: Musste früher das Getreide in stundenlanger Handarbeit mit Sicheln und Sensen geerntet werden, kann heute der Mähdrescher die gleiche Arbeit in Minuten leisten. Die Digitalisierung hat die Landwirtschaft in den letzten Jahren weiter verändert. Sensoren im Boden, Drohnen in der Luft und sogar Satelliten im Weltall können jetzt prüfen, welche Pflanzen im Feld Dünger oder Wasser benötigen. Roboter können Pflanzen so gezielter pflegen.
+
+Landwirtinnen und Landwirte von heute müssen vieles können: sich mit Betriebswirtschaft auskennen, rechtliche Vorschriften und Förderrichtlinien verstehen, über moderne Computertechniken für Anbau und Fütterung Bescheid wissen und ein Gespür für Marketing haben. Ein Drittel aller Landwirtinnen und Landwirte leben nicht mehr von Viehzucht und Pflanzenanbau allein. Sie vermarkten selbst erzeugte Waren wie Marmelade, Käse oder Wurst in eigenen Hofläden, betreiben eine Biogasanlage oder bieten Urlaub auf dem Bauernhof an.
 
 ### Ökolandbau [[laf 88–91]]
-Der Ökolandbau wirtschaftet in Kreisläufen: Futter vom eigenen Hof, Mist als Dünger. Verboten sind synthetischer Mineraldünger, chemisch-synthetische Pflanzenschutzmittel und Gentechnik; stattdessen helfen robuste Sorten, Nützlinge wie der Marienkäfer und Hackgeräte. Tiere haben mehr Platz und Auslauf. **Hülsenfrüchte** binden Stickstoff aus der Luft und machen den Boden fruchtbar. Erkennbar ist Bio am **EU-Bio-Logo** (weiße Sterne auf grünem Grund, seit 2010 Pflicht) und am freiwilligen sechseckigen deutschen **Bio-Siegel**. Ziel: 30 % Ökolandbau bis 2030.
+Es gibt unterschiedliche Arten, Landwirtschaft zu betreiben. Eine nachhaltige Bewirtschaftung achtet darauf, dass die Ressourcen – also unsere Lebensgrundlagen wie Tiere, Pflanzen, Boden, Luft und Wasser – so geschützt werden, dass auch künftige Generationen damit leben und arbeiten können.
+
+Der Ökolandbau wirtschaftet in natürlichen Kreisläufen. Das bedeutet, dass die auf dem Hof angebauten Pflanzen oft auch als Futter für die eigenen Tiere dienen. Der Mist der Tiere kommt wiederum als natürlicher Dünger auf die Felder. Denn der Ökolandbau verzichtet sowohl auf synthetisch hergestellten Mineraldünger als auch auf chemisch-synthetische Pflanzenschutzmittel und Gentechnik. Das Ziel: Bis 2030 soll die Anbaufläche auf 30 Prozent ansteigen.
+
+Der Ökolandbau setzt auf Vorbeugung. In der Regel wird besonders widerstandsfähiges Saatgut eingesetzt. Auch die benachbarten Pflanzen und nützliche Insekten tragen zur Gesundheit der Pflanzen bei. So fressen Marienkäfer zum Beispiel die schädlichen Blattläuse. Zusätzlich kommen mechanische Geräte zur Beikrautregulierung zum Einsatz. Der Ökolandbau ist oft viel aufwendiger bei der Herstellung eines Lebensmittels. Dieser Aufwand kostet, sodass Bio-Lebensmittel auch etwas teurer sein können.
+
+Auf einem Bio-Bauernhof fühlen Tiere sich wohl. Sie haben viel Licht, Luft und Platz und fressen in der Regel Futter vom eigenen Hof. Außerdem haben sie Auslauf ins Freie: Kühe grasen auf der Weide, Schweine wühlen mit ihrem Rüssel draußen in der Erde und Hühner scharren im Auslauf.
+
+Seit 2010 gilt für alle Länder der Europäischen Union verpflichtend das EU-Bio-Logo mit den weißen Sternen auf grünem Grund für alle in der Europäischen Union vorverpackten Bio-Lebensmittel. Es zeigt, dass die Lebensmittel nach den Vorschriften der EU für den Ökolandbau hergestellt wurden. Kontrollstellen prüfen regelmäßig, ob die Betriebe die strengen Regelungen auch einhalten. Das sechseckige deutsche Bio-Siegel wurde bereits im Jahr 2001 eingeführt und kann zusätzlich weiterhin freiwillig zum EU-Bio-Logo verwendet werden. Beide Siegel stehen gleichermaßen für „Bio“.
+
+Eine gute Methode, den Boden langfristig und natürlich mit Nährstoffen zu versorgen, ist der Anbau von Hülsenfrüchten. Zu den Hülsenfrüchten gehören zum Beispiel Erbsen, Bohnen, Linsen, Soja und Lupinen. Sie binden Stickstoff aus der Luft, machen den Boden dadurch fruchtbarer und schützen zugleich das Klima.
+
+Die Landfibel nennt den Ökolandbau „eine besonders nachhaltige Anbauweise“ – das ist die Sicht des herausgebenden Ministeriums. Kritisch wird angemerkt, dass der Ökolandbau je Hektar meist weniger erntet und für dieselbe Menge Lebensmittel mehr Fläche braucht. [[ohne Beleg]]
 
 ## Steckbriefe
 :::steckbrief Weichweizen [[laf 8–9]]
@@ -67,7 +119,8 @@ gruppe: Getreide
 Haupterntezeit: Juli bis August
 Verwendung: Brot, Gebäck, Grieß, Futtermittel
 Merkmale: meist ohne Grannen (sortenabhängig)
-Text: Die am meisten angebaute Getreideart: die Hälfte der Getreidefläche. Viel Kleber-Eiweiß macht sein Mehl ideal zum Backen. Triticale ist eine Kreuzung aus Weizen und Roggen.
+Interessant zu wissen: Es gibt auch Kreuzungen aus Weizen und Roggen, Triticale genannt.
+Text: Bei entsprechender Lagerung sind die Weizenkörner über Jahre haltbar. Der hohe Gehalt an Kleber-Eiweiß macht sein Mehl zur idealen Basis von Brot und Backwaren.
 :::
 
 :::steckbrief Gerste [[laf 10–11]]
@@ -78,7 +131,8 @@ gruppe: Getreide
 Erntezeit: Juli
 Verwendung: Graupen, Müsli, Bier, Futtermittel
 Merkmale: lange Grannen
-Text: Eine der ältesten Getreidearten; wächst sogar auf den salzigen Böden der Halligen. Aus gekeimter, getrockneter Gerste (Malz) entsteht Malzkaffee.
+Interessant zu wissen: Gerstengraupen sind in Eintöpfen oder Suppen eine heimische Alternative zu Reis.
+Text: Zum Backen wenig geeignet: Der Gerste mangelt es am notwendigen Kleber-Eiweiß. Gerste ist besonders widerstandsfähig: Als einziges Getreide wächst sie sogar auf den salzigen Böden der Halligen – das sind kleine Inseln in der Nordsee.
 :::
 
 :::steckbrief Mais [[laf 12–13]]
@@ -88,23 +142,24 @@ bild: sachunterricht/landwirtschaft/mais.webp
 gruppe: Getreide
 Erntezeit: September bis November
 Nutzung: Cornflakes, Popcorn, Futtermittel, Biogas, Biokunststoffe
-Merkmale: bildet Kolben, keine Ähren
-Text: Ein Kolben hat immer eine gerade Zahl an Kornreihen (12, 14, 16 oder 18). Mais stammt aus Mittelamerika und wächst heute auf mehr als jedem fünften Acker.
+Merkmale: Mais bildet Kolben, keine Ähren
+Interessant zu wissen: Maiskolben haben immer eine gerade Anzahl an Kornreihen – je nach Sorte 12, 14, 16 oder 18.
+Text: Mais stammt ursprünglich aus Mittelamerika. Dort hat er gelernt, mit geringsten Wassermengen auszukommen.
 :::
 
 :::steckbrief Dinkel [[laf 14]]
 Latein: Triticum aestivum subsp. spelta
 bild: sachunterricht/landwirtschaft/dinkel.webp
 gruppe: Getreide
-Verwendung: Brot, Gebäck, Nudeln; als Grünkern, als Flocken im Müsli
-Merkmale: zwei bis drei Körner fest mit einer Spelze verwachsen
+Verwendung: Brot, Gebäck, Nudeln, Dinkelreis, als Grünkern zum Kochen, als Flocken im Müsli
+Merkmale: zwei bis drei Körner sind jeweils fest mit einer umhüllenden Spelze verwachsen
 :::
 
 :::steckbrief Roggen [[laf 14]]
 Latein: Secale cereale
 bild: sachunterricht/landwirtschaft/roggen.webp
 gruppe: Getreide
-Verwendung: Schwarzbrot, Flocken und Schrot im Müsli
+Verwendung: Schwarzbrot, als Flocken und Schrot im Müsli
 Merkmale: mittellange Grannen, blaugrüne Färbung
 :::
 
@@ -113,7 +168,7 @@ Latein: Avena sativa
 bild: sachunterricht/landwirtschaft/hafer.webp
 gruppe: Getreide
 Verwendung: Haferflocken, Gebäck, Brot, Knäckebrot, Hafergetränk
-Merkmale: keine Ähren, sondern verzweigte, nickende Rispen
+Merkmale: keine Ähren, sondern verzweigte Rispen, die sich nach unten neigen
 :::
 
 :::steckbrief Einkorn [[laf 15]]
@@ -121,15 +176,15 @@ Latein: Triticum monococcum
 bild: sachunterricht/landwirtschaft/einkorn.webp
 gruppe: Getreide
 Verwendung: Suppe, Brot, Gebäck, Schrot
-Merkmale: nur ein Korn pro Spindel, bauchiges weiches Korn, gelbliches Mehl
+Merkmale: bauchiges, weiches Korn, es wächst jeweils nur ein Korn pro Spindel, gelbliches Mehl
 :::
 
 :::steckbrief Hartweizen [[laf 15]]
 Latein: Triticum durum
 bild: sachunterricht/landwirtschaft/hartweizen.webp
 gruppe: Getreide
-Verwendung: Nudeln, Teigwaren, Grieß
-Merkmale: gelbliche, glasige Körner, kürzere und rundlichere Ähren als Weichweizen
+Verwendung: Nudeln, andere Teigwaren, Grieß
+Merkmale: gelbliche und glasige Körner, kürzere und rundlichere Ähren als Weichweizen
 :::
 
 :::steckbrief Zuckerrübe [[laf 18–19]]
@@ -139,7 +194,8 @@ bild: sachunterricht/landwirtschaft/zuckerruebe.webp
 gruppe: Weitere Nutzpflanzen
 Erntezeit: September bis November
 Nutzung: Zucker, Sirup, Futtermittel, Bioenergie, Biokunststoffe, Klebstoffe, Waschmittel
-Text: Eine erntereife Rübe wiegt 0,7 bis 1,2 kg. 1747 entdeckte Marggraf, dass ihr Zucker dem Rohrzucker gleicht.
+Interessant zu wissen: Bis heute gibt es noch vereinzelt den Beruf des sogenannten Schmutzschätzers – dieser schätzt, wie viel Ackerboden nach der Ernte noch an den Rüben haftet.
+Text: Schwerer, als man denkt: Eine erntereife Zuckerrübe wiegt zwischen 0,7 und 1,2 Kilogramm. Erst 1747 entdeckte der deutsche Chemiker Andreas Sigismund Marggraf, dass ihr Zucker identisch ist mit Rohrzucker, der damals teuer aus der Karibik eingeführt werden musste.
 :::
 
 :::steckbrief Raps [[laf 20–21]]
@@ -148,8 +204,9 @@ Latein: Brassica napus
 bild: sachunterricht/landwirtschaft/raps.webp
 gruppe: Weitere Nutzpflanzen
 Erntezeit: Juli bis Anfang August
-Nutzung: Öl, Margarine, Honig, Futtermittel, Schmierstoffe, Waschmittel, Bioenergie
-Text: Wird bis zu 1,5 m hoch und blüht im April und Mai etwa vier Wochen gelb. Deutschlands wichtigste Ölpflanze.
+Nutzung: Öl, Margarine, Honig, Futtermittel, Schmier- und Kunststoffe, Waschmittel, Grundstoff für Farben und Lacke, Bioenergie
+Interessant zu wissen: Da Raps für Honigbienen besonders lecker ist, müssen Apfelbäuerinnen und -bauern bei benachbarten Rapsfeldern aufpassen, dass ihre Apfelblüten auch bestäubt werden.
+Text: Die Rapspflanze wird bis zu eineinhalb Meter hoch und blüht etwa vier Wochen. Rapshonig hat eine cremige bis feste Konsistenz, denn sein hoher Anteil an Traubenzucker lässt ihn schnell kristallisieren.
 :::
 
 :::steckbrief Sonnenblume [[laf 22–23]]
@@ -158,8 +215,9 @@ Latein: Helianthus annuus
 bild: sachunterricht/landwirtschaft/sonnenblume.webp
 gruppe: Weitere Nutzpflanzen
 Erntezeit: September
-Nutzung: Öl, Margarine, Kerne, Futtermittel, Kosmetik, Farben, Biogas
-Text: Junge Pflanzen drehen Knospe und Blätter der Sonne entgegen. Einzelne Sorten werden bis zu 4 m hoch.
+Nutzung: Öl, Margarine, Kerne, Futtermittel, Kosmetik- und Heilprodukte, Grundstoff für Farben und Lacke, Waschmittel, Schmierstoffe
+Interessant zu wissen: Einzelne Sorten von Sonnenblumen können bis zu vier Meter hoch werden.
+Text: Als junge Pflanze dreht die Sonnenblume jeden Tag ihre Knospe und streckt ihre Blätter der Sonne entgegen. Die Kerne reifen im Innern des gelb gerahmten Blütenkorbs heran.
 :::
 
 :::steckbrief Löwenzahn [[laf 24]]
@@ -266,7 +324,7 @@ Latein: Lepus europaeus
 bild: sachunterricht/landwirtschaft/feldhase.webp
 gruppe: Feldtiere
 Lebensweise: Einzelgänger
-Lebenserwartung: bis zu 12 Jahre
+Lebenserwartung: bis zu 12 Jahren
 :::
 
 :::steckbrief Feldmaus [[laf 30]]
@@ -274,15 +332,15 @@ Latein: Microtus arvalis
 bild: sachunterricht/landwirtschaft/feldmaus.webp
 gruppe: Feldtiere
 Lebensweise: Gruppentier
-Lebenserwartung: bis zu 3 Jahre
+Lebenserwartung: bis zu 3 Jahren
 :::
 
 :::steckbrief Feldlerche [[laf 30]]
 Latein: Alauda arvensis
 bild: sachunterricht/landwirtschaft/feldlerche.webp
 gruppe: Feldtiere
-Lebensweise: Bodenbrüter; zieht meist im Herbst nach Südwesteuropa [[ohne Beleg]]
-Lebenserwartung: bis zu 10 Jahre
+Lebensweise: Bodenbrüter; die meisten Feldlerchen ziehen im Herbst nach Südwesteuropa (die Fibel nennt sie „Standvogel“) [[ohne Beleg]]
+Lebenserwartung: bis zu 10 Jahren
 :::
 
 :::steckbrief Weißstorch [[laf 31]]
@@ -290,7 +348,7 @@ Latein: Ciconia ciconia
 bild: sachunterricht/landwirtschaft/weissstorch.webp
 gruppe: Feldtiere
 Lebensweise: Zugvogel
-Lebenserwartung: bis zu 35 Jahre
+Lebenserwartung: bis zu 35 Jahren
 :::
 
 :::steckbrief Rauchschwalbe [[laf 31]]
@@ -298,7 +356,7 @@ Latein: Hirundo rustica
 bild: sachunterricht/landwirtschaft/rauchschwalbe.webp
 gruppe: Feldtiere
 Lebensweise: Zugvogel
-Lebenserwartung: bis zu 8 Jahre
+Lebenserwartung: bis zu 8 Jahren
 :::
 
 :::steckbrief Hausrind [[laf 34–35]]
@@ -306,9 +364,10 @@ Art: Das
 Latein: Bos taurus
 bild: sachunterricht/landwirtschaft/hausrind.webp
 gruppe: Nutztiere
-Bezeichnungen: Bulle/Stier (männlich), Kuh (weiblich), Ochse (kastrierter Bulle), Kalb (bis 6 Monate), Rind (6 Monate bis etwa 2,5 Jahre)
-Nutzung: Milch, Käse, Joghurt, Rind- und Kalbfleisch, Leder
-Text: Rinder trinken bis zu 25 Liter Wasser in der Minute. Sie sind Wiederkäuer mit drei Vormägen (Pansen, Netzmagen, Blättermagen) und dem eigentlichen Magen.
+Bezeichnungen: Bulle/Stier (männl.), Kuh (weibl.), Ochse (kastrierter Bulle), Kalb (Jungtier bis 6 Monate), Rind (Jungtier von 6 Monaten bis ca. 2,5 Jahren)
+Nutzung: Milchprodukte (Milch, Käse, Joghurt), Rind- und Kalbfleisch (Bratwurst, Burger, Roastbeef), Leder
+Interessant zu wissen: Rinder können bis zu 25 Liter Wasser in der Minute trinken.
+Text: Die „Deutsche Holstein Schwarzbunt“ ist mit rund 4,3 Millionen Tieren das häufigste Rind in Deutschland und wird zur Milcherzeugung genutzt. Das Magensystem des Rindes besteht aus drei Vormägen (Pansen, Netzmagen, Blättermagen) und dem eigentlichen Magen (Drüsenmagen).
 :::
 
 :::steckbrief Hausschwein [[laf 38–39]]
@@ -316,9 +375,10 @@ Art: Das
 Latein: Sus scrofa domestica
 bild: sachunterricht/landwirtschaft/hausschwein.webp
 gruppe: Nutztiere
-Bezeichnungen: Eber (männlich), Sau (weiblich), Borg (kastrierter Eber), Ferkel (Jungtier)
-Nutzung: Fleisch (Wurst, Schinken, Kotelett), Gelatine, Leder
-Text: Schweine stammen vom Wildschwein ab, sind klug und reinlich und können wie Hunde auf ihren Namen hören. Ihr Rüssel riecht Essbares bis einen halben Meter tief in der Erde.
+Bezeichnungen: Eber (männl.), Sau (weibl.), Borg (kastrierter Eber), Ferkel (Jungtier)
+Nutzung: Fleisch (z. B. Wurst, Schinken, Kotelett), Gelatine, Leder
+Interessant zu wissen: Schweine können wie Hunde auf ihren Namen hören.
+Text: Die Rüssel von Schweinen sind echte Supernasen, sie können zum Teil besser als einige Hunde riechen. Sie können sogar Essbares bis zu einem halben Meter unter der Erde finden.
 :::
 
 :::steckbrief Haushuhn [[laf 42–43]]
@@ -326,9 +386,10 @@ Art: Das
 Latein: Gallus gallus domesticus
 bild: sachunterricht/landwirtschaft/haushuhn.webp
 gruppe: Nutztiere
-Bezeichnungen: Hahn (männlich), Henne (weiblich), Küken (Jungtier)
-Nutzung: Fleisch, Eier
-Text: Der Tyrannosaurus rex ist enger mit Hühnern verwandt als mit Echsen. Die Farbe des Gefieders bestimmt nicht die Farbe der Eier.
+Bezeichnungen: Hahn (männl.), Henne (weibl.), Küken (Jungtier)
+Nutzung: Fleisch (z. B. Chicken Nuggets, Hähnchenbrust, Hühnerfrikassee), Eier
+Interessant zu wissen: Der Tyrannosaurus rex ist enger mit Hühnern verwandt als mit Echsen.
+Text: Das Weiße Leghorn ist eine Ursprungsrasse der Züchtung für Legehennen. Braune Hühner legen sowohl braune als auch weiße Eier. Das Gefieder hat in der Regel keinen Einfluss auf die Eierfarbe.
 :::
 
 :::steckbrief Honigbiene [[laf 48–49]]
@@ -336,9 +397,10 @@ Art: Die
 Latein: Apis mellifera
 bild: sachunterricht/landwirtschaft/honigbiene.webp
 gruppe: Nutztiere
-Bezeichnungen: Drohne (männlich), Königin, Arbeiterin (weiblich)
-Nutzung: Honig, Wachs; Bestäubung
-Text: Bis zu 60.000 Tiere leben in einem Volk. Eine Biene erzeugt in ihrem Leben etwa einen Teelöffel Honig.
+Bezeichnungen: Drohne (männl.), Königin, Arbeiterin (weibl.)
+Nutzung: Honig, Wachs
+Interessant zu wissen: Eine einzelne Honigbiene erzeugt in ihrem kurzen Bienenleben etwa einen Teelöffel Honig.
+Text: Die Honigbiene sammelt Nektar von bis zu 1.000 Blüten am Tag. Bis zu 60.000 Tiere leben in einem Volk zusammen und teilen sich die Aufgaben.
 :::
 
 :::steckbrief Fleckvieh [[laf 36]]
@@ -352,7 +414,7 @@ Verbreitung: deutschlandweit
 bild: sachunterricht/landwirtschaft/braunvieh.webp
 gruppe: Rinder- und Schweinerassen
 Nutzung: Milch und Fleisch
-Verbreitung: vor allem Süddeutschland
+Verbreitung: vornehmlich Süddeutschland
 :::
 
 :::steckbrief Deutsche Holstein Rotbunt [[laf 36]]
@@ -416,7 +478,7 @@ Latein: Anser anser
 bild: sachunterricht/landwirtschaft/hausgans.webp
 gruppe: Geflügel, Schaf, Ziege und Co.
 Nutzung: Fleisch, Eier, Federn
-Verbreitung: vor allem Niedersachsen, Nordrhein-Westfalen, Schleswig-Holstein
+Verbreitung: verstärkt in Niedersachsen, Nordrhein-Westfalen, Schleswig-Holstein
 :::
 
 :::steckbrief Pute [[laf 44]]
@@ -424,7 +486,7 @@ Latein: Meleagris gallopavo
 bild: sachunterricht/landwirtschaft/pute.webp
 gruppe: Geflügel, Schaf, Ziege und Co.
 Nutzung: Fleisch
-Verbreitung: vor allem Niedersachsen, Nordrhein-Westfalen, Sachsen-Anhalt
+Verbreitung: verstärkt in Niedersachsen, Nordrhein-Westfalen, Sachsen-Anhalt
 :::
 
 :::steckbrief Perlhuhn [[laf 44]]
@@ -440,7 +502,7 @@ Latein: Anas platyrhynchos
 bild: sachunterricht/landwirtschaft/hausente.webp
 gruppe: Geflügel, Schaf, Ziege und Co.
 Nutzung: Fleisch, Eier
-Verbreitung: vor allem Brandenburg, Niedersachsen
+Verbreitung: verstärkt in Brandenburg, Niedersachsen
 :::
 
 :::steckbrief Strauß [[laf 45]]
@@ -491,8 +553,9 @@ Art: Die kultivierte
 Latein: Vitis vinifera
 bild: sachunterricht/landwirtschaft/weinrebe.webp
 gruppe: Wein und Hopfen
-Erntezeit: September bis November; Januar/Februar für Eiswein
-Text: Trauben bestehen aus vielen Weinbeeren an einem Stielgerüst. Auch aus roten Trauben kann Weißwein entstehen. Häufigste Sorte in Deutschland ist der Riesling.
+Erntezeit: September bis November, Januar/Februar (Eiswein)
+Interessant zu wissen: Auch aus roten Trauben kann Weißwein gewonnen werden.
+Text: Rebe heißt die Pflanze. Trauben bestehen aus vielen Weinbeeren an einem Stielgerüst.
 :::
 
 :::steckbrief Hopfen [[laf 80–81]]
@@ -501,56 +564,56 @@ Latein: Humulus lupulus
 bild: sachunterricht/landwirtschaft/hopfen.webp
 gruppe: Wein und Hopfen
 Erntezeit: Ende August bis September
-Text: Nur weibliche Pflanzen ranken an 7 m hohen Gerüsten, bis zu 35 cm am Tag. Rund ein Drittel der Welternte wächst in Deutschland, vor allem in der Hallertau.
+Text: Rund ein Drittel der weltweiten Hopfenernte wächst in Deutschland, vor allem in der bayerischen Hallertau, die mit über 17.000 Hektar größtes Anbaugebiet der Welt ist. Nur weibliche Pflanzen ranken an sieben Meter hohen Gerüsten empor und wachsen durchschnittlich zehn Zentimeter täglich, unter günstigen Bedingungen sogar 35 Zentimeter.
 :::
 
 :::steckbrief Hackroboter [[laf 84]]
 bild: sachunterricht/landwirtschaft/hackroboter.webp
 gruppe: Landtechnik
-Einsatz: Pflege
-Funktion: fährt selbstständig übers Feld und entfernt Beikräuter mit Hacken – mithilfe von Kameras, Sensoren und Satellitennavigation, ohne Pflanzenschutzmittel
+Anwendungsbereich: Pflege
+Funktion: Der Roboter fährt eigenständig über das Feld und entfernt mit Hacken die unerwünschten Pflanzen. Mit Hilfe von Kameras, Sensoren und Satellitennavigation erkennt und beseitigt der Roboter die Beikräuter und schützt so die Nutzpflanzen, ohne Pflanzenschutzmittel zu verwenden.
 :::
 
 :::steckbrief Säkombination [[laf 85]]
 bild: sachunterricht/landwirtschaft/saekombination.webp
 gruppe: Landtechnik
-Einsatz: Aussaat
-Funktion: zieht Furchen, legt das Saatgut ab und bedeckt es mit Erde – in einem Arbeitsgang
+Anwendungsbereich: Aussaat
+Funktion: Die Säkombination vereint gleich mehrere Arbeitsschritte in sich: Sie zieht regelmäßige Furchen, legt das Saatgut ab und bedeckt es mit Erde. Eingesetzt wird sie zur Aussaat von feinen bis groben Saatgütern – von Getreide bis Bohnen.
 :::
 
 :::steckbrief Feldhäcksler [[laf 86]]
 bild: sachunterricht/landwirtschaft/feldhaecksler.webp
 gruppe: Landtechnik
-Einsatz: Ernte
-Funktion: erntet und zerkleinert ganze Mais- oder Graspflanzen und wirft sie auf ein Fahrzeug nebenan
+Anwendungsbereich: Ernte
+Funktion: Der Feldhäcksler wird hauptsächlich zur Ernte von Mais und Gras eingesetzt. Er zerkleinert die ganze Pflanze. Nach der Aufnahme des Ernteguts wird dieses in einer Messertrommel zerkleinert und anschließend über einen Auswurfkrümmer auf ein Fahrzeug geladen, das nebenherfährt.
 :::
 
 :::steckbrief Schwader [[laf 86]]
 bild: sachunterricht/landwirtschaft/schwader.webp
 gruppe: Landtechnik
-Einsatz: Heuernte
-Funktion: recht gemähtes Gras zu gleichmäßigen Reihen (Schwaden) zusammen
+Anwendungsbereich: Heuernte
+Funktion: Der Kreiselschwader recht das gemähte Gras zu gleichmäßigen Reihen, sogenannten Schwaden, zusammen. Erst dann kann das Heu mithilfe einer Presse in Heuballen gepresst und von der Fläche transportiert werden.
 :::
 
 :::steckbrief Ballenpresse [[laf 87]]
 bild: sachunterricht/landwirtschaft/ballenpresse.webp
 gruppe: Landtechnik
-Einsatz: Grünland und Ernte
-Funktion: presst Heu, Stroh und Grassilage zu runden oder eckigen Ballen
+Anwendungsbereich: Grünland und Ernte
+Funktion: Die Ballenpresse rollt Heu, Stroh und Grassilage auf und presst sie zu zylinder- oder quaderförmigen Ballen, die sie mit Netzen, Schnüren oder Folien verbindet. Heu, Stroh und Silage lassen sich so platzsparend auf dem Feld oder in der Scheune lagern.
 :::
 
 :::steckbrief Mähdrescher [[laf 87]]
 bild: sachunterricht/landwirtschaft/maehdrescher.webp
 gruppe: Landtechnik
-Einsatz: Ernte
-Funktion: schneidet Getreide, Raps oder Sonnenblumen, löst die Körner heraus und trennt sie von Stroh und Spreu
+Anwendungsbereich: Ernte
+Funktion: Der Mähdrescher wird für die Ernte von Körnerfrüchten wie Getreide, Raps und Sonnenblumen eingesetzt. Er übernimmt mehrere wichtige Arbeitsschritte gleichzeitig: Er schneidet Getreide, nimmt es auf und löst die Körner aus den Ähren. Anschließend trennt er die Körner von den anderen Bestandteilen wie Stroh und Spreu. Diese landen wieder auf dem Feld.
 :::
 
 ## Typische Fehler
-- Milch „kommt aus dem Supermarkt“ – der Weg vom Hof wird nicht gesehen.
-- Braune Hühner legen braune Eier – die Gefiederfarbe sagt nichts über die Eierfarbe.
-- Mais hat Ähren – er bildet Kolben.
-- „Artgerecht“ auf der Packung sei geschützt – geschützt sind nur „bio“ und „öko“.
+- Milch „kommt aus dem Supermarkt“ – der Weg vom Hof wird nicht gesehen. [[ohne Beleg]]
+- Braune Hühner legen braune Eier – das Gefieder hat in der Regel keinen Einfluss auf die Eierfarbe. [[laf 43]]
+- Mais hat Ähren – Mais bildet Kolben, keine Ähren. [[laf 12]]
+- „Artgerecht“ auf der Packung sei geschützt – im Gegensatz zu „bio“ und „ökologische Landwirtschaft“ ist der Begriff nicht geschützt. [[laf 39]]
 
 ## Für Kinder
 Auf den Feldern wächst vor allem **Getreide**: Weizen, Gerste, Roggen, Hafer und Mais. Daraus werden Brot, Nudeln und Futter für die Tiere.
@@ -573,23 +636,30 @@ Auf dem **Bauernhof** leben Kühe, Schweine und Hühner. Die Kuh gibt Milch, das
 - ★★★ Wofür wird die meiste landwirtschaftliche Fläche genutzt? => für Tierfutter (60 %)
 
 ## Versuche
-### Butter schütteln
-Sahne in ein Schraubglas füllen und kräftig schütteln (ca. 10 Minuten). Erst entsteht Schlagsahne, dann trennen sich Butter und Buttermilch. [[lef 43]]
+### Butter selbst herstellen [[lef 43]]
+Auch Butter und Schlagsahne werden aus Milch gemacht. Butter kann man ganz einfach selbst herstellen, indem man flüssige Sahne mit einem Rührgerät lange kräftig schlägt.
 
-### Eier untersuchen
-Rohe Eier aufschlagen (Schale, Hagelschnur, Eiweiß, Dotter) und vergleichen; hartgekochte Eier schneiden und die Luftkammer finden. Frische mit dem Schwimmtest prüfen: Ein frisches Ei bleibt am Boden. [[lef 47]]
+Ohne Rührgerät geht es auch im fest verschlossenen Schraubglas: kräftig schütteln, bis sich Butter und Buttermilch trennen. [[ohne Beleg]]
 
-### Getreide keimen lassen
-Weizen- oder Gerstenkörner auf feuchter Watte keimen lassen und täglich beobachten. Gekeimte und getrocknete Gerste heißt Malz. [[laf 11]]
+### Ist das Ei noch frisch? [[lef 47]]
+Wie frisch ein rohes Ei ist, zeigt der Schwimmtest im Wasserglas: Ein frisches Ei bleibt am Boden. Schwimmt das Ei an der Oberfläche, sollte man es nicht mehr essen. Das liegt an der Luft im Ei: Sie wird beim Altern mehr, weil mit der Zeit Flüssigkeit aus dem Ei verdunstet.
+
+Zusätzlich rohe Eier aufschlagen (Schale, Hagelschnur, Eiweiß, Dotter) und hart gekochte Eier aufschneiden, um die Luftkammer zu finden. Nach dem Anfassen roher Eier Hände waschen. [[ohne Beleg]]
+
+### Getreide keimen lassen [[laf 11]]
+Aus Gerste lässt sich auch Kaffee-Ersatz machen. Dazu werden die Körner zum Keimen gebracht und anschließend getrocknet. Mälzen nennt sich dieser Vorgang – daher auch der Name „Malzkaffee“.
+
+Weizen- oder Gerstenkörner auf feuchter Watte keimen lassen und täglich beobachten. [[ohne Beleg]]
 
 ## Unterrichtsideen
-- **Bauernhofbesuch (Lernort Bauernhof):** Tiere und Maschinen kennenlernen, Fragen an Landwirtinnen und Landwirte stellen.
-- **Getreide-Ausstellung:** Ähren und Körner sammeln, mit den Steckbriefen bestimmen.
-- **Eier-Detektive:** Eiercodes im Supermarkt entschlüsseln und Haltungsformen vergleichen.
-- **Bio-Siegel suchen:** Verpackungen mitbringen und nach EU-Bio-Logo und deutschem Bio-Siegel sortieren.
-- **Landwirtschaft in Zahlen:** Diagramme zur Flächennutzung zeichnen.
-- **Milchprodukte-Werkstatt:** Butter, Quark, Joghurt herstellen.
-- **Tiere im Dorf:** Welche Nutztiere gibt es in der Umgebung?
+### Weitere Ideen
+- **Bauernhofbesuch (Lernort Bauernhof):** Tiere und Maschinen kennenlernen, Fragen an Landwirtinnen und Landwirte stellen. [[ohne Beleg]]
+- **Getreide-Ausstellung:** Ähren und Körner sammeln, mit den Steckbriefen bestimmen. [[ohne Beleg]]
+- **Eier-Detektive:** Eiercodes im Supermarkt entschlüsseln und Haltungsformen vergleichen. [[ohne Beleg]]
+- **Bio-Siegel suchen:** Verpackungen mitbringen und nach EU-Bio-Logo und deutschem Bio-Siegel sortieren. [[ohne Beleg]]
+- **Landwirtschaft in Zahlen:** Diagramme zur Flächennutzung zeichnen. [[ohne Beleg]]
+- **Milchprodukte-Werkstatt:** Butter, Quark, Joghurt herstellen. [[ohne Beleg]]
+- **Tiere im Dorf:** Welche Nutztiere gibt es in der Umgebung? [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Tier-Memory:** Tier und Produkt.
@@ -615,6 +685,6 @@ Weizen- oder Gerstenkörner auf feuchter Watte keimen lassen und täglich beobac
 - Wiederkäuer: kaut das Futter ein zweites Mal
 
 ## Bücher und Medien
-- BMLEH: *Entdecke das Land – Die kleine Landfibel* (kostenlos)
+- BMLEH: *Entdecke die Landwirtschaft – Die kleine Landfibel* (kostenlos)
 - Lernort Bauernhof (Bundesarbeitsgemeinschaft)
 - Die Sendung mit der Maus: Sachgeschichten über Milch und Eier

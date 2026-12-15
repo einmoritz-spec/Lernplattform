@@ -5,7 +5,7 @@ klassen: 2, 3, 4
 kurz: Warum so viele Lebensmittel im Müll landen, was in ihnen steckt, mit den Sinnen prüfen statt wegwerfen, Mindesthaltbarkeits- und Verbrauchsdatum, richtig lagern, Resteküche und Initiativen, die Lebensmittel retten.
 lehrplan: lsa-s34-konsum, he-s-gesellschaft, he-s-natur, he-s-beurteilen, th15-s-12, pr-ne, pr-sowi-tb4, pr-nawi-dah4
 bild: sachunterricht/lebensmittel-wertschaetzen.svg
-buch: zgt 1–13 | mlr 2–8
+buch: zgt 1–13 | mlr 2–8 | laf 23, 75 | lef 15, 29, 45, 47, 51
 schlagworte: Lebensmittelverschwendung, Lebensmittel retten, Lebensmittelabfall, wegwerfen, Reste, Resteküche, Resteverwertung, Mindesthaltbarkeitsdatum, MHD, Verbrauchsdatum, Haltbarkeit, Schimmel, Lagerung, Kühlschrank, Vorratsschrank, Gefrierfach, krummes Gemüse, Foodsharing, Tafel, Retterbox, Mensa, Zu gut für die Tonne, Gelbes Band, Mundraub, Nachernte, reif, Fruchtreife, braune Äpfel, Apfel, Wasser, Ressourcen, Einkaufen
 ---
 ## Sachinfo
@@ -18,6 +18,8 @@ Lebensmittel sind doppelt wertvoll: Sie sind unsere **Mittel zum Leben**, und in
 - **Wo?** Private Haushalte 58 %, Außer-Haus-Verpflegung 18 %, Verarbeitung 15 %, Handel 7 %, Landwirtschaft 2 %.
 - **Was?** Vermeidbare Abfälle im Haushalt: Obst und Gemüse 35 %, Zubereitetes 15 %, Brot und Backwaren 13 %, Getränke 12 %, Milchprodukte 9 %, Sonstiges 7 %, Fertigprodukte 6 %, Fleisch, Wurst und Fisch 4 % (GfK 2021, gerundet).
 - Das BZfE-Heft „Mission: Lebensmittel retten“ (2026) nennt rund 75 kg pro Person und Jahr; am häufigsten landen Obst und Gemüse im Müll, danach Brot und Backwaren. [[mlr 2]] [[mlr 4]]
+- Die Landfibel (Stand Juni 2025) schreibt: „In Deutschland entstehen jedes Jahr rund 11 Millionen Tonnen Lebensmittelabfälle. Der Großteil der Lebensmittelabfälle fällt in privaten Haushalten an. Jede Verbraucherin bzw. jeder Verbraucher wirft etwa 78 Kilogramm Lebensmittel im Jahr weg. Hauptgrund ist der Verderb frischer und zubereiteter Lebensmittel.“ [[laf 23]]
+- Die 78 kg der Landfibel sind vermutlich der ältere Wert für das Berichtsjahr 2020; das Lehrkräfteheft nennt für 2022 74,5 kg (siehe oben). [[ohne Beleg]]
 
 ### Warum werfen wir Lebensmittel weg? [[zgt 1]]
 Lebensmittel sind jederzeit zu haben; woher sie kommen und wie viel Aufwand in ihnen steckt, erleben die meisten nicht mehr selbst. Gründe für vermeidbare Abfälle im Haushalt (GfK 2021, gerundet):
@@ -51,6 +53,13 @@ Wer verschwendet, sorgt dafür, dass mehr erzeugt werden muss als nötig – mit
 - planvoll einkaufen: Vorräte prüfen, Essen planen, Einkaufszettel schreiben
 - Produkte kurz vor dem Mindesthaltbarkeitsdatum, Brot vom Vortag und Obst mit Macken kaufen, wenn man sie bald braucht – oft sind sie günstiger
 
+### Nichts verschwenden [[lef 15, 29, 51]] [[laf 23, 75]]
+In den weiten Ebenen Nordamerikas lebten einst die Ureinwohnerinnen und Ureinwohner der Prärie. Sie jagten Bisone – und verehrten sie zugleich. Denn die Tiere sicherten als wichtigste Nahrung das Überleben: Die Menschen aßen ihr Fleisch und verwendeten ihre Haut für Zeltwände. Aus Knochen fertigten sie Pfeilspitzen. Verschwendet wurde nichts. Auch heute würden wir ohne unsere Lebensmittel sterben. Viele machen es daher wie die Menschen früher und verschwenden nichts davon: Sie werfen Übriggebliebenes nicht weg, sondern essen es später oder kochen daraus neue Mahlzeiten – zum Beispiel einen leckeren Eintopf.
+- Ob als Mus, im Salat oder im Kuchen – wer Äpfel übrig hat, kann sie auf vielfältige Weise haltbar machen oder weiterverarbeiten.
+- Haben Sie mal zu viel Kartoffeln gekocht, lassen sich die übrig gebliebenen mit etwas Milch und (je nach Vorliebe) Butter zu einem Kartoffelpüree für die nächste Mahlzeit verwerten.
+- Das Marinieren ist eine altbewährte Methode, um Fleisch, Tofu und Gemüse haltbarer zu machen. Als Basis für die Marinade benötigt man Öl.
+- Auch wenn Form und Größe nicht immer einheitlich aussehen, sind alle Früchte wertvolle Lebensmittel, ob im Obstregal oder als verarbeitetes Produkt.
+
 ### Mit den Sinnen prüfen [[mat mlr:3]] [[mlr 5]]
 Ob ein Lebensmittel noch essbar ist, lässt sich in drei Schritten prüfen:
 - **Sehen:** Sieht es aus wie immer – oder gibt es Flecken, Schädlinge, Flocken, faule oder schmierige Stellen, Schimmel? Dann wegwerfen.
@@ -62,6 +71,11 @@ Ob ein Lebensmittel noch essbar ist, lässt sich in drei Schritten prüfen:
 - **„Zu verbrauchen bis“ (Verbrauchsdatum):** steht auf leicht Verderblichem wie frischem Fisch, Hähnchen oder Hackfleisch. Danach **nicht mehr essen** – es können Keime wie Salmonellen darin sein.
 - **Kein MHD** haben Zucker und Salz (fast unbegrenzt haltbar) sowie lose Ware.
 - **Schimmel:** Pilzgifte können sich im ganzen Lebensmittel verteilen – meist wegwerfen. Bei Hartkäse wie Emmentaler oder Parmesan lässt sich leichter Schimmel großzügig wegschneiden; Edelschimmel auf Camembert gehört dazu. Weißer Reif auf Schokolade kommt von zu warmer Lagerung und ist kein Verderb. [[zgt 10]]
+
+### Schimmel und Schwimmtest [[lef 45, 47]]
+Er ist weiß, grau oder grün-bläulich und riecht nach Erde: Wenn wir nicht aufpassen, bekommen falsch gelagerte Lebensmittel Schimmel. Wer aus Versehen etwas Angeschimmeltes isst, wird meistens nicht sofort krank davon. Essen sollte man Schimmel trotzdem nicht, denn je nach Art und Menge des Schimmels kann dieser der Gesundheit schaden. Schimmel kann sich unsichtbar im ganzen Lebensmittel ausbreiten. Deshalb müssen wir verschimmelte Lebensmittel leider ganz wegwerfen, am besten in die Bio-Tonne. Bei Hartkäsesorten wie Parmesan kann die befallene Stelle bei leichtem Schimmelbefall auf der Oberfläche großzügig herausgeschnitten werden.
+
+Wie frisch ein rohes Ei ist, zeigt der Schwimmtest im Wasserglas: Ein frisches Ei bleibt am Boden. Schwimmt das Ei an der Oberfläche, sollte man es nicht mehr essen.
 
 ### Wohin gehört was? [[zgt 9]]
 | Ort | Temperatur | Was gehört hierhin? |

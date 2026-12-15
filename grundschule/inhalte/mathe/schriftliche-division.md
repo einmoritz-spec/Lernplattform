@@ -5,7 +5,7 @@ klassen: 4
 kurz: Schrittweise dividieren durch einstellige Zahlen und Zehnerzahlen – vom schrittweisen Teilen zum Verfahren.
 lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6, kmk-m-zo2
 bild: mathe/schriftlich-geteilt.svg
-buch: pkbsr 2, 6 | pkbsmdm 5–6 | pkemhdivw 1 | pkemhdiv1 1–6 | pkemhdiv2 1–4 | pkemhdiv3 1–4 | pkemhdiv4 1–4 | mat pkemhdiv1:1, pkemhdiv2:1, pkemhdiv3:1, pkemhdiv4:1
+buch: pkbsr 2, 6 | pkbsmdm 5–6 | pkemhdivw 1 | pkemhdiv1 1–6 | pkemhdiv2 1–4 | pkemhdiv3 1–4 | pkemhdiv4 1–4 | kirsd 1–8 | mat pkemhdiv1:1, pkemhdiv2:1, pkemhdiv3:1, pkemhdiv4:1
 werkzeug: rechnen:schriftlich-geteilt, rechnen:rest
 schlagworte: schriftlich dividieren, teilen, Rest, herunterholen, Entbündeln, Schrittweise, Probe, Divisor, Dividend, Quotient
 ---
@@ -50,8 +50,12 @@ Vor dem Rechnen sollte **überschlagen** werden, wie viele Stellen das Ergebnis 
 - Ein Teilergebnis wird nicht aufgeschrieben (7835 : 5 = 157 statt 1567).
 - Schwierigkeiten im Zusammenhang mit der Subtraktion: Manchmal vergessen die Kinder, die Differenz zu notieren, oder berechnen sie falsch. [[mat pkemhdiv4:1]]
 
+### Aus KIRA [[kirsd 3, 7]]
+- Marvin rechnet 2 358 : 3 = 6 186. Auf dem KIRA-Blatt sollen die Kinder den Fehler finden und Marvin einen Tipp geben, wie er den Fehler in Zukunft vermeiden kann.
+
 ### Weitere
 - Der Rest wird größer als der Divisor. [[ohne Beleg]]
+- Marvins Fehler gehört zu dem bei Mahiko beschriebenen Typ „nicht das maximale Vielfache nutzen“: In 23 nimmt er nur 6 · 3 = 18, der Rest 5 ist größer als der Divisor; danach schreibt er das Teilergebnis 18 zweistellig ins Ergebnis. Richtig: 786. [[ohne Beleg]]
 
 ## Für Kinder
 Teile **Stelle für Stelle**, von links nach rechts. Was übrig bleibt, tauschst du in die nächste Stelle um und nimmst es mit zur nächsten Ziffer.
@@ -78,12 +82,40 @@ Passt der Divisor gar nicht hinein, schreibst du eine **0** ins Ergebnis.
 - ★★★ Welche Ziffer fehlt? 7☐2 : 4 = 188 => 752
 - ★★★ 12 246 : 6 => 2 041
 - ★★★ Finde den Fehler: 6 412 : 4 = 163 => Die Null fehlt: 6 412 : 4 = 1 603
+- ★★ 936 : 4 => 234
+- ★★ 25 396 : 7 => 3 628
+- ★★ 21 612 : 6 => 3 602
+- ★★ 22 545 : 5 => 4 509
+- ★★★ 5 472 : 12 => 456
+- ★★★ 13 780 : 20 => 689
+- ★★ 3 120 : 6 => 520
+- ★★ 4 860 : 9 => 540
+- ★★ 1249 Euro sollen gerecht auf 4 Kinder aufgeteilt werden. Wie viel Geld bekommt jedes Kind? => 1 249 : 4 = 312 Rest 1. Jedes Kind bekommt 312 €; teilt man auch den übrigen Euro, sind es 312,25 €.
+- ★★ 5 218 : 8 => 652 Rest 2
+- ★★ 5 301 : 9 => 589
+- ★★ 2 808 : 8 => 351
+- ★★★ Lara hat diese Aufgabe gerechnet: 2 356 : 4 = 589. Erkläre in deinen eigenen Worten, wie Lara gerechnet hat. (Die Wörter in der Sprechblase können dir helfen: wie oft, multiplizieren, dann, herunter holen, subtrahieren, dividieren, danach, schreiben, zuerst) => z. B.: Zuerst schaut sie, wie oft die 4 in die 23 passt: 5-mal. Sie schreibt 5, multipliziert 5 · 4 = 20 und subtrahiert: 23 − 20 = 3. Dann holt sie die 5 herunter: 35. Die 4 passt 8-mal in die 35, 8 · 4 = 32, Rest 3. Danach holt sie die 6 herunter: 36. Die 4 passt 9-mal, 9 · 4 = 36, Rest 0.
+- ★★★ Welchen Fehler hat Marvin gemacht? 2 358 : 3 = 6 186. Kannst du ihm einen Tipp geben, wie er den Fehler in Zukunft vermeiden kann? => In die 23 passt die 3 7-mal, nicht nur 6-mal (Rest 5 ist größer als 3); außerdem darf in jedem Schritt nur eine Ziffer ins Ergebnis. Richtig: 786. Tipp: Prüfe nach jedem Schritt, ob der Rest kleiner als der Divisor ist.
+- ★★★ Entscheide, ob du im Kopf, halbschriftlich oder schriftlich rechnest: 2 424 : 6. Wie hast du die Aufgabe gelöst? Warum hast du dich so entschieden? => 404; z. B. im Kopf: 2 400 : 6 = 400 und 24 : 6 = 4
+- ★★★ Entscheide, ob du im Kopf, halbschriftlich oder schriftlich rechnest: 1 211 : 7. Wie hast du die Aufgabe gelöst? Warum hast du dich so entschieden? => 173; z. B. halbschriftlich: 700 : 7 = 100, 490 : 7 = 70, 21 : 7 = 3
 
 ## Unterrichtsideen
 ### Aus Mahiko [[pkemhdiv1 1–6]] [[pkemhdiv2 3]] [[pkemhdiv4 1]]
 - **Schrittweises und schriftliches Dividieren vergleichen:** Timo rechnet 852 : 3 schrittweise (600 : 3, 240 : 3, 12 : 3), Aiko schriftlich. „Was ist bei Timos und Aikos Rechnung gleich? Was ist verschieden?“ „Wo findest du Timos Rechenschritte in Aikos Rechnung wieder?“ „Was rechnet Aiko statt 600 : 3 = 200? Warum geht das auch?“ Danach 5368 : 4 und 7499 : 6 (mit Rest): Wo ist der Rest in beiden Rechnungen genau wiederzufinden? [[mat pkemhdiv1:1]]
 - **Vielfachenliste:** Für einen ersten Zugang kann es dem Kind helfen, wenn es sich eine Vielfachenliste (z. B. 0 · 7 = 0, 1 · 7 = 7, 2 · 7 = 14, 3 · 7 = 21, …) anfertigt. Zeigt es mit zunehmender Geläufigkeit immer noch häufig Schwierigkeiten mit dem 1 · 1 bzw. 1 : 1, ist das keine Dauerlösung – dann zuerst das 1 · 1 bzw. 1 : 1 wiederholen.
 - **Finde den Fehler:** Kinderrechnungen mit typischen Fehlern untersuchen: „Wo hat sich dieses Kind vertan?“ „Welchen Tipp würdest du ihm geben?“ [[mat pkemhdiv4:1]]
+
+### Aus KIRA: Aufgabenblatt „Schriftliche Division“ [[kirsd 1–8]]
+Das Blatt von KIRA (Kinder rechnen anders, TU Dortmund) liegt in zwei Fassungen vor (S. 1–4 und S. 5–8) – mit denselben Aufgaben in anderer Reihenfolge. Es eignet sich zur Diagnose, weil neben dem Rechnen auch Erklären, Fehlersuche und die Wahl des Rechenwegs verlangt werden:
+- **Aufgabe 1:** Rechne aus. (936 : 4, 25 396 : 7, 21 612 : 6, 22 545 : 5, 5 472 : 12, 13 780 : 20, 3 120 : 6, 4 860 : 9)
+- **Aufgabe 2:** 1249 Euro sollen gerecht auf 4 Kinder aufgeteilt werden. Frage: Wie viel Geld bekommt jedes Kind? Antwort: …
+- **Aufgabe 3:** Rechne aus. (5 218 : 8)
+- **Aufgabe 4:** Lara hat diese Aufgabe gerechnet: 2 356 : 4 = 589. Erkläre in deinen eigenen Worten, wie Lara gerechnet hat. (Die Wörter in der Sprechblase können dir helfen.) Sprechblase: wie oft, multiplizieren, dann, herunter holen, subtrahieren, dividieren, danach, schreiben, zuerst
+- **Aufgabe 5:** Rechne aus. (5 301 : 9, 2 808 : 8)
+- **Aufgabe 6:** Welchen Fehler hat Marvin gemacht? (2 358 : 3 = 6 186) Kannst du ihm einen Tipp geben, wie er den Fehler in Zukunft vermeiden kann?
+- **Aufgabe 7:** Entscheide, ob du im Kopf, halbschriftlich oder schriftlich rechnest. (2 424 : 6, 1 211 : 7) Wie hast du die Aufgabe gelöst? Warum hast du dich so entschieden?
+
+Das Blatt enthält keine Lösungen und keine Hinweise zur Auswertung. Was die Aufgaben prüfen (eigene Zuordnung): Nullen im Ergebnis (21 612 : 6, 22 545 : 5, 3 120 : 6, 4 860 : 9 – vgl. „Nullen im Dividenden und im Ergebnis“), erste Stelle kleiner als der Divisor (2 356 : 4, 5 301 : 9, 2 808 : 8), Rest und Deutung des Rests im Sachkontext (5 218 : 8, 1 249 : 4), zweistellige Divisoren (5 472 : 12, 13 780 : 20), Verständnis des Verfahrens (Lara), Fehlertyp „nicht das maximale Vielfache“ (Marvin) und flexibles Rechnen statt Verfahren um jeden Preis (Aufgabe 7). [[ohne Beleg]]
 
 ### Weitere Ideen
 - **Teilen mit Geld:** 846 € (Scheine und Münzen) auf 3 Personen aufteilen; Hunderter müssen gewechselt werden. [[ohne Beleg]]
