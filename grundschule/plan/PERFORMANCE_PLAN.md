@@ -116,3 +116,17 @@ Strg+Z im vollen Blatt: 0,12 s (gut).
 
   Wasservögel bleibt schwer, weil der Artenbrowser alle 98 Karten (je zwei Bildebenen) auf einmal zeichnet – das löst erst Etappe 4 (nur Sichtbares zeichnen / virtuelles Raster); Etappe 2 spart dort zusätzlich den Editor-Ballast.
 - Hinweis: Wird ein Bild ausgetauscht, danach `python3 tools/vorschau_erzeugen.py` ausführen, sonst bleibt die alte Vorschau stehen.
+
+### Etappe 2 – Themenseiten ohne sofortigen Editor (15. Dez. 2026, umgesetzt)
+- Der Arbeitsblatt-Kern wird auf Themenseiten erst geladen, wenn der Abschnitt „Aufgaben“ (Vorschlagskarten) bis auf 700 px ans Bild herangekommen ist (`ersteSicht()` in app.js; beim Seitenwechsel wird das Warten verworfen). Bis dahin stehen wie bisher die vier Platzhalter da.
+- Gemessen (Themenseite ohne Scrollen, je 3 Läufe, Median, vorher = Stand von Etappe 1):
+
+| Seite | Gerät | Anfragen vorher → nachher | Übertragen | RAM | Ladezeit |
+|---|---|---|---|---|---|
+| Mathe „Zahlen bis 20“ | Desktop | 270 → 33 | 11,7 → 4,0 MB | 565 → 435 MB | 2,0 → 0,9 s |
+| Deutsch „Adjektive“ | Desktop | 263 → 33 | 11,0 → 4,0 MB | 577 → 454 MB | 1,7 → 0,8 s |
+| beide | Handy (Desktop-Ansicht 1280 px) | unverändert (~280–350) | ~14 MB | ~560–640 MB | ~3,3–3,9 s |
+
+- Am Handy bringt das noch nichts: Die Desktop-Ansicht (Viewport 1280 px) ist 2.771 px hoch, die Vorschläge liegen dort schon im Bild und laden den Kern sofort. Das lösen erst Etappe 3 (Kern in Pakete teilen) und das Zeichnen nur sichtbarer Karten.
+- Nicht umgesetzt (nicht nötig): Vorschaukarten einzeln beim Sichtbarwerden zeichnen – eine Themenseite hat nur 5–15 Karten mit ca. 600–1.600 DOM-Knoten, das ist unkritisch.
+

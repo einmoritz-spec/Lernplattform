@@ -359,8 +359,22 @@ const BLATT_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "
 async function blattKern() { await skripteLaden(BLATT_SKRIPTE); await ABSpeicher.init(); await AB.schriftenLaden(); }
 const WUERFEL_IC = '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3.5"/><g style="fill:currentColor;stroke:none"><circle cx="9" cy="9" r="1.4"/><circle cx="15" cy="9" r="1.4"/><circle cx="9" cy="15" r="1.4"/><circle cx="15" cy="15" r="1.4"/></g></svg>';
 const blattTitel = t => { const d = ABSpeicher.aktuell(); if (d && t?.titel && d.name === "Arbeitsblatt" && (d.s?.titel || "Arbeitsblatt") === "Arbeitsblatt") { d.name = t.titel; d.s.titel = t.titel; } };
+/* Wartet, bis ein Element fast im Bild ist (rand px davor). Beim Seitenwechsel wird das Warten verworfen. */
+let sichtBeobachter = null;
+function ersteSicht(el, rand = 700) {
+  return new Promise(ok => {
+    sichtBeobachter ||= new Set();
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); sichtBeobachter.delete(io); ok(); } }, { rootMargin: `${rand}px 0px` });
+    sichtBeobachter.add(io); io.observe(el);
+  });
+}
+const sichtAbbrechen = () => { sichtBeobachter?.forEach(io => io.disconnect()); sichtBeobachter = null; };
+
 async function vorschlaegeZeigen(t, key) {
   const box = $("#vorschlaege"); if (!box) return;
+  /* Den Arbeitsblatt-Kern (ca. 5 MB) erst laden, wenn die Vorschläge fast im Bild sind */
+  await ersteSicht(box);
+  if (!box.isConnected) return;
   try { await blattKern(); } catch (e) { console.error(e); box.remove(); return; }
   if (!box.isConnected) return;
   const doc = ABSpeicher.aktuell();
@@ -1219,7 +1233,7 @@ async function route() {
   document.body.classList.remove("start", "gescrollt");
   $$(".overlay").forEach(o => o.hidden = true);
   window.scrollTo(0, 0);
-  beobachter?.disconnect();
+  beobachter?.disconnect(); sichtAbbrechen();
   window.ABEditor?.weg();
   if (p[0] !== "arbeitsblatt") setzeViewport(VP_PORTAL); // falls das Arbeitsblatt beim Laden verlassen wurde
   const langsam = p[0] !== "arbeitsblatt" ? setTimeout(() => zeigeLader(), 250) : 0;
