@@ -46,27 +46,58 @@ Klimafreundlich essen heißt: reichlich Gemüse, Obst und Getreideprodukte, Gem�
 Zutatenlisten, Nährwerttabelle, Bio-Siegel, Haltungsform-Kennzeichnung, Nutri-Score. Kinder lernen, einfache Angaben zu lesen. **Allergene** müssen gekennzeichnet sein. [[ohne Beleg]]
 
 ### Frühstück aus aller Welt [[lef 6–7]]
-In Deutschland gehört oft Brot zum Frühstück. In Japan gibt es Fisch, Misosuppe, Reis und Gerstentee, in Nordamerika Pfannkuchen mit Ahornsirup, in Großbritannien Spiegelei, Bohnen, Speck und Toast, in der Türkei Feta, Oliven, Sesamring, Tomate und Gurke, in Vietnam Nudelsuppe.
+Das Frühstück ist für unseren Körper wie Energie für eine leere Batterie. Jedes Land hat dafür seine eigenen Speisen. In Deutschland ist das Brot eine typische Stärkung für den Tag.
+- **Japan:** Fisch, Misosuppe, Reis, Gerstentee
+- **Nordamerika:** Pfannkuchen, Ahornsirup, Orangensaft
+- **Großbritannien:** Spiegelei, Bohnen, Speck, Toast, Tee
+- **Türkei:** Feta, Oliven, Sesamring, Tomate, Gurke, Tee
+- **Vietnam:** Nudelsuppe, zum Beispiel mit Tofu, kein Getränk
 
 ### Schmecken [[lef 7]]
-Die Zunge nimmt auf ihrer ganzen Fläche alle Geschmacksrichtungen wahr, nur unterschiedlich stark. Kleine Kinder haben mehr Geschmacksknospen als Erwachsene und schmecken Bitteres und Saures intensiver – deshalb lehnen sie es oft ab. Mit dem Alter trauen sich viele, Neues zu probieren.
+Die Zunge kann grundsätzlich auf ihrer ganzen Fläche alle Geschmacksrichtungen wahrnehmen, allerdings mehr oder weniger intensiv. Derzeit wird auch diskutiert bzw. erforscht, ob „Fett“ eine Geschmacksrichtung ist. Kleinkinder verweigern oft Lebensmittel oder Speisen, die leicht bitter oder sauer sind. Dies liegt unter anderem daran, dass sie deutlich mehr Geschmacksknospen haben als Erwachsene und somit Geschmäcker intensiver wahrnehmen. Wenn Kinder älter werden, nehmen die Geschmacksknospen ab. Viele trauen sich dann, Neues zu probieren, so verändert sich unser Geschmack.
 
 ### Woher kommen die Gewürze? [[lef 26–27]]
-Vanille stammt aus Mittelamerika, Chili aus Mexiko oder Südamerika, Pfeffer aus den Regenwäldern Asiens, Zimt aus China, Sri Lanka und Südostasien, Knoblauch aus Asien, Basilikum aus Indien oder Ägypten, Petersilie aus dem östlichen Mittelmeerraum.
+Sie geben unseren Speisen und Getränken erst die richtige Würze, das besagt schon ihr Name: Gewürze. Die meisten kamen aus fernen Ländern nach Deutschland. Wo einige Gewürze vermutlich ursprünglich herstammen:
+- **Vanille:** tropisches Mittelamerika
+- **Chili:** Mexiko oder Südamerika
+- **Basilikum:** Indien oder Ägypten
+- **Pfeffer:** Asien (Regenwälder)
+- **Zimt:** tropische Gegenden Chinas, Sri Lanka, Malaiischer Archipel
+- **Knoblauch:** Asien
+- **Petersilie:** östlicher Mittelmeerraum
 
-### Was steckt in Getränken? [[lef 40]]
-Mindest-Fruchtanteil: Fruchtsaft 100 %, Fruchtnektar 25 %, Fruchtsaftgetränk 6 %, Limonade 0 %. Energydrinks enthalten viel Koffein; Kinder bekommen davon leicht Konzentrations- und Schlafprobleme. [[lef 39]]
+### Was steckt in Getränken? [[lef 39–41]]
+In Getränken sind Früchte zum Beispiel als Fruchtmark enthalten. Das ist eine Art Fruchtpüree. So viel Fruchtanteil ist mindestens in: Limonade 0 %, Fruchtsaftgetränk 6 %, Fruchtnektar 25 %, Fruchtsaft 100 %.
+
+Übrigens: Wenn „100 Prozent Frucht“ auf der Packung steht, ist auch nur der Saft von Früchten enthalten. Allerdings ist der Saft deshalb nicht zuckerfrei. Es wurde dann zwar kein Zucker zugesetzt, aber der natürliche (Frucht-)Zuckergehalt des Obstes kann ebenfalls hoch sein. Also in Maßen genießen! Am besten mischt man den Saft mit Wasser zur Schorle. Wenn Kinder und Jugendliche regelmäßig zu viel Koffein trinken, können sie Konzentrationsschwierigkeiten und Schlafprobleme bekommen.
+
+In Milchschokolade steckt nicht die flüssige Milch, die wir trinken, sondern ein Pulver, das aus Milch gemacht wird. Die Fibel zeigt für eine Tafel (100 g): 14 g Milchpulver (entspricht 0,2 l Milch), 25 g Kakaotrockenmasse, 25 g Fette aus Teilen der Kakaobohne und Milch und 12 Zuckerwürfel (je 3 g).
 
 ### Salz und Knabbereien [[lef 62–63]]
-Mehr als einen gestrichenen Teelöffel Salz (6 g) am Tag sollte man nicht essen. Salz steckt auch in Brot, Wurst und Käse. Meerwasser kann der Mensch nicht trinken; Möwen dagegen scheiden Salz über Drüsen am Schnabel aus.
+Aus Meeren und in Bergwerken gewinnen wir Salz. Pro Tag sollten wir nicht mehr als einen gestrichenen Teelöffel (6 g) davon essen. Das kommt schnell zusammen. Salz steckt in vielen verarbeiteten Lebensmitteln wie Brot, Fleisch und Käse.
 
-### Haltbar und sicher [[lef 45]] [[lef 47]] [[lef 49]]
-„Mindestens haltbar bis“ heißt nicht „sofort wegwerfen“: Was gut aussieht, riecht und schmeckt, ist meist noch gut. Bei „zu verbrauchen bis“ (rohes Fleisch, Fisch) danach nicht mehr essen. Schimmel breitet sich oft unsichtbar aus – verschimmelte Lebensmittel ganz wegwerfen; nur bei Hartkäse darf eine kleine Stelle großzügig herausgeschnitten werden. Kälte bremst Bakterien.
+Umgeben von Wasser verdursten Schiffbrüchige auf dem Ozean. Denn Salzwasser können Menschen nicht trinken. Möwen hingegen stillen ihren Durst mit Meerwasser. Die Natur hat ihnen eine innere Entsalzungsanlage gegeben, die Salzdrüsen. Zu viel Salz ist also ungesund für Menschen. Wenn wir sehr salzig essen, bekommen wir großen Durst.
+
+### Haltbar und sicher [[lef 45, 47, 49]]
+Ob man ein hart gekochtes Ei noch essen kann, zeigt der Sinnestest: Was gut aussieht, riecht und schmeckt, ist meist noch gut. Das gilt auch für andere Lebensmittel. Sogar wenn „mindestens haltbar bis“ mit einem Datum auf der Packung steht und dieses Datum überschritten ist. Nur wenn „verbrauchen bis“ draufsteht – meistens bei rohem Fleisch oder Fisch –, sollte man es nach dem Datum wegwerfen. Wer es isst, kann krank werden.
+
+Schimmel kann sich unsichtbar im ganzen Lebensmittel ausbreiten. Deshalb müssen wir verschimmelte Lebensmittel leider ganz wegwerfen, am besten in die Bio-Tonne. Bei Hartkäsesorten wie Parmesan kann die befallene Stelle bei leichtem Schimmelbefall auf der Oberfläche großzügig herausgeschnitten werden. Bakterien können sich bei Kälte nicht oder nur langsam vermehren, deshalb bleibt gefrorenes Essen länger haltbar.
+
+Auf der Packung steht genau „zu verbrauchen bis“ (Verbrauchsdatum). [[ohne Beleg]]
 
 Mehr dazu, warum Lebensmittel im Müll landen und wie man sie lagert: [Lebensmittel wertschätzen](#/thema/sachunterricht/lebensmittel-wertschaetzen).
 
-### Pflanzenbetont essen [[lef 55]] [[lef 57]]
-Für Gesundheit und Planet: mehr Pflanzen, weniger tierische Produkte, regional und saisonal. Eiweiß liefern auch Hülsenfrüchte, Getreide wie Dinkel, Hafer und Hirse, Nüsse und Saaten.
+### Pflanzenbetont essen [[lef 51, 55, 57]]
+Wie schaffen wir es, die Erde und auch die vielen Menschen auf ihr gesund zu halten? Ein Weg ist vor allem eine nachhaltige und gesunde Ernährungsweise. Also mehr Pflanzen und weniger tierische Produkte essen, vor allem aus der Region und passend zur Jahreszeit.
+
+Für eine pflanzenbetonte ausgewogene Ernährung, bei der nur wenig oder gar keine tierischen Produkte verzehrt werden, eignen sich vor allem unverarbeitete oder wenig verarbeitete pflanzliche Proteinquellen. Dazu gehören Hülsenfrüchte wie Bohnen. Ebenso Getreidearten wie Dinkel, Hafer und Hirse. Auch Nüsse – Walnüsse, Haselnüsse, Mandeln und Cashews – und Saaten wie Kürbiskerne, Leinsamen oder Sonnenblumenkerne zählen hierzu. Darüber hinaus liefern uns auch Pilze, Kartoffeln und Gemüsesorten wie Spinat, Rosenkohl oder Brokkoli Eiweiß.
+
+Vegetarische und vegane Ersatzprodukte wie Veggie-Burger und -Würste, Aufschnitt oder Pflanzendrinks werden oft auch alternative Proteinquellen genannt, weil sie ein tierisches Produkt ersetzen wollen. Aber wie bei anderen stark verarbeiteten Fertigprodukten auch, ist die Nährstoffzusammensetzung nicht immer optimal. Wichtig ist daher ein Blick auf die Nährwertangaben, damit diese wichtigen Nährstoffe nicht zu kurz kommen und man zudem nicht zu viel Energie (Kalorien), Zucker, Fette und Salz zu sich nimmt.
+
+Heute weiß die Forschung jedoch: Fit bleibt man durch eine ausgewogene Ernährung mit überwiegend pflanzlichen Produkten: einer Mischung aus viel frischem Gemüse sowie Obst, Hülsenfrüchten, Vollkorngetreide und Milchprodukten.
+
+### Zucker [[lef 59]]
+Die Lust auf Süßes ist uns angeboren. Denn Süßes ist in der Natur nur selten giftig, mitunter auch gesund und meistens energiereich – bestes Beispiel ist die Muttermilch. Zucker gibt uns viel Energie. Allerdings kann zu viel Zucker krank machen und zu schlechten Zähnen führen. Besonders bei süßen Getränken kann man leicht zu viel Zucker aufnehmen, weil sie kaum satt machen. Zum Glück kann man über die Nährwerttabelle herausfinden, wie viel Zucker ein Lebensmittel enthält.
 
 ### So gelingt Ernährungsbildung [[sas 6–7]] [[mwt 3]] [[mfj 5]]
 - **An Esserfahrungen anknüpfen** und gemeinsam Neues probieren: Was kennt ihr? Was mögt ihr? Was esst ihr zu Hause? Nur was Kinder kennen, können sie mögen lernen.
@@ -103,8 +134,8 @@ bild: sachunterricht/ernaehrung/brot.webp
 gruppe: Lebensmittel
 Geschmack: mild (Weißbrot) bis aromatisch (Vollkornbrot)
 Man braucht dafür: Mehl, Wasser, Salz, Sauerteig oder Hefe
-Aufbewahren: süße Backwaren in der Papiertüte, Saftiges im Brotkasten
-Text: In Deutschland gibt es über 300 Brotsorten. Vollkornbrot macht besonders lange satt.
+Aufbewahren: Süße Backwaren in der Papiertüte, Saftiges im Brotkasten
+Text: Nirgendwo sonst gibt es über 300 Brotsorten und 1.200 Backwaren. In Deutschland sind die meisten Brote aus Weizen und Roggen. Keine andere Sorte macht so fit und so lange satt wie Vollkornbrot.
 :::
 
 :::steckbrief Müsli [[lef 10–11]]
@@ -113,18 +144,18 @@ bild: sachunterricht/ernaehrung/muesli.webp
 gruppe: Lebensmittel
 Geschmack: mild und leicht süß
 Man braucht dafür: z. B. Haferflocken, getrocknete Früchte, Nüsse
-Aufbewahren: kühl, trocken und dunkel
-Text: „Muesli“ heißt auf Schweizerisch „kleines Mus“. Vollkornmüsli macht fitter als Cornflakes.
+Aufbewahren: kühl, trocken und dunkel in der Speisekammer
+Text: Müsli kann man nach Belieben zusammenstellen. Tatsächlich gibt uns Müsli nach dem Aufstehen schnell Energie für den Tag.
 :::
 
 :::steckbrief Nudel [[lef 12–13]]
 Art: Die
 bild: sachunterricht/ernaehrung/nudeln.webp
 gruppe: Lebensmittel
-Geschmack: je nach Getreide und Soße
-Man braucht dafür: Getreide und Wasser, manchmal Eier
-Aufbewahren: getrocknet in Dosen
-Text: Die ersten Nudeln wurden in China gekocht. Spaghetti heißt „kleine Bindfäden“, Penne „Federn“.
+Geschmack: je nach Getreide und je nach Soße immer anders
+Man braucht dazu: Getreide und Wasser, manchmal auch Eier
+Aufbewahren: trocken, in Dosen (getrocknete Nudeln)
+Text: Nudeln gibt es in vielen verschiedenen Formen und aus unterschiedlichen Getreiden z. B. als Weizennudeln oder Vollkorndinkelnudeln. Die ersten Nudeln wurden übrigens nicht in Italien, sondern in China gekocht.
 :::
 
 :::steckbrief Wasser [[lef 36–37]]
@@ -132,19 +163,20 @@ Art: Das
 bild: sachunterricht/ernaehrung/wasser.webp
 gruppe: Getränke
 Geschmack: neutral, erfrischend
-Herkunft: aus der Tiefe der Erde, aus Seen und Flüssen
-Aufbewahren: Flaschen dunkel, kühl und trocken
-Text: Kinder von 4 bis 12 Jahren brauchen etwa einen Liter Getränke am Tag. Leitungswasser ist bei uns meist trinkbar.
+Das wird daraus: Mineralwasser, Limonade, Tee, Saftschorle
+Herkunft: aus den Tiefen der Erde, aus Seen und Flüssen
+Aufbewahren: Flaschen dunkel, kühl und trocken lagern
+Text: Fit bleiben Kinder zwischen vier und zwölf Jahren mit etwa einem Liter Flüssigkeit über Getränke am Tag. Leitungswasser enthält Mineralstoffe. Im Mineralwasser stecken in der Regel noch mehr davon.
 :::
 
 :::steckbrief Saft [[lef 38–39]]
 Art: Der
 bild: sachunterricht/ernaehrung/saft.webp
 gruppe: Getränke
-Geschmack: fruchtig, süß oder sauer
-Man braucht dafür: Obst oder Gemüse
-Aufbewahren: kühl, geöffnet im Kühlschrank
-Text: Auch „100 % Frucht“ enthält viel Fruchtzucker; als Schorle mit Wasser trinken.
+Geschmack: fruchtig, süß, sauer (je nach Sorte)
+Man braucht dafür: Gemüse oder Obst
+Aufbewahren: an einem kühlen Ort, geöffnet im Kühlschrank
+Text: Besonders erfrischend schmeckt ein Fruchtsaft, wenn man ihn mit Wasser mischt. Zudem enthalten Saftschorlen auch weniger Zucker.
 :::
 
 :::steckbrief Milch [[lef 42–43]]
@@ -154,16 +186,17 @@ gruppe: Tierische Lebensmittel
 Geschmack: leicht süß
 Das wird daraus: Quark, Butter, Pudding, Joghurt, Buttermilch
 Aufbewahren: in der Kühlschranktür
-Text: In der Molkerei wird Milch erhitzt, damit Keime absterben. Viel Kalzium macht Knochen und Zähne stark.
+Text: Nach dem Melken kommt die Milch in die Molkerei. Sie wird geschleudert und erhitzt. Dies dient dazu, Keime und Bakterien abzutöten, die die Milch schneller verderben lassen und uns Menschen krank machen können.
 :::
 
 :::steckbrief Käse [[lef 44–45]]
 Art: Der
 bild: sachunterricht/ernaehrung/kaese.webp
 gruppe: Tierische Lebensmittel
-Geschmack: mild (Frischkäse) bis würzig (Gorgonzola)
+Geschmack: mild (wie Frischkäse) oder würzig (wie Gorgonzola)
+Das wird daraus: Kartoffel-Käse-Gratin, Käsesoße, Käsespätzle
 Aufbewahren: im zweiten Kühlschrankfach von oben
-Text: Weltweit gibt es etwa 4.000 Sorten. Die Löcher entstehen durch Gas der Milchsäurebakterien.
+Text: Etwa 4.000 Käsesorten gibt es weltweit. Im Durchschnitt isst jeder Mensch in Deutschland mehr als 25 Kilogramm Käse im Jahr.
 :::
 
 :::steckbrief Ei [[lef 46–47]]
@@ -171,69 +204,72 @@ Art: Das
 bild: sachunterricht/ernaehrung/ei.webp
 gruppe: Tierische Lebensmittel
 Geschmack: sehr mild (Eiweiß), leicht aromatisch (Eigelb)
-Das wird daraus: Spiegelei, Eiersalat, Pfannkuchen
+Das wird daraus: Spiegelei, Eiersalat, Eierkuchen (Pfannkuchen)
 Aufbewahren: in der Kühlschranktür
-Text: Schwimmtest: Ein frisches Ei bleibt im Wasserglas am Boden. Hennen mit weißen Ohrscheiben legen meist weiße Eier.
+Text: Im Ei ist etwas Luft. Sie dehnt sich bei Hitze aus. Daher platzt die Schale beim Kochen manchmal. Hennen mit weißen Ohrscheiben (erkennbar hinter den Ohrläppchen) legen meist weiße Eier, die mit roten Scheiben braune.
 :::
 
 :::steckbrief Fischstäbchen [[lef 48–49]]
 Art: Das
 bild: sachunterricht/ernaehrung/alaska-seelachs.webp, sachunterricht/ernaehrung/fischstaebchen.webp
 gruppe: Tierische Lebensmittel
-Geschmack: knusprig, salzig, mild nach Fisch
-Man braucht dafür: Fisch, Paniermehl, Ei, Öl, Salz
+Geschmack: knusprig und salzig, milder Fischgeschmack
+Man braucht dazu: Fisch, Paniermehl, Ei, Öl, Salz
 Aufbewahren: im Tiefkühlfach bei −18 °C
-Text: Meist aus Alaska-Seelachs, noch auf dem Schiff tiefgefroren. Fisch liefert Eiweiß und Omega-3-Fettsäuren.
+Text: Fischstäbchen werden meist aus dem Meeresfisch Alaska-Seelachs gemacht. Das Fischfleisch wird noch auf dem Meer tiefgekühlt. In Deutschland waren die ersten Tiefkühl-Produkte Spinat – und Fischstäbchen.
 :::
 
 :::steckbrief Hähnchen [[lef 50–51]]
 Art: Das
 bild: sachunterricht/ernaehrung/huhn.webp, sachunterricht/ernaehrung/haehnchen.webp
 gruppe: Tierische Lebensmittel
-Geschmack: würzig (Haut), mild (Fleisch)
+Geschmack: würzig (Haut) und mild (Fleisch)
 Das wird daraus: Hühnersuppe, Frikassee, Hühnerschnitzel
-Aufbewahren: im Kühlschrank über dem Gemüsefach
-Text: Fleisch liefert Eisen, Zink und Vitamin B12; fit bleibt man aber mit überwiegend pflanzlichen Lebensmitteln.
+Aufbewahren: auf der Platte über dem Gemüsefach im Kühlschrank
+Text: Fleisch und Wurst können uns mit lebenswichtigen Nährstoffen versorgen: Das darin enthaltene Vitamin B12 und Eisen brauchen wir zum Beispiel für die Blutbildung, Zink für die Wundheilung.
 :::
 
 :::steckbrief Wurst [[lef 52–53]]
 Art: Die
 bild: sachunterricht/ernaehrung/wurst.webp, sachunterricht/ernaehrung/salami.webp
 gruppe: Tierische Lebensmittel
-Geschmack: mild (Fleischwurst) bis würzig (Salami)
-Man braucht dafür: Fleisch, Gewürze, Pelle
+Geschmack: mild (wie Fleischwurst) oder würzig (wie Salami)
+Man braucht dazu: Fleisch, Gewürze, Pelle (Tierdarm, Kunststoff)
 Aufbewahren: im Kühlschrank ganz unten auf der Glasplatte
-Text: In Deutschland gibt es etwa 1.500 Wurstsorten. Wurst enthält oft viel Fett und Salz.
+Text: Ungefähr 1.500 Sorten Wurst gibt es in Deutschland. Das Ergebnis ist eine Delikatesse, die oft reichlich Fett und Salz enthält. Daher sollte sie nur in Maßen verzehrt werden.
 :::
 
 :::steckbrief Nüsse und Saaten [[lef 54–55]]
 Art: 
 bild: sachunterricht/ernaehrung/walnuss.webp, sachunterricht/ernaehrung/mandeln.webp
 gruppe: Pflanzliche Eiweißquellen
-Geschmack: leicht süß, mehlig bis nussig
-Wächst: an Büschen und Bäumen oder auf dem Feld
-Das wird daraus: Müsli, Nussmus, Kerne im Salat
-Aufbewahren: in Dosen oder Gläsern
-Text: Walnüsse, Haselnüsse, Mandeln, Cashews, Kürbiskerne und Leinsamen liefern Eiweiß.
+Geschmack: von leicht süß über mehlig zu nussig
+Wächst: je nach Art auf Büschen und Bäumen oder auf dem Feld
+Reif und lecker: je nach Art zwischen Juli bis Oktober
+Das wird daraus: Müsli, Nussmus, Kerne und Nüsse im Salat
+Aufbewahren: in Dosen oder Gläsern in der Speisekammer
+Text: Auch Nüsse – Walnüsse, Haselnüsse, Mandeln und Cashews – und Saaten wie Kürbiskerne, Leinsamen oder Sonnenblumenkerne zählen zu den pflanzlichen Proteinquellen.
 :::
 
 :::steckbrief Hülsenfrüchte, Tofu und Pilze [[lef 56–57]]
 Art: 
 bild: sachunterricht/ernaehrung/huelsenfruechte-tofu.webp
 gruppe: Pflanzliche Eiweißquellen
-Wächst: auf dem Feld, Pilze im Wald
+Geschmack: von leicht süß über mehlig bis zu nussig
+Wächst: auf dem Feld und (Pilze) im Wald
+Reif und lecker: zwischen Juni und September/Oktober
 Das wird daraus: Hummus, Linseneintopf, vegetarische Bratlinge
-Aufbewahren: getrocknet in Dosen, frisch im Kühlschrank
-Text: Bohnen, Linsen, Erbsen und Tofu sind gute Eiweißquellen. Bei Ersatzprodukten lohnt ein Blick auf Zucker, Fett und Salz.
+Aufbewahren: getrocknet in Dosen, frisch im Kühlschrank oder auf Vorrat im Tiefkühlschrank
+Text: Burger oder Würstchen ohne Fleisch gibt es inzwischen fast überall. Sie sehen aus und schmecken oft wie das tierische Original. Aber ein Blick auf die Zutaten und die Nährwerte ist hilfreich, um zu sehen, was drin ist.
 :::
 
 :::steckbrief Zucker [[lef 58–59]]
 Art: Der
 bild: sachunterricht/ernaehrung/zucker.webp
 gruppe: Süßes und Salziges
-Gemacht aus: Zuckerrohr, Zuckerrübe, Stärke
-Andere Namen: Wörter auf -ose oder -sirup (Glukose, Fruktose, Maissirup), Maltodextrin
-Text: Vor 150 Jahren aß man 8 g Zucker am Tag, heute Männer etwa 78 g, Frauen etwa 61 g. Auch Honig und Sirup sind Zucker.
+Gemacht aus: Zuckerrohr, Zuckerrübe, Stärke (industrieller Sirup)
+So nennt man ihn auch: Bezeichnungen, die auf -ose oder -sirup enden (Fruktose, Laktose, Glukose, Maissirup, Invertzuckersirup), Maltodextrin
+Text: Vor 150 Jahren lag der Konsum noch bei acht Gramm pro Person und Tag. Heutzutage nehmen Männer täglich etwa 78 Gramm, Frauen etwa 61 Gramm Zucker zu sich. Agavendicksaft, Honig oder Ahornsirup werden gerne als Alternative zum Süßen verwendet. Aber Vorsicht: Auch sie enthalten Zucker und viel Energie.
 :::
 
 ## Typische Fehler

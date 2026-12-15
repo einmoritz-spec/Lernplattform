@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Getreidearten, Getreideprodukte, Vollkorn, Haferflocken selbst machen, Brot mit allen Sinnen testen.
 lehrplan: lsa-s12-koerper, lsa-s34-mensch, lsa-s34-konsum, he-s-natur, th15-s-2, th15-s-6, pr-ges, pr-nawi-tb4
 bild: sachunterricht/getreide-brot.svg
-buch: mgt 2–7 | sas 16–19 | fdk 4, 6
+buch: mgt 2–7 | sas 16–19 | fdk 4, 6 | laf 6, 14–15 | lef 9–13
 schlagworte: Getreide, Weizen, Roggen, Gerste, Hafer, Mais, Reis, Hirse, Dinkel, Vollkorn, Auszugsmehl, Mehltype, Keimling, Mehlkörper, Schale, Brot, Brötchen, Haferflocken, Nudeln, Couscous, Bulgur, Graupen, Müsli, Bäckerei, Mühle
 ---
 ## Sachinfo
@@ -30,6 +30,20 @@ Wer sein Müsli selbst aus Vollkornflocken, Obst und Joghurt mischt, hat die Zuc
 
 ### Getreide weltweit [[mgt 4]]
 Welche Getreideprodukte sind typisch für welchen Kontinent? In verschiedenen Kulturen haben sich unterschiedliche Essgewohnheiten entwickelt, weil das jeweilige Getreide dort gut wächst und verfügbar ist.
+
+### Getreide auf dem Feld [[laf 6, 14]]
+Auf mehr als der Hälfte der Äcker in Deutschland wird Getreide angebaut. Kleine Körner – große Vielfalt: Neben Hartweizen, Roggen und Hafer erleben auch die „Urgetreide“ wie Dinkel und Einkorn ihr Comeback in deutschen Küchen. Steckbriefe zu Weichweizen, Gerste, Mais, Dinkel, Roggen, Hafer, Einkorn und Hartweizen stehen im Thema [Landwirtschaft und Bauernhof](#/thema/sachunterricht/landwirtschaft).
+
+### Brotvielfalt in Deutschland [[laf 15]] [[lef 9]]
+Rund 300 Brotsorten und mehr als 3.000 verschiedene Brotspezialitäten gibt es in Deutschland – eine weltweit einmalige Vielfalt, die von der deutschen UNESCO-Kommission zum immateriellen Kulturerbe in Deutschland erklärt wurde. Ein Grund für das reichhaltige Angebot: der Roggen. Er wächst auf den hiesigen Böden und im kühleren Klima besser als etwa in Südeuropa und wurde so zum zweiten Brotgetreide neben dem Weizen. Die Mischung dieser beiden Getreidearten ist typisch für deutsche Brotsorten. Neben nahezu reinen Roggen- und Weizenbroten gibt es auch Rezepte mit unterschiedlichen Mischungsverhältnissen, Vollkornbrote aus Mehl vom ganzen Korn und Spezialbrote mit besonderen Zutaten – von Haferflocken über Sesam bis Buttermilch oder Zwiebeln.
+
+Die Geschichte dieser Vielfalt beginnt im Mittelalter: Wo heute Deutschland ist, gab es damals viele Herzogtümer und freie Städte. Überall schufen Bäckerinnen und Bäcker eigene Brotsorten. Als Deutschland später ein geeintes Land wurde, blieben sie erfinderisch. Denn jede Backstube wollte mit neuen Sorten die Konkurrenz übertreffen.
+
+### Geschichten rund um Brot, Müsli und Nudeln [[lef 9, 11, 13]]
+- **Pausenbrot:** Ein Sandwich besteht aus zwei Toastscheiben, zwischen denen Belag liegt. Eine Geschichte besagt, dass der englische Lord Sandwich gerade Karten spielte, als ihm der Magen knurrte. Aussetzen und essen kam nicht in Frage. Also rief der Lord dem Kellner zu, er solle ihm zwei Brotscheiben mit Belag dazwischen bringen. So konnte er mit der einen Hand spielen, mit der anderen essen – das Sandwich war erfunden, ein Vorläufer unserer Pausenbrote.
+- **Müsli:** Das Müsli ist keine moderne Erfindung: Schon vor über 2.000 Jahren aßen Menschen im antiken Griechenland morgens Brei aus Gerstenschrot. Das in Deutschland bekannte Müsli mit Nüssen und Früchten hat seinen Ursprung in der Schweiz: Müsli kommt vom schweizerischen „Muesli“, und das heißt „kleines Mus“. Cornflakes werden in Milch schneller weich und machen nicht so fit wie ein Vollkornmüsli. In ihnen steckt nur das Innere der Körner ohne die guten Stoffe der Schale.
+- **Nudeln:** Frische Nudeln sind lecker, aber aufwändig herzustellen. Sie müssen im Kühlschrank aufbewahrt und bald gegessen werden. Die ersten Nudeln wurden übrigens nicht in Italien, sondern in China gekocht. Es gibt asiatische Nudeln, die aus gemahlenem Reis gemacht sind.
+- **Küchenitalienisch:** Die meisten Nudelgerichte in Deutschland kommen ursprünglich aus Italien. Deshalb sind viele Nudelwörter auch italienisch. Der Name der langen, dünnen Spaghetti bedeutet „kleine Bindfäden“. Die kurzen, schräg abgeschnittenen Penne heißen übersetzt „Federn“, weil sie an angespitzte Schreibfedern aus alten Zeiten erinnern sollen. Tagliatelle sind Bandnudeln, ihr Name bedeutet „die Geschnittenen“, weil die Bänder aus dem Teig geschnitten werden. Und wenn Nudeln gekocht, aber noch nicht zu weich sind, sagen Köchinnen und Köche, sie sind „al dente“, das heißt „bissfest“.
 
 ## Typische Fehler
 - „Dunkles Brot ist Vollkornbrot.“ – Malz und andere Zutaten färben Brot dunkel; die Zutatenliste zeigt, ob es Vollkorn ist. [[mgt 5]]

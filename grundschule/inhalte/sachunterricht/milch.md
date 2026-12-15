@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Vielfalt der Milchprodukte, Weg der Milch von der Weide in den Kühlschrank, Quark und Butter selbst machen, Zucker in Milchprodukten, Kakao, Werbung.
 lehrplan: lsa-s12-koerper, lsa-s34-mensch, lsa-s34-konsum, he-s-natur, th15-s-2, pr-ges, pr-nawi-tb4
 bild: sachunterricht/milch.svg
-buch: mfj 4–39 | sas 20–21
+buch: mfj 4–39 | sas 20–21 | laf 34–35 | lef 42–45
 schlagworte: Milch, Milchprodukte, Joghurt, Quark, Käse, Butter, Buttermilch, Molke, Sahne, Kuh, Molkerei, Frischmilch, H-Milch, ESL-Milch, Rohmilch, pasteurisieren, homogenisieren, Laktose, Milchzucker, Milcheiweiß, Kakao, Schulmilch, Kühlschrank, MHD, Nudging, Werbung
 ---
 ## Sachinfo
@@ -66,6 +66,22 @@ Kindermilchprodukte locken mit bunten Verpackungen, lustigen Namen, besonderen F
 ### Hygiene beim Zubereiten [[mfj 35]]
 Vorher gründlich Hände waschen, sauber arbeiten, Milchprodukte gut kühlen (mitgebrachte Produkte zu Schulbeginn einsammeln und kühl stellen), ungewaschenes und gewaschenes Obst und Gemüse trennen. **Keine frische Kiwi, Ananas oder Papaya** in Milchspeisen: Ihre Enzyme spalten Milcheiweiß, die Speise wird bitter. Sicher schneiden mit dem Krallengriff.
 
+### Die Milchkuh [[laf 34–35]]
+Die „Deutsche Holstein Schwarzbunt“ ist mit rund 4,3 Millionen Tieren das häufigste Rind in Deutschland und wird zur Milcherzeugung genutzt. Rinder sind Herdentiere, die sich gerne viel bewegen und auf der Weide selbst ihr Futter suchen. In Deutschland werden die Rinder überwiegend im Laufstall oder auf der Weide gehalten, hier können sich die Tiere frei bewegen.
+
+Das Magensystem des Rindes besteht aus drei Vormägen (Pansen, Netzmagen, Blättermagen) und dem eigentlichen Magen (Drüsenmagen). Bevor das Futter verdaut wird, kauen es die Rinder ein zweites Mal, man nennt das Wiederkäuen. Im Pansen befinden sich viele Mikroorganismen, die für den Menschen unverdauliche Pflanzenbestandteile aus Gras, Heu oder Silage abbauen können. Mehr zu Rindern und Rinderrassen: [Landwirtschaft und Bauernhof](#/thema/sachunterricht/landwirtschaft).
+
+### Milch, Käse und Joghurt in der Leckerfibel [[lef 42–45]]
+Nach dem Melken kommt die Milch in die Molkerei. Sie wird geschleudert und erhitzt. Dies dient dazu, Keime und Bakterien abzutöten, die die Milch schneller verderben lassen und uns Menschen krank machen können.
+
+Als die Steinzeitmenschen anfingen, Getreide anzubauen und Tiere zu halten, war das Essen sehr knapp. Deshalb tranken sie von der Milch, mit der die Kühe ihre Kälbchen fütterten. Doch die meisten bekamen davon Bauchschmerzen. Denn ihr Körper vertrug den Zucker in der Milch, die Laktose, nicht. Nur ein paar konnten sie richtig verdauen, weil sich der Bauplan ihres Körpers ein bisschen von denen der anderen unterschied. Diese Menschen hatten bessere Chancen, Hungerzeiten zu überleben. Noch heute bereitet Laktose manchen Menschen Bauchschmerzen. Inzwischen haben Forscherinnen und Forscher für sie laktosefreie Milch entwickelt.
+
+Erwachsene sagen oft, dass Bio-Milch von glücklichen Tieren stammt. Doch was meinen sie damit genau? Es ist unter anderem vorgeschrieben, dass Kühe von Bio-Höfen zum Beispiel mehr Platz im Stall als auf anderen Bauernhöfen und auch mehr Auslauf auf der Weide haben. Außerdem erhalten Tiere auf Bio-Bauernhöfen möglichst Futter zu fressen, das auf dem Hof selbst besonders umweltfreundlich angebaut wurde. Ob die Tiere so auch wirklich glücklicher sind? Das können wir nur vermuten.
+
+Manche Erwachsene nennen kleine Kinder scherzhaft „Dreikäsehoch“. Damit machen die Großen den Kleinen eigentlich ein Kompliment. Denn Käse ist ein wertvolles Lebensmittel: Das enthaltene Kalzium sorgt für stabile Knochen und Zähne, sein Milcheiweiß stärkt die Muskeln. Joghurt wird wie Käse aus Milch gemacht: Wenn die Milchsäurebakterien sie andicken, wird sie leicht säuerlich, wie Naturjoghurt eben. Etwa 4.000 Käsesorten gibt es weltweit.
+
+Die Fibel erklärt die Löcher im Käse mit Gas der Milchsäurebakterien. Bei Käse wie Emmentaler bilden aber Propionsäurebakterien das Gas (Kohlenstoffdioxid). [[ohne Beleg]]
+
 ### Milch weltweit [[mfj 4]]
 Milch und Milchprodukte gibt es überall, aber verschieden: In einem Dorf in Nigeria wurde Kuh- und Ziegenmilch gemischt und dick gelegt (ähnlich wie Joghurt) gegessen; in Sri Lanka gibt es Milchbreie, Pfannkuchen mit Milch oder herzhaften Milchreis, und übrige Milch wird mit Zitronensaft zu „Quark“ dick gelegt. Kinder können hier viel voneinander lernen.
 
@@ -97,7 +113,9 @@ In zwei flache Schalen je 2 Esslöffel Milch geben. In Schale 1 zwei Tropfen Zit
 ### Aus Milch wird Quark [[mat mfj:26]]
 200 ml Milch ins Glas, 4 Esslöffel Zitronensaft dazu, rühren, bis Flocken entstehen, 5 Minuten warten, durch einen Kaffee- oder Teefilter gießen (dauert etwa 25 Minuten). Im Filter bleibt Quark, durchgelaufen ist die Molke. Quark verfeinern (zum Beispiel Piratenbrot), Molke nicht wegschütten, sondern pur kosten oder mit Saft mischen. [[mfj 26–27]]
 
-### Butter selber machen [[mat mfj:33]]
+### Butter selber machen [[mat mfj:33]] [[lef 43]]
+Auch Butter und Schlagsahne werden aus Milch gemacht. Butter kann man ganz einfach selbst herstellen, indem man flüssige Sahne mit einem Rührgerät lange kräftig schlägt.
+
 100 ml Sahne (30 %) in ein Schraubglas, fest zuschrauben und etwa 10 Minuten kräftig schütteln, bis sich Klümpchen bilden; abgießen, Butter kühl stellen, Buttermilch probieren. Variante: Die Hälfte der Klasse schüttelt, die andere rührt mit dem Handrührgerät; Kräuter einschütteln für Kräuterbutter. [[mfj 37]]
 
 ### Was heißt homogenisieren? [[mat mfj:11]]

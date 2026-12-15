@@ -5,6 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Berufe entdecken, Werkzeuge kennen, Erwerbsarbeit, Ehrenamt und Arbeitsteilung.
 lehrplan: lsa-s12-arbeit, he-s-gesellschaft, th15-s-22, pr-te-tb3, pr-sowi-tb5, pr-sowi-dah4, pr-te-dah2
 bild: sachunterricht/berufe.svg
+buch: laf 18, 53, 65, 85
 schlagworte: Berufe, Arbeit, Werkzeuge, Handwerk, Arbeitsteilung, Erwerbsarbeit, Ehrenamt, Hausarbeit, Traumberuf, Berufe ohne Klischees, Betriebserkundung
 ---
 ## Sachinfo
@@ -30,6 +31,14 @@ Manche Menschen haben **keine Arbeit** (Arbeitslosigkeit). Es gibt **soziale Sic
 
 ### Berufe im Wandel
 Früher: Bergmann, Köhler, Schmied. Heute: Informatiker, Windkrafttechniker. **Digitalisierung** und **Klimawandel** verändern Berufe.
+
+### Beispiel Landwirtschaft [[laf 18, 53, 65, 85]]
+Landwirtinnen und Landwirte von heute müssen vieles können: sich mit Betriebswirtschaft auskennen, rechtliche Vorschriften und Förderrichtlinien verstehen, über moderne Computertechniken für Anbau und Fütterung Bescheid wissen und ein Gespür für Marketing haben. Ein Drittel aller Landwirtinnen und Landwirte leben nicht mehr von Viehzucht und Pflanzenanbau allein. Sie vermarkten selbst erzeugte Waren wie Marmelade, Käse oder Wurst in eigenen Hofläden, betreiben eine Biogasanlage oder bieten Urlaub auf dem Bauernhof an.
+- **Zuckerrübe:** Bis heute gibt es noch vereinzelt den Beruf des sogenannten Schmutzschätzers – dieser schätzt, wie viel Ackerboden nach der Ernte noch an den Rüben haftet.
+- **Spargel:** Die Spargelernte bedeutet auch heute meist noch viel Handarbeit, da jede Stange mit einem speziellen Messer gestochen werden muss – und das in gebückter Haltung bei Wind und Wetter.
+- **Salat:** Pflückerinnen und Pflücker beginnen in den frühen Morgenstunden auf den Feldern und schneiden die Köpfe über der Wurzel mit einem Messer ab.
+
+Mehr: [Landwirtschaft und Bauernhof](#/thema/sachunterricht/landwirtschaft).
 
 > Eltern als Gäste: Wer stellt seinen Beruf vor?
 
