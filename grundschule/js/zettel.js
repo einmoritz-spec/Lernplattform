@@ -40,6 +40,48 @@
   const sichtbar = el => { const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
   const qs = v => '"' + String(v).replace(/\\/g, "\\\\").replace(/"/g, '\\"') + '"';
 
+  /* ---------- der genaue Kasten ---------- */
+  let mut = 0; // zählt DOM-Änderungen, damit gemerkte Kästen neu gesucht werden
+  const LAYOUT = "html, body, main, #haupt, .seite, .inhalt, .mit-leiste, .abschnitt, .text, .raster, #abMitte, #abSeiten, .ab-seiten, #abEig, .ab-eig-inhalt, #abBib, .ab-editor, #abRahmen";
+  /* vom getroffenen Element hoch bis zum ersten echten Kasten (Text-Spans und Symbole zählen nicht) */
+  function boxVon(el) {
+    if (el instanceof SVGElement && !el.closest("#abSeiten")) el = el.closest("svg")?.parentElement || el;
+    while (el && el.parentElement && el !== document.body && getComputedStyle(el).display === "inline") el = el.parentElement;
+    return el;
+  }
+  /* alle Kästen eines Bausteins: Textzonen + Rechtecke/Formen seiner Grafik */
+  function kaesten(bs) {
+    const g = bs.closest(".ab-seite")?.querySelector(`svg g[data-b=${qs(bs.dataset.id)}]`);
+    const els = $$(".ab-zone", bs);
+    if (g) els.push(...g.querySelectorAll("rect, path, polygon, polyline, circle, ellipse, image"));
+    return els;
+  }
+  const flaeche = r => r.width * r.height;
+  function kastenBei(bs, x, y) {
+    let best = null, ba = Infinity;
+    for (const e of kaesten(bs)) {
+      const r = e.getBoundingClientRect();
+      if (r.width < 12 || r.height < 10 || flaeche(r) < 260 || x < r.left || x > r.right || y < r.top || y > r.bottom) continue;
+      if (flaeche(r) < ba) { ba = flaeche(r); best = e; }
+    }
+    const rb = bs.getBoundingClientRect();
+    if (best && flaeche(best.getBoundingClientRect()) > flaeche(rb) * .85) best = null; // der ganze Baustein
+    return best;
+  }
+  const relBox = (r, rb) => ({ x: (r.left - rb.left) / (rb.width || 1), y: (r.top - rb.top) / (rb.height || 1), w: r.width / (rb.width || 1), h: r.height / (rb.height || 1) });
+  const kastenCache = new WeakMap();
+  function kastenWieder(part, sub) {
+    let c = kastenCache.get(part); if (!c || c.mut !== mut) kastenCache.set(part, c = { mut, m: new Map() });
+    if (c.m.has(sub)) return c.m.get(sub);
+    const rb = part.getBoundingClientRect(); let best = null, bd = .05;
+    for (const e of kaesten(part)) {
+      const q = relBox(e.getBoundingClientRect(), rb), d = Math.abs(q.x - sub.x) + Math.abs(q.y - sub.y) + Math.abs(q.w - sub.w) + Math.abs(q.h - sub.h);
+      if (d < bd) { bd = d; best = e; }
+    }
+    c.m.set(sub, best);
+    return best;
+  }
+
   /* der Block (Absatz, Bild, Feld …), neben dem man geklickt hat */
   function blockNahe(cont, x, y) {
     let best = null, bd = Infinity;
@@ -58,7 +100,13 @@
     const bs = hit.closest("#abSeiten .ab-bs[data-typ]");
     const bib = !bs && hit.closest(".ab-bib-el[data-typ]");
     const seite = !bs && !bib && hit.closest("#abSeiten .ab-seite[data-seite]");
-    if (bs) { ziel = base = bs; a = { k: "fmt", typ: bs.dataset.typ, r: "ab", base: `#abSeiten .ab-bs[data-typ=${qs(bs.dataset.typ)}]:not(.fortsetzung)`, p: [] }; }
+    if (bs) {
+      const typ = bs.dataset.typ, bid = bs.dataset.id;
+      const gleiche = $$(`#abSeiten .ab-bs[data-typ=${qs(typ)}]:not(.fortsetzung)`), teile = $$(`#abSeiten .ab-bs[data-id=${qs(bid)}]`);
+      base = bs; ziel = kastenBei(bs, x, y) || bs;
+      a = { k: "fmt", typ, bid, i: Math.max(0, gleiche.findIndex(e => e.dataset.id === bid)), pt: Math.max(0, teile.indexOf(bs)), r: "ab", base: "", p: [] };
+      if (ziel !== bs) a.sub = relBox(ziel.getBoundingClientRect(), bs.getBoundingClientRect());
+    }
     else if (bib) {
       ziel = base = bib;
       const sel = ".ab-bib-el" + ["typ", "vor", "preset", "samml", "satz", "eigen"].map(k => bib.dataset[k] != null ? `[data-${k}=${qs(bib.dataset[k])}]` : "").join("");
@@ -66,12 +114,8 @@
     } else if (seite) { ziel = base = seite; a = { k: "blatt", r: rk(), base: `#abSeiten .ab-seite[data-seite=${qs(seite.dataset.seite)}]`, p: [], s: +seite.dataset.seite }; }
     else {
       const cont = idVorfahr(hit);
-      ziel = hit.closest(BLOCK);
-      if (!ziel || !cont.contains(ziel)) ziel = blockNahe(cont, x, y) || cont;
-      if (ziel.closest("#abEig") && !ziel.closest(".ab-f")) { // in der Seitenleiste: am Einstellungsfeld darüber festmachen
-        const fs = $$("#abEig .ab-f").filter(f => { const r = f.getBoundingClientRect(); return r.height && r.top <= y; });
-        if (fs.length) ziel = fs[fs.length - 1];
-      }
+      ziel = boxVon(hit);
+      if (!ziel || !cont.contains(ziel) || ziel.matches(LAYOUT)) ziel = blockNahe(cont, x, y) || cont; // nur im Leerraum: der Kasten daneben
       base = idVorfahr(ziel);
       const p = pfad(base, ziel);
       a = { k: "el", r: "", base: "#" + CSS.escape(base.id), p, tx: p.length ? abdruck(ziel) : null, tag: ziel.tagName.toLowerCase() };
@@ -88,7 +132,7 @@
   function woVon(a, ziel) {
     const kurz = s => s ? "„" + (s.length > 44 ? s.slice(0, 42).trim() + " …" : s) + "“" : "";
     const txt = el => (el?.textContent || "").replace(/\s+/g, " ").trim();
-    if (a.k === "fmt") return { g: "Arbeitsblatt · Aufgabenformate", d: typName(a.typ) + " · in allen Blättern" };
+    if (a.k === "fmt") return { g: "Arbeitsblatt · Aufgabenformate", d: typName(a.typ) + (a.sub ? " · am Kasten" : "") + " · in allen Blättern" };
     if (a.k === "bib") return { g: "Arbeitsblatt · Bausteinliste", d: txt(ziel).slice(0, 60) };
     if (a.k === "eig") {
       const f = ziel.closest(".ab-f"), t = f ? f.firstElementChild || f : ziel.closest(".ab-abschn")?.querySelector("h4") || ziel;
@@ -109,13 +153,30 @@
   function finde(n) {
     const a = n.a; if (!passt(a.r)) return [];
     if (a.k === "eig" && gewaehltTyp() !== a.ctx) return [];
+    if (a.k === "fmt") {
+      let teile = a.bid ? $$(`#abSeiten .ab-bs[data-id=${qs(a.bid)}]`) : [];
+      if (!teile.length) { // anderes Blatt: der n-te Baustein dieser Art
+        const gl = $$(`#abSeiten .ab-bs[data-typ=${qs(a.typ)}]:not(.fortsetzung)`), b0 = gl[Math.min(a.i || 0, gl.length - 1)];
+        if (!b0) return [];
+        teile = $$(`#abSeiten .ab-bs[data-id=${qs(b0.dataset.id)}]`);
+      }
+      const part = teile[Math.min(a.pt || 0, teile.length - 1)];
+      if (!a.sub) return [{ el: part, weg: false }];
+      const k = kastenWieder(part, a.sub);
+      if (k) return [{ el: k, weg: false }];
+      const sub = a.sub; // Kasten gerade nicht da: an seiner Stelle im Baustein
+      return [{ el: part, weg: false, rect: () => { const r = part.getBoundingClientRect(); return { left: r.left + sub.x * r.width, top: r.top + sub.y * r.height, width: sub.w * r.width, height: sub.h * r.height }; } }];
+    }
     let bases;
     try { bases = [$(a.base)].filter(Boolean); } catch { return []; } // Format: am ersten Baustein dieser Art auf dem Blatt
     const out = [];
     for (const b of bases) {
       let el = folge(b, a.p || []), weg = false;
       if (el && a.tx != null && abdruck(el) !== a.tx) el = null;
-      if (!el && a.tx) el = $$(a.tag || "*", b).find(e => abdruck(e) === a.tx) || null;
+      if (!el && a.tx) {
+        const gl = (x, y) => { let i = 0; while (i < x.length && x[i] === y[i]) i++; return i; };
+        el = $$(a.tag || "*", b).filter(e => abdruck(e) === a.tx).sort((e, f) => gl(pfad(b, f), a.p) - gl(pfad(b, e), a.p))[0] || null;
+      }
       if (!el) { if (a.r === "*" || a.r === "ab") continue; el = b; weg = true; }
       out.push({ el, weg });
     }
@@ -182,13 +243,13 @@
     for (const n of Z) {
       const treffer = finde(n);
       if (treffer.length && n.weg !== treffer[0].weg) { n.weg = treffer[0].weg; speichern(); }
-      treffer.forEach(({ el }, i) => {
+      treffer.forEach(({ el, rect }, i) => {
         const key = n.id + "#" + i; gesehen.add(key);
         let d = doms.get(key); if (!d) { d = baueDom(n, key); doms.set(key, d); }
         const oben = !!el.closest(OBEN), ziel = oben ? ebeneOben : ebene;
         if (d.parentElement !== ziel) { const f = d.contains(document.activeElement) ? document.activeElement : null; ziel.append(d); f?.focus({ preventScroll: true }); }
         aussehen(n, d);
-        const r = el.getBoundingClientRect();
+        const r = rect ? rect() : el.getBoundingClientRect();
         let zeigen = r.width > 0 || r.height > 0;
         const x = r.left + n.a.fx * r.width, y = r.top + n.a.fy * r.height;
         if (zeigen && deckel.length && !deckel.some(o => o.contains(el))) zeigen = false;
@@ -220,10 +281,10 @@
     const lauf = () => { zeichne(); rafId = performance.now() < bisT ? requestAnimationFrame(lauf) : 0; };
     rafId = requestAnimationFrame(lauf);
   }
-  new MutationObserver(ms => { if (ms.every(m => inEbene(m.target))) return; bald(); })
+  new MutationObserver(ms => { if (ms.every(m => inEbene(m.target))) return; mut++; bald(); })
     .observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class", "hidden", "style", "open"] });
   document.addEventListener("scroll", () => bald(120), { capture: true, passive: true });
-  window.addEventListener("resize", () => bald());
+  window.addEventListener("resize", () => { mut++; bald(); });
   window.addEventListener("hashchange", () => bald(1200));
   document.addEventListener("transitionend", () => bald(60), true);
 
@@ -272,8 +333,8 @@
         const neu = ankerBei(l + 2, t + 2);
         if (neu) { const r = neu.ziel.getBoundingClientRect(); neu.a.fx = (l - r.left) / (r.width || 1); neu.a.fy = (t - r.top) / (r.height || 1); n.a = neu.a; n.wo = woVon(neu.a, neu.ziel); n.h_ = sprung(neu.a); n.weg = false; }
       } else {
-        const el = finde(n)[+d.dataset.key.split("#")[1]]?.el;
-        if (el) { const r = el.getBoundingClientRect(); n.a.fx = (l - r.left) / (r.width || 1); n.a.fy = (t - r.top) / (r.height || 1); }
+        const tr = finde(n)[+d.dataset.key.split("#")[1]];
+        if (tr) { const r = tr.rect ? tr.rect() : tr.el.getBoundingClientRect(); n.a.fx = (l - r.left) / (r.width || 1); n.a.fy = (t - r.top) / (r.height || 1); }
       }
       speichern(true); zeichne(); $(".zt-text", d)?.focus();
     };

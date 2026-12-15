@@ -375,13 +375,13 @@ function seiteSvg(L0, p, doc, o = {}) {
   if ((p.orig ?? p.nr) === 0 && L.kopf.h) svg += `<g transform="translate(${L.m + (p.dx || 0)} ${L.m + (p.dy || 0)})">${L.kopf.svg}</g>`;
   p.stuecke.forEach((st, i) => {
     if (!st.h && !st.r.svg) return;
-    if (st.off === 0 && st.h >= st.ganz - .01) svg += `<g transform="translate(${r2(st.x)} ${r2(st.y)})">${st.r.svg}</g>`;
+    if (st.off === 0 && st.h >= st.ganz - .01) svg += `<g${o.id === "e" ? ` data-b="${st.b.id}"` : ""} transform="translate(${r2(st.x)} ${r2(st.y)})">${st.r.svg}</g>`;
     else {
       const id = `c${p.nr}_${i}_${o.id || ""}`;
       /* Ausschneide-Karten (r.kante): Schnittlinie an der Umbruchkante auch oben auf der neuen Seite zeichnen */
       const y0 = st.off > 0 && !st.r.kante ? st.y + .3 : st.y - .4, y1 = st.y + st.h + .4;
       defs += `<clipPath id="${id}"><rect x="${r2(st.x - 3)}" y="${r2(y0)}" width="${r2(st.w + 6)}" height="${r2(y1 - y0)}"/></clipPath>`;
-      svg += `<g clip-path="url(#${id})"><g transform="translate(${r2(st.x)} ${r2(st.y - st.off)})">${st.r.svg}</g></g>`;
+      svg += `<g clip-path="url(#${id})"><g${o.id === "e" ? ` data-b="${st.b.id}"` : ""} transform="translate(${r2(st.x)} ${r2(st.y - st.off)})">${st.r.svg}</g></g>`;
     }
   });
   for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.sym) svg += `<g data-frei-sym="${f.id}" transform="translate(${r2(f.x)} ${r2(f.y)}) scale(1)">${AB.symbol(f.sym, 0, 0, f.w)}</g>`;
