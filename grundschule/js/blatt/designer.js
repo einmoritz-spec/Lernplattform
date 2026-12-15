@@ -46,8 +46,8 @@ const draussen = t => t.x < -.01 || t.y < -.01 || t.x + t.w > W() + .01 || t.y +
 
 /* ---------- Rückgängig ---------- */
 function merken() { hist.push(JSON.stringify(F)); if (hist.length > 100) hist.shift(); zukunft = []; dirty = true; }
-function zurueck() { if (!hist.length) return; zukunft.push(JSON.stringify(F)); F = JSON.parse(hist.pop()); sel = sel.filter(teil); dirty = true; alles(); inhaltZeichnen(); }
-function vor() { if (!zukunft.length) return; hist.push(JSON.stringify(F)); F = JSON.parse(zukunft.pop()); sel = sel.filter(teil); dirty = true; alles(); inhaltZeichnen(); }
+function zurueck() { if (zug || !hist.length) return; zukunft.push(JSON.stringify(F)); F = JSON.parse(hist.pop()); sel = sel.filter(teil); dirty = true; alles(); inhaltZeichnen(); }
+function vor() { if (zug || !zukunft.length) return; hist.push(JSON.stringify(F)); F = JSON.parse(zukunft.pop()); sel = sel.filter(teil); dirty = true; alles(); inhaltZeichnen(); }
 
 /* ---------- Zeichnen ---------- */
 function ctx() {
@@ -70,7 +70,8 @@ function zeichneKarte() {
 function zeichneUeber() {
   const ue = $(".ds-ueber", wurzel), einzel = sel.length === 1 ? teil(sel[0]) : null;
   const box = (t) => `left:${t.x * Z}px;top:${t.y * Z}px;width:${Math.max(t.w * Z, 6)}px;height:${Math.max(t.h * Z, 6)}px`;
-  ue.innerHTML = F.teile.map(t => `<div class="ds-teil${sel.includes(t.id) ? " an" : ""}${draussen(t) ? " draussen" : ""}" data-tid="${esc(t.id)}" style="${box(t)}"></div>`).join("")
+  const c = ctx(), it = ansichtsZeile();
+  ue.innerHTML = F.teile.map(t => `<div class="ds-teil${sel.includes(t.id) ? " an" : ""}${draussen(t) ? " draussen" : ""}${AB.teilUeberlauf?.(t, F, it, c) ? " ueberlauf" : ""}" data-tid="${esc(t.id)}" style="${box(t)}"></div>`).join("")
     + (einzel ? `<div class="ds-griffe" style="${box(einzel)}">${["nw", "n", "ne", "e", "se", "s", "sw", "w"].map(g => `<span class="ds-griff" data-griff="${g}"></span>`).join("")}</div>` : "")
     + ["karte-e", "karte-s", "karte-se"].map(g => `<span class="ds-griff ds-kgriff" data-griff="${g}"></span>`).join("");
 }
@@ -231,11 +232,12 @@ function eigBinden() {
 
 /* ---------- Inhaltsliste (unten): Spalten und Einträge ---------- */
 const ARTEN_SP = [["text", "Text"], ["bild", "Bild"], ["zahl", "Zahl"], ["rf", "Richtig/falsch"]];
-const neuerSchluessel = () => { let n = 1; while (F.spalten.some(s0 => s0.k === "s" + n)) n++; return "s" + n; };
+/* Spaltenschlüssel nie wiederverwenden: alte Inhalte gespeicherter Blätter dürfen nie unter einer neuen Spalte auftauchen */
+const neuerSchluessel = () => { let k; do k = "s" + uid(); while (F.spalten.some(s0 => s0.k === k)); return k; };
 let listeVorher = null;
 function inhaltZeichnen() {
   const box = $(".ds-inhalt", wurzel); if (!box) return;
-  box.innerHTML = `<div class="ds-inhalt-kopf"><h3>Inhalte</h3><div class="ds-spalten">${F.spalten.map(s0 => `<div class="ds-spalte"><input type="text" data-sp="${esc(s0.k)}" value="${esc(s0.l)}" aria-label="Spaltenname"><select data-spart="${esc(s0.k)}" aria-label="Art der Spalte">${ARTEN_SP.map(([v, n]) => `<option value="${v}"${s0.art === v ? " selected" : ""}>${n}</option>`).join("")}</select><button data-spweg="${esc(s0.k)}" data-tip="Spalte löschen">×</button></div>`).join("")}<button class="ds-spalte-neu" data-spneu>+ Spalte</button></div></div>
+  box.innerHTML = `<div class="ds-inhalt-kopf"><h3>Inhalte</h3><div class="ds-spalten">${F.spalten.map(s0 => `<div class="ds-spalte"><input type="text" data-spname="${esc(s0.k)}" value="${esc(s0.l)}" aria-label="Spaltenname"><select data-spart="${esc(s0.k)}" aria-label="Art der Spalte">${ARTEN_SP.map(([v, n]) => `<option value="${v}"${s0.art === v ? " selected" : ""}>${n}</option>`).join("")}</select><button data-spweg="${esc(s0.k)}" data-tip="Spalte löschen">×</button></div>`).join("")}<button class="ds-spalte-neu" data-spneu>+ Spalte</button></div></div>
     <div class="ds-inhalt-liste">${AB.fmtListeHtml(F, F.items, { aktiv: F.items.length ? Math.min(zeile, F.items.length - 1) : -1 })}</div>`;
   const liste = $("[data-fmtliste]", box);
   if (!liste) return;
@@ -252,10 +254,10 @@ function spalteBenutzt(s0) {
 }
 function inhaltBinden() {
   const box = $(".ds-inhalt", wurzel);
-  box.addEventListener("focusin", e => { if (e.target.matches("[data-sp]")) e.target.dataset.alt = e.target.value; });
+  box.addEventListener("focusin", e => { if (e.target.matches("[data-spname]")) e.target.dataset.alt = e.target.value; });
   box.addEventListener("input", e => {
-    const el = e.target.closest("input[data-sp]"); if (!el) return;
-    const s0 = F.spalten.find(x => x.k === el.dataset.sp); if (!s0) return;
+    const el = e.target.closest("input[data-spname]"); if (!el) return;
+    const s0 = F.spalten.find(x => x.k === el.dataset.spname); if (!s0) return;
     if (el.dataset.alt != null) { merken(); delete el.dataset.alt; }
     const alt = "[" + s0.l + "]", neu = "[" + el.value + "]";
     for (const t of F.teile) if (t.art === "text" && el.value) t.text = String(t.text || "").split(alt).join(neu);
@@ -358,7 +360,7 @@ function zugStart(e) {
   document.addEventListener("pointerup", zugEnde, { once: true });
 }
 function zugBewegen(e) {
-  if (!zug) return;
+  if (!zug || !F) return;
   const dx = (e.clientX - zug.p0.x) / Z, dy = (e.clientY - zug.p0.y) / Z, frei = e.altKey;
   if (!zug.gemerkt && (Math.abs(dx) + Math.abs(dy)) * Z > 2) { merken(); zug.gemerkt = true; }
   if (!zug.gemerkt) return;
@@ -397,6 +399,7 @@ function zugBewegen(e) {
 }
 function zugEnde() {
   document.removeEventListener("pointermove", zugBewegen);
+  if (!wurzel) { zug = null; return; }
   const war = zug; zug = null;
   hilfslinien(null, null);
   if (war?.gemerkt) { if (war.art === "karte") zoomAnpassen(); alles(); }
@@ -447,6 +450,7 @@ function taste(e) {
   else if (!strg && e.key.startsWith("Arrow")) { const s = e.shiftKey ? 5 : 1; schieben(e.key === "ArrowLeft" ? -s : e.key === "ArrowRight" ? s : 0, e.key === "ArrowUp" ? -s : e.key === "ArrowDown" ? s : 0); }
   else ok = false;
   if (ok) { e.preventDefault(); e.stopImmediatePropagation(); }
+  else if (!(strg && k === "p")) e.stopImmediatePropagation();   // Portal-Kürzel (m, f, h, Strg+Pfeil …) nicht an die Seite dahinter
 }
 
 /* ---------- Öffnen und Schließen ---------- */
@@ -501,6 +505,7 @@ function schliessen(ohneFrage) {
   if (!wurzel) return;
   if (!ohneFrage && dirty && !confirm("Ungespeicherte Änderungen verwerfen?")) return;
   groesseRO?.disconnect(); window.removeEventListener("keydown", taste, true);
+  document.removeEventListener("pointermove", zugBewegen); document.removeEventListener("pointerup", zugEnde); zug = null;
   wurzel.remove(); wurzel = null; F = null;
 }
 /* ---------- Vorschau: der Baustein so, wie er auf dem Blatt steht ---------- */
