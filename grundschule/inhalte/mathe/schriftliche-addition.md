@@ -2,92 +2,109 @@
 titel: Schriftliche Addition
 bereich: zahl
 klassen: 3
-kurz: Untereinander addieren mit Übertrag – Verfahren verstehen und sicher anwenden.
+kurz: Untereinander addieren mit Übertrag – aus dem stellenweisen Rechnen herleiten, verstehen und produktiv üben.
 lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6, kmk-m-zo2
 bild: mathe/schriftlich-plus.svg
+buch: pkbsr 2–3 | pkbsasm 2–4, 7 | pkbbi2 1–2 | pkbpadd 1–9 | pkbzks 1–2 | pkbzkp 3–11 | pkbmsk7a 135–138
 werkzeug: rechnen:schriftlich-plus
-schlagworte: schriftlich addieren, Übertrag, stellengerecht, Überschlag, Summand, Summe
+schlagworte: schriftlich addieren, Übertrag, stellengerecht, Bündeln, Stellenweise, Ziffernkarten, Summand, Summe
 ---
 ## Sachinfo
-### Vom Material zum Verfahren
-Die schriftliche Addition entwickelt sich aus dem Rechnen mit **Material** (Stellenwerttafel, Dienes): Einer, Zehner und Hunderter werden **stellenweise** addiert; ergibt eine Stelle mehr als 9, wird **gebündelt** (10 Einer = 1 Zehner) und der **Übertrag** in die nächste Stelle notiert. Der Übertrag ist also ein gebündelter Zehner – Kinder, die das am Material gesehen haben, verstehen ihn.
+### Schriftliches Rechnen [[pkbsr 2]] [[pkbbi2 1]]
+Beim schriftlichen Rechnen werden die Ausgangszahlen systematisch nach einem vorgegebenen Algorithmus miteinander verrechnet. Dabei wird ausgenutzt, dass Zahlen in ihre Stellenwerte zerlegt und diese jeweils separat miteinander verrechnet werden können. Hierbei rechnen die Kinder, im Vergleich zum halbschriftlichen Rechnen und Kopfrechnen, nicht mehr mit Zahlen, sondern mit Ziffern. Dadurch entstehen einfachere Teilrechnungen, die im kleineren Zahlraum ausgeführt werden können.
 
-### Ablauf (Beispiel 457 + 368)
-Zahlen **stellengerecht** untereinander schreiben (Einer unter Einer), Rechenzeichen links, Strich darunter. Von rechts beginnen, jede Spalte addieren, Übertrag klein notieren:
-1. Einer: 7 + 8 = 15, schreibe 5, Übertrag 1
-2. Zehner: 5 + 6 + 1 = 12, schreibe 2, Übertrag 1
-3. Hunderter: 4 + 3 + 1 = 8
-4. Ergebnis 825
+Die schriftliche Addition ist für viele Kinder das – von den insgesamt vier schriftlichen Rechenverfahren – am leichtesten nachzuvollziehende Verfahren. Es ist der erste Algorithmus, mit dem sich die Kinder in der Mitte des dritten Schuljahres auseinandersetzen müssen.
 
-### Überschlag und Probe
-Vor dem Rechnen wird das Ergebnis **überschlagen** (457 + 368 ≈ 460 + 370 = 830). Nach dem Rechnen wird geprüft: mit der **Umkehraufgabe** (Subtraktion) oder durch Tauschen der Summanden.
+### So geht das Verfahren [[pkbbi2 1–2]] [[pkbsr 3]] [[pkbsasm 3]]
+Bei der schriftlichen Addition gibt es weltweit hinsichtlich der Notation wesentlich nur ein Verfahren: Es werden die Summanden zunächst **stellengerecht** untereinander geschrieben. Die Addition der einzelnen Stellenwerte vollzieht sich von rechts nach links: Zunächst werden die Einer miteinander addiert, um die erste Teilsumme zu erhalten. Für die weiteren Teilsummen erfolgt die Addition der Zehner und der Hunderter, wobei traditionell von unten nach oben addiert wird – aber aufgrund der Kommutativität nicht muss.
 
-### Häufige Fehlerquellen
-- Ziffern nicht stellengerecht untereinander
-- Übertrag vergessen oder in die falsche Spalte geschrieben
-- Bei Zahlen mit Null (305 + 98) verrutscht die Spaltenordnung
-- Fehler bei Einspluseins-Aufgaben (unsichere Basis)
+Sollte die Summe in einer Stellenwertspalte den Wert 9 überschreiten, notiert man einen **Übertrag** am unteren Rand der nächsten (linken) Spalte (im Beispiel 347 + 125: 7 Einer + 5 Einer = 12 Einer, also: Schreibe 2 Einer und 1 Zehner (als Übertrag)). Wurde am unteren Rand ein Übertrag notiert, so addiert man diesen nun mit zu den anderen Ziffern der Stellenwertspalte hinzu (4 Zehner + 2 Zehner + 1 Zehner = 7 Zehner: Schreibe 7 Zehner). Abschließend addiert man nach dem gleichen Schema die Ziffern in der Hunderterstelle (3 Hunderter + 1 Hunderter = 4 Hunderter: Schreibe 4 Hunderter). Zum leichteren Verständnis können die Stellenwerte zunächst noch benannt werden.
 
-> In Sachsen-Anhalt werden bis zu drei Summanden schriftlich addiert.
+Ist das Teilergebnis zweistellig (z. B. 13 Zehner in der Zehnerspalte), wird nur der Wert des Einers im Ergebnis notiert und die übrigen 10 Einheiten des Teilergebnisses (10 Zehner) werden **gebündelt** als Übertrag beim nächstgrößeren Stellenwert vermerkt. Das Gesamtergebnis ist nach der letzten Teilrechnung direkt unter dem Strich ablesbar.
+
+### Sprechweise [[pkbmsk7a 135]]
+Die Rechnung wird zu Beginn durch eine ausführliche Sprechweise begleitet, die mit der Zeit verkürzt werden kann: „4 (Einer) plus 2 (Einer) gleich 6 (Einer), ich schreibe 6 (Einer).“ Überschreitet die Summe der Ziffern in einer Spalte den Wert 9, so wird in der linken Spalte daneben der Übertrag notiert: „5 (Zehner) plus 7 (Zehner) gleich 12 (Zehner)“. Langversion: „Ich schreibe 12 (Zehner)“. Kurzversion: „Ich schreibe 2 (Zehner) und übertrage 1 (Hunderter)“.
+
+### Vom stellenweisen Rechnen zum Verfahren [[pkbsr 3]] [[pkbsasm 4]] [[pkbbi2 2]]
+Die schriftliche Addition knüpft an die halbschriftliche Strategie „**Stellenweise**“ an. Bei dieser werden die Stellenwerte ebenfalls separat miteinander verrechnet. Allerdings werden die Teilaufgaben und -ergebnisse jeweils als Zahlganzheit notiert. Beispielsweise wird bei den Zehnern im schriftlichen Verfahren 6 + 7 = 13 gerechnet. Die entsprechende Teilrechnung beim halbschriftlichen Verfahren ist 60 + 70 = 130. An dieser Stelle wird deutlich, warum beim schriftlichen Verfahren nur die 3 notiert wird: Das Ergebnis von 60 plus 70 besteht nämlich aus 3 Zehnern (30) und einem Hunderter (100).
+
+Ein weiterer Unterschied besteht in der Reihenfolge der Teilrechnungen. Beim schriftlichen Rechnen wird stets mit dem kleinsten Stellenwert begonnen, während die Reihenfolge beim halbschriftlichen Rechnen prinzipiell beliebig ist. Sollen beide Rechenmethoden im Unterricht miteinander in Beziehung gesetzt werden, bietet es sich an, bei der halbschriftlichen Rechnung ebenfalls mit der Addition der Einer zu beginnen.
+
+### Lernvoraussetzungen [[pkbpadd 1]]
+„Die schriftliche Addition ist das unkomplizierteste Verfahren der schriftlichen Rechenverfahren, das die Kinder Mitte des 3. Schuljahres kennenlernen und anwenden. [...] Sie sollten die Aufgaben des Einsundeins beherrschen und ein tiefes Verständnis des Bündelungsprinzips besitzen, um das Verfahren ausführen zu können. Weiterhin förderlich für das Erlangen eines korrekten Ergebnisses ist eine ausgeprägte Vorstellung von der Größenordnung der Zahlen und die Kompetenz des Überschlagsrechnens.“
+
+### Produktives Üben mit Ziffernkarten [[pkbzks 1–2]] [[pkbzkp 4, 10–11]]
+Mithilfe der operativ-strukturierten Additionsübungen mit Ziffernkarten soll der Algorithmus der schriftlichen Addition verständig vertieft und beziehungshaltig geübt werden. So können z. B. Ziffern zu Zahlen kombiniert werden, deren Summe möglichst klein bzw. groß ist oder einer vorgegebenen Zielzahl möglichst nahe kommt.
+
+**Wie treffen wir die 1000?** Aus dem Ziffernsatz von 1 bis 9 werden jeweils sechs Karten ausgewählt, aus ihnen zwei dreistellige Zahlen gebildet und diese schriftlich addiert. Jede Ziffernkarte darf nur einmal benutzt werden. Die Ziffern an der Einerstelle der beiden Summanden müssen die Summe 10 ergeben. Wegen des so entstehenden Zehnerübertrags müssen die Ziffern an der Zehner- und an der Hunderterstelle jeweils die Summe 9 ergeben (z. B. 321 + 679 = 1000). Durch operative Veränderungen lassen sich mittels einer gefundenen Lösung weitere Lösungen finden: Ziffern innerhalb eines Stellenwerts oder jeweils zwei Ziffern an der Zehner- und Hunderterstelle können vertauscht werden. Insgesamt gibt es 96 mögliche Aufgaben, wenn man Tauschaufgaben mitzählt, also 48 ohne Tauschaufgaben. [[mat pkbzk1000:1]]
+
+Als weiterführendes Angebot kann geprüft werden, ob die Summe 1000 auch mit drei Summanden darstellbar ist – und ggf. begründet werden, warum dies nicht möglich ist (1000 ist kein Vielfaches von 9). Es kann gezielt nach den beiden Zahlen gesucht werden, die am nächsten an der 1000 liegen (999 und 1008).
+
+> Das schriftliche Rechnen stellt keinesfalls die „beste“ Methode dar.
 
 ## Typische Fehler
-- Zahlen nicht stellengerecht notiert (besonders bei unterschiedlich langen Zahlen).
-- Übertrag vergessen oder doppelt addiert.
-- Von links nach rechts gerechnet.
+### Aus Mathe sicher können [[pkbmsk7a 137–138]]
+- Der Übertrag wird nicht berücksichtigt (241 + 582 = 723).
+- Es wird von links nach rechts gerechnet; der Übertrag wird in der rechts anliegenden Spalte notiert (241 + 582 = 724).
+- Die Null setzt sich bei der Summe durch (730 + 107 = 800).
+- Beim glatten Zehner wird die Übertragseins im Ergebnis notiert (342 + 167 = 419).
+- Keine stellengerechte Notation (34 + 152 = 492).
+- Die weitere Stelle wird nicht berücksichtigt, weil in der anderen Zahl dort keine Ziffer steht (719 + 64 = 83).
+- Kein Übertrag in die leere Stelle der kürzeren Zahl (1697 + 85 = 1682).
+
+### Weitere
+- Fehler beim Einspluseins, z. B. durch zählendes Rechnen (Ergebnis um eins zu groß oder zu klein). [[pkbmsk7a 137]]
 
 ## Für Kinder
 Schreibe die Zahlen genau **untereinander**: Einer unter Einer, Zehner unter Zehner.
 
-Fang **rechts** an. Ist das Ergebnis 10 oder mehr, schreibst du die **kleine 1** in die nächste Spalte – das ist der **Übertrag**.
+Fang **rechts** an. Sind es 10 oder mehr, schreibst du die **kleine 1** in die nächste Spalte – das ist der **Übertrag**.
 
 ## Bilder
 ![457 + 368 schriftlich](mathe/schriftlich-plus.svg)
 
 ## Aufgaben
-- ★ 324 + 452 => 776
-- ★ 563 + 218 => 781
-- ★ 476 + 381 => 857
-- ★★ 687 + 459 => 1146
-- ★★ 2 365 + 4 878 => 7 243
-- ★★ 346 + 278 + 195 => 819
-- ★★ Mache zuerst einen Überschlag: 598 + 307. => ca. 900; genau 905
-- ★★★ Finde die fehlenden Ziffern: 4☐7 + 2 5☐ = 7 0 3 => 447 + 256 = 703
-- ★★★ Setze die Ziffern 1 bis 6 je einmal so in ☐☐☐ + ☐☐☐ ein, dass die Summe möglichst groß wird. => z. B. 642 + 531 = 1 173
-- ★★★ Ein Fehler: 568 + 247 = 715. Erkläre ihn. => Der Übertrag der Zehner fehlt; richtig: 815
+- ★ 264 + 712 => 976
+- ★ 572 + 354 => 926
+- ★★ 347 + 125 => 472
+- ★★ 438 + 357 => 795
+- ★★ 689 + 234 => 923
+- ★★ 374 + 567 => 941
+- ★★ 1697 + 85 => 1782
+- ★★ Finde den Fehler: 241 + 582 = 723. => Der Übertrag fehlt; richtig: 823
+- ★★★ Lege mit den Ziffernkarten 1 bis 6 zwei dreistellige Zahlen. Wie wird die Summe möglichst klein? => z. B. 135 + 246 = 381 (kleine Ziffern vorne)
+- ★★★ Finde eine Aufgabe mit der Summe 1000 aus sechs verschiedenen Ziffernkarten 1 bis 9. => z. B. 321 + 679 (Einer ergeben 10, Zehner und Hunderter je 9)
+- ★★★ Warum kann man mit allen neun Ziffernkarten (drei dreistellige Zahlen) nie genau 1000 treffen? => 1000 ist kein Vielfaches von 9; am nächsten liegen 999 und 1008
 
 ## Unterrichtsideen
-- **Vom Material zur Notation:** Rechnung zuerst an der Stellenwerttafel mit Plättchen legen und den Übertrag als Bündeln erleben.
-- **Ziffernkarten-Knobelei:** Mit sechs Karten möglichst große, kleine oder runde Summen bilden.
-- **Mit Geld rechnen:** Scheine und Münzen im Stellenwertspiel – Bündeln und Tauschen sichtbar machen.
-- **Stellenwerttafel mit Material:** Dienes-Material und Plättchen auf der Tafel zusammenschieben.
-- **Rechengeschichten:** Aus Alltagssituationen (Einkauf, Reisewege) Aufgaben bilden.
-- **Karten mit Spalten:** Spaltenfarben (Einer blau, Zehner rot, Hunderter grün) anwenden.
-- **Zahlenzauber:** Ziffernkarten mischen, größte Summe bilden.
-- **Fehler-Werkstatt / Fehlerdetektive:** Falsch gerechnete Aufgaben (z. B. von „Rechenroboter Rudi“) untersuchen und korrigieren.
-- **Plakat „So geht’s“:** Schritt für Schritt mit Beispiel gestalten.
+### Aus PIKAS [[pkbpadd 2–9]] [[pkbzkp 3–5]]
+- **Wir addieren halbschriftlich und schriftlich:** Der „eigene Weg“ eines Kindes, das die Strategie „Stellenweise“ genutzt hat, wird dem schriftlichen Algorithmus gegenübergestellt (Beispielaufgabe 347 + 125); Forscherauftrag: „Was ist gleich? Was ist verschieden?“ [[mat pkbabadd:1]]
+- **Bündeln sichtbar machen:** Mit Zehner-System-Blöcken die 12 Einer zu einem Zehner und 2 Einern bündeln; farbig markieren (rot: weggenommen, grün: gebündelt, blau: verbleibender Rest = Ergebnis). Wo kommt „die kleine (grüne) 1“ her?
+- **Kleine und große Summen:** Aus sechs Ziffernkarten zwei dreistellige Zahlen mit möglichst kleiner bzw. großer Summe bilden.
+- **Wie treffen wir die 1000?** Mit Forscherbericht, Mathe-Konferenz und Tippkarten. [[mat pkbzk1000:1]]
+- **Eigene Aufgaben erfinden:** andere Zielzahlen (z. B. 1010), weniger Ziffernkarten, die Null als zusätzliche Ziffer, drei Summanden.
+
+### Weitere Ideen
+- **Mit Geld rechnen:** Scheine und Münzen tauschen, um das Bündeln sichtbar zu machen. [[ohne Beleg]]
+- **Plakat „So geht’s“:** Schritt für Schritt mit Beispiel gestalten. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Ziffernkarten-Duell:** Jeder zieht 6 Karten und bildet zwei dreistellige Zahlen, deren Summe möglichst groß/klein ist.
-- **Summen-Bingo:** Karten mit Summen, Aufgaben werden genannt.
-- **Spaltenspiel:** Mit Wäscheklammern auf einer Kartonkarte die Spalten markieren und Überträge anzeigen.
-- **Zielzahl:** Gegeben sind 3 Summanden, die Summe soll möglichst nahe an 1000 kommen.
-- **Rechenstaffel:** Gruppen lösen eine Kette von schriftlichen Aufgaben.
+- **Ziffernkarten-Duell:** Jedes Kind bildet aus sechs Karten zwei dreistellige Zahlen; wessen Summe liegt näher an der Zielzahl? [[ohne Beleg]]
+- **Summen-Bingo:** Karten mit Summen, Aufgaben werden genannt. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Stellenwerttafel, Spaltenfarben, kariertes Heft (je Ziffer ein Kästchen); Aufgaben ohne Übertrag zuerst.
-- **Fördern:** Aufgaben mit einem Übertrag, dann mit zwei; Kontrolle durch Überschlag.
-- **Fordern:** Mehrere Summanden, Zahlen größer als 1000, Rätsel mit fehlenden Ziffern (3 _ 7 + 2 5 _ = 6 0 1).
-- **Dyskalkulie-Hinweis:** Bei großen Unsicherheiten Material einsetzen und Zahlverständnis klären, nicht nur das Verfahren wiederholen.
+- **Mit Zwischenschritt:** Für leistungsschwächere Kinder gibt es das Arbeitsblatt mit Zwischenschritt, in dem das Bündeln zunächst deutlich gemacht wird. [[pkbpadd 2–3]]
+- **Natürliche Differenzierung:** Unterschiedlich viele Lösungen können gefunden werden, unterschiedliche Vorgehensweisen sind möglich. [[pkbzkp 10]]
+- **Zieldifferent:** Kinder mit dem Förderschwerpunkt Lernen finden alle Möglichkeiten, die Ziffern an der Einerstelle zur 10 zu kombinieren („Wie treffen wir die 10?“). [[pkbzkp 10]]
+- **Fordern:** Kann die Summe 1000 auch mit drei Summanden erzielt werden? [[pkbzkp 10]]
 
 ## Wortschatz
 - Summand: Zahl, die addiert wird
 - Summe: Ergebnis der Addition
-- Übertrag: Zehner, die in die nächste Stelle weitergegeben werden
-- Überschlag: grobe Rechnung mit gerundeten Zahlen
+- Übertrag: gebündelte Einheit, die in der nächsten Spalte mitgerechnet wird
+- bündeln: 10 Einer zu 1 Zehner zusammenfassen
 - stellengerecht: Einer unter Einer, Zehner unter Zehner
-- Probe: Kontrolle mit der Umkehraufgabe
-- Spalte: Stelle in der schriftlichen Rechnung
 
 ## Bücher und Medien
-- PIKAS: „Schriftliche Addition verstehen“
-- Planet Schule / Lernvideos zur schriftlichen Addition
+- PIKAS: Von den eigenen Wegen zu den schriftlichen Algorithmen (Haus 5) und Schriftliches Addieren mit Ziffernkarten (Haus 8)
+- Mathe sicher können, Baustein N7 A „Ich kann schriftlich addieren und das Rechenverfahren erklären“

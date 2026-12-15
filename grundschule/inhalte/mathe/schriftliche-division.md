@@ -2,42 +2,40 @@
 titel: Schriftliche Division
 bereich: zahl
 klassen: 4
-kurz: Schrittweise dividieren durch einstellige Zahlen und Zehnerzahlen.
+kurz: Schrittweise dividieren durch einstellige Zahlen und Zehnerzahlen – vom schrittweisen Teilen zum Verfahren.
 lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6, kmk-m-zo2
 bild: mathe/schriftlich-geteilt.svg
+buch: pkbsr 2, 6 | pkbsmdm 5–6
 werkzeug: rechnen:schriftlich-geteilt, rechnen:rest
-schlagworte: schriftlich dividieren, teilen, Rest, Probe, Divisor, Dividend, Quotient
+schlagworte: schriftlich dividieren, teilen, Rest, herunterholen, Entbündeln, Schrittweise, Probe, Divisor, Dividend, Quotient
 ---
 ## Sachinfo
-### Verfahren und Verständnis
-Die schriftliche Division ist das anspruchsvollste der vier Verfahren. Der Dividend wird **stellenweise von links nach rechts** geteilt: Zuerst wird die größte Stelle durch den Divisor geteilt, der **Rest** wird mit der nächsten Stelle zu einer neuen Zahl verbunden („herunterholen“). Anders als bei Plus, Minus und Mal beginnt man links, weil der Rest weitergegeben wird.
+### So geht das Verfahren [[pkbsr 6]] [[pkbsmdm 5–6]]
+Bei der schriftlichen Division wird die Divisionsaufgabe zunächst wie beim halbschriftlichen Rechnen notiert. Die Rechenrichtung verläuft anders als bei den anderen Operationen, da bei der Rechnung mit dem **größten Stellenwert** des Dividenden begonnen wird. Ausgehend vom höchsten Stellenwert des Dividenden wird jeweils geprüft, welches größtmögliche Vielfache des Divisors in die einzelnen Stellenwerte passt.
 
-### Ablauf (Beispiel 846 : 3)
-1. 8 : 3 = 2, 2 · 3 = 6, Rest 2
-2. Die 4 herunterholen: 24 : 3 = 8, Rest 0
-3. Die 6 herunterholen: 6 : 3 = 2, Rest 0
-4. Ergebnis 282, **Probe:** 282 · 3 = 846
+Beispiel **624 : 4**: Als Erstes werden die 6 Hunderter betrachtet. Die 4 passt einmal in die 6. Dadurch ergibt sich 1 Hunderter als Teilergebnis. Dieses wird stellengerecht an der Hunderterstelle im Ergebnis notiert. Da nicht alle 6 Hunderter des Dividenden berücksichtigt wurden, muss der Rest ermittelt und bei der nächsten Teilrechnung verrechnet werden: 6 H – 4 H = 2 H.
 
-Kinder sollten vorher **überschlagen**, wie viele Stellen das Ergebnis hat (846 : 3 → Ergebnis über 200, also dreistellig). Das verhindert vergessene Nullen im Quotienten.
+Zunächst muss die Zehnerziffer des Dividenden (hier 2) neben dem Rest aus der vorherigen Teilrechnung (hier ebenfalls 2) notiert werden („Hole die 2 runter“). Die übrigen 2 Hunderter werden nun zu 20 Zehnern **entbündelt** und mit den 2 heruntergeholten Zehnern zu 22 Zehnern zusammengefasst. 4 passt fünfmal in die 22 (20 Z : 4 = 5 Z), Rest 2. Die übrigen 2 Zehner werden zu 20 Einern entbündelt und mit den 4 Einern zu 24 Einern zusammengefasst. Die 24 lässt sich restlos durch 4 ausmessen bzw. teilen, sodass sich auch die 624 restlos durch 4 teilen lässt (24 E : 4 = 6 E). Ergebnis: 156.
 
-### Verständnis herstellen
-Hilfreich ist die Verbindung zum Aufteilen mit Material: Hunderter, Zehner, Einer werden auf die Gruppen verteilt, **Entbündeln** inklusive („Ein Hunderter wird in 10 Zehner getauscht“).
+### Schrittweise und schriftlich [[pkbsr 6]] [[pkbsmdm 6]]
+Der schriftliche Algorithmus der Division knüpft an die halbschriftliche Strategie „**Schrittweise**“ an, bei der der Dividend in geeignete Teildividenden zerlegt wird, die jeweils durch den Divisor geteilt werden. Beim halbschriftlichen Rechnen werden Teildividenden und Teilergebnisse jeweils als Zahlganzheit notiert, während die Notation beim schriftlichen Rechnen ziffernweise erfolgt. Die Zerlegung des Dividenden kann bei der halbschriftlichen schrittweisen Division frei gewählt werden, während die Teildividenden beim schriftlichen Verfahren durch das systematische Vorgehen vorgegeben sind.
 
-### Typische Fehler
-- **Null im Ergebnis** wird vergessen (2 · 3 : 3 → 6 : 3 = 2, aber bei 618 : 3 gibt es 0 Zehner)
-- Falsche Zuordnung der Stellen im Ergebnis
-- Rest wird nicht kontrolliert (Rest muss kleiner als Divisor sein)
-- Einmaleins und Umkehraufgaben nicht sicher
+Bei 624 : 4 kann der Dividend – wie im schriftlichen Verfahren – in 4 Hunderter (notiert als 400), 20 Zehner (notiert als 200) und 24 Einer zerlegt werden. Das Gesamtergebnis muss jedoch durch die Addition der Teilergebnisse in einem abschließenden Rechenschritt ermittelt werden (100 + 50 + 6).
+
+### Weitere Hinweise
+Vor dem Rechnen sollte **überschlagen** werden, wie viele Stellen das Ergebnis hat (846 : 3 → Ergebnis über 200, also dreistellig). Das verhindert vergessene Nullen im Quotienten. Der Rest muss immer kleiner als der Divisor sein. Die **Probe** erfolgt mit der Umkehraufgabe (156 · 4 = 624). [[ohne Beleg]]
 
 > Steht beim Herunterholen eine Zahl kleiner als der Divisor, schreibt man **0** in das Ergebnis.
 
 ## Typische Fehler
-- Nullen im Quotienten werden vergessen (624 : 6 = 14 statt 104).
-- Der Rest wird größer als der Divisor.
-- Beim Herunterholen wird eine Stelle übersprungen.
+### Weitere
+- Nullen im Quotienten werden vergessen (624 : 6 = 14 statt 104). [[ohne Beleg]]
+- Der Rest wird größer als der Divisor. [[ohne Beleg]]
+- Beim Herunterholen wird eine Stelle übersprungen. [[ohne Beleg]]
+- Das Teilergebnis wird an der falschen Stelle im Ergebnis notiert. [[ohne Beleg]]
 
 ## Für Kinder
-Teile **Stelle für Stelle**, von links nach rechts. Was übrig bleibt, nimmst du mit zur nächsten Ziffer.
+Teile **Stelle für Stelle**, von links nach rechts. Was übrig bleibt, tauschst du in die nächste Stelle um und nimmst es mit zur nächsten Ziffer.
 
 Passt der Divisor gar nicht hinein, schreibst du eine **0** ins Ergebnis.
 
@@ -47,45 +45,39 @@ Passt der Divisor gar nicht hinein, schreibst du eine **0** ins Ergebnis.
 ## Aufgaben
 - ★ 684 : 2 => 342
 - ★ 936 : 3 => 312
-- ★ 845 : 5 => 169
+- ★★ 624 : 4 => 156
+- ★★ 845 : 5 => 169
 - ★★ 1 476 : 6 => 246
 - ★★ 624 : 6 => 104
-- ★★ 3 528 : 8 => 441
 - ★★ 917 : 4 => 229 Rest 1
+- ★★ Rechne 624 : 4 auch schrittweise: 400 : 4, 200 : 4, 24 : 4. => 100 + 50 + 6 = 156
 - ★★★ 4 560 : 30 => 152
 - ★★★ 375 Kinder fahren in Bussen mit 50 Plätzen. Wie viele Busse? => 8 Busse (7 Busse für 350, 25 Kinder bleiben übrig)
 - ★★★ Welche Ziffer fehlt? 7☐2 : 4 = 188 => 752
 
 ## Unterrichtsideen
-- **Teilen mit Geld:** 846 € (Scheine und Münzen) auf 3 Personen aufteilen; Hunderter müssen gewechselt werden. Spielgeld auf mehrere Kinder verteilen, Wechseln und Tauschen mitdenken.
-- **Nullen-Fallen:** Aufgaben mit Nullen im Quotienten gezielt untersuchen.
-- **Probe-Partner:** Ein Kind dividiert, das andere prüft mit der Malaufgabe.
-- **Verteilen mit Dienes-Material:** Hunderter, Zehner, Einer auf Gruppen verteilen.
-- **Divisionsgeschichten:** „Ein Kasten mit 846 Flaschen, 3 Kisten…“ – Aufgaben mit Sachbezug.
-- **Fehlerdetektive:** Rechenwege mit Fehlern („Die Null fehlt!“) finden.
-- **Proben-Partner:** Kinder kontrollieren die Rechnung des Partners mit der Umkehraufgabe.
-- **Verfahren vergleichen:** Halbschriftlich und schriftlich dieselbe Aufgabe lösen.
-- **Rechenrätsel:** Zahl mit bestimmter Teilbarkeit konstruieren.
+### Weitere Ideen
+- **Teilen mit Geld:** 846 € (Scheine und Münzen) auf 3 Personen aufteilen; Hunderter müssen gewechselt werden. [[ohne Beleg]]
+- **Verteilen mit Dienes-Material:** Hunderter, Zehner, Einer auf Gruppen verteilen und entbündeln. [[ohne Beleg]]
+- **Verfahren vergleichen:** Dieselbe Aufgabe schrittweise und schriftlich lösen; die Teilrechnungen einander zuordnen. [[pkbsmdm 6]]
+- **Probe-Partner:** Ein Kind dividiert, das andere prüft mit der Malaufgabe. [[ohne Beleg]]
+- **Nullen-Fallen:** Aufgaben mit Nullen im Quotienten gezielt untersuchen. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Quotienten-Bingo:** Ergebnisse auf Bingokarten, Aufgaben werden genannt.
-- **Der Teiler gewinnt:** Mit Würfeln einen Teiler bestimmen, damit eine Zahl möglichst ohne Rest geteilt wird.
-- **Divisions-Memory:** Aufgabe und Ergebnis.
-- **Rest gesucht:** Wer findet zu 50 einen Teiler mit Rest 2?
-- **Teilen im Team:** Gruppen lösen eine Aufgabenserie, Gruppe mit den meisten richtigen Ergebnissen gewinnt.
+- **Quotienten-Bingo:** Ergebnisse auf Bingokarten, Aufgaben werden genannt. [[ohne Beleg]]
+- **Rest gesucht:** Wer findet zu 50 einen Teiler mit Rest 2? [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Vorlage mit Schritten (Teilen – Malnehmen – Abziehen – Herunterholen), kariertes Heft, Einmaleinstafel.
-- **Fördern:** Zuerst einstellige Divisoren ohne Rest, dann mit Rest; erst dreistellige, dann vierstellige Dividenden.
-- **Fordern:** Zweistellige Divisoren, Divisionen mit Dezimalzahlen als Ausblick, Rest-Interpretationen in Sachaufgaben.
-- **Hinweis:** Nicht jedes Kind muss das Verfahren mit zweistelligem Divisor beherrschen, aber alle sollten Aufgaben mit einstelligem Divisor lösen können.
+- **Hilfen:** Stellenwerte über Dividend und Ergebnis notieren. [[pkbsmdm 5]]
+- **Fördern:** Zuerst einstellige Divisoren ohne Rest, dann mit Rest; erst dreistellige, dann vierstellige Dividenden. [[ohne Beleg]]
+- **Fordern:** Zehnerzahlen als Divisor, Rest-Interpretationen in Sachaufgaben. [[ohne Beleg]]
 
 ## Wortschatz
 - Dividend: Zahl, die geteilt wird
 - Divisor: Zahl, durch die geteilt wird
 - Quotient: Ergebnis einer Division
-- herunterholen: Nächste Ziffer an den Rest anhängen
+- herunterholen: die nächste Ziffer neben den Rest schreiben
+- Rest: was beim Teilen übrig bleibt
 
 ## Bücher und Medien
-- PIKAS: „Schriftliche Division“
-- Planet Schule: Lernvideos zur Division
+- DZLM: Informationen für Mathehelfende „Schriftliche Multiplikation und Division“
