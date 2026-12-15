@@ -857,16 +857,19 @@ const figEd = (() => {
   const fertig = (d, key, offen) => liste(d, key).filter(e => !pruefe(e.p, e.zu, offen));
   function html(d, key, o) {
     const alle = liste(d, key), ix = d[key + "Idx"], akt = alle[ix], p = akt.p || [], zu = !!akt.zu, wort = o.wort || "Figur";
-    const cs = Math.max(12, Math.min(22, Math.floor(250 / Math.max(o.w, 1)))), W = o.w * cs, H = o.h * cs, fehler = pruefe(p, zu, o.offen);
+    // groß genug zum bequemen Anklicken, aber nicht höher als nötig (Bearbeiten-Bereich ist schmal)
+    const cs = Math.max(12, Math.min(48, Math.floor(236 / Math.max(o.w, 1)), Math.floor(340 / Math.max(o.h, 1)))), W = o.w * cs, H = o.h * cs, fehler = pruefe(p, zu, o.offen);
     const reiter = alle.map((e, i) => `<button class="knopf ab-fig-reiter${i === ix ? " an" : ""}${pruefe(e.p, e.zu, o.offen) ? " offen" : ""}" data-a="figEgWahl" data-key="${key}" data-i="${i}">${wort} ${i + 1}</button>`).join("");
     const pfad = p.length ? `<path d="M${p.map(q => `${q[0] * cs} ${q[1] * cs}`).join("L")}${zu ? "z" : ""}" fill="${zu && !fehler && !o.offen ? "rgba(45,108,223,.08)" : "none"}" stroke="#1d2733" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>` : "";
     const andere = alle.map((e, i) => i === ix || !(e.p || []).length ? "" : `<path d="M${e.p.map(q => `${q[0] * cs} ${q[1] * cs}`).join("L")}${e.zu ? "z" : ""}" fill="none" stroke="#9fb0c3" stroke-width="1.6" stroke-linejoin="round"/>`).join("");
     let gitter = ""; for (let x = 0; x <= o.w; x++) gitter += `<line x1="${x * cs}" y1="0" x2="${x * cs}" y2="${H}"/>`; for (let y = 0; y <= o.h; y++) gitter += `<line x1="0" y1="${y * cs}" x2="${W}" y2="${y * cs}"/>`;
-    const ach = (o.achsen?.rechts ? `<line x1="${W}" y1="-6" x2="${W}" y2="${H + 6}"/>` : "") + (o.achsen?.unten ? `<line x1="-6" y1="${H}" x2="${W + 6}" y2="${H}"/>` : "");
+    const ach = (o.achsen?.rechts ? `<line x1="${W}" y1="-6" x2="${W}" y2="${H + 6}"/>` : "") + (o.achsen?.links ? `<line x1="0" y1="-6" x2="0" y2="${H + 6}"/>` : "")
+      + (o.achsen?.unten ? `<line x1="-6" y1="${H}" x2="${W + 6}" y2="${H}"/>` : "") + (o.achsen?.oben ? `<line x1="-6" y1="0" x2="${W + 6}" y2="0"/>` : "");
+    if (o.brett) gitter = "";
     let pk = ""; for (let y = 0; y <= o.h; y++) for (let x = 0; x <= o.w; x++) { const i = p.findIndex(q => q[0] === x && q[1] === y); pk += `<button class="ab-fig-pkt${i === 0 ? " start" : i > 0 ? " an" : ""}" data-a="figEgPunkt" data-key="${key}" data-offen="${o.offen ? 1 : ""}" data-x="${x}" data-y="${y}" style="left:${x * cs}px;top:${y * cs}px"></button>`; }
     const ok = !fehler;
     return `<div class="ab-fig-knoepfe ab-fig-reihe">${reiter}<button class="knopf" data-a="figEgPlus" data-key="${key}">+ ${wort}</button></div>
-      <div class="ab-fig-ed" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><g stroke="#c8d3e0" stroke-width="1">${gitter}</g><g stroke="#2d6cdf" stroke-width="2.4">${ach}</g>${andere}${pfad}</svg>${pk}</div>
+      <div class="ab-fig-ed${o.brett ? " brett" : ""}" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><g stroke="#c8d3e0" stroke-width="1">${gitter}</g><g stroke="#2d6cdf" stroke-width="2.4">${ach}</g>${andere}${pfad}</svg>${pk}</div>
       <div class="ab-fig-status ${ok ? "ok" : ""}">${ok ? `${wort} ${ix + 1} passt.` : x(fehler)}</div>
       <div class="ab-fig-knoepfe"><button class="knopf" data-a="figEgZurueck" data-key="${key}" ${p.length ? "" : "disabled"}>Letzten Punkt weg</button><button class="knopf" data-a="figEgNeu" data-key="${key}" ${p.length ? "" : "disabled"}>Neu zeichnen</button>${alle.length > 1 ? `<button class="knopf" data-a="figEgWeg" data-key="${key}">${wort} ${ix + 1} löschen</button>` : ""}</div>`;
   }

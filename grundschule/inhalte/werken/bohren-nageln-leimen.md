@@ -5,38 +5,57 @@ klassen: 3, 4
 kurz: Drillbohrer und Tischbohrmaschine, Nagel und Hammer, Schrauben mit Vorbohren, Holzverbindungen mit Leim.
 lehrplan: th26-we-8, th26-we-9, th10-we-10, th10-we-12, pr-te-tb2, pr-te-dah1, pr-ls-te12
 bild: werken/bohren.svg
+buch: swk 22, 26, 28–31, 39–43
 laender: th
 schlagworte: Bohren, Drillbohrer, Handbohrer, Nagelbohrer, Spitzbohrer, Vorstechen, Tischbohrmaschine, Maschinenschraubstock, Schutzbrille, Nageln, Hammer, Nagel, Nagellänge, Schrauben, Schraubendreher, Schlitz, Kreuzschlitz, Holzleim, Weißleim, Zwinge, Holzverbindung
 ---
 ## Sachinfo
+### Werkzeuge zum Bohren, Nageln, Spannen [[swk 39–43]]
+| Arbeitsmittel | Verwendungszweck in der Grundschule |
+|---|---|
+| **Hammer** | Nageln |
+| **Vorstecher** | Einstechen und Vorbereiten größerer Bohrungen. Hinweis: Aufsicht und Extrabelehrung erforderlich |
+| **Nagelbohrer gehärtet** | Herstellen von Bohrlöchern mit geringem Durchmesser in dünnes Material |
+| **Handversenker** | Versäubern, Glätten und Ansenken von Bohrlöchern |
+| **Akkubohrschrauber** | Schraubverbindungen; mit zweitem Akku, geringes Gewicht, Zubehör |
+| **Maschinenschraubstock** | Festspannen von Material beim Bohren mit der Bohrmaschine oder dem Akkuschrauber |
+| **Tischbohrmaschine** | für Lehrende. Hinweis: Einhalten der Arbeitsschutzhinweise lt. GUV (heute: DGUV); auf Maschinentisch verschraubt, mit Bohrfutterschutzklappe und Höhenverstellung |
+| **Schlitz- und Kreuzschraubendreher** | Festdrehen oder Lösen von Schraubverbindungen |
+| **Ring- und Maulschlüssel** | Verbesserte Kraftübertragung beim Festdrehen von Schraubverbindungen, Fixieren der Mutter |
+| **Schraubzwinge** | Festspannen von einzelnen Werkstückteilen, der Sägelade oder von Pressbrettern |
+| **Leim- oder Klemmzwinge** | Festspannen kleiner Werkstückteile zum Abbinden des Klebers |
+| **Klebepistole** | Fixierung oder Verbindung einzelner Teile |
+
+In den Arbeitsablaufplänen der Handreichung bohren die Lehrenden („Bohren (durch den Lehrenden)“ mit Bohrmaschine und Maschinenschraubstock); Akkuschrauber, Spiralbohrer und Tischbohrmaschine stehen beim Wasserrad unter „zur Differenzierung“, zusammen mit Gehrungssäge, Tischkreissäge, Maschinenschraubstock und persönlicher Schutzausrüstung.
+
 ### Vorstechen und Bohren von Hand
-- **Spitz- oder Nagelbohrer** (Vorstecher): kleines Loch vorstechen, damit der Bohrer nicht verläuft und Schrauben besser greifen.
+- **Spitz- oder Nagelbohrer** (Vorstecher): kleines Loch vorstechen, damit der Bohrer nicht verläuft und Schrauben besser greifen. [[ohne Beleg]]
 - **Drillbohrer** (Handbohrer): Durch Auf- und Abbewegen des Griffs auf einer gedrehten Stange dreht sich der kleine Bohrer abwechselnd nach links und rechts. Er eignet sich für dünne Löcher in **Sperrholz** (z. B. für Laubsäge-Innenausschnitte). Unter das Werkstück gehört ein **Abfallholz**, damit der Bohrer nicht in den Tisch fährt und das Loch hinten nicht ausfranst.
 
 ### Tischbohrmaschine
-Durchgangslöcher in **Vollholz** werden an der **Tischbohrmaschine** gebohrt – nur nach Einweisung, einzeln, unter Aufsicht:
+Durchgangslöcher in **Vollholz** werden an der **Tischbohrmaschine** gebohrt – nur nach Einweisung, einzeln, unter Aufsicht: [[ohne Beleg]]
 - Werkstück im **Maschinenschraubstock** spannen, Abfallholz unterlegen.
 - **Schutzbrille** tragen, lange Haare zusammenbinden, Schmuck und **Handschuhe** ablegen.
 - Bohrer gerade ansetzen, gleichmäßig und ohne Gewalt bohren, Späne nur bei Stillstand mit Pinsel entfernen.
 
 ### Nageln
-- Der **Nagel** soll etwa **2,5- bis 3-mal so lang** sein, wie das obere (anzunagelnde) Holzstück dick ist.
+- Der **Nagel** soll etwa **2,5- bis 3-mal so lang** sein, wie das obere (anzunagelnde) Holzstück dick ist. [[ohne Beleg]]
 - Nicht zu nah am Rand nageln, Nägel versetzt einschlagen – sonst spaltet das Holz.
 - Nagel mit einer Zange, Wäscheklammer oder durch ein Stück Karton halten, damit die Finger geschützt sind.
 - Hammer **am Stielende** fassen, erst leicht antippen, dann kräftiger schlagen, aus dem Handgelenk.
 - Krumme Nägel mit der Kneifzange oder der Klaue des Hammers herausziehen.
 
 ### Schrauben
-Schraubverbindungen sind **lösbar** und halten fester als Nägel. Holz **vorbohren** (Bohrer etwas dünner als die Schraube), passenden **Schraubendreher** wählen (Schlitz oder Kreuzschlitz, richtige Größe), mit Druck und gleichmäßigem Drehen **im Uhrzeigersinn** eindrehen („rechts rein, links raus“).
+Schraubverbindungen sind **lösbar** und halten fester als Nägel. Holz **vorbohren** (Bohrer etwas dünner als die Schraube), passenden **Schraubendreher** wählen (Schlitz oder Kreuzschlitz, richtige Größe), mit Druck und gleichmäßigem Drehen **im Uhrzeigersinn** eindrehen („rechts rein, links raus“). [[ohne Beleg]]
 
 ### Leimen
-**Holzleim** (Weißleim) verbindet Holzteile dauerhaft. Klebeflächen müssen sauber, trocken und staubfrei sein. Leim **dünn auf beide Flächen** auftragen, Teile zusammenfügen und mit **Zwingen** oder Gewichten **pressen**. Austretenden Leim sofort feucht abwischen (trockener Leim nimmt keine Beize oder Lasur an). Presszeit je nach Leim etwa 15–30 Minuten, voll belastbar nach einigen Stunden.
+**Holzleim** (Weißleim) verbindet Holzteile dauerhaft. Klebeflächen müssen sauber, trocken und staubfrei sein. Leim **dünn auf beide Flächen** auftragen, Teile zusammenfügen und mit **Zwingen** oder Gewichten **pressen**. Austretenden Leim sofort feucht abwischen (trockener Leim nimmt keine Beize oder Lasur an). Presszeit je nach Leim etwa 15–30 Minuten, voll belastbar nach einigen Stunden. [[ohne Beleg]]
 
 ## Typische Fehler
-- Ohne Unterlage bohren – der Bohrer fährt in den Tisch, das Holz franst aus.
-- Den Hammer kurz am Kopf fassen.
-- Zu dicke Schrauben ohne Vorbohren – das Holz spaltet.
-- Zu viel Leim und keine Pressung.
+- Ohne Unterlage bohren – der Bohrer fährt in den Tisch, das Holz franst aus. [[ohne Beleg]]
+- Den Hammer kurz am Kopf fassen. [[ohne Beleg]]
+- Zu dicke Schrauben ohne Vorbohren – das Holz spaltet. [[ohne Beleg]]
+- Zu viel Leim und keine Pressung. [[ohne Beleg]]
 
 ## Für Kinder
 Beim Bohren liegt immer ein **Abfallholz** unter dem Werkstück. An der Bohrmaschine trägst du eine **Schutzbrille** und **keine Handschuhe**. Den Nagel hältst du mit einer Wäscheklammer fest, den Hammer ganz hinten am Stiel. Schrauben drehst du **rechts rein, links raus**.
@@ -47,6 +66,8 @@ Beim Bohren liegt immer ein **Abfallholz** unter dem Werkstück. An der Bohrmasc
 ## Aufgaben
 - ★ Was legst du unter das Werkstück, wenn du bohrst? => ein Abfallholz
 - ★ Wie drehst du eine Schraube hinein? => im Uhrzeigersinn (rechts herum)
+- ★ Womit wird genagelt? => mit dem Hammer
+- ★★ Wozu dient eine Leimzwinge? => Sie hält kleine Werkstückteile fest, bis der Kleber abgebunden ist.
 - ★★ Ein Brett ist 10 mm dick. Wie lang sollte der Nagel ungefähr sein? => etwa 25 bis 30 mm
 - ★★ Womit hältst du einen kleinen Nagel, ohne dir auf die Finger zu schlagen? => mit einer Zange, Wäscheklammer oder einem Stück Karton
 - ★★ Warum bohrt man vor dem Schrauben vor? => damit das Holz nicht spaltet und die Schraube gerade hineingeht
@@ -55,15 +76,28 @@ Beim Bohren liegt immer ein **Abfallholz** unter dem Werkstück. An der Bohrmasc
 
 ## Versuche
 ### Welche Verbindung hält am besten?
-Je zwei Leisten werden genagelt, geschraubt und geleimt. Nach dem Trocknen werden sie belastet (Gewichte anhängen): Was hält am meisten?
+Je zwei Leisten werden genagelt, geschraubt und geleimt. Nach dem Trocknen werden sie belastet (Gewichte anhängen): Was hält am meisten? [[ohne Beleg]]
 
 ### Holz spaltet
-Nägel einmal nah am Rand und einmal weiter innen einschlagen. Was passiert?
+Nägel einmal nah am Rand und einmal weiter innen einschlagen. Was passiert? [[ohne Beleg]]
+
+### Stationenlernen: Fügbarkeit [[swk 28–29]]
+An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften von Holz und Kunststoffen. Prüfe, welche Arbeitsmittel besonders gut für welchen Werkstoff geeignet sind. Vervollständige die Tabelle.
+- **Station 3 – Fügbarkeit (kleben, schrauben, nageln):** Holzleim, Alleskleber (Gefahrstoffverordnung beachten!), Heißklebepistole; Leim- und Klebezwinge/Schraubzwinge; Sperrholz, Vollholz, Acrylglas, Polystyrolschaumstoff, textiler Werkstoff.
+- **Tabelle auf dem Arbeitsblatt:** kleben (Holzleim, Alleskleber, Heißklebepistole), nageln (Hammer), schrauben (Schraubendreher); an Station 1 außerdem bohren (Drillbohrer, Nagelbohrer).
+
+Die übrigen Stationen stehen bei [Sägen, Raspeln, Feilen, Schleifen](#/thema/werken/saegen-feilen-schleifen).
 
 ## Unterrichtsideen
-- **Nagelbrett-Bilder** (Fadenbilder mit Nägeln und Wolle).
-- **Kleiner Kasten oder Vogelfutterhaus** mit Nägeln oder Schrauben (Stückliste nutzen).
-- **Werkzeugführerschein Bohren** an der Tischbohrmaschine (einzeln mit Lehrkraft).
+### Aus der Handreichung [[swk 22, 26, 31]]
+- **Wasserrad** (Arbeitsablaufplan): Bohren (durch den Lehrenden) – Bohrmaschine, Maschinenschraubstock; Teile verbinden – Unterlage, Holzleim, Pinsel, Schraubzwingen. Mehr bei [Energie](#/thema/werken/energie-kraftwerk).
+- **Holzkonstruktion für die Wasserkraftanlage:** Prüfen des Materials – Schleifen der Kanten – Verbinden der Teile (Unterlage, Holzleim, Pinsel, Schraubzwingen).
+- **Labyrinth:** Leisten und Platten fügen – Holzleim, Alleskleber (Gefahrstoffverordnung beachten!); Loch in Deck- und Zwischenplatte bohren (Lehrende) – Bohrmaschine, Maschinenschraubstock, Spiralbohrer für Kunststoffe; Platten fügen – Alleskleber, Schraubzwinge.
+
+### Weitere Ideen
+- **Nagelbrett-Bilder** (Fadenbilder mit Nägeln und Wolle). [[ohne Beleg]]
+- **Kleiner Kasten oder Vogelfutterhaus** mit Nägeln oder Schrauben (Stückliste nutzen). [[ohne Beleg]]
+- **Werkzeugführerschein Bohren** an der Tischbohrmaschine (einzeln mit Lehrkraft). [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Nagel-Wettbewerb:** Wer schlägt einen Nagel mit den wenigsten Schlägen gerade ein?
@@ -79,5 +113,7 @@ Nägel einmal nah am Rand und einmal weiter innen einschlagen. Was passiert?
 - Drillbohrer: Handbohrer mit Drehstange
 - Tischbohrmaschine: elektrische Bohrmaschine auf einem Ständer
 - Zwinge: Klemme zum Pressen und Festhalten
+- Handversenker: glättet und senkt Bohrlöcher an
+- Maschinenschraubstock: spannt Material beim Bohren fest
 - Weißleim: Holzleim
 - lösbare Verbindung: lässt sich wieder trennen

@@ -1447,9 +1447,15 @@ function spiegelGen(d) {
   } else { d.sx = sw === "a" ? 1 : sw === "b" ? -1 : (Math.random() < .5 ? 1 : -1); d.sy = 1; }
   const zwei = d.achse === "zwei";
   if (d.figurArt === "eigen") {
-    // selbst gezeichnete halbe Figur (bzw. Viertel): Abstand von der Achse q, Zeile p
-    const o = spiegelEdOpt(d), zs = AB.figEd.fertig(d, "eigLinien", true).map(e => e.zu ? [...e.p, e.p[0]] : e.p);
-    d.figur = zs.map(zz => zz.map(([x, y]) => d.achse === "senkrecht" ? [o.w - x, y] : d.achse === "waagerecht" ? [o.h - y, x] : [o.w - x, o.h - y]));
+    // selbst gezeichnete halbe Figur (bzw. Viertel) – sie steht auf dem Blatt auf der Seite, auf der sie gezeichnet wurde
+    if (d.achse === "zwei") { d.sx = d.sy = 1; d.seite = "a"; }
+    else { if (d.seite !== "b") d.seite = "a"; d.sx = d.seite === "b" ? -1 : 1; }
+    const o = spiegelEdOpt(d);
+    // Seite gewechselt: die gezeichnete Figur mitspiegeln, damit sie an der Achse bleibt
+    if (d.eigSx && d.eigSx !== d.sx && d.achse !== "zwei") AB.figEd.liste(d, "eigLinien").forEach(e => { e.p = (e.p || []).map(([x, y]) => d.achse === "senkrecht" ? [o.w - x, y] : [x, o.h - y]); });
+    d.eigSx = d.sx;
+    const zs = AB.figEd.fertig(d, "eigLinien", true).map(e => e.zu ? [...e.p, e.p[0]] : e.p), li = d.sx === 1;
+    d.figur = zs.map(zz => zz.map(([x, y]) => d.achse === "senkrecht" ? [li ? o.w - x : x, y] : d.achse === "waagerecht" ? [li ? o.h - y : y, x] : [o.w - x, o.h - y]));
     return;
   }
   if (d.figurArt === "motiv") {
@@ -1491,8 +1497,9 @@ function spiegelGen(d) {
 /* Zeichenfläche für eigene Spiegelfiguren: senkrecht = linke Hälfte (Achse rechts), waagerecht = obere Hälfte (Achse unten), zwei = Viertel oben links */
 const spiegelEdOpt = d => {
   const hw = Math.floor((+d.breite || 16) / 2), hh = Math.floor((+d.hoehe || 12) / 2);
-  return d.achse === "senkrecht" ? { w: hw, h: +d.hoehe || 12, offen: true, achsen: { rechts: true }, wort: "Linie" }
-    : d.achse === "waagerecht" ? { w: +d.breite || 16, h: hh, offen: true, achsen: { unten: true }, wort: "Linie" }
+  const re = d.seite === "b"; // rechte bzw. untere Hälfte
+  return d.achse === "senkrecht" ? { w: hw, h: +d.hoehe || 12, offen: true, achsen: re ? { links: true } : { rechts: true }, wort: "Linie" }
+    : d.achse === "waagerecht" ? { w: +d.breite || 16, h: hh, offen: true, achsen: re ? { oben: true } : { unten: true }, wort: "Linie" }
     : { w: hw, h: hh, offen: true, achsen: { rechts: true, unten: true }, wort: "Linie" };
 };
 baustein("punktfeld", {
@@ -1502,11 +1509,13 @@ baustein("punktfeld", {
   f: [{ t: "wahl", k: "art", l: "Raster", o: [["karo", "Karo"], ["punkte", "Punkte"]] }, { t: "wahl", k: "achse", l: "Spiegelachse", o: [["senkrecht", "Senkrecht"], ["waagerecht", "Waagerecht"], ["zwei", "Zwei Achsen"], ["keine", "Keine"]], gen: true },
     { t: "wahl", k: "modus", l: "Aufgabe", o: [["spiegeln", "Spiegelbild zeichnen"], ["finden", "Achse finden"]], gen: true, wenn: d => d.achse === "senkrecht" || d.achse === "waagerecht" },
     { t: "wahl", k: "figurArt", l: "Figur", o: [["motiv", "Gegenstand"], ["zufall", "Zufällige Linien"], ["eigen", "Selbst zeichnen"]], gen: true, wenn: d => d.achse !== "keine" },
+    { t: "wahl", k: "seite", l: "Gezeichnet wird", o: [["a", "Links"], ["b", "Rechts"]], gen: true, wenn: d => d.achse === "senkrecht" && d.figurArt === "eigen" },
+    { t: "wahl", k: "seite", l: "Gezeichnet wird", o: [["a", "Oben"], ["b", "Unten"]], gen: true, wenn: d => d.achse === "waagerecht" && d.figurArt === "eigen" },
     { t: "eigen", k: "eigLinien", l: "Halbe Figur an der Achse zeichnen", wenn: d => d.achse !== "keine" && d.figurArt === "eigen", html: d => AB.figEd.html(d, "eigLinien", spiegelEdOpt(d)) },
     { t: "katwahl", k: "motiv", l: "Gegenstand", o: d => [["Zufällig", [["", "Passend zur Schwierigkeit"]]], ...[["leicht", "Leicht (nur Kästchenlinien)"], ["mittel", "Mittel (auch schräge Linien)"], ["knifflig", "Knifflig (viele Ecken, Teile ohne Achse)"]].map(([st, n]) => [n, motivListe(d.achse === "zwei", st).map(([k, m]) => [k, m.name])])], gen: true, wenn: d => d.achse !== "keine" && d.figurArt === "motiv" },
-    { t: "wahl", k: "seite", l: "Vorgegeben ist", o: [["zufall", "Abwechselnd"], ["a", "Links"], ["b", "Rechts"]], std: "zufall", gen: true, wenn: d => d.achse === "senkrecht" && d.modus !== "finden" },
-    { t: "wahl", k: "seite", l: "Vorgegeben ist", o: [["zufall", "Abwechselnd"], ["a", "Oben"], ["b", "Unten"]], std: "zufall", gen: true, wenn: d => d.achse === "waagerecht" && d.modus !== "finden" },
-    { t: "wahl", k: "seite", l: "Vorgegeben ist", o: [["zufall", "Abwechselnd"], ["a", "Oben links"], ["b", "Anderes Viertel"]], std: "zufall", gen: true, wenn: d => d.achse === "zwei" },
+    { t: "wahl", k: "seite", l: "Vorgegeben ist", o: [["zufall", "Abwechselnd"], ["a", "Links"], ["b", "Rechts"]], std: "zufall", gen: true, wenn: d => d.achse === "senkrecht" && d.modus !== "finden" && d.figurArt !== "eigen" },
+    { t: "wahl", k: "seite", l: "Vorgegeben ist", o: [["zufall", "Abwechselnd"], ["a", "Oben"], ["b", "Unten"]], std: "zufall", gen: true, wenn: d => d.achse === "waagerecht" && d.modus !== "finden" && d.figurArt !== "eigen" },
+    { t: "wahl", k: "seite", l: "Vorgegeben ist", o: [["zufall", "Abwechselnd"], ["a", "Oben links"], ["b", "Anderes Viertel"]], std: "zufall", gen: true, wenn: d => d.achse === "zwei" && d.figurArt !== "eigen" },
     { t: "zahl", k: "breite", l: "Breite (Kästchen)", min: 4, max: 40, step: 2, gen: true }, { t: "zahl", k: "hoehe", l: "Höhe (Kästchen)", min: 2, max: 40, step: 2, gen: true },
     { t: "wahl", k: "k", l: "Kästchen", o: [["5", "5 mm"], ["7", "7 mm"], ["10", "10 mm"]] }, { t: "wuerfel", wenn: d => d.achse !== "keine" }],
   gen: spiegelGen,
