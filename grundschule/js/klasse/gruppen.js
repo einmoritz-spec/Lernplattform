@@ -1,0 +1,212 @@
+/* Klassenwerkzeug Gruppen: Paare bis Fünfer oder feste Anzahl, Mischung zufällig / gemischt / ähnlich stark / Helfer-Paare.
+   Regeln („nicht zusammen“, „zusammen“) haben Vorrang, danach die Mischung, dann „nicht wie letztes Mal“.
+   Niveaus sind an der Tafel nie sichtbar – nur über das Auge der Lehrkraft. */
+(() => {
+  const { $, $$, ic, esc, uid, einst, speichern, anwesend, klasse, niveau, ohneKlasse, FARBEN, FARB_RAND } = KL;
+  const FARB_NAME = ["Blau", "Rot", "Grün", "Gelb", "Lila", "Türkis", "Rosa", "Oliv", "Orange", "Grau"];
+  const TIERE = ["Igel", "Füchse", "Eulen", "Bienen", "Frösche", "Hasen", "Dachse", "Spechte", "Rehe", "Mäuse", "Biber", "Otter"];
+  const MISCH = [["zufall", "Zufällig"], ["gemischt", "Gemischt"], ["aehnlich", "Ähnlich stark"], ["helfer", "Helfer-Paare"]];
+  let el, auge = false, warnungen = [], zieh = null;
+  const E = () => einst("gruppen", { art: "groesse", groesse: 4, anzahl: 6, rest: "gross", misch: "zufall", spalte: "allg", namen: "nummer", nichtWieder: true });
+
+  /* ---------- Gruppengrößen ---------- */
+  function groessen(n, e) {
+    if (!n) return [];
+    let g;
+    if (e.art === "anzahl") g = Math.max(1, Math.min(e.anzahl, n));
+    else { const s = e.groesse; g = Math.max(1, e.rest === "gross" ? Math.floor(n / s) : Math.ceil(n / s)); }
+    const basis = Math.floor(n / g), extra = n % g;
+    return Array.from({ length: g }, (_, i) => basis + (i < extra ? 1 : 0));
+  }
+
+  /* ---------- Bewertung einer Einteilung ---------- */
+  function bewerter(kinder, k, e) {
+    const idx = new Map(kinder.map((c, i) => [c.id, i]));
+    const lv = kinder.map(c => niveau(c, e.spalte));
+    const M = lv.reduce((a, b) => a + b, 0) / (lv.length || 1);
+    const regeln = (k.regeln || []).map(r => [r.typ, idx.get(r.a), idx.get(r.b), r]).filter(r => r[1] != null && r[2] != null);
+    // wer war zuletzt zusammen? (letzte Einteilung zählt stark, vorletzte schwach)
+    const zuletzt = new Map();
+    if (e.nichtWieder) (k.verlauf || []).slice(-2).forEach((v, vi) => v.forEach(gr => gr.forEach(a => gr.forEach(b => {
+      if (a < b && idx.has(a) && idx.has(b)) { const key = idx.get(a) + "," + idx.get(b); zuletzt.set(key, (zuletzt.get(key) || 0) + (vi === (k.verlauf.slice(-2).length - 1) ? 3 : 1)); }
+    }))));
+    return (gruppe /* Index → Gruppe */, gruppen /* Listen von Indizes */) => {
+      let c = 0;
+      for (const [typ, a, b] of regeln) { const gleich = gruppe[a] === gruppe[b]; if (typ === "nein" ? gleich : !gleich) c += 1000; }
+      for (const g of gruppen) {
+        if (!g.length) continue;
+        const l = g.map(i => lv[i]), m = l.reduce((x, y) => x + y, 0) / l.length;
+        const sd = Math.sqrt(l.reduce((x, y) => x + (y - m) ** 2, 0) / l.length);
+        if (e.misch === "gemischt" || (e.misch === "helfer" && g.length > 2)) c += (m - M) ** 2 * 6 * g.length + Math.max(0, 1.2 - sd) * 3;
+        else if (e.misch === "aehnlich") c += l.reduce((x, y) => x + (y - m) ** 2, 0) * 3;
+        else if (e.misch === "helfer") { const d = Math.max(...l) - Math.min(...l); c += (d - 2) ** 2 * 3; }
+        if (zuletzt.size) for (let i = 0; i < g.length; i++) for (let j = i + 1; j < g.length; j++) {
+          const a = Math.min(g[i], g[j]), b = Math.max(g[i], g[j]); c += zuletzt.get(a + "," + b) || 0;
+        }
+      }
+      return c;
+    };
+  }
+  const mischen = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  /* Startaufteilung passend zur Mischung, danach Tauschsuche */
+  function einteilen(kinder, k, e) {
+    const gr = groessen(kinder.length, e); if (!gr.length) return { gruppen: [], verletzt: [] };
+    const lv = kinder.map(c => niveau(c, e.spalte));
+    const kosten = bewerter(kinder, k, e);
+    const start = () => {
+      let ord = mischen(kinder.map((_, i) => i));
+      if (e.misch !== "zufall") ord.sort((a, b) => lv[b] - lv[a]); // stabil: Gleichstand bleibt zufällig
+      const gruppen = gr.map(() => []);
+      if (e.misch === "aehnlich") { let p = 0; gr.forEach((s, gi) => { for (let x = 0; x < s; x++) gruppen[gi].push(ord[p++]); }); }
+      else if (e.misch === "helfer" && gr.every(s => s <= 2)) { const h = Math.ceil(ord.length / 2); gr.forEach((s, gi) => { gruppen[gi].push(ord[gi]); if (s > 1) gruppen[gi].push(ord[gi + h]); }); }
+      else if (e.misch === "zufall") { let p = 0; gr.forEach((s, gi) => { for (let x = 0; x < s; x++) gruppen[gi].push(ord[p++]); }); }
+      else { // Schlangen-Verteilung: stark → schwach reihum hin und zurück
+        let gi = 0, dir = 1;
+        for (const i of ord) {
+          let tries = 0; while (gruppen[gi].length >= gr[gi] && tries++ < gr.length * 2) { gi += dir; if (gi >= gr.length || gi < 0) { dir *= -1; gi += dir; } }
+          gruppen[gi].push(i); gi += dir; if (gi >= gr.length || gi < 0) { dir *= -1; gi += dir; }
+        }
+      }
+      return gruppen;
+    };
+    let best = null, bestK = Infinity;
+    for (let neu = 0; neu < 6; neu++) {
+      const gruppen = start(), gruppe = [];
+      gruppen.forEach((g, gi) => g.forEach(i => gruppe[i] = gi));
+      let akt = kosten(gruppe, gruppen), temp = 2;
+      for (let it = 0; it < 6000 && akt > 0; it++) {
+        const a = Math.floor(Math.random() * kinder.length), b = Math.floor(Math.random() * kinder.length);
+        const ga = gruppe[a], gb = gruppe[b]; if (ga === gb) continue;
+        const ia = gruppen[ga].indexOf(a), ib = gruppen[gb].indexOf(b);
+        gruppen[ga][ia] = b; gruppen[gb][ib] = a; gruppe[a] = gb; gruppe[b] = ga;
+        const neuK = kosten(gruppe, gruppen);
+        if (neuK <= akt || Math.random() < Math.exp((akt - neuK) / temp)) akt = neuK;
+        else { gruppen[ga][ia] = a; gruppen[gb][ib] = b; gruppe[a] = ga; gruppe[b] = gb; }
+        temp *= .9993;
+      }
+      if (akt < bestK) { bestK = akt; best = gruppen.map(g => [...g]); }
+      if (bestK < 1) break;
+    }
+    const gruppe = []; best.forEach((g, gi) => g.forEach(i => gruppe[i] = gi));
+    const idx = new Map(kinder.map((c, i) => [c.id, i]));
+    const verletzt = (k.regeln || []).filter(r => idx.has(r.a) && idx.has(r.b) && (r.typ === "nein" ? gruppe[idx.get(r.a)] === gruppe[idx.get(r.b)] : gruppe[idx.get(r.a)] !== gruppe[idx.get(r.b)]));
+    // Bei „ähnlich stark“ nicht nach Stärke sortiert zeigen – die Reihenfolge verrät sonst die Niveaus
+    return { gruppen: mischen(best.map(g => mischen(g.map(i => kinder[i].id)))), verletzt };
+  }
+
+  /* ---------- Ansicht ---------- */
+  function gruppenName(i, e) { return e.namen === "farbe" ? FARB_NAME[i % FARB_NAME.length] : e.namen === "tier" ? TIERE[i % TIERE.length] : "Gruppe " + (i + 1); }
+  function sterne(m) { return m <= 2.2 ? "★" : m <= 3.6 ? "★★" : "★★★"; }
+  function merkenFuerVerlauf(k) {
+    // eine Einteilung zählt für „nicht wie letztes Mal“, wenn sie mindestens 1 Minute stand
+    if (k.aktuell && Date.now() - k.aktuell.zeit > 60e3 && !k.aktuell.gemerkt) { k.verlauf = [...(k.verlauf || []), k.aktuell.gruppen].slice(-5); k.aktuell.gemerkt = true; }
+  }
+  function bilden() {
+    const k = klasse(); merkenFuerVerlauf(k);
+    const r = einteilen(anwesend(k), k, E());
+    k.aktuell = { gruppen: r.gruppen, zeit: Date.now(), misch: E().misch };
+    warnungen = r.verletzt; speichern(); zeichne(true);
+  }
+  function zeichne(neu) {
+    const k = klasse();
+    if (!k || !k.kinder.length) { ohneKlasse(el, "Für Gruppen braucht es eine Klassenliste."); return; }
+    const e = E(), name = new Map(k.kinder.map(c => [c.id, c])), da = new Set(anwesend(k).map(c => c.id));
+    const gruppen = (k.aktuell?.gruppen || []).map(g => g.filter(id => name.has(id) && da.has(id))).filter(g => g.length);
+    const spalten = k.spalten || [{ id: "allg", name: "Allgemein" }];
+    const regelText = r => `${esc(name.get(r.a)?.name)} ${r.typ === "nein" ? "nicht mit" : "mit"} ${esc(name.get(r.b)?.name)}`;
+    const n = gruppen.length, maxG = Math.max(1, ...gruppen.map(g => g.length));
+    el.innerHTML = `<div class="kw-gruppen">
+      <div class="kw-g-leiste">
+        <div class="kw-seg" id="kwGArt">${[2, 3, 4, 5].map(s => `<button data-s="${s}" class="${e.art === "groesse" && e.groesse === s ? "an" : ""}">${["", "", "Paare", "Dreier", "Vierer", "Fünfer"][s]}</button>`).join("")}<button data-s="anz" class="${e.art === "anzahl" ? "an" : ""}">${e.art === "anzahl" ? `<span class="kw-g-anz"><i data-d="-1">−</i>${e.anzahl} Gruppen<i data-d="1">+</i></span>` : "Anzahl"}</button></div>
+        <div class="kw-seg" id="kwGMisch">${MISCH.map(([m, t]) => `<button data-m="${m}" class="${e.misch === m ? "an" : ""}" ${m === "helfer" && !(e.art === "groesse" && e.groesse === 2) ? "hidden" : ""}>${t}</button>`).join("")}</div>
+        <button class="kw-knopf haupt gross" id="kwGLos">${ic("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}Gruppen bilden</button>
+        <span class="kw-g-platz"></span>
+        <button class="kw-rund ${auge ? "an" : ""}" id="kwGAuge" data-tip="${auge ? "Niveaus verbergen" : "Niveaus zeigen (nur Lehrkraft)"}">${auge ? ic('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>') : ic('<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.2 6.3C3.6 8 2 12 2 12s3.5 7 10 7a9.6 9.6 0 0 0 4.4-1M9.9 9.9a3 3 0 0 0 4.2 4.2"/>')}</button>
+        <button class="kw-rund" id="kwGTeams" data-tip="Feste Teams">${ic("M6 3h12v18l-6-4-6 4z")}</button>
+        <button class="kw-rund" id="kwGMehr" data-tip="Einstellungen">${ic('<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>')}</button>
+      </div>
+      ${warnungen.length ? `<div class="kw-g-warn">${ic("M12 3l10 18H2zM12 10v5M12 18v.1")}Nicht einzuhalten: ${warnungen.map(regelText).join(" · ")}</div>` : ""}
+      <div class="kw-g-raster ${neu ? "neu" : ""}" style="--n:${n};--max:${maxG}">${gruppen.map((g, gi) => {
+        const l = g.map(id => niveau(name.get(id), e.spalte)), m = l.reduce((a, b) => a + b, 0) / l.length;
+        return `<div class="kw-g-karte" data-g="${gi}" style="--gf:${FARBEN[gi % FARBEN.length]};--gr:${FARB_RAND[gi % FARB_RAND.length]};--d:${gi * 60}ms">
+          <div class="kw-g-kopf"><b>${esc(gruppenName(gi, e))}</b>${auge ? `<span class="kw-g-schnitt" data-tip="Durchschnitt">${k.aktuell?.misch === "aehnlich" ? sterne(m) + " · " : ""}Ø ${m.toFixed(1).replace(".", ",")}</span>` : ""}</div>
+          <ul>${g.map(id => `<li data-id="${id}">${esc(name.get(id).name)}${auge ? `<i class="kw-niv n${niveau(name.get(id), e.spalte)}">${niveau(name.get(id), e.spalte)}</i>` : ""}</li>`).join("")}</ul></div>`;
+      }).join("") || `<button class="kw-g-start" id="kwGStart">${ic("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}<b>Gruppen bilden</b><small>${anwesend(k).length} Kinder da</small></button>`}</div>
+      ${auge && spalten.length > 1 ? `<div class="kw-g-spalte">Niveau nach <div class="kw-seg klein" id="kwGSpalte">${spalten.map(s => `<button data-s="${s.id}" class="${e.spalte === s.id ? "an" : ""}">${esc(s.name)}</button>`).join("")}</div></div>` : ""}
+    </div>`;
+    /* Gruppen gleichmäßig auf Reihen verteilen (nie eine einzelne Gruppe allein in der letzten Reihe) */
+    const raster = $(".kw-g-raster", el);
+    if (n) { const maxS = Math.max(1, Math.floor(raster.clientWidth / (innerWidth < 600 ? 150 : 210))), reihen = Math.ceil(n / Math.min(n, maxS)); raster.style.gridTemplateColumns = `repeat(${Math.ceil(n / reihen)}, minmax(0, 1fr))`; }
+    $("#kwGLos", el).onclick = bilden;
+    $("#kwGStart", el)?.addEventListener("click", bilden);
+    $("#kwGArt", el).onclick = ev => {
+      const d = ev.target.closest("[data-d]"); if (d) { e.anzahl = Math.max(2, Math.min(15, e.anzahl + +d.dataset.d)); speichern(); zeichne(); return; }
+      const b = ev.target.closest("button"); if (!b) return;
+      if (b.dataset.s === "anz") e.art = "anzahl"; else { e.art = "groesse"; e.groesse = +b.dataset.s; }
+      if (e.misch === "helfer" && !(e.art === "groesse" && e.groesse === 2)) e.misch = "gemischt";
+      speichern(); zeichne();
+    };
+    $("#kwGMisch", el).onclick = ev => { const b = ev.target.closest("button"); if (!b) return; e.misch = b.dataset.m; speichern(); zeichne(); };
+    $("#kwGAuge", el).onclick = () => { auge = !auge; zeichne(); };
+    $("#kwGSpalte", el)?.addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; e.spalte = b.dataset.s; speichern(); zeichne(); });
+    $("#kwGMehr", el).onclick = ev => KL.pop(ev.currentTarget, `
+      <div class="kw-pop-titel">Gruppen</div>
+      <div class="kw-pop-zeile"><span>Rest</span><div class="kw-seg klein" data-k="rest"><button data-v="gross" class="${e.rest === "gross" ? "an" : ""}">größere Gruppen</button><button data-v="klein" class="${e.rest === "klein" ? "an" : ""}">kleinere Gruppen</button></div></div>
+      <div class="kw-pop-zeile"><span>Namen</span><div class="kw-seg klein" data-k="namen"><button data-v="nummer" class="${e.namen === "nummer" ? "an" : ""}">Nummern</button><button data-v="farbe" class="${e.namen === "farbe" ? "an" : ""}">Farben</button><button data-v="tier" class="${e.namen === "tier" ? "an" : ""}">Tiere</button></div></div>
+      <label class="kw-pop-schalter"><input type="checkbox" ${e.nichtWieder ? "checked" : ""} data-k="nichtWieder"><span></span>Nicht wie letztes Mal</label>
+      <button class="kw-pop-eintrag" data-tun="kopieren">${ic("M8 8h12v12H8zM4 16V4h12")}Gruppen kopieren</button>`, p => {
+      p.onclick = ev2 => {
+        const b = ev2.target.closest(".kw-seg button");
+        if (b) { e[b.parentElement.dataset.k] = b.dataset.v; speichern(); zeichne(); $$("button", b.parentElement).forEach(x => x.classList.toggle("an", x === b)); }
+        if (ev2.target.closest("[data-tun=kopieren]")) {
+          navigator.clipboard?.writeText(gruppen.map((g, gi) => gruppenName(gi, e) + ": " + g.map(id => name.get(id).name).join(", ")).join("\n"));
+          ev2.target.closest("[data-tun]").innerHTML = ic("M5 12l5 5 9-10") + "Kopiert";
+        }
+      };
+      p.onchange = ev2 => { if (ev2.target.dataset.k) { e[ev2.target.dataset.k] = ev2.target.checked; speichern(); } };
+    });
+    $("#kwGTeams", el).onclick = ev => KL.pop(ev.currentTarget, `
+      <div class="kw-pop-titel">Feste Teams</div>
+      ${(k.teams || []).map(t => `<div class="kw-pop-team"><button class="kw-pop-eintrag" data-laden="${t.id}">${esc(t.name)}<small>${t.gruppen.length} Gruppen</small></button><button class="kw-mini" data-loeschen="${t.id}" data-tip="Löschen">${ic("M6 6l12 12M18 6L6 18")}</button></div>`).join("") || `<div class="kw-pop-leer">Noch keine</div>`}
+      ${gruppen.length ? `<div class="kw-pop-neu"><input placeholder="Name, z. B. Lesetandems" id="kwTeamName"><button class="kw-knopf haupt" data-sichern>Sichern</button></div>` : ""}`, p => {
+      p.onclick = ev2 => {
+        const l = ev2.target.closest("[data-laden]"), x = ev2.target.closest("[data-loeschen]");
+        if (l) { const t = k.teams.find(t => t.id === l.dataset.laden); merkenFuerVerlauf(k); k.aktuell = { gruppen: structuredClone(t.gruppen), zeit: Date.now(), misch: "fest" }; warnungen = []; speichern(); p.remove(); zeichne(true); }
+        if (x) { k.teams = k.teams.filter(t => t.id !== x.dataset.loeschen); speichern(); x.closest(".kw-pop-team").remove(); }
+        if (ev2.target.closest("[data-sichern]")) {
+          const nm = $("#kwTeamName", p).value.trim() || "Teams " + new Date().toLocaleDateString("de-DE");
+          k.teams = [...(k.teams || []), { id: uid(), name: nm, gruppen: structuredClone(gruppen) }]; speichern(); p.remove();
+        }
+      };
+      $("#kwTeamName", p)?.addEventListener("keydown", ev2 => { if (ev2.key === "Enter") $("[data-sichern]", p).click(); });
+    });
+    /* Namen per Ziehen in eine andere Gruppe setzen (Maus und Finger) */
+    $$(".kw-g-karte li", el).forEach(li => li.onpointerdown = ev => {
+      ev.preventDefault();
+      const r = li.getBoundingClientRect(), geist = li.cloneNode(true);
+      geist.className = "kw-g-geist"; geist.style.width = r.width + "px"; document.body.append(geist);
+      const setze = e2 => { geist.style.left = (e2.clientX - r.width / 2) + "px"; geist.style.top = (e2.clientY - r.height / 2) + "px"; };
+      setze(ev); li.classList.add("weg");
+      zieh = { id: li.dataset.id, von: +li.closest(".kw-g-karte").dataset.g };
+      const ziel = e2 => document.elementsFromPoint(e2.clientX, e2.clientY).find(x => x.classList?.contains("kw-g-karte"));
+      const mv = e2 => { setze(e2); $$(".kw-g-karte", el).forEach(c => c.classList.toggle("ziel", c === ziel(e2))); };
+      const up = e2 => {
+        removeEventListener("pointermove", mv); removeEventListener("pointerup", up); geist.remove();
+        const z = ziel(e2), nach = z ? +z.dataset.g : zieh.von;
+        if (nach !== zieh.von) {
+          const gs = gruppen.map(g => g.filter(id => id !== zieh.id)); gs[nach] = [...gs[nach], zieh.id];
+          k.aktuell.gruppen = gs.filter(g => g.length); speichern();
+        }
+        zieh = null; zeichne();
+      };
+      addEventListener("pointermove", mv); addEventListener("pointerup", up);
+    });
+  }
+
+  KL.werkzeug("gruppen", {
+    name: "Gruppen",
+    zeige(seite) { el = seite; auge = false; warnungen = []; zeichne(); },
+    weg() { const k = klasse(); if (k) { merkenFuerVerlauf(k); speichern(); } el = null; },
+  });
+  KL.einteilen = einteilen; // für Tests
+})();

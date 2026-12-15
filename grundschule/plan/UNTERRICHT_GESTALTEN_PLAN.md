@@ -41,14 +41,22 @@ Erst angehen, wenn er Material bringt oder eine Kategorie auswählt.
 - **Kopiervorlagen** (Ämterplan, Exit-Ticket, Spielkarten, Regelplakat) als Bausteine im Arbeitsblatt-Editor, eingeordnet unter einer Sammlung „Klassenleben“. Nur anlegen, wenn sie wirklich gebraucht werden.
 - Verknüpfungen: Einträge mit Fachbezug erscheinen auf der Themenseite unter „Unterrichtsideen“. Auf der Kategorieseite stehen passende Didaktik-Beiträge (z. B. Spiele ↔ `didaktik:spiele`).
 
-## Etappe 2 – Klassenwerkzeuge (Smartboard, Tafel)
-Ein Knopf in der Kopfzeile (Symbol Tafel, Taste **k**) öffnet ein Vollbild-Overlay mit Reitern. Es gibt keine Kachel auf der Startseite und kein Würfel-Werkzeug.
-1. **Timer / Lernuhr**: Restzeit als schrumpfende Scheibe (wie eine Time-Timer-Uhr), große Ziffern, Voreinstellungen 1/3/5/10/15 Min. und frei; Ende optisch, Ton nur optional. Am Ende ist die Scheibe grau, es wird nie rot geblinkt.
-2. **Geräuschampel**: nutzt das Mikrofon (Freigabe im Browser), alles bleibt lokal, nichts wird aufgenommen oder gespeichert. Die Schwelle lässt sich per Regler einstellen; die Ampel springt erst nach 2–3 s um, damit sie nicht flackert. Ohne Mikrofon gibt es eine Handschaltung.
-3. **Namen ziehen und Gruppen bilden**: Klassenliste mit Vornamen bzw. Kürzeln, nur auf dem Gerät gespeichert (IndexedDB) und nie im Repo. Funktionen: Ziehen ohne Wiederholung, Gruppen nach Größe oder Anzahl, Paare, „nicht zusammen“-Ausnahmen. Mehrere Klassen möglich.
-4. **Tafelansicht**: jedes Thema (Kindertext, Bilder, Merksätze, Wortschatz) groß und ohne Bedienelemente; Weiterblättern mit Pfeiltasten.
-5. **Ablaufplan für den Tag**: Symbolkarten (wie im Bild „Tagesrituale“) zum Anordnen, mit Haken für erledigte Punkte. Verknüpfung mit Etappe 3: Eine Stundenplanung lässt sich als Ablauf an die Tafel holen.
-- Alle Werkzeuge funktionieren offline und werden auf Smartboard (1920 px), Tablet und Handy geprüft.
+## Etappe 2 – Klassenwerkzeuge (Smartboard, Tafel) – in Arbeit
+Recherche (Dez. 2026): ClassroomScreen (26 Widgets, u. a. Timer, Visual Timer, Sound level mit Glättung, Traffic light, Work symbols, Randomizer, Group maker mit „getrennt/zusammen“, manuellem Verschieben und Rotation), Gruppen-Generatoren mit Regeln (Paare „auseinander/zusammen“, Größen höchstens um 1 verschieden, Hinweis, wenn eine Regel nicht erfüllbar ist), leistungsgemischte Gruppen (z. B. in Vierergruppen 1 stark, 2 mittel, 1 schwächer) und Verlauf, damit Gruppen sich nicht wiederholen. Lärmampeln: einstellbare Stufe, Glättung gegen Husten und Klappern, Ampelfarben.
+
+Aufruf: Knopf in der Kopfzeile bzw. Taste **k** → `#/klasse/<werkzeug>`. Die Unterleiste zeigt die Werkzeuge (←/→ wechseln), rechts die Klassenwahl und Vollbild; „h“ blendet die Kopfzeile aus (Tafelbetrieb). Code: `js/klasse/` (eine Datei je Werkzeug, wird erst beim ersten Aufruf geladen), `css/klasse.css`.
+
+Moritz' Vorgaben (15. Dez. 2026): Klassenliste mit Vornamen, nur auf dem Gerät. Regeln „x nicht mit y“ und „a mit b“. Für jedes Kind ein Leistungsniveau 1–5, damit Gruppen gleich stark (homogen) oder gemischt gebildet werden können, z. B. starke Gruppen für schwierige Aufgaben. Partner, Dreier, Vierer usw. Alles „wirklich richtig gut“.
+
+1. **Timer**: Scheibe wie ein Time Timer (Restzeit als Sektor) und große Ziffern; Voreinstellungen, +1 Min., Pause, Stoppuhr. Ton am Ende abschaltbar. Läuft beim Seitenwechsel weiter und ist dann als kleiner Chip in der Kopfzeile sichtbar. Tasten: Leertaste Start/Pause, r zurücksetzen, +/− Minute.
+2. **Lautstärke**: Mikrofon über den Browser, nur der Pegel, nichts wird aufgenommen. Ampel und Pegelbalken; die Schwellen für Gelb und Rot werden direkt am Balken verschoben. Empfindlichkeit und Glättung sind einstellbar, Rot kommt erst nach 1 s (Husten, Klappern zählen nicht), zurück erst nach 2 s. Ohne Mikrofon wird die Ampel per Hand geschaltet.
+3. **Arbeitsform**: Symbolkarten Sozialform (Einzel-, Partner-, Gruppenarbeit, Sitzkreis) und Lautstärke (Stille, Flüstern, leise sprechen) sowie Melden, Zuhören und Aufräumen. Eine Sozialform und eine Lautstärke werden groß nebeneinander gezeigt, dazu eine Zeile für den Auftrag. Läuft ein Timer, erscheint er klein mit.
+4. **Ablauf**: Tagesplan aus Symbolkarten (Fächer, Pausen, Morgenkreis …), optional mit Uhrzeiten. Vorlagen je Wochentag, heute veränderbar, mit Datum und Uhr. Die aktuelle Karte ergibt sich aus der Uhrzeit oder wird per Antippen gesetzt.
+5. **Namen ziehen**: rollende Namen, ohne Wiederholung, bis alle dran waren; Abwesende werden übersprungen. 1–3 Namen auf einmal.
+6. **Gruppen**: Paare, Dreier, Vierer, Fünfer oder eine Anzahl von Gruppen; der Rest geht auf größere oder kleinere Gruppen. Mischung **zufällig · gemischt · ähnlich stark · Helfer-Paare**, wahlweise nach Allgemein, Mathe, Deutsch …. Regeln werden immer eingehalten; ist eine Regel nicht erfüllbar, wird das gemeldet. „Nicht wie letztes Mal“ ist eingeschaltet. Namen lassen sich per Ziehen umsetzen, Gruppen speichern (feste Teams), Gruppennamen sind Nummern, Farben oder Tiere. Niveaus sind am Bildschirm **nie sichtbar**; nur der Auge-Schalter der Lehrkraft zeigt sie und schlägt bei ähnlich starken Gruppen ★ bis ★★★ für die Aufgaben vor.
+7. **Klassenliste**: mehrere Klassen, Namen einfügen (einer pro Zeile), Niveaus 1–5 je Spalte (Allgemein und frei hinzufügbar, z. B. Mathe und Deutsch; standardmäßig verdeckt), „heute abwesend“ (gilt nur für den Tag), Regeln, Sichern und Laden als Datei. Alles bleibt im Browser des Geräts (localStorage), nie im Repo oder in Links.
+8. Später (2b): **Tafelansicht** der Themen (Kindertext, Bilder, Merksätze groß, Pfeiltasten).
+- Alle Werkzeuge funktionieren offline und werden auf Smartboard (1920 px), Laptop, Tablet und Handy sowie im dunklen Modus geprüft.
 
 ## Etappe 3 – Stundenplanung (Verlaufsplan)
 Neuer Reiter **Planung** in „Unterricht gestalten“ (Unterleiste: Klassenleben · Didaktik · Planung).
@@ -91,6 +99,5 @@ Neuer Reiter **Planung** in „Unterricht gestalten“ (Unterleiste: Klassenlebe
 ---
 
 ### Offene Fragen an Moritz
-- Etappe 2: Klassenliste lokal speichern (nur Vornamen bzw. Kürzel) – in Ordnung so?
-- Etappe 3: Gibt es eine Vorlage bzw. Vorgaben für Unterrichtsentwürfe im Praxissemester?
-- Etappe 4: Ferien automatisch eintragen oder selbst eintragen?
+- Etappe 3: Vorlage für Unterrichtsentwürfe schickt Moritz.
+- Etappe 4 (entschieden): Ferien und Feiertage automatisch nach gewähltem Bundesland, wenn verlässliche Daten online zu finden sind (Feiertage lassen sich berechnen, Ferien aus den Beschlüssen der Länder bzw. KMK).

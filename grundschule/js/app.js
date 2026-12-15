@@ -1322,6 +1322,21 @@ function zeigeDidaktik(schluessel) {
   $(".eintrag.aktiv", leiste)?.scrollIntoView({ block: "nearest" });
 }
 
+/* ---------- Klassenwerkzeuge (js/klasse/, erst beim ersten Aufruf geladen) ---------- */
+const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform", "ablauf", "ziehen", "gruppen", "liste"];
+let klasseLaden = null;
+function klasseVorbereiten() {
+  return klasseLaden ||= (async () => {
+    const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "css/klasse.css"; document.head.append(l);
+    for (const d of KLASSE_DATEIEN) await new Promise((ok, fehl) => { const s = document.createElement("script"); s.src = `js/klasse/${d}.js`; s.onload = ok; s.onerror = fehl; document.head.append(s); });
+  })();
+}
+async function zeigeKlasse(werkzeug) {
+  try { await klasseVorbereiten(); } catch { haupt().innerHTML = `<div class="seite leer">Die Klassenwerkzeuge konnten nicht geladen werden.</div>`; return; }
+  KL.zeige(werkzeug, { kopf, unterleiste, haupt });
+  ls.set("klasseZuletzt", KL.aktiv);
+}
+
 /* ---------- Router ---------- */
 function eltern() {
   const p = location.hash.replace(/^#\/?/, "").split("/");
@@ -1365,6 +1380,7 @@ async function routeZeigen(p) {
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
   else if (p[0] === "gestalten") await zeigeGestalten(p[1], p[2]);
+  else if (p[0] === "klasse") await zeigeKlasse(p[1]);
   else zeigeStart();
 }
 
@@ -1426,6 +1442,7 @@ function binden() {
   document.addEventListener("pointerdown", e => { if (!menue.hidden && !e.target.closest("#gsMenue, #kMenue, .zt")) menueZu(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !menue.hidden) { e.stopImmediatePropagation(); menueZu(); } }, true);
   $("#kSuche").onclick = sucheAuf;
+  $("#kKlasse").onclick = () => { location.hash = "#/klasse/" + ls.get("klasseZuletzt", "timer"); };
   $("#kInfo").onclick = infoAuf;
   $("#kFach").onclick = fachbAuf;
   $("#kOffline").onclick = offlineAuf;
@@ -1473,6 +1490,7 @@ function binden() {
     else if (e.key === "h") document.body.classList.toggle("kopf-weg");
     else if (e.key === "m") location.hash = "#/merkliste";
     else if (e.key === "a") location.hash = "#/arbeitsblatt";
+    else if (e.key === "k" && !/^#\/klasse/.test(location.hash)) location.hash = "#/klasse/" + (ls.get("klasseZuletzt", "timer"));
   });
 }
 
