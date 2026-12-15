@@ -68,11 +68,16 @@ baustein("umschreiben", {
   anw: "Schreibe die Sätze neu.",
   f: [{ t: "lang", k: "text", l: "Sätze (je Zeile „Vorgabe = Lösung“)", zeilen: 7 },
     { t: "zahl", k: "zeilen", l: "Schreibzeilen je Satz (0 = passend)", min: 0, max: 6 },
+    { t: "katwahl", k: "wfSpeicher", l: "Wortspeicher: Wortfeld", get o() { return [["Kein Wortfeld", [["", "ohne Wortfeld"]]], ...(AB.wfGruppen?.() || [])]; }, wenn: () => !!AB.wfGruppen },
     { t: "an", k: "nummern", l: "Nummern" }, { t: "lin", k: "lin", l: "Lineatur" }],
   render(d, c) {
     const art = d.lin && AB.LINEATUR[d.lin] ? d.lin : c.lin, o = { fam: c.fam, size: c.size };
     const items = zeilenVon(d.text).map(z => { const i = z.indexOf(" = "); return i < 0 ? [z, ""] : [z.slice(0, i).trim(), z.slice(i + 3).trim()]; });
     let y = 0, svg = ""; const br = [], zonen = [];
+    /* Wortspeicher aus einem Wortfeld (Duden Grundschulwörterbuch S. 208–215, leichte Auswahl) */
+    const ws = d.wfSpeicher && AB.wfWoerter ? AB.wfWoerter(d.wfSpeicher) : [];
+    if (ws.length) { const s0 = satz([{ t: "Wortspeicher: ", b: true }, { t: ws.join(" · ") }], { w: c.w - 6, size: c.size * .9, fam: c.fam, x0: 3, y0: 2.5 });
+      svg += S.rect(0, 0, c.w, s0.h + 5, { fill: "#fff8de", farbe: "#e0a400", d: .35, rx: 2 }) + s0.svg; y = s0.h + 8; br.push(y - 3); }
     items.forEach(([v, l], i) => {
       const runs = [...(d.nummern !== false && items.length > 1 ? [{ t: (i + 1) + ". ", b: true }] : []), ...parse(v)];
       const s = satz(runs, { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += s.svg; y += s.h + 1;

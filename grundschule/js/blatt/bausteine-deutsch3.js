@@ -405,6 +405,7 @@ const WF_GWB = () => AB.quelleAus?.("gwb") ? [] : AB.WORTFELDER_GWB || [];
 const wfWoerter = (k, alle) => { const r = WF_GWB().find(x => x[0] === k); return r ? r[1].filter((w, i) => alle || r[4][i] === "1") : WORTFELDER[k] || []; };
 const wfGruppen = () => { const l = WF_GWB(); if (!l.length) return [["Wortfelder", Object.keys(WORTFELDER).map(k => [k, k])]];
   return ["Verben", "Adjektive", "Nomen", "Zeit und Häufigkeit"].map(g => [g, l.filter(r => r[3] === g).map(r => [r[0], r[0]])]).filter(g => g[1].length); };
+AB.wfWoerter = wfWoerter; AB.wfGruppen = wfGruppen;   // auch als Wortspeicher in „Schreibplan“ und „Sätze umschreiben“
 /* eigene Auswahl der Wörter je Wortfeld (Knöpfe am Baustein); gilt nur für das Wortfeld, zu dem sie gehört */
 const wfAuswahl = d => { const alle = wfWoerter(d.wort, true); if (d.wfFeld !== d.wort || d.wfAlleV !== !!d.wfAlle || !(d.wfWahl || []).some(w => alle.includes(w))) { d.wfWahl = wfWoerter(d.wort, d.wfAlle); d.wfFeld = d.wort; d.wfAlleV = !!d.wfAlle; } return d.wfWahl.filter(w => alle.includes(w)); };
 function wortfeldGen(d) { const ws = wfAuswahl(d); d.wahl = mischen(ws).slice(0, d.strahlen || 8); }

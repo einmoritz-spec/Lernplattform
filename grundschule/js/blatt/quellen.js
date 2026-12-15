@@ -110,10 +110,10 @@ AB.quelle({ id: "gsg", bild: "bilder/buecher/gsg.webp", cover: "Grund­schul­gr
 AB.quelle({ id: "gwb", bild: "bilder/buecher/gwb.webp", cover: "Grund­schul­wörter­buch", fach: "deutsch", farbe: "#c0392b", kurz: "Das Grundschulwörterbuch", titel: "Das Grundschulwörterbuch",
   autoren: "", verlag: "Duden", jahr: "2012", pdf: "literatur/duden/gwb.pdf",
   text: "Wörterbuch für die Grundschule mit rund 6000 Stichwörtern. Daraus stammen die echten Seitenzahlen der Wörterbuch-Aufgaben, die Wortfelder („Sag es besser!“), die Merkwörter und die schwierigen Verbformen.",
-  inhalt: [{ name: "Wörterverzeichnis (S. 8–201)", grund: "Seitenzahlen und Wörter der Aufgaben im Baustein „Im Wörterbuch nachschlagen“" },
+  inhalt: [{ name: "Wörterverzeichnis (S. 8–201)", grund: "Seitenzahlen und Wörter der Aufgaben im Baustein „Im Wörterbuch nachschlagen“ (auch steht nach … und vor …, Haupteintrag, Wort zerlegen, schwieriger Anfang); Artikel und Mehrzahl für eigene Nomen im Baustein „Nomen“" },
     { name: "Merkwörter (S. 206–207)", grund: "Wortlisten für Suchsel, Rätsel und andere Wort-Bausteine" },
-    { name: "Sag es besser! (S. 208–215)", grund: "Wortfelder im Baustein „Wortfeld“" },
-    { name: "Schwierige Verbformen (S. 216–222)", grund: "Verbformen für eigene Eingaben bei Zeitformen und Konjugieren" },
+    { name: "Sag es besser! (S. 208–215)", grund: "Wortfelder im Baustein „Wortfeld“, als Wortspeicher in „Schreibplan“ und „Sätze umschreiben“" },
+    { name: "Schwierige Verbformen (S. 216–222)", grund: "Verbformen für eigene Eingaben bei Zeitformen und Konjugieren; Karten „Schwierige Verbformen“ in der Sammlung Sprache untersuchen (Regeln und Übersichten)" },
     { name: "Fachbegriffe (S. 256)", grund: "Fachbegriffe Konsonant und Synonym" }] });
 
 AB.quelle({ id: "ssf", bild: "bilder/buecher/ssf.webp", cover: "So schreibe ich fehler­frei", fach: "deutsch", farbe: "#2b8a3e", kurz: "So schreibe ich fehlerfrei", titel: "So schreibe ich fehlerfrei in der Grundschule",
@@ -121,6 +121,7 @@ AB.quelle({ id: "ssf", bild: "bilder/buecher/ssf.webp", cover: "So schreibe ich 
   text: "Übungsheft zu fünf Rechtschreibstrategien: Mitsprechen, Nachdenken, Merken, Nachschlagen und Kontrollieren, mit Diktaten. Die Übungen stehen als fertige Blätter bei Deutsch → Rechtschreiben, die Nachschlage-Übungen im Baustein „Im Wörterbuch nachschlagen“, die Strategien des Hefts im Baustein „Rechtschreibstrategien“.",
   inhalt: [{ name: "Übungsseiten und Diktate", grund: "Sammlung Rechtschreiben → Arbeitsblätter (Chips Mitsprechen, Nachdenken, Merken, Nachschlagen, Kontrollieren, Diktate)" },
     { name: "Nachschlagen (S. 48, 49, 52)", grund: "Baustein „Im Wörterbuch nachschlagen“" },
+    { name: "Nachschlagen (S. 46, 50, 56, 57) und S. 23", grund: "Blätter in der Sammlung Rechtschreiben → Arbeitsblätter (Chip Nachschlagen bzw. Nachdenken)" },
     { name: "Seiten, die an Bildern des Hefts hängen", grund: "nicht übernommen (S. 8, 9, 13, 16, 27, 47, 51, 55, 58, 59, 69)" }] });
 
 AB.quelle({ id: "mmg", bild: "bilder/buecher/mmg.webp", cover: "Mach mit! Gram­matik", fach: "deutsch", farbe: "#e67e22", kurz: "Mach mit! Grammatik 3./4. Klasse", titel: "Mach mit! Eltern-Kind-Lerntraining Grammatik 3./4. Klasse",
