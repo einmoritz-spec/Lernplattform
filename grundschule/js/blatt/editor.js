@@ -574,6 +574,7 @@ function auswahlFelder() {
   const vorne = [];
   if (def.stufen) vorne.push({ t: "stufe" });
   if (hatBeispiel(b)) vorne.push({ t: "an", k: "bsp", l: "Erstes als Beispiel ausfüllen" });
+  if (AB.formatNeuer?.(b)) vorne.unshift({ t: "knopf", a: "fmtNeu", l: "Auf neue Fassung aktualisieren" });
   const hinten = def.umbruch ? [] : [{ t: "breite" }];
   if (def.anw !== undefined && (def.anw !== "" || b.anw)) hinten.push({ t: "anw" });
   if (b.typ === "bild") hinten.push({ t: "knopf", a: "freiMachen", l: "Frei auf der Seite platzieren" });
@@ -1018,6 +1019,7 @@ function bibMenue(ev, el) {
   const typ = el.dataset.typ; if (!typ || el.dataset.eigen || el.classList.contains("ab-schnell-el")) return;
   const rec = el.dataset.samml ? sammlRec(el.dataset.samml) : recVon({ neu: typ, preset: el.dataset.preset, vor: el.dataset.vor, el }), einfach = !el.dataset.preset && !el.dataset.vor;
   ev.preventDefault(); $(".ab-pop")?.remove();
+  if (el.dataset.fmt) return formatMenue(ev, el, rec);
   const pop = document.createElement("div"); pop.className = "ab-pop ab-kmenue";
   pop.innerHTML = `<div class="ab-km-liste">` + (rec ? `<button data-bm="fav">${svgP(RAIL_EXTRA.fav[1])}<span>${istFav(rec) ? "Aus Favoriten entfernen" : "Zu Favoriten"}</span></button>` : "") + (einfach ? `<button data-bm="aus">${IC.augeZu}<span>Ausblenden</span></button><button data-bm="verz">${IC.kategorie}<span>Baustein-Verzeichnis öffnen</span></button>` : "") + `</div>`;
   document.body.appendChild(pop);
@@ -1029,10 +1031,55 @@ function bibMenue(ev, el) {
     if (a === "fav") { favUmschalten(rec); meldung(istFav(rec) ? `„${rec.name}“ bei den Favoriten` : `„${rec.name}“ aus den Favoriten entfernt`); return; }
     if (a === "aus") { bbSetze(typ, "aus"); baueBib(); meldung(`„${B[typ]?.name || typ}“ ausgeblendet – im Baustein-Verzeichnis wieder einblendbar`); } else dateiZeigen("bausteine"); };
 }
+/* Rechtsklick auf ein eigenes Format: bearbeiten, duplizieren, ausblenden (Löschen nur im Verzeichnis) */
+function formatMenue(ev, el, rec) {
+  const id = el.dataset.fmt, f = AB.formatHolen?.(id); if (!f) return;
+  const pop = document.createElement("div"); pop.className = "ab-pop ab-kmenue";
+  pop.innerHTML = `<div class="ab-km-liste">${rec ? `<button data-bm="fav">${svgP(RAIL_EXTRA.fav[1])}<span>${istFav(rec) ? "Aus Favoriten entfernen" : "Zu Favoriten"}</span></button>` : ""}<button data-bm="fmtEdit">${IC.stift || FMT_STIFT}<span>Im Designer bearbeiten</span></button><button data-bm="fmtDupl">${IC.kopie || satzIc}<span>Duplizieren</span></button><button data-bm="fmtAus">${IC.augeZu}<span>Ausblenden</span></button></div>`;
+  document.body.appendChild(pop);
+  pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, ev.clientX)) + "px"; pop.style.top = Math.max(8, Math.min(innerHeight - pop.offsetHeight - 8, ev.clientY)) + "px";
+  const zu = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
+  const aussen = e => { if (!pop.contains(e.target)) zu(); }, taste = e => { if (e.key === "Escape") { e.stopImmediatePropagation(); zu(); } };
+  setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
+  pop.onclick = async e => { const a = e.target.closest("[data-bm]")?.dataset.bm; if (!a) return; zu();
+    if (a === "fav") { favUmschalten(rec); return; }
+    if (a === "fmtEdit") return formatOeffnen(f);
+    if (a === "fmtDupl") { const k = JSON.parse(JSON.stringify(f)); k.id = uid(); k.v = 1; k.name = (f.name || "Format") + " (Kopie)"; await ABSpeicher.eigenesSpeichern(k); baueBib(); meldung(`„${k.name}“ angelegt`); return; }
+    if (a === "fmtAus") { await ABSpeicher.eigenesSpeichern({ ...f, aus: true }); bsVorschauCache?.clear?.(); baueBib(); meldung(`„${f.name}“ ausgeblendet – im Baustein-Verzeichnis unter „Eigene Formate“ wieder einblendbar`); }
+  };
+}
+/* Designer öffnen (erst beim ersten Mal laden) */
+async function formatOeffnen(fmt) {
+  if (!window.ABDesigner) {
+    if (!document.querySelector('link[href="css/designer.css"]')) { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "css/designer.css"; document.head.appendChild(l); }
+    await app.ladeSkript("js/blatt/designer.js");
+  }
+  window.ABDesigner?.oeffnen(fmt || null);
+}
+/* Verzeichnis: eigene Formate ein-/ausblenden, bearbeiten, endgültig löschen */
+function formateIn(h) {
+  const alle = (ABSpeicher.eigene("format") || []).slice().sort((a, b) => (a.name || "").localeCompare(b.name || "", "de"));
+  const fachName = k => (KAT.find(x => x[0] === k) || [k, k])[1];
+  const karte = f => `<div class="ab-bbk ${f.aus ? "aus" : "an"}" data-fmt="${esc(f.id)}"><span class="ab-bbk-ic">${FMT_STIFT}</span><span class="ab-bbk-name"><b>${esc(f.name || "Ohne Namen")}</b><small>${esc(fachName(f.fach || "text"))}${f.bereich ? " · " + esc(f.bereich) : ""}</small></span>
+    <span class="ab-bbk-wz"><button data-bbfmt="edit" class="ab-bbk-auge" data-tip="Im Designer bearbeiten">${FMT_STIFT}</button><button data-bbfmt="${f.aus ? "an" : "aus"}" class="ab-bbk-auge ${f.aus ? "" : "an"}" data-tip="${f.aus ? "Einblenden" : "Ausblenden"}">${f.aus ? IC.augeZu : IC.auge}</button><button data-bbfmt="weg" class="ab-bbk-muell" data-tip="Endgültig löschen">${IC.muell}</button></span></div>`;
+  h.innerHTML = `<div class="ab-bb-titel"><h2>Baustein-Verzeichnis</h2>${ansSeg()}</div>
+    ${alle.length ? `<section class="ab-bb-gruppe"><h3>Eigene Formate<span>${alle.length}</span></h3><div class="ab-bb-raster ab-bb-fmt">${alle.map(karte).join("")}</div></section>` : `<p class="ab-bb-leer">Noch keine eigenen Formate.</p>`}`;
+  h.onclick = async e => {
+    const an = e.target.closest("[data-bbans] button"); if (an) { bbAns = an.dataset.v; return bausteineIn(h); }
+    const b = e.target.closest("[data-bbfmt]"), id = e.target.closest(".ab-bbk")?.dataset.fmt, f = id && AB.formatHolen(id); if (!b || !f) return;
+    const a = b.dataset.bbfmt;
+    if (a === "edit") return formatOeffnen(f);
+    if (a === "weg") { if (!confirm(`„${f.name}“ endgültig löschen? Bereits benutzte Blätter bleiben unverändert.`)) return; await ABSpeicher.eigenesLoeschen(id); }
+    else await ABSpeicher.eigenesSpeichern({ ...f, aus: a === "aus" || undefined });
+    if (a === "an") delete AB.formatHolen(id).aus;
+    bsVorschauCache?.clear?.(); const sy = h.scrollTop; formateIn(h); baueBib(); h.scrollTop = sy;
+  };
+}
 let bbAns = "bausteine";
-const ansSeg = () => `<div class="ab-seg ab-bb-ans" data-bbans>${[["bausteine", "Bausteine"], ["buecher", "Bücher"]].map(([v, t]) => `<button data-v="${v}" class="${bbAns === v ? "an" : ""}">${t}</button>`).join("")}</div>`;
+const ansSeg = () => `<div class="ab-seg ab-bb-ans" data-bbans>${[["bausteine", "Bausteine"], ["buecher", "Bücher"], ...(ABSpeicher.eigene("format")?.length ? [["formate", "Eigene Formate"]] : [])].map(([v, t]) => `<button data-v="${v}" class="${bbAns === v ? "an" : ""}">${t}</button>`).join("")}</div>`;
 function bausteineIn(h) {
   if (bbAns === "buecher") return buecherIn(h);
+  if (bbAns === "formate") return formateIn(h);
   const alle = Object.values(B).filter(d => !d.versteckt && d.name), q = (bbQ || "").toLowerCase();
   const stat = d => bbWeg(d.typ) ? "weg" : bbAus(d.typ) ? "aus" : "an", n = { an: 0, aus: 0, weg: 0 }; alle.forEach(d => n[stat(d)]++);
   const treffer = d => (bbF === "alle" ? stat(d) !== "weg" : stat(d) === bbF) && (!q || (d.name + " " + (d.such || "")).toLowerCase().includes(q));
@@ -1278,8 +1325,9 @@ const satzVon = r => r.satz || (r.typ === "material" && r.vor && !r.samml ? (() 
 function recKnopf(r, mitOrt) {
   const kl = r.kl || B[r.typ]?.klasse, satz = satzVon(r);
   if (r.samml) return `<button class="ab-bib-el ab-smg" data-typ="${r.typ}" data-samml="${esc(r.samml)}"${r.themen ? ` title="${esc(r.themen)}"` : ""} data-such="${esc((r.such || r.name) + klSuch(kl))}">${satzIc}<span class="ab-bib-name"><b>${klName(r.name, kl)}</b>${r.themen ? `<small class="ab-smg-th">${esc((mitOrt && r.unter ? r.unter + ": " : "") + r.themen)}</small>` : ""}</span><small class="ab-satz-n" data-n="${r.n}">${r.n}</small></button>`;
-  return `<button class="ab-bib-el${satz ? " ab-satz-el" : ""}${r.typ === "material" ? " ab-mat-el" : ""}" data-typ="${r.typ}"${r.preset ? ` data-preset="${esc(r.preset)}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""}${satz ? ` data-satz="${esc(satz)}"` : ""} data-such="${esc(((r.such || r.name) + klSuch(kl)).toLowerCase())}">${satz ? satzIc : svgP(r.ic)}<span class="ab-bib-name">${klName(r.name, kl)}</span>${satz && r.n ? `<small class="ab-satz-n">${r.n}</small>` : ""}</button>`;
+  return `<button class="ab-bib-el${satz ? " ab-satz-el" : ""}${r.typ === "material" ? " ab-mat-el" : ""}" data-typ="${r.typ}"${r.preset ? ` data-preset="${esc(r.preset)}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""}${r.eigenFmt ? ` data-fmt="${esc(r.eigenFmt)}"` : ""}${satz ? ` data-satz="${esc(satz)}"` : ""} data-such="${esc(((r.such || r.name) + klSuch(kl)).toLowerCase())}">${satz ? satzIc : svgP(r.ic)}<span class="ab-bib-name">${klName(r.name, kl)}${r.eigenFmt ? FMT_STIFT : ""}</span>${satz && r.n ? `<small class="ab-satz-n">${r.n}</small>` : ""}</button>`;
 }
+const FMT_STIFT = `<svg class="ab-fmt-stift" viewBox="0 0 24 24" aria-label="eigenes Format"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></svg>`;
 const satzIc = `<svg viewBox="0 0 24 24"><path d="M8 3h11v14H8zM5 6v15h11"/></svg>`;
 const recEl = r => recKnopf(r, true);
 function recVon(info) {
@@ -1328,14 +1376,14 @@ function bibDaten() {
     if (k === "sache" && tf.get(SACHE_FACH)) bereiche.push(...thBer(SACHE_FACH, tf.get(SACHE_FACH)));
     // fertiges Material (Sammlungen, Kopiervorlagen) in seinen Bereich; fehlt der Bereich, an der Stelle aus UNTER bzw. am Ende anlegen
     const reihe = (UNTER[k] || []).map(u => u[0]);
-    for (const x of AB.bibExtra ? AB.bibExtra(k) : []) {
+    for (const x of [...(AB.bibExtra ? AB.bibExtra(k) : []), ...(AB.formatExtra ? AB.formatExtra(k) : [])]) {
       let b = bereiche.find(y => y.name === x.bereich);
       if (!b) {
         b = { name: x.bereich, id: k + "/" + x.bereich, ds: [], kl: x.kl };
         const i = reihe.indexOf(x.bereich), vor = i < 0 ? -1 : bereiche.findIndex(y => reihe.indexOf(y.name) > i || reihe.indexOf(y.name) < 0);
         vor < 0 ? bereiche.push(b) : bereiche.splice(vor, 0, b);
       }
-      b.extra = x.zeilen.map(z => z.art === "sammlung" ? sammlRec(z.id) : z.art === "rec" ? z.rec : blattRec(z.e)).filter(Boolean).map(r => b.kl && r.kl === b.kl ? { ...r, kl: "" } : r);
+      b.extra = [...(b.extra || []), ...x.zeilen.map(z => z.art === "sammlung" ? sammlRec(z.id) : z.art === "rec" ? z.rec : blattRec(z.e)).filter(Boolean).map(r => b.kl && r.kl === b.kl ? { ...r, kl: "" } : r)];
     }
     if (bereiche.length) out.push({ key: k, name: n, bereiche });
     if (k === "sache") for (const [fk, f] of tf) if (fk !== SACHE_FACH) out.push({ key: "f:" + fk, name: f.name, bereiche: thBer(fk, f) });
@@ -3322,6 +3370,7 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "wuerfel") { merken(); delete d.zugSig; delete d.tx; delete d.buch; def.gen(d); geaendert(true); }
     else if (a === "suchselRi") { merken(); d.ri = [...bt.dataset.v]; def.gen(d); geaendert(true); }
     else if (a === "suchselGroesse") { merken(); d.groesse = +bt.dataset.v; def.gen(d); geaendert(true); }
+    else if (a === "fmtNeu") { const f = AB.formatNeuer(d); if (f) { merken(); AB.formatAktualisieren(d, f); def.gen(d); geaendert(true); meldung("Neue Fassung übernommen"); } }
     else if (a === "hochladen") { const r = await bildHochladen(); if (r) { merken(); Object.assign(d, r); geaendert(true); } }
     else if (a === "bgHoch") { const r = await bildHochladen(); if (r) { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = r; geaendert(true); } }
     else if (a === "bgGalerie") galerie(r => { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = r; geaendert(true); });
@@ -3928,5 +3977,8 @@ function ausgabeIn(h, seite) {
     : `<h2>Exportieren</h2>${reihe("pdf", "PDF", IC.pdf)}${reihe("word", "Word (bearbeitbar)", IC.word)}`;
   h.onclick = e => { const b = e.target.closest(".ab-ausgabe"); if (!b) return; const { wie, art } = b.dataset; if (wie === "druck") drucken(art); else exportieren(wie, art); };
 }
-return { zeige, weg, neuZeichnen: () => { try { zeichne(); } catch (err) { console.error(err); } } };
+return { zeige, weg, neuZeichnen: () => { try { zeichne(); } catch (err) { console.error(err); } },
+  dateiZeigen, galerie, formatOeffnen, bibNeu: () => { bsVorschauCache?.clear?.(); baueBib(); },
+  bereicheVon: fach => (UNTER[fach] || []).map(u => u[0]),
+  waehle: id => { if (!doc?.bs.some(b => b.id === id)) return; wahl = id; wahlFrei = null; zeichne(); zeigeEig(); } };
 })();

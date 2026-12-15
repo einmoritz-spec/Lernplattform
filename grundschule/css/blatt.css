@@ -1724,3 +1724,11 @@ body.ab-dunkel .ab-bib-vs svg{filter:invert(1) hue-rotate(180deg) contrast(.78) 
 .ab-fmtliste tr:hover td.weg button,.ab-fmtliste td.weg button:focus{opacity:1}
 .ab-fmtliste-neu{align-self:flex-start;border:0;background:none;color:var(--akzent);font:700 13px Nunito;cursor:pointer;padding:2px 0}
 .ab-fmtliste .leer{color:var(--grau,#8a939d);font-size:13px;margin:0}
+/* eigene Formate: kleiner Stift hinter dem Namen in der Bausteinliste, Symbol im Verzeichnis */
+.ab-fmt-stift{display:inline-block;width:11px;height:11px;margin-left:5px;vertical-align:-1px;fill:none;stroke:var(--hell);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ab-bbk-ic .ab-fmt-stift,.ab-bbk-auge .ab-fmt-stift,.ab-km-liste .ab-fmt-stift{width:18px;height:18px;margin:0;vertical-align:0;stroke:currentColor;stroke-width:1.7}
+.ab-bbk-name small{display:block;color:var(--grau,#8a939d);font-size:12px;font-weight:600}
+.ab-bb-raster.ab-bb-fmt{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.ab-bb-fmt .ab-bbk-name{flex:1;min-width:0;line-height:1.3}
+.ab-bb-fmt .ab-bbk-name b{display:block;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ab-bb-fmt .ab-bbk-ic{color:var(--akzent)}
