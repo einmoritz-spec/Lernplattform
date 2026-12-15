@@ -1,0 +1,101 @@
+/* Bücher und Hefte, aus denen Aufgaben im Arbeitsblatt-Editor stammen (Baustein-Verzeichnis → „Bücher“).
+   Jede Quelle sagt, was ihr gehört: eigene Baustein-Typen, Bildersätze, Materialgruppen, Sammlungen, Steckbriefe, fertige Blätter.
+   Wird ein Buch ausgeblendet (AB.quelleAus), verschwindet all das aus Liste, Browser, Suche, Pop-ups und Themen-Vorschlägen;
+   schon benutzte Blätter bleiben unverändert. Reihen (BZfE, BMLEH) sind ein Eintrag, ihre Hefte im Detail einzeln schaltbar.
+   Inhaltsverzeichnis: „inhalt“ von Hand (Kapitel des Buchs mit Ort im Editor) oder aus den Daten gezählt (inhaltAuto). */
+(() => {
+"use strict";
+window.AB = window.AB || {};
+const Q = AB.QUELLEN = [];
+AB.quelle = def => { Q.push(def); return def; };
+
+/* ---------- Zuordnung: was gehört zu welcher Quelle? ---------- */
+const typQ = () => { const m = {}; for (const q of Q) for (const t of q.typen || []) m[t] = q.id; return m; };
+const satzQ = () => { const m = {}; for (const q of Q) for (const s of q.bildsaetze || []) m[s] = q.id; return m; };
+AB.quelleVonTyp = t => typQ()[t] || null;
+AB.quelleVonMaterial = e => { const qs = e?.ort?.quelle; if (!qs) return null; for (const q of Q) if ((q.material || []).includes(qs)) return q.id; return null; };
+/* Steckbriefe: „Waldfibel S. 12–13“ → Heft der Reihe */
+const heftName = s => String(s?.quelle || "").replace(/\s*S\..*$/, "").trim();
+AB.quelleVonSteckbrief = s => { const h = heftName(s); for (const q of Q) { if ((q.steckbriefe || []).includes(h)) return q.id + (q.hefte ? ":" + h : ""); } return null; };
+AB.quelleVonBildsatz = (id, def) => { if (satzQ()[id]) return [satzQ()[id]]; return def?.qs || []; };
+
+/* ausgeblendete Bücher: der Editor setzt AB.buecherAus (Baustein-Verzeichnis); auf den Themenseiten aus dem Speicher gelesen */
+AB.buecherAus = AB.buecherAus || (() => { try { return JSON.parse(localStorage.getItem("gsp.abBausteine") || "{}").buecher || []; } catch { return []; } });
+/* ausgeblendet? Hefte einer Reihe: „bmleh:Waldfibel“ – aus, wenn das Heft oder die ganze Reihe aus ist */
+AB.quelleAus = id => { if (!id) return false; const aus = AB.buecherAus?.() || []; return aus.includes(id) || (id.includes(":") && aus.includes(id.split(":")[0])); };
+AB.typBuchAus = t => AB.quelleAus(AB.quelleVonTyp(t));
+AB.bildsatzAus = (id, def) => { const qs = AB.quelleVonBildsatz(id, def); return qs.length > 0 && qs.every(AB.quelleAus); };
+AB.steckbriefAus = s => AB.quelleAus(AB.quelleVonSteckbrief(s));
+AB.materialAus = e => AB.quelleAus(AB.quelleVonMaterial(e));
+/* Themen-Bausteine (Bibliothek Fach → Thema): Eintrag aus, wenn sein Typ oder sein Bildersatz zu einem ausgeblendeten Buch gehört */
+AB.themenEintragAus = e => AB.typBuchAus(e.typ) || (e.typ === "bildwort" || e.typ === "memory" || e.typ === "domino") && e.d?.satz && AB.bildsatzAus(e.d.satz, AB.bildsaetze?.[e.d.satz]);
+
+/* ---------- Inhalt und Anzahl, aus den Daten gezählt ---------- */
+const B = () => AB.B || {};
+/* Anzahl der Aufgabenarten eines Bausteins (Auswahlfeld „Aufgabe“/„Modus“ …) */
+const arten = d => { const f = (d.f || []).find(x => !x.wenn && x.t === "wahl" && ["modus", "aufgabe", "art", "vorlage", "thema"].includes(x.k)); let o; try { o = typeof f?.o === "function" ? f.o(d.neu ? d.neu() : {}) : f?.o; } catch { } return Array.isArray(o) ? o.length : 0; };
+const zaehl = (l, f) => { const m = new Map(); for (const x of l) { const k = f(x); if (k) m.set(k, (m.get(k) || 0) + 1); } return m; };
+AB.quelleInhalt = q => {
+  const kap = [];   // { name, sub, n, einheit, ziel: { typ } | { samml } | { heft } , grund }
+  if (q.blaetter) for (const [g, n] of zaehl(q.blaetter(), x => x.bereich + (x.gruppe ? " · " + x.gruppe : ""))) kap.push({ name: g, n, einheit: "Blatt", ziel: { samml: q.samml?.(g) } });
+  if (q.textaufgaben) for (const [g, n] of zaehl(AB.TEXTAUFGABEN || [], a => a[1])) kap.push({ name: g, n, einheit: "Aufgabe", ziel: { samml: q.samml?.(g) } });
+  for (const t of q.typen || []) { const d = B()[t]; if (d) kap.push({ name: d.name, sub: q.kapitel?.[t] || "", n: 1, einheit: "Baustein", arten: arten(d), ziel: { typ: t } }); }
+  if (q.steckbriefe?.length) { const st = (AB.STECKBRIEFE || []).filter(s => q.steckbriefe.includes(heftName(s)));
+    if (q.hefte) for (const h of q.steckbriefe) { const n = st.filter(s => heftName(s) === h).length; if (n) kap.push({ name: h, n, einheit: "Steckbrief", ziel: { heft: q.id + ":" + h, typ: "steckbrief" } }); }
+    else for (const [g, n] of zaehl(st, s => s.gruppe || s.themaTitel)) kap.push({ name: g, n, einheit: "Steckbrief", ziel: { typ: "steckbrief" } }); }
+  if (q.material?.length) for (const [g, n] of zaehl((AB.materialEintraege?.() || []).filter(e => q.material.includes(e.ort?.quelle)), e => e.ort?.ta || e.ort?.thema || e.ort?.bereich || e.name))
+    kap.push({ name: g, n, einheit: "Vorlage", ziel: {} });
+  for (const s of q.bildsaetze || []) { const d = AB.bildsaetze?.[s]; if (d) kap.push({ name: "Bilder: " + d.name, sub: q.kapitel?.[s] || "", n: d.items.length, einheit: "Bild", ziel: { satz: s } }); }
+  for (const x of q.inhalt || []) kap.push(x);   // von Hand: Kapitel, auch „nicht übernommen“ mit Grund
+  return kap;
+};
+const MZ = { Baustein: "Bausteine", Bild: "Bilder", Vorlage: "Vorlagen", Steckbrief: "Steckbriefe", Blatt: "Blätter", Aufgabe: "Aufgaben", Regel: "Regeln", Karte: "Karten" };
+AB.mehrzahl = (n, e) => n + " " + (n === 1 ? e : MZ[e] || e);
+/* kurze Zusammenfassung für die Karte: „12 Bausteine · 1 Bildersatz“ */
+const REIHE = ["Blatt", "Aufgabe", "Regel", "Karte", "Baustein", "Steckbrief", "Vorlage", "Bild"];
+AB.quelleUmfang = q => { const s = new Map(); for (const k of AB.quelleInhalt(q)) if (k.n && !k.grund) s.set(k.einheit, (s.get(k.einheit) || 0) + k.n);
+  return [...s].sort((a, b) => REIHE.indexOf(a[0]) - REIHE.indexOf(b[0])).map(([e, n]) => AB.mehrzahl(n, e)).join(" · "); };
+AB.quelleHatInhalt = q => AB.quelleInhalt(q).some(k => k.n && !k.grund);
+
+/* ---------- Die Quellen ---------- */
+AB.quelle({ id: "lkb", cover: "Schul­gärten", fach: "schulgarten", farbe: "#8a1f4e", kurz: "Schulgärten anlegen, pflegen, nutzen", titel: "Schulgärten anlegen, pflegen, nutzen (mit Materialband)",
+  autoren: "Lehnert, Köhler, Benkowitz (Hrsg.)", verlag: "Ulmer", jahr: "2016", pdf: "literatur/schulgarten/lkb.pdf",
+  text: "Handbuch der Pädagogischen Hochschule Karlsruhe zu Anlage, Pflege und Nutzung von Schulgärten: Gemüse, Kräuter, Obst, Blumen, Lebensräume, Nützlinge und Gartenjahr, dazu ein Materialband mit Kopiervorlagen. Die Bausteine übernehmen die Sachinhalte und Tabellen des Buchs als Aufgaben.",
+  typen: ["gemuese", "saatgut", "ernte", "nuetzlinge", "kraeuter", "obst", "blumen", "klettern", "faerben", "lebensraum", "gartenjahr", "hochbeet"], bildsaetze: ["gartengeraete"],
+  kapitel: { gemuese: "Kap. 2.4, 2.10 · S. 39–47, 67", saatgut: "Kap. 2.6 · S. 50–58", ernte: "Kap. 2.5 · S. 47–50", nuetzlinge: "Kap. 2.9, 5.2–5.4 · S. 64–67, 120–127",
+    kraeuter: "Kap. 4.2.2, 4.2.8, 5.1 · S. 91–97, 115–119", obst: "Kap. 4.2.3–4.2.4 · S. 97–105", blumen: "Kap. 4.2.7 · S. 109–115", klettern: "Kap. 4.2.6 · S. 107–110",
+    faerben: "Kap. 4.2.5 · S. 105–107", lebensraum: "Kap. 4.1 · S. 78–90", gartenjahr: "Kap. 6.7.2 · S. 159–161", hochbeet: "Kap. 3.1 · S. 70–72", gartengeraete: "Kap. 2.2 · S. 29–31" } });
+
+AB.quelle({ id: "tpw", cover: "Am Wasser", fach: "sachunterricht", farbe: "#1f6f8b", kurz: "Tiere und Pflanzen am Wasser", titel: "Tiere und Pflanzen am Wasser",
+  autoren: "Thomas Gretler", verlag: "Kosmos", jahr: "2023",
+  text: "Naturführer mit über 400 Artporträts von Tieren und Pflanzen an Bächen, Flüssen, Seen und Teichen. Die Steckbriefe stehen im Baustein „Steckbrief“ und als Bildersätze für „Bild und Wort“ und Memory.",
+  steckbriefe: ["Tiere und Pflanzen am Wasser"] });
+
+AB.quelle({ id: "bmleh", cover: "Fibeln", fach: "sachunterricht", farbe: "#2e7d32", kurz: "Broschüren des Landwirtschaftsministeriums", titel: "Fibeln des Bundeslandwirtschaftsministeriums",
+  autoren: "BMLEH / BMEL", verlag: "Berlin", jahr: "2019–2025", hefte: true,
+  text: "Kostenlose Kinderfibeln zu Wald, Gewässern, Garten, Landwirtschaft, Lebensmitteln und Haustieren. Ihre Steckbriefe stehen im Baustein „Steckbrief“ und als Bildersätze; jedes Heft lässt sich einzeln ausblenden.",
+  steckbriefe: ["Waldfibel", "Gewässerfibel", "Gartenfibel", "Landfibel", "Leckerfibel", "Haustierfibel"] });
+
+AB.quelle({ id: "bzfe", cover: "BZfE", fach: "sachunterricht", farbe: "#d9822b", kurz: "Material des Bundeszentrums für Ernährung", titel: "Unterrichtsmaterial des Bundeszentrums für Ernährung (BZfE)",
+  autoren: "BZfE in der BLE", verlag: "Bonn", jahr: "2017–2026",
+  text: "Hefte und Missionen zur Ernährungsbildung (Obst und Gemüse, Getreide, Trinken, Milch, Saison). Zeichnungen und Fotos unter CC BY-NC-SA 4.0.",
+  typen: ["saisonkalender", "zucker"], bildsaetze: ["obst-zeichnungen", "gemuese-zeichnungen", "getreideprodukte"],
+  kapitel: { saisonkalender: "Obst der Saison", zucker: "Clevere Durstlöscher", "obst-zeichnungen": "Mein Obst- und Gemüsetag", "gemuese-zeichnungen": "Mein Obst- und Gemüsetag", getreideprodukte: "Mein Getreidetag" } });
+
+AB.quelle({ id: "bwgs", cover: "Basis­wissen Deutsch", fach: "deutsch", farbe: "#1d4f9c", kurz: "Basiswissen Grundschule Deutsch", titel: "Basiswissen Grundschule Deutsch – Zusatzmaterial",
+  autoren: "", verlag: "Duden", jahr: "",
+  text: "100 Arbeitsblätter mit Lösungen, zwei Tests und Merkblätter zu Lesen, Schreiben, Rechtschreibung und Sprache untersuchen. Jedes Blatt ist aus echten Bausteinen nachgebaut und steht unter Deutsch in der Sammlung „Arbeitsblätter“ seines Bereichs.",
+  bildsaetze: ["bwgs-anlaute", "bwgs-aeu", "bwgs-ks", "bwgs-zusammen"],
+  blaetter: () => [...(AB.BWGS || []).filter(x => (x.q || "bwgs") === "bwgs"), ...(AB.BWGS_KLASSE || [])], samml: g => { const b = g.split(" · ")[0]; return b === "Lernen planen" ? "ab:material/" + b : "ab:deutsch/" + b; } });
+
+AB.quelle({ id: "dta", cover: "Text­aufgaben 4", fach: "mathe", farbe: "#c0392b", kurz: "Textaufgaben 4. Klasse", titel: "Textaufgaben 4. Klasse",
+  autoren: "", verlag: "Duden", jahr: "",
+  text: "Wissen, Üben und Testen zu Textaufgaben mit Zahlen, Geld, Längen, Gewichten, Rauminhalten und Zeit. Steht in Mathe unter „Textaufgaben“ der Bereiche Rechnen, Größen und Messen und Sachrechnen.",
+  textaufgaben: true, material: ["Duden – Textaufgaben 4. Klasse"],
+  samml: k => ({ "Zahlenrätsel und Anzahlen": "ta:rechnen", "Lösungshilfen": "ta:sachrechnen", "Abschlusstest": "ta:sachrechnen" })[k] || "ta:groessen" });
+
+AB.quelle({ id: "pg", cover: "Praxis Grund­schule", fach: "material", farbe: "#6b4fa3", kurz: "Praxis Grundschule 4/2025", titel: "Praxis Grundschule 4/2025",
+  autoren: "", verlag: "Westermann", jahr: "2025",
+  text: "Zeitschriftenheft mit Kopiervorlagen zum Schulanfang: Schulstart, Zählprinzipien, Schrifterwerb, Sprechen ohne Sprache und Nachhaltigkeit.",
+  material: ["Praxis Grundschule 4/2025"], bildsaetze: ["sitzpositionen"] });
+})();

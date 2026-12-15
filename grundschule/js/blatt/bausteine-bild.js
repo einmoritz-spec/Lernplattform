@@ -138,7 +138,7 @@ baustein("bildwort", {
     spalten: "0", anordnung: "oben", lage: "unter", zeilen: 1, wahlen: 3, wortPos: "unten", rahmen: true, name: true }),
   anw: ANW[0],
   f: [
-    { t: "katwahl", k: "satz", l: "Bilder", get o() { const g = {}; for (const [k, v] of Object.entries(SAETZE)) (g[v.kat || "Weitere"] ||= []).push([k, v.name]); return Object.entries(g); }, gen: true, wenn: () => Object.keys(SAETZE).length > 1 },
+    { t: "katwahl", k: "satz", l: "Bilder", get o() { const g = {}; for (const [k, v] of Object.entries(SAETZE)) if (!AB.bildsatzAus?.(k, v)) (g[v.kat || "Weitere"] ||= []).push([k, v.name]); return Object.entries(g); }, gen: true, wenn: () => Object.keys(SAETZE).length > 1 },
     { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.map(m => [m[0], m[1]]), gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 18, gen: true },
     { t: "wuerfel", l: "Neu mischen" },

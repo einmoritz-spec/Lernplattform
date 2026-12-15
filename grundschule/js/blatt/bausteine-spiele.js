@@ -15,7 +15,7 @@ function zweitBilder() {
   const nach = new Map(AB.STECKBRIEFE.filter(x => x.bilder?.length > 1).map(x => [x.bilder[0].replace(/\.webp$/, ""), x.bilder[1].replace(/\.webp$/, "")]));
   for (const v of Object.values(AB.bildsaetze || {})) for (const it of v.items) if (nach.has(it.f) && it.f !== nach.get(it.f)) it.f2 = nach.get(it.f);
 }
-const SAETZE = () => { zweitBilder(); return Object.fromEntries(Object.entries(AB.bildsaetze || {}).filter(([, v]) => v.items.length >= MIN_BILDER)); };
+const SAETZE = () => { zweitBilder(); return Object.fromEntries(Object.entries(AB.bildsaetze || {}).filter(([k, v]) => v.items.length >= MIN_BILDER && !AB.bildsatzAus?.(k, v))); };
 const satzVon = d => SAETZE()[d.satz] || SAETZE().gartengeraete || Object.values(SAETZE())[0];
 const quelle = (s, it, zwei) => s.ordner + (zwei ? it.f2 : it.f) + (s.endung ?? ".png");
 const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
