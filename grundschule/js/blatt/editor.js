@@ -1105,7 +1105,7 @@ function buchDetail(id, nachher) {
     const ag = e.target.closest("[data-bq]"); if (ag) { buchSetze(ag.dataset.bq, AB.quelleAus(ag.dataset.bq)); baueBib(); return zeichne(); }
     const k = e.target.closest("[data-kap]"); if (!k || e.target.closest("a")) return;
     const z = JSON.parse(k.dataset.kap);
-    if (z.samml) { const c = AB.sammlung(z.samml); if (c) { zu(); dateiZu(); sammlungPopup({ ...c, zul: sammlRec(c.id) }); } return; }
+    if (z.samml) { const c = AB.sammlung(z.samml); if (c) { zu(); dateiZu(); sammlungPopup({ ...c, zul: sammlRec(c.id) }, { ans: z.ans }); } return; }
     if (z.satz) return bbVorschau("bildwort", { satz: z.satz, modus: "verbinden" });
     if (z.typ) return bbVorschau(z.typ);
   };
@@ -1446,6 +1446,7 @@ function sammlungPopup(cfg, o = {}) {
   let rv = lsGet("abRefVar", "1"), rf = lsGet("abRefFarbe", "beige");
   let ans = 0, chip = "", kl = "", q = (o.q || "").trim().toLowerCase();
   if (q) ans = Math.max(0, cfg.ansichten.findIndex(a => a.gruppen.some(g => g.items.some(x => (x.such + " " + g.name.toLowerCase()).includes(q)))));
+  if (o.ans) ans = Math.max(0, cfg.ansichten.findIndex(a => a.name === o.ans));
   const alleItems = () => cfg.ansichten.flatMap(a => a.gruppen.flatMap(g => g.items));
   const gew = new Set(cfg.vorwahl ? alleItems().map(x => x.id) : []);
   const KLR = ["1/2", "1", "2", "3", "4"];
@@ -1463,7 +1464,7 @@ function sammlungPopup(cfg, o = {}) {
     <div class="ab-satz-filter"></div><div class="ab-satz-inhalt"></div>
     <div class="ab-satz-fuss"><button class="ab-satz-alle" data-sa="alle"></button><span></span><button class="knopf haupt" data-sa="ein"></button></div></div>`;
   const optEl = $(".ab-satz-opt", ov), filterEl = $(".ab-satz-filter", ov), inhalt = $(".ab-satz-inhalt", ov), inp = $(".ab-satz-suche input", ov);
-  const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) return; io.unobserve(en.target); const x = sicht().find(y => y.id === en.target.dataset.vs); if (x) en.target.innerHTML = x.bs ? blattVorschau(x) : vorschauSvg({ typ: x.typ, vor: JSON.stringify(x.d) }, w); }), { root: inhalt, rootMargin: "300px" });
+  const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) return; io.unobserve(en.target); const x = sicht().find(y => y.id === en.target.dataset.vs); if (x) en.target.innerHTML = x.bs ? blattVorschau(x) : vorschauSvg({ typ: x.typ, vor: JSON.stringify(x.d) }, x.typ === "regel" ? Math.round(w * .62) : w); }), { root: inhalt, rootMargin: "300px" });
   const gruppen = () => cfg.ansichten[ans].gruppen.filter(g => (!chip || g.name === chip) && (q || klPasst(g.kl, kl)))
     .map(g => ({ ...g, items: g.items.filter(x => q ? (x.such + " " + g.name.toLowerCase()).includes(q) : klPasst(x.kl, kl)) })).filter(g => g.items.length);
   const sicht = () => gruppen().flatMap(g => g.items);
@@ -2446,6 +2447,7 @@ function zoneOeffnen(id, zi, pt) {
   else if (f.z.t === "text") textDirekt(b, f.z, zi);
   else if (f.z.t === "feld") feldFokus(f.z.k, true);   // nur zeigen, nicht hineinschreiben – Entf löscht dann den Baustein
   else if (f.z.t === "nr") nrPop(pt);
+  else if (f.z.t === "umschalt") { merken(); const l = new Set(b[f.z.k] || []); l.has(f.z.v) ? l.delete(f.z.v) : l.add(f.z.v); b[f.z.k] = [...l]; geaendert(true); }
 }
 /* Klick auf eine Aufgabennummer: Darstellung der Nummern für das ganze Blatt wählen */
 function nrPop(pt) {

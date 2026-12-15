@@ -1573,3 +1573,4 @@ body.ab-dunkel .ab-daumen,body.ab-dunkel .ab-rahmen.tn.handy.band-auf .ab-leiste
 .ab-kmenue.ab-buchm{z-index:230}
 .ab-buchm .ab-km-liste button small{color:var(--grau)}
 .ab-rahmen.handy .ab-alle-leiste [data-bbbf]{grid-column:1/-1;display:flex}.ab-rahmen.handy .ab-alle-leiste [data-bbbf] button{flex:1}
+.ab-zone.umschalt{cursor:pointer}.ab-bs:hover .ab-zone.umschalt:hover{background:rgba(224,164,0,.14);box-shadow:0 0 0 1px rgba(224,164,0,.45)}
