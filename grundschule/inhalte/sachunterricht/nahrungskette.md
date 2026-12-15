@@ -11,7 +11,7 @@ schlagworte: Nahrungskette, Nahrungsnetz, Produzent, Pflanzenfresser, Fleischfre
 ## Sachinfo
 In der Natur sind Lebewesen durch **Nahrungsbeziehungen** verbunden. Eine **Nahrungskette** zeigt, wie Energie von Pflanzen zu Tieren übertragen wird. Sie beginnt immer mit einer **Pflanze** (Erzeuger, **Produzent**), die mit Sonnenlicht Nahrung herstellt (**Fotosynthese**, eigenes Thema). Dann folgen **Konsumenten** (Pflanzenfresser, Fleischfresser); dazu kommen **Destruenten** (Zersetzer: Pilze, Bakterien, Würmer): [[ohne Beleg]]
 
-*Gras → Maus → Schlange → Bussard*, *Gras → Hase → Fuchs*
+*Gras → Maus → Schlange → Bussard*, *Haselnuss → Maus → Waldkauz*
 
 Der Pfeil bedeutet „wird gefressen von“. [[ohne Beleg]]
 
@@ -29,7 +29,7 @@ Zu den **Destruenten** gehören abbauende Organismen, die sich von abgestorbener
 In der Natur sind Ketten **verknüpft**: Ein Tier hat mehrere Nahrungsquellen und mehrere Fressfeinde. Das **Nahrungsnetz** zeigt Abhängigkeiten. Fällt eine Art weg, hat das Folgen für viele andere. [[ohne Beleg]]
 
 ### Gleichgewicht
-Räuber und Beute beeinflussen sich: Gibt es viele Mäuse, haben Füchse und Eulen genug Futter und bekommen mehr Junge. Im **Gleichgewicht** schwankt die Zahl der Tiere um einen Mittelwert: viele Hasen → mehr Füchse → weniger Hasen → weniger Füchse. Fällt ein Glied weg, gerät das Netz durcheinander. Menschen können das Gleichgewicht **stören** (Jagd, Lebensraumverlust, eingeschleppte Arten). [[ohne Beleg]]
+Räuber und Beute beeinflussen sich: Gibt es viele Mäuse, haben Füchse und Eulen genug Futter und bekommen mehr Junge. Im **Gleichgewicht** schwankt die Zahl der Tiere um einen Mittelwert: viele Mäuse → mehr Füchse und Eulen → weniger Mäuse → weniger Füchse und Eulen. Fällt ein Glied weg, gerät das Netz durcheinander. Menschen können das Gleichgewicht **stören** (Jagd, Lebensraumverlust, eingeschleppte Arten). [[ohne Beleg]]
 
 ### Wer frisst was im Wald? [[wf 17, 21, 33, 37, 41, 53, 55, 57, 61, 65, 71, 73, 75]]
 Die Waldfibel nennt viele Nahrungsbeziehungen, aus denen sich ein Nahrungsnetz des Waldes legen lässt:
@@ -87,7 +87,7 @@ Am Anfang steht immer eine **Pflanze**.
 ![Nahrungskette](sachunterricht/nahrungskette-gross.svg)
 
 ## Aufgaben
-- ★ Ordne zur Nahrungskette: Fuchs, Gras, Hase => Gras → Hase → Fuchs
+- ★ Ordne zur Nahrungskette: Fuchs, Gras, Maus => Gras → Maus → Fuchs
 - ★ Pflanzenfresser oder Fleischfresser? Reh, Fuchs, Kaninchen, Eule => Pflanzenfresser: Reh, Kaninchen; Fleischfresser: Fuchs, Eule
 - ★★ Was steht am Anfang jeder Nahrungskette? => eine Pflanze
 - ★★ Was passiert, wenn es keine Mäuse mehr gäbe? => Eulen, Bussarde, Füchse hätten weniger Nahrung.

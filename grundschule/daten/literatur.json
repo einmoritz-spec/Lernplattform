@@ -1171,7 +1171,7 @@
     "kurz": "Technik und Design (Oberösterreich)",
     "titel": "Technik und Design – Handreichung zur Unterstützung im Unterricht der Primarstufe",
     "autoren": "",
-    "verlag": "Bildungsdirektion für Oberösterreich, Linz; Herausgeber laut Impressum: Amt der Vorarlberger Landesregierung, Bregenz",
+    "verlag": "Amt der Vorarlberger Landesregierung, Bregenz (Ausgabe der Bildungsdirektion für Oberösterreich)",
     "jahr": "2023",
     "isbn": "",
     "fach": "werken",
@@ -1180,9 +1180,8 @@
     "drive": "",
     "pdf": "literatur/werken/oot.pdf",
     "apa": {
-      "org": "Bildungsdirektion für Oberösterreich",
-      "verlag": "Amt der Vorarlberger Landesregierung",
-      "zusatz": "Stand: Oktober 2023"
+      "org": "Amt der Vorarlberger Landesregierung",
+      "zusatz": "Ausgabe der Bildungsdirektion für Oberösterreich, Stand: Oktober 2023"
     }
   },
   {
