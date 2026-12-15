@@ -5,32 +5,42 @@ klassen: 3, 4
 kurz: Rechte Winkel, parallele und senkrechte Linien, Kreise und Vierecke genau zeichnen.
 lehrplan: lsa-m34-figuren, he-m-raum, th26-m-17, th10-m-18, kmk-m-rf2, kmk-m-p6
 bild: mathe/zeichnen.svg
-schlagworte: Geodreieck, Zirkel, rechter Winkel, parallel, senkrecht, Radius, Durchmesser, Mittelpunkt, Vierecke, Raute, Trapez, Parallelogramm
+buch: pkcwze 1 | pkcwzg 1 | pkcwfz 1 | pkcgag 28
+schlagworte: Geodreieck, Zirkel, Lineal, rechter Winkel, parallel, senkrecht, Radius, Durchmesser, Mittelpunkt, Kreisbogen, Vierecke, Raute, Trapez, Parallelogramm, Gitterpapier, Punkteraster
 ---
 ## Sachinfo
-### Zeichnen mit Werkzeug
-Ab Klasse 3 lernen Kinder, genau zu zeichnen: Mit dem **Geodreieck** zeichnet man gerade Linien, parallele und senkrechte Linien und misst Strecken und Winkel. Mit dem **Zirkel** zeichnet man Kreise. Genaues Arbeiten erfordert Übung und Geduld.
+### Ziele: Zeichnen [[pkcwze 1]]
+Das Kind ist in der Lage, ...
+- Linien, ebene Figuren und Muster **aus freier Hand** zu zeichnen.
+- Linien, ebene Figuren und Muster **mit Hilfsmitteln** (u. a. Gitterpapier, Schablonen, Lineal) zu zeichnen.
+- Zeichenwerkzeuge wie z. B. Lineal, Geodreieck oder Zirkel korrekt zu verwenden.
+- Bögen, zueinander parallele oder senkrechte Geraden mit Zeichengeräten (u. a. Zirkel und Geodreieck) zu zeichnen.
+- ebene Figuren und Bauwerke in Gitter- und Punkteraster zu zeichnen.
+
+(in Anlehnung an den Lehrplan NRW 2020)
+
+### Fachbegriffe beim Zeichnen [[pkcwzg 1]]
+Das Kind ist in der Lage, Ausdrücke für das Beschreiben von Zeichnungen und Zeichengeräten fachgerecht zu verwenden (z. B. **Parallele, Gerade, Kreisbogen, Radius, rechter Winkel**), Zeichenwerkzeuge korrekt zu verwenden (z. B. Lineal, Geodreieck, Zirkel) und Bögen, zueinander parallele oder senkrechte Geraden mit Zeichengeräten (z. B. Zirkel, Geodreieck, digitale Werkzeuge) zu zeichnen.
 
 ### Geodreieck richtig nutzen
-- **Strecken messen und zeichnen:** Nullpunkt in der Mitte beachten und am Anfang anlegen, auf die Skala achten
-- **Senkrechte und rechte Winkel:** die Mittellinie auf die Gerade legen
-- **Parallelen:** mit den Parallellinien auf dem Geodreieck zeichnen
-- **Winkel messen:** Scheitelpunkt in die Mitte, einen Schenkel an die Null-Linie, beide Skalen beachten
+Mit dem Geodreieck zeichnet man gerade Linien, parallele und senkrechte Linien und misst Strecken und Winkel. Genaues Arbeiten erfordert Übung und Geduld. [[ohne Beleg]]
+- **Strecken messen und zeichnen:** Der Nullpunkt liegt in der Mitte der langen Seite; am Anfang der Strecke anlegen.
+- **Senkrechte und rechte Winkel:** die Mittellinie (senkrecht zur langen Seite) auf die Gerade legen.
+- **Parallelen:** mit den Hilfslinien parallel zur langen Seite zeichnen.
+- **Winkel messen:** Scheitelpunkt auf den Nullpunkt, einen Schenkel an die lange Seite, auf die richtige Skala achten.
 
-### Zirkel
-Ein Kreis besteht aus allen Punkten, die vom **Mittelpunkt M** den gleichen Abstand haben. Dieser Abstand ist der **Radius r**. Der **Durchmesser d** ist doppelt so lang wie der Radius.
-
-So geht's: Radius einstellen, Spitze fest in den Mittelpunkt setzen, Zirkel gleichmäßig drehen. Zirkelmuster (Blumen, Mandalas) sind eine kreative Anwendung.
+### Zirkel und Kreis
+Ein Kreis besteht aus allen Punkten, die vom **Mittelpunkt M** den gleichen Abstand haben. Dieser Abstand ist der **Radius r**. Der **Durchmesser d** ist doppelt so lang wie der Radius. So geht's: Radius einstellen, Spitze fest in den Mittelpunkt setzen, Zirkel am Griff gleichmäßig drehen. Zirkelmuster (Blumen, Rosetten) sind eine kreative Anwendung. [[ohne Beleg]]
 
 ### Vierecke zeichnen
-Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachenviereck lassen sich nach Eigenschaften ordnen (parallele Seiten, gleich lange Seiten, rechte Winkel). Das Quadrat hat alle Eigenschaften und gehört zu allen Familien. Beim Zeichnen werden die Eigenschaften erlebbar: Rechteck mit 4 rechten Winkeln, Parallelogramm mit parallelen Seiten, Raute mit gleich langen Seiten.
+Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachenviereck lassen sich nach Eigenschaften ordnen (parallele Seiten, gleich lange Seiten, rechte Winkel). Das Quadrat hat alle diese Eigenschaften und gehört zu allen Familien. Beim Zeichnen werden die Eigenschaften erlebbar: Rechteck mit 4 rechten Winkeln, Parallelogramm mit zwei Paaren paralleler Seiten, Raute mit 4 gleich langen Seiten. [[ohne Beleg]]
 
 > Spitzer Bleistift, Lineal fest andrücken, Zirkel am Griff drehen – Genauigkeit braucht Übung.
 
 ## Typische Fehler
-- Beim Messen wird am Rand statt bei 0 angesetzt.
-- Radius und Durchmesser werden verwechselt.
-- Zirkelspitze verrutscht, Kreis nicht geschlossen.
+- Beim Messen wird am Rand statt beim Nullpunkt angesetzt. [[ohne Beleg]]
+- Radius und Durchmesser werden verwechselt. [[ohne Beleg]]
+- Die Zirkelspitze verrutscht, der Kreis schließt nicht. [[ohne Beleg]]
 
 ## Für Kinder
 Mit dem **Zirkel** zeichnest du runde Kreise. Stelle den Zirkel auf den **Radius** ein – das ist der Abstand vom Mittelpunkt zum Rand.
@@ -46,42 +56,47 @@ Zwei Linien sind **parallel**, wenn sie überall gleich weit voneinander entfern
 - ★ Zeichne einen Kreis mit r = 3 cm. Wie groß ist der Durchmesser? => 6 cm
 - ★ Finde im Klassenzimmer parallele und senkrechte Kanten. => z. B. Tischkanten, Fensterrahmen
 - ★★ Zeichne ein Rechteck mit 6 cm und 4 cm. => Zeichnung mit 4 rechten Winkeln
-- ★★ Zeichne ein Quadrat mit 5 cm Seitenlänge und seine Diagonalen. => Diagonalen schneiden sich senkrecht in der Mitte
+- ★★ Zeichne ein Quadrat mit 5 cm Seitenlänge und seine Diagonalen. => Die Diagonalen schneiden sich senkrecht in der Mitte.
 - ★★ Zeichne drei Kreise mit gleichem Mittelpunkt (r = 1, 2, 3 cm). => Zielscheibe
-- ★★★ Zeichne eine Blume aus sechs Kreisbögen (Rosette). => Zirkel mit gleichem Radius umsetzen
+- ★★ Zeichne die Figuren ab und ergänze die 4. und 5. Figur. Wie verändern sich die Figuren? Wie sieht die 10. Figur aus? => je nach Folge; Regel beschreiben und fortsetzen
+- ★★★ Zeichne eine Blume aus sechs Kreisbögen (Rosette). => Zirkel mit gleichem Radius auf der Kreislinie umsetzen
 - ★★★ Welche Vierecke haben zwei Paare paralleler Seiten? => Quadrat, Rechteck, Raute, Parallelogramm
 - ★★★ Ein Kreis hat einen Durchmesser von 9 cm. Welchen Radius stellst du ein? => 4,5 cm
 
 ## Unterrichtsideen
-- **Zirkelkunst:** Rosetten, Blumenmuster, Kreisbilder und Mandalas mit dem Zirkel zeichnen und ausmalen.
-- **Vierecks-Haus:** Vierecke nach Eigenschaften in ein „Haus der Vierecke“ sortieren.
-- **Geodreieck-Führerschein:** Stationen mit Aufgaben (Messen, Parallelen, rechte Winkel); Stempel für jede Station.
-- **Plan zeichnen:** Klassenzimmer oder Schulhof maßstabsgetreu zeichnen.
-- **Muster mit Parallelen:** Muster aus parallelen und senkrechten Linien.
-- **Winkel suchen:** Im Raum rechte Winkel finden und messen.
-- **Konstruktionsaufträge:** „Zeichne ein Rechteck mit den Seiten 5 cm und 3 cm.“
-- **Zirkeltierchen:** Tierfiguren aus Kreisen und Linien entwerfen.
+### Aus PIKAS [[pkcwze 1]] [[pkcwzg 1]] [[pkcwfz 1]] [[pkcgag 28]]
+- **Zeichenwerkzeuge kennenlernen:** verschiedene Zeichenwerkzeuge (auch digitale) ausprobieren und die korrekte Verwendung üben.
+- **Formen zeichnen:** geometrische (Grund-)Formen mit Zeichenwerkzeugen zeichnen und beschreiben; Zeichnungen von ebenen Figuren anfertigen.
+- **Muster weiterzeichnen:** Muster aus geometrischen Formen (weiter-)zeichnen (z. B. „Muster fortsetzen“, Aktivität 36 der Kartei „Mathematik am Schulanfang“); eine Figurenfolge abzeichnen und die 4. und 5. Figur ergänzen („Wie verändern sich die Figuren? Wie sieht die 10. Figur aus?“).
+- **Isometrisches Papier:** geometrische Figuren auf isometrischem Papier zeichnen.
+- **Netze und Bauwerke zeichnen:** Netze zu Körpern zeichnen; Baupläne, Schrägbilder und Seitenansichten von dreidimensionalen Bauwerken zeichnen.
+
+### Weitere Ideen
+- **Zirkelkunst:** Rosetten, Blumenmuster und Mandalas mit dem Zirkel zeichnen und ausmalen. [[ohne Beleg]]
+- **Haus der Vierecke:** Vierecke nach Eigenschaften sortieren. [[ohne Beleg]]
+- **Geodreieck-Führerschein:** Stationen mit Aufgaben (Messen, Parallelen, rechte Winkel). [[ohne Beleg]]
+- **Plan zeichnen:** Klassenzimmer oder Schulhof maßstabsgetreu zeichnen. [[ohne Beleg]]
+- **Winkel suchen:** Im Raum rechte Winkel finden und prüfen. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Geometrie-Quiz:** Fragen zu Parallelen, rechten Winkeln und Kreisen.
-- **Schätzen und Messen:** Länge schätzen, dann messen; wer liegt am nächsten?
-- **Zeichenrätsel:** Partner beschreibt eine Figur, der andere zeichnet.
-- **Zirkel-Wettbewerb:** Wer zeichnet den saubersten Kreis?
-- **Linienrennen:** Mit Geodreieck Linien in Spuren zeichnen, ohne den Rand zu berühren.
+- **Zeichenrätsel:** Ein Kind beschreibt eine Figur, das andere zeichnet. [[ohne Beleg]]
+- **Schätzen und Messen:** Länge schätzen, dann messen – wer liegt am nächsten? [[ohne Beleg]]
+- **Linienrennen:** Mit Geodreieck Linien in Spuren zeichnen, ohne den Rand zu berühren. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Geodreieck mit farbigen Markierungen, Linienvorlagen, Zirkel mit Gummiband zum Festhalten.
-- **Fördern:** Erst Strecken messen, dann parallele und senkrechte Linien; große Zirkel verwenden.
-- **Fordern:** Winkel messen und zeichnen, Figuren nach Beschreibung konstruieren, Konstruktionen mit Zirkel und Lineal (Mittelsenkrechte als Ausblick).
-- **Hinweis:** Feinmotorik: Rechts- und Linkshänder brauchen verschiedene Handhabung; auf Geodreieck für Linkshänder achten.
+- **Hilfsmittel stufen:** erst aus freier Hand und auf Gitterpapier, mit Schablonen und Lineal, dann mit Geodreieck und Zirkel. [[pkcwze 1]]
+- **Hilfen:** Geodreieck mit farbigen Markierungen, Linienvorlagen; Geodreieck und Zirkel für Linkshänder bereithalten. [[ohne Beleg]]
+- **Fordern:** Winkel messen und zeichnen, Figuren nach Beschreibung konstruieren. [[ohne Beleg]]
 
 ## Wortschatz
 - parallel: Linien mit überall gleichem Abstand
-- senkrecht: Linien, die einen rechten Winkel bilden
-- Radius: Abstand vom Mittelpunkt zum Kreisrand
+- senkrecht: Zwei Linien, die einen rechten Winkel bilden
+- Gerade: Gerade Linie ohne Anfang und Ende
+- Kreisbogen: Teil einer Kreislinie
+- Radius: Abstand vom Mittelpunkt zur Kreislinie
 - Durchmesser: Strecke durch den Mittelpunkt von Rand zu Rand
-- Winkel: Ecke zwischen zwei Linien
-- Konstruieren: Genau mit Werkzeug zeichnen
+- rechter Winkel: Winkel wie an der Ecke eines Quadrats (90°)
 
 ## Bücher und Medien
-- *Zirkel-Zauber*-Vorlagen, Planet Schule: Geometrie-Videos
+- PIKAS: Unterricht – Raum und Form – Zeichnen (pikas.dzlm.de)
+- App „Isometriepapier“ (Heiko Etzold)

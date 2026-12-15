@@ -5,32 +5,73 @@ klassen: 3, 4
 kurz: Gebäude nach Plan bauen, Baupläne zeichnen und Ansichten zuordnen.
 lehrplan: lsa-m12-raum, lsa-m34-raum, he-m-raum, th26-m-16, th26-m-17, th10-m-14, th10-m-15, kmk-m-rf1
 bild: mathe/wuerfelgebaeude.svg
-schlagworte: Bauplan, Würfelgebäude, Ansicht von vorne, von oben, von der Seite, Kopfgeometrie, Raumvorstellung
+buch: pkcwga 1 | pkcwg1 1–2 | pkcwg2 1–3 | pkcwg3 1–4 | pkcwg4 1 | pkckbau 2–12 | pkckbes 2–10 | pkcksei 2–12 | pkcgag 17, 36–37 | pkcso6 1–4 | pkcsom 2
+schlagworte: Bauplan, Würfelgebäude, Bauregeln, Grundriss, Seitenansicht, Schrägbild, Draufsicht, Kopfgeometrie, Raumvorstellung, SOMA-Würfel, Würfelvierling, Architekt, Baumeister
 ---
 ## Sachinfo
-### Räumliche Vorstellung trainieren
-Ein **Würfelgebäude** besteht aus gleich großen Würfeln. Kinder lernen, es aus **verschiedenen Ansichten** zu beschreiben und zu **bauen** – eine wichtige Übung für räumliches Denken.
+### Ziele im Unterricht [[pkcwga 1]]
+Das Kind ist in der Lage, ...
+- (Würfel-)Gebäude nach Sicht und nach mündlicher Anleitung nachzubauen.
+- (Würfel-)Gebäude zu beschreiben und dabei auf relevante Ausdrücke (z. B. über, unter, hinter) zurückzugreifen.
+- ein (Würfel-)Gebäude nach Vorlage eines Bauplans, einer Seitenansicht und eines Schrägbildes nachzubauen.
+- Baupläne, Seitenansichten und Schrägbilder zu (Würfel-)Gebäuden zu zeichnen.
+- einem (Würfel-)Gebäude Seitenansichten zuzuordnen.
+- die Körperanzahl in (Würfel-)Gebäuden anhand von Schrägbildern zu bestimmen.
 
-### Baupläne
-Ein **Bauplan** ist eine Draufsicht: In jedes Feld wird geschrieben, wie viele Würfel übereinander stehen (Höhe der Türme). Damit ist das Gebäude eindeutig beschrieben. Wer einen Bauplan lesen kann, kann das Gebäude nachbauen; umgekehrt zeichnen Kinder Baupläne zu eigenen Gebäuden.
+### Bauen mit Würfeln [[pkckbau 2–3]]
+Beim Bauen mit Würfeln steht zunächst das konkrete Operieren mit vorhandenen Objekten im dreidimensionalen Raum im Mittelpunkt. Dazu gehören das **Zusammensetzen, Ordnen, Umordnen und Zählen** von Würfeln. Während einige Kinder das Würfelgebäude konkret bauen, lösen sich andere vom Material und beginnen mit der Zeit, mental mit den Würfeln zu operieren.
 
-### Ansichten und Kopfgeometrie
-Von **vorne**, **von der Seite** und **von oben** sieht ein Gebäude unterschiedlich aus. Kinder finden zu einem Gebäude die passende Ansicht und bauen umgekehrt zu einer Ansicht passende Gebäude.
+Die Komplexität der Würfelgebäude lässt sich variieren durch
+- die Anzahl der verwendeten Würfel,
+- die Anzahl der Stockwerke übereinander und die Anzahl der gebauten Reihen nebeneinander sowie hintereinander,
+- die Lage verdeckter/nicht sichtbarer Würfel.
 
-Aus Ansichten ein Gebäude **vorstellen** und **im Kopf** drehen ist anspruchsvoll. Hilfreich ist das **schrittweise Abbauen** der Hilfen: zuerst bauen und anschauen, dann mit Skizze, dann im Kopf. Fortgeschrittene Aufgaben werden **ohne Material** gelöst: „Wie viele Würfel brauchst du?“ oder „Wie sieht das Gebäude von hinten aus?“
+Zum Nachbauen können als Vorlage dienen: ein Würfelgebäude, eine Zeichnung oder ein Schrägbild (Foto/Zeichnung) oder ein Bauplan (bewerteter Grundriss).
 
-### Mehrere Lösungen
-Zu einer Ansicht passen oft **verschiedene** Gebäude. Das führt zur Frage: Wie viele Würfel braucht man mindestens, wie viele höchstens? So üben Kinder systematisches Denken und Begründen.
+### Bauregeln [[pkcwg2 1–2]] [[pkckbau 2, 8]]
+Damit alle über vergleichbare Würfelgebäude sprechen können, werden Bauregeln vereinbart: **„Fläche an Fläche“, „Kante an Kante“ und „Alle Würfel berühren sich“**. Die Würfel berühren sich nur mit der gesamten Fläche, es gibt keine Überlappungen. Es ist wichtig, auch Kante an Kante zu bauen, sonst können keine Baupläne erstellt werden. Eine **Bauunterlage** (z. B. eine CD-Hülle mit einem Gitternetz in der Größe der Bauwürfel) begrenzt die Baufläche, hilft, die Regeln einzuhalten, und das Würfelgebäude kann später besser transportiert werden.
 
-> Baupläne immer von oben lesen – die Zahl im Feld sagt, wie hoch der Turm an dieser Stelle ist.
+### Der Bauplan [[pkcwg3 1–3]] [[pkckbau 4]]
+Beim Nachbauen nach selbst geschriebenen Bauanleitungen stellen Kinder fest, dass es sehr schwierig und aufwändig ist, eine Bauanleitung zu erstellen; das Umsetzen lässt oft Mehrdeutigkeiten zu, weil Beschreibungen oder Zeichnungen teilweise zu ungenau sind. Einfacher ist ein einheitlicher **Bauplan**: Die **Quadrate** zeigen die Fläche, auf der das Gebäude stehen soll (**Grundriss**). Die **Zahlen** geben an, wie viele Würfel an der Stelle **übereinander** stehen.
+
+Die Übertragung des dreidimensionalen Gebäudes in eine zweidimensionale Zeichnung kann Schwierigkeiten bereiten: Die Zahlen des Bauplanes stehen in den Kästchen übereinander, liegen auf dem Tisch allerdings hintereinander. An einfachen Würfelgebäuden und zugehörigen Bauplänen kann der Unterschied verdeutlicht werden.
+
+### Seitenansichten [[pkcksei 2–6]]
+Beim Bauen nach drei vorgegebenen Seitenansichten müssen diese zunächst passend angeordnet werden, sodass sich **spiegelverkehrte Ansichten gegenüberliegen**. Aus den Seitenansichten wird abgeleitet: „Wie viele Würfel liegen nebeneinander, hintereinander und übereinander?“
+
+Je nach Würfelgebäude geben die Seitenansichten nicht eindeutig Aufschluss über den Aufbau; dann können sich die Würfelgebäude unterscheiden („versteckte Würfel“). Eine eindeutige Lösung für ein Würfelgebäude entsteht nur dann, wenn dieses lediglich in einer Reihe der Bauunterlage gebaut wird, d. h. wenn zwei gegenüberliegende Seitenansichten lediglich eine Spalte füllen. Dadurch können keine „versteckten“ Würfel entstehen.
+
+### Bauplan und Ansichten im Vergleich
+Ein Bauplan beschreibt ein Würfelgebäude, das nach den Bauregeln gebaut ist, **vollständig**: Für jedes Feld steht fest, wie hoch der Turm dort ist. Seitenansichten und eine einfache Draufsicht (nur der Umriss von oben) reichen dagegen nicht immer: Würfel, die von allen Seiten verdeckt sind, zeigt keine Ansicht. [[ohne Beleg]]
+
+### Würfelgebäude mit 4 Würfeln [[pkckbau 6]] [[mat pkcw15:1]]
+Mit 4 Würfeln lassen sich in der Raumlage **15** verschiedene Würfelgebäude bauen: auf 1 Feld (1), auf 2 Feldern (2), auf 3 Feldern (5) und auf 4 Feldern (7). Eine Strategie von Kindern: „Ich habe erst ein Würfelgebäude auf einem Feld der Bauunterlage gebaut, dann auf zwei Feldern, dann auf drei Feldern und dann auf vier Feldern.“ Der Lösungsweg, die Anzahl der bebauten Felder schrittweise zu erhöhen, kann auch auf größere Würfelanzahlen übertragen werden.
+
+### Was heißt „verschieden“?
+Bei den 15 Gebäuden zählen Gebäude als gleich, wenn man sie auf der Bauunterlage nur dreht; Spiegelbilder (z. B. ein „L“ und ein umgekehrtes „L“ aus vier Würfeln) zählen als verschieden. Darf man Gebäude auch kippen oder umdrehen, werden es weniger. Deshalb vorher gemeinsam klären, was „gleich“ und „verschieden“ bedeuten soll. [[ohne Beleg]]
+
+### Der SOMA-Würfel [[pkcso6 1–3]] [[pkcsom 2]]
+Es gehören **27 Würfel** zu einem SOMA-Würfel. Die Anzahl 27 setzt sich aus einem von den zwei möglichen **Würfeldrillingen** und **6 Würfelvierlingen** (alle möglichen Vierlinge mit Ausnahme der „Viererstange“ und des „Viererquadrats“) zusammen. Wenn zwei, drei und vier Würfel so miteinander verbunden werden, dass sich immer zwei Flächen berühren, entstehen mit zwei Würfeln ein Würfelzwilling, mit drei Würfeln zwei Würfeldrillinge, mit vier Würfeln acht Würfelvierlinge. Die sieben Teile lassen sich, Symmetrien ausgenommen, auf 240 Weisen zu einem 3 × 3 × 3-Würfel zusammensetzen.
+
+Beim Suchen der Vierlinge machen die Kinder die Erfahrung, dass man nur dann einen neuen Würfelvierling gefunden hat, wenn sich dieser nicht durch **Drehen und Kippen** in einen anderen Würfelvierling überführen lässt.
+
+> Bauplan: Die Quadrate zeigen den Grundriss, die Zahlen sagen, wie viele Würfel dort übereinander stehen.
 
 ## Typische Fehler
-- Versteckte Würfel werden nicht mitgezählt.
-- Vorder- und Seitenansicht werden verwechselt.
-- Im Bauplan wird nur die oberste Schicht erfasst.
+### Aus PIKAS [[pkckbau 3–4]] [[pkckbes 4]] [[pkcksei 3]] [[pkcgag 36–37]]
+- Im Bauplan stehen die Zahlen in den Kästchen übereinander, auf dem Tisch liegen die Würfel aber hintereinander – das wird verwechselt.
+- Verdeckte Würfel werden übersehen; vor dem Bauen die Anzahl der benötigten Würfel ermitteln und verdeckte Würfel durch Nachbauen und Veränderung der Perspektive verdeutlichen.
+- In Bauanleitungen ist „daneben“ zu ungenau: „Das Wort ‚daneben‘ hat oft nicht geholfen, weil ich nicht genau wusste, wo neben. Das muss man genau erklären, z. B. links neben den zweiten Würfel.“
+- Liegt die Karte mit der Seitenansicht flach auf dem Tisch vor dem Gebäude, muss sie erst gedanklich aufgerichtet werden – Karten deshalb aufrecht hinstellen.
+- Bei „Wie viele Würfel sind es?“ zu einem Bild gibt es oft mehr als eine Antwort, weil Würfel verdeckt sein können: „Piko behauptet, dass das zweite Gebäude aus 5 Würfeln besteht. Kira meint, dass es nur 4 Würfel sind. Können beide Recht haben?“
+
+### Weitere
+- Vorder- und Seitenansicht werden verwechselt. [[ohne Beleg]]
 
 ## Für Kinder
 Ein **Bauplan** zeigt das Gebäude **von oben**. Die Zahl im Kästchen sagt dir, wie viele Würfel du **übereinander** stellen musst.
+
+Baue **Fläche an Fläche** und **Kante an Kante**. Alle Würfel müssen sich berühren.
 
 ## Bilder
 ![Würfelgebäude mit Bauplan](mathe/wuerfelgebaeude.svg)
@@ -38,43 +79,57 @@ Ein **Bauplan** zeigt das Gebäude **von oben**. Die Zahl im Kästchen sagt dir,
 ## Aufgaben
 - ★ Baue nach Plan: 2 | 1 | 3. Wie viele Würfel brauchst du? => 6
 - ★ Zeichne den Bauplan eines Turms aus 4 Würfeln. => ein Feld mit 4
-- ★ Baue ein Gebäude aus 5 Würfeln und zeichne den Bauplan. => individuell
+- ★ Baue ein Würfelgebäude mit drei Würfeln und schreibe dazu einen passenden Bauplan. => z. B. Turm „3“, Reihe „2 | 1“ oder „1 | 1 | 1“
 - ★★ Bauplan: 3 1 / 2 1 1. Wie viele Würfel? => 8
-- ★★ Zeichne die Vorderansicht zum Plan 1 2 3. => Treppe mit 3 Säulen der Höhen 1, 2, 3
-- ★★ Baue alle Gebäude aus 3 Würfeln, die flach auf dem Tisch liegen. Wie viele verschiedene findest du? => 2: eine gerade Reihe und ein Winkel
-- ★★★ Aus wie vielen Würfeln besteht ein 3 × 3 × 3-Würfel? Wie viele sieht man von außen nicht? => 27; 1
-- ★★★ Ein Gebäude sieht von vorne und von der Seite gleich aus: ein Quadrat aus 2 × 2. Wie viele Würfel braucht man mindestens? => 4 (z. B. diagonal)
-- ★★★ Ein 3×3×3-Würfel wird außen rot angemalt und zerlegt. Wie viele kleine Würfel haben genau 2 rote Flächen? => 12
+- ★★ Zeichne die Vorderansicht zum Plan 1 2 3 (die Reihe läuft von links nach rechts). => drei Säulen der Höhen 1, 2, 3
+- ★★ Baue möglichst geschickt verschiedene Würfelgebäude mit 4 Würfeln und schreibe zu jedem Gebäude den passenden Bauplan. => 15 Gebäude (1 auf einem Feld, 2 auf zwei, 5 auf drei, 7 auf vier Feldern)
+- ★★ Vier Kinder sitzen um ein Würfelgebäude herum. Welches Kind sieht welche Seitenansicht? => gegenüberliegende Ansichten sind spiegelverkehrt
+- ★★★ Ich möchte mit 12 Würfeln ein Gebäude in Form eines Quaders bauen. Wie viele verschiedene Möglichkeiten gibt es? => 4 Quaderformen: 1 × 1 × 12, 1 × 2 × 6, 1 × 3 × 4, 2 × 2 × 3 (je nach Lage auf dem Tisch verschiedene Baupläne)
+- ★★★ Baue Würfelgebäude, die wie ein Würfel aussehen. Wie viele Würfel brauchst du? Wie viele für einen Würfel mit der Kantenlänge 10 Würfel? => 8, 27, 64 …; 1000
+- ★★★ Baue Würfelgebäude, die wie eine auf- und absteigende Treppe aussehen. Wie viele Würfel brauchst du? => mit höchster Stufe 2: 4, mit 3: 9, mit 4: 16 (Quadratzahlen); bei zwei Würfeln Breite doppelt so viele
+- ★★★ Ein Gebäude sieht von vorne und von der Seite gleich aus: ein Quadrat aus 2 × 2 Würfeln. Wie viele Würfel braucht man mindestens? => 5 nach den Bauregeln (z. B. Turm 2 | 1 / – | 2 diagonal mit einem Verbindungswürfel); ohne die Regel „Alle Würfel berühren sich“ 4
 
 ## Unterrichtsideen
-- **Baumeister-Diktat:** Ein Kind beschreibt sein Gebäude, das andere baut nach.
-- **Soma-Würfel:** Sieben Teile zu einem Würfel zusammenbauen.
-- **Ansichten-Memory:** Gebäudefoto und passende Ansicht finden.
-- **Baupläne zeichnen:** Kinder zeichnen Baupläne und tauschen.
-- **Mindestens – höchstens:** Zu einer Ansicht kleinstes und größtes Gebäude bauen.
-- **Fotografieren:** Gebäude von vorn, rechts, oben fotografieren und zuordnen.
-- **Bauen mit Zahlenplan:** Vorgegebene Zahlenpläne umsetzen.
-- **Würfelstadt:** Gemeinsam eine Stadt bauen, Pläne zeichnen.
+### Aus PIKAS [[pkcwg1 1–2]] [[pkcwg2 1–3]] [[pkcwg3 1–4]] [[pkcwg4 1]] [[pkckbau 5–12]] [[pkckbes 2–5]] [[pkcksei 3–12]] [[pkcso6 2–4]]
+- **Unterrichtsreihe „Wir werden Würfelbaumeister“ (Klasse 2):**
+  - *Einheit 1 – Eigenschaften des Würfels:* Alltagskörper (Verpackungen, Bälle, Murmeln, Spielwürfel) als Quader, Würfel oder Kugel ordnen; in Vierergruppen „Kunstwerke“ bauen und die vier Seitenansichten zeichnen – mit der Nasenspitze in Höhe der Tischkante. Einen Holzwürfel mit geschlossenen Augen abtasten, mit Knete nachformen und ein Kantenmodell aus Papier bauen. [[mat pkcwgws:1]]
+  - *Einheit 2 – Wir bauen mit Würfeln:* mit 10 Würfeln frei bauen, dann mit Bauunterlage und Bauregeln; ein vorgebautes Gebäude (Brücke, Treppe, Turm, Haus) vom Platz aus nachbauen und Bau- und Merkstrategien austauschen; Tipps zum Nachbauen auf einem Lernplakat festhalten.
+  - *Einheit 3 – Baupläne:* eigene Bauanleitungen schreiben und tauschen; den klassischen Bauplan kennenlernen (Gebäude auf dem Tageslichtprojektor – der Schatten zeigt den Grundriss); zwei **Aufgabenwäscheleinen** – Baupläne nachbauen bzw. nach Schrägbild bauen und Bauplan zeichnen, Kontrolle auf der Rückseite; Quader aus 12 Würfeln finden. [[mat pkcwgbp:1]] [[mat pkcwgws:2]]
+  - *Einheit 4 – Würfelgebäudekartei:* Jedes Kind baut ein Gebäude aus höchstens 10 Würfeln und zeichnet den Bauplan; das Gebäude wird fotografiert, Foto und Bauplan kommen auf eine Karteikarte.
+- **Architekt und Baumeister:** Zwei Kinder sitzen mit Sichtschutz nebeneinander; der Architekt beschreibt sein Gebäude, der Baumeister baut nach. Kriterien für eine gute Bauanleitung: mit der Gesamtzahl der Würfel beginnen, in der Ich-Form und in der richtigen Reihenfolge beschreiben, die genaue Position jedes Würfels nennen. Hilfen: farbige oder nummerierte Würfel, beschriftete Bauunterlage, Satzanfänge „Zuerst …“, „Dann …“, „Danach …“.
+- **Seitenansichten:** „Baue ein Würfelgebäude mit den drei vorliegenden Seitenansichten und zeichne die fehlende Seitenansicht. Wie hast du die Seitenansicht gefunden?“ Einstieg: Ein Gebäude aus großen Würfeln steht auf einem Tisch, vier Kinder legen an je einer Tischseite das Kinn auf den Tisch und beschreiben ihre Ansicht.
+- **Umbauen statt neu bauen:** „Welcher Würfel muss umgelegt werden, um das andere Würfelgebäude zu erstellen? Markiere den Würfel.“ – „Welche verschiedenen Gebäude können durch Umsetzen nur eines Würfels gebaut werden?“
+- **SOMA-Würfel (Klasse 3–4):** ausgehend vom Würfelzwilling die zwei Würfeldrillinge und dann „möglichst schlau alle möglichen Würfelvierlinge“ finden; Reflexion: „Woher weißt du, dass es alle sind?“ Danach den SOMA-Würfel zusammenbauen.
+- **App „Klötzchen“:** Während des Bauens werden synchron das Würfelgebäude und eine weitere Darstellung (Bauplan, Schrägbild oder Zweitafelbild) angezeigt.
+
+### Weitere Ideen
+- **Würfelstadt:** Gemeinsam eine Stadt bauen, Pläne zeichnen. [[ohne Beleg]]
+- **Mindestens – höchstens:** Zu einer Ansicht das kleinste und das größte passende Gebäude bauen. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Blindbauen:** Ein Kind baut hinter einem Sichtschutz, das andere beschreibt.
-- **Würfelgebäude-Quartett:** Karten mit Ansichten.
-- **Wo steht der Betrachter?** Ansicht zuordnen.
-- **Gebäude-Rätsel:** „Mein Gebäude hat 6 Würfel und sieht von oben aus wie ein L.“
-- **Zugbauer:** Aus Würfeln einen Plan legen, der Partner baut nach.
+- **PotzKlotz:** „Kannst du das eine Gebäude zum nächsten Gebäude umbauen? Wie muss man die Würfel umordnen, wenn möglichst wenig Würfel bewegt werden sollen?“ [[pkckbau 5]]
+- **Logical (6 bunte Würfel, 3 × 3-Bauunterlage):** „Der rote Würfel steht irgendwo in der mittleren Reihe der Bauunterlage. Der blaue Würfel steht rechts neben dem grünen Würfel. Der schwarze Würfel berührt den roten Würfel an einer Fläche. Der beige Würfel steht vor dem schwarzen Würfel. Der gelbe Würfel steht auf dem roten Würfel. Der grüne Würfel steht nicht in der vordersten Reihe des Bauplans und er berührt nur den blauen Würfel.“ Danach eigene Logicals erfinden. [[pkckbes 10–11]]
+- **Drehen und Spiegeln im Kopf:** „Beschreibe das Würfelgebäude. Drehe/Spiegele es zum Schluss. Das andere Kind baut das Gebäude nach der Beschreibung direkt gedreht/gespiegelt nach.“ [[pkckbes 10]]
+- **Würfelgebäude ordnen:** „Stelle dir vor, dass du im Uhrzeigersinn um einen Tisch herumläufst. Auf dem Tisch steht ein Würfelgebäude. Bringe die Fotos in die richtige Reihenfolge. Wie bist du vorgegangen?“ [[pkcgag 17]] [[mat pkcgab:1]]
+- **Gesellschaftsspiele zur Raumvorstellung:** Schauen und Bauen, Schauen und Bauen mit dem Somawürfel, Ubongo 3D, Make ’n’ Break, Cubus. [[pkcksei 12–13]]
 
 ## Differenzierung
-- **Hilfen:** Echtes Material zum Bauen, Pläne mit Farben, Bauanleitungen in Schritten.
-- **Fördern:** Gebäude mit wenigen Würfeln und nur zwei Etagen; erst Draufsicht, später weitere Ansichten.
-- **Fordern:** Gebäude mit vielen Würfeln, drei Ansichten, nur Teilinformationen, Würfelanzahl berechnen.
-- **Hinweis:** Räumliches Denken trainiert man durch **Bauen, Betrachten, Skizzieren**; nicht nur Zeichnen.
+- **Weniger komplex:** zunächst „Seitenansichten“ an einfacheren Würfelgebäuden erarbeiten; eindeutige Gebäude (nur in einer Reihe gebaut) vor mehrdeutigen; das fertige Gebäude bereitstellen, damit nur zugeordnet wird. [[pkcksei 2–3]]
+- **Hilfen beim Beschreiben:** farbige oder nummerierte Würfel, Wortspeicher und Satzmuster vor Augen, Bauanleitungen vorlesen. [[pkckbes 3]]
+- **Fordern:** „Finde alle Möglichkeiten. Sortiere, um zu zeigen, dass du alle verschiedenen Gebäude mit 4 Würfeln gefunden hast.“; Würfelgebäude mit 5 Würfeln; „Baue ein Gebäude aus 20 Würfeln. Notiere eine möglichst kurze Beschreibung.“; Schrägbilder auf Isometriepapier zeichnen. [[pkckbau 11–12]] [[pkckbes 10]] [[pkcksei 11]]
 
 ## Wortschatz
-- Bauplan: Plan mit Zahlen für die Höhe der Türme
-- Ansicht: wie etwas von einer Seite aussieht
+- Würfelgebäude: Gebäude aus gleich großen Würfeln
+- Bauplan: Grundriss mit Zahlen – wie viele Würfel stehen übereinander
+- Grundriss: Fläche, auf der das Gebäude steht
+- Seitenansicht: Wie das Gebäude von einer Seite aussieht
+- Schrägbild: Zeichnung, die das Gebäude schräg von oben zeigt
 - Draufsicht: Ansicht von oben
-- Vorderansicht: Ansicht von vorn
-- Seitenansicht: Ansicht von der Seite
+- spiegelverkehrt: Gegenüberliegende Seitenansichten sind seitenverkehrt
+- Architekt, Baumeister: Wer beschreibt und wer nach Anleitung baut
+- Würfelvierling: Gebäude aus vier Würfeln, Fläche an Fläche
 
 ## Bücher und Medien
-- PIKAS: „Würfelgebäude und Baupläne“
+- PIKAS: Unterrichtsreihe „Würfelgebäude“ und „PIKAS kompakt: Raumvorstellung Würfelgebäude“ (pikas.dzlm.de)
+- App „Klötzchen“ und App „Isometriepapier“ (Heiko Etzold)
+- Spiel PotzKlotz (Kallmeyer)
