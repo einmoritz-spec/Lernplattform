@@ -56,7 +56,7 @@ def test_ein_eintrag(seite):
 
 
 def test_verbinden_kein_umbruch(seite):
-    items = [{"s1": f"W{i}", "s2": ""} for i in range(9)]
+    items = [{"s1": f"W{i}", "s2": ""} for i in range(8)]   # passt auf eine Seite → eine Gruppe, kein Umbruch
     assert zeichne(seite, VERB, items=items)["br"] == []
 
 
@@ -66,3 +66,42 @@ def test_punkt_normal(seite):
     assert js(seite, "(f) => AB.formatHatVerbinden(AB.formatNormal(f))", VERB) is True
     assert js(seite, "(f) => AB.formatHatVerbinden(AB.formatNormal(f))", kopie()) is False
 
+
+
+# ---------- Befunde der Gesamtprüfung ----------
+LANG = [{"s1": f"Wort{i}", "s2": ""} for i in range(20)]
+
+
+def test_lange_verbindung_in_gruppen(seite):
+    r = zeichne(seite, VERB, items=LANG, loes=True)
+    assert r["br"], "Verbinden mit 20 Einträgen braucht Umbruchstellen zwischen Gruppen"
+    gr = r["gruppen"]   # [[von, bis), …]
+    assert len(gr) >= 2 and all(b - a >= 2 for a, b in gr) and gr[-1][1] == 20
+    welche = lambda i: next(k for k, (a, b) in enumerate(gr) if a <= i < b)
+    assert all(welche(l["von"]) == welche(l["nach"]) for l in r["linien"]) and len(r["linien"]) == 20
+    assert all(l["von"] != l["nach"] for l in r["linien"])
+
+
+def test_lange_verbindung_nicht_abgeschnitten(seite):
+    r = js(seite, """(f) => { const b = { id: "lv", typ: "eigen", ...AB.formatBaustein(AB.formatNormal(f)) }; AB.B.eigen.gen(b);
+      const doc = { s: { schrift: "grundschrift", groesse: 15, lin: "2" }, bs: [b] }, L = AB.layout(doc, { loes: false });
+      const st = L.seiten.flatMap(p => p.stuecke).filter(x => x.b.id === "lv");
+      return { seiten: L.seiten.length, summe: st.reduce((a, x) => a + (x.h ?? 0), 0), voll: st[0]?.r?.h, n: st.length }; }""", {**VERB, "items": LANG})
+    assert r["seiten"] >= 2 and r["n"] >= 2 and abs(r["summe"] - r["voll"]) < 1, r
+
+
+def test_beispiel_ueber_rendere(seite):
+    svg = js(seite, """(f) => { const b = { id: "bs", typ: "eigen", ...AB.formatBaustein(AB.formatNormal(f)), bsp: true }; AB.B.eigen.gen(b);
+      const doc = { s: { schrift: "grundschrift", groesse: 15, lin: "2" }, bs: [b] };
+      return AB.rendere(b, AB.ctxBaustein(AB.ctxBasis(doc), b, 182), 1).svg; }""", VERB)
+    assert svg.count('data-loes="linie"') == 1 and 'stroke="#16202b"' in svg.split('data-loes="linie"')[1][:200]
+
+
+def test_leerer_block_ohne_linie(seite):
+    assert 'data-loes="linie"' not in zeichne(seite, VERB, items=[], loes=True)["svg"]
+
+
+def test_kaputte_teile(seite):
+    for teile in ({}, "x", [{"art": "constructor"}, {"art": "toString"}, {"art": "text"}]):
+        f = js(seite, "(t) => AB.formatNormal({ teile: t })", teile)
+        assert [t["art"] for t in f["teile"]] == ([] if not isinstance(teile, list) else ["text"])
