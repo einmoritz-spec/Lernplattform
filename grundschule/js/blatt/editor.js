@@ -1408,7 +1408,7 @@ function fachHtml(f) {
   if (f.eigene) inhalt = `<div class="ab-ber-flat">${f.eigene.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}">${svgP(B[e.typ]?.ic)}<span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div>`;
   else inhalt = f.bereiche.map(b => b.name
     ? `<div class="ab-kat ab-unterkat ab-ber${bibOffen.has(b.id) ? " offen" : ""}" data-kat="${esc(b.id)}" data-ber="${esc(b.id)}"><button class="ab-kat-kopf">${IC.pfeil}<em>${klName(b.name, b.kl)}</em><span>${berN(b)}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
-    : `<div class="ab-ber-flat" data-ber="${esc(b.id)}">${berEls(b)}${f.key === "text" ? `<button class="ab-bib-el" data-sympop="1" data-such="symbol">${symIc("schreiben")}<span class="ab-bib-name">Symbol</span></button>` : ""}</div>`).join("");
+    : `<div class="ab-ber-flat" data-ber="${esc(b.id)}">${berEls(b)}${f.key === "text" ? `<button class="ab-bib-el" data-sympop="1" data-such="symbol">${svgP("M4 4h7v7H4zM17.5 4a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7M7.5 13.5l4 7h-8zM14 14h7v7h-7z")}<span class="ab-bib-name">Symbol</span></button>` : ""}</div>`).join("");
   return `<div class="ab-kat ab-fach${f.key === bibFach ? " an" : ""}" data-kat="${esc(f.key)}" data-fach="${esc(f.key)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(f.name)}<span>${f.n}</span></button><div class="ab-kat-inhalt ab-fach-inhalt">${inhalt}</div></div>`;
 }
 function bibElAn(wurzel) {
