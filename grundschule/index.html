@@ -33,6 +33,7 @@
       <button class="gs-menue-eintrag" id="kBlatt"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/></svg>Arbeitsblatt<span class="zaehler" id="blattZahl"></span></button>
       <button class="gs-menue-eintrag" id="kZeitschriften"><svg viewBox="0 0 24 24"><path d="M4 4h12v16H6a2 2 0 0 1-2-2z"/><path d="M16 8h4v10a2 2 0 0 1-4 0M7 8h6M7 12h6M7 16h4"/></svg>Zeitschriften</button>
       <button class="gs-menue-eintrag" id="kGalerie"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Galerie</button>
+      <button class="gs-menue-eintrag" id="kOffline"><svg viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4 4 0 0 1-.5 8.5"/><path d="M12 11v8M9 16l3 3 3-3"/></svg>Offline<span class="off-punkt" id="offPunkt" hidden></span></button>
       <button class="gs-menue-eintrag" id="kInfo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Info</button>
     </nav>
   </div>
@@ -46,10 +47,12 @@
     <div class="such-treffer" id="suchTreffer"></div>
   </div>
 </div>
+<div class="overlay" id="offline" hidden><div class="info-box off-box" id="offlineInhalt"></div></div>
 <div class="overlay" id="info" hidden><div class="info-box" id="infoInhalt"></div></div>
 <div class="overlay" id="lupe" hidden><figure id="lupeBild"></figure></div>
 <input type="file" id="pdfDatei" accept="application/pdf" hidden>
 <script src="../gemeinsam/fachwahl.js" data-fach="grundschule"></script>
+<script src="../gemeinsam/offline.js" defer></script>
 <script src="js/blatt/nachbarn-daten.js"></script>
 <script src="js/nachbarn-lkb.js"></script>
 <script src="js/nachbarn-info.js"></script>
