@@ -1,0 +1,103 @@
+/* Baustein-Designer – Vollbild über dem Arbeitsblatt-Editor, in der Formensprache des Editors.
+   Eigenes Merkmal: die Karte liegt auf einem Millimeterraster wie auf einer Schneidematte. */
+.ds{position:fixed;inset:0;z-index:95;display:grid;background:var(--papier);color:var(--tinte);font-family:Nunito,system-ui,sans-serif;
+  --dl:212px;--dr:288px;--du:210px;
+  grid-template-columns:var(--dl) minmax(0,1fr) var(--dr);grid-template-rows:56px minmax(0,1fr) var(--du);
+  grid-template-areas:"kopf kopf kopf" "links mitte rechts" "links unten rechts"}
+.ds.links-zu{--dl:30px}
+.ds.rechts-zu{--dr:30px}
+.ds svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ds .ds-karte{fill:#16202b;stroke:none;stroke-width:0}
+
+/* Kopf */
+.ds-kopf{grid-area:kopf;display:flex;align-items:center;gap:6px;padding:0 14px 0 8px;background:var(--karte);border-bottom:1px solid var(--linie)}
+.ds-kopf .knopf svg{width:16px;height:16px}
+.ds-kopf .ab-ik svg{width:19px;height:19px}
+.ds-kopf .ab-ik:disabled{opacity:.35;pointer-events:none}
+.ds-name{font:800 17px/1.2 Nunito;color:var(--tinte);border:0;background:none;padding:6px 8px;border-radius:8px;width:min(380px,36vw);outline:0}
+.ds-name:hover{background:var(--flaeche)}
+.ds-name:focus{background:var(--flaeche);box-shadow:inset 0 0 0 1.5px var(--akzent)}
+.ds-name::placeholder{color:var(--hell);font-weight:700}
+.ds-luft{flex:1}
+.ds-kopf [data-ds="vorschau"]{margin-left:8px}
+
+/* Seitenleisten */
+.ds-teile,.ds-eig{position:relative;background:var(--karte);overflow:hidden;min-width:0}
+.ds-teile{grid-area:links;border-right:1px solid var(--linie)}
+.ds-eig{grid-area:rechts;border-left:1px solid var(--linie)}
+.ds-teile-inhalt,.ds-eig-inhalt{height:100%;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--linie) transparent}
+.ds-teile-inhalt{padding:12px 10px 16px}
+.ds-eig-inhalt{padding:14px 16px 18px}
+.ds-klapp{position:absolute;top:10px;width:24px;height:24px;border-radius:7px;display:grid;place-items:center;color:var(--hell);z-index:2}
+.ds-klapp:hover{background:var(--flaeche);color:var(--tinte)}
+.ds-klapp svg{width:16px;height:16px}
+.ds-teile .ds-klapp{right:6px}
+.ds-eig .ds-klapp{left:6px}
+.ds.links-zu .ds-teile .ds-klapp svg,.ds.rechts-zu .ds-eig .ds-klapp svg{transform:scaleX(-1)}
+.ds.links-zu .ds-teile-inhalt,.ds.rechts-zu .ds-eig-inhalt{visibility:hidden}
+.ds.links-zu .ds-teile .ds-klapp,.ds.rechts-zu .ds-eig .ds-klapp{left:3px;right:auto}
+
+/* Teile-Leiste */
+.ds-gruppe+.ds-gruppe{margin-top:14px}
+.ds-gruppe h4{margin:0 0 4px 8px;font:700 12px/1.3 Nunito;color:var(--grau)}
+.ds-neu{width:100%;display:flex;align-items:center;gap:10px;padding:7px 8px;border-radius:9px;font:700 14px/1.2 Nunito;color:var(--tinte);cursor:grab;touch-action:none;text-align:left}
+.ds-neu:hover{background:var(--flaeche)}
+.ds-neu:active{cursor:grabbing}
+.ds-neu svg{width:20px;height:20px;color:var(--grau);flex:none}
+.ds-gruppe:last-child .ds-neu svg{color:var(--akzent)}
+.ds-geist{position:fixed;z-index:200;pointer-events:none;transform:translate(-50%,-50%);display:flex;align-items:center;gap:7px;padding:6px 11px;border-radius:9px;background:var(--karte);box-shadow:0 6px 20px rgba(30,38,51,.18);font:700 13px Nunito;color:var(--tinte)}
+.ds-geist svg{width:18px;height:18px;color:var(--akzent)}
+
+/* Fläche mit Millimeterraster (1 mm fein, 5 mm deutlicher) */
+.ds-flaeche{grid-area:mitte;min-height:0;position:relative;display:flex;align-items:center;justify-content:center;overflow:auto;--z:6px;
+  background-color:#eef0ea;
+  background-image:linear-gradient(rgba(64,92,70,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(64,92,70,.16) 1px,transparent 1px),
+    linear-gradient(rgba(64,92,70,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(64,92,70,.06) 1px,transparent 1px);
+  background-size:calc(var(--z)*5) calc(var(--z)*5),calc(var(--z)*5) calc(var(--z)*5),var(--z) var(--z),var(--z) var(--z);
+  background-position:center center}
+.ds-buehne{position:relative;flex:none;background:#fff;border-radius:3px;box-shadow:0 1px 2px rgba(30,38,51,.12),0 8px 28px rgba(30,38,51,.12)}
+.ds-karte{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ds-ueber{position:absolute;inset:0}
+.ds-teil{position:absolute;border-radius:2px;cursor:move;touch-action:none}
+.ds-teil:hover{box-shadow:0 0 0 1px color-mix(in srgb,var(--akzent) 45%,transparent)}
+.ds-teil.an{box-shadow:0 0 0 1.5px var(--akzent)}
+.ds-teil.draussen{box-shadow:0 0 0 1.5px #d22f27;background:rgba(210,47,39,.05)}
+.ds-griffe{position:absolute;pointer-events:none}
+.ds-griff{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;background:#fff;border:1.5px solid var(--akzent);border-radius:3px;pointer-events:auto;touch-action:none}
+.ds-griff[data-griff="nw"]{left:0;top:0;cursor:nwse-resize}
+.ds-griff[data-griff="n"]{left:50%;top:0;cursor:ns-resize}
+.ds-griff[data-griff="ne"]{left:100%;top:0;cursor:nesw-resize}
+.ds-griff[data-griff="e"]{left:100%;top:50%;cursor:ew-resize}
+.ds-griff[data-griff="se"]{left:100%;top:100%;cursor:nwse-resize}
+.ds-griff[data-griff="s"]{left:50%;top:100%;cursor:ns-resize}
+.ds-griff[data-griff="sw"]{left:0;top:100%;cursor:nesw-resize}
+.ds-griff[data-griff="w"]{left:0;top:50%;cursor:ew-resize}
+/* Kartengröße: unauffällige Griffe am rechten und unteren Rand */
+.ds-kgriff{background:var(--karte);border-color:var(--hell);border-radius:50%;width:12px;height:12px;margin:-6px 0 0 -6px}
+.ds-kgriff:hover{border-color:var(--akzent)}
+.ds-kgriff[data-griff="karte-e"]{left:100%;top:50%;cursor:ew-resize}
+.ds-kgriff[data-griff="karte-s"]{left:50%;top:100%;cursor:ns-resize}
+.ds-kgriff[data-griff="karte-se"]{left:100%;top:100%;cursor:nwse-resize}
+.ds-hilfslinie{position:absolute;pointer-events:none;background:#e0457b}
+.ds-hilfslinie.senk{top:-40px;bottom:-40px;width:1px;margin-left:-.5px}
+.ds-hilfslinie.waag{left:-40px;right:-40px;height:1px;margin-top:-.5px}
+
+/* Eigenschaften */
+.ds-eig-inhalt h3{margin:0 0 12px 22px;font:800 15px/1.3 Nunito}
+.ds.rechts-zu .ds-eig-inhalt h3{margin-left:0}
+.ds-reihe{display:flex;gap:10px;margin-bottom:10px}
+.ds-zahl{flex:1;display:flex;flex-direction:column;gap:3px;font:700 12px Nunito;color:var(--grau);min-width:0}
+.ds-zahl input{width:100%;border:1px solid var(--linie);border-radius:8px;padding:6px 8px;font:700 14px Nunito;color:var(--tinte);background:var(--karte);outline:0}
+.ds-zahl input:focus{border-color:var(--akzent)}
+
+/* Inhaltsliste */
+.ds-inhalt{grid-area:unten;background:var(--karte);border-top:1px solid var(--linie);overflow:hidden;min-width:0}
+
+/* Dunkler Modus: nur die Oberfläche, die Karte bleibt wie auf Papier (umgedreht wie das Blatt) */
+body.ab-dunkel .ds-flaeche{background-color:#24272b;background-image:linear-gradient(rgba(200,215,205,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(200,215,205,.12) 1px,transparent 1px),linear-gradient(rgba(200,215,205,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(200,215,205,.045) 1px,transparent 1px)}
+body.ab-dunkel .ds-buehne{background:#262626;box-shadow:0 2px 18px rgba(0,0,0,.6)}
+body.ab-dunkel .ds-karte{filter:invert(1) hue-rotate(180deg) contrast(.78) brightness(1.36)}
+body.ab-dunkel .ds-karte image{filter:brightness(.66) contrast(1.282) hue-rotate(180deg) invert(1)}
+body.ab-dunkel .ds-name:hover,body.ab-dunkel .ds-name:focus{background:var(--flaeche)}
+
+@media (prefers-reduced-motion:no-preference){.ds{animation:ds-auf .16s ease-out}@keyframes ds-auf{from{opacity:0}}}
