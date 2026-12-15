@@ -1123,5 +1123,33 @@
       "org": "Ministerium für Bildung, Jugend und Sport des Landes Brandenburg",
       "url": "https://mbjs.Brandenburg.de/sixcms/media.php/140/kinderrechte_unterrichtsanregungen.pdf"
     }
+  },
+  {
+    "id": "sks",
+    "kurz": "Sprachliche Entwicklung im Anfangsunterricht",
+    "titel": "Förderung der sprachlichen und kommunikativen Entwicklung von Kindern im Anfangsunterricht der Grundschule",
+    "autoren": "Glück, C. W.; Spreer, M. (unter Mitarbeit von Petzold, H.; Groba, A.; Cramer, N.; Hilz, C.; Wirths, H.; Kluge, K.; Kurzawe, U.)",
+    "verlag": "Sächsisches Staatsministerium für Kultus, Dresden",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 112,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "https://publikationen.sachsen.de/bdb/artikel/41053/documents/65661"
+  },
+  {
+    "id": "swk",
+    "kurz": "Handreichung Werken Sachsen",
+    "titel": "Handreichung für den Unterricht im Fach Werken an Grundschulen",
+    "autoren": "",
+    "verlag": "Sächsisches Bildungsinstitut, Radebeul",
+    "jahr": "2013",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 48,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://publikationen.sachsen.de/bdb/artikel/17871/documents/35334"
   }
 ]
