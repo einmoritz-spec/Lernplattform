@@ -67,7 +67,7 @@ blatt({ s: 25, titel: "b oder p, d oder t, g oder k? (S. 25)", gruppe: "Nachdenk
      ["wund", L, L, X], ["sie log", L, X, L], ["der Korb", X, L, L], ["lieb", L, L, X], ["grob", L, L, X], ["der Tag", X, L, L]], { align: "mitte" }) },
 ] });
 blatt({ s: 26, titel: "Ein oder zwei Konsonanten? (S. 26)", gruppe: "Nachdenken", thema: "doppelkonsonant-dehnung", aufgaben: [
-  { name: "Kurz oder lang?", typ: "markieren", d: { anw: "Ich spreche die Wörter deutlich und überprüfe: Ist der betonte Vokal kurz oder lang? Ich färbe das Wort in der entsprechenden Farbe ein und ergänze die Silbenbögen.", art: "unter", liste: true,
+  { name: "Kurz oder lang?", typ: "markieren", d: { anw: "Ich spreche die Wörter deutlich und überprüfe: Ist der betonte Vokal kurz oder lang? Ich färbe das Wort in der entsprechenden Farbe ein und ergänze die Silbenbögen.", art: "unter", liste: true, boegen: true,
     text: "[r:Wolke], [r:Hütte], [b:treten], [r:Katze], [b:Schale], [r:schwimmen], [b:Ofen], [r:Schiffe], [r:trennen], [r:Tante], [r:stolpern], [b:Kabel], [r:offen], [b:Miete], [b:Regen], [b:Biene], [b:Käfer], [r:fassen], [b:blöken], [b:baden], [r:Fenster], [r:Gänse], [r:Welle], [b:Träne], [b:Hüte], [b:Flöte], [b:leben], [r:Kinder]" } },
 ] });
 blatt({ s: 30, titel: "Verschiedene Wortbausteine (S. 30)", gruppe: "Nachdenken", thema: "rechtschreibstrategien", aufgaben: [
