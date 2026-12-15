@@ -1444,7 +1444,7 @@ function sammlungPopup(cfg, o = {}) {
   $(".ab-satz-bg")?.remove();
   const w = AB.masse(doc?.s || {}).W - 2 * (doc?.s?.rand ?? 14);
   let rv = lsGet("abRefVar", "1"), rf = lsGet("abRefFarbe", "beige");
-  let ans = 0, chip = "", kl = "", q = (o.q || "").trim().toLowerCase();
+  let ans = 0, chip = "", kl = "", st = "", q = (o.q || "").trim().toLowerCase();
   if (q) ans = Math.max(0, cfg.ansichten.findIndex(a => a.gruppen.some(g => g.items.some(x => (x.such + " " + g.name.toLowerCase()).includes(q)))));
   if (o.ans) ans = Math.max(0, cfg.ansichten.findIndex(a => a.name === o.ans));
   const alleItems = () => cfg.ansichten.flatMap(a => a.gruppen.flatMap(g => g.items));
@@ -1466,7 +1466,7 @@ function sammlungPopup(cfg, o = {}) {
   const optEl = $(".ab-satz-opt", ov), filterEl = $(".ab-satz-filter", ov), inhalt = $(".ab-satz-inhalt", ov), inp = $(".ab-satz-suche input", ov);
   const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) return; io.unobserve(en.target); const x = sicht().find(y => y.id === en.target.dataset.vs); if (x) en.target.innerHTML = x.bs ? blattVorschau(x) : vorschauSvg({ typ: x.typ, vor: JSON.stringify(x.d) }, x.typ === "regel" ? Math.round(w * .62) : w); }), { root: inhalt, rootMargin: "300px" });
   const gruppen = () => cfg.ansichten[ans].gruppen.filter(g => (!chip || g.name === chip) && (q || klPasst(g.kl, kl)))
-    .map(g => ({ ...g, items: g.items.filter(x => q ? (x.such + " " + g.name.toLowerCase()).includes(q) : klPasst(x.kl, kl)) })).filter(g => g.items.length);
+    .map(g => ({ ...g, items: g.items.filter(x => (!st || !x.sterne || String(x.sterne) === st) && (q ? (x.such + " " + g.name.toLowerCase()).includes(q) : klPasst(x.kl, kl))) })).filter(g => g.items.length);
   const sicht = () => gruppen().flatMap(g => g.items);
   const bildVon = x => { const e = cfg.ref && AB.materialSatz(x.d.blatt); return AB.materialBild(e ? AB.materialBlatt(e, x.d.seite, rv, rf) : x.id); };
   const karte = x => `<button class="ab-satz-k${gew.has(x.id) ? " an" : ""}${x.tag === "Wissen" ? " zeile" : ""}" data-id="${esc(x.id)}">${x.typ === "material"
@@ -1476,7 +1476,8 @@ function sammlungPopup(cfg, o = {}) {
     const n = gew.size, vis = sicht(), alle = vis.length && vis.every(x => gew.has(x.id)), mat = alleItems().filter(x => gew.has(x.id)).every(x => x.typ === "material" || x.bs);
     const al = $('[data-sa="alle"]', ov), weg = alle || (!cfg.vorwahl && n > 0 && vis.length > 12);
     al.textContent = weg ? (cfg.vorwahl ? "Keine auswählen" : "Auswahl aufheben") : "Alle auswählen"; al.dataset.weg = weg ? "1" : ""; al.hidden = !vis.length || (!weg && !cfg.vorwahl && vis.length > 12);
-    const kn = $('[data-sa="ein"]', ov); kn.disabled = !n; kn.innerHTML = IC.plus + (n ? `${n} ${mat ? (n === 1 ? "Blatt" : "Blätter") : n === 1 ? "Baustein" : "Bausteine"} einfügen` : "Einfügen");
+    const kn = $('[data-sa="ein"]', ov); kn.disabled = !n; const kaAlle = n > 1 && alleItems().filter(x => gew.has(x.id)).every(x => x.typ === "kurzaufgaben");
+    kn.innerHTML = IC.plus + (kaAlle ? `${n} Aufgaben als eine Übung einfügen` : n ? `${n} ${mat ? (n === 1 ? "Blatt" : "Blätter") : n === 1 ? "Baustein" : "Bausteine"} einfügen` : "Einfügen");
   };
   const zeigeInhalt = () => {
     const gs = gruppen();
@@ -1488,6 +1489,7 @@ function sammlungPopup(cfg, o = {}) {
     if (chip && !namen.includes(chip)) chip = "";
     optEl.innerHTML = cfg.ref ? seg("rv", [["1", "Variante 1"], ["2", "Variante 2"]], rv) + seg("rf", [["beige", "Beige"], ["blau", "Blau"]], rf) : "";
     filterEl.innerHTML = (namen.length > 1 ? `<div class="ab-satz-chips">${[["", "Alle"], ...namen.map(n => [n, n])].map(([v, t]) => `<button data-chip="${esc(v)}" class="${chip === v ? "an" : ""}">${esc(t)}</button>`).join("")}</div>` : "<span></span>")
+      + (a.sterne ? seg("st", [["", "Alle"], ["1", "★"], ["2", "★★"], ["3", "★★★"]], st) : "")
       + (kls.length > 1 ? seg("kl", [["", "Alle Klassen"], ...kls.map(k => [k, "Kl. " + k])], kl) : "")
       + (cfg.ansichten.length > 1 ? seg("ans", cfg.ansichten.map((x, i) => [String(i), x.name]), String(ans)) : "");
     filterEl.hidden = !filterEl.textContent.trim();
@@ -1500,6 +1502,9 @@ function sammlungPopup(cfg, o = {}) {
     // fertige Blätter (mehrere Bausteine): alle Aufgaben einzeln, eigene Nummern, nicht mit Nachbarn zusammenführen
     // Quellenangabe nur einmal je Blatt (an der letzten Aufgabe)
     const teile = sel.flatMap(x => x.bs ? x.bs.map((y, i) => i < x.bs.length - 1 && y.d.herkunft ? { ...y, d: { ...y.d, herkunft: undefined } } : y) : [x]), mehr = sel.some(x => x.bs);
+    // Kurzaufgaben: mehrere gewählte als EINE Übung untereinander (a, b, c …)
+    const ka = teile.filter(x => x.typ === "kurzaufgaben");
+    if (ka.length > 1) { const i0 = teile.indexOf(ka[0]); teile.splice(0, teile.length, ...teile.filter(x => x.typ !== "kurzaufgaben")); teile.splice(Math.min(i0, teile.length), 0, { typ: "kurzaufgaben", d: { ...ka[0].d, ids: ka.flatMap(x => x.d.ids) } }); }
     const bs = teile.map(x => { const b = neuerBaustein(x.typ); Object.assign(b, JSON.parse(JSON.stringify(x.d)), cfg.ref ? { rv, rf } : {}); B[x.typ].gen?.(b); return b; });
     const leer = !doc.bs.some(b => !B[b.typ]?.umbruch);
     if (mehr && platzZiel) platzZiel.nachbar = null;
@@ -1516,7 +1521,7 @@ function sammlungPopup(cfg, o = {}) {
     const k = ev.target.closest(".ab-satz-k"); if (k) { const id = k.dataset.id; gew.has(id) ? gew.delete(id) : gew.add(id); $$(".ab-satz-k", inhalt).forEach(el => el.dataset.id === id && el.classList.toggle("an", gew.has(id))); return fuss(); }
     const c = ev.target.closest("[data-chip]"); if (c) { chip = c.dataset.chip; zeigeFilter(); return zeigeInhalt(); }
     const sb = ev.target.closest("[data-sk] button"); if (sb) { const sk = sb.parentElement.dataset.sk, v = sb.dataset.v;
-      if (sk === "rv") rv = v; else if (sk === "rf") rf = v; else if (sk === "kl") kl = v; else if (sk === "ans") ans = +v;
+      if (sk === "rv") rv = v; else if (sk === "rf") rf = v; else if (sk === "kl") kl = v; else if (sk === "st") st = v; else if (sk === "ans") ans = +v;
       zeigeFilter(); return zeigeInhalt(); }
     const a = ev.target.closest("[data-sa]")?.dataset.sa;
     if (a === "zu") zu(); else if (a === "ein") ein();

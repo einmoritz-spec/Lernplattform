@@ -1415,7 +1415,7 @@ body.ab-dunkel .ab-bro-stern{background:rgba(40,40,40,.9)}
 .ab-satz-suche{width:210px;flex:none}
 .ab-satz-filter{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;padding:10px 18px 4px}
 .ab-satz-filter[hidden]{display:none}
-.ab-satz-filter>:first-child{flex:1;min-width:0}
+.ab-satz-filter>:first-child{flex:1;min-width:min(100%,420px)}
 .ab-satz-chips{display:flex;flex-wrap:wrap;gap:6px}
 .ab-satz-chips button{height:28px;padding:0 11px;border-radius:14px;border:1px solid var(--linie);background:none;font-size:12.5px;font-weight:600;color:var(--grau);white-space:nowrap}
 .ab-satz-chips button:hover{color:var(--tinte);border-color:var(--hell)}
