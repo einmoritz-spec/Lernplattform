@@ -206,7 +206,7 @@ Umsetzung: `js/blatt/quellen.js` (Quellen, Zuordnung, Inhalt), `buecherIn`/`buch
 4. **Wörterbuch-Daten in die Bausteine** (5.3) – erst Nachschlagen für eigene Inhalte, dann `woerterbuch`-Modi, Wortfelder, Verbformen, Merkwörter.
 5. **Rechtschreiben** aus `ssf`: Themenseite, neue Modi (5.4), Blätter (7).
    - [x] Teil 1 (15.12.): 27 Übungsseiten als fertige Blätter in Rechtschreiben → Arbeitsblätter (`js/blatt/ssf/blaetter.js`, Chips Mitsprechen · Nachdenken · Merken · Nachschlagen · Kontrollieren · Diktate), Aufgabenstellungen wörtlich, Lösungen aus S. 70–77; Kontrollkarte S. 79; Baustein „Rechtschreibstrategien“ mit Schalter FRESCH/Duden (vier Strategien und Farben aus S. 33); „Verbinden“ kann mehrere Ziele je Begriff.
-   - [ ] Offen: Vorschläge an Moritz für S. 26 (Einfärben kurz/lang), S. 30–31 (Wortbausteine markieren/abtrennen), Bild-Seiten; Themenseite „Rechtschreibstrategien“ um die Duden-Strategien ergänzen; Merktechniken (S. 34–41) als Methoden.
+   - [x] S. 26 (Im Text markieren, rot/blau), S. 30 (Wortbausteine grün/blau markieren), S. 31 (neue Markier-Art „Abtrennen“, Strich in der Lösung); Merktechniken S. 34–35, 42 und die fünf Strategien (S. 4) wörtlich auf der Themenseite „Rechtschreibstrategien“ (15.12.)
 6. **Kurzaufgaben** aus `mmg` (6): Texterkennung, Daten, Einsortieren, „Als eine Übung einfügen“, Mischen, Karten-Fassung, Spielideen.
 7. **Prüfen und Abschluss.**
 
