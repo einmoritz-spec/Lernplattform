@@ -106,8 +106,10 @@ function steckbriefSchlicht(s, d, c, w, i, gFest, fest, { fs, fz, o, ausfuellen,
    ===================================================================== */
 const KG = "#1f6b45", KGD = "#164f35", KTINT = "#e8f1ea", KPANEL = "#eff4f0", KLINIE = "#d3dcd5", KGRAU = "#7e8a83", KFAM = "Andika";
 const LRM = [
-  ["S", "Teich/See", "#2f8a4e", "#e4f2e8", '<ellipse cx="12" cy="16" rx="10" ry="4.5"/><path d="M9 16V6"/><rect x="7.7" y="3" width="2.6" height="5" rx="1.3"/><path d="M14 15c0-3 1-5 3-7"/>'],
-  ["F", "Bach/Fluss", "#2a7fbf", "#e2eef8", '<path d="M2 7.5c3 0 3-3 6-3s3 6 6 6 2-3 4-3"/><path d="M2 14.5c3 0 3-3 6-3s3 6 6 6 2-3 4-3"/><path d="M19 11h3.5m-2-2 2 2-2 2"/>'],
+  ["T", "Teich", "#2f8a4e", "#e4f2e8", '<ellipse cx="12" cy="16" rx="10" ry="4.5"/><path d="M9 16V6"/><rect x="7.7" y="3" width="2.6" height="5" rx="1.3"/><path d="M14 15c0-3 1-5 3-7"/>'],
+  ["S", "See", "#16808a", "#e0f1f2", '<path d="M2 12.5 7 6l3.5 4 2.5-3 9 5.5"/><path d="M2 16.5c2.5 0 3.5-1.2 5-1.2s2.5 1.2 5 1.2 3.5-1.2 5-1.2 2.5 1.2 5 1.2"/><path d="M5 20.5c2 0 2.8-1 4-1s2 1 4 1 2.8-1 4-1 2 1 3 1"/>'],
+  ["B", "Bach", "#3c9fd6", "#e5f3fb", '<path d="M2 10c2.5 0 3-3 5.5-3S10 12 13 12s3-3.5 5.5-3.5H22"/><ellipse cx="6.5" cy="17.5" rx="2.4" ry="1.5"/><ellipse cx="13.5" cy="18.5" rx="2.8" ry="1.7"/><ellipse cx="19.8" cy="16.8" rx="1.7" ry="1.2"/>'],
+  ["F", "Fluss", "#2566b0", "#e2ebf6", '<path d="M2 7.5c3 0 3-3 6-3s3 6 6 6 2-3 4-3"/><path d="M2 14.5c3 0 3-3 6-3s3 6 6 6 2-3 4-3"/><path d="M19 11h3.5m-2-2 2 2-2 2"/>'],
   ["M", "Meer", "#1d4f91", "#e1e8f3", '<path d="M2 18c2.5 0 3.5-1.5 5-1.5S9.5 18 12 18s3.5-1.5 5-1.5 2.5 1.5 5 1.5"/><path d="M3 14c1-5 5-9 10-9 4 0 6 3 4.5 5.5-1 1.6-3.5 1.6-4-.5"/>'],
 ];
 const FELD_REIHE = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Alltag", "Herkunft", "Achtung"];
@@ -160,7 +162,7 @@ function kSperr(x0, y, t, sz, farbe, anchor) {
 function kSym(inner, x, y, g, farbe, sw = 1.9) { return `<g transform="translate(${r2(x)} ${r2(y)}) scale(${r2(g / 24 * 1000) / 1000})" fill="none" stroke="${farbe}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${inner}</g>`; }
 const kGlühbirne = '<path d="M9.2 18.5h5.6M10 21.5h4M12 2.8a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.4v.5h5v-.5c0-1 .4-1.8 1.1-2.4A6 6 0 0 0 12 2.8z"/>';
 
-/* Lebensraum-Marken: nur die zutreffenden (Teich/See, Bach/Fluss, Meer), rechtsbündig */
+/* Lebensraum-Marken: nur die zutreffenden (Teich, See, Bach, Fluss, Meer), rechtsbündig */
 function kMarken(lr, ph, wMax) {
   const L = LRM.filter(m => lr.includes(m[0]));
   const sz = Math.max(5, ph / PT * .4), g = ph * .62, pad = ph * .3, ab = ph * .3;

@@ -6,7 +6,7 @@ art: der
 latein: Cygnus olor
 gruppe: Vögel
 untergruppe: Schwäne und Gänse
-lebensraum: S, F, M
+lebensraum: T,S,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/hoeckerschwan.webp
 fotos: Thomas Gretler
@@ -27,7 +27,7 @@ art: der
 latein: Cygnus cygnus
 gruppe: Vögel
 untergruppe: Schwäne und Gänse
-lebensraum: S, M
+lebensraum: T,S,M
 bild: sachunterricht/tpw/voegel/singschwan.webp
 fotos: Frank Hecker
 stand: fertig
@@ -47,7 +47,7 @@ art: die
 latein: Anser anser
 gruppe: Vögel
 untergruppe: Schwäne und Gänse
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/graugans.webp
 fotos: Thomas Gretler
@@ -68,7 +68,7 @@ art: die
 latein: Branta canadensis
 gruppe: Vögel
 untergruppe: Schwäne und Gänse
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/kanadagans.webp
 fotos: Thomas Gretler
@@ -89,7 +89,7 @@ art: die
 latein: Branta leucopsis
 gruppe: Vögel
 untergruppe: Schwäne und Gänse
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/weisswangengans.webp
 fotos: Thomas Gretler
@@ -130,7 +130,7 @@ art: die
 latein: Alopochen aegyptiaca
 gruppe: Vögel
 untergruppe: Schwäne und Gänse
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/nilgans.webp
 fotos: Thomas Gretler
@@ -152,7 +152,7 @@ art: die
 latein: Tadorna tadorna
 gruppe: Vögel
 untergruppe: Schwäne und Gänse
-lebensraum: M, S, F
+lebensraum: S,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/brandgans.webp
 fotos: Frank Hecker
@@ -173,7 +173,7 @@ art: die
 latein: Tadorna ferruginea
 gruppe: Vögel
 untergruppe: Schwäne und Gänse
-lebensraum: S, F, M
+lebensraum: S,F,M
 bild: sachunterricht/tpw/voegel/rostgans.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -194,7 +194,7 @@ art: die
 latein: Anas platyrhynchos
 gruppe: Vögel
 untergruppe: Enten und Säger
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/stockente-a.webp, sachunterricht/tpw/voegel/stockente-b.webp
 fotos: Thomas Gretler
@@ -216,7 +216,7 @@ art: die
 latein: Spatula clypeata
 gruppe: Vögel
 untergruppe: Enten und Säger
-lebensraum: S, F, M
+lebensraum: T,S,F,M
 bild: sachunterricht/tpw/voegel/loeffelente.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -237,7 +237,7 @@ latein: Mareca strepera
 kern: ja
 gruppe: Vögel
 untergruppe: Enten und Säger
-lebensraum: S
+lebensraum: T,S
 bild: sachunterricht/tpw/voegel/schnatterente-a.webp, sachunterricht/tpw/voegel/schnatterente-b.webp
 fotos: Thomas Gretler
 bildtitel: Männchen; Weibchen
@@ -258,7 +258,7 @@ art: die
 latein: Mareca penelope, syn. Anas penelope
 gruppe: Vögel
 untergruppe: Enten und Säger
-lebensraum: M, S
+lebensraum: S,M
 bild: sachunterricht/tpw/voegel/pfeifente.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -278,7 +278,7 @@ art: die
 latein: Anas crecca
 gruppe: Vögel
 untergruppe: Enten und Säger
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/krickente.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -298,7 +298,7 @@ art: die
 latein: Spatula querquedula
 gruppe: Vögel
 untergruppe: Enten und Säger
-lebensraum: S, F
+lebensraum: T,S,F
 bild: sachunterricht/tpw/voegel/knaekente.webp
 fotos: Frank Hecker
 stand: fertig
@@ -318,7 +318,7 @@ art: die
 latein: Aythya ferina
 gruppe: Vögel
 untergruppe: Enten und Säger
-lebensraum: S
+lebensraum: T,S
 kern: ja
 bild: sachunterricht/tpw/voegel/tafelente-a.webp, sachunterricht/tpw/voegel/tafelente-b.webp
 fotos: Thomas Gretler
@@ -360,7 +360,7 @@ art: die
 latein: Aythya fuligula
 gruppe: Vögel
 untergruppe: Enten und Säger
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/reiherente.webp
 fotos: Thomas Gretler
@@ -463,7 +463,7 @@ art: die
 latein: Bucephala clangula
 gruppe: Vögel
 untergruppe: Enten und Säger
-lebensraum: S, F, M
+lebensraum: S,F,M
 bild: sachunterricht/tpw/voegel/schellente-a.webp, sachunterricht/tpw/voegel/schellente-b.webp
 fotos: Frank Hecker
 bildtitel: Weibchen; Männchen
@@ -484,7 +484,7 @@ art: der
 latein: Mergus merganser
 gruppe: Vögel
 untergruppe: Enten und Säger
-lebensraum: S, F, M
+lebensraum: S,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/gaensesaeger-a.webp, sachunterricht/tpw/voegel/gaensesaeger-b.webp
 fotos: Thomas Gretler
@@ -506,7 +506,7 @@ art: der
 latein: Mergus serrator
 gruppe: Vögel
 untergruppe: Enten und Säger
-lebensraum: S, F, M
+lebensraum: S,F,M
 bild: sachunterricht/tpw/voegel/mittelsaeger.webp
 fotos: Eckhard Mestel/Frank Hecker
 stand: fertig
@@ -526,7 +526,7 @@ art: der
 latein: Gavia arctica
 gruppe: Vögel
 untergruppe: Taucher und Kormoran
-lebensraum: S, M
+lebensraum: T,S,M
 bild: sachunterricht/tpw/voegel/prachttaucher.webp
 fotos: Frank Hecker
 stand: fertig
@@ -546,7 +546,7 @@ art: der
 latein: Podiceps cristatus
 gruppe: Vögel
 untergruppe: Taucher und Kormoran
-lebensraum: S, F, M
+lebensraum: S,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/haubentaucher.webp
 fotos: Thomas Gretler
@@ -567,7 +567,7 @@ art: der
 latein: Podiceps grisegena
 gruppe: Vögel
 untergruppe: Taucher und Kormoran
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/rothalstaucher.webp
 fotos: Frank Hecker
 stand: fertig
@@ -587,7 +587,7 @@ art: der
 latein: Tachybaptus ruficollis,
 gruppe: Vögel
 untergruppe: Taucher und Kormoran
-lebensraum: S, F, M
+lebensraum: T,S,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/zwergtaucher.webp
 fotos: Frank Hecker
@@ -648,7 +648,7 @@ art: der
 latein: Phalacrocorax carbo
 gruppe: Vögel
 untergruppe: Taucher und Kormoran
-lebensraum: S, F, M
+lebensraum: S,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/kormoran.webp
 fotos: Thomas Gretler
@@ -669,7 +669,7 @@ art: der
 latein: Ardea cinerea
 gruppe: Vögel
 untergruppe: Reiher, Störche, Kranich
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/graureiher.webp
 fotos: Thomas Gretler
@@ -690,7 +690,7 @@ art: der
 latein: Ardea albus, syn. Casmerodius albus
 gruppe: Vögel
 untergruppe: Reiher, Störche, Kranich
-lebensraum: S, M
+lebensraum: S,M
 kern: ja
 bild: sachunterricht/tpw/voegel/silberreiher.webp
 fotos: Thomas Gretler
@@ -711,7 +711,7 @@ art: die
 latein: Botaurus stellaris
 gruppe: Vögel
 untergruppe: Reiher, Störche, Kranich
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/voegel/rohrdommel.webp
 fotos: Wolfgang Buchhorn/Frank Hecker
@@ -732,7 +732,7 @@ art: die
 latein: Ixobrychus minutus
 gruppe: Vögel
 untergruppe: Reiher, Störche, Kranich
-lebensraum: S
+lebensraum: T,S
 bild: sachunterricht/tpw/voegel/zwergdommel.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -752,7 +752,7 @@ art: der
 latein: Ciconia ciconia
 gruppe: Vögel
 untergruppe: Reiher, Störche, Kranich
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/voegel/weissstorch.webp
 fotos: Thomas Gretler
@@ -773,7 +773,7 @@ art: der
 latein: Ciconia nigra
 gruppe: Vögel
 untergruppe: Reiher, Störche, Kranich
-lebensraum: S, F
+lebensraum: T,B
 kern: ja
 bild: sachunterricht/tpw/voegel/schwarzstorch-b.webp, sachunterricht/tpw/voegel/schwarzstorch-a.webp
 fotos: Frank Hecker
@@ -795,7 +795,7 @@ art: der
 latein: Platalea leucorodia
 gruppe: Vögel
 untergruppe: Reiher, Störche, Kranich
-lebensraum: S, M
+lebensraum: T,S,M
 bild: sachunterricht/tpw/voegel/loeffler.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -815,7 +815,7 @@ art: der
 latein: Grus grus
 gruppe: Vögel
 untergruppe: Reiher, Störche, Kranich
-lebensraum: S, M
+lebensraum: T,S,M
 kern: ja
 bild: sachunterricht/tpw/voegel/kranich.webp
 fotos: Thomas Gretler
@@ -836,7 +836,7 @@ art: der
 latein: Haliaeetus albicilla
 gruppe: Vögel
 untergruppe: Greifvögel
-lebensraum: S, F, M
+lebensraum: S,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/seeadler-a.webp, sachunterricht/tpw/voegel/seeadler-b.webp
 fotos: Wolfgang Buchhorn/Frank Hecker; Frank Hecker
@@ -857,7 +857,7 @@ art: der
 latein: Pandion haliaetus
 gruppe: Vögel
 untergruppe: Greifvögel
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/fischadler.webp
 fotos: Wolfgang Buchhorn/Frank Hecker
@@ -878,7 +878,7 @@ art: die
 latein: Circus aeruginosus
 gruppe: Vögel
 untergruppe: Greifvögel
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/voegel/rohrweihe-a.webp, sachunterricht/tpw/voegel/rohrweihe-b.webp
 fotos: Wolfgang Buchhorn/Frank Hecker
@@ -899,7 +899,7 @@ art: das
 latein: Fulica atra
 gruppe: Vögel
 untergruppe: Rallen
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/blaesshuhn.webp
 fotos: Thomas Gretler
@@ -920,7 +920,7 @@ art: das
 latein: Gallinula chloropus
 gruppe: Vögel
 untergruppe: Rallen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/voegel/teichhuhn.webp
 fotos: Thomas Gretler
@@ -941,7 +941,7 @@ art: die
 latein: Rallus aquaticus
 gruppe: Vögel
 untergruppe: Rallen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/voegel/wasserralle.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -982,7 +982,7 @@ art: der
 latein: Recurvirostra avosetta
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: M, S, F
+lebensraum: S,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/saebelschnaebler.webp
 fotos: Frank Hecker
@@ -1003,7 +1003,7 @@ art: der
 latein: Himantopus himantopus
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: M, S
+lebensraum: S,M
 bild: sachunterricht/tpw/voegel/stelzenlaeufer.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -1023,7 +1023,7 @@ art: der
 latein: Vanellus vanellus
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/kiebitz.webp
 fotos: Thomas Gretler
@@ -1044,7 +1044,7 @@ art: der
 latein: Charadrius dubius
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: S, F, M
+lebensraum: S,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/flussregenpfeifer.webp
 fotos: Thomas Gretler
@@ -1065,7 +1065,7 @@ art: der
 latein: Charadrius hiaticula
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: M, S
+lebensraum: S,M
 kern: ja
 bild: sachunterricht/tpw/voegel/sandregenpfeifer.webp
 fotos: Thomas Gretler
@@ -1086,7 +1086,7 @@ art: der
 latein: Charadrius alexandrinus
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: M, S
+lebensraum: S,M
 bild: sachunterricht/tpw/voegel/seeregenpfeifer.webp
 fotos: Frank Hecker
 stand: fertig
@@ -1187,7 +1187,7 @@ art: der
 latein: Calidris alpina
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/alpenstrandlaeufer.webp
 fotos: Frank Hecker
@@ -1228,7 +1228,7 @@ art: der
 latein: Calidris minuta
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/zwergstrandlaeufer.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -1248,7 +1248,7 @@ art: der
 latein: Calidris pugnax
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/kampflaeufer-a.webp, sachunterricht/tpw/voegel/kampflaeufer-b.webp
 fotos: Thomas Gretler; Frank Hecker
 bildtitel: Männchen im Prachtkleid; kämpfende Männchen
@@ -1269,7 +1269,7 @@ art: der
 latein: Tringa glareola
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/voegel/bruchwasserlaeufer.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -1289,7 +1289,7 @@ art: der
 latein: Actitis hypoleucos
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/flussuferlaeufer.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -1309,7 +1309,7 @@ art: der
 latein: Tringa erythropus
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/dunkelwasserlaeufer.webp
 fotos: Wolfgang Buchhorn/Frank Hecker
 stand: fertig
@@ -1329,7 +1329,7 @@ art: der
 latein: Tringa totanus
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/rotschenkel.webp
 fotos: Thomas Gretler
@@ -1350,7 +1350,7 @@ art: der
 latein: Tringa nebularia
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/gruenschenkel.webp
 fotos: Wolfgang Buchhorn/Frank Hecker
 stand: fertig
@@ -1370,7 +1370,7 @@ art: der
 latein: Numenius arquata
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/brachvogel-b.webp, sachunterricht/tpw/voegel/brachvogel-a.webp
 fotos: Thomas Gretler
@@ -1392,7 +1392,7 @@ art: die
 latein: Gallinago gallinago
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/bekassine.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -1412,7 +1412,7 @@ art: die
 latein: Limosa limosa
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/uferschnepfe.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -1432,7 +1432,7 @@ art: die
 latein: Limosa lapponica
 gruppe: Vögel
 untergruppe: Watvögel
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/pfuhlschnepfe.webp
 fotos: Frank Hecker
 stand: fertig
@@ -1472,7 +1472,7 @@ art: die
 latein: Chroicocephalus ridibundus
 gruppe: Vögel
 untergruppe: Möwen und Seeschwalben
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/lachmoewe.webp
 fotos: Thomas Gretler
@@ -1493,7 +1493,7 @@ art: die
 latein: Larus canus
 gruppe: Vögel
 untergruppe: Möwen und Seeschwalben
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/sturmmoewe.webp
 fotos: Andrej Chudy oder Thomas Gretler
@@ -1514,7 +1514,7 @@ art: die
 latein: Hydrocoloeus minutus
 gruppe: Vögel
 untergruppe: Möwen und Seeschwalben
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/zwergmoewe.webp
 fotos: Andrej Chudy oder Thomas Gretler
 stand: fertig
@@ -1534,7 +1534,7 @@ art: die
 latein: Larus argentatus
 gruppe: Vögel
 untergruppe: Möwen und Seeschwalben
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/silbermoewe.webp
 fotos: Thomas Gretler
@@ -1555,7 +1555,7 @@ art: die
 latein: Larus fuscus
 gruppe: Vögel
 untergruppe: Möwen und Seeschwalben
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/heringsmoewe.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -1616,7 +1616,7 @@ art: die
 latein: Sterna hirundo
 gruppe: Vögel
 untergruppe: Möwen und Seeschwalben
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/flussseeschwalbe.webp
 fotos: Thomas Gretler
@@ -1659,7 +1659,7 @@ art: die
 latein: Sternula albifrons
 gruppe: Vögel
 untergruppe: Möwen und Seeschwalben
-lebensraum: M, S, F
+lebensraum: S,F,M
 bild: sachunterricht/tpw/voegel/zwergseeschwalbe.webp
 fotos: Rudolf Schmidt/Frank Hecker
 stand: fertig
@@ -1679,7 +1679,7 @@ art: die
 latein: Hydroprogne caspia
 gruppe: Vögel
 untergruppe: Möwen und Seeschwalben
-lebensraum: M, S, F
+lebensraum: S,F,M
 bild: sachunterricht/tpw/voegel/raubseeschwalbe.webp
 fotos: Dick Daniels
 stand: fertig
@@ -1739,7 +1739,7 @@ art: der
 latein: Alcedo atthis
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/voegel/eisvogel.webp
 fotos: Frank Hecker
@@ -1760,7 +1760,7 @@ art: die
 latein: Cinclus cinclus
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: F
+lebensraum: B,F
 kern: ja
 bild: sachunterricht/tpw/voegel/wasseramsel-b.webp, sachunterricht/tpw/voegel/wasseramsel-a.webp
 fotos: Thomas Gretler
@@ -1782,7 +1782,7 @@ art: die
 latein: Riparia riparia
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: F, M
+lebensraum: F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/uferschwalbe.webp
 fotos: Frank Hecker
@@ -1803,7 +1803,7 @@ art: die
 latein: Panurus biarmicus
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/voegel/bartmeise-a.webp, sachunterricht/tpw/voegel/bartmeise-b.webp
 fotos: Wolfgang Buchhorn/Frank Hecker; Thomas Gretler
 bildtitel: Männchen; Weibchen
@@ -1824,7 +1824,7 @@ art: die
 latein: Remiz pendulinus
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/voegel/beutelmeise.webp
 fotos: Wolfgang Buchhorn/Frank Hecker
 stand: fertig
@@ -1844,7 +1844,7 @@ art: der
 latein: Locustella luscinioides
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/voegel/rohrschwirl.webp
 fotos: Rudolf Schmidt/Frank Hecker
 stand: fertig
@@ -1864,7 +1864,7 @@ art: das
 latein: Luscinia svecica
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/voegel/weisssterniges-blaukehlchen.webp
 fotos: Rudolf Schmidt/Frank Hecker
 stand: fertig
@@ -1884,7 +1884,7 @@ art: der
 latein: Acrocephalus scirpaceus
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/voegel/teichrohrsaenger.webp
 fotos: Thomas Gretler
@@ -1905,7 +1905,7 @@ art: der
 latein: Acrocephalus palustris
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/voegel/sumpfrohrsaenger.webp
 fotos: Frank Hecker
 stand: fertig
@@ -1925,7 +1925,7 @@ art: der
 latein: Acrocephalus schoenobaenus
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/voegel/schilfrohrsaenger-a.webp, sachunterricht/tpw/voegel/schilfrohrsaenger-b.webp
 fotos: Wolfgang Buchhorn/Frank Hecker; Thomas Gretler
 stand: fertig
@@ -1945,7 +1945,7 @@ art: der
 latein: Acrocephalus arundinaceus
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/voegel/drosselrohrsaenger.webp
 fotos: Wolfgang Buchhorn/Frank Hecker
 stand: fertig
@@ -1965,7 +1965,7 @@ art: die
 latein: Motacilla alba
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/bachstelze.webp
 fotos: Thomas Gretler
@@ -1986,7 +1986,7 @@ art: die
 latein: Motacilla cinerea
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: F, S, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/voegel/gebirgsstelze.webp
 fotos: Thomas Gretler
@@ -2007,7 +2007,7 @@ art: die
 latein: Emberiza schoeniclus
 gruppe: Vögel
 untergruppe: Eisvogel und Singvögel
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/voegel/rohrammer-a.webp, sachunterricht/tpw/voegel/rohrammer-b.webp
 fotos: Frank Hecker

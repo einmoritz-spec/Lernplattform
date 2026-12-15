@@ -167,7 +167,7 @@ Salzhaltige Gewässer gibt es nicht nur am Meer. Im Binnenland entstehen **Salzl
 - Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer allgemein. [[gwf 57]] Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen. [[ohne Beleg]]
 
 ## Steckbriefe
-:::artenbrowser tpw lebensraum=S
+:::artenbrowser tpw lebensraum=T,S
 
 ## Typische Fehler
 - Ein Teich sei „einfach ein kleiner See“ – ein Teich ist vom Menschen angelegt und flach; der natürlich entstandene flache Verwandte heißt Weiher.

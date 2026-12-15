@@ -90,7 +90,8 @@ Wasserschierling Sumpf-Dotterblume Sumpf-Schwertlilie Blut-Weiderich Drüsiges_S
 Torfmoos Gewöhnliches_Quellmoos Strandhafer Europäischer_Queller Echtes_Seegras Strand-Aster Strandflieder Stranddistel Strand-Grasnelke Meersenf Sanddorn
 Kartoffel-Rose Breitblättriger_Rohrkolben""".split()) | {"Kleiner Wasserfrosch", "Europäischer Laubfrosch", "Europäische Sumpfschildkröte", "Atlantischer Lachs", "Dreistachliger Stichling"}
 
-LR = {"S": "Teich/See", "F": "Bach/Fluss", "M": "Meer"}
+# Buchkürzel S/F/M; die Steckbriefe nutzen genauer T (Teich), S (See), B (Bach), F (Fluss), M (Meer) – von Hand nach dem Vorkommen-Text eingeordnet, stehen in den fertigen Blöcken
+LR = {"S": "stehend", "F": "fließend", "M": "Meer"}
 NAME_FIX = {"Berg-Sandglöckchena": "Berg-Sandglöckchen"}
 
 

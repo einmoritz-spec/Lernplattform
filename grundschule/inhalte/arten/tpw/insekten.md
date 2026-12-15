@@ -6,7 +6,7 @@ art: der
 latein: Podura aquatica
 gruppe: Wirbellose
 untergruppe: Weitere Insekten
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/wasser-springschwanz.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -26,7 +26,7 @@ art: die
 latein: Ephemera vulgata
 gruppe: Wirbellose
 untergruppe: Eintags-, Stein-, Köcherfliegen
-lebensraum: S, F
+lebensraum: S,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/gemeine-eintagsfliege.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -49,7 +49,7 @@ alias: Eintagsfliege
 latein: Baetis sp.
 gruppe: Wirbellose
 untergruppe: Eintags-, Stein-, Köcherfliegen
-lebensraum: F
+lebensraum: B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/glashaft.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -71,7 +71,7 @@ alias: Eintagsfliege
 latein: Ecdyonurus sp.
 gruppe: Wirbellose
 untergruppe: Eintags-, Stein-, Köcherfliegen
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/wirbellose/aderhaft.webp
 fotos: Heiko Bellmann / Frank Hecker
 bildtitel: Larve
@@ -91,7 +91,7 @@ art: die
 latein: Calopteryx virgo
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: F
+lebensraum: B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/blaufluegel-prachtlibelle.webp
 fotos: Thomas Gretler
@@ -111,7 +111,7 @@ art: die
 latein: Calopteryx splendens
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: F
+lebensraum: B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/gebaenderte-prachtlibelle.webp
 fotos: Thomas Gretler
@@ -132,7 +132,7 @@ art: die
 latein: Lestes sponsa
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S
+lebensraum: T,S
 bild: sachunterricht/tpw/wirbellose/gemeine-binsenjungfer.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -151,7 +151,7 @@ art: die
 latein: Platycnemis pennipes
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/blaue-federlibelle.webp
 fotos: Frank Hecker
 stand: fertig
@@ -170,7 +170,7 @@ art: die
 latein: Pyrrhosoma nymphula
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S, F
+lebensraum: T,B
 kern: ja
 bild: sachunterricht/tpw/wirbellose/fruehe-adonislibelle.webp
 fotos: Frank Hecker
@@ -191,7 +191,7 @@ art: die
 latein: Ischnura elegans
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/grosse-pechlibelle.webp
 fotos: Thomas Gretler
@@ -211,7 +211,7 @@ art: die
 latein: Enallagma cyathigerum
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/gemeine-becherjungfer-b.webp, sachunterricht/tpw/wirbellose/gemeine-becherjungfer-a.webp
 fotos: Frank Hecker; Frank Hecker
@@ -233,7 +233,7 @@ art: die
 latein: Coenagrion puella
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/hufeisen-azurjungfer.webp
 fotos: Frank Hecker
@@ -253,7 +253,7 @@ art: das
 latein: Erythromma najas
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/grosses-granatauge.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -272,7 +272,7 @@ art: die
 latein: Aeshna cyanea
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S
+lebensraum: T,S
 kern: ja
 bild: sachunterricht/tpw/wirbellose/blaugruene-mosaikjungfer.webp
 fotos: Thomas Gretler
@@ -332,7 +332,7 @@ art: die
 latein: Leucorrhinia dubia
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S
+lebensraum: T
 bild: sachunterricht/tpw/wirbellose/kleine-moosjungfer-a.webp, sachunterricht/tpw/wirbellose/kleine-moosjungfer-b.webp
 fotos: Thomas Gretler; Thomas Gretler
 bildtitel: Männchen; Weibchen
@@ -353,7 +353,7 @@ art: die
 latein: Sympetrum vulgatum
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S
+lebensraum: T,S
 kern: ja
 bild: sachunterricht/tpw/wirbellose/gemeine-heidelibelle.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -373,7 +373,7 @@ art: die
 latein: Libellula quadrimaculata
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S
+lebensraum: T,S
 kern: ja
 bild: sachunterricht/tpw/wirbellose/vierfleck-libelle.webp
 fotos: Thomas Gretler
@@ -394,7 +394,7 @@ art: die
 latein: Libellula depressa
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S
+lebensraum: T
 kern: ja
 bild: sachunterricht/tpw/wirbellose/plattbauch-libelle-a.webp, sachunterricht/tpw/wirbellose/plattbauch-libelle-b.webp
 fotos: Thomas Gretler; Thomas Gretler
@@ -415,7 +415,7 @@ art: die
 latein: Cordulia aenea
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: S
+lebensraum: T,S
 bild: sachunterricht/tpw/wirbellose/falkenlibelle.webp
 fotos: Frank Hecker
 stand: fertig
@@ -434,7 +434,7 @@ art: die
 latein: Gomphus vulgatissimus
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: F, S
+lebensraum: S,B,F
 bild: sachunterricht/tpw/wirbellose/gemeine-keiljungfer.webp
 fotos: Frank Hecker
 stand: fertig
@@ -453,7 +453,7 @@ art: die
 latein: Cordulegaster boltonii
 gruppe: Wirbellose
 untergruppe: Libellen
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/wirbellose/zweigestreifte-quelljungfer.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -474,7 +474,7 @@ alias: Steinfliege
 latein: Nemoura sp.
 gruppe: Wirbellose
 untergruppe: Eintags-, Stein-, Köcherfliegen
-lebensraum: F
+lebensraum: B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/uferfliege-b.webp, sachunterricht/tpw/wirbellose/uferfliege-a.webp
 fotos: Heiko Bellmann / Frank Hecker; Heiko Bellmann / Frank Hecker
@@ -497,7 +497,7 @@ alias: Gerandete Steinfliege
 latein: Perla marginata
 gruppe: Wirbellose
 untergruppe: Eintags-, Stein-, Köcherfliegen
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/wirbellose/grosser-uferbold-b.webp, sachunterricht/tpw/wirbellose/grosser-uferbold-a.webp
 fotos: Heiko Bellmann / Frank Hecker; Heiko Bellmann / Frank Hecker
 bildtitel: Larve; erwachsenes Tier
@@ -519,7 +519,7 @@ alias: Steinfliege
 latein: Isoperla sp.
 gruppe: Wirbellose
 untergruppe: Eintags-, Stein-, Köcherfliegen
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/wirbellose/uferbold-b.webp, sachunterricht/tpw/wirbellose/uferbold-a.webp
 fotos: Heiko Bellmann / Frank Hecker; Heiko Bellmann / Frank Hecker
 bildtitel: Larve; erwachsenes Tier
@@ -540,7 +540,7 @@ art: der
 latein: Gerris lacustris
 gruppe: Wirbellose
 untergruppe: Wanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/gemeiner-wasserlaeufer.webp
 fotos: Frank Hecker
@@ -561,7 +561,7 @@ art: der
 latein: Velia caprai
 gruppe: Wirbellose
 untergruppe: Wanzen
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/wirbellose/grosser-bachlaeufer.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -581,7 +581,7 @@ art: der
 latein: Hydrometra stagnorum
 gruppe: Wirbellose
 untergruppe: Wanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/gemeiner-teichlaeufer.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -602,7 +602,7 @@ art: die
 latein: Ranatra linearis
 gruppe: Wirbellose
 untergruppe: Wanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/stabwanze.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -623,7 +623,7 @@ art: der
 latein: Nepa cinerea, syn. Nepa rubra
 gruppe: Wirbellose
 untergruppe: Wanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/wasserskorpion.webp
 fotos: Frank Hecker
@@ -645,7 +645,7 @@ art: die
 latein: Corixa punctata
 gruppe: Wirbellose
 untergruppe: Wanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/grosse-ruderwanze.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -666,7 +666,7 @@ art: die
 latein: Ilyocoris cimicoides
 gruppe: Wirbellose
 untergruppe: Wanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/schwimmwanze.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -687,7 +687,7 @@ art: der
 latein: Notonecta glauca
 gruppe: Wirbellose
 untergruppe: Wanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/rueckenschwimmer.webp
 fotos: Frank Hecker
@@ -709,7 +709,7 @@ art: die
 latein: Sialis sp.
 gruppe: Wirbellose
 untergruppe: Weitere Insekten
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/schlammfliege-b.webp, sachunterricht/tpw/wirbellose/schlammfliege-a.webp
 fotos: Heiko Bellmann / Frank Hecker; Frank Hecker
 bildtitel: Larve; erwachsenes Tier
@@ -730,7 +730,7 @@ art: der
 latein: Osmylus fulvicephalus
 gruppe: Wirbellose
 untergruppe: Weitere Insekten
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/wirbellose/europaeischer-bachhaft.webp
 fotos: Thomas Gretler
 bildtitel: erwachsenes Tier
@@ -751,7 +751,7 @@ art: der
 latein: Dytiscus marginalis
 gruppe: Wirbellose
 untergruppe: Käfer
-lebensraum: S, F
+lebensraum: T,B
 kern: ja
 bild: sachunterricht/tpw/wirbellose/gelbrandkaefer.webp
 fotos: Frank Hecker
@@ -773,7 +773,7 @@ art: der
 latein: Acilius sulcatus
 gruppe: Wirbellose
 untergruppe: Käfer
-lebensraum: S
+lebensraum: T,S
 bild: sachunterricht/tpw/wirbellose/gemeiner-furchenschwimmer.webp
 fotos: Heiko Bellmann / Frank Hecker
 bildtitel: erwachsener Käfer
@@ -794,7 +794,7 @@ art: der
 latein: Hyphydrus ovatus
 gruppe: Wirbellose
 untergruppe: Käfer
-lebensraum: S, F
+lebensraum: T,B,F
 bild: sachunterricht/tpw/wirbellose/glatter-kugelschwimmer.webp
 fotos: Heiko Bellmann / Frank Hecker
 bildtitel: erwachsener Käfer
@@ -815,7 +815,7 @@ art: der
 latein: Gyrinus substriatus
 gruppe: Wirbellose
 untergruppe: Käfer
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/gewoehnlicher-taumelkaefer.webp
 fotos: Heiko Bellmann / Frank Hecker
 bildtitel: erwachsener Käfer
@@ -835,7 +835,7 @@ art: der
 latein: Hydrophilus piceus
 gruppe: Wirbellose
 untergruppe: Käfer
-lebensraum: S
+lebensraum: T,S
 kern: ja
 bild: sachunterricht/tpw/wirbellose/grosser-kolbenwasserkaefer.webp
 fotos: Frank Hecker
@@ -857,7 +857,7 @@ art: der
 latein: Donacia sp.
 gruppe: Wirbellose
 untergruppe: Käfer
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/schilfkaefer.webp
 fotos: Frank Hecker
 bildtitel: erwachsener Käfer
@@ -878,7 +878,7 @@ art: der
 latein: Galerucella nymphaeae
 gruppe: Wirbellose
 untergruppe: Käfer
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/seerosen-blattkaefer.webp
 fotos: Steffen Wagener
 stand: fertig
@@ -918,7 +918,7 @@ art: der
 latein: Elophila nymphaeata
 gruppe: Wirbellose
 untergruppe: Weitere Insekten
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/laichkrautzuensler-b.webp, sachunterricht/tpw/wirbellose/laichkrautzuensler-a.webp
 fotos: Frank Hecker; Frank Hecker
 bildtitel: Raupe; Schmetterling
@@ -939,7 +939,7 @@ art: die
 latein: Chironomidae
 gruppe: Wirbellose
 untergruppe: Mücken und Fliegen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/zuckmuecken-c.webp, sachunterricht/tpw/wirbellose/zuckmuecken-a.webp, sachunterricht/tpw/wirbellose/zuckmuecken-b.webp
 fotos: Heiko Bellmann / Frank Hecker; Frank Hecker; Frank Hecker
 bildtitel: Larve; erwachsenes Tier; erwachsenes Tier
@@ -960,7 +960,7 @@ art: die
 latein: Ceratopogonidae
 gruppe: Wirbellose
 untergruppe: Mücken und Fliegen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/gnitzen.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -980,7 +980,7 @@ art: die
 latein: Culex sp.
 gruppe: Wirbellose
 untergruppe: Mücken und Fliegen
-lebensraum: S, F
+lebensraum: T,B
 kern: ja
 bild: sachunterricht/tpw/wirbellose/stechmuecke.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -1003,7 +1003,7 @@ art: die
 latein: Chaoborus sp.
 gruppe: Wirbellose
 untergruppe: Mücken und Fliegen
-lebensraum: S
+lebensraum: T,S
 bild: sachunterricht/tpw/wirbellose/bueschelmuecke.webp
 fotos: Heiko Bellmann / Frank Hecker
 bildtitel: Larve
@@ -1024,7 +1024,7 @@ art: die
 latein: Simuliidae
 gruppe: Wirbellose
 untergruppe: Mücken und Fliegen
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/wirbellose/kriebelmuecken.webp
 fotos: Heiko Bellmann / Frank Hecker
 bildtitel: erwachsene Mücke
@@ -1046,7 +1046,7 @@ art: die
 latein: Tipula sp.
 gruppe: Wirbellose
 untergruppe: Mücken und Fliegen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/schnake-a.webp, sachunterricht/tpw/wirbellose/schnake-b.webp
 fotos: Frank Hecker; Frank Hecker
 stand: fertig
@@ -1066,7 +1066,7 @@ art: die
 latein: Eristalis sp.
 gruppe: Wirbellose
 untergruppe: Mücken und Fliegen
-lebensraum: S
+lebensraum: T
 bild: sachunterricht/tpw/wirbellose/mistbiene-a.webp, sachunterricht/tpw/wirbellose/mistbiene-b.webp
 fotos: Frank Hecker; Frank Hecker
 bildtitel: Larve; erwachsenes Tier
@@ -1087,7 +1087,7 @@ art: die
 latein: Stratiomys sp.
 gruppe: Wirbellose
 untergruppe: Mücken und Fliegen
-lebensraum: S, F
+lebensraum: T,B
 bild: sachunterricht/tpw/wirbellose/waffenfliege-b.webp, sachunterricht/tpw/wirbellose/waffenfliege-a.webp
 fotos: Thomas Gretler; Heiko Bellmann / Frank Hecker
 bildtitel: Larve; erwachsenes Tier
@@ -1108,7 +1108,7 @@ art: die
 latein: Hydropsyche sp.
 gruppe: Wirbellose
 untergruppe: Eintags-, Stein-, Köcherfliegen
-lebensraum: F
+lebensraum: B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/koecherfliege.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -1130,7 +1130,7 @@ art: die
 latein: Limnephilus sp.
 gruppe: Wirbellose
 untergruppe: Eintags-, Stein-, Köcherfliegen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/gemeine-koecherfliege.webp
 fotos: Frank Hecker
 bildtitel: Larve im Köcher
@@ -1150,7 +1150,7 @@ art: die
 latein: Anabolia nervosa
 gruppe: Wirbellose
 untergruppe: Eintags-, Stein-, Köcherfliegen
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/wirbellose/pilzkopf-koecherjungfer-a.webp, sachunterricht/tpw/wirbellose/pilzkopf-koecherjungfer-b.webp
 fotos: Heiko Bellmann / Frank Hecker; Heiko Bellmann / Frank Hecker
 bildtitel: Larve; erwachsenes Tier
@@ -1170,7 +1170,7 @@ art: die
 latein: Sericostoma personatum
 gruppe: Wirbellose
 untergruppe: Eintags-, Stein-, Köcherfliegen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/masken-koecherfliege-b.webp, sachunterricht/tpw/wirbellose/masken-koecherfliege-a.webp
 fotos: Frank Hecker; Frank Hecker
 bildtitel: Larve; erwachsenes Tier
@@ -1190,7 +1190,7 @@ art: die
 latein: Phrygaena grandis
 gruppe: Wirbellose
 untergruppe: Eintags-, Stein-, Köcherfliegen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/grosse-koecherfliege.webp
 fotos: Frank Hecker
 bildtitel: erwachsenes Tier
@@ -1211,7 +1211,7 @@ art: die
 latein: Argyroneta aquatica
 gruppe: Wirbellose
 untergruppe: Spinnen und Milben
-lebensraum: S
+lebensraum: T,S
 kern: ja
 bild: sachunterricht/tpw/wirbellose/wasserspinne.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -1232,7 +1232,7 @@ art: die
 latein: Dolomedes fimbriatus
 gruppe: Wirbellose
 untergruppe: Spinnen und Milben
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/gerandete-jagdspinne.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -1253,7 +1253,7 @@ art: die
 latein: Hydrachnida
 gruppe: Wirbellose
 untergruppe: Spinnen und Milben
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/suesswassermilben.webp
 fotos: Frieder Sauer/Frank Hecker
 stand: fertig

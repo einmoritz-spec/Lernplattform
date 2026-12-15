@@ -6,7 +6,7 @@ art: die
 latein: Elodea canadensis
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/pflanzen/kanadische-wasserpest.webp
 fotos: Frieder Sauer/Frank Hecker
 familie: Froschbissgewächse
@@ -28,7 +28,7 @@ art: das
 latein: Potamogeton natans
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,F
 bild: sachunterricht/tpw/pflanzen/schwimmendes-laichkraut.webp
 fotos: Thomas Gretler
 familie: Laichkrautgewächse
@@ -49,7 +49,7 @@ art: das
 latein: Potamogeton perfoliatus
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/pflanzen/durchwachsenes-laichkraut.webp
 fotos: Christian Fischer
 familie: Laichkrautgewächse
@@ -70,7 +70,7 @@ art: das
 latein: Potamogeton crispus
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/krauses-laichkraut.webp
 fotos: Frank Hecker
@@ -92,7 +92,7 @@ art: das
 latein: Najas marina
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,F
 bild: sachunterricht/tpw/pflanzen/grosses-nixenkraut.webp
 fotos: Heiko Bellmann / Frank Hecker
 familie: Nixenkrautgewächse
@@ -113,7 +113,7 @@ art: die
 latein: Spirodela polyrhiza
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S
+lebensraum: T,S
 bild: sachunterricht/tpw/pflanzen/vielwurzelige-teichlinse.webp
 fotos: Frank Hecker
 familie: Wasserlinsengewächse
@@ -134,7 +134,7 @@ art: die
 latein: Lemna minor
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/kleine-wasserlinse.webp
 fotos: Frank Hecker
@@ -156,7 +156,7 @@ art: der
 latein: Sparganium erectum
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/aestiger-igelkolben.webp
 fotos: Frank Hecker
@@ -221,7 +221,7 @@ art: das
 latein: Ceratophyllum demersum
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/raues-hornblatt.webp
 fotos: Frank Hecker
@@ -243,7 +243,7 @@ art: das
 latein: Myriophyllum verticillatum
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/pflanzen/quirlblaettriges-tausendblatt.webp
 fotos: Frieder Sauer/Frank Hecker
 familie: Tausendblattgewächse
@@ -264,7 +264,7 @@ art: der
 latein: Acorus calamus
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/kalmus.webp
 fotos: Frank Hecker
@@ -287,7 +287,7 @@ art: die
 latein: Trapa natans
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S
+lebensraum: T,S
 bild: sachunterricht/tpw/pflanzen/gewoehnliche-wassernuss.webp
 fotos: Frank Hecker
 familie: Wassernussgewächse
@@ -308,7 +308,7 @@ art: der
 latein: Rumex hydrolapathum
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/pflanzen/fluss-ampfer.webp
 fotos: Frank Hecker
 familie: Knöterichgewächse
@@ -435,7 +435,7 @@ art: der
 latein: Callitriche sp.
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/pflanzen/wasserstern.webp
 fotos: Thomas Gretler
 familie: Wassersterngewächse
@@ -455,7 +455,7 @@ art: der
 latein: Hippuris vulgaris
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/tannenwedel.webp
 fotos: Thomas Gretler
@@ -519,7 +519,7 @@ art: das
 latein: Sagittaria sagittifolia
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/gewoehnliches-pfeilkraut.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -541,7 +541,7 @@ art: der
 latein: Alisma plantago-aquatica
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/gewoehnlicher-froschloeffel.webp
 fotos: Frank Hecker
@@ -564,7 +564,7 @@ art: die
 latein: Stratiotes aloides
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/krebsschere.webp
 fotos: Frank Hecker
@@ -586,7 +586,7 @@ art: der
 latein: Hydrocharis morsus-ranae
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,F
 bild: sachunterricht/tpw/pflanzen/europaeischer-froschbiss.webp
 fotos: Thomas Gretler
 familie: Froschbissgewächse
@@ -607,7 +607,7 @@ art: das
 latein: Cardamine amara
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: F, S
+lebensraum: T,B
 kern: ja
 bild: sachunterricht/tpw/pflanzen/bitteres-schaumkraut.webp
 fotos: Thomas Gretler
@@ -629,7 +629,7 @@ art: die
 latein: Nasturtium officinale
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: F
+lebensraum: B
 kern: ja
 bild: sachunterricht/tpw/pflanzen/echte-brunnenkresse.webp
 fotos: Thomas Gretler
@@ -651,7 +651,7 @@ art: die
 latein: Nymphaea alba
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/weisse-seerose.webp
 fotos: Thomas Gretler
@@ -674,7 +674,7 @@ art: der
 latein: Ranunculus fluitans
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/pflanzen/flutender-wasserhahnenfuss-a.webp, sachunterricht/tpw/pflanzen/flutender-wasserhahnenfuss-b.webp
 fotos: Frank Hecker; Frank Hecker
 bildtitel: Wuchs im Bach; Blüte
@@ -696,7 +696,7 @@ art: die
 latein: Butomus umbellatus
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/schwanenblume.webp
 fotos: Frank Hecker
@@ -718,7 +718,7 @@ art: das
 latein: Filipendula ulmaria
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/echtes-maedesuess.webp
 fotos: Thomas Gretler
@@ -762,7 +762,7 @@ art: das
 latein: Parnassia palustris
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,B
 bild: sachunterricht/tpw/pflanzen/sumpf-herzblatt.webp
 fotos: Thomas Gretler
 familie: Herzblattgewächse
@@ -804,7 +804,7 @@ art: die
 latein: Hottonia palustris
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,F
 bild: sachunterricht/tpw/pflanzen/wasserfeder.webp
 fotos: Frank Hecker
 familie: Primelgewächs
@@ -826,7 +826,7 @@ art: der
 latein: Menyanthes trifoliata
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,B
 kern: ja
 bild: sachunterricht/tpw/pflanzen/fieberklee.webp
 fotos: Thomas Gretler
@@ -848,7 +848,7 @@ art: die
 latein: Lobelia dortmanna
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S
+lebensraum: T,S
 bild: sachunterricht/tpw/pflanzen/wasser-lobelie.webp
 fotos: Heiko Bellmann / Frank Hecker
 familie: Glockenblumengewächs
@@ -891,7 +891,7 @@ art: der
 latein: Cicuta virosa
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/wasserschierling.webp
 fotos: Christian Fischer
@@ -914,7 +914,7 @@ art: der
 latein: Oenanthe aquatica
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/pflanzen/grosser-wasserfenchel.webp
 fotos: Thomas Gretler
 familie: Doldenblütler
@@ -935,7 +935,7 @@ art: der
 latein: Berula erecta
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: F
+lebensraum: B
 bild: sachunterricht/tpw/pflanzen/schmalblaettriger-merk.webp
 fotos: Thomas Gretler
 familie: Doldenblütler
@@ -956,7 +956,7 @@ art: die
 latein: Caltha palustris
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,B
 kern: ja
 bild: sachunterricht/tpw/pflanzen/sumpf-dotterblume.webp
 fotos: Thomas Gretler
@@ -978,7 +978,7 @@ art: die
 latein: Nuphar lutea
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/gelbe-teichrose.webp
 fotos: Thomas Gretler
@@ -1022,7 +1022,7 @@ art: der
 latein: Lysimachia vulgaris
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/gewoehnlicher-gilbweiderich.webp
 fotos: Thomas Gretler
@@ -1044,7 +1044,7 @@ art: die
 latein: Nymphoides peltata
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,F
 bild: sachunterricht/tpw/pflanzen/gewoehnliche-seekanne.webp
 fotos: Thomas Gretler
 familie: Fieberkleegewächse
@@ -1065,7 +1065,7 @@ art: die
 latein: Iris pseudacorus
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/sumpf-schwertlilie.webp
 fotos: Thomas Gretler
@@ -1088,7 +1088,7 @@ art: der
 latein: Utricularia vulgaris
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,F
 bild: sachunterricht/tpw/pflanzen/gewoehnlicher-wasserschlauch.webp
 fotos: Frank Hecker
 familie: Wasserschlauchgewächse
@@ -1239,7 +1239,7 @@ art: die
 latein: Geum rivale
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: F, S
+lebensraum: T,B
 bild: sachunterricht/tpw/pflanzen/bach-nelkenwurz-a.webp, sachunterricht/tpw/pflanzen/bach-nelkenwurz-b.webp
 fotos: Thomas Gretler; Thomas Gretler
 bildtitel: Wuchs in der Nasswiese; Blüte
@@ -1261,7 +1261,7 @@ art: das
 latein: Comarum palustre
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S
+lebensraum: T
 bild: sachunterricht/tpw/pflanzen/sumpfblutauge.webp
 fotos: Thomas Gretler
 familie: Rosengewächse
@@ -1282,7 +1282,7 @@ art: der
 latein: Lythrum salicaria
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/blut-weiderich.webp
 fotos: Thomas Gretler
@@ -1325,7 +1325,7 @@ art: das
 latein: Impatiens glandulifera
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/druesiges-springkraut.webp
 fotos: Thomas Gretler
@@ -1348,7 +1348,7 @@ art: der
 latein: Valeriana officinalis
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/echter-baldrian.webp
 fotos: Frank Hecker
@@ -1370,7 +1370,7 @@ art: die
 latein: Mentha aquatica
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/wasser-minze.webp
 fotos: Frank Hecker
@@ -1392,7 +1392,7 @@ art: der
 latein: Eupatorium cannabinum
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/gewoehnlicher-wasserdost.webp
 fotos: Thomas Gretler
@@ -1414,7 +1414,7 @@ art: der
 latein: Persicaria amphibia
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/pflanzen/wasser-knoeterich.webp
 fotos: Christian Fischer
 familie: Knöterichgewächse
@@ -1435,7 +1435,7 @@ art: der
 latein: Veronica beccabunga
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: F
+lebensraum: B
 kern: ja
 bild: sachunterricht/tpw/pflanzen/bachbungen-ehrenpreis.webp
 fotos: Thomas Gretler
@@ -1457,7 +1457,7 @@ art: das
 latein: Myosotis scorpioides
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/sumpf-vergissmeinnicht.webp
 fotos: Thomas Gretler
@@ -1479,7 +1479,7 @@ art: die
 latein: Iris sibirica
 gruppe: Pflanzen
 untergruppe: Blühende Pflanzen
-lebensraum: S
+lebensraum: T
 bild: sachunterricht/tpw/pflanzen/sibirische-schwertlilie.webp
 fotos: Thomas Gretler
 familie: Schwertliliengewächse

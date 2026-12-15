@@ -175,7 +175,7 @@ Das Buch empfiehlt, Pflanzen am Wasser zu betrachten, ohne sie auszureißen; bei
 Mehr im Thema [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden).
 
 ## Steckbriefe
-:::artenbrowser tpw gruppe=Pflanzen lebensraum=S,F
+:::artenbrowser tpw gruppe=Pflanzen lebensraum=T,S,B,F
 
 ## Typische Fehler
 - „Seerosen schwimmen frei auf dem Wasser.“ Sie wurzeln im Gewässerschlamm; nur Blätter und Blüten liegen oben, die Stiele können bis 3 m lang sein.

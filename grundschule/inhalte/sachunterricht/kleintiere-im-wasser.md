@@ -178,7 +178,7 @@ Das Buch weist bei einigen Arten auf schmerzhafte Stiche oder Bisse hin: Rücken
 Beim Keschern keine Tiere mit bloßen Fingern anfassen, die stechen können; mit Löffel oder Pinsel umsetzen. [[ohne Beleg]]
 
 ## Steckbriefe
-:::artenbrowser tpw gruppe=Wirbellose lebensraum=S,F
+:::artenbrowser tpw gruppe=Wirbellose lebensraum=T,S,B,F
 
 ## Typische Fehler
 - „Alle Wassertiere atmen mit Kiemen.“ Viele holen Luft: Käfer und Wanzen an der Wasseroberfläche, andere mit Atemrohr; Lungenschnecken tauchen zum Luftholen auf; die Wasserspinne nimmt eine Luftblase mit.

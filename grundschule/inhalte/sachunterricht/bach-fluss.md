@@ -147,7 +147,7 @@ Die gwf nennt zwei weitere Hinweise: Muscheln wie die Bachmuschel reagieren empf
 Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer. Die Bachmuschel ist aus 90 % ihres früheren Gebiets verschwunden, auch wegen Nährstoffen aus der Landwirtschaft; die Wasserqualität hat sich vielerorts verbessert. [[gwf 57]] [[gwf 61]] Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen. [[ohne Beleg]]
 
 ## Steckbriefe
-:::artenbrowser tpw lebensraum=F
+:::artenbrowser tpw lebensraum=B,F
 
 ## Typische Fehler
 - „Ein Bach fließt überall gleich schnell.“ – In der Mitte und oben fließt er schneller; am Rand und am Boden bremst die Reibung.

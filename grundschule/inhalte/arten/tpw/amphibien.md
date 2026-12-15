@@ -6,7 +6,7 @@ art: die
 latein: Natrix natrix
 gruppe: Reptilien und Amphibien
 untergruppe: Reptilien
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/amphibien/ringelnatter.webp
 fotos: Frank Hecker
@@ -27,7 +27,7 @@ art: die
 latein: Emys orbicularis
 gruppe: Reptilien und Amphibien
 untergruppe: Reptilien
-lebensraum: S, F
+lebensraum: T,S,F
 bild: sachunterricht/tpw/amphibien/europaeische-sumpfschildkroete.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -48,7 +48,7 @@ art: der
 latein: Salamandra salamandra
 gruppe: Reptilien und Amphibien
 untergruppe: Molche und Salamander
-lebensraum: S, F
+lebensraum: T,B
 kern: ja
 bild: sachunterricht/tpw/amphibien/feuersalamander.webp
 fotos: Frank Hecker
@@ -70,7 +70,7 @@ art: der
 latein: Ichthyosaura alpestris
 gruppe: Reptilien und Amphibien
 untergruppe: Molche und Salamander
-lebensraum: S, F
+lebensraum: T,B
 kern: ja
 bild: sachunterricht/tpw/amphibien/bergmolch-a.webp, sachunterricht/tpw/amphibien/bergmolch-b.webp
 fotos: Thomas Gretler; Thomas Gretler
@@ -92,7 +92,7 @@ art: der
 latein: Triturus cristatus
 gruppe: Reptilien und Amphibien
 untergruppe: Molche und Salamander
-lebensraum: S
+lebensraum: T
 kern: ja
 bild: sachunterricht/tpw/amphibien/kammmolch.webp
 fotos: Frank Hecker
@@ -113,7 +113,7 @@ art: der
 latein: Lissotriton vulgaris
 gruppe: Reptilien und Amphibien
 untergruppe: Molche und Salamander
-lebensraum: S
+lebensraum: T
 kern: ja
 bild: sachunterricht/tpw/amphibien/teichmolch.webp
 fotos: Frank Hecker
@@ -133,7 +133,7 @@ art: der
 latein: Lissotriton helveticus,
 gruppe: Reptilien und Amphibien
 untergruppe: Molche und Salamander
-lebensraum: S
+lebensraum: T
 kern: ja
 bild: sachunterricht/tpw/amphibien/fadenmolch.webp
 fotos: Frank Hecker
@@ -155,7 +155,7 @@ alias: Bergunke
 latein: Bombina variegata
 gruppe: Reptilien und Amphibien
 untergruppe: Frösche, Kröten, Unken
-lebensraum: S
+lebensraum: T
 kern: ja
 bild: sachunterricht/tpw/amphibien/gelbbauchunke.webp
 fotos: Thomas Gretler
@@ -175,7 +175,7 @@ art: die
 latein: Bufotes viridis, syn. Bufo viridis
 gruppe: Reptilien und Amphibien
 untergruppe: Frösche, Kröten, Unken
-lebensraum: S
+lebensraum: T
 kern: ja
 bild: sachunterricht/tpw/amphibien/wechselkroete.webp
 fotos: Frank Hecker
@@ -196,7 +196,7 @@ art: die
 latein: Epidalea calamita, syn. Bufo calamita
 gruppe: Reptilien und Amphibien
 untergruppe: Frösche, Kröten, Unken
-lebensraum: S, F
+lebensraum: T,F
 kern: ja
 bild: sachunterricht/tpw/amphibien/kreuzkroete.webp
 fotos: Frank Hecker
@@ -217,7 +217,7 @@ art: die
 latein: Pelobates fuscus
 gruppe: Reptilien und Amphibien
 untergruppe: Frösche, Kröten, Unken
-lebensraum: S
+lebensraum: T,S
 kern: ja
 bild: sachunterricht/tpw/amphibien/knoblauchkroete.webp
 fotos: Frank Hecker
@@ -238,7 +238,7 @@ art: die
 latein: Bufo bufo
 gruppe: Reptilien und Amphibien
 untergruppe: Frösche, Kröten, Unken
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/amphibien/erdkroete.webp
 fotos: Thomas Gretler
@@ -259,7 +259,7 @@ art: der
 latein: Rana temporaria
 gruppe: Reptilien und Amphibien
 untergruppe: Frösche, Kröten, Unken
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/amphibien/grasfrosch.webp
 fotos: Thomas Gretler
@@ -280,7 +280,7 @@ art: der
 latein: Rana arvalis
 gruppe: Reptilien und Amphibien
 untergruppe: Frösche, Kröten, Unken
-lebensraum: S
+lebensraum: T
 kern: ja
 bild: sachunterricht/tpw/amphibien/moorfrosch-b.webp, sachunterricht/tpw/amphibien/moorfrosch-a.webp
 fotos: Thomas Gretler; Thomas Gretler
@@ -301,7 +301,7 @@ art: der
 latein: Pelophylax lessonae
 gruppe: Reptilien und Amphibien
 untergruppe: Frösche, Kröten, Unken
-lebensraum: S
+lebensraum: T
 kern: ja
 bild: sachunterricht/tpw/amphibien/kleiner-wasserfrosch.webp
 fotos: Thomas Gretler
@@ -322,7 +322,7 @@ art: der
 latein: Pelophylax esculentus
 gruppe: Reptilien und Amphibien
 untergruppe: Frösche, Kröten, Unken
-lebensraum: S
+lebensraum: T,S
 kern: ja
 bild: sachunterricht/tpw/amphibien/teichfrosch-a.webp, sachunterricht/tpw/amphibien/teichfrosch-b.webp
 fotos: Frank Hecker; Frank Hecker
@@ -344,7 +344,7 @@ art: der
 latein: Hyla arborea
 gruppe: Reptilien und Amphibien
 untergruppe: Frösche, Kröten, Unken
-lebensraum: S
+lebensraum: T,S
 kern: ja
 bild: sachunterricht/tpw/amphibien/europaeischer-laubfrosch.webp
 fotos: Frank Hecker
