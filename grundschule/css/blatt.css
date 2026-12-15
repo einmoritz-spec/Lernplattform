@@ -1186,7 +1186,9 @@ body.ab-sym-setzen .ab-seite{cursor:crosshair}
 .ab-seg.ab-farbseg button.an{background:var(--f);box-shadow:0 0 0 2px var(--tinte),inset 0 0 0 2px #fff}
 
 /* Sprache der Aufgabenstellungen */
-.ab-flagge{width:20px;height:13.3px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex:none;display:block}
+.ab-flagge{width:20px;height:13.3px;clip-path:inset(0 round 2px);flex:none;display:block}
+.ab-flagge.ab-flagge{stroke:none;stroke-width:0}
+.ab-flagge .ab-fl-rand{fill:none;stroke:rgba(0,0,0,.14);stroke-width:1}
 .ab-k .ab-flagge{width:18px;height:12px}
 .ab-spr{border-top:1px solid #e7eaee;margin-top:10px;padding-top:6px}
 .ab-pop .ab-spr-kopf{flex-direction:row;height:auto;min-height:0;border-radius:6px;box-shadow:none;justify-content:flex-start;display:flex;align-items:center;gap:6px;width:100%;background:none;border:0;padding:6px 2px;font:inherit;font-weight:600;font-size:13px;color:inherit;cursor:pointer}
