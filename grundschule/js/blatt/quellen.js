@@ -110,6 +110,7 @@ AB.quelle({ id: "gsg", bild: "bilder/buecher/gsg.webp", cover: "Grund­schul­gr
 AB.quelle({ id: "gwb", bild: "bilder/buecher/gwb.webp", cover: "Grund­schul­wörter­buch", fach: "deutsch", farbe: "#c0392b", kurz: "Das Grundschulwörterbuch", titel: "Das Grundschulwörterbuch",
   autoren: "", verlag: "Duden", jahr: "2012", pdf: "literatur/duden/gwb.pdf",
   text: "Wörterbuch für die Grundschule mit rund 6000 Stichwörtern. Daraus stammen die echten Seitenzahlen der Wörterbuch-Aufgaben, die Wortfelder („Sag es besser!“), die Merkwörter und die schwierigen Verbformen.",
+  regeln: true,
   inhalt: [{ name: "Wörterverzeichnis (S. 8–201)", grund: "Seitenzahlen und Wörter der Aufgaben im Baustein „Im Wörterbuch nachschlagen“" },
     { name: "Merkwörter (S. 206–207)", grund: "Wortlisten für Suchsel, Rätsel und andere Wort-Bausteine" },
     { name: "Sag es besser! (S. 208–215)", grund: "Wortfelder im Baustein „Wortfeld“" },
@@ -119,7 +120,12 @@ AB.quelle({ id: "gwb", bild: "bilder/buecher/gwb.webp", cover: "Grund­schul­w�
 AB.quelle({ id: "ssf", bild: "bilder/buecher/ssf.webp", cover: "So schreibe ich fehler­frei", fach: "deutsch", farbe: "#2b8a3e", kurz: "So schreibe ich fehlerfrei", titel: "So schreibe ich fehlerfrei in der Grundschule",
   autoren: "Holzwarth-Raether, Neidthardt", verlag: "Duden", jahr: "2016", pdf: "literatur/duden/ssf.pdf",
   text: "Übungsheft zu fünf Rechtschreibstrategien: Mitsprechen, Nachdenken, Merken, Nachschlagen und Kontrollieren, mit Diktaten. Die Übungen stehen als fertige Blätter bei Deutsch → Rechtschreiben, die Nachschlage-Übungen im Baustein „Im Wörterbuch nachschlagen“, die Strategien des Hefts im Baustein „Rechtschreibstrategien“.",
-  inhalt: [{ name: "Übungsseiten und Diktate", grund: "Sammlung Rechtschreiben → Arbeitsblätter (Chips Mitsprechen, Nachdenken, Merken, Nachschlagen, Kontrollieren, Diktate)" },
+  regeln: true,
+  inhalt: [{ name: "Merkkästen (Strategien, Verlängern und Ableiten, Nachschlagen)", grund: "Feld „Merkkasten“ bei Rechtschreib-Forscher, Rechtschreibstrategien, Abschreibtext und Im Wörterbuch nachschlagen; auch als Regeln in der Sammlung Rechtschreiben" },
+    { name: "Fachbegriffe (S. 78)", grund: "Umlaut, Personalform, Wortbausteine und weitere Namen im Fachbegriffe-Merkblatt" },
+    { name: "Die fünf Strategien (S. 4)", grund: "Baustein „Rechtschreibstrategien“ → Die fünf Strategien (Duden), mit eigenen Zeichen" },
+    { name: "Üben mit Merkzetteln und der Lernkartei (S. 37, 40)", grund: "Sammlung Rechtschreiben → Arbeitsblätter, Chip Merken: leere Zettel und Karteikarten zum Ausschneiden" },
+    { name: "Übungsseiten und Diktate", grund: "Sammlung Rechtschreiben → Arbeitsblätter (Chips Mitsprechen, Nachdenken, Merken, Nachschlagen, Kontrollieren, Diktate)" },
     { name: "Nachschlagen (S. 48, 49, 52)", grund: "Baustein „Im Wörterbuch nachschlagen“" },
     { name: "Seiten, die an Bildern des Hefts hängen", grund: "nicht übernommen (S. 8, 9, 13, 16, 27, 47, 51, 55, 58, 59, 69)" }] });
 
