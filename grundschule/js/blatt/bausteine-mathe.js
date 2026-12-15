@@ -1576,7 +1576,7 @@ function rqGen(d) {
 /* Selbst eintragen: Unbekannte sind die Innenzahlen (Zeile r, Spalte j → r·2+j); alle Zeilen haben dieselbe Summe,
    Ohren = Spaltensummen, drittes Ohr = Zeilensumme */
 const RQ_SELBST = AB.linSelbst({
-  wort: ["Quadrat", "Quadrate"], aus: ["aufbau", "veraendern", "schritt", "gesamt"], lo: 0,
+  anw: "Ergänze die fehlenden Zahlen.", wort: ["Quadrat", "Quadrate"], aus: ["aufbau", "veraendern", "schritt", "gesamt"], lo: 0,
   sig: d => "q" + (+d.zeilen || 2) + (d.zsumme ? "s" : ""), vars: d => 2 * (+d.zeilen || 2),
   zellen: d => {
     const zl = +d.zeilen || 2, n = 2 * zl, e = i => Array.from({ length: n }, (_, j) => +(j === i)), Z = {};
