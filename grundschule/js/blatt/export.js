@@ -11,6 +11,7 @@ const SCHRIFTEN = [
   ["GS", "normal", "fonts/grundschrift.ttf"], ["GSL", "normal", "fonts/grundschrift-grundlinie.ttf"], ["GSB", "normal", "fonts/grundschrift-bilder.ttf"],
   ["Andika", "normal", "fonts/andika-400-normal.ttf"], ["Andika", "bold", "fonts/andika-700-normal.ttf"], ["Andika", "italic", "fonts/andika-400-italic.ttf"], ["Andika", "bolditalic", "fonts/andika-700-italic.ttf"],
   ["Noto", "normal", "fonts/noto-sans-400-normal.ttf"], ["NotoAr", "normal", "fonts/noto-sans-arabic-400-normal.ttf"],
+  ["Serif4", "normal", "fonts/source-serif-4-400-normal.ttf"], ["Serif4", "italic", "fonts/source-serif-4-400-italic.ttf"],
   ["Times", "normal", "fonts/times-400-normal.ttf"], ["Times", "bold", "fonts/times-700-normal.ttf"], ["Times", "italic", "fonts/times-400-italic.ttf"], ["Times", "bolditalic", "fonts/times-700-italic.ttf"],
 ];
 const b64Cache = {};
