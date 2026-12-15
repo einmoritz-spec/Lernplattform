@@ -1276,7 +1276,7 @@ const satzVon = r => r.satz || (r.typ === "material" && r.vor && !r.samml ? (() 
 /* Knopf eines Eintrags in der Liste; mitOrt: bei Favoriten/Zuletzt den Bereich der Sammlung dazuschreiben */
 function recKnopf(r, mitOrt) {
   const kl = r.kl || B[r.typ]?.klasse, satz = satzVon(r);
-  if (r.samml) return `<button class="ab-bib-el ab-smg" data-typ="${r.typ}" data-samml="${esc(r.samml)}" data-such="${esc((r.such || r.name) + klSuch(kl))}">${satzIc}<span class="ab-bib-name"><b>${klName(r.name, kl)}</b>${r.themen ? `<small class="ab-smg-th">${esc((mitOrt && r.unter ? r.unter + ": " : "") + r.themen)}</small>` : ""}</span><small class="ab-satz-n" data-n="${r.n}">${r.n}</small></button>`;
+  if (r.samml) return `<button class="ab-bib-el ab-smg" data-typ="${r.typ}" data-samml="${esc(r.samml)}"${r.themen ? ` title="${esc(r.themen)}"` : ""} data-such="${esc((r.such || r.name) + klSuch(kl))}">${satzIc}<span class="ab-bib-name"><b>${klName(r.name, kl)}</b>${r.themen ? `<small class="ab-smg-th">${esc((mitOrt && r.unter ? r.unter + ": " : "") + r.themen)}</small>` : ""}</span><small class="ab-satz-n" data-n="${r.n}">${r.n}</small></button>`;
   return `<button class="ab-bib-el${satz ? " ab-satz-el" : ""}${r.typ === "material" ? " ab-mat-el" : ""}" data-typ="${r.typ}"${r.preset ? ` data-preset="${esc(r.preset)}"` : ""}${r.vor ? ` data-vor="${esc(r.vor)}"` : ""}${satz ? ` data-satz="${esc(satz)}"` : ""} data-such="${esc(((r.such || r.name) + klSuch(kl)).toLowerCase())}">${satz ? satzIc : svgP(r.ic)}<span class="ab-bib-name">${klName(r.name, kl)}</span>${satz && r.n ? `<small class="ab-satz-n">${r.n}</small>` : ""}</button>`;
 }
 const satzIc = `<svg viewBox="0 0 24 24"><path d="M8 3h11v14H8zM5 6v15h11"/></svg>`;
@@ -1383,12 +1383,31 @@ function ordnungAnwenden(out) {
   for (const f of fertig) for (const b of f.bereiche) for (const it of b.items) if (!bibOrt.has(it.k)) bibOrt.set(it.k, f.key);
   return fertig;
 }
+/* Vorschau des Bausteins neben der Leiste, wenn der Zeiger kurz auf einem Eintrag ruht (nur mit Maus) */
+let bibVsT = 0, bibVsEl = null;
+function bibVorschauAus() { clearTimeout(bibVsT); bibVsEl = null; $(".ab-bib-vs")?.remove(); }
+function bibVorschauAn(liste) {
+  if (!matchMedia("(hover:hover)").matches) return;
+  liste.addEventListener("mouseover", e => {
+    const el = e.target.closest(".ab-bib-el"); if (!el || bibOrdnen || el.matches(".ab-smg,[data-satz],[data-eigen],[data-sympop]")) return;
+    if (el === bibVsEl) return; bibVorschauAus(); bibVsEl = el;
+    bibVsT = setTimeout(() => {
+      if (bibVsEl !== el || !el.isConnected || $(".ab-geist")) return;
+      const w = AB.masse(doc?.s || {}).W - 2 * (doc?.s?.rand ?? 14), svg = vorschauSvg({ typ: el.dataset.typ, preset: el.dataset.preset, vor: el.dataset.vor }, w); if (!svg) return;
+      const v = document.createElement("div"); v.className = "ab-bib-vs"; v.innerHTML = svg; document.body.appendChild(v);
+      const r = el.getBoundingClientRect(), p = $("#abBib").getBoundingClientRect(), h = v.offsetHeight;
+      v.style.left = p.right + 10 + "px"; v.style.top = Math.max(8, Math.min(innerHeight - h - 8, r.top + r.height / 2 - 28)) + "px";
+    }, 320);
+  });
+  liste.addEventListener("mouseout", e => { const el = e.target.closest(".ab-bib-el"); if (el && !el.contains(e.relatedTarget)) bibVorschauAus(); });
+  liste.addEventListener("pointerdown", bibVorschauAus, true);
+}
 function fachHtml(f) {
   let inhalt;
   if (f.eigene) inhalt = `<div class="ab-ber-flat">${f.eigene.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}">${svgP(B[e.typ]?.ic)}<span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div>`;
   else inhalt = f.bereiche.map(b => b.name
-    ? `<div class="ab-kat ab-unterkat ab-ber" data-kat="${esc(b.id)}" data-ber="${esc(b.id)}"><button class="ab-kat-kopf">${IC.pfeil}<em>${klName(b.name, b.kl)}</em><span>${berN(b)}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
-    : `<div class="ab-ber-flat" data-ber="${esc(b.id)}">${berEls(b)}</div>`).join("");
+    ? `<div class="ab-kat ab-unterkat ab-ber${bibOffen.has(b.id) ? " offen" : ""}" data-kat="${esc(b.id)}" data-ber="${esc(b.id)}"><button class="ab-kat-kopf">${IC.pfeil}<em>${klName(b.name, b.kl)}</em><span>${berN(b)}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
+    : `<div class="ab-ber-flat" data-ber="${esc(b.id)}">${berEls(b)}${f.key === "text" ? `<button class="ab-bib-el" data-sympop="1" data-such="symbol"><span class="ab-bib-name">Symbol</span></button>` : ""}</div>`).join("");
   return `<div class="ab-kat ab-fach${f.key === bibFach ? " an" : ""}" data-kat="${esc(f.key)}" data-fach="${esc(f.key)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(f.name)}<span>${f.n}</span></button><div class="ab-kat-inhalt ab-fach-inhalt">${inhalt}</div></div>`;
 }
 function bibElAn(wurzel) {
@@ -1464,7 +1483,7 @@ function baueBib() {
     const r = e.target.closest("[data-rail]"); if (r) { if (bibOrdnen && r.dataset.rail === bibFach) return; fachWaehlen(r.dataset.rail); return; }
     if (e.target.closest("[data-browser]")) { bausteinBrowser(); return; }
     const kk = e.target.closest(".ab-kat-kopf");
-    if (kk) { if (!kk.parentElement.matches(".ab-fach, .ab-ber")) katKlapp(kk.closest(".ab-kat"), bibOffen); return; }
+    if (kk) { if (!kk.parentElement.matches(".ab-fach")) { katKlapp(kk.closest(".ab-kat"), bibOffen); requestAnimationFrame(() => bibBreiten()); } return; }
     if (e.target.closest(".ab-zuklapp")) bibUmschalten();
     const w = e.target.closest("[data-eigenweg]");
     if (w) { const eg = ABSpeicher.eigene().find(x => x.id === w.dataset.eigenweg); if (eg && confirm(`„${eg.name}“ aus „Meine Bausteine“ entfernen?`)) ABSpeicher.eigenesLoeschen(eg.id).then(baueBib); }
@@ -1475,6 +1494,8 @@ function baueBib() {
   bibBreitenRO?.disconnect(); let bbT = 0;
   bibBreitenRO = new ResizeObserver(() => { cancelAnimationFrame(bbT); bbT = requestAnimationFrame(() => bibBreiten(liste)); });
   bibBreitenRO.observe(liste); requestAnimationFrame(() => bibBreiten(liste));
+  $(".ab-bib-panel", bib).addEventListener("scroll", bibVorschauAus, { passive: true });
+  bibVorschauAn(liste);
 }
 
 /* Ordnen-Modus: Fächer (Leiste), Bereiche (Überschriften) und Bausteine per Ziehen umstellen; Bausteine auch in andere Bereiche/Fächer.
@@ -2291,8 +2312,9 @@ function symbolWahl(anker) {
   const pop = document.createElement("div"); pop.className = "ab-sympop";
   pop.innerHTML = symRasterHtml(null);
   document.body.appendChild(pop); symHinweis(pop, null);
-  const q = (anker || $("[data-sympop]"))?.getBoundingClientRect();
-  if (q) { pop.style.left = Math.min(innerWidth - pop.offsetWidth - 8, q.left) + "px"; pop.style.top = (q.bottom + 6) + "px"; }
+  const q = (anker || $$("[data-sympop]").find(x => x.offsetWidth))?.getBoundingClientRect();
+  if (!q) { pop.style.left = Math.max(8, (innerWidth - pop.offsetWidth) / 2) + "px"; pop.style.top = "120px"; }
+  else { pop.style.left = Math.min(innerWidth - pop.offsetWidth - 8, q.left) + "px"; pop.style.top = (q.bottom + 6) + "px"; }
   const weg = e => { if (!pop.contains(e.target)) { pop.remove(); document.removeEventListener("pointerdown", weg, true); } };
   setTimeout(() => document.addEventListener("pointerdown", weg, true));
   // Symbol aufs Blatt ziehen – oder antippen und danach an die gewünschte Stelle auf dem Blatt klicken
