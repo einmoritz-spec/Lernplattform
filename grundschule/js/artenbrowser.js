@@ -60,7 +60,7 @@ function laden(werk) {
 const RAHMEN = 16 / 9;
 function bildHtml(a, gross) {
   const bl = a.bilder || [];
-  if (!bl.length) { const f = a.fibel?.[0]?.bilder?.[0]; return f ? `<span class="arb-bild zeichnung"><img src="bilder/${esc(f)}" alt="" loading="lazy"></span>` : `<span class="arb-bild leer"></span>`; }
+  if (!bl.length) { const f = a.fibel?.[0]?.bilder?.[0]; return f ? `<span class="arb-bild zeichnung"><img src="${esc(kleinBild("bilder/" + f))}" alt="" loading="lazy"></span>` : `<span class="arb-bild leer"></span>`; }
   const q = b => b.b && b.h ? b.b / b.h : RAHMEN;
   if (bl.length >= 2 && q(bl[0]) < 1.25 && q(bl[1]) < 1.25)
     return `<span class="arb-bild paar">${bl.slice(0, 2).map(b => einBild(b, RAHMEN / 2)).join("")}</span>`;
@@ -68,8 +68,8 @@ function bildHtml(a, gross) {
 }
 function einBild(b, rahmen) {
   const q = b.b && b.h ? b.b / b.h : rahmen, passt = Math.abs(q - rahmen) / rahmen < .06;
-  return passt ? `<img src="${esc(b.src)}" alt="" loading="lazy">`
-    : `<span class="ganz"><img class="hg" src="${esc(b.src)}" alt="" loading="lazy"><img class="vg" src="${esc(b.src)}" alt="" loading="lazy"></span>`;
+  return passt ? `<img src="${esc(kleinBild(b.src))}" alt="" loading="lazy">`
+    : `<span class="ganz"><img class="hg" src="${esc(kleinBild(b.src))}" alt="" loading="lazy"><img class="vg" src="${esc(kleinBild(b.src))}" alt="" loading="lazy"></span>`;
 }
 
 /* ---------- Browser ---------- */
@@ -151,10 +151,10 @@ function init(el) {
       const unter = x => [x.titel, x.foto && "Foto: " + x.foto].filter(Boolean).join(" · ");
       const fotos = !bl.length ? "" : paar
         ? `<div class="arb-fotos paar">${bl.map((x, i) => `<figure data-lupe="${i}"><img src="${esc(x.src)}" alt="${esc(a.name)}"><figcaption>${esc(unter(x))}</figcaption></figure>`).join("")}</div>`
-        : `<div class="arb-fotos"><figure data-lupe="${Zs.bild}" class="${b.b / b.h < 1.25 ? "hoch" : ""}">${b.b / b.h < 1.25 ? `<span class="arb-hoch"><img class="hg" src="${esc(b.src)}" alt=""><img class="vg" src="${esc(b.src)}" alt="${esc(a.name)}"></span>` : `<img src="${esc(b.src)}" alt="${esc(a.name)}">`}<figcaption>${esc(unter(b))}</figcaption></figure>
-          ${bl.length > 1 ? `<div class="arb-daumen">${bl.map((x, i) => `<button data-bild="${i}" class="${i === Zs.bild ? "an" : ""}"><img src="${esc(x.src)}" alt=""></button>`).join("")}</div>` : ""}</div>`;
+        : `<div class="arb-fotos"><figure data-lupe="${Zs.bild}" class="${b.b / b.h < 1.25 ? "hoch" : ""}">${b.b / b.h < 1.25 ? `<span class="arb-hoch"><img class="hg" src="${esc(kleinBild(b.src))}" alt=""><img class="vg" src="${esc(b.src)}" alt="${esc(a.name)}"></span>` : `<img src="${esc(b.src)}" alt="${esc(a.name)}">`}<figcaption>${esc(unter(b))}</figcaption></figure>
+          ${bl.length > 1 ? `<div class="arb-daumen">${bl.map((x, i) => `<button data-bild="${i}" class="${i === Zs.bild ? "an" : ""}"><img src="${esc(kleinBild(x.src))}" alt=""></button>`).join("")}</div>` : ""}</div>`;
       const fd = a.felder.filter(([k]) => k !== "Wusstest du"), wus = (a.felder.find(([k]) => k === "Wusstest du") || [])[1];
-      const fib = (a.fibel || []).map(f => `<details class="arb-fibel" ${a.nurFibel ? "open" : ""}><summary>${f.bilder?.[0] ? `<img src="bilder/${esc(f.bilder[0])}" alt="">` : ""}<span>${esc(f.werkKurz)}</span><small>${esc((f.beleg || "").replace(/^.* S\. /, "S. "))}</small></summary>
+      const fib = (a.fibel || []).map(f => `<details class="arb-fibel" ${a.nurFibel ? "open" : ""}><summary>${f.bilder?.[0] ? `<img src="${esc(kleinBild("bilder/" + f.bilder[0]))}" alt="">` : ""}<span>${esc(f.werkKurz)}</span><small>${esc((f.beleg || "").replace(/^.* S\. /, "S. "))}</small></summary>
           <dl>${f.felder.map(([k, v]) => feld(k, v)).join("")}</dl>${f.text ? `<p>${esc(f.text)}</p>` : ""}</details>`).join("");
       const seite = a.seiten ? `<a class="quelle" href="#" data-buch="${esc(werk)}|${esc(a.seiten.split(/[–-]/)[0])}" data-tip="${esc(d.kurz)}">S. ${esc(a.seiten)}</a>` : "";
       detail.innerHTML = `<div class="arb-dkopf">

@@ -638,7 +638,7 @@ function kPopup() {
   const grp = {}; for (const a of arten) ((grp[a.s.gruppe] ||= {})[a.t.untergruppe || "Weitere"] ||= []).push(a);
   const sortiere = l => l.sort((a, b) => (b.t.kern ? 1 : 0) - (a.t.kern ? 1 : 0) || a.s.name.localeCompare(b.s.name, "de"));
   let sel = kAuswahl();
-  const kachel = a => `<button class="kp-t${sel.has(a.s.id) ? " an" : ""}" data-id="${kEsc(a.s.id)}" data-such="${kEsc((a.s.name + " " + (a.s.latein || "") + " " + (a.s.gruppe || "") + " " + (a.t.untergruppe || "")).toLowerCase())}"><div class="kp-f"><img loading="lazy" alt="" src="${kEsc(kBildDe(a.s))}"></div>${a.t.kern ? "<em>Kernart</em>" : ""}<i>✓</i><span>${kEsc(a.s.name)}</span></button>`;
+  const kachel = a => `<button class="kp-t${sel.has(a.s.id) ? " an" : ""}" data-id="${kEsc(a.s.id)}" data-such="${kEsc((a.s.name + " " + (a.s.latein || "") + " " + (a.s.gruppe || "") + " " + (a.t.untergruppe || "")).toLowerCase())}"><div class="kp-f"><img loading="lazy" alt="" src="${kEsc(kleinBild(kBildDe(a.s)))}"></div>${a.t.kern ? "<em>Kernart</em>" : ""}<i>✓</i><span>${kEsc(a.s.name)}</span></button>`;
   const rasterHtml = l => `<div class="kp-raster">${sortiere(l).map(kachel).join("")}</div>`;
   const kern = sortiere(arten.filter(a => a.t.kern));
   const gruppenHtml = [`<details data-g="kern"><summary>Kernarten <small>${kern.length}</small></summary>${rasterHtml(kern)}</details>`,
@@ -716,7 +716,7 @@ if (ST) {
   for (const f of ST.f) if (f !== artF) { const w = f.wenn; f.wenn = d => !istFib(d) && !karte(d) && (!w || w(d)); }
   const wennF = d => istFib(d) && !karte(d), wennK = d => karte(d), wennKA = d => karte(d) && ["ausfuellen", "gemischt", "forscher"].includes(d.modus);
   const keys = d => kFeldKeys(karteListe(d)).concat(kFeldKeys(karteListe(d)).length ? [WUSST] : []);
-  const chips = d => `<div class="ab-seg mehr raster ab-karten-chips" style="--sp:1" data-mehrliste="items">${karteListe(d).map(s => `<button data-v="${s.id}" class="an" title="Entfernen"><img alt="" src="${kBildDe(s)}">${s.name}</button>`).join("")}</div><button class="ab-karten-wahl" data-karten-wahl>Arten wählen …</button>`;
+  const chips = d => `<div class="ab-seg mehr raster ab-karten-chips" style="--sp:1" data-mehrliste="items">${karteListe(d).map(s => `<button data-v="${s.id}" class="an" title="Entfernen"><img alt="" src="${kleinBild(kBildDe(s))}">${s.name}</button>`).join("")}</div><button class="ab-karten-wahl" data-karten-wahl>Arten wählen …</button>`;
   ST.f.push(
     { t: "wahl", k: "darst", l: "Aussehen", o: [["karte", "Karte"], ["fibel", "Waldfibel-Stil"]], gen: true, wenn: d => tpwSel(d) },
     { t: "wahl", k: "modus", l: "Darstellung", o: [["voll", "Fertiger Steckbrief"], ["ausfuellen", "Zum Ausfüllen"]], wenn: wennF },

@@ -127,10 +127,10 @@ function baueBrowser(wurzel, opt) {
   }
 
   /* ---------- Inhalt rechts ---------- */
-  const kachel = (b, i) => `<figure class="bb-bild" data-i="${i}" tabindex="-1"><div class="bb-rahmen"><img src="${esc(b.src)}" alt="" loading="lazy" decoding="async"></div>${b.titel && b.titel !== b.ug ? `<figcaption>${esc(b.titel)}</figcaption>` : ""}<button class="bb-lupe" data-lupe="${i}" data-tip="Vorschau" aria-label="Vorschau">${IC.lupe}</button></figure>`;
+  const kachel = (b, i) => `<figure class="bb-bild" data-i="${i}" tabindex="-1"><div class="bb-rahmen"><img src="${esc(kleinBild(b.src))}" alt="" loading="lazy" decoding="async"></div>${b.titel && b.titel !== b.ug ? `<figcaption>${esc(b.titel)}</figcaption>` : ""}<button class="bb-lupe" data-lupe="${i}" data-tip="Vorschau" aria-label="Vorschau">${IC.lupe}</button></figure>`;
   const ordnerKachel = k => {
     const tb = k.virtuell ? k.bilder.slice(0, 4) : titelbilder(k);
-    return `<button class="bb-ordner" data-k="${k.id}"><span class="bb-mosaik n${tb.length}">${tb.map(b => `<img src="${esc(b.src)}" alt="" loading="lazy" decoding="async">`).join("")}</span><span class="bb-o-name">${esc(k.name)}</span><span class="bb-o-n">${k.n} ${k.n === 1 ? "Bild" : "Bilder"}</span></button>`;
+    return `<button class="bb-ordner" data-k="${k.id}"><span class="bb-mosaik n${tb.length}">${tb.map(b => `<img src="${esc(kleinBild(b.src))}" alt="" loading="lazy" decoding="async">`).join("")}</span><span class="bb-o-name">${esc(k.name)}</span><span class="bb-o-n">${k.n} ${k.n === 1 ? "Bild" : "Bilder"}</span></button>`;
   };
   let stapel = [], beobachter = null;
   /* rendert die Bildliste in Häppchen (große Ordner / Suchergebnisse) */

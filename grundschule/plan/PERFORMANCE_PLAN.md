@@ -98,4 +98,21 @@ Strg+Z im vollen Blatt: 0,12 s (gut).
 - Gespeicherte Blätter von vorher öffnen sich vollständig (Pakete werden nachgeladen).
 
 ## Ergebnisse
-(je Etappe hier eintragen)
+
+### Etappe 1 – Vorschaubilder (15. Dez. 2026, umgesetzt)
+- `tools/vorschau_erzeugen.py` (nach neuen/geänderten Bildern immer laufen lassen; neu erzeugt wird nur bei geänderter Dateigröße, Merkliste `bilder/_v/stand.json`):
+  3.542 der 5.225 Bilder sind größer als 480 px und haben eine Vorschau unter `bilder/_v/` (WebP, 480 px, zusammen 59 MB); kleinere Bilder werden direkt genutzt.
+  Das Verzeichnis `daten/vorschau.js` sagt der App, welche Bilder eine Vorschau haben – ohne Eintrag fällt sie automatisch aufs Original zurück (nichts kann kaputtgehen).
+- `kleinBild(src)` (js/kleinbild.js) liefert die Vorschau. Verwendet in: Bildbrowser (Kacheln, Mosaik), Artenbrowser (Kacheln, Daumen, Fibel-Bild),
+  Themenseiten (Abschnitt „Bilder“, Steckbrief-Mini-Bilder, Abbildungen in Lehrplantexten), Steckbrief-Auswahl und Chips im Arbeitsblatt, Buch-Cover in der Quellenliste.
+  Das Original steht in `data-gross` bzw. wird geholt für: Lupe, Großansicht, Artenbrowser-Detail, Arbeitsblatt, Druck/PDF/Word.
+- Offline: Vorschauen gehören zum selben Paket wie ihre Originale (`gemeinsam/offline.js`, `ORIGINAL()`), die automatischen „Grundlagen“ werden dadurch nicht größer.
+- Messung als direkter Vergleich (je 3 Läufe, Median, Gesamt-RAM aller Browser-Prozesse, Desktop; „ohne“ = Vorschauen per Abfangen abgeschaltet):
+
+| Seite | Bilder entpackt (nach/vor) | RAM ohne → mit Vorschau |
+|---|---|---|
+| GS Galerie | 8 MB / 107 MB | 545 → 432 MB (−113 MB) |
+| GS Thema Wasservögel | 83 MB / 121 MB | 725 → 699 MB (−26 MB, liegt im Messrauschen von ±25 MB) |
+
+  Wasservögel bleibt schwer, weil der Artenbrowser alle 98 Karten (je zwei Bildebenen) auf einmal zeichnet – das löst erst Etappe 4 (nur Sichtbares zeichnen / virtuelles Raster); Etappe 2 spart dort zusätzlich den Editor-Ballast.
+- Hinweis: Wird ein Bild ausgetauscht, danach `python3 tools/vorschau_erzeugen.py` ausführen, sonst bleibt die alte Vorschau stehen.

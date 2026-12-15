@@ -268,7 +268,7 @@ async function zeigeThema(fach, id) {
         <span><b>${esc(prTitel(r))}</b><small>${esc(r.kurz)} · S. ${esc(r.k.seite)}</small></span></a>`).join("")}</div>` });
     else for (const a of abschnitte.filter(a => a.key === key)) {
       const lang = a.html.length > 1600 && (key === "sachinfo" || key === "ideen" || key === "spiele");
-      const inner = key === "bilder" ? `<div class="bilder">${a.html}</div>` : `<div class="text ${lang ? "spalten" : ""}">${a.html}</div>`;
+      const inner = key === "bilder" ? `<div class="bilder">${kleinBilder(a.html)}</div>` : `<div class="text ${lang ? "spalten" : ""}">${kleinBilder(a.html, "steck-klein")}</div>`;
       teile.push({ key, land: a.land, html: inner });
     }
   }
@@ -334,11 +334,11 @@ async function zeigeThema(fach, id) {
     k.appendChild(b);
   });
   $$(".bilder figure").forEach(f => {
-    f.onclick = () => lupe(f.querySelector("img").src, f.querySelector("figcaption")?.firstChild?.textContent || f.querySelector("figcaption")?.textContent);
+    f.onclick = () => lupe(f.querySelector("img").dataset.gross || f.querySelector("img").src, f.querySelector("figcaption")?.firstChild?.textContent || f.querySelector("figcaption")?.textContent);
     const img = f.querySelector("img");
     if (f.dataset.leer && !f.querySelector(".bild-wahl")) {
       /* Fassung zum Beschriften: Umschalter in der Bildleiste statt eigenem Bild */
-      const voll = img.getAttribute("src"), cap = f.querySelector("figcaption");
+      const voll = img.dataset.gross || img.getAttribute("src"), cap = f.querySelector("figcaption");
       cap.innerHTML = `<span>${cap.innerHTML}</span><span class="bild-wahl"><button class="an" data-tip="Mit Beschriftung">Beschriftet</button><button data-tip="Ohne Wörter, zum Beschriften">Leer</button></span>`;
       cap.querySelectorAll(".bild-wahl button").forEach((k, i) => k.onclick = e => {
         e.stopPropagation(); img.src = i ? f.dataset.leer : voll;
@@ -520,7 +520,16 @@ function abschnittHtml(bs) {
     return `<div class="lp-tl"><div class="lp-text">${ps.map(absatz).join("")}</div><div class="lp-liste">${lead ? `<div class="lp-leit">${prLinks(fakText(lead))}</div>` : ""}${prLinks(listeHtml(ls, ls.length >= 4 ? "lp-sp" : ""))}</div></div>`;
   return bs.map(x => `<div class="lp-b">${listeBox(x)}</div>`).join("");
 }
-function figurHtml(b) { return `<figure class="pr-abb"><img src="${esc(b.src)}" alt="" loading="lazy"><figcaption>${esc(b.t)}</figcaption></figure>`; }
+/* Kleine Anzeigen im Fließtext (HTML aus den Themendateien) auf Vorschaubilder umstellen; das Original steht in data-gross (Lupe).
+   klasse: nur Bilder mit dieser Klasse, sonst alle */
+function kleinBilder(html, klasse) {
+  return html.replace(/<img\b([^>]*?)\ssrc="(bilder\/[^"]+)"/g, (m, vor, src) => {
+    if (klasse && !new RegExp(`class="[^"]*\\b${klasse}\\b`).test(vor)) return m;
+    const v = kleinBild(src);
+    return v === src ? m : `<img${vor} data-gross="${src}" src="${v}"`;
+  });
+}
+function figurHtml(b) { return `<figure class="pr-abb"><img src="${esc(kleinBild(b.src))}" data-gross="${esc(b.src)}" alt="" loading="lazy"><figcaption>${esc(b.t)}</figcaption></figure>`; }
 function knotenInhalt(k) {
   let B = k.bloecke;
   // Stufenspalten (Schuleingangsphase | Klassenstufe 4)
@@ -1107,7 +1116,7 @@ async function zsZeige(heftId, seite) {
   box.dataset.zs = `${h.id}|${a.seite}`;
   box.style.setProperty("--zs", `var(--zs-${h.reihe})`);
   box.scrollTop = 0;
-  box.querySelectorAll(".vt figure").forEach(f => f.onclick = () => lupe(f.querySelector("img").src, f.querySelector("figcaption")?.textContent));
+  box.querySelectorAll(".vt figure").forEach(f => f.onclick = () => lupe(f.querySelector("img").dataset.gross || f.querySelector("img").src, f.querySelector("figcaption")?.textContent));
   $("#zsDetail").hidden = false;
 }
 /* im offenen Artikel mit ←/→ durchs Heft */
