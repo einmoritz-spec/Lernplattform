@@ -393,7 +393,13 @@ def md(text):
             flush_para(); flush_liste()
             titel_b = m_img.group(1); gross = titel_b.endswith("{ganz}"); titel_b = titel_b.replace("{ganz}", "").strip()
             bilder.append({"titel": titel_b, "src": "bilder/" + m_img.group(2)})
-            out.append(f'<figure class="bild{" gross" if gross else ""}"><img src="bilder/{html.escape(m_img.group(2))}" alt="{html.escape(titel_b)}" loading="lazy"><figcaption>{inline(titel_b)}</figcaption></figure>')
+            # Variante zum Beschriften: gleiche Datei mit „-leer“ daneben → Umschalter in der Bildleiste statt eigenem Bild
+            pfad_b = Path(m_img.group(2)); leer_b = pfad_b.with_name(pfad_b.stem + "-leer" + pfad_b.suffix)
+            leer_attr = ""
+            if (ROOT / "bilder" / leer_b).exists():
+                bilder.append({"titel": titel_b + " – zum Beschriften", "src": "bilder/" + leer_b.as_posix()})
+                leer_attr = f' data-leer="bilder/{html.escape(leer_b.as_posix())}"'
+            out.append(f'<figure class="bild{" gross" if gross else ""}"{leer_attr}><img src="bilder/{html.escape(m_img.group(2))}" alt="{html.escape(titel_b)}" loading="lazy"><figcaption>{inline(titel_b)}</figcaption></figure>')
             continue
         if s.startswith("### "):
             flush_para(); flush_liste()
