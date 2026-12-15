@@ -7260,5 +7260,25 @@
       "org": "Landesbetrieb HessenForst",
       "url": "https://hessen-forst.de/sites/forst.hessen.de/files/2025-09/20250916_waldrandbuch_digital_150dpi_verkleinert_fuer_homepage.pdf"
     }
+  },
+  {
+    "id": "kirsd",
+    "kurz": "KIRA: Schriftliche Division",
+    "titel": "Schriftliche Division (Aufgabenblatt, zwei Fassungen)",
+    "autoren": "",
+    "verlag": "KIRA – Kinder rechnen anders (DZLM, TU Dortmund)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 8,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "literatur/mathe/kirsd.pdf",
+    "reihe": "dzlm",
+    "apa": {
+      "org": "KIRA – Kinder rechnen anders (DZLM, TU Dortmund)",
+      "url": "https://kira.dzlm.de/kirafiles/uploads/doc/schrDiv_Link_1.pdf",
+      "ohneJahr": true
+    }
   }
 ]
