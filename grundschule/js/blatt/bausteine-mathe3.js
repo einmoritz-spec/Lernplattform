@@ -295,6 +295,8 @@ const MPH_SELBST = {
     if (ex) { it.zus = ex; return true; } delete it.zus; return false;
   },
   pruefe: (d, it, eig) => AB.propagiere(hausRegeln, eig).konflikt != null ? "widerspruch" : "",
+  alle(d, it) { const e = { ...(it.vl || {}), ...it.eig }, C = Math.min(100, Math.max(+d.keller || 9, ...Object.values(e).map(Number))); return AB.propAlle(hausRegeln, e, [0, 1, 2], 1, C, [0, 1, 2, 3, 4, 5]); },
+  setze(it, x) { it.zus = x; },
 };
 baustein("malplushaus", {
   name: "Mal-Plus-Haus", kat: "mathe", such: "mal plus haus malplushaus keller wohnung dach einmaleins pikas substanziell",

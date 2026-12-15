@@ -1729,8 +1729,8 @@ body.ab-dunkel .ab-bib-vs svg{filter:invert(1) hue-rotate(180deg) contrast(.78) 
 .ab-selbst-fertig:hover{background:rgba(45,108,223,.13)}
 .ab-selbst-fertig.erledigt{border-color:var(--linie);background:none;color:var(--grau);font-weight:600}
 .ab-selbst kbd{display:inline-grid;place-items:center;min-width:22px;height:20px;padding:0 6px;border-radius:5px;border:1px solid currentColor;border-bottom-width:2px;font:700 10.5px Nunito,sans-serif;opacity:.85;flex:none}
-.ab-selbst-tasten{display:flex;gap:14px;font:600 12px Nunito,sans-serif;color:var(--hell)}
-.ab-selbst-tasten span{display:flex;align-items:center;gap:6px}
+.ab-selbst-tasten{display:flex;flex-wrap:wrap;gap:6px 14px;font:600 12px Nunito,sans-serif;color:var(--hell)}
+.ab-selbst-tasten span{display:flex;align-items:center;gap:6px;white-space:nowrap}
 .ab-selbst-tasten kbd{height:18px;font-size:10px}
 /* Eingabefeld im Blatt beim Selbst-Eintragen: kleiner Hinweis auf Tab und Enter */
 .ab-elinline.ab-selbst-ein::after{content:"Tab weiter · Enter fertig · ⇧ Enter nur Lösung";position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;font:600 10.5px Nunito,sans-serif;color:#fff;background:rgba(30,38,51,.86);padding:3px 8px;border-radius:6px;pointer-events:none}
@@ -1815,3 +1815,10 @@ span:hover>.wg-kachel-weg{display:grid}
 .wg-pe-ok.an i::after{content:"";width:5px;height:3px;border:solid #fff;border-width:0 0 1.6px 1.6px;transform:rotate(-45deg) translate(.5px,-.5px)}
 .wg-pe-ok.hand{border-style:dashed}
 body.ab-dunkel .wg-pe-ok.an{background:rgba(47,138,87,.16);border-color:rgba(47,138,87,.45);color:#6fcf97}
+/* mehrere Lösungen beim Selbst-Eintragen */
+.ab-selbst-mehr{display:grid;gap:4px;padding:8px 10px;border-radius:10px;background:rgba(224,164,0,.09);border:1px solid rgba(224,164,0,.3)}
+.ab-selbst-mehr div{display:flex;align-items:center;gap:8px;font:600 12.5px Nunito,sans-serif;color:var(--tinte)}
+.ab-selbst-mehr b{min-width:12px;color:var(--hell);font-size:11px}
+.ab-selbst-mehr button{margin-left:auto;padding:3px 9px;border-radius:7px;border:1px solid rgba(224,164,0,.5);font:700 12px Nunito,sans-serif;color:#9a6a00;background:var(--karte)}
+.ab-selbst-mehr button:hover{background:#fff6e0}
+body.ab-dunkel .ab-selbst-mehr button{color:#f0c25a}
