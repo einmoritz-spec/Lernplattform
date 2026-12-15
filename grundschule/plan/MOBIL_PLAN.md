@@ -36,7 +36,7 @@ Ziel: Das ganze Portal (nicht nur der Arbeitsblatt-Editor) funktioniert mit dem 
 
 ### 1 – Kopfzeile, Fach- und Bereichsnavigation
 - Handy: Kopfzeile genau eine Zeile – Bleistift-Logo (ohne Text), Land, Blatt-Chip (nur Symbol mit Zahl), Suche, Menü.
-- Fachwechsel am Handy: siehe offene Entscheidung 1.
+- Fachwechsel am Handy: Fachname mit ▾ neben dem Bleistift-Logo, Antippen öffnet die Fächer als Liste (Schulgarten/Werken je nach Land wie auf der Startseite).
 - Unterleiste (Bereiche) am Handy: aktiver Bereich als Titel mit ▾, Antippen öffnet alle Bereiche als Liste von unten (mit Themenzahl); zusätzlich Wischen links/rechts auf dem Inhalt wechselt den Bereich (Ersatz für ←/→).
 - Kopfzeile blendet beim Runterscrollen aus und beim Hochscrollen wieder ein (Ersatz für „h“).
 - Tablet hoch: Reiter mit Kurznamen in einer Zeile, Unterleiste darf umbrechen statt seitlich zu scrollen.
@@ -53,14 +53,14 @@ Ziel: Das ganze Portal (nicht nur der Arbeitsblatt-Editor) funktioniert mit dem 
 
 ### 4 – Themenseite
 - Themenkopf kompakt: kleines Bild links, Titel in Lesegröße, Klassen, Merken/Bearbeiten als Symbolknöpfe.
-- Seitenleiste am Handy: siehe offene Entscheidung 2. Tablet hoch: standardmäßig eingeklappt (nur ‹-Pfeil am Rand), aufgeklappt als Schublade über dem Text.
+- Seitenleiste am Handy: Inhaltsleiste (siehe Abschnitt „Seitenleiste am Handy“). Tablet hoch: standardmäßig eingeklappt (nur ‹-Pfeil am Rand), aufgeklappt als Schublade über dem Text.
 - Schwebende Seitenelemente (Bilder, Kästen) am Handy volle Breite unter dem Absatz; Tabellen scrollen innerhalb ihres Kastens.
 - Aufgaben/Lösungen, Versuche, Spiele, Rezepte, Differenzierung: Karten volle Breite, Aufklappen per Antippen.
 - Steckbrief-Mini-Browser und Artenbrowser: Raster 2 Spalten, Steckbrief als Vollbild-Pop-up mit Wischen zum nächsten; „Aufs Arbeitsblatt“ bleibt erreichbar.
 - Lupe: Vollbild, Zoomen mit zwei Fingern, Wischen zum nächsten Bild, Wischen nach unten schließt.
 
 ### 5 – Lehrplan-Werkzeug (inkl. Perspektivrahmen, KMK)
-- Land-/Rahmenwahl als Zeile oben (umbrechend), Baum wie die Seitenleiste in Etappe 4, rechte Spalte am Handy unter den Text.
+- Land-/Rahmenwahl als Zeile oben (umbrechend), Baum als Inhaltsleiste wie in Etappe 4, rechte Spalte am Handy unter den Text.
 - Themenverweise unten fingergroß.
 
 ### 6 – Zeitschriften, Hefte, „Unterricht gestalten“, Artikel-Pop-up
@@ -68,19 +68,19 @@ Ziel: Das ganze Portal (nicht nur der Arbeitsblatt-Editor) funktioniert mit dem 
 - Artikel-Pop-up (`#zsDetail`) und alle anderen Pop-ups am Handy als Vollbild-Blatt: Schließen oben, Wischen nach unten schließt, Bilder volle Breite.
 
 ### 7 – Galerie, Bildbrowser, Merkliste, Zettel-Sammlung
-- Galerie: Baumspalte am Handy als Zeile oben, Raster 2 Spalten; Bildbrowser hat schon eine eigene Handy-Regel → angleichen.
+- Galerie: Baumspalte am Handy als Inhaltsleiste, Raster 2 Spalten; Bildbrowser hat schon eine eigene Handy-Regel → angleichen.
 - Merkliste und Zettel-Sammlung: Kartenliste volle Breite.
 
 ### 8 – Overlays und Werkzeuge
 - Suche: Vollbild, Eingabe oben, Treffer groß antippbar; Tastatur nur beim Öffnen über die Lupe (gewollt), nicht in Auswahllisten.
 - Burger-Menü am Handy als Liste von unten; Land-Menü ebenso.
 - Info, Offline, Fachbegriffe: Vollbild-Blätter; Fachbegriffe-Tabelle als Karten statt ausgeblendeter Spalte.
-- „S.“-Links und Buch-PDFs: siehe offene Entscheidung 3.
+- „S.“-Links und Buch-PDFs: eingebauter PDF-Leser (pdf.js, wird erst beim ersten „S.“-Link geladen), öffnet als Vollbild direkt auf der richtigen Seite, Wischen/Pfeile blättern, Zoomen mit zwei Fingern; funktioniert mit Repo-PDFs und lokal hochgeladenen PDFs, auch offline. Am PC zunächst unverändert (Browser-PDF-Ansicht), später auf Wunsch auch dort.
 - Material-Pop-up (Originalseite): Bild in voller Qualität mit Zoom; „Drucken/PDF“ auf iPhone/iPad über ein eigenes Fenster mit nur den Seiten statt unsichtbarem iframe (zuverlässig, Druckqualität unverändert).
 
 ### 9 – Touch statt Maus und Tastatur
 - Tooltips: am Touch-Gerät aus; wo sie nötig sind, per langem Drücken.
-- Zettel: Verschieben und Größe ändern mit dem Finger (lang drücken, dann ziehen, damit Scrollen nicht versehentlich verschiebt); Anheften über das Menü (Ersatz für „n“) – Zettel kleben weiter genau am gemerkten Kasten; Darstellung am Handy siehe offene Entscheidung 4.
+- Zettel: Verschieben und Größe ändern mit dem Finger (lang drücken, dann ziehen, damit Scrollen nicht versehentlich verschiebt); Anheften über das Menü (Ersatz für „n“) – Zettel kleben weiter genau am gemerkten Kasten; Am Handy erscheinen Zettel eingeklappt als kleines Ohr in der Zettelfarbe am gemerkten Kasten; Antippen klappt auf, erneutes Antippen daneben klappt zu.
 - Alle Hover-Effekte (`:hover`, z. B. Hover-Bildstreifen) bekommen eine Touch-Entsprechung oder entfallen unter `mobil`.
 
 ### 10 – Arbeitsblatt-Übergänge und Teilen
@@ -95,11 +95,24 @@ Ziel: Das ganze Portal (nicht nur der Arbeitsblatt-Editor) funktioniert mit dem 
 - Volle Prüfung mit `mobil_pruefen.py`, Screenshots aller Ansichten an Moritz, Test auf seinen echten Geräten.
 - Windows-exe bleibt unberührt (Desktop).
 
-## Offene Entscheidungen
+## Seitenleiste am Handy: Inhaltsleiste
 
-1. **Fachwechsel am Handy:** (a) Fachname mit ▾ neben dem Logo, Antippen öffnet die Fächer als Liste (empfohlen: Kopfzeile bleibt eine Zeile); (b) Daumenleiste unten mit allen Fächern; (c) Fach-Reiter als zweite, umbrechende Zeile.
-2. **Seitenleiste am Handy (Thema, Lehrplan, Galerie):** (a) wischbare Zeile oben unter der Kopfzeile, aktiver Eintrag mittig (so hat er es fürs Spielleitertool festgelegt); (b) Knopf „Inhalt ▾“ mit Liste von unten.
-3. **„S.“-Links/PDFs am Handy:** (a) eingebauter PDF-Leser (pdf.js, nur bei Bedarf geladen), springt sicher auf die Seite, auch offline und mit hochgeladenen PDFs (empfohlen); (b) wie bisher im Browser öffnen – Seite wird auf iPhone/Android oft nicht angesprungen.
-4. **Zettel am Handy:** (a) wie am PC, nur kleiner; (b) eingeklappt als kleines Ohr am Kasten, Antippen klappt auf (empfohlen, verdeckt keinen Text).
-5. **Desktop-Ansicht als Schalter behalten?** Empfehlung: ja, im Burger-Menü.
-6. **Seine Geräte:** Welches Handy und Tablet (iPhone/iPad oder Android, ungefähre Größe), damit die Prüfgrößen dazu passen.
+Vorbild: so lösen es Lese- und Nachschlage-Apps (Wikipedia-App „Inhalt“, Apple Bücher/Kindle Inhaltsverzeichnis, „Auf dieser Seite“ bei Doku-Seiten wie GitHub Docs/MDN). Eine wischbare Zeile wäre hier zu eng: Themenseiten haben bis zu 15 Einträge plus Unterabschnitte, man sähe immer nur zwei, drei davon.
+
+- Schmale Leiste direkt unter der Kopfzeile, bleibt beim Scrollen stehen: links der aktuelle Abschnitt (wechselt beim Scrollen automatisch mit), rechts ▾. Fährt mit der Kopfzeile ein und aus.
+- Antippen öffnet die ganze Seitenleiste als Blatt von unten (bis ca. 70 % Höhe): gleiche Einträge und Reihenfolge wie am PC, aktiver Eintrag in Akzentfarbe mit seinen Unterabschnitten klein und grau darunter, sichtbare Scrollleiste. Eintrag antippen springt hin und schließt; Wischen nach unten oder Tippen daneben schließt.
+- Wischen links/rechts auf der Leiste springt zum vorigen/nächsten Abschnitt.
+- Gilt gleich für Thema, Lehrplan (Baum: Kategorien wie bisher, standardmäßig zugeklappt, plus Suche bei vielen Einträgen) und Galerie.
+- Tablet hoch: echte Seitenleiste, standardmäßig eingeklappt (‹ am linken Rand), aufgeklappt als Schublade über dem Text. Tablet quer: wie am PC.
+
+## Entscheidungen (15. Dez. 2026)
+
+1. Fachwechsel am Handy: Fachname mit ▾ am Logo.
+2. Seitenleiste am Handy: Inhaltsleiste mit Liste von unten (von mir vorgeschlagen, siehe oben).
+3. „S.“-Links/PDFs: eingebauter PDF-Leser.
+4. Zettel am Handy: eingeklappt als Ohr.
+
+## Noch offen
+
+- Schalter „Desktop-Ansicht“ im Burger-Menü behalten (Empfehlung: ja).
+- Seine Geräte (iPhone/iPad oder Android, Größe), damit die Prüfgrößen passen.
