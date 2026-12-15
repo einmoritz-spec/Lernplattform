@@ -687,5 +687,61 @@
   "versatz": 0,
   "drive": "",
   "reihe": "bzfe"
+ },
+ {
+  "id": "gsg",
+  "kurz": "Grundschulgrammatik",
+  "titel": "Die Grundschulgrammatik",
+  "autoren": "Holzwarth-Raether, U.; Müller-Wolfangel, U.",
+  "verlag": "Dudenverlag, Berlin",
+  "jahr": "2013",
+  "isbn": "978-3-411-71882-5",
+  "fach": "deutsch",
+  "seiten": 148,
+  "versatz": 3,
+  "drive": "",
+  "pdf": "literatur/duden/gsg.pdf"
+ },
+ {
+  "id": "ssf",
+  "kurz": "Fehlerfrei schreiben",
+  "titel": "So schreibe ich fehlerfrei in der Grundschule – Einfache Strategien für eine sichere Rechtschreibung",
+  "autoren": "Holzwarth-Raether, U.; Neidthardt, A.",
+  "verlag": "Dudenverlag, Berlin",
+  "jahr": "2016",
+  "isbn": "978-3-411-73773-4",
+  "fach": "deutsch",
+  "seiten": 80,
+  "versatz": 2,
+  "drive": "",
+  "pdf": "literatur/duden/ssf.pdf"
+ },
+ {
+  "id": "gwb",
+  "kurz": "Grundschulwörterbuch",
+  "titel": "Das Grundschulwörterbuch",
+  "autoren": "Holzwarth-Raether, U.; Neidthardt, A.; Schneider-Zuschlag, B.",
+  "verlag": "Dudenverlag, Mannheim",
+  "jahr": "2012",
+  "isbn": "978-3-411-06066-5",
+  "fach": "deutsch",
+  "seiten": 256,
+  "versatz": 2,
+  "drive": "",
+  "pdf": "literatur/duden/gwb.pdf"
+ },
+ {
+  "id": "mmg",
+  "kurz": "Mach mit! Grammatik",
+  "titel": "Mach mit! Eltern-Kind-Lerntraining Grammatik 3./4. Klasse",
+  "autoren": "Clausen, M.; Raab, D. (Hrsg.)",
+  "verlag": "Dudenverlag, Mannheim",
+  "jahr": "2012",
+  "isbn": "978-3-411-87091-2",
+  "fach": "deutsch",
+  "seiten": 112,
+  "versatz": 2,
+  "drive": "",
+  "pdf": "literatur/duden/mmg.pdf"
  }
 ]
