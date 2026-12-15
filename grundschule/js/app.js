@@ -334,8 +334,18 @@ async function zeigeThema(fach, id) {
     k.appendChild(b);
   });
   $$(".bilder figure").forEach(f => {
-    f.onclick = () => lupe(f.querySelector("img").src, f.querySelector("figcaption")?.textContent);
-    const img = f.querySelector("img"), form = () => {
+    f.onclick = () => lupe(f.querySelector("img").src, f.querySelector("figcaption")?.firstChild?.textContent || f.querySelector("figcaption")?.textContent);
+    const img = f.querySelector("img");
+    if (f.dataset.leer && !f.querySelector(".bild-wahl")) {
+      /* Fassung zum Beschriften: Umschalter in der Bildleiste statt eigenem Bild */
+      const voll = img.getAttribute("src"), cap = f.querySelector("figcaption");
+      cap.innerHTML = `<span>${cap.innerHTML}</span><span class="bild-wahl"><button class="an" data-tip="Mit Beschriftung">Beschriftet</button><button data-tip="Ohne Wörter, zum Beschriften">Leer</button></span>`;
+      cap.querySelectorAll(".bild-wahl button").forEach((k, i) => k.onclick = e => {
+        e.stopPropagation(); img.src = i ? f.dataset.leer : voll;
+        cap.querySelectorAll(".bild-wahl button").forEach((x, j) => x.classList.toggle("an", j === i));
+      });
+    }
+    const form = () => {
       const q = img.naturalWidth / img.naturalHeight;
       f.classList.toggle("breit", q > 1.8 && q <= 2.6);
       f.classList.toggle("ganz", q > 2.6);

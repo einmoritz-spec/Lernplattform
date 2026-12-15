@@ -10,26 +10,26 @@ schlagworte: Exkursion, Packliste, Kescher, Becherlupe, Tümpeln, Fernglas, Beob
 feld: wasser
 ---
 ## Sachinfo
-Dieses Thema ist die Werkzeugkiste für Ausflüge ans Wasser: Was muss mit, wie verhält man sich, wie fängt man Kleintiere schonend und wie beobachtet man Tiere und Pflanzen? Die Tiere und Pflanzen selbst stehen in den anderen Themen des Feldes „Am und im Wasser“. Alle Hinweise des Buchs gelten für Gruppen mit Erwachsenen; Aufsicht und Hygiene ergänzt die Seite nur dort, wo das Buch schweigt (mit Kennzeichnung). [[tpw 46–53]]
+Dieses Thema ist die Werkzeugkiste für Ausflüge ans Wasser: Was muss mit, wie verhält man sich, wie fängt man Kleintiere schonend und wie beobachtet man Tiere und Pflanzen? Die Tiere und Pflanzen selbst stehen in den anderen Themen des Feldes „Am und im Wasser“. Das Buch richtet sich an Naturfreunde im Allgemeinen, nicht an Schulklassen; Aufsicht und Hygiene ergänzt die Seite nur dort, wo das Buch schweigt (mit Kennzeichnung). [[tpw 46–53]]
 
 ### Packliste
-Das Buch nennt diese Ausrüstung (je nach Ziel nicht alles nötig):
+Das Buch nennt diese Ausrüstung: [[tpw 46]]
 - **Zum Entdecken:** Lupe mit 7–10-facher Vergrößerung oder Becherlupe · Kescher · feines Tee- oder Haushaltssieb · flache Schale oder Eimer für Wassertiere · durchsichtiger Fangbehälter (z. B. Marmeladenglas) · kleine Tüten oder Döschen für Fundstücke · Fernglas · Bestimmungsbuch · Taschenmesser, Pinzette und Pinsel
 - **Zum Festhalten:** Notizblock und Bleistift · Handy oder Kamera
 - **Für den Körper:** passende Kleidung und Schuhe (Wasserschuhe, Stiefel) · Handtuch und Badesachen · Sonnenschutz und Sonnenbrille · Verpflegung · wasserfeste Sitzunterlage
 - **Für den Notfall:** Notfallapotheke mit Pflaster, Desinfektions- und Insektenschutzmittel
 - **Nur an der Nordsee:** Gezeitenkalender
 
-Ein großer Müllbeutel wiegt fast nichts, hält Sachen bei Regen trocken und eignet sich, um Müll am Gewässer einzusammeln. [[tpw 49]]
+Ein großer Müllbeutel wiegt fast nichts, hält Sachen bei Regen trocken und eignet sich, um Müll am Gewässer einzusammeln. [[tpw 50]]
 
 > Merke: Die Packliste ist als Checkliste für die Klasse geeignet – gemeinsam abhaken.
 
 ### Verhaltensregeln am Wasser
-- **Abstand halten:** An kleinen Gewässern lassen sich Tiere und Pflanzen besonders gut beobachten – aber die Tiere haben dort kaum Platz zum Ausweichen. Deshalb immer genug Abstand lassen.
-- **In Schutzgebieten** gelten meist die markierten Wege. Pflanzen pflücken und Tiere stören ist verboten. Viele Tiere und Pflanzen sind auch außerhalb von Schutzgebieten streng geschützt.
+- **Abstand halten:** An kleineren Gewässern lassen sich Tiere und Pflanzen meist besonders gut beobachten – aber die Tiere haben dort oft nur wenig Rückzugsmöglichkeiten. Deshalb immer genug Abstand lassen.
+- **In Schutzgebieten** dürfen die markierten Wege in der Regel nicht verlassen werden. Pflanzen pflücken und Tiere stören ist verboten. Viele Tiere und Pflanzen sind auch außerhalb von Schutzgebieten streng geschützt.
 - **Gute Stellen** sind flache Ufer, an denen man sich auch mit Kindern gefahrlos aufhalten kann.
 - **Erst ruhig werden:** Nicht gleich ins Wasser stürmen, sondern einige Minuten still am Ufer sitzen und die Umgebung beobachten – dann kommen die ersten Entdeckungen.
-- **Ins Wasser** nur mit Stiefeln oder wasserfesten Sandalen. In Fließgewässern und am Meer nur an seichten Stellen ohne starke Strömung. Selbst kleine Bäche können nach heftigem Regen sehr schnell ansteigen und reißend werden.
+- **Ins Wasser** gehen am besten mit Stiefeln oder wasserfesten Sandalen. In Fließgewässern und am Meer nur an seichten Stellen ohne starke Strömung. Selbst kleine Bäche können nach heftigem Regen sehr schnell ansteigen und reißend werden.
 - **Strömung nie unterschätzen** (Schwimmen, Schnorcheln, Tauchen); gebadet wird nur an dafür ausgewiesenen Plätzen.
 - **An der Nordsee** auf die Gezeiten achten; im Watt nur mit zertifizierten Führern wandern (mehr unten).
 - **Kinder nie unbeaufsichtigt** an Gewässern spielen lassen: Sie können die Gefahren oft noch nicht richtig einschätzen.
@@ -41,9 +41,9 @@ Was das Buch nicht sagt und hier ergänzt wird: Vorher Erlaubnis und Regeln des 
 - **Wasservögel:** sich für einige Zeit an einen vielversprechenden Platz setzen und warten. An manchen Gewässern herrscht ständiges Kommen und Gehen.
 - **Fische:** lassen sich von erhöhten Standpunkten gut beobachten, etwa von Brücken, Molen und Uferböschungen. Eine Polarisationsbrille, die die Spiegelung auf dem Wasser verringert, kann helfen. An Seen und Teichen sind Stege gute Plätze.
 - **Libellen:** fliegen oft nahe am Gewässer und setzen sich immer wieder auf dieselben Sitzwarten (Schilfstängel, Binsen, Zweige).
-- **Kleintiere im Wasser:** einige Steine umdrehen – vor allem in Fließgewässern finden viele Tiere dort Schutz vor der Strömung. Steine danach wieder zurücklegen. [[ohne Beleg]]
+- **Kleintiere im Wasser:** einige Steine umdrehen – vor allem in Fließgewässern finden viele Wasserorganismen dort Schutz vor der Strömung. [[tpw 47]] Steine danach wieder zurücklegen. [[ohne Beleg]]
 - **Gartenteich:** ein idealer Ort, um in Ruhe und ungestört kleine Wassertiere zu beobachten.
-- **Besondere Beobachtungsorte:** Beobachtungsstationen („Hides“) und Aussichtstürme in Schutzgebieten ermöglichen Beobachtung, ohne die Tiere zu stören. An Dorfteichen, in Stadtparks und in Häfen sind Enten, Schwäne, Gänse, Bläss- und Teichhühner an Menschen gewöhnt und lassen sich leichter beobachten. [[tpw 47]] [[tpw 51–52]]
+- **Besondere Beobachtungsorte:** Beobachtungsstationen („Hides“) und Aussichtstürme in Schutzgebieten ermöglichen es, Wasservögel und andere Tiere zu fotografieren und zu beobachten, ohne sie im natürlichen Verhalten zu stören. An Dorfteichen und in Stadtparks sind Enten, Schwäne, Gänse, Bläss- und Teichhühner an die Nähe des Menschen gewöhnt; in Häfen an der Küste und an Binnengewässern gilt das meist für Möwen, Enten, Taucher und andere Wasservögel. [[tpw 47]] [[tpw 51–52]]
 
 ### Tiere schonend beobachten und zurücksetzen
 Wassertiere sind meist weich und verletzlich und verdienen Respekt. So geht es:
@@ -80,21 +80,21 @@ Ein Fernglas mit **8–10-facher Vergrößerung** ist das ideale Hilfsmittel, um
 - **Insekten:** Libellen und Schmetterlinge; viele Libellen fliegen immer wieder denselben Halm oder Zweig an. [[tpw 51]]
 
 ### Notizbuch, Zeichnen und Handy
-Wer regelmäßig ans Wasser geht, sollte Aufzeichnungen machen: mit Bleistift und Notizblock oder mit dem Smartphone. So entstehen Artenlisten, Skizzen und Belegfotos. Besonders wertvoll ist das bei Gewässern, die man zu verschiedenen Jahreszeiten oder über mehrere Jahre besucht: Neue Arten und Änderungen lassen sich so festhalten. Die Zeiten der Laichwanderungen der Amphibien, die Ankunft der Zugvögel, die Flugzeit der Libellen und die Blütezeit vieler Pflanzen schwanken von Jahr zu Jahr. [[tpw 48]]
+Wer regelmäßig ans Wasser geht, sollte Aufzeichnungen machen: mit Bleistift und Notizblock oder mit dem Smartphone. So entstehen Artenlisten, Skizzen und Belegfotos. Besonders wertvoll ist das bei Gewässern, die man zu verschiedenen Jahreszeiten oder über mehrere Jahre besucht: Neue Arten und Änderungen lassen sich so festhalten. Die Laichwanderungen der Amphibien und das Erscheinen der Zugvögel variieren oft von Jahr zu Jahr; das Gleiche gilt für die Flugzeit der Libellen und die Blütezeit vieler Pflanzen am Wasser. [[tpw 48]]
 
 Eine Beobachtungsseite könnte enthalten: Datum, Ort, Wetter, Skizze, Name (Bestimmungsbuch oder Steckbriefe), Besonderheiten. [[ohne Beleg]]
 
 ### Schnorchel und Taucherbrille
-Im Sommer lässt sich mit Schnorchel und Taucherbrille die Unterwasserwelt besuchen – nicht nur im Meer: Auch in klaren Binnengewässern kann man Fische, Krebse, Schnecken, Muscheln, Insektenlarven und Unterwasserpflanzen sehen. Ein Neoprenanzug verlängert die Zeit im Wasser. Strömung nicht unterschätzen und nur an ausgewiesenen Badestellen ins Wasser (siehe Verhaltensregeln). [[tpw 53]]
+Im Sommer lässt sich mit Schnorchel und Taucherbrille die Unterwasserwelt besuchen – nicht nur im Meer: Auch in klaren Binnengewässern kann man Fische, Krebse, Schnecken, Muscheln, Insektenlarven und Unterwasserpflanzen sehen. Ein Neoprenanzug kann die Zeit im Wasser mitunter deutlich verlängern, mit einer Unterwasserkamera gelingen Belegfotos. [[tpw 53]] Strömung nicht unterschätzen und nur an ausgewiesenen Badestellen ins Wasser (siehe Verhaltensregeln). [[tpw 46–47]]
 
 ### Unterwegs im Watt
 Zum Meer und Watt allgemein siehe [Meer und Küste](#/thema/sachunterricht/meer-kueste).
 - **Wattwanderungen** und Führungen werden an der ganzen Küste angeboten. Ortskundige Führer kennen die tückischen Stellen, die Wanderrouten und viel über den Lebensraum.
-- **Ohne Führer** nur nach Erkundigung bei Einheimischen und mit Beachtung ihrer Warnungen. Strecke und Zeit genau und mit ausreichend Puffer planen; Zeiten stehen auf Tidenkalendern vor Ort. Günstig ist es, etwa **2 Stunden vor Niedrigwasser** zu starten; **nie bei auflaufendem Wasser** starten.
-- **Schuhe:** alte Turnschuhe, Gummistiefel oder Wattsocken. Barfuß besteht die Gefahr, sich an scharfkantigen Muschelschalen die Fußsohlen aufzuschneiden.
-- **Nie allein**, nur bei gutem Wetter und guter Sicht, nicht in der Abenddämmerung.
+- **Ohne Führer** nur nach Erkundigung bei Einheimischen und mit Beachtung ihrer Warnungen. Strecke und Zeit genau und mit ausreichend Puffer planen; Zeiten stehen auf Tidenkalendern vor Ort. Die günstigste Zeit ist in der Regel etwa **2 Stunden vor Niedrigwasser**; **nie bei auflaufendem Wasser** starten.
+- **Schuhe:** alte Turnschuhe, Gummistiefel oder Wattsocken. An vielen Stellen geht auch barfuß, aber es besteht die Gefahr, sich an scharfkantigen Muschelschalen im Sand oder Schlick die Fußsohlen aufzuritzen.
+- **Nie allein**, auf das Wetter achten, nur bei guter Sicht, nicht in der Abenddämmerung.
 - **Priele** (Rinnen im Watt) können gefährlich sein: Bei auflaufendem Wasser schneiden sie den Rückweg ab, bei ablaufendem kann man in die See hinausgerissen werden.
-- **Schlickwatt meiden:** Zähes, klebriges Schlickwatt, in dem man schon nach wenigen Metern nicht mehr vor und zurück kann. Reiner Schlick hat keine Rippelmarken und ist bei Niedrigwasser an der glatten, glänzenden Oberfläche zu erkennen.
+- **Schlickwatt meiden:** Zähes, klebriges Schlickwatt, in dem es oft schon nach wenigen Metern kein Vor und Zurück mehr gibt. Reiner Schlick hat keine Rippelmarken und ist bei Niedrigwasser an der glatten, glänzenden Oberfläche zu erkennen.
 - **Spaziergang parallel zum Strand** im Watt: Sandhäufchen der Wattwürmer, Schnecken- und Muschelschalen, Federn und Fußspuren von Wasservögeln.
 - **Spatenloch:** Mit einem kleinen Spaten sieht man die Schichtung des Bodens: oben eine helle, sauerstoffreichere Schicht, darunter ein weitgehend sauerstofffreier, schwarzer Untergrund. Im Boden leben Muscheln und Schnecken wie [[art Essbare Herzmuschel|Herzmuscheln]] und [[art Glatte Wattschnecke|Wattschnecken]].
 - **Lahnungen, Molen, Wellenbrecher, Pfähle:** Hier sitzen festgewachsene (sessile) Pflanzen und Tiere: Meeresalgen wie Darmtang, Blasentang und Meersalat sowie Strandschnecken, Miesmuscheln und Seepocken; Strandkrabben verstecken sich in Ritzen und Spalten. [[tpw 52–53]]
@@ -111,7 +111,7 @@ Ein Strandspaziergang an Nord- oder Ostsee wird schnell zur Forschungsreise, vor
 Angespültes nicht anfassen, wenn man es nicht kennt; Funde nur in Maßen mitnehmen. [[ohne Beleg]]
 
 ### Bestimmen mit den Zeichnungen der Umschlagklappen
-Das Buch hat auf den Klappen beschriftete Zeichnungen mit den wichtigsten Fachausdrücken. Für Arbeitsblätter zum Beschriften gibt es dieselben Zeichnungen auch ohne Wörter (unten bei den Bildern, auch über „Bild einfügen“ im Arbeitsblatt-Editor).
+Das Buch hat auf den Klappen beschriftete Zeichnungen mit den wichtigsten Fachausdrücken. Bei den Bildern lässt sich jede Zeichnung auf eine Fassung ohne Wörter zum Beschriften umschalten; beide stehen auch unter „Bild einfügen“ im Arbeitsblatt-Editor.
 - **Aufbau einer Pflanze:** Blüte, Kelch, Stängel, Narbe, Griffel, Kronblatt, Staubblatt, Fruchtknoten, Kelchblatt, Staubbeutel, Staubfaden, Blattrand, Blattnerven, Blatt, Wurzel (in dieser Reihenfolge von oben nach unten).
 - **Sprossaufbau:** aufsteigend, niederliegend, mit Ausläufern, Grundrosette, aufrecht verzweigt.
 - **Blütenkrone:** glockig, Lippenblüte, Schmetterlingsblüte, Rachenblüte.
@@ -120,7 +120,7 @@ Das Buch hat auf den Klappen beschriftete Zeichnungen mit den wichtigsten Fachau
 - **Blattrand:** ganzrandig, gesägt, doppelt gesägt, gezähnt, dornig gezähnt, gekerbt, gebuchtet.
 - **Blattstellung:** gegenständig, gekreuzt gegenständig, wechselständig, quirlständig.
 - **Vogel:** Scheitel, Ohrdecken, Hinterkopf, Nacken, Rücken, Bürzel, Schwanz.
-- **Insekt:** Kopf, Brust (Thorax), Flügeldecken, Mundwerkzeug (Mandibeln), Facettenaugen, Antenne, 3 Beinpaare (6 Beine).
+- **Insekt:** Kopf, Brust (Thorax), Flügeldeckel, Mundwerkzeug (Mandibeln), Facettenaugen, Antenne, 3 Beinpaare (6 Beine).
 - **Schnecke:** Auge, Fühler, Gehäuse, Kopf, Fuß, Fühler.
 - **Gruppenübersicht „Lebewesen am Wasser“:** sortiert die Tiere und Pflanzen des Buchs nach Gruppen: Säugetiere (S. 56–63), Vögel (S. 64–119), Reptilien und Amphibien (S. 120–129), Fische (S. 130–151), Schwämme, Hohltiere, Moostiere und Plattwürmer, Borstenwürmer, Egel, Schnecken, Muscheln, Stachelhäuter, Kopffüßer, Seescheiden, Krebstiere, Insekten, Spinnentiere, Bäume und Sträucher (S. 244–247), Gräser (S. 248–255), Blumen (S. 256–293), Farne, Moose, Algen und andere (S. 294–305). [[tpw 320–326]]
 
@@ -151,12 +151,6 @@ Pflanzen und Tiere am Wasser sind oft **geschützt**. Du schaust nur, du pflück
 ![Aufbau eines Vogels](sachunterricht/gewaesser-tpw/gewaesser-erkunden/vogel-aufbau.webp)
 ![Aufbau eines Insekts](sachunterricht/gewaesser-tpw/gewaesser-erkunden/insekt-aufbau.webp)
 ![Aufbau einer Schnecke](sachunterricht/gewaesser-tpw/gewaesser-erkunden/schnecke-aufbau.webp)
-![Aufbau einer Pflanze – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-aufbau-leer.webp)
-![Sprossaufbau, Blütenkrone, Blütenstände – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-sprossaufbau-bluetenstaende-leer.webp)
-![Blattspreite, Blattrand, Blattstellung – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-blattformen-leer.webp)
-![Aufbau eines Vogels – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/vogel-aufbau-leer.webp)
-![Aufbau eines Insekts – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/insekt-aufbau-leer.webp)
-![Aufbau einer Schnecke – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/schnecke-aufbau-leer.webp)
 ![Lebewesen am Wasser: Säugetiere bis Wirbellose (Teil 1)](sachunterricht/gewaesser-tpw/gewaesser-erkunden/lebewesen-uebersicht-1.webp)
 ![Lebewesen am Wasser: Würmer bis Spinnentiere (Teil 2)](sachunterricht/gewaesser-tpw/gewaesser-erkunden/lebewesen-uebersicht-2.webp)
 ![Lebewesen am Wasser: Pflanzen (Teil 3)](sachunterricht/gewaesser-tpw/gewaesser-erkunden/lebewesen-uebersicht-3.webp)
@@ -184,7 +178,7 @@ Pflanzen und Tiere am Wasser sind oft **geschützt**. Du schaust nur, du pflück
 
 ## Versuche
 ### Becherlupen-Station
-Kleintiere aus dem Fang in eine Becherlupe setzen und mit Leitfragen betrachten: Wie bewegt es sich? Wie viele Beine, Fühler, Augen hat es? Danach zurücksetzen. [[tpw 48]]
+Kleintiere aus dem Fang in eine Becherlupe setzen und mit Leitfragen betrachten: Wie bewegt es sich fort? Wie ist sein Körper gebaut? Wie nimmt es Nahrung auf? Danach zurücksetzen. [[tpw 48]]
 
 ### Blüten unter der Lupe
 Eine Blüte am Ufer (nicht abpflücken) mit der Handlupe betrachten: Saftmale, Staubbeutel, Fruchtknoten, Behaarung. Skizze im Notizbuch. [[tpw 49]]
@@ -194,12 +188,12 @@ Mit einem kleinen Spaten ein Loch graben und die Schichten betrachten: helle Sch
 
 ## Unterrichtsideen
 - **Exkursion vorbereiten:** Packliste gemeinsam als Checkliste abhaken, Verhaltensregeln mit Bildkarten üben. [[tpw 46]]
-- **Beobachtungsstunde „Stilles Sitzen“:** 5–10 Minuten still am Ufer, danach sammeln, was man gesehen und gehört hat. [[tpw 46–47]]
+- **Beobachtungsstunde „Stilles Sitzen“:** einige Minuten still am Ufer, danach sammeln, was man gesehen und gehört hat. [[tpw 46–47]]
 - **Tümpelstation mit Weißen Schalen:** Gruppen bestimmen ihre Fänge anhand der Steckbriefe (Arten-Browser) und setzen sie zurück. [[tpw 48]]
 - **Naturforscherheft:** über Wochen oder ein Schuljahr Beobachtungsseiten am selben Gewässer führen. [[tpw 48]]
 - **Klappen-Bilder beschriften:** Aufbau einer Pflanze, Vogel, Insekt, Schnecke mit den Fachwörtern beschriften. [[tpw 320–323]]
 - **Blütenfarben-Jagd und Insektenbesuch** (Fernglas). [[tpw 49]]
-- **Müllsammelaktion** am Ufer mit Beutel und Handschuhen. [[tpw 49]] [[ohne Beleg]]
+- **Müllsammelaktion** am Ufer mit Beutel (das Buch nennt den Müllbeutel zum Einsammeln von Müll am Gewässer). [[tpw 50]] Handschuhe und Aufsicht ergänzen. [[ohne Beleg]]
 - **Strandfunde-Ausstellung** nach einer Küstenfahrt: sortieren, benennen, ausstellen. [[tpw 53]]
 
 ## Spiele und Methoden
@@ -213,7 +207,7 @@ Mit einem kleinen Spaten ein Loch graben und die Schichten betrachten: helle Sch
 - **Hilfen:** Packliste mit Bildern; Bestimmungskarte mit Fotos; Beschriftungsbilder mit vorgegebenen Wörtern.
 - **Fördern:** Regeln nachsprechen; ein Tier beschreiben; zeichnen statt schreiben.
 - **Fordern:** Beobachtungen über Wochen vergleichen; Blattformen und Blattränder bestimmen; Fundstücke am Strand einer Tiergruppe zuordnen.
-- **Sicherheit:** Erwachsene begleiten; nur flache Uferstellen; rutschfeste Schuhe. [[tpw 46–48]]
+- **Sicherheit:** Erwachsene begleiten; nur flache Uferstellen; passende Schuhe. [[tpw 46–48]]
 
 ## Wortschatz
 - Kescher: Fangnetz mit Stiel

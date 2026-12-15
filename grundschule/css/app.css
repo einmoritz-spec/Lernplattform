@@ -902,3 +902,9 @@ h4 .quelle+.quelle{margin-left:5px}
 .arb-lr svg{stroke-width:2.2}
 .art-link{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--akzent) 55%,transparent);text-decoration-thickness:1.5px;text-underline-offset:2px}
 .art-link:hover{color:var(--akzent)}
+
+/* Bild mit Fassung zum Beschriften: kleiner Umschalter in der Bildleiste */
+.bilder figure .bild-wahl{display:flex;justify-content:center;gap:2px;margin-top:6px}
+.bilder figure .bild-wahl button{font:inherit;font-size:11.5px;line-height:1;padding:4px 9px;border:0;border-radius:6px;background:transparent;color:var(--hell);cursor:pointer}
+.bilder figure .bild-wahl button:hover{color:var(--tinte)}
+.bilder figure .bild-wahl button.an{background:var(--flaeche);color:var(--tinte);font-weight:600}
