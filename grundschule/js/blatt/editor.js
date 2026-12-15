@@ -3152,6 +3152,67 @@ function allesMarkieren() {
   if (mehrLeer()) { mehr = null; return; }
   baueBand(); mehrMarken(); fmtZustand(); panelZeigen();
 }
+/* Auswahlrechteck wie in PowerPoint/Word: auf freier Fläche mit gedrückter linker Maustaste ziehen –
+   jeder Baustein, den das Rechteck berührt, ist markiert; mit Umschalt/Strg kommt er zur bisherigen Auswahl dazu.
+   Ohne Ziehen bleibt es ein normaler Klick (sonst). Touch bleibt Wischen/Scrollen. */
+function rahmenZiehen(e, sonst) {
+  if (e.button !== 0 || e.pointerType === "touch" || geteilt) { nachTipp(e, sonst); return; }
+  const m = $("#abMitte"); if (!m) return;
+  e.preventDefault();
+  // preventDefault verhindert den Fokuswechsel – offene Felder (Seitenleiste, Text auf dem Blatt) daher selbst verlassen
+  if (document.activeElement?.matches?.("input, textarea, select, [contenteditable], [contenteditable] *")) document.activeElement.blur();
+  const dazu = e.shiftKey || e.ctrlKey || e.metaKey;
+  const vorher = !dazu ? new Set() : mehr ? new Set(mehr.bs) : wahl && wahl !== "#kopf" && !wahlFrei ? new Set([wahl]) : new Set();
+  const inhalt = (x, y) => { const mr = m.getBoundingClientRect(); return { x: x - mr.left + m.scrollLeft, y: y - mr.top + m.scrollTop }; };
+  const start = inhalt(e.clientX, e.clientY), sx = e.clientX, sy = e.clientY;
+  let box = null, cx = sx, cy = sy, rollen = 0, plan = 0, zuletzt = "";
+  const aktualisieren = () => {
+    plan = 0; if (!box) return;
+    const p = inhalt(cx, cy), l = Math.min(start.x, p.x), t = Math.min(start.y, p.y), r = Math.max(start.x, p.x), u = Math.max(start.y, p.y);
+    Object.assign(box.style, { left: l + "px", top: t + "px", width: r - l + "px", height: u - t + "px" });
+    const ids = new Set(vorher);
+    for (const el of $$("#abSeiten .ab-bs[data-id]")) {
+      if (el.dataset.kopf || el.classList.contains("umbruch")) continue;
+      const q = rechteckIn(el.getBoundingClientRect());
+      if (q.left <= r && q.left + q.width >= l && q.top <= u && q.top + q.height >= t) ids.add(el.dataset.id);
+    }
+    const neu = doc.bs.filter(b => ids.has(b.id) && stueckVon(b.id)).map(b => b.id), sig = neu.join("|");
+    if (sig === zuletzt) return; zuletzt = sig;
+    mehr = neu.length ? { bs: new Set(neu), tx: new Map() } : null; mehrMarken();
+  };
+  const vormerken = () => { if (!plan) plan = requestAnimationFrame(aktualisieren); };
+  // am oberen/unteren Rand des Arbeitsbereichs weiterrollen, damit man über mehrere Seiten ziehen kann
+  const rollSchritt = () => {
+    rollen = 0; if (!box) return;
+    const mr = m.getBoundingClientRect(), rand = 36;
+    const d = cy < mr.top + rand ? -Math.min(24, (mr.top + rand - cy) / 2) : cy > mr.bottom - rand ? Math.min(24, (cy - mr.bottom + rand) / 2) : 0;
+    if (!d) return; m.scrollTop += d; aktualisieren(); rollen = requestAnimationFrame(rollSchritt);
+  };
+  const mv = v => {
+    cx = v.clientX; cy = v.clientY;
+    if (!box) {
+      if (Math.hypot(cx - sx, cy - sy) < 4) return;
+      inlineZu(); elementZu(true); textZiel = null;
+      if (!dazu) mehr = null;
+      if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); }
+      box = document.createElement("div"); box.className = "ab-lasso"; m.appendChild(box);
+      document.body.classList.add("ab-zieht-rahmen");
+    }
+    vormerken(); if (!rollen) rollen = requestAnimationFrame(rollSchritt);
+  };
+  const up = () => {
+    document.removeEventListener("pointermove", mv, true); document.removeEventListener("pointerup", up, true); document.removeEventListener("pointercancel", up, true);
+    m.removeEventListener("scroll", vormerken);
+    cancelAnimationFrame(rollen); cancelAnimationFrame(plan); rollen = plan = 0;
+    if (!box) { if (!dazu) sonst(); return; }
+    aktualisieren(); box.remove(); box = null; document.body.classList.remove("ab-zieht-rahmen");
+    const ids = mehr ? [...mehr.bs] : [];
+    if (ids.length === 1) { mehr = null; wahl = ids[0]; wahlFrei = null; zeichne(); zeigeEig(); return; }
+    mehrMarken(); zeigeEig(); fmtZustand();
+  };
+  document.addEventListener("pointermove", mv, true); document.addEventListener("pointerup", up, true); document.addEventListener("pointercancel", up, true);
+  m.addEventListener("scroll", vormerken, { passive: true });
+}
 function mehrMarken() {
   $$(".ab-mehr").forEach(x => x.remove());
   $$(".ab-bs.mit").forEach(x => x.classList.remove("mit"));
@@ -3904,7 +3965,7 @@ function binden() {
       else ziehStart(e, { id, klick });
       return;
     }
-    if (e.target.closest(".ab-seite") || e.target === seiten || e.target.id === "abMitte") nachTipp(e, () => { mehrAus(); if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } });
+    if (e.target.closest(".ab-seite") || e.target === seiten || e.target.id === "abMitte") rahmenZiehen(e, () => { mehrAus(); if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } });
   });
   seiten.addEventListener("contextmenu", kontextMenue);
   $("#abEditor").addEventListener("transitionend", e => { if (e.target.id === "abEditor") { inlinePos(); elPos(); } });
@@ -3924,7 +3985,8 @@ function binden() {
   seiten.addEventListener("dblclick", e => {
     const ecke = e.target.closest(".ab-ecke");
     if (ecke) { const b = doc.bs.find(x => x.id === ecke.closest(".ab-bs").dataset.id); if (b && (b.sk || bruch(b) < .999)) { merken(); delete b.sk; delete b.bf; delete b.pos; b.br = "1"; geaendert(true); } return; } const bs = e.target.closest(".ab-bs"); if (!bs) return; const f = $("#abEig .ab-ce, #abEig textarea, #abEig input[type=text]"); f?.focus(); if (f?.select) f.select(); else if (f) { const r = document.createRange(); r.selectNodeContents(f); getSelection().removeAllRanges(); getSelection().addRange(r); } });
-  $("#abMitte").addEventListener("pointerdown", e => { if (e.target.id === "abMitte" && (wahl || wahlFrei)) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } });
+  // auch neben den Seiten (graue Fläche) lässt sich ein Auswahlrechteck aufziehen
+  $("#abMitte").addEventListener("pointerdown", e => { if (e.target.id === "abMitte") rahmenZiehen(e, () => { mehrAus(); if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }); });
   if (!tastenAn) { document.addEventListener("keydown", tasten, true); window.addEventListener("resize", groesse); tastenAn = true; }
 }
 /* Kopfzeile erscheint nur, wenn die Maus an den oberen Rand geht */
