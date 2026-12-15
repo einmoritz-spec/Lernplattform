@@ -675,11 +675,21 @@ async function fassungWechseln(v) {
   const n = fassungGeschwister()[v]; if (n) location.hash = "#/arbeitsblatt/" + n;
 }
 /* Vorschau der Lesehilfe an einem Beispielwort */
+/* „Schmetterling“ in den Blattsprachen – zeigt in der Vorschau, wie die Übersetzung erscheint (darunter oder statt Deutsch) */
+const LH_SCHMETTERLING = { en: "Butterfly", uk: "Метелик", ar: "فراشة", tr: "Kelebek", ru: "Бабочка", fa: "پروانه", ps: "پتنګ", ckb: "پەپوولە", kmr: "Pinpinîk", ur: "تتلی", pl: "Motyl", ro: "Fluture" };
+const lhHilfenAn = s => lhAktiv(s) || !!s.lh?.anw || !!s.lhSeiten || !!s.sprache;
 function lhVorschau() {
-  const s = doc.s, lh = AB.lesehilfeVon?.(doc, {}), fam = s.schrift || "GS";
-  let svg = "";
-  try { svg = AB.mitLesehilfe(lh, () => AB.txt(40, 12, "Schmetterling", { fam, size: 20, anchor: "mitte" })); } catch (e) { svg = ""; }
-  return `<svg viewBox="0 0 80 19" class="ab-lh-bild">${svg}</svg>`;
+  const s = doc.s, lh = AB.lesehilfeVon?.(doc, {}), fam = s.schrift || "GS", sp = s.sprache && AB.SP?.[s.sprache], ue = sp && LH_SCHMETTERLING[s.sprache];
+  const nur = ue && !!(s.spracheNur || s.spracheArt === "nur");
+  const fremd = (y, size, farbe) => `<text x="40" y="${y}" text-anchor="middle" font-family="${sp.f},sans-serif" font-size="${(size * AB.PT).toFixed(2)}" fill="${farbe}">${esc(ue)}</text>`;
+  let svg = "", h = 19;
+  if (nur) svg = fremd(12, 18, "#16202b");
+  else {
+    try { svg = AB.mitLesehilfe(lh, () => AB.txt(40, ue ? 10 : 12, "Schmetterling", { fam, size: 20, anchor: "mitte" })); } catch (e) { svg = ""; }
+    if (ue) { svg += fremd(17.6, 10.5, "#6b7785"); h = 20.5; }
+  }
+  const weg = lhHilfenAn(s) ? `<button class="ab-lh-weg" data-lhweg data-tip="Alle Hilfen entfernen">${IC.leeren}</button>` : "";
+  return `<svg viewBox="0 0 80 ${h}" class="ab-lh-bild${ue ? " mitspr" : ""}">${svg}</svg>${weg}`;
 }
 
 /* Rechte Spalte: nur der gewählte Baustein */
@@ -860,7 +870,8 @@ function bandAktion(a, el) {
       <div class="ab-spr ${(sprOffen ?? !!s.sprache) ? "offen" : ""}"><button class="ab-spr-kopf" data-sprauf>${IC.pfeil}<span>Sprache der Aufgabenstellungen</span><span class="ab-spr-akt">${s.sprache && AB.SP?.[s.sprache] ? AB.flagge(s.sprache) + esc(AB.SP[s.sprache].n.replace(/ \(.*\)/, "")) : "Deutsch"}</span></button>
       <div class="ab-spr-inhalt"><div class="ab-spr-liste">${[["", "Nur Deutsch", "Ohne Übersetzung"], ...AB.SPRACHEN.map(([c2, n, e2]) => [c2, n, e2])].map(([c2, n, e2]) => `<button data-spr="${c2}" class="${(s.sprache || "") === c2 ? "an" : ""}${c2 ? "" : " ab-spr-aus"}">${c2 ? AB.flagge(c2) : ""}<span class="ab-spr-n">${esc(n)}<span class="ab-spr-e">${esc(e2)}</span></span></button>`).join("")}</div>
       ${s.sprache ? `<div class="ab-felder">${felder([{ t: "an", k: "spracheNur", l: "Nur Übersetzung (ohne Deutsch)" }], s, "s", "spa")}</div>` : ""}</div></div>`,
-    pop => { bindeFelder(pop, s, false); pop.addEventListener("click", e => {
+    pop => { bindeFelder(pop, s, false); if (pop.dataset.lhKlick) return; pop.dataset.lhKlick = "1"; /* neu() bindet erneut – Klick nur einmal anhängen */ pop.addEventListener("click", e => {
+      if (e.target.closest("[data-lhweg]")) { merken(); s.lh = {}; delete s.lhAb; delete s.lhSeiten; s.lhVokale = "aus"; delete s.sprache; delete s.spracheNur; delete s.spracheArt; geaendert(true); bandPop?.neu?.(); return; }
       if (e.target.closest("[data-sprauf]")) { sprOffen = !pop.querySelector(".ab-spr").classList.toggle("offen") ? false : true; return; }
       const k = e.target.closest("[data-spr]"); if (!k) return; merken(); /* zweiter Klick auf die gewählte Sprache schaltet sie wieder aus */ if (k.dataset.spr && k.dataset.spr !== s.sprache) s.sprache = k.dataset.spr; else delete s.sprache; sprOffen = true; Promise.resolve(AB.sprachenBereit(doc)).catch(() => {}).then(() => { geaendert(true); bandPop?.neu?.(); }); }); }, "ab-lhpop");
   if (a === "export") return bandPopup(el, a, () => `<div class="ab-exp-art">${[["blatt", "Arbeitsblatt"], ["beide", "Mit Lösungen"], ["loes", "Nur Lösungen"]].map(([v, n]) => `<button data-art="${v}" class="${expArt === v ? "an" : ""}">${n}</button>`).join("")}</div>
