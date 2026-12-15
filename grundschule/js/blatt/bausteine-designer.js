@@ -165,7 +165,7 @@ function auswahlTeil(t, fmt, item, c, s) {
   const breiten = sz => texte.map(tx => txtBreite(tx, { fam: c.fam, size: sz }));
   const passt = sz => unter ? Math.max(...breiten(sz)) <= w : breiten(sz).reduce((a, b) => a + b, 0) + LUFT * (n - 1) <= w;
   for (let f = 1; f > .6 && !passt(size); f -= .05) size = Math.min(c.size * s, zh / PT / 1.35) * (f - .05);
-  const bw = breiten(size), luft = unter ? 0 : Math.max(LUFT, (w - bw.reduce((a, b) => a + b, 0)) / Math.max(1, n - 1));
+  const bw = breiten(size), luft = unter ? 0 : Math.max(LUFT, Math.min(10 * s, (w - bw.reduce((a, b) => a + b, 0)) / Math.max(1, n - 1)));   // gleichmäßige, aber nicht übergroße Abstände
   const gesamt = bw.reduce((a, b) => a + b, 0) + luft * (n - 1);
   let svg = "", xx = x0 + (unter ? 0 : Math.max(0, (w - gesamt) / 2));
   texte.forEach((text, i) => {

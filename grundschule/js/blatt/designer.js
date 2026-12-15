@@ -46,8 +46,8 @@ const draussen = t => t.x < -.01 || t.y < -.01 || t.x + t.w > W() + .01 || t.y +
 
 /* ---------- Rückgängig ---------- */
 function merken() { hist.push(JSON.stringify(F)); if (hist.length > 100) hist.shift(); zukunft = []; dirty = true; }
-function zurueck() { if (!hist.length) return; zukunft.push(JSON.stringify(F)); F = JSON.parse(hist.pop()); sel = sel.filter(teil); dirty = true; alles(); }
-function vor() { if (!zukunft.length) return; hist.push(JSON.stringify(F)); F = JSON.parse(zukunft.pop()); sel = sel.filter(teil); dirty = true; alles(); }
+function zurueck() { if (!hist.length) return; zukunft.push(JSON.stringify(F)); F = JSON.parse(hist.pop()); sel = sel.filter(teil); dirty = true; alles(); inhaltZeichnen(); }
+function vor() { if (!zukunft.length) return; hist.push(JSON.stringify(F)); F = JSON.parse(zukunft.pop()); sel = sel.filter(teil); dirty = true; alles(); inhaltZeichnen(); }
 
 /* ---------- Zeichnen ---------- */
 function ctx() {
@@ -95,26 +95,194 @@ function nurAnsicht() { zeichneKarte(); zeichneUeber(); knoepfe(); }
 
 /* ---------- Eigenschaften (rechts) ---------- */
 const zahlFeld = (k, l, v, o = {}) => `<label class="ds-zahl"><span>${l}</span><input type="number" data-e="${k}" value="${r1(v)}" step="${o.step || .5}" min="${o.min ?? 0}" max="${o.max ?? 400}"></label>`;
+const feld = (l, inhalt) => `<div class="ds-feld"><span class="ds-lab">${l}</span>${inhalt}</div>`;
+const seg = (k, opts, wert, mehr) => `<div class="ds-seg${mehr ? " mehr" : ""}" data-e="${k}">${opts.map(([v, n]) => `<button data-v="${esc(v)}" class="${(mehr ? (wert || []).includes(v) : String(wert) === String(v)) ? "an" : ""}">${n}</button>`).join("")}</div>`;
+const schalter = (k, l, an) => `<label class="ds-schalter"><input type="checkbox" data-e="${k}"${an ? " checked" : ""}><span></span>${l}</label>`;
+const auswahlFeld = (k, opts, wert) => `<select data-e="${k}">${opts.map(([v, n]) => `<option value="${esc(v)}"${String(wert ?? "") === String(v) ? " selected" : ""}>${esc(n)}</option>`).join("")}</select>`;
+const spaltenVon = (...arten) => F.spalten.filter(s0 => arten.includes(s0.art)).map(s0 => [s0.k, s0.l]);
+const TOENE = [["grau", "Grau"], ["blau", "Blau"], ["gruen", "Grün"], ["gelb", "Gelb"], ["rosa", "Rosa"]];
+
+function karteFelder() {
+  return `<h3>Karte</h3>
+    ${feld("Aufgabenstellung", `<div class="ds-anw"><input type="text" data-e="anw" value="${esc(F.anw)}" placeholder="z. B. Schreibe das Wort." autocomplete="off"><div class="ds-vorschlaege" hidden></div></div>`)}
+    <div class="ds-reihe">${zahlFeld("karte.w", "Breite", W(), { min: 10, max: 186 })}${zahlFeld("karte.h", "Höhe", H(), { min: 6, max: 260 })}</div>
+    ${feld("Rahmen", seg("karte.rahmen", [["ohne", "Ohne"], ["linie", "Linie"], ["strich", "Gestrichelt"], ["flaeche", "Fläche"]], F.karte.rahmen))}
+    ${feld("Farbton", `<div class="ds-toene" data-e="karte.ton">${TOENE.map(([v, n]) => `<button data-v="${v}" class="${F.karte.ton === v ? "an" : ""}" data-tip="${n}" style="--f:${AB.FORMAT_TOENE[v][0]};--l:${AB.FORMAT_TOENE[v][1]}"></button>`).join("")}</div>`)}
+    ${feld("Wiederholen", seg("wdh", [["eintrag", "Je Eintrag"], ["einmal", "Einmal"]], F.wdh))}`;
+}
+function teilFelder(t) {
+  const lage = `<div class="ds-reihe">${zahlFeld("x", "X", t.x)}${zahlFeld("y", "Y", t.y)}${zahlFeld("w", "Breite", t.w, { min: 1 })}${zahlFeld("h", "Höhe", t.h)}</div>`;
+  let art = "";
+  if (t.art === "text") art = feld("Text", `<textarea data-e="text" rows="3">${esc(t.text)}</textarea><div class="ds-knoepfe"><button class="knopf" data-a="spalte">Spalte einsetzen</button><button class="knopf" data-a="luecke" data-tip="Markiertes Wort wird zur Lücke">Lücke</button></div>`)
+    + feld("Größe", seg("gr", [[".85", "Klein"], ["1", "Normal"], ["1.3", "Groß"], ["1.6", "Sehr groß"]], String(+t.gr || 1)))
+    + feld("Ausrichtung", seg("align", [["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"]], t.align)) + schalter("b", "Fett", t.b);
+  else if (t.art === "bild") art = feld("Bild", auswahlFeld("sp", [...spaltenVon("bild").map(([k, l]) => [k, "Aus Spalte „" + l + "“"]), ["", "Festes Bild"]], t.sp || "")
+    + (t.sp ? "" : `<div class="ds-knoepfe">${t.src ? `<img class="ds-bildchen" src="${esc(t.src)}" alt="">` : ""}<button class="knopf" data-a="bildwahl">Bild wählen</button></div>`));
+  else if (t.art === "form") art = feld("Form", seg("form", [["rechteck", "Rechteck"], ["kreis", "Kreis"], ["linie", "Linie"], ["pfeil", "Pfeil"]], t.form))
+    + feld("Strich", seg("strich", [["voll", "Voll"], ["gestrichelt", "Gestrichelt"]], t.strich)) + schalter("flaeche", "Fläche im Farbton", t.flaeche);
+  else if (t.art === "symbol") art = feld("Symbol", `<input type="search" class="ds-symsuche" placeholder="Symbol suchen"><div class="ds-symbole" data-e="name">${Object.entries(AB.SYM).map(([k, v]) => `<button data-v="${k}" class="${t.name === k ? "an" : ""}" data-such="${esc((v[0] + " " + (v[3] || "")).toLowerCase())}" data-tip="${esc(v[0])}"><svg viewBox="0 0 ${v[2] || 24} ${v[2] || 24}"><path d="${v[1]}"/></svg></button>`).join("")}</div>`);
+  else if (t.art === "antwort") art = feld("Lösung aus Spalte", auswahlFeld("sp", [["", "–"], ...spaltenVon("text", "zahl")], t.sp))
+    + feld("Stil", seg("stil", [["linie", "Linie"], ["kasten", "Kasten"], ["kaestchen", "Kästchen"], ["lineatur", "Lineatur"]], t.stil));
+  else if (t.art === "ankreuz") { const rf = spaltenVon("rf"); art = feld("Richtig, wenn angekreuzt", rf.length ? auswahlFeld("sp", [["", "–"], ...rf], t.sp) : `<button class="knopf" data-a="rfNeu">Spalte „Stimmt“ anlegen</button>`); }
+  else if (t.art === "auswahl") { const tx = spaltenVon("text", "zahl"); art = feld("Richtig", auswahlFeld("richtig", [["", "–"], ...tx], t.richtig))
+    + feld("Falsch", tx.filter(([k]) => k !== t.richtig).length ? seg("falsch", tx.filter(([k]) => k !== t.richtig), t.falsch, true) : `<span class="ds-leise">Weitere Textspalten anlegen</span>`)
+    + feld("Anordnung", seg("anordnung", [["neben", "Nebeneinander"], ["unter", "Untereinander"]], t.anordnung)); }
+  else if (t.art === "zeichnen") art = schalter("rahmen", "Rahmen", t.rahmen !== false);
+  return `<h3>${ARTNAME[t.art]}<span class="ds-h3-knoepfe"><button class="ab-ik" data-a="vorne" data-tip="Nach vorne">${svgP("M12 19V5M6 11l6-6 6 6")}</button><button class="ab-ik" data-a="hinten" data-tip="Nach hinten">${svgP("M12 5v14M6 13l6 6 6-6")}</button><button class="ab-ik" data-a="weg" data-tip="Löschen (Entf)">${svgP("M4 7h16M10 11v6M14 11v6M5 7l1 13h12l1-13M9 7V4h6v3")}</button></span></h3>${art}${lage}`;
+}
+const AUSRICHTEN = [["l", "Links", "M4 4v16M8 7h10M8 13h6M8 17h12"], ["mh", "Mitte", "M12 4v16M6 7h12M8 12h8M5 17h14"], ["r", "Rechts", "M20 4v16M6 7h10M10 13h6M4 17h12"],
+  ["o", "Oben", "M4 4h16M7 8v10M13 8v6M17 8v12"], ["mv", "Mitte", "M4 12h16M7 6v12M12 8v8M17 5v14"], ["u", "Unten", "M4 20h16M7 6v10M13 10v6M17 4v12"]];
 function eigZeichnen() {
   const box = $(".ds-eig-inhalt", wurzel), ts = gewaehlt();
-  if (!ts.length) {
-    box.innerHTML = `<h3>Karte</h3><div class="ds-reihe">${zahlFeld("karte.w", "Breite", W(), { min: 10, max: 186 })}${zahlFeld("karte.h", "Höhe", H(), { min: 6, max: 260 })}</div>`;
-  } else if (ts.length === 1) {
-    const t = ts[0];
-    box.innerHTML = `<h3>${ARTNAME[t.art]}</h3><div class="ds-reihe">${zahlFeld("x", "X", t.x)}${zahlFeld("y", "Y", t.y)}</div><div class="ds-reihe">${zahlFeld("w", "Breite", t.w, { min: 1 })}${zahlFeld("h", "Höhe", t.h)}</div>`;
-  } else box.innerHTML = `<h3>${ts.length} Teile</h3>`;
+  box.innerHTML = !ts.length ? karteFelder() : ts.length === 1 ? teilFelder(ts[0])
+    : `<h3>${ts.length} Teile<span class="ds-h3-knoepfe"><button class="ab-ik" data-a="weg" data-tip="Löschen (Entf)">${svgP("M4 7h16M10 11v6M14 11v6M5 7l1 13h12l1-13M9 7V4h6v3")}</button></span></h3>${feld("Ausrichten", `<div class="ds-ausrichten">${AUSRICHTEN.map(([k, n, d]) => `<button class="ab-ik" data-a="al-${k}" data-tip="${n}">${svgP(d)}</button>`).join("")}</div>`)}`;
+  wurzel.classList.toggle("einmal", F.wdh === "einmal");
+}
+/* Wert setzen: Karte, Format oder gewähltes Teil */
+function setze(k, v) {
+  if (k.startsWith("karte.")) { F.karte[k.slice(6)] = v; return; }
+  if (k === "anw" || k === "wdh") { F[k] = v; return; }
+  const t = gewaehlt()[0]; if (!t) return;
+  if (v === "" && ["sp", "richtig"].includes(k)) delete t[k]; else t[k] = v;
+  if (k === "richtig") t.falsch = (t.falsch || []).filter(x => x !== v);
+}
+let txSel = [0, 0];
+function textEinsetzen(fn) {
+  const t = gewaehlt()[0]; if (!t || t.art !== "text") return;
+  const [a, b] = txSel, alt = String(t.text || ""), neu = fn(alt.slice(0, a), alt.slice(a, b), alt.slice(b));
+  if (neu == null) return;
+  merken(); t.text = neu.text; nurAnsicht(); eigZeichnen();
+  const ta = $('textarea[data-e="text"]', wurzel); if (ta) { ta.focus(); ta.setSelectionRange(neu.pos, neu.pos); txSel = [neu.pos, neu.pos]; }
+}
+function spaltenWahl(knopf) {
+  $(".ds-spaltenwahl")?.remove();
+  if (!F.spalten.length) return;
+  const r = knopf.getBoundingClientRect(), pop = document.createElement("div");
+  pop.className = "ds-spaltenwahl"; pop.style.left = r.left + "px"; pop.style.top = r.bottom + 4 + "px";
+  pop.innerHTML = F.spalten.filter(s0 => s0.art !== "bild").map(s0 => `<button data-l="${esc(s0.l)}">${esc(s0.l)}</button>`).join("");
+  document.body.appendChild(pop);
+  const zu = e => { if (!pop.contains(e.target) && e.target !== knopf) { pop.remove(); document.removeEventListener("pointerdown", zu, true); } };
+  setTimeout(() => document.addEventListener("pointerdown", zu, true));
+  pop.onclick = e => { const b = e.target.closest("[data-l]"); if (!b) return; pop.remove(); document.removeEventListener("pointerdown", zu, true);
+    textEinsetzen((v, m, h) => ({ text: v + "[" + b.dataset.l + "]" + h, pos: v.length + b.dataset.l.length + 2 })); };
+}
+function ausrichten(k) {
+  const ts = gewaehlt(); if (ts.length < 2) return;
+  merken();
+  const minX = Math.min(...ts.map(t => t.x)), maxX = Math.max(...ts.map(t => t.x + t.w)), minY = Math.min(...ts.map(t => t.y)), maxY = Math.max(...ts.map(t => t.y + t.h));
+  for (const t of ts) {
+    if (k === "l") t.x = minX; else if (k === "r") t.x = r1(maxX - t.w); else if (k === "mh") t.x = r1((minX + maxX) / 2 - t.w / 2);
+    else if (k === "o") t.y = minY; else if (k === "u") t.y = r1(maxY - t.h); else if (k === "mv") t.y = r1((minY + maxY) / 2 - t.h / 2);
+  }
+  nurAnsicht();
+}
+function vorschlaege(inp) {
+  const box = inp.parentElement.querySelector(".ds-vorschlaege"), q = inp.value.trim().toLowerCase();
+  const alle = AB.bekannteSaetze?.() || [];
+  const treffer = q.length < 3 ? [] : alle.filter(x => x.toLowerCase().includes(q) && x !== inp.value).slice(0, 8);
+  box.hidden = !treffer.length;
+  box.innerHTML = treffer.map(x => `<button data-satz="${esc(x)}">${esc(x)}</button>`).join("");
 }
 function eigBinden() {
   const box = $(".ds-eig-inhalt", wurzel);
-  box.addEventListener("focusin", e => { if (e.target.matches("[data-e]")) e.target.dataset.alt = "1"; });
+  box.addEventListener("focusin", e => { if (e.target.matches("input[data-e], textarea[data-e]")) e.target.dataset.alt = "1"; });
   box.addEventListener("input", e => {
-    const el = e.target.closest("[data-e]"); if (!el || el.type !== "number") return;
-    const v = parseFloat(el.value); if (!Number.isFinite(v)) return;
+    const el = e.target.closest("[data-e]");
+    if (e.target.matches(".ds-symsuche")) { const q = e.target.value.trim().toLowerCase(); $$(".ds-symbole button", box).forEach(b => b.hidden = q && !b.dataset.such.includes(q)); return; }
+    if (!el || el.matches("select, [type=checkbox]")) return;
+    let v = el.value;
+    if (el.type === "number") { v = parseFloat(v); if (!Number.isFinite(v)) return; v = Math.max(+el.min, Math.min(+el.max, v)); if (["w", "h"].includes(el.dataset.e)) v = Math.max(el.dataset.e === "w" ? 1 : 0, v); }
     if (el.dataset.alt) { merken(); delete el.dataset.alt; }
-    const k = el.dataset.e;
-    if (k.startsWith("karte.")) F.karte[k.slice(6)] = Math.max(+el.min, Math.min(+el.max, v));
-    else { const t = gewaehlt()[0]; if (t) t[k] = Math.max(k === "w" ? 1 : 0, v); }
+    setze(el.dataset.e, v);
+    if (el.dataset.e === "anw") vorschlaege(el);
+    if (el.dataset.e === "text") txSel = [el.selectionStart, el.selectionEnd];
     buehne(); nurAnsicht();
+  });
+  box.addEventListener("change", e => {
+    const el = e.target.closest("select[data-e], input[type=checkbox][data-e]"); if (!el) return;
+    merken(); setze(el.dataset.e, el.type === "checkbox" ? el.checked : el.value); nurAnsicht(); eigZeichnen();
+  });
+  const merkeAuswahl = e => { if (e.target.matches?.('textarea[data-e="text"]')) txSel = [e.target.selectionStart, e.target.selectionEnd]; };
+  for (const ev of ["select", "keyup", "click", "focusout"]) box.addEventListener(ev, merkeAuswahl);
+  box.addEventListener("mousedown", e => { if (e.target.closest("[data-satz]")) e.preventDefault(); });
+  box.addEventListener("click", e => {
+    const vs = e.target.closest("[data-satz]");
+    if (vs) { merken(); F.anw = vs.dataset.satz; eigZeichnen(); return; }
+    const sg = e.target.closest("[data-e] [data-v]");
+    if (sg) {
+      const k = sg.closest("[data-e]").dataset.e, mehr = sg.closest(".mehr");
+      merken();
+      if (mehr) { const t = gewaehlt()[0], l = new Set(t[k] || []); l.has(sg.dataset.v) ? l.delete(sg.dataset.v) : l.add(sg.dataset.v); t[k] = F.spalten.map(s0 => s0.k).filter(x => l.has(x)); }
+      else setze(k, k === "gr" ? +sg.dataset.v : sg.dataset.v);
+      if (k === "wdh") inhaltZeichnen();
+      return alles();
+    }
+    const a = e.target.closest("[data-a]")?.dataset.a; if (!a) return;
+    const t = gewaehlt()[0];
+    if (a === "luecke") textEinsetzen((v, m, h) => m.trim() ? { text: v + "{" + m + "}" + h, pos: v.length + m.length + 2 } : null);
+    else if (a === "spalte") spaltenWahl(e.target.closest("[data-a]"));
+    else if (a === "bildwahl") window.ABEditor?.galerie?.(r => { if (!r?.src || !t) return; merken(); t.src = r.src; alles(); }, true);
+    else if (a === "rfNeu") { merken(); const k = neuerSchluessel(); F.spalten.push({ k, l: "Stimmt", art: "rf" }); if (t) t.sp = k; alles(); inhaltZeichnen(); }
+    else if (a === "weg") loeschen();
+    else if (a === "vorne" || a === "hinten") { if (!t) return; merken(); F.teile = F.teile.filter(x => x !== t); a === "vorne" ? F.teile.push(t) : F.teile.unshift(t); nurAnsicht(); }
+    else if (a.startsWith("al-")) ausrichten(a.slice(3));
+  });
+}
+
+/* ---------- Inhaltsliste (unten): Spalten und Einträge ---------- */
+const ARTEN_SP = [["text", "Text"], ["bild", "Bild"], ["zahl", "Zahl"], ["rf", "Richtig/falsch"]];
+const neuerSchluessel = () => { let n = 1; while (F.spalten.some(s0 => s0.k === "s" + n)) n++; return "s" + n; };
+let listeVorher = null;
+function inhaltZeichnen() {
+  const box = $(".ds-inhalt", wurzel); if (!box) return;
+  box.innerHTML = `<div class="ds-inhalt-kopf"><h3>Inhalte</h3><div class="ds-spalten">${F.spalten.map(s0 => `<div class="ds-spalte"><input type="text" data-sp="${esc(s0.k)}" value="${esc(s0.l)}" aria-label="Spaltenname"><select data-spart="${esc(s0.k)}" aria-label="Art der Spalte">${ARTEN_SP.map(([v, n]) => `<option value="${v}"${s0.art === v ? " selected" : ""}>${n}</option>`).join("")}</select><button data-spweg="${esc(s0.k)}" data-tip="Spalte löschen">×</button></div>`).join("")}<button class="ds-spalte-neu" data-spneu>+ Spalte</button></div></div>
+    <div class="ds-inhalt-liste">${AB.fmtListeHtml(F, F.items, { aktiv: F.items.length ? Math.min(zeile, F.items.length - 1) : -1 })}</div>`;
+  const liste = $("[data-fmtliste]", box);
+  if (!liste) return;
+  const vorher = () => { listeVorher = JSON.stringify(F); };
+  ["pointerdown", "focusin", "paste"].forEach(ev => liste.addEventListener(ev, vorher, true));
+  AB.fmtListeBinden(liste, F, () => ({ liste: F.items, ohne: [] }), struktur => {
+    if (listeVorher) { hist.push(listeVorher); if (hist.length > 100) hist.shift(); zukunft = []; dirty = true; listeVorher = null; }
+    if (struktur) inhaltZeichnen();
+    nurAnsicht();
+  }, { galerie: fertig => window.ABEditor?.galerie?.(fertig, true), zeile: r => { zeile = r; $$("tr[data-r]", liste).forEach(tr => tr.classList.toggle("aktiv", +tr.dataset.r === r)); zeichneKarte(); } });
+}
+function spalteBenutzt(s0) {
+  return F.teile.some(t => (t.art === "text" && String(t.text || "").includes("[" + s0.l + "]")) || t.sp === s0.k || t.richtig === s0.k || (t.falsch || []).includes(s0.k));
+}
+function inhaltBinden() {
+  const box = $(".ds-inhalt", wurzel);
+  box.addEventListener("focusin", e => { if (e.target.matches("[data-sp]")) e.target.dataset.alt = e.target.value; });
+  box.addEventListener("input", e => {
+    const el = e.target.closest("input[data-sp]"); if (!el) return;
+    const s0 = F.spalten.find(x => x.k === el.dataset.sp); if (!s0) return;
+    if (el.dataset.alt != null) { merken(); delete el.dataset.alt; }
+    const alt = "[" + s0.l + "]", neu = "[" + el.value + "]";
+    for (const t of F.teile) if (t.art === "text" && el.value) t.text = String(t.text || "").split(alt).join(neu);
+    if (el.value) s0.l = el.value;
+    $$("th", box)[F.spalten.indexOf(s0)].textContent = el.value;
+    nurAnsicht(); if (gewaehlt().length === 1) eigZeichnen();
+  });
+  box.addEventListener("change", e => {
+    const el = e.target.closest("select[data-spart]"); if (!el) return;
+    const s0 = F.spalten.find(x => x.k === el.dataset.spart); if (!s0) return;
+    merken(); s0.art = el.value; inhaltZeichnen(); alles();
+  });
+  box.addEventListener("click", e => {
+    if (e.target.closest("[data-spneu]")) { merken(); F.spalten.push({ k: neuerSchluessel(), l: "Spalte " + (F.spalten.length + 1), art: "text" }); inhaltZeichnen(); alles(); return; }
+    const w = e.target.closest("[data-spweg]"); if (!w) return;
+    const s0 = F.spalten.find(x => x.k === w.dataset.spweg); if (!s0) return;
+    if (spalteBenutzt(s0) && !confirm(`Die Spalte „${s0.l}“ wird von Teilen der Karte benutzt. Trotzdem löschen?`)) return;
+    merken();
+    for (const t of F.teile) {
+      if (t.art === "text") t.text = String(t.text || "").split("[" + s0.l + "]").join(s0.l);
+      if (t.sp === s0.k) delete t.sp;
+      if (t.richtig === s0.k) delete t.richtig;
+      if (t.falsch) t.falsch = t.falsch.filter(x => x !== s0.k);
+    }
+    F.spalten = F.spalten.filter(x => x !== s0);
+    for (const it of F.items) delete it[s0.k];
+    inhaltZeichnen(); alles();
   });
 }
 
@@ -320,7 +488,8 @@ function oeffnen(fmt) {
   });
   $(".ds-teile", wurzel).addEventListener("pointerdown", leisteStart);
   $(".ds-flaeche", wurzel).addEventListener("pointerdown", zugStart);
-  eigBinden();
+  eigBinden(); inhaltBinden(); inhaltZeichnen();
+  AB.bekannteSaetze?.();
   window.addEventListener("keydown", taste, true);
   groesseRO = new ResizeObserver(() => zoomAnpassen()); groesseRO.observe($(".ds-flaeche", wurzel));
   zoomAnpassen(); alles();

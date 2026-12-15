@@ -75,6 +75,15 @@ AB.uebersetze = (text, code) => {
   return { t: teile.filter(Boolean).join(" "), fam: sp.f, rtl: sp.rtl, voll: teile.every(Boolean) };
 };
 
+/* alle deutschen Sätze, für die es Übersetzungen gibt (Vorschläge für eigene Aufgabenstellungen); lädt die Daten bei Bedarf */
+let SAETZE = null;
+AB.bekannteSaetze = () => {
+  if (!datenDa) { AB.sprachDatenLaden?.(true).catch(() => {}); return []; }
+  if (SAETZE) return SAETZE;
+  const set = new Set();
+  for (const roh of [AB.UEB_ROH, AB.UEB_NEU]) for (const z of String(roh || "").split("\n")) { const t = z.split("|")[0].trim(); if (t && t.length > 3 && !/^Reihenfolge/.test(t) && /[.!?:]$/.test(t)) set.add(t); }
+  return (SAETZE = [...set].sort((a, b) => a.length - b.length || a.localeCompare(b, "de")));
+};
 /* Sprache des Blatts aus dem Zeichen-Kontext */
 AB.blattSprache = c => { const s = c?.doc?.s; return s?.sprache && SP[s.sprache] ? { code: s.sprache, nur: !!(s.spracheNur || s.spracheArt === "nur") } : null; };
 /* beliebigen festen Text setzen – mit Übersetzung je nach Einstellung (darunter klein oder statt des deutschen Texts) */
