@@ -5,6 +5,8 @@ body.zt-aus .zt-ebene{display:none}
 .zt{position:absolute;left:0;top:0;pointer-events:auto;font:14px/1.38 Andika,Nunito,sans-serif;color:#3b3413;-webkit-font-smoothing:antialiased}
 .zt[hidden]{display:none}
 .zt.klein{font-size:12px;line-height:1.32}
+.zt{transition:width .18s ease,height .18s ease}
+.zt.zieht,.zt.zu{transition:none}
 .zt-blatt{position:absolute;inset:0;display:flex;flex-direction:column;padding:9px 11px 8px;background:var(--c);border-radius:2px 2px 2px 10px/2px 2px 2px 3px;box-shadow:0 1px 1px rgba(60,50,10,.12),0 6px 16px -6px rgba(60,50,10,.32);transform:rotate(var(--r));transition:transform .15s,box-shadow .15s}
 .zt.klein .zt-blatt{padding:7px 9px 6px}
 .zt:hover .zt-blatt,.zt.aktiv .zt-blatt{transform:none;border-top-left-radius:0;border-top-right-radius:0}
