@@ -47,3 +47,10 @@ def test_bildschirm_ohne_kerning(pg):
       d.innerHTML = '<svg><text x="0" y="10" font-family="GS">Verbinde</text></svg>'; document.body.append(d);
       const r = getComputedStyle(d.querySelector('text')).fontKerning; d.remove(); return r; }""")
     assert k == "none"
+
+
+def test_bearbeiten_ohne_kerning(pg):
+    k = pg.evaluate("""() => { const m = document.querySelector('#abMitte') || document.body, d = document.createElement('div');
+      d.innerHTML = '<div class="ab-inline-ce" contenteditable="true">Verbinde</div><div><span contenteditable="true">das</span></div>'; m.append(d);
+      const r = [...d.querySelectorAll('[contenteditable]')].map(e => getComputedStyle(e).fontKerning); d.remove(); return r; }""")
+    assert k == ["none", "none"]

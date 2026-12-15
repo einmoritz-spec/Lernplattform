@@ -35,7 +35,7 @@
 .ds-teile .ds-klapp{right:6px}
 .ds-eig .ds-klapp{left:6px}
 .ds.links-zu .ds-teile .ds-klapp svg,.ds.rechts-zu .ds-eig .ds-klapp svg{transform:scaleX(-1)}
-.ds.links-zu .ds-teile-inhalt,.ds.rechts-zu .ds-eig-inhalt{visibility:hidden}
+.ds:not(.handy).links-zu .ds-teile-inhalt,.ds:not(.handy).rechts-zu .ds-eig-inhalt{visibility:hidden}
 .ds.links-zu .ds-teile .ds-klapp,.ds.rechts-zu .ds-eig .ds-klapp{left:3px;right:auto}
 
 /* Teile-Leiste */
@@ -245,6 +245,10 @@ body.ab-dunkel .ds-start-k:not(.leer) .ds-start-bild svg{filter:invert(1) hue-ro
 
 /* ---------- Touch: fingergroße Griffe ---------- */
 .ds.touch .ds-griff{width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:7px}
+.ds.touch .ds-griffe.aussen .ds-griff[data-griff="nw"]{margin:-22px 0 0 -22px}
+.ds.touch .ds-griffe.aussen .ds-griff[data-griff="ne"]{margin:-22px 0 0 0}
+.ds.touch .ds-griffe.aussen .ds-griff[data-griff="se"]{margin:0}
+.ds.touch .ds-griffe.aussen .ds-griff[data-griff="sw"]{margin:0 0 0 -22px}
 .ds.touch .ds-kgriff{width:24px;height:24px;margin:-12px 0 0 -12px}
 .ds.touch .ds-teil,.ds.touch .ds-flaeche{touch-action:none}
 
@@ -287,6 +291,6 @@ body.ab-dunkel .ds-start-k:not(.leer) .ds-start-bild svg{filter:invert(1) hue-ro
 .ds.handy .ds-vs-kopf{flex-wrap:wrap;gap:8px;padding:10px 12px}
 .ds.handy .ds-vs-blatt{padding:12px}
 .ds.handy .ds-ablage{left:8px;right:8px!important;width:auto}
-.ds.handy .ds-uebernahme{left:8px;right:8px!important;width:auto}
+.ds.handy .ds-uebernahme{left:8px;right:8px!important;width:auto;top:8px;bottom:auto!important;max-height:min(520px,calc(100dvh - 16px))!important}
 .ds.handy .ds-meldung{bottom:72px}
 @media (max-width:900px){.ds-start-raster{grid-template-columns:repeat(2,minmax(0,1fr))}}
