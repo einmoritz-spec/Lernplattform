@@ -43,6 +43,7 @@ Wörter mit dem gleichen **Stamm** gehören zu einer **Familie**: fahren, Fahrer
 Vorsilben wie **ver-** oder **ab-** und Nachsilben wie **-ung** oder **-lich** bauen neue Wörter.
 
 ## Bilder
+![Das Haus der Wörter: Wortbildung (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-woerter.webp)
 ![Wörter aus Wortbausteinen (Duden Grundschulgrammatik)](deutsch/duden/gsg/wortbildung.webp)
 ![Wortfamilie fahren](deutsch/wortfamilie.svg)
 

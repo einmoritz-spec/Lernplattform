@@ -46,6 +46,7 @@ Präpositionen lassen sich gut handelnd einführen (Gegenstand *auf, unter, nebe
 **Bindewörter** verbinden Sätze: **und**, **weil**, **dass**.
 
 ## Bilder
+![Das Haus der Wortarten (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-wortarten.webp)
 ![Präpositionen: mit, auf, über, zwischen … (Duden Grundschulgrammatik)](deutsch/duden/gsg/praepositionen-zirkus.webp)
 ![Adverbien: hinauf, hinunter, links, rechts, rückwärts (Duden Grundschulgrammatik)](deutsch/duden/gsg/adverbien-zimmer.webp)
 

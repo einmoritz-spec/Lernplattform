@@ -39,6 +39,8 @@ Satzgrenzen erkennen ist Voraussetzung für das Lesen und das Setzen der Satzsch
 Fragen mit **W** am Anfang: **W**er? **W**as? **W**o? **W**ann? **W**arum?
 
 ## Bilder
+![Das Haus der Sätze (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-saetze.webp)
+![Satzarten erklärt (Duden Grundschulgrammatik) {ganz}](deutsch/duden/gsg/haus-der-saetze-erklaert.webp)
 ![Satzarten](deutsch/satzarten.svg)
 
 ## Aufgaben
