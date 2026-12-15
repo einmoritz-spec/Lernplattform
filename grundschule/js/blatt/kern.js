@@ -809,7 +809,7 @@ function buchstabenTabelle(c, n, o) {
 /* ---------- Baustein-Register ---------- */
 const B = {};
 const KAT = [
-  ["text", "Text und Gestaltung"], ["schreiben", "Schreiben"], ["mathe", "Mathematik"], ["deutsch", "Deutsch"], ["sache", "Sachunterricht"],
+  ["text", "Text und Gestaltung"], ["mathe", "Mathematik"], ["deutsch", "Deutsch"], ["sache", "Sachunterricht"],
   ["quiz", "Rätsel und Quiz"], ["bewertung", "Bewertung und Checklisten"], ["material", "Klasse und Schulalltag"], ["portal", "Aus dem Portal"],
 ];
 /* Anzahl-Felder: Bausteine mit einer Aufgabenliste (items) sind nicht auf wenige Aufgaben begrenzt.

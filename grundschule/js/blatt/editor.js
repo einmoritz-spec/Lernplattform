@@ -1259,7 +1259,6 @@ const SACHE_FACH = "sachunterricht";
 const RAIL = {
   eigene: ["Eigene", "Meine Bausteine", "M7 3h10v18l-5-4-5 4z"],
   text: ["Gestalten", null, "M4 6h16M4 12h11M4 18h14"],
-  schreiben: ["Schreiben", null, "M4 20h4L19 9l-4-4L4 16zM14 6l4 4"],
   mathe: ["Mathe", null, "M4 7h6M7 4v6M14 7h6M4.8 14.8l4.4 4.4M9.2 14.8l-4.4 4.4M14 15h6M14 19h6"],
   deutsch: ["Deutsch", null, "M3 19L8.5 5h1L15 19M5.3 14h7.4M17 19v-6.5a2.3 2.3 0 0 1 4.5 0V19M17 16h4.5"],
   sache: ["SU", null, "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3.5 9h17M3.5 15h17M12 3c3.2 3.5 3.2 14.5 0 18M12 3c-3.2 3.5-3.2 14.5 0 18"],

@@ -103,7 +103,7 @@ AB.loesAufLinien = loesAufLinien;
 
 /* ---------- Schreiblinien / Abschreiben / Nachspuren ---------- */
 baustein("linien", {
-  name: "Schreiblinien", kat: "schreiben", ic: "M3 7h18M3 12h18M3 17h18",
+  name: "Schreiblinien", kat: "text", ic: "M3 7h18M3 12h18M3 17h18",
   neu: () => ({ z: 4, lin: "", modus: "leer", text: "" }),
   anw: "",
   f: [LIN(), { t: "zahl", k: "z", l: "Zeilen", min: 1, max: 40 },
