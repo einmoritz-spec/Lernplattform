@@ -120,6 +120,18 @@ Aus `mmg`: kurze, gemischte Aufgaben in drei Schwierigkeitsstufen – genau das,
 - [ ] Zuordnungstabelle Seite → Bausteine beim Sichten erstellen und hier unten anhängen (Spalten: S. · Aufgabe · Baustein/Modus · Thema · „entfällt, weil …“). Lösungen mit ssf 70–77 vergleichen.
 - [ ] Nachschlage-Übungen (ssf 46–58) laufen über den ausgebauten Baustein `woerterbuch` (5.3) – bei gewähltem Duden-Wörterbuch mit echten Seitenzahlen.
 
+## 7a. Alles als Baustein nutzbar (Moritz, 15.12.2026: „wichtig, dass ich alles gut als Bausteine nutzen kann“)
+
+Maßstab: Was in den Büchern steht und auf einem Arbeitsblatt Sinn ergibt, muss im Editor als echter Baustein ankommen – mit allen Tool-Regeln (direkt bearbeitbar, eigene Inhalte, Lösung automatisch, „Erstes als Beispiel ausfüllen“, Lesehilfe, Übersetzung, Word/PDF, dunkler Modus, Schmalziehen). Nichts nur als Bild oder nur im Portal, wenn es auch eine Aufgabe sein kann.
+
+- [ ] **Sprachmaterial der Grammatik als Inhalte:** Die Beispielsätze und -wörter aus `gsg` (je Kapitel) werden auswählbare Inhaltssätze in den vorhandenen Bausteinen – Satzglieder bestimmen/umstellen, Zeitformen umsetzen, Wortarten markieren, Fälle, Steigerung, Pronomen ersetzen, Satzarten, Haupt-/Nebensatz verbinden. Auswahl im Baustein: „Sätze: Zufall · Duden Grammatik: <Kapitel> · eigene“. Lösung kommt aus dem Baustein, mit dem Buch gegengeprüft.
+- [ ] **Szenenbilder als Bildaufgaben:** Bilder mit beschrifteten Dingen (z. B. Wartezimmer mit Nomen, gsg 10) als Bildsätze für „Bild und Wort“/Beschriften (Wörter mit Artikel aus dem Buch) und als Schreibanlass (`bild` + `linien`); Bildergeschichten-Bilder für `bildergeschichte`.
+- [ ] **Originalseiten zusätzlich:** Weil die Originale im Repo liegen (E1), gibt es jede Übungsseite aus `ssf` und jede Runde aus `mmg` auch als Originalseite (Umschalter „Einzeln | Ganze Seiten“ im Pop-up, wie bei den Textaufgaben). Die nachgebauten Bausteine bleiben der Standard.
+- [ ] **Jede Kartei-Aufgabe aus `mmg` einzeln:** in der Grammatik-Runde frei auswählbar und – wo sie genau einem vorhandenen Format entspricht – zusätzlich als dieses Format einfügbar (gleiche Daten, kein Doppelbau).
+- [ ] **Wörterbuch-Daten überall, wo Wörter gebraucht werden:** Nachschlagen für eigene Wörter (5.3) in allen Deutsch-Bausteinen mit Wortlisten, nicht nur in den genannten.
+- [ ] **Abschluss-Abgleich Baustein für Baustein:** Tabelle je Buch mit jedem Kapitel bzw. jeder Übung → welcher Baustein/Modus/Inhaltssatz, oder „nur Portal, weil …“ bzw. „entfällt, weil …“. Diese Liste bekommt Moritz zur Prüfung; was dort ohne guten Grund „nur Portal“ ist, wird nachgebaut.
+- [ ] Dabei gilt weiter: keine schwachen Aufgaben erzwingen, die Bausteinliste wächst nur um „Grammatik-Runde“; alles andere steckt in Modi, Inhaltssätzen und den Sammlungen der Bereiche.
+
 ## 8. Damit es übersichtlich bleibt
 
 - Bausteinliste Deutsch: **+1 Zeile** (Grammatik-Runde). Sammlungen wachsen innen: *Sprache untersuchen* bekommt Gruppen „Regeln“, „Rätsel“ und mehr „Merkblätter“; *Rechtschreiben* bekommt die Strategie-Chips und „Üben und Kontrollieren“.
