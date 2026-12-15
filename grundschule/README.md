@@ -94,6 +94,10 @@ Werken: `reihe` (Arbeitsschritte ordnen), `massstab`, `stromkreis`, `riemen`, `r
 
 Die Illustrationen werden mit `python3 tools/bilder.py` erzeugt (benötigt `fonttools` und `brotli`).
 
+## Unterricht gestalten
+
+Unterleiste **Klassenleben · Didaktik**. Klassenleben: Kategorien für Rituale, Spiele, Stundeneinstiege usw. in `daten/klassenleben.json` (noch ohne Einträge), Kartenbilder mit `python3 tools/bilder_gestalten.py` → `bilder/gestalten/`. Didaktik: Zeitschriftenbeiträge nach den Schlüsseln `didaktik:…` in vier Gruppen (`ZS_DIDAKTIK_GRUPPEN` in `js/app.js`). Plan für alle weiteren Etappen: `plan/UNTERRICHT_GESTALTEN_PLAN.md`.
+
 ## Arbeitsblatt-Editor
 
 Unter `js/blatt/`: `kern.js` (Textsatz, Lineaturen, Symbole), `layout.js` (Spalten, Nummern, Seitenumbruch), `bausteine-basis.js`, `bausteine-mathe.js`, `bausteine-deutsch.js`, `vorlagen.js`, `editor.js`, `export.js` (PDF über jsPDF + svg2pdf, Word über docx), `speicher.js` (IndexedDB, immer geladen). Bibliotheken in `../gemeinsam/lib/`. Plan: `plan/ARBEITSBLATT_PLAN.md`.

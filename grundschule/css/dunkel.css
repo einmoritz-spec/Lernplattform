@@ -129,3 +129,6 @@ html.gs-dunkel body.ab-dunkel .ab-rail button.an,html.gs-dunkel body.ab-dunkel .
 .ab-start-knopf.haupt{box-shadow:0 6px 16px color-mix(in srgb,var(--akzent) 30%,transparent)}
 .ab-start-knopf.haupt:hover{background:color-mix(in srgb,var(--akzent) 88%,#000)}
 .blatt-chip:hover{background:color-mix(in srgb,var(--akzent) 18%,var(--karte))}
+html.gs-dunkel .kl-karte .bild img,html.gs-dunkel .kl-kopf img{filter:brightness(.82) saturate(.95)}
+html.gs-dunkel .kl-karte,html.gs-dunkel .kl-karte:hover{box-shadow:0 10px 32px rgba(0,0,0,.35)}
+html.gs-dunkel .kl-karte h2,html.gs-dunkel .kl-kopf h1{filter:brightness(1.35)}

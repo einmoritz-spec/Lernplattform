@@ -979,3 +979,29 @@ h4 .quelle+.quelle{margin-left:5px}
 h4 .quelle[data-tip]::after{left:0;transform:none}
 .quellen-oben .quelle[data-tip]::after{left:auto;right:0;transform:none}
 .beleg-hl{background:color-mix(in srgb,var(--akzent) 13%,transparent);border-radius:6px;box-shadow:0 0 0 4px color-mix(in srgb,var(--akzent) 13%,transparent);transition:background .15s}
+/* Unterricht gestalten → Klassenleben */
+.kl-raster{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+@media (max-width:1180px){.kl-raster{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:860px){.kl-raster{grid-template-columns:repeat(2,1fr)}}
+.kl-karte{display:block;text-decoration:none;color:inherit;background:var(--karte);border-radius:18px;overflow:hidden;box-shadow:0 8px 28px rgba(30,38,51,.10);transition:transform .2s,box-shadow .2s}
+.kl-karte:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(30,38,51,.16)}
+.kl-karte .bild{aspect-ratio:600/390;overflow:hidden}
+.kl-karte .bild img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.kl-karte:hover .bild img{transform:scale(1.04)}
+.kl-karte .unten{padding:14px 18px 16px}
+.kl-karte h2{margin:0;font-size:18px;font-weight:800;color:var(--kl)}
+.kl-karte .unten span{display:block;margin-top:4px;font-size:12.5px;color:var(--hell);font-weight:600;line-height:1.35}
+.kl-kopf{display:flex;align-items:center;gap:22px;margin-bottom:26px}
+.kl-kopf img{width:200px;aspect-ratio:600/390;object-fit:cover;border-radius:14px;box-shadow:0 6px 20px rgba(30,38,51,.10);flex:none}
+.kl-kopf h1{margin:0;font-size:32px;font-weight:800;color:var(--kl);letter-spacing:-.01em}
+.kl-unterraster{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.kl-unter h3{margin:0 0 8px;font-size:17px;font-weight:800}
+.kl-unter.voll{grid-column:1/-1}
+.kl-unter.leer{display:flex;align-items:center;min-height:74px;padding:14px 18px;border:1.5px dashed var(--linie);border-radius:14px;border-left:4px solid color-mix(in srgb,var(--kl) 45%,transparent)}
+.kl-unter.leer h3{margin:0;color:var(--grau);font-size:15.5px}
+@media (max-width:700px){.kl-kopf{gap:14px}.kl-kopf img{width:120px;border-radius:10px}.kl-kopf h1{font-size:24px}.kl-raster{gap:14px}}
+@media (max-width:520px){.kl-raster{grid-template-columns:repeat(2,1fr);gap:12px}.kl-karte{border-radius:14px}.kl-karte .unten{padding:10px 12px 12px}.kl-karte h2{font-size:14.5px;line-height:1.25}.kl-karte .unten span{display:none}.kl-unterraster{grid-template-columns:repeat(2,1fr);gap:10px}.kl-unter.leer{min-height:58px;padding:10px 14px}.kl-unter.leer h3{font-size:14px}}
+.gs-raster.did-raster{grid-template-columns:repeat(6,1fr)}
+@media (max-width:1280px){.gs-raster.did-raster{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.gs-raster.did-raster{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:440px){.gs-raster.did-raster{grid-template-columns:1fr}}
