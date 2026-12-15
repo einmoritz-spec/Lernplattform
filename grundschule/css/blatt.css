@@ -1127,6 +1127,10 @@ html:has(body.ab-modus),body.ab-modus{overflow:clip}
 .ab-bbk b{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
 /* Vergrößern: eigene Figur auf Gitterpunkten zeichnen */
 .ab-fig-ed{position:relative;margin:6px 0 4px}
+.ab-fig-ed.brett{margin:16px 12px 14px}
+.ab-fig-ed.brett::before{content:"";position:absolute;inset:-12px;border-radius:8px;background:#f7f4ee;border:1px solid #d9ccb2}
+.ab-fig-ed.brett .ab-fig-pkt:not(.an):not(.start)::after{background:#5b4a33}
+.ab-fig-ed.brett .ab-fig-pkt:not(.an):not(.start):hover::after{background:var(--akzent)}
 .ab-fig-ed svg{position:absolute;inset:0;overflow:visible}
 .ab-fig-pkt{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;padding:0;background:transparent;cursor:pointer}
 .ab-fig-pkt::after{content:"";position:absolute;inset:5px;border-radius:50%;background:#9fb0c3}
