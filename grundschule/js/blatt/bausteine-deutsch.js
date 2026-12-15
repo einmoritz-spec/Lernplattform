@@ -322,13 +322,17 @@ baustein("buchstabensalat", {
 /* Satz mit „|“: Satzglieder als Blöcke (die schüler der 3b | besuchen | heute | den zoo) – Lösung mit großem Anfang und Punkt */
 const satzTeile = s => s.includes("|") ? s.replace(/[.!?]\s*$/, "").split("|").map(t => t.trim()).filter(Boolean) : s.split(/\s+/);
 const satzLoes = s => { if (!s.includes("|")) return s; const z = (s.match(/[.!?]\s*$/) || ["."])[0].trim(), t = satzTeile(s).join(" "); return t.charAt(0).toUpperCase() + t.slice(1) + z; };
+/* Duden Grundschulgrammatik: Sätze des gewählten Kapitels als Text (je Zeile einer) – mit Herkunftszeile */
+function satzBuch(d) { const gsg = AB.gsgIst(d.gsg) ? AB.gsgWahl("sb", d.gsg, d.n || 4) : null; AB.gsgHerkunft(d, gsg); if (gsg) d.saetze = gsg.items.map(e => e[0]).join("\n"); }
 function satzGen(d) { d.mix = String(d.saetze || "").split("\n").map(s => s.trim()).filter(Boolean).map(s => { const w = satzTeile(s); let m = w; for (let i = 0; i < 20 && m.join(" ") === w.join(" ") && w.length > 1; i++) m = mischen(w); return m; }); }
 baustein("satzbau", {
   name: "Sätze ordnen", kat: "deutsch", such: "satzbau wörter ordnen satz", ic: "M3 6h5v4H3zM10 6h4v4h-4zM16 6h5v4h-5zM3 16h18",
   neu: () => ({ anw: "Ordne die Wörter zu einem Satz.", saetze: "Der Hund spielt im Garten.\nIm Herbst fallen die Blätter.\nWir lesen ein spannendes Buch.", lin: "", plus: 0 }),
   anw: "Ordne die Wörter zu einem Satz.",
-  f: [{ t: "lang", k: "saetze", l: "Sätze (je Zeile einer; Satzglieder als Blöcke mit | trennen)", zeilen: 5, gen: true }, { t: "lin", k: "lin", l: "Lineatur" }, { t: "zahl", k: "plus", l: "Zusätzliche Zeilen je Satz", min: 0, max: 6 }, { t: "wuerfel" }],
-  gen: satzGen,
+  f: [{ t: "wahl", k: "gsg", l: "Sätze", std: "", get o() { return [["", "Eigene Sätze"], ...AB.gsgOptionen("sb")]; }, gen: true, wenn: () => AB.gsgOptionen("sb").length > 0 },
+    { t: "lang", k: "saetze", l: "Sätze (je Zeile einer; Satzglieder als Blöcke mit | trennen)", zeilen: 5, gen: true, wenn: d => !AB.gsgIst(d.gsg) }, { t: "zahl", k: "n", l: "Anzahl Sätze", min: 1, max: 8, gen: true, wenn: d => AB.gsgIst(d.gsg) },
+    { t: "lin", k: "lin", l: "Lineatur" }, { t: "zahl", k: "plus", l: "Zusätzliche Zeilen je Satz", min: 0, max: 6 }, { t: "wuerfel" }],
+  gen: d => { satzBuch(d); satzGen(d); },
   render(d, c) {
     const ss = String(d.saetze || "").split("\n").map(s => s.trim()).filter(Boolean);
     if (!d.mix || d.mix.length !== ss.length) satzGen(d);

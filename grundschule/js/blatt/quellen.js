@@ -103,7 +103,9 @@ AB.quelle({ id: "gsg", cover: "Grund­schul­gram­matik", fach: "deutsch", farb
   text: "Nachschlage-Grammatik für Kinder ab Klasse 2: Wortarten, Wortbildung und Satzbildung mit Bildern und Beispielgeschichten. Daraus stammen die Merkkästen der Deutsch-Bausteine, die Regeln und Fachbegriffe in den Sammlungen, die Sachinfo und Bilder der Themenseiten zur Grammatik.",
   regeln: true, blaetter: () => (AB.BWGS || []).filter(x => x.q === "gsg"), samml: g => "ab:deutsch/" + g.split(" · ")[0],
   inhalt: [{ name: "Sachinfo und Bilder im Portal", grund: "Themenseiten Nomen, Verben, Adjektive, Pronomen, Kleine Wortarten, Wortfamilien, Satzglieder, Satzarten, Satzgefüge" },
-    { name: "Fachbegriffe", grund: "Merkblätter und Übungen; Nachschlagen im Menü" }] });
+    { name: "Fachbegriffe", grund: "Merkblätter und Übungen; Nachschlagen im Menü" },
+    { name: "Beispielsätze und -wörter der Kapitel", grund: "Auswahl „Duden Grammatik: …“ in den Bausteinen Satzglieder, Wortarten, Zeitformen, Nomen, Adjektive steigern, Verben konjugieren, Sätze ordnen, Satzarten und Satzzeichen" }] });
+
 
 AB.quelle({ id: "gwb", cover: "Grund­schul­wörter­buch", fach: "deutsch", farbe: "#c0392b", kurz: "Das Grundschulwörterbuch", titel: "Das Grundschulwörterbuch",
   autoren: "", verlag: "Duden", jahr: "2012", pdf: "literatur/duden/gwb.pdf",
