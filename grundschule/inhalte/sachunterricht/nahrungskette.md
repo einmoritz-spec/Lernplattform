@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Wer frisst wen? Nahrungsbeziehungen, Gleichgewicht in der Natur und Schutz bedrohter Arten.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb5, pr-nawi-dah3
 bild: sachunterricht/nahrungskette.svg
-buch: lkb 132–133
+buch: lkb 132–133 | wrb 96–97, 130–131
 schlagworte: Nahrungskette, Nahrungsnetz, Produzent, Pflanzenfresser, Fleischfresser, Allesfresser, Räuber, Beute, Gleichgewicht, Artenschutz, Rote Liste, Biodiversität, Wolf, Luchs
 ---
 ## Sachinfo
@@ -63,14 +63,19 @@ Am Anfang steht immer eine **Pflanze**.
 - ★★★ Recherchiere: Welches Tier wurde in deinem Bundesland wieder angesiedelt? => z. B. der Luchs im Harz (seit 2000); der Wolf ist von selbst zurückgekehrt
 
 ## Unterrichtsideen
-- **Nahrungsnetz-Spiel mit Wollknäuel:** Kinder sind Pflanzen und Tiere, verbinden sich mit Wollfäden.
-- **Rote-Liste-Plakat zu Tieren der Region:** Gefährdete Arten recherchieren.
-- **Nahrungskettenkarten:** Eigene Ketten legen und erklären.
-- **Wer frisst was im Teich/Wald/Wiese?** Lebensraumspezifische Netze.
-- **Spurensuche und Gewölle:** Eulengewölle zerlegen (Fachhandel) und Beutetiere bestimmen.
-- **Artenschutz-Projekt:** Nistkästen, Blühstreifen, Laubhaufen.
-- **Gleichgewichts-Simulation:** Mit Bohnen und Würfeln Räuber-Beute-Zahlen spielen.
-- **Tierporträts:** Steckbrief mit Nahrung und Fressfeinden.
+### Aus dem Waldrandbuch [[wrb 96–97, 130–131]]
+- **Schnecken schmecken Igeln:** Unter einem weißen Tuch liegen eine Pflanze, eine Schnecke und ein Uhu (Fingerpuppen). Die Kinder legen mit der Pflanze und den Tieren eine Nahrungskette: Am Anfang steht die Pflanze, diese wird von der Schnecke gefressen, die Schnecke dient dem Igel als Nahrung, der Uhu ernährt sich u. a. von Igeln. Danach Bewegungsspiel »Stachelkugel gegen Feinde«: Ruft der Uhu »Huhu«, gehen alle Kinder in die Hocke und kauern sich zusammen.
+- **Grünspecht und Ameise:** Die Nahrungsbeziehung Ameise – Grünspecht – Uhu besprechen und mit Spieltieren auf dem Tuch nachlegen. Die Lieblingsspeise des Grünspechts sind Ameisen, Ameiseneier, Ameisenlarven und die Puppen der Ameisen. Danach Fangspiel: Ein Kind ist der Grünspecht, die anderen sind Ameisen; eine gefangene Ameise verwandelt sich in einen Grünspecht.
+
+### Weitere Ideen
+- **Nahrungsnetz-Spiel mit Wollknäuel:** Kinder sind Pflanzen und Tiere, verbinden sich mit Wollfäden. [[ohne Beleg]]
+- **Rote-Liste-Plakat zu Tieren der Region:** Gefährdete Arten recherchieren. [[ohne Beleg]]
+- **Nahrungskettenkarten:** Eigene Ketten legen und erklären. [[ohne Beleg]]
+- **Wer frisst was im Teich/Wald/Wiese?** Lebensraumspezifische Netze. [[ohne Beleg]]
+- **Spurensuche und Gewölle:** Eulengewölle zerlegen (Fachhandel) und Beutetiere bestimmen. [[ohne Beleg]]
+- **Artenschutz-Projekt:** Nistkästen, Blühstreifen, Laubhaufen. [[ohne Beleg]]
+- **Gleichgewichts-Simulation:** Mit Bohnen und Würfeln Räuber-Beute-Zahlen spielen. [[ohne Beleg]]
+- **Tierporträts:** Steckbrief mit Nahrung und Fressfeinden. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Räuber-Beute-Spiel (Fangspiel):** Rollen wechseln, Kinder werden zu „Beutetieren“.
