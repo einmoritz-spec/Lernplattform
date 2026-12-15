@@ -49,7 +49,7 @@ const KASTEN = {
   strich: { name: "Gestrichelt", farbe: FARBE.grau, fill: "none", strich: "1.6 1.2" },
 };
 baustein("kasten", {
-  name: "Merkkasten", kat: "text", ic: "M4 5h16v14H4zM8 9h8M8 13h6",
+  name: "Merkkasten", kat: "text", ic: "M4 4h16v16H4zM12 8v5.5M12 16.5v.01",
   neu: () => ({ titel: "Merke", text: "Nomen schreibt man **groß**.", stil: "merk", align: "links" }),
   f: [{ t: "text", k: "titel", l: "Titel" }, { t: "lang", k: "text", l: "Text", rich: true, zeilen: 5 },
     { t: "wahl", k: "stil", l: "Stil", o: Object.entries(KASTEN).map(([k, v]) => [k, v.name]) }, AUSRICHT],
@@ -73,7 +73,7 @@ baustein("kasten", {
 
 /* ---------- Aufgabe (frei oder aus dem Portal) ---------- */
 baustein("aufgabe", {
-  name: "Aufgabe", kat: "text", ic: "M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1",
+  name: "Aufgabe", kat: "text", ic: "M3 7.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0M11 6h10M11 10h7M3 15h18M3 19h13",
   neu: () => ({ anw: "Schreibe die Aufgabe hier hin.", loesung: "", niveau: 0, z: 2, lin: "" }),
   anw: "",
   anwLang: true,
@@ -230,7 +230,7 @@ baustein("tabelle", {
 
 /* ---------- Linie / Schneidelinie ---------- */
 baustein("linie", {
-  name: "Trennlinie", kat: "text", ic: "M3 12h18",
+  name: "Trennlinie", kat: "text", ic: "M3 12h6M15 12h6M12 9.5l2.5 2.5-2.5 2.5-2.5-2.5z",
   neu: () => ({ art: "linie" }),
   f: [{ t: "wahl", k: "art", l: "Art", o: [["linie", "Linie"], ["strich", "Gestrichelt"], ["schere", "Schneiden"], ["punkte", "Punkte"]] }],
   render(d, c) {
@@ -245,7 +245,7 @@ baustein("linie", {
 
 /* ---------- Abstand / Seitenumbruch ---------- */
 baustein("abstand", {
-  name: "Abstand", kat: "text", ic: "M12 4v16M8 8l4-4 4 4M8 16l4 4 4-4",
+  name: "Abstand", kat: "text", ic: "M5 3h14M5 21h14M12 7v10M9 9.5l3-3 3 3M9 14.5l3 3 3-3",
   neu: () => ({ h: 15 }),
   f: [{ t: "zahl", k: "h", l: "Höhe (mm)", min: 2, max: 200, step: 1 }],
   render: d => ({ h: d.h || 10, svg: "", zieh: { k: "h", min: 2, max: 200, schritt: 1, name: "Abstand (mm)" } }),
@@ -285,7 +285,7 @@ function blumeStufe(i, cx, boden, g) {
   return o;
 }
 baustein("selbst", {
-  name: "Feedback", kat: "text", such: "selbsteinschätzung feedback rückmeldung growth mindset blume samen smileys ampel sterne", ic: "M12 21v-7M12 14c-3 0-4-2-4-4 2 0 4 1 4 4zM12 14c3 0 4-2 4-4-2 0-4 1-4 4zM12 10a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM7 21h10",
+  name: "Feedback", kat: "text", such: "selbsteinschätzung feedback rückmeldung growth mindset blume samen smileys ampel sterne", ic: "M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M8 14.5c1 1.6 2.4 2.4 4 2.4s3-.8 4-2.4M9 9.5v.5M15 9.5v.5",
   neu: () => ({ text: "So gut konnte ich das:", art: "blumen" }),
   f: [{ t: "wahl", k: "art", l: "Darstellung", o: [["blumen", "Samen bis Blüte"], ["smileys", "Smileys"], ["sterne", "Sterne"], ["ampel", "Ampel"]] },
     { t: "an", k: "saetze", l: "Sätze unter den Blumen", standard: true, wenn: d => (d.art || "smileys") === "blumen" }],
