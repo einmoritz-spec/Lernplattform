@@ -6,6 +6,10 @@ const L = FARBE.loes, G = FARBE.grau;
 const K = c => c.size * AB.PT; // Schrifthöhe in mm
 const g = (x, y, inner) => `<g transform="translate(${r2(x)} ${r2(y)})">${inner}</g>`;
 const linArt = (d, c) => d.lin && LINEATUR[d.lin] ? d.lin : c.lin;
+const kurzArt = (d, c) => d.lin == null ? "4" : d.lin && LINEATUR[d.lin] ? d.lin : c.lin;
+/* Kurze Schreibfelder: ohne gespeicherte Wahl einfache Linie („4“), auch in schon vorhandenen Blättern; „wie das Blatt“ ist lin = "".
+   Beim Zeichnen die Wahl festhalten, damit das Feld im Editor die richtige Kachel zeigt. */
+const kurzLin = d => { if (d.lin == null) d.lin = "4"; };
 const FARBEN = ["#2d6cdf", "#8b5cf6", "#0e9384", "#d97706", "#e5484d", "#22a35a"];
 const hash = t => { let h = 7; for (const ch of String(t)) h = (h * 31 + ch.charCodeAt(0)) % 100003; return h; };
 const stabil = a => [...a].sort((x, y) => hash(x) - hash(y) || String(x).localeCompare(y));
@@ -135,7 +139,8 @@ baustein("gruppen", {
     d.items = mischen(a.slice(0, n));
   },
   render(d, c) {
-    const G0 = gruppeVon(d), items = (d.items || []).filter(it => it[1] < G0.spalten.length), art = linArt(d, c), o = { fam: c.fam, size: c.size };
+    kurzLin(d);
+    const G0 = gruppeVon(d), items = (d.items || []).filter(it => it[1] < G0.spalten.length), art = kurzArt(d, c), o = { fam: c.fam, size: c.size };
     let y = 0, svg = ""; const br = [];
     if (d.modus === "tabelle") {
       const k = G0.spalten.length, tw = Math.min(c.w * .4, Math.max(30, ...items.map(it => txtBreite(it[0], o) + 4))), cw = (c.w - tw) / k, zh = K(c) * 1.2 + 3.5, hz = Math.max(...G0.spalten.map(s => umbrechen(s, cw - 2, { ...o, size: c.size * .8, b: true }).length));
@@ -173,101 +178,145 @@ const KREIS = {
   eigen: { name: "Eigener Kreislauf", st: [] },
 };
 const stationen = d => d.vorlage === "eigen" ? String(d.eigenSt || "").split(",").map(s => s.trim()).filter(Boolean) : (KREIS[d.vorlage] || KREIS.wasser).st;
-const PFEIL = "#9aa6b2";
+const PFEIL = "#8f9ba7";
 /* gerader Pfeil von Kasten a nach Kasten b (Mittelpunkte, halbe Maße), an den Kastenrändern gekürzt */
 function kastenPfeil(a, b, hw, hh, m = 2) {
-  const dx = b[0] - a[0], dy = b[1] - a[1], aus = t => Math.min(Math.abs(dx) > 1e-6 ? (hw + m) / Math.abs(dx) : 1e9, Math.abs(dy) > 1e-6 ? (hh + m) / Math.abs(dy) : 1e9);
+  const dx = b[0] - a[0], dy = b[1] - a[1], aus = () => Math.min(Math.abs(dx) > 1e-6 ? (hw + m) / Math.abs(dx) : 1e9, Math.abs(dy) > 1e-6 ? (hh + m) / Math.abs(dy) : 1e9);
   const t1 = aus(), t2 = 1 - aus(); if (t2 - t1 < .02) return "";
-  const p1 = [a[0] + dx * t1, a[1] + dy * t1], p2 = [a[0] + dx * t2, a[1] + dy * t2], ang = Math.atan2(dy, dx), s2 = 2.2;
-  return S.linie(p1[0], p1[1], p2[0], p2[1], { farbe: PFEIL, d: .45 }) + S.pfad(`M${r2(p2[0] - s2 * Math.cos(ang - .5))} ${r2(p2[1] - s2 * Math.sin(ang - .5))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] - s2 * Math.cos(ang + .5))} ${r2(p2[1] - s2 * Math.sin(ang + .5))}`, { farbe: PFEIL, d: .45 });
+  const p1 = [a[0] + dx * t1, a[1] + dy * t1], p2 = [a[0] + dx * t2, a[1] + dy * t2], ang = Math.atan2(dy, dx), s2 = 2;
+  return S.linie(p1[0], p1[1], p2[0], p2[1], { farbe: PFEIL, d: .5 }) + S.pfad(`M${r2(p2[0] - s2 * Math.cos(ang - .5))} ${r2(p2[1] - s2 * Math.sin(ang - .5))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] - s2 * Math.cos(ang + .5))} ${r2(p2[1] - s2 * Math.sin(ang + .5))}`, { farbe: PFEIL, d: .5 });
 }
-/* Ellipse: Mittelpunkte der Kästen; der senkrechte Radius wächst, bis sich keine zwei Kästen überdecken */
-function ellipse(n, W, bw, bh, cxM) {
-  const R = Math.max(0, (W - bw) / 2);
-  let ry = Math.max(bh + 3, R * .78);
-  const ps = r => [...Array(n).keys()].map(i => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [cxM + R * Math.cos(a), r * Math.sin(a)]; });
-  for (let t = 0; t < 60; t++) { const P = ps(ry); if (!P.some((p, i) => P.some((q, j) => j > i && Math.abs(p[0] - q[0]) < bw + 2 && Math.abs(p[1] - q[1]) < bh + 3))) break; ry *= 1.04; }
-  return { R, ry, P: ps(ry).map(p => [p[0], p[1] + ry + bh / 2]), h: 2 * ry + bh };
+/* Kreis (Ellipse) für n Kästen bw × bh, Start oben, im Uhrzeigersinn.
+   Gesucht werden die kleinsten Radien, bei denen sich keine Kästen berühren und zwischen Nachbarn ein sichtbarer Bogenpfeil bleibt. */
+function kreisPlan(n, ws, hs, wMax) {
+  const bw = Math.max(...ws);
+  const bh = Math.max(...hs);
+  const gx = 5, gy = 3.5, pfeilMin = 5.5;
+  const pos = (R, ry) => [...Array(n).keys()].map(i => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [R * Math.cos(a), ry * Math.sin(a), a]; });
+  const aus = (q, p, i, m = 1.4) => Math.abs(q[0] - p[0]) > ws[i] / 2 + m || Math.abs(q[1] - p[1]) > hs[i] / 2 + m;
+  /* sichtbares Bogenstück zwischen Kasten i und i+1 */
+  const bogen = (R, ry, P, i) => {
+    const j = (i + 1) % n, a1 = P[i][2], a2 = a1 + 2 * Math.PI / n, pt = t => [R * Math.cos(t), ry * Math.sin(t)];
+    let t1 = null, t2 = null;
+    for (let k = 0; k <= 120; k++) { const t = a1 + (a2 - a1) * k / 120, q = pt(t); if (aus(q, P[i], i) && aus(q, P[j], j)) { if (t1 == null) t1 = t; t2 = t; } }
+    if (t1 == null) return null;
+    let L = 0; for (let k = 0; k < 12; k++) { const p = pt(t1 + (t2 - t1) * k / 12), q = pt(t1 + (t2 - t1) * (k + 1) / 12); L += Math.hypot(q[0] - p[0], q[1] - p[1]); }
+    return { t1, t2, L };
+  };
+  let best = null;
+  for (let ry = 4; ry <= bh * 8 + 40; ry += .5) {
+    for (let R = bw * .3; R <= wMax / 2; R += .5) {
+      const P = pos(R, ry);
+      if (P.some((p, i) => Math.abs(p[0]) + ws[i] / 2 > wMax / 2 + .01)) break;
+      if (P.some((p, i) => P.some((q, j) => j > i && Math.abs(p[0] - q[0]) < (ws[i] + ws[j]) / 2 + gx && Math.abs(p[1] - q[1]) < (hs[i] + hs[j]) / 2 + gy))) continue;
+      const B = P.map((_, i) => bogen(R, ry, P, i));
+      if (B.some(b => !b || b.L < pfeilMin)) continue;
+      const h = Math.max(...P.map((p, i) => p[1] + hs[i] / 2)) - Math.min(...P.map((p, i) => p[1] - hs[i] / 2)), w = Math.max(...P.map((p, i) => p[0] + ws[i] / 2)) - Math.min(...P.map((p, i) => p[0] - ws[i] / 2));
+      /* niedrig zuerst, dann schmal; nicht viel flacher als 1 : 2,2 (sonst wirkt es nicht mehr wie ein Kreis) */
+      const kosten = h + w * .35 + (w > h * 2.4 ? (w - h * 2.4) : 0);
+      if (!best || kosten < best.kosten) best = { R, ry, P, B, h, w, kosten };
+      break;
+    }
+  }
+  return best;
 }
 baustein("kreislauf", {
   name: "Kreislauf", kat: "sache", such: "kreislauf wasserkreislauf entwicklung metamorphose lebenszyklus jahreszeiten pflanze frosch laich kaulquappe schmetterling reihenfolge",
   ic: "M20 12a8 8 0 1 1-2.5-5.8M20 4v4h-4",
-  neu: () => ({ anw: "Schreibe die Stationen in die Kästchen.", vorlage: "schmetterling", modus: "beschriften", wortspeicher: true, mix: [], lin: "4" }),
+  neu: () => ({ anw: "Schreibe die Stationen in die Kästchen.", vorlage: "schmetterling", modus: "beschriften", wortspeicher: true, mitte: true, mix: [], lin: "4" }),
   f: [{ t: "wahl", k: "vorlage", l: "Kreislauf", o: Object.entries(KREIS).map(([k, v]) => [k, v.name]), gen: true },
     { t: "text", k: "eigenSt", l: "Stationen (mit Komma, 3–8)", wenn: d => d.vorlage === "eigen", gen: true },
     { t: "wahl", k: "modus", l: "Aufbau", o: [["beschriften", "Kästchen beschriften"], ["nummern", "Reihenfolge nummerieren"]] },
-    { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "nummern" }, { t: "wuerfel", l: "Anordnung mischen", wenn: d => d.modus === "nummern" }, { t: "lin", k: "lin", l: "Schreiblinien", wenn: d => d.modus !== "nummern" }],
+    { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "nummern" }, { t: "an", k: "mitte", l: "Titel in der Mitte", wenn: d => d.vorlage !== "eigen" },
+    { t: "wuerfel", l: "Anordnung mischen", wenn: d => d.modus === "nummern" }, { t: "lin", k: "lin", l: "Schreiblinien", wenn: d => d.modus !== "nummern" }],
   gen(d) { const n = stationen(d).length; d.mix = mischen([...Array(n).keys()]); if (n > 2 && d.mix.every((v, i) => v === i)) d.mix.push(d.mix.shift()); },
   render(d, c) {
+    kurzLin(d);
     const st = stationen(d).slice(0, 8), n = st.length, o = { fam: c.fam, size: c.size };
     if (n < 3) return { h: 20, svg: txt(0, 8, "Mindestens drei Stationen eintragen.", { ...o, farbe: G }), br: [] };
     const nummern = d.modus === "nummern", pos = nummern ? (d.mix && d.mix.length === n ? d.mix : [...Array(n).keys()]) : [...Array(n).keys()];
-    const bwStd = Math.min(46, c.w / 2.6);
-    let svg = "", P, bw, bh, hoehe, ell = null;
-    if (nummern) {
-      /* Nummerieren: kleine Kästen im Kreis, Text bei Bedarf mehrzeilig */
-      bw = bwStd; const oz = { ...o, size: c.size * .85 }, zl = st.map(t => umbrechen(t, bw - 13, oz)), nz = Math.max(...zl.map(z => z.length));
-      bh = Math.max(14, nz * K(c) * .9 + 5);
-      ell = ellipse(n, Math.min(c.w, 150), bw, bh, c.w / 2); P = ell.P; hoehe = ell.h;
-      for (let i = 0; i < n; i++) {
-        const [px, py] = P[i], x = px - bw / 2, y = py - bh / 2, wer = pos[i], z = zl[wer];
-        svg += S.rect(x, y, bw, bh, { fill: "#fff", farbe: FARBEN[i % FARBEN.length], d: .5, rx: 2 });
-        z.forEach((t, j) => svg += txt(x + 3.5, py - (z.length - 1) * K(c) * .45 + j * K(c) * .9 + K(c) * .3, t, oz));
-        svg += S.kreis(x + bw - 4.6, py, 3, { farbe: FARBE.tinte, d: .35, fill: "#fff" });
-        if (c.loes) svg += txt(x + bw - 4.6, py + K(c) * .3, String(wer + 1), { ...o, size: c.size * .8, farbe: L, anchor: "mitte", b: true });
+    const art = kurzArt(d, c), probe = kurzFeld(art, 40, 1, c, { probe: true }), sz = probe.size, pad = 1.6, nrW = 7;
+    const oz = { ...o, size: c.size * .9 };
+    /* Inhalt eines Kastens bei Breite bw: Zeilen der Musterlösung bzw. des Textes */
+    const zeilenBei = bw => nummern ? st.map(t => teileFuer(t, bw - 2 * pad - nrW - 1, oz.size, c.fam)) : st.map(t => teileFuer(t, bw - 2 * pad - (probe.x0 || 0) - 1.5, sz, c.fam));
+    const hoeheBei = zr => nummern ? zr * K(c) * .9 * 1.25 + 2 * pad + 1 : kurzFeld(art, 30, zr, c, { probe: true }).h + 2 * pad;
+    const wortMax = Math.max(...st.flatMap(t => t.split(/\s+/)).map(w => txtBreite(w, nummern ? oz : { fam: c.fam, size: sz })));
+    const zeileMax = Math.max(...st.map(t => txtBreite(t, nummern ? oz : { fam: c.fam, size: sz })));
+    const extra = 2 * pad + (nummern ? nrW + 1 : (probe.x0 || 0) + 2.5);
+    /* Kastenbreiten durchprobieren: von „alles in einer Zeile“ bis „längstes Wort“; die niedrigste Anordnung gewinnt */
+    const bwMin = Math.max(wortMax + extra, 30), bwMax = Math.max(bwMin, Math.min(zeileMax + extra, c.w * .44));
+    let plan = null;
+    for (let k = 0; k <= 6; k++) {
+      const bw = bwMax - (bwMax - bwMin) * k / 6, tl = zeilenBei(bw), zr = Math.max(1, ...tl.map(x => x.length)), bh = hoeheBei(zr);
+      /* jeder Kasten nur so breit, wie seine Zeilen es brauchen (mindestens 30 mm zum Schreiben) */
+      const of = nummern ? oz : { fam: c.fam, size: sz }, bws = tl.map(z => Math.min(bw, Math.max(bwMin, Math.max(...z.map(x => txtBreite(x, of))) + extra)));
+      const wAn = i => bws[nummern ? pos[i] : i];
+      const kp = kreisPlan(n, pos.map((w0, i) => wAn(i)), pos.map((w0, i) => hoeheBei(tl[nummern ? w0 : i].length)), c.w);
+      if (kp) kp.bws = pos.map((w0, i) => wAn(i));
+      /* weniger Zeilen je Kasten sind ruhiger: jede zusätzliche Zeile zählt wie 6 mm mehr Höhe */
+      if (kp) kp.wert = kp.kosten + zr * 6;
+      if (kp && (!plan || kp.wert < plan.kp.wert - .5)) plan = { bw, bh, tl, zr, kp };
+    }
+    let svg = "", P, bw, bh, tl, zr, hoehe, kp = null, BW = null;
+    /* Ausweichlösung: Rundweg in zwei Spalten (rechts hinunter, links zurück); Zeilenhöhe je nach den Kästen der Zeile */
+    const rundweg = () => {
+      const t = Math.ceil(n / 2), gy = 6, bwR = (c.w - 12) / 2, tlR = zeilenBei(bwR), r = t, b = n - 1 - r;
+      const reihe = [0, ...[...Array(r).keys()]]; for (let j = 0; j < b; j++) reihe.push(b === r - 1 ? r - 1 - j : Math.round(r - 1 - j * (r - 2) / Math.max(1, b - 1)));
+      const hI = i => hoeheBei(tlR[nummern ? pos[i] : i].length), rh = [...Array(r).keys()].map(k => Math.max(...reihe.map((q, i) => q === k ? hI(i) : 0)));
+      const yR = k => rh.slice(0, k).reduce((a2, x) => a2 + x + gy, 0) + rh[k] / 2;
+      const PR = reihe.map((k, i) => [i === 0 || i > r ? bwR / 2 : c.w - bwR / 2, yR(k)]);
+      return { bw: bwR, tl: tlR, zr: Math.max(1, ...tlR.map(x => x.length)), P: PR, h: rh.reduce((a2, x) => a2 + x, 0) + gy * (r - 1) };
+    };
+    const rw = n > 4 ? rundweg() : null;
+    /* Kreis, solange er nicht viel höher wird als der Rundweg */
+    if (plan && rw && plan.kp.h > rw.h * 1.4) plan = null;
+    if (plan) {
+      ({ bw, bh, tl, zr, kp } = plan); BW = kp.bws; const cx = c.w / 2, cy = kp.ry + bh / 2;
+      P = kp.P.map(p => [cx + p[0], cy + p[1]]); hoehe = kp.h;
+      /* Bogenpfeile entlang des Kreises */
+      const hI = i => hoeheBei(tl[nummern ? pos[i] : i].length), aus = (q, i, m = 1.6) => Math.abs(q[0] - P[i][0]) > BW[i] / 2 + m || Math.abs(q[1] - P[i][1]) > hI(i) / 2 + m;
+      kp.B.forEach((b0, i) => {
+        const j = (i + 1) % n, pt = t => [cx + kp.R * Math.cos(t), cy + kp.ry * Math.sin(t)], a1 = kp.P[i][2], a2 = a1 + 2 * Math.PI / n;
+        let t1 = null, t2 = null; for (let k = 0; k <= 160; k++) { const t = a1 + (a2 - a1) * k / 160, q = pt(t); if (aus(q, i) && aus(q, j)) { if (t1 == null) t1 = t; t2 = t; } }
+        if (t1 == null) return;
+        const p1 = pt(t1), p2 = pt(t2);
+        const ang = Math.atan2(kp.ry * Math.cos(t2), -kp.R * Math.sin(t2)), s2 = 2;
+        svg += S.pfad(`M${r2(p1[0])} ${r2(p1[1])}A${r2(kp.R)} ${r2(kp.ry)} 0 0 1 ${r2(p2[0])} ${r2(p2[1])}`, { farbe: PFEIL, d: .5 });
+        svg += S.pfad(`M${r2(p2[0] + s2 * Math.cos(ang + 2.6))} ${r2(p2[1] + s2 * Math.sin(ang + 2.6))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] + s2 * Math.cos(ang - 2.6))} ${r2(p2[1] + s2 * Math.sin(ang - 2.6))}`, { farbe: PFEIL, d: .5 });
+      });
+      /* Titel in der Mitte, nur wenn er frei Platz hat */
+      if (d.mitte !== false && d.vorlage !== "eigen" && KREIS[d.vorlage]) {
+        const innenW = 2 * kp.R - Math.max(BW[Math.round(n / 4) % n], BW[Math.round(3 * n / 4) % n]) - 6, innenH = 2 * kp.ry - bh - 4, ot = { fam: c.fam, size: c.size * .85, b: true, farbe: G };
+        if (innenW > 18 && innenH > K(c) * 1.4) {
+          const z = teileFuer(KREIS[d.vorlage].name, innenW, ot.size, c.fam), lh = K(c) * 1.05;
+          if (z.length * lh < innenH && z.every(t => txtBreite(t, ot) <= innenW)) z.forEach((t, j) => { svg += txt(cx, cy + (j - (z.length - 1) / 2) * lh + K(c) * .3, t, { ...ot, anchor: "mitte" }); });
+        }
       }
     } else {
-      /* Beschriften: Kästen so breit, dass jedes Wort in der Größe der Schreiblinien hineinpasst; lange Stationen auf mehreren Zeilen */
-      const art = linArt(d, c), probe = kurzFeld(art, 40, 1, c, { probe: true }), sz = probe.size;
-      const wortMax = Math.max(...st.flatMap(t => t.split(/\s+/)).map(w => txtBreite(w, { fam: c.fam, size: sz }))) + (probe.x0 || 0) + 8;
-      const gx = 9, gy = 10, t = Math.ceil(n / 2);
-      /* Anordnung: bis 4 Stationen im Kreis; sonst Rundweg in zwei Reihen („quer“) oder zwei Spalten („hoch“) – je nachdem, was niedriger ist */
-      const plan = lage => {
-        const bwMax = lage === "kreis" ? (c.w - 4) / 2 : lage === "quer" ? (c.w - (t - 1) * gx) / t : (c.w - 14) / 2;
-        const b0 = lage === "hoch" ? bwMax : Math.max(Math.min(bwStd, bwMax), Math.min(wortMax, bwMax));
-        const Lp = kurzFeld(art, b0 - 4, 1, c, { probe: true }), tl = st.map(x => teileFuer(x, b0 - 6 - (Lp.x0 || 0), sz, c.fam)), z0 = Math.max(2, ...tl.map(x => x.length));
-        const h0 = kurzFeld(art, b0 - 4, z0, c, { probe: true }).h + 4, reihen = lage === "quer" ? 2 : t;
-        return { lage, bw: b0, teile: tl, zr: z0, bh: h0, hoehe: reihen * h0 + (reihen - 1) * gy, ok: lage !== "quer" || bwMax >= Math.min(bwStd, 30) };
-      };
-      const pl = n <= 4 ? plan("kreis") : [plan("quer"), plan("hoch")].filter(x => x.ok).sort((a, b) => a.hoehe - b.hoehe)[0];
-      const lage = pl.lage, teile = pl.teile, zr = pl.zr; bw = pl.bw; bh = pl.bh;
-      if (lage === "kreis") { ell = ellipse(n, Math.min(c.w, Math.max(150, 2 * bw + 4)), bw, bh, c.w / 2); P = ell.P; hoehe = ell.h; }
-      else if (lage === "quer") {
-        /* Rundweg in zwei Reihen: oben nach rechts, unten zurück nach links */
-        const b = n - t, breite = t * bw + (t - 1) * gx, x0 = (c.w - breite) / 2, y2 = bh + gy + bh / 2;
-        P = [...Array(t).keys()].map(i => [x0 + bw / 2 + i * (bw + gx), bh / 2]);
-        /* eine Station weniger unten: die Kästen stehen versetzt zwischen denen der oberen Reihe */
-        for (let j = 0; j < b; j++) { const k = b - 1 - j; P.push([x0 + bw / 2 + (k + (b < t ? .5 : 0)) * (bw + gx), y2]); }
-        hoehe = 2 * bh + gy;
+      const R0 = rw || rundweg(); ({ bw, tl, zr } = R0); P = R0.P; hoehe = R0.h; bh = hoeheBei(zr);
+      for (let i = 0; i < n; i++) { const j = (i + 1) % n, hi = hoeheBei(tl[nummern ? pos[i] : i].length), hj = hoeheBei(tl[nummern ? pos[j] : j].length);
+        svg += kastenPfeil(P[i], P[j], bw / 2, Math.max(hi, hj) / 2, 1.2); }
+    }
+    /* Kästen: abgerundet, dezenter farbiger Rand, darin eine (bzw. zwei) Schreibzeilen */
+    for (let i = 0; i < n; i++) {
+      const zi = nummern ? tl[pos[i]].length : tl[i].length, bhi = hoeheBei(zi), bwi = BW ? BW[i] : bw, [px, py] = P[i], x = px - bwi / 2, y = py - bhi / 2, f = FARBEN[i % FARBEN.length];
+      svg += `<rect x="${r2(x)}" y="${r2(y)}" width="${r2(bwi)}" height="${r2(bhi)}" rx="2.2" fill="${f}" fill-opacity=".06" stroke="${f}" stroke-width=".5"/>`;
+      if (nummern) {
+        const wer = pos[i], z = tl[wer], lh = K(c) * .9 * 1.25;
+        z.forEach((t, j) => svg += txt(x + pad, py - (z.length - 1) * lh / 2 + j * lh + K(c) * .9 * .33, t, oz));
+        const nx = x + bwi - pad - nrW / 2 + .5;
+        svg += S.kreis(nx, py, 2.8, { farbe: FARBE.tinte, d: .35, fill: "#fff" });
+        if (c.loes) svg += txt(nx, py + K(c) * .28, String(wer + 1), { ...o, size: c.size * .8, farbe: L, anchor: "mitte", b: true });
       } else {
-        /* schmal: zwei Spalten, rechts nach unten, links zurück nach oben */
-        /* erste Station oben links, rechts nach unten, links zurück nach oben */
-        const r = t, b = n - 1 - r, x1 = c.w - bw / 2, x2 = bw / 2, hS = r * bh + (r - 1) * gy, yR = i => bh / 2 + i * (bh + gy);
-        P = [[x2, yR(0)], ...[...Array(r).keys()].map(i => [x1, yR(i)])];
-        for (let j = 0; j < b; j++) P.push([x2, b === r - 1 ? yR(r - 1 - j) : yR(r - 1) - j * (yR(r - 1) - yR(1)) / Math.max(1, b - 1)]);
-        hoehe = hS;
-      }
-      for (let i = 0; i < n; i++) {
-        const [px, py] = P[i], x = px - bw / 2, y = py - bh / 2, Lz = kurzFeld(art, bw - 4, zr, c, { ohneRahmen: true });
-        svg += S.rect(x, y, bw, bh, { fill: "#fff", farbe: FARBEN[i % FARBEN.length], d: .5, rx: 2 }) + g(x + 2, y + 2, Lz.svg);
-        if (c.loes) teile[i].forEach((tt, j) => { svg += txt(x + 2 + (Lz.x0 || 0) + 1, y + 2 + Lz.grund[j], tt, { fam: c.fam, size: sz, farbe: L }); });
+        const Lz = kurzFeld(art, bwi - 2 * pad, zi, c, { ohneRahmen: true });
+        svg += g(x + pad, y + pad, Lz.svg);
+        if (c.loes) tl[i].forEach((tt, j) => { svg += txt(x + pad + (Lz.x0 || 0) + 1, y + pad + Lz.grund[j], tt, { fam: c.fam, size: sz, farbe: L }); });
       }
     }
-    /* Pfeile: im Kreis als Bogen, sonst gerade von Kasten zu Kasten */
-    if (!nummern) for (let i = 0; i < n; i++) {
-      const j = (i + 1) % n;
-      if (!ell) { svg += kastenPfeil(P[i], P[j], bw / 2, bh / 2); continue; }
-      const { R, ry } = ell, cx = c.w / 2, cy = ry + bh / 2, a1 = -Math.PI / 2 + i * 2 * Math.PI / n, a2 = a1 + 2 * Math.PI / n, pt = t => [cx + R * Math.cos(t), cy + ry * Math.sin(t)];
-      const aus = (q, k, m = 1.8) => Math.abs(q[0] - P[k][0]) > bw / 2 + m || Math.abs(q[1] - P[k][1]) > bh / 2 + m;
-      let t1 = a1, t2 = a2; for (let k = 0; k <= 100; k++) { const t = a1 + (a2 - a1) * k / 100; if (aus(pt(t), i)) { t1 = t; break; } }
-      for (let k = 100; k >= 0; k--) { const t = a1 + (a2 - a1) * k / 100; if (aus(pt(t), j)) { t2 = t; break; } }
-      if (t2 - t1 < .05) { svg += kastenPfeil(P[i], P[j], bw / 2, bh / 2); continue; }
-      const p1 = pt(t1), p2 = pt(t2), ang = Math.atan2(ry * Math.cos(t2), -R * Math.sin(t2)), s2 = 2.2;
-      svg += S.pfad(`M${r2(p1[0])} ${r2(p1[1])}A${r2(R)} ${r2(ry)} 0 0 1 ${r2(p2[0])} ${r2(p2[1])}`, { farbe: PFEIL, d: .45 });
-      svg += S.pfad(`M${r2(p2[0] + s2 * Math.cos(ang + 2.6))} ${r2(p2[1] + s2 * Math.sin(ang + 2.6))}L${r2(p2[0])} ${r2(p2[1])}L${r2(p2[0] + s2 * Math.cos(ang - 2.6))} ${r2(p2[1] + s2 * Math.sin(ang - 2.6))}`, { farbe: PFEIL, d: .45 });
-    }
+    /* tatsächliche Ober- und Unterkante (Kästen sind unterschiedlich hoch): oben und unten keinen Leerraum lassen */
+    const hz = i => hoeheBei(nummern ? tl[pos[i]].length : tl[i].length) / 2, oben = Math.min(...P.map((p, i) => p[1] - hz(i))), unten = Math.max(...P.map((p, i) => p[1] + hz(i)));
+    svg = g(0, -oben, svg); hoehe = unten - oben;
     let h = hoehe + 3;
-    if (nummern) svg += txt(c.w / 2, hoehe / 2 + K(c) * .3, "Reihenfolge", { ...o, size: c.size * .8, anchor: "mitte", farbe: G });
     if (!nummern && d.wortspeicher !== false) { const ws = wsBox(h, stabil(st), c); svg += ws.svg; h += ws.h; }
     return { h: h - 3, svg, br: [] };
   },
@@ -295,7 +344,8 @@ baustein("venn", {
     { t: "wahl", k: "modus", l: "Aufbau", o: [["frei", "Kreise (frei ausfüllen)"], ["zuordnen", "Kreise (Begriffe zuordnen)"], ["tabelle", "Spalten (Begriffe zuordnen)"]] },
     { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.modus !== "frei" }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "tabelle" }],
   render(d, c) {
-    const V = vennVon(d), o = { fam: c.fam, size: c.size }, art = linArt(d, c), words = V.items;
+    kurzLin(d);
+    const V = vennVon(d), o = { fam: c.fam, size: c.size }, art = kurzArt(d, c), words = V.items;
     let y = 0, svg = "";
     if (d.modus === "tabelle") {
       const items = words.map(([w, b]) => [w, b === 0 ? 0 : b === 1 ? 1 : 2]);
@@ -346,7 +396,8 @@ baustein("zeitleiste", {
     { t: "wahl", k: "modus", l: "Aufbau", o: [["ereignisse", "Ereignisse eintragen"], ["jahre", "Jahre eintragen"]], wenn: d => d.vorlage !== "leben" },
     { t: "an", k: "wortspeicher", l: "Wortspeicher", wenn: d => d.vorlage !== "leben" }, { t: "lin", k: "lin", l: "Lineatur" }],
   render(d, c) {
-    const Z = zeitVon(d), o = { fam: c.fam, size: c.size }, art = linArt(d, c), ev = Z.ev, n = ev.length, jahre = d.modus === "jahre" && !Z.alter;
+    kurzLin(d);
+    const Z = zeitVon(d), o = { fam: c.fam, size: c.size }, art = kurzArt(d, c), ev = Z.ev, n = ev.length, jahre = d.modus === "jahre" && !Z.alter;
     if (!n) return { h: 18, svg: txt(0, 8, "Ereignisse eintragen (Jahr | Text).", { ...o, farbe: G }), br: [] };
     const sz = AB.lineaturGroesse(art, c.fam, c.size); let svg = "", y = 0;
     const lbl = j => Z.alter ? String(j) : String(j);
@@ -537,7 +588,8 @@ baustein("stromkreis", {
     d.items = mischen(a);
   },
   render(d, c) {
-    const o = { fam: c.fam, size: c.size }, art = linArt(d, c);
+    kurzLin(d);
+    const o = { fam: c.fam, size: c.size }, art = kurzArt(d, c);
     let svg = "", y = 0;
     if (d.modus === "zeichen") {
       const r = AB.raster(4, c.w, 40, 4), cw = r.zw, Lz = lineatur(art, cw, 1), bh = 18, sz = AB.lineaturGroesse(art, c.fam, c.size);
@@ -625,7 +677,8 @@ baustein("beschriften", {
     { t: "lang", k: "pkte", l: "Beschriftungen (Wort | Position von links in % | von oben in %)", zeilen: 5 },
     { t: "wahl", k: "modus", l: "Aufbau", o: [["leer", "Linien (leer)"], ["wort", "Mit Wortspeicher"], ["nummern", "Nummern zuordnen"]] }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "nummern" }],
   render(d, c) {
-    const o = { fam: c.fam, size: c.size }, P = pktVon(d), eigen = d.bildart === "eigen", ratio = eigen ? (d.ratio || .75) : .8, art = linArt(d, c);
+    kurzLin(d);
+    const o = { fam: c.fam, size: c.size }, P = pktVon(d), eigen = d.bildart === "eigen", ratio = eigen ? (d.ratio || .75) : .8, art = kurzArt(d, c);
     let ih = Math.min(105, c.w * .5 / ratio), iw = ih * ratio; if (iw > c.w - 80) { iw = Math.max(30, c.w - 80); ih = iw / ratio; }
     const ix = (c.w - iw) / 2, lw = (c.w - iw) / 2 - 7, nm = d.modus === "nummern";
     let svg = "";

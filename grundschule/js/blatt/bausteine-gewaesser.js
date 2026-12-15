@@ -52,7 +52,7 @@ function quellZeile(c, y, t) {
 const fotografen = l => { const f = [...new Set(l.map(b => b?.foto).filter(Boolean).flatMap(x => x.split(/\s*\/\s*/)))]; return f.length ? " · Fotos: " + (f.length > 4 ? f.slice(0, 4).join(", ") + " u. a." : f.join(", ")) : ""; };
 const teileFuer = (...a) => AB.teileFuer(...a);
 /* kurze Schreibfelder: Standard einfache Linie („4“), wählbar kariert, frei oder wie das Blatt (AB.kurzFeld in bausteine-sache2.js) */
-const linG = (d, c) => d.lin && LINEATUR[d.lin] ? d.lin : c.lin;
+const linG = (d, c) => { if (d.lin == null) d.lin = "4"; return d.lin && LINEATUR[d.lin] ? d.lin : c.lin; };
 const KF = (d, c, w, z, o) => AB.kurzFeld(linG(d, c), w, z, c, o);
 const probeKF = (d, c) => AB.kurzFeld(linG(d, c), 40, 1, c, { probe: true });
 const LIN_F = (wenn) => ({ t: "lin", k: "lin", l: "Schreiblinien", wenn });
@@ -645,14 +645,14 @@ const FL_R = {
     let y = 0, svg = "";
     if (d.speicher !== false) { const ws = speicher(c, gemischt(n, d.mix).map(i => LAUF[L0[i]])); svg += ws.svg; y += ws.h; }
     const need = Math.max(...L0.map(i => txtBreite(LAUF[i], { fam: c.fam, size: gs }))) + 8 + (pr.x0 || 0);
-    const bw = Math.min(c.w, Math.max(need + 6, Math.min(70, c.w * .42))), bh = pr.h + 5;
-    const dx = n > 1 ? (c.w - bw) / (n - 1) : 0, dy = bh + 3;
+    const bw = Math.min(c.w, Math.max(need + 6, Math.min(44, c.w * .3))), bh = pr.h + 4;
+    const dx = n > 1 ? (c.w - bw) / (n - 1) : 0, dy = bh + 5;
     const farben = ["#7fb8e6", "#3c9fd6", "#2b84c4", "#2566b0", "#1d4f91"];
     L0.forEach((li, k) => {
       const x = k * dx, yy = y + k * dy, Lz = KF(d, c, bw - 6, 1, { ohneRahmen: true });
-      svg += S.rect(x, yy, bw, bh, { fill: "#fff", farbe: farben[li], d: .6, rx: 2 }) + g(x + 3, yy + 2.5, Lz.svg);
-      if (c.loes) svg += aufLinie(LAUF[li], x + 3 + (Lz.x0 || 0) + 1, yy + 2.5 + Lz.grund[0], bw - 8 - (Lz.x0 || 0), gs, c.fam);
-      if (k < n - 1) { const nx = (k + 1) * dx; svg += pfeil(x + Math.min(bw * .5, nx - x + bw * .2) , yy + bh + .4, Math.max(x + bw * .5, nx + 4), yy + dy - .4, farben[li]); }
+      svg += S.rect(x, yy, bw, bh, { fill: "#fff", farbe: farben[li], d: .6, rx: 2 }) + g(x + 3, yy + 2, Lz.svg);
+      if (c.loes) svg += aufLinie(LAUF[li], x + 3 + (Lz.x0 || 0) + 1, yy + 2 + Lz.grund[0], bw - 8 - (Lz.x0 || 0), gs, c.fam);
+      if (k < n - 1) { const nx = (k + 1) * dx, ax = nx < x + bw - 6 ? (nx + x + bw) / 2 : null; svg += ax != null ? pfeil(ax, yy + bh + .4, ax, yy + dy - .4, farben[li]) : pfeil(x + bw * .5, yy + bh + .4, nx + 4, yy + dy - .4, farben[li]); }
     });
     return { h: y + (n - 1) * dy + bh, svg, br: [] };
   },
