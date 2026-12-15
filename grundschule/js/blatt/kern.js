@@ -426,8 +426,18 @@ function textElRoh(xx, y, t, o, attrZusatz = "") {
   return `<text x="${r2(xx)}" y="${r2(y)}" ${attr}${attrZusatz}>${x(t)}</text>`;
 }
 /* Rechenaufgabe mit genau einer Lücke lösen: "4 + 3 = {}", "{} + 3 = 7", "12 {o} 9" → Lösungstext oder null */
+/* Rechenaufgabe aus einer getippten Zeile lesen: „34 + 28“, „34+28=“, „12 · 5“, „3 x 4“, „1 000 − 250“ → { zs: [34, 28], op: "+" } */
+function leseAufgabe(t) {
+  const s = String(t || "").replace(/=.*$/, "").replace(/(\d)[ .\u202f](?=\d{3}(?!\d))/g, "$1").trim();
+  const m = s.match(/^\d+(\s*[-+−–·×*xX:÷]\s*\d+)+$/); if (!m) return null;
+  const ops = [...new Set((s.match(/[-+−–·×*xX:÷]/g) || []).map(o => ({ "-": "−", "–": "−", "×": "·", "*": "·", x: "·", X: "·", "÷": ":" })[o] || o))];
+  if (ops.length !== 1) return null;
+  return { zs: s.split(/[-+−–·×*xX:÷]/).map(x => +x.trim()), op: ops[0] };
+}
 function loeseAufgabe(t) {
-  t = String(t || ""); const n = (t.match(/\{o?\}/g) || []).length; if (n !== 1) return null;
+  t = String(t || "");
+  { const m = t.match(/^\s*([\d .\u202f]+?)\s*:\s*([\d .\u202f]+?)\s*=\s*\{\}\s*R\s*\{\}\s*$/); if (m) { const a = +m[1].replace(/\D/g, ""), b = +m[2].replace(/\D/g, ""); return b > 0 ? [String(Math.floor(a / b)), String(a % b)] : null; } }
+  const n = (t.match(/\{o?\}/g) || []).length; if (n !== 1) return null;
   const tausend = /\d[ .\u202f]\d{3}/.test(t);
   const norm = s => s.replace(/(\d)[ .\u202f](?=\d{3}(?!\d))/g, "$1").replace(/[·×]/g, "*").replace(/:/g, "/").replace(/[−–]/g, "-").replace(/,/g, ".").replace(/\s+/g, "");
   const ev = s => { s = norm(s); if (!s || !/^[\d+\-*/().]+$/.test(s)) return NaN; try { const v = Function("return (" + s + ")")(); return typeof v === "number" && isFinite(v) ? Math.round(v * 1e6) / 1e6 : NaN; } catch { return NaN; } };
@@ -911,19 +921,20 @@ function baustein(typ, def) {
 const zeilenVon = t => String(t || "").split("\n").map(s => s.trim()).filter(Boolean);
 function mitEigenen(def) {
   const E = def.eigen, modusK = E.modusK || "modus", std = def.neu ? def.neu()[modusK] : undefined, ohne = new Set(E.ohne || ["n"]);
-  const modus = d => d[modusK] || std, an = d => !!d.eigenAn, aktiv = (fd, d) => !fd.modi || fd.modi.includes(modus(d));
+  const modus = d => d[modusK] || std, an = d => !!d.eigenAn && (!E.modi || E.modi.includes(modus(d))), aktiv = (fd, d) => !fd.modi || fd.modi.includes(modus(d));
   const verb = f => (ohne.has(f.k) || (f.t === "wuerfel" && !E.mischt)) ? { ...f, wenn: d => !an(d) && (!f.wenn || f.wenn(d)) } : f;
-  const neuF = [{ t: "an", k: "eigenAn", l: "Eigene Einträge schreiben", gen: true },
+  const neuF = [{ t: "an", k: "eigenAn", l: E.titel || "Eigene Einträge schreiben", gen: true, wenn: E.modi ? d => E.modi.includes(modus(d)) : undefined },
     ...E.felder.map(fd => ({ t: "lang", k: fd.k, l: fd.l, zeilen: fd.z || 6, gen: true, platzhalter: fd.platzhalter, wenn: d => an(d) && aktiv(fd, d) })),
     ...(E.extra || []).map(f => ({ ...f, wenn: d => an(d) && (!f.wenn || f.wenn(d)) })),
     { t: "info", live: true, wenn: an, html: d => { const h = typeof E.hinweis === "function" ? E.hinweis(d) : E.hinweis || "", fehl = d.eigenFehl || [];
+      if (!h && !fehl.length) return "";
       return `<small>${x(h)}${fehl.length ? `<br><b>Nicht erkannt:</b> ${fehl.slice(0, 4).map(z => x(z)).join(" · ")}${fehl.length > 4 ? " …" : ""}` : ""}</small>`; } }];
   const f = def.f.map(verb), i = f.findIndex(q => q.k === modusK);
   f.splice(i < 0 ? 0 : i + 1, 0, ...neuF);
   const gen0 = def.gen;
   return { ...def, f, gen(d) {
     if (gen0) gen0.call(this, d);
-    if (!d.eigenAn) return;
+    if (!an(d)) return;
     for (const fd of E.felder) if (aktiv(fd, d) && d[fd.k] === undefined) d[fd.k] = typeof fd.beispiel === "function" ? fd.beispiel(d) : fd.beispiel;
     d.eigenFehl = E.apply(d) || [];
   } };
@@ -1190,6 +1201,6 @@ function rechne(a) {
 }
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
-return { linLoesen, linSelbst, linAlle, propAlle, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
+return { linLoesen, linSelbst, linAlle, propAlle, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, leseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
   S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, raster, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();

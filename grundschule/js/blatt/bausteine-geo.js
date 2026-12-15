@@ -384,6 +384,48 @@ function groessenAufgabe(bereich, art, gross) {
   const a = z(1, max);
   return Math.random() < .5 ? { t: `${a} ${ein(a, g)} = {} ${k}`, l: [zahl(a * f)] } : { t: `${zahl(a * f)} ${k} = {} ${ein(a, g)}`, l: [a] };
 }
+/* Größen ausrechnen: „3 m 25 cm = {} cm“, „325 cm = {} m {} cm“, „2,5 kg = {} g“, „3 m {o} 250 cm“ (für eigene Aufgaben
+   und für Änderungen direkt auf dem Blatt) */
+const EINHEIT = { mm: ["l", 1], cm: ["l", 10], dm: ["l", 100], m: ["l", 1000], km: ["l", 1e6], g: ["g", 1], kg: ["g", 1000], t: ["g", 1e6],
+  s: ["z", 1], sek: ["z", 1], min: ["z", 60], h: ["z", 3600], std: ["z", 3600], tag: ["z", 86400], tage: ["z", 86400], ml: ["h", 1], l: ["h", 1000], ct: ["c", 1], cent: ["c", 1], "€": ["c", 100], euro: ["c", 100] };
+const einheitVon = e => EINHEIT[String(e).toLowerCase()] || null;
+const BRUCH = { "½": .5, "¼": .25, "¾": .75 };
+function menge(s) {
+  // „3 m 25 cm“, „1.000 m“, „2,5 kg“, „½ kg“ → { v: Wert in der kleinsten Einheit, art }
+  const teile = [...String(s).matchAll(/(\d[\d.\u202f ]*(?:,\d+)?\s*[½¼¾]?|[½¼¾])\s*(€|[A-Za-zäöü]+)/g)];
+  if (!teile.length || String(s).replace(/(\d[\d.\u202f ]*(?:,\d+)?\s*[½¼¾]?|[½¼¾])\s*(€|[A-Za-zäöü]+)/g, "").trim()) return null;
+  let v = 0, art = null;
+  for (const [, n, e] of teile) {
+    const E = einheitVon(e); if (!E || (art && art !== E[0])) return null; art = E[0];
+    const b = n.match(/[½¼¾]/), roh = n.replace(/[½¼¾]/g, "").replace(/[\s.\u202f]/g, "").replace(",", ".");
+    const x = (roh ? +roh : 0) + (b ? BRUCH[b[0]] : 0); if (!isFinite(x)) return null; v += x * E[1];
+  }
+  return { v: Math.round(v * 1e6) / 1e6, art };
+}
+const deZahl = x => { const r = Math.round(x * 1000) / 1000; return Number.isInteger(r) ? zahl(r) : r.toLocaleString("de-DE", { maximumFractionDigits: 3 }); };
+function loeseGroesse(t) {
+  t = String(t || "");
+  if (t.includes("{o}")) { const [a, b] = t.split("{o}").map(menge); if (!a || !b || a.art !== b.art) return null; return [a.v < b.v ? "<" : a.v > b.v ? ">" : "="]; }
+  let [l, r] = t.split("="); if (r == null) return null;
+  if (l.includes("{}") && !r.includes("{}")) [l, r] = [r, l];
+  const q = menge(l); if (!q) return null;
+  const slots = [...r.matchAll(/\{\}\s*(€|[A-Za-zäöü]+)/g)].map(m => einheitVon(m[1])); if (!slots.length || slots.length !== (r.match(/\{\}/g) || []).length || slots.some(e => !e || e[0] !== q.art)) return null;
+  if (slots.length === 1) { const x = q.v / slots[0][1]; if (q.art === "z" && !Number.isInteger(Math.round(x * 1e6) / 1e6)) return null; return [deZahl(x)]; }
+  const out = []; let rest = q.v;
+  slots.forEach((e, i) => { const x = i === slots.length - 1 ? rest / e[1] : Math.floor(rest / e[1] + 1e-9); out.push(x); rest -= x * e[1]; });
+  return out.every(x => Number.isInteger(Math.round(x * 1e6) / 1e6) && x >= 0) ? out.map(deZahl) : null;
+}
+/* eigene Zeile: „3 m = cm“, „325 cm = m cm“, „3 m = 300 cm“, „3 m ? 250 cm“, „3 m < 250 cm“, „½ kg = g“ */
+function groesseZeile(s) {
+  s = s.trim();
+  if (/\{/.test(s)) { const l = loeseGroesse(s); return l ? { t: s.replace(/\{[^}]*\}/g, m => /^\{\s*[<>=?]?\s*\}$/.test(m) && !s.includes("=") ? "{o}" : "{}"), l } : null; }
+  if (!s.includes("=")) { const m = s.match(/^(.+?)\s*(\?|<|>|○|_+)\s*(.+)$/); if (!m) return null; const t = `${m[1].trim()} {o} ${m[3].trim()}`, l = loeseGroesse(t); return l ? { t, l } : null; }
+  let [a, b] = s.split("="); a = a.trim(); b = b.trim();
+  // rechte Seite: Zahlen werden zu Lücken (die Lösung steht in der Lösung), sonst steht vor jeder Einheit eine Lücke
+  const r = /\d/.test(b) ? b.replace(/(\d[\d.\u202f ]*(?:,\d+)?)\s*(€|[A-Za-zäöü]+)/g, "{} $2") : b.replace(/(€|[A-Za-zäöü]+)/g, "{} $1");
+  const t = `${a} = ${r.replace(/\s+/g, " ").trim()}`, l = loeseGroesse(t);
+  return l ? { t, l } : null;
+}
 const GR_ANW = { einfach: "Wandle um.", gemischt: "Wandle um.", komma: "Wandle um.", bruch: "Wandle um.", vergleich: "Setze ein: <, > oder =" };
 function groessenGen(d) {
   const art = d.art || "einfach"; standards(d, GR_ANW, null, art);
@@ -403,12 +445,22 @@ baustein("groessen", {
     { t: "an", k: "gross", l: "Größere Zahlen", gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 30, gen: true }, { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 3 }, { t: "wuerfel" }],
   gen: groessenGen,
+  loeseAufgabe: loeseGroesse,
+  eigen: {
+    titel: "Eigene Aufgaben schreiben", ohne: ["n", "art", "bereiche", "gross"], modusK: "eigenOben",
+    felder: [{ k: "eigGr", l: "Eigene Aufgaben", z: 7, beispiel: "3 m = cm\n3 m 25 cm = cm\n325 cm = m cm\n2,5 kg = g\n½ h = min\n3 m ? 250 cm", platzhalter: "je Zeile eine Aufgabe" }],
+    hinweis: "Rechts nur die Einheiten: 325 cm = m cm · Vergleichen: 3 m ? 250 cm",
+    apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigGr)) { const it = groesseZeile(z0); if (it) ok.push(it); else fehl.push(z0); } d.items = ok; return fehl; },
+  },
   render(d, c) {
     if (!d.items) groessenGen(d);
     const gap = 6, o = { fam: c.fam, size: c.size, loes: c.loes, kasten: false, minW: c.size * PT * 3 }, lh = c.size * PT * 2;
     const its = d.items, sp = Math.max(1, Math.min(d.sp || 2, its.length)), cw = (c.w - gap * (sp - 1)) / sp, proSp = Math.ceil(its.length / sp);
     let svg = "";
-    for (let s = 0; s < sp; s++) its.slice(s * proSp, (s + 1) * proSp).forEach((it, i) => { svg += AB.zeichneAufgabe(it, s * (cw + gap), i * lh + lh * .68, o).svg; });
+    for (let s = 0; s < sp; s++) its.slice(s * proSp, (s + 1) * proSp).forEach((it, i) => {
+      AB.txMeta(loeseGroesse(it.t) ? { frei: true, aufgabe: s * proSp + i } : null);
+      svg += AB.zeichneAufgabe(it, s * (cw + gap), i * lh + lh * .68, o).svg; AB.txMeta(null);
+    });
     return { h: proSp * lh, svg, br: Array.from({ length: proSp }, (_, i) => (i + 1) * lh) };
   },
 });

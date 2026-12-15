@@ -16,7 +16,6 @@ const ARTEN = [
   ["Bis 1000 und weiter", [["plus1000", "Plus bis 1000"], ["minus1000", "Minus bis 1000"], ["pm1000", "Plus und Minus bis 1000"], ["pm1mio", "Plus und Minus bis 1 Million"], ["zehnermal", "Mal mit Zehnerzahlen"], ["runden", "Runden"]]],
   ["Zahlen", [["vergleich20", "Vergleichen bis 20"], ["vergleich100", "Vergleichen bis 100"], ["vergleichterm", "Aufgaben vergleichen"], ["nachbar", "Nachbarzahlen"], ["zehnernachbar", "Nachbarzehner"], ["folge", "Zahlenfolgen"]]],
   ["Größen", [["geld", "Euro und Cent"], ["laenge", "Meter und Zentimeter"], ["gewicht", "Kilogramm und Gramm"], ["zeit", "Stunden und Minuten"]]],
-  ["Eigene", [["eigene", "Eigene Aufgaben"]]],
 ];
 const ARTNAME = Object.fromEntries(ARTEN.flatMap(g => g[1]));
 const pm = (a, b) => Math.random() < .5 ? a() : b();
@@ -64,17 +63,23 @@ const G = {
   gewicht: () => { const kg = z(1, 9), g = z(1, 9) * 100; return { t: `${kg} kg ${g} g = {} g`, l: [kg * 1000 + g] }; },
   zeit: () => { const h = z(1, 3), m = wahl([0, 15, 20, 30, 45]); return pm(() => ({ t: `${h} h ${m} min = {} min`, l: [h * 60 + m] }), () => ({ t: `${h * 60 + m} min = {} h {} min`, l: [h, m] })); },
 };
-/* eigene Zeilen: „3 + 4“, „12 − 5 = 7“, „3 + {4} = 7“ */
-function eigene(text) {
+/* eigene Zeilen: „3 + 4“, „12 − 5 = 7“, „3 + {4} = 7“, „17 : 5“ (mit Rest), „7 + 5 {>} 11“; fehl sammelt nicht Erkanntes */
+function eigene(text, fehl = []) {
+  // nur getippte Kurzformen glätten (3+4, 6*7, 12-5); so Geschriebenes bleibt, wie es ist (Buchaufgaben)
+  const schoen = a => a.trim().replace(/(\d)\s*\*\s*(?=\d)/g, "$1 · ").replace(/(\d)\s*[-–]\s*(?=\d)/g, "$1 − ").replace(/(\d)([+·:×])(?=\d)/g, "$1 $2 ");
   return String(text || "").split("\n").map(s => s.trim()).filter(Boolean).map(s => {
     if (/\{[^}]*\}/.test(s)) { const l = []; const t = s.replace(/\{([^}]*)\}/g, (_, x) => { l.push(x); return "{}"; }); return { t, l }; }
     const [a, e] = s.split("=");
-    const v = e != null && e.trim() ? e.trim() : rechne(a);
-    return { t: `${a.trim()} = {}`, l: [v == null ? "" : typeof v === "number" ? zahl(v) : v] };
-  });
+    if (e != null && e.trim()) return { t: `${schoen(a)} = {}`, l: [e.trim()] };
+    const v = rechne(a), m = a.match(/^\s*(\d+)\s*[:÷]\s*(\d+)\s*$/);
+    if (v != null && !Number.isInteger(v) && m && +m[2] > 0) return { t: `${schoen(a)} = {} R {}`, l: [Math.floor(m[1] / m[2]), m[1] % m[2]] };
+    if (v == null && !/\d/.test(a)) { fehl.push(s); return null; }
+    return { t: `${schoen(a)} = {}`, l: [v == null ? "" : typeof v === "number" ? zahl(v).replace(".", ",") : v] };
+  }).filter(Boolean);
 }
 function paeckchenGen(d) {
-  if (d.art === "eigene") { d.items = eigene(d.eigene); return; }
+  if (d.art === "eigene") { d.art = "plus20"; d.eigenAn = true; }
+  if (d.eigenAn) { if (!d.items) d.items = eigene(d.eigene); return; } // sonst setzt mitEigenen (eigen.apply) die eigenen Aufgaben
   const g = G[d.art] || G.plus20, out = [], gesehen = new Set();
   for (let i = 0; i < d.n * 6 && out.length < d.n; i++) { const it = g(d); if (gesehen.has(it.t) && i < d.n * 5) continue; gesehen.add(it.t); out.push(it); }
   d.items = out;
@@ -111,6 +116,7 @@ const breiteAufgabe = (it, o) => aufgabeRuns(it, o).reduce((s, r) => s + (r.t !=
 const AUFBAU = [["zufall", "Gemischt"], ["entdecker", "Entdecker"], ["janein", "Ja oder nein"], ["stoerung", "Störung"], ["fortsetzen", "Fortsetzen"], ["erfinden", "Erfinden"]];
 const STANDARD_ANW = ["Rechne.", ...Object.values(AB.PAECKCHEN_ANW)], STANDARD_FRAGE = [...Object.values(AB.PAECKCHEN_FRAGE), ...Object.values(AB.FRAGE_MUSTER)];
 function paeckchenAlles(d) {
+  if (d.art === "eigene") { d.art = "plus20"; d.eigenAn = true; } // ältere Blätter: „Eigene Aufgaben“ war eine Aufgabenart
   if (STANDARD_ANW.includes(d.anw ?? "Rechne.")) d.anw = d.aufbau && d.aufbau !== "zufall" ? AB.PAECKCHEN_ANW[d.aufbau] : "Rechne.";
   if (!d.aufbau || d.aufbau === "zufall") { d.packs = null; paeckchenGen(d); return; }
   if (!d.n || d.n > 8) d.n = 5;
@@ -127,8 +133,7 @@ baustein("paeckchen", {
   f: [{ t: "wahl", k: "aufbau", l: "Aufbau", o: AUFBAU, gen: true },
     { t: "katwahl", k: "art", l: "Aufgaben", o: ARTEN, gen: true, wenn: d => !d.aufbau || d.aufbau === "zufall" },
     { t: "zahl", k: "reihe", l: "Einmaleins-Reihe (0 = gemischt)", min: 0, max: 10, gen: true, wenn: d => (!d.aufbau || d.aufbau === "zufall") ? ["mal", "geteilt", "malgeteilt", "platzmal", "rest"].includes(d.art) : (d.op === "·" || d.op === ":") },
-    { t: "lang", k: "eigene", l: "Eigene Aufgaben (je Zeile; {x} = Lücke)", zeilen: 6, gen: true, wenn: d => (!d.aufbau || d.aufbau === "zufall") && d.art === "eigene" },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 60, gen: true, wenn: d => (!d.aufbau || d.aufbau === "zufall") && d.art !== "eigene" },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 60, gen: true, wenn: d => !d.aufbau || d.aufbau === "zufall" },
     { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 6, wenn: d => !d.aufbau || d.aufbau === "zufall" },
     { t: "wahl", k: "op", l: "Rechenart", o: [["+", "Plus"], ["−", "Minus"], ["·", "Mal"], [":", "Geteilt"]], gen: true, wenn: d => d.aufbau && d.aufbau !== "zufall" },
     { t: "katwahl", k: "muster", l: "Muster", o: d => [[{ "+": "Plus", "−": "Minus", "·": "Mal", ":": "Geteilt" }[d.op] || "Plus", AB.musterListe(d.op)]], gen: true, wenn: d => d.aufbau && d.aufbau !== "zufall" },
@@ -141,8 +146,14 @@ baustein("paeckchen", {
     { t: "text", k: "bedingung", l: "Bedingung zum Erfinden", wenn: d => d.aufbau === "erfinden" },
     { t: "wahl", k: "form", l: "Antwortfeld", o: [["linie", "Linie"], ["kasten", "Kästchen"]] },
     ...AB.FRAGE_FELDER(),
-    { t: "wuerfel", wenn: d => d.art !== "eigene" || (d.aufbau && d.aufbau !== "zufall") }],
+    { t: "wuerfel", wenn: d => !d.eigenAn || (d.aufbau && d.aufbau !== "zufall") }],
   gen: paeckchenAlles,
+  eigen: {
+    modusK: "aufbau", modi: ["zufall"], ohne: ["n", "art", "reihe"], titel: "Eigene Aufgaben schreiben",
+    felder: [{ k: "eigene", l: "Eigene Aufgaben", z: 7, modi: ["zufall"], beispiel: "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13", platzhalter: "je Zeile eine Aufgabe" }],
+    hinweis: "Lücke woanders: {8} + 5 = 13 · Vergleichen: 7 + 5 {>} 11",
+    apply(d) { if (d.aufbau && d.aufbau !== "zufall") return []; const fehl = []; d.items = eigene(d.eigene, fehl); d.packs = null; return fehl; },
+  },
   render(d, c) {
     if (!d.items && !d.packs) paeckchenAlles(d);
     const gap = 6, o = { fam: c.fam, size: c.size, loes: c.loes, kasten: d.form === "kasten", minW: c.size * PT * 2.2 };
@@ -248,6 +259,18 @@ function schriftGen(d) {
     const b = d.zweistellig ? z(11, 25) : z(2, 9), q = z(Math.ceil(min / b) + 1, Math.floor(max / b)); return { zs: [b * q, b], rest: d.mitRest ? z(1, b - 1) : 0 };
   }).map(it => (it.rest ? { zs: [it.zs[0] + it.rest, it.zs[1]] } : it));
 }
+/* eigene oder geänderte Zahlen prüfen (leer = in Ordnung) */
+function schriftPruefe(op, zs) {
+  if (zs.some(v => !Number.isInteger(v) || v < 1)) return "Bitte ganze Zahlen ab 1";
+  if (zs.some(v => v > 999999)) return "Höchstens 999 999";
+  if (op === "+") return zs.length >= 2 && zs.length <= 4 ? "" : "Zwei bis vier Zahlen";
+  if (zs.length !== 2) return "Zwei Zahlen";
+  if (op === "−" && zs[0] <= zs[1]) return "Die erste Zahl muss größer sein";
+  if (op === ":" && zs[1] > 99) return "Höchstens durch eine zweistellige Zahl teilen";
+  if (op === ":" && zs[0] < zs[1]) return "Die erste Zahl muss größer sein";
+  if (op === "·" && zs[1] > 999) return "Der zweite Faktor höchstens dreistellig";
+  return "";
+}
 /* Gitterbelegung einer Aufgabe: Liste von {r, c, t, farbe, klein} und Linien */
 /* Kommazahlen (Geld, Längen, Gewichte): it.k Nachkommastellen – die Zahlen stehen ganzzahlig in der kleinsten Einheit
    (2,48 € → 248); das Komma sitzt ohne eigenes Kästchen auf der Kästchengrenze; it.e Einheit hinter der Zahl */
@@ -260,7 +283,7 @@ function schriftZellen(it, op, loes) {
   if (op === "+" || op === "−") {
     const zs = it.zs, e = op === "+" ? zs.reduce((a, b) => a + b, 0) : zs.slice(1).reduce((a, b) => a - b, zs[0]);
     const breite = Math.max(...zs.map(lang), lang(e)) + 1, end = breite;
-    zs.forEach((n, i) => { setzeZahl(i, end, n); einheit(i, end + 1); });
+    zs.forEach((n, i) => { setzeZahl(i, end, n, { zi: i }); einheit(i, end + 1); });
     out.push({ r: zs.length - 1, c: 0, t: op });
     if (op === "−" && zs.length > 2) for (let i = 1; i < zs.length - 1; i++) out.push({ r: i, c: 0, t: op });
     const rU = zs.length, rE = zs.length + 1;
@@ -276,11 +299,11 @@ function schriftZellen(it, op, loes) {
   }
   if (op === "·") {
     const [a, b] = it.zs, sa = mitNull(a, k), la = sa.length, lb = String(b).length, off = 1;
-    [...sa].forEach((t, i) => out.push({ r: 0, c: off + i, t }));
+    [...sa].forEach((t, i) => out.push({ r: 0, c: off + i, t, zi: 0 }));
     if (k) out.push({ r: 0, c: off + la - k, komma: true });
     let x = off + la; if (it.e) { out.push({ r: 0, c: x, t: it.e, links: true }); x += it.e.length > 1 ? 2 : 1; }
     out.push({ r: 0, c: x, t: "·" });
-    String(b).split("").forEach((t, i) => out.push({ r: 0, c: x + 1 + i, t }));
+    String(b).split("").forEach((t, i) => out.push({ r: 0, c: x + 1 + i, t, zi: 1 }));
     const end = x + lb;
     linien.push({ r: 1, von: 0, bis: end + 1 });
     let r = 1;
@@ -292,12 +315,12 @@ function schriftZellen(it, op, loes) {
   }
   // Division
   const [a, b] = it.zs, sa = mitNull(a, k), q = Math.floor(a / b), rest = a % b, sq = mitNull(q, k);
-  [...sa].forEach((t, i) => out.push({ r: 0, c: i, t }));
+  [...sa].forEach((t, i) => out.push({ r: 0, c: i, t, zi: 0 }));
   if (k) out.push({ r: 0, c: sa.length - k, komma: true });
   let x = sa.length; if (it.e) { out.push({ r: 0, c: x, t: it.e, links: true }); x += it.e.length > 1 ? 2 : 1; }
   const eq = x + String(b).length + 1;
   out.push({ r: 0, c: x, t: ":" });
-  String(b).split("").forEach((t, i) => out.push({ r: 0, c: x + 1 + i, t }));
+  String(b).split("").forEach((t, i) => out.push({ r: 0, c: x + 1 + i, t, zi: 1 }));
   out.push({ r: 0, c: eq, t: "=" });
   const qEnde = eq + sq.length + (it.e ? (it.e.length > 1 ? 2 : 1) : 0);
   if (!loes) return { out, linien, rows: 2 * String(q).length + 2, cols: qEnde + (rest ? 4 : 1) };
@@ -337,6 +360,18 @@ baustein("schriftlich", {
     { t: "an", k: "mitRest", l: "Mit Rest", gen: true, wenn: d => d.op === ":" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "zahl", k: "plusZ", l: "Zusätzliche Kästchenreihen", min: 0, max: 40 }, { t: "wuerfel" }],
   gen(d) { d.stellen = +d.stellen; d.summanden = +d.summanden; schriftGen(d); },
+  zahlEdit(d, [i, zi], v) {
+    const it = d.items?.[i]; if (!it || it.k) return false;
+    if (!Number.isInteger(v) || v < 1) return "Bitte eine ganze Zahl ab 1"; if (v > 999999) return "Höchstens 999 999";
+    const zs = it.zs.slice(); zs[zi] = v; const r = schriftPruefe(d.op, zs); if (r) return r;
+    d.items[i] = { ...it, zs }; return true;
+  },
+  eigen: {
+    titel: "Eigene Aufgaben schreiben", modusK: "op", ohne: ["n", "stellen", "summanden", "zweistellig", "mitRest", "aufbau"],
+    felder: [{ k: "eigSchr", l: "Eigene Aufgaben", z: 4, beispiel: d => ({ "+": "345 + 278\n1 206 + 589", "−": "723 − 458\n1 000 − 274", "·": "256 · 3\n147 · 12", ":": "936 : 4\n875 : 7" })[d.op || "+"], platzhalter: "je Zeile eine Aufgabe" }],
+    hinweis: d => d.op === ":" ? "Rest ist erlaubt" : d.op === "−" || d.op === "·" || d.op === ":" ? "" : "Auch mit drei Zahlen",
+    apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigSchr)) { const a = AB.leseAufgabe(z0); if (!a || a.op !== (d.op || "+") || schriftPruefe(a.op, a.zs)) fehl.push(z0); else ok.push({ zs: a.zs }); } d.items = ok; return fehl; },
+  },
   render(d, c) {
     if (!d.items) schriftGen(d);
     const k = 5, ops = d.items.map(it => schriftZellen(it, d.op, c.loes));
@@ -350,8 +385,10 @@ baustein("schriftlich", {
       const gx = (i % proZ) * cols + 1, gy = Math.floor(i / proZ) * rows + 1;
       for (const e of o.out) {
         if (e.komma) { const xk = (gx + e.c) * k, yk = (gy + e.r + .8) * k; svg += `<path d="M${r2(xk + .1)} ${r2(yk - .45)}c.28.32.22.98-.55 1.45" fill="none" stroke="${e.farbe || FARBE.tinte}" stroke-width=".5" stroke-linecap="round"/>`; continue; }
+        AB.txMeta(e.zi != null && !e.farbe && !d.items[i].k ? { z: [i, e.zi], alt: d.items[i].zs[e.zi] } : null);
         svg += txt((gx + e.c + (e.links ? .12 : .5)) * k, (gy + e.r + (e.klein ? .55 : .8)) * k, e.t, { fam: c.fam, size: e.klein ? fs * .6 : e.links && e.t.length > 1 ? fs * .8 : fs, farbe: e.farbe || FARBE.tinte, anchor: e.links ? undefined : "mitte" });
       }
+      AB.txMeta(null);
       for (const l of o.linien) svg += S.linie((gx + l.von) * k + .3, (gy + l.r) * k, (gx + l.bis) * k - .3, (gy + l.r) * k, { d: .45, farbe: l.farbe || FARBE.tinte });
     });
     const br = []; for (let i = 1; i <= zeilen; i++) br.push(i * rows * k + (i === zeilen ? k : 0));

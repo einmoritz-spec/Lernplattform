@@ -334,6 +334,15 @@ function wegRows(op, weg, a, b) {
   if (weg === "ergaenzen") { const t = Math.ceil(b / 10) * 10, r = [[b, "+", t - b, "=", t]]; if (a10 > t) r.push([t, "+", a10 - t, "=", a10]); r.push([a10, "+", a - a10, "=", a]); return r; }
   return [[a, "−", n, "=", a - n], [a - n, "+", dd, "=", a - b]];
 }
+function rwEigen(d, zs, op) {
+  const soll = { plus: "+", minus: "−", mal: "·" }[d.op || "plus"], name = { "+": "Plusaufgaben", "−": "Minusaufgaben", "·": "Malaufgaben" }[soll];
+  if (zs.length !== 2 || op !== soll) return `Hier sind es ${name} – die Rechenart oben umstellen`;
+  const [a, b] = zs; if (!(a > 0 && b > 0)) return "Bitte Zahlen größer als 0";
+  if (soll === "−" && a <= b) return "Beim Minus muss die erste Zahl größer sein";
+  if (soll === "·" && (a < 10 || a > 99 || b > 9)) return "Zweistellige Zahl mal einstellige Zahl, z. B. 23 · 4";
+  if (a > 9999 || b > 9999) return "Höchstens 9 999";
+  return [a, b];
+}
 const NAMEN2 = ["Mia", "Ben", "Lea", "Tom", "Zoe", "Paul"];
 baustein("rechenwege", {
   name: "Rechenwege", kat: "mathe", such: "rechenwege halbschriftlich schrittweise stellenweise hilfsaufgabe ergänzen rechnen strategie rechenweg vergleichen",
@@ -344,6 +353,13 @@ baustein("rechenwege", {
     { t: "wahl", k: "weg", l: "Rechenweg", o: [["schritt", "Schrittweise"], ["stellen", "Stellenweise"], ["hilfs", "Hilfsaufgabe"], ["ergaenzen", "Ergänzen"]], wenn: d => d.modus === "rechnen" },
     { t: "wahl", k: "bis", l: "Zahlenraum", o: [["100", "bis 100"], ["1000", "bis 1 000"]], gen: true, wenn: d => d.op !== "mal" }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true },
     { t: "an", k: "fehler", l: "Ein Weg enthält einen Fehler", wenn: d => d.modus === "vergleichen" }, { t: "wuerfel" }],
+  aufgabeSetzen(d, i, neu) { const a = AB.leseAufgabe(neu); if (!a) return "Bitte so schreiben: 45 + 37"; const r = rwEigen(d, a.zs, a.op); if (typeof r === "string") return r; d.items[i] = r; return true; },
+  eigen: {
+    titel: "Eigene Aufgaben schreiben", modusK: "modus", modi: ["rechnen"], ohne: ["n", "bis"],
+    felder: [{ k: "eigRw", l: "Eigene Aufgaben", z: 5, beispiel: d => ({ plus: "45 + 37\n28 + 46\n63 + 29", minus: "82 − 37\n71 − 26\n94 − 58", mal: "23 · 4\n36 · 5\n47 · 3" })[d.op || "plus"], platzhalter: "je Zeile eine Aufgabe" }],
+    hinweis: d => d.op === "mal" ? "Zweistellig mal einstellig" : "",
+    apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigRw)) { const a = AB.leseAufgabe(z0), r = a && rwEigen(d, a.zs, a.op); if (r && typeof r !== "string") ok.push(r); else fehl.push(z0); } d.items = ok; return fehl; },
+  },
   gen(d) {
     const a = [], n = d.n || 4, gr = d.bis === "1000";
     for (let i = 0; i < n * 6 && a.length < n; i++) {
@@ -373,7 +389,7 @@ baustein("rechenwege", {
     const w = d.weg || WEGE[op][0][0], name = WEGE[op].find(x => x[0] === w)?.[1] || "";
     svg += txt(0, 4.5, name + ": ", { ...o, b: true, size: c.size * .9, farbe: "#2d6cdf" }) + txt(txtBreite(name + ": ", { ...o, b: true, size: c.size * .9 }), 4.5, WTIPP[w] || "", { ...o, size: c.size * .8, farbe: G }); y = 8;
     const r = zellen(c, items, 86, ([a, b], i) => {
-      let s2 = txt(0, bh / 2 + K(c) * .35, `${a} ${sym} ${b} =`, { ...o, b: true }) + kasten(txtBreite(`${a} ${sym} ${b} =`, { ...o, b: true }) + 3, 0, bw(op === "plus" ? a + b : op === "minus" ? a - b : a * b), bh, op === "plus" ? a + b : op === "minus" ? a - b : a * b, c); let yy = bh + 3;
+      AB.txMeta({ frei: true, aufgabe: i }); let s2 = txt(0, bh / 2 + K(c) * .35, `${a} ${sym} ${b} =`, { ...o, b: true }); AB.txMeta(null); s2 = s2 + kasten(txtBreite(`${a} ${sym} ${b} =`, { ...o, b: true }) + 3, 0, bw(op === "plus" ? a + b : op === "minus" ? a - b : a * b), bh, op === "plus" ? a + b : op === "minus" ? a - b : a * b, c); let yy = bh + 3;
       wegRows(op, w, a, b).forEach((row, q) => { const toks = row.map((v, k) => k === 1 || k === 3 ? String(v) : (q === 0 && k === 0 && (v === a || v === b) ? String(v) : { k: fmt(v), w: bw(v) })); s2 += reihe(toks, 4, yy, bh, c).svg; yy += bh + 2; });
       return { svg: s2, h: yy };
     }, 8, 6);
@@ -384,12 +400,31 @@ baustein("rechenwege", {
 /* =====================================================================
    Aufgabenfamilien
    ===================================================================== */
+/* Aufgabenfamilie: eine Zahl im Dreieck ändern – oben das Ergebnis, unten die zwei Zahlen */
+function famSetze(d, [a, b, t], k, v) {
+  const mal = d.op === "mal";
+  if (k === 0) a = v; else if (k === 1) b = v;
+  else { t = v; if (mal) { if (t % a === 0) b = t / a; else if (t % b === 0) a = t / b; else return `${t} lässt sich nicht durch ${a} oder ${b} teilen`; } else { if (t > a) b = t - a; else if (t > b) a = t - b; else return "Oben steht das Ergebnis – es muss größer sein als die Zahlen unten"; } }
+  if (k !== 2) t = mal ? a * b : a + b;
+  if (a === b) return "Bei gleichen Zahlen gibt es keine ganze Familie – zwei verschiedene Zahlen wählen";
+  return [a, b, t];
+}
 baustein("familie", {
   name: "Aufgabenfamilien", kat: "mathe", such: "aufgabenfamilie umkehraufgabe tauschaufgabe dreieck plus minus mal geteilt zusammenhang",
   ic: "M12 4l7 14H5zM12 4v4M9 18v-3M15 18v-3",
   neu: () => ({ anw: "Schreibe die Aufgabenfamilie auf.", op: "plus", modus: "schreiben", max: "20", n: 4, items: [] }),
   f: [{ t: "wahl", k: "op", l: "Rechenart", o: [["plus", "Plus und Minus"], ["mal", "Mal und Geteilt"]], gen: true }, { t: "wahl", k: "modus", l: "Aufgabe", o: [["schreiben", "Aufgaben schreiben"], ["ergaenzen", "Lücken ergänzen"]] },
     { t: "wahl", k: "max", l: "Zahlenraum", o: [["10", "bis 10"], ["20", "bis 20"], ["100", "bis 100"]], gen: true, wenn: d => d.op === "plus" }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true }, { t: "wuerfel" }],
+  zahlEdit(d, [i, k], v) {
+    const it = d.items?.[i]; if (!it) return false; if (!Number.isInteger(v) || v < 1) return "Bitte eine ganze Zahl ab 1";
+    const r = famSetze(d, it, k, v); if (typeof r === "string") return r; d.items[i] = r; return true;
+  },
+  eigen: {
+    titel: "Eigene Aufgaben schreiben", modusK: "op", ohne: ["n", "max"],
+    felder: [{ k: "eigFam", l: "Eigene Aufgaben", z: 4, beispiel: d => d.op === "mal" ? "3 · 7\n4 · 6\n8 · 5" : "8 + 5\n6 + 9\n12 + 7", platzhalter: "z. B. 8 + 5" }],
+    hinweis: "",
+    apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigFam)) { const zs = (z0.match(/\d+/g) || []).map(Number); if (zs.length !== 2 || zs.some(x => x < 1) || zs[0] === zs[1]) fehl.push(z0); else ok.push([zs[0], zs[1], d.op === "mal" ? zs[0] * zs[1] : zs[0] + zs[1]]); } d.items = ok; return fehl; },
+  },
   gen(d) {
     const n = d.n || 4, a = [], mx = +d.max || 20;
     for (let i = 0; i < n * 8 && a.length < n; i++) { let x, y; if (d.op === "mal") { x = nz(2, 9); y = nz(2, 9); } else { x = nz(2, mx - 3); y = nz(2, mx - x); } if (x === y || a.some(t => t[0] === x && t[1] === y || t[0] === y && t[1] === x)) continue; a.push([x, y, d.op === "mal" ? x * y : x + y]); }
@@ -399,7 +434,7 @@ baustein("familie", {
     const bh = K(c) * 1.2 + 2.5, mal = d.op === "mal", pl = mal ? "·" : "+", mi = mal ? ":" : "−";
     return zellen(c, d.items || [], 78, ([a, b, t], i) => {
       let svg = S.pfad("M2 24L12 2L22 24z", { farbe: T, d: .45, fill: "#f4f8fe" }), o = { fam: c.fam, size: c.size, anchor: "mitte", b: true };
-      [[12, 9, t], [6, 22, a], [18, 22, b]].forEach(([x, y, v]) => svg += S.kreis(x, y, 4.2, { fill: "#fff", d: .35 }) + txt(x, y + K(c) * .3, String(v), { ...o, size: c.size * .8 }));
+      [[12, 9, t, 2], [6, 22, a, 0], [18, 22, b, 1]].forEach(([x, y, v, k]) => { svg += S.kreis(x, y, 4.2, { fill: "#fff", d: .35 }); AB.txMeta({ z: [i, k] }); svg += txt(x, y + K(c) * .3, String(v), { ...o, size: c.size * .8 }); AB.txMeta(null); });
       const eq = [[a, pl, b, t], [b, pl, a, t], [t, mi, a, b], [t, mi, b, a]]; let y = 0;
       eq.forEach((e, q) => { const bk = [0, 2, 4][(q + i) % 3]; const parts = [e[0], e[1], e[2], "=", e[3]].map((v, k) => k === 1 || k === 3 ? String(v) : (d.modus === "ergaenzen" && k !== bk ? String(v) : { k: v, w: 10 })); svg += reihe(parts, 30, y, bh, c).svg; y += bh + 2; });
       return { svg, h: Math.max(26, y) };
