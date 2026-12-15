@@ -6,7 +6,7 @@ art: der
 latein: Salmo salar
 gruppe: Fische
 untergruppe: Lachse und Forellen
-lebensraum: F, M
+lebensraum: B,F,M
 kern: ja
 bild: sachunterricht/tpw/fische/atlantischer-lachs.webp
 fotos: Frank Hecker
@@ -27,7 +27,7 @@ art: die
 latein: Salmo trutta fario
 gruppe: Fische
 untergruppe: Lachse und Forellen
-lebensraum: F, S
+lebensraum: S,B,F
 kern: ja
 bild: sachunterricht/tpw/fische/bachforelle.webp
 fotos: Frank Hecker
@@ -48,7 +48,7 @@ art: die
 latein: Salmo trutta lacustris
 gruppe: Fische
 untergruppe: Lachse und Forellen
-lebensraum: S, F
+lebensraum: S,B,F
 bild: sachunterricht/tpw/fische/seeforelle.webp
 fotos: Frank Hecker
 stand: fertig
@@ -67,7 +67,7 @@ art: die
 latein: Salmo trutta trutta
 gruppe: Fische
 untergruppe: Lachse und Forellen
-lebensraum: F, M
+lebensraum: B,F,M
 bild: sachunterricht/tpw/fische/meerforelle.webp
 fotos: Frank Hecker
 stand: fertig
@@ -87,7 +87,7 @@ art: die
 latein: Oncorhynchus mykiss
 gruppe: Fische
 untergruppe: Lachse und Forellen
-lebensraum: F, S
+lebensraum: S,B,F
 kern: ja
 bild: sachunterricht/tpw/fische/regenbogenforelle.webp
 fotos: Frank Hecker
@@ -110,7 +110,7 @@ art: die
 latein: Thymallus thymallus
 gruppe: Fische
 untergruppe: Lachse und Forellen
-lebensraum: F
+lebensraum: B,F
 kern: ja
 bild: sachunterricht/tpw/fische/aesche.webp
 fotos: Frank Hecker
@@ -131,7 +131,7 @@ art: der
 latein: Anguilla anguilla
 gruppe: Fische
 untergruppe: Weitere Süßwasserfische
-lebensraum: S, F, M
+lebensraum: S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/fische/aal.webp
 fotos: Frank Hecker
@@ -152,7 +152,7 @@ art: der
 latein: Esox lucius
 gruppe: Fische
 untergruppe: Weitere Süßwasserfische
-lebensraum: S, F, M
+lebensraum: T,S,F,M
 kern: ja
 bild: sachunterricht/tpw/fische/hecht.webp
 fotos: Frank Hecker
@@ -194,7 +194,7 @@ art: der
 latein: Cyprinus carpio
 gruppe: Fische
 untergruppe: Karpfenfische
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/fische/karpfen.webp
 fotos: Frank Hecker
@@ -215,7 +215,7 @@ art: die
 latein: Carassius carassius
 gruppe: Fische
 untergruppe: Karpfenfische
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/fische/karausche.webp
 fotos: Frank Hecker
@@ -236,7 +236,7 @@ art: die
 latein: Tinca tinca
 gruppe: Fische
 untergruppe: Karpfenfische
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/fische/schleie.webp
 fotos: Frank Hecker
@@ -257,7 +257,7 @@ alias: Blei, Brasse
 latein: Abramis brama
 gruppe: Fische
 untergruppe: Karpfenfische
-lebensraum: S, F, M
+lebensraum: S,F,M
 kern: ja
 bild: sachunterricht/tpw/fische/brachse.webp
 fotos: Frank Hecker
@@ -278,7 +278,7 @@ art: der
 latein: Squalius cephalus
 gruppe: Fische
 untergruppe: Karpfenfische
-lebensraum: S, F
+lebensraum: S,B,F
 kern: ja
 bild: sachunterricht/tpw/fische/doebel.webp
 fotos: Frank Hecker
@@ -300,7 +300,7 @@ alias: Plötze
 latein: Rutilus rutilus
 gruppe: Fische
 untergruppe: Karpfenfische
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/fische/rotauge.webp
 fotos: Frank Hecker
@@ -321,7 +321,7 @@ art: die
 latein: Scardinius erythrophtalmus
 gruppe: Fische
 untergruppe: Karpfenfische
-lebensraum: S, F
+lebensraum: S,F
 kern: ja
 bild: sachunterricht/tpw/fische/rotfeder.webp
 fotos: Frank Hecker
@@ -342,7 +342,7 @@ art: das
 latein: Leucaspius delineatus
 gruppe: Fische
 untergruppe: Karpfenfische
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/fische/moderlieschen.webp
 fotos: Frank Hecker
@@ -362,7 +362,7 @@ art: die
 latein: Phoxinus phoxinus
 gruppe: Fische
 untergruppe: Karpfenfische
-lebensraum: S, F
+lebensraum: S,B,F
 kern: ja
 bild: sachunterricht/tpw/fische/elritze.webp
 fotos: Frank Hecker
@@ -383,7 +383,7 @@ art: der
 latein: Gobio gobio
 gruppe: Fische
 untergruppe: Karpfenfische
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/fische/gruendling.webp
 fotos: Frank Hecker
@@ -404,7 +404,7 @@ art: der
 latein: Rhodeus amarus,
 gruppe: Fische
 untergruppe: Karpfenfische
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/fische/bitterling.webp
 fotos: Frank Hecker
@@ -425,7 +425,7 @@ alias: Schmerle, Bartgrundel
 latein: Barbatula barbatula
 gruppe: Fische
 untergruppe: Weitere Süßwasserfische
-lebensraum: S, F
+lebensraum: S,B,F
 bild: sachunterricht/tpw/fische/bachschmerle.webp
 fotos: Frank Hecker
 stand: fertig
@@ -446,7 +446,7 @@ alias: Mühlkoppe
 latein: Cottus gobio
 gruppe: Fische
 untergruppe: Weitere Süßwasserfische
-lebensraum: S, F
+lebensraum: S,B,F
 kern: ja
 bild: sachunterricht/tpw/fische/groppe.webp
 fotos: Frank Hecker
@@ -466,7 +466,7 @@ art: der
 latein: Gasterosteus aculeatus
 gruppe: Fische
 untergruppe: Weitere Süßwasserfische
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/fische/dreistachliger-stichling.webp
 fotos: Frank Hecker
@@ -487,7 +487,7 @@ alias: Neunstachliger Stichling
 latein: Pungitius pungitius
 gruppe: Fische
 untergruppe: Weitere Süßwasserfische
-lebensraum: S, F, M
+lebensraum: T,S,F,M
 bild: sachunterricht/tpw/fische/zwergstichling.webp
 fotos: Frank Hecker
 stand: fertig
@@ -508,7 +508,7 @@ alias: Waller
 latein: Silurus glanis
 gruppe: Fische
 untergruppe: Weitere Süßwasserfische
-lebensraum: S, F, M
+lebensraum: S,F,M
 kern: ja
 bild: sachunterricht/tpw/fische/wels.webp
 fotos: Frank Hecker
@@ -529,7 +529,7 @@ art: der
 latein: Gymnocephalus cernua
 gruppe: Fische
 untergruppe: Barsche
-lebensraum: S, F, M
+lebensraum: S,F,M
 kern: ja
 bild: sachunterricht/tpw/fische/kaulbarsch.webp
 fotos: Frank Hecker
@@ -550,7 +550,7 @@ art: der
 latein: Perca fluviatilis
 gruppe: Fische
 untergruppe: Barsche
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/fische/flussbarsch.webp
 fotos: Frank Hecker
@@ -570,7 +570,7 @@ art: der
 latein: Sander lucioperca
 gruppe: Fische
 untergruppe: Barsche
-lebensraum: S, F, M
+lebensraum: S,F,M
 kern: ja
 bild: sachunterricht/tpw/fische/zander.webp
 fotos: Frank Hecker
@@ -854,7 +854,7 @@ art: die
 latein: Platichthys flesus
 gruppe: Fische
 untergruppe: Meeresfische
-lebensraum: M, F
+lebensraum: F,M
 kern: ja
 bild: sachunterricht/tpw/fische/flunder.webp
 fotos: Frank Hecker

@@ -6,7 +6,7 @@ art: der
 latein: Castor fiber
 gruppe: Säugetiere
 untergruppe: Nagetiere
-lebensraum: S, F
+lebensraum: S,B,F
 kern: ja
 bild: sachunterricht/tpw/saeugetiere/biber-b.webp, sachunterricht/tpw/saeugetiere/biber-a.webp
 fotos: Frank Hecker; Thomas Gretler
@@ -29,7 +29,7 @@ alias: Bisamratte
 latein: Ondatra zibethicus
 gruppe: Säugetiere
 untergruppe: Nagetiere
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/saeugetiere/bisam.webp
 fotos: Pierre Bona
@@ -52,7 +52,7 @@ alias: Sumpfbiber
 latein: Myocastor coypus
 gruppe: Säugetiere
 untergruppe: Nagetiere
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/saeugetiere/nutria.webp
 fotos: Wolfgang Buchhorn/Frank Hecker
@@ -74,7 +74,7 @@ art: die
 latein: Rattus norvegicus
 gruppe: Säugetiere
 untergruppe: Nagetiere
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/saeugetiere/wanderratte.webp
 fotos: Frank Hecker
@@ -97,7 +97,7 @@ art: die
 latein: Arvicola amphibius
 gruppe: Säugetiere
 untergruppe: Nagetiere
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/saeugetiere/schermaus.webp
 fotos: Frank Hecker
@@ -118,7 +118,7 @@ art: die
 latein: Neomys fodiens
 gruppe: Säugetiere
 untergruppe: Spitzmaus und Fledermaus
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/saeugetiere/wasserspitzmaus.webp
 fotos: Frank Hecker
@@ -139,7 +139,7 @@ art: die
 latein: Myotis daubentonii
 gruppe: Säugetiere
 untergruppe: Spitzmaus und Fledermaus
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/saeugetiere/wasserfledermaus.webp
 fotos: Wolfgang Buchhorn/Frank Hecker
@@ -160,7 +160,7 @@ art: der
 latein: Lutra lutra
 gruppe: Säugetiere
 untergruppe: Marder
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/saeugetiere/fischotter.webp
 fotos: Frank Hecker
@@ -183,7 +183,7 @@ alias: Iltis
 latein: Mustela putorius
 gruppe: Säugetiere
 untergruppe: Marder
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/saeugetiere/waldiltis.webp
 fotos: Frank Hecker

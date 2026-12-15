@@ -6,7 +6,7 @@ art: die
 latein: Alnus incana
 gruppe: Pflanzen
 untergruppe: Bäume und Sträucher
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/pflanzen/grau-erle.webp
 fotos: Thomas Gretler
 familie: Birkengewächse
@@ -26,7 +26,7 @@ art: die
 latein: Alnus glutinosa
 gruppe: Pflanzen
 untergruppe: Bäume und Sträucher
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/schwarz-erle.webp
 fotos: Frank Hecker
@@ -47,7 +47,7 @@ art: die
 latein: Populus nigra
 gruppe: Pflanzen
 untergruppe: Bäume und Sträucher
-lebensraum: F, S
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/pflanzen/schwarz-pappel.webp
 fotos: Frank Hecker
 familie: Weidengewächse
@@ -67,7 +67,7 @@ art: die
 latein: Salix alba
 gruppe: Pflanzen
 untergruppe: Bäume und Sträucher
-lebensraum: F, S
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/silber-weide.webp
 fotos: Frank Hecker
@@ -151,7 +151,7 @@ art: der
 latein: Hippophae rhamnoides
 gruppe: Pflanzen
 untergruppe: Bäume und Sträucher
-lebensraum: M, S
+lebensraum: T,S,M
 kern: ja
 bild: sachunterricht/tpw/pflanzen/sanddorn.webp
 fotos: Frank Hecker
@@ -172,7 +172,7 @@ art: der
 latein: Typha latifolia
 gruppe: Pflanzen
 untergruppe: Gräser und Seggen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/breitblaettriger-rohrkolben.webp
 fotos: Thomas Gretler
@@ -194,7 +194,7 @@ alias: Gewöhnliches Schilf
 latein: Phragmites australis
 gruppe: Pflanzen
 untergruppe: Gräser und Seggen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/schilfrohr.webp
 fotos: Thomas Gretler
@@ -215,7 +215,7 @@ art: das
 latein: Phalaris arundinacea
 gruppe: Pflanzen
 untergruppe: Gräser und Seggen
-lebensraum: S, F
+lebensraum: S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/rohr-glanzgras.webp
 fotos: Thomas Gretler
@@ -236,7 +236,7 @@ art: der
 latein: Glyceria maxima
 gruppe: Pflanzen
 untergruppe: Gräser und Seggen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/pflanzen/wasser-schwaden.webp
 fotos: Frank Hecker
 familie: Süßgräser
@@ -341,7 +341,7 @@ art: das
 latein: Eriophorum vaginatum
 gruppe: Pflanzen
 untergruppe: Gräser und Seggen
-lebensraum: S
+lebensraum: T
 kern: ja
 bild: sachunterricht/tpw/pflanzen/scheidiges-wollgras.webp
 fotos: Frank Hecker
@@ -362,7 +362,7 @@ art: das
 latein: Eriophorum angustifolium
 gruppe: Pflanzen
 untergruppe: Gräser und Seggen
-lebensraum: S
+lebensraum: T
 bild: sachunterricht/tpw/pflanzen/schmalblaettriges-wollgras.webp
 fotos: Frank Hecker
 familie: Sauergräser
@@ -383,7 +383,7 @@ alias: Strandbinse
 latein: Bolboschoenus maritimus
 gruppe: Pflanzen
 untergruppe: Gräser und Seggen
-lebensraum: M, S, F
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/pflanzen/strandsimse.webp
 fotos: Thomas Gretler
 familie: Sauergräser
@@ -404,7 +404,7 @@ alias: Teichbinse
 latein: Schoenoplectus lacustris
 gruppe: Pflanzen
 untergruppe: Gräser und Seggen
-lebensraum: S, F
+lebensraum: T,S,F
 bild: sachunterricht/tpw/pflanzen/gewoehnliche-teichsimse.webp
 fotos: Frank Hecker
 familie: Sauergräser
@@ -424,7 +424,7 @@ art: die
 latein: Carex elata
 gruppe: Pflanzen
 untergruppe: Gräser und Seggen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/steife-segge.webp
 fotos: Frank Hecker
@@ -445,7 +445,7 @@ art: die
 latein: Carex rostrata
 gruppe: Pflanzen
 untergruppe: Gräser und Seggen
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/pflanzen/schnabel-segge.webp
 fotos: Blickwinkel über Hecker
 familie: Sauergräser
@@ -486,7 +486,7 @@ art: der
 latein: Salvinia natans
 gruppe: Pflanzen
 untergruppe: Farne, Moose, Algen
-lebensraum: S, F
+lebensraum: T,S,F
 bild: sachunterricht/tpw/pflanzen/gewoehnlicher-schwimmfarn.webp
 fotos: Heiko Bellmann / Frank Hecker
 familie: Schwimmfarngewächse
@@ -506,7 +506,7 @@ art: der
 latein: Pilularia globulifera
 gruppe: Pflanzen
 untergruppe: Farne, Moose, Algen
-lebensraum: S
+lebensraum: T
 bild: sachunterricht/tpw/pflanzen/gewoehnlicher-pillenfarn.webp
 fotos: Heiko Bellmann / Frank Hecker
 familie: Kleefarngewächse
@@ -525,7 +525,7 @@ art: der
 latein: Equisetum fluviatile
 gruppe: Pflanzen
 untergruppe: Farne, Moose, Algen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/teich-schachtelhalm.webp
 fotos: Thomas Gretler
@@ -545,7 +545,7 @@ art: das
 latein: Isoetes lacustris
 gruppe: Pflanzen
 untergruppe: Farne, Moose, Algen
-lebensraum: S
+lebensraum: T,S
 bild: sachunterricht/tpw/pflanzen/brachsenkraut.webp
 fotos: Heiko Bellmann / Frank Hecker
 familie: Brachsenkrautgewächse
@@ -565,7 +565,7 @@ alias: Brunnenmoos
 latein: Fontinalis antipyretica
 gruppe: Pflanzen
 untergruppe: Farne, Moose, Algen
-lebensraum: F, S
+lebensraum: S,B,F
 kern: ja
 bild: sachunterricht/tpw/pflanzen/gewoehnliches-quellmoos.webp
 fotos: Frank Hecker
@@ -585,7 +585,7 @@ art: das
 latein: Riccia fluitans
 gruppe: Pflanzen
 untergruppe: Farne, Moose, Algen
-lebensraum: S
+lebensraum: T,S
 bild: sachunterricht/tpw/pflanzen/untergetauchtes-sternlebermoos.webp
 fotos: Heiko Bellmann / Frank Hecker
 familie: Lebermoose
@@ -604,7 +604,7 @@ art: das
 latein: Sphagnum sp.
 gruppe: Pflanzen
 untergruppe: Farne, Moose, Algen
-lebensraum: S
+lebensraum: T
 kern: ja
 bild: sachunterricht/tpw/pflanzen/torfmoos.webp
 fotos: Thomas Gretler
@@ -624,7 +624,7 @@ art: die
 latein: Chara sp.
 gruppe: Pflanzen
 untergruppe: Farne, Moose, Algen
-lebensraum: S, F
+lebensraum: T,S,F
 bild: sachunterricht/tpw/pflanzen/armleuchteralge.webp
 fotos: Frank Hecker
 familie: Armleuchteralgen

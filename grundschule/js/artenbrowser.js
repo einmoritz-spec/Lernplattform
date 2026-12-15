@@ -7,10 +7,13 @@ window.Artenbrowser = (() => {
 "use strict";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss");
-const LR = { S: ["Teich/See", "see"], F: ["Bach/Fluss", "fluss"], M: ["Meer", "meer"] };
+const LR = { T: ["Teich", "teich"], S: ["See", "see"], B: ["Bach", "bach"], F: ["Fluss", "fluss"], M: ["Meer", "meer"] };
+const LR_REIHE = "TSBFM";
 const BLUETE = [["grün", "grün-unscheinbar", "#7f9f62"], ["weiß", "weiß", "#f4f1e8"], ["gelb", "gelb", "#f2c230"], ["rot", "rot-rosa", "#d9577a"], ["blau", "blau-violett", "#6a6fd0"]];
 const IC = {
-  see: '<svg viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="10" ry="4.5"/><path d="M9 16V6"/><rect x="7.7" y="3" width="2.6" height="5" rx="1.3"/><path d="M14 15c0-3 1-5 3-7"/></svg>',
+  teich: '<svg viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="10" ry="4.5"/><path d="M9 16V6"/><rect x="7.7" y="3" width="2.6" height="5" rx="1.3"/><path d="M14 15c0-3 1-5 3-7"/></svg>',
+  see: '<svg viewBox="0 0 24 24"><path d="M2 12.5 7 6l3.5 4 2.5-3 9 5.5"/><path d="M2 16.5c2.5 0 3.5-1.2 5-1.2s2.5 1.2 5 1.2 3.5-1.2 5-1.2 2.5 1.2 5 1.2"/><path d="M5 20.5c2 0 2.8-1 4-1s2 1 4 1 2.8-1 4-1 2 1 3 1"/></svg>',
+  bach: '<svg viewBox="0 0 24 24"><path d="M2 10c2.5 0 3-3 5.5-3S10 12 13 12s3-3.5 5.5-3.5H22"/><ellipse cx="6.5" cy="17.5" rx="2.4" ry="1.5"/><ellipse cx="13.5" cy="18.5" rx="2.8" ry="1.7"/><ellipse cx="19.8" cy="16.8" rx="1.7" ry="1.2"/></svg>',
   fluss: '<svg viewBox="0 0 24 24"><path d="M2 7.5c3 0 3-3 6-3s3 6 6 6 2-3 4-3"/><path d="M2 14.5c3 0 3-3 6-3s3 6 6 6 2-3 4-3"/><path d="M19 11h3.5m-2-2 2 2-2 2"/></svg>',
   meer: '<svg viewBox="0 0 24 24"><path d="M2 18c2.5 0 3.5-1.5 5-1.5S9.5 18 12 18s3.5-1.5 5-1.5 2.5 1.5 5 1.5"/><path d="M3 14c1-5 5-9 10-9 4 0 6 3 4.5 5.5-1 1.6-3.5 1.6-4-.5"/></svg>',
   suche: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
@@ -45,7 +48,7 @@ function laden(werk) {
         seiten: "", bilder: [], felder: f.felder, erkennen: [], mehr: "", fibel: [fib], nurFibel: true, fertig: true });
     }
     d.arten.sort((x, y) => REIHE.indexOf(x.gruppe) - REIHE.indexOf(y.gruppe));
-    d.arten.forEach((a, i) => { a.i = i; a.lr.sort((x, y) => "SFM".indexOf(x) - "SFM".indexOf(y)); a.such = norm([a.name, ...a.alias, a.latein, a.untergruppe].join(" ")); });
+    d.arten.forEach((a, i) => { a.i = i; a.lr.sort((x, y) => LR_REIHE.indexOf(x) - LR_REIHE.indexOf(y)); a.such = norm([a.name, ...a.alias, a.latein, a.untergruppe].join(" ")); });
     d.gruppen = gruppen;
     return d;
   });
@@ -112,7 +115,9 @@ function init(el) {
     }
     function zeichneChips() {
       let h = "";
-      if (!basis.lebensraum) h += Object.entries(LR).filter(([k]) => basisListe.some(a => a.lr.includes(k)))
+      /* Lebensraum-Filter: nur Lebensräume, die in dieser Liste vorkommen (bei vorgegebenem Lebensraum nur dessen Unterteilung) */
+      const lrDa = Object.entries(LR).filter(([k]) => (!basis.lebensraum || basis.lebensraum.split(",").includes(k)) && basisListe.some(a => a.lr.includes(k)));
+      if (lrDa.length > 1) h += lrDa
         .map(([k, [n, ic]]) => `<button class="arb-chip lr-${k} ${Zs.lr.has(k) ? "an" : ""}" data-lr="${k}">${IC[ic]}${n}</button>`).join("");
       h += `<button class="arb-chip ${Zs.kern ? "an" : ""}" data-kern="1" data-tip="Arten, die Kinder bei uns gut beobachten können">${IC.stern}Häufig</button>`;
       const l = basisListe.filter(a => (!Zs.gruppe || a.gruppe === Zs.gruppe));
@@ -156,7 +161,7 @@ function init(el) {
           <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(a.name)}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.alias.length ? `<small>auch: ${esc(a.alias.join(", "))}</small>` : ""}</div>
           <div class="arb-dknopf">${seite}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
         <div class="arb-dinhalt">${fotos}
-          <div class="arb-marken">${Object.entries(LR).map(([k, [n, ic]]) => `<span class="lr-${k} ${a.lr.includes(k) ? "an" : ""}">${IC[ic]}${n}</span>`).join("")}${a.familie ? `<span class="fam">${esc(a.familie)}</span>` : ""}</div>
+          <div class="arb-marken">${a.lr.map(k => `<span class="lr-${k} an">${IC[LR[k][1]]}${LR[k][0]}</span>`).join("")}${a.familie ? `<span class="fam">${esc(a.familie)}</span>` : ""}</div>
           ${fd.length ? `<dl class="arb-felder">${fd.map(([k, v]) => feld(k, v)).join("")}</dl>` : ""}
           ${wus ? `<div class="arb-wuss">${IC.idee}<b>Wusstest du?</b> ${esc(wus)}</div>` : ""}
           ${a.erkennen.length ? `<div class="arb-erk"><b>Kennzeichen</b><ul>${a.erkennen.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}

@@ -920,8 +920,10 @@ h4 .quelle+.quelle{margin-left:5px}
 .arb-hoch{display:block;position:relative;height:290px;overflow:hidden;background:#e9e6df}
 .arb-hoch .hg{position:absolute;inset:-15%;width:130%!important;height:130%;object-fit:cover;filter:blur(14px) saturate(.85) brightness(1.05);opacity:.85}
 .arb-hoch .vg{position:relative;height:100%!important;width:100%!important;object-fit:contain}
-.arb-lr i.lr-S,.arb-chip.lr-S svg,.arb-marken .lr-S.an svg{color:#2f8a4e}
-.arb-lr i.lr-F,.arb-chip.lr-F svg,.arb-marken .lr-F.an svg{color:#2a7fbf}
+.arb-lr i.lr-T,.arb-chip.lr-T svg,.arb-marken .lr-T.an svg{color:#2f8a4e}
+.arb-lr i.lr-S,.arb-chip.lr-S svg,.arb-marken .lr-S.an svg{color:#16808a}
+.arb-lr i.lr-B,.arb-chip.lr-B svg,.arb-marken .lr-B.an svg{color:#3c9fd6}
+.arb-lr i.lr-F,.arb-chip.lr-F svg,.arb-marken .lr-F.an svg{color:#2566b0}
 .arb-lr i.lr-M,.arb-chip.lr-M svg,.arb-marken .lr-M.an svg{color:#1d4f91}
 .arb-lr svg{stroke-width:2.2}
 .art-link{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--akzent) 55%,transparent);text-decoration-thickness:1.5px;text-underline-offset:2px}

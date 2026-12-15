@@ -84,3 +84,10 @@
 - Klappen-Gruppenübersicht: Seitenbereiche überschneiden sich (Stachelhäuter 194–197 ↔ Kopffüßer/Seescheiden; Insekten 210–241 ↔ Spinnentiere) – nicht übernommen.
 - Klappen-Zeichnungen als WebP statt SVG (Werkzeug lieferte Farbfehler/zu große Dateien): je einmal mit Beschriftung aus dem Buch (Lesen, Bestimmen) und einmal als „-leer“ zum Beschriften.
 - Schaubilder (Zonen See, Pflanzenzonen, See im Sommer, Fischregionen) sind beschriftete 600-dpi-Ausschnitte aus dem Buch statt nachgezeichneter SVGs.
+
+## Lebensräume genauer (Dezember 2026)
+- Statt der Buchkürzel S/F/M nutzen die Steckbriefe fünf Marken: T Teich (auch Weiher, Tümpel, Gräben, Altarme, Moore), S See (auch Baggerseen, Talsperren), B Bach (auch Quellen), F Fluss (auch Kanäle), M Meer (genau wie im Buch).
+- Eingeordnet nach dem Vorkommen-Text jedes Porträts; Buchkürzel S → T und/oder S, F → B und/oder F. Sagt der Text nichts Genaueres, gelten beide.
+- Von Hand eingeschränkt: Bergmolch, Gelbrandkäfer, Stechmücke nur T/B (Gräben statt Fluss); Haubentaucher, Löffelente, Knäkente ohne Bach; Silber-Weide auch See.
+- „Langsam fließend“ ohne Bach-Angabe: bei Arten ruhiger, tieferer Gewässer (Seerose, Teichrose, Seekanne, Krebsschere, Froschbiss, Wasserfeder, Schwimmfarn, Schwanenblume, Teichsimse, Wasserschlauch, Hornblatt, Nixenkraut, Schwimmendes Laichkraut, Armleuchteralge, Karpfen, Rotfeder, Bitterling, Teich- und Malermuschel, Süßwasserqualle) nur Fluss, kein Bach – Einordnung ohne Beleg im Buch.
+- Arbeitsdateien mit Begründung je Art: /tmp/gr/lr/ergebnis_[ABC].json (nicht im Repo).

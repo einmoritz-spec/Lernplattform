@@ -6,7 +6,7 @@ art: der
 latein: Spongilla lacustris
 gruppe: Wirbellose
 untergruppe: Schwämme und Moostiere
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/geweihschwamm.webp
 fotos: Frank Hecker
 stand: fertig
@@ -84,7 +84,7 @@ art: der
 latein: Hydra sp.
 gruppe: Wirbellose
 untergruppe: Quallen und Polypen
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/suesswasserpolyp.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -145,7 +145,7 @@ alias: Süßwassermeduse
 latein: Craspedacusta sowerbii
 gruppe: Wirbellose
 untergruppe: Quallen und Polypen
-lebensraum: S, F
+lebensraum: T,S,F
 bild: sachunterricht/tpw/wirbellose/suesswasserqualle.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -353,7 +353,7 @@ alias: Dreiecksstrudelwurm, Europäische Bachplanarie
 latein: Dugesia gonocephala
 gruppe: Wirbellose
 untergruppe: Würmer und Egel
-lebensraum: F
+lebensraum: B
 bild: sachunterricht/tpw/wirbellose/dreieckskopf-strudelwurm.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -373,7 +373,7 @@ art: der
 latein: Dendrocoelum lacteum
 gruppe: Wirbellose
 untergruppe: Würmer und Egel
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/milchweisser-strudelwurm.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -393,7 +393,7 @@ art: der
 latein: Tubifex sp.
 gruppe: Wirbellose
 untergruppe: Würmer und Egel
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/schlammroehrenwurm.webp
 fotos: Frank Hecker
 stand: fertig
@@ -534,7 +534,7 @@ alias: Blutegel
 latein: Hirudo medicinalis
 gruppe: Wirbellose
 untergruppe: Würmer und Egel
-lebensraum: S
+lebensraum: T,S
 kern: ja
 bild: sachunterricht/tpw/wirbellose/medizinischer-blutegel.webp
 fotos: Frank Hecker
@@ -554,7 +554,7 @@ art: der
 latein: Piscicola geometra
 gruppe: Wirbellose
 untergruppe: Würmer und Egel
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/wirbellose/gemeiner-fischegel.webp
 fotos: Frank Hecker
 stand: fertig
@@ -575,7 +575,7 @@ alias: Achtäugiger Schlundegel, Rollegel
 latein: Erpobdella octoculata
 gruppe: Wirbellose
 untergruppe: Würmer und Egel
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/hundeegel.webp
 fotos: Thomas Gretler
 stand: fertig
@@ -594,7 +594,7 @@ art: der
 latein: Glossiphonia complanata
 gruppe: Wirbellose
 untergruppe: Würmer und Egel
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/grosser-schneckenegel.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -634,7 +634,7 @@ art: die
 latein: Viviparus contectus
 gruppe: Wirbellose
 untergruppe: Schnecken
-lebensraum: S
+lebensraum: T
 bild: sachunterricht/tpw/wirbellose/spitze-sumpfdeckelschnecke.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -654,7 +654,7 @@ art: die
 latein: Bithynia tentaculata
 gruppe: Wirbellose
 untergruppe: Schnecken
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/wirbellose/gemeine-schnauzenschnecke.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -674,7 +674,7 @@ art: die
 latein: Lymnaea stagnalis
 gruppe: Wirbellose
 untergruppe: Schnecken
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/wirbellose/spitzschlammschnecke.webp
 fotos: Frank Hecker
@@ -695,7 +695,7 @@ art: die
 latein: Planorbarius corneus
 gruppe: Wirbellose
 untergruppe: Schnecken
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/posthornschnecke.webp
 fotos: Frank Hecker
@@ -716,7 +716,7 @@ art: die
 latein: Planorbis planorbis
 gruppe: Wirbellose
 untergruppe: Schnecken
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/wirbellose/gemeine-tellerschnecke.webp
 fotos: Frank Hecker
 stand: fertig
@@ -735,7 +735,7 @@ art: die
 latein: Radix balthica, syn. Radix ovata
 gruppe: Wirbellose
 untergruppe: Schnecken
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/wirbellose/eifoermige-schlammschnecke.webp
 fotos: Frieder Sauer/Frank Hecker
 stand: fertig
@@ -755,7 +755,7 @@ alias: Mützenschnecke
 latein: Ancylus fluviatilis
 gruppe: Wirbellose
 untergruppe: Schnecken
-lebensraum: F, S
+lebensraum: S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/flussnapfschnecke.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -777,7 +777,7 @@ alias: Schilflaus
 latein: Acroloxus lacustris
 gruppe: Wirbellose
 untergruppe: Schnecken
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/teichnapfschnecke.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -1060,7 +1060,7 @@ alias: Entenmuschel
 latein: Anodonta anatina
 gruppe: Wirbellose
 untergruppe: Muscheln
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/gemeine-teichmuschel.webp
 fotos: Frank Hecker
@@ -1082,7 +1082,7 @@ alias: Bachmuschel
 latein: Unio crassus
 gruppe: Wirbellose
 untergruppe: Muscheln
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/wirbellose/kleine-flussmuschel.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -1101,7 +1101,7 @@ art: die
 latein: Unio pictorum
 gruppe: Wirbellose
 untergruppe: Muscheln
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/malermuschel.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -1122,7 +1122,7 @@ art: die
 latein: Margaritifera margaritifera
 gruppe: Wirbellose
 untergruppe: Muscheln
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/wirbellose/flussperlmuschel.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -1142,7 +1142,7 @@ art: die
 latein: Sphaerium corneum
 gruppe: Wirbellose
 untergruppe: Muscheln
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/gemeine-kugelmuschel.webp
 fotos: Frank Hecker
 stand: fertig
@@ -1162,7 +1162,7 @@ alias: Wandermuschel
 latein: Dreissena polymorpha
 gruppe: Wirbellose
 untergruppe: Muscheln
-lebensraum: S, F, M
+lebensraum: S,F,M
 kern: ja
 bild: sachunterricht/tpw/wirbellose/dreikantmuschel.webp
 fotos: Frank Hecker
@@ -1183,7 +1183,7 @@ art: die
 latein: Corbicula fluminea
 gruppe: Wirbellose
 untergruppe: Muscheln
-lebensraum: S, F
+lebensraum: S,F
 bild: sachunterricht/tpw/wirbellose/grobgerippte-koerbchenmuschel.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -1716,7 +1716,7 @@ art: die
 latein: Argulus foliaceus
 gruppe: Wirbellose
 untergruppe: Krebstiere
-lebensraum: S, F
+lebensraum: T,S,B,F
 bild: sachunterricht/tpw/wirbellose/karpfenlaus.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -1736,7 +1736,7 @@ art: der
 latein: Daphnia sp.
 gruppe: Wirbellose
 untergruppe: Krebstiere
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/wasserfloh-a.webp, sachunterricht/tpw/wirbellose/wasserfloh-b.webp
 fotos: Frieder Sauer/Frank Hecker; Heiko Bellmann / Frank Hecker
@@ -1757,7 +1757,7 @@ art: die
 latein: Copepoda
 gruppe: Wirbellose
 untergruppe: Krebstiere
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/wirbellose/ruderfusskrebse.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -1777,7 +1777,7 @@ art: die
 latein: Ostracoda
 gruppe: Wirbellose
 untergruppe: Krebstiere
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 bild: sachunterricht/tpw/wirbellose/muschelkrebse.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -1837,7 +1837,7 @@ art: die
 latein: Asellus aquaticus
 gruppe: Wirbellose
 untergruppe: Krebstiere
-lebensraum: S, F, M
+lebensraum: T,S,B,F,M
 kern: ja
 bild: sachunterricht/tpw/wirbellose/wasserassel.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -1859,7 +1859,7 @@ alias: Bachflohkrebs
 latein: Gammarus pulex
 gruppe: Wirbellose
 untergruppe: Krebstiere
-lebensraum: F, S
+lebensraum: S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/gewoehnlicher-flohkrebs.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -1879,7 +1879,7 @@ art: der
 latein: Gammarus roeselii
 gruppe: Wirbellose
 untergruppe: Krebstiere
-lebensraum: S, F
+lebensraum: T,S,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/flussflohkrebs.webp
 fotos: Heiko Bellmann / Frank Hecker
@@ -1943,7 +1943,7 @@ alias: Europäischer Flusskrebs
 latein: Astacus astacus
 gruppe: Wirbellose
 untergruppe: Krebstiere
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/edelkrebs.webp
 fotos: Frank Hecker
@@ -1966,7 +1966,7 @@ alias: Amerikanischer Flusskrebs
 latein: Faxonius limosus,
 gruppe: Wirbellose
 untergruppe: Krebstiere
-lebensraum: S, F
+lebensraum: T,S,B,F
 kern: ja
 bild: sachunterricht/tpw/wirbellose/kamberkrebs.webp
 fotos: Frank Hecker
@@ -1989,7 +1989,7 @@ alias: Bachkrebs
 latein: Austropotamobius torrentium
 gruppe: Wirbellose
 untergruppe: Krebstiere
-lebensraum: F
+lebensraum: B,F
 bild: sachunterricht/tpw/wirbellose/steinkrebs.webp
 fotos: Heiko Bellmann / Frank Hecker
 stand: fertig
@@ -2118,7 +2118,7 @@ art: die
 latein: Eriocheir sinensis
 gruppe: Wirbellose
 untergruppe: Krebstiere
-lebensraum: F, M
+lebensraum: F,M
 bild: sachunterricht/tpw/wirbellose/chinesische-wollhandkrabbe.webp
 fotos: Frank Hecker
 stand: fertig
