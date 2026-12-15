@@ -692,6 +692,17 @@ baustein("zahlenstrahl", {
     { t: "zahl", k: "anzahl", l: "Anzahl", min: 0, max: 12, gen: true },
     { t: "an", k: "folge", l: "In gleichen Abständen (Muster)", gen: true }, { t: "zahl", k: "folgeSchritt", l: "Abstand (Striche)", min: 1, max: 50, gen: true, wenn: d => d.folge }, { t: "wuerfel" }],
   gen: strahlGen,
+  eigen: {
+    felder: [{ k: "eigStrahl", l: "Zahlen am Zahlenstrahl", z: 3, modi: ["ablesen", "eintragen"], beispiel: d => [3, 8, 14, 17].map(i => d.von + i * d.schritt).filter(v => v < d.bis).join(", "), platzhalter: "z. B. 3, 8, 14" }],
+    ohne: ["anzahl", "folge", "folgeSchritt"],
+    hinweis: d => `Zahlen zwischen ${zahl(d.von)} und ${zahl(d.bis)}, auf einem Strich (Schritt ${zahl(d.schritt)}).`,
+    apply(d) {
+      const fehl = [], ok = new Set();
+      for (const t of eZahlen(d.eigStrahl)) { const v = eZahl(t); if (v == null || v <= d.von || v >= d.bis || (v - d.von) % d.schritt) fehl.push(t); else ok.add(v); }
+      if (ok.size) d.marken = [...ok].sort((a, b) => a - b);
+      return fehl;
+    },
+  },
   render(d, c) {
     if (!d.marken) strahlGen(d);
     const n = Math.max(1, Math.round((d.bis - d.von) / d.schritt)), x0 = 4, x1 = c.w - 6, dx = (x1 - x0) / n;
@@ -761,6 +772,22 @@ baustein("hundertertafel", {
     { t: "zahl", k: "luecken", l: "Lücken (%)", min: 5, max: 95, step: 5, gen: true, wenn: d => d.modus === "luecken" },
     { t: "zahl", k: "n", l: "Ausschnitte", min: 1, max: 12, gen: true, wenn: d => d.modus === "ausschnitt" }, ...AB.FRAGE_FELDER(), { t: "wuerfel", wenn: d => d.modus !== "reihe" && d.modus !== "muster" }],
   gen: tafelGen,
+  eigen: {
+    felder: [{ k: "eigTafel", l: "Diese Zahlen bleiben leer", z: 3, modi: ["luecken"], beispiel: "12, 23, 34, 45, 56, 67, 78, 89", platzhalter: "z. B. 12, 23, 34" },
+      { k: "eigAus", l: "Ausschnitte um diese Zahlen", z: 2, modi: ["ausschnitt"], beispiel: "34, 57, 72, 88", platzhalter: "z. B. 34, 57" }],
+    ohne: ["luecken", "n"],
+    hinweis: d => d.modus === "ausschnitt" ? "Die Zahl steht in der Mitte des Ausschnitts, nicht am Rand der Tafel." : `Zahlen von ${zahl(d.start)} bis ${zahl(d.start + d.zeilen * d.spalten - 1)}.`,
+    apply(d) {
+      const fehl = [], n = d.zeilen * d.spalten, ok = [];
+      for (const t of eZahlen(d.modus === "ausschnitt" ? d.eigAus : d.eigTafel)) {
+        const v = eZahl(t), i = v == null ? -1 : v - d.start;
+        if (d.modus === "ausschnitt") { const r = Math.floor(i / d.spalten), sp = i % d.spalten; if (i < 0 || r < 1 || r > d.zeilen - 2 || sp < 1 || sp > d.spalten - 2) fehl.push(t); else ok.push(v); }
+        else if (i < 0 || i >= n) fehl.push(t); else if (!ok.includes(i)) ok.push(i);
+      }
+      if (ok.length) d.items = ok;
+      return fehl;
+    },
+  },
   render(d, c) {
     if (!d.items) tafelGen(d);
     const stellen = String(d.start + d.zeilen * d.spalten).length, k = Math.min(c.w / d.spalten, Math.max(9, stellen * 3 + 3), 15);
@@ -958,6 +985,13 @@ function uhrSvg(cx, cy, r, h, m, zeiger, farbe, c) {
   }
   return s + S.kreis(cx, cy, r * .045, { fill: FARBE.linie, farbe: "none" });
 }
+/* eigene Einträge: Zeilen, Zahlen und Geldbeträge lesen (für „Eigene Einträge schreiben“) */
+const eZeilen = t => String(t || "").split(/\n|;/).map(z => z.trim()).filter(Boolean);
+const eZahlen = t => String(t || "").split(/[\n;,]+|\s{2,}/).map(z => z.trim()).filter(Boolean);
+const eZahl = t => { const m = String(t).replace(/\s/g, "").replace(/\.(?=\d{3}\b)/g, "").match(/^\d+$/); return m ? +m[0] : null; };
+const eCent = t => { const s = String(t).trim().toLowerCase().replace(/\s+/g, ""); let m = s.match(/^(\d+)(?:ct|cent)$/); if (m) return +m[1];
+  m = s.match(/^(\d+)(?:[,.](\d{1,2}))?(?:€|euro)?$/); if (!m) return null; return +m[1] * 100 + (m[2] ? +(m[2].length === 1 ? m[2] + "0" : m[2]) : 0); };
+const eZeit = t => { const m = String(t).trim().match(/^(\d{1,2})(?:[:.](\d{2}))?\s*(?:uhr)?$/i); if (!m) return null; const h = +m[1], mi = +(m[2] || 0); return h <= 24 && mi < 60 ? [h, mi] : null; };
 baustein("uhr", {
   name: "Uhr", kat: "mathe", such: "uhrzeit zeit ablesen", ic: "M12 3a9 9 0 1 0 .01 0M12 7v5l3 2",
   neu: () => ({ anw: "Wie spät ist es?", n: 6, genau: "halb", modus: "ablesen", text: "wort", sprech: "", satz: true, groesse: 32 }),
@@ -971,6 +1005,20 @@ baustein("uhr", {
     { t: "an", k: "folge", l: "Zeitfolge (gleicher Abstand)", gen: true }, { t: "wahl", k: "abstand", l: "Abstand", o: [["5", "5 min"], ["15", "15 min"], ["30", "30 min"], ["60", "1 h"], ["90", "1½ h"]], gen: true, wenn: d => d.folge },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "wuerfel" }],
   gen: uhrGen,
+  eigen: {
+    felder: [{ k: "eigUhr", l: "Uhrzeiten (je Zeile eine)", z: 6, modi: ["ablesen", "zeichnen"], beispiel: "7:45\n12:30\n3:15\n9:05", platzhalter: "z. B. 7:45" },
+      { k: "eigSpanne", l: "Zeitspannen (je Zeile: von – bis)", z: 5, modi: ["spanne"], beispiel: "7:45 – 8:30\n9:15 – 11:00\n2:50 – 3:20", platzhalter: "z. B. 7:45 – 8:30" }],
+    ohne: ["n", "genau", "folge", "abstand"],
+    hinweis: d => d.modus === "spanne" ? "Je Zeile Anfang und Ende, z. B. 7:45 – 8:30." : "Je Zeile eine Uhrzeit, z. B. 7:45 oder 19.45.",
+    apply(d) {
+      const fehl = [], uhr = ([h, m]) => [h % 12 || 12, m];
+      const it = d.modus === "spanne"
+        ? eZeilen(d.eigSpanne).map(z => { const [a, b] = z.split(/\s*[–—-]\s*|\s+bis\s+/i), A = eZeit(a || ""), E = eZeit(b || ""); if (!A || !E) { fehl.push(z); return null; } let dauer = E[0] * 60 + E[1] - A[0] * 60 - A[1]; while (dauer <= 0) dauer += 720; return [...uhr(A), dauer]; })
+        : eZeilen(d.eigUhr).map(z => { const A = eZeit(z); if (!A) fehl.push(z); return A && uhr(A); });
+      const ok = it.filter(Boolean); if (ok.length) d.items = ok;
+      return fehl;
+    },
+  },
   render(d, c) {
     if (!d.items) uhrGen(d);
     if (d.modus === "spanne") {
@@ -1127,6 +1175,19 @@ baustein("geld", {
     { t: "zahl", k: "arten", l: "Möglichkeiten", min: 2, max: 4, wenn: d => d.modus === "verschieden" }, { t: "zahl", k: "max", l: "Bis … Euro", min: 1, max: 1000, gen: true },
     { t: "an", k: "cent", l: "Mit Cent", gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 10, gen: true }, { t: "wuerfel" }],
   gen: geldGen,
+  eigen: {
+    felder: [{ k: "eigGeld", l: "Beträge (je Zeile einer)", z: 5, modi: ["zaehlen", "legen", "verschieden"], beispiel: "3,45 €\n12 €\n80 ct\n7,90 €", platzhalter: "z. B. 3,45 € oder 80 ct" },
+      { k: "eigWechsel", l: "Preis und bezahlt mit (je Zeile)", z: 4, modi: ["wechsel"], beispiel: "3,45 € / 5 €\n7,80 € / 10 €\n14,25 € / 20 €", platzhalter: "z. B. 3,45 € / 5 €" }],
+    ohne: ["n", "max", "cent"],
+    hinweis: d => d.modus === "wechsel" ? "Je Zeile Preis und Schein, z. B. 3,45 € / 5 € (Schein: 5, 10, 20, 50 €)." : "Je Zeile ein Betrag, z. B. 3,45 € oder 80 ct (bis 1000 €).",
+    apply(d) {
+      const fehl = [], ok = [];
+      if (d.modus === "wechsel") for (const z0 of eZeilen(d.eigWechsel)) { const [a, b] = z0.split(/\s*\/\s*|\s+mit\s+/i), p = eCent(a || ""), sc = eCent(b || ""); if (p == null || ![500, 1000, 2000, 5000].includes(sc) || p <= 0 || p >= sc) fehl.push(z0); else ok.push({ preis: p, schein: sc }); }
+      else for (const z0 of eZeilen(d.eigGeld)) { const v = eCent(z0); if (v == null || v <= 0 || v > 100000) fehl.push(z0); else ok.push(v); }
+      if (ok.length) d.items = ok;
+      return fehl;
+    },
+  },
   render(d, c) {
     if (!d.items) geldGen(d);
     const fs = Math.min(c.size, 5.4 / PT), zeilenH = [];
@@ -1202,6 +1263,19 @@ baustein("zwanzigerfeld", {
     { t: "an", k: "fast", l: "Fast verdoppeln (Nachbaraufgaben)", gen: true, wenn: d => d.modus === "verdoppeln" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 21, gen: true }, { t: "wuerfel" }],
   gen: feldGen,
+  eigen: {
+    felder: [{ k: "eigFeld", l: "Zahlen", z: 3, modi: ["anzahl", "malen", "ergaenzen"], beispiel: d => d.feld === "10" ? "3, 7, 5, 9" : d.feld === "100" ? "34, 58, 71, 90" : "7, 12, 15, 19", platzhalter: "z. B. 7, 12, 15" },
+      { k: "eigDoppel", l: "Aufgaben (je Zeile eine)", z: 4, modi: ["verdoppeln"], beispiel: "6 + 6\n6 + 7\n8 + 8\n8 + 9", platzhalter: "z. B. 6 + 7" }],
+    ohne: ["n", "fast"],
+    hinweis: d => d.modus === "verdoppeln" ? "Je Zeile eine Verdopplung oder Fast-Verdopplung, z. B. 6 + 6 oder 6 + 7." : `Zahlen bis ${d.feld === "10" ? 10 : d.feld === "100" ? 100 : 20}.`,
+    apply(d) {
+      const fehl = [], max = d.feld === "10" ? 10 : d.feld === "100" ? 100 : 20, ziel = max, ok = [];
+      if (d.modus === "verdoppeln") for (const z0 of eZeilen(d.eigDoppel)) { const m = z0.replace(/\s/g, "").match(/^(\d+)\+(\d+)$/); if (!m || +m[1] + +m[2] > Math.min(max, 20) * 2 || +m[1] < 1 || +m[2] < 1 || Math.abs(+m[1] - +m[2]) > 1) fehl.push(z0); else ok.push({ a: +m[1], b: +m[2] }); }
+      else for (const t of eZahlen(d.eigFeld)) { const v = eZahl(t); if (v == null || v < 1 || v > max || (d.modus === "ergaenzen" && v >= ziel)) fehl.push(t); else ok.push(d.modus === "ergaenzen" ? { v, ziel } : { v }); }
+      if (ok.length) d.items = ok;
+      return fehl;
+    },
+  },
   render(d, c) {
     if (!d.items || typeof d.items[0] !== "object") feldGen(d);
     const m = d.modus || "anzahl";
