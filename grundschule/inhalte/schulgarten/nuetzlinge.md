@@ -10,36 +10,37 @@ buch: lkb 64–67, 120–127 | mat 3.1, 3.2, 3.3, 3.4, 3.7, 3.8, 3.9, 3.10, 3.11
 schlagworte: Nützlinge, Schädlinge, biologischer Pflanzenschutz, Marienkäfer, Blattlaus, Florfliege, Ohrwurm, Spinnen, Wildbienen, Nisthilfe, Insektenhotel, Ameisenlöwe, Kescher, Barberfalle, Neozoen, Honigbiene, Artenschutz, Strukturvielfalt, Blühstreifen, Biotop, Totholz, Nistkasten, Gleichgewicht
 ---
 ## Sachinfo
-### Warum biologischer Pflanzenschutz? [[lkb 64]]
+### Warum biologischer Pflanzenschutz? [[lkb 64–65]]
 „Schädlinge“, „Krankheitserreger“ und „Unkräuter“ gehören schon immer zu den Unbilden, mit denen sich Gärtner auseinandersetzen müssen. Früher halfen **Fruchtfolgen, Mischkulturen und Brachejahre**, in denen sich der Boden erholen konnte und Schädlinge „verhungerten“.
-- Mit künstlichen Düngern und **synthetischen Pflanzenschutzmitteln** setzten sich stark verkürzte Fruchtfolgen durch. **Monokulturen** fördern pflanzenfressende (phytophage) Insekten, pilzliche Parasiten und Krankheitserreger, die dann mit **Bioziden** bekämpft werden müssen.
+- Mit künstlichen Düngern und **synthetischen Pflanzenschutzmitteln** setzten sich stark verkürzte Fruchtfolgen durch. **Monokulturen** fördern pflanzenfressende (phytophage) Insekten, pilzliche Parasiten und mikrobielle Krankheitserreger, die dann mit Insektiziden, Fungiziden und Bakteriziden, allgemein **Bioziden**, bekämpft werden müssen, damit es nicht zu Massenvermehrung und totalen Ernteausfällen kommt.
 - Biozide oder ihre Abbauprodukte reichern sich in Pflanzen, Boden und **Nahrungskette** an und werden in die Gewässer ausgewaschen.
 - Sie schädigen auch **Nützlinge**, z. B. räuberische Arten und Bestäuber. Fungizide treffen nicht nur krankheitserregende Pilze, sondern auch **Bodenpilze**, die für die Bodenfruchtbarkeit wichtig sind. Die Tätigkeit der **Destruenten** im Boden wird gestört.
-- Dazu kommen mögliche Schäden für den Menschen bei der Anwendung und durch Giftstoffe in der Nahrung.
+- Dazu kommen mögliche Schäden für den Menschen bei der Anwendung und durch Giftstoffe in der Nahrung. Viele Pestizide haben ein erhebliches Gefahrenpotenzial.
 
-### Geschlossene Stoffkreisläufe [[lkb 64–66]]
-Natürliche Ökosysteme haben weitgehend **geschlossene Stoffkreisläufe**. Synthetische Dünger und Pestizide unterbrechen diese Stoffströme, deshalb müssen sie immer wieder angewendet werden. Im biologischen Garten- und Landbau werden die Kreisläufe erhalten, und nur die durch die Ernte entnommenen Mineralstoffe werden durch Düngung ausgeglichen. Man greift steuernd in das Vorkommen von Wildpflanzen und tierischen Nahrungskonkurrenten ein, aber **ohne Biozide und synthetische Dünger**. Der Anteil des Bioanbaus in Deutschland lag 2014 bei ca. 6,3 % der Anbaufläche. In Schulgärten soll nach den Richtlinien des **biologischen Gartenbaus** gearbeitet werden. [[lkb 67]]
+### Geschlossene Stoffkreisläufe
+Natürliche Ökosysteme haben weitgehend **geschlossene Stoffkreisläufe**. Synthetische Dünger und Pestizide unterbrechen diese Stoffströme, deshalb müssen sie immer wieder angewendet werden. Im biologischen Garten- und Landbau werden die Kreisläufe erhalten, und nur die durch die Ernte entnommenen Mineralstoffe werden durch Düngung ausgeglichen. Man greift steuernd in das Vorkommen von Wildpflanzen und tierischen Nahrungskonkurrenten ein, aber **ohne Biozide und synthetische Dünger**. Der Anteil des Bioanbaus in Deutschland lag 2014 bei ca. 6,3 % der Anbaufläche. In Schulgärten soll nach den Richtlinien des **biologischen Gartenbaus** gearbeitet werden. [[lkb 65–67]]
 
 ### Methoden im Überblick [[lkb 65]]
-| Themenfeld | Maßnahmen |
-|---|---|
-| Bodenbearbeitung | lockern mit Erhalt der natürlichen Bodenschichtung, mulchen, Gründüngung |
-| Kompost und Düngung | organische Düngung mit Kompost, mineralische Dünger nur aus natürlichen Quellen |
-| Arten- und Sortenwahl | standortgeeignete Arten, resistente Sorten, samenfeste Sorten, alte Kultursorten, kein gebeiztes Saatgut |
-| Nützlingsförderung | vielfältige Lebensräume, Schlupfwinkel, Nisthilfen, Überwinterungsquartiere, Blühstreifen und Rabatten |
-| Wildkrautbekämpfung | hacken und mulchen, möglichst geschlossene Vegetationsdecke |
-| Kulturmethoden | optimale Sä- und Pflanztermine, Fruchtfolgen, Mischkulturen, Untersaaten, Hoch- und Hügelbeete |
-| Schädlingsbekämpfung | Mischkulturen mit abschreckenden Pflanzen, Pflanzentees, Gesteinsmehl, Zäune, Netze, Reisiggerüste, Pflanzenbrühen, Öle, Seifen |
-| Pflanzenkrankheiten | Mangelkrankheiten durch gezielte Düngung vermeiden, Krankheitsherde entfernen, kranke Pflanzenteile nicht kompostieren |
+| Themenfeld | Maßnahmen | Bezüge zum Unterricht (Beispiele) |
+|---|---|---|
+| Bodenbearbeitung | lockern mit Erhalt der natürlichen Bodenschichtung, mulchen, Gründüngung | biotische und abiotische Faktoren, Stoffkreisläufe, Wasserhaushalt |
+| Kompost und Düngung | biologische Bodenaktivierung durch organische Düngung mit Kompost, mineralische Dünger nur aus natürlichen Quellen | Stoffkreisläufe, Nahrungsketten, Recycling |
+| Arten- und Sortenwahl | standortgeeignete Arten und Sorten, Sorten mit Krankheits- oder Schädlingsresistenz, samenfeste Sorten, kein gebeiztes Saatgut | biologische Vielfalt, Erhalt alter Kultursorten |
+| Nützlingsförderung | vielfältige Lebensräume, Schlupfwinkel, Nisthilfen, Überwinterungsquartiere, Blühstreifen und Rabatten | Nahrungskette, Nahrungsnetz, Räuber-Beute-Beziehung |
+| Wildkrautbekämpfung | gezielt hacken und mulchen, möglichst geschlossene Vegetationsdecke | Formenkenntnis, Konkurrenz |
+| Kulturmethoden | optimale Sä- und Pflanztermine, vielfältige Fruchtfolgen und Mischkulturen, Untersaaten, Hoch- und Hügelbeete für Starkzehrer | Herkunft von Nahrungsmitteln, Saisonalität |
+| Schädlingsbekämpfung | Mischkulturen mit abschreckenden Pflanzen, vorbeugende Spritzungen mit Pflanzentees, Gesteinsmehl gegen beißend-kauende Insekten, Zäune, Netze, Reisiggerüste gegen größere Pflanzenfresser; Pflanzenbrühen, Öle, Seifen, biotechnische Mittel (z. B. *Bacillus-thuringiensis*-Präparate), Lockstofffallen | ökologische Beziehungen, Biotechnik, chemische Ökologie |
+| Pflanzenkrankheiten | Mangelkrankheiten durch gezielte Düngung vermeiden, Krankheitsherde entfernen, kranke Pflanzenteile nicht kompostieren | Mineralstoffe, Mikroorganismen als Krankheitserreger |
 
-### Nützlinge fördern [[lkb 65–66]]
-Im biologischen Pflanzenschutz steht die **Erhöhung der Strukturvielfalt** an erster Stelle. Dann ist der Einsatz synthetischer Mittel in der Regel überflüssig.
+### Nützlinge fördern [[lkb 66–67]]
+Biologischer Pflanzenschutz ist im ökologischen Schulgarten die erste Wahl gegen Schädlinge. An erster Stelle steht die **Erhöhung der Strukturvielfalt** und die gezielte Förderung von Nützlingen; dann ist der Einsatz synthetischer Mittel in der Regel überflüssig.
 - **Rabatten und Blühstreifen** neben den Beeten bieten Nützlingen und Schädlingen Nahrungsalternativen. **Doldenblütler** fördern Weichkäfer, deren Larven u. a. Blattläuse fressen.
 - **Schlupfwinkel** unter Steinen, Trockenbereiche, Laub- und Reisighaufen bieten Spinnen und anderen Räubern Lebensraum.
 - **Wildbienennisthilfen** in vielen Formen und geschützte **Sandflächen** unter Dächern für Sandwespen und Sandbienen.
 - **Florfliegenkästen** mit Holzwolle bieten Unterschlupf und Winterquartier. Die Larven fressen Blattläuse („Blattlauslöwen“).
 - **Ohrwürmer** fressen viele Kleininsekten an Obstbäumen und nehmen mit Holzwolle gefüllte, umgekehrt in die Bäume gehängte **Blumentöpfe** an.
 - **Vogelnistkästen** bieten insektenfressenden Singvögeln Nist- und Schlafplätze. Gegen Parasiten werden sie einmal jährlich kontrolliert und gereinigt.
+- Weitere Einrichtungen: Hornissenkasten, hohle Pflanzenstängel in einer Blechdose, Ziegel-Nisthilfe, kombinierte Wildbienennisthilfen („Wildbienenhotel“).
 
 ### Weitere Standards im ökologischen Schulgarten [[lkb 67]]
 - naturschutzverträgliche Substrate
@@ -53,8 +54,8 @@ Im biologischen Pflanzenschutz steht die **Erhöhung der Strukturvielfalt** an e
 ### Nützling oder Schädling? [[lkb 121]]
 Tiere werden oft in **Nützlinge oder Schädlinge** eingeteilt. Das ist **einseitig** und vernachlässigt ökologische Zusammenhänge: Ohne Blattläuse gibt es keine Marienkäfer und ohne Raupen keine Meisen. Auch Ameisen sind nicht einfach Nützlinge: Sie beschützen Blattlauskolonien, die sie als „ihre Nutztiere“ halten. Der Tierwelt des Gartens sollte man **unvoreingenommener** begegnen.
 
-### Der Ameisenlöwe [[lkb 121]]
-An regengeschützten, sandigen Stellen sieht man oft **Trichter** im Boden. Fällt ein Insekt hinein, rutscht der Sand nach und aus der Trichtermitte wird weiterer Sand nach ihm geworfen. Am Trichtergrund wird es von **Zangen** ergriffen und ausgesaugt. Dort sitzt vergraben die Larve der **Ameisenjungfer**, der **Ameisenlöwe**. Nach der Mahlzeit schleudert er die leere Hülle des Opfers nach außen. Besonders lohnend zu beobachten sind auch **bodenbrütende Wildbienen und Wespen**: Nestbau, Beute eintragen, Parasiten. [[lkb 120]]
+### Der Ameisenlöwe [[lkb 120–121]]
+An regengeschützten, sandigen Stellen sieht man oft **Trichter** im Boden. Bei längerem Beobachten sieht man: Fällt ein Insekt hinein, rutscht der Sand nach und aus der Trichtermitte wird weiterer Sand nach ihm geworfen. Am Trichtergrund wird es von **Zangen** ergriffen und ausgesaugt. Dort sitzt vergraben die Larve der **Ameisenjungfer**, der **Ameisenlöwe**. Nach der Mahlzeit schleudert er die leere Hülle des Opfers nach außen. Solche Beobachtungen sind in vielen Gärten möglich, wenn man die Spuren deuten kann. Besonders lohnend sind auch **bodenbrütende Wildbienen und Wespen**: Nestbau, Eintragen der Beute und die bei kolonielebenden Arten häufigen Parasiten bieten Ansätze für kleine Studien.
 
 ### Insekten fangen und untersuchen [[lkb 121]]
 Viele Tiere leben versteckt und sind gut getarnt. Deshalb braucht man im Garten eine **Grundausstattung** an Fanggeräten und Untersuchungshilfen.
@@ -72,33 +73,34 @@ Viele Nutz- und Zierpflanzen stammen aus anderen Regionen, deshalb findet man au
 - Häufige Neozoen im Garten: **Asiatischer Marienkäfer**, **Büffelzikade**, **Kartoffelkäfer**. [[lkb 124]]
 
 ### Sprachecke: Gartentiere [[lkb 124]]
-Gärten sind eine uralte Landnutzungsform und boten schon immer vielen Tieren Lebensraum. Das zeigt sich in den Namen (lat. *hortus* = Garten): Gartengrasmücke, Gartenrotschwanz, Gartenbaumläufer, Gartenschläfer, Gartenschnirkelschnecke, Gartenlaubkäfer, Gartenkreuzspinne, Gartenspitzmaus, Garten-Wolfsspinne, Gartenlaufkäfer.
+Gärten sind eine uralte Landnutzungsform und boten schon immer vielen Tieren Lebensraum. Das zeigt sich in den Namen (lat. *hortus* = Garten): Gartengrasmücke, Gartenrotschwanz, Gartenbaumläufer, Gartenschläfer, Gartenschnirkelschnecke, Gartenhaarmücke, Gartenlaubkäfer, Graue Gartenwanze, Gartenkreuzspinne, Gartenlaufkäfer, Gartenspitzmaus, Garten-Wolfsspinne; auch die wissenschaftlichen Namen enthalten oft *hortus* (z. B. *Cepaea hortensis*, *Carabus hortensis*).
 
 ### Tiere an einer Pflanze erforschen [[lkb 124]]
 Um nicht von der Artenvielfalt „erschlagen“ zu werden, untersucht man die Tierwelt an **ausgesuchten Pflanzen** oder einzelnen Arten. Nicht alle Pflanzen haben eine reiche Tierwelt. Gut untersucht sind **Brennnessel und Disteln**. Im Garten bietet sich die **Stockrose** an, eine traditionelle Zierpflanze der Bauerngärten. [[mat 3.3]]
 
 ### Ideen für Beobachtungen [[lkb 125]]
 - **Jahreszeitliches Auftreten** von Bestäubern, Fressfeinden, Räubern und Parasiten an ausgewählten Pflanzen, auch im Tagesverlauf, mit Grafiken dokumentiert
-- **Marienkäfer** als Beispiel für vollständige Verwandlung: Ein Käfer mit wenig Punkten ist nicht jünger als einer mit vielen, und ein kleiner Käfer wird nicht mehr größer.
+- **Marienkäfer** als Beispiel für vollständige (holometabole) Verwandlung: Ein Käfer mit wenig Punkten ist nicht jünger als einer mit vielen, und ein kleiner Käfer wird nicht mehr größer.
 - **Blattlausvielfalt** mit der Lupe vergleichen
 - **Langzeitbeobachtung einer Blattlauskolonie:** Auch ohne Gift verschwinden viele Blattläuse im Jahresverlauf (Parasiten, Krankheiten, bessere Abwehr der Pflanzen). Zählen: geflügelte Tiere, Männchen und Weibchen, große und kleine, Räuber, Ameisen als „Läusehirten“.
 - **Nachts im Garten:** Im Lichtkegel einer Taschenlampe oder mit weißem Tuch und starker Lichtquelle lassen sich nachtaktive Insekten beobachten.
-- **Fangen, Markieren, Wiederfangen:** Größere robuste Insekten wie Laufkäfer oder Wanzen lassen sich mit Lackstiften markieren. Das Verhältnis markierter zu unmarkierter Tiere verrät etwas über die Populationsgröße.
+- **Fangen, Markieren, Wiederfangen:** Größere robuste Insekten wie Laufkäfer oder Wanzen lassen sich mit Lackstiften markieren. Das Verhältnis markierter zu unmarkierter Tiere verrät etwas über die Populationsgröße, außerdem über Ortstreue und Lebensalter.
 
-### Honigbienen im Garten [[lkb 125]]
-Als staatenbildendes, vom Menschen gehaltenes Insekt spielt die Honigbiene eine große Rolle. **Ohne Vorkenntnisse ist die Arbeit mit Honigbienen nicht möglich.** Am Anfang steht in der Regel die Kontaktaufnahme mit einem **örtlichen Imker oder Imkerverein**, der die Schule meist gern unterstützt. [[lkb 124]]
-- Bienen sind grundsätzlich friedlich, **stechen** aber bei falscher Vorgehensweise und in Bedrängnis schmerzhaft. [[lkb 126]]
-- **Allergien gegen Bienengift** müssen vorher abgefragt werden. Allergische Kinder dürfen nicht unmittelbar mit den Bienen arbeiten. [[lkb 126]]
-- Themen: Körperbau der Insekten, Entwicklung, Verhalten, Bestäubung, Honig, Wabenbau und Wachs, Imkerei. Versuche: Beobachtungen am Stock, Farbdressuren, Bestäubungsversuche an Obstbäumen. [[mat 5.5]]
+### Honigbienen im Garten
+Vor wenigen Jahrzehnten galt Bienenhaltung an Schulen als exotisch; durch die Diskussion um das Bienensterben und die Öffentlichkeitsarbeit der Imkerverbände arbeiten heute viele Schulen mit Imkern zusammen oder halten selbst Bienen. Insekten, besonders Hautflügler, sind für die Bestäubung von Wild- und Nutzpflanzen sehr wichtig; als staatenbildendes, vom Menschen gehaltenes Insekt spielt die Honigbiene eine herausragende Rolle. Viele Projekte begleiten externe Imker oder erfahrene Lehrkräfte. **Ohne Vorkenntnisse ist die Arbeit mit Honigbienen nicht möglich.** Am Anfang steht in der Regel die Kontaktaufnahme mit einem **örtlichen Imker oder Imkerverein**, der die Schule meist gern inhaltlich, methodisch und mit Material unterstützt. [[lkb 124]]
+- Bienen sind grundsätzlich friedlich, **stechen** aber bei falscher Vorgehensweise am Stock und in Bedrängnis schmerzhaft. [[lkb 126]]
+- Zudem gibt es Schüler mit **Allergien gegen Bienengift**, die vor der Arbeit abgefragt werden müssen. Allergische Kinder dürfen nicht unmittelbar mit den Bienen arbeiten, da man hin und wieder mit einem Stich rechnen muss. [[lkb 126]]
+- Themen: Körperbau der Insekten, Entwicklung, Verhalten, Soziobiologie, Bestäubung und Co-Evolution von Pflanzen und Insekten, Genetik, Parasitismus, Honig und seine Inhaltsstoffe, Wabenbau und Wachs, Haltung und Pflege bis zur Schulimkerei (oft fächerübergreifend oder als Schülerfirma). Versuche: Beobachtungen am Stock, Farbdressuren, Bestäubungsversuche an Obstbäumen, z. B. durch insektendichtes Verpacken blühender Zweige. [[lkb 126]] [[mat 5.5]]
 
 ### Garten als Refugium: Artenschutz [[lkb 126]]
-Schulgärten sind besonders in Städten wichtig für die **biologische Vielfalt**. Biotope im Garten sind **Lebensräume aus zweiter Hand**: Ersatzhabitate für Tiere und Pflanzen, deren natürlicher Lebensraum durch die Siedlungstätigkeit des Menschen oft verloren ging.
-- Tiere brauchen **alle** zu ihrer Lebensweise passenden Strukturen: Nahrung, Nist- und Rückzugsmöglichkeiten für ungünstige Zeiten. **Fehlt eine Komponente, bleiben die Tiere aus.**
-- Das **Umfeld** des Gartens muss mitgedacht werden: Ein Amphibiengewässer an einer stark befahrenen Straße ergibt wenig Sinn. Grenzt die Schule an Grünflächen, kann ein Teich zur **Biotopvernetzung** beitragen.
-- Nisthilfen für Fledermäuse, Vögel und Insekten helfen nur, wenn das Umfeld Nahrung und Lebensraum bietet.
+Schulgärten sind besonders in Städten wichtig für die **biologische Vielfalt** und bieten Raum für Erfahrungen mit Lebewesen und praktizierten Naturschutz. Eine kleinräumige Gliederung sorgt für vielfältige Wechselwirkungen, z. B. zwischen Nutzpflanzenbeeten und Biotopen. Biotope im Garten sind **Lebensräume aus zweiter Hand**: Ersatzhabitate für Tiere und Pflanzen, deren natürlicher Lebensraum durch die Siedlungstätigkeit des Menschen oft verloren ging.
+- Tiere brauchen **alle** zu ihrer Lebensweise passenden Strukturen: Nahrung, Nist- und Rückzugsmöglichkeiten für ungünstige Zeiten. **Fehlt eine Komponente, bleiben die Tiere aus.** Gerade gefährdete Tiere wie Reptilien, Amphibien oder Wildbienen haben spezielle Ansprüche.
+- Das **Umfeld** des Gartens muss mitgedacht werden: Ein Amphibiengewässer für wandernde Arten wie Erdkröte oder Grasfrosch auf einem Gelände, das rundum von viel befahrenen Straßen umgeben ist, ergibt wenig Sinn. Grenzt die Schule an Grünflächen, kann ein Teich zur **Biotopvernetzung** beitragen.
+- Nisthilfen für Fledermäuse, Vögel und Insekten helfen nur, wenn das Umfeld Nahrung und Lebensraum bietet – Vogelnistkästen in völlig versiegelter Innenstadt versprechen wenig Erfolg. Ein Schulgelände kann Teil eines Vogelreviers sein oder als Trittstein zwei Biotope verbinden; bei genug Strukturvielfalt wird ein Schulgarten zur Initialzelle für Lebensraum in dicht besiedelten Gebieten.
 
-### Maßnahmen für den Artenschutz [[lkb 127]]
-- Wildbienennisthilfen und Unterschlupf für Nutzinsekten, Nistkästen für Vögel, Fledermauskästen
+### Maßnahmen für den Artenschutz [[lkb 126–127]]
+- Strukturvielfalt in allen Bereichen erhöhen
+- Wildbienennisthilfen (dezentral verteilt) und Unterschlupf für Nutzinsekten, Nistkästen für Vögel, Fledermauskästen
 - Gartenteich und andere Feuchtbiotope, Trockenmauer, Schotterbeet
 - Hecke aus einheimischen Sträuchern, Obstwiese, ein- bis zweischürige Blumenwiese
 - Totholzstapel, (Lese-)Steinhaufen, Wandbegrünung
@@ -108,9 +110,10 @@ Schulgärten sind besonders in Städten wichtig für die **biologische Vielfalt*
 - regionale und traditionelle Sorten, regelmäßige Biotoppflege (z. B. Hecken zurückschneiden)
 
 ### Kleinste Tiere und Räuber [[lkb 127]]
-- **Mikro- und Mesofauna** (Tiere bis 2 mm) siedelt, wo organisches Material verrottet: Kompost, Laubstreu, Steinhaufen, Moospolster. Man findet Milben, Fadenwürmer, Rädertierchen, Bärtierchen, Kleinkrebse. Zum Mikroskopieren legt man ein Moospolster umgekehrt einen Tag in eine Petrischale mit Wasser und mikroskopiert den Bodensatz. Knetpunkte (ca. 1 mm) unter den Ecken des Deckglases schützen größere Tiere vor dem Zerdrücken.
-- **Spinnen** sind wichtige Räuber. Steinhaufen, Reisig, Totholz, Staudenbeete und Mulch bieten Verstecke. In der Nähe der Nutzpflanzen übernehmen sie einen großen Teil der biologischen Schädlingsbekämpfung. Zum Untersuchen eignen sich **Exhaustoren**. [[mat 3.2]]
-- **„Schmuddelecken“** beherbergen große Vielfalt: gestapelte Blumentöpfe, abgelegte Platten und Hölzer, Hohlräume unter Eimern und Mülltonnen.
+- Lebensräume gibt es in allen Größen: von Mikrohabitaten im Boden über Kleinstrukturen für Gliederfüßer bis zu Lebensräumen für Vögel und Säuger.
+- **Mikro- und Mesofauna** (Tiere bis 2 mm) siedelt, wo organisches Material verrottet oder Kleinstrukturen vorhanden sind, in schattigen wie besonnten Bereichen: Kompost, Hecken mit Laubstreu, Steinhaufen, Moospolster auf niedrigen Dächern oder gelagerten Dachziegeln. Man findet Milben, Fadenwürmer, Rädertierchen, Bärtierchen, Kleinkrebse und beschalte Amöben. Zum Mikroskopieren legt man ein Moospolster umgekehrt einen Tag in eine Petrischale mit Wasser und mikroskopiert den Bodensatz. Knetpunkte (ca. 1 mm) unter den Ecken des Deckglases schützen größere Tiere vor dem Zerdrücken.
+- **Spinnen** sind wichtige Räuber. Steinhaufen, Reisig, Totholz, Staudenbeete und Mulch bieten Verstecke. In der Nähe der Nutzpflanzen übernehmen sie einen großen Teil der biologischen Schädlingsbekämpfung. Zum Untersuchen eignen sich **Exhaustoren**, mit denen man die Tiere einsaugt und in Beobachtungsgläser oder Dosenlupen überführt. [[mat 3.2]]
+- **„Schmuddelecken“** beherbergen große Vielfalt: gestapelte Blumentöpfe, abgelegte Platten und Hölzer, Hohlräume unter Eimern und Mülltonnen, mit Gittern abgedeckte Ablaufrinnen. Dort leben z. B. Asseln, Steinläufer, Schnurfüßer, Spinnenläufer, Brettkanker, Weberknechte, Bienenwölfe und Pseudoskorpione mit erstaunlichen Anpassungen. Man kann solche Plätze bewusst schaffen und untersuchen.
 
 ### Tiere im Kompost und Boden [[mat 3.1]]
 Im halb zersetzten Komposthaufen und im Waldboden mit Herbstlaub leben viele Tiere, manche mit bloßem Auge, andere nur mit der Lupe oder dem Mikroskop sichtbar. Sie zerkleinern und zersetzen pflanzliche Abfälle: **Pflanzenfresser** (Asseln, Dungwürmer, Engerlinge), **Bakterien- und Pilzweider** (Springschwänze, Modermilben, Fadenwürmer) und **Räuber** (Erdläufer, Steinläufer, Raubmilbe, Weberknecht, Spinne).
@@ -424,11 +427,11 @@ Hartholzklotz oder Baumscheibe mit Bohrern von 2 bis 10 mm anbohren und sonnig a
 ### Wildbienen beobachten und dressieren [[mat 3.10]]
 Fragen am Nest beantworten und die Beobachtungen aufschreiben. Mit Dressurhölzern und verschieden gefärbten Masken prüfen, welche Farben und Formen Wildbienen unterscheiden. [[mat 3.12]]
 
-### Ameisenlöwen beobachten [[lkb 121]]
-An regengeschützten, sandigen Stellen Trichter suchen und lange beobachten: Was passiert, wenn ein Insekt hineinfällt? [[lkb 120]]
+### Ameisenlöwen beobachten [[lkb 120]]
+An regengeschützten, sandigen Stellen Trichter suchen und lange beobachten: Was passiert, wenn ein Insekt hineinfällt?
 
 ### Blattlauskolonie beobachten [[lkb 125]]
-Eine Blattlauskolonie über längere Zeit beobachten und zählen: geflügelte Tiere, groß und klein, Räuber, Ameisen.
+Eine Blattlauskolonie über längere Zeit beobachten und zählen: geflügelte Tiere, Männchen und Weibchen, groß und klein (alt und jung), Räuber, Ameisen als „Läusehirten“.
 
 ### Moospolster mikroskopieren [[lkb 127]]
 Ein Moospolster einen Tag umgekehrt in eine Petrischale mit Wasser legen, dann den Bodensatz mikroskopieren. Knetpunkte unter dem Deckglas schützen größere Tiere.

@@ -10,20 +10,20 @@ buch: lkb 22, 29–31, 115–116 | mat 1.9 | gaf 43, 51
 schlagworte: Gartengeräte, Spaten, Grabegabel, Harke, Rechen, Hacke, Pflanzkelle, Gießkanne, Schubkarre, Gartenschere, Sicherheit, Handschuhe, Giftpflanzen, Unfall
 ---
 ## Sachinfo
-### Geräte auswählen [[lkb 31]]
-Für die Auswahl zählen das Alter der Kinder, die Größe und Struktur der Pflanzflächen und die Art der Arbeiten. **Kleingeräte** wie Handhacke und Handgrubber eignen sich besonders für Anfänger und kleinräumige Arbeiten, etwa auf Hochbeeten. Haben die Kinder damit Erfahrung und Sicherheit gewonnen, sind für größere Beete **Geräte mit Stiel** besser: Man arbeitet schneller und schont den Rücken. Die Stiellänge richtet sich nach dem Alter der Kinder. Damit alle praktisch arbeiten können, braucht es genügend Geräte. Die Tabelle gilt für eine Gruppe von 25 Kindern. [[lkb 29]]
+### Geräte auswählen
+Die unterschiedlichen Arbeiten erfordern das jeweils passende Werkzeug. Für die Auswahl zählen das Alter der Kinder, die Größe und Struktur der Pflanzflächen und die Art der Arbeiten. **Kleingeräte** wie Handhacke und Handgrubber eignen sich besonders für Anfänger und kleinräumige Arbeiten, etwa auf Hochbeeten. Haben die Kinder damit Erfahrung und Sicherheit gewonnen, sind für größere Beete **Geräte mit Stiel** besser: Man arbeitet schneller und schont den Rücken. Die Stiellänge richtet sich nach dem Alter der Kinder. Damit alle praktisch arbeiten können, braucht es genügend Geräte. Die Tabelle gilt für eine Gruppe von 25 Kindern. [[lkb 29–31]]
 
 | Gerät | Einsatz | Anzahl |
 |---|---|---|
 | Spaten | Grabearbeiten, Gehölzpflanzung; bei schwerem Boden nur kleine Erdmengen abstechen | 6–8 |
 | Schaufel | Umschichten von lockerem Material, Kompost aufbringen | 4 |
-| Grabegabel | Boden lockern, gröberes Material umschichten; schont Regenwürmer | 6–8 |
-| Mistgabel | unreifen Kompost umsetzen, Heu aufnehmen | 1 |
-| Rechen (Harke) | Beet vorbereiten, Boden fein krümeln, krautiges Material aufnehmen | 6 |
-| Grubber | Boden oberflächlich lockern | 2–4 |
-| Kleiner Krail | Universalgerät zum Lockern und Beetvorbereiten; schont Regenwürmer | 2–4 |
-| Sauzahn | tiefe Lockerung ohne Umschichten; schont die Bodentiere | 2 |
-| Bügelhacke | Jäten, Wegepflege | 1–2 |
+| Grabegabel | Boden lockern und bearbeiten, gröberes Material umschichten; vielfältig einsetzbar, schont Regenwürmer, in schweren, lehmigen Böden nur kleine Erdmengen abstechen | 6–8 |
+| Mistgabel | unreifen Kompost umsetzen, Heu aufnehmen; nur für lockeres, langfaseriges Material | 1 |
+| Rechen (Harke) | Beet vorbereiten, Boden fein krümeln, krautiges Material aufnehmen; durch Aufstellen und Schieben des Rechens lässt sich das Material abstreifen | 6 |
+| Grubber | Boden oberflächlich lockern; die Spitzen ermöglichen kleinräumiges Arbeiten | 2–4 |
+| Kleiner Krail | Universalgerät zum Lockern und Beetvorbereiten; mit den Spitzen lässt sich der Boden gut zerkrümeln, schont Regenwürmer | 2–4 |
+| Sauzahn | tiefe Lockerung ohne Umschichten: flach ansetzen, mit der Hand auf den Stiel drücken und mit dem Körpergewicht kreuzweise durch den Boden ziehen; schont die Bodentiere | 2 |
+| Bügelhacke | Jäten, Wegepflege; bei genug Reihenabstand gut zum schnellen Jäten, auch für Sandwege; für kleine Menschen und enge Reihen reichen 10–12 cm Breite | 1–2 |
 | Hacke | Jäten, fest verwurzelte Pflanzen entfernen | 1–2 |
 | Laubbesen | Laub zusammenfegen (nur leichtes Material) | 2 |
 | Pflanzschaufel | Pflanzen setzen (nur in gut gelockertem Boden) | 6–10 |
@@ -31,32 +31,38 @@ Für die Auswahl zählen das Alter der Kinder, die Größe und Struktur der Pfla
 | Handgrubber | kleinräumig lockern und jäten; besonders für Hochbeete | 6–10 |
 | Pflanzschnur mit Pflöcken | Beete und Beetreihen anlegen; nach Gebrauch gleich aufwickeln | 5 |
 | Pflanzholz | Pflanzen setzen, besonders Zwiebeln | 2–4 |
-| Gartenschere | feine Schnittarbeiten; 0,5 cm oberhalb einer Knospe schräg ansetzen | 6–10 |
-| Astschere, Astsäge | grobe Schnittarbeiten | je 1 [[lkb 30]] |
+| Gartenschere | feine Schnittarbeiten; 0,5 cm oberhalb einer Blattknospe schräg ansetzen | 6–10 |
+| Astschere | grobe Schnittarbeiten; oft mit verstellbarer Hebelübersetzung | 1 |
+| Astsäge | grobe Schnittarbeiten; oft mit verstellbarem Sägeblatt | 1 [[lkb 30]] |
 
 ### Weitere Ausstattung [[lkb 31]]
 - **Eimer** zum Transportieren; alte Farbeimer reichen. Einige bleiben sauber und werden nur für die **Ernte** benutzt.
 - **Gießkannen:** Für Grundschulkinder wegen des Gewichts kleine Kannen mit etwa 2,5–5 Litern, für Ältere 10 Liter.
 - **Arbeitshandschuhe** schützen; nasse Handschuhe vor dem Wegräumen trocknen.
-- **Schubkarre** am besten mit Vollgummireifen („unplattbar“).
-- **Großgeräte** (Häcksler, Rasenmäher) nur durch eingewiesene Erwachsene, meist Hausmeister oder Bauhof.
+- Mindestens eine **Schubkarre**, am besten mit Vollgummireifen („unplattbar“); alte Schlauchräder lassen sich durch Vollgummiräder ersetzen.
+- **Großgeräte:** Bei vielen Gehölzen kann ein Gartenhäcksler sinnvoll sein, größere Rasenflächen brauchen einen Rasenmäher, bei nur zweimaliger Mahd im Jahr einen Balken- oder Kreiselmäher. Die Anschaffung stimmt man wegen der knappen Budgets mit Schulträger oder Hausmeister ab; wegen der besonderen Sicherheitsmaßnahmen setzt meist der kommunale Bauhof oder der Hausmeister sie ein.
 - Neue Gärten bekommen ihre Geräte nach und nach, z. B. durch Elternspenden oder Sponsoring örtlicher Gartenbaubetriebe.
 
 ### Richtig arbeiten [[lkb 31]]
 Der Gebrauch der Geräte wird mit den Kindern erarbeitet und geübt. Geräte müssen robust sein, und doch überschätzen viele ihre Stabilität: Schon zahlreiche Spaten sind beim Hebeln zerbrochen. Den Spaten setzt man vor allem in schweren Böden so an, dass nur eine **kleine Bodenmenge** bewegt wird; dann verkantet er nicht.
 
 ### Sicherheit im Garten [[lkb 22]]
-Die wichtigsten Gefahrenquellen sind **offene Wasserflächen**, **giftige Pflanzen** und der **unsachgemäße Umgang mit Geräten**.
+Die wichtigsten Gefahrenquellen sind **offene Wasserflächen**, **giftige Pflanzen** und der **unsachgemäße Umgang mit Geräten**. Besondere Gefahren entstehen, weil die Kinder oft unter beengten Bedingungen in Gruppen zusammenarbeiten; hier ist ein besonderes Gefahrenbewusstsein der Lehrperson gefordert.
 - **Kleidung:** stabile Schuhe und robuste Kleidung; Flipflops und sehr leichte Kleidung gehören nicht in den Garten.
-- **Geräte** so benutzen, tragen und ablegen, dass sie niemanden verletzen. Beispiel aus dem Buch: Eine liegen gelassene Harke, auf die jemand tritt, schlägt mit dem Stiel an den Kopf.
+- Werkzeuge müssen so benutzt, befördert oder abgelegt werden, dass sie weder den Benutzer noch andere verletzen können. Beispiel aus dem Buch: Eine liegen gelassene Harke, auf die jemand tritt, schlägt mit dem Stiel an den Kopf.
 - Bei Unfällen in Gartenberufen stehen Handgeräte wie Gartenschere, Messer, Hammer und Spaten an der Spitze.
-- Die **Schulgartenordnung** soll auf den sicheren Umgang verweisen. Die Lehrkraft beurteilt Gefahren regelmäßig und unterweist die Kinder.
-- **Teiche** liegen abseits von Wegen und Spielbereichen und werden am Ufer gesichert.
+- Die **Schulgartenordnung** soll auf den sicheren Umgang verweisen. Zur Feststellung von Gefahren sind regelmäßig Gefährdungsbeurteilungen durchzuführen; über bekannte Gefahren werden die Betroffenen durch Sicherheitsunterweisungen regelmäßig informiert (Hinweise: „Richtlinien zur Sicherheit im Unterricht“ der KMK, „Handbuch der Arbeitssicherheit“ der Gartenbau-Berufsgenossenschaft).
+- Elektrische Anlagen, Kabel und Elektrowerkzeuge müssen laut Arbeitsschutzgesetz (ArbSchG) und Unfallverhütungsvorschrift (BGV A3) regelmäßig überprüft werden.
+- Größere Geräte wie Mäher oder Häcksler dürfen nur von eingewiesenen Erwachsenen mit Sicherheitsschuhen, gegebenenfalls Gehörschutz und Schutzbrille bedient werden.
+- Teiche sollten sich entfernt von Wege- und Spielbereichen befinden und vor allem in den Uferbereichen gesichert werden, z. B. durch eine Einfriedung, ein Geländer oder bei einer Wassertiefe von maximal 1,2 m durch eine Flachwasserzone, die mindestens einen Meter in das Gewässer hineinreicht.
+- Auf giftige Pflanzen mit hohem Gefahrenpotenzial wie Pfaffenhütchen, Stechpalme, Seidelbast oder Goldregen sollte in Spielbereichen unbedingt verzichtet werden.
 
-### Giftpflanzen [[lkb 115–116]]
-Alle giftigen Pflanzen zu entfernen ist wenig sinnvoll. Besser lernen die Kinder sie kennen, um Gefahren realistisch einzuschätzen. In Spielbereichen verzichtet man auf stark giftige Arten wie Pfaffenhütchen, Stechpalme, Seidelbast und Goldregen. Tödliche Vergiftungen entstehen eher durch **Verwechslungen**, etwa von Herbstzeitlose oder Maiglöckchen mit Bärlauch. Auch rohe Bohnen, Kartoffelbeeren und grün gewordene Kartoffeln sind giftig. Die Regel: **Nur essen, was man sicher kennt** – für den Rest gilt „Nur schauen, nicht kauen!“
-- **Bei Verdacht:** Ruhe bewahren, kein Salzwasser zum Erbrechen und keine Milch geben. Nach Haut- oder Augenkontakt reichlich mit Wasser spülen.
-- **Giftnotruf:** Die Lehrkraft notiert sich vorab die Nummer der nächsten Giftnotrufzentrale. Wichtig sind: Wer (Alter, Gewicht), was, wann, welche Menge, was wurde getan, wie geht es dem Kind.
+### Giftpflanzen
+Mit zunehmender Naturentfremdung geht das Wissen über den richtigen Umgang mit Giftpflanzen verloren; dann ist keine realistische Einschätzung mehr möglich und es entsteht leicht Hysterie. Die Gefahr sollte weder über- noch unterschätzt werden: Kleine Kinder stecken alles in den Mund (das kann nur eine Aufsichtsperson verhindern), ältere naschen aus Neugier eine giftige Beere, Jugendliche „experimentieren“ z. B. mit Engelstrompete oder Stechapfel. Tödliche Vergiftungen entstehen eher durch **Verwechslungen**, etwa wenn Herbstzeitlose oder Maiglöckchen mit Bärlauch verwechselt und in großer Menge gegessen werden. Paracelsus: Allein die Dosis macht das Gift – der Übergang von der Heil- zur Giftpflanze ist fließend. [[lkb 115]]
+
+Alle giftigen Pflanzen zu entfernen ist wenig sinnvoll. Besser lernen die Kinder sie kennen, um Gefahren realistisch einzuschätzen; ein klar begrenzter, gut beschilderter Giftpflanzengarten kann dabei helfen. In Spielbereichen verzichtet man auf stark giftige Arten wie Pfaffenhütchen, Stechpalme, Seidelbast und Goldregen. Auch rohe Bohnenkerne, Kartoffelbeeren und durch falsche Lagerung grün gewordene Kartoffeln sind giftig. Die Regel: **Nur essen, was man sicher kennt** – für den Rest gilt „Nur schauen, nicht kauen!“ [[lkb 115–116]]
+- **Bei Verdacht:** Bei Vergiftungen gilt es vor allem Ruhe zu bewahren: Es darf weder mit Salzwasser Erbrechen herbeigeführt, noch Milch zum Trinken verabreicht werden, denn Milch ermöglicht erst die Aufnahme von fettlöslichen Giften! Nach Augen- oder Hautkontakt wird die betroffene Stelle mit reichlich Wasser abgespült. [[lkb 116]]
+- **Giftnotruf:** Die Lehrkraft notiert sich vorab die Nummer der nächsten Giftnotrufzentrale. Wichtig sind: Wer (Alter, Gewicht), was (genauer Name von Giftstoff bzw. Pflanze), wann, welche Menge (genau oder höchstens mögliche Menge), was wurde bisher getan, wie geht es dem Kind, wie ist der Anrufende erreichbar (Rückrufnummer). Pflanzenporträts, Vergiftungserscheinungen und Notrufnummern enthält z. B. der „Taschenatlas Giftpflanzen“. [[lkb 116]]
 
 ### Aufbewahren und pflegen [[lkb 32]]
 Mit Wort und Bild beschilderte Aufhängevorrichtungen (Piktogramme) halten die Ordnung auch mit großen Gruppen. Nach Gebrauch gründlich reinigen; Bürste und Handfeger liegen bereit. Zum Saisonende im Oktober die Geräte mit einem leicht mit Speiseöl getränkten Tuch abreiben, das verhindert Rost. Scherenklingen einmal jährlich abschrauben, schärfen und fetten.
