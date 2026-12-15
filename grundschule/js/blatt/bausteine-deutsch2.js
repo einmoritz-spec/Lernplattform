@@ -168,7 +168,7 @@ baustein("schreibplan", {
         svg += txt(0, (Lz.grund?.[0] ?? Lz.h * .7) + y, rondell ? `${i + 1}. Zeile` : `${i + 1}. Zeile`, { ...o, size: c.size * .8, farbe: FARBE.grau });
         if (!rondell) svg += txt(0, (Lz.grund?.[0] ?? Lz.h * .7) + y + 4, `${silben[i]} Silben`, klein);
         let inhalt = "";
-        if (rondell && kehr && (i === 0 || i === 3 || i === 6)) inhalt = txt((Lz.x0 || 0) + 1.5, Lz.grund?.[0] ?? Lz.h * .7, kehr, { fam: c.fam, size: Math.min(c.size, AB.lineaturGroesse(art, c.fam, c.size)) });
+        if (rondell && kehr && (i === 0 || i === 3 || i === 6)) inhalt = txt((Lz.x0 || 0) + 1.5, Lz.grund?.[0] ?? Lz.h * .7, kehr, { fam: c.fam, size: AB.lineaturGroesse(art, c.fam, c.size) });
         else if (L && bsp[i + 1]) inhalt = AB.loesAufLinien(bsp[i + 1], Lz, art, { ...c, w: c.w - lw });
         svg += g(y, Lz.svg + inhalt, lw); y += Lz.h + 1.5; br.push(y - 1);
       }
