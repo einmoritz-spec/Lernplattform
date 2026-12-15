@@ -1,0 +1,87 @@
+/* Zettel (Post-its) – js/zettel.js */
+.zt-ebene{position:fixed;inset:0;pointer-events:none;z-index:95}
+.zt-ebene.oben{z-index:120}
+body.zt-aus .zt-ebene{display:none}
+.zt{position:absolute;left:0;top:0;pointer-events:auto;font:14px/1.38 Andika,Nunito,sans-serif;color:#3b3413;-webkit-font-smoothing:antialiased}
+.zt[hidden]{display:none}
+.zt.klein{font-size:12px;line-height:1.32}
+.zt-blatt{position:absolute;inset:0;display:flex;flex-direction:column;padding:9px 11px 8px;background:var(--c);border-radius:2px 2px 2px 10px/2px 2px 2px 3px;box-shadow:0 1px 1px rgba(60,50,10,.12),0 6px 16px -6px rgba(60,50,10,.32);transform:rotate(var(--r));transition:transform .15s,box-shadow .15s}
+.zt.klein .zt-blatt{padding:7px 9px 6px}
+.zt:hover .zt-blatt,.zt.aktiv .zt-blatt{transform:none;border-top-left-radius:0;border-top-right-radius:0}
+.zt.zieht .zt-blatt{transform:none;box-shadow:0 2px 2px rgba(60,50,10,.14),0 16px 30px -8px rgba(60,50,10,.42)}
+.zt-text{flex:1;min-height:0;width:100%;margin:0;padding:0;border:0;outline:0;background:transparent;resize:none;font:inherit;color:inherit;overflow:auto;scrollbar-width:thin;scrollbar-color:rgba(60,50,10,.25) transparent}
+.zt-text::placeholder{color:rgba(59,52,19,.42)}
+.zt-fuss{font:700 10px/1.2 Nunito,sans-serif;color:#6f5800;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zt-fuss:empty{display:none}
+/* schmale Leiste direkt am Zettel: Farbe, einklappen, löschen – zugleich Griff zum Verschieben */
+.zt-leiste{position:absolute;left:0;right:0;bottom:100%;height:18px;display:flex;align-items:center;gap:5px;padding:0 3px 0 6px;background:var(--c);background-image:linear-gradient(rgba(60,50,10,.07),rgba(60,50,10,.07));border-radius:6px 6px 0 0;cursor:move;opacity:0;pointer-events:none;transition:opacity .12s}
+.zt:hover .zt-leiste,.zt.aktiv .zt-leiste,.zt.zieht .zt-leiste{opacity:1;pointer-events:auto}
+.zt-farbe{flex:none;width:11px;height:11px;padding:0;border-radius:50%;border:1px solid rgba(60,50,10,.28);cursor:pointer}
+.zt-farbe.an{box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px rgba(60,50,10,.55)}
+.zt-griff{flex:1;align-self:stretch;cursor:move}
+.zt-k{flex:none;width:16px;height:16px;display:grid;place-items:center;padding:0;border-radius:4px;color:rgba(59,52,19,.62);cursor:pointer}
+.zt-k:hover{background:rgba(60,50,10,.1);color:#3b3413}
+.zt-k svg{width:12px;height:12px;stroke-width:2.2}
+/* Größe an allen Kanten und Ecken – unsichtbar, nur der Mauszeiger zeigt es */
+.zt-g{position:absolute;z-index:2}
+.zt-g.n{top:-3px;left:10px;right:10px;height:6px;cursor:ns-resize}
+.zt-g.s{bottom:-3px;left:10px;right:10px;height:6px;cursor:ns-resize}
+.zt-g.e{right:-3px;top:10px;bottom:10px;width:6px;cursor:ew-resize}
+.zt-g.w{left:-3px;top:10px;bottom:10px;width:6px;cursor:ew-resize}
+.zt-g.ne,.zt-g.nw,.zt-g.se,.zt-g.sw{width:12px;height:12px}
+.zt-g.ne{top:-5px;right:-5px;cursor:nesw-resize}.zt-g.sw{bottom:-5px;left:-5px;cursor:nesw-resize}
+.zt-g.nw{top:-5px;left:-5px;cursor:nwse-resize}.zt-g.se{bottom:-5px;right:-5px;cursor:nwse-resize}
+.zt-g.se::after{content:"";position:absolute;right:7px;bottom:7px;width:6px;height:6px;border-right:1.5px solid rgba(60,50,10,.35);border-bottom:1.5px solid rgba(60,50,10,.35);opacity:0;transition:opacity .12s}
+.zt:hover .zt-g.se::after,.zt.aktiv .zt-g.se::after{opacity:1}
+/* eingeklappt: Eselsohr */
+.zt-ohr{display:none}
+.zt.zu{width:18px!important;height:18px!important}
+.zt.zu>:not(.zt-ohr){display:none}
+.zt.zu .zt-ohr{display:block;position:absolute;inset:0;padding:0;border-radius:0 0 0 3px;background:linear-gradient(225deg,var(--c) 50%,rgba(60,50,10,.2) 50%),var(--c);box-shadow:0 2px 4px rgba(60,50,10,.3);cursor:pointer}
+.zt.zu .zt-ohr:hover{transform:scale(1.15)}
+.zt.blink .zt-blatt,.zt.blink.zu .zt-ohr{animation:zt-blink 1.5s ease-out}
+@keyframes zt-blink{0%,40%{box-shadow:0 0 0 0 rgba(234,179,8,.7)}20%{box-shadow:0 0 0 8px rgba(234,179,8,.45)}100%{box-shadow:0 0 0 18px rgba(234,179,8,0)}}
+body.ab-dunkel .zt-blatt,body.ab-dunkel .zt-leiste{filter:brightness(.9) saturate(.9)}
+/* Ankleben */
+body.zt-setzen,body.zt-setzen *{cursor:crosshair!important}
+.zt-geist{position:fixed;left:0;top:0;z-index:130;width:30px;height:22px;margin:4px 0 0 4px;background:#fff3b0;border-radius:2px 2px 2px 7px;box-shadow:0 4px 10px -3px rgba(60,50,10,.4);pointer-events:none;opacity:.9}
+.zt-geist[hidden]{display:none}
+.zt-toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:140;display:flex;align-items:center;gap:14px;padding:9px 10px 9px 16px;border-radius:12px;background:#1e2633;color:#fff;font:600 14px Nunito,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.zt-toast button{padding:5px 10px;border-radius:8px;background:rgba(255,255,255,.14);color:#fff;font-weight:800;cursor:pointer}
+.zt-toast button:hover{background:rgba(255,255,255,.24)}
+@media print{.zt-ebene,.zt-toast,.zt-geist{display:none!important}}
+
+/* ---------- Sammlung ---------- */
+.zt-seite{padding-bottom:60px}
+.zt-kopf{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:6px 0 26px}
+.zt-kopf h2{margin:0 6px 0 0;font:600 30px/1.2 Serif4,Georgia,serif}
+.zt-such{flex:1;max-width:380px;min-width:200px;display:flex;align-items:center;gap:8px;padding:0 13px;background:var(--karte);border:1px solid var(--linie);border-radius:11px;color:var(--grau)}
+.zt-such svg{width:17px;height:17px;flex:none}
+.zt-such input{flex:1;min-width:0;border:0;outline:0;background:none;padding:8px 0;font:inherit;font-size:14.5px;color:var(--tinte)}
+.zt-filter{display:flex;gap:7px}
+.zt-filter button{position:relative;width:18px;height:18px;border-radius:50%;border:1px solid rgba(60,50,10,.22)}
+.zt-filter button.an{box-shadow:0 0 0 2px var(--papier),0 0 0 3.5px rgba(60,50,10,.6)}
+.zt-werkz{margin-left:auto;display:flex;gap:2px}
+.zt-werkz button{position:relative;width:36px;height:36px;display:grid;place-items:center;border-radius:10px;color:var(--grau)}
+.zt-werkz button:hover,.zt-werkz button.an{background:var(--flaeche);color:var(--tinte)}
+.zt-werkz svg{width:20px;height:20px}
+.zt-gruppe{margin-bottom:30px}
+.zt-gk{display:flex;align-items:center;gap:8px;margin-bottom:16px;font-weight:800;font-size:15px}
+.zt-gk svg{width:15px;height:15px;color:var(--hell);transition:transform .15s}
+.zt-gk span{color:var(--grau);font-weight:700}
+.zt-gruppe.zu .zt-gk svg{transform:rotate(-90deg)}
+.zt-gruppe.zu .zt-raster{display:none}
+.zt-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:26px 26px}
+.zt-karte{display:flex;flex-direction:column;gap:11px;cursor:pointer;outline:0}
+.zt-kb{position:relative;min-height:92px;padding:13px 15px 16px;background:var(--c);color:#3b3413;font:14px/1.4 Andika,Nunito,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:2px 2px 2px 12px/2px 2px 2px 3px;box-shadow:0 1px 1px rgba(60,50,10,.12),0 8px 18px -6px rgba(60,50,10,.28);transform:rotate(var(--r));transition:transform .15s,box-shadow .15s}
+.zt-kb i{color:rgba(59,52,19,.45)}
+.zt-karte:hover .zt-kb,.zt-karte:focus-visible .zt-kb{transform:translateY(-2px);box-shadow:0 2px 2px rgba(60,50,10,.12),0 14px 24px -8px rgba(60,50,10,.36)}
+.zt-kweg{position:absolute;top:5px;right:5px;width:22px;height:22px;display:grid;place-items:center;border-radius:6px;color:rgba(59,52,19,.6);opacity:0;transition:opacity .12s}
+.zt-kweg svg{width:13px;height:13px;stroke-width:2.2}
+.zt-karte:hover .zt-kweg{opacity:1}
+.zt-kweg:hover{background:rgba(60,50,10,.1);color:#3b3413}
+.zt-herk{font-size:12.5px;line-height:1.35;color:var(--grau)}
+.zt-herk b{color:#b23c0a;font-weight:700}
+.zt-seite kbd{font:700 12px Nunito,sans-serif;padding:1px 6px;border:1px solid var(--linie);border-bottom-width:2px;border-radius:5px;background:var(--karte)}
+.gs-menue-eintrag .zt-kbd{margin-left:auto;font:700 11px Nunito,sans-serif;color:var(--grau);padding:0 6px;border:1px solid var(--linie);border-bottom-width:2px;border-radius:5px}
+.zt-leiste,.zt-g,.zt-ohr{touch-action:none}
