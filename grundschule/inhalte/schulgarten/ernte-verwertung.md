@@ -15,6 +15,7 @@ Ein häufiger Ablauf: Alle freuen sich auf die erste Ernte und rennen los. Am En
 - **Ziel:** möglichst **frische, saubere und hochwertige** Gartenprodukte in der **richtigen Menge**.
 - Wird mehr geerntet, als sofort verbraucht wird, muss die **richtige Lagerung** gesichert sein.
 - Vorher an **Eimer, Körbe, Schüsseln und Tüten** zum Ernten und Transportieren denken.
+- Je nach Erntegut eignen sich eher **Garten- oder Küchengeräte**; dabei unterscheidet man **Wurzel-, Spross-, Blatt- und Fruchtgemüse**.
 
 ### Der richtige Zeitpunkt [[lkb 47]]
 - Gemüse und Obst erntet man am besten **direkt vor dem Verzehr oder der Zubereitung**. Durch Lagerung werden die Produkte unansehnlich und verlieren Qualität. Der **Vitamin-C-Gehalt** von Kohlrabi sinkt z. B. im Licht und in warmer Umgebung recht schnell (Versuch Mat. 5.4).
@@ -89,8 +90,10 @@ Für 20 Brötchen: 300 g Weizenvollkornmehl, 300 g Weizenmehl Type 550, 1 EL Sir
 Viele Supermarktprodukte sind aufbereitet und gewürzt, der Geschmack bleibt immer gleich. Wenn Schüler die eigene Ernte **putzen, schälen, schneiden und zubereiten**, üben sie Techniken der Nahrungszubereitung und Konservierung, lernen **Inhaltsstoffe** und die **Geschmacksvielfalt von Kultursorten** kennen. Wird die Schulküche beliefert, geht es auch um **Regionalität, Saisonalität und Ökonomie** und um Wertschätzung für die Arbeit in der Landwirtschaft. Das Thema verbindet Biologie, Deutsch (Rezepte lesen und schreiben), Mathematik (Mengen berechnen), Ernährungslehre, Geografie, Geschichte und Fremdsprachen.
 Beispiel: Das **Goethe-Projekt** einer Thüringer Grundschule. Die Kinder zogen historische Pflanzen aus der Goethezeit (Spargelerbsen, Erdbeerspinat, Gewürztagetes) und bereiteten sie nach Originalrezepten von Goethes Frau Christiane zu: „Goethes Kartoffelsalat“, „Radieschen-Schnee“ [[mat 4.13]] und „Himbeer-Minze-Joghurt“. In Deutsch entstanden Rezeptbücher, in Kunst Kalender.
 
-### Salat mit Kräutern [[lkb 166]]
-Erntefrischer Salat lässt sich mit **Essig, Öl und frischen Kräutern** aus Kräuterspirale oder -garten vor Ort zubereiten. Radieschen-, Kapuzinerkresse- oder Schnittlauchblüten sind **essbare Verzierung**. Kinder, die zu Hause keinen Salat mögen, essen ihn im Garten eher, weil er selbst angebaut und gemeinsam zubereitet ist. Mit Kartoffelsorten mit gefärbten Knollen („Blauer Schwede“, „Rote Emma“) gibt es einen **bunten Kartoffelsalat**. [[lkb 167]]
+### Salat mit Kräutern
+Erntefrischer Salat lässt sich mit **Essig, Öl und frischen Kräutern** aus Kräuterspirale oder -garten vor Ort zubereiten. Radieschen, Kapuzinerkresse- oder Schnittlauchblüten sind **essbare Verzierung**. [[lkb 166]]
+
+Kinder, die zu Hause keinen Salat mögen, essen ihn im Garten eher, weil er selbst angebaut und gemeinsam zubereitet ist. Mit Kartoffelsorten mit gefärbten Knollen („Blauer Schwede“, „Rote Emma“) gibt es einen **bunten Kartoffelsalat**. [[lkb 167]]
 
 ### Essig und Öl mit Kräutern aromatisieren [[lkb 167]]
 - Nur **hochwertiges Öl bzw. Essig** verwenden.
@@ -108,8 +111,8 @@ Aus Möhren, Sellerie, Lauch, Blumenkohl oder Kürbis lässt sich einfach eine S
 - Auch **Kamille, Fenchel** sowie Erdbeer-, Himbeer- oder Brombeerblätter eignen sich. Jeder kann seinen eigenen Tee in Teefiltern mit Schnur und Schild zusammenstellen. Evtl. mit etwas Honig oder einem Blättchen Stevia gesüßt, ist er eine gesunde Alternative zu überzuckerten Getränken. [[lkb 168]]
 
 ### Brotaufstriche, Dips und Pesto [[lkb 167]] [[mat 4.13]] [[mat 4.11]]
-- Kräuter mit **Joghurt, Quark oder streichfähiger Butter** zu Aufstrichen oder Dips verarbeiten. Butter lässt sich selbst aus Sahne herstellen.
-- Butterbrote mit **Radieschen, Kresse, Schnittlauch und Kapuzinerkresse** belegen. Die Brote können in der großen Pause verkauft werden, vom Geld kauft man neues Saatgut.
+- Kräuter mit **Joghurt, Quark oder streichfähiger Butter** zu Aufstrichen oder Dips verarbeiten. Butter lässt sich selbst aus Sahne herstellen. Vielleicht darf jeder aus Schälchen mit klein geschnittenen Kräutern seine persönliche Auswahl treffen.
+- Butterbrote mit **Radieschen, Kresse bzw. Schnittlauch und Kapuzinerkresse** oder deren Blüten belegen. Die Brote können in der großen Pause verkauft werden, vom Geld kauft man neues Saatgut.
 - Aus **Basilikum** lässt sich **Pesto** kochen, bei ausreichender Menge liefert man es an die Schulküche. Ein Rezept steht in Material 4.11.
 
 ### Apfelmus, Apfelsaft und mehr [[lkb 168]]
@@ -118,11 +121,11 @@ Aus Möhren, Sellerie, Lauch, Blumenkohl oder Kürbis lässt sich einfach eine S
 - **Apfelringe:** Äpfel schälen, Kerngehäuse entfernen, in **0,5 cm dicke Scheiben** schneiden und an einem warmen, trockenen Ort oder im Backofen bei etwa 80 °C und leicht geöffneter Tür **zwei Stunden** trocknen. [[mat 4.18]]
 - Aus Beeren **Marmelade oder Gelee** kochen, mit einem Mixer **Smoothies** aus Obst oder Gemüse (zum Beispiel aus frischen Erdbeeren) herstellen. Man kann alle Geschmacksrichtungen kombinieren und probiert so auch Ungewohntes.
 
-### Frisches aus dem Ofen [[lkb 168]] [[mat 4.21]] [[mat 4.22]]
-Mit einem Backofen lassen sich **Brot, Flammkuchen und Pizza** backen, auch mit Zucchinischeiben. Der Teig kann aus verschiedenen Getreidesorten und **Ausmahlungsgraden** bestehen, mit Kräutern, Körnern und Nüssen. Brote aus anderen Kulturkreisen: **Fladenbrot** mit Schwarzkümmel, **Ciabatta** mit Olivenöl, Kartoffelbrot oder **Smida** (marokkanisches Brot aus Maismehl). Brot ist weltweit ein Grundnahrungsmittel.
+### Frisches aus dem Ofen [[lkb 168–169]] [[mat 4.21]] [[mat 4.22]]
+Mit einem Backofen lassen sich **Brot, Flammkuchen und Pizza** backen, auch mit Zucchinischeiben. Der Teig kann aus verschiedenen Getreidesorten und **Ausmahlungsgraden** bestehen, mit Kräutern, Körnern und Nüssen. Brote aus anderen Kulturkreisen: **Fladenbrot** mit Schwarzkümmel, **Ciabatta** mit Olivenöl, Kartoffelbrot oder **Smida** (marokkanisches Brot aus Maismehl). Der Unterricht greift die Bedeutung von Brot als Grundnahrungsmittel weltweit im Wandel der Zeit auf.
 
-### Die Schulküche beliefern [[lkb 168]] [[mat 4.11]]
-Die Köche sprechen mit dem Schulgarten-Team ab, **welche Pflanzen in welcher Menge** gebraucht werden. Reicht die Ernte nicht, wird zugekauft. So gelangen die Produkte direkt vom Garten in die Küche. Die Schüler lernen dabei unternehmerische Tätigkeiten kennen.
+### Die Schulküche beliefern [[lkb 169]] [[mat 4.11]]
+Die Köche sprechen mit dem Schulgarten-Team ab, **welche Nutzpflanzen in welcher Menge** für die Mahlzeiten gebraucht werden. Reicht die Ernte nicht, wird zugekauft. So gelangen die Produkte direkt vom Garten in die Küche und leisten einen Beitrag zur gesunden Ernährung. Die Schüler lernen dabei in authentischen Situationen unternehmerische Tätigkeiten kennen.
 
 ### Hygiene beim Verarbeiten
 Hände und Gemüse waschen, saubere Arbeitsflächen, sicherer Umgang mit Messern. [[ohne Beleg]]

@@ -17,15 +17,49 @@ Kletterpflanzen erobern mit ihrer Überlebensstrategie **vertikale Strukturen** 
 - Interessant ist die **Vielfalt der Strategien** und der Abwandlungen der Grundorgane für das Klettern. Das macht sie für Beobachtungen und Erkundungen besonders lohnend.
 
 ### Strategien und Beispiele [[lkb 110]]
-Tab. 20 im Buch ordnet Arten nach ihrer Strategie. Die Zahl nennt die größte Höhe in Metern.
-| Strategie | Beispiele (maximale Höhe in m) |
-|---|---|
-| Winder und Schlinger | Ackerwinde (2), Zaunwinde (2), Prunkwinde (5), Stangenbohne (4), Hopfen (10), Geißblatt (4), Weinrebe (10), Kapuzinerkresse (3), Kürbis (4), Gurke (4), Blauregen (30) |
-| Blattranker und Blattstielranker | Erbse (2), Zaunwicke (2), Vogelwicke (2), Futterwicke (2), Blatterbse (2), Waldrebe (10) |
-| Haftkletterer | Efeu (25), Jungfernrebe (10), Kletterhortensie (5), Klettertrompete (10), Kriechspindel (5) |
-| Spreizklimmer | Kletterrose (4), Brombeere (4), Klettenlabkraut (1) |
-| Spaltenkletterer | Zimbelkraut (1, an Mauern) |
-Außerdem nennt die Tabelle die **Kletterhilfe** (Gerüst oder Pergola, Seil oder Draht, Stange, Zaun, andere Pflanzen) und den **Status** (Wildpflanze, Nutzpflanze, Zierpflanze).
+Tab. 20 im Buch ordnet Arten nach ihrer Strategie. Kletterhilfe: G = Gerüst/Pergola, Se = Seil/Draht, St = Stange, Z = Zaun, Pf = andere Pflanzen; Status: W = Wildpflanze, N = Nutzpflanze, Z = Zierpflanze.
+
+| Strategie | Art | Höhe (m, maximal) | Kletterhilfe | Status |
+|---|---|---|---|---|
+| Winder und Schlinger | Ackerwinde | 2 | St | W |
+| Winder und Schlinger | Blauregen | 30 | G | Z |
+| Winder und Schlinger | Echter Jasmin | 12 | G | Z |
+| Winder und Schlinger | Flaschenkürbis | 4 | G | N/Z |
+| Winder und Schlinger | Geißblatt | 4 | G | Z |
+| Winder und Schlinger | Gurke | 4 | Se | N |
+| Winder und Schlinger | Hopfen | 10 | G | N |
+| Winder und Schlinger | Kiwi | 10 | G | N |
+| Winder und Schlinger | Linse | 0,5 | Pf | N |
+| Winder und Schlinger | Kürbis | 4 | G | N |
+| Winder und Schlinger | Luffa | 4 | G | N |
+| Winder und Schlinger | Osterluzei | 10 | G | W |
+| Winder und Schlinger | Passionsblume | 8 | G | Z/N |
+| Winder und Schlinger | Pfeifenwinde | 10 | G | Z |
+| Winder und Schlinger | Prunkwinde | 5 | Se, St, Z | Z |
+| Winder und Schlinger | Schlingknöterich | 15 | G | Z |
+| Winder und Schlinger | Schwarzäugige Susanne | 3 | Se, St | Z |
+| Winder und Schlinger | Stangenbohne | 4 | St | N |
+| Winder und Schlinger | Weinrebe | 10 | G | N |
+| Winder und Schlinger | Zaunwinde | 2 | Z, Pf | W |
+| Blattranker und Blattstielranker | Erbse | 2 | Se | N |
+| Blattranker und Blattstielranker | Duftwicke | 2 | Z | Z |
+| Blattranker und Blattstielranker | Kapuzinerkresse | 3 | Z | N/Z |
+| Blattranker und Blattstielranker | Zaunwicke | 2 | Pf | W |
+| Blattranker und Blattstielranker | Vogelwicke | 2 | Pf | W |
+| Blattranker und Blattstielranker | Futterwicke | 2 | Pf | W |
+| Blattranker und Blattstielranker | Blatterbse | 2 | Z, Pf | W |
+| Blattranker und Blattstielranker | Waldrebe | 10 | G | Z/W |
+| Haftkletterer | Jungfernrebe | 10 | – | Z |
+| Haftkletterer | Efeu | 25 | – | W |
+| Haftkletterer | Kletterhortensie | 5 | Se | Z |
+| Haftkletterer | Klettertrompete | 10 | G | Z |
+| Haftkletterer | Kriechspindel | 5 | – | Z |
+| Spreizklimmer | Kletterrose | 4 | G | Z |
+| Spreizklimmer | Brombeere | 4 | G | N/W |
+| Spreizklimmer | Klettenlabkraut | 1 | Pf | W |
+| Spaltenkletterer | Zimbelkraut | 1 | – (Mauer) | Z |
+
+Gurke, Kürbis, Flaschenkürbis, Luffa, Passionsblume und Weinrebe klettern genau genommen mit Sprossranken, nicht durch Winden. [[ohne Beleg]]
 
 ### Kletterorgane auf den Fotos
 Das Buch zeigt Beispiele für Kletterstrategien:
