@@ -126,3 +126,13 @@ Prüfgrößen in `mobil_pruefen.py` (CSS-Pixel, Hoch- und Querformat):
 - PC: 1440 × 900.
 
 Jede Etappe wird in Chromium **und** WebKit (Playwright) geprüft, weil Safari bei Viewport, `100dvh`, Notch-Rändern, Drucken und PDFs eigene Wege geht. Bekannte Fallen: iOS zoomt bei Eingabefeldern unter 16 px, Galaxy Tab im Querformat (1280 px) muss als Tablet mit Touch erkannt werden, nicht als PC.
+
+## Stand (15. Dez. 2026)
+
+Umgesetzt (js/mobil.js, css/mobil.css, Prüfung tools/test/mobil_pruefen.py – 10 Gerätegrößen × 16 Ansichten ohne Auffälligkeiten):
+- Etappe 0: Bildschirmbreite statt 1280 px, Schalter „Desktop-Ansicht“ im Menü, kein Zoomsprung zwischen Portal und Arbeitsblatt.
+- Etappe 1: Handy-Kopfzeile in einer Zeile mit „Fach ▾“ (Fächer + Bundesland als Liste von unten); am Tablet bleiben die Reiter, solange sie in eine Zeile passen (sonst ebenfalls „Fach ▾“); Bereichswahl als Knopf mit Liste, Wischen wechselt; Kopfzeile blendet beim Runterscrollen aus.
+- Etappe 2–8 (Layout): Startseite (Titelbild ohne Überschneidungen, Fach-Kacheln 2 bzw. 3+2), Themenkarten als Liste, Themenseite mit Inhaltsleiste, Lehrplan einspaltig, Zeitschriften, Pop-ups von unten/Vollbild, Arten-Browser mit Steckbrief im Vollbild, Raster nie breiter als der Bildschirm.
+- Touch: keine Hover-Hinweise, größere Tippflächen.
+
+Offen: eingebauter PDF-Leser („S.“-Links), Zettel als Ohr, Material-Druck auf iPhone/iPad, Prüfung mit WebKit/echtem Safari (WebKit ließ sich hier nicht installieren).
