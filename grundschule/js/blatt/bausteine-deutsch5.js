@@ -191,36 +191,44 @@ baustein("comic", {
    Rechtschreibstrategien zuordnen
    ===================================================================== */
 const STRAT = [["Schwingen", ["Sonne", "Katze", "Mutter", "Affe", "Tasse", "Kette"], "#2d6cdf"], ["Verlängern", ["Hund", "Wald", "Berg", "Korb", "Brot", "Kind"], "#22a35a"], ["Ableiten", ["Hände", "Bäume", "Häuser", "Mäuse", "Bäcker", "Träume"], "#fb923c"], ["Merken", ["Vogel", "Vater", "Käse", "Uhr", "Fahrrad", "viel"], "#9b59b6"]];
+/* Duden „So schreibe ich fehlerfrei“ S. 33 (Strategie Nachdenken): Strategien und Farben wie im Buch; Wörter aus den Lösungen S. 72–73 */
+const STRAT_D = [["Verlängern", ["aufregend", "mutig", "rund", "schräg", "das Pferd", "der Rand", "wund", "der Korb", "lieb", "grob", "der Tag", "es klebt", "sie lag", "du trägst"], "#e5484d"],
+  ["Verwandte suchen", ["schwärmt", "kämpfen", "Räuber", "ärmlich", "täglich", "Äste", "Kälte", "trägt", "schläft", "Läuse", "Nächte", "Zäune", "Häuser", "Wärme"], "#2d6cdf"],
+  ["Zerlegen", ["Ausbildung", "beendet", "Vorrat", "verregnet", "aussprechen", "Annahmestelle", "Auffahrt", "beerdigen", "Ausstieg", "Abbiegung", "Vorrunde", "Enttäuschung", "Aussicht", "abbrennen"], "#22a35a"],
+  ["Den langen und kurzen Vokal unterscheiden", ["schwimmt", "Ritter", "stellten", "Knappe", "Wolke", "Hütte", "Katze", "Schiffe", "trennen", "Tante", "stolpern", "offen", "fassen", "Fenster"], "#d6336c"]];
+const ST = d => d.system === "duden" ? STRAT_D : STRAT;
+const STR_ANW = ["Welche Strategie hilft? Kreuze an.", "Sortiere die Wörter nach der Strategie."];
+const stAnw = d => { if (!d.anw || STR_ANW.includes(d.anw)) d.anw = d.modus === "sortieren" ? STR_ANW[1] : STR_ANW[0]; };
 const SSYM = [(x, y) => S.pfad(`M${x - 5} ${y}Q${x} ${y + 6} ${x + 5} ${y}`, { d: .5, fill: "none", farbe: "#fff" }), (x, y) => S.linie(x - 5, y + 2, x + 5, y + 2, { d: .5, farbe: "#fff" }) + S.pfad(`M${x + 2} ${y - 1}L${x + 5} ${y + 2}L${x + 2} ${y + 5}`, { d: .5, fill: "none", farbe: "#fff" }), (x, y) => S.linie(x - 4, y + 5, x + 4, y - 3, { d: .5, farbe: "#fff" }) + S.pfad(`M${x} ${y - 3}H${x + 4}V${y + 1}`, { d: .5, fill: "none", farbe: "#fff" }), (x, y) => AB.stern(x, y + 1, 4.5, "#fff", "#fff")];
 baustein("strategien", {
   name: "Rechtschreibstrategien", kat: "deutsch", such: "rechtschreibstrategien schwingen verlängern ableiten merken rechtschreibung zuordnen",
   ic: "M5 7h5M5 12h5M5 17h5M14 7l5 5-5 5",
-  neu: () => ({ anw: "Welche Strategie hilft? Kreuze an.", modus: "kreuzen", n: 8, umfang: "alle", items: [] }),
-  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["kreuzen", "Strategie ankreuzen"], ["sortieren", "Wörter in Spalten schreiben"]], gen: true }, { t: "wahl", k: "umfang", l: "Strategien", o: [["alle", "Alle vier"], ["drei", "Ohne Schwingen"]], gen: true }, { t: "zahl", k: "n", l: "Wörter", min: 3, max: 16, gen: true }, { t: "wuerfel" }],
+  neu: () => ({ anw: "Welche Strategie hilft? Kreuze an.", modus: "kreuzen", system: "fresch", n: 8, umfang: "alle", items: [] }),
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["kreuzen", "Strategie ankreuzen"], ["sortieren", "Wörter in Spalten schreiben"]], gen: true }, { t: "wahl", k: "system", l: "Strategien nach", o: [["fresch", "FRESCH"], ["duden", "Duden (So schreibe ich fehlerfrei)"]], gen: true }, { t: "wahl", k: "umfang", l: "Strategien", o: [["alle", "Alle vier"], ["drei", "Ohne Schwingen"]], gen: true, wenn: d => d.system !== "duden" }, { t: "zahl", k: "n", l: "Wörter", min: 3, max: 16, gen: true }, { t: "wuerfel" }],
   eigen: {
     ohne: ["n", "umfang"],
     felder: [{ k: "eigenWoerter", l: "Wörter: „Wort = Strategie“ (je Zeile eins)", z: 8, platzhalter: "Hund = Verlängern", beispiel: "Sonne = Schwingen\nHund = Verlängern\nHände = Ableiten\nVogel = Merken" }],
-    hinweis: "Strategie: Schwingen, Verlängern, Ableiten oder Merken (der Anfangsbuchstabe genügt).",
+    hinweis: d => d.system === "duden" ? "Strategie: Verlängern, Verwandte suchen, Zerlegen oder Vokal (der Anfang genügt)." : "Strategie: Schwingen, Verlängern, Ableiten oder Merken (der Anfangsbuchstabe genügt).",
     apply(d) {
       const fehl = [];
-      d.items = zeilen(d.eigenWoerter).map(z => { const q = z.split(/\s*[=:,]\s*/), w = q[0], k = (q[1] || "").toLowerCase(), i = k ? STRAT.findIndex(s => s[0].toLowerCase().startsWith(k)) : -1; if (!w || i < 0) { fehl.push(z); return null; } return [w, i]; }).filter(Boolean);
-      d.umfang = d.items.some(t => t[1] === 0) ? "alle" : "drei"; d.anw = d.modus === "sortieren" ? "Sortiere die Wörter nach der Strategie." : "Welche Strategie hilft? Kreuze an."; return fehl;
+      d.items = zeilen(d.eigenWoerter).map(z => { const q = z.split(/\s*[=:,]\s*/), w = q[0], k = (q[1] || "").toLowerCase(), T = ST(d), i = k ? T.findIndex(s => s[0].toLowerCase().startsWith(k) || (k.startsWith("vokal") && /Vokal/.test(s[0]))) : -1; if (!w || i < 0) { fehl.push(z); return null; } return [w, i]; }).filter(Boolean);
+      d.umfang = d.system === "duden" || d.items.some(t => t[1] === 0) ? "alle" : "drei"; stAnw(d); return fehl;
     },
   },
   gen(d) {
-    const st = STRAT.map((s, i) => [s, i]).filter(([s, i]) => d.umfang !== "drei" || i > 0), pool = []; st.forEach(([s, i]) => s[1].forEach(w => pool.push([w, i])));
-    d.items = wahlN(pool, d.n || 8); d.anw = d.modus === "sortieren" ? "Sortiere die Wörter nach der Strategie." : "Welche Strategie hilft? Kreuze an.";
+    const st = ST(d).map((s, i) => [s, i]).filter(([s, i]) => d.system === "duden" || d.umfang !== "drei" || i > 0), pool = []; st.forEach(([s, i]) => s[1].forEach(w => pool.push([w, i])));
+    d.items = wahlN(pool, d.n || 8); stAnw(d);
   },
   render(d, c) {
-    const o = { fam: c.fam, size: c.size }, idx = d.umfang === "drei" ? [1, 2, 3] : [0, 1, 2, 3], items = d.items || [];
-    const head = (cw, i) => S.rect(0, 0, cw, 10, { fill: STRAT[i][2], d: 0, rx: 1.5 }) + SSYM[i](5.5, 5) + txt(12, 6.8, STRAT[i][0], { ...o, size: c.size * .85, b: true, farbe: "#fff" });
+    const o = { fam: c.fam, size: c.size }, T = ST(d), idx = d.system !== "duden" && d.umfang === "drei" ? [1, 2, 3] : [0, 1, 2, 3], items = d.items || [];
+    const head = (cw, i) => S.rect(0, 0, cw, 10, { fill: T[i][2], d: 0, rx: 1.5 }) + (d.system === "duden" ? "" : SSYM[i](5.5, 5)) + txt(d.system === "duden" ? 2.5 : 12, 6.8, T[i][0], { ...o, size: c.size * (d.system === "duden" && T[i][0].length > 20 ? .6 : .85), b: true, farbe: "#fff" });
     if (d.modus === "sortieren") {
       const cw = (c.w - 4 * (idx.length - 1)) / idx.length; let svg = "", lh = K(c) * 1.2 + 4; const mx = Math.max(...idx.map(i => items.filter(t => t[1] === i).length), 2);
       idx.forEach((i, q) => { const x = q * (cw + 4); svg += g(x, 0, head(cw, i)); for (let r = 0; r < mx; r++) { const y = 10 + (r + 1) * lh; svg += S.linie(x, y, x + cw, y, { farbe: "#aab", d: .3 }); } items.filter(t => t[1] === i).forEach((t, r) => { if (c.loes) svg += txt(x + 1, 10 + (r + 1) * lh - 1.2, t[0], { ...o, farbe: L }); }); });
       const bk = []; let x = 0, y = 10 + (mx + 1) * lh + 5; svg += txt(0, y - 1, "", o); const kc = mischen(items.map(t => t[0])); let xx = 0, yy = y; kc.forEach(wd => { const w = txtBreite(wd, o) + 6; if (xx + w > c.w) { xx = 0; yy += K(c) * 1.2 + 4; } svg += S.rect(xx, yy, w, K(c) * 1.2 + 2, { d: .3, rx: 1.5, fill: "#fbfaf6" }) + txt(xx + 3, yy + K(c) * .95 + .8, wd, o); xx += w + 2.5; });
       return { h: yy + K(c) * 1.2 + 2, svg, br: [] };
     }
-    const kopf = idx.map(i => STRAT[i][0]), tb = AB.kreuzTabelle(c, items.map(([w, i]) => [w, idx.indexOf(i)]), kopf, { zeile: 9 });
+    const kopf = idx.map(i => T[i][0]), tb = AB.kreuzTabelle(c, items.map(([w, i]) => [w, idx.indexOf(i)]), kopf, { zeile: 9 });
     return { h: tb.h, svg: tb.svg, br: [] };
   },
 });

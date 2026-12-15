@@ -10,7 +10,7 @@ AB.BWGS = AB.BWGS || [];
 AB.BWGS_QUELLE = "Quelle: Duden – Basiswissen Grundschule Deutsch";
 AB.bwgsBlatt = def => {
   def.aufgaben = def.aufgaben.filter(Boolean);
-  for (const a of def.aufgaben) { a.d = { ...(a.d || {}), herkunft: AB.BWGS_QUELLE }; }
+  for (const a of def.aufgaben) { a.d = { ...(a.d || {}), herkunft: def.herkunft || AB.BWGS_QUELLE }; }   // andere Bücher: herkunft und q am Blatt (z. B. ssf)
   AB.BWGS.push(def);
 };
 /* Bausteine eines Blatts zum Einfügen: [{ typ, d }] */
