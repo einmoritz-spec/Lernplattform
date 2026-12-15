@@ -1709,3 +1709,31 @@ body.ab-dunkel .ab-bib-vs svg{filter:invert(1) hue-rotate(180deg) contrast(.78) 
   body.ab-dunkel .ab-rand,body.ab-dunkel .ab-oben,body.ab-dunkel .ab-unten{background:#7aa5f5}
   body.ab-dunkel .ab-ecke,body.ab-dunkel .ab-griff{border-color:#7aa5f5}
 }
+/* Selbst eintragen: Figuren als Kacheln, „+“ für eine leere, Enter füllt den Rest als Lösung */
+.ab-selbst{display:grid;gap:10px;margin:-2px 0 16px}
+.ab-selbst-reihe{display:flex;flex-wrap:wrap;gap:7px}
+.ab-selbst-k{position:relative;width:48px;height:48px;border:1px solid var(--linie);border-radius:11px;background:var(--karte);display:grid;place-items:center;color:var(--hell);transition:border-color .12s,color .12s,background .12s}
+.ab-selbst-k svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ab-selbst-k b{position:absolute;left:6px;top:4px;font:700 10px Nunito,sans-serif;color:var(--hell)}
+.ab-selbst-k.s-teil{color:var(--akzent);border-color:rgba(45,108,223,.35)}
+.ab-selbst-k.s-fertig{color:#2f8a57;border-color:#bfe3cd;background:#f2faf5}
+.ab-selbst-k .ok{position:absolute;right:4px;bottom:4px;width:13px;height:13px;border-radius:50%;background:#2f8a57;display:grid;place-items:center;text-decoration:none}
+.ab-selbst-k .ok svg{width:9px;height:9px;stroke:#fff;stroke-width:3.4}
+.ab-selbst-k.plus{border-style:dashed;background:none}
+.ab-selbst-k.plus svg{width:18px;height:18px}
+.ab-selbst-k:hover{border-color:var(--akzent);color:var(--akzent)}
+.ab-selbst-k i{position:absolute;right:-6px;top:-6px;width:18px;height:18px;border-radius:50%;background:var(--tinte);color:var(--karte);display:none;place-items:center}
+.ab-selbst-k i svg{width:10px;height:10px;stroke-width:2.6}
+.ab-selbst-k:hover i{display:grid}
+.ab-selbst-fertig{display:flex;align-items:center;gap:10px;width:100%;padding:9px 12px;border-radius:11px;border:1px solid rgba(45,108,223,.3);background:rgba(45,108,223,.07);color:var(--akzent);font:700 14px Nunito,sans-serif;text-align:left}
+.ab-selbst-fertig:hover{background:rgba(45,108,223,.13)}
+.ab-selbst-fertig.erledigt{border-color:var(--linie);background:none;color:var(--grau);font-weight:600}
+.ab-selbst kbd{display:inline-grid;place-items:center;min-width:22px;height:20px;padding:0 6px;border-radius:5px;border:1px solid currentColor;border-bottom-width:2px;font:700 10.5px Nunito,sans-serif;opacity:.85;flex:none}
+.ab-selbst-tasten{display:flex;gap:14px;font:600 12px Nunito,sans-serif;color:var(--hell)}
+.ab-selbst-tasten span{display:flex;align-items:center;gap:6px}
+.ab-selbst-tasten kbd{height:18px;font-size:10px}
+/* Eingabefeld im Blatt beim Selbst-Eintragen: kleiner Hinweis auf Tab und Enter */
+.ab-elinline.ab-selbst-ein::after{content:"Tab weiter · Enter fertig";position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;font:600 10.5px Nunito,sans-serif;color:#fff;background:rgba(30,38,51,.86);padding:3px 8px;border-radius:6px;pointer-events:none}
+body.ab-dunkel .ab-selbst-k.s-fertig{background:rgba(47,138,87,.16);border-color:rgba(47,138,87,.45);color:#6fcf97}
+body.ab-dunkel .ab-selbst-fertig{background:rgba(122,165,245,.12);border-color:rgba(122,165,245,.35);color:#9dbdf7}
+body.ab-dunkel .ab-selbst-fertig.erledigt{background:none;border-color:var(--linie);color:var(--grau)}

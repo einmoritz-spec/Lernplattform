@@ -248,27 +248,34 @@ const hausRegeln = [
   w => w[1] != null && w[2] != null ? [[4, w[1] * w[2]]] : w[4] != null && w[2] > 0 && w[4] % w[2] === 0 ? [[1, w[4] / w[2]]] : w[4] != null && w[1] > 0 && w[4] % w[1] === 0 ? [[2, w[4] / w[1]]] : null,
   w => w[3] != null && w[4] != null ? [[5, w[3] + w[4]]] : w[5] != null && w[3] != null ? [[4, w[5] - w[3]]] : w[5] != null && w[4] != null ? [[3, w[5] - w[4]]] : null,
 ];
+/* Selbst eintragen: Felder 0–2 Keller, 3–4 Wohnungen, 5 Dach; der Rest folgt aus den Regeln, freie Kellerzahlen werden gewürfelt */
+const MPH_SELBST = {
+  wort: ["Haus", "Häuser"], aus: ["aufbau", "schritt", "ziel"], min: 1,
+  leer: () => ({ h: [null, null, null, null, null, null], sicht: [], eig: {} }),
+  passt: () => true, felder: () => ["0", "1", "2", "3", "4", "5"],
+  fertig: (d, it) => !!it.zus, offen: it => { delete it.zus; },
+  loesen(d, it) {
+    const k = +d.keller || 9, gross = Math.max(k, ...Object.values(it.eig));
+    const ex = AB.ergaenzeZufall(hausRegeln, it.eig, [0, 1, 2], 1, k, [0, 1, 2, 3, 4, 5]) || AB.ergaenzeZufall(hausRegeln, it.eig, [0, 1, 2], 1, gross, [0, 1, 2, 3, 4, 5]);
+    if (ex) { it.zus = ex; return true; } delete it.zus; return false;
+  },
+  pruefe: (d, it, eig) => AB.propagiere(hausRegeln, eig).konflikt != null ? "widerspruch" : "",
+};
 baustein("malplushaus", {
   name: "Mal-Plus-Haus", kat: "mathe", such: "mal plus haus malplushaus keller wohnung dach einmaleins pikas substanziell",
   ic: "M12 3l8 6H4zM4 9h16v5H4zM12 9v5M4 14h16v6H4zM9.3 14v6M14.7 14v6",
   neu: () => ({ anw: HAUS_ANW.rechnen, aufbau: "rechnen", keller: "9", n: 4, ziel: 24, frage: false, fz: 2 }),
   anw: HAUS_ANW.rechnen,
-  f: [{ t: "katwahl", k: "aufbau", l: "Aufbau", o: [["Rechnen", [["rechnen", "Keller gegeben"], ["luecken", "Lücken finden"]]], ["Entdecken", [["links", "Linke Kellerzahl wächst"], ["rechts", "Rechte Kellerzahl wächst"], ["aussen", "Beide äußeren Kellerzahlen wachsen"], ["gegen", "Links wächst, rechts schrumpft"], ["mitte", "Mittlere Kellerzahl wächst"], ["doppelt", "Mittlere Kellerzahl verdoppelt sich"], ["tausch", "Äußere Kellerzahlen tauschen"], ["gleichemitte", "Gleiche Mittelzahl"]]], ["Forschen", [["ziel", "Dachzahl treffen"], ["mittedach", "Mittel- und Dachzahl gegeben"], ["zehner", "Dachzahl ist eine Zehnerzahl"]]]], gen: true },
+  f: [{ t: "selbst" }, { t: "katwahl", k: "aufbau", l: "Aufbau", o: [["Rechnen", [["rechnen", "Keller gegeben"], ["luecken", "Lücken finden"]]], ["Entdecken", [["links", "Linke Kellerzahl wächst"], ["rechts", "Rechte Kellerzahl wächst"], ["aussen", "Beide äußeren Kellerzahlen wachsen"], ["gegen", "Links wächst, rechts schrumpft"], ["mitte", "Mittlere Kellerzahl wächst"], ["doppelt", "Mittlere Kellerzahl verdoppelt sich"], ["tausch", "Äußere Kellerzahlen tauschen"], ["gleichemitte", "Gleiche Mittelzahl"]]], ["Forschen", [["ziel", "Dachzahl treffen"], ["mittedach", "Mittel- und Dachzahl gegeben"], ["zehner", "Dachzahl ist eine Zehnerzahl"]]]], gen: true },
     { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["3", "3"]], gen: true, wenn: d => ["links", "rechts", "aussen", "gegen", "mitte"].includes(d.aufbau) },
     { t: "zahl", k: "ziel", l: "Dachzahl", min: 2, max: 1000, gen: true, wenn: d => d.aufbau === "ziel" },
     { t: "wahl", k: "keller", l: "Kellerzahlen bis", o: [["5", "5"], ["9", "9"], ["10", "10"], ["20", "20"]], gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true },
-    { t: "knopf", a: "leeren", l: "Alle Felder leeren – selbst eintragen" }, { t: "knopf", a: "restZufall", l: "Rest ergänzen (Zufall)", wenn: d => d.eigen }, { t: "wuerfel" }],
-  gen: d => { delete d.eigen; malPlusGen(d); },
+    { t: "wuerfel" }],
+  selbst: MPH_SELBST,
+  gen: malPlusGen,
   /* Zahl im Haus ändern: die übrigen Zahlen rechnen sich mit; bei Entdeckermustern bleibt es gesperrt */
-  zahlSperre: d => !d.eigen && !["rechnen", "luecken", "mittedach"].includes(d.aufbau || "rechnen"),
-  aktion: {
-    leeren(d) { if (!d.items) malPlusGen(d); d.eigen = true; d.aufbau = "rechnen"; d.items.forEach(it => { it.eig = {}; delete it.zus; }); },
-    restZufall(d) {
-      const k = +d.keller || 9;
-      d.items?.forEach(it => { if (!it.eig) return; const ex = AB.ergaenzeZufall(hausRegeln, it.eig, [0, 1, 2], 1, k, [0, 1, 2, 3, 4, 5], w => w[0] <= k && w[1] <= k && w[2] <= k); if (ex) it.zus = ex; });
-    },
-  },
+  zahlSperre: d => !["rechnen", "luecken", "mittedach"].includes(d.aufbau || "rechnen"),
   zahlEdit(d, [i, k], v) {
     const it = d.items?.[i];
     if (it?.eig) { const neu = { ...it.eig, [k]: v }; if (!Number.isInteger(v) || v < 1 || AB.propagiere(hausRegeln, { ...neu, ...(it.zus || {}) }).konflikt) return false; it.eig = neu; return true; }
