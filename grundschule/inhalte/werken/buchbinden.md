@@ -2,15 +2,100 @@
 titel: Buchbinden
 bereich: papier
 klassen: 2, 3, 4
-kurz: Pappe beziehen, Gelenkverbindung mit Buchbinderleinen, Leinenecken – eine Mappe entsteht.
+kurz: Ein Buch mit Fadenheftung binden, Pappe beziehen, Gelenkverbindung mit Buchbinderleinen, Leinenecken – Buch und Mappe entstehen.
 lehrplan: th26-we-1, th26-we-2, th10-we-1, th10-we-2, pr-te-dah1, pr-te-tb2
 bild: werken/buchbinden.svg
+buch: upb 1–10
 laender: th
-schlagworte: Buchbinden, Buchbinderei, Pappe beziehen, Bezugspapier, Einschlag, Buchbinderleinen, Gelenk, Rücken, Leinenecken, Mappe, Notizbuch, Leim, Kleister, Laufrichtung, Falzbein
+schlagworte: Buchbinden, Buchbinderei, Pappe beziehen, Bezugspapier, Einschlag, Buchbinderleinen, Gelenk, Rücken, Leinenecken, Mappe, Notizbuch, Leim, Kleister, Laufrichtung, Falzbein, Fadenheftung, Heft, Buchblock, Buchdeckel, Buchrücken, Lesezeichen, Stopfnadel, Dekorpapier, Holzleim
 ---
 ## Sachinfo
+### Ein gebundenes Buch herstellen – didaktischer Wert [[upb 1]]
+Die Anleitung von Alina Koschitzki (Universität Potsdam, Grundschulpädagogik Sachunterricht) bezieht sich auf den Rahmenlehrplan Sachunterricht Berlin/Brandenburg (2015, Themenbereich „Rad – Was haben Menschen noch so alles erfunden?“) und den Perspektivrahmen Sachunterricht (GDSU 2013); die Unterrichtseinheit legt besonderen Fokus auf die technische Perspektive, vor allem den Bereich „Technik nutzen“. Beim Buchbinden erlernen die Schülerinnen und Schüler grundlegende Fertigkeiten im Umgang mit Werkzeugen und Materialien, um ein eigenes Buch herzustellen. Durch Tätigkeiten wie Falten, Schneiden, Nähen und Kleben trainieren sie ihre Feinmotorik sowie die Hand-Augen-Koordination. Dabei lernen sie den sachgerechten Umgang mit Werkzeugen wie Schere und Nähnadel sowie mit Materialien wie Pappe, Papier, Leim und Zwirngarn.
+
+Die Schülerinnen und Schüler setzen sich mit verschiedenen Buchbindetechniken auseinander und vergleichen traditionelle mit modernen Fertigungsmethoden. Im Bereich „Technik bewerten“ reflektieren die Schülerinnen und Schüler die Vor- und Nachteile handgefertigter Bücher im Vergleich zu digitalen Medien wie z.B. eBook-Readern. Das Binden eines Buches ist sowohl eine technische als auch eine kreative Herausforderung. Die Schülerinnen und Schüler erleben, wie aus Geduld und Präzision ein funktionales Produkt entsteht, was ihr Selbstbewusstsein stärkt und ihre Umsetzungsideen fördert.
+
+Das gebundene Buch kann vielseitig genutzt werden: als Tagebuch für Ferienerlebnisse im Fach Deutsch (z.B. mit liniertem Papier für eine bessere Schriftführung), als Skizzenbuch im Kunstunterricht oder als persönliches Geschenk.
+
+### Vorbereitung, Kosten und Dauer [[upb 1–2]]
+Vorab müssen den Schülerinnen und Schülern die Sicherheitshinweise vermittelt werden, um einen sicheren Umgang mit den Werkzeugen, insbesondere mit einer Nähnadel, zu gewährleisten und somit das Verletzungsrisiko so gering wie möglich zu halten. Die Vorbereitung durch die Lehrkraft umfasst die Beschaffung der benötigten Materialien und Werkzeuge. Die Schülerinnen und Schüler sollten aktiv in die Vorbereitung des Arbeitsbereichs einbezogen werden, um eine gut organisierte und angemessen ausgestattete Arbeitsumgebung zu gewährleisten.
+
+Die Materialkosten für eine Klassengröße von 25 Kindern betragen ca. 55,- € (siehe Kostenberechnung im Anhang). Somit beläuft sich der Einzelpreis eines Buches auf ca. 2,20 Euro. Es ist zu erwähnen, dass die Nähnadeln danach auch für weitere Nähprojekte verwendet werden können. Die Fertigung dauert in einer vierten Klasse etwa 12 Unterrichtsstunden. Eine Projektwoche mit drei Unterrichtstagen wäre eine sinnvolle Option, um ohne große Unterbrechungen am Buch arbeiten zu können.
+
+| Benötigte Materialien | Benötigte Werkzeuge |
+|---|---|
+| 20 Seiten A4 Papier weiß | Stopfnadel |
+| 2 Seiten Dekorpapier A4 (nicht zu dünn) | Schere |
+| A4 Tonkarton schwarz | Lineal/ Geodreieck |
+| Pappe (z.B. Rückseite eines Zeichenblocks) | Zwei verschiedene Stifte (z.B. Kuli und Bleistift) |
+| Buchbinderleinen | Pinsel |
+| Holzleim | Filzunterlage |
+| Zwirngarn, ca. 1,60 m lang | |
+| Wolle | |
+| Kleines Glas | |
+| Alte Zeitung als Unterlage | |
+
+### 1. Schritt: Papier falten, schneiden und mit der Nadel lochen [[upb 2–3]]
+1. Jeweils zwei A4-Blätter werden zusammengelegt und in der Mitte gefaltet.
+2. Anschließend werden diese mit der Schere in der Mitte halbiert.
+3. Jeweils vier zugeschnittene A5-Blätter werden zusammen in der Mitte gefaltet. So entsteht ein kleines Heft mit 16 Seiten.
+4. Danach werden die zehn entstandenen Hefte übereinandergestapelt.
+5. Ein schwarzer A4-Tonkarton wird in der Mitte gefaltet, dann mit der Schere halbiert und anschließend zu zwei A5-Heften gefaltet. Diese werden jeweils an die Enden des Stapels gelegt.
+6. Die Hefte werden mit zwei Klammern fixiert. Mit einem Stift werden fünf Linien in gleichmäßigen Abständen entlang des Buchrückens markiert. Eine zusätzliche Linie in einer anderen Farbe dient als Orientierungshilfe für das spätere Nähen.
+7. Die Hefte werden an den markierten Stellen mit einer Stopfnadel auf einer Filzunterlage gelocht, um das spätere Nähen zu erleichtern. Nun wird ein ca. 1,60 m langer Faden vom Zwirngarn abgeschnitten und durch die Stopfnadel gefädelt.
+
+### 2. Schritt: Buch nähen (Fadenheftung) [[upb 3–5]]
+1. Mit dem oben liegenden Tonkarton des Stapels wird begonnen. Die Nadel wird von oben nach unten durch das erste Loch geführt, wobei 5 cm Faden hängen bleiben.
+2. Die Nadel wird von unten nach oben durch das zweite Loch geführt und folgt dann den weiteren Löchern bis zum fünften. Anschließend verläuft die Naht in die entgegengesetzte Richtung.
+3. Wieder am ersten Loch angekommen, werden die Fäden direkt über der Einstichstelle verknotet. Der Faden wird nicht abgeschnitten, sondern für das weitere Nähen verwendet.
+4. Das Nähen wird mit dem ersten weißen Heft fortgesetzt, das an den schwarzen Tonkarton angelegt wird. Dabei ist darauf zu achten, dass die vorher angezeichnete Orientierungslinie übereinander liegt. Die Nadel sticht erneut von oben nach unten durch das erste Loch und anschließend von unten nach oben durch das zweite. Dabei wird der Faden festgezogen.
+5. Die Nadel wird zunächst durch die Schlaufe links neben dem Loch geführt und danach durch die Schlaufe rechts neben dem Loch. Der Faden wird festgezogen.
+6. Dann wird die Nadel von oben nach unten durch das zweite Loch geführt. Es sollte nun eine gleichmäßige Schlaufe sichtbar sein, diese wird auch festgezogen.
+7. Die Nadel sticht von unten nach oben durch das dritte Loch, geht dann durch die linke und rechte Schlaufe und wird schließlich wieder nach unten geführt. Der Faden wird dabei festgezogen.
+8. Im vierten Loch werden diese Schritte ebenfalls wiederholt.
+9. Im fünften Loch angekommen, wird die Nadel von unten nach oben geführt und durch die rechte Schlaufe gezogen. Es wird nun das nächste weiße Heft angelegt und die Nadel durch das erste Loch des neuen Heftes nach unten geführt. Wieder ist darauf zu achten, dass die angezeichnete Orientierungslinie des neuen Heftes übereinanderliegt.
+10. Die Nadel wird von unten nach oben durch das nächste Loch geführt, dann durch den bereits vorhandenen Steg gezogen – was etwas Kraft erfordert – und anschließend durch dasselbe Loch wieder nach unten geführt. Dieser Schritt wird in den nächsten beiden Löchern wiederholt.
+11. Wieder am ersten Loch angekommen, wird die Nadel von unten nach oben geführt, durch den vorhandenen Steg gezogen und der Faden festgezogen. Anschließend wird ein neues Heft angelegt und die Nadel durch das erste Loch nach unten geführt, sodass die Hefte miteinander verbunden sind.
+12. Die Schritte werden fortlaufend wiederholt, wobei die Nadel jeweils durch den Steg nahe dem entsprechenden Loch geführt wird. Am letzten Loch jeder Seite wird ein neues Heft angelegt und mit Nadel und Faden verbunden. Die zu Beginn angezeichnete Orientierungslinie sollte dabei weiterhin in einer Reihe verlaufen.
+13. Nach den zehn aneinandergenähten weißen Heften wird das letzte schwarze Tonpapier auf die gleiche Weise verbunden.
+14. Am letzten Loch angekommen, wird der Faden zunächst durch den Steg geführt und anschließend mit einem Doppelknoten fixiert, jedoch noch nicht abgeschnitten.
+
+### 3. Schritt: Lesezeichen anbringen [[upb 5–6]]
+Für das Lesezeichen wird die Wolle, je nach Stärke, mehrlagig übereinandergelegt und auf etwa die doppelte Länge des Buches zugeschnitten. Die Wollfäden werden mit dem restlichen Faden am obersten Steg vernäht und mit einem Doppelknoten fixiert. Anschließend wird der Nähfaden abgeschnitten, sodass etwa 5 cm übrigbleiben. Die Wollfäden werden in eine Buchseite gelegt und unterhalb des Buches verknotet. Zum Schluss wird das Lesezeichen auf die gewünschte Länge gekürzt.
+
+### 4. Schritt: Buchdeckel und Buchrücken herstellen [[upb 6–7]]
+1. Das gebundene Buch wird auf eine A4-Pappe gelegt, wobei an zwei Seiten ein Abstand von etwa 5 mm zum Rand bleibt, damit die Buchvorder- und -rückseite (Buchdeckel) etwas größer ist. Anschließend wird das Buch mit einem Stift umrandet und überprüft, ob der Umriss einen rechten Winkel hat.
+2. Danach wird der Umriss des Buches erneut aufgezeichnet und nochmals auf rechte Winkel überprüft.
+3. Nun wird der Buchrücken ausgemessen, wobei das Maß der weißen gebundenen Hefte entscheidend ist. Das ermittelte Maß (hier 13 mm) wird ebenfalls auf die Pappe übertragen.
+4. Alle drei Teile – Buchrücken, vorderer und hinterer Buchdeckel – werden sorgfältig ausgeschnitten.
+5. Das Buchbinderleinen wird mit der Rückseite nach oben ausgelegt. Die drei Teile werden mit einem Abstand von etwa 3–5 mm zueinander darauf platziert.
+6. Die drei Teile werden mit einem Stift umrandet, um später beim Leimen eine präzise Platzierung zu gewährleisten.
+7. Ober- und unterhalb der markierten Teile wird eine Linie mit 2 cm Abstand gezogen, seitlich neben dem schmalen Buchrücken jeweils mit 1,5 cm Abstand.
+8. Der aufgezeichnete Umriss des benötigten Buchbinderleinens wird nun ausgeschnitten.
+9. Vor dem Leimen werden die Pappteile noch einmal zur Überprüfung der Platzierung angeordnet.
+
+### 5. Schritt: Buchdeckel kleben [[upb 7–9]]
+1. Der Leim wird nun im Verhältnis 3:2 aus Holzleim und Wasser in einem verschließbaren Gefäß angemischt.
+2. Die obere und untere Fläche wird vorher gefaltet, damit sie sich leichter umlegen lassen. Anschließend wird das Buchbinderleinen auf einer alten Zeitung als Unterlage mit einem Pinsel gleichmäßig eingeleimt. Dabei ist darauf zu achten, dass der Klebstoff bis zu den Kanten verteilt wird. Die drei Pappteile werden entlang der Hilfslinien platziert, danach werden die oberen und unteren Flächen umgeschlagen und alles sorgfältig mit den Händen angedrückt.
+3. Es dürfen keine Luftblasen zwischen dem Gewebe und der Pappe zu sehen sein. Anschließend werden Buchrücken, Vorder- und Rückseite am Falz gefaltet.
+4. Das Dekorpapier wird mit der Rückseite nach oben ausgelegt. Der geleimte Buchdeckel wird so positioniert, dass das Dekorpapier das Buchbinderleinen um ca. 5 mm überlappt. Anschließend wird der Umriss mit einem Stift nachgezeichnet.
+5. An der oberen, linken und unteren Seite wird ein Rahmen von ca. 2 cm für den Umschlag markiert. Die Eckenlinien werden ungefähr in einem 45°-Winkel gezeichnet, mit einem Abstand von ca. 3 mm zur Ecke. Anschließend wird der Umriss sorgfältig ausgeschnitten.
+6. Der Buchdeckel wird wieder auf das Dekorpapier gelegt. Mit einer Überlappung von 5 mm auf dem Buchbinderleinen wird eine Markierung gesetzt, um sicherzustellen, dass das Papier beim Ankleben gerade ausgerichtet ist.
+7. Der Leim wird großzügig mit einem Pinsel auf das Dekorpapier aufgetragen. Anschließend wird das Papier exakt an der Markierung ausgerichtet und daraufgelegt. Auf der Buchvorderseite wird es von innen nach außen glattgestrichen, um Luftblasen zu vermeiden. Danach wird der obere und untere Randstreifen eingeleimt, umgeschlagen und sorgfältig festgedrückt.
+8. Um die Kanten der Buchdecke sauber zu formen, werden die überstehenden „Taschen“ des Dekorpapiers sorgfältig mit dem Finger an die Buchdeckelkante gedrückt.
+9. Zum Schluss wird der linke und letzte Randstreifen mit Leim bestrichen, umgeschlagen und blasenfrei angedrückt.
+10. Die gleichen Schritte erfolgen nun für die Buchrückseite, nur seitenverkehrt.
+
+### 6. Schritt: Buchdeckel mit Buchblock verbinden (kleben) [[upb 9]]
+1. Nun wird der Buchrücken mit unverdünntem Leim bestrichen. Dabei werden auch das Lesezeichen aus Wolle sowie die Fadenenden fixiert. Der Leim sollte einige Zeit einziehen.
+2. Der genähte Buchblock wird zur Probe so in den Buchdeckel eingelegt, dass der Abstand zu allen Seiten gleich ist.
+3. Die oberste Lage des schwarzen Tonpapiers wird großzügig bis zum Rand mit Leim bestrichen. Dabei sollte darauf geachtet werden, dass kein Leim auf die anderen Seiten gelangt, um ein Verkleben des Buches zu verhindern. Der Buchblock wird mittig in den Buchdeckel eingesetzt und das schwarze Tonpapier wird sorgfältig am Buchdeckel von innen nach außen glattgestrichen, so dass keine Blasen entstehen.
+4. Zum Schluss wird auch an der Buchrückseite das schwarze Tonpapier mit Leim bestrichen und fest an den Buchdeckel gedrückt. Wieder ist darauf zu achten, dass keine Blasen entstehen. Sobald das Tonpapier gut fixiert ist, kann das Buch geschlossen werden. Für eine optimale Haftung sollte es über Nacht mit Büchern oder anderen Gewichten beschwert werden.
+
+Das selbst gebundene Buch ist nun fertig und kann für den jeweiligen Zweck genutzt werden. Die Fotos aller Arbeitsschritte (Abb. 1–69) stehen in der Anleitung.
+
 ### Pappe beziehen
-Beim **Beziehen** wird eine Pappe mit Papier (z. B. Kleisterpapier) überzogen. Grundregeln:
+Beim **Beziehen** wird eine Pappe mit Papier (z. B. Kleisterpapier) überzogen. Grundregeln: [[ohne Beleg]]
 - Das Bezugspapier ist an allen Seiten etwa **1,5–2 cm größer** als die Pappe (**Einschlag**).
 - **Laufrichtung** von Pappe und Papier gleich (parallel zum späteren Rücken), sonst wölbt sich die Pappe.
 - Das **Papier** (nicht die Pappe) wird gleichmäßig mit Kleister oder verdünntem Weißleim eingestrichen.
@@ -19,19 +104,19 @@ Beim **Beziehen** wird eine Pappe mit Papier (z. B. Kleisterpapier) überzogen. 
 - Innenseite mit einem **Spiegelpapier** gegenkaschieren, damit sich die Pappe nicht verzieht; unter Gewicht trocknen.
 
 ### Gelenkverbindung mit Buchbinderleinen
-Für eine **Mappe** oder einen Bucheinband werden zwei Pappen mit einem Streifen **Buchbinderleinen** verbunden. Zwischen den Pappen bleibt ein Abstand (**Gelenk**, mindestens zwei- bis dreimal die Pappenstärke bzw. die Rückenbreite), damit sich die Mappe schließen lässt. Das Leinen wird mit Weißleim eingestrichen, die Pappen werden aufgelegt, das Leinen wird umgeschlagen und innen mit einem zweiten Streifen abgedeckt.
+Für eine **Mappe** oder einen Bucheinband werden zwei Pappen mit einem Streifen **Buchbinderleinen** verbunden. [[ohne Beleg]] Zwischen den Pappen bleibt ein Abstand (**Gelenk**, mindestens zwei- bis dreimal die Pappenstärke bzw. die Rückenbreite), damit sich die Mappe schließen lässt. Das Leinen wird mit Weißleim eingestrichen, die Pappen werden aufgelegt, das Leinen wird umgeschlagen und innen mit einem zweiten Streifen abgedeckt.
 
 ### Leinenecken
-**Leinenecken** schützen die Ecken eines Einbands. Ein Leinenquadrat wird diagonal aufgeklebt, die Spitze abgeschnitten und die Seiten werden wie beim Beziehen eingeschlagen. Danach wird das Bezugspapier so zugeschnitten, dass es die Ecken etwas überlappt.
+**Leinenecken** schützen die Ecken eines Einbands. [[ohne Beleg]] Ein Leinenquadrat wird diagonal aufgeklebt, die Spitze abgeschnitten und die Seiten werden wie beim Beziehen eingeschlagen. Danach wird das Bezugspapier so zugeschnitten, dass es die Ecken etwas überlappt.
 
 ### Werkzeuge
-Stahlmaßstab, Bleistift, Schere oder Handhebelschere, Falzbein, Pinsel, Kleister/Weißleim, Makulatur (Altpapier als Unterlage), Gewichte zum Pressen.
+Stahlmaßstab, Bleistift, Schere oder Handhebelschere, Falzbein, Pinsel, Kleister/Weißleim, Makulatur (Altpapier als Unterlage), Gewichte zum Pressen. [[ohne Beleg]]
 
 ## Typische Fehler
-- Pappe statt Papier einkleistern – das Papier wirft Falten.
-- Ecken nicht abschrägen – es entstehen dicke Klumpen.
-- Gelenk zu schmal – die Mappe lässt sich nicht schließen.
-- Laufrichtungen kreuzen – der Einband wölbt sich.
+- Pappe statt Papier einkleistern – das Papier wirft Falten. [[ohne Beleg]]
+- Ecken nicht abschrägen – es entstehen dicke Klumpen. [[ohne Beleg]]
+- Gelenk zu schmal – die Mappe lässt sich nicht schließen. [[ohne Beleg]]
+- Laufrichtungen kreuzen – der Einband wölbt sich. [[ohne Beleg]]
 
 ## Für Kinder
 Beim Buchbinden überziehen wir **Pappe** mit schönem Papier. Das Papier ist etwas größer, damit wir die Ränder umklappen können. Zwei Pappen verbinden wir mit einem Streifen **Leinen** – so entsteht eine Mappe, die man auf- und zuklappen kann.
@@ -46,16 +131,26 @@ Beim Buchbinden überziehen wir **Pappe** mit schönem Papier. Das Papier ist et
 - ★★ Wozu dienen Leinenecken? => Sie schützen die Ecken des Einbands.
 - ★★★ Eine Pappe ist 15 × 21 cm. Wie groß schneidest du das Bezugspapier mit 2 cm Einschlag? => 19 × 25 cm
 - ★★★ Warum muss zwischen zwei Pappen ein Abstand bleiben? => damit das Gelenk beweglich ist und die Mappe schließt
+- ★ Wie viele Seiten hat ein Heft aus vier A5-Blättern, die zusammen in der Mitte gefaltet werden? => 16 Seiten
+- ★★ Womit werden die Hefte vor dem Nähen gelocht? => mit einer Stopfnadel auf einer Filzunterlage
+- ★★ In welchem Verhältnis wird der Leim aus Holzleim und Wasser angemischt? => 3:2 (3 Teile Holzleim, 2 Teile Wasser)
+- ★★★ Ein Buch hat 10 weiße Hefte mit je 16 Seiten. Wie viele weiße Seiten hat es? => 160 Seiten
 
 ## Versuche
 ### Laufrichtung beim Beziehen
-Zwei Pappstreifen beziehen: einmal mit gleicher, einmal mit gekreuzter Laufrichtung. Nach dem Trocknen vergleichen.
+Zwei Pappstreifen beziehen: einmal mit gleicher, einmal mit gekreuzter Laufrichtung. Nach dem Trocknen vergleichen. [[ohne Beleg]]
 
 ## Unterrichtsideen
-- **Zeichenmappe** oder **Notizbuch** mit eigenem Kleisterpapier (Projekt über mehrere Wochen).
-- **Einfache Heftung** (Fadenheftung mit drei Löchern) für ein kleines Buch.
-- **Besuch in einer Buchbinderei** oder Video eines Handwerksbetriebs (BO).
-- **Lieblingsbuch-Schutzhülle** aus Packpapier.
+### Aus der Anleitung [[upb 1, 10]]
+- **Ein eigenes Buch binden** (4. Klasse, etwa 12 Unterrichtsstunden, z. B. als Projektwoche mit drei Unterrichtstagen) – Arbeitsschritte in der Sachinfo. Nutzung als Tagebuch für Ferienerlebnisse, Skizzenbuch oder Geschenk.
+- **Technik bewerten:** Vor- und Nachteile handgefertigter Bücher im Vergleich zu digitalen Medien wie z.B. eBook-Readern reflektieren; traditionelle mit modernen Fertigungsmethoden vergleichen.
+- **Vereinfachungen (Differenzierung):** Die Seiten können bereits im Voraus mit einer Schneidemaschine von der Lehrkraft zugeschnitten werden. Das spart Zeit und sorgt für exakte Kanten, besonders wenn der Umgang mit der Schere noch nicht sicher beherrscht wird. Außerdem lässt sich die Anzahl der weißen Hefte reduzieren, sodass das Buch nur halb so viele Seiten hat. Dies würde den Nähprozess deutlich verkürzen. Eine weitere Vereinfachung ist, das Dekorpapier wegzulassen und stattdessen den Buchdeckel aus Pappe direkt zu gestalten. Die Kinder könnten ihn bemalen, bekleben oder bestempeln, sodass jedes Buch eine ganz persönliche Note bekommt.
+
+### Weitere Ideen
+- **Zeichenmappe** oder **Notizbuch** mit eigenem Kleisterpapier (Projekt über mehrere Wochen). [[ohne Beleg]]
+- **Einfache Heftung** (Fadenheftung mit drei Löchern) für ein kleines Buch. [[ohne Beleg]]
+- **Besuch in einer Buchbinderei** oder Video eines Handwerksbetriebs (BO). [[ohne Beleg]]
+- **Lieblingsbuch-Schutzhülle** aus Packpapier. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Methodische Reihe legen:** Zwischenstände einer Mappe ordnen.
