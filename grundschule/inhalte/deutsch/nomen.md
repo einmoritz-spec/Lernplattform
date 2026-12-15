@@ -61,6 +61,8 @@ Kinder lernen Nomen **immer mit Artikel**. Für Kinder mit anderer Herkunftsspra
 Vor einem Nomen kann **der, die** oder **das** stehen. Nomen schreibst du **groß**.
 
 ## Bilder
+![Jedes Nomen hat ein Geschlecht – im Wartezimmer (Duden Grundschulgrammatik)](deutsch/duden/gsg/genus-wartezimmer.webp)
+![Die vier Fälle – der traurige Affe (Duden Grundschulgrammatik)](deutsch/duden/gsg/faelle-affen.webp)
 ![Nomen mit Artikel](deutsch/nomen.svg)
 
 ## Aufgaben

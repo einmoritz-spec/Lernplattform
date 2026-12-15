@@ -5,34 +5,33 @@ klassen: 2, 3, 4
 kurz: Wortstamm, Vorsilben, Nachsilben, Zusammensetzungen und Wortfamilien.
 lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, lsa-d34-rs, he-d-sprachmittel, he-d-analyse, th26-d-betrachten, th26-d-einsichten, th10-d-10, kmk-d-su2, kmk-d-sc2, kmk-d-a1
 bild: deutsch/wortfamilie.svg
+buch: gsg 72–83
 schlagworte: Wortfamilie, Wortstamm, Vorsilbe, Präfix, Nachsilbe, Suffix, Ableitung, Zusammensetzung, Wortbaustein, Morphem, Stammprinzip
 ---
 ## Sachinfo
-Viele Wörter sind aus **Bausteinen** (Morphemen) aufgebaut:
+### Wie neue Wörter entstehen [[gsg 72]]
+Neue Wörter werden aus bestehenden Wörtern und **Wortbausteinen** gebildet – durch **Zusammensetzung** (*das Spiel + das Feld = das Spielfeld*), **Ableitung** (*spielen → bespielen*) und **Wortkürzung** (*der Schiedsrichter → der Schiri*).
 
-- **Wortstamm:** Kern mit der Grundbedeutung (*fahr*)
-- **Vorsilbe (Präfix):** *ab-, an-, aus-, be-, ge-, ver-, vor-, ent-, er-, zer-, un-, ur- …* (*abfahren, verfahren, unfair*)
-- **Nachsilbe (Suffix):** *-ung, -heit, -keit, -lich, -ig, -bar, -los …* (*Erfahrung, Freiheit, freundlich, fahrbar*)
-- **Endung:** grammatische Form (*fahr-en, fahr-st*)
+### Wortfamilie [[gsg 73]]
+Eine **Wortfamilie** besteht aus Wörtern **verschiedener Wortarten** mit dem **gleichen Wortstamm** – zusammengesetzte und abgeleitete: *spielen, der Spieler, die Spielerei, das Ballspiel, spielerisch, verspielt, das Spielzeug*. Der Stamm wird in der Regel gleich geschrieben, auch wenn sich der Vokal ändert (*fahren – Fähre*); das hilft beim **Ableiten** in der Rechtschreibung (*Bäume* von *Baum*). Abgrenzung: Ein **Wortfeld** sammelt Wörter **ähnlicher Bedeutung** (*gehen, laufen, rennen*), eine Wortfamilie Wörter **gleichen Stamms**. [[ohne Beleg]]
 
-### Wörter hängen zusammen
-Alle Wörter mit demselben **Wortstamm** bilden eine **Wortfamilie**: *fahren, Fahrer, Fahrrad, Abfahrt, befahren, Fähre, fährt, Fahrzeug*. Der Stamm wird in der Regel **gleich geschrieben** (Stammprinzip), auch wenn sich der Klang ändert. Wortfamilien helfen beim **Wortschatzaufbau** und beim Rechtschreiben.
+### Zusammensetzung [[gsg 74–77]]
+Zwei oder mehr selbstständige Wörter werden verbunden, auch verschiedener Wortarten: *hinter + der Hof, hoch + das Haus, nieseln + der Regen, bitter + kalt, das Wunder + schön, weiter + spielen*.
+- Das **letzte Wort** ist das **Grundwort**; es bestimmt die **Wortart** (*haushoch* ist ein Adjektiv) und bei Nomen **Geschlecht und Zahl** (*der Fußballspieler, die Fußballspielerin, das Fußballfeld*).
+- Das erste Wort, das **Bestimmungswort**, erklärt das Grundwort näher (*Gegentor* – ein Tor der gegnerischen Mannschaft).
+- Oft wird ein **Fugenzeichen** eingefügt: *-e-, -n-, -en-, -es-, -s-, -ens-, -er-* (*Hundekorb, Sonnenschein, Bärenhunger, Tageslicht, Monatskarte, Herzenswunsch, Kindergarten*).
+- Ist das erste Wort ein Verb, fällt die Endung *-en* bzw. *-n* weg (*fahr(en) + die Bahn = die Fahrbahn, bügel(n) + frei = bügelfrei*).
 
-### Wortbildung
-- **Zusammensetzung:** *Haus + Tür = Haustür, Schul + Hof = Schulhof*
-- **Ableitung** mit Vor- und Nachsilben: *frei → Freiheit, befreien*
-- Nachsilben verändern oft die **Wortart**: *-ung, -heit, -keit* machen Nomen (*Freiheit*), *-ig, -lich* Adjektive (*freundlich*).
-- **Umlaut:** a → ä, o → ö, u → ü (*Rad – Räder*)
+### Ableitung [[gsg 78–82]]
+Im Mittelpunkt steht der **Wortstamm**. **Präfixe** (vorangestellte Wortbausteine) und **Suffixe** (nachgestellte) können nicht allein stehen.
+- **Präfixe bei Verben:** *er-, ver-, zer-, ent-, miss-, be-, ge-* (*erleben, verrechnen, zerreißen, enttäuschen, bestellen*); **bei Nomen:** *Un-, Ur-, Miss-* (*Unruhe, Urwald, Missgeschick*); **bei Adjektiven:** *un-, ur-* (*ungeduldig, uralt*).
+- **Suffixe machen Nomen:** aus Nomen *-chen, -lein, -in, -ei, -schaft* (*Bildchen, Freundin, Gärtnerei, Landschaft*), aus Verben *-ung, -er* (*Rechnung, Maler*), aus Adjektiven *-heit, -keit, -e, -tum* (*Schönheit, Fröhlichkeit, Tiefe, Reichtum*).
+- **Suffixe machen Adjektive:** *-bar, -lich, -sam, -isch* aus Verben (*brauchbar, beweglich, sparsam*), *-lich, -isch, -ig, -los* aus Nomen (*freundlich, neidisch, lustig, zahnlos*).
+- **Vokalwechsel im Stamm:** *sprechen – der Spruch – die Sprache, fliegen – der Flug, der Traum – träumen*.
+- **Wortartwechsel** ohne Baustein: *rufen → der Ruf, welk → welken, der Test → testen, schreiben → das Schreiben*.
 
-Wer Wortbausteine kennt, kann **neue Wörter erschließen** und **Fehler vermeiden**.
-
-### Nutzen für die Rechtschreibung
-**Ableiten:** „Bäume“ hat ä, weil es von „Baum“ kommt. **Verlängern** und **Ableiten** gehören zusammen. Kinder lernen: Wörter mit gleichem Stamm schreibt man **gleich**.
-
-### Wortfelder
-Wortfeld ≠ Wortfamilie: Ein **Wortfeld** sammelt Wörter mit **ähnlicher Bedeutung** (gehen, laufen, rennen), eine **Wortfamilie** Wörter mit **gleichem Stamm**. Beides erweitert Wortschatz.
-
-> Stammvokalwechsel: *fahren – fuhr – Fähre*. Auch das gehört zur Wortfamilie.
+### Wortkürzung [[gsg 83]]
+Es bleiben einzelne Buchstaben (*ZDF, UFO*), Silben (*Kita, Kripo*) oder ein Wortteil (*Mathe, Limo*) stehen; auch Mischformen (*U-Bahn, O-Saft*).
 
 ## Typische Fehler
 - Wörter mit ähnlichem Klang werden fälschlich zur Familie gezählt (*Fahne* gehört nicht zu *fahren*).
@@ -44,6 +43,7 @@ Wörter mit dem gleichen **Stamm** gehören zu einer **Familie**: fahren, Fahrer
 Vorsilben wie **ver-** oder **ab-** und Nachsilben wie **-ung** oder **-lich** bauen neue Wörter.
 
 ## Bilder
+![Wörter aus Wortbausteinen (Duden Grundschulgrammatik)](deutsch/duden/gsg/wortbildung.webp)
 ![Wortfamilie fahren](deutsch/wortfamilie.svg)
 
 ## Aufgaben

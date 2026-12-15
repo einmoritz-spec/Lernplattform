@@ -1,0 +1,86 @@
+---
+titel: Haupt- und Nebensatz
+bereich: sprache
+klassen: 4
+kurz: Einfache und zusammengesetzte Sätze, Bindewörter, Relativsatz und indirekte Frage.
+lehrplan: lsa-d34-strukturen, he-d-sprachformen, th26-d-einsichten, th26-d-fachwortschatz, kmk-d-su2
+bild: deutsch/satzgefuege.svg
+buch: gsg 114–123
+schlagworte: Hauptsatz, Nebensatz, Satzgefüge, Satzreihe, Bindewort, Konjunktion, Komma, weil, dass, wenn, Relativsatz, indirekte Frage
+---
+## Sachinfo
+### Einfache und zusammengesetzte Sätze [[gsg 114]]
+Man unterscheidet den **einfachen** und den **zusammengesetzten** Satz. Der einfache Satz ist immer ein **Hauptsatz**. Ein zusammengesetzter Satz besteht aus zwei Hauptsätzen oder aus Hauptsatz und Nebensatz:
+- *Luzie macht Experimente.* (Hauptsatz)
+- *Luzie macht Experimente und ihre Freundin kocht Tee.* (Hauptsatz + Hauptsatz)
+- *Luzie macht Experimente, während ihre Freundin Tee kocht.* (Hauptsatz + Nebensatz)
+
+### Hauptsatz [[gsg 115]]
+Der Hauptsatz kann **allein stehen** und hängt von keinem anderen Satz ab. Er besteht mindestens aus **Subjekt und Prädikat** (*Luzie schreibt.*); die Verbform steht an **zweiter Stelle**. Hauptsätze werden durch **Komma** oder durch **und / oder** verbunden – dann entfällt das Komma. Hauptsätze können Aussage-, Frage-, Aufforderungs- und Ausrufesätze sein.
+
+### Nebensatz [[gsg 116–119, 123]]
+Der Nebensatz kann **nicht allein stehen**; er ergibt nur mit einem Hauptsatz einen Sinn. Er wird durch ein **Bindewort** (Konjunktion) angeschlossen – diese Verbindung heißt **Satzgefüge**. Die **Verbform steht im Nebensatz am Ende**: *Luzie forscht in ihrem Labor, weil sie dort ungestört arbeiten kann.* Das Bindewort bestimmt den Inhalt:
+
+| Bindewort | worum es geht |
+|---|---|
+| *wo, woher, wohin* | Ort, Richtung |
+| *seit, als, nachdem, während, bevor* | Zeit |
+| *weil, da* | Grund |
+| *wie, indem* | Art und Weise |
+| *obwohl, auch wenn* | Gegengrund |
+| *damit* | Zweck, Absicht |
+| *dass, sodass* | Folge |
+| *falls, wenn, sofern* | Bedingung |
+
+Der Nebensatz kann **hinter**, **vor** oder **eingeschoben** in den Hauptsatz stehen: *Weil ich nicht zu spät kommen will, bin ich so früh dran.* Haupt- und Nebensatz werden durch **Komma** getrennt.
+
+### Relativsatz [[gsg 120–121]]
+Der Relativsatz ist ein Nebensatz, der mit einem **Relativpronomen** (*der, die, das*) beginnt. Es bezieht sich auf ein Wort im Hauptsatz, steht oft direkt dahinter und stimmt in Geschlecht und Zahl mit ihm überein: *Dort sitzt ein Junge, der auf den Bus wartet.* Den Fall bestimmt seine Rolle im Nebensatz (*dessen, dem, den*); oft steht eine Präposition davor (*auf dem ich sonst sitze*).
+
+### Indirekter Fragesatz [[gsg 122]]
+Er wird mit denselben Fragewörtern eingeleitet wie die direkte Frage oder mit *ob*, ist ein Nebensatz und endet mit **Punkt**: *Wie spät ist es?* → *Ich weiß nicht, wie spät es ist.*
+
+### Im Unterricht
+Satzgefüge machen Texte genauer und abwechslungsreicher als Reihen mit „und dann“. Die Verbstellung am Ende des Nebensatzes ist ein gutes Erkennungszeichen; das Komma lernen Kinder über diese Regel. Bindewörter sind im Arbeitsblatt-Editor **rosa** markiert. [[ohne Beleg]]
+
+## Typische Fehler
+- Komma vor dem Nebensatz vergessen (*Ich bleibe drinnen weil es regnet.*).
+- Verbstellung aus der gesprochenen Sprache: *weil es regnet heute* statt *weil es heute regnet*.
+- Nebensatz allein als Satz geschrieben (*Weil ich müde war.*).
+- *das* und *dass* verwechselt.
+
+## Für Kinder
+Ein **Hauptsatz** kann allein stehen: *Ich bleibe drinnen.*
+
+Ein **Nebensatz** braucht einen Hauptsatz. Er beginnt mit einem **Bindewort** wie *weil* oder *dass*, und das **Verb steht am Ende**: *…, weil es **regnet**.* Dazwischen steht ein **Komma**.
+
+## Aufgaben
+- ★ Hauptsatz oder Nebensatz? Wir gehen raus. – weil die Sonne scheint => Hauptsatz; Nebensatz
+- ★★ Verbinde mit weil: Lisa lacht. Der Clown stolpert. => Lisa lacht, weil der Clown stolpert.
+- ★★ Setze das Komma: Ich weiß dass du kommst. => Ich weiß, dass du kommst.
+- ★★ Welches Bindewort passt? (obwohl, damit, wenn) Ich nehme einen Schirm mit, ___ es regnet. => wenn
+- ★★★ Stelle den Nebensatz an den Anfang: Wir spielen drinnen, weil es stürmt. => Weil es stürmt, spielen wir drinnen.
+- ★★★ Verbinde mit einem Relativsatz: Das ist der Hund. Der Hund wohnt nebenan. => Das ist der Hund, der nebenan wohnt.
+- ★★★ Forme in eine indirekte Frage um: Wann kommt der Bus? => z. B. Ich weiß nicht, wann der Bus kommt.
+
+## Unterrichtsideen
+- **Satzbaustelle:** Satzstreifen mit Haupt- und Nebensätzen kombinieren, Bindewortkarten dazwischen legen.
+- **Verb-ans-Ende-Probe:** Verbkarte im Nebensatz ans Ende schieben.
+- **Bindewörter-Plakat:** nach Grund, Zeit, Bedingung, Gegengrund ordnen.
+- **Texte überarbeiten:** „und dann“-Ketten durch Satzgefüge ersetzen.
+
+## Spiele und Methoden
+- **Weil-Kette:** Ein Kind beginnt „Ich bin müde, weil …“, das nächste macht aus dem Nebensatz einen neuen Satz.
+- **Satz-Domino:** Hauptsatz und passenden Nebensatz verbinden.
+
+## Differenzierung
+- **Hilfen:** Satzmuster mit Lücken, farbige Bindewortkarten, Verb-Symbol am Satzende.
+- **Fördern:** zuerst *weil* und *dass*, mündlich vorbereiten.
+- **Fordern:** Nebensatz voranstellen oder einschieben, Relativsätze, indirekte Fragen.
+
+## Wortschatz
+- Hauptsatz: kann allein stehen
+- Nebensatz: braucht einen Hauptsatz, Verb am Ende
+- Satzgefüge: Hauptsatz + Nebensatz
+- Bindewort (Konjunktion): weil, dass, wenn, obwohl
+- Relativsatz: Nebensatz mit der, die, das

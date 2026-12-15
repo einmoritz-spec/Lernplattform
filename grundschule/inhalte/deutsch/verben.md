@@ -48,6 +48,9 @@ Zeitformprobe: Ein Wort ist ein Verb, wenn man es in eine andere Zeitform setzen
 Mit Verben kannst du sagen, **wann** etwas passiert: *Ich spiele* (jetzt), *ich spielte* (früher), *ich werde spielen* (später).
 
 ## Bilder
+![Tätigkeiten, Vorgänge, Zustände (Duden Grundschulgrammatik)](deutsch/duden/gsg/verben-taetigkeit-vorgang-zustand.webp)
+![Zeitstufen: früher, jetzt, später (Duden Grundschulgrammatik)](deutsch/duden/gsg/zeitstufen.webp)
+![Das Präteritum ist die Erzählzeit (Duden Grundschulgrammatik)](deutsch/duden/gsg/praeteritum-maerchen.webp)
 ![Verben](deutsch/verben.svg)
 
 ## Aufgaben

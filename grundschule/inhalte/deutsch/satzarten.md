@@ -5,30 +5,29 @@ klassen: 1, 2, 3
 kurz: Aussage-, Frage-, Aufforderungs- und Ausrufesatz unterscheiden und richtig abschließen.
 lehrplan: lsa-d12-strukturen, lsa-d34-strukturen, he-d-sprachformen, th26-d-einsichten, th26-d-fachwortschatz, th10-d-10, kmk-d-su2, kmk-d-a1
 bild: deutsch/satzarten.svg
+buch: gsg 106–113
 schlagworte: Satzarten, Aussagesatz, Fragesatz, Aufforderungssatz, Ausrufesatz, W-Fragen, Entscheidungsfrage, Satzschlusszeichen, Stellung des Verbs
 ---
 ## Sachinfo
-Je nach Absicht des Sprechers unterscheidet man:
+### Vier Satzarten [[gsg 106]]
+Es gibt vier Satzarten. Sie sind unterschiedlich aufgebaut, haben verschiedene **Satzschlusszeichen** und drücken verschiedene Absichten aus (erzählen, mitteilen, fragen, bitten, auffordern, rufen): *Ich mache das Frühstück. – Wer möchte ein Ei? – Koch uns allen ein Ei. – Lecker!*
 
-- **Aussagesatz:** teilt etwas mit, Punkt. *Ich lache.*
-- **Fragesatz:** fragt, Fragezeichen – **W-Frage** (Ergänzungsfrage) mit Fragewort: *Wann kommst du?*; **Entscheidungsfrage** (Ja/Nein): *Kommst du?*
-- **Aufforderungssatz:** fordert auf (Imperativ), Ausrufezeichen oder Punkt. *Komm her!*
-- **Ausrufesatz:** drückt Gefühle aus. *Was für ein schöner Tag!*
+### Aussagesatz [[gsg 107]]
+Er sagt etwas aus, teilt mit oder stellt fest und ist die häufigste Satzart. Er endet mit einem **Punkt**; die **Verbform steht an zweiter Stelle** (*Sonntags frühstücken wir gemeinsam.*). Am Ende senkt sich die Stimme.
 
-Kinder erleben die Satzarten im Gespräch und am Text, auch an der **Intonation**: Die Stimme geht am Ende hoch oder runter.
+### Fragesatz [[gsg 108–111]]
+Er endet mit einem **Fragezeichen**; am Ende hebt sich die Stimme.
+- **Entscheidungsfragen** beantwortet man mit *ja, nein, nie, vielleicht*; die Verbform steht meist **an erster Stelle** (*Magst du Cornflakes?*).
+- **Ergänzungsfragen** beginnen mit einem **Fragewort**; die Verbform steht meist direkt dahinter (*Was gibt es zu trinken?*). Nach Ort fragt man mit *wo, wohin, woher*, nach Zeit mit *wann, wie oft, wie lange*, nach dem Grund mit *warum, weshalb, wozu*, nach Art und Weise mit *wie, womit, woraus*. *Wer* und *was* werden gebeugt (*wessen, wem, wen*).
 
-### Satzgrenzen erkennen
-Das Erkennen von Satzgrenzen ist eine wichtige Voraussetzung für das Lesen und das Setzen der Satzschlusszeichen. Beim Schreiben finden Kinder Satzgrenzen durch **Vorlesen mit Pausen**, **Umstellproben**, **Satzschlusszeichen setzen** und **Großschreibung des Satzanfangs**.
+### Aufforderungssatz [[gsg 112–113]]
+Er spricht Personen direkt an und drückt Befehle, Aufforderungen oder Wünsche aus. Er endet mit einem **Punkt** – mit **Ausrufezeichen**, wenn man es sehr bestimmt sagen will (*Schau mal in den Briefkasten. Hol jetzt sofort die Zeitung!*). Meist steht das Verb in der **Befehlsform am Satzanfang**; ohne direkte Anrede steht es in der Grundform am Ende (*Bei Rot anhalten!*).
 
-Typischer Fehler: **Endlossätze** mit „und dann“ – Hilfen: Satzanfänge variieren, Nebensätze, Satzkarten.
+### Ausrufesatz [[gsg 113]]
+Er drückt **Verwunderung und Bewunderung** aus und endet **immer mit Ausrufezeichen**. Kleine Wörter wie *vielleicht, aber, so, ja* verstärken ihn; so kann jede Satzart zum Ausrufesatz werden (*Wie schnell die Zeit vergeht! Hat sie aber schöne Haare!*).
 
-### Satzstellung
-Im Aussagesatz steht das **Verb an zweiter Stelle** („Anna spielt Fußball.“ – „Heute spielt Anna Fußball.“). In Fragen mit Fragewort ebenfalls (Wer spielt?), in Entscheidungsfragen an **erster** Stelle (Spielt Anna?). Im Aufforderungssatz steht es vorn (Spiel mit!).
-
-### Wirkung
-Satzarten beeinflussen die **Wirkung**: „Gib mir das Buch!“ klingt anders als „Kannst du mir bitte das Buch geben?“ Sprachliche **Höflichkeit** ist ein wichtiges Gesprächsthema.
-
-> Am Klang hört man die Satzart: Bei Ja/Nein-Fragen geht die Stimme am Ende hoch.
+### Satzgrenzen und Wirkung
+Satzgrenzen erkennen ist Voraussetzung für das Lesen und das Setzen der Satzschlusszeichen; Hilfen sind Vorlesen mit Pausen, Umstellproben und die Großschreibung am Satzanfang. Typisch sind Endlossätze mit „und dann“. Satzarten verändern die Wirkung: „Gib mir das Buch!“ klingt anders als „Kannst du mir bitte das Buch geben?“ [[ohne Beleg]]
 
 ## Typische Fehler
 - Fragezeichen fehlt bei W-Fragen.

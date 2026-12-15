@@ -42,6 +42,7 @@ Treffende Adjektive machen Beschreibungen genau und Geschichten lebendig – nic
 Du kannst sie **steigern**: schnell – schneller – am schnellsten.
 
 ## Bilder
+![Adjektive sagen, wie etwas ist (Duden Grundschulgrammatik)](deutsch/duden/gsg/adjektive-beispiele.webp)
 ![Steigerung](deutsch/adjektive.svg)
 
 ## Aufgaben

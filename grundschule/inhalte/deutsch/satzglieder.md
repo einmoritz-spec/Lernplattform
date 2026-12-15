@@ -47,6 +47,8 @@ Stell die Wörter im Satz um! Was **zusammenbleibt**, ist ein **Satzglied**.
 Frag: **Wer** frisst? → *der Igel* (Subjekt). **Was tut** er? → *frisst* (Prädikat).
 
 ## Bilder
+![Satzglieder sind die Bausteine des Satzes (Duden Grundschulgrammatik)](deutsch/duden/gsg/satzglieder-bausteine.webp)
+![Adverbiale Bestimmungen: Wo? Wann? Wie? Warum? (Duden Grundschulgrammatik)](deutsch/duden/gsg/adverbiale-bestimmungen.webp)
 ![Satzglieder](deutsch/satzglieder.svg)
 ![Satzglieder erfragen](deutsch/satzglieder-gross.svg)
 
