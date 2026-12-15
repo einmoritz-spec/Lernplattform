@@ -48,21 +48,21 @@ Gekauftes Saatgut steckt oft in einer **Keimschutzpackung**; sie verhindert den 
 ### Vegetativ vermehren: das Prinzip [[lkb 53]]
 Viele Pflanzen lassen sich **klonen**: Aus Teilen der Pflanze wachsen durch Teilungswachstum neue, identische Pflanzen. Voraussetzung ist, dass aus einer lebenden Pflanzenzelle wieder eine embryonale Zelle und daraus jede andere Zelle werden kann (im Buch „Omnipotenz“, fachlich genauer **Totipotenz**). Bei einer Verletzung bildet die Pflanze zuerst **Wundgewebe (Kallus)**, aus dem Wurzel-, Stängelzellen usw. entstehen. Werden z. B. die flach laufenden Wurzeln eines Apfelbaums beim Hacken verletzt, wachsen daraus neue Schösslinge, aus denen man **Unterlagen** für neue Apfelbäume ziehen kann. Viele Pflanzen bringen die vegetative Vermehrung mit, um sich schnell auszubreiten, und können trotzdem blühen und Samen bilden. Gärtnerisch nutzt man sie, damit aus **einer** Pflanze **schnell viele gleichartige** werden.
 
-### Knollen und Zwiebeln [[lkb 53–54]]
-- **Kartoffel:** Die Setzkartoffel (**Mutterknolle**) treibt aus, bildet Blätter, betreibt Photosynthese, blüht, fruchtet und speichert Reserven in neuen **Tochterknollen**. Diese werden geerntet und frostfrei gelagert, einige dienen im nächsten Jahr als Setzkartoffeln. Ebenso vermehrt man Dahlien und Gladiolen.
-- **Knoblauch:** Zehen, die ab **August** bis spätestens **Februar** gesteckt werden, bilden bis **Ende Juni** Knollen. Je stattlicher die grüne Pflanze, desto größer die Knolle. Oberirdisch entstehen statt Blüten **Brutzwiebeln**; damit dauert es mehrere Jahre bis zu großen Knollen.
-- **Frühblüher** (Tulpen, Narzissen, Traubenhyazinthen): Nach der Blüte, wenn die Blätter gelblich oder welk sind, ausgraben. Es finden sich große **(Ersatz-)Zwiebeln** und kleine **Brutzwiebeln**. Am besten gleich wieder in kompostverbesserte, gedüngte Erde pflanzen oder bis zum Herbst aufheben. Aus Brutzwiebeln werden meist erst nach **mehr als 3 Jahren** blühende Pflanzen.
-- **Tulpen aus Samen** blühen erst nach mehreren Jahren und sehr unterschiedlich. Nur Pflanzen aus **Brut- oder Tochterzwiebeln** haben die Eigenschaften der Mutterpflanze.
+### Knollen und Zwiebeln
+- **Kartoffel:** Die Setzkartoffel (**Mutterknolle**) treibt aus, bildet Blätter, betreibt Photosynthese, blüht, fruchtet und speichert Reserven in neuen **Tochterknollen**. Diese werden geerntet und frostfrei gelagert, einige dienen im nächsten Jahr als Setzkartoffeln. Ebenso vermehrt man Dahlien und Gladiolen. [[lkb 53]]
+- **Knoblauch:** Zehen, die ab **August** bis spätestens **Februar** gesteckt werden, bilden bis **Ende Juni** Knollen. Je stattlicher die grüne Pflanze, desto größer die Knolle. Oberirdisch entstehen statt Blüten **Brutzwiebeln**; damit dauert es mehrere Jahre bis zu großen Knollen. [[lkb 53]]
+- **Frühblüher** (Tulpen, Narzissen, Traubenhyazinthen): Nach der Blüte, wenn die Blätter gelblich oder welk sind, ausgraben. Es finden sich große **(Ersatz-)Zwiebeln** und kleine **Brutzwiebeln**. Am besten gleich wieder in kompostverbesserte, gedüngte Erde pflanzen oder bis zum Herbst aufheben. Aus Brutzwiebeln werden meist erst nach **mehr als 3 Jahren** blühende Pflanzen. [[lkb 54]]
+- **Tulpen aus Samen** blühen erst nach mehreren Jahren und sehr unterschiedlich. Nur Pflanzen aus **Brut- oder Tochterzwiebeln** haben die Eigenschaften der Mutterpflanze. [[lkb 54]]
 
 ### Stauden teilen [[lkb 54]]
 **Stauden** sind mehrjährige Pflanzen mit Überwinterungsknospen im oder am Boden, z. B. Schlüsselblumen, Seifenkraut, Phlox, Schwertlilien, Rittersporn, Sonnenhut, Sonnenbraut, Herbst- und Winterastern und viele Polsterstauden.
 - Ausgraben, mit dem **Spaten** teilen (kleine mit dem Messer), die Teile in gute, mit Kompost angereicherte Erde setzen und **angießen**. Zu große Stauden lassen sich so verkleinern; die Teile kann man eintopfen, verschenken oder verkaufen.
 - **Zeitpunkt:** Im Frühling oder Sommer blühende Stauden im **Herbst** teilen, bis spät in den Herbst blühende zu **Beginn der Vegetationsperiode**.
 
-### Ausläufer [[lkb 54–55]]
-Manche Stauden besiedeln mit ober- oder unterirdischen Ausläufern schnell große Flächen: Erdbeeren, Minzen, Himbeeren und Brombeeren, aber auch Quecke, Scheinerdbeere, kriechender Hahnenfuß, Bambus und Giersch. Giersch und teilweise Brombeeren muss man Einhalt gebieten, die Vermehrungsfreude der anderen nutzt man.
-- **Erdbeeren** bilden etwa ab **Juni** Ausläufer. Neben den Mutterpflanzen den Boden lockern, mit Kompost verbessern und feucht halten, dann wurzeln die Ausläufer schnell. Nur Ausläufer von **gut tragenden Mutterpflanzen** verwenden, alle anderen abschneiden. Die bewurzelten Pflanzen kommen in ein neues Beet oder in Töpfchen.
-- **Himbeeren und Minzen** (unterirdische Ausläufer): Die neben der Mutterpflanze gewachsenen, gut bewurzelten Tochterpflanzen ausgraben, abtrennen und in kompostverbesserte Erde oder große Töpfe pflanzen.
+### Ausläufer
+Manche Stauden besiedeln mit ober- oder unterirdischen Ausläufern schnell große Flächen: Erdbeeren, Minzen, Himbeeren und Brombeeren, aber auch Quecke, Scheinerdbeere, kriechender Hahnenfuß, Bambus und Giersch. Giersch und teilweise Brombeeren muss man Einhalt gebieten, die Vermehrungsfreude der anderen nutzt man. [[lkb 54]]
+- **Erdbeeren** bilden etwa ab **Juni** Ausläufer. Neben den Mutterpflanzen den Boden lockern, mit Kompost verbessern und feucht halten, dann wurzeln die Ausläufer schnell. Nur Ausläufer von **gut tragenden Mutterpflanzen** verwenden, alle anderen abschneiden. Die bewurzelten Pflanzen kommen in ein neues Beet oder in Töpfchen. [[lkb 55]]
+- **Himbeeren und Minzen** (unterirdische Ausläufer): Die neben der Mutterpflanze gewachsenen, gut bewurzelten Tochterpflanzen ausgraben, abtrennen und in kompostverbesserte Erde oder große Töpfe pflanzen. [[lkb 55]]
 
 ### Kopfstecklinge [[lkb 55–56]]
 Viele Kräuter, Garten- und Zimmerpflanzen lassen sich über **unverholzte Sprossspitzen** vermehren; günstig ist der **Frühsommer**.
@@ -80,8 +80,8 @@ Am Beispiel der **Johannisbeere**; der ideale Zeitpunkt ist der **Spätherbst**.
 - Im Frühling treiben aus den oberirdischen Knospen **zwei bis drei Holztriebe**. Im Herbst darauf an den Standort verpflanzen; ab dem **dritten Jahr** tragen sie Früchte.
 - Ebenso: Stachelbeeren, Jostabeeren, Forsythien, Jasmin, Holunder, Buchsbaum, Weiden.
 
-### Absenker [[lkb 56–57]]
-Ein tief wachsender junger Trieb wird im **Frühling** genutzt. Er wird im mittleren Teil nahe den Knospen **längs eingeschnitten** (regt die Wurzelbildung an), in eine neben der Pflanze ausgehobene **Senke** gedrückt, z. B. mit einem **Drahthaken** unten gehalten und mit Erde bedeckt. Die Triebspitze schaut weiter heraus. Im **Herbst** wird der Absenker von der Mutterpflanze getrennt und verpflanzt. Die Methode klappt auch bei Eibe, Wacholder, Lorbeer und Rhododendron, die sich aus Steckhölzern schlecht vermehren lassen.
+### Absenker [[lkb 56]]
+Ein tief wachsender junger Trieb wird im **Frühling** genutzt. Er wird im mittleren Teil nahe den Knospen **längs eingeschnitten** (regt die Wurzelbildung an), in eine neben der Pflanze ausgehobene **Senke** gedrückt, z. B. mit einem **Drahthaken** unten gehalten und mit Erde bedeckt. Die Triebspitze schaut weiter heraus. Im **Herbst** wird der Absenker von der Mutterpflanze getrennt und verpflanzt. Die Methode klappt auch bei Eibe, Wacholder, Lorbeer und Rhododendron, die sich aus Steckhölzern schlecht vermehren lassen. [[lkb 57]]
 
 ### Veredeln: Okulieren [[lkb 57–58]]
 Wer die Kerne eines Apfels sät, erhält einen **Zufallssämling**, meist mit unbefriedigenden Früchten. Die meisten Apfelsorten stammen aus gezielter sexueller Vermehrung, Auslese und Sortenprüfung und werden seither **vegetativ vermehrt**. Neue Sorten sind durch das **Sortenrecht** geschützt. Bewährte, robuste Sorten dürfen auch selbst **okuliert** werden.

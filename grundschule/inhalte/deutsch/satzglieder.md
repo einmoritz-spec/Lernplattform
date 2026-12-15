@@ -17,8 +17,8 @@ Ein Satz besteht aus **Satzgliedern**. Ein Satzglied kann ein einzelnes Wort ode
 ### Prädikat [[gsg 86–89]]
 Das **Prädikat** (Satzaussage) ist der wichtigste Teil des Satzes; mit ihm fragt man nach den anderen Satzgliedern. Es wird immer mit einem **Verb** gebildet und antwortet auf *Was tut jemand? Was geschieht?* Es **stimmt in Person und Zahl mit dem Subjekt überein** (*Mario und sein Hund verfolgen den Dieb*). Im **Aussagesatz** steht es immer an **zweiter Stelle** – auch wenn man umstellt. Ein **mehrteiliges Prädikat** bildet eine **Satzklammer**: ein Teil bleibt an zweiter Stelle, der andere rutscht ans Ende – im Perfekt (*hat … gelegen*), im Futur (*wird … wiederfinden*), im Passiv, mit Modalverben (*muss … finden*; *müssen, dürfen, können, mögen, sollen, wollen*) und bei trennbaren Verben (*zieht … hervor*).
 
-### Subjekt [[gsg 90–91]]
-Das **Subjekt** (Satzgegenstand) kann mit dem Prädikat schon einen vollständigen Satz bilden; man fragt mit **Wer oder was?** (*Der Astronaut trainiert.*). Es steht im 1. Fall und kann ein Nomen mit oder ohne Artikel, ein Nomen mit Adjektiv, ein Pronomen, eine Aufzählung oder ein Zahlwort sein.
+### Subjekt [[gsg 91]]
+Das **Subjekt** (Satzgegenstand) kann mit dem Prädikat schon einen vollständigen Satz bilden; man fragt mit **Wer oder was?** (*Der Astronaut trainiert.*). Es steht im 1. Fall und kann ein Nomen mit oder ohne Artikel, ein Nomen mit Adjektiv, ein Pronomen, eine Aufzählung oder ein Zahlwort sein. [[gsg 90]]
 
 ### Objekte [[gsg 92–99]]
 Oft brauchen Subjekt und Prädikat eine **Ergänzung**, ein **Objekt**. Das **Verb bestimmt**, ob, welche und wie viele Objekte nötig sind (*Nic bastelt.* – *Er braucht eine Säge.* – *Lisa leiht ihrem Freund eine Säge.*).
@@ -26,12 +26,12 @@ Oft brauchen Subjekt und Prädikat eine **Ergänzung**, ein **Objekt**. Das **Ve
 - **Dativobjekt** (3. Fall): *Wem?* – bezeichnet meist Personen (*helfen, danken, gratulieren, gehören*).
 - **Genitivobjekt** (2. Fall): *Wessen?* – nur noch selten (*gedenken, bedürfen, sich erinnern*), oft ersetzt (*sich an etwas erinnern*).
 
-### Adverbiale Bestimmungen [[gsg 100–105]]
-Sie ergänzen Angaben über **Ort, Zeit, Grund** sowie **Art und Weise**; oft beginnen sie mit einer Präposition:
-- **Ort:** Wo? Woher? Wohin? Wie weit? (*auf dem Rollfeld, aus Paris*)
-- **Zeit:** Wann? Seit wann? Wie oft? Wie lange? (*um 16 Uhr, jedes Jahr*)
+### Adverbiale Bestimmungen [[gsg 101, 104]]
+Sie ergänzen Angaben über **Ort, Zeit, Grund** sowie **Art und Weise**; oft beginnen sie mit einer Präposition: [[gsg 100]]
+- **Ort:** Wo? Woher? Wohin? Wie weit? (*auf dem Rollfeld, aus Paris*) [[gsg 102]]
+- **Zeit:** Wann? Seit wann? Wie oft? Wie lange? (*um 16 Uhr, jedes Jahr*) [[gsg 103]]
 - **Grund:** Warum? Weshalb? (*wegen des Unwetters*)
-- **Art und Weise:** Wie? Auf welche Weise? Woraus? (*geduldig, mit Spielen, aus Papier*)
+- **Art und Weise:** Wie? Auf welche Weise? Woraus? (*geduldig, mit Spielen, aus Papier*) [[gsg 105]]
 
 ### Auf einen Blick: Das Haus der Satzglieder [[gsg 128–131]]
 | Subjekt | Prädikat | Dativobjekt | Akkusativobjekt |

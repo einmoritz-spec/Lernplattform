@@ -20,10 +20,10 @@ Kinder müssen begreifen, dass Vorstellungen über die Dauer von Vorgängen höc
 
 Für den Größenbereich Zeit werden keine Zehnerpotenzen genutzt, weshalb hier ein völlig anderes System an Einheiten gelernt werden muss als bei Längen, Gewichten und Volumina.
 
-### Zeitpunkte und Zeitspannen im Sachrechnen [[pkdsach 3]] [[pkdwmessen 1]] [[pkdwrechnen 1]]
-Fahrpläne, Preislisten, Tabellen etc. sind gebräuchliche Darstellungen, in denen Daten übersichtlich festgehalten werden. Innerhalb eines sinnstiftenden Kontextes (z. B. Kinder planen einen Ausflug mit öffentlichen Verkehrsmitteln) müssen relevante Daten (Zeitpunkte, Zeitspannen, Preise) entnommen und interpretiert werden.
+### Zeitpunkte und Zeitspannen im Sachrechnen
+Fahrpläne, Preislisten, Tabellen etc. sind gebräuchliche Darstellungen, in denen Daten übersichtlich festgehalten werden. Innerhalb eines sinnstiftenden Kontextes (z. B. Kinder planen einen Ausflug mit öffentlichen Verkehrsmitteln) müssen relevante Daten (Zeitpunkte, Zeitspannen, Preise) entnommen und interpretiert werden. [[pkdsach 3]]
 
-Das Kind ist in der Lage, eine Maßeinheit situationsgerecht zum Messen auszuwählen (für Längen, Zeitspannen, Gewichte, Volumina und Datenmengen) und Maßeinheiten in Beziehung zueinander zu setzen und sie dezimal (Ausnahme: die Größe „Zeit“) zu zerlegen und zusammenzusetzen.
+Das Kind ist in der Lage, eine Maßeinheit situationsgerecht zum Messen auszuwählen (für Längen, Zeitspannen, Gewichte, Volumina und Datenmengen) und Maßeinheiten in Beziehung zueinander zu setzen und sie dezimal (Ausnahme: die Größe „Zeit“) zu zerlegen und zusammenzusetzen. [[pkdwrechnen 1]] [[pkdwmessen 1]]
 
 ### Die Uhr zeichnen: Mathebrief [[pkdwbrief 1]]
 Im Mathebrief „Zeichne möglichst genau ein Bild von einer Uhr!“ (Klasse 2) zeigt sich: „Welche Vorstellungen haben sie über den Aufbau und die Zerlegung eines Lineals oder einer analogen Uhr entwickelt (z. B. Wissen um die Skalierung und die Relationen zueinander, Wissen um die Funktionsweise und die Einheiten)?“ [[mat pkdbriefuhr:1]]
@@ -52,8 +52,8 @@ Zeitspannen werden durch **Ergänzen** berechnet, am besten in Schritten am **Ze
 > Achtung: Zeit wird nicht im Zehnersystem gerechnet – 1 h 30 min sind nicht 1,30 h!
 
 ## Typische Fehler
-### Aus PIKAS [[pkdkdszeit 2–3]]
-- Bei einer „Kann das stimmen?“-Aufgabe rechnet ein Kind mit 56 Wochen im Jahr: Ein Grundschulkind sollte schon wissen, dass ein Jahr 52 und nicht 56 Wochen hat. Ein solches Kind kann man anregen, diese Angabe nachzuschlagen bzw. zu recherchieren.
+### Aus PIKAS [[pkdkdszeit 2]]
+- Bei einer „Kann das stimmen?“-Aufgabe rechnet ein Kind mit 56 Wochen im Jahr: Ein Grundschulkind sollte schon wissen, dass ein Jahr 52 und nicht 56 Wochen hat. Ein solches Kind kann man anregen, diese Angabe nachzuschlagen bzw. zu recherchieren. [[pkdkdszeit 3]]
 
 ### Weitere
 - „Halb 4“ wird als 4:30 Uhr verstanden. [[ohne Beleg]]

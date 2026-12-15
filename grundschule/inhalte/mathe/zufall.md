@@ -10,8 +10,8 @@ werkzeug: wuerfel
 schlagworte: Zufall, Wahrscheinlichkeit, sicher, möglich, unmöglich, Würfel, Münze, Glücksrad, Gewinnchance, fair, Experiment
 ---
 ## Sachinfo
-### Zufall im Alltag [[pkdwwahr 1]] [[pkddhwbasis 1–2]]
-Ob beim Glücksraddrehen auf der Kirmes oder beim „Mensch ärgere Dich nicht“ Spielen in der Familie: Glücksspiele und somit auch der Umgang mit Häufigkeiten und Wahrscheinlichkeiten kommen im alltäglichen Leben vor. Dennoch sind sich viele Kinder und auch Erwachsene häufig nicht darüber bewusst, dass hinter dem Zufall Regelmäßigkeiten stecken. Wenn sich die Schüler bereits im jungen Alter mit Kombinatorik und Wahrscheinlichkeit auseinandersetzen, lernen sie, Glücksspiele nicht einfach hinzunehmen, sondern diese auch zu hinterfragen. Hierzu reicht jedoch eine einmalige Thematisierung nicht aus.
+### Zufall im Alltag [[pkddhwbasis 1]]
+Ob beim Glücksraddrehen auf der Kirmes oder beim „Mensch ärgere Dich nicht“ Spielen in der Familie: Glücksspiele und somit auch der Umgang mit Häufigkeiten und Wahrscheinlichkeiten kommen im alltäglichen Leben vor. Dennoch sind sich viele Kinder und auch Erwachsene häufig nicht darüber bewusst, dass hinter dem Zufall Regelmäßigkeiten stecken. Wenn sich die Schüler bereits im jungen Alter mit Kombinatorik und Wahrscheinlichkeit auseinandersetzen, lernen sie, Glücksspiele nicht einfach hinzunehmen, sondern diese auch zu hinterfragen. Hierzu reicht jedoch eine einmalige Thematisierung nicht aus. [[pkdwwahr 1]] [[pkddhwbasis 2]]
 
 ### Ziele [[pkdwzufall 1]]
 Das Kind ist in der Lage, …
@@ -21,19 +21,19 @@ Das Kind ist in der Lage, …
 - Zufallsexperimente durchzuführen und die Ergebnisse übersichtlich darzustellen.
 - zu erkennen, dass durch die Beschreibung von Wahrscheinlichkeiten keine Aussagen über Einzelfälle getroffen werden können.
 
-### Die Begriffe [[pkddhwbasis 1]] [[pkdzzbasis 1]] [[pkdfm16 18–21]]
-Zu verwenden sind Begriffe wie „sicher, wahrscheinlich, unmöglich, immer, häufig, selten, nie“. Diese alltagssprachlich verwendeten Begrifflichkeiten sollten bewusst auch als mathematische Fachbegriffe thematisiert werden, um deren zum Teil abweichende Bedeutung herauszustellen. Wahrscheinlichkeiten geben an, mit welchem Grad an Sicherheit ein zufälliges Ergebnis eintreffen wird. Für die Grundschule sollte man sich auf die Verwendung der Begriffe sicher, wahrscheinlich und unmöglich beschränken und auf die Arbeit mit Zahlenwerten verzichten.
+### Die Begriffe [[pkdfm16 18–20]]
+Zu verwenden sind Begriffe wie „sicher, wahrscheinlich, unmöglich, immer, häufig, selten, nie“. Diese alltagssprachlich verwendeten Begrifflichkeiten sollten bewusst auch als mathematische Fachbegriffe thematisiert werden, um deren zum Teil abweichende Bedeutung herauszustellen. Wahrscheinlichkeiten geben an, mit welchem Grad an Sicherheit ein zufälliges Ergebnis eintreffen wird. Für die Grundschule sollte man sich auf die Verwendung der Begriffe sicher, wahrscheinlich und unmöglich beschränken und auf die Arbeit mit Zahlenwerten verzichten. [[pkdzzbasis 1]] [[pkddhwbasis 1]]
 
-Eine **Wahrscheinlichkeitsskala** reicht von „sicher – ein Ereignis tritt auf jeden Fall ein“ über „eher wahrscheinlich – wahrscheinlich – möglich – weniger wahrscheinlich“ bis „unmöglich – ein Ereignis tritt niemals ein“. Beispiele: „Sonntags haben wir schulfrei.“ (sicher), „Im Juni steigt die Temperatur über 22 Grad.“, „Morgen fehlt niemand in unserer Klasse.“, „Der Vater ist jünger als sein Sohn.“ (unmöglich).
+Eine **Wahrscheinlichkeitsskala** reicht von „sicher – ein Ereignis tritt auf jeden Fall ein“ über „eher wahrscheinlich – wahrscheinlich – möglich – weniger wahrscheinlich“ bis „unmöglich – ein Ereignis tritt niemals ein“. Beispiele: „Sonntags haben wir schulfrei.“ (sicher), „Im Juni steigt die Temperatur über 22 Grad.“, „Morgen fehlt niemand in unserer Klasse.“, „Der Vater ist jünger als sein Sohn.“ (unmöglich). [[pkdfm16 21]]
 
-### Wahrscheinlichkeiten berechnen [[pkdfm16 32]] [[pkdglueck 1–3]]
-Die Wahrscheinlichkeit eines Ereignisses E lässt sich berechnen als Anzahl der für E günstigen Ergebnisse geteilt durch die Anzahl aller möglichen Ergebnisse, **sofern sie gleich möglich sind**. Die Angabe einer Wahrscheinlichkeit kann aber nicht das Eintreten eines Ereignisses vorhersagen. Die Wahrscheinlichkeit gibt einzig Auskunft darüber, wie groß die Chance ist, dass das gewünschte Ergebnis eintrifft.
-- **Ein Würfel:** Ein Würfel hat 6 Flächen, auf die er fallen kann. Da ein Würfel symmetrisch ist und jede Zahl genau einmal vorkommt, ergibt sich eine „Gleichwahrscheinlichkeit für das Eintreten der sechs Augenzahlen“, die bei jeweils 1/6 liegt.
-- **Zwei Würfel:** Es gibt 36 mögliche Fälle. Um die Augensummen 2 und 12 zu erreichen, gibt es jeweils nur einen günstigen Fall (1+1 bzw. 6+6), bei 3 und 11 jeweils zwei, bei 4 und 10 drei, bei 5 und 9 vier, bei 6 und 8 fünf und bei der Augensumme 7 sechs günstige Fälle. Die Augensumme 7 ist am wahrscheinlichsten. Da die Augensumme 1 beim Würfeln mit zwei Würfeln nicht erreicht werden kann, ist deren Wahrscheinlichkeit 0/36, also unmöglich.
+### Wahrscheinlichkeiten berechnen [[pkdglueck 3]]
+Die Wahrscheinlichkeit eines Ereignisses E lässt sich berechnen als Anzahl der für E günstigen Ergebnisse geteilt durch die Anzahl aller möglichen Ergebnisse, **sofern sie gleich möglich sind**. Die Angabe einer Wahrscheinlichkeit kann aber nicht das Eintreten eines Ereignisses vorhersagen. Die Wahrscheinlichkeit gibt einzig Auskunft darüber, wie groß die Chance ist, dass das gewünschte Ergebnis eintrifft. [[pkdfm16 32]]
+- **Ein Würfel:** Ein Würfel hat 6 Flächen, auf die er fallen kann. Da ein Würfel symmetrisch ist und jede Zahl genau einmal vorkommt, ergibt sich eine „Gleichwahrscheinlichkeit für das Eintreten der sechs Augenzahlen“, die bei jeweils 1/6 liegt. [[pkdglueck 1]]
+- **Zwei Würfel:** Es gibt 36 mögliche Fälle. Um die Augensummen 2 und 12 zu erreichen, gibt es jeweils nur einen günstigen Fall (1+1 bzw. 6+6), bei 3 und 11 jeweils zwei, bei 4 und 10 drei, bei 5 und 9 vier, bei 6 und 8 fünf und bei der Augensumme 7 sechs günstige Fälle. Die Augensumme 7 ist am wahrscheinlichsten. Da die Augensumme 1 beim Würfeln mit zwei Würfeln nicht erreicht werden kann, ist deren Wahrscheinlichkeit 0/36, also unmöglich. [[pkdglueck 2]]
 - **Glücksrad:** Auch bei einem Glücksrad hängt die Eintrittswahrscheinlichkeit nicht allein von der Anzahl der verschiedenen Zahlen bzw. Farben ab. Vielmehr ist das flächenmäßige Vorkommen auf dem Glücksrad entscheidend. Beim PIKAS-Glücksrad mit 8 gleich großen Feldern: weiß 1/8, blau 2/8, rot 2/8, grün 3/8. [[mat pkdgsrad:1]]
 
-### Das Gesetz der großen Zahlen [[pkdfm16 29–31]] [[pkdzzbasis 1]]
-Bei einer sehr großen Anzahl von Versuchen nähert sich die relative Häufigkeit der günstigen Ereignisse (Verhältnis aus der Anzahl des Eintretens des Ereignisses zur Gesamtzahl der Versuche) der theoretisch berechneten Wahrscheinlichkeit an. Je kleiner die Versuchsanzahlen sind, desto stärker variieren die relativen Häufigkeiten; je größer sie sind, desto besser sind Regelmäßigkeiten (Muster) identifizierbar. Die Unvorhersagbarkeit des Einzelereignisses wird genutzt, um z. B. beim Sport Entscheidungen herbeizuführen oder in einem Spiel faire Situationen/Regeln sicherzustellen.
+### Das Gesetz der großen Zahlen
+Bei einer sehr großen Anzahl von Versuchen nähert sich die relative Häufigkeit der günstigen Ereignisse (Verhältnis aus der Anzahl des Eintretens des Ereignisses zur Gesamtzahl der Versuche) der theoretisch berechneten Wahrscheinlichkeit an. Je kleiner die Versuchsanzahlen sind, desto stärker variieren die relativen Häufigkeiten; je größer sie sind, desto besser sind Regelmäßigkeiten (Muster) identifizierbar. Die Unvorhersagbarkeit des Einzelereignisses wird genutzt, um z. B. beim Sport Entscheidungen herbeizuführen oder in einem Spiel faire Situationen/Regeln sicherzustellen. [[pkdfm16 29–31]] [[pkdzzbasis 1]]
 
 ### Fairness und Gewinnregeln [[pkddhwbasis 2]] [[pkdzzbasis 2–3]]
 Kinder stellen fest, dass der „Ausgang eines so genannten Glücksspiels nicht allein von ‚Glück‘ und ‚Pech‘ abhängt“, sondern auch durch Gewinnregeln bestimmt ist, deren Änderung dasselbe Spiel fair bzw. unfair machen kann. Im Spiel **„Ziffernkarten ziehen“** werden aus einem Beutel mit den Ziffernkarten 1, 2, 3, 4 nacheinander zwei Karten gezogen und multipliziert; ein Spieler gewinnt bei geraden, der andere bei ungeraden Ergebnissen. Von den 12 möglichen Aufgaben haben nur zwei (1 · 3 und 3 · 1) ein ungerades Ergebnis: Der Spieler mit den geraden Ergebnissen hat eine fünfmal so hohe Wahrscheinlichkeit, einen Punkt zu bekommen. Ein ungerades Ergebnis entsteht nur, wenn beide Faktoren ungerade sind. Fair wird das Spiel z. B., wenn man die Karte mit der 2 durch eine 5 ersetzt, oder mit der Regel: Spieler A gewinnt bei Produkten, die kleiner oder gleich vier sind, Spieler B bei Produkten, die größer als vier sind. [[mat pkdzzregeln:1]]
@@ -41,14 +41,14 @@ Kinder stellen fest, dass der „Ausgang eines so genannten Glücksspiels nicht 
 > Die Angabe einer Wahrscheinlichkeit kann nicht das Eintreten eines Ereignisses vorhersagen.
 
 ## Typische Fehler
-### Aus PIKAS [[pkddhwbasis 3]] [[pkdzzbasis 2]]
-- **Verfügbarkeit:** Urteile werden auf häufig erlebte Situationen zurückgeführt. So wird das Vorkommen der 6 aufgrund der Erfahrungen bei Brettspielen häufig als unwahrscheinlich angesehen.
-- **Wenige Versuche gelten als repräsentativ:** „Ich habe jetzt schon 10 mal gewürfelt und dabei kam sechsmal die 3; also ist die 3 am wahrscheinlichsten.“
-- **Alles ist gleich wahrscheinlich:** so z. B. auch die Augensummen 12 und 7 beim Würfeln mit zwei Würfeln.
-- **Einfluss auf den Ausgang:** Demnach könnte man z. B. durch schnelles Würfeln Einfluss auf das Würfelergebnis nehmen; ebenso Glück bringende Handlungen wie Augenschließen.
-- **Kompensationsargument:** Es werden verborgene Abhängigkeiten zwischen den einzelnen Versuchen angenommen, also dass ein vorheriges Ereignis beeinflusst, welches Ereignis im Versuch danach wahrscheinlich ist.
-- Der Zufall würde „unregelmäßige“ Ereignisse produzieren (beim Lotto: 1-2-3-4-5-6 ist unwahrscheinlicher als 2-6-12-15-26-39).
-- Geringe Wahrscheinlichkeit wird mit Unmöglichkeit sowie hohe Wahrscheinlichkeit mit Sicherheit verwechselt.
+### Aus PIKAS
+- **Verfügbarkeit:** Urteile werden auf häufig erlebte Situationen zurückgeführt. So wird das Vorkommen der 6 aufgrund der Erfahrungen bei Brettspielen häufig als unwahrscheinlich angesehen. [[pkddhwbasis 3]]
+- **Wenige Versuche gelten als repräsentativ:** „Ich habe jetzt schon 10 mal gewürfelt und dabei kam sechsmal die 3; also ist die 3 am wahrscheinlichsten.“ [[pkddhwbasis 3]]
+- **Alles ist gleich wahrscheinlich:** so z. B. auch die Augensummen 12 und 7 beim Würfeln mit zwei Würfeln. [[pkddhwbasis 3]]
+- **Einfluss auf den Ausgang:** Demnach könnte man z. B. durch schnelles Würfeln Einfluss auf das Würfelergebnis nehmen; ebenso Glück bringende Handlungen wie Augenschließen. [[pkddhwbasis 3]]
+- **Kompensationsargument:** Es werden verborgene Abhängigkeiten zwischen den einzelnen Versuchen angenommen, also dass ein vorheriges Ereignis beeinflusst, welches Ereignis im Versuch danach wahrscheinlich ist. [[pkdzzbasis 2]]
+- Der Zufall würde „unregelmäßige“ Ereignisse produzieren (beim Lotto: 1-2-3-4-5-6 ist unwahrscheinlicher als 2-6-12-15-26-39). [[pkdzzbasis 2]]
+- Geringe Wahrscheinlichkeit wird mit Unmöglichkeit sowie hohe Wahrscheinlichkeit mit Sicherheit verwechselt. [[pkdzzbasis 2]]
 
 ## Für Kinder
 Würfelst du, ist jede Zahl **möglich**. Eine **7** ist mit einem Würfel **unmöglich**. Dass eine Zahl zwischen 1 und 6 kommt, ist **sicher**.
@@ -71,13 +71,13 @@ Mit **zwei** Würfeln kommt die Summe **7** am häufigsten. Probier es aus! Aber
 - ★★★ Ist es wahrscheinlicher, mit einem Würfel eine gerade Zahl oder eine Zahl größer als 4 zu würfeln? => gerade (3 von 6) ist wahrscheinlicher als größer als 4 (2 von 6)
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkdgsup1 1–3]] [[pkdgsup2 1–3]] [[pkdgsup3 1–3]] [[pkdzzbasis 2–4]] [[pkdwzufall 1]]
+### Aus PIKAS [[pkdgsup1 1–2]] [[pkdgsup2 1–3]] [[pkdgsup3 1–3]] [[pkdzzbasis 2–4]]
 - **Wahrscheinlichkeiten beim Würfeln kennenlernen:** Jedes Kind würfelt 30-mal und notiert die Augenzahlen in einer Strichliste; in der Zwischenreflexion werden die Ergebnisse aller Kinder zusammengetragen. [[mat pkdgsab1:1]]
-- **„Bank“ gegen „Spieler“:** Mit zwei Würfeln die Augensumme bilden und der Gewinnregel zuordnen – vorher begründet einschätzen, ob das Spiel fair ist. Meistens gewinnt die Bank; nicht die Anzahl der Gewinnzahlen, sondern die Anzahl der Möglichkeiten, diese Zahlen zu würfeln, ist wichtig.
+- **„Bank“ gegen „Spieler“:** Mit zwei Würfeln die Augensumme bilden und der Gewinnregel zuordnen – vorher begründet einschätzen, ob das Spiel fair ist. Meistens gewinnt die Bank; nicht die Anzahl der Gewinnzahlen, sondern die Anzahl der Möglichkeiten, diese Zahlen zu würfeln, ist wichtig. [[pkdgsup1 3]]
 - **Alle Summen zweier Würfelzahlen finden** und mit zweifarbigen Würfelkarten strukturieren. [[mat pkdgsab3:1]]
 - **Glücksräder und Gewinnkarten:** In Vierergruppen das Glücksrad zehnmal drehen, Gewinnkarten nach Gewinnchancen ordnen, eigene Glücksräder und Gewinnregeln erfinden. [[mat pkdgsrad:1]] [[mat pkdgsab4:1]]
 - **„Reines Glück oder doch nicht? – Wir werden Spielforscher“:** das Spiel „Ziffernkarten ziehen“ erkunden, die Begriffe wahrscheinlich, unwahrscheinlich, sicher und unmöglich klären und das Spiel fair machen. [[mat pkdzzregeln:1]]
-- **Wortspeicher** zum Thema „Wahrscheinlichkeiten“ anlegen und über die Fairness von Glücksspielen sprechen.
+- **Wortspeicher** zum Thema „Wahrscheinlichkeiten“ anlegen und über die Fairness von Glücksspielen sprechen. [[pkdwzufall 1]]
 
 ### Weitere Ideen
 - **Würfelrennen:** 11 Pferde (2–12) laufen bei ihrer Würfelsumme einen Schritt – welches gewinnt am häufigsten? [[ohne Beleg]]

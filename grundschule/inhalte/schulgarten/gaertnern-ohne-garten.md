@@ -57,8 +57,8 @@ Wenn für einen richtigen Garten kein Platz ist, baut man ein **Mini-Hochbeet** 
 | 1 | Tomate, Aubergine, Paprika, Brokkoli, Fenchel, Kartoffel, Rotkohl, Sellerie, Mangold, Gurke |
 Für vier Felder nennt das Material als Beispiel Zucchini, Kürbis, Weißkohl und Artischocke. Zum Planen zeichnet man ein, was in jedem Feld wächst, und rechnet aus, wie viele Samen oder Pflanzen gebraucht werden.
 
-### Kübelpflanzen und mehr [[lkb 72–73]]
-Klassische Kübelpflanzen stammen aus wärmeren Regionen, in denen Frost die Ausnahme ist. Sie müssen bei uns **frostfrei, aber hell** überwintern: früher in Orangerien, heute in Gärtnereien im Kalthaus. Hilfreich ist ein helles, wenig geheiztes Treppenhaus oder ein Gewächshaus mit Frostwächter. Auch das **Transportproblem** muss geklärt sein.
+### Kübelpflanzen und mehr
+Klassische Kübelpflanzen stammen aus wärmeren Regionen, in denen Frost die Ausnahme ist. Sie müssen bei uns **frostfrei, aber hell** überwintern: früher in Orangerien, heute in Gärtnereien im Kalthaus. Hilfreich ist ein helles, wenig geheiztes Treppenhaus oder ein Gewächshaus mit Frostwächter. Auch das **Transportproblem** muss geklärt sein. [[lkb 72]]
 | Kübelpflanze | Themen im Unterricht | Besonderheiten |
 |---|---|---|
 | Echte Feige | Bestäubungsbiologie, Beispiel für Fruchtstände, Bibelpflanze | braucht relativ viel Wasser, Laubabwurf im Oktober, frosthart bis −5 °C |
@@ -66,20 +66,20 @@ Klassische Kübelpflanzen stammen aus wärmeren Regionen, in denen Frost die Aus
 | Oleander | xeromorpher Blattaufbau | sonniger Standort, giftig, viele Sorten |
 | Olive | Bibelpflanze (Ölbaum), xeromorpher Blattaufbau, Beispiel für eine Steinfrucht | sonniger Standort, kühler Überwinterungsort, frosthart bis −5 °C |
 | Zitrone | Öldrüsen, ätherische Öle, von der Blüte zur Frucht, vegetative und generative Vermehrung | Blüten und Früchte gleichzeitig, kalkfreies Wasser und Substrat, Spezialdünger mit Eisenkomplexen |
-| Europäische Zwergpalme, Kanarische Dattelpalme | Blattaufbau, Stamm (kein sekundäres Dickenwachstum), Palmen als Bibelpflanzen | auch im Winter dekorativ, im Sommer reichlich wässern (im Untersetzer darf Wasser stehen), frosthart bis −5 °C |
+| Europäische Zwergpalme, Kanarische Dattelpalme | Blattaufbau, Stamm (kein sekundäres Dickenwachstum), Palmen als Bibelpflanzen | auch im Winter dekorativ, im Sommer reichlich wässern (im Untersetzer darf Wasser stehen), frosthart bis −5 °C [[lkb 73]] |
 
 ### Der Garten im Container [[lkb 72]]
 Auch **einheimische Gehölze** lassen sich in Kübeln halten: Obstbäume, Beerenobst, Wein und Nadelgehölze. Sie bleiben im Winter draußen, der **Wurzelbereich** wird aber mit Vlies oder Laub vor strengem Frost geschützt. Geeignet sind Gefäße der Größe M, die zu zweit mit einer stabilen Sackkarre zu bewegen sind. Kräuter und einjährige Gemüse- oder Zierpflanzen können in Gefäßen jeder Form wachsen. Für die Anzahl pro Fläche gelten ähnliche Überlegungen wie beim Square Gardening. [[mat 2.5]]
 
-### Kartoffel im Eimer, im Sack oder im Autoreifen [[lkb 74–75]]
-Im Beet pflanzt man Kartoffeln mit etwa 70 cm Reihenabstand und 30 cm Abstand in der Reihe, 10 cm tief, und **häufelt** sie an: Erde wird über den Pflanzen angehäuft, damit sich mehr Knollen bilden und kein **Licht** an sie kommt. Licht macht Knollen **grün und giftig**. In Gefäßen ab 10 l geht es auch:
-1. 15 cm hoch gut gedüngte Erde einfüllen, mittig die **Setzkartoffel** pflanzen, Erde feucht halten.
-2. Wenn der Trieb etwa **10 cm** hoch ist (nach etwa drei Wochen), am endgültigen Standort mit **mindestens halbem Tag Sonne** Erde auffüllen, bis die obersten Blätter gerade herausschauen.
-3. Noch einmal Erde nachfüllen, bis fingerbreit unter den Gefäßrand, wenn die Triebe über den Rand wachsen.
-- **Reissack:** Der Rand wird nach außen umgekrempelt, bis der Sack nur noch etwa 15 cm hoch ist, und mit Pflanzsubstrat befüllt. Später wird der Rand bis in Höhe der Blätter hochgerollt und Erde aufgefüllt, bis zu zweimal. In den Prinzessinnengärten gibt es sogar eine eigene Sorte „Kreuzberger Sack“.
-- **Autoreifen:** Ein Reifen liegt direkt am endgültigen Standort, wird mit Erde gefüllt und mit bis zu drei Kartoffeln bepflanzt. Ein weiterer Reifen darauf schafft Platz für mehr Erde.
+### Kartoffel im Eimer, im Sack oder im Autoreifen
+Im Beet pflanzt man Kartoffeln mit etwa 70 cm Reihenabstand und 30 cm Abstand in der Reihe, 10 cm tief, und **häufelt** sie an: Erde wird über den Pflanzen angehäuft, damit sich mehr Knollen bilden und kein **Licht** an sie kommt. Licht macht Knollen **grün und giftig**. In Gefäßen ab 10 l geht es auch: [[lkb 74]]
+1. 15 cm hoch gut gedüngte Erde einfüllen, mittig die **Setzkartoffel** pflanzen, Erde feucht halten. [[lkb 74]]
+2. Wenn der Trieb etwa **10 cm** hoch ist (nach etwa drei Wochen), am endgültigen Standort mit **mindestens halbem Tag Sonne** Erde auffüllen, bis die obersten Blätter gerade herausschauen. [[lkb 74]]
+3. Noch einmal Erde nachfüllen, bis fingerbreit unter den Gefäßrand, wenn die Triebe über den Rand wachsen. [[lkb 74]]
+- **Reissack:** Der Rand wird nach außen umgekrempelt, bis der Sack nur noch etwa 15 cm hoch ist, und mit Pflanzsubstrat befüllt. Später wird der Rand bis in Höhe der Blätter hochgerollt und Erde aufgefüllt, bis zu zweimal. In den Prinzessinnengärten gibt es sogar eine eigene Sorte „Kreuzberger Sack“. [[lkb 74]]
+- **Autoreifen:** Ein Reifen liegt direkt am endgültigen Standort, wird mit Erde gefüllt und mit bis zu drei Kartoffeln bepflanzt. Ein weiterer Reifen darauf schafft Platz für mehr Erde. [[lkb 74]]
 - **Tipps für den Unterricht:** Im März frühe Pflanzkartoffeln mit etwa 90 Tagen Kulturdauer besorgen, zum Beispiel Erstling, Christa oder Gloria. Die Kinder zeichnen die Kartoffel mit Augen und Trieben, beschriften ein Schild mit Namen, Datum und Sorte und lassen die Kartoffeln auf der Fensterbank bis zum Pflanztermin im April **vortreiben**. Geerntet wird vor den Sommerferien. [[mat 2.2]]
-- **Varianten:** bis zu drei Kartoffeln pro Gefäß, verschiedene Sorten, eine späte Sorte im Mai pflanzen und nach den Sommerferien ernten. Der **PotatoPot®** lässt die Knollen beim Wachsen „zusehen“.
+- **Varianten:** bis zu drei Kartoffeln pro Gefäß, verschiedene Sorten, eine späte Sorte im Mai pflanzen und nach den Sommerferien ernten. Der **PotatoPot®** lässt die Knollen beim Wachsen „zusehen“. [[lkb 75]]
 
 ### Containerpflanzen gießen [[lkb 75–76]]
 An einem heißen Sommertag braucht eine **Feige im 70-Liter-Kübel rund zehn Liter Wasser**. Dann ist der Wasservorrat nahezu verbraucht. Das gilt auch für große Zucchini und große Kübel mit Feuerbohnen.
@@ -95,11 +95,11 @@ Ab März lassen sich Gurken auf einer sonnigen Fensterbank ziehen. Sie brauchen 
 ### Radieschen in der Kiste [[mat 2.3]]
 Ab März lassen sich Radieschen in einer Kiste oder einem Blumenkasten ziehen. Sie heißen auch **„Monatsrettiche“**, weil sie etwa einen Monat zum Wachsen brauchen. Die Kiste wird mit Folie ausgeschlagen und mit Löchern für den Wasserablauf versehen. 12 Samen werden etwa 1 cm tief gesteckt.
 
-### Balkon und Terrasse [[gaf 29, 37, 42–43, 51]]
-- **Alles eine Frage des Blickwinkels:** Die Bepflanzung des eigenen Balkons hängt stark von der Größe und der Ausrichtung des Balkons ab. Klassische Gewürzpflanzen wie Rosmarin, Thymian oder Lavendel kommen mit viel Sonne gut klar. Liegt der Balkon im Schatten oder Halbschatten, eignet sich eher ein Bambus oder Farn, aber auch dankbare Blüher wie Fuchsie oder Fleißiges Lieschen.
-- **Säulenobst:** Kennzeichnend ist eine schlanke und aufrechte Wuchsform. Neuere Züchtungen lassen sich übrigens auch in Kübeln kultivieren, sodass sie selbst für Terrassen und Balkone geeignet sind.
-- **Frühlingsboten:** Wer über einen Balkon verfügt, darf ab April langsam die Winterbepflanzung herausnehmen und die Blumenkästen mit frischen Frühlingsboten bestücken – beispielsweise Hyazinthen. Auch Oleander oder Rosmarin dürfen nun ihr Winterquartier verlassen und den angestammten Platz auf der Terrasse einnehmen.
-- **Pflanzen schützen:** Wenn der erste Frost droht, ist es an der Zeit, die empfindlichen Kübelpflanzen wie Oleander, Rosmarin oder Agaven ins Winterlager zu schaffen.
+### Balkon und Terrasse
+- **Alles eine Frage des Blickwinkels:** Die Bepflanzung des eigenen Balkons hängt stark von der Größe und der Ausrichtung des Balkons ab. Klassische Gewürzpflanzen wie Rosmarin, Thymian oder Lavendel kommen mit viel Sonne gut klar. Liegt der Balkon im Schatten oder Halbschatten, eignet sich eher ein Bambus oder Farn, aber auch dankbare Blüher wie Fuchsie oder Fleißiges Lieschen. [[gaf 29]]
+- **Säulenobst:** Kennzeichnend ist eine schlanke und aufrechte Wuchsform. Neuere Züchtungen lassen sich übrigens auch in Kübeln kultivieren, sodass sie selbst für Terrassen und Balkone geeignet sind. [[gaf 37]]
+- **Frühlingsboten:** Wer über einen Balkon verfügt, darf ab April langsam die Winterbepflanzung herausnehmen und die Blumenkästen mit frischen Frühlingsboten bestücken – beispielsweise Hyazinthen. Auch Oleander oder Rosmarin dürfen nun ihr Winterquartier verlassen und den angestammten Platz auf der Terrasse einnehmen. [[gaf 42–43]]
+- **Pflanzen schützen:** Wenn der erste Frost droht, ist es an der Zeit, die empfindlichen Kübelpflanzen wie Oleander, Rosmarin oder Agaven ins Winterlager zu schaffen. [[gaf 51]]
 
 ## Typische Fehler
 - Pflanzen in Töpfen brauchten nach Regen kein Wasser. Die kleine Oberfläche bekommt wenig ab, man muss gießen. [[lkb 75]]

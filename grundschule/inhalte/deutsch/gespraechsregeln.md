@@ -11,16 +11,16 @@ schlagworte: Gesprächsregeln, Klassenrat, Sitzkreis, Morgenkreis, Feedback, Ich
 ## Sachinfo
 Gesprächskompetenz ist eine Grundlage für Lernen und Zusammenleben: Sprechen und Zuhören sind nicht nur Mittel, sondern **eigener Lernbereich**. Kinder lernen, einander zuzuhören, sich zu beteiligen, auf Beiträge anderer **einzugehen**, ihre **Meinung zu begründen** und Konflikte **lösungsorientiert** und sprachlich zu lösen. [[ohne Beleg]]
 
-### Gesprächsführung als Teil des sprachlichen Handelns [[sks 9–12]]
-Die Kompetenzbereiche des Faches Deutsch bilden die sprachlichen Herausforderungen, die an Schulanfängerinnen und Schulanfänger gestellt werden, entsprechend ab: Sie sollen ihre Fähigkeiten im **Sprechen und Zuhören** verfeinern, Lesen und Schreiben lernen und Sprache sowie deren Gebrauch analysieren und reflektieren lernen.
+### Gesprächsführung als Teil des sprachlichen Handelns [[sks 10]]
+Die Kompetenzbereiche des Faches Deutsch bilden die sprachlichen Herausforderungen, die an Schulanfängerinnen und Schulanfänger gestellt werden, entsprechend ab: Sie sollen ihre Fähigkeiten im **Sprechen und Zuhören** verfeinern, Lesen und Schreiben lernen und Sprache sowie deren Gebrauch analysieren und reflektieren lernen. [[sks 9]]
 
-**Kommunikationsverhalten/Gesprächsführung:** Hier steht das korrekte Sprachhandeln in Bezug auf Sprechakte, Dialoge und Diskurse im Fokus, wobei es schwerpunktmäßig um die Organisation und Strukturierung von Äußerungen in sprachlicher Kommunikation und Interaktion geht (u. a. **Gesprächs- und Diskursregeln, Zuhörverhalten**).
+**Kommunikationsverhalten/Gesprächsführung:** Hier steht das korrekte Sprachhandeln in Bezug auf Sprechakte, Dialoge und Diskurse im Fokus, wobei es schwerpunktmäßig um die Organisation und Strukturierung von Äußerungen in sprachlicher Kommunikation und Interaktion geht (u. a. **Gesprächs- und Diskursregeln, Zuhörverhalten**). [[sks 11]]
 
-Im Bereich der pragmatisch-kommunikativen Fähigkeiten können weiterhin die folgenden Erwerbsprozesse beobachtet werden:
-- Beherrschung von **Gesprächskonventionen** (Sprecherwechsel, Initiieren, Aufrechterhalten und Beenden von Gesprächen)
-- gezielte Umsetzung eigeninitiierter **Reparaturen**, die die Bedürfnisse des Kommunikationspartners berücksichtigen (ab 7 Jahre)
-- Erwerb von Fähigkeiten um zu **debattieren/argumentieren** (ab 7 Jahre)
-- adäquater Einsatz von **Anrede- und Höflichkeitsformeln** (Sprachgebrauch des Duzens/Siezens wird erlernt, wenn das Verständnis für soziale Rollen vorliegt)
+Im Bereich der pragmatisch-kommunikativen Fähigkeiten können weiterhin die folgenden Erwerbsprozesse beobachtet werden: [[sks 12]]
+- Beherrschung von **Gesprächskonventionen** (Sprecherwechsel, Initiieren, Aufrechterhalten und Beenden von Gesprächen) [[sks 12]]
+- gezielte Umsetzung eigeninitiierter **Reparaturen**, die die Bedürfnisse des Kommunikationspartners berücksichtigen (ab 7 Jahre) [[sks 12]]
+- Erwerb von Fähigkeiten um zu **debattieren/argumentieren** (ab 7 Jahre) [[sks 12]]
+- adäquater Einsatz von **Anrede- und Höflichkeitsformeln** (Sprachgebrauch des Duzens/Siezens wird erlernt, wenn das Verständnis für soziale Rollen vorliegt) [[sks 12]]
 - Berücksichtigung individueller kommunikativer Bedürfnisse verschiedener Kommunikationspartner
 - Entwicklung einer **empathischen Gesprächsführung**
 
@@ -54,8 +54,8 @@ Je nach Anlass eignen sich verschiedene Formen; in Klasse 3/4 übernehmen Kinder
 - **Fishbowl:** Innenkreis diskutiert, Außenkreis beobachtet
 - **Schreibkonferenz, Feedbackrunde**
 
-### Wertschätzende Rückmeldung [[sks 41, 74, 77]]
-Zu den pädagogisch beeinflussbaren Faktoren gehört **wertschätzende Kommunikation** (u. a. Würdigung aller sprachlichen Beiträge, spezifisch formuliertes Lob (statt „Das hast du gut gemacht“ könnte stehen „Es ist super, dass du so viele neue Lernwörter in deiner Antwort benutzt hast.“)). Für Rückmeldungen an Mitschüler nennt die Handreichung Formulierungen wie:
+### Wertschätzende Rückmeldung [[sks 74, 77]]
+Zu den pädagogisch beeinflussbaren Faktoren gehört **wertschätzende Kommunikation** (u. a. Würdigung aller sprachlichen Beiträge, spezifisch formuliertes Lob (statt „Das hast du gut gemacht“ könnte stehen „Es ist super, dass du so viele neue Lernwörter in deiner Antwort benutzt hast.“)). Für Rückmeldungen an Mitschüler nennt die Handreichung Formulierungen wie: [[sks 41]]
 - *Dein Werk gefällt mir, weil …*
 - *Ich gebe dir noch einen Tipp: …*
 - *Mir gefällt gut, dass …*
@@ -65,8 +65,8 @@ Statt Vorwürfen („Du nervst!“, „Du nimmst immer meine Sachen!“) sagen K
 
 > Feedback-Regel: erst etwas Gelungenes nennen, dann einen Tipp geben. [[ohne Beleg]]
 
-### Gesprächsverhalten beobachten [[sks 13, 91]]
-Die Einschätzung pragmatisch-kommunikativer Fähigkeiten erfolgt i. d. R. über Beobachtungen, da erst hier der bedeutsame Kontextbezug gut beurteilt werden kann. Der Beobachtungsbogen „Sprachliches Handeln“ fragt unter **Kommunikationsverhalten/Gesprächsführung**:
+### Gesprächsverhalten beobachten
+Die Einschätzung pragmatisch-kommunikativer Fähigkeiten erfolgt i. d. R. über Beobachtungen, da erst hier der bedeutsame Kontextbezug gut beurteilt werden kann. Der Beobachtungsbogen „Sprachliches Handeln“ fragt unter **Kommunikationsverhalten/Gesprächsführung**: [[sks 13]]
 - Kommuniziert gern mit anderen Kindern.
 - Kommuniziert angemessen mit Erwachsenen.
 - Initiiert selbst Gespräche mit Anderen.
@@ -74,13 +74,13 @@ Die Einschätzung pragmatisch-kommunikativer Fähigkeiten erfolgt i. d. R. über
 - Hält vereinbarte Gesprächsregeln ein.
 - Beachtet den Sprecherwechsel im Gespräch.
 
-Aussagen zu den pragmatisch-kommunikativen Fähigkeiten sollten auf einer breiten Erfahrung mit der (sprachlichen) Interaktion des Kindes beruhen und nicht auf einmaligen Beobachtungen! Bei der Erfassung pragmatisch-kommunikativer Fähigkeiten müssen kulturspezifische Kommunikationsstandards Berücksichtigung finden!
+Aussagen zu den pragmatisch-kommunikativen Fähigkeiten sollten auf einer breiten Erfahrung mit der (sprachlichen) Interaktion des Kindes beruhen und nicht auf einmaligen Beobachtungen! Bei der Erfassung pragmatisch-kommunikativer Fähigkeiten müssen kulturspezifische Kommunikationsstandards Berücksichtigung finden! [[sks 91]]
 
-### Kinder, denen Gespräche schwerfallen [[sks 12, 82–83]]
-- **Mehrsprachige Kinder:** Bei sukzessiv mehrsprachigen Kindern, die ggf. erst relativ kurz in einem intensiven Kontakt zur deutschsprachigen Umgebung stehen, kann das kommunikativ-pragmatische Verhalten im Deutschen noch stärker von Konventionen ihrer Herkunftssprache geprägt sein. Solche kulturell-geprägten Verhaltensweisen, die ggf. als „ungewöhnlich“ empfunden werden, sollten entsprechend kultursensibel interpretiert und ggf. mit den Eltern rückbesprochen werden.
-- **Stottern:** Während eines Stotterereignisses soll das Kind nicht unterbrochen werden, sondern ohne Zeitdruck seine Äußerung beenden können. Die Lehrkraft wartet geduldig die Äußerung ab, hält den Blickkontakt und geht dann anerkennend auf den Inhalt ein. Dabei ist die Lehrkraft auch Verhaltensmodell für die Mitschüler.
-- **Poltern:** Im Unterricht sollte auf ein ruhiges Gesprächsverhalten ohne kommunikativen Stress geachtet werden. Bei unverständlichen Äußerungen des Kindes sollte das Nichtverstehen durch deutliche Rückfragen aufgezeigt werden – ggf. kann auch auf Alternativfragen oder Ja/Nein-Fragen zurückgegriffen werden.
-- **Selektiver Mutismus:** Das Schweigen des Kindes ist kein Ausdruck von Trotz oder Ungehorsam, weshalb es niemals zum Sprechen gezwungen oder für das Schweigen bestraft werden sollte. Stattdessen sollten dem Kind alternative Möglichkeiten zur Kommunikation zur Verfügung gestellt werden, damit sie ihre Bedürfnisse (Toilette, Hunger, Durst, Bauchschmerzen, fehlende Materialien) dennoch äußern können.
+### Kinder, denen Gespräche schwerfallen
+- **Mehrsprachige Kinder:** Bei sukzessiv mehrsprachigen Kindern, die ggf. erst relativ kurz in einem intensiven Kontakt zur deutschsprachigen Umgebung stehen, kann das kommunikativ-pragmatische Verhalten im Deutschen noch stärker von Konventionen ihrer Herkunftssprache geprägt sein. Solche kulturell-geprägten Verhaltensweisen, die ggf. als „ungewöhnlich“ empfunden werden, sollten entsprechend kultursensibel interpretiert und ggf. mit den Eltern rückbesprochen werden. [[sks 12]]
+- **Stottern:** Während eines Stotterereignisses soll das Kind nicht unterbrochen werden, sondern ohne Zeitdruck seine Äußerung beenden können. Die Lehrkraft wartet geduldig die Äußerung ab, hält den Blickkontakt und geht dann anerkennend auf den Inhalt ein. Dabei ist die Lehrkraft auch Verhaltensmodell für die Mitschüler. [[sks 82]]
+- **Poltern:** Im Unterricht sollte auf ein ruhiges Gesprächsverhalten ohne kommunikativen Stress geachtet werden. Bei unverständlichen Äußerungen des Kindes sollte das Nichtverstehen durch deutliche Rückfragen aufgezeigt werden – ggf. kann auch auf Alternativfragen oder Ja/Nein-Fragen zurückgegriffen werden. [[sks 82]]
+- **Selektiver Mutismus:** Das Schweigen des Kindes ist kein Ausdruck von Trotz oder Ungehorsam, weshalb es niemals zum Sprechen gezwungen oder für das Schweigen bestraft werden sollte. Stattdessen sollten dem Kind alternative Möglichkeiten zur Kommunikation zur Verfügung gestellt werden, damit sie ihre Bedürfnisse (Toilette, Hunger, Durst, Bauchschmerzen, fehlende Materialien) dennoch äußern können. [[sks 83]]
 
 ## Typische Fehler
 ### Aus der Handreichung [[sks 11]]
@@ -115,15 +115,15 @@ Sag, was **du** fühlst: „**Ich** bin traurig, weil …“ Das hilft beim Stre
 - ★★★ Beobachte ein Gespräch und notiere, welche Regeln eingehalten wurden. => Beobachtungsbogen
 
 ## Unterrichtsideen
-### Aus der Handreichung [[sks 65, 69]]
-**Morgenkreis** – Kennen von Gesprächs- und Diskursregeln sowie Verbesserung und Erweiterung von Gesprächsführung/Diskursgestaltung:
-- Wiederholen von gemeinsam ausgehandelten Gesprächsregeln vor dem Morgenkreis
-- Vorgeben von Satzanfängen: *Gestern habe ich …* – *Bevor ich heute in die Schule gekommen bin …* – *Heute fühle ich mich …*
-- Unterstützen des Sprecherwechsels, z. B. mit **Redestein/Gesprächsstein**
-- Einsetzen von Metasprache zur Kommentierung und Einschätzung der Äußerungen Anderer: *Für mich klang es so, als ob …* – *Ich glaube xxx meint damit …* – *Könnte es sein, dass …*
-- Schulen des Zuhörverhaltens: Bewusstmachen des Eindrucks beim Sprecher; metasprachliche Reflexion über unterschiedliches Zuhörverhalten
+### Aus der Handreichung
+**Morgenkreis** – Kennen von Gesprächs- und Diskursregeln sowie Verbesserung und Erweiterung von Gesprächsführung/Diskursgestaltung: [[sks 65]]
+- Wiederholen von gemeinsam ausgehandelten Gesprächsregeln vor dem Morgenkreis [[sks 65]]
+- Vorgeben von Satzanfängen: *Gestern habe ich …* – *Bevor ich heute in die Schule gekommen bin …* – *Heute fühle ich mich …* [[sks 65]]
+- Unterstützen des Sprecherwechsels, z. B. mit **Redestein/Gesprächsstein** [[sks 65]]
+- Einsetzen von Metasprache zur Kommentierung und Einschätzung der Äußerungen Anderer: *Für mich klang es so, als ob …* – *Ich glaube xxx meint damit …* – *Könnte es sein, dass …* [[sks 65]]
+- Schulen des Zuhörverhaltens: Bewusstmachen des Eindrucks beim Sprecher; metasprachliche Reflexion über unterschiedliches Zuhörverhalten [[sks 65]]
 
-**Murmelphasen einplanen:** Bevor in der gesamten Klasse eine Aufgabe besprochen wird, dürfen die Schülerinnen und Schüler mit einem Partner/in der Kleingruppe die Aufgabe besprechen.
+**Murmelphasen einplanen:** Bevor in der gesamten Klasse eine Aufgabe besprochen wird, dürfen die Schülerinnen und Schüler mit einem Partner/in der Kleingruppe die Aufgabe besprechen. [[sks 69]]
 
 ### Weitere Ideen
 - **Regeln-Plakat gemeinsam entwickeln:** Mit Symbolen (Ohr, Hand, Mund, Augen) und eigenen Zeichnungen gestalten. [[ohne Beleg]]

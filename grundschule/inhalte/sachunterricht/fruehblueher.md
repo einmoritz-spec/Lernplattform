@@ -29,15 +29,15 @@ Der unterschiedliche Aufbau ist gut bei einer Untersuchung nachvollziehbar (Län
 
 Bei allen drei gilt: Wächst die Pflanze im Frühjahr aus, so verbraucht sie die eingelagerten Nährstoffe; die Mutterzwiebel, -knolle bzw. der Muttererdspross **schrumpft**. Im Laufe des Wachstums (bis zum Sommer, bevor die Pflanze wieder **einzieht**) werden neue Vorratsspeicher für das nächste Jahr angelegt. Über die Überdauerungsorgane ist auch eine **vegetative Vermehrung** möglich. Die Blätter dürfen deshalb nicht zu früh abgeschnitten werden (z. B. im Garten oder Rasen). [[ohne Beleg]]
 
-### Warum so früh? [[bgbm 6–7]]
-Frühblüher sind eine spezielle Anpassung an Regionen, die von den Jahreszeiten geprägt werden. Mit dem Speicherorgan können sie sehr schnell austreiben, blühen und fruchten.
-- **Im Laubwald:** Im frühen Frühjahr gelangt noch sehr viel Sonnenlicht auf den Waldboden, denn Sträucher und Bäume brauchen viel länger, um ihr Laub zu entfalten. Haben die Bäume ihr volles Laubdach entfaltet, ist es viel zu dunkel zum Wachsen. Viele heimische Frühblüher haben ihre Heimat im Laubwald (Buschwindröschen, Maiglöckchen, Bärlauch, Waldmeister).
-- **In der Steppe Zentralasiens:** Nach dem langen Winter ist nur kurze Zeit genug Feuchtigkeit vorhanden; der regenarme Sommer lässt alles vertrocknen. Von dort stammen die meisten Tulpenarten.
-- **In den Bergen:** Es ist nur kurze Zeit frostfrei. Von dort stammen Schneeglöckchen und Krokus.
+### Warum so früh?
+Frühblüher sind eine spezielle Anpassung an Regionen, die von den Jahreszeiten geprägt werden. Mit dem Speicherorgan können sie sehr schnell austreiben, blühen und fruchten. [[bgbm 6]]
+- **Im Laubwald:** Im frühen Frühjahr gelangt noch sehr viel Sonnenlicht auf den Waldboden, denn Sträucher und Bäume brauchen viel länger, um ihr Laub zu entfalten. Haben die Bäume ihr volles Laubdach entfaltet, ist es viel zu dunkel zum Wachsen. Viele heimische Frühblüher haben ihre Heimat im Laubwald (Buschwindröschen, Maiglöckchen, Bärlauch, Waldmeister). [[bgbm 6]]
+- **In der Steppe Zentralasiens:** Nach dem langen Winter ist nur kurze Zeit genug Feuchtigkeit vorhanden; der regenarme Sommer lässt alles vertrocknen. Von dort stammen die meisten Tulpenarten. [[bgbm 6]]
+- **In den Bergen:** Es ist nur kurze Zeit frostfrei. Von dort stammen Schneeglöckchen und Krokus. [[bgbm 6]]
 
-Würden alle Frühblüher gleichzeitig blühen, wären sie in starker Konkurrenz – um Licht, Nährstoffe, Wasser und um die **Bestäuber**. Deshalb gibt es im Laubwald frühe, mittlere und späte Frühblüher.
+Würden alle Frühblüher gleichzeitig blühen, wären sie in starker Konkurrenz – um Licht, Nährstoffe, Wasser und um die **Bestäuber**. Deshalb gibt es im Laubwald frühe, mittlere und späte Frühblüher. [[bgbm 7]]
 
-Frühblüher sind (nach dieser Handreichung) niemals einjährige Pflanzen: Die Schwankungen im frühen Frühjahr sind für Sämlinge zu gefährlich, und Sämlinge brauchen zu lange, bis sie Wurzeln, Blätter und Blüten gebildet haben.
+Frühblüher sind (nach dieser Handreichung) niemals einjährige Pflanzen: Die Schwankungen im frühen Frühjahr sind für Sämlinge zu gefährlich, und Sämlinge brauchen zu lange, bis sie Wurzeln, Blätter und Blüten gebildet haben. [[bgbm 7]]
 
 ### Frühe, mittlere und späte Frühblüher [[bgbm 1–2]]
 Die Blütezeit hängt von Witterung, Temperatur und Sonneneinstrahlung ab; die Monatsangaben sind nur ein grober Richtwert. Nach milden Wintern blühen die ersten schon im Januar, nach langen Wintern erst im April.

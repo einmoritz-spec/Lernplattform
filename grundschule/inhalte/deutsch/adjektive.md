@@ -13,10 +13,10 @@ schlagworte: Adjektiv, Wiewort, Eigenschaftswort, steigern, Grundstufe, Vergleic
 ### Was Adjektive sind [[gsg 26]]
 **Adjektive** (Wiewörter, Eigenschaftswörter) sagen, **wie** etwas ist. Sie bezeichnen Eigenschaften und Merkmale von Lebewesen, Gegenständen und Gefühlen; man verwendet sie, um etwas zu **verdeutlichen**, zu **unterscheiden** und zu **bewerten**: *lang, dick, spannend, lustig, laut, schrecklich*. Adjektive werden kleingeschrieben.
 
-### Vor und nach dem Nomen [[gsg 27–29]]
-- **Vor dem Nomen** verändert sich das Adjektiv mit dem Nomen, es wird **dekliniert**: *der alte Esel, des alten Esels, dem alten Esel, den alten Esel* – ebenso im Plural *(die alten Esel, den alten Eseln)*.
-- **Nach dem Nomen** steht es meist mit *sein, werden* oder *bleiben* und **verändert seine Form nicht**: *Die Suppe ist salzig. Die Gäste werden wütend. Der Koch bleibt ruhig.*
-- Bezieht es sich auf ein **Verb**, beschreibt es dieses näher und bleibt ebenfalls unverändert: *Felix singt falsch.*
+### Vor und nach dem Nomen [[gsg 28]]
+- **Vor dem Nomen** verändert sich das Adjektiv mit dem Nomen, es wird **dekliniert**: *der alte Esel, des alten Esels, dem alten Esel, den alten Esel* – ebenso im Plural *(die alten Esel, den alten Eseln)*. [[gsg 27]]
+- **Nach dem Nomen** steht es meist mit *sein, werden* oder *bleiben* und **verändert seine Form nicht**: *Die Suppe ist salzig. Die Gäste werden wütend. Der Koch bleibt ruhig.* [[gsg 29]]
+- Bezieht es sich auf ein **Verb**, beschreibt es dieses näher und bleibt ebenfalls unverändert: *Felix singt falsch.* [[gsg 29]]
 
 ### Steigerung [[gsg 30–33]]
 Mit der Steigerung drückt man Unterschiede aus und vergleicht. Es gibt drei Stufen: **Grundstufe** (Positiv) *schnell*, **1. Vergleichsstufe** (Komparativ) *schneller*, **2. Vergleichsstufe** (Superlativ) *am schnellsten* bzw. *die schnellste Strecke*. In vielen Lehrwerken heißen sie auch Höher- und Höchststufe.

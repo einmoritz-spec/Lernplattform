@@ -101,9 +101,20 @@ def quelle(m):
             return f'<a class="quelle" href="#" data-buch="{wid}|{wid}:{nr}" data-tip="{html.escape(werke.get(wid, {}).get("kurz", wid))}">Mat. {nr}</a>'
         return f'<a class="quelle" href="#" data-buch="lkbm|{re.match(r"[\d.]+", ref).group(0)}" data-tip="Materialband">Mat. {ref}</a>'
     erste = re.match(r"\d+", ref).group(0)
-    tip = "Handbuch" if art == "lkb" else werke.get(art, {}).get("kurz", art)
-    if werke.get(art, {}).get("web"):
+    w = werke.get(art, {})
+    name = "Handbuch" if art == "lkb" else w.get("kurz", art)
+    if w.get("web"):
+        dom = re.sub(r"^https?://(www\.)?([^/]+).*$", r"\2", w.get("pdf", ""))
+        tip = f"{name}\nöffnet die Webseite ({dom})" if dom else name
         return f'<a class="quelle web" href="#" data-buch="{art}|{erste}" data-tip="{html.escape(tip)}">{LINK_SVG}</a>'
+    pdf = w.get("pdf", "")
+    if pdf.startswith("http"):
+        ziel = "öffnet das Online-PDF"
+    elif pdf or w.get("drive"):
+        ziel = f"öffnet das PDF auf S. {erste}"
+    else:
+        ziel = "Buch (kein PDF hinterlegt)"
+    tip = f"{name} · S. {ref}\n{ziel}"
     return f'<a class="quelle" href="#" data-buch="{art}|{erste}" data-tip="{html.escape(tip)}">S. {ref}</a>'
 
 
@@ -202,9 +213,15 @@ QUELLE_RE = re.compile(r'(?:\s*[,;]|\s+und)?\s?<a class="quelle" href="#" data-b
 TEXT_TEILE = ("<p>", "<ul>", "<ol>", '<div class="merke">', '<table class="tab">', '<figure class="bild')
 
 
+BELEG_NR = [0]
+LI_RE = re.compile(r"<li>(.*?)</li>", re.S)
+
+
 def belege_oben(out):
     """Seitenangaben nicht hinter jeder Aussage: je Abschnitt (bis zur nächsten Zwischenüberschrift) sammeln
-    und einmal klein hinter die Überschrift setzen; vor der ersten Überschrift oben rechts. „ohne Beleg“ bleibt im Text."""
+    und einmal klein hinter die Überschrift setzen; vor der ersten Überschrift oben rechts. „ohne Beleg“ bleibt im Text.
+    Jede gesammelte Angabe merkt sich (data-ziele), aus welchem Absatz bzw. Listenpunkt sie stammt – beim Überfahren
+    wird diese Stelle markiert."""
     segs, akt = [], [None, []]
     for i, h in enumerate(out):
         if h.startswith("<h4>"):
@@ -212,24 +229,44 @@ def belege_oben(out):
         akt[1].append(i)
     segs.append(akt)
     oben = None
+
+    def neue_id():
+        BELEG_NR[0] += 1
+        return f"b{BELEG_NR[0]}"
+
     for kopf, idx in segs:
-        gesammelt = []
-        for i in idx:
-            if not out[i].startswith(TEXT_TEILE):
-                continue
-            for m in QUELLE_RE.finditer(out[i]):
+        gesammelt = {}   # Anker-HTML -> [ids]
+
+        def merke(text, bid):
+            for m in QUELLE_RE.finditer(text):
                 a = re.sub(r'^(?:\s*[,;]|\s+und)?\s*', '', m.group(0))
-                if a not in gesammelt:
-                    gesammelt.append(a)
-            out[i] = QUELLE_RE.sub("", out[i])
+                gesammelt.setdefault(a, [])
+                if bid not in gesammelt[a]:
+                    gesammelt[a].append(bid)
+
+        for i in idx:
+            if not out[i].startswith(TEXT_TEILE) or not QUELLE_RE.search(out[i]):
+                continue
+            if out[i].startswith(("<ul>", "<ol>")):
+                def li_ersatz(mm):
+                    inhalt = mm.group(1)
+                    if not QUELLE_RE.search(inhalt):
+                        return mm.group(0)
+                    bid = neue_id(); merke(inhalt, bid)
+                    return f'<li data-b="{bid}">' + QUELLE_RE.sub("", inhalt) + "</li>"
+                out[i] = LI_RE.sub(li_ersatz, out[i])
+            else:
+                bid = neue_id(); merke(out[i], bid)
+                out[i] = QUELLE_RE.sub("", out[i])
+                out[i] = re.sub(r"^<(\w+)", lambda mm: f'<{mm.group(1)} data-b="{bid}"', out[i], count=1)
         if not gesammelt:
             continue
         def schluessel(a):
             m = QUELLE_RE.search(a); w, r = m.group(1), m.group(2)
             z = re.match(r"\d+", r.split(":")[-1])
             return (w, int(z.group(0)) if z else 0)
-        gesammelt.sort(key=schluessel)
-        refs = " ".join(gesammelt)
+        refs = " ".join(a.replace('<a class="quelle', f'<a data-ziele="{" ".join(gesammelt[a])}" class="quelle', 1)
+                        for a in sorted(gesammelt, key=schluessel))
         if kopf is None:
             oben = f'<div class="quellen-oben">{refs}</div>'
         else:

@@ -11,10 +11,10 @@ schlagworte: mündlich erzählen, Erzählkreis, Morgenkreis, Bildergeschichte, E
 ## Sachinfo
 Mündliches Erzählen ist die Grundlage und Brücke zum späteren Schreiben. Kinder erzählen von **Erlebnissen**, **Fantasiegeschichten**, **Bildern** oder **Märchen**. Sie lernen, **in einer sinnvollen Reihenfolge** zu erzählen, wichtige Informationen zu geben (Wer? Wo? Wann? Was?), Gefühle zu beschreiben, Spannung aufzubauen und ihre Zuhörer zu **fesseln**. [[ohne Beleg]]
 
-### Erzählen als Teil des sprachlichen Handelns [[sks 11, 77–78]]
-**Textverarbeitung/Textverständnis und -produktion:** Hier steht die Rezeption und Produktion von Texten (auch: mündlich) und somit das Textverständnis und die Förderung mündlicher und schriftlicher Erzählfähigkeit im Vordergrund. Hierzu ist es u. a. notwendig, den Informationsgehalt an den Kommunikationspartner anzupassen, Folgerungen zu erkennen oder den Einsatz von Kohärenz/Kohäsion zu beachten.
+### Erzählen als Teil des sprachlichen Handelns [[sks 77]]
+**Textverarbeitung/Textverständnis und -produktion:** Hier steht die Rezeption und Produktion von Texten (auch: mündlich) und somit das Textverständnis und die Förderung mündlicher und schriftlicher Erzählfähigkeit im Vordergrund. Hierzu ist es u. a. notwendig, den Informationsgehalt an den Kommunikationspartner anzupassen, Folgerungen zu erkennen oder den Einsatz von Kohärenz/Kohäsion zu beachten. [[sks 11]]
 
-In die komplexe sprachliche Anforderung des Erzählens fließen verschiedene sprachliche Aspekte ein. Die Erweiterung der mündlichen Erzählfähigkeiten im Deutschunterricht wird in allen Schulformen bis hin zur Klassenstufe 12 erwartet. Diese lassen sich auch nicht immer klar von der Arbeit mit anderen Textsorten, von der Erstellung schriftlicher Erzählungen, von dem Aufbau einer wertschätzenden Gesprächs- und Feedbackkultur, von einer altersgemäßen Lese- und Literaturerfahrung und allgemeinen Präsentationskompetenzen trennen.
+In die komplexe sprachliche Anforderung des Erzählens fließen verschiedene sprachliche Aspekte ein. Die Erweiterung der mündlichen Erzählfähigkeiten im Deutschunterricht wird in allen Schulformen bis hin zur Klassenstufe 12 erwartet. Diese lassen sich auch nicht immer klar von der Arbeit mit anderen Textsorten, von der Erstellung schriftlicher Erzählungen, von dem Aufbau einer wertschätzenden Gesprächs- und Feedbackkultur, von einer altersgemäßen Lese- und Literaturerfahrung und allgemeinen Präsentationskompetenzen trennen. [[sks 78]]
 
 ### Was gutes Erzählen braucht [[sks 38]]
 Die Handreichung ordnet den Lehrplaninhalten (am Beispiel Sachsen) Ziele der **Erzählkompetenz** zu:
@@ -42,10 +42,10 @@ Für das Verständnis der Geschichtenstruktur, auch: **Geschichtengrammatik**, a
 
 Viele interessante Geschichten beziehen ihre Spannung aus dem sog. **„Plan-Bruch“**, also aus einem unvorhergesehenen Ereignis.
 
-### Erzählfähigkeit beobachten [[sks 13, 91]]
-Für die Einschätzung der Erzählfähigkeit liegen separate Überprüfungsverfahren vor, bei denen die vom Kind verwendete narrative Struktur und der Einsatz kohäsiver Mittel im Fokus steht. Der Beobachtungsbogen „Sprachliches Handeln“ fragt unter **Textverarbeitung/Textverständnis und -produktion** u. a.:
-- Kann eine Geschichte oder eigene Erlebnisse in richtiger Ereignisfolge erzählen.
-- Passt den Informationsgehalt der Äußerung an den Kommunikationspartner an.
+### Erzählfähigkeit beobachten
+Für die Einschätzung der Erzählfähigkeit liegen separate Überprüfungsverfahren vor, bei denen die vom Kind verwendete narrative Struktur und der Einsatz kohäsiver Mittel im Fokus steht. Der Beobachtungsbogen „Sprachliches Handeln“ fragt unter **Textverarbeitung/Textverständnis und -produktion** u. a.: [[sks 13]]
+- Kann eine Geschichte oder eigene Erlebnisse in richtiger Ereignisfolge erzählen. [[sks 91]]
+- Passt den Informationsgehalt der Äußerung an den Kommunikationspartner an. [[sks 91]]
 - Bleibt mit seinen Gesprächsbeiträgen beim Thema.
 - Verwendet keine stereotypen und redundanten Äußerungen.
 
@@ -61,10 +61,10 @@ Kinder mit wenig Wortschatz profitieren von Bildern, Gegenständen und Sprechanl
 > Viele Kinder kommen mit sehr unterschiedlichen Erzählerfahrungen in die Schule. Erzählen braucht feste Zeiten und eine wertschätzende Atmosphäre. [[ohne Beleg]]
 
 ## Typische Fehler
-### Aus der Handreichung [[sks 11, 81]]
-- Probleme im Erzählverhalten („Roter Faden“ beim Erzählen von Geschichten fehlt; für Zuhörer nicht nachvollziehbar)
-- Hintergrundwissen des Gesprächspartners wird nicht berücksichtigt bzw. falsch eingeschätzt (z. B. Vorwissen zum Thema)
-- Auslassung wesentlicher Aspekte; Wiedergabe der Ereignisse in der falschen Reihenfolge (bzw. logischer Zusammenhang wurde nicht erkannt) – typisch bei Sprachentwicklungsstörungen, jeweils zu einem nicht mehr altersgemäßen Zeitpunkt
+### Aus der Handreichung
+- Probleme im Erzählverhalten („Roter Faden“ beim Erzählen von Geschichten fehlt; für Zuhörer nicht nachvollziehbar) [[sks 11]]
+- Hintergrundwissen des Gesprächspartners wird nicht berücksichtigt bzw. falsch eingeschätzt (z. B. Vorwissen zum Thema) [[sks 11]]
+- Auslassung wesentlicher Aspekte; Wiedergabe der Ereignisse in der falschen Reihenfolge (bzw. logischer Zusammenhang wurde nicht erkannt) – typisch bei Sprachentwicklungsstörungen, jeweils zu einem nicht mehr altersgemäßen Zeitpunkt [[sks 81]]
 
 ### Weitere
 - „Und dann … und dann …“ als einzige Verknüpfung. [[ohne Beleg]]
@@ -88,18 +88,18 @@ Statt immer „und dann“ kannst du sagen: **zuerst**, **danach**, **plötzlich
 - ★★★ Erzähle ein Märchen aus der Sicht des Wolfs. => individuell
 
 ## Unterrichtsideen
-### Aus der Handreichung [[sks 76, 78–79]]
-- **Morgenkreis:** Typischerweise wird die Woche mit einem „Morgenkreis“ begonnen, in dem die Schülerinnen und Schüler Erlebnisse des vergangenen Wochenendes erzählen. Hier helfen konkrete Fragen, die Erzählfreude anzuregen, z. B. *„Was hat Dir denn am besten im Zoo gefallen?“*, *„Was fandest Du an dem Kinofilm am spannendsten?“*
-- **Erzählhinweis-Karten:** Bei der Verwendung von Bildfolgen können zusätzliche Erzählhinweis-Karten zum Einsatz kommen, z. B.: *Wie fühlt sich die Person? – Was denkt die Person? – Was könnte die Person sagen?*
-- **Roter Faden:** Mit einem „roten Faden“ können die Reihenfolge und Zwischenschritte einer Geschichte symbolisch deutlich gemacht werden. Hier werden dann Wort- oder Bildkarten mit Klammern nach und nach ergänzt.
-- **Bildfolgen im Klassenkontext:** z. B. Bilder/Fotos als großformatige Kopien, die auch für das **Kamishibai** (Japanisches Erzähltheater) einsetzbar sind, oder in digitalen Versionen.
-- **Reihum-Erzählen:** Es wird gemeinsam eine Geschichte erfunden. Kinder sitzen im Kreis und fügen nacheinander neue Aussagen zur Erzählung hinzu. Mit einem vorgegebenen oder spontan geäußerten Beginn der Erzählung wird gestartet. Die nächste Äußerung soll sich auf die Vorangegangene beziehen. Dabei ist genaues Zuhören Voraussetzung.
-- **Erzählbaukasten:** Es werden Wörter auf Wortkarten geschrieben bzw. Bildkarten verwendet. Diese können nach Oberbegriffen in Umschlägen sortiert werden (z. B. Personen, Tiere, Wettererscheinungen, Fahrzeuge, Gebäude, Speisen etc.). Die Wortkarten können als Erzählhilfe oder „roter Faden“ einer Geschichte genutzt werden.
-- **Erzählfamilie:** Einzelne oder mehrere Figuren werden z. B. aus dem Fibel-Leselehrgang genutzt. Entsprechende Wort- und Bildkarten werden mit weiteren Karten mit Bildern aus dem täglichen Leben verbunden.
-- **Erzählkiste aus den Ferien:** „Mitbringsel“ der Schülerinnen und Schüler bilden die Anhaltspunkte für die Erinnerungen an die Ferienerlebnisse der Kinder. Hier stehen reale Erlebnisse der Kinder im Fokus.
-- **Sand-, Tisch- oder Tuch-Geschichten:** Ein Tisch, Tuch oder Tischsandkasten bildet den strukturierten Untergrund für die Erzählung. Hier können die Kinder beispielsweise begleitend Figuren agieren lassen.
-- **Geschichte aus der Pappröhre:** Eine Geschichte, die auf Stichwörter verkürzt wurde, befindet sich auf Wort- bzw. Bildkarten verteilt an einer Schnur („roter Faden“) in einer Pappröhre. Beim Erzählen wird die Schnur Stück für Stück herausgezogen. So wird die Geschichte in der richtigen Reihenfolge vorgegeben erzählbar. Auf diese Weise können auch eigene Geschichten selbst erstellt und gespeichert werden.
-- **Storyboard:** Zur Situation im Bild wird eine Bildgeschichte mit Vorher- und Nachherbildern erstellt. Dazu kann dann gemalt, erzählt und geschrieben werden.
+### Aus der Handreichung
+- **Morgenkreis:** Typischerweise wird die Woche mit einem „Morgenkreis“ begonnen, in dem die Schülerinnen und Schüler Erlebnisse des vergangenen Wochenendes erzählen. Hier helfen konkrete Fragen, die Erzählfreude anzuregen, z. B. *„Was hat Dir denn am besten im Zoo gefallen?“*, *„Was fandest Du an dem Kinofilm am spannendsten?“* [[sks 78]]
+- **Erzählhinweis-Karten:** Bei der Verwendung von Bildfolgen können zusätzliche Erzählhinweis-Karten zum Einsatz kommen, z. B.: *Wie fühlt sich die Person? – Was denkt die Person? – Was könnte die Person sagen?* [[sks 78]]
+- **Roter Faden:** Mit einem „roten Faden“ können die Reihenfolge und Zwischenschritte einer Geschichte symbolisch deutlich gemacht werden. Hier werden dann Wort- oder Bildkarten mit Klammern nach und nach ergänzt. [[sks 78]]
+- **Bildfolgen im Klassenkontext:** z. B. Bilder/Fotos als großformatige Kopien, die auch für das **Kamishibai** (Japanisches Erzähltheater) einsetzbar sind, oder in digitalen Versionen. [[sks 79]]
+- **Reihum-Erzählen:** Es wird gemeinsam eine Geschichte erfunden. Kinder sitzen im Kreis und fügen nacheinander neue Aussagen zur Erzählung hinzu. Mit einem vorgegebenen oder spontan geäußerten Beginn der Erzählung wird gestartet. Die nächste Äußerung soll sich auf die Vorangegangene beziehen. Dabei ist genaues Zuhören Voraussetzung. [[sks 79]]
+- **Erzählbaukasten:** Es werden Wörter auf Wortkarten geschrieben bzw. Bildkarten verwendet. Diese können nach Oberbegriffen in Umschlägen sortiert werden (z. B. Personen, Tiere, Wettererscheinungen, Fahrzeuge, Gebäude, Speisen etc.). Die Wortkarten können als Erzählhilfe oder „roter Faden“ einer Geschichte genutzt werden. [[sks 79]]
+- **Erzählfamilie:** Einzelne oder mehrere Figuren werden z. B. aus dem Fibel-Leselehrgang genutzt. Entsprechende Wort- und Bildkarten werden mit weiteren Karten mit Bildern aus dem täglichen Leben verbunden. [[sks 79]]
+- **Erzählkiste aus den Ferien:** „Mitbringsel“ der Schülerinnen und Schüler bilden die Anhaltspunkte für die Erinnerungen an die Ferienerlebnisse der Kinder. Hier stehen reale Erlebnisse der Kinder im Fokus. [[sks 79]]
+- **Sand-, Tisch- oder Tuch-Geschichten:** Ein Tisch, Tuch oder Tischsandkasten bildet den strukturierten Untergrund für die Erzählung. Hier können die Kinder beispielsweise begleitend Figuren agieren lassen. [[sks 79]]
+- **Geschichte aus der Pappröhre:** Eine Geschichte, die auf Stichwörter verkürzt wurde, befindet sich auf Wort- bzw. Bildkarten verteilt an einer Schnur („roter Faden“) in einer Pappröhre. Beim Erzählen wird die Schnur Stück für Stück herausgezogen. So wird die Geschichte in der richtigen Reihenfolge vorgegeben erzählbar. Auf diese Weise können auch eigene Geschichten selbst erstellt und gespeichert werden. [[sks 79]]
+- **Storyboard:** Zur Situation im Bild wird eine Bildgeschichte mit Vorher- und Nachherbildern erstellt. Dazu kann dann gemalt, erzählt und geschrieben werden. [[sks 76]]
 
 ### Weitere Ideen
 - **Montagskreis mit Erzählstein:** Wochenenderlebnisse reihum. [[ohne Beleg]]

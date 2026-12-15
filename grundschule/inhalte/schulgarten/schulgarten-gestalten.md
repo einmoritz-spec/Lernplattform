@@ -58,8 +58,8 @@ Der Schulgarten öffnet die Schule nach außen und holt Hilfe herein:
 - **Produkte vermarkten:** Jungpflanzen auf dem Basar oder Wochenmarkt, Honig auf dem Schulbasar, Obst als kostenlose Pausenäpfel, Marmelade auf dem Flohmarkt. Daraus kann eine **Schülerfirma** entstehen.
 - **Netzwerke und Wettbewerbe:** Regionale Schulgartennetzwerke, Lehrerfortbildungen und Wettbewerbe unterstützen die Arbeit, Kontakte über die Bundesarbeitsgemeinschaft Schulgarten.
 
-### Hochbeete und Pflanzbehälter [[lkb 70–72]]
-Hochbeete sind die größten Pflanzgefäße (Größe XL). Sie sind auch für Menschen im Rollstuhl erreichbar, stehen auf versiegelten Flächen und bringen die Pflanzen in Arbeitshöhe (Grundschulkinder etwa 0,6 m). Mehr dazu im Thema „Gärtnern ohne Garten“.
+### Hochbeete und Pflanzbehälter [[lkb 71–72]]
+Hochbeete sind die größten Pflanzgefäße (Größe XL). Sie sind auch für Menschen im Rollstuhl erreichbar, stehen auf versiegelten Flächen und bringen die Pflanzen in Arbeitshöhe (Grundschulkinder etwa 0,6 m). Mehr dazu im Thema „Gärtnern ohne Garten“. [[lkb 70]]
 
 ### Beete anlegen
 Beete sind höchstens etwa 1,20 m breit, damit man von beiden Seiten bis zur Mitte greifen kann. Auf den Wegen läuft man, die Beete betritt man nicht, sonst verdichtet sich der Boden. [[ohne Beleg]]

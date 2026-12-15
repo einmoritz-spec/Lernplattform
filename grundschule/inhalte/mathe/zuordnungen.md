@@ -12,8 +12,8 @@ schlagworte: Zuordnung, Tabelle, proportional, je mehr desto mehr, Dreisatz, Pre
 ### Was ist eine Zuordnung?
 Viele Alltagssituationen enthalten **Zuordnungen**: Eine Zuordnung verbindet zwei Größen – jeder Anzahl Hefte ist ein Preis zugeordnet, jeder Fahrzeit eine Strecke. Sie wird als **Tabelle**, **Pfeildiagramm**, **Text** oder **Graph** dargestellt. Zuordnungen sind Vorbereitung auf die Funktionen der Sekundarstufe. [[ohne Beleg]]
 
-### Funktionale Zusammenhänge in Sachsituationen [[pkdfrisach 1]] [[pkdfrikomp 1–2]] [[pkdfrivergl 1–5]]
-Im Unterrichtsbeispiel „Preisangebote beim Friseur“ liegen den verschiedenen Preisangeboten unterschiedliche mathematische Strukturen zugrunde. Insbesondere müssen die Beziehungen zwischen verschiedenen Größen (Körpergröße und Preis bzw. Alter und Preis) aber auch unterschiedliche inhaltliche Aspekte (Trockenhaarschnitt / waschen, schneiden, föhnen / waschen, schneiden, selber föhnen) berücksichtigt werden.
+### Funktionale Zusammenhänge in Sachsituationen [[pkdfrikomp 1–2]] [[pkdfrivergl 1–5]]
+Im Unterrichtsbeispiel „Preisangebote beim Friseur“ liegen den verschiedenen Preisangeboten unterschiedliche mathematische Strukturen zugrunde. Insbesondere müssen die Beziehungen zwischen verschiedenen Größen (Körpergröße und Preis bzw. Alter und Preis) aber auch unterschiedliche inhaltliche Aspekte (Trockenhaarschnitt / waschen, schneiden, föhnen / waschen, schneiden, selber föhnen) berücksichtigt werden. [[pkdfrisach 1]]
 
 Das Angebot des Friseurs Schnipp-Schnapp: „Wenn ihr nicht größer als 1,50 m seid, dann zahlt ihr für euren Trockenhaarschnitt nur 0,08 € je cm Körpergröße.“ [[mat pkdfriang:1]] Die Kinder erstellen eine Tabelle zur Ermittlung des Preises für einen Haarschnitt in Abhängigkeit zur Größe der Person und nutzen Bearbeitungshilfen wie Tabellen zur Darstellung funktionaler Beziehungen. Im konkreten Beispiel untersuchten sie einen funktionalen Zusammenhang (zwischen „Körpergröße“ und „Preis“). Eine Jungengruppe kam zunächst zu dem Schluss, dass „das Angebot nicht so gut ist, wie es sich anhört“, stellte dann fest: „Für kleinere Kinder ist es günstiger als für etwas größere“, und berechnete schließlich: „Wir haben ausgerechnet, dass ab 1,25 m der Normalpreis ist.“
 
@@ -29,8 +29,8 @@ In der Tabelle wird vervielfacht und geteilt. Hilfreich ist der Preis für 1 (**
 ### Lösungswege [[pkdfrihinw 2]]
 Bei mehreren Aufgabenstellungen können die Kinder auf unterschiedlichen Wegen zu einer Lösung gelangen. So kann die Lösung von Aufgabe 1b z. B. durch Division, über eine **Schließtabelle** oder aber auch durch den Vergleich mit dem in Aufgabe 1 errechneten Preis für Murat ermittelt werden: Murat muss 11,84 € bezahlen. Paula muss 16 ct mehr bezahlen als Murat. Also muss sie 2 cm größer sein als Murat. [[mat pkdfriaufg:1]]
 
-### Weg und Zeit [[pkdsomhinw 1–2]]
-In den Aufgaben zu „Unternehmungen in den Sommerferien“ steht der funktionale Zusammenhang zwischen zurückgelegten Wegstrecken und Fahrtdauer im Vordergrund. Als grafische Bearbeitungshilfe werden den Kindern Pfeilbilder angeboten.
+### Weg und Zeit [[pkdsomhinw 1]]
+In den Aufgaben zu „Unternehmungen in den Sommerferien“ steht der funktionale Zusammenhang zwischen zurückgelegten Wegstrecken und Fahrtdauer im Vordergrund. Als grafische Bearbeitungshilfe werden den Kindern Pfeilbilder angeboten. [[pkdsomhinw 2]]
 
 ### Nicht alles ist proportional
 Ein Kind ist mit 5 Jahren 1,10 m groß – mit 10 Jahren aber nicht 2,20 m: Doppelt so alt heißt nicht doppelt so groß. Auch bei Fahrpreisen mit Grundgebühr gilt keine Proportionalität. [[ohne Beleg]] Im Friseurbeispiel ist das nach Alter gestaffelte Angebot (10 Jahre 10 €, 11 Jahre 11 € …) ebenfalls ein Anlass zur Diskussion: „Das ist ja ungerecht, die Lea ist jetzt 11 Jahre und ich bin ja erst 10. Die Lea hat ja sogar viel kürzere Haare als ich und muss trotzdem mehr bezahlen.“ [[pkdfrivergl 2]]
@@ -75,11 +75,11 @@ Eine **Tabelle** hilft dir, den Überblick zu behalten.
 ### Aus primakom [[pkepkmog 1]]
 - **Warentisch:** 6–8 verschiedene, mit ihrem Preis gekennzeichnete Waren aus der Lebenswelt der Kinder, von denen mal die kleinere und mal die größere Packung den niedrigeren Grundpreis hat. In Gruppen berechnen, ob die kleinere oder die größere Verpackung billiger ist; alle „Mogelpackungen“ zur Verdeutlichung auf einem Extratisch platzieren. [[mat pkepkmogm:1]]
 
-### Aus PIKAS [[pkdfrihinw 1–2]] [[pkdfrivergl 2–4]]
+### Aus PIKAS [[pkdfrihinw 2]] [[pkdfrivergl 2, 4]]
 - **Beim Friseur:** Einstieg mit dem Werbeflyer („ein Angebot, das ihr nicht ablehnen könnt“), Körpergröße messen, Preis berechnen und vergleichen; Pikos Forscherfragen in Gruppen bearbeiten. [[mat pkdfriang:1]]
-- **Preisangebote recherchieren:** Als Hausaufgabe Preisangebote von verschiedenen Friseuren am Wohnort oder im Netz einholen und in der Folgestunde vergleichen; zunächst eine Zeile der Vergleichstabelle gemeinsam bearbeiten.
+- **Preisangebote recherchieren:** Als Hausaufgabe Preisangebote von verschiedenen Friseuren am Wohnort oder im Netz einholen und in der Folgestunde vergleichen; zunächst eine Zeile der Vergleichstabelle gemeinsam bearbeiten. [[pkdfrihinw 1]]
 - **Aufgaben „Schnipp-Schnapp“:** geschlossenere Aufgaben zum Übersetzen in ein mathematisches Modell, mit Tippkarten. [[mat pkdfriaufg:1]]
-- **Eigenes „Lockangebot“ entwickeln** und auf Plakaten präsentieren – z. B. mit einem Preis nach der Anzahl der Buchstaben im Namen.
+- **Eigenes „Lockangebot“ entwickeln** und auf Plakaten präsentieren – z. B. mit einem Preis nach der Anzahl der Buchstaben im Namen. [[pkdfrivergl 3]]
 
 ### Weitere Ideen
 - **Rezepte hochrechnen:** Für 4, 8, 12 Personen Rezepte berechnen. [[ohne Beleg]]

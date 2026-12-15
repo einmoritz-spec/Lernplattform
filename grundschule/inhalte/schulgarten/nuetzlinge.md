@@ -17,8 +17,8 @@ schlagworte: Nützlinge, Schädlinge, biologischer Pflanzenschutz, Marienkäfer,
 - Sie schädigen auch **Nützlinge**, z. B. räuberische Arten und Bestäuber. Fungizide treffen nicht nur krankheitserregende Pilze, sondern auch **Bodenpilze**, die für die Bodenfruchtbarkeit wichtig sind. Die Tätigkeit der **Destruenten** im Boden wird gestört.
 - Dazu kommen mögliche Schäden für den Menschen bei der Anwendung und durch Giftstoffe in der Nahrung.
 
-### Geschlossene Stoffkreisläufe [[lkb 64–67]]
-Natürliche Ökosysteme haben weitgehend **geschlossene Stoffkreisläufe**. Synthetische Dünger und Pestizide unterbrechen diese Stoffströme, deshalb müssen sie immer wieder angewendet werden. Im biologischen Garten- und Landbau werden die Kreisläufe erhalten, und nur die durch die Ernte entnommenen Mineralstoffe werden durch Düngung ausgeglichen. Man greift steuernd in das Vorkommen von Wildpflanzen und tierischen Nahrungskonkurrenten ein, aber **ohne Biozide und synthetische Dünger**. Der Anteil des Bioanbaus in Deutschland lag 2014 bei ca. 6,3 % der Anbaufläche. In Schulgärten soll nach den Richtlinien des **biologischen Gartenbaus** gearbeitet werden.
+### Geschlossene Stoffkreisläufe [[lkb 64–66]]
+Natürliche Ökosysteme haben weitgehend **geschlossene Stoffkreisläufe**. Synthetische Dünger und Pestizide unterbrechen diese Stoffströme, deshalb müssen sie immer wieder angewendet werden. Im biologischen Garten- und Landbau werden die Kreisläufe erhalten, und nur die durch die Ernte entnommenen Mineralstoffe werden durch Düngung ausgeglichen. Man greift steuernd in das Vorkommen von Wildpflanzen und tierischen Nahrungskonkurrenten ein, aber **ohne Biozide und synthetische Dünger**. Der Anteil des Bioanbaus in Deutschland lag 2014 bei ca. 6,3 % der Anbaufläche. In Schulgärten soll nach den Richtlinien des **biologischen Gartenbaus** gearbeitet werden. [[lkb 67]]
 
 ### Methoden im Überblick [[lkb 65]]
 | Themenfeld | Maßnahmen |
@@ -53,8 +53,8 @@ Im biologischen Pflanzenschutz steht die **Erhöhung der Strukturvielfalt** an e
 ### Nützling oder Schädling? [[lkb 121]]
 Tiere werden oft in **Nützlinge oder Schädlinge** eingeteilt. Das ist **einseitig** und vernachlässigt ökologische Zusammenhänge: Ohne Blattläuse gibt es keine Marienkäfer und ohne Raupen keine Meisen. Auch Ameisen sind nicht einfach Nützlinge: Sie beschützen Blattlauskolonien, die sie als „ihre Nutztiere“ halten. Der Tierwelt des Gartens sollte man **unvoreingenommener** begegnen.
 
-### Der Ameisenlöwe [[lkb 120–121]]
-An regengeschützten, sandigen Stellen sieht man oft **Trichter** im Boden. Fällt ein Insekt hinein, rutscht der Sand nach und aus der Trichtermitte wird weiterer Sand nach ihm geworfen. Am Trichtergrund wird es von **Zangen** ergriffen und ausgesaugt. Dort sitzt vergraben die Larve der **Ameisenjungfer**, der **Ameisenlöwe**. Nach der Mahlzeit schleudert er die leere Hülle des Opfers nach außen. Besonders lohnend zu beobachten sind auch **bodenbrütende Wildbienen und Wespen**: Nestbau, Beute eintragen, Parasiten.
+### Der Ameisenlöwe [[lkb 121]]
+An regengeschützten, sandigen Stellen sieht man oft **Trichter** im Boden. Fällt ein Insekt hinein, rutscht der Sand nach und aus der Trichtermitte wird weiterer Sand nach ihm geworfen. Am Trichtergrund wird es von **Zangen** ergriffen und ausgesaugt. Dort sitzt vergraben die Larve der **Ameisenjungfer**, der **Ameisenlöwe**. Nach der Mahlzeit schleudert er die leere Hülle des Opfers nach außen. Besonders lohnend zu beobachten sind auch **bodenbrütende Wildbienen und Wespen**: Nestbau, Beute eintragen, Parasiten. [[lkb 120]]
 
 ### Insekten fangen und untersuchen [[lkb 121]]
 Viele Tiere leben versteckt und sind gut getarnt. Deshalb braucht man im Garten eine **Grundausstattung** an Fanggeräten und Untersuchungshilfen.
@@ -66,10 +66,10 @@ Viele Tiere leben versteckt und sind gut getarnt. Deshalb braucht man im Garten 
 | nachtaktive Insekten | **Lichtfalle** |
 | Insekten mit speziellen Nahrungsansprüchen | **Köder** |
 
-### Neue Tiere im Garten [[lkb 122–124]]
-Viele Nutz- und Zierpflanzen stammen aus anderen Regionen, deshalb findet man auch neu eingewanderte Tiere. Ein Beispiel ist die **Kirschessigfliege** aus Ostasien. Sie wurde erst im Spätsommer 2011 in Deutschland nachgewiesen und verursachte schon 2014 große Ernteeinbußen. Zu Beginn einer Besiedlung kommt es oft zu einer **Massenentwicklung**, weil Parasiten und Krankheiten noch fehlen. Mit der Klimaerwärmung können immer mehr wärmeliebende Arten aus dem Mittelmeergebiet einwandern.
-- Tiere, die erst durch den Menschen bei uns eingeführt oder eingeschleppt wurden, heißen **Neozoen**. Der Fachbegriff gilt für Arten, die seit 1492 mit Hilfe des Menschen in ein neues Gebiet gelangt sind und dort neue Populationen aufgebaut haben.
-- Häufige Neozoen im Garten: **Asiatischer Marienkäfer**, **Büffelzikade**, **Kartoffelkäfer**.
+### Neue Tiere im Garten
+Viele Nutz- und Zierpflanzen stammen aus anderen Regionen, deshalb findet man auch neu eingewanderte Tiere. Ein Beispiel ist die **Kirschessigfliege** aus Ostasien. Sie wurde erst im Spätsommer 2011 in Deutschland nachgewiesen und verursachte schon 2014 große Ernteeinbußen. Zu Beginn einer Besiedlung kommt es oft zu einer **Massenentwicklung**, weil Parasiten und Krankheiten noch fehlen. Mit der Klimaerwärmung können immer mehr wärmeliebende Arten aus dem Mittelmeergebiet einwandern. [[lkb 122]]
+- Tiere, die erst durch den Menschen bei uns eingeführt oder eingeschleppt wurden, heißen **Neozoen**. Der Fachbegriff gilt für Arten, die seit 1492 mit Hilfe des Menschen in ein neues Gebiet gelangt sind und dort neue Populationen aufgebaut haben. [[lkb 123]]
+- Häufige Neozoen im Garten: **Asiatischer Marienkäfer**, **Büffelzikade**, **Kartoffelkäfer**. [[lkb 124]]
 
 ### Sprachecke: Gartentiere [[lkb 124]]
 Gärten sind eine uralte Landnutzungsform und boten schon immer vielen Tieren Lebensraum. Das zeigt sich in den Namen (lat. *hortus* = Garten): Gartengrasmücke, Gartenrotschwanz, Gartenbaumläufer, Gartenschläfer, Gartenschnirkelschnecke, Gartenlaubkäfer, Gartenkreuzspinne, Gartenspitzmaus, Garten-Wolfsspinne, Gartenlaufkäfer.
@@ -85,10 +85,10 @@ Um nicht von der Artenvielfalt „erschlagen“ zu werden, untersucht man die Ti
 - **Nachts im Garten:** Im Lichtkegel einer Taschenlampe oder mit weißem Tuch und starker Lichtquelle lassen sich nachtaktive Insekten beobachten.
 - **Fangen, Markieren, Wiederfangen:** Größere robuste Insekten wie Laufkäfer oder Wanzen lassen sich mit Lackstiften markieren. Das Verhältnis markierter zu unmarkierter Tiere verrät etwas über die Populationsgröße.
 
-### Honigbienen im Garten [[lkb 124–126]]
-Als staatenbildendes, vom Menschen gehaltenes Insekt spielt die Honigbiene eine große Rolle. **Ohne Vorkenntnisse ist die Arbeit mit Honigbienen nicht möglich.** Am Anfang steht in der Regel die Kontaktaufnahme mit einem **örtlichen Imker oder Imkerverein**, der die Schule meist gern unterstützt.
-- Bienen sind grundsätzlich friedlich, **stechen** aber bei falscher Vorgehensweise und in Bedrängnis schmerzhaft.
-- **Allergien gegen Bienengift** müssen vorher abgefragt werden. Allergische Kinder dürfen nicht unmittelbar mit den Bienen arbeiten.
+### Honigbienen im Garten [[lkb 125]]
+Als staatenbildendes, vom Menschen gehaltenes Insekt spielt die Honigbiene eine große Rolle. **Ohne Vorkenntnisse ist die Arbeit mit Honigbienen nicht möglich.** Am Anfang steht in der Regel die Kontaktaufnahme mit einem **örtlichen Imker oder Imkerverein**, der die Schule meist gern unterstützt. [[lkb 124]]
+- Bienen sind grundsätzlich friedlich, **stechen** aber bei falscher Vorgehensweise und in Bedrängnis schmerzhaft. [[lkb 126]]
+- **Allergien gegen Bienengift** müssen vorher abgefragt werden. Allergische Kinder dürfen nicht unmittelbar mit den Bienen arbeiten. [[lkb 126]]
 - Themen: Körperbau der Insekten, Entwicklung, Verhalten, Bestäubung, Honig, Wabenbau und Wachs, Imkerei. Versuche: Beobachtungen am Stock, Farbdressuren, Bestäubungsversuche an Obstbäumen. [[mat 5.5]]
 
 ### Garten als Refugium: Artenschutz [[lkb 126]]
@@ -126,19 +126,19 @@ Eine Nisthilfe aus **Hartholz** (Klotz ca. 30 × 15 × 10 cm oder Baumscheibe 8�
 ### Hilfsmittel: Insektenkescher [[mat 3.4]]
 Ein Kescher entsteht aus Aluband (kreisrund gebogen), Besenstiel, Schlauchschelle und einem Beutel aus Gardinenstoff mit Klettband. Tipps zum Keschern: zügig in Zickzack an den Pflanzen entlang, besonders viele Tiere an blühenden Pflanzen, den Kescher schnell umschlagen, Beutel zum Licht und Öffnung zum Schatten drehen, **Tiere nicht direkt anfassen**.
 
-### Mehr Artenvielfalt im Garten [[gaf 70–71]]
-- **Nistkasten:** Mindert die Wohnungsnot von Meisen, Hausrotschwanz oder Spatz
+### Mehr Artenvielfalt im Garten
+- **Nistkasten:** Mindert die Wohnungsnot von Meisen, Hausrotschwanz oder Spatz [[gaf 70]]
 - **Bienenweide:** Paradies für Bienen und Schmetterlinge
-- **Laubhaufen:** Einfachstes und kostengünstigstes Winterquartier für Igel und Co.
-- **Reisighaufen:** Perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel
+- **Laubhaufen:** Einfachstes und kostengünstigstes Winterquartier für Igel und Co. [[gaf 70]]
+- **Reisighaufen:** Perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel [[gaf 70]]
 - **Insektenhotel:** Schafft Lebensräume für unzählige Insekten
-- **Teich:** Vogeltränke und Zuhause von Fröschen und Libellen
+- **Teich:** Vogeltränke und Zuhause von Fröschen und Libellen [[gaf 71]]
 - **Steinhaufen:** Biotop für Wildbienen, Eidechsen und Spinnen
 
-### Die vielen Feinde der Blattlaus [[gaf 76–77]]
-Blattläuse sind wohl die häufigsten und lästigsten Pflanzenschädlinge überhaupt. In Europa kommen etwa 800 verschiedene Arten vor. Es gibt jedoch Hilfe: Schlupfwespen, Schwebfliegen, Marienkäfer und Florfliegen (Steckbriefe unten).
+### Die vielen Feinde der Blattlaus
+Blattläuse sind wohl die häufigsten und lästigsten Pflanzenschädlinge überhaupt. In Europa kommen etwa 800 verschiedene Arten vor. Es gibt jedoch Hilfe: Schlupfwespen, Schwebfliegen, Marienkäfer und Florfliegen (Steckbriefe unten). [[gaf 76]]
 
-**Die perfekte Symbiose:** Befallen Blattläuse eine Pflanze, zapfen sie jene Gefäße an, die den zuckerhaltigen Saft der Fotosynthese von den Blättern zu den Wurzeln transportieren. Da dieser Saft nur wenig Proteine enthält, müssen die Läuse viel davon futtern und den überschüssigen Zucker wieder loswerden. Ihre Ausscheidungen, noch immer reich an Zucker, werden Honigtau genannt. Er verursacht klebrige Flecken auf den Blättern – und den Autos, die unter Bäumen parken. Doch nicht nur das: Er ist auch eine willkommene Nahrung für Ameisen! Das Ganze ist aber kein einseitiges Geschäft. Dafür, dass die Ameisen den süßen Honigtau der Pflanzenparasiten „melken“, schützen sie die Blattläuse im Gegenzug vor Fressfeinden. Sobald andere Tiere sich den Blattlauskolonien nähern, werden sie von den Ameisen angegriffen und vertrieben. Ein solches Zusammenleben bezeichnet man auch als Symbiose.
+**Die perfekte Symbiose:** Befallen Blattläuse eine Pflanze, zapfen sie jene Gefäße an, die den zuckerhaltigen Saft der Fotosynthese von den Blättern zu den Wurzeln transportieren. Da dieser Saft nur wenig Proteine enthält, müssen die Läuse viel davon futtern und den überschüssigen Zucker wieder loswerden. Ihre Ausscheidungen, noch immer reich an Zucker, werden Honigtau genannt. Er verursacht klebrige Flecken auf den Blättern – und den Autos, die unter Bäumen parken. Doch nicht nur das: Er ist auch eine willkommene Nahrung für Ameisen! Das Ganze ist aber kein einseitiges Geschäft. Dafür, dass die Ameisen den süßen Honigtau der Pflanzenparasiten „melken“, schützen sie die Blattläuse im Gegenzug vor Fressfeinden. Sobald andere Tiere sich den Blattlauskolonien nähern, werden sie von den Ameisen angegriffen und vertrieben. Ein solches Zusammenleben bezeichnet man auch als Symbiose. [[gaf 77]]
 
 ### Hilfe, ein Wespennest! [[gaf 69]]
 Staubsauger an, mit Gift besprühen, ausräuchern! Ist ein Wespennest in der Nähe, haben viele sofort eine rabiate Lösung parat. Doch welche ist die beste? Keine davon. In der Regel ist eine friedliche Koexistenz zwischen Mensch und Wespe problemlos möglich. Nester werden nur für eine Saison bewohnt, dann ist das Treiben vorbei. Lässt sich die Entfernung nicht vermeiden, helfen Fachleute gerne bei der Umsiedlung. Denn Wespen sind äußerst nützlich im heimischen Garten. Einzelne Wespenstaaten jagen bis zu einem halben Kilogramm Insekten pro Tag. Wer also viele Stechmücken im Garten hat, für den sind Wespen echte Helferinnen.
@@ -424,8 +424,8 @@ Hartholzklotz oder Baumscheibe mit Bohrern von 2 bis 10 mm anbohren und sonnig a
 ### Wildbienen beobachten und dressieren [[mat 3.10]]
 Fragen am Nest beantworten und die Beobachtungen aufschreiben. Mit Dressurhölzern und verschieden gefärbten Masken prüfen, welche Farben und Formen Wildbienen unterscheiden. [[mat 3.12]]
 
-### Ameisenlöwen beobachten [[lkb 120–121]]
-An regengeschützten, sandigen Stellen Trichter suchen und lange beobachten: Was passiert, wenn ein Insekt hineinfällt?
+### Ameisenlöwen beobachten [[lkb 121]]
+An regengeschützten, sandigen Stellen Trichter suchen und lange beobachten: Was passiert, wenn ein Insekt hineinfällt? [[lkb 120]]
 
 ### Blattlauskolonie beobachten [[lkb 125]]
 Eine Blattlauskolonie über längere Zeit beobachten und zählen: geflügelte Tiere, groß und klein, Räuber, Ameisen.
@@ -446,9 +446,9 @@ Ein Moospolster einen Tag umgekehrt in eine Petrischale mit Wasser legen, dann d
 - **Tierspuren-Suche** im Schulgarten. [[ohne Beleg]]
 - **Gartentiere-Steckbriefe.** [[ohne Beleg]]
 
-### Aus der Gartenfibel [[gaf 52, 59]]
-- **Gartenrundgang:** Es kriecht, krabbelt und kreucht – im Garten ist immer etwas los. Wer genau hinschaut, kann jede Menge kleine und größere Tiere entdecken.
-- **Wer buddelt hier?** Stammen die Erdhaufen im Beet wirklich von einem Maulwurf? Oder treibt eine Wühlmaus ihr Unwesen? Doch wie kann man die Hügel der beiden unterscheiden? Während Wühlmäuse längliche, flache Erdhügel aufwerfen, sind die Hügel von Maulwürfen hoch und rundlich.
+### Aus der Gartenfibel
+- **Gartenrundgang:** Es kriecht, krabbelt und kreucht – im Garten ist immer etwas los. Wer genau hinschaut, kann jede Menge kleine und größere Tiere entdecken. [[gaf 52]]
+- **Wer buddelt hier?** Stammen die Erdhaufen im Beet wirklich von einem Maulwurf? Oder treibt eine Wühlmaus ihr Unwesen? Doch wie kann man die Hügel der beiden unterscheiden? Während Wühlmäuse längliche, flache Erdhügel aufwerfen, sind die Hügel von Maulwürfen hoch und rundlich. [[gaf 59]]
 
 ## Spiele und Methoden
 - **Nützling oder Schädling? (Sortierspiel),** dabei zeigen, dass die Einteilung einseitig ist. [[ohne Beleg]]

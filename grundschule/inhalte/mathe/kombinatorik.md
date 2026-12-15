@@ -9,8 +9,8 @@ buch: pkdwdhw 1 | pkdwwahr 1 | pkdfm16 24–28 | pkdwkombi 1 | pkdgeldinfo 2 | p
 schlagworte: Kombinatorik, alle Möglichkeiten, systematisch, Baumdiagramm, Tabelle, Anordnungen, Eiskugeln, Handschlag
 ---
 ## Sachinfo
-### Warum Kombinatorik? [[pkdwdhw 1]] [[pkdwwahr 1]]
-Schließlich soll bereits in der Grundschule die Bearbeitung von einfachen Problemstellungen aus der Kombinatorik angesprochen werden, da die Kinder dadurch das systematische Ermitteln von Anzahlen erlernen können. Ziel ist, dass die Kinder einfache kombinatorische Aufgabenstellungen lösen können, indem sie die Anzahl verschiedener Möglichkeiten bestimmen.
+### Warum Kombinatorik? [[pkdwwahr 1]]
+Schließlich soll bereits in der Grundschule die Bearbeitung von einfachen Problemstellungen aus der Kombinatorik angesprochen werden, da die Kinder dadurch das systematische Ermitteln von Anzahlen erlernen können. Ziel ist, dass die Kinder einfache kombinatorische Aufgabenstellungen lösen können, indem sie die Anzahl verschiedener Möglichkeiten bestimmen. [[pkdwdhw 1]]
 
 ### Was kombinatorische Aufgaben auszeichnet [[pkdfm16 24]]
 Kombinatorische Aufgabenstellungen unterscheiden sich in wesentlichen Punkten von anderen Aufgaben zur Anzahlbestimmung:
@@ -28,19 +28,19 @@ Das Kind ist in der Lage, …
 
 Zentrale Unterrichtsinhalte sind u. a.: unterschiedliche Herangehensweisen thematisieren (z. B. Legematerialien, Zeichnungen, Tabellen oder Baumdiagramme); gefundene Kombinationsmöglichkeiten sortieren und die Sortierung dokumentieren (z. B. auf einem Plakat); Tipps und Tricks zum geschickten Finden aller Kombinationsmöglichkeiten festhalten; gefundene Kombinationsmöglichkeiten auf Vollständigkeit überprüfen; Aufgabenstellungen variieren bzw. eigene kombinatorische Aufgabenstellungen erfinden.
 
-### Darstellungsformen [[pkdfm16 25–26]]
-Beispiel: „Peter hat drei Jeans (J1, J2, J3) und fünf T-Shirts (T1, T2, T3, T4, T5). Auf wie viele unterschiedliche Arten kann er diese miteinander kombinieren?“ Lösungswege: **Tabelle**, **rechnerische Lösung** (3 · 5 = 15), zeichnerische Lösungen wie **Baumdiagramm** und **Wegediagramm** sowie **Auflisten**.
+### Darstellungsformen [[pkdfm16 26]]
+Beispiel: „Peter hat drei Jeans (J1, J2, J3) und fünf T-Shirts (T1, T2, T3, T4, T5). Auf wie viele unterschiedliche Arten kann er diese miteinander kombinieren?“ Lösungswege: **Tabelle**, **rechnerische Lösung** (3 · 5 = 15), zeichnerische Lösungen wie **Baumdiagramm** und **Wegediagramm** sowie **Auflisten**. [[pkdfm16 25]]
 
-### Kombinatorische Figuren [[pkdfm16 27–28]]
+### Kombinatorische Figuren
 Zentrale Fragen zur Klassifizierung:
-- Werden alle gegebenen Elemente benötigt oder nur eine Auswahl?
-- Werden die Elemente nur einmal oder dürfen sie mehrfach verwendet werden?
-- Ist die Reihenfolge unerheblich oder muss die Reihenfolge beachtet werden?
+- Werden alle gegebenen Elemente benötigt oder nur eine Auswahl? [[pkdfm16 27]]
+- Werden die Elemente nur einmal oder dürfen sie mehrfach verwendet werden? [[pkdfm16 27]]
+- Ist die Reihenfolge unerheblich oder muss die Reihenfolge beachtet werden? [[pkdfm16 27]]
 
-**Anordnungsprobleme** – die Reihenfolge ist wichtig: Permutation ohne Wiederholung (jedes Element darf nur einmal verwendet werden), Permutation mit Wiederholung (ein Element darf mehrfach verwendet werden), Variation ohne oder mit Wiederholung (nicht jedes Element wird verwendet). **Auswahlprobleme** – die Reihenfolge ist nicht wichtig: Kombination ohne oder mit Wiederholung.
+**Anordnungsprobleme** – die Reihenfolge ist wichtig: Permutation ohne Wiederholung (jedes Element darf nur einmal verwendet werden), Permutation mit Wiederholung (ein Element darf mehrfach verwendet werden), Variation ohne oder mit Wiederholung (nicht jedes Element wird verwendet). **Auswahlprobleme** – die Reihenfolge ist nicht wichtig: Kombination ohne oder mit Wiederholung. [[pkdfm16 28]]
 
-### Zählen mit System: Strategien [[pkdgeldinfo 2]] [[pkdzzbasis 2]]
-Kinder entwickeln eigene Ordnungen: Möglichkeiten **von klein nach groß** oder **von groß nach klein** sortieren oder aus den Möglichkeiten des vorherigen Falls ableiten („Weniger wird mehr“). Eine effektive Möglichkeit, die auch Kinder oft eigenständig entwickeln und nutzen, um alle Aufgaben zu finden, ist das **systematische Aufschreiben in einer Liste**, beispielsweise geordnet nach dem ersten Faktor einer Malaufgabe.
+### Zählen mit System: Strategien [[pkdgeldinfo 2]]
+Kinder entwickeln eigene Ordnungen: Möglichkeiten **von klein nach groß** oder **von groß nach klein** sortieren oder aus den Möglichkeiten des vorherigen Falls ableiten („Weniger wird mehr“). Eine effektive Möglichkeit, die auch Kinder oft eigenständig entwickeln und nutzen, um alle Aufgaben zu finden, ist das **systematische Aufschreiben in einer Liste**, beispielsweise geordnet nach dem ersten Faktor einer Malaufgabe. [[pkdzzbasis 2]]
 
 ### Kombinatorik und Wahrscheinlichkeit [[pkddhwbasis 1]] [[pkdgsup2 1–2]]
 Zum Beispiel sollten Kinder imstande sein, die Anzahl der Möglichkeiten, mit zwei Würfeln eine 7 zu würfeln, herauszufinden, um dessen Auftrittswahrscheinlichkeit im Vergleich zu anderen Augensummen einschätzen zu können. In Partnerarbeit kann diskutiert werden, ob beispielsweise die Kombination „Eins und Drei“ die gleiche ist wie „Drei und Eins“ – Würfelkarten in zwei verschiedenen Farben (eine Farbe für Würfel 1 und die andere für Würfel 2) machen den Unterschied sichtbar. Siehe [Zufall und Wahrscheinlichkeit](#/thema/mathe/zufall).
@@ -76,12 +76,12 @@ Ordne deine Lösungen – dann vergisst du keine. Hast du einen **Trick**?
 - ★★★ Zahlenschloss mit 3 Ringen (Ziffern 0–9). Wie viele Kombinationen? => 1 000
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkdwkombi 1]] [[pkdpikogesch 1–4]] [[pkdpikotorte 1–5]] [[pkdpikofoto 1–4]] [[pkdgsup2 1–2]]
+### Aus PIKAS [[pkdpikogesch 1–4]] [[pkdpikotorte 1–5]] [[pkdpikofoto 1–4]] [[pkdgsup2 1–2]]
 - **Geschenke für Piko:** „Finde möglichst viele verschiedene Möglichkeiten, wie die Geschenke für Piko aussehen könnten und male sie an. Schneide deine Möglichkeiten aus und ordne sie möglichst schlau. Erkläre, wie du möglichst viele verschiedene Verpackungen gefunden hast. Hast du einen Trick? Überprüfe, ob du alle Verpackungen gefunden hast.“ Mit Legematerial Schachtel und Geschenkband. [[mat pkdpikogesch:1]]
 - **Geburtstagstorte für Piko:** drei Etagen in drei Sorten, als Erweiterung mit Kerze oder Piko; statt Legematerial in Papierform eignen sich auch Legosteine zum Bauen der Torte. [[mat pkdpikotorte:1]]
 - **Geburtstagsfotos mit Pikos Freunden:** Anordnungen von drei Personen mit Legematerial finden. [[mat pkdpikofoto:1]]
 - **Summen aus Würfelzahlen:** alle Möglichkeiten finden und mit Würfelkarten in zwei Farben im Sitzkreis strukturieren. [[mat pkdgsab3:1]]
-- **Plakat mit Tipps und Tricks** zum geschickten Finden aller Kombinationsmöglichkeiten; eigene kombinatorische Aufgaben erfinden.
+- **Plakat mit Tipps und Tricks** zum geschickten Finden aller Kombinationsmöglichkeiten; eigene kombinatorische Aufgaben erfinden. [[pkdwkombi 1]]
 
 ### Weitere Ideen
 - **Anziehpuppen:** Papierpuppen mit Kleidung – alle Kombinationen legen. [[ohne Beleg]]

@@ -10,34 +10,34 @@ werkzeug: einmaleins, rechnen:mal, hundertertafel
 schlagworte: malnehmen, multiplizieren, Punktefeld, Kernaufgaben, Königsaufgaben, Quadratzahlaufgaben, Gruppensprache, Einmaleinsreihen, Tauschaufgabe, Nachbaraufgabe, Faktor, Produkt
 ---
 ## Sachinfo
-### Einmaleins und Einsdurcheins [[pkarsv 44]] [[pka1x1 1]]
-Das kleine Einmaleins und das kleine Einsdurcheins sind ebenfalls zentrale Unterrichtsinhalte des 2. Schuljahres. Mitte der Jahrgangsstufe 3 sollen dann alle Kinder die Aufgaben des kleinen Einmaleins automatisiert wiedergeben und deren Umkehrungen sicher ableiten können. Das funktioniert besser, wenn die Lernenden vorab hinreichend Gelegenheit hatten, zu verstehen und zu vernetzen.
+### Einmaleins und Einsdurcheins
+Das kleine Einmaleins und das kleine Einsdurcheins sind ebenfalls zentrale Unterrichtsinhalte des 2. Schuljahres. Mitte der Jahrgangsstufe 3 sollen dann alle Kinder die Aufgaben des kleinen Einmaleins automatisiert wiedergeben und deren Umkehrungen sicher ableiten können. Das funktioniert besser, wenn die Lernenden vorab hinreichend Gelegenheit hatten, zu verstehen und zu vernetzen. [[pkarsv 44]]
 
-Unter Multiplikation wird fälschlicherweise oft frühes Auswendiglernen und Aufsagen aller Reihen verstanden. Zunächst muss aber eine Basis für das Verständnis der Rechenoperation geschaffen werden. Erst wenn dieses grundgelegt ist, können die Reihen systematisch erarbeitet werden.
+Unter Multiplikation wird fälschlicherweise oft frühes Auswendiglernen und Aufsagen aller Reihen verstanden. Zunächst muss aber eine Basis für das Verständnis der Rechenoperation geschaffen werden. Erst wenn dieses grundgelegt ist, können die Reihen systematisch erarbeitet werden. [[pka1x1 1]]
 
-### Multiplikation heißt: gleich große Gruppen [[pkarsv 24, 26, 44]]
-Wichtig ist in diesem Kontext, dass die Multiplikation nicht nur als Verkürzung der wiederholten Addition verstanden werden sollte. Das wäre so, als würde die Addition nur als Verkürzung des Zählens angesehen. Multiplikation ist das Operieren mit gleichgroßen Gruppen (3 Vierer). Daher sollte gerade in Einführungsphasen diese Gruppensprache betont werden, damit die Lernenden mit 3 · 4 nicht nur eine Wortfolge verbinden, sondern ein anschauungsgestütztes Verständnis aufbauen können. Wichtig ist die Nutzung einer bedeutungsbezogenen Sprache: 3 Vierer oder 3 Vierergruppen, und erst später 3 mal 4.
+### Multiplikation heißt: gleich große Gruppen [[pkarsv 26]]
+Wichtig ist in diesem Kontext, dass die Multiplikation nicht nur als Verkürzung der wiederholten Addition verstanden werden sollte. Das wäre so, als würde die Addition nur als Verkürzung des Zählens angesehen. Multiplikation ist das Operieren mit gleichgroßen Gruppen (3 Vierer). Daher sollte gerade in Einführungsphasen diese Gruppensprache betont werden, damit die Lernenden mit 3 · 4 nicht nur eine Wortfolge verbinden, sondern ein anschauungsgestütztes Verständnis aufbauen können. Wichtig ist die Nutzung einer bedeutungsbezogenen Sprache: 3 Vierer oder 3 Vierergruppen, und erst später 3 mal 4. [[pkarsv 44]]
 
-Beim Wiederholen werden Gruppen gleicher Größe zusammengefasst (auch zeitlich-sukzessiv), während beim Zusammenfassen Anzahlen gleicher Größe gruppiert und deren Gesamtzahl ermittelt wird (auch räumlich-simultan). Beim Vergleichen werden zwischen Anzahlen oder Größen multiplikative Vergleiche hergestellt.
+Beim Wiederholen werden Gruppen gleicher Größe zusammengefasst (auch zeitlich-sukzessiv), während beim Zusammenfassen Anzahlen gleicher Größe gruppiert und deren Gesamtzahl ermittelt wird (auch räumlich-simultan). Beim Vergleichen werden zwischen Anzahlen oder Größen multiplikative Vergleiche hergestellt. [[pkarsv 24]]
 
 | Vorstellung | Beispiel |
 |---|---|
 | Wiederholen | Max isst jeden Tag 2 Brötchen. Wie viele Brötchen isst er an 5 Tagen? |
 | Zusammenfassen | Erdinc hat 3 Beutel. In jedem Beutel sind 4 Orangen. Wie viele Orangen hat er insgesamt? |
-| Vergleichen | Thea hat 3 Bonbons. Mila hat dreimal so viele. Wie viele Bonbons hat Mila? |
+| Vergleichen | Thea hat 3 Bonbons. Mila hat dreimal so viele. Wie viele Bonbons hat Mila? [[pkarsv 24]] |
 
-### Darstellungen: das Punktefeld [[pkabk 4]] [[pkarsv 25–26]]
-Multiplikationsaufgaben können mit Hilfe von Punktefeldern flächig dargestellt werden, und es reicht nicht aus, dass ein Kind die 4 und die 3 irgendwo im Punktefeld sehen kann. Vielmehr muss es verstanden haben, dass 4 mal 3 als vier Dreiergruppen gedacht werden können und das Ergebnis 12 ist. Darstellungen mit rechteckiger Anordnung von Gegenständen oder Punkten bieten die Möglichkeit zur Thematisierung der Rechteckstruktur und zum Darstellen und Erkennen von Tauschaufgaben („Ich sehe 4 Fünfer.“ „Ich sehe 5 Vierer.“).
+### Darstellungen: das Punktefeld
+Multiplikationsaufgaben können mit Hilfe von Punktefeldern flächig dargestellt werden, und es reicht nicht aus, dass ein Kind die 4 und die 3 irgendwo im Punktefeld sehen kann. Vielmehr muss es verstanden haben, dass 4 mal 3 als vier Dreiergruppen gedacht werden können und das Ergebnis 12 ist. Darstellungen mit rechteckiger Anordnung von Gegenständen oder Punkten bieten die Möglichkeit zur Thematisierung der Rechteckstruktur und zum Darstellen und Erkennen von Tauschaufgaben („Ich sehe 4 Fünfer.“ „Ich sehe 5 Vierer.“). [[pkabk 4]] [[pkarsv 25]]
 
-Kinder achten beim Darstellungswechsel auf unterschiedliche Kriterien: Einige ordnen alle Darstellungen mit 12 Elementen – unabhängig von deren Anordnung – der Aufgabe 3 · 4 zu. Manche Kinder fokussieren einzelne Elemente; sie nehmen zum Beispiel die 4 in den Blick und wählen Darstellungen aus, bei welchen mehrmals 4 zu sehen sind.
+Kinder achten beim Darstellungswechsel auf unterschiedliche Kriterien: Einige ordnen alle Darstellungen mit 12 Elementen – unabhängig von deren Anordnung – der Aufgabe 3 · 4 zu. Manche Kinder fokussieren einzelne Elemente; sie nehmen zum Beispiel die 4 in den Blick und wählen Darstellungen aus, bei welchen mehrmals 4 zu sehen sind. [[pkarsv 26]]
 
-### Kernaufgaben und Ableiten [[pkarsv 44–46]] [[pka1x1 1–2]] [[pkamkh 1]]
-Die unterrichtliche Behandlung des Einmaleins orientiert sich am didaktischen Prinzip ‚vom Leichten zum Schwierigen‘. Allerdings wird hier nicht zwischen leichten und schwierigen Einmaleinsreihen unterschieden, sondern zwischen leichteren Aufgaben, die die Lernenden sich vergleichsweise schnell merken können, und schwierigeren Aufgaben. Erstere werden seit Jahrzehnten als Kern- oder Königsaufgaben bezeichnet (1mal, 2mal, 10mal und 5mal). Auch die Quadratzahl-Aufgaben wie 3 · 3 = 9, 6 · 6 = 36 oder 9 · 9 = 81 können sich die Kinder in der Regel leicht merken.
-- Aufgaben mit einem Faktor 2 stehen in einem direkten Zusammenhang mit den zugehörigen Verdopplungsaufgaben der Addition.
-- Aufgaben mit einem Faktor 10 zählen zu den einprägsameren Kernaufgaben, weil die Ergebnisse der Aufgaben mit 1 verzehnfacht werden.
-- Aufgaben mit einem Faktor 5 zählen zu den einprägsameren Kernaufgaben, weil sie die Hälfte der Aufgaben mit einem Faktor 10 ergeben.
+### Kernaufgaben und Ableiten [[pkarsv 45]] [[pka1x1 1]]
+Die unterrichtliche Behandlung des Einmaleins orientiert sich am didaktischen Prinzip ‚vom Leichten zum Schwierigen‘. Allerdings wird hier nicht zwischen leichten und schwierigen Einmaleinsreihen unterschieden, sondern zwischen leichteren Aufgaben, die die Lernenden sich vergleichsweise schnell merken können, und schwierigeren Aufgaben. Erstere werden seit Jahrzehnten als Kern- oder Königsaufgaben bezeichnet (1mal, 2mal, 10mal und 5mal). Auch die Quadratzahl-Aufgaben wie 3 · 3 = 9, 6 · 6 = 36 oder 9 · 9 = 81 können sich die Kinder in der Regel leicht merken. [[pkarsv 44]]
+- Aufgaben mit einem Faktor 2 stehen in einem direkten Zusammenhang mit den zugehörigen Verdopplungsaufgaben der Addition. [[pkamkh 1]]
+- Aufgaben mit einem Faktor 10 zählen zu den einprägsameren Kernaufgaben, weil die Ergebnisse der Aufgaben mit 1 verzehnfacht werden. [[pkamkh 1]]
+- Aufgaben mit einem Faktor 5 zählen zu den einprägsameren Kernaufgaben, weil sie die Hälfte der Aufgaben mit einem Faktor 10 ergeben. [[pkamkh 1]]
 
-Zentrale Grundlagen für die Ableitung einzelner Aufgaben ist die Einsicht in das Kommutativ- und Distributivgesetz der Multiplikation. Mit diesem Verständnis können Kinder Tauschaufgaben, Verdoppelungsaufgaben und Nachbaraufgaben nutzen, um sich weitere Einmaleinsaufgaben zu erschließen. Ableiten in der Achterreihe:
+Zentrale Grundlagen für die Ableitung einzelner Aufgaben ist die Einsicht in das Kommutativ- und Distributivgesetz der Multiplikation. Mit diesem Verständnis können Kinder Tauschaufgaben, Verdoppelungsaufgaben und Nachbaraufgaben nutzen, um sich weitere Einmaleinsaufgaben zu erschließen. Ableiten in der Achterreihe: [[pka1x1 2]]
 
 | Aufgabe | Ergebnis | Weg |
 |---|---|---|
@@ -50,30 +50,30 @@ Zentrale Grundlagen für die Ableitung einzelner Aufgaben ist die Einsicht in da
 | 7 · 8 | 56 | weil 40 + 16 = 56 |
 | 8 · 8 | 64 | Quadratzahl-Aufgabe |
 | 9 · 8 | 72 | weil 64 + 8 = 72 oder 80 – 8 = 72 |
-| 10 · 8 | 80 | Kernaufgabe |
+| 10 · 8 | 80 | Kernaufgabe [[pka1x1 2]] |
 
-6 Vierer(gruppen) sind 5 Vierer(gruppen) und 1 Vierer(gruppe), ist für die Lernenden leichter zu verstehen und zu kommunizieren als 6 · 4 gleich 5 · 4 plus 1 · 4. Auch hier gilt: Vor der Automatisierung einzelner Aufgaben steht die Automatisierung von Ableitungsstrategien.
+6 Vierer(gruppen) sind 5 Vierer(gruppen) und 1 Vierer(gruppe), ist für die Lernenden leichter zu verstehen und zu kommunizieren als 6 · 4 gleich 5 · 4 plus 1 · 4. Auch hier gilt: Vor der Automatisierung einzelner Aufgaben steht die Automatisierung von Ableitungsstrategien. [[pkarsv 46]]
 
-### Voraussetzungen [[pkarsv 46]] [[pka1x1 1]]
-Damit die Lernenden das Einmaleins durch die Vernetzung der Einzelaufgaben erlernen können, müssen sie sicher und geläufig im Hunderterraum addieren und subtrahieren sowie verdoppeln und halbieren können. Hierzu müssen sie über ein tragfähiges Zahlverständnis, insbesondere über ein sicheres Verständnis des Stellenwertsystems verfügen. Das Automatisieren des kleinen Einmaleins ist wichtig, um später die schriftliche Multiplikation bewältigen zu können.
+### Voraussetzungen [[pka1x1 1]]
+Damit die Lernenden das Einmaleins durch die Vernetzung der Einzelaufgaben erlernen können, müssen sie sicher und geläufig im Hunderterraum addieren und subtrahieren sowie verdoppeln und halbieren können. Hierzu müssen sie über ein tragfähiges Zahlverständnis, insbesondere über ein sicheres Verständnis des Stellenwertsystems verfügen. Das Automatisieren des kleinen Einmaleins ist wichtig, um später die schriftliche Multiplikation bewältigen zu können. [[pkarsv 46]]
 
-### Zentrale Unterrichtsziele [[pkaw100mv 1]] [[pkaw100mm 1]]
+### Zentrale Unterrichtsziele
 Das Kind ist in der Lage, …
-- Vorstellungen zur Multiplikation (Wiederholen, Zusammenfassen, Vergleichen) in Alltagssituationen und in Multiplikationsaufgaben zu aktivieren.
-- Multiplikationsaufgaben zueinander in Beziehung zu setzen und voneinander abzuleiten.
-- Darstellungen (Handlung, Bild, Sprache, Mathesprache) zur Multiplikation kontinuierlich zu vernetzen.
-- bei der Multiplikation in gleich großen Gruppen zu denken und die Gruppensprache zu verwenden (z. B. „drei Vierer“).
-- „einfache“ Aufgaben des 1·1 zu identifizieren und zu beschreiben.
-- verschiedene Ableitungsstrategien (z. B. Nutzung von Tauschaufgaben oder Nachbaraufgaben) abhängig von der Aufgabe sicher anzuwenden.
+- Vorstellungen zur Multiplikation (Wiederholen, Zusammenfassen, Vergleichen) in Alltagssituationen und in Multiplikationsaufgaben zu aktivieren. [[pkaw100mv 1]]
+- Multiplikationsaufgaben zueinander in Beziehung zu setzen und voneinander abzuleiten. [[pkaw100mv 1]]
+- Darstellungen (Handlung, Bild, Sprache, Mathesprache) zur Multiplikation kontinuierlich zu vernetzen. [[pkaw100mv 1]]
+- bei der Multiplikation in gleich großen Gruppen zu denken und die Gruppensprache zu verwenden (z. B. „drei Vierer“). [[pkaw100mv 1]]
+- „einfache“ Aufgaben des 1·1 zu identifizieren und zu beschreiben. [[pkaw100mm 1]]
+- verschiedene Ableitungsstrategien (z. B. Nutzung von Tauschaufgaben oder Nachbaraufgaben) abhängig von der Aufgabe sicher anzuwenden. [[pkaw100mm 1]]
 
 ### Muster an der Hundertertafel
 Wenn man die Reihen in der Hundertertafel farbig markiert, entstehen **Muster**: Die 5er-Reihe bildet zwei Spalten, die 10er-Reihe eine Spalte, die 9er-Reihe (bis 81) eine Schrägreihe. Die Quersummen der Zahlen der 9er-Reihe bis 90 ergeben immer 9. [[ohne Beleg]]
 
 ## Typische Fehler
-### Aus PIKAS [[pkabk 3–4]] [[pkarsv 26]] [[pkagmh 2]]
-- Die Fünftklässlerin Lisa ermittelte für die Aufgabe 14 · 23 das Ergebnis 212: Sie multiplizierte Zehner mit Zehnern (10 · 20 = 200) und Einer mit Einern (4 · 3 = 12) – ohne zu verstehen, dass auch Zehner mit Einern und Einer mit Zehnern multipliziert werden müssen.
-- Alle Darstellungen mit 12 Elementen werden – unabhängig von deren Anordnung – der Aufgabe 3 · 4 zugeordnet.
-- Beim Ableiten aus der Kernaufgabe wird nicht der Faktor addiert oder subtrahiert, der in beiden Aufgaben vorkommt.
+### Aus PIKAS [[pkabk 4]]
+- Die Fünftklässlerin Lisa ermittelte für die Aufgabe 14 · 23 das Ergebnis 212: Sie multiplizierte Zehner mit Zehnern (10 · 20 = 200) und Einer mit Einern (4 · 3 = 12) – ohne zu verstehen, dass auch Zehner mit Einern und Einer mit Zehnern multipliziert werden müssen. [[pkabk 3]]
+- Alle Darstellungen mit 12 Elementen werden – unabhängig von deren Anordnung – der Aufgabe 3 · 4 zugeordnet. [[pkarsv 26]]
+- Beim Ableiten aus der Kernaufgabe wird nicht der Faktor addiert oder subtrahiert, der in beiden Aufgaben vorkommt. [[pkagmh 2]]
 
 ### Weitere
 - Malaufgaben werden mit Plusaufgaben verwechselt (3 · 5 = 8). [[ohne Beleg]]

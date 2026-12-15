@@ -10,10 +10,10 @@ buch: gwb 3–7, 204–205 | ssf 44–58
 schlagworte: Alphabet, Abc, nachschlagen, Wörterbuch, Grundform, Leitwort, Haupteintrag, Nebeneintrag, Grundstufe, zerlegen, alphabetisch ordnen, Wörterliste, Duden
 ---
 ## Sachinfo
-### Wörterbücher sind nützlich [[gwb 4]] [[ssf 44]]
-> Nachschlagen im Wörterbuch hilft mir, wenn ich unsicher bin, wie ein Wort geschrieben wird.
+### Wörterbücher sind nützlich
+> Nachschlagen im Wörterbuch hilft mir, wenn ich unsicher bin, wie ein Wort geschrieben wird. [[ssf 44]]
 
-Alle 11 500 Wörter, die im Grundschulwörterbuch stehen, hat niemand im Kopf. Mit den Rechtschreibstrategien kann man sich bei sehr vielen Wörtern selbst herleiten, wie man sie richtig schreibt – aber **ohne Wörterbuch kommt man nicht aus**. Das Wichtigste an einem Wörterbuch ist, dass man sich beim Schreiben **immer selbst helfen** kann. Nur wer viel mit dem Wörterbuch arbeitet, wird ein **schneller Nachschlager** – wie beim Training im Sport. Das richtige Nachschlagen muss aber nicht nur geübt werden: Erst einmal muss man wissen, wie es geht.
+Alle 11 500 Wörter, die im Grundschulwörterbuch stehen, hat niemand im Kopf. Mit den Rechtschreibstrategien kann man sich bei sehr vielen Wörtern selbst herleiten, wie man sie richtig schreibt – aber **ohne Wörterbuch kommt man nicht aus**. Das Wichtigste an einem Wörterbuch ist, dass man sich beim Schreiben **immer selbst helfen** kann. Nur wer viel mit dem Wörterbuch arbeitet, wird ein **schneller Nachschlager** – wie beim Training im Sport. Das richtige Nachschlagen muss aber nicht nur geübt werden: Erst einmal muss man wissen, wie es geht. [[gwb 4]]
 
 ### Nachschlagen und Kontrollieren [[gwb 204–205]]
 **Nachschlagen** ist die vierte der fünf Rechtschreibstrategien (Mitsprechen, Nachdenken, Merken, Nachschlagen, Kontrollieren). Beim **Kontrollieren** eigener Texte gehört es dazu: Wörter kennzeichnen, bei denen man unsicher ist, eine Strategie suchen – und im Wörterbuch nachschlagen (*das Känguru – die Kängurus*).

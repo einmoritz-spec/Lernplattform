@@ -101,10 +101,10 @@ Lernaufgabe „Papierwerkstatt (Collage, Papiermonster, Hexentreppentiere)“, A
 Die verschiedenen Papierquadrate auf Fotokarton (50 × 70 cm) zu einer Collage aufkleben (Gemeinschaftsarbeit). Reflektieren: über Erfahrungen und den Prozess berichten – Fachsprache verwenden.
 
 ## Unterrichtsideen
-### Aus der Handreichung [[oot 10–11, 31]]
-- **Papiermonster:** mit den gewonnenen Erkenntnissen Papiermonster planen (Kartonrollen oder -schachteln mit verschiedenen Papieren bekleben), Hexentreppen falten und zu einem Papiermonster ausgestalten.
-- **Papiereigenschaften – Tischlicht** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten): verschiedene Papiere erkunden, Papier reißen, schneiden, färben. Material: saugende Papiere, Flüssigfarben, Garne; Werkzeug: Schere, Lochzange, Stopfnadel; Verfahren: färben, schneiden, kleben, lochen, nähen.
-- **Papier schneiden und kleben – Mobile** (Jahresplanung 1. Klasse, 4 Unterrichtseinheiten): Material Naturpapier, Klebestift; Werkzeug Schere; Verfahren schneiden, kleben, falten.
+### Aus der Handreichung
+- **Papiermonster:** mit den gewonnenen Erkenntnissen Papiermonster planen (Kartonrollen oder -schachteln mit verschiedenen Papieren bekleben), Hexentreppen falten und zu einem Papiermonster ausgestalten. [[oot 31]]
+- **Papiereigenschaften – Tischlicht** (Jahresplanung 1. Klasse, 3 Unterrichtseinheiten): verschiedene Papiere erkunden, Papier reißen, schneiden, färben. Material: saugende Papiere, Flüssigfarben, Garne; Werkzeug: Schere, Lochzange, Stopfnadel; Verfahren: färben, schneiden, kleben, lochen, nähen. [[oot 11]]
+- **Papier schneiden und kleben – Mobile** (Jahresplanung 1. Klasse, 4 Unterrichtseinheiten): Material Naturpapier, Klebestift; Werkzeug Schere; Verfahren schneiden, kleben, falten. [[oot 10]]
 
 ### Weitere Ideen
 - **Papier-Sammlung:** Kinder bringen Papiersorten mit; gemeinsames Fühl- und Sortierplakat. [[ohne Beleg]]

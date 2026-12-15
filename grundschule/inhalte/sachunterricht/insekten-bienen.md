@@ -30,25 +30,25 @@ Insektenbestände sind stark zurückgegangen. Gründe: weniger Lebensraum und Bl
 
 > Spinnen (8 Beine) und Asseln sind keine Insekten.
 
-### Bestäuber im Überblick [[bfp 4–9]]
-Weltweit gibt es mehr als 20.000 Bienenarten, in Deutschland fast 600 Wildbienenarten. **Honigbienen** leben in mehrjährigen Staaten, die meisten Wildbienen allein. Bienen ernähren sich nur von Pollen und Nektar – im Gegensatz zu Wespen. Neben Bienen bestäuben auch **Hummeln** (41 Arten, eigentlich Wildbienen), **Schwebfliegen** (Zweiflügler, die Bienen oder Wespen nachahmen), **Schmetterlinge** und manche **Käfer**.
+### Bestäuber im Überblick [[bfp 5–9]]
+Weltweit gibt es mehr als 20.000 Bienenarten, in Deutschland fast 600 Wildbienenarten. **Honigbienen** leben in mehrjährigen Staaten, die meisten Wildbienen allein. Bienen ernähren sich nur von Pollen und Nektar – im Gegensatz zu Wespen. Neben Bienen bestäuben auch **Hummeln** (41 Arten, eigentlich Wildbienen), **Schwebfliegen** (Zweiflügler, die Bienen oder Wespen nachahmen), **Schmetterlinge** und manche **Käfer**. [[bfp 4]]
 
-### Warum Bienen wichtig sind [[bfp 10–11]]
-Rund 80 Prozent der Pflanzenarten, die uns Nahrung liefern, sind auf Bestäubung durch Insekten angewiesen. Etwa die Hälfte der heimischen Wildbienenarten ist bedroht – es fehlen Blühflächen, und Pflanzenschutzmittel setzen ihnen zu. Die Honigbiene gilt nach Schwein und Rind als drittwichtigstes Nutztier.
+### Warum Bienen wichtig sind [[bfp 11]]
+Rund 80 Prozent der Pflanzenarten, die uns Nahrung liefern, sind auf Bestäubung durch Insekten angewiesen. Etwa die Hälfte der heimischen Wildbienenarten ist bedroht – es fehlen Blühflächen, und Pflanzenschutzmittel setzen ihnen zu. Die Honigbiene gilt nach Schwein und Rind als drittwichtigstes Nutztier. [[bfp 10]]
 
 ### Pollen sammeln und Honig [[bfp 18–19]]
 Bienen saugen Nektar mit dem Rüssel; die Rüssellänge reicht von etwa 1 mm (Maskenbienen) bis 21 mm (Pelzbienen). Pollen tragen sie in Bürsten oder „Körbchen“ an den Beinen. Honigbienen geben den Nektar im Stock „von Rüssel zu Rüssel“ weiter und machen daraus Honig als Wintervorrat. Wildbienenweibchen legen in jede Brutzelle ein Pollenpaket mit einem Ei.
 
-### Wild und wichtig [[gaf 66–67]]
-Ohne Wildbienen geht nichts. Als Bestäuberinnen gehören sie zu den wichtigsten Arbeitskräften im Garten und in der Landwirtschaft. Allein in Deutschland gibt es mehr als 500 Arten, viele davon sind bedroht. Steckbriefe einzelner Wildbienen (Erdhummel, Gehörnte Mauerbiene, Graue Sandbiene, Hosenbiene, Blutbiene) stehen unter [Bienenfreundlich gärtnern](#/thema/schulgarten/bienenfreundlich).
+### Wild und wichtig
+Ohne Wildbienen geht nichts. Als Bestäuberinnen gehören sie zu den wichtigsten Arbeitskräften im Garten und in der Landwirtschaft. Allein in Deutschland gibt es mehr als 500 Arten, viele davon sind bedroht. Steckbriefe einzelner Wildbienen (Erdhummel, Gehörnte Mauerbiene, Graue Sandbiene, Hosenbiene, Blutbiene) stehen unter [Bienenfreundlich gärtnern](#/thema/schulgarten/bienenfreundlich). [[gaf 66]]
 
-**Und sie fliegt doch!** Eigentlich dürfte die Hummel gar nicht fliegen können. Viel zu dick, viel zu kleine Flügel, heißt es. Und trotzdem fliegt sie. Das Geheimnis liegt in der Art und Weise, wie die Hummel ihre Flügel bewegt. Sie macht das ähnlich wie Nachtfalter. Dabei schlägt die Hummel ihre Flügel schräg von hinten nach vorne. Dann werden die Flügel gedreht, sodass Ober- und Unterseite wechseln und dann geht die Bewegung wieder zurück. Und das Ganze 240-mal pro Sekunde! So entstehen die wichtigen Wirbel zum sicheren Abflug.
+**Und sie fliegt doch!** Eigentlich dürfte die Hummel gar nicht fliegen können. Viel zu dick, viel zu kleine Flügel, heißt es. Und trotzdem fliegt sie. Das Geheimnis liegt in der Art und Weise, wie die Hummel ihre Flügel bewegt. Sie macht das ähnlich wie Nachtfalter. Dabei schlägt die Hummel ihre Flügel schräg von hinten nach vorne. Dann werden die Flügel gedreht, sodass Ober- und Unterseite wechseln und dann geht die Bewegung wieder zurück. Und das Ganze 240-mal pro Sekunde! So entstehen die wichtigen Wirbel zum sicheren Abflug. [[gaf 67]]
 
-### Zauberhafte Falter [[gaf 74–75]]
-Mit den richtigen Pflanzen kommen Schmetterlinge von alleine in den Garten: Brennnesseln zum Beispiel. Rund die Hälfte der heimischen Falter haben sie als Raupen zum Fressen gern. Steckbriefe von Schwalbenschwanz, Tagpfauenauge, Kleinem Kohlweißling, Hauhechel-Bläuling, Kleinem Fuchs und Zitronenfalter stehen unter [Nützlinge und naturnaher Garten](#/thema/schulgarten/nuetzlinge).
+### Zauberhafte Falter [[gaf 75]]
+Mit den richtigen Pflanzen kommen Schmetterlinge von alleine in den Garten: Brennnesseln zum Beispiel. Rund die Hälfte der heimischen Falter haben sie als Raupen zum Fressen gern. Steckbriefe von Schwalbenschwanz, Tagpfauenauge, Kleinem Kohlweißling, Hauhechel-Bläuling, Kleinem Fuchs und Zitronenfalter stehen unter [Nützlinge und naturnaher Garten](#/thema/schulgarten/nuetzlinge). [[gaf 74]]
 
-### Die vielen Feinde der Blattlaus [[gaf 76–77]]
-Blattläuse sind wohl die häufigsten und lästigsten Pflanzenschädlinge überhaupt. In Europa kommen etwa 800 verschiedene Arten vor. Es gibt jedoch Hilfe: Ein einziger Marienkäfer vertilgt pro Tag durchschnittlich 50 Blattläuse. Auch die Larven der Florfliege haben Blattläuse zum Fressen gern. Genau genommen saugen sie die Läuse aus.
+### Die vielen Feinde der Blattlaus
+Blattläuse sind wohl die häufigsten und lästigsten Pflanzenschädlinge überhaupt. In Europa kommen etwa 800 verschiedene Arten vor. Es gibt jedoch Hilfe: Ein einziger Marienkäfer vertilgt pro Tag durchschnittlich 50 Blattläuse. Auch die Larven der Florfliege haben Blattläuse zum Fressen gern. Genau genommen saugen sie die Läuse aus. [[gaf 76–77]]
 
 ## Typische Fehler
 - Alle Bienen machen Honig (nur Honigbienen).

@@ -13,26 +13,26 @@ schlagworte: Muster, Zahlenfolge, Figurenfolge, Regel, fortsetzen, Plättchenmus
 ### Muster als Grundidee der Mathematik
 Mathematik wird oft als **„Wissenschaft von den Mustern“** bezeichnet. Kinder sollen Regelmäßigkeiten **erkennen, beschreiben, fortsetzen, begründen** und **selbst erfinden**. Das schult genaues Hinsehen und Begründen. In der Grundschule sind das **Farb- und Formenfolgen**, **Zahlenfolgen** und **Muster in Rechnungen**. [[ohne Beleg]]
 
-### Folgen mit Farben und Formen [[pkbmw 1–3]]
-Die PIKAS-Reihe „Wir erfinden Folgen mit Farben und Formen“ (Beginn der Klasse 1) führt über das Finden von Mustern in der Lebenswirklichkeit (Klassenraum, Schulhof, Schulweg, zu Hause …) sowie das Beschreiben und Entwickeln verschiedener Folgen zur Einsicht in den Aufbau und die Struktur von Folgen. In einer **Muster-Werkstatt** arbeiten die Kinder an Angeboten wie:
-- **Fädle die Perlenketten weiter:** Erkennen der Struktur von Folgen, Fortsetzen von Folgen, eigene Erfindungen
-- **Lege Muster aus verschiedenen Materialien. Dein Partner legt das Muster weiter.**
-- **Zeichne die Muster weiter:** Auswählen eines entsprechenden Schwierigkeitsniveaus, Erkennen der Struktur von Folgen
-- **Was ist hier falsch?** Erkennen der Struktur von Folgen, Überprüfung von Folgen, Markieren der Fehler
-- **Besondere Muster:** Kennenlernen figurierter Zahlen, Fortsetzen dieser besonderen Folgen
-- **Erfinde ein leichtes und ein schwieriges Muster:** selbstständige Bestimmung des Schwierigkeitsgrades bezüglich des Aufbaus und der Anzahl der Glieder einer Folge
+### Folgen mit Farben und Formen [[pkbmw 2]]
+Die PIKAS-Reihe „Wir erfinden Folgen mit Farben und Formen“ (Beginn der Klasse 1) führt über das Finden von Mustern in der Lebenswirklichkeit (Klassenraum, Schulhof, Schulweg, zu Hause …) sowie das Beschreiben und Entwickeln verschiedener Folgen zur Einsicht in den Aufbau und die Struktur von Folgen. In einer **Muster-Werkstatt** arbeiten die Kinder an Angeboten wie: [[pkbmw 1]]
+- **Fädle die Perlenketten weiter:** Erkennen der Struktur von Folgen, Fortsetzen von Folgen, eigene Erfindungen [[pkbmw 3]]
+- **Lege Muster aus verschiedenen Materialien. Dein Partner legt das Muster weiter.** [[pkbmw 3]]
+- **Zeichne die Muster weiter:** Auswählen eines entsprechenden Schwierigkeitsniveaus, Erkennen der Struktur von Folgen [[pkbmw 3]]
+- **Was ist hier falsch?** Erkennen der Struktur von Folgen, Überprüfung von Folgen, Markieren der Fehler [[pkbmw 3]]
+- **Besondere Muster:** Kennenlernen figurierter Zahlen, Fortsetzen dieser besonderen Folgen [[pkbmw 3]]
+- **Erfinde ein leichtes und ein schwieriges Muster:** selbstständige Bestimmung des Schwierigkeitsgrades bezüglich des Aufbaus und der Anzahl der Glieder einer Folge [[pkbmw 3]]
 
 Zum Abschluss erfindet jedes Kind eine eigene Folge für die **Knobelleine**; die anderen Kinder setzen diese Folgen fort. [[mat pkbmwsm:1]]
 
 ### Arten von Mustern
 Wiederholungsmuster (ABAB, AABAAB), Zahlenfolgen (2, 4, 6, 8 …; 1, 2, 4, 8 …; 1, 4, 9, 16 … Quadratzahlen), wachsende Muster und Figurenfolgen (Plättchentreppen, Streichholzfiguren, Dreieckszahlen), Muster in Rechnungen (1 + 9, 2 + 8 …; 11 · 11, 111 · 111), Muster in der Hundertertafel sowie Bandornamente und Parkette. [[ohne Beleg]]
 
-### Was ist ein Muster? [[pkedform 3–5, 8]]
-Im PIKAS-digi-Material „Formenmuster“ werden als Merkmale eines (mathematischen) Musters genannt: **Fortsetzbarkeit durch Wiederholung einer eindeutigen Anordnung (Sequenz)** und das Erkennen von Gesetzmäßigkeiten in Mustern; ggf. wird es von der umgangssprachlichen Verwendung des Begriffs abgegrenzt. Kinder sollen Gesetzmäßigkeiten in geometrischen Mustern erkennen, beschreiben und fortsetzen. Hilfreiche Fragen zu den Lernvoraussetzungen:
-- Inwieweit hat das Kind erfasst, dass Muster nicht beliebige Anordnungen von Farben und Formen sind, sondern dass in Mustern wiederholte Strukturen enthalten sind?
-- Inwieweit kann das Kind einzelne Sequenzen in Mustern erkennen?
-- Inwieweit kann das Kind erkannte Strukturen in Mustern fortsetzen?
-- Inwieweit ist das Kind in der Lage, einfache oder komplexe Muster selbst zu erstellen?
+### Was ist ein Muster? [[pkedform 3, 5, 8]]
+Im PIKAS-digi-Material „Formenmuster“ werden als Merkmale eines (mathematischen) Musters genannt: **Fortsetzbarkeit durch Wiederholung einer eindeutigen Anordnung (Sequenz)** und das Erkennen von Gesetzmäßigkeiten in Mustern; ggf. wird es von der umgangssprachlichen Verwendung des Begriffs abgegrenzt. Kinder sollen Gesetzmäßigkeiten in geometrischen Mustern erkennen, beschreiben und fortsetzen. Hilfreiche Fragen zu den Lernvoraussetzungen: [[pkedform 4]]
+- Inwieweit hat das Kind erfasst, dass Muster nicht beliebige Anordnungen von Farben und Formen sind, sondern dass in Mustern wiederholte Strukturen enthalten sind? [[pkedform 4]]
+- Inwieweit kann das Kind einzelne Sequenzen in Mustern erkennen? [[pkedform 4]]
+- Inwieweit kann das Kind erkannte Strukturen in Mustern fortsetzen? [[pkedform 4]]
+- Inwieweit ist das Kind in der Lage, einfache oder komplexe Muster selbst zu erstellen? [[pkedform 4]]
 
 Die immer wiederkehrende Sequenz lässt sich auch als Programm mit einer **Schleife** beschreiben (siehe [Algorithmen und erstes Programmieren](#/thema/mathe/programmieren)). [[mat pkedformkv:1]]
 
@@ -51,8 +51,8 @@ Muster eignen sich für **natürliche Differenzierung**: Alle Kinder können ein
 > Ein Muster ist erst verstanden, wenn man auch weit entfernte Glieder bestimmen kann.
 
 ## Typische Fehler
-### Aus PIKAS digi [[pkedform 4, 8]]
-- Muster werden als beliebige Anordnungen von Farben und Formen gesehen; die wiederkehrende Sequenz wird nicht erkannt.
+### Aus PIKAS digi [[pkedform 8]]
+- Muster werden als beliebige Anordnungen von Farben und Formen gesehen; die wiederkehrende Sequenz wird nicht erkannt. [[pkedform 4]]
 
 ### Weitere
 - Nur das nächste Glied wird betrachtet, die Regel nicht verallgemeinert. [[ohne Beleg]]

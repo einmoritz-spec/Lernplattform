@@ -10,8 +10,8 @@ buch: lkb 150–155, 176–183 | mat 4.2, 4.3, 4.4, 4.5, 4.6, 4.8, 4.9, 4.10, 4.
 schlagworte: Sinne, Sehen, Hören, Riechen, Schmecken, Tasten, Duftbeet, Duftpflanzen, Duftsäckchen, Duftmemory, Fühlpfad, Barfußpfad, Tastkasten, Fühlsäckchen, Naturgeräusche, NaturGalerie, Schatzsuche, Natur-Memory, Tarnfarben, Warnfarben, Tierspuren, Herbarium, Kunst, Garten-Kunst, Elfchen, Märchenpflanzen, Englisch, Pflanzennamen
 ---
 ## Sachinfo
-### Lernen mit allen Sinnen [[lkb 150–151]]
-„Nichts ist im Verstand, was nicht zuvor in den Sinnen war“ (John Locke). Mit den Sinnesorganen nehmen wir die Umwelt auf, im Gehirn entstehen daraus Begriffe und Vorstellungen. **Je mehr Sinne gleichzeitig aktiv sind, desto besser** wird eine Erfahrung verankert und behalten. In einer Welt voller Bilder und Geräusche kommen Tasten, Riechen und Schmecken oft zu kurz. Der Schulgarten bietet ganzheitliche Naturerfahrungen und Angebote für einzelne Sinne. Das Schulen der Sinne regt Kreativität und Fantasie an und steigert die Konzentration.
+### Lernen mit allen Sinnen [[lkb 151]]
+„Nichts ist im Verstand, was nicht zuvor in den Sinnen war“ (John Locke). Mit den Sinnesorganen nehmen wir die Umwelt auf, im Gehirn entstehen daraus Begriffe und Vorstellungen. **Je mehr Sinne gleichzeitig aktiv sind, desto besser** wird eine Erfahrung verankert und behalten. In einer Welt voller Bilder und Geräusche kommen Tasten, Riechen und Schmecken oft zu kurz. Der Schulgarten bietet ganzheitliche Naturerfahrungen und Angebote für einzelne Sinne. Das Schulen der Sinne regt Kreativität und Fantasie an und steigert die Konzentration. [[lkb 150]]
 
 ### Sehen [[lkb 151]]
 - Eine bunte Blumenwiese oder Rabatte lenkt den Blick auf **Vielfalt**. [[mat 4.2]] [[mat 4.4]]

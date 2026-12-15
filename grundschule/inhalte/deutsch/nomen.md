@@ -10,8 +10,8 @@ werkzeug: wortarten
 schlagworte: Nomen, Substantiv, Hauptwort, Namenwort, Artikel, Begleiter, Einzahl, Mehrzahl, Plural, Singular, Genus, Artikelprobe, zusammengesetzte Nomen, Fälle
 ---
 ## Sachinfo
-### Was Nomen sind [[gsg 8–9]]
-Wörter, die mit großem Anfangsbuchstaben geschrieben werden, sind **Nomen** (Substantive, Namenwörter). Mit Nomen bezeichnet man Lebewesen, Pflanzen und Gegenstände – diese heißen **Konkreta**, weil sie etwas Sichtbares, Hörbares oder Anfassbares benennen. Dazu gehören auch **Eigennamen** (*Max, Mannheim, Rhein*), **Sammelnamen** (*Insekten, Möbel, Obst*) und **Stoffnamen** (*Wasser, Salz, Wolle*). Nomen für etwas Nichtgegenständliches, das man fühlt, denkt oder sich nur vorstellt, heißen **Abstrakta**: *die Freude, das Glück, die Klugheit, die Wut, der Traum, die Musik*. Abstrakta sind für Kinder schwerer als Nomen zu erkennen, weil man sie nicht anfassen kann.
+### Was Nomen sind [[gsg 8]]
+Wörter, die mit großem Anfangsbuchstaben geschrieben werden, sind **Nomen** (Substantive, Namenwörter). Mit Nomen bezeichnet man Lebewesen, Pflanzen und Gegenstände – diese heißen **Konkreta**, weil sie etwas Sichtbares, Hörbares oder Anfassbares benennen. Dazu gehören auch **Eigennamen** (*Max, Mannheim, Rhein*), **Sammelnamen** (*Insekten, Möbel, Obst*) und **Stoffnamen** (*Wasser, Salz, Wolle*). Nomen für etwas Nichtgegenständliches, das man fühlt, denkt oder sich nur vorstellt, heißen **Abstrakta**: *die Freude, das Glück, die Klugheit, die Wut, der Traum, die Musik*. Abstrakta sind für Kinder schwerer als Nomen zu erkennen, weil man sie nicht anfassen kann. [[gsg 9]]
 
 ### Genus: das Geschlecht [[gsg 10–13]]
 Jedes Nomen hat ein **Genus**: männlich (*der Kater*), weiblich (*die Kiste*) oder sächlich (*das Bild*). Man erkennt es am **Artikel**. Bei Menschen und Tieren passt es oft zum **natürlichen Geschlecht** (*der Hahn – die Henne*); bei den meisten Nomen gibt es aber keine Regel – das **grammatische Geschlecht** lässt sich nicht biologisch erklären (*der Stift, die Mappe, das Heft*). Manche Endungen verraten es:
@@ -44,8 +44,8 @@ Im Satz steht ein Nomen in einem **Fall**; diese Veränderung heißt **Deklinati
 | 3. Fall (Dativ) | Wem? | Das gefällt *dem Affen* nicht. |
 | 4. Fall (Akkusativ) | Wen? Was? | Wir trösten *den Affen*. |
 
-### Artikel als Begleiter [[gsg 20–25]]
-Der **bestimmte Artikel** (*der, die, das*) steht, wenn man eine bestimmte Person oder Sache meint, der **unbestimmte** (*ein, eine, ein*), wenn man noch nichts Genaueres sagen kann: *Zu unserem Haus gehört ein Garten. Der Garten ist klein.* Die Verneinung ist *kein, keine, kein*. Der unbestimmte Artikel hat keinen Plural – stattdessen *manche, einige, viele, alle*. Zwischen Artikel und Nomen können andere Wörter stehen, oft Adjektive (*der erste Kuss*). Bei Eigennamen, Stoffnamen und Sammelnamen fällt der Artikel oft weg.
+### Artikel als Begleiter [[gsg 20, 22–25]]
+Der **bestimmte Artikel** (*der, die, das*) steht, wenn man eine bestimmte Person oder Sache meint, der **unbestimmte** (*ein, eine, ein*), wenn man noch nichts Genaueres sagen kann: *Zu unserem Haus gehört ein Garten. Der Garten ist klein.* Die Verneinung ist *kein, keine, kein*. Der unbestimmte Artikel hat keinen Plural – stattdessen *manche, einige, viele, alle*. Zwischen Artikel und Nomen können andere Wörter stehen, oft Adjektive (*der erste Kuss*). Bei Eigennamen, Stoffnamen und Sammelnamen fällt der Artikel oft weg. [[gsg 21]]
 
 ### Im Unterricht
 Kinder lernen Nomen **immer mit Artikel**. Für Kinder mit anderer Herkunftssprache ist der Artikel besonders schwer, weil es ihn in vielen Sprachen nicht oder anders gibt – Fehler sind hier Entwicklungsschritte. Farbige Artikelkarten und Sammelplakate helfen beim Merken. Im Arbeitsblatt-Editor sind Nomen **blau**, Artikel **hellblau** markiert. [[ohne Beleg]]

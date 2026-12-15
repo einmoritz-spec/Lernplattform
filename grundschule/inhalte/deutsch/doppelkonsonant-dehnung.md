@@ -9,21 +9,21 @@ buch: ssf 19, 26–27, 39, 42 | gwb 204, 207 | hgr 8–9, 11, 20, 48–49, 56–
 schlagworte: Doppelkonsonant, Schärfung, ck, tz, langer Vokal, kurzer Vokal, ie, Dehnungs-h, Doppelvokal, Silbe, silbentrennendes h, Merkwort, Silbenhäuschen
 ---
 ## Sachinfo
-### Ein oder zwei Konsonanten? [[ssf 19, 26]]
-Höre ich einen langen oder einen kurzen Vokal? *die Hüte oder die Hütte, die Miete oder die Mitte, der Ofen oder offen, das Kabel oder der Kasten*
+### Ein oder zwei Konsonanten?
+Höre ich einen langen oder einen kurzen Vokal? *die Hüte oder die Hütte, die Miete oder die Mitte, der Ofen oder offen, das Kabel oder der Kasten* [[ssf 19]]
 
-Der Vokal in einer betonten Silbe wird lang oder kurz gesprochen. Genau hinzuhören, hilft mir beim Schreiben. Denn nach einem kurz gesprochenen Vokal folgen mindestens zwei Konsonanten.
+Der Vokal in einer betonten Silbe wird lang oder kurz gesprochen. Genau hinzuhören, hilft mir beim Schreiben. Denn nach einem kurz gesprochenen Vokal folgen mindestens zwei Konsonanten. [[ssf 26]]
 
 Übungen dazu: [[mat ssf:3]]
 
-### Das orthografische Prinzip [[hgr 8–9]]
-Das orthografische Prinzip dient in erster Linie dazu, für Leserinnen und Leser die **Vokalqualität in betonten Silben** zu markieren. Die wichtigsten Erscheinungen:
-- Nach „kurzem“ Vokal stehen **zwei Konsonanten**, entweder zwei unterschiedliche (*Nest*) oder zwei gleiche (*Ball*). Die Doppelkonsonanten *kk* und *zz* werden im Deutschen als **ck** bzw. **tz** geschrieben (*Jacke, Katze*). Eine Doppelung entfällt bei den mehrgliedrigen Graphemen **sch, ch** und **pf** (*Tische, Dächer, Apfel*).
-- „Lange“ Vokale werden in der Regel **nicht markiert**. Ein sog. Dehnungs-h oder ein Doppelvokal kommt also nur selten vor. Der „lange“ Vokal /i:/ wird in der Regel als **ie** geschrieben.
-- Zwei Vokale in aufeinanderfolgenden Silben werden durch ein **silbentrennendes h** getrennt (*gehen, sehen*). Das ist systematisch – im Unterschied zum sog. Dehnungs-h (*fahren, Zahl*). Das silbentrennende h kann mit Hilfe der Grundform erschlossen werden (*geht* wegen *ge-hen*).
-- Nach langem Vokal und nach Diphthong wird das scharfe /s/ als **ß** geschrieben: *Straße, reißen* (→ [s, ss oder ß](#/thema/deutsch/s-laute)).
+### Das orthografische Prinzip [[hgr 8]]
+Das orthografische Prinzip dient in erster Linie dazu, für Leserinnen und Leser die **Vokalqualität in betonten Silben** zu markieren. Die wichtigsten Erscheinungen: [[hgr 9]]
+- Nach „kurzem“ Vokal stehen **zwei Konsonanten**, entweder zwei unterschiedliche (*Nest*) oder zwei gleiche (*Ball*). Die Doppelkonsonanten *kk* und *zz* werden im Deutschen als **ck** bzw. **tz** geschrieben (*Jacke, Katze*). Eine Doppelung entfällt bei den mehrgliedrigen Graphemen **sch, ch** und **pf** (*Tische, Dächer, Apfel*). [[hgr 9]]
+- „Lange“ Vokale werden in der Regel **nicht markiert**. Ein sog. Dehnungs-h oder ein Doppelvokal kommt also nur selten vor. Der „lange“ Vokal /i:/ wird in der Regel als **ie** geschrieben. [[hgr 9]]
+- Zwei Vokale in aufeinanderfolgenden Silben werden durch ein **silbentrennendes h** getrennt (*gehen, sehen*). Das ist systematisch – im Unterschied zum sog. Dehnungs-h (*fahren, Zahl*). Das silbentrennende h kann mit Hilfe der Grundform erschlossen werden (*geht* wegen *ge-hen*). [[hgr 9]]
+- Nach langem Vokal und nach Diphthong wird das scharfe /s/ als **ß** geschrieben: *Straße, reißen* (→ [s, ss oder ß](#/thema/deutsch/s-laute)). [[hgr 9]]
 
-Das sog. **Dehnungs-h** (*fährt, fah-ren*) wird in der Grundschule als Ausnahme bzw. **Merkwort** behandelt. Wichtig ist, von Anfang an zu thematisieren, dass wir nicht schreiben, wie wir sprechen; orthografische Markierungen sollten an geschriebenen Wörtern erforscht werden.
+Das sog. **Dehnungs-h** (*fährt, fah-ren*) wird in der Grundschule als Ausnahme bzw. **Merkwort** behandelt. Wichtig ist, von Anfang an zu thematisieren, dass wir nicht schreiben, wie wir sprechen; orthografische Markierungen sollten an geschriebenen Wörtern erforscht werden. [[hgr 9]]
 
 ### „Lang“ und „kurz“ – genauer betrachtet [[hgr 9, 56–57]]
 Sogenannte „lange“ und „kurze“ Vokale unterscheiden sich **nicht in der zeitlichen Länge** bei der Aussprache: Man kann auch sogenannte kurze Vokale langandauernd aussprechen (*Soooonne*). Dem Graphem *o* in *Sonne* und *Ofen* entsprechen vielmehr qualitativ ganz unterschiedliche Vokale. Kinder sollten deshalb nicht auf die zeitliche Länge der Vokale hingewiesen werden (z. B. mit Gummibändern), sondern auf die **Kiefer-/Mundöffnung**, die **Zungenlage** bzw. die **Anspannung der Lippen** (gespannt – ungespannt). Der Einfachheit halber werden die Begriffe „langer“ / „kurzer“ Vokal trotzdem benutzt.
@@ -32,13 +32,13 @@ Das Phänomen der Doppelkonsonanten wird auch mit der **Silbenstruktur** zweisil
 
 **Sprechsilben** (*Pu-ppe, we-tten*) kann man hören, besonders beim Rufen, Klatschen, Singen und Schwingen; für die Rechtschreibung sind sie nur beschränkt hilfreich. Das Sprechen von *Mut-ter, Pup-pe, Wet-ter* zum Erwerb der Doppelkonsonanz erfordert hingegen eine „künstliche“ Rechtschreibsprache (Pilotsprache) und kann leicht zu Fehlern führen (*Sal-lat*). **Schreibsilben** (*fah-ren, ge-hen, Pup-pe, Küs-te, We-cker*) dienen der Trennung am Zeilenende – man muss sie lernen.
 
-### Merkwörter: Dehnungs-h, Doppelvokal, ie-Ausnahmen [[ssf 39, 42]] [[gwb 204, 207]] [[hgr 11]]
-Fremdwörter, Funktionswörter und Ausnahmen werden als Merkwörter gelernt – in der Grundschule z. B. auch Wörter mit Dehnungs-h.
+### Merkwörter: Dehnungs-h, Doppelvokal, ie-Ausnahmen [[ssf 39, 42]]
+Fremdwörter, Funktionswörter und Ausnahmen werden als Merkwörter gelernt – in der Grundschule z. B. auch Wörter mit Dehnungs-h. [[hgr 11]]
 
-Wörter mit schwierigen Lauten musst du üben und auswendig lernen:
-- **Wörter mit doppeltem Vokal:** *der Aal, der Saal, das Haar, der See, die Beere, leer, das Boot, das Moos, der Zoo*
-- **Wörter mit Dehnungs-h:** *der Lohn, der Lehrer, die Uhr, fehlen, fahren, stöhnen, hohl, ihm*
-- **Wörter mit langem I/i statt ie:** *wir, dir, der Tiger, der Biber, der Igel, die Primel, das Kino* – „Den Tiger sprich mit langem i, jedoch mit ie schreib ihn nie.“
+Wörter mit schwierigen Lauten musst du üben und auswendig lernen: [[gwb 207]]
+- **Wörter mit doppeltem Vokal:** *der Aal, der Saal, das Haar, der See, die Beere, leer, das Boot, das Moos, der Zoo* [[gwb 207]]
+- **Wörter mit Dehnungs-h:** *der Lohn, der Lehrer, die Uhr, fehlen, fahren, stöhnen, hohl, ihm* [[gwb 207]]
+- **Wörter mit langem I/i statt ie:** *wir, dir, der Tiger, der Biber, der Igel, die Primel, das Kino* – „Den Tiger sprich mit langem i, jedoch mit ie schreib ihn nie.“ [[gwb 204, 207]]
 
 Übungen dazu: [[mat ssf:4]] [[mat ssf:5]]
 
@@ -56,9 +56,9 @@ Wörter mit schwierigen Lauten musst du üben und auswendig lernen:
 Die Regel folgt aus dem Prinzip oben: Nach *l, n, r* stehen schon zwei Konsonanten.
 
 ## Typische Fehler
-### Aus der Handreichung [[hgr 19, 57]]
-- *konte, betrift* – Verdopplung vergessen (Anschlussaufgabe zum Ableiten und zu Doppelkonsonanten möglich).
-- *Tirweld, ferabschidet, zimlich* – ie vergessen (Information, dass das gespannte „lange“ /i:/ meist als ie geschrieben wird).
+### Aus der Handreichung [[hgr 57]]
+- *konte, betrift* – Verdopplung vergessen (Anschlussaufgabe zum Ableiten und zu Doppelkonsonanten möglich). [[hgr 19]]
+- *Tirweld, ferabschidet, zimlich* – ie vergessen (Information, dass das gespannte „lange“ /i:/ meist als ie geschrieben wird). [[hgr 19]]
 - *Sal-lat* – Übergeneralisierung durch Silbensprechen mit „Pilotsprache“.
 
 ### Weitere

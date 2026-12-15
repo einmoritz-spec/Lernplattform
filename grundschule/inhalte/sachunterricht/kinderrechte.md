@@ -9,14 +9,14 @@ buch: mkr 2, 4–5, 8–11
 schlagworte: Kinderrechte, UN-Kinderrechtskonvention, Recht auf Bildung, Recht auf Spiel, Schutz vor Gewalt, Beteiligung, Gleichheit, Kinder weltweit, 20. November, UNICEF
 ---
 ## Sachinfo
-### Die UN-Kinderrechtskonvention [[mkr 2, 4]]
-Am **20. November 1989** wurde die Konvention über die Rechte des Kindes in der UN-Generalversammlung verabschiedet. In Deutschland ist sie am **5. April 1992** in Kraft getreten. Die KRK besteht aus **54 Artikeln**; die Rechte gelten weltweit für alle jungen Menschen von **0 bis 18 Jahren**. Für die Umsetzung ist in der Bundesregierung in erster Linie das Bundesfamilienministerium zuständig.
+### Die UN-Kinderrechtskonvention
+Am **20. November 1989** wurde die Konvention über die Rechte des Kindes in der UN-Generalversammlung verabschiedet. In Deutschland ist sie am **5. April 1992** in Kraft getreten. Die KRK besteht aus **54 Artikeln**; die Rechte gelten weltweit für alle jungen Menschen von **0 bis 18 Jahren**. Für die Umsetzung ist in der Bundesregierung in erster Linie das Bundesfamilienministerium zuständig. [[mkr 2]]
 
-Die zentrale Botschaft: **Kinder sind eigenständige Persönlichkeiten, die von Geburt an eigene Rechte haben.** Die Erwachsenen sind dafür verantwortlich, dass die Kinder ihre Rechte kennenlernen und leben können. Vier **Grundprinzipien** prägen die Konvention: **Gleichheit, Schutz, Förderung und Partizipation**.
+Die zentrale Botschaft: **Kinder sind eigenständige Persönlichkeiten, die von Geburt an eigene Rechte haben.** Die Erwachsenen sind dafür verantwortlich, dass die Kinder ihre Rechte kennenlernen und leben können. Vier **Grundprinzipien** prägen die Konvention: **Gleichheit, Schutz, Förderung und Partizipation**. [[mkr 2]]
 
 Die Broschüre (2012) nennt noch Somalia und die USA als Staaten ohne Ratifizierung. Somalia und Südsudan haben 2015 ratifiziert; heute haben alle UN-Mitgliedstaaten außer den **USA** die Konvention ratifiziert (196 Vertragsstaaten). [[ohne Beleg]]
 
-In der Grundschule sind die Kinderrechte als ausdrückliches Unterrichtsthema dem **Sachunterricht** zugeordnet; sie passen aber auch zu Deutsch, Religion, Ethik und Kunst. Wirklich wirksam werden sie erst, wenn sie selbstverständlicher Teil des Alltags sind und Kinder von klein auf in eine kindergerechte, demokratische Lebensform hineinwachsen.
+In der Grundschule sind die Kinderrechte als ausdrückliches Unterrichtsthema dem **Sachunterricht** zugeordnet; sie passen aber auch zu Deutsch, Religion, Ethik und Kunst. Wirklich wirksam werden sie erst, wenn sie selbstverständlicher Teil des Alltags sind und Kinder von klein auf in eine kindergerechte, demokratische Lebensform hineinwachsen. [[mkr 4]]
 
 ### Kinderrechte – kurz gefasst [[mkr 2]]
 - **R1** Alle Kinder haben die gleichen Rechte. Kein Kind darf benachteiligt werden.
@@ -67,16 +67,16 @@ Am **20. November** ist der Tag der Kinderrechte.
 - ★★★ Was kann eure Klasse für Kinderrechte tun? => z. B. Spendenlauf, Plakataktion, Klassenrat
 
 ## Unterrichtsideen
-### Aus der Handreichung [[mkr 5, 8–11]]
-- **Kinderrechte im Märchen (alle R):** „Hänsel und Gretel“ lesen. Wie geht es den beiden Kindern? Wie würde es ihnen heute ergehen, wenn die Eltern arm wären? Die Kinder schreiben das Märchen auf heutige Verhältnisse um: Welche Kinderrechte könnten Hänsel und Gretel helfen?
-- **Elfchen schreiben:** Gedicht aus 11 Wörtern auf fünf Zeilen (1–2–3–4–1), in dem „Kind/er“ und „Recht/e“ vorkommen.
-- **Wir haben die Wahl (R1, 5, 6, 7):** Klassensprecherwahl als demokratische Wahl – Aufgaben klären, Wahlprogramm und Wahlwerbung, Wahlkarte für alle, Wahlausschuss, geheime Wahl. Mitbestimmen auch im **Klassenrat**.
-- **Oma, Opa, wie war das früher in eurer Schulzeit? (R4, 5, 7, 8):** Zeitzeugen-Interview mit Fragenkatalog. Welche Rechte haben Kinder heute, die ihre Großeltern nicht hatten?
-- **Alle sind Familie (R3, 6, 7, 9):** verschiedene Familienmodelle kennenlernen – mit den Familienerfahrungen der Kinder sensibel umgehen, niemand wird zum Erzählen gedrängt.
-- **Kinder unserer Erde (alle R):** ein Land über ein Kind erarbeiten; das Thema in armen Ländern nicht auf Hunger und Elend reduzieren.
-- **Kinderstadtplan (R4, 5, 6):** Spielplätze, Bolz- und Sportplätze, Schulwege in einen eigenen Plan der Wohngemeinde eintragen. Wie kinderfreundlich ist die Gemeinde?
-- **Mein Körper gehört mir (R7, 8):** Körperteile kennen und benennen; auf einem Körperumriss rot markieren, wo man nicht berührt werden will, grün, wo es in Ordnung ist. Hat ein Kind das Recht, Erwachsenen gegenüber „Nein“ zu sagen?
-- **Kinderrechte im Jahreslauf (alle R):** Kärtchen mit Kinderrechten ziehen und zeichnerisch darstellen; daraus einen „Wochenkalender der Kinderrechte“ zusammenstellen.
+### Aus der Handreichung
+- **Kinderrechte im Märchen (alle R):** „Hänsel und Gretel“ lesen. Wie geht es den beiden Kindern? Wie würde es ihnen heute ergehen, wenn die Eltern arm wären? Die Kinder schreiben das Märchen auf heutige Verhältnisse um: Welche Kinderrechte könnten Hänsel und Gretel helfen? [[mkr 5]]
+- **Elfchen schreiben:** Gedicht aus 11 Wörtern auf fünf Zeilen (1–2–3–4–1), in dem „Kind/er“ und „Recht/e“ vorkommen. [[mkr 5]]
+- **Wir haben die Wahl (R1, 5, 6, 7):** Klassensprecherwahl als demokratische Wahl – Aufgaben klären, Wahlprogramm und Wahlwerbung, Wahlkarte für alle, Wahlausschuss, geheime Wahl. Mitbestimmen auch im **Klassenrat**. [[mkr 9]]
+- **Oma, Opa, wie war das früher in eurer Schulzeit? (R4, 5, 7, 8):** Zeitzeugen-Interview mit Fragenkatalog. Welche Rechte haben Kinder heute, die ihre Großeltern nicht hatten? [[mkr 9]]
+- **Alle sind Familie (R3, 6, 7, 9):** verschiedene Familienmodelle kennenlernen – mit den Familienerfahrungen der Kinder sensibel umgehen, niemand wird zum Erzählen gedrängt. [[mkr 9]]
+- **Kinder unserer Erde (alle R):** ein Land über ein Kind erarbeiten; das Thema in armen Ländern nicht auf Hunger und Elend reduzieren. [[mkr 10]]
+- **Kinderstadtplan (R4, 5, 6):** Spielplätze, Bolz- und Sportplätze, Schulwege in einen eigenen Plan der Wohngemeinde eintragen. Wie kinderfreundlich ist die Gemeinde? [[mkr 10]]
+- **Mein Körper gehört mir (R7, 8):** Körperteile kennen und benennen; auf einem Körperumriss rot markieren, wo man nicht berührt werden will, grün, wo es in Ordnung ist. Hat ein Kind das Recht, Erwachsenen gegenüber „Nein“ zu sagen? [[mkr 8]]
+- **Kinderrechte im Jahreslauf (alle R):** Kärtchen mit Kinderrechten ziehen und zeichnerisch darstellen; daraus einen „Wochenkalender der Kinderrechte“ zusammenstellen. [[mkr 11]]
 
 ### Weitere Ideen
 - **Kinderrechte-Ausstellung** zum 20. November. [[ohne Beleg]]

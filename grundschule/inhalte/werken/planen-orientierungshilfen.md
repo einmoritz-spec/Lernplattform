@@ -50,8 +50,8 @@ Die Unterrichtssequenzen der Handreichung zeigen, wie das Planen wächst:
 | 10 | Oberflächenbehandlung | Wasserlöslicher Lack, Pinsel, Unterlage |
 | 11 | Endkontrolle durch Funktionsprobe | Wasserschlauch, Wanne |
 
-### Bildhalter aus Acrylglas [[swk 33, 41]]
-**Stückliste:** Nr. 1 – Anzahl 1 – Acrylglas – Acrylglasstreifen – 40 x 140 x 3
+### Bildhalter aus Acrylglas [[swk 41]]
+**Stückliste:** Nr. 1 – Anzahl 1 – Acrylglas – Acrylglasstreifen – 40 x 140 x 3 [[swk 33]]
 
 | Nr. | Arbeitsschritt | Arbeitsmittel |
 |---|---|---|
@@ -61,9 +61,9 @@ Die Unterrichtssequenzen der Handreichung zeigen, wie das Planen wächst:
 | 4 | durch Schleifen entgraten | Schleifpapier |
 | 5 | Biegelinie messen und anreißen | Stahlmaßstab, Anschlagwinkel, Stift |
 | 6 | Bildhalterung biegen | Warmverformungsgerät |
-| 7 | Biegen des Fußes; Biegewinkel < 90° | Warmverformungsgerät |
+| 7 | Biegen des Fußes; Biegewinkel < 90° | Warmverformungsgerät [[swk 33]] |
 
-Zum Biegen: Biegelinie auf den Heizdraht legen – ca. 5 min; bis zum Erkalten halten (Biegelinie/Anriss auf der Außenseite). Das Warmverformungsgerät dient der linearen Erhitzung von Kunststoff bis 3 mm als Vorbereitung für das Biegen.
+Zum Biegen: Biegelinie auf den Heizdraht legen – ca. 5 min; bis zum Erkalten halten (Biegelinie/Anriss auf der Außenseite). Das Warmverformungsgerät dient der linearen Erhitzung von Kunststoff bis 3 mm als Vorbereitung für das Biegen. [[swk 33]]
 
 ### Warum planen?
 Bevor ein Werkstück entsteht, klären die Kinder: **Was soll es können?** (Verwendungszweck) – **Welches Material passt?** – **Welche Schritte in welcher Reihenfolge?** – **Welche Werkzeuge und Hilfsmittel?** Wer plant, verschwendet weniger Material und kann seine Arbeit selbst kontrollieren. In der Schuleingangsphase ordnen die Kinder vorgegebene Schritte mit Hilfe, bis Klasse 4 planen sie den Ablauf weitgehend selbstständig. [[ohne Beleg]]
@@ -114,9 +114,9 @@ Bevor du baust, schaust du dir das **fertige Werkstück** und die **Schritte** a
 - ★★★ Schreibe einen Arbeitsablaufplan für eine Faltschachtel aus Karton. => z. B. 1. anreißen (Bleistift, Stahlmaßstab), 2. falzen (Falzbein), 3. schneiden (Schere), 4. falten, 5. kleben (Klebstoff)
 
 ## Unterrichtsideen
-### Aus der Handreichung [[swk 7, 30–32]]
-- **Planen mit Bildsymbolen** (Klasse 1/2): Planen der Arbeitsschritte mit passenden Bildsymbolen, Visualisieren der Handlungsschritte.
-- **Labyrinth** (Klasse 4): Stückliste mit Grundplatte, zwei Zwischenplatten und Deckplatte (je 100 x 100), 8 Holzleisten (Außenkanten), 10 Labyrinthwände aus Polystyrolschaumstoff und 2 Fangkörben aus textilem Werkstoff (20 x 20); Arbeitsablaufplan mit 19 Schritten von „Material prüfen“ bis „Fangkörbe an beide Ausgänge fügen“; technische Skizzen von Grund-, Zwischen- und Deckplatte. Die Lernenden entscheiden entsprechend ihrer Fertigkeiten und Fähigkeiten selbst über die Auswahl der Werkstoffe und den Umfang ihres Werkstücks in Bezug auf die Höhe des Labyrinths, die Anzahl der Ebenen, die Anzahl und Gestaltung der Labyrinthgänge und die Art und Weise der Beschichtung.
+### Aus der Handreichung [[swk 31–32]]
+- **Planen mit Bildsymbolen** (Klasse 1/2): Planen der Arbeitsschritte mit passenden Bildsymbolen, Visualisieren der Handlungsschritte. [[swk 7]]
+- **Labyrinth** (Klasse 4): Stückliste mit Grundplatte, zwei Zwischenplatten und Deckplatte (je 100 x 100), 8 Holzleisten (Außenkanten), 10 Labyrinthwände aus Polystyrolschaumstoff und 2 Fangkörben aus textilem Werkstoff (20 x 20); Arbeitsablaufplan mit 19 Schritten von „Material prüfen“ bis „Fangkörbe an beide Ausgänge fügen“; technische Skizzen von Grund-, Zwischen- und Deckplatte. Die Lernenden entscheiden entsprechend ihrer Fertigkeiten und Fähigkeiten selbst über die Auswahl der Werkstoffe und den Umfang ihres Werkstücks in Bezug auf die Höhe des Labyrinths, die Anzahl der Ebenen, die Anzahl und Gestaltung der Labyrinthgänge und die Art und Weise der Beschichtung. [[swk 30]]
 
 ### Weitere Ideen
 - **Methodische Reihe selbst erstellen:** Kinder fotografieren ihre Zwischenstände und legen eine digitale Reihe an (MB). [[ohne Beleg]]

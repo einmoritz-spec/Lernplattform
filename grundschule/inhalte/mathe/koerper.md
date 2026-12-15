@@ -20,8 +20,8 @@ Das Kind ist in der Lage, ...
 - Beziehungen zwischen Körpern zu erklären (z. B. **Jeder Würfel ist ein Quader**).
 - Körper mit Hilfe von Einheitswürfeln auszumessen und Körpervolumina mit Rückgriff auf Einheitswürfel zu vergleichen.
 
-### Der Würfel [[pkcwgws 2]] [[pkcwg1 2]]
-Der Würfel hat **6 Flächen**. Sie haben die Form eines **Quadrates**. Der Würfel hat **8 Ecken**. Der Würfel hat **12 Kanten**.
+### Der Würfel [[pkcwg1 2]]
+Der Würfel hat **6 Flächen**. Sie haben die Form eines **Quadrates**. Der Würfel hat **8 Ecken**. Der Würfel hat **12 Kanten**. [[pkcwgws 2]]
 
 Kinder erarbeiten diese Eigenschaften handelnd: Sie tasten mit geschlossenen Augen einen Holzwürfel ab, gestalten ihn mit Knete nach und besprechen, welche Eigenschaften alle Körper gemeinsam haben sollten; die dabei verwendeten Begriffe **Ecke, Fläche, Kante** kommen in den Wortspeicher. Beim Bau eines **Kantenmodells** aus Papier zählen sie die benötigten Kanten und Flächen selbst ab. [[mat pkcwgws:1]]
 

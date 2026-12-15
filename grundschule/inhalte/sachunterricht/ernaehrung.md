@@ -30,8 +30,8 @@ Das sind Orientierungswerte: War ein Tag nicht optimal, lässt sich das im Lauf 
 ### Was der Körper braucht
 Ausgewogene Ernährung liefert dem Körper **Energie** (Kohlenhydrate, Fette), **Baustoffe** (Eiweiß), **Schutzstoffe** (Vitamine, Mineralstoffe), **Ballaststoffe** und **Wasser**. Die DGE zeigt das außerdem im **Ernährungskreis**. [[ohne Beleg]]
 
-### Frühstück und Pausenbrot [[mfj 14–15]] [[mes 4–5]]
-Ein **Pyramidenfrühstück** besteht aus vier Bausteinen: **Brot oder ungesüßte Frühstücksflocken** (am besten Vollkorn), **Milch oder ein Milchprodukt**, **Gemüse oder Obst der Saison** und ein **Getränk** (zum Beispiel Wasser oder ungesüßter Früchtetee). Manche Kinder frühstücken ausgiebig zu Hause, andere bekommen erst in der Schule Appetit – für beide gilt: **zweimal frühstücken**, ein kleines und ein größeres Frühstück ergänzen sich. Zu einem echten **Fitmacher-Pausenbrot** gehören Vollkornbrot und buntes Gemüse oder Obst – nichts Süßes und keine verpackten Fertigprodukte; das ist gut für dich und die Umwelt. Süße Frühstücksflakes, Schokohörnchen und fertige Milchmischgetränke zählen zu den Süßigkeiten in der Pyramidenspitze. Mehr: [Milch und Milchprodukte](#/thema/sachunterricht/milch), [Getreide und Brot](#/thema/sachunterricht/getreide-brot).
+### Frühstück und Pausenbrot [[mfj 14]] [[mes 4–5]]
+Ein **Pyramidenfrühstück** besteht aus vier Bausteinen: **Brot oder ungesüßte Frühstücksflocken** (am besten Vollkorn), **Milch oder ein Milchprodukt**, **Gemüse oder Obst der Saison** und ein **Getränk** (zum Beispiel Wasser oder ungesüßter Früchtetee). Manche Kinder frühstücken ausgiebig zu Hause, andere bekommen erst in der Schule Appetit – für beide gilt: **zweimal frühstücken**, ein kleines und ein größeres Frühstück ergänzen sich. Zu einem echten **Fitmacher-Pausenbrot** gehören Vollkornbrot und buntes Gemüse oder Obst – nichts Süßes und keine verpackten Fertigprodukte; das ist gut für dich und die Umwelt. Süße Frühstücksflakes, Schokohörnchen und fertige Milchmischgetränke zählen zu den Süßigkeiten in der Pyramidenspitze. Mehr: [Milch und Milchprodukte](#/thema/sachunterricht/milch), [Getreide und Brot](#/thema/sachunterricht/getreide-brot). [[mfj 15]]
 
 ### Trinken [[sas 10–11]]
 Sechs Getränkebausteine am Tag, am besten Wasser und ungesüßte Tees – Details im Thema [Trinken – clevere Durstlöscher](#/thema/sachunterricht/trinken).
@@ -45,40 +45,40 @@ Klimafreundlich essen heißt: reichlich Gemüse, Obst und Getreideprodukte, Gem�
 ### Lebensmittelkennzeichnung
 Zutatenlisten, Nährwerttabelle, Bio-Siegel, Haltungsform-Kennzeichnung, Nutri-Score. Kinder lernen, einfache Angaben zu lesen. **Allergene** müssen gekennzeichnet sein. [[ohne Beleg]]
 
-### Frühstück aus aller Welt [[lef 6–7]]
-Das Frühstück ist für unseren Körper wie Energie für eine leere Batterie. Jedes Land hat dafür seine eigenen Speisen. In Deutschland ist das Brot eine typische Stärkung für den Tag.
+### Frühstück aus aller Welt
+Das Frühstück ist für unseren Körper wie Energie für eine leere Batterie. Jedes Land hat dafür seine eigenen Speisen. In Deutschland ist das Brot eine typische Stärkung für den Tag. [[lef 6]]
 - **Japan:** Fisch, Misosuppe, Reis, Gerstentee
 - **Nordamerika:** Pfannkuchen, Ahornsirup, Orangensaft
 - **Großbritannien:** Spiegelei, Bohnen, Speck, Toast, Tee
 - **Türkei:** Feta, Oliven, Sesamring, Tomate, Gurke, Tee
-- **Vietnam:** Nudelsuppe, zum Beispiel mit Tofu, kein Getränk
+- **Vietnam:** Nudelsuppe, zum Beispiel mit Tofu, kein Getränk [[lef 7]]
 
 ### Schmecken [[lef 7]]
 Die Zunge kann grundsätzlich auf ihrer ganzen Fläche alle Geschmacksrichtungen wahrnehmen, allerdings mehr oder weniger intensiv. Derzeit wird auch diskutiert bzw. erforscht, ob „Fett“ eine Geschmacksrichtung ist. Kleinkinder verweigern oft Lebensmittel oder Speisen, die leicht bitter oder sauer sind. Dies liegt unter anderem daran, dass sie deutlich mehr Geschmacksknospen haben als Erwachsene und somit Geschmäcker intensiver wahrnehmen. Wenn Kinder älter werden, nehmen die Geschmacksknospen ab. Viele trauen sich dann, Neues zu probieren, so verändert sich unser Geschmack.
 
-### Woher kommen die Gewürze? [[lef 26–27]]
-Sie geben unseren Speisen und Getränken erst die richtige Würze, das besagt schon ihr Name: Gewürze. Die meisten kamen aus fernen Ländern nach Deutschland. Wo einige Gewürze vermutlich ursprünglich herstammen:
+### Woher kommen die Gewürze?
+Sie geben unseren Speisen und Getränken erst die richtige Würze, das besagt schon ihr Name: Gewürze. Die meisten kamen aus fernen Ländern nach Deutschland. Wo einige Gewürze vermutlich ursprünglich herstammen: [[lef 26]]
 - **Vanille:** tropisches Mittelamerika
 - **Chili:** Mexiko oder Südamerika
 - **Basilikum:** Indien oder Ägypten
 - **Pfeffer:** Asien (Regenwälder)
-- **Zimt:** tropische Gegenden Chinas, Sri Lanka, Malaiischer Archipel
+- **Zimt:** tropische Gegenden Chinas, Sri Lanka, Malaiischer Archipel [[lef 27]]
 - **Knoblauch:** Asien
 - **Petersilie:** östlicher Mittelmeerraum
 
-### Was steckt in Getränken? [[lef 39–41]]
-In Getränken sind Früchte zum Beispiel als Fruchtmark enthalten. Das ist eine Art Fruchtpüree. So viel Fruchtanteil ist mindestens in: Limonade 0 %, Fruchtsaftgetränk 6 %, Fruchtnektar 25 %, Fruchtsaft 100 %.
+### Was steckt in Getränken?
+In Getränken sind Früchte zum Beispiel als Fruchtmark enthalten. Das ist eine Art Fruchtpüree. So viel Fruchtanteil ist mindestens in: Limonade 0 %, Fruchtsaftgetränk 6 %, Fruchtnektar 25 %, Fruchtsaft 100 %. [[lef 40]]
 
 Die Werte für Fruchtsaftgetränk und Fruchtnektar sind jeweils der niedrigste Mindestanteil; er hängt von der Frucht ab. Ein Fruchtsaftgetränk aus Zitrusfrüchten enthält mindestens 6 %, aus anderen Früchten mindestens 10 %, aus Kernobst (Äpfel, Birnen) oder Trauben mindestens 30 % (Leitsätze für Erfrischungsgetränke). Bei Fruchtnektar liegt der Mindestanteil je nach Frucht zwischen 25 und 50 %, bei Apfel und Birne bei 50 %. [[ohne Beleg]]
 
-Übrigens: Wenn „100 Prozent Frucht“ auf der Packung steht, ist auch nur der Saft von Früchten enthalten. Allerdings ist der Saft deshalb nicht zuckerfrei. Es wurde dann zwar kein Zucker zugesetzt, aber der natürliche (Frucht-)Zuckergehalt des Obstes kann ebenfalls hoch sein. Also in Maßen genießen! Am besten mischt man den Saft mit Wasser zur Schorle. Wenn Kinder und Jugendliche regelmäßig zu viel Koffein trinken, können sie Konzentrationsschwierigkeiten und Schlafprobleme bekommen.
+Übrigens: Wenn „100 Prozent Frucht“ auf der Packung steht, ist auch nur der Saft von Früchten enthalten. Allerdings ist der Saft deshalb nicht zuckerfrei. Es wurde dann zwar kein Zucker zugesetzt, aber der natürliche (Frucht-)Zuckergehalt des Obstes kann ebenfalls hoch sein. Also in Maßen genießen! Am besten mischt man den Saft mit Wasser zur Schorle. Wenn Kinder und Jugendliche regelmäßig zu viel Koffein trinken, können sie Konzentrationsschwierigkeiten und Schlafprobleme bekommen. [[lef 39]]
 
-In Milchschokolade steckt nicht die flüssige Milch, die wir trinken, sondern ein Pulver, das aus Milch gemacht wird. Die Fibel zeigt für eine Tafel (100 g): 14 g Milchpulver (entspricht 0,2 l Milch), 25 g Kakaotrockenmasse, 25 g Fette aus Teilen der Kakaobohne und Milch und 12 Zuckerwürfel (je 3 g).
+In Milchschokolade steckt nicht die flüssige Milch, die wir trinken, sondern ein Pulver, das aus Milch gemacht wird. Die Fibel zeigt für eine Tafel (100 g): 14 g Milchpulver (entspricht 0,2 l Milch), 25 g Kakaotrockenmasse, 25 g Fette aus Teilen der Kakaobohne und Milch und 12 Zuckerwürfel (je 3 g). [[lef 41]]
 
-### Salz und Knabbereien [[lef 62–63]]
-Aus Meeren und in Bergwerken gewinnen wir Salz. Pro Tag sollten wir nicht mehr als einen gestrichenen Teelöffel (6 g) davon essen. Das kommt schnell zusammen. Salz steckt in vielen verarbeiteten Lebensmitteln wie Brot, Fleisch und Käse.
+### Salz und Knabbereien
+Aus Meeren und in Bergwerken gewinnen wir Salz. Pro Tag sollten wir nicht mehr als einen gestrichenen Teelöffel (6 g) davon essen. Das kommt schnell zusammen. Salz steckt in vielen verarbeiteten Lebensmitteln wie Brot, Fleisch und Käse. [[lef 62]]
 
-Umgeben von Wasser verdursten Schiffbrüchige auf dem Ozean. Denn Salzwasser können Menschen nicht trinken. Möwen hingegen stillen ihren Durst mit Meerwasser. Die Natur hat ihnen eine innere Entsalzungsanlage gegeben, die Salzdrüsen. Zu viel Salz ist also ungesund für Menschen. Wenn wir sehr salzig essen, bekommen wir großen Durst.
+Umgeben von Wasser verdursten Schiffbrüchige auf dem Ozean. Denn Salzwasser können Menschen nicht trinken. Möwen hingegen stillen ihren Durst mit Meerwasser. Die Natur hat ihnen eine innere Entsalzungsanlage gegeben, die Salzdrüsen. Zu viel Salz ist also ungesund für Menschen. Wenn wir sehr salzig essen, bekommen wir großen Durst. [[lef 63]]
 
 ### Haltbar und sicher [[lef 45, 47, 49]]
 Ob man ein hart gekochtes Ei noch essen kann, zeigt der Sinnestest: Was gut aussieht, riecht und schmeckt, ist meist noch gut. Das gilt auch für andere Lebensmittel. Sogar wenn „mindestens haltbar bis“ mit einem Datum auf der Packung steht und dieses Datum überschritten ist. Nur wenn „verbrauchen bis“ draufsteht – meistens bei rohem Fleisch oder Fisch –, sollte man es nach dem Datum wegwerfen. Wer es isst, kann krank werden.
@@ -89,14 +89,14 @@ Auf der Packung steht genau „zu verbrauchen bis“ (Verbrauchsdatum). [[ohne B
 
 Mehr dazu, warum Lebensmittel im Müll landen und wie man sie lagert: [Lebensmittel wertschätzen](#/thema/sachunterricht/lebensmittel-wertschaetzen).
 
-### Pflanzenbetont essen [[lef 51, 55, 57]]
-Wie schaffen wir es, die Erde und auch die vielen Menschen auf ihr gesund zu halten? Ein Weg ist vor allem eine nachhaltige und gesunde Ernährungsweise. Also mehr Pflanzen und weniger tierische Produkte essen, vor allem aus der Region und passend zur Jahreszeit.
+### Pflanzenbetont essen
+Wie schaffen wir es, die Erde und auch die vielen Menschen auf ihr gesund zu halten? Ein Weg ist vor allem eine nachhaltige und gesunde Ernährungsweise. Also mehr Pflanzen und weniger tierische Produkte essen, vor allem aus der Region und passend zur Jahreszeit. [[lef 55]]
 
-Für eine pflanzenbetonte ausgewogene Ernährung, bei der nur wenig oder gar keine tierischen Produkte verzehrt werden, eignen sich vor allem unverarbeitete oder wenig verarbeitete pflanzliche Proteinquellen. Dazu gehören Hülsenfrüchte wie Bohnen. Ebenso Getreidearten wie Dinkel, Hafer und Hirse. Auch Nüsse – Walnüsse, Haselnüsse, Mandeln und Cashews – und Saaten wie Kürbiskerne, Leinsamen oder Sonnenblumenkerne zählen hierzu. Darüber hinaus liefern uns auch Pilze, Kartoffeln und Gemüsesorten wie Spinat, Rosenkohl oder Brokkoli Eiweiß.
+Für eine pflanzenbetonte ausgewogene Ernährung, bei der nur wenig oder gar keine tierischen Produkte verzehrt werden, eignen sich vor allem unverarbeitete oder wenig verarbeitete pflanzliche Proteinquellen. Dazu gehören Hülsenfrüchte wie Bohnen. Ebenso Getreidearten wie Dinkel, Hafer und Hirse. Auch Nüsse – Walnüsse, Haselnüsse, Mandeln und Cashews – und Saaten wie Kürbiskerne, Leinsamen oder Sonnenblumenkerne zählen hierzu. Darüber hinaus liefern uns auch Pilze, Kartoffeln und Gemüsesorten wie Spinat, Rosenkohl oder Brokkoli Eiweiß. [[lef 55]]
 
-Vegetarische und vegane Ersatzprodukte wie Veggie-Burger und -Würste, Aufschnitt oder Pflanzendrinks werden oft auch alternative Proteinquellen genannt, weil sie ein tierisches Produkt ersetzen wollen. Aber wie bei anderen stark verarbeiteten Fertigprodukten auch, ist die Nährstoffzusammensetzung nicht immer optimal. Wichtig ist daher ein Blick auf die Nährwertangaben, damit diese wichtigen Nährstoffe nicht zu kurz kommen und man zudem nicht zu viel Energie (Kalorien), Zucker, Fette und Salz zu sich nimmt.
+Vegetarische und vegane Ersatzprodukte wie Veggie-Burger und -Würste, Aufschnitt oder Pflanzendrinks werden oft auch alternative Proteinquellen genannt, weil sie ein tierisches Produkt ersetzen wollen. Aber wie bei anderen stark verarbeiteten Fertigprodukten auch, ist die Nährstoffzusammensetzung nicht immer optimal. Wichtig ist daher ein Blick auf die Nährwertangaben, damit diese wichtigen Nährstoffe nicht zu kurz kommen und man zudem nicht zu viel Energie (Kalorien), Zucker, Fette und Salz zu sich nimmt. [[lef 57]]
 
-Heute weiß die Forschung jedoch: Fit bleibt man durch eine ausgewogene Ernährung mit überwiegend pflanzlichen Produkten: einer Mischung aus viel frischem Gemüse sowie Obst, Hülsenfrüchten, Vollkorngetreide und Milchprodukten.
+Heute weiß die Forschung jedoch: Fit bleibt man durch eine ausgewogene Ernährung mit überwiegend pflanzlichen Produkten: einer Mischung aus viel frischem Gemüse sowie Obst, Hülsenfrüchten, Vollkorngetreide und Milchprodukten. [[lef 51]]
 
 ### Zucker [[lef 59]]
 Die Lust auf Süßes ist uns angeboren. Denn Süßes ist in der Natur nur selten giftig, mitunter auch gesund und meistens energiereich – bestes Beispiel ist die Muttermilch. Zucker gibt uns viel Energie. Allerdings kann zu viel Zucker krank machen und zu schlechten Zähnen führen. Besonders bei süßen Getränken kann man leicht zu viel Zucker aufnehmen, weil sie kaum satt machen. Zum Glück kann man über die Nährwerttabelle herausfinden, wie viel Zucker ein Lebensmittel enthält.

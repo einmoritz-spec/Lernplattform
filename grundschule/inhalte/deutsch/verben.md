@@ -10,8 +10,8 @@ werkzeug: wortarten
 schlagworte: Verb, Tunwort, Zeitwort, Grundform, Infinitiv, Personalform, Präsens, Präteritum, Perfekt, Futur, Zeitformprobe, starke Verben
 ---
 ## Sachinfo
-### Was Verben sind [[gsg 34–35]]
-Mit **Verben** (Tunwörter, Zeitwörter) drückt man aus, was jemand **tut** (*graben, pflanzen*), was **geschieht** (*regnen, wachsen*) oder in welchem **Zustand** sich jemand oder etwas befindet (*schlafen, liegen*). Im Wörterbuch stehen Verben in der **Grundform** (Infinitiv): *lachen, sitzen*. Verben bestehen aus mindestens zwei Teilen, dem **Wortstamm** und einer **Endung**: *sing-en, bastel-n*.
+### Was Verben sind [[gsg 34]]
+Mit **Verben** (Tunwörter, Zeitwörter) drückt man aus, was jemand **tut** (*graben, pflanzen*), was **geschieht** (*regnen, wachsen*) oder in welchem **Zustand** sich jemand oder etwas befindet (*schlafen, liegen*). Im Wörterbuch stehen Verben in der **Grundform** (Infinitiv): *lachen, sitzen*. Verben bestehen aus mindestens zwei Teilen, dem **Wortstamm** und einer **Endung**: *sing-en, bastel-n*. [[gsg 35]]
 
 ### Konjugation: Personalformen [[gsg 35–39]]
 Im Satz verändert das Verb seine Form, je nachdem **wer** etwas tut und **wann** etwas geschieht (**Konjugation**). **Regelmäßige** (schwache) Verben verändern sich wenig (*suchen – er suchte*), **unregelmäßige** (starke) stark (*essen – sie isst – er aß*).
@@ -34,7 +34,7 @@ Es gibt drei **Zeitstufen** (früher, jetzt, später) und passende **Zeitformen*
 ### Aktiv und Passiv [[gsg 48–49]]
 Im **Aktiv** sagt man, was jemand tut (*Sam repariert das Fahrrad*), im **Passiv**, was mit jemandem oder etwas gemacht wird (*Das Fahrrad wird von Sam repariert*). Das Passiv wird mit *werden* gebildet und gibt es in allen Zeitformen. In den Grundschul-Lehrplänen spielt es kaum eine Rolle. [[ohne Beleg]]
 
-### Auf einen Blick: Wörter, die sich verändern [[gsg 124–125]]
+### Auf einen Blick: Wörter, die sich verändern [[gsg 125]]
 | Wortart | Beispiele |
 |---|---|
 | **Konjugation** | |
@@ -47,7 +47,7 @@ Im **Aktiv** sagt man, was jemand tut (*Sam repariert das Fahrrad*), im **Passiv
 | Pronomen | ich, du, er, sie, es, mein, dein, sein, dieser, diese, dieses, der, die, das, wer, was, welcher, welche, welches |
 | Artikel | der, die, das, des, dem, den, ein, eine, eines, einem, einen |
 | Adjektiv | blau, lustig, alt, schnell, schneller, schnellste |
-| Zahladjektiv | fünf, dreifach, wenig, zahllos, viel |
+| Zahladjektiv | fünf, dreifach, wenig, zahllos, viel [[gsg 124]] |
 
 ### Verben im Unterricht
 Zeitformprobe: Ein Wort ist ein Verb, wenn man es in eine andere Zeitform setzen kann (*er läuft → er lief*). Treffende Verben machen Texte lebendig (*schleichen* statt *gehen*); Wortfelder wie *sagen – flüstern, rufen, brüllen* erweitern den Ausdruck. Im Arbeitsblatt-Editor sind Verben **rot** markiert. [[ohne Beleg]]

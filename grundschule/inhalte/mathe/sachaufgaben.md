@@ -20,13 +20,13 @@ Heinrich Winter nennt Kriterien für **gute Sachaufgaben**, u. a.:
 
 Gute Sachaufgaben sollen unterbestimmt oder überbestimmt oder beides sein, damit die für die Mathematisierung relevanten Aufgaben selbstständig eingeholt bzw. herausgefiltert werden.
 
-### Modellieren: erfassen – lösen – validieren [[pkdbearb 1–2]]
-Bezogen auf die prozessbezogene Kompetenzerwartung „Modellieren“ lassen sich die Schwierigkeiten beim Lösen von Sachaufgaben in drei Bereiche unterteilen:
-1. **Erfassen:** Die Schülerinnen und Schüler entnehmen realen oder simulierten Sachsituationen die für die Bearbeitung relevanten Informationen.
-2. **Lösen:** Sie übersetzen Aufgabenstellungen aus realen oder simulierten Sachsituationen in ein mathematisches Modell und lösen die Aufgabenstellungen mithilfe eines Modells.
-3. **Validieren:** Sie setzen das Ergebnis wieder zur realen oder simulierten Sachsituation in Beziehung, interpretieren es als Antwort auf die Aufgabenstellung und prüfen die Ergebnisse auf Plausibilität.
+### Modellieren: erfassen – lösen – validieren
+Bezogen auf die prozessbezogene Kompetenzerwartung „Modellieren“ lassen sich die Schwierigkeiten beim Lösen von Sachaufgaben in drei Bereiche unterteilen: [[pkdbearb 1]]
+1. **Erfassen:** Die Schülerinnen und Schüler entnehmen realen oder simulierten Sachsituationen die für die Bearbeitung relevanten Informationen. [[pkdbearb 1]]
+2. **Lösen:** Sie übersetzen Aufgabenstellungen aus realen oder simulierten Sachsituationen in ein mathematisches Modell und lösen die Aufgabenstellungen mithilfe eines Modells. [[pkdbearb 1]]
+3. **Validieren:** Sie setzen das Ergebnis wieder zur realen oder simulierten Sachsituation in Beziehung, interpretieren es als Antwort auf die Aufgabenstellung und prüfen die Ergebnisse auf Plausibilität. [[pkdbearb 2]]
 
-Den Kindern sollen eigene Zugänge und Lösungsansätze ermöglicht werden, sie sollten diese in der Kommunikation mit anderen Kindern vergleichen und überprüfen und somit das Vertrauen in ihre sachrechnerischen Kompetenzen stärken können.
+Den Kindern sollen eigene Zugänge und Lösungsansätze ermöglicht werden, sie sollten diese in der Kommunikation mit anderen Kindern vergleichen und überprüfen und somit das Vertrauen in ihre sachrechnerischen Kompetenzen stärken können. [[pkdbearb 2]]
 
 ### Texterschließung [[pkdbearb 2–4]] [[pkdwerfassen 1]]
 Lesestrategien sollen dem Leser helfen, sich Inhalte aus Texten zu erschließen und Informationen aus Texten zu entnehmen. Dabei kann eine Abfolge von Teilschritten hilfreich sein, bei der die Lesestrategien in drei Abschnitte kategorisiert sind: vor dem Lesen – während des Lesens – nach dem Lesen.
@@ -64,8 +64,8 @@ Es ist auffallend, dass in den meisten Schulbüchern klassische Textaufgaben kau
 ### Aufgabenvariation [[pkdsach 5]]
 Durch eine Veränderung der Zahlen und Maßzahlen kann die Aufgabenstruktur intensiver durchdrungen werden. Die Veränderung von Bedingungen (Was wäre, wenn …) und Kontexten (Aktualisierung, Standortbezug) kann den Modellierungsprozess vertiefen. Die Konstruktion von Rechenproblemen und Rätseln innerhalb eines Kontextes sowie die Umwandlung von geschlossenen in offene Aufgaben fördern die Problemlösefähigkeit.
 
-### Prüfen: „Kann das stimmen?“ [[pkdkdssach 1–3]] [[pkdkdszeit 1–4]] [[pkdwpruefen 1]]
-Das Aufgabenformat „Kann das stimmen?“ kann man der sogenannten Zeitungsmathematik zuordnen. Die Kinder sollen in diesen Aufgaben einen kritischen Blick auf die mathematischen Angaben werfen und die Aussagen auf Plausibilität prüfen. Im Gegensatz zu den Fermi-Fragen, welche als offene Fragen formuliert sind, ist in jeder Aufgabe ein Vergleichswert vorgegeben, den es für die Beantwortung der Frage zu überprüfen gilt. Die Aufgaben enthalten jedoch nur so wenige Zahlenangaben, dass weitere Informationen gesucht sowie sinnvolle Annahmen aufgrund eigener Größenvorstellungen gemacht werden müssen.
+### Prüfen: „Kann das stimmen?“ [[pkdkdssach 2–3]] [[pkdkdszeit 1–4]] [[pkdwpruefen 1]]
+Das Aufgabenformat „Kann das stimmen?“ kann man der sogenannten Zeitungsmathematik zuordnen. Die Kinder sollen in diesen Aufgaben einen kritischen Blick auf die mathematischen Angaben werfen und die Aussagen auf Plausibilität prüfen. Im Gegensatz zu den Fermi-Fragen, welche als offene Fragen formuliert sind, ist in jeder Aufgabe ein Vergleichswert vorgegeben, den es für die Beantwortung der Frage zu überprüfen gilt. Die Aufgaben enthalten jedoch nur so wenige Zahlenangaben, dass weitere Informationen gesucht sowie sinnvolle Annahmen aufgrund eigener Größenvorstellungen gemacht werden müssen. [[pkdkdssach 1]]
 
 Eine Überschlagsrechnung kann ausreichen, um ein stichhaltiges Argument anzuführen, warum ein Zeitungstext nicht stimmen kann. Manche Kinder antworten eher mit einem gesunden Menschenverstand; ihre Deutung ist nur anders als intendiert – man sollte ihnen rückmelden, dass ihre Sichtweise durchaus logisch und verständlich ist, und im Gespräch herausstellen, dass man durch eine Überprüfung der Zahlen ein wirklich stichhaltiges Argument finden kann. Unter die Texte gehören auch solche, die wirklich stimmen – Kinder sollen nicht stumpf jeden Zeitungstext als „stimmt nicht“ abstempeln. [[mat pkdkdstipp:1]]
 
@@ -75,13 +75,13 @@ Kriterien, die eine Klasse 1/4 gemeinsam festgehalten hat: Mit einer Rechengesch
 > Gute Sachaufgaben sollen unterbestimmt oder überbestimmt oder beides sein.
 
 ## Typische Fehler
-### Aus PIKAS [[pkdbearb 1–2]]
+### Aus PIKAS
 - Es werden – scheinbar willkürlich – Zahlensätze aufgeschrieben.
-- Die Zahlenwerte in den Aufgaben werden mit Rechenoperationen verknüpft, die gerade im Unterricht behandelt wurden.
-- Die Zahlen werden in der Reihenfolge ihres Vorkommens in der Aufgabe miteinander verknüpft.
-- Die gefundene Antwort passt nicht zur Ausgangsfrage bzw. zum Ausgangsproblem.
-- Die ermittelten Zahlenwerte sind für den geschilderten Sachverhalt irreal oder höchst unwahrscheinlich.
-- Die Kinder sind mit dem geschilderten Sachverhalt nicht vertraut; die Texte sind komplex und lang, enthalten Fachbegriffe oder Fremdwörter.
+- Die Zahlenwerte in den Aufgaben werden mit Rechenoperationen verknüpft, die gerade im Unterricht behandelt wurden. [[pkdbearb 1]]
+- Die Zahlen werden in der Reihenfolge ihres Vorkommens in der Aufgabe miteinander verknüpft. [[pkdbearb 1]]
+- Die gefundene Antwort passt nicht zur Ausgangsfrage bzw. zum Ausgangsproblem. [[pkdbearb 2]]
+- Die ermittelten Zahlenwerte sind für den geschilderten Sachverhalt irreal oder höchst unwahrscheinlich. [[pkdbearb 2]]
+- Die Kinder sind mit dem geschilderten Sachverhalt nicht vertraut; die Texte sind komplex und lang, enthalten Fachbegriffe oder Fremdwörter. [[pkdbearb 1]]
 
 ### Weitere
 - Schlüsselwörter werden mechanisch übersetzt („mehr“ heißt immer plus): „Anna hat 8 Murmeln, das sind 3 mehr als Ben. Wie viele hat Ben?“ – gerechnet wird trotz „mehr“ minus. [[ohne Beleg]]

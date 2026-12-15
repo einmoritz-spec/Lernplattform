@@ -30,8 +30,8 @@ Der 2. Fall fehlt, weil er kaum noch benutzt wird (*Gedenke meiner*). Mit *er, s
 ### Demonstrativpronomen [[gsg 58–61]]
 Mit *dieser, diese, dieses – der, die, das – jener, jene, jenes* **zeigt** man auf etwas oder weist auf Gesagtes hin und hebt es hervor: *Diese Farbe gefällt mir. Die dort noch besser.* Als Begleiter richten sie sich nach dem Nomen, als Stellvertreter nach dem ersetzten Nomen (*Ich brauche eine Hose. Diese ist zu eng.*). *Das* kann auf einen ganzen Satz hinweisen.
 
-### Fragewörter und Relativpronomen [[gsg 110, 120–121]]
-*Wer* (Person) und *was* (Sache) sind Fragepronomen und werden gebeugt (*wessen, wem, wen*); *welcher, welche, welches* ebenso. **Relativpronomen** (*der, die, das*) leiten einen Relativsatz ein und beziehen sich auf ein Wort im Hauptsatz: *Dort sitzt ein Junge, der auf den Bus wartet.* → [Haupt- und Nebensatz](#/thema/deutsch/satzgefuege)
+### Fragewörter und Relativpronomen [[gsg 110, 121]]
+*Wer* (Person) und *was* (Sache) sind Fragepronomen und werden gebeugt (*wessen, wem, wen*); *welcher, welche, welches* ebenso. **Relativpronomen** (*der, die, das*) leiten einen Relativsatz ein und beziehen sich auf ein Wort im Hauptsatz: *Dort sitzt ein Junge, der auf den Bus wartet.* → [Haupt- und Nebensatz](#/thema/deutsch/satzgefuege) [[gsg 120]]
 
 ### Höflichkeitsform und Ersatzprobe
 **Sie, Ihnen, Ihr** werden in der Anrede großgeschrieben (Erwachsene, förmliche Anlässe); unter Kindern sagt man *du*. Mit der **Ersatzprobe** (Nomen durch Pronomen ersetzen) prüft man, welche Wörter zusammengehören. Auf klaren Bezug achten: *Tim und Max spielen. Er lacht.* – Wer lacht? Im Arbeitsblatt-Editor sind Pronomen **violett** markiert. [[ohne Beleg]]

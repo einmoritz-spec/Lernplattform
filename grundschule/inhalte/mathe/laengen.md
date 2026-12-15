@@ -10,15 +10,15 @@ werkzeug: rechnen:laengen
 schlagworte: Länge, messen, Lineal, Zollstock, Maßband, Millimeter, Zentimeter, Meter, Kilometer, schätzen, Stützpunktvorstellung
 ---
 ## Sachinfo
-### Messen als Vergleichen [[pkemila2 1]] [[pkepkmk 1]]
-Kurz gesagt bedeutet Messen festzustellen, wie oft ein Repräsentant einer als Einheit dienenden Größe in einem Repräsentanten einer anderen Größe gleicher Art enthalten ist. Im Größenbereich Längen erfolgt das Messen, indem festgestellt wird, wie häufig eine vorher festgelegte Länge (die somit zur Maßeinheit wird) in die zu messende Länge hineinpasst bzw. in dieser ohne Lücken und Überlappungen hintereinandergelegt werden kann (was dann durch die Maßzahl angegeben wird). Wichtig: Messen ist nicht mit Zählen gleichzusetzen.
+### Messen als Vergleichen
+Kurz gesagt bedeutet Messen festzustellen, wie oft ein Repräsentant einer als Einheit dienenden Größe in einem Repräsentanten einer anderen Größe gleicher Art enthalten ist. Im Größenbereich Längen erfolgt das Messen, indem festgestellt wird, wie häufig eine vorher festgelegte Länge (die somit zur Maßeinheit wird) in die zu messende Länge hineinpasst bzw. in dieser ohne Lücken und Überlappungen hintereinandergelegt werden kann (was dann durch die Maßzahl angegeben wird). Wichtig: Messen ist nicht mit Zählen gleichzusetzen. [[pkemila2 1]] [[pkepkmk 1]]
 
 Drei grundlegende Ideen des Messens:
-1. **Auswahl einer Einheit**, die unabhängig von Zeit und Raum ist und die in Beziehung zum zu messenden Objekt gesetzt wird.
-2. **Quantitatives Vergleichen** der Einheit mit dem zu messenden Objekt durch einen Prozess des Vervielfachens der Einheit unter Beachtung der Messregeln (Abtragungen ohne Zwischenräume und Überlappungen) und des gleichzeitigen Zählens der Anzahl an Einheiten.
-3. **Zerlegen in systematisch feinere Einheiten**, wenn keine natürliche Maßzahl das zu messende Objekt völlig erfassen kann. Für das Verständnis der Beziehungen zwischen Einheiten und Untereinheiten sind zwei Erkenntnisse bedeutsam: a) die größere Einheit benötigt man stets in der kleineren Anzahl und b) die Beziehungen zwischen den Einheiten sind dezimal strukturiert.
+1. **Auswahl einer Einheit**, die unabhängig von Zeit und Raum ist und die in Beziehung zum zu messenden Objekt gesetzt wird. [[pkemila2 1]]
+2. **Quantitatives Vergleichen** der Einheit mit dem zu messenden Objekt durch einen Prozess des Vervielfachens der Einheit unter Beachtung der Messregeln (Abtragungen ohne Zwischenräume und Überlappungen) und des gleichzeitigen Zählens der Anzahl an Einheiten. [[pkemila2 1]]
+3. **Zerlegen in systematisch feinere Einheiten**, wenn keine natürliche Maßzahl das zu messende Objekt völlig erfassen kann. Für das Verständnis der Beziehungen zwischen Einheiten und Untereinheiten sind zwei Erkenntnisse bedeutsam: a) die größere Einheit benötigt man stets in der kleineren Anzahl und b) die Beziehungen zwischen den Einheiten sind dezimal strukturiert. [[pkemila2 1]]
 
-Zumindest die dritte Idee ist mit nicht-normierten Maßeinheiten (Stifte, Handspannen) nicht zu verwirklichen: Wenn eine Länge nicht genau durch ein Vielfaches der gewählten Einheit ausgemessen werden kann, muss diese Einheit systematisch zerlegt werden, um auch den „Rest“ der Länge erfassen zu können.
+Zumindest die dritte Idee ist mit nicht-normierten Maßeinheiten (Stifte, Handspannen) nicht zu verwirklichen: Wenn eine Länge nicht genau durch ein Vielfaches der gewählten Einheit ausgemessen werden kann, muss diese Einheit systematisch zerlegt werden, um auch den „Rest“ der Länge erfassen zu können. [[pkemila2 1]]
 
 ### Stufen beim Einführen eines Größenbereichs
 Kinder durchlaufen typischerweise diese Stufen: [[ohne Beleg]]
@@ -27,14 +27,14 @@ Kinder durchlaufen typischerweise diese Stufen: [[ohne Beleg]]
 3. Mit **Körpermaßen** messen (Spanne, Elle, Schritt, Fuß) – und feststellen, dass die Ergebnisse verschieden sind
 4. Mit **genormten Einheiten** messen: Millimeter, Zentimeter, Dezimeter, Meter, Kilometer
 
-### Ziele beim Messen [[pkdwgroessen 1]] [[pkdwmessen 1]]
-In der Grundschule sollen Kinder tragfähige Vorstellungen zu zentralen Größenbereichen (Länge, Gewicht, Zeit, Geld, Volumen usw.) aufbauen. Größen sollen verglichen, geordnet und gemessen werden. Dabei sollen die Kinder alltagstaugliche Stützpunktvorstellungen entwickeln und nutzen. Das Kind ist in der Lage, …
-- eine Maßeinheit situationsgerecht zum Messen auszuwählen (für Längen, Zeitspannen, Gewichte, Volumina und Datenmengen).
+### Ziele beim Messen
+In der Grundschule sollen Kinder tragfähige Vorstellungen zu zentralen Größenbereichen (Länge, Gewicht, Zeit, Geld, Volumen usw.) aufbauen. Größen sollen verglichen, geordnet und gemessen werden. Dabei sollen die Kinder alltagstaugliche Stützpunktvorstellungen entwickeln und nutzen. Das Kind ist in der Lage, … [[pkdwgroessen 1]]
+- eine Maßeinheit situationsgerecht zum Messen auszuwählen (für Längen, Zeitspannen, Gewichte, Volumina und Datenmengen). [[pkdwmessen 1]]
 - Größen in der ausgewählten Maßeinheit anzugeben.
-- eine Maßeinheit systematisch in feinere und gröbere Maßeinheiten zu zerlegen.
-- die Maßzahl in Verbindung mit der verwendeten Maßeinheit zu nennen und zu verstehen.
+- eine Maßeinheit systematisch in feinere und gröbere Maßeinheiten zu zerlegen. [[pkdwmessen 1]]
+- die Maßzahl in Verbindung mit der verwendeten Maßeinheit zu nennen und zu verstehen. [[pkdwmessen 1]]
 
-Exemplarische Aktivitäten: Messen durch wiederholtes Anlegen einer Länge durchführen; dieselbe Länge mit unterschiedlichen Maßeinheiten ausmessen; den korrekten Umgang mit Messgeräten thematisieren (z. B. Skalierungen von Messgeräten korrekt zu deuten und zu beschreiben); Zeichnungen von Messgeräten in Hinblick auf Einheiten und Untereinheiten anfertigen (z. B. von einem Lineal).
+Exemplarische Aktivitäten: Messen durch wiederholtes Anlegen einer Länge durchführen; dieselbe Länge mit unterschiedlichen Maßeinheiten ausmessen; den korrekten Umgang mit Messgeräten thematisieren (z. B. Skalierungen von Messgeräten korrekt zu deuten und zu beschreiben); Zeichnungen von Messgeräten in Hinblick auf Einheiten und Untereinheiten anfertigen (z. B. von einem Lineal). [[pkdwmessen 1]]
 
 ### Das Lineal verstehen: Mathebrief [[pkdwbrief 1]]
 Im Mathebrief „Zeichne möglichst genau ein Bild von einem Lineal!“ zeigt sich: „Wie differenziert kennen die Kinder Merkmale normierter Messgeräte?“ „Welche Vorstellungen haben sie über den Aufbau und die Zerlegung eines Lineals oder einer analogen Uhr entwickelt (z. B. Wissen um die Skalierung und die Relationen zueinander, Wissen um die Funktionsweise und die Einheiten)?“ [[mat pkdbrieflin:1]]
@@ -59,8 +59,8 @@ Im Größenbereich Längen dienen in der Grundschule häufig die Körpermaße Fi
 
 Der Größenbereich „Längen“ ist derjenige mit den geringsten Besonderheiten. Gleichzeitig bringen die Kinder dazu schon einiges an Vorwissen mit. Es empfiehlt sich daher, mit diesem Größenbereich im Unterricht zu beginnen.
 
-### Schätzen [[pkemila4 1]] [[pkepkmk 1]]
-Schätzen ist das Ermitteln einer ungefähren Größenangabe durch gedankliches Vergleichen mit eingeprägten Repräsentanten als Stützpunkten. Beim Schätzen findet – anders als beim Raten – ein gedanklicher Vergleich mit bekannten Größen statt. Schätzaufgaben sollten nicht einfach mit dem nachträglichen Messen verbunden werden: Ein Schätzergebnis verliert an Wert, wenn das genaue Ergebnis „richtiger“ und damit besser erscheint. Besser: die Schätzprozesse bewusst in den Blick nehmen („Was glaubst du, wie viele Meterstäbe kannst du im Klassenraum hintereinanderlegen?“).
+### Schätzen [[pkepkmk 1]]
+Schätzen ist das Ermitteln einer ungefähren Größenangabe durch gedankliches Vergleichen mit eingeprägten Repräsentanten als Stützpunkten. Beim Schätzen findet – anders als beim Raten – ein gedanklicher Vergleich mit bekannten Größen statt. Schätzaufgaben sollten nicht einfach mit dem nachträglichen Messen verbunden werden: Ein Schätzergebnis verliert an Wert, wenn das genaue Ergebnis „richtiger“ und damit besser erscheint. Besser: die Schätzprozesse bewusst in den Blick nehmen („Was glaubst du, wie viele Meterstäbe kannst du im Klassenraum hintereinanderlegen?“). [[pkemila4 1]]
 
 ### Vergleichslängen: Spannbreiten und Körpermaße [[pkddinohinw 2–3]] [[pkdptera 1]]
 Im Sachkontext „Dinosaurier“ vergleichen Kinder Pteranodons Flügelspannbreite mit bekannten Spannbreiten: Stechmücke 1 cm, größter Schmetterling 28 cm, Amsel 40 cm, Steinadler 1,90 m, größtes Düsenflugzeug 97,50 m. [[mat pkdptera:1]] Beim Tyrannosaurus messen sie ihre Fuß- und Schrittlänge und nutzen die Messungen als Bezugsgröße.
@@ -74,10 +74,10 @@ Das Domino „Längen“ übt 1 mm, 1 cm, 1 m, 1 km und die Wörter **die Länge
 > Beim Messen mit dem Lineal immer bei der **0** anfangen, nicht am Rand des Lineals.
 
 ## Typische Fehler
-### Aus PIKAS inklusiv [[pkemila2 1]] [[pkemila5 1]]
-- Das Kind achtet bei der Addition und der Subtraktion nicht auf möglicherweise unterschiedliche Maßeinheiten und addiert bzw. subtrahiert lediglich die Maßzahlen.
-- Das Kind weiß nicht, dass oder wie es die Maßzahl beim Verändern der Maßeinheit mit der Umrechnungszahl multiplizieren oder durch diese dividieren muss.
-- Unverstandene Regeln („Komma verschieben“) führen zu Fehlern wie 6,7 cm mal 100 = 6,700 cm.
+### Aus PIKAS inklusiv
+- Das Kind achtet bei der Addition und der Subtraktion nicht auf möglicherweise unterschiedliche Maßeinheiten und addiert bzw. subtrahiert lediglich die Maßzahlen. [[pkemila2 1]]
+- Das Kind weiß nicht, dass oder wie es die Maßzahl beim Verändern der Maßeinheit mit der Umrechnungszahl multiplizieren oder durch diese dividieren muss. [[pkemila2 1]]
+- Unverstandene Regeln („Komma verschieben“) führen zu Fehlern wie 6,7 cm mal 100 = 6,700 cm. [[pkemila5 1]]
 
 ### Weitere
 - Messen beginnt am Linealrand oder bei 1. [[ohne Beleg]]
@@ -108,17 +108,17 @@ Leg das Lineal genau an und fang bei der **0** an zu messen!
 - ★★★ Schreibe in Kommaschreibweise: 3 m 5 cm, 12 km 300 m => 3,05 m; 12,300 km
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkdwmessen 1]] [[pkddinohinw 2–3]] [[pkdkdsup1 1–2]]
-- **Konkrete Messerfahrungen sammeln:** verschiedene Größen mit Messgeräten bestimmen und dokumentieren; dieselbe Länge mit unterschiedlichen Maßeinheiten ausmessen.
+### Aus PIKAS [[pkddinohinw 2]] [[pkdkdsup1 1–2]]
+- **Konkrete Messerfahrungen sammeln:** verschiedene Größen mit Messgeräten bestimmen und dokumentieren; dieselbe Länge mit unterschiedlichen Maßeinheiten ausmessen. [[pkdwmessen 1]]
 - **Lineal zeichnen** als Mathebrief, um Vorstellungen über Einheiten und Untereinheiten sichtbar zu machen. [[mat pkdbrieflin:1]]
-- **Laufspuren:** Vergleich der eigenen Schrittlänge und Fußspuren mit den Angaben zu Tyrannosaurus rex aus dem Text.
+- **Laufspuren:** Vergleich der eigenen Schrittlänge und Fußspuren mit den Angaben zu Tyrannosaurus rex aus dem Text. [[pkddinohinw 3]]
 - **Spannbreiten vergleichen:** Pteranodon mit Stechmücke, Amsel, Steinadler und Düsenflugzeug. [[mat pkdptera:1]]
 - **Kleiner als ein Hochhaus:** in Partnerarbeit mit Maßband überprüfen; die Lösungswege an der Tafel sammeln – es gibt mehrere Lösungswege. [[mat pkdkdsstart:1]]
 
-### Aus primakom [[pkepkgvu 1]] [[pkepkmk 1]]
-- **Größenbuch:** Darin werden über die gesamte Grundschulzeit wichtige Stützpunktvorstellungen, die erarbeitet und besprochen wurden, festgehalten.
-- **Stützpunkte am Zahlenstrahl:** Lassen Sie die Kinder Stützpunktvorstellungen eines Größenbereiches am Zahlenstrahl einordnen.
-- **Klassenraum ausmessen:** Das Tafellineal wird an einer Seite des Klassenraumes angelegt, jeweils genau dort, wo das vorherige Messen endete; mitzählen, wie oft es angelegt wurde. Bleibt eine kleine Lücke, muss eine kleinere Einheit dazu genommen werden.
+### Aus primakom
+- **Größenbuch:** Darin werden über die gesamte Grundschulzeit wichtige Stützpunktvorstellungen, die erarbeitet und besprochen wurden, festgehalten. [[pkepkgvu 1]]
+- **Stützpunkte am Zahlenstrahl:** Lassen Sie die Kinder Stützpunktvorstellungen eines Größenbereiches am Zahlenstrahl einordnen. [[pkepkgvu 1]]
+- **Klassenraum ausmessen:** Das Tafellineal wird an einer Seite des Klassenraumes angelegt, jeweils genau dort, wo das vorherige Messen endete; mitzählen, wie oft es angelegt wurde. Bleibt eine kleine Lücke, muss eine kleinere Einheit dazu genommen werden. [[pkepkmk 1]]
 - **Welche Maßeinheit?** Lückensätze mit passenden Einheiten ergänzen („Ein Lineal ist 30 ___ lang.“). [[mat pkepkeinh:1]]
 
 ### Weitere Ideen

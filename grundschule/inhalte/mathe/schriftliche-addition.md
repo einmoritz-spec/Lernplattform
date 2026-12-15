@@ -10,25 +10,25 @@ werkzeug: rechnen:schriftlich-plus
 schlagworte: schriftlich addieren, Übertrag, stellengerecht, Bündeln, Stellenweise, Ziffernkarten, Summand, Summe
 ---
 ## Sachinfo
-### Schriftliches Rechnen [[pkbsr 2]] [[pkbbi2 1]]
-Beim schriftlichen Rechnen werden die Ausgangszahlen systematisch nach einem vorgegebenen Algorithmus miteinander verrechnet. Dabei wird ausgenutzt, dass Zahlen in ihre Stellenwerte zerlegt und diese jeweils separat miteinander verrechnet werden können. Hierbei rechnen die Kinder, im Vergleich zum halbschriftlichen Rechnen und Kopfrechnen, nicht mehr mit Zahlen, sondern mit Ziffern. Dadurch entstehen einfachere Teilrechnungen, die im kleineren Zahlraum ausgeführt werden können.
+### Schriftliches Rechnen
+Beim schriftlichen Rechnen werden die Ausgangszahlen systematisch nach einem vorgegebenen Algorithmus miteinander verrechnet. Dabei wird ausgenutzt, dass Zahlen in ihre Stellenwerte zerlegt und diese jeweils separat miteinander verrechnet werden können. Hierbei rechnen die Kinder, im Vergleich zum halbschriftlichen Rechnen und Kopfrechnen, nicht mehr mit Zahlen, sondern mit Ziffern. Dadurch entstehen einfachere Teilrechnungen, die im kleineren Zahlraum ausgeführt werden können. [[pkbsr 2]]
 
-Die schriftliche Addition ist für viele Kinder das – von den insgesamt vier schriftlichen Rechenverfahren – am leichtesten nachzuvollziehende Verfahren. Es ist der erste Algorithmus, mit dem sich die Kinder in der Mitte des dritten Schuljahres auseinandersetzen müssen.
+Die schriftliche Addition ist für viele Kinder das – von den insgesamt vier schriftlichen Rechenverfahren – am leichtesten nachzuvollziehende Verfahren. Es ist der erste Algorithmus, mit dem sich die Kinder in der Mitte des dritten Schuljahres auseinandersetzen müssen. [[pkbbi2 1]]
 
-### So geht das Verfahren [[pkbbi2 1–2]] [[pkbsr 3]] [[pkbsasm 3]]
-Bei der schriftlichen Addition gibt es weltweit hinsichtlich der Notation wesentlich nur ein Verfahren: Es werden die Summanden zunächst **stellengerecht** untereinander geschrieben. Die Addition der einzelnen Stellenwerte vollzieht sich von rechts nach links: Zunächst werden die Einer miteinander addiert, um die erste Teilsumme zu erhalten. Für die weiteren Teilsummen erfolgt die Addition der Zehner und der Hunderter, wobei traditionell von unten nach oben addiert wird – aber aufgrund der Kommutativität nicht muss.
+### So geht das Verfahren [[pkbbi2 2]] [[pkbsasm 3]]
+Bei der schriftlichen Addition gibt es weltweit hinsichtlich der Notation wesentlich nur ein Verfahren: Es werden die Summanden zunächst **stellengerecht** untereinander geschrieben. Die Addition der einzelnen Stellenwerte vollzieht sich von rechts nach links: Zunächst werden die Einer miteinander addiert, um die erste Teilsumme zu erhalten. Für die weiteren Teilsummen erfolgt die Addition der Zehner und der Hunderter, wobei traditionell von unten nach oben addiert wird – aber aufgrund der Kommutativität nicht muss. [[pkbbi2 1]]
 
-Sollte die Summe in einer Stellenwertspalte den Wert 9 überschreiten, notiert man einen **Übertrag** am unteren Rand der nächsten (linken) Spalte (im Beispiel 347 + 125: 7 Einer + 5 Einer = 12 Einer, also: Schreibe 2 Einer und 1 Zehner (als Übertrag)). Wurde am unteren Rand ein Übertrag notiert, so addiert man diesen nun mit zu den anderen Ziffern der Stellenwertspalte hinzu (4 Zehner + 2 Zehner + 1 Zehner = 7 Zehner: Schreibe 7 Zehner). Abschließend addiert man nach dem gleichen Schema die Ziffern in der Hunderterstelle (3 Hunderter + 1 Hunderter = 4 Hunderter: Schreibe 4 Hunderter). Zum leichteren Verständnis können die Stellenwerte zunächst noch benannt werden.
+Sollte die Summe in einer Stellenwertspalte den Wert 9 überschreiten, notiert man einen **Übertrag** am unteren Rand der nächsten (linken) Spalte (im Beispiel 347 + 125: 7 Einer + 5 Einer = 12 Einer, also: Schreibe 2 Einer und 1 Zehner (als Übertrag)). Wurde am unteren Rand ein Übertrag notiert, so addiert man diesen nun mit zu den anderen Ziffern der Stellenwertspalte hinzu (4 Zehner + 2 Zehner + 1 Zehner = 7 Zehner: Schreibe 7 Zehner). Abschließend addiert man nach dem gleichen Schema die Ziffern in der Hunderterstelle (3 Hunderter + 1 Hunderter = 4 Hunderter: Schreibe 4 Hunderter). Zum leichteren Verständnis können die Stellenwerte zunächst noch benannt werden. [[pkbbi2 1]]
 
-Ist das Teilergebnis zweistellig (z. B. 13 Zehner in der Zehnerspalte), wird nur der Wert des Einers im Ergebnis notiert und die übrigen 10 Einheiten des Teilergebnisses (10 Zehner) werden **gebündelt** als Übertrag beim nächstgrößeren Stellenwert vermerkt. Das Gesamtergebnis ist nach der letzten Teilrechnung direkt unter dem Strich ablesbar.
+Ist das Teilergebnis zweistellig (z. B. 13 Zehner in der Zehnerspalte), wird nur der Wert des Einers im Ergebnis notiert und die übrigen 10 Einheiten des Teilergebnisses (10 Zehner) werden **gebündelt** als Übertrag beim nächstgrößeren Stellenwert vermerkt. Das Gesamtergebnis ist nach der letzten Teilrechnung direkt unter dem Strich ablesbar. [[pkbsr 3]]
 
 ### Sprechweise [[pkbmsk7a 135]]
 Die Rechnung wird zu Beginn durch eine ausführliche Sprechweise begleitet, die mit der Zeit verkürzt werden kann: „4 (Einer) plus 2 (Einer) gleich 6 (Einer), ich schreibe 6 (Einer).“ Überschreitet die Summe der Ziffern in einer Spalte den Wert 9, so wird in der linken Spalte daneben der Übertrag notiert: „5 (Zehner) plus 7 (Zehner) gleich 12 (Zehner)“. Langversion: „Ich schreibe 12 (Zehner)“. Kurzversion: „Ich schreibe 2 (Zehner) und übertrage 1 (Hunderter)“.
 
-### Vom stellenweisen Rechnen zum Verfahren [[pkbsr 3]] [[pkbsasm 4]] [[pkbbi2 2]]
-Die schriftliche Addition knüpft an die halbschriftliche Strategie „**Stellenweise**“ an. Bei dieser werden die Stellenwerte ebenfalls separat miteinander verrechnet. Allerdings werden die Teilaufgaben und -ergebnisse jeweils als Zahlganzheit notiert. Beispielsweise wird bei den Zehnern im schriftlichen Verfahren 6 + 7 = 13 gerechnet. Die entsprechende Teilrechnung beim halbschriftlichen Verfahren ist 60 + 70 = 130. An dieser Stelle wird deutlich, warum beim schriftlichen Verfahren nur die 3 notiert wird: Das Ergebnis von 60 plus 70 besteht nämlich aus 3 Zehnern (30) und einem Hunderter (100).
+### Vom stellenweisen Rechnen zum Verfahren [[pkbbi2 2]]
+Die schriftliche Addition knüpft an die halbschriftliche Strategie „**Stellenweise**“ an. Bei dieser werden die Stellenwerte ebenfalls separat miteinander verrechnet. Allerdings werden die Teilaufgaben und -ergebnisse jeweils als Zahlganzheit notiert. Beispielsweise wird bei den Zehnern im schriftlichen Verfahren 6 + 7 = 13 gerechnet. Die entsprechende Teilrechnung beim halbschriftlichen Verfahren ist 60 + 70 = 130. An dieser Stelle wird deutlich, warum beim schriftlichen Verfahren nur die 3 notiert wird: Das Ergebnis von 60 plus 70 besteht nämlich aus 3 Zehnern (30) und einem Hunderter (100). [[pkbsasm 4]]
 
-Ein weiterer Unterschied besteht in der Reihenfolge der Teilrechnungen. Beim schriftlichen Rechnen wird stets mit dem kleinsten Stellenwert begonnen, während die Reihenfolge beim halbschriftlichen Rechnen prinzipiell beliebig ist. Sollen beide Rechenmethoden im Unterricht miteinander in Beziehung gesetzt werden, bietet es sich an, bei der halbschriftlichen Rechnung ebenfalls mit der Addition der Einer zu beginnen.
+Ein weiterer Unterschied besteht in der Reihenfolge der Teilrechnungen. Beim schriftlichen Rechnen wird stets mit dem kleinsten Stellenwert begonnen, während die Reihenfolge beim halbschriftlichen Rechnen prinzipiell beliebig ist. Sollen beide Rechenmethoden im Unterricht miteinander in Beziehung gesetzt werden, bietet es sich an, bei der halbschriftlichen Rechnung ebenfalls mit der Addition der Einer zu beginnen. [[pkbsr 3]]
 
 ### Lernvoraussetzungen [[pkbpadd 1]]
 „Die schriftliche Addition ist das unkomplizierteste Verfahren der schriftlichen Rechenverfahren, das die Kinder Mitte des 3. Schuljahres kennenlernen und anwenden. [...] Sie sollten die Aufgaben des Einsundeins beherrschen und ein tiefes Verständnis des Bündelungsprinzips besitzen, um das Verfahren ausführen zu können. Weiterhin förderlich für das Erlangen eines korrekten Ergebnisses ist eine ausgeprägte Vorstellung von der Größenordnung der Zahlen und die Kompetenz des Überschlagsrechnens.“
@@ -43,14 +43,14 @@ Als weiterführendes Angebot kann geprüft werden, ob die Summe 1000 auch mit dr
 > Das schriftliche Rechnen stellt keinesfalls die „beste“ Methode dar.
 
 ## Typische Fehler
-### Aus Mathe sicher können [[pkbmsk7a 137–138]]
-- Der Übertrag wird nicht berücksichtigt (241 + 582 = 723).
-- Es wird von links nach rechts gerechnet; der Übertrag wird in der rechts anliegenden Spalte notiert (241 + 582 = 724).
-- Die Null setzt sich bei der Summe durch (730 + 107 = 800).
-- Beim glatten Zehner wird die Übertragseins im Ergebnis notiert (342 + 167 = 419).
+### Aus Mathe sicher können [[pkbmsk7a 137]]
+- Der Übertrag wird nicht berücksichtigt (241 + 582 = 723). [[pkbmsk7a 138]]
+- Es wird von links nach rechts gerechnet; der Übertrag wird in der rechts anliegenden Spalte notiert (241 + 582 = 724). [[pkbmsk7a 138]]
+- Die Null setzt sich bei der Summe durch (730 + 107 = 800). [[pkbmsk7a 138]]
+- Beim glatten Zehner wird die Übertragseins im Ergebnis notiert (342 + 167 = 419). [[pkbmsk7a 138]]
 - Keine stellengerechte Notation (34 + 152 = 492).
-- Die weitere Stelle wird nicht berücksichtigt, weil in der anderen Zahl dort keine Ziffer steht (719 + 64 = 83).
-- Kein Übertrag in die leere Stelle der kürzeren Zahl (1697 + 85 = 1682).
+- Die weitere Stelle wird nicht berücksichtigt, weil in der anderen Zahl dort keine Ziffer steht (719 + 64 = 83). [[pkbmsk7a 138]]
+- Kein Übertrag in die leere Stelle der kürzeren Zahl (1697 + 85 = 1682). [[pkbmsk7a 138]]
 
 ### Weitere
 - Fehler beim Einspluseins, z. B. durch zählendes Rechnen (Ergebnis um eins zu groß oder zu klein). [[pkbmsk7a 137]]

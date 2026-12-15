@@ -18,17 +18,17 @@ Je nachdem, wie lange ein Kind Kontakt zur deutschen Sprache hat, variieren die 
 
 Zur Einschätzung der Lernausgangslage muss ermittelt werden, wie die Schülerinnen und Schüler aufgewachsen sind: einsprachig mit Deutsch, einsprachig mit einer anderen Sprache, simultan oder sukzessiv mehrsprachig. Das mehrsprachige Aufwachsen kann die Entwicklung grundlegender kommunikativ-pragmatischer Fähigkeiten begünstigen, wie mehrere Studien im Vergleich zu einsprachigen Kindern zeigen konnten (z. B. Theory of Mind, Verständnis referenzieller Gestik, Berücksichtigung der Bedürfnisse des Gesprächspartners). Mehrsprachige Kinder, die Deutsch von Geburt an oder als Zweitsprache erlernen, erbringen in vielen Studien zur **phonologischen Bewusstheit** vergleichbare oder sogar bessere Leistungen als einsprachige Kinder, obgleich die Forschungslage dahingehend nicht abschließend geklärt ist.
 
-### Akzent und Transfer sind keine Störung [[sks 18–19, 59]]
-Wenn mehrsprachige Kinder (simultan und sukzessiv) Lautbildungsarten aus ihrer Herkunftssprache nutzen (z. B. ein rollendes Zungenspitzen-R), ist dies gemäß der Toleranz von Transferphänomenen („Akzent“) kein Indiz für eine Störung der phonetischen Entwicklung. Auch können mehrsprachige Kinder (insbesondere Kinder, die Deutsch als Zweitsprache lernen) ggf. Schwierigkeiten mit bestimmten Aspekten der Phonologie aufweisen, die in ihrer Herkunftssprache anders geregelt sind als im Deutschen (**Transferphänomene**): So treten beispielsweise bei türkisch-deutsch-sprachigen Kindern Vokalersetzungen (z. B. Flasche ➔ Flaschä) oder Vokaleinschübe in Konsonantenverbindungen (z. B. Straße ➔ Schitraße) auf. Solche Veränderungen, die sich durch die andere Sprache erklären lassen, sind keine Anzeichen für eine phonologische Auffälligkeit.
+### Akzent und Transfer sind keine Störung [[sks 18]]
+Wenn mehrsprachige Kinder (simultan und sukzessiv) Lautbildungsarten aus ihrer Herkunftssprache nutzen (z. B. ein rollendes Zungenspitzen-R), ist dies gemäß der Toleranz von Transferphänomenen („Akzent“) kein Indiz für eine Störung der phonetischen Entwicklung. Auch können mehrsprachige Kinder (insbesondere Kinder, die Deutsch als Zweitsprache lernen) ggf. Schwierigkeiten mit bestimmten Aspekten der Phonologie aufweisen, die in ihrer Herkunftssprache anders geregelt sind als im Deutschen (**Transferphänomene**): So treten beispielsweise bei türkisch-deutsch-sprachigen Kindern Vokalersetzungen (z. B. Flasche ➔ Flaschä) oder Vokaleinschübe in Konsonantenverbindungen (z. B. Straße ➔ Schitraße) auf. Solche Veränderungen, die sich durch die andere Sprache erklären lassen, sind keine Anzeichen für eine phonologische Auffälligkeit. [[sks 19]]
 
-Während deutsch-einsprachige Kinder die Genusmarkierung in der Regel korrekt beherrschen, bereitet typisch entwickelten Kindern, die Deutsch als Zweitsprache lernen, dieser Bereich häufig Schwierigkeiten. Wenn sie die Artikel weglassen, dann kann das ein Transferphänomen sein, da die andere Sprache keine Artikel kennt oder diese nicht weitgehend obligatorisch sind wie im Deutschen.
+Während deutsch-einsprachige Kinder die Genusmarkierung in der Regel korrekt beherrschen, bereitet typisch entwickelten Kindern, die Deutsch als Zweitsprache lernen, dieser Bereich häufig Schwierigkeiten. Wenn sie die Artikel weglassen, dann kann das ein Transferphänomen sein, da die andere Sprache keine Artikel kennt oder diese nicht weitgehend obligatorisch sind wie im Deutschen. [[sks 59]]
 
-### Wortschatz in zwei Sprachen [[sks 15, 29, 61, 86]]
-Bei sukzessiv mehrsprachigen Kindern können beispielsweise Wörter für z. B. Familienbeziehungen oder Einrichtungsgegenstände in der Familiensprache besser ausgeprägt sein, wohingegen institutionsbezogene Alltagsbegriffe – wie z. B. Schulmaterialien – eher auf Deutsch gelernt werden können. Verbindungen zwischen den Sprachen schaffen:
-- Schülerinnen und Schüler ermuntern, zu neuen Wörtern Bezeichnungen aus der anderen Sprache zuzuordnen und ggf. nachzufragen, Zwillings-Wörter finden (sog. **„Cognates“**). Unter „cognates“ werden Wörter verschiedener Sprachen bezeichnet, die etwas Ähnliches bedeuten und die auch eine sehr ähnliche Wortform haben.
-- herkunftssprachlichen Unterricht unterstützen, damit der über die familiäre Alltagskommunikation hinausgehende Konzepterwerb (Wortbedeutungen) nicht nur auf die Unterrichtssprache angewiesen ist
+### Wortschatz in zwei Sprachen [[sks 86]]
+Bei sukzessiv mehrsprachigen Kindern können beispielsweise Wörter für z. B. Familienbeziehungen oder Einrichtungsgegenstände in der Familiensprache besser ausgeprägt sein, wohingegen institutionsbezogene Alltagsbegriffe – wie z. B. Schulmaterialien – eher auf Deutsch gelernt werden können. Verbindungen zwischen den Sprachen schaffen: [[sks 15]]
+- Schülerinnen und Schüler ermuntern, zu neuen Wörtern Bezeichnungen aus der anderen Sprache zuzuordnen und ggf. nachzufragen, Zwillings-Wörter finden (sog. **„Cognates“**). Unter „cognates“ werden Wörter verschiedener Sprachen bezeichnet, die etwas Ähnliches bedeuten und die auch eine sehr ähnliche Wortform haben. [[sks 61]]
+- herkunftssprachlichen Unterricht unterstützen, damit der über die familiäre Alltagskommunikation hinausgehende Konzepterwerb (Wortbedeutungen) nicht nur auf die Unterrichtssprache angewiesen ist [[sks 61]]
 
-Im **herkunftssprachlichen Unterricht (HSU)** lernen mehrsprachige Schülerinnen und Schüler u. a., in ihrer nicht-deutschen Sprache zu lesen und zu schreiben. Mehrsprachige Kinder und ihre Eltern sollten über dieses Angebot zur Förderung ihres Kindes in der nicht-deutschen Sprache unbedingt informiert werden. Die Aufrechterhaltung und Förderung sprachlicher Kompetenzen der Schülerinnen und Schüler in deren Herkunftssprachen ist ein ausgewiesenes Ziel innerhalb der DaZ-Didaktik.
+Im **herkunftssprachlichen Unterricht (HSU)** lernen mehrsprachige Schülerinnen und Schüler u. a., in ihrer nicht-deutschen Sprache zu lesen und zu schreiben. Mehrsprachige Kinder und ihre Eltern sollten über dieses Angebot zur Förderung ihres Kindes in der nicht-deutschen Sprache unbedingt informiert werden. Die Aufrechterhaltung und Förderung sprachlicher Kompetenzen der Schülerinnen und Schüler in deren Herkunftssprachen ist ein ausgewiesenes Ziel innerhalb der DaZ-Didaktik. [[sks 29]]
 
 ### Dialekte und Standardsprache
 Dialekte (Mundarten) gehören zur regionalen Identität und unterscheiden sich in Aussprache, Wortschatz und Grammatik: [[ohne Beleg]]
@@ -38,26 +38,26 @@ Dialekte (Mundarten) gehören zur regionalen Identität und unterscheiden sich i
 
 Daneben gibt es die **Standardsprache** (Hochdeutsch), die überall verstanden wird und in Schule, Schrift und Medien üblich ist. Kinder lernen zu wechseln (**Code-Switching**) und zu wissen, wann welche Sprache passt (Familie, Freunde, Schule).
 
-### Dialekt in der Schule [[sks 29, 51]]
-Die alphabetische Schreibstrategie ermöglicht das korrekte Schreiben von lautgetreuen Wörtern (z. B. Oma) und führt natürlicherweise zu Fehlern beim Schreiben von nicht-lautgetreuen Wörtern (z. B. Hand ➔ Hant aufgrund der Auslautverhärtung). **Dialektale Einflüsse** in der gesprochenen Sprache können in vergleichbarer Weise zu Rechtschreibfehlern führen (z. B. grün ➔ krün bei entsprechender dialektaler Prägung). Für die Sprache der Lehrkraft gilt: Bei Redensarten, Sprachbildern, Ironie, seltenen Wörtern und auch bei nicht allgemein genutzten dialektalen Ausdrücken Passung zu den Sprachkompetenzen prüfen, sonst eher nicht nutzen.
+### Dialekt in der Schule [[sks 51]]
+Die alphabetische Schreibstrategie ermöglicht das korrekte Schreiben von lautgetreuen Wörtern (z. B. Oma) und führt natürlicherweise zu Fehlern beim Schreiben von nicht-lautgetreuen Wörtern (z. B. Hand ➔ Hant aufgrund der Auslautverhärtung). **Dialektale Einflüsse** in der gesprochenen Sprache können in vergleichbarer Weise zu Rechtschreibfehlern führen (z. B. grün ➔ krün bei entsprechender dialektaler Prägung). Für die Sprache der Lehrkraft gilt: Bei Redensarten, Sprachbildern, Ironie, seltenen Wörtern und auch bei nicht allgemein genutzten dialektalen Ausdrücken Passung zu den Sprachkompetenzen prüfen, sonst eher nicht nutzen. [[sks 29]]
 
 ### Gebärdensprache
 Die **Deutsche Gebärdensprache (DGS)** ist eine eigenständige Sprache mit eigener Grammatik und eigenem Wortschatz, kein „Zeichenalphabet“. Sie wird mit Händen, Mimik und Körperhaltung gesprochen und ist in Deutschland als Sprache anerkannt; ein **Fingeralphabet** ergänzt sie. Gehörlose Menschen sind eine **Sprachgemeinschaft**. Kinder lernen einfache Gebärden und erleben Verständigung ohne Lautsprache. [[ohne Beleg]]
 
-### Gebärden in der Schule [[sks 13, 53, 83]]
-Gehörlose Schülerinnen und Schüler sprechen häufig Gebärdensprache und haben eine Assistenz durch einen Gebärdendolmetscher. Unter dem Begriff **Unterstützte Kommunikation (UK)** werden alle therapeutischen und pädagogischen Hilfen und Maßnahmen zusammengefasst, die Menschen mit einer fehlenden oder eingeschränkten Lautsprache bei der Erweiterung ihrer kommunikativen Kompetenz helfen. Dies können ergänzende oder ersetzende körpereigene Kommunikationsmittel sein (z. B. Gebärden), nichtelektronische und/oder elektronische Kommunikationsmethoden/-hilfen (Kommunikationstafeln und -bücher; Kommunikationsgeräte – sog. „Talker“ mit Sprachausgabe). Auch in anderen, unterrichtlichen Zusammenhängen können Pantomimen und Gebärden das Verstehen von Wörtern unterstützen.
+### Gebärden in der Schule [[sks 53, 83]]
+Gehörlose Schülerinnen und Schüler sprechen häufig Gebärdensprache und haben eine Assistenz durch einen Gebärdendolmetscher. Unter dem Begriff **Unterstützte Kommunikation (UK)** werden alle therapeutischen und pädagogischen Hilfen und Maßnahmen zusammengefasst, die Menschen mit einer fehlenden oder eingeschränkten Lautsprache bei der Erweiterung ihrer kommunikativen Kompetenz helfen. Dies können ergänzende oder ersetzende körpereigene Kommunikationsmittel sein (z. B. Gebärden), nichtelektronische und/oder elektronische Kommunikationsmethoden/-hilfen (Kommunikationstafeln und -bücher; Kommunikationsgeräte – sog. „Talker“ mit Sprachausgabe). Auch in anderen, unterrichtlichen Zusammenhängen können Pantomimen und Gebärden das Verstehen von Wörtern unterstützen. [[sks 13]]
 
 ### Sprachregister
 Je nach Situation sprechen wir anders: **Umgangssprache/Alltagssprache**, **Standardsprache**, **Bildungssprache**, **Fachsprache**, **Jugendsprache**, **formelle Sprache**, digitale Kommunikation (Emojis, Abkürzungen). Kinder lernen **angemessen** zu sprechen („Was passt zu wem?“) und **sprachliche Vielfalt** wertzuschätzen. [[ohne Beleg]]
 
-### Allgemein-, Bildungs- und Fachsprache [[sks 40–41]]
-Informierte Lehrkräfte kennen die Unterschiede von Allgemein-, Bildungs- und Fachsprache und können diese sog. **Sprachregister** vielfältig und reichhaltig anbieten. Sprachregister unterscheiden sich in ihrem bevorzugten Wortschatz und der Grammatik und werden entsprechend ihrer kommunikativen Funktion sprecher-, situations- und adressatengerecht eingesetzt. Bildungssprache ist auch im „Mündlichen“ durch formale „Schriftlichkeit“ charakterisiert.
+### Allgemein-, Bildungs- und Fachsprache [[sks 40]]
+Informierte Lehrkräfte kennen die Unterschiede von Allgemein-, Bildungs- und Fachsprache und können diese sog. **Sprachregister** vielfältig und reichhaltig anbieten. Sprachregister unterscheiden sich in ihrem bevorzugten Wortschatz und der Grammatik und werden entsprechend ihrer kommunikativen Funktion sprecher-, situations- und adressatengerecht eingesetzt. Bildungssprache ist auch im „Mündlichen“ durch formale „Schriftlichkeit“ charakterisiert. [[sks 41]]
 
 | Sprachregister | Verschiedene Inhalte | Verschiedene Formalaspekte |
 |---|---|---|
 | Allgemeinsprache | für Alltagserfahrungen und -handlungen typische Sprache („nachtreten“) | eher kurze Sätze, Ellipsen, Satzabbrüche und Korrekturen, häufig verwendete Wörter, direkte Anrede, dialogisches Geschehen |
 | Bildungssprache | für schulisch-akademische Kontexte typische Sprache („nachschlagen“) | eher lange Sätze durch Nebensätze, durch Verwendung von Adjektiven, Bestimmungen von Ort/Zeit/Art und Weise, dadurch oft „lange“ Verbklammer bei Präfix-Verben, unpersönliche „man“ Formulierungen, rhetorische und indirekte Fragen |
-| Fachsprache | für bestimmte Fachgebiete typische Sprache („Rücktritt“) | zusätzlich zu bildungssprachlichen Merkmalen: niedrig frequente Wörter, Fremdwörter, spezielle Bedeutung auch alltagssprachlicher Wörter („mal nehmen“ vs. „kannst dir mal was nehmen“) |
+| Fachsprache | für bestimmte Fachgebiete typische Sprache („Rücktritt“) | zusätzlich zu bildungssprachlichen Merkmalen: niedrig frequente Wörter, Fremdwörter, spezielle Bedeutung auch alltagssprachlicher Wörter („mal nehmen“ vs. „kannst dir mal was nehmen“) [[sks 41]] |
 
 ### Sprachwandel
 Sprachen verändern sich: Neue Wörter (Handy, Selfie), Fremdwörter, alte Wörter verschwinden. **Lehnwörter** (Fenster, Kaffee, Sofa) zeigen, wie Sprachen sich beeinflussen. [[ohne Beleg]]
@@ -65,10 +65,10 @@ Sprachen verändern sich: Neue Wörter (Handy, Selfie), Fremdwörter, alte Wört
 > Jedes Kind darf zeigen, welche Sprachen es spricht – das stärkt und macht die Klasse reicher. [[ohne Beleg]]
 
 ## Typische Fehler
-### Aus der Handreichung [[sks 19, 29, 59]]
-- Vokalersetzungen (z. B. Flasche ➔ Flaschä) oder Vokaleinschübe in Konsonantenverbindungen (z. B. Straße ➔ Schitraße), etwa bei türkisch-deutsch-sprachigen Kindern: Solche Veränderungen, die sich durch die andere Sprache erklären lassen, sind keine Anzeichen für eine phonologische Auffälligkeit.
-- Artikel werden weggelassen: Das kann ein Transferphänomen sein, da die andere Sprache keine Artikel kennt oder diese nicht weitgehend obligatorisch sind wie im Deutschen.
-- Dialektale Einflüsse in der gesprochenen Sprache können zu Rechtschreibfehlern führen (z. B. grün ➔ krün bei entsprechender dialektaler Prägung).
+### Aus der Handreichung
+- Vokalersetzungen (z. B. Flasche ➔ Flaschä) oder Vokaleinschübe in Konsonantenverbindungen (z. B. Straße ➔ Schitraße), etwa bei türkisch-deutsch-sprachigen Kindern: Solche Veränderungen, die sich durch die andere Sprache erklären lassen, sind keine Anzeichen für eine phonologische Auffälligkeit. [[sks 19]]
+- Artikel werden weggelassen: Das kann ein Transferphänomen sein, da die andere Sprache keine Artikel kennt oder diese nicht weitgehend obligatorisch sind wie im Deutschen. [[sks 59]]
+- Dialektale Einflüsse in der gesprochenen Sprache können zu Rechtschreibfehlern führen (z. B. grün ➔ krün bei entsprechender dialektaler Prägung). [[sks 29]]
 
 ### Weitere
 - Dialekte werden als „falsches Deutsch“ abgewertet. [[ohne Beleg]]
@@ -94,10 +94,10 @@ In manchen Gegenden spricht man **Dialekt**. Und manche Menschen sprechen mit de
 - ★★★ Schreibe eine Chatnachricht und dieselbe Nachricht als Brief. Was ändert sich? => individuell
 
 ## Unterrichtsideen
-### Aus der Handreichung [[sks 41, 61, 89]]
-- **Zwillings-Wörter finden:** Schülerinnen und Schüler ermuntern, zu neuen Wörtern Bezeichnungen aus der anderen Sprache zuzuordnen und ggf. nachzufragen, Zwillings-Wörter finden (sog. „Cognates“).
-- **Interaktive Hausaufgaben:** Die Kinder erhalten etwa die Aufgabe, ein Elternteil zu ihrem Lieblingsbuch zu befragen oder gemeinsam daraus zu lesen. Bei mehrsprachigen Kindern kann so auch die weitere Entwicklung der Herkunftssprache gestützt werden.
-- **Feste Lesezeiten** ermöglichen den Umgang mit unterschiedlichen Textarten, Medien und Sprachen.
+### Aus der Handreichung
+- **Zwillings-Wörter finden:** Schülerinnen und Schüler ermuntern, zu neuen Wörtern Bezeichnungen aus der anderen Sprache zuzuordnen und ggf. nachzufragen, Zwillings-Wörter finden (sog. „Cognates“). [[sks 61]]
+- **Interaktive Hausaufgaben:** Die Kinder erhalten etwa die Aufgabe, ein Elternteil zu ihrem Lieblingsbuch zu befragen oder gemeinsam daraus zu lesen. Bei mehrsprachigen Kindern kann so auch die weitere Entwicklung der Herkunftssprache gestützt werden. [[sks 89]]
+- **Feste Lesezeiten** ermöglichen den Umgang mit unterschiedlichen Textarten, Medien und Sprachen. [[sks 41]]
 
 ### Weitere Ideen
 - **Sprachenporträt:** Kinder malen ihre Sprachen in eine Körperumriss-Figur. [[ohne Beleg]]

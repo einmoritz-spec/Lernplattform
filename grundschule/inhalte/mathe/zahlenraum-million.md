@@ -10,38 +10,38 @@ werkzeug: stellenwerttafel, rechnen:runden
 schlagworte: Million, Stellenwerttafel, Zehntausender, Hunderttausender, Zahlenstrahl, leerer Zahlenstrahl, Hilfszahlen, Mitte, Nachbarzahlen, runden, Überschlag
 ---
 ## Sachinfo
-### Orientierung im Zahlraum bis 1 000 000 [[pkbormio 1–2]]
-Die kardinale und ordinale Zahlvorstellung sowie ein gefestigtes Stellenwertverständnis stellen eine wichtige Verständnisgrundlage dar, um die Beziehungen und Strukturen innerhalb des Zahlraums verstehen zu können. Das kardinale Zahlverständnis kann z. B. anhand von Würfelmaterial erhoben werden, welches jedoch im Zahlenraum bis 1 000 000 schlecht ikonisch darstellbar ist. Da der Zahlraum sukzessiv erweitert wird, ist es von zentraler Bedeutung, dass zunächst ein fundiertes Zahlverständnis im kleineren Zahlraum aufgebaut wird, bevor größere Zahlräume in den Blick genommen werden.
+### Orientierung im Zahlraum bis 1 000 000 [[pkbormio 2]]
+Die kardinale und ordinale Zahlvorstellung sowie ein gefestigtes Stellenwertverständnis stellen eine wichtige Verständnisgrundlage dar, um die Beziehungen und Strukturen innerhalb des Zahlraums verstehen zu können. Das kardinale Zahlverständnis kann z. B. anhand von Würfelmaterial erhoben werden, welches jedoch im Zahlenraum bis 1 000 000 schlecht ikonisch darstellbar ist. Da der Zahlraum sukzessiv erweitert wird, ist es von zentraler Bedeutung, dass zunächst ein fundiertes Zahlverständnis im kleineren Zahlraum aufgebaut wird, bevor größere Zahlräume in den Blick genommen werden. [[pkbormio 1]]
 
-Die **Stellenwerttafel** fokussiert die Trennung der einzelnen Stellenwerte, um die dekadische Struktur sowie die Beziehung zwischen den Stellenwerten zu verdeutlichen. Liegen mehr als 9 Elemente in einem Stellenwert vor, wird beim Zahlsymbol zum nächsthöheren Stellenwert gebündelt. Zur Orientierung gehören Vorgänger und Nachfolger einer Zahl sowie Nachbareiner, -zehner, -hunderter, -tausender, -zehntausender und -hunderttausender.
+Die **Stellenwerttafel** fokussiert die Trennung der einzelnen Stellenwerte, um die dekadische Struktur sowie die Beziehung zwischen den Stellenwerten zu verdeutlichen. Liegen mehr als 9 Elemente in einem Stellenwert vor, wird beim Zahlsymbol zum nächsthöheren Stellenwert gebündelt. Zur Orientierung gehören Vorgänger und Nachfolger einer Zahl sowie Nachbareiner, -zehner, -hunderter, -tausender, -zehntausender und -hunderttausender. [[pkbormio 1]]
 
-### Zahlen vergleichen und ordnen [[pkbkzs 2–3]]
-Mithilfe der Stellenwerttafel kann der Wert der Ziffer innerhalb einer Zahl verdeutlicht, das stellenweise Vergleichen von Ziffern veranschaulicht sowie das Sprechen von Zahlwörtern bis in den Millionenraum unterstützt werden.
+### Zahlen vergleichen und ordnen [[pkbkzs 3]]
+Mithilfe der Stellenwerttafel kann der Wert der Ziffer innerhalb einer Zahl verdeutlicht, das stellenweise Vergleichen von Ziffern veranschaulicht sowie das Sprechen von Zahlwörtern bis in den Millionenraum unterstützt werden. [[pkbkzs 2]]
 
-Strategie zum Vergleichen: „Worauf achtest du zuerst, wenn du Zahlen vergleichst? Schaue zuerst auf die Anzahl der Stellen. Haben zwei Zahlen gleich viele Stellen, betrachte beginnend beim größten Stellenwert (also von links nach rechts) die einzelnen Stellen und vergleiche ziffernweise den Stellenwert, bis sich ein Größenunterschied feststellen lässt.“
+Strategie zum Vergleichen: „Worauf achtest du zuerst, wenn du Zahlen vergleichst? Schaue zuerst auf die Anzahl der Stellen. Haben zwei Zahlen gleich viele Stellen, betrachte beginnend beim größten Stellenwert (also von links nach rechts) die einzelnen Stellen und vergleiche ziffernweise den Stellenwert, bis sich ein Größenunterschied feststellen lässt.“ [[pkbkzs 2]]
 
-### Der Zahlenstrahl [[pkbkzs 2–4]]
-Die Kinder haben in kleineren Zahlenräumen bereits erkannt, dass beginnend bei der Null die Zahlen nach rechts immer größer werden, dass der Zahlenstrahl durch Striche skaliert wird und dass die Abstände zwischen den Zahlen gleich sind. Im Millionenraum können bekannte Strukturen aufgegriffen und erweitert werden.
+### Der Zahlenstrahl [[pkbkzs 3–4]]
+Die Kinder haben in kleineren Zahlenräumen bereits erkannt, dass beginnend bei der Null die Zahlen nach rechts immer größer werden, dass der Zahlenstrahl durch Striche skaliert wird und dass die Abstände zwischen den Zahlen gleich sind. Im Millionenraum können bekannte Strukturen aufgegriffen und erweitert werden. [[pkbkzs 2]]
 
-Am **leeren Zahlenstrahl** benötigen die Kinder Einsicht in die räumliche Beziehung von Zahlen. Durch die fehlende Skalierung können Abstände zwischen Zahlen nur ungenau und ohne Abzählen von skalierenden Einheiten ermittelt werden. Die Übertragung der numerischen Relation auf den linearen Abschnitt fällt den Kindern häufig schwer. Hilfreich sind **Orientierungszahlen** (die Mitte, Anfangs- und Endzahl, glatte Zehnerzahlen usw.). Strategien, um die Mitte zu finden: Zahlenstrahl knicken, Abstand abmessen oder die Mitte rechnerisch ermitteln.
+Am **leeren Zahlenstrahl** benötigen die Kinder Einsicht in die räumliche Beziehung von Zahlen. Durch die fehlende Skalierung können Abstände zwischen Zahlen nur ungenau und ohne Abzählen von skalierenden Einheiten ermittelt werden. Die Übertragung der numerischen Relation auf den linearen Abschnitt fällt den Kindern häufig schwer. Hilfreich sind **Orientierungszahlen** (die Mitte, Anfangs- und Endzahl, glatte Zehnerzahlen usw.). Strategien, um die Mitte zu finden: Zahlenstrahl knicken, Abstand abmessen oder die Mitte rechnerisch ermitteln. [[pkbkzs 2]]
 
-### Hilfszahlen und Mitte [[pkbkzs 5, 10]]
-Ein Kind ordnet 730 500 zwischen 600 000 und 800 000 ein: Es knickt den Zahlenstrahl in der Mitte (700 000) und sucht in dem Bereich zwischen 700 000 und 800 000 immer weiter die Mitte zwischen zwei Zahlen (750 000, 725 000, 737 500). „Mein Tipp ist also, dass du so lange die Mitte zwischen zwei Zahlen bilden kannst, bis die vorgegebene Zahl in der Nähe liegt.“ Die Vorgehensweise des Suchens der Mitte zwischen zwei Zahlen ist zuverlässig, je nach Zahl jedoch aufwendig. Leistungsstarke Lernende können herausgefordert werden, passendere Hilfszahlen anstelle der Mitte zu finden.
+### Hilfszahlen und Mitte [[pkbkzs 10]]
+Ein Kind ordnet 730 500 zwischen 600 000 und 800 000 ein: Es knickt den Zahlenstrahl in der Mitte (700 000) und sucht in dem Bereich zwischen 700 000 und 800 000 immer weiter die Mitte zwischen zwei Zahlen (750 000, 725 000, 737 500). „Mein Tipp ist also, dass du so lange die Mitte zwischen zwei Zahlen bilden kannst, bis die vorgegebene Zahl in der Nähe liegt.“ Die Vorgehensweise des Suchens der Mitte zwischen zwei Zahlen ist zuverlässig, je nach Zahl jedoch aufwendig. Leistungsstarke Lernende können herausgefordert werden, passendere Hilfszahlen anstelle der Mitte zu finden. [[pkbkzs 5]]
 
-### Überschlagen und Runden [[pkemhuew 1]] [[pkepkue 1]]
-Während im Mathematikunterricht meistens die genaue Lösung einer Aufgabe ermittelt wird, ist es im Alltag nicht immer nötig, möglich oder sinnvoll, das genaue Ergebnis zu berechnen. Dabei bezeichnet „Überschlagen“ das Vereinfachen der Ausgangsaufgabe mit dem Ziel, das Ergebnis einer Rechnung mit einer gewissen Näherung zu bestimmen. Im Gegensatz zum **Schätzen** sind dabei alle notwendigen Zahlen bekannt und es wird bewusst oder unbewusst auf eine genaue Rechnung verzichtet. Das Schätzen zeichnet sich hingegen dadurch aus, dass bestimmte Zahlenwerte unbekannt sind und daher abgeschätzt werden müssen.
+### Überschlagen und Runden
+Während im Mathematikunterricht meistens die genaue Lösung einer Aufgabe ermittelt wird, ist es im Alltag nicht immer nötig, möglich oder sinnvoll, das genaue Ergebnis zu berechnen. Dabei bezeichnet „Überschlagen“ das Vereinfachen der Ausgangsaufgabe mit dem Ziel, das Ergebnis einer Rechnung mit einer gewissen Näherung zu bestimmen. Im Gegensatz zum **Schätzen** sind dabei alle notwendigen Zahlen bekannt und es wird bewusst oder unbewusst auf eine genaue Rechnung verzichtet. Das Schätzen zeichnet sich hingegen dadurch aus, dass bestimmte Zahlenwerte unbekannt sind und daher abgeschätzt werden müssen. [[pkemhuew 1]] [[pkepkue 1]]
 
-**Runden** zählt zu den bekanntesten Vorgehensweisen des Überschlagsrechnens. Dabei wird zwischen dem schematischen Runden und dem geschickten Runden unterschieden. Unter dem **schematischen Runden** versteht man das Runden nach den konventionellen Rundungsregeln (ab 5 aufrunden, bis 4 abrunden). Beim **geschickten Runden** ist hingegen kein einheitliches Verfahren vorgeschrieben: Es wird so gerundet, dass Rechenvorteile entstehen. Weitere Vorgehensweisen:
-- **Abbruchverfahren:** Rechnen nur mit den führenden Ziffern, kleinere Einheiten werden vernachlässigt („abgebrochen“). Das Verfahren ist besonders schnell, führt aber recht häufig zu sehr ungenauen Ergebnissen.
-- **Auf bekannte Aufgaben zurückgreifen:** 632 : 8 näherungsweise über 640 : 8.
-- **Kompensation:** Nach dem eigentlichen Überschlag wird die Abweichung zum genauen Ergebnis ausgeglichen, das Ergebnis somit „verfeinert“ (298 + 341 ≈ 300 + 350 = 650; es wurde zweimal aufgerundet, also liegt das genaue Ergebnis unter 650, ungefähr bei 640).
+**Runden** zählt zu den bekanntesten Vorgehensweisen des Überschlagsrechnens. Dabei wird zwischen dem schematischen Runden und dem geschickten Runden unterschieden. Unter dem **schematischen Runden** versteht man das Runden nach den konventionellen Rundungsregeln (ab 5 aufrunden, bis 4 abrunden). Beim **geschickten Runden** ist hingegen kein einheitliches Verfahren vorgeschrieben: Es wird so gerundet, dass Rechenvorteile entstehen. Weitere Vorgehensweisen: [[pkemhuew 1]]
+- **Abbruchverfahren:** Rechnen nur mit den führenden Ziffern, kleinere Einheiten werden vernachlässigt („abgebrochen“). Das Verfahren ist besonders schnell, führt aber recht häufig zu sehr ungenauen Ergebnissen. [[pkemhuew 1]] [[pkepkue 1]]
+- **Auf bekannte Aufgaben zurückgreifen:** 632 : 8 näherungsweise über 640 : 8. [[pkemhuew 1]]
+- **Kompensation:** Nach dem eigentlichen Überschlag wird die Abweichung zum genauen Ergebnis ausgeglichen, das Ergebnis somit „verfeinert“ (298 + 341 ≈ 300 + 350 = 650; es wurde zweimal aufgerundet, also liegt das genaue Ergebnis unter 650, ungefähr bei 640). [[pkepkue 1]]
 
-Wichtig ist es, dass die Kinder lernen, dass es nicht DEN Überschlag und auch nicht DIE Notationsweise für den Überschlag gibt.
+Wichtig ist es, dass die Kinder lernen, dass es nicht DEN Überschlag und auch nicht DIE Notationsweise für den Überschlag gibt. [[pkepkue 1]]
 
-### Direkte und indirekte Überschlagsfragen [[pkepkue 1]] [[pkepkueu 1]] [[pkemhue3 1]]
-Bei **direkten** Überschlagsfragen ist eine Zahl als Ergebnis gefordert („Mache den Überschlag: 276 + 68 ≈“). Bei **indirekten** Überschlagsfragen wie „Reicht das Geld?“ oder „Ist das Ergebnis größer oder kleiner als 350?“ ist keine Zahl als Ergebnis, sondern eine mathematisch begründete Entscheidung nötig. Löst man die Aufgabe durch Runden, so ist es besonders sinnvoll, beide Zahlen (unabhängig von den Rundungsregeln) aufzurunden. Denn so ist das Überschlagsergebnis in jedem Fall größer als das genaue Ergebnis.
+### Direkte und indirekte Überschlagsfragen [[pkemhue3 1]]
+Bei **direkten** Überschlagsfragen ist eine Zahl als Ergebnis gefordert („Mache den Überschlag: 276 + 68 ≈“). Bei **indirekten** Überschlagsfragen wie „Reicht das Geld?“ oder „Ist das Ergebnis größer oder kleiner als 350?“ ist keine Zahl als Ergebnis, sondern eine mathematisch begründete Entscheidung nötig. Löst man die Aufgabe durch Runden, so ist es besonders sinnvoll, beide Zahlen (unabhängig von den Rundungsregeln) aufzurunden. Denn so ist das Überschlagsergebnis in jedem Fall größer als das genaue Ergebnis. [[pkepkue 1]]
 
-Beispiel: „Jana hat 80 €. Sie möchte sich drei Hosen zu je 26 € kaufen. Reicht das Geld?“ Jana hat für ihren Überschlag dreimal aufgerundet (90 €). Deshalb muss das genaue Ergebnis auf jeden Fall kleiner sein als das Überschlagsergebnis – es ist um 3 · 4 €, also 12 € kleiner. Das Geld reicht also doch.
+Beispiel: „Jana hat 80 €. Sie möchte sich drei Hosen zu je 26 € kaufen. Reicht das Geld?“ Jana hat für ihren Überschlag dreimal aufgerundet (90 €). Deshalb muss das genaue Ergebnis auf jeden Fall kleiner sein als das Überschlagsergebnis – es ist um 3 · 4 €, also 12 € kleiner. Das Geld reicht also doch. [[pkepkueu 1]]
 
 ### Große Zahlen vorstellen
 Große Zahlen werden durch Vergleiche vorstellbar: Eine Million Sekunden sind etwa 11,5 Tage. [[ohne Beleg]]
@@ -63,9 +63,9 @@ Beim Lesen hilft die Gliederung in Dreiergruppen: 407 253 → „vierhundertsieb
 - Beim Runden wird nur die nächste Ziffer verändert, die übrigen Stellen werden nicht zu Nullen. [[ohne Beleg]]
 - Beim Runden über einen Übergang (39 960 auf Hunderter → 40 000) entstehen Fehler. [[ohne Beleg]]
 
-### Beim Überschlagen [[pkemhuew 1]] [[pkepkueu 1]]
-- Überschlagsspezifische Fehler entstehen zum Beispiel durch fehlerhafte Anwendung der Rundungsregeln; überschlagsunabhängige Fehler, wenn sich das Kind verrechnet oder eine Zahl falsch notiert.
-- Bei „Reicht das Geld?“-Aufgaben schließen Kinder nicht selten direkt aus dem Überschlagsergebnis, dass das Geld nicht reiche, obwohl das genaue Ergebnis darunter liegt. Gezielt fragen: „Wann könnte das Geld reichen?“
+### Beim Überschlagen
+- Überschlagsspezifische Fehler entstehen zum Beispiel durch fehlerhafte Anwendung der Rundungsregeln; überschlagsunabhängige Fehler, wenn sich das Kind verrechnet oder eine Zahl falsch notiert. [[pkemhuew 1]]
+- Bei „Reicht das Geld?“-Aufgaben schließen Kinder nicht selten direkt aus dem Überschlagsergebnis, dass das Geld nicht reiche, obwohl das genaue Ergebnis darunter liegt. Gezielt fragen: „Wann könnte das Geld reichen?“ [[pkepkueu 1]]
 
 ## Für Kinder
 Beim Vergleichen schaust du zuerst auf die **Anzahl der Stellen**. Haben beide gleich viele, vergleichst du von **links** nach rechts.
@@ -91,11 +91,11 @@ Beim **Runden** schaust du auf die Ziffer **rechts** neben der Stelle: Bei 0, 1,
 - ★★★ Die kleinste sechsstellige Zahl mit lauter verschiedenen Ziffern? => 102 345
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkbkzs 1–10]] [[pkbzlmio 1–2]]
-- **Ordne die Zahlen möglichst genau auf dem Zahlenstrahl ein. Wie bist du vorgegangen?** Zahlen zunächst auf Papierstreifen schreiben und der Größe nach sortieren.
-- **Kognitiver Konflikt:** Die Lehrkraft trägt 795 000 näher an der 600 000 als an der 800 000 ein: „Ein anderes Kind hat die 795 000 hier eingetragen. Kann das stimmen?“
-- **Kooperieren:** „Vergleiche deinen Zahlenstrahl mit dem eines anderen Kindes. Erstellt gemeinsam einen Zahlenstrahl, auf dem ihr alle eure Zahlen möglichst genau einordnet.“
-- **Ich denke mir eine Zahl:** „Sie liegt auf dem Zahlenstrahl zwischen 100 000 und 200 000.“ Die anderen finden sie durch geschickte Fragen.
+### Aus PIKAS [[pkbkzs 2–4, 7, 9]] [[pkbzlmio 1–2]]
+- **Ordne die Zahlen möglichst genau auf dem Zahlenstrahl ein. Wie bist du vorgegangen?** Zahlen zunächst auf Papierstreifen schreiben und der Größe nach sortieren. [[pkbkzs 1, 5]]
+- **Kognitiver Konflikt:** Die Lehrkraft trägt 795 000 näher an der 600 000 als an der 800 000 ein: „Ein anderes Kind hat die 795 000 hier eingetragen. Kann das stimmen?“ [[pkbkzs 8]]
+- **Kooperieren:** „Vergleiche deinen Zahlenstrahl mit dem eines anderen Kindes. Erstellt gemeinsam einen Zahlenstrahl, auf dem ihr alle eure Zahlen möglichst genau einordnet.“ [[pkbkzs 6]]
+- **Ich denke mir eine Zahl:** „Sie liegt auf dem Zahlenstrahl zwischen 100 000 und 200 000.“ Die anderen finden sie durch geschickte Fragen. [[pkbkzs 10]]
 - **Zahl unter der Lupe bis 1 000 000:** Einstieg mit der Zahl 105 250 – Zahlwort, Stellenwerttafel, Rechenstrich, Nachbarzahlen, bis 1 000 000 ergänzen, Aufgaben. [[mat pkbzlmioab:1]]
 - **Standortbestimmung:** Orientierung im Zahlraum bis 1 000 000. [[mat pkbsobormio:1]]
 

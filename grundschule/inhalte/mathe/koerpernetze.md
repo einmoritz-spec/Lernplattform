@@ -22,35 +22,35 @@ Mathematisch gehören Würfelnetze zu den **Hexominos**, da sie aus **sechs zusa
 
 Werden Netze, die sich durch **Drehung oder Spiegelung** aufeinander abbilden lassen, als gleich angesehen, werden **elf Würfelnetze** unterschieden.
 
-### Von der Fläche zum Raum und zurück [[pkcinz 249–250]]
+### Von der Fläche zum Raum und zurück
 „Würfelnetze können gefunden werden
 - durch Aufschneiden und Auseinanderklappen,
 - durch Abrollen und Umfahren eines Würfels,
 - durch Zusammensetzen und Falten von kongruenten Quadraten.
 
-Entsprechend dem operativen Prinzip ist es für das Begriffsverständnis besonders günstig, wenn die Handlungen in beide Richtungen ausgeführt werden: **vom Würfel zum Netz** (Abrollen oder Aufschneiden), **vom Netz zum Würfel** (Zusammensetzen von 6 Quadraten in unterschiedlichen Anordnungen)“ (Franke 2000, zitiert nach PIKAS).
+Entsprechend dem operativen Prinzip ist es für das Begriffsverständnis besonders günstig, wenn die Handlungen in beide Richtungen ausgeführt werden: **vom Würfel zum Netz** (Abrollen oder Aufschneiden), **vom Netz zum Würfel** (Zusammensetzen von 6 Quadraten in unterschiedlichen Anordnungen)“ (Franke 2000, zitiert nach PIKAS). [[pkcinz 249]]
 
-Durch geeignete Aufgabenstellungen sollen Verbindungen geschaffen werden – zwischen der Geometrie in der Ebene und der Geometrie des Raumes. Dabei sind Übersetzungsprozesse sowohl von ebenen Situationen in räumliche Situationen zu leisten wie auch umgekehrt.
+Durch geeignete Aufgabenstellungen sollen Verbindungen geschaffen werden – zwischen der Geometrie in der Ebene und der Geometrie des Raumes. Dabei sind Übersetzungsprozesse sowohl von ebenen Situationen in räumliche Situationen zu leisten wie auch umgekehrt. [[pkcinz 250]]
 
-### Die Struktur der Würfelnetze [[pkcwnu1 2–3]] [[pkcinz 251]]
-Eine sich entwickelnde Einsicht in Zusammenhänge und grundlegende Strukturen von Würfelnetzen erleichtert die Lösungsfindung, da die Anzahl der Fehlversuche eingegrenzt werden kann. Erkennen Schüler beispielsweise, dass sich Würfelnetze immer aus sechs Flächen zusammensetzen und nur bestimmte Anordnungen zum Würfel führen, so können bestimmte Netzformen ohne den Schritt des Ausprobierens direkt ausgeschlossen und somit die Anzahl der „Fehlversuche“ verringert werden. Beispielsweise erleichtert die Entdeckung der **„4er-Struktur“** das Finden weiterer Würfelnetze.
+### Die Struktur der Würfelnetze [[pkcwnu1 3]]
+Eine sich entwickelnde Einsicht in Zusammenhänge und grundlegende Strukturen von Würfelnetzen erleichtert die Lösungsfindung, da die Anzahl der Fehlversuche eingegrenzt werden kann. Erkennen Schüler beispielsweise, dass sich Würfelnetze immer aus sechs Flächen zusammensetzen und nur bestimmte Anordnungen zum Würfel führen, so können bestimmte Netzformen ohne den Schritt des Ausprobierens direkt ausgeschlossen und somit die Anzahl der „Fehlversuche“ verringert werden. Beispielsweise erleichtert die Entdeckung der **„4er-Struktur“** das Finden weiterer Würfelnetze. [[pkcwnu1 2]]
 
-Kinder fassen das zum Beispiel so: „Alle Netze mit vier Quadraten in einer Linie, die links und rechts (bzw. oberhalb und unterhalb) der Vier-Quadrate-Linie jeweils eine weitere Quadratfläche haben, sind Würfelnetze“ – denn die **Viererstange** ergibt beim Falten einen Ring („Mantel“) um den Würfel, dann braucht man nur noch auf jeder Seite eine Fläche.
+Kinder fassen das zum Beispiel so: „Alle Netze mit vier Quadraten in einer Linie, die links und rechts (bzw. oberhalb und unterhalb) der Vier-Quadrate-Linie jeweils eine weitere Quadratfläche haben, sind Würfelnetze“ – denn die **Viererstange** ergibt beim Falten einen Ring („Mantel“) um den Würfel, dann braucht man nur noch auf jeder Seite eine Fläche. [[pkcinz 251]]
 
-### Gegenüberliegende Flächen [[pkcwnu4 1–2]]
-Die Anforderung besteht darin, sich nicht nur den Faltprozess vorzustellen, sondern ohne Material mental zu ermitteln, welche Würfelnetzflächen sich **gegenüberliegen**. Das Einfärben der gegenüberliegenden Flächen in derselben Farbe regt die Kinder dazu an, den ständigen Wechsel zwischen Ebene und Raum in der Vorstellung zu vollziehen und die Flächen im Netz in Beziehung zum Würfel zu sehen.
+### Gegenüberliegende Flächen [[pkcwnu4 2]]
+Die Anforderung besteht darin, sich nicht nur den Faltprozess vorzustellen, sondern ohne Material mental zu ermitteln, welche Würfelnetzflächen sich **gegenüberliegen**. Das Einfärben der gegenüberliegenden Flächen in derselben Farbe regt die Kinder dazu an, den ständigen Wechsel zwischen Ebene und Raum in der Vorstellung zu vollziehen und die Flächen im Netz in Beziehung zum Würfel zu sehen. [[pkcwnu4 1]]
 
 Beim **Spielwürfel** ergeben die Punkte auf zwei gegenüberliegenden Seiten zusammengezählt immer **7** („7er-Trick“). Werden Augenzahlen in ein Würfelnetz eingetragen, müssen nicht nur die gegenüberliegenden Flächen identifiziert werden, sondern zudem die korrekte Lage der Punkte (z. B. von rechts unten nach links oben) der Augenzahlen berücksichtigt werden. [[mat pkcwnmu:1]]
 
-### Raumvorstellung: Falten im Kopf [[pkcwnb 1]] [[pkcinz 250–254]]
-Raumvorstellungsvermögen wird als die Fähigkeit, mental mit geometrischen Objekten zu operieren, definiert. Empirisch belegt ist, dass sich das Raumvorstellungsvermögen im Alter von sieben bis dreizehn Jahren besonders stark entwickelt.
+### Raumvorstellung: Falten im Kopf [[pkcinz 251–254]]
+Raumvorstellungsvermögen wird als die Fähigkeit, mental mit geometrischen Objekten zu operieren, definiert. Empirisch belegt ist, dass sich das Raumvorstellungsvermögen im Alter von sieben bis dreizehn Jahren besonders stark entwickelt. [[pkcwnb 1]]
 
-In einer Befragung von Viertklässlern, die mit einer „klassischen“ Lernumgebung zu Würfelnetzen gearbeitet hatten, zeichnete sich ab, dass viele dieser Lernenden die meisten der elf verschiedenen Würfelnetze bereits nach wenigen Unterrichtsstunden **auswendig** kannten oder dass Netze über dynamische mentale Reduktionsstrategien auf ihnen bekannte Würfelnetze zurückgeführt wurden. Mentales Falten nahm hingegen einen zunehmend untergeordneten Stellenwert bei den Vorgehensweisen ein. Bezogen auf Netze und Körper muss das Design der Aufgabenstellungen deshalb gewährleisten, dass
+In einer Befragung von Viertklässlern, die mit einer „klassischen“ Lernumgebung zu Würfelnetzen gearbeitet hatten, zeichnete sich ab, dass viele dieser Lernenden die meisten der elf verschiedenen Würfelnetze bereits nach wenigen Unterrichtsstunden **auswendig** kannten oder dass Netze über dynamische mentale Reduktionsstrategien auf ihnen bekannte Würfelnetze zurückgeführt wurden. Mentales Falten nahm hingegen einen zunehmend untergeordneten Stellenwert bei den Vorgehensweisen ein. Bezogen auf Netze und Körper muss das Design der Aufgabenstellungen deshalb gewährleisten, dass [[pkcinz 250]]
 1. Lernende überhaupt und langfristig im Kopf falten,
 2. das Zusammen- und Auseinanderfalten nachhaltig motiviert wird.
 
-### Schachtelnetze als Zwischenschritt [[pkcinz 256–258]]
-**Schachtelnetze** sind Quadrat-Fünflinge, die sich zu einer **offenen Schachtel** zusammenfalten lassen. Ausgehend von den Quadrat-Vierlingen lassen sich durch Hinzufügen einer Quadratfläche die Schachtelnetze finden; methodisch analog lassen sich aus den Schachtelnetzen alle Würfelnetze entwickeln. An jedem Schachtelnetz gibt es vier Möglichkeiten, eine sechste Fläche anzusetzen (an den vier „leeren Kanten“ der gefalteten Schachtel) – immer vier, nicht aber immer vier verschiedene Würfelnetze.
+### Schachtelnetze als Zwischenschritt [[pkcinz 257–258]]
+**Schachtelnetze** sind Quadrat-Fünflinge, die sich zu einer **offenen Schachtel** zusammenfalten lassen. Ausgehend von den Quadrat-Vierlingen lassen sich durch Hinzufügen einer Quadratfläche die Schachtelnetze finden; methodisch analog lassen sich aus den Schachtelnetzen alle Würfelnetze entwickeln. An jedem Schachtelnetz gibt es vier Möglichkeiten, eine sechste Fläche anzusetzen (an den vier „leeren Kanten“ der gefalteten Schachtel) – immer vier, nicht aber immer vier verschiedene Würfelnetze. [[pkcinz 256]]
 
 ### Wie viele Würfelnetze? 11, 20 oder 64
 Die Zahl hängt davon ab, was als „gleich“ gilt. Lässt man gedrehte und gespiegelte (umgedrehte) Netze als gleich gelten, gibt es **11** Würfelnetze. Zählt man Spiegelbilder als verschieden und nur gedrehte Netze als gleich, sind es **20**; in fester Lage auf dem Kästchenpapier (jede Drehung und Spiegelung einzeln gezählt) sind es **64**. Die PIKAS-Basisinfos sprechen von „zwanzig Netzformen“ – gemeint ist die Zählung, bei der nur Drehungen gleich gelten; erst durch Spiegeln (Umdrehen) werden daraus die 11. [[ohne Beleg]]

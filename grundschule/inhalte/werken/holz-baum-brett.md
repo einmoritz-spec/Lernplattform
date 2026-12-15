@@ -10,30 +10,30 @@ laender: th
 schlagworte: Holz, Baum, Wald, Förster, Forstwirt, Sägewerk, Brett, Leiste, Vierkantstab, Rundstab, Kantholz, Vollholz, Hartholz, Weichholz, Nadelholz, Laubholz, Sperrholz, Furnier, Spanplatte, Faserplatte, MDF, Jahresringe, Maserung, Ast, Quellen, Schwinden, Tischler, Zimmerer
 ---
 ## Sachinfo
-### Holz ist ein wichtiger Rohstoff [[wf 7, 17, 78]]
-Der Mensch hat den Wald schon immer genutzt. Sein Holz ist als Baumaterial und Brennstoff unverzichtbar, auch heute noch. Wir nutzen Holz, um Wärme zu erzeugen und um Häuser, Brücken, Werkzeuge, Möbel und Musikinstrumente zu bauen. Wir alle nutzen täglich Holz, oft sogar, ohne uns dessen bewusst zu sein: Papier besteht aus Holzfasern, die man Zellulose nennt. Zeitungen, Bücher, Brötchentüten, Küchenrollen und Toilettenpapier werden daraus gemacht.
+### Holz ist ein wichtiger Rohstoff
+Der Mensch hat den Wald schon immer genutzt. Sein Holz ist als Baumaterial und Brennstoff unverzichtbar, auch heute noch. Wir nutzen Holz, um Wärme zu erzeugen und um Häuser, Brücken, Werkzeuge, Möbel und Musikinstrumente zu bauen. Wir alle nutzen täglich Holz, oft sogar, ohne uns dessen bewusst zu sein: Papier besteht aus Holzfasern, die man Zellulose nennt. Zeitungen, Bücher, Brötchentüten, Küchenrollen und Toilettenpapier werden daraus gemacht. [[wf 78]]
 
-Um die Wälder zu bewahren, ist es wichtig, sie **nachhaltig** zu bewirtschaften. Das heißt, dass dem Wald nur so viel Holz entnommen wird, wie auch wieder nachwächst. Die Idee stammt aus dem 18. Jahrhundert: Im Mittelalter wurden viele Wälder für Landwirtschaft und Städte gerodet oder durch Nutzung überbeansprucht. Erst als das Holz knapp zu werden drohte, begann ein Umdenken, das im 18. Jahrhundert in Deutschland in die Idee der Nachhaltigkeit mündete. Heute wird Nachhaltigkeit umfassender interpretiert: Der Wald der Zukunft soll dauerhaft naturnah, artenreich und vital sein und somit auch den wichtigen Rohstoff Holz liefern.
+Um die Wälder zu bewahren, ist es wichtig, sie **nachhaltig** zu bewirtschaften. Das heißt, dass dem Wald nur so viel Holz entnommen wird, wie auch wieder nachwächst. Die Idee stammt aus dem 18. Jahrhundert: Im Mittelalter wurden viele Wälder für Landwirtschaft und Städte gerodet oder durch Nutzung überbeansprucht. Erst als das Holz knapp zu werden drohte, begann ein Umdenken, das im 18. Jahrhundert in Deutschland in die Idee der Nachhaltigkeit mündete. Heute wird Nachhaltigkeit umfassender interpretiert: Der Wald der Zukunft soll dauerhaft naturnah, artenreich und vital sein und somit auch den wichtigen Rohstoff Holz liefern. [[wf 17]]
 
-Der Wald liefert uns Holz, frische Luft und sauberes Wasser; Tieren und Pflanzen bietet er Lebensraum, Nahrung und Schutz.
+Der Wald liefert uns Holz, frische Luft und sauberes Wasser; Tieren und Pflanzen bietet er Lebensraum, Nahrung und Schutz. [[wf 7]]
 
-### Wer arbeitet im Wald? [[wf 23, 76–77]]
-**Försterinnen und Förster** kümmern sich um den Wald und seine Pflanzen und Tiere. In ihrem Revier haben Forstleute viele Aufgaben: Sie wählen die Bäume aus, die gefällt werden sollen, leiten die Waldarbeit und den Einsatz von Holzerntemaschinen. Forstleute verkaufen Holz und andere Forstprodukte wie zum Beispiel Weihnachtsbäume. Sie sorgen auch für den Naturschutz im Wald und dafür, dass der Wald nachwächst. Wer Försterin oder Förster werden möchte, muss Forstwirtschaft studieren.
+### Wer arbeitet im Wald?
+**Försterinnen und Förster** kümmern sich um den Wald und seine Pflanzen und Tiere. In ihrem Revier haben Forstleute viele Aufgaben: Sie wählen die Bäume aus, die gefällt werden sollen, leiten die Waldarbeit und den Einsatz von Holzerntemaschinen. Forstleute verkaufen Holz und andere Forstprodukte wie zum Beispiel Weihnachtsbäume. Sie sorgen auch für den Naturschutz im Wald und dafür, dass der Wald nachwächst. Wer Försterin oder Förster werden möchte, muss Forstwirtschaft studieren. [[wf 76]]
 
-Für die Waldarbeit sind **Forstwirtinnen und Forstwirte** zuständig. Sie pflanzen junge Bäume, pflegen den Wald, fällen Bäume oder kümmern sich um Waldwege. Um diese anspruchsvollen Tätigkeiten im Wald machen zu können, haben sie eine umfangreiche Berufsausbildung gemacht. Viele Arbeiten im Wald sind gefährlich, daher müssen Forstwirtinnen und Forstwirte immer eine Schutzbekleidung tragen.
+Für die Waldarbeit sind **Forstwirtinnen und Forstwirte** zuständig. Sie pflanzen junge Bäume, pflegen den Wald, fällen Bäume oder kümmern sich um Waldwege. Um diese anspruchsvollen Tätigkeiten im Wald machen zu können, haben sie eine umfangreiche Berufsausbildung gemacht. Viele Arbeiten im Wald sind gefährlich, daher müssen Forstwirtinnen und Forstwirte immer eine Schutzbekleidung tragen. [[wf 77]]
 
-**Die Zeichensprache der Forstleute:** An farbigen Markierungen ist zu erkennen, welche Bäume gefällt werden sollen und welche unbedingt stehen bleiben müssen. Je nach Region werden dafür unterschiedliche Zeichen verwendet. Relativ häufig markiert ein senkrechter Strich einen Baum, der gefällt werden soll. Schöne und schützenswerte Bäume werden gerne mit einem Punkt oder „Z“ als Zukunftsbäume markiert, die noch wachsen sollen. Ein „R“ steht für Rückegasse – hier sollen die schweren Forstfahrzeuge fahren.
+**Die Zeichensprache der Forstleute:** An farbigen Markierungen ist zu erkennen, welche Bäume gefällt werden sollen und welche unbedingt stehen bleiben müssen. Je nach Region werden dafür unterschiedliche Zeichen verwendet. Relativ häufig markiert ein senkrechter Strich einen Baum, der gefällt werden soll. Schöne und schützenswerte Bäume werden gerne mit einem Punkt oder „Z“ als Zukunftsbäume markiert, die noch wachsen sollen. Ein „R“ steht für Rückegasse – hier sollen die schweren Forstfahrzeuge fahren. [[wf 23]]
 
-### Wie kommt das Holz aus dem Wald? [[wf 77, 84–85]]
-Damit aus einem Baum Bretter und andere Produkte werden, muss das Holz geerntet werden.
-1. Die Forstleute **markieren** die Bäume, die entnommen werden sollen.
-2. Waldarbeiterinnen und -arbeiter **fällen** die Bäume mit der Motorsäge, entfernen die Äste und trennen den Stamm in Abschnitte. Heute übernehmen immer mehr Holzerntemaschinen diese Arbeit (**Harvester**, mit einem langen Säge-Greifarm). Sie fahren auf **Rückegassen**. Das schont den Wald und den Waldboden.
-3. Der **Rückezug** (Forwarder) bringt das Holz an den Waldweg und stapelt es dort auf. Forstleute nennen diese Stapel auch **Holzpolter**.
-4. Am Waldweg holen **Lastwagen** das Holz ab und fahren es zum **Sägewerk**.
+### Wie kommt das Holz aus dem Wald? [[wf 77, 85]]
+Damit aus einem Baum Bretter und andere Produkte werden, muss das Holz geerntet werden. [[wf 84]]
+1. Die Forstleute **markieren** die Bäume, die entnommen werden sollen. [[wf 84]]
+2. Waldarbeiterinnen und -arbeiter **fällen** die Bäume mit der Motorsäge, entfernen die Äste und trennen den Stamm in Abschnitte. Heute übernehmen immer mehr Holzerntemaschinen diese Arbeit (**Harvester**, mit einem langen Säge-Greifarm). Sie fahren auf **Rückegassen**. Das schont den Wald und den Waldboden. [[wf 84]]
+3. Der **Rückezug** (Forwarder) bringt das Holz an den Waldweg und stapelt es dort auf. Forstleute nennen diese Stapel auch **Holzpolter**. [[wf 84]]
+4. Am Waldweg holen **Lastwagen** das Holz ab und fahren es zum **Sägewerk**. [[wf 84]]
 
-Durch die Holzernte im Wald haben viele Menschen einen Arbeitsplatz.
+Durch die Holzernte im Wald haben viele Menschen einen Arbeitsplatz. [[wf 84]]
 
-> Achtung, Lebensgefahr: Für die Holzernte gesperrte Waldflächen dürfen nicht betreten werden! Auch das Klettern und Laufen auf den Holzpoltern ist sehr gefährlich und deshalb verboten!
+> Achtung, Lebensgefahr: Für die Holzernte gesperrte Waldflächen dürfen nicht betreten werden! Auch das Klettern und Laufen auf den Holzpoltern ist sehr gefährlich und deshalb verboten! [[wf 84]]
 
 ### Im Sägewerk
 - Im Sägewerk werden die Stämme **entrindet** und zu **Brettern, Bohlen, Kanthölzern und Leisten** gesägt. [[ohne Beleg]]
@@ -62,11 +62,11 @@ Holzberufe: Forstwirt/in, Förster/in, Holzbearbeitungsmechaniker/in (Sägewerk)
 ### Was die Jahresringe erzählen [[wf 31]]
 Bäume bekommen keine Falten, wenn sie altern, sie bekommen **Jahresringe**. An ihnen lässt sich ablesen, wie alt der Baum wurde und wie er gelebt hat. Sind die Ringe breit, hatte der Baum ein gutes Jahr; schmale Ringe erzählen von mageren Jahren mit Trockenheit oder Schädlingen. Jahresringe entstehen durch den jahreszeitlich bedingten Wachstumsrhythmus: Im Frühjahr wächst der Baum schnell und bildet das **Frühholz** aus – den meist heller gefärbten, größeren Teil eines Jahresrings. Zum Herbst hin verlangsamt sich das Wachstum und die dunklere, schmale **Spätholzschicht** entsteht.
 
-### Holz speichert Kohlenstoff [[wf 79, 82]]
-Die Bäume sind kleine Fabriken mit Sonnenantrieb. Aus Sonne, Wasser und dem Kohlendioxid (CO2) der Luft erzeugen sie Sauerstoff und Zucker. Dieser Vorgang heißt **Fotosynthese**. Aus dem Zucker bauen die Bäume dann neue Triebe, Knospen, Blätter, Blüten, Früchte, Wurzeln, Rinde und Holz. Im Holz wird der Kohlenstoff aus der Luft gespeichert. Mit dem Holz können energieintensive Rohstoffe, wie Metall und Plastik, und fossile Brennstoffe ersetzt werden. So wird weniger CO2 freigesetzt. Allein die Wälder in Deutschland binden so jährlich 44 Millionen Tonnen CO2. Dieser positive Effekt wird noch verstärkt durch weitere 8 Millionen Tonnen, die in Holzprodukten wie Möbeln oder Häusern aus Holz langfristig gespeichert werden.
+### Holz speichert Kohlenstoff [[wf 82]]
+Die Bäume sind kleine Fabriken mit Sonnenantrieb. Aus Sonne, Wasser und dem Kohlendioxid (CO2) der Luft erzeugen sie Sauerstoff und Zucker. Dieser Vorgang heißt **Fotosynthese**. Aus dem Zucker bauen die Bäume dann neue Triebe, Knospen, Blätter, Blüten, Früchte, Wurzeln, Rinde und Holz. Im Holz wird der Kohlenstoff aus der Luft gespeichert. Mit dem Holz können energieintensive Rohstoffe, wie Metall und Plastik, und fossile Brennstoffe ersetzt werden. So wird weniger CO2 freigesetzt. Allein die Wälder in Deutschland binden so jährlich 44 Millionen Tonnen CO2. Dieser positive Effekt wird noch verstärkt durch weitere 8 Millionen Tonnen, die in Holzprodukten wie Möbeln oder Häusern aus Holz langfristig gespeichert werden. [[wf 79]]
 
-### Der deutsche Wald in Zahlen [[wf 88–89]]
-Nach der Waldfibel (Stand Juni 2025): 32 % der Landesfläche sind bewaldet. 117,4 Mio. Kubikmeter Holz wachsen pro Jahr nach, 62 Mio. Kubikmeter Holz werden pro Jahr geerntet. Die häufigsten Bäume im deutschen Wald: Fichte 25 %, Kiefer 23 %, Buche 16 %, Eiche 10 %, Birke 5,0 %. 76 Baumarten wachsen im deutschen Wald. Der Wald gehört zu 47,9 % Privatleuten, zu 30,1 % den Ländern, zu 18,5 % Städten und Kommunen und zu 3,3 % dem Bund.
+### Der deutsche Wald in Zahlen [[wf 88]]
+Nach der Waldfibel (Stand Juni 2025): 32 % der Landesfläche sind bewaldet. 117,4 Mio. Kubikmeter Holz wachsen pro Jahr nach, 62 Mio. Kubikmeter Holz werden pro Jahr geerntet. Die häufigsten Bäume im deutschen Wald: Fichte 25 %, Kiefer 23 %, Buche 16 %, Eiche 10 %, Birke 5,0 %. 76 Baumarten wachsen im deutschen Wald. Der Wald gehört zu 47,9 % Privatleuten, zu 30,1 % den Ländern, zu 18,5 % Städten und Kommunen und zu 3,3 % dem Bund. [[wf 89]]
 
 Nach der Bundeswaldinventur 2022 ist inzwischen die **Kiefer** (22 %) häufiger als die Fichte (21 %), danach folgen Buche (17 %) und Eiche (12 %). [[ohne Beleg]]
 
@@ -134,9 +134,9 @@ Baumscheiben betrachten: Wie alt war der Baum? Wo ist die Rinde, wo das Kernholz
 - **Zeichen der Forstleute suchen:** Senkrechter Strich, Punkt oder „Z“, „R“ an Bäumen entdecken und deuten (je nach Region unterschiedlich).
 - **Holzpolter nur ansehen:** Das Klettern und Laufen auf den Holzpoltern ist sehr gefährlich und deshalb verboten.
 
-### Aus der Handreichung Technik und Design (Österreich) [[oot 16, 18, 22, 26]]
-- **Holz erkunden** (1. Schulstufe): Holz mit allen Sinnen erkunden, der Weg des Baumes vom Wald über das Sägewerk bis hin zur Verarbeitung. Literaturhinweis: Pro Holz – Forscherheft 2.0, Holz Experimente Forscherheft (www.holzmachtschule.at). In der 4. Schulstufe: Hölzer und verschiedene Holzarten verarbeiten.
-- **Lernaufgabe „Roboter aus Holzresten“** (Anwendungsbereich: Spiele, Robotik; Fächerbindung: Sachunterricht, Digitale Grundbildung). Materialien: Holzreste, Holzhalbzeuge (Klötze, Rundstäbe, ...), Holzleim, Nägel, Schrauben, Schleifpapier. Werkzeuge: Standbohrmaschine, Säge, Hammer, Schraubendreher, Feinsäge, Raspel, Feile, Zange. Verfahren: Fügen (bauen, leimen, nageln, schrauben), Oberflächen verändern (schleifen, bemalen), Trennen (bohren, sägen, raspeln, feilen). Ablauf: Holz erforschen – Skizze eines Roboters anfertigen – aus bereitgestellten Holzresten und Holzhalbzeugen Einzelteile auswählen – Einzelteile aussägen, mit Löchern versehen, raspeln, feilen, schleifen – Holzfigur mittels Techniken wie nageln, schrauben und leimen zusammensetzen – Ausgestaltung mit Farben. Reflektieren: eigene Arbeiten präsentieren; sind Konstruktionen stabil?
+### Aus der Handreichung Technik und Design (Österreich) [[oot 18, 22]]
+- **Holz erkunden** (1. Schulstufe): Holz mit allen Sinnen erkunden, der Weg des Baumes vom Wald über das Sägewerk bis hin zur Verarbeitung. Literaturhinweis: Pro Holz – Forscherheft 2.0, Holz Experimente Forscherheft (www.holzmachtschule.at). In der 4. Schulstufe: Hölzer und verschiedene Holzarten verarbeiten. [[oot 16]]
+- **Lernaufgabe „Roboter aus Holzresten“** (Anwendungsbereich: Spiele, Robotik; Fächerbindung: Sachunterricht, Digitale Grundbildung). Materialien: Holzreste, Holzhalbzeuge (Klötze, Rundstäbe, ...), Holzleim, Nägel, Schrauben, Schleifpapier. Werkzeuge: Standbohrmaschine, Säge, Hammer, Schraubendreher, Feinsäge, Raspel, Feile, Zange. Verfahren: Fügen (bauen, leimen, nageln, schrauben), Oberflächen verändern (schleifen, bemalen), Trennen (bohren, sägen, raspeln, feilen). Ablauf: Holz erforschen – Skizze eines Roboters anfertigen – aus bereitgestellten Holzresten und Holzhalbzeugen Einzelteile auswählen – Einzelteile aussägen, mit Löchern versehen, raspeln, feilen, schleifen – Holzfigur mittels Techniken wie nageln, schrauben und leimen zusammensetzen – Ausgestaltung mit Farben. Reflektieren: eigene Arbeiten präsentieren; sind Konstruktionen stabil? [[oot 26]]
 
 ### Weitere Ideen
 - **Waldexkursion mit Försterin** oder Besuch im Sägewerk (BO). [[ohne Beleg]]

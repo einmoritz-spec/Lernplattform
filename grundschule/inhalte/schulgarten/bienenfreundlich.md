@@ -238,8 +238,8 @@ Meist nicht winterhart, jedes oder jedes zweite Jahr neu pflanzen; für Beet und
 | **Vanilleblume** *Heliotropium arborescens* | ●○○○ | ●●●○ | Juni bis September | Sonne, Halbschatten | ja | Einjähriger, immergrüner, nicht winterharter Strauch, der meist in Beeten oder auf Balkonen kultiviert wird. |
 | **Weißklee/Wiesenklee** *Trifolium repens* | ●●●○ | ●●●● | Juni bis August | Sonne | ja | Einheimische Kleeart mit kriechen - dem Wuchs; verbreitet auf Rasenflächen, Wiesen und Wegrändern zu finden. Wenn vorhanden, im Rasen dulden, auch eine Aussaat ist möglich. |
 
-### Pflanzen für spezialisierte Wildbienen [[bfp 43–45]]
-Etwa ein Drittel der heimischen Wildbienen sammelt Pollen nur von einer Pflanzengattung oder -familie. Diese Pflanzen fördern solche Spezialisten.
+### Pflanzen für spezialisierte Wildbienen [[bfp 45]]
+Etwa ein Drittel der heimischen Wildbienen sammelt Pollen nur von einer Pflanzengattung oder -familie. Diese Pflanzen fördern solche Spezialisten. [[bfp 43]]
 
 | Pflanze | Pollen | Nektar | Blütezeit | Licht | Topf | Hinweis |
 |---|---|---|---|---|---|---|
@@ -254,7 +254,7 @@ Etwa ein Drittel der heimischen Wildbienen sammelt Pollen nur von einer Pflanzen
 | **Wiesen-Schafgarbe** *Achillea millefolium* | ●●○○ | ●○○○ | Juni bis September | Sonne | ja | Wächst auf trockenen Wiesen, an Wegrändern und als Zierpflanze im Garten, anspruchslos und Stickstoff liebend. |
 | **Wilde Möhre** *Daucus carota* | ●●○○ | ●●○○ | Juni bis August | Sonne | ja | Stammform der Speisemöhre. Wurz el essbar. Benötigt tiefgründ ige Böden. Nestförmig eingerollte Fruchts tände nach der Blüte. Besonders für Wildblumenwiesen geeignet. |
 | **Zaunrübe** *Bryonia spec.* | ●○○○ | ●●○○ | Juni bis September | Sonne, Halbschatten | ja | Bevorzugt humose, nährstoffreiche, feuchte Böden. Rankende winterharte Staude. Stark giftig bei Verzehr. Verbreitet sich stark. |
-| **Ziest** *Stachys spec.* | ●○○○ | ●●●○ | Juli bis September | Sonne | ja | Für Steingärten und Staudenrabatten. Für Haus- und Kleingarten sind der Wollige Ziest und der Heil-Ziest besonders empfehlenswert. |
+| **Ziest** *Stachys spec.* | ●○○○ | ●●●○ | Juli bis September | Sonne | ja | Für Steingärten und Staudenrabatten. Für Haus- und Kleingarten sind der Wollige Ziest und der Heil-Ziest besonders empfehlenswert. [[bfp 44]] |
 
 ## Typische Fehler
 - Alle Bienen leben in Staaten und machen Honig – die meisten Wildbienen leben allein und machen keinen Honig.

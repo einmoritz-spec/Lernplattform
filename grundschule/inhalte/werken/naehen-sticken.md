@@ -18,8 +18,8 @@ Die Handreichung aus Oberösterreich beschreibt das österreichische Pflichtfach
 
 Beispielhafte Bewertungskriterien: „Textile Flächen verarbeiten – sticken, nähen, färben, ...“ (3. Schulstufe) und „Applizieren, sticken, nähen (auch) mit der Nähmaschine“ (4. Schulstufe).
 
-### Ausstattung [[oot 47–48]]
-Basispaket für 4 Unterrichtsjahre (Werkraum – Reinbereich): Nähnadeln, Sticknadeln und Stopfnadeln in verschiedenen Stärken (je 5 je Schüler/in), 4 Packungen Stecknadeln mit Glaskopf, 10 Scheren für Stoff (dazu optional ein Aufbewahrungsblock), 1 Schere für Stoff und Papier je Schüler/in, 4 Zickzackscheren, 2 Nähmaschinen, 2 Dampfbügeleisen und Bügelbrett.
+### Ausstattung [[oot 47]]
+Basispaket für 4 Unterrichtsjahre (Werkraum – Reinbereich): Nähnadeln, Sticknadeln und Stopfnadeln in verschiedenen Stärken (je 5 je Schüler/in), 4 Packungen Stecknadeln mit Glaskopf, 10 Scheren für Stoff (dazu optional ein Aufbewahrungsblock), 1 Schere für Stoff und Papier je Schüler/in, 4 Zickzackscheren, 2 Nähmaschinen, 2 Dampfbügeleisen und Bügelbrett. [[oot 48]]
 
 ### Arbeitsmittel
 **Sticknadeln** haben ein großes Öhr und eine stumpfe Spitze (für Zählstoffe wie Aida oder Stramin), **Nähnadeln** eine scharfe Spitze. Dazu: Stick- oder Nähgarn, **Stoffschere** (nur für Stoff!), Stecknadeln mit Kopf, Nadelkissen, **Einfädler**, Schneiderkreide, Schablonen. Nadeln werden nach der Stunde **gezählt** und ins Nadelkissen gesteckt. [[ohne Beleg]]
@@ -79,9 +79,9 @@ Schneide den Faden so lang wie deinen Arm, fädle ein und mache einen **Knoten**
 Zwei Stoffstreifen einmal mit Vorstich, einmal mit Steppstich verbinden und vorsichtig auseinanderziehen. [[ohne Beleg]]
 
 ## Unterrichtsideen
-### Aus der Handreichung [[oot 12, 28]]
-- **Sticken, fädeln und gestalten – Tic tac toe** (Jahresplanung 1. Klasse, 5 Unterrichtseinheiten, Anwendungsbereich Spiele): Kleinmotorik kontrollieren und steuern, Fäden erkunden, einfädeln, sticken, formen. Material: Zählbare Stoffe, Garne, Ton; Werkzeug: Schere, Sticknadel; Verfahren: fädeln, sticken, knoten, formen.
-- **Wurfball „Wassergeist trifft Feuerball“:** Schnüre und Bänder an einem Ende zusammennähen und auf eine Stoffecke des Baumwollquadrates legen – die diagonal gegenüberliegende Ecke der Baumwollfläche darüberlegen und zusammennähen (ganzer Ablauf bei [Knoten, Kordel, Zopf und Fadenlegen](#/thema/werken/knoten-flechten)).
+### Aus der Handreichung
+- **Sticken, fädeln und gestalten – Tic tac toe** (Jahresplanung 1. Klasse, 5 Unterrichtseinheiten, Anwendungsbereich Spiele): Kleinmotorik kontrollieren und steuern, Fäden erkunden, einfädeln, sticken, formen. Material: Zählbare Stoffe, Garne, Ton; Werkzeug: Schere, Sticknadel; Verfahren: fädeln, sticken, knoten, formen. [[oot 12]]
+- **Wurfball „Wassergeist trifft Feuerball“:** Schnüre und Bänder an einem Ende zusammennähen und auf eine Stoffecke des Baumwollquadrates legen – die diagonal gegenüberliegende Ecke der Baumwollfläche darüberlegen und zusammennähen (ganzer Ablauf bei [Knoten, Kordel, Zopf und Fadenlegen](#/thema/werken/knoten-flechten)). [[oot 28]]
 
 ### Weitere Ideen
 - **Nähführerschein:** Einfädeln, Knoten, Vorstich, Vernähen, Knopf. [[ohne Beleg]]

@@ -28,15 +28,15 @@ Die fünf Rechtschreibstrategien heißen:
 
 Um diese fünf Rechtschreibstrategien sicher und erfolgreich anwenden zu können, brauchst du sehr viel Übung. Trainiere sie also regelmäßig, zum Beispiel jeden Tag 15 Minuten.
 
-### Die wichtigsten Rechtschreibstrategien [[gwb 202–205]]
-Die folgenden Strategien helfen dir dabei, richtig zu schreiben. Schau sie dir genau an und entscheide bei jedem Wort, das du schreiben willst, welche Strategie dir hilft.
-1. **Mitsprechen:** Bei vielen Wörtern kannst du hören, wie man sie schreibt, wenn du sie deutlich sprichst.
-2. **Nachdenken:** Nachdenken und Knobeln helfen dir, wenn du nicht genau weißt, wie ein Wort geschrieben wird.
+### Die wichtigsten Rechtschreibstrategien
+Die folgenden Strategien helfen dir dabei, richtig zu schreiben. Schau sie dir genau an und entscheide bei jedem Wort, das du schreiben willst, welche Strategie dir hilft. [[gwb 202]]
+1. **Mitsprechen:** Bei vielen Wörtern kannst du hören, wie man sie schreibt, wenn du sie deutlich sprichst. [[gwb 202]]
+2. **Nachdenken:** Nachdenken und Knobeln helfen dir, wenn du nicht genau weißt, wie ein Wort geschrieben wird. [[gwb 203]]
 3. **Merken:** Manche Wörter musst du dir merken.
-4. **Nachschlagen:** Bist du unsicher, wie ein Wort geschrieben wird, hilft dir das Nachschlagen im Wörterbuch.
-5. **Kontrollieren:** Kontrolliere, was du geschrieben hast. Wenn du Fehler entdeckst, musst du die Wörter verbessern.
+4. **Nachschlagen:** Bist du unsicher, wie ein Wort geschrieben wird, hilft dir das Nachschlagen im Wörterbuch. [[gwb 204]]
+5. **Kontrollieren:** Kontrolliere, was du geschrieben hast. Wenn du Fehler entdeckst, musst du die Wörter verbessern. [[gwb 205]]
 
-Beim Nachdenken fragt das Wörterbuch: Groß oder klein? – b oder p, d oder t, g oder k? – Ein oder zwei Konsonanten? – ä oder e, äu oder eu? – Verschiedene Wortbausteine?
+Beim Nachdenken fragt das Wörterbuch: Groß oder klein? – b oder p, d oder t, g oder k? – Ein oder zwei Konsonanten? – ä oder e, äu oder eu? – Verschiedene Wortbausteine? [[gwb 203]]
 
 ### FRESCH und Duden nebeneinander
 Zuordnung für den Unterricht [[ohne Beleg]]

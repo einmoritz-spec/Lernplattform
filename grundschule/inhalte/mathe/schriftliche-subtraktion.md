@@ -10,24 +10,24 @@ werkzeug: rechnen:schriftlich-minus
 schlagworte: schriftlich subtrahieren, Entbündeln, Auffüllen, Erweitern, Abziehen, Ergänzen, Minussprechweise, Plussprechweise, Wechsel-Trick, Übertrag, Minuend, Subtrahend
 ---
 ## Sachinfo
-### Schriftliches Rechnen [[pkbsr 2]] [[pkbbi2 1]]
-Beim schriftlichen Rechnen werden die Ausgangszahlen systematisch nach einem vorgegebenen Algorithmus miteinander verrechnet. Das bedeutet, dass es festgelegte Rechenschritte gibt, die immer nach einem bestimmten Muster ausgeführt werden. Hierbei rechnen die Kinder, im Vergleich zum halbschriftlichen Rechnen und Kopfrechnen, nicht mehr mit Zahlen, sondern mit Ziffern. Die Verfahren des schriftlichen Rechnens basieren auf dem **Stellenwert-** und dem **Bündelungsprinzip**.
+### Schriftliches Rechnen
+Beim schriftlichen Rechnen werden die Ausgangszahlen systematisch nach einem vorgegebenen Algorithmus miteinander verrechnet. Das bedeutet, dass es festgelegte Rechenschritte gibt, die immer nach einem bestimmten Muster ausgeführt werden. Hierbei rechnen die Kinder, im Vergleich zum halbschriftlichen Rechnen und Kopfrechnen, nicht mehr mit Zahlen, sondern mit Ziffern. Die Verfahren des schriftlichen Rechnens basieren auf dem **Stellenwert-** und dem **Bündelungsprinzip**. [[pkbsr 2]]
 
-Bei der verständnisbasierten Erarbeitung der schriftlichen Algorithmen sollte zudem auf die halbschriftlichen Rechenstrategien, aus denen sie abgeleitet werden können, zurückgegriffen werden. Ein solches verständnisvolles Erlernen kann dann besonders gut gelingen, wenn die Algorithmen nicht nur „beigebracht“ und nachvollzogen werden, sondern wenn Bezüge zu bereits Bekanntem und Verstandenem hergestellt werden.
+Bei der verständnisbasierten Erarbeitung der schriftlichen Algorithmen sollte zudem auf die halbschriftlichen Rechenstrategien, aus denen sie abgeleitet werden können, zurückgegriffen werden. Ein solches verständnisvolles Erlernen kann dann besonders gut gelingen, wenn die Algorithmen nicht nur „beigebracht“ und nachvollzogen werden, sondern wenn Bezüge zu bereits Bekanntem und Verstandenem hergestellt werden. [[pkbbi2 1]] [[pkbsr 2]]
 
-### Welche Verfahren gibt es? [[pkbbi2 2–3]] [[pkbmsk7b 144]]
-Bei der schriftlichen Subtraktion gibt es verschiedene Verfahren. Die verschiedenen Verfahren unterscheiden sich durch
+### Welche Verfahren gibt es?
+Bei der schriftlichen Subtraktion gibt es verschiedene Verfahren. Die verschiedenen Verfahren unterscheiden sich durch [[pkbbi2 2–3]]
 
-a) die Art der Berechnung der Differenz und der Sprechweise:
+a) die Art der Berechnung der Differenz und der Sprechweise: [[pkbbi2 3]]
 - **Abziehen** (Wegnehmen) in **Minus-Sprechweise** oder
 - **Ergänzen** (Hinzufügen) in **Plus-Sprechweise**
 
 b) die Art der Behandlung des Übertrags:
 - **Entbündeln**, auch ‚Borge-Technik‘ genannt,
-- gleichsinniges Verändern sowohl des Minuenden (der oberen Zahl) als auch des Subtrahenden (der unteren Zahl), auch ‚**Erweiterungs-Technik**‘ genannt oder
+- gleichsinniges Verändern sowohl des Minuenden (der oberen Zahl) als auch des Subtrahenden (der unteren Zahl), auch ‚**Erweiterungs-Technik**‘ genannt oder [[pkbbi2 3]]
 - **Auffüllen** des Subtrahenden zum Minuenden
 
-Die Auswahl der Technik ist der Lehrperson bei Einführung des schriftlichen Subtraktionsverfahrens in der Grundschule überlassen. In den Lehrplänen von Hessen, Thüringen und Sachsen-Anhalt ist ebenfalls kein Verfahren vorgeschrieben; Sachsen-Anhalt nennt schriftliche Subtraktion mit maximal zwei Subtrahenden, Thüringen mit bis zu zwei Subtrahenden.
+Die Auswahl der Technik ist der Lehrperson bei Einführung des schriftlichen Subtraktionsverfahrens in der Grundschule überlassen. In den Lehrplänen von Hessen, Thüringen und Sachsen-Anhalt ist ebenfalls kein Verfahren vorgeschrieben; Sachsen-Anhalt nennt schriftliche Subtraktion mit maximal zwei Subtrahenden, Thüringen mit bis zu zwei Subtrahenden. [[pkbmsk7b 144]]
 
 ### Entbündeln (Minus-Sprechweise) [[pkbbi2 4]] [[pkbsr 4]] [[pkbsasm 5]] [[pkbpsub 3]]
 Beim Entbündeln wird die Grundvorstellung der Subtraktion als „Wegnehmen“ (Abziehen) genutzt. Es wird hierbei durch ‚Wechseln‘ (oder ‚Eintauschen‘) gewährleistet, dass der Subtrahend (die untere Zahl) Stelle für Stelle vom Minuenden (der oberen Zahl) „weggenommen“ wird.
@@ -36,27 +36,27 @@ Der Algorithmus beginnt auch hier rechts: Zuerst werden die Einer, dann die Zehn
 
 Die ursprüngliche Ziffer des nächstgrößeren Stellenwerts im Minuenden wird durchgestrichen und die übrigbleibenden Hunderter werden darüber notiert. Somit ergeben sich nur Teilergebnisse, die größer oder gleich 0 sind. Die eigentliche Aufgabe bleibt beim Entbündeln – anders als beim Erweitern – gleich. In einigen Schulbüchern wird dieses Verfahren auch „Abziehen“ oder „Borgen“ genannt. Beim Entbündeln wird das Vorgehen entweder als „Wechseltrick“ oder „Eintausch-Trick“ bezeichnet. Diese beiden Namen waren die in der Erprobung von den Kindern am häufigsten genutzten.
 
-### Auffüllen (Plus-Sprechweise) [[pkbbi2 5–6]] [[pkbeauff 2]]
-Beim Auffüllen deutet man jede Subtraktionsaufgabe als Ergänzungsaufgabe, statt 526 – 283 wird 283 + __ = 526 gerechnet. Der Grundgedanke ist also das „Auffüllen“ des Subtrahenden (der unteren Zahl) zum Minuenden (zur oberen Zahl).
+### Auffüllen (Plus-Sprechweise) [[pkbbi2 6]] [[pkbeauff 2]]
+Beim Auffüllen deutet man jede Subtraktionsaufgabe als Ergänzungsaufgabe, statt 526 – 283 wird 283 + __ = 526 gerechnet. Der Grundgedanke ist also das „Auffüllen“ des Subtrahenden (der unteren Zahl) zum Minuenden (zur oberen Zahl). [[pkbbi2 5]]
 
-Auch hier wird von rechts nach links gerechnet: Man beginnt beim Subtrahenden: Zu den 3 Einern fügt man 3 Einer hinzu, so dass man zu den geforderten 6 Einern gelangt. Nun ergänzt man noch die 8 Zehner um 4, so dass man zu den geforderten 2 Zehnern kommt. Da man dabei den Hunderter (also 300) überschreitet, wird auch die Ziffer an der Hunderterstelle um Eins größer, im Beispiel wird die 2 zur 3. Dies vermerkt man in der schriftlichen Rechnung durch eine kleine „Übertrags-Eins“.
+Auch hier wird von rechts nach links gerechnet: Man beginnt beim Subtrahenden: Zu den 3 Einern fügt man 3 Einer hinzu, so dass man zu den geforderten 6 Einern gelangt. Nun ergänzt man noch die 8 Zehner um 4, so dass man zu den geforderten 2 Zehnern kommt. Da man dabei den Hunderter (also 300) überschreitet, wird auch die Ziffer an der Hunderterstelle um Eins größer, im Beispiel wird die 2 zur 3. Dies vermerkt man in der schriftlichen Rechnung durch eine kleine „Übertrags-Eins“. [[pkbbi2 5]]
 
-Für das Verständnis dieses Rechenweges ist es wichtig, dass beide Grundvorstellungen der Subtraktion, die des „Wegnehmens“ (Abziehens) und die des Ergänzens, möglichst von Klasse 1 an, gleichgewichtig im Unterricht thematisiert worden sind. In einigen Schulbüchern wird dieses Verfahren auch „Ergänzen“ genannt.
+Für das Verständnis dieses Rechenweges ist es wichtig, dass beide Grundvorstellungen der Subtraktion, die des „Wegnehmens“ (Abziehens) und die des Ergänzens, möglichst von Klasse 1 an, gleichgewichtig im Unterricht thematisiert worden sind. In einigen Schulbüchern wird dieses Verfahren auch „Ergänzen“ genannt. [[pkbbi2 5]]
 
-### Erweitern [[pkbeentb 1–2]] [[pkbmsk7b 144–145]]
-Beim Erweitern verändert man beide Zahlen: Weil man (bei 94 – 48) von 4 Einern 8 Einer nicht abziehen kann, rechnet man zu den 4 Einern 10 Einer hinzu. Jetzt kann man den Unterschied von 14 Einern und 8 Einern berechnen. Um dies auszugleichen, addiert man diese 10 Einer als einen Zehner dann auch zu den 4 Zehnern des Subtrahenden (der unteren Zahl). Man rechnet also eigentlich eine andere Aufgabe, in unserem Beispiel (94 + 10) – (48 + 10) = 104 – 58. Aufgrund der gleichsinnigen Veränderung bleibt das Ergebnis jedoch dasselbe.
+### Erweitern [[pkbmsk7b 144–145]]
+Beim Erweitern verändert man beide Zahlen: Weil man (bei 94 – 48) von 4 Einern 8 Einer nicht abziehen kann, rechnet man zu den 4 Einern 10 Einer hinzu. Jetzt kann man den Unterschied von 14 Einern und 8 Einern berechnen. Um dies auszugleichen, addiert man diese 10 Einer als einen Zehner dann auch zu den 4 Zehnern des Subtrahenden (der unteren Zahl). Man rechnet also eigentlich eine andere Aufgabe, in unserem Beispiel (94 + 10) – (48 + 10) = 104 – 58. Aufgrund der gleichsinnigen Veränderung bleibt das Ergebnis jedoch dasselbe. [[pkbeentb 1]]
 
-Der Erweiterungstechnik liegt das Gesetz der **Konstanz der Differenz** zugrunde. Vielen Kindern und auch vielen Erwachsenen fällt es schwer, dieses Verfahren zu verstehen. So kann es sein, dass die Kinder das Verfahren zwar ausführen können, jedoch nicht verstanden haben, wo die „kleine Eins da unten“ herkommt. Die verstehensbasierte Erarbeitung des Erweiterns fällt im Allgemeinen oft schwerer als die des Entbündelns.
+Der Erweiterungstechnik liegt das Gesetz der **Konstanz der Differenz** zugrunde. Vielen Kindern und auch vielen Erwachsenen fällt es schwer, dieses Verfahren zu verstehen. So kann es sein, dass die Kinder das Verfahren zwar ausführen können, jedoch nicht verstanden haben, wo die „kleine Eins da unten“ herkommt. Die verstehensbasierte Erarbeitung des Erweiterns fällt im Allgemeinen oft schwerer als die des Entbündelns. [[pkbeentb 2]]
 
-### Sprechweisen [[pkbmsk7b 144–145]]
-Entbündeln, Minussprechweise (935 – 364): „... 3 (Zehner) minus 6 (Zehner) geht nicht. Ich entbündele einen Hunderter, das sind 10 Zehner. Damit bleibt der Minuend / die obere Zahl insgesamt unverändert. 13 (Zehner) minus 6 (Zehner) gleich 7 (Zehner). 8 (Hunderter) minus 3 (Hunderter) gleich 5 (Hunderter).“
+### Sprechweisen
+Entbündeln, Minussprechweise (935 – 364): „... 3 (Zehner) minus 6 (Zehner) geht nicht. Ich entbündele einen Hunderter, das sind 10 Zehner. Damit bleibt der Minuend / die obere Zahl insgesamt unverändert. 13 (Zehner) minus 6 (Zehner) gleich 7 (Zehner). 8 (Hunderter) minus 3 (Hunderter) gleich 5 (Hunderter).“ [[pkbmsk7b 144]]
 
-Erweitern, Plussprechweise: „... 6 (Zehner) bis 3 (Zehner) geht nicht. Ich erweitere den Minuenden / die obere Zahl mit 10 (Zehnern) und den Subtrahenden / die untere Zahl mit 1 (Hunderter). Damit bleibt die Differenz insgesamt unverändert. 6 (Zehner) plus 7 (Zehner) gleich 13 (Zehner). 4 (Hunderter) plus 5 (Hunderter) gleich 9 (Hunderter).“
+Erweitern, Plussprechweise: „... 6 (Zehner) bis 3 (Zehner) geht nicht. Ich erweitere den Minuenden / die obere Zahl mit 10 (Zehnern) und den Subtrahenden / die untere Zahl mit 1 (Hunderter). Damit bleibt die Differenz insgesamt unverändert. 6 (Zehner) plus 7 (Zehner) gleich 13 (Zehner). 4 (Hunderter) plus 5 (Hunderter) gleich 9 (Hunderter).“ [[pkbmsk7b 145]]
 
-### Halbschriftlich und schriftlich vergleichen [[pkbsr 4]] [[pkbsasm 6]] [[pkbbi2 4–6]]
-Die schriftliche Subtraktion knüpft an die halbschriftliche Strategie „**Stellenweise**“ an. Da bei der schriftlichen Subtraktion mit dem Entbündelungsverfahren jedoch keine „negativen“ Teilergebnisse entstehen, kann das Vorgehen nur einer angepassten halbschriftlichen Rechnung gegenübergestellt werden. Bei 328 – 175 sind die entsprechenden Teilrechnungen beim halbschriftlichen Verfahren 120 – 70 = 50 und 200 – 100 = 100.
+### Halbschriftlich und schriftlich vergleichen [[pkbsasm 6]] [[pkbbi2 6]]
+Die schriftliche Subtraktion knüpft an die halbschriftliche Strategie „**Stellenweise**“ an. Da bei der schriftlichen Subtraktion mit dem Entbündelungsverfahren jedoch keine „negativen“ Teilergebnisse entstehen, kann das Vorgehen nur einer angepassten halbschriftlichen Rechnung gegenübergestellt werden. Bei 328 – 175 sind die entsprechenden Teilrechnungen beim halbschriftlichen Verfahren 120 – 70 = 50 und 200 – 100 = 100. [[pkbsr 4]]
 
-Im Unterrichtsmaterial wird das schriftliche Entbündelungs-Verfahren der verwandten halbschriftlichen Strategie ‚Stellenweise mit Wechseln‘ (‚Wechsel-Trick‘) gegenübergestellt, das Auffüll-Verfahren der Strategie ‚stellengerecht Ergänzen‘. Für das Entbündeln sollten Zehner-System-Blöcke (Dienes-Material) und die Strich-Punkt-Darstellung, für das Ergänzen der Rechenstrich als ‚Forschermittel‘ genutzt werden. Der Forscherauftrag lautet: „Was ist gleich? Was ist verschieden?“
+Im Unterrichtsmaterial wird das schriftliche Entbündelungs-Verfahren der verwandten halbschriftlichen Strategie ‚Stellenweise mit Wechseln‘ (‚Wechsel-Trick‘) gegenübergestellt, das Auffüll-Verfahren der Strategie ‚stellengerecht Ergänzen‘. Für das Entbündeln sollten Zehner-System-Blöcke (Dienes-Material) und die Strich-Punkt-Darstellung, für das Ergänzen der Rechenstrich als ‚Forschermittel‘ genutzt werden. Der Forscherauftrag lautet: „Was ist gleich? Was ist verschieden?“ [[pkbbi2 4–5]]
 
 ### Nicht immer schriftlich [[pkbsr 2]] [[pkbsasm 7]]
 Beispielsweise bietet es sich bei der Aufgabe 701 – 698 an, die halbschriftliche Strategie des Ergänzens zu nutzen (von 698 bis zur 701 fehlen 3), anstatt das schriftliche Verfahren zu nutzen, das bei dieser Aufgabe durch den zweimal erforderlichen Übertrag vergleichsweise aufwendig und fehleranfällig ist. Das schriftliche Rechnen stellt dabei keinesfalls die „beste“ Methode dar.
@@ -64,15 +64,15 @@ Beispielsweise bietet es sich bei der Aufgabe 701 – 698 an, die halbschriftlic
 > Bei der schriftlichen Subtraktion gibt es verschiedene Verfahren. Es sollte das im Unterricht verwendete Verfahren genutzt werden.
 
 ## Typische Fehler
-### Aus Mathe sicher können [[pkbmsk7b 146–147]]
-- Es wird konsequent die kleinere minus die größere Ziffer gerechnet (631 – 579 = 148).
-- Der Übertrag wird nicht berücksichtigt (726 – 351 = 475).
-- Es wird von links nach rechts gerechnet; der Übertrag wird in der rechts anliegenden Spalte berücksichtigt (726 – 351 = 474).
-- Die Überträge werden erst in der höchsten Stelle berücksichtigt (845 – 347 = 408).
-- Fehlvorstellung, dass bei der Subtraktion zweier Nullen ein Übertrag entsteht (909 – 401 = 408).
-- Fehlvorstellung, dass sich die Null immer durchsetzt (687 – 280 = 400).
-- Bei unterschiedlicher Stellenzahl wird eine Null hinter die kürzere Zahl geschrieben, damit die Zahlen gleich lang sind (847 – 63 als 847 – 630 = 217).
-- Die höchste Stelle im Minuenden wird nicht mehr berücksichtigt, da im Subtrahenden keine Ziffer gegeben ist (1850 – 141 = 709).
+### Aus Mathe sicher können [[pkbmsk7b 146]]
+- Es wird konsequent die kleinere minus die größere Ziffer gerechnet (631 – 579 = 148). [[pkbmsk7b 147]]
+- Der Übertrag wird nicht berücksichtigt (726 – 351 = 475). [[pkbmsk7b 147]]
+- Es wird von links nach rechts gerechnet; der Übertrag wird in der rechts anliegenden Spalte berücksichtigt (726 – 351 = 474). [[pkbmsk7b 147]]
+- Die Überträge werden erst in der höchsten Stelle berücksichtigt (845 – 347 = 408). [[pkbmsk7b 147]]
+- Fehlvorstellung, dass bei der Subtraktion zweier Nullen ein Übertrag entsteht (909 – 401 = 408). [[pkbmsk7b 147]]
+- Fehlvorstellung, dass sich die Null immer durchsetzt (687 – 280 = 400). [[pkbmsk7b 147]]
+- Bei unterschiedlicher Stellenzahl wird eine Null hinter die kürzere Zahl geschrieben, damit die Zahlen gleich lang sind (847 – 63 als 847 – 630 = 217). [[pkbmsk7b 147]]
+- Die höchste Stelle im Minuenden wird nicht mehr berücksichtigt, da im Subtrahenden keine Ziffer gegeben ist (1850 – 141 = 709). [[pkbmsk7b 147]]
 
 ### Weitere
 - Kinder, die zu Hause ein anderes Verfahren gezeigt bekommen, mischen die Übertragstechniken. [[ohne Beleg]]

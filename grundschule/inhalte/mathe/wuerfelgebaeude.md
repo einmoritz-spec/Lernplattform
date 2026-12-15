@@ -18,15 +18,15 @@ Das Kind ist in der Lage, ...
 - einem (Würfel-)Gebäude Seitenansichten zuzuordnen.
 - die Körperanzahl in (Würfel-)Gebäuden anhand von Schrägbildern zu bestimmen.
 
-### Bauen mit Würfeln [[pkckbau 2–3]]
-Beim Bauen mit Würfeln steht zunächst das konkrete Operieren mit vorhandenen Objekten im dreidimensionalen Raum im Mittelpunkt. Dazu gehören das **Zusammensetzen, Ordnen, Umordnen und Zählen** von Würfeln. Während einige Kinder das Würfelgebäude konkret bauen, lösen sich andere vom Material und beginnen mit der Zeit, mental mit den Würfeln zu operieren.
+### Bauen mit Würfeln
+Beim Bauen mit Würfeln steht zunächst das konkrete Operieren mit vorhandenen Objekten im dreidimensionalen Raum im Mittelpunkt. Dazu gehören das **Zusammensetzen, Ordnen, Umordnen und Zählen** von Würfeln. Während einige Kinder das Würfelgebäude konkret bauen, lösen sich andere vom Material und beginnen mit der Zeit, mental mit den Würfeln zu operieren. [[pkckbau 2]]
 
-Die Komplexität der Würfelgebäude lässt sich variieren durch
+Die Komplexität der Würfelgebäude lässt sich variieren durch [[pkckbau 3]]
 - die Anzahl der verwendeten Würfel,
-- die Anzahl der Stockwerke übereinander und die Anzahl der gebauten Reihen nebeneinander sowie hintereinander,
+- die Anzahl der Stockwerke übereinander und die Anzahl der gebauten Reihen nebeneinander sowie hintereinander, [[pkckbau 3]]
 - die Lage verdeckter/nicht sichtbarer Würfel.
 
-Zum Nachbauen können als Vorlage dienen: ein Würfelgebäude, eine Zeichnung oder ein Schrägbild (Foto/Zeichnung) oder ein Bauplan (bewerteter Grundriss).
+Zum Nachbauen können als Vorlage dienen: ein Würfelgebäude, eine Zeichnung oder ein Schrägbild (Foto/Zeichnung) oder ein Bauplan (bewerteter Grundriss). [[pkckbau 3]]
 
 ### Bauregeln [[pkcwg2 1–2]] [[pkckbau 2, 8]]
 Damit alle über vergleichbare Würfelgebäude sprechen können, werden Bauregeln vereinbart: **„Fläche an Fläche“, „Kante an Kante“ und „Alle Würfel berühren sich“**. Die Würfel berühren sich nur mit der gesamten Fläche, es gibt keine Überlappungen. Es ist wichtig, auch Kante an Kante zu bauen, sonst können keine Baupläne erstellt werden. Eine **Bauunterlage** (z. B. eine CD-Hülle mit einem Gitternetz in der Größe der Bauwürfel) begrenzt die Baufläche, hilft, die Regeln einzuhalten, und das Würfelgebäude kann später besser transportiert werden.
@@ -36,10 +36,10 @@ Beim Nachbauen nach selbst geschriebenen Bauanleitungen stellen Kinder fest, das
 
 Die Übertragung des dreidimensionalen Gebäudes in eine zweidimensionale Zeichnung kann Schwierigkeiten bereiten: Die Zahlen des Bauplanes stehen in den Kästchen übereinander, liegen auf dem Tisch allerdings hintereinander. An einfachen Würfelgebäuden und zugehörigen Bauplänen kann der Unterschied verdeutlicht werden.
 
-### Seitenansichten [[pkcksei 2–6]]
-Beim Bauen nach drei vorgegebenen Seitenansichten müssen diese zunächst passend angeordnet werden, sodass sich **spiegelverkehrte Ansichten gegenüberliegen**. Aus den Seitenansichten wird abgeleitet: „Wie viele Würfel liegen nebeneinander, hintereinander und übereinander?“
+### Seitenansichten [[pkcksei 3–5]]
+Beim Bauen nach drei vorgegebenen Seitenansichten müssen diese zunächst passend angeordnet werden, sodass sich **spiegelverkehrte Ansichten gegenüberliegen**. Aus den Seitenansichten wird abgeleitet: „Wie viele Würfel liegen nebeneinander, hintereinander und übereinander?“ [[pkcksei 2]]
 
-Je nach Würfelgebäude geben die Seitenansichten nicht eindeutig Aufschluss über den Aufbau; dann können sich die Würfelgebäude unterscheiden („versteckte Würfel“). Eine eindeutige Lösung für ein Würfelgebäude entsteht nur dann, wenn dieses lediglich in einer Reihe der Bauunterlage gebaut wird, d. h. wenn zwei gegenüberliegende Seitenansichten lediglich eine Spalte füllen. Dadurch können keine „versteckten“ Würfel entstehen.
+Je nach Würfelgebäude geben die Seitenansichten nicht eindeutig Aufschluss über den Aufbau; dann können sich die Würfelgebäude unterscheiden („versteckte Würfel“). Eine eindeutige Lösung für ein Würfelgebäude entsteht nur dann, wenn dieses lediglich in einer Reihe der Bauunterlage gebaut wird, d. h. wenn zwei gegenüberliegende Seitenansichten lediglich eine Spalte füllen. Dadurch können keine „versteckten“ Würfel entstehen. [[pkcksei 6]]
 
 ### Bauplan und Ansichten im Vergleich
 Ein Bauplan beschreibt ein Würfelgebäude, das nach den Bauregeln gebaut ist, **vollständig**: Für jedes Feld steht fest, wie hoch der Turm dort ist. Seitenansichten und eine einfache Draufsicht (nur der Umriss von oben) reichen dagegen nicht immer: Würfel, die von allen Seiten verdeckt sind, zeigt keine Ansicht. [[ohne Beleg]]
@@ -58,12 +58,12 @@ Beim Suchen der Vierlinge machen die Kinder die Erfahrung, dass man nur dann ein
 > Bauplan: Die Quadrate zeigen den Grundriss, die Zahlen sagen, wie viele Würfel dort übereinander stehen.
 
 ## Typische Fehler
-### Aus PIKAS [[pkckbau 3–4]] [[pkckbes 4]] [[pkcksei 3]] [[pkcgag 36–37]]
-- Im Bauplan stehen die Zahlen in den Kästchen übereinander, auf dem Tisch liegen die Würfel aber hintereinander – das wird verwechselt.
-- Verdeckte Würfel werden übersehen; vor dem Bauen die Anzahl der benötigten Würfel ermitteln und verdeckte Würfel durch Nachbauen und Veränderung der Perspektive verdeutlichen.
-- In Bauanleitungen ist „daneben“ zu ungenau: „Das Wort ‚daneben‘ hat oft nicht geholfen, weil ich nicht genau wusste, wo neben. Das muss man genau erklären, z. B. links neben den zweiten Würfel.“
-- Liegt die Karte mit der Seitenansicht flach auf dem Tisch vor dem Gebäude, muss sie erst gedanklich aufgerichtet werden – Karten deshalb aufrecht hinstellen.
-- Bei „Wie viele Würfel sind es?“ zu einem Bild gibt es oft mehr als eine Antwort, weil Würfel verdeckt sein können: „Piko behauptet, dass das zweite Gebäude aus 5 Würfeln besteht. Kira meint, dass es nur 4 Würfel sind. Können beide Recht haben?“
+### Aus PIKAS [[pkcgag 36]]
+- Im Bauplan stehen die Zahlen in den Kästchen übereinander, auf dem Tisch liegen die Würfel aber hintereinander – das wird verwechselt. [[pkckbau 4]]
+- Verdeckte Würfel werden übersehen; vor dem Bauen die Anzahl der benötigten Würfel ermitteln und verdeckte Würfel durch Nachbauen und Veränderung der Perspektive verdeutlichen. [[pkckbau 3]]
+- In Bauanleitungen ist „daneben“ zu ungenau: „Das Wort ‚daneben‘ hat oft nicht geholfen, weil ich nicht genau wusste, wo neben. Das muss man genau erklären, z. B. links neben den zweiten Würfel.“ [[pkckbes 4]]
+- Liegt die Karte mit der Seitenansicht flach auf dem Tisch vor dem Gebäude, muss sie erst gedanklich aufgerichtet werden – Karten deshalb aufrecht hinstellen. [[pkcksei 3]]
+- Bei „Wie viele Würfel sind es?“ zu einem Bild gibt es oft mehr als eine Antwort, weil Würfel verdeckt sein können: „Piko behauptet, dass das zweite Gebäude aus 5 Würfeln besteht. Kira meint, dass es nur 4 Würfel sind. Können beide Recht haben?“ [[pkcgag 37]]
 
 ### Weitere
 - Vorder- und Seitenansicht werden verwechselt. [[ohne Beleg]]

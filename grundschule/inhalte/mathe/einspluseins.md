@@ -10,13 +10,13 @@ werkzeug: rechnen:plus20, rechnen:minus20, zwanzigerfeld
 schlagworte: Addition, Subtraktion, Zehnerübergang, Tauschaufgabe, Umkehraufgabe, Nachbaraufgabe, Kernaufgaben, Verdopplungsaufgaben, Hilfsaufgaben, nicht zählendes Rechnen
 ---
 ## Sachinfo
-### Einspluseins und Einsminuseins [[pkarsv 36]] [[pka11b 1]]
-Das kleine Einspluseins und – häufig vernachlässigt, aber kaum minder wichtig – das kleine Einsminuseins sind zentrale Unterrichtsinhalte des ersten Schuljahres. Spätestens am Ende der Schuleingangsphase sollen alle Kinder die Aufgaben des kleinen Einspluseins automatisiert wiedergeben und deren Umkehrungen sicher ableiten können. Das funktioniert besser, wenn sie vorab hinreichend Gelegenheit hatten, zu verstehen und zu vernetzen.
+### Einspluseins und Einsminuseins
+Das kleine Einspluseins und – häufig vernachlässigt, aber kaum minder wichtig – das kleine Einsminuseins sind zentrale Unterrichtsinhalte des ersten Schuljahres. Spätestens am Ende der Schuleingangsphase sollen alle Kinder die Aufgaben des kleinen Einspluseins automatisiert wiedergeben und deren Umkehrungen sicher ableiten können. Das funktioniert besser, wenn sie vorab hinreichend Gelegenheit hatten, zu verstehen und zu vernetzen. [[pkarsv 36]]
 
-Erst nach einer ausgiebigen Phase anschaulichen Arbeitens sollte mit den Kindern geübt werden, alle Aufgaben des kleinen Einspluseins (von 1+1 bis 10+10) auch ohne Material immer sicherer und schneller auszurechnen – bis hin zum Automatisieren.
+Erst nach einer ausgiebigen Phase anschaulichen Arbeitens sollte mit den Kindern geübt werden, alle Aufgaben des kleinen Einspluseins (von 1+1 bis 10+10) auch ohne Material immer sicherer und schneller auszurechnen – bis hin zum Automatisieren. [[pka11b 1]]
 
-### Grundvorstellungen von Plus und Minus [[pkarsv 24]] [[pkaw20av 1]] [[pkaw20sv 1]]
-Beim Hinzufügen wird einer Menge von Objekten eine weitere hinzugefügt, während beim Zusammenfassen zwei Mengen zusammengelegt und beim Vergleichen zwei Mengen durch Addition verglichen werden. Bei der Grundvorstellung des Abziehens werden Objekte weggenommen, sodass ein Rest entsteht, während beim Ergänzen ein Unterschied dynamisch und beim Vergleichen statisch bestimmt wird.
+### Grundvorstellungen von Plus und Minus [[pkaw20av 1]] [[pkaw20sv 1]]
+Beim Hinzufügen wird einer Menge von Objekten eine weitere hinzugefügt, während beim Zusammenfassen zwei Mengen zusammengelegt und beim Vergleichen zwei Mengen durch Addition verglichen werden. Bei der Grundvorstellung des Abziehens werden Objekte weggenommen, sodass ein Rest entsteht, während beim Ergänzen ein Unterschied dynamisch und beim Vergleichen statisch bestimmt wird. [[pkarsv 24]]
 
 | Vorstellung | Beispiel |
 |---|---|
@@ -25,9 +25,9 @@ Beim Hinzufügen wird einer Menge von Objekten eine weitere hinzugefügt, währe
 | Vergleichen (Addition) | Im Haus sind 5 Kinder. Im Garten sind 3 Kinder mehr. Wie viele Kinder sind im Garten? |
 | Abziehen | Anna hat 15 Sticker, sie verschenkt 3. Wie viele Sticker hat sie jetzt? |
 | Ergänzen | Milena hat 9 €, eine Fahrkarte kostet 11 €. Wie viel Euro benötigt Milena noch, um eine Fahrkarte kaufen zu können? |
-| Vergleichen (Subtraktion) | Jan hat 6 Bonbons. Maren hat 4 Bonbons. Wie viele Bonbons hat Jan mehr? |
+| Vergleichen (Subtraktion) | Jan hat 6 Bonbons. Maren hat 4 Bonbons. Wie viele Bonbons hat Jan mehr? [[pkarsv 24]] |
 
-Natürlich sollen die Schülerinnen und Schüler nicht lernen, die unterschiedlichen Grundvorstellungen explizit zu benennen. Verfügt ein Kind beispielsweise bei der Addition nur über die Grundvorstellung des dynamischen Hinzufügens, so könnte es durchaus Schwierigkeiten bei Aufgaben des eher statischen Vergleichens bekommen.
+Natürlich sollen die Schülerinnen und Schüler nicht lernen, die unterschiedlichen Grundvorstellungen explizit zu benennen. Verfügt ein Kind beispielsweise bei der Addition nur über die Grundvorstellung des dynamischen Hinzufügens, so könnte es durchaus Schwierigkeiten bei Aufgaben des eher statischen Vergleichens bekommen. [[pkarsv 24]]
 
 ### Verstehen mit Material [[pkarsv 36]]
 Das Arbeiten mit Material (Zwanzigerfeld, Rechenrahmen, Zwanzigerkette, ...) steht dabei im Vordergrund. Die Aufgabe 6 + 8 beispielsweise kann mit Hilfe von Material ganz unterschiedlich gelöst werden:
@@ -38,30 +38,30 @@ Das Arbeiten mit Material (Zwanzigerfeld, Rechenrahmen, Zwanzigerkette, ...) ste
 
 Es ist erstens nicht wichtiger, dass die Kinder verständig rechnen, als dass sie sicher rechnen. Zweitens sollte man nicht von allen Kindern verlangen, dass sie jede Aufgabe auf vier verschiedenen Wegen lösen können. Die Nutzung von Material ist insbesondere auch bei der Subtraktion von besonderer Bedeutung, auch weil sich die Subtraktion bildlich kaum eindeutig darstellen lässt. Denn man kann ein Bild, das die Subtraktion darstellen soll, in der Regel auch als Addition deuten.
 
-### Kernaufgaben: die einfachen Aufgaben [[pkabk 11]] [[pkaakh 1]] [[pkaskh 1]]
-Zu den einfachen Aufgaben können bei der Addition die Aufgaben mit 10 als Ergebnis (Zerlegungen der 10), Aufgaben mit 10 als erstem oder zweitem Summanden (Hinzufügen eines Zehnerstreifens), die Verdopplungsaufgaben, Aufgaben mit 1 als erstem oder zweitem Summanden (Hinzufügen eines Plättchens) und Aufgaben mit 5 als erstem oder zweitem Summanden (durch Rückgriff auf die Fünferstruktur) gezählt werden. Bei der Erarbeitung dieser Kernaufgaben sollten die Strukturen eines Aufgabentyps am Zwanzigerfeld erarbeitet und gefestigt werden.
+### Kernaufgaben: die einfachen Aufgaben [[pkaakh 1]]
+Zu den einfachen Aufgaben können bei der Addition die Aufgaben mit 10 als Ergebnis (Zerlegungen der 10), Aufgaben mit 10 als erstem oder zweitem Summanden (Hinzufügen eines Zehnerstreifens), die Verdopplungsaufgaben, Aufgaben mit 1 als erstem oder zweitem Summanden (Hinzufügen eines Plättchens) und Aufgaben mit 5 als erstem oder zweitem Summanden (durch Rückgriff auf die Fünferstruktur) gezählt werden. Bei der Erarbeitung dieser Kernaufgaben sollten die Strukturen eines Aufgabentyps am Zwanzigerfeld erarbeitet und gefestigt werden. [[pkabk 11]]
 
-Bei der Subtraktion sind die Kernaufgaben die Aufgaben mit den Subtrahenden 0, 1, 5 und 10, mit dem Minuenden 10 und die Halbierungsaufgaben. Halbierungsaufgaben stellen die Umkehrung der Verdopplungsaufgaben dar und sind Kernaufgaben, weil sie häufig von den Kindern leichter automatisiert werden können.
+Bei der Subtraktion sind die Kernaufgaben die Aufgaben mit den Subtrahenden 0, 1, 5 und 10, mit dem Minuenden 10 und die Halbierungsaufgaben. Halbierungsaufgaben stellen die Umkehrung der Verdopplungsaufgaben dar und sind Kernaufgaben, weil sie häufig von den Kindern leichter automatisiert werden können. [[pkaskh 1]]
 
-### Ableiten statt Abzählen [[pkarsv 38]] [[pka11t 1–2]]
-Ein zentrales Ziel besteht darin, dass die Lernenden lernen, wie sie sich Ergebnisse von Aufgaben aus anderen beherrschten Aufgaben ableiten können. Das Ergebnis der Aufgabe 9 + 2 kann beispielsweise abgeleitet werden aus den Aufgaben 8 + 2, 9 + 1 oder 10 + 2.
-- **Nachbaraufgaben:** Bei diesen Nachbaraufgaben-Strategien wird einer der beiden Summanden um 1 verändert.
-- **Doppel-Nachbaraufgaben:** Bei anderen Aufgaben könnte es hilfreich sein, beide Summanden um 1 zu verändern (aus 6 + 7 wird z. B. 5 + 6).
-- **Ausgleichsaufgaben:** Eine weitere Strategie verändert einen Summanden um 1 und den anderen gegensinnig ebenfalls um 1, so dass das Resultat gleichbleibt (aus 9 + 4 wird 10 + 3; Konstanz der Summe).
-- **Zehnerstopp:** 7 + 6 wird gelöst durch 7 + 3; + 3.
+### Ableiten statt Abzählen [[pka11t 2]]
+Ein zentrales Ziel besteht darin, dass die Lernenden lernen, wie sie sich Ergebnisse von Aufgaben aus anderen beherrschten Aufgaben ableiten können. Das Ergebnis der Aufgabe 9 + 2 kann beispielsweise abgeleitet werden aus den Aufgaben 8 + 2, 9 + 1 oder 10 + 2. [[pkarsv 38]]
+- **Nachbaraufgaben:** Bei diesen Nachbaraufgaben-Strategien wird einer der beiden Summanden um 1 verändert. [[pkarsv 38]]
+- **Doppel-Nachbaraufgaben:** Bei anderen Aufgaben könnte es hilfreich sein, beide Summanden um 1 zu verändern (aus 6 + 7 wird z. B. 5 + 6). [[pkarsv 38]]
+- **Ausgleichsaufgaben:** Eine weitere Strategie verändert einen Summanden um 1 und den anderen gegensinnig ebenfalls um 1, so dass das Resultat gleichbleibt (aus 9 + 4 wird 10 + 3; Konstanz der Summe). [[pkarsv 38]]
+- **Zehnerstopp:** 7 + 6 wird gelöst durch 7 + 3; + 3. [[pkarsv 38]]
 
-Nachbaraufgaben, Doppel-Nachbaraufgaben und Ausgleichsaufgaben kann man unter dem Oberbegriff der Hilfsaufgaben zusammenfassen. Soll nun z. B. die Aufgabe 7 + 8 gelöst werden, kann das Ergebnis vorteilhaft über das bekannte Ergebnis einer „benachbarten“ Verdopplungsaufgabe (7 + 7 = 14 oder 8 + 8 = 16) erschlossen werden. Dieser Rechenweg wird als „Verdoppeln +1 (oder −1)“ oder auch als „Fastverdoppeln“ bezeichnet. Auch die 14 Aufgaben, deren erster oder zweiter Summand eine 9 ist (2 + 9 … 8 + 9 und 9 + 2 … 9 + 8), können durch das Nutzen der Nachbarschaft zu den Aufgaben mit 10 beziehungshaltig gelöst werden: 4 + 9 = 4 + 10 – 1; 9 + 7 = 10 + 7 – 1. 20 von 32 Aufgaben mit Zehnerübergang können mithilfe von Nachbaraufgaben gelöst werden.
+Nachbaraufgaben, Doppel-Nachbaraufgaben und Ausgleichsaufgaben kann man unter dem Oberbegriff der Hilfsaufgaben zusammenfassen. Soll nun z. B. die Aufgabe 7 + 8 gelöst werden, kann das Ergebnis vorteilhaft über das bekannte Ergebnis einer „benachbarten“ Verdopplungsaufgabe (7 + 7 = 14 oder 8 + 8 = 16) erschlossen werden. Dieser Rechenweg wird als „Verdoppeln +1 (oder −1)“ oder auch als „Fastverdoppeln“ bezeichnet. Auch die 14 Aufgaben, deren erster oder zweiter Summand eine 9 ist (2 + 9 … 8 + 9 und 9 + 2 … 9 + 8), können durch das Nutzen der Nachbarschaft zu den Aufgaben mit 10 beziehungshaltig gelöst werden: 4 + 9 = 4 + 10 – 1; 9 + 7 = 10 + 7 – 1. 20 von 32 Aufgaben mit Zehnerübergang können mithilfe von Nachbaraufgaben gelöst werden. [[pka11t 1]]
 
 > Nicht Einzelaufgaben automatisieren, sondern Ableitungsstrategien. (Michael Gaidoschik)
 
 ### Zählendes Rechnen [[pkarsv 38]]
 Die zählende Lösung von einfachen Additions- und Subtraktionsaufgaben ist zu Beginn der Grundschulzeit ein ganz normales und erwartbares Vorgehen. Das verfestigte zählende Rechnen deutlich über den Anfang des 2. Schuljahres hinaus gilt jedoch als ein deutliches Anzeichen für besondere Schwierigkeiten beim Rechnenlernen. Zählendes Rechnen ist zeitaufwändig insbesondere in größeren Zahlenräumen, konzentrationsaufwändig, weil sowohl die Aufgabe als auch die Zählprozesse gleichzeitig im Kurzzeitgedächtnis behalten werden müssen, sowie fehleranfällig aufgrund hoher Merkleistung oder durch sog. Plus- oder Minus-1-Fehler.
 
-### Aufgabenbeziehungen und Rechengesetze [[pkarsv 28]] [[pkagah 1]] [[pkagsh 1]]
-- **Tauschaufgaben** beruhen auf dem Kommutativgesetz. Vertauscht man die beiden Summanden, bleibt die Summe gleich (9 + 2 = 2 + 9). Das Kommutativgesetz gilt nicht für die Subtraktion (7 – 3 ist ungleich 3 – 7).
-- **Umkehraufgaben:** Die Subtraktion stellt die Umkehroperation der Addition dar. Durch gezieltes Umkehren können Zahlzusammenhänge erkannt und genutzt werden.
-- **Analogieaufgaben** erleichtern das Rechnen im ZR 20, da Geübtes aus dem ZR 10 übertragen und zum Lösen der Aufgaben im höheren ZR genutzt werden kann, wenn kein Zehnerübergang notwendig ist.
-- **Drei Summanden:** Werden die drei Summanden geschickt nacheinander addiert, ergeben zwei Summanden zusammen zunächst 10. Dadurch wird die Aufgabe zu einer einprägsameren Kernaufgabe (10 + X) und der Zehnerübergang wird leichter bewältigt.
+### Aufgabenbeziehungen und Rechengesetze
+- **Tauschaufgaben** beruhen auf dem Kommutativgesetz. Vertauscht man die beiden Summanden, bleibt die Summe gleich (9 + 2 = 2 + 9). Das Kommutativgesetz gilt nicht für die Subtraktion (7 – 3 ist ungleich 3 – 7). [[pkarsv 28]] [[pkagah 1]]
+- **Umkehraufgaben:** Die Subtraktion stellt die Umkehroperation der Addition dar. Durch gezieltes Umkehren können Zahlzusammenhänge erkannt und genutzt werden. [[pkagsh 1]]
+- **Analogieaufgaben** erleichtern das Rechnen im ZR 20, da Geübtes aus dem ZR 10 übertragen und zum Lösen der Aufgaben im höheren ZR genutzt werden kann, wenn kein Zehnerübergang notwendig ist. [[pkagah 1]] [[pkagsh 1]]
+- **Drei Summanden:** Werden die drei Summanden geschickt nacheinander addiert, ergeben zwei Summanden zusammen zunächst 10. Dadurch wird die Aufgabe zu einer einprägsameren Kernaufgabe (10 + X) und der Zehnerübergang wird leichter bewältigt. [[pkagah 1]]
 
 ### Üben [[pkarsv 52–55]] [[pka11b 2]]
 Die aus Sicht von PIKAS vier Haupttypen des Übens sind grundlegendes, vernetzendes, entdeckendes und sicherndes Üben. Im Anschluss an die Phasen des grundlegenden, vernetzenden und des entdeckenden Übens schließt sich die sogenannte Automatisierungsphase an, die also am Ende des Lernprozesses anzusiedeln ist. Für das selbstständige Üben sollte jedem Kind eine kleine Übungskartei zur Verfügung gestellt werden. Auf der Vorderseite steht die Plusaufgabe, auf der Rückseite der Karten stehen immer die Ergebnisse. [[mat pka11v:1]] [[mat pka11u:1]]
@@ -101,15 +101,15 @@ Kennst du schon **6 + 6 = 12**? Dann weißt du auch **6 + 7**. Das ist nur eins 
 - ★★★ Rechne 6 + 1, 5 + 2, 4 + 3. Was fällt dir auf? Erkläre mit Plättchen. => Immer 7: Die erste Zahl wird um 1 kleiner, die zweite um 1 größer – ein Plättchen wird nur umgedreht.
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkarsv 25, 27, 29, 37, 39]] [[pka11t 2–5]] [[pka11b 2]] [[pkaw20pp 1]] [[pkaw20av 1]]
+### Aus PIKAS [[pkarsv 29]] [[pka11t 3–5]] [[pka11b 2]] [[pkaw20pp 1]]
 - **1+1- und 1−1-Kartei:** An der Tafel werden die Karten vermischt in die Mitte gehängt und gemeinsam mit den Kindern nach ‚einfach’ und ‚schwierig’ sortiert. Die Kinder begründen dabei ihre Entscheidung, z. B. „6 + 6 ist einfach. Das ist eine Verdopplungsaufgabe.“ Anschließend wird gemeinsam versucht, die schwierigen Aufgaben von einfachen abzuleiten: 7 + 8 = 7 + 7 + 1 oder 7 + 3 + 5 oder 8 + 8 – 1. [[mat pka11u:1]]
 - **Übungskartei:** Kartensatz I mit Aufgaben, deren Ergebnisse kleiner oder gleich zehn sind; Kartensatz II mit den Aufgaben, deren Ergebnis größer als zehn ist. Das Kind sortiert die Karten in einer Lernbox nach Schwierigkeitsgrad. [[mat pka11v:1]]
-- **Zahlen als Zusammensetzung aus Zahlen:** Fingerbilder mit der Kraft der Fünf („Das sind 7 Finger. Ich zeige 5 Finger und 2 Finger.“), anschließend Aufgabenfamilien aus der Zerlegung 7 = 5 + 2.
-- **Einspluseinstafel:** Orientierungsübungen („Welche Aufgabe liegt links neben / rechts neben / über / unter der Aufgabe 7 + 7?“), Ausschnitte der Tafel mit 25 Aufgabenkärtchen zusammensetzen, dann Verdopplungsaufgaben und ihre vier Nachbaraufgaben vergleichen.
+- **Zahlen als Zusammensetzung aus Zahlen:** Fingerbilder mit der Kraft der Fünf („Das sind 7 Finger. Ich zeige 5 Finger und 2 Finger.“), anschließend Aufgabenfamilien aus der Zerlegung 7 = 5 + 2. [[pkarsv 37]]
+- **Einspluseinstafel:** Orientierungsübungen („Welche Aufgabe liegt links neben / rechts neben / über / unter der Aufgabe 7 + 7?“), Ausschnitte der Tafel mit 25 Aufgabenkärtchen zusammensetzen, dann Verdopplungsaufgaben und ihre vier Nachbaraufgaben vergleichen. [[pka11t 2]]
 - **Entdeckerpäckchen:** Mit Hilfe von Forschermitteln (Farben, Pfeile, Plättchen) richten die Lernenden ihren Blick auf Beziehungen zwischen Aufgaben (6 + 1 = 7, 5 + 2 = 7, 4 + 3 = 7). [[mat pkagas:1]]
-- **Darstellungen vernetzen:** „Warum passt das Bild/die Situation zu der Rechnung 3 + 5 = 8? Passt es auch zu 8 – 5 = 3? Warum (nicht)?“; Drei-Bild-Geschichten zur Addition oder Subtraktion nutzen; Spiel ‚Minustrio‘ (Minusaufgabe – Zwanzigerfeld – selbstgemaltes Bild).
-- Additionsaufgaben in Alltagssituationen finden und beschreiben (z. B. im Klassenraum, in Wimmelbildern); Rechengeschichten erzählen und ggf. szenisch nachspielen.
-- Üben mit dem Vierphasenmodell; Blitzrechnen-Material; Zahlenmauern und Zahlenketten.
+- **Darstellungen vernetzen:** „Warum passt das Bild/die Situation zu der Rechnung 3 + 5 = 8? Passt es auch zu 8 – 5 = 3? Warum (nicht)?“; Drei-Bild-Geschichten zur Addition oder Subtraktion nutzen; Spiel ‚Minustrio‘ (Minusaufgabe – Zwanzigerfeld – selbstgemaltes Bild). [[pkarsv 25, 27]]
+- Additionsaufgaben in Alltagssituationen finden und beschreiben (z. B. im Klassenraum, in Wimmelbildern); Rechengeschichten erzählen und ggf. szenisch nachspielen. [[pkaw20av 1]]
+- Üben mit dem Vierphasenmodell; Blitzrechnen-Material; Zahlenmauern und Zahlenketten. [[pkarsv 39]]
 
 ### Weitere Ideen
 - **Rechenkonferenz:** Drei Kinder erklären, wie sie 7 + 8 gerechnet haben – verdoppeln, über die 10, mit der 5. [[ohne Beleg]]

@@ -9,10 +9,10 @@ buch: pkarsv 28–29, 38, 40, 53 | pkabk 3–4, 8–9 | pka1x1 2 | pka1d1 2–3 
 schlagworte: Kommutativgesetz, Assoziativgesetz, Distributivgesetz, Konstanzgesetz, Tauschaufgabe, gegensinniges Verändern, gleichsinniges Verändern, Punkt vor Strich, Klammern, geschickt rechnen
 ---
 ## Sachinfo
-### Aufgabenbeziehungen nutzen [[pkabk 8–9]] [[pkarsv 28]]
-Lernende nutzen Beziehungen zwischen einzelnen Aufgaben/Rechenoperationen. Dieses ist Grundvoraussetzung für das Erlernen von Ableitungs- bzw. Rechenstrategien. Grundlagen bilden hier die Rechengesetze wie das Kommutativgesetz (2 + 9 = 9 + 2), das Assoziativgesetz (8 + 5 = 8 + (2 + 3)) oder das Distributivgesetz (6 · 8 = 5 · 8 + 1 · 8) ebenso wie die Zusammenhänge zur jeweiligen Umkehroperation.
+### Aufgabenbeziehungen nutzen [[pkabk 9]]
+Lernende nutzen Beziehungen zwischen einzelnen Aufgaben/Rechenoperationen. Dieses ist Grundvoraussetzung für das Erlernen von Ableitungs- bzw. Rechenstrategien. Grundlagen bilden hier die Rechengesetze wie das Kommutativgesetz (2 + 9 = 9 + 2), das Assoziativgesetz (8 + 5 = 8 + (2 + 3)) oder das Distributivgesetz (6 · 8 = 5 · 8 + 1 · 8) ebenso wie die Zusammenhänge zur jeweiligen Umkehroperation. [[pkabk 8]]
 
-Die Lernenden können diese verwenden, ohne die Gesetze in der allgemeinen Formulierung kennen zu müssen.
+Die Lernenden können diese verwenden, ohne die Gesetze in der allgemeinen Formulierung kennen zu müssen. [[pkarsv 28]]
 
 ### Die Rechengesetze im Überblick [[pkarsv 28]]
 | Gesetz | Bedeutung | Beispiel |
@@ -34,13 +34,13 @@ Das Kommutativgesetz gilt nicht für die Subtraktion (7 – 3 ist ungleich 3 –
 ### Zusammenhänge zwischen den Rechenoperationen [[pkarsv 28]]
 Die Multiplikation beispielsweise kann man als wiederholte Addition gleicher Summanden verstehen (4 · 7 = 7 + 7 + 7 + 7). Sie bildet gleichzeitig die Umkehroperation der Division, was die Lösung von Divisionsaufgaben mit Hilfe der Multiplikation zu einer häufig zu beobachtenden Lösungsstrategie macht (36 : 4 = 9, weil 9 · 4 = 36).
 
-### Rechengesetze beim Rechnen nutzen [[pkarsv 38, 40, 53]] [[pka1x1 2]] [[pka1d1 2–3]]
-- **Einspluseins:** Eine Strategie verändert einen Summanden um 1 und den anderen gegensinnig ebenfalls um 1, so dass das Resultat gleichbleibt (aus 9 + 4 wird 10 + 3; Konstanz der Summe).
-- **Einmaleins:** Zentrale Grundlagen für die Ableitung einzelner Aufgaben ist die Einsicht in das Kommutativ- und Distributivgesetz der Multiplikation.
-- **Einsdurcheins:** Um Divisionsaufgaben mithilfe von Nachbaraufgaben und dem schrittweisen Rechnen lösen zu können, ist eine Einsicht in das Distributivgesetz grundlegend (48 : 8 ist 40 : 8 + 8 : 8). Mithilfe des gleichsinnigen Veränderns des Dividenden und Divisors können die Kinder außerdem das Konstanzgesetz des Quotienten üben und festigen (250 : 5 = 500 : 10 = 50).
-- **Größere Zahlräume:** Mit Hilfsaufgaben lassen sich durch eine kleine Variation weitere Aufgaben berechnen: 7 · 5 = 5 · 5 + 2 · 5; 12 · 5 = 10 · 5 + 2 · 5; 72 · 5 = 50 · 5 + 20 · 5 + 2 · 5.
+### Rechengesetze beim Rechnen nutzen [[pka1d1 2]]
+- **Einspluseins:** Eine Strategie verändert einen Summanden um 1 und den anderen gegensinnig ebenfalls um 1, so dass das Resultat gleichbleibt (aus 9 + 4 wird 10 + 3; Konstanz der Summe). [[pkarsv 38]]
+- **Einmaleins:** Zentrale Grundlagen für die Ableitung einzelner Aufgaben ist die Einsicht in das Kommutativ- und Distributivgesetz der Multiplikation. [[pka1x1 2]]
+- **Einsdurcheins:** Um Divisionsaufgaben mithilfe von Nachbaraufgaben und dem schrittweisen Rechnen lösen zu können, ist eine Einsicht in das Distributivgesetz grundlegend (48 : 8 ist 40 : 8 + 8 : 8). Mithilfe des gleichsinnigen Veränderns des Dividenden und Divisors können die Kinder außerdem das Konstanzgesetz des Quotienten üben und festigen (250 : 5 = 500 : 10 = 50). [[pka1d1 3]]
+- **Größere Zahlräume:** Mit Hilfsaufgaben lassen sich durch eine kleine Variation weitere Aufgaben berechnen: 7 · 5 = 5 · 5 + 2 · 5; 12 · 5 = 10 · 5 + 2 · 5; 72 · 5 = 50 · 5 + 20 · 5 + 2 · 5. [[pkarsv 53]]
 
-Beim Ausnutzen von Zusammenhängen entfalten die Rechengesetze ihre volle Kraft, und es wird deutlich, dass diese über Einspluseins & Co. hinaus den gesamten Rechenunterricht durchziehen.
+Beim Ausnutzen von Zusammenhängen entfalten die Rechengesetze ihre volle Kraft, und es wird deutlich, dass diese über Einspluseins & Co. hinaus den gesamten Rechenunterricht durchziehen. [[pkarsv 40]]
 
 ### Klammern und Rechenreihenfolge
 Was in **Klammern** steht, wird zuerst gerechnet. **Punkt vor Strich** bedeutet: Mal und Geteilt werden vor Plus und Minus gerechnet: 3 + 4 · 5 = 23, aber (3 + 4) · 5 = 35. Der Rechenbaum und farbige Markierungen helfen, die Reihenfolge zu sehen. Typisches Missverständnis: Kinder rechnen strikt von links nach rechts. [[ohne Beleg]]
@@ -48,8 +48,8 @@ Was in **Klammern** steht, wird zuerst gerechnet. **Punkt vor Strich** bedeutet:
 > Am Punktefeld sieht man das Verteilungsgesetz: Ein Rechteck lässt sich in zwei Rechtecke zerschneiden – 7 · 6 sind 5 Sechser und 2 Sechser.
 
 ## Typische Fehler
-### Aus PIKAS [[pkabk 3–4]]
-- Lisa rechnet 14 · 23 = 212: Sie überträgt eine Vorgehensweise auf die Multiplikation, die bei der Addition gut funktioniert, nämlich die Verrechnung von Zehnern mit Zehnern und Einern mit Einern. Nach dem Distributivgesetz müssen aber auch Zehner mit Einern und Einer mit Zehnern multipliziert werden (vier Teilprodukte).
+### Aus PIKAS [[pkabk 4]]
+- Lisa rechnet 14 · 23 = 212: Sie überträgt eine Vorgehensweise auf die Multiplikation, die bei der Addition gut funktioniert, nämlich die Verrechnung von Zehnern mit Zehnern und Einern mit Einern. Nach dem Distributivgesetz müssen aber auch Zehner mit Einern und Einer mit Zehnern multipliziert werden (vier Teilprodukte). [[pkabk 3]]
 
 ### Weitere
 - Tauschen bei Minus: 3 − 8 = 8 − 3. Es kommt häufig vor, dass Kinder das Kommutativgesetz der Addition auf die Subtraktion übertragen; sie müssen inhaltlich verstehen, warum das Vertauschen bei der Subtraktion (7 − 5 ist nicht das gleiche wie 5 − 7) „nicht geht“, und es nicht einfach auswendig lernen. [[pkepkov 1]]

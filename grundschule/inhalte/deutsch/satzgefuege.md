@@ -34,25 +34,25 @@ Der Nebensatz kann **nicht allein stehen**; er ergibt nur mit einem Hauptsatz ei
 
 Der Nebensatz kann **hinter**, **vor** oder **eingeschoben** in den Hauptsatz stehen: *Weil ich nicht zu spät kommen will, bin ich so früh dran.* Haupt- und Nebensatz werden durch **Komma** getrennt.
 
-### Relativsatz [[gsg 120–121]]
-Der Relativsatz ist ein Nebensatz, der mit einem **Relativpronomen** (*der, die, das*) beginnt. Es bezieht sich auf ein Wort im Hauptsatz, steht oft direkt dahinter und stimmt in Geschlecht und Zahl mit ihm überein: *Dort sitzt ein Junge, der auf den Bus wartet.* Den Fall bestimmt seine Rolle im Nebensatz (*dessen, dem, den*); oft steht eine Präposition davor (*auf dem ich sonst sitze*).
+### Relativsatz [[gsg 121]]
+Der Relativsatz ist ein Nebensatz, der mit einem **Relativpronomen** (*der, die, das*) beginnt. Es bezieht sich auf ein Wort im Hauptsatz, steht oft direkt dahinter und stimmt in Geschlecht und Zahl mit ihm überein: *Dort sitzt ein Junge, der auf den Bus wartet.* Den Fall bestimmt seine Rolle im Nebensatz (*dessen, dem, den*); oft steht eine Präposition davor (*auf dem ich sonst sitze*). [[gsg 120]]
 
 ### Indirekter Fragesatz [[gsg 122]]
 Er wird mit denselben Fragewörtern eingeleitet wie die direkte Frage oder mit *ob*, ist ein Nebensatz und endet mit **Punkt**: *Wie spät ist es?* → *Ich weiß nicht, wie spät es ist.*
 
-### Auf einen Blick: Satzformen [[gsg 133, 135]]
+### Auf einen Blick: Satzformen
 | Satzform | Aufbau | Beispiel |
 |---|---|---|
 | **Einfacher Satz** | Hauptsatz | Leo deckt den Tisch. |
 | **Zusammengesetzter Satz** | Hauptsatz + Hauptsatz | Leo deckt den Tisch und seine Schwester holt die Zeitung. |
-| | Hauptsatz + Nebensatz | Leo deckt den Tisch, während seine Schwester die Zeitung holt. |
+| | Hauptsatz + Nebensatz | Leo deckt den Tisch, während seine Schwester die Zeitung holt. [[gsg 133]] |
 
 | Satz | Erklärung | Beispiel |
 |---|---|---|
 | **Hauptsatz** | Der Hauptsatz kann für sich alleine stehen. | Leos Schwester holt die Zeitung. |
 | **Nebensatz** | Der Nebensatz kann nicht für sich alleine stehen. Er wird mit einem Hauptsatz verknüpft. | Leos Schwester holt die Zeitung, weil sie neugierig auf den Sportteil ist. |
 | **Relativsatz** | Der Relativsatz ist ein Nebensatz. Er kann nicht alleine stehen. Er wird durch ein Relativpronomen (bezügliches Fürwort) eingeleitet. Relativpronomen sind der, die, das. | Leos Schwester holt die Zeitung, die schon im Briefkasten liegt. |
-| **Indirekter Fragesatz** | Der indirekte Fragesatz ist ein Nebensatz. Er kann nicht alleine stehen. Eingeleitet wird er mit den gleichen Fragepronomen und Fragewörtern wie der direkte Fragesatz. Am Ende eines indirekten Fragesatzes steht ein Punkt. | Einigt euch, wer den Sportteil zuerst liest. |
+| **Indirekter Fragesatz** | Der indirekte Fragesatz ist ein Nebensatz. Er kann nicht alleine stehen. Eingeleitet wird er mit den gleichen Fragepronomen und Fragewörtern wie der direkte Fragesatz. Am Ende eines indirekten Fragesatzes steht ein Punkt. | Einigt euch, wer den Sportteil zuerst liest. [[gsg 135]] |
 
 ### Im Unterricht
 Satzgefüge machen Texte genauer und abwechslungsreicher als Reihen mit „und dann“. Die Verbstellung am Ende des Nebensatzes ist ein gutes Erkennungszeichen; das Komma lernen Kinder über diese Regel. Bindewörter sind im Arbeitsblatt-Editor **rosa** markiert. [[ohne Beleg]]

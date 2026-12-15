@@ -9,8 +9,8 @@ buch: gsg 62–71, 116–119, 124–125
 schlagworte: Präposition, Verhältniswort, Lagewort, Adverb, Umstandswort, Zahlwort, Numerale, Konjunktion, Bindewort, unveränderliche Wörter, Wo, Wohin
 ---
 ## Sachinfo
-### Wörter, die sich nicht verändern [[gsg 124–125]]
-Neben Nomen, Verben, Adjektiven, Artikeln und Pronomen gibt es Wortarten, die ihre Form **nicht verändern**: **Präpositionen** (*in, an, um, auf, wegen, bei, durch*), **Adverbien** (*sehr, jetzt, überall, draußen, oft, gern*), **Konjunktionen** (*weil, als, nachdem, dass, wenn*) und die unveränderlichen **Fragewörter** (*wo, wann, warum, wie*).
+### Wörter, die sich nicht verändern [[gsg 124]]
+Neben Nomen, Verben, Adjektiven, Artikeln und Pronomen gibt es Wortarten, die ihre Form **nicht verändern**: **Präpositionen** (*in, an, um, auf, wegen, bei, durch*), **Adverbien** (*sehr, jetzt, überall, draußen, oft, gern*), **Konjunktionen** (*weil, als, nachdem, dass, wenn*) und die unveränderlichen **Fragewörter** (*wo, wann, warum, wie*). [[gsg 125]]
 
 ### Präposition (Verhältniswort) [[gsg 62–65]]
 Präpositionen treten immer mit einem anderen Wort auf und beschreiben, in welchem **Verhältnis** Menschen oder Dinge zueinander stehen – nach **Ort/Richtung** (*auf, in, aus, hinter, vor, neben, unter, über, zu, nach*), **Zeit** (*um, ab, bis, seit, während*), **Grund** (*trotz, wegen, dank*) oder **Art und Weise** (*mit, ohne, für*). Sie verändern ihre Form nie, **bestimmen aber den Fall** des folgenden Wortes:

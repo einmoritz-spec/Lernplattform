@@ -19,13 +19,13 @@ Das Messprinzip lässt sich für die Größe Gewicht an einer **Balkenwaage** er
 
 Vorsicht bei den Vorsilben: Bei Längen und Volumina wird mit „Milli“ das Tausendstel der Basiseinheit bezeichnet, bei der Masse hingegen nicht (hier ist das Kilogramm die Basiseinheit).
 
-### Messen und Größenvorstellungen [[pkdwgm 1]] [[pkdwgroessen 1]] [[pkdwmessen 1]]
-Ein wichtiges Ziel des Mathematikunterrichts der Grundschule ist der Aufbau tragfähiger Größenvorstellungen. Somit müssen die Kinder vor allem in unterschiedlichen Sachkontexten Vorstellungen zu zentralen Größen wie Längen, Gewicht, Zeit, Geld oder Volumen entwickeln und dabei auch mit ihren Maßzahlen und Einheiten umgehen, diese verwenden und mit ihnen rechnen. Dem Schätzen und vielfältigen Messprozessen kommt dabei eine zentrale Bedeutung zu. Durch (zunehmend exakte) Messungen sollen Größen bestimmt und Schätzungen validiert werden, um so die Größenvorstellungen zu vertiefen und zu festigen.
+### Messen und Größenvorstellungen [[pkdwgroessen 1]]
+Ein wichtiges Ziel des Mathematikunterrichts der Grundschule ist der Aufbau tragfähiger Größenvorstellungen. Somit müssen die Kinder vor allem in unterschiedlichen Sachkontexten Vorstellungen zu zentralen Größen wie Längen, Gewicht, Zeit, Geld oder Volumen entwickeln und dabei auch mit ihren Maßzahlen und Einheiten umgehen, diese verwenden und mit ihnen rechnen. Dem Schätzen und vielfältigen Messprozessen kommt dabei eine zentrale Bedeutung zu. Durch (zunehmend exakte) Messungen sollen Größen bestimmt und Schätzungen validiert werden, um so die Größenvorstellungen zu vertiefen und zu festigen. [[pkdwgm 1]]
 
 Das Kind ist in der Lage, …
-- eine Maßeinheit situationsgerecht zum Messen auszuwählen (für Längen, Zeitspannen, Gewichte, Volumina und Datenmengen).
+- eine Maßeinheit situationsgerecht zum Messen auszuwählen (für Längen, Zeitspannen, Gewichte, Volumina und Datenmengen). [[pkdwmessen 1]]
 - Größen in der ausgewählten Maßeinheit anzugeben.
-- die Maßzahl in Verbindung mit der verwendeten Maßeinheit zu nennen und zu verstehen.
+- die Maßzahl in Verbindung mit der verwendeten Maßeinheit zu nennen und zu verstehen. [[pkdwmessen 1]]
 
 ### Masse und Gewicht
 Im Alltag sagen wir „Gewicht“, fachlich meint man die **Masse** (in g, kg, t). Das Gewicht ist die Kraft, mit der ein Körper zur Erde gezogen wird. Für die Grundschule genügt: Wir **wiegen** und sprechen vom Gewicht, die Einheiten sind g, kg und t. [[ohne Beleg]]
@@ -80,10 +80,10 @@ Ein kleines Auto wiegt ungefähr **1 Tonne** – das sind 1 000 kg!
 - ★★★ 6 gleiche Murmeln und ein 20-g-Stück wiegen zusammen 50 g. Wie schwer ist eine Murmel? => 5 g
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkddinohinw 1–3]] [[pkdwmessen 1]] [[pkdkdsup3 1]]
+### Aus PIKAS [[pkddinohinw 1–3]]
 - **Dinosaurier-Steckbriefe:** Informationen über Gewicht, Größe etc. der unterschiedlichen Dinosaurier sammeln, in einer tabellarischen Übersicht festhalten und mit Größenangaben rechnen (z. B. schwerster Dinosaurier?, um wie viel schwerer?). [[mat pkdstego:1]]
-- **Konkrete Messerfahrungen sammeln:** verschiedene Größen mit Messgeräten bestimmen und dokumentieren; zu einer vorgegebenen Maßeinheit passende Messgeräte auswählen und miteinander vergleichen; Skalierungen von Messgeräten korrekt deuten und beschreiben.
-- **„Kann das stimmen?“ zum Körpergewicht:** Die Personen in einem Aufzug dürfen zusammen höchstens 300 Kilogramm wiegen. Damit die ganze Klasse mit dem Aufzug fahren kann, muss dieser mehr als zehnmal fahren. Kann das stimmen?
+- **Konkrete Messerfahrungen sammeln:** verschiedene Größen mit Messgeräten bestimmen und dokumentieren; zu einer vorgegebenen Maßeinheit passende Messgeräte auswählen und miteinander vergleichen; Skalierungen von Messgeräten korrekt deuten und beschreiben. [[pkdwmessen 1]]
+- **„Kann das stimmen?“ zum Körpergewicht:** Die Personen in einem Aufzug dürfen zusammen höchstens 300 Kilogramm wiegen. Damit die ganze Klasse mit dem Aufzug fahren kann, muss dieser mehr als zehnmal fahren. Kann das stimmen? [[pkdkdsup3 1]]
 - **Domino „Gewichte“** zu zweit oder alleine spielen; die Bilder benennen, die Wörter vorlesen. [[mat pkddomgew:1]]
 
 ### Aus primakom [[pkepkgew 1]] [[pkepkgv 1]]

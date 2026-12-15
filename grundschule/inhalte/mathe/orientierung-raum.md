@@ -9,16 +9,16 @@ buch: pkcwro 1 | pkcwrv 1 | pkcwvw 1 | pkcgag 14–18 | pkcsom 1–2 | pkcwnb 1 
 schlagworte: Lagebegriffe, links, rechts, oben, unten, vor, hinter, neben, zwischen, Wege beschreiben, Perspektive, Pläne, Raumwahrnehmung, Raumvorstellung, räumliches Denken, visuelle Wahrnehmung
 ---
 ## Sachinfo
-### Raumorientierung und Raumvorstellung [[pkcwro 1]] [[pkcwnb 1]]
-Räumliches Vorstellungsvermögen entwickelt sich bei Kindern besonders stark im Grundschulalter, weshalb eine Förderung dieser Kompetenzen ein Ziel des Mathematikunterrichts ist. Empirisch belegt ist, dass sich das Raumvorstellungsvermögen im Alter von **sieben bis dreizehn Jahren** besonders stark entwickelt. Durch konkrete Handlungen am Material und mentale Handlungen nehmen Kinder die **Lage und Veränderung der Lage** von Objekten wahr und setzen diese in Beziehung zueinander. Weiterhin werden verschiedene Darstellungen zueinander in Beziehung gesetzt (z. B. Baupläne, Seitenansichten und die realen Objekte).
+### Raumorientierung und Raumvorstellung [[pkcwnb 1]]
+Räumliches Vorstellungsvermögen entwickelt sich bei Kindern besonders stark im Grundschulalter, weshalb eine Förderung dieser Kompetenzen ein Ziel des Mathematikunterrichts ist. Empirisch belegt ist, dass sich das Raumvorstellungsvermögen im Alter von **sieben bis dreizehn Jahren** besonders stark entwickelt. Durch konkrete Handlungen am Material und mentale Handlungen nehmen Kinder die **Lage und Veränderung der Lage** von Objekten wahr und setzen diese in Beziehung zueinander. Weiterhin werden verschiedene Darstellungen zueinander in Beziehung gesetzt (z. B. Baupläne, Seitenansichten und die realen Objekte). [[pkcwro 1]]
 
-### Wahrnehmen – Vorstellen – Denken [[pkcgag 14–16]]
-Raumvorstellung als räumliches Vorstellungsvermögen umfasst **Raumwahrnehmung – Raumvorstellung – Räumliches Denken** (Besuden):
-- **Raumwahrnehmung:** Wahrnehmung konkret vorhandener Objekte, Handlungen, Situationen, Merkmale … Die mentale Anstrengung richtet sich auf Wahrnehmung, Analyse und Interpretation des Wahrgenommenen.
-- **Raumvorstellung:** Mentales Reproduzieren nicht mehr vorhandener Objekte, Handlungen, Situationen, Merkmale …
-- **Räumliches Denken:** Mentales Operieren mit nicht mehr vorhandenen Objekten, Handlungen, Situationen, Merkmalen …
+### Wahrnehmen – Vorstellen – Denken
+Raumvorstellung als räumliches Vorstellungsvermögen umfasst **Raumwahrnehmung – Raumvorstellung – Räumliches Denken** (Besuden): [[pkcgag 14]]
+- **Raumwahrnehmung:** Wahrnehmung konkret vorhandener Objekte, Handlungen, Situationen, Merkmale … Die mentale Anstrengung richtet sich auf Wahrnehmung, Analyse und Interpretation des Wahrgenommenen. [[pkcgag 15]]
+- **Raumvorstellung:** Mentales Reproduzieren nicht mehr vorhandener Objekte, Handlungen, Situationen, Merkmale … [[pkcgag 15]]
+- **Räumliches Denken:** Mentales Operieren mit nicht mehr vorhandenen Objekten, Handlungen, Situationen, Merkmalen … [[pkcgag 15]]
 
-„Anschaulich kann Raumvorstellung umschrieben werden als die Fähigkeit, in der Vorstellung räumlich zu sehen und räumlich zu denken. Sie geht über die sinnliche Wahrnehmung hinaus, indem die Sinneseindrücke nicht nur registriert, sondern auch gedanklich verarbeitet werden. So entstehen Vorstellungsbilder, die auch ohne das Vorhandensein der realen Objekte verfügbar sind.“ (Maier 1999, S. 14, zitiert nach PIKAS)
+„Anschaulich kann Raumvorstellung umschrieben werden als die Fähigkeit, in der Vorstellung räumlich zu sehen und räumlich zu denken. Sie geht über die sinnliche Wahrnehmung hinaus, indem die Sinneseindrücke nicht nur registriert, sondern auch gedanklich verarbeitet werden. So entstehen Vorstellungsbilder, die auch ohne das Vorhandensein der realen Objekte verfügbar sind.“ (Maier 1999, S. 14, zitiert nach PIKAS) [[pkcgag 16]]
 
 ### Fünf Teilaspekte der Raumvorstellung [[pkcsom 1–2]]
 Nach Grassmann u. a. lassen sich fünf Teilaspekte unterscheiden:
@@ -30,16 +30,16 @@ Nach Grassmann u. a. lassen sich fünf Teilaspekte unterscheiden:
 
 Raumvorstellung ist im Alltag von zentraler Bedeutung – etwa „wenn man gedanklich vorwegnimmt, wie Objekte eingepackt, eingeräumt oder transportiert werden“ oder wenn ein zugeworfener Ball gefangen werden soll.
 
-### Ziele im Unterricht [[pkcwrv 1]] [[pkcwvw 1]]
+### Ziele im Unterricht
 Das Kind ist in der Lage, ...
-- sich nach mündlichen Vorgaben oder anhand von analogen und digitalen Plänen im Raum zu orientieren und zu bewegen.
-- sich in andere Perspektiven gedanklich hineinzuversetzen und sich andere Raumlagen vorzustellen.
-- räumliche Anordnungen von Objekten und deren Beziehungen zueinander zu erfassen und aus der Vorstellung zu beschreiben.
-- ebene Figuren und Körper in der Vorstellung zu bewegen (z. B. zu drehen) und das Ergebnis der Bewegung vorherzusagen.
-- Auge und Körper (z. B. die Hand) zielgerichtet miteinander zu koordinieren.
-- aus einem komplexen Hintergrund bzw. einer Gesamtfigur eingebettete Teilfiguren zu erkennen und zu isolieren.
-- Figuren in verschiedenen Größen, Anordnungen, räumlichen Lagen oder Färbungen wiederzuerkennen und von anderen Figuren zu unterscheiden.
-- Beziehungen zwischen räumlichen Objekten zu erkennen und in Relation zum (eigenen / fremden) Standort beschreiben zu können.
+- sich nach mündlichen Vorgaben oder anhand von analogen und digitalen Plänen im Raum zu orientieren und zu bewegen. [[pkcwrv 1]]
+- sich in andere Perspektiven gedanklich hineinzuversetzen und sich andere Raumlagen vorzustellen. [[pkcwrv 1]]
+- räumliche Anordnungen von Objekten und deren Beziehungen zueinander zu erfassen und aus der Vorstellung zu beschreiben. [[pkcwrv 1]]
+- ebene Figuren und Körper in der Vorstellung zu bewegen (z. B. zu drehen) und das Ergebnis der Bewegung vorherzusagen. [[pkcwrv 1]]
+- Auge und Körper (z. B. die Hand) zielgerichtet miteinander zu koordinieren. [[pkcwvw 1]]
+- aus einem komplexen Hintergrund bzw. einer Gesamtfigur eingebettete Teilfiguren zu erkennen und zu isolieren. [[pkcwvw 1]]
+- Figuren in verschiedenen Größen, Anordnungen, räumlichen Lagen oder Färbungen wiederzuerkennen und von anderen Figuren zu unterscheiden. [[pkcwvw 1]]
+- Beziehungen zwischen räumlichen Objekten zu erkennen und in Relation zum (eigenen / fremden) Standort beschreiben zu können. [[pkcwvw 1]]
 
 ### Lagebeziehungen genau beschreiben [[pkckbes 4–7]]
 Lagebeziehungen müssen nicht nur verstanden, sondern auch **sprachlich ausgedrückt** werden: auf, unter, links neben, rechts neben, vor, hinter, zwischen. „Daneben“ allein reicht oft nicht – „Das muss man genau erklären, z. B. links neben den zweiten Würfel.“ Lokale Präpositionen werden mit konkreten Handlungen verknüpft („Stelle den zweiten Würfel rechts neben den ersten Würfel.“) und durch Bilder und farbige Würfel verdeutlicht („Der rote Würfel liegt rechts neben dem lila Würfel.“).
@@ -77,11 +77,11 @@ Ein Trick für **links**: Halte beide Hände vor dich, die Handrücken zu dir. D
 - ★★★ Drei Gegenstände stehen auf dem Tisch. Zeichne, was das Kind auf der anderen Seite sieht. => links und rechts sind vertauscht, vorne und hinten auch
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkcwrv 1]] [[pkcwvw 1]] [[pkcgag 17]]
-- **Lagepläne und Wegbeschreibungen** analog und digital erstellen und zur Orientierung nutzen.
-- **Eigene Raum-Lage:** die eigene Raum-Lage wahrnehmen und nach Anweisung verändern (Aktivität 48 der Kartei „Mathematik am Schulanfang“).
-- **„Du bist mein Spiegelbild“:** die eigene Lage im Raum mit der von anderen abgleichen (Aktivität 47 der Kartei „Mathematik am Schulanfang“).
-- **Visuelle Wahrnehmung:** Gegenstände in Wimmelbildern finden; Spiele wie Puzzles, „Ich sehe was, das du nicht siehst“, „Was fehlt?“, Stapelspiele, Perlen auffädeln, Labyrinthe mit dem Stift durchfahren, Nachspuren.
+### Aus PIKAS [[pkcgag 17]]
+- **Lagepläne und Wegbeschreibungen** analog und digital erstellen und zur Orientierung nutzen. [[pkcwrv 1]]
+- **Eigene Raum-Lage:** die eigene Raum-Lage wahrnehmen und nach Anweisung verändern (Aktivität 48 der Kartei „Mathematik am Schulanfang“). [[pkcwrv 1]]
+- **„Du bist mein Spiegelbild“:** die eigene Lage im Raum mit der von anderen abgleichen (Aktivität 47 der Kartei „Mathematik am Schulanfang“). [[pkcwrv 1]]
+- **Visuelle Wahrnehmung:** Gegenstände in Wimmelbildern finden; Spiele wie Puzzles, „Ich sehe was, das du nicht siehst“, „Was fehlt?“, Stapelspiele, Perlen auffädeln, Labyrinthe mit dem Stift durchfahren, Nachspuren. [[pkcwvw 1]]
 - **Würfelgebäude ordnen:** Fotos eines Würfelgebäudes aus vier Blickrichtungen in die Reihenfolge eines Rundgangs bringen – weil das Gebäude nicht real umrundet werden kann, wird die Raumvorstellung gefördert. [[mat pkcgab:1]]
 
 ### Weitere Ideen

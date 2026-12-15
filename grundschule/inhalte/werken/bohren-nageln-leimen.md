@@ -89,10 +89,10 @@ An den einzelnen Stationen überprüfst du die unterschiedlichen Eigenschaften v
 Die übrigen Stationen stehen bei [Sägen, Raspeln, Feilen, Schleifen](#/thema/werken/saegen-feilen-schleifen).
 
 ## Unterrichtsideen
-### Aus der Handreichung [[swk 22, 26, 31]]
-- **Wasserrad** (Arbeitsablaufplan): Bohren (durch den Lehrenden) – Bohrmaschine, Maschinenschraubstock; Teile verbinden – Unterlage, Holzleim, Pinsel, Schraubzwingen. Mehr bei [Energie](#/thema/werken/energie-kraftwerk).
-- **Holzkonstruktion für die Wasserkraftanlage:** Prüfen des Materials – Schleifen der Kanten – Verbinden der Teile (Unterlage, Holzleim, Pinsel, Schraubzwingen).
-- **Labyrinth:** Leisten und Platten fügen – Holzleim, Alleskleber (Gefahrstoffverordnung beachten!); Loch in Deck- und Zwischenplatte bohren (Lehrende) – Bohrmaschine, Maschinenschraubstock, Spiralbohrer für Kunststoffe; Platten fügen – Alleskleber, Schraubzwinge.
+### Aus der Handreichung
+- **Wasserrad** (Arbeitsablaufplan): Bohren (durch den Lehrenden) – Bohrmaschine, Maschinenschraubstock; Teile verbinden – Unterlage, Holzleim, Pinsel, Schraubzwingen. Mehr bei [Energie](#/thema/werken/energie-kraftwerk). [[swk 22]]
+- **Holzkonstruktion für die Wasserkraftanlage:** Prüfen des Materials – Schleifen der Kanten – Verbinden der Teile (Unterlage, Holzleim, Pinsel, Schraubzwingen). [[swk 26]]
+- **Labyrinth:** Leisten und Platten fügen – Holzleim, Alleskleber (Gefahrstoffverordnung beachten!); Loch in Deck- und Zwischenplatte bohren (Lehrende) – Bohrmaschine, Maschinenschraubstock, Spiralbohrer für Kunststoffe; Platten fügen – Alleskleber, Schraubzwinge. [[swk 31]]
 
 ### Weitere Ideen
 - **Nagelbrett-Bilder** (Fadenbilder mit Nägeln und Wolle). [[ohne Beleg]]

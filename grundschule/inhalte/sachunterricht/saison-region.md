@@ -14,7 +14,7 @@ Obst wächst bei uns nicht das ganze Jahr über. Im April blühen die ersten Erd
 
 Im Geschäft merkt man die Saison kaum, weil fast das ganze Jahr über Erdbeeren, Himbeeren, Äpfel oder Heidelbeeren angeboten werden. Wächst hier nichts, kommen sie zum Beispiel aus Südafrika, Chile, Marokko oder China. [[akl 4]]
 
-### Fachwörter [[ods 8]] [[akl 11–14]]
+### Fachwörter [[akl 11–14]]
 | Begriff | Bedeutung |
 |---|---|
 | **Freiland** | Obst und Gemüse wachsen unter freiem Himmel, nicht im warmen Gewächshaus. |
@@ -27,30 +27,30 @@ Im Geschäft merkt man die Saison kaum, weil fast das ganze Jahr über Erdbeeren
 | **Treibhausgase** | Dazu zählt Kohlendioxid (CO₂), das die Erde erwärmt; zu viel schadet dem Klima. |
 | **Südfrüchte** | Bananen, Mandarinen, Melonen wachsen nur im warmen Süden; viele kommen mit dem Schiff. Mangos verderben schnell und werden geflogen – schlecht fürs Klima. |
 | **Fair** | Fairer Handel: Arbeiterinnen und Arbeiter auf den Plantagen werden gerechter behandelt und bezahlt; das Zeichen gibt es bei Bananen, Schokolade, Kaffee und Tee. |
-| **Bio** | Besonders umweltfreundlich erzeugt, ohne künstlichen Dünger – gut für Boden, Insekten und andere Tiere. |
+| **Bio** | Besonders umweltfreundlich erzeugt, ohne künstlichen Dünger – gut für Boden, Insekten und andere Tiere. [[ods 8]] |
 
 ### Der Obst- und Gemüsekalender [[akl 3, 15]]
 Der Kalender zeigt, wie groß das **Angebot an heimischem Obst und Gemüse** in jedem Monat ist (sehr großes, großes, mittleres, kleines Angebot). Er gibt Orientierung und lässt Kompromisse zu. Von Oktober bis Mai beschränkt sich heimisches Obst auf **gelagerte Äpfel und Birnen** – davon gibt es aber viele Sorten. Im Winter sind Bananen und Apfelsinen eine willkommene Abwechslung; sie kommen mit dem Schiff und sind damit klimafreundlicher als geflogene Mangos oder Ananas. Auch ungesalzene Nüsse zählen als Obst; eine Nussportion ist mit 25 g aber viel kleiner als eine Apfelportion. [[ods 1]] [[akl 4]]
 ![Der Obstkalender für unser heimisches Obst (Grafik: Arnout van Son, Illustration: Dorothea Tust, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/saison/obstkalender.webp)
 ![Der Gemüsekalender für heimisches Gemüse (Grafik: Arnout van Son, Illustration: Dorothea Tust, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/saison/gemuesekalender.webp)
 
-### Regional ist die gute Wahl [[akl 2, 4]]
-**Regional** heißt: Erzeugung, Verarbeitung und Verbrauch liegen nah beieinander. Weite, klimaschädliche Transporte entfallen, und die lokale Wirtschaft wird gestärkt. Wer sieht, wie Lebensmittel wachsen und was Trockenheit, Hitze, Hagel oder Sturm für Erzeugerinnen und Erzeuger bedeuten, schätzt auch kleine, unperfekte Äpfel.
+### Regional ist die gute Wahl
+**Regional** heißt: Erzeugung, Verarbeitung und Verbrauch liegen nah beieinander. Weite, klimaschädliche Transporte entfallen, und die lokale Wirtschaft wird gestärkt. Wer sieht, wie Lebensmittel wachsen und was Trockenheit, Hitze, Hagel oder Sturm für Erzeugerinnen und Erzeuger bedeuten, schätzt auch kleine, unperfekte Äpfel. [[akl 2]]
 - Deutschland **importiert etwa 80 Prozent** seines Gemüses und Obstes; nur etwa 20 Prozent des Obstangebots stammt von hier. [[ods 1]] Selbst im Sommer kommen Erdbeeren, Tomaten und Bohnen oft von weit her, obwohl sie hier wachsen.
-- Jeder Transportkilometer verbraucht Energie und erzeugt Abgase. **Flugzeuge** stoßen besonders viel CO₂ aus, aber auch **LKW** quer durch Deutschland – und die **Sonderfahrt mit dem Auto** für drei Äpfel.
-- Regionale Produkte sind nicht leicht zu erkennen. Hofladen, Wochenmarkt und Erzeugerbetrieb helfen; im Supermarkt liegen regionale und importierte Möhren oft nebeneinander – genau hinschauen oder nachfragen.
-- **Faustregel:** Esst, was in der Nähe wächst, und fragt nach regionalem Obst und Gemüse.
+- Jeder Transportkilometer verbraucht Energie und erzeugt Abgase. **Flugzeuge** stoßen besonders viel CO₂ aus, aber auch **LKW** quer durch Deutschland – und die **Sonderfahrt mit dem Auto** für drei Äpfel. [[akl 4]]
+- Regionale Produkte sind nicht leicht zu erkennen. Hofladen, Wochenmarkt und Erzeugerbetrieb helfen; im Supermarkt liegen regionale und importierte Möhren oft nebeneinander – genau hinschauen oder nachfragen. [[akl 2]]
+- **Faustregel:** Esst, was in der Nähe wächst, und fragt nach regionalem Obst und Gemüse. [[akl 2]]
 
 ### Lose, unperfekt, bio, fair – jeder Schritt zählt [[akl 2, 4]] [[sas 15]]
 Möglichst regional und saisonal, unverpackt, bio und ohne Auto nach Hause transportiert – alles auf einmal geht oft nicht, aber jeder kleine Schritt zählt. Unverpackte Möhren aus der Nähe sind besser fürs Klima; sie müssen nicht Handelsklasse I sein. Einkaufsbeutel, Gemüsenetz und Frühstücksdose ersetzen Plastiktüten und Folien; eine Gurke hat eine Schale und braucht keine Folie. Faire Bananen sind eine gute Wahl. Druckstellen sind kein Grund zum Wegwerfen – das Obst schmeckt noch im Obstsalat oder in der Bananenmilch.
 
-### Saisonal genießen [[laf 73, 75]]
-Erdbeeren sind für viele ein typisches Symbol für den Sommer. Doch auch alle anderen Gemüse- und Obstarten haben jahreszeitlich bedingte Erntezeiten und sind in bestimmten Monaten besonders reichlich verfügbar. Darauf zu achten bringt Vorteile: Wer nach dem Saisonkalender kauft, bekommt Frisches und in der Regel regional Gewachsenes. Kurze Transportwege und kurze Lagerzeiten schonen Umwelt und Klima. Dazu kommt: Der Kauf von regionalem Gemüse und Obst hilft heimischen Betrieben.
+### Saisonal genießen
+Erdbeeren sind für viele ein typisches Symbol für den Sommer. Doch auch alle anderen Gemüse- und Obstarten haben jahreszeitlich bedingte Erntezeiten und sind in bestimmten Monaten besonders reichlich verfügbar. Darauf zu achten bringt Vorteile: Wer nach dem Saisonkalender kauft, bekommt Frisches und in der Regel regional Gewachsenes. Kurze Transportwege und kurze Lagerzeiten schonen Umwelt und Klima. Dazu kommt: Der Kauf von regionalem Gemüse und Obst hilft heimischen Betrieben. [[laf 73]]
 
-Was unter freiem Himmel wächst, ist zwangsläufig Wind und Wetter ausgesetzt. Das macht die Landwirtschaft seit jeher zu einem unsicheren Geschäft, wie sich an jährlich schwankenden Erntemengen ablesen lässt. Weil sich das Wetter nicht ändern lässt, müssen Landwirtinnen und Landwirte ihre Arbeit daran anpassen und möglichst zur rechten Zeit pflanzen und säen, ernten, bewässern, düngen, Pflanzenschutz aufbringen oder gezielt Nützlinge zum Schutz einsetzen und oft blitzschnell reagieren, wenn starker Frost, Nässe, Hagel oder Sturm drohen.
+Was unter freiem Himmel wächst, ist zwangsläufig Wind und Wetter ausgesetzt. Das macht die Landwirtschaft seit jeher zu einem unsicheren Geschäft, wie sich an jährlich schwankenden Erntemengen ablesen lässt. Weil sich das Wetter nicht ändern lässt, müssen Landwirtinnen und Landwirte ihre Arbeit daran anpassen und möglichst zur rechten Zeit pflanzen und säen, ernten, bewässern, düngen, Pflanzenschutz aufbringen oder gezielt Nützlinge zum Schutz einsetzen und oft blitzschnell reagieren, wenn starker Frost, Nässe, Hagel oder Sturm drohen. [[laf 75]]
 
-### Obst von nah und fern [[lef 34–35]]
-Wärme lieben nicht nur Menschen: Exotische Früchte wachsen in südlichen Ländern und halten sich in Deutschland meist besser außerhalb des Kühlschranks. Dagegen fühlt sich heimisches Obst meist im Gemüsefach des Kühlschranks wohl. Die Leckerfibel nennt als heimisch Birne (vor allem September bis Dezember), Kirsche (Juni bis August) und Traube (August bis Oktober), als eingeführt Mango (das ganze Jahr) und Orange (vor allem Dezember bis März).
+### Obst von nah und fern [[lef 35]]
+Wärme lieben nicht nur Menschen: Exotische Früchte wachsen in südlichen Ländern und halten sich in Deutschland meist besser außerhalb des Kühlschranks. Dagegen fühlt sich heimisches Obst meist im Gemüsefach des Kühlschranks wohl. Die Leckerfibel nennt als heimisch Birne (vor allem September bis Dezember), Kirsche (Juni bis August) und Traube (August bis Oktober), als eingeführt Mango (das ganze Jahr) und Orange (vor allem Dezember bis März). [[lef 34]]
 
 ### Saisonale Obstsalate [[ods 7]]
 - **Frühling:** Äpfel, Erdbeeren
@@ -91,9 +91,9 @@ Kresse auf drei Tellern: am Fenster und jeden Tag gießen, im dunklen Karton und
 Blinde Kostproben mit verschiedenen Sorten, Größen oder unperfekten Früchten (ideal: „Wetteräpfel“ aus dem Hofladen); auch zu Hause mit Eltern oder Geschwistern. [[ods 7]]
 
 ## Unterrichtsideen
-### Was ist Obst der Saison? (3–6 Stunden, Klasse 3–4) [[ods 1–2, 7]]
-- **Leitfrage:** Warum gibt es im November keine Quarkspeise mit frischen Erdbeeren?
-- **Einstieg:** Je nach Jahreszeit Obstblüte, unreife Frucht oder kahlen Zweig zeigen: Wie wächst daraus ein Apfel?
+### Was ist Obst der Saison? (3–6 Stunden, Klasse 3–4) [[ods 1, 7]]
+- **Leitfrage:** Warum gibt es im November keine Quarkspeise mit frischen Erdbeeren? [[ods 2]]
+- **Einstieg:** Je nach Jahreszeit Obstblüte, unreife Frucht oder kahlen Zweig zeigen: Wie wächst daraus ein Apfel? [[ods 2]]
 - **Erarbeitung 1:** Kresseversuch [[mat ods:1]], nach einer Woche sichern: Pflanzen brauchen Licht, Wärme und Wasser.
 - **Erarbeitung 2:** Was heißt Saison? Am Beispiel Erdbeeren Argumente sammeln (Geschmack, kurze Wege, weniger Verpackung, Erhalt der Landwirtschaft) [[mat ods:2]]; Fachwortschatz [[mat ods:5]] und Forscherfragen [[mat ods:8]] zur Differenzierung. Erweiterung: Ist es richtig, knappes spanisches Wasser für unseren Erdbeerhunger zu verbrauchen?
 - **Transfer:** Obstkalender lesen [[mat ods:3]], Jahreskreis füllen und Winter-Obstsalat planen [[mat ods:4]], Quizrunde im Tandem [[mat ods:6]], Feinschmecker-Übung [[mat ods:7]], Nüsse als Obst [[mat ods:9]].

@@ -16,19 +16,19 @@ Vögel sind **gleichwarme Wirbeltiere** mit **Federn**, **Schnabel** und **Flüg
 - **Schwungfedern** an Flügeln und Schwanz zum Fliegen
 - **Daunen** wärmen
 
-### Der Schnabel – ein Werkzeug [[wrb 129–130, 136–142]]
-Vögel haben unterschiedlich geformte Schnäbel, weil sie verschiedene Arten von Nahrung fressen. Für Vögel ist der Schnabel wie ein Werkzeug, mit dem sie viele Aufgaben erledigen können:
-- **Nahrung finden und fressen:** Vögel benutzen ihren Schnabel, um Nahrung zu finden und zu fressen.
-- **Nester bauen:** Vögel sammeln beispielsweise Zweige, Blätter und Moos, um ihre Nester zu bauen. Sie benutzen ihren Schnabel, um dieses Material zu transportieren und das Nest zu formen.
-- **Pflege des Gefieders:** Vögel benutzen ihren Schnabel, um ihre Federn zu pflegen. Dies nennt man Gefiederpflege.
-- **Verteidigung:** Vögel können ihren Schnabel auch verwenden, um sich zu verteidigen oder ihr Territorium zu schützen.
+### Der Schnabel – ein Werkzeug [[wrb 137, 139, 141]]
+Vögel haben unterschiedlich geformte Schnäbel, weil sie verschiedene Arten von Nahrung fressen. Für Vögel ist der Schnabel wie ein Werkzeug, mit dem sie viele Aufgaben erledigen können: [[wrb 129]]
+- **Nahrung finden und fressen:** Vögel benutzen ihren Schnabel, um Nahrung zu finden und zu fressen. [[wrb 129]]
+- **Nester bauen:** Vögel sammeln beispielsweise Zweige, Blätter und Moos, um ihre Nester zu bauen. Sie benutzen ihren Schnabel, um dieses Material zu transportieren und das Nest zu formen. [[wrb 129]]
+- **Pflege des Gefieders:** Vögel benutzen ihren Schnabel, um ihre Federn zu pflegen. Dies nennt man Gefiederpflege. [[wrb 129]]
+- **Verteidigung:** Vögel können ihren Schnabel auch verwenden, um sich zu verteidigen oder ihr Territorium zu schützen. [[wrb 129]]
 
-Jeder Vogel hat einen Schnabel, der perfekt zu seinem Lebensstil passt. Die Schnabelform verrät uns, was Vögel fressen.
-- **Pinzetten-Schnabel – Rotkehlchen:** Das Rotkehlchen hat einen spitzen Pinzetten-Schnabel, wie er für Insektenfresser typisch ist. Mit dem spitzen Schnabel kann es gut Würmer und Beeren aufspießen.
-- **Finken-Schnabel – Stieglitz:** Der Stieglitz hat einen kräftigen, kegelförmigen Finken-Schnabel. Mit seinem spitzen Schnabel kann er geschickt selbst verborgene Samen aufnehmen.
-- **Kompakt-Schnabel – Blaumeise:** Die Blaumeise frisst kleine Insekten, Spinnen, Blattläuse und Sämereien. Sie hat einen kräftigen kurzen Schnabel.
-- **Haken-Schnabel – Neuntöter:** Der Neuntöter hat einen den Greifvögeln ähnlichen Haken-Schnabel. Er hat einen scharfen, gekrümmten Schnabel, um seine Beute zu fangen und zu zerteilen.
-- **Meißelschnabel – Grünspecht:** Mit seinem kräftigen Schnabel stochert er im Boden und in Ameisenhaufen nach Nahrung. Der Grünspecht hat einen starken Meißelschnabel und er besitzt eine Superzunge. Diese kann er bis zu 10 cm herausstrecken.
+Jeder Vogel hat einen Schnabel, der perfekt zu seinem Lebensstil passt. Die Schnabelform verrät uns, was Vögel fressen. [[wrb 129, 136, 138, 140, 142]]
+- **Pinzetten-Schnabel – Rotkehlchen:** Das Rotkehlchen hat einen spitzen Pinzetten-Schnabel, wie er für Insektenfresser typisch ist. Mit dem spitzen Schnabel kann es gut Würmer und Beeren aufspießen. [[wrb 136]]
+- **Finken-Schnabel – Stieglitz:** Der Stieglitz hat einen kräftigen, kegelförmigen Finken-Schnabel. Mit seinem spitzen Schnabel kann er geschickt selbst verborgene Samen aufnehmen. [[wrb 138]]
+- **Kompakt-Schnabel – Blaumeise:** Die Blaumeise frisst kleine Insekten, Spinnen, Blattläuse und Sämereien. Sie hat einen kräftigen kurzen Schnabel. [[wrb 140]]
+- **Haken-Schnabel – Neuntöter:** Der Neuntöter hat einen den Greifvögeln ähnlichen Haken-Schnabel. Er hat einen scharfen, gekrümmten Schnabel, um seine Beute zu fangen und zu zerteilen. [[wrb 142]]
+- **Meißelschnabel – Grünspecht:** Mit seinem kräftigen Schnabel stochert er im Boden und in Ameisenhaufen nach Nahrung. Der Grünspecht hat einen starken Meißelschnabel und er besitzt eine Superzunge. Diese kann er bis zu 10 cm herausstrecken. [[wrb 130]]
 
 ### Weitere Schnabelformen
 - **Kegelförmig, kurz und kräftig:** Körnerfresser (Spatz, Fink) [[ohne Beleg]]
@@ -38,10 +38,10 @@ Jeder Vogel hat einen Schnabel, der perfekt zu seinem Lebensstil passt. Die Schn
 ### Vogelgesang [[wrb 37]]
 Im Frühling sind die Vögel auf Partnersuche und mit dem Nestbau beschäftigt. Überall kann man fröhliches Vogelgezwitscher hören. Meist stimmen die Vogelmännchen das Konzert an, um die Vogelweibchen zu beeindrucken. Dabei hat jede Vogelart einen artspezifischen Gesang, der zu unterschiedlicher Nacht- und Tageszeit beginnt.
 
-### Rotkehlchen und Blaumeise am Waldrand [[wrb 24, 48–49, 260]]
-**Rotkehlchen:** Das Rotkehlchen wird auch Rotbrust, Winterrötelein oder Waldrötchen genannt. Es hat eine rundliche Gestalt. Von der Stirn bis über die Brust ist es orangerot gefärbt, deshalb trägt es den Namen Rotkehlchen. Männchen und Weibchen sehen gleich aus. Bei den Rotkehlchen singen die Männchen und die Weibchen. Das ist nicht bei allen Vögeln so. Das Rotkehlchen lebt in Wäldern, Hecken und naturnahen Gärten. Es fühlt sich wohl, wenn es genügend Versteckmöglichkeiten (z. B. Hecken und Gestrüpp) gibt. Dort findet es auch seine Nahrung. Das Rotkehlchen frisst kleine wirbellose Tiere, wie Insekten, Spinnen und Würmer. Ab Sommer erweitert das Rotkehlchen seine Speisekarte um Früchte und Beeren. Rotkehlchen bauen ihr Nest in Bodennähe. Es besteht aus Gräsern, Moos und anderem Polstermaterial wie Federn und Tierhaaren. Der Nestbau dauert drei bis fünf Tage. Für viele Menschen, vor allem in England, ist es der Weihnachtsvogel.
+### Rotkehlchen und Blaumeise am Waldrand [[wrb 24, 260]]
+**Rotkehlchen:** Das Rotkehlchen wird auch Rotbrust, Winterrötelein oder Waldrötchen genannt. Es hat eine rundliche Gestalt. Von der Stirn bis über die Brust ist es orangerot gefärbt, deshalb trägt es den Namen Rotkehlchen. Männchen und Weibchen sehen gleich aus. Bei den Rotkehlchen singen die Männchen und die Weibchen. Das ist nicht bei allen Vögeln so. Das Rotkehlchen lebt in Wäldern, Hecken und naturnahen Gärten. Es fühlt sich wohl, wenn es genügend Versteckmöglichkeiten (z. B. Hecken und Gestrüpp) gibt. Dort findet es auch seine Nahrung. Das Rotkehlchen frisst kleine wirbellose Tiere, wie Insekten, Spinnen und Würmer. Ab Sommer erweitert das Rotkehlchen seine Speisekarte um Früchte und Beeren. Rotkehlchen bauen ihr Nest in Bodennähe. Es besteht aus Gräsern, Moos und anderem Polstermaterial wie Federn und Tierhaaren. Der Nestbau dauert drei bis fünf Tage. Für viele Menschen, vor allem in England, ist es der Weihnachtsvogel. [[wrb 48]]
 
-**Blaumeise:** Die Blaumeise ist eine der häufigsten Singvogelarten in Deutschland. Auffällig ist ihr blau-gelbes Gefieder. Männchen und Weibchen sehen fast gleich aus. Die Farben des Männchens leuchten mehr. Die sehr leichte Blaumeise ist eine flinke Kletterin, sie ist oft kopfüber im Geäst unterwegs. Hier sammelt sie kleine Insekten, Spinnen, Raupen und Blattläuse. Im Frühling stehen zudem Knospen und Blüten auf ihrem Speiseplan. Die Blaumeise nascht auch Nektar und Pollen. Einige Pflanzen werden sogar von der Blaumeise bestäubt. Sie brütet in kleinen Höhlen von alten Bäumen und gerne in Nistkästen. Ihr Nest baut die Blaumeise aus Moos, Grashalmen und Federn.
+**Blaumeise:** Die Blaumeise ist eine der häufigsten Singvogelarten in Deutschland. Auffällig ist ihr blau-gelbes Gefieder. Männchen und Weibchen sehen fast gleich aus. Die Farben des Männchens leuchten mehr. Die sehr leichte Blaumeise ist eine flinke Kletterin, sie ist oft kopfüber im Geäst unterwegs. Hier sammelt sie kleine Insekten, Spinnen, Raupen und Blattläuse. Im Frühling stehen zudem Knospen und Blüten auf ihrem Speiseplan. Die Blaumeise nascht auch Nektar und Pollen. Einige Pflanzen werden sogar von der Blaumeise bestäubt. Sie brütet in kleinen Höhlen von alten Bäumen und gerne in Nistkästen. Ihr Nest baut die Blaumeise aus Moos, Grashalmen und Federn. [[wrb 49]]
 
 ### Heimische Vögel im Porträt
 - **Blaumeise, Kohlmeise:** Höhlenbrüter, Insektenfresser, Körner im Winter.
@@ -61,16 +61,16 @@ Viele Arten gehen zurück: durch **Lebensraumverlust**, **Insektensterben**, **G
 
 > Viele Vogelarten sind gesetzlich geschützt – Nester dürfen nicht gestört werden.
 
-### Früchte am Waldrand als Vogelnahrung [[wrb 185, 199, 243, 260]]
-Vögel, die im Winter nicht wegziehen, sind auf Futterquellen wie Früchte und Beeren angewiesen. Die Vögel, die im Winter hierbleiben, sind an Schnee und Kälte angepasst. Aufgeplustert sind sie auf Futtersuche.
+### Früchte am Waldrand als Vogelnahrung [[wrb 199]]
+Vögel, die im Winter nicht wegziehen, sind auf Futterquellen wie Früchte und Beeren angewiesen. Die Vögel, die im Winter hierbleiben, sind an Schnee und Kälte angepasst. Aufgeplustert sind sie auf Futtersuche. [[wrb 243, 260]]
 
-Hagebutten und Weißdornbeeren sind wichtige Nahrungsquelle für Vögel und einige Säugetiere. Mit ihren leuchtend roten Früchten locken die Heckenrose und der Weißdorn viele Tiere an. Expertinnen und Experten haben über 25 fruchtfressende Vogelarten an der Heckenrose nachgewiesen. Am Weißdorn sind es mehr als 30. Die fruchtfressenden Vögel verbreiten die Samen von der Heckenrose und dem Weißdorn. Die Beeren des Holunders sind für viele Vögel echte Leckerbissen. Expertinnen und Experten haben herausgefunden, dass sich über 60 Vogelarten von Holunderbeeren ernähren.
+Hagebutten und Weißdornbeeren sind wichtige Nahrungsquelle für Vögel und einige Säugetiere. Mit ihren leuchtend roten Früchten locken die Heckenrose und der Weißdorn viele Tiere an. Expertinnen und Experten haben über 25 fruchtfressende Vogelarten an der Heckenrose nachgewiesen. Am Weißdorn sind es mehr als 30. Die fruchtfressenden Vögel verbreiten die Samen von der Heckenrose und dem Weißdorn. Die Beeren des Holunders sind für viele Vögel echte Leckerbissen. Expertinnen und Experten haben herausgefunden, dass sich über 60 Vogelarten von Holunderbeeren ernähren. [[wrb 185]]
 
-### Vögel im Garten [[gaf 40–41, 51, 70–71]]
-- **Vögel füttern:** Viele heimische Vogelarten überwintern hier und freuen sich über ein zusätzliches Nahrungsangebot. Dabei muss es nicht bei den berühmten Meisenknödeln bleiben. Jede Vogelart hat ihre Eigenheiten und Vorlieben. Finken und Spatzen sind ausgesprochene Körnerfresser, Amsel und Rotkehlchen mögen es etwas weicher und freuen sich über Haferflocken und Rosinen. Übrigens: Wer abgeblühte Stauden im Herbst stehen lässt, sorgt ganz automatisch für eine Erweiterung des winterlichen Futterangebots.
-- **Brutzeit:** Im Februar und März tragen Obstbäume und Wildgehölze kein Laub und können gut geschnitten werden. Später sollte man die Gewächse in Ruhe lassen, da ab dann viele Vögel mit der Brut beginnen. Wer einen Nistkasten im Garten hat, kann diesen im Februar oder März reinigen und aufhängen.
-- **Nistkasten:** Mindert die Wohnungsnot von Meisen, Hausrotschwanz oder Spatz.
-- **Reisighaufen:** Perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel.
+### Vögel im Garten [[gaf 41, 71]]
+- **Vögel füttern:** Viele heimische Vogelarten überwintern hier und freuen sich über ein zusätzliches Nahrungsangebot. Dabei muss es nicht bei den berühmten Meisenknödeln bleiben. Jede Vogelart hat ihre Eigenheiten und Vorlieben. Finken und Spatzen sind ausgesprochene Körnerfresser, Amsel und Rotkehlchen mögen es etwas weicher und freuen sich über Haferflocken und Rosinen. Übrigens: Wer abgeblühte Stauden im Herbst stehen lässt, sorgt ganz automatisch für eine Erweiterung des winterlichen Futterangebots. [[gaf 51]]
+- **Brutzeit:** Im Februar und März tragen Obstbäume und Wildgehölze kein Laub und können gut geschnitten werden. Später sollte man die Gewächse in Ruhe lassen, da ab dann viele Vögel mit der Brut beginnen. Wer einen Nistkasten im Garten hat, kann diesen im Februar oder März reinigen und aufhängen. [[gaf 40]]
+- **Nistkasten:** Mindert die Wohnungsnot von Meisen, Hausrotschwanz oder Spatz. [[gaf 70]]
+- **Reisighaufen:** Perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel. [[gaf 70]]
 
 ### Für den Nachwuchs nur das Beste [[gaf 65]]
 Wenn es um die Ausstattung ihrer Nester geht, können Vogeleltern erstaunlich kreativ werden: Egal ob Federn oder Tierhaare, Hauptsache es ist gemütlich. Für ihren Nachwuchs ist den Singvögeln kein Aufwand zu groß. In Städten haben manche Vögel zudem eine besondere Strategie entwickelt, um Milben und andere Parasiten von ihren Kleinsten fernzuhalten: Sie bauen abgebrannte Zigarettenstummel in die Kinderstuben ein. Forscherinnen und Forscher vermuten, dass das Nikotin viele Schmarotzer abschreckt. Ein ähnlicher Effekt lässt sich erzielen, wenn speziell duftende Pflanzen eingeflochten werden. Auch auf diesen Trick sind viele Vogelarten bereits gekommen.
@@ -234,10 +234,10 @@ Verschiedene „Schnäbel“ (Pinzette, Zange, Löffel, Sieb) probieren, Futter 
 - **Zugvogelweg:** Strecke auf der Karte nachzeichnen, Kilometer berechnen. [[ohne Beleg]]
 - **Federsammlung:** Federn sammeln (nur Funde, keine Wildvögel stören). [[ohne Beleg]]
 
-### Aus der Gartenfibel [[gaf 73, 78–79]]
-- **Wassertränke für das Rotkehlchen:** Wer ihm etwas Gutes tun will, stellt eine Wassertränke auf. Der Vogel liebt es, sein Gefieder in einer Tränke ausgiebig zu reinigen.
-- **Meise ist nicht gleich Meise:** Kleiner Vogel mit kräftigem Schnabel – die Meise ist ein oft gesehener Gast in unseren Gärten. Doch welche Art zwitschert gerade?
-- **Bei dir piept’s wohl (Redewendungen):** „Du hast wohl ’ne Meise!“ Jeder weiß, dass mit diesem Ausspruch nicht der Vogel, sondern ein gewisser Geisteszustand gemeint ist. Was hat die Meise also in dem Spruch zu suchen? Die Gesellschaft für deutsche Sprache hat das geflügelte Wort untersucht und sieht seinen Ursprung in einem uralten Volksglauben. Nach früherer Vorstellung wurden Verrücktheit und Geistesstörung dadurch verursacht, dass bei den Betroffenen Vögel im Kopf nisten. Diese Vorstellung spiegelt sich auch in anderen Vergleichen wider wie etwa „einen Vogel haben“ oder „bei dir piept’s wohl“.
+### Aus der Gartenfibel
+- **Wassertränke für das Rotkehlchen:** Wer ihm etwas Gutes tun will, stellt eine Wassertränke auf. Der Vogel liebt es, sein Gefieder in einer Tränke ausgiebig zu reinigen. [[gaf 73]]
+- **Meise ist nicht gleich Meise:** Kleiner Vogel mit kräftigem Schnabel – die Meise ist ein oft gesehener Gast in unseren Gärten. Doch welche Art zwitschert gerade? [[gaf 78]]
+- **Bei dir piept’s wohl (Redewendungen):** „Du hast wohl ’ne Meise!“ Jeder weiß, dass mit diesem Ausspruch nicht der Vogel, sondern ein gewisser Geisteszustand gemeint ist. Was hat die Meise also in dem Spruch zu suchen? Die Gesellschaft für deutsche Sprache hat das geflügelte Wort untersucht und sieht seinen Ursprung in einem uralten Volksglauben. Nach früherer Vorstellung wurden Verrücktheit und Geistesstörung dadurch verursacht, dass bei den Betroffenen Vögel im Kopf nisten. Diese Vorstellung spiegelt sich auch in anderen Vergleichen wider wie etwa „einen Vogel haben“ oder „bei dir piept’s wohl“. [[gaf 79]]
 
 ## Spiele und Methoden
 - **Fangspiel Grünspecht – Ameise:** Die Nahrungskette Ameise – Grünspecht – Uhu besprechen und mit Spieltieren nachlegen. Dann ist ein Kind der Grünspecht, die anderen sind Ameisen. Eine gefangene Ameise verwandelt sich in einen Grünspecht und fängt nun fleißig Ameisen. Das Spiel ist beendet, wenn alle Ameisen zu Grünspechten geworden sind. [[wrb 131]]

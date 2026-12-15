@@ -14,11 +14,11 @@ Hohlmaße beschreiben, **wie viel in ein Gefäß hineinpasst** (Fassungsvermöge
 ### Hohlmaße und Einheitswürfel [[pkepkgv 1]]
 Da Rauminhalte in der Regel in der Grundschule noch nicht als zusammengesetzte Größen behandelt werden, beschränkt man sich auf die Hohlmaße (ml, l usw.). Problematisch ist dieser Größenbereich vor allem im Hinblick auf seine Messgeräte, da viele Messbecher trichterförmig und daher die Skalen nicht proportional sind. Also ist es naheliegender, Gegenstände als Stützpunkte zu thematisieren, die von ihrer Form her eher für gedankliche Vergleiche geeignet sind, beispielsweise das Dienes-Material: Mit einer Kantenlänge von 10 cm hat der 1000er-Würfel einen Rauminhalt von 1000 cm³ und fasst somit einen Liter. Der tausendste Teil dieses Würfels, also ein 1er-Würfel, entspricht somit 1 ml. Diese Größen können über Eintauchexperimente im Unterricht thematisiert werden.
 
-### Volumen als Größe [[pkdwgroessen 1]] [[pkdwmessen 1]] [[pkdwrechnen 1]]
-In der Grundschule sollen Kinder tragfähige Vorstellungen zu zentralen Größenbereichen (Länge, Gewicht, Zeit, Geld, Volumen usw.) aufbauen. Das Kind ist in der Lage, …
-- eine Maßeinheit situationsgerecht zum Messen auszuwählen (für Längen, Zeitspannen, Gewichte, Volumina und Datenmengen).
-- eine Maßeinheit systematisch in feinere und gröbere Maßeinheiten zu zerlegen.
-- umgewandelte Größen mit Rückgriff auf Größenvorstellungen auf Plausibilität zu prüfen.
+### Volumen als Größe
+In der Grundschule sollen Kinder tragfähige Vorstellungen zu zentralen Größenbereichen (Länge, Gewicht, Zeit, Geld, Volumen usw.) aufbauen. Das Kind ist in der Lage, … [[pkdwgroessen 1]]
+- eine Maßeinheit situationsgerecht zum Messen auszuwählen (für Längen, Zeitspannen, Gewichte, Volumina und Datenmengen). [[pkdwmessen 1]]
+- eine Maßeinheit systematisch in feinere und gröbere Maßeinheiten zu zerlegen. [[pkdwmessen 1]]
+- umgewandelte Größen mit Rückgriff auf Größenvorstellungen auf Plausibilität zu prüfen. [[pkdwrechnen 1]]
 
 ### Stützpunktvorstellungen durch Experimente [[pkdkdsup2 1]] [[pkdkdsvol 1–2]]
 Damit die Kinder die „Kann das stimmen?“-Aufgaben zum Thema Wasserverbrauch bearbeiten können, ist es wichtig, dass Stützpunktvorstellungen aufgebaut bzw. erweitert werden. Dazu werden von den Kindern in 4 bis 8 Gruppen kleine Experimente zum Thema Wasser durchgeführt. Ihre Vermutungen und Ergebnisse sollen sie auf dem Ergebnisblatt festhalten. [[mat pkdkdsexp:1]] Die Fragen lauten zum Beispiel: Wie viele gefüllte Becher passen in einen Messbecher? Wie viele gefüllte Messbecher passen in einen Eimer? Wie lange dauert es, bis ein Eimer mit Wasser gefüllt ist? Wie viele gefüllte kleine Flaschen passen in eine große Flasche?
@@ -69,11 +69,11 @@ Ein Trinkpäckchen hat 200 ml. Wie viele Trinkpäckchen braucht man für einen L
 - ★★★ Familie Meier trinkt täglich 3 l Wasser. Wie viel in einer Woche? => 21 l
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkdkdsup2 1–3]] [[pkdkdsbasis 1–2]]
+### Aus PIKAS [[pkdkdsup2 1, 3]] [[pkdkdsbasis 1]]
 - **Wasser-Experimente in Gruppen:** Becher, Messbecher, kleine/große Flasche und Eimer ausmessen, Ergebnisse auf dem Ergebnisblatt festhalten und auf dem Volumen-Plakat sammeln. [[mat pkdkdsexp:1]] [[mat pkdkdsvol:1]]
 - **„Kann das stimmen?“ rund um den Wasserverbrauch:** Der Wasserverbrauch bei verschiedenen Sachverhalten wie z. B. beim Tafelputzen oder unter der Dusche wird unter der Fragestellung „Kann das stimmen?“ thematisiert (Aufgaben zu Dusche, Badewanne, Tafelputzen, tropfendem Wasserhahn, Trinken, Zähneputzen, Spülen). [[mat pkdkdsdusche:1]]
-- **Mathe-Konferenzen:** Die Kinder arbeiten zunächst alleine, wobei sie sich aussuchen können, mit welcher Aufgabe sie beginnen. Dann melden sie sich zu einer Mathe-Konferenz an und führen diese durch.
-- **Fächerübergreifend:** Das Thema kann dazu genutzt werden, dass es z. B. im Sachunterricht aufgegriffen wird und die Kinder so noch mehr über das Thema erfahren.
+- **Mathe-Konferenzen:** Die Kinder arbeiten zunächst alleine, wobei sie sich aussuchen können, mit welcher Aufgabe sie beginnen. Dann melden sie sich zu einer Mathe-Konferenz an und führen diese durch. [[pkdkdsup2 2]]
+- **Fächerübergreifend:** Das Thema kann dazu genutzt werden, dass es z. B. im Sachunterricht aufgegriffen wird und die Kinder so noch mehr über das Thema erfahren. [[pkdkdsbasis 2]]
 
 ### Aus primakom [[pkepkums 1]] [[pkepkgv 1]]
 - **Umschüttversuch I:** Zwei gleiche Ausgangsgefäße (z. B. 0,5-l-PET-Flaschen, bei denen der Hals abgeschnitten wird) werden mit der gleichen Menge Wasser gefüllt. Der Inhalt des ersten wird in ein schmales Gefäß (z. B. Reagenzglas), der des zweiten in ein breites Gefäß (z. B. Blumentopfuntersetzer) umgefüllt. In welchem Gefäß ist mehr Wasser? In Gruppen nachvollziehen, so oft wie nötig wiederholen.

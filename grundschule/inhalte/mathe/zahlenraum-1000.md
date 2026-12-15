@@ -13,35 +13,35 @@ schlagworte: Hunderter, Tausenderbuch, Zahlenstrahl, Rechenstrich, Stellenwertta
 ### Zahlvorstellungen im Zahlraum bis 1000 [[pkbor1000 1]]
 Die kardinale und ordinale Zahlvorstellung sowie ein gefestigtes Stellenwertverständnis stellen eine wichtige Verständnisgrundlage dar, um die Beziehungen und Strukturen auch auf höhere Zahlräume übertragen zu können. Darüber hinaus ist die Vernetzung verschiedener Darstellungsebenen wichtig, um mentale Vorstellungsbilder zu entwickeln, weshalb im Unterricht verschiedene Darstellungsmittel eingesetzt werden sollten. Da der Zahlraum sukzessiv erweitert wird, ist es von zentraler Bedeutung, dass zunächst ein fundiertes Zahlverständnis im kleineren Zahlraum aufgebaut wird, bevor größere Zahlräume in den Blick genommen werden.
 
-### Darstellungen vernetzen [[pkbor1000 1–2]]
-Die Vernetzung verschiedener Darstellungsformen ist wichtig für ein fundiertes Zahl- und Stellenwertverständnis: **Würfelmaterial**, **Stellenwerttafel** und **Zahlsymbol** werden miteinander verknüpft. Das Würfelmaterial greift ebenso wie die Stellenwerttafel die dekadische Struktur des Stellenwertsystems auf, sodass eine direkte Übertragung möglich ist. Liegen mehr als 9 Elemente in einem Stellenwert vor, wird beim Zahlsymbol zum nächsthöheren Stellenwert **gebündelt**.
+### Darstellungen vernetzen
+Die Vernetzung verschiedener Darstellungsformen ist wichtig für ein fundiertes Zahl- und Stellenwertverständnis: **Würfelmaterial**, **Stellenwerttafel** und **Zahlsymbol** werden miteinander verknüpft. Das Würfelmaterial greift ebenso wie die Stellenwerttafel die dekadische Struktur des Stellenwertsystems auf, sodass eine direkte Übertragung möglich ist. Liegen mehr als 9 Elemente in einem Stellenwert vor, wird beim Zahlsymbol zum nächsthöheren Stellenwert **gebündelt**. [[pkbor1000 1]]
 
-Das Ordnen von Zahlen gibt Aufschluss über die ordinale Zahlvorstellung, da jede Zahl einen zugewiesenen Rang in der Zahlenfolge besitzt. Zahlen werden an der Zahlenkette eingetragen, am **Rechenstrich** (ohne Skalierung) ungefähr und am **Zahlenstrahl** genau eingeordnet. Die Nennung der Nachbarzahlen überprüft sowohl die ordinale Zahlvorstellung als auch das Stellenwertverständnis.
+Das Ordnen von Zahlen gibt Aufschluss über die ordinale Zahlvorstellung, da jede Zahl einen zugewiesenen Rang in der Zahlenfolge besitzt. Zahlen werden an der Zahlenkette eingetragen, am **Rechenstrich** (ohne Skalierung) ungefähr und am **Zahlenstrahl** genau eingeordnet. Die Nennung der Nachbarzahlen überprüft sowohl die ordinale Zahlvorstellung als auch das Stellenwertverständnis. [[pkbor1000 2]]
 
-### Stellenwertprinzip und additives Prinzip [[pkbkzl 2–3]]
-Das **Stellenwertprinzip** (Position der Ziffer) besagt, dass die Position der Ziffer innerhalb einer Zahl die Mächtigkeit (Einer, Zehner, …) angibt. Der Wert der Ziffer verändert sich durch die Position der Ziffer in einer mehrstelligen Zahl: 540 und 504 mit Material legen und an der Stellenwerttafel verdeutlichen. Nach dem **additiven Prinzip** setzt sich die gesamte Zahl aus Einern, Zehnern, Hundertern und Tausendern zusammen: 3000 + 200 + 50 + 4 = 3254.
+### Stellenwertprinzip und additives Prinzip [[pkbkzl 2]]
+Das **Stellenwertprinzip** (Position der Ziffer) besagt, dass die Position der Ziffer innerhalb einer Zahl die Mächtigkeit (Einer, Zehner, …) angibt. Der Wert der Ziffer verändert sich durch die Position der Ziffer in einer mehrstelligen Zahl: 540 und 504 mit Material legen und an der Stellenwerttafel verdeutlichen. Nach dem **additiven Prinzip** setzt sich die gesamte Zahl aus Einern, Zehnern, Hundertern und Tausendern zusammen: 3000 + 200 + 50 + 4 = 3254. [[pkbkzl 3]]
 
-Die farbliche Unterscheidung der Stellenwerte kann zunächst eine Hilfe sein; später sollte eine Ablösung erfolgen, sodass Stellenwerte aufgrund ihrer Position und nicht nur durch die Färbung interpretiert werden. Bündeln und Entbündeln werden handelnd durchgeführt: „Ich tausche zehn Zehnerstangen in eine Hunderterplatte.“
+Die farbliche Unterscheidung der Stellenwerte kann zunächst eine Hilfe sein; später sollte eine Ablösung erfolgen, sodass Stellenwerte aufgrund ihrer Position und nicht nur durch die Färbung interpretiert werden. Bündeln und Entbündeln werden handelnd durchgeführt: „Ich tausche zehn Zehnerstangen in eine Hunderterplatte.“ [[pkbkzl 3]]
 
 ### Zahlen mit genau 7 Teilen [[pkbkzl 1, 5–7, 12]]
 Ausgangsaufgabe: „Nimm Tausenderwürfel, Hunderterplatten, Zehnerstangen und Einerwürfel. Finde geschickt verschiedene Zahlen mit genau 7 Teilen. Übertrage in die Stellenwerttafel und notiere die Zahlen.“ Es dürfen auch alle Teile gleich sein, wie z. B. sieben Tausenderwürfel. Insgesamt gibt es 120 mögliche Zahlen; bei 3 Tausenderwürfeln gibt es 15, bei 2 Tausendern 21, bei 1 Tausender 28 und bei 0 Tausendern 36 verschiedene Zahlen – die Anzahlen stimmen mit den Dreieckszahlen überein. In einer dreistelligen Stellenwerttafel gibt es 36 mögliche Zahlen mit 7 Teilen.
 
 Für die Ergebnisse der Neunerreihe benötigt man immer 9 Teile, denn es wird immer ein Zehner weniger und ein Einer mehr (−10 + 1 = −9).
 
-### Schreib- und Sprechweise [[pkbkzl 2–3]]
-Zahlen werden geordnet („Lege zwei Hunderter, drei Zehner und fünf Einer.“), ungeordnet („Lege drei Zehner, zwei Hunderter und fünf Einer.“) und in konventioneller Sprechweise („Lege die Zahl Zweihundertfünfunddreißig.“) diktiert. Falls das Kind zu Zahlendrehern neigt, dann zunächst nur die Stellenwertsprechweise nutzen. „Wie notiere ich die Zahl stellengerecht? Wie notiere ich die Zahl, wenn es z. B. 0 Zehnerstangen gibt?“
+### Schreib- und Sprechweise
+Zahlen werden geordnet („Lege zwei Hunderter, drei Zehner und fünf Einer.“), ungeordnet („Lege drei Zehner, zwei Hunderter und fünf Einer.“) und in konventioneller Sprechweise („Lege die Zahl Zweihundertfünfunddreißig.“) diktiert. Falls das Kind zu Zahlendrehern neigt, dann zunächst nur die Stellenwertsprechweise nutzen. „Wie notiere ich die Zahl stellengerecht? Wie notiere ich die Zahl, wenn es z. B. 0 Zehnerstangen gibt?“ [[pkbkzl 2–3]]
 
-> Der Wert der Ziffer verändert sich durch die Position der Ziffer in einer mehrstelligen Zahl.
+> Der Wert der Ziffer verändert sich durch die Position der Ziffer in einer mehrstelligen Zahl. [[pkbkzl 3]]
 
 ## Typische Fehler
-### Aus der Standortbestimmung [[pkbor1000 3–7]]
-- Bei der Übersetzung ins Zahlsymbol werden keine Nullen notiert (Bedeutung der Stellenwerte noch unklar).
-- Die Anzahl der Elemente eines Stellenwertes wird nicht an der korrekten Stelle in der Stellenwerttafel eingetragen, wenn Stellenwerte nicht besetzt sind.
-- Die Zahlen werden in die einzelnen Ziffern zerlegt statt in Stellenwerte.
-- Es wird nicht gebündelt, wenn die Anzahl an Elementen eines Stellenwertes die Bündelungseinheit überschreitet (zwei Ziffern an einer Stelle).
-- Am Zahlenstrahl wird z. B. 14 beim 14. Strich eingetragen, der 140 bedeutet (Skalierung unklar).
-- Die Zahlen werden nur nach dem Wert der Ziffern (ungeachtet ihres Stellenwertes) geordnet, z. B. 99 hinter 901 vor 1000.
-- Nachbarzahlen, deren Angabe einen Stellenwertübergang erfordert, werden nicht oder falsch notiert.
+### Aus der Standortbestimmung
+- Bei der Übersetzung ins Zahlsymbol werden keine Nullen notiert (Bedeutung der Stellenwerte noch unklar). [[pkbor1000 3]]
+- Die Anzahl der Elemente eines Stellenwertes wird nicht an der korrekten Stelle in der Stellenwerttafel eingetragen, wenn Stellenwerte nicht besetzt sind. [[pkbor1000 3]]
+- Die Zahlen werden in die einzelnen Ziffern zerlegt statt in Stellenwerte. [[pkbor1000 4]]
+- Es wird nicht gebündelt, wenn die Anzahl an Elementen eines Stellenwertes die Bündelungseinheit überschreitet (zwei Ziffern an einer Stelle). [[pkbor1000 4]]
+- Am Zahlenstrahl wird z. B. 14 beim 14. Strich eingetragen, der 140 bedeutet (Skalierung unklar). [[pkbor1000 5]]
+- Die Zahlen werden nur nach dem Wert der Ziffern (ungeachtet ihres Stellenwertes) geordnet, z. B. 99 hinter 901 vor 1000. [[pkbor1000 6]]
+- Nachbarzahlen, deren Angabe einen Stellenwertübergang erfordert, werden nicht oder falsch notiert. [[pkbor1000 7]]
 
 ### Weitere
 - Zahlwörter wie „dreihundertfünf“ werden als 3005 notiert. [[ohne Beleg]]

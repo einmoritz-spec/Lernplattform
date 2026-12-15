@@ -19,16 +19,16 @@ Exemplarische Aktivitäten zum Kompetenzaufbau können z. B. sein:
 - Fortsetzen oder ergänzendes Vervollständigen von Mustern, Bandornamenten und Parketten, deren Beginn gegeben ist oder die Lücken aufweisen
 - einem anderen Kind hinter einer Trennwand ein Muster beschreiben und von diesem nachlegen und fortsetzen lassen
 
-### Bandornamente [[pkcsy2 2–3]]
-**Bandornamente** sind streifenförmige Muster, sie entstehen durch regelmäßige Wiederholung (**Verschieben**) eines Grundmusters, des **„Motivs“**. Wenn man ein Motiv in eine Gummiwalze schneidet und dann durch Abrollen der Walze das Motiv auf Papier druckt, dann entsteht ein Bandornament. Jede Kultur hat ihre typischen Bandornamente hervorgebracht: Verzierungen jeder Art, Wandschmuck (**Friese**), gewebte Bänder, Borten, Geschenkband, Schlüsselbänder, Freundschaftsbänder, Zopfmuster. Auch Tierspuren kann man als Bandornamente ansehen.
+### Bandornamente
+**Bandornamente** sind streifenförmige Muster, sie entstehen durch regelmäßige Wiederholung (**Verschieben**) eines Grundmusters, des **„Motivs“**. Wenn man ein Motiv in eine Gummiwalze schneidet und dann durch Abrollen der Walze das Motiv auf Papier druckt, dann entsteht ein Bandornament. Jede Kultur hat ihre typischen Bandornamente hervorgebracht: Verzierungen jeder Art, Wandschmuck (**Friese**), gewebte Bänder, Borten, Geschenkband, Schlüsselbänder, Freundschaftsbänder, Zopfmuster. Auch Tierspuren kann man als Bandornamente ansehen. [[pkcsy2 2–3]]
 
-Je nach der Gestalt des Motivs kann es außer den Verschiebungen weitere Deckabbildungen geben:
-- **Längsspiegelung:** Die Spiegelachse ist die Mittellinie des Bandes.
-- **Querspiegelung:** Spiegelachsen sind Geraden senkrecht zur Band-Richtung.
+Je nach der Gestalt des Motivs kann es außer den Verschiebungen weitere Deckabbildungen geben: [[pkcsy2 3]]
+- **Längsspiegelung:** Die Spiegelachse ist die Mittellinie des Bandes. [[pkcsy2 3]]
+- **Querspiegelung:** Spiegelachsen sind Geraden senkrecht zur Band-Richtung. [[pkcsy2 3]]
 - **Punktspiegelung:** Die Spiegelpunkte liegen auf der Mittellinie.
-- **Schubspiegelung:** eine Verschiebung in Band-Richtung zusammen mit einer Spiegelung an der Mittellinie.
+- **Schubspiegelung:** eine Verschiebung in Band-Richtung zusammen mit einer Spiegelung an der Mittellinie. [[pkcsy2 3]]
 
-Auch Kombinationen dieser Symmetrien können vorkommen. Es gibt aber nur **sieben verschiedene Symmetrie-Typen** von Bandornamenten.
+Auch Kombinationen dieser Symmetrien können vorkommen. Es gibt aber nur **sieben verschiedene Symmetrie-Typen** von Bandornamenten. [[pkcsy2 3]]
 
 ### Parkette [[pkcsy2 1]] [[pkcsy1 2–3]]
 Parkette und Bandornamente sind praktisch unbegrenzt (im Sinne von beliebig fortsetzbar), sie lassen auch **Verschiebungen** als Deckabbildungen zu. Symmetrie im Sinne von **Regelmäßigkeiten durch Wiederholung** lässt sich in Ornamenten und Parkettierungen erkennen. Im Mathematikunterricht können Symmetrien als **kreatives Mittel** (z. B. Erfinden von Mustern in Parkettierungen und Ornamenten) thematisiert werden.

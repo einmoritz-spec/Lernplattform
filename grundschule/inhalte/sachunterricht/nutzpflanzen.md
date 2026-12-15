@@ -28,14 +28,14 @@ Mehr zu Anbau, Ernte und Landtechnik: [Landwirtschaft und Bauernhof](#/thema/sac
 
 **Vom Korn zum Brot:** säen – wachsen – ernten (Mähdrescher) – mahlen (Mühle) – Teig kneten – backen (Bäckerei). [[ohne Beleg]]
 
-### Kartoffel [[laf 50, 58–59]] [[lef 14–15]]
-Kartoffeln kommen ursprünglich aus Amerika. Lange Zeit wussten die Menschen in Europa nicht viel mit ihnen anzufangen und hielten sich die hübsch blühende Pflanze höchstens als Blume. Die unscheinbare, braune Knolle fiel nicht weiter auf. Dabei ist gerade sie der Kraftspeicher der Pflanze: voll von Stärke, Eiweiß und Vitaminen, gesund und sattmachend.
+### Kartoffel [[laf 50, 58]] [[lef 14]]
+Kartoffeln kommen ursprünglich aus Amerika. Lange Zeit wussten die Menschen in Europa nicht viel mit ihnen anzufangen und hielten sich die hübsch blühende Pflanze höchstens als Blume. Die unscheinbare, braune Knolle fiel nicht weiter auf. Dabei ist gerade sie der Kraftspeicher der Pflanze: voll von Stärke, Eiweiß und Vitaminen, gesund und sattmachend. [[lef 15]]
 
-Einst galt die Kartoffel als „Teufelskraut“, weil man sich von den Blättern und rohen Knollen den Magen verdirbt. Auch als bekannt war, dass die Kartoffel gekocht werden muss, konnte sich die Knolle noch nicht durchsetzen. Um Hungersnöten ein Ende zu bereiten, versuchte König Friedrich II. von Preußen, den Kartoffelanbau mit „Kartoffelbefehlen“ durchzusetzen. Angeblich soll er sogar Kartoffelfelder durch Soldaten bewacht haben lassen, damit die Bäuerinnen und Bauern den Wert der Kartoffel erkannten. Ob die Legende stimmt oder nicht: Mit der Zeit wurde die Knolle beliebt.
+Einst galt die Kartoffel als „Teufelskraut“, weil man sich von den Blättern und rohen Knollen den Magen verdirbt. Auch als bekannt war, dass die Kartoffel gekocht werden muss, konnte sich die Knolle noch nicht durchsetzen. Um Hungersnöten ein Ende zu bereiten, versuchte König Friedrich II. von Preußen, den Kartoffelanbau mit „Kartoffelbefehlen“ durchzusetzen. Angeblich soll er sogar Kartoffelfelder durch Soldaten bewacht haben lassen, damit die Bäuerinnen und Bauern den Wert der Kartoffel erkannten. Ob die Legende stimmt oder nicht: Mit der Zeit wurde die Knolle beliebt. [[lef 15]]
 
-Noch 1950 wurden auf mehr als einer Million Hektar Kartoffeln angebaut, heute sind es weniger als 300.000 Hektar. Fast 60 Kilogramm Kartoffeln werden in Deutschland heute jährlich pro Person gegessen, mehr als die Hälfte in verarbeiteter Form als Püreeflocken und -pulver, Pommes frites oder Chips. Die Kartoffel wird übrigens nicht zum Gemüse gezählt. Sie nimmt insgesamt fast doppelt so viel Anbaufläche wie das gesamte Gemüse in Deutschland ein.
+Noch 1950 wurden auf mehr als einer Million Hektar Kartoffeln angebaut, heute sind es weniger als 300.000 Hektar. Fast 60 Kilogramm Kartoffeln werden in Deutschland heute jährlich pro Person gegessen, mehr als die Hälfte in verarbeiteter Form als Püreeflocken und -pulver, Pommes frites oder Chips. Die Kartoffel wird übrigens nicht zum Gemüse gezählt. Sie nimmt insgesamt fast doppelt so viel Anbaufläche wie das gesamte Gemüse in Deutschland ein. [[laf 59]]
 
-Grumbeere, Erdapfel oder Tüfte: Für die Kartoffel gibt es zahlreiche regionale Bezeichnungen und noch viel mehr Sorten. Unterteilt werden diese nach Reifezeit. Frühe Kartoffeln sind schon ab Juli auf dem Markt, späte dagegen erst ab Oktober. Bei den Speisekartoffeln wird zudem nach Verwendung in mehlige, vorwiegend festkochende und festkochende Sorten unterschieden; bei Ersteren platzt die Schale beim Kochen stark auf, Letztere eignen sich gut für Pellkartoffeln. Egal ob in Säcken, Horden oder Kisten gelagert: Die Kartoffelknollen mögen es am liebsten kühl, trocken, frostfrei und abgedunkelt. Dann können sie sich monatelang halten.
+Grumbeere, Erdapfel oder Tüfte: Für die Kartoffel gibt es zahlreiche regionale Bezeichnungen und noch viel mehr Sorten. Unterteilt werden diese nach Reifezeit. Frühe Kartoffeln sind schon ab Juli auf dem Markt, späte dagegen erst ab Oktober. Bei den Speisekartoffeln wird zudem nach Verwendung in mehlige, vorwiegend festkochende und festkochende Sorten unterschieden; bei Ersteren platzt die Schale beim Kochen stark auf, Letztere eignen sich gut für Pellkartoffeln. Egal ob in Säcken, Horden oder Kisten gelagert: Die Kartoffelknollen mögen es am liebsten kühl, trocken, frostfrei und abgedunkelt. Dann können sie sich monatelang halten. [[laf 59]]
 
 Botanisch ist die Knolle ein Speicherorgan an unterirdischen Ausläufern, nicht die Frucht. Auch die grünen Beeren, grünen Pflanzenteile und grünen Stellen der Knolle sind **giftig** (Solanin). Im Frühjahr werden **Saatkartoffeln** gelegt; aus einer wachsen viele neue Knollen, die im Spätsommer und Herbst geerntet werden. [[ohne Beleg]]
 
@@ -50,27 +50,27 @@ Bunt und gesund: Gemüse wächst in Deutschland zumeist im Freiland. Hier nimmt 
 
 Kohl enthält viel Vitamin C, egal welcher Teil verzehrt wird: beim Rotkohl und Wirsing die Blätter, beim Brokkoli und Blumenkohl die Blütenstände und beim Kohlrabi die verdickte Sprossachse. Frisch vom Feld kommt der heimische Salat zwischen April und Dezember. Um ganzjährig frischen Salat zu haben, wird er zusätzlich unter Glas im Gewächshaus gezogen. Salat ist nicht nur ein sehr empfindliches Gemüse, sondern beginnt auch schnell zu welken. Deshalb wird jeder Salat noch von Hand geerntet.
 
-### Pflanzenschutz und Fruchtfolge [[laf 55, 57]]
-Pflanzen brauchen Schutz: Sie können etwa durch Pilze, Bakterien oder Viren erkranken, von Insekten gefressen oder durch andere Pflanzen verdrängt werden. Deshalb ist Pflanzenschutz wichtig. Er sichert unsere Ernten. Aber Pflanzenschutzmittel können auch negative Auswirkungen auf die Umwelt haben. Werden beispielsweise jedes Jahr andere Pflanzen angebaut, fehlt den auf bestimmte Pflanzen spezialisierten Schaderregern über mehrere Jahre ihr Lebensraum. Manchmal gibt es auch andere Tiere, die Schaderreger verdrängen können, sogenannte Nützlinge. Tomaten und Gurken im Gewächshaus können durch Schlupfwespen geschützt werden, die die Schädlinge fressen.
+### Pflanzenschutz und Fruchtfolge
+Pflanzen brauchen Schutz: Sie können etwa durch Pilze, Bakterien oder Viren erkranken, von Insekten gefressen oder durch andere Pflanzen verdrängt werden. Deshalb ist Pflanzenschutz wichtig. Er sichert unsere Ernten. Aber Pflanzenschutzmittel können auch negative Auswirkungen auf die Umwelt haben. Werden beispielsweise jedes Jahr andere Pflanzen angebaut, fehlt den auf bestimmte Pflanzen spezialisierten Schaderregern über mehrere Jahre ihr Lebensraum. Manchmal gibt es auch andere Tiere, die Schaderreger verdrängen können, sogenannte Nützlinge. Tomaten und Gurken im Gewächshaus können durch Schlupfwespen geschützt werden, die die Schädlinge fressen. [[laf 55]]
 
-Wenn man beim Anbau die richtige Fruchtfolge berücksichtigt, werden Nähr- und Mineralstoffe des Bodens optimal genutzt. Der Boden wird weniger ausgelaugt, benötigt weniger Dünger und ist vor Erosionen geschützt. Daher ist es wichtig, auf die richtige Fruchtfolge, also die zeitliche Aufeinanderfolge verschiedener Kulturpflanzen auf einem Feld, zu achten.
+Wenn man beim Anbau die richtige Fruchtfolge berücksichtigt, werden Nähr- und Mineralstoffe des Bodens optimal genutzt. Der Boden wird weniger ausgelaugt, benötigt weniger Dünger und ist vor Erosionen geschützt. Daher ist es wichtig, auf die richtige Fruchtfolge, also die zeitliche Aufeinanderfolge verschiedener Kulturpflanzen auf einem Feld, zu achten. [[laf 57]]
 
 Die Landfibel schreibt, Schlupfwespen „fressen“ die Schädlinge; genauer legen sie ihre Eier in Schädlinge wie Weiße Fliegen oder Blattläuse, und die Larven entwickeln sich darin. [[ohne Beleg]]
 
-### Obst [[laf 69–71, 75]]
-Etwa 1.500 Apfelsorten wachsen in Deutschland, davon rund 40 im Erwerbsobstbau. Die meisten dieser Sorten sind Züchtungen, entstanden durch Kreuzung. Leitern benötigt man für die erwerbsmäßige Apfelernte übrigens meistens nicht mehr. Im heute üblichen Anbau stehen spindelförmige kleine Bäume dicht an dicht, bis zu 35-mal so viele wie früher.
+### Obst
+Etwa 1.500 Apfelsorten wachsen in Deutschland, davon rund 40 im Erwerbsobstbau. Die meisten dieser Sorten sind Züchtungen, entstanden durch Kreuzung. Leitern benötigt man für die erwerbsmäßige Apfelernte übrigens meistens nicht mehr. Im heute üblichen Anbau stehen spindelförmige kleine Bäume dicht an dicht, bis zu 35-mal so viele wie früher. [[laf 69–70]]
 
-Eine traditionelle Form des Obstbaus ist die **Streuobstwiese**. Anders als im intensiven Niederstammanbau auf Plantagen stehen hier hochstämmige Bäume meist unterschiedlichen Alters und oft mit unterschiedlichen Obstarten. Für über 5.000 Tier- und Pflanzenarten sind sie der ideale Lebensraum, darunter viele bedrohte, wie der Steinkauz oder der Siebenschläfer. Deshalb sind Streuobstwiesen seit 2022 gesetzlich geschützt.
+Eine traditionelle Form des Obstbaus ist die **Streuobstwiese**. Anders als im intensiven Niederstammanbau auf Plantagen stehen hier hochstämmige Bäume meist unterschiedlichen Alters und oft mit unterschiedlichen Obstarten. Für über 5.000 Tier- und Pflanzenarten sind sie der ideale Lebensraum, darunter viele bedrohte, wie der Steinkauz oder der Siebenschläfer. Deshalb sind Streuobstwiesen seit 2022 gesetzlich geschützt. [[laf 71]]
 
-Was unter freiem Himmel wächst, ist zwangsläufig Wind und Wetter ausgesetzt. Wenn es etwa zur Baumblüte zu kalt ist, werden die Pflanzen nicht bestäubt. Feuchtigkeit und Wärme begünstigen Schimmel und Schädlinge. Und verregnete Sommer bringen die Kirschen zum Platzen. Auch wenn Form und Größe nicht immer einheitlich aussehen, sind alle Früchte wertvolle Lebensmittel, ob im Obstregal oder als verarbeitetes Produkt.
+Was unter freiem Himmel wächst, ist zwangsläufig Wind und Wetter ausgesetzt. Wenn es etwa zur Baumblüte zu kalt ist, werden die Pflanzen nicht bestäubt. Feuchtigkeit und Wärme begünstigen Schimmel und Schädlinge. Und verregnete Sommer bringen die Kirschen zum Platzen. Auch wenn Form und Größe nicht immer einheitlich aussehen, sind alle Früchte wertvolle Lebensmittel, ob im Obstregal oder als verarbeitetes Produkt. [[laf 75]]
 
-### Obst von nah und fern [[lef 34–35]]
-Wärme lieben nicht nur Menschen: Exotische Früchte wachsen in südlichen Ländern und halten sich in Deutschland meist besser außerhalb des Kühlschranks. Dagegen fühlt sich heimisches Obst meist im Gemüsefach des Kühlschranks wohl. Leider entstehen auch auf jeder Lebensmittelreise Abgase, die schlecht für Umwelt und Klima sind. Wer etwas dagegen tun will, kauft Gemüse und Obst aus der Umgebung zur Erntezeit. Es muss nicht so weit herumgefahren werden und man verbraucht keinen Strom, um es monatelang kühl zu lagern. Das geht natürlich nur bei Arten, die auch in der Nähe wachsen.
+### Obst von nah und fern [[lef 34]]
+Wärme lieben nicht nur Menschen: Exotische Früchte wachsen in südlichen Ländern und halten sich in Deutschland meist besser außerhalb des Kühlschranks. Dagegen fühlt sich heimisches Obst meist im Gemüsefach des Kühlschranks wohl. Leider entstehen auch auf jeder Lebensmittelreise Abgase, die schlecht für Umwelt und Klima sind. Wer etwas dagegen tun will, kauft Gemüse und Obst aus der Umgebung zur Erntezeit. Es muss nicht so weit herumgefahren werden und man verbraucht keinen Strom, um es monatelang kühl zu lagern. Das geht natürlich nur bei Arten, die auch in der Nähe wachsen. [[lef 35]]
 
-### Gemüse und Obst richtig aufbewahren [[lef 21, 29]]
-Mit Tomaten ist es ein bisschen wie mit Cliquen in der Schule: Sie bleiben am liebsten unter sich. Denn die meisten Gemüse- und Obstsorten beginnen neben Tomaten zügiger zu reifen. Bananen bräunen und Salat bekommt rostrote Flecken. Schuld ist ein Gas, Ethylen, das die Tomaten verströmen. Tomaten bewahrt man deshalb am besten getrennt von anderen Gemüse- und Obstsorten auf. Nur Unreifes liegt neben ihnen richtig. Mit Äpfeln und Avocados ist es übrigens genauso wie mit Tomaten.
+### Gemüse und Obst richtig aufbewahren
+Mit Tomaten ist es ein bisschen wie mit Cliquen in der Schule: Sie bleiben am liebsten unter sich. Denn die meisten Gemüse- und Obstsorten beginnen neben Tomaten zügiger zu reifen. Bananen bräunen und Salat bekommt rostrote Flecken. Schuld ist ein Gas, Ethylen, das die Tomaten verströmen. Tomaten bewahrt man deshalb am besten getrennt von anderen Gemüse- und Obstsorten auf. Nur Unreifes liegt neben ihnen richtig. Mit Äpfeln und Avocados ist es übrigens genauso wie mit Tomaten. [[lef 21]]
 
-Fruchtfliegen sind geschickte Obsteinbrecher. Der Geruch süßer Früchte zieht sie an. Obst braucht dafür nur an einer kleinen Stelle beschädigt zu sein. Zum Glück lassen sich die Fliegen leicht fernhalten: Man bewahrt Früchte im Kühlschrank oder abgedeckt auf.
+Fruchtfliegen sind geschickte Obsteinbrecher. Der Geruch süßer Früchte zieht sie an. Obst braucht dafür nur an einer kleinen Stelle beschädigt zu sein. Zum Glück lassen sich die Fliegen leicht fernhalten: Man bewahrt Früchte im Kühlschrank oder abgedeckt auf. [[lef 29]]
 
 ### Regional und saisonal [[laf 73]]
 Erdbeeren sind für viele ein typisches Symbol für den Sommer. Doch auch alle anderen Gemüse- und Obstarten haben jahreszeitlich bedingte Erntezeiten und sind in bestimmten Monaten besonders reichlich verfügbar. Darauf zu achten bringt Vorteile: Wer nach dem Saisonkalender kauft, bekommt Frisches und in der Regel regional Gewachsenes. Kurze Transportwege und kurze Lagerzeiten schonen Umwelt und Klima. Dazu kommt: Der Kauf von regionalem Gemüse und Obst hilft heimischen Betrieben. Mehr: [Saison, Region und Klima](#/thema/sachunterricht/saison-region).
@@ -428,22 +428,22 @@ gruppe: Salate
 :::
 
 ## Unterrichtsideen
-### Aus der Landfibel [[laf 23, 61]]
-- **Sonnenblumenkerne rösten:** Die Kerne der Sonnenblume lassen sich in der Pfanne rösten und schmecken zum Beispiel lecker in Salaten.
-- **Weißkohl mit Kümmel:** Mit Kümmel lässt sich der Weißkohl besser verdauen. Auch geschmacklich ist das Gewürz die perfekte Ergänzung zu Kohlgerichten.
+### Aus der Landfibel
+- **Sonnenblumenkerne rösten:** Die Kerne der Sonnenblume lassen sich in der Pfanne rösten und schmecken zum Beispiel lecker in Salaten. [[laf 23]]
+- **Weißkohl mit Kümmel:** Mit Kümmel lässt sich der Weißkohl besser verdauen. Auch geschmacklich ist das Gewürz die perfekte Ergänzung zu Kohlgerichten. [[laf 61]]
 
-### Aus der Leckerfibel [[lef 15, 21, 23–25, 31]]
-- **Gemüse- und Pilzerkundung:** Was der Bauer nicht kennt, das isst er nicht. Mit dem alten Sprichwort ist gemeint: Manche Menschen mögen keine unbekannten Speisen essen. Wer aber Lust auf Abenteuer hat, kann auf dieser Seite neue Kochideen entdecken. Ein bisschen Bekanntes ist auch dabei.
-  - Salat – das wird daraus: Füllung im Wrap, frischer Sommersalat
+### Aus der Leckerfibel
+- **Gemüse- und Pilzerkundung:** Was der Bauer nicht kennt, das isst er nicht. Mit dem alten Sprichwort ist gemeint: Manche Menschen mögen keine unbekannten Speisen essen. Wer aber Lust auf Abenteuer hat, kann auf dieser Seite neue Kochideen entdecken. Ein bisschen Bekanntes ist auch dabei. [[lef 24]]
+  - Salat – das wird daraus: Füllung im Wrap, frischer Sommersalat [[lef 24]]
   - Zwiebel – das wird daraus: Zwiebelsuppe, Zwiebelmarmelade
-  - Champignon – das wird daraus: panierte Champignonköpfe, gefüllte Champignons
-  - Aubergine – das wird daraus: Auberginenscheiben vom Grill, Auberginenpüree
-  - Kürbis – das wird daraus: Kürbispommes aus dem Ofen, Kürbiskernbrot
-- **Roh oder gekocht?** Schimpansen schätzen gekochtes Gemüse sehr. Dies entdeckte ein Forschungs-Team in einem Experiment. Bekamen die Affen eine gekochte Süßkartoffel oder Möhre angeboten, ließen die Tiere ihr rohes Gemüse liegen. Auch für uns Menschen sind einige Lebensmittel gekocht leckerer, manche Lebensmittel, wie Kartoffeln oder Bohnen, kann man sogar nur gekocht essen. Gekochtes Essen lässt sich meist auch leichter verdauen als rohes. Sehr langes Kochen macht Gemüse aber matschig und zerstört manche gesunde Stoffe, zum Beispiel Vitamine.
-- **Ketchup selbst kochen:** Aus Tomatenstücken ohne Schale, Essig, ein wenig Zucker oder Honig, Zwiebel, Salz und Gewürzen lässt sich ein leckerer Ketchup kochen. Oft enthält Ketchup auch sehr viel Zucker und relativ viel Salz. Manchmal können bis zu 46 Zuckerwürfel in einer Flasche (800 ml) enthalten sein.
-- **Saure Gurken:** Schon seit Jahrhunderten werden Gurken sauer eingelegt. Dazu füllt man bestimmte Gurkensorten mit heißem Essigwasser, Salz, Zucker und Gewürzen in Gläser und verschließt sie luftdicht. Saure Gurken halten ein Jahr lang.
-- **Erdbeer-Fruchtaufstrich:** So schmecken Erdbeeren auch im Winter: Mit Gelierzucker gekocht und in Gläser gefüllt, halten sie als Fruchtaufstrich ein Jahr lang.
-- **Reste verwerten:** Haben Sie mal zu viel Kartoffeln gekocht, lassen sich die übrig gebliebenen mit etwas Milch und (je nach Vorliebe) Butter zu einem Kartoffelpüree für die nächste Mahlzeit verwerten.
+  - Champignon – das wird daraus: panierte Champignonköpfe, gefüllte Champignons [[lef 24]]
+  - Aubergine – das wird daraus: Auberginenscheiben vom Grill, Auberginenpüree [[lef 25]]
+  - Kürbis – das wird daraus: Kürbispommes aus dem Ofen, Kürbiskernbrot [[lef 25]]
+- **Roh oder gekocht?** Schimpansen schätzen gekochtes Gemüse sehr. Dies entdeckte ein Forschungs-Team in einem Experiment. Bekamen die Affen eine gekochte Süßkartoffel oder Möhre angeboten, ließen die Tiere ihr rohes Gemüse liegen. Auch für uns Menschen sind einige Lebensmittel gekocht leckerer, manche Lebensmittel, wie Kartoffeln oder Bohnen, kann man sogar nur gekocht essen. Gekochtes Essen lässt sich meist auch leichter verdauen als rohes. Sehr langes Kochen macht Gemüse aber matschig und zerstört manche gesunde Stoffe, zum Beispiel Vitamine. [[lef 25]]
+- **Ketchup selbst kochen:** Aus Tomatenstücken ohne Schale, Essig, ein wenig Zucker oder Honig, Zwiebel, Salz und Gewürzen lässt sich ein leckerer Ketchup kochen. Oft enthält Ketchup auch sehr viel Zucker und relativ viel Salz. Manchmal können bis zu 46 Zuckerwürfel in einer Flasche (800 ml) enthalten sein. [[lef 21]]
+- **Saure Gurken:** Schon seit Jahrhunderten werden Gurken sauer eingelegt. Dazu füllt man bestimmte Gurkensorten mit heißem Essigwasser, Salz, Zucker und Gewürzen in Gläser und verschließt sie luftdicht. Saure Gurken halten ein Jahr lang. [[lef 23]]
+- **Erdbeer-Fruchtaufstrich:** So schmecken Erdbeeren auch im Winter: Mit Gelierzucker gekocht und in Gläser gefüllt, halten sie als Fruchtaufstrich ein Jahr lang. [[lef 31]]
+- **Reste verwerten:** Haben Sie mal zu viel Kartoffeln gekocht, lassen sich die übrig gebliebenen mit etwas Milch und (je nach Vorliebe) Butter zu einem Kartoffelpüree für die nächste Mahlzeit verwerten. [[lef 15]]
 
 Die Leckerfibel nennt keine Mengen, Hygiene- oder Allergiehinweise. Für die Praxis: vorher Allergien und Unverträglichkeiten bei den Eltern erfragen, Hände waschen, am Herd und mit heißem Essigwasser oder kochendem Fruchtaufstrich arbeiten nur Erwachsene. [[ohne Beleg]]
 

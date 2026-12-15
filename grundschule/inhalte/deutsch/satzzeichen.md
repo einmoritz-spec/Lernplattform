@@ -50,8 +50,8 @@ Das Zeichensetzen bei wörtlicher Rede ist eine typische Hürde und wird mit **C
 
 > Im Deutschen beginnen die Redezeichen unten („) und enden oben (“).
 
-### Kontrollieren [[ssf 61]] [[gwb 205]]
-Lies deinen Text nach dem Schreiben noch einmal genau durch. Fehlt ein Buchstabe? Fehlt ein Wort? Fehlt ein Satzzeichen? – Ergänze fehlende Satzzeichen.
+### Kontrollieren [[ssf 61]]
+Lies deinen Text nach dem Schreiben noch einmal genau durch. Fehlt ein Buchstabe? Fehlt ein Wort? Fehlt ein Satzzeichen? – Ergänze fehlende Satzzeichen. [[gwb 205]]
 
 ## Typische Fehler
 - Satzschlusszeichen fehlen, Texte werden zu „Bandwurmsätzen“.

@@ -22,22 +22,22 @@ Der Wald ist ein **Ökosystem** mit vielen Lebewesen. Er ist in **Stockwerke** g
 - Unter dem Kronendach entsteht ein eigenes **Waldinnenklima**: kühler, feuchter, windstiller. Eine große Eiche verdunstet an einem Sommertag etwa 200 Liter Wasser.
 - In unseren Wäldern leben rund 140 Wirbeltierarten und unzählige Kleinlebewesen, die Laub und Nadeln zersetzen.
 
-### Der Waldrand [[wrb 3, 10–11, 165]]
-Der Waldrand ist ein wichtiger Übergangsbereich zwischen Wald und offener Landschaft. Strukturreiche Waldränder sind Lebensraum für viele Tier- und Pflanzenarten. Hier treffen unterschiedliche Lebensräume aufeinander, was den Waldrand zu einem spannenden und dynamischen Bereich macht. Rund 12.000 Kilometer Waldrand umfassen den hessischen Staatswald.
+### Der Waldrand [[wrb 165]]
+Der Waldrand ist ein wichtiger Übergangsbereich zwischen Wald und offener Landschaft. Strukturreiche Waldränder sind Lebensraum für viele Tier- und Pflanzenarten. Hier treffen unterschiedliche Lebensräume aufeinander, was den Waldrand zu einem spannenden und dynamischen Bereich macht. Rund 12.000 Kilometer Waldrand umfassen den hessischen Staatswald. [[wrb 3, 10]]
 
-Ein stufig aufgebauter Waldrand wird in drei Zonen unterteilt:
-- **Krautzone:** Direkt an die offene Landschaft grenzt die Krautzone. Sie zeichnet sich durch eine Vielfalt an Gräsern, Kräutern und Wiesenblumen aus. Die Krautzone bietet Lebensraum für Insekten, kleine Säugetiere und Vögel. Die Krautzone setzt sich aus vier Schichten zusammen: Bodenschicht, Streuschicht, Blatt- und Stängelschicht, Blütenschicht.
-- **Strauchzone:** Auf die Krautzone folgt die Strauchzone. Diese besteht aus dichten Sträuchern und niedrigen Bäumen. Die Strauchzone dient als Schutz- und Nistplatz für viele Vogelarten, bietet Deckung für größere Tiere und Nahrung für viele Tierarten.
-- **Übergangszone:** In der Übergangszone wachsen mittelgroße Bäume, wie Salweide, Vogelkirsche und Feldahorn sowie vereinzelt Waldbäume. Die Übergangszone bietet Lebensraum für baumbewohnende Tiere und Vögel.
+Ein stufig aufgebauter Waldrand wird in drei Zonen unterteilt: [[wrb 10]]
+- **Krautzone:** Direkt an die offene Landschaft grenzt die Krautzone. Sie zeichnet sich durch eine Vielfalt an Gräsern, Kräutern und Wiesenblumen aus. Die Krautzone bietet Lebensraum für Insekten, kleine Säugetiere und Vögel. Die Krautzone setzt sich aus vier Schichten zusammen: Bodenschicht, Streuschicht, Blatt- und Stängelschicht, Blütenschicht. [[wrb 11]]
+- **Strauchzone:** Auf die Krautzone folgt die Strauchzone. Diese besteht aus dichten Sträuchern und niedrigen Bäumen. Die Strauchzone dient als Schutz- und Nistplatz für viele Vogelarten, bietet Deckung für größere Tiere und Nahrung für viele Tierarten. [[wrb 11]]
+- **Übergangszone:** In der Übergangszone wachsen mittelgroße Bäume, wie Salweide, Vogelkirsche und Feldahorn sowie vereinzelt Waldbäume. Die Übergangszone bietet Lebensraum für baumbewohnende Tiere und Vögel. [[wrb 11]]
 
-Die drei Zonen gehen fließend ineinander über und auch die Tiere am Waldrand lassen sich nicht genau nur einer Zone zuordnen.
+Die drei Zonen gehen fließend ineinander über und auch die Tiere am Waldrand lassen sich nicht genau nur einer Zone zuordnen. [[wrb 11]]
 
-### Dornen, Stacheln und Knospen im Winter [[wrb 247–249]]
-Dornen lassen sich schwer abbrechen, sie sind mit dem holzigen Teil des Zweigs fest verbunden. Schwarzdorn (Schlehe) und Weißdorn tragen Dornen. Brombeere und Hundsrose (Heckenrose) haben Stacheln. Stacheln lassen sich leicht ablösen. Sie sind wie auf den Zweig aufgesetzt. Dornen und Stacheln sind wie kleine, spitze Verteidiger der Pflanze. Sie halten Tiere davon ab, die Pflanze zu fressen.
+### Dornen, Stacheln und Knospen im Winter
+Dornen lassen sich schwer abbrechen, sie sind mit dem holzigen Teil des Zweigs fest verbunden. Schwarzdorn (Schlehe) und Weißdorn tragen Dornen. Brombeere und Hundsrose (Heckenrose) haben Stacheln. Stacheln lassen sich leicht ablösen. Sie sind wie auf den Zweig aufgesetzt. Dornen und Stacheln sind wie kleine, spitze Verteidiger der Pflanze. Sie halten Tiere davon ab, die Pflanze zu fressen. [[wrb 247]]
 
-Knospen haben oft Schuppen, die wie Dachziegeln angeordnet sind, um das Innere zu schützen. Jedes einzelne Blatt und jede Blüte der Bäume und Sträucher sind bereits fertig angelegt. Geschützt in den Knospen verschlafen sie die kalte Winterzeit, wie in einem kleinen Schlafsack, bis die Frühlingssonne sie weckt.
+Knospen haben oft Schuppen, die wie Dachziegeln angeordnet sind, um das Innere zu schützen. Jedes einzelne Blatt und jede Blüte der Bäume und Sträucher sind bereits fertig angelegt. Geschützt in den Knospen verschlafen sie die kalte Winterzeit, wie in einem kleinen Schlafsack, bis die Frühlingssonne sie weckt. [[wrb 248]]
 
-Schon im Januar, wenn die Bäume und Sträucher noch kahl sind, zeigt die Hasel ihre schönen Blüten. Der Haselstrauch ist einhäusig, männliche und weibliche Blüten kommen auf einer Pflanze vor. Die männlichen Blüten werden »Kätzchen« oder auch »Lämmerschwänze« genannt. Wenn der Wind weht, tanzen sie hin und her und verteilen ihren Blütenstaub. Die weiblichen Blüten sind winzig klein. Sie sehen aus wie kleine rote Sterne, die aus den Knospen der Zweige sprießen.
+Schon im Januar, wenn die Bäume und Sträucher noch kahl sind, zeigt die Hasel ihre schönen Blüten. Der Haselstrauch ist einhäusig, männliche und weibliche Blüten kommen auf einer Pflanze vor. Die männlichen Blüten werden »Kätzchen« oder auch »Lämmerschwänze« genannt. Wenn der Wind weht, tanzen sie hin und her und verteilen ihren Blütenstaub. Die weiblichen Blüten sind winzig klein. Sie sehen aus wie kleine rote Sterne, die aus den Knospen der Zweige sprießen. [[wrb 249]]
 
 ### Tiere des Waldes [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]
 Reh, Hirsch, Wildschwein, Fuchs, Dachs, Eichhörnchen, Specht, Eichelhäher, Waldkauz und andere Eulen, Ameisen, Borkenkäfer, Regenwurm. **Totholz** ist wichtig: Es bietet Nahrung und Wohnraum für Käfer, Pilze, Spechte. Im Durchschnitt liegen und stehen rund 21 m³ Totholz auf jedem Hektar Wald (Bundeswaldinventur 2012).

@@ -33,15 +33,15 @@ Lernen gründet auf **Erfahrungen**. Weil Kinder immer weniger Gelegenheit zu **
 ### Schulgarten als Liefergarten [[lkb 14]]
 Anschaulicher Unterricht braucht **echte Pflanzen und Tiere**. Im letzten Viertel des 19. Jahrhunderts bis zum Ersten Weltkrieg war das die wichtigste Aufgabe des Schulgartens („**Erste Schulgartenbewegung**“), besonders in großen Städten mit zentralen Liefergärten. Klassische Themen sind zum Beispiel Frühblüher, Pflanzenfamilien, Verbreitungsformen, Keimung, von der Blüte zur Frucht, Früchte und Samen, Bewegungen bei Pflanzen.
 
-### Schulgarten als Lehrgarten [[lkb 14–15]]
-Im Garten können Pflanzen und viele Tiere **in ihrer Originalität und Unversehrtheit mit allen Sinnen** erfahren werden. Ein Lehrgarten kann Giftpflanzen, Arzneipflanzen und nachwachsende Rohstoffe zeigen und wie ein Botanischer Garten die wichtigsten **Pflanzenfamilien**. Wichtig ist auch zu zeigen, welche Nahrungspflanzen **lokal und zu welcher Jahreszeit** erzeugt werden können, obwohl im Supermarkt fast alles ganzjährig zu haben ist. Biotope lassen sich mit Beschilderung zum Selbstlernen nutzen.
+### Schulgarten als Lehrgarten [[lkb 14]]
+Im Garten können Pflanzen und viele Tiere **in ihrer Originalität und Unversehrtheit mit allen Sinnen** erfahren werden. Ein Lehrgarten kann Giftpflanzen, Arzneipflanzen und nachwachsende Rohstoffe zeigen und wie ein Botanischer Garten die wichtigsten **Pflanzenfamilien**. Wichtig ist auch zu zeigen, welche Nahrungspflanzen **lokal und zu welcher Jahreszeit** erzeugt werden können, obwohl im Supermarkt fast alles ganzjährig zu haben ist. Biotope lassen sich mit Beschilderung zum Selbstlernen nutzen. [[lkb 15]]
 
-### Schulgarten als Arbeitsgarten [[lkb 15–16]]
-Wenn Schüler Beete bearbeiten und Nutz- oder Zierpflanzen kultivieren, lernen sie Eigenschaften, Bedürfnisse und Ansprüche der Pflanzen kennen. Der Fokus liegt nicht primär auf der Ernte, sondern auf **Wissen, Fähigkeiten, Fertigkeiten, Einstellungen und Werten** rund ums Gärtnern.
-- Die Schüler haben **eigene Beete**, allein oder in Kleingruppen. Gerade Grundschulkinder haben zu „ihren“ Pflanzen ein besonderes, emotionales Verhältnis und grenzen ihr Beet gern mit Stöcken oder Steinen ab, oft mit einer selbst gemachten, fantasievollen Beschilderung.
-- **Regeln** von Anfang an: zum Beispiel nur einjährige Kulturen oder eine Pflanzenauswahl, bei der eine Ernte noch in der Schulzeit möglich ist. So vermeidet man Enttäuschungen.
-- **Ausdauernde** Pflanzen (Frühblüher, Beerensträucher, Obstgehölze, mehrjährige Küchenkräuter, Erdbeeren) kommen auf **Gemeinschaftsbeete**, bei deren Pflege jedes Kind mithilft.
-- Der Arbeitsgarten entstand mit der **Arbeitsschulbewegung**: Lernen durch Tätigsein. Heinrich Grupe schrieb: „Arbeite – Bildung kommt von alleine“.
+### Schulgarten als Arbeitsgarten
+Wenn Schüler Beete bearbeiten und Nutz- oder Zierpflanzen kultivieren, lernen sie Eigenschaften, Bedürfnisse und Ansprüche der Pflanzen kennen. Der Fokus liegt nicht primär auf der Ernte, sondern auf **Wissen, Fähigkeiten, Fertigkeiten, Einstellungen und Werten** rund ums Gärtnern. [[lkb 15]]
+- Die Schüler haben **eigene Beete**, allein oder in Kleingruppen. Gerade Grundschulkinder haben zu „ihren“ Pflanzen ein besonderes, emotionales Verhältnis und grenzen ihr Beet gern mit Stöcken oder Steinen ab, oft mit einer selbst gemachten, fantasievollen Beschilderung. [[lkb 16]]
+- **Regeln** von Anfang an: zum Beispiel nur einjährige Kulturen oder eine Pflanzenauswahl, bei der eine Ernte noch in der Schulzeit möglich ist. So vermeidet man Enttäuschungen. [[lkb 16]]
+- **Ausdauernde** Pflanzen (Frühblüher, Beerensträucher, Obstgehölze, mehrjährige Küchenkräuter, Erdbeeren) kommen auf **Gemeinschaftsbeete**, bei deren Pflege jedes Kind mithilft. [[lkb 16]]
+- Der Arbeitsgarten entstand mit der **Arbeitsschulbewegung**: Lernen durch Tätigsein. Heinrich Grupe schrieb: „Arbeite – Bildung kommt von alleine“. [[lkb 16]]
 
 ### Schulgarten als Ertragsgarten [[lkb 16–17]]
 Idealerweise werden Gartenprodukte wie Kräuter, Kartoffeln, Salat oder Obst direkt in der **Schulküche** verarbeitet oder in der **Schulmensa** serviert. Initiativen wie **Slow Food** unterstützen bewusste Ernährung, ein „Slow-Mobil“ mit Küche kommt an die Schule und kocht mit den Kindern. So erleben die jungen Gärtner **Wertschätzung** für ihre Arbeit und die Pflanze von der Aussaat bis in die Küche.
@@ -50,8 +50,8 @@ Idealerweise werden Gartenprodukte wie Kräuter, Kartoffeln, Salat oder Obst dir
 - Der Ertragsgarten hat für eine Bildung für nachhaltige Entwicklung das größte Potenzial. Er ist „eine Miniatur der Welt“.
 - Ertragsgärten gab es vor allem in **Notzeiten**. In der **DDR** war der Schulgarten in den Klassen 1 bis 4 Teil des regulären Unterrichts, Ziel war auch eine reiche Ernte. An **Waldorfschulen** wird Gartenbau ab Klasse 3 unterrichtet.
 
-### Schulgarten als Lebensraum: Schulbiotope [[lkb 17–18]]
-Zu Beginn der **1980er Jahre** erlebten Schulgärten in der Bundesrepublik mit der „**Dritten Schulgartenbewegung**“ einen Aufschwung. Die Bedrohung der Umwelt und der Verlust natürlicher Lebensräume motivierten dazu, „etwas zu tun“. Typisch wurden **Schulteiche, Kräuterspiralen, Insektenhotels, Wildwiesen, Hecken, begrünte Wände, Gartenarchen und Totholzstapel**. Im deutschsprachigen Raum heißen sie meist **Schulbiotope**. Vor dem Anlegen stimmt man sich mit dem Grünflächenamt oder Gartenbauamt ab. Teilbereiche kann man auch **sich selbst überlassen** und die Veränderung über die Zeit dokumentieren (**Sukzessionsversuche**).
+### Schulgarten als Lebensraum: Schulbiotope [[lkb 18]]
+Zu Beginn der **1980er Jahre** erlebten Schulgärten in der Bundesrepublik mit der „**Dritten Schulgartenbewegung**“ einen Aufschwung. Die Bedrohung der Umwelt und der Verlust natürlicher Lebensräume motivierten dazu, „etwas zu tun“. Typisch wurden **Schulteiche, Kräuterspiralen, Insektenhotels, Wildwiesen, Hecken, begrünte Wände, Gartenarchen und Totholzstapel**. Im deutschsprachigen Raum heißen sie meist **Schulbiotope**. Vor dem Anlegen stimmt man sich mit dem Grünflächenamt oder Gartenbauamt ab. Teilbereiche kann man auch **sich selbst überlassen** und die Veränderung über die Zeit dokumentieren (**Sukzessionsversuche**). [[lkb 17]]
 
 ### Der Lerngarten in Karlsruhe [[lkb 12–13]]
 Der Ökologische Lerngarten der Pädagogischen Hochschule Karlsruhe ist ein **Modell für einen Schulgarten** mit Gewächshaus, Beeten mit einjährigen Kulturen, Teich, Kräuterspirale, Streuobstwiese, Hecken, Totholz, Wildbienen, Honigbienen, Kompost, Geräteschuppen, Backhaus, grünem Klassenzimmer und Sukzessionsflächen („Wildnis“). Wege mit wassergebundenem Belag sind auch rollstuhlgeeignet.

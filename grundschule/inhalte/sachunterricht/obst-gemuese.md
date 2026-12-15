@@ -31,27 +31,27 @@ Als **Obst** bezeichnet man die essbaren Früchte oder Samen von Pflanzen. Man t
 Manche essbaren Teile wachsen **unter der Erde** (zum Beispiel Möhre, Radieschen), manche **am Boden**, andere **an Strauch oder Baum**. Bei Gemüse essen wir ganz verschiedene Pflanzenteile – und oft sind auch Blätter oder Stiele essbar. Kirschen gibt es nur, wenn Bienen die Blüten bestäuben.
 ![Oben oder unten? Welche Teile essen wir? (Illustration: Dorothea Tust, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/obst-gemuese/oben-oder-unten.webp)
 
-### Vom Feld in den Laden: der Weg der Möhre [[mot 1–3, 13–14]]
-Lebensmitteln im Geschäft sieht man nicht mehr an, wo sie herkommen und wie viel Arbeit darin steckt. Die Möhre zeigt den Weg in **sieben Schritten**:
-1. Eine Maschine erntet die Möhren und schneidet das Grün ab.
+### Vom Feld in den Laden: der Weg der Möhre [[mot 2, 14]]
+Lebensmitteln im Geschäft sieht man nicht mehr an, wo sie herkommen und wie viel Arbeit darin steckt. Die Möhre zeigt den Weg in **sieben Schritten**: [[mot 1]]
+1. Eine Maschine erntet die Möhren und schneidet das Grün ab. [[mot 13]]
 2. Die Möhren fallen in einen Anhänger.
-3. In der Fabrik werden sie auf ein Fließband abgeladen.
+3. In der Fabrik werden sie auf ein Fließband abgeladen. [[mot 13]]
 4. Die Möhren werden gewaschen.
 5. Förderbänder transportieren die Möhren.
 6. Die Möhren werden nach Größe sortiert.
 7. Die Möhren werden verpackt.
 
-Nach der Ernte werden Möhren gewaschen, poliert und nach Größe und Gewicht sortiert. Im Geschäft gibt es sie verpackt oder lose: **Waschmöhren**, **Bundmöhren** mit ihrem Grün, schlanke **Snackmöhren** und **Babymöhren**, die mundgerecht geschnitten und geschält sind. **Bio-Möhren** wurden auf besondere Art angebaut. Im Supermarkt sind Möhren meist vorverpackt, im Hofladen nicht – obwohl es auch ohne Plastik geht.
+Nach der Ernte werden Möhren gewaschen, poliert und nach Größe und Gewicht sortiert. Im Geschäft gibt es sie verpackt oder lose: **Waschmöhren**, **Bundmöhren** mit ihrem Grün, schlanke **Snackmöhren** und **Babymöhren**, die mundgerecht geschnitten und geschält sind. **Bio-Möhren** wurden auf besondere Art angebaut. Im Supermarkt sind Möhren meist vorverpackt, im Hofladen nicht – obwohl es auch ohne Plastik geht. [[mot 3]]
 
-**Sortenvielfalt:** Weltweit gibt es viele Möhrensorten; bei uns sind orangene am weitesten verbreitet. **Weiße** Möhren schmecken sehr mild, **gelbe** weniger süß, **violette** besonders aromatisch. Krumme oder „beinige“ Möhren kommen kaum in den Handel; sie werden meist zu Tierfutter oder Saft verarbeitet.
+**Sortenvielfalt:** Weltweit gibt es viele Möhrensorten; bei uns sind orangene am weitesten verbreitet. **Weiße** Möhren schmecken sehr mild, **gelbe** weniger süß, **violette** besonders aromatisch. Krumme oder „beinige“ Möhren kommen kaum in den Handel; sie werden meist zu Tierfutter oder Saft verarbeitet. [[mot 3]]
 
-### Vitamine und sekundäre Pflanzenstoffe [[lef 17, 23, 25]] [[laf 69]]
-Manche Vitamine kann der Körper nur verwerten, wenn man sie mit Fett zu sich nimmt. Man nennt sie fettlösliche Vitamine. Andere Vitamine sind hingegen wasserlöslich.
+### Vitamine und sekundäre Pflanzenstoffe [[lef 23]]
+Manche Vitamine kann der Körper nur verwerten, wenn man sie mit Fett zu sich nimmt. Man nennt sie fettlösliche Vitamine. Andere Vitamine sind hingegen wasserlöslich. [[lef 17]]
 
-Sekundäre Pflanzenstoffe geben einem Gemüse zum Beispiel seine Farbe und sind auch in Obst enthalten. Die meisten Vitamine und sekundären Pflanzenstoffe sitzen in oder unter der Schale. Deshalb: gewaschen, aber ungeschält genießen! Gekochtes Essen lässt sich meist auch leichter verdauen als rohes. Sehr langes Kochen macht Gemüse aber matschig und zerstört manche gesunde Stoffe, zum Beispiel Vitamine.
+Sekundäre Pflanzenstoffe geben einem Gemüse zum Beispiel seine Farbe und sind auch in Obst enthalten. Die meisten Vitamine und sekundären Pflanzenstoffe sitzen in oder unter der Schale. Deshalb: gewaschen, aber ungeschält genießen! Gekochtes Essen lässt sich meist auch leichter verdauen als rohes. Sehr langes Kochen macht Gemüse aber matschig und zerstört manche gesunde Stoffe, zum Beispiel Vitamine. [[lef 25]] [[laf 69]]
 
-### Muss Obst immer schön sein? [[oss 1–2]] [[mes 12]]
-Fast alle Früchte im Geschäft haben die **Handelsklasse I**. Das belastet Umwelt und Geldbeutel, weil geschmacklich einwandfreie Ware entsorgt oder weiterverarbeitet werden muss. Wer selbst erntet, kennt kleines, wurmstichiges oder „unperfektes“ Obst. Einer Studie zufolge erwarten die meisten Menschen, dass „nur Schönes schmeckt“ – eine **Blindverkostung** widerlegt das. Obst mit Flecken, ungewöhnlicher Form oder Druckstellen (aber **ohne Faulstellen**) lässt sich gut verwenden: Apfelmus, Birnensaft, Smoothies, Bananenmilch, Obstkuchen, Obstsalat. Kleine Äpfel, krumme Möhren und lustig gewachsene Kartoffeln sind genauso lecker und wertvoll wie die Ware der Handelsklasse I.
+### Muss Obst immer schön sein? [[oss 2]] [[mes 12]]
+Fast alle Früchte im Geschäft haben die **Handelsklasse I**. Das belastet Umwelt und Geldbeutel, weil geschmacklich einwandfreie Ware entsorgt oder weiterverarbeitet werden muss. Wer selbst erntet, kennt kleines, wurmstichiges oder „unperfektes“ Obst. Einer Studie zufolge erwarten die meisten Menschen, dass „nur Schönes schmeckt“ – eine **Blindverkostung** widerlegt das. Obst mit Flecken, ungewöhnlicher Form oder Druckstellen (aber **ohne Faulstellen**) lässt sich gut verwenden: Apfelmus, Birnensaft, Smoothies, Bananenmilch, Obstkuchen, Obstsalat. Kleine Äpfel, krumme Möhren und lustig gewachsene Kartoffeln sind genauso lecker und wertvoll wie die Ware der Handelsklasse I. [[oss 1]]
 
 ### Mit allen Sinnen [[mog 6]] [[sas 12–15]]
 Beim Probieren werden die Sinne nacheinander angeleitet: **1 sehen, 2 riechen, 3 hören, 4 fühlen, 5 schmecken**. Beim blinden Probieren kommt das Sehen zuletzt. Die Kinder beschreiben ihre Eindrücke, zum Beispiel süßlich, weich, fest, knackig, saftig, bitter, scharf, mehlig, sauer. Ein **Sinnesparcours** hat für jeden Sinn eine Station:
@@ -161,24 +161,24 @@ gruppe: Süße Speisen
 :::
 
 ## Unterrichtsideen
-### Muss Obst immer schön sein? (3 Stunden, Klasse 1–2) [[oss 1–3]]
-- **Einstieg:** Vor einem Obstsalat Vorwissen sammeln: Welches Obst kennt ihr? Was wächst gerade in unserer Nähe? Möglichst unförmige Äpfel mit Flecken mitbringen.
+### Muss Obst immer schön sein? (3 Stunden, Klasse 1–2) [[oss 1, 3]]
+- **Einstieg:** Vor einem Obstsalat Vorwissen sammeln: Welches Obst kennt ihr? Was wächst gerade in unserer Nähe? Möglichst unförmige Äpfel mit Flecken mitbringen. [[oss 2]]
 - **Erarbeitung 1:** Obstarten benennen und beschreiben [[mat oss:4]], heimisches Obst Baum oder Strauch zuordnen [[mat oss:1]], einen Apfel aufschneiden und beschriften [[mat oss:2]] – auch als Gruppenpuzzle mit Experten für jeden Bestandteil.
 - **Erarbeitung 2:** Gibt es Äpfel mit Schönheitsfehlern im Geschäft? Wie sind die Fehlstellen entstanden? Versuch und Blindverkostung [[mat oss:3]].
 - **Transfer:** Verwendungsideen für unperfektes Obst sammeln, Obstsalat aus Saisonfrüchten [[mat oss:5]].
 - **Weiterführung:** Apfelschale [[mat oss:6]], Forscherfragen [[mat oss:7]], Smoothies aus braunen Bananen mit Orangensaft, Kinderlied „In einem kleinen Apfel“.
 
-### Wie kommt die Möhre auf den Teller? (2 Doppelstunden, Klasse 1–2) [[mot 1–4]]
+### Wie kommt die Möhre auf den Teller? (2 Doppelstunden, Klasse 1–2) [[mot 1, 3–4]]
 - **Einstieg:** Fotos vom Möhrenacker [[mat mot:1]], mitgebrachte Möhren (Elternbrief einige Tage vorher [[mat mot:2]]), Sorten und Angebot [[mat mot:3]].
 - **Erarbeitung:** Sachgeschichte „Möhren im Winter“ (Die Sendung mit der Maus) mit Arbeitsauftrag [[mat mot:5]], den Weg der Möhre zu zweit erarbeiten – als Memo, Zuordnung, Domino oder zum Verbinden [[mat mot:6]] [[mat mot:7]].
-- **Reflexion:** Wie viel Arbeit steckt in einer Möhre? Wie erntet ein Hobbygärtner? Warum sind manche Möhren verpackt? Warum gibt es keine lustigen Formen im Geschäft? Was ist das Besondere an Babymöhren?
+- **Reflexion:** Wie viel Arbeit steckt in einer Möhre? Wie erntet ein Hobbygärtner? Warum sind manche Möhren verpackt? Warum gibt es keine lustigen Formen im Geschäft? Was ist das Besondere an Babymöhren? [[mot 2]]
 - **Praxis:** Hände waschen [[mat mot:4]], Schälen und Krallengriff vormachen, Möhrenpommes schneiden, SinnExperiment [[mat mot:8]]. Reste kommen in die Frühstücksdose.
 - **Weiterführung:** Einkaufsstätte erkunden (Vielfalt, Herkunft, Verpackung), Steckbrief einer Möhrensorte, Saisonkalender, Möhren säen und ernten; das Rezept [[mat mot:9]] als Hausaufgabe – durch Umknicken der Textspalte wird es eine reine Bildanleitung, dazu Verben konjugieren („ich wasche, du wäschst …“).
 
-### Projekttag: Mission Obst und Gemüse erkunden [[mog 4–8]]
+### Projekttag: Mission Obst und Gemüse erkunden [[mog 4–6, 8]]
 - **Ins Thema einsteigen:** Bunte Vielfalt (Impulsfragen), Bildkarten ausmalen, beschriften und als Memo nutzen [[mat mog:2]] [[mat mog:3]], Bewegungsspiel „Oben oder unten?“, Gemüse-Memo „Wie sieht Gemüse von innen aus?“ [[mat mog:5]], Rätsel „Wer bin ich?“ [[mat mog:6]].
 - **Kochen und probieren:** Jahreszeitenuhr füllen [[mat mog:7]] und passend zur Saison ein Rezept wählen, Sinnesparcours mit Aufstellern [[mat mog:13]] und Laufzettel [[mat mog:14]].
-- **Erkunden:** Gemüse- oder Obstbetrieb, Hofladen oder Wochenmarkt besuchen und eine Expertin oder einen Experten interviewen (zum Beispiel: Was ist jetzt reif? Welche Arbeiten fallen bis zur Ernte an? Warum verkaufen Sie im Winter keine Erdbeeren?); Urban Gardening im Schulumfeld; Umfrage „Mehr Gemüse für die Mensa!“ mit Strichliste; Werbeplakat oder Werbespot für das Lieblingsobst oder -gemüse.
+- **Erkunden:** Gemüse- oder Obstbetrieb, Hofladen oder Wochenmarkt besuchen und eine Expertin oder einen Experten interviewen (zum Beispiel: Was ist jetzt reif? Welche Arbeiten fallen bis zur Ernte an? Warum verkaufen Sie im Winter keine Erdbeeren?); Urban Gardening im Schulumfeld; Umfrage „Mehr Gemüse für die Mensa!“ mit Strichliste; Werbeplakat oder Werbespot für das Lieblingsobst oder -gemüse. [[mog 7]]
 - **Abschluss:** Apfelsorten frisch aufschneiden und probieren lassen, Sinnesparcours für Gäste, Werbung und Umfrageergebnisse präsentieren. Einladungsvorlage: [[mat mog:1]]
 
 ### Feinschmeckerstunden Gemüse und Obst (Kita, Klasse 1–2) [[sas 12–15]]

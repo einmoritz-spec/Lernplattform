@@ -33,14 +33,14 @@ Limonaden, Eistees, Fruchtsäfte und Energydrinks enthalten sehr viel Zucker. De
 ![Woher kommt unser Trinkwasser? (Grafik: Arnout van Son, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/trinken/trinkwasser.webp)
 ![Woher kommt unser Mineralwasser? (Grafik: Arnout van Son, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/trinken/mineralwasser.webp)
 
-### Wasser und Saft in der Leckerfibel [[lef 36–40]]
-Wasser ist der Ursprung allen Lebens. Da der Körper zu einem Großteil aus Flüssigkeit besteht, ist sie in Form von Wasser oder ungesüßten Getränken für uns überlebenswichtig. Ohne sie trocknen wir aus. Deshalb können wir nur drei Tage lang überleben, ohne zu trinken. Ohne Essen halten wir es dagegen bis zu drei Wochen und länger aus. Wenn wir zu wenig trinken, schlägt unser Körper schnell Alarm: Wir bekommen Kopfweh und können uns schlecht konzentrieren. Fit bleiben Kinder zwischen vier und zwölf Jahren mit etwa einem Liter Flüssigkeit über Getränke am Tag. Wasser löscht aber nicht nur Durst. Es enthält auch Mineralstoffe wie Kalzium und Magnesium. Sie sind gut für die Knochen und Muskeln.
+### Wasser und Saft in der Leckerfibel [[lef 36, 38, 40]]
+Wasser ist der Ursprung allen Lebens. Da der Körper zu einem Großteil aus Flüssigkeit besteht, ist sie in Form von Wasser oder ungesüßten Getränken für uns überlebenswichtig. Ohne sie trocknen wir aus. Deshalb können wir nur drei Tage lang überleben, ohne zu trinken. Ohne Essen halten wir es dagegen bis zu drei Wochen und länger aus. Wenn wir zu wenig trinken, schlägt unser Körper schnell Alarm: Wir bekommen Kopfweh und können uns schlecht konzentrieren. Fit bleiben Kinder zwischen vier und zwölf Jahren mit etwa einem Liter Flüssigkeit über Getränke am Tag. Wasser löscht aber nicht nur Durst. Es enthält auch Mineralstoffe wie Kalzium und Magnesium. Sie sind gut für die Knochen und Muskeln. [[lef 37]]
 
-Waschbären scheinen reinliche Tiere zu sein: Vor dem Fressen hantieren sie mit ihrem Futter im Wasser herum. Doch mit Waschen hat das nichts zu tun. Die Bären finden vor allem in Seen und Flüssen ihre Nahrung und untersuchen sie dort. Wollten die Bären ihr Essen säubern, könnten sie dafür auch Leitungswasser benutzen. Denn das ist bei uns so sauber, dass man es in der Regel trinken kann. Darüber wachen viele Expertinnen und Experten der Wasserwerke. Darum Hahn auf und mit Leitungswasser den Durst löschen!
+Waschbären scheinen reinliche Tiere zu sein: Vor dem Fressen hantieren sie mit ihrem Futter im Wasser herum. Doch mit Waschen hat das nichts zu tun. Die Bären finden vor allem in Seen und Flüssen ihre Nahrung und untersuchen sie dort. Wollten die Bären ihr Essen säubern, könnten sie dafür auch Leitungswasser benutzen. Denn das ist bei uns so sauber, dass man es in der Regel trinken kann. Darüber wachen viele Expertinnen und Experten der Wasserwerke. Darum Hahn auf und mit Leitungswasser den Durst löschen! [[lef 37]]
 
-Wenn „100 Prozent Frucht“ auf der Packung steht, ist auch nur der Saft von Früchten enthalten. Allerdings ist der Saft deshalb nicht zuckerfrei. Es wurde dann zwar kein Zucker zugesetzt, aber der natürliche (Frucht-)Zuckergehalt des Obstes kann ebenfalls hoch sein. Mindest-Fruchtanteil: Limonade 0 %, Fruchtsaftgetränk 6 %, Fruchtnektar 25 %, Fruchtsaft 100 %.
+Wenn „100 Prozent Frucht“ auf der Packung steht, ist auch nur der Saft von Früchten enthalten. Allerdings ist der Saft deshalb nicht zuckerfrei. Es wurde dann zwar kein Zucker zugesetzt, aber der natürliche (Frucht-)Zuckergehalt des Obstes kann ebenfalls hoch sein. Mindest-Fruchtanteil: Limonade 0 %, Fruchtsaftgetränk 6 %, Fruchtnektar 25 %, Fruchtsaft 100 %. [[lef 39]]
 
-Manchmal ist es mit Energydrinks wie in einer verkehrten Welt. Das zeigte ein Experiment mit Computerspielerinnen und -spielern: Diejenigen, die zu viel Koffein tranken, reagierten langsamer – obwohl sie sich fitter fühlten. Denn wie Koffein wirkt, hängt von der Menge ab. Die koffeinreichen Energydrinks verursachen leicht eine Überdosis, weil sie sich anders als heißer Kaffee schnell in großen Mengen trinken lassen. Wenn Kinder und Jugendliche regelmäßig zu viel Koffein trinken, können sie Konzentrationsschwierigkeiten und Schlafprobleme bekommen.
+Manchmal ist es mit Energydrinks wie in einer verkehrten Welt. Das zeigte ein Experiment mit Computerspielerinnen und -spielern: Diejenigen, die zu viel Koffein tranken, reagierten langsamer – obwohl sie sich fitter fühlten. Denn wie Koffein wirkt, hängt von der Menge ab. Die koffeinreichen Energydrinks verursachen leicht eine Überdosis, weil sie sich anders als heißer Kaffee schnell in großen Mengen trinken lassen. Wenn Kinder und Jugendliche regelmäßig zu viel Koffein trinken, können sie Konzentrationsschwierigkeiten und Schlafprobleme bekommen. [[lef 39]]
 
 Die Leckerfibel nennt etwa einen Liter am Tag; das BZfE-Heft zählt sechs Getränkebausteine (siehe oben) – beides sind Orientierungswerte. [[ohne Beleg]]
 
@@ -100,11 +100,11 @@ gruppe: Getränke
 :::
 
 ## Unterrichtsideen
-### Clevere Durstlöscher (1–2 Stunden, ab Klasse 1) [[cdl 1–2]]
-- **Einstieg:** Eine Karaffe Wasser wie einen Schatz verstecken. Hinweise: Er ist durchsichtig; ohne ihn gäbe es kein Leben auf der Erde; wir brauchen ihn zum Zähneputzen.
+### Clevere Durstlöscher (1–2 Stunden, ab Klasse 1) [[cdl 1]]
+- **Einstieg:** Eine Karaffe Wasser wie einen Schatz verstecken. Hinweise: Er ist durchsichtig; ohne ihn gäbe es kein Leben auf der Erde; wir brauchen ihn zum Zähneputzen. [[cdl 2]]
 - **Erarbeitung:** Trinkgewohnheiten beobachten [[mat cdl:1]], erkennen, warum Trinken wichtig ist (Geheimsätze) [[mat cdl:2]], Wässer und Schorlen mit allen Sinnen testen [[mat cdl:3]] [[mat cdl:4]].
-- **Transfer:** Das Getränkeangebot der Schule untersuchen und Verbesserungen überlegen (Blatt „Trinken in der Schule“).
-- **Weiterführung:** Im Winter warme, ungesüßte Früchtetees zubereiten; Wasser mit Zitrone, Orange oder Minze „verzaubern“; Zuckergehalt beliebter Getränke mit Zuckerwürfeln darstellen.
+- **Transfer:** Das Getränkeangebot der Schule untersuchen und Verbesserungen überlegen (Blatt „Trinken in der Schule“). [[cdl 2]]
+- **Weiterführung:** Im Winter warme, ungesüßte Früchtetees zubereiten; Wasser mit Zitrone, Orange oder Minze „verzaubern“; Zuckergehalt beliebter Getränke mit Zuckerwürfeln darstellen. [[cdl 2]]
 
 ### Projekttag: Mission Wasser trinken [[mwt 4–7]]
 Die Kinder hinterfragen ihre Getränkeauswahl, entdecken das Wassertrinken neu und tragen es in die Schule. Bausteine (Auswahl und Reihenfolge frei):
@@ -119,10 +119,10 @@ Die Kinder hinterfragen ihre Getränkeauswahl, entdecken das Wassertrinken neu u
 ### Feinschmeckerstunde Wasser (Kita, Klasse 1–2) [[sas 10–11]]
 Hände waschen, Schatzsuche nach der Wasserkaraffe, Sinnesschulung mit Leitungs- und Mineralwasser, Wasser „verzaubern“ (Zitronensaft, Schorlen 1 : 3), Getränkebausteine in der Ernährungspyramide zählen. Ideen: Eiswürfel mit Minze oder Fruchtstücken einfrieren und beobachten, was im Glas passiert; im Winter Früchtetee verfeinern; bunte Becher machen Wasser attraktiver.
 
-### Aus der Leckerfibel [[lef 37–39]]
-- **Wasser verfeinern:** Wasser lässt sich sehr gut zum Beispiel mit einer Zitrone, Rosmarin oder frischen Früchten geschmacklich aufwerten.
-- **Wassereis:** Aus Fruchtsäften kann man Wassereis selber machen. Einfach in Eisförmchen mit Stiel füllen und über Nacht einfrieren.
-- **Schorle mischen:** Besonders erfrischend schmeckt ein Fruchtsaft, wenn man ihn mit Wasser mischt. Zudem enthalten Saftschorlen auch weniger Zucker.
+### Aus der Leckerfibel
+- **Wasser verfeinern:** Wasser lässt sich sehr gut zum Beispiel mit einer Zitrone, Rosmarin oder frischen Früchten geschmacklich aufwerten. [[lef 37]]
+- **Wassereis:** Aus Fruchtsäften kann man Wassereis selber machen. Einfach in Eisförmchen mit Stiel füllen und über Nacht einfrieren. [[lef 38]]
+- **Schorle mischen:** Besonders erfrischend schmeckt ein Fruchtsaft, wenn man ihn mit Wasser mischt. Zudem enthalten Saftschorlen auch weniger Zucker. [[lef 39]]
 
 Die Leckerfibel nennt hierzu keine Hygiene- oder Allergiehinweise. Für die Praxis: Hände waschen, Früchte und Kräuter gründlich waschen, Unverträglichkeiten vorher erfragen. [[ohne Beleg]]
 

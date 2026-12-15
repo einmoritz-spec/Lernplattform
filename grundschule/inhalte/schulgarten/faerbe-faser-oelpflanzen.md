@@ -13,12 +13,12 @@ schlagworte: Färbepflanzen, Naturfarben, Färben, Beizen, Flotte, Färberröte,
 ### Färben mit Pflanzenfarben [[lkb 105]]
 Das Färben mit Pflanzenfarben ist **so alt wie die Menschheit**. Blüten und Früchte, aber auch Wurzeln, Stängel, Rinde und Blätter enthalten **Farbstoffe und Pigmente** in unterschiedlicher Zusammensetzung. Es können ganz unterschiedliche Farbtöne gewonnen werden, je nachdem, welcher Stoff und welches Farbbad (**Flotte**) verwendet wird.
 
-### Färbepflanzen anbauen [[lkb 105–106]]
-Der Anbau von Färbepflanzen ist eine **anspruchsvolle Aufgabe**.
-- Die **Bodenansprüche** sind sehr unterschiedlich, deshalb können nicht alle in das gleiche Beet gepflanzt werden.
-- Zum Färben wird eine **große Menge** an Pflanzen benötigt, es müssen also viele angebaut werden.
-- Teilweise dauert es **sehr lange**, bis die Pflanzen zum Färben verwendet werden können: Die **Färberröte (Krapp)** muss drei Jahre wachsen, bevor die Wurzeln geerntet werden. Nach einem Jahr Lagerung kann man sie zum Färben verwenden.
-- Im Zusammenhang mit **ökologischer Textilproduktion** gewinnen Naturfarben zunehmend an Bedeutung.
+### Färbepflanzen anbauen
+Der Anbau von Färbepflanzen ist eine **anspruchsvolle Aufgabe**. [[lkb 105]]
+- Die **Bodenansprüche** sind sehr unterschiedlich, deshalb können nicht alle in das gleiche Beet gepflanzt werden. [[lkb 105]]
+- Zum Färben wird eine **große Menge** an Pflanzen benötigt, es müssen also viele angebaut werden. [[lkb 105]]
+- Teilweise dauert es **sehr lange**, bis die Pflanzen zum Färben verwendet werden können: Die **Färberröte (Krapp)** muss drei Jahre wachsen, bevor die Wurzeln geerntet werden. Nach einem Jahr Lagerung kann man sie zum Färben verwenden. [[lkb 106]]
+- Im Zusammenhang mit **ökologischer Textilproduktion** gewinnen Naturfarben zunehmend an Bedeutung. [[lkb 106]]
 
 ### Färbepflanzen und ihre Namen [[lkb 106]]
 Bei vielen Färbepflanzen geben die deutschen und die wissenschaftlichen Namen einen Hinweis auf die Verwendung oder die Farbe. Historisch wurde „Tinktur“ auch für „Färbung“ oder „Farbe“ verwendet, lateinisch „luteus“ bedeutet „gelb“.
@@ -55,10 +55,10 @@ Der Essener Künstler Peter Reichenbach gründete 2006 die Initiative **„seven
 - Gefärbt werden Tinte, Stoffe, Kosmetika oder Ähnliches, auch Nahrungsmittel wie Tee.
 - Die Färbergärten sind ein leicht durchführbares Modellprojekt zur **Partizipation**, wie sie die Bildung für nachhaltige Entwicklung fordert.
 
-### Faserpflanzen [[lkb 106–107]]
-Die meisten heute genutzten Faserpflanzen wie Baumwolle können **bei uns nicht angebaut** werden.
-- **Hanf** scheidet im Schulgarten aus gesetzlichen Gründen aus, obwohl er als Faserhanf landwirtschaftlich angebaut wird.
-- **Saat-Lein** (Linum usitatissimum) hat in letzter Zeit wieder an Bedeutung gewonnen. Er ist aber schwierig zu verarbeiten und eignet sich im Schulgarten in erster Linie als **Blickfang**.
+### Faserpflanzen
+Die meisten heute genutzten Faserpflanzen wie Baumwolle können **bei uns nicht angebaut** werden. [[lkb 106]]
+- **Hanf** scheidet im Schulgarten aus gesetzlichen Gründen aus, obwohl er als Faserhanf landwirtschaftlich angebaut wird. [[lkb 106]]
+- **Saat-Lein** (Linum usitatissimum) hat in letzter Zeit wieder an Bedeutung gewonnen. Er ist aber schwierig zu verarbeiten und eignet sich im Schulgarten in erster Linie als **Blickfang**. [[lkb 106–107]]
 - Im schulischen Bereich kann die **Große Brennnessel** (Urtica dioica) für die Fasergewinnung verwendet werden. Aus einer besonderen Zuchtform, der **Fasernessel**, wird noch heute Nesselgewebe hergestellt. [[mat 4.27]]
 
 ### Ölpflanzen [[lkb 107]]

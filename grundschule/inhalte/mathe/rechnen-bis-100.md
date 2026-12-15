@@ -10,20 +10,20 @@ werkzeug: rechnen:plusminus100
 schlagworte: Rechenstrich, schrittweise, stellenweise, Hilfsaufgabe, vereinfachen, ergänzen, halbschriftlich, Rechenwege, Zahlenblick, Aufgabenblick
 ---
 ## Sachinfo
-### Addieren und Subtrahieren im Hunderterraum [[pkarsv 40, 42]]
-Im 2. Schuljahr bildet das additive Rechnen im Hunderterraum einen zentralen Lerninhalt. Auch hier gilt: Die Lernenden sollen sicher rechnen können. Und die beste Voraussetzung dafür ist, dass diese Sicherheit auf einer tragfähigen Verstehens- und Vernetzungsgrundlage erworben wird.
+### Addieren und Subtrahieren im Hunderterraum
+Im 2. Schuljahr bildet das additive Rechnen im Hunderterraum einen zentralen Lerninhalt. Auch hier gilt: Die Lernenden sollen sicher rechnen können. Und die beste Voraussetzung dafür ist, dass diese Sicherheit auf einer tragfähigen Verstehens- und Vernetzungsgrundlage erworben wird. [[pkarsv 40]]
 
-Voraussetzung zur Entwicklung nicht zählender Rechenstrategien ist das Vorhandensein von Vorkenntnissen, im Einzelnen …
+Voraussetzung zur Entwicklung nicht zählender Rechenstrategien ist das Vorhandensein von Vorkenntnissen, im Einzelnen … [[pkarsv 42]]
 1. auswendig gewusste Aufgaben,
 2. Kennen und Nutzen von Rechengesetzen,
 3. tragfähiges Operationsverständnis,
 4. tragfähiges Stellenwertverständnis (im größeren Zahlenraum) und
 5. Zahlen- bzw. Aufgabenblick.
 
-Ein bloßes, verständnisarmes und daher nicht sinnvolles Auswendiglernen funktioniert beim Rechnen im 100er-Raum (und darüber hinaus) nicht, weil es viel zu viele Aufgaben gibt.
+Ein bloßes, verständnisarmes und daher nicht sinnvolles Auswendiglernen funktioniert beim Rechnen im 100er-Raum (und darüber hinaus) nicht, weil es viel zu viele Aufgaben gibt. [[pkarsv 42]]
 
-### Halbschriftliche Hauptstrategien [[pkahah 1]] [[pkahsh 1]] [[pkarsv 40]]
-Das zentrale Kennzeichen des halbschriftlichen Rechnens ist das Zerlegen von Aufgaben in leichtere Teilaufgaben. Einzelne Rechenschritte werden notiert, bis am Schluss das Ergebnis ermittelt ist. Bei den halbschriftlichen Rechenstrategien wird kein Rechenweg verbindlich vorgegeben, es gibt aber Hauptstrategien, an denen sich die einzelnen Vorgehensweisen orientieren (je nach Literatur wird zwischen 3 und 6 Hauptstrategien unterschieden).
+### Halbschriftliche Hauptstrategien
+Das zentrale Kennzeichen des halbschriftlichen Rechnens ist das Zerlegen von Aufgaben in leichtere Teilaufgaben. Einzelne Rechenschritte werden notiert, bis am Schluss das Ergebnis ermittelt ist. Bei den halbschriftlichen Rechenstrategien wird kein Rechenweg verbindlich vorgegeben, es gibt aber Hauptstrategien, an denen sich die einzelnen Vorgehensweisen orientieren (je nach Literatur wird zwischen 3 und 6 Hauptstrategien unterschieden). [[pkahah 1]] [[pkahsh 1]]
 
 | Strategie | Addition | Subtraktion |
 |---|---|---|
@@ -31,28 +31,28 @@ Das zentrale Kennzeichen des halbschriftlichen Rechnens ist das Zerlegen von Auf
 | Stellenweise | Beide Summanden werden stellengerecht zerlegt und die identischen Stellenwerte miteinander addiert. Die Teilergebnisse werden anschließend addiert. | Minuend und Subtrahend werden stellengerecht zerlegt und die Stellenwerte voneinander subtrahiert. Ist ein Wert im Minuenden kleiner als im Subtrahenden, können Probleme auftreten. |
 | Hilfsaufgabe | Ergebnis der leichter zu rechnenden Aufgabe wird im zweiten Schritt korrigiert. | Ergebnis der leichter zu rechnenden Aufgabe wird im zweiten Schritt korrigiert. |
 | Vereinfachen | Konstanzgesetze werden ausgenutzt, indem Summanden gegensinnig verändert werden. | Konstanzgesetz der Differenz wird ausgenutzt, indem Minuend und Subtrahend gleichsinnig verändert werden. |
-| Ergänzen | – | Wenn Minuend und Subtrahend nah beieinander liegen, ist es einfacher, additiv zu rechnen. |
+| Ergänzen | – | Wenn Minuend und Subtrahend nah beieinander liegen, ist es einfacher, additiv zu rechnen. [[pkahsh 1]] [[pkahah 1]] |
 
-Beispiel 38 + 13: stellenweise 30 + 10 = 40, 8 + 3 = 11, 40 + 11 = 51; schrittweise 38 + 10 = 48, 48 + 3 = 51; Hilfsaufgabe 40 + 13 = 53, 53 − 2 = 51.
+Beispiel 38 + 13: stellenweise 30 + 10 = 40, 8 + 3 = 11, 40 + 11 = 51; schrittweise 38 + 10 = 48, 48 + 3 = 51; Hilfsaufgabe 40 + 13 = 53, 53 − 2 = 51. [[pkarsv 40]]
 
 ### Zahlen- und Aufgabenblick [[pkarsv 42]]
 Unter Zahlen- bzw. Aufgabenblick versteht man die Fähigkeit, zu entscheiden, ob sich eine bestimmte Rechenstrategie für eine bestimmte Aufgabe mit bestimmten Zahlenwerten eignet. Erst eine Zahl wie 100 zu addieren und dann wieder etwas zu subtrahieren, ist eine gute Strategie, wenn z. B. 98 zu addieren ist, aber nicht, wenn plus 73 zu rechnen ist. So können die Aufgaben nach ihrer Eignung für bestimmte Strategien sortiert werden, wobei es nicht auf das Ausrechnen ankommt, sondern ‚nur’ auf die Aufgabenmerkmale.
 
-### Nicht jede Strategie für jedes Kind [[pkarsv 40]] [[pkabk 13]]
-Es ist nicht das Ziel des Unterrichts, dass jedes Kind jede Aufgabe gemäß aller Hauptstrategien berechnen können soll. Das bedeutet aber nicht, dass die Vermittlung einer einzigen Vorgehensweise angestrebt wird. Die Lernenden sollten unterschiedliche Wege angeboten bekommen und dann ihren Weg wählen, um die Aufgabe richtig lösen zu können. Für manche Kinder bedeutet das, dass sie im Endeffekt jede Aufgabe mit ‚ihrer‘ verständnisbasiert erworbenen Strategie angehen.
+### Nicht jede Strategie für jedes Kind
+Es ist nicht das Ziel des Unterrichts, dass jedes Kind jede Aufgabe gemäß aller Hauptstrategien berechnen können soll. Das bedeutet aber nicht, dass die Vermittlung einer einzigen Vorgehensweise angestrebt wird. Die Lernenden sollten unterschiedliche Wege angeboten bekommen und dann ihren Weg wählen, um die Aufgabe richtig lösen zu können. Für manche Kinder bedeutet das, dass sie im Endeffekt jede Aufgabe mit ‚ihrer‘ verständnisbasiert erworbenen Strategie angehen. [[pkarsv 40]] [[pkabk 13]]
 
 Das benötigte Sprachmaterial (Einer, Zehner, darlegen, zusammenlegen, zerlegen, plus, etc.) sollte gemeinsam erarbeitet und in einem Sprachspeicher festgehalten werden. [[mat pkahas:1]]
 
 ### Zählendes Rechnen im Hunderterraum [[pkarsv 40]]
 Es gibt Kinder, die solche Aufgaben nicht rechnend lösen. Die Verfestigung des zählenden Rechnens über den Anfang des 2. Schuljahres hinaus stellt eines der Hauptmerkmale von Schülerinnen und Schülern dar, die Schwierigkeiten im Mathematikunterricht haben. Das zählende Rechnen erschwert das Erkennen von Zahlstrukturen, also von Zusammenhängen zwischen Aufgaben.
 
-### Zentrale Unterrichtsziele [[pkaw100ha 1]] [[pkaw100hs 1]]
+### Zentrale Unterrichtsziele
 Das Kind ist in der Lage, …
-- Additionsaufgaben mit verschiedenen halbschriftlichen Rechenwegen zu lösen (z. B. Schrittweises Rechnen, Stellenweise Rechnen und Hilfsaufgabe).
-- Subtraktionsaufgaben mit verschiedenen halbschriftlichen Rechenwegen zu lösen (z. B. Schrittweises Rechnen, Stellenweise Rechnen, Hilfsaufgabe und Ergänzen).
-- Rechenwege auf verschiedene Weisen darzustellen und zu beschreiben (z. B. am Rechenstrich, mit Würfelmaterial und der Punkt-Strich-Darstellung).
+- Additionsaufgaben mit verschiedenen halbschriftlichen Rechenwegen zu lösen (z. B. Schrittweises Rechnen, Stellenweise Rechnen und Hilfsaufgabe). [[pkaw100ha 1]] [[pkaw100hs 1]]
+- Subtraktionsaufgaben mit verschiedenen halbschriftlichen Rechenwegen zu lösen (z. B. Schrittweises Rechnen, Stellenweise Rechnen, Hilfsaufgabe und Ergänzen). [[pkaw100hs 1]] [[pkaw100ha 1]]
+- Rechenwege auf verschiedene Weisen darzustellen und zu beschreiben (z. B. am Rechenstrich, mit Würfelmaterial und der Punkt-Strich-Darstellung). [[pkaw100hs 1]] [[pkaw100ha 1]]
 - halbschriftliche Additions- und Subtraktionsaufgaben stellengerecht zu notieren.
-- vorteilhafte Rechenwege für Aufgaben auszuwählen und dies zu begründen.
+- vorteilhafte Rechenwege für Aufgaben auszuwählen und dies zu begründen. [[pkaw100hs 1]] [[pkaw100ha 1]]
 
 ### Der Rechenstrich
 Der **Rechenstrich** ist ein leerer Zahlenstrahl ohne Maßstab. Auf ihm notieren Kinder ihre Sprünge: Zehner und Einer, Rückwärtssprünge, Ergänzungen. Er ist ein Notierwerkzeug, das eigene Denkwege sichtbar macht, und eignet sich gut zum Vergleichen verschiedener Strategien. [[ohne Beleg]]
@@ -94,16 +94,16 @@ Bei **45 + 29** ist ein Trick praktisch: Rechne **+ 30** und nimm dann **1 weg**
 - ★★★ Welche Aufgaben rechnest du mit welchem Weg? 50 − 48, 67 + 19, 35 + 42 => Ergänzen; Hilfsaufgabe; stellenweise oder schrittweise
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkarsv 41, 43]] [[pkahap 2–4]] [[pkaw100ha 1]]
+### Aus PIKAS
 - **Rechenstrategien entwickeln:** Die Lehrkraft stellt zwei Additionsaufgaben im Plenum und sammelt Ideen, diese zu lösen und anschaulich darzustellen. Sie wählt Aufgaben, die einen geschickten Rechenweg nahelegen, z. B. ein Summand liegt nah am nächsten Zehner. Die Kinder werden ermuntert, ihrem Rechenweg einen Namen zu geben. [[mat pkahaa:1]]
-- **Rechenstrategien nachvollziehen und anwenden:** Jeweils eine Rechenstrategie (Schrittweise, Stellenweise, Hilfsaufgabe) steht im Vordergrund. „Schau dir die Rechenstrategie von … an.“ „Wie können wir diese Strategie mit Material darstellen?“
-- **Rechenstrategien flexibel einsetzen:** Die Namen der Strategien stehen als Überschriften an der Tafel; Aufgaben werden ihnen begründet zugeordnet, zunächst ohne sie auszurechnen.
-- **Mathekonferenz:** Zusammenschluss von Kindern in heterogenen Kleingruppen zur Präsentation und Reflexion von individuellen Lösungswegen. „Welche Vor- und Nachteile gibt es für die verschiedenen Rechenwege?“
-- **Operative Serien** nutzen, um Aufgabenbeziehungen zu erkennen (27 + 5, 37 + 5, 47 + 5 etc.); jeweils eine leichtere und eine schwierigere Aufgabe vorgeben (z. B. 37 + 10 und 37 + 15).
+- **Rechenstrategien nachvollziehen und anwenden:** Jeweils eine Rechenstrategie (Schrittweise, Stellenweise, Hilfsaufgabe) steht im Vordergrund. „Schau dir die Rechenstrategie von … an.“ „Wie können wir diese Strategie mit Material darstellen?“ [[pkahap 3]]
+- **Rechenstrategien flexibel einsetzen:** Die Namen der Strategien stehen als Überschriften an der Tafel; Aufgaben werden ihnen begründet zugeordnet, zunächst ohne sie auszurechnen. [[pkahap 4]]
+- **Mathekonferenz:** Zusammenschluss von Kindern in heterogenen Kleingruppen zur Präsentation und Reflexion von individuellen Lösungswegen. „Welche Vor- und Nachteile gibt es für die verschiedenen Rechenwege?“ [[pkarsv 43]] [[pkahap 2]]
+- **Operative Serien** nutzen, um Aufgabenbeziehungen zu erkennen (27 + 5, 37 + 5, 47 + 5 etc.); jeweils eine leichtere und eine schwierigere Aufgabe vorgeben (z. B. 37 + 10 und 37 + 15). [[pkarsv 41]]
 - Rechenstrategien gemeinsam erarbeiten (nicht mehr als eine pro Unterrichtsstunde) und ihnen einen gemeinsam vereinbarten Namen geben. [[mat pkahas:1]]
-- Die Lernenden drei Aufgaben erfinden lassen, die sich für eine bestimmte Strategie gut (oder nicht gut) eignen, und dies begründen lassen.
-- Darüber sprechen, was eine gute Beschreibung eines Rechenweges ausmacht, so dass andere diesen auch nachvollziehen können.
-- Rechenwege anderer nachvollziehen und auf weitere Aufgaben übertragen (z. B. „Rechne wie…“).
+- Die Lernenden drei Aufgaben erfinden lassen, die sich für eine bestimmte Strategie gut (oder nicht gut) eignen, und dies begründen lassen. [[pkarsv 43]]
+- Darüber sprechen, was eine gute Beschreibung eines Rechenweges ausmacht, so dass andere diesen auch nachvollziehen können. [[pkarsv 43]]
+- Rechenwege anderer nachvollziehen und auf weitere Aufgaben übertragen (z. B. „Rechne wie…“). [[pkaw100ha 1]]
 - **Standortbestimmung „Halbschriftliche Subtraktion“** vor Beginn der Unterrichtsreihe. [[mat pkahss:1]]
 
 ### Weitere Ideen

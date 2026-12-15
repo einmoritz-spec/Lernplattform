@@ -37,8 +37,8 @@ Das Kind ist in der Lage, ...
 
 **Jedes Quadrat ist ein Rechteck** (und zugleich eine Raute) – nicht umgekehrt. Ein auf der Spitze stehendes Quadrat bleibt ein Quadrat; die Lage ändert den Namen nicht. [[ohne Beleg]]
 
-### Pentominos [[pkcpeb 1–2]] [[pkcgag 20]]
-**Pentominos** (Quadratfünflinge) bestehen aus fünf Quadraten, die Seite an Seite aneinanderliegen; es gibt **zwölf verschiedene** Pentominos. Da sich erst auf der Grundlage vielfältiger Handlungserfahrungen die geometrischen Operationen allmählich auch in der Vorstellung vollziehen lassen, ist es notwendig, dass die Kinder sich intensiv handelnd mit Pentominos auseinandersetzen: (frei) legen, nachlegen, auslegen, größere Formen bzw. Muster zusammensetzen, zeichnen und spielen – so dass sie geometrische Operationen wie **Drehen, Spiegeln und Verschieben** mithilfe des Materials oder auch als mentales Operieren mit ebenen Figuren ausführen können. Voraussetzungen: Die Legeregeln (nicht über die Außenlinie legen, Pentominos dürfen sich nicht überlappen) sind bekannt, und den Kindern ist bewusst, dass sich die Lage der Pentominos durch Drehen und/oder Spiegeln verändern lässt.
+### Pentominos [[pkcpeb 2]] [[pkcgag 20]]
+**Pentominos** (Quadratfünflinge) bestehen aus fünf Quadraten, die Seite an Seite aneinanderliegen; es gibt **zwölf verschiedene** Pentominos. Da sich erst auf der Grundlage vielfältiger Handlungserfahrungen die geometrischen Operationen allmählich auch in der Vorstellung vollziehen lassen, ist es notwendig, dass die Kinder sich intensiv handelnd mit Pentominos auseinandersetzen: (frei) legen, nachlegen, auslegen, größere Formen bzw. Muster zusammensetzen, zeichnen und spielen – so dass sie geometrische Operationen wie **Drehen, Spiegeln und Verschieben** mithilfe des Materials oder auch als mentales Operieren mit ebenen Figuren ausführen können. Voraussetzungen: Die Legeregeln (nicht über die Außenlinie legen, Pentominos dürfen sich nicht überlappen) sind bekannt, und den Kindern ist bewusst, dass sich die Lage der Pentominos durch Drehen und/oder Spiegeln verändern lässt. [[pkcpeb 1]]
 
 ### Tangram – mehr als Puzzeln [[pkcgag 42–47]]
 Eine Puzzlekompetenz steht nicht im Lehrplan! Ungerichtetes, wahlloses Handeln mit den Tangramformen fördert weder inhalts- noch prozessbezogene Kompetenzen. Konstruktiver ist es,
@@ -76,10 +76,10 @@ Ein **Quadrat** hat 4 gleich lange Seiten – auch wenn es auf der Spitze steht.
 - ★★★ Lege mit 12 Streichhölzern ein Viereck, dann ein Dreieck, dann ein Sechseck. => z. B. 4 Seiten aus je 3, 3 Seiten aus je 4, 6 Seiten aus je 2 Hölzern
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkcwfo 1]] [[pkcwfi 1]] [[pkcmus 2–3]] [[pkcpeb 1–2]]
-- **Formen in der Umwelt:** geometrische Formen anhand ihrer Merkmale in der Umwelt entdecken, unterscheiden und sortieren; Formen mit einem Stift nachfahren bzw. (ab-)zeichnen; Eigenschaften in einem **Sprachspeicher** unter Verwendung von Fachbegriffen beschreiben.
-- **Muster-Werkstatt (Anfang Klasse 1):** grüne Angebote – „Male die Formen nach“ (Auge-Hand-Koordination), „Sortiere die Formen“, „Male alle Dreiecke aus“ (sich überschneidende Formen erkennen, Figur-Grund-Diskriminierung), „Spanne Formen auf dem Geobrett“, „Erfühle die Formen aus dem Sack“; rote Angebote – u. a. „Lege ein Parkett und eine Figur“.
-- **Figuren legen und auslegen:** Figuren durch Zusammensetzen von Formen legen, auslegen, nachlegen (u. a. Tangram); Figuren in andere Teilfiguren zerlegen; Formen beim Auslegen verschieben, spiegeln und drehen; Umrissfiguren auslegen, bei denen alle, einige oder keine Formen eingezeichnet sind; verschiedene Möglichkeiten finden und beschreiben, weshalb sich eine Figur nicht auslegen lässt; eigene Figuren erfinden und dokumentieren.
+### Aus PIKAS [[pkcmus 3]] [[pkcpeb 1–2]]
+- **Formen in der Umwelt:** geometrische Formen anhand ihrer Merkmale in der Umwelt entdecken, unterscheiden und sortieren; Formen mit einem Stift nachfahren bzw. (ab-)zeichnen; Eigenschaften in einem **Sprachspeicher** unter Verwendung von Fachbegriffen beschreiben. [[pkcwfo 1]]
+- **Muster-Werkstatt (Anfang Klasse 1):** grüne Angebote – „Male die Formen nach“ (Auge-Hand-Koordination), „Sortiere die Formen“, „Male alle Dreiecke aus“ (sich überschneidende Formen erkennen, Figur-Grund-Diskriminierung), „Spanne Formen auf dem Geobrett“, „Erfühle die Formen aus dem Sack“; rote Angebote – u. a. „Lege ein Parkett und eine Figur“. [[pkcmus 2]]
+- **Figuren legen und auslegen:** Figuren durch Zusammensetzen von Formen legen, auslegen, nachlegen (u. a. Tangram); Figuren in andere Teilfiguren zerlegen; Formen beim Auslegen verschieben, spiegeln und drehen; Umrissfiguren auslegen, bei denen alle, einige oder keine Formen eingezeichnet sind; verschiedene Möglichkeiten finden und beschreiben, weshalb sich eine Figur nicht auslegen lässt; eigene Figuren erfinden und dokumentieren. [[pkcwfi 1]]
 - **Lernumgebung Pentominos (Klasse 3):** Tierfiguren mit Pentominos nachlegen, eigene Figuren erfinden, eine Fläche mit 2 Pentominos auslegen und weitere Lösungen finden, eigene Rätselkarten erstellen; Memory und Domino mit gedrehten Pentominos. [[mat pkcpab:1]]
 
 ### Weitere Ideen

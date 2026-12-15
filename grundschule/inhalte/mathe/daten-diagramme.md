@@ -9,31 +9,31 @@ buch: pkdwdaten 1 | pkdfm15 7, 11–17, 21–22, 24–27 | pkdwsammeln 1 | pkdko
 schlagworte: Strichliste, Tabelle, Säulendiagramm, Balkendiagramm, Bilddiagramm, Umfrage, Häufigkeit, Daten auswerten
 ---
 ## Sachinfo
-### Warum Daten in der Grundschule? [[pkdwdaten 1]] [[pkdfm15 7]]
-Auf ihren alltäglichen Entdeckungsreisen setzen sich Kinder mit vielen Informationen auseinander. Zu interessanten Fragen und Problemen können dafür Daten gesammelt und untersucht werden. Durch die eigene Erhebung von Daten kann das Verständnis und die Bedeutsamkeit der späteren Auswertung erhöht werden. Gründe: Lebensweltbezug (authentische Aufgaben), Vernetzung mit anderen mathematischen Kompetenzbereichen, Möglichkeiten zum fächerübergreifenden Arbeiten, Umgang mit Daten als Beitrag zur Umwelterschließung, Spiralprinzip.
+### Warum Daten in der Grundschule? [[pkdfm15 7]]
+Auf ihren alltäglichen Entdeckungsreisen setzen sich Kinder mit vielen Informationen auseinander. Zu interessanten Fragen und Problemen können dafür Daten gesammelt und untersucht werden. Durch die eigene Erhebung von Daten kann das Verständnis und die Bedeutsamkeit der späteren Auswertung erhöht werden. Gründe: Lebensweltbezug (authentische Aufgaben), Vernetzung mit anderen mathematischen Kompetenzbereichen, Möglichkeiten zum fächerübergreifenden Arbeiten, Umgang mit Daten als Beitrag zur Umwelterschließung, Spiralprinzip. [[pkdwdaten 1]]
 
-### Der Kreislauf der Datenarbeit [[pkdfm15 11–17]]
-„Von einer Fragestellung ausgehend wird die Datenerhebung geplant und durchgeführt. Die Daten werden dokumentiert, kodiert, verarbeitet und aufbereitet. Es werden Interpretationen vorgenommen, zusammenfassende Aussagen abgeleitet und dazu passende Darstellungen entwickelt.“ (Ruwisch 2009, S. 4)
+### Der Kreislauf der Datenarbeit [[pkdfm15 12, 14, 16]]
+„Von einer Fragestellung ausgehend wird die Datenerhebung geplant und durchgeführt. Die Daten werden dokumentiert, kodiert, verarbeitet und aufbereitet. Es werden Interpretationen vorgenommen, zusammenfassende Aussagen abgeleitet und dazu passende Darstellungen entwickelt.“ (Ruwisch 2009, S. 4) [[pkdfm15 11]]
 
-- **Daten sammeln** innerhalb von Beobachtungen, Untersuchungen und einfachen Experimenten; Fragen stellen, die das Interesse der Kinder ansprechen, z. B. Daten über die eigene Familie (v. a. in Klasse 1) oder die Körperlänge der Kinder (v. a. in Klasse 2).
-- **Wichtige Begriffe:** Erhebungen beziehen sich auf eine **Grundgesamtheit**, z. B. alle Kinder einer Klasse, und auf ein bestimmtes **Merkmal**, z. B. die Haarfarbe. Jeder Schüler der Klasse ist **Merkmalsträger**. Die verschiedenen Haarfarben sind **Merkmalsausprägungen**. **Totalerhebung:** Erfassung der Grundgesamtheit; **Teilerhebung:** Stichprobe.
-- **Daten darstellen:** Daten strukturieren und in Tabellen, Strichlisten und Diagrammen darstellen. Unterscheidung zwischen unstrukturierten Darstellungen (**Urlisten**) und strukturierten Darstellungen (Tabellen, Diagramme).
+- **Daten sammeln** innerhalb von Beobachtungen, Untersuchungen und einfachen Experimenten; Fragen stellen, die das Interesse der Kinder ansprechen, z. B. Daten über die eigene Familie (v. a. in Klasse 1) oder die Körperlänge der Kinder (v. a. in Klasse 2). [[pkdfm15 13]]
+- **Wichtige Begriffe:** Erhebungen beziehen sich auf eine **Grundgesamtheit**, z. B. alle Kinder einer Klasse, und auf ein bestimmtes **Merkmal**, z. B. die Haarfarbe. Jeder Schüler der Klasse ist **Merkmalsträger**. Die verschiedenen Haarfarben sind **Merkmalsausprägungen**. **Totalerhebung:** Erfassung der Grundgesamtheit; **Teilerhebung:** Stichprobe. [[pkdfm15 15]]
+- **Daten darstellen:** Daten strukturieren und in Tabellen, Strichlisten und Diagrammen darstellen. Unterscheidung zwischen unstrukturierten Darstellungen (**Urlisten**) und strukturierten Darstellungen (Tabellen, Diagramme). [[pkdfm15 17]]
 
-### Sammeln und darstellen [[pkdwsammeln 1]] [[pkdkosammeln 1–4]]
-Das Kind ist in der Lage, Daten zu erheben, Daten zu strukturieren und Daten übersichtlich darzustellen (z. B. in Diagrammen und Tabellen). Zentrale Inhalte: verschiedene Darstellungsformen miteinander vergleichen und Vor- und Nachteile besprechen (z. B. Säulendiagramm, Kreisdiagramm, Strichliste); eine Datenerhebung planen und durchführen (z. B. eine Umfrage in der Schule); Ergebnisse anderen Kindern, Eltern, Lehrkräften usw. präsentieren (z. B. auf einem Plakat); Diagramme mit digitalen Werkzeugen erstellen.
+### Sammeln und darstellen [[pkdkosammeln 1–4]]
+Das Kind ist in der Lage, Daten zu erheben, Daten zu strukturieren und Daten übersichtlich darzustellen (z. B. in Diagrammen und Tabellen). Zentrale Inhalte: verschiedene Darstellungsformen miteinander vergleichen und Vor- und Nachteile besprechen (z. B. Säulendiagramm, Kreisdiagramm, Strichliste); eine Datenerhebung planen und durchführen (z. B. eine Umfrage in der Schule); Ergebnisse anderen Kindern, Eltern, Lehrkräften usw. präsentieren (z. B. auf einem Plakat); Diagramme mit digitalen Werkzeugen erstellen. [[pkdwsammeln 1]]
 
 Das Erstellen eines Diagrammes bringt verschiedene Anforderungen mit sich: Das Säulendiagramm muss vollständig konstruiert, eine sinnvolle Skalierung muss gefunden und die Werte müssen korrekt eingetragen werden. Wichtig ist es zu thematisieren, dass die Säulen immer an der Grundlinie beginnen und von dort aus nach oben gezeichnet werden. Der handelnde Zugang (Steckwürfel, Perlenstäbe, Klebezettel) stellt das Verständnis sicher und wird zunehmend abstrahiert. [[mat pkdcheck:1]]
 
-### Lesen und interpretieren [[pkdwlesen 1]] [[pkdkolesen 1–3]] [[pkdfm15 21–22]]
-Das Kind ist in der Lage, Daten z. B. aus Tabellen und Diagrammen zu entnehmen, Daten zu interpretieren, Daten zu vergleichen und Daten im Kontext zu bewerten. Mithilfe von Säulendiagrammen lassen sich Häufigkeiten strukturieren, übersichtlich darstellen und miteinander vergleichen. Trotzdem sind Säulendiagramme nicht selbsterklärend, sondern stellen einen Lernstoff für Kinder dar.
+### Lesen und interpretieren [[pkdkolesen 1, 3]] [[pkdfm15 22]]
+Das Kind ist in der Lage, Daten z. B. aus Tabellen und Diagrammen zu entnehmen, Daten zu interpretieren, Daten zu vergleichen und Daten im Kontext zu bewerten. Mithilfe von Säulendiagrammen lassen sich Häufigkeiten strukturieren, übersichtlich darstellen und miteinander vergleichen. Trotzdem sind Säulendiagramme nicht selbsterklärend, sondern stellen einen Lernstoff für Kinder dar. [[pkdwlesen 1]] [[pkdkolesen 2]]
 
-Um grafische Darstellungen lesen zu können, sollte Folgendes thematisiert werden:
-- **Einführung in das Diagramm:** Was ist dargestellt? Warum wurden diese Daten erhoben? Warum wurde dieses Diagramm als Darstellungsform gewählt?
-- **Informationen entnehmen:** einzelne Informationen (größter, kleinster und häufigster Wert, …), Informationen, die sich auf die Verteilung als Ganzes beziehen, Informationen für eine Prognose/Vorhersage.
+Um grafische Darstellungen lesen zu können, sollte Folgendes thematisiert werden: [[pkdfm15 21]]
+- **Einführung in das Diagramm:** Was ist dargestellt? Warum wurden diese Daten erhoben? Warum wurde dieses Diagramm als Darstellungsform gewählt? [[pkdfm15 21]]
+- **Informationen entnehmen:** einzelne Informationen (größter, kleinster und häufigster Wert, …), Informationen, die sich auf die Verteilung als Ganzes beziehen, Informationen für eine Prognose/Vorhersage. [[pkdfm15 21]]
 - **Aussagen überprüfen:** Welche Aussagen kann man prüfen, welche nicht? Welche der prüfbaren Aussagen stimmen, welche nicht? [[mat pkddiakds:1]]
 
-### Diagrammformen vergleichen [[pkdkolesen 6]] [[pkdmp15 5]]
-Während sich in einem Kreisdiagramm darstellen lässt, wie viele Anteile von 100 % die einzelnen Merkmale übernehmen, lassen sich in einem Säulendiagramm beispielsweise besonders gut Maximalwerte herausstellen. Kinder haben so die Möglichkeit zu erkennen, dass genaue Anzahlen in einem Säulendiagramm gut abgelesen werden können. Im Piktogramm (z. B. ein Eimer für 10 kg Müll) können keine genauen Zahlenwerte abgelesen werden.
+### Diagrammformen vergleichen [[pkdmp15 5]]
+Während sich in einem Kreisdiagramm darstellen lässt, wie viele Anteile von 100 % die einzelnen Merkmale übernehmen, lassen sich in einem Säulendiagramm beispielsweise besonders gut Maximalwerte herausstellen. Kinder haben so die Möglichkeit zu erkennen, dass genaue Anzahlen in einem Säulendiagramm gut abgelesen werden können. Im Piktogramm (z. B. ein Eimer für 10 kg Müll) können keine genauen Zahlenwerte abgelesen werden. [[pkdkolesen 6]]
 
 ### Kritisch lesen: Manipulation [[pkdkolesen 14]]
 Die Manipulation von Diagrammen ist ein wichtiges Thema, welches im Verlauf mit allen Kindern thematisiert werden sollte, da in den Medien teilweise irreführende Diagramme abgebildet werden. Ursachen sind z. B. ein kleiner Ausschnitt der y-Achse, eine Achse, die nicht bei 0 beginnt, oder eine Variation der Abstände auf der y-Achse. [[mat pkdmanip:1]]
@@ -44,10 +44,10 @@ Mögliche Kennwerte: häufigster Wert (Modalwert), größter Wert (Maximalwert),
 > Säulendiagramm-Checkliste: Lineal benutzt, beide Achsen gezeichnet, sinnvolle Einteilung der y-Achse, gleicher Abstand zwischen den Säulen, alle Säulen beginnen an der Grundlinie, alle Werte übertragen, alles beschriftet, Überschrift.
 
 ## Typische Fehler
-### Aus PIKAS [[pkdkosammeln 3]] [[pkdkolesen 2–3]]
+### Aus PIKAS [[pkdkosammeln 3]]
 - Säulen beginnen nicht an der Grundlinie, Abstände zwischen den Säulen sind ungleich, Beschriftungen sind nicht vollständig, Überschrift fehlt, Werte sind nicht vollständig übertragen, Einteilung der y-Achse ist nicht einheitlich. [[mat pkdfehler:1]]
-- Einige Kinder assoziieren mit „mehr“ die höchste Säule – die Bedeutung von „Wie viel mehr?“ muss geklärt werden: Der Unterschied zwischen zwei Säulen wird rechnerisch bestimmt.
-- Die Skala wird nicht verstanden, insbesondere wenn sie nicht in Einerschritten eingeteilt ist oder eine Säule zwischen zwei Hilfslinien endet.
+- Einige Kinder assoziieren mit „mehr“ die höchste Säule – die Bedeutung von „Wie viel mehr?“ muss geklärt werden: Der Unterschied zwischen zwei Säulen wird rechnerisch bestimmt. [[pkdkolesen 3]]
+- Die Skala wird nicht verstanden, insbesondere wenn sie nicht in Einerschritten eingeteilt ist oder eine Säule zwischen zwei Hilfslinien endet. [[pkdkolesen 2]]
 
 ### Weitere
 - Strichlisten ohne Fünferbündel sind schwer zu zählen. [[ohne Beleg]]

@@ -25,19 +25,19 @@ Im Unterrichtsbeispiel „Beim Friseur“ verwenden die Kinder die Einheiten fü
 
 Die Kommaschreibweise ist eine andere Notation für zusammengesetzte Größen: 3,45 € = 3 € 45 ct, 1,250 kg = 1 kg 250 g, 2,05 m = 2 m 5 cm. Die Zahl der Nachkommastellen hängt von der Umrechnungszahl ab (bei kg und km drei Stellen, bei € und m zwei). [[ohne Beleg]]
 
-### Bruchzahlen verstehen [[pkemibr2 1]] [[pkemibr1 1]] [[pkemibr5 1]]
-Kinder machen in ihrem Alltag erste intuitive Begegnungen mit Teilen und Anteilen, etwa beim Teilen von Kuchen oder beim Abmessen von Zutaten. Auch im Mathematikunterricht der Grundschule sammeln sie Erfahrungen, z. B. mit ersten gebräuchlichen Bruchzahlen bei Größenangaben, und lernen, diese in andere Einheiten umzuwandeln. Diese Erfahrungen führen aber noch nicht zu stabilen Bruchvorstellungen. Ein Verständnis der Bruchzahlen wird aufgebaut, indem Grundvorstellungen zu Brüchen aktiviert werden und Übersetzungen zwischen unterschiedlichen Darstellungsebenen (Sprache, Mathesprache/Symbole, Bilder und Handlungen) vorgenommen werden.
+### Bruchzahlen verstehen [[pkemibr5 1]]
+Kinder machen in ihrem Alltag erste intuitive Begegnungen mit Teilen und Anteilen, etwa beim Teilen von Kuchen oder beim Abmessen von Zutaten. Auch im Mathematikunterricht der Grundschule sammeln sie Erfahrungen, z. B. mit ersten gebräuchlichen Bruchzahlen bei Größenangaben, und lernen, diese in andere Einheiten umzuwandeln. Diese Erfahrungen führen aber noch nicht zu stabilen Bruchvorstellungen. Ein Verständnis der Bruchzahlen wird aufgebaut, indem Grundvorstellungen zu Brüchen aktiviert werden und Übersetzungen zwischen unterschiedlichen Darstellungsebenen (Sprache, Mathesprache/Symbole, Bilder und Handlungen) vorgenommen werden. [[pkemibr2 1]]
 
-Die zentrale Grundvorstellung ist der **Bruch als Anteil**. Sie umfasst zwei Teilaspekte: Bruch als Anteil eines Ganzen und Bruch als Anteil mehrerer Ganzer (¾ bedeutet in dieser Interpretation: vier Kinder teilen sich drei Muffins). Um besonders Lernende mit Schwierigkeiten zu unterstützen, scheint es ratsam, zunächst anschaulich den Bruch als Anteil eines Ganzen systematisch zu erarbeiten.
+Die zentrale Grundvorstellung ist der **Bruch als Anteil**. Sie umfasst zwei Teilaspekte: Bruch als Anteil eines Ganzen und Bruch als Anteil mehrerer Ganzer (¾ bedeutet in dieser Interpretation: vier Kinder teilen sich drei Muffins). Um besonders Lernende mit Schwierigkeiten zu unterstützen, scheint es ratsam, zunächst anschaulich den Bruch als Anteil eines Ganzen systematisch zu erarbeiten. [[pkemibr1 1]]
 
 Eine Zahl im **Zähler** gibt an, wie viele Teile gemeint sind, eine Zahl im **Nenner**, in wie viele gleich große Teile das Ganze geteilt wurde. Ein Viertel (oder eine andere Bruchzahl) besitzt weder eine feste Größe noch eine feste Form. Größe und Form stehen immer in Abhängigkeit vom Ganzen. [[mat pkemibrsp:1]]
 
-### Darstellungen [[pkemibr2 1]] [[pkemibr5 1]]
-Im Mathematikunterricht werden in erster Linie geometrische Figuren/Bilder als Repräsentanten von Brüchen eingesetzt, vor allem Rechtecke/Quadrate, Strecken, Kreise und Quader/Würfel. Eine besondere Bedeutung kommt der **Rechteckform** zu, da die Unterteilungen in einem Rechteck leicht und auf verschiedene Arten von den Lernenden selbst hergestellt werden können. Ein weiteres bedeutsames Anschauungsmittel ist der **Bruchstreifen** bzw. die Bruchstreifentafel.
+### Darstellungen
+Im Mathematikunterricht werden in erster Linie geometrische Figuren/Bilder als Repräsentanten von Brüchen eingesetzt, vor allem Rechtecke/Quadrate, Strecken, Kreise und Quader/Würfel. Eine besondere Bedeutung kommt der **Rechteckform** zu, da die Unterteilungen in einem Rechteck leicht und auf verschiedene Arten von den Lernenden selbst hergestellt werden können. Ein weiteres bedeutsames Anschauungsmittel ist der **Bruchstreifen** bzw. die Bruchstreifentafel. [[pkemibr2 1]]
 
-**Verschiedene Brüche beschreiben die gleiche Zahl:** ½ beschreibt die gleiche Zahl wie 2/4 oder 4/8. Durch wiederholtes Falten werden Unterteilungen verfeinert, der Anteil bleibt gleich („Erweitern“); durch Weglassen überflüssiger Unterteilungen werden sie vergröbert und der Anteil bleibt erhalten („Kürzen“). Es ist unwesentlich, welche Teile farblich gekennzeichnet werden.
+**Verschiedene Brüche beschreiben die gleiche Zahl:** ½ beschreibt die gleiche Zahl wie 2/4 oder 4/8. Durch wiederholtes Falten werden Unterteilungen verfeinert, der Anteil bleibt gleich („Erweitern“); durch Weglassen überflüssiger Unterteilungen werden sie vergröbert und der Anteil bleibt erhalten („Kürzen“). Es ist unwesentlich, welche Teile farblich gekennzeichnet werden. [[pkemibr5 1]]
 
-Brüche erweitern die bisherigen Zahlvorstellungen: Während bei den natürlichen Zahlen jede Zahl genau einen Vorgänger und einen Nachfolger hat, gibt es zwischen zwei Bruchzahlen unendlich viele weitere Bruchzahlen – auch in der Reihe ¼, 2/4, ¾, 4/4 ist ¼ nicht der direkte Vorgänger von 2/4.
+Brüche erweitern die bisherigen Zahlvorstellungen: Während bei den natürlichen Zahlen jede Zahl genau einen Vorgänger und einen Nachfolger hat, gibt es zwischen zwei Bruchzahlen unendlich viele weitere Bruchzahlen – auch in der Reihe ¼, 2/4, ¾, 4/4 ist ¼ nicht der direkte Vorgänger von 2/4. [[pkemibr2 1]]
 
 ### Dezimalzahlen
 Die Kommaschreibweise setzt das Stellenwertsystem fort: Zehntel, Hundertstel. 0,5 = ½; 0,25 = ¼; 1,50 € = 1 € und 50 Cent. In Klasse 4 stehen der Bezug zu **Geld** und **Größen** (1,5 m) sowie das Lesen und Ordnen einfacher Dezimalzahlen im Mittelpunkt. [[ohne Beleg]]
@@ -79,13 +79,13 @@ Teilst du eine Pizza in **4 gleich große Stücke**, ist jedes Stück **ein Vier
 - ★★★ Ein Rezept braucht ¼ l Milch für 4 Personen. Wie viel für 12 Personen? => ¾ l = 750 ml
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkdwrechnen 1]] [[pkdfrihinw 1–2]]
-- **Größenangaben in verschiedenen Schreibweisen einander zuordnen** und in eine vorgegebene Einheit umwandeln; dezimale Maßeinheiten in einer Stellenwerttabelle eintragen und diese zum Umwandeln nutzen.
+### Aus PIKAS [[pkdfrihinw 1–2]]
+- **Größenangaben in verschiedenen Schreibweisen einander zuordnen** und in eine vorgegebene Einheit umwandeln; dezimale Maßeinheiten in einer Stellenwerttabelle eintragen und diese zum Umwandeln nutzen. [[pkdwrechnen 1]]
 - **Domino „Hohlmaße“:** Brüche, Kommazahlen und Milliliter verbinden. [[mat pkddomhohl:1]]
 - **Beim Friseur:** Die eigene Körpergröße messen, das Angebot für die eigene Körpergröße berechnen und mit den Werten der Mitschülerinnen und Mitschüler vergleichen. [[mat pkdfriang:1]]
 
-### Aus PIKAS inklusiv [[pkemibr5 1]] [[pkemibr4 1]] [[pkemibr2 1]]
-- **Papierrechtecke falten:** „Wie kann der Bruch ¼ mit einem Blatt Papier dargestellt werden?“ – „Markiere immer genau ¼ deines gefalteten Papiers.“ Die verschiedenen Lösungen zeigen, dass ¼ das Verhältnis eines Bruchteils zu einem Ganzen beschreibt, unabhängig von der Form.
+### Aus PIKAS inklusiv [[pkemibr5 1]] [[pkemibr2 1]]
+- **Papierrechtecke falten:** „Wie kann der Bruch ¼ mit einem Blatt Papier dargestellt werden?“ – „Markiere immer genau ¼ deines gefalteten Papiers.“ Die verschiedenen Lösungen zeigen, dass ¼ das Verhältnis eines Bruchteils zu einem Ganzen beschreibt, unabhängig von der Form. [[pkemibr4 1]]
 - **Sprachspeicher „Der Bruch“:** Bruch, Zähler, Bruchstrich und Nenner an der Anteilserie Viertel. [[mat pkemibrsp:1]]
 
 ### Weitere Ideen

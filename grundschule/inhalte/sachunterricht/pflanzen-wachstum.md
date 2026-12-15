@@ -12,22 +12,22 @@ schlagworte: Pflanze, Fotosynthese, Photosynthese, Wurzel, Stängel, Blatt, Blü
 ### Was Pflanzen zum Wachsen brauchen
 Pflanzen brauchen **Licht, Wasser, Luft (Kohlenstoffdioxid), Wärme und Nährstoffe** (im Boden). Mit Hilfe von Licht bilden sie in den grünen Blättern Zucker ([Fotosynthese](#/thema/sachunterricht/fotosynthese)) und geben dabei Sauerstoff ab. [[ohne Beleg]]
 
-### Vom Samen zur Pflanze [[lkb 32–33]]
-Viele der im Schulgarten angezogenen Sommerblumen und Gemüsearten sind **einjährig**, d. h. sie schließen innerhalb einer Gartensaison ihren Entwicklungszyklus vom Samen über Blüte, Frucht zum reifen Samen ab und müssen daher jedes Jahr wieder neu ausgesät werden.
+### Vom Samen zur Pflanze
+Viele der im Schulgarten angezogenen Sommerblumen und Gemüsearten sind **einjährig**, d. h. sie schließen innerhalb einer Gartensaison ihren Entwicklungszyklus vom Samen über Blüte, Frucht zum reifen Samen ab und müssen daher jedes Jahr wieder neu ausgesät werden. [[lkb 32]]
 
-Der trockene Samen enthält den pflanzlichen **Embryo** im Zustand ruhenden Lebens. Damit die **Keimung** in Gang kommt, müssen günstige Bedingungen geschaffen werden. Dies sind für die meisten Pflanzen **Wasser, eine bestimmte Temperatur und Luftsauerstoff**. Angaben zur Temperatur (**Wärme- oder Kältekeimer**) sowie zur Bedeckung der Samen mit Erde (**Licht- oder Dunkelkeimer**) finden sich auf den Samentüten.
+Der trockene Samen enthält den pflanzlichen **Embryo** im Zustand ruhenden Lebens. Damit die **Keimung** in Gang kommt, müssen günstige Bedingungen geschaffen werden. Dies sind für die meisten Pflanzen **Wasser, eine bestimmte Temperatur und Luftsauerstoff**. Angaben zur Temperatur (**Wärme- oder Kältekeimer**) sowie zur Bedeckung der Samen mit Erde (**Licht- oder Dunkelkeimer**) finden sich auf den Samentüten. [[lkb 32]]
 
-Der **Nährstoffvorrat im Samen** ermöglicht nach der Keimung die Ausbildung der Grundorgane (**zuerst Wurzel, dann Sprossachse und schließlich Blätter**), bevor die Pflanze beginnt, sich durch Fotosynthese selbst zu ernähren. Die Aussaaterde dient den Keimpflanzen zur Verankerung und Wasserversorgung. Weist sie nur wenige Mineralstoffe auf, bildet die Pflanze auf der „Suche“ danach vermehrt Wurzeln; ist sie gut gedüngt, bildet sie weniger Wurzeln, was zu geringerer Standfestigkeit führen kann.
+Der **Nährstoffvorrat im Samen** ermöglicht nach der Keimung die Ausbildung der Grundorgane (**zuerst Wurzel, dann Sprossachse und schließlich Blätter**), bevor die Pflanze beginnt, sich durch Fotosynthese selbst zu ernähren. Die Aussaaterde dient den Keimpflanzen zur Verankerung und Wasserversorgung. Weist sie nur wenige Mineralstoffe auf, bildet die Pflanze auf der „Suche“ danach vermehrt Wurzeln; ist sie gut gedüngt, bildet sie weniger Wurzeln, was zu geringerer Standfestigkeit führen kann. [[lkb 33]]
 
 Auch Samen haben ein „Verfallsdatum“; es stimmt nur selten mit dem auf der Tüte überein. Ob Saatgut noch keimt, zeigt eine **Keimprobe** (siehe Versuche). Um das Keimen sichtbar zu machen, kann ein **Keimungskarussell** angefertigt werden. [[mat 1.10]]
 
-### Licht und Standort [[lkb 21, 34]]
-Für das Wachstum der Pflanzen im Zimmer ist vor allem **viel Licht** nötig, daher sollte der Standort so hell wie möglich sein; direkte Sonneneinstrahlung birgt die Gefahr des Austrocknens. Auch bei guten Lichtverhältnissen haben Pflanzen im Zimmer oft lange Stängel und sind hoch aufgeschossen und instabil – wegen der vergleichsweise hohen Temperaturen. Im Freien unterdrückt besonders das UV-Licht das Längenwachstum.
+### Licht und Standort
+Für das Wachstum der Pflanzen im Zimmer ist vor allem **viel Licht** nötig, daher sollte der Standort so hell wie möglich sein; direkte Sonneneinstrahlung birgt die Gefahr des Austrocknens. Auch bei guten Lichtverhältnissen haben Pflanzen im Zimmer oft lange Stängel und sind hoch aufgeschossen und instabil – wegen der vergleichsweise hohen Temperaturen. Im Freien unterdrückt besonders das UV-Licht das Längenwachstum. [[lkb 34]]
 
-Im vollen Schatten gedeihen immerhin Bäume, Sträucher und Waldbodenpflanzen, tragen dort aber nur wenige Blüten und Früchte, weil die Fotosyntheseleistung nur für das Nötigste reicht.
+Im vollen Schatten gedeihen immerhin Bäume, Sträucher und Waldbodenpflanzen, tragen dort aber nur wenige Blüten und Früchte, weil die Fotosyntheseleistung nur für das Nötigste reicht. [[lkb 21]]
 
-### Keimblätter, Laubblätter, Pikieren [[lkb 34–35]]
-Haben die Pflanzen das sog. **Vier-Blatt-Stadium** erreicht, d. h. neben den **Keimblättern** sind bereits die ersten **Laubblätter** erkennbar, werden sie vereinzelt (**Pikieren**): Sie brauchen mehr Platz zum Wachsen sowie zusätzliche Mineralstoffe. Die Pflanzen dürfen an einem Keimblatt angefasst werden, niemals am Stängel: Reißt das Keimblatt ab, kann die Pflanze das ausgleichen; ist der Stängel gedrückt oder geknickt, bedeutet das ihren Tod.
+### Keimblätter, Laubblätter, Pikieren [[lkb 35]]
+Haben die Pflanzen das sog. **Vier-Blatt-Stadium** erreicht, d. h. neben den **Keimblättern** sind bereits die ersten **Laubblätter** erkennbar, werden sie vereinzelt (**Pikieren**): Sie brauchen mehr Platz zum Wachsen sowie zusätzliche Mineralstoffe. Die Pflanzen dürfen an einem Keimblatt angefasst werden, niemals am Stängel: Reißt das Keimblatt ab, kann die Pflanze das ausgleichen; ist der Stängel gedrückt oder geknickt, bedeutet das ihren Tod. [[lkb 34]]
 
 ### Aussäen [[lkb 33, 35–36]]
 Die Samen von Lichtkeimern (z. B. Basilikum, Sellerie, Männertreu) bleiben unbedeckt; alle anderen werden etwa fingerdick mit Erde bedeckt, größere Samen etwas tiefer. Größere Samen bedeckt man mit so viel Erde, wie sie selbst dick sind. Während des Keimvorgangs darf das Substrat nicht austrocknen. Kälteunempfindliche Pflanzen wie Radieschen können schon im März direkt ins Freiland gesät werden, frostempfindliche erst ab 15. Mai (Eisheilige). Da verschiedene Pflanzenarten unterschiedlich schnell keimen, hilft ein Schild mit Aussaatdatum. Mehr im Schulgarten-Thema [Pflanzenanzucht](#/thema/schulgarten/aussaat-keimung).
@@ -108,9 +108,9 @@ Gleiche Bohnenkeimlinge: einer im Hellen, einer im Dunkeln, einer im Schrank mit
 Im Bohnenglas sieht man: Die Wurzel wächst zuerst und immer nach unten (Schwerkraft). Glas drehen und beobachten: Die Wurzel biegt sich wieder nach unten. [[ohne Beleg]]
 
 ## Unterrichtsideen
-### Aus dem Buch [[lkb 32–35]]
-- **Vorkultur im Klassenzimmer:** Für Kinder ist es besonders spannend, wenn im Klassenzimmer eine Vorkultur angelegt wird, da sie dort die Keim- und Wachstumsvorgänge direkt beobachten und dokumentieren können. Jeder Topf erhält ein eigenes Schild mit dem Namen der Pflanze, dem Aussaatdatum und dem eigenen Namen – Kindern ist es sehr wichtig zu wissen, welches ihre Pflanzen sind.
-- **Wochenendbewässerung mit Dochten:** Ein Streifen Fensterputzlappen wird vor der Aussaat durch zwei Löcher im Topfboden gezogen und hängt in ein Vorratsgefäß mit Wasser.
+### Aus dem Buch [[lkb 32, 35]]
+- **Vorkultur im Klassenzimmer:** Für Kinder ist es besonders spannend, wenn im Klassenzimmer eine Vorkultur angelegt wird, da sie dort die Keim- und Wachstumsvorgänge direkt beobachten und dokumentieren können. Jeder Topf erhält ein eigenes Schild mit dem Namen der Pflanze, dem Aussaatdatum und dem eigenen Namen – Kindern ist es sehr wichtig zu wissen, welches ihre Pflanzen sind. [[lkb 33]]
+- **Wochenendbewässerung mit Dochten:** Ein Streifen Fensterputzlappen wird vor der Aussaat durch zwei Löcher im Topfboden gezogen und hängt in ein Vorratsgefäß mit Wasser. [[lkb 34]]
 - **Keimungskarussell** bauen. [[mat 1.10]]
 - **Saatband** herstellen, das die Abstände der Samen festlegt. [[mat 1.11]]
 

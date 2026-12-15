@@ -10,19 +10,19 @@ werkzeug: rechnen:schriftlich-mal, rechnen:halbschriftlich
 schlagworte: schriftlich multiplizieren, Malkreuz, Teilprodukte, Stellenwert, Übertrag, Nepersche Streifen, Faktor, Produkt
 ---
 ## Sachinfo
-### So geht das Verfahren [[pkbsr 5]] [[pkbsmdm 3–4]]
-Bei der schriftlichen Multiplikation werden die Faktoren in einer Zeile nebeneinander notiert. Anschließend muss jede Ziffer des zweiten Faktors mit jeder Ziffer des ersten Faktors multipliziert werden. Dabei wird mit der Multiplikation des größten Stellenwerts des zweiten Faktors mit der Einerstelle des ersten Faktors begonnen. Die Teilprodukte werden entsprechend ihrer Stellenwerte unter dem zweiten Faktor angeordnet. So muss lediglich im kleinen Einmaleins gerechnet werden.
+### So geht das Verfahren [[pkbsmdm 3–4]]
+Bei der schriftlichen Multiplikation werden die Faktoren in einer Zeile nebeneinander notiert. Anschließend muss jede Ziffer des zweiten Faktors mit jeder Ziffer des ersten Faktors multipliziert werden. Dabei wird mit der Multiplikation des größten Stellenwerts des zweiten Faktors mit der Einerstelle des ersten Faktors begonnen. Die Teilprodukte werden entsprechend ihrer Stellenwerte unter dem zweiten Faktor angeordnet. So muss lediglich im kleinen Einmaleins gerechnet werden. [[pkbsr 5]]
 
-Bei der Beispielaufgabe **14 · 13** wird somit bei der Zehnerstelle des zweiten Faktors begonnen. Dieser wird mit der Einerstelle des ersten Faktors multipliziert: 1 · 4 ist gleich 4. Das Teilprodukt 4 wird stellengerecht als Ziffer an der Zehnerstelle notiert. Nun wird die 1 (Zehnerziffer des zweiten Faktors) mit der nächstgrößeren Stelle des ersten Faktors multipliziert: 1 · 1 ist gleich 1. Das Teilprodukt 1 wird stellengerecht an der Hunderterstelle notiert. An den leerbleibenden Stellen kann sich eine 0 gedacht werden, die in der Regel jedoch nicht notiert wird.
+Bei der Beispielaufgabe **14 · 13** wird somit bei der Zehnerstelle des zweiten Faktors begonnen. Dieser wird mit der Einerstelle des ersten Faktors multipliziert: 1 · 4 ist gleich 4. Das Teilprodukt 4 wird stellengerecht als Ziffer an der Zehnerstelle notiert. Nun wird die 1 (Zehnerziffer des zweiten Faktors) mit der nächstgrößeren Stelle des ersten Faktors multipliziert: 1 · 1 ist gleich 1. Das Teilprodukt 1 wird stellengerecht an der Hunderterstelle notiert. An den leerbleibenden Stellen kann sich eine 0 gedacht werden, die in der Regel jedoch nicht notiert wird. [[pkbsr 5]]
 
-Danach wird mit dem nächstkleineren Stellenwert des zweiten Faktors fortgefahren (im Beispiel 3 Einer), der mit jeder Stelle des ersten Faktors multipliziert wird. Bei der Teilrechnung 3 · 4 entsteht das zweistellige Ergebnis 12. Die 2 wird an der Einerstelle notiert und die 1 wird als **Übertrag** für die Zehnerstelle im Sinn behalten. Zu dem Teilprodukt 3 · 1 = 3 muss noch die 1 aus dem Übertrag addiert werden, sodass eine 4 stellengerecht im Teilergebnis notiert wird. Zuletzt müssen die Teilergebnisse schriftlich untereinander addiert werden (140 + 42 = 182).
+Danach wird mit dem nächstkleineren Stellenwert des zweiten Faktors fortgefahren (im Beispiel 3 Einer), der mit jeder Stelle des ersten Faktors multipliziert wird. Bei der Teilrechnung 3 · 4 entsteht das zweistellige Ergebnis 12. Die 2 wird an der Einerstelle notiert und die 1 wird als **Übertrag** für die Zehnerstelle im Sinn behalten. Zu dem Teilprodukt 3 · 1 = 3 muss noch die 1 aus dem Übertrag addiert werden, sodass eine 4 stellengerecht im Teilergebnis notiert wird. Zuletzt müssen die Teilergebnisse schriftlich untereinander addiert werden (140 + 42 = 182). [[pkbsr 5]]
 
-### Malkreuz und schriftliches Verfahren [[pkbsr 5]] [[pkbsmdm 4]] [[pkbmsk8a 153]]
-Das schriftliche Rechenverfahren der Multiplikation knüpft an die halbschriftliche Strategie „Stellenweise“ an. Um die Anknüpfung an einzelne Teilrechnungen zu erleichtern, bietet sich eine Gegenüberstellung mit der Notationsweise im **Malkreuz** an. Allerdings werden die Teilaufgaben und -ergebnisse beim halbschriftlichen Rechnen im Malkreuz jeweils als Zahlganzheit notiert, während die Notation beim schriftlichen Rechnen ziffernweise erfolgt. Das Malkreuz eignet sich zur Gegenüberstellung beider Rechenmethoden, da daran verdeutlicht werden kann, dass jede Ziffer des ersten Faktors mit jeder Ziffer des zweiten Faktors multipliziert werden muss.
+### Malkreuz und schriftliches Verfahren
+Das schriftliche Rechenverfahren der Multiplikation knüpft an die halbschriftliche Strategie „Stellenweise“ an. Um die Anknüpfung an einzelne Teilrechnungen zu erleichtern, bietet sich eine Gegenüberstellung mit der Notationsweise im **Malkreuz** an. Allerdings werden die Teilaufgaben und -ergebnisse beim halbschriftlichen Rechnen im Malkreuz jeweils als Zahlganzheit notiert, während die Notation beim schriftlichen Rechnen ziffernweise erfolgt. Das Malkreuz eignet sich zur Gegenüberstellung beider Rechenmethoden, da daran verdeutlicht werden kann, dass jede Ziffer des ersten Faktors mit jeder Ziffer des zweiten Faktors multipliziert werden muss. [[pkbsr 5]]
 
-Bei 14 · 13 sind die entsprechenden Teilrechnungen beim halbschriftlichen Verfahren 3 · 4 = 12 und 3 · 10 = 30, welche anschließend zu 42 addiert werden; insgesamt werden alle Teilergebnisse zum Gesamtergebnis addiert (100 + 30 + 40 + 12).
+Bei 14 · 13 sind die entsprechenden Teilrechnungen beim halbschriftlichen Verfahren 3 · 4 = 12 und 3 · 10 = 30, welche anschließend zu 42 addiert werden; insgesamt werden alle Teilergebnisse zum Gesamtergebnis addiert (100 + 30 + 40 + 12). [[pkbsmdm 4]]
 
-Auch wenn eine direkte Herleitung des schriftlichen Verfahrens aus den halbschriftlichen Strategien (schon allein aufgrund der vertauschten Rollen von Multiplikator und Multiplikand) nicht möglich ist, können doch durch Vergleich des halbschriftlichen und schriftlichen Rechnens Einsichten in den Multiplikationsalgorithmus gewonnen werden. Dazu werden Besonderheiten des schriftlichen Algorithmus thematisiert, wie beispielsweise: „Warum kann man im Vergleich zum halbschriftlichen Rechnen die Nullen weglassen?“ oder „Wieso schreibt man die Produkte versetzt untereinander?“
+Auch wenn eine direkte Herleitung des schriftlichen Verfahrens aus den halbschriftlichen Strategien (schon allein aufgrund der vertauschten Rollen von Multiplikator und Multiplikand) nicht möglich ist, können doch durch Vergleich des halbschriftlichen und schriftlichen Rechnens Einsichten in den Multiplikationsalgorithmus gewonnen werden. Dazu werden Besonderheiten des schriftlichen Algorithmus thematisiert, wie beispielsweise: „Warum kann man im Vergleich zum halbschriftlichen Rechnen die Nullen weglassen?“ oder „Wieso schreibt man die Produkte versetzt untereinander?“ [[pkbmsk8a 153]]
 
 ### Komplexer als Addition und Subtraktion [[pkbmsk8a 153]]
 Bei der Multiplikation ist das Verfahren jedoch um einiges komplexer als bei Addition und Subtraktion, da die multiplikative Verrechnung der Stellenwerte nicht direkt sichtbar bleibt. Da die Notation der Überträge in der Rechnung (wie es bei Addition oder Subtraktion üblich ist) zu Schwierigkeiten führen kann, empfiehlt Gerster (1982), sich die Überträge bloß durch ein Zeigen mit den Fingern zu merken.
@@ -39,16 +39,16 @@ Schriftliche Rechenverfahren sind Konventionen, die von den Schülern in der Reg
 > Jede Ziffer des zweiten Faktors muss mit jeder Ziffer des ersten Faktors multipliziert werden.
 
 ## Typische Fehler
-### Aus Mathe sicher können [[pkbmsk8a 155–156]]
+### Aus Mathe sicher können
 - Fehler beim Abrufen des kleinen Einmaleins.
 - Teilergebnisse werden nicht stellengerecht notiert und verrechnet.
-- Vertauschen der Stellenwerte bei der Notation der Teilergebnisse.
+- Vertauschen der Stellenwerte bei der Notation der Teilergebnisse. [[pkbmsk8a 155]]
 - Additionsfehler beim Zusammenrechnen der Teilergebnisse.
-- Fehlvorstellung, dass eine Multiplikation mit dem Faktor 1 immer 1 ergibt.
-- Überträge werden nicht mit den entsprechenden Stellenwerten verrechnet oder vergessen.
-- Fehlende Verrechnung des Übertrags aufgrund der Multiplikation mit Null.
-- Die Multiplikation mit Null wird nicht stellenwertgerecht interpretiert; das Teilergebnis wird um eine Stelle zu viel oder zu wenig verschoben.
-- Die Multiplikation mit der Null wird der Multiplikation mit der Eins gleichgesetzt.
+- Fehlvorstellung, dass eine Multiplikation mit dem Faktor 1 immer 1 ergibt. [[pkbmsk8a 156]]
+- Überträge werden nicht mit den entsprechenden Stellenwerten verrechnet oder vergessen. [[pkbmsk8a 156]]
+- Fehlende Verrechnung des Übertrags aufgrund der Multiplikation mit Null. [[pkbmsk8a 156]]
+- Die Multiplikation mit Null wird nicht stellenwertgerecht interpretiert; das Teilergebnis wird um eine Stelle zu viel oder zu wenig verschoben. [[pkbmsk8a 156]]
+- Die Multiplikation mit der Null wird der Multiplikation mit der Eins gleichgesetzt. [[pkbmsk8a 156]]
 
 ## Für Kinder
 Bei **14 · 13** rechnest du erst mit der **1** (das ist ein Zehner), dann mit der **3**. Jede Ziffer der zweiten Zahl wird mit jeder Ziffer der ersten Zahl malgenommen.
@@ -70,11 +70,11 @@ Zum Schluss addierst du die Zeilen: 140 + 42 = 182.
 - ★★★ Ein Kino hat 28 Reihen mit je 36 Plätzen. Wie viele Plätze? => 1 008
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkbhsm 2–4]]
-- **Eigene Wege zuerst:** Die Kinder lösen selbst gestellte Aufgaben so, wie sie wollen; meist werden die Strategien „Schrittweise“ und „Malkreuz“ genutzt.
-- **Nepersche Streifen:** als historisches Rechenverfahren vorstellen und mit dem Malkreuz vergleichen.
-- **Normalverfahren:** erklären und mit den Neperschen Streifen vergleichen.
-- **Wie geht es am leichtesten?** Die Kinder suchen sich Aufgaben aus und rechnen sie mit der Methode, die ihnen am leichtesten erscheint; eine Aufgabe nach allen vier Vorgehensweisen rechnen und vergleichen.
+### Aus PIKAS
+- **Eigene Wege zuerst:** Die Kinder lösen selbst gestellte Aufgaben so, wie sie wollen; meist werden die Strategien „Schrittweise“ und „Malkreuz“ genutzt. [[pkbhsm 2]]
+- **Nepersche Streifen:** als historisches Rechenverfahren vorstellen und mit dem Malkreuz vergleichen. [[pkbhsm 2]]
+- **Normalverfahren:** erklären und mit den Neperschen Streifen vergleichen. [[pkbhsm 3]]
+- **Wie geht es am leichtesten?** Die Kinder suchen sich Aufgaben aus und rechnen sie mit der Methode, die ihnen am leichtesten erscheint; eine Aufgabe nach allen vier Vorgehensweisen rechnen und vergleichen. [[pkbhsm 4]]
 
 ### Weitere Ideen
 - **Teilprodukte farbig markieren:** Malkreuz und Normalverfahren nebeneinander, gleiche Teilprodukte in derselben Farbe. [[pkbmsk8a 153]]

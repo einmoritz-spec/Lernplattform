@@ -9,8 +9,8 @@ buch: pkcwfl 1 | pkcgag 12 | pkcwgk 1 | pkcwg3 4
 schlagworte: Umfang, Flächeninhalt, Einheitsquadrate, Kästchen, Rechteck, auslegen, vergleichen, zerlegen, Zaun, Fliesen, Rauminhalt, Einheitswürfel
 ---
 ## Sachinfo
-### Ziele im Unterricht [[pkcwfl 1]] [[pkcgag 12]]
-Laut den Bildungsstandards können Schülerinnen und Schüler am Ende der 4. Jahrgangsstufe **Flächen- und Rauminhalte vergleichen und messen**. Das Kind ist in der Lage, den **Flächeninhalt** ebener Figuren und deren **Umfang** zu bestimmen und zu vergleichen, auch unter Verwendung digitaler Mathematikwerkzeuge.
+### Ziele im Unterricht [[pkcgag 12]]
+Laut den Bildungsstandards können Schülerinnen und Schüler am Ende der 4. Jahrgangsstufe **Flächen- und Rauminhalte vergleichen und messen**. Das Kind ist in der Lage, den **Flächeninhalt** ebener Figuren und deren **Umfang** zu bestimmen und zu vergleichen, auch unter Verwendung digitaler Mathematikwerkzeuge. [[pkcwfl 1]]
 
 ### Vom Vergleichen zum Messen [[pkcwfl 1]]
 Exemplarische Aktivitäten zum Kompetenzaufbau können z. B. sein:

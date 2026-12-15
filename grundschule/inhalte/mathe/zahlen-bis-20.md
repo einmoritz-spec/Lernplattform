@@ -13,12 +13,12 @@ schlagworte: zählen, Ziffern, Menge, Anzahl, Simultanerfassung, quasi-simultan,
 ### Zahlverständnis [[pkarsv 18]]
 Eine zentrale Zielsetzung des Mathematikunterrichts in der Primarstufe besteht darin, dass die Lernenden sicher rechnen können. Die Lernenden sollen Fakten und Verfahren aber nicht ohne Sinn und Verstand auswendig lernen. Sie sollen sich stattdessen unter dem, was sie tun, immer auch etwas vorstellen können. In der Schuleingangsphase sollten die Kinder ein tragfähiges Zahlverständnis aufbauen.
 
-### Grundvorstellungen: ordinal und kardinal [[pkarsv 18]] [[pkabk 5]]
-Lernende erfassen Zahlen sowohl kardinal (als Anzahlen bzw. Mengen) als auch ordinal (als Positionen in einer Reihe).
-- **Ordinaler Zahlaspekt:** Der ordinale Zahlaspekt meint, dass die Zahlen eine Reihe bilden und entsprechend mit Hilfe von linearen Repräsentationen dargestellt werden können (wie Hunderterkette, Zahlenstrahl, …). Zentral für die Weiterentwicklung des ordinalen Zahlverständnisses ist die sichere Beherrschung des Aufsagens der Zahlwortreihe.
-- **Kardinaler Zahlaspekt:** Der kardinale Zahlaspekt als zweiter zentraler Zahlaspekt bedeutet, dass Zahlen als Anzahlen erfasst und anfänglich in gruppenweisen, später häufig in flächigen Darstellungen repräsentiert werden (wie Punktefelder, Rechtecksdarstellungen, …).
+### Grundvorstellungen: ordinal und kardinal
+Lernende erfassen Zahlen sowohl kardinal (als Anzahlen bzw. Mengen) als auch ordinal (als Positionen in einer Reihe). [[pkabk 5]]
+- **Ordinaler Zahlaspekt:** Der ordinale Zahlaspekt meint, dass die Zahlen eine Reihe bilden und entsprechend mit Hilfe von linearen Repräsentationen dargestellt werden können (wie Hunderterkette, Zahlenstrahl, …). Zentral für die Weiterentwicklung des ordinalen Zahlverständnisses ist die sichere Beherrschung des Aufsagens der Zahlwortreihe. [[pkarsv 18]]
+- **Kardinaler Zahlaspekt:** Der kardinale Zahlaspekt als zweiter zentraler Zahlaspekt bedeutet, dass Zahlen als Anzahlen erfasst und anfänglich in gruppenweisen, später häufig in flächigen Darstellungen repräsentiert werden (wie Punktefelder, Rechtecksdarstellungen, …). [[pkarsv 18]]
 
-Als lineare Darstellungen können im 20er-Raum Plättchenreihen oder 20er-Ketten eingesetzt werden, die eine klar erkennbare Fünfer- bzw. Zehnerstruktur aufweisen müssen. Als flächige Darstellungen können im 20er-Raum das 10er- oder das 20er-Feld verwendet werden, in die Einzelplättchen, Fünfer- oder Zehnerstreifen hineingelegt werden. Da es um die kardinale Gesamtmenge geht (Wie viele Plättchen sind es?), sollten das 10er- oder das 20er-Feld nicht durchnummeriert sein.
+Als lineare Darstellungen können im 20er-Raum Plättchenreihen oder 20er-Ketten eingesetzt werden, die eine klar erkennbare Fünfer- bzw. Zehnerstruktur aufweisen müssen. Als flächige Darstellungen können im 20er-Raum das 10er- oder das 20er-Feld verwendet werden, in die Einzelplättchen, Fünfer- oder Zehnerstreifen hineingelegt werden. Da es um die kardinale Gesamtmenge geht (Wie viele Plättchen sind es?), sollten das 10er- oder das 20er-Feld nicht durchnummeriert sein. [[pkabk 5]]
 
 ### Weitere Zahlaspekte [[pkarsv 18]]
 Weitere Grundvorstellungen von Zahlen (Übersicht nach Selter & Zannetin, 2018):
@@ -34,40 +34,40 @@ Weitere Grundvorstellungen von Zahlen (Übersicht nach Selter & Zannetin, 2018):
 | Codierungszahlaspekt | Welche Nummer? | 58285 Gevelsberg |
 | Rechenzahlaspekt | Welches Ergebnis? | 71 – 32 = |
 
-### Zählen [[pkazlh 1–2]]
-Für die Zählkompetenz sind zwei Aspekte zentral: Das Beherrschen der Zahlwortreihe sowie das Abzählen von Mengen.
-- Neben dem Vorwärtszählen in 1er-Schritten von eins an sind auch das Weiter- und Rückwärtszählen von beliebigen Zahlen aus sowie das Zählen in 2er-, 5er- oder 10er-Schritten wichtige Kompetenzen, die die Kinder erwerben müssen.
-- Beim Abzählen einer Menge darf kein Element doppelt gezählt und keines ausgelassen werden. Auf diese Weise wird im Sinne der Eins-zu-Eins-Zuordnung jedem Element genau ein Zahlwort zugeordnet. Außerdem müssen die Kinder wissen, dass das zuletzt genannte Zahlwort – unabhängig davon in welcher Reihenfolge die Elemente gezählt wurden – die gesamte Anzahl der zu zählenden Elemente angibt.
+### Zählen [[pkazlh 2]]
+Für die Zählkompetenz sind zwei Aspekte zentral: Das Beherrschen der Zahlwortreihe sowie das Abzählen von Mengen. [[pkazlh 1]]
+- Neben dem Vorwärtszählen in 1er-Schritten von eins an sind auch das Weiter- und Rückwärtszählen von beliebigen Zahlen aus sowie das Zählen in 2er-, 5er- oder 10er-Schritten wichtige Kompetenzen, die die Kinder erwerben müssen. [[pkazlh 1]]
+- Beim Abzählen einer Menge darf kein Element doppelt gezählt und keines ausgelassen werden. Auf diese Weise wird im Sinne der Eins-zu-Eins-Zuordnung jedem Element genau ein Zahlwort zugeordnet. Außerdem müssen die Kinder wissen, dass das zuletzt genannte Zahlwort – unabhängig davon in welcher Reihenfolge die Elemente gezählt wurden – die gesamte Anzahl der zu zählenden Elemente angibt. [[pkazlh 1]]
 
-Das Zählen stellt für Kinder die zunächst naheliegendste Strategie dar, um Rechenaufgaben zu lösen. Wenn sie also zunächst zählen, um ein Ergebnis zu ermitteln, ist das vollkommen normal und richtig. Im Laufe des ersten Schuljahres sollten sich Kinder aber unbedingt nicht-zählende Rechenstrategien aneignen, die schneller und weniger fehleranfällig sind.
+Das Zählen stellt für Kinder die zunächst naheliegendste Strategie dar, um Rechenaufgaben zu lösen. Wenn sie also zunächst zählen, um ein Ergebnis zu ermitteln, ist das vollkommen normal und richtig. Im Laufe des ersten Schuljahres sollten sich Kinder aber unbedingt nicht-zählende Rechenstrategien aneignen, die schneller und weniger fehleranfällig sind. [[pkazlh 1]]
 
-### Anzahlen schnell sehen [[pkarsv 18, 22]] [[pkazsh 1]]
-Mit der simultanen Zahlauffassung ist gemeint, dass Anzahlen auf einen Blick erkannt werden können – eine Fähigkeit, die bei Schulanfängerinnen und Schulanfängern in der Regel für Anzahlen bis 4 oder 5 ausgeprägt ist. Von der Simultanerfassung zu unterscheiden ist das quasi-simultane Erfassen von Anzahlen. Kinder sind in der Regel dann in der Lage, auch die Anzahl einer größeren Menge von Objekten ohne Abzählen direkt zu bestimmen, wenn sie die Menge visuell in einzelne Untergruppen unterteilen und diese letztlich gedanklich wiederum zu der Gesamtmenge zusammensetzen (Anzahlerfassung auf den zweiten Blick). Diese Prozesse erleichtert gutes Material durch seine Strukturierung in Fünfer und Zehner.
+### Anzahlen schnell sehen [[pkarsv 18]]
+Mit der simultanen Zahlauffassung ist gemeint, dass Anzahlen auf einen Blick erkannt werden können – eine Fähigkeit, die bei Schulanfängerinnen und Schulanfängern in der Regel für Anzahlen bis 4 oder 5 ausgeprägt ist. Von der Simultanerfassung zu unterscheiden ist das quasi-simultane Erfassen von Anzahlen. Kinder sind in der Regel dann in der Lage, auch die Anzahl einer größeren Menge von Objekten ohne Abzählen direkt zu bestimmen, wenn sie die Menge visuell in einzelne Untergruppen unterteilen und diese letztlich gedanklich wiederum zu der Gesamtmenge zusammensetzen (Anzahlerfassung auf den zweiten Blick). Diese Prozesse erleichtert gutes Material durch seine Strukturierung in Fünfer und Zehner. [[pkarsv 22]]
 
-Je besser ein Kind die gruppenweise Anzahlbestimmung beherrscht, desto leichter, schneller und sicherer kann es später rechnen. Neben der Strukturierung im Zwanziger- oder Hunderterfeld, können Mengen auch mit Hilfe von Würfelbildern oder anderen Strukturierungen quasi-simultan erfasst werden.
+Je besser ein Kind die gruppenweise Anzahlbestimmung beherrscht, desto leichter, schneller und sicherer kann es später rechnen. Neben der Strukturierung im Zwanziger- oder Hunderterfeld, können Mengen auch mit Hilfe von Würfelbildern oder anderen Strukturierungen quasi-simultan erfasst werden. [[pkazsh 1]] [[pkarsv 22]]
 
-### Darstellungen vernetzen [[pkarsv 20, 48–51]] [[pkazdh 1]]
-Zahlen können in unterschiedlichen Darstellungsformen repräsentiert werden: durch Handlungen mit Material, durch bildliche Darstellungen, durch Darstellungen in gesprochener oder geschriebener Sprache sowie durch Mathesprache (symbolische Darstellungen). Diese Darstellungen sind nicht in streng linearer Abfolge zu durchlaufen. Insofern gilt es im Unterricht, die verschiedenen Darstellungsformen immer wieder wechselseitig zu vernetzen.
+### Darstellungen vernetzen [[pkarsv 48–49]] [[pkazdh 1]]
+Zahlen können in unterschiedlichen Darstellungsformen repräsentiert werden: durch Handlungen mit Material, durch bildliche Darstellungen, durch Darstellungen in gesprochener oder geschriebener Sprache sowie durch Mathesprache (symbolische Darstellungen). Diese Darstellungen sind nicht in streng linearer Abfolge zu durchlaufen. Insofern gilt es im Unterricht, die verschiedenen Darstellungsformen immer wieder wechselseitig zu vernetzen. [[pkarsv 20]]
 
 Wichtig sind zum einen die Wechsel von einer in eine andere Darstellungsform und zurück (‚Male ein Bild zur 3.’ ‚Wie viele Kastanien siehst du auf dem Bild?’). Zum anderen ist es wichtig, innerhalb einer Darstellungsform von einem Darstellungsmittel in ein anderes zu übersetzen, also zum Beispiel die bildliche Darstellung von 3 Plättchen mit der von 3 Kastanien zu vergleichen. [[mat pkazwf:1]]
 
-**Vier-Phasen-Modell:** Anfängliche Handlungen am Material werden nach und nach zugunsten mentaler Vorstellungen abgelöst: 1. Das Kind handelt an geeignetem Material. 2. Das Kind beschreibt die Handlung mit Sicht auf das Material. 3. Das Kind beschreibt die Handlung ohne Sicht auf das Material. 4. Das Kind arbeitet auf symbolischer Ebene, übt und automatisiert. So wäre es für die Darstellung der Zahl 17 zentral, Plättchen nicht nur einzeln nacheinander zu legen. Das Vier-Phasen-Modell ist keineswegs als ein Stufenmodell zu verstehen.
+**Vier-Phasen-Modell:** Anfängliche Handlungen am Material werden nach und nach zugunsten mentaler Vorstellungen abgelöst: 1. Das Kind handelt an geeignetem Material. 2. Das Kind beschreibt die Handlung mit Sicht auf das Material. 3. Das Kind beschreibt die Handlung ohne Sicht auf das Material. 4. Das Kind arbeitet auf symbolischer Ebene, übt und automatisiert. So wäre es für die Darstellung der Zahl 17 zentral, Plättchen nicht nur einzeln nacheinander zu legen. Das Vier-Phasen-Modell ist keineswegs als ein Stufenmodell zu verstehen. [[pkarsv 50–51]]
 
-### Zahlen vergleichen und ordnen [[pkazvh 1]] [[pkazoh 1]]
-Beim Anzahlvergleich können verschiedene Strategien genutzt werden: Abzählen der beiden Mengen, Eins-zu-Eins-Zuordnung und das Nutzen von Strukturen. Die Bestimmung von Differenzmengen beim Vergleich zweier Anzahlen ist eine wichtige Grundlage, um Ergänzungsaufgaben (z. B. 5 + __ = 8) oder Subtraktionsaufgaben über die Grundvorstellung des Vergleichens lösen zu können.
+### Zahlen vergleichen und ordnen
+Beim Anzahlvergleich können verschiedene Strategien genutzt werden: Abzählen der beiden Mengen, Eins-zu-Eins-Zuordnung und das Nutzen von Strukturen. Die Bestimmung von Differenzmengen beim Vergleich zweier Anzahlen ist eine wichtige Grundlage, um Ergänzungsaufgaben (z. B. 5 + __ = 8) oder Subtraktionsaufgaben über die Grundvorstellung des Vergleichens lösen zu können. [[pkazvh 1]]
 
-Beim Ordnen wird weniger die Menge des Zahlworts in den Blick genommen, sondern die „Ranghöhe“ innerhalb der Zahlwortreihe verglichen. Es wird daher nicht gefragt „Wie viele…?“, sondern „Der/Die/Das wievielte…?“.
+Beim Ordnen wird weniger die Menge des Zahlworts in den Blick genommen, sondern die „Ranghöhe“ innerhalb der Zahlwortreihe verglichen. Es wird daher nicht gefragt „Wie viele…?“, sondern „Der/Die/Das wievielte…?“. [[pkazoh 1]]
 
-### Zentrale Unterrichtsziele [[pkaw20zl 1]] [[pkaw20zd 1]] [[pkaw20ss 1]] [[pkaw20zv 1]]
+### Zentrale Unterrichtsziele
 Das Kind ist in der Lage, …
-- die Zahlen von 1 bis 10 (20) zu erkennen und zu benennen.
-- die Zahlwortreihe vorwärts und rückwärts aufzusagen und von einer beliebigen Zahl weiterzuzählen.
+- die Zahlen von 1 bis 10 (20) zu erkennen und zu benennen. [[pkaw20zl 1]]
+- die Zahlwortreihe vorwärts und rückwärts aufzusagen und von einer beliebigen Zahl weiterzuzählen. [[pkaw20zl 1]]
 - in Schritten zu zählen.
-- Anzahlen einer Menge von Objekten unter Berücksichtigung der Zählprinzipien zu erfassen.
-- Zahlen und Anzahlen auf verschiedene Weise (zunehmend strukturiert) darzustellen (Zahlsymbol, bildliche Darstellungen, Darstellungen mit didaktischem Material).
-- Anzahlen einer Menge von Objekten simultan oder quasi-simultan zu erfassen.
-- Strukturen (z. B. 5er- oder 10er-Struktur) in Zahldarstellungen und Materialien zu entdecken, zu beschreiben und zu nutzen.
-- Unterschiede zwischen zwei Anzahlen genau zu bestimmen und zu beschreiben (Um wie viel mehr bzw. weniger?).
+- Anzahlen einer Menge von Objekten unter Berücksichtigung der Zählprinzipien zu erfassen. [[pkaw20zl 1]]
+- Zahlen und Anzahlen auf verschiedene Weise (zunehmend strukturiert) darzustellen (Zahlsymbol, bildliche Darstellungen, Darstellungen mit didaktischem Material). [[pkaw20zd 1]]
+- Anzahlen einer Menge von Objekten simultan oder quasi-simultan zu erfassen. [[pkaw20ss 1]]
+- Strukturen (z. B. 5er- oder 10er-Struktur) in Zahldarstellungen und Materialien zu entdecken, zu beschreiben und zu nutzen. [[pkaw20ss 1]]
+- Unterschiede zwischen zwei Anzahlen genau zu bestimmen und zu beschreiben (Um wie viel mehr bzw. weniger?). [[pkaw20zv 1]]
 
 ### Zahlen schreiben
 Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt; bei Zahlen wie 12 oder 21 kommt es zu Zahlendrehern. Spiegelschreibung ist in Klasse 1 häufig und kein Grund zur Sorge, sollte aber beobachtet werden. [[ohne Beleg]]
@@ -75,10 +75,10 @@ Die 6 und die 9 sowie die 2 und die 5 werden häufig vertauscht oder gespiegelt;
 > Ziel ist nicht schnelles Zählen, sondern das Sehen von Strukturen: „7 ist 5 und 2“.
 
 ## Typische Fehler
-### Aus den Standortbestimmungen [[pkazdh 3]] [[pkazlh 2]]
-- Die Zahlwortreihe wird nicht sicher und flexibel beherrscht, z. B. werden Zahlwörter beim Zählen ausgelassen.
-- Zweisilbige Zahlwörter wie „sie-ben“ werden zwei Objekten zugeordnet (ein Objekt je Silbe).
-- Nach dem sichtbaren Verschieben der Plättchen kann beobachtet werden, inwiefern das Kind die Anzahl erneut ermittelt oder bereits weiß, dass sich durch eine reine Verschiebung die Plättchenanzahl nicht verändert.
+### Aus den Standortbestimmungen
+- Die Zahlwortreihe wird nicht sicher und flexibel beherrscht, z. B. werden Zahlwörter beim Zählen ausgelassen. [[pkazdh 3]]
+- Zweisilbige Zahlwörter wie „sie-ben“ werden zwei Objekten zugeordnet (ein Objekt je Silbe). [[pkazdh 3]]
+- Nach dem sichtbaren Verschieben der Plättchen kann beobachtet werden, inwiefern das Kind die Anzahl erneut ermittelt oder bereits weiß, dass sich durch eine reine Verschiebung die Plättchenanzahl nicht verändert. [[pkazlh 2]]
 
 ### Weitere
 - Die Zahlen 13 bis 19 werden in der Sprechweise umgekehrt notiert (31 statt 13), weil wir „drei-zehn“ sagen. [[ohne Beleg]]
@@ -107,18 +107,18 @@ Wenn du viele Dinge hast, legst du sie am besten **in Fünfer-Reihen**. Dann sie
 - ★★★ Im Bus sitzen 12 Kinder. Es steigen 3 aus und 5 ein. Wie viele sind jetzt im Bus? => 14
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkarsv 19, 21, 23]] [[pkaw20zl 1]] [[pkaw20ss 1]] [[pkaw20zv 1]]
-- **Muster an der Zwanzigerreihe:** Um den Ordinalzahlaspekt anzusprechen, sind diverse Übungen an der Zwanzigerreihe denkbar: Zählen in Schritten, vorwärts und rückwärts zählen, Vorgänger und Nachfolger ablesen, später auch Nachbarzehner bestimmen.
+### Aus PIKAS [[pkarsv 23]]
+- **Muster an der Zwanzigerreihe:** Um den Ordinalzahlaspekt anzusprechen, sind diverse Übungen an der Zwanzigerreihe denkbar: Zählen in Schritten, vorwärts und rückwärts zählen, Vorgänger und Nachfolger ablesen, später auch Nachbarzehner bestimmen. [[pkarsv 19]]
 - **Wie viele auf einen Blick?** Aktivitäten am Zwanzigerfeld dienen der Übung der quasi-simultanen Anzahlerfassung und sprechen den Kardinalzahlaspekt an. Die Kinder nutzen Versprachlichungen, um kurz gesehene Plättchenanzahlen mental zu rekonstruieren, indem sie z. B. erklären: „Ich habe eine volle Reihe gesehen“. [[mat pkazwf:1]]
-- **Zahlen unter der Lupe:** Die Lernenden führen verschiedene vorgegebene und freie Untersuchungen zu einer Zahl durch. Die jeweilige Zahl muss auf unterschiedliche Art dargestellt werden.
-- **Zahlenalbum:** Die Lernenden schreiben die Zahlen von 0 bis 9 in ihrer korrekten Schreibweise, machen erste Zerlegungsübungen und sprechen über unterschiedliche Zahldarstellungen und Zahlaspekte.
-- **Zahlenquartett:** Die Lernenden vergleichen Darstellungen miteinander und ordnen verschiedene Darstellungen einer bestimmten Zahl zu – nach den Regeln eines Quartettspiels, auch vereinfacht als Trio- oder Duo-Spiel.
-- Im Zwanzigerfeld zu einer vorgegebenen Zahl Plättchen legen bzw. Punkte zeichnen; Anzahlen in Wimmelbildern bestimmen; Spiel „Hamstern“.
-- Muster von Zahlenreihen legen, aufschreiben und fortsetzen, wie z. B. 3, 6, 9, 12, …; Zahlen ordnen („5 ist größer als 3.“).
-- Spiele für die Matheecke: alle Würfelspiele, bei denen eine Spielfigur weitergezogen wird, wie z. B. Pferderennen, Lotti Karotti, Mensch-ärgere-dich-nicht.
-- Die Zahlenreihe erkunden (z. B. „Welche Zahlen sind vertauscht?“, „Welche Zahl fehlt?“); Zahlübungen ritualisieren (z. B. „Zählen im Morgenkreis“).
-- Anzahlen strukturiert legen (z. B. mit Plättchen); selbstgewählte Struktur zum Erkennen der Menge dokumentieren und erklären.
-- Zahlen in der 20er-Reihe finden, Lücken in der 20er-Reihe füllen; Vorgänger und Nachfolger einer Zahl bestimmen.
+- **Zahlen unter der Lupe:** Die Lernenden führen verschiedene vorgegebene und freie Untersuchungen zu einer Zahl durch. Die jeweilige Zahl muss auf unterschiedliche Art dargestellt werden. [[pkarsv 21]]
+- **Zahlenalbum:** Die Lernenden schreiben die Zahlen von 0 bis 9 in ihrer korrekten Schreibweise, machen erste Zerlegungsübungen und sprechen über unterschiedliche Zahldarstellungen und Zahlaspekte. [[pkarsv 21]]
+- **Zahlenquartett:** Die Lernenden vergleichen Darstellungen miteinander und ordnen verschiedene Darstellungen einer bestimmten Zahl zu – nach den Regeln eines Quartettspiels, auch vereinfacht als Trio- oder Duo-Spiel. [[pkarsv 21]]
+- Im Zwanzigerfeld zu einer vorgegebenen Zahl Plättchen legen bzw. Punkte zeichnen; Anzahlen in Wimmelbildern bestimmen; Spiel „Hamstern“. [[pkarsv 19]]
+- Muster von Zahlenreihen legen, aufschreiben und fortsetzen, wie z. B. 3, 6, 9, 12, …; Zahlen ordnen („5 ist größer als 3.“). [[pkarsv 19]]
+- Spiele für die Matheecke: alle Würfelspiele, bei denen eine Spielfigur weitergezogen wird, wie z. B. Pferderennen, Lotti Karotti, Mensch-ärgere-dich-nicht. [[pkarsv 19]]
+- Die Zahlenreihe erkunden (z. B. „Welche Zahlen sind vertauscht?“, „Welche Zahl fehlt?“); Zahlübungen ritualisieren (z. B. „Zählen im Morgenkreis“). [[pkaw20zl 1]]
+- Anzahlen strukturiert legen (z. B. mit Plättchen); selbstgewählte Struktur zum Erkennen der Menge dokumentieren und erklären. [[pkaw20ss 1]]
+- Zahlen in der 20er-Reihe finden, Lücken in der 20er-Reihe füllen; Vorgänger und Nachfolger einer Zahl bestimmen. [[pkaw20zv 1]]
 
 ### Weitere Ideen
 - **Blitzblick-Rituale:** Punktebilder kurz zeigen (1–2 Sekunden), Kinder nennen die Anzahl und erklären, wie sie sie gesehen haben. [[ohne Beleg]]

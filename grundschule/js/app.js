@@ -1332,6 +1332,20 @@ function binden() {
     const b = e.target.closest("[data-land]"); if (!b) return;
     Z.land = b.dataset.land; ls.set("land", Z.land); $("#landMenue").hidden = true; route();
   };
+  // Seitenangaben: beim Überfahren markieren, zu welchem Absatz/Listenpunkt sie gehören
+  const belegHl = (q, an) => {
+    let ziele = [];
+    if (q.dataset.ziele) {
+      const box = q.closest(".karte, section, .abschnitt, main") || document;
+      ziele = q.dataset.ziele.split(" ").map(id => box.querySelector(`[data-b="${id}"]`) || document.querySelector(`[data-b="${id}"]`)).filter(Boolean);
+    } else {
+      const h = q.closest("h4");
+      if (h) for (let n = h.nextElementSibling; n && !/^H[1-4]$/.test(n.tagName); n = n.nextElementSibling) ziele.push(n);
+    }
+    ziele.forEach(z => z.classList.toggle("beleg-hl", an));
+  };
+  document.addEventListener("mouseover", e => { const q = e.target.closest(".quelle"); if (q && !q.contains(e.relatedTarget)) belegHl(q, true); });
+  document.addEventListener("mouseout", e => { const q = e.target.closest(".quelle"); if (q && !q.contains(e.relatedTarget)) belegHl(q, false); });
   document.addEventListener("click", e => {
     if (!e.target.closest(".logo-wahl")) $("#landMenue").hidden = true;
     const kl = e.target.closest("[data-klasse]");

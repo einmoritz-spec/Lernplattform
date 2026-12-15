@@ -13,28 +13,28 @@ schlagworte: Euro, Cent, Münzen, Scheine, bezahlen, Wechselgeld, Kommaschreibwe
 ### Geld als Lernfeld
 Geld verbindet Zahlen, Größen und Alltag; für viele Kinder ist es die erste **Größe**, mit der sie rechnen. Es gibt **8 Münzen** (1, 2, 5, 10, 20, 50 Cent, 1 €, 2 €) und **7 Scheine** (5, 10, 20, 50, 100, 200, 500 €; der 500-€-Schein wird seit 2019 nicht mehr ausgegeben, bleibt aber gesetzliches Zahlungsmittel). Kinder lernen sie und ihre Wertigkeit kennen. Die Umrechnung **1 € = 100 ct** ist ein Anwendungsfall des Stellenwertsystems. [[ohne Beleg]]
 
-### Besonderheiten des Größenbereichs Geldwerte [[pkemige1 1]] [[pkemige2 1]] [[pkepkgv 1]]
-Die Größe Geld ist keine physikalische oder geometrische Größe, sondern gilt als sogenannte „Zählgröße“. Repräsentanten der Größe Geld sind zum einen Münzen und Scheine, aber auch Waren bzw. Preise von Waren. Die im Umlauf befindlichen Scheine und Münzen haben eine fest vorgegebene Stückelung; mit ihnen müssen alle anderen Geldwerte dargestellt werden (können). Geld ist – im Gegensatz zu anderen Größenbereichen – nicht beliebig in kleinere Einheiten unterteilbar. Im konkreten Zahlungsverkehr ist 1 Cent die kleinste Geldeinheit. Muss ein Geldbetrag aufgeteilt werden, dann kann es deshalb erforderlich sein, einen Rest zu lassen bzw. zu runden.
+### Besonderheiten des Größenbereichs Geldwerte [[pkepkgv 1]]
+Die Größe Geld ist keine physikalische oder geometrische Größe, sondern gilt als sogenannte „Zählgröße“. Repräsentanten der Größe Geld sind zum einen Münzen und Scheine, aber auch Waren bzw. Preise von Waren. Die im Umlauf befindlichen Scheine und Münzen haben eine fest vorgegebene Stückelung; mit ihnen müssen alle anderen Geldwerte dargestellt werden (können). Geld ist – im Gegensatz zu anderen Größenbereichen – nicht beliebig in kleinere Einheiten unterteilbar. Im konkreten Zahlungsverkehr ist 1 Cent die kleinste Geldeinheit. Muss ein Geldbetrag aufgeteilt werden, dann kann es deshalb erforderlich sein, einen Rest zu lassen bzw. zu runden. [[pkemige1 1]]
 
-Der Wert der Waren ist nicht konstant: Der Preis einer Ware kann zur selben Zeit in verschiedenen Geschäften unterschiedlich sein und auch innerhalb eines Geschäftes variieren (Saisonartikel, Schlussverkauf, Packungsgröße). Ware und Preis verhalten sich hier allerdings nur selten proportional zueinander (Mengenrabatt).
+Der Wert der Waren ist nicht konstant: Der Preis einer Ware kann zur selben Zeit in verschiedenen Geschäften unterschiedlich sein und auch innerhalb eines Geschäftes variieren (Saisonartikel, Schlussverkauf, Packungsgröße). Ware und Preis verhalten sich hier allerdings nur selten proportional zueinander (Mengenrabatt). [[pkemige1 1]]
 
-Für das Verfügen über Größenvorstellungen ist die Fähigkeit des **Wechselns** von Geldbeträgen eine tragende Komponente: Kinder kennen Münzen und Scheine, können Geldbeträge wechseln und auf verschiedene Weise darstellen und bei einer gegebenen Münzkollektion zwischen **Anzahl und Wert** der Münzen unterscheiden. Zugleich geht es um das realistische Einschätzen von Preisen: Kinder sollten wissen, welche Waren man beispielsweise für 1 €, für 10 € oder 100 € kaufen kann. So kosten beispielsweise 10 Kugeln Eis ungefähr so viel wie ein Taschenbuch.
+Für das Verfügen über Größenvorstellungen ist die Fähigkeit des **Wechselns** von Geldbeträgen eine tragende Komponente: Kinder kennen Münzen und Scheine, können Geldbeträge wechseln und auf verschiedene Weise darstellen und bei einer gegebenen Münzkollektion zwischen **Anzahl und Wert** der Münzen unterscheiden. Zugleich geht es um das realistische Einschätzen von Preisen: Kinder sollten wissen, welche Waren man beispielsweise für 1 €, für 10 € oder 100 € kaufen kann. So kosten beispielsweise 10 Kugeln Eis ungefähr so viel wie ein Taschenbuch. [[pkemige2 1]]
 
-### Größenvorstellungen zu Geldwerten [[pkdwgroessen 1]] [[pkdwrechnen 1]]
-In der Grundschule sollen Kinder tragfähige Vorstellungen zu zentralen Größenbereichen (Länge, Gewicht, Zeit, Geld, Volumen usw.) aufbauen. Größen sollen verglichen, geordnet und gemessen werden. Dabei sollen die Kinder alltagstaugliche Stützpunktvorstellungen entwickeln und nutzen.
+### Größenvorstellungen zu Geldwerten
+In der Grundschule sollen Kinder tragfähige Vorstellungen zu zentralen Größenbereichen (Länge, Gewicht, Zeit, Geld, Volumen usw.) aufbauen. Größen sollen verglichen, geordnet und gemessen werden. Dabei sollen die Kinder alltagstaugliche Stützpunktvorstellungen entwickeln und nutzen. [[pkdwgroessen 1]]
 
-Exemplarische Aktivitäten zum Kompetenzaufbau können z. B. sein:
+Exemplarische Aktivitäten zum Kompetenzaufbau können z. B. sein: [[pkdwrechnen 1]]
 - Größenangaben vergleichen und ordnen
 - Größenangaben in verschiedenen Schreibweisen einander zuordnen
 - Größenangaben in eine vorgegebene Einheit umwandeln
-- mit Größen in Alltagssituationen umgehen bzw. rechnen, z. B. Einkaufssituationen nachspielen (Preise vergleichen, Geld wechseln, Gesamtpreise überschlagen usw.)
+- mit Größen in Alltagssituationen umgehen bzw. rechnen, z. B. Einkaufssituationen nachspielen (Preise vergleichen, Geld wechseln, Gesamtpreise überschlagen usw.) [[pkdwrechnen 1]]
 
-### Beträge legen: das Geldmemory [[pkdgeldinfo 1–3]]
+### Beträge legen: das Geldmemory [[pkdgeldinfo 3]]
 Das Geldmemory besteht aus insgesamt 40 Karten, also 20 Paaren mit den Geldwerten von 1 € bis 20 €. Ein Paar setzt sich zusammen aus einer **Zahl-Darstellung** und einer **Bargeld-Abbildung** (größtmögliche Zerlegung). [[mat pkdgeldpaare:1]]
 
-Das Material bietet den Kindern die Möglichkeit, Beträge bis 20 Euro zu bestimmen. Die Kinder lernen dabei, dass sich Geldbeträge nicht immer durch Auszählen bestimmen lassen, sondern dass ein Rechnen in größeren Einheiten notwendig ist. Diese Erkenntnis ist besonders für das Zahlverständnis der Kinder wichtig.
+Das Material bietet den Kindern die Möglichkeit, Beträge bis 20 Euro zu bestimmen. Die Kinder lernen dabei, dass sich Geldbeträge nicht immer durch Auszählen bestimmen lassen, sondern dass ein Rechnen in größeren Einheiten notwendig ist. Diese Erkenntnis ist besonders für das Zahlverständnis der Kinder wichtig. [[pkdgeldinfo 1]]
 
-Voraussetzung: Das Bargeld wurde bereits eingeführt. Die Kinder kennen die Euro-Münzen und -Scheine (Aussehen und Wertigkeit), allen Kindern ist das Eurozeichen bekannt.
+Voraussetzung: Das Bargeld wurde bereits eingeführt. Die Kinder kennen die Euro-Münzen und -Scheine (Aussehen und Wertigkeit), allen Kindern ist das Eurozeichen bekannt. [[pkdgeldinfo 1]]
 
 Unter der Problemstellung **„Immer … Euro. Lege und schreibe. Finde verschiedene Möglichkeiten“** suchen die Kinder möglichst alle Zerlegungen eines Betrags. [[mat pkdgeldab:1]] Ein möglicher Reflexionsauftrag kann z. B. sein: Gibt es einen Trick/eine Strategie, wie du alle Möglichkeiten finden kannst? Warum bist du dir sicher, dass du alle gefunden hast? Mögliche Strategien, um alle Zerlegungen für 5 Euro zu finden:
 
@@ -42,7 +42,7 @@ Unter der Problemstellung **„Immer … Euro. Lege und schreibe. Finde verschie
 |---|---|---|
 | Die Möglichkeiten werden von klein nach groß sortiert | 1+1+1+1+1, 1+1+1+2, 1+2+2, 5 | Von klein nach groß |
 | Die Möglichkeiten werden von groß nach klein sortiert | 5, 2+2+1, 2+1+1+1, 1+1+1+1+1 | Von groß nach klein |
-| Ausgehend von den Zerlegungen des Vorgänger-Betrages werden die Zerlegungen ermittelt | aus 1111, 112, 22 (4 €) wird 11111, 1121, 221 – dazu 5 | Weniger wird mehr |
+| Ausgehend von den Zerlegungen des Vorgänger-Betrages werden die Zerlegungen ermittelt | aus 1111, 112, 22 (4 €) wird 11111, 1121, 221 – dazu 5 | Weniger wird mehr [[pkdgeldinfo 2]] |
 
 ### Schreibweisen
 Preise werden auf zwei Arten geschrieben: **2,50 €** (mit Komma) und **2 € 50 ct**; auch in Cent ist möglich: 3,45 € = 3 € 45 ct = 345 ct. Das Komma trennt Euro und Cent – das ist der erste Kontakt mit Dezimalzahlen. Kinder sollten die Schreibweisen lesen und ineinander umwandeln. [[ohne Beleg]]
@@ -60,9 +60,9 @@ Bereits in der Grundschule sollen Kinder den verantwortungsvollen Umgang mit Gel
 > Das Komma trennt Euro und Cent. Nach dem Komma stehen immer **zwei** Stellen: 3,05 € (nicht 3,5 € für 3 € 5 ct).
 
 ## Typische Fehler
-### Aus PIKAS [[pkdgeldinfo 3]] [[pkdfrihinw 2]]
-- Sollten die Ergebnisse zeigen, dass ein Kind Schwierigkeiten mit der Darstellung des Geldes hat, sollten mit diesem zunächst die Münzen und Scheine, dann das Bestimmen von Geldwerten erneut thematisiert werden.
-- Eine Aufgabe zum Preis je cm Körpergröße verlangt ggf. als Lösungsweg die Multiplikation zweier verschiedener Größen. Da dies mathematisch nicht möglich ist, sollte bei der Notation der Rechenaufgabe auf Größenbezeichnungen ganz verzichtet oder lediglich die für Geld verwendet werden.
+### Aus PIKAS
+- Sollten die Ergebnisse zeigen, dass ein Kind Schwierigkeiten mit der Darstellung des Geldes hat, sollten mit diesem zunächst die Münzen und Scheine, dann das Bestimmen von Geldwerten erneut thematisiert werden. [[pkdgeldinfo 3]]
+- Eine Aufgabe zum Preis je cm Körpergröße verlangt ggf. als Lösungsweg die Multiplikation zweier verschiedener Größen. Da dies mathematisch nicht möglich ist, sollte bei der Notation der Rechenaufgabe auf Größenbezeichnungen ganz verzichtet oder lediglich die für Geld verwendet werden. [[pkdfrihinw 2]]
 
 ### Weitere
 - Größere Münzen werden für wertvoller gehalten (die 10-Cent-Münze ist kleiner als die 5-Cent-Münze). [[ohne Beleg]]

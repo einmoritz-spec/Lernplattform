@@ -17,36 +17,36 @@ Gerade diese sog. Teil-Teil-Ganzes-Zahlbeziehungen (3, 5, 8), also die flexiblen
 
 Mit jeder Dreier-Zahlengruppe lassen sich nun vier verschiedene Grundaufgaben (3 + 5; 5 + 3; 8 – 3; 8 – 5) bilden, außerdem Variationen wie 3 + __ = 8 oder 8 – __ = 5. Denn ein fehlendes oder nur teilweise ausgeprägtes Teil-Teil-Ganzes-Verständnis ist eine häufige Fehlerquelle beim Lösen von Additions- und Subtraktionsaufgaben.
 
-### Warum Zerlegen so wichtig ist [[pkazzh 1]] [[pkabk 7]]
-Eine der Kompetenzerwartungen am Ende der Schuleingangsphase ist es, Zahlbeziehungen und Zerlegungsstrategien für vorteilhaftes Rechnen zu nutzen. Das heißt: erst wenn die Lernenden ein tragfähiges Teil-Ganzes-Verständnis entwickelt und Zerlegungen automatisiert haben, können sie das zählende Rechnen zu Gunsten operativer Rechenstrategien überwinden. Dabei ist insbesondere die Kenntnis über die Zerlegungen der Zahl 10 wichtig, um Aufgaben mit Zehnerübergang geschickt lösen zu können.
+### Warum Zerlegen so wichtig ist
+Eine der Kompetenzerwartungen am Ende der Schuleingangsphase ist es, Zahlbeziehungen und Zerlegungsstrategien für vorteilhaftes Rechnen zu nutzen. Das heißt: erst wenn die Lernenden ein tragfähiges Teil-Ganzes-Verständnis entwickelt und Zerlegungen automatisiert haben, können sie das zählende Rechnen zu Gunsten operativer Rechenstrategien überwinden. Dabei ist insbesondere die Kenntnis über die Zerlegungen der Zahl 10 wichtig, um Aufgaben mit Zehnerübergang geschickt lösen zu können. [[pkazzh 1]]
 
-Die Teil-Ganzes-Beziehungen sind auch in größeren Zahlräumen bedeutsam (100 sind 60 und 40, 1.000 sind 800 und 200, aber auch 165 sind 100 und 60 und 5 …). Zahlen zerlegen und zusammensetzen zu können, ist unverzichtbar, um insbesondere auch in größeren Zahlräumen rechnen zu können.
+Die Teil-Ganzes-Beziehungen sind auch in größeren Zahlräumen bedeutsam (100 sind 60 und 40, 1.000 sind 800 und 200, aber auch 165 sind 100 und 60 und 5 …). Zahlen zerlegen und zusammensetzen zu können, ist unverzichtbar, um insbesondere auch in größeren Zahlräumen rechnen zu können. [[pkabk 7]]
 
-### Vom Material zur Vorstellung [[pkazz 2–3]]
-Voraussetzungen sind ein kardinales Zahlverständnis sowie die Klärung des Begriffs „Zerlegung“ im mathematischen Kontext. Zahlzerlegungen können materialgestützt veranschaulicht werden:
+### Vom Material zur Vorstellung
+Voraussetzungen sind ein kardinales Zahlverständnis sowie die Klärung des Begriffs „Zerlegung“ im mathematischen Kontext. Zahlzerlegungen können materialgestützt veranschaulicht werden: [[pkazz 2]]
 - Steckwürfelstangen zerlegen
 - Wendeplättchen umdrehen
 - Stift an einer Zehnerreihe verschieben
 - Fingerdarstellung (Zahlen von 6 bis 10)
 - Kugeln an der Kugelkette verschieben
 
-Wichtig: Mathesprache handlungsbegleitend verwenden, um die Verstehensprozesse zu unterstützen „Ich zerlege 8 in 5 und 3.“ Allmähliche Verinnerlichung der Materialhandlung durch (teilweise) verdeckte Materialhandlung: 8 Holzwürfel werden mit einem Tuch abgedeckt, 3 Holzwürfel werden unter dem Tuch hervorgeholt.
+Wichtig: Mathesprache handlungsbegleitend verwenden, um die Verstehensprozesse zu unterstützen „Ich zerlege 8 in 5 und 3.“ Allmähliche Verinnerlichung der Materialhandlung durch (teilweise) verdeckte Materialhandlung: 8 Holzwürfel werden mit einem Tuch abgedeckt, 3 Holzwürfel werden unter dem Tuch hervorgeholt. [[pkazz 2–3]]
 
-### Systematisch zerlegen: gegensinnige Veränderung [[pkazz 4, 8, 12]] [[pkarsv 37]]
-Wendeplättchen eignen sich gut, um das Prinzip der gegensinnigen Veränderung zu entdecken, da die jeweilige Zerlegung farblich zu sehen ist und anschaulich deutlich wird, dass die Anzahl der roten Plättchen schrittweise ab und die der blauen Plättchen entsprechend zunimmt, während die Gesamtmenge gleich bleibt. Strukturelle Beziehungen zwischen Zerlegungsaufgaben sollen beschrieben werden: „Da ist eins weniger, dort ist eins mehr.“ „Der erste Summand wird um eins kleiner und der zweite Summand wird um eins größer.“
+### Systematisch zerlegen: gegensinnige Veränderung
+Wendeplättchen eignen sich gut, um das Prinzip der gegensinnigen Veränderung zu entdecken, da die jeweilige Zerlegung farblich zu sehen ist und anschaulich deutlich wird, dass die Anzahl der roten Plättchen schrittweise ab und die der blauen Plättchen entsprechend zunimmt, während die Gesamtmenge gleich bleibt. Strukturelle Beziehungen zwischen Zerlegungsaufgaben sollen beschrieben werden: „Da ist eins weniger, dort ist eins mehr.“ „Der erste Summand wird um eins kleiner und der zweite Summand wird um eins größer.“ [[pkazz 4]]
 
-Die Lehrkraft führt das Zerlegungshaus ein und erklärt, dass die Zerlegungen einer Zahl in Form von Plusaufgaben in diesem Haus gesammelt werden können. Die Zerlegungen werden sortiert ins Zerlegungshaus eingetragen, um schnell zu erkennen, dass alle gefunden und keine doppelt eingetragen wurden.
+Die Lehrkraft führt das Zerlegungshaus ein und erklärt, dass die Zerlegungen einer Zahl in Form von Plusaufgaben in diesem Haus gesammelt werden können. Die Zerlegungen werden sortiert ins Zerlegungshaus eingetragen, um schnell zu erkennen, dass alle gefunden und keine doppelt eingetragen wurden. [[pkazz 8]]
 
-Bei geraden Zahlen gibt es eine Zerlegung, zu der es keine Tauschaufgabe gibt (z. B. 6 → 3 + 3). Somit ist bei geraden Zahlen die Anzahl aller Zerlegungen ungerade, bei ungeraden Zahlen hingegen gerade. Es gibt somit zu jeder natürlichen Zahl n genau n + 1 Zerlegungen (in zwei Teile, mit 0).
+Bei geraden Zahlen gibt es eine Zerlegung, zu der es keine Tauschaufgabe gibt (z. B. 6 → 3 + 3). Somit ist bei geraden Zahlen die Anzahl aller Zerlegungen ungerade, bei ungeraden Zahlen hingegen gerade. Es gibt somit zu jeder natürlichen Zahl n genau n + 1 Zerlegungen (in zwei Teile, mit 0). [[pkazz 12]]
 
-Aus der Zerlegung der Zahl 7 in 5 und 2 (7 = 5 + 2) lassen sich verschiedene Aufgaben erschließen: 5 + 2, 2 + 5, 5 + ? = 7, 2 + ? = 7, 7 – 5, 7 – 2. „Ich zerlege 7 und lege 5 rote und 2 blaue Plättchen. Ich wende ein blaues Plättchen. Aus 5 werden 6 rote Plättchen, aus 2 wird 1 blaues Plättchen. 5 wird um 1 größer, 2 wird um 1 kleiner. Das Ergebnis bleibt 7.“
+Aus der Zerlegung der Zahl 7 in 5 und 2 (7 = 5 + 2) lassen sich verschiedene Aufgaben erschließen: 5 + 2, 2 + 5, 5 + ? = 7, 2 + ? = 7, 7 – 5, 7 – 2. „Ich zerlege 7 und lege 5 rote und 2 blaue Plättchen. Ich wende ein blaues Plättchen. Aus 5 werden 6 rote Plättchen, aus 2 wird 1 blaues Plättchen. 5 wird um 1 größer, 2 wird um 1 kleiner. Das Ergebnis bleibt 7.“ [[pkarsv 37]]
 
-### Zentrale Unterrichtsziele [[pkaw20zz 1]] [[pkazz 1]]
+### Zentrale Unterrichtsziele
 Das Kind ist in der Lage, …
-- eine Menge in mehrere Teilmengen zu zerlegen und die Handlungen (Zerlegen, Zerbrechen, Zerteilen) sprachlich zu begleiten.
-- Teilmengen einer zerlegten Menge (zunehmend symbolisch) zu bestimmen.
+- eine Menge in mehrere Teilmengen zu zerlegen und die Handlungen (Zerlegen, Zerbrechen, Zerteilen) sprachlich zu begleiten. [[pkaw20zz 1]]
+- Teilmengen einer zerlegten Menge (zunehmend symbolisch) zu bestimmen. [[pkaw20zz 1]]
 
-Das Teil-Ganzes-Verständnis entwickeln und Sicherheit im Umgang mit Mengen als Zahlzusammensetzung gewinnen. Materialgestützt entdecken, dass Zahlen auf vielfältige Weise aus anderen Zahlen zusammengesetzt sind und die Vielfalt der Zahlzerlegungen begreifen. Ausgehend vom unsystematischen Vorgehen eine Systematik in die Vielfalt der Zahlzerlegungen bringen und das Prinzip der gegensinnigen Veränderung erkennen und nutzen.
+Das Teil-Ganzes-Verständnis entwickeln und Sicherheit im Umgang mit Mengen als Zahlzusammensetzung gewinnen. Materialgestützt entdecken, dass Zahlen auf vielfältige Weise aus anderen Zahlen zusammengesetzt sind und die Vielfalt der Zahlzerlegungen begreifen. Ausgehend vom unsystematischen Vorgehen eine Systematik in die Vielfalt der Zahlzerlegungen bringen und das Prinzip der gegensinnigen Veränderung erkennen und nutzen. [[pkazz 1]]
 
 ### Verdoppeln und Halbieren
 Verdoppeln und Halbieren sind besondere Zerlegungen in zwei gleiche Teile; nur gerade Zahlen lassen sich in zwei gleiche (ganze) Teile zerlegen. [[ohne Beleg]]

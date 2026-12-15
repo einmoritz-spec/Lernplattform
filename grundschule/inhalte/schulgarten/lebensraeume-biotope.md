@@ -22,11 +22,11 @@ Es genügt nicht, das häufige Mähen einzustellen: Im Boden sind noch so viele 
 - Oder man entfernt den mineralstoffreichen Oberboden, bringt eventuell „mageres“ Substrat aus und sät eine **standortgerechte Wildwiesenmischung** aus.
 - Viele Handelsmischungen setzen auf ein buntes erstes Jahr mit **einjährigen Erstbesiedlern** wie Klatschmohn, die später wieder verschwinden. Besser ist ausgewähltes Saatgut von Wildpflanzengärtnereien oder Heudrusch aus ansässigen Bauernhöfen.
 
-### Totholz [[lkb 78–79]]
-Abgestorbene Gehölze werden in kurzer Zeit von **Pilzen und vielen Tieren** besiedelt. Zahlreiche Spinnen- und Insektenarten sind in Mitteleuropa von abgestorbenem Holz abhängig, zum Beispiel **über 1000 Käferarten** und viele holzbrütende Wildbienenarten. Viele sind geschützt und selten, weil Totholz in Forsten meist schnell entfernt wird. Auch Wirbeltiere wie Spechte, Eulen, Meisen, Fledermäuse, Igel und Spitzmäuse profitieren von stehendem oder liegendem Totholz.
-- In Gärten fällt Schnittgut (**Reisig**) und Astholz an. Es wird im Randbereich von Hecken und Wiesen aufgestapelt, im Schatten oder in der Sonne.
-- Aus Sicherheitsgründen stapelt man **nicht höher als einen Meter** und so, dass kein Holz ins Rollen kommt. Abgestorbene Bäume muss das kommunale Gartenbauamt auf ihre Standsicherheit beurteilen.
-- Das Holz verrottet langsam, rutscht zusammen und wird immer wieder **ergänzt**.
+### Totholz
+Abgestorbene Gehölze werden in kurzer Zeit von **Pilzen und vielen Tieren** besiedelt. Zahlreiche Spinnen- und Insektenarten sind in Mitteleuropa von abgestorbenem Holz abhängig, zum Beispiel **über 1000 Käferarten** und viele holzbrütende Wildbienenarten. Viele sind geschützt und selten, weil Totholz in Forsten meist schnell entfernt wird. Auch Wirbeltiere wie Spechte, Eulen, Meisen, Fledermäuse, Igel und Spitzmäuse profitieren von stehendem oder liegendem Totholz. [[lkb 78]]
+- In Gärten fällt Schnittgut (**Reisig**) und Astholz an. Es wird im Randbereich von Hecken und Wiesen aufgestapelt, im Schatten oder in der Sonne. [[lkb 79]]
+- Aus Sicherheitsgründen stapelt man **nicht höher als einen Meter** und so, dass kein Holz ins Rollen kommt. Abgestorbene Bäume muss das kommunale Gartenbauamt auf ihre Standsicherheit beurteilen. [[lkb 79]]
+- Das Holz verrottet langsam, rutscht zusammen und wird immer wieder **ergänzt**. [[lkb 79]]
 - Bei der Untersuchung geht man **äußerst behutsam** vor, um keinen „Flurschaden“ im Lebensraum anzurichten. Zum Bestimmen nutzt man Lupen und einfache Bestimmungshilfen. [[mat 3.2]]
 
 ### Ein Gartenteich auf dem Schulgelände [[lkb 80]]
@@ -117,13 +117,13 @@ Wenig Substrat und Trockenheit lassen anspruchsvolle Pflanzen schlecht wachsen. 
 - Die Pflanzen haben **Anpassungsmerkmale** wie besondere Wuchsformen, starke Behaarung oder Wachsschichten.
 - Nicht verwechseln mit artenarmen Flächen aus Kieselsteinen oder gefärbtem Schotter mit wenigen Zierpflanzen. Gemeinsam ist nur: wenig Pflege.
 
-### Mehr Artenvielfalt im Garten [[gaf 70–71]]
-- **Nistkasten:** Mindert die Wohnungsnot von Meisen, Hausrotschwanz oder Spatz
+### Mehr Artenvielfalt im Garten
+- **Nistkasten:** Mindert die Wohnungsnot von Meisen, Hausrotschwanz oder Spatz [[gaf 70]]
 - **Bienenweide:** Paradies für Bienen und Schmetterlinge
-- **Laubhaufen:** Einfachstes und kostengünstigstes Winterquartier für Igel und Co.
-- **Reisighaufen:** Perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel
+- **Laubhaufen:** Einfachstes und kostengünstigstes Winterquartier für Igel und Co. [[gaf 70]]
+- **Reisighaufen:** Perfekt als Brutrevier für Insekten und Rückzugsort für Jungvögel [[gaf 70]]
 - **Insektenhotel:** Schafft Lebensräume für unzählige Insekten
-- **Teich:** Vogeltränke und Zuhause von Fröschen und Libellen
+- **Teich:** Vogeltränke und Zuhause von Fröschen und Libellen [[gaf 71]]
 - **Steinhaufen:** Biotop für Wildbienen, Eidechsen und Spinnen
 
 ## Typische Fehler

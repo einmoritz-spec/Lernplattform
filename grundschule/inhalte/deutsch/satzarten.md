@@ -20,19 +20,19 @@ Er endet mit einem **Fragezeichen**; am Ende hebt sich die Stimme.
 - **Entscheidungsfragen** beantwortet man mit *ja, nein, nie, vielleicht*; die Verbform steht meist **an erster Stelle** (*Magst du Cornflakes?*).
 - **Ergänzungsfragen** beginnen mit einem **Fragewort**; die Verbform steht meist direkt dahinter (*Was gibt es zu trinken?*). Nach Ort fragt man mit *wo, wohin, woher*, nach Zeit mit *wann, wie oft, wie lange*, nach dem Grund mit *warum, weshalb, wozu*, nach Art und Weise mit *wie, womit, woraus*. *Wer* und *was* werden gebeugt (*wessen, wem, wen*).
 
-### Aufforderungssatz [[gsg 112–113]]
-Er spricht Personen direkt an und drückt Befehle, Aufforderungen oder Wünsche aus. Er endet mit einem **Punkt** – mit **Ausrufezeichen**, wenn man es sehr bestimmt sagen will (*Schau mal in den Briefkasten. Hol jetzt sofort die Zeitung!*). Meist steht das Verb in der **Befehlsform am Satzanfang**; ohne direkte Anrede steht es in der Grundform am Ende (*Bei Rot anhalten!*).
+### Aufforderungssatz [[gsg 113]]
+Er spricht Personen direkt an und drückt Befehle, Aufforderungen oder Wünsche aus. Er endet mit einem **Punkt** – mit **Ausrufezeichen**, wenn man es sehr bestimmt sagen will (*Schau mal in den Briefkasten. Hol jetzt sofort die Zeitung!*). Meist steht das Verb in der **Befehlsform am Satzanfang**; ohne direkte Anrede steht es in der Grundform am Ende (*Bei Rot anhalten!*). [[gsg 112]]
 
 ### Ausrufesatz [[gsg 113]]
 Er drückt **Verwunderung und Bewunderung** aus und endet **immer mit Ausrufezeichen**. Kleine Wörter wie *vielleicht, aber, so, ja* verstärken ihn; so kann jede Satzart zum Ausrufesatz werden (*Wie schnell die Zeit vergeht! Hat sie aber schöne Haare!*).
 
-### Auf einen Blick: Satzarten [[gsg 132–134]]
+### Auf einen Blick: Satzarten [[gsg 132–133]]
 | Satzart | Zeichen | Beispiel | Erklärung |
 |---|---|---|---|
 | **Aussagesatz** | . | Sonntags frühstücken wir gemeinsam. | Mit dem Aussagesatz wird etwas ausgesagt, mitgeteilt oder festgestellt. Er endet mit einem Punkt. |
 | **Fragesatz** | ? | Magst du Milch? Wem gehört dieses Glas? | Mit dem Fragesatz kann man etwas erfragen. Er endet mit einem Fragezeichen. |
 | **Aufforderungssatz** | . ! | Schau mal in den Briefkasten. Hol jetzt sofort die Zeitung! | Mit dem Aufforderungssatz kann man Befehle, Aufforderungen oder Wünsche ausdrücken. Er endet mit einem Punkt. Mit einem Ausrufezeichen endet er, wenn man etwas sehr bestimmt will. |
-| **Ausrufesatz** | ! | Was heute wieder alles in der Zeitung steht! | Mit einem Ausrufesatz drückt man Verwunderung und Bewunderung aus. Er endet immer mit einem Ausrufezeichen. |
+| **Ausrufesatz** | ! | Was heute wieder alles in der Zeitung steht! | Mit einem Ausrufesatz drückt man Verwunderung und Bewunderung aus. Er endet immer mit einem Ausrufezeichen. [[gsg 134]] |
 
 ### Satzgrenzen und Wirkung
 Satzgrenzen erkennen ist Voraussetzung für das Lesen und das Setzen der Satzschlusszeichen; Hilfen sind Vorlesen mit Pausen, Umstellproben und die Großschreibung am Satzanfang. Typisch sind Endlossätze mit „und dann“. Satzarten verändern die Wirkung: „Gib mir das Buch!“ klingt anders als „Kannst du mir bitte das Buch geben?“ [[ohne Beleg]]

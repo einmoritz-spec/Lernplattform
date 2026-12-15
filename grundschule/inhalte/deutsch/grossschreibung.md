@@ -9,43 +9,43 @@ buch: ssf 18, 20–22, 63 | gsg 8–9, 20 | gwb 203 | hgr 10, 21, 65
 schlagworte: Großschreibung, Kleinschreibung, Nomen, Artikelprobe, Satzanfang, Namen, Nominalgruppe, Nominalisierung, Begleiter, Erweiterungsprobe
 ---
 ## Sachinfo
-### Groß oder klein? [[ssf 18]] [[gwb 203]]
-Nachdenken und Knobeln helfen mir, wenn ich nicht genau weiß, wie ein Wort geschrieben wird. Ich schaue mir das Problem an und entscheide dann.
-- **Ist das Wort ein Nomen?** *der Tisch, die Tanne, ein Vogel, die Belohnung, die Kindheit, die Traurigkeit, die Kinder*
+### Groß oder klein?
+Nachdenken und Knobeln helfen mir, wenn ich nicht genau weiß, wie ein Wort geschrieben wird. Ich schaue mir das Problem an und entscheide dann. [[ssf 18]]
+- **Ist das Wort ein Nomen?** *der Tisch, die Tanne, ein Vogel, die Belohnung, die Kindheit, die Traurigkeit, die Kinder* [[gwb 203]] [[ssf 18]]
 - **Ein Eigenname?** *Heidelberg, Luisa, Deutschland*
-- **Beginnt ein neuer Satz?** *Er singt. Das Pferd frisst.*
+- **Beginnt ein neuer Satz?** *Er singt. Das Pferd frisst.* [[gwb 203]]
 
-Dann schreibe ich das Wort am Wortanfang mit einem Großbuchstaben.
+Dann schreibe ich das Wort am Wortanfang mit einem Großbuchstaben. [[ssf 18]] [[gwb 203]]
 
-### Was Nomen sind [[gsg 8–9, 20]]
-Wörter, die mit einem großen Anfangsbuchstaben geschrieben werden, sind Nomen.
+### Was Nomen sind
+Wörter, die mit einem großen Anfangsbuchstaben geschrieben werden, sind Nomen. [[gsg 8]]
 
-Mit Nomen bezeichnet man Lebewesen, Pflanzen und Gegenstände. Diese Nomen nennt man **Konkreta**, weil sie etwas benennen, das sichtbar, hörbar oder anfassbar ist. Dazu gehören auch Eigennamen, Sammelnamen und Stoffnamen (*Max, Mannheim, Rhein; Insekten, Möbel, Obst; Wasser, Salz, Wolle*).
+Mit Nomen bezeichnet man Lebewesen, Pflanzen und Gegenstände. Diese Nomen nennt man **Konkreta**, weil sie etwas benennen, das sichtbar, hörbar oder anfassbar ist. Dazu gehören auch Eigennamen, Sammelnamen und Stoffnamen (*Max, Mannheim, Rhein; Insekten, Möbel, Obst; Wasser, Salz, Wolle*). [[gsg 9]]
 
-Mit Nomen bezeichnet man auch etwas Nichtgegenständliches. Diese Nomen nennt man **Abstrakta**, weil sie etwas benennen, was man fühlt, denkt oder sich nur vorstellt: *die Freude, das Glück, die Klugheit, die Kunst, die Wut, der Traum, die Musik, die Jugend*.
+Mit Nomen bezeichnet man auch etwas Nichtgegenständliches. Diese Nomen nennt man **Abstrakta**, weil sie etwas benennen, was man fühlt, denkt oder sich nur vorstellt: *die Freude, das Glück, die Klugheit, die Kunst, die Wut, der Traum, die Musik, die Jugend*. [[gsg 9]]
 
-Der **Artikel** begleitet das Nomen. Man unterscheidet zwischen dem bestimmten (*der, die, das*) und unbestimmten Artikel (*ein, eine, ein*).
+Der **Artikel** begleitet das Nomen. Man unterscheidet zwischen dem bestimmten (*der, die, das*) und unbestimmten Artikel (*ein, eine, ein*). [[gsg 20]]
 
-### Beweise für ein Nomen [[ssf 20–22, 63]]
-Nomen werden großgeschrieben. Für ein Nomen gibt es Beweise:
+### Beweise für ein Nomen
+Nomen werden großgeschrieben. Für ein Nomen gibt es Beweise: [[ssf 20]]
 - Kann ich anfassen
 - Kann ich sehen oder zählen
 - Kann ich fühlen oder empfinden
 - Kann ich mir vorstellen
 
-Merkmale: Ist ein Eigenname – Kann mit Artikel stehen – Kann in der Einzahl und Mehrzahl stehen – Enthält den Wortbaustein -keit, -heit oder -ung.
+Merkmale: Ist ein Eigenname – Kann mit Artikel stehen – Kann in der Einzahl und Mehrzahl stehen – Enthält den Wortbaustein -keit, -heit oder -ung. [[ssf 21]]
 
 Diese Fragen stelle ich mir:
-- Kann ich mit dem Wort einen Menschen, ein Tier, eine Pflanze, einen Gegenstand oder ein Gefühl bezeichnen?
+- Kann ich mit dem Wort einen Menschen, ein Tier, eine Pflanze, einen Gegenstand oder ein Gefühl bezeichnen? [[ssf 22]]
 - Ist das Wort ein Nomen?
-- Kann ich mit dem Wort die Mehrzahl bilden?
+- Kann ich mit dem Wort die Mehrzahl bilden? [[ssf 22]]
 - Ist das Wort ein Eigenname?
 - Gibt es für das Wort einen Artikel?
-- Hat das Wort einen Wortbaustein: heit, keit, ung?
+- Hat das Wort einen Wortbaustein: heit, keit, ung? [[ssf 22]]
 - Steht das Wort am Satzanfang?
-- Steht das Wort nach einem Punkt oder Doppelpunkt?
+- Steht das Wort nach einem Punkt oder Doppelpunkt? [[ssf 22]]
 
-Wörter mit dem Wortbaustein **ung** sind Nomen. Ich schreibe sie groß.
+Wörter mit dem Wortbaustein **ung** sind Nomen. Ich schreibe sie groß. [[ssf 63]]
 
 Übungen dazu: [[mat ssf:1]]
 

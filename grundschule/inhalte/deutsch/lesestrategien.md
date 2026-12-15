@@ -9,18 +9,18 @@ buch: lsb 5–7, 11–12, 44–46
 schlagworte: Lesestrategien, Leseverstehen, markieren, Schlüsselwörter, Überschriften, Vorwissen, Fragen an den Text, überfliegen, Lesedetektive
 ---
 ## Sachinfo
-### Lesestrategien – mentale Werkzeuge [[lsb 5, 11–12]]
-Damit kognitive Ressourcen für das Textverstehen zur Verfügung stehen, müssen Kinder **flüssig lesen** können und komplexere Lesestrategien erlernen. Lesestrategien sind „**mentale Werkzeuge**“, mit denen Verstehensleistungen vor, während und nach dem Lesen unterstützt werden. Damit sie bewusst eingesetzt werden können, müssen sie **systematisch erarbeitet und angewendet** werden; auch der Nutzen der Strategien sollte reflektiert werden.
-- **Vor dem Lesen:** z. B. das **Vorwissen aktivieren**. Über Bilder oder die Überschrift werden erste Vermutungen über den Textinhalt geäußert.
-- **Während des Lesens:** z. B. **Schlüsselbegriffe** markieren oder aufschreiben, Wörter und Textstellen klären, **Überschriften für Abschnitte** schreiben.
-- **Nach dem Lesen:** den Textinhalt z. B. **zusammenfassen**, reflektieren und bewerten.
+### Lesestrategien – mentale Werkzeuge
+Damit kognitive Ressourcen für das Textverstehen zur Verfügung stehen, müssen Kinder **flüssig lesen** können und komplexere Lesestrategien erlernen. Lesestrategien sind „**mentale Werkzeuge**“, mit denen Verstehensleistungen vor, während und nach dem Lesen unterstützt werden. Damit sie bewusst eingesetzt werden können, müssen sie **systematisch erarbeitet und angewendet** werden; auch der Nutzen der Strategien sollte reflektiert werden. [[lsb 11]]
+- **Vor dem Lesen:** z. B. das **Vorwissen aktivieren**. Über Bilder oder die Überschrift werden erste Vermutungen über den Textinhalt geäußert. [[lsb 11]]
+- **Während des Lesens:** z. B. **Schlüsselbegriffe** markieren oder aufschreiben, Wörter und Textstellen klären, **Überschriften für Abschnitte** schreiben. [[lsb 11]]
+- **Nach dem Lesen:** den Textinhalt z. B. **zusammenfassen**, reflektieren und bewerten. [[lsb 11]]
 
-Zur Einführung kann der **Lesepilot** eingesetzt werden – ein Papierfächer, auf dem die wichtigsten Strategien stehen. Zu Beginn demonstriert die Lehrkraft durch **lautes Denken**, wie ein Text mit den Strategien erschlossen wird. Die Strategien müssen später immer wieder eingesetzt werden (Lesekonferenzen, Teamlesen, reziprokes Lesen, dialogisches Vorlesen) – nur durch wiederkehrendes Üben entwickeln Kinder ein sicheres Textverständnis.
+Zur Einführung kann der **Lesepilot** eingesetzt werden – ein Papierfächer, auf dem die wichtigsten Strategien stehen. Zu Beginn demonstriert die Lehrkraft durch **lautes Denken**, wie ein Text mit den Strategien erschlossen wird. Die Strategien müssen später immer wieder eingesetzt werden (Lesekonferenzen, Teamlesen, reziprokes Lesen, dialogisches Vorlesen) – nur durch wiederkehrendes Üben entwickeln Kinder ein sicheres Textverständnis. [[lsb 12]]
 
-Hintergrund: Im Mehrebenenmodell der Lesekompetenz (Rosebrock/Nix) gehören das Rekodieren und Dekodieren von Wörtern zu den **hierarchieniedrigen** Prozessen (Leseflüssigkeit), Leseverständnis, Kohärenz und Inferenz zu den **hierarchiehohen**. Diese setzen voraus, dass die hierarchieniedrigen Prozesse automatisiert ablaufen. Wer flüssig liest, profitiert von Lesestrategien; sonst zuerst [Leseflüssigkeit](#/thema/deutsch/vorlesen) fördern.
+Hintergrund: Im Mehrebenenmodell der Lesekompetenz (Rosebrock/Nix) gehören das Rekodieren und Dekodieren von Wörtern zu den **hierarchieniedrigen** Prozessen (Leseflüssigkeit), Leseverständnis, Kohärenz und Inferenz zu den **hierarchiehohen**. Diese setzen voraus, dass die hierarchieniedrigen Prozesse automatisiert ablaufen. Wer flüssig liest, profitiert von Lesestrategien; sonst zuerst [Leseflüssigkeit](#/thema/deutsch/vorlesen) fördern. [[lsb 5]]
 
-### Wortschatz und Textverstehen [[lsb 6–7]]
-Sind einer Leserin oder einem Leser zu viele Wörter unbekannt, kann ein Text nicht oder nur eingeschränkt verstanden werden. Wichtige **Schlüsselwörter** sollten vorher gemeinsam erarbeitet und in unterschiedlichen Kontexten immer wieder verwendet werden; Glossare helfen. Mehr als höchstens fünf Wörter sollten schriftlich nicht erklärt werden.
+### Wortschatz und Textverstehen [[lsb 7]]
+Sind einer Leserin oder einem Leser zu viele Wörter unbekannt, kann ein Text nicht oder nur eingeschränkt verstanden werden. Wichtige **Schlüsselwörter** sollten vorher gemeinsam erarbeitet und in unterschiedlichen Kontexten immer wieder verwendet werden; Glossare helfen. Mehr als höchstens fünf Wörter sollten schriftlich nicht erklärt werden. [[lsb 6]]
 
 ### Lesetechniken (Klasse 3/4)
 **Überfliegendes** Lesen (Worum geht es? Schnell nach Stichwörtern suchen), **selektives** Lesen (gezielt Information suchen), **genaues** Lesen, **Zeilen- und Abschnittslesen**, **Markieren** mit Farben, **Randnotizen**. In Klasse 3/4 kommen **Schlüsselwörter und Stichwortzettel** dazu. [[ohne Beleg]]

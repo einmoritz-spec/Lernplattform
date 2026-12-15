@@ -21,10 +21,10 @@ Zum Verständnis dieser Konventionen ist einerseits die Einsicht in die Zerlegba
 ### Bündeln und Entbündeln [[pkabk 9]]
 Im Unterricht ist es wichtig, genügend Gelegenheiten zu bieten, um am konkreten Anschauungsmaterial das Bündelungsprinzip (bündeln und entbündeln) handelnd zu erarbeiten. Dies kann z. B. durch Ordnung einer unübersichtlichen Menge passieren, im Hunderterraum beispielsweise durch das Eintauschen von zehn Einerwürfeln in eine Zehnerstange oder von zehn Plättchen in einen Zehnerstreifen. Solches Handeln allein reicht jedoch nicht aus. Wichtig ist, dass darüber gemeinsam nachgedacht und gesprochen wird.
 
-### Zahlwörter: die Sprechweise [[pkarsv 30, 32]] [[pkabk 9]]
-Im Gegensatz zur Notation von Zahlen, die regelgeleitet unter Benutzung des Stellenwertsystems und der arabischen Ziffern erfolgt, ist die Zahlwortbildung im deutschen Sprachraum von Unregelmäßigkeiten betroffen. Bezogen auf zweistellige Zahlwörter ist das deutsche Zahlwortsystem beispielsweise durch Inkonsistenzen zwischen dem gesprochenen Zahlwort und der Abfolge der Ziffern in der geschriebenen Zahl (twenty-three – drei-und-zwanzig) gekennzeichnet. Lernhürden: elf statt zehn-eins oder eins-zehn; vier-und-dreißig und nicht dreißig-und-vier; siebzig statt siebenzig; drei-ßig statt drei-zig.
+### Zahlwörter: die Sprechweise [[pkarsv 30]]
+Im Gegensatz zur Notation von Zahlen, die regelgeleitet unter Benutzung des Stellenwertsystems und der arabischen Ziffern erfolgt, ist die Zahlwortbildung im deutschen Sprachraum von Unregelmäßigkeiten betroffen. Bezogen auf zweistellige Zahlwörter ist das deutsche Zahlwortsystem beispielsweise durch Inkonsistenzen zwischen dem gesprochenen Zahlwort und der Abfolge der Ziffern in der geschriebenen Zahl (twenty-three – drei-und-zwanzig) gekennzeichnet. Lernhürden: elf statt zehn-eins oder eins-zehn; vier-und-dreißig und nicht dreißig-und-vier; siebzig statt siebenzig; drei-ßig statt drei-zig. [[pkarsv 32]]
 
-In dem Zusammenhang ist es auch bedeutsam, über die ‚unregelmäßige‘ Zahlwortbildung im Deutschen zu sprechen und die korrekten Sprechweisen materialgestützt zu veranschaulichen: 54 sind 5 Zehner und 4 Einer, also 50 + 4, und 45 sind 4 Zehner und 5 Einer, also 40 + 5.
+In dem Zusammenhang ist es auch bedeutsam, über die ‚unregelmäßige‘ Zahlwortbildung im Deutschen zu sprechen und die korrekten Sprechweisen materialgestützt zu veranschaulichen: 54 sind 5 Zehner und 4 Einer, also 50 + 4, und 45 sind 4 Zehner und 5 Einer, also 40 + 5. [[pkabk 9]]
 
 ### Darstellungen vernetzen [[pkarsv 32]]
 - **Sprache:** „dreiundzwanzig“
@@ -34,10 +34,10 @@ In dem Zusammenhang ist es auch bedeutsam, über die ‚unregelmäßige‘ Zahlw
 
 Übersetzungen können auch innerhalb einer Zahlrepräsentation stattfinden (z. B. 32 = 30 + 2 = 3Z + 2E). Von ganz zentraler Bedeutung ist stets auch der Austausch über den Darstellungswechsel: Warum passt das? Was ist gleich, was ist verschieden?
 
-### Schnelles Sehen im 100er-Raum [[pkarsv 34]] [[pkabk 10]]
-Es gibt grundsätzlich drei Typen von Darstellungen: flächige Darstellungen, lineare Darstellungen und Darstellungen mathematischer Beziehungen (z. B. „Die untere Nachbarzahl in der Hundertertafel ist um 10 größer.“). Die Lernenden müssen in der Lage sein, eine am Hunderterfeld oder an der Hunderterkette strukturiert dargebotene Zahldarstellung schnell in Zehner und Einer differenziert wahrzunehmen. Dabei wird man einen Schwerpunkt auf die flächigen Darstellungen legen, da diese normalerweise im Unterschied zu den linearen Darstellungen eine klarere zusätzliche Strukturierung in 5er und 50er aufweisen.
+### Schnelles Sehen im 100er-Raum [[pkabk 10]]
+Es gibt grundsätzlich drei Typen von Darstellungen: flächige Darstellungen, lineare Darstellungen und Darstellungen mathematischer Beziehungen (z. B. „Die untere Nachbarzahl in der Hundertertafel ist um 10 größer.“). Die Lernenden müssen in der Lage sein, eine am Hunderterfeld oder an der Hunderterkette strukturiert dargebotene Zahldarstellung schnell in Zehner und Einer differenziert wahrzunehmen. Dabei wird man einen Schwerpunkt auf die flächigen Darstellungen legen, da diese normalerweise im Unterschied zu den linearen Darstellungen eine klarere zusätzliche Strukturierung in 5er und 50er aufweisen. [[pkarsv 34]]
 
-Die Hundertertafel oder später die Stellentafel ermöglichen zwar fundamentale Einsichten ins Stellenwertsystem. Zur Steigerung der Fähigkeiten im schnellen Sehen sind sie jedoch wenig geeignet, weil sie keine anschauliche Bezugsbasis bieten. Im 100er-Raum kann als Abstraktion der Hunderterkette dann der Rechenstrich bzw. der Zahlenstrahl zum Einsatz kommen.
+Die Hundertertafel oder später die Stellentafel ermöglichen zwar fundamentale Einsichten ins Stellenwertsystem. Zur Steigerung der Fähigkeiten im schnellen Sehen sind sie jedoch wenig geeignet, weil sie keine anschauliche Bezugsbasis bieten. Im 100er-Raum kann als Abstraktion der Hunderterkette dann der Rechenstrich bzw. der Zahlenstrahl zum Einsatz kommen. [[pkarsv 34]]
 
 ### Orientierung im Zahlraum [[pka100o 1–2]]
 Die kardinale und ordinale Zahlvorstellung sowie ein gefestigtes Stellenwertverständnis stellen hier eine wichtige Verständnisgrundlage dar, um die Beziehungen und Strukturen auch auf höhere Zahlräume übertragen zu können. Um korrekt vorwärts- und rückwärtszählen und die jeweils nächsten Einer und Zehner bestimmen zu können, muss die allgemeine Abfolge der Zahlen bekannt und die Einsicht in das Stellenwertsystem vorhanden sein. [[mat pka100s:1]]
@@ -56,12 +56,12 @@ Das Kind ist in der Lage, …
 > Eine Zahl kann man auf viele Arten zeigen: 47 = 4 Zehner und 7 Einer = 40 + 7 = 3 Zehner und 17 Einer.
 
 ## Typische Fehler
-### Aus PIKAS [[pkarsv 3]] [[pka100o 3–4]]
-- Toni gibt 19 als Ergebnis der Aufgabe 12 + 34 an: Er hat 12 + 3 + 4 statt 12 + 34 gerechnet, also nicht berücksichtigt, dass die 3 an der Zehnerstelle steht.
-- Die Zahlen werden in die einzelnen Ziffern zerlegt – die Bedeutung/Wertigkeit der Ziffern einer Zahl hinsichtlich der verschiedenen Stellenwerte ist noch unklar.
-- Die Anzahl der Elemente eines Stellenwerts wird nicht an der korrekten Stelle in der Stellenwerttafel eingetragen, wenn die Reihenfolge im Zahlbild nicht konventionell dargestellt ist.
-- An der Hunderterkette werden Abschnitte abgezählt und falsch zugeordnet – der Aufbau der Hunderterkette ist unklar.
-- Zahlen am leeren Zahlenstrahl werden immer im identischen Abstand eingetragen.
+### Aus PIKAS
+- Toni gibt 19 als Ergebnis der Aufgabe 12 + 34 an: Er hat 12 + 3 + 4 statt 12 + 34 gerechnet, also nicht berücksichtigt, dass die 3 an der Zehnerstelle steht. [[pkarsv 3]]
+- Die Zahlen werden in die einzelnen Ziffern zerlegt – die Bedeutung/Wertigkeit der Ziffern einer Zahl hinsichtlich der verschiedenen Stellenwerte ist noch unklar. [[pka100o 3]]
+- Die Anzahl der Elemente eines Stellenwerts wird nicht an der korrekten Stelle in der Stellenwerttafel eingetragen, wenn die Reihenfolge im Zahlbild nicht konventionell dargestellt ist. [[pka100o 3]]
+- An der Hunderterkette werden Abschnitte abgezählt und falsch zugeordnet – der Aufbau der Hunderterkette ist unklar. [[pka100o 4]]
+- Zahlen am leeren Zahlenstrahl werden immer im identischen Abstand eingetragen. [[pka100o 4]]
 
 ### Weitere
 - Zahlendreher: 74 statt 47. [[ohne Beleg]]
@@ -89,15 +89,15 @@ In der **Hundertertafel** ist jede Zahl unter einer anderen genau **10 größer*
 - ★★★ Wie viele Zahlen bis 100 enthalten mindestens einmal die Ziffer 7? => 19
 
 ## Unterrichtsideen
-### Aus PIKAS [[pkarsv 31, 33, 35]] [[pkaw100sw 1]] [[pkaw100zd 1]] [[pkaw100zv 1]]
-- **Auf einen Blick:** Ausgehend von einer unstrukturiert dargestellten Anzahl an Holzwürfeln können die Lernenden eine vorteilhafte Anordnung für die Anzahlerfassung entdecken: „Kannst du schnell sehen, wie viele Holzwürfel es sind?“
-- **Bündeln:** Zunächst verschiedene unstrukturierte Materialien (Streichhölzer, Bauklötze usw.) nutzen, um die Notwendigkeit der Zehnerbündelung zu verdeutlichen; Alltagsmaterialien bündeln (z. B. Kapla-Steine).
-- **Stellenwerttafel:** Zahlen in der Stellenwerttafel darstellen (mit Plättchen oder mit Zahlsymbolen für die Anzahl der Bündel des jeweiligen Stellenwertes: 5 Z = 5 Zehnerbündel).
-- **Zahlwörter:** Bildung der Zahlwörter verdeutlichen (inverse Zahlbildung thematisieren, Bestandteile des Zahlwortes hervorheben) und die Sprech- und Schreibweise materialgestützt klären; Unterschiede von Schreib- und Sprechweise anhand von Stellenwertkarten thematisieren und farblich markieren.
-- **Partnerarbeit:** Ein Kind legt eine Zahl mit Zehnersystemmaterial, das andere Kind nennt das Zahlwort (und umgekehrt): „Welche Zahl entsteht, wenn du 1, 2, 3, … Zehner/Einer hinzufügst oder wegnimmst?“
-- **Stellenwerte-Quartett:** Zusammenhang einer Zahl als Zahlsymbol, in der Stellenwerttafel, als additive Zerlegung sowie als bildliche Darstellung des Zehnersystemmaterials; eigene Quartettkarten erstellen.
-- **Schnelles Sehen am Hunderterfeld:** Anzahlen werden dargeboten und nach wenigen Sekunden wieder ausgeblendet. Impulsfragen: „Wie hast du das so schnell gesehen?“ „Wer hat etwas anderes gesehen?“ „Wie viele Punkte waren es höchstens? Mindestens?“
-- Zahlen in der 100er-Reihe finden, Lücken füllen; Vorgänger und Nachfolger (Nachbarzehner) bestimmen; Zahlen an linearen Materialien zeigen und einordnen.
+### Aus PIKAS [[pkaw100sw 1]]
+- **Auf einen Blick:** Ausgehend von einer unstrukturiert dargestellten Anzahl an Holzwürfeln können die Lernenden eine vorteilhafte Anordnung für die Anzahlerfassung entdecken: „Kannst du schnell sehen, wie viele Holzwürfel es sind?“ [[pkarsv 31]]
+- **Bündeln:** Zunächst verschiedene unstrukturierte Materialien (Streichhölzer, Bauklötze usw.) nutzen, um die Notwendigkeit der Zehnerbündelung zu verdeutlichen; Alltagsmaterialien bündeln (z. B. Kapla-Steine). [[pkarsv 31]]
+- **Stellenwerttafel:** Zahlen in der Stellenwerttafel darstellen (mit Plättchen oder mit Zahlsymbolen für die Anzahl der Bündel des jeweiligen Stellenwertes: 5 Z = 5 Zehnerbündel). [[pkarsv 31]]
+- **Zahlwörter:** Bildung der Zahlwörter verdeutlichen (inverse Zahlbildung thematisieren, Bestandteile des Zahlwortes hervorheben) und die Sprech- und Schreibweise materialgestützt klären; Unterschiede von Schreib- und Sprechweise anhand von Stellenwertkarten thematisieren und farblich markieren. [[pkarsv 31]] [[pkaw100zd 1]]
+- **Partnerarbeit:** Ein Kind legt eine Zahl mit Zehnersystemmaterial, das andere Kind nennt das Zahlwort (und umgekehrt): „Welche Zahl entsteht, wenn du 1, 2, 3, … Zehner/Einer hinzufügst oder wegnimmst?“ [[pkarsv 33, 35]]
+- **Stellenwerte-Quartett:** Zusammenhang einer Zahl als Zahlsymbol, in der Stellenwerttafel, als additive Zerlegung sowie als bildliche Darstellung des Zehnersystemmaterials; eigene Quartettkarten erstellen. [[pkarsv 33]]
+- **Schnelles Sehen am Hunderterfeld:** Anzahlen werden dargeboten und nach wenigen Sekunden wieder ausgeblendet. Impulsfragen: „Wie hast du das so schnell gesehen?“ „Wer hat etwas anderes gesehen?“ „Wie viele Punkte waren es höchstens? Mindestens?“ [[pkarsv 35]]
+- Zahlen in der 100er-Reihe finden, Lücken füllen; Vorgänger und Nachfolger (Nachbarzehner) bestimmen; Zahlen an linearen Materialien zeigen und einordnen. [[pkaw100zv 1]]
 - **Standortbestimmung „Orientierung im Zahlraum bis 100“:** Zahlbild, Stellenwerttafel und Zahlsymbol vernetzen, Zahlen in Stellenwerte zerlegen, Zahlen an Hunderterkette, Rechenstrich und Zahlenstrahl eintragen, Nachbareiner und Nachbarzehner bestimmen. [[mat pka100s:1]]
 
 ### Weitere Ideen
