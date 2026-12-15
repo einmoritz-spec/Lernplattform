@@ -430,7 +430,10 @@ function taste(e) {
   if (!wurzel) return;
   const imFeld = e.target.closest?.("input, textarea, select, [contenteditable]");
   const strg = e.ctrlKey || e.metaKey, k = e.key.toLowerCase();
-  if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if (imFeld) return e.target.blur(); if (sel.length) return waehle([]); return schliessen(); }
+  if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation();
+    if ($(".ds-ablage", wurzel)) return ablageZu(); if ($(".ds-vs-bg", wurzel)) return vorschauZu(); if ($(".ds-spaltenwahl")) return $(".ds-spaltenwahl").remove();
+    if (imFeld) return e.target.blur(); if (sel.length) return waehle([]); return schliessen(); }
+  if ($(".ds-vs-bg, .ds-ablage", wurzel)) return;
   if (imFeld) return;
   let ok = true;
   if (strg && k === "z" && !e.shiftKey) zurueck();
@@ -476,8 +479,8 @@ function oeffnen(fmt) {
     if (a === "zurueck") schliessen();
     else if (a === "undo") zurueck();
     else if (a === "redo") vor();
-    else if (a === "vorschau") vorschau?.();
-    else if (a === "speichern") speichern?.();
+    else if (a === "vorschau") vorschau();
+    else if (a === "speichern") speichern();
   });
   $(".ds-name", wurzel).addEventListener("input", e => { if (!e.target.dataset.alt) { merken(); e.target.dataset.alt = "1"; knoepfe(); } F.name = e.target.value; });
   $(".ds-name", wurzel).addEventListener("blur", e => delete e.target.dataset.alt);
@@ -500,13 +503,88 @@ function schliessen(ohneFrage) {
   groesseRO?.disconnect(); window.removeEventListener("keydown", taste, true);
   wurzel.remove(); wurzel = null; F = null;
 }
-/* werden in den nächsten Schritten belegt (Vorschau, Speichern) */
-let vorschau = null, speichern = null;
+/* ---------- Vorschau: der Baustein so, wie er auf dem Blatt steht ---------- */
+const BREITEN = [["1", "Ganz"], ["0.75", "¾"], ["0.5", "½"], ["0.333", "⅓"], ["0.25", "¼"]];
+let vs = { fr: "1", loes: false, lh: false }, vsMass = null;
+function blattS() { const d = window.ABSpeicher?.aktuell?.(); return { schrift: "grundschrift", groesse: 15, lin: "2", ...(d?.s || {}) }; }
+function vorschauZeichnen() {
+  const box = $(".ds-vs-blatt", wurzel); if (!box) return;
+  const s0 = blattS(), sDoc = { ...s0, ...(vs.lh ? { lh: { boegen: true, farbe: true, anw: true }, lhAb: "1" } : { lh: null }) };
+  const cw = AB.masse(s0).W - 2 * (s0.rand ?? 14), fr = +vs.fr, w = fr === 1 ? cw : (cw + 4) * fr - 4;
+  const b = { id: "ds-vorschau", ...AB.formatBaustein(AB.formatNormal(F)), bf: fr };
+  const doc = { s: sDoc, bs: [b] }, c = AB.ctxBaustein(AB.ctxBasis(doc, vs.loes), b, w);
+  let r = null; try { r = AB.rendere(b, c, 1); } catch (e) { console.warn(e); }
+  const fz = AB.formatZeichnen(AB.formatNormal(F), b.items, { ...c, w }, {});
+  vsMass = { w, sp: fz.sp, s: fz.s };
+  const zv = Math.min(4, (box.clientWidth - 48) / cw), h = Math.max(20, r?.h || 20);
+  box.innerHTML = `<div class="ds-vs-seite" style="width:${cw * zv}px"><div class="ds-vs-spalte" style="width:${w * zv}px"></div><svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 ${cw + 2} ${h + 2}" style="width:${(cw + 2) * zv}px;height:${(h + 2) * zv}px" fill="#16202b" stroke="none">${r?.svg || ""}</svg></div>`;
+}
+function vorschau() {
+  if ($(".ds-vs-bg", wurzel)) return vorschauZu();
+  wurzel.insertAdjacentHTML("beforeend", `<div class="ds-vs-bg"><div class="ds-vs" role="dialog" aria-label="Vorschau">
+    <div class="ds-vs-kopf"><h3>Vorschau</h3><div class="ds-seg" data-vs="breite">${BREITEN.map(([v, n]) => `<button data-v="${v}" class="${vs.fr === v ? "an" : ""}" data-tip="${v === "1" ? "Ganze Breite" : n + " Breite"}">${n}</button>`).join("")}</div>
+      <label class="ds-schalter"><input type="checkbox" data-vs="loes"${vs.loes ? " checked" : ""}><span></span>Lösung</label>
+      <label class="ds-schalter"><input type="checkbox" data-vs="lh"${vs.lh ? " checked" : ""}><span></span>Lesehilfe</label>
+      <button class="ab-ik" data-vs="zu" data-tip="Schließen (Esc)">${svgP("M6 6l12 12M18 6L6 18")}</button></div>
+    <div class="ds-vs-blatt"></div></div></div>`);
+  const bg = $(".ds-vs-bg", wurzel);
+  bg.addEventListener("click", e => {
+    if (e.target === bg || e.target.closest('[data-vs="zu"]')) return vorschauZu();
+    const b = e.target.closest('[data-vs="breite"] button'); if (b) { vs.fr = b.dataset.v; $$('[data-vs="breite"] button', bg).forEach(x => x.classList.toggle("an", x === b)); vorschauZeichnen(); }
+  });
+  bg.addEventListener("change", e => { const k = e.target.dataset.vs; if (k) { vs[k] = e.target.checked; vorschauZeichnen(); } });
+  vorschauZeichnen();
+}
+const vorschauZu = () => $(".ds-vs-bg", wurzel)?.remove();
+
+/* ---------- Speichern: Name, Fach, Bereich, Klasse ---------- */
+function bereichOptionen(fach, wert) {
+  const ber = window.ABEditor?.bereicheVon?.(fach) || [];
+  const w = ber.includes(wert) ? wert : "";
+  return [...ber.map(b => [b, b]), ["", "Eigene Formate"]].map(([v, n]) => `<option value="${esc(v)}"${v === w ? " selected" : ""}>${esc(n)}</option>`).join("");
+}
+function speichern() {
+  if ($(".ds-ablage", wurzel)) return ablageZu();
+  const faecher = (AB.KAT || []).filter(([k]) => k !== "portal");
+  const kn = $('[data-ds="speichern"]', wurzel), r = kn.getBoundingClientRect();
+  wurzel.insertAdjacentHTML("beforeend", `<div class="ds-ablage" role="dialog" aria-label="Speichern" style="top:${r.bottom + 8}px;right:${innerWidth - r.right}px">
+    <label class="ds-feld"><span class="ds-lab">Name</span><input type="text" data-ab="name" value="${esc(F.name)}" placeholder="Name des Formats"></label>
+    <label class="ds-feld"><span class="ds-lab">Fach</span><select data-ab="fach">${faecher.map(([k, n]) => `<option value="${k}"${F.fach === k ? " selected" : ""}>${esc(n)}</option>`).join("")}</select></label>
+    <label class="ds-feld"><span class="ds-lab">Bereich</span><select data-ab="bereich">${bereichOptionen(F.fach, F.bereich)}</select></label>
+    <div class="ds-feld"><span class="ds-lab">Klasse</span>${seg("kl", [["", "–"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]], F.kl).replace('data-e="kl"', 'data-ab="kl"')}</div>
+    <button class="knopf primaer" data-ab="ok">Speichern</button></div>`);
+  const dlg = $(".ds-ablage", wurzel), name = $('[data-ab="name"]', dlg), ok = $('[data-ab="ok"]', dlg);
+  let kl = F.kl;
+  const pruefe = () => { ok.disabled = !name.value.trim(); };
+  name.addEventListener("input", pruefe); pruefe();
+  name.addEventListener("keydown", e => { if (e.key === "Enter" && !ok.disabled) ok.click(); });
+  $('[data-ab="fach"]', dlg).addEventListener("change", e => { $('[data-ab="bereich"]', dlg).innerHTML = bereichOptionen(e.target.value, ""); });
+  dlg.addEventListener("click", async e => {
+    const k = e.target.closest('[data-ab="kl"] button'); if (k) { kl = k.dataset.v; $$('[data-ab="kl"] button', dlg).forEach(x => x.classList.toggle("an", x === k)); return; }
+    if (e.target.closest('[data-ab="ok"]') && !ok.disabled) {
+      F.name = name.value.trim(); F.fach = $('[data-ab="fach"]', dlg).value; F.bereich = $('[data-ab="bereich"]', dlg).value; F.kl = kl;
+      const alt = AB.formatHolen?.(F.id); F.v = (+alt?.v || 0) + 1;
+      await ABSpeicher.eigenesSpeichern({ art: "format", ...JSON.parse(JSON.stringify(F)) });
+      dirty = false; ablageZu(); $(".ds-name", wurzel).value = F.name;
+      window.ABEditor?.bibNeu?.();
+      meldung("Gespeichert");
+    }
+  });
+  setTimeout(() => (name.value ? $('[data-ab="ok"]', dlg) : name).focus());
+  const aussen = ev => { if (!dlg.isConnected) return document.removeEventListener("pointerdown", aussen, true); if (!dlg.contains(ev.target) && !ev.target.closest('[data-ds="speichern"]')) ablageZu(); };
+  setTimeout(() => document.addEventListener("pointerdown", aussen, true));
+}
+const ablageZu = () => $(".ds-ablage", wurzel)?.remove();
+function meldung(t) {
+  const m = document.createElement("div"); m.className = "ds-meldung"; m.textContent = t; wurzel.appendChild(m);
+  setTimeout(() => m.classList.add("weg"), 1400); setTimeout(() => m.remove(), 1900);
+}
 
 return {
   oeffnen, schliessen,
   zustand: () => F && JSON.parse(JSON.stringify(F)),
   zoom: () => Z,
   auswahl: () => [...sel],
+  vorschauMass: () => vsMass,
 };
 })();
