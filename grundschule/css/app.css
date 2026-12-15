@@ -415,6 +415,29 @@ a.pr-ver{color:var(--akzent);font-weight:700;text-decoration:none}a.pr-ver:hover
 .info-box table{border-collapse:collapse;width:100%}
 .info-box td{padding:3px 8px 3px 0;vertical-align:top}
 .info-box ul{padding-left:18px;margin:0}
+/* Offline */
+.off-box{width:520px;max-width:calc(100vw - 24px)}
+.off-zeile{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:6px 16px;padding:14px 0;border-top:1px solid var(--linie)}
+.off-zeile:first-of-type{border-top:0}
+.off-text b{display:block;font-size:15.5px}
+.off-text small{color:var(--grau);font-size:13px}
+.off-stand{color:var(--grau);font-size:13px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.off-ok{display:inline-flex;align-items:center;gap:4px;color:var(--sachunterricht)}
+.off-ok svg{width:16px;height:16px;stroke-width:2.4}
+.off-auto{font-size:12px;font-weight:700;color:var(--hell);width:40px;text-align:center}
+.off-schalter{position:relative;width:40px;height:23px;flex:none;cursor:pointer}
+.off-schalter input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.off-schalter i{position:absolute;inset:0;border-radius:99px;background:#d9d5cc;transition:background .15s}
+.off-schalter i::after{content:"";position:absolute;top:3px;left:3px;width:17px;height:17px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:transform .15s}
+.off-schalter input:checked+i{background:var(--akzent)}
+.off-schalter input:checked+i::after{transform:translateX(17px)}
+.off-schalter input:focus-visible+i{outline:2px solid var(--akzent);outline-offset:2px}
+.off-balken{grid-column:1/-1;height:4px;border-radius:2px;background:var(--flaeche);overflow:hidden}
+.off-balken i{display:block;height:100%;background:var(--akzent);transition:width .3s}
+.off-fuss{margin:8px 0 0;padding-top:12px;border-top:1px solid var(--linie);color:var(--hell);font-size:12.5px}
+.off-leer{color:var(--grau)}
+.off-punkt{width:7px;height:7px;border-radius:50%;background:var(--akzent);margin-left:auto;animation:off-puls 1.2s ease-in-out infinite}
+@keyframes off-puls{50%{opacity:.3}}
 #lupe{align-items:center;padding:0;cursor:zoom-out}
 #lupe figure{margin:0;background:#fff;border-radius:16px;padding:22px;max-width:86vw;max-height:88vh;display:flex;flex-direction:column;align-items:center}
 #lupe img{max-width:80vw;max-height:74vh;min-width:480px;object-fit:contain}

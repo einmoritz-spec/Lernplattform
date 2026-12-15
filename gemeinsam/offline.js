@@ -1,0 +1,161 @@
+// Offline-Speicher der Lernplattform.
+// „Grundlagen“ (Mathe, Grundschule mit Arbeitsblatt-Editor und Inhalten) wird automatisch gespeichert,
+// „Bilder“ und „Bücher“ der Grundschule nur auf Wunsch. Englisch hat seinen eigenen Vorrat (sw.js).
+// Die Dateiliste kommt aus dem GitHub-Repo (immer aktuell); geladen wird nur, was sich geändert hat.
+// Einbinden: <script src="../gemeinsam/offline.js" defer></script>
+(() => {
+  if (!('caches' in window) || !/^https?:$/.test(location.protocol)) return;
+  const BASIS = new URL('../', document.currentScript.src);
+  const REPO = (() => {
+    const m = location.hostname.match(/^([^.]+)\.github\.io$/);
+    const repo = BASIS.pathname.split('/').filter(Boolean)[0];
+    return m && repo ? `${m[1]}/${repo}` : 'einmoritz-spec/Lernplattform';
+  })();
+  const BAUM_URL = `https://api.github.com/repos/${REPO}/git/trees/main?recursive=1`;
+  const META = 'lp-off-meta';
+  const PAUSE = 15 * 60 * 1000; // so oft wird höchstens beim Repo nachgefragt
+
+  // große Bildordner nur auf Wunsch; Startbilder und kleine Ordner (Geld, Mathe, Textaufgaben …) gehören zu den Grundlagen
+  const GROSSE_BILDER = /^grundschule\/bilder\/(material|zeitschriften|sachunterricht|schulgarten|praxis)\//;
+  const PAKETE = [
+    { id: 'kern', name: 'Grundlagen', info: 'App, Arbeitsblatt-Editor, Inhalte, Mathe', auto: true, passt: (p) => {
+      if (['index.html', 'manifest.webmanifest', 'icon.svg'].includes(p)) return true;
+      if (p.startsWith('gemeinsam/')) return !p.endsWith('.md');
+      if (p.startsWith('mathe/')) return !/\/(tests|docs)\//.test(p) && !/\.md$|package\.json$/.test(p);
+      if (p.startsWith('grundschule/bilder/')) return !GROSSE_BILDER.test(p);
+      if (p.startsWith('grundschule/')) return p === 'grundschule/index.html' || /^grundschule\/(css|js|fonts|daten)\//.test(p);
+      return false;
+    } },
+    { id: 'bilder', name: 'Bilder', info: 'Fotos, Material und Heftbilder der Grundschule', passt: (p) => GROSSE_BILDER.test(p) },
+    { id: 'buecher', name: 'Bücher', info: 'Fachbücher als PDF', passt: (p) => p.startsWith('grundschule/literatur/') && p.endsWith('.pdf') },
+  ];
+  const cacheName = (id) => 'lp-off-' + id;
+  const url = (p) => new URL(p, BASIS).href;
+
+  /* Zustand je Paket: { an, shas: {pfad: sha}, anzahl, bytes } – liegt im Cache-Speicher, nicht im localStorage */
+  const metaKey = (id) => url('__offline/' + id + '.json');
+  async function leseMeta(id) {
+    const r = await (await caches.open(META)).match(metaKey(id));
+    const m = r ? await r.json() : {};
+    return { an: !!PAKETE.find((x) => x.id === id).auto, shas: {}, anzahl: 0, bytes: 0, ...m };
+  }
+  async function schreibeMeta(id, m) {
+    await (await caches.open(META)).put(metaKey(id), new Response(JSON.stringify(m), { headers: { 'Content-Type': 'application/json' } }));
+  }
+
+  /* Git-Prüfsumme der geladenen Datei: stimmt sie nicht (GitHub Pages noch nicht neu gebaut), wird beim nächsten Mal erneut geladen */
+  async function gitSha(buf) {
+    const kopf = new TextEncoder().encode(`blob ${buf.byteLength}\0`);
+    const alles = new Uint8Array(kopf.length + buf.byteLength);
+    alles.set(kopf); alles.set(new Uint8Array(buf), kopf.length);
+    return [...new Uint8Array(await crypto.subtle.digest('SHA-1', alles))].map((b) => b.toString(16).padStart(2, '0')).join('');
+  }
+
+  let baum = null;
+  async function holeBaum(erzwingen) {
+    if (baum) return baum;
+    let zuletzt = 0;
+    try { zuletzt = +localStorage.getItem('lernplattform:offline-zeit') || 0; } catch { /* privat */ }
+    if (!erzwingen && Date.now() - zuletzt < PAUSE) return null;
+    const r = await fetch(BAUM_URL, { cache: 'no-store', headers: { Accept: 'application/vnd.github+json' } });
+    if (!r.ok) throw new Error('Repo nicht erreichbar');
+    const d = await r.json();
+    try { localStorage.setItem('lernplattform:offline-zeit', String(Date.now())); } catch { /* privat */ }
+    return baum = d.tree.filter((x) => x.type === 'blob');
+  }
+
+  /* Fortschritt für die Anzeige */
+  const lauf = {}; // id -> { fertig, gesamt }
+  const aus = new Set(); // während des Ladens ausgeschaltet
+  const hoerer = new Set();
+  const melde = () => { hoerer.forEach((f) => { try { f(); } catch { /* egal */ } }); dispatchEvent(new Event('lernplattform-offline')); };
+
+  async function abgleich(p, liste) {
+    const m = await leseMeta(p.id);
+    const dateien = liste.filter((x) => p.passt(x.path));
+    m.anzahl = dateien.length; m.bytes = dateien.reduce((s, x) => s + (x.size || 0), 0);
+    if (!m.an) { await schreibeMeta(p.id, m); return; }
+    const cache = await caches.open(cacheName(p.id));
+    const da = new Set(dateien.map((x) => x.path));
+    for (const pf of Object.keys(m.shas)) if (!da.has(pf)) { await cache.delete(url(pf)); delete m.shas[pf]; }
+    const offen = dateien.filter((x) => m.shas[x.path] !== x.sha);
+    if (!offen.length) { await schreibeMeta(p.id, m); return; }
+    lauf[p.id] = { fertig: dateien.length - offen.length, gesamt: dateien.length };
+    melde();
+    let i = 0, seitSpeichern = 0;
+    const arbeiter = async () => {
+      while (i < offen.length) {
+        if (aus.has(p.id)) return; // inzwischen ausgeschaltet
+        const x = offen[i++];
+        try {
+          const r = await fetch(url(x.path), { cache: 'no-cache' });
+          if (r.ok) {
+            const buf = await r.clone().arrayBuffer();
+            await cache.put(url(x.path), r);
+            m.shas[x.path] = await gitSha(buf);
+          }
+        } catch { /* nächstes Mal */ }
+        lauf[p.id].fertig++;
+        melde();
+        if (++seitSpeichern >= 25) { seitSpeichern = 0; await schreibeMeta(p.id, m); }
+      }
+    };
+    await Promise.all(Array.from({ length: 6 }, arbeiter));
+    if (!aus.has(p.id)) await schreibeMeta(p.id, m);
+    delete lauf[p.id];
+    melde();
+  }
+
+  let laeuft = null;
+  function abgleichen(erzwingen) {
+    if (laeuft) return laeuft;
+    const los = async () => {
+      if (!navigator.onLine) return;
+      const liste = await holeBaum(erzwingen).catch(() => null);
+      if (!liste) return;
+      // zuerst nur die Größen eintragen, damit die Anzeige sie sofort kennt
+      for (const p of PAKETE) {
+        const m = await leseMeta(p.id), d = liste.filter((x) => p.passt(x.path));
+        m.anzahl = d.length; m.bytes = d.reduce((s, x) => s + (x.size || 0), 0);
+        await schreibeMeta(p.id, m);
+      }
+      melde();
+      for (const p of PAKETE) await abgleich(p, liste).catch(() => {});
+      navigator.serviceWorker?.controller?.postMessage('englisch-vorladen-falls-leer');
+    };
+    const mitSperre = navigator.locks ? () => navigator.locks.request('lp-offline', { ifAvailable: true }, (s) => (s ? los() : null)) : los;
+    return laeuft = mitSperre().finally(() => { laeuft = null; melde(); });
+  }
+
+  let erstesMal = true;
+  async function status() {
+    if (erstesMal) { erstesMal = false; if (!(await leseMeta('kern')).anzahl) abgleichen(true); }
+    return Promise.all(PAKETE.map(async (p) => {
+      const m = await leseMeta(p.id);
+      const gespeichert = Object.keys(m.shas).length;
+      return { id: p.id, name: p.name, info: p.info, auto: !!p.auto, an: m.an, anzahl: m.anzahl, bytes: m.bytes, gespeichert,
+        lauf: lauf[p.id] || null, fertig: m.an && m.anzahl > 0 && gespeichert >= m.anzahl && !lauf[p.id] };
+    }));
+  }
+
+  async function schalte(id, an) {
+    const m = await leseMeta(id);
+    m.an = an;
+    if (an) aus.delete(id); else aus.add(id);
+    if (!an) { m.shas = {}; await caches.delete(cacheName(id)); }
+    await schreibeMeta(id, m);
+    melde();
+    if (an) {
+      try { await navigator.storage?.persist?.(); } catch { /* egal */ }
+      await laeuft;
+      abgleichen(true);
+    }
+  }
+
+  window.LernplattformOffline = { status, schalte, abgleichen, beobachte: (f) => { hoerer.add(f); return () => hoerer.delete(f); } };
+
+  // beim Start: kurz warten, damit die Seite selbst zuerst lädt
+  const start = () => setTimeout(() => abgleichen(false), 4000);
+  if (document.readyState === 'complete') start(); else addEventListener('load', start);
+  addEventListener('online', () => abgleichen(false));
+})();

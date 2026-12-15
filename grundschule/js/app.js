@@ -981,6 +981,38 @@ function infoAuf() {
 }
 
 
+/* ---------- Offline ---------- */
+const mb = b => b >= 1e9 ? (b / 1e9).toLocaleString("de-DE", { maximumFractionDigits: 1 }) + " GB" : Math.max(1, Math.round(b / 1e6)) + " MB";
+let offT = 0;
+addEventListener("lernplattform-offline", () => { if (!offT) offT = setTimeout(() => { offT = 0; if (!$("#offline").hidden) offlineZeichnen(); else offlinePunkt(); }, 250); });
+async function offlinePunkt() { const st = await window.LernplattformOffline?.status(); $("#offPunkt").hidden = !st?.some(p => p.lauf); }
+async function offlineZeichnen() {
+  const O = window.LernplattformOffline, box = $("#offlineInhalt");
+  if (!O) { box.innerHTML = `<h2>Offline</h2><p class="off-leer">In dieser Fassung nicht verfügbar.</p>`; return; }
+  const [st, sch] = await Promise.all([O.status(), navigator.storage?.estimate?.().catch(() => null)]);
+  const zeile = p => {
+    const pr = p.lauf ? Math.floor(p.lauf.fertig / Math.max(1, p.lauf.gesamt) * 100) : 0;
+    const stand = p.lauf ? `${pr} %` : !p.an ? "" : p.fertig ? `<span class="off-ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Gespeichert</span>`
+      : p.anzahl ? `${Math.floor(p.gespeichert / p.anzahl * 100)} %` : navigator.onLine ? "Wird geprüft …" : "Nicht gespeichert";
+    return `<div class="off-zeile${p.an ? " an" : ""}">
+      <div class="off-text"><b>${esc(p.name)}</b><small>${esc(p.info)}${p.bytes ? " · " + mb(p.bytes) : ""}</small></div>
+      <div class="off-stand">${stand}</div>
+      ${p.auto ? `<span class="off-auto" title="Wird immer gespeichert">Immer</span>` : `<label class="off-schalter" title="${p.an ? "Vom Gerät entfernen" : "Auf dem Gerät speichern"}"><input type="checkbox" data-paket="${p.id}"${p.an ? " checked" : ""}><i></i></label>`}
+      ${p.lauf ? `<div class="off-balken"><i style="width:${pr}%"></i></div>` : ""}
+    </div>`;
+  };
+  box.innerHTML = `<h2>Offline</h2>${st.map(zeile).join("")}${sch?.usage ? `<p class="off-fuss">Belegt auf diesem Gerät: ${mb(sch.usage)}</p>` : ""}`;
+  $("#offPunkt").hidden = !st.some(p => p.lauf);
+}
+function offlineAuf() {
+  $("#offline").hidden = false;
+  offlineZeichnen();
+}
+document.addEventListener("change", e => {
+  const c = e.target.closest?.("[data-paket]");
+  if (c) window.LernplattformOffline?.schalte(c.dataset.paket, c.checked).then(offlineZeichnen);
+});
+
 /* ---------- Zeitschriften ---------- */
 const ZS_KURZ = { gm: "GM", gd: "GD", gs: "GS", fm: "FM" };
 const ZS_ART_REIHE = ["Unterrichtsidee", "Leistung & Beurteilung", "Grundlagen", "Knobelei", "Magazin", "Eltern"];
@@ -1209,6 +1241,7 @@ function binden() {
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !menue.hidden) { e.stopImmediatePropagation(); menueZu(); } }, true);
   $("#kSuche").onclick = sucheAuf;
   $("#kInfo").onclick = infoAuf;
+  $("#kOffline").onclick = offlineAuf;
   $("#suchEingabe").oninput = e => suchen(e.target.value);
   $("#suchEingabe").onkeydown = e => {
     const as = $$("#suchTreffer a");
@@ -1265,7 +1298,7 @@ window.Portal = { blattKern, zaehler, lupe };
   try { await ABSpeicher.init(); } catch {}
   try { await laden(); } catch (e) { haupt().innerHTML = `<div class="seite leer">Daten konnten nicht geladen werden.</div>`; return; }
   route();
-  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("../sw.js", { scope: "../" }).catch(() => {});
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("../sw.js", { scope: "../" }).catch(() => {});
 })();
 })();
 

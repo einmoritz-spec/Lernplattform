@@ -1,15 +1,17 @@
 // Offline für alle Fächer.
-// Mathe und Grundschule: erst Netz, sonst Zwischenspeicher.
+// Mathe und Grundschule: erst Netz, sonst Zwischenspeicher. Den Vorrat dafür legt gemeinsam/offline.js an
+// (Caches „lp-off-…“: Grundlagen automatisch, Bilder und Bücher auf Wunsch).
 // Englisch: wird beim ersten Besuch komplett gespeichert (Liste: englisch/data/dateien.json),
 // danach kommt alles sofort aus dem Speicher und wird im Hintergrund aktualisiert.
 const CACHE = 'lernplattform-v1';
 const CACHE_EN = 'lernplattform-englisch';
+const BLEIBT = (x) => x === CACHE || x === CACHE_EN || x.startsWith('lp-off-');
 const GEMEINSAM = ['./', 'manifest.webmanifest', 'icon.svg', 'gemeinsam/fachwahl.js', 'gemeinsam/fachwahl.css'];
 const EN = new URL('englisch/', self.registration.scope).pathname;
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(
-  caches.keys().then((k) => Promise.all(k.filter((x) => x !== CACHE && x !== CACHE_EN).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
+  caches.keys().then((k) => Promise.all(k.filter((x) => !BLEIBT(x)).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
 
 async function englischVorladen() {
   const liste = await fetch('englisch/data/dateien.json', { cache: 'no-store' }).then((r) => r.json());
@@ -18,7 +20,53 @@ async function englischVorladen() {
   // einzeln laden, damit eine fehlende Datei nicht alles verhindert
   await Promise.all(urls.map((u) => cache.add(new Request(u, { cache: 'reload' })).catch(() => {})));
 }
-self.addEventListener('message', (e) => { if (e.data === 'englisch-vorladen') e.waitUntil(englischVorladen().catch(() => {})); });
+self.addEventListener('message', (e) => {
+  if (e.data === 'englisch-vorladen') e.waitUntil(englischVorladen().catch(() => {}));
+  // aus den anderen Fächern: Englisch nur laden, wenn es noch gar nicht gespeichert ist
+  if (e.data === 'englisch-vorladen-falls-leer') e.waitUntil(caches.open(CACHE_EN).then((c) => c.keys()).then((k) => (k.length ? null : englischVorladen())).catch(() => {}));
+});
+
+/* Aus dem Vorrat: Ordner-Adressen („grundschule/“) als index.html, Bereichsanfragen (PDF, Audio) als 206 */
+async function ausVorrat(req) {
+  const url = new URL(req.url);
+  let r = await caches.match(req, { ignoreSearch: true });
+  if (!r && url.pathname.endsWith('/')) r = await caches.match(url.origin + url.pathname + 'index.html', { ignoreSearch: true });
+  if (!r) return null;
+  const bereich = req.headers.get('range')?.match(/^bytes=(\d*)-(\d*)$/);
+  if (!bereich) return r;
+  const blob = await r.blob();
+  const von = bereich[1] ? +bereich[1] : Math.max(0, blob.size - +bereich[2]);
+  const bis = bereich[1] && bereich[2] ? Math.min(+bereich[2], blob.size - 1) : blob.size - 1;
+  return new Response(blob.slice(von, bis + 1), { status: 206, headers: {
+    'Content-Type': r.headers.get('Content-Type') || '', 'Content-Range': `bytes ${von}-${bis}/${blob.size}`, 'Content-Length': String(bis - von + 1), 'Accept-Ranges': 'bytes' } });
+}
+
+/* Neue Fassung aus dem Netz dort ablegen, wo die Datei schon liegt (Offline-Paket), sonst im allgemeinen Zwischenspeicher */
+async function ablegen(req, r) {
+  if (req.headers.has('range') || r.status !== 200) return;
+  for (const name of await caches.keys()) {
+    if (!name.startsWith('lp-off-') || name === 'lp-off-meta') continue;
+    const c = await caches.open(name);
+    if (await c.match(req, { ignoreSearch: true })) { await c.put(req, r); return; }
+  }
+  await (await caches.open(CACHE)).put(req, r);
+}
+
+async function netzZuerst(e) {
+  const req = e.request;
+  const netz = fetch(req, { cache: 'no-cache' }).then((r) => { if (r.ok) e.waitUntil(ablegen(req, r.clone()).catch(() => {})); return r; });
+  if (self.navigator && self.navigator.onLine === false) {
+    const v = await ausVorrat(req);
+    if (v) { netz.catch(() => {}); return v; }
+  }
+  // langsames Netz: nach 7 s den Vorrat nehmen, falls vorhanden
+  const warten = new Promise((ok) => setTimeout(() => ok('zeit'), 7000));
+  const erstes = await Promise.race([netz.catch(() => 'fehler'), warten]);
+  if (erstes instanceof Response) return erstes;
+  const v = await ausVorrat(req);
+  if (v) { netz.catch(() => {}); return v; }
+  return netz;
+}
 
 self.addEventListener('fetch', (e) => {
   const req = e.request;
@@ -34,6 +82,5 @@ self.addEventListener('fetch', (e) => {
     })());
     return;
   }
-  e.respondWith(fetch(req, { cache: 'no-cache' }).then((r) => { if (r.ok) { const c = r.clone(); caches.open(CACHE).then((x) => x.put(req, c)); } return r; })
-    .catch(() => caches.match(req, { ignoreSearch: true })));
+  e.respondWith(netzZuerst(e));
 });

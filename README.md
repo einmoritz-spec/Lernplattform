@@ -15,3 +15,9 @@ Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kle
 - Gespeicherte Daten bleiben getrennt: `mathe:…`, `gsp.…`, `lae.…`.
 
 **Starten:** GitHub Pages (Settings → Pages → Branch `main`, Ordner `/`).
+
+## Offline
+
+- `sw.js` beantwortet Anfragen erst aus dem Netz (nach 7 s oder ohne Netz aus dem Vorrat); Englisch wie bisher aus dem eigenen Vorrat.
+- `gemeinsam/offline.js` (in allen drei Fächern eingebunden) legt den Vorrat an. Die Dateiliste kommt aus der GitHub-API (`git/trees/main`), geladen wird nur, was sich geändert hat (Git-Prüfsumme). Keine Liste von Hand pflegen.
+- Pakete: **Grundlagen** automatisch (Mathe, Grundschule mit Arbeitsblatt-Editor, Daten, Schriften, kleine Bildordner), **Bilder** (`grundschule/bilder/` material, zeitschriften, sachunterricht, schulgarten, praxis) und **Bücher** (`grundschule/literatur/*.pdf`) nur per Schalter unter Grundschule → Menü → Offline. Neue große Bildordner in `GROSSE_BILDER` eintragen.
