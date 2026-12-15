@@ -448,6 +448,30 @@ const mauerRegeln = st => {
   return R;
 };
 const binom = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - k + i) / i; return r; };
+/* Selbst eintragen: Grundsteine aus allen eingetragenen Steinen ausrechnen (Stein r,c = Summe binom(r, j−c)·Grundstein j);
+   nur was danach noch offen ist, wird zufällig belegt – Ergebnis immer ganze Zahlen ≥ 0, passend zu allen Einträgen */
+function mauerLoesen(st, eig, hi) {
+  const zeilen = Object.entries(eig).filter(([, v]) => v != null).map(([key, v]) => { const [r, c] = key.split(",").map(Number); return [...Array.from({ length: st }, (_, j) => j >= c && j <= c + r ? binom(r, j - c) : 0), +v]; });
+  // Gauß-Elimination → Stufenform, Pivotspalten merken
+  const M = zeilen.map(z => z.slice()), piv = []; let r = 0;
+  for (let c = 0; c < st && r < M.length; c++) {
+    let p = r; for (let i = r + 1; i < M.length; i++) if (Math.abs(M[i][c]) > Math.abs(M[p][c])) p = i;
+    if (Math.abs(M[p][c]) < 1e-9) continue;
+    [M[r], M[p]] = [M[p], M[r]]; const f = M[r][c]; M[r] = M[r].map(x => x / f);
+    for (let i = 0; i < M.length; i++) if (i !== r && Math.abs(M[i][c]) > 1e-12) { const g = M[i][c]; M[i] = M[i].map((x, j) => x - g * M[r][j]); }
+    piv.push(c); r++;
+  }
+  if (M.slice(r).some(z => Math.abs(z[st]) > 1e-6)) return null; // Einträge widersprechen sich
+  const frei = Array.from({ length: st }, (_, c) => c).filter(c => !piv.includes(c));
+  for (let t = 0; t < 600; t++) {
+    const grenze = t < 300 ? hi : hi * (1 + Math.floor(t / 100));
+    const u = Array(st).fill(0); frei.forEach(c => u[c] = z(1, grenze));
+    piv.forEach((c, i) => { u[c] = M[i][st] - frei.reduce((a, f) => a + M[i][f] * u[f], 0); });
+    if (u.every(v => Math.abs(v - Math.round(v)) < 1e-6 && Math.round(v) >= 0)) return u.map(Math.round);
+    if (!frei.length) return null; // eindeutig, aber keine ganzen Zahlen ≥ 0
+  }
+  return null;
+}
 baustein("zahlenmauer", {
   name: "Zahlenmauer", kat: "mathe", ic: "M4 20h16M4 15h16M7 10h10M10 5h4M4 15v5M12 15v5M20 15v5M8 10v5M16 10v5M7 10v0M10 5v5M14 5v5",
   neu: () => ({ anw: "Rechne die Zahlenmauern aus.", aufbau: "zufall", stufen: 3, max: 20, n: 4, modus: "unten", stein: "mitte", schritt: "1", ziel: 20, frage: false, fz: 2 }),
@@ -464,11 +488,14 @@ baustein("zahlenmauer", {
   aktion: {
     leeren(d) { if (!d.items) mauerGen(d); d.eigen = true; d.aufbau = "zufall"; d.items.forEach(m => { m.eig = {}; delete m.zus; }); },
     restZufall(d) {
+      let ok = true;
       d.items?.forEach(m => {
-        if (!m.eig) return; const st = m.reihen[0].length, R = mauerRegeln(st), alle = m.reihen.flatMap((r, ri) => r.map((_, ci) => `${ri},${ci}`));
-        const frei = Array.from({ length: st }, (_, c) => `0,${c}`), hi = Math.max(3, Math.floor((d.max || 20) / 2 ** (st - 1)));
-        const ex = AB.ergaenzeZufall(R, m.eig, frei, 1, hi, alle); if (ex) m.zus = ex;
+        if (!m.eig) return; const st = m.reihen[0].length, hi = Math.max(3, Math.floor((d.max || 20) / 2 ** (st - 1)));
+        const u = mauerLoesen(st, m.eig, hi);
+        if (!u) { ok = false; return; }
+        m.zus = {}; u.forEach((v, c) => { if (m.eig[`0,${c}`] == null) m.zus[`0,${c}`] = v; });
       });
+      return ok;
     },
   },
   zahlSperre: d => !d.eigen && !!d.aufbau && d.aufbau !== "zufall",
