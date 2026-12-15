@@ -38,6 +38,7 @@ const zaehl = (l, f) => { const m = new Map(); for (const x of l) { const k = f(
 AB.quelleInhalt = q => {
   const kap = [];   // { name, sub, n, einheit, ziel: { typ } | { samml } | { heft } , grund }
   if (q.blaetter) for (const [g, n] of zaehl(q.blaetter(), x => x.bereich + (x.gruppe ? " · " + x.gruppe : ""))) kap.push({ name: g, n, einheit: "Blatt", ziel: { samml: q.samml?.(g) } });
+  if (q.regeln) for (const [g, n] of zaehl(Object.values(AB.REGELN || {}).filter(r => r.q === q.id), r => r.bereich + " · " + r.gruppe)) kap.push({ name: g, n, einheit: "Regel", ziel: { samml: "ab:deutsch/" + g.split(" · ")[0], ans: "Regeln" } });
   if (q.textaufgaben) for (const [g, n] of zaehl(AB.TEXTAUFGABEN || [], a => a[1])) kap.push({ name: g, n, einheit: "Aufgabe", ziel: { samml: q.samml?.(g) } });
   for (const t of q.typen || []) { const d = B()[t]; if (d) kap.push({ name: d.name, sub: q.kapitel?.[t] || "", n: 1, einheit: "Baustein", arten: arten(d), ziel: { typ: t } }); }
   if (q.steckbriefe?.length) { const st = (AB.STECKBRIEFE || []).filter(s => q.steckbriefe.includes(heftName(s)));
@@ -87,6 +88,11 @@ AB.quelle({ id: "bwgs", cover: "Basis­wissen Deutsch", fach: "deutsch", farbe: 
   text: "100 Arbeitsblätter mit Lösungen, zwei Tests und Merkblätter zu Lesen, Schreiben, Rechtschreibung und Sprache untersuchen. Jedes Blatt ist aus echten Bausteinen nachgebaut und steht unter Deutsch in der Sammlung „Arbeitsblätter“ seines Bereichs.",
   bildsaetze: ["bwgs-anlaute", "bwgs-aeu", "bwgs-ks", "bwgs-zusammen"],
   blaetter: () => [...(AB.BWGS || []).filter(x => (x.q || "bwgs") === "bwgs"), ...(AB.BWGS_KLASSE || [])], samml: g => { const b = g.split(" · ")[0]; return b === "Lernen planen" ? "ab:material/" + b : "ab:deutsch/" + b; } });
+
+AB.quelle({ id: "gsg", cover: "Grund­schul­gram­matik", fach: "deutsch", farbe: "#d35400", kurz: "Die Grundschulgrammatik", titel: "Die Grundschulgrammatik",
+  autoren: "Holzwarth-Raether, Müller-Wolfangel", verlag: "Duden", jahr: "2013", pdf: "literatur/duden/gsg.pdf",
+  text: "Nachschlage-Grammatik für Kinder ab Klasse 2: Wortarten, Wortbildung und Satzbildung mit Bildern und Beispielgeschichten. Daraus stammen die Merkkästen der Deutsch-Bausteine, die Regeln in den Sammlungen und die Sachinfo der Themenseiten zur Grammatik.",
+  regeln: true, inhalt: [{ name: "Sachinfo im Portal", grund: "Themenseiten Nomen, Verben, Adjektive, Satzglieder" }] });
 
 AB.quelle({ id: "dta", cover: "Text­aufgaben 4", fach: "mathe", farbe: "#c0392b", kurz: "Textaufgaben 4. Klasse", titel: "Textaufgaben 4. Klasse",
   autoren: "", verlag: "Duden", jahr: "",

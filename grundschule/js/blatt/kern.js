@@ -195,7 +195,7 @@ function satzRoh(inhalt, o) {
   for (const r of runs) {
     if (r.nl) { absaetze.push([]); continue; }
     if (r.luecke != null || r.box) { absaetze[absaetze.length - 1].push({ ...r, w: r.luecke ?? r.box }); continue; }
-    const st = { b: r.b, i: r.i, u: r.u, m: r.m, farbe: r.farbe, bogen: r.bogen, bogenFarbe: r.bogenFarbe, grau: r.grau, size: r.size, extra: r.extra, strich: r.strich };
+    const st = { b: r.b, i: r.i, u: r.u, m: r.m, farbe: r.farbe, bogen: r.bogen, bogenFarbe: r.bogenFarbe, grau: r.grau, size: r.size, extra: r.extra, strich: r.strich, ziel: r.ziel };
     // Lesehilfe: ganzes Wort als ein Stück mit Abschnitten
     if (r.lh) { const f0 = r.fam || fam; absaetze[absaetze.length - 1].push({ ...st, t: r.t, f: f0, lh: r.lh, w: mess(r.t, f0, st.size || size, st.b, st.i) }); continue; }
     for (const teil0 of binde(r.t).split(/( )/)) {
