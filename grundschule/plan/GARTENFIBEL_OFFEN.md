@@ -113,3 +113,8 @@ Offensichtliche Druck- und Rechtschreibfehler (im Portal verbessert):
 - `python3 tools/build.py`, `python3 tools/quellen_pruefen.py` („alles vollständig“).
 - Screenshots 1400×1000 je geändertem Thema: `/tmp/ga_<id>.png` (18 Themen), aufgeklappte Steckbriefe `/tmp/ga_steck_ohrwurm.png`, `/tmp/ga_steck_rotkehlchen.png`; keine pageerror.
 - „S.“-Link getestet: nuetzlinge „S. 76–77“ öffnet `literatur/bmleh/gaf.pdf#page=76`, voegel „S. 73“ → `#page=73` (Datei liefert 200, Seite 73 enthält den Rotkehlchen-Text).
+
+## Entscheidungen Moritz (15.12.2026)
+- Die 86 Fibel-Zeichnungen unter bilder/schulgarten/fibel/ bleiben.
+- Erste Hilfe S. 25: „reichlich Wasser trinken“ nicht übernommen; ersetzt durch den Wortlaut des BfR (FAQ Giftpflanzen, Stand 14.03.2025: „ein oder zwei Gläser Wasser oder Tee“), Kürzel bfrgp.
+- Brennnessel-Giersch-Suppe: als Rezept mit Fibel-Seite.

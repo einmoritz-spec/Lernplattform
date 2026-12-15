@@ -6,7 +6,7 @@ kurz: Küchenkräuter anbauen, Kräuterspirale und Kräuterturm bauen, Düfte er
 lehrplan: th26-sg-4, th26-sg-6, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5
 bild: schulgarten/kraeuter.svg
 laender: th
-buch: lkb 90–98, 115–119 | mat 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.14 | gaf 24–29, 38–39
+buch: lkb 90–98, 115–119 | mat 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.14 | gaf 24–29, 38–39 | bfrgp 1
 schlagworte: Kräuter, Schnittlauch, Petersilie, Pfefferminze, Zitronenmelisse, Thymian, Salbei, Rosmarin, Lavendel, Basilikum, Dill, Pesto, ätherisches Öl, Öldrüsen, Kräuterspirale, Kräuterturm, Mittelmeerkräuter, Wildpflanzen, Unkraut, Zeigerpflanzen, Giersch, Vogelmiere, Bärlauch, Giftpflanzen, Duft, Tee
 ---
 ## Sachinfo
@@ -130,7 +130,10 @@ Die Gefahr, sich an Pflanzen zu vergiften, sollte man **weder über- noch unters
 - Für die Beratung wichtig: Wer (Alter, Gewicht), was (Name der Pflanze), wann, welche Menge, was wurde unternommen, wie geht es dem Kind, Rückrufnummer.
 
 ### Bloß keine Zeit verlieren! [[gaf 24–25]]
-Manche Pflanzen sehen nicht nur schön aus, sie können auch extrem giftig sein. Daher ist Vorsicht geboten. Im Fall einer Vergiftung muss sofort gehandelt werden: Entweder eine Giftinformationszentrale in der Nähe oder einen ärztlichen Notdienst rufen. Wer von einer giftigen Frucht genascht hat, sollte Ruhe bewahren und als Erstes restliche Pflanzenteile aus dem Mund entfernen. Die Reste oder zusätzliche Pflanzenteile sollten mit zur ärztlichen Untersuchung genommen werden, insbesondere wenn die Pflanze unbekannt ist. Wer sich vergiftet hat, sollte reichlich Wasser trinken, allerdings keinesfalls Milch, da diese die Aufnahme mancher Substanzen begünstigen kann. Weitere Informationen und die App „Vergiftungsunfälle bei Kindern“ zum Download gibt es beim Bundesinstitut für Risikobewertung.
+Manche Pflanzen sehen nicht nur schön aus, sie können auch extrem giftig sein. Daher ist Vorsicht geboten. Im Fall einer Vergiftung muss sofort gehandelt werden: Entweder eine Giftinformationszentrale in der Nähe oder einen ärztlichen Notdienst rufen. Wer von einer giftigen Frucht genascht hat, sollte Ruhe bewahren und als Erstes restliche Pflanzenteile aus dem Mund entfernen. Die Reste oder zusätzliche Pflanzenteile sollten mit zur ärztlichen Untersuchung genommen werden, insbesondere wenn die Pflanze unbekannt ist. Weitere Informationen und die App „Vergiftungsunfälle bei Kindern“ zum Download gibt es beim Bundesinstitut für Risikobewertung.
+
+### Was trinken? [[bfrgp 1]]
+Als erste Maßnahme können Sie ein oder zwei Gläser Wasser oder Tee trinken (Verdünnungseffekt). Bitte keine Milch oder Salzwasser verwenden, da Milch die Aufnahme bestimmter Giftstoffe fördern kann und Salzwasser insbesondere für kleinere Kinder lebensgefährlich sein kann. Kein Erbrechen auslösen.
 
 ### Die richtige Würze [[gaf 28–29]]
 Frische Kräuter aus dem Beet gehören in jeden Garten. Viele sind eher anspruchslos und demzufolge pflegeleicht.
@@ -350,6 +353,13 @@ Bodenproben aus dem Garten in Töpfe füllen, regelmäßig, aber nicht zu stark 
 
 ### Standortmessung an der Kräuterspirale
 An heißen Sommertagen Temperatur und Feuchte an verschiedenen Stellen der Spirale messen und vergleichen. [[ohne Beleg]]
+
+## Rezepte
+:::rezept Süppchen gefällig? (Brennnessel-Giersch-Suppe) [[mat gaf:1]]
+portionen: 4 Portionen
+herd: Herd
+gruppe: Warme Gerichte
+:::
 
 ## Unterrichtsideen
 - **Kräuterspirale bauen** mit Steinen, Schotter, Sand und Erde. [[lkb 96–97]]
