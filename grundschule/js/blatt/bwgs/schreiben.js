@@ -87,20 +87,20 @@ blatt({ nr: 65, titel: "Gedichte schreiben", klasse: "3", bereich: B, gruppe: "G
   { name: "Eigenes Rondell", typ: "schreibplan", d: { anw: "Schreibe nach diesem Bauplan ein eigenes Rondell.", art: "rondell", kehr: "", thema: "" } },
 ] });
 
-blatt({ nr: 66, titel: "Beschreibung", klasse: "3", bereich: B, gruppe: "Beschreiben", thema: "schreibprozess", aufgaben: [
+blatt({ nr: 66, titel: "Beschreibung", klasse: "3", bereich: B, gruppe: "Beschreiben", thema: "beschreiben", aufgaben: [
   { name: "Verben", typ: "kasten", d: { titel: "", stil: "strich", align: "mitte", text: "stapeln · sortieren · einsammeln · aufheben · verstauen · aufwischen · wegräumen · wegwerfen · einordnen" } },
   { name: "Beispiel", typ: "kasten", d: { titel: "Kurze Sätze kann man verbinden", stil: "info", text: "Ich hebe die Puzzleteile auf. Ich sortiere sie. Ich verschließe die Schachteln.\n→ Ich hebe die Puzzleteile auf, sortiere sie und verschließe dann die Schachteln." } },
   { name: "Zimmer aufräumen", typ: "aufgabe", d: { anw: "Wie räumst du dein Zimmer auf? Schreibe auf. Denke daran: Kurze Sätze kann man verbinden.", z: 8 } },
 ] });
 
-blatt({ nr: 67, titel: "Personenbeschreibung", klasse: "3", bereich: B, gruppe: "Beschreiben", thema: "schreibprozess", aufgaben: [
+blatt({ nr: 67, titel: "Personenbeschreibung", klasse: "3", bereich: B, gruppe: "Beschreiben", thema: "beschreiben", aufgaben: [
   { name: "Benjamins Text", typ: "kasten", d: { titel: "", stil: "rahmen", text: "Tilly ist neun Jahre alt. Tilly ist etwa 1,35 m groß. Tilly hat mittelbraune glatte Haare, die kinnlang sind. Tilly hat einen Pony, der bis zu den Augenbrauen geht. Tilly hat runde braune Augen und eine Stupsnase. Tilly ist sehr dünn. Tilly hat heute einen kurzen roten Rock an. Sie hat auch ein weißes T-Shirt und rote Sandalen mit blauen Absätzen an." } },
   { name: "Hilfen", typ: "kasten", d: { titel: "Diese Wörter können dir helfen:", stil: "info", text: "trägt · auffällig ist · das Mädchen · neunjährig · sie · die Schülerin · sieht aus · ist gekleidet\nDenke an Fürwörter und treffende Verben. Satzglieder kannst du umstellen und Sätze kannst du verbinden." } },
   { name: "Abwechslungsreich schreiben", typ: "aufgabe", d: { anw: "Benjamin hat gut beobachtet und Tillys Aussehen genau beschrieben. Aber sein Text klingt ziemlich langweilig. Alle Sätze beginnen gleich (Tilly hat …, Tilly ist …). Schreibe abwechslungsreicher.", z: 8,
     loesung: "Tilly ist ein neunjähriges, etwa 1,35 m großes Mädchen aus meiner Klasse. Ihre mittelbraunen, glatten Haare trägt Tilly kinnlang, ein Pony reicht ihr bis zu den Augenbrauen. Die Schülerin hat runde braune Augen. Auffällig an Tilly ist auch ihre Stupsnase. Tilly ist sehr dünn. Heute hat sie einen kurzen roten Rock und ein weißes T-Shirt an. Sie trägt rote Sandalen mit blauen Absätzen." } },
 ] });
 
-blatt({ nr: 68, titel: "Backanleitung", klasse: "4", bereich: B, gruppe: "Beschreiben", thema: "schreibprozess", aufgaben: [
+blatt({ nr: 68, titel: "Backanleitung", klasse: "4", bereich: B, gruppe: "Beschreiben", thema: "beschreiben", aufgaben: [
   { name: "Zutaten", typ: "kasten", d: { titel: "Käseplätzchen", stil: "rahmen", text: "**Zutaten für den Teig:** 150 g Weizenvollkornmehl, 100 g Weizenmehl, 1 TL Backpulver, 180 g geriebener Käse (z. B. Emmentaler), 200 g kalte Butter, 1 Ei, je eine Prise gemahlener Pfeffer, geriebener Muskat, Paprikapulver\n**Zur Verzierung:** 1 Eigelb, 1 EL Sahne, Mohn, Sesam, Kümmel, klein gehackte Nüsse" } },
   { name: "Wortspeicher", typ: "kasten", d: { titel: "", stil: "strich", align: "mitte", text: "mischen · aufschlagen · verkneten · ausstechen · backen · verrühren · geben · bestreichen · ausrollen · verzieren\ndann · nun · zuerst · anschließend · zuletzt · jetzt · danach · darauf · als Nächstes" } },
   { name: "Backanleitung ergänzen", typ: "lueckentext", d: { anw: "In der Backanleitung fehlen die Satzanfänge. Ergänze auch treffende Verben. Die Wörter im Kasten helfen dir.", speicher: false, laenge: "passend",

@@ -5,7 +5,7 @@
 const blatt = AB.bwgsBlatt, TAB = { kopf: true, zh: 0, align: "links", breiten: "inhalt", linien: "alle", farbe: "gelb", senk: "mitte" };
 
 /* ---------- Merkblätter ---------- */
-blatt({ nr: "M1", titel: "Merkblatt Wortarten", klasse: "3", bereich: "Sprache untersuchen", gruppe: "Merkblätter", thema: "wortarten", aufgaben: [
+blatt({ nr: "M1", titel: "Merkblatt Wortarten", klasse: "3", bereich: "Sprache untersuchen", gruppe: "Merkblätter", thema: "nomen", aufgaben: [
   { name: "Wortarten", typ: "tabelle", d: { ...TAB, breiten: "gleich", senk: "oben", zl: 6, sp: 2, zellen: [
     ["Wörter, die sich verändern", "Wörter, die sich nicht verändern"],
     ["**Artikel**\nder, die, das, dem, den, ein, eine, einem, einen", "**Bindewörter**\nund, oder, weil, obwohl, dass"],
@@ -15,7 +15,7 @@ blatt({ nr: "M1", titel: "Merkblatt Wortarten", klasse: "3", bereich: "Sprache u
     ["**Adjektiv**\nschön, schöner, am schönsten", ""]] } },
 ] });
 
-blatt({ nr: "M2", titel: "Merkblatt Fachbegriffe", klasse: "3", bereich: "Sprache untersuchen", gruppe: "Merkblätter", thema: "wortarten", aufgaben: [
+blatt({ nr: "M2", titel: "Merkblatt Fachbegriffe", klasse: "3", bereich: "Sprache untersuchen", gruppe: "Merkblätter", thema: "nomen", aufgaben: [
   { name: "Fachbegriffe", typ: "tabelle", d: { ...TAB, zebra: true, zl: 28, sp: 3, zellen: [
     ["Deutscher Begriff", "Fachbegriff", "Beispiel"],
     ["Selbstlaut", "Vokal", "a, e, i, o, u"], ["Mitlaut", "Konsonant", "b, c, d, …"], ["Doppellaut", "Zwielaut, Diphthong", "ei, ai, au, …"],

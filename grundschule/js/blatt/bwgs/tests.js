@@ -10,7 +10,7 @@ AB.bwgsTest({ id: "T1", titel: "Überprüfe dein Wissen 1", klasse: "1/2", teile
       eigenText: "Viele Menschen halten in ihrer Wohnung ein Tier. Katzen und Hunde gehören zu den beliebtesten Haustieren. Sie sind aber nicht überall erlaubt. Hamster und Meerschweinchen darf man fast in jeder Wohnung halten. Auch Fische gehören zu den ruhigen Haustieren. Aber streicheln kann man sie leider nicht.",
       eigenFragen: "★ Welche Tiere gehören zu den beliebtesten Haustieren? = Katzen und Hunde gehören zu den beliebtesten Haustieren.\n★ Welche Tiere darf man in fast jeder Wohnung halten? = Hamster, Meerschweinchen und Fische darf man in fast jeder Wohnung halten." }),
   ] },
-  { bereich: "Rechtschreiben", thema: "rechtschreibung", aufgaben: [
+  { bereich: "Rechtschreiben", thema: "rechtschreibstrategien", aufgaben: [
     T(2, "Falsch geschriebene Wörter", "lueckentext", { anw: "In den folgenden Sätzen sind Wörter falsch geschrieben. Sie sind durchgestrichen. Schreibe sie richtig dahinter.", speicher: false, laenge: "gleich",
       text: "Viele Menschen halten in {~irer~} [ihrer] Wohnung ein Tier.\n{~Kazen~} [Katzen] und Hunde zählen zu den beliebtesten Haustieren.\nSie sind aber nicht {~überal~} [überall] erlaubt.\nHamster und Meerschweinchen {~daf~} [darf] man fast in jeder Wohnung halten.\nAuch {~fische~} [Fische] gehören zu den ruhigen Haustieren.\nAber streicheln kann man {~si~} [sie] leider nicht." }),
     T(5, "Tiere im Haus", "silbenraetsel", { anw: "Auch diese Tiere sind manchmal im Haus. Setze die Silben richtig zusammen und schreibe die Tiernamen mit Begleiter auf. Schreibe die Tiere auch in der Einzahl auf.", farbig: false, zeilen: 2,
@@ -39,7 +39,7 @@ AB.bwgsTest({ id: "T2", titel: "Überprüfe dein Wissen 2", klasse: "4", teile: 
     T(7, "Redewendungen", "auswahl", { anw: "Was bedeuten diese Redewendungen? Lies und kreuze die richtige Bedeutung an.", nebeneinander: false,
       text: "„in die Luft gehen“\n+ wütend und aufbrausend sein\n- mit dem Heißluftballon fliegen\n- einen Spaziergang machen\n„sich in Luft auflösen“\n- chemische Experimente machen\n- schüchtern in der Ecke stehen\n+ plötzlich verschwinden\n„jemanden wie Luft behandeln“\n- vorsichtig mit jemandem umgehen\n+ jemanden nicht beachten, ignorieren\n- Sauerstoffflaschen anschließen\n„Luftschlösser bauen“\n- auf Pfähle bauen\n- Weltraumstationen entwickeln\n+ träumen, Wunschvorstellungen haben" }),
   ] },
-  { bereich: "Sprache untersuchen", thema: "wortarten", aufgaben: [
+  { bereich: "Sprache untersuchen", thema: "nomen", aufgaben: [
     T(3, "Wortarten bestimmen", "wortbausteine", { anw: "Lies den Satz von oben nach unten. Schreibe die jeweilige Wortart daneben.", modus: "umbilden", sp: 1,
       paare: "Die = Artikel\nRaumstation = Nomen\nschwebt = Verb\nim = Verhältniswort (Präposition)\ndunklen = Adjektiv\nWeltraum. = Nomen" }),
     T(4, "Wort, das nicht passt", "lueckentext", { anw: "Suche in jeder Zeile das Wort, das nicht passt, weil es zu einer anderen Wortart gehört. Streiche es durch. Sind die restlichen Wörter Nomen (N), Pronomen (P), Adjektive (A) oder Verben (V)? Trage den jeweiligen Buchstaben ein.", speicher: false, laenge: "gleich",
@@ -47,7 +47,7 @@ AB.bwgsTest({ id: "T2", titel: "Überprüfe dein Wissen 2", klasse: "4", teile: 
     T(5, "Satzglieder", "lueckentext", { anw: "Benenne die hervorgehobenen Satzglieder. Wie kannst du sie erfragen?", speicher: false, laenge: "passend",
       text: "Die Raumkapsel **umrundet** die Erde in 90 Minuten.\nSatzglied: [Prädikat]   Frage: [Was tut die Raumkapsel?]\n\n**Die Raumkapsel** umrundet die Erde in 90 Minuten.\nSatzglied: [Subjekt]   Frage: [Wer umrundet die Erde?]\n\nDie Raumkapsel umrundet **die Erde** in 90 Minuten.\nSatzglied: [Akkusativobjekt]   Frage: [Wen umrundet die Raumkapsel?]\n\nDie Raumkapsel umrundet die Erde **in 90 Minuten**.\nSatzglied: [Zeitangabe]   Frage: [Wie lange braucht die Raumkapsel?]" }),
   ] },
-  { bereich: "Rechtschreiben", thema: "rechtschreibung", aufgaben: [
+  { bereich: "Rechtschreiben", thema: "rechtschreibstrategien", aufgaben: [
     T(6, "Fehler finden", "umschreiben", { anw: "In jeder Zeile sind zwei Rechtschreibfehler. Streiche das Wort durch und schreibe es richtig in die Zeile darunter. Begründe, warum es so geschrieben wird.", nummern: false, zeilen: 2,
       text: "Die Erde ist von einer Lufthüle umgeben, die man Atmosphäre nent. = Lufthülle: Nach kurzem Vokal folgt doppelter Konsonant. nennt: kurzer Vokal, doppelter Konsonant: nen-nen\nDort entsteht das Wetter. gleichzeitig schüzt uns diese Hülle vor den = Gleichzeitig: Der Satzanfang wird großgeschrieben. schützt: kurzer Vokal, doppelter Konsonant: schüt-zen\nschedlichen UV-Strahlen der Sonne. Im Laufe eines Jares umkreist = schädlichen: verwandte Wörter mit a: schaden, der Schaden. Jahres: langes a, Dehnungs-h, verwandt: jährlich\ndie Erde auf einer Festen Bahn die Sonne. So endstehen die vier = festen: Adjektive werden kleingeschrieben. entstehen: Wortbaustein ent-\nJahreszeiten. und weil die Erde sich auch noch um ire eigene Achse = Und: Der Satzanfang wird großgeschrieben. ihre: Merkwort mit Dehnungs-h\ndreht, wechseln Tak und nacht ab. = Tag: der Tag – die Ta-ge, Verlängerungsprobe. Nacht: Nomen werden großgeschrieben." }),
   ] },
