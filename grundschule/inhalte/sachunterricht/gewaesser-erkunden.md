@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Ausrüstung, Verhaltensregeln, Tümpeln, Tiere und Pflanzen beobachten, Fernglas, Notizbuch, Watt und Strand – mit den Bestimmungszeichnungen des Buchs.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/gewaesser-tpw/gewaesser-erkunden/seerosenteich.webp
-buch: tpw 46–53, 320–327
+buch: tpw 46–53, 320–326
 schlagworte: Exkursion, Packliste, Kescher, Becherlupe, Tümpeln, Fernglas, Beobachten, Bestimmen, Notizbuch, Verhaltensregeln, Watt, Strand, Spülsaum, Strandfunde, geschützte Pflanzen, Libellen, Wasservögel
 feld: wasser
 ---
@@ -122,7 +122,7 @@ Das Buch hat auf den Klappen beschriftete Zeichnungen mit den wichtigsten Fachau
 - **Vogel:** Scheitel, Ohrdecken, Hinterkopf, Nacken, Rücken, Bürzel, Schwanz.
 - **Insekt:** Kopf, Brust (Thorax), Flügeldecken, Mundwerkzeug (Mandibeln), Facettenaugen, Antenne, 3 Beinpaare (6 Beine).
 - **Schnecke:** Auge, Fühler, Gehäuse, Kopf, Fuß, Fühler.
-- **Gruppenübersicht „Lebewesen am Wasser“:** sortiert die Tiere und Pflanzen des Buchs nach Gruppen: Säugetiere (S. 56–63), Vögel (S. 64–119), Reptilien und Amphibien (S. 120–129), Fische (S. 130–151), Schwämme, Hohltiere, Moostiere und Plattwürmer, Borstenwürmer, Egel, Schnecken, Muscheln, Stachelhäuter, Kopffüßer, Seescheiden, Krebstiere, Insekten, Spinnentiere, Bäume und Sträucher (S. 244–247), Gräser (S. 248–255), Blumen (S. 256–293), Farne, Moose, Algen und andere (S. 294–305). [[tpw 320–327]]
+- **Gruppenübersicht „Lebewesen am Wasser“:** sortiert die Tiere und Pflanzen des Buchs nach Gruppen: Säugetiere (S. 56–63), Vögel (S. 64–119), Reptilien und Amphibien (S. 120–129), Fische (S. 130–151), Schwämme, Hohltiere, Moostiere und Plattwürmer, Borstenwürmer, Egel, Schnecken, Muscheln, Stachelhäuter, Kopffüßer, Seescheiden, Krebstiere, Insekten, Spinnentiere, Bäume und Sträucher (S. 244–247), Gräser (S. 248–255), Blumen (S. 256–293), Farne, Moose, Algen und andere (S. 294–305). [[tpw 320–326]]
 
 Die Aussagen zu den Gruppen und Arten stehen in den Themen [Säugetiere am Wasser](#/thema/sachunterricht/saeugetiere-am-wasser), [Wasservögel](#/thema/sachunterricht/wasservoegel) und [Frösche, Kröten, Molche](#/thema/sachunterricht/amphibien).
 
@@ -153,7 +153,7 @@ Pflanzen und Tiere am Wasser sind oft **geschützt**. Du schaust nur, du pflück
 ![Aufbau einer Schnecke](sachunterricht/gewaesser-tpw/gewaesser-erkunden/schnecke-aufbau.webp)
 ![Aufbau einer Pflanze – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-aufbau-leer.webp)
 ![Sprossaufbau, Blütenkrone, Blütenstände – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-sprossaufbau-bluetenstaende-leer.webp)
-![Blattformen – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-blattformen-leer.webp)
+![Blattspreite, Blattrand, Blattstellung – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/pflanze-blattformen-leer.webp)
 ![Aufbau eines Vogels – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/vogel-aufbau-leer.webp)
 ![Aufbau eines Insekts – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/insekt-aufbau-leer.webp)
 ![Aufbau einer Schnecke – zum Beschriften](sachunterricht/gewaesser-tpw/gewaesser-erkunden/schnecke-aufbau-leer.webp)
