@@ -5,6 +5,7 @@
   const LS = "gsp.zettel", LS_AUS = "gsp.zettelAus";
   const FARBEN = ["#fff3b0", "#ffe1bd", "#fbd9d3", "#f1ecc4"];
   const FARB_NAME = ["Gelb", "Apricot", "Rosé", "Sand"];
+  const MIN_W = 110, MIN_H = 50;
   const IC_ZETTEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg>';
   const BLOCK = "p,li,h1,h2,h3,h4,h5,h6,figure,img,table,tr,dt,dd,blockquote,pre,label,button,a,input,select,.versuch,.karte,.vk,.lp-ref,.ab-f,.ab-bib-el,.eintrag,.ab-abschn,.ab-seg";
   const DECKEL = ".overlay:not([hidden]), #abDatei:not([hidden])";
@@ -221,8 +222,8 @@
   function aussehen(n, d) {
     d.style.setProperty("--c", FARBEN[n.c] || FARBEN[0]);
     d.style.setProperty("--r", (n.rot || 0) + "deg");
-    d.style.width = n.w + "px"; d.style.height = n.h + "px";
-    d.classList.toggle("zu", !!n.zu); d.classList.toggle("klein", n.w < 150);
+    if (!d.dataset.zieht) { d.style.width = Math.max(MIN_W, n.w) + "px"; d.style.height = Math.max(MIN_H, n.h) + "px"; d.classList.toggle("klein", n.w < 150); }
+    d.classList.toggle("zu", !!n.zu);
     $$(".zt-farbe", d).forEach(b => b.classList.toggle("an", +b.dataset.f === (n.c || 0)));
     const fuss = $(".zt-fuss", d); fuss.textContent = n.a.k === "fmt" ? typName(n.a.typ) + " · alle Blätter" : "";
     const ta = $(".zt-text", d); if (document.activeElement !== ta && ta.value !== (n.t || "")) ta.value = n.t || "";
@@ -257,7 +258,7 @@
         if (d.dataset.zieht) zeigen = true;
         d.hidden = !zeigen;
         if (zeigen && !d.dataset.zieht) {
-          const w = n.zu ? 18 : n.w, W = document.documentElement.clientWidth;
+          const w = n.zu ? 18 : Math.max(MIN_W, n.w), W = document.documentElement.clientWidth;
           const xx = Math.max(2, Math.min(x, W - w - 4)), yy = y;
           d.style.transform = `translate(${Math.round(xx)}px,${Math.round(yy)}px)`;
         }
@@ -290,45 +291,66 @@
 
   /* ---------- Anfassen: verschieben, Größe, Farbe ---------- */
   function druecken(e, n, d) {
-    const ziel = e.target;
-    const btn = ziel.closest("button");
+    if (e.button !== 0) return;
+    const ziel = e.target, btn = ziel.closest("button:not(.zt-ohr)");
     if (btn) {
       e.preventDefault(); e.stopPropagation();
       if (btn.dataset.f != null) { n.c = +btn.dataset.f; speichern(true); zeichne(); $(".zt-text", d).focus(); }
       else if (btn.dataset.a === "zu") { n.zu = true; speichern(true); d.classList.add("zu"); document.activeElement?.blur(); setAktiv(null); }
-      else if (btn.dataset.a === "auf") { n.zu = false; speichern(true); aussehen(n, d); setTimeout(() => $(".zt-text", d).focus()); }
       else if (btn.dataset.a === "weg") loeschen(n);
       return;
     }
-    const g = ziel.dataset?.g;
-    if (ziel.classList.contains("zt-text") && !g) { setAktiv(d); return; }
-    if (e.button !== 0) return;
+    const ta = $(".zt-text", d), g = ziel.dataset?.g;
+    if (ziel === ta && document.activeElement === ta) {
+      // beim Schreiben: Ziehen markiert Text, langes Gedrückthalten verschiebt den Zettel
+      const x0 = e.clientX, y0 = e.clientY, id = e.pointerId;
+      let lx = x0, ly = y0;
+      const mv = ev => { lx = ev.clientX; ly = ev.clientY; if (Math.abs(lx - x0) + Math.abs(ly - y0) > 5) aus(); };
+      const aus = () => { clearTimeout(tm); ta.removeEventListener("pointermove", mv); ta.removeEventListener("pointerup", aus); ta.removeEventListener("pointercancel", aus); };
+      const tm = setTimeout(() => { aus(); const p = ta.selectionStart; ta.setSelectionRange(p, p); ziehen(n, d, lx, ly, id, null, null, true); }, 380);
+      ta.addEventListener("pointermove", mv); ta.addEventListener("pointerup", aus); ta.addEventListener("pointercancel", aus);
+      return;
+    }
     e.preventDefault(); e.stopPropagation();
-    setAktiv(d);
-    const r0 = d.getBoundingClientRect(), x0 = e.clientX, y0 = e.clientY;
-    const tm = d.style.transform.match(/translate\(([-\d.]+)px,\s*([-\d.]+)px/);
-    const start = { l: tm ? +tm[1] : r0.left, t: tm ? +tm[2] : r0.top, w: n.w, h: n.h };
-    let bewegt = false, l = start.l, t = start.t, w = start.w, h = start.h;
-    d.dataset.zieht = "1"; d.classList.add("zieht");
-    try { d.setPointerCapture(e.pointerId); } catch { }
-    const mv = ev => {
-      const dx = ev.clientX - x0, dy = ev.clientY - y0;
-      if (!bewegt && Math.abs(dx) + Math.abs(dy) < 3) return; bewegt = true;
+    const ohr = !!ziel.closest(".zt-ohr");
+    ziehen(n, d, e.clientX, e.clientY, e.pointerId, g, () => {
+      if (ohr) { n.zu = false; speichern(true); aussehen(n, d); }
+      setAktiv(d); ta.focus({ preventScroll: true }); const l = ta.value.length; ta.setSelectionRange(l, l);
+    });
+  }
+
+  /* Verschieben (ohne g) oder Größe ändern (g = Kante/Ecke); klick = Aufruf, wenn nicht bewegt */
+  function ziehen(n, d, x0, y0, pid, g, klick, sofort) {
+    const tm = d.style.transform.match(/translate\(([-\d.]+)px,\s*([-\d.]+)px/), r0 = d.getBoundingClientRect();
+    const start = { l: tm ? +tm[1] : r0.left, t: tm ? +tm[2] : r0.top, w: Math.max(MIN_W, n.w), h: Math.max(MIN_H, n.h) };
+    let bewegt = !!sofort, l = start.l, t = start.t, w = start.w, h = start.h, px = x0, py = y0, raf = 0;
+    d.dataset.zieht = "1"; if (sofort) d.classList.add("zieht");
+    if (g) d.dataset.g = g;
+    try { d.setPointerCapture(pid); } catch { }
+    const anwenden = () => {
+      raf = 0;
+      const dx = px - x0, dy = py - y0;
       if (!g) { l = start.l + dx; t = start.t + dy; }
       else {
-        if (g.includes("e")) w = Math.max(90, start.w + dx);
-        if (g.includes("s")) h = Math.max(50, start.h + dy);
-        if (g.includes("w")) { w = Math.max(90, start.w - dx); l = start.l + start.w - w; }
-        if (g.includes("n")) { h = Math.max(50, start.h - dy); t = start.t + start.h - h; }
+        if (g.includes("e")) w = Math.max(MIN_W, start.w + dx);
+        if (g.includes("s")) h = Math.max(MIN_H, start.h + dy);
+        if (g.includes("w")) { w = Math.max(MIN_W, start.w - dx); l = start.l + start.w - w; }
+        if (g.includes("n")) { h = Math.max(MIN_H, start.h - dy); t = start.t + start.h - h; }
         d.style.width = w + "px"; d.style.height = h + "px"; d.classList.toggle("klein", w < 150);
       }
       d.style.transform = `translate(${l}px,${t}px)`;
     };
+    const mv = ev => {
+      px = ev.clientX; py = ev.clientY;
+      if (!bewegt) { if (Math.abs(px - x0) + Math.abs(py - y0) < 4) return; bewegt = true; d.classList.add("zieht"); }
+      if (!raf) raf = requestAnimationFrame(anwenden);
+    };
     const up = () => {
       d.removeEventListener("pointermove", mv); d.removeEventListener("pointerup", up); d.removeEventListener("pointercancel", up);
-      delete d.dataset.zieht; d.classList.remove("zieht");
-      if (!bewegt) { if (!g) $(".zt-text", d).focus(); return; }
-      n.w = Math.round(w); n.h = Math.round(h);
+      if (raf) { cancelAnimationFrame(raf); anwenden(); }
+      delete d.dataset.zieht; delete d.dataset.g; d.classList.remove("zieht");
+      if (!bewegt) { klick?.(); return; }
+      if (g) { n.w = Math.round(w); n.h = Math.round(h); }
       if (!g) {
         const neu = ankerBei(l + 2, t + 2);
         if (neu) { const r = neu.ziel.getBoundingClientRect(); neu.a.fx = (l - r.left) / (r.width || 1); neu.a.fy = (t - r.top) / (r.height || 1); n.a = neu.a; n.wo = woVon(neu.a, neu.ziel); n.h_ = sprung(neu.a); n.weg = false; }
@@ -336,7 +358,7 @@
         const tr = finde(n)[+d.dataset.key.split("#")[1]];
         if (tr) { const r = tr.rect ? tr.rect() : tr.el.getBoundingClientRect(); n.a.fx = (l - r.left) / (r.width || 1); n.a.fy = (t - r.top) / (r.height || 1); }
       }
-      speichern(true); zeichne(); $(".zt-text", d)?.focus();
+      speichern(true); zeichne();
     };
     d.addEventListener("pointermove", mv); d.addEventListener("pointerup", up); d.addEventListener("pointercancel", up);
   }
