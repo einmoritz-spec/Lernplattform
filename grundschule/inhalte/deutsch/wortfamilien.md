@@ -33,6 +33,30 @@ Im Mittelpunkt steht der **Wortstamm**. **Präfixe** (vorangestellte Wortbaustei
 ### Wortkürzung [[gsg 83]]
 Es bleiben einzelne Buchstaben (*ZDF, UFO*), Silben (*Kita, Kripo*) oder ein Wortteil (*Mathe, Limo*) stehen; auch Mischformen (*U-Bahn, O-Saft*).
 
+### Auf einen Blick: Wortbildung [[gsg 126–127]]
+| Zusammensetzung | Beispiel |
+|---|---|
+| Nomen + Nomen = Nomen | Garten + Arbeit = Gartenarbeit |
+| Präposition + Nomen = Nomen | mit + Arbeit = Mitarbeit |
+| Nomen + Fugen-s + Nomen = Nomen | Arbeit + s + Heft = Arbeitsheft |
+| Präposition + Verb = Verb | über + arbeiten = überarbeiten |
+| Adjektiv + Nomen = Nomen | fein + Arbeit = Feinarbeit |
+
+| Ableitung: Präfix | Wortstamm | Endung oder Suffix |
+|---|---|---|
+| | arbeit | en (Endung) |
+| | arbeit | sam (Suffix) |
+| | Arbeit | er (Suffix) |
+| Ver | arbeit | ung (Suffix) |
+| er | arbeit | et (Endung) |
+
+| Wortbaustein | Erklärung | Beispiele |
+|---|---|---|
+| **Präfix** | Präfixe sind Wortbausteine, die nicht selbstständig stehen können. Sie werden einem Wort vorangestellt. Präfixe sind: un-, be-, er-, ver-, miss-, zer-, ent-, ge-, ur- … | unbearbeitet, enttäuschen, Misserfolg |
+| **Fugenzeichen** | Fugenzeichen verbinden Wörter miteinander. Fugenzeichen sind: -e-, -n-, -en-, -es-, -s-, -ens-, -er- | Hundekorb, bärenstark, herzensgut |
+| **Suffix** | Suffixe sind Wortbausteine, die nicht selbstständig stehen können. Sie werden einem Wort nachgestellt. Suffixe sind: -sam, -bar, -ig, -lich, -isch, -los, -heit, -keit, -ung, -in, -er, -en … | arbeitsam, erfolglos, Schönheit |
+| **Endung** | Seine Endung verändert das Verb, je nachdem wie es konjugiert wird. Endungen sind: -e, -st, -t, -en, -te, -test, -ten, -tet | Simon taucht. Wir tauchen. Er spendierte. |
+
 ## Typische Fehler
 - Wörter mit ähnlichem Klang werden fälschlich zur Familie gezählt (*Fahne* gehört nicht zu *fahren*).
 - Vor- und Nachsilben werden falsch geschrieben (*fer-* statt *ver-*).

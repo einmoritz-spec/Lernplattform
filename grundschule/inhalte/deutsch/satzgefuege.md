@@ -40,6 +40,20 @@ Der Relativsatz ist ein Nebensatz, der mit einem **Relativpronomen** (*der, die,
 ### Indirekter Fragesatz [[gsg 122]]
 Er wird mit denselben Fragewörtern eingeleitet wie die direkte Frage oder mit *ob*, ist ein Nebensatz und endet mit **Punkt**: *Wie spät ist es?* → *Ich weiß nicht, wie spät es ist.*
 
+### Auf einen Blick: Satzformen [[gsg 133, 135]]
+| Satzform | Aufbau | Beispiel |
+|---|---|---|
+| **Einfacher Satz** | Hauptsatz | Leo deckt den Tisch. |
+| **Zusammengesetzter Satz** | Hauptsatz + Hauptsatz | Leo deckt den Tisch und seine Schwester holt die Zeitung. |
+| | Hauptsatz + Nebensatz | Leo deckt den Tisch, während seine Schwester die Zeitung holt. |
+
+| Satz | Erklärung | Beispiel |
+|---|---|---|
+| **Hauptsatz** | Der Hauptsatz kann für sich alleine stehen. | Leos Schwester holt die Zeitung. |
+| **Nebensatz** | Der Nebensatz kann nicht für sich alleine stehen. Er wird mit einem Hauptsatz verknüpft. | Leos Schwester holt die Zeitung, weil sie neugierig auf den Sportteil ist. |
+| **Relativsatz** | Der Relativsatz ist ein Nebensatz. Er kann nicht alleine stehen. Er wird durch ein Relativpronomen (bezügliches Fürwort) eingeleitet. Relativpronomen sind der, die, das. | Leos Schwester holt die Zeitung, die schon im Briefkasten liegt. |
+| **Indirekter Fragesatz** | Der indirekte Fragesatz ist ein Nebensatz. Er kann nicht alleine stehen. Eingeleitet wird der mit den gleichen Fragepronomen und Fragewörtern wie der direkte Fragesatz. Am Ende eines indirekten Fragesatzes steht ein Punkt. | Einigt euch, wer den Sportteil zuerst liest. |
+
 ### Im Unterricht
 Satzgefüge machen Texte genauer und abwechslungsreicher als Reihen mit „und dann“. Die Verbstellung am Ende des Nebensatzes ist ein gutes Erkennungszeichen; das Komma lernen Kinder über diese Regel. Bindewörter sind im Arbeitsblatt-Editor **rosa** markiert. [[ohne Beleg]]
 
