@@ -341,7 +341,8 @@ function kLinien(r, vw, P) {
     while (zeilen.length > n && k > .62) { k -= .04; zeilen = wrap(k); }
   }
   const lin = AB.lineatur(art, vw, n, { ohneErweiterung: true });
-  let svg = lin.svg;
+  /* Schreibraum ohne eigene Schreiblinien: die grauen Trennlinien der Felder reichen, Linien kosten nur Platz */
+  let svg = "";
   if (P.c.loes && r.v) zeilen.slice(0, n).forEach((z, i) => { svg += txt((lin.x0 || 0) + 1.5, lin.grund[i], z, { fam: c.fam, size: gs * k, farbe: FARBE.loes }); });
   return { h: lin.h, svg, grund: lin.grund[0] };
 }
@@ -392,9 +393,7 @@ function kTabelle(rows, W, fs, P, stil) {
         const hh = z.h + e;
         for (const ce of z.cells) s += ce.m.zeichne(x + ce.x, y, hh, z.h);
         if (z.cells.length > 1) s += S.linie(x + z.cells[1].x - gut / 2, y + hh * .14, x + z.cells[1].x - gut / 2, y + hh * .86, { farbe: KLINIE, d: .2 });
-        y += hh;
-        /* Trennlinie nur zwischen ausgefüllten Feldern – bei Schreibzeilen trennen die Zeilen selbst, eine zweite Linie stört */
-        if (!z.cells.every(ce => ce.r.leer)) s += S.linie(x, y, x + W, y, { farbe: KLINIE, d: .22 });
+        y += hh; s += S.linie(x, y, x + W, y, { farbe: KLINIE, d: .22 });
       });
       return s;
     },
@@ -564,7 +563,7 @@ function kartenRender(d, c, l) {
       s += `<g transform="translate(${r2(inset)} ${r2(inset)})">${S.rect(.25, .25, G.W - .5, G.H - .5, { farbe: KG, d: .45, rx: ps === 1 ? 5 : 4 })}${res.pl[i].draw()}</g>`;
       const dr = res.drs[i];
       const weg = [dr.box && P.keys.includes(WUSST) && cd.wusst && "Wusstest du", dr.alltag && P.keys.includes("Alltag") && cd.f.has("Alltag") && "Alltag"].filter(Boolean);
-      const lin = P.hatLeer && res.art !== P.artL ? "Lineatur " + (AB.LINEATUR[res.art]?.kurz || res.art) + " statt " + (AB.LINEATUR[P.artL]?.kurz || P.artL) : "";
+      const lin = false && P.hatLeer && res.art !== P.artL ? "Lineatur " + (AB.LINEATUR[res.art]?.kurz || res.art) + " statt " + (AB.LINEATUR[P.artL]?.kurz || P.artL) : "";
       if (c.editor && (weg.length || lin)) {
         /* Hinweis nur im Editor: als kleines Schild auf dem unteren Kartenrand, verdeckt keinen Inhalt */
         const ht = [weg.length && "Kein Platz: " + weg.join(", ") + " entfällt", lin && "Lineatur passt nicht: " + lin].filter(Boolean).join(" · "), hw = txtBreite(ht, { fam: KFAM, size: 6 }) + 3;
