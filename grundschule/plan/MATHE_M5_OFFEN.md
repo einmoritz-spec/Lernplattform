@@ -69,3 +69,5 @@ Webseiten (`web: true`, `seiten: 1`): Mahiko-„Grundlagen“ (schriftliche Zusa
 - Mahiko- und primakom-Quellen haben kein `reihe` (laut Auftrag) und erscheinen deshalb als einzelne Chips im Themenkopf (bei schriftliche-division neun Chips); PIKAS inklusiv/digi werden in „PIKAS (n)“ gebündelt. Ggf. eigene Gruppe „DZLM“ einführen.
 - Keine Code-/Baustein-Änderungen.
 - Screenshots: `/tmp/m5_<thema>.png` (14 Themen), keine pageerror.
+
+- **Nachtrag:** Das KIRA-Blatt schrDiv_Link_1.pdf hat Moritz hochgeladen; es ist als `kirsd` in schriftliche-division eingearbeitet (siehe LANDFIBEL_OFFEN.md). Lizenz weiter unbelegt, daher keine Pop-ups.
