@@ -1,210 +1,272 @@
 # Gretler „Tiere und Pflanzen am Wasser“ einarbeiten – Umsetzungsplan
 
-> **Für die Umsetzung (Sonnet):** Etappe für Etappe abarbeiten, Häkchen `- [ ]` → `- [x]` setzen, nach jeder Etappe committen und pushen. Vorher `plan/FACHBUCH_VORGEHEN.md` und `plan/ORDNUNG_BAUSTEINE.md` lesen – beides gilt hier überall. Bei Unklarheiten Moritz fragen, nichts erfinden. Unsicherheiten laufend in `plan/GRETLER_OFFEN.md` sammeln.
+> **Für die Umsetzung (Sonnet):** Etappe für Etappe abarbeiten, Häkchen `- [ ]` → `- [x]` setzen, nach jeder Etappe committen und pushen. Vorher `plan/FACHBUCH_VORGEHEN.md` und `plan/ORDNUNG_BAUSTEINE.md` lesen – beides gilt hier überall. Unsicherheiten laufend in `plan/GRETLER_OFFEN.md` sammeln. **Etappe 2 ist ein Pilot:** danach Screenshots an Moritz und auf sein Okay warten, erst dann weiter.
 
-**Ziel:** Der Bereich „Tiere und Pflanzen am und im Wasser“ im Sachunterricht wird aus einem Übersichtsthema zu einem vollständigen, fachlich belegten Themenfeld: Lebensräume (stehend, fließend, Küste), Tiergruppen, Pflanzen, Unterrichtsgang ans Wasser – mit Steckbriefen, Fotos, Originalseiten, Artenliste und wenigen wirklich guten Arbeitsblatt-Bausteinen. Moritz soll die Sachanalyse für jede Stunde hier beginnen können.
+**Ziel:** Der Bereich „Tiere und Pflanzen am und im Wasser“ wird vollständig und fachlich belegt – Lebensräume, alle Tier- und Pflanzengruppen des Buches, Unterwegs am Wasser – **ohne dass Seiten überladen werden**. Herzstück ist ein **Arten-Browser** (kleiner Steckbrief-Browser direkt auf der Themenseite), aus dem sich Steckbriefe mit einem Klick als schön gestaltete Karten aufs Arbeitsblatt legen lassen (1, 2 oder 4 pro A4-Seite, ausgefüllt oder zum Ausfüllen).
 
-**Quelle:** Gretler, Thomas (2023): *Tiere und Pflanzen am Wasser.* Franckh-Kosmos, Stuttgart. ISBN 978-3-440-50743-8. 318 S. + Klappen, 572 Farbfotos, rund 415 Artenporträts. Kürzel **`tpw`**.
+**Quelle:** Gretler, Thomas (2023): *Tiere und Pflanzen am Wasser.* Franckh-Kosmos, Stuttgart. ISBN 978-3-440-50743-8. Kürzel **`tpw`**. 327 PDF-Seiten, 572 Fotos, **434 Artporträts** (gezählt).
 
-**Stand:** Plan vom 15.12.2026 (Fable). Freigabe durch Moritz steht noch aus – siehe „Offene Entscheidung“ ganz unten.
+**Stand:** überarbeitet 15.12.2026 (Opus) nach Moritz’ Vorgaben: Fotos ausschneiden und einbauen (Veröffentlichen hat er ausdrücklich freigegeben), genaue Infos aus dem Buch, Steckbriefe als Mini-Browser, Steckbrief-Karten fürs Arbeitsblatt, Bildausschnitte dürfen nie Wichtiges abschneiden. Entwurf: `plan/gretler/entwurf_browser.webp`, `plan/gretler/entwurf_karten.webp`.
 
 ---
 
-## Das Buch in Kürze (schon gesichtet)
+## Das Buch
 
-| Teil | gedruckte S. | Inhalt | Niveau |
+| Teil | gedr. S. | Inhalt | Arten |
 |---|---|---|---|
-| Wasser – ein besonderer Stoff | 5–11 | Wasserverteilung, Kreislauf, Oberflächenspannung, Dichteanomalie, Sauerstoff, pH, Nährstoffe, Gewässertypen | Lehrkraft |
-| Stehende Gewässer | 12–23 | Weiher/Teich/See, Zonierung, Zirkulation im Jahreslauf, Lebensgemeinschaften, Pflanzenzonen, Tümpel, Seentypen, Baggersee, Stausee, Moor, Salzlacken | Lehrkraft |
-| Fließgewässer | 24–33 | Fischregionen (Zeichnung S. 24, Tabelle S. 25), Quellen, Gebirgsbach und Anpassungen an Strömung, Hochwasser/Trockenheit | Lehrkraft |
-| Meeresküsten | 34–45 | Nordsee, Ostsee, offenes Meer, Fels- und Steilküste, Strand und Düne, Watt, Salzwiesen, Helgoland | Lehrkraft |
-| Natur am Wasser erleben | 46–53 | Packliste, Verhaltensregeln, Tier- und Pflanzenbeobachtung, schonender Umgang, Tümpeln, Fernglas, Watt, Spurensuche am Strand (dazu Fototipps – nicht übernehmen) | direkt nutzbar |
-| Säugetiere | 56–63 | 12 Arten | Porträt |
-| Vögel | 64–119 | rund 100 Arten | Porträt |
-| Reptilien und Amphibien | 120–129 | 15 Arten | Porträt |
-| Fische | 130–151 | 44 Arten | Porträt |
-| Wirbellose | 152–241 | rund 140 Arten (Schwämme bis Spinnentiere) | Porträt |
-| Pflanzen | 242–305 | rund 105 Arten (Bäume, Gräser, Blumen nach Blütenfarbe, Farne/Moose/Algen) | Porträt |
-| Klappen | PDF 320–327 | beschriftete Zeichnungen: Aufbau einer Pflanze, Blütenstände, Blattformen, Vogel, Insekt, Schnecke; Gruppenübersicht | direkt nutzbar |
+| Wasser – ein besonderer Stoff | 5–11 | Verteilung, Kreislauf, Oberflächenspannung, Dichteanomalie, Sauerstoff, pH, Nährstoffe, Gewässertypen | – |
+| Stehende Gewässer | 12–23 | Zonen, See im Jahreslauf, Pflanzenzonen, Tümpel, Seentypen, Moor | – |
+| Fließgewässer | 24–33 | Fischregionen (Zeichnung S. 24, Tabelle S. 25), Quelle, Anpassung an Strömung | – |
+| Meeresküsten | 34–45 | Nordsee, Ostsee, Fels-/Steilküste, Strand und Düne, Watt, Salzwiese | – |
+| Natur am Wasser erleben | 46–53 | Packliste, Regeln, Tümpeln, Fernglas, Watt, Spurensuche (Fototipps weglassen) | – |
+| Säugetiere | 56–63 | | 12 |
+| Vögel | 64–119 | | 97 |
+| Reptilien und Amphibien | 120–129 | | 15 |
+| Fische | 130–151 | | 44 |
+| Wirbellose | 152–241 | | 155 |
+| Pflanzen | 242–305 | Bäume 8, Gräser 14, Blumen 67 (nach Blütenfarbe), Farne/Moose/Algen 22 | 111 |
+| Klappen | PDF 320–327 | Zeichnungen: Aufbau einer Pflanze, Blattformen, Blütenstände, Vogel, Insekt, Schnecke; Gruppenübersicht | – |
 
-**Aufbau der Porträts:** linke Seite Fotos mit Nummern (1, 2, 3, auch 1a/1b), rechte Seite Text. Je Art: deutscher Name mit Gewässertyp in Klammern (**S** = stehend, **F** = fließend, **M** = Meeresküste), lateinischer Name, zwei bis drei Kurzmerkmale („›“), dann MERKMALE, VORKOMMEN, LEBENSWEISE, WISSENSWERTES.
+Lebensraum-Kürzel je Art: **S** stehend (255 Arten), **F** fließend (235), **M** Meeresküste (233, davon 152 nur M).
 
-**Seitenversatz:** gedruckte Seite + 1 = PDF-Seite (geprüft: S. 5 = PDF 6, S. 14 = PDF 15, S. 318 = PDF 319). Fotoseite = ungerade gedruckte Seite, Textseite = die gerade Seite danach. Klappen: PDF 320–327. In Etappe 1 an fünf Stellen gegenprüfen, dann `versatz: 1`.
+**Aufbau einer Doppelseite (geprüft!):** Text auf der **geraden** gedruckten Seite, Fotos auf der **ungeraden Seite danach** (S. 56 Text Biber/Bisam/Nutria ↔ S. 57 Fotos). PDF-Seite = gedruckte Seite + 1. Beleg einer Art daher immer `[[tpw 56–57]]`. Die Nummern 1, 2, 3, 1a, 1b auf den Fotos sind **eigene Textobjekte über den Bildern**, die Fotos selbst sind sauber (ohne Ziffern) als eingebettete JPEGs (150 ppi, meist 635 × 355 px quer ≈ 16:9 oder 318 × 355 px halbe Breite) im PDF. Im Text verweisen „(1a)“, „(1b)“ auf Teilfotos (z. B. Biber 1a = gefällte Bäume) → daraus den Bildtitel ableiten.
 
-**Stolperstellen im PDF:** Kopfzeile heißt auf einigen Seiten fälschlich „Kolumne“ (S. 66, 78 u. a.) – Gruppe aus dem Seitenbereich ableiten, nicht aus der Kopfzeile. Tippfehler nicht übernehmen („Berg-Sandglöckchena“, „100-prozentigenigen“, „Äschenrergion“). Doppelnamen („Bisam, Bisamratte“, „Wels, Waller“, „Dorsch, Kabeljau“) → erster Name als Titel, zweiter als Alias in den Schlagworten. Der Breitblättrige Rohrkolben hat kein eigenes Porträt (nur im Text S. 15 erwähnt).
+Porträt-Text: deutscher Name (Gewässerkürzel), lateinischer Name, zwei bis drei Kurzmerkmale („›“), dann MERKMALE, VORKOMMEN, LEBENSWEISE (fehlt bei Pflanzen), WISSENSWERTES. Pflanzen: Familie und Blütezeit stehen in MERKMALE.
 
----
+**Stolperstellen:** Kopfzeile „Kolumne“ auf manchen Seiten (Gruppe aus dem Seitenbereich ableiten). Druckfehler nicht übernehmen, in `GRETLER_OFFEN.md` notieren („Berg-Sandglöckchena“, „100-prozentigenigen“, „Äschenrergion“, „Cardamina amara“ statt *Cardamine*). Doppelnamen („Bisam, Bisamratte“, „Waldiltis, Iltis“, „Nutria, Sumpfbiber“, „Wels, Waller“) → erster Name als Titel, zweiter als Alias (Suche findet beide). Silbentrennungen aus dem Satz („Wasser­nähe“, „f risst“) beim Auslesen bereinigen.
 
-## Bilder und Rechte – so wird es gebaut
-
-Das Buch ist ein Verlagswerk ohne freie Lizenz, die Fotos gehören einzelnen Fotografen und einer Bildagentur (Bildnachweis S. 306–307), das E-Book trägt Moritz’ Transaktions-ID. Es gilt deshalb die Regel aus `FACHBUCH_VORGEHEN.md` („Werke ohne freie Lizenz: kein PDF ins Repo, keine Bilder daraus ausschneiden“). **Es kommt kein Foto und keine Buchseite als Datei ins Repo.**
-
-Damit die Bilder trotzdem überall in der App erscheinen, rendert die App sie **aus dem lokal hinterlegten Buch** (IndexedDB, wie bisher bei „Buch hinterlegen“):
-
-- Im Repo liegt nur eine Koordinatenliste: `daten/buchbilder/tpw.json` – je Bild eine ID `tpw/<S>-<Nr>` (z. B. `tpw/57-2`, bei geteilten Nummern `tpw/57-1a`), PDF-Seite, Ausschnitt (Rechteck in PDF-Punkten), Art, Fotograf laut Bildnachweis.
-- Die App schneidet das Bild im Browser mit pdf.js aus der hinterlegten Datei, legt es als WebP in IndexedDB ab und verwendet es dann wie jedes andere Bild: Steckbrief, Galerie, Arbeitsblatt (Steckbrief, Bild und Wort, Memory), PDF- und Word-Export.
-- Wer das Buch nicht hinterlegt hat (fremde Besucher, geteilte Links), sieht statt des Fotos ein freies Ersatzbild, sofern eines da ist (Etappe 11), sonst einen ruhigen Platzhalter in Kartenfarbe mit dem Gruppensymbol. Kein Erklärtext, nur ein kleines Buch-Symbol mit Hover-Hinweis „Buch hinterlegen“.
-
-Folge für Moritz: einmal pro Gerät (PC, Tablet, Handy) das Buch-PDF hinterlegen – danach ist alles bebildert, auch offline.
-
-Texte: Fakten und Zahlen aus dem Buch, **immer in eigenen, kurzen Formulierungen**. Kein Porträttext wird abgeschrieben oder Satz für Satz umgestellt. Die Originalformulierung liest man über den S.-Link im hinterlegten Buch.
+**Bildnachweis S. 317:** je Foto Fotograf nach Seite + Position (o., m., u., l., r., m.o. …), „Alle übrigen Fotos vom Autor“. Illustrationen: Gottschlich (S. 14), Elzner (S. 12, 15, 24), Lang und Golte-Bechtle, Spohn (Klappen).
 
 ---
 
-## Zielstruktur im Sachunterricht (Bereich `natur`)
+## 1. Ordnung: ein Themenfeld statt elf loser Themen
 
-Ein Übersichtsthema, darunter eigene Themen – nie eine lange Scrollseite. Alle Themen verlinken sich gegenseitig über `[Text](#/thema/sachunterricht/<id>)`.
+Im Bereich „Tiere und Pflanzen“ stehen heute 15 Themen. Elf neue Kacheln würden ihn unübersichtlich machen. Deshalb:
+
+- **Themenfeld „Am und im Wasser“** (`feld: wasser` im Kopf der Themen): Im Bereich erscheint **eine** große Bildkachel „Am und im Wasser“ (führt zur Übersicht `gewaesser`). Suche, Lehrplan-Werkzeug, Perspektivrahmen und Merkliste führen weiter direkt zu jedem einzelnen Thema.
+- Auf jeder Themenseite des Feldes gibt es eine **Feldleiste** als Umschalter in der Unterleiste (aktiver Punkt mit Linie am unteren Rand, ←/→ wechselt, umbrechen statt seitlich scrollen): *Übersicht · Teich und See · Bach und Fluss · Meer und Küste · Unterwegs · Säugetiere · Vögel · Amphibien · Fische · Kleintiere · Pflanzen*. Vorher prüfen, wie Themenseiten Kopfzeile/Unterleiste heute nutzen, und die Feldleiste dort einfügen, ohne das Muster zu brechen.
+- Das Feld ist generisch gebaut (`feld:`), damit später Wald, Wiese oder Garten genauso gebündelt werden können – jetzt aber nur „wasser“ umstellen.
 
 | Thema (`id`) | Status | Buchteile | Kl. |
 |---|---|---|---|
-| Lebensraum Gewässer (`gewaesser`) | überarbeiten: wird Übersicht und Einstieg | tpw 5–11 (Auswahl), 12, 24 + gwf wie bisher | 3–4 |
-| Teich, Weiher, See (`teich-see`) | **neu** | tpw 12–23 | 3–4 |
-| Bach und Fluss (`bach-fluss`) | **neu** | tpw 24–33 | 3–4 |
-| Meer und Küste (`meer-kueste`) | ergänzen | tpw 34–45, 52–53 + Küstenarten | 3–4 |
-| Unterwegs am Wasser (`gewaesser-erkunden`) | **neu** | tpw 46–53 | 1–4 |
-| Säugetiere am Wasser (`saeugetiere-am-wasser`) | **neu** | tpw 56–63 | 3–4 |
-| Wasservögel (`wasservoegel`) | **neu**, mit `voegel` verlinken | tpw 64–119 | 2–4 |
-| Frösche, Kröten, Molche (`amphibien`) | **neu** | tpw 120–129 | 2–4 |
-| Fische (`fische`) | **neu** (Fisch-Steckbriefe aus `gewaesser` ziehen hierher um) | tpw 130–151 | 3–4 |
-| Kleintiere im Wasser (`kleintiere-im-wasser`) | **neu** | tpw 152–241, nur S/F-Arten | 3–4 |
-| Strand und Watt: Funde und Tiere (`strand-watt`) | **neu** | tpw 152–209 (M-Arten), 298–305 (Tange), 52–53 | 3–4 |
-| Pflanzen am und im Wasser (`wasserpflanzen`) | **neu** | tpw 242–305 (S/F-Arten), 15–16 | 2–4 |
-| Wasser (`wasser`) | nur Belege und zwei Ergänzungen | tpw 5–9 | 1–4 |
+| Lebensraum Gewässer (`gewaesser`) | wird Übersicht/Einstieg mit Gesamt-Browser (alle 434 Arten) | tpw 5–12, 24 + gwf | 3–4 |
+| Teich, Weiher, See (`teich-see`) | neu | tpw 12–23 | 3–4 |
+| Bach und Fluss (`bach-fluss`) | neu | tpw 24–33 | 3–4 |
+| Meer und Küste (`meer-kueste`) | ergänzen, **inkl. Strand und Watt** (kein eigenes Thema) | tpw 34–45, 52–53 + alle M-Arten | 3–4 |
+| Unterwegs am Wasser (`gewaesser-erkunden`) | neu | tpw 46–53, Klappen | 1–4 |
+| Säugetiere am Wasser (`saeugetiere-am-wasser`) | neu – **Pilot** | tpw 56–63 | 3–4 |
+| Wasservögel (`wasservoegel`) | neu, Verweis von/zu `voegel` | tpw 64–119 | 2–4 |
+| Frösche, Kröten, Molche (`amphibien`) | neu, inkl. Ringelnatter | tpw 120–129 | 2–4 |
+| Fische (`fische`) | neu, Fisch-Steckbriefe aus `gewaesser` ziehen um | tpw 130–151 | 3–4 |
+| Kleintiere im Wasser (`kleintiere-im-wasser`) | neu, Wirbellose S/F | tpw 152–241 | 3–4 |
+| Pflanzen am und im Wasser (`wasserpflanzen`) | neu, Pflanzen S/F | tpw 242–305 | 2–4 |
+| Wasser (`wasser`) | bleibt im eigenen Bereich, nur belegen/ergänzen | tpw 5–9 | 1–4 |
 
-Bestehende Themen `voegel`, `insekten-bienen`, `nahrungskette`, `tiere-winter`, `schwimmen-sinken`: nur Querverweise setzen, wo es passt (z. B. Überwintern der Fische S. 14 → `tiere-winter`; Nahrungsnetz im See S. 14–15 → `nahrungskette`).
-
-Lehrplan: je Thema die passenden Punkte aus `daten/lehrplaene.json` (Hessen, Thüringen 2015, Sachsen-Anhalt) und die Perspektivrahmen-IDs eintragen; Ausgangspunkt sind die IDs, die heute bei `gewaesser` und `meer-kueste` stehen. Klassenstufen nur so setzen, wie der Lehrplan sie hergibt.
+Jede Themenseite bleibt schlank: Sachinfo (in Unterpunkte gegliedert), Typische Fehler, Für Kinder, **Steckbriefe = Arten-Browser**, Bilder, Aufgaben, Versuche, Ideen, Spiele, Differenzierung, Wortschatz. Keine Artenporträts als Fließtext in der Sachinfo – Arten stehen nur im Browser, im Text verlinkt mit `[[art Biber]]` (öffnet den Browser bei dieser Art).
 
 ---
 
-## Steckbriefe: Kernarten statt Masse
+## 2. Arten-Browser (Steckbriefe als Mini-Browser)
 
-Nicht alle 415 Arten bekommen einen Steckbrief. **Kernarten** sind Arten, die Kinder in Hessen, Thüringen und Sachsen-Anhalt (bzw. auf Klassenfahrt an der Küste) wirklich sehen können, die im Lehrplan oder in gängigen Schulbüchern vorkommen oder die schon im Portal stehen. Alle übrigen Arten stehen in der **Artenliste** des Themas (siehe unten).
+Entwurf: `plan/gretler/entwurf_browser.webp`.
 
-Vorschlag Kernarten – beim Lesen der Kapitel prüfen, Namen exakt wie im Buch:
+**Einbinden:** im Abschnitt „Steckbriefe“ eines Themas nur eine Zeile, z. B. `:::artenbrowser tpw gruppe=Säugetiere` oder `:::artenbrowser tpw lebensraum=M` (Meer und Küste: alle Küstenarten aller Gruppen). In `gewaesser`: `:::artenbrowser tpw` (alles).
 
-- **Säugetiere am Wasser (9):** Biber, Bisam, Nutria, Wanderratte, Schermaus, Wasserspitzmaus, Wasserfledermaus, Fischotter, Iltis. → `meer-kueste`: Seehund, Kegelrobbe, Schweinswal.
-- **Wasservögel (33):** Höckerschwan, Graugans, Kanadagans, Nilgans, Stockente, Reiherente, Tafelente, Gänsesäger, Haubentaucher, Zwergtaucher, Kormoran, Graureiher, Silberreiher, Rohrdommel, Weißstorch, Schwarzstorch, Kranich, Seeadler, Fischadler, Rohrweihe, Blässhuhn, Teichhuhn, Kiebitz, Flussregenpfeifer, Lachmöwe, Flussseeschwalbe, Eisvogel, Wasseramsel, Uferschwalbe, Teichrohrsänger, Bachstelze, Gebirgsstelze, Rohrammer. → `meer-kueste` (17): Brandgans, Eiderente, Ringelgans, Weißwangengans, Löffler, Austernfischer, Säbelschnäbler, Sandregenpfeifer, Knutt, Alpenstrandläufer, Rotschenkel, Brachvogel, Silbermöwe, Sturmmöwe, Küstenseeschwalbe, Basstölpel, Trottellumme.
-- **Amphibien und Ringelnatter (alle 15):** Ringelnatter, Feuersalamander, Bergmolch, Kammmolch, Teichmolch, Gelbbauchunke, Wechselkröte, Kreuzkröte, Knoblauchkröte, Erdkröte, Grasfrosch, Moorfrosch, Kleiner Wasserfrosch, Teichfrosch, Laubfrosch.
-- **Fische (24 + 10):** Lachs, Bachforelle, Regenbogenforelle, Äsche, Aal, Hecht, Barbe, Karpfen, Karausche, Schleie, Brachse, Döbel, Rotauge, Rotfeder, Moderlieschen, Elritze, Gründling, Bitterling, Groppe, Dreistachliger Stichling, Wels, Kaulbarsch, Flussbarsch, Zander. → `meer-kueste`: Hering, Dorsch, Makrele, Scholle, Flunder, Seezunge, Steinbutt, Hornhecht, Kleingefleckter Katzenhai, Seeskorpion.
-- **Kleintiere im Wasser (ca. 40):** Süßwasserpolyp, Schlammröhrenwurm, Medizinischer Blutegel, Hundeegel, Spitzschlammschnecke, Posthornschnecke, Flussnapfschnecke, Gemeine Teichmuschel, Malermuschel, Flussperlmuschel, Dreikantmuschel, Wasserfloh, Wasserassel, Flussflohkrebs, Edelkrebs, Kamberkrebs, Steinkrebs, Gemeine Eintagsfliege, Blauflügel-Prachtlibelle, Gebänderte Prachtlibelle, Frühe Adonislibelle, Hufeisen-Azurjungfer, Blaugrüne Mosaikjungfer, Große Königslibelle, Großer Blaupfeil, Vierfleck, Plattbauch, Steinfliege (Uferfliege), Gemeiner Teichläufer, Großer Bachläufer, Wasserskorpion, Stabwanze, Rückenschwimmer, Große Ruderwanze, Gelbrandkäfer, Großer Kolbenwasserkäfer, Stechmücke, Zuckmücken, Kriebelmücken, Köcherfliege, Wasserspinne, Gerandete Jagdspinne.
-- **Strand und Watt (ca. 30):** Ohrenqualle, Gelbe Haarqualle, Kompassqualle, Pferdeaktinie, Wattwurm, Bäumchenröhrenwurm, Raue und Flache Strandschnecke, Wellhornschnecke, Glatte Wattschnecke, Pantoffelschnecke, Miesmuschel, Pazifische Auster, Essbare Herzmuschel, Sandklaffmuschel, Baltische Plattmuschel, Gewöhnliche Seepocke, Strandfloh, Schlickkrebs, Nordseegarnele, Einsiedlerkrebs, Taschenkrebs, Gewöhnlicher Seestern, Strandseeigel, Gemeiner Tintenfisch, Blasentang, Sägetang, Knotentang, Zuckertang, Fingertang, Meersalat.
-- **Pflanzen am und im Wasser (ca. 35):** Schwarz-Erle, Silber-Weide, Schwarz-Pappel, Schilfrohr, Rohr-Glanzgras, Steife Segge, Scheidiges Wollgras, Kleine Wasserlinse, Ästiger Igelkolben, Krauses Laichkraut, Raues Hornblatt, Kalmus, Tannenwedel, Gewöhnliches Pfeilkraut, Krebsschere, Echte Brunnenkresse, Bitteres Schaumkraut, Weiße Seerose, Gelbe Teichrose, Schwanenblume, Echtes Mädesüß, Fieberklee, Wasserschierling, Sumpf-Dotterblume, Sumpf-Schwertlilie, Blut-Weiderich, Drüsiges Springkraut, Echter Baldrian, Wasser-Minze, Wasser-Knöterich, Bachbungen-Ehrenpreis, Teich-Schachtelhalm, Torfmoos, Gewöhnliches Quellmoos, Armleuchteralge. → `meer-kueste` (16): Strandhafer, Strandroggen, Englisches Schlickgras, Europäischer Queller, Echtes Seegras, Strand-Aster, Strandflieder, Stranddistel, Strand-Grasnelke, Strand-Beifuß, Salzmiere, Meersenf, Sanddorn, Kartoffel-Rose, Dünen-Rose, Besenheide.
+**Desktop/Tablet quer:** ein fester Rahmen (Höhe ca. 70 % des Fensters, max. 640 px), die Seite wächst also nicht mit der Artenzahl.
+- links schmale Liste der Untergruppen (eine Ebene, mit Anzahl, mit ‹ einklappbar; ↑/↓ wie Seitenleiste). Untergruppen je Thema fest im Plan unten.
+- oben Suche (über Name, Alias, Latein) und Filter-Chips: *Teich/See · Bach/Fluss · Meer* (aus S/F/M), *★ Häufig* (Kernarten), bei Pflanzen zusätzlich die fünf Blütenfarben des Buches. Im Thema passende Chips vorausgewählt.
+- Mitte Kachelraster: Foto, Name, kleine Lebensraum-Marken; Kernarten zuerst, sonst Buchreihenfolge.
+- rechts klappt der Steckbrief auf (Raster rückt zusammen): Kopf mit Artikel, Name, Latein, „S. 56–57“ klein oben rechts; Fotos nebeneinander in ihrem Seitenverhältnis (a/b als Paar) mit Fotograf winzig darunter; Felder (siehe 3.); „Wusstest du?“-Kasten; unten **Aufs Blatt**, ☆ Merken, ‹ › blättern (←/→, Esc schließt). Klick aufs Foto: Vollbild.
+- **Auswahlmodus:** Häkchen auf der Kachel (erscheint beim Hovern; Strg-Klick/Shift-Klick wählt mehrere). Unten schwebt eine Leiste „3 ausgewählt · pro Seite 1 | 2 | 4 · ausgefüllt | zum Ausfüllen · Aufs Arbeitsblatt“. Das legt **einen** Steckbrief-Baustein mit genau diesen Arten auf das gerade bearbeitete Blatt (gleicher Weg wie „aufs Arbeitsblatt“ bei Aufgaben) bzw. öffnet ein neues Blatt.
+- Link auf eine Art: `#/thema/sachunterricht/fische?art=tpw-bachforelle` (Teilen, Suche „f“, `[[art …]]`).
 
-Zusammen rund 230 Steckbriefe.
+**Handy:** Untergruppen und Filter als wischbare Chip-Zeilen oben, 3 Kacheln pro Reihe, Steckbrief als Vollbild-Blatt mit Wischen zum Blättern; Auswahlleiste unten.
 
-**Form** (Block `:::steckbrief Name [[tpw S]]` wie bei den Fibeln), Felder einheitlich:
+**Galerie:** alle Fotos im Bildbrowser unter „Am und im Wasser → Gruppe“, Titel = Artname (+ Bildtitel bei a/b).
+
+---
+
+## 3. Steckbrief-Daten
+
+**Eine Datei pro Gruppe:** `inhalte/arten/tpw/<gruppe>.md` (saeugetiere, voegel, amphibien, fische, wirbellose, pflanzen) mit `:::steckbrief`-Blöcken; `build.py` sammelt sie nach `daten/arten/tpw.json` und in `steckbrief-daten.js`. Themen-Dateien enthalten keine Steckbrief-Blöcke für tpw-Arten mehr.
 
 ```
-:::steckbrief Biber [[tpw 58]]
-Art: Der
+:::steckbrief Biber [[tpw 56–57]]
+id: tpw-biber
+Art: der
 Latein: Castor fiber
-bild: buch:tpw/57-1
-gruppe: Säugetiere am Wasser
-Gewässer: stehend, fließend
-Größe: …            (aus MERKMALE, Zahl exakt)
-Erkennen: …         (die „›“-Kurzmerkmale, in eigenen Worten, höchstens zwei)
-Vorkommen: …
-Nahrung: …          (nur wenn das Buch sie nennt)
-Text: …             (ein bis zwei eigene Sätze: das, was Kinder staunen lässt)
+gruppe: Säugetiere
+untergruppe: Nagetiere
+lebensraum: S, F
+kern: ja
+bild: sachunterricht/tpw/saeugetiere/biber-1b.webp, sachunterricht/tpw/saeugetiere/biber-1a.webp
+bildtitel: Biber, gefällte Bäume
+Größe: 80–100 cm
+Aussehen: dunkelbraunes Fell, breiter, flacher Schwanz („Kelle“), Schwimmhäute an den Hinterfüßen
+Lebt: in Auwäldern an Bächen und Flüssen, an Seen mit Bäumen
+Frisst: Pflanzen
+Alltag: lebt als Familie, nachts und in der Dämmerung unterwegs
+Wusstest du: Mit seinen Dämmen staut der Biber das Wasser. So liegt der Eingang seiner Burg immer unter Wasser.
+Erkennen: „Flussbaumeister“ · schwimmt und taucht gut · meißelförmige Schneidezähne
+Mehr: Familie aus Eltern und ein- bis zweijährigen Jungen; tagsüber im Bau; fällt im Herbst Bäume für Wintervorräte
 :::
 ```
 
-- `Gewässer:` aus den Buchstaben S/F/M, ausgeschrieben. Daraus entsteht der Filter und der Baustein „Wer lebt wo?“.
-- Giftige oder gefährliche Arten (Wasserschierling, Gelbe Haarqualle, Kreuzkröte-Hautsekret …) bekommen das Feld `Achtung:` – nur mit Beleg aus dem Buch.
-- Eingeschleppte Arten (Nutria, Bisam, Kanadagans, Nilgans, Kamberkrebs, Dreikantmuschel, Drüsiges Springkraut, Pazifische Auster …) bekommen `Herkunft:`, wenn das Buch sie nennt.
-- **Doppelte Arten:** Gibt es schon einen Steckbrief aus der Gewässerfibel (Forelle, Lachs, Aal, Wels, Zander, Karpfen, Flussbarsch, Edelkrebs, Fischotter, Kormoran, Fischadler, Hering, Scholle, Makrele, Miesmuschel, Ohrenqualle, Schweinswal, Kegelrobbe, Nordseegarnele …), bleibt **ein** Steckbrief mit beiden Belegen `[[gwf 50–51]] [[tpw 132]]`. Zeichnung der Fibel bleibt erstes Bild, das Buchfoto wird zweites. Weichen Zahlen ab (Länge, Alter), beide mit Quelle nennen und in `GRETLER_OFFEN.md` eintragen – keine Kinderaufgabe zu diesem Wert.
+**Felder (immer in dieser Reihenfolge, nur was das Buch hergibt):**
+- Tiere: `Größe` (Zahl exakt, wie im Buch: Länge, bei Vögeln Länge/Spannweite, bei Muscheln Schalenlänge) · `Aussehen` · `Lebt` (Vorkommen) · `Frisst` · `Alltag` (Lebensweise, 1–2 Fakten) · `Wusstest du` (ein Fakt aus WISSENSWERTES) · optional `Herkunft` (eingeschleppt), `Achtung` (giftig, brennt, geschützt – nur mit Beleg).
+- Pflanzen: `Größe` (Höhe) · `Aussehen` (Blätter, Stängel) · `Blüte` (Farbe, Blütezeit) · `Wächst` · `Wusstest du` · optional `Achtung`, `Herkunft`.
+- `Erkennen`: die „›“-Kurzmerkmale des Buches. `Mehr`: weitere Fakten aus dem Porträt, nur im Browser (Lehrkraft), nie auf Kinderkarten.
 
-**Artenliste:** Am Ende jedes Themas ein Block `:::artenliste tpw` – zugeklappt, mit Suche, zweispaltig: Name, Gewässer-Kürzel als kleine Marken, „S.“-Link ins Buch. Enthält **alle** Arten der Gruppe aus dem Buch (auch die ohne Steckbrief; Kernarten springen zum Steckbrief). Datenbasis: `daten/buchbilder/tpw.json` bzw. eine daraus erzeugte `daten/arten/tpw.json` (Name, Latein, Gruppe, S/F/M, Seite) – per Skript aus dem PDF, nicht von Hand.
+**Text-Regel:** Fakten und Zahlen genau wie im Buch, Sinn nie verändert, nichts dazuerfunden. Felder `Größe` bis `Wusstest du` sind **kurz und kindgerecht** (Kl. 3–4 lesbar, keine Fachwörter wie „rhombisch-oval“, „Neozoon“ – stattdessen „stammt aus Nordamerika“). Den Porträttext nicht Satz für Satz abschreiben; das vollständige Original öffnet der „S.“-Link im hinterlegten Buch. Fehlt eine Angabe im Buch (z. B. Nahrung bei manchen Arten), bleibt das Feld weg – nicht ergänzen.
+
+**Kernarten (`kern: ja`)** = Arten, die Kinder in Hessen, Thüringen, Sachsen-Anhalt bzw. auf Klassenfahrt an Nord-/Ostsee wirklich sehen können oder die im Lehrplan/gängigen Schulbüchern vorkommen. Sie stehen im Browser vorn, bilden die Bildsätze und den Chip „★ Häufig“. Vorschlag (beim Lesen prüfen, Namen exakt wie im Buch):
+- **Säugetiere:** Biber, Bisam, Nutria, Wanderratte, Schermaus, Wasserspitzmaus, Wasserfledermaus, Fischotter, Waldiltis, Seehund, Kegelrobbe, Schweinswal.
+- **Vögel:** Höckerschwan, Graugans, Kanadagans, Nilgans, Stockente, Reiherente, Tafelente, Gänsesäger, Haubentaucher, Zwergtaucher, Kormoran, Graureiher, Silberreiher, Rohrdommel, Weißstorch, Schwarzstorch, Kranich, Seeadler, Fischadler, Rohrweihe, Blässhuhn, Teichhuhn, Kiebitz, Flussregenpfeifer, Lachmöwe, Flussseeschwalbe, Eisvogel, Wasseramsel, Uferschwalbe, Teichrohrsänger, Bachstelze, Gebirgsstelze, Rohrammer; Küste: Brandgans, Eiderente, Ringelgans, Weißwangengans, Austernfischer, Säbelschnäbler, Sandregenpfeifer, Alpenstrandläufer, Rotschenkel, Großer Brachvogel, Silbermöwe, Sturmmöwe, Küstenseeschwalbe.
+- **Amphibien/Reptilien:** alle 15.
+- **Fische:** Lachs, Bachforelle, Regenbogenforelle, Äsche, Aal, Hecht, Barbe, Karpfen, Karausche, Schleie, Brachse, Döbel, Rotauge, Rotfeder, Moderlieschen, Elritze, Gründling, Bitterling, Groppe, Dreistachliger Stichling, Wels, Kaulbarsch, Flussbarsch, Zander; Meer: Hering, Dorsch, Makrele, Scholle, Flunder, Hornhecht.
+- **Kleintiere S/F:** Süßwasserpolyp, Medizinischer Blutegel, Spitzschlammschnecke, Posthornschnecke, Flussnapfschnecke, Gemeine Teichmuschel, Malermuschel, Dreikantmuschel, Wasserfloh, Wasserassel, Flussflohkrebs, Edelkrebs, Kamberkrebs, Eintagsfliege, Blauflügel-Prachtlibelle, Gebänderte Prachtlibelle, Frühe Adonislibelle, Hufeisen-Azurjungfer, Blaugrüne Mosaikjungfer, Große Königslibelle, Großer Blaupfeil, Vierfleck, Plattbauch, Steinfliege, Gemeiner Wasserläufer/Teichläufer, Wasserskorpion, Stabwanze, Rückenschwimmer, Große Ruderwanze, Gelbrandkäfer, Kolbenwasserkäfer, Stechmücke, Köcherfliege, Wasserspinne, Gerandete Jagdspinne.
+- **Strand und Watt:** Ohrenqualle, Gelbe Haarqualle, Kompassqualle, Wattwurm, Strandschnecken, Wellhornschnecke, Wattschnecke, Pantoffelschnecke, Miesmuschel, Pazifische Auster, Herzmuschel, Sandklaffmuschel, Seepocke, Strandfloh, Nordseegarnele, Einsiedlerkrebs, Strandkrabbe, Taschenkrebs, Seestern, Strandseeigel, Tintenfisch (Schulp), Blasentang, Sägetang, Meersalat.
+- **Pflanzen:** Schwarz-Erle, Silber-Weide, Schilfrohr, Rohr-Glanzgras, Seggen, Wollgras, Kleine Wasserlinse, Igelkolben, Laichkraut, Hornblatt, Kalmus, Tannenwedel, Pfeilkraut, Krebsschere, Brunnenkresse, Bitteres Schaumkraut, Weiße Seerose, Gelbe Teichrose, Schwanenblume, Mädesüß, Fieberklee, Wasserschierling, Sumpf-Dotterblume, Sumpf-Schwertlilie, Blut-Weiderich, Drüsiges Springkraut, Baldrian, Wasser-Minze, Bachbungen-Ehrenpreis, Schachtelhalm, Torfmoos, Quellmoos; Küste: Strandhafer, Queller, Seegras, Strand-Aster, Strandflieder, Stranddistel, Grasnelke, Meersenf, Sanddorn, Kartoffel-Rose.
+
+**Doppelte Arten:** Gibt es schon einen Steckbrief aus der Gewässerfibel (`gwf`: Forelle, Lachs, Aal, Wels, Zander, Karpfen, Flussbarsch, Blaufelchen, Edelkrebs, Fischotter, Kormoran, Fischadler, Hering, Scholle, Makrele, Miesmuschel, Ohrenqualle, Schweinswal, Kegelrobbe, Nordseegarnele …), bleibt **ein** Eintrag mit beiden Belegen `[[tpw 132–133]] [[gwf 50–51]]`: Buchfoto als erstes Bild, Fibel-Zeichnung als weiteres (schön für Bild-und-Wort). Weichen Zahlen ab, beide mit Quelle nennen, in `GRETLER_OFFEN.md` eintragen, keine Kinderaufgabe zu diesem Wert. Fibel-Arten ohne tpw-Porträt (z. B. Blaufelchen) wandern als normale Einträge in den Browser.
+
+---
+
+## 4. Fotos: ausschneiden und **nie unschön beschneiden**
+
+**Ausschneiden** (`tools/fachbuch/buchfotos.py tpw <pdf>`, PyMuPDF): je Fotoseite die eingebetteten Bilder direkt aus dem PDF holen (kein Neu-Rendern → keine Ziffern, volle Originalqualität), über die Lage der Nummern-Etiketten (1, 1a …) im Bildrahmen der Art auf der Textseite **davor** zuordnen, als WebP nach `bilder/sachunterricht/tpw/<gruppe>/<art>[-1a|-1b].webp`, Fotograf aus dem Bildnachweis (Seite + Position) in die Bilddaten. Erwartung ≈ 513 Porträtfotos. Einführungskapitel (S. 5–53, ≈ 65 Fotos) mit Bildunterschrift als Titel für die Lebensraum-Themen; Fotos mit erkennbaren Personen auslassen. Bereits erprobt an S. 56–63: Zuordnung über Etikett-im-Rahmen funktioniert, Fotos sind sauber.
+
+**Grundsatz:** Die Fotos werden **unbeschnitten** gespeichert. Jeder Rahmen in der App richtet sich nach dem Foto, nicht umgekehrt.
+
+1. **Motiv-Rahmen je Foto:** in `daten/arten/tpw-motive.json` ein Rechteck (x, y, b, h in %) um alles, was zur Art gehört und nicht fehlen darf – ganzer Körper mit Schwanz, Beinen, Schnabel, Fühlern; bei Pflanzen Blüte **und** typische Blätter. Erfassen: Kontaktbögen mit 10-%-Raster, je 12 Fotos, Rahmen eintragen; danach Kontrollbogen mit eingezeichneten Rahmen ansehen und korrigieren. Fotos, bei denen das Motiv fast das ganze Bild füllt, bekommen `voll` (darf gar nicht beschnitten werden).
+2. **Rahmenregel (überall: Kachel, Steckbrief, Karte, Galerie-Vorschau, Bild-und-Wort, Memory, Domino):** Ein fester Rahmen darf das Foto nur so weit beschneiden, dass der Motiv-Rahmen plus 5 % Luft vollständig sichtbar bleibt. Reicht das nicht, wird **nicht weiter beschnitten**, sondern das Layout weicht aus (anderes Seitenverhältnis des Rahmens, Foto vollständig mit ruhigem Hintergrund aus einer aus dem Foto abgeleiteten hellen Farbe). Eine gemeinsame Funktion `Bildausschnitt(foto, rahmenB, rahmenH)` für App und Arbeitsblatt (SVG `viewBox`/`preserveAspectRatio`), damit es überall gleich ist.
+3. **Kartenlayouts wählen nach Fotoformat:** quer (≈ 16:9, die meisten), halbbreit (≈ 9:10, die a/b-Fotos), Paar (1a + 1b nebeneinander). Kein Hochformat in einen Querrahmen pressen.
+4. **Von Hand nachjustieren:** Im Arbeitsblatt Foto anklicken → Ausschnitt verschieben/zoomen; der Motiv-Rahmen ist die Grenze (weiter rein geht nicht, man sieht ihn dabei dünn). „Foto wechseln“: 1a/1b/beide/Fibel-Zeichnung. Wird im Blatt gespeichert.
+5. **Prüfung:** Skript `tools/fachbuch/ausschnitt_pruefen.py` rendert jede Art in Kachel, Steckbrief und allen Kartenformaten (1/2/4, ausgefüllt/leer) als Kontaktbögen nach `/tmp` und prüft rechnerisch, dass jeder Motiv-Rahmen ganz im sichtbaren Bereich liegt. Jeder Bogen wird angesehen; Funde sofort korrigieren.
+
+---
+
+## 5. Steckbrief-Karten fürs Arbeitsblatt
+
+Entwurf: `plan/gretler/entwurf_karten.webp` (2 pro Seite ausgefüllt, 4 pro Seite zum Ausfüllen). Eigenes Design, unabhängig vom bisherigen Waldfibel-Stil; der bestehende Steckbrief-Baustein (`bausteine-steckbrief.js`) bekommt dafür die neue Darstellung **„Karte“** (Fibel-Steckbriefe behalten ihre alte).
+
+**Aufbau einer Karte:** feiner grüner Rahmen, abgerundet · Foto(s) ungeschnitten nach Abschnitt 4, Fotograf winzig darunter · Zeile „STECKBRIEF“ in Sperrschrift mit Lebensraum-Marken (Teich/See, Bach/Fluss, Meer – zutreffende grün, andere blass) · Artikel klein + Name groß in der Serifenschrift, Latein darunter (abschaltbar) · Felder als Tabelle: Feldname in kleinen grünen Großbuchstaben links, Inhalt rechts, feine Trennlinien · „Wusstest du?“-Kasten mit Glühbirne · Quelle in einer Zeile unten auf der Seite (nicht je Karte).
+
+**Formate (Blatt A4 hoch, Karten füllen die Seite exakt, zwei Bausteine nebeneinander gleichen sich an):**
+- **1 pro Seite:** großes Foto oben über die volle Breite (Paar bei a/b), darunter Kopf, Felder zweispaltig, „Wusstest du?“, optional Zeichenfeld.
+- **2 pro Seite** (Karte quer, halbe Seite): links Foto in seinem Seitenverhältnis, darunter „Wusstest du?“, wenn Platz ist; rechts Kopf und Felder.
+- **4 pro Seite** (Karte hoch, Viertel): Foto oben über die Kartenbreite, darunter Kopf und Felder.
+- Option Schnittlinien (gestrichelt, zum Ausschneiden als Sammelkarten) und Rückseite leer/Notizlinien.
+
+**Inhalt einstellbar:**
+- *Ausgefüllt* · *Zum Ausfüllen* (Schreiblinien in der Lineatur des Blattes, Lösung auf dem Lösungsblatt in passender Größe) · *Gemischt* (je Feld wählbar: vorgegeben/leer) · *Forscherkarte* (Foto + Name, alle Felder leer, Feld „Das finde ich spannend“) · *Ohne Foto* (Rahmen „Male das Tier“).
+- Felder einzeln an/aus (Standard: Größe, Aussehen, Lebt, Frisst, Wusstest du; bei 4 pro Seite ohne „Wusstest du“), Latein an/aus, Lebensraum-Marken an/aus, Foto wechseln.
+- Eigene Karte: Name, Felder, eigenes Foto (Pflicht laut Baustein-Regeln „eigene Inhalte immer möglich“).
+
+**Satzregeln (muss immer klappen):** Alle Karten einer Seite haben **dieselbe** Schriftgröße – die größte, bei der auf jeder Karte alles passt (zwischen 9 und 13 pt; beim 4er-Format ab 8,5 pt). Übrige Höhe wird gleichmäßig auf die Feldzeilen verteilt, nie als Lücke unter dem letzten Feld und nie zwischen Kopf und Feldern. Passt etwas selbst bei Mindestgröße nicht, entfällt zuerst „Wusstest du“, dann „Alltag“ – sichtbar markiert im Editor, nie abgeschnitten. Lange Namen (z. B. „Blauflügel-Prachtlibelle“) verkleinern nur den Namen. Lesehilfe (Silben, farbig) und Übersetzung der Feldnamen/Aufgabenzeile wie bei allen Bausteinen; PDF- und Word-Export (Bild + Textfelder) prüfen.
+
+**Im Baustein-Browser:** Fach SU → „Am und im Wasser“ → „Steckbrief-Karten“; Auswahl der Arten im Pop-up mit Fotos (gruppiert, Suche, Kernarten zuerst), kein langer Listeneintrag pro Art.
+
+---
+
+## 6. Inhalte je Thema (Sachinfo, Kinder, Aufgaben)
+
+Laut `FACHBUCH_VORGEHEN.md` Schritt 2, Belege gebündelt hinter `###`-Überschriften. Sachinfo darf Fachwissen enthalten, „Für Kinder“ und Aufgaben nicht. Alpen-, Bodensee- und Neusiedler-See-Beispiele nicht als Normalfall für HE/TH/ST darstellen.
+
+- **`gewaesser` (Übersicht):** Was ist ein Gewässer, stehend/fließend/Übergang (S. 10), Speichern ↔ Transportieren, Wegweiser-Kacheln zu allen Feldthemen, Gesamt-Browser. Ausführliche Abschnitte (Zonen, Quelle bis Mündung, Wanderfische, Fischerei) ziehen mit gwf-Belegen in `teich-see`, `bach-fluss`, `fische` – nichts geht verloren (Diff-Abgleich). Widerspruch gwf „Fluss ab 150 cm Tiefe und 5 m Breite“ ↔ tpw S. 26 „Übergang fließend, meist bei 5 m Breite“ → Kinderaufgabe entschärfen, notieren. Bisherige „ohne Beleg“-Stellen gegen das Buch prüfen.
+- **`wasser`:** belegen und ergänzen: Wasserverteilung (S. 5), Oberflächenspannung als Lebensraum (S. 7), Dichteanomalie/Überleben unter dem Eis (S. 8), kaltes Wasser enthält mehr Sauerstoff (S. 8–9).
+- **`teich-see`:** Tümpel, Weiher, Teich, See; Ufer-/Freiwasser-/Tiefenzone; See im Jahreslauf (vier Schritte); Pflanzenzonen vom Erlenbruch bis unter Wasser (S. 15–16); Tümpel als Laichgewässer; Baggersee, Stausee, Moor kurz; Seentypen nur als Tabelle in der Sachinfo; Überdüngung. Browser: `lebensraum=S`, Untergruppen Säugetiere · Vögel · Amphibien · Fische · Kleintiere · Pflanzen.
+- **`bach-fluss`:** Quelle, Ober-/Mittel-/Unterlauf, Mündung; Fischregionen als Tabelle (Werte exakt nach S. 25, Hinweis „Grenzen fließend“); **Anpassung an Strömung** (S. 26–30); Hochwasser/Trockenheit; verbaute Flüsse, Fischtreppen. Browser: `lebensraum=F`.
+- **`meer-kueste`:** Nordsee ↔ Ostsee (Salzgehalt, Gezeiten), Fels-/Steilküste, Helgoland, Strand und Düne, **Watt**, Salzwiese, **Strandfunde/Spülsaum** (S. 52–53). Browser: `lebensraum=M`, Untergruppen Säugetiere · Vögel · Fische · Quallen und Würmer · Schnecken und Muscheln · Krebse · Stachelhäuter · Tange · Pflanzen.
+- **`gewaesser-erkunden`:** Packliste als Checkliste, Verhaltensregeln, Tümpeln (Kescher, Becherlupe, weiße Schale), schonend beobachten und zurücksetzen, Fernglas, Spurensuche am Strand. Sicherheit/Aufsicht/Amphibienschutz nur soweit belegt, sonst `[[ohne Beleg]]` und in die Offen-Liste. Klappen-Zeichnungen zum Bestimmen (siehe 7).
+- **`saeugetiere-am-wasser`:** Biber als Baumeister, Fischotter, Vergleich Biber ↔ Bisam ↔ Nutria (Tabelle: Größe, Schwanz, Herkunft, was beim Schwimmen zu sehen ist – S. 56). Untergruppen: Nagetiere · Spitzmaus und Fledermaus · Marder · Robben und Wale.
+- **`wasservoegel`:** Gründeln ↔ Tauchen, Schwimmhäute, Schnabel und Nahrung, Zugvögel/Wintergäste, Brüten im Schilf (nur aus den Porträts belegt). Untergruppen wie im Buch: Schwäne und Gänse · Enten und Säger · Taucher und Kormoran · Reiher, Störche, Kranich · Greifvögel · Rallen · Watvögel · Möwen und Seeschwalben · Singvögel.
+- **`amphibien`:** Frosch/Kröte/Unke/Molch/Salamander unterscheiden, vom Laich zum Frosch (aus `gewaesser`), Krötenwanderung, Ringelnatter. Untergruppen: Froschlurche · Schwanzlurche · Reptilien.
+- **`fische`:** Kiemen und Sauerstoff (S. 9, Werte Forelle ↔ Karpfen nur in der Sachinfo), Fische im Winter (S. 14), Friedfisch ↔ Raubfisch, Wanderfische, Leitfische (Verweis `bach-fluss`). Untergruppen: Lachse und Forellen · Karpfenfische · Barsche · Weitere · Meeresfische.
+- **`kleintiere-im-wasser`:** Larve ↔ erwachsenes Tier, Atmen unter Wasser, Leben auf der Wasserhaut, Anpassung an Strömung. **Kein** erfundenes Güteklassen-Schema: nur Aussagen, die bei einzelnen Arten stehen; bestehende Gewässergüte-Aufgabe bleibt `[[ohne Beleg]]`. Untergruppen: Libellen · Wanzen · Käfer · Larven im Bach · Mücken · Schnecken · Muscheln · Krebse · Würmer und Egel · Spinnen · Weitere.
+- **`wasserpflanzen`:** nach Zone gegliedert (Ufergehölze · Röhricht und Seggen · Schwimmblattpflanzen · Unterwasserpflanzen · Bachpflanzen · Moor), Blütenfarben als Filter-Chips. Giftpflanzen mit `Achtung`.
+
+Querverweise setzen zu `voegel`, `insekten-bienen`, `nahrungskette`, `tiere-winter`, `schwimmen-sinken`. Lehrplan- und Perspektivrahmen-IDs je Thema aus `daten/lehrplaene.json`, ausgehend von den heutigen IDs bei `gewaesser`/`meer-kueste`.
+
+---
+
+## 7. Zeichnungen aus dem Buch
+
+Mit `tools/fachbuch/abbildung_svg.py` als SVG (nicht neu zeichnen): Zonen eines Sees (S. 12), See im Jahreslauf (S. 14), Pflanzenzonen (S. 15), Fischregionen (S. 24), Klappen (Aufbau einer Pflanze, Blattformen/-ränder/-stellung, Blütenstände, Vogel, Insekt, Schnecke, Gruppenübersicht). Einsatz: in den Themen-Abschnitten „Bilder“ und als Grundlage der Beschriften-Bausteine. Zeichner in den Bilddaten.
+
+---
+
+## 8. Weitere Arbeitsblatt-Bausteine (wenige, die wirklich etwas hergeben)
+
+Ordnung SU → Am und im Wasser → Unterkategorie, laut `ORDNUNG_BAUSTEINE.md`. Alle mit Auswahl, Anzahl, Mischen, Lösung, eigenen Inhalten, „Erstes als Beispiel ausfüllen“, Lesehilfe, Übersetzungen (`tools/sprachen_pruefen.py`). Alle Fotos über `Bildausschnitt()`.
+
+- [ ] **Bildsätze** für Bild und Wort, Memory, Domino aus Kernarten: Tiere am Teich · Vögel am See · Libellen und Wasserinsekten · Fische im Bach · Am Strand gefunden · Pflanzen am Ufer · Säugetiere am Wasser · Frösche, Kröten, Molche (je 6–16 Bilder; lieber acht gute Sätze als dreißig).
+- [ ] **Wer lebt wo?** (aus `lebensraum`): Teich/See · Bach/Fluss · Meer zuordnen – Ankreuztabelle, Verbinden, Einsortieren (Bild oder Wort); standardmäßig nur eindeutige Arten.
+- [ ] **Beschriften** mit den Klappen-Zeichnungen: Vogel, Insekt, Schnecke, Aufbau einer Pflanze (Wortspeicher an/aus).
+- [ ] **Pflanzenzonen am Ufer** (Zeichnung S. 15): Zonen beschriften, Pflanzen zuordnen.
+- [ ] **Von der Quelle zur Mündung:** Abschnitte ordnen, Merkmale zuordnen (kalt/warm, schnell/langsam), Stufe 2 Leitfische.
+- [ ] **Vom Laich zum Frosch:** vorhandenen Ordnen-Baustein prüfen, sonst ergänzen.
+- [ ] **Biber, Bisam oder Nutria?** (Vergleich): Merkmale ankreuzen/zuordnen.
+- Keine Bausteine zu Zirkulation, pH/Sauerstoffwerten, Seentypen, Fischregionen-Fachwörtern.
 
 ---
 
 ## Etappen
 
-### Etappe 1 – Technik: Buch lokal, Bilder aus dem Buch
-- [ ] `daten/literatur.json`: Eintrag `tpw` (Titel, Autor, Verlag, Jahr 2023, ISBN, `fach: sachunterricht`, `seiten: 327`, `versatz: 1`, **kein** `pdf`). Versatz an fünf Stellen prüfen. Die Datei ist RC4-verschlüsselt mit leerem Nutzerpasswort (Drucken und Kopieren erlaubt) – prüfen, dass der S.-Link und pdf.js sie öffnen.
-- [ ] `tools/fachbuch/buchbilder.py <kürzel> <pdf>`: liest mit PyMuPDF (`pip install pymupdf`) je Fotoseite die Bildrechtecke und die Nummern-Etiketten (1, 2, 1a …), ordnet jedes Bild der Art auf der Textseite gegenüber zu (Nummer ↔ Nummer; bei „3a+b“ im Text beide Bilder) und schreibt `daten/buchbilder/tpw.json` und `daten/arten/tpw.json`. Fotograf aus dem Bildnachweis S. 306–307 zuordnen („Alle übrigen Fotos vom Autor“). Kontaktbogen zur Kontrolle nach `/tmp` – **nicht** ins Repo. Erwartung: rund 570 Bilder, rund 415 Arten; Abweichungen klären. Auch die Fotos der Einführungskapitel (S. 5–53) mit Bildunterschrift als Titel aufnehmen; Bilder mit erkennbaren Personen auslassen.
-- [ ] pdf.js ins Repo (`js/vendor/pdfjs/`, feste Version, kein CDN – die App läuft offline), nur bei Bedarf nachladen.
-- [ ] `js/app.js`: IndexedDB auf Version 2 mit zweitem Speicher `buchbild` (der Speicher `pdf` und hinterlegte Dateien müssen erhalten bleiben – Test). Funktion `buchBild(id)` → Blob-URL: aus dem Speicher, sonst aus dem PDF rendern (Maßstab so, dass die Originalauflösung von 150 ppi erreicht wird), zuschneiden, als WebP ablegen. Nach „Buch hinterlegen“ alle Bilder im Hintergrund vorbereiten; Fortschritt dezent im Knopf.
-- [ ] `tools/build.py`: `bild: buch:tpw/57-1` in Steckbriefen und `![Titel](buch:tpw/57-1)` im Abschnitt „Bilder“ → `<img data-buchbild="…">` mit Platzhalter; `bilder.json`/Galerie bekommt die Einträge mit `quelle: tpw` und Fotograf. Ersatzbild-Feld `frei:` vorsehen (Etappe 11).
-- [ ] Arbeitsblatt: Steckbrief-Baustein, „Bild und Wort“, Memory und der PDF-/Word-Export bekommen Buchbilder als Daten-URL. Ohne hinterlegtes Buch erscheinen Bildsätze aus `tpw` in der Auswahl gar nicht (keine leeren Karten auf dem Blatt).
-- [ ] Originalseiten als Pop-up aus dem lokalen Buch: `[[seite tpw 24]]` öffnet die Seite in voller Qualität mit „PDF speichern“ und „Drucken“ wie beim Materialband, nur dass die Seite im Browser aus der hinterlegten Datei kommt. Ohne Buch: der Verweis ist ein normaler S.-Link.
-- [ ] Tests (`tools/test/`): mit und ohne hinterlegtes Buch, DB-Upgrade ohne Datenverlust, Handy 390 px, dunkler Modus, eingeklappte Seitenleiste. Vor dem Commit `git status` prüfen: keine Bilddatei aus dem Buch, kein PDF im Repo.
+### Etappe 1 – Daten und Fotos
+- [ ] `daten/literatur.json`: `tpw` (Titel, Autor, Verlag, 2023, ISBN, `fach: sachunterricht`, `versatz: 1`, kein `pdf` – lokal hinterlegen). S.-Link mit der RC4-verschlüsselten Datei testen.
+- [ ] `tools/fachbuch/buchfotos.py`: Fotos + Zuordnung + Fotograf → WebP; Kontrollbogen je Gruppe (Foto, Artname, Nummer) nach `/tmp`. Erwartung 434 Arten / ≈ 513 Porträtfotos; Abweichungen klären.
+- [ ] `tools/fachbuch/portraets.py`: Porträttexte je Art in Rohfelder zerlegen (Name, Alias, Latein, S/F/M, Kurzmerkmale, MERKMALE, VORKOMMEN, LEBENSWEISE, WISSENSWERTES, Seiten) → `/tmp/tpw_roh.json` als Arbeitsgrundlage (nicht ins Repo).
+- [ ] Motiv-Rahmen für alle Fotos (Abschnitt 4.1) + Kontrollbögen.
+- [ ] Stichprobe Zuordnung: alle a/b-Fälle, alle Seiten mit ≥ 4 Fotos und 60 weitere gegen die Buchseite.
 
-### Etappe 2 – Übersicht `gewaesser` und Thema `wasser`
-- [ ] `gewaesser` wird Einstieg: Was ist ein Gewässer, stehend/fließend/Übergang (S. 10), Unterschied Speicher ↔ Transport, kurze Wegweiser-Karten zu allen Unterthemen (Raster, keine Liste). Ausführliche Abschnitte (Zonen, Quelle bis Mündung, Wanderfische, Fischerei) wandern mit ihren gwf-Belegen in `teich-see`, `bach-fluss`, `fische`; nichts geht verloren (Diff-Abgleich).
-- [ ] Widerspruch klären und in `GRETLER_OFFEN.md` notieren: gwf „Bach wird zum Fluss ab 150 cm Tiefe und 5 m Breite“ ↔ tpw S. 26 „Übergang fließend, meist bei 5 m Breite angesetzt“. Die Kinderaufgabe dazu („Ab wann wird ein Bach zum Fluss?“) entfällt oder wird auf „etwa 5 m breit“ entschärft.
-- [ ] Jede bisherige „ohne Beleg“-Stelle gegen das Buch prüfen (z. B. Steinfliegenlarven als Zeiger für sauberes Wasser, Wasserpflanzen geben Sauerstoff ab) – belegen, korrigieren oder markiert lassen.
-- [ ] `wasser`: nur belegen und ergänzen – Wasserverteilung auf der Erde (S. 5), Dichteanomalie und Überleben unter dem Eis (S. 8), kaltes Wasser trägt mehr Sauerstoff (S. 8–9), Oberflächenspannung als Lebensraum (S. 7). Chemie (Dipol, Wasserstoffbrücken, pH-Skala) höchstens ein Satz in der Sachinfo. Prüfen: „Eis schwimmt, weil es leichter ist“ – sauber formulieren (geringere Dichte, größte Dichte bei 4 °C).
+### Etappe 2 – Pilot: Browser, Karten, Säugetiere
+- [ ] `inhalte/arten/tpw/saeugetiere.md` (12 Arten), `build.py` (Artdateien, `daten/arten/tpw.json`, `[[art …]]`, `:::artenbrowser`, `feld:`), Thema `saeugetiere-am-wasser`.
+- [ ] Arten-Browser (eigene Datei `js/artenbrowser.js` + CSS), Desktop, Tablet, Handy, dunkel, eingeklappte Seitenleiste; Auswahlmodus → Arbeitsblatt.
+- [ ] `Bildausschnitt()` gemeinsam für App und Arbeitsblatt.
+- [ ] Steckbrief-Karten 1/2/4 pro Seite, alle Inhaltsmodi, Satzregeln, PDF + Word.
+- [ ] Themenfeld-Kachel und Feldleiste.
+- [ ] Screenshots an Moritz (Browser zu/offen, Handy, je ein Blatt 1/2/4 ausgefüllt und leer, Kontaktbogen der Ausschnitte). **Warten auf Okay.**
 
-### Etappe 3 – `teich-see` und `bach-fluss`
-- [ ] `teich-see` (S. 12–23): Tümpel, Weiher (natürlich) und Teich (angelegt, ablassbar), See; Uferzone/Freiwasser/Tiefenzone (Fachwörter Litoral, Pelagial, Profundal nur einmal in Klammern); der See im Jahreslauf (Sommerstagnation, Herbst- und Frühjahrszirkulation, Winter unter Eis) als vier Schritte; Lebensgemeinschaften (Plankton, Oberfläche, Boden); **Pflanzenzonen** vom Erlenbruch bis zu den Unterwasserpflanzen (S. 15–16); Tümpel als Laichgewässer; Baggersee, Stausee, Moorgewässer kurz. Seentypen nach Leitfisch (S. 19–21) nur als knappe Tabelle in der Sachinfo. Überdüngung (S. 10) hier.
-- [ ] `bach-fluss` (S. 24–33): Quelle, Ober-/Mittel-/Unterlauf, Mündung; fünf Fischregionen als Tabelle nach S. 25 (eigene Tabelle, Werte exakt), mit dem Hinweis des Buches, dass die Grenzen in der Natur fließend sind; Prallhang/Gleithang, Kolk; **Anpassungen an die Strömung** (Haftscheiben, flacher Körper, Köcher mit Steinchen, unter Steinen leben) – sehr gut für Kinder; verbaute Flüsse, Staustufen, Fischtreppen, Wanderfische; Hochwasser und Trockenheit; Quellen und Trinkwasserschutz (Verweis auf `wasser`).
-- [ ] Eigene Schaubilder als SVG neu zeichnen (nicht aus dem Buch nachzeichnen, sondern nach den Fakten selbst gestalten, im Portal-Stil): „Pflanzenzonen am Ufer“, „Der See im Jahreslauf“, „Von der Quelle zur Mündung“. Die Buchzeichnungen (S. 13, 15, 24) zusätzlich als `[[seite tpw …]]`-Pop-up.
-- [ ] Je Thema alle Abschnitte laut `FACHBUCH_VORGEHEN.md` Schritt 2; „Für Kinder“ in einfachen Sätzen, Versuche nur mit Beleg oder `[[ohne Beleg]]`.
+### Etappe 3 – Übersicht, Wasser, Lebensräume
+- [ ] `gewaesser` umbauen, `wasser` ergänzen, `teich-see`, `bach-fluss`, Buchzeichnungen als SVG.
 
-### Etappe 4 – `gewaesser-erkunden`
-- [ ] Aus S. 46–53: Packliste (als Checkliste), Verhaltensregeln, Tiere schonend beobachten und zurücksetzen, Tümpeln mit Kescher/Sieb/Becherlupe/weißer Schale, Beobachten mit Fernglas, Notizbuch und Zeichnen, Watt und Spurensuche am Strand (Verweis `strand-watt`). Fototechnik (Objektive, Stativ) weglassen.
-- [ ] Sicherheit und Recht sind Pflicht, das Buch deckt sie nur teilweise: Aufsicht, Ufer, Hygiene; Schutz von Amphibien und Laich (keine Entnahme). Alles, was nicht im Buch steht, mit `[[ohne Beleg]]` markieren und in die Offen-Liste – Moritz prüft das mit den Vorgaben seines Bundeslands.
-- [ ] Bestimmen: Klappen-Zeichnungen (Vogel, Insekt, Schnecke, Aufbau einer Pflanze, Blütenstände, Blattformen) als Original-Pop-ups; Gruppenübersicht „Lebewesen am Wasser“ (PDF 324–327) als Pop-up und als Vorbild für eine eigene Wegweiser-Kachelreihe zu den Tiergruppen-Themen.
+### Etappe 4 – Unterwegs am Wasser
+- [ ] `gewaesser-erkunden`, Klappen-Zeichnungen.
 
-### Etappe 5 – `amphibien` und `saeugetiere-am-wasser`
-- [ ] `amphibien` (S. 120–129): Frosch/Kröte/Unke/Molch/Salamander unterscheiden, Entwicklung vom Laich zum Frosch (aus `gewaesser` hierher, dort Verweis), Laichschnüre ↔ Laichballen nur mit Beleg, Krötenwanderung, Ringelnatter als ungiftige Wasserschlange. 15 Steckbriefe.
-- [ ] `saeugetiere-am-wasser` (S. 56–63): Biber als Baumeister (Burg, Damm, Kelle – nur was im Buch steht), Fischotter, eingeschleppte Arten Bisam und Nutria im Vergleich zum Biber (Vergleichstabelle: Größe, Schwanz, Herkunft), Wasserspitzmaus, Wasserfledermaus. 9 Steckbriefe.
+### Etappe 5 – Amphibien und Fische
+- [ ] `inhalte/arten/tpw/amphibien.md` (15), `fische.md` (44, mit gwf-Zusammenführung), Themen `amphibien`, `fische`.
 
-### Etappe 6 – `wasservoegel`
-- [ ] S. 64–119. Gliederung in Gruppen wie im Buch, als Reiter/Unterpunkte statt langer Seite: Schwäne und Gänse · Enten und Säger · Taucher und Kormoran · Reiher, Störche, Kranich · Greifvögel · Rallen · Watvögel · Möwen und Seeschwalben · Singvögel am Wasser.
-- [ ] Sachinfo quer zu den Arten, nur aus den Porträts belegt: Gründeln ↔ Tauchen, Schwimmhäute, Schnabelformen und Nahrung, Zugvögel und Wintergäste, Brüten im Schilf. 33 Steckbriefe; Küstenvögel in `meer-kueste`.
-- [ ] `voegel` bekommt eine Verweis-Karte; Bürzeldrüse/Gefieder (gwf) bleibt belegt, wo es steht.
+### Etappe 6 – Vögel
+- [ ] `voegel.md` (97), Thema `wasservoegel`, Verweis in `voegel`.
 
-### Etappe 7 – `fische`
-- [ ] S. 130–151 plus S. 9, 14, 19–21, 24–26. Körperbau und Atmung nur so weit das Buch trägt (Kiemen S. 9; Flossen-Beschriftung nur, wenn im Buch – sonst `[[ohne Beleg]]`); Sauerstoffbedarf Forelle ↔ Karpfen (S. 9, exakte Werte in die Sachinfo, für Kinder: „Forellen brauchen kaltes, sauerstoffreiches Wasser“); Fische im Winter (S. 14); Friedfisch ↔ Raubfisch; Wanderfische; Leitfische der Regionen (Verweis `bach-fluss`).
-- [ ] Fisch-Steckbriefe aus `gewaesser` hierher verschieben und mit `tpw` zusammenführen (Doppel-Regel oben). 24 Steckbriefe, Meeresfische in `meer-kueste`.
+### Etappe 7 – Wirbellose
+- [ ] `wirbellose.md` (155), Thema `kleintiere-im-wasser`.
 
-### Etappe 8 – `kleintiere-im-wasser` und `strand-watt`
-- [ ] `kleintiere-im-wasser` (S. 152–241, S/F): Unterpunkte Libellen · Wasserwanzen und Wasserkäfer · Larven im Bach (Eintags-, Stein-, Köcherfliegen, Mücken) · Schnecken und Muscheln · Krebse · Würmer und Egel · Spinnen. Sachinfo: Larve ↔ erwachsenes Tier, Atmen unter Wasser (Luftvorrat, Atemrohr, Kiemen), Leben an der Wasseroberfläche (S. 15), Anpassung an Strömung (Verweis). „Wasserläufer ist ein Insekt, keine Spinne“ jetzt mit Beleg.
-- [ ] Zeigertiere/Gewässergüte: Das Buch hat **kein** Saprobien-Kapitel. Nur aufnehmen, was bei einzelnen Arten ausdrücklich steht (z. B. „nur in sauberem Wasser“). Kein eigenes Güteklassen-Schema erfinden; die bestehende ★★★-Aufgabe dazu bleibt `[[ohne Beleg]]` und kommt in die Offen-Liste (dafür bräuchte es eine zweite Quelle).
-- [ ] `strand-watt` (M-Arten S. 152–209, Tange S. 298–305, S. 40–43, 52–53): Spülsaum und Strandfunde (Muschelschalen, Schneckenhäuser, Schulp, Seeigelschalen, Moostierchen „wie Algen“), Leben im Wattboden (Wattwurm, Herzmuschel, Schlickkrebs), Quallen (welche brennen), Krebse, Tange. Ca. 30 Steckbriefe.
+### Etappe 8 – Pflanzen
+- [ ] `pflanzen.md` (111), Thema `wasserpflanzen`.
 
-### Etappe 9 – `wasserpflanzen` und Ergänzung `meer-kueste`
-- [ ] `wasserpflanzen` (S. 242–305, S/F; S. 15–16): gegliedert **nach Zone**, nicht nach Blütenfarbe: Ufergehölze · Röhricht und Seggen · Schwimmblattpflanzen · Unterwasserpflanzen · Bachpflanzen · Moor. Die Blütenfarben-Ordnung des Buches als Filter-Chips im Steckbriefbereich (grün-unscheinbar, weiß, gelb, rot, blau-violett). Anpassungen (Schwimmblätter, Luftgewebe) nur mit Beleg. Giftpflanzen deutlich (`Achtung:`). Klappen-Zeichnung „Aufbau einer Pflanze“ als Pop-up.
-- [ ] `meer-kueste` ergänzen (S. 34–45): Nordsee ↔ Ostsee (Salzgehalt, Gezeiten), Felsküste/Helgoland, vom Strand zur Düne (Dünenabfolge), Salzwiese; Küstenpflanzen (16), Küstenvögel (17), Meeresfische (10), Robben und Schweinswal als Steckbriefe mit Doppel-Regel. Bestehende gwf-Aussagen bleiben, werden zusätzlich belegt oder bei Abweichung notiert.
+### Etappe 9 – Meer und Küste
+- [ ] `meer-kueste` ergänzen inkl. Strand und Watt; Browser `lebensraum=M`; gwf-Steckbriefe zusammenführen.
 
-### Etappe 10 – Arbeitsblatt-Bausteine (wenige, die wirklich etwas hergeben)
-Ordnung: Fach SU → Thema, laut `ORDNUNG_BAUSTEINE.md`. Alle mit Auswahl, Anzahl, Mischen, Lösung, eigenen Inhalten, „Erstes als Beispiel ausfüllen“, Lesehilfe und Übersetzungen (`tools/sprachen_pruefen.py`).
+### Etappe 10 – Bausteine
+- [ ] Abschnitt 8; jeden Modus mit und ohne Lösung rendern (`baustein_pruefen.py`), Vorschläge je Themenseite in `js/blatt/vorschlaege.js`.
 
-- [ ] **Steckbrief** und **Bild und Wort / Memory**: entstehen automatisch aus den Steckbrief-Gruppen (Gruppen ab vier Bildern). Gruppen so schneiden, dass ein Satz auf ein Blatt passt und für Kinder Sinn ergibt (z. B. „Tiere am Teich“, „Vögel am See“, „Libellen und Wasserinsekten“, „Fische im Bach“, „Strandfunde“, „Pflanzen am Ufer“) – lieber acht gute Sätze als dreißig.
-- [ ] **Wer lebt wo?** (neu, datengetrieben aus `Gewässer:`): Tiere/Pflanzen den Lebensräumen Teich/See · Bach/Fluss · Meer zuordnen; Formate Ankreuztabelle, Verbinden, in Felder einsortieren (Bild oder Wort). Arten mit mehreren Lebensräumen sind wählbar, standardmäßig nur eindeutige.
-- [ ] **Pflanzenzonen am Ufer** (neu): eigenes SVG aus Etappe 3 beschriften (Wortspeicher an/aus), Pflanzen den Zonen zuordnen.
-- [ ] **Von der Quelle zur Mündung** (neu): Bildfolge ordnen, Merkmale (kalt/warm, schnell/langsam, klar/trüb) und Leitfisch zuordnen; Stufe 1 Ober-/Mittel-/Unterlauf, Stufe 2 Fischregionen.
-- [ ] **Vom Laich zum Frosch**: prüfen, ob es schon einen Ordnen-Baustein gibt; sonst ergänzen (Bilder: eigenes SVG).
-- [ ] Keine Bausteine zu: Zirkulation im See, pH/Sauerstoffwerten, Seentypen, Fischerträgen (Lehrerwissen).
-- [ ] Vorschläge je Themenseite in `js/blatt/vorschlaege.js`; jeden Modus mit und ohne Lösung rendern (`baustein_pruefen.py`), Screenshots an Moritz.
-
-### Etappe 11 – Freie Ersatzbilder für Besucher ohne Buch (nach Rückfrage)
-- [ ] Für die Kernarten je ein frei lizenziertes Foto (Wikimedia Commons: CC0, CC BY, CC BY-SA) als WebP nach `bilder/sachunterricht/<thema>/`, mit Urheber und Lizenz in `bilder.json` und klein unter dem Bild. Diese erscheinen, wenn kein Buch hinterlegt ist, und in geteilten Links. Nur nach Moritz’ Okay und in Paketen je Thema; Artbestimmung jedes Fotos prüfen (Commons-Kategorie + Merkmale aus dem Buch).
-
-### Etappe 12 – Abschluss
-- [ ] `python3 tools/build.py`, alle neuen IDs in `REIHE`; Suche, Galerie, Merkliste, Lehrplan-/Perspektivrahmen-Verknüpfungen prüfen; alte Anker auf verschobene Abschnitte leiten weiter.
-- [ ] Jede Themenseite fotografieren: Desktop, eingeklappte Seitenleiste, Handy, dunkel, mit und ohne Buch. Auffälliges selbst beheben, dann Screenshots an Moritz.
-- [ ] `plan/GRETLER_OFFEN.md` an Moritz: alle „ohne Beleg“-Stellen, Widersprüche gwf ↔ tpw, Fehler im Buch, weggelassene Teile.
-- [ ] Vollständigkeit: Tabelle „Buchteil → Thema“ abhaken; Zahl der Arten in den Artenlisten = Zahl im Register des Buches (S. 308–317); jede Kernart hat Bild, Beleg und Gewässertyp.
-- [ ] `FACHBUCH_VORGEHEN.md` um den Abschnitt „Verlagswerke mit Fotos: Bilder aus dem hinterlegten Buch“ ergänzen (Syntax `buch:<kürzel>/<S>-<Nr>`, `[[seite …]]`, `buchbilder.py`).
+### Etappe 11 – Abschluss
+- [ ] `python3 tools/build.py`, alle IDs in `REIHE`; alte Anker auf verschobene Abschnitte leiten weiter; Suche, Galerie, Merkliste, Lehrplan-Verknüpfungen prüfen.
+- [ ] Jede Themenseite fotografieren: Desktop, eingeklappte Seitenleiste, Handy, dunkel. Auffälliges selbst beheben, dann Screenshots an Moritz.
+- [ ] `ausschnitt_pruefen.py` über alle Arten, alle Bögen angesehen.
+- [ ] Vollständigkeit: 434 Arten im Browser = Register S. 308–316; jede Art hat Foto, Beleg, Lebensraum; Tabelle „Buchteil → Thema“ abgehakt.
+- [ ] `plan/GRETLER_OFFEN.md` an Moritz: „ohne Beleg“-Stellen, Widersprüche gwf ↔ tpw, Druckfehler im Buch, weggelassene Teile.
+- [ ] `FACHBUCH_VORGEHEN.md` ergänzen: Arten-Browser, Artdateien, Motiv-Rahmen/`Bildausschnitt()`, Steckbrief-Karten, `buchfotos.py`.
 
 ---
 
 ## Worauf bei der Prüfung besonders achten
 
-1. **Nichts aus dem Buch im Repo:** kein Foto, keine Seite, kein PDF, keine Kontaktbögen; auch nicht in `daten/volltext` (dort nur die eigenen Thementexte).
-2. **Zuordnung Bild ↔ Art:** Ein falsches Foto am Steckbrief ist der schlimmste Fehler. Stichprobe von mindestens 60 Bildern gegen die Buchseite, alle „a/b“-Fälle und alle Seiten mit vier oder mehr Fotos einzeln.
-3. **Eigene Worte:** Stichprobe von 30 Steckbriefen gegen den Buchtext – keine übernommenen Sätze, Zahlen exakt.
-4. **Niveau:** Sachinfo darf Fachwissen enthalten, „Für Kinder“, Aufgaben und Bausteine nicht (keine Wörter wie Pelagial, Rheotaxis, Eutrophierung).
-5. **Regionalität:** Alpen-, Bodensee- und Neusiedler-See-Beispiele des Buches nicht als Normalfall für Hessen, Thüringen, Sachsen-Anhalt darstellen.
-6. **DB-Upgrade:** bereits hinterlegte Bücher und Hefte bleiben nach dem Update erhalten.
-7. **Kein überfülltes Thema:** Steckbriefe zugeklappt im Raster, Gruppen als Unterpunkte, Artenliste zugeklappt.
-
----
-
-## Offene Entscheidung für Moritz
-
-**Fotos:** Der Plan veröffentlicht keine Buchfotos, sondern zeigt sie aus dem lokal hinterlegten Buch (siehe „Bilder und Rechte“). Für fremde Besucher gibt es freie Ersatzbilder (Etappe 11). Soll Etappe 11 gleich mitlaufen oder erst später?
+1. **Bild ↔ Art:** ein falsches Foto am Steckbrief ist der schlimmste Fehler.
+2. **Ausschnitte:** kein abgeschnittener Kopf, Schwanz, Schnabel, keine halbe Blüte – in keiner Ansicht.
+3. **Zahlen exakt**, Sinn unverändert, keine erfundenen Felder; Stichprobe 30 Steckbriefe gegen das Buch.
+4. **Kinderfelder kindgerecht**, Fachwissen nur in Sachinfo und „Mehr“.
+5. **Keine überfüllten Seiten:** Arten nur im Browser, Sachinfo in Unterpunkten, Browser-Rahmen fest.
+6. **Karten:** gleiche Schriftgröße pro Seite, keine Lücken, nichts abgeschnitten, Export identisch zur Vorschau.
