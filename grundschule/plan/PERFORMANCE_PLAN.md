@@ -1,0 +1,101 @@
+# Leistung: flüssig auf allen Geräten, wenig RAM
+
+Gilt für Grundschule (Portal + Arbeitsblatt-Editor), Englisch und Mathe.
+Grundregel: **Aussehen, Inhalte, Druck-/PDF-/Word-Qualität und Offline-Funktion ändern sich nicht.**
+Gespart wird nur an dem, was der Browser gleichzeitig im Speicher hält oder unnötig lädt.
+
+## Messung (15. Dez. 2026)
+
+Chromium headless, Service Worker aus. „RAM“ = Gesamtspeicher aller Browser-Prozesse (PSS);
+ein leerer Browser liegt hier schon bei ca. 390 MB, der Rest geht auf die Seite.
+Handy = 390×844, 3-fache Pixeldichte, CPU 4× gedrosselt. Messskripte: `tools/leistung_messen.py`.
+
+| Seite | Anfragen | Übertragen | JS-Heap | DOM-Knoten | Bilder entpackt | RAM (minus ~390) | Ladezeit Handy |
+|---|---|---|---|---|---|---|---|
+| GS Startseite | 33 | 4,0 MB | 9 MB | 1,8 Tsd. | 9 MB | ~60 MB | 1,2 s |
+| GS Thema Mathe (Zahlen bis 20) | 270 | 11,7 MB | 34 MB | 8,9 Tsd. | 0,5 MB | ~250 MB | 3,2 s |
+| GS Thema Wasservögel | 375 | 15,1 MB | 29 MB | 14,6 Tsd. | **121 MB** (194 Bilder) | ~300 MB | **6,2 s** |
+| GS Galerie | 46 | 5,8 MB | 11 MB | 0,6 Tsd. | **107 MB** (nur 20 Bilder!) | ~200 MB | 1,3 s |
+| GS Arbeitsblatt leer | 266 | 11,7 MB | 27–37 MB | 4,4 Tsd. | – | ~130 MB | 3,5 s |
+| Englisch Start | 139 | 1,2 MB | 3 MB | 0,6 Tsd. | – | ~10 MB | 1,7 s |
+| Mathe Start | 38 | 0,9 MB | 3 MB | 1,1 Tsd. | – | ~10 MB | 1,1 s |
+
+Verlauf (eine Sitzung, Startseite → 14 Themen, je 3 Vorschläge aufs Blatt → Arbeitsblatt mit 38 Bausteinen):
+RAM steigt von 447 auf **1.068 MB**, DOM zeitweise bis 44 Tsd. Knoten; nach Garbage Collection 816 MB / 16,6 Tsd. Knoten.
+Strg+Z im vollen Blatt: 0,12 s (gut).
+
+**Englisch und Mathe sind schon schlank** – dort nur Kleinigkeiten. Die Last liegt fast ganz in der Grundschule.
+
+## Befunde
+
+1. **Jede Themenseite lädt den kompletten Arbeitsblatt-Editor.** `vorschlaegeZeigen()` ruft `blattKern()` auf →
+   alle 107 Skripte aus `BLATT_SKRIPTE` (≈ 5 MB JS, 11,7 MB inkl. Schriften), nur um die Vorschlagskarten zu zeichnen.
+   Dazu werden **alle** Vorschläge sofort als SVG-Vorschau gerendert (Hauptgrund für 9–40 Tsd. DOM-Knoten).
+2. **Editor lädt alles auf einmal:** alle Sprachdateien (1,3 MB, auch ohne gewählte Fremdsprache), alle Wortlisten
+   und Buchpakete (Duden/BWGS/DRE/SSF/MMG …, ≈ 1,1 MB), Steckbrief-Daten (560 KB), alle Fachbausteine.
+3. **Keine Vorschaubilder.** Galerie zeigt 134 px breite Kacheln aus Originalen bis 2481×3508 px
+   (eins davon allein ≈ 35 MB entpackt). Im Thema „Wasservögel“ sind Bilder im Median 3,7× größer als angezeigt.
+   `loading="lazy"` ist schon gesetzt – hilft beim Laden, aber geladene Bilder bleiben entpackt im Speicher.
+4. **Lange Seiten werden komplett gebaut:** Artenbrowser/Steckbriefe, Vorschlagsraster, Bausteinliste.
+5. **Start lädt `index.json` (1,7 MB) + `lehrplaene.json` (1,1 MB)** komplett, obwohl die Startseite nur Titel/Bilder braucht.
+6. **Viele Einzelanfragen** (bis 375): Der Service Worker fragt online jede Datei mit `cache: 'no-cache'` neu an –
+   bei schlechtem Netz (Schule, Handy) heißt das hunderte Rückfragen.
+7. Mathe: `vendor/nerdamer.js` (700 KB) wird immer geladen. Englisch: unauffällig.
+
+## Etappen (nach Wirkung sortiert)
+
+### Etappe 1 – Vorschaubilder (größter RAM-Gewinn)
+- Werkzeug `tools/vorschau_erzeugen.py`: zu jedem Rasterbild unter `bilder/` eine Vorschau in `bilder/_v/<gleicher Pfad>`,
+  WebP, längste Seite 480 px (reicht für Kacheln bis 240 px bei 2× Pixeldichte), Qualität ~80. Nur neu erzeugen, wenn das Original neuer ist.
+- Überall, wo Bilder als Kachel/Raster/Karte klein erscheinen (Galerie, Bildbrowser, Artenbrowser, Steckbrief-Mini-Browser,
+  Themenkarten, Bausteinliste, Memory-Auswahl), die Vorschau verwenden; `srcset` mit Original für große Anzeige.
+- **Original bleibt** für: Pop-up/Großansicht, Arbeitsblatt (Druck/PDF/Word), Original-Materialseiten. Druck darf nie die Vorschau nehmen.
+- Offline-Paket „Grundlagen“ speichert nur die Vorschauen; Originale weiterhin per Schalter „Bilder“.
+- Erwartung: Galerie von ~107 MB auf < 5 MB entpackte Bilder, Wasservögel von ~121 MB auf ~20 MB.
+
+### Etappe 2 – Themenseiten ohne kompletten Editor
+- Vorschläge zuerst als leichte Liste/Karten aus einem kleinen Verzeichnis (Name, Unterpunkt, Typ, ggf. vorgefertigte kleine SVG-/Bildvorschau),
+  **ohne** `blattKern()`. Den Kern erst laden, wenn eine Karte sichtbar wird und gezeichnet werden muss
+  (IntersectionObserver) oder man ⟳ / + klickt.
+- Vorschau-SVGs nur für sichtbare Karten zeichnen; wieder entfernen, wenn weit aus dem Bild gescrollt.
+- Aussehen der Karten bleibt gleich (gleiche Größe, Platzhalter in gleicher Höhe, kein Springen).
+
+### Etappe 3 – Editor in Paketen laden
+- `BLATT_SKRIPTE` aufteilen in **Kern** (kern, muster, bausteine-basis, layout, speicher, editor, lesehilfe, silben, klassen, quellen, vorschlaege)
+  und **Pakete** je Fach/Bereich/Buch.
+- Kleines, automatisch erzeugtes Verzeichnis `js/blatt/verzeichnis.js` (Name, Fach, Thema, Unterkategorie, Paket) für die Bausteinliste und Suche –
+  das Werkzeug `tools/verzeichnis_bauen.py` liest es aus den Paketen, damit nichts von Hand gepflegt werden muss.
+- Paket wird geladen, wenn: Kategorie aufgeklappt, Baustein eingefügt, ein gespeichertes Blatt einen Baustein daraus enthält, oder Suche einen Treffer anklickt.
+- **Sprachdateien nur für die gewählte Sprache** (`sprachen-<code>.js`), Deutsch braucht keine. `tools/sprachen_pruefen.py` muss weiter alle Sprachen prüfen.
+- Steckbrief-Daten erst mit Steckbrief-Bausteinen/Mini-Browser.
+- Für Offline: das Offline-Paket „Grundlagen“ lädt weiterhin **alle** Pakete in den Cache (nur nicht in den RAM).
+- Erwartung: Editor-Start von ~266 auf < 40 Anfragen, JS-Heap etwa halbiert.
+
+### Etappe 4 – Nur zeichnen, was sichtbar ist
+- `content-visibility: auto` + `contain-intrinsic-size` für Themenabschnitte, Steckbriefe, Rasterkarten, Bausteinliste, Seiten im Editor
+  (nicht im Druck: in `@media print` auf `visible`).
+- Artenbrowser/Bildbrowser mit sehr vielen Einträgen: virtuelles Raster (nur Zeilen im Bild + Puffer im DOM).
+- Beim Seitenwechsel (`route()`) alte Bereiche wirklich leeren, Beobachter/Listener abmelden, große Zwischenspeicher (`Z.vsuche`, Artenliste)
+  nach dem Schließen der Suche freigeben → kein Anwachsen auf > 1 GB im Verlauf.
+
+### Etappe 5 – Startdaten und Anfragen
+- `index.json` in `index-kurz.json` (nur was Start/Fachseiten brauchen) + Detaildaten je Thema laden.
+- `lehrplaene.json` je Land/Fach/Fassung aufteilen, erst im Lehrplan-Werkzeug bzw. Themenabschnitt laden.
+- Service Worker: Skripte, Daten und Bilder mit Versionsnummer (`?v=` aus einer `version.json`) ausliefern und dann **aus dem Cache zuerst**;
+  nur `version.json` immer frisch holen. Damit hunderte Rückfragen weg, Aktualisierung trotzdem sofort nach dem Push.
+- Optional: Werkzeug, das Kern bzw. jedes Paket zu je einer Datei zusammenfügt (Quellen bleiben aufgeteilt im Repo, gebaute Dateien unter `js/build/`).
+
+### Etappe 6 – Mathe und Englisch (klein)
+- Mathe: `nerdamer.js` erst laden, wenn ein Werkzeug/Aufgabe es braucht (dynamischer Import), KaTeX nur auf Seiten mit Formeln.
+- Englisch: Messung erneut; nur falls Lernpfad/Wortliste groß werden, dieselben Mittel (sichtbar zeichnen, Daten je Klasse).
+
+## Prüfen bei jeder Etappe
+- `tools/leistung_messen.py` vorher/nachher, Tabelle hier unten ergänzen (Desktop + Handy).
+- Screenshots aller betroffenen Seiten Desktop/Tablet/Handy, auch mit eingeklappter Seitenleiste – Aussehen muss gleich bleiben.
+- Druck/PDF/Word eines Blatts mit Bildbausteinen: Bilder in voller Auflösung (nie Vorschau).
+- Offline: Flugmodus, Grundlagen-Paket → Startseite, Thema, Editor mit Bausteinen aus mehreren Paketen.
+- `tools/sprachen_pruefen.py` grün.
+- Gespeicherte Blätter von vorher öffnen sich vollständig (Pakete werden nachgeladen).
+
+## Ergebnisse
+(je Etappe hier eintragen)
