@@ -196,6 +196,7 @@ Umsetzung: `js/blatt/quellen.js` (Quellen, Zuordnung, Inhalt), `buecherIn`/`buch
 1. **Grundlage:** Literatur-Einträge (mit `pdf` aus dem Repo, s. 4.1) · Bilder sichten und ausschneiden · `gwb_lesen.py` mit Stichprobe.
 2. **Merkkasten** (5.1) mit den Regeln zu `nomen`, `verben`/`zeitformen`, `adjektive`, `satzglieder` – zusammen mit der Sachinfo dieser vier Themen (4.2). Screenshots an Moritz, bevor es weitergeht (Muster für alle weiteren).
 3. Restliche Themen aus `gsg`, Übersichten (4.3, 5.2), Fachbegriffe-Werkzeug, zwei neue Themen.
+   - [x] Erledigt (15.12.): Sachinfo Pronomen, Wortfamilien, Satzarten; neue Themen Kleine Wortarten und Satzgefüge; 29 Merkkästen (alle übersetzt); 12 Illustrationen und 6 Übersichts-Doppelseiten („Haus der …“) als Bilder in den Themen; Fachbegriffe (gsg 136–139 + gwb 256) im Menü und als Baustein (Merkblatt, zwei Übungen) in „Sprache untersuchen → Regeln → Fachbegriffe“. Die Übersichten bleiben Bilder (Doppelseiten), nicht nachgebaute Karten – sie sind Lese-Poster, ihr Inhalt steckt bereits in den Merkkästen.
 4. **Wörterbuch-Daten in die Bausteine** (5.3) – erst Nachschlagen für eigene Inhalte, dann `woerterbuch`-Modi, Wortfelder, Verbformen, Merkwörter.
 5. **Rechtschreiben** aus `ssf`: Themenseite, neue Modi (5.4), Blätter (7).
 6. **Kurzaufgaben** aus `mmg` (6): Texterkennung, Daten, Einsortieren, „Als eine Übung einfügen“, Mischen, Karten-Fassung, Spielideen.
