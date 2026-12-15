@@ -28,7 +28,7 @@ Das Buch stellt **44 Fischarten** vor: Lachse und Forellen, Karpfenfische, Barsc
 | **Stacheln** | [[art Dreistachliger Stichling]] (3 Rückenstacheln), [[art Flussbarsch]] (Stachelstrahlen, Dorn am Kiemendeckel) | S. 140–143 |
 | ohne Schuppen | [[art Dreistachliger Stichling]], [[art Zwergstichling]], [[art Wels]], [[art Groppe]] | S. 140–143 |
 | **Seitenlinie** | deutlich bei der Bachschmerle, sehr kurz beim [[art Moderlieschen]] und [[art Bitterling]], fehlt beim [[art Hering]] | S. 138–145 |
-| Maulstellung | oberständig: Moderlieschen, Rotfeder; endständig: Rotauge, Döbel; unterständig: Barbe, Dorsch; rüsselartig vorstülpbar: Karpfen, Schleie, Brachse | S. 134–138 |
+| Maulstellung | oberständig: Moderlieschen, Rotfeder; endständig: Rotauge, Döbel; unterständig: Barbe, Dorsch; rüsselartig vorstülpbar: Karpfen, Schleie, Brachse | S. 134–145 |
 
 **Flossen:** In den Porträts kommen Rücken-, Brust-, Bauch-, After- und Schwanzflosse sowie die Fettflosse vor, eine beschriftete Körperzeichnung gibt es im Buch nicht. Welche Flosse wofür dient (Steuern, Antrieb, Stabilität), ist im Buch nicht erklärt. [[ohne Beleg]]
 
@@ -64,17 +64,17 @@ Daraus ergibt sich:
 - Der **Karpfen** hört unter 8 °C auf zu fressen und verfällt in Winterstarre. [[gwf 74–75]]
 
 ### Friedfisch und Raubfisch
-Das Buch bezeichnet als **Raubfische** [[art Aal]], [[art Hecht]], [[art Wels]], [[art Flussbarsch]] und [[art Zander]]; weitere Arten werden erst mit dem Alter zu Räubern. [[tpw 132–143]]
+Das Buch bezeichnet als **Raubfische** [[art Aal]], [[art Hecht]], [[art Wels]], [[art Flussbarsch]] und [[art Zander]]; als räuberisch gelten außerdem der [[art Atlantischer Lachs|Lachs]], der [[art Seeskorpion]] und der [[art Steinbutt]]. Weitere Arten werden erst mit dem Alter zu Räubern. [[tpw 130–151]]
 
 | Typ | Beispiele und was sie fressen | Buchseiten |
 |---|---|---|
-| **Ansitzjäger** | [[art Hecht]]: steht versteckt in Ufernähe und stößt blitzschnell zu; große Hechte jagen auch Lurche, Wasservögel und Kleinsäuger | S. 132–133 |
-| **Nachtjäger** | [[art Aal]] (tagsüber versteckt), [[art Wels]] (Fische, Amphibien, Wasservögel, Kleinsäuger), [[art Zander]] (jagt in der Dämmerung und nachts im Freiwasser kleine Fische) | S. 132, 142–143 |
+| **Lauerjäger** | [[art Hecht]]: steht versteckt in Ufernähe und stößt blitzschnell zu; große Hechte jagen auch Lurche, Wasservögel und Kleinsäuger | S. 132–133 |
+| **Dämmerungs- und Nachtjäger** | [[art Aal]] (tagsüber versteckt, nachts auf Nahrungssuche), [[art Wels]] (tagsüber versteckt, jagt in der Dämmerung im Flachwasser Fische, Amphibien, Wasservögel, Kleinsäuger), [[art Zander]] (jagt in der Dämmerung und nachts im Freiwasser kleine Fische) | S. 132, 142–143 |
 | **Erst klein, dann Räuber** | [[art Bachforelle]] (jung: kleine Wassertiere; alt: Fischräuber, bis 35 km/h), [[art Döbel]], [[art Flussbarsch]] (jung im Schwarm, alt räuberische Einzelgänger), [[art Atlantischer Lachs]] (Junglachse: Kleintiere; ältere: Fisch) | S. 130–131, 136, 142 |
-| **Grundfische** wühlen nach Würmern, Schnecken, Larven | [[art Karpfen]], [[art Schleie]], [[art Brachse]], [[art Barbe]], [[art Bachschmerle]], [[art Gründling]] | S. 134–141 |
+| **Grundfische** suchen den Gewässerboden nach Nahrung ab | [[art Karpfen]] und [[art Brachse]] durchwühlen den Boden, die [[art Schleie]] sucht Würmer, Schnecken und Insektenlarven, der [[art Gründling]] bodenlebende Kleintiere, Laich und Aas; auch [[art Barbe]] und [[art Bachschmerle]] | S. 134–141 |
 | **Schwarmfische** | [[art Rotauge]] (Würmer, Schnecken, Insektenlarven, Pflanzen), [[art Elritze]], [[art Moderlieschen]] | S. 136–139 |
 | **Planktonfresser** | [[art Hering]] filtert Plankton mit reusenartigen Kiemen; [[art Tobiasfisch]] filtert Plankton | S. 144, 148 |
-| **Fast reiner Pflanzenfresser** | [[art Rotfeder]]: einzige einheimische Art, die sich überwiegend vegetarisch ernährt | S. 136–137 |
+| **Überwiegend vegetarisch** | [[art Rotfeder]]: einzige einheimische Art, die sich überwiegend vegetarisch ernährt | S. 136–137 |
 
 Die Bezeichnung **Friedfisch** kommt im Buch nicht vor; üblich ist sie für Fische, die keine anderen Fische jagen. Ein Friedfisch ist deshalb kein Pflanzenfresser: Rotauge, Karpfen und Schleie fressen Würmer, Schnecken und Insektenlarven. [[ohne Beleg]]
 
@@ -86,7 +86,7 @@ Das Gleichgewicht im See beschreibt das Thema [Lebensraum Gewässer](#/thema/sac
 - **Laichzug flussaufwärts:** Barben ziehen von Mai bis Juli in Scharen flussaufwärts und laichen über flachen Kiesstrecken mit starker Strömung. Elritzen wandern im Frühling kurz bachaufwärts bzw. ans Seeufer. [[tpw 134–135]] [[tpw 138–139]]
 - **Eier an Pflanzen oder Steinen:** Rotauge (klebrige Eier an Wasserpflanzen), Gründling (Mai–Juni; Männchen mit Laichausschlag, Eier klumpenweise an Steinen und Pflanzen). [[tpw 136–139]]
 - **Eier in Muscheln:** Der [[art Bitterling]] legt seine Eier mit einer Legeröhre in den Kiemenraum von Fluss- oder Teichmuscheln; die Jungfische verlassen die Muschel nach 4–5 Wochen. [[tpw 138–139]]
-- **Nestbau und Brutpflege durch das Männchen:** [[art Dreistachliger Stichling]] (Bodennest, Zick-Zack-Tanz, bewacht Nest und Junge), [[art Moderlieschen]] und [[art Groppe]] (bewachen die Eier und fächeln Frischwasser zu), [[art Bachschmerle]] (bewacht die Eier), [[art Zander]] (bleibt am Nest, bis die Larven schlüpfen), [[art Butterfisch]] (bewacht Eier zwischen Steinen). [[tpw 138–149]]
+- **Nestbau und Brutpflege durch das Männchen:** [[art Dreistachliger Stichling]] (Bodennest, Zick-Zack-Tanz, bewacht Nest und Junge), [[art Moderlieschen]] und [[art Groppe]] (bewachen die Eier und fächeln Frischwasser zu), [[art Bachschmerle]] (bewacht die Eier), [[art Zander]] (bleibt am Nest, bis die Larven schlüpfen), [[art Butterfisch]] (bewacht Eier zwischen Steinen). [[tpw 138–147]]
 - **Lebendgebärend:** Die [[art Aalmutter]] bringt 30–400 voll entwickelte Junge zur Welt. [[tpw 146–147]]
 - **Viele Eier:** Der [[art Steinbutt]] legt bis zu 15 Millionen Eier (April–August). Die [[art Makrele]] ist Portionslaicher und gibt Eier in Etappen ab. [[tpw 146–147]] [[tpw 150–151]]
 - **Strandfunde:** Die Eikapseln des [[art Kleingefleckter Katzenhai|Kleingefleckten Katzenhais]] („Nixentaschen“, 6 cm) und die gelblichen Eiklumpen des [[art Steinpicker]]s werden oft am Strand angespült. [[tpw 144–145]] [[tpw 148–149]]
@@ -97,14 +97,14 @@ Das Gleichgewicht im See beschreibt das Thema [Lebensraum Gewässer](#/thema/sac
 - Der [[art Atlantischer Lachs|Atlantische Lachs]] ist ein „anadromer“ Wanderfisch: Er wächst mehrere Jahre im Meer heran und kehrt zum Ablaichen in sein Geburtsgewässer zurück. Zur Laichzeit und als Jungfisch lebt er im Fluss, sonst im Meer. Er erholt sich vom Laichgeschäft meist nicht. [[tpw 130–131]]
 - Die [[art Meerforelle]] lebt sonst im küstennahen Meer und steigt zur Laichzeit in Flüsse auf; anders als der Lachs erholen sich die meisten von den Strapazen, kehren ins Meer zurück und steigen im nächsten Jahr erneut auf. [[tpw 130–131]]
 - Der [[art Aal]] wandert zum Laichen flussabwärts ins Meer, durchquert den Atlantik und legt seine Eier in der Sargassosee ab. Die geschlüpften Larven driften mit dem Golfstrom zurück nach Europa. Er wandert bis zu 7.000 km und wird 50–80 Jahre alt. [[tpw 132–133]] [[gwf 54–55]]
-- Die [[art Seeforelle]] unternimmt im Herbst weite Laichwanderungen in die Oberläufe einmündender Bäche und Flüsse. [[tpw 130–131]]
+- Die [[art Seeforelle]] unternimmt im Herbst zum Teil weite Laichwanderungen in die Oberläufe einmündender Bäche und Flüsse. [[tpw 130–131]]
 - **Eine Art, drei Formen:** Bach-, See- und Meerforelle zählen zur selben Art (*Salmo trutta*). Je nach Lebensraum unterscheiden sie sich in Größe, Färbung, Verhalten und Ansprüchen: die standorttreue Bachforelle (25–60 cm, rote und schwarze Flecken), die großwüchsige Seeforelle (40–140 cm, nur schwarze Flecken) und die silbrige Meerforelle (50–110 cm), die zwischen Meer und Fluss wandert. [[tpw 130–131]]
 - Auch Äschen und Bachforellen machen kürzere Laichwanderungen flussaufwärts. [[tpw 25–26]]
 - **Hindernisse:** Wehre, Schleusen und Kraftwerke unterbrechen die Flüsse. Typische Wanderfische wie Lachs, Meerforelle, Stint, Stör und Aal erreichen so ihre Laichplätze nicht mehr; auch Nasen, Barben, Äschen oder Bachforellen sind betroffen. **Fischtreppen** verbessern die Lage teilweise. [[tpw 25–26]] [[gwf 55]] [[gwf 65]]
 - Lachs und Aal gelten laut Gewässerfibel als vom Aussterben bedroht. [[gwf 54–55]] [[gwf 64–65]]
 
 ### Leitfische der Regionen
-Fischereibiologen teilen Flüsse nach typischen **Leitfischen** in fünf Regionen ein. Die Einteilung ist eine Hilfe, keine strenge Grenze: Viele Arten leben in mehreren Abschnitten. [[tpw 24]]
+Fischereibiologen teilen Flüsse nach typischen **Leitfischen** in bis zu fünf Regionen ein. Die Einteilung ist eine Hilfe, keine strenge Grenze: Viele Arten leben in mehreren Abschnitten. [[tpw 24]]
 
 | Region | Leitfisch | Typische Begleitfische | Sommertemperatur | Sauerstoff |
 |---|---|---|---|---|
@@ -118,18 +118,18 @@ Belege zur Tabelle: [[tpw 25]]
 
 Dazu die Quellregion: Dort leben meist noch keine Fische, weil Quellwasser oft sehr sauerstoffarm ist. [[tpw 24]]
 
-**Seen:** Auch Seetypen haben Leitfische: In Forellen- und Saiblingsseen sind es Bach- und Seeforellen, in Brachsenseen Brachse, Güster und andere Karpfenfische, in Hecht-Schleien-Seen Schleie und Hecht, in trüben, nährstoffreichen Zanderseen der Zander (Buchbeispiele Neusiedler See und Balaton liegen nicht in Deutschland); in Felchenseen die Felchen (Buchbeispiel Bodensee; in der norddeutschen Tiefebene „Maränenseen“). Stauseen im Mittel- und Unterlauf haben dichte Karpfenfisch-Bestände. [[tpw 19–21]] Als Talsperren-Beispiel zeigt das Buch die Bleilochtalsperre in Thüringen. Genaueres im Thema [Teich und See](#/thema/sachunterricht/teich-see). [[tpw 21]]
+**Seen:** Auch Seetypen haben Leitfische: In Forellen- und Saiblingsseen sind es Bach- und Seeforellen sowie Seesaiblinge, in Brachsenseen Brachse, Güster und andere Karpfenfische, in Hecht-Schleien-Seen Schleie und Hecht, in trüben, nährstoffreichen Zanderseen der Zander (Buchbeispiele Neusiedler See und Balaton liegen nicht in Deutschland); in Felchenseen die Felchen (Buchbeispiel Bodensee; in der norddeutschen Tiefebene „Maränenseen“). Stauseen im Mittel- und Unterlauf haben dichte Karpfenfisch-Bestände. [[tpw 19–21]] Als Talsperren-Beispiel zeigt das Buch die Bleilochtalsperre in Thüringen. Genaueres im Thema [Teich und See](#/thema/sachunterricht/teich-see). [[tpw 21]]
 
 ### Süßwasser- und Meeresfische
 - **Süßwasser:** Lachse und Forellen, Karpfenfische, Barsche und weitere (Hecht, Aal, Wels, Stichlinge, Groppe, Bachschmerle). [[tpw 130–143]]
 - **Brackwasser und Küste:** Viele Süßwasserfische kommen auch im Brackwasser der Ostsee oder in Flussmündungen vor: Brachse, Rotauge, Hecht, Wels, Zander, Flussbarsch, Gründling, Stichlinge. Die [[art Flunder]] steigt teils weit in Flüsse auf. [[tpw 132–143]] [[tpw 150–151]]
 - **Meeresfische (16 Arten):** Hering, Dorsch, Makrele, Hornhecht, Dicklippige Meeräsche, Aalmutter, Butterfisch, Strandgrundel, Tobiasfisch, Steinpicker, Seeskorpion, Plattfische (Scholle, Flunder, Steinbutt, Seezunge) und der Kleingefleckte Katzenhai. [[tpw 144–151]]
-- **Merkmale:** Der [[art Hering]] lebt im Freiwasser in Schwärmen mit mehreren Millionen Tieren; der [[art Dorsch]] kommt bis in 600 m Tiefe vor und ist wichtiger Speisefisch; Jungdorsche bis 5 cm leben im Freiwasser. [[tpw 144–145]]
+- **Merkmale:** Der [[art Hering]] lebt im Freiwasser in Schwärmen, die aus mehreren Millionen Tieren bestehen können; der [[art Dorsch]] kommt bis in 600 m Tiefe vor und ist wichtiger Speisefisch; Jungdorsche bis 5 cm leben im Freiwasser. [[tpw 144–145]]
 - **Fischerei:** Die Seezunge ist begehrter Speisefisch, der mit schweren Schleppnetzen gefangen wird, die den Meeresboden schädigen. [[tpw 150–151]] Mehr zur Fischerei im Thema [Meer und Küste](#/thema/sachunterricht/meer-kueste).
 - **Ausbreitung:** Die [[art Dicklippige Meeräsche]] breitet sich stetig nach Norden aus. [[tpw 146–147]]
 
 ### Eingeführte Arten: die Regenbogenforelle
-Die [[art Regenbogenforelle]] erkennt man am violett schillernden „Regenbogenband“ auf den silbrigen Flanken; sie lebt in der Forellen- und Äschenregion unserer Fließgewässer und in kalten Seen. Sie verträgt höhere Wassertemperaturen und braucht weniger Verstecke als die heimische Bachforelle. [[tpw 132–133]] Im Handel ist meist die aus Nordamerika stammende Regenbogenforelle, die in Zuchtteichen aufwächst; heimisch ist die Bachforelle. [[gwf 50–51]]
+Die [[art Regenbogenforelle]] erkennt man am violett schillernden „Regenbogenband“ auf den silbrigen Flanken; sie lebt in der Forellen- und Äschenregion unserer Fließgewässer und in kalten Seen. Sie verträgt höhere Wassertemperaturen und braucht weniger Verstecke als die heimische Bachforelle. Sie wurde 1882 aus Nordamerika eingeführt und konkurriert mit heimischen Arten. [[tpw 132–133]] Im Handel ist meist die aus Nordamerika stammende Regenbogenforelle, die in Zuchtteichen aufwächst; heimisch ist die Bachforelle. [[gwf 50–51]]
 
 ### Angeln und Fischerei
 Wer angeln will, braucht einen **Fischereischein** (meist nach einer Prüfung) und einen **Erlaubnisschein** für das jeweilige Gewässer. Die meisten Süßwasserfische aus Deutschland – vor allem Forellen und Karpfen – stammen aus **Aquakultur** (Zuchtteichen). [[gwf 59]] [[gwf 81]] Beim Karpfen gibt es Zuchtformen: Spiegelkarpfen haben nur wenige, sehr große Schuppen, Lederkarpfen sind meist schuppenlos; der Wildkarpfen ist vollständig beschuppt. [[tpw 134–135]]

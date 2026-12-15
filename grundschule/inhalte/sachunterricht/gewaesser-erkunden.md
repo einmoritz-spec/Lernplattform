@@ -76,7 +76,7 @@ Ein Fernglas mit **8–10-facher Vergrößerung** ist das ideale Hilfsmittel, um
 - **Bäche und Flüsse:** mit Glück [[art Wasseramsel]] oder [[art Eisvogel]].
 - **Wattenmeer:** Watvögel und andere Küstenvögel. Auf Helgoland sind [[art Basstölpel]], Dreizehenmöwen und [[art Trottellumme]] zu sehen, an der Ostsee zum Beispiel auf Fehmarn gute Vogelbeobachtungsorte.
 - **Spektive** (Fernrohre mit 20–60-facher Vergrößerung) sind an Küsten und großen Seen wie dem Bodensee sinnvoll, um sehr weit entfernte Wasservögel zu bestimmen.
-- **Amphibien:** Gras-, See- und Teichfrösche sind zur Laichzeit interessant; im Fernglas sieht man die **Schallblasen** der rufenden Männchen.
+- **Amphibien:** Gras-, See- und Teichfrösche sind zur Laichzeit interessant; im Fernglas sieht man die **Schallblasen** der rufenden Männchen (nach dem Artporträt S. 126 hat der Grasfrosch allerdings keine Schallblasen – Widerspruch im Buch).
 - **Insekten:** Libellen und Schmetterlinge; viele Libellen fliegen immer wieder denselben Halm oder Zweig an. [[tpw 51]]
 
 ### Notizbuch, Zeichnen und Handy
@@ -120,7 +120,7 @@ Das Buch hat auf den Klappen beschriftete Zeichnungen mit den wichtigsten Fachau
 - **Blattrand:** ganzrandig, gesägt, doppelt gesägt, gezähnt, dornig gezähnt, gekerbt, gebuchtet.
 - **Blattstellung:** gegenständig, gekreuzt gegenständig, wechselständig, quirlständig.
 - **Vogel:** Scheitel, Ohrdecken, Hinterkopf, Nacken, Rücken, Bürzel, Schwanz.
-- **Insekt:** Kopf, Brust (Thorax), Flügeldeckel, Mundwerkzeug (Mandibeln), Facettenaugen, Antenne, 3 Beinpaare (6 Beine).
+- **Insekt:** Kopf, Brust (Thorax), Flügeldeckel (fachlich meist „Flügeldecken“: die harten Vorderflügel der Käfer), Mundwerkzeug (Mandibeln), Facettenaugen, Antenne, 3 Beinpaare (6 Beine).
 - **Schnecke:** Auge, Fühler, Gehäuse, Kopf, Fuß, Fühler.
 - **Gruppenübersicht „Lebewesen am Wasser“:** sortiert die Tiere und Pflanzen des Buchs nach Gruppen: Säugetiere (S. 56–63), Vögel (S. 64–119), Reptilien und Amphibien (S. 120–129), Fische (S. 130–151), Schwämme, Hohltiere, Moostiere und Plattwürmer, Borstenwürmer, Egel, Schnecken, Muscheln, Stachelhäuter, Kopffüßer, Seescheiden, Krebstiere, Insekten, Spinnentiere, Bäume und Sträucher (S. 244–247), Gräser (S. 248–255), Blumen (S. 256–293), Farne, Moose, Algen und andere (S. 294–305). [[tpw 320–326]]
 

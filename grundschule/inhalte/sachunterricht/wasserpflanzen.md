@@ -28,7 +28,7 @@ Am Rand nährstoffreicher Seen und Weiher folgen vom Land zum Wasser mehrere Pfl
 | **Röhrichtgürtel** | [[art Schilfrohr]], [[art Breitblättriger Rohrkolben]] | Wechselwasserzone; Schilf bildet seewärts reine Bestände, bis 1–2 m Wassertiefe; landseitig mit Wasserdost, Rohrkolben |
 | **Schwimmblattzone** | [[art Weiße Seerose]], [[art Gelbe Teichrose]], [[art Wasser-Knöterich]], [[art Gewöhnliche Seekanne]], [[art Schwimmendes Laichkraut]] | in ruhigen Buchten; in kleinen Weihern kann sie fast die ganze Wasserfläche bedecken |
 | **Unterwasserpflanzengürtel** | Laichkräuter, [[art Raues Hornblatt]], Tausendblatt | bis in 4–8 m Wassertiefe |
-| **Tiefenalgenzone** | [[art Armleuchteralge]] | nur in klaren, nährstoffarmen Seen mit großer Sichttiefe |
+| **Tiefenalgenzone** | [[art Armleuchteralge]] | schließt sich in klaren, nährstoffarmen Seen mit großer Sichttiefe teilweise unter dem Unterwasserpflanzengürtel an |
 
 Die Zeichnung „Pflanzenzonen eines Sees“ (Buch S. 15) steht im Thema [Teich, Weiher, See](#/thema/sachunterricht/teich-see). In Teichen und Weihern ohne Tiefenzone fehlen die Pflanzengürtel der Tiefenzone. [[tpw 18]]
 
@@ -47,7 +47,7 @@ Welche Pflanzen wachsen, hängt auch vom Gewässer ab: [[tpw 20–23]]
 | [[art Silber-Weide]] | größte heimische Weide, silbrig glänzende Blätter, schnellwüchsig; „Leitart der Weichholzaue“; alte Bäume oft hohl |
 | [[art Schwarz-Pappel]] | bis über 30 m, bis 300 Jahre alt; erträgt periodische Überschwemmung |
 
-Das sind Bäume, die mit zeitweise nassen Füßen zurechtkommen. Eine **Aue** ist das Land am Fluss, das bei Hochwasser überflutet wird; der Weichholzaue-Wald besteht aus Weiden und Pappeln. [[tpw 244–245]]
+Das sind Bäume, die mit zeitweise nassen Füßen zurechtkommen. Eine **Aue** ist das Land am Fluss, das bei Hochwasser überflutet wird. [[ohne Beleg]] Das Buch nennt die Silber-Weide „Leitart der Weichholzaue“; die Schwarz-Pappel wächst in Auwäldern und an Ufern. [[tpw 244–245]]
 Der Sanddorn wächst als Dünenpflanze an Nord- und Ostsee; mehr im Thema [Meer und Küste](#/thema/sachunterricht/meer-kueste). [[art Sanddorn|Steckbrief]] [[tpw 246–247]]
 
 ### Röhricht und Seggen
@@ -120,13 +120,13 @@ Viele Blumen am Wasser sind wichtige Nahrung für Insekten: [[art Blut-Weiderich
 ### Anpassungen – was das Buch bei Arten nennt
 | Anpassung | Beispiel |
 |---|---|
-| **Wurzeln im Schlamm** | Weiße Seerose, Gelbe Teichrose, Pfeilkraut; Gegenstück: Raues Hornblatt hat gar keine Wurzeln |
+| **Wurzeln im Schlamm** | Weiße Seerose, Gelbe Teichrose, Seekanne; Wassernuss (Frucht mit Hörnern verankert die Pflanze am Grund); Gegenstück: Raues Hornblatt hat gar keine Wurzeln |
 | **Lange Stiele und Schwimmblätter** | Seerose (Stiele bis 3 m), Schwimmendes Laichkraut (Stängel bis 5 m) |
 | **Blüten über dem Wasser** | Wasserfeder, Wasserschlauch, Tausendblatt, Laichkräuter |
 | **Verschiedene Blätter je nach Lage** | Pfeilkraut (3 Formen: Unterwasser-, Schwimm-, Überwasserblätter), Großer Wasserfenchel (2 Typen), Tannenwedel (Unterwasserblätter schlaff, Überwasserblätter steif), Wasser-Knöterich (Wasser- und Landform) |
 | **Wasserabstoßend** | Schwimmfarn (Härchen) |
 | **Überdauern** | Winterknospen (Vielwurzelige Teichlinse, Tausendblatt), Knollen (Pfeilkraut), Sumpfpflanze im trockenen Gewässer (Wasserfeder), Sternlebermoos übersteht Trockenfallen |
-| **Ausbreitung** | Wollgras (Flughaare), Bach-Nelkenwurz (Klettfrüchte im Fell), Sumpfblutauge (durch Wasservögel), Wassernuss (Frucht verankert sich) |
+| **Ausbreitung** | Wollgras (Flughaare), Bach-Nelkenwurz (Klettfrüchte im Fell), Sumpfblutauge (durch Wasservögel) |
 | **Verträgt Überflutung** | Schwarz-Erle, Grau-Erle, Silber-Weide, Schwarz-Pappel, Sumpf-Dotterblume |
 | **Fleisch fressen** | Wasserschlauch fängt Plankton in Bläschen |
 | **Bestäubung unter Wasser** | Großes Nixenkraut |

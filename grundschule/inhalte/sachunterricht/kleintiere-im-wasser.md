@@ -79,14 +79,14 @@ Das Buch nennt die Gemeinschaft an der Oberfläche **Neuston** und führt auf:
 - **laufen darauf:** [[art Gemeiner Wasserläufer]] und Bachläufer (Wasserwanzen), [[art Gerandete Jagdspinne]]
 - **schwimmen darauf:** [[art Gewöhnlicher Taumelkäfer]], Wasserlinsen; der [[art Wasser-Springschwanz]] lebt das ganze Jahr dort
 - **hängen daran:** Larven der Stechmücken und Waffenfliegen
-- **hängen darunter:** Rückenschwimmer [[tpw 15]]
+- **hängen darunter:** Rückenschwimmer [[tpw 15]] [[tpw 210–211]] [[tpw 240–241]]
 
 Wie sie sich halten: Der Wasserläufer hat wasserabstoßende Härchen an Beinen und Körper und bewegt sich ruckartig. Die Fußglieder der Jagdspinne sind dicht behaart, deshalb sinkt sie nicht ein. Der Teichläufer stakst mit abwechselnden Beinbewegungen. [[tpw 224–225]] [[tpw 240–241]]
 
 Dass Wasserläufer **Wanzen** und keine Spinnen sind, zeigt der Rüssel: Sie jagen Insekten und saugen sie aus.
 
 ### Anpassung an die Strömung
-Im Bach können Tiere leicht mitgerissen werden. Fließgewässer müssen sie deshalb ständig „auseinandersetzen“: Viele wirbellose Kleintiere leben am Gewässergrund, im freien Wasser kommen nur gute Schwimmer wie Fische zurecht. [[tpw 10]]
+Im Bach können Tiere leicht mitgerissen werden. Tiere und Pflanzen müssen sich in Fließgewässern deshalb ständig mit der Strömung auseinandersetzen: Viele wirbellose Kleintiere leben am Gewässergrund, im freien Wasser kommen nur gute Schwimmer wie Fische zurecht. [[tpw 10]]
 
 Mehr zum Lebensraum Bach steht im Thema [Bach und Fluss](#/thema/sachunterricht/bach-fluss).
 
@@ -96,7 +96,7 @@ Wo und wie Bachtiere sich halten, nennt das Buch: [[tpw 29]]
 - **Beschwerung:** Köcherfliegenlarven der Gattung *Silo* bauen Steinchen in ihren Köcher ein.
 - **Festspinnen:** manche Köcherfliegenlarven und die Puppen der Kriebelmücken sind am Untergrund befestigt.
 - **Flacher Körper:** wird von der Strömung an die Unterlage gedrückt und bleibt in der strömungsarmen Grenzschicht (manche Eintagsfliegenlarven wie der Aderhaft, Strudelwürmer).
-- **Gegen den Strom:** viele kleine Tiere bewegen sich immer gegen die Strömung, damit sie nicht abgetrieben werden; erwachsene Eintagsfliegen fliegen nach dem Schlüpfen ein Stück flussaufwärts, bevor sie Eier legen.
+- **Gegen den Strom:** viele kleine Tiere bewegen sich immer gegen die Strömung, damit sie nicht abgetrieben werden; manche erwachsene Eintagsfliegen fliegen nach dem Schlüpfen ein Stück flussaufwärts, bevor sie Eier legen.
 - Die Strömung ist nicht überall gleich stark: nach unten und zu den Rändern hin wird sie schwächer.
 
 Beispiele: [[art Flussnapfschnecke]] (saugt sich fest), [[art Aderhaft]] (flach), [[art Kriebelmücken]] (nur in Fließgewässern), [[art Köcherfliege]] (Fangnetz), [[art Masken-Köcherfliege]] (glatter, gebogener Köcher aus feinsten Sandkörnchen).
@@ -106,7 +106,7 @@ Wer im Bach Steine umdreht, findet drei Larvengruppen, die sich gut unterscheide
 
 | | Eintagsfliegenlarve | Steinfliegenlarve | Köcherfliegenlarve |
 |---|---|---|---|
-| Schwanzanhänge | meist **3** | **2** | keine langen Fäden |
+| Schwanzanhänge | meist **3** | **2** | im Buch nicht genannt |
 | Besonderheit | Kiemenblättchen seitlich am Hinterleib; manche (Aderhaft) stark abgeflacht | spreizt die Beine ab; Larven der Isoperla ohne Kiemen | baut Köcher oder Fangnetz |
 | Beispiele | [[art Glashaft]], [[art Aderhaft]] | [[art Großer Uferbold]], [[art Uferbold]] | [[art Köcherfliege]], [[art Pilzkopf-Köcherjungfer]] |
 
@@ -120,7 +120,7 @@ Aus den Porträts lässt sich ablesen, wovon sich die Kleintiere ernähren:
 | **Räuber** | Libellenlarven, [[art Gelbrandkäfer]] (Larve und Käfer), [[art Stabwanze]], [[art Wasserskorpion]], [[art Schwimmwanze]], [[art Rückenschwimmer]], Strudelwürmer, [[art Hundeegel]], [[art Wasserspinne]], [[art Süßwassermilben]] |
 | **Pflanzenfresser, Weidegänger** | Schnecken raspeln Algen ab ([[art Spitzschlammschnecke]], [[art Teichnapfschnecke]]); Großer Kolbenwasserkäfer (erwachsen); Schilfkäfer, [[art Seerosen-Blattkäfer]] |
 | **Detritusfresser** (fressen abgestorbene Pflanzen- und Tierreste) | [[art Wasserassel]], [[art Flussflohkrebs]], Larven der Uferfliege, Schnake, Eintagsfliege |
-| **Filtrierer** | [[art Gemeine Teichmuschel]], Kugelmuschel, Körbchenmuschel, Dreikantmuschel, [[art Wasserfloh]] (Plankton), Kriebelmückenlarven (mit Borstenfächern), [[art Geweihschwamm]] |
+| **Filtrierer** | [[art Gemeine Teichmuschel]], Kugelmuschel, Körbchenmuschel, [[art Malermuschel]] (strudelt Plankton ein), Larven der Stechmücke (filtrieren Mikroorganismen), Kriebelmückenlarven (mit Borstenfächern), [[art Geweihschwamm]]; außerdem Dreikantmuschel und Wasserflöhe [[ohne Beleg]] |
 | **Blutsauger** | [[art Medizinischer Blutegel]], [[art Gemeiner Fischegel]] (an Fischen), [[art Karpfenlaus]], Stechmückenweibchen |
 
 Ein **Parasit** lebt auf Kosten eines anderen Tiers: Der Fischegel bleibt mehrere Tage auf dem Fisch; die Larven von Malermuschel und Kleiner Flussmuschel leben einige Wochen an den Kiemen von Fischen; die Flussperlmuschel-Larven sogar zehn Monate in den Kiemen von Bachforellen. [[tpw 166–167]] [[tpw 180–183]] [[tpw 198–199]]
@@ -246,7 +246,7 @@ Im Teich und im Bach lebt ein ganzes Heer an kleinen Tieren. Du findest sie mit 
 Beobachtet am Teich oder Bach einen Wasserläufer: Wie bewegt er sich? Wo sind die Wasserdellen unter den Füßen? In der Klasse: Eine Büroklammer vorsichtig auf ein kleines Stück Papier legen und auf Wasser setzen. Das Papier sinkt, die Klammer bleibt oben; ein Tropfen Spülmittel lässt sie untergehen. Die Wasseroberfläche als „Haut“ nennt das Buch auf S. 7; der Versuch selbst steht nicht im Buch. [[tpw 7]] [[ohne Beleg]]
 
 ### Tiere im Bach schonend beobachten
-Mit Sieb oder Kescher Kleintiere aus Bach oder Teich holen, in eine flache weiße Schale mit Wasser setzen, im Schatten halten. Fragen: Wie bewegen sie sich? Wie ist der Körper gebaut? Wie nehmen sie Nahrung auf? Nach kurzer Beobachtung am Fangort wieder freilassen. [[tpw 48–49]]
+Mit Sieb oder Kescher Kleintiere aus Bach oder Teich holen, in eine flache weiße Schale mit Wasser setzen, im Schatten halten. Fragen: Wie bewegen sie sich? Wie ist der Körper gebaut? Wie nehmen sie Nahrung auf? Nach kurzer Beobachtung am Fangort wieder freilassen. [[tpw 48]]
 
 ### Larvenhäute suchen
 An Steinen am Bachufer nach leeren Larvenhäuten (Exuvien) von Steinfliegen suchen; sie bleiben nach dem Schlupf zurück. [[tpw 222–223]]
@@ -255,7 +255,7 @@ An Steinen am Bachufer nach leeren Larvenhäuten (Exuvien) von Steinfliegen such
 - **Larve und Tier zuordnen:** Libelle, Eintagsfliege, Steinfliege, Köcherfliege (Foto der Larve ↔ Foto des erwachsenen Tiers, z. B. Uferbold, Masken-Köcherfliege und Schlammfliege haben im Buch Fotos beider Stadien).
 - **Atemtechniken-Steckbrief:** Luftvorrat, Atemrohr, Luftglocke, Kiemen, Haut – je ein Tier zuordnen.
 - **Bachexkursion:** Steine umdrehen, Tiere in der weißen Schale beobachten und zeichnen; Regeln aus dem Thema [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden).
-- **Libellen-Tagebuch:** Am Teich an den immer gleichen Sitzwarten (Schilfstängel, Zweige) beobachten; Flugzeiten notieren (das Buch nennt Flugzeiten je Art). [[tpw 47–49]]
+- **Libellen-Tagebuch:** Am Teich an den immer gleichen Sitzwarten (Schilfstängel, Zweige) beobachten; Flugzeiten notieren (das Buch nennt Flugzeiten je Art). [[tpw 47–48]] [[tpw 212–221]]
 - **Muschelspuren suchen:** Leere Schalen am Ufer vergleichen (Teichmuschel ↔ Malermuschel ↔ Dreikantmuschel).
 - **Krebse:** Edelkrebs und Kamberkrebs vergleichen (Größe, Scherenfarbe, Herkunft); Verbindung zu Artenschutz.
 - **Querverweise:** [Wasser](#/thema/sachunterricht/wasser) (Oberflächenspannung, Sauerstoff), [Insekten und Bienen](#/thema/sachunterricht/insekten-bienen) (Insektenbau), [Nahrungskette](#/thema/sachunterricht/nahrungskette), [Teich, Weiher, See](#/thema/sachunterricht/teich-see), [Bach und Fluss](#/thema/sachunterricht/bach-fluss), [Schwimmen und Sinken](#/thema/sachunterricht/schwimmen-sinken).

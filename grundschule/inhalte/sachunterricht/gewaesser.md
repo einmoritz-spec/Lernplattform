@@ -23,27 +23,27 @@ In Mitteleuropa gibt es Lebensräume im Meer und in Binnengewässern. Im Meer pr
 | **Stehend** (oberirdisch) | See, Weiher, Teich, Tümpel und andere kleine Gewässer, die dauerhaft bestehen oder zeitweise austrocknen; außerdem Binnensalzgewässer |
 | **Übergang und Verlandung** | Moore, Sümpfe |
 
-Stehende Gewässer ohne Tiefenzone heißen Weiher oder Teich. Weiher sind natürlich entstanden, Teiche künstlich vom Menschen gemacht (zum Beispiel Fisch-, Löschwasser- und Gartenteiche). Wer von einem See spricht, meint ein stehendes Gewässer mit einer Tiefen- oder Freiwasserzone. Tümpel trocknen zeitweise aus; Stauseen sind vom Menschen angelegt. [[tpw 10]] [[tpw 12]] [[gwf 70]] [[gwf 72]]
+Stehende Gewässer ohne Tiefenzone heißen Weiher oder Teich. Weiher sind natürlich entstanden, Teiche künstlich vom Menschen gemacht (zum Beispiel Fisch-, Löschwasser- und Gartenteiche). Wer von einem See spricht, meint ein stehendes Gewässer mit einer Tiefen- oder Freiwasserzone. Tümpel trocknen zeitweise aus; Stauseen sind vom Menschen angelegt. [[tpw 10]] [[tpw 12]] [[tpw 16]] [[tpw 21]] [[gwf 70]] [[gwf 72]]
 
 ### Speichern oder Transportieren
 > Fließgewässer **transportieren** Wasser, stehende Gewässer **speichern** es.
 
-- In einem **Fließgewässer** bleibt das Wasser nur kurz an einer Stelle und wird ständig durchmischt. Tiere und Pflanzen brauchen Anpassungen gegen die Strömung, sonst werden sie fortgespült. Viele wirbellose Kleintiere leben deshalb am Gewässergrund; im freien Wasser kommen nur gute Schwimmer wie Fische zurecht. Eine kurze Zufuhr von Nährstoffen wirkt sich kaum aus.
+- In einem **Fließgewässer** bleibt das Wasser nur kurz an einer Stelle und wird ständig durchmischt. Tiere und Pflanzen brauchen Anpassungen gegen die Strömung, sonst werden sie fortgespült. Viele wirbellose Kleintiere leben deshalb am Gewässergrund; im freien Wasser kommen nur gute Schwimmer wie Fische zurecht. Eine kurze Zufuhr von Nährstoffen wirkt sich meist kaum aus.
 - In einem **stehenden Gewässer** wird das Wasser über Zu- und Abflüsse zwar auch erneuert, das dauert aber viel länger. Ohne Strömung können auch schwebende Kleinstlebewesen (Plankton) im freien Wasser leben. Stehende Gewässer gelten als „Nährstofffallen“.
 
 Welche Folgen das für Tiere und Pflanzen hat, steht in den Themen [Teich, Weiher, See](#/thema/sachunterricht/teich-see) und [Bach und Fluss](#/thema/sachunterricht/bach-fluss). [[tpw 10]] [[tpw 24]]
 
 ### Was Wasser für Lebewesen ausmacht
 Ob ein Gewässer für eine Art geeignet ist, hängt von mehreren Bedingungen ab, die von Art zu Art verschieden sind:
-- **Temperatur:** Kaltes Wasser enthält mehr Sauerstoff als warmes. Ein Gebirgsbach ist kälter, nährstoffärmer und sauerstoffreicher als ein Weiher.
-- **Sauerstoff:** Fische nehmen ihn mit den Kiemen aus dem Wasser. Bachforellen brauchen viel davon und leben nur in kalten Gewässern, Karpfen kommen mit weniger zurecht und vertragen auch warmes Wasser (genaue Werte im Thema [Wasser](#/thema/sachunterricht/wasser)).
-- **Salz:** Eine Wellhornschnecke aus dem Meer überlebt im Süßwassersee nicht, eine Libellenlarve nicht in der salzhaltigen Nordsee.
-- **Nährstoffe:** Nährstoffarme Gewässer (Hochgebirgsseen, Quellflüsse) ernähren nur wenige Fische. Zu viele Nährstoffe lassen erst Pflanzen und Algen stark wachsen; sterben sie ab, verbrauchen Bakterien und Pilze beim Abbau Sauerstoff. Im Extremfall sterben dann Fische.
-- **Säure:** Sehr saures Wasser, etwa in vielen Moorweihern, ist für viele Wassertiere unbewohnbar; dort leben oft keine Fische.
+- **Temperatur:** Kaltes Wasser enthält mehr Sauerstoff als warmes. Ein Gebirgsbach ist kälter, nährstoffärmer und sauerstoffreicher als ein Weiher. [[tpw 6]] [[tpw 8]]
+- **Sauerstoff:** Fische nehmen ihn mit den Kiemen aus dem Wasser. Bachforellen brauchen viel davon und leben nur in kalten Gewässern, Karpfen kommen mit weniger zurecht und vertragen auch warmes Wasser (genaue Werte im Thema [Wasser](#/thema/sachunterricht/wasser)). [[tpw 9]]
+- **Salz:** Eine Wellhornschnecke aus dem Meer überlebt im Süßwassersee nicht, eine Libellenlarve nicht in der salzhaltigen Nordsee. [[tpw 7]]
+- **Nährstoffe:** Nährstoffarme Gewässer (Hochgebirgsseen, Quellflüsse) ernähren nur wenige Fische. Zu viele Nährstoffe lassen erst Pflanzen und Algen stark wachsen; sterben sie ab, verbrauchen Bakterien und Pilze beim Abbau Sauerstoff. Im Extremfall sterben dann Fische. [[tpw 9–10]]
+- **Säure:** Sehr saures Wasser, etwa in vielen Moorweihern, ist für viele Wassertiere unbewohnbar; dort leben oft keine Fische. [[tpw 9]]
 
-Wasserpflanzen wie Seerose und Wasserpest geben Sauerstoff ab und bieten Tieren Verstecke. [[ohne Beleg]]
+Wasserpflanzen geben im Licht Sauerstoff ab. [[tpw 13]] [[tpw 17]] Seerose und Wasserpest bieten Tieren außerdem Verstecke. [[ohne Beleg]]
 
-Außerdem trägt die Oberflächenspannung („Haut“ des Wassers) Wasserläufer und Wasserlinsen. [[tpw 7–10]]
+Außerdem trägt die Oberflächenspannung („Haut“ des Wassers) Wasserläufer und Wasserlinsen. [[tpw 7–8]]
 
 ### Sicherheit am Wasser
 **Nie allein** ans Wasser, Gewässer nur mit Aufsicht erkunden, rutschige Ufer meiden, Hände waschen nach Wasserkontakt, **Rettungsregeln** besprechen. Gegen Mückenstiche helfen lange Kleidung und für Kinder geeignete Schutzmittel; gegen Juckreiz kühlen statt kratzen. [[gwf 77]] Tipps zum Erkunden stehen im Thema [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden).
@@ -58,7 +58,7 @@ Auch Bauwerke belasten Flüsse: Wehre, Schleusen und Kraftwerke unterbrechen das
 Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen. [[ohne Beleg]]
 
 ### Gewässergüte anzeigen
-Manche Tiere zeigen an, wie sauber ein Gewässer ist: Muscheln wie die Bachmuschel reagieren empfindlich auf Schadstoffe, der Bestand des Fischadlers zeigt die Schadstoffbelastung an. [[gwf 57]] [[gwf 91]] Steinfliegenlarven kommen nur in sauberen, sauerstoffreichen Fließgewässern vor und gelten als wichtige Zeigerarten für die Gewässergüte. [[tpw 222–223]]
+Manche Tiere zeigen an, wie sauber ein Gewässer ist: Muscheln wie die Bachmuschel reagieren empfindlich auf Schadstoffe, der Bestand des Fischadlers zeigt die Schadstoffbelastung an. [[gwf 57]] [[gwf 91]] Steinfliegenlarven wie die des Uferbolds kommen nur in sauberen, sauerstoffreichen Fließgewässern vor und gelten als wichtige Zeigerarten für die Gewässergüte. [[tpw 222–223]] [[tpw 33]]
 
 ### Zusammenfassungen der Unterthemen
 Die ausführlichen Abschnitte stehen in den Unterthemen; hier jeweils das Wichtigste.
@@ -67,7 +67,7 @@ Die ausführlichen Abschnitte stehen in den Unterthemen; hier jeweils das Wichti
 
 **Gleichgewicht im See** ([Teich, Weiher, See](#/thema/sachunterricht/teich-see)): Kleine Fische wie Brachse und Rotauge fressen Zooplankton, Würmer und Insektenlarven und sind Beute von Hecht, Zander, Wels und Fischadler. Fehlen die Räuber, fressen die Kleinfische die Wasserflöhe weg, Algen wuchern, und es kommt zu Sauerstoffmangel. [[gwf 83]]
 
-**Von der Quelle bis zur Mündung** (mehr in [Bach und Fluss](#/thema/sachunterricht/bach-fluss)): Die Bedingungen ändern sich auf dem Weg zum Meer. Nach der Fibel ist das Wasser an Quelle und Bach (Oberlauf) schnell, kühl (meist unter 15 °C), sauerstoffreich und nährstoffarm und fließt über Steine und Kies (Larven von Eintags- und Steinfliegen, Forelle); im Mittellauf lässt die Strömung nach, Kies und Sand lagern sich ab, und Insektenlarven sind Nahrung für Barbe und Brachse; im Unterlauf ist das Wasser träge, im Sommer über 20 °C und sauerstoffärmer (Karpfen, Zander, Aal, Wels); an der Mündung ist es breit, trüb und manchmal leicht salzig, bis 25 °C (Kaulbarsch, Flunder). Wo ein Bach zum Fluss wird, ist fließend; meist rechnet man dazu ab einer Breite von etwa 5 m (die Fibel nennt zusätzlich eine Tiefe von 150 cm). [[gwf 48–49]] [[tpw 24–26]]
+**Von der Quelle bis zur Mündung** (mehr in [Bach und Fluss](#/thema/sachunterricht/bach-fluss)): Die Bedingungen ändern sich auf dem Weg zum Meer. Nach der Fibel ist das Wasser an Quelle und Bach (Oberlauf) schnell, kühl (meist unter 15 °C), sauerstoffreich und nährstoffarm und fließt über Steine und Kies (Larven von Eintags- und Steinfliegen, Forelle); im Mittellauf lässt die Strömung nach, Kies und Sand lagern sich ab, und Insektenlarven sind Nahrung für Barbe und Brachse; im Unterlauf ist das Wasser träge, im Sommer über 20 °C und sauerstoffärmer (Karpfen, Zander, Aal, Wels); an der Mündung ist es breit, trüb und manchmal leicht salzig, bis 25 °C (Kaulbarsch, Flunder). Der Übergang vom Bach zum Fluss ist fließend; das Buch setzt ihn meist bei einer Breite von etwa 5 m an (die Fibel nennt zusätzlich eine Tiefe von 150 cm). [[gwf 48–49]] [[tpw 24]] [[tpw 26]]
 
 **Wanderfische** ([Fische](#/thema/sachunterricht/fische)): Lachse schlüpfen im Fluss, wandern ins Meer und kehren zum Laichen an ihren Geburtsort zurück. Aale wachsen in Flüssen auf und wandern bis zu 7.000 km zum Laichen in die Sargassosee. Staustufen versperren den Weg, Fischtreppen helfen. [[gwf 55]] [[gwf 65]]
 

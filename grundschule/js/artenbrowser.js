@@ -74,7 +74,7 @@ const offen = new Set();
 function init(el) {
   if (el.dataset.an) return; el.dataset.an = "1";
   const werk = el.dataset.werk, basis = JSON.parse(el.dataset.filter || "{}"), thema = el.dataset.thema;
-  const Zs = { gruppe: "", unter: "", q: "", lr: new Set(), kern: false, farbe: new Set(), akt: null, wahl: new Set(), modus: "voll", bild: 0 };
+  const Zs = { gruppe: "", unter: "", q: "", lr: new Set(), kern: false, farbe: new Set(), akt: null, wahl: new Set(), modus: "voll", ps: 2, bild: 0 };
   el.innerHTML = `<div class="arb-rahmen lade"></div>`;
   laden(werk).then(d => {
     const basisListe = d.arten.filter(a => (!basis.gruppe || a.gruppe === basis.gruppe) && (!basis.lebensraum || basis.lebensraum.split(",").some(x => a.lr.includes(x))));
@@ -133,6 +133,7 @@ function init(el) {
       if (!Zs.wahl.size) return;
       wahl.innerHTML = `<span>${Zs.wahl.size === 1 ? "1 Steckbrief" : Zs.wahl.size + " Steckbriefe"}</span>
         <span class="arb-seg"><button data-modus="voll" class="${Zs.modus === "voll" ? "an" : ""}">ausgefüllt</button><button data-modus="ausfuellen" class="${Zs.modus === "ausfuellen" ? "an" : ""}">zum Ausfüllen</button></span>
+        <span class="arb-seg" data-tip="Karten pro Seite">${[1, 2, 4].map(n => `<button data-ps="${n}" class="${Zs.ps === n ? "an" : ""}">${n}</button>`).join("")}</span><span class="arb-pro">pro Seite</span>
         <button class="arb-los">${IC.blatt}Aufs Arbeitsblatt</button><button class="arb-weg" data-tip="Auswahl aufheben">${IC.zu}</button>`;
     }
     function feld(k, v) { return `<div class="arb-f"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`; }
@@ -219,8 +220,9 @@ function init(el) {
       if (lu && Zs.akt && window.Portal) { const x = Zs.akt.bilder[+lu.dataset.lupe]; Portal.lupe(x.src, [Zs.akt.name, x.titel, x.foto && "Foto: " + x.foto].filter(Boolean).join(" · ")); return; }
       if (t.closest(".arb-blatt")) { const a = Zs.akt; Zs.wahl.has(a.id) ? Zs.wahl.delete(a.id) : Zs.wahl.add(a.id); zeichneRaster(); zeichneWahl(); zeichneDetail(); return; }
       const mo = t.closest("[data-modus]"); if (mo) { Zs.modus = mo.dataset.modus; zeichneWahl(); return; }
+      const pe = t.closest("[data-ps]"); if (pe) { Zs.ps = +pe.dataset.ps; zeichneWahl(); return; }
       if (t.closest(".arb-weg")) { Zs.wahl.clear(); zeichneRaster(); zeichneWahl(); if (Zs.akt) zeichneDetail(); return; }
-      if (t.closest(".arb-los")) { await aufsBlatt([...Zs.wahl], Zs.modus, d, wahl); return; }
+      if (t.closest(".arb-los")) { await aufsBlatt([...Zs.wahl], Zs.modus, d, wahl, Zs.ps); return; }
     });
     el.addEventListener("keydown", e => {
       const k = e.target.closest?.(".arb-k");
@@ -238,14 +240,14 @@ function init(el) {
 }
 
 /* Ausgewählte Steckbriefe als einen Baustein aufs gerade bearbeitete Arbeitsblatt legen */
-async function aufsBlatt(ids, modus, d, leiste) {
+async function aufsBlatt(ids, modus, d, leiste, ps = 2) {
   if (!ids.length) return;
   const knopf = leiste.querySelector(".arb-los"); knopf.disabled = true;
   try {
     await Portal.blattKern();
     const doc = ABSpeicher.aktuell();
     const erste = d.arten.find(a => a.id === ids[0]);
-    const b = AB.vorschlagBaustein({ typ: "steckbrief", d: { art: "fibel:" + erste.gruppe, items: ids, modus } });
+    const b = AB.vorschlagBaustein({ typ: "steckbrief", d: { art: "fibel:" + erste.gruppe, items: ids, modus, darst: "karte", proSeite: String(ps) } });
     const bl = AB.B.steckbrief?.blatt?.(b);
     if (bl && !doc.bs.some(x => x.typ !== "umbruch")) Object.assign(doc.s, bl);
     doc.bs.push(b); ABSpeicher.speichere(doc); Portal.zaehler();

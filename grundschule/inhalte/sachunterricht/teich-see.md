@@ -46,7 +46,7 @@ Die gwf beschreibt dieselben Zonen so: In der Uferregion leben die meisten Pflan
 > Unterschied zwischen gwf und tpw: Die gwf nennt drei gleichrangige Zonen (Ufer, Freiwasser, Tiefe) und sagt, die Uferregion reiche so weit, wie Licht den Boden erreicht. Das tpw trennt zuerst Freiwasser und Boden und gliedert nur den Boden in Ufer- und Tiefenzone. Beides passt zusammen, die Gliederung ist nur anders gesetzt. [[tpw 12–13]] [[gwf 72–73]]
 
 ### Der See im Jahreslauf
-Viele größere Seen, etwa der Bodensee, werden **zweimal im Jahr vollständig durchmischt** (Frühjahrs- und Herbstzirkulation). Stabile Schichten gibt es dagegen im Sommer und im Winter (Sommer- und Winterstagnation). [[tpw 13]] Wichtig dafür ist die **Dichteanomalie**: Wasser ist bei 4 °C am dichtesten, also am schwersten. [[tpw 14]]
+Viele größere Seen, etwa der Bodensee, werden **zweimal im Jahr vollständig durchmischt** (Frühjahrs- und Herbstzirkulation). Stabile Schichten gibt es dagegen im Sommer und im Winter (Sommer- und Winterstagnation). [[tpw 13]] Wichtig dafür ist die **Dichteanomalie**: Wasser ist bei 4 °C am dichtesten, also am schwersten. [[tpw 14]] Das leichtere Eis schwimmt oben und isoliert das Gewässer gegen weitere Abkühlung; in einem tiefen See bleibt deshalb auch im strengsten Winter flüssiges Wasser als Lebensraum. [[tpw 8]]
 
 ![Eingeschränkte Wasserzirkulation im Sommer: Wind bewegt nur das warme Oberflächenwasser, darunter liegen die Sprungschicht und das kalte Tiefenwasser](sachunterricht/gewaesser-tpw/teich-see/see-sommer.webp)
 
@@ -72,7 +72,7 @@ Mehr dazu in [Fische](#/thema/sachunterricht/fische) und [Tiere im Winter](#/the
 ### Lebensgemeinschaften im See
 - **Freies Wasser:** Im wenig bewegten Wasser halten sich nicht nur aktive Schwimmer (**Nekton**, z. B. Fische, Schwimmkäfer), sondern auch schwebende Kleinstlebewesen, das **Plankton**. Zum **Phytoplankton** gehören ein- und mehrzellige Algen, zum **Zooplankton** kleine Tiere wie Rädertiere und Kleinkrebse (z. B. [[art Wasserfloh|Wasserflöhe]]). In großen Seen sind die winzigen Planktonalgen oft die wichtigsten Erzeuger von Nahrung. Sie stehen mit dem Zooplankton, das sie frisst, am Anfang der Nahrungsketten und des **Nahrungsnetzes** im See. [[tpw 14–15]]
 - **Wasseroberfläche (Neuston):** Hier leben Tiere und Pflanzen, die die **Oberflächenspannung** nutzen. [[art Kleine Wasserlinse|Wasserlinsen]] und [[art Gewöhnlicher Taumelkäfer|Taumelkäfer]] schwimmen oben, [[art Gemeiner Wasserläufer|Wasserläufer]] laufen darauf. Larven von [[art Stechmücke|Stechmücken]] und Waffenfliegen hängen am Oberflächenhäutchen, [[art Rückenschwimmer]] halten sich gern direkt darunter auf. Viele Wasserinsekten durchstoßen regelmäßig die Oberfläche, um ihren Luftvorrat aufzufüllen. Auch einige Fische wie Rotfedern und Lauben fressen gern an der Oberfläche. [[tpw 15]]
-- **Gewässerboden (Benthal):** Hier ist die Lebensgemeinschaft besonders artenreich: Larven von Eintagsfliegen, Köcherfliegen, Libellen und Zuckmücken, außerdem viele Muscheln, Schnecken, Würmer, Egel, Krebse und am Boden lebende Fische. [[tpw 15–16]]
+- **Gewässerboden (Benthal):** Hier ist die Lebensgemeinschaft besonders artenreich: Larven von Eintagsfliegen, Köcherfliegen, Libellen und Zuckmücken, außerdem viele Muscheln, Schnecken, Würmer, Egel, Krebse und am Boden lebende Fische. [[tpw 15]]
 
 Mehr zu den Tieren: [Kleintiere im Wasser](#/thema/sachunterricht/kleintiere-im-wasser), [Wasservögel](#/thema/sachunterricht/wasservoegel), [Nahrungskette](#/thema/sachunterricht/nahrungskette).
 
@@ -96,13 +96,13 @@ Am Rand nährstoffreicher Seen und Weiher folgen auf dem Weg vom Land zum freien
 
 Mehr Pflanzen: [Wasserpflanzen](#/thema/sachunterricht/wasserpflanzen).
 
-Wasserpflanzen geben im Licht Sauerstoff ab. [[tpw 13]] [[tpw 17]] Dass Pflanzen wie Seerose und Wasserpest Tieren auch Verstecke bieten, steht nicht im Buch. [[ohne Beleg]]
+Wasserpflanzen geben im Licht Sauerstoff ab. [[tpw 13]] [[tpw 17]] Seerose und Wasserpest bieten Tieren außerdem Verstecke. [[ohne Beleg]]
 
 ### Weiher und Teiche genauer
 - **Pflanzenreich:** Weil das Sonnenlicht in flachen Gewässern bis zum Boden dringt, wachsen Pflanzen oft üppig, häufig ist der ganze Untergrund bewachsen. Das Wasser ist meist nährstoffreich, pflanzliches Plankton gedeiht. [[tpw 17]]
 - **Sauerstoff im Tageslauf:** Tagsüber liefern Plankton und höhere Pflanzen durch Photosynthese sehr viel Sauerstoff. Nachts verbrauchen Tiere und Pflanzen durch ihre Atmung Sauerstoff, deshalb tritt oft **Sauerstoffmangel** auf. Dazu kommen starke Temperaturschwankungen im Tagesverlauf und hohe Wassertemperaturen im Sommer. [[tpw 17–18]]
 - **Stoffkreislauf:** Wegen der Durchmischung und der Wärme laufen Abbau und Zersetzung viel schneller ab als in einem tiefen See mit 4 °C kaltem Tiefenwasser. Abgestorbenes Pflanzenmaterial am Grund wird rasch mineralisiert und steht dem Pflanzenwachstum wieder zur Verfügung. [[tpw 18]]
-- **Pflanzenzonen:** wie bei nährstoffreichen Seen, nur fehlen die Gürtel der Tiefenzone. [[tpw 18]]
+- **Pflanzenzonen:** weitgehend wie bei nährstoffreichen Seen, nur fehlen die Gürtel der Tiefenzone. [[tpw 18]]
 - **Fische:** Nur widerstandsfähige Arten bleiben dauerhaft: [[art Karausche]], Giebel, [[art Schleie]], [[art Rotauge]] und [[art Moderlieschen]]. Durch Besatz kommen oft [[art Karpfen]] und [[art Hecht|Hechte]] dazu. Die Gewässer können sehr ertragreich sein (bis zu 300 kg Fisch je Hektar). [[tpw 18]]
 - **Artenvielfalt:** Weil die Uferzone einen großen Teil der Fläche ausmacht, leben hier unzählige Bakterien, Einzeller, Algen, Wasserpflanzen, wirbellose Kleintiere, Fische, Amphibien, Vögel und Säugetiere. Weiher zählen zu den artenreichsten Binnengewässern Mitteleuropas. [[tpw 18]]
 
@@ -162,7 +162,7 @@ Salzhaltige Gewässer gibt es nicht nur am Meer. Im Binnenland entstehen **Salzl
 ### Nährstoffe und Überdüngung
 - **Nährstoffe** (Nitrat, Phosphat) sind Voraussetzung für alle Wasserpflanzen, die wiederum die erste Nahrungsebene bilden. Nährstoffarme Gewässer wie Hochgebirgsseen ernähren nur wenige Fische; nährstoffreiche sind meist viel produktiver. [[tpw 9–10]]
 - **Zu viel** davon führt zu **Eutrophierung** („Überdüngung“): Zuerst wachsen Pflanzen stark, oft sichtbar als **Algenblüte**. Sterben sie ab, bauen Bakterien und Pilze sie unter starkem Sauerstoffverbrauch ab. Im Extremfall entsteht **Sauerstoffarmut**, und Fische sterben. [[tpw 10]]
-- Stehende Gewässer gelten als „Nährstofffallen“: Nährstoffe bleiben im See, während sie in Fließgewässern meist rasch weitertransportiert werden. [[tpw 10]]
+- Stehende Gewässer gelten als „Nährstofffallen“: Nährstoffe bleiben im See, während sich eine kurzzeitige Nährstoffzufuhr in Fließgewässern meist kaum auswirkt. [[tpw 10]]
 - Beispiele aus den Seentypen: In Zanderseen entziehen sommerliche Algenblüten den unteren Schichten den Sauerstoff; in tiefen Brachsenseen kann im Sommer Sauerstoff im Tiefenwasser fehlen. [[tpw 20–21]]
 - Müll, Dünger, Abwasser, Begradigung und Wasserentnahme belasten Gewässer allgemein. [[gwf 57]] Hilfen im Alltag: kein Müll, Kläranlagen, Gewässerrandstreifen erhalten, Wasser sparen. [[ohne Beleg]]
 

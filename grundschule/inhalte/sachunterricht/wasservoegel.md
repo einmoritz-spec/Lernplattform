@@ -42,7 +42,7 @@ Wozu Schwimmhäute dienen (Fläche vergrößern, besser abstoßen), erklärt das
 
 ### Gründeln und Tauchen
 Auf dem Wasser Nahrung zu suchen, geht auf verschiedene Weisen:
-- **Gründeln:** Der Vogel steckt Kopf und Vorderkörper unter Wasser, der Bürzel (Schwanzende) ragt senkrecht nach oben. So fressen die **Gründelenten** [[art Stockente]], [[art Löffelente]], [[art Schnatterente]], [[art Pfeifente]], [[art Krickente]], [[art Knäkente]]. Auch die [[art Ringelgans]] gründelt. [[tpw 66–71]]
+- **Gründeln:** Der Vogel steckt Kopf und Vorderkörper unter Wasser, der Bürzel (Schwanzansatz) ragt senkrecht nach oben. So fressen die **Gründelenten** [[art Stockente]], [[art Löffelente]], [[art Schnatterente]] und [[art Krickente]]; die [[art Knäkente]] gründelt selten und seiht lieber die Wasseroberfläche durch oder taucht nur den Kopf ein. Die [[art Pfeifente]] weidet dagegen auf Grünflächen am Ufer. Auch die [[art Ringelgans]] gründelt. [[tpw 66–71]]
 - **Tauchen:** Der Vogel verschwindet ganz unter Wasser. **Tauchenten** sind [[art Tafelente]], [[art Kolbenente]], [[art Reiherente]], [[art Eiderente]], [[art Schellente]] sowie [[art Trauerente]], [[art Samtente]], [[art Eisente]]. Die Eiderente taucht über 20 Meter tief nach Muscheln und Krebsen. [[tpw 72–77]]
 - **Taucher und Kormoran:** Der [[art Haubentaucher]] verfolgt Beute unter Wasser mit bis zu 7 km/h, der [[art Prachttaucher]] bleibt bis zu 1 Minute unten, der [[art Zwergtaucher]] meist nicht länger als 20 Sekunden. Der [[art Kormoran]] jagt Fische bis in etwa 30 m Tiefe. [[tpw 76–81]]
 - **Stoßtauchen:** Aus der Luft ins Wasser stürzen – [[art Basstölpel]] (aus bis zu 40 m Höhe, bis etwa 100 km/h), [[art Fischadler]] (greift Fische aus bis zu 1 m Tiefe), [[art Eisvogel]] (bis 1 m tief), Seeschwalben wie die [[art Raubseeschwalbe]] (bis 1,5 m tief). [[tpw 80–81]] [[tpw 86–87]] [[tpw 108–113]]
@@ -64,7 +64,7 @@ Der Schnabel verrät, wie ein Vogel an sein Futter kommt:
 | **Kräftiger Wendeschnabel:** Dinge umdrehen | [[art Steinwälzer]] (Kiesel, Tange, Treibgut), [[art Wasseramsel]] (Steinchen) | Muscheln, Schnecken, Krebse; Insektenlarven | S. 94–95, 112–113 |
 | **Dünner Schnabel** | [[art Wasserralle]] (langer, roter Schnabel), [[art Teichrohrsänger]] | Insekten und andere Kleintiere | S. 88–89, 116–117 |
 
-Muscheln sind das Hauptfutter der [[art Eiderente]] und der [[art Reiherente]], die sie tauchend erbeuten. Die [[art Silbermöwe]] ist besonders vielseitig: Fische, Würmer, Krebse, Muscheln, Eier, Jungvögel und Abfälle. [[tpw 72–75]] [[tpw 106–107]]
+Muscheln stehen bei der [[art Eiderente]] (zusammen mit Krebsen) und der [[art Reiherente]] (zusammen mit anderen kleinen Wassertieren) auf dem Speiseplan; beide erbeuten sie tauchend. Die [[art Silbermöwe]] ist besonders vielseitig: Fische, Würmer, Krebse, Muscheln, Eier, Jungvögel und Abfälle. [[tpw 72–75]] [[tpw 106–107]]
 
 Die Greifvögel packen ihre Beute mit den **Krallen**: Der [[art Seeadler]] greift Fische bis 5 kg von der Wasseroberfläche und zwingt Wasservögel durch mehrfache Angriffe zum wiederholten Abtauchen, bis sie müde sind. [[tpw 86–87]]
 
@@ -72,14 +72,14 @@ Die Greifvögel packen ihre Beute mit den **Krallen**: Der [[art Seeadler]] grei
 - Beim [[art Kormoran]] ist das Gefieder **nicht wasserabweisend**. Er muss es nach jedem Tauchgang trocknen und breitet dazu die Flügel aus. [[tpw 80–81]]
 - Viele andere Wasservögel fetten dagegen ihr Gefieder mit dem Sekret der **Bürzeldrüse** ein; Reiher nutzen Puderdunen. [[gwf 56–57]] [[gwf 62–63]] [[gwf 66–67]] [[gwf 76–77]] [[gwf 88–89]]
 - Die Eiderente polstert ihr Nest mit Daunen. Das Buch erwähnt, dass der Mensch diese Daunen als Füllung für Federbetten und Jacken nutzt. [[tpw 74–75]]
-- Viele Männchen tragen zur Balzzeit ein **Prachtkleid** und sonst ein **Schlichtkleid**. Bei der [[art Stockente]] hat das Männchen im Prachtkleid einen metallisch grünen Kopf mit weißem Halsring, das Weibchen ist bräunlich. [[tpw 68–69]]
+- Viele Arten haben ein **Prachtkleid** und ein unscheinbareres **Schlichtkleid**. Bei der [[art Stockente]] hat das Männchen im Prachtkleid einen metallisch grünen Kopf mit weißem Halsring, das Weibchen ist bräunlich. [[tpw 68–69]]
 
 ### Zugvögel, Wintergäste und Jahresvögel
 Nicht alle Vögel am Wasser sind das ganze Jahr hier:
 
 | Typ | Beispiele aus den Porträts | Beleg |
 |---|---|---|
-| **Langstreckenzieher** (überwintern weit weg, meist in Afrika) | [[art Weißstorch]] (tropisches Afrika, Segelflug auf dem Zug), [[art Knäkente]], [[art Zwergdommel]], [[art Uferschwalbe]] (bei uns April bis September), [[art Teichrohrsänger]], [[art Küstenseeschwalbe]] (rund 40 000 km im Jahr, zwischen Afrika und Antarktis), [[art Fischadler]] (ein finnischer Adler flog 12 500 km) | S. 70, 82–87, 108–113, 116 |
+| **Langstreckenzieher** (überwintern weit weg, meist in Afrika) | [[art Weißstorch]] (tropisches Afrika, Segelflug auf dem Zug), [[art Knäkente]], [[art Zwergdommel]], [[art Uferschwalbe]] (bei uns April bis September), [[art Teichrohrsänger]], [[art Küstenseeschwalbe]] (rund 40 000 km im Jahr, zwischen Afrika und Antarktis), [[art Fischadler]] (ein finnischer Adler legte beim Hinflug 12 500 km zurück) | S. 70, 82–87, 108–113, 116 |
 | **Sommervögel** (nur im Sommer hier) | [[art Brandseeschwalbe]], [[art Sumpfrohrsänger]] (Mai bis August), [[art Löffler]] (überwintert im Mittelmeerraum) | S. 84, 108, 116 |
 | **Wintergäste** (kommen aus dem Norden und verbringen den Winter an unseren Küsten oder Seen) | [[art Singschwan]], [[art Trauerente]], [[art Samtente]], [[art Eisente]], [[art Prachttaucher]], [[art Mittelsäger]], [[art Weißwangengans]], [[art Ringelgans]], [[art Pfeifente]], [[art Graugans]] aus Ost- und Nordeuropa | S. 64–77 |
 | **Durchzügler** (rasten nur kurz auf dem Zug) | [[art Goldregenpfeifer]], [[art Knutt]] (riesige Schwärme im Wattenmeer), [[art Zwergstrandläufer]], [[art Pfuhlschnepfe]] | S. 92–103 |
@@ -120,7 +120,7 @@ Viele Wasservögel zeigen auffällige Balz: der **Pinguintanz** der Haubentauche
 Einige Gänse haben sich bei uns erst durch den Menschen verbreitet: die [[art Kanadagans]] (ab dem 17. Jahrhundert als Parkvogel aus Nordamerika), die [[art Nilgans]] (aus Afrika, im 18. Jahrhundert in England eingebürgert) und die [[art Rostgans]] (stammt von Parktieren ab, Heimat Zentralasien). [[tpw 66–69]]
 
 ### Schutz und Beobachten
-- **Störungen vermeiden:** Wasservögel nie an ihren Nestern stören, sonst gefährdet man den Bruterfolg. Beobachten am besten mit dem Fernglas (8–10-fach); Beobachtungsstationen („Hides“) und Aussichtstürme erlauben Nähe ohne Störung. [[tpw 48]] [[tpw 50–51]]
+- **Störungen vermeiden:** Wasservögel nie an ihren Nestern stören, sonst gefährdet man den Bruterfolg. Beobachten am besten mit dem Fernglas (8–10-fach); Beobachtungsstationen („Hides“) und Aussichtstürme erlauben Nähe ohne Störung. [[tpw 48]] [[tpw 51–52]]
 - **Lebensräume erhalten:** Kiebitze brauchen Flächen mit sehr kurzer Vegetation zum Brüten. Flussseeschwalben nutzen an Seen und Flüssen künstliche Inseln und Flöße als Brutplätze. Die Rohrdommel ist auf ausgedehnte, mehrjährige Schilfbestände angewiesen. Der Flussregenpfeifer brütet auch in Kiesgruben. [[tpw 90–93]] [[tpw 82–83]] [[tpw 108–109]]
 - **Müll:** Junge Basstölpel verenden immer wieder in den Maschen von Plastiknetzen, mit denen die Altvögel die Nester auspolstern. [[tpw 80–81]]
 - **Sehr seltene Brutvögel:** [[art Singschwan]] (selten im Osten), [[art Löffler]] (selten an der Nordseeküste). [[tpw 64–65]] [[tpw 84–85]]
@@ -198,13 +198,13 @@ Eine Vogelfeder (z. B. Entenfeder) und ein Stück Stoff nacheinander mit Wasser 
 Aus einem Becher mit Wasser, Erbsen und Reiskörnern „Futter“ besorgen: mit einem Löffel (Löffelente), einer Pinzette (Austernfischer), einem Sieb (Seihen) oder einer Zange (Haken). Welches Werkzeug eignet sich wofür? [[ohne Beleg]]
 
 ### Fernglas-Beobachtung am Teich
-Mit dem Fernglas an einem Dorfteich oder Stadtpark Wasservögel beobachten: Wer gründelt, wer taucht, wer läuft am Ufer? Strichliste führen. Nester nie stören. [[tpw 48]] [[tpw 50–51]]
+Mit dem Fernglas an einem Dorfteich oder Stadtpark Wasservögel beobachten: Wer gründelt, wer taucht, wer läuft am Ufer? Strichliste führen. Nester nie stören. [[tpw 48]] [[tpw 51]]
 
 ## Unterrichtsideen
 - **Vogelsteckbrief aus dem Arten-Browser:** Jedes Kind wählt eine Art und gestaltet eine Karte.
 - **Sortieren nach Verhalten:** Bilder von Gründelenten, Tauchenten, Stoßtauchern und Stochern in vier Gruppen legen.
 - **Beobachtungsgang am Teich:** Strichliste (Fernglas), Vergleich im Jahreslauf (Zugvögel kommen und gehen, siehe Tipp im Buch). [[tpw 48]]
-- **Fotografieren ohne zu stören:** Dorfteiche und Stadtparks bieten gute Möglichkeiten, Enten, Schwäne, Gänse, Bläss- und Teichhühner zu fotografieren; Serien über das Jahr. [[tpw 50–51]]
+- **Fotografieren ohne zu stören:** Dorfteiche und Stadtparks bieten gute Möglichkeiten, Enten, Schwäne, Gänse, Bläss- und Teichhühner zu fotografieren; Serien über das Jahr. [[tpw 51]]
 - **Schilf erkunden:** Wer wohnt im Schilf? Nester, Rufe, Pfahlstellung nachspielen.
 - **Zugrouten auf der Karte:** Weißstorch, Kranich, Küstenseeschwalbe und Fischadler (12 500 km, 40 000 km) nachvollziehen.
 - **Brutröhren im Modell:** Eine Röhre in einem Sandkasten bauen und Länge messen (50–90 cm Eisvogel, 60–70 cm Uferschwalbe).
@@ -233,7 +233,7 @@ Mit dem Fernglas an einem Dorfteich oder Stadtpark Wasservögel beobachten: Wer 
 - Zugvogel: Vogel, der im Herbst wegzieht
 - Wintergast: Vogel, der im Winter aus dem Norden zu uns kommt
 - Durchzügler: Vogel, der auf dem Zug nur kurz rastet
-- Prachtkleid: buntes Gefieder zur Balzzeit
+- Prachtkleid: auffälliges Gefieder, bei Enten vor allem der Männchen
 - Schlichtkleid: unscheinbares Gefieder
 - Brutröhre: Röhre in einer Uferwand, in der Vögel brüten
 - Röhricht: Schilf und andere hohe Pflanzen am Ufer
@@ -246,4 +246,4 @@ Mit dem Fernglas an einem Dorfteich oder Stadtpark Wasservögel beobachten: Wer 
 ## Bücher und Medien
 - Das Buch (tpw) enthält Fotos und Porträts aller Arten.
 - Thema [Vögel](#/thema/sachunterricht/voegel): Körperbau, Federn und Vogelschutz im Garten.
-- Fernglas mit 8–10-facher Vergrößerung für Beobachtungsgänge. [[tpw 50]]
+- Fernglas mit 8–10-facher Vergrößerung für Beobachtungsgänge. [[tpw 51]]
