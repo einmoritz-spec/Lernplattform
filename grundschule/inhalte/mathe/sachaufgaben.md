@@ -5,46 +5,91 @@ klassen: 1, 2, 3, 4
 kurz: Sachsituationen verstehen, mathematisch lösen und das Ergebnis prüfen.
 lehrplan: lsa-m12-kontext, lsa-m34-kontext, lsa-m12-gkontext, lsa-m34-gkontext, he-m-zahl, he-m-kompetenzen, th26-m-4, th26-m-13, th10-m-7, kmk-m-zo3, kmk-m-gm3, kmk-m-p2, kmk-m-p4
 bild: mathe/sachaufgaben.svg
+buch: pkdsach 1–5 | pkdbearb 1–5 | pkdwerfassen 1 | pkdwloesen 1 | pkdkdssach 1–3 | pkdkdszeit 1–4 | pkdwpruefen 1 | pkdrechg 1–6 | pkdwschreiben 1 | pkdsabhinw 1–3 | pkdsomhinw 1–3 | pkdausfhinw 1–3 | pkdschnhinw 1–4 | pkdkdsup1 1–3 | pkdkdsup3 1–3 | pkdkdsup2 2
 schlagworte: Textaufgabe, Rechengeschichte, Modellieren, Frage, Rechnung, Antwort, Skizze, Lösungshilfen, Kapitänsaufgabe
 ---
 ## Sachinfo
-### Modellieren statt Schlüsselwörter
-Sachaufgaben verbinden Mathematik mit dem Alltag. Kinder müssen eine Situation **verstehen**, in eine **Rechnung übersetzen**, rechnen und das Ergebnis wieder auf die **Situation zurückbeziehen**. Dieser Kreislauf heißt **Modellieren**.
+### Zeitgemäßes Sachrechnen [[pkdsach 1–2]]
+Die reale Umgebung, in der uns Probleme nicht isoliert und didaktisch aufbereitet begegnen, soll mit „mathematischen Augen“ betrachtet und Sachprobleme sollen mit mathematischen Mitteln gelöst werden. Der Fokus liegt auf dem „Sachrechnen als Beitrag zur Umwelterschließung“: „Die Schüler sollen befähigt werden, umweltliche Situationen durch mathematisches Modellieren klarer, bewusster und auch kritischer zu sehen.“ (Winter, 1992, S. 31). Die Auseinandersetzung mit authentischen Sachrechenanlässen fördert die Entwicklung inhalts- und prozessbezogener Kompetenzen aus den Bereichen „Modellieren“ und „Größen und Messen“.
 
-Schlüsselwörter wie „mehr“ oder „weniger“ führen oft in die Irre („Anna hat 3 mehr als Ben. Ben hat 5“ – gesucht: Anna → plus; „Ben hat 3 weniger als Anna, Anna hat 8“ → trotzdem minus). Besser ist es, die Situation zu **verstehen und darzustellen**.
+Heinrich Winter nennt Kriterien für **gute Sachaufgaben**, u. a.:
+- „Gute Sachaufgaben“ erwachsen aus einer Thematik, die Neugier und Interesse wecken kann, die Schülerinnen und Schülern etwas bedeutet.
+- „Gute Sachaufgaben“ animieren zum sachorientierten Handeln, insbesondere zum Experimentieren und Explorieren.
+- „Gute Sachaufgaben“ stimulieren Modellbildung, das Deuten und Verstehen von Sachsituationen im Lichte mathematischer Begriffe.
+- Von „guten Sachaufgaben“ gehen Anstöße zur Variation und Übertragung auf andere Sachsituationen aus.
 
-### Der Lösungsweg in Schritten
-1. **Verstehen:** Text zweimal lesen, wichtige Angaben markieren, Frage unterstreichen und in eigenen Worten wiedergeben.
-2. **Darstellen:** Skizze, Tabelle, Rechenstrich oder Spielhandlung.
-3. **Rechnen:** Rechnung aufschreiben, Überschlag nicht vergessen.
-4. **Prüfen:** Kann das Ergebnis stimmen? Ist es sinnvoll, passt es zur Frage?
-5. **Antworten:** Antwortsatz mit Einheit schreiben.
+Gute Sachaufgaben sollen unterbestimmt oder überbestimmt oder beides sein, damit die für die Mathematisierung relevanten Aufgaben selbstständig eingeholt bzw. herausgefiltert werden.
 
-### Aufgabenarten
-Neben klassischen Textaufgaben gibt es:
-- Rechengeschichten zu Bildern
-- Aufgaben mit **zu vielen oder zu wenigen Angaben**
-- **Fermi-Aufgaben** (Schätzaufgaben: „Wie viele Haare hat ein Mensch?“)
-- **Aufgaben ohne Frage** (Frage erfinden)
-- **Rätselaufgaben** und **Aufgaben mit mehreren Lösungen**
-- **Kapitänsaufgaben** ohne sinnvolle Lösung, um Rechnen ohne Nachdenken zu entlarven
+### Modellieren: erfassen – lösen – validieren [[pkdbearb 1–2]]
+Bezogen auf die prozessbezogene Kompetenzerwartung „Modellieren“ lassen sich die Schwierigkeiten beim Lösen von Sachaufgaben in drei Bereiche unterteilen:
+1. **Erfassen:** Die Schülerinnen und Schüler entnehmen realen oder simulierten Sachsituationen die für die Bearbeitung relevanten Informationen.
+2. **Lösen:** Sie übersetzen Aufgabenstellungen aus realen oder simulierten Sachsituationen in ein mathematisches Modell und lösen die Aufgabenstellungen mithilfe eines Modells.
+3. **Validieren:** Sie setzen das Ergebnis wieder zur realen oder simulierten Sachsituation in Beziehung, interpretieren es als Antwort auf die Aufgabenstellung und prüfen die Ergebnisse auf Plausibilität.
 
-Sie fördern verständiges Lesen und Problemlösen.
+Den Kindern sollen eigene Zugänge und Lösungsansätze ermöglicht werden, sie sollten diese in der Kommunikation mit anderen Kindern vergleichen und überprüfen und somit das Vertrauen in ihre sachrechnerischen Kompetenzen stärken können.
 
-### Sprache als Hürde
-Kinder mit Leseschwierigkeiten oder anderen Erstsprachen scheitern oft an der Sprache, nicht an der Mathematik. Hilfreich: Aufgaben vorlesen, in einfache Sprache umformulieren, mit Bildern, Gegenständen und Handlungen verbinden.
+### Texterschließung [[pkdbearb 2–4]] [[pkdwerfassen 1]]
+Lesestrategien sollen dem Leser helfen, sich Inhalte aus Texten zu erschließen und Informationen aus Texten zu entnehmen. Dabei kann eine Abfolge von Teilschritten hilfreich sein, bei der die Lesestrategien in drei Abschnitte kategorisiert sind: vor dem Lesen – während des Lesens – nach dem Lesen.
+- **Vor dem Lesen:** Vorwissen in Bezug auf die Sache klären, Interesse wecken, aktuelle, kind- und altersgemäße Themen auswählen.
+- **Während des Lesens:** Text mit eigenen Worten wiedergeben, Unverstandenes erkennen und erklären, Textstellen markieren, Aussagen zum Text mit Textstellen belegen, Fragen zum Text beantworten und/oder selbst entwickeln, Text umstrukturieren oder vereinfachen, Text zusammenfassen mithilfe von Stichwörtern, Angaben, die zum Rechnen benötigt werden, herausschreiben.
+- **Nach dem Lesen:** Visuelle Darstellungen anfertigen (→ grafische Bearbeitungshilfen).
 
-> Ein guter Antwortsatz greift die Frage auf: „Wie viele …?“ → „Es sind … .“
+Mithilfe des Markierens soll Wichtiges von Unwichtigem unterschieden werden. Bei längeren Texten besteht die Gefahr, dass zu viel markiert wird. Ein gezielter Einsatz von sogenannten **„Kapitänsaufgaben“** (Aufgaben, die aufgrund fehlender Informationen unlösbar sind) dient zur Vermeidung einer reinen Fixierung auf die Zahlen innerhalb einer Aufgabe.
+
+### Grafische Bearbeitungshilfen [[pkdbearb 4–5]] [[pkdwloesen 1]]
+„Für viele Kinder (...) sind die grafischen Bearbeitungshilfen eine echte Unterstützung.“ (Marianne Franke) Allerdings müssen die Kinder an den Umgang mit grafischen Bearbeitungshilfen herangeführt werden, um sie als wirkliche Hilfe zu erfahren. „Zur gezielten Lösung können begonnene Skizzen vorgegeben werden, die vervollständigt werden müssen.“ (Bongartz/Verboom)
+
+| Bearbeitungshilfe | Unterrichtsmaterial / Kontext |
+|---|---|
+| Situationsskizze / Zeichnung | Bewegungs-/Vergleichsaufgabe: Die Schnecke Sabina, Der Lindwurm, Die Ameise im Quadrat |
+| Rechendreieck, Vierfeldertafel | Verteilungsaufgaben: Auf dem Bauernhof, Im Tierpark, Picknickpause |
+| Pfeilbilder | Aufgaben zu Strecken, Teilstrecken und Zeitabschnitten: Sommerferien |
+| Diagramme / Strichlisten | Aufgaben zu Datenerhebungen / Häufigkeiten: Unsere Schule in Zahlen |
+| Tabellen | Preisangebote „Beim Friseur“: Preislisten, Preisangebote |
+
+### Aufgabentypen [[pkdsach 2–5]]
+Geeignet sind Aufgabentypen, die über die traditionellen Textaufgaben hinausgehen:
+- **Reale Sachsituationen / projektorientierte Vorhaben:** So kann eine Klassenfahrt, ein Klassenfest, ein gemeinsames Frühstück etc. geplant und realisiert werden.
+- **Mathematisierungen in der Alltagswelt:** Fahrpläne, Preislisten, Tabellen etc. sind gebräuchliche Darstellungen, in denen Daten übersichtlich festgehalten werden.
+- **Sachtexte:** Sachtexte beschreiben einen Ausschnitt aus der Realität und sind ein Teil der verschrifteten Umwelt.
+- **Rechengeschichten:** Rechengeschichten verbinden Aspekte der beiden Fächer Mathematik und Deutsch. In kindgerechter Sprache erzählen sie Ereignisse mit mathematischem Gehalt, die aus der Lebenswelt der Kinder stammen und für Kinder von Bedeutung sind.
+- **Authentische Schnappschüsse:** Kinder sollen darauf aufmerksam gemacht werden, dass wir in unserem Alltag in kurzen Zeitungsnotizen, Werbeanzeigen, Witzen und Cartoons u. v. m. von Mathematik umgeben sind.
+- **Offene Aufgabenstellungen:** Sie erlauben unterschiedliche Vorgehensweisen und Lösungswege.
+- **Fermi-Aufgaben:** Die sog. „Fermi-Aufgaben“ enthalten keine oder für die rechnerische Lösung der Aufgaben nur unzureichende numerische Informationen. Benötigte Daten müssen demzufolge selbst erfragt, erhoben oder geschätzt werden.
+- **Sachrechenprobleme:** Aufgabenstellungen innerhalb einer Sachsituation oder sinnstiftenden Kontextes, bei denen nicht alle Daten vollständig angegeben werden. Es muss gewährleistet sein, dass das Problem mithilfe der angegebenen Daten oder Zahlen zu lösen ist.
+- **Denksportaufgaben:** problemhaltige Denk- und Sachaufgaben mit anspruchsvollen mathematischen Strukturen.
+
+Es ist auffallend, dass in den meisten Schulbüchern klassische Textaufgaben kaum noch zu finden sind. Wenn es um die Sicherung des Operationsverständnisses (vorwiegend im 1. und 2. Schuljahr) geht, haben sie jedoch durchaus ihre Berechtigung.
+
+### Aufgabenvariation [[pkdsach 5]]
+Durch eine Veränderung der Zahlen und Maßzahlen kann die Aufgabenstruktur intensiver durchdrungen werden. Die Veränderung von Bedingungen (Was wäre, wenn …) und Kontexten (Aktualisierung, Standortbezug) kann den Modellierungsprozess vertiefen. Die Konstruktion von Rechenproblemen und Rätseln innerhalb eines Kontextes sowie die Umwandlung von geschlossenen in offene Aufgaben fördern die Problemlösefähigkeit.
+
+### Prüfen: „Kann das stimmen?“ [[pkdkdssach 1–3]] [[pkdkdszeit 1–4]] [[pkdwpruefen 1]]
+Das Aufgabenformat „Kann das stimmen?“ kann man der sogenannten Zeitungsmathematik zuordnen. Die Kinder sollen in diesen Aufgaben einen kritischen Blick auf die mathematischen Angaben werfen und die Aussagen auf Plausibilität prüfen. Im Gegensatz zu den Fermi-Fragen, welche als offene Fragen formuliert sind, ist in jeder Aufgabe ein Vergleichswert vorgegeben, den es für die Beantwortung der Frage zu überprüfen gilt. Die Aufgaben enthalten jedoch nur so wenige Zahlenangaben, dass weitere Informationen gesucht sowie sinnvolle Annahmen aufgrund eigener Größenvorstellungen gemacht werden müssen.
+
+Eine Überschlagsrechnung kann ausreichen, um ein stichhaltiges Argument anzuführen, warum ein Zeitungstext nicht stimmen kann. Manche Kinder antworten eher mit einem gesunden Menschenverstand; ihre Deutung ist nur anders als intendiert – man sollte ihnen rückmelden, dass ihre Sichtweise durchaus logisch und verständlich ist, und im Gespräch herausstellen, dass man durch eine Überprüfung der Zahlen ein wirklich stichhaltiges Argument finden kann. Unter die Texte gehören auch solche, die wirklich stimmen – Kinder sollen nicht stumpf jeden Zeitungstext als „stimmt nicht“ abstempeln. [[mat pkdkdstipp:1]]
+
+### Rechengeschichten schreiben [[pkdrechg 1–3]] [[pkdwschreiben 1]]
+Kriterien, die eine Klasse 1/4 gemeinsam festgehalten hat: Mit einer Rechengeschichte sollte man rechnen können (mehrere Rechnungen sind möglich). Die Geschichte sollte außerdem anspruchsvoll sein (man darf nicht sofort die Aufgabe finden, sondern muss ein bisschen überlegen) und eine Überschrift, einen Anfang und ein Ende haben. In den Kreisgesprächen erklärten die älteren Kinder den Erstklässlern, dass sich die Rechnung aus der Handlung ergeben soll.
+
+> Gute Sachaufgaben sollen unterbestimmt oder überbestimmt oder beides sein.
 
 ## Typische Fehler
-- Schlüsselwörter werden mechanisch übersetzt („mehr“ heißt immer plus).
-- Alle Zahlen im Text werden irgendwie verrechnet.
-- Das Ergebnis wird nicht geprüft (2,5 Busse).
+### Aus PIKAS [[pkdbearb 1–2]]
+- Es werden – scheinbar willkürlich – Zahlensätze aufgeschrieben.
+- Die Zahlenwerte in den Aufgaben werden mit Rechenoperationen verknüpft, die gerade im Unterricht behandelt wurden.
+- Die Zahlen werden in der Reihenfolge ihres Vorkommens in der Aufgabe miteinander verknüpft.
+- Die gefundene Antwort passt nicht zur Ausgangsfrage bzw. zum Ausgangsproblem.
+- Die ermittelten Zahlenwerte sind für den geschilderten Sachverhalt irreal oder höchst unwahrscheinlich.
+- Die Kinder sind mit dem geschilderten Sachverhalt nicht vertraut; die Texte sind komplex und lang, enthalten Fachbegriffe oder Fremdwörter.
+
+### Weitere
+- Schlüsselwörter werden mechanisch übersetzt („mehr“ heißt immer plus): „Anna hat 8 Murmeln, das sind 3 mehr als Ben. Wie viele hat Ben?“ – gerechnet wird trotz „mehr“ minus. [[ohne Beleg]]
 
 ## Für Kinder
-Lies die Aufgabe **zweimal**. Was weißt du? Was sollst du herausfinden?
+Lies die Aufgabe **genau und mehrmals** durch. **Unterstreiche** wichtige Informationen.
 
-Male eine kleine **Skizze**. Dann rechne – und schreibe am Ende einen **Antwortsatz**.
+Male ein **Bild** zu der Aufgabe und schreibe auf, wie du gerechnet hast. Kann dein Ergebnis **stimmen**?
 
 ## Bilder
 ![Sachaufgaben lösen](mathe/sachaufgaben.svg)
@@ -52,51 +97,49 @@ Male eine kleine **Skizze**. Dann rechne – und schreibe am Ende einen **Antwor
 ## Aufgaben
 - ★ Auf dem Spielplatz sind 8 Kinder. 5 kommen dazu. Wie viele sind es jetzt? => 13 Kinder
 - ★ Tom hat 15 €. Er kauft ein Buch für 9 €. Wie viel bleibt übrig? => 6 €
-- ★ Eine Packung hat 6 Eier. Wie viele Eier sind in 4 Packungen? => 24 Eier
-- ★★ Ein Klassenausflug kostet 7 € pro Kind. 24 Kinder fahren mit. Wie viel kostet es zusammen? => 168 €
-- ★★ Mia ist 9 Jahre alt, ihr Bruder 4 Jahre älter. Wie alt sind beide zusammen? => 9 + 13 = 22 Jahre
 - ★★ Ein Kapitän hat 26 Schafe und 10 Ziegen. Wie alt ist der Kapitän? => Das kann man nicht berechnen!
+- ★★ Ein Klassenausflug kostet 7 € pro Kind. 24 Kinder fahren mit. Wie viel kostet es zusammen? => 168 €
 - ★★ Ein Bus fährt um 7:45 Uhr ab und braucht 35 Minuten. Wann kommt er an? => 8:20 Uhr
-- ★★★ 3 Hefte und 2 Stifte kosten 8 €. Ein Heft kostet 2 €. Was kostet ein Stift? => 1 €
+- ★★★ Die Schnecke Sabina fällt in einen 9 Meter tiefen Brunnen. In jeder Nacht klettert sie 3 Meter hoch, an jedem Tag rutscht sie 2 Meter hinunter. Wie lange dauert es, bis sie oben ist? => 7 Nächte (und 6 Tage, bzw. 7 Tage, wenn man den ersten Tag am Brunnenboden mitzählt)
+- ★★★ Annika und Karina wohnen 36 km voneinander entfernt. Beide Familien starten um 10.00 Uhr mit dem Rad. Nach einer Stunde sind sie noch 11 km voneinander entfernt. Annikas Familie ist 14 km geradelt. Wie viele km ist Karinas Familie gefahren? => 11 km
+- ★★★ Zwei Züge starten zur gleichen Zeit in Dortmund in entgegengesetzte Richtungen, einer fährt 130 km pro Stunde, der andere 110 km pro Stunde. Wie weit sind sie nach 1½ Stunden voneinander entfernt? => 360 km
 - ★★★ Auf einem Hof leben Hühner und Kaninchen, zusammen 10 Köpfe und 28 Beine. Wie viele Kaninchen? => 4 Kaninchen, 6 Hühner
-- ★★★ Wie viele Kinder passen ungefähr in euer Klassenzimmer, wenn alle stehen? Schätze und begründe. => Fermi-Aufgabe, z. B. 60 m² · 4 Kinder pro m² ≈ 240
+- ★★★ Wenn sich alle Kinder deiner Klasse aufeinanderstellten – die Füße auf den Schultern – wäret ihr immer noch kleiner als ein 20-stöckiges Hochhaus. Kann das stimmen? => Begründung mit Körpergröße und Stockwerkshöhe (meist: stimmt)
 
 ## Unterrichtsideen
-- **Rechengeschichten-Buch:** Jedes Kind erfindet eine Geschichte zu einer Rechnung; daraus entsteht ein Klassenbuch. Kinder bebildern eigene Sachaufgaben mit Lösungen.
-- **Fermi-Fragen:** Wöchentliche Schätzfrage mit Lösungsplakat.
-- **Sachaufgaben aus der Zeitung:** Prospekte, Fahrpläne, Eintrittspreise.
-- **Eigene Sachaufgaben erfinden:** Aus Bildern, Zeitungsartikeln oder Alltagssituationen Aufgaben schreiben und tauschen.
-- **Aufgaben-Doktor:** Aufgaben mit fehlenden oder zu vielen Angaben „heilen“.
-- **Klassenfragen:** Aus Alltag der Klasse Fragen sammeln (Wie viele Schritte bis zur Turnhalle?).
-- **Tagesaufgabe:** Jeden Tag eine Aufgabe aus dem Schulalltag (Mittagessen, Pausenverkauf, Busfahrt).
-- **Aufgaben darstellen:** Mit Spielfiguren, Plättchen oder Rollenspiel die Situation nachspielen.
-- **Fermi-Werkstatt:** „Wie viele Kinder passen auf den Schulhof?“ – schätzen, Annahmen treffen, begründen.
-- **Aufgaben im Projekt:** Klassenfahrt, Schulfest, Schulgarten mit Rechnungen planen.
+### Aus PIKAS [[pkdsabhinw 1–3]] [[pkdsomhinw 1–3]] [[pkdausfhinw 1–3]] [[pkdschnhinw 1–4]] [[pkdkdsup1 1–3]] [[pkdkdsup3 1–3]] [[pkdrechg 1–6]]
+- **Die Schnecke Sabina & Co.:** Bewegungs-/Vergleichsaufgaben mit regelmäßigen Vorwärts- und Rückwärtsbewegungen; eine Skizze, in die erste Vor- und Rückwärtsbewegungen mit Pfeilen eingetragen sind, kann genutzt und vervollständigt werden. Bei allen drei Aufgaben ist zu beachten, dass als letzter Schritt eine Vorwärtsbewegung zur Lösung führt. [[mat pkdsabina:1]]
+- **Unternehmungen in den Sommerferien:** Der funktionale Zusammenhang zwischen zurückgelegten Wegstrecken und Fahrtdauer steht im Vordergrund; als Bearbeitungshilfe dienen Pfeilbilder. Alle Angaben mit Zahlen im Text markieren und in einen Lückentext eintragen. [[mat pkdradtour:1]]
+- **Klassenausflüge:** Verteilungsaufgaben mit dem Rechendreieck bzw. der Vierfeldertafel modellieren; Fragen mit Hilfe des Textes bewerten (Kann die Frage mit Hilfe des Textes beantwortet werden? Muss für die Antwort gerechnet werden?).
+- **Authentische Schnappschüsse:** Kurzmeldungen aus Zeitungen und Anzeigen; Fragen entwickeln, die über Modellbildung, weitere Recherche oder ein Projekt beantwortet werden können; langfristig „Schnappschuss der Woche“.
+- **„Kann das stimmen?“-Reihe:** Einheit 1 Aufgaben kennenlernen und Tipps sammeln (Tipp-Plakat), Einheit 2 Wasserverbrauch, Einheit 3 eigene Aufgaben erfinden, die in einer Aufgabenleine oder einem Karteikasten gesammelt werden. [[mat pkdkdstipp:1]] [[mat pkdkdsstart:1]]
+- **Rechengeschichtenbuch:** Kinder schreiben Rechengeschichten, stellen sie im Kreis vor („Was könnte man alles rechnen?“), die anderen bearbeiten sie, das Autorenkind berät und leitet das Reflexionsgespräch; Rückmeldung mit einer Zielscheibe zu den Kriterien.
+
+### Weitere Ideen
+- **Fermi-Fragen:** Wöchentliche Schätzfrage mit Lösungsplakat. [[ohne Beleg]]
+- **Aufgaben-Doktor:** Aufgaben mit fehlenden oder zu vielen Angaben „heilen“. [[ohne Beleg]]
+- **Tagesaufgabe:** Jeden Tag eine Aufgabe aus dem Schulalltag (Mittagessen, Pausenverkauf, Busfahrt). [[ohne Beleg]]
+- **Aufgaben im Projekt:** Klassenfahrt, Schulfest, Schulgarten mit Rechnungen planen. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Aufgaben-Memory:** Aufgabe, Skizze und Rechnung zuordnen.
-- **Rechengeschichten raten:** Rechnung wird genannt, Kinder erfinden die Geschichte.
-- **Detektiv-Spiel:** Welche Angaben brauchen wir? Streiche Unwichtiges.
-- **Lösungsweg-Puzzle:** Schritte (Frage, Skizze, Rechnung, Antwort) in die richtige Reihenfolge bringen.
-- **Quiz mit Alltagszahlen:** Wie viele Tassen passen in einen Eimer?
+- **Mathe-Konferenzen / Rechenkonferenzen:** Lösungswege vergleichen und überprüfen. [[pkdkdsup2 2]]
+- **Rechengeschichten raten:** Rechnung wird genannt, Kinder erfinden die Geschichte. [[ohne Beleg]]
+- **Detektiv-Spiel:** Welche Angaben brauchen wir? Streiche Unwichtiges. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Skizzenvorlagen, Tabellen, Schritt-für-Schritt-Karte, Textaufgaben mit Bildern; Aufgaben vorlesen oder aufnehmen.
-- **Fördern:** Aufgaben mit kleinen Zahlen, einschrittig, mit Handlung; erst Situation darstellen, dann rechnen.
-- **Fordern:** Mehrschrittige Aufgaben, Aufgaben mit mehreren Lösungen, selbst erfundene Aufgaben, Fermi-Aufgaben.
-- **Sprachsensibel:** Schlüsselwörter sammeln (insgesamt, übrig, doppelt so viele) und im Wortspeicher festhalten.
+- **Hilfen:** Pikos Hilfen zur Texterschließung (Fragen beantworten und im Text markieren, Lückentext), begonnene Skizzen und Pfeilbilder, Tipp-Karten. Die Hilfen sind als Angebot zu verstehen: Jedes Kind soll zunächst selbst oder mit einem Partner überlegen, wie die Lösung des Problems angegangen werden kann. [[pkdsabhinw 3]]
+- **Fördern:** Leichte Texte (mit wenigen Zahlen, leicht verständlichem Sachgehalt und einfachen möglichen Überschlägen). [[pkdkdszeit 4]]
+- **Fordern:** Schwere Texte (mit mehreren und auch irrelevanten Zahlen, komplexen Sachverhalten und anspruchsvolleren Überschlagsrechnungen); eigene Aufgaben erfinden. [[pkdkdszeit 4]]
+- **Sprachsensibel:** Wörterlisten, Textvereinfachung, Aufgaben vorlesen.
 
 ## Wortschatz
-- Rechengeschichte: kleine Geschichte zu einer Rechnung
+- Sachaufgabe: Aufgabe zu einer Situation aus dem Alltag
+- Rechengeschichte: kleine Geschichte, mit der man rechnen kann
 - Skizze: einfache Zeichnung zur Aufgabe
-- Antwortsatz: Satz, der die Frage beantwortet
+- markieren, unterstreichen: wichtige Informationen hervorheben
+- Kapitänsaufgabe: Aufgabe, die man wegen fehlender Angaben nicht lösen kann
+- Fermi-Aufgabe: Aufgabe, für die man Daten schätzen oder erfragen muss
 - überschlagen: grob vorrechnen
-- Fragesatz: Satz, der fragt (Wie viele …?)
-- insgesamt: alles zusammen
-- übrig: was noch bleibt
-- doppelt so viel: zweimal so groß
-- Fermi-Frage: Frage, die man nur durch Schätzen beantwortet
 
 ## Bücher und Medien
-- PIKAS: „Sachrechnen – Sachrechenprobleme lösen“
-- KIRA: „Sachrechnen“
+- PIKAS: Sachsituationen – Sachrechenprobleme erfassen, lösen, prüfen und hinterfragen; Sachrechentexte schreiben (pikas.dzlm.de)

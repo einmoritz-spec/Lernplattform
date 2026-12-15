@@ -5,31 +5,62 @@ klassen: 1, 2
 kurz: Münzen und Scheine kennen, Beträge legen, bezahlen und Wechselgeld berechnen.
 lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/geld.svg
+buch: pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2
 werkzeug: rechnen:geld
 schlagworte: Euro, Cent, Münzen, Scheine, bezahlen, Wechselgeld, Kommaschreibweise, einkaufen
 ---
 ## Sachinfo
 ### Geld als Lernfeld
-Geld verbindet Zahlen, Größen und Alltag; für viele Kinder ist es die erste **Größe**, mit der sie rechnen. Es gibt **8 Münzen** (1, 2, 5, 10, 20, 50 Cent, 1 €, 2 €) und **7 Scheine** (5, 10, 20, 50, 100, 200, 500 €; der 500-€-Schein wird nicht mehr ausgegeben). Kinder lernen sie und ihre Wertigkeit kennen. Die Umrechnung **1 € = 100 ct** ist ein Anwendungsfall des Stellenwertsystems.
+Geld verbindet Zahlen, Größen und Alltag; für viele Kinder ist es die erste **Größe**, mit der sie rechnen. Es gibt **8 Münzen** (1, 2, 5, 10, 20, 50 Cent, 1 €, 2 €) und **7 Scheine** (5, 10, 20, 50, 100, 200, 500 €; der 500-€-Schein wird seit 2019 nicht mehr ausgegeben, bleibt aber gesetzliches Zahlungsmittel). Kinder lernen sie und ihre Wertigkeit kennen. Die Umrechnung **1 € = 100 ct** ist ein Anwendungsfall des Stellenwertsystems. [[ohne Beleg]]
+
+### Größenvorstellungen zu Geldwerten [[pkdwgroessen 1]] [[pkdwrechnen 1]]
+In der Grundschule sollen Kinder tragfähige Vorstellungen zu zentralen Größenbereichen (Länge, Gewicht, Zeit, Geld, Volumen usw.) aufbauen. Größen sollen verglichen, geordnet und gemessen werden. Dabei sollen die Kinder alltagstaugliche Stützpunktvorstellungen entwickeln und nutzen.
+
+Exemplarische Aktivitäten zum Kompetenzaufbau können z. B. sein:
+- Größenangaben vergleichen und ordnen
+- Größenangaben in verschiedenen Schreibweisen einander zuordnen
+- Größenangaben in eine vorgegebene Einheit umwandeln
+- mit Größen in Alltagssituationen umgehen bzw. rechnen, z. B. Einkaufssituationen nachspielen (Preise vergleichen, Geld wechseln, Gesamtpreise überschlagen usw.)
+
+### Beträge legen: das Geldmemory [[pkdgeldinfo 1–3]]
+Das Geldmemory besteht aus insgesamt 40 Karten, also 20 Paaren mit den Geldwerten von 1 € bis 20 €. Ein Paar setzt sich zusammen aus einer **Zahl-Darstellung** und einer **Bargeld-Abbildung** (größtmögliche Zerlegung). [[mat pkdgeldpaare:1]]
+
+Das Material bietet den Kindern die Möglichkeit, Beträge bis 20 Euro zu bestimmen. Die Kinder lernen dabei, dass sich Geldbeträge nicht immer durch Auszählen bestimmen lassen, sondern dass ein Rechnen in größeren Einheiten notwendig ist. Diese Erkenntnis ist besonders für das Zahlverständnis der Kinder wichtig.
+
+Voraussetzung: Das Bargeld wurde bereits eingeführt. Die Kinder kennen die Euro-Münzen und -Scheine (Aussehen und Wertigkeit), allen Kindern ist das Eurozeichen bekannt.
+
+Unter der Problemstellung **„Immer … Euro. Lege und schreibe. Finde verschiedene Möglichkeiten“** suchen die Kinder möglichst alle Zerlegungen eines Betrags. [[mat pkdgeldab:1]] Ein möglicher Reflexionsauftrag kann z. B. sein: Gibt es einen Trick/eine Strategie, wie du alle Möglichkeiten finden kannst? Warum bist du dir sicher, dass du alle gefunden hast? Mögliche Strategien, um alle Zerlegungen für 5 Euro zu finden:
+
+| Strategie | Zerlegungen von 5 € | Möglicher Name |
+|---|---|---|
+| Die Möglichkeiten werden von klein nach groß sortiert | 1+1+1+1+1, 1+1+1+2, 1+2+2, 5 | Von klein nach groß |
+| Die Möglichkeiten werden von groß nach klein sortiert | 5, 2+2+1, 2+1+1+1, 1+1+1+1+1 | Von groß nach klein |
+| Ausgehend von den Zerlegungen des Vorgänger-Betrages werden die Zerlegungen ermittelt | aus 1111, 112, 22 (4 €) wird 11111, 1121, 221 – dazu 5 | Weniger wird mehr |
 
 ### Schreibweisen
-Preise werden auf zwei Arten geschrieben: **2,50 €** (mit Komma) und **2 € 50 ct**; auch in Cent ist möglich: 3,45 € = 3 € 45 ct = 345 ct. Das Komma trennt Euro und Cent – das ist der erste Kontakt mit Dezimalzahlen. Kinder sollten die Schreibweisen lesen und ineinander umwandeln.
+Preise werden auf zwei Arten geschrieben: **2,50 €** (mit Komma) und **2 € 50 ct**; auch in Cent ist möglich: 3,45 € = 3 € 45 ct = 345 ct. Das Komma trennt Euro und Cent – das ist der erste Kontakt mit Dezimalzahlen. Kinder sollten die Schreibweisen lesen und ineinander umwandeln. [[ohne Beleg]]
 
 ### Rechnen mit Geld
-- Münzen und Scheine erkennen und nach **Wert** ordnen (nicht nach Größe!)
-- Beträge auf verschiedene Weise legen, auch mit möglichst wenigen Münzen
-- Preise vergleichen, einkaufen, Sparpläne machen
-- **Wechselgeld** bestimmen: Beim Herausgeben wird oft **ergänzt** – bei 3,70 € Preis und 5 € Zahlung legt man zum Preis dazu, bis 5 € erreicht sind.
+- Münzen und Scheine erkennen und nach **Wert** ordnen (nicht nach Größe!) [[ohne Beleg]]
+- Beträge auf verschiedene Weise legen, auch mit möglichst wenigen Münzen [[ohne Beleg]]
+- **Wechselgeld** bestimmen: Beim Herausgeben wird oft **ergänzt** – bei 3,70 € Preis und 5 € Zahlung legt man zum Preis dazu, bis 5 € erreicht sind. [[ohne Beleg]]
 
-### Verantwortungsvoller Umgang
-Über Rechenaufgaben hinaus ist Geld ein Thema der **Verbraucherbildung**: Taschengeld einteilen, Wünsche und Bedürfnisse unterscheiden, Preise vergleichen, Werbung kritisch sehen (siehe Konsum und Werbung).
+### Verantwortungsvoller Umgang mit Geld [[pkdfrivergl 1–5]] [[pkdfrisach 1]]
+Bereits in der Grundschule sollen Kinder den verantwortungsvollen Umgang mit Geld erlernen. Sie sollen Planungskompetenz aufbauen und kritisches Konsumverhalten so früh wie möglich entwickeln.
+
+„Friseurbesuch“ ist ein Erfahrungsfeld, auf das fast alle Kinder eines 4. Schuljahres zurückgreifen können. Ein Preisvergleich lohnt sich, ein genaues Analysieren der spezifischen Leistungen offenbart, dass manche „Lockangebote“ gar nicht unbedingt so günstig sind. Die Auseinandersetzung mit dem Sachkontext des Aufgabenbeispiels vermag – exemplarisch – zu einer kritischeren Konsumhaltung beizutragen. Bei Schülerinnen und Schülern der vierten Klassen sind Werbung und „Lockangebote“ Teil ihrer Erfahrungswelt. Sie verfügen über adäquate Vorstellungen von angemessenen Preisen (z. B. für Friseurbesuche, Eintrittspreise für das Schwimmbad oder den Zoo, Fahrpreise für Bus und Bahn, Preise einiger Lebensmittel) und sind dafür sensibilisiert, dass man durch Werbung manchmal übervorteilt werden soll. Ausführlich: [Zuordnungen](#/thema/mathe/zuordnungen).
 
 > Das Komma trennt Euro und Cent. Nach dem Komma stehen immer **zwei** Stellen: 3,05 € (nicht 3,5 € für 3 € 5 ct).
 
 ## Typische Fehler
-- Größere Münzen werden für wertvoller gehalten (die 10-Cent-Münze ist kleiner als die 5-Cent-Münze).
-- 3,5 € wird als 3 € 5 ct gelesen.
-- Beim Wechselgeld wird subtrahiert statt ergänzt und dabei verrechnet.
+### Aus PIKAS [[pkdgeldinfo 3]] [[pkdfrihinw 2]]
+- Sollten die Ergebnisse zeigen, dass ein Kind Schwierigkeiten mit der Darstellung des Geldes hat, sollten mit diesem zunächst die Münzen und Scheine, dann das Bestimmen von Geldwerten erneut thematisiert werden.
+- Eine Aufgabe zum Preis je cm Körpergröße verlangt ggf. als Lösungsweg die Multiplikation zweier verschiedener Größen. Da dies mathematisch nicht möglich ist, sollte bei der Notation der Rechenaufgabe auf Größenbezeichnungen ganz verzichtet oder lediglich die für Geld verwendet werden.
+
+### Weitere
+- Größere Münzen werden für wertvoller gehalten (die 10-Cent-Münze ist kleiner als die 5-Cent-Münze). [[ohne Beleg]]
+- 3,5 € wird als 3 € 5 ct gelesen. [[ohne Beleg]]
+- Beim Wechselgeld wird subtrahiert statt ergänzt und dabei verrechnet. [[ohne Beleg]]
 
 ## Für Kinder
 **100 Cent** sind **1 Euro**. Die 2-€-Münze ist die wertvollste Münze.
@@ -43,36 +74,45 @@ Auf dem Preisschild steht **2,50 €**. Das sind 2 Euro und 50 Cent.
 - ★ Lege 8 ct mit möglichst wenigen Münzen. => 5 ct + 2 ct + 1 ct
 - ★ Wie viel Geld ist das: 2 € + 1 € + 50 ct + 20 ct? => 3,70 €
 - ★ Ordne nach dem Wert: 5 ct, 2 €, 50 ct, 10 €, 1 ct => 1 ct, 5 ct, 50 ct, 2 €, 10 €
+- ★ Immer 5 Euro. Lege und schreibe. Finde verschiedene Möglichkeiten. => 5; 2+2+1; 2+1+1+1; 1+1+1+1+1 (mit Schein und 1-€-/2-€-Münzen)
 - ★★ Ein Eis kostet 1,80 €. Du bezahlst mit 2 €. Wechselgeld? => 20 ct
 - ★★ Schreibe in Cent: 4,25 €, 0,90 €, 7,05 € => 425 ct, 90 ct, 705 ct
 - ★★ Lege 1 € auf drei verschiedene Arten. => z. B. 50+50; 50+20+20+10; 10 × 10 ct
 - ★★ Ein Heft 0,85 €, ein Stift 1,45 €. Zusammen? => 2,30 €
+- ★★★ Warum bist du dir sicher, dass du alle Möglichkeiten für 5 € gefunden hast? => z. B. von groß nach klein sortiert: 5; 2+2+1; 2+1+1+1; 1+1+1+1+1
 - ★★★ Du hast genau 1 € in 6 Münzen. Welche Münzen? => z. B. 50 + 20 + 10 + 10 + 5 + 5
 - ★★★ Tim bezahlt 3,65 € mit einem 5-€-Schein und bekommt 4 Münzen zurück. Welche? => 1,35 € = 1 € + 20 ct + 10 ct + 5 ct
 - ★★★ Wie viele verschiedene Beträge kannst du mit einer 1-ct-, einer 2-ct- und einer 5-ct-Münze legen? => 7 (1, 2, 3, 5, 6, 7, 8 ct)
 
 ## Unterrichtsideen
-- **Klassen-Kaufladen:** Waren mit Preisschildern, Spielgeld, Kasse; Kinder wechseln Rollen (Kunde, Verkäufer, Kassenprüfer).
-- **Prospektrechnen:** Einkaufsliste mit 10 € Budget planen. Aus Supermarktprospekten Warenkörbe zusammenstellen und die Summe bilden.
-- **Münz-Fühlspiel:** Münzen ertasten (Rand, Größe, Dicke).
-- **Flohmarkt:** Eigene Gegenstände (Spielzeug, Bücher) mit Preisen anbieten, Einnahmen berechnen.
-- **Taschengeld-Plan:** Ein Monat Taschengeld: Was kaufe ich, was spare ich?
-- **Münzen-Forschung:** Münzen genau betrachten (Bildseite, Wertseite, Land), Münzdurchreiben mit Bleistift.
-- **Geld im Wandel:** Tauschhandel, Muscheln, Münzen, Papiergeld und Karten – eine Zeitleiste im Klassenzimmer.
-- **Restaurant spielen:** Speisekarte, Bestellung, Rechnung, Trinkgeld.
-- **Sparschwein bauen:** Ein Sparziel festlegen und berechnen, wie lange es dauert.
+### Aus PIKAS [[pkdgeldinfo 1–3]] [[pkdwrechnen 1]]
+- **Geldmemory selbst entwickeln:** Unter der Problemstellung „Immer … Euro“ wählen die Kinder mehrere Bargeld-Abbildungen für eine Zahl-Darstellung oder zwei Karten mit Bargeld-Abbildung, die ein Paar bilden (oder 3 Karten für ein Trio, 4 Karten für ein Quartett). [[mat pkdgeldab:1]]
+- **Mathekonferenz zu Zerlegungen:** Kinder tauschen sich über entwickelte Strategien aus, anschließend Plenumsreflexion über die Strategien.
+- **Karten zuordnen:** Alle Karten werden gemischt und mit der Bildseite nach oben ausgelegt; die Übersicht der Kartenpaare dient zur Selbstkontrolle. [[mat pkdgeldpaare:1]]
+- **Klassisches Memory** mit einer Kartenauswahl, z. B. 10 Kartenpärchen.
+- **Wer hat die passende Karte?** Ein Spielleiter behält die Zahl-Karten und fragt: „Wer braucht die 8 €-Karte?“; Variante wie beim Blitzrechnen: Bargeld-Karten zeigen, die Kinder erkennen möglichst schnell, wie viel Euro abgebildet sind.
+- **Karten tauschen:** „Gibst du mir deine 7 Euro-Karte? Dafür gebe ich dir diese 5 Euro-Karte.“
+- **Einkaufssituationen nachspielen:** Preise vergleichen, Geld wechseln, Gesamtpreise überschlagen.
+
+### Weitere Ideen
+- **Klassen-Kaufladen:** Waren mit Preisschildern, Spielgeld, Kasse; Kinder wechseln Rollen. [[ohne Beleg]]
+- **Prospektrechnen:** Einkaufsliste mit 10 € Budget planen. [[ohne Beleg]]
+- **Münz-Fühlspiel:** Münzen ertasten (Rand, Größe, Dicke). [[ohne Beleg]]
+- **Flohmarkt:** Eigene Gegenstände mit Preisen anbieten, Einnahmen berechnen. [[ohne Beleg]]
+- **Taschengeld-Plan:** Ein Monat Taschengeld: Was kaufe ich, was spare ich? [[ohne Beleg]]
+- **Münzen-Forschung:** Bildseite, Wertseite, Land; Münzdurchreiben mit Bleistift. [[ohne Beleg]]
+- **Geld im Wandel:** Tauschhandel, Muscheln, Münzen, Papiergeld und Karten – eine Zeitleiste. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Münzen fühlen:** Münzen in einem Beutel ertasten und benennen.
-- **Bezahl-Memory:** Preis und passend gelegtes Geld.
-- **Wer zuerst 5 Euro hat?** Würfeln und Münzen sammeln; immer sofort gegen die nächstgrößere Münze eintauschen.
-- **Wechselgeld-Duell:** Kassenkinder geben Wechselgeld, Prüfer kontrolliert.
-- **Preisraten:** Gegenstände (Schulheft, Stift, Apfel) schätzen und mit realen Preisen vergleichen.
+- **Geldmemory** in den Varianten Karten zuordnen, klassisches Memory, „Wer hat die passende Karte?“ und Karten tauschen. [[pkdgeldinfo 3–4]]
+- **Wer zuerst 5 Euro hat?** Würfeln und Münzen sammeln; immer sofort gegen die nächstgrößere Münze eintauschen. [[ohne Beleg]]
+- **Wechselgeld-Duell:** Kassenkinder geben Wechselgeld, Prüfer kontrolliert. [[ohne Beleg]]
+- **Preisraten:** Gegenstände schätzen und mit realen Preisen vergleichen. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Spielgeld in Originalgröße, Preislisten mit glatten Beträgen (1 €, 2 €, 5 €), Wertigkeit mit Zehnerstangen vergleichen.
-- **Fördern:** Gleiche Beträge auf verschiedene Weisen legen; zuerst nur Cent, dann nur Euro, dann gemischt.
-- **Fordern:** Wechselgeld bei krummen Preisen, Rabatte (10 % billiger), Preisvergleiche (Stückpreis), Haushaltsbuch.
+- **Hilfen:** Spielgeld in Originalgröße, Preislisten mit glatten Beträgen (1 €, 2 €, 5 €).
+- **Fördern:** Beim Spiel „Wer hat die passende Karte?“ zunächst nur wenige (höchstens 4) Karten pro Kind verteilen; doppelseitig beklebte Karten (Bargeld/Zahl) zur Selbstkontrolle. [[pkdgeldinfo 3]]
+- **Fordern:** Alle Zerlegungen eines Betrags finden und begründen, warum es alle sind; Wechselgeld bei krummen Preisen, Preisvergleiche.
 - **Hinweis:** Manche Kinder kennen aus dem Alltag kaum Bargeld – Karten und Online-Zahlung gesondert thematisieren.
 
 ## Wortschatz
@@ -80,9 +120,9 @@ Auf dem Preisschild steht **2,50 €**. Das sind 2 Euro und 50 Cent.
 - Wechselgeld: Geld, das man zurückbekommt
 - Preis: was etwas kostet
 - Betrag: Summe an Geld
+- Münze, Schein: Bargeld
 - sparen: Geld für später aufheben
-- Taschengeld: Regelmäßiges Geld für Kinder
 
 ## Bücher und Medien
-- Deutsche Bundesbank: Bildungsmaterial „Geld und Geldpolitik“ für die Grundschule
-- *Das Zahlenbuch 1/2* (Klett)
+- PIKAS: „Mit Größen umgehen/rechnen“ – Geldmemory (pikas.dzlm.de)
+- Deutsche Bundesbank: Bildungsmaterial für die Grundschule
