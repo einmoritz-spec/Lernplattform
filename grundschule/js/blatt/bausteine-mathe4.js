@@ -141,32 +141,51 @@ function zqGen(d) {
     return { q, sicht: zqSicht(+d.vorgabe || 4), summe: 3 * q[4] };
   });
 }
+/* Selbst eintragen: alle 3×3-Zauberquadrate aus drei Zahlen – Ecke links oben (q0), Ecke rechts oben (q2), Mitte (q4);
+   Zaubersumme = 3 · Mitte. Keine Zahl doppelt, keine negativen Zahlen. */
+const ZQ_SELBST = AB.linSelbst({
+  wort: ["Quadrat", "Quadrate"], aus: ["aufbau", "vorgabe", "schritt"], lo: 0,
+  sig: () => "z", vars: () => 3,
+  zellen: () => ({ 0: [1, 0, 0], 1: [-1, -1, 3], 2: [0, 1, 0], 3: [-1, 1, 1], 4: [0, 0, 1], 5: [1, -1, 1], 6: [0, -1, 2], 7: [1, 1, -1], 8: [-1, 0, 2] }),
+  ok: (d, u) => { const [a, b, m] = u, q = [a, 3 * m - a - b, b, m - a + b, m, a - b + m, 2 * m - b, a + b - m, 2 * m - a]; return new Set(q).size === 9; },
+  hi: d => (+d.start || 1) + 8 * (+d.faktor || 1),
+});
 baustein("zauberquadrat", {
   name: "Zauberquadrat", kat: "mathe", such: "zauberquadrat magisches quadrat zaubersumme knobeln",
   ic: "M5 5h14v14H5zM9.7 5v14M14.3 5v14M5 9.7h14M5 14.3h14",
   neu: () => ({ anw: ZQ_ANW.ergaenzen, aufbau: "ergaenzen", start: 1, faktor: "1", vorgabe: 4, schritt: "1", n: 3, summeZeigen: true, frage: false, fz: 2 }),
   anw: ZQ_ANW.ergaenzen,
-  f: [{ t: "wahl", k: "aufbau", l: "Aufbau", o: [["ergaenzen", "Ergänzen"], ["entdecken", "Alle Zahlen wachsen"], ["pruefen", "Prüfen"]], gen: true },
+  f: [{ t: "selbst" }, { t: "wahl", k: "aufbau", l: "Aufbau", o: [["ergaenzen", "Ergänzen"], ["entdecken", "Alle Zahlen wachsen"], ["pruefen", "Prüfen"]], gen: true },
     { t: "zahl", k: "vorgabe", l: "Vorgegebene Zahlen", min: 3, max: 7, gen: true, wenn: d => d.aufbau !== "pruefen" },
     { t: "wahl", k: "schritt", l: "Jede Zahl wächst um", o: [["1", "1"], ["2", "2"], ["5", "5"], ["10", "10"]], gen: true, wenn: d => d.aufbau === "entdecken" },
     { t: "zahl", k: "start", l: "Kleinste Zahl", min: 0, max: 1000, gen: true },
     { t: "wahl", k: "faktor", l: "Abstand der Zahlen", o: [["1", "1"], ["2", "2"], ["5", "5"], ["10", "10"], ["100", "100"]], gen: true },
     { t: "an", k: "summeZeigen", l: "Zaubersumme angeben", wenn: d => d.aufbau !== "pruefen" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 9, gen: true }, { t: "wuerfel" }],
+  selbst: ZQ_SELBST,
   gen: zqGen,
   render(d, c) {
     if (!d.items) zqGen(d);
-    const stellen = String(Math.max(...d.items.flatMap(it => it.q))).length, fs = Math.min(c.size, 5.6 / PT);
+    const eigen = !!d.eigen, its = d.items.map(it => { if (!(eigen && it?.eig)) return it; const W = ZQ_SELBST.werte(d, it); return { q: Array.from({ length: 9 }, (_, j) => W[j] ?? null), sicht: Object.keys(it.eig).map(Number), summe: it.los ? 3 * W[4] : null }; });
+    const stellen = String(Math.max(10, ...its.flatMap(it => it.q.filter(v => v != null)))).length, fs = Math.min(c.size, 5.6 / PT);
     const k = Math.max(9.5, stellen * 3.3 + 4.5), qw = 3 * k, unten = 9, gap = 8, ih = qw + unten;
-    const lbW = txtBreite("Zaubersumme " + zahl(Math.max(...d.items.map(it => it.summe || 0))), { fam: c.fam, size: c.size * .8 }) + 2;
-    const R = raster(d.items.length, c.w, Math.max(qw, lbW), gap);
+    const lbW = txtBreite("Zaubersumme " + zahl(Math.max(...its.map(it => it.summe || 0))), { fam: c.fam, size: c.size * .8 }) + 2;
+    const R = raster(its.length, c.w, Math.max(qw, lbW), gap);
     let svg = "";
-    d.items.forEach((it, i) => {
+    its.forEach((it, i) => {
       const p = R.pos(i), ox = p.x + (R.zw - qw) / 2, oy = p.z * (ih + gap);
-      for (let j = 0; j < 9; j++) { const x = ox + (j % 3) * k, y = oy + Math.floor(j / 3) * k; svg += S.rect(x, y, k, k, { d: .35, fill: "#fff" }) + zahlTxt(x + k / 2, y + k / 2, it.q[j], it.sicht.includes(j), c, fs); }
+      for (let j = 0; j < 9; j++) {
+        const x = ox + (j % 3) * k, y = oy + Math.floor(j / 3) * k, g = it.sicht.includes(j);
+        svg += S.rect(x, y, k, k, { d: .35, fill: "#fff" });
+        if (eigen) AB.txMeta({ z: [i, String(j)] });
+        if (eigen && !g && !(c.loes && it.q[j] != null)) { AB.txMeta({ z: [i, String(j)], leer: true }); svg += txt(x + k / 2, y + k / 2 + fs * PT * .35, "0", { fam: c.fam, size: fs, anchor: "mitte", farbe: "transparent" }); }
+        else svg += zahlTxt(x + k / 2, y + k / 2, it.q[j], g, c, fs);
+        if (eigen) AB.txMeta(null);
+      }
       svg += S.rect(ox, oy, qw, qw, { d: .7 });
       const yy = oy + qw + 6;
-      if (d.aufbau === "pruefen") {
+      if (eigen) { if (d.summeZeigen !== false && it.summe != null) svg += txt(ox + qw / 2, yy, "Zaubersumme " + zahl(it.summe), { fam: c.fam, size: c.size * .8, anchor: "mitte" }); }
+      else if (d.aufbau === "pruefen") {
         const o = { fam: c.fam, size: c.size * .8 };
         [["ja", true], ["nein", false]].forEach(([t, v], m) => { const x = ox + m * qw / 2 + 1; svg += S.rect(x, yy - 3.4, 3.6, 3.6, { d: .35, rx: .5 }) + txt(x + 5, yy, t, o); if (c.loes && v === it.ok) svg += `<path d="M${r2(x + .6)} ${r2(yy - 1.6)}l1.1 1.2 2-2.6" fill="none" stroke="${L}" stroke-width=".5"/>`; });
       } else if (d.summeZeigen !== false) svg += txt(ox + qw / 2, yy, "Zaubersumme " + zahl(it.summe), { fam: c.fam, size: c.size * .8, anchor: "mitte" });

@@ -23,6 +23,13 @@ function standards(d, anw, frage, key) {
 }
 const feld = (x, y, w, h, v, zeigen, loes, fs, fam, o = {}) =>
   S.rect(x, y, w, h, { d: o.dick ? .7 : .4, fill: o.fill || "#fff" }) + (v != null && (zeigen || loes) ? txt(x + w / 2, y + h / 2 + fs * PT * .35, zahl(v), { fam, size: fs, anchor: "mitte", farbe: zeigen ? FARBE.tinte : L }) : "");
+/* Feld beim Selbst-Eintragen: anklickbar, leere Felder bekommen einen unsichtbaren Platzhalter zum Hineintippen */
+const selbstFeld = (aktiv, i, key, x, y, w, h, v, zeigen, c, fs, o) => {
+  if (!aktiv) return feld(x, y, w, h, v, zeigen, c.loes, fs, c.fam, o);
+  AB.txMeta({ z: [i, key] }); let r = feld(x, y, w, h, v, zeigen, c.loes, fs, c.fam, o);
+  if (!zeigen && !(c.loes && v != null)) { AB.txMeta({ z: [i, key], leer: true }); r += txt(x + w / 2, y + h / 2 + fs * PT * .35, "0", { fam: c.fam, size: fs, anchor: "mitte", farbe: "transparent" }); }
+  AB.txMeta(null); return r;
+};
 // Lösungen für „Zielzahl treffen“ als rote Liste unter dem Block
 function loesListe(liste, c, y, titel = "Lösungen: ") {
   if (!c.loes || !liste.length) return { svg: "", h: 0 };
@@ -71,30 +78,39 @@ function ketteGen(d) {
     return { k, sicht };
   });
 }
+/* Selbst eintragen: Unbekannte sind die beiden Startzahlen, jede weitere Zahl = Summe der beiden davor */
+const KETTE_SELBST = AB.linSelbst({
+  wort: ["Kette", "Ketten"], aus: ["aufbau", "schritt", "ziel"], lo: 0,
+  sig: d => "k" + (+d.laenge || 5), vars: () => 2,
+  zellen: d => Object.fromEntries(Array.from({ length: +d.laenge || 5 }, (_, j) => [String(j), kZiel(j + 1)])),
+  hi: d => { const [fa, fb] = kZiel(+d.laenge || 5); return Math.max(3, Math.floor((+d.max || 100) / (fa + fb))); },
+});
 baustein("zahlenkette", {
   name: "Zahlenketten", kat: "mathe", such: "zahlenkette startzahl zielzahl fünferkette viererkette pikas substanziell",
   ic: "M3 10h3v4H3zM8.5 10h3v4h-3zM14 10h3v4h-3zM19.5 10h2v4h-2M6 12h2.5M11.5 12h2.5M17 12h2.5",
   neu: () => ({ anw: KETTE_ANW.rechnen, aufbau: "rechnen", laenge: "5", max: "100", n: 4, schritt: "1", ziel: 50, frage: false, fz: 2 }),
   anw: KETTE_ANW.rechnen,
-  f: [{ t: "katwahl", k: "aufbau", l: "Aufbau", o: [["Rechnen", [["rechnen", "Startzahlen gegeben"], ["luecken", "Lücken finden"], ["startfinden", "Startzahlen finden"]]], ["Entdecken", [["start1", "Erste Startzahl wächst"], ["start2", "Zweite Startzahl wächst"], ["gleich", "Gleiche Startzahlen"]]], ["Forschen", [["ziel", "Zielzahl treffen"]]]], gen: true },
+  f: [{ t: "selbst" }, { t: "katwahl", k: "aufbau", l: "Aufbau", o: [["Rechnen", [["rechnen", "Startzahlen gegeben"], ["luecken", "Lücken finden"], ["startfinden", "Startzahlen finden"]]], ["Entdecken", [["start1", "Erste Startzahl wächst"], ["start2", "Zweite Startzahl wächst"], ["gleich", "Gleiche Startzahlen"]]], ["Forschen", [["ziel", "Zielzahl treffen"]]]], gen: true },
     { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["5", "5"], ["10", "10"]], gen: true, wenn: d => ["start1", "start2", "gleich"].includes(d.aufbau) },
     { t: "zahl", k: "ziel", l: "Zielzahl", min: 2, max: 10000, gen: true, wenn: d => d.aufbau === "ziel" },
     { t: "wahl", k: "laenge", l: "Länge", o: [["4", "4 Zahlen"], ["5", "5 Zahlen"], ["6", "6 Zahlen"]], gen: true },
     { t: "wahl", k: "max", l: "Zielzahl bis", o: [["20", "20"], ["50", "50"], ["100", "100"], ["1000", "1 000"]], gen: true, wenn: d => d.aufbau !== "ziel" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, { t: "wuerfel" }],
+  selbst: KETTE_SELBST,
   gen: ketteGen,
   render(d, c) {
     if (!d.items) ketteGen(d);
-    const n = d.items[0].k.length, stellen = String(Math.max(...d.items.flatMap(it => it.k.filter(v => v != null)), 10)).length;
+    const eigen = !!d.eigen, its = d.items.map(it => { if (!(eigen && it?.eig)) return it; const W = KETTE_SELBST.werte(d, it), n0 = +d.laenge || 5; return { k: Array.from({ length: n0 }, (_, j) => W[j] ?? null), sicht: Object.keys(it.eig).map(Number) }; });
+    const n = its[0].k.length, stellen = String(Math.max(...its.flatMap(it => it.k.filter(v => v != null)), 10)).length;
     const fs = Math.min(c.size, 5.6 / PT), bw = Math.max(11, stellen * 3.3 + 5), bh = 9, gap = 2.6, kw = n * bw + (n - 1) * gap, zg = 6;
-    const R = raster(d.items.length, c.w, kw, 10);
+    const R = raster(its.length, c.w, kw, 10);
     let svg = "";
-    d.items.forEach((it, i) => {
+    its.forEach((it, i) => {
       const p = R.pos(i), ox = p.x + (R.zw - kw) / 2, oy = p.z * (bh + zg);
       it.k.forEach((v, j) => {
         const x = ox + j * (bw + gap);
         if (j) svg += S.linie(x - gap, oy + bh / 2, x, oy + bh / 2, { d: .35 });
-        svg += feld(x, oy, bw, bh, v, it.sicht.includes(j), c.loes, fs, c.fam, { fill: j < 2 ? KELLER : "#fff", dick: j === n - 1 });
+        svg += selbstFeld(eigen, i, String(j), x, oy, bw, bh, v, it.sicht.includes(j), c, fs, { fill: j < 2 ? KELLER : "#fff", dick: j === n - 1 });
       });
     });
     const h = R.zeilen * (bh + zg) - zg, l = loesListe(d.loesungen || [], c, h, "Weitere Lösungen: ");
@@ -143,41 +159,59 @@ function gitterGen(d) {
     return { g, sicht: auf === "luecken" ? luecken(11, G_BEZ, d.vorgabe || 3) : [0, 9, 10] };
   });
 }
+/* Selbst eintragen: Unbekannte sind Startzahl s und die Pluszahlen r (rechts) und u (unten) */
+const GITTER_SELBST = AB.linSelbst({
+  wort: ["Gitter", "Gitter"], aus: ["aufbau", "vorgabe", "schritt", "ziel", "start0"], lo: 0,
+  sig: () => "g", vars: () => 3,
+  zellen: () => { const Z = {}; for (let k = 0; k < 9; k++) Z[k] = [1, k % 3, Math.floor(k / 3)]; Z[9] = [0, 1, 0]; Z[10] = [0, 0, 1]; return Z; },
+  felder: () => ["0", "9", "10", "1", "2", "3", "4", "5", "6", "7", "8"],
+  hi: d => Math.max(2, Math.floor((+d.max || 100) / 5)),
+});
 baustein("zahlengitter", {
   name: "Zahlengitter", kat: "mathe", such: "zahlengitter startzahl pluszahl zielzahl mittelzahl pikas substanziell",
   ic: "M5 5h3v3H5zM10.5 5h3v3h-3zM16 5h3v3h-3zM5 10.5h3v3H5zM10.5 10.5h3v3h-3zM16 10.5h3v3h-3zM5 16h3v3H5zM10.5 16h3v3h-3zM16 16h3v3h-3z",
   neu: () => ({ anw: GITTER_ANW.rechnen, aufbau: "rechnen", max: "100", n: 4, schritt: "1", ziel: 20, vorgabe: 3, start0: false, frage: false, fz: 2 }),
   anw: GITTER_ANW.rechnen,
-  f: [{ t: "katwahl", k: "aufbau", l: "Aufbau", o: [["Rechnen", [["rechnen", "Start- und Pluszahlen gegeben"], ["luecken", "Lücken finden"]]], ["Entdecken", [["start", "Startzahl wächst"], ["rechts", "Pluszahl nach rechts wächst"], ["unten", "Pluszahl nach unten wächst"], ["beide", "Beide Pluszahlen wachsen"], ["tausch", "Pluszahlen tauschen"]]], ["Forschen", [["ziel", "Zielzahl treffen (Startzahl 0)"]]]], gen: true },
+  f: [{ t: "selbst" }, { t: "katwahl", k: "aufbau", l: "Aufbau", o: [["Rechnen", [["rechnen", "Start- und Pluszahlen gegeben"], ["luecken", "Lücken finden"]]], ["Entdecken", [["start", "Startzahl wächst"], ["rechts", "Pluszahl nach rechts wächst"], ["unten", "Pluszahl nach unten wächst"], ["beide", "Beide Pluszahlen wachsen"], ["tausch", "Pluszahlen tauschen"]]], ["Forschen", [["ziel", "Zielzahl treffen (Startzahl 0)"]]]], gen: true },
     { t: "zahl", k: "vorgabe", l: "Vorgegebene Zahlen", min: 3, max: 6, gen: true, wenn: d => d.aufbau === "luecken" },
     { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["5", "5"], ["10", "10"]], gen: true, wenn: d => ["start", "rechts", "unten", "beide"].includes(d.aufbau) },
     { t: "zahl", k: "ziel", l: "Zielzahl (gerade)", min: 2, max: 10000, step: 2, gen: true, wenn: d => d.aufbau === "ziel" },
     { t: "wahl", k: "max", l: "Zielzahl bis", o: [["20", "20"], ["50", "50"], ["100", "100"], ["1000", "1 000"]], gen: true, wenn: d => d.aufbau !== "ziel" },
     { t: "an", k: "start0", l: "Startzahl 0", gen: true, wenn: d => d.aufbau !== "ziel" && d.aufbau !== "start" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, { t: "wuerfel" }],
+  selbst: GITTER_SELBST,
   gen: gitterGen,
   render(d, c) {
     if (!d.items) gitterGen(d);
-    const stellen = String(Math.max(...d.items.flatMap(it => it.g.filter(v => v != null)), 10)).length;
+    const eigen = !!d.eigen, its = d.items.map(it => { if (!(eigen && it?.eig)) return it; const W = GITTER_SELBST.werte(d, it); return { g: Array.from({ length: 11 }, (_, k) => W[k] ?? null), sicht: Object.keys(it.eig).map(Number) }; });
+    const stellen = String(Math.max(...its.flatMap(it => it.g.filter(v => v != null)), 10)).length;
     const fs = Math.min(c.size, 5.6 / PT), bw = Math.max(11, stellen * 3.3 + 5), bh = 9, gx = 5, gy = 4.5;
     const pw = Math.max(9, stellen * 3 + 6), ph = 7, rand = pw + 4, oben = ph + 4;           // Pluszahl-Kästchen und Platz dafür
     const gw = 3 * bw + 2 * gx, gh = 3 * bh + 2 * gy, iw = rand + gw, ih = oben + gh, gap = 9;
-    const R = raster(d.items.length, c.w, iw, gap);
+    const R = raster(its.length, c.w, iw, gap);
     let svg = "";
     const pfeil = (x1, y1, x2, y2) => { const dx = Math.sign(x2 - x1), dy = Math.sign(y2 - y1); return S.linie(x1, y1, x2, y2, { d: .35 }) + S.pfad(`M${r2(x2 - dx * 1.6 - dy * 1.1)} ${r2(y2 - dy * 1.6 - dx * 1.1)}L${r2(x2)} ${r2(y2)}L${r2(x2 - dx * 1.6 + dy * 1.1)} ${r2(y2 - dy * 1.6 + dx * 1.1)}`, { d: .35 }); };
-    d.items.forEach((it, i) => {
+    its.forEach((it, i) => {
       const p = R.pos(i), ox = p.x + (R.zw - iw) / 2 + rand, oy = p.z * (ih + gap) + oben;
       // Pluszahl nach rechts (oben) und nach unten (links)
       svg += pfeil(ox + bw / 2, oy - ph / 2 - 1.5, ox + gw - bw / 2, oy - ph / 2 - 1.5);
-      const plusTxt = (x, y, v, zeigen) => S.rect(x, y, pw, ph, { d: .35, fill: "#fff", rx: 1.2 }) + txt(x + 2.1, y + ph / 2 + fs * .8 * PT * .35, "+", { fam: c.fam, size: fs * .8 }) + (v != null && (zeigen || c.loes) ? txt(x + pw / 2 + 1.2, y + ph / 2 + fs * .8 * PT * .35, zahl(v), { fam: c.fam, size: fs * .8, anchor: "mitte", farbe: zeigen ? FARBE.tinte : L }) : "");
-      svg += plusTxt(ox + gw / 2 - pw / 2, oy - ph - 1.5, it.g[9], it.sicht.includes(9));
+      const plusTxt = (x, y, v, zeigen, key) => {
+        let r = S.rect(x, y, pw, ph, { d: .35, fill: "#fff", rx: 1.2 }) + txt(x + 2.1, y + ph / 2 + fs * .8 * PT * .35, "+", { fam: c.fam, size: fs * .8 });
+        const zx = x + pw / 2 + 1.2, zy = y + ph / 2 + fs * .8 * PT * .35;
+        if (eigen) AB.txMeta({ z: [i, key] });
+        if (v != null && (zeigen || c.loes)) r += txt(zx, zy, zahl(v), { fam: c.fam, size: fs * .8, anchor: "mitte", farbe: zeigen ? FARBE.tinte : L });
+        else if (eigen) { AB.txMeta({ z: [i, key], leer: true }); r += txt(zx, zy, "0", { fam: c.fam, size: fs * .8, anchor: "mitte", farbe: "transparent" }); }
+        if (eigen) AB.txMeta(null);
+        return r;
+      };
+      svg += plusTxt(ox + gw / 2 - pw / 2, oy - ph - 1.5, it.g[9], it.sicht.includes(9), "9");
       svg += pfeil(ox - rand + pw / 2, oy + bh / 2, ox - rand + pw / 2, oy + gh - bh / 2);
-      svg += plusTxt(ox - rand, oy + gh / 2 - ph / 2, it.g[10], it.sicht.includes(10));
+      svg += plusTxt(ox - rand, oy + gh / 2 - ph / 2, it.g[10], it.sicht.includes(10), "10");
       for (let k = 0; k < 9; k++) {
         const zi = Math.floor(k / 3), sp = k % 3, x = ox + sp * (bw + gx), y = oy + zi * (bh + gy);
         if (sp < 2) svg += S.linie(x + bw, y + bh / 2, x + bw + gx, y + bh / 2, { d: .35 });
         if (zi < 2) svg += S.linie(x + bw / 2, y + bh, x + bw / 2, y + bh + gy, { d: .35 });
-        svg += feld(x, y, bw, bh, it.g[k], it.sicht.includes(k), c.loes, fs, c.fam, { fill: k === 0 ? KELLER : "#fff", dick: k === 8 });
+        svg += selbstFeld(eigen, i, String(k), x, y, bw, bh, it.g[k], it.sicht.includes(k), c, fs, { fill: k === 0 ? KELLER : "#fff", dick: k === 8 });
       }
     });
     const h = R.zeilen * (ih + gap) - gap, l = loesListe(d.loesungen || [], c, h, "Weitere Pluszahlen (rechts/unten): ");
