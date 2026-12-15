@@ -1761,7 +1761,7 @@ body.ab-dunkel .ab-selbst-fertig.erledigt{background:none;border-color:var(--lin
 .wg-ik{width:34px;height:34px;display:grid;place-items:center;border-radius:9px;color:var(--grau)}
 .wg-ik:hover{background:var(--flaeche);color:var(--tinte)}
 .wg-ik svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.wg-haupt{display:grid;grid-template-columns:300px 1fr;min-height:0}
+.wg-haupt{display:grid;grid-template-columns:1fr 300px;min-height:0}
 .wg-buehne{position:relative;min-height:0;background:var(--papier)}
 .wg-buehne canvas{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;touch-action:none}
 .wg-leiste{position:absolute;left:12px;top:12px;display:flex;gap:8px;align-items:center}
@@ -1772,7 +1772,7 @@ body.ab-dunkel .ab-selbst-fertig.erledigt{background:none;border-color:var(--lin
 .wg-modus button.an[data-m="weg"]{color:#c0392b}
 .wg-fuss{margin-right:auto;align-self:center;font:600 12px Nunito,sans-serif;color:var(--hell)}
 .wg-tipp{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:600 12px Nunito,sans-serif;color:var(--hell);pointer-events:none}
-.wg-ed aside{border-right:1px solid var(--linie);padding:20px;display:flex;flex-direction:column;gap:10px;min-height:0}
+.wg-ed aside{order:2;border-left:1px solid var(--linie);padding:20px;display:flex;flex-direction:column;gap:10px;min-height:0}
 .wg-titel{font:800 11px Nunito,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--hell)}
 .wg-plan{display:grid;gap:0;border:1.5px solid var(--tinte);align-self:center;width:min(100%,250px);margin-top:6px}
 .wg-plan button{aspect-ratio:1;border:.5px solid var(--tinte);font:700 24px Nunito,sans-serif;color:var(--tinte);user-select:none}
@@ -1788,7 +1788,7 @@ body.ab-dunkel .ab-selbst-fertig.erledigt{background:none;border-color:var(--lin
 .wg-ed footer .wg-k{flex:none;min-width:110px}
 .wg-k.haupt{background:var(--akzent);border-color:var(--akzent);color:#fff}
 .wg-k.haupt:hover{filter:brightness(1.08);color:#fff}
-@media (max-width:700px){.wg-haupt{grid-template-columns:1fr;grid-template-rows:auto 1fr}.wg-ed aside{border-right:0;border-bottom:1px solid var(--linie);flex-direction:row;flex-wrap:wrap;align-items:center}.wg-plan{width:120px}.wg-knoepfe{margin-top:0}}
+@media (max-width:700px){.wg-haupt{grid-template-columns:1fr;grid-template-rows:1fr auto}.wg-ed aside{border-left:0;border-top:1px solid var(--linie);flex-direction:row;flex-wrap:wrap;align-items:center}.wg-plan{width:120px}.wg-knoepfe{margin-top:0}}
 /* Würfelgebäude im Bearbeiten-Bereich: Kacheln mit kleinem Schrägbild */
 .wg-kacheln{display:flex;flex-wrap:wrap;gap:7px;margin:2px 0 14px}
 .wg-kachel{position:relative;width:64px;height:64px;border:1px solid var(--linie);border-radius:11px;background:var(--karte);display:grid;place-items:center;padding:6px}
