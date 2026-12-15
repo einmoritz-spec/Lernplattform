@@ -23,7 +23,7 @@ const WF = AB.WORTART_FARBEN = {
 };
 /* Fachwörter im Regeltext, die farbig werden */
 const BEGRIFF = [[/^(Nomen|Namenw(ö|o)rt(er)?)$/, "N"], [/^(Artikel|Begleiter)$/, "Ar"], [/^Pronomen$/, "Pr"], [/^Verb(en|s)?$/, "V"], [/^Adverb(ien)?$/, "Av"],
-  [/^Adjektiv(e|en)?$/, "A"], [/^Zahlw(ö|o)rt(er)?$/, "Z"], [/^Präposition(en)?$/, "P"], [/^Konjunktion(en)?$/, "K"]];
+  [/^Adjektiv(e|en)?$/, "A"], [/^Zahlw(ö|o)rt(er)?$/, "Z"], [/^Präposition(en)?$/, "P"], [/^Konjunktion(en)?$/, "K"], [/^Bindew(ö|o)rt(er)?$/, "K"], [/^Personalpronomen$/, "Pr"], [/^Possessivpronomen$/, "Pr"]];
 /* Text → Läufe: Fachwörter farbig und fett; im Beispiel {N|Wort} farbig */
 const farbLaeufe = (t, an, beispiel, fett = false) => {
   const runs = [], aus = Array.isArray(an) ? an : null, ein = k => an && !(aus && aus.includes(k));
@@ -70,6 +70,30 @@ const R = AB.REGELN = {
     bsp: "{Pr|ich} {V|habe gemalt}, {Pr|ich} {V|bin gefallen}", bereich: "Sprache untersuchen", gruppe: "Verben", q: "gsg", s: "45–46" },
   "verb-futur": { titel: "Das Futur", text: "Mit dem Futur drückt man aus, was noch nicht stattgefunden hat. Man bildet es mit werden.",
     bsp: "{Pr|ich} {V|werde malen}, {Pr|du} {V|wirst malen}", bereich: "Sprache untersuchen", gruppe: "Verben", q: "gsg", s: "47" },
+  "pron-personal": { titel: "Personalpronomen", text: "Personalpronomen sind ich, du, er, sie, es, wir, ihr, sie. Mit ihnen kann man Nomen ersetzen, die man schon genannt hat und nicht wiederholen will.",
+    bsp: "Wo ist {Pr|mein} {N|Ball}? {Pr|Er} liegt unter {Pr|meinem} {N|Bett}.", bereich: "Sprache untersuchen", gruppe: "Pronomen", q: "gsg", s: "50, 53" },
+  "pron-possessiv": { titel: "Possessivpronomen", text: "Mit mein, dein, sein, ihr, unser, euer, ihr drückt man aus, wem etwas gehört oder zu wem jemand gehört. Sie heißen Possessivpronomen.",
+    bsp: "{Pr|mein} {N|Freund}, {Pr|deine} {N|Mütze}, {Pr|unser} {N|Kaninchen}", bereich: "Sprache untersuchen", gruppe: "Pronomen", q: "gsg", s: "54–55" },
+  "praep": { titel: "Präpositionen", text: "Präpositionen beschreiben, in welchem Verhältnis Menschen oder Dinge zueinander stehen. Sie sagen etwas über Ort, Zeit, Grund oder Art und Weise. Präpositionen verändern ihre Form nie.",
+    bsp: "{P|auf} dem Trapez, {P|ab} Montag, {P|trotz} des Gewitters, {P|mit} dem Fahrrad", bereich: "Sprache untersuchen", gruppe: "Kleine Wortarten", q: "gsg", s: "62–64" },
+  "praep-wo": { titel: "Wo oder wohin?", text: "Bei der Frage „Wo“ folgt nach der Präposition der dritte Fall (Dativ). Bei der Frage „Wohin“ folgt der vierte Fall (Akkusativ).",
+    bsp: "Tim klettert {P|auf} den Turm. Er steht {P|auf} dem Turm.", bereich: "Sprache untersuchen", gruppe: "Kleine Wortarten", q: "gsg", s: "65" },
+  "adverb": { titel: "Adverbien", text: "Adverbien geben den Ort, die Zeit, den Grund oder die Art und Weise an. Sie stehen oft beim Verb. Adverbien verändern ihre Form nicht.",
+    bsp: "{Av|draußen} {V|spielen}, {Av|oft} {V|lachen}, {Av|deshalb} {V|feiern}, {Av|gern} {V|singen}", bereich: "Sprache untersuchen", gruppe: "Kleine Wortarten", q: "gsg", s: "67–69" },
+  "zahlwort": { titel: "Zahlwörter", text: "Zahlwörter geben die Zahl oder die Menge an. Bestimmte Zahlwörter geben die genaue Zahl an, unbestimmte eine ungenaue Menge.",
+    bsp: "{Z|fünf} {N|Wünsche}, {Z|dreimal}, {Z|ein Viertel}; {Z|viele}, {Z|einige}, {Z|wenig}", bereich: "Sprache untersuchen", gruppe: "Kleine Wortarten", q: "gsg", s: "70–71" },
+  "konjunktion": { titel: "Bindewörter", text: "Konjunktionen (Bindewörter) verbinden Wörter und Sätze. Hauptsätze verbindet man mit und oder oder. Nebensätze beginnen zum Beispiel mit weil, dass, wenn, obwohl oder damit.",
+    bsp: "Luzie macht Experimente {K|und} ihre Freundin kocht Tee. Der Igel hat kaum Feinde, {K|weil} er Stacheln hat.", bereich: "Sprache untersuchen", gruppe: "Haupt- und Nebensatz", q: "gsg", s: "115–119" },
+  "nebensatz": { titel: "Hauptsatz und Nebensatz", text: "Ein Hauptsatz kann allein stehen. Ein Nebensatz kann nicht allein stehen. Er beginnt mit einem Bindewort und das Verb steht am Ende.",
+    bsp: "Luzie forscht in ihrem Labor, {K|weil} sie dort ungestört arbeiten {V|kann}.", bereich: "Sprache untersuchen", gruppe: "Haupt- und Nebensatz", q: "gsg", s: "115–116" },
+  "satzarten": { titel: "Satzarten", text: "Es gibt vier Satzarten: Aussagesatz, Fragesatz, Aufforderungssatz und Ausrufesatz. Der Aussagesatz endet mit einem Punkt, der Fragesatz mit einem Fragezeichen. Der Aufforderungssatz endet mit einem Punkt oder einem Ausrufezeichen. Der Ausrufesatz endet immer mit einem Ausrufezeichen.",
+    bsp: "Ich mache das Frühstück. Wer möchte ein Ei? Koch uns allen ein Ei. Lecker!", bereich: "Sprache untersuchen", gruppe: "Satzarten und Satzzeichen", q: "gsg", s: "106–113" },
+  "wortfamilie": { titel: "Wortfamilie", text: "Eine Wortfamilie besteht aus Wörtern mit dem gleichen Wortstamm. Sie können zu verschiedenen Wortarten gehören.",
+    bsp: "{N|das Spiel}, {V|spielen}, {N|der Spieler}, {A|spielerisch}, {V|verspielen}", bereich: "Sprache untersuchen", gruppe: "Wortbausteine", q: "gsg", s: "73" },
+  "wortbausteine": { titel: "Vorsilben und Nachsilben", text: "Präfixe stehen vor dem Wortstamm, Suffixe dahinter. Sie können nicht allein stehen. Mit -ung, -heit oder -keit entstehen Nomen, mit -lich, -ig, -bar oder -isch entstehen Adjektive.",
+    bsp: "bequem → {A|unbequem}, reißen → {V|zerreißen}, rechnen → {N|die Rechnung}, Freund → {A|freundlich}", bereich: "Sprache untersuchen", gruppe: "Wortbausteine", q: "gsg", s: "78–81" },
+  "zusammensetzung": { titel: "Zusammengesetzte Wörter", text: "Bei Zusammensetzungen bestimmt das letzte Wort, das Grundwort, die Wortart. Oft kommt ein Fugenzeichen wie -e-, -n- oder -s- dazwischen.",
+    bsp: "{N|der Hund} + {N|der Korb} → {N|der Hundekorb}; {V|fahren} + {N|die Bahn} → {N|die Fahrbahn}; {N|das Haus} + {A|hoch} → {A|haushoch}", bereich: "Sprache untersuchen", gruppe: "Wortbausteine", q: "gsg", s: "74–77" },
   "satz-umstellen": { titel: "Satzglieder und Umstellprobe", text: "Satzglieder sind Wörter oder Wortgruppen, die man umstellen kann, ohne dass sich der Sinn des Satzes verändert. Das Prädikat steht im Aussagesatz immer an der zweiten Stelle.",
     bsp: "Das Eichhörnchen | sammelt | im Herbst | viele Nüsse. → Im Herbst | sammelt | das Eichhörnchen | viele Nüsse.", bereich: "Sprache untersuchen", gruppe: "Satzglieder", q: "gsg", s: "85, 88" },
   "satz-fragen": { titel: "Nach Satzgliedern fragen", text: "Subjekt: Wer oder was? Prädikat: Was tut jemand? Was geschieht? Dativobjekt: Wem? Akkusativobjekt: Wen oder was? Ort: Wo? Zeit: Wann?",
@@ -87,6 +111,9 @@ const ZUORD = {
   zeitformen: d => d.modus === "saetze" ? ({ praeteritum: "verb-praeteritum", perfekt: "verb-perfekt", futur: "verb-futur" })[d.nach] || "verb-zeitformen" : "verb-zeitformen",
   satzglieder: d => d.modus === "bestimmen" ? "satz-fragen" : "satz-umstellen",
   wortarten: () => "wortarten",
+  satzzeichen: d => d.modus === "komma" ? null : "satzarten",
+  wortbausteine: () => "wortbausteine",
+  rechtschreibung: d => d.modus === "wortfamilie" ? "wortfamilie" : null,
 };
 const regelAus = id => !R[id] || AB.quelleAus?.(R[id].q);
 AB.regelFuer = (typ, d) => { const id = ZUORD[typ]?.(d || {}); return id && !regelAus(id) ? id : null; };
