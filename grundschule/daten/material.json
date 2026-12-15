@@ -1915,5 +1915,87 @@
   "pkdzzregeln:1": {
     "titel": "Spielregeln „Ziffernkarten ziehen“",
     "bild": "bilder/material/pkdzzregeln-1.webp"
+  },
+  "pkemhdiv1:1": {
+    "titel": "Vergleich von schrittweiser und schriftlicher Division",
+    "bild": "bilder/material/pkemhdiv1-1-1.webp",
+    "bilder": [
+      "bilder/material/pkemhdiv1-1-1.webp",
+      "bilder/material/pkemhdiv1-1-2.webp",
+      "bilder/material/pkemhdiv1-1-3.webp",
+      "bilder/material/pkemhdiv1-1-4.webp"
+    ]
+  },
+  "pkemhdiv2:1": {
+    "titel": "Aufgabenpool „Schriftlich dividieren“",
+    "bild": "bilder/material/pkemhdiv2-1.webp"
+  },
+  "pkemhdiv3:1": {
+    "titel": "Achte auf die Nullen",
+    "bild": "bilder/material/pkemhdiv3-1.webp"
+  },
+  "pkemhdiv4:1": {
+    "titel": "Finde den Fehler (mit Lösungsblatt)",
+    "bild": "bilder/material/pkemhdiv4-1-1.webp",
+    "bilder": [
+      "bilder/material/pkemhdiv4-1-1.webp",
+      "bilder/material/pkemhdiv4-1-2.webp",
+      "bilder/material/pkemhdiv4-1-3.webp"
+    ]
+  },
+  "pkemhue1:1": {
+    "titel": "Überschlagsrechnen: Aufgabenkarten mit Aussagen",
+    "bild": "bilder/material/pkemhue1-1-1.webp",
+    "bilder": [
+      "bilder/material/pkemhue1-1-1.webp",
+      "bilder/material/pkemhue1-1-2.webp",
+      "bilder/material/pkemhue1-1-3.webp",
+      "bilder/material/pkemhue1-1-4.webp",
+      "bilder/material/pkemhue1-1-5.webp"
+    ]
+  },
+  "pkemhue3:1": {
+    "titel": "Sachaufgaben mit indirekten und direkten Überschlagsfragen",
+    "bild": "bilder/material/pkemhue3-1-1.webp",
+    "bilder": [
+      "bilder/material/pkemhue3-1-1.webp",
+      "bilder/material/pkemhue3-1-2.webp"
+    ]
+  },
+  "pkepkeinh:1": {
+    "titel": "Welche Maßeinheit?",
+    "bild": "bilder/material/pkepkeinh-1.webp"
+  },
+  "pkepkmogm:1": {
+    "titel": "Was würdest du kaufen? Begründe!",
+    "bild": "bilder/material/pkepkmogm-1-1.webp",
+    "bilder": [
+      "bilder/material/pkepkmogm-1-1.webp",
+      "bilder/material/pkepkmogm-1-2.webp"
+    ]
+  },
+  "pkepkzuhr:1": {
+    "titel": "Zeichenuhr",
+    "bild": "bilder/material/pkepkzuhr-1.webp"
+  },
+  "pkemibrsp:1": {
+    "titel": "Sprachspeicher „Der Bruch“",
+    "bild": "bilder/material/pkemibrsp-1.webp"
+  },
+  "pkedformkv:1": {
+    "titel": "Muster programmieren: Programmierblöcke (KV01)",
+    "bild": "bilder/material/pkedformkv-1-1.webp",
+    "bilder": [
+      "bilder/material/pkedformkv-1-1.webp",
+      "bilder/material/pkedformkv-1-2.webp"
+    ]
+  },
+  "pkemhzf:1": {
+    "titel": "Zahlenfolgen zum Fortsetzen; fehlerhafte Zahlenfolgen",
+    "bild": "bilder/material/pkemhzf-1-1.webp",
+    "bilder": [
+      "bilder/material/pkemhzf-1-1.webp",
+      "bilder/material/pkemhzf-1-2.webp"
+    ]
   }
 }

@@ -145,7 +145,7 @@ function fachUnterleiste(fach, bereich) {
 /* ---------- Karten ---------- */
 const BUCH_SVG = `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>`;
 const LINK_SVG = `<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>`;
-const CHIP_GRUPPEN = { pikas: "PIKAS" };
+const CHIP_GRUPPEN = { pikas: "PIKAS", dzlm: "DZLM" };
 function buchChip(r, b, kurz) {
   return `<a class="im-buch" href="#" data-buch="${r.id}|${r.ref}" data-tip="${esc(b.titel)}">${b.web ? LINK_SVG : BUCH_SVG}${esc(kurz)}${b.web ? "" : (r.mat ? " " : " S. ") + esc(r.text)}</a>`;
 }
@@ -849,7 +849,7 @@ function literaturHtml() {
     ? `<div class="lit"><div><b>${esc(b.titel)}</b><small>${b.autoren ? esc(b.autoren) + " · " : ""}${esc(b.verlag)}${b.jahr ? " " + esc(b.jahr) : ""}</small>${b.lizenz ? `<small class="lit-lizenz">${esc(b.lizenz)}</small>` : ""}</div><a class="knopf" href="${esc(b.pdf)}" target="_blank" rel="noopener">Öffnen</a></div>`
     : `<div class="lit"><div><b>${esc(b.titel)}</b><small>${b.autoren ? esc(b.autoren) + " · " : ""}${esc(b.verlag)} ${esc(b.jahr)}${b.isbn ? " · ISBN " + esc(b.isbn) : ""}</small></div>
     <button class="knopf" data-litpdf="${b.id}">Buch hinterlegen</button></div>`;
-  const REIHEN_LIT = { bmleh: "Broschüren des Bundeslandwirtschaftsministeriums", bzfe: "Bundeszentrum für Ernährung (BZfE)", pikas: "PIKAS (DZLM) – Handreichungen, Sachinfos und Unterrichtsseiten" };
+  const REIHEN_LIT = { bmleh: "Broschüren des Bundeslandwirtschaftsministeriums", bzfe: "Bundeszentrum für Ernährung (BZfE)", pikas: "PIKAS (DZLM) – Handreichungen, Sachinfos und Unterrichtsseiten", dzlm: "DZLM – Mahiko und primakom" };
   return `<h3 id="literatur">Literatur</h3>` + l.filter(b => !REIHEN_LIT[b.reihe]).map(zeile).join("")
     + Object.entries(REIHEN_LIT).map(([r, n]) => { const g = l.filter(b => b.reihe === r); return g.length ? `<h4 class="lit-reihe">${n}</h4>` + g.map(zeile).join("") : ""; }).join("");
 }
