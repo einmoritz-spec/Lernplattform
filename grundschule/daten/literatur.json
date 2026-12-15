@@ -11,7 +11,16 @@
     "seiten": 200,
     "versatz": -1,
     "drive": "",
-    "pdf": "literatur/schulgarten/lkb.pdf"
+    "pdf": "literatur/schulgarten/lkb.pdf",
+    "apa": {
+      "autoren": [
+        "Lehnert, H.-J.",
+        "Köhler, K.",
+        "Benkowitz, D."
+      ],
+      "hrsg": true,
+      "verlag": "Ulmer"
+    }
   },
   {
     "id": "lkbm",
@@ -95,6 +104,15 @@
       "4.3": 64,
       "4.4": 65,
       "4.5": 66
+    },
+    "apa": {
+      "autoren": [
+        "Lehnert, H.-J.",
+        "Köhler, K.",
+        "Benkowitz, D."
+      ],
+      "hrsg": true,
+      "verlag": "Ulmer"
     }
   },
   {
@@ -110,7 +128,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Waldfibel.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Waldfibel.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "wfe",
@@ -125,7 +147,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Waldfibel-LeichteSprache.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Ernährung und Landwirtschaft",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Waldfibel-LeichteSprache.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "wb",
@@ -140,7 +166,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/UnsereWaldbaeume.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Ernährung und Landwirtschaft",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/UnsereWaldbaeume.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "wbp",
@@ -155,7 +185,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/UnsereWaldbaeumePoster.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Ernährung und Landwirtschaft",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/UnsereWaldbaeumePoster.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "tiw",
@@ -170,7 +204,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Ein-Tag-im-Wald.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Ernährung und Landwirtschaft",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Ein-Tag-im-Wald.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "wkk",
@@ -185,7 +223,12 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/WaldKlammerkarten.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Ernährung und Landwirtschaft",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/WaldKlammerkarten.pdf?__blob=publicationFile",
+      "ohneJahr": true
+    }
   },
   {
     "id": "wdo",
@@ -200,7 +243,12 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/WaldDominospiel.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Ernährung und Landwirtschaft",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/WaldDominospiel.pdf?__blob=publicationFile",
+      "ohneJahr": true
+    }
   },
   {
     "id": "whb",
@@ -215,7 +263,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/WaldHerbarium.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Ernährung und Landwirtschaft",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/WaldHerbarium.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "gwf",
@@ -230,7 +282,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Gewaesserfibel.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Gewaesserfibel.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "tpw",
@@ -253,7 +309,13 @@
       "325": 325,
       "326": 326
     },
-    "pdf": "literatur/sachunterricht/tpw.pdf"
+    "pdf": "literatur/sachunterricht/tpw.pdf",
+    "apa": {
+      "autoren": [
+        "Gretler, T."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
   },
   {
     "id": "gaf",
@@ -268,7 +330,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Gartenfibel.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Gartenfibel.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "bfp",
@@ -283,7 +349,10 @@
     "versatz": 0,
     "drive": "",
     "pdf": "literatur/bmleh/bfp.pdf",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat"
+    }
   },
   {
     "id": "laf",
@@ -298,7 +367,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Landfibel.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Landfibel.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "lef",
@@ -313,7 +386,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Leckerfibel.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Leckerfibel.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "htf",
@@ -328,7 +405,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Haustierfibel.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Haustierfibel.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "hta",
@@ -343,7 +424,12 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Arbeitsheft-Haustiere.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Ernährung und Landwirtschaft",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/Arbeitsheft-Haustiere.pdf?__blob=publicationFile",
+      "ohneJahr": true
+    }
   },
   {
     "id": "htp",
@@ -358,7 +444,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "literatur/bmleh/htp.pdf",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Ernährung und Landwirtschaft",
+      "ohneJahr": true
+    }
   },
   {
     "id": "zgt",
@@ -373,7 +463,11 @@
     "versatz": 2,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/zgfdT_Lehrkraefte_3-6.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/zgfdT_Lehrkraefte_3-6.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "zgtab",
@@ -388,7 +482,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/zgfdT_Arbeitsblattheft_3-6.pdf?__blob=publicationFile",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+      "url": "https://www.bmleh.de/SharedDocs/Downloads/DE/Broschueren/zgfdT_Arbeitsblattheft_3-6.pdf?__blob=publicationFile"
+    }
   },
   {
     "id": "zgtas",
@@ -403,7 +501,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "literatur/bmleh/zgtas.pdf",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Ernährung und Landwirtschaft",
+      "ohneJahr": true
+    }
   },
   {
     "id": "zgtbb",
@@ -418,7 +520,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "literatur/bmleh/zgtbb.pdf",
-    "reihe": "bmleh"
+    "reihe": "bmleh",
+    "apa": {
+      "org": "Bundesministerium für Ernährung und Landwirtschaft",
+      "ohneJahr": true
+    }
   },
   {
     "id": "cdl",
@@ -434,7 +540,13 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/cdl.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Dr. Ingrid Brüggemann · Illustration: Dorothea Tust · Grafik: Arnout van Son"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Dr. Ingrid Brüggemann · Illustration: Dorothea Tust · Grafik: Arnout van Son",
+    "apa": {
+      "autoren": [
+        "Brüggemann, I."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "mot",
@@ -450,7 +562,14 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/mot.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo, Dr. Ingrid Brüggemann · Illustration: Dorothea Tust"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo, Dr. Ingrid Brüggemann · Illustration: Dorothea Tust",
+    "apa": {
+      "autoren": [
+        "Bilo, A.",
+        "Brüggemann, I."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "oss",
@@ -466,7 +585,14 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/oss.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo, Dr. Ingrid Brüggemann · Illustration: Dorothea Tust"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo, Dr. Ingrid Brüggemann · Illustration: Dorothea Tust",
+    "apa": {
+      "autoren": [
+        "Bilo, A.",
+        "Brüggemann, I."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "ods",
@@ -482,7 +608,13 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/ods.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Dr. Ingrid Brüggemann · Illustration: Dorothea Tust"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Dr. Ingrid Brüggemann · Illustration: Dorothea Tust",
+    "apa": {
+      "autoren": [
+        "Brüggemann, I."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "akl",
@@ -498,7 +630,13 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/akl.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Dr. Ingrid Brüggemann · Illustration: Dorothea Tust · Grafik: Arnout van Son"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Dr. Ingrid Brüggemann · Illustration: Dorothea Tust · Grafik: Arnout van Son",
+    "apa": {
+      "autoren": [
+        "Brüggemann, I."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "ptg",
@@ -514,7 +652,13 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/ptg.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo · Illustration und Grafik: Arnout van Son"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo · Illustration und Grafik: Arnout van Son",
+    "apa": {
+      "autoren": [
+        "Bilo, A."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "mle",
@@ -530,7 +674,13 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/mle.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo · Illustration: Dorothea Tust, Arnout van Son"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo · Illustration: Dorothea Tust, Arnout van Son",
+    "apa": {
+      "autoren": [
+        "Bilo, A."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "mwt",
@@ -546,7 +696,13 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/mwt.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo · Illustration und Grafik: Arnout van Son"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo · Illustration und Grafik: Arnout van Son",
+    "apa": {
+      "autoren": [
+        "Bilo, A."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "mog",
@@ -562,7 +718,14 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/mog.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo, Melanie Braukmann · Illustration: Dorothea Tust · Grafik: Arnout van Son"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo, Melanie Braukmann · Illustration: Dorothea Tust · Grafik: Arnout van Son",
+    "apa": {
+      "autoren": [
+        "Bilo, A.",
+        "Braukmann, M."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "mgt",
@@ -578,7 +741,14 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/mgt.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo, Melanie Braukmann · Illustration: Dorothea Tust · Grafik: Arnout van Son"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo, Melanie Braukmann · Illustration: Dorothea Tust · Grafik: Arnout van Son",
+    "apa": {
+      "autoren": [
+        "Bilo, A.",
+        "Braukmann, M."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "mhf",
@@ -594,7 +764,14 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/mhf.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo, Melanie Braukmann · Grafik: Arnout van Son"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo, Melanie Braukmann · Grafik: Arnout van Son",
+    "apa": {
+      "autoren": [
+        "Bilo, A.",
+        "Braukmann, M."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "mlr",
@@ -610,7 +787,13 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/mlr.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo · Illustration: Dorothea Tust, Arnout van Son"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Annika Bilo · Illustration: Dorothea Tust, Arnout van Son",
+    "apa": {
+      "autoren": [
+        "Bilo, A."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "mes",
@@ -626,7 +809,13 @@
     "drive": "",
     "reihe": "bzfe",
     "pdf": "literatur/bzfe/mes.pdf",
-    "lizenz": "CC BY-NC-SA 4.0 · Text: Dr. Ingrid Brüggemann · Grafik: Arnout van Son"
+    "lizenz": "CC BY-NC-SA 4.0 · Text: Dr. Ingrid Brüggemann · Grafik: Arnout van Son",
+    "apa": {
+      "autoren": [
+        "Brüggemann, I."
+      ],
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "fdk",
@@ -641,7 +830,11 @@
     "versatz": 0,
     "drive": "",
     "reihe": "bzfe",
-    "pdf": "literatur/bzfe/fdk.pdf"
+    "pdf": "literatur/bzfe/fdk.pdf",
+    "apa": {
+      "org": "Bundeszentrum für Ernährung",
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "efa",
@@ -655,7 +848,12 @@
     "seiten": 2,
     "versatz": 0,
     "drive": "",
-    "reihe": "bzfe"
+    "reihe": "bzfe",
+    "apa": {
+      "org": "Bundeszentrum für Ernährung",
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung",
+      "ohneJahr": true
+    }
   },
   {
     "id": "mfj",
@@ -670,7 +868,11 @@
     "versatz": 0,
     "drive": "",
     "reihe": "bzfe",
-    "pdf": "literatur/bzfe/mfj.pdf"
+    "pdf": "literatur/bzfe/mfj.pdf",
+    "apa": {
+      "org": "Bundeszentrum für Ernährung",
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "sas",
@@ -684,7 +886,11 @@
     "seiten": 32,
     "versatz": 0,
     "drive": "",
-    "reihe": "bzfe"
+    "reihe": "bzfe",
+    "apa": {
+      "org": "Bundeszentrum für Ernährung",
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung"
+    }
   },
   {
     "id": "epp",
@@ -699,7 +905,12 @@
     "versatz": 0,
     "drive": "",
     "reihe": "bzfe",
-    "pdf": "literatur/bzfe/epp.pdf"
+    "pdf": "literatur/bzfe/epp.pdf",
+    "apa": {
+      "org": "Bundeszentrum für Ernährung",
+      "verlag": "Bundesanstalt für Landwirtschaft und Ernährung",
+      "ohneJahr": true
+    }
   },
   {
     "id": "gsg",
@@ -713,7 +924,14 @@
     "seiten": 148,
     "versatz": 3,
     "drive": "",
-    "pdf": "literatur/duden/gsg.pdf"
+    "pdf": "literatur/duden/gsg.pdf",
+    "apa": {
+      "autoren": [
+        "Holzwarth-Raether, U.",
+        "Müller-Wolfangel, U."
+      ],
+      "verlag": "Dudenverlag"
+    }
   },
   {
     "id": "ssf",
@@ -727,7 +945,15 @@
     "seiten": 80,
     "versatz": 2,
     "drive": "",
-    "pdf": "literatur/duden/ssf.pdf"
+    "pdf": "literatur/duden/ssf.pdf",
+    "apa": {
+      "autoren": [
+        "Holzwarth-Raether, U.",
+        "Neidthardt, A."
+      ],
+      "auflage": "3., aktualisierte Aufl.",
+      "verlag": "Dudenverlag"
+    }
   },
   {
     "id": "gwb",
@@ -741,7 +967,16 @@
     "seiten": 256,
     "versatz": 2,
     "drive": "",
-    "pdf": "literatur/duden/gwb.pdf"
+    "pdf": "literatur/duden/gwb.pdf",
+    "apa": {
+      "autoren": [
+        "Holzwarth-Raether, U.",
+        "Neidthardt, A.",
+        "Schneider-Zuschlag, B."
+      ],
+      "auflage": "6., überarbeitete Aufl.",
+      "verlag": "Dudenverlag"
+    }
   },
   {
     "id": "mmg",
@@ -755,7 +990,15 @@
     "seiten": 112,
     "versatz": 2,
     "drive": "",
-    "pdf": "literatur/duden/mmg.pdf"
+    "pdf": "literatur/duden/mmg.pdf",
+    "apa": {
+      "autoren": [
+        "Clausen, M."
+      ],
+      "titel": "Mach mit! Eltern-Kind-Lerntraining – Grammatik 3./4. Klasse",
+      "mithrsg": "D. Raab",
+      "verlag": "Dudenverlag"
+    }
   },
   {
     "id": "lfr",
@@ -769,7 +1012,12 @@
     "seiten": 204,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://www.lfv-bayern.de/media/filer_public/04/70/04704151-06e7-42fe-8dca-6983a2219c21/alles-ueber-feuer-und-rauch-edition-bayern-2026-04-7.pdf"
+    "pdf": "https://www.lfv-bayern.de/media/filer_public/04/70/04704151-06e7-42fe-8dca-6983a2219c21/alles-ueber-feuer-und-rauch-edition-bayern-2026-04-7.pdf",
+    "apa": {
+      "org": "Landesfeuerwehrverband Bayern",
+      "zusatz": "Ausgabe 04/26",
+      "url": "https://www.lfv-bayern.de/media/filer_public/04/70/04704151-06e7-42fe-8dca-6983a2219c21/alles-ueber-feuer-und-rauch-edition-bayern-2026-04-7.pdf"
+    }
   },
   {
     "id": "hgr",
@@ -783,7 +1031,18 @@
     "seiten": 68,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://www.ew.uni-hamburg.de/ueber-die-fakultaet/personen/huettis-graff/files//hinweise-und-materialien-fuer-einen-systematischen-rechtschreibunterricht-in-der-primarstufe-in-nrw-handreichung.pdf"
+    "pdf": "https://www.ew.uni-hamburg.de/ueber-die-fakultaet/personen/huettis-graff/files//hinweise-und-materialien-fuer-einen-systematischen-rechtschreibunterricht-in-der-primarstufe-in-nrw-handreichung.pdf",
+    "apa": {
+      "autoren": [
+        "Baark, C.",
+        "Hüttis-Graff, P.",
+        "Lüdtke, U.",
+        "Stitzinger, U.",
+        "Teichmann, T."
+      ],
+      "verlag": "Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen",
+      "url": "https://www.ew.uni-hamburg.de/ueber-die-fakultaet/personen/huettis-graff/files//hinweise-und-materialien-fuer-einen-systematischen-rechtschreibunterricht-in-der-primarstufe-in-nrw-handreichung.pdf"
+    }
   },
   {
     "id": "bgbm",
@@ -797,7 +1056,17 @@
     "seiten": 7,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://www.bgbm.org/sites/default/files/00_paedagogischehandreichung_fruehblueher.pdf"
+    "pdf": "https://www.bgbm.org/sites/default/files/00_paedagogischehandreichung_fruehblueher.pdf",
+    "apa": {
+      "autoren": [
+        "Dolmatzi, N. O.",
+        "Merz, J.",
+        "Anders, E.",
+        "Hohlstein, G."
+      ],
+      "verlag": "Botanischer Garten und Botanisches Museum Berlin",
+      "url": "https://www.bgbm.org/sites/default/files/00_paedagogischehandreichung_fruehblueher.pdf"
+    }
   },
   {
     "id": "hdw",
@@ -811,7 +1080,12 @@
     "seiten": 21,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://hausdeswaldes.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MLU/Landeszentrum_Wald/HdW-Medien/UEberwintern_Text_Bild.pdf"
+    "pdf": "https://hausdeswaldes.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MLU/Landeszentrum_Wald/HdW-Medien/UEberwintern_Text_Bild.pdf",
+    "apa": {
+      "org": "Landeszentrum Wald Sachsen-Anhalt",
+      "ohneJahr": true,
+      "url": "https://hausdeswaldes.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MLU/Landeszentrum_Wald/HdW-Medien/UEberwintern_Text_Bild.pdf"
+    }
   },
   {
     "id": "lsb",
@@ -826,7 +1100,11 @@
     "versatz": 0,
     "drive": "",
     "pdf": "https://bildung.rlp.de/fileadmin/user_upload/grundschule.bildung.rlp.de/Aktuelle_Nachrichten/Leseband_Grundschule_20240626.pdf",
-    "lizenz": "CC BY 4.0 · Pädagogisches Landesinstitut Rheinland-Pfalz · Illustrationen: Pia Eisenbarth"
+    "lizenz": "CC BY 4.0 · Pädagogisches Landesinstitut Rheinland-Pfalz · Illustrationen: Pia Eisenbarth",
+    "apa": {
+      "org": "Pädagogisches Landesinstitut Rheinland-Pfalz",
+      "url": "https://bildung.rlp.de/fileadmin/user_upload/grundschule.bildung.rlp.de/Aktuelle_Nachrichten/Leseband_Grundschule_20240626.pdf"
+    }
   },
   {
     "id": "mkr",
@@ -840,6 +1118,10 @@
     "seiten": 16,
     "versatz": 0,
     "drive": "",
-    "pdf": "https://mbjs.Brandenburg.de/sixcms/media.php/140/kinderrechte_unterrichtsanregungen.pdf"
+    "pdf": "https://mbjs.Brandenburg.de/sixcms/media.php/140/kinderrechte_unterrichtsanregungen.pdf",
+    "apa": {
+      "org": "Ministerium für Bildung, Jugend und Sport des Landes Brandenburg",
+      "url": "https://mbjs.Brandenburg.de/sixcms/media.php/140/kinderrechte_unterrichtsanregungen.pdf"
+    }
   }
 ]

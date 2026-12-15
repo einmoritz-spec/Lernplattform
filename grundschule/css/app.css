@@ -957,3 +957,12 @@ h4 .quelle+.quelle{margin-left:5px}
 .fb-box .fb-s{color:var(--grau);font-size:11px;text-decoration:none;opacity:.7;white-space:nowrap}
 .fb-box .fb-leer{color:var(--grau)}
 @media (max-width:700px){.fb-box td:last-child{display:none}.fb-box td{font-size:13px}}
+/* Quellen (APA) unten auf der Themenseite */
+.quellen-fuss{display:flex;justify-content:flex-end;border-top:1px solid var(--linie);padding-top:10px;margin-top:-20px}
+.quellen-fuss .knopf svg,.quellen-box .knopf svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.quellen-box{width:min(820px,100%)}
+.apa-liste{overflow:auto;padding:18px 26px 22px;font-family:Serif4,"Times New Roman",serif;font-size:15.5px;line-height:1.55;user-select:text;outline:0}
+.apa-liste p{margin:0 0 9px;padding-left:2.2em;text-indent:-2.2em;overflow-wrap:anywhere}
+.apa-liste .apa-url{color:var(--grau)}
+.apa-nw{white-space:nowrap}
+#quKopie.an{color:var(--akzent)}

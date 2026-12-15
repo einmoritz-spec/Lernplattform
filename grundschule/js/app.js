@@ -54,6 +54,8 @@ const ICON = {
   hoch: '<svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>',
   muell: '<svg viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>',
   auge: '<svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+  buch: '<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>',
+  kopie: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
 };
 
 /* ---------- Umbenannte Themen: alte Links, Merkliste, Zuletzt und Notizen zeigen auf die neue ID ---------- */
@@ -290,6 +292,7 @@ async function zeigeThema(fach, id) {
       <div class="inhalt">${teile.map((s, i) => `
         <section class="abschnitt ${s.key === "kinder" ? "kinder" : ""}" id="a-${s.key}${s.land ? "-" + s.land : ""}" data-key="${s.key}">
           <h2>${ABSCHNITT_NAME[s.key]}${s.land ? `<span class="land">${LAENDER[s.land][1]}</span>` : ""}</h2>${s.html}</section>`).join("")}
+        <div class="quellen-fuss"><button class="knopf leise" id="quellenKnopf">${ICON.buch}Quellen</button></div>
       </div>
     </div>`;
   baueLeiste(teile.map(s => ({ id: "a-" + s.key + (s.land ? "-" + s.land : ""), name: ABSCHNITT_NAME[s.key] + (s.land ? " " + LAENDER[s.land][1] : "") })));
@@ -300,6 +303,9 @@ async function zeigeThema(fach, id) {
   }
   aufgabenBinden(t, key);
   vorschlaegeZeigen(t, key);
+  const quellen = () => themaQuellen(t, id, abschnitte, aufgaben, [...lpRefs, ...kmkRefs, ...prRefs]);
+  if (!quellen().length) $("#quellenKnopf").parentNode.remove();
+  else $("#quellenKnopf").onclick = () => quellenAuf(t.titel, quellen());
   $("#merkKnopf").onclick = e => {
     const i = Z.merk.indexOf(key);
     i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1);
@@ -781,6 +787,43 @@ function matDrucken(seiten, titel) {
   };
   document.body.appendChild(f);
 }
+/* Quellen eines Themas als APA-Literaturverzeichnis (js/apa.js): Fachliteratur, Zeitschriftenbeiträge, Lehrpläne */
+function themaQuellen(t, id, abschnitte, aufgaben, lpRefs) {
+  const texte = JSON.stringify([abschnitte.filter(a => a.key !== "medien"), aufgaben]);
+  const buecher = new Set((t.buch || []).map(r => r.id));
+  for (const m of texte.matchAll(/data-buch=\\"([^|\\"]+)/g)) buecher.add(m[1]);
+  for (const m of texte.matchAll(/data-(?:art|werk)=\\"([a-z]+)[-\\"]/g)) buecher.add(m[1]);
+  const e = [];
+  for (const b of buecher) { const w = buchFinde(b); if (w) e.push(APA.buch(w)); }
+  for (const a of Z.zsThema[id] || []) e.push(APA.artikel(a, a.heft));
+  const plaene = new Set();
+  for (const r of lpRefs) if (!plaene.has(r.plan)) { plaene.add(r.plan); if (r.plan.apa_hrsg) e.push(APA.lehrplan(r.plan)); }
+  return APA.verzeichnis(e);
+}
+function quellenAuf(titel, liste) {
+  $("#matPop")?.remove();
+  const el = document.createElement("div"); el.className = "mat-pop"; el.id = "matPop";
+  const zeilen = liste.map(q => `<p>${q.html}</p>`).join("");
+  el.innerHTML = `<div class="mat-box quellen-box"><div class="mat-kopf"><b>Quellen · ${esc(titel)}</b>
+    <button class="knopf" id="quKopie">${ICON.kopie}<span>Kopieren</span></button><button class="mat-zu" aria-label="Schließen">×</button></div>
+    <div class="apa-liste" tabindex="0">${zeilen}</div></div>`;
+  document.body.appendChild(el);
+  const zu = () => { el.remove(); document.removeEventListener("keydown", esc_, true); };
+  const esc_ = e => { if (e.key === "Escape") { e.stopPropagation(); zu(); } };
+  document.addEventListener("keydown", esc_, true);
+  el.onclick = e => { if (e.target === el || e.target.closest(".mat-zu")) zu(); };
+  // Kopieren: mit Kursivschrift und hängendem Einzug (Word, Docs) und als reiner Text
+  $("#quKopie", el).onclick = async () => {
+    const html = `<div>${liste.map(q => `<p style="margin:0 0 6pt 1.27cm;text-indent:-1.27cm">${q.html.replace(/<span class="apa-[a-z]+">(.*?)<\/span>/g, "$1")}</p>`).join("")}</div>`;
+    const text = liste.map(q => q.text).join("\n");
+    let ok = false;
+    try { await navigator.clipboard.write([new ClipboardItem({ "text/html": new Blob([html], { type: "text/html" }), "text/plain": new Blob([text], { type: "text/plain" }) })]); ok = true; } catch {}
+    if (!ok) try { await navigator.clipboard.writeText(text); ok = true; } catch {}
+    if (!ok) { const r = document.createRange(); r.selectNodeContents($(".apa-liste", el)); const s = getSelection(); s.removeAllRanges(); s.addRange(r); ok = document.execCommand("copy"); }
+    const k = $("#quKopie span", el); k.textContent = ok ? "Kopiert" : "Markiert – Strg+C"; $("#quKopie", el).classList.toggle("an", ok);
+    setTimeout(() => { k.textContent = "Kopieren"; $("#quKopie", el)?.classList.remove("an"); }, 1800);
+  };
+}
 function literaturHtml() {
   const l = (Z.lit || []);
   if (!l.length) return "";
@@ -1120,7 +1163,7 @@ async function zsZeige(heftId, seite) {
       <a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a></div>
     <h2>${esc(a.titel)}</h2>
     ${v?.untertitel ? `<p class="zs-d-unter">${esc(v.untertitel)}</p>` : ""}
-    <div class="zs-d-meta"><span class="zs-art">${esc(a.art)}</span>${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}${v?.autor ? `<span class="zs-d-autor">${esc(v.autor)}</span>` : ""}</div>`;
+    <div class="zs-d-meta"><span class="zs-art">${esc(a.art)}</span>${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}${(v?.autor || (a.autor !== "-" && a.autor)) ? `<span class="zs-d-autor">${esc(v?.autor || a.autor)}</span>` : ""}</div>`;
   const themen = a.themen.filter(t => t !== thema).length ? `<div class="zs-d-themen">${zsThemenChips(a, thema)}</div>` : "";
   const box = $("#zsInhalt");
   box.classList.toggle("voll", !!v);

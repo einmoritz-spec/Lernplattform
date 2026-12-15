@@ -4,6 +4,11 @@ fach: sachunterricht
 stand: Fachlehrplan Grundschule Sachunterricht, Stand 01.08.2026
 url: https://www.bildung-lsa.de/files/7c5f6ff122fa27b7eb9822ab54ee6396/FLP_GS_Sachunt_LT_01082026.pdf
 lizenz: LISA Sachsen-Anhalt, CC BY-SA 4.0
+apa_hrsg: Ministerium für Bildung des Landes Sachsen-Anhalt
+apa_jahr: 2026
+apa_titel: Fachlehrplan Grundschule – Sachunterricht
+apa_zusatz: Stand: 01.08.2026
+apa_url: https://www.bildung-lsa.de/files/7c5f6ff122fa27b7eb9822ab54ee6396/FLP_GS_Sachunt_LT_01082026.pdf
 
 ## Grundlagen
 ### Auftrag des Faches

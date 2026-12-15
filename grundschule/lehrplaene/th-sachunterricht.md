@@ -3,6 +3,10 @@ land: th
 fach: sachunterricht
 stand: Thüringer Lehrplan für die Grundschule und für die Förderschule mit dem Bildungsgang Grundschule, Heimat- und Sachkunde 2015
 url: https://www.schulportal-thueringen.de/lehrplaene
+apa_hrsg: Thüringer Ministerium für Bildung, Jugend und Sport
+apa_jahr: 2015
+apa_titel: Lehrplan für die Grundschule und für die Förderschule mit dem Bildungsgang Grundschule – Heimat- und Sachkunde
+apa_url: https://www.schulportal-thueringen.de/lehrplaene
 
 ## Grundlagen
 ### Kompetenzentwicklung im Fach

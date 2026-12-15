@@ -5,6 +5,11 @@ stand: Thüringer Lehrplan für die Grundschule und für die Förderschule mit d
 url: https://www.schulportal-thueringen.de/lehrplaene
 fassung: 2010
 variante: 2010
+apa_hrsg: Thüringer Ministerium für Bildung, Wissenschaft und Kultur
+apa_jahr: 2010
+apa_titel: Lehrplan für die Grundschule und für die Förderschule mit dem Bildungsgang Grundschule – Deutsch
+apa_zusatz: geändert 2012
+apa_url: https://www.schulportal-thueringen.de/lehrplaene
 
 ## Grundlagen
 ### Kompetenzentwicklung im Fach

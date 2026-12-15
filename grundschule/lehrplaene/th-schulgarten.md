@@ -4,6 +4,11 @@ fach: schulgarten
 stand: Thüringer Lehrplan für die Grundschule Schulgarten 2026 (Erprobungsfassung, Stand 28.09.2026)
 url: https://www.schulportal-thueringen.de/lehrplaene
 fassung: 2026
+apa_hrsg: Thüringer Ministerium für Bildung, Wissenschaft und Kultur
+apa_jahr: 2026
+apa_titel: Lehrplan für die Grundschule – Schulgarten
+apa_zusatz: Erprobungsfassung, Stand: 28.09.2026
+apa_url: https://www.schulportal-thueringen.de/lehrplaene
 
 ## Grundlagen
 ### Kompetenzentwicklung im Fach

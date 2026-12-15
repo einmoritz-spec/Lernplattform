@@ -4,6 +4,11 @@ fach: werken
 stand: Thüringer Lehrplan für die Grundschule Werken 2026 (Erprobungsfassung, Stand 13.08.2026)
 url: https://www.schulportal-thueringen.de/lehrplaene
 fassung: 2026
+apa_hrsg: Thüringer Ministerium für Bildung, Wissenschaft und Kultur
+apa_jahr: 2026
+apa_titel: Lehrplan für die Grundschule – Werken
+apa_zusatz: Erprobungsfassung, Stand: 13.08.2026
+apa_url: https://www.schulportal-thueringen.de/lehrplaene
 
 ## Grundlagen
 ### Kompetenzentwicklung im Fach
