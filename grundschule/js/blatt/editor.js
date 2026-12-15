@@ -1037,7 +1037,7 @@ function bausteineIn(h) {
   const treffer = d => (bbF === "alle" ? stat(d) !== "weg" : stat(d) === bbF) && (!q || (d.name + " " + (d.such || "")).toLowerCase().includes(q));
   const karte = d => { const st = stat(d), bq = AB.typBuchAus?.(d.typ) && AB.QUELLEN.find(x => x.id === AB.quelleVonTyp(d.typ)); return `<div class="ab-bbk ${st}${bq ? " buchaus" : ""}" data-typ="${d.typ}"${bq ? ` data-tip="Buch ausgeblendet: ${esc(bq.kurz)}"` : ""}><span class="ab-bbk-ic"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg></span><b>${esc(d.name)}</b>
       <span class="ab-bbk-wz">${st === "weg" ? `<button data-bb="an" class="ab-bbk-knopf">Wiederherstellen</button>` : `<button data-bb="${st === "an" ? "aus" : "an"}" class="ab-bbk-auge ${st === "an" ? "an" : ""}" data-tip="${st === "an" ? "Ausblenden" : "Einblenden"}">${st === "an" ? IC.auge : IC.augeZu}</button>${st === "aus" ? `<button data-bb="weg" class="ab-bbk-muell" data-tip="Endgültig löschen">${IC.muell}</button>` : ""}`}</span></div>`; };
-  const gruppen = KAT.map(([k, nm]) => [k, nm, alle.filter(d => d.kat === k && treffer(d))]).filter(g => g[2].length);
+  const gruppen = nachReihe(KAT, x => x[0], ordnung().f).map(([k, nm]) => [k, nm, alle.filter(d => d.kat === k && treffer(d))]).filter(g => g[2].length);
   h.innerHTML = `<div class="ab-bb-titel"><h2>Baustein-Verzeichnis</h2>${ansSeg()}</div>
     <div class="ab-alle-leiste"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBbSuche" placeholder="Baustein suchen" value="${esc(bbQ || "")}"></div>
     <div class="ab-seg klein" data-bbf>${[["alle", "Alle"], ["an", `Sichtbar ${n.an}`], ["aus", `Ausgeblendet ${n.aus}`], ["weg", `Gelöscht ${n.weg}`]].map(([v, t]) => `<button data-v="${v}" class="${bbF === v ? "an" : ""}">${t}</button>`).join("")}</div>
@@ -1331,17 +1331,52 @@ function bibDaten() {
     if (bereiche.length) out.push({ key: k, name: n, bereiche });
     if (k === "sache") for (const [fk, f] of tf) if (fk !== SACHE_FACH) out.push({ key: "f:" + fk, name: f.name, bereiche: thBer(fk, f) });
   }
-  out.forEach(f => f.n = f.eigene ? f.eigene.length : f.bereiche.reduce((a, b) => a + berN(b), 0));
+  // einheitliche Einträge mit festem Schlüssel (für die eigene Reihenfolge)
+  for (const f of out) for (const b of f.bereiche) b.items = [...(b.ds ? b.ds.map(d => ({ k: "t:" + d.typ, d })) : b.recs.map(r => ({ k: "p:" + r.preset, r }))), ...(b.extra || []).map(r => ({ k: "r:" + recKey(r), r }))];
+  const geordnet = ordnungAnwenden(out);
+  geordnet.forEach(f => f.n = f.eigene ? f.eigene.length : f.bereiche.reduce((a, b) => a + berN(b), 0));
+  return geordnet;
+}
+const berN = b => b.items.length;
+const mitOk = (html, k) => html.replace(/^(\s*<[a-z]+)/i, `$1 data-ok="${esc(k)}"`);
+const berEls = b => b.items.map(it => mitOk(it.d ? bibEl(it.d) : recKnopf(it.r), it.k)).join("");
+/* ---------- Eigene Reihenfolge: Fächer, Bereiche und Bausteine (Ordnen-Modus in der Bausteinliste) ----------
+   gespeichert als { f: [Fächer], b: { Fach: [Bereiche] }, e: { Bereich: [Einträge] }, z: { Eintrag: Ziel-Bereich } };
+   Neues, das in der Liste noch nicht vorkommt, bleibt an seiner gewohnten Stelle (hinter seinem Vorgänger). */
+const ordnung = () => { const o = lsGet("abOrdnung", null); return o && typeof o === "object" ? { f: o.f || [], b: o.b || {}, e: o.e || {}, z: o.z || {} } : { f: [], b: {}, e: {}, z: {} }; };
+const ordnungFrei = () => { const o = ordnung(); return !o.f.length && !Object.keys(o.b).length && !Object.keys(o.e).length && !Object.keys(o.z).length; };
+let bibHeim = new Map(); // Eintrag → Bereich, in dem er ohne eigene Ordnung steht
+function nachReihe(liste, key, reihe) {
+  if (!reihe?.length) return liste;
+  const pos = new Map(reihe.map((k, i) => [k, i]));
+  const out = liste.filter(x => pos.has(key(x))).sort((a, b) => pos.get(key(a)) - pos.get(key(b)));
+  liste.forEach((x, i) => {
+    if (pos.has(key(x))) return;
+    let j = i - 1; while (j >= 0 && !out.includes(liste[j])) j--;
+    out.splice(j < 0 ? 0 : out.indexOf(liste[j]) + 1, 0, x);
+  });
   return out;
 }
-const berN = b => (b.ds || b.recs).length + (b.extra?.length || 0);
-const berEls = b => (b.ds ? b.ds.map(bibEl).join("") : b.recs.map(r => recKnopf(r)).join("")) + (b.extra || []).map(r => recKnopf(r)).join("");
+function ordnungAnwenden(out) {
+  const O = ordnung(), alleBer = out.flatMap(f => f.bereiche);
+  bibHeim = new Map();
+  for (const b of alleBer) for (const it of b.items) if (!bibHeim.has(it.k)) bibHeim.set(it.k, b.id);
+  // verschobene Bausteine in ihren neuen Bereich (auch in ein anderes Fach)
+  for (const [k, ziel] of Object.entries(O.z)) {
+    const zb = alleBer.find(b => b.id === ziel), qb = alleBer.find(b => b.items.some(it => it.k === k));
+    if (!zb || !qb || zb === qb) continue;
+    const i = qb.items.findIndex(it => it.k === k); zb.items.push(qb.items.splice(i, 1)[0]);
+  }
+  for (const b of alleBer) b.items = nachReihe(b.items, it => it.k, O.e[b.id]);
+  for (const f of out) f.bereiche = nachReihe(f.bereiche.filter(b => b.items.length), b => b.id, O.b[f.key]);
+  return nachReihe(out.filter(f => f.eigene || f.bereiche.length), f => f.key, O.f);
+}
 function fachHtml(f) {
   let inhalt;
   if (f.eigene) inhalt = `<div class="ab-ber-flat">${f.eigene.map(e => `<div class="ab-bib-eigen"><button class="ab-bib-el" data-typ="${e.typ}" data-eigen="${e.id}" data-such="${esc((e.name + " meine eigene").toLowerCase())}">${svgP(B[e.typ]?.ic)}<span>${esc(e.name)}</span></button><button class="ab-bib-weg" data-eigenweg="${e.id}" data-tip="Entfernen">${IC.zu}</button></div>`).join("")}</div>`;
   else inhalt = f.bereiche.map(b => b.name
-    ? `<div class="ab-kat ab-unterkat ab-ber" data-kat="${esc(b.id)}"><button class="ab-kat-kopf">${IC.pfeil}<em>${klName(b.name, b.kl)}</em><span>${berN(b)}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
-    : `<div class="ab-ber-flat">${berEls(b)}</div>`).join("");
+    ? `<div class="ab-kat ab-unterkat ab-ber" data-kat="${esc(b.id)}" data-ber="${esc(b.id)}"><button class="ab-kat-kopf">${IC.pfeil}<em>${klName(b.name, b.kl)}</em><span>${berN(b)}</span></button><div class="ab-kat-inhalt">${berEls(b)}</div></div>`
+    : `<div class="ab-ber-flat" data-ber="${esc(b.id)}">${berEls(b)}</div>`).join("");
   return `<div class="ab-kat ab-fach${f.key === bibFach ? " an" : ""}" data-kat="${esc(f.key)}" data-fach="${esc(f.key)}"><button class="ab-kat-kopf">${IC.pfeil}${esc(f.name)}<span>${f.n}</span></button><div class="ab-kat-inhalt ab-fach-inhalt">${inhalt}</div></div>`;
 }
 function bibElAn(wurzel) {
@@ -1390,7 +1425,8 @@ function baueBib() {
   bib.innerHTML = `<nav class="ab-rail">${daten.map(f => { const r = RAIL[f.key] || [f.name, null, "M5 5h14v14H5z"]; return railKn(f.key, r[0], r[1] || f.name, r[2]); }).join("")}
       <i class="ab-rail-tr"></i>${railKn("fav", RAIL_EXTRA.fav[0], "Favoriten", RAIL_EXTRA.fav[1])}${railKn("zul", RAIL_EXTRA.zul[0], "Zuletzt benutzt", RAIL_EXTRA.zul[1])}
       <button class="ab-rail-browser" data-browser="1" data-tip="Alle Bausteine mit Vorschau">${svgP(RAIL_EXTRA.browser[1])}<span>Browser</span></button></nav>
-    <div class="ab-bib-panel"><div class="ab-bib-kopf"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBibSuche" placeholder="Baustein suchen"></div><button class="ab-zuklapp" data-tip="Einklappen">${IC.links}</button></div>
+    <div class="ab-bib-panel"><div class="ab-bib-kopf"><div class="ab-bib-suche">${IC.suche}<input type="search" id="abBibSuche" placeholder="Baustein suchen"></div><button class="ab-ordnen-kn${bibOrdnen ? " an" : ""}" data-ordnen="1" data-tip="Reihenfolge ändern">${svgP(ORD_IC)}</button><button class="ab-zuklapp" data-tip="Einklappen">${IC.links}</button></div>
+    ${bibOrdnen ? `<div class="ab-ord-leiste"><button class="ab-bbk-knopf" data-ord="zurueck"${ordnungFrei() ? " disabled" : ""}>Zurücksetzen</button><button class="ab-bbk-knopf haupt" data-ord="fertig">Fertig</button></div>` : ""}
     <div class="ab-schnell">${[["ueberschrift", IC.ueberschrift, "Titel"], ["text", IC.text, "Text"], ["bild", IC.bild, "Bild"], ["kasten", IC.kategorie, "Kasten"], ["tabelle", IC.tabelle, "Tabelle"], ["linien", IC.linien, "Linien"], ["linie", IC.trenner, "Trenner"], ["umbruch", IC.umbruch, "Umbruch"]].filter(([t]) => B[t]).map(([t, ic, n]) => `<button class="ab-bib-el ab-schnell-el" data-typ="${t}" data-such="" data-tip="${esc(B[t].name)}">${ic}<span>${n}</span></button>`).join("")}<button class="ab-bib-el ab-schnell-el" data-sympop="1" data-such="" data-tip="Symbol">${symIc("schreiben")}<span>Symbol</span></button></div>
     <div class="ab-bib-liste">${daten.map(fachHtml).join("")}${["fav", "zul"].map(k => `<div class="ab-kat ab-fach ab-fach-extra${k === bibFach ? " an" : ""}" data-kat="${k}" data-fach="${k}"><button class="ab-kat-kopf">${IC.pfeil}${k === "fav" ? "Favoriten" : "Zuletzt benutzt"}</button><div class="ab-kat-inhalt ab-fach-inhalt">${extraInhalt(k)}</div></div>`).join("")}</div></div>`;
   const liste = $(".ab-bib-liste", bib);
@@ -1406,9 +1442,14 @@ function baueBib() {
     $(".ab-schnell", bib).hidden = !!q;
     requestAnimationFrame(() => bibBreiten(liste));
   };
+  bib.classList.toggle("ordnen", bibOrdnen);
+  ordnenAnmelden(bib);
   bib.onclick = e => {
     if (Date.now() - geistKlick < 600) return; // nachlaufender Klick nach dem Einfügen per Finger
-    const r = e.target.closest("[data-rail]"); if (r) { fachWaehlen(r.dataset.rail); return; }
+    if (e.target.closest("[data-ordnen]")) { ordnenModus(!bibOrdnen); return; }
+    const oa = e.target.closest("[data-ord]");
+    if (oa) { if (oa.dataset.ord === "fertig") ordnenModus(false); else if (confirm("Eigene Reihenfolge von Fächern, Bereichen und Bausteinen zurücksetzen?")) { lsSet("abOrdnung", null); baueBib(); meldung("Reihenfolge zurückgesetzt"); } return; }
+    const r = e.target.closest("[data-rail]"); if (r) { if (bibOrdnen && r.dataset.rail === bibFach) return; fachWaehlen(r.dataset.rail); return; }
     if (e.target.closest("[data-browser]")) { bausteinBrowser(); return; }
     const kk = e.target.closest(".ab-kat-kopf");
     if (kk) { if (!kk.parentElement.matches(".ab-fach, .ab-ber")) katKlapp(kk.closest(".ab-kat"), bibOffen); return; }
@@ -1422,6 +1463,131 @@ function baueBib() {
   bibBreitenRO?.disconnect(); let bbT = 0;
   bibBreitenRO = new ResizeObserver(() => { cancelAnimationFrame(bbT); bbT = requestAnimationFrame(() => bibBreiten(liste)); });
   bibBreitenRO.observe(liste); requestAnimationFrame(() => bibBreiten(liste));
+}
+
+/* Ordnen-Modus: Fächer (Leiste), Bereiche (Überschriften) und Bausteine per Ziehen umstellen; Bausteine auch in andere Bereiche/Fächer.
+   Maus: ziehen; Finger: kurz halten, dann ziehen (sonst scrollt die Liste normal). Über einem anderen Fach kurz verweilen → Liste wechselt dorthin. */
+const ORD_IC = "M7 4v16M3.5 7.5L7 4l3.5 3.5M17 20V4M13.5 16.5L17 20l3.5-3.5";
+let bibOrdnen = false, ordKlick = 0, ordZug = null;
+function ordnenModus(an) {
+  bibOrdnen = an;
+  if (an) { const s = $("#abBibSuche"); if (s?.value) { s.value = ""; s.oninput({ target: s }); } }
+  baueBib();
+  if (an && !istSchmal() && bibZu) bibUmschalten(true);
+}
+function ordnungSpeichern() {
+  const O = ordnung();
+  O.f = $$("#abBib .ab-rail [data-rail]").map(b => b.dataset.rail).filter(k => !["fav", "zul"].includes(k));
+  for (const fach of $$("#abBib .ab-bib-liste > .ab-fach:not(.ab-fach-extra)")) {
+    const ber = $$(":scope > .ab-fach-inhalt > [data-ber]", fach); if (!ber.length) continue;
+    O.b[fach.dataset.fach] = ber.map(c => c.dataset.ber);
+    for (const c of ber) {
+      const grid = c.matches(".ab-ber") ? c.querySelector(":scope > .ab-kat-inhalt") : c;
+      const keys = [...grid.children].map(x => x.dataset.ok).filter(Boolean);
+      O.e[c.dataset.ber] = keys;
+      for (const k of keys) { if (bibHeim.get(k) && bibHeim.get(k) !== c.dataset.ber) O.z[k] = c.dataset.ber; else delete O.z[k]; }
+    }
+  }
+  lsSet("abOrdnung", O);
+}
+function ordnenAnmelden(bib) {
+  if (bib.dataset.ordAn) return; bib.dataset.ordAn = "1";
+  bib.addEventListener("pointerdown", ordnenDown, true);
+  // im Ordnen-Modus kein Einfügen, keine Pop-ups, kein Kontextmenü an Bausteinen
+  bib.addEventListener("click", e => { if (!bibOrdnen) return; if (Date.now() - ordKlick < 400 || e.target.closest(".ab-bib-liste [data-ok]")) { e.stopPropagation(); e.preventDefault(); } }, true);
+  bib.addEventListener("contextmenu", e => { if (bibOrdnen && e.target.closest(".ab-bib-liste, .ab-rail")) { e.stopPropagation(); e.preventDefault(); } }, true);
+  document.addEventListener("keydown", e => { if (bibOrdnen && e.key === "Escape" && $("#abBib")) { e.stopImmediatePropagation(); if (ordZug) ordZug.ab(); else ordnenModus(false); } }, true);
+  addEventListener("touchmove", e => { if (ordZug?.laeuft) e.preventDefault(); }, { passive: false });
+}
+function ordnenDown(ev) {
+  if (!bibOrdnen || ev.button > 0 || ordZug) return;
+  const t = ev.target; let art, el;
+  if ((el = t.closest(".ab-rail [data-rail]")) && !["fav", "zul"].includes(el.dataset.rail)) art = "fach";
+  else if ((el = t.closest(".ab-bib-liste .ab-ber > .ab-kat-kopf"))) { art = "ber"; el = el.parentElement; }
+  else if ((el = t.closest(".ab-bib-liste [data-ok]"))) art = "el";
+  else return;
+  ev.stopPropagation();
+  const finger = ev.pointerType !== "mouse", x0 = ev.clientX, y0 = ev.clientY, bib = $("#abBib"), panel = $(".ab-bib-panel", bib);
+  let geist, marke, ziel = null, railT = 0, railK = "", scrollV = 0, raf = 0, px = x0, py = y0;
+  const z = ordZug = { laeuft: false };
+  const halte = finger ? setTimeout(() => los(), 300) : 0;
+  if (!finger) ev.preventDefault();
+  function los() {
+    z.laeuft = true; navigator.vibrate?.(12);
+    const r = el.getBoundingClientRect();
+    geist = el.cloneNode(true); geist.classList.add("ab-ord-geist"); geist.removeAttribute("data-ok");
+    geist.style.width = r.width + "px"; geist.style.left = r.left + "px"; geist.style.top = r.top + "px";
+    document.body.appendChild(geist);
+    marke = document.createElement("div"); marke.className = "ab-ord-marke"; marke.hidden = true; document.body.appendChild(marke);
+    el.classList.add("ab-ord-weg"); bib.classList.add("zieht", "zieht-" + art);
+    z.dx = x0 - r.left; z.dy = y0 - r.top;
+    raf = requestAnimationFrame(rollen); zeige();
+  }
+  const setzeMarke = (l, t2, w, h) => { marke.hidden = false; Object.assign(marke.style, { left: l + "px", top: t2 + "px", width: w + "px", height: h + "px" }); };
+  function zeige() {
+    geist.style.transform = `translate(${px - x0}px, ${py - y0}px)`;
+    $$(".ab-ord-ziel", bib).forEach(x => x.classList.remove("ab-ord-ziel"));
+    ziel = null; marke.hidden = true;
+    const unter = document.elementFromPoint(px, py); if (!unter || !bib.contains(unter)) { railK = ""; clearTimeout(railT); return; }
+    if (art === "fach") {
+      const b = unter.closest(".ab-rail [data-rail]"); if (!b || b === el || ["fav", "zul"].includes(b.dataset.rail)) return;
+      const r = b.getBoundingClientRect(), vor = py < r.top + r.height / 2;
+      ziel = { b, vor }; setzeMarke(r.left + 4, (vor ? r.top : r.bottom) - 1.5, r.width - 8, 3); return;
+    }
+    if (art === "ber") {
+      const c = unter.closest(".ab-fach.an [data-ber]"); if (!c || c === el) return;
+      const r = c.getBoundingClientRect(), vor = py < r.top + r.height / 2;
+      ziel = { c, vor }; setzeMarke(r.left, (vor ? r.top : r.bottom) - 1.5, r.width, 3); return;
+    }
+    // Baustein: über einem anderen Fach kurz verweilen → dorthin wechseln
+    const rb = unter.closest(".ab-rail [data-rail]");
+    if (rb && !["fav", "zul"].includes(rb.dataset.rail)) {
+      rb.classList.add("ab-ord-ziel"); ziel = { fach: rb.dataset.rail };
+      if (railK !== rb.dataset.rail) { railK = rb.dataset.rail; clearTimeout(railT); if (railK !== bibFach) railT = setTimeout(() => { fachWaehlen(railK); }, 450); }
+      return;
+    }
+    railK = ""; clearTimeout(railT);
+    const it = unter.closest(".ab-fach.an [data-ok]");
+    if (it && it !== el && !it.contains(el)) {
+      const r = it.getBoundingClientRect(), vor = px < r.left + r.width / 2;
+      ziel = { it, vor }; setzeMarke((vor ? r.left : r.right) - 1.5, r.top + 2, 3, r.height - 4); return;
+    }
+    const c = unter.closest(".ab-fach.an [data-ber]");
+    if (c) { const r = c.getBoundingClientRect(); ziel = { c }; c.classList.add("ab-ord-ziel"); setzeMarke(r.left, r.bottom - 1.5, r.width, 3); }
+  }
+  function rollen() {
+    if (!z.laeuft) return;
+    const r = (art === "fach" ? $(".ab-rail", bib) : panel)?.getBoundingClientRect(), rand = 48;
+    if (r) { scrollV = py < r.top + rand ? -Math.ceil((r.top + rand - py) / 4) : py > r.bottom - rand ? Math.ceil((py - r.bottom + rand) / 4) : 0;
+      if (scrollV) { (art === "fach" ? $(".ab-rail", bib) : panel).scrollBy(0, scrollV); zeige(); } }
+    raf = requestAnimationFrame(rollen);
+  }
+  const bewegt = e => {
+    if (e.pointerId !== ev.pointerId) return;
+    px = e.clientX; py = e.clientY;
+    if (!z.laeuft) { const d = Math.hypot(px - x0, py - y0); if (finger) { if (d > 8) ende(false); } else if (d > 5) los(); return; }
+    e.preventDefault(); zeige();
+  };
+  const los2 = e => { if (e.pointerId === ev.pointerId) ende(z.laeuft && e.type === "pointerup"); };
+  z.ab = () => ende(false);
+  function ende(ablegen) {
+    clearTimeout(halte); clearTimeout(railT); cancelAnimationFrame(raf);
+    removeEventListener("pointermove", bewegt, true); removeEventListener("pointerup", los2, true); removeEventListener("pointercancel", los2, true);
+    const lief = z.laeuft; z.laeuft = false; ordZug = null;
+    geist?.remove(); marke?.remove(); el.classList.remove("ab-ord-weg"); bib.classList.remove("zieht", "zieht-" + art);
+    $$(".ab-ord-ziel", bib).forEach(x => x.classList.remove("ab-ord-ziel"));
+    if (lief) ordKlick = Date.now();
+    if (!ablegen || !ziel) return;
+    if (art === "fach" || art === "ber") { const n = ziel.b || ziel.c; n.parentElement.insertBefore(el, ziel.vor ? n : n.nextSibling); }
+    else if (ziel.it) ziel.it.parentElement.insertBefore(el, ziel.vor ? ziel.it : ziel.it.nextSibling);
+    else {
+      const c = ziel.c || $$(`#abBib .ab-fach[data-fach="${CSS.escape(ziel.fach)}"] > .ab-fach-inhalt > [data-ber]`).pop(); if (!c) return;
+      (c.matches(".ab-ber") ? c.querySelector(":scope > .ab-kat-inhalt") : c).appendChild(el);
+    }
+    ordnungSpeichern();
+    const sy = panel?.scrollTop; baueBib(); const p2 = $("#abBib .ab-bib-panel"); if (p2 && sy != null) p2.scrollTop = sy;
+  }
+  addEventListener("pointermove", bewegt, true); addEventListener("pointerup", los2, true); addEventListener("pointercancel", los2, true);
 }
 
 /* ---------- Auswahl-Pop-up für fertiges Material ----------
@@ -1559,7 +1725,7 @@ function bausteinBrowser() {
   $(".ab-bro-bg")?.remove();
   const daten = bibDaten().filter(f => !f.eigene);
   const w = AB.masse(doc?.s || {}).W - 2 * (doc?.s?.rand ?? 14);
-  const recsVon = b => [...(b.recs || b.ds.map(d => d.liste ? { typ: d.typ, vor: JSON.stringify(d.liste.vor), name: d.liste.name, ic: d.ic, such: (d.liste.name + " " + d.name + " " + (d.such || "")).toLowerCase() } : { typ: d.typ, name: d.name, ic: d.ic, such: (d.name + " " + (d.such || "")).toLowerCase() })), ...(b.extra || [])];
+  const recsVon = b => b.items.map(it => it.r || (d => d.liste ? { typ: d.typ, vor: JSON.stringify(d.liste.vor), name: d.liste.name, ic: d.ic, such: (d.liste.name + " " + d.name + " " + (d.such || "")).toLowerCase() } : { typ: d.typ, name: d.name, ic: d.ic, such: (d.name + " " + (d.such || "")).toLowerCase() })(it.d));
   let fach = ["fav", "zul"].includes(bibFach) || !daten.some(f => f.key === bibFach) ? (daten.find(f => f.key === "mathe") || daten[0]).key : bibFach, ber = null, q = "";
   const ov = document.createElement("div"); ov.className = "ab-bro-bg";
   const navKn = (k, name, n, ic) => `<button data-bf="${esc(k)}">${svgP(ic)}<span>${esc(name)}</span>${n != null ? `<small>${n}</small>` : ""}</button>`;
