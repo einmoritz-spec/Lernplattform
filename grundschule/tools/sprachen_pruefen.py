@@ -29,6 +29,8 @@ for f in glob.glob("js/blatt/*.js") + glob.glob("js/blatt/bwgs/*.js"):
     for m in re.finditer(r'[A-Z_]*(?:ANW|FRAGE)[A-Z_]*\s*=\s*[\[{](.*?)[\]}];', s, re.S):
         texte.update(x for x in re.findall(r'"([^"]{6,})"', m.group(1)) if x[0].isupper())
     texte.update(re.findall(r'text:\s*(?:d\s*=>\s*)?(?:[^"]*\?\s*)?"([A-ZÄÖÜ][^"]{8,}[.?!])"', s) if "erklaer" in f else [])
+    if f.endswith("regeln-deutsch.js"):   # Merkkästen: Titel und Text (Beispiel bleibt deutsch)
+        texte.update(re.findall(r'titel:\s*"([^"]+)"', s)); texte.update(re.findall(r'\btext:\s*"([^"]+)"', s))
     for m in re.finditer(r'BLUME_STUFEN\s*=\s*\[(.*?)\];', s, re.S): texte.update(re.findall(r'"(Ich[^"]+|Fast[^"]+)"', m.group(1)))
 fehlt = {}
 for t in sorted(texte):
