@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Stockwerke des Waldes, Tiere und Pflanzen, Bedeutung und Gefährdung des Waldes.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-5, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2
 bild: sachunterricht/wald.svg
-buch: wf 6–11, 44–51, 52–75, 76–89 | wb 6, 10, 13–19, 24–33, 36–45, 52–59, 66, 68–73, 84–89 | wfe 6–53 | tiw 4–29 | mat wkk:1, wdo:1, whb:1, wbp:7, tiw:1
+buch: wf 6–11, 44–51, 52–75, 76–89 | wb 6, 10, 13–19, 24–33, 36–45, 52–59, 66, 68–73, 84–89 | wfe 6–53 | tiw 4–29 | wrb 3, 10–11, 165, 247–249 | mat wkk:1, wdo:1, whb:1, wbp:7, tiw:1
 schlagworte: Wald, Stockwerke, Kronenschicht, Strauchschicht, Krautschicht, Moosschicht, Wurzelschicht, Fuchs, Reh, Wildschwein, Specht, Pilze, Totholz, Waldsterben, Borkenkäfer, Nationalpark, Aufforstung, Klimawandel
 ---
 ## Sachinfo
@@ -21,6 +21,23 @@ Der Wald ist ein **Ökosystem** mit vielen Lebewesen. Er ist in **Stockwerke** g
 - Knapp ein Drittel Deutschlands ist bewaldet (rund 11,4 Millionen Hektar), mit über 574.000 km Waldwegen.
 - Unter dem Kronendach entsteht ein eigenes **Waldinnenklima**: kühler, feuchter, windstiller. Eine große Eiche verdunstet an einem Sommertag etwa 200 Liter Wasser.
 - In unseren Wäldern leben rund 140 Wirbeltierarten und unzählige Kleinlebewesen, die Laub und Nadeln zersetzen.
+
+### Der Waldrand [[wrb 3, 10–11, 165]]
+Der Waldrand ist ein wichtiger Übergangsbereich zwischen Wald und offener Landschaft. Strukturreiche Waldränder sind Lebensraum für viele Tier- und Pflanzenarten. Hier treffen unterschiedliche Lebensräume aufeinander, was den Waldrand zu einem spannenden und dynamischen Bereich macht. Rund 12.000 Kilometer Waldrand umfassen den hessischen Staatswald.
+
+Ein stufig aufgebauter Waldrand wird in drei Zonen unterteilt:
+- **Krautzone:** Direkt an die offene Landschaft grenzt die Krautzone. Sie zeichnet sich durch eine Vielfalt an Gräsern, Kräutern und Wiesenblumen aus. Die Krautzone bietet Lebensraum für Insekten, kleine Säugetiere und Vögel. Die Krautzone setzt sich aus vier Schichten zusammen: Bodenschicht, Streuschicht, Blatt- und Stängelschicht, Blütenschicht.
+- **Strauchzone:** Auf die Krautzone folgt die Strauchzone. Diese besteht aus dichten Sträuchern und niedrigen Bäumen. Die Strauchzone dient als Schutz- und Nistplatz für viele Vogelarten, bietet Deckung für größere Tiere und Nahrung für viele Tierarten.
+- **Übergangszone:** In der Übergangszone wachsen mittelgroße Bäume, wie Salweide, Vogelkirsche und Feldahorn sowie vereinzelt Waldbäume. Die Übergangszone bietet Lebensraum für baumbewohnende Tiere und Vögel.
+
+Die drei Zonen gehen fließend ineinander über und auch die Tiere am Waldrand lassen sich nicht genau nur einer Zone zuordnen.
+
+### Dornen, Stacheln und Knospen im Winter [[wrb 247–249]]
+Dornen lassen sich schwer abbrechen, sie sind mit dem holzigen Teil des Zweigs fest verbunden. Schwarzdorn (Schlehe) und Weißdorn tragen Dornen. Brombeere und Hundsrose (Heckenrose) haben Stacheln. Stacheln lassen sich leicht ablösen. Sie sind wie auf den Zweig aufgesetzt. Dornen und Stacheln sind wie kleine, spitze Verteidiger der Pflanze. Sie halten Tiere davon ab, die Pflanze zu fressen.
+
+Knospen haben oft Schuppen, die wie Dachziegeln angeordnet sind, um das Innere zu schützen. Jedes einzelne Blatt und jede Blüte der Bäume und Sträucher sind bereits fertig angelegt. Geschützt in den Knospen verschlafen sie die kalte Winterzeit, wie in einem kleinen Schlafsack, bis die Frühlingssonne sie weckt.
+
+Schon im Januar, wenn die Bäume und Sträucher noch kahl sind, zeigt die Hasel ihre schönen Blüten. Der Haselstrauch ist einhäusig, männliche und weibliche Blüten kommen auf einer Pflanze vor. Die männlichen Blüten werden »Kätzchen« oder auch »Lämmerschwänze« genannt. Wenn der Wind weht, tanzen sie hin und her und verteilen ihren Blütenstaub. Die weiblichen Blüten sind winzig klein. Sie sehen aus wie kleine rote Sterne, die aus den Knospen der Zweige sprießen.
 
 ### Tiere des Waldes [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]
 Reh, Hirsch, Wildschwein, Fuchs, Dachs, Eichhörnchen, Specht, Eichelhäher, Waldkauz und andere Eulen, Ameisen, Borkenkäfer, Regenwurm. **Totholz** ist wichtig: Es bietet Nahrung und Wohnraum für Käfer, Pilze, Spechte. Im Durchschnitt liegen und stehen rund 21 m³ Totholz auf jedem Hektar Wald (Bundeswaldinventur 2012).
@@ -59,7 +76,7 @@ Manche Pflanzen wachsen nur unter ganz bestimmten Bedingungen und „zeigen“ s
 **Trockenheit, Hitze, Stürme und Borkenkäfer** haben vielen Wäldern in Deutschland geschadet; besonders betroffen sind Fichtenwälder, auch im **Harz** und im **Thüringer Wald**. **Waldumbau** zu Mischwald, **Naturverjüngung**, **Aufforstung**, Totholz liegen lassen und Schutzgebiete sollen Wälder stabiler machen. **Nationalparks** (z. B. Hainich in Thüringen, Harz in Sachsen-Anhalt, Kellerwald-Edersee in Hessen) schützen Wälder, in denen sich die Natur ungestört entwickeln darf.
 
 ### Verhalten im Wald [[tiw 26–28]]
-Die Waldfibel nennt elf Waldregeln [[wf 10–11]],:
+Die Waldfibel nennt elf Waldregeln [[wf 10–11]]:
 1. Nichts liegen lassen: Schon kleinster Abfall kann Tiere gefährden.
 2. Auf den Wegen bleiben, damit Sträucher, Bäume und Gräser nicht zertrampelt werden.
 3. Hunde anleinen: Sie können Waldtiere zu Tode hetzen.
@@ -460,6 +477,9 @@ Eine Handvoll Laubstreu und Humus aus dem Wald auf einem weißen Tuch ausbreiten
 - **Ausflugsziele:** Baumwipfelpfad (über 15 in Deutschland), Wildpark, Wald- und Forstmuseum (Flößerei, Holzkohle), Stadtpark oder Botanischer Garten; Angebote der Waldpädagogik unter treffpunktwald.de. [[tiw 6–21]]
 - **Bekannte Waldgebiete:** Auf der Deutschlandkarte die Waldgebiete des eigenen Bundeslandes suchen (z. B. Thüringer Wald, Harz, Hainich, Spessart, Rhön, Taunus). [[tiw 24–25]]
 - **Förster-Interview:** Was macht eine Försterin den ganzen Tag? Fragen mit dem Aufgabenkatalog aus dem Begleitheft vorbereiten. [[wb 52–53]]
+- **Die Zonen des Waldrandes entdecken:** Die Begriffe Krautzone, Strauchzone und Übergangszone liegen mit Abstand am Boden. Abwechselnd sagen die Kinder die Begriffe »Krautzone, Strauchzone, Übergangszone, Krautzone…«, ordnen sich den Zonen zu und markieren sie in drei Kleingruppen am Waldrand mit Papierband. Danach legen die Gruppen Collagen der Waldrandzonen aus Naturmaterial und ordnen Tiere den Zonen zu. [[wrb 10, 12]]
+- **Wunderwerk Knospe:** Im Winter Zweige mit verschiedenen Knospen suchen, sortieren und mit einer Bestimmungshilfe bestimmen; eine Buchenknospe Schuppe für Schuppe »auspacken«. Die Zweige in der Schule ins Wasser auf die Fensterbank stellen und beobachten, wie sich die Knospen öffnen und entfalten. [[wrb 248]]
+- **Dornen oder Stacheln?** In Zweierteams Sträucher mit Kreppband markieren, die Dornen oder Stacheln tragen, vorsichtig testen, was sich leicht ablösen lässt, und Kärtchen »Dornen« und »Stacheln« zuordnen. [[wrb 247]]
 - **Zeigerpflanzen-Suche:** Waldmeister, Heidelbeere, Brennnessel finden und überlegen, was sie über den Boden verraten. [[wb 16]]
 
 ## Spiele und Methoden

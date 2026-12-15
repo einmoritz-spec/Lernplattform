@@ -93,7 +93,9 @@ Am **20. November** ist der Tag der Kinderrechte.
 - **Ich habe das Recht auf ...:** Satzspiel. [[ohne Beleg]]
 - **Rollenspiele.** [[ohne Beleg]]
 - **Quiz.** [[ohne Beleg]]
-- **Welt-Karten-Spiel.** [[ohne Beleg]]## Differenzierung
+- **Welt-Karten-Spiel.** [[ohne Beleg]]
+
+## Differenzierung
 - **Hilfen:** Bildkarten, vereinfachte Texte.
 - **Fördern:** Wenige Rechte kennen (Spielen, Lernen, Schutz).
 - **Fordern:** Rechte und Wirklichkeit, Länder vergleichen, Beteiligung planen.
