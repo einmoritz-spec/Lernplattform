@@ -603,8 +603,11 @@ html:has(.overlay:not([hidden])){overflow:hidden}
 .vk.gewaehlt{outline:2px solid var(--akzent)}
 .vk.gewaehlt .vk-plus,.vk.gewaehlt .vk-plus:hover{background:var(--akzent);color:#fff}
 /* Ladeanzeige */
-.lader{min-height:calc(100vh - 170px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:40px 20px;text-align:center;animation:lader-ein .3s ease .15s both}
+.lader{zoom:var(--lz,1);min-height:calc((100vh - 170px) / var(--lz,1));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:40px 20px;text-align:center;animation:lader-ein .3s ease .15s both}
 @keyframes lader-ein{from{opacity:0}}
+/* Handy in Desktop-Ansicht: --lz gleicht die Verkleinerung aus (gesetzt in index.html/app.js). Arbeitsblatt: Vollbild über der Kopfzeile, auf Wunsch dunkel */
+.lader.voll{position:fixed;inset:0;z-index:200;min-height:0;zoom:1;background:var(--papier);padding:max(40px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(40px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+.lader.dunkel{--papier:#1d1f22;--karte:#2e3237;--tinte:#e4e7eb;--grau:#a2a9b3;--hell:#7f8792;--flaeche:#373b41;color-scheme:dark;color:var(--tinte)}
 .lader-bild{width:64px;height:80px;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .lader-bild .b{stroke:var(--tinte);stroke-width:2.6;fill:var(--karte)}
 .lader-bild .z{stroke:var(--akzent);stroke-width:3.4;stroke-dasharray:30;stroke-dashoffset:30;animation:lader-schreiben 2.4s ease-in-out infinite}

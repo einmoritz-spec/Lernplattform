@@ -780,8 +780,19 @@ function zeigeMerkliste() {
 }
 /* Ladeanzeige: Blatt, dessen Zeilen sich schreiben; Balken mit Fortschritt; Hinweis, falls es lange dauert */
 const LADER_SVG = '<svg class="lader-bild" viewBox="0 0 64 80" aria-hidden="true"><path class="b" d="M9 4h33l13 13v59H9z"/><path class="b" d="M42 4v13h13"/><path class="z" d="M18 33h28"/><path class="z" d="M18 43h28"/><path class="z" d="M18 53h20"/><path class="z" d="M18 63h25"/></svg>';
-function zeigeLader(text = "Wird geladen …", ort = haupt()) {
-  ort.innerHTML = `<div class="lader" role="status" aria-live="polite">${LADER_SVG}<div class="lader-text">${esc(text)}</div>
+/* Handy in Desktop-Ansicht (Viewport 1280): Ladeanzeige so groß wie am PC – Zoom = Layoutbreite / echte Bildschirmbreite */
+function laderZoom() {
+  const quer = matchMedia("(orientation: landscape)").matches, sw = quer ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+  document.documentElement.style.setProperty("--lz", Math.min(3.5, Math.max(1, document.documentElement.clientWidth / (sw || 1))).toFixed(3));
+}
+laderZoom(); addEventListener("resize", laderZoom);
+/* Arbeitsblatt: wie im Editor Handy-Ansicht auf Mobilgeräten und dunkler Modus schon beim Laden */
+const VP_PORTAL = "width=1280", VP_BLATT_MOBIL = "width=device-width, initial-scale=1, viewport-fit=cover";
+const blattMobil = () => screen.width < 1280 || matchMedia("(hover: none)").matches;
+const blattDunkel = () => { try { return localStorage.getItem("gsp.dunkel") === "1"; } catch { return false; } };
+function setzeViewport(v) { const m = document.querySelector('meta[name="viewport"]'); if (m && m.content !== v) m.content = v; laderZoom(); }
+function zeigeLader(text = "Wird geladen …", ort = haupt(), opt = {}) {
+  ort.innerHTML = `<div class="lader${opt.voll ? " voll" : ""}${opt.dunkel ? " dunkel" : ""}" role="status" aria-live="polite">${LADER_SVG}<div class="lader-text">${esc(text)}</div>
     <div class="lader-balken unbestimmt"><i></i></div><div class="lader-hinweis">Das dauert länger als sonst – vermutlich ist die Verbindung langsam.</div></div>`;
   const el = $(".lader", ort);
   // Balken rückt auch zwischen zwei Schritten langsam weiter, damit nichts „hängt“
@@ -795,6 +806,7 @@ function zeigeLader(text = "Wird geladen …", ort = haupt()) {
     },
     fehler(t, nochmal) {
       clearInterval(uhr); el.classList.add("fehler");
+      if (opt.voll) { el.classList.remove("voll", "dunkel"); setzeViewport(VP_PORTAL); } // Kopfzeile wieder erreichbar
       el.innerHTML = `${LADER_SVG}<div class="lader-text">${esc(t)}</div><button class="knopf" id="laderNochmal">Erneut versuchen</button>`;
       $("#laderNochmal").onclick = nochmal || (() => location.reload());
     },
@@ -844,8 +856,8 @@ const blattApi = {
 };
 const EDITOR_SKRIPTE = ["kern", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "woerter/gwb", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-erklaer", "bausteine-mregel", "sprachen-1", "sprachen-2", "sprachen-ps", "sprachen-ckb", "sprachen-kmr", "sprachen-ur", "sprachen-neu", "sprachen-neu2", "sprachen-neu3", "sprachen-neu-bwgs", "sprachen-neu-duden", "sprachen-neu-dre", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "layout", "vorschlaege", "vorlagen", "sammlungen", "editor"];
 async function zeigeBlatt(teil) {
-  if (!window.ABEditor) { kopf(""); unterleiste(""); }
-  const lader = window.ABEditor ? null : zeigeLader("Arbeitsblatt wird geladen …");
+  if (!window.ABEditor) { kopf(""); unterleiste(""); if (blattMobil()) setzeViewport(VP_BLATT_MOBIL); }
+  const lader = window.ABEditor ? null : zeigeLader("Arbeitsblatt wird geladen …", haupt(), { voll: true, dunkel: blattDunkel() });
   try { await skripteLaden(EDITOR_SKRIPTE, lader, .85); }
   catch (e) { console.error(e); lader ? lader.fehler("Das Arbeitsblatt konnte nicht geladen werden. Bitte prüfe die Internetverbindung und versuche es noch einmal.", () => zeigeBlatt(teil)) : null; return; }
   await blattUebernehmen();
@@ -1198,6 +1210,7 @@ async function route() {
   window.scrollTo(0, 0);
   beobachter?.disconnect();
   window.ABEditor?.weg();
+  if (p[0] !== "arbeitsblatt") setzeViewport(VP_PORTAL); // falls das Arbeitsblatt beim Laden verlassen wurde
   const langsam = p[0] !== "arbeitsblatt" ? setTimeout(() => zeigeLader(), 250) : 0;
   try { await routeZeigen(p); } finally { clearTimeout(langsam); }
   zaehler();

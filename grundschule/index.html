@@ -41,6 +41,9 @@
   <div class="unterleiste" id="unterleiste"></div>
 </header>
 <main id="haupt"><div class="lader" role="status"><svg class="lader-bild" viewBox="0 0 64 80" aria-hidden="true"><path class="b" d="M9 4h33l13 13v59H9z"/><path class="b" d="M42 4v13h13"/><path class="z" d="M18 33h28"/><path class="z" d="M18 43h28"/><path class="z" d="M18 53h20"/><path class="z" d="M18 63h25"/></svg><div class="lader-text">Wird geladen …</div><div class="lader-balken unbestimmt"><i></i></div><div class="lader-hinweis">Das dauert länger als sonst – vermutlich ist die Verbindung langsam.</div></div></main>
+<script>/* Ladeanzeige sofort passend: Handy in Desktop-Ansicht vergrößern; Arbeitsblatt direkt geöffnet → Vollbild, Handy-Ansicht, dunkel wie eingestellt */
+(()=>{const d=document.documentElement,l=document.querySelector("#haupt .lader");if(/^#\/arbeitsblatt/.test(location.hash)&&l){l.classList.add("voll");try{if(localStorage.getItem("gsp.dunkel")==="1")l.classList.add("dunkel")}catch{}if(screen.width<1280||matchMedia("(hover: none)").matches)document.querySelector('meta[name="viewport"]').content="width=device-width, initial-scale=1, viewport-fit=cover"}
+const q=matchMedia("(orientation: landscape)").matches,w=q?Math.max(screen.width,screen.height):Math.min(screen.width,screen.height);d.style.setProperty("--lz",Math.min(3.5,Math.max(1,d.clientWidth/(w||1))).toFixed(3))})()</script>
 <div class="overlay" id="zsDetail" hidden><div class="zs-detail" id="zsInhalt"></div></div>
 <div class="overlay" id="suche" hidden>
   <div class="such-box">
