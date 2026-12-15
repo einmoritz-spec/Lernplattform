@@ -5,7 +5,7 @@
   const LS = "gsp.zettel", LS_AUS = "gsp.zettelAus";
   const FARBEN = ["#fff3b0", "#ffe1bd", "#fbd9d3", "#f1ecc4"];
   const FARB_NAME = ["Gelb", "Apricot", "Rosé", "Sand"];
-  const MIN_W = 110, MIN_H = 50;
+  const MIN_W = 64, MIN_H = 34, ENG = 110; // unter ENG: Leiste zeigt nur die gewählte Farbe
   const IC_ZETTEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg>';
   const BLOCK = "p,li,h1,h2,h3,h4,h5,h6,figure,img,table,tr,dt,dd,blockquote,pre,label,button,a,input,select,.versuch,.karte,.vk,.lp-ref,.ab-f,.ab-bib-el,.eintrag,.ab-abschn,.ab-seg";
   const DECKEL = ".overlay:not([hidden]), #abDatei:not([hidden])";
@@ -207,6 +207,7 @@
       if (d.contains(document.activeElement)) return;
       if (!(n.t || "").trim() && Z.includes(n)) { Z = Z.filter(x => x !== n); speichern(true); zeichne(); return; }
       if (aktiv === d) setAktiv(null);
+      d.classList.remove("farben");
       anpassen(n, d);
     }, 120));
     d.addEventListener("pointerdown", e => druecken(e, n, d));
@@ -248,7 +249,7 @@
   function aussehen(n, d) {
     d.style.setProperty("--c", FARBEN[n.c] || FARBEN[0]);
     d.style.setProperty("--r", (n.rot || 0) + "deg");
-    if (!d.dataset.zieht) { d.style.width = Math.max(MIN_W, n.w) + "px"; d.style.height = Math.max(MIN_H, n.h) + "px"; d.classList.toggle("klein", n.w < 150); }
+    if (!d.dataset.zieht) { d.style.width = Math.max(MIN_W, n.w) + "px"; d.style.height = Math.max(MIN_H, n.h) + "px"; d.classList.toggle("klein", n.w < 150); d.classList.toggle("eng", n.w < ENG); }
     d.classList.toggle("zu", !!n.zu);
     $$(".zt-farbe", d).forEach(b => b.classList.toggle("an", +b.dataset.f === (n.c || 0)));
     const fuss = $(".zt-fuss", d); fuss.textContent = n.a.k === "fmt" ? typName(n.a.typ) + " · alle Blätter" : "";
@@ -321,7 +322,10 @@
     const ziel = e.target, btn = ziel.closest("button:not(.zt-ohr)");
     if (btn) {
       e.preventDefault(); e.stopPropagation();
-      if (btn.dataset.f != null) { n.c = +btn.dataset.f; speichern(true); zeichne(); $(".zt-text", d).focus(); }
+      if (btn.dataset.f != null) {
+        if (d.classList.contains("eng") && !d.classList.contains("farben")) { d.classList.add("farben"); return; }
+        d.classList.remove("farben"); n.c = +btn.dataset.f; speichern(true); zeichne(); $(".zt-text", d).focus();
+      }
       else if (btn.dataset.a === "zu") { n.zu = true; speichern(true); d.classList.add("zu"); document.activeElement?.blur(); setAktiv(null); }
       else if (btn.dataset.a === "weg") loeschen(n);
       return;
@@ -362,7 +366,7 @@
         if (g.includes("s")) h = Math.max(MIN_H, start.h + dy);
         if (g.includes("w")) { w = Math.max(MIN_W, start.w - dx); l = start.l + start.w - w; }
         if (g.includes("n")) { h = Math.max(MIN_H, start.h - dy); t = start.t + start.h - h; }
-        d.style.width = w + "px"; d.style.height = h + "px"; d.classList.toggle("klein", w < 150);
+        d.style.width = w + "px"; d.style.height = h + "px"; d.classList.toggle("klein", w < 150); d.classList.toggle("eng", w < ENG);
       }
       d.style.transform = `translate(${l}px,${t}px)`;
     };
