@@ -1588,16 +1588,70 @@ function tabGen(d) {
   d.oben = d.geordnet ? reihe(ns, mo) : verschieden(ns, mo);
   d.links = d.geordnet ? reihe(nz, ml) : verschieden(nz, ml);
 }
+/* Selbst eintragen: Felder o0… (oben), l0… (links), c{Zeile}_{Spalte}; Plus linear, Mal über Teilungsregeln */
+const tabMasse = d => [+d.spalten || 4, +d.zeilen || 4];
+const tabVerschieden = a => new Set(a).size === a.length; // Randzahlen oben bzw. links nie doppelt
+const tabFelder = d => { const [sp, zl] = tabMasse(d), f = Array.from({ length: sp }, (_, i) => "o" + i); for (let j = 0; j < zl; j++) { f.push("l" + j); for (let i = 0; i < sp; i++) f.push(`c${j}_${i}`); } return f; };
+const TAB_PLUS = AB.linSelbst({
+  wort: ["Tabelle", "Tabellen"], sig: d => "t+" + tabMasse(d).join("x"), vars: d => tabMasse(d)[0] + tabMasse(d)[1],
+  zellen: d => { const [sp, zl] = tabMasse(d), n = sp + zl, e = i => Array.from({ length: n }, (_, j) => +(j === i)), Z = {};
+    for (let i = 0; i < sp; i++) Z["o" + i] = e(i); for (let j = 0; j < zl; j++) { Z["l" + j] = e(sp + j); for (let i = 0; i < sp; i++) Z[`c${j}_${i}`] = e(i).map((x, k) => x + e(sp + j)[k]); } return Z; },
+  felder: tabFelder, hi: d => Math.max(3, Math.min(+d.max || 10, +d.maxL || 10)),
+  ok: (d, u) => { const [sp] = tabMasse(d); return tabVerschieden(u.slice(0, sp)) && tabVerschieden(u.slice(sp)); },
+});
+const tabMalRegeln = d => { const [sp, zl] = tabMasse(d), R = []; for (let j = 0; j < zl; j++) for (let i = 0; i < sp; i++) { const l = "l" + j, o = "o" + i, c = `c${j}_${i}`;
+  R.push(w => w[l] != null && w[o] != null ? [[c, w[l] * w[o]]] : w[c] != null && w[l] > 0 && w[c] % w[l] === 0 ? [[o, w[c] / w[l]]] : w[c] != null && w[o] > 0 && w[c] % w[o] === 0 ? [[l, w[c] / w[o]]] : null); } return R; };
+const TAB_MAL = {
+  sig: d => "t·" + tabMasse(d).join("x"),
+  fertig: (d, it) => !!it.zus,
+  loesen(d, it) {
+    const [sp, zl] = tabMasse(d), frei = [...Array.from({ length: sp }, (_, i) => "o" + i), ...Array.from({ length: zl }, (_, j) => "l" + j)], alle = tabFelder(d);
+    const hi = Math.max(2, Math.min(+d.max || 10, +d.maxL || 10)), rand = w => tabVerschieden(Array.from({ length: sp }, (_, i) => w["o" + i])) && tabVerschieden(Array.from({ length: zl }, (_, j) => w["l" + j]));
+    const ex = AB.ergaenzeZufall(tabMalRegeln(d), it.eig, frei, 1, Math.max(hi, sp, zl), alle, rand) || AB.ergaenzeZufall(tabMalRegeln(d), it.eig, frei, 1, Math.max(hi, sp, zl), alle);
+    if (ex) { it.zus = ex; return true; } delete it.zus; return false;
+  },
+  pruefe: (d, it, eig) => AB.propagiere(tabMalRegeln(d), eig).konflikt != null ? "widerspruch" : "",
+  werte: (d, it) => AB.propagiere(tabMalRegeln(d), { ...it.eig, ...(it.zus || {}) }).werte,
+};
+const tabS = d => d.op === "·" ? TAB_MAL : TAB_PLUS, tabSig = d => "t" + (d.op === "·" ? "·" : "+") + tabMasse(d).join("x");
+function tabSelbstRender(d, c) {
+  const it = d.items[0], W = TAB_SELBST.werte(d, it), [spN, zlN] = tabMasse(d), sp = spN + 1, zl = zlN + 1;
+  const alle = Object.values(W).filter(v => v != null), breit = Math.max(2, ...alle.map(v => zahl(v).length), String(d.max || 10).length);
+  const k = Math.min(Math.max(14, breit * 2.6 + 6), (c.w - 14) / sp), k0 = k;
+  const fs = Math.min(c.size, (k - 3) / (breit * .55) / PT), h = Math.max(9, fs * PT * 2), Wd = k0 + spN * k, ox = (c.w - Wd) / 2;
+  const xm = i => ox + k0 + (i + .5) * k, ym = j => j * h + h / 2 + fs * PT * .35;
+  let svg = S.rect(ox, 0, Wd, h, { fill: "#eef1f4", farbe: "none" }) + S.rect(ox, 0, k0, zl * h, { fill: "#eef1f4", farbe: "none" });
+  svg += txt(ox + k0 / 2, ym(0), d.op, { fam: c.fam, size: fs * 1.1, b: true, anchor: "mitte" });
+  const zelle = (key, x, y, b) => {
+    const v = W[key], g = it.eig[key] != null; AB.txMeta({ z: [0, key] });
+    if (g || (c.loes && v != null)) svg += txt(x, y, zahl(v), { fam: c.fam, size: fs, b, anchor: "mitte", farbe: g ? FARBE.tinte : L });
+    else { AB.txMeta({ z: [0, key], leer: true }); svg += txt(x, y, "0", { fam: c.fam, size: fs, anchor: "mitte", farbe: "transparent" }); }
+    AB.txMeta(null);
+  };
+  for (let i = 0; i < spN; i++) zelle("o" + i, xm(i), ym(0), true);
+  for (let j = 0; j < zlN; j++) { zelle("l" + j, ox + k0 / 2, ym(j + 1), true); for (let i = 0; i < spN; i++) zelle(`c${j}_${i}`, xm(i), ym(j + 1), false); }
+  for (let i = 0; i <= sp; i++) { const x = i === 0 ? ox : ox + k0 + (i - 1) * k; svg += S.linie(x, 0, x, zl * h, { d: i <= 1 || i === sp ? .45 : .3 }); }
+  for (let j = 0; j <= zl; j++) svg += S.linie(ox, j * h, ox + Wd, j * h, { d: j <= 1 || j === zl ? .45 : .3 });
+  return { h: zl * h, svg, br: Array.from({ length: zl }, (_, j) => (j + 1) * h) };
+}
+const TAB_SELBST = {
+  wort: ["Tabelle", "Tabellen"], einzeln: true, aus: ["geordnet"],
+  leer: d => ({ eig: {}, sig: tabSig(d) }), passt: (d, it) => it.sig === tabSig(d), felder: tabFelder,
+  fertig: (d, it) => tabS(d).fertig(d, it), offen: it => { delete it.los; delete it.zus; },
+  loesen: (d, it) => tabS(d).loesen(d, it), pruefe: (d, it, eig) => tabS(d).pruefe(d, it, eig), werte: (d, it) => tabS(d).werte(d, it),
+};
 baustein("rechentabelle", {
   name: "Rechentabelle", kat: "mathe", such: "plustabelle maltabelle einmaleins", ic: "M4 4h16v16H4zM4 9h16M9 4v16M5.5 6.5h2M6.5 5.5v2",
   neu: () => ({ anw: "Fülle die Tabelle aus.", op: "+", max: 10, maxL: 10, zeilen: 4, spalten: 4 }),
   anw: "Fülle die Tabelle aus.",
-  f: [{ t: "wahl", k: "op", l: "Rechenart", o: [["+", "Plus"], ["·", "Mal"]], gen: true },
+  f: [{ t: "selbst" }, { t: "wahl", k: "op", l: "Rechenart", o: [["+", "Plus"], ["·", "Mal"]], gen: true },
     { t: "zahl", k: "max", l: "Zahlen oben bis", min: 5, max: 1000000, gen: true }, { t: "zahl", k: "maxL", l: "Zahlen links bis", min: 2, max: 1000000, gen: true },
     { t: "zahl", k: "zeilen", l: "Zeilen", min: 1, max: 10, gen: true }, { t: "zahl", k: "spalten", l: "Spalten", min: 1, max: 10, gen: true },
     { t: "an", k: "geordnet", l: "Zahlen der Reihe nach (Muster entdecken)", gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
+  selbst: TAB_SELBST,
   gen: tabGen,
   render(d, c) {
+    if (d.eigen && d.items?.[0]?.eig) return tabSelbstRender(d, c);
     if (!d.oben || d.maxL == null) tabGen(d);
     const erg = (v, o) => d.op === "+" ? v + o : v * o;
     const lang = a => Math.max(...a.map(v => zahl(v).length));

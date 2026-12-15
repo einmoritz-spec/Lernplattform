@@ -2564,6 +2564,10 @@ function selbstFeldHtml(d) {
   const an = !!d.eigen, def = B[d.typ];
   let h = `<div class="ab-f"><label>Zahlen</label><div class="ab-seg" data-selbst-art><button data-v="0" class="${an ? "" : "an"}">Zufällig</button><button data-v="1" class="${an ? "an" : ""}">Selbst eintragen</button></div></div>`;
   if (!an) return h;
+  if (S.einzeln) {
+    const it = d.items?.[0], f = it && S.fertig(d, it);
+    return h + `<div class="ab-selbst"><button class="ab-selbst-fertig ${f ? "erledigt" : ""}" data-selbst-fertig><kbd>Enter</kbd><span>${f ? "Rest neu würfeln" : "Rest als Lösung ausfüllen"}</span></button><div class="ab-selbst-tasten"><span><kbd>Tab</kbd>nächstes Feld</span></div></div>`;
+  }
   const its = d.items || [], fertigAlle = its.length && its.every(it => S.fertig(d, it) || !Object.keys(it.eig || {}).length) && its.some(it => S.fertig(d, it));
   const kachel = (it, i) => {
     const n = Object.keys(it.eig || {}).length, f = S.fertig(d, it), z = f ? "s-fertig" : n ? "s-teil" : "s-leer";
