@@ -612,24 +612,26 @@ function wgTeil(d, c, h, v, i) {
   }
   return { svg, w: Math.max(w, 30), h: y, hBild };
 }
-/* „Welcher Bauplan passt?“: Baupläne im Bearbeiten-Bereich ändern (Klick = +1, nach 4 wieder leer) und als richtig markieren.
+/* „Welcher Bauplan passt?“: Baupläne im Bearbeiten-Bereich ändern (Klick = +1, Rechtsklick = −1) und als richtig markieren.
    Automatisch richtig ist ein Plan, der im Bild genauso aussieht (verdeckte Würfel); von Hand lässt sich jeder umstellen. */
 function wgPassHtml(d) {
   if (!Array.isArray(d.var) || !d.var.length) return "";
   const gi = Math.min(d.var.length - 1, +d.passIdx || 0), v = d.var[gi];
   const chips = d.var.length > 1 ? `<div class="ab-seg" style="margin-bottom:8px">${d.var.map((_, i) => `<button data-a="wgPassWahl" data-i="${i}" class="${i === gi ? "an" : ""}">Gebäude ${i + 1}</button>`).join("")}</div>` : "";
   const plan = (p, j) => { const n = p.length, ok = wgRichtig(v, j), hand = v.ok?.[j] != null;
-    return `<div class="wg-pe"><div class="wg-pe-plan" style="grid-template-columns:repeat(${n},${Math.floor(84 / n)}px);grid-auto-rows:${Math.floor(84 / n)}px">${p.map((z, r) => z.map((x, s) => `<button data-a="wgPlanZelle" data-p="${j}" data-r="${r}" data-s="${s}">${x || ""}</button>`).join("")).join("")}</div>
+    return `<div class="wg-pe"><div class="wg-pe-plan" style="grid-template-columns:repeat(${n},${Math.floor(84 / n)}px);grid-auto-rows:${Math.floor(84 / n)}px">${p.map((z, r) => z.map((x, s) => `<button data-a="wgPlanZelle" data-rechts="wgPlanZelleWeg" data-p="${j}" data-r="${r}" data-s="${s}">${x || ""}</button>`).join("")).join("")}</div>
       <button class="wg-pe-ok ${ok ? "an" : ""} ${hand ? "hand" : ""}" data-a="wgPlanOk" data-p="${j}" data-tip="${hand ? "Von Hand festgelegt – klicken zum Umschalten" : ok ? "Sieht im Bild gleich aus – passt" : "Passt nicht – klicken, um ihn trotzdem als richtig zu zählen"}"><i></i>${ok ? "passt" : "passt nicht"}</button></div>`; };
   return chips + `<div class="wg-pe-reihe">${v.plaene.map(plan).join("")}</div><button class="knopf" data-a="wgPlanNeu" style="margin-top:8px">Andere Ablenker würfeln</button>`;
 }
 const WG_PASS_AKTION = {
   wgPassWahl(d, ds) { d.passIdx = +ds.i; },
-  wgPlanZelle(d, ds) {
+  wgPlanZelle(d, ds, schritt = 1) {
     const gi = Math.min(d.var.length - 1, +d.passIdx || 0), v = d.var[gi], p = v.plaene[+ds.p], r = +ds.r, s0 = +ds.s, h = d.geb[gi];
-    p[r][s0] = (p[r][s0] + 1) % 5;
+    const neu = Math.max(0, Math.min(4, p[r][s0] + schritt)); if (neu === p[r][s0]) return;
+    p[r][s0] = neu;
     v.auto[+ds.p] = wgGleich(p, h, d.eigen ? d.gebBlick?.[gi] : null); v.ok[+ds.p] = null;
   },
+  wgPlanZelleWeg(d, ds) { WG_PASS_AKTION.wgPlanZelle(d, ds, -1); },
   wgPlanOk(d, ds) { const gi = Math.min(d.var.length - 1, +d.passIdx || 0), v = d.var[gi], j = +ds.p, neu = !wgRichtig(v, j); v.ok[j] = neu === !!v.auto[j] ? null : neu; },
   wgPlanNeu(d) { const gi = Math.min(d.var.length - 1, +d.passIdx || 0), h = d.geb[gi]; d.var[gi] = wgVariante(h, d.eigen ? d.gebBlick?.[gi] : null, +d.planN || 3); },
 };

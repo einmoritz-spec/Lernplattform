@@ -3438,6 +3438,8 @@ function bindeFelder(box, d, istBaustein) {
   // Knöpfe
   box._knopf = knopf;
   $$("[data-a]", box).forEach(bt => bt.onclick = () => knopf(bt));
+  // Rechtsklick-Gegenstück zu einem Knopf (z. B. Bauplan-Feld: Klick +1, Rechtsklick −1)
+  $$("[data-rechts]", box).forEach(bt => bt.oncontextmenu = e => { e.preventDefault(); const def = B[d.typ], a = bt.dataset.rechts; if (!def?.aktion?.[a]) return; merken(); def.aktion[a](d, bt.dataset); geaendert(true); });
   // Selbst eintragen
   const sArt = $("[data-selbst-art]", box);
   if (sArt && d.id) {
