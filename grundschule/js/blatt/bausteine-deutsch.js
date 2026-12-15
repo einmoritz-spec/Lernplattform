@@ -166,14 +166,42 @@ function silben(wort) {
   return out.filter(Boolean);
 }
 AB.silben = silben;
+/* Mitsprechen: „Lange Wörter gliedern“ (ssf S. 12) – Silbenbögen unter das Wort malen, das Wort in Silben getrennt daneben schreiben */
+const GLIEDERN_TEXT = "Wol|ken|krat|zer Kar|tof|fel|puf|fer Re|gen|bo|gen|far|ben Ap|fel|ku|chen|duft Ben|zin|ka|nis|ter Som|mer|spros|sen Sand|kas|ten|kin|der Klas|sen|kas|se Feu|er|sa|la|man|der Wasch|ma|schi|nen|ge|räu|sche E|le|fan|ten|kin|der Kin|der|wa|gen|rä|der";
+const SIL_ANW = "Ich male unter jedes Wort Silbenbögen und schreibe dann die Wörter in Silben getrennt daneben.", SIL_STD = "Lies die Wörter in Silben.";
+function silbenGliedern(d, c) {
+  const size = c.size * ({ normal: 1, gross: 1.15, riesig: 1.3 }[d.gr] || 1.15), o = { fam: c.fam, size }, ws = String(d.text || "").split(/\s+/).filter(Boolean);
+  const wW = Math.min(c.w * .55, Math.max(...ws.map(w => txtBreite(w.replace(/\|/g, ""), o)))) + 6, rh = size * PT * 2.75;
+  const bg = (x0, x1, y) => `<path d="M${r2(x0 + .3)} ${r2(y)} Q${r2((x0 + x1) / 2)} ${r2(y + 2.2)} ${r2(x1 - .3)} ${r2(y)}" fill="none" stroke="${c.loes ? L : "none"}" stroke-width=".35" stroke-linecap="round"/>`;
+  let svg = "";
+  ws.forEach((w, i) => {
+    const bl = i * rh + size * PT * 1.45, sb = silben(w), glatt = w.replace(/\|/g, "");
+    svg += txt(0, bl, glatt, o) + S.linie(wW, bl + 1, c.w, bl + 1, { d: .3 });
+    if (c.loes) {
+      let xp = 0; for (const t of sb) { const tb = txtBreite(t, o); svg += bg(xp + .5, xp + tb - .5, bl + 1.4); xp += tb; }
+      svg += txt(wW + 2, bl, sb.join("-"), { ...o, farbe: L });
+    }
+  });
+  return { h: ws.length * rh, svg, br: ws.map((_, i) => (i + 1) * rh) };
+}
 baustein("silben", {
   name: "Silben", kat: "deutsch", such: "silbenbögen silbentrennung lesen silben schwingen", ic: "M3 14c2 4 5 4 7 0M12 14c2 4 5 4 7 0M4 10h5M13 10h5",
   neu: () => ({ anw: "Lies die Wörter in Silben.", text: "Banane Tomate Schokolade\nSonne Wolke Regenbogen", art: "boegen", gr: "gross" }),
   anw: "Lies die Wörter in Silben.",
   f: [{ t: "lang", k: "text", l: "Text (Trennung selbst festlegen: Ba|na|ne)", zeilen: 5 },
-    { t: "wahl", k: "art", l: "Darstellung", o: [["boegen", "Bögen"], ["farbig", "Farbig"], ["aufgabe", "Bögen selbst zeichnen"]] },
+    { t: "wahl", k: "art", l: "Darstellung", o: [["boegen", "Bögen"], ["farbig", "Farbig"], ["aufgabe", "Bögen selbst zeichnen"], ["gliedern", "Lange Wörter gliedern"]], gen: true },
     { t: "wahl", k: "gr", l: "Schriftgröße", o: [["normal", "Normal"], ["gross", "Groß"], ["riesig", "Sehr groß"]] }],
+  gen(d) {
+    if (d.art === "gliedern") {
+      if (!d.anw || d.anw === SIL_STD) d.anw = SIL_ANW;
+      if (!d.text || d.text === this.neu().text) d.text = GLIEDERN_TEXT;
+    } else {
+      if (d.anw === SIL_ANW) d.anw = SIL_STD;
+      if (d.text === GLIEDERN_TEXT) d.text = this.neu().text;
+    }
+  },
   render(d, c) {
+    if (d.art === "gliedern") return silbenGliedern(d, c);
     const size = c.size * ({ normal: 1, gross: 1.3, riesig: 1.6 }[d.gr] || 1.3);
     const runs = [];
     String(d.text || "").split("\n").forEach((zeile, zi) => {
@@ -755,10 +783,52 @@ const zeilen = t => String(t || "").split("\n").map(s => s.trim()).filter(Boolea
 const LISTEN = {
   verlaengern: "Hund = Hunde\nWald = Wälder\nKind = Kinder\nPferd = Pferde\nBrot = Brote\nZelt = Zelte\nHut = Hüte\nWort = Wörter\nBerg = Berge\nZug = Züge\nTag = Tage\nSchrank = Schränke\nBank = Bänke\nKorb = Körbe\nDieb = Diebe\nKalb = Kälber",
   ableiten: "B[äu]me = Baum\nH[äu]ser = Haus\nM[äu]se = Maus\nTr[äu]me = Traum\nH[ä]nde = Hand\nGl[ä]ser = Glas\nW[ä]lder = Wald\nN[ä]chte = Nacht\nK[ä]lte = kalt\nF[eu]er\nL[eu]te\nh[eu]te\nB[e]tt\nF[e]nster\nH[e]rz",
+  v_nomen: "Hund = Hunde\nSieb = Siebe\nRad = Räder\nBurg = Burgen\nBerg = Berge\nKorb = Körbe\nSieg = Siege\nHemd = Hemden\nBrand = Brände\nFlug = Flüge\nDieb = Diebe",
+  v_verb: "Er flo[g] davon. = fliegen\nHilli ü[b]t. = üben\nIch blie[b]. = bleiben\nDu schie[b]st. = schieben\nHanna schrie[b]. = schreiben\nPaul ma[g] mich. = mögen\nDas Kitz sau[g]t. = saugen\nZoe zei[g]t es uns. = zeigen",
+  v_adjektiv: "klug = klüger\nwild = wilder\nblond = blonder\nfremd = fremder\ntrüb = trüber\nmild = milder\nmutig = mutiger\ngesund = gesünder\nlästig = lästiger",
+  a_beweis: "R[äu]ber = rauben\n[ä]rmlich = arm\nt[ä]glich = Tag\n[Ä]ste = Ast\nK[ä]lte = kalt\ntr[ä]gt = tragen\nschl[ä]ft = schlafen\nL[äu]se = Laus\nN[ä]chte = Nacht\nZ[äu]ne = Zaun\nH[äu]ser = Haus\nW[ä]rme = warm",
   wortfamilie: "fahren: Fahrer, Fahrrad, Fahrt, abfahren, Fähre\nspielen: Spiel, Spieler, Spielplatz, mitspielen\nlesen: Leser, Lesebuch, vorlesen, Lesezeichen\nbacken: Bäcker, Bäckerei, Backofen, gebacken\nschreiben: Schrift, Schreibtisch, abschreiben, Schreiber",
 };
 const AUSLAUT = { d: "d/t", t: "d/t", g: "g/k", k: "g/k", b: "b/p", p: "b/p" };
-const ANW = { verlaengern: "Verlängere das Wort. Setze den richtigen Buchstaben ein.", ableiten: "Leite ab: ä oder e? äu oder eu? Schreibe das verwandte Wort dazu.", wortfamilie: "Finde Wörter aus der Wortfamilie." };
+const ANW = { verlaengern: "Verlängere das Wort. Setze den richtigen Buchstaben ein.", ableiten: "Leite ab: ä oder e? äu oder eu? Schreibe das verwandte Wort dazu.", wortfamilie: "Finde Wörter aus der Wortfamilie.",
+  v_nomen: "Ich überprüfe die Schreibweise der Nomen, indem ich die Mehrzahl bilde.", v_verb: "Personalformen eines Verbs verlängere ich, indem ich die Grundform bilde. Ich trage ein.", v_adjektiv: "Adjektive verlängere ich, indem ich die 1. Vergleichsstufe bilde. Ich trage sie ein.",
+  a_beweis: "Ich suche zu jedem markierten Wort ein verwandtes Wort mit a oder au und schreibe es auf." };
+/* Schlüssel für Wortliste und Aufgabenstellung: „Mit Beweis“ (Pfeil, Silbenbögen, Kästchen – ssf S. 24, 28/29) hat eigene Listen */
+const schl = d => d.modus === "wortfamilie" ? "wortfamilie" : d.beweis ? (d.modus === "ableiten" ? "a_beweis" : "v_" + (d.form || "nomen")) : d.modus;
+const BEW_PFEIL = { v_nomen: "Mehrzahl bilden", v_verb: "kommt von", v_adjektiv: "Vergleichsstufe bilden", a_beweis: "kommt von" };
+/* „Mit Beweis“ (ssf S. 24, 28/29): Wort – Pfeil – verlängerte bzw. verwandte Form mit Silbenbögen – „also“ – Kästchen für den Buchstaben */
+function beweisZeilen(d, c, items) {
+  const fs = c.size, o = { fam: c.fam, size: fs }, kl = { fam: c.fam, size: fs * .6 }, lab = BEW_PFEIL[schl(d)] || "kommt von";
+  const zl = items.map(z0 => {
+    const [a, b] = z0.split("=").map(x => (x || "").trim()), m = /\[(.+?)\]/.exec(a);
+    const letter = (m ? m[1] : a.slice(-1)).toLowerCase();
+    return { w: a.replace(/\[(.+?)\]/, "$1"), letter, form: b, wahl: /äu|eu/.test(letter) ? "äu/eu" : /ä|e/.test(letter) ? "ä/e" : AUSLAUT[letter] || "" };
+  });
+  const wW = Math.max(...zl.map(z => txtBreite(z.w, o))), labW = txtBreite(lab, kl) + 8, fW = Math.max(30, ...zl.map(z => txtBreite(z.form, o) + 7 + AB.silben(z.form).length * 1.2));
+  const alsoW = txtBreite("also", kl) + 1.5, bW = Math.max(9, ...zl.map(z => txtBreite(z.letter, o) + 5)), bH = fs * PT * 2;
+  const frei = Math.max(0, c.w - (wW + labW + fW + alsoW + bW)), g = Math.min(8, frei / 4);
+  const xL = wW + g, xF = xL + labW + g, xA = xF + fW + g, xB = xA + alsoW + g * .6;
+  const rh = fs * PT * 3.4; let svg = "";
+  const boegen = (x0, x1, y) => `<path d="M${r2(x0)} ${r2(y)} Q${r2((x0 + x1) / 2)} ${r2(y + 2.4)} ${r2(x1)} ${r2(y)}" fill="none" stroke="#2d6cdf" stroke-width=".35" stroke-linecap="round"/>`;
+  zl.forEach((z, i) => {
+    const y = i * rh, bl = y + fs * PT * 1.9, sb = AB.silben(z.form), n = Math.max(1, sb.length);
+    if (d.modus === "ableiten") svg += S.rect(-1, bl - fs * PT * .95, txtBreite(z.w, o) + 2, fs * PT * 1.45, { fill: "#fff4b8", farbe: "none", rx: 1 });   // „markiertes“ Wort
+    svg += txt(0, bl, z.w, o);
+    const ah = fs * PT * 1.5, ay = bl - fs * PT * .38 - ah / 2;
+    svg += S.pfad(`M${r2(xL)} ${r2(ay)}H${r2(xL + labW - 3.5)}L${r2(xL + labW)} ${r2(ay + ah / 2)}L${r2(xL + labW - 3.5)} ${r2(ay + ah)}H${r2(xL)}Z`, { fill: "#eef4fd", farbe: "#2d6cdf", d: .35 }) + txt(xL + 2, ay + ah * .68, lab, { ...kl, farbe: "#2d6cdf" });
+    svg += S.linie(xF, bl + 1, xF + fW, bl + 1, { d: .3 });
+    if (c.loes) {
+      const bw = sb.map(t => txtBreite(t, o)), gesamt = bw.reduce((a, b) => a + b, 0) + (n - 1) * 1.6; let xp = xF + (fW - gesamt) / 2;
+      sb.forEach((t, k) => { svg += txt(xp, bl, t, { ...o, farbe: L }) + boegen(xp, xp + bw[k], bl + 1.7); xp += bw[k] + 1.6; });
+    } else { const sw = fW / n; for (let k = 0; k < n; k++) svg += boegen(xF + k * sw + .6, xF + (k + 1) * sw - .6, bl + 1.7); }
+    svg += txt(xA, bl, "also", { ...kl, farbe: FARBE.grau });
+    const by = bl - fs * PT * .38 - bH / 2;
+    svg += S.rect(xB, by, bW, bH, { d: .45, rx: 1.8, farbe: "#2d6cdf" });
+    if (d.hinweis && z.wahl) svg += txt(xB + bW / 2, by - .8, z.wahl, { ...kl, size: fs * .5, farbe: FARBE.grau, anchor: "mitte" });
+    if (c.loes) svg += txt(xB + bW / 2, by + bH * .7, z.letter, { ...o, farbe: L, anchor: "mitte" });
+  });
+  return { h: zl.length * rh, svg, br: zl.map((_, i) => (i + 1) * rh) };
+}
 baustein("rechtschreibung", {
   name: "Rechtschreib-Forscher", kat: "deutsch", such: "verlängern ableiten wortfamilie auslaut umlaut rechtschreibstrategie d t g k b p ä e äu eu", ic: "M4 18l6-12 6 12M6.5 13h7M17 6v8M17 17v.5",
   neu: () => ({ anw: ANW.verlaengern, modus: "verlaengern", text: LISTEN.verlaengern, n: 8, sp: 2, zeilen: 3 }),
@@ -766,13 +836,16 @@ baustein("rechtschreibung", {
   f: [{ t: "wahl", k: "modus", l: "Strategie", o: [["verlaengern", "Verlängern"], ["ableiten", "Ableiten"], ["wortfamilie", "Wortfamilie"]], gen: true },
     { t: "lang", k: "text", l: "Wörter", zeilen: 8, gen: true },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 30, gen: true, wenn: d => d.modus !== "wortfamilie" },
-    { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 3, wenn: d => d.modus !== "wortfamilie" },
+    { t: "an", k: "beweis", l: "Mit Beweis (Pfeil, Silbenbögen, Kästchen)", gen: true, wenn: d => d.modus !== "wortfamilie" },
+    { t: "wahl", k: "form", l: "Verlängern bei", o: [["nomen", "Nomen (Mehrzahl)"], ["verb", "Verb (Grundform)"], ["adjektiv", "Adjektiv (Vergleichsstufe)"]], gen: true, wenn: d => d.modus === "verlaengern" && d.beweis },
+    { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 3, wenn: d => d.modus !== "wortfamilie" && !d.beweis },
     { t: "an", k: "hinweis", l: "Auswahl klein anzeigen (d/t, ä/e …)", wenn: d => d.modus !== "wortfamilie" },
     { t: "zahl", k: "zeilen", l: "Schreibzeilen je Wort", min: 1, max: 8, wenn: d => d.modus === "wortfamilie" }, { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "wortfamilie" }, { t: "wuerfel", l: "Neu mischen" }],
   gen(d) {
-    if (!d.text || Object.values(LISTEN).includes(d.text)) d.text = LISTEN[d.modus];
-    if (!d.anw || Object.values(ANW).includes(d.anw)) d.anw = ANW[d.modus];
-    d.reihe = mischen(zeilen(d.text).map((_, i) => i)).slice(0, d.modus === "wortfamilie" ? 99 : d.n || 8);
+    if (d.beweis && d.modus === "verlaengern" && !d.form) d.form = "nomen";
+    if (!d.text || Object.values(LISTEN).includes(d.text)) d.text = LISTEN[schl(d)];
+    if (!d.anw || Object.values(ANW).includes(d.anw)) d.anw = ANW[schl(d)];
+    d.reihe = mischen(zeilen(d.text).map((_, i) => i).filter(i => !d.beweis || zeilen(d.text)[i].includes("="))).slice(0, d.modus === "wortfamilie" ? 99 : d.n || 8);
   },
   render(d, c) {
     const zs = zeilen(d.text); if (!d.reihe || d.reihe.some(i => i >= zs.length)) this.gen(d);
@@ -791,6 +864,7 @@ baustein("rechtschreibung", {
       });
       return { h: y - 5, svg, br, zonen, zieh: { k: "zeilen", wert: b => +b.zeilen || 3, min: 1, max: 8, schritt: AB.LINEATUR[art].raster, name: "Schreibzeilen je Wort" } };
     }
+    if (d.beweis) return beweisZeilen(d, c, d.reihe.map(i => zs[i]).filter(Boolean));
     const items = d.reihe.map(i => zs[i]).filter(Boolean), sp = Math.max(1, d.sp || 2), gap = 8, cw = (c.w - gap * (sp - 1)) / sp, lh = fs * PT * 2.6, pro = Math.ceil(items.length / sp);
     items.forEach((z0, i) => {
       const xx = Math.floor(i / pro) * (cw + gap), y = (i % pro) * lh, bl = y + lh * .62;
@@ -830,7 +904,38 @@ const MUSTER_WOERTER = {
   "Sp/sp": ["Spiel", "Spinne", "springen", "Sport", "spitz", "Spaß"],
   "St/st": ["Stein", "Stuhl", "Stern", "stark", "Strand", "Stift"],
 };
+/* Nomen-Beweise (ssf S. 20, Lösung S. 71): ein Wort kann mehrere Beweise haben */
+const NB = ["Kann ich anfassen", "Kann ich sehen oder zählen", "Kann ich fühlen oder empfinden", "Kann ich mir vorstellen"];
+const NOMEN_BEWEISE = [["die Wut", 2], ["die Katze", 0, 1], ["der Schmerz", 2], ["die Wolke", 1], ["der Spaß", 2, 3], ["die Kälte", 2], ["die Liebe", 2], ["die Ferien", 3], ["Weihnachten", 3], ["der Stern", 1], ["die Tulpe", 0, 1],
+  ["die Überraschung", 2], ["der Hunger", 2], ["der Unfall", 1], ["die Freude", 2], ["der Sieg", 1, 3]];
+/* Lernplakate (ssf S. 38 „Zahl“, S. 39 Dehnungs-h): Wörter nach Merkstelle in Spalten */
+const PLAKATE = {
+  dehnung: { name: "Dehnungs-h (S. 39)", anw: "Ich schreibe die Merkwörter mit Dehnungs-h geordnet auf das Lernplakat.", sp: [
+    ["ah/äh", "Hahn Jahr ähnlich kahl Gefahr wählen"], ["eh", "Lehrerin zehn mehr nehmen Verkehr ehrlich"], ["oh/öh", "Bohne Höhle wohnen ohne Söhne froh Floh"], ["uh/üh", "Stuhl Uhr Bühne berühmt fühlen früh"]] },
+  zahl: { name: "Wortfamilie „Zahl“ (S. 38)", anw: "Ich schreibe die Lernwörter geordnet auf und hänge das Plakat gut sichtbar auf.", sp: [
+    ["Nomen", "Zahlwort Zahlung Zahlungsmittel Zahlenfolge Einzahl Nachbarzahl Zahlenkombination"], ["Verb", "auszählen auszahlen bezahlen verzählen abzählen zählen"], ["Adjektiv", "zählbar zahlreich unzählig zahllos"]] },
+};
+const merkThemen = () => Object.values(AB.WORT.themen).filter(t => /^merk-/.test(t.id) && t.id !== "merk-haeufig");
+const merkName = t => t.name.replace(/^Merkwörter mit /, "");
+const SORT_ANW = { silben: "Sortiere die Wörter.", muster: "Sortiere die Wörter.", nomen: "Nomen werden großgeschrieben. Für ein Nomen gibt es Beweise. Sortiere die Wörter.", plakat: "Ich schreibe die Lernwörter geordnet auf und hänge das Plakat gut sichtbar auf." };
 function sortierGen(d) {
+  if (!d.anw || Object.values(SORT_ANW).includes(d.anw) || Object.values(PLAKATE).some(p => p.anw === d.anw)) d.anw = d.art === "plakat" && PLAKATE[d.plakat || "dehnung"] ? PLAKATE[d.plakat || "dehnung"].anw : SORT_ANW[d.art] || SORT_ANW.silben;
+  if (d.art === "nomen") {
+    let wahl = []; const n = Math.max(4, Math.min(d.anzahl || 10, NOMEN_BEWEISE.length));
+    for (let i = 0; i < 40; i++) { wahl = mischen(NOMEN_BEWEISE).slice(0, n); if (NB.every((_, k) => wahl.some(w => w.slice(1).includes(k)))) break; }
+    d.kat = NB.map((name, k) => [name, wahl.filter(w => w.slice(1).includes(k)).map(w => w[0])]);
+    d.mix = mischen(wahl.map(w => w[0]));
+    return;
+  }
+  if (d.art === "plakat") {
+    const pl = PLAKATE[d.plakat], je = d.je || 4;
+    let sp;
+    if (d.plakat === "merk") { const ids = (d.merk && d.merk.length ? d.merk : ["merk-ai", "merk-chs", "merk-doppelvokal"]); sp = ids.map(id => AB.WORT.themen[id]).filter(Boolean).map(t => [merkName(t), t.paare.map(p => p.w)]); }
+    else sp = (pl || PLAKATE.dehnung).sp.map(([n, w]) => [n, w.split(" ")]);
+    d.kat = sp.map(([n, ws]) => [n, mischen(ws).slice(0, je)]);
+    d.mix = mischen(d.kat.flatMap(([, ws]) => ws));
+    return;
+  }
   if (d.art === "silben") {
     const ws = zeilen(String(d.woerter || "").replace(/,/g, "\n"));
     const gruppen = {}; for (const w of ws) { const n = AB.silben(w).length; (gruppen[n] ||= []).push(w.replace(/\|/g, "")); }
@@ -846,10 +951,13 @@ baustein("sortieren", {
   name: "Wörter sortieren", kat: "deutsch", such: "silben sortieren rechtschreibmuster ie ck tz ß doppelkonsonant sammeln tabelle", ic: "M4 5h16v14H4zM10 5v14M15 5v14M6 9h2M12 12h1M17 15h1",
   neu: () => ({ anw: "Sortiere die Wörter.", art: "silben", woerter: "Hund, Katze, Elefant, Maus, Tomate, Banane, Ball, Krokodil, Sonne, Ameise, Tisch, Schokolade", muster: ["ie", "ck", "tz"], je: 4 }),
   anw: "Sortiere die Wörter.",
-  f: [{ t: "wahl", k: "art", l: "Sortieren nach", o: [["silben", "Silbenzahl"], ["muster", "Rechtschreibmuster"]], gen: true },
+  f: [{ t: "wahl", k: "art", l: "Sortieren nach", o: [["silben", "Silbenzahl"], ["muster", "Rechtschreibmuster"], ["nomen", "Nomen-Beweise"], ["plakat", "Lernplakat (Merkwörter)"]], gen: true },
+    { t: "wahl", k: "plakat", l: "Lernplakat", o: [["dehnung", "Dehnungs-h"], ["zahl", "Wortfamilie „Zahl“"], ["merk", "Merkwörter nach Schwierigkeit"]], std: "dehnung", gen: true, wenn: d => d.art === "plakat" },
+    { t: "eigen", k: "merk", l: "Merkwörter", html: d => `<div class="ab-seg mehr" data-mehrliste="merk">${merkThemen().map(t => `<button data-v="${t.id}" class="${(d.merk || []).includes(t.id) ? "an" : ""}">${AB.x(merkName(t))}</button>`).join("")}</div>`, wenn: d => d.art === "plakat" && d.plakat === "merk", gen: true },
+    { t: "zahl", k: "anzahl", l: "Anzahl Nomen", min: 4, max: 16, std: 10, gen: true, wenn: d => d.art === "nomen" },
     { t: "lang", k: "woerter", l: "Wörter (Trennung selbst festlegen: Ba|na|ne)", zeilen: 4, gen: true, wenn: d => d.art === "silben" },
     { t: "eigen", k: "muster", l: "Muster", html: d => `<div class="ab-seg mehr" data-mehrliste="muster">${Object.keys(MUSTER_WOERTER).map(m => `<button data-v="${m}" class="${(d.muster || []).includes(m) ? "an" : ""}">${m}</button>`).join("")}</div>`, wenn: d => d.art === "muster" },
-    { t: "zahl", k: "je", l: "Wörter je Muster", min: 2, max: 8, gen: true, wenn: d => d.art === "muster" }, { t: "wuerfel", l: "Neu mischen" }],
+    { t: "zahl", k: "je", l: "Wörter je Muster", min: 2, max: 8, gen: true, wenn: d => d.art === "muster" || d.art === "plakat" }, { t: "wuerfel", l: "Neu mischen" }],
   gen: sortierGen,
   render(d, c) {
     if (!d.kat) sortierGen(d);
@@ -858,11 +966,12 @@ baustein("sortieren", {
     for (const w of d.mix) { const bw = txtBreite(w, o); if (xx + bw > c.w - 3 && xx > 3) { xx = 3; zy += lh; } inner += txt(xx, zy + lh * .7, w, o); xx += bw + 8; }
     const kh = zy + lh + 3;
     let svg = S.rect(.2, .2, c.w - .4, kh, { d: .35, rx: 2, strich: "1.6 1.1" }) + inner, y = kh + 5;
-    const sp = d.kat.length, cw = c.w / sp, kopf = 9, n = Math.max(...d.kat.map(k => k[1].length)), rz = c.size * PT * 2.2;
+    const sp = d.kat.length, cw = c.w / sp, n = Math.max(...d.kat.map(k => k[1].length)), rz = c.size * PT * 2.2;
+    const ko = { ...o, b: true, size: c.size * (d.art === "nomen" ? .8 : .95) }, kz = d.kat.map(([name]) => AB.umbrechen(name, cw - 4, ko)), kl = ko.size * PT * 1.25, kopf = Math.max(9, Math.max(...kz.map(z => z.length)) * kl + 3);
     svg += S.rect(0, y, c.w, kopf, { fill: "#eef1f4", farbe: "none" });
     d.kat.forEach(([name, ws], i) => {
-      svg += txt(i * cw + cw / 2, y + kopf * .7, name, { ...o, b: true, anchor: "mitte", size: c.size * .95 });
-      for (let j = 0; j < n; j++) { const ly = y + kopf + (j + 1) * rz - 2; svg += S.linie(i * cw + 3, ly, (i + 1) * cw - 3, ly, { d: .25, farbe: "#9aa3ad" }); if (c.loes && ws[j]) svg += txt(i * cw + 4, ly - 1, ws[j], { ...o, farbe: L }); }
+      kz[i].forEach((t, j) => svg += txt(i * cw + cw / 2, y + (kopf - kz[i].length * kl) / 2 + kl * (j + .8), t, { ...ko, anchor: "mitte" }));
+      for (let j = 0; j < n; j++) { const ly = y + kopf + (j + 1) * rz - 2; svg += S.linie(i * cw + 3, ly, (i + 1) * cw - 3, ly, { d: .25, farbe: "#9aa3ad" }); if (c.loes && ws[j]) svg += txt(i * cw + 4, ly - 1, ws[j], { ...o, size: o.size * Math.min(1, (cw - 7) / txtBreite(ws[j], o)), farbe: L }); }
     });
     const H = y + kopf + n * rz + 2;
     svg += S.rect(0, y, c.w, H - y, { d: .4 });
