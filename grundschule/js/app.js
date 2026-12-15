@@ -365,6 +365,8 @@ async function vorschlaegeZeigen(t, key) {
   if (!box.isConnected) return;
   const doc = ABSpeicher.aktuell();
   const liste = AB.vorschlaege(t).map(v => ({ ...v, ref: key + "|" + (v.ref || v.typ + "|" + (v.unter || "")) }));
+  /* Wörterbuch-Daten (Duden, groß) nur laden, wenn ein Vorschlag sie braucht */
+  if (liste.some(v => v.typ === "woerterbuch" || v.bs?.some(a => a.typ === "woerterbuch"))) { try { await skripteLaden(["woerter/gwb"]); } catch (e) { console.error(e); } if (!box.isConnected) return; }
   const imBlatt = v => doc.bs.find(b => b.vref === v.ref);
   /* fertige Arbeitsblätter (v.bs): mehrere Bausteine mit derselben vref */
   liste.forEach(v => { v.b = v.bs ? (imBlatt(v) ? doc.bs.filter(b => b.vref === v.ref) : AB.vorschlagBaustein(v)) : imBlatt(v) || AB.vorschlagBaustein(v); });
