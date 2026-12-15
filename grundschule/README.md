@@ -98,6 +98,10 @@ Die Illustrationen werden mit `python3 tools/bilder.py` erzeugt (benötigt `font
 
 Unterleiste **Klassenleben · Didaktik**. Klassenleben: Kategorien für Rituale, Spiele, Stundeneinstiege usw. in `daten/klassenleben.json` (noch ohne Einträge), Kartenbilder mit `python3 tools/bilder_gestalten.py` → `bilder/gestalten/`. Didaktik: Zeitschriftenbeiträge nach den Schlüsseln `didaktik:…` in vier Gruppen (`ZS_DIDAKTIK_GRUPPEN` in `js/app.js`). Plan für alle weiteren Etappen: `plan/UNTERRICHT_GESTALTEN_PLAN.md`.
 
+## Klassenwerkzeuge und Tafelansicht
+
+`js/klasse/` (kern, timer, laut, arbeitsform, ablauf, ziehen, gruppen, liste) mit `css/klasse.css`, geladen beim ersten Aufruf von `#/klasse/<werkzeug>` (Knopf in der Kopfzeile, Taste k). Klassenlisten, Niveaus und Regeln liegen nur im localStorage des Geräts (`gsp.klassenwerkzeuge`). Tafelansicht eines Themas: `js/tafel.js`, `css/tafel.css` (Taste t).
+
 ## Arbeitsblatt-Editor
 
 Unter `js/blatt/`: `kern.js` (Textsatz, Lineaturen, Symbole), `layout.js` (Spalten, Nummern, Seitenumbruch), `bausteine-basis.js`, `bausteine-mathe.js`, `bausteine-deutsch.js`, `vorlagen.js`, `editor.js`, `export.js` (PDF über jsPDF + svg2pdf, Word über docx), `speicher.js` (IndexedDB, immer geladen). Bibliotheken in `../gemeinsam/lib/`. Plan: `plan/ARBEITSBLATT_PLAN.md`.
@@ -108,7 +112,7 @@ Schriften: Grundschrift (© Grundschulverband e. V. / Laborschule Bielefeld, nur
 
 ## Tastatur
 
-←/→ Unterleiste · ↑/↓ Seitenleiste · Strg+←/→ Fach · Esc zurück · f Suche · h Kopfzeile · m Merkliste · a Arbeitsblatt
+←/→ Unterleiste · ↑/↓ Seitenleiste · Strg+←/→ Fach · Esc zurück · f Suche · h Kopfzeile · m Merkliste · a Arbeitsblatt · k Klassenwerkzeuge · t Tafelansicht (Thema)
 
 ## Quellen
 

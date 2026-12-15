@@ -299,6 +299,7 @@ async function zeigeThema(fach, id) {
       <div><h1>${esc(t.titel)}</h1><div class="kurz">${esc(t.kurz)}</div>
         <div class="meta">${klChips(t.klassen)}${buchChips(t)}</div></div>
       <div class="aktionen">
+        <button data-tip="Tafelansicht (t)" id="tafelKnopf"><svg viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7.5 21l2.5-5.5M16.5 21L14 15.5M10 7.5l4 2-4 2z"/></svg></button>
         <button data-tip="Notiz" id="notizKnopf" class="${notiz ? "an" : ""}">${ICON.stift}</button>
         <button data-tip="${gemerkt ? "Gemerkt" : "Merken"}" id="merkKnopf" class="${gemerkt ? "an" : ""}">${ICON.merk}</button>
       </div>
@@ -323,6 +324,7 @@ async function zeigeThema(fach, id) {
   const quellen = () => themaQuellen(t, id, abschnitte, aufgaben, [...lpRefs, ...kmkRefs, ...prRefs]);
   if (!quellen().length) $("#quellenKnopf").parentNode.remove();
   else $("#quellenKnopf").onclick = () => quellenAuf(t.titel, quellen());
+  $("#tafelKnopf").onclick = () => window.Tafel?.auf(t);
   $("#merkKnopf").onclick = e => {
     const i = Z.merk.indexOf(key);
     i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1);
@@ -1459,6 +1461,7 @@ function binden() {
   $$(".overlay").forEach(o => o.addEventListener("click", e => { if (e.target === o || o.id === "lupe" && !e.target.closest("a")) o.hidden = true; }));
 
   document.addEventListener("keydown", e => {
+    if (window.Tafel?.offen()) return;
     const offen = $$(".overlay").filter(o => !o.hidden).pop();
     if (e.key === "Escape") { if (offen) { offen.hidden = true; return; } location.hash = eltern(); return; }
     if (offen?.id === "zsDetail" && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); zsBlaettern(e.key === "ArrowRight" ? 1 : -1); return; }
@@ -1490,6 +1493,7 @@ function binden() {
     else if (e.key === "h") document.body.classList.toggle("kopf-weg");
     else if (e.key === "m") location.hash = "#/merkliste";
     else if (e.key === "a") location.hash = "#/arbeitsblatt";
+    else if (e.key === "t" && $("#tafelKnopf")) $("#tafelKnopf").click();
     else if (e.key === "k" && !/^#\/klasse/.test(location.hash)) location.hash = "#/klasse/" + (ls.get("klasseZuletzt", "timer"));
   });
 }
