@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: „Je mehr, desto mehr“ – Tabellen, Preise, Mengen und Weg-Zeit-Beziehungen.
 lehrplan: lsa-m12-funk, lsa-m34-funk, he-m-muster, th26-m-8, th10-m-7, kmk-m-ms2, kmk-m-p5
 bild: mathe/zuordnung.svg
-buch: pkdfrisach 1 | pkdfrikomp 1–2 | pkdfrivergl 1–5 | pkdfrihinw 1–2 | pkdsomhinw 1–2
+buch: pkdfrisach 1 | pkdfrikomp 1–2 | pkdfrivergl 1–5 | pkdfrihinw 1–2 | pkdsomhinw 1–2 | pkepkmog 1 | pkepkmogm 1–2 | pkemige1 1 | pkepkgv 1 | mat pkepkmogm:1
 schlagworte: Zuordnung, Tabelle, proportional, je mehr desto mehr, Dreisatz, Preis, Menge, Rezept
 ---
 ## Sachinfo
@@ -35,6 +35,9 @@ In den Aufgaben zu „Unternehmungen in den Sommerferien“ steht der funktional
 ### Nicht alles ist proportional
 Ein Kind ist mit 5 Jahren 1,10 m groß – mit 10 Jahren aber nicht 2,20 m: Doppelt so alt heißt nicht doppelt so groß. Auch bei Fahrpreisen mit Grundgebühr gilt keine Proportionalität. [[ohne Beleg]] Im Friseurbeispiel ist das nach Alter gestaffelte Angebot (10 Jahre 10 €, 11 Jahre 11 € …) ebenfalls ein Anlass zur Diskussion: „Das ist ja ungerecht, die Lea ist jetzt 11 Jahre und ich bin ja erst 10. Die Lea hat ja sogar viel kürzere Haare als ich und muss trotzdem mehr bezahlen.“ [[pkdfrivergl 2]]
 
+### Mogelpackung oder Sonderangebot? [[pkepkmog 1]] [[pkepkmogm 1–2]] [[pkemige1 1]] [[pkepkgv 1]]
+Ware und Preis verhalten sich nur selten proportional zueinander (Mengenrabatt); auch verhält sich ein Geldwert nicht proportional wie etwa im Fall von Preisnachlässen beim Kauf größerer Mengen. Die primakom-Unterrichtseinheit „Mogelpackung oder Sonderangebot?“ (Klasse 4–5) greift das auf: „Ist es sinnvoll, die größere Packung zu kaufen, oder ist das vermeintliche Sonderangebot gar nicht günstiger?“ Ziel des Einstiegsgespräches ist, die Kinder darauf aufmerksam zu machen, dass oft ohne zu überprüfen angenommen wird, dass größere Verpackungen verhältnismäßig günstiger wären. Die Kinder arbeiten Vorgehensweisen für das Vergleichen von Preisen heraus und erstellen einen Leitfaden. Auf dem Arbeitsblatt M1 („Was würdest du kaufen? Begründe!“) werden z. B. Gummibärchen (200 g für 0,89 €, 1000 g für 3,99 €) und Pralinen (400 g für 4,80 €, 250 g für 2,30 €) verglichen. [[mat pkepkmogm:1]]
+
 > Bei Rezepten für mehr Personen werden alle Zutaten mit derselben Zahl multipliziert.
 
 ## Typische Fehler
@@ -44,6 +47,7 @@ Ein Kind ist mit 5 Jahren 1,10 m groß – mit 10 Jahren aber nicht 2,20 m: Dopp
 ### Weitere
 - Es wird addiert statt vervielfacht (3 Hefte 6 €, 6 Hefte 9 €). [[ohne Beleg]]
 - Jede Zuordnung wird für proportional gehalten. [[ohne Beleg]]
+- Es wird ohne Prüfen angenommen, dass größere Verpackungen verhältnismäßig günstiger sind. [[pkepkmog 1]]
 
 ## Für Kinder
 Ein Heft kostet 2 €. Kaufst du **doppelt so viele** Hefte, bezahlst du **doppelt so viel**.
@@ -64,8 +68,13 @@ Eine **Tabelle** hilft dir, den Überblick zu behalten.
 - ★★★ 5 Kinder brauchen 4 Stunden, um ein Beet umzugraben. Wie lange brauchen 10 Kinder? => etwa 2 Stunden (je mehr Kinder, desto weniger Zeit – nicht proportional, sondern umgekehrt)
 - ★★★ Lea ist 9 Jahre alt und 1,35 m groß. Wie groß ist sie mit 18? => Kann man nicht berechnen – Wachstum ist nicht proportional.
 - ★★★ Eine Kerze ist 20 cm lang und brennt pro Stunde 2 cm ab. Wann ist sie nur noch 6 cm lang? => nach 7 Stunden
+- ★★★ Gummibärchen: 200 g kosten 0,89 €, 1000 g kosten 3,99 €. Was ist günstiger? => 1000 g: 5 · 0,89 € = 4,45 € wäre teurer als 3,99 €
+- ★★★ Pralinen: 400 g kosten 4,80 €, 250 g kosten 2,30 €. Was ist günstiger? => 250 g: 100 g kosten 0,92 € statt 1,20 €
 
 ## Unterrichtsideen
+### Aus primakom [[pkepkmog 1]]
+- **Warentisch:** 6–8 verschiedene, mit ihrem Preis gekennzeichnete Waren aus der Lebenswelt der Kinder, von denen mal die kleinere und mal die größere Packung den niedrigeren Grundpreis hat. In Gruppen berechnen, ob die kleinere oder die größere Verpackung billiger ist; alle „Mogelpackungen“ zur Verdeutlichung auf einem Extratisch platzieren. [[mat pkepkmogm:1]]
+
 ### Aus PIKAS [[pkdfrihinw 1–2]] [[pkdfrivergl 2–4]]
 - **Beim Friseur:** Einstieg mit dem Werbeflyer („ein Angebot, das ihr nicht ablehnen könnt“), Körpergröße messen, Preis berechnen und vergleichen; Pikos Forscherfragen in Gruppen bearbeiten. [[mat pkdfriang:1]]
 - **Preisangebote recherchieren:** Als Hausaufgabe Preisangebote von verschiedenen Friseuren am Wohnort oder im Netz einholen und in der Folgestunde vergleichen; zunächst eine Zeile der Vergleichstabelle gemeinsam bearbeiten.

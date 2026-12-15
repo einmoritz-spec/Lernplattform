@@ -5,13 +5,23 @@ klassen: 2, 3
 kurz: Längen schätzen, mit Körpermaßen und Lineal messen, mm, cm, m und km.
 lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-groessen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/laengen.svg
-buch: pkdwgroessen 1 | pkdwmessen 1 | pkdwbrief 1 | pkdwrechnen 1 | pkddinohinw 2–3 | pkdptera 1 | pkdkdsup1 1–2 | pkddomlaengen 1–2
+buch: pkdwgroessen 1 | pkdwmessen 1 | pkdwbrief 1 | pkdwrechnen 1 | pkddinohinw 2–3 | pkdptera 1 | pkdkdsup1 1–2 | pkddomlaengen 1–2 | pkemila2 1 | pkemila3 1 | pkemila4 1 | pkemila5 1 | pkepkgv 1 | pkepkgvu 1 | pkepkmk 1 | mat pkepkeinh:1
 werkzeug: rechnen:laengen
 schlagworte: Länge, messen, Lineal, Zollstock, Maßband, Millimeter, Zentimeter, Meter, Kilometer, schätzen, Stützpunktvorstellung
 ---
 ## Sachinfo
-### Messen als Vergleichen
-Messen heißt, eine Größe mit einer **Einheit** zu vergleichen. Kinder durchlaufen typischerweise diese Stufen: [[ohne Beleg]]
+### Messen als Vergleichen [[pkemila2 1]] [[pkepkmk 1]]
+Kurz gesagt bedeutet Messen festzustellen, wie oft ein Repräsentant einer als Einheit dienenden Größe in einem Repräsentanten einer anderen Größe gleicher Art enthalten ist. Im Größenbereich Längen erfolgt das Messen, indem festgestellt wird, wie häufig eine vorher festgelegte Länge (die somit zur Maßeinheit wird) in die zu messende Länge hineinpasst bzw. in dieser ohne Lücken und Überlappungen hintereinandergelegt werden kann (was dann durch die Maßzahl angegeben wird). Wichtig: Messen ist nicht mit Zählen gleichzusetzen.
+
+Drei grundlegende Ideen des Messens:
+1. **Auswahl einer Einheit**, die unabhängig von Zeit und Raum ist und die in Beziehung zum zu messenden Objekt gesetzt wird.
+2. **Quantitatives Vergleichen** der Einheit mit dem zu messenden Objekt durch einen Prozess des Vervielfachens der Einheit unter Beachtung der Messregeln (Abtragungen ohne Zwischenräume und Überlappungen) und des gleichzeitigen Zählens der Anzahl an Einheiten.
+3. **Zerlegen in systematisch feinere Einheiten**, wenn keine natürliche Maßzahl das zu messende Objekt völlig erfassen kann. Für das Verständnis der Beziehungen zwischen Einheiten und Untereinheiten sind zwei Erkenntnisse bedeutsam: a) die größere Einheit benötigt man stets in der kleineren Anzahl und b) die Beziehungen zwischen den Einheiten sind dezimal strukturiert.
+
+Zumindest die dritte Idee ist mit nicht-normierten Maßeinheiten (Stifte, Handspannen) nicht zu verwirklichen: Wenn eine Länge nicht genau durch ein Vielfaches der gewählten Einheit ausgemessen werden kann, muss diese Einheit systematisch zerlegt werden, um auch den „Rest“ der Länge erfassen zu können.
+
+### Stufen beim Einführen eines Größenbereichs
+Kinder durchlaufen typischerweise diese Stufen: [[ohne Beleg]]
 1. **Direkt vergleichen** (Stifte nebeneinanderlegen)
 2. **Indirekt vergleichen** (mit einem Band)
 3. Mit **Körpermaßen** messen (Spanne, Elle, Schritt, Fuß) – und feststellen, dass die Ergebnisse verschieden sind
@@ -29,13 +39,28 @@ Exemplarische Aktivitäten: Messen durch wiederholtes Anlegen einer Länge durch
 ### Das Lineal verstehen: Mathebrief [[pkdwbrief 1]]
 Im Mathebrief „Zeichne möglichst genau ein Bild von einem Lineal!“ zeigt sich: „Wie differenziert kennen die Kinder Merkmale normierter Messgeräte?“ „Welche Vorstellungen haben sie über den Aufbau und die Zerlegung eines Lineals oder einer analogen Uhr entwickelt (z. B. Wissen um die Skalierung und die Relationen zueinander, Wissen um die Funktionsweise und die Einheiten)?“ [[mat pkdbrieflin:1]]
 
-### Umrechnen
-- 1 cm = 10 mm; 1 dm = 10 cm; 1 m = 10 dm = 100 cm = 1 000 mm; 1 km = 1 000 m [[ohne Beleg]]
+### Umwandeln von Längen [[pkemila5 1]] [[pkemila3 1]]
+Wenn Größen umgewandelt werden, werden die Maßeinheit und die Maßzahl in Relation zueinander so verändert, dass die Größe als solche konstant bleibt (z. B. wird 2 m in 200 cm oder 20 dm umgewandelt). Das Umwandeln erfolgt über das Umrechnen mit einer **Umrechnungszahl** (10, 100, 1000 usw.) und einer Umrechnungsoperation (Multiplikation bzw. Division). Gelingt das noch nicht sicher, können Umwandlungen auch durch das Eintragen der Größenangaben in eine **Stellenwerttafel**, aus der dann die Ergebnismaßzahl abgelesen werden kann, durchgeführt werden.
 
-Das Dezimalsystem macht Umrechnen leicht. Hilfreich ist eine **Umrechnungstabelle** (km | m | cm | mm) und das Notieren in der **Stellenwerttafel**. [[ohne Beleg]] Dezimale Maßeinheiten können in einer Stellenwerttabelle eingetragen und diese zum Umwandeln genutzt werden. [[pkdwrechnen 1]]
+Vier Grundlagenkompetenzen für verständnisbasiertes Umrechnen:
+- **Größenvorstellungen der Maßeinheiten** – damit lässt sich das Ergebnis vorher abschätzen und hinterher auf Plausibilität prüfen.
+- **Inverse Beziehung zwischen Maßzahl und Maßeinheit:** Beim Umrechnen von einer größeren in eine kleinere Einheit wird die Maßzahl größer (wird z. B. von m in cm umgerechnet, verhundertfacht sich die Maßzahl). „Je größer die Einheit, desto kleiner die Maßzahl.“
+- **Dezimale Struktur:** 1 m ist genauso lang wie 10 dm und 100 cm und 1000 mm. Die Vorsilben (aus dem Griechischen: Kilo für Tausend; aus dem Lateinischen: Dezi für Zehntel, Zenti für Hundertstel und Milli für Tausendstel) helfen, sich die Beziehungen zu merken.
+- **Multiplikation mit/Division durch 10, 100 und 1000:** Bündeln und Entbündeln verstanden haben – dann ist man nicht auf unverstandene Regeln wie „Nullen streichen oder anhängen“ oder „Komma verschieben“ angewiesen, die zu Fehlern führen können (z. B. 6,7 cm mal 100 = 6,700 cm).
 
-### Stützpunktvorstellungen
-Kinder verbinden Einheiten mit **Alltagsgrößen**: 1 mm ≈ Dicke einer Kreditkarte, 1 cm ≈ Breite des kleinen Fingers, 1 dm ≈ Handbreite, 1 m ≈ großer Schritt eines Erwachsenen, 1 km ≈ 10–15 Minuten Fußweg. [[ohne Beleg]]
+Beim Addieren und Subtrahieren von Längen mit unterschiedlichen Maßeinheiten müssen alle Längen in eine gemeinsame Maßeinheit (in der Regel die kleinste) umgerechnet, addiert bzw. voneinander subtrahiert und schließlich wieder in die Zielmaßeinheit umgerechnet werden: 1,24 m + 87 cm = 124 cm + 87 cm = 211 cm = 2,11 m; 2,4 km – 620 m = 2400 m – 620 m = 1780 m = 1,78 km. Beim Dividieren ist das Ergebnis entweder eine Länge (Verteilen: 50 m : 2000 = 2,5 cm) oder eine Zahl (Aufteilen: 50 m : 2 m = 25).
+
+Dezimale Maßeinheiten können in einer Stellenwerttabelle eingetragen und diese zum Umwandeln genutzt werden. [[pkdwrechnen 1]]
+
+### Stützpunktvorstellungen [[pkemila4 1]] [[pkepkgv 1]] [[pkepkgvu 1]]
+Stützpunktvorstellungen sind realistische, alltagstaugliche Vorstellungen zu Größen und Größenbegriffen. Dabei handelt es sich um gedankliche Bilder, die ihren Ursprung in konkreten Messerfahrungen haben – sie sind folglich stets individuell ausgeprägt. Stützpunktvorstellungen werden nicht erworben, indem den Kindern davon berichtet wird, sondern indem die Kinder ihre eigenen Größenerfahrungen sammeln und sich darüber austauschen.
+
+Im Größenbereich Längen dienen in der Grundschule häufig die Körpermaße Fingerbreite, Handbreite oder Fingerspanne sowie ein großer Schritt als Repräsentanten für die Maße 1 cm, 10 cm und 1 m. Hinzu kommen dann noch die Bleistiftspitze oder die Dicke einer 1-Cent-Münze als Repräsentanten für das Längenmaß 1 mm. Weitere Stützpunkte: die Länge einer Tafelseite (1 m) oder die Höhe der Tür (2 m), die Länge eines Fußballplatzes für 100 m, ein Ort in entsprechender Entfernung vom Schulgebäude für 1 km („Für einen Kilometer brauchst du zu Fuß ungefähr 15 Minuten.“). Diese Repräsentanten sollten gemeinsam auf ihre Allgemeingültigkeit hin untersucht werden, da beispielsweise die Schrittlänge von Kind zu Kind unterschiedlich ist und sich mit dem Wachsen vergrößert.
+
+Der Größenbereich „Längen“ ist derjenige mit den geringsten Besonderheiten. Gleichzeitig bringen die Kinder dazu schon einiges an Vorwissen mit. Es empfiehlt sich daher, mit diesem Größenbereich im Unterricht zu beginnen.
+
+### Schätzen [[pkemila4 1]] [[pkepkmk 1]]
+Schätzen ist das Ermitteln einer ungefähren Größenangabe durch gedankliches Vergleichen mit eingeprägten Repräsentanten als Stützpunkten. Beim Schätzen findet – anders als beim Raten – ein gedanklicher Vergleich mit bekannten Größen statt. Schätzaufgaben sollten nicht einfach mit dem nachträglichen Messen verbunden werden: Ein Schätzergebnis verliert an Wert, wenn das genaue Ergebnis „richtiger“ und damit besser erscheint. Besser: die Schätzprozesse bewusst in den Blick nehmen („Was glaubst du, wie viele Meterstäbe kannst du im Klassenraum hintereinanderlegen?“).
 
 ### Vergleichslängen: Spannbreiten und Körpermaße [[pkddinohinw 2–3]] [[pkdptera 1]]
 Im Sachkontext „Dinosaurier“ vergleichen Kinder Pteranodons Flügelspannbreite mit bekannten Spannbreiten: Stechmücke 1 cm, größter Schmetterling 28 cm, Amsel 40 cm, Steinadler 1,90 m, größtes Düsenflugzeug 97,50 m. [[mat pkdptera:1]] Beim Tyrannosaurus messen sie ihre Fuß- und Schrittlänge und nutzen die Messungen als Bezugsgröße.
@@ -49,6 +74,12 @@ Das Domino „Längen“ übt 1 mm, 1 cm, 1 m, 1 km und die Wörter **die Länge
 > Beim Messen mit dem Lineal immer bei der **0** anfangen, nicht am Rand des Lineals.
 
 ## Typische Fehler
+### Aus PIKAS inklusiv [[pkemila2 1]] [[pkemila5 1]]
+- Das Kind achtet bei der Addition und der Subtraktion nicht auf möglicherweise unterschiedliche Maßeinheiten und addiert bzw. subtrahiert lediglich die Maßzahlen.
+- Das Kind weiß nicht, dass oder wie es die Maßzahl beim Verändern der Maßeinheit mit der Umrechnungszahl multiplizieren oder durch diese dividieren muss.
+- Unverstandene Regeln („Komma verschieben“) führen zu Fehlern wie 6,7 cm mal 100 = 6,700 cm.
+
+### Weitere
 - Messen beginnt am Linealrand oder bei 1. [[ohne Beleg]]
 - Einheiten werden weggelassen („Der Tisch ist 80 lang“). [[ohne Beleg]]
 - Gemischte Angaben werden falsch umgewandelt (1 m 5 cm wird als 15 cm statt 105 cm geschrieben). [[ohne Beleg]]
@@ -69,6 +100,9 @@ Leg das Lineal genau an und fang bei der **0** an zu messen!
 - ★★ Ordne: 1 km, 90 m, 1 200 m, 5 km, 999 m => 90 m, 999 m, 1 km, 1 200 m, 5 km
 - ★★ Tom springt 2 m 35 cm weit, Lea 2 m 8 cm. Wie viel weiter springt Tom? => 27 cm
 - ★★ Wie viele Amseln (Spannbreite 40 cm) brauchst du nebeneinander für die Spannbreite eines Steinadlers (1,90 m)? => knapp 5 (5 · 40 cm = 2 m)
+- ★★ Rechne: 1,24 m + 87 cm => 211 cm = 2,11 m
+- ★★ Rechne: 2,4 km – 620 m => 1 780 m = 1,78 km
+- ★★ Ergänze die Maßeinheit: Ein Lineal ist 30 ___ lang. Ein großer Schritt ist 10 ___ lang. => cm; dm
 - ★★★ Kleiner als ein Hochhaus: Kann das stimmen? Schätze die Höhe eines Stockwerks und miss deine Körpergröße. => z. B. 20 Stockwerke · 3 m = 60 m; 25 Kinder · ca. 1 m bis zur Schulter = 25 m – stimmt
 - ★★★ Eine Schnecke kriecht in einer Stunde 5 m. Wie lange braucht sie für 1 km? => 200 Stunden
 - ★★★ Schreibe in Kommaschreibweise: 3 m 5 cm, 12 km 300 m => 3,05 m; 12,300 km
@@ -80,6 +114,12 @@ Leg das Lineal genau an und fang bei der **0** an zu messen!
 - **Laufspuren:** Vergleich der eigenen Schrittlänge und Fußspuren mit den Angaben zu Tyrannosaurus rex aus dem Text.
 - **Spannbreiten vergleichen:** Pteranodon mit Stechmücke, Amsel, Steinadler und Düsenflugzeug. [[mat pkdptera:1]]
 - **Kleiner als ein Hochhaus:** in Partnerarbeit mit Maßband überprüfen; die Lösungswege an der Tafel sammeln – es gibt mehrere Lösungswege. [[mat pkdkdsstart:1]]
+
+### Aus primakom [[pkepkgvu 1]] [[pkepkmk 1]]
+- **Größenbuch:** Darin werden über die gesamte Grundschulzeit wichtige Stützpunktvorstellungen, die erarbeitet und besprochen wurden, festgehalten.
+- **Stützpunkte am Zahlenstrahl:** Lassen Sie die Kinder Stützpunktvorstellungen eines Größenbereiches am Zahlenstrahl einordnen.
+- **Klassenraum ausmessen:** Das Tafellineal wird an einer Seite des Klassenraumes angelegt, jeweils genau dort, wo das vorherige Messen endete; mitzählen, wie oft es angelegt wurde. Bleibt eine kleine Lücke, muss eine kleinere Einheit dazu genommen werden.
+- **Welche Maßeinheit?** Lückensätze mit passenden Einheiten ergänzen („Ein Lineal ist 30 ___ lang.“). [[mat pkepkeinh:1]]
 
 ### Weitere Ideen
 - **Körpermaße-Tag:** Tisch mit Spannen, Klassenraum mit Schritten messen – warum kommen verschiedene Zahlen heraus? [[ohne Beleg]]
@@ -105,6 +145,8 @@ Leg das Lineal genau an und fang bei der **0** an zu messen!
 - länger als, gleich lang, kürzer als: Vergleichswörter
 - schätzen: ungefähr angeben, ohne zu messen
 - Spanne: Abstand zwischen gespreiztem Daumen und kleinem Finger
+- Maßzahl und Maßeinheit: 2 m – 2 ist die Maßzahl, m die Maßeinheit
+- Stützpunktvorstellung: gedankliches Bild für eine Größe (Tür ≈ 2 m)
 
 ## Bücher und Medien
 - PIKAS: „Messen“ und Mathebriefkasten (pikas.dzlm.de)

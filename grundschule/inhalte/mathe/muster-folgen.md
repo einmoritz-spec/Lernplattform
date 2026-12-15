@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Gesetzmäßigkeiten in Zahlenfolgen und Figurenmustern erkennen, beschreiben und fortsetzen.
 lehrplan: lsa-m12-muster, lsa-m34-muster, he-m-muster, th26-m-7, th10-m-2, th10-m-5, kmk-m-ms1, kmk-m-p3
 bild: mathe/muster.svg
-buch: pkbmw 1–3 | pkbkzl 12
+buch: pkbmw 1–3 | pkbkzl 12 | pkedform 3–8 | pkemhzf 1–5 | mat pkemhzf:1, pkedformkv:1
 werkzeug: hundertertafel
 schlagworte: Muster, Zahlenfolge, Figurenfolge, Regel, fortsetzen, Plättchenmuster, Quadratzahlen, Dreieckszahlen
 ---
@@ -27,6 +27,18 @@ Zum Abschluss erfindet jedes Kind eine eigene Folge für die **Knobelleine**; di
 ### Arten von Mustern
 Wiederholungsmuster (ABAB, AABAAB), Zahlenfolgen (2, 4, 6, 8 …; 1, 2, 4, 8 …; 1, 4, 9, 16 … Quadratzahlen), wachsende Muster und Figurenfolgen (Plättchentreppen, Streichholzfiguren, Dreieckszahlen), Muster in Rechnungen (1 + 9, 2 + 8 …; 11 · 11, 111 · 111), Muster in der Hundertertafel sowie Bandornamente und Parkette. [[ohne Beleg]]
 
+### Was ist ein Muster? [[pkedform 3–5, 8]]
+Im PIKAS-digi-Material „Formenmuster“ werden als Merkmale eines (mathematischen) Musters genannt: **Fortsetzbarkeit durch Wiederholung einer eindeutigen Anordnung (Sequenz)** und das Erkennen von Gesetzmäßigkeiten in Mustern; ggf. wird es von der umgangssprachlichen Verwendung des Begriffs abgegrenzt. Kinder sollen Gesetzmäßigkeiten in geometrischen Mustern erkennen, beschreiben und fortsetzen. Hilfreiche Fragen zu den Lernvoraussetzungen:
+- Inwieweit hat das Kind erfasst, dass Muster nicht beliebige Anordnungen von Farben und Formen sind, sondern dass in Mustern wiederholte Strukturen enthalten sind?
+- Inwieweit kann das Kind einzelne Sequenzen in Mustern erkennen?
+- Inwieweit kann das Kind erkannte Strukturen in Mustern fortsetzen?
+- Inwieweit ist das Kind in der Lage, einfache oder komplexe Muster selbst zu erstellen?
+
+Die immer wiederkehrende Sequenz lässt sich auch als Programm mit einer **Schleife** beschreiben (siehe [Algorithmen und erstes Programmieren](#/thema/mathe/programmieren)). [[mat pkedformkv:1]]
+
+### Zahlenfolgen erkunden [[pkemhzf 1–3]]
+In der Mahiko-Übung „Zahlenfolgen erkunden“ (Zahlraum bis 1 Million) sollen Muster in Zahlenfolgen entdeckt und fortgesetzt bzw. Lücken gefüllt werden. Dabei sollen die Zahlen der Zahlenfolge(n) in Beziehung zueinander gesetzt werden. Wichtig ist, dass das Kind Bezug zu den Abständen der bereits vorhandenen Zahlen nimmt. Zunächst werden Folgen gewählt, bei denen die Muster der Abstände durch die Addition entstehen, anschließend auch Zahlenfolgen, bei denen subtrahiert, multipliziert oder dividiert worden ist, oder bei denen jeder zweite Abstand immer gleich ist (z. B. +100 +40 +100 +40). Lücken können am Anfang, am Ende oder mitten in der Zahlenfolge sein. Impulse: „Beschreibe die Abstände zwischen den Zahlen der Zahlenfolge.“ „Welche Zahl müsstest du als nächstes eintragen? Warum?“ Wenn das Kind Schwierigkeiten hat, Muster zu entdecken, können Forschermittel wie Pfeile oder Farben helfen, Auffälligkeiten zu markieren. [[mat pkemhzf:1]]
+
 ### Muster mit Würfelmaterial [[pkbkzl 12]]
 Für die Ergebnisse der Neunerreihe benötigt man mit Würfelmaterial immer 9 Teile, denn es wird immer ein Zehner weniger und ein Einer mehr (−10 + 1 = −9). Bei jedem dritten Ergebnis der Dreierreihe benötigt man drei Teile; dazwischen sind es 6 und 9 Teile.
 
@@ -39,6 +51,9 @@ Muster eignen sich für **natürliche Differenzierung**: Alle Kinder können ein
 > Ein Muster ist erst verstanden, wenn man auch weit entfernte Glieder bestimmen kann.
 
 ## Typische Fehler
+### Aus PIKAS digi [[pkedform 4, 8]]
+- Muster werden als beliebige Anordnungen von Farben und Formen gesehen; die wiederkehrende Sequenz wird nicht erkannt.
+
 ### Weitere
 - Nur das nächste Glied wird betrachtet, die Regel nicht verallgemeinert. [[ohne Beleg]]
 - Bei wachsenden Figuren wird immer die gleiche Anzahl dazugelegt, obwohl sie wächst. [[ohne Beleg]]
@@ -55,9 +70,13 @@ Erfinde selbst ein Muster und lass deinen Partner die Regel raten!
 - ★ Setze fort: 5, 10, 15, 20, … => 25, 30, 35
 - ★ Setze fort: ● ■ ▲ ● ■ ▲ … => ● ■ ▲
 - ★ Setze fort: 20, 18, 16, … => 14, 12, 10
+- ★★ Setze fort: 11 100, 12 100, 13 100, … => 14 100, 15 100, 16 100
+- ★★ Setze fort: 2 000, 4 000, 8 000, … => 16 000, 32 000, 64 000
 - ★★ Setze fort: 1, 2, 4, 8, … => 16, 32, 64
 - ★★ Setze fort: 3, 4, 6, 9, 13, … => 18, 24 (es kommt immer eins mehr dazu)
 - ★★ Finde die Regel: 1, 4, 9, 16, … => Quadratzahlen: 25, 36
+- ★★★ Welche Zahl passt nicht? 10 400, 10 500, 10 540, 10 640, 10 680, 10 780, 10 880, 10 920, 10 960 => 10 880 (Muster +100, +40: richtig wäre 10 820)
+- ★★★ Welche Zahl passt nicht? 1 280 000, 640 000, 320 000, 160 000, 80 000, 30 000, 20 000, 10 000, 5 000 => 30 000 (immer halbieren: richtig wäre 40 000)
 - ★★★ Plättchentreppe: 1, 3, 6, 10 Plättchen. Wie viele hat die 6. Treppe? => 21 (Dreieckszahlen)
 - ★★★ Wie viele Streichhölzer braucht man für 10 Quadrate in einer Reihe? => 31
 - ★★★ Setze fort: 1, 1, 2, 3, 5, 8, … => 13, 21 (die beiden vorigen addieren)
@@ -67,6 +86,9 @@ Erfinde selbst ein Muster und lass deinen Partner die Regel raten!
 - **Formen- und Farbendetektive:** Formen und Farben im Klassenraum finden.
 - **Muster-Werkstatt** mit grünen, roten und blauen Angeboten; Expertenkinder helfen.
 - **Knobelleine:** Jedes Kind erfindet eine Musterschlange, die anderen setzen sie fort.
+
+### Aus Mahiko [[pkemhzf 1–3]]
+- **Fehlerhafte Zahlenfolgen:** Das Kind findet die Zahl, die nicht dem Muster entspricht, begründet mit Forschermitteln und korrigiert den Fehler. „Welche Zahl müsste dort stehen, damit sie in das Muster der Zahlenfolge passt?“ In den Folgen kann sich ein Fehler verstecken oder auch mehrere. [[mat pkemhzf:1]]
 
 ### Weitere Ideen
 - **Musterketten:** Aus Perlen, Plättchen oder Steckwürfeln Muster legen und fortsetzen. [[ohne Beleg]]

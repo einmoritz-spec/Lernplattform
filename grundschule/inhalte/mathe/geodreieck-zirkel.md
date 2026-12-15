@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Rechte Winkel, parallele und senkrechte Linien, Kreise und Vierecke genau zeichnen.
 lehrplan: lsa-m34-figuren, he-m-raum, th26-m-17, th10-m-18, kmk-m-rf2, kmk-m-p6
 bild: mathe/zeichnen.svg
-buch: pkcwze 1 | pkcwzg 1 | pkcwfz 1 | pkcgag 28
+buch: pkcwze 1 | pkcwzg 1 | pkcwfz 1 | pkcgag 28 | pkepkze 1 | mat pkepkzuhr:1
 schlagworte: Geodreieck, Zirkel, Lineal, rechter Winkel, parallel, senkrecht, Radius, Durchmesser, Mittelpunkt, Kreisbogen, Vierecke, Raute, Trapez, Parallelogramm, Gitterpapier, Punkteraster
 ---
 ## Sachinfo
@@ -21,6 +21,21 @@ Das Kind ist in der Lage, ...
 
 ### Fachbegriffe beim Zeichnen [[pkcwzg 1]]
 Das Kind ist in der Lage, Ausdrücke für das Beschreiben von Zeichnungen und Zeichengeräten fachgerecht zu verwenden (z. B. **Parallele, Gerade, Kreisbogen, Radius, rechter Winkel**), Zeichenwerkzeuge korrekt zu verwenden (z. B. Lineal, Geodreieck, Zirkel) und Bögen, zueinander parallele oder senkrechte Geraden mit Zeichengeräten (z. B. Zirkel, Geodreieck, digitale Werkzeuge) zu zeichnen.
+
+### Warum zeichnen? [[pkepkze 1]]
+Unter Zeichnen ist nicht nur das exakte Zeichnen mit Lineal, Geodreieck oder Zirkel auf einem weißen Blatt Papier zu verstehen, sondern auch das Zeichnen auf Punkt- oder Karorastern oder auch das Freihandzeichnen, was in der Literatur auch häufig als Skizzieren bezeichnet wird. Das Zeichnen von geometrischen Objekten kann zur Entwicklung von geometrischen Begriffen, aber auch der Raumvorstellung beitragen. Umgekehrt sind die Kenntnis geometrischer Begriffe und eine Raumvorstellung Voraussetzung dafür, dass man etwas zeichnen kann. Kinder müssen lernen, wie sie geometrische Objekte auf einem Blatt Papier abbilden können („Abbildungswissen“), und wissen, wie die Zeichnung auszuführen ist („Ausführungswissen“).
+
+### Zeichengeräte und ihre Knackpunkte [[pkepkze 1]]
+- **Freihandzeichnen:** Die Kinder müssen verstehen, dass Freihandzeichnungen irgendwann nicht mehr ausreichen. Von Beginn an verdeutlichen, dass solche Zeichnungen als Skizze dienen und je nach Aufgabenstellung absolut ausreichend sind; für exakte Zeichnungen braucht man die Zeichengeräte.
+- **Geodreieck und Lineal:** Mit ihnen können eine perfekte gerade Linie, rechte Winkel oder Parallelen gezeichnet werden. Die Benutzung stellt einen Lernprozess dar, sodass anfänglicher Frust bei vielen Kindern durchaus normal ist. Die Kinder müssen lernen, das Zeichengerät mit der Nichtschreibhand so festzuhalten, dass die Schreibhand die Zeichnung durchführen kann.
+- **Zeichenuhr:** ein in 60 gleich große Abschnitte unterteilter Kreis; Hilfsmittel zum Zeichnen von regelmäßigen und symmetrischen Figuren, indem man Punkte mit gleichen Abständen verbindet. Ohne Nummern zählen die Kinder unentwegt Striche – daher sollte die Uhr stets wie ein vollständiges Ziffernblatt einer Uhr ausgefüllt sein. [[mat pkepkzuhr:1]]
+- **Zirkel:** Die Kinder müssen lernen, den Zirkel mit der Spitze in das Papier zu stecken und nur oben an der Halterung um diese Spitze zu drehen. Diese besondere Art, ein Zeichengerät zu führen, sollte gemeinsam besprochen werden.
+- **Computer** (z. B. GeoGebra prim): Zeichnungen können dynamisch verändert werden. Doch am Computer einen rechten Winkel zeichnen zu können, heißt noch lange nicht, dass die Kinder verstanden haben, was ein rechter Winkel ist und wie er zeichnerisch auf dem Blatt Papier entsteht.
+
+### Zeichenpapiere [[pkepkze 1]]
+- **Karoraster (Kästchenpapier):** gute Orientierung für gerade Linien; Rechtecke, Parallelogramme oder Trapeze lassen sich leicht zeichnen, der Radius beim Zirkel lässt sich gut einstellen. Rauten oder gleichseitige Dreiecke sind schwer zu zeichnen – die Kinder müssten „zwischen“ die Kästchen zeichnen.
+- **Punkteraster (Isometriepapier):** eignet sich zum Zeichnen von symmetrischen Mustern, Kreisbildern oder Würfelgebäuden; die Kinder verlieren aber leicht den Überblick, welche Punkte verbunden werden müssen.
+- **Weißblatt:** zwingt zum exakten Zeichnen und sollte – wenn die Zeichnungen exakt werden sollen – erst nach dem Zeichnen auf dem Karo- oder dem Punkteraster erfolgen.
 
 ### Geodreieck richtig nutzen
 Mit dem Geodreieck zeichnet man gerade Linien, parallele und senkrechte Linien und misst Strecken und Winkel. Genaues Arbeiten erfordert Übung und Geduld. [[ohne Beleg]]
@@ -41,6 +56,8 @@ Quadrat, Rechteck, Raute, Parallelogramm, Trapez und Drachenviereck lassen sich 
 - Beim Messen wird am Rand statt beim Nullpunkt angesetzt. [[ohne Beleg]]
 - Radius und Durchmesser werden verwechselt. [[ohne Beleg]]
 - Die Zirkelspitze verrutscht, der Kreis schließt nicht. [[ohne Beleg]]
+- Der Zirkel wird an den Schenkeln statt oben an der Halterung gedreht. [[pkepkze 1]]
+- Das Zeichengerät wird mit der Nichtschreibhand nicht festgehalten und verrutscht. [[pkepkze 1]]
 
 ## Für Kinder
 Mit dem **Zirkel** zeichnest du runde Kreise. Stelle den Zirkel auf den **Radius** ein – das ist der Abstand vom Mittelpunkt zum Rand.
@@ -70,6 +87,11 @@ Zwei Linien sind **parallel**, wenn sie überall gleich weit voneinander entfern
 - **Muster weiterzeichnen:** Muster aus geometrischen Formen (weiter-)zeichnen (z. B. „Muster fortsetzen“, Aktivität 36 der Kartei „Mathematik am Schulanfang“); eine Figurenfolge abzeichnen und die 4. und 5. Figur ergänzen („Wie verändern sich die Figuren? Wie sieht die 10. Figur aus?“).
 - **Isometrisches Papier:** geometrische Figuren auf isometrischem Papier zeichnen.
 - **Netze und Bauwerke zeichnen:** Netze zu Körpern zeichnen; Baupläne, Schrägbilder und Seitenansichten von dreidimensionalen Bauwerken zeichnen.
+
+### Aus primakom [[pkepkze 1]]
+- **Beraterkreis:** Unsichere Kinder treffen sich mit der Lehrkraft und besprechen gemeinsam, wie mit einem Lineal oder Geodreieck gezeichnet werden kann.
+- **Zeichenuhr:** regelmäßige und symmetrische Figuren durch Verbinden von Punkten mit gleichen Abständen zeichnen. [[mat pkepkzuhr:1]]
+- **Legematerial auf dem Punkteraster:** Aus dicker Pappe ausgeschnittenes Legematerial (Kreise, Dreiecke, Trapeze, Rauten …) wird auf das Punkteraster gelegt, die Kinder umfahren es und erzeugen so Muster.
 
 ### Weitere Ideen
 - **Zirkelkunst:** Rosetten, Blumenmuster und Mandalas mit dem Zirkel zeichnen und ausmalen. [[ohne Beleg]]

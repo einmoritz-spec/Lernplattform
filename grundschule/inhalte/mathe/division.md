@@ -5,7 +5,7 @@ klassen: 2, 3
 kurz: Aufteilen und Verteilen, Divisionsaufgaben als Umkehrung des Einmaleins.
 lehrplan: lsa-m12-rechnen, lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-3, th10-m-4, kmk-m-zo2
 bild: mathe/teilen.svg
-buch: pkarsv 24, 28, 45, 47 | pka1d1 1–5 | pkagdh 1–2 | pkadkh 1–2 | pkaw100dv 1 | pkaw100dd 1
+buch: pkarsv 24, 28, 45, 47 | pka1d1 1–5 | pkagdh 1–2 | pkadkh 1–2 | pkaw100dv 1 | pkaw100dd 1 | pkemhdvw 1 | pkemhhdw 1
 werkzeug: rechnen:geteilt, rechnen:rest
 schlagworte: teilen, dividieren, verteilen, aufteilen, Rest, Umkehraufgabe, Kernaufgaben, Einsdurcheins, Konstanzgesetz, Quotient, Dividend, Divisor
 ---
@@ -52,7 +52,12 @@ Das Kind ist in der Lage, …
 - „einfache“ Aufgaben des kleinen 1:1 zu identifizieren und zu beschreiben.
 - verschiedene Ableitungsstrategien (z. B. Nutzung von Nachbaraufgaben) abhängig von der Aufgabe sicher anzuwenden.
 
-### Division mit Rest
+### Division mit Rest [[pkemhdvw 1]] [[pkemhhdw 1]]
+Aus dem Alltag kennen die Kinder auch Situationen, in denen eine Gesamtmenge, zum Beispiel 14 Äpfel auf 3 Kinder, nicht ohne Rest verteilt werden kann. Anknüpfend daran lässt sich die Division mit Rest einführen. In der Mathesprache wird der Rest durch das „R“ in Verbindung mit der übrigbleibenden Menge besonders gekennzeichnet, z. B. R2. Das Dividieren mit Rest ist für das Anbahnen eines allgemeinen Verständnisses von Brüchen und Dezimalzahlen bedeutend. Beim halbschriftlichen Dividieren wird ein Rest so gekennzeichnet: 123 : 4 = 30 R 3.
+
+Es ist wichtig, dass die Kinder ein Verständnis für gerechtes Teilen im mathematischen Sinn entwickeln, also lernen, dass bspw. nicht die Größe der Äpfel entscheidend ist, sondern, dass jedes Kind die gleiche Anzahl an Äpfeln erhält. Insbesondere didaktisches Material, wie z. B. Plättchen, eignet sich zur Verdeutlichung des gerechten Teilens im mathematischen Sinne, da die Elemente stets gleichwertig sind.
+
+### Den Rest prüfen und deuten
 Nicht jede Division geht auf. 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 = 2. Der Rest ist immer **kleiner als der Divisor** (Teiler). In Sachaufgaben muss man überlegen, was der **Rest bedeutet**: 17 Kinder, Autos mit 5 Plätzen → man braucht 4 Autos; 17 Kekse, je 5 pro Tüte → 3 volle Tüten, 2 Kekse bleiben übrig. [[ohne Beleg]]
 
 ### Teilen und die Null
@@ -64,6 +69,7 @@ Nicht jede Division geht auf. 14 : 3 = 4 Rest 2, weil 4 · 3 = 12 und 14 − 12 
 - Zueinander passende Multiplikations- und Divisionsaufgaben werden nicht erkannt; Divisionsaufgaben werden nicht mit Hilfe der Umkehraufgaben gelöst.
 
 ### Weitere
+- Zu einem vorgegebenen Term wird eine Rechengeschichte formuliert, die nicht zur Division passt, sondern evtl. eine andere Grundrechenart anspricht; oder einzelne Angaben, z. B. die erste oder zweite Zahl der Aufgabe, werden nicht definiert. [[pkemhdvw 1]]
 - Dividend und Divisor werden vertauscht (3 : 12). [[ohne Beleg]]
 - Der Rest ist größer als der Divisor (17 : 5 = 2 R 7). [[ohne Beleg]]
 - In Sachaufgaben wird der Rest ignoriert (25 Kinder, Autos mit 4 Plätzen → 6 Autos statt 7). [[ohne Beleg]]

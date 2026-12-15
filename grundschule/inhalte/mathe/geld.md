@@ -5,13 +5,20 @@ klassen: 1, 2
 kurz: Münzen und Scheine kennen, Beträge legen, bezahlen und Wechselgeld berechnen.
 lehrplan: lsa-m12-groessen, lsa-m12-messen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2, kmk-m-gm3
 bild: mathe/geld.svg
-buch: pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2
+buch: pkdwgroessen 1 | pkdwrechnen 1 | pkdgeldinfo 1–4 | pkdfrivergl 1–5 | pkdfrisach 1 | pkdfrihinw 2 | pkemige1 1 | pkemige2 1 | pkepkgv 1
 werkzeug: rechnen:geld
 schlagworte: Euro, Cent, Münzen, Scheine, bezahlen, Wechselgeld, Kommaschreibweise, einkaufen
 ---
 ## Sachinfo
 ### Geld als Lernfeld
 Geld verbindet Zahlen, Größen und Alltag; für viele Kinder ist es die erste **Größe**, mit der sie rechnen. Es gibt **8 Münzen** (1, 2, 5, 10, 20, 50 Cent, 1 €, 2 €) und **7 Scheine** (5, 10, 20, 50, 100, 200, 500 €; der 500-€-Schein wird seit 2019 nicht mehr ausgegeben, bleibt aber gesetzliches Zahlungsmittel). Kinder lernen sie und ihre Wertigkeit kennen. Die Umrechnung **1 € = 100 ct** ist ein Anwendungsfall des Stellenwertsystems. [[ohne Beleg]]
+
+### Besonderheiten des Größenbereichs Geldwerte [[pkemige1 1]] [[pkemige2 1]] [[pkepkgv 1]]
+Die Größe Geld ist keine physikalische oder geometrische Größe, sondern gilt als sogenannte „Zählgröße“. Repräsentanten der Größe Geld sind zum einen Münzen und Scheine, aber auch Waren bzw. Preise von Waren. Die im Umlauf befindlichen Scheine und Münzen haben eine fest vorgegebene Stückelung; mit ihnen müssen alle anderen Geldwerte dargestellt werden (können). Geld ist – im Gegensatz zu anderen Größenbereichen – nicht beliebig in kleinere Einheiten unterteilbar. Im konkreten Zahlungsverkehr ist 1 Cent die kleinste Geldeinheit. Muss ein Geldbetrag aufgeteilt werden, dann kann es deshalb erforderlich sein, einen Rest zu lassen bzw. zu runden.
+
+Der Wert der Waren ist nicht konstant: Der Preis einer Ware kann zur selben Zeit in verschiedenen Geschäften unterschiedlich sein und auch innerhalb eines Geschäftes variieren (Saisonartikel, Schlussverkauf, Packungsgröße). Ware und Preis verhalten sich hier allerdings nur selten proportional zueinander (Mengenrabatt).
+
+Für das Verfügen über Größenvorstellungen ist die Fähigkeit des **Wechselns** von Geldbeträgen eine tragende Komponente: Kinder kennen Münzen und Scheine, können Geldbeträge wechseln und auf verschiedene Weise darstellen und bei einer gegebenen Münzkollektion zwischen **Anzahl und Wert** der Münzen unterscheiden. Zugleich geht es um das realistische Einschätzen von Preisen: Kinder sollten wissen, welche Waren man beispielsweise für 1 €, für 10 € oder 100 € kaufen kann. So kosten beispielsweise 10 Kugeln Eis ungefähr so viel wie ein Taschenbuch.
 
 ### Größenvorstellungen zu Geldwerten [[pkdwgroessen 1]] [[pkdwrechnen 1]]
 In der Grundschule sollen Kinder tragfähige Vorstellungen zu zentralen Größenbereichen (Länge, Gewicht, Zeit, Geld, Volumen usw.) aufbauen. Größen sollen verglichen, geordnet und gemessen werden. Dabei sollen die Kinder alltagstaugliche Stützpunktvorstellungen entwickeln und nutzen.
@@ -41,8 +48,8 @@ Unter der Problemstellung **„Immer … Euro. Lege und schreibe. Finde verschie
 Preise werden auf zwei Arten geschrieben: **2,50 €** (mit Komma) und **2 € 50 ct**; auch in Cent ist möglich: 3,45 € = 3 € 45 ct = 345 ct. Das Komma trennt Euro und Cent – das ist der erste Kontakt mit Dezimalzahlen. Kinder sollten die Schreibweisen lesen und ineinander umwandeln. [[ohne Beleg]]
 
 ### Rechnen mit Geld
-- Münzen und Scheine erkennen und nach **Wert** ordnen (nicht nach Größe!) [[ohne Beleg]]
-- Beträge auf verschiedene Weise legen, auch mit möglichst wenigen Münzen [[ohne Beleg]]
+- Münzen und Scheine erkennen und nach **Wert** ordnen (nicht nach Größe!); zwischen Anzahl und Wert der Münzen unterscheiden [[pkemige2 1]]
+- Beträge auf verschiedene Weise legen (Geldbeträge wechseln und darstellen) [[pkemige2 1]]
 - **Wechselgeld** bestimmen: Beim Herausgeben wird oft **ergänzt** – bei 3,70 € Preis und 5 € Zahlung legt man zum Preis dazu, bis 5 € erreicht sind. [[ohne Beleg]]
 
 ### Verantwortungsvoller Umgang mit Geld [[pkdfrivergl 1–5]] [[pkdfrisach 1]]
@@ -94,8 +101,11 @@ Auf dem Preisschild steht **2,50 €**. Das sind 2 Euro und 50 Cent.
 - **Karten tauschen:** „Gibst du mir deine 7 Euro-Karte? Dafür gebe ich dir diese 5 Euro-Karte.“
 - **Einkaufssituationen nachspielen:** Preise vergleichen, Geld wechseln, Gesamtpreise überschlagen.
 
+### Aus primakom und PIKAS inklusiv [[pkepkgv 1]] [[pkemige2 1]]
+- **Klassenladen:** Die Einrichtung eines Klassenladens bietet für die Kinder eine motivierende Möglichkeit, eigene Geldbeträge zu verwalten, auszugeben, Geld zu wechseln und Rückgeld zu überprüfen. Hierbei kann der Unterschied zwischen Anzahl und Wert von Münzen erfahren und das Rechnen mit Geldbeträgen geübt werden.
+- **Preise einschätzen:** Stützpunkte in Preisstufen sammeln, z. B. 10 ct bis 1 €: Kugel Eis, Bleistift, Brötchen; 5 € bis 10 €: Taschenbuch, Eintritt ins Schwimmbad; 100 € bis 500 €: Fahrrad. Die Kinder bei der Auswahl der Repräsentanten beteiligen; den sozialen und kulturellen Kontext der Kinder beachten.
+
 ### Weitere Ideen
-- **Klassen-Kaufladen:** Waren mit Preisschildern, Spielgeld, Kasse; Kinder wechseln Rollen. [[ohne Beleg]]
 - **Prospektrechnen:** Einkaufsliste mit 10 € Budget planen. [[ohne Beleg]]
 - **Münz-Fühlspiel:** Münzen ertasten (Rand, Größe, Dicke). [[ohne Beleg]]
 - **Flohmarkt:** Eigene Gegenstände mit Preisen anbieten, Einnahmen berechnen. [[ohne Beleg]]

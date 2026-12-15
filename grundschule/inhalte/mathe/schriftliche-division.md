@@ -5,7 +5,7 @@ klassen: 4
 kurz: Schrittweise dividieren durch einstellige Zahlen und Zehnerzahlen – vom schrittweisen Teilen zum Verfahren.
 lehrplan: lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-6, kmk-m-zo2
 bild: mathe/schriftlich-geteilt.svg
-buch: pkbsr 2, 6 | pkbsmdm 5–6
+buch: pkbsr 2, 6 | pkbsmdm 5–6 | pkemhdivw 1 | pkemhdiv1 1–6 | pkemhdiv2 1–4 | pkemhdiv3 1–4 | pkemhdiv4 1–4 | mat pkemhdiv1:1, pkemhdiv2:1, pkemhdiv3:1, pkemhdiv4:1
 werkzeug: rechnen:schriftlich-geteilt, rechnen:rest
 schlagworte: schriftlich dividieren, teilen, Rest, herunterholen, Entbündeln, Schrittweise, Probe, Divisor, Dividend, Quotient
 ---
@@ -22,17 +22,36 @@ Der schriftliche Algorithmus der Division knüpft an die halbschriftliche Strate
 
 Bei 624 : 4 kann der Dividend – wie im schriftlichen Verfahren – in 4 Hunderter (notiert als 400), 20 Zehner (notiert als 200) und 24 Einer zerlegt werden. Das Gesamtergebnis muss jedoch durch die Addition der Teilergebnisse in einem abschließenden Rechenschritt ermittelt werden (100 + 50 + 6).
 
+### Vom größten Stellenwert aus [[pkemhdivw 1]]
+Wie auch alle anderen schriftlichen Rechenverfahren folgt die schriftliche Division klar vorgegebenen Handlungsanweisungen. Dabei wird hier, anders als bei den anderen schriftlichen Rechenverfahren, vom größten zum kleinsten Stellenwert vorgegangen. Ist die letzte Stelle nicht restlos durch den Divisor teilbar, so wird dieser Rest mit der Restschreibweise hinter das Ergebnis geschrieben. Um Kinder zu unterstützen, alle Schritte dieses Rechenverfahrens richtig auszuführen, ist eine genaue Sprech- und Schreibweise notwendig.
+
+Mithilfe der schriftlichen Division können Kinder beliebig große Zahlen sicher dividieren. Gleichwohl gilt dieser Algorithmus als sehr komplex und als das schwierigste unter den schriftlichen Rechenverfahren. Die Entwicklung eines Verständnisses für das Verfahren sollte daher stärker im Fokus stehen als ausgiebige automatisierende Übungen.
+
+### Sprechweise [[pkemhdiv2 1–3]]
+Beispiel **984 : 8** (Sprechweise aus dem Mahiko-Material):
+
+> „Ich beginne mit der größten Stelle (ganz links). 8 passt 1-mal in die 9. Schreibe 1. 1 · 8 = 8, schreibe 8. 9 – 8 = 1, schreibe 1. 8 Zehner dazu. 8 passt 2-mal in die 18. Schreibe 2. 2 · 8 = 16, schreibe 16. 18 – 16 = 2, schreibe 2. 4 Einer dazu. 8 passt 3-mal in die 24. Schreibe 3. 3 · 8 = 24, schreibe 24. 24 – 24 = 0, schreibe 0.“
+
+Bei manchen Aufgaben ist die erste Ziffer der ersten Stelle des Dividenden nicht durch den Divisor teilbar, da diese kleiner ist (2257 : 7). In diesem Fall muss daher direkt im ersten Schritt entbündelt und die Ziffer der nächst kleineren Stelle dazu genommen werden: „7 passt 0-mal in die 2, also nehme ich die Hunderter dazu.“ Bei zunehmender Sicherheit können die Hilfestellungen (Stellenwerte und Pfeile) auch weggelassen werden. Abschließend kann als **Probe** schriftlich multipliziert werden. Die Umkehraufgabe der Divisionsaufgabe dient der Kontrolle, ob die schriftliche Division korrekt ausgeführt wurde. [[mat pkemhdiv2:1]]
+
+### Nullen im Dividenden und im Ergebnis [[pkemhdiv3 1–3]]
+Dem Kind soll bewusst werden, dass die Rechnung noch nicht beendet ist, wenn die vorletzte Ziffer des Dividenden ausgerechnet wurde – auch wenn die Division genau aufging und nun „nur“ noch eine Null an der Einerstelle steht (8760 : 4 = 2190: die 4 passt 0-mal in 0 Einer, also wird eine 0 bei den Einern im Ergebnis notiert). Nullen an anderen Stellen im Dividenden müssen – wie alle anderen Ziffern bei der schriftlichen Division – mitgerechnet bzw. heruntergeholt werden (2002 : 7 = 286). Treten innerhalb der Rechnung Ziffern auf, die 0-mal durch den Divisor teilbar sind (12246 : 6 = 2041), lassen Kinder die Null, die dabei im Ergebnis an der passenden Stelle notiert werden muss, häufig weg. [[mat pkemhdiv3:1]]
+
 ### Weitere Hinweise
-Vor dem Rechnen sollte **überschlagen** werden, wie viele Stellen das Ergebnis hat (846 : 3 → Ergebnis über 200, also dreistellig). Das verhindert vergessene Nullen im Quotienten. Der Rest muss immer kleiner als der Divisor sein. Die **Probe** erfolgt mit der Umkehraufgabe (156 · 4 = 624). [[ohne Beleg]]
+Vor dem Rechnen sollte **überschlagen** werden, wie viele Stellen das Ergebnis hat (846 : 3 → Ergebnis über 200, also dreistellig). Der Rest muss immer kleiner als der Divisor sein. [[ohne Beleg]]
 
 > Steht beim Herunterholen eine Zahl kleiner als der Divisor, schreibt man **0** in das Ergebnis.
 
 ## Typische Fehler
+### Aus Mahiko [[pkemhdivw 1]] [[pkemhdiv4 1–4]]
+- Kinder holen bei der Notation Ziffern nicht oder falsch herunter, sodass mit falschen Ziffern weitergerechnet wird (2432 : 8 = 34 statt 304: zu viele Ziffern heruntergeholt). Grund dafür kann auch eine fehlende Berücksichtigung der Nullen innerhalb des Dividenden sein.
+- Oftmals wird keine Null im Ergebnis notiert, wenn nach dem Herunterholen einer Ziffer der Stellenwert nicht als Ganzes durch den Divisor geteilt werden kann (6412 : 4 = 163 statt 1603).
+- Kinder nutzen nicht das maximale Vielfache des Divisors im Teildividenden, wodurch das Ergebnis häufig zu groß wird (3194 : 6 = 5212 R 2 statt 532 R 2: die Differenz wird in einem „neuen“ Stellenwert im Ergebnis notiert).
+- Ein Teilergebnis wird nicht aufgeschrieben (7835 : 5 = 157 statt 1567).
+- Schwierigkeiten im Zusammenhang mit der Subtraktion: Manchmal vergessen die Kinder, die Differenz zu notieren, oder berechnen sie falsch. [[mat pkemhdiv4:1]]
+
 ### Weitere
-- Nullen im Quotienten werden vergessen (624 : 6 = 14 statt 104). [[ohne Beleg]]
 - Der Rest wird größer als der Divisor. [[ohne Beleg]]
-- Beim Herunterholen wird eine Stelle übersprungen. [[ohne Beleg]]
-- Das Teilergebnis wird an der falschen Stelle im Ergebnis notiert. [[ohne Beleg]]
 
 ## Für Kinder
 Teile **Stelle für Stelle**, von links nach rechts. Was übrig bleibt, tauschst du in die nächste Stelle um und nimmst es mit zur nächsten Ziffer.
@@ -51,17 +70,26 @@ Passt der Divisor gar nicht hinein, schreibst du eine **0** ins Ergebnis.
 - ★★ 624 : 6 => 104
 - ★★ 917 : 4 => 229 Rest 1
 - ★★ Rechne 624 : 4 auch schrittweise: 400 : 4, 200 : 4, 24 : 4. => 100 + 50 + 6 = 156
+- ★★ 864 192 : 7 => 123 456
+- ★★ 2 257 : 7 => 322 Rest 3
+- ★★ 2 002 : 7 => 286
 - ★★★ 4 560 : 30 => 152
 - ★★★ 375 Kinder fahren in Bussen mit 50 Plätzen. Wie viele Busse? => 8 Busse (7 Busse für 350, 25 Kinder bleiben übrig)
 - ★★★ Welche Ziffer fehlt? 7☐2 : 4 = 188 => 752
+- ★★★ 12 246 : 6 => 2 041
+- ★★★ Finde den Fehler: 6 412 : 4 = 163 => Die Null fehlt: 6 412 : 4 = 1 603
 
 ## Unterrichtsideen
+### Aus Mahiko [[pkemhdiv1 1–6]] [[pkemhdiv2 3]] [[pkemhdiv4 1]]
+- **Schrittweises und schriftliches Dividieren vergleichen:** Timo rechnet 852 : 3 schrittweise (600 : 3, 240 : 3, 12 : 3), Aiko schriftlich. „Was ist bei Timos und Aikos Rechnung gleich? Was ist verschieden?“ „Wo findest du Timos Rechenschritte in Aikos Rechnung wieder?“ „Was rechnet Aiko statt 600 : 3 = 200? Warum geht das auch?“ Danach 5368 : 4 und 7499 : 6 (mit Rest): Wo ist der Rest in beiden Rechnungen genau wiederzufinden? [[mat pkemhdiv1:1]]
+- **Vielfachenliste:** Für einen ersten Zugang kann es dem Kind helfen, wenn es sich eine Vielfachenliste (z. B. 0 · 7 = 0, 1 · 7 = 7, 2 · 7 = 14, 3 · 7 = 21, …) anfertigt. Zeigt es mit zunehmender Geläufigkeit immer noch häufig Schwierigkeiten mit dem 1 · 1 bzw. 1 : 1, ist das keine Dauerlösung – dann zuerst das 1 · 1 bzw. 1 : 1 wiederholen.
+- **Finde den Fehler:** Kinderrechnungen mit typischen Fehlern untersuchen: „Wo hat sich dieses Kind vertan?“ „Welchen Tipp würdest du ihm geben?“ [[mat pkemhdiv4:1]]
+
 ### Weitere Ideen
 - **Teilen mit Geld:** 846 € (Scheine und Münzen) auf 3 Personen aufteilen; Hunderter müssen gewechselt werden. [[ohne Beleg]]
 - **Verteilen mit Dienes-Material:** Hunderter, Zehner, Einer auf Gruppen verteilen und entbündeln. [[ohne Beleg]]
 - **Verfahren vergleichen:** Dieselbe Aufgabe schrittweise und schriftlich lösen; die Teilrechnungen einander zuordnen. [[pkbsmdm 6]]
 - **Probe-Partner:** Ein Kind dividiert, das andere prüft mit der Malaufgabe. [[ohne Beleg]]
-- **Nullen-Fallen:** Aufgaben mit Nullen im Quotienten gezielt untersuchen. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Quotienten-Bingo:** Ergebnisse auf Bingokarten, Aufgaben werden genannt. [[ohne Beleg]]
@@ -69,6 +97,8 @@ Passt der Divisor gar nicht hinein, schreibst du eine **0** ins Ergebnis.
 
 ## Differenzierung
 - **Hilfen:** Stellenwerte über Dividend und Ergebnis notieren. [[pkbsmdm 5]]
+- **Stellenwerte und Pfeile:** Gerade zu Beginn unterstützen die Markierung der Stellenwerte (T H Z E) und das Nutzen von Pfeilen beim stellenweisen Herunterholen eine stellengerechte Notation. [[pkemhdiv2 1]]
+- **Aufgabenpool:** Aufgaben ohne Rest, dann mit Rest, dann Nullen im Dividenden und in den Teilrechnungen; die Aufgaben sind nur ein Pool – das Kind braucht ggf. weniger oder zusätzliche Aufgaben. [[pkemhdiv2 3]] [[pkemhdiv3 3]]
 - **Fördern:** Zuerst einstellige Divisoren ohne Rest, dann mit Rest; erst dreistellige, dann vierstellige Dividenden. [[ohne Beleg]]
 - **Fordern:** Zehnerzahlen als Divisor, Rest-Interpretationen in Sachaufgaben. [[ohne Beleg]]
 
