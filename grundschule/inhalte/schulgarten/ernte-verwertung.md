@@ -124,8 +124,8 @@ Mit einem Backofen lassen sich **Brot, Flammkuchen und Pizza** backen, auch mit 
 ### Die Schulküche beliefern [[lkb 168]] [[mat 4.11]]
 Die Köche sprechen mit dem Schulgarten-Team ab, **welche Pflanzen in welcher Menge** gebraucht werden. Reicht die Ernte nicht, wird zugekauft. So gelangen die Produkte direkt vom Garten in die Küche. Die Schüler lernen dabei unternehmerische Tätigkeiten kennen.
 
-### Hygiene beim Verarbeiten [[ohne Beleg]]
-Hände und Gemüse waschen, saubere Arbeitsflächen, sicherer Umgang mit Messern.
+### Hygiene beim Verarbeiten
+Hände und Gemüse waschen, saubere Arbeitsflächen, sicherer Umgang mit Messern. [[ohne Beleg]]
 
 ## Typische Fehler
 - Ernten, „was das Zeug hält“, ohne Gefäße und Plan: Das Gemüse welkt und ist voller Erde.
@@ -186,11 +186,11 @@ Wodurch verändert sich der Vitamin-C-Gehalt von Gartenprodukten? Mit Vitamin-C-
 ### Temperaturen im Holzbackofen messen [[mat 4.20]]
 Holzmenge abwiegen, Temperaturen von Backfläche, Decke und Wand alle 15 Minuten mit dem Infrarot-Thermometer messen, in einer Tabelle notieren und im Diagramm darstellen.
 
-### Braune Äpfel [[ohne Beleg]]
-Drei Apfelscheiben: eine mit Zitronensaft beträufeln, eine in Wasser legen, eine so lassen. Nach einer Stunde vergleichen.
+### Braune Äpfel
+Drei Apfelscheiben: eine mit Zitronensaft beträufeln, eine in Wasser legen, eine so lassen. Nach einer Stunde vergleichen. [[ohne Beleg]]
 
-### Trocknen und wiegen [[ohne Beleg]]
-Apfelringe oder Kräuter vor und nach dem Trocknen wiegen: Das Wasser ist verdunstet.
+### Trocknen und wiegen
+Apfelringe oder Kräuter vor und nach dem Trocknen wiegen: Das Wasser ist verdunstet. [[ohne Beleg]]
 
 ## Unterrichtsideen
 - **Ernte besprechen und planen:** Schritte, Gefäße, Werkzeuge, Menge. [[lkb 47]]

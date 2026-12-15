@@ -169,7 +169,7 @@ Fünf Liter aus der Gießkanne, gleichmäßig auf 1 m² trockenen Boden verteilt
 - **Tropfbewässerung** für Dauerkulturen (Rabatten, Beerenhecken, Staudenbeete) und Kübel: spart bis zu 60 % Wasser gegenüber Beregnung, die Blätter bleiben trocken. Mit Zeitschaltuhr und Feuchtefühler bedarfsgerecht; je komplexer, desto eher gibt es Störungen. Dann ist vielleicht ein Gießdienst besser.
 - **Regenwasser** ist kostenlos, entlastet Trinkwasseraufbereitung und Kanalisation und ist kalkarm und temperiert. Im Sommerhalbjahr kommen im Mittel **300 Liter pro m² Dachfläche** zusammen. Das Dach der Gartenhütte liefert wenig, ein Fallrohr vom Schulgebäude deutlich mehr (die Schulleitung wendet sich dafür ans Bauamt). Für eine fast drucklose Tropfbewässerung muss die Tonne **1,5 m erhöht** stehen.
 
-### Gemüse nach Pflanzenteilen [[ohne Beleg]]
+### Gemüse nach Pflanzenteilen
 | Pflanzenteil | Gemüse |
 |---|---|
 | Wurzel | Möhre, Radieschen, Rote Bete |
@@ -179,6 +179,8 @@ Fünf Liter aus der Gießkanne, gleichmäßig auf 1 m² trockenen Boden verteilt
 | Blüte | Blumenkohl, Brokkoli |
 | Frucht | Tomate, Gurke, Kürbis, Zucchini, Paprika |
 | Samen | Erbse, Bohnenkerne, Mais |
+
+[[ohne Beleg]]
 
 ### Beet ist nicht gleich Beet [[gaf 18–19]]
 Wo ziehe ich mein Gemüse vor und wie sorge ich trotz mäßigen Bodens für eine üppige Ernte? Alles eine Frage des richtigen Beets.
@@ -304,8 +306,8 @@ Von der **Möhre** essen wir die Wurzel, vom **Salat** die Blätter, von der **T
 ### Wie tief kommt das Wasser? [[lkb 46]]
 Auf 1 m² trockenen Boden 5 Liter Wasser gleichmäßig gießen und versickern lassen. Dann ein Stück Erde abstechen und messen, wie tief der Boden feucht ist (laut Buch nur ca. 2 cm). Mit 10–12 Litern wiederholen und vergleichen.
 
-### Gehackt oder nicht? [[ohne Beleg]]
-Zwei gleich große Beetstücke gleich gießen, eines hacken, eines nicht. Nach zwei Tagen mit dem Finger prüfen, wo die Erde feuchter ist.
+### Gehackt oder nicht?
+Zwei gleich große Beetstücke gleich gießen, eines hacken, eines nicht. Nach zwei Tagen mit dem Finger prüfen, wo die Erde feuchter ist. [[ohne Beleg]]
 
 ### Beet im Frühjahr vorbereiten [[mat 1.14]]
 Boden mit Grabegabel oder Sauzahn lockern, mit Harke zerkrümeln und glattziehen.

@@ -61,8 +61,8 @@ Der Schulgarten öffnet die Schule nach außen und holt Hilfe herein:
 ### Hochbeete und Pflanzbehälter [[lkb 70–72]]
 Hochbeete sind die größten Pflanzgefäße (Größe XL). Sie sind auch für Menschen im Rollstuhl erreichbar, stehen auf versiegelten Flächen und bringen die Pflanzen in Arbeitshöhe (Grundschulkinder etwa 0,6 m). Mehr dazu im Thema „Gärtnern ohne Garten“.
 
-### Beete anlegen [[ohne Beleg]]
-Beete sind höchstens etwa 1,20 m breit, damit man von beiden Seiten bis zur Mitte greifen kann. Auf den Wegen läuft man, die Beete betritt man nicht, sonst verdichtet sich der Boden.
+### Beete anlegen
+Beete sind höchstens etwa 1,20 m breit, damit man von beiden Seiten bis zur Mitte greifen kann. Auf den Wegen läuft man, die Beete betritt man nicht, sonst verdichtet sich der Boden. [[ohne Beleg]]
 
 ## Typische Fehler
 - Man könne den Schulgarten einfach an irgendeiner freien Stelle anlegen. Licht, Boden und Wasser müssen stimmen. [[lkb 20–21]]
