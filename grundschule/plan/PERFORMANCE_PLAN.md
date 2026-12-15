@@ -164,3 +164,14 @@ Strg+Z im vollen Blatt: 0,12 s (gut).
 - Messung Thema Wasservögel: RAM Desktop 699 → 673 MB, Handy 677 MB. Das liegt im Messrauschen (±25 MB). Die Zahl der DOM-Knoten ändert sich nicht, weil die Kacheln im DOM bleiben.
 - Ein echtes virtuelles Raster lohnt sich hier nicht: Die Themenseite zeigt nur etwa 100 Arten (rund 3.900 Knoten), der Bildbrowser lädt bereits portionsweise nach. Der Aufwand und das Risiko (Tastaturnavigation, Auswahl, Fokus) stehen nicht im Verhältnis zum Gewinn.
 - Offen: Editor mit sehr vielen Seiten (bis ca. 40.000 Knoten) wurde in dieser Etappe nicht angefasst.
+
+## Ergebnis Etappe 5 und 6 (geprüft, bewusst nicht umgesetzt)
+
+**Etappe 5 – Startdaten aufteilen / Service Worker**
+- Gemessen (Handy-Drosselung 4×): `index.json` + `lehrplaene.json` parsen in rund 15 ms und belegen rund 5 MB Heap (JS-Heap der Startseite insgesamt ca. 17 MB). Auf GitHub Pages sind beide zusammen gezippt nur etwa 1 MB.
+- `Z.lp` (16 Stellen), `Z.knoten` (12), `Z.hefte` (24) sind quer durch die App verwendet. Ein Nachladen bräuchte überall Warte-Haken; ein vergessener Haken zeigt stillschweigend leere Lehrpläne. Der Gewinn steht dazu in keinem Verhältnis, daher nicht umgesetzt.
+- Service Worker: Er fragt bewusst bei jedem Aufruf nach (netz zuerst, `no-cache`), damit nach einer Veröffentlichung nie eine Mischung aus alten und neuen Dateien entsteht. Eine Umstellung auf versionsbasiertes Zwischenspeichern spart Anfragen, riskiert aber genau das. Nicht umgesetzt.
+
+**Etappe 6 – Mathe / Englisch**
+- Mathe-Start: 38 Anfragen, größte Datei `katex.min.js` (273 KB, wird fast überall gebraucht). `nerdamer.js` (700 KB) wird nur vom Taschenrechner-Teil referenzierter Code gebraucht und nicht beim Start geladen. Nichts zu tun.
+- Englisch/Mathe lagen schon in der Baseline nur etwa 10 MB über dem leeren Browser.
