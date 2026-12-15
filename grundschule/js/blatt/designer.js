@@ -6,7 +6,7 @@ const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => 
 const esc = AB.x, r1 = n => Math.round(n * 10) / 10, uid = AB.uid;
 const SNAP = 1.5, VERSATZ = 3;
 
-const ARTNAME = { text: "Text", bild: "Bild", form: "Form", symbol: "Symbol", antwort: "Antwortfeld", ankreuz: "Ankreuzfeld", auswahl: "Auswahl", zeichnen: "Zeichenfeld" };
+const ARTNAME = { text: "Text", bild: "Bild", form: "Form", symbol: "Symbol", antwort: "Antwortfeld", ankreuz: "Ankreuzfeld", auswahl: "Auswahl", zeichnen: "Zeichenfeld", punkt: "Verbindungspunkt" };
 const ARTIC = {
   text: "M5 6h14M12 6v13M9 19h6",
   bild: "M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15.5 9.5h.01",
@@ -16,8 +16,9 @@ const ARTIC = {
   ankreuz: "M5 5h14v14H5zM8.5 8.5l7 7M15.5 8.5l-7 7",
   auswahl: "M3 12h4M10 12h4M17 12h4M8 12a4 3 0 1 0 8 0 4 3 0 1 0-8 0",
   zeichnen: "M4 4h16v16H4zM8 15l2.5-3 2 2 3.5-4",
+  punkt: "M5 7.5a1.5 1.5 0 1 0 0 .01M19 16.5a1.5 1.5 0 1 0 0 .01M6.5 8l11 8",
 };
-const GRUPPEN = [["Gestalten", ["text", "bild", "form", "symbol"]], ["Aufgabe", ["antwort", "ankreuz", "auswahl", "zeichnen"]]];
+const GRUPPEN = [["Gestalten", ["text", "bild", "form", "symbol"]], ["Aufgabe", ["antwort", "ankreuz", "auswahl", "zeichnen", "punkt"]]];
 const IC = {
   zurueck: "M15 5l-7 7 7 7", undo: "M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3", redo: "M15 14l5-5-5-5M20 9H10a6 6 0 0 0 0 12h3",
   links: "M15 6l-6 6 6 6", rechts: "M9 6l6 6-6 6",
@@ -59,10 +60,16 @@ function ansichtsZeile() {
   if (F.items.length) return F.items[Math.min(zeile, F.items.length - 1)];
   return Object.fromEntries(F.spalten.filter(s => s.art === "text" || s.art === "zahl").map(s => [s.k, s.l]));
 }
+/* gemischte Teile (Verbinden) zeigen in der Ansicht die nächste Zeile */
+function gemischteZeile() {
+  if (!F.items.length) return ansichtsZeile();
+  const i = Math.min(zeile, F.items.length - 1);
+  return F.items[(i + 1) % F.items.length];
+}
 function zeichneKarte() {
-  const c = ctx(), it = ansichtsZeile();
+  const c = ctx(), it = ansichtsZeile(), it2 = gemischteZeile();
   let svg = AB.formatRahmen(F, 1, { farbe: true });
-  for (const t of F.teile) { try { svg += AB.teilZeichnen(t, F, it, c, 1, { farbe: true }); } catch (e) { console.warn(e); } }
+  for (const t of F.teile) { try { svg += AB.teilZeichnen(t, F, t.gemischt ? it2 : it, c, 1, { farbe: true }); } catch (e) { console.warn(e); } }
   const sv = $(".ds-karte", wurzel);
   sv.setAttribute("viewBox", `0 0 ${W()} ${H()}`);
   sv.innerHTML = svg;
@@ -71,7 +78,7 @@ function zeichneUeber() {
   const ue = $(".ds-ueber", wurzel), einzel = sel.length === 1 ? teil(sel[0]) : null;
   const box = (t) => `left:${t.x * Z}px;top:${t.y * Z}px;width:${Math.max(t.w * Z, 6)}px;height:${Math.max(t.h * Z, 6)}px`;
   const c = ctx(), it = ansichtsZeile();
-  ue.innerHTML = F.teile.map(t => `<div class="ds-teil${sel.includes(t.id) ? " an" : ""}${draussen(t) ? " draussen" : ""}${AB.teilUeberlauf?.(t, F, it, c) ? " ueberlauf" : ""}" data-tid="${esc(t.id)}" style="${box(t)}"></div>`).join("")
+  ue.innerHTML = F.teile.map(t => `<div class="ds-teil${sel.includes(t.id) ? " an" : ""}${draussen(t) ? " draussen" : ""}${t.gemischt ? " gemischt" : ""}${AB.teilUeberlauf?.(t, F, t.gemischt ? gemischteZeile() : it, c) ? " ueberlauf" : ""}" data-tid="${esc(t.id)}" style="${box(t)}"></div>`).join("")
     + (einzel ? `<div class="ds-griffe" style="${box(einzel)}">${["nw", "n", "ne", "e", "se", "s", "sw", "w"].map(g => `<span class="ds-griff" data-griff="${g}"></span>`).join("")}</div>` : "")
     + ["karte-e", "karte-s", "karte-se"].map(g => `<span class="ds-griff ds-kgriff" data-griff="${g}"></span>`).join("");
 }
@@ -116,9 +123,10 @@ function teilFelder(t) {
   let art = "";
   if (t.art === "text") art = feld("Text", `<textarea data-e="text" rows="3">${esc(t.text)}</textarea><div class="ds-knoepfe"><button class="knopf" data-a="spalte">Spalte einsetzen</button><button class="knopf" data-a="luecke" data-tip="Markiertes Wort wird zur Lücke">Lücke</button></div>`)
     + feld("Größe", seg("gr", [[".85", "Klein"], ["1", "Normal"], ["1.3", "Groß"], ["1.6", "Sehr groß"]], String(+t.gr || 1)))
-    + feld("Ausrichtung", seg("align", [["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"]], t.align)) + schalter("b", "Fett", t.b);
+    + feld("Ausrichtung", seg("align", [["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"]], t.align)) + schalter("b", "Fett", t.b) + schalter("gemischt", "Gemischt (rechte Seite)", t.gemischt);
   else if (t.art === "bild") art = feld("Bild", auswahlFeld("sp", [...spaltenVon("bild").map(([k, l]) => [k, "Aus Spalte „" + l + "“"]), ["", "Festes Bild"]], t.sp || "")
-    + (t.sp ? "" : `<div class="ds-knoepfe">${t.src ? `<img class="ds-bildchen" src="${esc(t.src)}" alt="">` : ""}<button class="knopf" data-a="bildwahl">Bild wählen</button></div>`));
+    + (t.sp ? "" : `<div class="ds-knoepfe">${t.src ? `<img class="ds-bildchen" src="${esc(t.src)}" alt="">` : ""}<button class="knopf" data-a="bildwahl">Bild wählen</button></div>`)) + schalter("gemischt", "Gemischt (rechte Seite)", t.gemischt);
+  else if (t.art === "punkt") art = feld("Seite", seg("seite", [["links", "Links"], ["rechts", "Rechts"]], t.seite));
   else if (t.art === "form") art = feld("Form", seg("form", [["rechteck", "Rechteck"], ["kreis", "Kreis"], ["linie", "Linie"], ["pfeil", "Pfeil"]], t.form))
     + feld("Strich", seg("strich", [["voll", "Voll"], ["gestrichelt", "Gestrichelt"]], t.strich)) + schalter("flaeche", "Fläche im Farbton", t.flaeche);
   else if (t.art === "symbol") art = feld("Symbol", `<input type="search" class="ds-symsuche" placeholder="Symbol suchen"><div class="ds-symbole" data-e="name">${Object.entries(AB.SYM).map(([k, v]) => `<button data-v="${k}" class="${t.name === k ? "an" : ""}" data-such="${esc((v[0] + " " + (v[3] || "")).toLowerCase())}" data-tip="${esc(v[0])}"><svg viewBox="0 0 ${v[2] || 24} ${v[2] || 24}"><path d="${v[1]}"/></svg></button>`).join("")}</div>`);

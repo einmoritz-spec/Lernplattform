@@ -209,3 +209,5 @@ body.ab-dunkel .ds-vs-seite svg image{filter:brightness(.66) contrast(1.282) hue
   .ds-ablage{right:8px!important;left:8px;width:auto}
 }
 .ds-teil.ueberlauf{outline:1.5px dashed #d22f27;outline-offset:1px}
+/* gemischte Teile (Verbinden): zeigen die nächste Zeile – feiner gestrichelter Rahmen als Hinweis */
+.ds-teil.gemischt::after{content:"";position:absolute;inset:-3px;border:1px dashed color-mix(in srgb,var(--akzent) 45%,transparent);border-radius:3px;pointer-events:none}

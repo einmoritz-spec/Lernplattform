@@ -65,3 +65,4 @@ def test_punkt_normal(seite):
     assert t["seite"] == "links" and t["w"] == 4 and t["h"] == 4
     assert js(seite, "(f) => AB.formatHatVerbinden(AB.formatNormal(f))", VERB) is True
     assert js(seite, "(f) => AB.formatHatVerbinden(AB.formatNormal(f))", kopie()) is False
+
