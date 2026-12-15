@@ -1462,7 +1462,7 @@ function sammlungPopup(cfg, o = {}) {
     <div class="ab-satz-kopf"><span class="ab-satz-ic">${satzIc}</span><div class="ab-satz-titel"><b>${esc(cfg.name)}</b>${unter ? `<small>${esc(unter)}</small>` : ""}</div><div class="ab-satz-opt"></div>
       ${viele ? `<div class="ab-bib-suche ab-satz-suche">${IC.suche}<input type="search" placeholder="Suchen" value="${esc(o.q || "")}"></div>` : ""}<button class="ab-ik" data-sa="zu" data-tip="Schließen (Esc)">${IC.zu}</button></div>
     <div class="ab-satz-filter"></div><div class="ab-satz-inhalt"></div>
-    <div class="ab-satz-fuss"><button class="ab-satz-alle" data-sa="alle"></button><span></span><button class="knopf haupt" data-sa="ein"></button></div></div>`;
+    <div class="ab-satz-fuss"><button class="ab-satz-alle" data-sa="alle"></button><span></span><button class="knopf" data-sa="mischen" hidden data-tip="Zufällige Aufgaben mit den gewählten Filtern">${IC.wuerfel}Mischen</button><button class="knopf haupt" data-sa="ein"></button></div></div>`;
   const optEl = $(".ab-satz-opt", ov), filterEl = $(".ab-satz-filter", ov), inhalt = $(".ab-satz-inhalt", ov), inp = $(".ab-satz-suche input", ov);
   const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) return; io.unobserve(en.target); const x = sicht().find(y => y.id === en.target.dataset.vs); if (x) en.target.innerHTML = x.bs ? blattVorschau(x) : vorschauSvg({ typ: x.typ, vor: JSON.stringify(x.d) }, x.typ === "regel" ? Math.round(w * .62) : w); }), { root: inhalt, rootMargin: "300px" });
   const gruppen = () => cfg.ansichten[ans].gruppen.filter(g => (!chip || g.name === chip) && (q || klPasst(g.kl, kl)))
@@ -1476,6 +1476,7 @@ function sammlungPopup(cfg, o = {}) {
     const n = gew.size, vis = sicht(), alle = vis.length && vis.every(x => gew.has(x.id)), mat = alleItems().filter(x => gew.has(x.id)).every(x => x.typ === "material" || x.bs);
     const al = $('[data-sa="alle"]', ov), weg = alle || (!cfg.vorwahl && n > 0 && vis.length > 12);
     al.textContent = weg ? (cfg.vorwahl ? "Keine auswählen" : "Auswahl aufheben") : "Alle auswählen"; al.dataset.weg = weg ? "1" : ""; al.hidden = !vis.length || (!weg && !cfg.vorwahl && vis.length > 12);
+    const mi = $('[data-sa="mischen"]', ov); if (mi) mi.hidden = !cfg.ansichten[ans]?.sterne || !AB.kurzaufgabenMischen;
     const kn = $('[data-sa="ein"]', ov); kn.disabled = !n; const kaAlle = n > 1 && alleItems().filter(x => gew.has(x.id)).every(x => x.typ === "kurzaufgaben");
     kn.innerHTML = IC.plus + (kaAlle ? `${n} Aufgaben als eine Übung einfügen` : n ? `${n} ${mat ? (n === 1 ? "Blatt" : "Blätter") : n === 1 ? "Baustein" : "Bausteine"} einfügen` : "Einfügen");
   };
@@ -1525,6 +1526,7 @@ function sammlungPopup(cfg, o = {}) {
       zeigeFilter(); return zeigeInhalt(); }
     const a = ev.target.closest("[data-sa]")?.dataset.sa;
     if (a === "zu") zu(); else if (a === "ein") ein();
+    else if (a === "mischen") ein({ id: "mix", typ: "kurzaufgaben", d: AB.kurzaufgabenMischen(cfg.bereich, chip, st, 6) });
     else if (a === "alle") { const vis = sicht(), alle = !!ev.target.closest("[data-sa]").dataset.weg; if (alle) gew.clear(); else vis.forEach(x => gew.add(x.id)); $$(".ab-satz-k", inhalt).forEach(el => el.classList.toggle("an", gew.has(el.dataset.id))); fuss(); }
   };
   ov.ondblclick = ev => { const k = ev.target.closest(".ab-satz-k"), x = k && alleItems().find(y => y.id === k.dataset.id); if (x) ein(x); };
