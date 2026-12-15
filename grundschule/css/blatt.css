@@ -1773,7 +1773,7 @@ body.ab-dunkel .ab-selbst-fertig.erledigt{background:none;border-color:var(--lin
 .wg-plan button.voll{background:rgba(45,108,223,.08)}
 .wg-plan button:hover{background:rgba(45,108,223,.16)}
 .wg-vorne{text-align:center;font:600 12px Nunito,sans-serif;color:var(--grau);margin-top:-4px}
-.wg-hinweis{font:600 12px Nunito,sans-serif;color:#b7791f;min-height:16px;text-align:center}
+.wg-hinweis{font:600 12px Nunito,sans-serif;color:var(--hell);min-height:16px;text-align:center}
 .wg-knoepfe{display:flex;gap:6px;margin-top:auto}
 .wg-k{flex:1;padding:8px 12px;border-radius:9px;border:1px solid var(--linie);font:700 13px Nunito,sans-serif;color:var(--tinte);background:var(--karte)}
 .wg-k:hover:not(:disabled){border-color:var(--akzent);color:var(--akzent)}

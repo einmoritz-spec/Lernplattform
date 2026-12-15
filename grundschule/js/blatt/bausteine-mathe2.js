@@ -406,11 +406,14 @@ baustein("zufall", {
 /* =====================================================================
    Würfelgebäude – Schrägbild und Bauplan (Raumvorstellung)
    ===================================================================== */
-const WG_ANW = { bauplan: "Schreibe den Bauplan.", bauen: "Baue das Würfelgebäude nach dem Bauplan. Wie viele Würfel brauchst du?", zaehlen: "Wie viele Würfel sind es?" };
+const WG_ANW = { bauplan: "Schreibe den Bauplan.", bauen: "Baue das Würfelgebäude nach dem Bauplan. Wie viele Würfel brauchst du?", zaehlen: "Wie viele Würfel sind es?",
+  quader: "Ergänze das Würfelgebäude zu einem Quader. Wie viele Würfel fehlen?", passt: "Welcher Bauplan passt zum Würfelgebäude? Kreuze an.",
+  fehler: "Im Bauplan ist ein Fehler. Kreise ihn ein.", zuordnen: "Von wo aus wurde das Würfelgebäude angesehen? Schreibe vorne, rechts oder oben dazu.",
+  schraeg: "Zeichne das Würfelgebäude ins Kästchenpapier." };
 /* Höhen so, dass im Schrägbild alle Würfel erkennbar sind: hintere Stapel nie niedriger als die davor */
 function wgGen(d) {
-  const n = +d.feld || 3, min = d.stufe === "knifflig" ? 9 : n === 2 ? 4 : 6, max = d.stufe === "leicht" ? 8 : 14, hmax = d.stufe === "leicht" ? 2 : 3;
-  for (let t = 0; t < 500; t++) {
+  const n = +d.feld || 3, min = d.stufe === "knifflig" ? (n === 4 ? 14 : 9) : n === 2 ? 4 : n === 4 ? 10 : 6, max = d.stufe === "leicht" ? (n === 4 ? 12 : 8) : n === 4 ? 22 : 14, hmax = d.stufe === "leicht" ? 2 : n === 4 ? 4 : 3;
+  for (let t = 0; t < 800; t++) {
     const h = Array.from({ length: n }, () => Array(n).fill(0));
     for (let r = 0; r < n; r++) for (let s = 0; s < n; s++) h[r][s] = z(0, r ? h[r - 1][s] : hmax);
     const sum = h.flat().reduce((a, b) => a + b, 0), voll = h.flat().filter(Boolean).length;
@@ -420,21 +423,21 @@ function wgGen(d) {
     while (stapel.length) { const [r, s0] = stapel.pop(), k = r * n + s0; if (besucht.has(k) || !h[r]?.[s0]) continue; besucht.add(k); stapel.push([r + 1, s0], [r - 1, s0], [r, s0 + 1], [r, s0 - 1]); }
     if (sum >= min && sum <= max && voll >= n && besucht.size === voll) return h;
   }
-  return n === 2 ? [[2, 2], [1, 0]] : [[3, 2, 2], [2, 1, 0], [1, 0, 0]];
+  return n === 2 ? [[2, 2], [1, 0]] : n === 4 ? [[3, 2, 2, 1], [2, 2, 1, 0], [2, 1, 0, 0], [1, 0, 0, 0]] : [[3, 2, 2], [2, 1, 0], [1, 0, 0]];
 }
-/* Schrägbild (Kavalierprojektion wie im Schulbuch): Zeile 0 = hinten, Spalte 0 = links */
-function wgSvg(h, k, farbe = "#dbe7f7") {
-  const n = h.length, dx = k * .42, dy = k * .42, hmax = Math.max(1, ...h.flat());
+/* Schrägbild (Kavalierprojektion wie im Schulbuch): Zeile 0 = hinten, Spalte 0 = links; o.tiefe: Verkürzung (½ = Kästchenpapier) */
+function wgSvg(h, k, farbe = "#dbe7f7", o = {}) {
+  const n = h.length, t = o.tiefe ?? .42, dx = k * t, dy = k * t, hmax = Math.max(1, ...h.flat()), strich = o.strich || "#2f3a46", fo = o.oben || "#fff", fr = o.rechts || "#a9c2e6";
   const P = (s, r, zz) => [s * k + (n - 1 - r) * dx, (hmax - zz) * k + r * dy];
   const wuerfel = [];
   for (let r = 0; r < n; r++) for (let s = 0; s < n; s++) for (let zz = 0; zz < h[r][s]; zz++) wuerfel.push([s, r, zz]);
   wuerfel.sort((a, b) => a[1] - b[1] || a[2] - b[2] || a[0] - b[0]);
-  const poly = (pts, f) => `<path d="M${pts.map(p => r2(p[0]) + " " + r2(p[1])).join("L")}Z" fill="${f}" stroke="#2f3a46" stroke-width=".3" stroke-linejoin="round"/>`;
+  const poly = (pts, f) => `<path d="M${pts.map(p => r2(p[0]) + " " + r2(p[1])).join("L")}Z" fill="${f}" stroke="${strich}" stroke-width="${o.d || .3}" stroke-linejoin="round"/>`;
   let svg = "";
   for (const [s, r, zz] of wuerfel) {
     const [x, y] = P(s, r, zz + 1); // vordere obere linke Ecke
-    svg += poly([[x, y], [x + dx, y - dy], [x + k + dx, y - dy], [x + k, y]], "#fff")
-      + poly([[x + k, y], [x + k + dx, y - dy], [x + k + dx, y + k - dy], [x + k, y + k]], "#a9c2e6")
+    svg += poly([[x, y], [x + dx, y - dy], [x + k + dx, y - dy], [x + k, y]], fo)
+      + poly([[x + k, y], [x + k + dx, y - dy], [x + k + dx, y + k - dy], [x + k, y + k]], fr)
       + poly([[x, y], [x + k, y], [x + k, y + k], [x, y + k]], farbe);
   }
   return { svg, w: n * k + n * dx, h: hmax * k + n * dy, y0: -dy };
@@ -443,36 +446,146 @@ function bauplanSvg(h, k, o) {
   const n = h.length; let svg = "";
   for (let r = 0; r < n; r++) for (let s = 0; s < n; s++) {
     svg += S.rect(s * k, r * k, k, k, { d: .35, farbe: FARBE.tinte });
-    if (o.zeige || o.loes) { const v = h[r][s]; if (o.zeige || v) svg += txt(s * k + k / 2, r * k + k * .68, String(v), { fam: o.fam, size: k * .55 / PT, anchor: "mitte", farbe: o.zeige ? FARBE.tinte : L }); }
+    const v = o.werte ? o.werte[r][s] : h[r][s];
+    if ((o.zeige || o.loes) && v) { svg += txt(s * k + k / 2, r * k + k * .68, String(v), { fam: o.fam, size: k * .55 / PT, anchor: "mitte", farbe: o.zeige ? FARBE.tinte : L }); }
   }
-  return svg + txt(n * k / 2, n * k + 4.2, "vorne", { fam: AB.bs(), size: 8, anchor: "mitte", farbe: FARBE.grau });
+  return svg + (o.ohneVorne ? "" : txt(n * k / 2, n * k + 4.2, "vorne", { fam: AB.bs(), size: 8, anchor: "mitte", farbe: FARBE.grau }));
+}
+/* Ansichten: vorne = Spalten (max über Reihen), rechts = Reihen von vorne nach hinten (max über Spalten), oben = belegte Felder */
+function wgAnsichten(h) {
+  const n = h.length, hm = Math.max(1, ...h.flat());
+  const vorne = Array.from({ length: n }, (_, sp) => Math.max(...h.map(r => r[sp])));
+  const rechts = Array.from({ length: n }, (_, j) => Math.max(...h[n - 1 - j]));
+  return { vorne: [n, hm, (a, b) => vorne[a] > hm - 1 - b], rechts: [n, hm, (a, b) => rechts[a] > hm - 1 - b], oben: [n, n, (a, b) => h[b][a] > 0] };
+}
+const ANSICHT_WORT = { vorne: "vorne", rechts: "rechts", oben: "oben" };
+/* Ablenker und Fehler je Gebäude (fest gespeichert, damit das Blatt beim Neuzeichnen gleich bleibt) */
+function wgVariante(h) {
+  const n = h.length, gleich = (a, b) => JSON.stringify(a) === JSON.stringify(b), kopie = () => h.map(r => r.slice());
+  // im Schrägbild sicher sichtbar: vordere Reihe und rechte Spalte
+  const sicht = []; for (let s = 0; s < n; s++) sicht.push([n - 1, s]); for (let r = 0; r < n - 1; r++) sicht.push([r, n - 1]);
+  const aendern = (verbot = []) => { for (let t = 0; t < 80; t++) { const x = kopie(), [r, s] = sicht[z(0, sicht.length - 1)], dv = wahl([-1, 1, 1]); x[r][s] = Math.max(0, Math.min(4, x[r][s] + dv)); if (!gleich(x, h) && !verbot.some(v => gleich(v, x))) return x; } const x = kopie(); x[n - 1][0] = Math.min(4, x[n - 1][0] + 1); return x; };
+  const spiegel = h.map(r => r.slice().reverse()), a1 = gleich(spiegel, h) ? aendern() : spiegel, a2 = aendern([a1]);
+  const plaene = mischen([h, a1, a2]);
+  let fehler; for (let t = 0; t < 80; t++) { const [r, s] = sicht[z(0, sicht.length - 1)], v = h[r][s] + wahl([-1, 1, 2]); if (v >= 0 && v <= 4 && v !== h[r][s]) { fehler = { r, s, v }; break; } }
+  return { plaene, richtig: plaene.findIndex(p => gleich(p, h)), fehler: fehler || { r: n - 1, s: 0, v: h[n - 1][0] + 1 }, ans: mischen(["vorne", "rechts", "oben"]) };
+}
+const wgQuader = h => {
+  const n = h.length, rs = [], ss = []; for (let r = 0; r < n; r++) for (let s = 0; s < n; s++) if (h[r][s]) { rs.push(r); ss.push(s); }
+  if (!rs.length) return { fehlt: 0, q: [0, 0, 0] };
+  const q = [Math.max(...ss) - Math.min(...ss) + 1, Math.max(...rs) - Math.min(...rs) + 1, Math.max(...h.flat())];
+  return { fehlt: q[0] * q[1] * q[2] - h.flat().reduce((a, b) => a + b, 0), q };
+};
+
+/* ---------- eigene Gebäude (gemeinsam für „Würfelgebäude“ und „Ansichten“) ----------
+   key: Liste der Gebäude im Baustein (d.geb bzw. d.items); im Bearbeiten-Bereich als Kacheln mit kleinem Schrägbild */
+const wgMini = h => { const W = wgSvg(h, 6, "#dbe7f7", { d: .5 }); return `<svg viewBox="${r2(-1)} ${r2(W.y0 - 1)} ${r2(W.w + 2)} ${r2(W.h + 2)}">${W.svg}</svg>`; };
+const PLUS_IC = '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>';
+const wgEigen = key => ({
+  feld: { t: "eigen", k: "wgEig", l: "Gebäude", html: d => {
+    const an = !!d.eigen, liste = Array.isArray(d[key]) ? d[key] : [];
+    let h = `<div class="ab-seg" style="margin-bottom:10px"><button data-a="wgArt" data-v="0" class="${an ? "" : "an"}">Zufällig</button><button data-a="wgArt" data-v="1" class="${an ? "an" : ""}">Selbst bauen</button></div>`;
+    if (an) h += `<div class="wg-kacheln">${liste.map((g, i) => `<span style="position:relative"><button class="wg-kachel" data-a="wgBauen" data-i="${i}" data-tip="Gebäude ${i + 1} bauen"><b>${i + 1}</b>${wgMini(g)}</button>${liste.length > 1 ? `<button class="wg-kachel-weg" data-a="wgWeg" data-i="${i}" data-tip="Entfernen">×</button>` : ""}</span>`).join("")}<button class="wg-kachel plus" data-a="wgBauen" data-i="neu" data-tip="Neues Gebäude bauen">${PLUS_IC}</button></div>`;
+    return h;
+  } },
+  aktion: {
+    wgArt(d, ds) {
+      const an = ds.v === "1"; if (!!d.eigen === an) return;
+      if (an) { d.eigen = true; if (!Array.isArray(d[key]) || !d[key].length) d[key] = [wgGen(d)]; }
+      else { delete d.eigen; }
+      AB.B[d.typ].gen(d);
+    },
+    wgWeg(d, ds) { if (d[key]?.length > 1) { d[key].splice(+ds.i, 1); d.n = d[key].length; AB.B[d.typ].gen(d); } },
+    wgBauen(d, ds) {
+      const neu = ds.i === "neu", i = neu ? d[key].length : +ds.i, alt = neu ? null : d[key][i];
+      AB.wuerfelEd?.oeffnen(alt, { n: alt?.length || d[key][d[key].length - 1]?.length || 3, titel: `Würfelgebäude ${i + 1}`, fertig: h => {
+        AB.blattMerken?.(); d[key][i] = h; d.n = d[key].length; AB.B[d.typ].gen(d); AB.blattGeaendert?.();
+      } });
+    },
+  },
+});
+AB.wgEigen = wgEigen;
+const WG_EIG = wgEigen("geb");
+
+function wgTeil(d, c, h, v, i) {
+  const k = 7.5, n = h.length, modus = d.modus || "bauplan", o = { fam: c.fam, size: c.size * .9 };
+  const sb = (kk = k, x = 0, y = 0) => { const W = wgSvg(h, kk); return { svg: g(y - W.y0, W.svg, x), w: W.w, h: W.h - W.y0 }; };
+  let svg = "", y = 0, w = 0;
+  const zeile = (t, wert, x = 0) => { const lw = txtBreite(t, o); svg += txt(x, y + 4.5, t, o) + antwort(x + lw, y + 5, 12, c.loes ? wert : null, c); w = Math.max(w, x + lw + 14); y += 8; };
+  const plan = (werte, zeige, x, yy, bk = 9) => g(yy, bauplanSvg(h, bk, { werte, zeige, loes: c.loes, fam: c.fam }), x);
+  const summe = h.flat().reduce((a, b) => a + b, 0);
+  let hBild = 0;
+  if (modus === "bauplan" || modus === "zaehlen" || modus === "quader" || modus === "passt" || modus === "fehler" || modus === "zuordnen") { const B0 = sb(); svg += B0.svg; w = B0.w; y = B0.h + 3; hBild = y; }
+  if (modus === "bauplan") { const bk = 9; svg += plan(null, false, (w - n * bk) / 2, y, bk); y += n * bk + 7; zeile("Würfel: ", summe); }
+  else if (modus === "bauen") {
+    const bk = 9; if (c.loes) { const B0 = sb(); svg += B0.svg; w = B0.w; y = B0.h + 3; hBild = y; }
+    w = Math.max(w, n * bk); svg += plan(null, true, (w - n * bk) / 2, y, bk); y += n * bk + 7; zeile("Würfel: ", summe);
+  }
+  else if (modus === "zaehlen") zeile("Würfel: ", summe);
+  else if (modus === "quader") { const Q = wgQuader(h); zeile("Es fehlen: ", Q.fehlt); }
+  else if (modus === "passt" && v) {
+    const bk = 6.5, ab = 5, gw = 3 * n * bk + 2 * ab, x0 = Math.max(0, (w - gw) / 2); w = Math.max(w, gw);
+    v.plaene.forEach((p, j) => {
+      const x = x0 + j * (n * bk + ab); svg += g(y, bauplanSvg(p, bk, { werte: p, zeige: true, fam: c.fam, ohneVorne: true }), x);
+      const kx = x + n * bk / 2 - 1.8, ky = y + n * bk + 2; svg += S.rect(kx, ky, 3.6, 3.6, { d: .35, rx: .5 });
+      if (c.loes && j === v.richtig) svg += `<path d="M${r2(kx + .6)} ${r2(ky + 1.9)}l1.1 1.2 2-2.6" fill="none" stroke="${L}" stroke-width=".6" stroke-linecap="round" stroke-linejoin="round"/>`;
+    });
+    y += n * bk + 8;
+  }
+  else if (modus === "fehler" && v) {
+    const bk = 9, x0 = (w - n * bk) / 2, werte = h.map(r => r.slice()); werte[v.fehler.r][v.fehler.s] = v.fehler.v;
+    svg += g(y, bauplanSvg(h, bk, { werte, zeige: true, fam: c.fam }), x0);
+    if (c.loes) { const cx = x0 + v.fehler.s * bk + bk / 2, cy = y + v.fehler.r * bk + bk / 2; svg += S.kreis(cx, cy, bk * .44, { farbe: L, d: .45 }) + txt(cx + bk * .5 + 1, cy - bk * .5 + 1, String(h[v.fehler.r][v.fehler.s]), { fam: c.fam, size: c.size * .85, farbe: L }); }
+    y += n * bk + 7;
+  }
+  else if (modus === "zuordnen" && v) {
+    const A = wgAnsichten(h), gk = 4.5, ab = 6, br = v.ans.map(a => Math.max(A[a][0] * gk, txtBreite("von ______", o))), ges = br.reduce((a, b) => a + b, 0) + ab * 2;
+    let x = Math.max(0, (w - ges) / 2); w = Math.max(w, ges); const hoch = Math.max(...v.ans.map(a => A[a][1])) * gk;
+    v.ans.forEach((a, j) => {
+      const [bw, bh, voll] = A[a], ox = x + (br[j] - bw * gk) / 2, oy = y + hoch - bh * gk;
+      for (let p = 0; p < bw; p++) for (let q = 0; q < bh; q++) svg += S.rect(ox + p * gk, oy + q * gk, gk, gk, { d: .25, farbe: "#9fb0bf", fill: voll(p, q) ? "#c9d6e6" : "#fff" });
+      const ly = y + hoch + 6; svg += txt(x, ly, "von ", o) + antwort(x + txtBreite("von ", o), ly + .5, br[j] - txtBreite("von ", o), c.loes ? ANSICHT_WORT[a] : null, c);
+      x += br[j] + ab;
+    });
+    y += hoch + 10;
+  }
+  else if (modus === "schraeg") {
+    const bk = 8, gk = 5, hm = Math.max(1, ...h.flat()), sp = Math.ceil(n * 1.5) + 2, ze = Math.ceil(hm + n * .5) + 2;
+    svg += plan(null, true, 0, 0, bk); const px = n * bk + 8;
+    for (let a = 0; a <= sp; a++) svg += S.linie(px + a * gk, 0, px + a * gk, ze * gk, { d: .15, farbe: "#b9c6d3" });
+    for (let b = 0; b <= ze; b++) svg += S.linie(px, b * gk, px + sp * gk, b * gk, { d: .15, farbe: "#b9c6d3" });
+    if (c.loes) { const W = wgSvg(h, gk, "#fff", { tiefe: .5, strich: L, oben: "#fff", rechts: "#fff", d: .4 }); svg += g(gk - W.y0 + (ze - 2 - (W.h - W.y0) / gk > 0 ? 0 : 0), W.svg, px + gk); }
+    w = px + sp * gk; y = Math.max(n * bk + 7, ze * gk + 2);
+  }
+  return { svg, w: Math.max(w, 30), h: y, hBild };
 }
 baustein("wuerfelbau", {
-  name: "Würfelgebäude", kat: "mathe", such: "würfel bauplan schrägbild raumvorstellung geometrie bauen",
+  name: "Würfelgebäude", kat: "mathe", such: "würfel bauplan schrägbild raumvorstellung geometrie bauen quader ansichten selbst bauen 3d",
   ic: "M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5",
   neu: () => ({ anw: WG_ANW.bauplan, modus: "bauplan", feld: "3", n: 3, stufe: "mittel" }),
   anw: WG_ANW.bauplan,
-  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["bauplan", "Bauplan schreiben"], ["bauen", "Nach Bauplan bauen"], ["zaehlen", "Würfel zählen"]], gen: true },
-    { t: "wahl", k: "feld", l: "Grundfläche", o: [["2", "2 × 2"], ["3", "3 × 3"]], gen: true },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 6, gen: true }, { t: "wuerfel" }],
-  gen(d) { d.geb = Array.from({ length: d.n }, () => wgGen(d)); if (!d.anw || Object.values(WG_ANW).includes(d.anw)) d.anw = WG_ANW[d.modus] || WG_ANW.bauplan; },
+  f: [WG_EIG.feld,
+    { t: "katwahl", k: "modus", l: "Aufgabe", o: [["Bauen und zählen", [["bauplan", "Bauplan schreiben"], ["bauen", "Nach Bauplan bauen"], ["zaehlen", "Würfel zählen"], ["quader", "Zum Quader ergänzen"]]],
+      ["Vergleichen", [["passt", "Welcher Bauplan passt?"], ["fehler", "Fehler im Bauplan finden"], ["zuordnen", "Ansichten zuordnen"]]], ["Zeichnen", [["schraeg", "Schrägbild zeichnen"]]]], gen: true },
+    { t: "wahl", k: "feld", l: "Grundfläche", o: [["2", "2 × 2"], ["3", "3 × 3"], ["4", "4 × 4"]], gen: true, wenn: d => !d.eigen },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 6, gen: true, wenn: d => !d.eigen }, { t: "wuerfel" }],
+  aktion: WG_EIG.aktion,
+  gen(d) {
+    if (d.eigen && Array.isArray(d.geb) && d.geb.length) d.n = d.geb.length;
+    else { delete d.eigen; d.geb = Array.from({ length: d.n }, () => wgGen(d)); }
+    d.var = d.geb.map(wgVariante);
+    if (!d.anw || Object.values(WG_ANW).includes(d.anw)) d.anw = WG_ANW[d.modus] || WG_ANW.bauplan;
+  },
   render(d, c) {
-    if (!d.geb || d.geb.length !== d.n || d.geb[0].length !== (+d.feld || 3)) this.gen(d);
-    const k = 7.5, n = +d.feld || 3, zw = Math.max(n * k * 1.42, n * 9) + 4, R = AB.raster(d.geb.length, c.w, zw, 6), pro = R.sp, sp = R.zw, ga = c.w > sp * pro ? (c.w - sp * pro) / Math.max(1, pro - 1) : 6;
+    if (!d.geb || (!d.eigen && (d.geb.length !== d.n || d.geb[0].length !== (+d.feld || 3))) || !d.var || d.var.length !== d.geb.length) this.gen(d);
+    const teile = d.geb.map((h, i) => wgTeil(d, c, h, d.var[i], i));
+    const iw = Math.max(...teile.map(t => t.w)) + 6, sp = Math.max(1, Math.min(teile.length, Math.floor((c.w + 8) / (iw + 8)))), ab = sp > 1 ? (c.w - sp * iw) / (sp - 1) : 0;
     let svg = "", y = 0; const br = [];
-    for (let i = 0; i < d.geb.length; i += pro) {
-      let hz = 0;
-      d.geb.slice(i, i + pro).forEach((h, j) => {
-        const x0 = j * (sp + ga) + AB.restVersatz(d.geb.length, pro, i + j, sp + ga), sum = h.flat().reduce((a, b) => a + b, 0);
-        svg += nrKreis(x0 + 2.6, y + 2.8, i + j + 1, { size: c.size });
-        let yy = y + 6;
-        const zeigGeb = d.modus !== "bauen" || c.loes;
-        if (zeigGeb) { const W = wgSvg(h, k); svg += g(yy - W.y0, W.svg, x0 + (sp - W.w) / 2); yy += W.h - W.y0 + 3; }
-        if (d.modus !== "zaehlen") { const bk = 9; svg += g(yy, bauplanSvg(h, bk, { zeige: d.modus === "bauen", loes: c.loes, fam: c.fam }), x0 + (sp - n * bk) / 2); yy += n * bk + 7; }
-        const lab = "Würfel: "; svg += txt(x0 + 4, yy + 4.5, lab, { fam: c.fam, size: c.size * .9 }) + antwort(x0 + 4 + txtBreite(lab, { fam: c.fam, size: c.size * .9 }), yy + 5, 12, c.loes ? sum : null, c);
-        hz = Math.max(hz, yy + 8 - y);
-      });
-      y += hz + 4; br.push(y - 1);
+    for (let i = 0; i < teile.length; i += sp) {
+      // Schrägbilder einer Reihe stehen unten bündig, damit Bauplan und Antwortzeilen auf einer Höhe liegen
+      const reihe = teile.slice(i, i + sp), mb = Math.max(...reihe.map(t => t.hBild)), rh = Math.max(...reihe.map(t => mb - t.hBild + t.h)) + 6;
+      reihe.forEach((t, j) => { const x0 = j * (iw + ab) + AB.restVersatz(teile.length, sp, i + j, iw + ab); svg += nrKreis(x0 + 2.6, y + 2.8, i + j + 1, { size: c.size }) + g(y + 6 + mb - t.hBild, t.svg, x0 + 6 + (iw - 6 - t.w) / 2); });
+      y += rh + 4; br.push(y - 1);
     }
     return { h: y - 4, svg, br };
   },

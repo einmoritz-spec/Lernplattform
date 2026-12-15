@@ -99,15 +99,17 @@ baustein("wuerfelnetz", {
    ===================================================================== */
 const AN_ANW = "Wie sieht das Würfelgebäude von vorne, von rechts und von oben aus?\nMale die Kästchen an.";
 const AN_ANW_ALT = "Wie sieht das Würfelgebäude von vorne, von rechts und von oben aus? Male die Kästchen an.";
-function ansichtGen(d) { d.items = Array.from({ length: d.n || 2 }, () => AB.wuerfelGen({ feld: d.feld || "3", stufe: d.stufe || "mittel" })); }
+function ansichtGen(d) { if (d.eigen && Array.isArray(d.items) && d.items.length) { d.n = d.items.length; return; } delete d.eigen; d.items = Array.from({ length: d.n || 2 }, () => AB.wuerfelGen({ feld: d.feld || "3", stufe: d.stufe || "mittel" })); }
+const AN_EIG = AB.wgEigen("items");
 baustein("ansichten", {
   name: "Ansichten", kat: "mathe", such: "ansicht vorne oben rechts seitenansicht draufsicht würfelgebäude raumvorstellung geometrie",
   ic: "M4 14l4-3 4 3-4 3zM4 14v5l4 3v-5M12 14v5l-4 3M15 4h5v5h-5zM15 11h5v5h-5z",
   neu: () => ({ anw: AN_ANW, feld: "3", stufe: "mittel", n: 2, frage: false, fz: 2 }),
   anw: AN_ANW,
-  f: [{ t: "wahl", k: "feld", l: "Grundfläche", o: [["2", "2 × 2"], ["3", "3 × 3"]], gen: true },
-    { t: "wahl", k: "stufe", l: "Schwierigkeit", o: [["leicht", "Leicht"], ["mittel", "Mittel"], ["knifflig", "Knifflig"]], gen: true },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 4, gen: true }, { t: "wuerfel" }],
+  f: [AN_EIG.feld, { t: "wahl", k: "feld", l: "Grundfläche", o: [["2", "2 × 2"], ["3", "3 × 3"], ["4", "4 × 4"]], gen: true, wenn: d => !d.eigen },
+    { t: "wahl", k: "stufe", l: "Schwierigkeit", o: [["leicht", "Leicht"], ["mittel", "Mittel"], ["knifflig", "Knifflig"]], gen: true, wenn: d => !d.eigen },
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 4, gen: true, wenn: d => !d.eigen }, { t: "wuerfel" }],
+  aktion: AN_EIG.aktion,
   gen: ansichtGen,
   render(d, c) {
     if (!d.items) ansichtGen(d);

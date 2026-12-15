@@ -2577,6 +2577,9 @@ function selbstFeldHtml(d) {
     + `<div class="ab-selbst-tasten"><span><kbd>Tab</kbd>nächstes Feld</span><span><kbd>⇧ Enter</kbd>nur in der Lösung</span></div></div>`;
   return h;
 }
+/* für Werkzeuge in Pop-ups (z. B. Würfelgebäude bauen), die später zurückmelden */
+AB.blattMerken = () => merken();
+AB.blattGeaendert = () => geaendert(true);
 let selbstVerdeckt = false;
 const selbstKey = (b, z) => String(B[b.typ].selbst.zKey(z));
 /* „nur in der Lösung“ eingetragene Zahlen im Editor blass zeigen (Druck und Export bleiben leer) */
@@ -2663,7 +2666,7 @@ function selbstOeffnen(id, i, key = null, schritt = 0) {
 function felder(liste, d, ziel, pre = "abf", kompakt = false) {
   liste = artTrennen(liste, d);
   // selbst eingetragen: Einstellungen, die nur fürs Erzeugen gelten (Aufbau, Schwierigkeit …), ausblenden
-  const SB = d?.eigen && B[d.typ]?.selbst; if (SB) liste = liste.filter(f => f.t !== "stufe" && !SB.aus?.includes(f.k));
+  const SB = d?.eigen && (B[d.typ]?.selbst || B[d.typ]?.aktion?.wgArt) ? B[d.typ].selbst || {} : null; if (SB) liste = liste.filter(f => f.t !== "stufe" && !SB.aus?.includes(f.k));
   return liste.filter(f => !f.wenn || f.wenn(d)).map((f, i) => {
     const id = pre + i, [lt, lh] = teileLabel(f.l), lab = f.l ? `<label for="${id}">${esc(lt)}${lh ? `<small class="ab-hint">${esc(lh)}</small>` : ""}</label>` : "";
     const wert = f.ziel === "doc" ? doc[f.k] : d[f.k];
