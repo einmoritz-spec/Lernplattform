@@ -1443,3 +1443,64 @@ body.ab-dunkel .ab-satz-bild.vs svg{filter:invert(1) hue-rotate(180deg) contrast
 @media (max-width:600px){.ab-satz.gross{height:calc(100vh - 20px)}.ab-satz-suche{width:100%;order:5}.ab-satz-inhalt{padding:4px 12px 12px}.ab-satz-filter{padding:8px 12px 2px}}
 .ab-satz-k.zeile{grid-column-start:1}
 @media (max-width:600px){.ab-satz-filter>:first-child{flex-basis:100%}}
+
+/* ---------- Touch-Bedienung (Dez. 2026, plan/TOUCH_PLAN.md) – alles unter .tn, abschaltbar ---------- */
+.ab-daumen{display:none}
+.ab-gehalten{box-shadow:0 0 0 3px var(--akzent),0 10px 30px rgba(45,108,223,.25)!important;border-radius:4px}
+.ab-pop .ab-touch-schalter{display:flex;align-items:center;gap:10px}
+.ab-touch-schalter i{position:relative;width:32px;height:19px;border-radius:10px;background:#cfd5dc;flex:none;transition:background .15s}
+.ab-touch-schalter i::after{content:"";position:absolute;top:2px;left:2px;width:15px;height:15px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2);transition:transform .15s}
+.ab-touch-schalter.an i{background:var(--akzent)}
+.ab-touch-schalter.an i::after{transform:translateX(13px)}
+@media (pointer:coarse){
+  .ab-editor.tn .ab-mitte{touch-action:pan-x pan-y}
+  .ab-editor.tn .ab-seiten{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+  .ab-editor.tn .ab-bib-el{min-height:42px;-webkit-touch-callout:none}
+  .ab-editor.tn .ab-kat-kopf{min-height:42px}
+  .ab-editor.tn .ab-kat-kopf.ab-var-auf{width:42px;min-width:42px;justify-content:center}
+  .ab-editor.tn .ab-eig .ab-seg button{min-height:36px}
+  .ab-editor.tn .ab-eig-fuss .ab-ik{width:42px;height:42px;flex:none}
+  .ab-editor.tn .ab-eig-fuss .ab-fuss-haupt{height:42px;white-space:nowrap;min-width:0}
+}
+/* Tablet hoch und Handy: Einstellungen ohne Abdunkeln, das Blatt bleibt sichtbar */
+.ab-editor.tn.schmal.eig-auf:not(.bib-auf) .ab-schleier{opacity:0;pointer-events:none}
+.ab-editor.tn.schmal .ab-eig{display:flex;flex-direction:column;overflow:hidden}
+.ab-editor.tn.schmal:not(.handy) .ab-eig{width:320px;box-shadow:none;border-left:1px solid var(--linie)}
+.ab-editor.tn.schmal:not(.handy).eig-auf:not(.eig-weg) .ab-mitte{margin-right:320px}
+/* Handy: Kopf in einer Zeile, Daumenleiste unten */
+.ab-rahmen.tn.handy .ab-titel{flex-wrap:nowrap;min-height:52px}
+.ab-rahmen.tn.handy #abVor,.ab-rahmen.tn.handy #abWuerfelAlle,.ab-rahmen.tn.handy #abDunkel,.ab-rahmen.tn.handy #abSchliessen{display:none}
+.ab-rahmen.tn.handy .ab-export{width:44px;padding:0;justify-content:center}
+.ab-rahmen.tn.handy .ab-export span,.ab-rahmen.tn.handy .ab-export>svg:last-child{display:none}
+.ab-rahmen.tn.handy .ab-name{flex:1 1 auto}
+.ab-rahmen.tn.handy .ab-name input{max-width:calc(100vw - 190px)}
+.ab-rahmen.tn.handy:not(.band-auf) .ab-leiste{display:none}
+.ab-editor.tn.handy .ab-daumen{display:flex;position:absolute;left:0;right:0;bottom:0;z-index:31;background:#fff;border-top:1px solid var(--linie);padding:0 4px env(safe-area-inset-bottom)}
+.ab-daumen button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 0 6px;color:var(--grau);font-size:11.5px;font-weight:700}
+.ab-daumen svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ab-daumen svg[fill]{fill:currentColor;stroke:none}
+.ab-daumen button.an{color:var(--akzent)}
+.ab-editor.tn.handy .ab-fab,.ab-editor.tn.handy .ab-zoom{display:none!important}
+.ab-editor.tn.handy .ab-mitte{padding-bottom:90px}
+.ab-editor.tn.handy .ab-bib{bottom:calc(58px + env(safe-area-inset-bottom))}
+.ab-editor.tn.handy .ab-bs-wz{display:none}
+/* Handy: „Blatt“ – die Leiste als Feld von unten, mit Beschriftungen */
+.ab-rahmen.tn.handy.band-auf .ab-leiste{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;position:fixed;left:0;right:0;bottom:calc(58px + env(safe-area-inset-bottom));z-index:45;height:auto;max-height:70dvh;overflow:auto;padding:16px 14px 14px;margin:0;background:#fff;border:0;border-radius:18px 18px 0 0;box-shadow:0 -8px 30px rgba(20,30,40,.18)}
+.ab-rahmen.tn.handy.band-auf .ab-leiste .ab-trenn{display:none}
+.ab-rahmen.tn.handy.band-auf .ab-leiste .ab-k-l{display:inline}
+.ab-rahmen.tn.handy.band-auf .ab-leiste .ab-fmt{position:static;width:auto;height:auto;opacity:1;grid-column:1/-1;display:flex;justify-content:space-between;margin:0;padding:4px;background:var(--flaeche);border-radius:12px}
+.ab-rahmen.tn.handy.band-auf .ab-leiste .ab-fmt>button{flex:1;height:42px}
+.ab-rahmen.tn.handy.band-auf .ab-leiste>.ab-k,.ab-rahmen.tn.handy.band-auf .ab-leiste>.ab-schalt2,.ab-rahmen.tn.handy.band-auf .ab-leiste>.ab-fassung{width:100%;min-width:0;height:50px;justify-content:flex-start;gap:8px;padding:0 12px;background:var(--flaeche);border-radius:12px}
+.ab-rahmen.tn.handy.band-auf .ab-leiste>.ab-k>svg:last-child{margin-left:auto}
+.ab-rahmen.tn.handy.band-auf .ab-editor::after{z-index:30}
+/* Handy: Einstellungen als Feld von unten (halb hoch, Griff zieht es ganz hoch) */
+.ab-editor.tn.handy .ab-eig{top:auto;left:0;right:0;bottom:0;width:auto;height:48%;border-radius:18px 18px 0 0;transform:translateY(105%);transition:transform .25s ease,height .25s ease,visibility .25s;z-index:32;box-shadow:0 -8px 30px rgba(20,30,40,.18)}
+.ab-editor.tn.handy.eig-auf:not(.eig-weg) .ab-eig{transform:none;visibility:visible}
+.ab-editor.tn.handy.eig-voll .ab-eig{height:calc(100% - 8px)}
+.ab-editor.tn.handy .ab-eig-kopf{position:relative;padding-top:20px;touch-action:none;cursor:grab}
+.ab-editor.tn.handy .ab-eig-kopf::before{content:"";position:absolute;top:8px;left:50%;width:38px;height:5px;margin-left:-19px;border-radius:3px;background:#cfd5dc}
+.ab-editor.tn.handy.eig-auf:not(.eig-weg) .ab-daumen{display:none}
+.ab-editor.tn.handy.eig-auf .ab-mitte{padding-bottom:55vh}
+.ab-rahmen.tn.tippt .ab-editor.handy .ab-eig{transform:translateY(105%)}
+.ab-editor.tn.handy .ab-eig-fuss{padding-bottom:calc(11px + env(safe-area-inset-bottom))}
+body.ab-dunkel .ab-daumen,body.ab-dunkel .ab-rahmen.tn.handy.band-auf .ab-leiste{background:var(--karte);border-color:var(--linie)}
