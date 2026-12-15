@@ -101,7 +101,7 @@ def("sa-satzformen", "Satzformen", "satzformen einfacher satz zusammengesetzter 
     [L("Hauptsatz"), "Der Hauptsatz kann für sich alleine stehen.", "Leos Schwester holt die Zeitung."],
     [L("Nebensatz"), "Der Nebensatz kann nicht für sich alleine stehen. Er wird mit einem Hauptsatz verknüpft.", "Leos Schwester holt die Zeitung, weil sie neugierig auf den Sportteil ist."],
     [L("Relativsatz"), "Der Relativsatz ist ein Nebensatz. Er kann nicht alleine stehen. Er wird durch ein Relativpronomen (bezügliches Fürwort) eingeleitet.\nRelativpronomen sind **der, die, das**.", "Leos Schwester holt die Zeitung, die schon im Briefkasten liegt."],
-    [L("Indirekter Fragesatz"), "Der indirekte Fragesatz ist ein Nebensatz. Er kann nicht alleine stehen. Eingeleitet wird der mit den gleichen Fragepronomen und Fragewörtern wie der direkte Fragesatz. Am Ende eines indirekten Fragesatzes steht ein Punkt.", "Einigt euch, wer den Sportteil zuerst liest."]], { kopfSp: true, farbe: "gelb" })]);
+    [L("Indirekter Fragesatz"), "Der indirekte Fragesatz ist ein Nebensatz. Er kann nicht alleine stehen. Eingeleitet wird er mit den gleichen Fragepronomen und Fragewörtern wie der direkte Fragesatz. Am Ende eines indirekten Fragesatzes steht ein Punkt.", "Einigt euch, wer den Sportteil zuerst liest."]], { kopfSp: true, farbe: "gelb" })]);
 
 /* Einträge für die Sammlung (Gruppe „Übersichten“): jede Übersicht ausgefüllt und mit Lücken */
 AB.uebersichten = () => U.flatMap(u => [false, true].map(lue => {

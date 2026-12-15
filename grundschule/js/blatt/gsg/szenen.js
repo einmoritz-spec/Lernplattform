@@ -22,7 +22,7 @@ blatt({ nr: "gsg10s", titel: "Im Wartezimmer – Schreibanlass (S. 10)", gruppe:
 
 /* S. 62: Präposition (Verhältniswort) – Löwen im Zirkus */
 blatt({ nr: "gsg62", titel: "Die Löwen im Zirkus (S. 62)", gruppe: "Präpositionen und Bindewörter", thema: "kleine-wortarten", herkunft: "Quelle: Duden – Die Grundschulgrammatik, S. 62", aufgaben: [
-  { name: "Löwen beschriften", typ: "beschriften", d: { bildart: "eigen", src: BD + "loewen-zirkus-ohne-schrift.webp", ratio: 857 / 599, modus: "wort",
+  { name: "Löwen beschriften", typ: "beschriften", d: { anw: "Schreibe das passende Verhältniswort zu jedem Löwen.", bildart: "eigen", src: BD + "loewen-zirkus-ohne-schrift.webp", ratio: 857 / 599, modus: "wort",
     pkte: "mit | 13 | 18\nzwischen | 36 | 56\nhinter | 12 | 86\nauf | 51 | 19\nüber | 75 | 12\nunter | 72 | 58\nvor | 51 | 82" } },
 ] });
 blatt({ nr: "gsg62s", titel: "Die Löwen im Zirkus – Schreibanlass (S. 62)", gruppe: "Präpositionen und Bindewörter", thema: "kleine-wortarten", herkunft: "Quelle: Duden – Die Grundschulgrammatik, S. 62", aufgaben:

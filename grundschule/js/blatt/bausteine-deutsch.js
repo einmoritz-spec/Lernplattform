@@ -921,7 +921,7 @@ const PLAKATE = {
 };
 const merkThemen = () => Object.values(AB.WORT.themen).filter(t => /^merk-/.test(t.id) && t.id !== "merk-haeufig");
 const merkName = t => t.name.replace(/^Merkwörter mit /, "");
-const SORT_ANW = { silben: "Sortiere die Wörter.", muster: "Sortiere die Wörter.", nomen: "Nomen werden großgeschrieben. Für ein Nomen gibt es Beweise. Sortiere die Wörter.", plakat: "Ich schreibe die Lernwörter geordnet auf und hänge das Plakat gut sichtbar auf." };
+const SORT_ANW = { silben: "Sortiere die Wörter.", muster: "Sortiere die Wörter.", nomen: "Nomen werden großgeschrieben. Für ein Nomen gibt es Beweise. Ich trage die Nomen in die passende Spalte ein.", plakat: "Ich schreibe die Lernwörter geordnet auf und hänge das Plakat gut sichtbar auf." };
 function sortierGen(d) {
   if (!d.anw || Object.values(SORT_ANW).includes(d.anw) || Object.values(PLAKATE).some(p => p.anw === d.anw)) d.anw = d.art === "plakat" && PLAKATE[d.plakat || "dehnung"] ? PLAKATE[d.plakat || "dehnung"].anw : SORT_ANW[d.art] || SORT_ANW.silben;
   if (d.art === "nomen") {
