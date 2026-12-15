@@ -2635,12 +2635,12 @@ function selbstVeraendern(d, it, key, schritt) {
 /* wie viele Lösungen lassen die eigenen Zahlen zu? (zwischengespeichert, neu bei jeder Änderung) */
 function selbstAnzahl(b, it) {
   const S = B[b.typ]?.selbst; if (!S?.alle || !S.fertig(b, it)) return null;
-  const key = JSON.stringify([it.eig, it.vl || {}, it.sig || "", b.op || "", b.stufen || "", b.zeilen || "", b.zsumme || "", b.spalten || ""]);
-  if (it._ak !== key) { const r = S.alle(b, it); it.anz = { n: r.anzahl, viele: r.viele }; it._ak = key; }
+  const key = JSON.stringify([2, it.eig, it.vl || {}, it.sig || "", b.op || "", b.stufen || "", b.zeilen || "", b.zsumme || "", b.spalten || ""]);
+  if (it._ak !== key) { const r = S.alle(b, it); it.anz = { n: r.anzahl, viele: r.viele, unendlich: !!r.unendlich }; it._ak = key; }
   return it.anz;
 }
 const MAX_ALLE = 3;
-const anzText = a => a.viele ? "sehr viele Lösungen" : `${a.n} ${a.n === 1 ? "Lösung" : "Lösungen"}`;
+const anzText = a => a.unendlich ? "unendlich viele Lösungen" : a.viele ? "sehr viele Lösungen" : `${a.n} ${a.n === 1 ? "Lösung" : "Lösungen"}`;
 /* „Alle aufs Blatt“: die Figur so oft, wie es Lösungen gibt – gleiche Vorgaben, in der Lösung jeweils eine andere */
 function selbstAlle(b, i) {
   const S = B[b.typ].selbst, it = b.items[i], r = S.alle(b, it); if (r.viele || r.anzahl < 2 || r.anzahl > MAX_ALLE) return;

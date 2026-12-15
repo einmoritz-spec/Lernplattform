@@ -1072,7 +1072,7 @@ function linLoesen(n, gl, lo, hi, ok, versuche = 800, pref = null) {
 const skalar = (v, u) => v.reduce((a, x, i) => a + x * u[i], 0);
 /* Alle Lösungen zählen (für „mehrere Lösungen“): freie Unbekannte von 0 bis C durchgehen.
    viele = Grenze erreicht (Zahlen könnten beliebig groß werden) oder zu viele Fälle */
-function linAlle(n, gl, ok, C) {
+function linAlle(n, gl, ok, C, zellen = []) {
   const M = gl.map(([v, w]) => [...v, +w]), piv = []; let r = 0;
   for (let c = 0; c < n && r < M.length; c++) {
     let p = r; for (let i = r + 1; i < M.length; i++) if (Math.abs(M[i][c]) > Math.abs(M[p][c])) p = i;
@@ -1083,6 +1083,9 @@ function linAlle(n, gl, ok, C) {
   }
   if (M.slice(r).some(z => Math.abs(z[n]) > 1e-6)) return { anzahl: 0, los: [], viele: false };
   const frei = [...Array(n).keys()].filter(c => !piv.includes(c)), u = Array(n).fill(0);
+  // unendlich viele: eine freie Richtung, in der keine Zahl der Figur kleiner wird (alle bleiben ≥ 0, mindestens eine wächst)
+  const unbegrenzt = zellen.length && frei.some(f => { const v = Array(n).fill(0); v[f] = 1; piv.forEach((c, i) => { v[c] = -M[i][f]; });
+    const w = zellen.map(z => skalar(z, v)); return (w.every(x => x > -1e-9) && w.some(x => x > 1e-9)) || (w.every(x => x < 1e-9) && w.some(x => x < -1e-9)); });
   let schritte = 0, anzahl = 0, viele = false; const los = [];
   const blatt = () => {
     piv.forEach((c, i) => { u[c] = M[i][n] - frei.reduce((a, f) => a + M[i][f] * u[f], 0); });
@@ -1093,24 +1096,24 @@ function linAlle(n, gl, ok, C) {
   };
   const rek = i => { if (viele) return; if (i === frei.length) { if (++schritte > 400000 || anzahl > 9999) { viele = true; return; } blatt(); return; } for (let v = 0; v <= C && !viele; v++) { u[frei[i]] = v; rek(i + 1); } };
   rek(0);
-  return { anzahl, los, viele };
+  return { anzahl, los, viele: viele || (!!unbegrenzt && anzahl > 0), unendlich: !!unbegrenzt && anzahl > 0 };
 }
 /* dasselbe für Formate mit Regeln (Mal-Plus-Haus, Maltabelle): freie Felder nacheinander belegen und weiterrechnen */
 function propAlle(regeln, eig, freie, lo, C, alleK, pruefen) {
-  let schritte = 0, anzahl = 0, viele = false; const los = [];
+  let schritte = 0, anzahl = 0, viele = false, unendlich = false; const los = [];
   const rek = extra => {
     if (viele) return;
     const E = propagiere(regeln, { ...eig, ...extra }); if (E.konflikt) return;
     const offen = freie.find(k => E.werte[k] == null);
     if (offen == null) {
       if (++schritte > 200000 || anzahl > 9999) { viele = true; return; }
-      if (alleK.every(k => E.werte[k] != null) && (!pruefen || pruefen(E.werte))) { anzahl++; if (los.length < 10) los.push({ ...extra }); if (Object.values(extra).some(v => v >= C)) viele = true; }
+      if (alleK.every(k => E.werte[k] != null) && (!pruefen || pruefen(E.werte))) { anzahl++; if (los.length < 10) los.push({ ...extra }); if (Object.values(extra).some(v => v >= C)) { viele = true; unendlich = true; } }
       return;
     }
     for (let v = lo; v <= C && !viele; v++) rek({ ...extra, [offen]: v });
   };
   rek({});
-  return { anzahl, los, viele };
+  return { anzahl, los, viele, unendlich };
 }
 
 /* Formate, deren Felder lineare Ausdrücke in wenigen Unbekannten sind (Mauer, Dreieck, Quadrat, Zahlenhaus) */
@@ -1127,7 +1130,7 @@ function linSelbst(o) {
     loesen(d, it, opt = {}) { const e = { ...(it.vl || {}), ...it.eig }, r = linLoesen(o.vars(d), sys(d, e), o.lo ?? 1, o.hi(d, e), gut(d), 800, opt.pref && it.los?.length === o.vars(d) ? it.los : null); if (r.u) { it.los = r.u; return true; } delete it.los; return false; },
     pruefe(d, it, eig) { const r = linLoesen(o.vars(d), sys(d, eig), o.lo ?? 1, o.hi(d, eig), gut(d), 120); return r.grund; },
     werte(d, it) { const Z = o.zellen(d), w = {}; for (const k in Z) w[k] = it.los ? skalar(Z[k], it.los) : it.eig[k] ?? it.vl?.[k] ?? null; return w; },
-    alle(d, it) { const e = { ...(it.vl || {}), ...it.eig }, gr = Math.max(0, ...Object.values(e).map(Number)); return linAlle(o.vars(d), sys(d, e), gut(d), Math.min(300, Math.max(20, 2 * gr))); },
+    alle(d, it) { const e = { ...(it.vl || {}), ...it.eig }, gr = Math.max(0, ...Object.values(e).map(Number)); return linAlle(o.vars(d), sys(d, e), gut(d), Math.min(300, Math.max(20, 2 * gr)), Object.values(o.zellen(d))); },
     setze(it, w) { it.los = w; },
   };
 }
