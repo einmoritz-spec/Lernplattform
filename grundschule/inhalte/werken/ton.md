@@ -11,11 +11,11 @@ schlagworte: Ton, Keramik, keramische Masse, Töpfern, Modellieren, Daumenschale
 ---
 ## Sachinfo
 ### Keramik – Begriffe und Produkte
-Tonerde mit bloßen Händen in gewünschte Formen zu treiben und durch Feuer dauerhaft zu verfestigen, gehört zu den ältesten Techniken des Menschen. Rohre, Ziegelsteine, Gefäße, Geschirr und vieles mehr wurden so geschaffen. Umgangssprachlich versteht man vorrangig unter Keramik immer noch jene langlebigen Produkte, die bei schonender Behandlung als Tafelgeschirr und Gefäß- oder Baukeramik unsere häusliche Umwelt bei entsprechender Form- und Farbästhetik dekorativ prägen können. Oft haben sie sogar lange Zeit in der Erde gelegen, ohne Schaden zu nehmen. [[dgk 5]]
+Tonerde mit bloßen Händen in gewünschte Formen zu treiben und durch Feuer dauerhaft zu verfestigen, gehört zu den ältesten Techniken des Menschen. Rohre, Ziegelsteine, Gefäße, Geschirr und vieles mehr wurden so geschaffen. Sie unterscheiden sich zwar nach der Fundstätte des Materials und der angewandten Technik, doch alle sind fassbar unter dem Begriff **Keramik**, der seine jüngste Ausweitung erfährt aus Produktgruppen wie elektrische Bauteile, Schneidwerkstoffe und Hitzeschilde. Umgangssprachlich versteht man vorrangig unter Keramik immer noch jene langlebigen Produkte, die bei schonender Behandlung als Tafelgeschirr und Gefäß- oder Baukeramik unsere häusliche Umwelt bei entsprechender Form- und Farbästhetik dekorativ prägen können. Oft haben sie sogar lange Zeit in der Erde gelegen, ohne Schaden zu nehmen. Wegen der unproblematischen Herstellungsmöglichkeiten, besonders der Formgebung, ist Keramik im Kunstgewerbe und in der Heil- und Werkpädagogik so beliebt; aus technikdidaktischer Sicht ist sie wegen ihrer beispielhaften Abbildungsmöglichkeiten vieler produktionstechnischer Methoden hochinteressant. [[dgk 5]]
 
 Ton ist ein idealer und lebendiger Werkstoff zugleich. Seine leichte Formbarkeit und das zunehmende Bedürfnis, sich selbst gestalterisch zu betätigen, ist wohl auch die Ursache für den hohen Grad der Beliebtheit des Töpferns sowohl im Schul- als auch im Freizeitbereich. Es darf jedoch nicht vergessen werden, dass beim Bearbeiten von Ton auch gesundheitsschädliche Stoffe entstehen und frei werden können. [[dgk 4]]
 
-**Tonkeramische Produkte** (Übersicht des Handbuchs):
+**Tonkeramische Produkte** (Übersicht des Handbuchs): [[dgk 5]]
 
 | Gruppe | Art | Beispiele | Farbe |
 |---|---|---|---|
@@ -24,7 +24,9 @@ Ton ist ein idealer und lebendiger Werkstoff zugleich. Seine leichte Formbarkeit
 | Feinkeramik, porös | Irdengut | Töpferwaren, Fayencen, Majolika | farbig |
 | Feinkeramik, porös | Steingut | Geschirr, Sanitärwaren, Fliesen | hell bis weiß |
 | Feinkeramik, dicht | Steinzeug | Sanitärwaren, Isolatoren, Fliesen, Geschirr | farbig bis hell |
-| Feinkeramik, dicht | Porzellan | Geschirr, Laborgeräte | weiß [[dgk 5]] |
+| Feinkeramik, dicht | Porzellan | Geschirr, Laborgeräte | weiß |
+
+**Sonderkeramische Produkte:** Grobkeramik porös (Silicatsteine, Korundsteine, Schleifscheiben) und dicht (Gegossene Steine, Schlackensteine); Feinkeramik porös (Schleifscheiben, Filter, Oxidkeramische Isolatoren) und dicht (Oxid-, Elektro-, Magnet-, Dental-, Steatit-, Graphitkeramik). [[dgk 5]]
 
 ### Der Werkstoff Ton
 Tone gibt es viele. Lehm ist Ton, der mit Sand oder Kies angereichert ist. Die Plättchengestalt der kleinsten Teile ist entscheidend für das Verhalten des Materials, seine Möglichkeiten, Wasser einzulagern, und seine Bildsamkeit. [[dgk 7]]
@@ -52,14 +54,14 @@ Das Abtrennen der Portionen von den Strängen erfolgt unproblematisch durch die 
 
 ### Werkzeuge und Geräte
 - Der Ton sollte in einer luftdichten Kunststoffkiste verwahrt werden. [[dgk 20]]
-- Als Arbeitsunterlage kann eine wasserfeste Spanplatte dienen.
+- Als Arbeitsunterlage kann eine wasserfeste Spanplatte dienen. [[dgk 20]]
 - Zum Abschneiden der Portionen vom Strang dienen Tonschneideschlingen oder Tonschneidebügel. [[dgk 20]]
 - Zum Modellieren sind **Modellierhölzer** erforderlich, die aber auch selbst angefertigt werden können. In Schulen ist ein Grundset von Modellierhölzern ausreichend. [[dgk 20]]
 - Zum Glätten der Oberflächen sind sowohl Naturschwämme als auch Kunststoffschwämme geeignet. [[dgk 20]]
 - Mit einer Handtonpresse lassen sich spezielle Garnierapplikationen pressen. [[dgk 20]]
 - Für das Engobieren bedarf es eines Klistierbällchens oder sog. Engobenmalhörner. Zum Greifen der Gefäße dienen spezielle Innen- oder Außen-Glasurzangen. [[dgk 20]]
 - Besondere Bedeutung bei der Entsorgung hat das **Tonabscheidebecken** unter dem Wasserbecken, ohne das die Abflussleitung mit Sicherheit bald verstopft ist. [[dgk 20]]
-- Töpferscheiben gibt es mit Fuß-, aber auch mit Elektroantrieb. Der Fußantrieb bedarf einiger Übung. [[dgk 20]]
+- Töpferscheiben gibt es mit Fuß-, aber auch mit Elektroantrieb. Der Fußantrieb bedarf einiger Übung. Bei elektrischem Antrieb ist auf eine stufenlose Drehzahlregelungsmöglichkeit (0 bis ca. 200 Umdrehungen pro Minute) zu achten. Zudem muss der Antrieb wegen der bremsenden Umformungsarbeit durchzugstark sein (ca. 300 bis 800 Watt). [[dgk 20]]
 
 Die Werkzeugübersicht der sächsischen Handreichung Werken nennt das **Modellierwerkzeug** mit dem Verwendungszweck „Zur Bearbeitung von Ton“. [[swk 40]]
 
@@ -136,7 +138,7 @@ Glasurmehl wird mit Wasser aufgeschlämmt und sollte immer eine sahneartige Kons
 ### Der Glattbrand und die Nacharbeit
 Die Schmelztemperaturen für den Glattbrand müssen den Angaben auf der Glasurverpackung entnommen werden. Wichtig ist beim Einordnen der Werkstücke ein ausreichender Abstand der Stücke voneinander, da sonst Verschmelzungsgefahr besteht. Zusammengeschmolzene Teile können nach dem Brand nicht mehr ohne Beschädigung und Verletzungsgefahr wegen der scharfkantigen Bruchflächen voneinander getrennt werden. Ein Verschmelzen der Glasuren mit den Ofeneinsetzplatten wird wirksam verhindert durch Aufstellen der Teile auf sog. Dreifüße oder Dreikantleisten aus Keramik, nachdem man das Einsatzgut an seiner Bodenfläche sorgfältig von Glasurmasse mit dem Messer oder Schwamm befreit hat. Die Aufheizung auf Glasiertemperaturen ist unproblematisch, doch sollte eine Abkühlung unter 60 °C erfolgen, da sonst die Glasur und die Auskleidung Risse erhalten können. [[dgk 19]]
 
-Nach dem Glattbrand können die fertig glasierten Teile dem Ofen entnommen werden und bedürfen normalerweise keiner weiteren Nacharbeit. Die Glasur kann jedoch Lücken enthalten, die durch Aufbringen neuer Glasurmasse und nochmaliges Brennen geschlossen werden können. [[dgk 20]]
+Nach dem Glattbrand können die fertig glasierten Teile dem Ofen entnommen werden und bedürfen normalerweise keiner weiteren Nacharbeit. Die Glasur kann jedoch Lücken enthalten, die durch Aufbringen neuer Glasurmasse und nochmaliges Brennen geschlossen werden können. Aufliegende „Tränen“ oder „Glasurtropfen“ können durch Schleifen auf einer langsam laufenden Schleifscheibe unter Zusatz von Wasser glattgeschliffen werden und müssen danach noch einmal gebrannt werden. Sollte ein Teil an einem Nachbarstück oder am Boden festgeschmolzen sein, muss die Trennung mechanisch erfolgen, wobei zumeist die Stücke zu Bruch gehen. Die entstehenden Kanten können **messerscharf** sein und erfordern allergrößte Vorsicht. Das Tragen von **schnittfesten Handschuhen** ist dringend auch beim abschließenden Entschärfen der scharfen Kanten auf der Schleifscheibe zu empfehlen. [[dgk 20]]
 
 ### Ohne Brennofen
 Ungebrannter Ton bleibt nach dem Trocknen zerbrechlich und wird in Wasser wieder weich. Trockene, ungebrannte Stücke und Reste lassen sich deshalb einweichen und wieder verwenden. Wer keinen Brennofen hat, kann ungebrannte Arbeiten als Ausstellungsstücke nutzen oder einen Brennofen einer anderen Schule, einer Töpferei oder einer Volkshochschule anfragen. Lufttrocknende Modelliermassen sind kein Ton im Sinne der Keramik; sie werden nach Herstellerangabe verarbeitet. [[ohne Beleg]]

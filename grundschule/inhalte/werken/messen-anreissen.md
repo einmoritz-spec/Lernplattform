@@ -11,14 +11,16 @@ laender: th
 schlagworte: Messen, Anreißen, Anzeichnen, Schablone, Stahlmaßstab, Lineal, Geodreieck, Anschlagwinkel, Flachwinkel, Bezugskante, Bezugslinie, Zentimeter, Millimeter, Lichtspaltmethode, Prüfen
 ---
 ## Sachinfo
-### Mess- und Prüfwerkzeuge [[swk 22, 31, 33, 39, 43]]
+### Mess- und Prüfwerkzeuge
+Aus der kleinen Werkzeug-, Geräte- und Maschinenkunde der Handreichung: [[swk 39, 43]]
+
 | Arbeitsmittel | Verwendungszweck in der Grundschule |
 |---|---|
 | **Stahlmaßstab** | Messen, Anreißen |
 | **Anschlagwinkel** | Prüfen und Anreißen der Winkel und der Bezugskante |
 | **Flachwinkel** | Prüfen der Winkligkeit |
 
-In den Arbeitsablaufplänen der Handreichung stehen Messen und Anreißen immer am Anfang: **Material prüfen** (Stahlmaßstab, Anschlagwinkel), dann **Länge messen und anreißen** (Stahlmaßstab, Anschlagwinkel, Bleistift). Beim Labyrinth werden die Platten mit dem **Filzstift**, die Leisten mit dem **Bleistift** angerissen; beim Bildhalter aus Acrylglas wird auch die **Biegelinie** gemessen und angerissen.
+In den Arbeitsablaufplänen der Handreichung stehen Messen und Anreißen immer am Anfang: **Material prüfen** (Stahlmaßstab, Anschlagwinkel), dann **Länge messen und anreißen** (Stahlmaßstab, Anschlagwinkel, Bleistift); beim Wasserrad wird danach der **Anriss mit einer Schablone geprüft**. Beim Labyrinth werden die Platten mit dem **Filzstift**, die Leisten mit dem **Bleistift** angerissen; beim Bildhalter aus Acrylglas wird auch die **Biegelinie** gemessen und angerissen (beim Biegen liegt die Biegelinie/der Anriss auf der Außenseite); der textile Werkstoff für die Fangkörbe des Labyrinths wird mit Bleistift und Stahlmaßstab gemessen und angerissen. [[swk 22, 31, 33]]
 
 ### Anreißen
 **Anreißen** heißt: die Form oder Schnittlinie auf das Material zeichnen, bevor man schneidet oder sägt. Auf Papier, Karton und Holz nimmt man einen **gut gespitzten Bleistift** (hart, z. B. HB oder H), auf Stoff Schneiderkreide oder einen speziellen Markierstift. Je feiner die Linie, desto genauer wird das Werkstück. [[ohne Beleg]]

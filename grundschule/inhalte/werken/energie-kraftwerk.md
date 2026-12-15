@@ -16,6 +16,8 @@ Die Lernenden kennen erneuerbare Energiequellen und wenden ihr Wissen über einf
 - **Erneuerbare Energiequellen:** Sonnenlicht (Photovoltaik), Sonnenwärme (Solarthermie), Wasserkraft, Windkraft, Biomasse [[swk 21]]
 - **Thematische Schwerpunkte:** Umweltfreundlichkeit, Kostenfaktor (kurz-, mittel- und langfristig), Einsatzmöglichkeiten, Effektivität, Nutzungsdauer [[swk 21]]
 
+Einstieg in der Handreichung: Motivieren mit Hilfe eines aktuellen thematischen Bezuges (z. B. Ausschnitt aus Nachrichten zum Thema Energiewende, Fotos von Windkraftanlagen oder Solaranlagen), **Belehrung über Schutzmaßnahmen zum Umgang mit elektrischem Strom** – ausschließlich Nutzung der **Schülerstromversorgung** –, Kennenlernen erneuerbarer Energiequellen und Besprechen von deren Einsatzmöglichkeiten. [[swk 20]]
+
 ### Vom Wasserrad zur Wasserkraftanlage [[swk 23]]
 Das Kennenlernen erneuerbarer Energiequellen wird vorangestellt, um ein Produkt herzustellen, welches eine der natürlichen Kräfte nutzt. Durch das Ergänzen eines Stromkreises kann dann die erzeugte mechanische Energie in elektrische Energie umgewandelt und sichtbar gemacht werden. Die Lernenden erleben so durch eigenes Erforschen wie beispielsweise Sonnen-, Wind- oder Wasserkraft genutzt werden kann. [[swk 21]]
 
