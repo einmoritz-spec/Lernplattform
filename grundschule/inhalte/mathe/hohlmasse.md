@@ -5,33 +5,44 @@ klassen: 4
 kurz: Rauminhalte von Gefäßen vergleichen, messen und umrechnen.
 lehrplan: lsa-m34-groessen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2
 bild: mathe/messbecher.svg
+buch: pkdwgroessen 1 | pkdwmessen 1 | pkdwrechnen 1 | pkdkdsup2 1–3 | pkdkdsvol 1–2 | pkddomhohl 1–2 | pkdkdsbasis 1–2
 schlagworte: Liter, Milliliter, Hohlmaß, Messbecher, umfüllen, Volumen, Rauminhalt, Flüssigkeit
 ---
 ## Sachinfo
-Hohlmaße beschreiben, **wie viel in ein Gefäß hineinpasst** (Fassungsvermögen, Rauminhalt von Flüssigkeiten und Gefäßen). Die Einheiten sind **Liter (l)** und **Milliliter (ml)**: 1 l = 1 000 ml. Außerdem gilt 1 l = 1 dm³ (ein Würfel mit 10 cm Kantenlänge).
+Hohlmaße beschreiben, **wie viel in ein Gefäß hineinpasst** (Fassungsvermögen, Rauminhalt von Flüssigkeiten und Gefäßen). Die Einheiten sind **Liter (l)** und **Milliliter (ml)**: 1 l = 1 000 ml. Außerdem gilt 1 l = 1 dm³ (ein Würfel mit 10 cm Kantenlänge). [[ohne Beleg]]
+
+### Volumen als Größe [[pkdwgroessen 1]] [[pkdwmessen 1]] [[pkdwrechnen 1]]
+In der Grundschule sollen Kinder tragfähige Vorstellungen zu zentralen Größenbereichen (Länge, Gewicht, Zeit, Geld, Volumen usw.) aufbauen. Das Kind ist in der Lage, …
+- eine Maßeinheit situationsgerecht zum Messen auszuwählen (für Längen, Zeitspannen, Gewichte, Volumina und Datenmengen).
+- eine Maßeinheit systematisch in feinere und gröbere Maßeinheiten zu zerlegen.
+- umgewandelte Größen mit Rückgriff auf Größenvorstellungen auf Plausibilität zu prüfen.
+
+### Stützpunktvorstellungen durch Experimente [[pkdkdsup2 1]] [[pkdkdsvol 1–2]]
+Damit die Kinder die „Kann das stimmen?“-Aufgaben zum Thema Wasserverbrauch bearbeiten können, ist es wichtig, dass Stützpunktvorstellungen aufgebaut bzw. erweitert werden. Dazu werden von den Kindern in 4 bis 8 Gruppen kleine Experimente zum Thema Wasser durchgeführt. Ihre Vermutungen und Ergebnisse sollen sie auf dem Ergebnisblatt festhalten. [[mat pkdkdsexp:1]] Die Fragen lauten zum Beispiel: Wie viele gefüllte Becher passen in einen Messbecher? Wie viele gefüllte Messbecher passen in einen Eimer? Wie lange dauert es, bis ein Eimer mit Wasser gefüllt ist? Wie viele gefüllte kleine Flaschen passen in eine große Flasche?
+
+Nach dieser Experimentierphase werden die Ergebnisse der gesamten Klasse vorgestellt und die Lehrperson hält die Ergebnisse so fest, dass diese im Klassenraum aufgehängt werden können. Die Plakatvorlage „Liter und Milliliter – 1 Liter = 1000 Milliliter“ hat Felder für Trinkbecher, kleine Flasche, große Flasche, Eimer, Badewanne und „Pro Minute fließen … aus dem Wasserhahn“. [[mat pkdkdsvol:1]] Lediglich das Volumen einer Badewanne wird nicht durch ein Experiment herausgefunden, sondern soll von den Kindern zunächst geschätzt werden und die richtige Angabe (150 Liter) wird daraufhin von der Lehrperson genannt. Auf diese Weise erhalten die Kinder einige Richtwerte für den Größenbereich Volumen.
+
+### Weitere Stützpunkte
+- 1 ml ≈ 20 Tropfen (ein Tropfen ≈ 0,05 ml) [[ohne Beleg]]
+- 5 ml ≈ Teelöffel [[ohne Beleg]]
+- 200 ml: Trinkpäckchen; 250 ml ≈ Tasse [[ohne Beleg]]
+- ½ l = 500 ml: kleine Wasserflasche; 1 l: Milchtüte; 10 l: Putzeimer [[ohne Beleg]]
+
+### Brüche bei Hohlmaßen [[pkddomhohl 1–2]]
+Das Domino „Hohlmaße“ verbindet Brüche, Kommazahlen und Milliliter: 500 ml = ½ l = 0,5 l, 250 ml = ¼ l, 750 ml = ¾ l, 1¼ l = 1250 ml; dazu der Messbecher und 1 ml. [[mat pkddomhohl:1]]
 
 ### Vergleichen und Erhaltung der Menge
-Ob in eine hohe, schmale Flasche mehr passt als in eine breite Schüssel, lässt sich nicht einfach sehen. **Umfüllen** macht es sichtbar: Zwei Gefäße können verschieden aussehen und gleich viel fassen. Kinder müssen verstehen: Beim Umgießen bleibt die Menge **gleich**, auch wenn das Gefäß anders aussieht. Das ist ein Kernpunkt des Größenverständnisses (**Invarianz**, Erhaltung der Menge).
-
-### Stützpunkte
-- 1 ml ≈ ein Tropfen (genauer: etwa 20 Tropfen)
-- 5 ml ≈ Teelöffel
-- 200 ml: Trinkpäckchen; 250 ml ≈ Tasse
-- ½ l = 500 ml: kleine Wasserflasche
-- 1 l: Milchtüte
-- 10 l: Putzeimer
-
-So können Kinder schätzen und messen.
+Ob in eine hohe, schmale Flasche mehr passt als in eine breite Schüssel, lässt sich nicht einfach sehen. **Umfüllen** macht es sichtbar: Zwei Gefäße können verschieden aussehen und gleich viel fassen. Beim Umgießen bleibt die Menge **gleich**, auch wenn das Gefäß anders aussieht (**Invarianz**). [[ohne Beleg]]
 
 ### Messen
-Mit **Messbecher**, Messzylinder und Literflasche. Auf die **Skala** achten: Wie viele Striche entsprechen wie vielen ml? Ablesen auf Augenhöhe.
+Mit **Messbecher**, Messzylinder und Literflasche. Auf die **Skala** achten: Wie viele Striche entsprechen wie vielen ml? Ablesen auf Augenhöhe. [[ohne Beleg]]
 
 > 1 Liter passt genau in einen Würfel mit 10 cm Kantenlänge.
 
 ## Typische Fehler
-- Höhere Gefäße werden automatisch für größer gehalten.
-- Umrechnungen mit Komma: 1,5 l = 150 ml.
-- Messbecher werden schräg abgelesen.
+- Höhere Gefäße werden automatisch für größer gehalten. [[ohne Beleg]]
+- Umrechnungen mit Komma: 1,5 l wird als 150 ml statt 1 500 ml umgewandelt. [[ohne Beleg]]
+- Messbecher werden schräg abgelesen. [[ohne Beleg]]
 
 ## Für Kinder
 In eine **Milchtüte** passt **1 Liter**. Das sind **1 000 Milliliter**.
@@ -47,39 +58,41 @@ Ein Trinkpäckchen hat 200 ml. Wie viele Trinkpäckchen braucht man für einen L
 - ★ Welche Einheit passt? Badewanne 150 ☐, Löffel Hustensaft 5 ☐ => l, ml
 - ★★ Wandle um: 3 l, 2 l 250 ml, 4 500 ml => 3 000 ml, 2 250 ml, 4 l 500 ml
 - ★★ Wie viele Gläser mit 250 ml kannst du aus 2 l füllen? => 8
-- ★★ Eine Kanne fasst 1,5 l. Wie viele ml? => 1 500 ml
+- ★★ Ordne zu: ¼ l, ¾ l, 1¼ l – 750 ml, 1250 ml, 250 ml => ¼ l = 250 ml, ¾ l = 750 ml, 1¼ l = 1250 ml
+- ★★ Für eine gefüllte Badewanne benötigst du 150 Liter Wasser. Es ist sparsamer, wenn du die Dusche benutzt. Dabei verbrauchst du weniger als 10 Eimer Wasser. Kann das stimmen? => Hängt von Eimergröße und Duschzeit ab; mit einem 10-l-Eimer sind 10 Eimer 100 l – weniger als die Badewanne.
 - ★★★ Ein Aquarium fasst 60 l. Du füllst mit einem 8-l-Eimer. Wie oft musst du gehen? => 8-mal (7,5 Eimer → 8 Gänge)
-- ★★★ Ein Tropfen hat ca. 0,05 ml. Wie viele Tropfen sind 1 l? => 20 000
 - ★★★ Familie Meier trinkt täglich 3 l Wasser. Wie viel in einer Woche? => 21 l
 
 ## Unterrichtsideen
-- **Umfüllstation** mit unterschiedlich geformten Gefäßen – erst schätzen, dann prüfen.
-- **Litersammlung:** Verpackungen mit Mengenangaben ordnen. Alle Gefäße sammeln, die genau 1 Liter fassen.
-- **Wasser sparen:** Wie viele Liter verbraucht man beim Zähneputzen, Duschen, Waschen?
-- **Rezepte:** Kochen mit Messbechern, Flüssigkeiten abmessen.
-- **Wasserstandsbeobachtungen:** Regenmesser bauen und Regenmengen sammeln.
-- **Schwimmen und Sinken:** Wasserverdrängung mit Steinen messen.
-- **Zimmerpflanzen gießen:** Wie viel Wasser braucht eine Pflanze?
-- **Verpackungen sammeln:** Flaschen, Dosen, Tüten mit Füllmenge sortieren.
+### Aus PIKAS [[pkdkdsup2 1–3]] [[pkdkdsbasis 1–2]]
+- **Wasser-Experimente in Gruppen:** Becher, Messbecher, kleine/große Flasche und Eimer ausmessen, Ergebnisse auf dem Ergebnisblatt festhalten und auf dem Volumen-Plakat sammeln. [[mat pkdkdsexp:1]] [[mat pkdkdsvol:1]]
+- **„Kann das stimmen?“ rund um den Wasserverbrauch:** Der Wasserverbrauch bei verschiedenen Sachverhalten wie z. B. beim Tafelputzen oder unter der Dusche wird unter der Fragestellung „Kann das stimmen?“ thematisiert (Aufgaben zu Dusche, Badewanne, Tafelputzen, tropfendem Wasserhahn, Trinken, Zähneputzen, Spülen). [[mat pkdkdsdusche:1]]
+- **Mathe-Konferenzen:** Die Kinder arbeiten zunächst alleine, wobei sie sich aussuchen können, mit welcher Aufgabe sie beginnen. Dann melden sie sich zu einer Mathe-Konferenz an und führen diese durch.
+- **Fächerübergreifend:** Das Thema kann dazu genutzt werden, dass es z. B. im Sachunterricht aufgegriffen wird und die Kinder so noch mehr über das Thema erfahren.
+
+### Weitere Ideen
+- **Umfüllstation** mit unterschiedlich geformten Gefäßen – erst schätzen, dann prüfen. [[ohne Beleg]]
+- **Litersammlung:** Verpackungen mit Mengenangaben ordnen. [[ohne Beleg]]
+- **Rezepte:** Kochen mit Messbechern, Flüssigkeiten abmessen. [[ohne Beleg]]
+- **Regenmesser bauen** und Regenmengen sammeln. [[ohne Beleg]]
 
 ## Spiele und Methoden
-- **Schätzen und Messen:** Wie viel passt in den Becher? Zuerst schätzen, dann messen.
-- **Zielgießen:** Eine bestimmte Menge einschenken, Abweichung messen.
-- **Gefäße-Memory:** Gefäß und Rauminhalt.
-- **Wasserstaffel:** Mit Löffeln Wasser über eine Strecke transportieren, Mengen vergleichen.
-- **Liter-Rallye:** Aufgaben zu Litermengen an Stationen.
+- **Domino „Hohlmaße“:** Passende Karten aneinanderlegen, bis die Ziel-Karte erreicht wird. [[pkddomhohl 1]]
+- **Schätzen und Messen:** Wie viel passt in den Becher? Zuerst schätzen, dann messen. [[ohne Beleg]]
+- **Zielgießen:** Eine bestimmte Menge einschenken, Abweichung messen. [[ohne Beleg]]
 
 ## Differenzierung
-- **Hilfen:** Messbecher mit großer Skala, Umrechnungstabelle, Stützpunkte im Klassenraum.
-- **Fördern:** Erst Vergleichen und Umfüllen, dann Messen mit Zahlen.
-- **Fordern:** Umrechnen, Kommaschreibweise (1,5 l = 1500 ml), Sachaufgaben, Volumen und Rauminhalt (1 l = 1 dm³).
+- **Hilfen:** Tipp-Karten zum Wasserverbrauch, z. B. „Überlege dir, wie viel Wasser in zehn Eimer passt.“ oder „Überlege dir, wie viel Wasser in einen Zahnputzbecher passt.“ [[pkdkdsup2 3]]
+- **Fördern:** Erst Vergleichen und Umfüllen, dann Messen mit Zahlen; Volumen-Plakat als Stützpunkt im Klassenraum.
+- **Fordern:** Umrechnen, Kommaschreibweise (1,5 l = 1 500 ml), eigene „Kann das stimmen?“-Aufgaben erfinden.
 - **Hinweis:** Umgang mit Wasser gut planen (Handtücher, Wannen, Schürzen).
 
 ## Wortschatz
 - Liter (l), Milliliter (ml): Einheiten für Hohlmaße
 - Messbecher: Gefäß mit Skala
 - umfüllen: Flüssigkeit von einem Gefäß ins andere gießen
-- Fassungsvermögen: Wie viel in ein Gefäß passt
+- Fassungsvermögen: wie viel in ein Gefäß passt
+- Volumen: Rauminhalt
 
 ## Bücher und Medien
-- Planet Schule: Experimente mit Wasser
+- PIKAS: „Kann das stimmen?“ – Einheit 2: Wir rechnen rund um den Wasserverbrauch (pikas.dzlm.de)

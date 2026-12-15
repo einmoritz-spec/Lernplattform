@@ -1,0 +1,191 @@
+{
+ "pkdbrieflin:1": {
+  "titel": "Mathebrief: Ein Lineal zeichnen",
+  "bild": "bilder/material/pkdbrieflin-1.webp"
+ },
+ "pkdbriefuhr:1": {
+  "titel": "Mathebrief: Eine analoge Uhr zeichnen",
+  "bild": "bilder/material/pkdbriefuhr-1.webp"
+ },
+ "pkdcheck:1": {
+  "titel": "Säulendiagramm-Checkliste",
+  "bild": "bilder/material/pkdcheck-1.webp"
+ },
+ "pkddiakds:1": {
+  "titel": "Betrachte die Diagramme. Kann das stimmen?",
+  "bild": "bilder/material/pkddiakds-1.webp"
+ },
+ "pkdfehler:1": {
+  "titel": "Finde den Fehler in den Säulendiagrammen",
+  "bild": "bilder/material/pkdfehler-1.webp"
+ },
+ "pkdmanip:1": {
+  "titel": "Betrachte die Diagramme. Was fällt dir auf?",
+  "bild": "bilder/material/pkdmanip-1.webp"
+ },
+ "pkddomgew:1": {
+  "titel": "Domino „Gewichte“",
+  "bild": "bilder/material/pkddomgew-1-1.webp",
+  "bilder": [
+   "bilder/material/pkddomgew-1-1.webp",
+   "bilder/material/pkddomgew-1-2.webp"
+  ]
+ },
+ "pkddomhohl:1": {
+  "titel": "Domino „Hohlmaße“",
+  "bild": "bilder/material/pkddomhohl-1-1.webp",
+  "bilder": [
+   "bilder/material/pkddomhohl-1-1.webp",
+   "bilder/material/pkddomhohl-1-2.webp"
+  ]
+ },
+ "pkddomlaengen:1": {
+  "titel": "Domino „Längen“",
+  "bild": "bilder/material/pkddomlaengen-1-1.webp",
+  "bilder": [
+   "bilder/material/pkddomlaengen-1-1.webp",
+   "bilder/material/pkddomlaengen-1-2.webp"
+  ]
+ },
+ "pkddomzeit:1": {
+  "titel": "Domino „Zeit“",
+  "bild": "bilder/material/pkddomzeit-1-1.webp",
+  "bilder": [
+   "bilder/material/pkddomzeit-1-1.webp",
+   "bilder/material/pkddomzeit-1-2.webp"
+  ]
+ },
+ "pkdfriang:1": {
+  "titel": "Beim Friseur: Kleine Preise für kleine Leute",
+  "bild": "bilder/material/pkdfriang-1.webp"
+ },
+ "pkdfriaufg:1": {
+  "titel": "Beim Friseur: Aufgaben zu Schnipp-Schnapp",
+  "bild": "bilder/material/pkdfriaufg-1.webp"
+ },
+ "pkdgeldab:1": {
+  "titel": "Immer … Euro. Lege und schreibe.",
+  "bild": "bilder/material/pkdgeldab-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdgeldab-1-1.webp",
+   "bilder/material/pkdgeldab-1-2.webp"
+  ]
+ },
+ "pkdgeldpaare:1": {
+  "titel": "Geldmemory – Kartenpaare",
+  "bild": "bilder/material/pkdgeldpaare-1.webp"
+ },
+ "pkdgsab1:1": {
+  "titel": "Aufgabenblatt 1: Würfle 30-mal",
+  "bild": "bilder/material/pkdgsab1-1.webp"
+ },
+ "pkdgsab3:1": {
+  "titel": "Aufgabenblatt 3: Summen aus Würfelzahlen finden",
+  "bild": "bilder/material/pkdgsab3-1.webp"
+ },
+ "pkdgsab4:1": {
+  "titel": "Aufgabenblatt 4: Glücksräder",
+  "bild": "bilder/material/pkdgsab4-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdgsab4-1-1.webp",
+   "bilder/material/pkdgsab4-1-2.webp"
+  ]
+ },
+ "pkdgsrad:1": {
+  "titel": "Glücksrad und Gewinnkarten",
+  "bild": "bilder/material/pkdgsrad-1.webp"
+ },
+ "pkdkdsdusche:1": {
+  "titel": "Wasserverbrauch unter der Dusche",
+  "bild": "bilder/material/pkdkdsdusche-1.webp"
+ },
+ "pkdkdsexp:1": {
+  "titel": "Ergebnisblätter: Experimente mit Wasser",
+  "bild": "bilder/material/pkdkdsexp-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdkdsexp-1-1.webp",
+   "bilder/material/pkdkdsexp-1-2.webp",
+   "bilder/material/pkdkdsexp-1-3.webp",
+   "bilder/material/pkdkdsexp-1-4.webp"
+  ]
+ },
+ "pkdkdsstart:1": {
+  "titel": "Kleiner als ein Hochhaus – Kann das stimmen?",
+  "bild": "bilder/material/pkdkdsstart-1.webp"
+ },
+ "pkdkdstipp:1": {
+  "titel": "Tipps für „Kann das stimmen?“-Aufgaben",
+  "bild": "bilder/material/pkdkdstipp-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdkdstipp-1-1.webp",
+   "bilder/material/pkdkdstipp-1-2.webp"
+  ]
+ },
+ "pkdkdsvol:1": {
+  "titel": "Plakatvorlage: Liter und Milliliter",
+  "bild": "bilder/material/pkdkdsvol-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdkdsvol-1-1.webp",
+   "bilder/material/pkdkdsvol-1-2.webp"
+  ]
+ },
+ "pkdpikofoto:1": {
+  "titel": "Geburtstagsfotos mit Pikos Freunden",
+  "bild": "bilder/material/pkdpikofoto-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdpikofoto-1-1.webp",
+   "bilder/material/pkdpikofoto-1-2.webp",
+   "bilder/material/pkdpikofoto-1-3.webp",
+   "bilder/material/pkdpikofoto-1-4.webp"
+  ]
+ },
+ "pkdpikogesch:1": {
+  "titel": "Geschenke für Piko",
+  "bild": "bilder/material/pkdpikogesch-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdpikogesch-1-1.webp",
+   "bilder/material/pkdpikogesch-1-2.webp",
+   "bilder/material/pkdpikogesch-1-3.webp",
+   "bilder/material/pkdpikogesch-1-4.webp"
+  ]
+ },
+ "pkdpikotorte:1": {
+  "titel": "Geburtstagstorte für Piko",
+  "bild": "bilder/material/pkdpikotorte-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdpikotorte-1-1.webp",
+   "bilder/material/pkdpikotorte-1-2.webp",
+   "bilder/material/pkdpikotorte-1-3.webp",
+   "bilder/material/pkdpikotorte-1-4.webp",
+   "bilder/material/pkdpikotorte-1-5.webp"
+  ]
+ },
+ "pkdptera:1": {
+  "titel": "Tipp-Karte: Spannbreiten",
+  "bild": "bilder/material/pkdptera-1.webp"
+ },
+ "pkdradtour:1": {
+  "titel": "Eine Radtour in den Ferien",
+  "bild": "bilder/material/pkdradtour-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdradtour-1-1.webp",
+   "bilder/material/pkdradtour-1-2.webp"
+  ]
+ },
+ "pkdsabina:1": {
+  "titel": "Die Schnecke Sabina",
+  "bild": "bilder/material/pkdsabina-1-1.webp",
+  "bilder": [
+   "bilder/material/pkdsabina-1-1.webp",
+   "bilder/material/pkdsabina-1-2.webp"
+  ]
+ },
+ "pkdstego:1": {
+  "titel": "Tipp-Karte: Gewichte von Tieren",
+  "bild": "bilder/material/pkdstego-1.webp"
+ },
+ "pkdzzregeln:1": {
+  "titel": "Spielregeln „Ziffernkarten ziehen“",
+  "bild": "bilder/material/pkdzzregeln-1.webp"
+ }
+}
