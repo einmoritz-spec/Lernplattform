@@ -1580,4 +1580,9 @@ body.ab-dunkel .ab-daumen,body.ab-dunkel .ab-rahmen.tn.handy.band-auf .ab-leiste
 .ab-buchm .ab-km-liste button small{color:var(--grau)}
 .ab-rahmen.handy .ab-alle-leiste [data-bbbf]{grid-column:1/-1;display:flex}.ab-rahmen.handy .ab-alle-leiste [data-bbbf] button{flex:1}
 .ab-rahmen.schmal .ab-alle-leiste>.ab-bbk-knopf{grid-column:1/-1;justify-self:start;height:34px}
+.ab-rahmen.schmal .ab-alle-leiste:has([data-bbbf]){display:flex;flex-wrap:wrap;gap:8px}
+.ab-rahmen.schmal .ab-alle-leiste:has([data-bbbf]) .ab-bib-suche{flex:1 1 100%}
+.ab-rahmen.schmal .ab-alle-leiste [data-bbbf]{flex:1 1 0;min-width:0;display:flex}
+.ab-rahmen.schmal .ab-alle-leiste [data-bbbf] button{flex:auto;padding:0 6px;white-space:nowrap}
+.ab-rahmen.schmal .ab-alle-leiste:has([data-bbbf])>.ab-bbk-knopf{flex:none;align-self:stretch;height:auto;padding:0 10px;border-radius:10px}
 .ab-zone.umschalt{cursor:pointer}.ab-bs:hover .ab-zone.umschalt:hover{background:rgba(224,164,0,.14);box-shadow:0 0 0 1px rgba(224,164,0,.45)}
