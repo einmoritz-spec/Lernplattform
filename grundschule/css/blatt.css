@@ -2264,3 +2264,31 @@ button.pv-kz.eigen:hover{background:var(--flaeche);color:var(--akzent)}
 .pv-wdruck .pv-wk.aus{opacity:.45;cursor:default}
 .pv-wpop .pv-wd-alle{padding:0 4px;font:700 11.5px Nunito;color:var(--akzent);text-transform:none;letter-spacing:0;background:none}
 .pv-wpop .pv-wk-knoepfe button:disabled{opacity:.45;cursor:default}
+/* Für wen? (Klasse, differenziert, ein Kind) */
+.pv-fuer{display:inline-flex;align-items:center;gap:6px;height:28px;margin-left:10px;padding:0 10px;border:0;border-radius:14px;background:color-mix(in srgb,var(--akzent) 10%,var(--flaeche));color:var(--akzent);font:700 13px Nunito;cursor:pointer;max-width:260px}
+.pv-fuer span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pv-fuer.leer{background:none;color:var(--hell);border:1.5px dashed var(--linie)}
+.pv-fuer:hover{filter:brightness(.97)}
+.pv-fuerpop{width:350px;max-width:calc(100vw - 16px)}
+.pv-fu-reihe{display:flex;align-items:center;gap:10px;padding:5px 2px}
+.pv-fu-reihe>span{flex:none;width:44px;font:700 12px Nunito;color:var(--grau)}
+.pv-fu-reihe>input,.pv-fu-kl input{flex:1;min-width:0;height:30px;border:1.5px solid var(--linie);border-radius:8px;padding:0 9px;font:600 13.5px Nunito;background:var(--papier,#fff);color:var(--tinte)}
+.pv-fu-reihe input:focus{outline:none;border-color:var(--akzent)}
+.pv-fu-kl{flex:1;display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.pv-fu-kl input{flex:1 1 60px;max-width:90px}
+.pv-wpop .pv-fu-kl button{padding:0 10px;height:30px;border-radius:8px;background:var(--flaeche);color:var(--grau);font:700 13px Nunito;border:1.5px solid transparent}
+.pv-wpop .pv-fu-kl button.an{color:var(--akzent);border-color:var(--akzent);background:color-mix(in srgb,var(--akzent) 8%,var(--flaeche))}
+.pv-fu-art{flex:1;display:flex}
+.pv-wpop .pv-fu-art button{flex:1;justify-content:center;padding:0 6px;height:30px;font:700 12.5px Nunito;color:var(--grau)}
+.pv-wpop .pv-fu-art button.an{color:var(--akzent)}
+.pv-wpop .pv-fu-kopie{margin-top:6px;width:100%;justify-content:flex-start;align-items:center;gap:7px;color:var(--akzent);font:700 13px Nunito;border-top:1px solid var(--linie);border-radius:0 0 8px 8px;padding-top:10px}
+
+.pv-wpop .pv-fu-kl button,.pv-wpop .pv-fu-art button{display:inline-flex;align-items:center;justify-content:center;padding-top:0;padding-bottom:0}
+.pv-wpop .pv-wk>span{display:flex;flex-direction:column;min-width:0}
+.pv-wpop .pv-wk>span small{font:600 11.5px Nunito;color:var(--grau)}
+.pv-fuerpop .pv-wk{margin-top:4px}
+.pv-fuer b{font-weight:800}.pv-fuer i{font-style:normal;font-weight:600;opacity:.8}
+.pv.schmal .pv-fuer{margin-left:2px;padding:0 8px;max-width:76px}
+.pv.schmal .pv-fuer i{display:none}
+.pv.schmal .pv-fuer.leer span{display:none}
+.pv.schmal .pv-fuer.leer{padding:0 6px}

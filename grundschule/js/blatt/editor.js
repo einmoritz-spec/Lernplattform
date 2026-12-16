@@ -427,7 +427,9 @@ async function zeige(a, teil) {
   binden();
   if (window.ResizeObserver) new ResizeObserver(() => a4Knopf()).observe($("#abMitte"));
   if (dateiSeite) dateiZeigen(dateiSeite);
+  if (planerNach && planerNach.doc === doc.id) { const p = planerNach; planerNach = null; const b = doc.bs.find(x => x.typ === p.typ); if (b) setTimeout(() => planerOeffnen(b.id, p.ansicht)); }
 }
+let planerNach = null;
 function weg() {
   if (tastenAn) { document.removeEventListener("keydown", tasten, true); window.removeEventListener("resize", groesse); tastenAn = false; }
   bandPop?.zu();
@@ -3978,6 +3980,24 @@ function planerOeffnen(id, ansicht) {
   if (!AB.planVollbild) return;
   AB.planVollbild(id, {
     doc: () => doc, merken, geaendert, rueck, vor, meldung, drucken, exportieren,
+    /* Kopie des ganzen Blatts für eine andere Gruppe (Klasse, differenziert, ein Kind) – öffnet sie gleich im Planer */
+    async kopieFuer(bid, g, mitAufgaben) {
+      const n = JSON.parse(JSON.stringify(doc)), alt = AB.planGruppeDoc(doc)?.text;
+      for (const x of n.bs.filter(y => y.typ === "wochenplan")) {
+        ["fuerKl", "fuerArt", "fuerZus"].forEach(k => { if (g[k]) x[k] = g[k]; else delete x[k]; });
+        if (!mitAufgaben) {
+          const nur = z => AB.pipeText(AB.pipeZeilen(z, 6).filter(t => String(t[0] || "").trim()).map(t => [t[0], "", "", "P"]));
+          x.zeilen = nur(x.zeilen); for (const p of Object.values(x.plaene || {})) p.zeilen = nur(p.zeilen);
+        }
+        x.zeilen = AB.pipeText(AB.pipeZeilen(x.zeilen, 6).map(t => { if (t.length > AB.PLAN_ID) t[AB.PLAN_ID] = ""; return t; }));
+      }
+      const gt = AB.planGruppe(g).text, basis = String(doc.name || "Wochenplan").replace(alt ? new RegExp("\\s*[–-]\\s*" + alt.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "$") : /$^/, "");
+      n.name = gt ? `${basis} – ${gt}` : basis + " (Kopie)"; if (n.s?.titel === doc.s?.titel) n.s.titel = doc.s.titel;
+      const neu = await ABSpeicher.neu(n);
+      planerNach = { doc: neu.id, typ: "wochenplan" };
+      location.hash = "#/arbeitsblatt/" + neu.id;
+      meldung(`Kopie für ${gt || "andere Gruppe"} angelegt`);
+    },
     stationenDazu(lzId) { const sk = { id: uid(), typ: "stationskarte", br: "1", ...B.stationskarte.neu(), quelle: "laufzettel", lz: lzId }; einfuegen(sk, idx(lzId) + 1); return sk; },
     zu() { zeichne(); zeigeEig(); },
   }, ansicht);
@@ -4633,7 +4653,7 @@ function browserIn(h) {
     const namen = [...gruppen.keys()].sort((a, b) => !a ? 1 : !b ? -1 : a.localeCompare(b, "de"));
     reihe = namen.flatMap(n => gruppen.get(n).map(d => d.id));
     const karte = d => { const f = fachVon(d); return `<div class="ab-karte ${d.id === doc.id ? "offen" : ""} ${bAuswahl.has(d.id) ? "gewaehlt" : ""}" data-id="${d.id}"><div class="ab-karte-bild" data-vorschau="${d.id}"></div>
-      <div class="ab-karte-text"><b>${esc(d.name || "Arbeitsblatt")}</b><span>${[d.s.klasse ? "Klasse " + d.s.klasse : "", FACH[f] || (f === "gemischt" ? "Gemischt" : ""), datum(d.geaendert)].filter(Boolean).map(esc).join(" · ")}</span></div>
+      <div class="ab-karte-text"><b>${esc(d.name || "Arbeitsblatt")}</b><span>${[AB.planGruppeDoc?.(d)?.text || (d.s.klasse ? "Klasse " + d.s.klasse : ""), FACH[f] || (f === "gemischt" ? "Gemischt" : ""), datum(d.geaendert)].filter(Boolean).map(esc).join(" · ")}</span></div>
       <div class="ab-karte-wz"><button class="ab-ik klein" data-a="kopie" data-tip="Duplizieren">${IC.kopie}</button><button class="ab-ik klein" data-a="weg" data-tip="Löschen">${IC.muell}</button></div></div>`; };
     $("#abAlleListe").innerHTML = ds.length ? namen.map(n => `${gruppen.size > 1 || n ? `<h3 class="ab-alle-ordner">${esc(n || "Ohne Ordner")}<small>${gruppen.get(n).length}</small></h3>` : ""}<div class="ab-alle-raster">${gruppen.get(n).map(karte).join("")}</div>`).join("")
       : `<div class="ab-alle-leer">Keine Blätter gefunden.</div>`;
