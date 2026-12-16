@@ -101,6 +101,7 @@
   }));
   /* geschlossen wird nur mit Esc oder dem X – dann merkt sich das Portal nicht mehr, dass die Tafelansicht offen war */
   function verlassen() {
+    if (nurTafel()) return; // geteiltes Tafeltool: es gibt nichts dahinter
     try { localStorage.removeItem("gsp.kwOffen"); } catch { }
     let ziel = sessionStorage.getItem("gsp.kwZurueck") || "#/";
     if (/^#\/klasse/.test(ziel)) ziel = "#/";
@@ -116,13 +117,25 @@
     const k = klasse();
     l.innerHTML = `<nav>${REIHE.map(w => `<a href="#/klasse/${w}" class="${w === aktivW ? "aktiv" : ""}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
       ${k ? `<button class="kw-klassenwahl" id="kwKlasse" data-tip="Klasse wechseln (k)">${ic(KIDS)}<b>${esc(k.name)}</b>${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}`;
-    x.innerHTML = `${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
-      <button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`;
+    x.innerHTML = `<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
+      ${nurTafel() ? "" : `<button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
     $("#kwKlasse", l)?.addEventListener("click", e => klassenWahl(e.currentTarget));
     x.style.setProperty("--kw-xn", x.querySelectorAll("button").length); l.style.setProperty("--kw-xn", x.querySelectorAll("button").length);
-    $(".kw-x-zu", x).onclick = verlassen;
+    $(".kw-x-zu", x)?.addEventListener("click", verlassen);
+    $(".kw-x-teilen", x).onclick = teilen;
     $(".kw-x-voll", x)?.addEventListener("click", () => echt(!fsEl()));
   }
+  /* ---------- Teilen ----------
+     Link öffnet nur das Tafeltool (?tafel): ohne Portal, ohne Schließen; Empfänger legen eigene Klassen an –
+     Namen der eigenen Kinder werden nie mitgeschickt. */
+  const TEILEN = '<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/>';
+  const nurTafel = () => new URLSearchParams(location.search).has("tafel");
+  async function teilen() {
+    const url = location.origin + location.pathname + "?tafel#/klasse/" + (aktivW || "timer");
+    if (matchMedia("(pointer: coarse)").matches && navigator.share) { try { await navigator.share({ title: "Tafeltool", url }); return; } catch (e) { if (e?.name === "AbortError") return; } }
+    try { await navigator.clipboard.writeText(url); hinweis("Link kopiert", TEILEN); } catch { prompt("Link zum Tafeltool:", url); }
+  }
+
   /* ---------- Klasse wechseln ----------
      Knopf mit dem Klassennamen in der oberen Leiste (oder Taste „k“): Liste aller Klassen, neue Klasse, Klassenliste.
      Nach dem Wechsel gilt alles für die gewählte Klasse – Kinder, Einstellungen, Tagesplan; kurz erscheint der Name groß. */
@@ -136,10 +149,10 @@
     if (neu) hinweis(klasse().name);
   }
   let hinweisT = 0;
-  function hinweis(text) {
+  function hinweis(text, symbol = KIDS) {
     let h = $("#kwKlHinweis");
     if (!h) { h = document.createElement("div"); h.id = "kwKlHinweis"; h.className = "kw-kl-hinweis"; document.body.append(h); }
-    h.innerHTML = `${ic(KIDS)}<b>${esc(text)}</b>`;
+    h.innerHTML = `${ic(symbol)}<b>${esc(text)}</b>`;
     h.classList.remove("an"); void h.offsetWidth; h.classList.add("an");
     clearTimeout(hinweisT); hinweisT = setTimeout(() => h.classList.remove("an"), 1400);
   }
@@ -286,6 +299,6 @@
 
   window.KL = { D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, einst,
     werkzeug, zeige, W, REIHE, T, timerTakt, timerChip, zeit, gong, pop, ohneKlasse, FARBEN, FARB_RAND,
-    get aktiv() { return aktivW; }, neu: () => zeige(aktivW, ctx), verlassen, ICON_EINST, AUGE, AUGE_ZU };
+    get aktiv() { return aktivW; }, nurTafel, neu: () => zeige(aktivW, ctx), verlassen, ICON_EINST, AUGE, AUGE_ZU };
   timerTakt();
 })();

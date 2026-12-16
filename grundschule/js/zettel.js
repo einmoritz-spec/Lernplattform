@@ -469,6 +469,7 @@
       return;
     }
     if (setzenModus && e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); setzenAus(); return; }
+    if (document.body.classList.contains("nur-tafel")) return; // geteiltes Tafeltool: keine Zettel
     if ((e.key !== "n" && e.key !== "N") || e.ctrlKey || e.metaKey || e.altKey || tippt(e.target) || e.repeat) return;
     e.preventDefault(); e.stopImmediatePropagation();
     if (e.shiftKey) { ausblenden(!document.body.classList.contains("zt-aus")); return; }

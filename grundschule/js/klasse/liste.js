@@ -73,13 +73,13 @@
       </div>
       <div class="kw-li-raster">
         <section class="kw-li-kinder">
-          <table><thead><tr><th class="name">${k.kinder.length} Kinder <button class="kw-mini" id="kwLiSort" data-tip="Nach Namen sortieren">A–Z</button></th>
+          <table class="${auge ? "" : "gitter"}"><thead><tr><th class="name">${k.kinder.length} Kinder${w.size ? ` · ${w.size} heute nicht da` : ""} <button class="kw-mini" id="kwLiSort" data-tip="Nach Namen sortieren">A–Z</button></th>
             ${auge ? sp.map(s => `<th class="niv"><button class="kw-li-spalte" data-sp="${s.id}" data-tip="Umbenennen oder entfernen">${esc(s.name)}</button></th>`).join("") + `<th class="niv-plus"><button class="kw-mini" id="kwLiSpNeu" data-tip="Niveau-Spalte hinzufügen, z. B. Mathe">${ic("M12 5v14M5 12h14")}</button></th>` : ""}
             <th class="da">Heute da</th><th></th></tr></thead>
           <tbody>${k.kinder.map(c => `<tr data-id="${c.id}" class="${w.has(c.id) ? "fehlt" : ""}">
             <td class="name"><span contenteditable="plaintext-only" spellcheck="false" data-name>${esc(c.name)}</span></td>
             ${auge ? sp.map(s => `<td class="niv"><div class="kw-punkte" data-sp="${s.id}">${[1, 2, 3, 4, 5].map(v => `<button data-v="${v}" class="${v <= niveau(c, s.id) ? "an" : ""} ${v === niveau(c, s.id) ? "wert" : ""}" aria-label="Niveau ${v}"></button>`).join("")}${c.n?.[s.id] == null ? `<i class="kw-std" data-tip="noch nicht eingestellt">?</i>` : ""}</div></td>`).join("") + "<td></td>" : ""}
-            <td class="da"><label class="kw-schalter"><input type="checkbox" ${w.has(c.id) ? "" : "checked"} data-da><span></span></label></td>
+            <td class="da"><label class="kw-schalter" data-tip="Heute da"><input type="checkbox" ${w.has(c.id) ? "" : "checked"} data-da><span></span></label></td>
             <td><button class="kw-mini" data-weg data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button></td></tr>`).join("")}</tbody></table>
           <div class="kw-li-hinzu">
             <input id="kwLiName" placeholder="Vorname hinzufügen …" autocomplete="off">
@@ -123,7 +123,7 @@
       if (p) { c.n = { ...(c.n || {}), [p.parentElement.dataset.sp]: +p.dataset.v }; speichern(); zeichne(); return; }
       if (e.target.closest("[data-weg]")) { k.kinder = k.kinder.filter(x => x !== c); aufraeumen(k, c.id); speichern(); zeichne(); }
     };
-    tb.onchange = e => { if (e.target.matches("[data-da]")) { const id = e.target.closest("tr").dataset.id; wegSetzen(id, !e.target.checked, k); e.target.closest("tr").classList.toggle("fehlt", !e.target.checked); } };
+    tb.onchange = e => { if (e.target.matches("[data-da]")) { const id = e.target.closest("tr").dataset.id; wegSetzen(id, !e.target.checked, k); zeichne(); } };
     $$("[data-name]", tb).forEach(s => {
       s.onblur = () => { const c = k.kinder.find(x => x.id === s.closest("tr").dataset.id); const v = s.innerText.trim(); if (v) { c.name = v; speichern(); } else s.textContent = c.name; };
       s.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); s.blur(); } if (e.key === "Escape") { e.stopPropagation(); s.blur(); } };
