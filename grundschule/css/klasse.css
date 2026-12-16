@@ -909,7 +909,16 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
 @media (max-width:700px) and (max-aspect-ratio:1/1){.kw-ra-teiler{display:none}}
 
 /* ---------- Arbeitsblatt an der Tafel ---------- */
-.kw-blatt .kw-buehne{min-height:0}
+.kw-werk.kw-blatt{align-self:stretch;width:100%;flex:1}
+.kw-blatt .kw-buehne{min-height:0;position:relative;overflow:hidden;align-self:stretch;width:100%}
+.kw-blatt.seite .kw-bl-flaeche{cursor:zoom-in}
+.kw-blatt.seite.gezoomt .kw-bl-flaeche{cursor:pointer}
+.kw-bl-flaeche{transform-origin:0 0;will-change:transform}
+.kw-bl-flaeche.weich{transition:transform .38s cubic-bezier(.3,.7,.2,1)}
+.kw-blatt.gezoomt .kw-bl-flaeche{box-shadow:none}
+.kw-bl-spot{position:absolute;pointer-events:none;z-index:4;border-radius:3px;box-shadow:0 0 0 9999px rgba(255,255,255,0);transition:box-shadow .38s}
+.kw-bl-spot.an{box-shadow:0 0 0 9999px rgba(255,255,255,.72)}
+html.gs-dunkel .kw-bl-spot.an{box-shadow:0 0 0 9999px rgba(255,255,255,.72)}
 .kw-bl-flaeche{position:relative;flex:none;background:#fff;border-radius:clamp(8px,1.4cqmin,18px);box-shadow:0 10px 34px rgba(30,38,51,.1),0 0 0 1px var(--linie);cursor:pointer;touch-action:manipulation}
 .kw-bl-flaeche.ohne{cursor:default}
 .kw-bl-flaeche>svg,.kw-bl-loe>svg{position:absolute;inset:0;width:100%;height:100%;display:block}

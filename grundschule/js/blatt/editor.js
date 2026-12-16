@@ -922,6 +922,7 @@ function bandAktion(a, el) {
       <button data-ex="pdf">${IC.pdf}<span>PDF<small>zum Drucken und Verschicken</small></span></button>
       <button data-ex="word">${IC.word}<span>Word<small>zum Weiterbearbeiten</small></span></button>
       <button data-ex="druck">${IC.druck}<span>Drucken<small>Strg+P</small></span></button><hr>
+      ${document.body.classList.contains("nur-ab") ? "" : `<button data-ex="tafel">${svgP("M3 4h18v12H3zM8 20l4-4 4 4")}<span>An die Tafel<small>${selBaustein() && !B[selBaustein().typ]?.umbruch ? "die gewählte Aufgabe" : "das ganze Blatt"} im Tafeltool</small></span></button>`}
       <button data-ex="teilen">${IC.teilen}<span>Link teilen</span></button>
       <button data-ex="sichern">${IC.sichern}<span>Als Datei sichern</span></button>
       <button data-ex="vorlage">${IC.vorlage}<span>Als Vorlage speichern</span></button>`,
@@ -929,6 +930,7 @@ function bandAktion(a, el) {
       const ar = e.target.closest("[data-art]"); if (ar) { expArt = ar.dataset.art; lsSet("abExpArt", expArt); bandPop?.neu(); return; }
       const x = e.target.closest("[data-ex]")?.dataset.ex; if (!x) return; bandPop?.zu();
       if (x === "pdf" || x === "word") exportieren(x, expArt); else if (x === "druck") drucken(expArt);
+      else if (x === "tafel") zurTafel();
       else if (x === "teilen") teilen(); else if (x === "sichern") sichern(); else if (x === "vorlage") blattAlsVorlage();
     }, "ab-exppop");
   if (a.startsWith("fassung:")) return fassungWechseln(a.slice(8));
@@ -4367,6 +4369,22 @@ function seitenFuer(art) {
   if (art !== "loes") L1.seiten.forEach(p => { out.push(seiteSvg(L1, p, doc, { id: "a" })); dims.push([p.W, p.H]); });
   if (L2) L2.seiten.forEach(p => { dims.push([p.W, p.H]); out.push(seiteSvg(L2, p, doc, { id: "l" }).replace("</svg>", `${AB.txt(p.W - L2.m, L2.m - 4, "Lösung", { fam: AB.FAM[doc.s.schrift] || "GS", size: 9, b: true, farbe: AB.FARBE.loes, anchor: "rechts" })}</svg>`)); });
   return { svgs: out, dims, W: L1.W, H: L1.H };
+}
+/* „An die Tafel“: Blatt (oder gewählte Aufgabe) im Tafeltool zeigen – Werkzeug Arbeitsblatt der aktiven Klasse (js/klasse/blatt.js liest einst „blatt“) */
+function zurTafel() {
+  ABSpeicher.speichere(doc);
+  const b = selBaustein(), bId = b && !B[b.typ]?.umbruch && !b.frei ? b.id : "";
+  let seite = 0;
+  if (!bId) { const m = $$(".ab-seite").map(x => [x, x.getBoundingClientRect()]).find(([, r]) => r.bottom > innerHeight * .35); seite = m ? +m[0].dataset.seite || 0 : 0; }
+  const neu = { doc: doc.id, b: bId, seite, zoom: "" };
+  if (window.KL?.einst) { Object.assign(KL.einst("blatt", {}), neu); KL.speichern(); } // Tafeltool schon geladen: dessen Stand
+  else try {
+    const D = JSON.parse(localStorage.getItem("gsp.klassenwerkzeuge") || "{}");
+    const k = (D.klassen || []).find(x => x.id === D.aktiv), ort = k ? (k.einst ||= {}) : (D.einst ||= {});
+    ort.blatt = { ...(ort.blatt || {}), ...neu };
+    localStorage.setItem("gsp.klassenwerkzeuge", JSON.stringify(D));
+  } catch (e) { console.error(e); }
+  location.hash = "#/klasse/blatt";
 }
 function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z. B. mehrere Wochen aus dem Planer)
   /* „Als PDF speichern“ im Druckdialog schlägt den Seitentitel als Dateinamen vor */
