@@ -5,27 +5,33 @@
   const SKALEN = [5, 10, 15, 20, 30, 45, 60, 90, 120];
   const VOR = [1, 2, 3, 5, 10, 15, 20, 30, 45, 60];
   const FARBEN = { blau: ["Blau", "#3d7be0"], rot: ["Rot", "#e2574a"], gruen: ["Grün", "#2f9e66"], lila: ["Lila", "#8a5fd6"], orange: ["Orange", "#e98a1f"] };
-  let el, hoerer, taste, ziehSkala = 0;
-  const E = () => einst("timer", { ton: true, dauer: 5, farbe: "blau", ziffern: true, warnen: true });
+  let el, hoerer, taste, ziehSkala = 0, ziehAbbruch = null;
+  const E = () => einst("timer", { ton: true, dauer: 5, farbe: "blau", ziffern: true, warnen: true, form: "rund", danach: "", rand: false });
+  /* Farbe: einer der Töne oder eine eigene (#rrggbb) */
+  const farbeHex = () => FARBEN[E().farbe]?.[1] || (/^#[0-9a-f]{6}$/i.test(E().farbe) ? E().farbe : FARBEN.blau[1]);
+  const form = () => ["eckig", "balken"].includes(E().form) ? E().form : "rund";
+  const danachBild = () => window.KL_BILDER?.[E().danach] || null;
 
   const skala = () => ziehSkala || SKALEN.find(s => s * 60e3 >= T.dauer) || 120;
   /* Maße im 240er-Raster: Rand 116, Zahlenring 101, Striche 86–92, Spur/Fläche 80 */
   const C = 120, R_FL = 80, R_ST = 86;
   const pt = (r, a) => { a = (a - 90) * Math.PI / 180; return [C + r * Math.cos(a), C + r * Math.sin(a)]; };
+  /* Eckige Form: Squircle (abgerundetes Quadrat); EK gilt beim Zeichnen der Scheibe, S verkleinert, damit Zahlen in den Ecken Platz haben */
+  let EK = false;
+  const S_EK = .86, N_EK = 4.2;
+  const kq = t => { const c = Math.abs(Math.cos(t)), s = Math.abs(Math.sin(t)); return 1 / Math.pow(Math.pow(c, N_EK) + Math.pow(s, N_EK), 1 / N_EK); };
+  const ptK = (r, g) => { if (!EK) return pt(r, g); const t = (g - 90) * Math.PI / 180, k = kq(t) * S_EK; return [C + r * k * Math.cos(t), C + r * k * Math.sin(t)]; };
+  const squircle = r => { let d = ""; for (let g = 0; g < 360; g += 2) { const [x, y] = ptK(r, g); d += (g ? "L" : "M") + f1(x) + " " + f1(y); } return d + "Z"; };
   const f1 = n => n.toFixed(2);
   /* Kreisausschnitt von a0 bis a1 (Anteile, 0 = oben, im Uhrzeigersinn) */
   function teil(a0, a1, kl, r = R_FL) {
     if (a1 - a0 <= 0.0005) return "";
-    if (a0 <= 0 && a1 >= .9995) return `<circle cx="${C}" cy="${C}" r="${r}" class="${kl}"/>`;
+    if (a0 <= 0 && a1 >= .9995) return EK ? `<path d="${squircle(r)}" class="${kl}"/>` : `<circle cx="${C}" cy="${C}" r="${r}" class="${kl}"/>`;
+    const clip = EK ? ' clip-path="url(#kwTClip)"' : ""; if (EK) r = 200;
     const [x0, y0] = pt(r, a0 * 360), [x1, y1] = pt(r, Math.min(.9999, a1) * 360);
-    return `<path class="${kl}" d="M${C} ${C}L${f1(x0)} ${f1(y0)}A${r} ${r} 0 ${a1 - a0 > .5 ? 1 : 0} 1 ${f1(x1)} ${f1(y1)}Z"/>`;
+    return `<path class="${kl}"${clip} d="M${C} ${C}L${f1(x0)} ${f1(y0)}A${r} ${r} 0 ${a1 - a0 > .5 ? 1 : 0} 1 ${f1(x1)} ${f1(y1)}Z"/>`;
   }
-  function sektor(anteil, r = R_FL) {
-    if (anteil <= 0.0005) return "";
-    if (anteil >= .9995) return `<circle cx="${C}" cy="${C}" r="${r}" class="kw-t-rest"/>`;
-    const [x, y] = pt(r, anteil * 360);
-    return `<path class="kw-t-rest" d="M${C} ${C}L${C} ${C - r}A${r} ${r} 0 ${anteil > .5 ? 1 : 0} 1 ${f1(x)} ${f1(y)}Z"/>`;
-  }
+  const sektor = (anteil, r = R_FL) => teil(0, anteil, "kw-t-rest", r);
   /* Skala: Zahlen alle L Minuten (höchstens 15), Striche je Minute und feiner (höchstens 120) */
   function skalaSvg(minuten, sekundenSkala) {
     const n = sekundenSkala ? 60 : minuten;
@@ -36,10 +42,10 @@
     for (let s = 0; s < gesamt; s += fein) {
       const a = s / gesamt * 360, einheit = sekundenSkala ? s : s / 60;
       const art = einheit % L === 0 ? "gross" : (!sekundenSkala && s % 60 === 0) ? "mittel" : "klein";
-      const [x1, y1] = pt(R_ST, a), [x2, y2] = pt(R_ST + (art === "gross" ? 8 : art === "mittel" ? 6 : 3.5), a);
+      const [x1, y1] = ptK(R_ST, a), [x2, y2] = ptK(R_ST + (art === "gross" ? 8 : art === "mittel" ? 6 : 3.5), a);
       striche += `<line x1="${f1(x1)}" y1="${f1(y1)}" x2="${f1(x2)}" y2="${f1(y2)}" class="${art}"/>`;
     }
-    for (let v = 0; v < n; v += L) { const [x, y] = pt(104.5, v / n * 360); zahlen += `<text x="${f1(x)}" y="${f1(y)}" dy=".35em">${v}</text>`; }
+    for (let v = 0; v < n; v += L) { const [x, y] = ptK(104.5, v / n * 360); zahlen += `<text x="${f1(x)}" y="${f1(y)}" dy=".35em">${v}</text>`; }
     return `<g class="kw-t-striche">${striche}</g><g class="kw-t-zahlen">${zahlen}</g>`;
   }
   /* Warnzonen am Ende: gelb (letzte 25 %, 30 s bis 5 min), rot (letzte 10 %, 15 s bis 2 min) */
@@ -51,12 +57,60 @@
   function restMs() { return T.laeuft || T.fertig || T.rest !== T.dauer ? T.rest : T.dauer; }
   /* Zeiger an der Kante der Fläche: schlank, mit Gegengewicht; zum Einstellen ein kleiner Griff am Rand */
   function zeiger(grad, griff) {
-    const [x, y] = pt(R_FL - 1, grad), [gx, gy] = pt(-12, grad);
+    const [x, y] = ptK(R_FL - 1, grad), [gx, gy] = pt(-12, grad), [hx, hy] = ptK(R_FL, grad);
     return `<line x1="${f1(gx)}" y1="${f1(gy)}" x2="${f1(x)}" y2="${f1(y)}" class="kw-t-zeiger"/>`
-      + (griff ? `<circle cx="${f1(pt(R_FL, grad)[0])}" cy="${f1(pt(R_FL, grad)[1])}" r="6.5" class="kw-t-griff"/>` : "");
+      + (griff ? `<circle cx="${f1(hx)}" cy="${f1(hy)}" r="6.5" class="kw-t-griff"/>` : "");
+  }
+  /* Bild „Danach“ in einem Kreis (Mitte des Zifferblatts bzw. neben dem Balken) */
+  function bildKreis(cx, cy, r) {
+    const b = danachBild(); if (!b) return "";
+    const g = r * .9;
+    return `<g class="kw-t-danach"><circle cx="${f1(cx)}" cy="${f1(cy)}" r="${f1(r)}" class="kw-t-danach-kreis"/>${b[2].replace("<svg ", `<svg x="${f1(cx - g)}" y="${f1(cy - g)}" width="${f1(2 * g)}" height="${f1(2 * g)}" `)}</g>`;
+  }
+  const DEFS = `<radialGradient id="kwTVerlauf" cx="50%" cy="50%" r="50%"><stop offset="0" class="kw-t-v1"/><stop offset="1" class="kw-t-v2"/></radialGradient>
+        <radialGradient id="kwTSpur" cx="50%" cy="50%" r="50%"><stop offset=".86" class="kw-t-s1"/><stop offset="1" class="kw-t-s2"/></radialGradient>
+        <linearGradient id="kwTRand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="kw-t-r1"/><stop offset="1" class="kw-t-r2"/></linearGradient>
+        <radialGradient id="kwTGelb" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f9d982"/><stop offset="1" stop-color="#f2b52b"/></radialGradient>
+        <radialGradient id="kwTRot" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f7a092"/><stop offset="1" stop-color="#ec5a48"/></radialGradient>
+        <radialGradient id="kwTKappe" cx="40%" cy="35%" r="70%"><stop offset="0" class="kw-t-k1"/><stop offset="1" class="kw-t-k2"/></radialGradient>
+        <linearGradient id="kwTBalken" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="kw-t-v1"/><stop offset="1" class="kw-t-v2"/></linearGradient>
+        <linearGradient id="kwTBalkenGelb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f9d982"/><stop offset="1" stop-color="#f2b52b"/></linearGradient>
+        <linearGradient id="kwTBalkenRot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7a092"/><stop offset="1" stop-color="#ec5a48"/></linearGradient>`;
+  /* Balken: Restzeit liegt links und schrumpft nach links; Skala 0 … Maximum von links nach rechts */
+  const BW = 900, BH = 120;
+  function balken() {
+    const ab = T.modus === "ab", max = ab ? skala() : 1;
+    const g = max * 60e3, zn = zone(), mitBild = !!danachBild();
+    let anteil = ab ? Math.min(1, restMs() / g) : ((T.gelaufen / 1000) % 60) / 60;
+    let fl = "";
+    const stueck = (a0, a1, fill) => a1 - a0 > 0.0005 ? `<rect clip-path="url(#kwTBClip)" x="${f1(a0 * BW)}" y="0" width="${f1((a1 - a0) * BW)}" height="${BH}" fill="url(#${fill})"/>` : "";
+    if (zn) { const z = zonen(); fl = stueck(0, Math.min(anteil, z.rot / g), "kwTBalkenRot") + stueck(z.rot / g, anteil, "kwTBalkenGelb"); }
+    else fl = stueck(0, anteil, "kwTBalken");
+    const x = anteil * BW, griff = ab && !T.laeuft && !T.fertig;
+    const zeigerB = T.fertig ? "" : `<line x1="${f1(x)}" y1="-6" x2="${f1(x)}" y2="${BH + 6}" class="kw-t-zeiger" style="stroke-width:3"/>` + (griff ? `<circle cx="${f1(x)}" cy="${BH / 2}" r="11" class="kw-t-griff" style="stroke-width:3"/>` : "");
+    /* Skala: wie am Zifferblatt Zahlen alle L Minuten, feine Striche */
+    const n = ab ? max : 60, L = ab ? [1, 2, 5, 10, 15, 30].find(l => n % l === 0 && n / l <= 12) : 10;
+    const fein = ab ? [15, 30, 60, 120, 300].find(m => max * 60 / m <= 60) : 5, gesamt = ab ? max * 60 : 60;
+    let st = "", zl = "";
+    for (let s = 0; s <= gesamt; s += fein) {
+      const px = s / gesamt * BW, einheit = ab ? s / 60 : s, gross = einheit % L === 0;
+      st += `<line x1="${f1(px)}" y1="${BH + 12}" x2="${f1(px)}" y2="${BH + (gross ? 26 : 18)}" class="${gross ? "gross" : "klein"}"/>`;
+      if (gross) zl += `<text x="${f1(px)}" y="${BH + 50}">${einheit}</text>`;
+    }
+    const links = mitBild ? -150 : -20;
+    return `<svg viewBox="${links} -16 ${BW + 20 - links} ${BH + 76}" class="kw-t-balken ${T.fertig ? "fertig" : ""} ${zn ? "zone-" + zn : ""}" role="img" aria-label="Zeitbalken">
+      <defs>${DEFS}<clipPath id="kwTBClip"><rect x="0" y="0" width="${BW}" height="${BH}" rx="${BH / 2 - 6}"/></clipPath></defs>
+      <rect x="-10" y="-10" width="${BW + 20}" height="${BH + 20}" rx="${BH / 2 + 4}" class="kw-t-rand"/>
+      <rect x="0" y="0" width="${BW}" height="${BH}" rx="${BH / 2 - 6}" class="kw-t-spur kw-t-spur-b"/>${fl}${zeigerB}
+      <g class="kw-t-striche">${st}</g><g class="kw-t-zahlen kw-t-zahlen-b">${zl}</g>${mitBild ? bildKreis(-80, BH / 2, 58) : ""}</svg>`;
   }
   function scheibe() {
-    const ab = T.modus === "ab", max = skala();
+    if (form() === "balken") return balken();
+    EK = form() === "eckig";
+    try { return scheibeZeichnen(); } finally { EK = false; }
+  }
+  function scheibeZeichnen() {
+    const ab = T.modus === "ab", max = skala(), bild = danachBild();
     let innen = "";
     if (ab) {
       const anteil = Math.min(1, restMs() / (max * 60e3));
@@ -64,26 +118,20 @@
       const zn = zone(), g = max * 60e3;
       if (zn) { const z = zonen(); innen = teil(0, Math.min(anteil, z.rot / g), "kw-t-rest rot") + teil(z.rot / g, anteil, "kw-t-rest gelb"); }
       else innen = sektor(anteil);
-      innen += T.fertig ? "" : zeiger(anteil * 360, !T.laeuft);
+      innen += T.fertig || (bild && T.laeuft) ? "" : zeiger(anteil * 360, !T.laeuft);
     } else {
       const s = (T.gelaufen / 1000) % 60;
       innen = sektor(s / 60) + zeiger(s * 6, false);
     }
     const zn = zone();
+    const rahmen = EK ? `<path d="${squircle(117)}" class="kw-t-rand"/><path d="${squircle(113)}" class="kw-t-gesicht"/><path d="${squircle(R_FL)}" class="kw-t-spur"/>`
+      : `<circle cx="${C}" cy="${C}" r="117" class="kw-t-rand"/><circle cx="${C}" cy="${C}" r="113" class="kw-t-gesicht"/><circle cx="${C}" cy="${C}" r="${R_FL}" class="kw-t-spur"/>`;
+    const mitte = bild ? bildKreis(C, C, 38 * (EK ? S_EK : 1)) : `<circle cx="${C}" cy="${C}" r="7" class="kw-t-kappe"/><circle cx="${C}" cy="${C}" r="2.2" class="kw-t-kappe-punkt"/>`;
     return `<svg viewBox="0 0 240 240" class="${T.fertig ? "fertig" : ""} ${zn ? "zone-" + zn : ""}" role="img" aria-label="Zifferblatt">
-      <defs>
-        <radialGradient id="kwTVerlauf" cx="50%" cy="50%" r="50%"><stop offset="0" class="kw-t-v1"/><stop offset="1" class="kw-t-v2"/></radialGradient>
-        <radialGradient id="kwTSpur" cx="50%" cy="50%" r="50%"><stop offset=".86" class="kw-t-s1"/><stop offset="1" class="kw-t-s2"/></radialGradient>
-        <linearGradient id="kwTRand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="kw-t-r1"/><stop offset="1" class="kw-t-r2"/></linearGradient>
-        <radialGradient id="kwTGelb" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f9d982"/><stop offset="1" stop-color="#f2b52b"/></radialGradient>
-        <radialGradient id="kwTRot" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f7a092"/><stop offset="1" stop-color="#ec5a48"/></radialGradient>
-        <radialGradient id="kwTKappe" cx="40%" cy="35%" r="70%"><stop offset="0" class="kw-t-k1"/><stop offset="1" class="kw-t-k2"/></radialGradient>
-      </defs>
-      <circle cx="${C}" cy="${C}" r="117" class="kw-t-rand"/>
-      <circle cx="${C}" cy="${C}" r="113" class="kw-t-gesicht"/>
-      <circle cx="${C}" cy="${C}" r="${R_FL}" class="kw-t-spur"/>${innen}
+      <defs>${DEFS}${EK ? `<clipPath id="kwTClip"><path d="${squircle(R_FL)}"/></clipPath>` : ""}</defs>
+      ${rahmen}${innen}
       ${skalaSvg(max, !ab)}
-      <circle cx="${C}" cy="${C}" r="7" class="kw-t-kappe"/><circle cx="${C}" cy="${C}" r="2.2" class="kw-t-kappe-punkt"/></svg>`;
+      ${mitte}</svg>`;
   }
   const ziffern = () => T.fertig ? "0:00" : zeit(T.modus === "ab" ? restMs() : T.gelaufen);
   function info() {
@@ -107,7 +155,8 @@
     $$(".kw-t-modus button", el).forEach(b => b.classList.toggle("an", b.dataset.modus === T.modus));
     const w = el.querySelector(".kw-timer");
     w.classList.toggle("stoppuhr", T.modus === "auf"); w.classList.toggle("laeuft", T.laeuft);
-    w.style.setProperty("--tf", (FARBEN[E().farbe] || FARBEN.blau)[1]);
+    w.style.setProperty("--tf", farbeHex());
+    w.classList.toggle("form-balken", form() === "balken"); w.classList.toggle("form-eckig", form() === "eckig");
     w.classList.toggle("ohne-ziffern", !E().ziffern);
     const zn = zone(); w.classList.toggle("zone-gelb", zn === "gelb"); w.classList.toggle("zone-rot", zn === "rot");
   }
@@ -160,13 +209,20 @@
   function ziehen(e) {
     if (T.modus !== "ab" || T.laeuft) return;
     e.preventDefault();
+    if (e.button > 0) return; // Rechtsklick öffnet das Menü
+    const vorher = { dauer: T.dauer, rest: T.rest, fertig: T.fertig };
     if (T.fertig) { T.fertig = false; }
-    const r = $(".kw-t-uhr svg", el).getBoundingClientRect(), max = skala(); ziehSkala = max;
+    const svg = $(".kw-t-uhr svg", el), r = svg.getBoundingClientRect(), max = skala(); ziehSkala = max;
+    const vb = svg.viewBox.baseVal, istBalken = form() === "balken";
     const schritt = max <= 15 ? 15e3 : max <= 60 ? 60e3 : 5 * 60e3;
     let letzterWinkel = null;
     const setze = ev => {
-      const x = ev.clientX - (r.left + r.width / 2), y = ev.clientY - (r.top + r.height / 2);
-      let a = Math.atan2(x, -y) * 180 / Math.PI; if (a < 0) a += 360;
+      let a;
+      if (istBalken) { const k = r.width / vb.width, links = r.left + (0 - vb.x) * k; a = Math.max(0.1, Math.min(359.9, (ev.clientX - links) / (BW * k) * 360)); }
+      else {
+        const x = ev.clientX - (r.left + r.width / 2), y = ev.clientY - (r.top + r.height / 2);
+        a = Math.atan2(x, -y) * 180 / Math.PI; if (a < 0) a += 360;
+      }
       if (letzterWinkel != null && letzterWinkel > 300 && a < 60) a = 359.9; // über die 0 hinaus = voll
       if (letzterWinkel != null && letzterWinkel < 60 && a > 300 && T.dauer <= schritt) a = 0.1;
       letzterWinkel = a;
@@ -174,7 +230,10 @@
       T.dauer = ms; T.rest = ms; zeichne();
     };
     setze(e);
-    const los = () => { removeEventListener("pointermove", setze); removeEventListener("pointerup", los); removeEventListener("pointercancel", los); ziehSkala = 0; setzeDauer(T.dauer); };
+    const ende = () => { removeEventListener("pointermove", setze); removeEventListener("pointerup", los); removeEventListener("pointercancel", los); ziehSkala = 0; ziehAbbruch = null; };
+    const los = () => { ende(); setzeDauer(T.dauer); };
+    /* langes Drücken (Menü) nimmt das Einstellen zurück */
+    ziehAbbruch = () => { ende(); Object.assign(T, vorher); zeichne(); };
     addEventListener("pointermove", setze); addEventListener("pointerup", los); addEventListener("pointercancel", los);
   }
   function einstellungen(knopf) {
@@ -182,11 +241,91 @@
       <label class="kw-pop-schalter"><input type="checkbox" data-k="ton" ${E().ton ? "checked" : ""}><span></span>Gong am Ende</label>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="ziffern" ${E().ziffern ? "checked" : ""}><span></span>Ziffern zeigen</label>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="warnen" ${E().warnen ? "checked" : ""}><span></span>Gegen Ende gelb, zum Schluss rot</label>
-      <div class="kw-pop-zeile"><span>Farbe</span><div class="kw-farbwahl">${Object.entries(FARBEN).map(([k, [n, f]]) => `<button data-f="${k}" class="${E().farbe === k ? "an" : ""}" style="--f:${f}" aria-label="${n}" data-tip="${n}"></button>`).join("")}</div></div>`, p => {
-      p.onchange = ev => { const k = ev.target.dataset.k; if (k) { E()[k] = ev.target.checked; speichern(); zeichne(); } };
-      p.onclick = ev => { const b = ev.target.closest("[data-f]"); if (!b) return; E().farbe = b.dataset.f; speichern(); $$("[data-f]", p).forEach(x => x.classList.toggle("an", x === b)); zeichne(); };
-    });
+      ${aussehenHtml()}`, p => { p.classList.add("kw-tm-pop"); aussehenBinden(p); });
   }
+
+  /* ---------- Aussehen: Form, Farbe, Danach, Rand (Rechtsklick-Menü und Zahnrad) ---------- */
+  const FORMEN = [["rund", "Rund", '<circle cx="12" cy="12" r="8.5"/>'], ["eckig", "Eckig", '<rect x="3.5" y="3.5" width="17" height="17" rx="5.5"/>'], ["balken", "Balken", '<rect x="2.5" y="8" width="19" height="8" rx="4"/>']];
+  const DANACH = ["aufraeumen", "kreis", "partner", "gruppe", "einzel", "plenum", "stille", "zuhoeren", "schauen", "melden"];
+  function aussehenHtml() {
+    const e = E(), eigen = !FARBEN[e.farbe] && /^#/.test(e.farbe), B = window.KL_BILDER || {};
+    return `<div class="kw-pop-zeile"><span>Form</span><div class="kw-seg kw-tm-form">${FORMEN.map(([k, n, i]) => `<button data-form="${k}" class="${form() === k ? "an" : ""}">${ic(i)}${n}</button>`).join("")}</div></div>
+      <div class="kw-pop-zeile"><span>Farbe</span><div class="kw-farbwahl">${Object.entries(FARBEN).map(([k, [n, f]]) => `<button data-f="${k}" class="${e.farbe === k ? "an" : ""}" style="--f:${f}" aria-label="${n}" data-tip="${n}"></button>`).join("")}<label class="kw-tm-eigen ${eigen ? "an" : ""}" style="${eigen ? `--f:${e.farbe}` : ""}" data-tip="Eigene Farbe"><input type="color" value="${eigen ? e.farbe : farbeHex()}" aria-label="Eigene Farbe"></label></div></div>
+      <div class="kw-pop-zeile"><span>Danach</span><div class="kw-tm-danach"><button data-d="" class="kein ${!danachBild() ? "an" : ""}" data-tip="Kein Bild">${ic("M6 6l12 12")}</button>${DANACH.filter(k => B[k]).map(k => `<button data-d="${k}" class="${e.danach === k ? "an" : ""}" data-tip="${B[k][0].replace(/\u00ad/g, "")}">${B[k][2]}</button>`).join("")}</div></div>
+      <label class="kw-pop-schalter"><input type="checkbox" data-k="rand" ${e.rand ? "checked" : ""}><span></span>Am Rand der Tafel ablaufen</label>`;
+  }
+  function aussehenBinden(p) {
+    const neu = () => { speichern(); zeichne(); KL.timerChip(); };
+    p.onchange = ev => {
+      if (ev.target.type === "color") return;
+      const k = ev.target.dataset.k; if (k) { E()[k] = ev.target.checked; neu(); }
+    };
+    p.oninput = ev => {
+      if (ev.target.type !== "color") return;
+      E().farbe = ev.target.value; const l = ev.target.closest("label"); l.classList.add("an"); l.style.setProperty("--f", ev.target.value);
+      $$("[data-f]", p).forEach(x => x.classList.remove("an")); neu();
+    };
+    p.onclick = ev => {
+      const fo = ev.target.closest("[data-form]"), fa = ev.target.closest("[data-f]"), d = ev.target.closest("[data-d]");
+      if (fo) { E().form = fo.dataset.form; $$("[data-form]", p).forEach(x => x.classList.toggle("an", x === fo)); }
+      else if (fa) { E().farbe = fa.dataset.f; $$("[data-f]", p).forEach(x => x.classList.toggle("an", x === fa)); $(".kw-tm-eigen", p)?.classList.remove("an"); }
+      else if (d) { E().danach = d.dataset.d; $$("[data-d]", p).forEach(x => x.classList.toggle("an", x === d)); }
+      else return;
+      neu();
+    };
+  }
+  /* Menü an der Mausposition (bzw. am Finger) */
+  function menue(x, y) {
+    $(".kw-pop")?.remove();
+    const anker = { id: "kwTMenue", getBoundingClientRect: () => ({ left: x, right: x, top: y, bottom: y, width: 0, height: 0 }), contains: () => false };
+    KL.pop(anker, aussehenHtml(), p => { p.classList.add("kw-tm-pop"); aussehenBinden(p); });
+  }
+  const ZIEL = ".kw-t-uhr, #kwMini";
+  document.addEventListener("contextmenu", ev => {
+    if (!ev.target.closest?.(ZIEL) || !KL.aktiv) return;
+    ev.preventDefault(); menue(ev.clientX, ev.clientY);
+  });
+  /* Touch: langes Drücken (550 ms, Finger bleibt ruhig) */
+  document.addEventListener("pointerdown", ev => {
+    if (ev.pointerType !== "touch" || !ev.target.closest?.(ZIEL) || !KL.aktiv) return;
+    const x0 = ev.clientX, y0 = ev.clientY;
+    const weg = () => { clearTimeout(t); removeEventListener("pointermove", zug); removeEventListener("pointerup", weg); removeEventListener("pointercancel", weg); };
+    const zug = e => { if (Math.hypot(e.clientX - x0, e.clientY - y0) > 10) weg(); };
+    const t = setTimeout(() => {
+      weg(); ziehAbbruch?.();
+      const kl = e => { e.stopPropagation(); e.preventDefault(); }; // das Loslassen soll die kleine Uhr nicht noch öffnen
+      document.addEventListener("click", kl, { capture: true, once: true }); setTimeout(() => document.removeEventListener("click", kl, true), 600);
+      menue(x0, y0);
+    }, 550);
+    addEventListener("pointermove", zug); addEventListener("pointerup", weg); addEventListener("pointercancel", weg);
+  }, true);
+
+  /* ---------- Rand-Timer und kleine Uhr (läuft bei jedem Takt über KL.timerExtra) ---------- */
+  let randMass = "";
+  function randPfad(w, h) {
+    const o = 5, r = 22, m = w / 2;
+    return `M${m} ${o}H${w - o - r}A${r} ${r} 0 0 1 ${w - o} ${o + r}V${h - o - r}A${r} ${r} 0 0 1 ${w - o - r} ${h - o}H${o + r}A${r} ${r} 0 0 1 ${o} ${h - o - r}V${o + r}A${r} ${r} 0 0 1 ${o + r} ${o}H${m}`;
+  }
+  KL.timerExtra = () => {
+    const m = $("#kwMini");
+    if (m) { m.dataset.form = form(); m.style.setProperty("--tf", farbeHex()); }
+    let r = $("#kwRand");
+    const angefangen = T.laeuft || T.fertig || T.rest < T.dauer;
+    const zeigen = KL.aktiv && E().rand && T.modus === "ab" && angefangen;
+    if (!zeigen) { if (r) r.hidden = true; return; }
+    if (!r) {
+      r = document.createElementNS("http://www.w3.org/2000/svg", "svg"); r.id = "kwRand"; r.setAttribute("class", "kw-rand"); r.setAttribute("aria-hidden", "true");
+      r.innerHTML = `<path class="spur" pathLength="1"/><path class="rest" pathLength="1"/>`; document.body.append(r);
+      addEventListener("resize", () => { randMass = ""; KL.timerExtra(); });
+    }
+    r.hidden = false;
+    const w = innerWidth, h = innerHeight;
+    if (randMass !== w + "x" + h) { randMass = w + "x" + h; r.setAttribute("viewBox", `0 0 ${w} ${h}`); const d = randPfad(w, h); r.querySelectorAll("path").forEach(p => p.setAttribute("d", d)); }
+    const a = T.fertig ? 0 : Math.max(0, Math.min(1, restMs() / T.dauer));
+    r.querySelector(".rest").setAttribute("stroke-dasharray", `${a.toFixed(4)} 2`);
+    r.style.setProperty("--tf", farbeHex());
+    const zn = zone(); r.classList.toggle("gelb", zn === "gelb"); r.classList.toggle("rot", zn === "rot"); r.classList.toggle("fertig", T.fertig);
+  };
 
   /* Timer neben einem anderen Werkzeug: Popover an der kleinen Uhr oben links.
      Ein Tipp auf eine Dauer startet sofort; Pause, ±1 Min., zurück, zum großen Timer, ausblenden. */

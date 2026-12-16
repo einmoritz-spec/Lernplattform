@@ -418,6 +418,8 @@
   /* Esc schließt (offenes Popover zuerst), „v“ schaltet das Vollbild des Browsers */
   document.addEventListener("keydown", e => {
     if (!aktivW || !/^#\/klasse/.test(location.hash)) return;
+    /* Schalter/Farbwähler in einem Popover: Esc schließt nur das Popover */
+    if (e.key === "Escape" && e.target.closest?.(".kw-pop") && e.target.matches?.("input[type=checkbox], input[type=color]")) { e.preventDefault(); e.stopImmediatePropagation(); e.target.closest(".kw-pop").remove(); return; }
     if (e.target.matches?.("input, textarea, select") || e.target.isContentEditable || e.ctrlKey || e.altKey || e.metaKey) return;
     if ($(".kw-ov") && e.key !== "Escape") { if ($(".kw-ov.kw-an") && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); ovZu(); } e.stopImmediatePropagation(); return; }
     if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if ($(".kw-pop")) $(".kw-pop").remove(); else if ($(".kw-ov")) ovZu(); else if (KL.stift?.an) KL.stift.schalten(false); else verlassen(); }
@@ -472,6 +474,7 @@
       mini.classList.toggle("fertig", T.fertig); mini.classList.toggle("pause", !T.laeuft && !T.fertig);
       mini.innerHTML = `<i class="torte" style="--a:${anteil.toFixed(4)}" aria-hidden="true"></i><b>${T.fertig ? "0:00" : zeit(T.modus === "ab" ? T.rest : T.gelaufen)}</b>`;
     }
+    KL.timerExtra?.(); // Rand-Timer, Form/Farbe der kleinen Uhr (timer.js)
     let chip = $("#kwTimerChip");
     const zeigen = (T.laeuft || T.fertig) && aktivW !== "timer";
     if (!chip && zeigen) {

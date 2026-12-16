@@ -981,3 +981,41 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-fw-gruppe{font:800 11px Nunito,sans-serif;color:var(--hell);text-transform:uppercase;letter-spacing:.06em;padding:8px 10px 3px}.kw-fw-gruppe:first-child{padding-top:2px}
 .kw-thema .tf-folie.tf-f-bild img{flex:1 1 0;width:100%;height:0;min-height:0;object-fit:contain}
 .kw-thema .tf-folie{user-select:none}
+
+/* ---------- Timer: Formen, Danach-Bild, Rechtsklick-Menü, Rand-Timer (plan/TIMER_MENUE_PLAN.md) ---------- */
+.kw-t-danach-kreis{fill:var(--karte);filter:drop-shadow(0 2px 6px rgba(30,38,51,.18))}
+.fertig .kw-t-danach{animation:kwPuls 1.4s ease-in-out 3;transform-box:fill-box;transform-origin:center}
+.kw-t-spur-b{fill:color-mix(in srgb,var(--tf) 10%,var(--karte))}
+.kw-t-zahlen-b text{font-size:21px}
+.kw-timer.form-balken .kw-buehne{flex-direction:column;gap:clamp(14px,3cqh,40px)}
+.kw-timer.form-balken .kw-t-uhr,body.kw-voll .kw-timer.form-balken .kw-t-uhr{height:auto;width:min(1100px,88cqw);aspect-ratio:auto}
+.kw-t-uhr svg.kw-t-balken{height:auto}
+.kw-tm-pop{width:min(392px,calc(100cqw - 16px));max-width:none}
+.kw-tm-form{display:flex}
+.kw-tm-form button{flex:1;justify-content:center;padding:0 10px}
+.kw-tm-form svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2}
+.kw-tm-eigen{position:relative;width:32px;height:32px;border-radius:50%;cursor:pointer;background:conic-gradient(#e2574a,#e98a1f,#f2c94c,#2f9e66,#3d7be0,#8a5fd6,#e2574a);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.kw-tm-eigen::after{content:"+";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font:800 18px/1 Nunito,sans-serif;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.kw-tm-eigen.an{background:var(--f);box-shadow:0 0 0 3px var(--karte),0 0 0 5px var(--f)}
+.kw-tm-eigen.an::after{content:""}
+.kw-tm-eigen input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;border:0;padding:0}
+.kw-tm-danach{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.kw-tm-danach button{aspect-ratio:1;border:0;padding:2px;border-radius:12px;background:none;cursor:pointer;display:grid;place-items:center;color:var(--hell)}
+.kw-tm-danach button svg{width:100%;height:100%}
+.kw-tm-danach button.kein{background:var(--flaeche)}
+.kw-tm-danach button.kein svg{width:45%;height:45%;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.kw-tm-danach button:hover{background:var(--flaeche)}
+.kw-tm-danach button.an{box-shadow:0 0 0 2.5px var(--akzent)}
+.kw-rand{position:fixed;inset:0;width:100%;height:100%;z-index:70;pointer-events:none;fill:none;--tf:#3d7be0}
+.kw-rand[hidden]{display:none}
+.kw-rand path{stroke-width:6;stroke-linecap:round}
+.kw-rand .spur{stroke:color-mix(in srgb,var(--tf) 14%,transparent)}
+.kw-rand .rest{stroke:var(--tf);transition:stroke .6s}
+.kw-rand.gelb .rest{stroke:#f2b52b}
+.kw-rand.rot .rest{stroke:#ec5a48}
+.kw-rand.fertig .spur{stroke:#ec5a48;animation:kwBlink 1.2s ease-in-out 4}
+.kw-mini-timer .torte{background:conic-gradient(var(--tf,var(--akzent)) calc(var(--a) * 1turn),var(--flaeche) 0)}
+.kw-mini-timer[data-form=eckig] .torte{border-radius:30%}
+.kw-mini-timer[data-form=balken] .torte{width:1.7em;height:.55em;border-radius:99px;background:linear-gradient(90deg,var(--tf,var(--akzent)) calc(var(--a) * 100%),var(--flaeche) 0)}
+@container (max-width:640px){.kw-t-zahlen-b text{font-size:34px}}
+@media (max-width:640px){.kw-t-zahlen-b text{font-size:34px}}
