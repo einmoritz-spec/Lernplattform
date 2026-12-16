@@ -1,0 +1,61 @@
+# Klassenleben: Einträge anlegen (Spiele, Aktivierungen, Rituale …)
+
+Vorlage für alle weiteren Einträge im Bereich „Unterricht gestalten › Klassenleben“. Stand: 16. Dez. 2026.
+
+## Dateien
+- `inhalte/klassenleben/kategorien.json` – die 12 Kategorien mit Unterbereichen und Farbe.
+- `inhalte/klassenleben/<kategorie>.md` – Einträge einer Kategorie (z. B. `bewegung.md`, `ruhe.md`, `spiele.md`).
+- `tools/klassenleben.py` baut daraus `daten/klassenleben.json` (läuft auch am Ende von `tools/build.py`) und meldet fehlende Felder, unbekannte Unterbereiche und doppelte IDs.
+- Oberfläche: `js/klassenleben.js` + `css/klassenleben.css` (Kategorieseite, Karten, Filter, Detailkarte), `js/kl-tafel.js` + `css/kl-tafel.css` (Tafelansicht). Beides wird erst beim ersten Öffnen geladen.
+
+## Ein Eintrag
+```
+## Pinker Zeh {#pinker-zeh}
+unter: Aktivierung                 Unterbereich aus kategorien.json
+auch: ruhe/Konzentrationsspiele    optional, erscheint dort zusätzlich
+kurz: Ein Satz für die Karte.
+dauer: 3–5                         Minuten
+klassen: 1–4
+sozialform: ganze Klasse
+bewegung: ruhig | mittel | viel    → Bewegungspegel (3 Balken)
+platz: wenig | mittel | viel
+material: –                        oder Liste
+wirkung: aktivierend | konzentrierend | beruhigend   → Farbe (Orange, Violett, Blaugrün) und Filter
+quelle: f4f A7                     Karte im fit4future-Kartenset (A = Aktivierung, E = Entspannung) → „S.“-Link aufs Original
+                                   oder freier Text, z. B. Seminar-Handout „…“
+tafel: pinker-zeh                  optional: eigenes Tafel-Werkzeug (siehe unten)
+link: https://… | Linktext         optional
+
+### So geht's        nummerierte Schritte (Pflicht)
+### Für die Kinder   kurze Sätze in Kindersprache → Reiter „Regeln“ der Tafelansicht
+### Varianten
+### Tipps
+### Wozu
+### Grenzen          optional
+### ABC              nur Bewegungs-ABC: „- **A** Übung“ (26 Zeilen)
+### Geändert         was gegenüber der Vorlage geändert wurde (klein unten in der Detailkarte)
+```
+
+## Regeln für neue Einträge
+- Die Vorlage gründlich prüfen: Ist das Spiel sinnvoll, sicher und für die Grundschule geeignet? Abläufe vollständig und verständlich ausformulieren. Umschreiben und verbessern ist ausdrücklich erlaubt (Moritz, 16. Dez. 2026). Was sich gegenüber der Vorlage ändert, steht unter „Geändert“.
+- Nicht übernehmen: abwertende Bezeichnungen (z. B. „Indianer“), Gewalt-Rollen („Mörder“), Markennamen als Titel, Schweizer Ausdrücke (Glace, Rüebli …). Alles auf Deutsch, auch Titel (z. B. „Jukebox“ → „Musik-Stopp“).
+- Wirkungsversprechen nur, wenn sie belegt sind (z. B. nicht „Hirndurchblutung“).
+- Ausscheide-Spiele immer auch mit einer Variante ohne Ausscheiden.
+- Bei Berührung (Rücken, Führen) einen Hinweis zur Zustimmung, bei Lauf- und Ziehspielen die Sicherheitsregeln.
+- **Für die Kinder** gehört zu jedem Eintrag, bei dem die Kinder etwas sehen oder lesen sollen. Daraus entsteht die Tafelansicht.
+- Handouts aus Seminaren (Namen von Mitstudierenden in den PDF-Angaben) kommen nicht als PDF ins Repo, nur der überarbeitete Inhalt. Veröffentlichte Sammlungen (z. B. das fit4future-Kartenset) als Lesefassung unter `literatur/gestalten/` mit Eintrag in `daten/literatur.json` (APA).
+
+## Tafel-Werkzeuge (`tafel:`)
+| Schlüssel | Werkzeug |
+|---|---|
+| `pinker-zeh` | Zufallsrufer Farbe + Körperteil (richtig gebeugt: pinker Zeh, pinke Nase, pinkes Knie), Farbkreis |
+| `herr-sagt` | Zufallsrufer mit/ohne „Frau … sagt“, Name einstellbar, „nur hören“ mit Auflösen |
+| `fruchtsalat`, `tag-nacht`, `schattenboxen` | Zufallsrufer (Früchte; Rot/Blau/Zahlen mit Lösung Tag/Nacht; Orte) |
+| `abc` | Bewegungs-ABC: alle Buchstaben oder Wort eintippen, Buchstabe für Buchstabe |
+| `pferderennen` | Bildkarten (eigene Symbole) und Rennen mit Tempo |
+| `klatsch-yoga` | Stufen 1–4, sechs Takte A/B, Takt läuft mit |
+| `zehner` | Zähler fürs Zehner-Hüpfen |
+| `dobble` | Countdown 3–2–1 |
+| `sonnengruss`, `kopf-schultern` | Folgen zum Blättern (Sonnengruß mit Automatik) |
+
+Alle Rufer: automatisch im Takt (4–12 s) mit Restzeit-Ring, Vorlesen mit der Gerätestimme (Lautsprecher oben rechts). Neue Werkzeuge in `modi()` in `js/kl-tafel.js` ergänzen.

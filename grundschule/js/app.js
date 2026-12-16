@@ -867,10 +867,18 @@ function literaturBinden() {
 }
 
 /* ---------- Merkliste, Arbeitsblatt, Galerie ---------- */
-function zeigeMerkliste() {
+async function zeigeMerkliste() {
   kopf(""); unterleiste("");
   const ts = Z.merk.map(k => Z.index.find(t => themaKey(t) === k)).filter(Boolean);
-  haupt().innerHTML = `<div class="seite"><div class="bereich-titel"><h2>Merkliste</h2></div>${ts.length ? `<div class="raster">${ts.map(karte).join("")}</div>` : `<div class="leer">Noch nichts gemerkt.</div>`}</div>`;
+  const klKeys = Z.merk.filter(k => k.startsWith("kl:"));
+  let klHtml = "", kl = null;
+  if (klKeys.length) {
+    try { await klassenlebenVorbereiten(); kl = await klassenleben(); } catch { }
+    const es = kl ? klKeys.map(k => kl.eintraege.find(e => "kl:" + e.id === k)).filter(Boolean) : [];
+    if (es.length) klHtml = `<section class="kl-merk"><h3 class="gs-gruppe">Klassenleben</h3><div class="kl-karten">${es.map(e => {
+      const kat = kl.kategorien.find(k => k.id === e.kategorie); return KLeben.karte(e, e.kategorie).replace('class="kl-k', `style="--kl:${kat?.farbe}" class="kl-k`); }).join("")}</div></section>`;
+  }
+  haupt().innerHTML = `<div class="seite"><div class="bereich-titel"><h2>Merkliste</h2></div>${ts.length ? `<div class="raster">${ts.map(karte).join("")}</div>` : ""}${klHtml}${!ts.length && !klHtml ? `<div class="leer">Noch nichts gemerkt.</div>` : ""}</div>`;
 }
 /* Ladeanzeige: Blatt, dessen Zeilen sich schreiben; Balken mit Fortschritt; Hinweis, falls es lange dauert */
 const LADER_SVG = '<svg class="lader-bild" viewBox="0 0 64 80" aria-hidden="true"><path class="b" d="M9 4h33l13 13v59H9z"/><path class="b" d="M42 4v13h13"/><path class="z" d="M18 33h28"/><path class="z" d="M18 43h28"/><path class="z" d="M18 53h20"/><path class="z" d="M18 63h25"/></svg>';
@@ -983,6 +991,7 @@ const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").repla
 let suchAuswahl = 0;
 function sucheAuf() {
   $("#suche").hidden = false; const i = $("#suchEingabe"); i.value = ""; suchen(""); i.focus();
+  if (!Z.kl) klassenleben().then(() => { if (!$("#suche").hidden && i.value) suchen(i.value); });
   if (!Z.arten && window.Artenbrowser) { Z.arten = []; Artenbrowser.suchListe().then(l => { Z.arten = l; if (!$("#suche").hidden && i.value) suchen(i.value); }).catch(() => {}); }
   if (!Z.vsuche) { Z.vsuche = {}; fetch("daten/volltext/suche.json").then(r => r.json()).then(d => {
     for (const k in d) Z.vsuche[k] = { roh: d[k], n: norm(d[k]) };
@@ -1041,6 +1050,21 @@ function suchen(q) {
     arErg.sort((x, y) => y.s - x.s);
     if (arErg.length) box.innerHTML += `<div class="such-tr">Arten</div>` + arErg.slice(0, 10).map(({ a, thema }) =>
       `<a href="#/thema/sachunterricht/${thema}?art=${encodeURIComponent(a.id)}" class="lp-tr ar-tr"><span class="f" style="background:var(--sachunterricht)"></span>${a.bilder[0] ? `<img src="${esc(a.bilder[0].src)}" alt="">` : ""}<span><b>${esc(a.name)}</b><small>${esc([a.latein, a.gruppe, a.untergruppe].filter(Boolean).join(" · "))}</small></span></a>`).join("");
+  }
+  if (w.length && Z.kl?.eintraege?.length) {   // Klassenleben: Spiele, Rituale, Bewegungspausen …
+    const klErg = [];
+    for (const e of Z.kl.eintraege) {
+      const ti = norm(e.titel), tx = norm(e.kurz + " " + e.unter + " " + (e.kinder || []).join(" "));
+      let s = 0, ok = true;
+      for (const x of w) { if (ti.includes(x)) s += 5; else if (tx.includes(x)) s += 1; else { ok = false; break; } }
+      if (ok) klErg.push({ e, s });
+    }
+    klErg.sort((a, b) => b.s - a.s);
+    if (klErg.length) box.insertAdjacentHTML(klErg[0].s >= 5 * w.length ? "afterbegin" : "beforeend", `<div class="such-tr">Klassenleben</div>` + klErg.slice(0, 8).map(({ e }) => {
+      const k = Z.kl.kategorien.find(x => x.id === e.kategorie);
+      return `<a href="#/gestalten/klassenleben/${e.kategorie}/${e.id}" class="lp-tr"><span class="f" style="background:${k?.farbe || "var(--zs-fm)"}"></span><span><b>${esc(e.titel)}</b><small>${esc(k?.name || "")} · ${esc(e.unter)} · ${esc(e.kurz)}</small></span></a>`;
+    }).join(""));
+    $$("a", box).forEach((a, i) => a.classList.toggle("sel", i === 0));
   }
   if (w.length) {
     const zsErg = [];
@@ -1335,11 +1359,18 @@ const ZS_DIDAKTIK_GRUPPEN = [
   ["Vielfalt und Förderung", ["differenzierung", "inklusion", "diagnose", "daz", "sprache", "uebergaenge"]],
   ["Medien", ["digital", "ki", "bilderbuch"]],
   ["Lernorte und Bewegung", ["ausserschulisch", "bewegung", "spiele", "bne"]]];
+let klLaden = null;
+function klassenlebenVorbereiten() {
+  return klLaden ||= new Promise((ok, fehl) => {
+    const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "css/klassenleben.css"; document.head.append(l);
+    const s = document.createElement("script"); s.src = "js/klassenleben.js"; s.onload = ok; s.onerror = fehl; document.head.append(s);
+  });
+}
 async function klassenleben() {
   if (!Z.kl) { try { Z.kl = await fetch("daten/klassenleben.json").then(r => r.json()); } catch { Z.kl = { kategorien: [], eintraege: [] }; } }
   return Z.kl;
 }
-async function zeigeGestalten(teil, schluessel) {
+async function zeigeGestalten(teil, schluessel, eintrag) {
   if (teil && ZS_DIDAKTIK[teil]) { location.replace("#/gestalten/didaktik/" + teil); return; }   // alte Links
   const bereich = ["didaktik", "planung", "jahr"].includes(teil) ? teil : "klassenleben";
   kopf("gestalten");
@@ -1352,22 +1383,19 @@ async function zeigeGestalten(teil, schluessel) {
   }
   const kl = await klassenleben();
   const kat = kl.kategorien.find(k => k.id === schluessel);
-  const anzahl = k => kl.eintraege.filter(e => e.kategorie === k.id).length;
+  const anzahl = k => kl.eintraege.filter(e => e.kategorie === k.id || e.auch?.some(a => a[0] === k.id)).length;
   if (!kat) {
     haupt().innerHTML = `<div class="seite"><div class="kl-raster">${kl.kategorien.map(k => `
       <a class="kl-karte" href="#/gestalten/klassenleben/${k.id}" style="--kl:${k.farbe}"><div class="bild"><img src="bilder/gestalten/${k.id}.svg" alt=""></div>
-        <div class="unten"><h2>${esc(k.name)}</h2><span>${anzahl(k) ? anzahl(k) + " Einträge" : k.unter.join(" · ")}</span></div></a>`).join("")}</div></div>`;
+        <div class="unten"><h2>${esc(k.name)}</h2><span>${anzahl(k) ? anzahl(k) + (anzahl(k) === 1 ? " Idee" : " Ideen") + " · " + k.unter.filter(u => kl.eintraege.some(e => (e.kategorie === k.id && e.unter === u) || e.auch?.some(a => a[0] === k.id && a[1] === u))).join(" · ") : k.unter.join(" · ")}</span></div></a>`).join("")}</div></div>`;
     return;
   }
-  const eintraege = kl.eintraege.filter(e => e.kategorie === kat.id);
+  try { await klassenlebenVorbereiten(); } catch { haupt().innerHTML = `<div class="seite leer">Klassenleben konnte nicht geladen werden.</div>`; return; }
   haupt().innerHTML = `
     <div class="mit-leiste ${Z.leisteZu ? "zu" : ""}" id="mitLeiste" style="padding-top:28px">
       <nav class="seitenleiste" id="leiste" style="--lt:28px"></nav>
-      <div class="inhalt kl-seite" style="--kl:${kat.farbe}">
-        <div class="kl-kopf"><img src="bilder/gestalten/${kat.id}.svg" alt=""><h1>${esc(kat.name)}</h1></div>
-        <div class="kl-unterraster">${kat.unter.map(u => { const l = eintraege.filter(e => e.unter === u); return `
-          <section class="kl-unter${l.length ? " voll" : " leer"}"><h3>${esc(u)}</h3>${l.length ? `<div class="kl-eintraege">${l.map(e => `<div class="kl-eintrag"><b>${esc(e.titel)}</b></div>`).join("")}</div>` : ""}</section>`; }).join("")}
-      </div></div>`;
+      <div class="inhalt kl-seite" id="klInhalt" style="--kl:${kat.farbe}"></div></div>`;
+  KLeben.seite($("#klInhalt"), kl, kat, eintrag);
   const leiste = $("#leiste");
   leiste.innerHTML = `<button class="einklapp aufklapp" data-tip="Seitenleiste">${ICON.rechts}</button>` + kl.kategorien.map((k, i) => {
     const a = `<a href="#/gestalten/klassenleben/${k.id}" class="eintrag ${k === kat ? "aktiv" : ""}">${esc(k.name)}</a>`;
@@ -1436,6 +1464,7 @@ function eltern() {
   if (p[0] === "thema") { const t = Z.index.find(x => x.fach === p[1] && x.id === p[2]); return `#/${p[1]}/${t?.bereich || ""}`; }
   if (FAECHER[p[0]] && p[1]) return `#/${p[0]}`;
   if (p[0] === "lehrplan" && p[3]) return `#/lehrplan/${p[1]}/${p[2]}`;
+  if (p[0] === "gestalten" && p[3]) return `#/gestalten/${p[1]}/${p[2]}`;
   if (p[0] === "gestalten" && p[2]) return `#/gestalten/${p[1]}`;
   if (p[0] === "gestalten" && p[1] && p[1] !== "klassenleben") return "#/gestalten";
   if (p[0] === "zeitschriften" && p[1]) { const h = Z.hefte.find(x => x.id === p[1]); return h ? `#/zeitschriften/${h.reihe}` : "#/zeitschriften"; }
@@ -1446,6 +1475,7 @@ const NUR_TAFEL = new URLSearchParams(location.search).has("tafel");
 const NUR_AB = "gsp.nurArbeitsblatt";
 const nurAB = () => { try { return sessionStorage.getItem(NUR_AB) === "1"; } catch { return false; } };
 async function route() {
+  if (window.KLeben?.ueberspringen()) return;   // nur die Klassenleben-Karte wurde geschlossen
   const p = location.hash.replace(/^#\/?/, "").split("?")[0].split("/").map(decodeURIComponent);
   /* geteiltes Tafeltool (…/grundschule/?tafel): nur die Klassenwerkzeuge, kein Portal */
   if (NUR_TAFEL) {
@@ -1478,7 +1508,7 @@ async function routeZeigen(p) {
   else if (p[0] === "arbeitsblatt") await zeigeBlatt(p.slice(1));
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
-  else if (p[0] === "gestalten") await zeigeGestalten(p[1], p[2]);
+  else if (p[0] === "gestalten") await zeigeGestalten(p[1], p[2], p[3]);
   else if (p[0] === "klasse") await zeigeKlasse(p[1]);
   else if (p[0] === "vorlesen") zeigeVorlesen();
   else zeigeStart();
@@ -1602,6 +1632,9 @@ function binden() {
 let leisteTaste = { hash: "", i: 0, t: 0 };
 /* Für andere Skripte (Arten-Browser): Arbeitsblatt laden, Zähler, Bild groß */
 window.Portal = { blattKern, zaehler, lupe,
+  /* Klassenleben-Einträge auf der Merkliste („kl:<id>“) */
+  merkListe: () => Z.merk,
+  merkUmschalten: key => { const i = Z.merk.indexOf(key); i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1); speichern(); return i < 0; },
   /* für die Fachwahl am Handy (js/mobil.js) */
   faecher: () => { const akt = document.body.dataset.fach || "";
     return [...faecherSichtbar().map(f => ({ id: f, name: fachName(f), kurz: fachName(f).replace("Heimat- und Sachkunde", "Heimat- u. Sachkunde"), farbe: f, bild: `bilder/start-${f}.svg`, href: `#/${f}`, aktiv: f === akt, n: Z.index.filter(t => t.fach === f && passtLand(t)).length })),

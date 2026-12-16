@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""Klassenleben (Unterricht gestalten): inhalte/klassenleben/*.md → daten/klassenleben.json.
+
+Kategorien stehen in inhalte/klassenleben/kategorien.json, die Einträge in einer Datei je Kategorie (<id>.md).
+Format eines Eintrags (Beschreibung: plan/KLASSENLEBEN_FORMAT.md):
+
+  ## Titel {#id}
+  unter: Aktivierung            (Unterbereich der Kategorie)
+  auch: ruhe/Konzentrationsspiele  (optional, erscheint dort zusätzlich)
+  kurz: Ein Satz für die Karte.
+  dauer: 3–5                    (Minuten)
+  klassen: 1–4
+  sozialform: ganze Klasse
+  bewegung: ruhig | mittel | viel
+  platz: wenig | mittel | viel
+  material: – (oder Liste)
+  wirkung: aktivierend | konzentrierend | beruhigend
+  quelle: f4f A7 (Karte im Kartenset) oder freier Text
+  tafel: <Modus der Tafelansicht> (optional; sonst Tafel aus „Für die Kinder“)
+  link: https://… | Linktext   (optional)
+
+  ### So geht's / Für die Kinder / ABC / Varianten / Tipps / Wozu / Grenzen / Geändert
+
+Aufruf: python3 tools/klassenleben.py  (läuft auch am Ende von tools/build.py)
+"""
+import html, json, re, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+QUELLE = ROOT / "inhalte" / "klassenleben"
+ZIEL = ROOT / "daten" / "klassenleben.json"
+FELDER = {"unter", "auch", "kurz", "dauer", "klassen", "sozialform", "bewegung", "platz", "material", "wirkung", "quelle", "tafel", "link"}
+WERTE = {"bewegung": {"ruhig", "mittel", "viel"}, "platz": {"wenig", "mittel", "viel"},
+         "wirkung": {"aktivierend", "konzentrierend", "beruhigend"}}
+SONDER = {"Für die Kinder": "kinder", "ABC": "abc", "Geändert": "geaendert"}
+
+
+def inline(t):
+    t = html.escape(t, quote=False)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+    t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<i>\1</i>", t)
+    return t
+
+
+def block(zeilen):
+    """Absätze, nummerierte und einfache Listen."""
+    out, liste = [], None
+    for z in zeilen:
+        m_ol, m_ul = re.match(r"\d+\.\s+(.*)", z), re.match(r"[-•]\s+(.*)", z)
+        art = "ol" if m_ol else "ul" if m_ul else None
+        if art != liste:
+            if liste: out.append(f"</{liste}>")
+            if art: out.append(f"<{art}>")
+            liste = art
+        if art:
+            out.append(f"<li>{inline((m_ol or m_ul).group(1))}</li>")
+        elif z.strip():
+            out.append(f"<p>{inline(z.strip())}</p>")
+    if liste: out.append(f"</{liste}>")
+    return "".join(out)
+
+
+def dauer_zahlen(d):
+    z = [int(x) for x in re.findall(r"\d+", d)]
+    return (min(z), max(z)) if z else (0, 0)
+
+
+def quelle(text, fehler, eid):
+    m = re.fullmatch(r"f4f ([AE])(\d{1,2})", text.strip())
+    if m:
+        n = int(m.group(2))
+        seite = 2 * n + (2 if m.group(1) == "A" else 1)   # Karte E1 = S. 3, A1 = S. 4 (je Nummer erst Entspannung, dann Aktivierung)
+        if not 1 <= n <= 21: fehler.append(f"{eid}: Karte {text} gibt es nicht")
+        return {"werk": "f4f", "karte": m.group(1) + m.group(2), "seite": seite,
+                "text": "fit4future Bewegungspausen, Karte " + ("Aktivierung" if m.group(1) == "A" else "Entspannung") + f" {n}"}
+    return {"text": text.strip()}
+
+
+def lies(datei, kat, kategorien, fehler):
+    eintraege, e, abschnitt = [], None, None
+    unter_ok = {k["id"]: set(k["unter"]) for k in kategorien}
+
+    def schliessen():
+        if not e: return
+        for a in e.pop("_abschnitte"):
+            name, zeilen = a
+            while zeilen and not zeilen[-1].strip(): zeilen.pop()
+            if name == "Für die Kinder":
+                e["kinder"] = [inline(re.sub(r"^[-•]\s+", "", z)) for z in zeilen if z.strip()]
+            elif name == "ABC":
+                e["abc"] = []
+                for z in zeilen:
+                    m = re.match(r"[-•]\s+\*\*([A-Z])\*\*\s+(.*)", z)
+                    if m: e["abc"].append([m.group(1), m.group(2).strip()])
+                if len(e["abc"]) != 26: fehler.append(f"{e['id']}: ABC hat {len(e['abc'])} statt 26 Buchstaben")
+            elif name == "Geändert":
+                e["geaendert"] = block(zeilen)
+            else:
+                e["abschnitte"].append({"titel": name, "html": block(zeilen)})
+        for f in ("unter", "kurz", "dauer", "klassen", "sozialform", "bewegung", "platz", "material", "wirkung", "quelle"):
+            if not e.get(f): fehler.append(f"{e['id']}: Feld „{f}“ fehlt")
+        for f, ok in WERTE.items():
+            if e.get(f) and e[f] not in ok: fehler.append(f"{e['id']}: {f} „{e[f]}“ unbekannt")
+        if e.get("unter") and e["unter"] not in unter_ok[kat]: fehler.append(f"{e['id']}: Unterbereich „{e['unter']}“ fehlt in {kat}")
+        for a in e.get("auch", []):
+            if a[0] not in unter_ok or a[1] not in unter_ok[a[0]]: fehler.append(f"{e['id']}: auch „{'/'.join(a)}“ unbekannt")
+        if not any(a["titel"] == "So geht's" for a in e["abschnitte"]): fehler.append(f"{e['id']}: Abschnitt „So geht's“ fehlt")
+        e["dmin"], e["dmax"] = dauer_zahlen(e.get("dauer", ""))
+        e["ohneMaterial"] = e.get("material", "").strip() in ("–", "-", "")
+        eintraege.append(e)
+
+    for z in datei.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"##\s+(.+?)\s*\{#([a-z0-9-]+)\}\s*$", z)
+        if m:
+            schliessen()
+            e = {"id": m.group(2), "titel": m.group(1), "kategorie": kat, "abschnitte": [], "_abschnitte": []}
+            abschnitt = None
+            continue
+        if z.startswith("## "): fehler.append(f"{datei.name}: Überschrift ohne {{#id}}: {z}"); continue
+        if not e: continue
+        m = re.match(r"###\s+(.+)", z)
+        if m:
+            abschnitt = [m.group(1).strip(), []]; e["_abschnitte"].append(abschnitt); continue
+        if abschnitt is None:
+            m = re.match(r"([a-zä]+):\s*(.*)", z)
+            if m and m.group(1) in FELDER:
+                k, v = m.group(1), m.group(2).strip()
+                if k == "quelle": e[k] = quelle(v, fehler, e["id"])
+                elif k == "auch": e[k] = [x.strip().split("/", 1) for x in v.split(",")]
+                elif k == "link":
+                    url, _, txt = v.partition("|"); e[k] = {"url": url.strip(), "text": txt.strip() or url.strip()}
+                else: e[k] = v
+            elif z.strip(): fehler.append(f"{e['id']}: Zeile nicht erkannt: {z}")
+        else:
+            abschnitt[1].append(z)
+    schliessen()
+    return eintraege
+
+
+def main():
+    fehler = []
+    kategorien = json.loads((QUELLE / "kategorien.json").read_text(encoding="utf-8"))["kategorien"]
+    ids = {k["id"] for k in kategorien}
+    eintraege = []
+    for d in sorted(QUELLE.glob("*.md")):
+        if d.stem not in ids: fehler.append(f"{d.name}: keine Kategorie „{d.stem}“"); continue
+        eintraege += lies(d, d.stem, kategorien, fehler)
+    gesehen = set()
+    for e in eintraege:
+        if e["id"] in gesehen: fehler.append(f"doppelte id {e['id']}")
+        gesehen.add(e["id"])
+    ZIEL.write_text(json.dumps({"kategorien": kategorien, "eintraege": eintraege}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Klassenleben: {len(eintraege)} Einträge")
+    for f in fehler: print("FEHLER Klassenleben:", f)
+    return fehler
+
+
+if __name__ == "__main__":
+    sys.exit(1 if main() else 0)

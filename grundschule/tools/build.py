@@ -907,6 +907,9 @@ def main():
     (daten / "lehrplaene.json").write_text(json.dumps(lehrplaene, ensure_ascii=False), encoding="utf-8")
     zahl = {f: sum(1 for t in index if t["fach"] == f) for f in FAECHER}
     print("Themen:", zahl, "Aufgaben:", sum(t["n"] for t in index))
+    sys.path.insert(0, str(ROOT / "tools"))
+    import klassenleben   # Unterricht gestalten › Klassenleben (inhalte/klassenleben/*.md)
+    FEHLER.extend(klassenleben.main())
     for f in FEHLER:
         print("  !", f)
     # Bilderindex für den Bildbrowser (Galerie, Bild einfügen) gleich mit erneuern

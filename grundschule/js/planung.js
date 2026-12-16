@@ -208,9 +208,15 @@
       <div class="pl-pop-neu"><input id="plMFrei" placeholder="Eigenes Material, z. B. Wendeplättchen"><button class="pl-knopf haupt" data-frei>${IC.plus}</button></div>
       ${blaetter.length ? `<details open><summary>Meine Arbeitsblätter<small>${blaetter.length}</small></summary>${blaetter.map(d => `<button class="pl-pop-eintrag" data-m="blatt|${d.id}|${esc(d.name || "Arbeitsblatt")}">${IC.blatt}${esc(d.name || "Arbeitsblatt")}</button>`).join("")}</details>` : ""}
       ${hefte.length ? `<details><summary>Zeitschriften zum Thema<small>${hefte.length}</small></summary>${hefte.map(a => `<button class="pl-pop-eintrag" data-m="heft|${a.heft.id}|${esc(a.titel)}">${IC.heft}${esc(a.titel)}</button>`).join("")}</details>` : ""}
-      <details><summary>Klassenwerkzeuge<small>${WERKZEUGE.length}</small></summary>${WERKZEUGE.map(([k, n]) => `<button class="pl-pop-eintrag" data-m="werkz|${k}|${n}">${IC.werkz}${n}</button>`).join("")}</details>`, pp => {
+      <details><summary>Klassenwerkzeuge<small>${WERKZEUGE.length}</small></summary>${WERKZEUGE.map(([k, n]) => `<button class="pl-pop-eintrag" data-m="werkz|${k}|${n}">${IC.werkz}${n}</button>`).join("")}</details>
+      ${(C.Z.kl?.kategorien || []).map(k => { const es = C.Z.kl.eintraege.filter(e => e.kategorie === k.id); return es.length ? `<details class="pl-kl"><summary>${esc(k.name)}<small>${es.length}</small></summary>${es.map(e => `<button class="pl-pop-eintrag" data-kl="${esc((e.titel + " " + e.unter).toLowerCase())}" data-m="kl|${k.id}/${e.id}|${esc(e.titel)}">${IC.stern}${esc(e.titel)}<small>${esc(e.dauer)} Min.</small></button>`).join("")}</details>` : ""; }).join("")}`, pp => {
       const frei = () => { const v = $("#plMFrei", pp).value.trim(); if (v) { phase.medien.push({ typ: "frei", ref: "", name: v }); pp.remove(); fertig(); } };
       $("#plMFrei", pp).focus(); $("#plMFrei", pp).onkeydown = e => { if (e.key === "Enter") frei(); };
+      /* Tippen filtert zugleich die Ideen aus dem Klassenleben (Spiele, Rituale, Bewegungspausen …) */
+      $("#plMFrei", pp).oninput = e => {
+        const q = e.target.value.trim().toLowerCase();
+        $$(".pl-kl", pp).forEach(d => { let n = 0; $$("[data-kl]", d).forEach(b => { const ja = !q || b.dataset.kl.includes(q); b.hidden = !ja; n += ja; }); d.hidden = !n; d.open = !!q && n > 0; });
+      };
       pp.onclick = e => {
         if (e.target.closest("[data-frei]")) { frei(); return; }
         const b = e.target.closest("[data-m]"); if (!b) return;
@@ -265,7 +271,7 @@
   }
 
   window.Planung = {
-    zeige(el, id, ctx) { C = ctx; const p = id && fuer(id); if (id && !p) { location.replace("#/gestalten/planung"); return; } p ? editor(el, p) : uebersicht(el); },
+    zeige(el, id, ctx) { C = ctx; if (!C.Z.kl) fetch("daten/klassenleben.json").then(r => r.json()).then(d => { C.Z.kl ||= d; }).catch(() => { }); const p = id && fuer(id); if (id && !p) { location.replace("#/gestalten/planung"); return; } p ? editor(el, p) : uebersicht(el); },
     anzahl: () => P.length,
     liste: () => P,
   };
