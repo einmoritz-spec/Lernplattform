@@ -177,16 +177,39 @@ def test_export_pdf_und_word_mit_eigener_spalte(pg):
             assert "Partner" in xml and "Steckbrief" in xml and "Tag" in xml
 
 
-def test_mehrere_wochen_als_pdf(pg):
+ANDERE = r"""
+async ([jetzt, naechste, alt]) => {
+  const mk = async (name, kl, mo, zeilen, plaene) => {
+    const b = { id: "w" + Math.random().toString(36).slice(2, 6), typ: "wochenplan", br: "1", ...JSON.parse(JSON.stringify(AB.B.wochenplan.neu())), mo, zeilen, plaene: plaene || {} };
+    b.woche = AB.planWoche.text(AB.planWoche.montag(b));
+    return ABSpeicher.neu({ name, s: { schrift: "grundschrift", groesse: 15, lin: "2", titel: name, klasse: kl, kopf: { name: true } }, bs: [b], frei: [] });
+  };
+  await mk("Förderplan", "2", jetzt, "Mathematik | Zahlen bis 20 legen | Plättchen | P", { [naechste]: { zeilen: "Deutsch | Silben klatschen | | P", leer: 3 } });
+  await mk("Klasse 4", "4", naechste, "Mathematik | Schriftlich addieren | Heft | P");
+  await mk("Alter Plan", "3", alt, "Deutsch | Alt | | P");
+}"""
+WOCHEN = """() => { const h = new Date(); h.setHours(12); const t = h.getDay(); h.setDate(h.getDate() + (t === 6 ? 2 : t === 0 ? 1 : 1 - t));
+  const k = n => { const d = new Date(h); d.setDate(d.getDate() + 7 * n); return AB.planWoche.iso(d); }; return [k(0), k(1), k(-2)]; }"""
+
+
+def test_wochenplaene_drucken_aus_allen_blaettern(pg):
     from pypdf import PdfReader
-    blatt(pg, zeilen=ZEILEN)
+    jetzt, naechste, alt = pg.evaluate(WOCHEN)
+    pg.evaluate(ANDERE, [jetzt, naechste, alt])
+    blatt(pg, zeilen=ZEILEN, mo=jetzt, plaene={naechste: {"zeilen": "Mathematik | Nächste Woche | Buch | P", "leer": 5}, alt: {"zeilen": "Deutsch | Vergangen | | P", "leer": 5}})
     planer(pg)
-    pg.locator('[data-pv="wr"]').click(); pg.locator('.pv-pop [data-w="alles"]').click(); pg.wait_for_timeout(500)
     pg.locator('[data-pv="drucken"]').click(); pg.locator('.pv-pop [data-w="wochen"]').click(); pg.wait_for_timeout(300)
-    pg.locator(".pv-pop .pv-wk input").first.check()
-    with pg.expect_download(timeout=30000) as dl:
-        pg.locator('.pv-pop [data-w="pdf"]').click()
-    assert len(PdfReader(dl.value.path()).pages) == 2
+    pop = pg.locator(".pv-pop")
+    assert pop.locator("[data-wk]").count() == 2                          # laufende und nächste Woche, keine vergangene
+    assert "Alter Plan" not in pop.inner_text()
+    assert pop.locator("input[data-q]:checked").count() == 2              # dieses Blatt und Förderplan; Klasse 4 erst nächste Woche
+    pop.locator(f'[data-wk="{naechste}"]').click(); pg.wait_for_timeout(200)
+    assert pop.locator("input[data-q]:checked").count() == 3
+    with pg.expect_download(timeout=60000) as dl:
+        pop.locator('[data-w="pdf"]').click()
+    seiten = [" ".join(p.extract_text().split()) for p in PdfReader(dl.value.path()).pages]
+    assert len(seiten) == 5
+    assert "Nächste Woche" in seiten[2] and "Silben klatschen" in seiten[3] and "Schriftlich addieren" in seiten[4]
 
 
 def test_laufzettel_stationskarten_schreiben_zurueck(pg):
