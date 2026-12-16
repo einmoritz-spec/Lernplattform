@@ -39,10 +39,38 @@ function matrix(text, stufe = "M") {
 }
 /* Fehlerkorrektur M; bei langen Adressen L, damit die Punkte groß genug bleiben */
 const qrMatrix = text => { const m = matrix(text, "M"); return m && m.length > 45 ? matrix(text, "L") : m; };
-const qrSvg = (m, x, y, g, rand = 2) => {
-  const n = m.length, z = g / (n + 2 * rand); let p = "";
-  for (let yy = 0; yy < n; yy++) for (let xx = 0; xx < n; xx++) if (m[yy][xx]) p += `M${r2(x + (xx + rand) * z)} ${r2(y + (yy + rand) * z)}h${r2(z)}v${r2(z)}h-${r2(z)}z`;
-  return `<rect x="${r2(x)}" y="${r2(y)}" width="${r2(g)}" height="${r2(g)}" fill="#fff"/><path d="${p}" fill="#000" shape-rendering="crispEdges"/>`;
+/* Feld in der Mitte (k × k Punkte, mittig), gleiche Parität wie n */
+const lochVon = (n, a) => { let k = Math.round(n * a); if ((n - k) % 2) k++; return { s: (n - k) / 2, k }; };
+/* Mit Symbol: höchste Fehlerkorrektur H und ein Feld von 26 % der Breite in der Mitte; sehr lange Adressen Q mit 20 %.
+   Geprüft mit allen Symbolen und verschiedenen Adressen mit ZXing (Android-Scanner) und OpenCV – scharf, klein, unscharf,
+   verrauscht und schräg: liest so gut wie der Code ohne Feld. (Das alte zbar stolpert über große Umriss-Symbole.)
+   Die Ecken gehen nicht – dort sitzen die drei Suchmuster, ohne die kein Handy den Code findet. */
+AB.qrPlan = (text, mitSym) => {
+  if (!text) return null;
+  if (!mitSym) { const m = qrMatrix(text); return m && { m, loch: null, platz: lochVon(m.length, .24) }; }
+  let m = matrix(text, "H"), a = .26;
+  if (m && m.length > 61) { m = matrix(text, "Q"); a = .2; }
+  return m && { m, loch: lochVon(m.length, a), platz: lochVon(m.length, a) };
+};
+const RAND = 2, QR_SYM_FARBE = "#2f3a46";
+/* Symbole für das Feld im Code: Medien zuerst (Auswahl beim Antippen des Felds) */
+AB.QR_SYMBOLE = ["vorlesen", "video", "internet"];
+/* Code zeichnen; mit Symbol ein hellgraues, abgerundetes Feld mit dem Symbol darin (heller Rahmen statt dunkler Linie:
+   ein dunkler Kasten um ein kastenförmiges Symbol sähe für Scanner wie ein viertes Suchmuster aus).
+   Marker data-qrslot: Lage des Felds für den Editor (Symbol einrasten lassen) */
+AB.qrSvg = (plan, x, y, g, sym) => {
+  const m = plan.m, n = m.length, z = g / (n + 2 * RAND), L = plan.loch; let p = "";
+  const drin = (xx, yy) => L && xx >= L.s && xx < L.s + L.k && yy >= L.s && yy < L.s + L.k;
+  for (let yy = 0; yy < n; yy++) for (let xx = 0; xx < n; xx++) if (m[yy][xx] && !drin(xx, yy)) p += `M${r2(x + (xx + RAND) * z)} ${r2(y + (yy + RAND) * z)}h${r2(z)}v${r2(z)}h-${r2(z)}z`;
+  let svg = `<rect x="${r2(x)}" y="${r2(y)}" width="${r2(g)}" height="${r2(g)}" fill="#fff"/><path d="${p}" fill="#000" shape-rendering="crispEdges"/>`;
+  const P = plan.platz, i = .6 * z, fx = x + (RAND + P.s) * z + i, fy = y + (RAND + P.s) * z + i, fw = P.k * z - 2 * i;
+  if (L && sym && AB.SYM?.[sym]) {
+    // hellgraues Kästchen, das das Symbol eng umschließt, mit weißem Rand zum Code
+    const sg = fw * .7, kw = sg * 1.3, kx = fx + (fw - kw) / 2, ky = fy + (fw - kw) / 2;
+    svg += `<rect x="${r2(kx)}" y="${r2(ky)}" width="${r2(kw)}" height="${r2(kw)}" rx="${r2(kw * .24)}" fill="#f1f3f5" stroke="#d3d8de" stroke-width="${r2(Math.max(.12, z * .22))}"/>`;
+    svg += AB.symbol(sym, fx + (fw - sg) / 2, fy + (fw - sg) / 2, sg, QR_SYM_FARBE);
+  }
+  return svg + `<g data-qrslot="1" data-x="${r2(fx)}" data-y="${r2(fy)}" data-g="${r2(fw)}"></g>`;
 };
 
 /* ---------- QR an der Aufgabenstellung ---------- */
@@ -61,21 +89,16 @@ AB.vorleseTeile = (b, s) => {
   if (L.nur) return { teile: [{ l: L.code, t: u.t }], teilweise: !u.voll, L };
   return { teile: [{ l: "de", t: text }, { l: L.code, t: u.t }], teilweise: !u.voll, L };
 };
-/* Größe: Punkte mindestens 0,36 mm (sicher mit jedem Handy), höchstens 24 mm */
+/* Größe: Punkte mindestens 0,36 mm (sicher mit jedem Handy), 13 bis 30 mm */
 const MODUL = .36;
 AB.vorleseQr = (b, c) => {
-  const { teile } = AB.vorleseTeile(b, c?.doc?.s), link = AB.vorleseLink(teile), m = link && qrMatrix(link);
-  if (!m) return null;
-  return { m, g: Math.min(24, Math.max(13, (m.length + 4) * MODUL)), link };
+  const { teile } = AB.vorleseTeile(b, c?.doc?.s), link = AB.vorleseLink(teile), sym = b.qrSym && AB.SYM?.[b.qrSym] ? b.qrSym : null;
+  const plan = link && AB.qrPlan(link, !!sym); if (!plan) return null;
+  return { plan, sym, g: Math.min(30, Math.max(13, (plan.m.length + 2 * RAND) * MODUL)), link };
 };
-/* Einschnapp-Platz für ein Symbol neben dem QR-Code (Vorlesen, Video, Internet …): wird immer freigehalten,
-   damit nichts springt; im Editor zeigt ein gestrichelter Platz, wo ein Symbol einrastet (Overlay, nicht gedruckt).
-   Marker data-qrslot: Lage des Platzes für den Editor (symPlaetze) */
-AB.qrPlatz = (x, y, s, key) => `<g data-qrslot="1" data-x="${r2(x)}" data-y="${r2(y)}" data-g="${r2(s)}"></g>` + (key && AB.SYM?.[key] ? AB.symbol(key, x, y, s) : "");
-const LUFT = 1.6;
-/* QR an der Aufgabenstellung: Code rechtsbündig, der Platz links daneben, mittig zur Höhe des Codes */
-AB.vorleseQrMass = (q, d) => { if (!q) return null; const s = Math.min(d * 1.5, q.g * .5); return { s, w: q.g + LUFT + s + 2.4 }; };
-AB.vorleseQrSvg = (q, x, y, s, key) => qrSvg(q.m, x, y, q.g) + AB.qrPlatz(x - LUFT - s, y + (q.g - s) / 2, s, key);
+/* QR an der Aufgabenstellung: rechtsbündig, etwas Luft zum Text */
+AB.vorleseQrMass = q => q ? { w: q.g + 2.4 } : null;
+AB.vorleseQrSvg = (q, x, y) => AB.qrSvg(q.plan, x, y, q.g, q.sym);
 
 /* ---------- Baustein „QR-Code“ ---------- */
 function inhalt(d) {
@@ -97,11 +120,8 @@ baustein("qr", {
     { t: "text", k: "unter", l: "Beschriftung" }],
   render(d, c) {
     const g = Math.max(15, Math.min(70, d.groesse || 28)), xx = d.align === "mitte" ? (c.w - g) / 2 : d.align === "rechts" ? c.w - g : 0;
-    const text = inhalt(d), m = text && qrMatrix(text);
-    let svg = m ? qrSvg(m, xx, 0, g) : S.rect(xx, 0, g, g, { farbe: FARBE.hell, strich: "2 1.5", fill: "#f7f8fa" });
-    // Platz für ein Symbol: rechts neben dem Code (bei rechtsbündigem Code links davon)
-    const ps = Math.max(6, Math.min(12, g * .32)), px = d.align === "rechts" ? xx - LUFT - ps : xx + g + LUFT;
-    svg += AB.qrPlatz(px, (g - ps) / 2, ps, d.qrSym);
+    const text = inhalt(d), sym = d.qrSym && AB.SYM?.[d.qrSym] ? d.qrSym : null, plan = text && AB.qrPlan(text, !!sym);
+    let svg = plan ? AB.qrSvg(plan, xx, 0, g, sym) : S.rect(xx, 0, g, g, { farbe: FARBE.hell, strich: "2 1.5", fill: "#f7f8fa" });
     let h = g;
     const unter = d.unter || "";
     if (unter) { const s = satz(unter, { w: Math.max(g, 40), size: c.size * .8, fam: c.fam, align: d.align === "rechts" ? "rechts" : d.align === "mitte" ? "mitte" : "links", x0: d.align === "rechts" ? c.w - Math.max(g, 40) : d.align === "mitte" ? (c.w - Math.max(g, 40)) / 2 : 0, y0: g + 1.5 }); svg += s.svg; h += s.h + 1.5; }

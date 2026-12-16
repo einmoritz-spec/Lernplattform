@@ -2353,7 +2353,7 @@ function zielBei(cx, cy) {
 const symIc = k => { const s = AB.SYM[k]; if (s[4]) return `<svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="${s[1]}" fill-rule="evenodd"/></svg>`; return `<svg viewBox="0 0 ${s[2] || 10} ${s[2] || 10}" style="fill:none;stroke:currentColor;stroke-width:${s[2] ? 1.65 : .7};stroke-linecap:round;stroke-linejoin:round"><path d="${s[1]}"/>${s[5] ? `<path d="${s[5]}" style="stroke-width:.75"/>` : ""}</svg>`; };
 /* Symbol-Raster: nach Art gruppiert; beim Überfahren steht unten, wofür das Symbol gedacht ist */
 const SYM_GRUPPEN = [["allein", "partner", "gruppe"], ["schreiben", "heft", "lesen", "hoeren", "sprechen", "fragen", "denken", "denkblase", "idee", "merken"], ["ankreuzen", "einkreisen", "unterstreichen", "markieren", "verbinden", "nummerieren", "rechnen", "zeichnen", "malen", "schneiden", "kleben"], ["beobachten", "forschen", "material", "spielen", "puzzle", "zeit", "pruefen"], ["vorlesen", "video", "internet", "digital"]];
-const symRasterHtml = akt => `<div class="ab-symraster">${SYM_GRUPPEN.map(g => `<div class="ab-symgr">${g.filter(k => AB.SYM[k]).map(k => `<button data-sym="${k}" class="${k === akt ? "an" : ""}" aria-label="${esc(AB.SYM[k][0])}">${symIc(k)}</button>`).join("")}</div>`).join("")}<div class="ab-symhinweis"><b>${akt ? esc(AB.SYM[akt][0]) : "&nbsp;"}</b><span>${akt ? esc(AB.SYM[akt][3] || "") : ""}</span></div></div>`;
+const symRasterHtml = (akt, gruppen = SYM_GRUPPEN, weg = false) => `<div class="ab-symraster">${gruppen.map(g => `<div class="ab-symgr">${g.filter(k => AB.SYM[k]).map(k => `<button data-sym="${k}" class="${k === akt ? "an" : ""}" aria-label="${esc(AB.SYM[k][0])}">${symIc(k)}</button>`).join("")}</div>`).join("")}${weg ? `<button class="ab-link ab-symweg" data-sym="">Symbol entfernen</button>` : ""}<div class="ab-symhinweis"><b>${akt ? esc(AB.SYM[akt][0]) : "&nbsp;"}</b><span>${akt ? esc(AB.SYM[akt][3] || "") : ""}</span></div></div>`;
 const symHinweis = (box, akt) => {
   const h = box.querySelector(".ab-symhinweis"); if (!h) return;
   const zeig = k => { h.querySelector("b").textContent = k ? AB.SYM[k][0] : "\u00a0"; h.querySelector("span").textContent = k ? AB.SYM[k][3] || "" : ""; };
@@ -2406,7 +2406,7 @@ function symGriffe(p, Lp) {
     for (const q of qrSlots(st)) {
       const st2 = `left:${pct(st.x + q.x, Lp.W)};top:${pct(st.y - st.off + q.y, Lp.H)};width:${pct(q.g, Lp.W)};height:${pct(q.g, Lp.H)}`;
       h += b.qrSym ? `<div class="ab-symgriff" data-id="${b.id}" data-art="qr" data-j="0" style="${st2}"></div>`
-        : `<div class="ab-qrplatz" data-id="${b.id}" style="${st2}" data-tip="Symbol hierher ziehen oder antippen"><svg viewBox="0 0 24 24"><path d="M12 7v10M7 12h10"/></svg></div>`;
+        : `<div class="ab-qrplatz${b.id === wahl ? " sicht" : ""}" data-id="${b.id}" style="${st2}" data-tip="Symbol in den Code"><svg viewBox="0 0 24 24"><path d="M12 7v10M7 12h10"/></svg></div>`;
     }
     if (AB.teilSymAn(b)) for (const mm of (st.r.bodySvg ?? st.r.svg ?? "").matchAll(/data-tslot="(\d+)" data-x="([\d.-]+)" data-y="([\d.-]+)"/g)) {
       const i = +mm[1], yy = +mm[3] + (st.r.kopfH || 0); if (!b.teilSym?.[i]) continue; const y = st.y - st.off + yy; if (yy < st.off - 1 || yy > st.off + st.h) continue;
@@ -2448,7 +2448,9 @@ function symLoesen(ev, el) {
     zeichne(); zeigeEig();
     symZiehen(m, f, $(`.ab-seite[data-seite="${f.seite}"]`), { schonGemerkt: true, sx, sy, x0: f.x, y0: f.y });
   };
-  const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); if (!los) { wahl = b.id; wahlFrei = null; zeigeEig(); zeichne(); } };
+  const up = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up);
+    if (!los && el.dataset.art === "qr") { const pl = symPlaetze().find(x => x.art === "qr" && x.b.id === b.id); if (pl) { symbolWahl(el, pl); return; } }   // Symbol im Code antippen: austauschen oder entfernen
+    if (!los) { wahl = b.id; wahlFrei = null; zeigeEig(); zeichne(); } };
   document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
 }
 /* freies Symbol ziehen: in der Nähe eines Platzes rastet es dort ein */
@@ -2490,7 +2492,8 @@ function symZiehen(ev, f, seite, o = {}) {
 function symbolWahl(anker, platz) {
   $(".ab-sympop")?.remove();
   const pop = document.createElement("div"); pop.className = "ab-sympop";
-  pop.innerHTML = symRasterHtml(platz?.art === "qr" ? platz.b.qrSym || null : null);
+  const imQr = platz?.art === "qr", Q = AB.QR_SYMBOLE || [];
+  pop.innerHTML = imQr ? symRasterHtml(platz.b.qrSym || null, [Q, ...SYM_GRUPPEN.map(g => g.filter(k => !Q.includes(k)))].filter(g => g.length), !!platz.b.qrSym) : symRasterHtml(null);
   document.body.appendChild(pop); symHinweis(pop, null);
   const q = (anker || $$("[data-sympop]").find(x => x.offsetWidth))?.getBoundingClientRect();
   if (!q) { pop.style.left = Math.max(8, (innerWidth - pop.offsetWidth) / 2) + "px"; pop.style.top = "120px"; }
@@ -2504,9 +2507,9 @@ function symbolWahl(anker, platz) {
     const key = bt.dataset.sym, sx = e.clientX, sy = e.clientY;
     const zu = () => { pop.remove(); document.removeEventListener("pointerdown", weg, true); };
     const aufraeumen = () => { document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up); };
-    const mv = m => { if (Math.hypot(m.clientX - sx, m.clientY - sy) < 5) return; aufraeumen(); zu(); symSetzen(key, m, true); };
+    const mv = m => { if (!key || Math.hypot(m.clientX - sx, m.clientY - sy) < 5) return; aufraeumen(); zu(); symSetzen(key, m, true); };
     // vom leeren Platz am QR-Code aus geöffnet: Antippen setzt das Symbol gleich dort ein
-    const up = () => { aufraeumen(); zu(); if (platz) { merken(); symBefestigen(platz, key, { seite: platz.seite, x: platz.x, y: platz.y }); } else symSetzen(key, e, false); };
+    const up = () => { aufraeumen(); zu(); if (platz) { merken(); if (!key) { delete platz.b.qrSym; geaendert(true); zeichne(); } else symBefestigen(platz, key, { seite: platz.seite, x: platz.x, y: platz.y }); } else if (key) symSetzen(key, e, false); };
     document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
   };
 }
