@@ -32,6 +32,11 @@ In Themen-Fächern (SU, SG) ist der Bereich schon das Thema; dort stehen die Ein
 - Aufgeklappter Bereich: getönte Fläche, Gruppen durch feine Linien getrennt.
 - „Meine Fächer“ (Burger-Menü, `gsp.faecherAus`): abgeschaltete Fächer verschwinden auf Startseite, Reitern, Suche, Lehrplan-Suche und in der Bausteinliste.
 
+## Eigene Namen (Stand 16. Dez. 2026)
+- Rechtsklick → „Umbenennen“ geht für alles in der Bausteinliste: Fach (auch Fächerleiste), Lernbereich, Bereich, Zwischentitel, Baustein, Chip, Chip-Gruppe, Eintrag, Sammlung; eigene Formate und „Meine Bausteine“ speichern den Namen direkt.
+- Gespeichert in `gsp.abNamen` (`f:`, `l:`, `b:`, `g:`, `t:`, `v:`, `k:`, `p:`, `r:` + Schlüssel). Bausteinnamen und Auswahl-Beschriftungen werden in `B` ersetzt (`namenAnwenden`), damit Liste, Browser, Favoriten und Bearbeiten-Menü gleich sind. Logik (Lernbereiche, Zusammenlegen, Ordnung) arbeitet immer mit den Originalnamen.
+- Suche findet neuen und alten Namen; ein Treffer im Namen eines Bereichs, Zwischentitels oder einer Chip-Gruppe zeigt alle seine Einträge.
+
 ## 3. Im Pop-up
 - Gruppen als Chips (Unterthemen), Suche über Namen und Aufgabentexte, Mehrfachauswahl, Doppelklick fügt eines ein.
 - Reihenfolge wie in der Quelle (bei den Duden-Textaufgaben: Wissen → Üben → Test je Kapitel). Wissen-Karten beginnen eine neue Zeile.
