@@ -1,6 +1,6 @@
 /* Unterricht gestalten › Klassenleben: Kategorieseite mit Ideen-Karten, Filtern und Detailkarte.
    Daten: daten/klassenleben.json (erzeugt von tools/klassenleben.py aus inhalte/klassenleben/*.md).
-   Tafelansicht der Einträge: js/kl-tafel.js. Plan: plan/UNTERRICHT_GESTALTEN_PLAN.md, Etappe 1. */
+   Tafelansicht der Einträge: im Tafeltool (Werkzeug „Aktivierung“, js/klasse/aktiv.js mit js/kl-tafel.js). Plan: plan/UNTERRICHT_GESTALTEN_PLAN.md, Etappe 1. */
 (() => {
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -112,7 +112,7 @@
   }
 
   /* ---------- Detailkarte ---------- */
-  let offen = null, schlucken = false, tafelLaden = null;
+  let offen = null, schlucken = false;
   function merkKey(e) { return "kl:" + e.id; }
   function istGemerkt(e) { return (window.Portal?.merkListe?.() || []).includes(merkKey(e)); }
 
@@ -145,8 +145,7 @@
       <header class="kl-box-kopf">
         <div class="kl-box-titel"><small>${esc(e.unter)}</small><h2>${esc(e.titel)}</h2><p>${esc(e.kurz)}</p></div>
         <div class="kl-box-knoepfe">
-          ${hatTafel(e) ? `<button class="knopf primaer" data-tafel data-tip="Tafelansicht (t)">${IC.tafel}Tafel</button>` : ""}
-          ${hatTafel(e) ? `<button class="kl-rund" data-tafeltool data-tip="Ins Tafeltool legen">${IC.raster}</button>` : ""}
+          ${hatTafel(e) ? `<button class="knopf primaer" data-tafel data-tip="Im Tafeltool zeigen (t)">${IC.tafel}Tafel</button>` : ""}
           <button class="kl-rund${istGemerkt(e) ? " an" : ""}" data-merken data-tip="${istGemerkt(e) ? "Gemerkt" : "Merken"}">${IC.merk}</button>
           <button class="kl-rund" data-link data-tip="Link kopieren">${IC.link}</button>
           <button class="kl-rund" data-zu data-tip="Schließen (Esc)" aria-label="Schließen">${IC.zu}</button>
@@ -171,7 +170,6 @@
     el.addEventListener("click", ev => {
       if (ev.target === el || ev.target.closest("[data-zu]")) { zu(); return; }
       if (ev.target.closest("[data-tafel]")) { tafel(e); return; }
-      if (ev.target.closest("[data-tafeltool]")) { try { localStorage.setItem("gsp.kl.zurTafel", e.id); } catch { } zu(true); location.hash = "#/klasse/aktiv"; return; }
       const m = ev.target.closest("[data-merken]");
       if (m) { const an = window.Portal?.merkUmschalten?.(merkKey(e)); m.classList.toggle("an", !!an); m.dataset.tip = an ? "Gemerkt" : "Merken"; return; }
       const l = ev.target.closest("[data-link]");
@@ -191,15 +189,14 @@
     if (o.gepusht && history.state?.kl) { schlucken = true; history.back(); }
     else history.replaceState(null, "", o.katHash);
   }
+  /* Tafel = Tafeltool (Werkzeug „Aktivierung“, js/klasse/aktiv.js); Esc führt dort zurück hierher */
   function tafel(e) {
-    const los = () => window.KLTafel.oeffne(e);
-    if (window.KLTafel) return los();
-    const laden = (tag, attr) => new Promise((ok, fehl) => { const x = document.createElement(tag); Object.assign(x, attr); x.onload = ok; x.onerror = fehl; document.head.append(x); });
-    tafelLaden ||= Promise.all([laden("link", { rel: "stylesheet", href: "css/kl-tafel.css" }), laden("script", { src: "js/kl-figuren.js" }), laden("script", { src: "js/kl-tafel.js" })]);
-    tafelLaden.then(los).catch(() => { tafelLaden = null; });
+    try { localStorage.setItem("gsp.kl.zurTafel", e.id); } catch { }
+    if (offen) zu(true);
+    location.hash = "#/klasse/aktiv";
   }
   addEventListener("keydown", ev => {
-    if (!offen || window.KLTafel?.offen()) return;
+    if (!offen) return;
     if (ev.key === "Escape") { ev.preventDefault(); ev.stopImmediatePropagation(); zu(); }
     else if (ev.key === "t" && !ev.ctrlKey && !ev.metaKey && hatTafel(offen.e)) { ev.preventDefault(); ev.stopImmediatePropagation(); tafel(offen.e); }
     else if (!ev.target.closest?.(".kl-pop")) ev.stopImmediatePropagation();

@@ -10,7 +10,6 @@
   const ohneWdh = (l, alt) => { if (l.length < 2) return l[0]; let x; do x = zufall(l); while (x === alt); return x; };
   const ic = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
   const I = {
-    zu: ic('<path d="M6 6l12 12M18 6L6 18"/>'), voll: ic('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>'),
     links: ic('<path d="M15 6l-6 6 6 6"/>'), rechts: ic('<path d="M9 6l6 6-6 6"/>'),
     play: ic('<path d="M8 5.5v13l10.5-6.5z"/>'), pause: ic('<path d="M8 5v14M16 5v14"/>'),
     ton: ic('<path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>'),
@@ -399,22 +398,22 @@
   }
 
   /* ---------- Öffnen, Zeichnen, Bedienen ---------- */
-  /* opts.in = Container: eingebettet ins Tafeltool (js/klasse/aktiv.js). Die Ansicht ist auf den ganzen Bildschirm ausgelegt
-     und wird dort passend verkleinert, damit sie auch in einem Feld der Anordnung stimmt. */
+  /* opts.in = Container im Tafeltool (js/klasse/aktiv.js) – die einzige Tafelansicht der Aktivierungen. Die Ansicht ist auf den
+     ganzen Bildschirm ausgelegt und wird passend verkleinert, damit sie auch in einem Feld der Anordnung stimmt. */
   function oeffne(e, opts = {}) {
     schliesse();
-    S.e = e; S.modi = modi(e); S.ein = opts.in || null; if (!S.modi.length) return;
+    S.e = e; S.modi = modi(e); S.ein = opts.in || null; if (!S.modi.length || !S.ein) return;
     S.reiter = Math.min(lsGet("reiter." + e.id, 0), S.modi.length - 1);
     const el = S.el = document.createElement("div");
-    el.className = `klt w-${e.wirkung}${S.ein ? " eingebettet" : ""}`;
-    el.innerHTML = `<div class="klt-oben">${S.ein ? `<button class="klt-titel klt-wechsel" data-wechseln data-tip="Andere Aktivierung wählen">${esc(e.titel)}${ic('<path d="M7 10l5 5 5-5"/>')}</button>` : `<span class="klt-titel">${esc(e.titel)}</span>`}
+    el.className = `klt w-${e.wirkung} eingebettet`;
+    el.innerHTML = `<div class="klt-oben"><button class="klt-titel klt-wechsel" data-wechseln data-tip="Andere Aktivierung wählen">${esc(e.titel)}${ic('<path d="M7 10l5 5 5-5"/>')}</button>
         <nav class="klt-reiter">${S.modi.length > 1 ? S.modi.map(([n], i) => `<button data-reiter="${i}">${n}</button>`).join("") : ""}</nav>
         <button class="klt-k${S.ton ? " an" : ""}" data-ton data-tip="Vorlesen">${I.ton}</button>
-        ${S.ein ? "" : `<button class="klt-k" data-voll data-tip="Vollbild">${I.voll}</button><button class="klt-k" data-schliessen data-tip="Schließen (Esc)">${I.zu}</button>`}</div>
+</div>
       <div class="klt-buehne"></div>
       <button class="klt-pfeil links" data-zurueck aria-label="Zurück">${I.links}</button><button class="klt-pfeil rechts" data-vor aria-label="Weiter">${I.rechts}</button>
       <div class="klt-unten"></div>`;
-    if (S.ein) {
+    {
       S.ein.append(el);
       const passen = () => { if (!S.el || !S.ein) return; const w = S.ein.clientWidth, h = S.ein.clientHeight; if (!w || !h) return;
         const k = Math.min(w / innerWidth, h / innerHeight); // Zeichenfläche = Feld im Maßstab des Bildschirms: füllt das Feld ganz, Leisten sitzen an seinem Rand
@@ -432,7 +431,7 @@
       const mini = document.getElementById("kwMini"); if (mini) S.uhrBeob.observe(mini, { attributes: true, attributeFilter: ["hidden"], childList: true });
       S.beob = new ResizeObserver(passen); S.beob.observe(S.ein); S.passen = passen; passen();
       el.addEventListener("click", ev => { if (ev.target.closest("[data-wechseln]")) opts.wechseln?.(); });
-    } else { document.body.append(el); document.body.classList.add("klt-offen"); }
+    }
     el.addEventListener("click", klick);
     el.addEventListener("pointermove", wach); wach();
     reiter(S.reiter);
@@ -452,8 +451,6 @@
     if (!S.el) return;
     const b = $(".klt-buehne", S.el);
     const r = ev.target.closest("[data-reiter]"); if (r) { reiter(+r.dataset.reiter); return; }
-    if (ev.target.closest("[data-schliessen]")) { schliesse(); return; }
-    if (ev.target.closest("[data-voll]")) { document.fullscreenElement ? document.exitFullscreen() : S.el.requestFullscreen?.().catch(() => { }); return; }
     const tn = ev.target.closest("[data-ton]"); if (tn) { S.ton = !S.ton; lsSet("ton", S.ton); tn.classList.toggle("an", S.ton); if (!S.ton) speechSynthesis?.cancel(); return; }
     if (ev.target.closest("[data-nurhoeren]")) { const v = !lsGet("nurHoeren", false); lsSet("nurHoeren", v); ev.target.closest("[data-nurhoeren]").classList.toggle("an", v); if (v && !S.ton) { S.ton = true; lsSet("ton", true); $("[data-ton]", S.el).classList.add("an"); } return; }
     if (ev.target.closest("[data-aufloesen]")) { $(".klt-befehl", b)?.classList.remove("versteckt"); ev.target.closest("[data-aufloesen]").remove(); return; }
@@ -467,32 +464,26 @@
   function schliesse() {
     if (!S.el) return;
     S.aktiv?.stopp?.(); speechSynthesis?.cancel?.(); clearTimeout(S.ruheT);
-    if (!S.ein && document.fullscreenElement) document.exitFullscreen().catch(() => { });
     S.beob?.disconnect(); S.beob = null; S.uhrBeob?.disconnect(); S.uhrBeob = null; S.ein = null;
-    S.el.remove(); S.el = null; document.body.classList.remove("klt-offen");
+    S.el.remove(); S.el = null;
   }
   addEventListener("keydown", ev => {
     if (!S.el) return;
     if (ev.target.matches?.("input")) return;
     const b = $(".klt-buehne", S.el);
-    if (S.ein) {   // im Tafeltool: nur Leertaste/Enter, und nur wenn dieses Feld die Tasten hat (Pfeile, Ziffern, Esc gehören dem Tafeltool)
-      const fr = $(".klt-frage", S.el);
-      if (fr && (ev.key === "Enter" || ev.key === "Escape")) { ev.preventDefault(); ev.stopImmediatePropagation(); ev.key === "Enter" ? fr.ja() : fr.remove(); return; }
-      if ((ev.key === " " || ev.key === "Enter") && (!window.KL?.tastenFuer || KL.tastenFuer("aktiv"))) { ev.preventDefault(); ev.stopImmediatePropagation(); wach(); if (!S.aktiv.taste?.(" ", b)) S.aktiv.weiter?.(b, 1); }
-      return;
-    }
-    wach();
+    /* nur wenn dieses Feld die Tasten hat; Esc gehört dem Tafeltool (zurück zur Seite, von der man kam) */
     const fr = $(".klt-frage", S.el);
-    if (fr) { ev.preventDefault(); ev.stopImmediatePropagation(); if (ev.key === "Enter") fr.ja(); else if (ev.key === "Escape") fr.remove(); return; }
-    if (ev.key === "Escape") { ev.preventDefault(); ev.stopImmediatePropagation(); schliesse(); return; }
-    ev.stopImmediatePropagation();
-    if (/^[1-9]$/.test(ev.key) && +ev.key <= S.modi.length) { reiter(+ev.key - 1); return; }
-    if (ev.key === "ArrowRight") { ev.preventDefault(); S.aktiv.weiter?.(b, 1); return; }
-    if (ev.key === "ArrowLeft") { ev.preventDefault(); S.aktiv.weiter?.(b, -1); return; }
-    if (ev.key === " " || ev.key === "Enter") { ev.preventDefault(); if (!S.aktiv.taste?.(ev.key === "Enter" ? " " : ev.key, b)) S.aktiv.weiter?.(b, 1); }
+    if (fr && (ev.key === "Enter" || ev.key === "Escape")) { ev.preventDefault(); ev.stopImmediatePropagation(); ev.key === "Enter" ? fr.ja() : fr.remove(); return; }
+    if (window.KL?.tastenFuer && !KL.tastenFuer("aktiv")) return;
+    if (ev.ctrlKey || ev.altKey || ev.metaKey || $(".kw-ov") || $(".kw-pop")) return;
+    const tun = f => { ev.preventDefault(); ev.stopImmediatePropagation(); wach(); f(); };
+    if (/^[1-9]$/.test(ev.key) && +ev.key <= S.modi.length && S.modi.length > 1) return tun(() => reiter(+ev.key - 1));
+    if (ev.key === "ArrowRight" && S.aktiv.pfeile) return tun(() => S.aktiv.weiter?.(b, 1));
+    if (ev.key === "ArrowLeft" && S.aktiv.pfeile) return tun(() => S.aktiv.weiter?.(b, -1));
+    if (ev.key === " " || ev.key === "Enter") return tun(() => { if (!S.aktiv.taste?.(" ", b)) S.aktiv.weiter?.(b, 1); });
   }, true);
   addEventListener("resize", () => { if (!S.el) return; S.passen?.(); const f = $(".klt-folie", S.el); if (f) einpassen(f); const a = $(".klt-abc-text", S.el); if (a) einpassen(a, 24, 110); });
 
   /* Bildkarten (Pferderennen) und Symbole auch außerhalb der Tafel nutzbar */
-  window.KLTafel = { oeffne, schliesse, offen: () => !!S.el && !S.ein };
+  window.KLTafel = { oeffne, schliesse };
 })();
