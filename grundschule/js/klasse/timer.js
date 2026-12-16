@@ -280,7 +280,7 @@
   }
   /* Zifferblatt ziehen = Zeit einstellen (wie am echten Time Timer); die Skala bleibt beim Ziehen stehen */
   function ziehen(e) {
-    if (T.modus !== "ab" || T.laeuft) return;
+    if (T.modus !== "ab" || T.laeuft) { if (!(e.button > 0)) schieben(e); return; } // läuft die Zeit, verschiebt Ziehen die Uhr
     e.preventDefault();
     if (e.button > 0) return; // Rechtsklick öffnet das Menü
     const vorher = { dauer: T.dauer, rest: T.rest, fertig: T.fertig };
@@ -309,6 +309,87 @@
     ziehAbbruch = () => { ende(); Object.assign(T, vorher); zeichne(); };
     addEventListener("pointermove", setze); addEventListener("pointerup", los); addEventListener("pointercancel", los);
   }
+  /* ---------- Größe und Platz: die Uhr (mit Ziffern und Bild) lässt sich an den Ecken kleiner ziehen und am Griff verschieben,
+     damit daneben Platz zum Schreiben bleibt. Gespeichert (pro Klasse) als Größe s und Platz px/py (0 = ganz links/oben,
+     .5 = Mitte, 1 = ganz rechts/unten) – so passt es auf jedem Bildschirm und bleibt immer ganz im Feld. ---------- */
+  let lageBeob = null, greifT = 0;
+  const lage = () => { const l = E().lage; return l && l.s > 0 ? l : { s: 1, px: .5, py: .5 }; };
+  const zw01 = v => Math.max(0, Math.min(1, v));
+  function lageMessen() {
+    const b = el && $(".kw-buehne", el); if (!b) return null;
+    let l = 1e9, t = 1e9, r = -1e9, u = -1e9;
+    for (const k of b.children) {
+      if (k.classList.contains("kw-t-rahmen") || !k.offsetWidth || !k.offsetHeight) continue;
+      l = Math.min(l, k.offsetLeft); t = Math.min(t, k.offsetTop); r = Math.max(r, k.offsetLeft + k.offsetWidth); u = Math.max(u, k.offsetTop + k.offsetHeight);
+    }
+    return r > l && b.offsetWidth ? { b, W: b.offsetWidth, H: b.offsetHeight, l, t, w: r - l, h: u - t } : null;
+  }
+  /* Mitte des (verkleinerten) Inhalts im Feld */
+  const lageMitte = (m, L) => { const sw = m.w * L.s, sh = m.h * L.s; return [m.W - sw > 1 ? sw / 2 + L.px * (m.W - sw) : m.W / 2, m.H - sh > 1 ? sh / 2 + L.py * (m.H - sh) : m.H / 2]; };
+  function lageAnwenden() {
+    const m = lageMessen(); if (!m) return;
+    const L = lage(), s = L.s, [zx, zy] = lageMitte(m, L);
+    const tx = zx - (m.W / 2 + s * (m.l + m.w / 2 - m.W / 2)), ty = zy - (m.H / 2 + s * (m.t + m.h / 2 - m.H / 2));
+    m.b.style.transform = s === 1 && Math.abs(tx) < 1 && Math.abs(ty) < 1 ? "" : `translate(${tx.toFixed(1)}px,${ty.toFixed(1)}px) scale(${s.toFixed(4)})`;
+    m.b.style.setProperty("--ls", s.toFixed(4));
+    const ra = $(".kw-t-rahmen", m.b), P = 12 / s;
+    Object.assign(ra.style, { left: m.l - P + "px", top: m.t - P + "px", width: m.w + 2 * P + "px", height: m.h + 2 * P + "px" });
+    ra.classList.toggle("greif-unten", zy - m.h * s / 2 < 64 && zy + m.h * s / 2 < m.H - 8); // oben liegt die Werkzeugleiste: Griff dann unten
+    el.querySelector(".kw-timer").classList.toggle("verlegt", s < 1 || Math.abs(L.px - .5) > .002 || Math.abs(L.py - .5) > .002);
+  }
+  const lageSetzen = L => { E().lage = { s: +L.s.toFixed(4), px: +L.px.toFixed(4), py: +L.py.toFixed(4) }; lageAnwenden(); };
+  /* Bildschirm-Pixel je Layout-Pixel (falls die Tafel selbst skaliert ist) */
+  const lageFaktor = m => (m.b.getBoundingClientRect().width / (m.W * lage().s)) || 1;
+  function lageZug(e, bewege, kl) {
+    e.preventDefault(); e.stopPropagation();
+    const w = el.querySelector(".kw-timer"), vorher = { ...lage() }, hatte = !!E().lage;
+    w.classList.add("zieht", kl); clearTimeout(greifT); w.classList.add("greifbar");
+    const zug = ev => bewege(ev.clientX - e.clientX, ev.clientY - e.clientY);
+    const ende = () => { removeEventListener("pointermove", zug); removeEventListener("pointerup", los); removeEventListener("pointercancel", los); w.classList.remove("zieht", kl); ziehAbbruch = null; greifAus(1400); };
+    const los = () => { ende(); const L = lage(); if (L.s === 1 && L.px === .5 && L.py === .5) delete E().lage; speichern(); };
+    ziehAbbruch = () => { ende(); if (hatte) E().lage = vorher; else delete E().lage; lageAnwenden(); };
+    addEventListener("pointermove", zug); addEventListener("pointerup", los); addEventListener("pointercancel", los);
+  }
+  /* verschieben: rastet in der Mitte ein */
+  function schieben(e) {
+    const m = lageMessen(); if (!m) return;
+    const L0 = { ...lage() }, f = lageFaktor(m), rx = m.W - m.w * L0.s, ry = m.H - m.h * L0.s;
+    const achse = (p0, d, r) => { if (r <= 1) return .5; const p = zw01(p0 + d / f / r); return Math.abs(p - .5) * r < 10 ? .5 : p; };
+    lageZug(e, (dx, dy) => lageSetzen({ s: L0.s, px: achse(L0.px, dx, rx), py: achse(L0.py, dy, ry) }), "schiebt");
+  }
+  /* an einer Ecke ziehen: die gegenüberliegende Ecke bleibt stehen */
+  function groesse(e, ecke) {
+    const m = lageMessen(); if (!m) return;
+    const L0 = { ...lage() }, f = lageFaktor(m), [zx, zy] = lageMitte(m, L0);
+    const hx = ecke[1] === "o" ? 1 : -1, hy = ecke[0] === "s" ? 1 : -1;            // Richtung der gezogenen Ecke
+    const fx = zx - hx * m.w * L0.s / 2, fy = zy - hy * m.h * L0.s / 2;            // feste Ecke
+    const vx = hx * m.w * L0.s, vy = hy * m.h * L0.s, v2 = vx * vx + vy * vy;
+    const max = Math.min(1, (hx > 0 ? m.W - fx : fx) / m.w, (hy > 0 ? m.H - fy : fy) / m.h), min = Math.min(max, Math.max(.15, 96 / Math.min(m.w, m.h)));
+    lageZug(e, (dx, dy) => {
+      let s = L0.s * ((vx + dx / f) * vx + (vy + dy / f) * vy) / v2;
+      s = Math.max(min, Math.min(max, s)); if (s > .97 && max >= 1) s = 1;
+      const sw = m.w * s, sh = m.h * s, cx = fx + hx * sw / 2, cy = fy + hy * sh / 2;
+      lageSetzen({ s, px: m.W - sw > 1 ? zw01((cx - sw / 2) / (m.W - sw)) : .5, py: m.H - sh > 1 ? zw01((cy - sh / 2) / (m.H - sh)) : .5 });
+    }, "skaliert");
+  }
+  /* Rahmen mit Griffen: erscheint, sobald Maus oder Finger auf der Uhr sind, und geht kurz danach wieder weg */
+  function greifAus(ms) { clearTimeout(greifT); greifT = setTimeout(() => el?.querySelector(".kw-timer")?.classList.remove("greifbar"), ms); }
+  function lageBinden() {
+    const b = $(".kw-buehne", el), ra = $(".kw-t-rahmen", el), w = el.querySelector(".kw-timer");
+    b.addEventListener("pointerover", e => { if (e.target === b) { if (!w.classList.contains("zieht")) greifAus(500); } else { clearTimeout(greifT); w.classList.add("greifbar"); } });
+    b.addEventListener("pointerleave", e => { if (!w.classList.contains("zieht")) greifAus(e.pointerType === "touch" ? 2600 : 500); });
+    ra.onpointerdown = e => {
+      if (e.button > 0) return;
+      const ecke = e.target.closest("[data-e]"), greif = e.target.closest(".kw-t-greif");
+      if (ecke) groesse(e, ecke.dataset.e); else if (greif) schieben(e);
+    };
+    $(".kw-t-greif", ra).ondblclick = () => { delete E().lage; speichern(); w.classList.add("zurueck"); lageAnwenden(); setTimeout(() => w.classList.remove("zurueck"), 320); };
+    lageBeob?.disconnect();
+    lageBeob = new ResizeObserver(() => lageAnwenden());
+    [b, ...b.children].forEach(k => k.classList.contains("kw-t-rahmen") || lageBeob.observe(k));
+    lageAnwenden();
+  }
+
   function einstellungen(knopf) {
     KL.pop(knopf, `<div class="kw-pop-titel">Timer</div>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="ton" ${E().ton ? "checked" : ""}><span></span>Gong am Ende</label>
@@ -499,6 +580,7 @@
           <div class="kw-t-jetzt"></div>
           <div class="kw-t-uhr"></div>
           <div class="kw-t-anzeige"><div class="kw-t-zahl"></div><div class="kw-t-info"></div></div>
+          <div class="kw-t-rahmen" aria-hidden="true"><b class="kw-t-greif">${ic('<circle cx="9" cy="7" r="1.3" fill="currentColor" stroke="none"/><circle cx="15" cy="7" r="1.3" fill="currentColor" stroke="none"/><circle cx="9" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="15" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="9" cy="17" r="1.3" fill="currentColor" stroke="none"/><circle cx="15" cy="17" r="1.3" fill="currentColor" stroke="none"/>')}</b><i data-e="nw"></i><i data-e="no"></i><i data-e="sw"></i><i data-e="so"></i></div>
         </div>
         <div class="kw-dock">
           <div class="kw-seg kw-t-modus"><button data-modus="ab">Timer</button><button data-modus="auf">Stoppuhr</button></div>
@@ -520,6 +602,7 @@
       $("#kwTEinst", el).onclick = ev => einstellungen(ev.currentTarget);
       $(".kw-t-zahl", el).onclick = eintippen;
       $(".kw-t-uhr", el).onpointerdown = ziehen;
+      lageBinden();
       hoerer = was => { zeichne(); if (was === "ende" && E().ton) KL.gong(); };
       T.hoerer.add(hoerer);
       taste = e => {
@@ -532,7 +615,7 @@
       document.addEventListener("keydown", taste);
       zeichne();
     },
-    weg() { T.hoerer.delete(hoerer); document.removeEventListener("keydown", taste); el = null; },
+    weg() { lageBeob?.disconnect(); lageBeob = null; clearTimeout(greifT); T.hoerer.delete(hoerer); document.removeEventListener("keydown", taste); el = null; },
   });
   /* Ende auch hören, wenn man gerade woanders ist */
   T.hoerer.add(was => { if (was === "ende" && !KL.sichtbar("timer") && E().ton) gong(); });

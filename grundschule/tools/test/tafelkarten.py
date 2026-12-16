@@ -31,7 +31,7 @@ PRUEF = """() => {
     if (!box) continue;
     const B = box.getBoundingClientRect();
     for (const x of box.querySelectorAll("*")) {
-      if (x.closest(".kw-stift-ebene, .kw-dock, [hidden]") || !x.getClientRects().length) continue;
+      if (x.closest(".kw-stift-ebene, .kw-dock, .kw-t-rahmen, [hidden]") || !x.getClientRects().length) continue;
       const cs = getComputedStyle(x); if (cs.visibility === "hidden" || cs.display === "none" || +cs.opacity === 0) continue;
       let r = x.getBoundingClientRect(); if (r.width < 2 || r.height < 2) continue;
       let l = r.left, t = r.top, rr = r.right, u = r.bottom;
