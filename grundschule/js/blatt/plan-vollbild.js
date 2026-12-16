@@ -409,42 +409,87 @@ function spaltenPop(knopf) {
   });
 }
 function druckPop(knopf) {
-  const b = B(), mehr = wp(b) && AB.planWoche.liste(b).length;
+  const mehr = wp(B()) && wochenQuellen().anzahl > 1;
   auswahlPop(knopf, `<button data-w="drucken"><b>${ic("drucker", 15)} Drucken</b><small>Strg+P</small></button><button data-w="pdf"><b>${ic("pdf", 15)} Als PDF</b></button><button data-w="word"><b>${ic("word", 15)} Als Word-Datei</b></button>
-    ${mehr ? `<button data-w="wochen"><b>${ic("verlauf", 15)} Mehrere Wochen …</b><small>drucken oder als PDF</small></button>` : ""}`, w => {
+    ${mehr ? `<button data-w="wochen"><b>${ic("verlauf", 15)} Wochenpläne drucken …</b><small>mehrere Wochen und Klassen</small></button>` : ""}`, w => {
     if (w === "wochen") return wochenDruckPop(knopf);
     if (w === "drucken") W.ctx.drucken?.("blatt"); else W.ctx.exportieren?.(w, "blatt");
   });
 }
-/* mehrere Wochen auf einmal: je gewählter Woche das Blatt mit deren Liste, hintereinander */
+
+/* ---------- Wochenpläne drucken: laufende und kommende Wochen, aus allen Blättern mit Wochenplan ---------- */
+const hatInhalt = z => AB.pipeZeilen(z, 6).some(t => t.slice(0, AB.PLAN_ID).some(v => String(v || "").trim()));
+const wocheHeute = () => { const h = new Date(); h.setHours(12); const t = h.getDay(); h.setDate(h.getDate() + (t === 6 ? 2 : t === 0 ? 1 : 1 - t)); return AB.planWoche.iso(h); };
+/* je Blatt: welche Wochen (ab der laufenden) eine Liste haben */
+function wochenQuellen() {
+  const ab = wocheHeute(), d0 = doc(), docs = [d0, ...(window.ABSpeicher?.liste?.() || []).filter(x => x.id !== d0.id)];
+  const quellen = [];
+  for (const d of docs) {
+    const wochen = new Set();
+    for (const x of (d.bs || []).filter(y => y.typ === "wochenplan")) {
+      const k = AB.planWoche.iso(AB.planWoche.montag(x));
+      if (k >= ab && hatInhalt(x.zeilen)) wochen.add(k);
+      for (const [k2, p] of Object.entries(x.plaene || {})) if (k2 >= ab && hatInhalt(p.zeilen)) wochen.add(k2);
+    }
+    if (wochen.size) quellen.push({ d, wochen, dieses: d === d0 });
+  }
+  quellen.sort((a, b) => b.dieses - a.dieses || (+a.d.s?.klasse || 9) - (+b.d.s?.klasse || 9) || String(a.d.name || "").localeCompare(String(b.d.name || ""), "de"));
+  const alle = [...new Set(quellen.flatMap(q => [...q.wochen]))].sort();
+  return { ab, quellen, wochen: alle, anzahl: quellen.reduce((n, q) => n + q.wochen.size, 0) };
+}
 function wochenDruckPop(knopf) {
   $(".pv-pop")?.remove();
-  const b = B(), jetzt = AB.planWoche.iso(AB.planWoche.montag(b));
-  const alle = [{ k: jetzt, text: b.woche || AB.planWoche.text(AB.planWoche.montag(b)) }, ...AB.planWoche.liste(b)].sort((x, y) => x.k.localeCompare(y.k));
-  const pop = document.createElement("div"); pop.className = "pv-pop pv-wpop";
-  pop.innerHTML = `<span class="pv-lbl">Wochen drucken</span>${alle.map(x => `<label class="pv-wk"><input type="checkbox" value="${x.k}" ${x.k >= jetzt ? "checked" : ""}><span>${esc(x.text)}</span></label>`).join("")}
-    <div class="pv-wk-knoepfe"><button class="pv-knopf" data-w="pdf">${ic("pdf", 15)}PDF</button><button class="pv-fertig" data-w="drucken">${ic("drucker", 15)} Drucken</button></div>`;
+  const Q = wochenQuellen(), gezeigt = AB.planWoche.iso(AB.planWoche.montag(B()));
+  const wahlW = new Set([Q.wochen.includes(gezeigt) ? gezeigt : Q.wochen[0]]), aus = new Set();
+  const kwVon = k => { const [j, m, t] = k.split("-").map(Number); return new Date(j, m - 1, t); };
+  const wText = k => k === Q.ab ? "Diese Woche" : "KW " + AB.planWoche.kw(kwVon(k));
+  const daten = k => AB.planWoche.text(kwVon(k)).replace(/^\s*KW\s*\d+\s*·\s*/, "");
+  const pop = document.createElement("div"); pop.className = "pv-pop pv-wpop pv-wdruck";
   document.body.appendChild(pop);
-  const r = knopf.getBoundingClientRect(); pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.right - pop.offsetWidth)) + "px"; pop.style.top = r.bottom + 6 + "px";
+  const zeige = () => {
+    const sel = Q.quellen.map(q => ({ q, n: [...wahlW].filter(k => q.wochen.has(k)).length }));
+    const an = sel.filter(x => x.n && !aus.has(x.q.d.id)), zahl = an.reduce((s, x) => s + x.n, 0);
+    pop.innerHTML = `<span class="pv-lbl">Wochenpläne drucken</span>
+      <div class="pv-wd-wochen">${Q.wochen.map(k => `<button data-wk="${k}" class="${wahlW.has(k) ? "an" : ""}"><b>${wText(k)}</b><small>${esc(daten(k))}</small></button>`).join("")}</div>
+      <span class="pv-lbl">Pläne${sel.filter(x => x.n).length > 1 ? `<button class="pv-wd-alle" data-alle>${an.length === sel.filter(x => x.n).length ? "keine" : "alle"}</button>` : ""}</span>
+      <div class="pv-wd-plaene">${sel.map(({ q, n }) => `<label class="pv-wk${n ? "" : " aus"}"><input type="checkbox" data-q="${q.d.id}" ${n && !aus.has(q.d.id) ? "checked" : ""} ${n ? "" : "disabled"}>
+        <span><b>${esc(q.d.name || q.d.s?.titel || "Arbeitsblatt")}</b><small>${[q.dieses ? "dieses Blatt" : "", q.d.s?.klasse ? "Klasse " + q.d.s.klasse : "", n ? (wahlW.size > 1 ? `${n} ${n === 1 ? "Woche" : "Wochen"}` : "") : "keine Liste für diese Woche"].filter(Boolean).map(esc).join(" · ")}</small></span></label>`).join("")}</div>
+      <div class="pv-wk-knoepfe"><button class="pv-knopf" data-w="pdf" ${zahl ? "" : "disabled"}>${ic("pdf", 15)}PDF</button><button class="pv-fertig" data-w="drucken" ${zahl ? "" : "disabled"}>${ic("drucker", 15)} Drucken${zahl > 1 ? ` (${zahl})` : ""}</button></div>`;
+    const r = knopf.getBoundingClientRect();
+    pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.right - pop.offsetWidth)) + "px";
+    pop.style.top = Math.max(8, Math.min(r.bottom + 6, innerHeight - pop.offsetHeight - 8)) + "px";
+  };
+  zeige();
   const zuP = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); };
   const aussen = e => { if (!pop.contains(e.target)) zuP(); };
+  pop.onchange = e => { const q = e.target.dataset.q; if (q) { if (e.target.checked) aus.delete(q); else aus.add(q); zeige(); } };
   pop.onclick = e => {
+    const wk = e.target.closest("[data-wk]")?.dataset.wk;
+    if (wk) { if (wahlW.has(wk) && wahlW.size > 1) wahlW.delete(wk); else wahlW.add(wk); return zeige(); }
+    if (e.target.closest("[data-alle]")) { const moegl = Q.quellen.filter(q => [...wahlW].some(k => q.wochen.has(k))); if (moegl.some(q => aus.has(q.d.id))) aus.clear(); else moegl.forEach(q => aus.add(q.d.id)); return zeige(); }
     const w = e.target.closest("[data-w]")?.dataset.w; if (!w) return;
-    const keys = $$("input:checked", pop).map(i => i.value); if (!keys.length) return;
+    const auftraege = [...wahlW].sort().flatMap(k => Q.quellen.filter(q => q.wochen.has(k) && !aus.has(q.d.id)).map(q => ({ d: q.d, k })));
+    if (!auftraege.length) return;
     zuP();
-    const seiten = wochenSeiten(keys);
+    const seiten = wochenSeiten(auftraege);
     if (w === "drucken") W.ctx.drucken?.("blatt", seiten); else W.ctx.exportieren?.("pdf", "blatt", seiten);
   };
   setTimeout(() => document.addEventListener("pointerdown", aussen, true));
 }
-function wochenSeiten(keys) {
-  const d = doc(), b = B(), jetzt = AB.planWoche.iso(AB.planWoche.montag(b)), out = { svgs: [], dims: [] };
-  keys.forEach((k, n) => {
-    const c = JSON.parse(JSON.stringify(d)), x = c.bs.find(y => y.id === W.id);
-    if (k !== jetzt) { const p = b.plaene?.[k]; if (!p) return; x.zeilen = p.zeilen; if (p.leer !== undefined) x.leer = p.leer; const [j, m, t] = k.split("-").map(Number); x.woche = AB.planWoche.text(new Date(j, m - 1, t)); }
+/* je Auftrag (Blatt + Woche): das Blatt mit der Liste dieser Woche, alle hintereinander */
+function wochenSeiten(auftraege) {
+  const out = { svgs: [], dims: [] };
+  auftraege.forEach(({ d, k }, n) => {
+    const c = JSON.parse(JSON.stringify(d));
+    for (const x of c.bs.filter(y => y.typ === "wochenplan")) {
+      if (AB.planWoche.iso(AB.planWoche.montag(x)) === k) continue;
+      const p = x.plaene?.[k];
+      x.zeilen = p ? p.zeilen : ""; if (p?.leer !== undefined) x.leer = p.leer;
+      const [j, m, t] = k.split("-").map(Number); x.mo = k; x.woche = AB.planWoche.text(new Date(j, m - 1, t));
+    }
     const L = AB.layout(c, { loes: false });
     L.seiten.forEach(p => { out.svgs.push(AB.seiteSvg(L, p, c, { id: "w" + n + "s" + p.nr })); out.dims.push([p.W || L.W, p.H || L.H]); });
-    out.W = L.W; out.H = L.H;
+    out.W ||= L.W; out.H ||= L.H;
   });
   return out;
 }

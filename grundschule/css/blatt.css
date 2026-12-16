@@ -2247,3 +2247,20 @@ button.pv-kz.eigen:hover{background:var(--flaeche);color:var(--akzent)}
 .pv-wpop .pv-wk-knoepfe button{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:32px;padding:0 13px;font:700 13px Nunito}
 .pv-wpop .pv-wk-knoepfe .pv-fertig{background:var(--akzent);color:#fff}
 .pv-wpop .pv-wk-knoepfe .pv-knopf{background:var(--flaeche);color:var(--grau)}
+/* Wochenpläne drucken: Wochen als Chips, darunter alle Blätter mit Wochenplan */
+.pv-wdruck{width:340px;max-width:calc(100vw - 16px)}
+.pv-wdruck .pv-lbl{display:flex;align-items:center;justify-content:space-between;margin-top:4px}
+.pv-wd-wochen{display:flex;flex-wrap:wrap;gap:6px;padding:2px 2px 8px}
+.pv-wpop .pv-wd-wochen button{display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:5px 10px;border-radius:9px;background:var(--flaeche);color:var(--grau);border:1.5px solid transparent;line-height:1.2}
+.pv-wpop .pv-wd-wochen button b{font:800 12.5px Nunito}
+.pv-wpop .pv-wd-wochen button small{font:600 11px Nunito;opacity:.8}
+.pv-wpop .pv-wd-wochen button.an{color:var(--akzent);border-color:var(--akzent);background:color-mix(in srgb,var(--akzent) 8%,var(--flaeche))}
+.pv-wd-plaene{max-height:min(46vh,340px);overflow-y:auto;scrollbar-width:thin}
+.pv-wdruck .pv-wk{align-items:flex-start}
+.pv-wdruck .pv-wk input{margin-top:2px;flex:none}
+.pv-wdruck .pv-wk>span{display:flex;flex-direction:column;min-width:0}
+.pv-wdruck .pv-wk b{font:700 13.5px Nunito;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pv-wdruck .pv-wk small{font:600 11.5px Nunito;color:var(--grau)}
+.pv-wdruck .pv-wk.aus{opacity:.45;cursor:default}
+.pv-wpop .pv-wd-alle{padding:0 4px;font:700 11.5px Nunito;color:var(--akzent);text-transform:none;letter-spacing:0;background:none}
+.pv-wpop .pv-wk-knoepfe button:disabled{opacity:.45;cursor:default}
