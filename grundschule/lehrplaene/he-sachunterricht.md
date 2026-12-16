@@ -2,7 +2,7 @@
 land: he
 fach: sachunterricht
 stand: Kerncurriculum Hessen Primarstufe Sachunterricht (2011), Bildungsstandards und Inhaltsfelder am Ende der Jahrgangsstufe 4
-url: https://ltdata1.informatik.uni-hamburg.de/HCDS/EDU/pdfs/SU_0701_HE_GrS.pdf
+url: https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kc_sachunterricht_prst_2011.pdf
 apa_hrsg: Hessisches Kultusministerium
 apa_jahr: 2011
 apa_titel: Bildungsstandards und Inhaltsfelder – Das neue Kerncurriculum für Hessen. Primarstufe: Sachunterricht

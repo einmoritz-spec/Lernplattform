@@ -2,7 +2,7 @@
 land: he
 fach: deutsch
 stand: Kerncurriculum Hessen Primarstufe Deutsch (2011), Bildungsstandards und Inhaltsfelder am Ende der Jahrgangsstufe 4
-url: https://edumedia-depot.gei.de/bitstream/handle/11163/786/720505682_2011_A.pdf?sequence=2
+url: https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kc_deutsch_prst_2011_1.pdf
 apa_hrsg: Hessisches Kultusministerium
 apa_jahr: 2011
 apa_titel: Bildungsstandards und Inhaltsfelder – Das neue Kerncurriculum für Hessen. Primarstufe: Deutsch
