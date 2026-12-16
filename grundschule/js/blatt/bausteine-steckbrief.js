@@ -226,7 +226,7 @@ function kKopf(cd, w, fs, P, ngCap) {
       let yy = y + ph + g1;
       s += nm.zeichne(x, yy); yy += nm.h + .4;
       if (latH) s += txt(x, yy + latSz * PT * .95, cd.latein, { fam: "Serif4", size: latSz, i: true, farbe: KGRAU, ohneHilfe: true });
-      return s;
+      return kZk("kopf", "Name", s);
     },
   };
 }
@@ -264,6 +264,9 @@ function kLabelBreite(rows, W, fs, P) {
   return Math.min(W * .36, Math.max(wort, Math.min(voll, W * .28))) + fs * PT * 1.1;
 }
 
+/* Zettel-Anker: ein Zettel an diesem Teil hängt an genau dieser Art (und diesem Kasten), egal wo und wie groß sie auf dem Blatt steht – gemeinsam/zettel.js */
+const kZk = (k, name, inhalt, attr = "") => `<g data-zk="${kEsc(String(k).replace(/\//g, "∕"))}" data-zk-name="${kEsc(name)}"${attr ? " " + attr : ""}>${inhalt}</g>`;
+
 /* Wusstest-du-Kasten mit Glühbirne */
 function kBox(text, w, fs, P, hMin = 0) {
   const c = P.c, p = fs * PT * .75, bw = fs * PT * 1.5;
@@ -272,8 +275,8 @@ function kBox(text, w, fs, P, hMin = 0) {
   return {
     h, nat: t.h + 2 * p,
     zeichne(x, y, hh = h) {
-      return S.rect(x, y, w, hh, { fill: KTINT, farbe: "none", rx: 2.4 }) + kSym(kGlühbirne, x + p, y + (hh - bw) / 2, bw, KG, 1.7)
-        + `<g transform="translate(${r2(x + p + bw + p * .4)} ${r2(y + (hh - t.h) / 2)})">${t.svg}</g>`;
+      return kZk("wusst", "Wusstest du?", S.rect(x, y, w, hh, { fill: KTINT, farbe: "none", rx: 2.4 }) + kSym(kGlühbirne, x + p, y + (hh - bw) / 2, bw, KG, 1.7)
+        + `<g transform="translate(${r2(x + p + bw + p * .4)} ${r2(y + (hh - t.h) / 2)})">${t.svg}</g>`);
     },
   };
 }
@@ -295,7 +298,8 @@ function kBildSvg(it, x, y) {
   return `<clipPath id="${id}"><rect x="${r2(x)}" y="${r2(y)}" width="${r2(it.w)}" height="${r2(it.h)}" rx="1.6"/></clipPath><image href="${it.f.src}" x="${r2(x)}" y="${r2(y)}" width="${r2(it.w)}" height="${r2(it.h)}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/>`;
 }
 /* Foto-Fläche: Block mittig auf ruhiger Fläche; „ohne Foto“: Rahmen zum Malen im gleichen Format */
-function kFoto(cd, bb, x, y, w, h, P, oben) {
+function kFoto(...a) { return kZk("foto", "Foto", kFotoRoh(...a)); }
+function kFotoRoh(cd, bb, x, y, w, h, P, oben) {
   let s = "";
   if (P.modus === "ohnefoto") {
     const r = cd.fotos[0]?.r || 16 / 9, bw = Math.min(w, h * r), bh = bw / r, bx = x + (w - bw) / 2, by = y + (h - bh) / 2;
@@ -372,7 +376,7 @@ function kZelle(r, w, fs, P, stil, lw) {
         const y0 = y + (hh - zh) / 2 + pad;
         s += lab.zeichne(x, y0) + `<g transform="translate(${r2(x)} ${r2(y0 + lab.h + lg)})">${vsvg}</g>`;
       }
-      return s;
+      return kZk("feld:" + r.k, r.label, s);
     },
   };
 }
@@ -577,7 +581,7 @@ function kartenRender(d, c, l) {
         s += txt(inset + 7.5, cellH - inset + .9, ht, { fam: KFAM, size: 6, farbe: "#d9822b", ohneTx: true, ohneHilfe: true });
       }
       if (false) s += txt(0, 0, [weg.length && "Kein Platz: " + weg.join(", ") + " entfällt", lin && "Lineatur passt nicht: " + lin].filter(Boolean).join(" · "), { fam: KFAM, size: 6, farbe: "#d9822b", ohneTx: true, ohneHilfe: true });
-      svg += `<g transform="translate(${r2(x)} ${r2(y)})">${s}</g>`;
+      svg += kZk("sb:" + cd.id, "Steckbrief " + cd.name, s, `transform="translate(${r2(x)} ${r2(y)})"`);
     });
     if (quelle) { const q = kQuellenZeile(chunk, c.w, P); svg += txt(0, y0 + Hp - .9, q.t, { fam: KFAM, size: q.sz, farbe: KGRAU, ohneTx: true, ohneHilfe: true }); }
   }
@@ -776,7 +780,7 @@ if (ST) {
       fest.yBild = Math.max(...zeichne(undefined, fest).map(r => r.yTab));
       let reihe = zeichne(undefined, fest), h = Math.max(...reihe.map(r => r.h));
       if (h > frei(z)) { const g = Math.max(25, e.gr - (h - frei(z))); reihe = zeichne(g, fest); h = Math.max(...reihe.map(r => r.h)); }
-      reihe.forEach((r, k) => { svg += `<g transform="translate(${r2(k * (w + gap))} ${r2(y)})">${r.svg}</g>`; });
+      reihe.forEach((r, k) => { svg += kZk("sb:" + teil[k].id, "Steckbrief " + teil[k].name, r.svg, `transform="translate(${r2(k * (w + gap))} ${r2(y)})"`); });
       y += h; br.push(y); y += 7;
     }
     y -= 7;

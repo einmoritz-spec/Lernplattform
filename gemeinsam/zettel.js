@@ -54,6 +54,32 @@
   const sichtbar = el => { const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
   const qs = v => '"' + String(v).replace(/\\/g, "\\\\").replace(/"/g, '\\"') + '"';
 
+  /* ---------- feste Anker: Kästen mit data-zk (z. B. ein Steckbrief, sein „Wusstest du?“-Kasten, eine Karte im Arten-Browser)
+     Ein Zettel daran hängt an genau diesem Inhalt, egal wo, wie groß oder an welcher Stelle er gerade gezeigt wird.
+     Schlüssel = data-zk aller Vorfahren, z. B. „sb:tpw-gelbe-teichrose/wusst“. */
+  const zkKey = el => { const k = []; for (let e = el; e && e !== document.body; e = e.parentElement) if (e.dataset?.zk) k.unshift(e.dataset.zk); return k.join("/"); };
+  const zkFinde = (key, scope = document) => { const last = key.split("/").pop(); return $$(`[data-zk=${qs(last)}]`, scope).filter(e => !inEbene(e) && zkKey(e) === key); };
+  const zkName = el => { const t = []; for (let e = el; e && e !== document.body; e = e.parentElement) if (e.dataset?.zkName) t.unshift(e.dataset.zkName); return t.join(" › "); };
+  /* der kleinste feste Kasten eines Bausteins (SVG) unter dem Punkt */
+  function zkBei(bs, x, y) {
+    const g = bs.closest(".ab-seite")?.querySelector(`svg g[data-b=${qs(bs.dataset.id)}]`); if (!g) return null;
+    let best = null, ba = Infinity;
+    for (const e of g.querySelectorAll("[data-zk]")) {
+      const r = e.getBoundingClientRect();
+      if (!r.width || !r.height || x < r.left || x > r.right || y < r.top || y > r.bottom) continue;
+      if (flaeche(r) < ba) { ba = flaeche(r); best = e; }
+    }
+    return best;
+  }
+  /* Lage des Zettels zum Kasten; bei festen Ankern auch zu den umgebenden Kästen (falls der innere einmal fehlt, z. B. kein Platz für „Wusstest du?“) */
+  function lage(a, el, x, y) {
+    const r = el.getBoundingClientRect();
+    a.fx = r.width ? (x - r.left) / r.width : 0; a.fy = r.height ? (y - r.top) / r.height : 0;
+    if (a.k !== "zk") return;
+    a.zp = [];
+    for (let e = el.parentElement; e && e !== document.body; e = e.parentElement) if (e.dataset?.zk) { const q = e.getBoundingClientRect(); a.zp.push([zkKey(e), q.width ? (x - q.left) / q.width : 0, q.height ? (y - q.top) / q.height : 0]); }
+  }
+
   /* ---------- der genaue Kasten ---------- */
   let mut = 0; // zählt DOM-Änderungen, damit gemerkte Kästen neu gesucht werden
   const LAYOUT = "html, body, main, #haupt, .seite, .inhalt, .mit-leiste, .abschnitt, .text, .raster, #abMitte, #abSeiten, .ab-seiten, #abEig, .ab-eig-inhalt, #abBib, .ab-editor, #abRahmen";
@@ -115,7 +141,9 @@
     const bib = !bs && hit.closest(".ab-bib-el[data-typ]");
     const seite = !bs && !bib && hit.closest("#abSeiten .ab-seite[data-seite]");
     const pdfS = !bs && !bib && !seite && hit.closest(".pl-seite[id]");   // eingebauter PDF-Leser: klebt an der PDF-Seite, egal von wo geöffnet
-    if (bs) {
+    const zk = bs && zkBei(bs, x, y);
+    if (zk) { ziel = base = zk; a = { k: "zk", zk: zkKey(zk), typ: bs.dataset.typ, r: "ab", base: "", p: [] }; }
+    else if (bs) {
       const typ = bs.dataset.typ, bid = bs.dataset.id;
       const gleiche = $$(`#abSeiten .ab-bs[data-typ=${qs(typ)}]:not(.fortsetzung)`), teile = $$(`#abSeiten .ab-bs[data-id=${qs(bid)}]`);
       base = bs; ziel = kastenBei(bs, x, y) || bs;
@@ -135,9 +163,11 @@
       /* liegt der Punkt außerhalb eines abschneidenden Rahmens dieses Kastens, würde der Zettel dort nie sichtbar – dann an den Seitenbereich */
       const ausserhalb = el => { let p = el.parentElement; while (p && p !== cont.parentElement && p !== document.body) { const st = getComputedStyle(p); if (/(auto|scroll|hidden|clip)/.test(st.overflowX + st.overflowY)) { const q = p.getBoundingClientRect(); if (x < q.left || x > q.right || y < q.top || y > q.bottom) return true; } p = p.parentElement; } return false; };
       if (ziel !== cont && ausserhalb(ziel)) ziel = cont;
-      base = idVorfahr(ziel);
+      const fest = ziel.closest("[data-zk]");   // z. B. Karte im Arten-Browser: klebt an dieser Art, egal wo sie gerade steht
+      base = fest || idVorfahr(ziel);
       const p = pfad(base, ziel);
-      a = { k: "el", r: "", base: basisSel(base), p, tx: p.length ? abdruck(ziel) : null, tag: ziel.tagName.toLowerCase() };
+      a = { k: "el", r: "", base: fest ? "" : basisSel(base), p, tx: p.length ? abdruck(ziel) : null, tag: ziel.tagName.toLowerCase() };
+      if (fest) a.zk = zkKey(fest);
       if (ziel.closest("#abEig")) { a.k = "eig"; a.ctx = gewaehltTyp(); a.r = "ab"; }
       else if (ziel.closest("#abPlaner")) a.r = ziel.closest("#pvTab, #pvKarten, #pvVor") ? rk() : "ab";   // Inhalt des Plans gehört zum Blatt, Bedienung zum Editor
       else if (ziel.closest("#abRahmen")) a.r = "ab";
@@ -147,14 +177,14 @@
       }
       else a.r = rk();
     }
-    const r = ziel.getBoundingClientRect();
-    a.fx = r.width ? (x - r.left) / r.width : 0; a.fy = r.height ? (y - r.top) / r.height : 0;
+    lage(a, ziel, x, y);
     return { a, ziel, klein: !!ziel.closest("aside, nav, #leiste, .gs-menue, .ab-band, .ab-leiste, .ab-kopf, .overlay") };
   }
 
   function woVon(a, ziel) {
     const kurz = s => s ? "„" + (s.length > 44 ? s.slice(0, 42).trim() + " …" : s) + "“" : "";
     const txt = el => (el?.textContent || "").replace(/\s+/g, " ").trim();
+    if (a.k === "zk") return { g: "Arbeitsblatt · Aufgabenformate", d: (zkName(ziel) || typName(a.typ)) + " · in allen Blättern" };
     if (a.k === "fmt") return { g: "Arbeitsblatt · Aufgabenformate", d: typName(a.typ) + (a.sub ? " · am Kasten" : "") + " · in allen Blättern" };
     if (a.k === "bib") return { g: "Arbeitsblatt · Bausteinliste", d: txt(ziel).slice(0, 60) };
     if (a.k === "eig") {
@@ -176,6 +206,7 @@
     const fach = txt($("#reiter a.aktiv, #tabs .active")), titel = txt($("#haupt h1") || $("#haupt .bereich-titel h2") || $("main h1"));
     /* Kästen mit Überschrift heißen wie ihre Überschrift; Bilder nach ihrem Alternativtext */
     const nameVon = el => txt(el.querySelector?.("h1, h2, h3, h4, strong")) || (el.innerText || "").replace(/\s+/g, " ").trim() || el.getAttribute?.("alt") || el.getAttribute?.("aria-label") || "";
+    if (a.zk) { const nm = zkName(ziel); if (nm) return { g: [fach, titel].filter(Boolean).join(" › ") || "Startseite", d: nm }; }
     const abs = ziel.closest(".abschnitt");
     const absName = abs ? txt(abs.querySelector("h2")) : "";
     return { g: [fach, titel].filter(Boolean).join(" › ") || "Startseite", d: [absName, a.p.length && nameVon(ziel) ? "neben " + kurz(nameVon(ziel)) : ""].filter(Boolean).join(" · ") || "auf der Seite" };
@@ -186,6 +217,12 @@
     if (n.fest) return document.body.classList.contains("nur-tafel") ? [] : [{ el: document.documentElement, weg: false, fest: true, rect: vollbild }];
     const a = n.a; if (!passt(a.r)) return [];
     if (a.k === "eig" && gewaehltTyp() !== a.ctx) return [];
+    if (a.k === "zk") {   // überall, wo genau dieser Inhalt auf dem Blatt steht
+      const sc = $("#abSeiten") || document, da = zkFinde(a.zk, sc);
+      if (da.length) return da.map(el => ({ el, weg: false }));
+      for (const [i, [k, fx, fy]] of (a.zp || []).entries()) { const l = zkFinde(k, sc); if (l.length) return l.map(el => ({ el, weg: false, fx, fy, lv: i + 1 })); }
+      return [];
+    }
     if (a.k === "fmt") {
       let teile = a.bid ? $$(`#abSeiten .ab-bs[data-id=${qs(a.bid)}]`) : [];
       if (!teile.length) { // anderes Blatt: der n-te Baustein dieser Art
@@ -201,7 +238,7 @@
       return [{ el: part, weg: false, rect: () => { const r = part.getBoundingClientRect(); return { left: r.left + sub.x * r.width, top: r.top + sub.y * r.height, width: sub.w * r.width, height: sub.h * r.height }; } }];
     }
     let bases;
-    try { bases = [$(a.base)].filter(Boolean); } catch { return []; } // Format: am ersten Baustein dieser Art auf dem Blatt
+    try { bases = a.zk ? zkFinde(a.zk) : [$(a.base)].filter(Boolean); } catch { return []; } // Format: am ersten Baustein dieser Art auf dem Blatt
     const out = [];
     for (const b of bases) {
       let el = folge(b, a.p || []), weg = false;
@@ -344,7 +381,7 @@
     d.classList.toggle("zu", !!n.zu); d.classList.toggle("fest", !!n.fest);
     const pin = $(".zt-pin", d); pin.classList.toggle("an", !!n.fest); pin.dataset.ztTip = TIP_PIN[n.fest ? 1 : 0]; pin.setAttribute("aria-label", n.fest ? "Lösen" : "Am Bildschirm anheften");
     $$(".zt-farbe", d).forEach(b => b.classList.toggle("an", +b.dataset.f === (n.c || 0)));
-    const fuss = $(".zt-fuss", d); fuss.textContent = n.a.k === "fmt" ? typName(n.a.typ) + " · alle Blätter" : "";
+    const fuss = $(".zt-fuss", d); fuss.textContent = n.a.k === "fmt" || n.a.k === "zk" ? typName(n.a.typ) + " · alle Blätter" : "";
     const ta = $(".zt-text", d); if (document.activeElement !== ta && ta.value !== (n.t || "")) ta.value = n.t || "";
     if (d.dataset.ansicht !== (n.t || "")) { $(".zt-ansicht", d).innerHTML = ansichtHtml(n.t, true); d.dataset.ansicht = n.t || ""; }
   }
@@ -353,19 +390,39 @@
   function clipVorfahren(el) {
     let l = clipCache.get(el); if (l) return l;
     l = []; let p = el.parentElement;
-    while (p && p !== document.body && p !== document.documentElement) { const s = getComputedStyle(p); if (/(auto|scroll|hidden|clip)/.test(s.overflowX + s.overflowY)) l.push(p); p = p.parentElement; }
+    while (p && p !== document.body && p !== document.documentElement) { const s = getComputedStyle(p); if (/(auto|scroll|hidden|clip)/.test(s.overflowX + s.overflowY)) l.push({ c: p, sy: /(auto|scroll)/.test(s.overflowY), sx: /(auto|scroll)/.test(s.overflowX) }); p = p.parentElement; }
     clipCache.set(el, l); return l;
+  }
+
+  /* feste Leisten oben/unten (Kopfzeile, Themenkopf …): Inhalt scrollt darunter durch – Zettel am Inhalt auch */
+  let leistenL = [], leistenMut = -1, leistenT = 0;
+  function deckKanten() {
+    const jetzt = performance.now();
+    if (leistenMut !== mut && jetzt - leistenT > 300) {
+      leistenMut = mut; leistenT = jetzt;
+      const W = document.documentElement.clientWidth;
+      leistenL = $$("body > *, header, nav, #kopf, #topbar, [id$='Kopf'], [class*='kopf'], [class*='leiste'], [class*='bar']").filter(e => {
+        if (inEbene(e) || e.closest(OBEN)) return false;
+        const st = getComputedStyle(e); if (st.position !== "sticky" && st.position !== "fixed") return false;
+        const r = e.getBoundingClientRect(); return r.width > W * .6 && r.height > 0 && r.height < window.innerHeight * .4;
+      });
+    }
+    const H = window.innerHeight, rs = leistenL.filter(e => e.isConnected).map(e => [e, e.getBoundingClientRect()]).filter(([, r]) => r.height > 0);
+    let o = 0, u = H; const da = [];
+    for (const [e, r] of [...rs].sort((a, b) => a[1].top - b[1].top)) if (r.top <= o + 2 && r.bottom > o) { o = r.bottom; da.push(e); }
+    for (const [e, r] of [...rs].sort((a, b) => b[1].bottom - a[1].bottom)) if (r.bottom >= u - 2 && r.top < u && r.top > H / 2) { u = r.top; da.push(e); }
+    return { o, u, da };
   }
 
   function zeichne() {
     if (document.body.classList.contains("zt-aus")) { doms.forEach(d => d.hidden = true); return; }
     const deckel = $$(DECKEL), gesehen = new Set();
     let zuBlinken = null;
-    const W = document.documentElement.clientWidth, H = window.innerHeight;
+    const W = document.documentElement.clientWidth, H = window.innerHeight, kanten = deckKanten();
     for (const n of Z) {
       const treffer = finde(n), p = n.fest || n.a;
       if (treffer.length && n.weg !== treffer[0].weg) { n.weg = treffer[0].weg; speichern(); }
-      treffer.forEach(({ el, rect }, i) => {
+      treffer.forEach(({ el, rect, fx, fy }, i) => {
         const key = n.id + "#" + i; gesehen.add(key);
         let d = doms.get(key); if (!d) { d = baueDom(n, key); doms.set(key, d); }
         const oben = !!n.fest || !!el.closest(OBEN), ziel = oben ? ebeneOben : ebene;
@@ -373,16 +430,32 @@
         aussehen(n, d);
         const r = rect ? rect() : el.getBoundingClientRect();
         let zeigen = r.width > 0 || r.height > 0;
-        const x = r.left + p.fx * r.width, y = r.top + p.fy * r.height;
+        const x = r.left + (fx ?? p.fx) * r.width, y = r.top + (fy ?? p.fy) * r.height;
         if (zeigen && !n.fest && deckel.length && !deckel.some(o => o.contains(el))) zeigen = false;
-        if (zeigen && !n.fest) for (const c of clipVorfahren(el)) { const q = c.getBoundingClientRect(); if (x < q.left - 2 || x > q.right + 2 || y < q.top - 2 || y > q.bottom + 2) { zeigen = false; break; } }
+        /* sichtbar, solange die Stelle am Kasten sichtbar ist, an der er klebt (nicht der Zettel selbst – der darf über kleine Kästen hinausragen) */
+        const ax = Math.min(Math.max(x, r.left), r.left + r.width), ay = Math.min(Math.max(y, r.top), r.top + r.height);
+        const cl = n.fest ? [] : clipVorfahren(el);
+        const unter = !n.fest && !el.closest(OBEN) && !kanten.da.some(b => b.contains(el)); // liegt unter Kopfzeile & Co., wenn er dorthin scrollt
+        if (zeigen && unter && (ay < kanten.o - 2 || ay > kanten.u + 2)) zeigen = false;
+        if (zeigen) for (const { c } of cl) { const q = c.getBoundingClientRect(); if (ax < q.left - 2 || ax > q.right + 2 || ay < q.top - 2 || ay > q.bottom + 2) { zeigen = false; break; } }
         if (d.dataset.zieht) zeigen = true;
         d.hidden = !zeigen;
         if (zeigen && !d.dataset.zieht) {
           const w = n.zu ? 18 : d.offsetWidth || n.w, h = n.zu ? 18 : d.offsetHeight || n.h;
           const xx = Math.max(2, Math.min(x, W - w - 4)), yy = n.fest ? Math.max(n.zu ? 2 : 20, Math.min(y, H - h - 4)) : y;
           d.style.transform = `translate(${Math.round(xx)}px,${Math.round(yy)}px)`;
-        }
+          /* in scrollenden Bereichen (Arten-Browser, Seitenleisten, Editor) gleitet der Zettel mit dem Inhalt unter den Rand */
+          let o = unter ? kanten.o : -1e9, u = unter ? kanten.u : 1e9, li = -1e9, re = 1e9;
+          if (d !== aktiv) for (const { c, sy, sx } of cl) {
+            const y_ = sy && c.scrollHeight > c.clientHeight + 1, x_ = sx && c.scrollWidth > c.clientWidth + 1; if (!y_ && !x_) continue;
+            const q = c.getBoundingClientRect();
+            if (y_) { o = Math.max(o, q.top + c.clientTop); u = Math.min(u, q.top + c.clientTop + c.clientHeight); }
+            if (x_) { li = Math.max(li, q.left + c.clientLeft); re = Math.min(re, q.left + c.clientLeft + c.clientWidth); }
+          }
+          const it = Math.max(0, o - yy), ib = Math.max(0, yy + h - u), il = Math.max(0, li - xx), ir = Math.max(0, xx + w - re);
+          const cp = it || ib || il || ir ? `inset(${Math.round(it)}px ${Math.round(ir)}px ${Math.round(ib)}px ${Math.round(il)}px)` : "";
+          if (d.style.clipPath !== cp) d.style.clipPath = cp;
+        } else if (d.dataset.zieht && d.style.clipPath) d.style.clipPath = "";
         if (zeigen && blink === n.id && !zuBlinken) zuBlinken = { d, el, fest: !!n.fest };
       });
     }
@@ -480,10 +553,13 @@
       if (!g && n.fest) { const W = document.documentElement.clientWidth || 1, H = window.innerHeight || 1; n.fest.fx = l / W; n.fest.fy = t / H; }
       else if (!g) {
         const neu = ankerBei(l + 2, t + 2);
-        if (neu) { const r = neu.ziel.getBoundingClientRect(); neu.a.fx = (l - r.left) / (r.width || 1); neu.a.fy = (t - r.top) / (r.height || 1); n.a = neu.a; n.wo = woVon(neu.a, neu.ziel); n.h_ = sprung(neu.a); n.weg = false; }
+        if (neu) { lage(neu.a, neu.ziel, l, t); n.a = neu.a; n.wo = woVon(neu.a, neu.ziel); n.h_ = sprung(neu.a); n.weg = false; }
       } else {
         const tr = finde(n)[+d.dataset.key.split("#")[1]];
-        if (tr) { const r = tr.rect ? tr.rect() : tr.el.getBoundingClientRect(), p = n.fest || n.a; p.fx = (l - r.left) / (r.width || 1); p.fy = (t - r.top) / (r.height || 1); }
+        if (tr) {
+          const r = tr.rect ? tr.rect() : tr.el.getBoundingClientRect(), p = n.fest || n.a, fx = (l - r.left) / (r.width || 1), fy = (t - r.top) / (r.height || 1);
+          if (tr.lv) { n.a.zp[tr.lv - 1][1] = fx; n.a.zp[tr.lv - 1][2] = fy; } else if (!n.fest && n.a.k === "zk") lage(n.a, tr.el, l, t); else { p.fx = fx; p.fy = fy; }
+        }
       }
       speichern(true); zeichne();
     };
@@ -499,7 +575,7 @@
     else {
       delete n.fest;
       const neu = ankerBei(l + 2, t + 2);
-      if (neu) { const r = neu.ziel.getBoundingClientRect(); neu.a.fx = (l - r.left) / (r.width || 1); neu.a.fy = (t - r.top) / (r.height || 1); n.a = neu.a; n.wo = woVon(neu.a, neu.ziel); n.h_ = sprung(neu.a); n.weg = false; }
+      if (neu) { lage(neu.a, neu.ziel, l, t); n.a = neu.a; n.wo = woVon(neu.a, neu.ziel); n.h_ = sprung(neu.a); n.weg = false; }
     }
     zeichne();
     /* Sicherheitsnetz: ist der Zettel nach dem Lösen nirgends sichtbar, klebt er am Seitenbereich genau an dieser Stelle */
@@ -534,7 +610,7 @@
   }
 
   /* Zettel im Menü/in der Kopfzeile sind überall sichtbar – der Sprung führt zur Seite, auf der sie angeklebt wurden */
-  const sprung = a => a.k === "fmt" || a.r === "ab" ? "#/arbeitsblatt" : a.r.startsWith("ab:") ? "#/arbeitsblatt/" + a.r.slice(3) : a.r === "*" ? (a.seite && a.seite !== "*" ? sprung({ ...a, r: a.seite }) : "#/") : a.r === "#" ? "#/" : a.r;
+  const sprung = a => a.k === "fmt" || a.k === "zk" || a.r === "ab" ? "#/arbeitsblatt" : a.r.startsWith("ab:") ? "#/arbeitsblatt/" + a.r.slice(3) : a.r === "*" ? (a.seite && a.seite !== "*" ? sprung({ ...a, r: a.seite }) : "#/") : a.r === "#" ? "#/" : a.r;
 
   function neu(x, y) {
     const t = ankerBei(x, y); if (!t) return;
@@ -543,7 +619,7 @@
     const n = { id: uid(), t: "", c: 0, w: klein ? 124 : 180, h: klein ? 74 : 108, rot: +(Math.random() * 3 - 1.5).toFixed(1), a: t.a, wo: woVon(t.a, t.ziel), h_: sprung(t.a), at: Date.now() };
     const W = document.documentElement.clientWidth, H = window.innerHeight;
     const nx = Math.min(x, W - n.w - 6), ny = Math.min(y, H - n.h - 6);
-    if (nx !== x || ny !== y) { const r = t.ziel.getBoundingClientRect(); if (r.width) n.a.fx = (nx - r.left) / r.width; if (r.height) n.a.fy = (Math.max(24, ny) - r.top) / r.height; }
+    if (nx !== x || ny !== y) lage(n.a, t.ziel, nx, Math.max(24, ny));
     Z.push(n); speichern(true); zeichne();
     let best = null, bd = Infinity;
     doms.forEach(d => { if (d.dataset.id !== n.id || d.hidden) return; const r = d.getBoundingClientRect(), dd = Math.hypot(r.left - x, r.top - y); if (dd < bd) { bd = dd; best = d; } });
