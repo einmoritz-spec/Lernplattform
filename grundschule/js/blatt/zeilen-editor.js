@@ -37,6 +37,24 @@ function vorschlaege(art, d, f) {
   return [...new Set(alle)];
 }
 
+/* Frühere Aufgaben bzw. Stationen aus allen gespeicherten Blättern (auch frühere Wochen) – beim Tippen vorschlagen, häufige zuerst.
+   Beim Wochenplan nur Aufgaben desselben Fachs, sobald das Fach eingetragen ist. Liefert { t, row, n } */
+const HIST = { aufgabe: { i: 1, fach: 0, extra: [2, 4, 5] }, station: { i: 0, extra: [2, 3, 4, 5] } };
+function verlauf(art, d, f, r0) {
+  const h = HIST[art], m = new Map(), R = AB.pipeZeilen(d[f.k], f.n), jetzt = new Set(R.map(t => String(t[h.i] || "").trim().toLowerCase()));
+  const fach = h.fach != null ? String(R[r0]?.[h.fach] || "").trim().toLowerCase() : "";
+  const docs = [...(window.ABSpeicher?.liste?.() || [])];
+  const quellen = [];
+  for (const doc of docs) for (const x of doc.bs || []) if (x.typ === d.typ) quellen.push(x.zeilen, ...Object.values(x.plaene || {}).map(p => p.zeilen));
+  quellen.push(...Object.values(d.plaene || {}).map(p => p.zeilen));
+  for (const z of quellen) for (const t of AB.pipeZeilen(z, 6)) {
+    const text = String(t[h.i] || "").trim(); if (!text || jetzt.has(text.toLowerCase())) continue;
+    if (fach && String(t[h.fach] || "").trim().toLowerCase() !== fach) continue;
+    const e = m.get(text.toLowerCase()) || { t: text, row: t, n: 0 }; e.n++; m.set(text.toLowerCase(), e);
+  }
+  return [...m.values()].sort((a, b) => b.n - a.n);
+}
+
 /* Aufklapp-Zustand je Baustein und Feld (nur für die Sitzung) und Fokus nach dem Neuzeichnen der Seitenleiste */
 const OFFEN = new Map(); let fokus = null;
 const offenVon = (d, f) => { const key = d.id + ":" + f.k; if (!OFFEN.has(key)) OFFEN.set(key, new Set()); return OFFEN.get(key); };
@@ -45,7 +63,7 @@ function zelle(s, t, r, d, f) {
   const v = t[s.i] ?? "", ph = esc(s.l || "");
   if (s.art === "pw") { const w = istWahl(v); return `<button tabindex="-1" class="ab-zl-pw${w ? " w" : ""}" data-pw="${s.i}" data-tip="${w ? "Wahlaufgabe" : "Pflichtaufgabe"} – Klick schaltet um">${w ? IC.wahl : IC.pflicht}</button>`; }
   if (s.art === "soz") return `<div class="ab-zl-soz" data-soz="${s.i}">${SOZ.map(([k, n]) => `<button data-v="${k}" class="${(v || "") === k ? "an" : ""}" data-tip="${n}">${k ? symIc(k) : "–"}</button>`).join("")}</div>`;
-  if (s.art === "lang" || s.haupt) return `<textarea class="ab-zl-in${s.haupt ? " haupt" : ""}" rows="1" data-sp="${s.i}" placeholder="${ph}" spellcheck="true">${esc(v)}</textarea>`;
+  if (s.art === "lang" || s.haupt) return `<textarea class="ab-zl-in${s.haupt ? " haupt" : ""}" rows="1" data-sp="${s.i}"${s.vor ? ` data-vor="${s.vor}"` : ""} placeholder="${ph}" spellcheck="true">${esc(v)}</textarea>`;
   if (s.art === "vor") {
     const ton = s.ton ? AB.fachTon?.(v) : null;
     const inp = `<input type="text" class="ab-zl-in" data-sp="${s.i}" data-vor="${s.vor}" placeholder="${ph}" value="${esc(v)}" autocomplete="off" spellcheck="false">`;
@@ -189,6 +207,7 @@ function binden(el, d, f, o) {
   let vor = null;
   const vorZu = () => { vor?.el.remove(); vor = null; };
   function vorZeigen(inp) {
+    if (HIST[inp.dataset.vor]) return verlaufZeigen(inp);
     const art = inp.dataset.vor, mehrere = art === "material", v = inp.value, pos = mehrere ? v.lastIndexOf(",") + 1 : 0, wort = v.slice(pos).trim().toLowerCase();
     const schon = mehrere ? v.split(",").map(s => s.trim().toLowerCase()) : [v.trim().toLowerCase()];
     const l = vorschlaege(art, d, f).filter(x => !schon.includes(x.toLowerCase()))
@@ -201,8 +220,26 @@ function binden(el, d, f, o) {
     Object.assign(vor.el.style, { left: Math.min(innerWidth - w - 8, r.left) + "px", top: (r.bottom + 4 + vor.el.offsetHeight < innerHeight ? r.bottom + 4 : r.top - vor.el.offsetHeight - 4) + "px", minWidth: w + "px" });
     vor.el.onpointerdown = ev => { ev.preventDefault(); const b = ev.target.closest("[data-i]"); if (b) vorNehmen(+b.dataset.i); };
   }
+  /* frühere Aufgaben: ab zwei Buchstaben passend zum Getippten, im leeren Feld die häufigsten des Fachs */
+  function verlaufZeigen(inp) {
+    const art = inp.dataset.vor, h = HIST[art], r0 = zeileVon(inp), q = inp.value.trim().toLowerCase();
+    if (q.length === 1 || (!q && h.fach != null && !String(rows()[r0]?.[h.fach] || "").trim())) { vorZu(); return; }
+    const l = verlauf(art, d, f, r0).filter(e => !q || e.t.toLowerCase().includes(q)).sort((a, b) => (b.t.toLowerCase().startsWith(q) ? 1 : 0) - (a.t.toLowerCase().startsWith(q) ? 1 : 0)).slice(0, 6);
+    if (!l.length) { vorZu(); return; }
+    if (!vor || vor.inp !== inp) { vorZu(); const p = document.createElement("div"); p.className = "ab-zl-vor verlauf"; document.body.appendChild(p); vor = { el: p, inp, i: -1 }; }
+    vor.l = l; vor.verlauf = true; vor.i = Math.min(vor.i, l.length - 1);
+    const meta = e => h.extra.map(i => i === 4 ? "" : i === 5 ? (e.row[5] ? e.row[5] + " Min." : "") : e.row[i]).filter(Boolean).join(" · ").replace(/\n/g, " ");
+    vor.el.innerHTML = `<small class="ab-zl-vor-titel">Schon einmal geplant</small>` + l.map((e, i) => `<button data-i="${i}" class="${i === vor.i ? "an" : ""}"><span>${esc(e.t)}</span>${meta(e) ? `<small>${esc(meta(e).slice(0, 60))}</small>` : ""}</button>`).join("");
+    const r = inp.getBoundingClientRect(), w = Math.max(r.width, 240);
+    Object.assign(vor.el.style, { left: Math.max(8, Math.min(innerWidth - w - 8, r.left)) + "px", top: (r.bottom + 4 + vor.el.offsetHeight < innerHeight ? r.bottom + 4 : r.top - vor.el.offsetHeight - 4) + "px", minWidth: w + "px", maxWidth: Math.max(w, 420) + "px" });
+    vor.el.onpointerdown = ev => { ev.preventDefault(); const b = ev.target.closest("[data-i]"); if (b) vorNehmen(+b.dataset.i); };
+  }
   function vorNehmen(i) {
     if (!vor || !vor.l[i]) return; const inp = vor.inp, art = inp.dataset.vor, x = vor.l[i];
+    if (vor.verlauf) {   // Aufgabe mit allem übernehmen, was in der Zeile noch leer ist (Material, Sozialform, Zeit, Pflicht/Wahl)
+      const h = HIST[art], r0 = zeileVon(inp); vorZu();
+      return struktur(r => { while (r.length <= r0) r.push(leer()); const z = r[r0]; z[h.i] = x.t; h.extra.forEach(k => { if (!String(z[k] || "").trim() && x.row[k]) z[k] = x.row[k]; }); const pw = f.sp.find(s => s.art === "pw"); if (pw && x.row[pw.i]) z[pw.i] = x.row[pw.i]; }, { r: r0, sp: h.i, ende: true });
+    }
     if (art === "material") { const v = inp.value, pos = v.lastIndexOf(",") + 1; inp.value = (pos ? v.slice(0, pos) + " " : "") + x; } else inp.value = x;
     inp.dispatchEvent(new Event("input", { bubbles: true })); vorMerken(art, inp.value); vorZu();
     const n = inp.value.length; inp.setSelectionRange?.(n, n);
