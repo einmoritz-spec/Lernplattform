@@ -459,6 +459,17 @@
     }, 200);
   }
   const zeit = ms => { const s = Math.ceil(ms / 1000), m = Math.floor(s / 60); return m >= 60 ? `${Math.floor(m / 60)}:${String(m % 60).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}` : `${m}:${String(s % 60).padStart(2, "0")}`; };
+  /* die kleine Uhr sitzt fest oben links: liegt sie über dem Tagesplan-Titel (Wochentag), rückt der so weit wie nötig ein */
+  function uhrFrei(mini, zeigen) {
+    $$(".kw-tp-tag").forEach(t => {
+      const alt = parseFloat(t.style.marginLeft) || 0; let neu = 0;
+      if (zeigen) {
+        const a = mini.getBoundingClientRect(), b = t.getBoundingClientRect(), l = b.left - alt;
+        if (a.bottom + 4 > b.top && a.top < b.bottom && a.right + 8 > l && a.left < l + b.width) neu = Math.ceil(a.right - l + 14);
+      }
+      if (Math.abs(neu - alt) > 1) t.style.marginLeft = neu ? neu + "px" : "";
+    });
+  }
   function timerChip() {
     /* im Vollbild fehlt die Kopfzeile: dort zeigt eine kleine Uhr oben links den Timer – antippen öffnet die Bedienung */
     let mini = $("#kwMini");
@@ -474,6 +485,7 @@
       mini.classList.toggle("fertig", T.fertig); mini.classList.toggle("pause", !T.laeuft && !T.fertig);
       mini.innerHTML = `<i class="torte" style="--a:${anteil.toFixed(4)}" aria-hidden="true"></i><b>${T.fertig ? "0:00" : zeit(T.modus === "ab" ? T.rest : T.gelaufen)}</b>`;
     }
+    uhrFrei(mini, miniZeigen);
     KL.timerExtra?.(); // Rand-Timer, Form/Farbe der kleinen Uhr (timer.js)
     let chip = $("#kwTimerChip");
     const zeigen = (T.laeuft || T.fertig) && aktivW !== "timer";
