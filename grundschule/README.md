@@ -34,6 +34,8 @@ Das Skript prüft auch, ob jeder Lehrplan-Verweis existiert – und bricht ab, w
 ### KMK-Bildungsstandards Primarbereich
 `lehrplaene/kmk-mathe.md` und `lehrplaene/kmk-deutsch.md` (`land: kmk`) erscheinen als letzter Punkt der Unterleiste in Mathematik und Deutsch, unabhängig vom Bundesland. Erzeugt aus den PDFs mit `tools/kmk.py`. Verweise von Themen: Kürzel `kmk-m-…`/`kmk-d-…` in `tools/zuordnung.py` (Dicts `KMK_M`, `KMK_D`), Abschnitt „Bildungsstandards“ auf der Themenseite.
 
+**Lehrplan-PDFs:** Liegt zu `lehrplaene/<datei>.md` eine Lesefassung `lehrplaene/pdf/<datei>.pdf`, öffnen die „S.“-Links und der PDF-Knopf im Lehrplan-Bereich sie direkt an der richtigen Seite (sonst ein selbst hochgeladenes PDF oder die `url`). Lesefassung erzeugen mit `python3 tools/pdf_lesefassung.py original.pdf lehrplaene/pdf/<datei>.pdf`. PDF-Seite und gedruckte Seitenzahl müssen übereinstimmen: fehlen im Original Leerseiten, vorher Leerseiten einsetzen (so bei `th-mathe-2010`). Vorhanden: Thüringen Deutsch 2010, Thüringen Mathematik 2010, Sachsen-Anhalt Deutsch, Mathematik, Sachunterricht (2026).
+
 ### Aufbau einer Lehrplandatei
 
 ```
@@ -44,7 +46,7 @@ fassung: 2026            ← Beschriftung des Umschalters
 ## Gruppe                 ← z. B. Grundlagen, Schuleingangsphase
 ### Bereich
 Einleitungstext des Bereichs
-#### id | Titel | Seite im PDF
+#### id | Titel | Seite        ← gedruckte Seitenzahl (die man zitiert), nicht die Nummer im PDF-Betrachter
 Absatz
 [Blocktitel]              ← z. B. Schuleingangsphase, Klassenstufe 4, Grundlegende Wissensbestände
 - Spiegelstrich

@@ -12,7 +12,7 @@ apa_url: https://www.schulportal-thueringen.de/lehrplaene
 
 ## Grundlagen
 ### Kompetenzentwicklung im Fach
-#### th10-m-g0 | Zur Kompetenzentwicklung im Mathematikunterricht | 3
+#### th10-m-g0 | Zur Kompetenzentwicklung im Mathematikunterricht | 5
 Der Erwerb von Lernerfahrungen und mathematischen Kompetenzen beginnt bereits in der Vorschulzeit eines Kindes. Im Mathematikunterricht der Grundschule werden diese aufgegriffen, vertieft, erweitert und systematisiert.
 Der Mathematikunterricht zielt gleichermaßen auf die Entwicklung von Kompetenzen für das Lernen (Lernkompetenzen) und auf die Entwicklung von allgemeinen mathematischen Kompetenzen in Verbindung mit der Sachkompetenz. Die Kompetenzen werden in der tätigen Auseinandersetzung mit mathematischen Inhalten von Schulbeginn an sowohl im Unterricht als auch in außerschulischen Lernorten erworben. Der zu erreichende Entwicklungsstand der Lernkompetenzen zusammen mit den allgemeinen mathematischen Kompetenzen wird im Lehrplan bezogen auf mathematische Inhalte für Sach-, Methoden-, Selbst- und Sozialkompetenz ausgewiesen.
 Dementsprechend soll der Schüler
@@ -20,7 +20,7 @@ Dementsprechend soll der Schüler
 - Sprache, Schreibweise und Darstellungen, die in der Mathematik üblich sind, nutzen und
 - bei der Bearbeitung von Aufgaben inner- und außerhalb der Mathematik Problemlösefähigkeit erwerben.
 Sach-, Methoden-, Selbst- und Sozialkompetenz sind nicht nur für die Grundschule bedeutsam, sondern gelten im Sinne eines sich ständig erweiternden und vertiefenden Kompetenzerwerbs auch für den Mathematikunterricht der weiterführenden Schulen. Darüber hinaus bilden sie für die lebenslange Auseinandersetzung mit mathematischen Anforderungen im täglichen Leben eine wichtige Grundlage.
-#### th10-m-g1 | Lernkompetenzen | 3
+#### th10-m-g1 | Lernkompetenzen | 5
 Alle Unterrichtsfächer der Grundschule zielen auf die Entwicklung von Lernkompetenzen, die zentrale Bedeutung für die erfolgreiche Bewältigung von Anforderungen in der Schule haben. Lernkompetenzen umfassen Methoden-, Selbst- und Sozialkompetenz, die in jedem Unterrichtsfach fachspezifisch ausgeprägt werden. Sie werden, abgestimmt im Verbund mit anderen Unterrichtsfächern der Grundschule, langfristig entwickelt.
 Aus der Sicht des Mathematikunterrichts werden im Folgenden Lernkompetenzen herausgestellt, die in allen Lernbereichen dieses Unterrichtsfachs zu fördern sind:
 Methodenkompetenz – effizient lernen Der Schüler entwickelt Methodenkompetenz, indem er
@@ -53,7 +53,7 @@ Für den Mathematikunterricht erfolgen die Zielformulierungen für alle Kompeten
 - Geometrie – in Raum und Ebene arbeiten.
 In diese Lernbereiche sind die fünf mathematischen Leitideen der Nationalen Bildungsstandards eingegangen. Die Leitidee „Daten, Häufigkeit und Wahrscheinlichkeit“ ist der Arithmetik zugeordnet, die Leitidee „Muster und Strukturen“ ist in allen Lernbereichen erfasst.
 In diesem Zusammenhang erfahren Methoden-, Selbst- und Sozialkompetenz ihre mathematikspezifische Ausprägung.
-#### th10-m-g2 | Allgemeine mathematische Kompetenzen | 5
+#### th10-m-g2 | Allgemeine mathematische Kompetenzen | 7
 Der Erwerb allgemeiner mathematischer Kompetenzen durch den Schüler als ein Ziel des Mathematikunterrichts ist bei jeglichem mathematischen Arbeiten von Bedeutung. Die allgemeinen mathematischen Kompetenzen gelten unter Beachtung der Altersspezifik in allen Doppelklassenstufen. Sie sind an den Bildungsstandards im Fach Mathematik für den Primarbereich orientiert.
 Der Schüler kann Probleme lösen.
 Dazu gehört:
@@ -102,18 +102,18 @@ Für den Beginn der Grundschulzeit bietet der Thüringer Bildungsplan für Kinde
 - Erfassen von Größenverhältnissen in handlungsbezogenen Kontexten,
 - handelnde, bildhafte, symbolische oder sprachliche Darstellen von Erkenntnissen, Beobachtungen und Ergebnissen mathematischen Arbeitens.
 
-#### th10-m-z | Ziele des Kompetenzerwerbs | 7
+#### th10-m-z | Ziele des Kompetenzerwerbs | 9
 Die folgenden Zielbeschreibungen weisen Sach-, Methoden-, Selbst- und Sozialkompetenz für die Schuleingangsphase und die Klassenstufen 3/4 lernbereichsspezifisch aus. An Inhalte gebunden geben sie an, welche Kompetenzen ein Schüler am Ende Schuleingangsphase sowie am Ende der Klassenstufe 4 erworben haben soll, wobei die für die Schuleingangsphase ausgewiesenen Kompetenzen in den folgenden Jahren zu festigen bzw. zu erweitern sind.
 Die Zuordnung der Zielbeschreibungen für das Ende der Schuleingangsphase stellt eine Orientierung dar. Einzelne Lernziele können in begründeten Einzelfällen zwischen den Klassenstufen verschoben werden. Aufgrund der Standardorientierung des Lehrplans sind die Ziele für das Ende von Klassenstufe 4 verbindlich.
 Die vom Schüler aktiv zu verwendenden Begriffe sind *kursiv* ausgewiesen. Der Lernstand des Schülers bestimmt den Zeitpunkt der aktiven Verwendung der Begriffe.
 ## Kompetenzen bis Klassenstufe 4
 ### Lernbereich Arithmetik – mit Zahlen und Symbolen umgehen
-#### th10-m-1 | Lernausgangslage und Ziel | 7
+#### th10-m-1 | Lernausgangslage und Ziel | 9
 Der Schüler kennt den Zahlaufbau bis 1 Million und versteht Grundprinzipien des dezimalen Stellenwertsystems. Er besitzt inhaltliche Vorstellungen zu den Rechenoperationen und kennt Beziehungen zwischen ihnen.
 Er beherrscht die Grundaufgaben und kann sicher im Kopf rechnen. Für das halbschriftliche Rechnen entwickelt und nutzt er individuelle Rechenstrategien. Der Schüler kann schriftlich rechnen. Beim Rechnen ist er in der Lage, für ihn geeignete Rechenwege auszuwählen und flexibel anzuwenden.
 Zur Bearbeitung sach- und anwendungsbezogener Aufgaben sowie einfacher Probleme kann er geeignete Lösungsstrategien und heuristische Verfahren auswählen und nutzen.
 Er ist in der Lage, Muster und Strukturen (Zusammenhänge) nach vorgegebenen oder selbst gefundenen Regeln darzustellen, die Regeln zu beschreiben und beim Rechnen zu nutzen.
-#### th10-m-2 | Vorstellungen von Zahlen | 8
+#### th10-m-2 | Vorstellungen von Zahlen | 10
 [Sachkompetenz · Schuleingangsphase]
 - Zahlen bis 100
 [Sachkompetenz · Klassenstufe 4]
@@ -152,7 +152,7 @@ Er ist in der Lage, Muster und Strukturen (Zusammenhänge) nach vorgegebenen ode
   - selbst entwickeln,
   - systematisch verändern,
   - das Muster/die Regel beschreiben.
-#### th10-m-3 | Vorstellungen von Operationen | 9
+#### th10-m-3 | Vorstellungen von Operationen | 11
 [Sachkompetenz · Schuleingangsphase und Klassenstufe 4]
 - einen Zusammenhang zwischen Handlungssituation, zugehöriger Operation und symbolischer Notation herstellen,
 - Sachsituationen in passenden Aufgaben darstellen sowie umgekehrt zu Aufgaben Sachsituationen beschreiben
@@ -185,13 +185,13 @@ Er ist in der Lage, Muster und Strukturen (Zusammenhänge) nach vorgegebenen ode
 - die Nichtlösbarkeit von Aufgaben
   - benennen,
   - begründen.
-#### th10-m-4 | Kopfrechnen | 10
+#### th10-m-4 | Kopfrechnen | 12
 [Sachkompetenz · Schuleingangsphase]
 - die Grundaufgaben der Addition und Subtraktion bis 20 gedächtnismäßig wiedergeben,
 - Grundaufgaben der Multiplikation und Division wiedergeben bzw. ableiten (wie durch Kernaufgaben, Nachbaraufgaben).
 [Sachkompetenz · Klassenstufe 4]
 - die Grundaufgaben aller Grundrechenoperationen gedächtnismäßig wiedergeben.
-#### th10-m-5 | Mündliches und halbschriftliches Rechnen | 10
+#### th10-m-5 | Mündliches und halbschriftliches Rechnen | 12
 [Sachkompetenz · Schuleingangsphase]
 - Aufgaben der Addition und Subtraktion mündlich oder halbschriftlich mit individueller Notation lösen,
 [Sachkompetenz · Klassenstufe 4]
@@ -210,7 +210,7 @@ Er ist in der Lage, Muster und Strukturen (Zusammenhänge) nach vorgegebenen ode
 - Rechenfehler finden, erklären und korrigieren,
 - Gleichungen und Ungleichungen durch Probieren und auf der Grundlage inhaltlicher Überlegungen lösen,
 - Ergebnisse durch Überschlagen abschätzen und kontrollieren.
-#### th10-m-6 | Schriftliches Rechnen | 10
+#### th10-m-6 | Schriftliches Rechnen | 12
 [Sachkompetenz · Klassenstufe 4]
 - die Rechenschritte der schriftlichen Addition, Subtraktion, Multiplikation und Division an Aufgabenbeispielen erklären,
 - die schriftlichen Verfahren von Addition, Subtraktion, Multiplikation und Division geläufig ausführen beim
@@ -219,7 +219,7 @@ Er ist in der Lage, Muster und Strukturen (Zusammenhänge) nach vorgegebenen ode
     - Multiplizieren mehrstelliger Faktoren,
     - Dividieren durch einstellige und wichtige zweistellige Divisoren (wie 10, 12, 20, 25, 50).
 - zu Aufgaben des schriftlichen Rechnens eine Überschlags- und Kontrollrechnung ausführen, letztere auch mit Hilfe des Taschenrechners.
-#### th10-m-7 | In Kontexten rechnen | 11
+#### th10-m-7 | In Kontexten rechnen | 13
 [Sachkompetenz · Schuleingangsphase]
 - Sach- und Problemaufgaben lösen,
 - beim Lösen von Sach- und Problemaufgaben heuristische Verfahren anwenden,
@@ -263,7 +263,7 @@ Er ist in der Lage, Muster und Strukturen (Zusammenhänge) nach vorgegebenen ode
   - *möglich/wahrscheinlich*,
   - *unmöglich*,
 - Ergebnisse auf Plausibilität prüfen und das Prüfergebnis begründen.
-#### th10-m-8 | Methoden-, Selbst- und Sozialkompetenz | 12
+#### th10-m-8 | Methoden-, Selbst- und Sozialkompetenz | 14
 [Methodenkompetenz · Schuleingangsphase und Klassenstufe 4]
 - Lern- und Veranschaulichungsmittel (wie Hundertertafel, Zahlenstrahl, Taschenrechner)
   - sachgerecht auswählen,
@@ -287,11 +287,11 @@ Er ist in der Lage, Muster und Strukturen (Zusammenhänge) nach vorgegebenen ode
   - einschätzen,
   - begründen.
 ### Lernbereich Größen – Größenvorstellungen nutzen und mit Größen umgehen
-#### th10-m-9 | Lernausgangslage und Ziel | 13
+#### th10-m-9 | Lernausgangslage und Ziel | 15
 Der Schüler kann häufig vorkommende Einheiten zu den Größenbereichen Geld, Länge, Zeit, Masse (Gewicht) und Volumen (Hohlmaß) benennen und kennt wichtige Repräsentanten zu ihren Einheiten.
 Er ist in der Lage, Größenangaben zu vergleichen und das Vergleichsergebnis zu begründen. Darüber hinaus kann er Größenangaben umrechnen und sein Vorgehen erklären.
 Er bestimmt beim Messen Maßzahl und Maßeinheit einer Größe und kann dazu ein Messgerät sachgerecht auswählen, gebrauchen und das Messergebnis entsprechend angeben.
-#### th10-m-10 | Größenvorstellungen nutzen | 13
+#### th10-m-10 | Größenvorstellungen nutzen | 15
 [Sachkompetenz · Schuleingangsphase]
 - Dinge oder Vorgänge aus der Lebenswirklichkeit unter Verwendung willkürlicher Einheiten (wie Handspanne, Fußlänge) und standardisierter Einheiten bzgl. der Länge und Zeitdauer
   - vergleichen,
@@ -308,7 +308,7 @@ Er bestimmt beim Messen Maßzahl und Maßeinheit einer Größe und kann dazu ein
   - Ergebnisse beschreiben,
   - darstellen,
 - Massen und Volumina mit Hilfe geeigneter Repräsentanten schätzen.
-#### th10-m-11 | Mit Größen umgehen | 13
+#### th10-m-11 | Mit Größen umgehen | 15
 [Sachkompetenz · Schuleingangsphase und Klassenstufe 4]
 - Uhrzeiten
   - ablesen,
@@ -344,7 +344,7 @@ Er bestimmt beim Messen Maßzahl und Maßeinheit einer Größe und kann dazu ein
 - mit Größen in Sach- und Problemaufgaben rechnen,
 - wichtige Bezugsgrößen aus der Erfahrungswelt beim Lösen von Sach- und Problemaufgaben anwenden und zur Kontrolle von Ergebnissen nutzen,
 - in Sachsituationen angemessen mit Näherungswerten rechnen und dabei Größen begründet schätzen.
-#### th10-m-12 | Methoden-, Selbst- und Sozialkompetenz | 14
+#### th10-m-12 | Methoden-, Selbst- und Sozialkompetenz | 16
 [Methodenkompetenz · Schuleingangsphase und Klassenstufe 4]
 - Verfahren zum Schätzen und Messen anwenden,
 - Gegenstände oder Vorgänge sachgerecht und genau messen,
@@ -363,10 +363,10 @@ Er bestimmt beim Messen Maßzahl und Maßeinheit einer Größe und kann dazu ein
   - einschätzen,
   - begründen.
 ### Lernbereich Geometrie – in Raum und Ebene arbeiten
-#### th10-m-13 | Lernausgangslage und Ziel | 15
+#### th10-m-13 | Lernausgangslage und Ziel | 17
 Der Schüler kann Körper und Flächen in der Umwelt, in Bildern und Skizzen erkennen, benennen und ihre Eigenschaften beschreiben.
 Er untersucht geometrische Objekte hinsichtlich ihrer Symmetrieeigenschaften und stellt symmetrische Figuren und Muster her. Geometrische Figuren kann er freihand und unter sachgerechter Verwendung von Zeichengeräten darstellen. Dabei erweitert er sein Wahrnehmungs- und Vorstellungsvermögen.
-#### th10-m-14 | Raumvorstellung | 15
+#### th10-m-14 | Raumvorstellung | 17
 [Sachkompetenz · Schuleingangsphase]
 - räumliche Positionen und Lagebeziehungen an/von Körpern und ebenen Figuren real und in der Vorstellung beschreiben unter Verwendung von
   - *oben* – *unten, innen* – *außen, zwischen* – *neben*,
@@ -380,7 +380,7 @@ Er untersucht geometrische Objekte hinsichtlich ihrer Symmetrieeigenschaften und
   - orientieren,
   - Wege beschreiben,
   - Wege nachvollziehen.
-#### th10-m-15 | Umgang mit Körpern | 15
+#### th10-m-15 | Umgang mit Körpern | 17
 [Sachkompetenz · Schuleingangsphase und Klassenstufe 4]
 - die Körper *Würfel, Quader, Kugel, Zylinder, Pyramide* und *Kegel* in der Umwelt, in Bildern und Skizzen
   - zeigen,
@@ -409,7 +409,7 @@ Er untersucht geometrische Objekte hinsichtlich ihrer Symmetrieeigenschaften und
 - Netze prüfen und vervollständigen,
 - Würfel und Quader gedanklich kippen,
 - den Vorgang des Kippens sowie Ausgangs- und Endlage des Körpers beschreiben.
-#### th10-m-16 | Umgang mit Flächen | 16
+#### th10-m-16 | Umgang mit Flächen | 18
 [Sachkompetenz · Schuleingangsphase]
 - die Flächen *Viereck* (*Rechteck* und *Quadrat*), *Dreieck* und *Kreis* in der Umwelt, in Bildern und in Skizzen
   - zeigen,
@@ -466,7 +466,7 @@ Er untersucht geometrische Objekte hinsichtlich ihrer Symmetrieeigenschaften und
 - Flächen maßstäblich
   - vergrößern,
   - verkleinern.
-#### th10-m-17 | Symmetrie | 17
+#### th10-m-17 | Symmetrie | 19
 [Sachkompetenz · Schuleingangsphase]
 - angeben, ob Flächen achsensymmetrisch sind oder nicht, dabei verwenden von
   - *(achsen-) symmetrisch*,
@@ -480,7 +480,7 @@ Er untersucht geometrische Objekte hinsichtlich ihrer Symmetrieeigenschaften und
 - achsensymmetrische Figuren
   - legen,
   - zeichnen.
-#### th10-m-18 | Zeichnen | 17
+#### th10-m-18 | Zeichnen | 19
 [Sachkompetenz · Schuleingangsphase]
 - Strecken, Flächen, Figuren und Muster freihand und mit Hilfsmitteln (wie Schablone, Lineal, Zirkel, Gitterpapier) zeichnen,
 [Sachkompetenz · Klassenstufe 4]
@@ -492,7 +492,7 @@ Er untersucht geometrische Objekte hinsichtlich ihrer Symmetrieeigenschaften und
 - Strecken, die parallel und senkrecht zueinander sind, unter Verwendung des Geodreiecks
   - darstellen,
   - feststellen, ob Strecken diese Eigenschaft besitzen oder nicht.
-#### th10-m-19 | Methoden-, Selbst- und Sozialkompetenz | 17
+#### th10-m-19 | Methoden-, Selbst- und Sozialkompetenz | 20
 [Methodenkompetenz · Schuleingangsphase]
 - mit Schablone, Lineal und Zirkel sachgerecht arbeiten,
 - Ergebnisse und Lösungswege beim Bearbeiten geometrischer Inhalte unter Anleitung präsentieren.
@@ -512,9 +512,9 @@ Er untersucht geometrische Objekte hinsichtlich ihrer Symmetrieeigenschaften und
   - begründen.
 ## Leistungseinschätzung
 ### Leistungseinschätzung
-#### th10-m-l0 | Leistungseinschätzung | 18
+#### th10-m-l0 | Leistungseinschätzung | 20
 Bis zur Veröffentlichung einer fachlichen Empfehlung des Thüringer Ministeriums für Bildung, Wissenschaft und Kultur gelten folgende Ausführungen.
-#### th10-m-l1 | Grundsätze | 18
+#### th10-m-l1 | Grundsätze | 20
 Die Einschätzungen der Leistungen eines Schülers, d. h. des Standes seiner Kompetenzentwicklung, beziehen sich auf die im Lehrplan ausgewiesenen Zielbeschreibungen für Sach-, Methoden-, Selbst- und Sozialkompetenz.
 Für die Leistungseinschätzung sind die Aufgaben so auszuwählen, dass alle Kompetenzen angemessen berücksichtigt werden. Hinsichtlich der Sachkompetenz gilt dies auch für die verschiedenen Anforderungsbereiche.
 [Anforderungsbereich I: Reproduzieren]
@@ -523,7 +523,7 @@ Das Lösen der Aufgabe erfordert Grundwissen und das Ausführen von Routinetäti
 Das Lösen der Aufgabe erfordert das Erkennen und Nutzen von Zusammenhängen.
 [Anforderungsbereich III: Verallgemeinern und Reflektieren]
 Das Lösen der Aufgabe erfordert komplexe Tätigkeiten wie Strukturieren, Entwickeln von Strategien, Beurteilen und Verallgemeinern.
-#### th10-m-l2 | Kriterien | 19
+#### th10-m-l2 | Kriterien | 21
 Die Leistungseinschätzung erfolgt auf der Grundlage transparenter Kriterien, die sich aus den Zielbeschreibungen für die Kompetenzen (vgl. 1.1 und 2) ergeben und gleichermaßen auf alle Lernbereiche angewendet werden können.
 [Produktbezogene Kriterien]
 - Beachtung der Aufgabenstellungen,

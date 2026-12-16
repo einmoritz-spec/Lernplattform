@@ -736,8 +736,9 @@ async function zeigeLehrplan(key, land, ziel) {
             <h1>${esc(akt.lang)}${seiten ? `<a class="seite-link" href="#" data-pdf="${land}|${key}|${seiten.a}">S. ${seiten.txt}</a>` : ""}</h1></div>
           <div class="rechts">
             ${varianten.length > 1 ? `<div class="lp-var">${varianten.map(v => `<a href="#/lehrplan/${v}/${land}" class="${v === key ? "aktiv" : ""}">${esc(Z.lp[land][v].fassung || v)}</a>`).join("")}</div>` : ""}
-            <button class="kk" id="pdfLaden" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "Lehrplan-PDF hochladen"}">${hatPdf ? ICON.haken : ICON.hoch}</button>
-            ${plan.url ? `<a class="kk" href="${esc(plan.url)}" target="_blank" rel="noopener" data-tip="Original öffnen"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>` : ""}
+            ${plan.pdf ? `<a class="kk" href="#" data-pdf="${land}|${key}|${seiten?.a || 1}" data-tip="Lehrplan als PDF"><svg viewBox="0 0 24 24"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8zM14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg></a>`
+              : `<button class="kk" id="pdfLaden" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "Lehrplan-PDF hochladen"}">${hatPdf ? ICON.haken : ICON.hoch}</button>`}
+            ${plan.url ? `<a class="kk" href="${esc(plan.url)}" target="_blank" rel="noopener" data-tip="Quelle im Netz"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>` : ""}
           </div></div>
         ${b.text.map(t => `<p class="lp-intro">${esc(t)}</p>`).join("")}
         <div class="lp-blatt ${bereichKompakt(b) ? "kompakt" : ""}">${knotenHtml}</div>
@@ -762,7 +763,7 @@ async function zeigeLehrplan(key, land, ziel) {
     }, { rootMargin: "-185px 0px -55% 0px" });
     b.knoten.forEach(k => { const el = document.getElementById("k-" + k.id); if (el) beobachter.observe(el); });
   }
-  $("#pdfLaden").onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern(land, key, f.files[0]); zeigeLehrplan(key, land, akt.id); } f.value = ""; }; f.click(); };
+  if ($("#pdfLaden")) $("#pdfLaden").onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern(land, key, f.files[0]); zeigeLehrplan(key, land, akt.id); } f.value = ""; }; f.click(); };
   if (ziel && ziel !== akt.id) { const el = document.getElementById("k-" + ziel); if (el) { el.classList.add("blink"); const hin = () => el.scrollIntoView({ block: "start" }); setTimeout(hin, 60);
     // Bilder oberhalb laden nach: Position halten
     $$(".lp-blatt img").forEach(i => { if (!i.complete && (i.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING)) { i.loading = "eager"; i.addEventListener("load", hin, { once: true }); } }); document.fonts?.ready.then(() => setTimeout(() => { lpAusgleich(); hin(); }, 80)); } }
@@ -780,6 +781,8 @@ async function oeffneSeite(land, fach, seite) {
   const n = parseInt(seite, 10) || 1;
   const datei = await pdfHole(land, fach);
   if (datei) { window.open(URL.createObjectURL(datei) + "#page=" + n, "_blank"); return; }
+  const mit = Z.lp[land]?.[fach]?.pdf;   // mitgelieferte Lesefassung, Seiten wie im Druck
+  if (mit) { window.open(mit + "#page=" + n, "_blank"); return; }
   const url = Z.lp[land]?.[fach]?.url;
   if (url) window.open(url + (url.endsWith(".pdf") || url.includes(".pdf?") ? "#page=" + n : ""), "_blank");
 }
