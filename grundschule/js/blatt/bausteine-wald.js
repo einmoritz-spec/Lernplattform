@@ -209,11 +209,12 @@ baustein("sinneskarten", {
     const je = +d.je || 8, sp = je === 12 ? 3 : 2, zj = Math.ceil(je / sp);
     /* Kastengröße wie im Bogen, damit die gemeinsame Schriftgröße passt */
     const B = bogen(c, d), kw = B.ok ? B.W / sp - 2 * B.m : c.w / sp - 6, kh = B.ok ? B.H / zj - 2 * B.m : B.Hc / zj - 6;
-    /* eine gemeinsame Schriftgröße für alle Karten: die größte, bei der auch der längste Auftrag passt */
+    /* Schriftgröße: eine gemeinsame, die für fast alle Aufträge passt; nur die wenigen langen werden kleiner (statt alle klein) */
     const kopf = Math.min(kh * .3, Math.max(9, kw * .17)), pad = Math.max(2.8, kw * .06), verf = kh - kopf - 2 * pad;
-    let gr = Math.min(c.size * 1.4, 21);
-    for (; gr > 7; gr -= .5) if (karten.every(([, t]) => T(t, { fam: c.fam, size: gr, w: kw - 2 * pad, x0: 0, y0: 0 }, c).h <= verf * .92)) break;
-    return kartenBogen(c, d, sp, zj, karten.length, (i, bw, bh) => sinnKarte(d, c, bw, bh, karten[i][0], karten[i][1], gr));
+    const passt = t => { let g = Math.min(c.size * 1.4, 21); for (; g > 7; g -= .5) if (T(t, { fam: c.fam, size: g, w: kw - 2 * pad, x0: 0, y0: 0 }, c).h <= verf * .92) break; return g; };
+    const fit = karten.map(([, t]) => passt(t)), sortiert = [...fit].sort((a, b) => a - b);
+    const gemeinsam = sortiert[Math.min(sortiert.length - 1, Math.floor(sortiert.length * .15))];
+    return kartenBogen(c, d, sp, zj, karten.length, (i, bw, bh) => sinnKarte(d, c, bw, bh, karten[i][0], karten[i][1], Math.min(gemeinsam, fit[i])));
   },
 });
 
@@ -281,8 +282,8 @@ const SPIELE = {
     schritte: ["Denkt euch einen Gruppennamen aus, zum Beispiel REH.", "Sucht zu jedem Buchstaben etwas im Wald: R wie Rinde, E wie Eichel, H wie Holz.", "Legt euren Namen mit den Fundstücken.", "Die anderen Gruppen raten euren Namen."],
     achtung: "Sammelt nur, was schon am Boden liegt." },
   barfuss: { titel: "Barfußpfad", bild: "barfuss",
-    braucht: "Steine, Rinde, Blätter, Zapfen und Moos vom Boden",
-    schritte: ["Sammelt verschiedene Dinge vom Waldboden.", "Legt daraus einen Pfad mit mehreren Feldern.", "Zieht am besten Schuhe und Strümpfe aus. Geht langsam über den Pfad.", "Was hat sich am schönsten angefühlt? Wie hast du dich gefühlt?"],
+    braucht: "Dinge vom Waldboden",
+    schritte: ["Sammelt Steine, Rinde, Blätter, Zapfen und Moos.", "Legt daraus einen Pfad mit mehreren Feldern.", "Zieht am besten Schuhe und Strümpfe aus. Geht langsam über den Pfad.", "Was hat sich am schönsten angefühlt? Wie hast du dich gefühlt?"],
     achtung: "Schaut vorher nach Scherben und Dornen. Sucht danach eure Füße nach Zecken ab." },
 };
 const SPIEL_NAMEN = Object.entries(SPIELE).map(([k, v]) => [k, v.titel]);
@@ -298,12 +299,12 @@ function spielBild(d, c, sp, w, hMax, farbig) {
 }
 /* Text-Teil (Titel, braucht, Schritte, Achtung) in Breite w bei Grundgröße fs → { svg, h } */
 function spielText(d, c, sp, w, fs, farbig) {
-  const o = { fam: c.fam }, grn = farbig ? TITEL : FARBE.tinte; let y = 0, svg = "";
+  const o = { fam: c.fam }, grn = farbig ? TITEL : FARBE.tinte, eng = w < 120 ? .7 : 1; let y = 0, svg = "";
   const satzT = (text, size, x0, ww, extra = {}) => { const t = T(text, { ...o, size, w: ww, x0, y0: y, ...extra }, c); return t; };
-  if (d.titelAn !== false) { const t = satzT(`**${sp.titel}**`, fs * 1.45, 0, w, { farbe: grn }); svg += t.svg; y += t.h + fs * PT * .5; }
+  if (d.titelAn !== false) { const t = satzT(`**${sp.titel}**`, fs * (eng < 1 ? 1.3 : 1.45), 0, w, { farbe: grn }); svg += t.svg; y += t.h + fs * PT * .5 * eng; }
   if (d.braucht !== false) {
     const lab = T("Das braucht ihr:", { ...o, size: fs * .82, w, x0: 0, y0: y, farbe: FARBE.grau }, c); svg += lab.svg; y += lab.h + fs * PT * .1;
-    const t = satzT(sp.braucht, fs, 0, w); svg += t.svg; y += t.h + fs * PT * .55;
+    const t = satzT(sp.braucht, fs, 0, w); svg += t.svg; y += t.h + fs * PT * .55 * eng;
   }
   const lab = T("So geht's:", { ...o, size: fs * .82, w, x0: 0, y0: y, farbe: FARBE.grau }, c); svg += lab.svg; y += lab.h + fs * PT * .15;
   const r = fs * PT * .62, ein = r * 2 + fs * PT * .45;
@@ -311,10 +312,10 @@ function spielText(d, c, sp, w, fs, farbig) {
     const t = satzT(st, fs, ein, w - ein), cy = y + fs * PT * .62;
     svg += S.kreis(r, cy, r, farbig ? { fill: "#5c9a5e", farbe: "none" } : { farbe: FARBE.linie, d: .3 });
     svg += txt(r, cy + r * .42, String(i + 1), { fam: c.fam, size: fs * .78, b: true, anchor: "mitte", farbe: farbig ? "#fff" : FARBE.tinte, ohneHilfe: true });
-    svg += t.svg; y += t.h + fs * PT * .3;
+    svg += t.svg; y += t.h + fs * PT * .3 * eng;
   });
   if (d.achtungAn !== false) {
-    y += fs * PT * .35;
+    y += fs * PT * .35 * eng;
     const pad = fs * PT * .45, ic = fs * PT * 1.05, t = T(sp.achtung, { ...o, size: fs * .92, w: w - 2 * pad - ic - pad, x0: pad + ic + pad, y0: y + pad }, c);
     const h = t.h + 2 * pad;
     svg += S.rect(0, y, w, h, farbig ? { fill: "#fbf1dc", farbe: "none", rx: 2.5 } : { farbe: FARBE.linie, d: .3, rx: 2.5 });
@@ -338,7 +339,7 @@ function anleitung(d, c, w, h, aussen) {
     } else {
       const t = spielText(d, c, sp, iw, fs, farbig), rest = ih - t.h - pad * .8;
       if (!mitBild && rest >= 0) { best = { fs, svg: `<g transform="translate(${r2(ap)} ${r2(ap + rest * .35)})">${t.svg}</g>` }; break; }
-      if (mitBild && rest >= Math.min(ih * (h > 200 ? .4 : .3), iw * BILD_VERH * .62)) {
+      if (mitBild && rest >= Math.min(ih * (h > 200 ? .4 : .3), iw * BILD_VERH * (w < 120 ? .42 : .62))) {
         const b = spielBild(d, c, sp, iw, Math.min(rest, iw * BILD_VERH * 1.05), farbig), frei = rest - b.h;
         best = { fs, svg: `<g transform="translate(${r2(ap)} ${r2(ap + frei * .3)})">${b.svg}</g><g transform="translate(${r2(ap)} ${r2(ap + frei * .3 + b.h + pad * .8)})">${t.svg}</g>` }; break;
       }
