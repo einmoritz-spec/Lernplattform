@@ -115,14 +115,16 @@
     if (!aktivW) { l.hidden = x.hidden = true; return; }
     l.hidden = x.hidden = false;
     const k = klasse();
-    l.innerHTML = `<nav>${REIHE.map(w => `<a href="#/klasse/${w}" class="${w === aktivW ? "aktiv" : ""}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
+    l.innerHTML = `<nav>${REIHE.map(w => `<a href="#/klasse/${w}" class="${w === aktivW ? "aktiv" : ""}" data-tip="${W[w].name}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${W[w].name}</span></a>`).join("")}</nav>
       ${k ? `<button class="kw-klassenwahl" id="kwKlasse" data-tip="Klasse wechseln (k)">${ic(KIDS)}<b>${esc(k.name)}</b>${ic("M7 10l5 5 5-5", ' class="pf"')}</button>` : ""}`;
-    x.innerHTML = `<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
+    x.innerHTML = `${aktivW !== "timer" && $("#kwMini")?.hidden !== false ? `<button class="kw-x-uhr" data-tip="Timer hier einblenden (t)">${ic(UHR)}</button>` : ""}<button class="kw-x-teilen" data-tip="Tafeltool teilen">${ic(TEILEN)}</button>${fsGeht() ? `<button class="kw-x-voll" data-tip="${fsEl() ? "Vollbild verlassen (v)" : "Vollbild (v)"}">${fsEl() ? IC.vollAus : IC.voll}</button>` : ""}
       ${nurTafel() ? "" : `<button class="kw-x-zu" data-tip="Schließen (Esc)" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button>`}`;
     $("#kwKlasse", l)?.addEventListener("click", e => klassenWahl(e.currentTarget));
     x.style.setProperty("--kw-xn", x.querySelectorAll("button").length); l.style.setProperty("--kw-xn", x.querySelectorAll("button").length);
+    eng();
     $(".kw-x-zu", x)?.addEventListener("click", verlassen);
     $(".kw-x-teilen", x).onclick = teilen;
+    $(".kw-x-uhr", x)?.addEventListener("click", () => miniAuf());
     $(".kw-x-voll", x)?.addEventListener("click", () => echt(!fsEl()));
   }
   /* ---------- Teilen ----------
@@ -161,11 +163,13 @@
     return pop(knopf, `<div class="kw-kw-liste">${D.klassen.map((x, i) => `<button class="kw-kw-eintrag ${x === k ? "an" : ""}" data-k="${x.id}">
         <span class="nr">${i < 9 ? i + 1 : ""}</span><b>${esc(x.name)}</b><small>${x.kinder.length} ${x.kinder.length === 1 ? "Kind" : "Kinder"}</small>${x === k ? ic("M5 12l5 5 9-10", ' class="ok"') : ""}</button>`).join("")}</div>
       <div class="kw-pop-neu"><input id="kwKwName" placeholder="Neue Klasse, z. B. 3a" autocomplete="off"><button class="kw-knopf haupt" data-neu>${ic("M12 5v14M5 12h14")}</button></div>
+      ${k?.kinder.length ? `<button class="kw-kw-verwalten" data-da>${ic(KIDS)}Wer fehlt heute?<small>${weg(k).size ? weg(k).size + " fehlen" : "alle da"}</small></button>` : ""}
       <a class="kw-kw-verwalten" href="#/klasse/liste">${ic("M8 6h12M8 12h12M8 18h12M4 6h.1M4 12h.1M4 18h.1")}Klassenliste bearbeiten</a>`, p => {
       p.classList.add("kw-kw-pop");
       p.onclick = e => {
         const b = e.target.closest("[data-k]"); if (b) { p.remove(); klasseWechseln(b.dataset.k); return; }
         if (e.target.closest("[data-neu]")) neu();
+        if (e.target.closest("[data-da]")) { p.remove(); anwesenheit(); return; }
         if (e.target.closest(".kw-kw-verwalten")) p.remove();
       };
       const neu = () => { const n = $("#kwKwName", p).value.trim(); if (!n) { $("#kwKwName", p).focus(); return; } p.remove(); klasseAnlegen(n); if (aktivW) zeige(aktivW === "liste" ? "liste" : aktivW, ctx); hinweis(n); };
@@ -175,6 +179,63 @@
       $(".kw-kw-eintrag.an", p)?.focus();
     });
   }
+
+  /* ---------- Großfenster (Anwesenheit, Tastenhilfe) ---------- */
+  let ovNachher = null;
+  function ov(html, klasse = "") {
+    ovZu(true);
+    const o = document.createElement("div"); o.className = "kw-ov " + klasse;
+    o.innerHTML = `<div class="kw-ov-karte">${html}</div>`;
+    o.addEventListener("pointerdown", e => { if (e.target === o) ovZu(); });
+    document.body.append(o); wach();
+    return o;
+  }
+  function ovZu(still) { const o = $(".kw-ov"); if (!o) return; o.remove(); const f = ovNachher; ovNachher = null; if (!still) f?.(); }
+
+  /* Wer fehlt heute? – Namen antippen, fehlende werden durchgestrichen (gilt nur heute) */
+  function anwesenheit() {
+    const k = klasse(); if (!k?.kinder.length) return;
+    const male = o => {
+      const w = weg(k);
+      $(".kw-an-namen", o).innerHTML = k.kinder.map(c => `<button data-id="${c.id}" class="${w.has(c.id) ? "fehlt" : ""}">${esc(c.name)}</button>`).join("");
+      $(".kw-an-zahl", o).textContent = w.size ? `${k.kinder.length - w.size} von ${k.kinder.length} da` : `alle ${k.kinder.length} da`;
+    };
+    const o = ov(`<div class="kw-ov-kopf"><b>Wer fehlt heute?</b><span class="kw-an-zahl"></span>
+        <button class="kw-ov-zu" aria-label="Fertig">${ic("M5 12l5 5 9-10")}</button></div>
+      <div class="kw-an-namen"></div>`, "kw-an");
+    male(o);
+    $(".kw-an-namen", o).onclick = e => { const b = e.target.closest("[data-id]"); if (!b) return; wegSetzen(b.dataset.id, !b.classList.contains("fehlt"), k); male(o); };
+    $(".kw-ov-zu", o).onclick = () => ovZu();
+    ovNachher = () => { if (aktivW) zeige(aktivW, ctx); };
+  }
+
+  /* Tastenhilfe (?) – allgemeine Kürzel und die des offenen Werkzeugs */
+  function hilfe() {
+    if ($(".kw-ov.kw-hilfe")) { ovZu(); return; }
+    const kb = t => t.split(" ").map(x => `<kbd>${esc(x)}</kbd>`).join("");
+    const zeile = ([t, was]) => `<div>${kb(t)}<span>${esc(was)}</span></div>`;
+    const alle = [["← →", "Werkzeug wechseln"], ["k", "Klasse wechseln"], ["a", "Wer fehlt heute?"], ["t", "Timer hier einblenden"], ["v", "Vollbild"], ["?", "Diese Übersicht"]];
+    if (!nurTafel()) alle.push(["Esc", "Tafeltool schließen"]);
+    const eigen = W[aktivW]?.tasten || [];
+    const o = ov(`<div class="kw-ov-kopf"><b>Tastenkürzel</b><button class="kw-ov-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button></div>
+      <div class="kw-hi-spalten">${eigen.length ? `<section><h4>${esc(W[aktivW].name)}</h4>${eigen.map(zeile).join("")}</section>` : ""}<section><h4>Überall</h4>${alle.map(zeile).join("")}</section></div>`, "kw-hilfe");
+    $(".kw-ov-zu", o).onclick = () => ovZu();
+  }
+
+  /* Timer neben jedem Werkzeug: kleine Uhr oben links, Bedienung im Popover (timer.js) */
+  function miniAuf() {
+    if (aktivW === "timer") return;
+    T.mini = true; timerChip();
+    const m = $("#kwMini"); if (m && KL.miniTimer) KL.miniTimer(m);
+  }
+
+  /* reicht der Platz nicht, zeigt die Leiste nur Symbole (Name beim Überfahren) */
+  function eng() {
+    const l = $("#kwVL"), nav = $("nav", l || document.createElement("i")); if (!nav) return;
+    l.classList.remove("eng");
+    if (nav.scrollWidth > nav.clientWidth + 1) l.classList.add("eng");
+  }
+  addEventListener("resize", () => { if (aktivW) eng(); });
 
   /* oberen Rand beobachten */
   let obenT = 0;
@@ -197,7 +258,7 @@
     if (!aktivW) return;
     ruheT = setTimeout(function ruhe() {
       // nur ein offenes Einstellungsfenster oder ein Eingabefeld hält die Leisten offen – sonst zählt allein, ob sich etwas bewegt
-      if ($(".kw-pop") || document.activeElement?.matches?.("input, textarea, select, [contenteditable]")) { ruheT = setTimeout(ruhe, 2000); return; }
+      if ($(".kw-pop, .kw-ov") || document.activeElement?.matches?.("input, textarea, select, [contenteditable]")) { ruheT = setTimeout(ruhe, 2000); return; }
       document.activeElement?.blur?.(); document.body.classList.remove("kw-oben"); document.body.classList.add("kw-ruhig");
     }, 3500);
   }
@@ -206,10 +267,14 @@
   document.addEventListener("keydown", e => {
     if (!aktivW || !/^#\/klasse/.test(location.hash)) return;
     if (e.target.matches?.("input, textarea, select") || e.target.isContentEditable || e.ctrlKey || e.altKey || e.metaKey) return;
-    if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if ($(".kw-pop")) $(".kw-pop").remove(); else verlassen(); }
-    else if (e.key === "v") { e.preventDefault(); echt(!fsEl()); }
+    if ($(".kw-ov") && e.key !== "Escape") { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ovZu(); } e.stopImmediatePropagation(); return; }
+    if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if ($(".kw-pop")) $(".kw-pop").remove(); else if ($(".kw-ov")) ovZu(); else verlassen(); }
+    else if (e.key === "v") { e.preventDefault(); e.stopPropagation(); echt(!fsEl()); }
+    else if (e.key === "a" && klasse()?.kinder.length) { e.preventDefault(); e.stopPropagation(); anwesenheit(); }
+    else if (e.key === "t" && aktivW !== "timer") { e.preventDefault(); e.stopPropagation(); miniAuf(); }
+    else if (e.key === "?" || (e.key === "ß" && e.shiftKey)) { e.preventDefault(); e.stopPropagation(); hilfe(); }
     else if (e.key === "k" && D.klassen.length) {
-      e.preventDefault(); const da = document.body.classList.contains("kw-oben"); obenZeigen(true);
+      e.preventDefault(); e.stopPropagation(); const da = document.body.classList.contains("kw-oben"); obenZeigen(true);
       setTimeout(() => { const b = $("#kwKlasse"); if (b) klassenWahl(b); else location.hash = "#/klasse/liste"; }, da ? 0 : 260);
     }
   }, true);
@@ -220,7 +285,7 @@
       try { localStorage.removeItem("gsp.kwOffen"); } catch { }
       document.body.classList.remove("kw-modus", "kw-voll", "kw-ruhig", "kw-oben");
       if (fsEl()) echt(false);
-      $(".kw-pop")?.remove(); oben();
+      $(".kw-pop")?.remove(); $(".kw-ov")?.remove(); oben();
     }
     timerChip();
   });
@@ -241,12 +306,20 @@
   }
   const zeit = ms => { const s = Math.ceil(ms / 1000), m = Math.floor(s / 60); return m >= 60 ? `${Math.floor(m / 60)}:${String(m % 60).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}` : `${m}:${String(s % 60).padStart(2, "0")}`; };
   function timerChip() {
-    /* im Vollbild fehlt die Kopfzeile: dort zeigt eine kleine Uhr oben rechts den laufenden Timer */
+    /* im Vollbild fehlt die Kopfzeile: dort zeigt eine kleine Uhr oben links den Timer – antippen öffnet die Bedienung */
     let mini = $("#kwMini");
-    if (!mini) { mini = document.createElement("a"); mini.id = "kwMini"; mini.className = "kw-mini-timer"; mini.href = "#/klasse/timer"; document.body.append(mini); }
-    const miniZeigen = aktivW && aktivW !== "timer" && (T.laeuft || T.fertig);
-    mini.hidden = !miniZeigen;
-    if (miniZeigen) { mini.classList.toggle("fertig", T.fertig); mini.innerHTML = ic(UHR) + `<b>${T.fertig ? "0:00" : zeit(T.modus === "ab" ? T.rest : T.gelaufen)}</b>`; }
+    if (!mini) {
+      mini = document.createElement("button"); mini.id = "kwMini"; mini.className = "kw-mini-timer"; mini.dataset.tip = "Timer (t)"; document.body.append(mini);
+      mini.onclick = () => KL.miniTimer?.(mini);
+    }
+    const angefangen = T.laeuft || T.fertig || (T.modus === "ab" ? T.rest < T.dauer : T.gelaufen > 0);
+    const miniZeigen = aktivW && aktivW !== "timer" && (angefangen || T.mini);
+    if (mini.hidden !== !miniZeigen) { mini.hidden = !miniZeigen; if (aktivW) oben(); }
+    if (miniZeigen) {
+      const anteil = T.modus === "ab" ? (T.fertig ? 0 : T.rest / T.dauer) : 1;
+      mini.classList.toggle("fertig", T.fertig); mini.classList.toggle("pause", !T.laeuft && !T.fertig);
+      mini.innerHTML = `<i class="torte" style="--a:${anteil.toFixed(4)}" aria-hidden="true"></i><b>${T.fertig ? "0:00" : zeit(T.modus === "ab" ? T.rest : T.gelaufen)}</b>`;
+    }
     let chip = $("#kwTimerChip");
     const zeigen = (T.laeuft || T.fertig) && aktivW !== "timer";
     if (!chip && zeigen) {
@@ -299,6 +372,6 @@
 
   window.KL = { D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, einst,
     werkzeug, zeige, W, REIHE, T, timerTakt, timerChip, zeit, gong, pop, ohneKlasse, FARBEN, FARB_RAND,
-    get aktiv() { return aktivW; }, nurTafel, neu: () => zeige(aktivW, ctx), verlassen, ICON_EINST, AUGE, AUGE_ZU };
+    get aktiv() { return aktivW; }, nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, ICON_EINST, AUGE, AUGE_ZU };
   timerTakt();
 })();

@@ -598,3 +598,75 @@ html.gs-dunkel .kw-a-karte,html.gs-dunkel .kw-z-karte{box-shadow:0 10px 34px rgb
 .kw-li-kinder table.gitter td.da{padding:6px 6px}
 .kw-li-kinder table.gitter,.kw-li-kinder table.gitter thead,.kw-li-kinder table.gitter thead tr,.kw-li-kinder table.gitter th{border:0;box-shadow:none;background:none}
 @media (max-width:600px){.kw-li-geraet{display:none}}
+
+/* Namen ziehen: vor dem ersten Ziehen kleine Karte, die Namen bekommen den Platz */
+.kw-z-karten .kw-z-karte{transition:min-height .35s cubic-bezier(.3,1.2,.5,1),min-width .35s,border-color .3s}
+.kw-z-karten.wartet .kw-z-karte,body.kw-voll .kw-z-karten.wartet .kw-z-karte{min-height:min(22vh,200px);min-width:min(420px,60vw)}
+.kw-z-karten.wartet.n2 .kw-z-karte,body.kw-voll .kw-z-karten.wartet.n2 .kw-z-karte{min-width:min(300px,40vw)}
+.kw-z-karten.wartet.n3 .kw-z-karte,body.kw-voll .kw-z-karten.wartet.n3 .kw-z-karte{min-width:min(240px,28vw)}
+.kw-z-karten.wartet .kw-z-name,body.kw-voll .kw-z-karten.wartet .kw-z-name{font-size:clamp(48px,6vw,96px)}
+.kw-z-liste{max-width:min(1500px,94vw);gap:12px}
+.kw-z-stand{display:flex;align-items:center;gap:10px}
+.kw-z-da{border:0;background:var(--flaeche);color:var(--grau);font:800 11px Nunito,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:3px 9px;border-radius:8px;cursor:pointer}
+.kw-z-da:hover{color:var(--akzent);background:var(--akzent-hell)}
+.kw-z-namen{gap:8px}
+.kw-z-namen button{font-size:clamp(15px,1.35vw,22px);padding:6px 14px;border-radius:12px}
+.kw-z-namen button.jetzt{background:var(--akzent);color:#fff;opacity:1;text-decoration:none}
+
+/* Großfenster: Anwesenheit und Tastenkürzel */
+.kw-ov{position:fixed;inset:0;z-index:95;display:grid;place-items:center;padding:24px;background:rgba(30,38,51,.28);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);animation:kwOv .18s ease-out}
+@keyframes kwOv{from{opacity:0}}
+.kw-ov-karte{width:min(1100px,100%);max-height:calc(100dvh - 48px);overflow:auto;box-sizing:border-box;background:var(--karte);border-radius:24px;padding:20px 24px 24px;box-shadow:0 24px 70px rgba(30,38,51,.25);animation:kwPop .2s ease-out}
+.kw-ov-kopf{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.kw-ov-kopf b{font:800 clamp(20px,2vw,28px) Nunito,sans-serif;color:var(--tinte)}
+.kw-ov-kopf span{color:var(--hell);font-weight:700;font-size:15px}
+.kw-ov-zu{margin-left:auto;width:46px;height:46px;border-radius:50%;border:0;display:grid;place-items:center;background:var(--akzent);color:#fff;cursor:pointer;flex:none}
+.kw-hilfe .kw-ov-zu{background:var(--flaeche);color:var(--grau)}
+.kw-ov-zu svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.kw-an-namen{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.kw-an-namen button{min-height:58px;border:2px solid var(--linie);border-radius:16px;background:var(--karte);color:var(--tinte);font:800 clamp(17px,1.5vw,22px) Andika,Nunito,sans-serif;cursor:pointer;
+  padding:6px 10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.kw-an-namen button:hover{border-color:var(--akzent-hell)}
+.kw-an-namen button.fehlt{background:var(--flaeche);border-color:transparent;color:var(--hell);text-decoration:line-through}
+.kw-hilfe .kw-ov-karte{width:min(640px,100%)}
+.kw-hi-spalten{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px 28px}
+.kw-hi-spalten h4{margin:0 0 6px;font-size:12px;font-weight:800;color:var(--hell);text-transform:uppercase;letter-spacing:.06em}
+.kw-hi-spalten div{display:flex;align-items:center;gap:5px;padding:6px 0;border-top:1px solid var(--linie);font-size:15px;color:var(--tinte)}
+.kw-hi-spalten span{margin-left:8px}
+.kw-hi-spalten kbd{min-width:22px;padding:2px 7px;border-radius:7px;background:var(--flaeche);box-shadow:inset 0 -2px 0 var(--linie);font:700 13px Nunito,sans-serif;text-align:center;color:var(--tinte)}
+
+/* kleiner Timer neben anderen Werkzeugen */
+.kw-mini-timer{border:0;cursor:pointer}
+.kw-mini-timer svg.ring{width:1.05em;height:1.05em;transform:rotate(-90deg)}
+.kw-mini-timer svg.ring circle{fill:none;stroke-width:4.5}
+.kw-mini-timer svg.ring .spur{stroke:var(--flaeche)}
+.kw-mini-timer svg.ring .rest{stroke:var(--akzent);stroke-linecap:round;transition:stroke-dasharray .25s linear}
+.kw-mini-timer.pause b{color:var(--grau)}
+.kw-mt-pop{gap:10px!important}
+.kw-mt-vor{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.kw-mt-vor button{border:0;background:var(--flaeche);border-radius:10px;padding:7px 0;font:800 16px Nunito,sans-serif;color:var(--tinte);cursor:pointer}
+.kw-mt-vor button small{font-size:10px;color:var(--hell);margin-left:2px}
+.kw-mt-vor button.an{background:var(--akzent-hell);color:var(--akzent)}
+.kw-mt-leiste{display:flex;align-items:center;justify-content:center;gap:6px}
+.kw-mt-leiste .kw-knopf{flex:1;justify-content:center}
+.kw-mt-unten{display:flex;justify-content:space-between;border-top:1px solid var(--linie);padding-top:8px}
+.kw-mt-unten a,.kw-mt-unten button{display:flex;align-items:center;gap:6px;border:0;background:none;color:var(--grau);font:700 13px Nunito,sans-serif;text-decoration:none;cursor:pointer;padding:4px 6px;border-radius:8px}
+.kw-mt-unten a:hover,.kw-mt-unten button:hover{color:var(--tinte);background:var(--flaeche)}
+.kw-mt-unten svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kw-x-uhr{color:var(--grau)!important}
+.kw-x-uhr:hover{color:var(--tinte)!important;background:var(--karte)!important}
+.kw-kw-verwalten small{margin-left:auto;color:var(--hell);font-size:12px}
+button.kw-kw-verwalten{border:0;background:none;cursor:pointer;font-family:inherit;width:100%;text-align:left}
+@media (max-width:600px){.kw-an-namen{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}.kw-ov{padding:10px}.kw-ov-karte{padding:16px}}
+html.gs-dunkel .kw-ov{background:rgba(0,0,0,.5)}
+.kw-mini-timer{font-size:clamp(24px,2.5vw,42px);padding:8px 16px 8px 12px;gap:10px;border-radius:18px}
+.kw-mini-timer .torte{width:.95em;height:.95em;border-radius:50%;flex:none;background:conic-gradient(var(--akzent) calc(var(--a) * 1turn),var(--flaeche) 0);box-shadow:0 0 0 2px var(--karte),0 0 0 3.5px var(--linie)}
+.kw-mini-timer.pause .torte{opacity:.55}
+.kw-mini-timer.fertig .torte{background:#e8a33a}
+/* obere Leiste: nie unter die Knöpfe rechts oder den kleinen Timer links rutschen */
+@media (min-width:901px){.kw-vl{max-width:calc(100vw - 2 * (var(--kw-xn,2) * 56px + 24px))}.kw-vl nav{flex:0 1 auto;min-width:0}}
+.kw-vl.eng nav a span{display:none}
+.kw-vl.eng nav a{padding:0 11px}
+.kw-vl:not(.eng) nav a[data-tip]::after{display:none}
+.kw-vl nav a{position:relative}
+@media (max-width:1100px){.kw-mini-timer{transition:transform .25s}body.kw-oben .kw-mini-timer{transform:translateY(58px)}}

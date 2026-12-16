@@ -101,6 +101,7 @@
     // eine Einteilung zählt für „nicht wie letztes Mal“, wenn sie mindestens 1 Minute stand
     if (k.aktuell && Date.now() - k.aktuell.zeit > 60e3 && !k.aktuell.gemerkt) { k.verlauf = [...(k.verlauf || []), k.aktuell.gruppen].slice(-5); k.aktuell.gemerkt = true; }
   }
+  let taste = () => { };
   function bilden() {
     const k = klasse(); merkenFuerVerlauf(k);
     const r = einteilen(anwesend(k), k, E());
@@ -220,8 +221,14 @@
   const neuLayout = () => { clearTimeout(layoutT); layoutT = setTimeout(() => { if (el && !zieh && !document.querySelector(".kw-pop")) zeichne(); }, 180); };
   KL.werkzeug("gruppen", {
     name: "Gruppen", ic: "M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z",
-    zeige(seite) { el = seite; auge = false; warnungen = []; zeichne(); addEventListener("resize", neuLayout); },
-    weg() { const k = klasse(); if (k) { merkenFuerVerlauf(k); speichern(); } el = null; removeEventListener("resize", neuLayout); },
+    tasten: [["Leertaste", "Gruppen bilden"]],
+    zeige(seite) {
+      el = seite; auge = false; warnungen = []; zeichne(); addEventListener("resize", neuLayout);
+      document.removeEventListener("keydown", taste);
+      taste = ev => { if (ev.key === " " && !ev.target.matches("input, textarea, select, [contenteditable]") && klasse()?.kinder.length) { ev.preventDefault(); bilden(); } };
+      document.addEventListener("keydown", taste);
+    },
+    weg() { const k = klasse(); if (k) { merkenFuerVerlauf(k); speichern(); } el = null; removeEventListener("resize", neuLayout); document.removeEventListener("keydown", taste); },
   });
   KL.einteilen = einteilen; // für Tests
 })();
