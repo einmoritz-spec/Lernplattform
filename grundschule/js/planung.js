@@ -18,6 +18,7 @@
     ueber: ic('<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 12h8M9 15.5h8M9 19h5"/>'), tabelle: ic('<rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 10h18M9 10v9"/>'),
     einheit: ic('<path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/>'), links: ic("M15 6l-6 6 6 6"),
     bogen: ic('<path d="M6 2h12v20H6z"/><path d="M9 7h6M9 11h6M9 15h4"/>'),
+    entwurf: ic('<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 12h3M9 15.5h7M9 19h7"/><path d="M15.5 10.5l1.5 1.5"/>'),
   };
   const PHASEN = ["Einstieg", "Erarbeitung", "Sicherung", "Reflexion", "Abschluss", "Übung", "Transfer", "Hinführung", "Präsentation", "Bewegungspause"];
   const SOZIAL = ["", "Plenum", "Sitzkreis", "Unterrichtsgespräch", "Einzelarbeit", "Partnerarbeit", "Gruppenarbeit", "Stationen", "Lehrervortrag"];
@@ -115,7 +116,7 @@
         <div class="pl-titelzeile">
           <h1 contenteditable="plaintext-only" spellcheck="true" data-leer="${esc(t?.titel || "Titel der Stunde")}" id="plTitel">${esc(p.titel)}</h1>
           <div class="pl-seg pl-ansicht" id="plAnsicht"><button data-a="planung" class="${ansicht === "planung" ? "an" : ""}">Planung</button><button data-a="reflexion" class="${ansicht === "reflexion" ? "an" : ""}">Reflexion</button></div>
-          <div class="pl-export"><button class="pl-rund" id="plUeber" data-tip="Übersicht als PDF">${IC.ueber}</button><button class="pl-rund" id="plDruck" data-tip="Verlaufsplan als PDF">${IC.tabelle}</button><button class="pl-rund" id="plWord" data-tip="Verlaufsplan als Word-Datei">${IC.word}</button></div>
+          <div class="pl-export"><button class="pl-rund" id="plUeber" data-tip="Übersicht als PDF">${IC.ueber}</button><button class="pl-rund" id="plDruck" data-tip="Verlaufsplan als PDF">${IC.tabelle}</button><button class="pl-rund" id="plWord" data-tip="Verlaufsplan als Word-Datei">${IC.word}</button><button class="pl-rund" id="plEntwurf" data-tip="Entwurf als Word-Datei">${IC.entwurf}</button></div>
         </div>
         <div class="pl-meta">
           <button class="pl-thema ${t ? "da" : ""}" id="plThema">${IC.buch}${t ? `<span><small>${esc(FACHNAME[t.fach] || t.fach)}</small>${esc(t.titel)}</span>` : "<span>Thema wählen</span>"}${IC.zu}</button>
@@ -163,6 +164,7 @@
     $("#plAnsicht", el).onclick = e => { const b = e.target.closest("[data-a]"); if (!b || b.dataset.a === ansicht) return; ansicht = b.dataset.a; editor(el, p); };
     $("#plUeber", el).onclick = async () => { await litLaden(); uebersichtDrucken(p, t, bz); };
     $("#plWord", el).onclick = () => word(p, t);
+    $("#plEntwurf", el).onclick = async e => { const k = e.currentTarget; await litLaden(); if (!window.APA) await new Promise((ok, f) => { const sc = document.createElement("script"); sc.src = "js/apa.js"; sc.onload = ok; sc.onerror = f; document.head.append(sc); }); window.PlanungEntwurf.dialog(k, p); };
     $("#plDruck", el).onclick = () => drucken(p, t);
     const t1 = $("#plTitel", el); t1.oninput = () => { p.titel = t1.innerText.trim(); aendern(); }; t1.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); t1.blur(); } };
     $("#plKlasse", el).onclick = e => { const b = e.target.closest("button"); if (!b) return; p.klasse = p.klasse === b.dataset.k ? "" : b.dataset.k; aendern(true); };
