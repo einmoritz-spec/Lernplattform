@@ -230,6 +230,35 @@ def test_fuer_wen_und_kopie_fuer_andere_gruppe(pg):
     assert pg.evaluate("ABSpeicher.liste().find(x => x.name === 'Wochenplan').bs[0].fuerKl") == "3a"
 
 
+def test_dateinamen(pg):
+    jetzt, naechste, alt = pg.evaluate(WOCHEN)
+    pg.evaluate(ANDERE, [jetzt, naechste, alt])
+    pg.evaluate("() => { const d = ABSpeicher.liste().find(x => x.name === 'Förderplan'); Object.assign(d.bs[0], { fuerKl: '3a', fuerArt: 'diff', fuerZus: 'leicht' }); }")
+    blatt(pg, zeilen=ZEILEN, mo=jetzt, fuerKl="Klasse 3A", plaene={naechste: {"zeilen": "Mathematik | X | | P"}})
+    kw = pg.evaluate(f"AB.kwDatei(AB.planWoche.montag({{ mo: '{jetzt}' }}))")
+    kw2 = pg.evaluate(f"AB.kwDatei(AB.planWoche.montag({{ mo: '{naechste}' }}))")
+    planer(pg)
+    pg.locator('[data-pv="drucken"]').click()
+    with pg.expect_download(timeout=30000) as dl:
+        pg.locator('.pv-pop [data-w="pdf"]').click()
+    assert dl.value.suggested_filename == f"Kl3a Wochenplan {kw}.pdf"
+    # Druckdialog: der Seitentitel ist der Dateiname, danach wieder der alte
+    pg.evaluate("window.__titel = []; window.print = () => window.__titel.push(document.title); 0")
+    titel0 = pg.title()
+    pg.locator('[data-pv="drucken"]').click(); pg.locator('.pv-pop [data-w="drucken"]').click(); pg.wait_for_timeout(300)
+    assert pg.evaluate("window.__titel") == [f"Kl3a Wochenplan {kw}"]
+    pg.evaluate("dispatchEvent(new Event('afterprint'))"); assert pg.title() == titel0
+    # Sammel-PDF über zwei Wochen und zwei Fassungen derselben Klasse
+    pg.locator('[data-pv="drucken"]').click(); pg.locator('.pv-pop [data-w="wochen"]').click(); pg.wait_for_timeout(300)
+    pop = pg.locator(".pv-pop")
+    pop.locator(f'[data-wk="{naechste}"]').click()
+    k4 = pg.evaluate("ABSpeicher.liste().find(x => x.name === 'Klasse 4').id")
+    pop.locator(f'input[data-q="{k4}"]').uncheck(); pg.wait_for_timeout(200)
+    with pg.expect_download(timeout=60000) as dl:
+        pop.locator('[data-w="pdf"]').click()
+    assert dl.value.suggested_filename == f"Kl3a Wochenpläne {kw} bis {kw2[5:]} (2 Fassungen).pdf"
+
+
 def test_laufzettel_stationskarten_schreiben_zurueck(pg):
     blatt(pg, typ="laufzettel")
     waehlen(pg)

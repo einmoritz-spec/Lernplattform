@@ -201,15 +201,24 @@ AB.planWoche = {
   zielText(d, n) { return wocheAb(plus(montagVon(d), 7 * n)); },
 };
 /* für wen ist der Plan? Klasse (3a), Variante (ganze Klasse, differenziert, ein Kind) – nur zum Ordnen und Drucken, nicht auf dem Blatt */
+/* Klassennamen: „Klasse 3 A“, „3A“, „kl.3a“ → „3a“; jahrgangsgemischt „1/2“, „1-2b“ → „1/2“, „1/2b“; Namen wie „Igelklasse“ bleiben */
+AB.klasseNorm = v => {
+  let t = String(v ?? "").trim().replace(/^(klasse|kl\.?)\s*/i, "").trim();
+  let m = /^(\d)\s*([a-zäöü])?$/i.exec(t); if (m) return m[1] + (m[2] || "").toLowerCase();
+  m = /^(\d)\s*[\/+\-–]\s*(\d)\s*([a-zäöü])?$/i.exec(t); if (m) return `${m[1]}/${m[2]}${(m[3] || "").toLowerCase()}`;
+  return t;
+};
+/* Kürzel für Dateinamen: Kl3, Kl3a, Kl1-2b – so findet „Kl3“ alles für die dritte Klasse, auch 3a und 3b */
+AB.klasseCode = v => { const k = AB.klasseNorm(v); return !k ? "" : /^\d/.test(k) ? "Kl" + k.replace("/", "-") : k; };
 AB.planGruppe = b => {
-  const kl = String(b?.fuerKl || "").trim(), art = b?.fuerArt || "", zus = String(b?.fuerZus || "").trim();
+  const kl = AB.klasseNorm(b?.fuerKl), art = b?.fuerArt || "", zus = String(b?.fuerZus || "").trim();
   const extra = art === "diff" ? "differenziert" + (zus ? " · " + zus : "") : art === "kind" ? zus || "ein Kind" : "";
   const text = kl ? kl + (extra ? ` (${extra})` : "") : extra ? extra[0].toUpperCase() + extra.slice(1) : "";
   return { kl, art, zus, text, sort: [kl || "~", { "": 0, diff: 1, kind: 2 }[art] ?? 3, zus].join("|") };
 };
 AB.planGruppeDoc = d => { const b = (d?.bs || []).find(x => x.typ === "wochenplan" && (x.fuerKl || x.fuerArt)); return b ? AB.planGruppe(b) : null; };
 /* alle bisher benutzten Klassen (für die Schnellauswahl) */
-AB.planKlassen = () => [...new Set((window.ABSpeicher?.liste?.() || []).flatMap(d => (d.bs || []).filter(x => x.typ === "wochenplan").map(x => String(x.fuerKl || "").trim())).filter(Boolean))].sort((a, b) => a.localeCompare(b, "de", { numeric: true }));
+AB.planKlassen = () => [...new Set((window.ABSpeicher?.liste?.() || []).flatMap(d => (d.bs || []).filter(x => x.typ === "wochenplan").map(x => AB.klasseNorm(x.fuerKl))).filter(Boolean))].sort((a, b) => a.localeCompare(b, "de", { numeric: true }));
 /* zuletzt bearbeiteter Wochenplan aus allen gespeicherten Blättern (Vorlage für einen neuen Plan) */
 function letzterPlan() {
   try {

@@ -4303,7 +4303,34 @@ function laden() {
   };
   inp.click();
 }
-const dateiname = d => (d.s.titel || d.name || "Arbeitsblatt").replace(/[^\p{L}\p{N} _.-]+/gu, "").trim().replace(/\s+/g, " ") || "Arbeitsblatt";
+/* Dateinamen: Klasse · Fach – Ordner – Titel (Fassung, Sprache, Silben) – Lösungen
+   Wochenplan:   Klasse Wochenplan Jahr-KW (differenziert/Kind)
+   Klasse zuerst, damit die Dateien im Ordner nach Klassen zusammenstehen; Jahr vor KW, damit sie zeitlich richtig sortiert sind */
+const FACH_DATEI = { mathe: "Mathe", deutsch: "Deutsch", sache: "Sachunterricht" };
+const sauber = t => String(t || "").replace(/[\\/:*?"<>|#%&{}$!'@`=^~\[\];]+/g, " ").replace(/\s+/g, " ").trim();
+const kwText = mo => { const do_ = new Date(mo); do_.setDate(do_.getDate() + 3); return `${do_.getFullYear()}-KW${String(AB.planWoche.kw(mo)).padStart(2, "0")}`; };
+AB.kwDatei = kwText;
+function dateiname(d, art) {
+  const s = d.s || {}, wp = (d.bs || []).find(b => b.typ === "wochenplan"), g = wp ? AB.planGruppe(wp) : null;
+  const kl = AB.klasseCode(g?.kl || s.klasse || ""), extra = [];
+  let name;
+  if (wp && AB.planWoche) {
+    name = [kl, "Wochenplan", kwText(AB.planWoche.montag(wp))].filter(Boolean).join(" ");
+    if (g?.art === "diff") extra.push("differenziert", g.zus); else if (g?.art === "kind") extra.push(g.zus || "ein Kind");
+  } else {
+    const titel = sauber(s.titel || basisName(d.name) || "Arbeitsblatt"), ordner = sauber(s.ordner);
+    const kopf = [kl, FACH_DATEI[fachVon(d)]].filter(Boolean).join(" ");
+    const mitOrdner = ordner && !titel.toLowerCase().includes(ordner.toLowerCase()) && !ordner.toLowerCase().includes(titel.toLowerCase());
+    name = [kopf, mitOrdner ? ordner : "", titel].filter(Boolean).join(" – ");
+    if (s.fassung) extra.push(s.fassung);
+  }
+  if (s.sprache && AB.SP?.[s.sprache]) extra.push(AB.SP[s.sprache].n.replace(/\s*\(.*\)/, ""));
+  if (lhAktiv(s)) extra.push("Silben");
+  const ex = extra.map(sauber).filter(Boolean);
+  name = sauber(name) + (ex.length ? ` (${ex.join(", ")})` : "") + (art === "loes" ? " – Lösungen" : art === "beide" ? " – mit Lösungen" : "");
+  return name.slice(0, 150).trim() || "Arbeitsblatt";
+}
+AB.dateiname = dateiname;
 /* bleibt stehen, bis die Arbeit fertig ist (mit Drehkreis) */
 function arbeitet(t) {
   const m = document.createElement("div"); m.className = "ab-meldung arbeitet"; m.innerHTML = `<span class="ab-dreh"></span>${esc(t)}`; document.body.appendChild(m);
@@ -4333,6 +4360,8 @@ function seitenFuer(art) {
   return { svgs: out, dims, W: L1.W, H: L1.H };
 }
 function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z. B. mehrere Wochen aus dem Planer)
+  /* „Als PDF speichern“ im Druckdialog schlägt den Seitentitel als Dateinamen vor */
+  const titel0 = document.title; document.title = seiten?.name || dateiname(doc, art);
   const { svgs, dims } = seiten || seitenFuer(art);
   $("#abDruckbox")?.remove(); $("#abDruckStil")?.remove();
   const box = document.createElement("div"); box.id = "abDruckbox"; box.innerHTML = svgs.map((s, i) => `<div class="ab-druckseite ${dims[i][0] > dims[i][1] ? "quer" : "hoch"}">${s}</div>`).join("");
@@ -4340,7 +4369,7 @@ function drucken(art, seiten) {   // seiten: fertige Seiten von außen (z. B. me
   const st = document.createElement("style"); st.id = "abDruckStil"; st.textContent = `@page{size:A4;margin:0} @page quer{size:A4 landscape;margin:0} @page hoch{size:A4;margin:0} .ab-druckseite.hoch{page:hoch} .ab-druckseite.quer{page:quer} .ab-druckseite.hoch svg{width:210mm;height:297mm} .ab-druckseite.quer svg{width:297mm;height:210mm}`;
   document.head.appendChild(st);
   document.body.classList.add("ab-druckt");
-  const fertig = () => { document.body.classList.remove("ab-druckt"); box.remove(); st.remove(); window.removeEventListener("afterprint", fertig); };
+  const fertig = () => { document.body.classList.remove("ab-druckt"); box.remove(); st.remove(); document.title = titel0; window.removeEventListener("afterprint", fertig); };
   window.addEventListener("afterprint", fertig);
   setTimeout(() => window.print(), 60);
 }
@@ -4351,7 +4380,7 @@ async function exportieren(wie, art, seiten) {
     await app.ladeSkript("js/blatt/export.js");
     const blob = wie === "pdf" ? await AB.exportPdf(doc, seiten || seitenFuer(art)) : await AB.exportWord(doc, art);
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
-    a.download = dateiname(doc) + (art === "loes" ? " Lösungen" : "") + (wie === "pdf" ? ".pdf" : ".docx"); a.click();
+    a.download = (seiten?.name || dateiname(doc, art)) + (wie === "pdf" ? ".pdf" : ".docx"); a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 4000);
     m.fertig(wie === "pdf" ? "PDF ist fertig." : "Word-Datei ist fertig.");
   } catch (e) { console.error(e); m.fertig(); meldung("Export fehlgeschlagen."); }

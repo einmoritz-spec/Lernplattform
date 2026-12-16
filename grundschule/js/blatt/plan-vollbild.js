@@ -523,9 +523,21 @@ function wochenDruckPop(knopf) {
     if (!auftraege.length) return;
     zuP();
     const seiten = wochenSeiten(auftraege);
+    seiten.name = sammelName(auftraege);
     if (w === "drucken") W.ctx.drucken?.("blatt", seiten); else W.ctx.exportieren?.("pdf", "blatt", seiten);
   };
   setTimeout(() => document.addEventListener("pointerdown", aussen, true));
+}
+/* Sammel-Datei: „Kl3a Wochenpläne 2026-KW51 bis KW52“ oder „Wochenpläne 2026-KW51 – Kl2, Kl3a, Kl4a“ */
+function sammelName(auftraege) {
+  if (auftraege.length === 1) { const { d, k } = auftraege[0], c = JSON.parse(JSON.stringify(d)); c.bs.filter(x => x.typ === "wochenplan").forEach(x => { x.mo = k; }); return AB.dateiname(c, "blatt"); }
+  const kws = [...new Set(auftraege.map(a => a.k))].sort().map(k => { const [j, m, t] = k.split("-").map(Number); return AB.kwDatei(new Date(j, m - 1, t)); });
+  const zeit = kws.length === 1 ? kws[0] : `${kws[0]} bis ${kws[kws.length - 1].slice(0, 4) === kws[0].slice(0, 4) ? kws[kws.length - 1].slice(5) : kws[kws.length - 1]}`;
+  const kl = [...new Set(auftraege.map(a => AB.klasseCode(AB.planGruppeDoc(a.d)?.kl || a.d.s?.klasse || "")))];
+  const gruppen = [...new Set(auftraege.map(a => a.d.id))].length;
+  if (kl.length === 1 && kl[0]) return `${kl[0]} Wochenpläne ${zeit}${gruppen > 1 ? ` (${gruppen} Fassungen)` : ""}`;
+  const bekannt = kl.filter(Boolean).sort((a, b) => a.localeCompare(b, "de", { numeric: true }));
+  return `Wochenpläne ${zeit}${bekannt.length ? " – " + bekannt.join(", ") : ""}`;
 }
 /* je Auftrag (Blatt + Woche): das Blatt mit der Liste dieser Woche, alle hintereinander */
 function wochenSeiten(auftraege) {
