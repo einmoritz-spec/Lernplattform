@@ -909,6 +909,9 @@ def main():
     alle_ids = set()
     for p in sorted((ROOT / "lehrplaene").glob("*.md")):
         lp = baue_lehrplan(p)
+        # mitgelieferte Lesefassung (lehrplaene/pdf/<datei>.pdf): „S.“-Links springen direkt dorthin; Seiten = gedruckte Seitenzahlen
+        if (ROOT / "lehrplaene" / "pdf" / f"{p.stem}.pdf").exists():
+            lp["pdf"] = f"lehrplaene/pdf/{p.stem}.pdf"
         schluessel = lp["fach"] + ("~" + lp["variante"] if lp.get("variante") else "")
         lehrplaene.setdefault(lp["land"], {})[schluessel] = lp
         for g in lp["gruppen"]:
