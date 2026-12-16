@@ -54,12 +54,14 @@
     aktivW = id;
     /* Klassenwerkzeuge sind immer Tafelansicht: ohne Portal-Kopf; beim Hereinkommen wenn möglich echtes Vollbild */
     document.body.classList.add("kw-modus", "kw-voll");
-    if (neuDa) echt(true);
+    // echtes Vollbild nur automatisch an Geräten mit Maus (Tafel-PC, Laptop); am Handy/Tablet zeigt der Browser sonst dauernd einen Hinweis
+    if (neuDa && !matchMedia("(pointer: coarse)").matches) echt(true);
     c.kopf("");
     c.unterleiste(REIHE.map(w => `<a href="#/klasse/${w}" class="ul-l ${w === id ? "aktiv" : ""}">${W[w].name}</a>`).join(""));
     const h = c.haupt();
     h.innerHTML = `<div class="kw-seite kw-${id}" id="kwSeite"></div>`;
     W[id].zeige($("#kwSeite"), { klasse: klasse(), c });
+    try { localStorage.setItem("gsp.kwOffen", "#/klasse/" + id); } catch { } // nach einem Neustart der App wieder hierher
     oben(); timerChip(); wach();
   }
 
@@ -72,20 +74,18 @@
   function echt(an) {
     const de = document.documentElement;
     try {
-      if (an && !fsEl()) { const r = (de.requestFullscreen || de.webkitRequestFullscreen)?.call(de, { navigationUI: "hide" }); r?.catch?.(() => { }); }
+      if (an && !fsEl()) { const r = (de.requestFullscreen || de.webkitRequestFullscreen)?.call(de); r?.catch?.(() => { }); }
       if (!an && fsEl()) { fsSelbst = true; const r = (document.exitFullscreen || document.webkitExitFullscreen)?.call(document); r?.catch?.(() => { }); }
     } catch { }
   }
   ["fullscreenchange", "webkitfullscreenchange"].forEach(ev => document.addEventListener(ev, () => {
     if (fsEl()) { echtesVoll = true; }
-    else if (echtesVoll) {
-      echtesVoll = false;
-      // vom Browser beendet (Esc, Zurück-Geste): Klassenwerkzeuge ganz verlassen; selbst beendet: nur das Vollbild
-      if (!fsSelbst && aktivW) verlassen();
-    }
+    else if (echtesVoll) echtesVoll = false; // endet das Vollbild (App gewechselt, Esc, Wischgeste), bleibt die Tafelansicht offen
     fsSelbst = false; oben(); dispatchEvent(new Event("resize"));
   }));
+  /* geschlossen wird nur mit Esc oder dem X – dann merkt sich das Portal nicht mehr, dass die Tafelansicht offen war */
   function verlassen() {
+    try { localStorage.removeItem("gsp.kwOffen"); } catch { }
     let ziel = sessionStorage.getItem("gsp.kwZurueck") || "#/";
     if (/^#\/klasse/.test(ziel)) ziel = "#/";
     location.hash = ziel;
@@ -142,6 +142,7 @@
   addEventListener("hashchange", () => {
     if (!/^#\/klasse/.test(location.hash)) {
       if (aktivW) W[aktivW].weg?.(); aktivW = null;
+      try { localStorage.removeItem("gsp.kwOffen"); } catch { }
       document.body.classList.remove("kw-modus", "kw-voll", "kw-ruhig", "kw-oben");
       if (fsEl()) echt(false);
       $(".kw-pop")?.remove(); oben();

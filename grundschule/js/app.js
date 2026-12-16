@@ -1555,6 +1555,8 @@ window.Portal = { blattKern, zaehler, lupe,
   binden();
   try { await ABSpeicher.init(); } catch {}
   try { await laden(); } catch (e) { haupt().innerHTML = `<div class="seite leer">Daten konnten nicht geladen werden.</div>`; return; }
+  /* war beim Schließen der App die Tafelansicht (Klassenwerkzeuge) offen, geht es dort weiter */
+  try { const offen = localStorage.getItem("gsp.kwOffen"); if (offen && /^#\/klasse\//.test(offen) && (!location.hash || location.hash === "#/" || location.hash === "#")) history.replaceState(null, "", offen); } catch { }
   route();
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("../sw.js", { scope: "../" }).catch(() => {});
 })();
