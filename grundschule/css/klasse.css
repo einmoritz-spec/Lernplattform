@@ -110,6 +110,8 @@ body.kw-oben .kw-x{opacity:1;transform:none;pointer-events:auto}
 .kw-knopf.an{background:var(--akzent-hell);color:var(--akzent)}
 .kw-knopf.gross{height:clamp(46px,5.4cqh,58px);min-width:clamp(130px,11cqw,170px);padding:0 clamp(18px,2cqw,28px);font-size:clamp(16px,1.4cqw,20px);border-radius:15px}
 .kw-knopf.gross svg{width:22px;height:22px}
+.kw-knopf.gross.wuerfel{min-width:0;width:clamp(58px,6cqw,72px);padding:0}
+.kw-knopf.gross.wuerfel svg{width:clamp(26px,2.4cqw,32px);height:clamp(26px,2.4cqw,32px);stroke-width:1.9}
 .kw-knopf.leise{background:none;color:var(--grau)}
 .kw-knopf.gefahr{background:#fbe3df;color:#b23a27}
 .kw-rund{position:relative;width:44px;height:44px;flex:none;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;background:var(--flaeche);color:var(--grau);transition:background .15s,color .15s}

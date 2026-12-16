@@ -9,6 +9,8 @@
   const TIERE = ["Igel", "Füchse", "Eulen", "Bienen", "Frösche", "Hasen", "Dachse", "Spechte", "Rehe", "Mäuse", "Biber", "Otter"];
   const MISCH = [["zufall", "Zufällig", "ohne Niveaus"], ["gemischt", "Gemischt", "stärkere und schwächere Kinder in jeder Gruppe"],
     ["aehnlich", "Ähnlich stark", "Kinder mit ähnlichem Niveau zusammen"], ["helfer", "Helfer-Paare", "je ein stärkeres mit einem schwächeren Kind"]];
+  /* Würfel für „Neu bilden“: abgerundetes Quadrat mit fünf Augen */
+  const WUERFEL = '<rect x="3.5" y="3.5" width="17" height="17" rx="4.2"/>' + [[8.4, 8.4], [15.6, 8.4], [12, 12], [8.4, 15.6], [15.6, 15.6]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.55" fill="currentColor" stroke="none"/>`).join("");
   let el, warnungen = [], zieh = null;
   const E = () => einst("gruppen", { art: "groesse", groesse: 4, anzahl: 6, rest: "gross", misch: "zufall", spalte: "allg", namen: "nummer", nichtWieder: true });
 
@@ -196,7 +198,7 @@
       </div>
       <div class="kw-dock">
         <div class="kw-seg" id="kwGArt">${[2, 3, 4, 5].map(s => `<button data-s="${s}" class="${e.art === "groesse" && e.groesse === s ? "an" : ""}">${["", "", "Paare", "Dreier", "Vierer", "Fünfer"][s]}</button>`).join("")}<button data-s="anz" class="${e.art === "anzahl" ? "an" : ""}">${e.art === "anzahl" ? `<span class="kw-g-anz"><i data-d="-1">−</i>${e.anzahl} Gruppen<i data-d="1">+</i></span>` : "Anzahl"}</button></div>
-        <button class="kw-knopf haupt gross" id="kwGLos">${n ? "Neu bilden" : "Gruppen bilden"}</button>
+        ${n ? `<button class="kw-knopf haupt gross wuerfel" id="kwGLos" data-tip="Neu bilden" aria-label="Neu bilden">${ic(WUERFEL)}</button>` : `<button class="kw-knopf haupt gross" id="kwGLos">Gruppen bilden</button>`}
         <div class="kw-dock-gruppe">
           <button class="kw-rund" id="kwGTeams" data-tip="Feste Teams">${ic("M6 3h12v18l-6-4-6 4z")}</button>
           <button class="kw-rund leise" id="kwGMehr" data-tip="Einstellungen">${ic(KL.ICON_EINST)}</button>
