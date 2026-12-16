@@ -85,7 +85,7 @@ window.GSD = (() => {
     const d = e.target.closest("[data-gs-dunkel]"); if (d) { e.preventDefault(); setzeDunkel(!istDunkel()); return; }
     const k = e.target.closest("[data-gs-akzent]"); if (k) { e.preventDefault(); e.stopPropagation(); auf(k); return; }
   });
-  document.addEventListener("pointerdown", e => { if (pop && !e.target.closest(".gsd-pop, [data-gs-akzent]")) zu(); }, true);
+  document.addEventListener("pointerdown", e => { if (pop && !e.target.closest(".gsd-pop, [data-gs-akzent], [data-gs-farbwahl]")) zu(); }, true);
   document.addEventListener("keydown", e => {
     if (e.key === "Escape" && pop) { e.stopImmediatePropagation(); zu(); return; }
     if (e.key !== "d" || e.ctrlKey || e.altKey || e.metaKey || e.target.matches?.("input, textarea, select") || e.target.isContentEditable) return;
@@ -97,7 +97,7 @@ window.GSD = (() => {
   addEventListener("storage", e => { if (e.key === "gsp.dunkel" || e.key === "gsp.akzent") { anwenden(); document.dispatchEvent(new CustomEvent("gs-darstellung")); } });
 
   if (document.body) anwenden(); else document.addEventListener("DOMContentLoaded", anwenden);
-  return { istDunkel, setzeDunkel, akzent, setzeAkzent, anwenden, FARBEN, IC,
+  return { istDunkel, setzeDunkel, akzent, setzeAkzent, anwenden, FARBEN, IC, punkt, farbwahl: auf,
     /* fertige Knöpfe für andere Kopfleisten (Arbeitsblatt) */
     knoepfe: (cls = "") => `<button class="${cls} gsd-akzent" data-gs-akzent data-tip="Akzentfarbe" aria-label="Akzentfarbe" aria-haspopup="true">${punkt(akzent())}</button><button class="${cls}" data-gs-dunkel data-tip="${istDunkel() ? "Heller Modus (d)" : "Dunkler Modus (d)"}">${istDunkel() ? IC.mond : IC.sonne}</button>` };
 })();

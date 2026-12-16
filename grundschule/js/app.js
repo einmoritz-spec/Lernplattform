@@ -1697,6 +1697,10 @@ function binden() {
   menue.addEventListener("click", e => { if (e.target.closest("button")) menueZu(); });
   document.addEventListener("pointerdown", e => { if (!menue.hidden && !e.target.closest("#gsMenue, #kMenue, .zt")) menueZu(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !menue.hidden) { e.stopImmediatePropagation(); menueZu(); } }, true);
+  /* Farbe: auf der Startseite im Menü statt als Knopf in der Kopfzeile; die Farbwahl öffnet unter dem Menü-Knopf */
+  const farbPunkt = () => { $("#kFarbe .gsd-menue-punkt").innerHTML = GSD.punkt(GSD.akzent()); };
+  farbPunkt(); document.addEventListener("gs-darstellung", farbPunkt);
+  $("#kFarbe").onclick = e => { e.stopPropagation(); menueZu(); GSD.farbwahl(menueKnopf); };
   $("#kSuche").onclick = sucheAuf;
   $("#kKlasse").onclick = () => { location.hash = "#/klasse/" + ls.get("klasseZuletzt", "timer"); };
   $("#kInfo").onclick = infoAuf;
