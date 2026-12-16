@@ -3,7 +3,7 @@
    darunter groß „Jetzt“ und „Danach“ (Erst-Dann-Prinzip). Stunden bekommen ihre Zeiten aus den Klingelzeiten,
    Pausen füllen die Lücke dazwischen. Bearbeiten: Liste mit Bild, Name, Art, Doppelstunde, Zeiten; nur heute oder je Wochentag. */
 (() => {
-  const { D, $, $$, ic, esc, heute, speichern } = KL;
+  const { $, $$, ic, esc, heute, speichern } = KL;
   /* Symbolkarten: [Name, Farbe, Pfad(e) im 24er-Raster] */
   const S = {
     ankommen: ["Ankommen", "#7c8db5", "M4 21V4h11v17M15 21h5M11 12h1M2 21h20"],
@@ -45,14 +45,19 @@
   const BEISPIEL = [{ s: "ankommen", von: "07:45", bis: "08:00" }, { s: "deutsch" }, { s: "mathe" }, { s: "fruehstueck" }, { s: "pause" }, { s: "sachunterricht" }, { s: "sport", doppel: false }, { s: "abschluss", von: "11:30", bis: "11:40" }];
   let el, uhrT, bearbeiten = false, ziel = "heute";
 
-  D.ablauf ||= { vorlagen: {}, tage: {} };
-  /* einmalig: ältere Pläne hatten an jeder Karte eigene Zeiten – die bleiben erhalten */
-  if (!D.ablauf.v2) {
-    const alt = l => (l || []).forEach(k => { if (k.von || k.bis) k.zeitEigen = true; });
-    Object.values(D.ablauf.vorlagen || {}).forEach(alt); Object.values(D.ablauf.tage || {}).forEach(t => alt(t.karten));
-    D.ablauf.v2 = true; speichern();
+  /* Tagesplan der gewählten Klasse (jede Klasse hat ihren eigenen Plan und eigene Klingelzeiten) */
+  function A() {
+    const a = KL.ablauf();
+    a.vorlagen ||= {}; a.tage ||= {};
+    /* einmalig: ältere Pläne hatten an jeder Karte eigene Zeiten – die bleiben erhalten */
+    if (!a.v2) {
+      const alt = l => (l || []).forEach(k => { if (k.von || k.bis) k.zeitEigen = true; });
+      Object.values(a.vorlagen).forEach(alt); Object.values(a.tage).forEach(t => alt(t.karten));
+      a.v2 = true; speichern();
+    }
+    return a;
   }
-  const raster = () => (D.ablauf.raster ||= structuredClone(RASTER_STD));
+  const raster = () => (A().raster ||= structuredClone(RASTER_STD));
   const tagNr = () => new Date().getDay();
   const min = s => { if (!/^\d{1,2}:\d{2}$/.test(s || "")) return null; const [h, m] = s.split(":").map(Number); return h * 60 + m; };
   const hhmm = m => m == null ? "" : `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(Math.round(m % 60)).padStart(2, "0")}`;
@@ -60,13 +65,13 @@
 
   /* ---------- Daten: heute (eigener Plan oder Vorlage des Wochentags) ---------- */
   function plan() {
-    const t = D.ablauf.tage[heute()];
+    const t = A().tage[heute()];
     if (t) return t;
-    return { karten: structuredClone(D.ablauf.vorlagen[tagNr()] || []), jetzt: -1, eigen: false };
+    return { karten: structuredClone(A().vorlagen[tagNr()] || []), jetzt: -1, eigen: false };
   }
   function planSpeichern(p) {
-    p.eigen = true; D.ablauf.tage = Object.fromEntries(Object.entries(D.ablauf.tage).filter(([d]) => d >= heute())); // alte Tage aufräumen
-    D.ablauf.tage[heute()] = p; speichern();
+    p.eigen = true; A().tage = Object.fromEntries(Object.entries(A().tage).filter(([d]) => d >= heute())); // alte Tage aufräumen
+    A().tage[heute()] = p; speichern();
   }
   /* Karten mit berechneten Angaben: Art, Stundennummer, Zeiten */
   function aufbereiten(karten) {
@@ -179,7 +184,7 @@
     const auf = (sel, f) => { const x = $(sel, el); if (x) x.onclick = f; };
     auf("#kwTpEdit", () => { bearbeiten = true; ziel = zielStart(); zeichne(); });
     auf("#kwTpAuto", () => { const p2 = plan(); p2.jetzt = -1; planSpeichern(p2); zeichne(); });
-    auf("#kwTpBeispiel", () => { D.ablauf.vorlagen[tagNr()] = structuredClone(BEISPIEL); speichern(); zeichne(); });
+    auf("#kwTpBeispiel", () => { A().vorlagen[tagNr()] = structuredClone(BEISPIEL); speichern(); zeichne(); });
     auf("#kwTpLeer", () => { bearbeiten = true; ziel = zielStart(); zeichne(); });
     /* Kachel antippen: diese ist jetzt dran (ohne Uhrzeit oder zum Überspringen); nochmal antippen = nächste */
     $(".kw-tp-band", el)?.addEventListener("click", ev => {
@@ -190,11 +195,11 @@
   const UHR_IC = '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>';
 
   /* ---------- Bearbeiten ---------- */
-  const zielStart = () => D.ablauf.tage[heute()] ? "heute" : (tagNr() >= 1 && tagNr() <= 5 ? String(tagNr()) : "heute");
-  function zielKarten() { return ziel === "heute" ? plan().karten : (D.ablauf.vorlagen[+ziel] ||= []); }
+  const zielStart = () => A().tage[heute()] ? "heute" : (tagNr() >= 1 && tagNr() <= 5 ? String(tagNr()) : "heute");
+  function zielKarten() { return ziel === "heute" ? plan().karten : (A().vorlagen[+ziel] ||= []); }
   function zielSpeichern(karten) {
     if (ziel === "heute") { const p = plan(); p.karten = karten; p.jetzt = -1; planSpeichern(p); }
-    else { D.ablauf.vorlagen[+ziel] = karten; speichern(); }
+    else { A().vorlagen[+ziel] = karten; speichern(); }
   }
   function zeichneEditor() {
     const karten = zielKarten(), liste = aufbereiten(karten), r = raster(), wt = tagNr();
@@ -212,7 +217,7 @@
               : `<input type="time" data-von="${x.i}" value="${hhmm(x.von)}" aria-label="von"><span>–</span><input type="time" data-bis="${x.i}" value="${hhmm(x.bis)}" aria-label="bis">${x.art === "stunde" ? `<label class="kw-tp-doppel"><input type="checkbox" data-doppel="${x.i}" ${x.k.doppel ? "checked" : ""}>Doppelstunde</label>` : ""}${x.k.zeitEigen ? `<button class="kw-mini" data-autozeit="${x.i}" data-tip="Zeit wieder automatisch">${ic(UHR_IC)}</button>` : ""}`}</div>
             <div class="kw-tp-bed"><button data-hoch="${x.i}" data-tip="Nach oben">${ic("M6 15l6-6 6 6")}</button><button data-runter="${x.i}" data-tip="Nach unten">${ic("M6 9l6 6 6-6")}</button><button data-weg="${x.i}" data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button></div>
           </div>`).join("") || `<div class="kw-tp-leer-liste">Noch leer – rechts Karten hinzufügen.</div>`}
-          ${ziel === "heute" && D.ablauf.tage[heute()] && (D.ablauf.vorlagen[wt] || []).length ? `<button class="kw-knopf leise" id="kwTpReset">${ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4")}Heute wieder wie jeden ${WT[wt]}</button>` : ""}
+          ${ziel === "heute" && A().tage[heute()] && (A().vorlagen[wt] || []).length ? `<button class="kw-knopf leise" id="kwTpReset">${ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4")}Heute wieder wie jeden ${WT[wt]}</button>` : ""}
         </section>
         <aside class="kw-tp-seite">
           <div class="kw-tp-box"><h3>Hinzufügen</h3><div class="kw-ab-palette">${Object.entries(S).map(([k, v]) => `<button data-neu="${k}" style="--f:${v[1]}">${svgS(k)}<small>${v[0]}</small></button>`).join("")}</div></div>
@@ -222,9 +227,9 @@
       </div>
       <div class="kw-dock"><button class="kw-knopf haupt gross" id="kwTpFertig">${ic("M5 12l5 5 9-10")}Fertig</button></div></div>`;
     const neu = () => structuredClone(zielKarten());
-    $("#kwTpZiel", el).onclick = ev => { const b = ev.target.closest("[data-z]"); if (!b) return; ziel = b.dataset.z; if (ziel === "heute" && !D.ablauf.tage[heute()]) planSpeichern(plan()); zeichneEditor(); };
+    $("#kwTpZiel", el).onclick = ev => { const b = ev.target.closest("[data-z]"); if (!b) return; ziel = b.dataset.z; if (ziel === "heute" && !A().tage[heute()]) planSpeichern(plan()); zeichneEditor(); };
     $("#kwTpFertig", el).onclick = () => { bearbeiten = false; zeichne(); };
-    $("#kwTpReset", el)?.addEventListener("click", () => { delete D.ablauf.tage[heute()]; speichern(); ziel = String(wt); zeichneEditor(); });
+    $("#kwTpReset", el)?.addEventListener("click", () => { delete A().tage[heute()]; speichern(); ziel = String(wt); zeichneEditor(); });
     const liste2 = $(".kw-tp-liste", el);
     liste2.onclick = ev => {
       const t = ev.target, k = neu(), nimm = a => t.closest(`[data-${a}]`)?.dataset[a];
