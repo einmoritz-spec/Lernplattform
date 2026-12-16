@@ -127,7 +127,13 @@
     const kapitel = (titel, inhalt) => { nr++; kap.push(h1(`${nr} ${titel}`), ...(inhalt.length ? inhalt : [leer()])); return nr; };
 
     /* 1 Bedingungsanalyse */
-    kapitel("Bedingungsanalyse", [h2(`${nr + 1}.1 Lernvoraussetzungen`), ...(p.lernvoraussetzungen ? absaetze(p.lernvoraussetzungen) : [leer()])]);
+    const LVW = window.LernVoraussetzungen; if (LVW) await LVW.laden();
+    const lvM = LVW ? LVW.modell(p, C, Q) : [];
+    if (lvM.length) {
+      let u = 0; const b1 = [], runs = x => x.map(y => run(y.s, y));
+      lvM.forEach(b => b1.push(b.h ? h2(`${nr + 1}.${++u} ${b.h}`) : b.p ? abs(runs(b.p)) : punkt(runs(b.li))));
+      kapitel("Bedingungsanalyse", b1);
+    } else kapitel("Bedingungsanalyse", [h2(`${nr + 1}.1 Lernvoraussetzungen`), ...(p.lernvoraussetzungen ? absaetze(p.lernvoraussetzungen) : [leer()])]);
 
     /* 2 Sachanalyse: eigene > Sachklärung der Einheit > Sachinformation des Themas (mit Belegen) */
     const sachThema = td ? (td.abschnitte.find(a => a.key === "sachinfo" && (!a.land || C.Z.land === "alle" || a.land === "th"))?.html || "") : "";
@@ -214,7 +220,7 @@
       for (const id of p.reflexion.module || []) {
         const m = id === "kurz" ? { titel: "Kurzreflexion", items: LIT.kurz.items, quelle: ["tlgus", LIT.kurz.seite] } : (x => x && { ...x, quelle: ["kahlert", x.seite] })(LIT.kahlert.module.find(y => y.id === id));
         if (!m) continue;
-        const z = m.items.map((it, i) => [it, w[`${id}.${i + 1}`] ?? (it.aus === "lernvoraussetzungen" ? p.lernvoraussetzungen : "")]).filter(([, v]) => v !== "" && v != null);
+        const z = m.items.map((it, i) => [it, w[`${id}.${i + 1}`] ?? (it.aus === "lernvoraussetzungen" ? (window.LernVoraussetzungen?.kurz(p) || p.lernvoraussetzungen) : "")]).filter(([, v]) => v !== "" && v != null);
         if (!z.length) continue;
         ref.push(h3(m.titel)); ref.push(abs(mitBeleg(id === "kurz" ? "Grundlage: Leitfragen zur Rückbesinnung" : `Grundlage: Beobachtungs- und Reflexionshilfen, Modul ${id}`, Q.buch(...m.quelle))));
         z.forEach(([it, v]) => ref.push(abs([run((typeof it === "string" ? it : it.t) + " ", { italics: true }), run(it.art === "skala" ? `${v} (5 = trifft voll zu, 1 = trifft nicht zu)` : String(v))])));
@@ -288,5 +294,5 @@
     herunterladen(await D.Packer.toBlob(doc), `Unterrichtsentwurf ${dateiname(titel)}.docx`);
   }
 
-  window.PlanungEntwurf = { dialog, erstellen };
+  window.PlanungEntwurf = { dialog, erstellen, quellen };
 })();

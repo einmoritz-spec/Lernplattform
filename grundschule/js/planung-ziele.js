@@ -156,7 +156,7 @@
     const vorschauNeu = () => { $(".zw-satz", el).innerHTML = vorschau(teile); const c = pruefen(satz(teile), fach); $$(".zw-p", el).forEach((p, i) => { p.classList.toggle("ok", c[i].ok); p.firstChild.textContent = (c[i].ok ? "✓" : c[i].opt ? "○" : "!") + " "; p.dataset.tip = c[i].tip; }); };
     zeichne();
     const zu = () => { el.classList.remove("auf"); setTimeout(() => el.remove(), 180); document.removeEventListener("keydown", taste, true); };
-    const taste = e => { if (e.key === "Escape") { e.stopPropagation(); zu(); } };
+    const taste = e => { if (e.key === "Escape" && !document.querySelector(".pdl-pop")) { e.stopPropagation(); zu(); } };
     document.addEventListener("keydown", taste, true);
     el.addEventListener("input", e => {
       const k = e.target.closest("[data-k]"); if (k) { teile[k.dataset.k] = k.innerText.trim(); if (k.dataset.k === "op" && !meta.dimFest) Object.assign(meta, einordnen(teile.op, fach)); vorschauNeu(); return; }

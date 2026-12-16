@@ -114,7 +114,7 @@
     let zeit = 0;
     const sachHtml = td ? (td.abschnitte.find(a => a.key === "sachinfo" && (!a.land || C.Z.land === "alle" || a.land === C.Z.land))?.html || "") : "";
     const ei = einheitVon(p);
-    const ZW = window.ZielWerkstatt; await ZW.laden();
+    const ZW = window.ZielWerkstatt, LVW = window.LernVoraussetzungen; await Promise.all([ZW.laden(), LVW.laden()]);
     const meta = zielMeta(p), fachP = t?.fach || "sachunterricht";
     el.innerHTML = `<div class="seite pl-ed" style="--f:var(--${t?.fach || "zs-fm"})">
       <div class="pl-kopf">
@@ -163,7 +163,7 @@
           ${sachHtml ? `<details class="pl-sach"><summary>Sachinformation aus dem Thema</summary><div class="text">${sachHtml}</div></details>` : ""}
           <div contenteditable="plaintext-only" class="pl-frei gross" id="plSach" data-leer="Eigene Sachanalyse …">${esc(p.sachanalyse)}</div></section>
         <div class="pl-spalte">
-          <section class="pl-box"><h3>Lernvoraussetzungen</h3><div contenteditable="plaintext-only" class="pl-frei" id="plLv" data-leer="Erwartetes Vorwissen, Erfahrungen …">${esc(p.lernvoraussetzungen || "")}</div></section>
+          <section class="pl-box pl-lv-box"><h3>Lernvoraussetzungen<button class="pl-zw" data-lvtab="gruppe" data-tip="Lernvoraussetzungen-Werkstatt">${IC.zauber}</button></h3>${LVW.box(p, esc, IC)}<div contenteditable="plaintext-only" class="pl-frei" id="plLv" data-leer="Weitere Überlegungen …">${esc(p.lernvoraussetzungen || "")}</div></section>
           <section class="pl-box"><h3>Notizen</h3><div contenteditable="plaintext-only" class="pl-frei gross" id="plNotizen" data-leer="Didaktische Überlegungen, Differenzierung …">${esc(p.notizen)}</div></section>
         </div>
       </div></div>`}</div>
@@ -171,7 +171,7 @@
 
     const aendern = (neuZeichnen) => { p.geaendert = Date.now(); if (ei) ei.geaendert = p.geaendert; speichern(); if (neuZeichnen) editor(el, p); };
     $("#plAnsicht", el).onclick = e => { const b = e.target.closest("[data-a]"); if (!b || b.dataset.a === ansicht) return; ansicht = b.dataset.a; editor(el, p); };
-    $("#plUeber", el).onclick = async () => { await litLaden(); await window.ZielWerkstatt.laden(); uebersichtDrucken(p, t, bz); };
+    $("#plUeber", el).onclick = async () => { await litLaden(); await window.ZielWerkstatt.laden(); await window.LernVoraussetzungen.laden(); uebersichtDrucken(p, t, bz); };
     $("#plWord", el).onclick = () => word(p, t);
     $("#plEntwurf", el).onclick = async e => { const k = e.currentTarget; await litLaden(); if (!window.APA) await new Promise((ok, f) => { const sc = document.createElement("script"); sc.src = "js/apa.js"; sc.onload = ok; sc.onerror = f; document.head.append(sc); }); window.PlanungEntwurf.dialog(k, p); };
     $("#plDruck", el).onclick = () => drucken(p, t);
@@ -184,6 +184,7 @@
     $("#plThema", el).onclick = e => themaWaehlen(e.currentTarget, p, () => aendern(true));
     if (ansicht === "reflexion") { await litLaden(); window.PlanungReflexion.zeige($("#plKoerper", el), p, { LIT, ei, aendern, sLink, esc, IC, $, $$ }); return; }
     $("#plLv", el).oninput = e => { p.lernvoraussetzungen = e.target.innerText.trim(); aendern(); };
+    $(".pl-lv-box", el).addEventListener("click", e => { const b = e.target.closest("[data-lvtab]"); if (!b) return; LVW.oeffnen({ p, t, td, tab: b.dataset.lvtab, aendern: () => aendern(), zu: () => { const y = scrollY; editor(el, p).then(() => scrollTo(0, y)); } }); });
     const ringNeu = (k, txt) => { const r = $(`[data-r="${k}"]`, el); if (r) r.innerHTML = ZW.ring(txt, fachP); };
     $("#plGrob", el).oninput = e => { p.grobziel = e.target.innerText.trim(); ringNeu("grob", p.grobziel); aendern(); };
     $("#plZiele", el).oninput = e => { const z = e.target.closest("[data-z]"); if (z) { p.ziele[+z.dataset.z] = z.innerText.trim(); ringNeu(z.dataset.z, p.ziele[+z.dataset.z]); aendern(); } };
@@ -353,7 +354,7 @@
         ${kasten("Lernziele", (p.grobziel ? `<p class="pl-u-grob">${esc(p.grobziel)}</p>` : "") + (ziele.length ? `<ol class="pl-u-tz">${p.ziele.map((s, i) => s ? `<li>${esc(s)}${(e => e ? ` <small>${esc(e)}</small>` : "")(window.ZielWerkstatt?.etikett(zielMeta(p)[i], t?.fach))}</li>` : "").join("")}</ol>` : ""))}
         ${kasten("Lehrplanbezug", bz.length ? `<ul class="pl-u-bezug">${bz.map(b => `<li><i>${esc(b.kurz)}</i> ${esc(b.titel)}</li>`).join("")}</ul>` : "")}
       </div>
-      ${kasten("Lernvoraussetzungen", p.lernvoraussetzungen ? absaetze(p.lernvoraussetzungen) : "")}
+      ${kasten("Lernvoraussetzungen", window.LernVoraussetzungen ? window.LernVoraussetzungen.uebersicht(p, esc) : p.lernvoraussetzungen ? absaetze(p.lernvoraussetzungen) : "")}
       ${kasten("Sachanalyse", p.sachanalyse ? absaetze(p.sachanalyse) : "")}
       <section class="pl-u-k"><h2>Verlauf</h2>${verlaufTabelle(p)}</section>
       ${kasten("Material", [...new Set(p.phasen.flatMap(x => x.medien.map(m => m.name)))].length || p.material ? `<p>${[...new Set(p.phasen.flatMap(x => x.medien.map(m => m.name)))].map(esc).join(" · ")}${p.material ? (p.phasen.some(x => x.medien.length) ? "<br>" : "") + esc(p.material).replace(/\n/g, "<br>") : ""}</p>` : "")}
