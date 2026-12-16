@@ -42,6 +42,7 @@ body.klt-offen{overflow:hidden}
 /* Piktogramme (js/kl-figuren.js) */
 .klf{color:var(--tinte);overflow:visible}
 .klt .klf-a{stroke:var(--w);fill:none}
+.klt .klf-af{fill:var(--w);stroke:none}
 .klt .klf-h{stroke:var(--karte)}
 
 /* Folien mit Text */
@@ -159,8 +160,8 @@ body.klt-offen{overflow:hidden}
 /* Bewegung im Bild, solange der Takt auf der Karte steht */
 .klt-ky-z.an .klf-l{animation:kltKlatschL .45s ease-in-out infinite alternate}
 .klt-ky-z.an .klf-r{animation:kltKlatschR .45s ease-in-out infinite alternate}
-@keyframes kltKlatschL{from{transform:translateX(-7px)}to{transform:translateX(4px)}}
-@keyframes kltKlatschR{from{transform:translateX(7px)}to{transform:translateX(-4px)}}
+@keyframes kltKlatschL{from{transform:translate(-7px,-3px)}to{transform:translate(3px,1px)}}
+@keyframes kltKlatschR{from{transform:translate(7px,3px)}to{transform:translate(-3px,-1px)}}
 .klf-dreh{transform-box:fill-box;transform-origin:center}
 .klt-ky-z.an .klf-dreh{animation:kltDreh .9s linear infinite}
 @keyframes kltDreh{0%{transform:scaleX(1)}50%{transform:scaleX(-.15)}100%{transform:scaleX(1)}}
