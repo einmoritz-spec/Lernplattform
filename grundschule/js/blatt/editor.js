@@ -3023,26 +3023,40 @@ function selbstOeffnen(id, i, key = null, schritt = 0) {
   const r = el.getBoundingClientRect(), tr = textBei(id, r.left + r.width / 2, r.top + r.height / 2); if (!tr) return false;
   textZiel = { id, n: tr.n }; elementDirekt(id, tr); return true;
 }
-/* QR-Code zum Vorlesen an der Aufgabenstellung: an/aus, Sprache (wie das Blatt, Deutsch oder eine der Blattsprachen), Reihenfolge */
+/* Sprachen zum Vorlesen – gleich für den QR-Code an der Aufgabenstellung und den Baustein „QR-Code“:
+   Wie das Blatt (Standard, folgt der Lesehilfe) · Nur Deutsch · Deutsch + Übersetzung · Nur Übersetzung,
+   dazu eine oder mehrere Sprachen (Reihenfolge = Reihenfolge des Antippens). Beim Baustein je Sprache ein Feld für den eigenen Text. */
 const OHNE_STIMME = new Set(["ps", "ckb", "kmr"]);   // auf den meisten Geräten keine Sprachausgabe
+const VQ_MODI = [["blatt", "Wie das Blatt"], ["de", "Nur Deutsch"], ["zusatz", "Mit Übersetzung"], ["nur", "Nur Übersetzung"]];
+function vorleseWahlHtml(d, o = {}) {
+  const spN = c => AB.SP?.[c]?.n.replace(/ \(.*\)/, "") || "Deutsch", aufz = l => l.map(spN).join(", ").replace(/, ([^,]*)$/, " und $1");
+  const W = AB.vorleseWahl?.(d, doc.s); if (!W) return "";
+  const v = AB.vorleseTeile(d, doc.s, o.baustein ? { text: d.text || "", texte: d.vqTexte } : {});
+  const blattN = doc.s.sprache && AB.SP?.[doc.s.sprache] ? (doc.s.spracheNur || doc.s.spracheArt === "nur" ? "Nur " + spN(doc.s.sprache) : "Deutsch + " + spN(doc.s.sprache)) : "Nur Deutsch";
+  const eigen = W.wahl === "zusatz" || W.wahl === "nur";
+  const liest = v.teile.map(t => `<span class="ab-vq-t">${AB.flagge?.(t.l) || ""}${esc(spN(t.l))}</span>`).join(`<i class="ab-vq-pfeil">→</i>`);
+  let h = `<div class="ab-f ab-vq" data-vqwahl>${o.label ? `<label>${esc(o.label)}</label>` : ""}
+    <div class="ab-seg raster ab-vq-modus" style="--sp:2">${VQ_MODI.map(([m, n]) => `<button data-vm="${m}" class="${W.wahl === m ? "an" : ""}" ${m === "blatt" ? `data-tip="${esc("Wie die Lesehilfe des Blatts: " + blattN)}"` : ""}>${esc(n)}</button>`).join("")}</div>`;
+  if (eigen) h += `<div class="ab-vq-spr ab-vq-mehr">${(AB.SPRACHEN || []).map(([c, n, e]) => { const i = W.liste.indexOf(c); return `<button data-vl="${c}" class="${i >= 0 ? "an" : ""}" data-tip="${esc(n + (e && e !== n ? " · " + e : ""))}">${AB.flagge?.(c) || ""}${i >= 0 && W.liste.length > 1 ? `<b class="ab-vq-nr">${i + 1}</b>` : ""}</button>`; }).join("")}</div>`;
+  if (eigen && !W.liste.length) h += `<p class="ab-vq-hint">Sprachen antippen – auch mehrere, gelesen wird in dieser Reihenfolge.</p>`;
+  if (o.baustein) for (const c of W.sprachen) {
+    const auto = (d.text || "").trim() ? AB.uebersetze?.(d.text, c) : null, sp = AB.SP[c];
+    h += `<div class="ab-vq-eigen">${AB.flagge?.(c) || ""}<textarea data-vqtext="${c}" rows="2" dir="${sp.rtl ? "rtl" : "ltr"}" lang="${c}" spellcheck="false" placeholder="${esc(auto ? auto.t : "Text auf " + spN(c))}">${esc(d.vqTexte?.[c] || "")}</textarea></div>`;
+  }
+  h += `<div class="ab-vq-liest"><span class="ab-vq-l">Liest</span>${liest || "–"}</div>`;
+  if (v.fehlt.length) h += `<p class="ab-vq-hw">${o.baustein ? `Für ${esc(aufz(v.fehlt))} gibt es keine fertige Übersetzung – den Text oben selbst eintragen, sonst ${v.fehlt.length > 1 ? "werden diese Sprachen" : "wird die Sprache"} ausgelassen.` : `Diese Aufgabenstellung ist nicht auf ${esc(aufz(v.fehlt))} übersetzt – ${W.modus === "nur" && !v.teile.some(t => t.l !== "de") ? "der Code liest sie auf Deutsch" : (v.fehlt.length > 1 ? "diese Sprachen werden" : "die Sprache wird") + " ausgelassen"}.`}</p>`;
+  else if (v.teilweise.length) h += `<p class="ab-vq-hw">${esc(aufz(v.teilweise))}: nur teilweise übersetzt – gelesen wird, was übersetzt ist.</p>`;
+  const ohne = W.sprachen.filter(c => OHNE_STIMME.has(c));
+  if (ohne.length) h += `<p class="ab-vq-hw">Für ${esc(aufz(ohne))} haben viele Handys und Tablets keine Stimme. Die Seite zeigt den Text dann nur an.</p>`;
+  if (!o.baustein) { const q = AB.vorleseQr?.(d, { doc }); if (q && q.g / (q.plan.m.length + 4) < .3) h += `<p class="ab-vq-hw">Zu viel Text für einen gut lesbaren QR-Code – weniger Sprachen wählen.</p>`; }
+  if (!o.baustein) h += `<button class="ab-link" data-a="vqAlle">Für alle Aufgaben übernehmen</button>`;
+  return h + `</div>`;
+}
+/* QR-Code zum Vorlesen an der Aufgabenstellung: an/aus, dann die Sprachen */
 function vqFeld(d) {
   if (!(d.anw || "").trim()) return "";
-  const an = !!d.vq, spr = d.vqSpr || "", sp = c => AB.SP?.[c]?.n.replace(/ \(.*\)/, "") || "Deutsch";
-  let h = `<label class="ab-f ab-schalter"><input type="checkbox" data-k="vq" ${an ? "checked" : ""}><span></span><em>QR-Code zum Vorlesen<small>Scannen und die Aufgabenstellung hören</small></em></label>`;
-  if (!an) return h;
-  const v = AB.vorleseTeile?.(d, doc.s) || { teile: [] }, L = AB.vorleseSprache?.(d, doc.s);
-  const blattN = doc.s.sprache && AB.SP?.[doc.s.sprache] ? sp(doc.s.sprache) : "Deutsch";
-  const wahl = [["", "Wie das Blatt", blattN], ["de", "Deutsch", "Deutsch"], ...(AB.SPRACHEN || []).map(([c, n, e]) => [c, n, e])];
-  const liest = v.teile.map(t => `<span class="ab-vq-t">${AB.flagge?.(t.l) || ""}${esc(sp(t.l))}</span>`).join(`<i class="ab-vq-pfeil">→</i>`);
-  h += `<div class="ab-f ab-vq">
-    <div class="ab-vq-spr" data-vqspr>${wahl.map(([c, n, e]) => `<button data-v="${c}" class="${spr === c ? "an" : ""}${c ? "" : " ab-vq-blatt"}" data-tip="${esc(c ? n + (e && e !== n ? " · " + e : "") : "Wie das Blatt: " + blattN)}">${c ? AB.flagge?.(c) || "" : `${IC.blatt || ""}<span>Blatt</span>`}</button>`).join("")}</div>
-    ${L && spr ? `<div class="ab-seg ab-vq-art" data-k="vqArt"><button data-v="zusatz" class="${d.vqArt !== "nur" ? "an" : ""}">Erst Deutsch</button><button data-v="nur" class="${d.vqArt === "nur" ? "an" : ""}">Nur ${esc(sp(L.code))}</button></div>` : ""}
-    <div class="ab-vq-liest"><span class="ab-vq-l">Liest</span>${liest || "–"}</div>
-    ${v.fehlt ? `<p class="ab-vq-hw">Diese Aufgabenstellung ist nicht auf ${esc(sp(v.fehlt))} übersetzt – der Code liest sie auf Deutsch.</p>` : v.teilweise ? `<p class="ab-vq-hw">Nur teilweise übersetzt – gelesen wird, was übersetzt ist.</p>` : ""}
-    ${L && OHNE_STIMME.has(L.code) ? `<p class="ab-vq-hw">Für ${esc(sp(L.code))} haben viele Handys und Tablets keine Stimme. Die Seite zeigt den Text dann nur an.</p>` : ""}
-    <button class="ab-link" data-a="vqAlle">Für alle Aufgaben übernehmen</button>
-  </div>`;
-  return h;
+  const h = `<label class="ab-f ab-schalter"><input type="checkbox" data-k="vq" ${d.vq ? "checked" : ""}><span></span><em>QR-Code zum Vorlesen<small>Scannen und die Aufgabenstellung hören</small></em></label>`;
+  return d.vq ? h + vorleseWahlHtml(d) : h;
 }
 function felder(liste, d, ziel, pre = "abf", kompakt = false) {
   liste = artTrennen(liste, d);
@@ -3090,6 +3104,7 @@ function felder(liste, d, ziel, pre = "abf", kompakt = false) {
       case "katwahl": { const n = (typeof f.o === "function" ? f.o(d) : f.o).flatMap(g => g[1]).find(o => o[0] === wert)?.[1] || "–"; return `<div class="ab-f">${lab}<button class="ab-katwahl" data-katwahl="${f.k}"><span>${esc(n)}</span>${IC.pfeil}</button></div>`; }
       case "suche": return `<div class="ab-f ab-suche-f"><label>${esc(f.l)}</label><input type="search" data-suche placeholder="Aufgaben im Portal suchen"><div class="ab-suchliste"></div></div>`;
       case "eigen": return `<div class="ab-f">${lab}${f.html(d)}</div>`;
+      case "vorlese": AB.qrAltNorm?.(d); return vorleseWahlHtml(d, { baustein: true, label: f.l });
       case "zeilen": return `<div class="ab-f">${AB.zeilenHtml(d, f)}</div>`;
       case "fmtliste": return `<div class="ab-f">${lab}${AB.fmtListeHtml(d.fmt || {}, d.liste || [], { ohne: d.ohne || [] })}</div>`;
       case "info": { const lid = f.live ? (LIVE.set(++liveNr, f.html), liveNr) : 0; return `<div class="ab-f ab-info" ${lid ? `data-live="${lid}"` : ""}>${f.html ? f.html(d) : esc(f.l)}</div>`; }
@@ -4077,7 +4092,24 @@ function bindeFelder(box, d, istBaustein) {
   $$(".ab-symraster", box).forEach(w => { if (w.closest(".ab-sympop")) return; symHinweis(w, d.sym); $$("[data-sym]", w).forEach(bt => bt.onclick = () => { merken(); d.sym = bt.dataset.sym; geaendert(true); }); });
   $$(".ab-sym [data-sym]", box).forEach(bt => bt.onclick = () => { merken(); const s = new Set(d.sym || []); s.has(bt.dataset.sym) ? s.delete(bt.dataset.sym) : s.add(bt.dataset.sym); d.sym = [...s]; geaendert(true); });
   $$(".ab-sterne [data-niveau]", box).forEach(bt => bt.onclick = () => { merken(); const n = +bt.dataset.niveau; d.niveau = d.niveau === n ? n - 1 : n; geaendert(true); });
-  $$("[data-vqspr]", box).forEach(el => el.onclick = e => { const bt = e.target.closest("button[data-v]"); if (!bt) return; merken(); if (bt.dataset.v) d.vqSpr = bt.dataset.v; else delete d.vqSpr; Promise.resolve(AB.sprachenBereit(doc)).catch(() => {}).then(() => { AB.cacheLeeren?.(); geaendert(true); }); });
+  $$("[data-vqwahl]", box).forEach(el => {
+    el.onclick = e => {
+      const bt = e.target.closest("button[data-vm],button[data-vl]"); if (!bt) return; merken();
+      const W = AB.vorleseWahl(d, doc.s); d.vqListe = [...W.liste]; delete d.vqSpr; delete d.vqArt;
+      if (bt.dataset.vm) {
+        d.vqModus = bt.dataset.vm;
+        // zu „Deutsch + Übersetzung“/„Nur Übersetzung“ ohne gewählte Sprache: die Sprache der Lesehilfe vorschlagen
+        if ((d.vqModus === "zusatz" || d.vqModus === "nur") && !d.vqListe.length && doc.s.sprache && AB.SP?.[doc.s.sprache]) d.vqListe = [doc.s.sprache];
+      } else { const c = bt.dataset.vl, i = d.vqListe.indexOf(c); i >= 0 ? d.vqListe.splice(i, 1) : d.vqListe.push(c); d.vqModus = W.wahl; }
+      Promise.resolve(AB.sprachenBereit(doc)).catch(() => {}).then(() => { AB.cacheLeeren?.(); geaendert(true); });
+    };
+    $$("textarea[data-vqtext]", el).forEach(ta => {
+      ta.oninput = () => { merken(true); const c = ta.dataset.vqtext; d.vqTexte = { ...(d.vqTexte || {}) }; if (ta.value.trim()) d.vqTexte[c] = ta.value; else delete d.vqTexte[c]; if (!Object.keys(d.vqTexte).length) delete d.vqTexte; AB.cacheLeeren?.(); geaendert(false); };
+      ta.onchange = () => geaendert(true);
+    });
+  });
+  // Baustein „QR-Code“: nach dem Schreiben des Texts Hinweise (fehlende Übersetzungen) auffrischen
+  if (d.typ === "qr") $$('textarea[data-k="text"]', box).forEach(ta => ta.addEventListener("change", () => geaendert(true)));
   $$(".ab-richbox", box).forEach(rb => { const ce = $(".ab-ce", rb); bindeRich(ce, $(".ab-rich", rb), () => setze(ce, ce.dataset.k, ausRich(ce), true, false)); });
   $$("[data-wahl]", box).forEach(bt => bt.onclick = () => {
     const f = WAHL.get(+bt.dataset.wahl); if (!f) return;
@@ -4159,7 +4191,7 @@ function bindeFelder(box, d, istBaustein) {
       doc.frei.push(f); doc.bs.splice(idx(d.id), 1); wahl = null; wahlFrei = f.id; geaendert(true);
     }
     else if (a === "ablauf") { merken(); delete d.frei; delete d.fw; geaendert(true); }
-    else if (a === "vqAlle") { merken(); let n = 0; for (const x of doc.bs) if (B[x.typ]?.anw !== undefined && (x.anw || "").trim()) { x.vq = true; if (d.vqSpr) x.vqSpr = d.vqSpr; else delete x.vqSpr; if (d.vqArt) x.vqArt = d.vqArt; else delete x.vqArt; n++; } AB.cacheLeeren?.(); geaendert(true); meldung(n === 1 ? "QR-Code an 1 Aufgabe" : `QR-Codes an ${n} Aufgaben`); }
+    else if (a === "vqAlle") { merken(); let n = 0; for (const x of doc.bs) if (B[x.typ]?.anw !== undefined && (x.anw || "").trim()) { x.vq = true; const W = AB.vorleseWahl(d, doc.s); delete x.vqSpr; delete x.vqArt; x.vqModus = W.wahl; x.vqListe = [...W.liste]; n++; } AB.cacheLeeren?.(); geaendert(true); meldung(n === 1 ? "QR-Code an 1 Aufgabe" : `QR-Codes an ${n} Aufgaben`); }
     else if (a === "freiZurueck") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); const b = { ...neuerBaustein("bild"), src: d.src, ratio: d.ratio, rahmen: d.rahmen }; doc.bs.push(b); wahlFrei = null; wahl = b.id; geaendert(true); }
     else if (a === "freiweg") { merken(); doc.frei = doc.frei.filter(x => x.id !== d.id); wahlFrei = null; geaendert(true); }
     else if (a === "klasseAlle") { merken(); for (const b of doc.bs) { const kv = AB.klassenVorgabe?.(b.typ, doc.s.klasse); if (kv) { Object.assign(b, kv); B[b.typ].gen?.(b); } } geaendert(true); }

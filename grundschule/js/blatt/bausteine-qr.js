@@ -1,7 +1,8 @@
 /* Arbeitsblatt – QR-Codes zum Vorlesen
-   1. Baustein „QR-Code“: eigener Link oder eigener Text zum Vorlesen
-   2. QR-Code an jeder Aufgabenstellung (b.vq): liest die Aufgabenstellung vor – auf Deutsch, erst Deutsch und dann
-      die Übersetzung oder nur die Übersetzung (Sprache wie das Blatt oder je Aufgabe: b.vqSpr, b.vqArt)
+   1. Baustein „QR-Code“: eigener Link oder eigener Text zum Vorlesen (Übersetzungen automatisch oder selbst eingetragen)
+   2. QR-Code an jeder Aufgabenstellung (b.vq): liest die Aufgabenstellung vor
+   Sprachen bei beiden gleich: Standard wie die Lesehilfe des Blatts, sonst nur Deutsch, Deutsch und eine oder mehrere
+   Übersetzungen nacheinander oder nur die Übersetzungen (b.vqModus, b.vqListe; siehe AB.vorleseWahl)
    Gelesen wird auf der schlanken Seite v/ (Wurzel der Lernplattform) mit der besten Stimme des Geräts.
    Plan: plan/UNTERRICHT_GESTALTEN_PLAN.md, Etappe 8. Erzeugt offline mit qrcode-lib.js (MIT). */
 (() => {
@@ -18,10 +19,11 @@ const b64 = s => { let bin = ""; for (const x of new TextEncoder().encode(s)) bi
 const feld = (k, s) => { const p = pct(s), b = b64(s); return p.length <= b.length ? `${k}=${p}` : `${k.toUpperCase()}=${b}`; };
 /* Text so, wie er gesprochen wird: ohne Auszeichnung, Lücken als Pause */
 const sprechbar = s => AB.ohneAuszeichnung(String(s || "")).replace(/_{2,}|\.{4,}/g, "…").replace(/[ \t]+/g, " ").replace(/\s*\n\s*/g, "\n").trim();
+/* beliebig viele Teile: erster Teil t (Sprache l, Standard Deutsch), weitere m/u, m2/u2, m3/u3 … (alte Codes mit m/u lesen weiter) */
 AB.vorleseLink = teile => {
   const t = teile.map(x => x && { l: x.l || "de", t: sprechbar(x.t) }).filter(x => x?.t); if (!t.length) return "";
   const p = []; if (t[0].l !== "de") p.push("l=" + t[0].l); p.push(feld("t", t[0].t));
-  if (t[1]) p.push("m=" + t[1].l, feld("u", t[1].t));
+  t.slice(1).forEach((x, i) => { const n = i ? i + 1 : ""; p.push(`m${n}=` + x.l, feld("u" + n, x.t)); });
   return leser() + "#" + p.join("&");
 };
 
@@ -75,21 +77,35 @@ AB.qrSvg = (plan, x, y, g, sym) => {
   return svg + `<g data-qrslot="1" data-x="${r2(fx)}" data-y="${r2(fy)}" data-g="${r2(fw)}"></g>`;
 };
 
-/* ---------- QR an der Aufgabenstellung ---------- */
-/* Sprache: b.vqSpr "" = wie das Blatt, "de" = nur Deutsch, sonst Sprachcode mit b.vqArt "zusatz" (erst Deutsch) | "nur" */
-AB.vorleseSprache = (b, s) => {
-  const spr = b.vqSpr || "";
-  if (!spr) return s?.sprache && AB.SP?.[s.sprache] ? { code: s.sprache, nur: !!(s.spracheNur || s.spracheArt === "nur"), blatt: true } : null;
-  return spr === "de" || !AB.SP?.[spr] ? null : { code: spr, nur: b.vqArt === "nur" };
+/* ---------- Sprachen zum Vorlesen (QR an der Aufgabenstellung und Baustein „QR-Code“) ---------- */
+/* b.vqModus: "blatt" (Standard: wie die Lesehilfe des Blatts) | "de" (nur Deutsch) | "zusatz" (erst Deutsch, dann die Sprachen)
+   | "nur" (nur die Sprachen); b.vqListe: Sprachen in der Reihenfolge, in der sie gelesen werden (auch mehrere).
+   Alte Einstellung b.vqSpr/b.vqArt (eine Sprache) wird weiter gelesen. Liefert {wahl, liste, modus, sprachen}:
+   wahl/liste wie eingestellt, modus/sprachen so, wie tatsächlich gelesen wird. */
+AB.vorleseWahl = (b, s) => {
+  const ok = c => !!AB.SP?.[c];
+  let wahl = b.vqModus, liste = (b.vqListe || []).filter(ok);
+  if (!wahl) { const spr = b.vqSpr || ""; if (spr === "de") wahl = "de"; else if (ok(spr)) { wahl = b.vqArt === "nur" ? "nur" : "zusatz"; liste = [spr]; } else wahl = "blatt"; }
+  let modus = wahl, sprachen = liste;
+  if (wahl === "blatt") { if (s?.sprache && ok(s.sprache)) { modus = s.spracheNur || s.spracheArt === "nur" ? "nur" : "zusatz"; sprachen = [s.sprache]; } else { modus = "de"; sprachen = []; } }
+  if (modus === "de" || !sprachen.length) { modus = "de"; sprachen = []; }
+  return { wahl, liste, modus, sprachen };
 };
-/* Was der Code vorliest: [{l, t}], dazu, ob die Übersetzung fehlt oder unvollständig ist */
-AB.vorleseTeile = (b, s) => {
-  const text = (b.anw || "").trim(); if (!text) return { teile: [] };
-  const L = AB.vorleseSprache(b, s), u = L ? AB.uebersetze?.(text, L.code) : null;
-  if (!L) return { teile: [{ l: "de", t: text }] };
-  if (!u) return { teile: [{ l: "de", t: text }], fehlt: L.code };
-  if (L.nur) return { teile: [{ l: L.code, t: u.t }], teilweise: !u.voll, L };
-  return { teile: [{ l: "de", t: text }, { l: L.code, t: u.t }], teilweise: !u.voll, L };
+/* Was der Code vorliest: [{l, t}]; o.text statt der Aufgabenstellung, o.texte = eigene Übersetzungen je Sprache.
+   Sprachen ohne Übersetzung werden ausgelassen (fehlt); bleibt bei „nur“ nichts übrig, liest der Code Deutsch. */
+AB.vorleseTeile = (b, s, o = {}) => {
+  const text = String(o.text ?? b.anw ?? "").trim(), W = AB.vorleseWahl(b, s), fehlt = [], teilweise = [], ueb = [];
+  for (const c of W.sprachen) {
+    const eig = String(o.texte?.[c] || "").trim();
+    if (eig) { ueb.push({ l: c, t: eig }); continue; }
+    const u = text ? AB.uebersetze?.(text, c) : null;
+    if (!u) { if (text) fehlt.push(c); continue; }
+    if (!u.voll) teilweise.push(c);
+    ueb.push({ l: c, t: u.t });
+  }
+  const de = text ? [{ l: "de", t: text }] : [];
+  const teile = W.modus === "nur" ? (ueb.length ? ueb : de) : [...de, ...ueb];
+  return { teile, fehlt, teilweise, W };
 };
 /* Größe: Punkte mindestens 0,36 mm (sicher mit jedem Handy), 13 bis 30 mm */
 const MODUL = .36;
@@ -103,26 +119,32 @@ AB.vorleseQrMass = q => q ? { w: q.g + 2.4 } : null;
 AB.vorleseQrSvg = (q, x, y) => AB.qrSvg(q.plan, x, y, q.g, q.sym);
 
 /* ---------- Baustein „QR-Code“ ---------- */
-function inhalt(d) {
-  if (d.ziel === "vorlesen") return AB.vorleseLink([{ l: d.sprache || "de", t: d.text }]);
+/* alte Bausteine: „Sprache des Texts“ war die Sprache, in der der Text geschrieben ist → „Nur <Sprache>“ mit dem Text als eigener Übersetzung */
+function altNorm(d) {
+  if (d.sprache && d.sprache !== "de" && !d.vqModus && AB.SP?.[d.sprache]) { d.vqModus = "nur"; d.vqListe = [d.sprache]; d.vqTexte = { ...(d.vqTexte || {}), [d.sprache]: d.text || "" }; d.text = ""; }
+  delete d.sprache;
+}
+AB.qrAltNorm = altNorm;
+function inhalt(d, c) {
+  if (d.ziel === "vorlesen") return AB.vorleseLink(AB.vorleseTeile(d, c?.doc?.s, { text: d.text || "", texte: d.vqTexte }).teile);
   const u = (d.url || "").trim(); return u ? (/^[a-z]+:/i.test(u) ? u : "https://" + u) : "";
 }
-const SPRACHEN = () => [["de", "Deutsch"], ...(AB.SPRACHEN || []).map(([c, n]) => [c, n])];
 baustein("qr", {
   name: "QR-Code", kat: "text", ic: "M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2",
   such: "qr code link vorlesen lösung handy tablet daz sprachausgabe",
-  neu: () => ({ ziel: "vorlesen", url: "", text: "", sprache: "de", groesse: 28, align: "links", unter: "" }),
+  neu: () => ({ ziel: "vorlesen", url: "", text: "", groesse: 28, align: "links", unter: "" }),
   anw: "",
   f: [{ t: "wahl", k: "ziel", l: "Der Code öffnet", o: [["vorlesen", "Vorlesen"], ["link", "Link"]] },
     { t: "lang", k: "text", l: "Text zum Vorlesen", zeilen: 4, wenn: d => d.ziel === "vorlesen" },
-    { t: "wahl", k: "sprache", l: "Sprache des Texts", get o() { return SPRACHEN(); }, wenn: d => d.ziel === "vorlesen" },
+    { t: "vorlese", l: "Sprache des Textes", wenn: d => d.ziel === "vorlesen" },
     { t: "text", k: "url", l: "Adresse", wenn: d => d.ziel === "link" },
     { t: "zahl", k: "groesse", l: "Größe (mm)", min: 15, max: 70, step: 1 },
     { t: "wahl", k: "align", l: "Ausrichtung", o: [["links", "Links"], ["mitte", "Mitte"], ["rechts", "Rechts"]] },
     { t: "text", k: "unter", l: "Beschriftung" }],
   render(d, c) {
+    altNorm(d);
     const g = Math.max(15, Math.min(70, d.groesse || 28)), xx = d.align === "mitte" ? (c.w - g) / 2 : d.align === "rechts" ? c.w - g : 0;
-    const text = inhalt(d), sym = d.qrSym && AB.SYM?.[d.qrSym] ? d.qrSym : null, plan = text && AB.qrPlan(text, !!sym);
+    const text = inhalt(d, c), sym = d.qrSym && AB.SYM?.[d.qrSym] ? d.qrSym : null, plan = text && AB.qrPlan(text, !!sym);
     // Punkte unter 0,3 mm liest kaum ein Handy: dann lieber sagen, dass der Text zu lang ist
     const zuLang = text && (!plan || g / (plan.m.length + 2 * RAND) < .3);
     let svg = plan && !zuLang ? AB.qrSvg(plan, xx, 0, g, sym) : S.rect(xx, 0, g, g, { farbe: FARBE.hell, strich: "2 1.5", fill: "#f7f8fa" });

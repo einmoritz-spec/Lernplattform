@@ -1888,7 +1888,14 @@ body.ab-zieht-rahmen,body.ab-zieht-rahmen *{cursor:default!important;user-select
 .ab-vq-spr .ab-vq-blatt{grid-column:span 3;display:flex;gap:5px;justify-content:center;font-size:11.5px;font-weight:700;color:var(--grau)}
 .ab-vq-spr .ab-vq-blatt svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8}
 .ab-vq-spr .ab-vq-blatt.an{color:var(--akzent)}
-.ab-vq-art button{font-size:12px}
+.ab-vq-modus button{font-size:12px}
+.ab-vq-spr.ab-vq-mehr{grid-template-columns:repeat(6,1fr)}
+.ab-vq-spr button{position:relative}
+.ab-vq-nr{position:absolute;top:-5px;right:-4px;min-width:14px;height:14px;padding:0 3px;border-radius:7px;background:var(--akzent);color:#fff;font-size:9.5px;line-height:14px;font-weight:800;text-align:center}
+.ab-vq-hint{margin:0;font-size:11.5px;line-height:1.4;color:var(--grau)}
+.ab-vq-eigen{display:flex;align-items:flex-start;gap:7px}
+.ab-vq-eigen .ab-flagge{width:19px;height:12.7px;flex:none;margin-top:9px}
+.ab-vq-eigen textarea{flex:1;min-width:0;font-family:Nunito,system-ui,"Segoe UI","Noto Sans","Noto Sans Arabic",sans-serif !important;font-size:13px !important;resize:vertical}
 .ab-vq-liest{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:12px;font-weight:700;color:var(--tinte)}
 .ab-vq-l{color:var(--grau);font-weight:600;margin-right:1px}
 .ab-vq-t{display:inline-flex;align-items:center;gap:5px}
