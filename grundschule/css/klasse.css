@@ -951,4 +951,5 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-stift-leiste i{width:24px;height:1px;background:var(--linie);margin:2px 0}
 .kw-stift-leiste [data-tip]::after{top:50%;left:calc(100% + 8px);transform:translateY(-50%)}
 @media (max-width:600px){.kw-stift-leiste{top:auto;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);flex-direction:row;max-width:calc(100vw - 16px);overflow-x:auto}.kw-stift-leiste button{width:36px;height:36px;flex:none}.kw-stift-leiste i{width:1px;height:22px;margin:0 2px}.kw-stift-leiste [data-tip]::after{display:none}}
+@media (max-width:440px){.kw-stift-leiste{gap:2px;padding:5px;overflow:visible}.kw-stift-leiste button{width:clamp(24px,calc((100vw - 64px) / 11),30px);height:32px;border-radius:10px}.kw-stift-leiste svg{width:18px;height:18px}.kw-stift-leiste .farbe span{width:17px;height:17px}.kw-stift-leiste i{margin:0 1px}}
 .kw-bl-flaeche svg{fill:#16202b;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter}

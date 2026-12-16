@@ -113,17 +113,18 @@
     if (an) { ebenen(); zeigeLeiste(); } else leiste?.remove(), leiste = null;
     KL.obenNeu?.();
   }
+  /* Leiste nur einmal bauen; danach nur die Zustände umschalten (Neuaufbau ließ die Einblend-Animation jedes Mal neu laufen – Flackern) */
   function zeigeLeiste() {
-    leiste?.remove();
+    if (leiste?.isConnected) { leisteNeu(); return; }
     leiste = document.createElement("div"); leiste.className = "kw-stift-leiste";
     const wz = [["stift", "Stift", "M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"], ["marker", "Marker", "M9 15l-5 5h6l2-2M9 15l7-7 3 3-7 7zM14 6l4-4 3 3-4 4"], ["radierer", "Radierer", "M8 20h12M5 15l9-9 5 5-9 9H8z"]];
     leiste.innerHTML = `${wz.map(([k, n, d]) => `<button data-w="${k}" class="${S.werkzeug === k ? "an" : ""}" data-tip="${n}">${ic(d)}</button>`).join("")}
       <i></i>${FARBEN.map(([n, f], i) => `<button data-f="${i}" class="farbe ${S.farbe === i ? "an" : ""}" style="--f:${f}" data-tip="${n}"><span></span></button>`).join("")}
-      <button data-d class="${S.dick ? "an" : ""}" data-tip="${S.dick ? "Dünn" : "Dick"}">${ic(S.dick ? "M5 12h14" : "M5 12h14", ` style="stroke-width:${S.dick ? 4.5 : 2}"`)}</button>
+      <button data-d>${ic("M5 12h14")}</button>
       <i></i><button data-u data-tip="Rückgängig">${ic("M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3")}</button>
       <button data-x data-tip="Alles löschen">${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}</button>
       <button data-aus data-tip="Stift aus (s)">${ic("M6 6l12 12M18 6 6 18")}</button>`;
-    document.body.append(leiste);
+    document.body.append(leiste); leisteNeu();
     leiste.onclick = ev => {
       const b = ev.target.closest("button"); if (!b) return;
       if (b.dataset.w) S.werkzeug = b.dataset.w;
@@ -132,8 +133,15 @@
       else if ("u" in b.dataset) { rueck(); return; }
       else if ("x" in b.dataset) { ebenen().forEach(e => { striche.set(schluessel(e), []); neu(e); }); return; }
       else if ("aus" in b.dataset) { schalten(false); return; }
-      zeigeLeiste();
+      leisteNeu();
     };
+  }
+  function leisteNeu() {
+    if (!leiste) return;
+    $$("[data-w]", leiste).forEach(b => b.classList.toggle("an", b.dataset.w === S.werkzeug));
+    $$("[data-f]", leiste).forEach(b => b.classList.toggle("an", +b.dataset.f === S.farbe));
+    const d = $("[data-d]", leiste); d.classList.toggle("an", S.dick); d.dataset.tip = S.dick ? "Dünn" : "Dick";
+    const svg = $("svg", d); if (svg) svg.style.strokeWidth = S.dick ? 4.5 : 2;
   }
   function rueck() { const e = zuletztEbene(); if (!e) return; const l = (striche.get(schluessel(e)) || []).slice(0, -1); striche.set(schluessel(e), l); neu(e); }
   let letzte = null;
