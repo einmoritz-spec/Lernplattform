@@ -135,7 +135,11 @@
     const bloecke = faecher(e).map(f => {
       // nur Kompetenzen/Inhalte der aktuellen Fassung (keine Grundlagen, keine Leistungseinschätzung); LSA nach Doppeljahrgang
       const kl = +e.klasse, passtStufe = st => !/Grundlagen|Leistungseinsch/.test(st) && (pl !== "lsa" || (kl <= 2 ? /Schuleingang/.test(st) : /3 und 4/.test(st)));
-      const alle = Object.entries(C.Z.knoten).filter(([, r]) => r.land === pl && r.fach === f && !r.key.includes("~") && passtStufe(r.stufe));
+      // eingeschaltete Fassung (Einstellungen › Länder und Lehrpläne), bei mehreren die neueste
+      const an = k => window.Portal?.planAn ? Portal.planAn(pl, k) : !k.includes("~");
+      const keys = [...new Set(Object.values(C.Z.knoten).filter(r => r.land === pl && r.fach === f).map(r => r.key))].filter(an);
+      const key = keys.find(k => !k.includes("~")) || keys[0];
+      const alle = Object.entries(C.Z.knoten).filter(([, r]) => r.land === pl && r.fach === f && r.key === key && passtStufe(r.stufe));
       if (!alle.length) return "";
       const geplant = new Set(p.eintraege.filter(x => x.fach === f).flatMap(x => themen.get(x.thema)?.lehrplan || []));
       const da = alle.filter(([id]) => geplant.has(id)), fehlt = alle.filter(([id]) => !geplant.has(id));
