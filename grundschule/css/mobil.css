@@ -121,6 +121,7 @@ html.reiter-eng body.start:not(.gescrollt) .m-fach{color:#fff}
   .kopf-zeile{height:var(--kopf);min-height:0;gap:4px;padding:0 4px 0 10px;padding-top:env(safe-area-inset-top);box-sizing:content-box}
   .reiter,.land-knopf,.land-menue,.knoepfe [data-gs-dunkel],.knoepfe [data-gs-akzent]{display:none!important}
   .gs-menue-eintrag.m-nur-handy{display:flex}
+  body.start #kFarbe{display:none}
   .m-fach{display:flex;align-items:center;gap:2px;min-width:0;height:40px;margin:0 auto 0 4px;padding:0 6px 0 10px;border-radius:10px;font-size:16.5px;font-weight:800;color:var(--akzent);letter-spacing:-.01em}
   .m-fach span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
   .m-fach svg{width:18px;height:18px;flex:none;stroke-width:2.4}

@@ -66,6 +66,8 @@ body.kopf-weg #kopf{transform:translateY(-100%)}
 .gs-menue-eintrag{display:flex;align-items:center;gap:11px;width:100%;height:42px;padding:0 12px;border-radius:10px;font-weight:700;font-size:15px;color:var(--tinte);text-align:left}
 .gs-menue-eintrag:hover{background:var(--flaeche)}
 .gs-menue-eintrag svg{width:19px;height:19px;color:var(--grau)}
+.gs-menue-eintrag.nur-start{display:none}body.start .gs-menue-eintrag.nur-start{display:flex}body.start .knoepfe .gsd-akzent{display:none}
+.gsd-menue-punkt{display:grid;place-items:center;width:19px;height:19px}.gsd-menue-punkt .gsd-punkt{width:16px;height:16px}
 .gs-menue-eintrag .zaehler{position:static;margin-left:auto}
 [data-tip]::after{content:attr(data-tip);position:absolute;top:calc(100% + 4px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:11px;color:var(--grau);background:rgba(250,248,244,.92);padding:1px 6px;border-radius:5px;opacity:0;pointer-events:none;transition:opacity .15s .3s}
 [data-tip]:hover::after{opacity:1}
