@@ -881,3 +881,11 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
 }
 .kw-te-qr svg rect{fill:#fff!important;stroke:none!important}.kw-te-qr svg path{fill:#111!important;stroke:none!important}
 @media (max-width:600px){.kw-dock .kw-seg{flex-wrap:nowrap;max-width:100%}.kw-dock .kw-seg button{padding:0 10px;font-size:13.5px;min-width:0}}
+/* Passwort für geteilte Klassen */
+.kw-pw{display:flex;gap:8px;align-items:center}
+.kw-pw input{flex:1;min-width:0;font:600 16px Nunito,sans-serif;color:var(--tinte);background:var(--karte);border:1.5px solid var(--linie);border-radius:12px;padding:10px 13px;outline:none}
+.kw-pw input:focus{border-color:var(--akzent)}
+.kw-pw[hidden]{display:none}
+.kw-pwf .kw-ov-karte{width:min(440px,100%)}
+.kw-pw-fehler{margin-top:10px;font-weight:700;font-size:14px;color:#c2412d}
+.kw-knopf:disabled{opacity:.45;cursor:default}
