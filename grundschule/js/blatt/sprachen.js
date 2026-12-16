@@ -42,7 +42,7 @@ AB.flagge = c => `<svg class="ab-flagge" viewBox="0 0 30 20" aria-hidden="true">
 /* Die Übersetzungsdaten (sprachen-*.js, zusammen 1,3 MB) werden erst geladen, wenn ein Blatt eine andere Sprache hat.
    AB.sprachenBereit(doc) vor dem Zeichnen abwarten; wird trotzdem früher übersetzt, startet AB.uebersetze das Laden selbst,
    verwirft die ungeübersetzt gezeichneten Zwischenergebnisse und zeichnet den Editor neu. */
-const DATEN = ["sprachen-1", "sprachen-2", "sprachen-ps", "sprachen-ckb", "sprachen-kmr", "sprachen-ur", "sprachen-neu", "sprachen-neu2", "sprachen-neu3", "sprachen-neu-bwgs", "sprachen-neu-duden", "sprachen-neu-dre"];
+const DATEN = ["sprachen-1", "sprachen-2", "sprachen-ps", "sprachen-ckb", "sprachen-kmr", "sprachen-ur", "sprachen-neu", "sprachen-neu2", "sprachen-neu3", "sprachen-neu-bwgs", "sprachen-neu-duden", "sprachen-neu-dre", "sprachen-neu-gestalten"];
 let datenP = null, datenDa = false;
 AB.sprachDatenLaden = (neuZeichnen) => {
   datenP ||= (window.skripteLaden || (() => Promise.reject(new Error("skripteLaden fehlt"))))(DATEN)

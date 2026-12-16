@@ -110,6 +110,8 @@ Ein Baustein: `AB.baustein(typ, { name, kat, ic, neu(), anw, f: [Felder], gen(d)
 
 Schriften: Grundschrift (© Grundschulverband e. V. / Laborschule Bielefeld, nur nicht kommerziell), Andika (SIL OFL).
 
+
+Neue Bausteine zum Planen und Drucken: Wochenplan, Laufzettel, Stationskarte (`bausteine-planen.js`), Punkte und Auswertung mit Notenschlüssel, Wortkarten und Merkplakat (`bausteine-druck.js`), QR-Code (`bausteine-qr.js`). `tools/sprachen_pruefen.py` lädt die Übersetzungsdaten jetzt auch im Browser-Teil, sonst meldet es fälschlich fehlende Sätze.
 ## Tastatur
 
 ←/→ Unterleiste · ↑/↓ Seitenleiste · Strg+←/→ Fach · Esc zurück · f Suche · h Kopfzeile · m Merkliste · a Arbeitsblatt · k Klassenwerkzeuge · t Tafelansicht (Thema)

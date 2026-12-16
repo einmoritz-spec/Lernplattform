@@ -88,7 +88,7 @@ try:
             b = await p.chromium.launch(); pg = await b.new_page()
             await pg.goto("http://localhost:8799/grundschule/index.html#/arbeitsblatt"); await pg.wait_for_timeout(3000)
             texte = await pg.evaluate(JS)
-            r = await pg.evaluate("""(T)=>{ const out={}; for(const t of T){ if(/^Lea hat/.test(t)) continue; for(const s of t.replace(/\\s+/g,' ').trim().split(/(?<=[.?!])\\s+/).reduce((l,x)=>{ if(l.length&&/\\d\\.$/.test(l[l.length-1])&&/^(Fall|Vergleichsstufe|Vergangenheitsform|Vergangenheit|Steigerungsstufe|Person|Stelle)\\b/.test(x)) l[l.length-1]+=' '+x; else l.push(x); return l; },[])){ const w=AB.SPRACHEN.map(x=>x[0]).filter(c=>{const u=AB.uebersetze(s,c); return !u||!u.voll;}); if(w.length) out[s]=w; } } return out; }""", texte)
+            r = await pg.evaluate("""async (T)=>{ await AB.sprachDatenLaden(); const out={}; for(const t of T){ if(/^Lea hat/.test(t)) continue; for(const s of t.replace(/\\s+/g,' ').trim().split(/(?<=[.?!])\\s+/).reduce((l,x)=>{ if(l.length&&/\\d\\.$/.test(l[l.length-1])&&/^(Fall|Vergleichsstufe|Vergangenheitsform|Vergangenheit|Steigerungsstufe|Person|Stelle)\\b/.test(x)) l[l.length-1]+=' '+x; else l.push(x); return l; },[])){ const w=AB.SPRACHEN.map(x=>x[0]).filter(c=>{const u=AB.uebersetze(s,c); return !u||!u.voll;}); if(w.length) out[s]=w; } } return out; }""", texte)
             await b.close(); return r
     for s, w in asyncio.run(lauf()).items(): fehlt.setdefault(s, w)
     srv.terminate()
