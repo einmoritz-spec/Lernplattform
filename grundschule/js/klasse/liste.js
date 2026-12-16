@@ -59,6 +59,7 @@
         <div class="kw-li-klassen">${D.klassen.map(x => `<button class="kw-li-klasse ${x === k ? "an" : ""}" data-k="${x.id}">${esc(x.name)}<small>${x.kinder.length}</small></button>`).join("")}
           <button class="kw-rund" id="kwLiNeuK" data-tip="Neue Klasse">${ic("M12 5v14M5 12h14")}</button></div>
         <div class="kw-li-werkz">
+          <button class="kw-knopf ${auge ? "an" : ""}" id="kwLiAuge">${ic(auge ? KL.AUGE : KL.AUGE_ZU)}${auge ? "Niveaus ausblenden" : "Niveaus zeigen"}</button>
           <button class="kw-rund" id="kwLiUmb" data-tip="Klasse umbenennen">${ic("M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4")}</button>
           <button class="kw-rund" id="kwLiSichern" data-tip="Als Datei sichern">${ic("M12 4v12M7 11l5 5 5-5M5 21h14")}</button>
           <button class="kw-rund" id="kwLiLaden" data-tip="Datei laden (neue Klasse)">${ic("M12 20V8M7 13l5-5 5 5M5 3h14")}</button>
@@ -70,14 +71,11 @@
       <div class="kw-li-raster">
         <section class="kw-li-kinder">
           <table><thead><tr><th class="name">${k.kinder.length} Kinder <button class="kw-mini" id="kwLiSort" data-tip="Nach Namen sortieren">A–Z</button></th>
-            ${sp.map(s => `<th class="niv"><button class="kw-li-spalte" data-sp="${s.id}" data-tip="Umbenennen oder entfernen">${esc(s.name)}</button></th>`).join("")}
-            <th class="niv-plus"><button class="kw-mini" id="kwLiSpNeu" data-tip="Niveau-Spalte hinzufügen, z. B. Mathe">${ic("M12 5v14M5 12h14")}</button>
-              <button class="kw-mini ${auge ? "an" : ""}" id="kwLiAuge" data-tip="${auge ? "Niveaus verbergen" : "Niveaus zeigen"}">${auge ? ic('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>') : ic('<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.2 6.3C3.6 8 2 12 2 12s3.5 7 10 7a9.6 9.6 0 0 0 4.4-1M9.9 9.9a3 3 0 0 0 4.2 4.2"/>')}</button></th>
+            ${auge ? sp.map(s => `<th class="niv"><button class="kw-li-spalte" data-sp="${s.id}" data-tip="Umbenennen oder entfernen">${esc(s.name)}</button></th>`).join("") + `<th class="niv-plus"><button class="kw-mini" id="kwLiSpNeu" data-tip="Niveau-Spalte hinzufügen, z. B. Mathe">${ic("M12 5v14M5 12h14")}</button></th>` : ""}
             <th class="da">Heute da</th><th></th></tr></thead>
-          <tbody class="${auge ? "" : "verdeckt"}">${k.kinder.map(c => `<tr data-id="${c.id}" class="${w.has(c.id) ? "fehlt" : ""}">
+          <tbody>${k.kinder.map(c => `<tr data-id="${c.id}" class="${w.has(c.id) ? "fehlt" : ""}">
             <td class="name"><span contenteditable="plaintext-only" spellcheck="false" data-name>${esc(c.name)}</span></td>
-            ${sp.map(s => `<td class="niv"><div class="kw-punkte" data-sp="${s.id}">${[1, 2, 3, 4, 5].map(v => `<button data-v="${v}" class="${v <= niveau(c, s.id) ? "an" : ""} ${v === niveau(c, s.id) ? "wert" : ""}" aria-label="Niveau ${v}"></button>`).join("")}${c.n?.[s.id] == null ? `<i class="kw-std" title="noch nicht eingestellt">?</i>` : ""}</div></td>`).join("")}
-            <td></td>
+            ${auge ? sp.map(s => `<td class="niv"><div class="kw-punkte" data-sp="${s.id}">${[1, 2, 3, 4, 5].map(v => `<button data-v="${v}" class="${v <= niveau(c, s.id) ? "an" : ""} ${v === niveau(c, s.id) ? "wert" : ""}" aria-label="Niveau ${v}"></button>`).join("")}${c.n?.[s.id] == null ? `<i class="kw-std" data-tip="noch nicht eingestellt">?</i>` : ""}</div></td>`).join("") + "<td></td>" : ""}
             <td class="da"><label class="kw-schalter"><input type="checkbox" ${w.has(c.id) ? "" : "checked"} data-da><span></span></label></td>
             <td><button class="kw-mini" data-weg data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button></td></tr>`).join("")}</tbody></table>
           <div class="kw-li-hinzu">
@@ -119,7 +117,7 @@
       const tr = e.target.closest("tr"); if (!tr) return;
       const c = k.kinder.find(x => x.id === tr.dataset.id);
       const p = e.target.closest(".kw-punkte button");
-      if (p) { if (!auge) return; c.n = { ...(c.n || {}), [p.parentElement.dataset.sp]: +p.dataset.v }; speichern(); zeichne(); return; }
+      if (p) { c.n = { ...(c.n || {}), [p.parentElement.dataset.sp]: +p.dataset.v }; speichern(); zeichne(); return; }
       if (e.target.closest("[data-weg]")) { k.kinder = k.kinder.filter(x => x !== c); aufraeumen(k, c.id); speichern(); zeichne(); }
     };
     tb.onchange = e => { if (e.target.matches("[data-da]")) { const id = e.target.closest("tr").dataset.id; wegSetzen(id, !e.target.checked, k); e.target.closest("tr").classList.toggle("fehlt", !e.target.checked); } };
@@ -135,10 +133,10 @@
       $("#kwPNamen", p).focus();
       $("[data-ok]", p).onclick = () => { hinzu(k, $("#kwPNamen", p).value); p.remove(); zeichne(); };
     });
-    $("#kwLiSpNeu", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Niveau-Spalte</div><div class="kw-pop-neu"><input id="kwPName" placeholder="z. B. Mathe"><button class="kw-knopf haupt" data-ok>OK</button></div>`, p => {
+    $("#kwLiSpNeu", el)?.addEventListener("click", ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Niveau-Spalte</div><div class="kw-pop-neu"><input id="kwPName" placeholder="z. B. Mathe"><button class="kw-knopf haupt" data-ok>OK</button></div>`, p => {
       const ok = () => { const n = $("#kwPName", p).value.trim(); if (n) { k.spalten.push({ id: uid(), name: n }); auge = true; speichern(); } p.remove(); zeichne(); };
       $("[data-ok]", p).onclick = ok; $("#kwPName", p).onkeydown = e => { if (e.key === "Enter") ok(); }; $("#kwPName", p).focus();
-    });
+    }));
     $$(".kw-li-spalte", el).forEach(b => b.onclick = ev => {
       const s = k.spalten.find(x => x.id === b.dataset.sp);
       KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Spalte</div><div class="kw-pop-neu"><input id="kwPName" value="${esc(s.name)}"><button class="kw-knopf haupt" data-ok>OK</button></div>${s.id !== "allg" ? `<button class="kw-pop-eintrag gefahr" data-weg>${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}Spalte entfernen</button>` : ""}`, p => {
@@ -160,7 +158,7 @@
   }
 
   KL.werkzeug("liste", {
-    name: "Klassenliste",
+    name: "Klassenliste", ic: "M8 6h12M8 12h12M8 18h12M4 6h.1M4 12h.1M4 18h.1",
     zeige(seite) { el = seite; auge = false; zeichne(); },
     weg() { el = null; },
   });

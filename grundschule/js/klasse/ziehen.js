@@ -2,7 +2,7 @@
 (() => {
   const { $, $$, ic, esc, einst, speichern, anwesend, klasse, ohneKlasse } = KL;
   let el, taste, rollt = false, ergebnis = [];
-  const E = () => einst("ziehen", { anzahl: 1, wiederholen: false });
+  const E = () => einst("ziehen", { anzahl: 1, wiederholen: false, liste: true });
 
   /* Auswahl: erst die, die noch nicht dran waren; reicht es nicht, beginnt eine neue Runde */
   function auswahl(k, n) {
@@ -25,13 +25,13 @@
     const karten = $$(".kw-z-name", el);
     let t = 0, schritte = 14;
     const rollen = s => {
-      karten.forEach(c => { c.textContent = da[Math.floor(Math.random() * da.length)].name; c.classList.add("rollt"); });
+      karten.forEach(c => { c.textContent = da[Math.floor(Math.random() * da.length)].name; c.className = "kw-z-name rollt"; void c.offsetWidth; c.classList.add("tick"); });
       if (s < schritte) { t = 35 + s * s * 1.1; setTimeout(() => rollen(s + 1), t); return; }
       ergebnis = wahl;
       if (!E().wiederholen) k.gezogen.push(...wahl.map(c => c.id));
       speichern(); rollt = false; zeichne(neueRunde);
     };
-    $(".kw-z-buehne", el).classList.add("rollen");
+    $(".kw-z-karten", el).classList.add("rollen");
     rollen(0);
   }
 
@@ -39,26 +39,36 @@
     const k = klasse();
     if (!k || !k.kinder.length) { ohneKlasse(el, "Für das Ziehen braucht es eine Klassenliste."); return; }
     const da = anwesend(k), schon = new Set(k.gezogen), e = E();
-    const n = Math.min(e.anzahl, da.length || 1);
-    el.innerHTML = `<div class="kw-ziehen">
-      <div class="kw-z-buehne n${n}">${Array.from({ length: n }, (_, i) => `<div class="kw-z-karte"><span class="kw-z-name ${ergebnis[i] ? "neu" : "leer"}">${ergebnis[i] ? esc(ergebnis[i].name) : "?"}</span></div>`).join("")}</div>
-      <div class="kw-z-bedien">
-        <div class="kw-seg" id="kwZAnz">${[1, 2, 3].map(a => `<button data-a="${a}" class="${e.anzahl === a ? "an" : ""}">${a} ${a === 1 ? "Name" : "Namen"}</button>`).join("")}</div>
-        <button class="kw-knopf haupt gross" id="kwZLos">${ic("M4 4h5l10 10-5 5L4 9zM7.5 7.5h.1")}Ziehen</button>
-        <button class="kw-rund ${e.wiederholen ? "an" : ""}" id="kwZWdh" data-tip="${e.wiederholen ? "Mit Wiederholung" : "Ohne Wiederholung, bis alle dran waren"}">${ic("M4 9a8 8 0 0 1 14-3l2 2M20 4v4h-4M20 15a8 8 0 0 1-14 3l-2-2M4 20v-4h4")}</button>
-        <button class="kw-rund" id="kwZNeu" data-tip="Neue Runde">${ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4")}</button>
+    const n = Math.min(e.anzahl, da.length || 1), dran = da.filter(c => schon.has(c.id)).length;
+    el.innerHTML = `<div class="kw-werk kw-ziehen">
+      <div class="kw-buehne">
+        <div class="kw-z-karten n${n}">${Array.from({ length: n }, (_, i) => `<div class="kw-z-karte ${ergebnis[i] ? "voll" : ""}"><span class="kw-z-name ${ergebnis[i] ? "neu" : "leer"}">${ergebnis[i] ? esc(ergebnis[i].name) : "?"}</span></div>`).join("")}</div>
+        ${neueRunde ? `<div class="kw-z-runde">Alle waren dran – neue Runde</div>` : ""}
+        ${e.wiederholen || !e.liste ? "" : `<div class="kw-z-liste"><div class="kw-z-stand">${dran} von ${da.length} waren dran</div>
+          <div class="kw-z-namen">${da.map(c => `<button data-id="${c.id}" class="${schon.has(c.id) ? "dran" : ""}" data-tip="${schon.has(c.id) ? "Wieder in den Topf" : "Als dran markieren"}">${esc(c.name)}</button>`).join("")}</div></div>`}
       </div>
-      ${neueRunde ? `<div class="kw-z-runde">Neue Runde</div>` : ""}
-      ${e.wiederholen ? "" : `<div class="kw-z-liste">${da.map(c => `<span class="${schon.has(c.id) ? "dran" : ""}">${esc(c.name)}</span>`).join("")}</div>`}
-    </div>`;
+      <div class="kw-dock">
+        <div class="kw-seg" id="kwZAnz">${[1, 2, 3].map(a => `<button data-a="${a}" class="${e.anzahl === a ? "an" : ""}">${a} ${a === 1 ? "Name" : "Namen"}</button>`).join("")}</div>
+        <button class="kw-knopf haupt gross" id="kwZLos" data-tip="Ziehen (Leertaste)">${ic("M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5")}Ziehen</button>
+        ${e.wiederholen ? "" : `<button class="kw-rund" id="kwZNeu" data-tip="Neue Runde: alle wieder in den Topf">${ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4")}</button>`}
+        <button class="kw-rund leise" id="kwZEinst" data-tip="Einstellungen">${ic(KL.ICON_EINST)}</button>
+      </div></div>`;
     $("#kwZLos", el).onclick = ziehen;
     $("#kwZAnz", el).onclick = ev => { const b = ev.target.closest("button"); if (!b) return; e.anzahl = +b.dataset.a; ergebnis = []; speichern(); zeichne(); };
-    $("#kwZWdh", el).onclick = () => { e.wiederholen = !e.wiederholen; speichern(); zeichne(); };
-    $("#kwZNeu", el).onclick = () => { k.gezogen = []; ergebnis = []; speichern(); zeichne(); };
+    $("#kwZNeu", el)?.addEventListener("click", () => { k.gezogen = []; ergebnis = []; speichern(); zeichne(); });
+    $(".kw-z-namen", el)?.addEventListener("click", ev => {
+      const b = ev.target.closest("[data-id]"); if (!b) return;
+      const id = b.dataset.id; k.gezogen = schon.has(id) ? k.gezogen.filter(x => x !== id) : [...k.gezogen, id]; speichern(); zeichne();
+    });
+    $("#kwZEinst", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Namen ziehen</div>
+      <label class="kw-pop-schalter"><input type="checkbox" data-k="wiederholen" ${e.wiederholen ? "" : "checked"}><span></span>Jedes Kind erst einmal, dann neue Runde</label>
+      <label class="kw-pop-schalter"><input type="checkbox" data-k="liste" ${e.liste ? "checked" : ""}><span></span>Namen unten zeigen</label>`, p => {
+      p.onchange = ev2 => { const kk = ev2.target.dataset.k; if (!kk) return; e[kk] = kk === "wiederholen" ? !ev2.target.checked : ev2.target.checked; speichern(); zeichne(); };
+    });
   }
 
   KL.werkzeug("ziehen", {
-    name: "Namen ziehen",
+    name: "Namen ziehen", ic: "M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5",
     zeige(seite) {
       el = seite; ergebnis = []; zeichne();
       taste = ev => { if (ev.key === " " && !ev.target.matches("input, textarea, select, [contenteditable]")) { ev.preventDefault(); ziehen(); } };
