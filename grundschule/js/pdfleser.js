@@ -146,6 +146,8 @@
       const tippt = e.target.matches?.("input, textarea") || e.target.isContentEditable || e.target.closest?.(".zt-ebene");
       if ((e.key === "f" && !tippt && !e.ctrlKey && !e.metaKey && !e.altKey) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "f")) { e.preventDefault(); e.stopImmediatePropagation(); sucheAuf(st); return; }
       if (tippt) return;
+      if ((e.ctrlKey || e.metaKey) && !e.altKey && /^[zy]$/i.test(e.key)) { e.preventDefault(); e.stopImmediatePropagation(); const vor = e.key.toLowerCase() === "y" || (e.key.toLowerCase() === "z" && e.shiftKey); zurueckSetzen(st, vor ? "vor" : "zurueck", vor ? "zurueck" : "vor"); return; }
+      if ((e.key === "Delete" || e.key === "Backspace") && st.wahl?.id) { e.preventDefault(); e.stopImmediatePropagation(); entfernen(st, st.wahl.id); wahlZu(st); return; }
       if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); if (!el.querySelector(".pl-wahl").hidden) return wahlZu(st); if (!el.querySelector(".pl-such").hidden) return sucheZu(st); schliessen(); }
       else if (e.key === "ArrowRight" || e.key === "ArrowLeft" || e.key === "PageDown" || e.key === "PageUp") { e.preventDefault(); e.stopImmediatePropagation(); springe(st, aktuelleSeite(st) + (/Right|Down/.test(e.key) ? 1 : -1) * (st.doppel ? 2 : 1)); }
       else if ((e.key === "+" || e.key === "-") && !e.ctrlKey) { e.preventDefault(); zoome(st, e.key === "+" ? 1.2 : 1 / 1.2); }
@@ -169,9 +171,12 @@
     }
     if (offen !== st) return;
     await aufbauen(st, Math.min(seiten[0], st.doc.numPages));
+    // ältere Markierungen auf der rechten Doppelseite hingen an der linken Seite: umhängen
+    const alle = marken(st.sch); let geaendert = false;
+    for (const m of alle) if (m.r.length && m.r.every(q => q[0] >= 0.98) && m.s < st.doc.numPages) { const d = 1 + 16 / st.breite; m.r = m.r.map(([x, y, w, h]) => [+(x - d).toFixed(5), y, w, h]); m.s++; geaendert = true; }
+    if (geaendert) markenSetzen(st.sch, alle);
     if (offen !== st) return;
     if (o.kontext) await markiere(st, seiten.filter(n => n <= st.doc.numPages), o.kontext);
-    if (offen === st) vorladenText(st);   // für die Suche
   }
 
   async function aufbauen(st, ziel) {
@@ -187,51 +192,99 @@
       lauf.appendChild(s); st.seitenEl.push(s);
     }
     breiteSetzen(st);
-    st.beobachter = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) zeichne(st, +e.target.dataset.n); }), { root: fl, rootMargin: "600px 0px" });
-    st.seitenEl.forEach(s => st.beobachter.observe(s));
+    // Sichtbar / nah / weit: gezeichnet wird nur, was gleich zu sehen ist; weit entfernte Seiten werden wieder freigegeben
+    st.sicht = new Set(); st.nah = new Set();
+    const io = (set, margin, frei) => new IntersectionObserver(es => {
+      for (const e of es) { const n = +e.target.dataset.n; if (e.isIntersecting) set?.add(n); else { set?.delete(n); if (frei) freigeben(st, n); } }
+      plane(st); nrZeigen(st);
+    }, { root: fl, rootMargin: margin });
+    st.beobachter = [io(st.sicht, "0px"), io(st.nah, "120% 0px"), io(null, "300% 0px", true)];
+    st.beobachter.forEach(b => st.seitenEl.forEach(x => b.observe(x)));
     await zeichne(st, ziel);
     st.seitenEl[ziel - 1].scrollIntoView({ block: "start" });
-    st.ro = new ResizeObserver(() => { const n = aktuelleSeite(st); breiteSetzen(st); neuZeichnen(st); st.seitenEl[n - 1]?.scrollIntoView({ block: "start" }); });
+    // nur bei echter Größenänderung (der erste Aufruf kommt sofort und würde sonst wegspringen)
+    let gr = fl.clientWidth + "x" + fl.clientHeight;
+    st.ro = new ResizeObserver(() => { const neu = fl.clientWidth + "x" + fl.clientHeight; if (neu === gr) return; gr = neu; const n = aktuelleSeite(st); breiteSetzen(st); neuZeichnen(st); st.seitenEl[n - 1]?.scrollIntoView({ block: "start" }); });
     st.ro.observe(fl);
-    fl.addEventListener("scroll", () => nrZeigen(st), { passive: true }); nrZeigen(st);
+    fl.addEventListener("scroll", () => { st.scrollT = performance.now(); if (!st.nrRaf) st.nrRaf = requestAnimationFrame(() => { st.nrRaf = 0; nrZeigen(st); }); }, { passive: true });
+    nrZeigen(st);
+  }
+  /* eine Seite nach der anderen: erst sichtbare, dann die nahen; beim schnellen Scrollen kurz warten */
+  function plane(st) {
+    if (offen !== st || st.laeuft || !st.sicht) return;
+    const ruhe = performance.now() - (st.scrollT || 0);
+    if (ruhe < 140) { clearTimeout(st.planT); st.planT = setTimeout(() => plane(st), 150 - ruhe); return; }
+    const offenN = n => st.seitenEl[n - 1]?.dataset.gez !== String(st.breite);
+    const mitte = aktuelleSeite(st), nachAbstand = l => [...l].sort((a, b) => Math.abs(a - mitte) - Math.abs(b - mitte));
+    let n = nachAbstand(st.sicht).find(offenN) ?? nachAbstand(st.nah).find(offenN);
+    if (n == null) { textebenen(st); return; }
+    st.laeuft = true;
+    zeichne(st, n).finally(() => { st.laeuft = false; setTimeout(() => plane(st), 0); });
+  }
+  function freigeben(st, n) {
+    const s = st.seitenEl[n - 1]; if (!s || !s.dataset.gez) return;
+    s._task?.cancel(); s.dataset.gez = ""; s.classList.remove("da");
+    const c = s.querySelector("canvas"); if (c) { c.width = c.height = 0; c.remove(); }
+    s.querySelector(".textLayer")?.remove();
+  }
+  /* Textebene (zum Auswählen) nur für sichtbare Seiten, wenn gerade nichts zu tun ist */
+  function textebenen(st) {
+    if (st.tlLauf) return;
+    const n = [...st.sicht].find(k => { const s = st.seitenEl[k - 1]; return s?.dataset.gez && s.dataset.tl !== s.dataset.gez; });
+    if (n == null) return;
+    st.tlLauf = true;
+    const los = () => textebene(st, n).finally(() => { st.tlLauf = false; if (performance.now() - (st.scrollT || 0) > 140) textebenen(st); else setTimeout(() => textebenen(st), 200); });
+    (window.requestIdleCallback || (f => setTimeout(f, 30)))(los, { timeout: 400 });
+  }
+  async function textebene(st, n) {
+    const s = st.seitenEl[n - 1]; if (!s?.dataset.gez || offen !== st) return;
+    const stand = s.dataset.gez, page = await st.doc.getPage(n), massstab = st.breite / page.getViewport({ scale: 1 }).width;
+    const tl = document.createElement("div"); tl.className = "textLayer";
+    try {
+      const lib = await pdfjs(), tc = await textVon(st, n);
+      s.style.setProperty("--scale-factor", massstab);
+      await new lib.TextLayer({ textContentSource: tc, container: tl, viewport: page.getViewport({ scale: massstab }) }).render();
+      const ende = document.createElement("div"); ende.className = "endOfContent"; tl.append(ende);
+    } catch { return; }
+    if (offen !== st || s.dataset.gez !== stand) return;
+    s.querySelector(".textLayer")?.remove(); s.appendChild(tl); s.dataset.tl = stand;
   }
   /* breite Bildschirme: Doppelseite (gerade Seiten links wie im Buch), sonst eine Seite in voller Breite */
   function breiteSetzen(st) {
-    const platz = st.fl.clientWidth - (innerWidth < 700 ? 8 : 40);
-    const doppel = st.zoom <= 1.001 && (st.doc?.numPages || 1) > 1 && platz >= 1100 && Math.max(screen.width, screen.height) >= 1000;
-    st.doppel = doppel;
-    const basis = doppel ? (platz - 16) / 2 : Math.min(platz, 1200);
+    const platz = st.fl.clientWidth - (innerWidth < 700 ? 8 : 40), hoch = st.fl.clientHeight - 40;
+    const v = parseFloat(st.seitenEl[0]?.style.getPropertyValue("--v")) || 1.414;
+    const gross = Math.max(screen.width, screen.height) >= 1000 && innerWidth >= 700;
+    // am Rechner/Tablet: ganze Seite passt in die Höhe; am Handy: volle Breite
+    const basis = gross ? Math.min(platz, hoch / v) : platz;
     st.breite = Math.max(200, Math.round(basis * st.zoom));
+    const doppel = gross && (st.doc?.numPages || 1) > 1 && st.breite * 2 + 16 <= platz;
+    st.doppel = doppel;
     st.lauf.style.setProperty("--b", st.breite + "px");
     st.lauf.classList.toggle("doppel", doppel);
   }
-  function neuZeichnen(st) { st.seitenEl.forEach(s => { s.dataset.gez = ""; }); st.seitenEl.forEach(s => { const r = s.getBoundingClientRect(), f = st.fl.getBoundingClientRect(); if (r.bottom > f.top - 600 && r.top < f.bottom + 600) zeichne(st, +s.dataset.n); }); }
+
+  // nach Zoom/Größenänderung: alte Bilder bleiben (skaliert) stehen, bis die neuen fertig sind
+  function neuZeichnen(st) { st.seitenEl.forEach(s => { if (s.dataset.gez) s.dataset.gez = "alt"; }); plane(st); }
 
   async function zeichne(st, n) {
     const s = st.seitenEl[n - 1]; if (!s || s.dataset.gez === String(st.breite)) return;
-    s.dataset.gez = String(st.breite);
+    const stand = String(st.breite);
     const page = await st.doc.getPage(n); if (offen !== st) return;
     const vp0 = page.getViewport({ scale: 1 });
     s.style.setProperty("--v", (vp0.height / vp0.width).toFixed(4));
-    const dpr = Math.min(window.devicePixelRatio || 1, 2.5), massstab = st.breite / vp0.width;
-    let pix = massstab * dpr; if (vp0.width * pix * vp0.height * pix > 16e6) pix = Math.sqrt(16e6 / (vp0.width * vp0.height));
+    const dpr = Math.min(window.devicePixelRatio || 1, 2), massstab = st.breite / vp0.width;
+    let pix = massstab * dpr; if (vp0.width * pix * vp0.height * pix > 8e6) pix = Math.sqrt(8e6 / (vp0.width * vp0.height));
     const vp = page.getViewport({ scale: pix });
     const c = document.createElement("canvas"); c.width = Math.floor(vp.width); c.height = Math.floor(vp.height);
     s._task?.cancel();
     const task = s._task = page.render({ canvasContext: c.getContext("2d", { alpha: false }), viewport: vp });
     try { await task.promise; } catch { return; }
-    if (offen !== st) return;
-    s.querySelector("canvas")?.remove(); s.prepend(c);
+    if (offen !== st || stand !== String(st.breite)) return;
+    if (st.nah.size && !st.nah.has(n) && !st.sicht.has(n)) { c.width = c.height = 0; return; }   // inzwischen weggescrollt
+    const alt = s.querySelector("canvas"); if (alt) { alt.width = alt.height = 0; alt.remove(); }
+    s.prepend(c); s.dataset.gez = stand;
     s.classList.add("da");
-    s.style.setProperty("--scale-factor", massstab);
-    // Textebene: Auswählen, Markieren, Suchen
-    s.querySelector(".textLayer")?.remove();
-    const tl = document.createElement("div"); tl.className = "textLayer"; s.appendChild(tl);
-    try {
-      const lib = await pdfjs(), tc = await textVon(st, n);
-      await new lib.TextLayer({ textContentSource: tc, container: tl, viewport: page.getViewport({ scale: massstab }) }).render();
-      const ende = document.createElement("div"); ende.className = "endOfContent"; tl.append(ende);
-    } catch { }
+    if (s.dataset.tl && s.dataset.tl !== stand) s.style.setProperty("--scale-factor", massstab);   // alte Textebene passt sich an, bis die neue da ist
     eigeneZeichnen(st, n);
     trefferZeichnen(st, n);
   }
@@ -246,6 +299,7 @@
   function sucheAuf(st) {
     const l = st.el.querySelector(".pl-such"), i = l.querySelector("input");
     l.hidden = false; st.el.classList.add("sucht"); i.focus(); i.select();
+    if (!st.vorgeladen) { st.vorgeladen = true; vorladenText(st); }
   }
   function xBei(z, i) {
     let sg = z.st[0]; for (const t of z.st) { if (t.a <= i) sg = t; else break; }
@@ -355,7 +409,7 @@
   function markierLeiste(st) {
     const w = document.createElement("div"); w.className = "pl-wahl"; w.hidden = true;
     w.innerHTML = FARBEN.map((f, i) => `<button class="pl-f" data-c="${i}" style="--f:${f}" data-tip="${FARB_NAME[i]} markieren"></button>`).join("")
-      + `<button class="pl-k" data-w="zettel" data-tip="Zettel (n)">${ICON.zettel}</button><button class="pl-k" data-w="weg" data-tip="Markierung entfernen">${ICON.weg}</button>`;
+      + `<button class="pl-k" data-w="zettel" data-tip="Zettel (n)">${ICON.zettel}</button><button class="pl-k" data-w="weg" data-tip="Entfernen (Entf)">${ICON.weg}</button>`;
     st.el.querySelector(".pl-box").appendChild(w);
     w.addEventListener("pointerdown", e => e.preventDefault());   // Auswahl nicht verlieren
     w.addEventListener("click", e => {
@@ -407,10 +461,13 @@
     const proSeite = new Map();
     for (const q of r.getClientRects()) {
       if (q.width < 1.5 || q.height < 2) continue;
-      const s = st.seitenEl.find(x => { const b = x.getBoundingClientRect(); return q.top + q.height / 2 >= b.top && q.top + q.height / 2 <= b.bottom; }); if (!s) continue;
+      const cx = q.left + q.width / 2, cy = q.top + q.height / 2;
+      const s = [...st.sicht].map(k => st.seitenEl[k - 1]).find(x => { const b = x.getBoundingClientRect(); return cx >= b.left && cx <= b.right && cy >= b.top && cy <= b.bottom; }); if (!s) continue;
       const b = s.getBoundingClientRect(), l = proSeite.get(s) || []; proSeite.set(s, l);
       l.push([(q.left - b.left) / b.width, (q.top - b.top) / b.height, q.width / b.width, q.height / b.height]);
     }
+    if (!proSeite.size) return;
+    merken(st);
     const alle = marken(st.sch), text = r.toString().replace(/\s+/g, " ").trim().slice(0, 300);
     for (const [s, rs] of proSeite) {
       // Teilstücke derselben Zeile zusammenfassen
@@ -418,18 +475,28 @@
       const z = [];
       for (const q of rs) { const p = z[z.length - 1]; if (p && Math.abs(p[1] - q[1]) < q[3] * 0.5 && q[0] <= p[0] + p[2] + 0.02) { const re = Math.max(p[0] + p[2], q[0] + q[2]); p[3] = Math.max(p[1] + p[3], q[1] + q[3]) - Math.min(p[1], q[1]); p[1] = Math.min(p[1], q[1]); p[2] = re - p[0]; } else z.push([...q]); }
       alle.push({ id: uid(), s: +s.dataset.n, c, r: z.map(q => q.map(v => +v.toFixed(5))), t: text, at: Date.now() });
-      eigeneZeichnenNach(st, alle, +s.dataset.n);
+      eigeneZeichnenNach(st, alle, +s.dataset.n, true);
     }
     window.getSelection()?.removeAllRanges();
   }
-  function eigeneZeichnenNach(st, alle, n) { markenSetzen(st.sch, alle); eigeneZeichnen(st, n); }
+  /* Strg+Z / Strg+Y: Markierungen dieser PDF */
+  const kopie = l => JSON.parse(JSON.stringify(l));
+  function merken(st) { (st.zurueck ||= []).push(kopie(marken(st.sch))); if (st.zurueck.length > 50) st.zurueck.shift(); st.vor = []; }
+  function zurueckSetzen(st, von, nach) {
+    const l = st[von]?.pop(); if (!l) return;
+    (st[nach] ||= []).push(kopie(marken(st.sch)));
+    markenSetzen(st.sch, l); wahlZu(st);
+    st.seitenEl.forEach(x => x.classList.contains("da") && eigeneZeichnen(st, +x.dataset.n));
+  }
+  function eigeneZeichnenNach(st, alle, n, ohneMerken) { if (!ohneMerken) merken(st); markenSetzen(st.sch, alle); eigeneZeichnen(st, n); }
   function umfaerben(st, id, c) { const alle = marken(st.sch), m = alle.find(x => x.id === id); if (!m) return; m.c = c; eigeneZeichnenNach(st, alle, m.s); }
   function entfernen(st, id) { const alle = marken(st.sch), m = alle.find(x => x.id === id); if (!m) return; eigeneZeichnenNach(st, alle.filter(x => x !== m), m.s); }
 
   function aktuelleSeite(st) {
     if (!st.seitenEl.length) return 1;
     const mitte = st.fl.getBoundingClientRect().top + st.fl.clientHeight * 0.35;
-    let best = 1, top = -Infinity; for (const s of st.seitenEl) { const t = s.getBoundingClientRect().top; if (t <= mitte) { if (t > top + 1) { best = +s.dataset.n; top = t; } } else break; }
+    const kand = st.sicht?.size ? [...st.sicht].sort((a, b) => a - b).map(n => st.seitenEl[n - 1]) : st.seitenEl;
+    let best = kand[0] ? +kand[0].dataset.n : 1, top = -Infinity; for (const s of kand) { const t = s.getBoundingClientRect().top; if (t <= mitte) { if (t > top + 1) { best = +s.dataset.n; top = t; } } else break; }
     return best;
   }
   function nrZeigen(st) { const n = aktuelleSeite(st); if (n === st.letzteNr) return; st.letzteNr = n; const r = st.doppel && n > 1 && n < st.doc.numPages ? `${n}–${n + 1}` : n; st.el.querySelector(".pl-nr").textContent = `${r} / ${st.doc.numPages}`; }
@@ -490,7 +557,7 @@
   function schliessen() {
     const st = offen; if (!st) return; offen = null;
     window.removeEventListener("keydown", st.taste, true); st.aufraeumen?.();
-    st.beobachter?.disconnect(); st.ro?.disconnect();
+    st.beobachter?.forEach(b => b.disconnect()); st.ro?.disconnect(); clearTimeout(st.planT);
     if (st.blob) { st.doc?.destroy?.(); setTimeout(() => URL.revokeObjectURL(st.url), 60000); }
     st.el.classList.add("zu"); document.documentElement.classList.remove("pl-auf");
     setTimeout(() => st.el.remove(), 160);
