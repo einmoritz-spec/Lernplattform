@@ -289,14 +289,29 @@
     ] }] });
     herunterladen(await D.Packer.toBlob(doc), `Verlaufsplan ${dateiname(p.titel || t?.titel || "Stunde")}.docx`);
   }
-  /* Druckhilfe: hoch = A4 hoch (Übersichten, Beobachtungsbogen), sonst A4 quer */
-  function druckeHtml(html, hoch) {
-    const d = document.createElement("div"); d.className = "pl-druck" + (hoch ? " hoch" : ""); d.innerHTML = html;
+  /* Druckhilfe: hoch = A4 hoch (Übersichten, Beobachtungsbogen), sonst A4 quer.
+     Gedruckt wird aus einem eigenen, unsichtbaren Rahmen – nur mit dem Druckinhalt und den Planungs-Stilen –,
+     damit nichts von der Seite dahinter (Scrollstand, Zettel, Ebenen, Zoom) den Druck leer machen kann. */
+  function druckeHtml(html, hoch, titel) {
+    const d = document.createElement("div"); d.innerHTML = html;
     $$(".seite-link, .quelle, button", d).forEach(x => x.remove());
-    const st = document.createElement("style"); st.textContent = hoch ? "@page{size:A4 portrait;margin:16mm 17mm 15mm}" : "@page{size:A4 landscape;margin:12mm}";
-    document.head.append(st); document.body.append(d); document.body.classList.add("pl-drucken");
-    const weg = () => { d.remove(); st.remove(); document.body.classList.remove("pl-drucken"); removeEventListener("afterprint", weg); };
-    addEventListener("afterprint", weg); setTimeout(() => print(), 60);
+    $$("#plDruckRahmen").forEach(x => x.remove());
+    const f = document.createElement("iframe"); f.id = "plDruckRahmen"; f.setAttribute("aria-hidden", "true");
+    f.style.cssText = "position:fixed;width:0;height:0;border:0;right:0;bottom:0;visibility:hidden";
+    const basis = new URL(".", location.href).href;
+    const name = titel || (d.querySelector("h1")?.textContent || "Planung").trim();
+    f.srcdoc = `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><base href="${esc(basis)}"><title>${esc(name)}</title>
+      <link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/planung.css"><link rel="stylesheet" href="css/planung-gus.css">
+      <style>${hoch ? "@page{size:A4 portrait;margin:16mm 17mm 15mm}" : "@page{size:A4 landscape;margin:12mm}"}html,body{background:#fff!important;margin:0}</style>
+      </head><body class="pl-drucken"><div class="pl-druck${hoch ? " hoch" : ""}">${d.innerHTML}</div></body></html>`;
+    f.onload = async () => {
+      const w = f.contentWindow, doc = f.contentDocument;
+      try { await doc.fonts.ready; } catch { }
+      await new Promise(ok => setTimeout(ok, 50));
+      w.addEventListener("afterprint", () => setTimeout(() => f.remove(), 500));
+      w.focus(); w.print();
+    };
+    document.body.append(f);
   }
   const verlaufTabelle = p => { let z = 0; return `<table class="pl-d-verlauf"><thead><tr><th>Zeit</th><th>Phase</th><th>Lehrkraft</th><th>Kinder</th><th>Sozialform</th><th>Medien / Material</th></tr></thead><tbody>
       ${p.phasen.map(x => { const von = z; z += +x.min || 0; return `<tr><td>${uhr(p.beginn, von)}<br><small>${x.min} Min.</small></td><td><b>${esc(x.phase)}</b></td><td>${esc(x.lehrer).replace(/\n/g, "<br>")}</td><td>${esc(x.kinder).replace(/\n/g, "<br>")}</td><td>${esc(x.sozial)}</td><td>${x.medien.map(m => esc(m.name)).join("<br>")}</td></tr>`; }).join("")}</tbody></table>`; };
