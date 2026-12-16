@@ -801,12 +801,13 @@ function db() {
 async function pdfSpeichern(land, fach, datei) { const d = await db(); return new Promise(ok => { const tx = d.transaction("pdf", "readwrite"); tx.objectStore("pdf").put(datei, land + "-" + fach); tx.oncomplete = ok; }); }
 async function pdfHole(land, fach) { try { const d = await db(); return await new Promise(ok => { const r = d.transaction("pdf").objectStore("pdf").get(land + "-" + fach); r.onsuccess = () => ok(r.result); r.onerror = () => ok(null); }); } catch { return null; } }
 async function pdfHat(land, fach) { return !!(await pdfHole(land, fach)); }
-async function oeffneSeite(land, fach, seite) {
-  const n = parseInt(seite, 10) || 1;
+async function oeffneSeite(land, fach, seite, el) {
+  const n = parseInt(seite, 10) || 1, seiten = seitenBereich(seite);
+  const lp = Z.lp[land]?.[fach], titel = lp?.titel || lp?.name || "Lehrplan", sch = "lp:" + land + "|" + fach, angabe = (el?.textContent || "").match(/S\.\s*[\d–-]+/)?.[0] || "S. " + seite;
   const datei = await pdfHole(land, fach);
-  if (datei) { window.open(URL.createObjectURL(datei) + "#page=" + n, "_blank"); return; }
-  const mit = Z.lp[land]?.[fach]?.pdf;   // mitgelieferte Lesefassung, Seiten wie im Druck
-  if (mit) { window.open(mit + "#page=" + n, "_blank"); return; }
+  if (datei) { pdfZeigen({ datei, seiten, titel, angabe, schluessel: sch, el }); return; }
+  const mit = lp?.pdf;   // mitgelieferte Lesefassung, Seiten wie im Druck
+  if (mit) { pdfZeigen({ url: mit, seiten, titel, angabe, schluessel: sch, el }); return; }
   const url = Z.lp[land]?.[fach]?.url;
   if (url) { window.open(url + (url.endsWith(".pdf") || url.includes(".pdf?") ? "#page=" + n : ""), "_blank"); return; }
   // nicht mitgeliefert (z. B. Perspektivrahmen, Weitergabe nicht erlaubt): eigenes PDF wählen, bleibt nur in diesem Browser
@@ -814,23 +815,60 @@ async function oeffneSeite(land, fach, seite) {
   f.onchange = async () => {
     const d = f.files[0]; f.value = ""; if (!d) return;
     await pdfSpeichern(land, fach, d);
-    window.open(URL.createObjectURL(d) + "#page=" + n, "_blank");
+    pdfZeigen({ datei: d, seiten, titel, angabe, schluessel: sch, el });
     if (location.hash.startsWith("#/lehrplan")) zeigeLehrplan(...location.hash.split("/").slice(2, 5));
   };
   f.click();
 }
 
+/* zu welchem Absatz/Listenpunkt eine Seitenangabe gehört (Hover-Markierung und PDF-Leser) */
+function belegZiele(q) {
+  let ziele = [];
+  if (!q) return ziele;
+  if (q.dataset.ziele) {
+    const box = q.closest(".karte, section, .abschnitt, main") || document;
+    ziele = q.dataset.ziele.split(" ").map(id => box.querySelector(`[data-b="${id}"]`) || document.querySelector(`[data-b="${id}"]`)).filter(Boolean);
+  } else {
+    const h = q.closest("h4");
+    if (h) for (let n = h.nextElementSibling; n && !/^H[1-4]$/.test(n.tagName); n = n.nextElementSibling) ziele.push(n);
+  }
+  return ziele;
+}
+window.belegZiele = belegZiele;
+/* „S. 32–34“ → alle Seitenzahlen des Bereichs */
+const seitenBereich = ref => { const m = String(ref).match(/(\d+)\s*[–-]\s*(\d+)/); if (!m) return [parseInt(ref, 10) || 1]; const a = +m[1], b = Math.min(+m[2], a + 8); const l = []; for (let i = a; i <= b; i++) l.push(i); return l; };
+/* PDF im eingebauten Leser öffnen (fällt sonst auf den Browser zurück) */
+function pdfZeigen({ datei, url, seiten, titel, angabe, schluessel, el }) {
+  if (window.PdfLeser) { PdfLeser.oeffne({ datei, url, seite: seiten[0], seiten, titel, angabe, schluessel, kontext: el ? PdfLeser.kontextVon(el) : "" }); return; }
+  window.open((datei ? URL.createObjectURL(datei) : url) + "#page=" + seiten[0], "_blank");
+}
+/* Zettel-Sammlung: PDF über seinen Schlüssel wieder öffnen */
+window.pdfNachSchluessel = (sch, seite) => {
+  const [art, rest] = [sch.split(":")[0], sch.slice(sch.indexOf(":") + 1)];
+  if (art === "buch") { const b = buchFinde(rest); if (!b) return false; buchOeffne(rest, null, null, seite); return true; }
+  if (art === "lp") { const [l, f] = rest.split("|"); oeffneSeite(l, f, String(seite)); return true; }
+  if (art === "heft") { zsOeffne(rest, null, null, seite); return true; }
+  return false;
+};
+
 /* Fachliteratur: Bücher lokal hinterlegen, S.-Links öffnen die Stelle */
 const buchFinde = id => (Z.lit || []).find(b => b.id === id);
 /* Seitenkarte: Auszüge/Leseproben mit Lücken („S. 235“ → PDF-Seite 92); bei Bereichen zählt die erste Seite */
 function buchSeite(b, ref) { const z = parseInt(ref, 10) || 1; const n = b.material?.[ref] ?? b.seitenkarte?.[ref] ?? b.seitenkarte?.[z] ?? (z + (b.versatz || 0)); return Math.max(1, n); }
-async function buchOeffne(id, ref) {
+async function buchOeffne(id, ref, el, pdfSeite) {
   const b = buchFinde(id); if (!b) return;
-  if ((id === "lkbm" || ref.includes(":")) && Z.mat?.[ref]) { matBlatt(ref); return; }
+  ref = ref || "";
+  if (!pdfSeite && (id === "lkbm" || ref.includes(":")) && Z.mat?.[ref]) { matBlatt(ref); return; }
+  // Seiten des Bereichs („S. 32–34“) in PDF-Seiten umrechnen; Material-Nummern bleiben einzeln
+  // der Link trägt nur die erste Seite, der Bereich steht im Linktext („S. 32–33“)
+  const imText = el && /(\d+)\s*[–-]\s*(\d+)/.exec(el.textContent || ""), bereich = imText && imText[1] === String(parseInt(ref, 10)) ? imText[0] : ref;
+  const seiten = pdfSeite ? [pdfSeite] : (b.material?.[ref] != null ? [buchSeite(b, ref)] : [...new Set(seitenBereich(bereich).map(z => buchSeite(b, String(z))))]);
+  const o = { seiten, titel: b.titel, angabe: ref ? (b.material?.[ref] != null ? ref : "S. " + bereich) : "", schluessel: "buch:" + id, el };
   const datei = await pdfHole("buch", id);
-  if (datei) { window.open(URL.createObjectURL(datei) + "#page=" + buchSeite(b, ref), "_blank"); return; }
+  if (datei) { pdfZeigen({ ...o, datei }); return; }
   if (b.web) { window.open(b.pdf, "_blank", "noopener"); return; }
-  if (b.pdf) { window.open(b.pdf + "#page=" + buchSeite(b, ref), "_blank"); return; }
+  if (b.pdf && !/^https?:/.test(b.pdf)) { pdfZeigen({ ...o, url: b.pdf }); return; }
+  if (b.pdf) { window.open(b.pdf + "#page=" + seiten[0], "_blank"); return; }
   if (b.drive) { window.open(`https://drive.google.com/file/d/${b.drive}/view`, "_blank", "noopener"); return; }
   infoAuf(); $("#infoInhalt").querySelector("#literatur")?.scrollIntoView();
 }
@@ -1362,10 +1400,10 @@ function zsThemenChips(a, ohne) {
     return `<a class="zs-chip" href="#/thema/${th.fach}/${th.id}" style="--akzent:var(--${th.fach})">${esc(th.titel)}</a>`;
   }).join("");
 }
-async function zsOeffne(heftId, seite) {
+async function zsOeffne(heftId, seite, el, pdfSeite) {
   const h = Z.hefte.find(x => x.id === heftId); if (!h) return;
   const datei = await pdfHole("heft", h.id);
-  if (datei) { window.open(URL.createObjectURL(datei) + "#page=" + ((+seite || 1) + h.versatz), "_blank"); return; }
+  if (datei) { pdfZeigen({ datei, seiten: [pdfSeite || ((+seite || 1) + h.versatz)], titel: h.titel || h.name || "Heft", angabe: seite ? "S. " + seite : "", schluessel: "heft:" + h.id, el }); return; }
   if (h.drive) window.open(`https://drive.google.com/file/d/${h.drive}/view`, "_blank", "noopener");
 }
 async function zsZeige(heftId, seite) {
@@ -1642,6 +1680,8 @@ async function routeZeigen(p) {
 function binden() {
   window.addEventListener("hashchange", route);
   /* Tafel: beim Zeigen auf den Knopf schon laden – beim Klick ist sie dann meist sofort da */
+  /* PDF-Leser: beim Zeigen auf eine Seitenangabe schon laden */
+  document.addEventListener("pointerover", e => { if (e.target.closest?.("[data-buch], [data-pdf], [data-zsheft]")) window.PdfLeser?.vorladen(); }, { passive: true });
   document.addEventListener("pointerover", e => { if (!window.KL && e.target.closest?.('#kKlasse, a[href^="#/klasse"], #tafelKnopf, [data-tafel]')) klasseVorbereiten().catch(() => { }); }, { passive: true });
   window.addEventListener("scroll", () => {
     document.body.classList.toggle("gescrollt", scrollY > 360);
@@ -1654,17 +1694,7 @@ function binden() {
     Z.land = b.dataset.land; ls.set("land", Z.land); $("#landMenue").hidden = true; route();
   };
   // Seitenangaben: beim Überfahren markieren, zu welchem Absatz/Listenpunkt sie gehören
-  const belegHl = (q, an) => {
-    let ziele = [];
-    if (q.dataset.ziele) {
-      const box = q.closest(".karte, section, .abschnitt, main") || document;
-      ziele = q.dataset.ziele.split(" ").map(id => box.querySelector(`[data-b="${id}"]`) || document.querySelector(`[data-b="${id}"]`)).filter(Boolean);
-    } else {
-      const h = q.closest("h4");
-      if (h) for (let n = h.nextElementSibling; n && !/^H[1-4]$/.test(n.tagName); n = n.nextElementSibling) ziele.push(n);
-    }
-    ziele.forEach(z => z.classList.toggle("beleg-hl", an));
-  };
+  const belegHl = (q, an) => belegZiele(q).forEach(z => z.classList.toggle("beleg-hl", an));
   document.addEventListener("mouseover", e => { const q = e.target.closest(".quelle"); if (q && !q.contains(e.relatedTarget)) belegHl(q, true); });
   document.addEventListener("mouseout", e => { const q = e.target.closest(".quelle"); if (q && !q.contains(e.relatedTarget)) belegHl(q, false); });
   document.addEventListener("click", e => {
@@ -1672,7 +1702,7 @@ function binden() {
     const kl = e.target.closest("[data-klasse]");
     if (kl) { const k = +kl.dataset.klasse; Z.klassen.has(k) ? Z.klassen.delete(k) : Z.klassen.add(k); ls.set("klassen", [...Z.klassen]); route(); }
     const zh = e.target.closest("[data-zsheft]");
-    if (zh) { e.preventDefault(); e.stopPropagation(); const [hid, sei] = zh.dataset.zsheft.split("|"); zsOeffne(hid, sei); return; }
+    if (zh) { e.preventDefault(); e.stopPropagation(); const [hid, sei] = zh.dataset.zsheft.split("|"); zsOeffne(hid, sei, zh); return; }
     const zs = e.target.closest("[data-zs]");
     if (zs && (!e.target.closest("a") || e.target.closest("a").dataset.zs)) { $("#suche").hidden = true; e.preventDefault(); const [hid, sei] = zs.dataset.zs.split("|"); zsZeige(hid, sei); return; }
     const mb = e.target.closest("[data-matblatt]");
@@ -1681,9 +1711,9 @@ function binden() {
     if (cg) { e.preventDefault(); e.stopPropagation(); cg.parentElement.classList.toggle("offen"); return; }
     if (!e.target.closest(".chip-gruppe")) $$(".chip-gruppe.offen").forEach(x => x.classList.remove("offen"));
     const bu = e.target.closest("[data-buch]");
-    if (bu) { e.preventDefault(); e.stopPropagation(); const [bid, ref] = bu.dataset.buch.split("|"); buchOeffne(bid, ref); return; }
+    if (bu) { e.preventDefault(); e.stopPropagation(); const [bid, ref] = bu.dataset.buch.split("|"); buchOeffne(bid, ref, bu); return; }
     const pdf = e.target.closest("[data-pdf]");
-    if (pdf) { e.preventDefault(); const [l, f, s] = pdf.dataset.pdf.split("|"); oeffneSeite(l, f, s); }
+    if (pdf) { e.preventDefault(); const [l, f, s] = pdf.dataset.pdf.split("|"); oeffneSeite(l, f, s, pdf); }
   });
   $("#kLehrplan").onclick = () => { const f = document.body.dataset.fach || "mathe"; location.hash = `#/lehrplan/${f}`; };
   $("#kMerk").onclick = () => location.hash = "#/merkliste";
