@@ -7,8 +7,9 @@
   const FARBEN = { blau: ["Blau", "#3d7be0"], rot: ["Rot", "#e2574a"], gruen: ["Grün", "#2f9e66"], lila: ["Lila", "#8a5fd6"], orange: ["Orange", "#e98a1f"] };
   let el, hoerer, taste, ziehSkala = 0, ziehAbbruch = null;
   const E = () => { const e = einst("timer", { ton: true, dauer: 5, farbe: "blau", anzeige: "uhr", warnen: true, form: "rund", rand: false, perlen: true, richtung: "hoch" }); delete e.waehrend; delete e.danach; delete e.ziffern; return e; }; // Bilder werden nicht gespeichert
-  /* Anzeige: nur die Uhr (Standard), Uhr und Ziffern, nur die Ziffern. Die Stoppuhr zeigt ihre Ziffern immer. */
-  const ANZEIGEN = [["uhr", "Uhr", '<circle cx="12" cy="12" r="8.5"/><path d="M12 12V6.5"/>'], ["beides", "Uhr + Zeit", '<circle cx="7.5" cy="12" r="5"/><path d="M15 9.5h6M15 14.5h4"/>'], ["zeit", "Zeit", '<text x="12" y="15.6" text-anchor="middle" font-size="10.5" font-weight="800" font-family="Nunito,sans-serif" fill="currentColor" stroke="none">0:00</text>']];
+  /* Anzeige: nur die Uhr (Standard), Uhr und Ziffern, nur die Ziffern, nur am Rand der Tafel (die Mitte bleibt frei, solange die Zeit läuft).
+     Die Stoppuhr zeigt ihre Ziffern immer. */
+  const ANZEIGEN = [["uhr", "Uhr", '<circle cx="12" cy="12" r="8.5"/><path d="M12 12V6.5"/>'], ["beides", "Uhr + Zeit", '<circle cx="7.5" cy="12" r="5"/><path d="M15 9.5h6M15 14.5h4"/>'], ["zeit", "Zeit", '<text x="12" y="15.6" text-anchor="middle" font-size="10.5" font-weight="800" font-family="Nunito,sans-serif" fill="currentColor" stroke="none">0:00</text>'], ["rand", "Rand", '<rect x="3.5" y="5.5" width="17" height="13" rx="3" opacity=".35"/><path d="M12 5.5h5.5a3 3 0 0 1 3 3V13"/>']];
   /* Richtung: „hoch“ (Standard) – die Fläche füllt sich, die Ziffern zählen hoch; „ab“ – die Restzeit wird weniger (wie ein Time Timer) */
   const hoch = () => E().richtung !== "ab";
   KL.timerHoch = hoch;
@@ -224,7 +225,7 @@
     perlen();
     /* Zeit um und ein Danach-Bild gewählt: groß als Karte, daneben 0:00 und „Die Zeit ist um!“.
        Nur Ziffern: das Währenddessen-Bild (sonst in der Mitte der Uhr) steht als Karte neben der Zeit. */
-    const ab = T.modus === "ab", wk = T.fertig ? "danach" : anzeige() === "zeit" ? "waehrend" : "";
+    const ab = T.modus === "ab", wk = T.fertig ? "danach" : ["zeit", "rand"].includes(anzeige()) ? "waehrend" : "";
     const jetzt = ab && wk ? bildVon(wk) : null, jk = $(".kw-t-jetzt", el), schl = wk + ":" + T.bilder[wk];
     el.querySelector(".kw-timer").classList.toggle("danach-gross", !!jetzt);
     if (jetzt && jk.dataset.k !== schl) { jk.dataset.k = schl; jk.innerHTML = `<div class="kw-t-jetzt-bild">${jetzt[2]}</div><b>${jetzt[0]}</b>`; }
@@ -352,10 +353,10 @@
     const e = E(), eigen = !FARBEN[e.farbe] && /^#/.test(e.farbe);
     return `<div class="kw-pop-zeile"><span>Anzeige</span><div class="kw-seg kw-tm-form kw-tm-anz">${ANZEIGEN.map(([k, n, i]) => `<button data-anz="${k}" class="${anzeige() === k ? "an" : ""}">${ic(i)}${n}</button>`).join("")}</div></div>
       <div class="kw-pop-zeile"><span>Zeit</span><div class="kw-seg kw-tm-form kw-tm-richtung">${RICHTUNGEN.map(([k, n, i]) => `<button data-ri="${k}" class="${(hoch() ? "hoch" : "ab") === k ? "an" : ""}">${ic(i)}${n}</button>`).join("")}</div></div>
-      <div class="kw-pop-zeile kw-tm-formzeile ${anzeige() === "zeit" ? "aus" : ""}"><span>Form</span><div class="kw-seg kw-tm-form">${FORMEN.map(([k, n, i]) => `<button data-form="${k}" class="${form() === k ? "an" : ""}">${ic(i)}${n}</button>`).join("")}</div></div>
+      <div class="kw-pop-zeile kw-tm-formzeile ${["zeit", "rand"].includes(anzeige()) ? "aus" : ""}"><span>Form</span><div class="kw-seg kw-tm-form">${FORMEN.map(([k, n, i]) => `<button data-form="${k}" class="${form() === k ? "an" : ""}">${ic(i)}${n}</button>`).join("")}</div></div>
       <div class="kw-pop-zeile"><span>Farbe</span><div class="kw-farbwahl">${Object.entries(FARBEN).map(([k, [n, f]]) => `<button data-f="${k}" class="${e.farbe === k ? "an" : ""}" style="--f:${f}" aria-label="${n}" data-tip="${n}"></button>`).join("")}<label class="kw-tm-eigen ${eigen ? "an" : ""}" style="${eigen ? `--f:${e.farbe}` : ""}" data-tip="Eigene Farbe"><input type="color" value="${eigen ? e.farbe : farbeHex()}" aria-label="Eigene Farbe"></label></div></div>
       <div class="kw-pop-zeile"><span>Bilder</span><div class="kw-seg kw-tm-slot">${slotKnopf("waehrend", "Währenddessen")}${slotKnopf("danach", "Danach")}</div><div class="kw-tm-danach">${bildwahlHtml()}</div></div>
-      <label class="kw-pop-schalter"><input type="checkbox" data-k="rand" ${e.rand ? "checked" : ""}><span></span>Zeit auch am Rand der Tafel zeigen</label>
+      <label class="kw-pop-schalter kw-tm-randzeile ${anzeige() === "rand" ? "aus" : ""}"><input type="checkbox" data-k="rand" ${e.rand ? "checked" : ""}><span></span>Zeit auch am Rand der Tafel zeigen</label>
       <label class="kw-pop-schalter"><input type="checkbox" data-k="perlen" ${e.perlen !== false ? "checked" : ""}><span></span>Stoppuhr: volle Minuten als Perlen sammeln</label>`;
   }
   function aussehenBinden(p) {
@@ -373,7 +374,7 @@
       const fo = ev.target.closest("[data-form]"), fa = ev.target.closest("[data-f]"), d = ev.target.closest("[data-d]"), an = ev.target.closest("[data-anz]");
       const ri = ev.target.closest("[data-ri]");
       if (ri) { E().richtung = ri.dataset.ri; $$("[data-ri]", p).forEach(x => x.classList.toggle("an", x === ri)); }
-      else if (an) { E().anzeige = an.dataset.anz; $$("[data-anz]", p).forEach(x => x.classList.toggle("an", x === an)); $(".kw-tm-formzeile", p)?.classList.toggle("aus", an.dataset.anz === "zeit"); }
+      else if (an) { E().anzeige = an.dataset.anz; $$("[data-anz]", p).forEach(x => x.classList.toggle("an", x === an)); $(".kw-tm-formzeile", p)?.classList.toggle("aus", ["zeit", "rand"].includes(an.dataset.anz)); $(".kw-tm-randzeile", p)?.classList.toggle("aus", an.dataset.anz === "rand"); }
       else if (fo) { E().form = fo.dataset.form; $$("[data-form]", p).forEach(x => x.classList.toggle("an", x === fo)); }
       else if (fa) { E().farbe = fa.dataset.f; $$("[data-f]", p).forEach(x => x.classList.toggle("an", x === fa)); $(".kw-tm-eigen", p)?.classList.remove("an"); }
       else if (d) { T.bilder[slot] = d.dataset.d; $$("[data-d]", p).forEach(x => x.classList.toggle("an", x === d)); $(".kw-tm-slot", p).innerHTML = slotKnopf("waehrend", "Währenddessen") + slotKnopf("danach", "Danach"); }
@@ -431,7 +432,7 @@
     if (m) { m.dataset.form = form(); m.style.setProperty("--tf", farbeHex()); }
     let r = $("#kwRand");
     const angefangen = T.laeuft || T.fertig || T.rest < T.dauer;
-    const zeigen = KL.aktiv && E().rand && T.modus === "ab" && angefangen;
+    const zeigen = KL.aktiv && T.modus === "ab" && (anzeige() === "rand" || (E().rand && angefangen));
     if (!zeigen) { if (r) r.hidden = true; cancelAnimationFrame(randRaf); randRaf = 0; return; }
     if (!r) {
       r = document.createElementNS("http://www.w3.org/2000/svg", "svg"); r.id = "kwRand"; r.setAttribute("class", "kw-rand"); r.setAttribute("aria-hidden", "true");
