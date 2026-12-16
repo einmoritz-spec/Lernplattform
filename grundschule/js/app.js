@@ -382,6 +382,8 @@ async function zeigeThema(fach, id) {
     b.innerHTML = ICON.blatt + "Original öffnen"; b.dataset.tip = "Originalseite als Pop-up, PDF speichern";
     k.appendChild(b);
   });
+  ideenKacheln();
+
   $$(".bilder figure").forEach(f => {
     f.onclick = () => lupe(f.querySelector("img").dataset.gross || f.querySelector("img").src, f.querySelector("figcaption")?.firstChild?.textContent || f.querySelector("figcaption")?.textContent);
     const img = f.querySelector("img");
@@ -1769,6 +1771,56 @@ window.Portal = { blattKern, zaehler, lupe,
 /* Steckbrief-Raster: feste Platzierung in Lesereihenfolge (kein „dense“, nichts springt).
    Zugeklappte Karten gehen in die kürzeste Spalte; ein offener Steckbrief belegt zwei Spalten
    ab der Stelle, an der er stand, die folgenden Karten laufen daneben weiter. */
+/* Unterrichtsideen/Versuche: lange Ideenlisten („Titel: Text“) werden zu einzelnen Kacheln,
+   alle Karten und Kacheln liegen als lückenloses Mauerwerk (Reihenfolge zeilenweise) */
+function ideenKacheln(root = document) {
+  root.querySelectorAll('.abschnitt[data-key="ideen"] .versuch-karten, .abschnitt[data-key="versuche"] .versuch-karten').forEach(box => {
+    const istListe = k => {
+      const ul = k.querySelectorAll(":scope > ul, :scope > ol");
+      if (ul.length !== 1) return false;
+      const li = [...ul[0].children];
+      return li.length >= 5 && li.filter(l => l.firstElementChild?.tagName === "STRONG" && (l.firstChild === l.firstElementChild || !l.firstChild.textContent.trim())).length >= li.length * .8;
+    };
+    const karten = [...box.children];
+    const neu = document.createElement("div"); neu.className = "ideen-bloecke";
+    let mauer = null;
+    karten.forEach(k => {
+      if (!k.classList.contains("versuch") || !istListe(k)) {
+        if (!mauer) { mauer = document.createElement("div"); mauer.className = "versuch-karten ideen-mauer"; neu.appendChild(mauer); }
+        mauer.appendChild(k); return;
+      }
+      mauer = null;
+      const g = document.createElement("div"); g.className = "ideen-gruppe";
+      const kacheln = document.createElement("div"); kacheln.className = "ideen-mauer kacheln";
+      [...k.childNodes].forEach(n => {
+        if (n.nodeName === "UL" || n.nodeName === "OL") {
+          [...n.children].forEach(li => {
+            const d = document.createElement("div"); d.className = "idee";
+            if (li.dataset.b) d.dataset.b = li.dataset.b;
+            const t = li.firstElementChild, b = document.createElement("b"); b.className = "idee-t";
+            b.innerHTML = t.innerHTML.replace(/\s*:\s*$/, ""); t.remove();
+            if (li.firstChild?.nodeType === 3) li.firstChild.textContent = li.firstChild.textContent.replace(/^\s*:?\s*/, "");
+            d.append(b, ...li.childNodes); kacheln.appendChild(d);
+          });
+          g.appendChild(kacheln);
+        } else g.appendChild(n);
+      });
+      neu.appendChild(g);
+    });
+    box.replaceWith(neu);
+  });
+  root.querySelectorAll(".ideen-mauer").forEach(mauerAn);
+}
+function mauerAn(el) {
+  const setzen = () => {
+    const gap = parseFloat(getComputedStyle(el).columnGap) || 12;
+    [...el.children].forEach(c => { c.style.gridRowEnd = "span " + Math.ceil((c.getBoundingClientRect().height + gap) / 2); });
+  };
+  let w = 0;
+  new ResizeObserver(() => { if (el.clientWidth !== w) { w = el.clientWidth; setzen(); } }).observe(el);
+  el.querySelectorAll("img").forEach(i => i.complete || i.addEventListener("load", setzen, { once: true }));
+  setzen(); document.fonts?.ready.then(setzen);
+}
 function steckRaster(root = document) {
   for (const r of root.querySelectorAll(".steck-raster")) {
     const n = getComputedStyle(r).gridTemplateColumns.split(" ").length, h = Array(n).fill(0), loecher = [];
