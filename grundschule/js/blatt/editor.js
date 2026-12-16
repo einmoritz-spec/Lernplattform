@@ -1414,6 +1414,7 @@ const UNTER = {
   ],
   material: [
     ["Lernen planen", ["wochenplan", "laufzettel", "stationskarte"]],
+    ["Klassenleben", ["klspiel"]],
   ],
 };
 /* Bereiche zusammenlegen (Fach → neuer Bereich ← alte Bereiche) und darin Gruppen mit kleinen Zwischentiteln.
