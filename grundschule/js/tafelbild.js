@@ -1,4 +1,4 @@
-/* „An die Tafel“ für jedes Bild der App: Beim Überfahren eines Bildes erscheint oben rechts ein kleiner Tafel-Knopf
+/* „An die Tafel“ für die Bilder im Abschnitt „Bilder“ unten in jedem Thema (.bilder): Beim Überfahren eines Bildes erscheint oben rechts ein kleiner Tafel-Knopf
    (Handy/Tablet: Bild lange drücken). Ein Tipp legt das Bild in die Tafelkarte „Bild“ (js/klasse/bild.js) und öffnet das Tafeltool;
    Esc führt zurück. Alle so gezeigten Bilder sammeln sich in „Zuletzt an der Tafel“ (je Gerät, gsp.tafel.bilder).
    Eigene Bilder (hochgeladen) liegen in IndexedDB und werden als „idb:<id>“ verwiesen – so bleibt der localStorage klein. */
@@ -71,7 +71,8 @@ window.TafelBild = (() => {
   const erlaubt = img => {
     if (!(img instanceof HTMLImageElement) || !img.isConnected) return false;
     if (document.body.classList.contains("kw-modus") || document.body.classList.contains("nur-tafel")) return false;
-    if (img.closest(".ab-rahmen, header, .kopf, #kopf, .logo, button:not(.bb-kachel), .tb-knopf, [data-keine-tafel]")) return false;
+    if (!img.closest(".bilder")) return false; /* nur die Bilder im Themenbereich „Bilder“, nicht überall in der App */
+    if (img.closest(".ab-rahmen, header, .kopf, #kopf, .logo, button, .tb-knopf, [data-keine-tafel]")) return false;
     const r = img.getBoundingClientRect(); if (r.width < MIN || r.height < MIN * .6) return false;
     const s = img.currentSrc || img.src; return !!s && !/\.ico$|icon/i.test(s);
   };
