@@ -128,7 +128,7 @@ function init(el) {
     function zeichneRaster() {
       liste = sichtbar();
       $(".arb-zahl").textContent = liste.length === 1 ? "1 Art" : liste.length + " Arten";
-      raster.innerHTML = liste.length ? liste.map(a => `<div class="arb-k ${Zs.akt === a ? "akt" : ""} ${Zs.wahl.has(a.id) ? "gew" : ""}" data-id="${esc(a.id)}" role="button" tabindex="0">
+      raster.innerHTML = liste.length ? liste.map(a => `<div class="arb-k ${Zs.akt === a ? "akt" : ""} ${Zs.wahl.has(a.id) ? "gew" : ""}" data-id="${esc(a.id)}" data-zk="art:${esc(a.id)}" data-zk-name="${esc(a.name)}" role="button" tabindex="0">
           ${bildHtml(a)}<button class="arb-haken" data-tip="Auswählen" aria-label="Auswählen">${IC.haken}</button>
           <span class="arb-lr">${a.lr.map(x => `<i class="lr-${x}" data-tip="${LR[x][0]}">${IC[LR[x][1]]}</i>`).join("")}</span>
           <b>${esc(a.name)}</b></div>`).join("") : `<div class="arb-nix">Keine Art gefunden.</div>`;
@@ -146,6 +146,7 @@ function init(el) {
       const a = Zs.akt;
       detail.hidden = !a; el.querySelector(".arb-rahmen").classList.toggle("mit-detail", !!a);
       if (!a) return;
+      detail.dataset.zk = "artd:" + a.id; detail.dataset.zkName = "Steckbrief " + a.name;   // Zettel hängen an dieser Art (gemeinsam/zettel.js)
       const bl = a.bilder, paar = bl.length >= 2 && bl.every(b => b.b / b.h < 1.25);
       const b = bl[Math.min(Zs.bild, bl.length - 1)];
       const unter = x => [x.titel, x.foto && "Foto: " + x.foto].filter(Boolean).join(" · ");

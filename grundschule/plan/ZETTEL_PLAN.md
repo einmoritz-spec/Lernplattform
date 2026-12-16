@@ -94,3 +94,11 @@ Klick springt zur Stelle (öffnet nötigenfalls Menü, Kategorie oder ein Blatt 
 - Speicher: localStorage `gsp.zettel`; Sichern/Laden als Datei in der Sammlung.
 - Druck, PDF, Word: Zettel liegen in einer eigenen Ebene außerhalb des Blattes und sind im Druck ausgeblendet.
 - Offen: Etappe 4 (Feinschliff Handy/Tablet, dunkler Modus prüfen), Umbenennen von Themen-IDs mitziehen.
+
+## Feste Anker (`data-zk`, Dez. 2026)
+Zettel an Inhalten, deren Platz wechselt, kleben am Inhalt selbst statt an der Stelle:
+- Inhalte tragen `data-zk="schlüssel"` (+ `data-zk-name` für die Sammlung). Verschachtelte Schlüssel ergeben den vollen Anker, z. B. `sb:tpw-gelbe-teichrose/wusst`.
+- Arbeitsblatt-Steckbriefe (Karten und Fibel-Stil): `sb:<art>` je Steckbrief, darin `kopf`, `foto`, `wusst`, `feld:<Feld>`. Ein Zettel am „Wusstest du?“-Kasten der Teichrose hängt dort in jedem Blatt, bei jeder Größe (1/2/4 pro Seite) und Reihenfolge; fehlt die Art, ist er unsichtbar; fehlt nur der Kasten, hängt er an der Karte.
+- Arten-Browser: Karten `art:<id>`, Detailansicht `artd:<id>` – Zettel bleiben bei Filtern, Suche und Blättern an der Art.
+- Sichtbarkeit: entscheidend ist die Stelle am Kasten, an der der Zettel klebt (nicht der Zettel selbst). In scrollenden Bereichen und unter Kopfzeile/Themenkopf gleitet der Zettel mit dem Inhalt unter den Rand (clip-path).
+- Neue Bausteine/Ansichten mit wechselnden Inhalten: `data-zk` an die Einträge setzen, dann funktioniert das automatisch.
