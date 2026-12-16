@@ -179,7 +179,7 @@ body.kw-oben .kw-x{opacity:1;transform:none;pointer-events:auto}
 .kw-timer .kw-buehne{gap:clamp(20px,3.5cqw,80px)}
 .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 78px),50cqw);aspect-ratio:1;flex:none;touch-action:none;cursor:grab;user-select:none}
 body.kw-voll .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 104px),54cqw)}
-.laeuft .kw-t-uhr,.stoppuhr .kw-t-uhr{cursor:move}
+.laeuft .kw-t-uhr,.stoppuhr .kw-t-uhr{cursor:default}
 .kw-t-uhr svg{width:100%;height:100%;display:block;overflow:visible;stroke:none}
 .kw-t-rand{fill:url(#kwTRand);filter:drop-shadow(0 14px 30px rgba(30,38,51,.13)) drop-shadow(0 2px 4px rgba(30,38,51,.06))}
 .kw-t-r1{stop-color:#ffffff}.kw-t-r2{stop-color:#e9e6df}
@@ -1136,3 +1136,5 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 body.kw-stift-an .kw-t-rahmen{display:none}
 .kw-t-rahmen.greif-unten .kw-t-greif{top:auto;bottom:0;margin:0 0 calc(-12px / var(--ls)) calc(-22px / var(--ls))}
 .kw-timer.greifbar .kw-t-rahmen>*{pointer-events:auto}
+.kw-timer.greifbar .kw-t-uhr{cursor:move}
+.kw-tm-lage{align-self:flex-start}
