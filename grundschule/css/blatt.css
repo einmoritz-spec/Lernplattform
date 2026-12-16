@@ -2206,3 +2206,33 @@ body.ab-dunkel .pv-vor,body.ab-dunkel .pv-haupt.karten{background:#1d1f22}
 .ab-bib-liste .umbenennt,.ab-bib .umbenennt{visibility:hidden}
 .ab-bib .ab-fach>.ab-kat-kopf>.ab-fach-name{display:inline}
 .ab-bib .ab-fach>.ab-kat-kopf>span.ab-fach-name{display:inline!important;font:inherit!important;color:inherit!important;margin:0!important;letter-spacing:inherit;text-transform:inherit;opacity:1;background:none;padding:0}
+.ab-zl-vor.verlauf button{flex-direction:column;align-items:flex-start;gap:2px;white-space:normal}
+.ab-zl-vor.verlauf button span{font:600 13.5px/1.3 Nunito}
+.ab-zl-vor.verlauf button small{font:600 11.5px Nunito;color:var(--hell)}
+.ab-zl-vor-titel{font:800 10.5px Nunito;letter-spacing:.05em;text-transform:uppercase;color:var(--hell);padding:6px 10px 3px}
+/* Planer: Spalten im Tabellenkopf, Blatt-Einstellungen unter der Vorschau */
+.pv-links{padding-top:14px}
+.pv-tab{position:relative}
+.pv-kz{display:inline-flex;align-items:center;gap:3px;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit}
+.pv-kz-x{width:18px;height:18px;border:0;border-radius:5px;background:none;color:var(--hell);display:grid;place-items:center;opacity:0;transition:opacity .12s}
+.pv-kopfz .pv-c:hover .pv-kz-x{opacity:1}
+.pv-kz-x:hover{background:var(--flaeche);color:#c0392b}
+button.pv-kz.eigen{border:0;background:none;padding:2px 5px;margin-left:-5px;border-radius:6px;cursor:pointer;color:var(--grau)}
+button.pv-kz.eigen:hover{background:var(--flaeche);color:var(--akzent)}
+.pv-kz-plus{width:28px;height:26px;border:1.5px dashed var(--linie);border-radius:8px;background:none;color:var(--grau);display:grid;place-items:center}
+.pv-kz-plus:hover{color:var(--akzent);border-color:color-mix(in srgb,var(--akzent) 45%,var(--linie))}
+.pv-c .pv-box{flex:none;width:18px;height:18px;border:1.6px solid color-mix(in srgb,var(--hell) 70%,transparent);border-radius:4px;display:block}
+.pv-blattopt{display:flex;flex-wrap:wrap;gap:5px;margin-top:-2px}
+.pv-blattopt .pv-chip{background:var(--karte);font-size:12px;padding:5px 10px 5px 8px}
+.pv-blattopt .pv-chip.an{background:color-mix(in srgb,var(--akzent) 12%,var(--karte))}
+.pv-wpop .pv-pw-chk{justify-content:flex-start;gap:9px}
+.pv-wpop .pv-pw-chk i{width:14px;height:14px;border-radius:4px;border:1.6px solid var(--hell);display:grid;place-items:center;flex:none}
+.pv-wpop .pv-pw-chk.an i{background:var(--akzent);border-color:var(--akzent)}
+.pv-wpop .pv-pw-chk.an i::after{content:"";width:6px;height:3.5px;border:solid #fff;border-width:0 0 1.6px 1.6px;transform:rotate(-45deg) translate(1px,-1px)}
+.pv-wpop button b{display:flex;align-items:center;gap:7px}
+.pv-wpop button{flex-direction:row}
+.pv-geist{position:fixed;left:0;top:0;z-index:130;width:260px;pointer-events:none;box-shadow:0 10px 26px rgba(0,0,0,.16);opacity:.95}
+.pv-drop{position:absolute;left:8px;right:8px;height:3px;border-radius:2px;background:var(--akzent);z-index:3;pointer-events:none}
+.pv-sp-it{cursor:grab}
+.pv-nur-schmal{display:none!important}
+.pv.schmal .pv-nur-schmal{display:inline-flex!important}

@@ -3782,6 +3782,7 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
       ${tr || zone != null ? `<button data-km="ganz">${IC.kategorie}<span>Ganzen Baustein markieren</span></button>` : ""}<button data-km="alles">${IC.alle}<span>Alles markieren</span><kbd>Strg+A</kbd></button>
       ${itemZiel ? `<button data-km="item" class="gefahr">${IC.muell}<span>Dieses Element entfernen</span></button><hr>` : ""}
       ${b?.tx && Object.values(b.tx).some(v => v.t != null) ? `<button data-km="texte">${IC.rueck}<span>Geänderte Texte zurücksetzen</span></button>` : ""}
+      ${planerZiel(b)?.[0] ? `<hr><button data-km="planer">${IC.kategorie}<span>Im Planer bearbeiten</span><kbd>Doppelklick</kbd></button>` : ""}
       <hr><button data-km="merken">${IC.sichern}<span>Als eigenen Baustein speichern</span></button><button data-km="kopie">${IC.kopie}<span>Duplizieren</span><kbd>Strg+D</kbd></button><button data-km="hoch">${IC.hoch}<span>Nach oben</span><kbd>Alt+↑</kbd></button><button data-km="runter">${IC.runter}<span>Nach unten</span><kbd>Alt+↓</kbd></button><button data-km="loeschen" class="gefahr">${IC.muell}<span>Löschen</span><kbd>Entf</kbd></button></div>`}`;
   document.body.appendChild(pop);
   pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, x)) + "px";
@@ -3806,6 +3807,7 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
     else if (km === "ganz") { textZiel = null; mehr = { bs: new Set([id]), tx: new Map() }; mehrMarken(); fmtZustand(); }
     else if (km === "alles") allesMarkieren();
     else if (km === "merken") bausteinMerken(id);
+    else if (km === "planer") planerFuer(doc.bs.find(x => x.id === id));
     else if (km === "mloeschen") entferneMehr();
     else if (km === "mwuerfel") alleWuerfeln(new Set(mehr?.bs || []), new Map(mehrTeile()));
     else if (km === "item" && itemZiel) {
@@ -3970,10 +3972,12 @@ function rasterFeld(d, f) {
 }
 
 /* Vollbild-Planer für Wochenplan und Laufzettel (js/blatt/plan-vollbild.js, plan/WOCHENPLAN_VOLLBILD_PLAN.md) */
+const planerZiel = b => !b ? null : b.typ === "wochenplan" || b.typ === "laufzettel" ? [b.id] : b.typ === "stationskarte" && b.quelle === "laufzettel" ? [(doc.bs.find(x => x.typ === "laufzettel" && x.id === b.lz) || doc.bs.find(x => x.typ === "laufzettel"))?.id, "karten"] : null;
+function planerFuer(b) { const z = planerZiel(b); if (z?.[0]) planerOeffnen(z[0], z[1]); }
 function planerOeffnen(id, ansicht) {
   if (!AB.planVollbild) return;
   AB.planVollbild(id, {
-    doc: () => doc, merken, geaendert, rueck, vor, meldung,
+    doc: () => doc, merken, geaendert, rueck, vor, meldung, drucken, exportieren,
     stationenDazu(lzId) { const sk = { id: uid(), typ: "stationskarte", br: "1", ...B.stationskarte.neu(), quelle: "laufzettel", lz: lzId }; einfuegen(sk, idx(lzId) + 1); return sk; },
     zu() { zeichne(); zeigeEig(); },
   }, ansicht);
@@ -4472,7 +4476,9 @@ function binden() {
   });
   seiten.addEventListener("dblclick", e => {
     const ecke = e.target.closest(".ab-ecke");
-    if (ecke) { const b = doc.bs.find(x => x.id === ecke.closest(".ab-bs").dataset.id); if (b && (b.sk || bruch(b) < .999)) { merken(); delete b.sk; delete b.bf; delete b.pos; b.br = "1"; geaendert(true); } return; } const bs = e.target.closest(".ab-bs"); if (!bs) return; const f = $("#abEig .ab-ce, #abEig textarea, #abEig input[type=text]"); f?.focus(); if (f?.select) f.select(); else if (f) { const r = document.createRange(); r.selectNodeContents(f); getSelection().removeAllRanges(); getSelection().addRange(r); } });
+    if (ecke) { const b = doc.bs.find(x => x.id === ecke.closest(".ab-bs").dataset.id); if (b && (b.sk || bruch(b) < .999)) { merken(); delete b.sk; delete b.bf; delete b.pos; b.br = "1"; geaendert(true); } return; } const bs = e.target.closest(".ab-bs"); if (!bs) return;
+    { const bb = doc.bs.find(x => x.id === bs.dataset.id); if (planerZiel(bb)?.[0] && !e.target.closest(".ab-zone.text, .ab-inline")) { planerFuer(bb); return; } }   // Doppelklick auf Wochenplan/Laufzettel/Stationskarten: Planer
+    const f = $("#abEig .ab-ce, #abEig textarea, #abEig input[type=text]"); f?.focus(); if (f?.select) f.select(); else if (f) { const r = document.createRange(); r.selectNodeContents(f); getSelection().removeAllRanges(); getSelection().addRange(r); } });
   // auch neben den Seiten (graue Fläche) lässt sich ein Auswahlrechteck aufziehen
   $("#abMitte").addEventListener("pointerdown", e => { if (e.target.id === "abMitte") rahmenZiehen(e, () => { mehrAus(); if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }); });
   if (!tastenAn) { document.addEventListener("keydown", tasten, true); window.addEventListener("resize", groesse); tastenAn = true; }

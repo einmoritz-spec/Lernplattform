@@ -187,7 +187,18 @@ AB.planWoche = {
   /* frühere/spätere Wochen dieses Plans (ohne die gezeigte) */
   liste: d => Object.entries(d.plaene || {}).sort((a, b) => b[0].localeCompare(a[0])).map(([k, p]) => ({ k, text: wocheAb(ausIso(k)), n: zeilenVon(p.zeilen, 6).length, p })),
   uebernehmen(d, k) { const p = d.plaene?.[k]; if (p) d.zeilen = p.zeilen; },
+  /* gibt es für die Woche in n Wochen schon eine Liste? */
+  hat(d, n) { const z = plus(montagVon(d), 7 * n); return !!d.plaene?.[isoVon(z)]; },
+  zielText(d, n) { return wocheAb(plus(montagVon(d), 7 * n)); },
 };
+/* zuletzt bearbeiteter Wochenplan aus allen gespeicherten Blättern (Vorlage für einen neuen Plan) */
+function letzterPlan() {
+  try {
+    const docs = [...(window.ABSpeicher?.liste?.() || [])].sort((a, b) => (b.geaendert || 0) - (a.geaendert || 0));
+    for (const d of docs) { const w = (d.bs || []).filter(x => x.typ === "wochenplan" && String(x.zeilen || "").trim()); if (w.length) return w[w.length - 1]; }
+  } catch {}
+  return null;
+}
 /* auf dem Kinderblatt keine KW, nur die Daten */
 const wocheDruck = s => String(s || "").replace(/^\s*KW\s*\d+\s*[·•,:–-]?\s*/i, "").trim();
 
@@ -208,12 +219,19 @@ const wpNeueZeile = (b, zi) => {
 baustein("wochenplan", {
   name: "Wochenplan", kat: "material", ic: "M4 4h16v16H4zM4 9h16M9 9v11M13 13h4M13 16.5h3",
   such: "wochenplan arbeitsplan pflicht wahl freiarbeit lernplan abhaken",
-  neu: () => ({ anw: "Bearbeite die Aufgaben. Hake ab, was du geschafft hast.", kopf: true, woche: "",
-    zeilen: "Mathematik | Buch S. 34, Nr. 1–3 | Buch | P\nDeutsch | Lies den Text „Der Igel“. | Arbeitsblatt | P\nSachunterricht | Steckbrief zum Igel | Sachbuch | W",
-    material: true, kontrolle: true, gefuehl: false, legende: true, eltern: false, leer: 2, fachFarbe: true, abhaken: "erledigt" }),
+  neu: () => {
+    const heute = new Date(), mo = montag(heute.getDay() === 6 || heute.getDay() === 0 ? plus(heute, 2) : heute);
+    const grund = { anw: "Bearbeite die Aufgaben. Hake ab, was du geschafft hast.", kopf: true, mo: isoVon(mo), woche: wocheAb(mo), zeilen: "",
+      material: true, kontrolle: true, gefuehl: false, legende: true, eltern: false, leer: 5, fachFarbe: true, abhaken: "erledigt" };
+    // kein Beispiel zum Löschen: der zuletzt bearbeitete Plan ist die Vorlage (Spalten, Einstellungen, Aufgaben), sonst ein leerer Plan
+    const letzt = letzterPlan(); if (!letzt) return grund;
+    const v = JSON.parse(JSON.stringify(letzt));
+    ["id", "plaene", "mo", "woche", "fest", "ref", "iv", "tx", "bf", "br", "pos", "sk", "typ"].forEach(k => delete v[k]);
+    return { ...grund, ...v, mo: grund.mo, woche: grund.woche, leer: v.leer ?? 2 };
+  },
   f: [{ t: "zeilen", k: "zeilen", l: "Aufgaben", n: WP, neu: "Aufgabe", leerZeile: wpLeer(), vollbild: true, sp: [
       { i: 0, art: "vor", l: "Fach", vor: "fach", w: 108, ton: true },
-      { i: 1, art: "text", l: "Aufgabe", haupt: true },
+      { i: 1, art: "text", l: "Aufgabe", haupt: true, vor: "aufgabe" },
       { i: 3, art: "pw" },
       { i: 2, art: "vor", l: "Material", vor: "material", mehr: true, spalte: "material" },
       { i: 4, art: "soz", l: "Sozialform", mehr: true, spalte: "sozial" },
@@ -261,7 +279,7 @@ baustein("wochenplan", {
     y += tab.h + 2.5;
     if (d.legende !== false) { const l = legende(c, y); svg += l.svg; y += l.h + 1; }
     if (d.eltern) { const u = unterschrift(c, y); svg += u.svg; y += u.h; }
-    return { h: y, svg, br, zonen, platzEng: eng };
+    return { h: y, svg, br, zonen, platzEng: eng, zieh: { name: "Leere Zeilen", min: 0, max: 20, schritt: 9, wert: b => +b.leer || 0, setze: (b, n) => { b.leer = n; } } };
   },
 });
 
@@ -277,7 +295,7 @@ baustein("laufzettel", {
     zeilen: "Messen mit dem Lineal | P | Miss die Länge von fünf Gegenständen auf deinem Tisch.\\nSchreibe die Ergebnisse in dein Heft. | Lineal, Heft | allein | 10\nLängen schätzen | P | Schätze zuerst, dann miss nach. | Maßband | partner | 15\nMaßband-Rallye | W | Findet etwas, das genau 1 m lang ist. | Maßband | gruppe | 15",
     kontrolle: true, gefuehl: true, legende: true }),
   f: [{ t: "zeilen", k: "zeilen", l: "Stationen", n: LZ, neu: "Station", leerZeile: lzLeer(), nr: true, vollbild: true, sp: [
-      { i: 0, art: "text", l: "Station", haupt: true },
+      { i: 0, art: "text", l: "Station", haupt: true, vor: "station" },
       { i: 1, art: "pw" },
       { i: 2, art: "lang", l: "Auftrag (für die Stationskarte)", mehr: true },
       { i: 3, art: "vor", l: "Material", vor: "material", mehr: true },

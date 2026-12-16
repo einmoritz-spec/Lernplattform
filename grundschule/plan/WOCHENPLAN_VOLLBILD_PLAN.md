@@ -42,3 +42,14 @@ Wochenpläne und Stationen bequem mit viel Platz bauen: alle Spalten nebeneinand
 2. Vollbild-Planer Liste (plan-vollbild.js, CSS, Einstieg aus der Seitenleiste).
 3. Stationen-Ansicht.
 4. Prüfen (Screenshots Desktop/Handy/dunkel, Übersetzung), Push.
+
+## Verbesserungen (16. Dez. 2026, von Moritz alle gewünscht)
+1. Frühere Aufgaben beim Tippen vorschlagen (Wochenplan: gleiches Fach; Laufzettel: Stationen) – übernimmt auch Material, Sozialform, Zeit, Pflicht/Wahl, wenn leer.
+2. Spalten im Tabellenkopf (× blendet aus, + fügt hinzu, eigene Spalten per Klick bearbeiten); Einstellungen nur fürs Blatt unter der Vorschau („Auf dem Blatt“); am Handy Knopf „Spalten“.
+3. Wechsel in eine leere Woche fragt: Aufgaben übernehmen, nur die Fächer oder leer beginnen.
+4. Neuer Wochenplan ohne Beispielzeilen: übernimmt Spalten, Einstellungen und Aufgaben des zuletzt bearbeiteten Plans, sonst leer; Woche = aktuelle Woche.
+5. Doppelklick auf Wochenplan/Laufzettel/Stationskarten öffnet den Planer; Rechtsklick → „Im Planer bearbeiten“.
+6. Eigene Spalten „Ankreuzen“ erscheinen auch in der Liste.
+7. Leere Zeilen auf dem Blatt am unteren Rand ziehen.
+8. Drucken, PDF und Word direkt im Planer (auch Strg+P).
+9. Aufgaben aus dem Aufgabenspeicher an eine Stelle der Liste ziehen.

@@ -15,6 +15,8 @@ const P = {
   sortieren: "M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4", plus: "M12 5v14M5 12h14", suche: "M17 11a6 6 0 1 1-12 0 6 6 0 0 1 12 0zM16 16l4.5 4.5",
   blatt: "M6 3h9l4 4v14H6zM14 3v5h5", pfeil: "M6 9l6 6 6-6", x: "M6 6l12 12M18 6L6 18",
   wplan: "M4 4h16v16H4zM4 9h16M9 9v11M13 13h4M13 16.5h3",
+  drucker: "M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v7H7z",
+  pdf: "M6 3h9l4 4v14H6zM14 3v5h5M9 13h6M9 17h4", word: "M6 3h9l4 4v14H6zM14 3v5h5M8.5 12l1.5 6 2-4.5 2 4.5 1.5-6",
 };
 const ic = (n, s = 18) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${P[n]}"/></svg>`;
 const IC = () => AB.zeilenIC || {};
@@ -37,19 +39,19 @@ function spalten(b) {
   const out = [];
   if (wp(b)) {
     out.push({ i: 0, art: "vor", l: "Fach", vor: "fach", ton: true, w: "132px" });
-    out.push({ i: 1, art: "text", l: "Aufgabe", haupt: true, w: "minmax(180px,1fr)" });
-    if (b.material !== false) out.push({ i: 2, art: "vor", l: "Material", vor: "material", w: "minmax(100px,.45fr)" });
-    if (b.sozial) out.push({ i: 4, art: "soz", l: "Sozialform", w: "96px" });
-    if (b.zeit) out.push({ i: 5, art: "zahl", l: "Min.", w: "56px" });
-    if (b.tag) out.push({ i: 6, art: "wahl", l: "Tag", o: "Mo, Di, Mi, Do, Fr", w: "70px" });
+    out.push({ i: 1, art: "text", l: "Aufgabe", haupt: true, vor: "aufgabe", w: "minmax(180px,1fr)" });
+    if (b.material !== false) out.push({ i: 2, art: "vor", l: "Material", vor: "material", w: "minmax(100px,.45fr)", aus: "material" });
+    if (b.sozial) out.push({ i: 4, art: "soz", l: "Sozialform", w: "96px", aus: "sozial" });
+    if (b.zeit) out.push({ i: 5, art: "zahl", l: "Min.", w: "56px", aus: "zeit" });
+    if (b.tag) out.push({ i: 6, art: "wahl", l: "Tag", o: "Mo, Di, Mi, Do, Fr", w: "70px", aus: "tag" });
   } else {
-    out.push({ i: 0, art: "text", l: "Station", haupt: true, w: "minmax(170px,.9fr)" });
+    out.push({ i: 0, art: "text", l: "Station", haupt: true, vor: "station", w: "minmax(170px,.9fr)" });
     out.push({ i: 2, art: "lang", l: "Auftrag", w: "minmax(220px,1.4fr)" });
     out.push({ i: 3, art: "vor", l: "Material", vor: "material", w: "150px" });
     out.push({ i: 4, art: "soz", l: "Sozialform", w: "104px" });
     out.push({ i: 5, art: "zahl", l: "Min.", w: "62px" });
   }
-  for (const s of b.spalten || []) if (s.art !== "box") out.push({ i: +s.i, art: s.art === "wahl" ? "wahl" : "eigen", l: s.name || "Neue Spalte", o: s.o, w: s.art === "wahl" ? "84px" : "minmax(90px,.4fr)", eigen: s.id });
+  for (const s of b.spalten || []) out.push({ i: +s.i, art: s.art === "wahl" ? "wahl" : s.art === "box" ? "box" : "eigen", l: s.name || "Neue Spalte", o: s.o, w: s.art === "wahl" ? "84px" : s.art === "box" ? "minmax(64px,auto)" : "minmax(90px,.4fr)", eigen: s.id });
   out.unshift({ i: pwI(b), art: "pw", l: "", w: "30px" });   // Pflicht/Wahl vorne – wie ein Aufzählungszeichen, nie abgeschnitten
   return out;
 }
@@ -58,9 +60,10 @@ const feld = (b, sp) => ({ k: "zeilen", n: nVon(b), sp, leerZeile: leerZeile(b) 
 function zelle(s, t, r) {
   const v = t[s.i] ?? "", ph = esc(s.l), I = IC(), id = r == null ? "" : ` id="pvc-${r}-${s.i}"`;
   if (s.art === "pw") { const w = istWahl(v); return `<div class="pv-c mitte"${id}><button tabindex="-1" class="ab-zl-pw${w ? " w" : ""}" data-pw="${s.i}" data-tip="${w ? "Wahlaufgabe" : "Pflichtaufgabe"}">${w ? I.wahl : I.pflicht}</button></div>`; }
+  if (s.art === "box") return `<div class="pv-c mitte"${id}><span class="pv-box" data-tip="Kästchen zum Ankreuzen"></span></div>`;
   if (s.art === "soz") return `<div class="pv-c"${id}><div class="ab-zl-soz" data-soz="${s.i}">${SOZ.map(([k, n]) => `<button tabindex="-1" data-v="${(v || "") === k ? "" : k}" class="${(v || "") === k ? "an" : ""}" data-tip="${n}">${AB.zeilenSym(k)}</button>`).join("")}</div></div>`;
   if (s.art === "wahl") { const o = ["", ...String(s.o || "").split(",").map(x => x.trim()).filter(Boolean)]; if (v && !o.includes(v)) o.push(v); return `<div class="pv-c"${id}><select class="ab-zl-in pv-wahl" data-sp="${s.i}">${o.map(x => `<option value="${esc(x)}"${x === v ? " selected" : ""}>${x ? esc(x) : "–"}</option>`).join("")}</select></div>`; }
-  if (s.haupt || s.art === "lang") return `<div class="pv-c"${id}><textarea class="ab-zl-in${s.haupt ? " haupt" : ""}" rows="1" data-sp="${s.i}" placeholder="${ph}" spellcheck="true">${esc(v)}</textarea></div>`;
+  if (s.haupt || s.art === "lang") return `<div class="pv-c"${id}><textarea class="ab-zl-in${s.haupt ? " haupt" : ""}" rows="1" data-sp="${s.i}"${s.vor ? ` data-vor="${s.vor}"` : ""} placeholder="${ph}" spellcheck="true">${esc(v)}</textarea></div>`;
   if (s.art === "vor") {
     const ton = s.ton ? AB.fachTon?.(v) : null, inp = `<input type="text" class="ab-zl-in" data-sp="${s.i}" data-vor="${s.vor}" placeholder="${ph}" value="${esc(v)}" autocomplete="off" spellcheck="false">`;
     return `<div class="pv-c"${id}>${s.ton ? `<span class="ab-zl-fach${ton ? " ton" : ""}" style="${ton ? `--ton:${ton}` : ""}">${inp}</span>` : inp}</div>`;
@@ -83,13 +86,15 @@ function kopfHtml(b) {
     <div class="pv-sp"></div>${wp(b) ? wocheHtml(b) : ""}<div class="pv-sp"></div>
     ${wp(b) ? "" : `<div class="pv-seg" data-pv-ansicht><button data-v="liste" class="${W.ansicht !== "karten" ? "an" : ""}">${ic("liste", 15)}Laufzettel</button><button data-v="karten" class="${W.ansicht === "karten" ? "an" : ""}">${ic("karten", 15)}Karten</button></div>`}
     <button class="pv-vtog" data-pv="vorschau" data-tip="Vorschau">${ic("blatt")}</button>
-    <span class="pv-ikn"><button data-pv="undo" data-tip="Rückgängig (Strg+Z)">${ic("undo")}</button><button data-pv="redo" data-tip="Wiederholen (Strg+Y)">${ic("redo")}</button></span>
+    <span class="pv-ikn"><button data-pv="drucken" data-tip="Drucken oder speichern">${ic("drucker")}</button><button data-pv="undo" data-tip="Rückgängig (Strg+Z)">${ic("undo")}</button><button data-pv="redo" data-tip="Wiederholen (Strg+Y)">${ic("redo")}</button></span>
     <button class="pv-fertig" data-pv="zu">Fertig</button></div>`;
 }
+/* Spalten der Liste (an/aus im Tabellenkopf) und Einstellungen nur fürs Blatt (unter der Vorschau) */
+const SPALTEN_AN = { wochenplan: [["material", "Material", b => b.material !== false], ["sozial", "Sozialform"], ["zeit", "Zeit (Minuten)"], ["tag", "Tag (Mo–Fr)"]], laufzettel: [] };
 const CHIPS = {
-  wochenplan: [["material", "Material", b => b.material !== false], ["sozial", "Sozialform"], ["zeit", "Zeit"], ["tag", "Tag"], ["abhaken", "Abhaken Mo–Fr", b => b.abhaken === "tage"],
-    ["kontrolle", "geprüft", b => b.kontrolle !== false], ["gefuehl", "Smileys"], ["fachFarbe", "Fächer farbig"], ["legende", "Legende", b => b.legende !== false], ["eltern", "Unterschrift Eltern"]],
-  laufzettel: [["sozial", "Sozialform"], ["kontrolle", "geprüft", b => b.kontrolle !== false], ["gefuehl", "Smileys", b => b.gefuehl !== false], ["legende", "Legende", b => b.legende !== false], ["kopf", "Name", b => b.kopf !== false]],
+  wochenplan: [["kopf", "Name und Woche", b => b.kopf !== false], ["abhaken", "Abhaken Mo–Fr", b => b.abhaken === "tage"], ["kontrolle", "geprüft", b => b.kontrolle !== false], ["gefuehl", "Smileys"],
+    ["fachFarbe", "Fächer farbig"], ["legende", "Legende", b => b.legende !== false], ["eltern", "Unterschrift Eltern"]],
+  laufzettel: [["kopf", "Name", b => b.kopf !== false], ["sozial", "Spalte Sozialform"], ["kontrolle", "geprüft", b => b.kontrolle !== false], ["gefuehl", "Smileys", b => b.gefuehl !== false], ["legende", "Legende", b => b.legende !== false]],
 };
 const chipAn = (b, c) => c[2] ? c[2](b) : !!b[c[0]];
 function chipSetze(b, c) {
@@ -98,17 +103,12 @@ function chipSetze(b, c) {
   else b[c[0]] = an;
 }
 const ART_N = { text: "Text", box: "Ankreuzen", wahl: "Auswahl" };
-function leisteHtml(b) {
-  return `<div class="pv-leiste" id="pvLeiste"><span class="pv-lbl">Spalten</span>
-    ${CHIPS[b.typ].map((c, i) => `<button class="pv-chip${chipAn(b, c) ? " an" : ""}" data-chip="${i}" id="pvchip-${c[0]}"><i></i>${c[1]}</button>`).join("")}
-    ${(b.spalten || []).map(s => `<button class="pv-chip eigen" data-spalte="${s.id}" id="pvsp-${s.id}">${esc(s.name || "Neue Spalte")}<small>${ART_N[s.art] || ""}</small>${ic("pfeil", 13)}</button>`).join("")}
-    <button class="pv-chip neu" data-pv="spalte">${ic("plus", 14)}Eigene Spalte</button>
-    </div>`;
-}
 function listeHtml(b) {
   const sp = spalten(b), R = rows(b), grid = `14px 22px ${sp.map(s => s.w).join(" ")} 58px`;
+  const kopf = s => s.eigen ? `<button class="pv-kz eigen" data-spalte="${s.eigen}" data-tip="Spalte bearbeiten">${esc(s.l)}${ic("pfeil", 12)}</button>`
+    : s.aus ? `<span class="pv-kz">${esc(s.l)}<button class="pv-kz-x" data-spaus="${s.aus}" data-tip="Spalte ausblenden">${ic("x", 12)}</button></span>` : esc(s.l);
   return `<div class="pv-platz" id="pvPlatz" hidden></div><div class="pv-tab" id="pvTab" style="--pv-grid:${grid}">
-    <div class="pv-z pv-kopfz"><span></span><span></span>${sp.map(s => `<div class="pv-c${s.art === "pw" || s.art === "zahl" ? " mitte" : ""}">${esc(s.l)}</div>`).join("")}<span></span></div>
+    <div class="pv-z pv-kopfz"><span></span><span></span>${sp.map(s => `<div class="pv-c${s.art === "pw" || s.art === "zahl" || s.art === "box" ? " mitte" : ""}">${kopf(s)}</div>`).join("")}<div class="pv-c mitte"><button class="pv-kz-plus" data-pv="spaltenPop" data-tip="Spalte hinzufügen">${ic("plus", 15)}</button></div></div>
     <div class="ab-zl pv-zl" data-zeilen="zeilen"><div class="ab-zl-liste">${R.map((t, r) => zeileHtml(sp, t, r)).join("")}</div>
       <button class="ab-zl-neu pv-neu" data-neu>${ic("plus", 15)}${wp(b) ? "Aufgabe" : "Station"}</button></div></div>`;
 }
@@ -118,10 +118,12 @@ function summe(b) {
 }
 function fussHtml(b) {
   return `<div class="pv-fuss" id="pvFuss">${wp(b) ? `<button class="pv-knopf" data-pv="wochen">${ic("verlauf", 16)}Aus anderer Woche übernehmen</button>` : ""}
-    <button class="pv-knopf${W.speicher ? " an" : ""}" data-pv="speicher">${ic("speicher", 16)}Aufgabenspeicher</button>${wp(b) ? `<button class="pv-knopf" data-pv="sortFach">${ic("sortieren", 16)}Nach Fach sortieren</button>` : ""}<div class="pv-sp"></div><span class="pv-summe">${summe(b)}</span></div>`;
+    <button class="pv-knopf pv-nur-schmal" data-pv="spaltenPop">${ic("plus", 16)}Spalten</button><button class="pv-knopf${W.speicher ? " an" : ""}" data-pv="speicher">${ic("speicher", 16)}Aufgabenspeicher</button>${wp(b) ? `<button class="pv-knopf" data-pv="sortFach">${ic("sortieren", 16)}Nach Fach sortieren</button>` : ""}<div class="pv-sp"></div><span class="pv-summe">${summe(b)}</span></div>`;
 }
 function vorschauHtml(b) {
-  return `<aside class="pv-vor" id="pvVor"><div class="pv-vkopf"><span class="pv-lbl">Vorschau</span><div class="pv-sp"></div>${wp(b) ? `<span class="pv-hell">Leere Zeilen</span><span class="pv-stepper"><button data-pv="leer-">−</button><b>${+b.leer || 0}</b><button data-pv="leer+">+</button></span>` : ""}</div><div class="pv-blatt"></div></aside>`;
+  return `<aside class="pv-vor" id="pvVor"><div class="pv-vkopf"><span class="pv-lbl">Auf dem Blatt</span><div class="pv-sp"></div>${wp(b) ? `<span class="pv-hell">Leere Zeilen</span><span class="pv-stepper"><button data-pv="leer-">−</button><b>${+b.leer || 0}</b><button data-pv="leer+">+</button></span>` : ""}</div>
+    <div class="pv-blattopt" id="pvBlattopt">${CHIPS[b.typ].map((c, i) => `<button class="pv-chip${chipAn(b, c) ? " an" : ""}" data-chip="${i}" id="pvchip-${c[0]}"><i></i>${c[1]}</button>`).join("")}</div>
+    <div class="pv-blatt"></div></aside>`;
 }
 
 /* ---------- Aufgabenspeicher: Aufgaben aus allen gespeicherten Blättern (auch frühere Wochen), häufige zuerst ---------- */
@@ -153,7 +155,7 @@ function speicherHtml(b) {
 const stationskarten = b => doc().bs.filter(x => x.typ === "stationskarte" && x.quelle === "laufzettel" && (x.lz === b.id || !x.lz));
 function kartenHtml(b) {
   const R = rows(b), a = Math.max(0, Math.min(W.aktiv || 0, R.length - 1)), t = R[a] || leerZeile(b), sk = stationskarten(b)[0], halb = (sk?.hoehe || "halb") !== "ganz";
-  const sp = [{ i: 0, art: "text", l: "Station", haupt: true, w: "1fr" }, { i: 1, art: "pw", l: "", w: "34px" }];
+  const sp = [{ i: 0, art: "text", l: "Station", haupt: true, vor: "station", w: "1fr" }, { i: 1, art: "pw", l: "", w: "34px" }];
   return `<div class="pv-haupt karten" id="pvKarten">
     <aside class="pv-stliste"><span class="pv-lbl">Stationen</span>
       <div class="ab-zl pv-zl" data-zeilen="zeilen"><div class="ab-zl-liste">${R.map((z, r) => `<div class="ab-zl-z pv-st${r === a ? " aktiv" : ""}" data-r="${r}" id="pvst-${r}"><span class="ab-zl-griff">${IC().griff}</span><span class="pv-stnr">${r + 1}</span>${sp.map(s => zelle(s, z)).join("")}</div>`).join("")}</div>
@@ -183,7 +185,7 @@ function bauen() {
   const karten = !wp(b) && W.ansicht === "karten";
   W.wurzel.className = `pv${W.speicher ? " mit-speicher" : ""}${W.vorschauAn ? " vorschau-an" : ""}${karten ? " ist-karten" : ""}${innerWidth < 1000 ? " schmal" : ""}`;
   W.wurzel.innerHTML = kopfHtml(b) + (karten ? kartenHtml(b)
-    : leisteHtml(b) + `<div class="pv-haupt">${W.speicher ? speicherHtml(b) : ""}<div class="pv-links">${listeHtml(b)}${fussHtml(b)}</div>${vorschauHtml(b)}</div>`);
+    : `<div class="pv-haupt">${W.speicher ? speicherHtml(b) : ""}<div class="pv-links">${listeHtml(b)}${fussHtml(b)}</div>${vorschauHtml(b)}</div>`);
   binden(b);
   if (!karten) vorschau();
 }
@@ -241,7 +243,7 @@ function binden(b) {
   const w = W.wurzel;
   // Zeilen (Liste oder Stationsliste): Bedienung aus dem Zeilen-Editor
   $$("[data-zeilen]", w).forEach(el => {
-    const sp = W.ansicht === "karten" && !wp(b) ? [{ i: 0, art: "text", l: "Station", haupt: true }, { i: 1, art: "pw" }] : spalten(b);
+    const sp = W.ansicht === "karten" && !wp(b) ? [{ i: 0, art: "text", l: "Station", haupt: true, vor: "station" }, { i: 1, art: "pw" }] : spalten(b);
     AB.zeilenBinden(el, b, feld(b, sp), { vorher: z => W.ctx.merken(z), nachher: st => geaendert(st) });
   });
   // Stationsliste: Klick oder Fokus wählt die Karte
@@ -265,7 +267,13 @@ function klick(e) {
   if (a === "zu") return zu();
   if (a === "undo") { W.ctx.rueck(); return bauen(); }
   if (a === "redo") { W.ctx.vor(); return bauen(); }
-  if (a === "wl" || a === "wr") { W.ctx.merken(); AB.planWoche.wechsel(b, a === "wl" ? -1 : 1); return geaendert(true); }
+  if (a === "wl" || a === "wr") {
+    const n = a === "wl" ? -1 : 1;
+    if (AB.planWoche.hat(b, n) || !rows(b).length) { W.ctx.merken(); AB.planWoche.wechsel(b, n); return geaendert(true); }
+    return neueWochePop(nah("[data-pv]"), n);   // Woche ist noch leer: übernehmen, nur Fächer oder leer?
+  }
+  if (a === "spaltenPop") return spaltenPop(nah("[data-pv]"));
+  if (a === "drucken") return druckPop(nah("[data-pv]"));
   if (a === "vorschau") { W.vorschauAn = !W.vorschauAn; return bauen(); }
   if (a === "speicher") { W.speicher = !W.speicher; return bauen(); }
   if (a === "leer-" || a === "leer+") { W.ctx.merken(); b.leer = Math.max(0, Math.min(10, (+b.leer || 0) + (a === "leer+" ? 1 : -1))); return geaendert(true); }
@@ -279,13 +287,15 @@ function klick(e) {
   if (a === "kartenDazu") { W.ctx.stationenDazu(b.id); W.ctx.geaendert(true); return bauen(); }
   const chip = nah("[data-chip]"); if (chip) { W.ctx.merken(); chipSetze(b, CHIPS[b.typ][+chip.dataset.chip]); return geaendert(true); }
   const spc = nah("[data-spalte]"); if (spc) return spaltePop(spc.dataset.spalte);
+  const spa = nah("[data-spaus]"); if (spa) { W.ctx.merken(); b[spa.dataset.spaus] = false; return geaendert(true); }
   const ans = nah("[data-pv-ansicht] [data-v]") || nah("[data-pv-ansicht-zu]"); if (ans) { W.ansicht = ans.dataset.v || ans.dataset.pvAnsichtZu; return bauen(); }
   const gr = nah("[data-pv-groesse] [data-v]"); if (gr) { W.ctx.merken(); stationskarten(b).forEach(x => { x.hoehe = gr.dataset.v; }); return geaendert(true); }
   const dm = nah("[data-dm]"); if (dm) return karteWaehlen(+dm.dataset.dm);
   const pl = nah("[data-platz]"); if (pl) { W.ctx.merken(); const d = doc(); if (pl.dataset.platz === "quer") formatSetzen(d, "quer"); else d.s.groesse = +pl.dataset.g; W.ctx.meldung?.(pl.dataset.platz === "quer" ? "Querformat – Strg+Z macht es rückgängig" : `Schrift ${pl.dataset.g} für das ganze Blatt – Strg+Z macht es rückgängig`); return geaendert(true); }
   const ks = nah("[data-ksoz]"); if (ks) { kartenFeld(b, 4, ks.dataset.ksoz, true); return; }
   const fb = nah("[data-fach]"); if (fb) { W.fach = fb.dataset.fach; return bauen(); }
-  const it = nah("[data-sp-it]"); if (it) {
+  const it = nah("[data-sp-it]"); if (it && W.gezogen) { W.gezogen = false; return; }
+  if (it) {
     const e0 = speicherDaten(b)[+it.dataset.spIt]; if (!e0) return;
     W.ctx.merken(); const R = rows(b), z = leerZeile(b); e0.t.forEach((v, i) => { if (i < 6) z[i] = v; }); if (!z[pwI(b)]) z[pwI(b)] = "P"; R.push(z); b.zeilen = AB.pipeText(R);
     geaendert(true); const neu = $(`.ab-zl-z[data-r="${R.length - 1}"]`, W.wurzel); neu?.classList.add("pv-blink"); neu?.scrollIntoView({ block: "nearest" }); return;
@@ -306,10 +316,11 @@ function eingabe(e) {
 }
 
 /* ---------- Eigene Spalte bearbeiten ---------- */
-function spaltePop(id, neu) {
+function spaltePop(id, neu, anker) {
   $(".pv-pop")?.remove();
   const b = B(), s = (b.spalten || []).find(x => x.id === id); if (!s) return;
-  const chip = $(`[data-spalte="${id}"]`, W.wurzel); if (!chip) return;
+  const sichtbar = el => el && el.offsetParent !== null;
+  let chip = $(`[data-spalte="${id}"]`, W.wurzel); if (!sichtbar(chip)) chip = sichtbar(anker) ? anker : $('[data-pv="spaltenPop"].pv-nur-schmal', W.wurzel) || $(".pv-fuss", W.wurzel); if (!chip) return;
   const pop = document.createElement("div"); pop.className = "pv-pop";
   const inhalt = () => `<label class="pv-pf"><span>Überschrift</span><input data-sp-name value="${esc(s.name)}" placeholder="z. B. Partner, Datum, Seite"></label>
     <div class="pv-seg voll" data-sp-art>${Object.entries(ART_N).map(([k, n]) => `<button data-v="${k}" class="${s.art === k ? "an" : ""}">${n}</button>`).join("")}</div>
@@ -317,7 +328,11 @@ function spaltePop(id, neu) {
     ${s.art === "wahl" ? `<label class="pv-pf"><span>Werte</span><input data-sp-o value="${esc(s.o)}" placeholder="z. B. Mo, Di, Mi, Do, Fr"></label>` : ""}
     <button class="pv-weg" data-sp-weg>${IC().muell}Spalte löschen</button>`;
   pop.innerHTML = inhalt(); document.body.appendChild(pop);
-  const lage = () => { const r = chip.isConnected ? chip.getBoundingClientRect() : ($(`[data-spalte="${id}"]`, W.wurzel) || chip).getBoundingClientRect(); pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.left)) + "px"; pop.style.top = r.bottom + 6 + "px"; };
+  const lage = () => {
+    const neuChip = $(`[data-spalte="${id}"]`, W.wurzel), r = (sichtbar(neuChip) ? neuChip : chip.isConnected ? chip : $('[data-pv="spaltenPop"].pv-nur-schmal', W.wurzel) || chip).getBoundingClientRect();
+    pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.left)) + "px";
+    pop.style.top = (r.bottom + 6 + pop.offsetHeight < innerHeight ? r.bottom + 6 : Math.max(8, r.top - pop.offsetHeight - 6)) + "px";
+  };
   lage();
   const nachChip = () => { const c = $(`[data-spalte="${id}"]`, W.wurzel); if (c) c.firstChild.textContent = s.name || "Neue Spalte"; };
   pop.addEventListener("input", e => {
@@ -343,6 +358,77 @@ function spaltePop(id, neu) {
 /* Spaltenköpfe der Liste nach Umbenennen nachziehen, ohne die Liste neu zu bauen */
 function kopfNeu() { const b = B(), k = $(".pv-kopfz", W.wurzel); if (!k) return; const sp = spalten(b); $$(".pv-c", k).forEach((c, i) => { if (sp[i]) c.textContent = sp[i].l; }); }
 
+/* ---------- kleine Auswahl-Pop-ups am Knopf ---------- */
+function auswahlPop(knopf, html, waehle, oben) {
+  $(".pv-pop")?.remove();
+  const pop = document.createElement("div"); pop.className = "pv-pop pv-wpop"; pop.innerHTML = html; document.body.appendChild(pop);
+  const r = knopf.getBoundingClientRect();
+  pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.left + r.width / 2 - pop.offsetWidth / 2)) + "px";
+  const unten = !oben && r.bottom + 6 + pop.offsetHeight < innerHeight - 8;
+  pop.style.top = (unten ? r.bottom + 6 : Math.max(8, r.top - pop.offsetHeight - 6)) + "px";
+  const zuP = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); document.removeEventListener("keydown", taste, true); };
+  const aussen = e => { if (!pop.contains(e.target)) zuP(); };
+  const taste = e => { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); zuP(); } };
+  pop.onclick = e => { const b = e.target.closest("[data-w]"); if (!b) return; zuP(); waehle(b.dataset.w); };
+  setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
+  pop.querySelector("[data-w]")?.focus({ preventScroll: true });
+}
+function neueWochePop(knopf, n) {
+  const b = B();
+  auswahlPop(knopf, `<span class="pv-lbl">${esc(AB.planWoche.zielText(b, n))} ist noch leer</span>
+    <button data-w="alles"><b>Aufgaben übernehmen</b><small>wie diese Woche</small></button>
+    <button data-w="faecher"><b>Nur die Fächer</b><small>Aufgaben neu eintragen</small></button>
+    <button data-w="leer"><b>Leer beginnen</b></button>`, w => {
+    W.ctx.merken(); AB.planWoche.wechsel(b, n);
+    if (w === "faecher") b.zeilen = AB.pipeText(rows(b).map(t => t.map((v, i) => i === 0 ? v : i === pwI(b) ? "P" : "")));
+    if (w === "leer") b.zeilen = "";
+    geaendert(true);
+  });
+}
+function spaltenPop(knopf) {
+  const b = B(), l = SPALTEN_AN[b.typ] || [];
+  auswahlPop(knopf, `<span class="pv-lbl">Spalten</span>${l.map(c => `<button data-w="${c[0]}" class="pv-pw-chk${chipAn(b, c) ? " an" : ""}"><i></i><b>${c[1]}</b></button>`).join("")}
+    ${(b.spalten || []).map(x => `<button data-w="~${x.id}"><b>${esc(x.name || "Neue Spalte")}</b><small>${ART_N[x.art] || ""} ›</small></button>`).join("")}
+    <button data-w="+eigen"><b>${ic("plus", 14)} Eigene Spalte</b><small>Text, Ankreuzen oder Auswahl</small></button>`, w => {
+    if (w[0] === "~") return spaltePop(w.slice(1), false, knopf);
+    if (w === "+eigen") { W.ctx.merken(); const s0 = AB.planNeueSpalte(b, wp(b) ? 7 : 6); b.spalten = [...(b.spalten || []), s0]; geaendert(true); return spaltePop(s0.id, true, knopf); }
+    const c = l.find(x => x[0] === w); if (!c) return; W.ctx.merken(); chipSetze(b, c); geaendert(true);
+  });
+}
+function druckPop(knopf) {
+  auswahlPop(knopf, `<button data-w="drucken"><b>${ic("drucker", 15)} Drucken</b><small>Strg+P</small></button><button data-w="pdf"><b>${ic("pdf", 15)} Als PDF</b></button><button data-w="word"><b>${ic("word", 15)} Als Word-Datei</b></button>`, w => {
+    if (w === "drucken") W.ctx.drucken?.("blatt"); else W.ctx.exportieren?.(w, "blatt");
+  });
+}
+
+/* ---------- Aufgabenspeicher: an eine Stelle der Liste ziehen ---------- */
+function speicherZiehen(e) {
+  const it = e.target.closest("[data-sp-it]"); if (!it || e.button > 0 || !W.wurzel.contains(it)) return;
+  const x0 = e.clientX, y0 = e.clientY; let geist = null, ziel = -1, linie = null;
+  const tab = $(".pv-tab", W.wurzel);
+  const mv = m => {
+    if (!geist && Math.hypot(m.clientX - x0, m.clientY - y0) < 6) return;
+    if (!geist) { geist = it.cloneNode(true); geist.className = "pv-sp-it pv-geist"; document.body.appendChild(geist); linie = document.createElement("div"); linie.className = "pv-drop"; tab?.appendChild(linie); W.gezogen = true; }
+    geist.style.transform = `translate(${m.clientX + 10}px,${m.clientY + 6}px)`;
+    const tr = tab?.getBoundingClientRect(), drin = tr && m.clientX > tr.left && m.clientX < tr.right && m.clientY > tr.top && m.clientY < tr.bottom;
+    const zeilen = $$(".pv-z[data-r]", W.wurzel);
+    ziel = -1; if (drin) { ziel = zeilen.length; for (const [k, z] of zeilen.entries()) { const r = z.getBoundingClientRect(); if (m.clientY < r.top + r.height / 2) { ziel = k; break; } } }
+    if (linie) { linie.hidden = ziel < 0; if (ziel >= 0) { const ref = zeilen[ziel] || zeilen[zeilen.length - 1], rr = ref?.getBoundingClientRect(), y = ref ? (zeilen[ziel] ? rr.top : rr.bottom) : tr.top + 40; linie.style.top = y - tr.top + tab.scrollTop - 1 + "px"; } }
+  };
+  const up = () => {
+    document.removeEventListener("pointermove", mv); document.removeEventListener("pointerup", up);
+    geist?.remove(); linie?.remove();
+    if (geist) setTimeout(() => { if (W) W.gezogen = false; }, 60);   // der Klick nach dem Ziehen fügt nichts zusätzlich ein
+    if (!geist) return;   // nur geklickt: der normale Klick fügt am Ende ein
+    if (ziel < 0) return;
+    const b = B(), e0 = speicherDaten(b)[+it.dataset.spIt]; if (!e0) return;
+    W.ctx.merken(); const R = rows(b), z = leerZeile(b); e0.t.forEach((v, i) => { if (i < 6) z[i] = v; }); if (!z[pwI(b)]) z[pwI(b)] = "P";
+    R.splice(ziel, 0, z); b.zeilen = AB.pipeText(R); geaendert(true);
+    $(`.ab-zl-z[data-r="${ziel}"]`, W.wurzel)?.classList.add("pv-blink");
+  };
+  document.addEventListener("pointermove", mv); document.addEventListener("pointerup", up);
+}
+
 /* ---------- Frühere Wochen ---------- */
 function wochenPop(knopf) {
   $(".pv-pop")?.remove();
@@ -365,6 +451,7 @@ function taste(e) {
     return zu();
   }
   const strg = e.ctrlKey || e.metaKey;
+  if (strg && !e.altKey && e.key.toLowerCase() === "p") { e.preventDefault(); W.ctx.drucken?.("blatt"); return; }
   if (strg && !e.altKey && (e.key === "z" || e.key === "Z" || e.key === "y")) {
     e.preventDefault(); if (e.key === "y" || e.shiftKey) W.ctx.vor(); else W.ctx.rueck(); bauen();
   }
@@ -381,7 +468,7 @@ AB.planVollbild = (id, ctx, ansicht) => {
   if (W) zu();
   W = { id, ctx, ansicht: ansicht || "liste", aktiv: 0, speicher: false, vorschauAn: false, such: "", fach: "" };
   W.wurzel = document.createElement("div"); W.wurzel.id = "abPlaner"; document.body.appendChild(W.wurzel);
-  W.wurzel.addEventListener("click", klick); W.wurzel.addEventListener("input", eingabe);
+  W.wurzel.addEventListener("click", klick); W.wurzel.addEventListener("input", eingabe); W.wurzel.addEventListener("pointerdown", speicherZiehen);
   document.addEventListener("keydown", taste); addEventListener("resize", groesse);
   bauen();
   setTimeout(() => $(".pv .ab-zl-in.haupt")?.focus({ preventScroll: true }), 50);
