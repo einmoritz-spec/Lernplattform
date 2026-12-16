@@ -1,0 +1,113 @@
+# Plan: Tafeltool als ein Ort für alles, was an die Tafel kommt (Dez. 2026)
+
+Stand: Konzept vom 16. Dez. 2026, noch nichts davon gebaut. Auftrag von Moritz:
+- Klassenleben (Aktivierungen, Bewegungspausen, Spiele, Rituale) soll **im Tafeltool aufgehen** – nicht zwei Tools.
+  Umbau erst, wenn die laufende Arbeit am Klassenleben fertig ist.
+- Ganze oder Teile fertiger **Arbeitsblätter** sollen an die Tafel können, mit **einzeln zuschaltbaren Lösungen**
+  (pro Feld oder pro Aufgabe); ebenso einzelne Aufgaben, Erklärungen, Merkkästen.
+- Es soll so gebaut sein, dass das „immer gut geht“ – auch für alles, was später dazukommt.
+- Jeder neue Inhalt muss im halben Feld, im Viererraster und mit der kleinen Uhr funktionieren.
+
+Heute gibt es drei getrennte Tafelansichten: Klassenwerkzeuge (`js/klasse/`, mit Anordnung),
+Klassenleben-Tafel (`js/kl-tafel.js`, eigenes Vollbild) und Themen-Folien (`js/tafel.js`, eigenes Vollbild).
+Ziel: eine.
+
+---
+
+## 1. Grundidee: die Tafelkarte
+
+Alles, was in einem Feld der Tafel stehen kann, ist eine **Tafelkarte** und hält denselben Vertrag ein.
+Die Anordnung (`js/klasse/raster.js`) kennt nur diesen Vertrag, nicht die einzelnen Inhalte.
+Dadurch läuft jede neue Karte automatisch in allen Anordnungen, mit kleiner Uhr, Klassenwahl und Teilen.
+
+Vertrag einer Karte (Erweiterung von `KL.werkzeug`):
+
+| Teil | Bedeutung |
+|---|---|
+| `zeige(feld, ctx)` / `weg()` | zeichnet nur in das übergebene Feld, räumt sauber auf; nichts mit `position:fixed`, nichts an `body` |
+| Größen | ausschließlich Container-Einheiten (`cqw`, `cqh`, `cqmin`) bzw. `--kw-h`; nie `vw`/`vh` |
+| Bedienleiste | als `.kw-dock`; erscheint nur am angefassten Feld, blendet sich aus |
+| `tasten` | Liste der Kürzel; Tasten wirken nur, wenn `KL.tastenFuer(id)` |
+| Zustand | je Klasse über `KL.einst(...)`; nichts in eigenen Speichertöpfen |
+| `quelle` | woher die Karte stammt (Werkzeug, Klassenleben-Eintrag, Blatt, Thema) – für „Groß zeigen“, Teilen, Wiederfinden |
+| `mini` (optional) | sehr kleine Darstellung für schmale Felder (z. B. nur Symbol und Kernaussage) |
+
+Karten mit Inhalt (Eintrag, Aufgabe, Merkkasten) sind **Exemplare**: Art + Verweis, z. B.
+`{art:"leben", id:"klatsch-yoga"}`, `{art:"blatt", blatt:"…", baustein:"…", aufgabe:3}`, `{art:"thema", fach:"mathe", id:"…", teil:"merke:2"}`.
+Ein Feld speichert genau so einen Verweis; die Anordnung je Klasse ist dann eine Liste von Verweisen.
+
+## 2. Vier Quellen, ein Auswahlfenster
+
+Der Feldkopf („Werkzeug ▾“) öffnet künftig ein Auswahlfenster mit Suche und vier zugeklappten Bereichen:
+
+1. **Werkzeuge** – Timer, Lautstärke, Arbeitsform, Tagesplan, Namen ziehen, Gruppen (wie heute).
+2. **Klassenleben** – Aktivierungen, Bewegungspausen, Spiele, Rituale; nach den vorhandenen Kategorien, mit Filter
+   (Dauer, Wirkung, ohne Material) und „Zufall“. Zuletzt genutzte oben.
+3. **Arbeitsblätter** – gespeicherte Blätter; darin Seite → Baustein → einzelne Aufgabe wählbar.
+4. **Themen** – Merksätze, Erklärungen, Bilder, Wortschatz, Versuche eines Themas.
+
+Dazu überall im Portal ein Knopf **„An die Tafel“** (Thema, Klassenleben-Karte, Arbeitsblatt-Editor am Baustein):
+öffnet das Tafeltool mit dieser Karte – allein oder ins nächste freie Feld der aktuellen Anordnung.
+
+## 3. Klassenleben geht im Tafeltool auf
+
+- `kl-tafel.js` wird zur Tafelkarte: gleiche Inhalte (Regeln, Zufallsrufer, Bildkarten, Stufen, Zähler …),
+  aber im Feld statt im eigenen Vollbild; Größen auf Container-Einheiten; eigener Tastenlauscher entfällt.
+- Die Seiten unter „Unterricht gestalten › Klassenleben“ bleiben als **Katalog zum Nachlesen und Planen**
+  (Ablauf, Hinweise für die Lehrkraft, Quelle). Der Knopf „Tafel“ dort führt ins Tafeltool. Es gibt danach nur noch eine Tafelansicht.
+- Regel für die Zukunft: Jeder neue Klassenleben-Eintrag mit Tafelteil ist automatisch eine Tafelkarte.
+  Neue Aktivierungen, Spiele, Rituale werden gleich so angelegt und vor dem Push im Feld geprüft (Abschnitt 6).
+- Reihenfolge: erst wenn die laufende Arbeit am Klassenleben fertig ist (gleiche Dateien).
+
+## 4. Arbeitsblätter, Aufgaben und Lösungen an der Tafel
+
+Die Bausteine zeichnen sich schon als SVG und kennen die Lösung (`o.loes`). Das wird genutzt, nichts nachgebaut:
+
+- **Drei Größen einer Blatt-Karte:** ganze Seite · ein Baustein · eine einzelne Aufgabe eines Bausteins.
+  Ein Baustein im Feld wird für die Tafel neu umbrochen (Breite des Feldes, größere Schrift) statt als verkleinerte Seite gezeigt –
+  dieselbe Fähigkeit wie „Schmalziehen“ im Editor. Eine ganze Seite wird als Seite gezeigt (mit Vergrößern einzelner Aufgaben).
+- **Lösungen einzeln:** Jede Aufgabe eines Bausteins hat eine Fläche. Antippen der Aufgabe (oder ihres Lösungsfeldes) blendet nur
+  deren Lösung ein, erneutes Antippen aus. In der Leiste des Feldes: „Alle Lösungen“ (dieses Feld) und Zurücksetzen.
+  Welche Lösungen offen sind, wird nicht dauerhaft gespeichert (jede Stunde beginnt verdeckt).
+- **Wenn ein Baustein keine Einzelflächen liefert**, wird seine Lösung als Ganzes ein-/ausgeblendet – die Karte funktioniert trotzdem.
+  So geht es „immer“, auch bei Bausteinen, die noch nicht nachgerüstet sind.
+- **Groß zeigen:** Doppeltipp auf eine Aufgabe zeigt sie allein im Feld, zurück mit einem Tipp.
+- **Merkkästen, Erklärungen, Regeln** aus Blättern sind normale Bausteine und brauchen nichts Eigenes.
+- Aus dem Editor: Rechtsklick auf Baustein/Aufgabe → „An die Tafel“.
+- Blätter liegen wie bisher nur auf dem Gerät; beim Teilen einer Einrichtung gehen Blatt-Karten nur mit, wenn das Blatt mitgeschickt wird (eigene Wahl im Teilen-Fenster).
+
+## 5. Themen-Karten
+
+Die Folien aus `js/tafel.js` (Kindertext, Bilder, Merksätze, Versuche, Wortschatz) werden Tafelkarten:
+einzeln wählbar oder als blätterbare Folge in einem Feld. `tafel.js` als eigenes Vollbild entfällt danach.
+
+## 6. Damit es immer gut geht: Prüfung für jede Karte
+
+Ein Prüfskript `tools/test/test_tafelkarten.py` (Playwright) öffnet **jede** Tafelkarte in **jeder** Anordnung
+bei 1366×768, 1920×1080, Tablet hochkant und Handy und meldet:
+- Inhalt läuft über das Feld hinaus oder wird abgeschnitten,
+- Leiste bricht mehr als zweizeilig um oder verdeckt im Ruhezustand Inhalt,
+- Karte nutzt `vw`/`vh` oder `position:fixed`,
+- Fehler in der Konsole.
+
+Dazu Übersichtsbögen als Bilder (wie bei der Durchsicht am 16. Dez. 2026). Vor jedem Push mit neuen Karten laufen lassen.
+Die vorhandenen sechs Werkzeuge erfüllen den Vertrag schon.
+
+## 7. Tafelbilder speichern (später)
+
+Eine Anordnung samt Karten als benanntes **Tafelbild** je Klasse sichern („Mathe Montag“, „Morgenkreis“) und mit einem Tipp wechseln.
+Beim Teilen „Mit Einrichtung“ gehen die Tafelbilder mit.
+
+## Etappen
+
+1. **Vertrag und Prüfskript** – Kartenvertrag in `kern.js`/`raster.js` festschreiben, Auswahlfenster mit Bereichen und Suche, Prüfskript.
+2. **Klassenleben-Karten** – `kl-tafel.js` umbauen, Katalog-Knopf umleiten, altes Vollbild entfernen. (Erst nach Abschluss der laufenden Klassenleben-Arbeit.)
+3. **Blatt-Karten** – Baustein und einzelne Aufgabe im Feld, Lösungen je Aufgabe, „An die Tafel“ im Editor.
+4. **Ganze Seiten und Themen-Karten** – Seite mit Vergrößern, Folien aus `tafel.js`.
+5. **Tafelbilder** – speichern, wechseln, teilen.
+
+## Offene Entscheidungen
+
+- Lösung aufdecken: Antippen der Aufgabe (Vorschlag) oder lieber kleine Knöpfe je Aufgabe?
+- Sollen die Klassenleben-Seiten als Katalog bleiben (Vorschlag) oder ganz ins Tafeltool wandern?
+- Stift zum Schreiben auf die Tafelkarten (für Smartboard) gewünscht? Nicht Teil dieses Plans.
