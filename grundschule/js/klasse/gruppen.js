@@ -116,7 +116,7 @@
     if (!quellen.size || matchMedia("(prefers-reduced-motion: reduce)").matches || !document.body.animate) { zeichne(true); return; }
     austeilen(quellen);
   }
-  /* Animation: Namen lösen sich, wirbeln in der Mitte durcheinander und werden reihum wie Karten an die Gruppen ausgeteilt */
+  /* Animation (gut 1,5 s): Namen sammeln sich kurz als Stapel in der Mitte und fliegen dann fast gleichzeitig in ihre Gruppen */
   async function austeilen(quellen) {
     laeuft = true; const mein = el;
     const B = $(".kw-buehne", el).getBoundingClientRect(), mx = B.left + B.width / 2, my = B.top + B.height / 2;
@@ -130,30 +130,30 @@
       const ort = () => ({ left: mx - w / 2 + (Math.random() * 2 - 1) * streu + "px", top: my - h / 2 + (Math.random() * 2 - 1) * streuY + "px", width: w + "px", height: h + "px", fontSize: pf + "px", transform: `rotate(${(Math.random() * 44 - 22).toFixed(1)}deg)` });
       const start = { left: d.style.left, top: d.style.top, width: d.style.width, height: d.style.height, fontSize: d.style.fontSize, transform: "rotate(0deg)" };
       const ende = { ...ort(), left: mx - w / 2 + (Math.random() * 2 - 1) * streu * .35 + "px", top: my - h / 2 + (Math.random() * 2 - 1) * streuY * .35 + "px" };
-      d.animate([start, ort(), ort(), ende], { duration: 1150, delay: i * 14, easing: "cubic-bezier(.45,.05,.3,1)", fill: "both" });
+      d.animate([start, ort(), ende], { duration: 560, delay: i * 5, easing: "cubic-bezier(.45,.05,.3,1)", fill: "both" });
       flug.set(id, { d, ende });
     });
     $(".kw-g-raster", el).classList.add("mischt");
-    await warte(1150 + quellen.size * 14 + 120);
+    await warte(560 + quellen.size * 5 + 40);
     if (el !== mein || !el) { flugWeg(); return; }
     zeichne(false);
     const raster = $(".kw-g-raster", el); raster.classList.add("verteilt");
     const k = klasse(), gruppen = $$(".kw-g-karte", raster).map(karte => $$("li[data-id]", karte));
     const ziele = new Map(gruppen.flat().map(li => [li.dataset.id, { li, r: li.getBoundingClientRect(), fs: parseFloat(getComputedStyle(li).fontSize) }]));
-    $$(".kw-g-karte", raster).forEach((karte, gi) => karte.animate([{ opacity: 0, transform: "scale(.88)" }, { opacity: 1, transform: "none" }], { duration: 320, delay: gi * 45, easing: "cubic-bezier(.2,1.3,.4,1)", fill: "backwards" }));
+    $$(".kw-g-karte", raster).forEach((karte, gi) => karte.animate([{ opacity: 0, transform: "scale(.88)" }, { opacity: 1, transform: "none" }], { duration: 240, delay: gi * 20, easing: "cubic-bezier(.2,1.3,.4,1)", fill: "backwards" }));
     /* reihum: erst jede Gruppe ihr erstes Kind, dann das zweite … */
     const reihe = []; const maxL = Math.max(0, ...gruppen.map(g => g.length));
     for (let j = 0; j < maxL; j++) gruppen.forEach(g => g[j] && reihe.push(g[j].dataset.id));
-    const takt = Math.min(95, 2400 / Math.max(1, reihe.length)), vor = 260 + gruppen.length * 45;
+    const takt = Math.min(22, 320 / Math.max(1, reihe.length)), vor = 120; // fast gleichzeitig – niemand soll auf „sein“ Kind warten
     let offen = reihe.length;
     const fertig = () => { if (--offen <= 0) { raster.classList.remove("verteilt"); flugWeg(); } };
     reihe.forEach((id, i) => {
       const z = ziele.get(id), f = flug.get(id);
-      const an = () => { z.li.classList.add("da"); z.li.closest(".kw-g-karte")?.animate([{ transform: "scale(1.025)" }, { transform: "none" }], { duration: 260, easing: "ease-out" }); f?.d.remove(); fertig(); };
+      const an = () => { z.li.classList.add("da"); f?.d.remove(); fertig(); };
       if (!f) { setTimeout(an, vor + i * takt); return; }
       flug.delete(id);
       const a = f.d.animate([f.ende, { left: z.r.left + "px", top: z.r.top + "px", width: z.r.width + "px", height: z.r.height + "px", fontSize: z.fs + "px", transform: "rotate(0deg)" }],
-        { duration: 520, delay: vor + i * takt, easing: "cubic-bezier(.3,1.25,.45,1)", fill: "both" });
+        { duration: 480, delay: vor + i * takt, easing: "cubic-bezier(.3,1.2,.45,1)", fill: "both" });
       f.d.style.zIndex = 96 + i;
       a.onfinish = an; a.oncancel = fertig;
     });
