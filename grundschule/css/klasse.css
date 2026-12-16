@@ -1073,3 +1073,49 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 @media (min-width:601px) and (max-width:1320px){.kw-timer .kw-dock{gap:10px}.kw-timer .kw-t-vor{flex-wrap:nowrap}.kw-timer .kw-t-vor button{min-width:40px;padding:0 6px}}
 @media (min-width:601px) and (max-width:1150px){.kw-timer .kw-t-vor button:nth-child(n+9){display:none}}
 @media (min-width:601px) and (max-width:980px){.kw-timer .kw-t-vor button:nth-child(n+7){display:none}.kw-timer .kw-knopf.gross{min-width:108px}}
+
+/* ---------- Stoppuhr: Minutenperlen (js/klasse/timer.js) ----------
+   Jede volle Minute eine Perle, 5 dunkle + 5 helle wie an der Rechenkette; zehn bündeln sich zu einer Zehnerstange.
+   Die Stangen sind „zusammengedrückte“ Perlen – gleiche Breite und Abstände, damit man sieht, dass es dieselben zehn sind. */
+.kw-timer{--pg:clamp(15px,2.3cqw,44px);--pz:0}
+.kw-t-perlen{--pa:calc(var(--pg) * .3);--lw:calc(var(--pg) * 1.5);display:flex;flex-direction:column;align-items:center;gap:calc(var(--pg) * .34);
+  margin-top:calc(var(--pg) * .5);padding-left:calc(var(--lw) + var(--pg) * .35)}
+.kw-t-perlen:empty{display:none}
+.kw-t-stangen{display:flex;flex-direction:column;gap:calc(var(--pg) * .22)}
+.kw-t-stange,.kw-t-reihe{display:flex;align-items:center;gap:calc(var(--pg) * .35)}
+.kw-t-stange>span,.kw-t-reihe>span{display:flex;gap:var(--pa)}
+/* Schnur der Rechenkette hinter den Perlen; die Stange ist eine Kapsel, in der die zehn zusammengerückt liegen */
+.kw-t-reihe>span{background:linear-gradient(color-mix(in srgb,var(--tf) 22%,transparent),color-mix(in srgb,var(--tf) 22%,transparent)) center/100% 2px no-repeat}
+.kw-t-stange>span{box-sizing:border-box;width:calc(var(--pg) * 10.61 + var(--pa) * 9);gap:calc(var(--pa) * .35);padding:calc(var(--pg) * .08);margin:0 calc(var(--pg) * -.08);border-radius:99px;
+  background:color-mix(in srgb,var(--tf) 10%,var(--karte));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--tf) 18%,transparent)}
+.kw-t-stange>span>i:nth-child(6){margin-left:calc(var(--pa) * .9)}
+.kw-t-stange b,.kw-t-reihe b{width:var(--lw);font:800 calc(var(--pg) * .6)/1 Nunito,sans-serif;color:var(--grau);font-variant-numeric:tabular-nums;text-align:left}
+.kw-t-perlen i{--p:var(--tf);flex:none;display:block;width:var(--pg);height:var(--pg);border-radius:50%;
+  background:color-mix(in srgb,var(--tf) 8%,var(--karte));box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--tf) 15%,transparent)}
+.kw-t-perlen span>i:nth-child(n+6){--p:color-mix(in srgb,var(--tf) 42%,#fff)}
+.kw-t-reihe span>i:nth-child(6){margin-left:calc(var(--pg) * .45)}
+.kw-t-reihe i.voll,.kw-t-stange i{box-shadow:0 1px 2px rgba(30,38,51,.16);
+  background:radial-gradient(circle at 34% 30%,color-mix(in srgb,var(--p) 45%,#fff) 0,var(--p) 58%,color-mix(in srgb,var(--p) 84%,#14181f) 100%)}
+.kw-t-stange i{width:auto;flex:1;height:calc(var(--pg) * .4);border-radius:99px;box-shadow:none;background:linear-gradient(180deg,color-mix(in srgb,var(--p) 55%,#fff),var(--p) 60%,color-mix(in srgb,var(--p) 88%,#14181f))}
+/* die laufende Minute: füllt sich wie die Fläche im Zifferblatt */
+.kw-t-reihe i.jetzt{background:conic-gradient(var(--p) calc(var(--a,0) * 1turn),color-mix(in srgb,var(--tf) 8%,var(--karte)) 0);
+  box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--p) 55%,transparent),0 0 0 calc(var(--pg) * .09) color-mix(in srgb,var(--tf) 14%,transparent)}
+.kw-t-perlen.halt i.jetzt{box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--p) 55%,transparent)}
+.kw-t-reihe i.neu{animation:kwPerle .55s cubic-bezier(.3,1.6,.5,1) both}
+.kw-t-stange.neu{animation:kwBuendeln .6s cubic-bezier(.25,1.3,.4,1) both}
+.kw-t-reihe.neu i{animation:kwRein .4s ease-out both}
+@keyframes kwPerle{0%{transform:scale(.5)}55%{transform:scale(1.25)}100%{transform:none}}
+@keyframes kwBuendeln{0%{transform:translateY(calc(var(--pg) * .9)) scaleY(2.8);opacity:.5}100%{transform:none;opacity:1}}
+/* Hochformat: Platz für die Perlen unter der Uhr freihalten */
+@media (max-aspect-ratio:1/1){
+  .kw-timer{--pg:clamp(16px,5.4cqw,42px)}
+  .kw-timer.mit-perlen .kw-t-uhr{width:min(84cqw,calc(var(--kw-h) - 2 * var(--kw-pad) - 340px - var(--pg) * (1.7 + var(--pz) * .56)))}
+  body.kw-voll .kw-timer.mit-perlen .kw-t-uhr{width:min(88cqw,calc(var(--kw-h) - 2 * var(--kw-pad) - 330px - var(--pg) * (1.7 + var(--pz) * .56)))}
+}
+@container feld (max-aspect-ratio:1/1){
+  .kw-timer{--pg:clamp(12px,4.4cqw,40px)}
+  .kw-timer.mit-perlen .kw-t-uhr{width:min(84cqw,calc(var(--kw-h) - 2 * var(--kw-pad) - 340px - var(--pg) * (1.7 + var(--pz) * .56)))}
+}
+@container feld (min-aspect-ratio:1/1){.kw-timer{--pg:clamp(11px,min(2.3cqw,4.4cqh),40px)}}
+html.gs-dunkel .kw-t-perlen span>i:nth-child(n+6){--p:color-mix(in srgb,var(--tf) 60%,#cfd6e2)}
+html.gs-dunkel .kw-t-reihe i.voll,html.gs-dunkel .kw-t-stange i{box-shadow:0 1px 2px rgba(0,0,0,.4)}

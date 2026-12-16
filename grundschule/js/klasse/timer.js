@@ -6,7 +6,7 @@
   const VOR = [1, 2, 3, 5, 10, 15, 20, 30, 45, 60];
   const FARBEN = { blau: ["Blau", "#3d7be0"], rot: ["Rot", "#e2574a"], gruen: ["Grün", "#2f9e66"], lila: ["Lila", "#8a5fd6"], orange: ["Orange", "#e98a1f"] };
   let el, hoerer, taste, ziehSkala = 0, ziehAbbruch = null;
-  const E = () => { const e = einst("timer", { ton: true, dauer: 5, farbe: "blau", anzeige: "uhr", warnen: true, form: "rund", rand: false }); delete e.waehrend; delete e.danach; delete e.ziffern; return e; }; // Bilder werden nicht gespeichert
+  const E = () => { const e = einst("timer", { ton: true, dauer: 5, farbe: "blau", anzeige: "uhr", warnen: true, form: "rund", rand: false, perlen: true }); delete e.waehrend; delete e.danach; delete e.ziffern; return e; }; // Bilder werden nicht gespeichert
   /* Anzeige: nur die Uhr (Standard), Uhr und Ziffern, nur die Ziffern. Die Stoppuhr zeigt ihre Ziffern immer. */
   const ANZEIGEN = [["uhr", "Uhr", '<circle cx="12" cy="12" r="8.5"/><path d="M12 12V6.5"/>'], ["beides", "Uhr + Zeit", '<circle cx="7.5" cy="12" r="5"/><path d="M15 9.5h6M15 14.5h4"/>'], ["zeit", "Zeit", '<text x="12" y="15.6" text-anchor="middle" font-size="10.5" font-weight="800" font-family="Nunito,sans-serif" fill="currentColor" stroke="none">0:00</text>']];
   const anzeige = () => ANZEIGEN.some(([k]) => k === E().anzeige) ? E().anzeige : "uhr";
@@ -148,6 +148,28 @@
       ${skalaSvg(max, !ab, zielBild ? zielGrad : null)}
       ${mitte}${zielBild ? bildKreis(...ptK(103, zielGrad), 20, zielBild, "ziel") : ""}</svg>`;
   }
+  /* Stoppuhr: jede volle Minute (eine Runde des Zeigers) bleibt als Perle liegen – 5 + 5 wie an der Rechenkette;
+     sind zehn voll, bündeln sie sich zu einer Zehnerstange (mit 10, 20, 30 …). Die Perle der laufenden Minute füllt sich mit dem Zeiger. */
+  function perlen() {
+    const p = $(".kw-t-perlen", el), w = el.querySelector(".kw-timer");
+    const an = T.modus === "auf" && E().perlen !== false;
+    w.classList.toggle("mit-perlen", an);
+    if (!an) { if (p.dataset.v) { p.innerHTML = ""; p.dataset.v = ""; } return; }
+    const voll = Math.floor(T.gelaufen / 60e3), z = Math.floor(voll / 10), e = voll % 10;
+    if (p.dataset.v !== String(voll)) {
+      const alt = p.dataset.v === "" || p.dataset.v == null ? null : +p.dataset.v;
+      const neuZ = alt != null && z > Math.floor(alt / 10), neuP = alt != null && voll === alt + 1 && !neuZ;
+      p.dataset.v = voll;
+      const stange = i => `<div class="kw-t-stange${neuZ && i === z - 1 ? " neu" : ""}"><span>${"<i></i>".repeat(10)}</span><b>${(i + 1) * 10}</b></div>`;
+      const reihe = Array.from({ length: 10 }, (_, i) => `<i class="${i < e ? "voll" : i === e ? "jetzt" : ""}${neuP && i === e - 1 ? " neu" : ""}"></i>`).join("");
+      p.innerHTML = (z ? `<div class="kw-t-stangen">${Array.from({ length: z }, (_, i) => stange(i)).join("")}</div>` : "")
+        + `<div class="kw-t-reihe${neuZ ? " neu" : ""}"><span>${reihe}</span><b></b></div>`;
+      p.setAttribute("aria-label", voll === 1 ? "1 volle Minute" : voll + " volle Minuten");
+      w.style.setProperty("--pz", z);
+    }
+    p.style.setProperty("--a", ((T.gelaufen % 60e3) / 60e3).toFixed(4));
+    p.classList.toggle("halt", !T.laeuft);
+  }
   const ziffern = () => T.fertig ? "0:00" : zeit(T.modus === "ab" ? restMs() : T.gelaufen);
   function info() {
     if (T.modus !== "ab") return T.laeuft || !T.gelaufen ? "" : "angehalten";
@@ -162,6 +184,7 @@
     const z = $(".kw-t-zahl", el); if (z && !z.querySelector("input")) z.textContent = ziffern();
     z?.classList.toggle("fertig", T.fertig);
     const i = $(".kw-t-info", el); i.textContent = info(); i.classList.toggle("fertig", T.fertig);
+    perlen();
     /* Zeit um und ein Danach-Bild gewählt: groß als Karte, daneben 0:00 und „Die Zeit ist um!“.
        Nur Ziffern: das Währenddessen-Bild (sonst in der Mitte der Uhr) steht als Karte neben der Zeit. */
     const ab = T.modus === "ab", wk = T.fertig ? "danach" : anzeige() === "zeit" ? "waehrend" : "";
@@ -288,7 +311,8 @@
       <div class="kw-pop-zeile kw-tm-formzeile ${anzeige() === "zeit" ? "aus" : ""}"><span>Form</span><div class="kw-seg kw-tm-form">${FORMEN.map(([k, n, i]) => `<button data-form="${k}" class="${form() === k ? "an" : ""}">${ic(i)}${n}</button>`).join("")}</div></div>
       <div class="kw-pop-zeile"><span>Farbe</span><div class="kw-farbwahl">${Object.entries(FARBEN).map(([k, [n, f]]) => `<button data-f="${k}" class="${e.farbe === k ? "an" : ""}" style="--f:${f}" aria-label="${n}" data-tip="${n}"></button>`).join("")}<label class="kw-tm-eigen ${eigen ? "an" : ""}" style="${eigen ? `--f:${e.farbe}` : ""}" data-tip="Eigene Farbe"><input type="color" value="${eigen ? e.farbe : farbeHex()}" aria-label="Eigene Farbe"></label></div></div>
       <div class="kw-pop-zeile"><span>Bilder</span><div class="kw-seg kw-tm-slot">${slotKnopf("waehrend", "Währenddessen")}${slotKnopf("danach", "Danach")}</div><div class="kw-tm-danach">${bildwahlHtml()}</div></div>
-      <label class="kw-pop-schalter"><input type="checkbox" data-k="rand" ${e.rand ? "checked" : ""}><span></span>Am Rand der Tafel ablaufen</label>`;
+      <label class="kw-pop-schalter"><input type="checkbox" data-k="rand" ${e.rand ? "checked" : ""}><span></span>Am Rand der Tafel ablaufen</label>
+      <label class="kw-pop-schalter"><input type="checkbox" data-k="perlen" ${e.perlen !== false ? "checked" : ""}><span></span>Stoppuhr: volle Minuten als Perlen sammeln</label>`;
   }
   function aussehenBinden(p) {
     const neu = () => { speichern(); zeichne(); KL.timerChip(); };
@@ -418,7 +442,7 @@
         <div class="kw-buehne">
           <div class="kw-t-jetzt"></div>
           <div class="kw-t-uhr"></div>
-          <div class="kw-t-anzeige"><div class="kw-t-zahl"></div><div class="kw-t-info"></div></div>
+          <div class="kw-t-anzeige"><div class="kw-t-zahl"></div><div class="kw-t-perlen" role="img"></div><div class="kw-t-info"></div></div>
         </div>
         <div class="kw-dock">
           <div class="kw-seg kw-t-modus"><button data-modus="ab">Timer</button><button data-modus="auf">Stoppuhr</button></div>
