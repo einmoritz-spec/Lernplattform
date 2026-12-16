@@ -157,3 +157,6 @@ Stand 15.12.2026. Geprüft gegen die zitierten Seiten (PDF-Seite = gedruckte Sei
 ## zaehne.md
 - Ernährung und Zähne (mes 18) – ergänzt: „Zähne putzen nicht vergessen“, Merksatz „Schütze deshalb deine Zähne. Putze sie morgens und abends gründlich. Süßes und Limo bitte nur ganz selten!“ (wörtlich). Korrigiert/Quelle ungenau: mes 18 schreibt „süße Sachen [enthalten] sogar besonders viele [Säuren]“ – irreführend, weil Zucker vor allem schadet, indem Bakterien im Zahnbelag daraus Säure bilden; die Aussage zu den Säuren ist jetzt nur noch als „Unser Essen enthält auch Säuren“ zitiert, die Erklärung steht als [[ohne Beleg]] daneben.
 - Zahnschmelz und Säure (Ei-Versuch) (mes 18) – korrigiert: Der Cola-/Essig-/Wasser-Versuch mit hartgekochten Eiern und der Satz „Eierschale besteht aus Kalk“ stehen nicht in mes 18 (dort nur die Zahnpasta-Variante) → als [[ohne Beleg]] gekennzeichnet. Ergänzt: Leitfrage, 5 Minuten im Essig (Seitenbild), Vermutungen wörtlich.
+
+## Entscheidungen (16.12.2026)
+- Entdeckerheft: Klassenangabe „Klasse 1–2“ gestrichen (Heft sagt nur „für Grundschulkinder“).

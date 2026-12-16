@@ -195,3 +195,7 @@ Stand 15.12.2026. Geprüft wurden alle 92 Abschnitte aus `plan/PRUEFLISTE_PM.md`
 - Aus primakom – ok (Warentisch am Word-Text /home/claude/pikas/m5/txt/pk_mogelpackung_oder_sonderangebot.txt geprüft)
 - Aus PIKAS – ergänzt: Aufgabenkomplex „Bei welchem Friseur …?“, vielfältige Lösungswege (Paula 2 cm größer als Murat), Preislisten ausschneiden
 - Typische Fehler „Aus PIKAS“ (auch in geld.md) – Quelle fachlich verkürzt (pkdfrihinw 2): „Multiplikation zweier verschiedener Größen … mathematisch nicht möglich“. „0,08 € je cm“ ist eine zusammengesetzte Größe (€/cm), 148 cm · 0,08 €/cm = 11,84 € ist korrekt. Quellsatz belassen, Klarstellung als [[ohne Beleg]] ergänzt (zuordnungen.md und geld.md).
+
+## Entscheidungen (16.12.2026, von Moritz an Claude übertragen)
+- Tischbohrmaschine: nur Lehrkraft (wie swk); Werkzeugführerschein auf Hand-/Drillbohrer beschränkt.
+- Klassenladen und Schwergewichte: eigene Einträge pkepkgvm und pkepkschw.

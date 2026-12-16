@@ -172,3 +172,7 @@ Stand 15.12.2026. Grundlage: `plan/PRUEFLISTE_PD.md`. Jeder Abschnitt wurde gege
 
 ### inhalte/werken/werkraum-sicherheit.md
 - Werkräume und Werkraumordnung in Österreich (oot 6, 17, 19, 21, 23, 33, 47–50): ergänzt: Gruppengröße ohne zentrale Mindest-/Höchstzahlen (oot 6), Zuordnung der Ausstattung zu den Räumen (Standbohrmaschine im Basispaket, Dekupiersäge/Staubsauger im Maschinenraum, Brennofen). korrigiert: „Zur Schutzausrüstung zählen … sowie ein Staubsauger“ – der Staubsauger steht unter „Sicherheit/Sauberkeit“ im Maschinenraum, nicht bei der Schutzausrüstung → umformuliert; Beleg „In allen Schulstufen …“ nur oot 21, Aussagen stammen aus oot 17, 19, 21, 23 → ergänzt; Überschriftenbelege an die Punkte.
+
+## Entscheidungen (16.12.2026)
+- „Höher-/Höchststufe“ gestrichen (nicht im Buch); im Wortschatz jetzt 1./2. Vergleichsstufe wie gsg.
+- Tischbohrmaschine: nur Lehrkraft (wie swk); Werkzeugführerschein auf Hand-/Drillbohrer beschränkt.

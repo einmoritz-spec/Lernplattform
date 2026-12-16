@@ -36,7 +36,7 @@ In den Arbeitsablaufplänen der Handreichung bohren die Lehrenden („Bohren (du
 ### Tischbohrmaschine
 In der Handreichung ist die Tischbohrmaschine als Arbeitsmittel **für Lehrende** aufgeführt (Arbeitsschutzhinweise lt. GUV einhalten); auch beim Stationenlernen steht sie unter „Arbeitsmittel für den Lehrenden“. [[swk 28, 43]]
 
-Durchgangslöcher in **Vollholz** werden an der **Tischbohrmaschine** gebohrt – nur nach Einweisung, einzeln, unter Aufsicht: [[ohne Beleg]]
+Durchgangslöcher in **Vollholz** bohrt deshalb die **Lehrkraft** an der **Tischbohrmaschine**; die Kinder schauen zu und bohren selbst mit Hand- oder Drillbohrer. Für das Bohren an der Maschine gilt: [[ohne Beleg]]
 - Werkstück im **Maschinenschraubstock** spannen, Abfallholz unterlegen.
 - **Schutzbrille** tragen, lange Haare zusammenbinden, Schmuck und **Handschuhe** ablegen.
 - Bohrer gerade ansetzen, gleichmäßig und ohne Gewalt bohren, Späne nur bei Stillstand mit Pinsel entfernen.
@@ -101,7 +101,7 @@ Die übrigen Stationen stehen bei [Sägen, Raspeln, Feilen, Schleifen](#/thema/w
 ### Weitere Ideen
 - **Nagelbrett-Bilder** (Fadenbilder mit Nägeln und Wolle). [[ohne Beleg]]
 - **Kleiner Kasten oder Vogelfutterhaus** mit Nägeln oder Schrauben (Stückliste nutzen). [[ohne Beleg]]
-- **Werkzeugführerschein Bohren** an der Tischbohrmaschine (einzeln mit Lehrkraft). [[ohne Beleg]]
+- **Werkzeugführerschein Bohren** mit Hand- bzw. Drillbohrer (die Tischbohrmaschine bedient laut Handreichung nur die Lehrkraft). [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Nagel-Wettbewerb:** Wer schlägt einen Nagel mit den wenigsten Schlägen gerade ein?
