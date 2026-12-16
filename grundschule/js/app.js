@@ -206,9 +206,11 @@ function zeigeStart() {
       <div class="text"><h1>Grundschulportal</h1>
       <button class="such-start" id="suchStart"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Thema suchen …<kbd>f</kbd></button></div>
     </section>
-    <section class="faecher" style="--n:${faecherSichtbar().length}">${faecherSichtbar().map(f => `
+    <section class="faecher" style="--n:${faecherSichtbar().length + 1}">${faecherSichtbar().map(f => `
       <a class="fach-karte fk-${f}" href="#/${f}"><div class="bild"><img src="bilder/start-${f}.svg" alt=""></div>
       <div class="unten"><span class="zahl">${zahl(f)} Themen</span><h2>${fachName(f)}</h2></div></a>`).join("")}
+      <a class="fach-karte fk-gestalten" href="#/gestalten"><div class="bild"><img src="bilder/start-gestalten.svg" alt=""></div>
+      <div class="unten"><h2>Unterricht gestalten</h2></div></a>
     </section>
     ${blattStart()}
     <section class="start-unten">${zul.length ? `<h3>Zuletzt angesehen</h3><div class="zuletzt">${zul.map(t =>
