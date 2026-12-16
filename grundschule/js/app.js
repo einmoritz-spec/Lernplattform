@@ -739,7 +739,7 @@ async function zeigeLehrplan(key, land, ziel) {
           <div class="rechts">
             ${varianten.length > 1 ? `<div class="lp-var">${varianten.map(v => `<a href="#/lehrplan/${v}/${land}" class="${v === key ? "aktiv" : ""}">${esc(Z.lp[land][v].fassung || v)}</a>`).join("")}</div>` : ""}
             ${plan.pdf ? `<a class="kk" href="#" data-pdf="${land}|${key}|${seiten?.a || 1}" data-tip="Lehrplan als PDF"><svg viewBox="0 0 24 24"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8zM14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg></a>`
-              : `<button class="kk" id="pdfLaden" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "Lehrplan-PDF hochladen"}">${hatPdf ? ICON.haken : ICON.hoch}</button>`}
+              : `<button class="kk" id="pdfLaden" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "PDF hochladen (bleibt nur in diesem Browser)"}">${hatPdf ? ICON.haken : ICON.hoch}</button>`}
             ${plan.url ? `<a class="kk" href="${esc(plan.url)}" target="_blank" rel="noopener" data-tip="Quelle im Netz"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a>` : ""}
           </div></div>
         ${b.text.map(t => `<p class="lp-intro">${esc(t)}</p>`).join("")}
@@ -786,7 +786,16 @@ async function oeffneSeite(land, fach, seite) {
   const mit = Z.lp[land]?.[fach]?.pdf;   // mitgelieferte Lesefassung, Seiten wie im Druck
   if (mit) { window.open(mit + "#page=" + n, "_blank"); return; }
   const url = Z.lp[land]?.[fach]?.url;
-  if (url) window.open(url + (url.endsWith(".pdf") || url.includes(".pdf?") ? "#page=" + n : ""), "_blank");
+  if (url) { window.open(url + (url.endsWith(".pdf") || url.includes(".pdf?") ? "#page=" + n : ""), "_blank"); return; }
+  // nicht mitgeliefert (z. B. Perspektivrahmen, Weitergabe nicht erlaubt): eigenes PDF wählen, bleibt nur in diesem Browser
+  const f = $("#pdfDatei"); if (!f) return;
+  f.onchange = async () => {
+    const d = f.files[0]; f.value = ""; if (!d) return;
+    await pdfSpeichern(land, fach, d);
+    window.open(URL.createObjectURL(d) + "#page=" + n, "_blank");
+    if (location.hash.startsWith("#/lehrplan")) zeigeLehrplan(...location.hash.split("/").slice(2, 5));
+  };
+  f.click();
 }
 
 /* Fachliteratur: Bücher lokal hinterlegen, S.-Links öffnen die Stelle */
