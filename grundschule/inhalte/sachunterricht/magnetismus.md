@@ -3,7 +3,7 @@ titel: Magnetismus
 bereich: phaenomene
 klassen: 1, 2
 kurz: Was zieht ein Magnet an? Nord- und Südpol, Magnetkraft durch Stoffe, Kompass.
-lehrplan: lsa-s34-energie, he-s-natur, he-s-technik, th15-s-12, he-s-erkunden, pr-nawi-tb1, pr-nawi-tb3
+lehrplan: lsa-s34-energie, he-s-natur, he-s-technik, th26-s-8, th15-s-12, he-s-erkunden, pr-nawi-tb1, pr-nawi-tb3
 bild: sachunterricht/magnet.svg
 schlagworte: Magnet, magnetisch, Eisen, Nordpol, Südpol, anziehen, abstoßen, Magnetfeld, Kompass, Stabmagnet, Hufeisenmagnet
 ---

@@ -3,7 +3,7 @@ titel: Bäume und Sträucher
 bereich: natur
 klassen: 1, 2, 3, 4
 kurz: Laub- und Nadelbäume erkennen, Blätter und Früchte sammeln, Bäume im Jahreslauf.
-lehrplan: lsa-s12-tiere, he-s-natur, th15-s-5, pr-nawi-tb4, pr-nawi-tb5, pr-ls-nawi12
+lehrplan: lsa-s12-tiere, he-s-natur, th26-s-3, th15-s-5, pr-nawi-tb4, pr-nawi-tb5, pr-ls-nawi12
 bild: sachunterricht/baum.svg
 buch: wf 12–43, 31, 80–81 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6
 schlagworte: Laubbaum, Nadelbaum, Strauch, Eiche, Buche, Ahorn, Linde, Kastanie, Fichte, Kiefer, Tanne, Lärche, Blätter, Früchte, Jahreslauf, Herbarium, Baumbestimmung

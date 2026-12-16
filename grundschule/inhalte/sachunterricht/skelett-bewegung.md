@@ -3,7 +3,7 @@ titel: Skelett, Muskeln und Bewegung
 bereich: mensch
 klassen: 3, 4
 kurz: Knochen, Gelenke und Muskeln – wie wir uns bewegen und warum Bewegung gesund ist.
-lehrplan: lsa-s34-mensch, he-s-natur, th15-s-2, pr-nawi-tb4, pr-ges
+lehrplan: lsa-s34-mensch, he-s-natur, th26-s-1, th26-s-5, th15-s-2, pr-nawi-tb4, pr-ges
 bild: sachunterricht/skelett.svg
 schlagworte: Skelett, Knochen, Gelenke, Muskeln, Wirbelsäule, Schädel, Rippen, Beuger, Strecker, Bewegung, Haltung, Kugelgelenk, Scharniergelenk, Sitzhaltung
 ---
