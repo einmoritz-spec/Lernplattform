@@ -335,10 +335,20 @@
   const KSA = [["Stufe 1", "Beide Hände gleichzeitig."], ["Stufe 2", "Die linke Hand ist einen Schritt voraus."], ["Stufe 3", "Wie Stufe 2 – und dazu im Takt gehen."]];
   const KSA_BILD = [["kopfHaende", "Kopf"], ["schultern", "Schultern"], ["armeSeite", "Arme zur Seite"]];
 
+  /* Regel-Folien: zu typischen Anweisungen ein kleines Zeichen statt des Punkts (erste passende Regel gewinnt) */
+  const REGEL_BILDER = [[/Augen zu|schließe die Augen/i, "augeZu"], [/niemand spricht|nicht gesprochen|ohne worte|nicht verraten|verrate nicht|nichts verraten|ganz still|ganz leise|suche ganz leise/i, "pst"],
+    [/Stopp/, "stopp"], [/Hand hoch/i, "melden"], [/zu zweit|gegenüber|anderes Kind|andere Kind/i, "zwei"], [/\bhör|\bhörst/i, "ohr"], [/setz dich|hinsetzen/i, "sitzen"],
+    [/klatsch/i, "klatschen"], [/spring|hüpf/i, "D"], [/dreh dich/i, "drehen"], [/tanz/i, "C"], [/schau|such|finde|spüre, wo/i, "auge"]];
+  function regelBild(html) {
+    const text = html.replace(/<[^>]+>/g, ""), F = KLFig.F;
+    for (const [re, k] of REGEL_BILDER) if (re.test(text)) return F.regel[k] || F.abc[k] || F[k];
+    return "";
+  }
+
   /* ---------- Reiter je Eintrag ---------- */
   function modi(e) {
     const m = [];
-    if (e.kinder?.length) m.push(["Regeln", () => folien([`<h1>${esc(e.titel)}</h1><ul class="klt-regeln">${e.kinder.map(k => `<li>${k}</li>`).join("")}</ul>`], { nummer: false })]);
+    if (e.kinder?.length) m.push(["Regeln", () => folien([`<h1>${esc(e.titel)}</h1><ul class="klt-regeln">${e.kinder.map(k => { const b = regelBild(k); return b ? `<li class="bild"><i>${b}</i>${k}</li>` : `<li>${k}</li>`; }).join("")}</ul>`], { nummer: false })]);
     const sonder = {
       "pinker-zeh": ["Rufer", () => rufer(pinkerZeh)],
       "herr-sagt": ["Rufer", () => rufer(herrSagt, { extra: `<label class="klt-wort"><span>Name</span><input id="kltName" value="${esc(lsGet("name", ""))}" placeholder="Frau Müller" maxlength="24" autocomplete="off"></label>
