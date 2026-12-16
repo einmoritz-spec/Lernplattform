@@ -1,0 +1,136 @@
+/* Stift fürs Tafeltool: über jedem Feld (bzw. dem einzelnen Werkzeug) eine durchsichtige Zeichenebene – umkreisen, unterstreichen, annotieren.
+   An/aus: Knopf oben rechts oder Taste „s“. Werkzeuge: Stift, Marker, Radierer (ganze Striche), Rückgängig, Alles löschen; vier Farben, zwei Stärken.
+   Striche gehören zur Karte im Feld (wandern bei anderer Feldgröße mit, kommen zurück, wenn die Karte wieder gezeigt wird) und
+   bleiben nur bis zum Neuladen – jede Stunde beginnt sauber. Mit einem echten Stift zeichnet nur der Stift (Handballen stört nicht).
+   Plan: plan/TAFELTOOL_PLAN.md, Abschnitt 8. */
+(() => {
+  const { $, $$, ic } = KL;
+  const FARBEN = [["Schwarz", "#1e2633"], ["Rot", "#d63a2f"], ["Blau", "#2d6cdf"], ["Grün", "#1f9a5a"]];
+  const S = { an: false, werkzeug: "stift", farbe: 1, dick: false };
+  const striche = new Map();   // Schlüssel der Karte → [{ werkzeug, farbe, b (Breite rel. zur Höhe), p: [[x,y] 0…1] }]
+  let stiftGesehen = 0, leiste = null;
+
+  const schluessel = ebene => ebene.dataset.k;
+  /* Ebenen anlegen: in der Anordnung je Feld, sonst über dem ganzen Werkzeug */
+  function ebenen() {
+    const ziele = [];
+    const seite = $("#kwSeite"); if (!seite) return ziele;
+    const felder = $$(".kw-feld", seite);
+    if (felder.length) felder.forEach(f => ziele.push([f, "feld:" + (f.dataset.w || "") + ":" + (f.dataset.k || "")]));
+    else ziele.push([seite, "ganz:" + (KL.aktiv || "")]);
+    return ziele.map(([box, k]) => {
+      let e = [...box.children].find(x => x.classList?.contains("kw-stift-ebene"));
+      if (!e) { e = document.createElementNS("http://www.w3.org/2000/svg", "svg"); e.setAttribute("class", "kw-stift-ebene"); box.append(e); binden(e); }
+      if (e.dataset.k !== k) { e.dataset.k = k; neu(e); }
+      return e;
+    });
+  }
+  const pfad = (pt, w, h) => {
+    if (pt.length < 2) { const [x, y] = pt[0]; return `M${(x * w).toFixed(1)} ${(y * h).toFixed(1)}h.1`; }
+    let d = `M${(pt[0][0] * w).toFixed(1)} ${(pt[0][1] * h).toFixed(1)}`;
+    for (let i = 1; i < pt.length - 1; i++) {
+      const [x1, y1] = pt[i], [x2, y2] = pt[i + 1];
+      d += `Q${(x1 * w).toFixed(1)} ${(y1 * h).toFixed(1)} ${((x1 + x2) / 2 * w).toFixed(1)} ${((y1 + y2) / 2 * h).toFixed(1)}`;
+    }
+    const z = pt[pt.length - 1]; return d + `L${(z[0] * w).toFixed(1)} ${(z[1] * h).toFixed(1)}`;
+  };
+  const strichEl = (s, w, h) => `<path d="${pfad(s.p, w, h)}" fill="none" stroke="${s.farbe}" stroke-width="${(s.b * h).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round" ${s.werkzeug === "marker" ? 'stroke-opacity=".38"' : ""}/>`;
+  function neu(e) {
+    const r = e.getBoundingClientRect(), w = Math.max(1, r.width), h = Math.max(1, r.height);
+    e.setAttribute("viewBox", `0 0 ${w} ${h}`);
+    e.innerHTML = (striche.get(schluessel(e)) || []).map(s => strichEl(s, w, h)).join("");
+  }
+
+  function binden(e) {
+    let aktiv = null, id = null;
+    const pos = ev => { const r = e.getBoundingClientRect(); return [(ev.clientX - r.left) / r.width, (ev.clientY - r.top) / r.height]; };
+    e.addEventListener("pointerdown", ev => {
+      if (!S.an) return;
+      if (ev.pointerType === "pen") stiftGesehen = Date.now();
+      // Handballen: Berührungen mit großer Fläche und Finger kurz nach dem Stift ignorieren
+      if (ev.pointerType === "touch" && (Date.now() - stiftGesehen < 4000 || ev.width > 40 || ev.height > 40)) return;
+      ev.preventDefault(); ev.stopPropagation();
+      e.setPointerCapture(ev.pointerId); id = ev.pointerId;
+      const liste = striche.get(schluessel(e)) || []; striche.set(schluessel(e), liste);
+      if (S.werkzeug === "radierer") { aktiv = { radier: true }; radieren(e, ev); return; }
+      const r = e.getBoundingClientRect(), basis = S.werkzeug === "marker" ? (S.dick ? 30 : 18) : (S.dick ? 7 : 3.6);
+      aktiv = { werkzeug: S.werkzeug, farbe: FARBEN[S.farbe][1], b: basis / r.height, p: [pos(ev)] };
+      aktiv.el = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      e.append(aktiv.el); zeichneAktiv(e);
+    });
+    e.addEventListener("pointermove", ev => {
+      if (!aktiv || ev.pointerId !== id) return;
+      if (aktiv.radier) { radieren(e, ev); return; }
+      const evs = ev.getCoalescedEvents?.() || [ev];
+      evs.forEach(x => { const p = pos(x), l = aktiv.p[aktiv.p.length - 1]; if (Math.hypot(p[0] - l[0], p[1] - l[1]) > .0015) aktiv.p.push(p); });
+      zeichneAktiv(e);
+    });
+    const ende = ev => {
+      if (!aktiv || ev.pointerId !== id) return;
+      if (!aktiv.radier) { const { el: _, ...s } = aktiv; striche.get(schluessel(e)).push(s); }
+      aktiv = null; id = null; neu(e);
+    };
+    e.addEventListener("pointerup", ende); e.addEventListener("pointercancel", ende);
+    function zeichneAktiv(e) {
+      const r = e.getBoundingClientRect(), tmp = strichEl(aktiv, r.width, r.height);
+      const t = document.createElementNS("http://www.w3.org/2000/svg", "g"); t.innerHTML = tmp;
+      aktiv.el.replaceWith(t.firstChild); aktiv.el = e.lastChild;
+    }
+  }
+  /* Radierer: ganze Striche, die der Radierer berührt */
+  function radieren(e, ev) {
+    const r = e.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width, y = (ev.clientY - r.top) / r.height, liste = striche.get(schluessel(e)) || [];
+    const tol = 14 / r.height, n = liste.length;
+    const rest = liste.filter(s => !s.p.some(([px, py]) => Math.hypot((px - x) * r.width / r.height, py - y) < tol + s.b / 2));
+    if (rest.length !== n) { striche.set(schluessel(e), rest); neu(e); }
+  }
+
+  /* ---------- an/aus und Leiste ---------- */
+  function schalten(an = !S.an) {
+    S.an = an;
+    document.body.classList.toggle("kw-stift-an", an);
+    if (an) { ebenen(); zeigeLeiste(); } else leiste?.remove(), leiste = null;
+    KL.obenNeu?.();
+  }
+  function zeigeLeiste() {
+    leiste?.remove();
+    leiste = document.createElement("div"); leiste.className = "kw-stift-leiste";
+    const wz = [["stift", "Stift", "M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"], ["marker", "Marker", "M9 15l-5 5h6l2-2M9 15l7-7 3 3-7 7zM14 6l4-4 3 3-4 4"], ["radierer", "Radierer", "M8 20h12M5 15l9-9 5 5-9 9H8z"]];
+    leiste.innerHTML = `${wz.map(([k, n, d]) => `<button data-w="${k}" class="${S.werkzeug === k ? "an" : ""}" data-tip="${n}">${ic(d)}</button>`).join("")}
+      <i></i>${FARBEN.map(([n, f], i) => `<button data-f="${i}" class="farbe ${S.farbe === i ? "an" : ""}" style="--f:${f}" data-tip="${n}"><span></span></button>`).join("")}
+      <button data-d class="${S.dick ? "an" : ""}" data-tip="${S.dick ? "Dünn" : "Dick"}">${ic(S.dick ? "M5 12h14" : "M5 12h14", ` style="stroke-width:${S.dick ? 4.5 : 2}"`)}</button>
+      <i></i><button data-u data-tip="Rückgängig">${ic("M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3")}</button>
+      <button data-x data-tip="Alles löschen">${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}</button>
+      <button data-aus data-tip="Stift aus (s)">${ic("M6 6l12 12M18 6 6 18")}</button>`;
+    document.body.append(leiste);
+    leiste.onclick = ev => {
+      const b = ev.target.closest("button"); if (!b) return;
+      if (b.dataset.w) S.werkzeug = b.dataset.w;
+      else if (b.dataset.f) { S.farbe = +b.dataset.f; if (S.werkzeug === "radierer") S.werkzeug = "stift"; }
+      else if ("d" in b.dataset) S.dick = !S.dick;
+      else if ("u" in b.dataset) { const e = zuletztEbene(); if (e) { striche.get(schluessel(e))?.pop(); neu(e); } return; }
+      else if ("x" in b.dataset) { ebenen().forEach(e => { striche.set(schluessel(e), []); neu(e); }); return; }
+      else if ("aus" in b.dataset) { schalten(false); return; }
+      zeigeLeiste();
+    };
+  }
+  let letzte = null;
+  document.addEventListener("pointerup", ev => { const e = ev.target.closest?.(".kw-stift-ebene"); if (e) letzte = e; }, true);
+  const zuletztEbene = () => letzte?.isConnected ? letzte : ebenen().find(e => (striche.get(schluessel(e)) || []).length);
+
+  /* Ebenen nachziehen, wenn das Tafeltool neu zeichnet oder ein Feld seine Größe ändert */
+  let raf = 0;
+  const pruefen = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { if (!KL.aktiv) { if (S.an) schalten(false); return; } if (S.an || striche.size) ebenen(); }); };
+  new MutationObserver(pruefen).observe(document.body, { childList: true, subtree: true });
+  const ro = new ResizeObserver(es => es.forEach(x => x.target.querySelectorAll?.(":scope > .kw-stift-ebene").forEach(neu)));
+  new MutationObserver(() => $$(".kw-feld, #kwSeite").forEach(b => { if (!b._stiftRo) { b._stiftRo = 1; ro.observe(b); } })).observe(document.body, { childList: true, subtree: true });
+
+  document.addEventListener("keydown", ev => {
+    if (!KL.aktiv || ev.target.matches?.("input, textarea, select, [contenteditable]") || ev.ctrlKey || ev.altKey || ev.metaKey) return;
+    if (ev.key === "s") { ev.preventDefault(); ev.stopPropagation(); schalten(); }
+    else if (S.an && ev.key === "z") { const e = zuletztEbene(); if (e) { striche.get(schluessel(e))?.pop(); neu(e); } }
+  }, true);
+  addEventListener("hashchange", () => { if (!/^#\/klasse/.test(location.hash) && S.an) schalten(false); });
+
+  KL.stift = { schalten, get an() { return S.an; }, ic: "M4 20l4-1 11-11-3-3L5 16zM14 6l3 3" };
+})();

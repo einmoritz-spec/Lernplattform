@@ -907,3 +907,39 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
 .kw-ra-raster.zieht .kw-feld{pointer-events:none;user-select:none}
 .kw-ra-raster.zieht-c{cursor:col-resize}.kw-ra-raster.zieht-r{cursor:row-resize}
 @media (max-width:700px) and (max-aspect-ratio:1/1){.kw-ra-teiler{display:none}}
+
+/* ---------- Arbeitsblatt an der Tafel ---------- */
+.kw-blatt .kw-buehne{min-height:0}
+.kw-bl-flaeche{position:relative;flex:none;background:#fff;border-radius:clamp(8px,1.4cqmin,18px);box-shadow:0 10px 34px rgba(30,38,51,.1),0 0 0 1px var(--linie);cursor:pointer;touch-action:manipulation}
+.kw-bl-flaeche.ohne{cursor:default}
+.kw-bl-flaeche>svg,.kw-bl-loe>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.kw-bl-flaeche.papier{border-radius:4px}
+.kw-bl-loe{position:absolute;inset:0;pointer-events:none}
+.kw-bl-loe .loes-teil{opacity:0;transition:opacity .25s}
+.kw-bl-loe .loes-teil.auf{opacity:1}
+.kw-bl-stand{font:800 13.5px Nunito,sans-serif;color:var(--grau);min-width:7.5em;text-align:center;font-variant-numeric:tabular-nums}
+.kw-blatt .kw-knopf.haupt.an{background:var(--akzent-hell);color:var(--akzent)}
+.kw-rund:disabled{opacity:.35;cursor:default}
+.kw-bl-wahl .kw-bl-ganz b{color:var(--akzent)}
+.kw-bl-nix{color:var(--grau);font-weight:700}
+html.gs-dunkel .kw-bl-flaeche{box-shadow:0 10px 34px rgba(0,0,0,.4)}
+
+/* ---------- Stift ---------- */
+.kw-seite{position:relative}
+.kw-stift-ebene{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-events:none;overflow:visible}
+body.kw-stift-an .kw-stift-ebene{pointer-events:auto;cursor:crosshair;touch-action:none}
+body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mini-timer{opacity:0!important;pointer-events:none!important}
+.kw-x-stift.an{background:var(--akzent)!important;color:#fff!important}
+.kw-stift-leiste{position:fixed;z-index:75;left:max(12px,env(safe-area-inset-left));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border-radius:18px;
+  background:color-mix(in srgb,var(--karte) 94%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 10px 32px rgba(30,38,51,.16),0 0 0 1px var(--linie);animation:kwPop .16s ease-out}
+.kw-stift-leiste button{position:relative;width:40px;height:40px;border:0;border-radius:12px;background:none;display:grid;place-items:center;cursor:pointer;color:var(--grau)}
+.kw-stift-leiste button:hover{background:var(--flaeche);color:var(--tinte)}
+.kw-stift-leiste button.an{background:var(--akzent-hell);color:var(--akzent)}
+.kw-stift-leiste svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kw-stift-leiste .farbe span{width:20px;height:20px;border-radius:50%;background:var(--f);box-shadow:0 0 0 2px var(--karte)}
+.kw-stift-leiste .farbe.an{background:none}
+.kw-stift-leiste .farbe.an span{box-shadow:0 0 0 2px var(--karte),0 0 0 4px var(--f)}
+.kw-stift-leiste i{width:24px;height:1px;background:var(--linie);margin:2px 0}
+.kw-stift-leiste [data-tip]::after{top:50%;left:calc(100% + 8px);transform:translateY(-50%)}
+@media (max-width:600px){.kw-stift-leiste{top:auto;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);flex-direction:row;max-width:calc(100vw - 16px);overflow-x:auto}.kw-stift-leiste button{width:36px;height:36px;flex:none}.kw-stift-leiste i{width:1px;height:22px;margin:0 2px}.kw-stift-leiste [data-tip]::after{display:none}}
+.kw-bl-flaeche svg{fill:#16202b;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter}
