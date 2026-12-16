@@ -40,7 +40,7 @@ Object.assign(window.NACHBARN_INFO, {
   /* paar-spezifische, belegte Gründe: [Text, [[Quelle, URL], …]] */
   paar: {
     "Kartoffeln|Tomaten": ["Derselbe Pilz (Phytophthora infestans) verursacht bei Kartoffeln die Kraut- und Knollenfäule und bei Tomaten die Kraut- und Braunfäule. Er tritt zuerst an Kartoffeln auf und kann von dort auf Tomaten übergehen.",
-      [["LfL Bayern", "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/tomaten-krankheiten-schaedlinge-lfl-merkblatt.pdf"], ["LfULG Sachsen", "https://publikationen.sachsen.de/bdb/artikel/13800/documents/16041"]]],
+      [["LfL Bayern", "https://lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/tomaten-krankheiten-schaedlinge-lfl-merkblatt.pdf"], ["LfULG Sachsen", "literatur/schulgarten/lfulg-krautfaeule.pdf"]]],
     "Möhren|Zwiebeln": ["Oft heißt es, der Duft halte Möhren- und Zwiebelfliege fern. Laut Bayerischer Gartenakademie klappt diese Abwehr nur in wenigen Fällen, und die Nährstoff- und Wasseransprüche passen nicht zusammen – sie empfiehlt die Kombination nicht.",
       [["LWG Bayern", "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf"]]],
   },
