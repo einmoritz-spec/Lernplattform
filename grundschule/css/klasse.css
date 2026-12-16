@@ -999,7 +999,7 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-tm-eigen.an{background:var(--f);box-shadow:0 0 0 3px var(--karte),0 0 0 5px var(--f)}
 .kw-tm-eigen.an::after{content:""}
 .kw-tm-eigen input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;border:0;padding:0}
-.kw-tm-danach{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.kw-tm-danach{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
 .kw-tm-danach button{aspect-ratio:1;border:0;padding:2px;border-radius:12px;background:none;cursor:pointer;display:grid;place-items:center;color:var(--hell)}
 .kw-tm-danach button svg{width:100%;height:100%}
 .kw-tm-danach button.kein{background:var(--flaeche)}
@@ -1019,3 +1019,22 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-mini-timer[data-form=balken] .torte{width:1.7em;height:.55em;border-radius:99px;background:linear-gradient(90deg,var(--tf,var(--akzent)) calc(var(--a) * 100%),var(--flaeche) 0)}
 @container (max-width:640px){.kw-t-zahlen-b text{font-size:34px}}
 @media (max-width:640px){.kw-t-zahlen-b text{font-size:34px}}
+.kw-t-danach.ziel .kw-t-danach-kreis{stroke:var(--tf);stroke-width:2.2;stroke-dasharray:3.2 2.6}
+.kw-t-balken .kw-t-danach.ziel .kw-t-danach-kreis{stroke-width:5;stroke-dasharray:12 9}
+.kw-tm-slot{display:flex;margin-bottom:6px}
+.kw-tm-slot button{flex:1;justify-content:center}
+.kw-tm-mini svg{width:22px;height:22px;display:block}
+.kw-tm-mini{display:inline-flex;margin-left:2px}
+
+/* Zeit um mit Danach-Bild: große Karte links, Timer (0:00) klein rechts */
+.kw-t-jetzt{display:none}
+.kw-timer.danach-gross .kw-buehne{display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;align-content:center;justify-content:center;column-gap:clamp(24px,5cqw,90px);row-gap:clamp(8px,2cqh,20px)}
+.danach-gross .kw-t-jetzt{display:flex;grid-row:1/3;align-self:center}
+.danach-gross .kw-t-jetzt .kw-a-karte{padding-top:clamp(18px,3cqh,34px)}
+.danach-gross .kw-t-jetzt .kw-a-karte svg{width:min(calc((var(--kw-h) - 2 * var(--kw-pad)) * .5),34cqw)}
+.danach-gross .kw-t-jetzt .kw-a-karte b{font-size:clamp(24px,3.2cqw,54px)}
+.kw-timer.danach-gross .kw-t-uhr,body.kw-voll .kw-timer.danach-gross .kw-t-uhr{height:min(40cqh,28cqw);width:auto;align-self:end;justify-self:center}
+.kw-timer.danach-gross.form-balken .kw-t-uhr,body.kw-voll .kw-timer.danach-gross.form-balken .kw-t-uhr{height:auto;width:min(36cqw,560px)}
+.danach-gross .kw-t-anzeige{align-self:start}
+.danach-gross .kw-t-zahl{font-size:clamp(48px,8cqw,160px)}
+.danach-gross .kw-t-info{font-size:clamp(15px,1.4cqw,24px)}
