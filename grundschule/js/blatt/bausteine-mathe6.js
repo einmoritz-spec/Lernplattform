@@ -2,10 +2,19 @@
    Vergleichen, Überschlag, Lage, Ornament, Vergrößern, Ablesen, Kalender, Zuordnung, Römische Zahlen */
 (() => {
 "use strict";
+/* feste Texte auf dem Blatt – übersetzt in der Blattsprache (tools/sprachen_pruefen.py prüft sie) */
+AB.festeTexte = [...(AB.festeTexte || []), "Wer hat richtig gerechnet?", "Das erkläre ich:"];
 const { txt, txtBreite, satz, S, FARBE, PT, r2, baustein, lineatur, LINEATUR, mischen, zufall, umbrechen } = AB;
 const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" })[ch]);
 const L = FARBE.loes, G = FARBE.grau, T = FARBE.tinte;
 const K = c => c.size * PT; // Schrifthöhe in mm
+/* Aufgabenstellung je Aufgabe: Standardtexte werden beim Umschalten ersetzt, eigene bleiben (siehe AB.anwAbgleich) */
+const anwJe = (d, tab, k) => { if (!d.anw || Object.values(tab).includes(d.anw)) d.anw = tab[k] ?? Object.values(tab)[0]; };
+const EM_ANW = { tafel: "Ergänze die Einmaleinstafel.", zerlegen: "Zerlege die Aufgabe in Kernaufgaben. Rechne.", nachbar: "Nutze die Kernaufgabe. Rechne die Nachbaraufgaben.", alt: "Rechne." };
+const ZL_ANW = { box: "Wie viele sind versteckt? Ergänze.", tabelle: "Ergänze die Zerlegungstabelle.", fuenf: "Nutze die Fünf. Ergänze." };
+const MS_ANW = { messen: "Miss die Strecken mit dem Lineal.", zeichnen: "Zeichne die Strecken mit dem Lineal.", lineal: "Lies am Lineal ab. Worauf zeigt der Pfeil?" };
+const RW_ANW = { rechnen: "Rechne mit dem Rechenweg.", vergleichen: "Vergleiche die Rechenwege." };
+const FA_ANW = { schreiben: "Schreibe die Aufgabenfamilie auf.", ergaenzen: "Ergänze die Aufgabenfamilie." };
 const g = (x, y, inner) => `<g transform="translate(${r2(x)} ${r2(y)})">${inner}</g>`;
 const fmt = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 const hit = (i, x, y, w, h) => `<rect data-item="${i}" x="${r2(x)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" fill="#fff" fill-opacity="0"/>`;
@@ -38,7 +47,7 @@ const klassenFelder = (arr) => arr;
 baustein("einmaleins", {
   name: "Einmaleins", kat: "mathe", such: "einmaleins malaufgaben reihen malkreuz einmaleinstafel nachbaraufgaben zerlegen kernaufgaben multiplizieren",
   ic: "M5 5l5 5m0-5l-5 5M14 6h6M14 9h6M5 15h6M5 18h6M14 14l5 5m0-5l-5 5",
-  neu: () => ({ anw: "Rechne.", modus: "tafel", reihen: ["2", "3", "4", "5", "6", "7", "8", "9", "10"], n: 6, luecken: 40, items: [], blank: [] }),
+  neu: () => ({ anw: EM_ANW.tafel, modus: "tafel", reihen: ["2", "3", "4", "5", "6", "7", "8", "9", "10"], n: 6, luecken: 40, items: [], blank: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tafel", "Einmaleinstafel ergänzen"], ["zerlegen", "Aufgabe zerlegen (Kernaufgaben)"], ["nachbar", "Nachbaraufgaben"]], gen: true },
     { t: "eigen", k: "reihen", l: "Reihen", html: d => `<div class="ab-seg mehr raster" style="--sp:5" data-mehrliste="reihen">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(v => `<button data-v="${v}" class="${(d.reihen || []).map(String).includes(String(v)) ? "an" : ""}">${v}</button>`).join("")}</div>` },
     { t: "zahl", k: "luecken", l: "Lücken in der Tafel (%)", min: 10, max: 100, gen: true, wenn: d => d.modus === "tafel" },
@@ -49,6 +58,7 @@ baustein("einmaleins", {
     apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigEm)) { const m = z0.replace(/\s/g, "").match(/^(\d+)[·x×*](\d+)$/i); if (!m || +m[1] < 1 || +m[1] > 10 || +m[2] < 1 || +m[2] > 10) fehl.push(z0); else ok.push([+m[1], +m[2]]); } if (ok.length) d.items = ok; return fehl; },
   },
   gen(d) {
+    anwJe(d, EM_ANW, d.modus || "tafel");
     const re = (d.reihen && d.reihen.length ? d.reihen : [2, 3, 4, 5, 6, 7, 8, 9, 10]).map(Number);
     if (d.modus === "tafel") { const all = []; re.slice().sort((a, b) => a - b).forEach(r => { for (let k = 1; k <= 10; k++) all.push(r + "," + k); }); d.blank = mischen(all).slice(0, Math.round(all.length * (d.luecken || 40) / 100)); return; }
     const mx = d.n || 6, a = [];
@@ -156,6 +166,7 @@ baustein("zerlegen", {
     },
   },
   gen(d) {
+    anwJe(d, ZL_ANW, d.modus || "box");
     const n = d.n || 6, z = d.zahl || 8;
     if (d.modus === "fuenf") d.items = Array.from({ length: n }, () => { const t = zufall(6, 10); return [t, 5]; });
     else d.items = Array.from({ length: n }, () => { const t = d.modus === "box" ? z : z; const a = zufall(1, t - 1); return [t, a]; });
@@ -315,6 +326,7 @@ baustein("messen", {
     },
   },
   gen(d) {
+    anwJe(d, MS_ANW, d.modus || "messen");
     const st = d.genau === "mm" ? 1 : d.genau === "halb" ? 5 : 10, n = d.n || 4, a = [];
     for (let i = 0; i < n * 5 && a.length < n; i++) { const mm = (d.modus === "lineal" ? zufall(3, 14) : zufall(3, 13)) * 10 + (st < 10 ? zufall(0, 9 / st | 0) * st : 0); if (st === 5 && mm % 10 !== 0 && mm % 10 !== 5) continue; if (!a.includes(mm) && mm <= 145) a.push(mm); }
     d.items = a;
@@ -377,6 +389,7 @@ baustein("rechenwege", {
     apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigRw)) { const a = AB.leseAufgabe(z0), r = a && rwEigen(d, a.zs, a.op); if (r && typeof r !== "string") ok.push(r); else fehl.push(z0); } d.items = ok; return fehl; },
   },
   gen(d) {
+    anwJe(d, RW_ANW, d.modus || "rechnen");
     const a = [], n = d.n || 4, gr = d.bis === "1000";
     for (let i = 0; i < n * 6 && a.length < n; i++) {
       let x, y;
@@ -397,9 +410,9 @@ baustein("rechenwege", {
         const fe = d.fehler !== false ? (i % 2) : -1; let yy = y; svg += hit(i, 0, yy, c.w, 60) + txt(0, yy + 5, `${String.fromCharCode(97 + i)}) ${a} ${sym} ${b} = ${op === "plus" ? a + b : op === "minus" ? a - b : a * b}`, { ...o, b: true, farbe: "#2d6cdf" }); yy += 8;
         ws.forEach((w, k) => { const rows = wegRows(op, w, a, b).map(r => r.slice()); if (k === fe) { const last = rows[rows.length - 1]; last[4] += 10; } const kk = NAMEN2[(i * 2 + k) % 6]; let xx = 24, tx2 = ""; rows.forEach(r => { const t1 = `${fmt(r[0])} ${r[1]} ${fmt(r[2])} = ${fmt(r[4])}`; tx2 += txt(xx, yy + (bh + 3) / 2 + K(c) * .35, t1, { ...o, size: c.size * .85 }); xx += txtBreite(t1, { ...o, size: c.size * .85 }) + 9; });
           svg += S.rect(0, yy, c.w, bh + 3, { d: .3, rx: 1.5, fill: "#f8fafc" }) + txt(2.5, yy + (bh + 3) / 2 + K(c) * .35, kk + ":", { ...o, b: true, size: c.size * .85 }) + tx2; yy += bh + 5; });
-        const cw = 20; let x = 0; svg += txt(0, yy + bh * .6 + K(c) * .3, "Wer hat richtig gerechnet?", { ...o, size: c.size * .85 }); x = txtBreite("Wer hat richtig gerechnet?", { ...o, size: c.size * .85 }) + 4;
+        const cw = 20; let x = 0; const wl = AB.labelSprache(0, yy + bh * .6 + K(c) * .3, "Wer hat richtig gerechnet?", { ...o, size: c.size * .85 }, c, c.w * .45); svg += wl.svg; x = wl.w + 4;
         [NAMEN2[(i * 2) % 6], NAMEN2[(i * 2 + 1) % 6], "beide"].forEach((nm, q) => { svg += S.rect(x + q * (cw + 1.5), yy, cw, bh, { d: .3, rx: 1 }) + txt(x + q * (cw + 1.5) + cw / 2, yy + bh / 2 + K(c) * .3, nm, { ...o, size: c.size * .8, anchor: "mitte" }); const ok = fe < 0 ? 2 : (fe === 0 ? 1 : 0); if (c.loes && q === ok) svg += S.rect(x + q * (cw + 1.5) - .4, yy - .4, cw + .8, bh + .8, { farbe: L, d: .8, rx: 1.2 }); });
-        yy += bh + 3; svg += txt(0, yy + 4, "Das erkläre ich:", { ...o, size: c.size * .85, farbe: G }); const Lz = lineatur(c.lin, c.w, 1); svg += g(0, yy + 5, Lz.svg); y = yy + 5 + Lz.h + 6; });
+        yy += bh + 3; svg += AB.labelSprache(0, yy + 4, "Das erkläre ich:", { ...o, size: c.size * .85, farbe: G }, c, c.w).svg; const Lz = lineatur(c.lin, c.w, 1); svg += g(0, yy + 5, Lz.svg); y = yy + 5 + Lz.h + 6; });
       return { h: Math.max(10, y - 6), svg, br: [] };
     }
     const w = d.weg || WEGE[op][0][0], name = WEGE[op].find(x => x[0] === w)?.[1] || "";
@@ -442,6 +455,7 @@ baustein("familie", {
     apply(d) { const fehl = [], ok = []; for (const z0 of AB.eLesen.eZeilen(d.eigFam)) { const zs = (z0.match(/\d+/g) || []).map(Number); if (zs.length !== 2 || zs.some(x => x < 1) || zs[0] === zs[1]) fehl.push(z0); else ok.push([zs[0], zs[1], d.op === "mal" ? zs[0] * zs[1] : zs[0] + zs[1]]); } d.items = ok; return fehl; },
   },
   gen(d) {
+    anwJe(d, FA_ANW, d.modus || "schreiben");
     const n = d.n || 4, a = [], mx = +d.max || 20;
     for (let i = 0; i < n * 8 && a.length < n; i++) { let x, y; if (d.op === "mal") { x = nz(2, 9); y = nz(2, 9); } else { x = nz(2, mx - 3); y = nz(2, mx - x); } if (x === y || a.some(t => t[0] === x && t[1] === y || t[0] === y && t[1] === x)) continue; a.push([x, y, d.op === "mal" ? x * y : x + y]); }
     d.items = a;

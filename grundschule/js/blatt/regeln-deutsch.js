@@ -175,6 +175,8 @@ function mitRegel(b, c, r, orig) {
   const k = regelKasten(R[id], c, o), off = k.h + 3, sh = z => ({ ...z, y: (z.y || 0) + off });
   return { ...r, h: r.h + off, svg: k.svg + `<g transform="translate(0 ${r2(off)})">${r.svg}</g>`, br: (r.br || []).map(y => y + off), zonen: [...k.zonen, ...(r.zonen || []).map(sh)] };
 }
+/* Word: mit Blattsprache wie auf dem Blatt (Bild mit Textfeldern), sonst fehlt dort die Übersetzung */
+const regelUebersetzt = (rg, c) => { const L = AB.blattSprache?.(c); return !!L && [rg.titel, rg.text].some(t => t && AB.uebersetze?.(t, L.code)); };
 const wordKasten = (rg, W, farbig = true) => { const L = l => l.map(({ ziel, ...x }) => x).map(x => x.farbe ? x : { ...x, farbe: x.b ? "#7a5a00" : undefined });
   return W.kasten([W.p(L(farbLaeufe(rg.titel, farbig, false, true))), W.p(L(farbLaeufe(rg.text, farbig))), W.p(L(farbLaeufe(rg.bsp, farbig, true)))], { farbe: GELB, fill: HELL }); };
 
@@ -186,7 +188,7 @@ for (const typ of Object.keys(ZUORD)) {
   if (def.neu) { const on = def.neu; def.neu = () => ({ ...on(), wafarb: true }); }
   const orig = def.render;
   def.render = function (d, c) { return mitRegel(d, c, orig.call(this, d, c), (cc, dd) => orig.call(this, dd || d, cc)); };
-  if (def.word) { const ow = def.word; def.word = function (d, c, W) { const id = merkPos(d) && AB.regelFuer(typ, d), out = ow.call(this, d, c, W); return id ? [wordKasten(R[id], W, d.wafarb === false ? false : d.waAus?.length ? d.waAus : true), ...out] : out; }; }
+  if (def.word) { const ow = def.word; def.word = function (d, c, W) { const id = merkPos(d) && AB.regelFuer(typ, d); if (id && regelUebersetzt(R[id], c)) return null; const out = ow.call(this, d, c, W); return id ? [wordKasten(R[id], W, d.wafarb === false ? false : d.waAus?.length ? d.waAus : true), ...out] : out; }; }
 }
 
 /* ---------- Baustein „Regel“ (nur über Sammlungen erreichbar) ---------- */
@@ -196,7 +198,7 @@ baustein("regel", {
   neu: () => ({ regel: "nomen-gross", wafarb: true }),
   f: [{ t: "katwahl", k: "regel", l: "Regel", get o() { return gruppen(); } }, { t: "an", k: "wafarb", l: "Wortarten farbig" }],
   render(d, c) { const r = R[d.regel] || Object.values(R)[0]; return regelKasten(r, c, { farbig: d.wafarb !== false, aus: d.waAus }); },
-  word: (d, c, W) => [wordKasten(R[d.regel] || Object.values(R)[0], W, d.wafarb === false ? false : d.waAus?.length ? d.waAus : true)],
+  word: (d, c, W) => { const rg = R[d.regel] || Object.values(R)[0]; return regelUebersetzt(rg, c) ? null : [wordKasten(rg, W, d.wafarb === false ? false : d.waAus?.length ? d.waAus : true)]; },
 });
 
 /* Einträge für die Sammlungen („Regeln“-Ansicht je Bereich) */

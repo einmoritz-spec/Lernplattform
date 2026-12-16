@@ -57,8 +57,9 @@ baustein("kasten", {
     const st = KASTEN[d.stil] || KASTEN.merk, pad = 4, eg = st.ecke ? Math.max(8, c.size * PT * 1.7) : 0, rp = eg ? eg + 3 : 0;
     let y = pad, svg = "";
     const bg = st.fill === "none" ? "#fff" : st.fill, tf = st.farbe === FARBE.linie ? FARBE.tinte : st.farbe, zonen = [];
-    if (d.titel) { const t = satz([{ t: d.titel, b: true, farbe: tf }], { w: c.w - 2 * pad - rp, size: c.size * 1.05, fam: c.fam, lh: 1.25, x0: pad, y0: y }); svg += t.svg; zonen.push({ t: "text", k: "titel", plain: true, einzeilig: true, b: true, farbe: tf, bg, x: pad, y, w: c.w - 2 * pad, h: t.h, size: c.size * 1.05, lh: 1.25 }); y += t.h + 1; }
-    const s = satz(d.text || "", { w: c.w - 2 * pad - rp, size: c.size, fam: c.fam, lh: c.lh, x0: pad, y0: y, align: d.align });
+    // Titel und Text in der Blattsprache: übersetzt wird, was ganz im Wörterbuch steht (Merksätze, Tipps, Anleitungen); Geschichten und Wörterlisten bleiben deutsch
+    if (d.titel) { const t = AB.kopfSprache(d.titel, [{ t: d.titel, b: true, farbe: tf }], { w: c.w - 2 * pad - rp, size: c.size * 1.05, fam: c.fam, lh: 1.25, x0: pad, y0: y, farbe: tf }, c, { fett: true }); svg += t.svg; zonen.push({ t: "text", k: "titel", plain: true, einzeilig: true, b: true, farbe: tf, bg, x: pad, y, w: c.w - 2 * pad, h: t.h, size: c.size * 1.05, lh: 1.25 }); y += t.h + 1; }
+    const s = AB.zeilenSprache(d.text || "", { w: c.w - 2 * pad - rp, size: c.size, fam: c.fam, lh: c.lh, x0: pad, y0: y, align: d.align }, c);
     zonen.push({ t: "text", k: "text", bg, x: pad, y, w: c.w - 2 * pad - rp, h: Math.max(s.h, c.size * PT * c.lh), size: c.size, lh: c.lh, align: d.align });
     y += s.h + pad;
     if (eg) y = Math.max(y, eg + 5);
@@ -66,6 +67,7 @@ baustein("kasten", {
     return { h: y, svg: S.rect(.2, .2, c.w - .4, y - .4, { farbe: st.farbe, fill: st.fill, d: st.stil === "rahmen" ? .35 : .5, rx: 2.5, strich: st.strich }) + ecke + svg + s.svg, zonen };
   },
   word: (d, c, W) => {
+    if (AB.hatZeilenUebersetzung?.([d.titel, d.text], c)) return null;   // mit Übersetzung: wie auf dem Blatt (Bild mit Textfeldern)
     const st = KASTEN[d.stil] || KASTEN.merk;
     return [W.kasten([...(d.titel ? [W.p([{ t: d.titel, b: true, farbe: st.farbe }], { size: c.size * 1.05 })] : []), ...W.text(d.text, { align: d.align })], { farbe: st.farbe, fill: st.fill, strich: !!st.strich })];
   },

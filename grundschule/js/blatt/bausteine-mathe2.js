@@ -3,6 +3,8 @@
    prozessbezogen, auf mehreren Niveaus lösbar, mit Raum für Eigenproduktionen und Begründungen. */
 (() => {
 "use strict";
+/* feste Texte auf dem Blatt – übersetzt in der Blattsprache (tools/sprachen_pruefen.py prüft sie) */
+AB.festeTexte = [...(AB.festeTexte || []), "Welcher Weg ist für dich geschickter? Begründe.", "Was vermutest du: Welche Augenzahl kommt am häufigsten?", "Vergleiche mit deiner Vermutung. Was stellst du fest?", "Erkläre, warum dein Glücksrad passt.", "Wie hast du die Anzahl für Figur 10 herausgefunden? Erkläre.", "Unsere Frage:"];
 const { satz, txt, txtBreite, S, FARBE, PT, r2, zufall: z, mischen, wahl, baustein, lineatur } = AB;
 const L = FARBE.loes;
 const zahl = n => { const s = Math.abs(n).toString(); return (n < 0 ? "−" : "") + (s.length > 4 ? s.replace(/\B(?=(\d{3})+(?!\d))/g, " ") : s); };
@@ -135,7 +137,7 @@ baustein("rechenstrich", {
       br.push(y - 1);
     });
     if (d.modus === "wege") {
-      const t = satz("Welcher Weg ist für dich geschickter? Begründe.", { w: c.w, size: c.size, fam: c.fam, y0: y + 1 }), Lz = linien(c, 2);
+      const t = AB.kopfSprache("Welcher Weg ist für dich geschickter? Begründe.", null, { w: c.w, size: c.size, fam: c.fam, y0: y + 1 }, c), Lz = linien(c, 2);
       svg += t.svg + g(y + 2 + t.h, Lz.svg); y += 2 + t.h + Lz.h; br.push(y - 1);
     }
     return { h: y, svg, br };
@@ -303,7 +305,7 @@ baustein("daten", {
     let y = 0, svg = ""; const br = [];
     const umfrage = d.modus === "umfrage", kat = umfrage ? Array(+d.kategorien || 4).fill("") : d.kat, werte = umfrage ? kat.map(() => null) : d.werte;
     // Frage der Umfrage
-    if (umfrage) { const lw = txtBreite("Unsere Frage:", { ...o, b: true }) + 3, Lz = linien(c, 1, c.w - lw); svg += g(y, Lz.svg, lw) + txt(0, y + Lz.grund[0], "Unsere Frage:", { ...o, b: true }); y += Lz.h + 3; }
+    if (umfrage) { const lab = AB.labelSprache(0, 0, "Unsere Frage:", { ...o, b: true }, c, c.w * .5), lw = lab.w + 3, Lz = linien(c, 1, c.w - lw); svg += g(y, Lz.svg, lw) + AB.labelSprache(0, y + Lz.grund[0], "Unsere Frage:", { ...o, b: true }, c, c.w * .5).svg; y += Lz.h + 3; }
     else if (t.frage) { const s = satz([{ t: t.frage, b: true }], { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += s.svg; y += s.h + 2; }
     // Tabelle (Strichliste/Anzahl)
     if (d.modus !== "lesen") {
@@ -398,13 +400,13 @@ baustein("zufall", {
     const o = { fam: c.fam, size: c.size };
     let y = 0, svg = "";
     if (d.modus === "wuerfeln") {
-      const s = satz("Was vermutest du: Welche Augenzahl kommt am häufigsten?", { w: c.w, size: c.size, fam: c.fam }); svg += s.svg; y += s.h;
+      const s = AB.kopfSprache("Was vermutest du: Welche Augenzahl kommt am häufigsten?", null, { w: c.w, size: c.size, fam: c.fam }, c); svg += s.svg; y += s.h;
       const L1 = linien(c, 1); svg += g(y, L1.svg); y += L1.h + 3;
       const zh = 9, sp = [txtBreite("Augenzahl", { ...o, size: c.size * .85, b: true }) + 5, Math.min(80, c.w - 60), 22]; let xx = 0;
       ["Augenzahl", "Strichliste", "Anzahl"].forEach((n, i) => { svg += S.rect(xx, y, sp[i], zh, { fill: "#eef1f4", d: .35 }) + txt(xx + sp[i] / 2, y + 6, n, { ...o, size: c.size * .85, b: true, anchor: "mitte" }); xx += sp[i]; });
       for (let a = 1; a <= 6; a++) { const yy = y + zh * a; xx = 0; sp.forEach(w => { svg += S.rect(xx, yy, w, zh, { d: .3 }); xx += w; }); svg += S.rect(sp[0] / 2 - 3.2, yy + 1.3, 6.4, 6.4, { d: .35, rx: 1 }); const P = { 1: [[0, 0]], 2: [[-1, -1], [1, 1]], 3: [[-1, -1], [0, 0], [1, 1]], 4: [[-1, -1], [1, -1], [-1, 1], [1, 1]], 5: [[-1, -1], [1, -1], [0, 0], [-1, 1], [1, 1]], 6: [[-1, -1], [1, -1], [-1, 0], [1, 0], [-1, 1], [1, 1]] }[a]; for (const [px, py] of P) svg += S.kreis(sp[0] / 2 + px * 1.8, yy + 4.5 + py * 1.8, .55, { fill: FARBE.tinte, farbe: "none" }); }
       y += zh * 7 + 4;
-      const s2 = satz("Vergleiche mit deiner Vermutung. Was stellst du fest?", { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += s2.svg; y += s2.h;
+      const s2 = AB.kopfSprache("Vergleiche mit deiner Vermutung. Was stellst du fest?", null, { w: c.w, size: c.size, fam: c.fam, y0: y }, c); svg += s2.svg; y += s2.h;
       const L2 = linien(c, 2); svg += g(y, L2.svg); y += L2.h;
       return { h: y, svg, br: [y] };
     }
@@ -414,7 +416,7 @@ baustein("zufall", {
       const felder = Array(8).fill(null);
       svg += radSvg(c.w - 30, 30, 22, felder) + txt(c.w - 30, 60, "Glücksrad", { ...o, size: c.size * .8, anchor: "mitte", farbe: FARBE.grau });
       y = Math.max(y + 4, 64);
-      const s2 = satz("Erkläre, warum dein Glücksrad passt.", { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += s2.svg; y += s2.h;
+      const s2 = AB.kopfSprache("Erkläre, warum dein Glücksrad passt.", null, { w: c.w, size: c.size, fam: c.fam, y0: y }, c); svg += s2.svg; y += s2.h;
       const L2 = linien(c, 2); svg += g(y, L2.svg); y += L2.h;
       return { h: y, svg, br: [y] };
     }
@@ -794,7 +796,7 @@ baustein("muster", {
       const zh = 8, sw = Math.min(16, (c.w - 24) / 6); svg += S.rect(0, y, 24, zh, { fill: "#eef1f4", d: .3 }) + txt(2, y + 5.6, "Figur", { ...o, size: c.size * .85, b: true }) + S.rect(0, y + zh, 24, zh, { fill: "#eef1f4", d: .3 }) + txt(2, y + zh + 5.6, "Plättchen", { ...o, size: c.size * .85, b: true });
       [1, 2, 3, 4, 5, 10].forEach((f, i) => { const x = 24 + i * sw; svg += S.rect(x, y, sw, zh, { d: .3 }) + S.rect(x, y + zh, sw, zh, { d: .3 }) + txt(x + sw / 2, y + 5.6, String(f), { ...o, anchor: "mitte" }); if (f <= 3) svg += txt(x + sw / 2, y + zh + 5.6, String(m.n(f)), { ...o, anchor: "mitte" }); else if (c.loes) svg += txt(x + sw / 2, y + zh + 5.6, String(m.n(f)), { ...o, anchor: "mitte", farbe: L }); });
       y += 2 * zh + 4;
-      const s = satz("Wie hast du die Anzahl für Figur 10 herausgefunden? Erkläre.", { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += s.svg; y += s.h;
+      const s = AB.kopfSprache("Wie hast du die Anzahl für Figur 10 herausgefunden? Erkläre.", null, { w: c.w, size: c.size, fam: c.fam, y0: y }, c); svg += s.svg; y += s.h;
       const Lz = linien(c, 2); svg += g(y, Lz.svg); y += Lz.h;
       return { h: y, svg, br: [y] };
     }

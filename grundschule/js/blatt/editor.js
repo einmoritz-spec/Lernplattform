@@ -516,6 +516,7 @@ function migrieren(d) { // ältere Einträge (z, Lineatur „Blatt“) bleiben g
   for (const b of d.bs) {
     if (!b.id) b.id = uid();
     if (b.typ === "paeckchen" && b.art === "eigene") { b.art = "plus20"; b.eigenAn = true; } // „Eigene Aufgaben“ ist jetzt ein Schalter
+    if (b.typ === "wissen" && b.karte == null && ("thema" in b || "abschluss" in b)) b.typ = "kwl";   // „Weiß ich – will ich wissen“ hieß früher wie die Wissen-Karte
   }
 }
 
@@ -827,7 +828,7 @@ function mehrPanel(box, ed) {
   const listen = bs.map(b => B[b.typ]?.f || []);
   const gemein = (listen[0] || []).filter(f => f.k && ["wahl", "an", "zahl", "lin"].includes(f.t) && !f.wenn && typeof f.o !== "function" && listen.every(l => l.some(g => sig(g) === sig(f))));
   const genK = new Set(gemein.filter(f => f.gen).map(f => f.k));
-  const prox = new Proxy(bs[0], { set: (t, k, v) => { for (const b of bs) { b[k] = v; if (genK.has(k)) { delete b.buch; B[b.typ].gen?.(b); } } return true; } });
+  const prox = new Proxy(bs[0], { set: (t, k, v) => { for (const b of bs) { const vorher = B[b.typ]?.gen && !["anw", "frageText"].includes(k) ? JSON.parse(JSON.stringify(b)) : null; b[k] = v; AB.anwEigenMerken(b, k, v); if (genK.has(k)) { delete b.buch; B[b.typ].gen?.(b); } if (vorher && typeof v !== "number") AB.anwAbgleich(b, vorher); } return true; } });
   const alleStufen = bs.every(b => B[b.typ]?.stufen), alleBreite = bs.every(b => !B[b.typ]?.umbruch);
   const bf0 = bruch(bs[0]), gleicheBreite = bs.every(b => Math.abs(bruch(b) - bf0) < .005);
   const st0 = bs[0].stufe, gleicheStufe = bs.every(b => b.stufe === st0);
@@ -1388,7 +1389,7 @@ function presetBaustein(id) {
 const UNTER = {
   sache: [
     ["Untersuchen und Forschen", ["forscherbogen", "beobachtung", "stromkreis"]],
-    ["Ordnen und Darstellen", ["beschriften", "kreislauf", "gruppen", "venn", "wissen", "steckbrief"]],
+    ["Ordnen und Darstellen", ["beschriften", "kreislauf", "gruppen", "venn", "kwl", "steckbrief"]],
     ["Karten und Zeitleisten", ["karte", "zeitleiste"]],
     ["Zusammen leben", ["meinung"]],
   ],
@@ -3261,7 +3262,7 @@ function textDirekt(b, z, zi) {
   const qrK = $("[data-vq]", el);
   if (qrK) { qrK.onpointerdown = e => e.preventDefault(); qrK.onclick = e => { e.preventDefault(); merken(); b.vq = !b.vq; inlineZu(); geaendert(true); meldung(b.vq ? "QR-Code zum Vorlesen hinzugefügt" : "QR-Code entfernt"); }; }
   inlinePos();
-  bindeRich(ce, $(".ab-rich", el), () => { merken(true); const v = z.plain ? plainText(ce).replace(z.einzeilig ? /\n/g : /$^/, " ") : ausRich(ce); if (z.schreib) z.schreib(b, v); else b[z.k] = v; geaendert(false);
+  bindeRich(ce, $(".ab-rich", el), () => { merken(true); const v = z.plain ? plainText(ce).replace(z.einzeilig ? /\n/g : /$^/, " ") : ausRich(ce); if (z.schreib) z.schreib(b, v); else { b[z.k] = v; AB.anwEigenMerken(b, z.k, v); } geaendert(false);
     $$(`#abEig [data-k="${z.k}"], #abBand [data-k="${z.k}"]`).forEach(pf => { if (pf !== document.activeElement) { if (pf.classList.contains("ab-ce")) pf.innerHTML = zuRichHtml(b[z.k]); else pf.value = b[z.k]; } }); }, { plain: z.plain, einzeilig: z.einzeilig, fertig: true });
   ce.addEventListener("blur", () => setTimeout(() => { if (inline?.ce === ce && document.activeElement !== ce) inlineZu(); }));
   // Tabellen: Tab / Umschalt+Tab springt ins nächste bzw. vorige Feld
@@ -4043,10 +4044,14 @@ function bindeFelder(box, d, istBaustein) {
   const def = istBaustein && !wahlFrei ? B[d.typ] : null;
   const ziel = el => el.dataset.ziel === "doc" ? doc : d;
   const nachGen = (el) => { if (def?.gen && (el?.hasAttribute?.("data-gen") || el?.closest?.("[data-gen]"))) { delete d.buch; def.gen(d); } };
+  /* Aufgabentyp & Co. umgeschaltet: Aufgabenstellung und Forscherfrage passen sich an (AB.anwAbgleich); Texte und Zahlen tippen gehört nicht dazu */
+  const mitAbgleich = (el, k) => istBaustein && def?.gen && ziel(el) === d && !["anw", "frageText"].includes(k) && !el.matches?.("input[type=text], input[type=number], textarea, .ab-ce, [data-sl]");
   const setze = (el, k, v, zusammen, panelNeu) => { merken(zusammen);
+    const vorher = mitAbgleich(el, k) ? JSON.parse(JSON.stringify(d)) : null;
+    if (istBaustein && ziel(el) === d) AB.anwEigenMerken(d, k, v);
     if (k === "teileWahl") { const z = ziel(el); z.teile = v !== "aus"; if (v !== "aus") z.teileArt = v; } else ziel(el)[k] = v;
     if (k === "klasse" && !istBaustein && AB.KLASSE_BLATT?.[v]) { Object.assign(doc.s, AB.KLASSE_BLATT[v]); AB.setzeLinEigen(doc.s); }
-    if (/^lm/.test(k)) { AB.setzeLinEigen(doc.s); $$(".ab-lin button", box).forEach(bt => { const sv = bt.querySelector("svg"); if (sv) sv.outerHTML = linBild(bt.dataset.v || doc.s.lin || "2"); }); } if (k === "name" && el.dataset.ziel === "doc") { const n = $("#abName"); if (n) n.value = v; } if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); geaendert(!!panelNeu); if (!panelNeu) liveNeu(box, d); };
+    if (/^lm/.test(k)) { AB.setzeLinEigen(doc.s); $$(".ab-lin button", box).forEach(bt => { const sv = bt.querySelector("svg"); if (sv) sv.outerHTML = linBild(bt.dataset.v || doc.s.lin || "2"); }); } if (k === "name" && el.dataset.ziel === "doc") { const n = $("#abName"); if (n) n.value = v; } if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); if (vorher && AB.anwAbgleich(d, vorher)) panelNeu = true; geaendert(!!panelNeu); if (!panelNeu) liveNeu(box, d); };
   $$("input[type=text][data-k], textarea[data-k]", box).forEach(el => el.oninput = () => setze(el, el.dataset.k, el.value, true, false));
   $$("input[type=number][data-k]", box).forEach(el => el.onchange = el.oninput = () => { const v = parseFloat(el.value); if (isNaN(v)) return; setze(el, el.dataset.k, Math.max(+el.min || -1e9, Math.min(+el.max || 1e9, v)), true, false); });
   $$("input[data-sl]", box).forEach(sl => {
@@ -4080,12 +4085,12 @@ function bindeFelder(box, d, istBaustein) {
   $$("[data-mehrliste]", box).forEach(seg => seg.onclick = e => {
     const bt = e.target.closest("button"); if (!bt) return; merken();
     const k = seg.dataset.mehrliste, set = new Set(d[k] || []); set.has(bt.dataset.v) ? set.delete(bt.dataset.v) : set.add(bt.dataset.v);
-    if (!set.size) return; d[k] = [...set]; if (def?.gen) { delete d.buch; def.gen(d); } geaendert(true);
+    if (!set.size) return; const vorher = def?.gen ? JSON.parse(JSON.stringify(d)) : null; d[k] = [...set]; if (def?.gen) { delete d.buch; def.gen(d); AB.anwAbgleich(d, vorher); } geaendert(true);
   });
   $$(".ab-seg[data-stufe]", box).forEach(seg => seg.onclick = e => {
     const bt = e.target.closest("button"); if (!bt || !def?.stufen) return;
-    merken(); const v = bt.dataset.v; Object.assign(d, JSON.parse(JSON.stringify(def.stufen[v]))); d.stufe = v; d.niveau = { leicht: 1, mittel: 2, knifflig: 3 }[v];
-    delete d.buch; if (def.gen) def.gen(d); geaendert(true);
+    merken(); const v = bt.dataset.v, vorher = JSON.parse(JSON.stringify(d)); Object.assign(d, JSON.parse(JSON.stringify(def.stufen[v]))); d.stufe = v; d.niveau = { leicht: 1, mittel: 2, knifflig: 3 }[v];
+    delete d.buch; if (def.gen) def.gen(d); AB.anwAbgleich(d, vorher); geaendert(true);
   });
   $$(".ab-seg[data-breite]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); const fm = minBruch(d), v = +bt.dataset.v; d.bf = Math.max(v, fm); delete d.br; if (v < fm) meldung("Schmaler geht dieser Baustein nicht sinnvoll"); geaendert(true); });
   $$(".ab-seg[data-mehr]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d[seg.dataset.mehr] = { ...(d[seg.dataset.mehr] || {}), [bt.dataset.v]: !d[seg.dataset.mehr]?.[bt.dataset.v] }; geaendert(true); });
@@ -4123,7 +4128,7 @@ function bindeFelder(box, d, istBaustein) {
   // Auswahl mit Kategorien und Suche
   $$("[data-katwahl]", box).forEach(bt => bt.onclick = () => {
     const f = artTrennen(def?.f || [], d).find(x => x.k === bt.dataset.katwahl && x.t === "katwahl"); if (!f) return;
-    katPopup(bt, typeof f.o === "function" ? f.o(d) : f.o, d[f.k], v => { merken(); d[f.k] = v; if (f.gen && def.gen) { delete d.buch; def.gen(d); } if (istBaustein && d.typ) kopfFuerBogen(d); geaendert(true); });
+    katPopup(bt, typeof f.o === "function" ? f.o(d) : f.o, d[f.k], v => { merken(); const vorher = istBaustein && def?.gen ? JSON.parse(JSON.stringify(d)) : null; d[f.k] = v; if (f.gen && def.gen) { delete d.buch; def.gen(d); } if (vorher) AB.anwAbgleich(d, vorher); if (istBaustein && d.typ) kopfFuerBogen(d); geaendert(true); });
   });
   // Tabellenraster
   $$("[data-zelle]", box).forEach(inp => inp.oninput = () => { const [r, c] = inp.dataset.zelle.split(",").map(Number); merken(true); d.zellen[r][c] = inp.value; geaendert(false); });

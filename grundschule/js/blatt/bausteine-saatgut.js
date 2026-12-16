@@ -2,6 +2,8 @@
    Inhalte nach Lehnert / Köhler / Benkowitz (2016), Kap. 2.6 (S. 50–58) und Material 1.13. */
 (() => {
 "use strict";
+/* feste Texte auf dem Blatt – übersetzt in der Blattsprache (tools/sprachen_pruefen.py prüft sie) */
+AB.festeTexte = [...(AB.festeTexte || []), "Welcher Text passt zu welchem Bild?"];
 const { txt, txtBreite, satz, S, FARBE, PT, r2, mischen, baustein } = AB;
 const L = FARBE.loes;
 
@@ -156,7 +158,7 @@ const R = {
     });
     y = hh + s + 8;
     if (d.texte) {
-      svg += txt(0, y + fsz(c) * .6, "Welcher Text passt zu welchem Bild?", { ...o, farbe: FARBE.grau, size: c.size * .85 }); y += fsz(c) * 1.4 + 2;
+      svg += AB.labelSprache(0, y + fsz(c) * .6, "Welcher Text passt zu welchem Bild?", { ...o, farbe: FARBE.grau, size: c.size * .85 }, c, c.w).svg; y += fsz(c) * 1.4 + 2;
       d.perm2.forEach((k, j) => { const t = satz(`${BUCH[j]})  ${OKU[k][1]}`, { w: c.w - 2, ...o, x0: 0, y0: 0 }); svg += `<g transform="translate(0 ${r2(y)})">${t.svg}</g>`; y += t.h + 2.5; });
     }
     br.push(d.texte ? y : hh + s + 6);

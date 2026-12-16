@@ -24,7 +24,7 @@ ORDNUNG = re.compile(r"^(?:(?:Fall|Vergleichsstufe|Vergangenheitsform|Vergangenh
 def teilen(x):
     l = []
     for t in re.split(r"(?<=[.?!])\s+", x):
-        if l and re.search(r"\d\.$", l[-1]) and ORDNUNG.match(t): l[-1] += " " + t
+        if l and ((re.search(r"\d\.$", l[-1]) and ORDNUNG.match(t)) or re.search(r"(?:^|\s)(?:d\. h|z\. B|u\. a|o\. Ä|u\. U|bzw|ca|evtl|ggf|vgl)\.$", l[-1]) or (re.search(r"(?:^|\s)[dzuo]\.$", l[-1]) and re.match(r"(?:h|B|a|Ä|U)\.", t))): l[-1] += " " + t
         else: l.append(t)
     return l
 saetze = lambda x: [s for s in ([x] if "{" in x else []) + teilen(norm(x.replace("\\n", " "))) if s]
@@ -76,6 +76,10 @@ try:
  for(const t of AB.themenBausteine||[]) for(const e of (Array.isArray(t.eintraege)?t.eintraege:(typeof t.eintraege==='function'?t.eintraege():[]))){ const def=B[e.typ]; if(!def) continue; let b; try{ b={typ:e.typ,...(def.neu?def.neu():{}),...JSON.parse(JSON.stringify(e.d||{}))}; }catch{continue} add(b.anw); probe(e.typ,b); }
  /* feste Zeichentexte in Bausteinen (z. B. Pfeilbeschriftungen „kommt von“): als Liste AB.festeTexte angemeldet */
  for(const t of AB.festeTexte||[]) add(t);
+ /* Wissen-Karten (Titel und Erklärung; Beispiele bleiben deutsch) und „Bist du fit?“-Teilaufgaben (Duden Textaufgaben) */
+ const ohneVor=z=>AB.ohneVorsatz(z);
+ for(const w of AB.TA_WISSEN||[]){ add(w[2]); for(const z of String(w[3]).split('\n')) add(ohneVor(z)); }
+ for(const t of AB.TA_FIT||[]){ add(t[2]); for(const a of t[4]||[]) add(a[0]); }
  /* fertige Buchblätter (Duden 150 Rechenübungen): Aufträge und Merkkästen (Titel, Text, Absätze p) */
  const ohneM=t=>String(t||'').replace(/\{c\|([^}]*)\}/g,'$1').replace(/\*\*/g,'');
  for(const x of AB.DRE||[]) for(const a of x.aufgaben) add(a.d&&a.d.anw);
@@ -88,7 +92,14 @@ try:
             b = await p.chromium.launch(); pg = await b.new_page()
             await pg.goto("http://localhost:8799/grundschule/index.html#/arbeitsblatt"); await pg.wait_for_timeout(3000)
             texte = await pg.evaluate(JS)
-            r = await pg.evaluate("""async (T)=>{ await AB.sprachDatenLaden(); const out={}; for(const t of T){ if(/^Lea hat/.test(t)) continue; for(const s of t.replace(/\\s+/g,' ').trim().split(/(?<=[.?!])\\s+/).reduce((l,x)=>{ if(l.length&&/\\d\\.$/.test(l[l.length-1])&&/^(Fall|Vergleichsstufe|Vergangenheitsform|Vergangenheit|Steigerungsstufe|Person|Stelle)\\b/.test(x)) l[l.length-1]+=' '+x; else l.push(x); return l; },[])){ const w=AB.SPRACHEN.map(x=>x[0]).filter(c=>{const u=AB.uebersetze(s,c); return !u||!u.voll;}); if(w.length) out[s]=w; } } return out; }""", texte)
+            r = await pg.evaluate("""async (T)=>{ await AB.sprachDatenLaden(); const out={}; for(const t of T){ if(/^Lea hat/.test(t)) continue; for(const s of t.replace(/\\s+/g,' ').trim().split(/(?<=[.?!])\\s+/).reduce((l,x)=>{ if(l.length&&AB.satzZusammen(l[l.length-1],x)) l[l.length-1]+=' '+x; else l.push(x); return l; },[])){ const w=AB.SPRACHEN.map(x=>x[0]).filter(c=>{const u=AB.uebersetze(s,c); return !u||!u.voll;}); if(w.length) out[s]=w; } } return out; }""", texte)
+            # Merkkästen und Merkplakate aus Themen, Sammlungen und Vorlagen: Zeilen, die nur teilweise übersetzt sind (Geschichten und Wörterlisten bleiben ganz deutsch)
+            halb = await pg.evaluate(r"""()=>{ const B=AB.B, L=[]; const nimm=d=>{ if(!d) return; if(d.titel) L.push(d.titel); String(d.text||'').split('\n').forEach(z=>L.push(z)); };
+              for(const t of AB.themenBausteine||[]) for(const e of (Array.isArray(t.eintraege)?t.eintraege:[])) if(['kasten','merkplakat'].includes(e.typ)) nimm(e.d);
+              const ids=new Set(); for(const k of new Set(Object.values(B).map(d=>d.kat))){ let l=[]; try{ l=AB.bibExtra(k)||[]; }catch{} for(const g of l) for(const z of g.zeilen||[]) if(z.art==='sammlung') ids.add(z.id); }
+              for(const id of ids){ let s; try{ s=AB.sammlung(id); }catch{ continue } for(const a of s?.ansichten||[]) for(const g of a.gruppen||[]) for(const it of g.items||[]) for(const x of (it.bs||[{typ:it.typ,d:it.d}])) if(['kasten','merkplakat'].includes(x.typ)) nimm(x.d); }
+              const out={}; for(const z of L){ if(AB.zeilenUebersetzung(z,'en')) continue; const rest=AB.ohneVorsatz(z); const u=rest&&AB.uebersetze(rest,'en'); if(u&&!u.voll) out['(Merkkasten, teilweise) '+rest]=['en']; } return out; }""")
+            r.update(halb)
             await b.close(); return r
     for s, w in asyncio.run(lauf()).items(): fehlt.setdefault(s, w)
     srv.terminate()
