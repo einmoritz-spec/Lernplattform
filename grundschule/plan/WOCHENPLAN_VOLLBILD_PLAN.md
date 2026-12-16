@@ -61,3 +61,10 @@ Wochenpläne und Stationen bequem mit viel Platz bauen: alle Spalten nebeneinand
 - Auf dem Handy bleiben Drucken und Rückgängig in der Kopfzeile.
 - Tests: `tools/test/test_wochenplan_planer.py` (12 Tests: Zeilentext, Seitenleiste, Blatt-Bearbeitung, Planer, eigene Spalte, Wochen, Vorschläge, Platz, Zettel, PDF/Word, mehrere Wochen, Stationskarten).
 - Für wen: jeder Wochenplan hat `fuerKl` (z. B. 3a), `fuerArt` ("" ganze Klasse, "diff", "kind") und `fuerZus` (Stufe bzw. Name des Kindes). Das steht nicht auf dem Blatt und dient nur zum Ordnen und Drucken (`AB.planGruppe`, `AB.planGruppeDoc`, `AB.planKlassen`). Im Planer zeigt ein Knopf neben dem Titel die Angabe, das Fenster bietet „Kopie für andere Gruppe …“ an (ganzes Blatt, wahlweise mit Aufgaben oder nur mit Fächern; die Kopie öffnet gleich im Planer). Ein neuer Plan übernimmt nur die Klasse, nicht die Variante. Beim Drucken stehen die Pläne nach Gruppe sortiert; „Meine Blätter“ zeigt die Gruppe auf der Karte.
+
+## Dateinamen (PDF, Word, Druckdialog, JSON)
+- Arbeitsblatt: `Kl3 Mathe – Ordner – Titel (Fassung, Sprache, Silben) – Lösungen`. Der Ordner fällt weg, wenn er im Titel schon steckt, die Klasse oder das Fach, wenn es keine gibt.
+- Wochenplan: `Kl3a Wochenplan 2026-KW51 (differenziert, leicht)` bzw. `(Mia)`.
+- Mehrere Wochen/Gruppen: `Kl3a Wochenpläne 2026-KW51 bis KW52 (2 Fassungen)` oder `Wochenpläne 2026-KW51 – Kl2, Kl3a, Kl4a`.
+- Klassennamen: `AB.klasseNorm` macht aus „Klasse 3 A“ den Wert „3a“ und aus „1-2b“ den Wert „1/2b“; Namen wie „Igelklasse“ bleiben. `AB.klasseCode` erzeugt das Datei-Kürzel (Kl3, Kl3a, Kl1-2b), damit die Suche nach „Kl3“ alles für die dritte Klasse findet. Die Klasse steht vorn, damit die Dateien nach Klasse zusammenstehen; das Jahr steht vor der KW, damit sie zeitlich richtig sortiert sind (ISO-Jahr, z. B. 2026-KW53).
+- Beim Drucken steht der Dateiname im Seitentitel, damit „Als PDF speichern“ ihn vorschlägt.
