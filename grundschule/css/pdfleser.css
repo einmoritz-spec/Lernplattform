@@ -13,19 +13,17 @@ html.pl-auf{overflow:hidden}
 .pl-k:hover{background:var(--flaeche,#f3f0ea);color:var(--akzent)}
 .pl-zu{margin-left:4px}
 .pl-k[data-tip]::after{left:auto;right:0;transform:none}
-.pl-fl{flex:1;overflow:auto;background:#e9e7e3;outline:none;overscroll-behavior:contain;touch-action:pan-x pan-y}
+.pl-fl{flex:1;overflow:auto;background:#e9e7e3;outline:none;overscroll-behavior:contain;touch-action:pan-x pan-y;will-change:scroll-position}
 .pl-lauf{width:var(--b);margin:0 auto;padding:20px 0 40px;display:flex;flex-direction:column;gap:14px;min-width:min-content}
 .pl-lauf.doppel{width:calc(var(--b) * 2 + 16px);display:grid;grid-template-columns:var(--b) var(--b);gap:16px}
 .pl-lauf.doppel .pl-seite:first-child{grid-column:2}
-.pl-seite{position:relative;width:var(--b);aspect-ratio:1/var(--v);background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.pl-seite{position:relative;width:var(--b);aspect-ratio:1/var(--v);background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12);content-visibility:auto;contain-intrinsic-size:auto var(--b) auto calc(var(--b) * var(--v))}
 .pl-seite canvas{display:block;width:100%;height:100%}
-.pl-seite:not(.da)::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff 30%,#f4f2ee 50%,#fff 70%) 0 0/300% 100%;animation:pl-lade 1.2s linear infinite}
-@keyframes pl-lade{to{background-position:-150% 0}}
 .pl-laden{height:100%;display:grid;place-items:center}
 .pl-laden i{width:28px;height:28px;border-radius:50%;border:3px solid color-mix(in srgb,var(--akzent) 25%,transparent);border-top-color:var(--akzent);animation:pl-dreh .8s linear infinite}
 @keyframes pl-dreh{to{transform:rotate(360deg)}}
 /* die Stelle: dezent durchsichtig in der Akzentfarbe */
-.pl-mark{position:absolute;border-radius:5px;pointer-events:none;background:color-mix(in srgb,var(--akzent) 16%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--akzent) 28%,transparent);mix-blend-mode:multiply;animation:pl-mark .5s ease-out;transition:opacity .4s}
+.pl-mark{position:absolute;border-radius:5px;pointer-events:none;background:color-mix(in srgb,var(--akzent) 16%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--akzent) 28%,transparent);animation:pl-mark .5s ease-out;transition:opacity .4s}
 .pl-mark.weg{opacity:0}
 @keyframes pl-mark{from{opacity:0}}
 .pl-box{position:relative}
@@ -43,7 +41,7 @@ html.pl-auf{overflow:hidden}
 /* eigene Markierungen: wie Textmarker */
 .pl-um{position:absolute;z-index:2;pointer-events:none;background:var(--f);opacity:.55;mix-blend-mode:multiply;border-radius:2px}
 /* Suchtreffer */
-.pl-treffer{position:absolute;z-index:2;pointer-events:none;border-radius:3px;background:color-mix(in srgb,var(--akzent) 22%,transparent);mix-blend-mode:multiply}
+.pl-treffer{position:absolute;z-index:2;pointer-events:none;border-radius:3px;background:color-mix(in srgb,var(--akzent) 22%,transparent)}
 .pl-treffer.jetzt{background:color-mix(in srgb,var(--akzent) 45%,transparent);box-shadow:0 0 0 1.5px var(--akzent)}
 .pl-k[data-a=vor]::after,.pl-k[data-a=nach]::after{display:none}
 /* Suchfeld im Kopf */
