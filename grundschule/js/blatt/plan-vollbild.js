@@ -57,8 +57,9 @@ function spalten(b) {
 }
 const feld = (b, sp) => ({ k: "zeilen", n: nVon(b), sp, leerZeile: leerZeile(b) });
 
+const rid = (t, r) => t?.[AB.PLAN_ID] || r;   // Zeilen-Kennung (Zettel bleiben an der Aufgabe)
 function zelle(s, t, r) {
-  const v = t[s.i] ?? "", ph = esc(s.l), I = IC(), id = r == null ? "" : ` id="pvc-${r}-${s.i}"`;
+  const v = t[s.i] ?? "", ph = esc(s.l), I = IC(), id = r == null ? "" : ` id="pvc-${rid(t, r)}-${s.i}"`;
   if (s.art === "pw") { const w = istWahl(v); return `<div class="pv-c mitte"${id}><button tabindex="-1" class="ab-zl-pw${w ? " w" : ""}" data-pw="${s.i}" data-tip="${w ? "Wahlaufgabe" : "Pflichtaufgabe"}">${w ? I.wahl : I.pflicht}</button></div>`; }
   if (s.art === "box") return `<div class="pv-c mitte"${id}><span class="pv-box" data-tip="Kästchen zum Ankreuzen"></span></div>`;
   if (s.art === "soz") return `<div class="pv-c"${id}><div class="ab-zl-soz" data-soz="${s.i}">${SOZ.map(([k, n]) => `<button tabindex="-1" data-v="${(v || "") === k ? "" : k}" class="${(v || "") === k ? "an" : ""}" data-tip="${n}">${AB.zeilenSym(k)}</button>`).join("")}</div></div>`;
@@ -70,7 +71,7 @@ function zelle(s, t, r) {
   }
   return `<div class="pv-c${s.art === "zahl" ? " mitte" : ""}"${id}><input type="text" class="ab-zl-in${s.art === "zahl" ? " zahl" : ""}" data-sp="${s.i}" placeholder="${ph}" value="${esc(v)}" ${s.art === "zahl" ? 'inputmode="numeric"' : ""} autocomplete="off"></div>`;
 }
-const zeileHtml = (sp, t, r, mitNr = true) => `<div class="ab-zl-z pv-z" data-r="${r}" id="pvz-${r}"><span class="ab-zl-griff" data-tip="Ziehen zum Umsortieren">${IC().griff}</span>${mitNr ? `<span class="pv-nr">${r + 1}</span>` : ""}${sp.map(s => zelle(s, t, r)).join("")}
+const zeileHtml = (sp, t, r, mitNr = true) => `<div class="ab-zl-z pv-z" data-r="${r}" id="pvz-${rid(t, r)}"><span class="ab-zl-griff" data-tip="Ziehen zum Umsortieren">${IC().griff}</span>${mitNr ? `<span class="pv-nr">${r + 1}</span>` : ""}${sp.map(s => zelle(s, t, r)).join("")}
   <div class="pv-akt"><button tabindex="-1" data-kopie data-tip="Duplizieren">${IC().kopie}</button><button tabindex="-1" data-weg data-tip="Löschen">${IC().muell}</button></div></div>`;
 
 /* ---------- Gerüst ---------- */
@@ -158,14 +159,14 @@ function kartenHtml(b) {
   const sp = [{ i: 0, art: "text", l: "Station", haupt: true, vor: "station", w: "1fr" }, { i: 1, art: "pw", l: "", w: "34px" }];
   return `<div class="pv-haupt karten" id="pvKarten">
     <aside class="pv-stliste"><span class="pv-lbl">Stationen</span>
-      <div class="ab-zl pv-zl" data-zeilen="zeilen"><div class="ab-zl-liste">${R.map((z, r) => `<div class="ab-zl-z pv-st${r === a ? " aktiv" : ""}" data-r="${r}" id="pvst-${r}"><span class="ab-zl-griff">${IC().griff}</span><span class="pv-stnr">${r + 1}</span>${sp.map(s => zelle(s, z)).join("")}</div>`).join("")}</div>
+      <div class="ab-zl pv-zl" data-zeilen="zeilen"><div class="ab-zl-liste">${R.map((z, r) => `<div class="ab-zl-z pv-st${r === a ? " aktiv" : ""}" data-r="${r}" id="pvst-${rid(z, r)}"><span class="ab-zl-griff">${IC().griff}</span><span class="pv-stnr">${r + 1}</span>${sp.map(s => zelle(s, z, r)).join("")}</div>`).join("")}</div>
         <button class="ab-zl-neu pv-neu" data-neu>${ic("plus", 15)}Station</button></div>
       <span class="pv-lbl" style="margin-top:14px">Karten auf dem Blatt</span>
       ${sk ? `<div class="pv-seg klein" data-pv-groesse><button data-v="halb" class="${halb ? "an" : ""}">½ Seite</button><button data-v="ganz" class="${halb ? "" : "an"}">Ganze Seite</button></div>`
         : `<button class="pv-knopf" data-pv="kartenDazu">${ic("plus", 15)}Stationskarten aufs Blatt</button>`}
     </aside>
     <section class="pv-kmitte">
-      ${R.length ? `<div class="pv-karte${halb ? "" : " ganz"}" data-karte="${a}" id="pvKarte-${a}">
+      ${R.length ? `<div class="pv-karte${halb ? "" : " ganz"}" data-karte="${a}" id="pvKarte-${rid(t, a)}">
         <div class="pv-k-kopf"><span class="pv-k-nr">${a + 1}${istWahl(t[1]) ? `<i>${IC().wahl}</i>` : ""}</span>
           <input class="pv-k-titel" data-kf="0" value="${esc(t[0])}" placeholder="Name der Station" spellcheck="true">
           <div class="pv-k-soz">${SOZ.map(([k, n]) => `<button data-ksoz="${(t[4] || "") === k ? "" : k}" class="${(t[4] || "") === k ? "an" : ""}" data-tip="${n}">${AB.zeilenSym(k)}</button>`).join("")}</div></div>
@@ -174,7 +175,7 @@ function kartenHtml(b) {
         <div class="pv-k-fuss"><label>${AB.zeilenSym("material")}<input data-kf="3" value="${esc(t[3])}" placeholder="Material"></label>
           <label class="zeit">${AB.zeilenSym("zeit")}<input data-kf="5" value="${esc(t[5])}" placeholder="–" inputmode="numeric"><span>Min.</span></label></div>
       </div>` : `<p class="pv-leer">Noch keine Station – links eine anlegen</p>`}
-      <div class="pv-daumen">${R.map((z, r) => `<button class="pv-dm${r === a ? " an" : ""}" data-dm="${r}" id="pvdm-${r}"><span>${r + 1}</span><b>${esc(z[0] || "…")}</b><i></i></button>`).join("")}
+      <div class="pv-daumen">${R.map((z, r) => `<button class="pv-dm${r === a ? " an" : ""}" data-dm="${r}" id="pvdm-${rid(z, r)}"><span>${r + 1}</span><b>${esc(z[0] || "…")}</b><i></i></button>`).join("")}
         <button class="pv-dm lz" data-pv-ansicht-zu="liste"><span>${ic("liste", 13)}</span><b>Laufzettel</b><i></i></button></div>
     </section></div>`;
 }
@@ -182,6 +183,7 @@ function kartenHtml(b) {
 /* ---------- Zeichnen ---------- */
 function bauen() {
   const b = B(); if (!b) { zu(); return; }
+  if (AB.planIds?.(b)) W.ctx.geaendert(false);   // neue Zeilen bekommen ihre Kennung (ohne Rückgängig-Schritt)
   const karten = !wp(b) && W.ansicht === "karten";
   W.wurzel.className = `pv${W.speicher ? " mit-speicher" : ""}${W.vorschauAn ? " vorschau-an" : ""}${karten ? " ist-karten" : ""}${innerWidth < 1000 ? " schmal" : ""}`;
   W.wurzel.innerHTML = kopfHtml(b) + (karten ? kartenHtml(b)
@@ -224,8 +226,14 @@ function platzPruefen(L) {
     const klon = fn => { const c = JSON.parse(JSON.stringify(d)); fn(c); return c; }, gut = m => m.seiten <= 1 && !m.eng;
     const vor = [];
     if (!jetzt.quer) { const q = messen(klon(c => formatSetzen(c, "quer"))); if (gut(q) || (jetzt.eng && !q.eng && q.seiten <= jetzt.seiten)) vor.push({ a: "quer", t: "Querformat", gut: gut(q) }); }
-    const g0 = +d.s.groesse || 15;
-    for (let g = g0 - 1; g >= Math.max(10, g0 - 5); g--) { if (gut(messen(klon(c => { c.s.groesse = g; })))) { vor.push({ a: "schrift", g, t: `Schrift ${g} statt ${g0}`, gut: true }); break; } }
+    // weniger leere Zeilen: so wenige wie nötig weglassen
+    const l0 = +B().leer || 0;
+    if (jetzt.seiten > 1 && l0 > 0) for (let l = l0 - 1; l >= 0; l--) { if (gut(messen(klon(c => { c.bs.find(y => y.id === W.id).leer = l; })))) { vor.push({ a: "leer", g: l, t: l ? `Nur ${l} leere ${l === 1 ? "Zeile" : "Zeilen"}` : "Ohne leere Zeilen", gut: true }); break; } }
+    // kleinere Schrift: zuerst nur im Plan (Faktor fs am Baustein), sonst fürs ganze Blatt
+    const g0 = +d.s.groesse || 15, fs0 = +B().fs || 1, gJetzt = Math.round(g0 * fs0);
+    const imPlan = (c, g) => { const x = c.bs.find(y => y.id === W.id); x.fs = Math.round(g / g0 * 1000) / 1000; };
+    for (let g = gJetzt - 1; g >= Math.max(10, gJetzt - 5); g--) { if (gut(messen(klon(c => imPlan(c, g))))) { vor.push({ a: "plan", g, t: `Schrift ${g} im Plan`, gut: true }); break; } }
+    if (!vor.some(v => v.a === "plan")) for (let g = g0 - 1; g >= Math.max(10, g0 - 5); g--) { if (gut(messen(klon(c => { c.s.groesse = g; })))) { vor.push({ a: "schrift", g, t: `Schrift ${g} fürs ganze Blatt`, gut: true }); break; } }
     const was = jetzt.seiten > 1 ? `Der Plan läuft über ${jetzt.seiten} Seiten` : "Die Aufgaben-Spalte wird sehr schmal";
     box.innerHTML = `<span>${ic("blatt", 16)}${was}</span><div class="pv-sp"></div>${vor.map(v => `<button data-platz="${v.a}" data-g="${v.g || ""}">${v.t}</button>`).join("") || `<small>${jetzt.seiten > 1 ? "Passt auch mit kleinerer Schrift nicht – weniger Zeilen oder eine zweite Seite" : "Weniger Spalten helfen"}</small>`}`;
     box.hidden = false;
@@ -291,7 +299,12 @@ function klick(e) {
   const ans = nah("[data-pv-ansicht] [data-v]") || nah("[data-pv-ansicht-zu]"); if (ans) { W.ansicht = ans.dataset.v || ans.dataset.pvAnsichtZu; return bauen(); }
   const gr = nah("[data-pv-groesse] [data-v]"); if (gr) { W.ctx.merken(); stationskarten(b).forEach(x => { x.hoehe = gr.dataset.v; }); return geaendert(true); }
   const dm = nah("[data-dm]"); if (dm) return karteWaehlen(+dm.dataset.dm);
-  const pl = nah("[data-platz]"); if (pl) { W.ctx.merken(); const d = doc(); if (pl.dataset.platz === "quer") formatSetzen(d, "quer"); else d.s.groesse = +pl.dataset.g; W.ctx.meldung?.(pl.dataset.platz === "quer" ? "Querformat – Strg+Z macht es rückgängig" : `Schrift ${pl.dataset.g} für das ganze Blatt – Strg+Z macht es rückgängig`); return geaendert(true); }
+  const pl = nah("[data-platz]"); if (pl) {
+    W.ctx.merken(); const d = doc(), w = pl.dataset.platz, g = +pl.dataset.g;
+    if (w === "quer") formatSetzen(d, "quer"); else if (w === "leer") b.leer = g; else if (w === "plan") b.fs = Math.round(g / (+d.s.groesse || 15) * 1000) / 1000; else d.s.groesse = g;
+    W.ctx.meldung?.((w === "quer" ? "Querformat" : w === "leer" ? (g ? `Nur ${g} leere Zeilen` : "Ohne leere Zeilen") : w === "plan" ? `Schrift ${g} im Plan` : `Schrift ${g} für das ganze Blatt`) + " – Strg+Z macht es rückgängig");
+    return geaendert(true);
+  }
   const ks = nah("[data-ksoz]"); if (ks) { kartenFeld(b, 4, ks.dataset.ksoz, true); return; }
   const fb = nah("[data-fach]"); if (fb) { W.fach = fb.dataset.fach; return bauen(); }
   const it = nah("[data-sp-it]"); if (it && W.gezogen) { W.gezogen = false; return; }
@@ -396,9 +409,44 @@ function spaltenPop(knopf) {
   });
 }
 function druckPop(knopf) {
-  auswahlPop(knopf, `<button data-w="drucken"><b>${ic("drucker", 15)} Drucken</b><small>Strg+P</small></button><button data-w="pdf"><b>${ic("pdf", 15)} Als PDF</b></button><button data-w="word"><b>${ic("word", 15)} Als Word-Datei</b></button>`, w => {
+  const b = B(), mehr = wp(b) && AB.planWoche.liste(b).length;
+  auswahlPop(knopf, `<button data-w="drucken"><b>${ic("drucker", 15)} Drucken</b><small>Strg+P</small></button><button data-w="pdf"><b>${ic("pdf", 15)} Als PDF</b></button><button data-w="word"><b>${ic("word", 15)} Als Word-Datei</b></button>
+    ${mehr ? `<button data-w="wochen"><b>${ic("verlauf", 15)} Mehrere Wochen …</b><small>drucken oder als PDF</small></button>` : ""}`, w => {
+    if (w === "wochen") return wochenDruckPop(knopf);
     if (w === "drucken") W.ctx.drucken?.("blatt"); else W.ctx.exportieren?.(w, "blatt");
   });
+}
+/* mehrere Wochen auf einmal: je gewählter Woche das Blatt mit deren Liste, hintereinander */
+function wochenDruckPop(knopf) {
+  $(".pv-pop")?.remove();
+  const b = B(), jetzt = AB.planWoche.iso(AB.planWoche.montag(b));
+  const alle = [{ k: jetzt, text: b.woche || AB.planWoche.text(AB.planWoche.montag(b)) }, ...AB.planWoche.liste(b)].sort((x, y) => x.k.localeCompare(y.k));
+  const pop = document.createElement("div"); pop.className = "pv-pop pv-wpop";
+  pop.innerHTML = `<span class="pv-lbl">Wochen drucken</span>${alle.map(x => `<label class="pv-wk"><input type="checkbox" value="${x.k}" ${x.k >= jetzt ? "checked" : ""}><span>${esc(x.text)}</span></label>`).join("")}
+    <div class="pv-wk-knoepfe"><button class="pv-knopf" data-w="pdf">${ic("pdf", 15)}PDF</button><button class="pv-fertig" data-w="drucken">${ic("drucker", 15)} Drucken</button></div>`;
+  document.body.appendChild(pop);
+  const r = knopf.getBoundingClientRect(); pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, r.right - pop.offsetWidth)) + "px"; pop.style.top = r.bottom + 6 + "px";
+  const zuP = () => { pop.remove(); document.removeEventListener("pointerdown", aussen, true); };
+  const aussen = e => { if (!pop.contains(e.target)) zuP(); };
+  pop.onclick = e => {
+    const w = e.target.closest("[data-w]")?.dataset.w; if (!w) return;
+    const keys = $$("input:checked", pop).map(i => i.value); if (!keys.length) return;
+    zuP();
+    const seiten = wochenSeiten(keys);
+    if (w === "drucken") W.ctx.drucken?.("blatt", seiten); else W.ctx.exportieren?.("pdf", "blatt", seiten);
+  };
+  setTimeout(() => document.addEventListener("pointerdown", aussen, true));
+}
+function wochenSeiten(keys) {
+  const d = doc(), b = B(), jetzt = AB.planWoche.iso(AB.planWoche.montag(b)), out = { svgs: [], dims: [] };
+  keys.forEach((k, n) => {
+    const c = JSON.parse(JSON.stringify(d)), x = c.bs.find(y => y.id === W.id);
+    if (k !== jetzt) { const p = b.plaene?.[k]; if (!p) return; x.zeilen = p.zeilen; if (p.leer !== undefined) x.leer = p.leer; const [j, m, t] = k.split("-").map(Number); x.woche = AB.planWoche.text(new Date(j, m - 1, t)); }
+    const L = AB.layout(c, { loes: false });
+    L.seiten.forEach(p => { out.svgs.push(AB.seiteSvg(L, p, c, { id: "w" + n + "s" + p.nr })); out.dims.push([p.W || L.W, p.H || L.H]); });
+    out.W = L.W; out.H = L.H;
+  });
+  return out;
 }
 
 /* ---------- Aufgabenspeicher: an eine Stelle der Liste ziehen ---------- */

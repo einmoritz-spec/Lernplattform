@@ -142,7 +142,7 @@ function binden(el, d, f, o) {
     if (b.hasAttribute("data-voll")) return o.vollbild?.();
     const zEl = b.closest(".ab-zl-z"); if (!zEl) return; const r0 = +zEl.dataset.r;
     if (b.hasAttribute("data-weg")) return loesche(r0);
-    if (b.hasAttribute("data-kopie")) return struktur(r => { r.splice(r0 + 1, 0, [...r[r0]]); remap(x => x > r0 ? x + 1 : x); }, { r: r0 + 1, sp: hauptSp, ende: true });
+    if (b.hasAttribute("data-kopie")) return struktur(r => { const k = Array.from(r[r0], v => v ?? ""); if (AB.PLAN_ID != null && k.length > AB.PLAN_ID) k[AB.PLAN_ID] = ""; r.splice(r0 + 1, 0, k); remap(x => x > r0 ? x + 1 : x); }, { r: r0 + 1, sp: hauptSp, ende: true });
     if (b.hasAttribute("data-auf")) { offen.has(r0) ? offen.delete(r0) : offen.add(r0); zEl.classList.toggle("offen"); b.dataset.tip = offen.has(r0) ? "Zuklappen" : "Mehr"; zEl.querySelectorAll("textarea").forEach(wachsen); return; }
     if (b.dataset.pw != null) return struktur(r => { const i = +b.dataset.pw; r[r0][i] = istWahl(r[r0][i]) ? "P" : "W"; });
     const soz = b.closest("[data-soz]"); if (soz) return struktur(r => { r[r0][+soz.dataset.soz] = b.dataset.v; spalteAn(+soz.dataset.soz, b.dataset.v); });
