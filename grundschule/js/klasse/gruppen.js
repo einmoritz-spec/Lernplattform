@@ -9,6 +9,8 @@
   const TIERE = ["Igel", "Füchse", "Eulen", "Bienen", "Frösche", "Hasen", "Dachse", "Spechte", "Rehe", "Mäuse", "Biber", "Otter"];
   const MISCH = [["zufall", "Zufällig", "Ohne Niveaus"], ["gemischt", "Gemischt", "Stärkere und schwächere Kinder in jeder Gruppe – alle Gruppen etwa gleich stark"],
     ["aehnlich", "Ähnlich stark", "Kinder mit ähnlichem Niveau zusammen"], ["helfer", "Helfer-Paare", "Je ein stärkeres mit einem schwächeren Kind"]];
+  /* Würfel statt „Zufällig“: abgerundetes Quadrat mit fünf Augen */
+  const WUERFEL = '<rect x="3.5" y="3.5" width="17" height="17" rx="4.2"/>' + [[8.4, 8.4], [15.6, 8.4], [12, 12], [8.4, 15.6], [15.6, 15.6]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.55" fill="currentColor" stroke="none"/>`).join("");
   let el, warnungen = [], zieh = null;
   const E = () => einst("gruppen", { art: "groesse", groesse: 4, anzahl: 6, rest: "gross", misch: "zufall", spalte: "allg", namen: "nummer", nichtWieder: true });
 
@@ -196,7 +198,7 @@
       </div>
       <div class="kw-dock">
         <div class="kw-seg" id="kwGArt">${[2, 3, 4, 5].map(s => `<button data-s="${s}" class="${e.art === "groesse" && e.groesse === s ? "an" : ""}">${["", "", "Paare", "Dreier", "Vierer", "Fünfer"][s]}</button>`).join("")}<button data-s="anz" class="${e.art === "anzahl" ? "an" : ""}">${e.art === "anzahl" ? `<span class="kw-g-anz"><i data-d="-1">−</i>${e.anzahl} Gruppen<i data-d="1">+</i></span>` : "Anzahl"}</button></div>
-        <div class="kw-seg" id="kwGMisch">${MISCH.map(([m, t, tip]) => `<button data-m="${m}" class="${e.misch === m ? "an" : ""}" data-tip="${tip}" ${m === "helfer" && !(e.art === "groesse" && e.groesse === 2) ? "hidden" : ""}>${t}</button>`).join("")}</div>
+        <div class="kw-seg" id="kwGMisch">${MISCH.map(([m, t, tip]) => `<button data-m="${m}" class="${e.misch === m ? "an" : ""}${m === "zufall" ? " kw-g-wuerfel" : ""}" data-tip="${m === "zufall" ? "Zufällig – " + tip.toLowerCase() : tip}" aria-label="${t}" ${m === "helfer" && !(e.art === "groesse" && e.groesse === 2) ? "hidden" : ""}>${m === "zufall" ? ic(WUERFEL) : t}</button>`).join("")}</div>
         <button class="kw-knopf haupt gross" id="kwGLos">${ic("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}${n ? "Neu bilden" : "Gruppen bilden"}</button>
         <div class="kw-dock-gruppe">
           <button class="kw-rund" id="kwGTeams" data-tip="Feste Teams">${ic("M6 3h12v18l-6-4-6 4z")}</button>
