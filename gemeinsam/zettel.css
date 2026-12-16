@@ -145,7 +145,7 @@ body.ab-dunkel .zt-tip{background:rgba(40,44,52,.94);color:#c3c7ce}
 .zt:not(.aktiv) .zt-text{display:none}
 .zt-z{min-height:1.38em}
 .zt-li,.zt-nr{display:flex;align-items:flex-start;gap:.42em}
-.zt-li>span,.zt-nr>span:last-child{flex:1;min-width:0}
+.zt-li>span:last-child,.zt-nr>span:last-child{flex:1;min-width:0}
 .zt-zahl-li{flex:none;min-width:1.05em;color:rgba(59,52,19,.72);font-variant-numeric:tabular-nums}
 .zt-cb{position:relative;flex:none;width:.8em;height:.8em;margin-top:.3em;padding:0;border-radius:3px;box-shadow:inset 0 0 0 1.3px rgba(60,50,10,.42);background:rgba(255,255,255,.35)!important;cursor:pointer;transition:background-color .12s,box-shadow .12s}
 .zt-cb:hover{box-shadow:inset 0 0 0 1.3px rgba(60,50,10,.7)}

@@ -128,6 +128,9 @@
       const cont = idVorfahr(hit);
       ziel = boxVon(hit);
       if (!ziel || !cont.contains(ziel) || ziel.matches(LAYOUT)) ziel = blockNahe(cont, x, y) || cont; // nur im Leerraum: der Kasten daneben
+      /* liegt der Punkt außerhalb eines abschneidenden Rahmens dieses Kastens, würde der Zettel dort nie sichtbar – dann an den Seitenbereich */
+      const ausserhalb = el => { let p = el.parentElement; while (p && p !== cont.parentElement && p !== document.body) { const st = getComputedStyle(p); if (/(auto|scroll|hidden|clip)/.test(st.overflowX + st.overflowY)) { const q = p.getBoundingClientRect(); if (x < q.left || x > q.right || y < q.top || y > q.bottom) return true; } p = p.parentElement; } return false; };
+      if (ziel !== cont && ausserhalb(ziel)) ziel = cont;
       base = idVorfahr(ziel);
       const p = pfad(base, ziel);
       a = { k: "el", r: "", base: "#" + CSS.escape(base.id), p, tx: p.length ? abdruck(ziel) : null, tag: ziel.tagName.toLowerCase() };
@@ -163,9 +166,11 @@
     }
     if (a.r === "*") return { g: "Menü", d: txt(ziel).slice(0, 50) };
     const fach = txt($("#reiter a.aktiv, #tabs .active")), titel = txt($("#haupt h1") || $("#haupt .bereich-titel h2") || $("main h1"));
+    /* Kästen mit Überschrift heißen wie ihre Überschrift; Bilder nach ihrem Alternativtext */
+    const nameVon = el => txt(el.querySelector?.("h1, h2, h3, h4, strong")) || (el.innerText || "").replace(/\s+/g, " ").trim() || el.getAttribute?.("alt") || el.getAttribute?.("aria-label") || "";
     const abs = ziel.closest(".abschnitt");
     const absName = abs ? txt(abs.querySelector("h2")) : "";
-    return { g: [fach, titel].filter(Boolean).join(" › ") || "Startseite", d: [absName, a.p.length ? "neben " + kurz(txt(ziel)) : ""].filter(Boolean).join(" · ") || "auf der Seite" };
+    return { g: [fach, titel].filter(Boolean).join(" › ") || "Startseite", d: [absName, a.p.length && nameVon(ziel) ? "neben " + kurz(nameVon(ziel)) : ""].filter(Boolean).join(" · ") || "auf der Seite" };
   }
 
   const vollbild = () => ({ left: 0, top: 0, width: document.documentElement.clientWidth, height: window.innerHeight });
@@ -291,8 +296,12 @@
     const mess = (klein, breite) => {
       m.style.font = klein ? "12px/1.32 Andika,Nunito,sans-serif" : "14px/1.38 Andika,Nunito,sans-serif";
       m.style.width = breite ? breite + "px" : "max-content"; m.style.maxWidth = breite ? "" : "260px";
+      /* Größe muss für beide Ansichten passen: Rohtext beim Schreiben und Ansicht mit Kästchen/Nummern */
       m.textContent = (n.t || "") + "\u200b";
-      return m.getBoundingClientRect();
+      const roh = m.getBoundingClientRect();
+      m.innerHTML = ansichtHtml(n.t, false);
+      const an = m.getBoundingClientRect();
+      return { width: Math.max(roh.width, an.width), height: Math.max(roh.height, an.height) };
     };
     let w = n.w;
     if (!n.wFest) {
@@ -485,7 +494,14 @@
       const neu = ankerBei(l + 2, t + 2);
       if (neu) { const r = neu.ziel.getBoundingClientRect(); neu.a.fx = (l - r.left) / (r.width || 1); neu.a.fy = (t - r.top) / (r.height || 1); n.a = neu.a; n.wo = woVon(neu.a, neu.ziel); n.h_ = sprung(neu.a); n.weg = false; }
     }
-    speichern(true); zeichne(); seiteNeu();
+    zeichne();
+    /* Sicherheitsnetz: ist der Zettel nach dem Lösen nirgends sichtbar, klebt er am Seitenbereich genau an dieser Stelle */
+    if (!n.fest && ![...doms.values()].some(x => x.dataset.id === n.id && !x.hidden)) {
+      const base = $("#haupt, #main, #ansicht, main[id]") || document.body, r = base.getBoundingClientRect();
+      n.a = { k: "el", r: rk(), base: base.id ? "#" + CSS.escape(base.id) : "body", p: [], tx: null, tag: base.tagName.toLowerCase(), fx: (l - r.left) / (r.width || 1), fy: (t - r.top) / (r.height || 1) };
+      n.wo = woVon(n.a, base); n.h_ = sprung(n.a); n.weg = false; zeichne();
+    }
+    speichern(true); seiteNeu();
     const dd = [...doms.values()].find(x => x.dataset.id === n.id && !x.hidden);
     if (dd) { dd.classList.remove("geheftet"); void dd.offsetWidth; if (n.fest) dd.classList.add("geheftet"); }
   }
