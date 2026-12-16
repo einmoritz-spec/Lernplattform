@@ -45,7 +45,9 @@ const lochVon = (n, a) => { let k = Math.round(n * a); if ((n - k) % 2) k++; ret
    Geprüft mit allen Symbolen und verschiedenen Adressen mit ZXing (Android-Scanner) und OpenCV – scharf, klein, unscharf,
    verrauscht und schräg: liest so gut wie der Code ohne Feld. (Das alte zbar stolpert über große Umriss-Symbole.)
    Die Ecken gehen nicht – dort sitzen die drei Suchmuster, ohne die kein Handy den Code findet. */
-AB.qrPlan = (text, mitSym) => {
+/* zu viel Text für einen Code (die Bibliothek wirft dann einen Fehler): null */
+AB.qrPlan = (text, mitSym) => { try { return qrPlan(text, mitSym); } catch { return null; } };
+const qrPlan = (text, mitSym) => {
   if (!text) return null;
   if (!mitSym) { const m = qrMatrix(text); return m && { m, loch: null, platz: lochVon(m.length, .24) }; }
   let m = matrix(text, "H"), a = .26;
@@ -121,7 +123,11 @@ baustein("qr", {
   render(d, c) {
     const g = Math.max(15, Math.min(70, d.groesse || 28)), xx = d.align === "mitte" ? (c.w - g) / 2 : d.align === "rechts" ? c.w - g : 0;
     const text = inhalt(d), sym = d.qrSym && AB.SYM?.[d.qrSym] ? d.qrSym : null, plan = text && AB.qrPlan(text, !!sym);
-    let svg = plan ? AB.qrSvg(plan, xx, 0, g, sym) : S.rect(xx, 0, g, g, { farbe: FARBE.hell, strich: "2 1.5", fill: "#f7f8fa" });
+    // Punkte unter 0,3 mm liest kaum ein Handy: dann lieber sagen, dass der Text zu lang ist
+    const zuLang = text && (!plan || g / (plan.m.length + 2 * RAND) < .3);
+    let svg = plan && !zuLang ? AB.qrSvg(plan, xx, 0, g, sym) : S.rect(xx, 0, g, g, { farbe: FARBE.hell, strich: "2 1.5", fill: "#f7f8fa" });
+    if (zuLang) { const re = d.align !== "rechts", w = Math.max(30, re ? c.w - xx - g - 4 : xx - 4);
+      svg += satz("Zu viel Text für einen QR-Code – bitte kürzen oder den Code größer machen.", { w, size: c.size * .7, fam: c.fam, x0: re ? xx + g + 4 : 0, y0: g / 2 - 3, farbe: FARBE.grau }).svg; }
     let h = g;
     const unter = d.unter || "";
     if (unter) { const s = satz(unter, { w: Math.max(g, 40), size: c.size * .8, fam: c.fam, align: d.align === "rechts" ? "rechts" : d.align === "mitte" ? "mitte" : "links", x0: d.align === "rechts" ? c.w - Math.max(g, 40) : d.align === "mitte" ? (c.w - Math.max(g, 40)) / 2 : 0, y0: g + 1.5 }); svg += s.svg; h += s.h + 1.5; }
