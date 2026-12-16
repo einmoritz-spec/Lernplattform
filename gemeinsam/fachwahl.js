@@ -24,14 +24,21 @@
     const rest = q.toString();
     history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
   }
+  // Geteilte Einzelwerkzeuge (Tafeltool …/grundschule/?tafel, geteiltes Arbeitsblatt) öffnen auch auf gesperrten Geräten –
+  // sie zeigen nur dieses eine Werkzeug, ohne Portal und ohne Fachwechsel, die Sperre bleibt sonst bestehen.
+  const einzeltool = () => {
+    if (fach !== 'grundschule') return false;
+    if (q.has('tafel') || /^#\/arbeitsblatt\/teilen\//.test(location.hash)) return true;
+    try { return sessionStorage.getItem('gsp.nurArbeitsblatt') === '1'; } catch { return false; }
+  };
   // Gesperrt auf ein anderes Fach: dorthin
   const nur = sperre();
-  if (nur && fach && nur !== fach) {
+  if (nur && fach && nur !== fach && !einzeltool()) {
     document.documentElement.style.visibility = 'hidden';
     location.replace('../' + nur + '/');
     return;
   }
-  try { localStorage.setItem('lernplattform:fach', fach); } catch { /* privat */ }
+  if (!einzeltool()) try { localStorage.setItem('lernplattform:fach', fach); } catch { /* privat */ }
   window.LernplattformFachwahl = { fach, faecher: FAECHER, sperre };
 
   const los = () => {
@@ -53,7 +60,7 @@
     const pfeil = () => { knopf.hidden = !!sperre(); };
     pfeil();
     addEventListener('lernplattform-sperre', () => { pfeil(); zu(); });
-    addEventListener('storage', (e) => { if (e.key === SPERRE) { if (sperre() && sperre() !== fach) location.replace('../' + sperre() + '/'); else pfeil(); } });
+    addEventListener('storage', (e) => { if (e.key === SPERRE) { if (sperre() && sperre() !== fach && !einzeltool()) location.replace('../' + sperre() + '/'); else pfeil(); } });
 
     const menue = document.createElement('nav');
     menue.className = 'fw-menue';
