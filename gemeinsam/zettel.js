@@ -16,6 +16,7 @@
   const BLOCK = "p,li,h1,h2,h3,h4,h5,h6,figure,img,table,tr,dt,dd,blockquote,pre,label,button,a,input,select,.versuch,.karte,.vk,.lp-ref,.ab-f,.ab-bib-el,.eintrag,.ab-abschn,.ab-seg";
   const DECKEL = ".overlay:not([hidden]), #abDatei:not([hidden]), #abPlaner, .pv-pop, .zt-ov";   // Vollbild-Planer (js/blatt/plan-vollbild.js) deckt den Editor ab
   const OBEN = ".overlay, #gsMenue, .ab-pop, #abDatei, #abPlaner, .pv-pop";
+  const MENUES = [["#gsMenue", "#kMenue"], ["#werkzeugMenue", "#knopfMenue"], [".top-menu", ".tool-menu"]]; // [Menü, Knopf, der es öffnet]
 
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -48,7 +49,8 @@
   const ebenen = () => $$(".zt-ebene");
   const inEbene = el => !!el?.closest?.(".zt-ebene, .zt-toast, .zt-geist");
   const elementBei = (x, y) => document.elementsFromPoint(x, y).find(e => !inEbene(e) && e !== document.documentElement) || null;
-  const idVorfahr = el => { while (el && el !== document.body) { if (el.id && !inEbene(el)) return el; el = el.parentElement; } return $("#haupt") || document.body; };
+  const idVorfahr = el0 => { let el = el0; while (el && el !== document.body) { if (el.id && !inEbene(el)) return el; el = el.parentElement; } const h = $("#haupt"); return h && h.contains(el0) ? h : document.body; };
+  const basisSel = b => b.id ? "#" + CSS.escape(b.id) : b === document.body ? "body" : b.tagName.toLowerCase();
   const sichtbar = el => { const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
   const qs = v => '"' + String(v).replace(/\\/g, "\\\\").replace(/"/g, '\\"') + '"';
 
@@ -133,11 +135,14 @@
       if (ziel !== cont && ausserhalb(ziel)) ziel = cont;
       base = idVorfahr(ziel);
       const p = pfad(base, ziel);
-      a = { k: "el", r: "", base: "#" + CSS.escape(base.id), p, tx: p.length ? abdruck(ziel) : null, tag: ziel.tagName.toLowerCase() };
+      a = { k: "el", r: "", base: basisSel(base), p, tx: p.length ? abdruck(ziel) : null, tag: ziel.tagName.toLowerCase() };
       if (ziel.closest("#abEig")) { a.k = "eig"; a.ctx = gewaehltTyp(); a.r = "ab"; }
       else if (ziel.closest("#abPlaner")) a.r = ziel.closest("#pvTab, #pvKarten, #pvVor") ? rk() : "ab";   // Inhalt des Plans gehört zum Blatt, Bedienung zum Editor
       else if (ziel.closest("#abRahmen")) a.r = "ab";
-      else if (ziel.closest("#kopf, #topbar, #gsMenue, .top-menu, #werkzeugMenue, .overlay")) a.r = ziel.closest("#zsDetail") ? rk() : "*";
+      else if (ziel.closest("#kopf, #topbar, #gsMenue, .top-menu, #werkzeugMenue, .overlay")) {
+        a.r = ziel.closest("#zsDetail") ? rk() : "*";
+        if (a.r === "*") { a.seite = rk(); const m = MENUES.findIndex(([box]) => ziel.closest(box)); if (m >= 0) a.mn = m; }
+      }
       else a.r = rk();
     }
     const r = ziel.getBoundingClientRect();
@@ -164,7 +169,7 @@
       const ort = ziel.closest("#abBib") ? "Bausteinliste" : ziel.closest("#abKopf") ? "Menüband" : ziel.closest("#abDatei") ? "Meine Blätter" : "";
       return { g: "Arbeitsblatt" + (ort ? " · " + ort : ""), d: txt(ziel).slice(0, 50) || ort || "Editor" };
     }
-    if (a.r === "*") return { g: "Menü", d: txt(ziel).slice(0, 50) };
+    if (a.r === "*") { const t = ziel.getAttribute?.("aria-label") || txt(ziel), kopf = ziel.closest?.("#kopf, #topbar") && !MENUES.some(([m]) => ziel.closest(m)); return { g: kopf ? "Kopfzeile" : "Menü", d: t.length > 40 ? (kopf ? "Kopfzeile" : "Menü") : t || "Menü" }; }
     const fach = txt($("#reiter a.aktiv, #tabs .active")), titel = txt($("#haupt h1") || $("#haupt .bereich-titel h2") || $("main h1"));
     /* Kästen mit Überschrift heißen wie ihre Überschrift; Bilder nach ihrem Alternativtext */
     const nameVon = el => txt(el.querySelector?.("h1, h2, h3, h4, strong")) || (el.innerText || "").replace(/\s+/g, " ").trim() || el.getAttribute?.("alt") || el.getAttribute?.("aria-label") || "";
@@ -525,7 +530,8 @@
     eb.addEventListener("pointerdown", tipAus, true);
   }
 
-  const sprung = a => a.k === "fmt" || a.r === "ab" ? "#/arbeitsblatt" : a.r.startsWith("ab:") ? "#/arbeitsblatt/" + a.r.slice(3) : a.r === "*" ? "#/" : a.r;
+  /* Zettel im Menü/in der Kopfzeile sind überall sichtbar – der Sprung führt zur Seite, auf der sie angeklebt wurden */
+  const sprung = a => a.k === "fmt" || a.r === "ab" ? "#/arbeitsblatt" : a.r.startsWith("ab:") ? "#/arbeitsblatt/" + a.r.slice(3) : a.r === "*" ? (a.seite && a.seite !== "*" ? sprung({ ...a, r: a.seite }) : "#/") : a.r === "#" ? "#/" : a.r;
 
   function neu(x, y) {
     const t = ankerBei(x, y); if (!t) return;
@@ -668,7 +674,10 @@
     ovZu();
     if (n.fest) { bald(1500); return; }
     const h = n.h_ || "#/";
-    if (location.hash === h) bald(1500); else location.hash = h;
+    if (location.hash === h || (h === "#/" && !location.hash)) bald(1500); else location.hash = h;
+    /* klebt der Zettel in einem Menü, das Menü öffnen – sonst wäre er auf der Seite nicht zu sehen */
+    const mn = n.a?.r === "*" ? MENUES[n.a.mn ?? MENUES.findIndex(([box]) => { try { return $(n.a.base)?.closest(box); } catch { return false; } })] : null;
+    if (mn) setTimeout(() => { const box = $(mn[0]); if (!box || box.hidden) $(mn[1])?.click(); bald(1500); }, 450);
     setTimeout(() => { if (blink === n.id) blink = null; }, 6000);
   }
 
