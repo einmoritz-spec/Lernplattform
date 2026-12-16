@@ -126,8 +126,9 @@
     document.body.classList.remove("kw-ruhig"); clearTimeout(ruheT);
     if (!aktivW) return;
     ruheT = setTimeout(function ruhe() {
-      if ($(".kw-pop") || $(".kw-dock:hover, .kw-vl:hover, .kw-x:hover") || document.activeElement?.matches?.("input, textarea, select, [contenteditable]")) { ruheT = setTimeout(ruhe, 2000); return; }
-      document.body.classList.add("kw-ruhig");
+      // nur ein offenes Einstellungsfenster oder ein Eingabefeld hält die Leisten offen – sonst zählt allein, ob sich etwas bewegt
+      if ($(".kw-pop") || document.activeElement?.matches?.("input, textarea, select, [contenteditable]")) { ruheT = setTimeout(ruhe, 2000); return; }
+      document.activeElement?.blur?.(); document.body.classList.remove("kw-oben"); document.body.classList.add("kw-ruhig");
     }, 3500);
   }
   ["pointermove", "pointerdown", "keydown", "wheel"].forEach(ev => addEventListener(ev, () => { if (aktivW) wach(); }, { passive: true, capture: true }));
