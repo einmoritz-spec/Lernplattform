@@ -106,8 +106,31 @@ Beim Teilen „Mit Einrichtung“ gehen die Tafelbilder mit.
 4. **Ganze Seiten und Themen-Karten** – Seite mit Vergrößern, Folien aus `tafel.js`.
 5. **Tafelbilder** – speichern, wechseln, teilen.
 
-## Offene Entscheidungen
+## Entscheidungen von Moritz (16. Dez. 2026)
 
-- Lösung aufdecken: Antippen der Aufgabe (Vorschlag) oder lieber kleine Knöpfe je Aufgabe?
-- Sollen die Klassenleben-Seiten als Katalog bleiben (Vorschlag) oder ganz ins Tafeltool wandern?
-- Stift zum Schreiben auf die Tafelkarten (für Smartboard) gewünscht? Nicht Teil dieses Plans.
+- **Lösung aufdecken per Tipp auf die Aufgabe** (keine Knöpfe je Aufgabe).
+- **Klassenleben-Seiten bleiben als Nachlese-Seiten.** Grundsatz für immer: Solche Inhalte (Aktivierungen, Spiele, Rituale,
+  Erklärungen, Merksätze …) stehen **nie nur im Tafeltool** – jede Tafelkarte hat ihre Seite im Portal zum Nachlesen und Planen;
+  das Tafeltool ist nur die Ansicht für die Klasse.
+- **Stift gewünscht** („Premium“): auf Tablet oder Laptop, auch beim Spiegeln auf die Tafel – umkreisen, annotieren.
+
+## 8. Stift
+
+- Über jedem Feld (und über der ganzen Tafel) liegt eine durchsichtige Zeichenebene. Stift an/aus mit einem Knopf oben rechts und Taste `s`;
+  solange der Stift aus ist, bleibt alles wie bisher bedienbar.
+- Werkzeuge: Stift, Textmarker (halbtransparent), Radierer (ganze Striche), Rückgängig, Alles löschen; drei bis vier Farben und zwei Stärken.
+  Kleine Leiste am Rand, blendet sich wie die anderen Leisten aus.
+- Eingabe über Pointer-Events: Tablet-Stift, Finger und Maus; mit Stift zeichnet nur der Stift, der Finger bedient weiter (Handballen stört nicht).
+  Striche werden geglättet und als Vektoren gehalten, damit sie beim Spiegeln und bei anderer Feldgröße scharf bleiben.
+- Striche gehören zum Feld und zur Karte darin: Sie wandern mit, wenn das Feld seine Größe ändert, und verschwinden, wenn die Karte gewechselt wird.
+  Sie werden nicht dauerhaft gespeichert (jede Stunde beginnt sauber); „Tafelbild als Bild sichern“ kann später dazukommen.
+- Reihenfolge: nach den Blatt-Karten (Etappe 3), weil das Annotieren von Aufgaben der Hauptnutzen ist.
+
+## Etappen (aktualisiert)
+
+1. Vertrag, Auswahlfenster, Prüfskript
+2. Klassenleben-Karten (nach Abschluss der laufenden Klassenleben-Arbeit)
+3. Blatt-Karten mit Lösungen per Tipp
+4. Stift
+5. Ganze Seiten und Themen-Karten
+6. Tafelbilder speichern
