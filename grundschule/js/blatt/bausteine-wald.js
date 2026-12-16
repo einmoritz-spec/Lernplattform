@@ -377,6 +377,11 @@ baustein("waldspiel", {
     { t: "eigen", k: "farben", l: "Farben", wenn: d => spielListe(d).includes("schatzkiste") && d.bildAn !== false, html: d => { const an = d.farben || []; return `<div class="ab-wfarben">${SCHATZ_FARBEN.map(([k, n, f]) => `<button class="${an.includes(k) ? "an" : ""}" data-a="farbe" data-id="${k}" data-tip="${n}"><i style="background:${f}"></i>${n}</button>`).join("")}</div>`; } },
     { t: "an", k: "namen", l: "Farbnamen", standard: true, wenn: d => spielListe(d).includes("schatzkiste") && d.bildAn !== false },
   ],
+  /* Noch eine Anleitung derselben Größe einfügen: kommt in die vorhandene (füllt die freien Felder, keine zweite Schneidekante) */
+  zusammen(nb, b) {
+    const g = nb.groesse || "halb"; if (g === "ganz" || (b.groesse || "halb") !== g) return false;
+    nb.spiele = [...spielListe(nb), ...spielListe(b)]; nb.spiel = nb.spiele[0]; nb.fuellen = false; return true;
+  },
   aktion: { farbe(d, ds) { const l = new Set(d.farben || []); if (l.has(ds.id)) l.delete(ds.id); else l.add(ds.id); d.farben = SCHATZ_FARBEN.map(f => f[0]).filter(k => l.has(k)); },
     /* Spiele an- und abwählen: mehrere Anleitungen teilen sich die Seite (Reihenfolge = Reihenfolge der Wahl) */
     spiel(d, ds) { const l = spielListe(d); d.spiele = l.includes(ds.id) ? (l.length > 1 ? l.filter(x => x !== ds.id) : l) : [...l, ds.id]; d.spiel = d.spiele[0]; } },

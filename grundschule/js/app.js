@@ -407,7 +407,9 @@ document.addEventListener("click", async e => {
   try { await blattKern(); } catch (err) { console.error(err); return; }
   const v = JSON.parse(b.dataset.baustein), doc = ABSpeicher.aktuell(), neu = AB.vorschlagBaustein(v);
   if (!doc.bs.some(x => x.typ !== "umbruch")) { const bl = AB.B[neu.typ]?.blatt?.(neu); if (bl) Object.assign(doc.s, bl); }
-  doc.bs.push({ ...neu, id: AB.uid() }); ABSpeicher.speichere(doc); zaehler();
+  const letzter = AB.B[neu.typ]?.zusammen && [...doc.bs].reverse().find(x => x.typ === neu.typ && !x.fest);
+  if (!(letzter && AB.B[neu.typ].zusammen(letzter, neu))) doc.bs.push({ ...neu, id: AB.uid() });
+  ABSpeicher.speichere(doc); zaehler();
   b.classList.add("an"); b.innerHTML = ICON.haken + "Auf dem Arbeitsblatt – öffnen";
 });
 

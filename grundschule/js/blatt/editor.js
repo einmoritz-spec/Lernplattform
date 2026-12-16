@@ -237,6 +237,8 @@ function einfuegen(b, index) {
   // gleicher Baustein neben einen vorhandenen: zusammenführen statt zweiter Aufgabe mit eigener Aufgabenstellung
   const nb = pz?.nachbar && doc.bs.find(x => x.id === pz.nachbar);
   if (nb && nb.typ === b.typ && !nb.fest && zusammenfuehren(nb, b, pz)) { platzZiel = null; wahl = nb.id; wahlFrei = null; geaendert(true); return; }
+  /* Bausteine mit eigener Zusammenführung (z. B. Spielanleitungen zum Ausschneiden): neue Karte in den letzten gleichen Baustein */
+  if (B[b.typ]?.zusammen && !pz) { const letzter = [...doc.bs].reverse().find(x => x.typ === b.typ && !x.fest); if (letzter && B[b.typ].zusammen(letzter, b)) { wahl = letzter.id; wahlFrei = null; geaendert(true); return; } }
   if (pz) { index = Math.min(pz.index, doc.bs.length); if (pz.bf < .999) { b.bf = pz.bf; delete b.br; delete b.pos; } anPlatzAnpassen(b, pz); }
   if (index == null) { const i = doc.bs.findIndex(x => x.id === wahl); index = i < 0 ? doc.bs.length : i + 1; }
   if (pz?.neuSeite) { doc.bs.splice(index, 0, neuerBaustein("umbruch")); index++; }
