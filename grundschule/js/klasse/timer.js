@@ -48,7 +48,8 @@
   const sektor = (anteil, r = R_FL) => teil(0, anteil, "kw-t-rest", r);
   /* Skala: Zahlen alle L Minuten (höchstens 15), Striche je Minute und feiner (höchstens 120).
      Bis 30 Minuten steht jede Minute als Zahl am Rand – die Zwischenzahlen kleiner und grau, damit niemand raten muss.
-     Läuft der Timer, steht oben statt 0 das Ende der Skala (z. B. 20) – dort ist die Uhr voll. */
+     Läuft der Timer über die ganze Skala (z. B. 20 von 20), steht oben statt 0 das Ende – dort ist die Uhr voll.
+     Ist die Zeit kürzer als die Skala (z. B. 2 von 5), bleibt oben die 0. */
   const alleZahlen = (n, L) => L > 1 && n <= 30;
   function skalaSvg(minuten, sekundenSkala, frei = null, obenEnde = false) {
     const n = sekundenSkala ? 60 : minuten;
@@ -180,7 +181,7 @@
     return `<svg viewBox="0 0 240 240" class="${T.fertig ? "fertig" : ""} ${zn ? "zone-" + zn : ""}" role="img" aria-label="Zifferblatt">
       <defs>${DEFS}${EK ? `<clipPath id="kwTClip"><path d="${squircle(R_FL)}"/></clipPath>` : ""}</defs>
       ${rahmen}${innen}
-      ${skalaSvg(max, !ab, zielBild ? zielGrad : null, ab && hoch() && (T.laeuft || T.fertig || T.rest !== T.dauer))}
+      ${skalaSvg(max, !ab, zielBild ? zielGrad : null, ab && hoch() && T.dauer >= max * 60e3 - 500 && (T.laeuft || T.fertig || T.rest !== T.dauer))}
       ${mitte}${zielBild ? bildKreis(...ptK(103, zielGrad), 20, zielBild, "ziel") : ""}</svg>`;
   }
   /* Stoppuhr: jede volle Minute (eine Runde des Zeigers) bleibt als Perle liegen – 5 + 5 wie an der Rechenkette;
