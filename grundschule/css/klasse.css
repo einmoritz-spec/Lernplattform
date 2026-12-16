@@ -185,7 +185,7 @@ body.kw-voll .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 104px),
 .kw-t-r1{stop-color:#ffffff}.kw-t-r2{stop-color:#e9e6df}
 .kw-t-gesicht{fill:var(--karte)}
 .kw-t-spur{fill:url(#kwTSpur)}
-.kw-t-s1{stop-color:color-mix(in srgb,var(--tf) 7%,var(--karte))}.kw-t-s2{stop-color:color-mix(in srgb,var(--tf) 13%,var(--karte))}
+.kw-t-s1{stop-color:color-mix(in srgb,#8b93a1 5%,var(--karte))}.kw-t-s2{stop-color:color-mix(in srgb,#8b93a1 10%,var(--karte))}
 .kw-t-rest{fill:url(#kwTVerlauf);transition:fill .6s}
 .kw-t-v1{stop-color:color-mix(in srgb,var(--tf) 78%,#fff);transition:stop-color .6s}.kw-t-v2{stop-color:var(--tf);transition:stop-color .6s}
 .kw-t-rest.gelb{fill:url(#kwTGelb)}
@@ -223,8 +223,9 @@ body.kw-voll .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 104px),
 .kw-timer.ist-fertig:not(.danach-gross) .kw-t-info{font-size:clamp(26px,4.6cqw,88px)}
 .kw-timer.ist-fertig .kw-t-anzeige{gap:clamp(6px,1.6cqh,20px)}
 /* leer am Anfang: der Bereich der eingestellten Zeit ist zart getönt und füllt sich */
-.kw-t-ziel{fill:color-mix(in srgb,var(--tf) 20%,var(--karte))}
-.kw-t-zielstrich{stroke:color-mix(in srgb,var(--tf) 45%,var(--karte));stroke-width:1.3;stroke-linecap:round}
+/* noch nicht gefüllter Teil der eingestellten Zeit: neutral grau (kein Farbton), damit er nicht wie schon gefüllt wirkt */
+.kw-t-ziel{fill:color-mix(in srgb,#8b93a1 24%,var(--karte))}
+.kw-t-zielstrich{stroke:color-mix(in srgb,#8b93a1 60%,var(--karte));stroke-width:1.3;stroke-linecap:round}
 .kw-t-balken .kw-t-zielstrich{stroke-width:3}
 .kw-tm-formzeile.aus,.kw-tm-randzeile.aus{opacity:.38;pointer-events:none}
 /* Anzeige „Rand“: die Zeit läuft nur am Rand der Tafel – keine Uhr; die Ziffern nur vor dem Start, in der Pause und nach Ablauf */
@@ -1006,7 +1007,7 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 /* ---------- Timer: Formen, Danach-Bild, Rechtsklick-Menü, Rand-Timer (plan/TIMER_MENUE_PLAN.md) ---------- */
 .kw-t-danach-kreis{fill:var(--karte);filter:drop-shadow(0 2px 6px rgba(30,38,51,.18))}
 .fertig .kw-t-danach{animation:kwPuls 1.4s ease-in-out 3;transform-box:fill-box;transform-origin:center}
-.kw-t-spur-b{fill:color-mix(in srgb,var(--tf) 10%,var(--karte))}
+.kw-t-spur-b{fill:color-mix(in srgb,#8b93a1 8%,var(--karte))}
 .kw-t-zahlen-b text{font-size:21px}
 .kw-t-zahlen-b text.zw{font-size:16px}
 .kw-timer.form-balken .kw-buehne{flex-direction:column;gap:clamp(14px,3cqh,40px)}
@@ -1032,7 +1033,7 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-rand svg{position:absolute;will-change:transform}
 .kw-rand[hidden]{display:none}
 .kw-rand path{stroke-width:6;stroke-linecap:round}
-.kw-rand .spur{stroke:color-mix(in srgb,var(--tf) 14%,transparent)}
+.kw-rand .spur{stroke:color-mix(in srgb,#8b93a1 26%,transparent)}
 .kw-rand .rest{stroke:var(--tf);transition:stroke .6s}
 .kw-rand.gelb .rest{stroke:#f2b52b}
 .kw-rand.rot .rest{stroke:#ec5a48}
