@@ -499,7 +499,9 @@ body.kw-voll .n3 .kw-z-name{font-size:clamp(40px,5.4vw,120px)}
   .kw-tp-zeile .kw-seg,.kw-tp-zeile .kw-tp-zeit{grid-column:2/-1}
   .kw-tp-zeile .kw-tp-bed{grid-row:1;grid-column:3}
   .kw-vl a span{display:none}
-  .kw-vl{max-width:calc(100vw - 130px)}
+  /* schmal: Leiste links verankern, damit sie nie unter Vollbild- und Schließen-Knopf rutscht */
+  .kw-vl{left:max(10px,env(safe-area-inset-left));right:auto;margin-inline:0;max-width:calc(100vw - 140px)}
+  .kw-vl a{padding:0 8px}
 }
 @media (max-width:600px){
   .kw-seite{padding:12px}

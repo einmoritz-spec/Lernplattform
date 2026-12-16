@@ -29,7 +29,8 @@
   function wegSetzen(id, an, k = klasse()) { const w = weg(k); an ? w.add(id) : w.delete(id); k.weg = { datum: heute(), ids: [...w] }; speichern(); }
   const anwesend = (k = klasse()) => { if (!k) return []; const w = weg(k); return k.kinder.filter(c => !w.has(c.id)); };
   const niveau = (kind, spalte = "allg") => kind.n?.[spalte] ?? kind.n?.allg ?? 3;
-  const einst = (werkzeug, std) => (D.einst[werkzeug] = { ...std, ...(D.einst[werkzeug] || {}) });
+  // immer dasselbe gespeicherte Objekt zurückgeben (fehlende Werte nur ergänzen) – sonst geht z. B. „E().x = !E().x“ ins Leere
+  const einst = (werkzeug, std) => { const e = D.einst[werkzeug] ||= {}; for (const k in std) if (!(k in e)) e[k] = std[k]; return e; };
 
   /* ---------- Werkzeuge ---------- */
   const W = {}, REIHE = [];
