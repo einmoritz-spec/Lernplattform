@@ -57,7 +57,7 @@ baustein("forscherbogen", {
       if (satzAnf && d.hilfen !== false) { svg += txt(0, y + 3, satzAnf, { fam: c.fam, size: c.size * .85, farbe: FARBE.grau }); y += 4.5; }
       const Lz = lineatur(art, c.w, n); svg += g(y, Lz.svg + (c.loes && loes ? AB.loesAufLinien(loes, Lz, art, c) : "")); y += Lz.h + 3;
     };
-    const teile = new Set(d.teile || TEILE.map(t => t[0]));
+    const teile = new Set(Array.isArray(d.teile) ? d.teile : TEILE.map(t => t[0]));   // „teile: true“ setzt der Editor beim Teilbarkeits-Test
     // Tabelle Vermutung/Beobachtung
     if (d.modus === "tabelle" && v.dinge) {
       kopf("frage"); const fs = satz([{ t: frage, b: true }], { w: c.w, size: c.size, fam: c.fam, y0: y }); svg += fs.svg; y += fs.h + 3;

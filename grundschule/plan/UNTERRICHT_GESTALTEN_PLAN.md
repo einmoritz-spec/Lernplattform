@@ -78,7 +78,7 @@ Umgesetzt in `js/jahr.js`, `css/jahr.css` (Reiter „Jahresplan“). Ferien und 
 - Lehrplanpunkte und Themen in Wochen ziehen. Im Lehrplan-Werkzeug zeigt dann ein Haken bzw. Fortschritt, was schon geplant oder behandelt ist.
 - Verknüpfung: Eine Woche öffnet ihre Stundenplanungen (Etappe 3).
 
-## Etappe 5 – Differenzierung auf Knopfdruck (Arbeitsblatt-Editor) – Mathe ✅
+## Etappe 5 – Differenzierung auf Knopfdruck (Arbeitsblatt-Editor) ✅ (16. Dez. 2026)
 - Ein Blatt-Schalter **Niveaus** erzeugt aus einem Blatt drei Fassungen ★ / ★★ / ★★★. Sie werden als eigene Seiten exportiert, die Kennzeichnung ist dezent (Sterne in der Kopfzeile, abschaltbar).
 - Jeder Baustein bekommt eine Regel `niveau(d, stufe)`, die nur fachlich Sinnvolles ändert: Zahlenraum, Anzahl, Hilfen (Beispiel ausgefüllt, Rechenstrich, Wortspeicher, Lesehilfe), offene statt geschlossene Formate. Begründung nach PIKAS (natürliche Differenzierung) gehört in den Plan je Baustein.
 - Reihenfolge: zuerst die Mathe-Rechenbausteine, dann Deutsch (Rechtschreiben, Lesetext hat schon Niveaus nach IGLU), dann Sachunterricht.
@@ -100,7 +100,28 @@ Umgesetzt in `js/jahr.js`, `css/jahr.css` (Reiter „Jahresplan“). Ferien und 
 | Römische Zahlen | lesen bis 20 | schreiben bis 100 | gemischt bis 1 000 | Lesen vor Schreiben |
 | Kombinatorik | 3 Sorten (Hosen) / 2 Shirts | 4 / 3 | 5 / 4 | Anzahl der Möglichkeiten |
 
-Bewusst ohne Stufen: Wissen-Karte, Merkkasten, Textaufgabe und „Bist du fit?“ (wörtlich aus dem Duden), Zucker (Sachkontext), Muster, Zufall, Lage, Körper, Kalender, Ablesen und Zuordnungen (die Auswahl wechselt den Inhalt, nicht die Schwierigkeit). Als Nächstes: Deutsch, dann Sachunterricht.
+Bewusst ohne Stufen: Wissen-Karte, Merkkasten, Textaufgabe und „Bist du fit?“ (wörtlich aus dem Duden), Zucker (Sachkontext), Muster, Zufall, Lage, Körper, Kalender, Ablesen und Zuordnungen (die Auswahl wechselt den Inhalt, nicht die Schwierigkeit).
+
+Deutsch und Sachunterricht (`js/blatt/stufen.js`, wird nach allen Bausteinen geladen):
+
+| Baustein | ★ leicht | ★★ mittel | ★★★ knifflig | Begründung |
+|---|---|---|---|---|
+| Lückentext | Wortspeicher, Lücke passend lang | Wortspeicher mit Zusatzwörtern, Lücken gleich lang | ohne Wortspeicher | Hilfen nehmen ab |
+| Buchstabensalat | Silben, erste vorn | Buchstaben, erster vorn | Buchstaben ganz gemischt | Silbe vor Buchstabe (Silbenanalytik) |
+| Reime | verbinden | ergänzen | selbst finden | erkennen vor produzieren |
+| Stolperwörter | Klasse 1 | Klasse 2/3 | Grammatik (Kl. 3/4) | vorhandene Satzlisten |
+| Wörtliche Rede | Begleitsatz vorn | hinten | gemischt | Reihenfolge wie im Duden |
+| Wortfeld | Wörter zur Auswahl, 6 Strahlen | Auswahl, 8 | ohne Auswahl, 8 | Hilfe und Umfang |
+| Zeitformen | regelmäßige Verben | alle | unregelmäßige, andere Formen vorgegeben | Regelhaftigkeit |
+| Verben konjugieren | regelmäßig | alle | unregelmäßig | Regelhaftigkeit |
+| Lesetraining (Silbenteppich) | ein Anlaut je Zeile, ohne au/ei/eu | Anlaute gemischt | gemischt mit au/ei/eu | Silbenstruktur |
+| Wortarten | nur Nomen | Nomen und Verben | Nomen, Verben, Adjektive | Reihenfolge im Lehrplan; Aufgabenstellung passt sich an |
+| Lesetext | Fragen ★ | ★ und ★★ | ★★ und ★★★ | Kompetenzstufen IGLU (finden, verknüpfen, bewerten) |
+| Kästchenwörter | Wortspeicher, Umrisse in Reihenfolge | Wortspeicher, gemischt | ohne Wortspeicher | Hilfen nehmen ab |
+| Forscherbogen | Satzanfänge und Wortspeicher | nur Wortspeicher | ohne Hilfen | Hilfen nehmen ab |
+| Karte und Plan | Raster 4 × 4 | 6 × 6 | 8 × 8 | Orientierung im größeren Plan |
+
+Bewusst ohne Stufen: Bausteine, deren Schwierigkeit im eigenen Text steckt (Lesespur, Fehlertext, Dosendiktat, Abschreiben, Sätze ordnen, Markieren, Umschreiben, Silbenrätsel …), Regeln und Fachbegriffe sowie die meisten Sachunterricht- und Schulgarten-Bausteine: Wortspeicher und „Schritt 1 vorgeben“ wirken dort nur in einzelnen Aufgabenarten, drei Stufen würden erzwungen. Diese Hilfen bleiben im Baustein einzeln schaltbar.
 
 ## Etappe 6 – Material-Assistenten ✅ Grundversion (16. Dez. 2026)
 Umgesetzt in `js/blatt/bausteine-planen.js`: „Wochenplan“, „Laufzettel“ und „Stationskarte“ (halbe oder ganze Seite, Schnittlinie) unter „Klasse und Schulalltag › Lernen planen“; „Punkte“ und „Auswertung und Notenschlüssel“ (Noten 1–6, Smileys oder nur Punkte; Schwellen in Prozent wie an der Schule festgelegt, Vorgabe 95/80/65/50/25; zählt die Punkte-Bausteine des Blatts zusammen) unter „Bewertung und Checklisten“. Feste Texte und Aufgabenstellungen übersetzt (`sprachen-neu-gestalten.js`). Offen: Stationskarten automatisch aus vorhandenen Blättern, Lehrkraft-Übersicht, Abgleich mit dem Escape-Assistenten.
