@@ -18,11 +18,12 @@
     return `<svg viewBox="0 0 120 120" aria-hidden="true" style="stroke:none"><defs><clipPath id="${id}"><circle cx="60" cy="60" r="57"/></clipPath></defs>${kreis(60, 60, 57, BEREICH[bereich][0])}<g clip-path="url(#${id})">${inhalt}</g></svg>`; };
 
   /* Kind von vorn: Körper (Schultern), Kopf, Frisur, Augen (blick: -1 links, 0 geradeaus, 1 rechts) */
-  function kind(x, y, s, { haut = 0, haar = 0, hemd = 0, frisur = "kurz", blick = 0, mund = "" } = {}) {
+  function kind(x, y, s, { haut = 0, haar = 0, hemd = 0, frisur = "kurz", blick = 0, mund = "", gross = false } = {}) {
     const h = F.haut[haut], hr = F.haar[haar], sh = F.hemd[hemd];
     let o = `<g transform="translate(${n(x)} ${n(y)}) scale(${s})">`;
     if (frisur === "lang") o += `<path d="M-14 -11 Q-15 -27 0 -27 Q15 -27 14 -11 V5 Q7 8 0 8 Q-7 8 -14 5Z" fill="${hr}"/>`;
-    o += `<path d="M-21 27 V13 Q-21 1 -8 1 H8 Q21 1 21 13 V27Z" fill="${sh}"/>`;
+    if (frisur === "dutt") o += kreis(0, -26, 6.5, hr);
+    o += gross ? `<path d="M-22 40 V14 Q-22 1 -8 1 H8 Q22 1 22 14 V40Z" fill="${sh}"/>` : `<path d="M-21 27 V13 Q-21 1 -8 1 H8 Q21 1 21 13 V27Z" fill="${sh}"/>`;
     o += `<path d="M-5 1 Q0 6 5 1Z" fill="${h}" opacity=".9"/>`;
     o += kreis(0, -11, 12.5, h);
     if (frisur === "zopf") o += kreis(13.5, -19, 5.2, hr);
@@ -55,6 +56,18 @@
     + `<ellipse cx="42.5" cy="54" rx="4.6" ry="2.8" fill="#f08a78" opacity=".33"/><ellipse cx="77.5" cy="54" rx="4.6" ry="2.8" fill="#f08a78" opacity=".33"/>` + mund;
   /* Stufenanzeige wie ein Lautstärke-Symbol: drei Balken, gefüllt bis zur Stufe */
   const stufe = k => [0, 1, 2].map(i => rund(48.5 + i * 8.5, 106 - (i + 1) * 4.5, 6, (i + 1) * 4.5 + 2, 2, i < k ? BEREICH.laut[1] : "#efdcb0")).join("");
+  /* Sprechblase mit Spitze nach unten links/rechts; inhalt: Punkte oder Linien */
+  const blase = (x, y, w, h, spitze, inhalt = "punkte", f = "#ffffff") => {
+    const sx = spitze === "links" ? x + w * .22 : x + w * .78, d = spitze === "links" ? -5 : 5;
+    let o = rund(x, y, w, h, h / 2.4, f) + `<path d="M${n(sx - 4)} ${n(y + h - 1)} L${n(sx + d)} ${n(y + h + 7)} L${n(sx + 5)} ${n(y + h - 1)}Z" fill="${f}"/>`;
+    if (inhalt === "punkte") o += [-1, 0, 1].map(i => kreis(x + w / 2 + i * w * .2, y + h / 2, Math.min(2.4, h * .12), "#9aa6bd")).join("");
+    if (inhalt === "linien") o += `<path d="M${n(x + 7)} ${n(y + h * .38)}h${n(w - 14)}M${n(x + 7)} ${n(y + h * .66)}h${n(w - 22)}" stroke="#9aa6bd" stroke-width="2.4" stroke-linecap="round"/>`;
+    return o;
+  };
+  /* kleine Stufenanzeige unten (0–3 Balken) als weißes Schild */
+  const schild = k => rund(41, 96, 38, 16, 8, "#ffffff") + [0, 1, 2].map(i => rund(51 + i * 7, 108 - (i + 1) * 3, 4.6, (i + 1) * 3, 1.4, i < k ? BEREICH.laut[1] : "#ead7aa")).join("");
+  const arm = (x1, y1, x2, y2, f, b = 6) => `<path d="M${n(x1)} ${n(y1)} L${n(x2)} ${n(y2)}" stroke="${f}" stroke-width="${b}" stroke-linecap="round"/>`;
+  const MUND_AUF = `<ellipse cx="0" cy="-3.2" rx="3" ry="2.5" fill="#8a3b2e"/>`, MUND_LACH = `<path d="M-3.6 -4.6 Q0 0 3.6 -4.6Z" fill="#8a3b2e"/>`;
   const welle = (x, y, r, f) => `<path d="M${x} ${y - r} A${r} ${r} 0 0 1 ${x} ${y + r}" fill="none" stroke="${f}" stroke-width="3.2" stroke-linecap="round"/>`;
 
   const BILDER = {
@@ -72,22 +85,29 @@
     kreis: ["Sitz­kreis", "sozial", svg("sozial",
       kreis(60, 60, 25, "#cfdcf8") + `<path d="M60 47 l3.4 7 7.6 1 -5.5 5.3 1.3 7.6 -6.8 -3.6 -6.8 3.6 1.3 -7.6 -5.5 -5.3 7.6 -1z" fill="#ffffff" opacity=".75"/>`
       + Array.from({ length: 8 }, (_, i) => { const a = i / 8 * Math.PI * 2 - Math.PI / 2, x = 60 + Math.cos(a) * 34, y = 60 + Math.sin(a) * 34; return oben(x, y, a * 180 / Math.PI + 90, { haar: i % 5, hemd: i % 6 }); }).join(""))],
-    plenum: ["Klassen­gespräch", "sozial", svg("sozial",
-      rund(24, 22, 72, 42, 6, "#3f6f5c") + rund(28, 26, 64, 34, 4, "#4c8370") + `<path d="M36 36h26M36 44h38M36 52h18" stroke="#e9f3ee" stroke-width="2.6" stroke-linecap="round"/>` + rund(55, 64, 10, 4, 1.5, "#2f5547")
-      + hinten(30, 92, .9, { haar: 1, hemd: 2 }) + hinten(60, 96, .95, { haar: 3, hemd: 0, frisur: "zopf" }) + hinten(90, 92, .9, { haar: 2, hemd: 3, frisur: "lang" }))],
+    plenum: ["Klassen\u00adgespräch", "sozial", svg("sozial",
+      rund(46, 16, 58, 32, 5, "#3f6f5c") + rund(49.5, 19.5, 51, 25, 3.5, "#4c8370") + `<path d="M56 27h22M56 35h32" stroke="#e9f3ee" stroke-width="2.4" stroke-linecap="round"/>`
+      + kind(26, 62, 1.1, { gross: true, haut: 1, haar: 1, hemd: 4, frisur: "dutt", blick: 1, mund: MUND_LACH })
+      + blase(60, 52, 24, 14, "links", "punkte", "#ffffff")
+      + hinten(58, 104, .82, { haar: 0, hemd: 0 }) + arm(96, 92, 100, 66, F.hemd[1], 5.5) + kreis(100.5, 63, 4.2, F.haut[2]) + hinten(92, 102, .82, { haar: 3, hemd: 1, frisur: "zopf" }))],
     /* ---------- Lautstärke (Stimmstufen 0–3) ---------- */
     stille: ["Stille", "laut", svg("laut",
-      gesicht(`<path d="M50 62 h20" stroke="${F.augen}" stroke-width="3" stroke-linecap="round"/>` + rund(56.6, 52, 6.8, 26, 3.4, F.haut[1]) + rund(57.6, 53.2, 4.8, 3.6, 1.8, "#f7dfca") + `<rect x="51" y="74" width="18" height="14" rx="6" fill="${F.haut[1]}"/>`)
-      + stufe(0))],
+      kind(60, 70, 1.45, { haut: 0, haar: 2, hemd: 3, frisur: "kurz" })
+      + `<path d="M50 66 h20" stroke="${F.augen}" stroke-width="2.6" stroke-linecap="round"/>`
+      + rund(52.5, 74, 15, 17, 7, "#eebf99") + rund(57.2, 59.5, 5.6, 18, 2.8, "#eebf99") + rund(58.2, 60.5, 3.6, 3.4, 1.7, "#f8e2d0")
+      + `<path d="M80 44 q6 -3 7 -9 M82 53 q8 -1 12 -6" stroke="${BEREICH.laut[1]}" stroke-width="2.8" stroke-linecap="round" fill="none"/>` + schild(0))],
     fluestern: ["Flüstern", "laut", svg("laut",
-      gesicht(`<ellipse cx="60" cy="62" rx="3.6" ry="3" fill="#8a3b2e"/>`) + welle(95, 50, 5, BEREICH.laut[1])
-      + stufe(1))],
+      kind(40, 76, 1.25, { haut: 1, haar: 0, hemd: 1, frisur: "lang", blick: 1 }) + kind(86, 78, 1.25, { haut: 0, haar: 2, hemd: 5, frisur: "kurz", mund: MUND_LACH })
+      + arm(58, 86, 55, 74, F.hemd[1], 7) + `<ellipse cx="55.5" cy="67" rx="4.2" ry="7" fill="#e2ab80"/>`
+      + kreis(70.6, 64.5, 3, "#f0c39e")
+      + [[60.5, 63.5, 1.3], [63.6, 62.3, 1.6], [66.8, 61.6, 1.9]].map(([x, y, r]) => kreis(x, y, r, BEREICH.laut[1])).join("") + schild(1))],
     leise: ["Leise sprechen", "laut", svg("laut",
-      gesicht(`<path d="M52 59 Q60 69 68 59Z" fill="#8a3b2e"/>`) + welle(95, 50, 5, BEREICH.laut[1]) + welle(95, 50, 10, BEREICH.laut[1])
-      + stufe(2))],
+      kind(36, 72, 1.02, { haut: 2, haar: 3, hemd: 2, frisur: "kurz", blick: 1, mund: MUND_AUF }) + kind(84, 72, 1.02, { haut: 0, haar: 4, hemd: 4, frisur: "zopf", blick: -1, mund: MUND_LACH })
+      + tisch(12, 108, 90) + blase(20, 22, 30, 17, "rechts") + blase(70, 28, 30, 17, "links") + schild(2))],
     vortrag: ["Laut und deutlich", "laut", svg("laut",
-      gesicht(`<path d="M49 57 Q60 75 71 57Z" fill="#8a3b2e"/><path d="M53.5 65.5 Q60 71 66.5 65.5 Q60 62 53.5 65.5Z" fill="#f08a78"/>`) + welle(95, 50, 5, BEREICH.laut[1]) + welle(95, 50, 10, BEREICH.laut[1]) + welle(95, 50, 15, BEREICH.laut[1])
-      + stufe(3))],
+      kind(36, 64, 1.18, { haut: 1, haar: 1, hemd: 0, frisur: "kurz", blick: 1, mund: MUND_AUF }) + rund(46, 66, 15, 19, 2, F.papier, ` transform="rotate(8 53 75)"`) + kreis(47, 76, 3.6, F.haut[1])
+      + blase(56, 16, 48, 26, "links", "linien") + welle(102, 60, 5, BEREICH.laut[1]) + welle(102, 60, 10, BEREICH.laut[1])
+      + hinten(70, 104, .74, { haar: 2, hemd: 3 }) + hinten(93, 100, .74, { haar: 0, hemd: 1, frisur: "zopf" }) + schild(3))],
     /* ---------- Weiteres ---------- */
     melden: ["Melden", "weiter", svg("weiter",
       kind(54, 70, 1.25, { haut: 0, haar: 4, hemd: 2, frisur: "zopf", blick: 1 })
@@ -96,17 +116,23 @@
       + `<path d="M77.8 14 v8 M82.2 14 v8" stroke="#e2b893" stroke-width="1.2" stroke-linecap="round"/>`
       + `<path d="M93 22 l6 -4 M95 33 l7 0 M90 12 l3 -6" stroke="${BEREICH.weiter[1]}" stroke-width="3" stroke-linecap="round"/>`)],
     zuhoeren: ["Zuhören", "weiter", svg("weiter",
-      kind(52, 64, 1.35, { haut: 1, haar: 0, hemd: 5, frisur: "kurz", blick: 1 }) + kreis(71, 50, 6.5, F.haut[1]) + `<path d="M66 44 q5 -3 9 1" stroke="${F.haut[1]}" stroke-width="3" fill="none" stroke-linecap="round"/>`
-      + `<path d="M84 44 q5 6 0 12 M91 39 q9 11 0 22 M98 34 q13 16 0 32" fill="none" stroke="${BEREICH.weiter[1]}" stroke-width="3.2" stroke-linecap="round"/>`)],
+      kind(32, 64, 1.12, { gross: true, haut: 0, haar: 1, hemd: 4, frisur: "dutt", blick: 1, mund: MUND_AUF })
+      + `<path d="M52 50 q4 6 0 12 M58 46 q7 10 0 20 M64 42 q10 14 0 28" fill="none" stroke="${BEREICH.weiter[1]}" stroke-width="3" stroke-linecap="round"/>`
+      + kind(91, 78, 1.18, { haut: 2, haar: 3, hemd: 2, frisur: "kurz", blick: -1 })
+      + arm(80, 88, 75, 74, F.hemd[2], 6.5) + `<ellipse cx="74" cy="66" rx="4" ry="7.2" fill="#b07a4f" transform="rotate(-12 74 66)"/>`)],
     schauen: ["Nach vorn schauen", "weiter", svg("weiter",
-      `<path d="M20 60 Q60 22 100 60 Q60 98 20 60Z" fill="#ffffff"/>` + kreis(60, 60, 17, "#5aa9c9") + kreis(60, 60, 8.5, F.augen) + kreis(64, 55, 3.6, "#ffffff")
-      + `<path d="M20 60 Q60 22 100 60" fill="none" stroke="${F.augen}" stroke-width="3.4" stroke-linecap="round"/>`
-      + `<path d="M34 39 l-5 -7 M60 31 v-9 M86 39 l5 -7" stroke="${F.augen}" stroke-width="3" stroke-linecap="round"/>`)],
-    aufraeumen: ["Auf­räumen", "weiter", svg("weiter",
-      rund(36, 30, 20, 26, 2.5, F.hemd[0], ` transform="rotate(-14 46 43)"`) + `<path d="M40 30 v24" stroke="#4778cf" stroke-width="2.4" transform="rotate(-14 46 43)"/>`
-      + kreis(74, 42, 11, F.hemd[1]) + `<path d="M63.5 42 h21 M74 31 q5 11 0 22" stroke="#ffffff" stroke-width="2" fill="none"/>` + stift(52, 58, 22, 8)
-      + `<path d="M26 62 H94 L89 99 Q88.5 103 84 103 H36 Q31.5 103 31 99Z" fill="#7fbf9b"/>` + rund(24, 58, 72, 10, 4, "#5aa880")
-      + `<path d="M50 80 h20" stroke="#4e9b73" stroke-width="3" stroke-linecap="round"/>` + `<path d="M97 22 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="${F.hemd[3]}"/>`)],
+      rund(46, 14, 58, 34, 5, "#3f6f5c") + rund(49.5, 17.5, 51, 27, 3.5, "#4c8370") + `<path d="M57 26h20M57 35h32" stroke="#e9f3ee" stroke-width="2.4" stroke-linecap="round"/>`
+      + rund(14, 80, 96, 10, 4, F.tisch) + rund(14, 86, 96, 8, 3, F.tischKante)
+      + `<path d="M34 70 L54 70 L100 48 L50 48 Z" fill="${BEREICH.weiter[1]}" opacity=".16"/>`
+      + `<path d="M46 66 L72 52" stroke="${BEREICH.weiter[1]}" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 6.5"/><path d="M71 47.5 L78.5 49.5 L74.5 56" fill="none" stroke="${BEREICH.weiter[1]}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`
+      + hinten(44, 100, 1.2, { haar: 4, hemd: 0, frisur: "zopf" }) + hinten(88, 104, .9, { haar: 0, hemd: 2 }))],
+    aufraeumen: ["Auf\u00adräumen", "weiter", svg("weiter",
+      rund(66, 24, 40, 76, 4, F.tischKante) + rund(69.5, 27.5, 33, 30, 2.5, "#f4e6d4") + rund(69.5, 61, 33, 35.5, 2.5, "#f4e6d4")
+      + rund(72, 33, 6, 24.5, 1.5, F.hemd[0]) + rund(78.5, 36, 6, 21.5, 1.5, F.hemd[3]) + `<rect x="85" y="31" width="6" height="26" rx="1.5" fill="${F.hemd[4]}" opacity=".18" stroke="${F.hemd[4]}" stroke-width="1.2" stroke-dasharray="2 2"/>` + rund(92.5, 34, 6, 23.5, 1.5, F.hemd[2])
+      + rund(72, 75, 28, 21.5, 3, "#7fbf9b") + rund(72, 75, 28, 6, 3, "#5aa880")
+      + kind(30, 80, 1.1, { haut: 0, haar: 1, hemd: 1, frisur: "lang", blick: 1, mund: MUND_LACH })
+      + arm(42, 86, 50, 72, F.hemd[1], 5.5) + rund(48, 56, 7, 20, 1.5, F.hemd[4], ` transform="rotate(14 51.5 66)"`) + kreis(51, 71, 3.6, F.haut[0])
+      + `<path d="M54 50 Q66 34 82 38" fill="none" stroke="${BEREICH.weiter[1]}" stroke-width="2.8" stroke-linecap="round"/><path d="M77 33.5 L83 38 L77.5 42.5" fill="none" stroke="${BEREICH.weiter[1]}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>`)],
   };
   window.KL_BILDER = BILDER;
 })();
