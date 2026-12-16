@@ -3,7 +3,7 @@ titel: Lebensraum Wald
 bereich: natur
 klassen: 3, 4
 kurz: Stockwerke des Waldes, Tiere und Pflanzen, Bedeutung und Gefährdung des Waldes.
-lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-5, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2
+lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-3, th15-s-5, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2
 bild: sachunterricht/wald.svg
 buch: wf 6–11, 44–51, 52–75, 76–89 | wb 6, 10, 13–19, 24–33, 36–45, 52–59, 66, 68–73, 84–89 | wfe 6–53 | tiw 4–29 | wrb 3, 10–11, 165, 247–249 | mat wkk:1, wdo:1, whb:1, wbp:7, tiw:1
 schlagworte: Wald, Stockwerke, Kronenschicht, Strauchschicht, Krautschicht, Moosschicht, Wurzelschicht, Fuchs, Reh, Wildschwein, Specht, Pilze, Totholz, Waldsterben, Borkenkäfer, Nationalpark, Aufforstung, Klimawandel

@@ -3,7 +3,7 @@ titel: Vögel
 bereich: natur
 klassen: 1, 2, 3, 4
 kurz: Körperbau, Federn, Nestbau, heimische Vögel, Zugvögel und Vogelschutz.
-lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, pr-nawi-tb4, pr-nawi-tb5
+lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-4, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/vogel.svg
 buch: gaf 40–41, 51, 64–65, 70–73, 78–79 | wrb 24, 36–39, 47–50, 118–119, 122–123, 129–131, 136–142, 185, 199, 243, 260, 262
 schlagworte: Vögel, Federn, Schnabel, Nest, Ei, Amsel, Meise, Spatz, Rotkehlchen, Stieglitz, Distelfink, Neuntöter, Grünspecht, Buntspecht, Waldrand, Gesang, Zugvögel, Standvögel, Vogelschutz, Nistkasten, Vogelzug

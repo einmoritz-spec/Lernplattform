@@ -3,7 +3,7 @@ titel: Konsum, Geld und Werbung
 bereich: gesellschaft
 klassen: 1, 2, 3, 4
 kurz: Wünsche und Bedürfnisse, Taschengeld, Werbung durchschauen und nachhaltig einkaufen.
-lehrplan: lsa-s12-arbeit, lsa-s34-konsum, he-s-gesellschaft, th15-s-23, he-s-beurteilen, pr-sowi-tb4, pr-med, pr-ne, pr-sowi-dah4
+lehrplan: lsa-s12-arbeit, lsa-s34-konsum, he-s-gesellschaft, th26-s-25, th15-s-23, he-s-beurteilen, pr-sowi-tb4, pr-med, pr-ne, pr-sowi-dah4
 bild: sachunterricht/einkauf.svg
 buch: mle 2, 5–8 | mfj 32–33
 schlagworte: Konsum, Bedürfnis, Wunsch, Taschengeld, sparen, Werbung, Influencer, Produktkette, Lieferkette, nachhaltig einkaufen, fairer Handel, ökologischer Fußabdruck, Siegel, Lebensmittel einkaufen, Kassenzone, Quengelzone, Platzierung, Fruchtjoghurt, Zutatenliste, Unverpackt, Hofladen, Wochenmarkt, Nudging

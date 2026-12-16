@@ -3,7 +3,7 @@ titel: Sonne, Mond und Planeten
 bereich: phaenomene
 klassen: 1, 2, 3, 4
 kurz: Tag und Nacht, Jahreszeiten, Mondphasen und die Planeten unseres Sonnensystems.
-lehrplan: lsa-s12-natur, he-s-natur, th15-s-15, pr-nawi-tb3, pr-geo-tb1, pr-ls-geo34, pr-geo-dah1
+lehrplan: lsa-s12-natur, he-s-natur, th26-s-12, th15-s-15, pr-nawi-tb3, pr-geo-tb1, pr-ls-geo34, pr-geo-dah1
 bild: sachunterricht/planeten.svg
 schlagworte: Sonne, Mond, Erde, Planeten, Sonnensystem, Tag und Nacht, Erdrotation, Jahreszeiten, Mondphasen, Neumond, Vollmond, Merkur, Venus, Mars, Jupiter, Saturn, Uranus, Neptun, Galilei, Kopernikus
 ---

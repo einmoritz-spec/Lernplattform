@@ -3,7 +3,7 @@ titel: Schwimmen und Sinken
 bereich: phaenomene
 klassen: 1, 2
 kurz: Was schwimmt, was sinkt? Material, Form und Auftrieb erforschen.
-lehrplan: lsa-s12-stoffe, he-s-natur, th15-s-9, th15-s-12, he-s-erkunden, pr-nawi-tb1, pr-nawi-tb3, pr-nawi-dah2
+lehrplan: lsa-s12-stoffe, he-s-natur, th26-s-8, th15-s-9, th15-s-12, he-s-erkunden, pr-nawi-tb1, pr-nawi-tb3, pr-nawi-dah2
 bild: sachunterricht/schwimmen.svg
 schlagworte: schwimmen, sinken, schweben, Auftrieb, Knetboot, Material, Form, Verdrängung, Schiff, Holz, Metall, Vermutung, Experiment
 ---

@@ -3,7 +3,7 @@ titel: Nahrungsketten und Artenschutz
 bereich: natur
 klassen: 3, 4
 kurz: Wer frisst wen? Nahrungsbeziehungen, Gleichgewicht in der Natur und Schutz bedrohter Arten.
-lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb5, pr-nawi-dah3
+lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-3, th26-s-4, th15-s-6, pr-nawi-tb5, pr-nawi-dah3
 bild: sachunterricht/nahrungskette.svg
 buch: lkb 132–133 | wrb 96–97, 130–131 | wf 13, 17, 21, 29, 33, 37, 41, 53, 55, 57, 61, 65, 69, 71, 73, 75, 76, 80–81, 89 | gaf 55, 57–58, 65, 69, 76–77
 schlagworte: Nahrungskette, Nahrungsnetz, Produzent, Pflanzenfresser, Fleischfresser, Allesfresser, Räuber, Beute, Gleichgewicht, Artenschutz, Rote Liste, Biodiversität, Wolf, Luchs

@@ -3,7 +3,7 @@ titel: Zeit erleben – Tag, Woche, Jahr
 bereich: zeit
 klassen: 1, 2
 kurz: Tagesablauf, Wochentage, Monate, Jahreszeiten und Feste im Jahreskreis.
-lehrplan: lsa-s12-lebensgeschichte, he-s-zeit, th15-s-15, pr-hist-tb1
+lehrplan: lsa-s12-lebensgeschichte, he-s-zeit, th26-s-12, th15-s-15, pr-hist-tb1
 bild: sachunterricht/kalender.svg
 schlagworte: Zeit, Tagesablauf, Wochentage, Monate, Jahreszeiten, Jahreskreis, Kalender, Stundenplan, Geburtstag, Feste, gestern heute morgen, Vergangenheit, Zukunft
 ---

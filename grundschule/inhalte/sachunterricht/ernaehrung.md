@@ -3,7 +3,7 @@ titel: Gesunde Ernährung
 bereich: mensch
 klassen: 1, 2, 3, 4
 kurz: Ernährungspyramide, Frühstück und Pausenbrot, Süßes als Extra, gut für dich und die Umwelt – und Projekttage Ernährung.
-lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th15-s-2, he-s-beurteilen, pr-ges, pr-sowi-tb4, pr-ls-ges
+lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th26-s-5, th15-s-2, he-s-beurteilen, pr-ges, pr-sowi-tb4, pr-ls-ges
 bild: sachunterricht/ernaehrung.svg
 buch: epp 1 | lef 6–63 | mes 2–7, 14–15 | mfj 14–16 | sas 3–8, 22–23 | ptg 2–6
 schlagworte: Ernährung, Ernährungskreis, Ernährungspyramide, Obst, Gemüse, Getreide, Milch, Wasser, Zucker, Pausenbrot, Frühstück, saisonal, regional, Lebensmittelverschwendung, Ampelfarben, Portion, Pyramidenfrühstück, Projekttag, Mission, Feinschmecker

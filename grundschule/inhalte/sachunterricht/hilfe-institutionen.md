@@ -3,7 +3,7 @@ titel: Feuerwehr, Polizei und Hilfsorganisationen
 bereich: gesellschaft
 klassen: 1, 2, 3, 4
 kurz: Wer hilft uns? Aufgaben von Feuerwehr, Polizei, Rettungsdienst und öffentlichen Einrichtungen.
-lehrplan: lsa-s12-arbeit, he-s-gesellschaft, th15-s-22, pr-sowi-tb1, pr-sowi-tb3, pr-sowi-tb5
+lehrplan: lsa-s12-arbeit, he-s-gesellschaft, th26-s-24, th26-s-6, th15-s-22, pr-sowi-tb1, pr-sowi-tb3, pr-sowi-tb5
 bild: sachunterricht/feuerwehr.svg
 schlagworte: Feuerwehr, Polizei, Rettungsdienst, Notruf, 112, 110, Hilfsorganisationen, DRK, THW, freiwillige Feuerwehr, Bücherei, Rathaus, Bürgeramt, öffentliche Einrichtungen
 ---

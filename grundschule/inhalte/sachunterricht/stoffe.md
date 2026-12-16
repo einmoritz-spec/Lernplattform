@@ -3,7 +3,7 @@ titel: Materialien und ihre Eigenschaften
 bereich: phaenomene
 klassen: 1, 2
 kurz: Holz, Metall, Glas, Kunststoff, Papier, Wolle – untersuchen, vergleichen und sinnvoll nutzen.
-lehrplan: lsa-s12-stoffe, he-s-natur, th15-s-12, he-s-erkunden, pr-nawi-tb1, pr-nawi-dah1
+lehrplan: lsa-s12-stoffe, he-s-natur, th26-s-8, th15-s-12, he-s-erkunden, pr-nawi-tb1, pr-nawi-dah1
 bild: sachunterricht/stoffe.svg
 schlagworte: Material, Stoff, Holz, Metall, Glas, Kunststoff, Papier, Wolle, formbar, elastisch, fest, löslich, durchsichtig, wasserdicht, abbaubar, Eigenschaften, Zucker lösen
 ---

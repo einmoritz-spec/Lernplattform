@@ -3,7 +3,7 @@ titel: Medien im Alltag
 bereich: medien
 klassen: 1, 2, 3, 4
 kurz: Medienarten, Mediennutzung reflektieren, Absichten von Medien erkennen, Bildschirmzeit.
-lehrplan: lsa-s34-digital, he-s-gesellschaft, th15-s-23, he-s-beurteilen, pr-med, pr-sowi-tb4
+lehrplan: lsa-s34-digital, he-s-gesellschaft, th26-s-16, th26-s-11, th15-s-23, he-s-beurteilen, pr-med, pr-sowi-tb4
 bild: sachunterricht/tablet.svg
 schlagworte: Medien, Fernsehen, Radio, Zeitung, Buch, Smartphone, Tablet, Spielkonsole, Mediennutzung, Bildschirmzeit, Medientagebuch, Werbung, Information, Unterhaltung, Massenmedien
 ---

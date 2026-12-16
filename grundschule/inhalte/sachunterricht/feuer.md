@@ -3,7 +3,7 @@ titel: Feuer und Brandschutz
 bereich: phaenomene
 klassen: 3, 4
 kurz: Was ein Feuer braucht, wie man es löscht und wie man sich im Brandfall verhält.
-lehrplan: lsa-s34-energie, he-s-natur, th15-s-10, th15-s-12, pr-nawi-tb2, pr-nawi-tb1
+lehrplan: lsa-s34-energie, he-s-natur, th26-s-8, th26-s-6, th15-s-10, th15-s-12, pr-nawi-tb2, pr-nawi-tb1
 bild: sachunterricht/feuer.svg
 buch: lfr 16–19, 39–45, 63–67, 78–86, 142–149, 162–165
 schlagworte: Feuer, Verbrennung, Verbrennungsdreieck, brennbares Material, Sauerstoff, Zündtemperatur, Mengenverhältnis, löschen, Ersticken, Kühlen, Fettexplosion, Brandrauch, Kohlenmonoxid, Rauchwarnmelder, Fluchtweg, Sammelstelle, Rettungszeichen, Notruf, 112, fünf W, Sirene, Feuerwehr, Retten, Löschen, Bergen, Schützen, Brandschutzerziehung

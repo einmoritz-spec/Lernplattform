@@ -3,7 +3,7 @@ titel: Meine Lebensgeschichte
 bereich: zeit
 klassen: 1, 2
 kurz: Wie ich gewachsen bin: Fotos, Erinnerungen und Quellen auf dem Zeitstrahl.
-lehrplan: lsa-s12-lebensgeschichte, he-s-zeit, th15-s-15, pr-hist-tb1, pr-hist-tb3, pr-hist-dah3
+lehrplan: lsa-s12-lebensgeschichte, he-s-zeit, th26-s-13, th26-s-12, th15-s-15, pr-hist-tb1, pr-hist-tb3, pr-hist-dah3
 bild: sachunterricht/zeitstrahl.svg
 schlagworte: Lebensgeschichte, Zeitstrahl, Babyfoto, Erinnerung, Quelle, Vergangenheit, Gegenwart, Zukunft, Ich-Buch, Familie, Lebenslauf
 ---

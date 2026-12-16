@@ -3,7 +3,7 @@ titel: Klassengemeinschaft und Regeln
 bereich: gesellschaft
 klassen: 1, 2
 kurz: Miteinander in der Klasse: Regeln vereinbaren, Dienste übernehmen, Streit lösen.
-lehrplan: lsa-s34-demokratie, he-s-gesellschaft, th15-s-17, he-s-darstellen, pr-sowi-tb3, pr-sowi-dah1, pr-sowi-dah2
+lehrplan: lsa-s34-demokratie, he-s-gesellschaft, th26-s-22, th15-s-17, he-s-darstellen, pr-sowi-tb3, pr-sowi-dah1, pr-sowi-dah2
 bild: sachunterricht/klasse.svg
 schlagworte: Klassengemeinschaft, Klassenregeln, Klassendienste, Streitschlichtung, Freundschaft, Gefühle, Anderssein, Rechte und Pflichten, Klassenrat, Gemeinschaft
 ---

@@ -3,7 +3,7 @@ titel: Haustiere
 bereich: natur
 klassen: 1, 2, 3, 4
 kurz: Welches Tier passt zu mir? Kleintiere, Hunde, Katzen, Fische und Vögel richtig halten, ihre Körpersprache verstehen und Verantwortung übernehmen.
-lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, pr-nawi-tb4, pr-nawi-tb5
+lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-4, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/haustiere/collie.webp
 buch: htf 6–59
 schlagworte: Haustier, Heimtier, Kaninchen, Meerschweinchen, Ratte, Degu, Farbmaus, Hamster, Hund, Hunderasse, Katze, Katzenrasse, Guppy, Goldfisch, Aquarium, Wellensittich, Kanarienvogel, Nymphensittich, Terrarium, Körpersprache, Tierheim, Züchter, Qualzucht, Mikrochip, Kastration, artgerecht, Tierschutz, Verantwortung

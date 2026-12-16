@@ -3,7 +3,7 @@ titel: Lebensraum Gewässer
 bereich: natur
 klassen: 3, 4
 kurz: Übersicht und Einstieg: Was ein Gewässer ist, stehend und fließend, Leben im Wasser, Gewässerschutz – mit Wegweiser zu allen Unterthemen.
-lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
+lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/gewaesser-tpw/gewaesser/teich-zu-ablauf.webp
 buch: tpw 5–12, 24, 34 | gwf 46–91
 schlagworte: Gewässer, Teich, See, Bach, Fluss, Meer, stehendes Gewässer, fließendes Gewässer, Moor, Grundwasser, Speichern, Transportieren, Sauerstoff, Temperatur, Salz, Nährstoffe, Frosch, Libelle, Wasserläufer, Fisch, Schilf, Seerose, Gewässerschutz, Wassergüte

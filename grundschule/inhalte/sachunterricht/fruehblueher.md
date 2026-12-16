@@ -3,7 +3,7 @@ titel: Frühblüher
 bereich: natur
 klassen: 1, 2
 kurz: Schneeglöckchen, Tulpe, Krokus – warum sie so früh blühen können.
-lehrplan: lsa-s12-tiere, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
+lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/fruehblueher.svg
 buch: bgbm 1–2, 4–7
 schlagworte: Frühblüher, Zwiebel, Knolle, Speicherorgan, Schneeglöckchen, Krokus, Tulpe, Narzisse, Märzenbecher, Buschwindröschen, Leberblümchen, Frühling

@@ -3,7 +3,7 @@ titel: Berufe und Arbeit
 bereich: gesellschaft
 klassen: 1, 2, 3, 4
 kurz: Berufe entdecken, Werkzeuge kennen, Erwerbsarbeit, Ehrenamt und Arbeitsteilung.
-lehrplan: lsa-s12-arbeit, he-s-gesellschaft, th15-s-22, pr-te-tb3, pr-sowi-tb5, pr-sowi-dah4, pr-te-dah2
+lehrplan: lsa-s12-arbeit, he-s-gesellschaft, th26-s-28, th26-s-21, th15-s-22, pr-te-tb3, pr-sowi-tb5, pr-sowi-dah4, pr-te-dah2
 bild: sachunterricht/berufe.svg
 buch: laf 18, 53, 65, 85
 schlagworte: Berufe, Arbeit, Werkzeuge, Handwerk, Arbeitsteilung, Erwerbsarbeit, Ehrenamt, Hausarbeit, Traumberuf, Berufe ohne Klischees, Betriebserkundung

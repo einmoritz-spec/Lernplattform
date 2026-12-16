@@ -3,7 +3,7 @@ titel: Wetter
 bereich: phaenomene
 klassen: 1, 2, 3, 4
 kurz: Temperatur, Niederschlag, Wind und Wolken beobachten, messen und protokollieren.
-lehrplan: lsa-s12-natur, he-s-natur, th15-s-8, he-s-dokumentieren, he-s-darstellen, pr-geo-tb1, pr-nawi-tb3, pr-nawi-dah2
+lehrplan: lsa-s12-natur, he-s-natur, th26-s-7, th15-s-8, he-s-dokumentieren, he-s-darstellen, pr-geo-tb1, pr-nawi-tb3, pr-nawi-dah2
 bild: sachunterricht/wetter.svg
 schlagworte: Wetter, Temperatur, Thermometer, Grad Celsius, Niederschlag, Regen, Schnee, Hagel, Nebel, Tau, Reif, Wind, Windrichtung, Wolken, Wetterbericht, Wetterstation, Extremwetter, Gewitter
 ---
