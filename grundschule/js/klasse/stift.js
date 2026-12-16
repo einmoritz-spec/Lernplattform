@@ -123,7 +123,7 @@
   function zeigeLeiste() {
     if (leiste?.isConnected) { leisteNeu(); return; }
     leiste = document.createElement("div"); leiste.className = "kw-stift-leiste";
-    const wz = [["stift", "Stift", "M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"], ["marker", "Marker", "M9 15l-5 5h6l2-2M9 15l7-7 3 3-7 7zM14 6l4-4 3 3-4 4"], ["radierer", "Radierer", "M8 20h12M5 15l9-9 5 5-9 9H8z"]];
+    const wz = [["stift", "Stift", "M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"], ["marker", "Marker", `<rect x="9" y="2.5" width="6" height="11" rx="1.5"/><path d="M9 13.5l1 3h4l1-3M10.5 16.5v2.5l3-1.2v-1.3"/><path d="M4 21.5h16" style="stroke-width:2.6;opacity:.4"/>`], ["radierer", "Radierer", "M8 20h12M5 15l9-9 5 5-9 9H8z"]];
     leiste.innerHTML = `${wz.map(([k, n, d]) => `<button data-w="${k}" class="${S.werkzeug === k ? "an" : ""}" data-tip="${n}">${ic(d)}</button>`).join("")}
       <i></i>${FARBEN.map(([n, f], i) => `<button data-f="${i}" class="farbe ${S.farbe === i ? "an" : ""}" style="--f:${f}" data-tip="${n}"><span></span></button>`).join("")}
       <button data-d>${ic("M5 12h14")}</button>
