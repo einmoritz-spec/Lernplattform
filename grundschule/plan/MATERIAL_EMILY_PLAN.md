@@ -314,5 +314,39 @@ Jahreszahlen „o. J.“ beim Anlegen am Impressum bzw. an den PDF-Metadaten pr�
 - [x] Etappe 3: Tipps für Bildergeschichten (Sachinfo + Für Kinder/Tafel), Bildfolgen „Tannenbaum“ und „Hebel“ im Baustein „Bildergeschichte“, Hebel-Thema.
 - [x] Etappe 4: Baustein „Mal-Bus“ (eigene Datei `js/blatt/bausteine-malbus.js` statt Modus der Rechentabelle – einfacher und mit eigenem Löser), Themen Einmaleins und Halbschriftlich, Mia im Baustein-Verzeichnis.
 - [x] Etappe 5: Stundeneinstieg (Mister X, Zahlendetektiv, Zahlen würfeln, Aufgabe des Tages, Rechentrickforscher, Schätzfrage, Sachaufgabe des Tages, Schnellgucken, Zählen mit Blubb, Fliegenklatschen, Richtig oder falsch, Angebotstisch, ABC-Methode, Vier Ecken, Kartenmemory); Spiele (Bewegte Mathematik: Hüpfschlange, Würfel-Aufgaben, Gruppen würfeln, Reise zu den Formen, Formen-Diktat, Körper-Suche, Ball-Zuwurf; Fußballquiz, Bingo, Wanderrechnen).
-- [ ] Etappe 6–12: Geld verstehen, Matherad-Sachinfo, Bilderbuch, Lesen (Blitzlesen-Modus), Lieder, Märchen/Fabeln (Märchenrätsel neu gesetzt), Deutschland-Thema, rsg/brs.
-- [ ] Offen: allgemeiner Baustein „Spielanleitung“ für Klassenleben-Spiele (ganz/halb/Viertel, wie „Spielanleitung Wald“), damit Bingo, Fußballquiz usw. druckbar sind.
+- [x] Etappe 6: Geld verstehen (`gvs`) in „Konsum, Geld und Werbung“ und „Geld“; Taschengeldparagraph korrekt nach § 110 BGB (`bgb`); Druckvorlagen Budgetplaner, Taschengeldtagebuch, Checkliste, Knobelseiten.
+- [x] Etappe 7: Matherad-Sachinfo (`mrdk`): Rechentricks (halbschriftlich), Normalverfahren mit Sprechweise (schriftliche Addition), Abzieh- und Auffüllverfahren an einem Beispiel (schriftliche Subtraktion), Würfelgebäude (Bauregeln, Rücken an Rücken, 15 Gebäude, Belegt „Was heißt verschieden?“), Faltschnitte im Kopf (Symmetrie), Parkettieren und Escher (ohne den widersprüchlichen Satz S. 242), Parallelen, rechte Winkel und Zirkel (Geodreieck und Zirkel). Druckfehler beim Übernehmen berichtigt.
+- [x] Etappe 8–9: Bilderbuch (`thi`) in „Kinderbücher“, Blitzlesen „Wort zu viel“ (`flh`) als Vorlage im Baustein „Markieren“, Anleitungen lesen (`rsl`).
+- [x] Etappe 10: Liederbuch (`kws`, 47 Lieder ohne „Drei Chinesen“ und „Mariechen saß auf einem Stein“) als Klassenleben-Eintrag unter Begrüßung › Lieder und Verse und im Jahreskreis (Frühling, Herbst, Winter), Druckseite je Lied, Tafel-Werkzeug `liederbuch` (Liste nach Gruppen, Notenblatt auf den Notensatz zugeschnitten, Pfeile blättern). Fehler im Liederbuch in Lesefassung und Druckseiten berichtigt (Lebensdaten Hoffmann von Fallersleben, „Melodie“, „Volksweise“, „Hänschen klein“, „Morgen, Kinder, wird's was geben“).
+- [x] Etappe 11: Märchen (`khm`): Baustein „Märchenrätsel“ (36 Inhalts- und Titelkarten neu gesetzt, Titel als Anfangsbuchstaben / ganz / beides, Kontrollzahl), Klassenleben „Märchenrätsel“ mit Knopf „Karten aufs Arbeitsblatt“ (neues Feld `blatt:`), Vorlesespiele „Wer wird Lesekönig?“, „Wörter raten“, „Das Fehler-Spiel“ (übersetzt), Vorlage „Der Löwe und die Maus“ im Baustein „Geschichte ordnen“ (Tempus berichtigt), Zettel-Methode in „Märchen“; Kohl im Baustein-Verzeichnis.
+- [x] Etappe 12: neues SU-Thema „Deutschland und seine Bundesländer“ (`hdk` Plakat als Druckseiten, Sachinfo nach dem Jungen Politik-Lexikon der bpb `bpbbl`, `bpbfs`), Klassenleben „Willkommensplakat“; Rico-Geometrie-Druckseiten in Symmetrie und Körper; Rechen-Set-Ideen (`brs`) in Zahlzerlegung.
+- [x] Baustein „Spielanleitung“ für alle Klassenleben-Spiele (ganz/halb/Viertel, übersetzt), Knopf „Anleitung aufs Arbeitsblatt“.
+
+## 10. Abschluss
+
+**Ohne Beleg (neu dazugekommen):** „Deutschland“: Abschnitt „Die eigene Region einordnen“ und die Idee „Bundesland-Steckbrief“; „Würfelgebäude“: der Satz, dass es ohne Spiegelbilder 12 Gebäude sind (nachgerechnet). Alles andere Neue hat einen „S.“-Beleg.
+
+**Vollständigkeits-Abgleich (Ordner „0 Bedenkenlos nutzbar“, 29 Dateien):**
+
+| Datei | Im Portal | Bewusst nicht |
+|---|---|---|
+| PIKAS Mathekonferenzen | Klassenleben Mathekonferenz, Druckvorlagen 1–9, Mathe-Themen | Beispielsatz S. 6 (fehlerhaft) |
+| Matherad DK 3/4 | Stundeneinstiege, kooperative Formen, Sachinfo (Etappe 7) | Abbildungen (Arbeitsbuchseiten, Fotos), Platzhalter-KVs, fehlerhafte Stellen (OFFEN) |
+| Matherad KV Mathekonferenz / Rechentricks | Druckvorlagen | – |
+| Mia: Mal-Bus 1, Große Zahlen, Mal mit 2 und 4, Geld | Baustein Mal-Bus, Druckseiten (berichtigt), Einmaleins/Halbschriftlich | Geld S. 1 (1. Euro-Serie), Rechenmarathon, Wettrennen |
+| Bewegte Mathematik | 7 Spiele im Klassenleben | übrige Spiele (Produktmaterial, Ausscheiden, Sicherheit) |
+| Schüler-Rechen-Set | 2 Ideen in Zahlzerlegung | Elternratgeber-Teile, Stufen-Kopien |
+| Rico Geometrie | 5 Druckseiten (Symmetrie, Körper) | – |
+| Zebra Tipps, Zebrafanclub ordnen/schreiben | Sachinfo + Tafel, Bildfolge Tannenbaum, Druckvorlagen | – |
+| Lesen mit Rico 9–11 | Anleitungen lesen, Bildfolge Hebel, Druckvorlagen | – |
+| Förderheft Lesen 3 | Blitzlesen-Vorlage, Druckvorlagen | – |
+| Kohl Märchen, Fabeln & Sagen | Märchenrätsel, Vorlesespiele, Löwe und Maus, Zettel-Methode | Das kalte Herz, Krabat, Hasen und Frösche, Ronja, Kaisers neue Kleider (modernisiert), Fehlertexte, Lösungsseiten, Bilder |
+| Thiele: Das Bilderbuch | Sachinfo „Das Bilderbuch“ in Kinderbücher | Illustrationen |
+| VL 5 Erstleseliteratur | – | nicht zitierfähig; Literaturliste in OFFEN |
+| DSGV Geld verstehen | Konsum/Geld, Druckvorlagen | Taschengeldparagraph-Fassung des Hefts, Campions, QR-Codes |
+| Betzold Honigbiene | – | Fachfehler (OFFEN) |
+| bpb-Plakat Deutschland | Thema Deutschland, Willkommensplakat | – |
+| Kinder wollen singen | Liederbuch (47 Lieder) | Drei Chinesen, Mariechen |
+| 77 Unterrichtseinstiege (4 Scans) | Stundeneinstiege, Spiele, kooperative Formen | abgeschnittene Ideen, Szenisches Lernen (unbelegte Wirkversprechen) |
+| forscher Herbst 2023 | – | KI eingesetzt |
+| Mit KI die Umwelt entdecken | – | KI-Bilder, Sachfehler |
