@@ -63,6 +63,11 @@ GUS plant **Unterrichtseinheiten**, nicht Einzelstunden (Tänzer u. a. 2020, S. 
   - Literaturverzeichnis: erst einmal alle Quellen des Themas (wie Quellen-Knopf) + Lehrplan Thüringen + Perspektivrahmen; in der Planung nicht verwendete Einträge in leicht rotem Text, damit er sie streichen kann.
 - **Übersichts-PDF** für beides: einzelne Stunde und ganze Einheit.
 
+## Stand (16. Dez. 2026)
+
+Umgesetzt: GUS-Einheit für SU/SG (`js/planung-einheit.js`), Reflexion nach Kahlert und Kurzreflexion (`js/planung-reflexion.js`), Übersichts-PDF für Stunde und Einheit, Verlaufsplan einzeln als PDF und Word (Times New Roman, echte Tabelle), Beobachtungsbogen, Feld „Lernvoraussetzungen“, Rundgang-Stationen. Texte in `daten/planung-literatur.json` (142 Reflexionsfragen aus Kap. 9–17, Klafkis Grundfragen S. 138, Kahlert A–H, Leitfragen S. 271).
+Offen: Word-Datei für den ausformulierten Entwurf (wartet auf seine Gliederungsvorgaben).
+
 ## Handouts Waldexkursion (kommen in neuem Chat)
 
 hne, hwb, hmy, hns, hwa, hbp in `daten/literatur.json` haben „S.“-Links, aber kein PDF → PDFs komprimiert nach `literatur/sachunterricht/exkursion/` und `pdf`-Feld setzen. Naturschatzkiste nennt drei Studierende namentlich (öffentliches Repo).
