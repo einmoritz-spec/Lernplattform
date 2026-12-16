@@ -6,13 +6,16 @@
   const VOR = [1, 2, 3, 5, 10, 15, 20, 30, 45, 60];
   const FARBEN = { blau: ["Blau", "#3d7be0"], rot: ["Rot", "#e2574a"], gruen: ["Grün", "#2f9e66"], lila: ["Lila", "#8a5fd6"], orange: ["Orange", "#e98a1f"] };
   let el, hoerer, taste, ziehSkala = 0, ziehAbbruch = null;
-  const E = () => einst("timer", { ton: true, dauer: 5, farbe: "blau", ziffern: true, warnen: true, form: "rund", waehrend: "", danach: "", rand: false });
+  const E = () => { const e = einst("timer", { ton: true, dauer: 5, farbe: "blau", ziffern: true, warnen: true, form: "rund", rand: false }); delete e.waehrend; delete e.danach; return e; }; // Bilder werden nicht gespeichert
   /* Farbe: einer der Töne oder eine eigene (#rrggbb) */
   const farbeHex = () => FARBEN[E().farbe]?.[1] || (/^#[0-9a-f]{6}$/i.test(E().farbe) ? E().farbe : FARBEN.blau[1]);
   const form = () => ["eckig", "balken"].includes(E().form) ? E().form : "rund";
   /* Bilder: „Währenddessen“ (wie sich die Kinder verhalten, solange die Zeit läuft) und „Danach“ (was nach Ablauf kommt).
      Ist die Zeit um, steht „Danach“ groß als Karte neben dem Timer (0:00). */
-  const bildVon = k => window.KL_BILDER?.[E()[k]] || null;
+  /* Form, Farbe, Ziffern, Rand usw. werden (pro Klasse) gespeichert; die Bilder nicht – sie gehören zur jeweiligen Aktivität
+     und gelten nur bis zum Zurücksetzen nach Ablauf bzw. bis die Seite neu geladen wird. */
+  T.bilder ||= { waehrend: "", danach: "" };
+  const bildVon = k => window.KL_BILDER?.[T.bilder[k]] || null;
   const mitteBild = () => T.fertig ? null : bildVon("waehrend");
 
   const skala = () => ziehSkala || SKALEN.find(s => s * 60e3 >= T.dauer) || 120;
@@ -153,7 +156,7 @@
     /* Zeit um und ein Danach-Bild gewählt: groß als Karte, der Timer mit 0:00 klein daneben */
     const jetzt = T.fertig && T.modus === "ab" ? bildVon("danach") : null, jk = $(".kw-t-jetzt", el);
     el.querySelector(".kw-timer").classList.toggle("danach-gross", !!jetzt);
-    if (jetzt && jk.dataset.k !== E().danach) { jk.dataset.k = E().danach; jk.innerHTML = `<div class="kw-t-jetzt-bild">${jetzt[2]}</div><b>${jetzt[0]}</b>`; }
+    if (jetzt && jk.dataset.k !== T.bilder.danach) { jk.dataset.k = T.bilder.danach; jk.innerHTML = `<div class="kw-t-jetzt-bild">${jetzt[2]}</div><b>${jetzt[0]}</b>`; }
     if (!jetzt) { jk.innerHTML = ""; jk.dataset.k = ""; }
     const s = $("#kwTStart", el);
     s.innerHTML = T.fertig ? ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4") + "Neu"
@@ -172,11 +175,12 @@
   /* Bedienung */
   function setzeDauer(ms) {
     ms = Math.max(5e3, Math.min(120 * 60e3, Math.round(ms / 1000) * 1000));
+    if (T.fertig) T.bilder.waehrend = T.bilder.danach = ""; // neue Runde nach Ablauf: Bilder der alten Aktivität weg
     T.dauer = ms; T.rest = ms; T.laeuft = false; T.fertig = false; E().dauer = ms / 60e3; speichern(); zeichne(); KL.timerChip();
   }
   function startPause() {
     if (T.modus === "ab") {
-      if (T.fertig) { T.fertig = false; T.rest = T.dauer; zeichne(); return; }
+      if (T.fertig) { T.fertig = false; T.rest = T.dauer; T.bilder.waehrend = T.bilder.danach = ""; zeichne(); KL.timerChip(); return; }
       if (T.laeuft) { T.laeuft = false; T.rest = Math.max(0, T.ende - Date.now()); }
       else { T.ende = Date.now() + T.rest; T.laeuft = true; }
     } else {
@@ -185,7 +189,7 @@
     }
     zeichne(); KL.timerChip();
   }
-  function zurueck() { T.laeuft = false; T.fertig = false; T.rest = T.dauer; T.gelaufen = 0; zeichne(); KL.timerChip(); }
+  function zurueck() { if (T.fertig) T.bilder.waehrend = T.bilder.danach = ""; T.laeuft = false; T.fertig = false; T.rest = T.dauer; T.gelaufen = 0; zeichne(); KL.timerChip(); }
   function plus(min) {
     if (T.modus !== "ab") return;
     if (T.laeuft) { T.ende = Math.max(Date.now() + 1000, T.ende + min * 60e3); T.rest = T.ende - Date.now(); T.dauer = Math.max(T.dauer, T.rest); zeichne(); }
@@ -283,7 +287,7 @@
       const fo = ev.target.closest("[data-form]"), fa = ev.target.closest("[data-f]"), d = ev.target.closest("[data-d]");
       if (fo) { E().form = fo.dataset.form; $$("[data-form]", p).forEach(x => x.classList.toggle("an", x === fo)); }
       else if (fa) { E().farbe = fa.dataset.f; $$("[data-f]", p).forEach(x => x.classList.toggle("an", x === fa)); $(".kw-tm-eigen", p)?.classList.remove("an"); }
-      else if (d) { E()[slot] = d.dataset.d; $$("[data-d]", p).forEach(x => x.classList.toggle("an", x === d)); $(".kw-tm-slot", p).innerHTML = slotKnopf("waehrend", "Währenddessen") + slotKnopf("danach", "Danach"); }
+      else if (d) { T.bilder[slot] = d.dataset.d; $$("[data-d]", p).forEach(x => x.classList.toggle("an", x === d)); $(".kw-tm-slot", p).innerHTML = slotKnopf("waehrend", "Währenddessen") + slotKnopf("danach", "Danach"); }
       else if (ev.target.closest("[data-slot]")) { slot = ev.target.closest("[data-slot]").dataset.slot; $(".kw-tm-slot", p).innerHTML = slotKnopf("waehrend", "Währenddessen") + slotKnopf("danach", "Danach"); $(".kw-tm-danach", p).innerHTML = bildwahlHtml(); return; }
       else return;
       neu();

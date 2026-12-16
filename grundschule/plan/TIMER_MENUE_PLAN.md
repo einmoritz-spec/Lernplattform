@@ -6,7 +6,7 @@ Freigegeben am 16. Dez. 2026 nach Mockups (Rechtsklick-Menü, Eckig, Balken, Dan
 - Rechtsklick auf das Zifferblatt (oder auf die kleine Uhr oben links) öffnet ein Menü an der Mausposition; auf Touch-Geräten langes Drücken (550 ms).
 - Menü: **Form** (Rund · Eckig · Balken), **Farbe** (fünf Töne + eigene Farbe über Farbwähler), **Danach** (kein Bild oder ein Arbeitsform-Bild), Schalter **Am Rand der Tafel ablaufen**.
 - Dieselben Zeilen stehen auch im Zahnrad-Menü (dort zusätzlich Gong, Ziffern, Warnfarben).
-- Alles pro Klasse gespeichert (`einst("timer")`: `form`, `farbe` = Schlüssel oder `#rrggbb`, `waehrend`, `danach`, `rand`).
+- Pro Klasse gespeichert (`einst("timer")`): `form`, `farbe` (Schlüssel oder `#rrggbb`), `ziffern`, `rand`, Gong, Warnfarben. **Nicht** gespeichert: die Bilder Währenddessen/Danach (`KL.T.bilder`, nur im Speicher) – sie gehören zur jeweiligen Aktivität und werden beim Neustart nach Ablauf (Neu, neue Dauer, Zurücksetzen) geleert.
 
 ## Formen
 - **Rund:** wie bisher.
