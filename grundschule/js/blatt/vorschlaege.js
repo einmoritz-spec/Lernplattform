@@ -85,7 +85,7 @@ const SPEZIAL = {
   "deutsch/handschrift": [["linien", { z: 6 }]],
   "deutsch/sachtexte": [["lesetext", { text: "maulwurf" }]], "deutsch/lesestrategien": [["lesetext", { text: "igel" }]],
   "deutsch/kinderbuch": [["steckbrief", { art: "buch" }], ["lesetext", { text: "neu" }], ["bewertung", { thema: "buch", form: "check" }, "Checkliste Buchvorstellung"], ["bewertung", { thema: "buch", form: "klasse" }, "Bewertung Buchvorstellung (Klasse)"]],
-  "deutsch/maerchen": [["lesetext", { text: "hase" }]], "deutsch/fabeln-sagen": [["lesetext", { text: "hase" }]],
+  "deutsch/maerchen": [["lesetext", { text: "hase" }], ["maerchenraetsel", {}, "Märchenrätsel: Inhalt und Titel"]], "deutsch/fabeln-sagen": [["lesetext", { text: "hase" }]],
   "deutsch/erzaehlung-schreiben": [["schreibplan", { art: "wfragen" }], ["bewertung", { thema: "geschichte34", form: "kind" }, "Bewertung Geschichten (Kurs 3/4)"], ["bewertung", { thema: "geschichte12", form: "kind" }, "Bewertung Geschichten (Kurs 1/2)"]], "deutsch/erzaehlen": [["schreibplan", { art: "wfragen" }]],
   "deutsch/kreatives-schreiben": [["schreibplan", { art: "elfchen" }], ["schreibplan", { art: "akrostichon" }, "Akrostichon"], ["bewertung", { thema: "geschichte34", form: "kind" }, "Bewertung Geschichten (Kurs 3/4)"]],
   "deutsch/vortragen": [["reflexion", {}, "Reflexionskarten"], ["bewertung", { thema: "praesentation", form: "check" }, "Checkliste Präsentation"], ["bewertung", { thema: "praesentation", form: "klasse" }, "Bewertung Präsentation (Klasse)"], ["bewertung", { thema: "plakat", form: "check" }, "Checkliste Plakat"], ["bewertung", { thema: "plakat", form: "klasse" }, "Bewertung Plakat (Klasse)"], ["bewertung", { thema: "gedicht", form: "smiley" }, "Auswertungsbogen Gedichtvortrag"]],

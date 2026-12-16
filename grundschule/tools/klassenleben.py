@@ -29,7 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 QUELLE = ROOT / "inhalte" / "klassenleben"
 ZIEL = ROOT / "daten" / "klassenleben.json"
-FELDER = {"sammlung", "unter", "auch", "kurz", "dauer", "klassen", "sozialform", "bewegung", "platz", "material", "wirkung", "quelle", "tafel", "link"}
+FELDER = {"sammlung", "unter", "auch", "kurz", "dauer", "klassen", "sozialform", "bewegung", "platz", "material", "wirkung", "quelle", "tafel", "link", "blatt"}
 WERTE = {"bewegung": {"ruhig", "mittel", "viel"}, "platz": {"wenig", "mittel", "viel"},
          "wirkung": {"aktivierend", "konzentrierend", "beruhigend"}}
 SONDER = {"Für die Kinder": "kinder", "ABC": "abc", "Geändert": "geaendert"}
@@ -117,6 +117,13 @@ def lies(datei, kat, kategorien, fehler):
         for a in e.pop("_abschnitte"):
             name, zeilen = a
             while zeilen and not zeilen[-1].strip(): zeilen.pop()
+            if name == "Druckvorlagen" and e.get("tafel") == "liederbuch":   # Liederbuch an der Tafel: Gruppe → Lieder mit Notenseiten
+                e["lieder"] = []
+                for z in zeilen:
+                    m = re.match(r"[-•]\s+([^:]+):\s*(.*)", z)
+                    if not m: continue
+                    for k in re.findall(r"\[\[mat ([a-z0-9]+:[0-9]+)\]\]", m.group(2)):
+                        w = MAT[k]; e["lieder"].append({"g": m.group(1).strip(), "t": w["titel"], "b": [x.replace("bilder/material/", "bilder/klassenleben/lieder/") for x in (w.get("bilder") or [w["bild"]])]})  # Tafel: auf den Notensatz zugeschnitten
             if name == "Für die Kinder":
                 e["kinder"] = [inline(re.sub(r"^[-•]\s+", "", z)) for z in zeilen if z.strip()]
             elif name == "ABC":

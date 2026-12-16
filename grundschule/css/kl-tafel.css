@@ -246,3 +246,13 @@
 .kla-liste button:hover{background:var(--flaeche)}
 .kla-liste button b{font-weight:700;flex:1;min-width:0}
 .kla-liste button small{color:var(--hell);font-weight:700;white-space:nowrap}
+
+/* Liederbuch */
+.klt-lieder{position:absolute;inset:8vh 4vw 9vh;overflow:auto;columns:5 170px;column-gap:2.4vw;column-fill:balance}
+.klt-lieder section{break-inside:avoid;margin:0 0 2.4vh}
+.klt-lieder h3{font:800 clamp(13px,1.1vw,20px) Nunito,sans-serif;color:var(--grau);margin:0 0 .6vh;text-transform:none}
+.klt-lieder div{display:flex;flex-direction:column;align-items:flex-start;gap:.3vh}
+.klt-lieder button{all:unset;cursor:pointer;font:700 clamp(13px,1.15vw,22px)/1.3 Nunito,sans-serif;padding:.2vh .6vw;border-radius:8px}
+.klt-lieder button:hover{background:color-mix(in srgb,currentColor 8%,transparent)}
+.klt-lied{position:absolute;inset:8vh 3vw 10vh;display:flex;justify-content:center;align-items:center}
+.klt-lied img{max-height:100%;max-width:92%;object-fit:contain;background:#fff;border-radius:6px;box-shadow:0 4px 22px rgba(0,0,0,.12)}

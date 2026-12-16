@@ -374,6 +374,41 @@
     return "";
   }
 
+  /* Liederbuch: Liste aller Lieder (nach Gruppen), ein Klick holt das Notenblatt groß an die Tafel; Pfeile blättern Seite für Seite weiter */
+  function liederModus() {
+    const L = S.e.lieder || [];
+    let i = -1, s = 0;   // i = Lied (−1 = Liste), s = Seite im Lied
+    const gruppen = [...new Set(L.map(l => l.g))];
+    const M = {
+      pfeile: true,
+      steuer: () => `<button class="klt-chip" data-liste>Alle Lieder</button><span class="klt-zahl"></span>`,
+      zeige(b) {
+        const z = $(".klt-zahl", S.el), li = $("[data-liste]", S.el);
+        if (li) li.hidden = i < 0;
+        S.el.classList.toggle("ohne-pfeile", i < 0);
+        if (i < 0) {
+          b.innerHTML = `<div class="klt-lieder">${gruppen.map(g => `<section><h3>${esc(g)}</h3><div>${L.map((l, k) => l.g === g ? `<button data-lied="${k}">${esc(l.t)}</button>` : "").join("")}</div></section>`).join("")}</div>`;
+          if (z) z.textContent = ""; return;
+        }
+        const l = L[i];
+        b.innerHTML = `<div class="klt-lied"><img src="${esc(l.b[s])}" alt="${esc(l.t)}"></div>`;
+        if (z) z.textContent = l.b.length > 1 ? `${esc(l.t)} · ${s + 1} / ${l.b.length}` : l.t;
+      },
+      weiter(b, d = 1) {
+        if (i < 0) return;
+        const n = s + d;
+        if (n >= 0 && n < L[i].b.length) s = n;
+        else { const k = i + (d > 0 ? 1 : -1); if (k < 0 || k >= L.length) return; i = k; s = d > 0 ? 0 : L[i].b.length - 1; }
+        M.zeige(b);
+      },
+      klick(ev, b) {
+        const l = ev.target.closest("[data-lied]"); if (l) { i = +l.dataset.lied; s = 0; M.zeige(b); return true; }
+        if (ev.target.closest("[data-liste]")) { i = -1; M.zeige(b); return true; }
+      },
+    };
+    return M;
+  }
+
   /* ---------- Reiter je Eintrag ---------- */
   function modi(e) {
     const m = [];
@@ -389,6 +424,7 @@
       "pferderennen": ["Rennen", pferdModus],
       "klatsch-yoga": ["Stufen", klatschModus],
       "zehner": ["Zähler", zehnerModus],
+      "liederbuch": ["Lieder", liederModus],
       "dobble": ["Countdown", () => countdownModus("Aufdecken!")],
       "sonnengruss": ["Folge", () => folien(SONNENGRUSS.map(([f, s], i) => `<div class="klt-sg">${KLFig.F[f]}<div><b>${i + 1}</b><span>${esc(s)}</span></div></div>`), { auto: 8 })],
       "kopf-schultern": ["Stufen", () => folien(KSA.map(([t, h]) => `<div class="klt-ksa"><h2>${t}</h2><div>${KSA_BILD.map(([f, x], i) => `<span>${KLFig.F[f]}<em>${x}</em></span>${i < 2 ? "<i>→</i>" : ""}`).join("")}</div><p>${esc(h)}</p></div>`))],

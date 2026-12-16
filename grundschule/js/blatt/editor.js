@@ -1409,7 +1409,7 @@ const UNTER = {
     ["Texte schreiben", ["umschreiben", "schreibplan", "bildergeschichte", "comic"]],
     ["Rechtschreiben", ["woerterschlange", "umrisse", "rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
     ["Lesen", ["geheimschrift", "lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],
-    ["Texte und Medien", []],
+    ["Texte und Medien", ["maerchenraetsel"]],
     ["Sprache untersuchen", ["markieren", "wortbausteine", "wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld", "nomen", "steigern", "konjugieren", "satzzeichen"]],
   ],
   material: [

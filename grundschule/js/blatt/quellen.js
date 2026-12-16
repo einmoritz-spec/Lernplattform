@@ -81,6 +81,12 @@ AB.quelle({ id: "tpw", bild: "bilder/buecher/tpw.webp", cover: "Am Wasser", fach
   kapitel: { werlebtwo: "Artporträts · S. 56–301", aufbaubild: "Umschlagklappen · S. 321–322", pflanzenzonen: "Pflanzenzonen · S. 15–16", flusslauf: "Fließgewässer · S. 24–31", nager: "Säugetiere · S. 56–61",
     "gw-teich": "Artporträts", "gw-voegel-see": "S. 64–119", "gw-insekten": "S. 210–235", "gw-fische-bach": "S. 130–143", "gw-strand": "S. 156–209, 298–301", "gw-ufer": "S. 244–295", "gw-saeuger": "S. 56–63", "gw-amphibien": "S. 120–129" } });
 
+AB.quelle({ id: "khm", bild: "bilder/buecher/khm.webp", cover: "Märchen, Fabeln & Sagen", fach: "deutsch", farbe: "#6b4a9a", kurz: "Lernwerkstatt Märchen, Fabeln & Sagen (Kohl)", titel: "Lernwerkstatt Märchen, Fabeln & Sagen",
+  autoren: "Frank Heitmann", verlag: "Kohl-Verlag", jahr: "2008", pdf: "literatur/deutsch/khm.pdf",
+  text: "Aus dem Rate- und Paarungsspiel „Wer wird Märchen(rätsel)könig?“ stammt der Baustein „Märchenrätsel“: 36 Inhaltskarten mit den passenden Titelkarten (Anfangsbuchstaben, ganzer Titel oder beides) als Ausschneidebogen – Texte wörtlich, Druckfehler der Vorlage berichtigt. Außerdem die Fabel „Der Löwe und die Maus“ als Vorlage im Baustein „Geschichte ordnen“ (S. 33).",
+  typen: ["maerchenraetsel"],
+  kapitel: { maerchenraetsel: "Wer wird Märchen(rätsel)könig? · S. 5–13" } });
+
 AB.quelle({ id: "mia", bild: "bilder/buecher/mia.webp", cover: "Mieze Mia", fach: "mathe", farbe: "#e07b24", kurz: "Mathe mit Mieze Mia (Mal-Bus)", titel: "Mathe mit Mieze Mia – Mia fährt den Mal-Bus 1 und weitere Hefte",
   autoren: "Florian Emrich", verlag: "ZUM-Wiki", jahr: "", pdf: "literatur/mathe/mia4.pdf",
   text: "Kleine Arbeitshefte (CC BY-SA 4.0) zum Einmaleins. Aus „Mia fährt den Mal-Bus 1“ und „Mia rechnet Mal mit großen Zahlen“ stammt der Baustein „Mal-Bus“: ausrechnen, Randzahlen finden, Kreuz und quer, Zahlen verloren, eine Zahl fehlt ganz – jede Aufgabe mit genau einer Lösung. Die Heftseiten selbst stehen als Druckvorlagen in den Themen Einmaleins und Halbschriftliches Rechnen.",

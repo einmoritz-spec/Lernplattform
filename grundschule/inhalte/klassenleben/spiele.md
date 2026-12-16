@@ -701,3 +701,125 @@ quelle: 77 motivierende Unterrichtseinstiege für die Grundschule (Verlag an der
 
 ### Wozu
 - Sich schnell auf neue Aufgaben einstellen, flexibel rechnen
+
+## Märchenrätsel {#maerchenraetsel}
+unter: Lernspiele Deutsch
+kurz: Inhaltskarten vorlesen, passende Märchentitel ablegen – wer zuerst keine Titelkarten mehr hat, wird Märchen(rätsel)könig.
+dauer: 15–20
+klassen: 3–4
+sozialform: Gruppe (2–6)
+bewegung: ruhig
+platz: wenig
+material: Märchenrätsel-Karten
+wirkung: konzentrierend
+quelle: khm 5–6
+blatt: maerchenraetsel
+
+### So geht's
+1. Die Inhaltskarten werden gründlich gemischt und verdeckt als Stapel in die Tischmitte gelegt. Die gemischten Titelkarten werden gleichmäßig an alle Spieler verteilt (bei 5 Spielern nur 35 Kartenpaare).
+2. Nacheinander wird die oberste Inhaltskarte aufgedeckt und laut vorgelesen.
+3. Wer die passende Titelkarte hat, „sticht“: Er legt sie auf die Inhaltskarte. Wer eine falsche Titelkarte ablegt, muss einmal aussetzen.
+4. Gestochene Paare kommen an den Tischrand. Gewinner ist, wer zuerst keine Titelkarten mehr hat.
+
+### Für die Kinder
+- Deckt die oberste **Inhaltskarte** auf und lest sie laut vor.
+- Hast du den passenden **Titel**? Leg ihn darauf.
+- Falscher Titel? Dann **setzt du einmal aus**.
+- Wer zuerst **keine Titelkarten** mehr hat, gewinnt.
+
+### Varianten
+- Auf den Titelkarten stehen nicht nur die Anfangsbuchstaben, sondern weitere Buchstaben oder der ganze Titel.
+- Die Inhaltskarten werden verteilt, die Titelkarten liegen als Stapel – oder es wird nur mit einer Kartensorte gespielt: Wer den Titel zuerst errät, bekommt die Karte (1 Punkt).
+- Offenes oder verdecktes Memory mit den Kartenpaaren.
+- Ohne Karten: Die Lehrkraft erzählt kurz den Inhalt eines Märchens, wer den Titel zuerst errät, bekommt einen Punkt – oder alle schreiben ihre Lösungen der Reihe nach auf.
+- Schlagzeilen erfinden: Aus „Die Prinzessin auf der Erbse“ wird z. B. „Verwöhnter Prinz sucht adlige Ehefrau!“
+- Titel ohne Vokale (Fr _ _ H _ ll _) oder nur mit Strichen für die Buchstaben vorgeben und wie bei „Galgenmännchen“ raten.
+
+### Tipps
+- Selbstkontrolle: Zusammengehörige Karten tragen dasselbe Zeichen (im Baustein „Kontrollzahl auf beiden Karten“).
+- Weitere Märchen können als eigene Kartenpaare dazukommen.
+
+### Wozu
+- Märchen kennen und am Inhalt wiedererkennen, genau zuhören und vorlesen
+
+### Geändert
+Karten neu gesetzt; Druckfehler der Vorlage berichtigt („Das kleine Mädchen mit den Schwefelhölzern“, „Der Hase und der Igel“, „Am Ende …“, „Männleins“); bei „Kalif Storch“ heißt es „ein Herrscher (Kalif)“ statt „ein Sultan“.
+
+## Wer wird Lesekönig? {#lesekoenig}
+unter: Lernspiele Deutsch
+kurz: Vorher sagen, wie viele Sätze man fehlerfrei vorliest – wer es schafft, bekommt so viele Punkte.
+dauer: 10–15
+klassen: 2–4
+sozialform: Gruppe, ganze Klasse
+bewegung: ruhig
+platz: wenig
+material: Lesetext
+wirkung: konzentrierend
+quelle: khm 18
+
+### So geht's
+1. Jedes Kind bekommt so viele Punkte, wie es Sätze bzw. Zeilen fehlerfrei vorliest.
+2. Schwieriger: Vor dem Lesen sagt das Kind, wie viele Sätze oder Zeilen es wohl fehlerfrei schafft. Gelingt das, gibt es entsprechend viele Punkte, sonst keinen.
+3. Wer zum Schluss die meisten Punkte hat, ist Lesekönig oder Lesekönigin.
+
+### Für die Kinder
+- Sag vorher: **Wie viele Sätze** schaffst du ohne Fehler?
+- Lies laut und **genau** vor.
+- Geschafft? Dann bekommst du **so viele Punkte**.
+
+### Wozu
+- Genau und flüssig vorlesen, sich selbst einschätzen
+
+## Wörter raten {#woerter-raten}
+unter: Lernspiele Deutsch
+kurz: Die Lehrkraft liest vor und macht eine Pause – wer das fehlende Wort zuerst nennt, bekommt einen Punkt.
+dauer: 10
+klassen: 1–4
+sozialform: ganze Klasse
+bewegung: ruhig
+platz: wenig
+material: Geschichte zum Vorlesen
+wirkung: konzentrierend
+quelle: khm 18
+
+### So geht's
+1. Die Lehrkraft liest eine Geschichte vor und macht öfter eine Pause.
+2. Die Zuhörer raten, welches Wort an dieser Stelle kommt. Wer es zuerst sagt, bekommt einen Punkt.
+3. Wer hat zum Schluss die meisten Punkte?
+
+### Für die Kinder
+- Hör **genau** zu.
+- Pause? Welches **Wort** kommt jetzt?
+- Wer es **zuerst** sagt, bekommt einen Punkt.
+
+### Varianten
+- Alle schreiben ihr Wort auf einen Zettel. Am Ende tauschen die Kinder die Zettel, die Lehrkraft nennt die Lösungswörter, und die Punkte werden notiert.
+
+### Wozu
+- Zuhören und Textzusammenhänge nutzen
+
+## Das Fehler-Spiel {#fehler-spiel}
+unter: Lernspiele Deutsch
+kurz: Beim Vorlesen sind Fehler eingebaut – wer „Stopp!“ ruft und den Fehler nennt, bekommt einen Punkt.
+dauer: 10
+klassen: 2–4
+sozialform: ganze Klasse
+bewegung: ruhig
+platz: wenig
+material: Geschichte zum Vorlesen
+wirkung: konzentrierend
+quelle: khm 18
+
+### So geht's
+1. Die Lehrkraft liest eine bekannte Geschichte vor und baut dabei inhaltliche oder sprachliche Fehler ein.
+2. Wer einen Fehler bemerkt, ruft „Stopp!“ und nennt ihn. Wer ihn zuerst nennt, bekommt einen Punkt.
+
+### Für die Kinder
+- Hör **genau** zu: Was stimmt nicht?
+- Ruf **„Stopp!“** und sag den Fehler.
+
+### Varianten
+- Die Kinder notieren die Fehler. Am Ende wird verglichen, wer die meisten gefunden hat.
+
+### Wozu
+- Genau zuhören, Inhalte und Sprache prüfen
