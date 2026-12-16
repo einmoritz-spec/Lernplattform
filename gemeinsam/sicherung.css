@@ -1,0 +1,36 @@
+/* Sichern & Laden – gleicher Dialog in Mathe, Englisch und Grundschule (gemeinsam/sicherung.js) */
+.lps-ov{--lps-a:#2563eb;--lps-at:#fff;--lps-f:#f2efe8;--lps-karte:var(--karte,#fff);--lps-ink:var(--tinte,var(--ink,var(--text,#1b1f27)));--lps-grau:var(--grau,var(--muted,#6b7280));--lps-linie:var(--linie,var(--line,#e6e2da));
+  position:fixed;inset:0;z-index:2000;background:rgba(30,38,51,.38);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);display:flex;justify-content:center;align-items:flex-start;padding-top:12vh;font-family:inherit}
+.lps-box{width:520px;max-width:calc(100vw - 24px);max-height:76vh;overflow:auto;background:var(--lps-karte);color:var(--lps-ink);border-radius:18px;padding:26px 30px;box-shadow:0 30px 80px rgba(0,0,0,.25);font-size:14.5px;line-height:1.45;box-sizing:border-box}
+.lps-box h2{margin:0 0 10px;font-size:20px;font-weight:800;color:inherit}
+.lps-zeile{display:flex;align-items:center;gap:16px;padding:14px 0;border-top:1px solid var(--lps-linie)}
+.lps-zeile:first-of-type{border-top:0}
+.lps-text{flex:1;min-width:0}
+.lps-text b{display:block;font-size:15.5px}
+.lps-text small{display:block;color:var(--lps-grau);font-size:13px}
+.lps-knoepfe{display:flex;gap:8px;flex:none}
+.lps-ende{justify-content:flex-end}
+.lps-k{font:inherit;border:0;display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 13px;border-radius:9px;font-size:13.5px;font-weight:700;color:var(--lps-grau);background:var(--lps-f);cursor:pointer;white-space:nowrap;text-decoration:none}
+.lps-k:hover{color:var(--lps-ink);filter:brightness(.97)}
+.lps-k svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lps-k.lps-p{background:var(--lps-a);color:var(--lps-at)}
+.lps-k.lps-p:hover{filter:brightness(1.06);color:var(--lps-at)}
+.lps-k:disabled{opacity:.6;cursor:default}
+.lps-schalter{position:relative;width:40px;height:23px;flex:none;cursor:pointer}
+.lps-schalter input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.lps-schalter i{position:absolute;inset:0;border-radius:99px;background:#d9d5cc;transition:background .15s}
+.lps-schalter i::after{content:"";position:absolute;top:3px;left:3px;width:17px;height:17px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:transform .15s}
+.lps-schalter input:checked+i{background:var(--lps-a)}
+.lps-schalter input:checked+i::after{transform:translateX(17px)}
+.lps-warn{margin:6px 0 14px;color:var(--lps-grau);font-size:13.5px}
+.lps-fuss{margin:8px 0 0;padding-top:12px;border-top:1px solid var(--lps-linie);color:var(--lps-grau);font-size:12.5px}
+html.gs-dunkel .lps-schalter i{background:#4a4f57}
+/* Handy: von unten als Blatt, Knöpfe unter den Text */
+@media (max-width:640px){
+  .lps-ov{align-items:flex-end;padding-top:0}
+  .lps-box{width:100%;max-width:none;max-height:88dvh;border-radius:20px 20px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom))}
+  .lps-zeile{flex-wrap:wrap;gap:10px 16px}
+  .lps-zeile .lps-knoepfe{width:100%}
+  .lps-zeile .lps-knoepfe .lps-k{flex:1;justify-content:center;height:40px}
+  .lps-zeile:has(.lps-schalter) {flex-wrap:nowrap}
+}
