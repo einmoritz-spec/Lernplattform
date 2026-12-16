@@ -41,10 +41,14 @@
     return `<path class="${kl}"${clip} d="M${C} ${C}L${f1(x0)} ${f1(y0)}A${r} ${r} 0 ${a1 - a0 > .5 ? 1 : 0} 1 ${f1(x1)} ${f1(y1)}Z"/>`;
   }
   const sektor = (anteil, r = R_FL) => teil(0, anteil, "kw-t-rest", r);
-  /* Skala: Zahlen alle L Minuten (höchstens 15), Striche je Minute und feiner (höchstens 120) */
-  function skalaSvg(minuten, sekundenSkala, frei = null) {
+  /* Skala: Zahlen alle L Minuten (höchstens 15), Striche je Minute und feiner (höchstens 120).
+     Bis 30 Minuten steht jede Minute als Zahl am Rand – die Zwischenzahlen kleiner und grau, damit niemand raten muss.
+     Läuft der Timer, steht oben statt 0 das Ende der Skala (z. B. 20) – dort ist die Uhr voll. */
+  const alleZahlen = (n, L) => L > 1 && n <= 30;
+  function skalaSvg(minuten, sekundenSkala, frei = null, obenEnde = false) {
     const n = sekundenSkala ? 60 : minuten;
     const L = sekundenSkala ? 5 : [1, 2, 5, 10, 15, 30].find(l => n % l === 0 && n / l <= 15);
+    const schritt = !sekundenSkala && alleZahlen(n, L) ? 1 : L;
     const fein = sekundenSkala ? 1 : [10, 15, 30, 60, 120, 300].find(m => minuten * 60 / m <= 120); // Sekunden
     const gesamt = sekundenSkala ? 60 : minuten * 60;
     let striche = "", zahlen = "";
@@ -56,7 +60,11 @@
     }
     /* frei: Winkel, an dem das Danach-Bild sitzt – dort keine Zahl */
     const belegt = a => frei != null && Math.abs(((a - frei) % 360 + 540) % 360 - 180) < 15;
-    for (let v = 0; v < n; v += L) { const a = v / n * 360; if (belegt(a)) continue; const [x, y] = ptK(104.5, a); zahlen += `<text x="${f1(x)}" y="${f1(y)}" dy=".35em">${v}</text>`; }
+    for (let v = 0; v < n; v += schritt) {
+      const a = v / n * 360; if (belegt(a)) continue;
+      const [x, y] = ptK(104.5, a), zw = v % L !== 0;
+      zahlen += `<text x="${f1(x)}" y="${f1(y)}" dy=".35em"${zw ? ' class="zw"' : ""}>${v === 0 && obenEnde ? n : v}</text>`;
+    }
     return `<g class="kw-t-striche">${striche}</g><g class="kw-t-zahlen">${zahlen}</g>`;
   }
   /* Warnzonen am Ende: gelb (letzte 25 %, 30 s bis 5 min), rot (letzte 10 %, 15 s bis 2 min) */
@@ -109,7 +117,8 @@
     for (let s = 0; s <= gesamt; s += fein) {
       const px = s / gesamt * BW, einheit = ab ? s / 60 : s, gross = einheit % L === 0;
       st += `<line x1="${f1(px)}" y1="${BH + 12}" x2="${f1(px)}" y2="${BH + (gross ? 26 : 18)}" class="${gross ? "gross" : "klein"}"/>`;
-      if (gross && !(db && Math.abs(px - ziel * BW) < 46)) zl += `<text x="${f1(px)}" y="${BH + 50}">${einheit}</text>`;
+      const zw = !gross && ab && s % 60 === 0 && alleZahlen(n, L);
+      if ((gross || zw) && !(db && Math.abs(px - ziel * BW) < 46)) zl += `<text x="${f1(px)}" y="${BH + 50}"${zw ? ' class="zw"' : ""}>${einheit}</text>`;
     }
     const links = db && ziel < .05 ? -44 : -20, rechts = db && ziel > .95 ? BW + 44 : BW + 20, oben = wb ? -170 : -16, unten = db ? BH + 92 : BH + 60;
     return `<svg viewBox="${links} ${oben} ${rechts - links} ${unten - oben}" class="kw-t-balken ${T.fertig ? "fertig" : ""} ${zn ? "zone-" + zn : ""}" role="img" aria-label="Zeitbalken">
@@ -145,7 +154,7 @@
     return `<svg viewBox="0 0 240 240" class="${T.fertig ? "fertig" : ""} ${zn ? "zone-" + zn : ""}" role="img" aria-label="Zifferblatt">
       <defs>${DEFS}${EK ? `<clipPath id="kwTClip"><path d="${squircle(R_FL)}"/></clipPath>` : ""}</defs>
       ${rahmen}${innen}
-      ${skalaSvg(max, !ab, zielBild ? zielGrad : null)}
+      ${skalaSvg(max, !ab, zielBild ? zielGrad : null, ab && (T.laeuft || T.fertig || T.rest !== T.dauer))}
       ${mitte}${zielBild ? bildKreis(...ptK(103, zielGrad), 20, zielBild, "ziel") : ""}</svg>`;
   }
   /* Stoppuhr: jede volle Minute (eine Runde des Zeigers) bleibt als Perle liegen – 5 + 5 wie an der Rechenkette;
