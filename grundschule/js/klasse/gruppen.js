@@ -1,12 +1,15 @@
 /* Klassenwerkzeug Gruppen: Paare bis Fünfer oder feste Anzahl, Mischung zufällig / gemischt / ähnlich stark / Helfer-Paare.
    Regeln („nicht zusammen“, „zusammen“) haben Vorrang, danach die Mischung, dann „nicht wie letztes Mal“.
-   Niveaus sind an der Tafel nie sichtbar – nur über das Auge der Lehrkraft. */
+   Niveaus sind hier nie sichtbar (die Ansicht ist für die Kinder); eingestellt werden sie in der Klassenliste.
+   Feste Einteilung (Klassenliste): ist sie eingeschaltet, ergibt „Zufällig“ immer genau diese Gruppen – mit derselben
+   Animation, nur Reihenfolge der Gruppen und der Namen wechseln, damit es nach Zufall aussieht. */
 (() => {
   const { $, $$, ic, esc, uid, einst, speichern, anwesend, klasse, niveau, ohneKlasse, FARBEN, FARB_RAND } = KL;
   const FARB_NAME = ["Blau", "Rot", "Grün", "Gelb", "Lila", "Türkis", "Rosa", "Oliv", "Orange", "Grau"];
   const TIERE = ["Igel", "Füchse", "Eulen", "Bienen", "Frösche", "Hasen", "Dachse", "Spechte", "Rehe", "Mäuse", "Biber", "Otter"];
-  const MISCH = [["zufall", "Zufällig"], ["gemischt", "Gemischt"], ["aehnlich", "Ähnlich stark"], ["helfer", "Helfer-Paare"]];
-  let el, auge = false, warnungen = [], zieh = null;
+  const MISCH = [["zufall", "Zufällig", "Ohne Niveaus"], ["gemischt", "Gemischt", "Stärkere und schwächere Kinder in jeder Gruppe – alle Gruppen etwa gleich stark"],
+    ["aehnlich", "Ähnlich stark", "Kinder mit ähnlichem Niveau zusammen"], ["helfer", "Helfer-Paare", "Je ein stärkeres mit einem schwächeren Kind"]];
+  let el, warnungen = [], zieh = null;
   const E = () => einst("gruppen", { art: "groesse", groesse: 4, anzahl: 6, rest: "gross", misch: "zufall", spalte: "allg", namen: "nummer", nichtWieder: true });
 
   /* ---------- Gruppengrößen ---------- */
@@ -94,9 +97,20 @@
     return { gruppen: mischen(best.map(g => mischen(g.map(i => kinder[i].id)))), verletzt };
   }
 
+  /* ---------- Feste Einteilung (aus der Klassenliste) ---------- */
+  const festAn = k => !!(k.fest?.an && Object.values(k.fest.g || {}).some(Boolean));
+  function festEinteilen(kinder, k) {
+    const nach = new Map();
+    const ohne = [];
+    for (const c of kinder) { const g = k.fest.g?.[c.id]; if (g) { if (!nach.has(g)) nach.set(g, []); nach.get(g).push(c.id); } else ohne.push(c.id); }
+    const gruppen = [...nach.values()];
+    // Kinder ohne festgelegte Gruppe kommen in die jeweils kleinste Gruppe
+    for (const id of mischen(ohne)) { if (!gruppen.length) { gruppen.push([id]); continue; } const min = Math.min(...gruppen.map(g => g.length)); mischen(gruppen.filter(g => g.length === min))[0].push(id); }
+    return { gruppen: mischen(gruppen.map(g => mischen(g))), verletzt: [] };
+  }
+
   /* ---------- Ansicht ---------- */
   function gruppenName(i, e) { return e.namen === "farbe" ? FARB_NAME[i % FARB_NAME.length] : e.namen === "tier" ? TIERE[i % TIERE.length] : "Gruppe " + (i + 1); }
-  function sterne(m) { return m <= 2.2 ? "★" : m <= 3.6 ? "★★" : "★★★"; }
   function merkenFuerVerlauf(k) {
     // eine Einteilung zählt für „nicht wie letztes Mal“, wenn sie mindestens 1 Minute stand
     if (k.aktuell && Date.now() - k.aktuell.zeit > 60e3 && !k.aktuell.gemerkt) { k.verlauf = [...(k.verlauf || []), k.aktuell.gruppen].slice(-5); k.aktuell.gemerkt = true; }
@@ -110,7 +124,7 @@
     const k = klasse(); if (!k) return; merkenFuerVerlauf(k);
     /* wo stehen die Namen jetzt (Liste oder alte Gruppen)? Von dort fliegen sie los */
     const quellen = new Map($$(".kw-g-raster [data-id]", el).map(x => [x.dataset.id, { r: x.getBoundingClientRect(), fs: parseFloat(getComputedStyle(x).fontSize), text: x.firstChild?.textContent || x.textContent }]));
-    const r = einteilen(anwesend(k), k, E());
+    const r = E().misch === "zufall" && festAn(k) ? festEinteilen(anwesend(k), k) : einteilen(anwesend(k), k, E());
     k.aktuell = { gruppen: r.gruppen, zeit: Date.now(), misch: E().misch };
     warnungen = r.verletzt; speichern();
     if (!quellen.size || matchMedia("(prefers-reduced-motion: reduce)").matches || !document.body.animate) { zeichne(true); return; }
@@ -174,20 +188,17 @@
       <div class="kw-buehne">
       ${warnungen.length ? `<div class="kw-g-warn">${ic("M12 3l10 18H2zM12 10v5M12 18v.1")}Nicht einzuhalten: ${warnungen.map(regelText).join(" · ")}</div>` : ""}
       <div class="kw-g-raster ${neu ? "neu" : ""} ${n ? "" : "leer"}" style="--n:${n};--max:${maxG}">${gruppen.map((g, gi) => {
-        const l = g.map(id => niveau(name.get(id), e.spalte)), m = l.reduce((a, b) => a + b, 0) / l.length;
         return `<div class="kw-g-karte" data-g="${gi}" style="--gf:${FARBEN[gi % FARBEN.length]};--gr:${FARB_RAND[gi % FARB_RAND.length]};--d:${gi * 60}ms">
-          <div class="kw-g-kopf"><b>${esc(gruppenName(gi, e))}</b>${auge ? `<span class="kw-g-schnitt" data-tip="Durchschnitt">${k.aktuell?.misch === "aehnlich" ? sterne(m) + " · " : ""}Ø ${m.toFixed(1).replace(".", ",")}</span>` : ""}</div>
-          <ul>${g.map(id => `<li data-id="${id}">${esc(name.get(id).name)}${auge ? `<i class="kw-niv n${niveau(name.get(id), e.spalte)}">${niveau(name.get(id), e.spalte)}</i>` : ""}</li>`).join("")}</ul></div>`;
+          <div class="kw-g-kopf"><b>${esc(gruppenName(gi, e))}</b></div>
+          <ul>${g.map(id => `<li data-id="${id}">${esc(name.get(id).name)}</li>`).join("")}</ul></div>`;
       }).join("") || `<div class="kw-g-pool"><div class="kw-z-stand">${da.size} Kinder<button class="kw-z-da" id="kwGDa" data-tip="Wer fehlt heute? (a)">${k.kinder.length - da.size ? `${k.kinder.length - da.size} fehlen` : "alle da"}</button></div>
           <div class="kw-g-namen">${anwesend(k).map(c => `<span data-id="${c.id}">${esc(c.name)}</span>`).join("")}</div></div>`}</div>
-      ${auge && spalten.length > 1 ? `<div class="kw-g-spalte">Niveau nach <div class="kw-seg klein" id="kwGSpalte">${spalten.map(s => `<button data-s="${s.id}" class="${e.spalte === s.id ? "an" : ""}">${esc(s.name)}</button>`).join("")}</div></div>` : ""}
       </div>
       <div class="kw-dock">
         <div class="kw-seg" id="kwGArt">${[2, 3, 4, 5].map(s => `<button data-s="${s}" class="${e.art === "groesse" && e.groesse === s ? "an" : ""}">${["", "", "Paare", "Dreier", "Vierer", "Fünfer"][s]}</button>`).join("")}<button data-s="anz" class="${e.art === "anzahl" ? "an" : ""}">${e.art === "anzahl" ? `<span class="kw-g-anz"><i data-d="-1">−</i>${e.anzahl} Gruppen<i data-d="1">+</i></span>` : "Anzahl"}</button></div>
-        <div class="kw-seg" id="kwGMisch">${MISCH.map(([m, t]) => `<button data-m="${m}" class="${e.misch === m ? "an" : ""}" ${m === "helfer" && !(e.art === "groesse" && e.groesse === 2) ? "hidden" : ""}>${t}</button>`).join("")}</div>
+        <div class="kw-seg" id="kwGMisch">${MISCH.map(([m, t, tip]) => `<button data-m="${m}" class="${e.misch === m ? "an" : ""}" data-tip="${tip}" ${m === "helfer" && !(e.art === "groesse" && e.groesse === 2) ? "hidden" : ""}>${t}</button>`).join("")}</div>
         <button class="kw-knopf haupt gross" id="kwGLos">${ic("M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z")}${n ? "Neu bilden" : "Gruppen bilden"}</button>
         <div class="kw-dock-gruppe">
-          <button class="kw-rund ${auge ? "an" : ""}" id="kwGAuge" data-tip="${auge ? "Niveaus ausblenden" : "Niveaus zeigen (nur für die Lehrkraft)"}">${ic(auge ? KL.AUGE : KL.AUGE_ZU)}</button>
           <button class="kw-rund" id="kwGTeams" data-tip="Feste Teams">${ic("M6 3h12v18l-6-4-6 4z")}</button>
           <button class="kw-rund leise" id="kwGMehr" data-tip="Einstellungen">${ic(KL.ICON_EINST)}</button>
         </div>
@@ -202,7 +213,7 @@
       const buehne = $(".kw-buehne", el), andere = [...buehne.children].filter(x => x !== raster).reduce((a, x) => a + x.offsetHeight + 12, 0);
       const luecke = parseFloat(getComputedStyle(raster).rowGap) || 16;
       const hoehe = (buehne.clientHeight - andere - luecke * (reihen - 1)) / reihen, breite = (raster.clientWidth - luecke * (spalten - 1)) / spalten;
-      const laengster = Math.max(4, ...gruppen.flat().map(id => (name.get(id)?.name || "").length + (auge ? 2.5 : 0)));
+      const laengster = Math.max(4, ...gruppen.flat().map(id => (name.get(id)?.name || "").length));
       const fs = Math.max(16, Math.min(64, (hoehe - 20) / (maxG * 1.72 + 1.9), (breite - 44) / (laengster * .6)));
       raster.style.setProperty("--fs", fs.toFixed(1) + "px");
     }
@@ -223,12 +234,11 @@
       speichern(); zeichne();
     };
     $("#kwGMisch", el).onclick = ev => { const b = ev.target.closest("button"); if (!b) return; e.misch = b.dataset.m; speichern(); zeichne(); };
-    $("#kwGAuge", el).onclick = () => { auge = !auge; zeichne(); };
-    $("#kwGSpalte", el)?.addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; e.spalte = b.dataset.s; speichern(); zeichne(); });
     $("#kwGMehr", el).onclick = ev => KL.pop(ev.currentTarget, `
       <div class="kw-pop-titel">Gruppen</div>
       <div class="kw-pop-zeile"><span>Rest</span><div class="kw-seg klein" data-k="rest"><button data-v="gross" class="${e.rest === "gross" ? "an" : ""}">größere Gruppen</button><button data-v="klein" class="${e.rest === "klein" ? "an" : ""}">kleinere Gruppen</button></div></div>
       <div class="kw-pop-zeile"><span>Namen</span><div class="kw-seg klein" data-k="namen"><button data-v="nummer" class="${e.namen === "nummer" ? "an" : ""}">Nummern</button><button data-v="farbe" class="${e.namen === "farbe" ? "an" : ""}">Farben</button><button data-v="tier" class="${e.namen === "tier" ? "an" : ""}">Tiere</button></div></div>
+      ${spalten.length > 1 ? `<div class="kw-pop-zeile"><span>Niveau nach</span><div class="kw-seg klein" data-k="spalte">${spalten.map(s => `<button data-v="${s.id}" class="${e.spalte === s.id ? "an" : ""}">${esc(s.name)}</button>`).join("")}</div></div>` : ""}
       <label class="kw-pop-schalter"><input type="checkbox" ${e.nichtWieder ? "checked" : ""} data-k="nichtWieder"><span></span>Nicht wie letztes Mal</label>
       <button class="kw-pop-eintrag" data-tun="kopieren">${ic("M8 8h12v12H8zM4 16V4h12")}Gruppen kopieren</button>`, p => {
       p.onclick = ev2 => {
@@ -285,7 +295,7 @@
     name: "Gruppen", ic: "M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z",
     tasten: [["Leertaste", "Gruppen bilden"]],
     zeige(seite) {
-      flugWeg(); el = seite; auge = false; warnungen = []; zeichne(); addEventListener("resize", neuLayout);
+      flugWeg(); el = seite; warnungen = []; zeichne(); addEventListener("resize", neuLayout);
       document.removeEventListener("keydown", taste);
       taste = ev => { if (ev.key === " " && KL.tastenFuer("gruppen") && !ev.target.matches("input, textarea, select, [contenteditable]") && klasse()?.kinder.length) { ev.preventDefault(); bilden(); } };
       document.addEventListener("keydown", taste);

@@ -201,7 +201,7 @@
   function paketVon(k, art) {
     const a = k.ablauf || {}, t = a.tage?.[heute()];
     const p = { v: 1, name: k.name, einst: k.einst || {}, ablauf: { raster: a.raster, vorlagen: a.vorlagen || {}, tage: t ? { [heute()]: t } : {}, v2: true } };
-    if (art === "klasse") Object.assign(p, { kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [], weg: k.weg });
+    if (art === "klasse") Object.assign(p, { kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [], fest: k.fest || null, weg: k.weg });
     return p;
   }
   /* übernommen wird immer als neue Klasse – vorhandene werden nie überschrieben */
@@ -220,6 +220,7 @@
         k.kinder = p.kinder.filter(c => c && c.id && c.name).map(c => ({ id: String(c.id), name: String(c.name).slice(0, 60), n: c.n && typeof c.n === "object" ? c.n : {} }));
         if (Array.isArray(p.spalten) && p.spalten.length) k.spalten = p.spalten;
         k.regeln = Array.isArray(p.regeln) ? p.regeln : []; k.teams = Array.isArray(p.teams) ? p.teams : [];
+        if (p.fest && typeof p.fest === "object" && p.fest.g && typeof p.fest.g === "object") k.fest = { an: !!p.fest.an, g: p.fest.g };
         if (p.weg?.datum === heute() && Array.isArray(p.weg.ids)) k.weg = p.weg;
       }
       D.klassen.push(k); D.aktiv = k.id; speichern(true);
