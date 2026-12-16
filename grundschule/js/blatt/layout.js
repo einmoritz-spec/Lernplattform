@@ -184,7 +184,9 @@ function rendere(b, c, nr) { return AB.mitBs(c.fam, () => rendereInnen(b, c, nr)
 function rendereInnen(b, c, nr) {
   if (b.bsp && B[b.typ]?.beispiel) c = { ...c, beispiel: true };
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
-  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") + (c.doc.s.spracheNur ? "n" : "") : "");
+  const key = JSON.stringify(b) + "|" + c.w + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") + (c.doc.s.spracheNur ? "n" : "") : "")
+    /* Seitengeometrie (Rand, Blattkopf, Format …): Bausteine, die die Seite füllen, hängen davon ab */
+    + (c.doc?.s ? "|" + [c.doc.s.rand, c.doc.s.kopfAn, c.doc.s.format, c.doc.s.seitenzahl, c.doc.s.loch, c.doc.s.heft, !!c.doc.s.titel, c.doc.s.klasse, JSON.stringify(c.doc.s.kopf || {})].join(",") : "");
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
   if (def?.nummer) c = { ...c, nr: nr || 0 };
@@ -387,11 +389,56 @@ function seiteSvg(L0, p, doc, o = {}) {
       svg += `<g clip-path="url(#${id})"><g${o.id === "e" ? ` data-b="${st.b.id}"` : ""} transform="translate(${r2(st.x)} ${r2(st.y - st.off)})">${st.r.svg}</g></g>`;
     }
   });
+  /* Ausschneidebögen (r.bogen = { sp, zeilen }): Schnittlinien auf dem Papierraster, von Papierkante zu Papierkante.
+     Geschnitten wird nur innen (halbieren, vierteln …), die Außenkante des Blatts ist schon die Kartenkante. */
+  const bg = p.stuecke.find(st => st.r?.bogen && st.h > 0)?.r.bogen;
+  if (bg) { const st = { strich: "1.2 1.2", d: .2, farbe: "#9aa3ab" };
+    for (let k = 1; k < bg.sp; k++) svg += S.linie(r2(k * L.W / bg.sp), 0, r2(k * L.W / bg.sp), L.H, st);
+    for (let k = 1; k < bg.zeilen; k++) svg += S.linie(0, r2(k * L.H / bg.zeilen), L.W, r2(k * L.H / bg.zeilen), st); }
   for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.sym) svg += `<g data-frei-sym="${f.id}" transform="translate(${r2(f.x)} ${r2(f.y)}) scale(1)">${AB.symbol(f.sym, 0, 0, f.w)}</g>`;
   for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.src) svg += S.bild(f.src, f.x, f.y, f.w, f.w * (f.ratio || .75)) + (f.rahmen ? S.rect(f.x, f.y, f.w, f.w * (f.ratio || .75), { d: .35 }) : "");
   if (doc.s.seitenzahl && L.seiten.length > 1) { const sp = doc.s.szPos || "m", x0 = L.m + (p.dx || 0); svg += txt(sp === "l" ? x0 : sp === "r" ? x0 + L.cw : x0 + L.cw / 2, L.H - L.m - (p.heftSeite === "unten" ? L.heft : 0) + 3, `${p.nr + 1}`, { fam: FAM[doc.s.schrift] || "GS", size: 8, farbe: FARBE.grau, anchor: sp === "l" ? "links" : sp === "r" ? "rechts" : "mitte" }); }
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0" style="font-kerning:none">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="#fff"/>${svg}</svg>`;
 }
 
-Object.assign(AB, { cacheLeeren: () => cache.clear(), nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
+/* ---------- Ausschneidebögen: Karten liegen auf dem Papierraster ----------
+   Für alle Bausteine mit Karten zum Ausschneiden: render(d, c) { return AB.kartenBogen(c, d, spalten, zeilen, anzahl, (i, w, h) => svg); }
+   und blatt: AB.BOGEN_BLATT. Das Blatt wird nur innen geschnitten (einmal halbieren, vierteln …): Die Schnittlinien zeichnet die Seite selbst
+   von Papierkante zu Papierkante (layout.js, r.bogen), die Außenkante des Blatts ist schon die Kartenkante. Jede Karte hält zu allen Seiten denselben Abstand (= Seitenrand),
+   so sitzt sie nach dem Schneiden mittig, und ein ungenauer Schnitt trifft nichts.
+   Geht nur, wenn der Baustein das Blatt allein füllt (kein Blattkopf, keine Seitenzahl, kein Lochrand, volle Breite);
+   sonst Karten im Inhaltsbereich mit Schnittlinien rundherum. */
+const BOGEN_RAND = 8, SCHNITT = { strich: "1.2 1.2", d: .2, farbe: "#9aa3ab" };
+/* Voreinstellung für ein Blatt, das nur aus einem Ausschneidebogen besteht (def.blatt) */
+const BOGEN_BLATT = () => ({ kopfAn: false, seitenzahl: false, rand: BOGEN_RAND });
+/* verfügbare Höhe im Inhaltsbereich (für den Ersatz ohne Papierraster) */
+const bogenHoehe = c => { const s = c.doc?.s || {}, M = masse(s), rand = (s.rand ?? 14) + (s.loch ? 6 : 0); return M.H - 2 * rand - (c.doc ? kopf(c.doc, c.w).h : 0) - 14; };
+function bogen(c, d) {
+  const s = c.doc?.s || {}, M = masse(s), m = s.rand ?? 14;
+  const kopfH = c.doc ? kopf(c.doc, c.w).h : 0;
+  const ok = !!c.doc && !s.loch && !s.seitenzahl && !kopfH && Math.abs(c.w - (M.W - 2 * m)) < .6 && !String(d.anw || "").trim();
+  return { ok, W: M.W, H: M.H, m, Hc: ok ? M.H - 2 * m : bogenHoehe(c) };
+}
+/* sp × zeilen Karten je Seite; zeichne(i, w, h) liefert das SVG der i-ten Karte für ihren Kasten */
+function kartenBogen(c, d, sp, zeilen, anzahl, zeichne) {
+  const B = bogen(c, d), proSeite = sp * zeilen, seiten = Math.max(1, Math.ceil(anzahl / proSeite));
+  let svg = ""; const br = [];
+  if (B.ok) {
+    const zw = B.W / sp, zh = B.H / zeilen, m = B.m, bw = zw - 2 * m, bh = zh - 2 * m;
+    for (let i = 0; i < anzahl; i++) {
+      const p = Math.floor(i / proSeite), j = i % proSeite, x = (j % sp) * zw, y = p * B.Hc + Math.floor(j / sp) * zh;
+      svg += `<g transform="translate(${r2(x)} ${r2(y)})">${zeichne(i, bw, bh)}</g>`;
+    }
+    for (let p = 1; p < seiten; p++) br.push(p * B.Hc);
+    return { h: seiten * B.Hc - .01, svg, br, bogen: { sp, zeilen } };
+  }
+  /* Ersatz: Karten im Inhaltsbereich, jede mit eigener Schnittkante */
+  const zw = c.w / sp, zh = B.Hc / zeilen, g = 3, n = Math.ceil(anzahl / sp), rest = anzahl % sp;
+  for (let i = 0; i < anzahl; i++) svg += `<g transform="translate(${r2((i % sp) * zw + g)} ${r2(Math.floor(i / sp) * zh + g)})">${zeichne(i, zw - 2 * g, zh - 2 * g)}</g>`;
+  for (let r = 0; r <= n; r++) svg += S.linie(0, r * zh, r === n && rest ? rest * zw : (r === 0 && anzahl < sp ? anzahl * zw : c.w), r * zh, SCHNITT);
+  for (let k = 0; k <= sp; k++) { if (n === 1 && k > anzahl) continue; svg += S.linie(k * zw, 0, k * zw, (rest && k > rest ? n - 1 : n) * zh, SCHNITT); }
+  for (let r = 1; r < n; r++) br.push(r * zh);
+  return { h: n * zh, svg, br, kante: true };
+}
+Object.assign(AB, { bogen, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();

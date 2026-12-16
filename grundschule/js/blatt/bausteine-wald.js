@@ -8,15 +8,11 @@ const { satz, txt, txtBreite, S, FARBE, PT, r2, baustein, mischen, umbrechen } =
 const W = () => AB.WALDSYM;
 const T = (text, o, c) => AB.satzSprache ? AB.satzSprache(text, o, c) : satz(text, o);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
-const SCHNITT = { strich: "1.2 1.2", d: .2, farbe: "#9aa3ab" };
 /* Farbfamilie Wald (Salbei, Sand) – hell genug für den Druck, alles abschaltbar */
 const TOENE = ["#eef4e6", "#f4efe1", "#e6efe0", "#f1f2e4"];
 const RAND = "#9fbf83", TITEL = "#2f5d3f";
-const nutzHoehe = c => {
-  const s = c.doc?.s || {}, M = AB.masse ? AB.masse(s) : { W: 210, H: 297 }, rand = (s.rand ?? 14) + (s.loch ? 6 : 0);
-  const kopfH = c.doc && AB.kopfRender ? AB.kopfRender(c.doc, c.w).h : 0;
-  return M.H - 2 * rand - kopfH - 14;
-};
+/* Ausschneidebögen: gemeinsame Logik in layout.js (AB.kartenBogen, AB.bogen, AB.BOGEN_BLATT) */
+const bogen = (c, d) => AB.bogen(c, d), kartenBogen = (...a) => AB.kartenBogen(...a), BOGEN_BLATT = () => AB.BOGEN_BLATT();
 /* Auswahl mit kleinen Symbolen (Motive, Sinne) – Klick schaltet um, Gruppen mit Zwischentitel */
 const chipWahl = (d, k, ids, gruppen) => {
   const an = new Set(d[k] || []), W_ = W();
@@ -47,7 +43,9 @@ function bingoKarte(d, c, w, h, liste) {
   const farbig = d.farbig !== false, n = +d.n || 4, pad = Math.max(3, w * .045);
   const titelH = d.titel === "" ? 0 : Math.min(14, Math.max(8, w * .085));
   const innenW = w - 2 * pad, innenH = h - 2 * pad - titelH - (titelH ? pad * .6 : 0);
-  const z = Math.min(innenW / n, innenH / n), gap = z * .08, x0 = (w - z * n) / 2, y0 = pad + titelH + (titelH ? pad * .6 : 0) + (innenH - z * n) / 2;
+  /* Felder füllen die Karte; leicht rechteckig ist erlaubt (Bild und Wort haben dann mehr Platz) */
+  const zx0 = innenW / n, zy0 = innenH / n, zx = Math.min(zx0, zy0 * 1.3), zy = Math.min(zy0, zx * 1.3), z = Math.min(zx, zy), gap = z * .08;
+  const x0 = (w - zx * n) / 2, y0 = pad + titelH + (titelH ? pad * .6 : 0) + (innenH - zy * n) / 2;
   let svg = farbig
     ? S.rect(0, 0, w, h, { fill: RAND, farbe: "none", rx: 5 }) + S.rect(1.6, 1.6, w - 3.2, h - 3.2, { fill: "#fff", farbe: "none", rx: 4 })
     : S.rect(.3, .3, w - .6, h - .6, { farbe: FARBE.linie, d: .5, rx: 4 });
@@ -57,23 +55,24 @@ function bingoKarte(d, c, w, h, liste) {
   }
   const wortS = Math.min(c.size * .72, z * .16 / PT), mitWort = d.woerter !== false && wortS * PT > 1.6;
   liste.forEach((id, i) => {
-    const x = x0 + (i % n) * z + gap / 2, y = y0 + Math.floor(i / n) * z + gap / 2, s = z - gap;
-    svg += S.rect(x, y, s, s, farbig ? { fill: TOENE[(i + Math.floor(i / n)) % 2 ? 1 : 0], farbe: "none", rx: s * .16 } : { farbe: FARBE.hell, d: .3, rx: s * .16 });
-    if (id === "*") { svg += txt(x + s / 2, y + s * .62, "★", { fam: c.fam, size: s * .5 / PT, anchor: "mitte", farbe: farbig ? "#e6b552" : FARBE.grau, ohneHilfe: true }); return; }
+    const sw = zx - gap, sh = zy - gap, s = Math.min(sw, sh), x = x0 + (i % n) * zx + gap / 2, y = y0 + Math.floor(i / n) * zy + gap / 2;
+    svg += S.rect(x, y, sw, sh, farbig ? { fill: TOENE[(i + Math.floor(i / n)) % 2 ? 1 : 0], farbe: "none", rx: s * .16 } : { farbe: FARBE.hell, d: .3, rx: s * .16 });
+    if (id === "*") { svg += txt(x + sw / 2, y + sh / 2 + s * .12, "★", { fam: c.fam, size: s * .5 / PT, anchor: "mitte", farbe: farbig ? "#e6b552" : FARBE.grau, ohneHilfe: true }); return; }
     const sy = W().SYM[id]; if (!sy) return;
-    const g = mitWort ? s * .7 : s * .82, gx = x + (s - g) / 2, gy = y + (mitWort ? s * .05 : (s - g) / 2);
-    svg += W().sym(id, gx, gy, g, { farbig });
-    if (mitWort) { const wo = sy[0], ws = Math.min(wortS, (s - 1.5) / Math.max(1, txtBreite(wo, { fam: c.fam, size: 1 }))); svg += txt(x + s / 2, y + s * .94, wo, { fam: c.fam, size: ws, anchor: "mitte", farbe: farbig ? "#3b4a42" : FARBE.tinte }); }
+    /* Bild und Wort als Block mittig im Feld */
+    const g = mitWort ? Math.min(sw * .74, sh * .66) : s * .82, wh = mitWort ? wortS * PT * 1.25 : 0, blockH = g + wh, gy = y + (sh - blockH) / 2;
+    svg += W().sym(id, x + (sw - g) / 2, gy, g, { farbig });
+    if (mitWort) { const wo = sy[0], ws = Math.min(wortS, (sw - 1.5) / Math.max(1, txtBreite(wo, { fam: c.fam, size: 1 }))); svg += txt(x + sw / 2, gy + g + wh * .82, wo, { fam: c.fam, size: ws, anchor: "mitte", farbe: farbig ? "#3b4a42" : FARBE.tinte }); }
   });
   return svg;
 }
 baustein("waldbingo", {
-  blatt: () => ({ kopfAn: false }),
+  blatt: BOGEN_BLATT,
   name: "Wald-Bingo", kat: "sache", ohneBeispiel: true,
   such: "bingo wald waldbingo exkursion suchen finden natur symbole karte ausschneiden draußen naturerfahrung",
   ic: "M4 4h16v16H4zM4 9.3h16M4 14.6h16M9.3 4v16M14.6 4v16",
-  neu: () => ({ anw: "Sucht im Wald, was auf eurer Karte abgebildet ist. Kreuzt an, was ihr gefunden habt. Ist eine Reihe voll, ruft ihr: „Bingo!“", n: 4, karten: 2, woerter: true, farbig: true, joker: false, titel: "WALD-BINGO", motive: BINGO_STD.slice() }),
-  anw: "Sucht im Wald, was auf eurer Karte abgebildet ist. Kreuzt an, was ihr gefunden habt. Ist eine Reihe voll, ruft ihr: „Bingo!“",
+  neu: () => ({ anw: "", n: 4, karten: 2, woerter: true, farbig: true, joker: false, titel: "WALD-BINGO", motive: BINGO_STD.slice() }),
+  anw: "",
   f: [
     { t: "wahl", k: "n", l: "Felder", o: [["3", "3 × 3"], ["4", "4 × 4"], ["5", "5 × 5"]], gen: true },
     { t: "wahl", k: "karten", l: "Karten je Seite", o: [["1", "1"], ["2", "2"], ["4", "4"]], gen: true },
@@ -90,18 +89,12 @@ baustein("waldbingo", {
   render(d, c) {
     if (!d.p || d.p.length !== (+d.karten || 1) || d.p[0]?.length !== (+d.n || 4) ** 2) bingoGen(d);
     if (!d.p[0]?.length) return { h: 12, svg: satz("Bitte Motive auswählen.", { fam: c.fam, size: c.size * .85, w: c.w, x0: 0, y0: 2, farbe: FARBE.grau }).svg };
-    const k = d.p.length, sp = k === 4 ? 2 : 1, zeilen = Math.ceil(k / sp), gapX = sp > 1 ? 8 : 0, gapY = 8;
-    const verf = nutzHoehe(c) - 22, cw = (c.w - gapX) / sp;
-    const titelAnteil = d.titel === "" ? 0 : .1, kh = Math.min((verf - (zeilen - 1) * gapY) / zeilen, cw * (1 + titelAnteil));
-    const kw = Math.min(cw, kh / (1 + titelAnteil)), xL = (c.w - (kw * sp + gapX * (sp - 1))) / 2;
-    let svg = ""; const br = [];
-    d.p.forEach((l, i) => {
-      const x = xL + (i % sp) * (kw + gapX), y = Math.floor(i / sp) * (kh + gapY);
-      svg += `<g transform="translate(${r2(x)} ${r2(y)})">${bingoKarte(d, c, kw, kh, l)}</g>`;
+    const k = d.p.length, sp = k === 4 ? 2 : 1, zeilen = k === 1 ? 1 : 2, titelAnteil = d.titel === "" ? 0 : .1;
+    /* Karte im Kasten: möglichst groß, mittig */
+    return kartenBogen(c, d, sp, zeilen, k, (i, bw, bh) => {
+      const kw = Math.min(bw, bh / (1 + titelAnteil) * 1.3), kh = Math.min(bh, kw * (1 + titelAnteil) * 1.3);
+      return `<g transform="translate(${r2((bw - kw) / 2)} ${r2((bh - kh) / 2)})">${bingoKarte(d, c, kw, kh, d.p[i])}</g>`;
     });
-    for (let z = 1; z < zeilen; z++) { const y = z * (kh + gapY) - gapY / 2; svg += S.linie(0, y, c.w, y, SCHNITT); br.push(y); }
-    if (sp > 1) { const x = c.w / 2; svg += S.linie(x, 0, x, zeilen * (kh + gapY) - gapY, SCHNITT); }
-    return { h: zeilen * (kh + gapY) - gapY, svg, br };
   },
 });
 
@@ -167,8 +160,11 @@ const sinnKarten = d => {
   return l.filter(([s]) => d.eigeneAn || sinne.includes(s));
 };
 function sinnKarte(d, c, w, h, sinn, text, gr) {
-  const farbig = d.farbig !== false, [name, ton] = SINNE[sinn] || SINNE.stern, kopf = Math.min(h * .3, Math.max(9, w * .17)), pad = Math.max(2.4, w * .05);
-  let svg = farbig ? S.rect(0, 0, w, kopf, { fill: ton, farbe: "none" }) : S.linie(0, kopf, w, kopf, { farbe: FARBE.hell, d: .3 });
+  const farbig = d.farbig !== false, [name, ton] = SINNE[sinn] || SINNE.stern, kopf = Math.min(h * .3, Math.max(9, w * .17)), pad = Math.max(2.8, w * .06), rx = 3.5;
+  /* Karte mit runden Ecken; der Kopf in der Farbe des Sinns */
+  let svg = farbig
+    ? `<path d="M0 ${r2(kopf)}V${rx}Q0 0 ${rx} 0H${r2(w - rx)}Q${r2(w)} 0 ${r2(w)} ${rx}V${r2(kopf)}Z" fill="${ton}"/>` + S.rect(.2, .2, w - .4, h - .4, { farbe: aufhellenHex(ton), d: .4, rx })
+    : S.rect(.2, .2, w - .4, h - .4, { farbe: FARBE.hell, d: .35, rx }) + S.linie(0, kopf, w, kopf, { farbe: FARBE.hell, d: .3 });
   const g = kopf * .78;
   svg += W().sym(sinn, pad, (kopf - g) / 2, g, { farbig });
   svg += T(name, { fam: c.fam, size: Math.min(c.size * .95, kopf * .42 / PT), w: w - 2 * pad - g - 2, x0: pad + g + 2.5, y0: kopf / 2 - Math.min(c.size * .95, kopf * .42 / PT) * PT * .75, farbe: farbig ? TITEL : FARBE.tinte }, c).svg;
@@ -177,16 +173,18 @@ function sinnKarte(d, c, w, h, sinn, text, gr) {
   svg += `<g transform="translate(0 ${r2(kopf + pad + Math.max(0, (verf - t.h) * .42))})">${t.svg}</g>`;
   return svg;
 }
+/* Rahmenfarbe zur Kopffarbe: etwas kräftiger als der helle Ton */
+const aufhellenHex = f => { const n = parseInt(f.slice(1), 16), m = v => Math.round(v * .86); return `rgb(${m(n >> 16)},${m(n >> 8 & 255)},${m(n & 255)})`; };
 function sinnSchild(d, c, w, h, sinn) {
-  const farbig = d.farbig !== false, [name, ton] = SINNE[sinn], g = Math.min(w * .62, h * .62);
-  let svg = farbig ? S.rect(w * .1, h * .06, w * .8, h * .74, { fill: ton, farbe: "none", rx: 6 }) : "";
-  svg += W().sym(sinn, (w - g) / 2, h * .1, g, { farbig });
-  const fs = Math.min(h * .11 / PT, 34);
-  svg += T(name, { fam: c.fam, size: fs, w: w * .9, x0: w * .05, y0: h * .79, align: "mitte", farbe: farbig ? TITEL : FARBE.tinte }, c).svg;
+  const farbig = d.farbig !== false, [name, ton] = SINNE[sinn], g = Math.min(w * .6, h * .6);
+  let svg = farbig ? S.rect(0, 0, w, h, { fill: ton, farbe: "none", rx: 5 }) : S.rect(.2, .2, w - .4, h - .4, { farbe: FARBE.hell, d: .35, rx: 5 });
+  svg += W().sym(sinn, (w - g) / 2, h * .08, g, { farbig });
+  const fs = Math.min(h * .13 / PT, 34, w * .8 / Math.max(1, txtBreite(name, { fam: c.fam, size: 1 })));
+  svg += T(name, { fam: c.fam, size: fs, w: w * .9, x0: w * .05, y0: h * .74, align: "mitte", farbe: farbig ? TITEL : FARBE.tinte }, c).svg;
   return svg;
 }
 baustein("sinneskarten", {
-  blatt: () => ({ kopfAn: false }),
+  blatt: BOGEN_BLATT,
   name: "Aktionskarten (Naturentdecker)", kat: "sache", ohneBeispiel: true,
   such: "sinne sinneskarten naturentdecker tüten auftragskarten wald exkursion sehen hören riechen tasten gleichgewicht karten ausschneiden",
   ic: "M3 5h8v14H3zM13 5h8v14h-8zM5.5 9h3M15.5 9h3",
@@ -202,30 +200,20 @@ baustein("sinneskarten", {
   ],
   aktion: { wsym(d, ds) { wsymAktion(d, ds); if (ds.id === "fuss") return; d.sinne = SINN_IDS.filter(s => (d.sinne || []).includes(s)); } },
   render(d, c) {
-    const H = nutzHoehe(c) - 4;
     if (d.art === "schilder") {
+      /* sechs Schilder je Blatt (2 × 3): alle Sinne auf einem Bogen */
       const l = (d.sinne || []).filter(s => SINNE[s]); if (!l.length) return { h: 12, svg: satz("Bitte Sinne auswählen.", { fam: c.fam, size: c.size * .85, w: c.w, x0: 0, y0: 2, farbe: FARBE.grau }).svg };
-      const kw = c.w / 2, kh = Math.min(H / 2, kw * 1.12); let svg = ""; const br = [];
-      l.forEach((s, i) => { const x = (i % 2) * kw, y = Math.floor(i / 2) * kh; svg += `<g transform="translate(${r2(x)} ${r2(y)})">${sinnSchild(d, c, kw, kh, s)}</g>`; });
-      const z = Math.ceil(l.length / 2);
-      for (let r = 0; r <= z; r++) svg += S.linie(0, r * kh, r === z && l.length % 2 ? kw : c.w, r * kh, SCHNITT);
-      for (let s = 0; s <= 2; s++) svg += S.linie(s * kw, 0, s * kw, (s === 2 && l.length % 2 ? z - 1 : z) * kh, SCHNITT);
-      for (let r = 1; r < z; r++) br.push(r * kh);
-      return { h: z * kh, svg, br, kante: true };
+      return kartenBogen(c, d, 2, 3, l.length, (i, bw, bh) => sinnSchild(d, c, bw, bh, l[i]));
     }
     const karten = sinnKarten(d); if (!karten.length) return { h: 12, svg: satz("Keine Aufträge ausgewählt.", { fam: c.fam, size: c.size * .85, w: c.w, x0: 0, y0: 2, farbe: FARBE.grau }).svg };
-    const je = +d.je || 8, sp = je === 12 ? 3 : 2, zj = Math.ceil(je / sp), kw = c.w / sp, kh = H / zj;
-    let svg = ""; const br = [];
+    const je = +d.je || 8, sp = je === 12 ? 3 : 2, zj = Math.ceil(je / sp);
+    /* Kastengröße wie im Bogen, damit die gemeinsame Schriftgröße passt */
+    const B = bogen(c, d), kw = B.ok ? B.W / sp - 2 * B.m : c.w / sp - 6, kh = B.ok ? B.H / zj - 2 * B.m : B.Hc / zj - 6;
     /* eine gemeinsame Schriftgröße für alle Karten: die größte, bei der auch der längste Auftrag passt */
-    const kopf = Math.min(kh * .3, Math.max(9, kw * .17)), pad = Math.max(2.4, kw * .05), verf = kh - kopf - 2 * pad;
+    const kopf = Math.min(kh * .3, Math.max(9, kw * .17)), pad = Math.max(2.8, kw * .06), verf = kh - kopf - 2 * pad;
     let gr = Math.min(c.size * 1.4, 21);
     for (; gr > 7; gr -= .5) if (karten.every(([, t]) => T(t, { fam: c.fam, size: gr, w: kw - 2 * pad, x0: 0, y0: 0 }, c).h <= verf * .92)) break;
-    karten.forEach(([s, t], i) => { const x = (i % sp) * kw, y = Math.floor(i / sp) * kh; svg += `<g transform="translate(${r2(x)} ${r2(y)})">${sinnKarte(d, c, kw, kh, s, t, gr)}</g>`; });
-    const zeilen = Math.ceil(karten.length / sp), rest = karten.length % sp;
-    for (let r = 0; r <= zeilen; r++) svg += S.linie(0, r * kh, r === zeilen && rest ? rest * kw : c.w, r * kh, SCHNITT);
-    for (let s = 0; s <= sp; s++) svg += S.linie(s * kw, 0, s * kw, (rest && s > rest ? zeilen - 1 : zeilen) * kh, SCHNITT);
-    for (let r = 1; r < zeilen; r++) br.push(r * kh);
-    return { h: zeilen * kh, svg, br, kante: true };
+    return kartenBogen(c, d, sp, zj, karten.length, (i, bw, bh) => sinnKarte(d, c, bw, bh, karten[i][0], karten[i][1], gr));
   },
 });
 
@@ -339,27 +327,27 @@ function spielText(d, c, sp, w, fs, farbig) {
   return { svg, h: y };
 }
 /* eine Anleitung im Kasten w × h; Aufbau je nach Form: hoch (Bild oben) oder quer (Bild links) */
-function anleitung(d, c, w, h) {
-  const sp = SPIELE[d.spiel] || SPIELE.bingo, farbig = d.farbig !== false, pad = Math.min(8, Math.max(4, w * .045)), iw = w - 2 * pad, ih = h - 2 * pad;
+function anleitung(d, c, w, h, aussen) {
+  const sp = SPIELE[d.spiel] || SPIELE.bingo, farbig = d.farbig !== false, pad = Math.min(8, Math.max(4, w * .045)), ap = aussen ?? pad, iw = w - 2 * ap, ih = h - 2 * ap;
   const quer = w > h * 1.15, mitBild = d.bildAn !== false;
   let best = null;
   for (let fs = Math.min(c.size * 1.6, 24); fs >= 7; fs -= .5) {
     if (quer) {
       const bw = mitBild ? iw * .46 : 0, gap = mitBild ? pad : 0, tw = iw - bw - gap, t = spielText(d, c, sp, tw, fs, farbig);
-      if (t.h <= ih) { const b = mitBild ? spielBild(d, c, sp, bw, ih, farbig) : null; best = { fs, svg: (b ? `<g transform="translate(${r2(pad)} ${r2(pad + Math.max(0, (ih - b.h) / 2))})">${b.svg}</g>` : "") + `<g transform="translate(${r2(pad + bw + gap)} ${r2(pad + (ih - t.h) * .35)})">${t.svg}</g>` }; break; }
+      if (t.h <= ih) { const b = mitBild ? spielBild(d, c, sp, bw, ih, farbig) : null; best = { fs, svg: (b ? `<g transform="translate(${r2(ap)} ${r2(ap + Math.max(0, (ih - b.h) / 2))})">${b.svg}</g>` : "") + `<g transform="translate(${r2(ap + bw + gap)} ${r2(ap + (ih - t.h) * .35)})">${t.svg}</g>` }; break; }
     } else {
       const t = spielText(d, c, sp, iw, fs, farbig), rest = ih - t.h - pad * .8;
-      if (!mitBild && rest >= 0) { best = { fs, svg: `<g transform="translate(${r2(pad)} ${r2(pad + rest * .35)})">${t.svg}</g>` }; break; }
-      if (mitBild && rest >= ih * (h > 200 ? .4 : .3)) {
+      if (!mitBild && rest >= 0) { best = { fs, svg: `<g transform="translate(${r2(ap)} ${r2(ap + rest * .35)})">${t.svg}</g>` }; break; }
+      if (mitBild && rest >= Math.min(ih * (h > 200 ? .4 : .3), iw * BILD_VERH * .62)) {
         const b = spielBild(d, c, sp, iw, Math.min(rest, iw * BILD_VERH * 1.05), farbig), frei = rest - b.h;
-        best = { fs, svg: `<g transform="translate(${r2(pad)} ${r2(pad + frei * .3)})">${b.svg}</g><g transform="translate(${r2(pad)} ${r2(pad + frei * .3 + b.h + pad * .8)})">${t.svg}</g>` }; break;
+        best = { fs, svg: `<g transform="translate(${r2(ap)} ${r2(ap + frei * .3)})">${b.svg}</g><g transform="translate(${r2(ap)} ${r2(ap + frei * .3 + b.h + pad * .8)})">${t.svg}</g>` }; break;
       }
     }
   }
   return best ? best.svg : "";
 }
 baustein("waldspiel", {
-  blatt: () => ({ kopfAn: false }),
+  blatt: BOGEN_BLATT,
   name: "Spielanleitung Wald", kat: "sache", ohneBeispiel: true,
   such: "spielanleitung anleitung wald exkursion spiel naturentdecker bingo memory naturschatzkiste eierkarton waldalphabet barfußpfad karte ausschneiden",
   ic: "M5 3h14v18H5zM8 8h8M8 12h8M8 16h5",
@@ -386,23 +374,12 @@ baustein("waldspiel", {
     /* Spiele an- und abwählen: mehrere Anleitungen teilen sich die Seite (Reihenfolge = Reihenfolge der Wahl) */
     spiel(d, ds) { const l = spielListe(d); d.spiele = l.includes(ds.id) ? (l.length > 1 ? l.filter(x => x !== ds.id) : l) : [...l, ds.id]; d.spiel = d.spiele[0]; } },
   render(d, c) {
-    const H = nutzHoehe(c), gr = d.groesse || "halb", liste = spielListe(d);
-    const sp = gr === "viertel" ? 2 : 1, zeilen = gr === "ganz" ? 1 : 2;
-    const kw = c.w / sp, kh = gr === "ganz" ? H : H / 2, proSeite = gr === "ganz" ? 1 : sp * zeilen;
+    const gr = d.groesse || "halb", liste = spielListe(d);
+    const sp = gr === "viertel" ? 2 : 1, zeilen = gr === "ganz" ? 1 : 2, proSeite = sp * zeilen;
     /* mehrere Spiele nacheinander; „Seite füllen“ wiederholt sie, bis die letzte Seite voll ist */
     const anzahl = d.fuellen === false || gr === "ganz" ? liste.length : Math.max(proSeite, Math.ceil(liste.length / proSeite) * proSeite);
-    const n = Math.ceil(anzahl / sp), cache = {};
-    let svg = ""; const br = [];
-    for (let i = 0; i < anzahl; i++) { const k = liste[i % liste.length]; cache[k] ||= anleitung({ ...d, spiel: k }, c, kw, kh);
-      svg += `<g transform="translate(${r2((i % sp) * kw)} ${r2(Math.floor(i / sp) * kh)})">${cache[k]}</g>`; }
-    const anz = anzahl;
-    if (gr !== "ganz") {
-      /* feine Schneidelinien: rundherum und dazwischen */
-      for (let r = 0; r <= n; r++) svg += S.linie(0, r * kh, anz === 1 && sp === 2 ? kw : c.w, r * kh, SCHNITT);
-      for (let s = 0; s <= sp; s++) { const bis = s === sp && anz % sp ? n - 1 : n; if (!(anz === 1 && s === 2)) svg += S.linie(s * kw, 0, s * kw, bis * kh, SCHNITT); }
-      for (let r = 1; r < n; r++) br.push(r * kh);
-    } else for (let r = 1; r < n; r++) br.push(r * kh);
-    return { h: n * kh, svg, br, kante: gr !== "ganz" };
+    const cache = {};
+    return kartenBogen(c, d, sp, zeilen, anzahl, (i, bw, bh) => { const k = liste[i % liste.length]; return cache[k] ||= anleitung({ ...d, spiel: k }, c, bw, bh, 0); });
   },
 });
 
