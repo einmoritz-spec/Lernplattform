@@ -174,7 +174,7 @@ body.kw-oben .kw-x{opacity:1;transform:none;pointer-events:auto}
 
 /* ---------- Timer ---------- */
 .kw-timer{--tf:#3d7be0}
-.kw-timer .kw-buehne{gap:clamp(24px,5cqw,96px)}
+.kw-timer .kw-buehne{gap:clamp(20px,3.5cqw,80px)}
 .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 100px),48cqw);aspect-ratio:1;flex:none;touch-action:none;cursor:grab;user-select:none}
 body.kw-voll .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 124px),52cqw)}
 .laeuft .kw-t-uhr,.stoppuhr .kw-t-uhr{cursor:default}
@@ -206,11 +206,11 @@ body.kw-voll .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 124px),
 .fertig .kw-t-spur{animation:kwBlink 1.2s ease-in-out 4}
 @keyframes kwBlink{50%{opacity:.35}}
 .kw-t-anzeige{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
-.kw-t-zahl{font:700 clamp(72px,12cqw,250px)/.92 Nunito,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.03em;color:var(--tinte);cursor:text;white-space:nowrap}
+.kw-t-zahl{font:700 clamp(72px,15.5cqw,340px)/.92 Nunito,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.03em;color:var(--tinte);cursor:text;white-space:nowrap}
 .laeuft .kw-t-zahl,.stoppuhr .kw-t-zahl{cursor:default}
 .kw-t-zahl.fertig{color:#d9851a;animation:kwPuls 1.4s ease-in-out 3}
 .kw-t-zahl input{font:inherit;letter-spacing:inherit;width:4.2ch;border:0;border-bottom:4px solid var(--akzent);background:none;color:var(--tinte);outline:none;padding:0;text-align:center}
-.kw-t-info{font:700 clamp(17px,1.7cqw,30px)/1.2 Nunito,sans-serif;color:var(--grau);min-height:1.2em}
+.kw-t-info{font:700 clamp(17px,2.1cqw,38px)/1.2 Nunito,sans-serif;color:var(--grau);min-height:1.2em}
 .kw-t-info.fertig{color:#d9851a;font-weight:800}
 .ohne-ziffern:not(.ist-fertig) .kw-t-anzeige{display:none}
 .kw-t-vor{display:flex;flex-wrap:wrap;justify-content:center;gap:3px}
@@ -1024,11 +1024,11 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-timer.danach-gross .kw-buehne{flex-direction:row;gap:clamp(28px,6cqw,120px)}
 .danach-gross .kw-t-uhr{display:none}
 .danach-gross .kw-t-jetzt{display:flex;flex-direction:column;align-items:center;gap:clamp(8px,2cqh,22px);animation:kwJetzt .75s cubic-bezier(.2,1.35,.4,1) both}
-.kw-t-jetzt-bild svg{display:block;width:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 300px),46cqw);height:auto;filter:drop-shadow(0 16px 40px rgba(30,38,51,.14))}
+.kw-t-jetzt-bild svg{display:block;width:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 240px),48cqw);height:auto;filter:drop-shadow(0 16px 40px rgba(30,38,51,.14))}
 .kw-t-jetzt b{font:800 clamp(26px,4cqw,64px)/1.1 Nunito,sans-serif;color:var(--tinte);text-align:center;animation:kwRein .5s .35s ease-out both}
 .danach-gross .kw-t-anzeige{animation:kwVonRechts .55s .2s cubic-bezier(.2,1.2,.4,1) both}
-.danach-gross .kw-t-zahl{font-size:clamp(56px,9cqw,180px)}
-.danach-gross .kw-t-info{font-size:clamp(18px,1.9cqw,34px)}
+.danach-gross .kw-t-zahl{font-size:clamp(64px,14.5cqw,300px)}
+.danach-gross .kw-t-info{font-size:clamp(20px,2.4cqw,44px)}
 .ist-fertig .kw-t-zahl.fertig{animation:kwZeitBlink 1.1s ease-in-out .8s 6}
 @keyframes kwJetzt{0%{opacity:0;transform:scale(.25) rotate(-8deg)}60%{opacity:1}100%{opacity:1;transform:none}}
 @keyframes kwVonRechts{from{opacity:0;transform:translateX(40px)}}
