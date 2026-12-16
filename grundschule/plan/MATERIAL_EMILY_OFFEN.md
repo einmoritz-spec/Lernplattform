@@ -23,7 +23,8 @@
 - *Mal-Bus 1*, Heft-S. 10, Bus unten links: die Zahlen 54, 36, 36, 4, 6, 9, 9, 24 lassen sich nicht eintragen (eine 9 müsste eine 6 sein). S. 8–9: einige Busse mehrdeutig, S. 9 Bus 2 hat beliebig viele Lösungen.
 - *Mal mit großen Zahlen*, Rechenmarathon: „7 · 9 –“, „90 · 9 –“ (Strich statt Gleichheitszeichen).
 - *Mia rechnet mit Geld*: Geldscheine der 1. Euro-Serie abgebildet (veraltet, inzwischen Europa-Serie); „Rechne diese Aufgaben auf“ (Heft-S. 6, 8 → aus).
-- Lizenzangabe uneinheitlich: Text „cc-by 4.0“, Logo CC BY-SA.
+- Lizenzangabe uneinheitlich: Text „cc-by 4.0“, Logo CC BY-SA (im Portal: CC BY-SA 4.0).
+- **Berichtigt in den Druckvorlagen und Lesefassungen** (Werke unter CC, als „Druckfehler berichtigt“ gekennzeichnet): Mal-Bus S. 10 (eine 9 → 6), Mal mit 2 und 4 S. 10 (vorgedruckte 20 entfernt), Geld S. 6 und 8 („auf“ → „aus“). Nicht übernommen: Geld S. 1 (1. Euro-Serie), Große Zahlen S. 10 (Rechenmarathon), Mal mit 2 und 4 S. 14 (Wettrennen).
 
 **Betzold Bewegte Mathematik (`bwm`)**
 - Einleitung verspricht ca. 50 Spiele, es sind 38. „Simultan bis zu 5“ (Literatur: simultan meist bis 3–4, darüber quasi-simultan). Kategorie VI „Zahlzerlegungen“ enthält Vorgänger/Nachfolger und Verdoppeln. Pädagogisch problematisch: Ausscheiden, „wie ein Soldat“, „Gefängnis“, barfuß/Augen verbunden ohne Sicherheitshinweis.
