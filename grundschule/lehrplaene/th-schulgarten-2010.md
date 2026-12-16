@@ -12,7 +12,7 @@ apa_url: https://www.schulportal-thueringen.de/lehrplaene
 
 ## Grundlagen
 ### Kompetenzentwicklung im Fach
-#### th10-sg-g1 | Lernkompetenzen | 5
+#### th10-sg-g1 | Lernkompetenzen | 6
 Alle Unterrichtsfächer der Grundschule zielen auf die Entwicklung von Lernkompetenzen , die zentrale Bedeutung für die erfolgreiche Bewältigung von Anforderungen in der Schule haben. Lernkompetenzen umfassen Methoden-, Selbst- und Sozialkompetenz, die in jedem Unterrichtsfach fachspezifisch ausgeprägt werden und daher von der Sachkompetenz nicht zu lösen sind. In ihrer grundsätzlichen Funktion sind die Lernkompetenzen fachunabhängig und stellen ein gemeinsames (überfachliches) Anliegen aller Unterrichtsfächer der Grundschule dar. In der Grundschule werden Lernkompetenzen an konkreten Inhalten und Themen von greifbarer aktueller Bedeutsamkeit für den Schüler und mit Hilfe von Erfahrungen in seinem realen Umfeld erworben.
 Für die Entwicklung von Lernkompetenzen ist die fachspezifische Ausdifferenzierung der Schülertätigkeiten bedeutsam, die durch Aufgaben unter Verwendung geeigneter Operatoren angeregt werden.
 Im Fach Schulgarten erfahren die Lernkompetenzen die nachfolgende fachspezifische Ausprägung:
@@ -31,7 +31,7 @@ Selbst- und Sozialkompetenz - selbstregulierend und miteinander lernen Der Schü
 - Regeln und Vereinbarungen für kooperatives Arbeiten im Schulgarten einhält (wie zuhören, andere aussprechen lassen, eigene Meinung äußern)
 - mit Konflikten und Kritik bei der Gartenarbeit umgeht (wie andere Vorgehensweisen akzeptieren, argumentieren, Konsens finden) und
 - die erreichten Ergebnisse kommuniziert und den gemeinsamen Arbeitsprozess ein- und wertschätzt.
-#### th10-sg-g2 | Fachspezifische Kompetenzen | 6
+#### th10-sg-g2 | Fachspezifische Kompetenzen | 7
 Fachspezifische Kompetenzen beschreiben die Anwendung erworbenen Wissens sowie gewonnener Einsichten in fachspezifischen Handlungszusammenhängen. Sie werden für jedes Unterrichtsfach unter Berücksichtigung des kumulativen Kompetenzerwerbs fachspezifisch konkretisiert.
 Der Schüler kann:
 - ausgewählte Kultur- und Wildpflanzen und Tiere, deren Merkmale in Bau und Funktion und ihre Lebensweise betrachten, bestimmen und benennen,
@@ -52,9 +52,9 @@ Für den Schulgartenunterricht erfolgen die Zielformulierungen für alle Kompete
 
 ## Kompetenzen bis Klassenstufe 4
 ### Lernbereich: Anbauen und Pflegen von einheimischen Kulturpflanzen
-#### th10-sg-1 | Lernausgangslage und Ziel | 6
+#### th10-sg-1 | Lernausgangslage und Ziel | 7
 Ziel des Lernbereichs ist das Verstehen einfacher ökologischer Sachverhalte sowie das Begreifen von Zusammenhängen in der Natur. Der Schüler erlebt die Naturvorgänge, wie das Wachsen von Pflanzen und die jahreszeitenbezogenen Veränderungen, bewusst mit. Er kann zunehmend und unter Einbeziehung kindgerechter Versuche die Natur und ihre Prozesse genau beobachten und differenziert beschreiben.
-#### th10-sg-2 | Kompetenzen | 7
+#### th10-sg-2 | Kompetenzen | 8
 [Schuleingangsphase]
 - einheimische Pflanzen (Gemüse, Obst) nennen und ordnen
 - die Entwicklung von Pflanzen beobachten
@@ -93,10 +93,10 @@ Ziel des Lernbereichs ist das Verstehen einfacher ökologischer Sachverhalte sow
 - eigene Lernwege reflektieren
 - Arbeitsergebnisse nach gemeinsam festgelegten Kriterien bewerten
 ### Lernbereich: Erleben und Schützen der Natur
-#### th10-sg-3 | Lernausgangslage und Ziel | 8
+#### th10-sg-3 | Lernausgangslage und Ziel | 9
 Der Lernbereich hat das Ziel, Möglichkeiten zur Begegnung mit Gartenpflanzen und im Garten lebenden Tieren in ihrem ökologischen Zusammenhang aufzuzeigen.
 Der Schüler weiß, dass umweltbewusstes Handeln beim Gärtnern zum Schutz der Natur beiträgt. Er besitzt erste Kenntnisse einer nachhaltigen Kulturführung und kann sparsam mit Ressourcen umgehen. Der Schüler nutzt zur Erkenntnisgewinnung und -verarbeitung Informationen unter Verwendung verschiedener Medien.
-#### th10-sg-4 | Kompetenzen | 8
+#### th10-sg-4 | Kompetenzen | 9
 [Schuleingangsphase]
 - schützenswerte Gartenpflanzen und im Garten lebende Tiere nennen
 - einfache Lebensräume im Garten für Pflanzen und Tiere schaffen
@@ -119,10 +119,10 @@ Der Schüler weiß, dass umweltbewusstes Handeln beim Gärtnern zum Schutz der N
 - der Natur aktiv handelnd begegnen und ihren Wert für sich begreifen
 - umweltbewusst handeln und Kriterien nachhaltiger Kulturführung anwenden
 ### Lernbereich: Gärtnerisches Gestalten
-#### th10-sg-5 | Lernausgangslage und Ziel | 9
+#### th10-sg-5 | Lernausgangslage und Ziel | 10
 Ziel des Lernbereiches ist der Erwerb grundlegender Ansätze für gärtnerische Gestaltungskompetenz im Schulhaus und Schulgarten. Bei der praktisch-gärtnerischen Auseinandersetzung mit Pflanzen verwirklicht der Schüler eigene Ideen und Vorstellungen.
 Beim gärtnerischen Gestalten erfährt er in besonderer Weise den Wert der eigenen Arbeit.
-#### th10-sg-6 | Kompetenzen | 9
+#### th10-sg-6 | Kompetenzen | 10
 [Schuleingangsphase]
 - geeignete Pflanzen für Sträuße und Gestecke sowie Pflanzgefäße hinsichtlich Farbe und Größe auswählen
 - einfache Gestaltungsvarianten aus gärtnerischer und ästhetischer Sicht auswählen und umsetzen
@@ -144,7 +144,7 @@ Beim gärtnerischen Gestalten erfährt er in besonderer Weise den Wert der eigen
 
 ## Leistungseinschätzung
 ### Leistungseinschätzung
-#### th10-sg-l1 | Grundsätze | 10
+#### th10-sg-l1 | Grundsätze | 11
 Bis zur Veröffentlichung einer fachlichen Empfehlung des Thüringer Ministeriums für Bildung, Wissenschaft und Kultur gelten folgende Ausführungen.
 In den Leitgedanken für die Grundschule (Kapitel 4) sind grundsätzliche Positionen zur Leistungseinschätzung enthalten.
 Darüber hinaus gilt im Fach Schulgarten:
@@ -154,7 +154,7 @@ Darüber hinaus gilt im Fach Schulgarten:
 - Schriftliche Leistungsfeststellungen finden in diesem Kontext nur im Zusammenhang mit der Bearbeitung komplexer Fragestellungen statt.
 - Die Leistungsbewertung berücksichtigt die individuelle Leistung des Schülers als Beitrag zur Lösung einer gemeinsamen Aufgabe.
 - Transparente Kriterien der Leistungsbewertung, abgeleitet aus dem jeweiligen Lernzusammenhang, sind den Schülern vor Erbringung der Leistung bekannt zu geben.
-#### th10-sg-l2 | Kriterien | 10
+#### th10-sg-l2 | Kriterien | 11
 Neben den in den Leitgedanken für die Grundschule formulierten Kriterien sind im Schulgartenunterricht zu berücksichtigen:
 Im Lernbereich „Anbauen und Pflegen von einheimischen Kulturpflanzen“ bezieht sich eine ergebnis- und prozessorientierte Bewertung auf Kriterien wie
 - die Kenntnisse über Kultur- und Wildpflanzen im Schulgarten und ihrer Anwendung im Arbeitsablauf,

@@ -12,7 +12,7 @@ apa_url: https://www.schulportal-thueringen.de/lehrplaene
 
 ## Grundlagen
 ### Kompetenzentwicklung im Fach
-#### th10-we-g1 | Zur Kompetenzentwicklung im Werkunterricht | 3
+#### th10-we-g1 | Zur Kompetenzentwicklung im Werkunterricht | 5
 Vorschulische Lernaktivitäten sind durch das altersgemäße Bedürfnis der Kinder zum gegenständlichen Probieren, zum Basteln und Bauen und zum Nacherfinden von Alltagsdingen geprägt. Diese Tätigkeiten stellen für Vorschulkinder elementare Möglichkeiten der Auseinandersetzung mit der sie umgebenden natürlichen und künstlichen Umwelt dar. Sie sind die Grundlage für den Erwerb erster Erfahrungen und Kompetenzen auf naturwissenschaftlich-technischem Gebiet. An dieses natürliche Streben, die Entdeckerfreude und das kindliche Erkenntnisinteresse knüpft der Werkunterricht der Grundschule an. Er greift ebenso die vielfältigen außerschulischen Alltagserfahrungen und Erlebnisse der Schüler auf und trägt somit ihrem großen Klärungsbedarf hinsichtlich technischer Phänomene in ihrer Umwelt Rechnung. In engem Kontext zu den Lernvoraussetzungen des Kindes und unter fachspezifischem Fokus auf technische Inhalte und Technikmethoden erfolgt eine Erweiterung, Vertiefung und Systematisierung der technischen Kenntnisse, Fähigkeiten und Fertigkeiten des Kindes.
 Grundlegende Aufgabe des Faches Werken ist es, dem Schüler über das eigene technisch-produktive Tätigsein zu helfen, die ihn umgebende, stark von Technik geprägte Welt in Ansätzen bewusst zu erfassen und zu verstehen. Er wird befähigt, sich in elementarer Form aktiv mit der Technik, ihrer Entstehung und ihrer Nutzung auseinander zu setzen. Damit liefert der Werkunterricht der Grundschule in unverwechselbarer Art und Weise die ersten Bausteine für eine technische Allgemeinbildung, die durch die folgenden Kernelemente gekennzeichnet ist:
 - Technischer Sachverstand: Dieses Kernelement umfasst ein allgemeines technisches Orientierungswissen, ein grundlegendes praktisch-technisches Können und grundlegende technische Einsichten.
@@ -25,7 +25,7 @@ Der Werkunterricht bietet vielfältige Möglichkeiten für entdeckendes und proj
 Das Fach Werken ist prädestiniert, in organischer Einheit mit den Lerninhalten und den Aneignungstätigkeiten verschiedene Sozialformen wie Einzel-, Partner- und Gruppenarbeit bei der Gestaltung des Unterrichts zum Einsatz zu bringen. Bei Partner- oder Gruppenarbeit erkennt der Schüler schnell die Notwendigkeit gemeinsamer Absprachen und die damit verbundenen Vorteile. Er lernt sich ein- bzw. unterzuordnen, in der Gruppe zu technischen Sachverhalten zu kommunizieren, sich gegenseitig im Interesse eines guten Arbeitsergebnisses zu helfen und die Folgen des eigenen Handelns für andere zu erkennen.
 Der Werkunterricht besitzt vielfältige Möglichkeiten, auf das Schulleben und das Umfeld auszustrahlen. Anlässe und Gelegenheiten wie die Teilnahme an Ausstellungen, Wettbewerben, Projekttagen, Schulfesten oder das Mitwirken bei Festen in der Gemeinde bzw. im Stadtteil und die Pflege des Brauchtums geben Gelegenheit, die erzielten Lern- und Arbeitsergebnisse öffentlichkeitswirksam zu präsentieren. Die Freude am Erreichten und der Stolz auf die Ergebnisse entwickeln und stärken das Selbstwertgefühl des Schülers.
 Der Unterricht ist untrennbar an den Lernort Werkraum gebunden. Er bietet die Voraussetzungen, handwerklich-technische Tätigkeiten fachgerecht auszuführen, die Regeln des Gesundheits- und Arbeitsschutzes einzuhalten und ist auch durch seine spezielle Einrichtung und Raumgestaltung in besonderer Weise geeignet, die Schüler emotional auf den Werkunterricht einzustimmen.
-#### th10-we-g2 | Methodenkompetenz – effizient lernen | 4
+#### th10-we-g2 | Methodenkompetenz – effizient lernen | 6
 Der Schüler entwickelt Methodenkompetenz, indem er
 - im Lernbereich „Fertigen von Spiel- und Gebrauchsgegenständen aus verschiedenen Werkstoffen“ technische Denk- und Arbeitsweisen anwendet beim
   - Erkunden und Erproben von Werkmaterialien
@@ -39,7 +39,7 @@ Der Schüler entwickelt Methodenkompetenz, indem er
 - technische und technologische Lösungsstrategien anwendet und in Arbeitsschritte bzw. konstruktive Maßnahmen umsetzt,
 - Informationen aus bildlichen und grafischen Darstellungen sowie Sachtexten entnimmt und zielgerichtet zur Lösung von technischen Problemsituationen oder Aufgaben nutzt,
 - Arbeitsergebnisse und Lösungswege verständlich und anschaulich präsentiert sowie unter Zugrundelegung produkt- und prozessbezogener Kriterien bewertet.
-#### th10-we-g3 | Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen | 5
+#### th10-we-g3 | Selbst- und Sozialkompetenz – selbstregulierend und miteinander lernen | 7
 Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er
 - beim Fertigen von Spiel- und Gebrauchsgegenständen sowie beim Konstruieren und Montieren von Modellen technischer Objekte sich selbst Arbeits- und Verhaltensziele setzt und erfüllt,
 - sich interessiert und nachhaltig mit technischen Sachverhalten auseinandersetzt,
@@ -61,7 +61,7 @@ Der Schüler entwickelt Selbst- und Sozialkompetenz, indem er
 - die eigenen Ideen bezüglich auszuwählender Arbeitsverfahren und Arbeitsmittel beim Fertigen von Gebrauchsgegenständen bzw. bezüglich konstruktiver oder funktionaler Lösungen beim Modellbau gegenüber anderen Schülern sachlich begründet vertritt,
 - über technische Sachverhalte adressaten- und situationsgerecht unter Verwendung technischer Fachbegriffe und Fachsymbole kommuniziert,
 - arbeitsteilig organisierte technische Experimente plant, durchführt und auswertet.
-#### th10-we-g4 | Fachspezifische Kompetenzen | 6
+#### th10-we-g4 | Fachspezifische Kompetenzen | 8
 Die für das Fach Werken formulierten zentralen fachspezifischen Kompetenzen berücksichtigen sowohl den aktuellen Stand der fachwissenschaftlichen und fachdidaktischen Diskussion zur Vermittlung technischer Allgemeinbildung im Werk- und Technikunterricht als auch das im Thüringer Bildungsplan entwickelte und in den Lehrplänen fortgeführte Bildungsverständnis.
 [Im Zusammenhang mit dem Fertigen von Spiel- und Gebrauchsgegenständen aus verschiedenen Werkstoffen kann der Schüler]
 - Werkstoffe unterscheiden und Verwendungsmöglichkeiten beschreiben,
@@ -86,15 +86,15 @@ Die für das Fach Werken formulierten zentralen fachspezifischen Kompetenzen ber
 - eine vorgegebene technische Ausgangslösung anhand vorgegebener Kriterien analysieren sowie kreativ Teillösungen für Verbesserungen entwickeln und praktisch realisieren,
 - ausgehend von einer Problemstellung Konstruktionsvorschläge entwerfen und anhand vorgegebener Kriterien hinsichtlich ihrer Eignung werten, ein Modell montieren und seine Funktionalität erproben,
 - ein montiertes Modell unter Bezugnahme auf vorgegebene konstruktive und funktionale Kriterien verständlich und unter Nutzung technischer Fachbegriffe präsentieren und die Konstruktionsergebnisse bewerten.
-#### th10-we-g5 | Ziele des Kompetenzerwerbs | 7
+#### th10-we-g5 | Ziele des Kompetenzerwerbs | 9
 Die folgenden Zielbeschreibungen weisen Sach-, Methoden-, Selbst- und Sozialkompetenz für die Schuleingangsphase und die durch die Rahmenstundentafel zusammengefassten Klassenstufen 3/4 fachspezifisch aus. Dabei stellen die Zielbeschreibungen für das Ende der Schuleingangsphase eine Orientierung dar. Die für die Schuleingangsphase ausgewiesenen Ziele sind in den folgenden Jahren zu festigen bzw. zu erweitern. Aufgrund der Standardorientierung des Lehrplanes sind die Ziele für das Ende von Klassenstufe 4 verbindlich.
 
 ## Fertigen aus Werkstoffen
 ### Papier | Fertigen von Spiel- und Gebrauchsgegenständen aus Papierwerkstoffen
-#### th10-we-1 | Ziel | 7
+#### th10-we-1 | Ziel | 9
 Im Ergebnis spielerisch-experimenteller Materialuntersuchungen kennt der Schüler wichtige Papierwerkstoffe sowie ihre Unterscheidungsmerkmale. Er kann bedeutsame materialspezifische Eigenschaften unterschiedlicher Papierarten benennen und daraus den Nutzen sowie die vielfältigen spezifischen Verwendungsmöglichkeiten ableiten. Ausgehend von der gewünschten Funktion seines Spiel- oder Gebrauchsgegenstandes kann der Schüler auf der Grundlage einer Materialerkundung die Eignung prüfen und eine dementsprechende Auswahl bestimmter Papierwerkstoffe vornehmen und begründen.
 Der Schüler kennt grundlegende Fertigungsverfahren der Verarbeitung von Papierwerkstoffen. In Kenntnis der Wirkungsweise und der Einsatzmöglichkeiten wichtiger Werkzeuge und Hilfsmittel der Papierverarbeitung ist er fähig, diese sach- und arbeitsschutzgerecht beim Fertigen zu gebrauchen. Der Schüler ist in der Lage, Werkgegenstände aus unterschiedlichen Papierwerkstoffen, auch in Kombination mit anderen Werkstoffen (z. B. Buchbinderleinen), zu fertigen. Er ist fähig, werkproduktbedingt entweder eine genaue, technologisch bedingte Abfolge der festgelegten Arbeitsschritte einzuhalten oder stärker seine individuellen Gestaltungsideen im Hinblick auf Material, Form und Farbe (z. B. beim Fertigen von Tisch- oder Fensterschmuck) einzubringen.
-#### th10-we-2 | Sachkompetenz | 7
+#### th10-we-2 | Sachkompetenz | 9
 [Werkmaterialien erkunden und erproben · Schuleingangsphase]
 Der Schüler kann
 - Gebrauch, Nutzen und Verwendungsmöglichkeiten von Papier erläutern,
@@ -180,7 +180,7 @@ Der Schüler kann
   - das gefertigte Werkprodukt und
   - den Arbeitsprozess
 - einschätzen.
-#### th10-we-3 | Methodenkompetenz | 9
+#### th10-we-3 | Methodenkompetenz | 11
 [Schuleingangsphase]
 Der Schüler kann
 - einfache Experimente zum Feststellen der Materialeigenschaften von verschiedenen Papierwerkstoffen unter Anleitung planen und durchführen,
@@ -193,7 +193,7 @@ Der Schüler kann
 - Untersuchungsergebnisse aus Materialerkundungen beschreiben, in Wort- oder Bildform festhalten, Schlussfolgerungen für die sachgerechte Auswahl des Materials ziehen,
 - Orientierungshilfen (Arbeitsablaufpläne, Methodische Reihen und technische Skizzen) bei der Arbeitsausführung als Formen der Selbstkontrolle selbstständig nutzen,
 - ausgeführte Fertigungsschritte selbstständig zwischenzeitlich kontrollieren und mögliche Fehler korrigieren.
-#### th10-we-4 | Selbst- und Sozialkompetenz | 10
+#### th10-we-4 | Selbst- und Sozialkompetenz | 12
 [Schuleingangsphase]
 Der Schüler kann
 - in Kenntnis des eigenen tagtäglichen Papierverbrauchs ein umweltschonendes Gebrauchsverhalten durch sparsamen Papierverbrauch bzw. Reduzierung der Papierabfälle in Ansätzen zeigen.
@@ -203,11 +203,11 @@ Der Schüler kann
 - Achtung vor den Arbeitsleistungen der Menschen im Bereich der Papierherstellung und -wiederaufbereitung aufbringen.
 - Interesse an heutiger Technik (moderne Maschinen in der Papierfabrik) zeigen.
 ### Textil | Fertigen von Spiel- und Gebrauchsgegenständen aus textilen Werkstoffen
-#### th10-we-5 | Ziel | 10
+#### th10-we-5 | Ziel | 12
 Der Schüler kennt ausgewählte textile Faserstoffe tierischer bzw. pflanzlicher Herkunft wie Wolle und Baumwolle und kann den jeweiligen Herstellungsprozess in seinen einzelnen Etappen in elementarer Form erläutern.
 Der Schüler kann den Prozess der Entstehung eines Fadens aus Fasern durch Spinnen von Hand in einfachster Form gegenständlich nachvollziehen. In Kenntnis der erforderlichen textilen Materialien, der technischen Ausrüstung und der einzelnen Arbeitsgänge der handwerklich-technischen Verfahren Filzen und Weben ist der Schüler in der Lage, eine textile Fläche aus Fasern bzw. aus Fäden zu fertigen und diese im Prozess der Herstellung individuell zu gestalten.
 Im Ergebnis experimenteller Materialerkundungen zum Aufbau und zu den Eigenschaften von Fäden und Stoffen kann der Schüler wichtige Materialeigenschaften nennen. Auf dieser Grundlage trifft er eine Auswahl des Materials entsprechend der Gebrauchsanforderungen des zu fertigenden textilen Spiel- oder Gebrauchsgegenstandes. Der Schüler ist imstande, kleine gestalterische Werkaufgaben durch Legen und Kleben von Fasern und von Fäden unterschiedlicher Materialqualität auszuführen. Er kennt ausgewählte Fadentechniken wie das Knoten, das Drehen und das Flechten und wendet diese - auch in Kombination - beim Fertigen einfacher textiler Spiel- und Gebrauchsgegenstände an. Der Schüler beherrscht den elementaren Umgang mit Nadel und Faden beim Verarbeiten und Gestalten von textilen Flächen. Er kennt verschiedene Sticharten und wendet diese beim Nähen, Sticken und Applizieren an. Beim Ausführen der textilen Techniken zeigt der Schüler im Umgang mit den Materialien Geduld und Sorgfalt und handhabt die Arbeitsgeräte und Hilfsmittel sachgerecht und unfallsicher.
-#### th10-we-6 | Sachkompetenz | 10
+#### th10-we-6 | Sachkompetenz | 12
 [Werkmaterialien erkunden und erproben · Schuleingangsphase]
 Der Schüler kann
 - den Aufbau eines Fadens
@@ -316,7 +316,7 @@ Der Schüler kann
   - das gefertigte Werkprodukt und
   - den Arbeitsprozess
 - weitgehend selbstständig einschätzen.
-#### th10-we-7 | Methodenkompetenz | 13
+#### th10-we-7 | Methodenkompetenz | 15
 [Schuleingangsphase]
 Der Schüler kann
 - die wesentlichen Etappen
@@ -331,7 +331,7 @@ Der Schüler kann
 - einfache Versuche zu Fäden und Stoffen durchführen und Schlussfolgerungen für den Materialeinsatz und die weitere Verarbeitung ziehen,
 - bereitgestellte bzw. gemeinsam erarbeitete Orientierungshilfen (Arbeitsablaufpläne und Methodische Reihen) bei der Arbeitsausführung als Formen der Selbstkontrolle selbstständig nutzen,
 - ausgeführte Fertigungsschritte selbstständig zwischenzeitlich kontrollieren und mögliche Fehler korrigieren.
-#### th10-we-8 | Selbst- und Sozialkompetenz | 13
+#### th10-we-8 | Selbst- und Sozialkompetenz | 15
 [Schuleingangsphase]
 Der Schüler kann
 - den sparsamen Umgang mit textilen Werkstoffen begründen und ihn in Ansätzen praktisch realisieren,
@@ -345,11 +345,11 @@ Der Schüler kann
 - der Entwicklung textiler Handwerke im Rahmen von Museums- und Ausstellungsführungen sowie Handwerkerbesuchen ein nachhaltiges Interesse entgegenbringen,
 - Achtung vor der Erfindungsgabe, der Fingerfertigkeit und den Anstrengungen der Menschen in früherer und heutiger Zeit sowie in anderen Kulturen aufbringen.
 ### Holz | Fertigen von Spiel- und Gebrauchsgegenständen aus Holz (Klassenstufen 3/4)
-#### th10-we-9 | Ziel | 14
+#### th10-we-9 | Ziel | 16
 Der Schüler kennt den Rohstoff Holz als vielseitig verwendbaren Werkstoff in weiten Bereichen des täglichen Lebens. Er weiß um die Bedeutung des Waldes als Rohstoffquelle, kann die einzelnen Stufen der Holzgewinnung - vom Baum über die Produktion des Schnittholzes bis hin zum Holzprodukt - in Grundzügen erläutern und aus diesem Wissen heraus die Notwendigkeit des sparsamen Umgangs mit Holz begründen.
 Der Schüler kann Vollholz in unterschiedlichen Verarbeitungsstufen vom Erscheinungsbild her von anderen Holzwerkstoffen unterscheiden. Er besitzt Kenntnisse über die besonderen Eigenschaften und Vorzüge von Sperrholz als wichtiges Werkmaterial. Er kennt geeignete Untersuchungsmethoden zum Ermitteln der werkstoffspezifischen Materialeigenschaft „Härte“, kann darauf basierend wichtige Holzarten in Hart- und Weichholz unterscheiden und eine sachangemessene Auswahl des Werkmaterials entsprechend der Gebrauchsanforderungen für den Spiel- oder Gebrauchsgegenstand treffen.
 Der Schüler besitzt Grunderfahrungen im Bearbeiten von Holz. Er kennt wichtige Werkzeuge und Hilfsmittel zur Holzbearbeitung in ihrem Aufbau, ihrer Wirkungsweise und ihrem Verwendungszweck und handhabt sie sachgerecht beim selbstständigen Ausführen grundlegender Fertigungsverfahren des Trennens, Fügens und Beschichtens. In Kenntnis möglicher Unfallgefahren ist der Schüler in der Lage, die jeweiligen verfahrensspezifischen Regeln zur Sicherheit und zum Unfallschutz bei der Arbeitsausführung einzuhalten.
-#### th10-we-10 | Sachkompetenz | 14
+#### th10-we-10 | Sachkompetenz | 16
 [Werkmaterialien erkunden und erproben · Klassenstufe 4]
 Der Schüler kann
 - Holz in seiner Vielgestaltigkeit (Natur, Haushalt, Handwerk und Industrie) als Rohstoff oder als verarbeitetes Produkt wahrnehmen und Einsatzbereiche sowie Verwendungsmöglichkeiten von Holz beispielhaft nennen,
@@ -407,7 +407,7 @@ Der Schüler kann
 - auf der Grundlage vereinbarter produkt- und prozessbezogener Beurteilungskriterien
   - das gefertigte Werkprodukt und
   - den Arbeitsprozess einschätzen.
-#### th10-we-11 | Methodenkompetenz | 16
+#### th10-we-11 | Methodenkompetenz | 18
 [Klassenstufe 4]
 Der Schüler kann
 - mittels einfacher Sachtexte und/oder Illustrationen aus Sachbüchern oder dem Internet den Prozess der Holzgewinnung („Vom Baum zum Brett“) erläutern,
@@ -416,7 +416,7 @@ Der Schüler kann
 - eigene konstruktive und/oder Gestaltungsvorschläge für ein Werkprodukt in Abhängigkeit von vereinbarten Kriterien in Form einer einfachen Ideenskizze fixieren,
 - technische Dokumentationen wie technische Skizzen, Stücklisten, Fertigungsablaufpläne, Piktogramme und Methodische Reihen als Orientierungshilfe bei der Ausführung des Arbeitsprozesses zur Information und zur Selbstkontrolle nutzen,
 - seine Arbeitsausführung innerhalb des Herstellungsprozesses zwischenzeitlich kontrollieren und aufgetretene Mängel ggf. korrigieren.
-#### th10-we-12 | Selbst- und Sozialkompetenz | 16
+#### th10-we-12 | Selbst- und Sozialkompetenz | 18
 [Klassenstufe 4]
 Der Schüler kann
 - aus ökonomischen und ökologischen Erkenntnissen heraus Holz als auch anfallende Restmaterialien verantwortungsbewusst verwenden,
@@ -427,10 +427,10 @@ Der Schüler kann
 
 ## Konstruieren und Montieren
 ### Grundkonstruktionen | Realisieren stabiler Grundkonstruktionen in Modellen einfacher technischer Objekte (Schuleingangsphase)
-#### th10-we-13 | Ziel | 16
+#### th10-we-13 | Ziel | 18
 Der Schüler ist in der Lage, bekannte technische Objekte aus seinem unmittelbaren Umweltbereich (z. B. Gartenzaun, Leiter, Tisch, Stuhl, Klapphocker, Verkehrszeichen, Brücke, Baugerüst, Hochstand, Kletterturm, Sägebock oder Schaukel) im Modell zu gestalten. Er kann den Zweck und die Einsatzmöglichkeiten der Realobjekte beschreiben. Seine Einsicht in einfache statische Zusammenhänge befähigt ihn, die konstruktiven Anforderungen im Hinblick auf die Stabilität zu benennen. Der Schüler kennt die verwendeten Teile des Modellbaukastens bezüglich ihrer sachgerechten Bezeichnung und kann sie entsprechend ihrer Funktion im Modell verwenden.
 Bei seiner Montage- und Demontagetätigkeit handhabt er Schraubendreher und Schraubenschlüssel sachgerecht und sicherheitsbewusst. Der Schüler kann starre und bewegliche Verbindungen durch Verschrauben und Stecken von Bauteilen montieren. Er kennt die Funktion der Strebe als stabilisierendes Bauelement und wendet die Dreieckskonstruktion sachgerecht im Modell an. Er kennt die Funktion und Konstruktion beweglicher Verbindungen und ist fähig, eine Gelenkverbindung durch eine Kontermutter zu sichern. Mit Hilfe von Vorlagen wie Konstruktionsanleitungen, Abbildungen bzw. Fotos sowie sinnbildlichen Darstellungen kann der Schüler einfache Grundkonstruktionen erfassen und stabile, funktionsfähige Modelle nachbauen. Er ist darüber hinaus in der Lage, individuelle Modellvarianten durch das Einbringen eigener Konstruktionsvorschläge und die kreative Verwendung verschiedenartiger ergänzender Materialien bei der weitgehend selbstständigen Montage zu realisieren.
-#### th10-we-14 | Sachkompetenz | 17
+#### th10-we-14 | Sachkompetenz | 19
 [Technische Objekte erkunden und erproben · Schuleingangsphase]
 Der Schüler kann
 - die Aufgabe und die Einsatzmöglichkeiten einfacher technischer Realobjekte beschreiben,
@@ -470,7 +470,7 @@ Der Schüler kann
 - auf der Grundlage vereinbarter modellspezifischer und prozessbezogener Beurteilungskriterien mit Unterstützung
   - das Modell nach Stabilität, Funktionssicherheit und Originalität beurteilen sowie
   - den Montageprozess einschätzen.
-#### th10-we-15 | Methodenkompetenz | 18
+#### th10-we-15 | Methodenkompetenz | 20
 [Schuleingangsphase]
 Der Schüler kann
 - die (verwendeten) Bauteile des Modellbaukastens sachgerecht verwenden,
@@ -481,17 +481,17 @@ Der Schüler kann
 - Untersuchungs- und Testergebnisse werten und Schlussfolgerungen für den konstruktiven Aufbau ziehen,
 - eine vorgegebene oder gemeinsam erarbeitete Montagefolge einhalten,
 - die Werkzeuge Schraubendreher und Schraubenschlüssel im Rahmen der Montage und Demontage der Konstruktionen sachgemäß und unfallsicher gebrauchen.
-#### th10-we-16 | Selbst- und Sozialkompetenz | 18
+#### th10-we-16 | Selbst- und Sozialkompetenz | 20
 [Schuleingangsphase]
 Der Schüler kann
 - weitgehend eigenständig den Freiraum für das Realisieren eigener Vorstellungen beim Konstruieren von Modellen nutzen,
 - einen sachbezogenen Ordnungssinn bezüglich der Baukästen in Anfängen zeigen,
 - seine grundlegenden technisch-konstruktiven Fähigkeiten bezüglich der Stabilisierung von Konstruktionen, auch in Form anderer Werkmaterialien, anwenden.
 ### Fahrzeugbau | Konstruieren und Montieren von Modellen technischer Objekte zum Transport von Menschen und Gütern – Fahrzeugbau (Schuleingangsphase)
-#### th10-we-17 | Ziel | 18
+#### th10-we-17 | Ziel | 20
 Als Teilnehmer im Verkehrsraum Straße ist der Schüler in der Lage, (Land-)Fahrzeuge verschiedener Art in ihrer spezifischen Funktion als mobile Transportmittel für Menschen und Güter wahrzunehmen. Er kennt die Funktion von Rädern und Achsen zur Fortbewegung und zur Erleichterung des Transports und kann ein- und mehrspurige, motorisierte und nicht motorisierte, muskelkraftbetriebene, ein- und mehrachsige sowie ungelenkte Fahrzeuge und Fahrzeuge mit Lenkung beispielhaft nennen.
 Der Schüler kann, auch auf der Grundlage seiner Erfahrungen mit Spielfahrzeugen, weitgehend selbstständig wichtige Baugruppen eines Fahrzeugmodells benennen, die erforderlichen Bauteile entsprechend ihrer Funktion im Modell auswählen und beim Konstruieren und Montieren seine bisher erworbenen Kenntnisse bezüglich der Stabilisierung von Konstruktionen und der Sicherung von beweglichen Verbindungen unter sachgerechtem Gebrauch der Montagewerkzeuge anwenden. Im Hinblick auf die Funktionssicherheit an Fahrzeugen ist sich der Schüler der Notwendigkeit der sicheren Befestigung von Rädern auf der Achse bewusst. Er kann weitgehend selbstständig ein rollfähiges, ein- oder zweiachsiges Fahrzeug ohne Lenkung (z. B. einen Einkaufswagen, einen Gepäckwagen, einen Fahrradanhänger, eine Sackkarre, einen Kinderwagen oder einen fantasievollen „Rennwagen“) montieren. Der Schüler kennt die Funktion einer Lenkung an Fahrzeugen. Er kann ein funktionsfähiges lenkbares Fahrzeug mit einem einfach gelagerten Drehgelenk (z. B. eine „Seifenkiste“, einen Handwagen, einen Fahrzeuganhänger, einen Tretroller oder ein Dreirad) montieren. Zur individuellen Gestaltung des spezifischen Fahrzeugaufbaus versteht es der Schüler, durch die zweckgerichtete Verwendung von verschiedenartigen Werkstoffen und zweckentfremdeten Alltags- und Verpackungsmaterialien, seine Fahrzeugkonstruktion nach eigenen Vorstellungen ideenreich zu gestalten.
-#### th10-we-18 | Sachkompetenz | 19
+#### th10-we-18 | Sachkompetenz | 21
 [Technische Objekte erkunden und erproben · Schuleingangsphase]
 Der Schüler kann
 - die Aufgaben und Einsatzbereiche von verschiedenartigen Fahrzeugen beschreiben,
@@ -521,7 +521,7 @@ Der Schüler kann
 - auf der Grundlage vereinbarter modellspezifischer und prozessbezogener Beurteilungskriterien mit Unterstützung
   - das Fahrzeugmodell nach Stabilität, Funktionssicherheit und Originalität beurteilen sowie
   - den Montageprozess einschätzen.
-#### th10-we-19 | Methodenkompetenz | 20
+#### th10-we-19 | Methodenkompetenz | 22
 [Schuleingangsphase]
 Der Schüler kann
 - die Bauteile des Modellbaukastens im Hinblick auf ihre Einsatzmöglichkeiten auswählen und im Modell verwenden,
@@ -529,7 +529,7 @@ Der Schüler kann
 - einer einfachen Schemaskizze mit sinnbildlicher Darstellung der Bauteile Informationen entnehmen und für die Montage nutzen,
 - das Fahrzeugmodell bezüglich der Fahr- und Lenkbarkeit beurteilen und schlussfolgernd bei der Montage anwenden,
 - die Werkzeuge Schraubendreher und Schraubenschlüssel sachgemäß anwenden.
-#### th10-we-20 | Selbst- und Sozialkompetenz | 20
+#### th10-we-20 | Selbst- und Sozialkompetenz | 22
 [Schuleingangsphase]
 Der Schüler kann
 - das Rad in seiner Funktion als Transportmittel als eine der bedeutendsten Erfindungen der Menschheit wertschätzen,
@@ -537,9 +537,9 @@ Der Schüler kann
 - den Freiraum für das Realisieren eigener Vorstellungen beim Fahrzeugbau, insbesondere beim Gestalten der Karosserie ausschöpfen,
 - ein elementares Material- und Formgefühl zum Ausdruck bringen.
 ### Fördertechnik | Konstruieren und Montieren von Modellen technischer Objekte zum Transport von Menschen und Gütern – Fördertechnik (Klassenstufen 3/4)
-#### th10-we-21 | Ziel | 20
+#### th10-we-21 | Ziel | 22
 Der Schüler kennt ausgewählte Fördermittel in ihrer Funktion zum Heben, Senken und Schwenken von Lasten oder zum Transportieren von Personen und Gütern innerhalb begrenzter Bereiche. Er kann wichtige Arten und Einsatzbereiche von Kränen und Seilbahnen beschreiben. Der Schüler weiß, dass mittels Rolle und Seil eine Zugkraft umgelenkt wird und dass das Zusammenwirken von Rolle und Seil unter entsprechenden Bedingungen die Voraussetzung für die Funktionstüchtigkeit von Fördermitteln ist. In Kenntnis wesentlicher Konstruktionsmerkmale im Hinblick auf die Funktionseinheiten eines Fördermittels ist der Schüler in der Lage, konstruktive Anforderungen an ein Modell abzuleiten. Er kann eine einfache Schemaskizze mit symbolhafter Darstellung der Bauteile lesen, die entsprechenden Baugruppen des Modells zu bestimmen und die erforderlichen Montageschritte zur Lösung der Werkaufgabe festzulegen. Der Schüler ist in der Lage, funktionstüchtige Modelle einfacher Transportvorrichtungen wie eine Seilwinde oder einen Bauaufzug sowie komplexere Fördermittel wie einen Kran oder eine Seilbahn einfacher Bauart mit Hand- und Kurbelantrieb in vorzugsweise weitgehend selbstständiger Partnerarbeit zu realisieren. Beim Konstruieren und Montieren wendet er seine erworbenen Kenntnisse und Fähigkeiten zum Herstellen stabiler Konstruktionen und zum Lagern und Sichern beweglicher Teile bzw. Räder an. Er kann experimentell Lösungen für das Sichern einer Last bzw. Sperren einer Bewegungsrichtung finden und ausführen. Über die zu verwendenden Baukastenteile hinaus nutzt er unterschiedliche Werkstoffe und Verpackungsmaterialien ergänzend oder alternativ für das Umsetzen seiner spezifischen Gestaltungsabsichten.
-#### th10-we-22 | Sachkompetenz | 21
+#### th10-we-22 | Sachkompetenz | 23
 [Technische Objekte erkunden und erproben · Klassenstufe 4]
 Der Schüler kann
 - die Aufgaben und Einsatzbereiche sowie die Funktionsweise von unterschiedlichen Fördermitteln beschreiben,
@@ -565,13 +565,13 @@ Der Schüler kann
 - auf der Grundlage vereinbarter modellspezifischer Beurteilungskriterien
   - das Fördermittel nach Stabilität, Funktionalität und Sicherheit beurteilen sowie
   - den Montageprozess bezogen auf Erfolge und Schwierigkeiten einschätzen.
-#### th10-we-23 | Methodenkompetenz | 22
+#### th10-we-23 | Methodenkompetenz | 24
 [Klassenstufe 4]
 Der Schüler kann
 - bei Beobachtungen zur Funktionsweise eines Fördermittels einfache Ursache-Wirkung-Zusammenhänge erfassen und unter korrekter Verwendung der entsprechenden Fachbegriffe sprachlich darstellen,
 - konstruktive Lösungsmöglichkeiten für eine ausgewählte Baugruppe sinnbildlich skizzieren,
 - einer Schemaskizze mit sinnbildlicher Darstellung der Bauteile detaillierte Informationen entnehmen und für die Montage nutzen.
-#### th10-we-24 | Selbst- und Sozialkompetenz | 22
+#### th10-we-24 | Selbst- und Sozialkompetenz | 24
 [Klassenstufe 4]
 Der Schüler kann
 - bei der Arbeit mit einem Partner bzw. in einer Gruppe
@@ -580,11 +580,11 @@ Der Schüler kann
   - Verantwortung für den gemeinsamen Montageprozess und das gemeinsame Modell übernehmen,
 - in Kenntnis der vielfältigen Gefahrenquellen im Bereich von Kranen und anderen Fördermitteln einsichtig die Notwendigkeit des Einhaltens von Sicherheitsbestimmungen nachvollziehen und sein Verhalten auf Bauplätzen danach ausrichten.
 ### Stromkreis | Konstruieren und Montieren von Modellen technischer Objekte unter Anwendung des einfachen Stromkreises – technische Geräte und Maschinen aus Haushalt, Werkstatt, Freizeit (Klassenstufen 3/4)
-#### th10-we-25 | Ziel | 22
+#### th10-we-25 | Ziel | 24
 Der Schüler besitzt bereits vielfältige Erfahrungen zur Nutzung von Elektroenergie in seiner Lebensumwelt. Er spielt mit elektrischem bzw. elektronischem Spielzeug, nutzt die elektrische Beleuchtung in der Wohnung und am Fahrrad, ist mit der Bedienung der Heimelektronik weitgehend vertraut (z. B. Radio, Fernseher, DVD-Player) und erlebt die Anwendung der verschiedensten elektrischen Geräte und Arbeitsmaschinen in Haushalt und Werkstatt sowie im Freizeitbereich.
 Der Schüler hat ein Überblickswissen über die Erzeugung von Elektroenergie und kann die Vorteile der Nutzung von regenerativen Energiequellen (Wind-, Wasser- und Sonnenenergie) zur Erzeugung von Elektroenergie beschreiben. Er kennt den Weg der Elektroenergie vom Kraftwerk bis zum Haushalt und ist mit den Gefahren des elektrischen Stroms und den Verhaltensregeln im Umgang mit elektrischen Geräten vertraut. Der Schüler kennt die standardisierten Symbole für die elektrotechnischen Bauteile Spannungsquelle, Leitung, Schalter, Glühlampe und Motor. Er kann den Schaltplan für einen einfachen Stromkreis lesen, die dargestellte Schaltung aufbauen und die Wirkungen des elektrischen Stromes erfassen. Er ist in der Lage, mit Hilfe einer einfachen Lampenschaltung verschiedene Materialien auf Leitfähigkeit zu untersuchen und die Ergebnisse in einem Versuchsprotokoll festzuhalten und mündlich auszuwerten. Der Schüler kann die erworbenen Kenntnisse zum Aufbau und zur Funktion des einfachen Stromkreises im Rahmen des Konstruierens und Montierens von Modellen technischer Geräte und Maschinen mit elektrischer Beleuchtung oder elektromotorischen Antrieb anwenden. Er ist in der Lage, unter Anleitung den Aufbau einfacher elektrisch betriebener Geräte und Maschinen aus Haushalt, Werkstatt und Freizeit wie Mixer, Ventilator, Schleifmaschine, Kreissäge und Karussell zu analysieren, die Hauptbaugruppen zu beschreiben und diese vereinfacht als Modell nachzubauen. Er erkennt, dass Kraft und Bewegung entweder direkt vom Motor auf das Werkzeug übertragen werden kann (direkter Antrieb) oder sich die Notwendigkeit der Verwendung von Getrieben ergibt (indirekter Antrieb).
 In Verbindung mit Lernbereich 1 wendet der Schüler seine Kompetenzen zu Aufbau und Funktion des einfachen Stromkreises auch bei der Fertigung von Spiel- und Gebrauchsgegenständen an. Er kann entsprechend den Gebrauchsanforderungen an ein Werkprodukt eine funktionsgerechte Schaltung entwickeln und einbauen.
-#### th10-we-26 | Sachkompetenz | 23
+#### th10-we-26 | Sachkompetenz | 25
 [Technische Objekte erkunden und erproben · Klassenstufe 4]
 Der Schüler kann
 - wichtige Energieträger nennen und die Vorzüge erneuerbarer Energiequellen erläutern,
@@ -630,7 +630,7 @@ Der Schüler kann
 - auf der Grundlage vereinbarter modellspezifischer und prozessbezogener Beurteilungskriterien mit Unterstützung
   - das Modell nach Stabilität, Funktionssicherheit und Originalität beurteilen sowie
   - den Montageprozess einschätzen.
-#### th10-we-27 | Methodenkompetenz | 24
+#### th10-we-27 | Methodenkompetenz | 26
 [Klassenstufe 4]
 Der Schüler kann
 - Möglichkeiten der Gewinnung von Elektroenergie, den Weg der Elektroenergie vom Kraftwerk bis zum Verbraucher und die Gefahren im Umgang mit elektrischen Strom mit Hilfe von Sachbüchern, Postern, Broschüren beschreiben,
@@ -639,7 +639,7 @@ Der Schüler kann
 - einen Versuch zur Drehrichtungsänderung am Gleichstrommotor planen und durchführen,
 - einen Versuch zur Ermittlung der Abhängigkeit der Drehzahl vom Riemenscheibendurchmesser planen und durchführen,
 - technische Sachverhalte und Ergebnisse von Versuchen und Experimenten in unterschiedlichen Darstellungsformen (z. B. Tabellen, Skizzen, Schaltplänen, Protokolle) dokumentieren und präsentieren.
-#### th10-we-28 | Selbst- und Sozialkompetenz | 24
+#### th10-we-28 | Selbst- und Sozialkompetenz | 26
 [Klassenstufe 4]
 Der Schüler kann
 - den eigenen Energieverbrauch und die damit verbundene Umweltbelastung bedenkend, im Haushalt und in der Schule in Ansätzen Energie einsparendes Verhalten beweisen,
@@ -648,7 +648,7 @@ Der Schüler kann
 
 ## Leistungseinschätzung
 ### Leistungseinschätzung
-#### th10-we-l1 | Grundsätze | 25
+#### th10-we-l1 | Grundsätze | 27
 In den Leitgedanken für die Grundschule (Kapitel 4) sind grundsätzliche Positionen zur Leistungseinschätzung enthalten. Darüber hinaus gilt im Fach Werken:
 - Die Beurteilung und Bewertung der Werkergebnisse durch den Lehrer haben fördernden und ermutigenden Charakter, indem sie von der positiven Leistung des Schülers ausgehen, seine Anstrengungsbereitschaft und den individuellen Lernfortschritt würdigen.
 - Leistungsfeststellungen erstrecken sich innerhalb des Schuljahres auf alle relevanten Lernbereiche des Faches.
@@ -660,7 +660,7 @@ In den Leitgedanken für die Grundschule (Kapitel 4) sind grundsätzliche Positi
 - Transparente Kriterien der Bewertung der Schülerleistung, abgeleitet aus dem jeweiligen konkreten Arbeitszusammenhang, sind den Schülern vor Erbringen der Leistung bekannt.
 - Die Fähigkeit des Schülers zur kritischen Selbsteinschätzung wird zum Beispiel durch die Rückschau auf den Arbeitsprozess und auf das Werkergebnis gefördert. Die Einschätzung der Arbeitsleistungen der Schüler untereinander auf der Grundlage werkprodukt- bzw. modellspezifischer Beurteilungskriterien wird gleichfalls angeregt.
 - Motivierende offene Aufgabenstellungen regen die Schüler zu zielgerichteter Einzel-, Partner- und Gruppenarbeit an. Sie fördern ebenso bei der Arbeit an Stationen, in Werkstätten und im projektorientierten Unterricht die Arbeit im Team. Die Leistungseinschätzung berücksichtigt in der Regel dabei sowohl die individuelle Leistung des Schülers als auch dessen Beitrag zur Lösung einer gemeinsamen Aufgabe.
-#### th10-we-l2 | Kriterien | 26
+#### th10-we-l2 | Kriterien | 28
 Neben den in den Leitgedanken der Grundschule formulierten Kriterien sind im Werkunterricht zu berücksichtigen:
 [Lernbereich „Fertigen von Spiel- und Gebrauchsgegenständen aus verschiedenen Werkstoffen“]
 - die Analyse des Werkprodukts (Material, Teile, Einzelheiten und Besonderheiten),
