@@ -215,8 +215,10 @@ body.kw-voll .kw-t-uhr{height:min(calc(var(--kw-h) - 2 * var(--kw-pad) - 104px),
 .kw-t-zahl input{font:inherit;letter-spacing:inherit;width:4.2ch;border:0;border-bottom:4px solid var(--akzent);background:none;color:var(--tinte);outline:none;padding:0;text-align:center}
 .kw-t-info{font:700 clamp(17px,2.1cqw,38px)/1.2 Nunito,sans-serif;color:var(--grau);min-height:1.2em}
 .kw-t-info.fertig{color:#d9851a;font-weight:800}
-/* Anzeige: nur Uhr (Standard) · Uhr + Zeit · nur Zeit; die Stoppuhr zeigt ihre Ziffern immer */
+/* Anzeige: nur Uhr (Standard) · Uhr + Zeit · nur Zeit; Stoppuhr mit „Uhr“: keine Ziffern, nur „angehalten“ darunter */
 .kw-timer.anz-uhr:not(.stoppuhr):not(.ist-fertig) .kw-t-anzeige{display:none}
+.kw-timer.anz-uhr.stoppuhr .kw-t-zahl{display:none}
+.kw-timer.anz-uhr.stoppuhr:not(.mit-perlen) .kw-t-anzeige:has(.kw-t-info:empty){display:none}
 .kw-timer.anz-zeit .kw-t-uhr,.kw-timer.ist-fertig .kw-t-uhr{display:none}
 .kw-timer.anz-rand:not(.stoppuhr):not(.danach-gross) .kw-t-zahl,.kw-timer.anz-zeit:not(.danach-gross) .kw-t-zahl,.kw-timer.ist-fertig:not(.danach-gross) .kw-t-zahl{font-size:max(56px,min(27cqw,calc((var(--kw-h) - 2 * var(--kw-pad) - 170px) * .9)))}
 .kw-timer.anz-rand:not(.stoppuhr) .kw-t-info,.kw-timer.anz-zeit .kw-t-info{font-size:clamp(18px,2.6cqw,48px)}
@@ -1127,6 +1129,21 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-t-reihe.neu i{animation:kwRein .4s ease-out both}
 @keyframes kwPerle{0%{transform:scale(.5)}55%{transform:scale(1.25)}100%{transform:none}}
 @keyframes kwBuendeln{0%{transform:translateY(calc(var(--pg) * .9)) scaleY(2.8);opacity:.5}100%{transform:none;opacity:1}}
+/* Untereinander: Perlen unter Uhr und Ziffern */
+.kw-t-perlen{animation:kwRein .45s ease-out both}
+/* Nebeneinander: hochkant neben der Uhr – die Kette wächst von unten nach oben, Zehnerstangen stehen links daneben */
+.kw-t-perlen.senk{flex-direction:row;align-items:flex-end;gap:calc(var(--pg) * .55);margin:0 calc(var(--pg) * -.2);padding:calc(var(--pg) * .9) 0 0}
+.kw-t-perlen.senk .kw-t-stangen{flex-direction:row;gap:calc(var(--pg) * .34)}
+.kw-t-perlen.senk .kw-t-stange,.kw-t-perlen.senk .kw-t-reihe{flex-direction:column;gap:calc(var(--pg) * .3)}
+.kw-t-perlen.senk .kw-t-stange>span,.kw-t-perlen.senk .kw-t-reihe>span{flex-direction:column-reverse}
+.kw-t-perlen.senk .kw-t-reihe>span{background-size:2px 100%}
+.kw-t-perlen.senk .kw-t-reihe span>i:nth-child(6){margin-left:0;margin-bottom:calc(var(--pg) * .45)}
+.kw-t-perlen.senk .kw-t-stange>span{width:auto;height:calc(var(--pg) * 10.61 + var(--pa) * 9);margin:calc(var(--pg) * -.08) 0}
+.kw-t-perlen.senk .kw-t-stange>span>i:nth-child(6){margin-left:0;margin-bottom:calc(var(--pa) * .9)}
+.kw-t-perlen.senk .kw-t-stange i{width:calc(var(--pg) * .4);height:auto;background:linear-gradient(90deg,color-mix(in srgb,var(--p) 55%,#fff),var(--p) 60%,color-mix(in srgb,var(--p) 88%,#14181f))}
+.kw-t-perlen.senk .kw-t-stange b,.kw-t-perlen.senk .kw-t-reihe b{width:auto;min-width:var(--pg);height:calc(var(--pg) * .6);text-align:center}
+.kw-t-perlen.senk .kw-t-stange.neu{animation:kwBuendelnSenk .6s cubic-bezier(.25,1.3,.4,1) both}
+@keyframes kwBuendelnSenk{0%{transform:translateX(calc(var(--pg) * .9)) scaleX(2.8);opacity:.5}100%{transform:none;opacity:1}}
 /* Hochformat: Platz für die Perlen unter der Uhr freihalten */
 @media (max-aspect-ratio:1/1){
   .kw-timer{--pg:clamp(16px,5.4cqw,42px)}
