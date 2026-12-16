@@ -494,11 +494,16 @@ function kalibrieren(fertig) {
     else { lsSet("abMmEcht", { p: p * (devicePixelRatio || 1) }); zu(); if (echt) { zoom = p / MM_PX; zeichne(); } fertig?.(); }
   };
 }
+let breiteVorher = innerWidth;
 function groesse() {
   if (echt && mmPxEcht()) zoom = mmPxEcht() / MM_PX;
   const art = istHandy() ? "h" : istSchmal() ? "s" : "d";
   if (art !== groesseVorher) { groesseVorher = art; layoutKlassen(); }
-  planeRender(); if (!geteilt) zeigeEig();
+  planeRender();
+  /* Nur die Höhe geändert (Bildschirmtastatur am Handy/Tablet geht auf oder zu): Einstellungen nicht neu bauen,
+     sonst verschwindet das Feld, in das gerade getippt wird, und die Tastatur schließt sofort wieder */
+  const nurHoehe = innerWidth === breiteVorher; breiteVorher = innerWidth;
+  if (!geteilt && !(nurHoehe && document.activeElement?.closest?.("#abEig"))) zeigeEig();
 }
 function migrieren(d) { // ältere Einträge (z, Lineatur „Blatt“) bleiben gültig
   d.frei ||= []; d.s.kopf ||= { name: true, datum: true };
@@ -791,8 +796,11 @@ function panelZeigen() {
       + `<div class="ab-eig-fuss">${hatW ? `<button class="knopf ab-fuss-haupt" data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}Neu würfeln</button>` : "<span></span>"}<button class="ab-ik ${d.fest ? "an" : ""}" data-p="fest" data-tip="${d.fest ? "Gesperrt – nicht löschbar, bleibt beim Neu-Würfeln" : "Sperren – nicht löschbar, bleibt beim Neu-Würfeln"}">${d.fest ? IC.schloss : IC.schlossAuf}</button><button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button class="ab-ik ${d.fest ? "aus" : ""}" data-a="weg" data-tip="${d.fest ? "Gesperrt" : "Löschen (Entf)"}">${IC.muell}</button>${tn() && istHandy() ? `<button class="ab-ik" data-p="menue" aria-label="Weitere Aktionen">${IC.mehrP}</button>` : ""}</div>`;
   }
   const scroll = $(".ab-eig-inhalt", box)?.scrollTop || 0, gleich = box.dataset.fuer === (wahlFrei || wahl);
+  /* Feld, in dem gerade getippt wird, nach dem Neubau wieder fokussieren (gleiche Cursorstelle) */
+  const fa = document.activeElement, fk = gleich && fa && box.contains(fa) && fa.matches("input, textarea") && fa.dataset.k ? { k: fa.dataset.k, tag: fa.tagName, a: fa.selectionStart, e: fa.selectionEnd } : null;
   box.innerHTML = h; box.dataset.fuer = wahlFrei || wahl || "";
   if (gleich) { const i = $(".ab-eig-inhalt", box); if (i) i.scrollTop = scroll; }
+  if (fk) { const n = [...box.querySelectorAll(`${fk.tag}[data-k]`)].find(x => x.dataset.k === fk.k); if (n) { n.focus({ preventScroll: true }); try { n.setSelectionRange(fk.a, fk.e); } catch { } } }
   bindeFelder(box, d, A.istB);
   box.onclick = e => {
     const p = e.target.closest("[data-p]")?.dataset.p; if (!p) return;
