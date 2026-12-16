@@ -22,10 +22,10 @@ tafel: pinker-zeh
 4. Wer berührt, bleibt kurz so stehen. Dann geht es mit dem nächsten Ruf weiter.
 
 ### Für die Kinder
-- Geht durch den Raum.
-- Hört genau hin: Farbe und Körperteil.
-- Findet etwas in dieser Farbe.
-- Berührt es mit diesem Körperteil.
+- Geh durch den Raum.
+- Hör genau hin: Welche **Farbe**? Welches **Körperteil**?
+- Such etwas in dieser Farbe.
+- Berühre es mit dem Körperteil.
 
 ### Varianten
 - **Ohne Ausscheiden:** Wer als Letztes ankommt, darf den nächsten Ruf machen.
@@ -68,9 +68,9 @@ tafel: herr-sagt
 4. Fehlt der Satzanfang („Hüpft auf einem Bein!“), bleibt man stehen und macht nichts.
 
 ### Für die Kinder
-- Hört genau hin!
-- „Frau … sagt“ → mitmachen.
-- Ohne „Frau … sagt“ → nicht bewegen.
+- Hör genau hin!
+- **Mit** „Frau … sagt“: Mach mit.
+- **Ohne** „Frau … sagt“: Beweg dich nicht.
 
 ### Varianten
 - **Ohne Ausscheiden:** Wer sich vertut, macht drei Hampelmänner und spielt weiter.
@@ -110,11 +110,11 @@ tafel: pferderennen
 4. Langsam anfangen, dann schneller werden. Die Zielgerade ist ganz schnell, im Ziel jubeln alle.
 
 ### Für die Kinder
-- Galopp: auf die Oberschenkel klopfen.
-- Kurve: zur Seite lehnen.
-- Hürde: hochspringen bzw. die Arme hochreißen.
-- Brücke: auf die Brust trommeln.
-- Ziel: Arme hoch und jubeln!
+- **Galopp:** Klopfe auf deine Oberschenkel.
+- **Kurve:** Lehne dich zur Seite.
+- **Hürde:** Spring hoch.
+- **Brücke:** Trommle auf deine Brust.
+- **Ziel:** Arme hoch und jubeln!
 
 ### Varianten
 - **Im Stehen:** Bei der Hürde springt man wirklich auf der Stelle.
@@ -155,9 +155,9 @@ tafel: dobble
 5. Wer keine Karten mehr hat, holt sich bei der Lehrkraft eine oder zwei neue. Am Ende wird gezählt, wer die meisten Karten hat.
 
 ### Für die Kinder
-- Suche dir ein Gegenüber.
-- 3 – 2 – 1: Karten aufdecken!
-- Finde das gleiche Symbol und zeige darauf.
+- Such dir ein anderes Kind.
+- **3 – 2 – 1:** Deckt eure Karten auf.
+- Finde das gleiche Bild. Zeig darauf und sag, was es ist.
 - Wer schneller ist, bekommt beide Karten.
 
 ### Varianten
@@ -201,9 +201,10 @@ tafel: klatsch-yoga
 6. Die Lehrkraft führt jede Stufe ein und macht sie vor. Die nächste Stufe kommt erst, wenn die meisten Paare sicher sind.
 
 ### Für die Kinder
-- Zählt abwechselnd: 1 – 2 – 3.
-- Stufe für Stufe wird eine Zahl ersetzt.
-- Klatschen statt 1, Drehen statt 2, Schnipsen statt 3.
+- Stellt euch zu zweit gegenüber.
+- Zählt abwechselnd: **1 – 2 – 3 – 1 – 2 – 3** …
+- In jeder Stufe tauscht ihr eine Zahl gegen eine Bewegung.
+- Vertan? Lachen und neu anfangen!
 
 ### Varianten
 - Andere Bewegungen einsetzen, z. B. Hüpfen, Stampfen, Knie beugen.
@@ -243,7 +244,7 @@ tafel: abc
 
 ### Für die Kinder
 - Buchstabiere das Wort.
-- Mache zu jedem Buchstaben die Übung.
+- Mach zu jedem Buchstaben die Übung.
 
 ### ABC
 - **A** 5 Kniebeugen
@@ -356,9 +357,9 @@ quelle: f4f A7
 5. Zum Schluss fragt die Lehrkraft: Wer weiß noch, wie die Pose von … aussah?
 
 ### Für die Kinder
-- Tanzt zur Musik.
-- Musik aus: erstarren!
-- Macht die Pose nach.
+- Tanz zur Musik.
+- **Musik aus:** Bleib sofort stehen wie eine Statue.
+- Mach die gezeigte Pose nach.
 
 ### Varianten
 - Ein Kind wählt die Pose aus.
@@ -395,7 +396,7 @@ quelle: f4f A2
 
 ### Für die Kinder
 - Mach alle Bewegungen der Reihe nach.
-- Pack eine neue dazu!
+- Dann pack eine neue dazu.
 
 ### Varianten
 - In Kleingruppen spielen, dann wird die Kette nicht zu lang.
@@ -426,8 +427,9 @@ quelle: f4f A3
 3. Die Fans spielen jede Szene nach: Die Spieler laufen ein, die Hymne, Anpfiff, Foul, Tor, Sieg …
 
 ### Für die Kinder
-- Ihr seid die Fans im Stadion.
-- Hört dem Kommentar zu und spielt alles nach.
+- Du bist ein Fan im Stadion.
+- Hör dem Reporter zu.
+- Spiel alles nach, was passiert.
 
 ### Varianten
 - Andere Sportarten oder Ereignisse: Skispringen, Konzert, Zirkus.
@@ -462,8 +464,8 @@ quelle: f4f A9
 3. Die Lehrkraft liest vor. Wird die Rolle genannt, machen alle die Bewegung.
 
 ### Für die Kinder
-- Hört gut zu!
-- Hörst du das Wort, mache die Bewegung.
+- Hör gut zu.
+- Hörst du **dein Wort**? Dann mach die Bewegung.
 
 ### Varianten
 - Jede Gruppe bekommt eine eigene Rolle und reagiert nur auf ihr Wort.
@@ -501,9 +503,9 @@ quelle: f4f A18
 5. Das „angerufene“ Tier macht sofort im Takt weiter: eigene Bewegung, dann ein anderes Tier.
 
 ### Für die Kinder
-- Klatscht den Rhythmus mit.
-- Erst dein Tier, dann ein anderes Tier.
-- Wenn dein Tier dran ist: sofort weitermachen!
+- Klatsch den Rhythmus mit.
+- Zeig erst **dein Tier**, dann ein **anderes Tier**.
+- Wird dein Tier gezeigt? Dann bist du dran.
 
 ### Varianten
 - Langsam anfangen und erst schneller werden, wenn es gut klappt.
@@ -535,8 +537,8 @@ quelle: f4f A19
 4. Dessen Nachbarn beginnen sofort, sich zu drehen.
 
 ### Für die Kinder
-- Neben dem Toastbrot? Drehen!
-- Pling! Das Toastbrot springt und zeigt auf das nächste.
+- Stehst du neben dem Toastbrot? Dann dreh dich.
+- **Pling!** Das Toastbrot springt hoch und zeigt auf ein anderes Kind.
 
 ### Varianten
 - Weitere Küchengeräte erfinden, z. B. Mixer (drei Kinder wirbeln die Arme).
@@ -568,9 +570,9 @@ tafel: zehner
 4. So geht es weiter bis 1.
 
 ### Für die Kinder
-- Hüpft und zählt laut.
-- Bei der letzten Zahl: ganz hoch springen!
-- Jede Runde wird eins kürzer.
+- Hüpf und zähl laut mit.
+- **Letzte Zahl:** Spring ganz hoch!
+- Jede Runde ist um eins kürzer.
 
 ### Varianten
 - **Mathe:** in Zweierschritten zählen oder rückwärts.
@@ -672,8 +674,8 @@ tafel: schattenboxen
 3. Die Lehrkraft nennt immer wieder einen neuen Ort, die Bewegungen passen sich an: unter Wasser sehr langsam, auf dem Mond hüpfend, im Sturm schwankend.
 
 ### Für die Kinder
-- Boxe in die Luft – nie berühren!
-- Hör auf den Ort und boxe so, wie es dort wäre.
+- Boxe nur in die Luft. Niemand wird berührt.
+- Hör auf den **Ort**. Boxe so, wie es dort wäre.
 
 ### Varianten
 - Zeitlupe und Zeitraffer im Wechsel.
@@ -704,7 +706,7 @@ quelle: f4f A16
 
 ### Für die Kinder
 - Balanciere den Stift auf deinem Finger.
-- Zu zweit: Haltet den Stift zwischen euren Fingern.
+- **Zu zweit:** Haltet den Stift zwischen euren Fingern.
 
 ### Varianten
 - Mit einem langen Stab wird es leichter, mit einem kurzen Bleistift schwerer.
@@ -735,9 +737,9 @@ tafel: kopf-schultern
 3. **Stufe 3:** wie Stufe 2 und dazu im Takt auf der Stelle gehen.
 
 ### Für die Kinder
-- Kopf – Schultern – Arme zur Seite.
-- Die linke Hand ist einen Schritt voraus.
-- Dazu im Takt gehen.
+- **Kopf – Schultern – Arme** zur Seite.
+- Dann ist die linke Hand einen Schritt voraus.
+- Zum Schluss gehst du dazu im Takt.
 
 ### Varianten
 - Mitsprechen: „Kopf – Schulter – Arme“.
@@ -838,7 +840,8 @@ quelle: f4f E5
 2. Die Lehrkraft erzählt langsam, die Kinder spielen mit: Das Wasser tröpfelt auf den Kopf … wir schäumen die Haare ein … waschen Arme, Bauch und Beine … schütteln das Wasser ab … rubbeln uns trocken … strecken uns … ziehen uns an … und setzen uns wieder hin.
 
 ### Für die Kinder
-- Hört zu und spielt mit – ohne zu sprechen.
+- Hör zu und spiel mit.
+- Dabei wird nicht gesprochen.
 
 ### Varianten
 - Morgens als „Aufwach-Dusche“ mit kaltem Wasser (schnell und frisch), nach der Pause als warme Dusche (langsam).
@@ -866,7 +869,7 @@ quelle: f4f E21
 
 ### Für die Kinder
 - Du bist eine Eiskugel.
-- Die Sonne scheint – schmilz ganz langsam.
+- Die Sonne scheint. Schmilz ganz langsam.
 
 ### Varianten
 - Auf dem Stuhl: vom aufrechten Sitzen langsam auf den Tisch schmelzen.
@@ -929,8 +932,8 @@ quelle: f4f E19
 3. **Wetterbericht:** Das Wetter wird auf dem Rücken vorhergesagt. Wolken = mit der flachen Hand wischen, Sonne = warme Hände auflegen, Regen = mit den Fingerspitzen tippen, Wind = sanft pusten oder streichen.
 
 ### Für die Kinder
-- Frage vorher: Darf ich?
-- Ganz sanft berühren.
+- Frag vorher: **Darf ich?**
+- Berühre ganz sanft.
 - Rate: Was spürst du?
 
 ### Varianten

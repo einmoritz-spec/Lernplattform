@@ -182,7 +182,7 @@
     const los = () => window.KLTafel.oeffne(e);
     if (window.KLTafel) return los();
     const laden = (tag, attr) => new Promise((ok, fehl) => { const x = document.createElement(tag); Object.assign(x, attr); x.onload = ok; x.onerror = fehl; document.head.append(x); });
-    tafelLaden ||= Promise.all([laden("link", { rel: "stylesheet", href: "css/kl-tafel.css" }), laden("script", { src: "js/kl-tafel.js" })]);
+    tafelLaden ||= Promise.all([laden("link", { rel: "stylesheet", href: "css/kl-tafel.css" }), laden("script", { src: "js/kl-figuren.js" }), laden("script", { src: "js/kl-tafel.js" })]);
     tafelLaden.then(los).catch(() => { tafelLaden = null; });
   }
   addEventListener("keydown", ev => {

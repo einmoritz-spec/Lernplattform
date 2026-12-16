@@ -130,9 +130,9 @@ quelle: f4f E10
 5. Das Spiel dauert, bis alle Ponys ihren Reiter gefunden haben. Während des ganzen Spiels wird nicht gesprochen.
 
 ### Für die Kinder
-- Kein Wort sprechen!
-- Pony: schütteln und warten.
-- Reiter: nicken oder Kopf schütteln.
+- Niemand spricht.
+- **Pony:** Schüttle dich und warte.
+- **Reiter:** Nicke oder schüttle den Kopf.
 
 ### Varianten
 - Statt Ponys und Reiter: Puzzleteile, die ihr zweites Teil suchen.
@@ -227,7 +227,7 @@ quelle: f4f A6
 
 ### Für die Kinder
 - Klopft nacheinander, wie eine Welle.
-- Zweimal klopfen: Richtung wechseln!
+- **Zweimal klopfen:** Die Welle läuft zurück.
 
 ### Varianten
 - Weitere Kommandos vereinbaren, z. B. Faust = eine Hand überspringen.
@@ -259,7 +259,8 @@ quelle: f4f E7
 
 ### Für die Kinder
 - Verknote deine Hände.
-- Dein Partner zeigt auf einen Finger – heb genau diesen!
+- Das andere Kind zeigt auf einen Finger.
+- Heb genau diesen Finger!
 
 ### Wozu
 - Körperwahrnehmung und Konzentration
@@ -285,8 +286,9 @@ tafel: peter-paul
 4. Wer aus dem Takt fällt oder sich vertut, macht fünf Hampelmänner.
 
 ### Für die Kinder
-- Klatscht im Takt.
-- „Ich rufe …“ – wer gerufen wird, ruft sofort weiter.
+- Klatscht alle im Takt.
+- So wird gerufen: „Peter ruft 3!“ – „3 ruft Paul!“
+- Wirst du gerufen? Dann ruf sofort weiter.
 
 ### Varianten
 - Wer einen Fehler macht, setzt sich auf den letzten Platz, die anderen rücken auf und bekommen eine neue Zahl (wie bei „Kaiser, König, …“).
@@ -348,8 +350,9 @@ quelle: f4f E14
 3. Stehen genau vier, dürfen sie sich wieder setzen und andere stehen auf.
 
 ### Für die Kinder
-- Nicht sprechen!
-- Es sollen genau vier stehen. Schau genau hin.
+- Niemand spricht.
+- Es sollen genau **vier** Kinder stehen.
+- Schau gut hin: Stehst du auf oder bleibst du sitzen?
 
 ### Varianten
 - Andere Zahlen, auch eine Zahl, die die Lehrkraft an die Tafel schreibt.

@@ -52,7 +52,7 @@
       steuer: () => `${auto ? `<button class="klt-k" data-lauf data-tip="Automatisch weiter (Leertaste)">${I.play}</button>` : ""}<span class="klt-zahl"></span>`,
       zeige(b) {
         b.innerHTML = `<div class="klt-folie"><div class="klt-fit">${liste[i]}</div></div>`;
-        einpassen($(".klt-folie", b), 16, 96);
+        einpassen($(".klt-folie", b), 16, 78);
         const z = $(".klt-zahl", S.el); if (z && nummer) z.textContent = `${i + 1} / ${liste.length}`;
       },
       weiter(b, d = 1) { const n = i + d; if (n < 0 || n >= liste.length) { if (lauf && n >= liste.length) this.lauf(b); return; } i = n; this.zeige(b); },
@@ -98,14 +98,15 @@
   /* ---------- Pinker Zeh ---------- */
   const FARBEN = [["rot", "#e0393e"], ["blau", "#2d6cdf"], ["grün", "#2f9e44"], ["gelb", "#f5c400"], ["pink", "#ec4fa0"], ["braun", "#8b5a2b"],
     ["schwarz", "#1e2633"], ["weiß", "#ffffff"], ["grau", "#8a8f98"], ["lila", "#8a4fd8", 1]];
-  const TEILE = [["Nase", "f"], ["Zeh", "m"], ["Knie", "n"], ["Ellenbogen", "m"], ["Hand", "f"], ["Fuß", "m"], ["Schulter", "f"], ["Finger", "m"],
-    ["Ohr", "n"], ["Kinn", "n"], ["Ferse", "f"], ["Stirn", "f"], ["Daumen", "m"], ["Rücken", "m"]];
+  const TEILE = [["Nase", "f"], ["Ohr", "n"], ["Kinn", "n"], ["Stirn", "f"], ["Schulter", "f"], ["Ellenbogen", "m"], ["Hand", "f"], ["Bauch", "m"], ["Knie", "n"], ["Fuß", "m"], ["Zeh", "m"]];
   const gross = s => s[0].toUpperCase() + s.slice(1);
   const ENDUNG = { m: "er", f: "e", n: "es" };
   function pinkerZeh(alt) {
     const f = ohneWdh(FARBEN, alt?.f), t = ohneWdh(TEILE, alt?.t);
     const wort = `${gross(f[0])}${f[2] ? "" : ENDUNG[t[1]]} ${t[0]}`;
-    return { f, t, sprich: wort + "!", html: `<div class="klt-farbe${f[0] === "weiß" ? " hell" : ""}" style="--f:${f[1]}"></div><div class="klt-rufwort">${esc(wort)}!</div>` };
+    const [x, y] = KLFig.STELLEN[t[0]];
+    const figur = KLFig.F.koerper.replace("</svg>", `<circle class="klt-pz-ring" cx="${x}" cy="${y}" r="9" fill="none" stroke="var(--tinte)" stroke-width="1.8"/><circle cx="${x}" cy="${y}" r="6.5" fill="${f[1]}" stroke="var(--tinte)" stroke-width="1.6"/></svg>`);
+    return { f, t, sprich: wort + "!", html: `<div class="klt-pz"><div class="klt-farbe${f[0] === "weiß" ? " hell" : ""}" style="--f:${f[1]}"></div><div class="klt-pz-figur">${figur}</div></div><div class="klt-rufwort">${esc(wort)}!</div>` };
   }
 
   /* ---------- Herr/Frau … sagt ---------- */
@@ -123,11 +124,17 @@
   }
 
   /* ---------- Fruchtsalat, Tag und Nacht, Schattenboxen ---------- */
-  const FRUECHTE = ["Äpfel", "Birnen", "Bananen", "Kirschen"];
+  const OBST = {
+    Äpfel: '<svg viewBox="0 0 100 100"><path d="M50 34c-10-10-32-6-32 16 0 20 14 36 24 36 4 0 6-2 8-2s4 2 8 2c10 0 24-16 24-36 0-22-22-26-32-16z" fill="#e5484d"/><path d="M50 34c0-8 2-14 8-20" stroke="#6b4a2b" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M58 20c8-8 18-6 22-2-4 8-14 10-22 2z" fill="#46a758"/></svg>',
+    Birnen: '<svg viewBox="0 0 100 100"><path d="M50 22c-8 0-13 7-13 16 0 8-3 12-8 18-6 7-7 14-5 20 4 10 14 14 26 14s22-4 26-14c2-6 1-13-5-20-5-6-8-10-8-18 0-9-5-16-13-16z" fill="#a8c43a"/><path d="M50 22c0-6 2-10 6-14" stroke="#6b4a2b" stroke-width="5" fill="none" stroke-linecap="round"/></svg>',
+    Bananen: '<svg viewBox="0 0 100 100"><path d="M18 30c2 34 30 56 66 48 4-1 6-5 4-8-22 4-48-8-56-42-1-4-14-4-14 2z" fill="#f5c400"/><path d="M18 30l-2-10 10-2 6 8" fill="#8a6b2a"/></svg>',
+    Kirschen: '<svg viewBox="0 0 100 100"><path d="M34 62C36 40 48 24 66 14M68 66C70 44 68 28 66 14" stroke="#46a758" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="32" cy="70" r="17" fill="#c8102e"/><circle cx="68" cy="74" r="17" fill="#e5484d"/><path d="M66 14c8-6 18-4 22 2-6 6-16 6-22-2z" fill="#46a758"/></svg>',
+  };
+  const FRUECHTE = Object.keys(OBST);
   function fruchtsalat() {
-    if (Math.random() < .15) return { sprich: "Fruchtsalat!", html: `<div class="klt-rufwort riesig">Fruchtsalat!</div><div class="klt-unter">Alle wechseln!</div>` };
+    if (Math.random() < .15) return { sprich: "Fruchtsalat!", html: `<div class="klt-obst alle">${FRUECHTE.map(f => OBST[f]).join("")}</div><div class="klt-rufwort">Fruchtsalat!</div><div class="klt-unter">Alle wechseln!</div>` };
     const a = zufall(FRUECHTE), b = ohneWdh(FRUECHTE, a);
-    return { sprich: `${a} und ${b}!`, html: `<div class="klt-rufwort">${a} und ${b}!</div>` };
+    return { sprich: `${a} und ${b}!`, html: `<div class="klt-obst">${OBST[a]}${OBST[b]}</div><div class="klt-rufwort">${a} und ${b}!</div>` };
   }
   function tagNacht(alt) {
     let x;
@@ -156,14 +163,14 @@
       zeige(b) {
         const l = buchstaben();
         if (!l.length) {
-          b.innerHTML = `<div class="klt-abc-alle">${S.e.abc.map(([x, t]) => `<div><b style="--c:${farbe(x)}">${x}</b><span>${esc(t)}</span></div>`).join("")}</div>`;
+          b.innerHTML = `<div class="klt-abc-alle">${S.e.abc.map(([x, t]) => `<div><b style="--c:${farbe(x)}">${x}</b><i>${KLFig.F.abc[x] || ""}</i><span>${esc(t)}</span></div>`).join("")}</div>`;
           const z = $(".klt-zahl", S.el); if (z) z.textContent = ""; return;
         }
         i = Math.max(0, Math.min(i, l.length - 1));
         const x = l[i];
         b.innerHTML = `<div class="klt-abc">
           <div class="klt-abc-wort">${l.map((y, k) => `<span class="${k === i ? "an" : k < i ? "fertig" : ""}" style="--c:${farbe(y)}">${y}</span>`).join("")}</div>
-          <div class="klt-abc-gross"><b style="--c:${farbe(x)}">${x}</b><div class="klt-abc-text"><div class="klt-fit">${esc(abc[x])}</div></div></div></div>`;
+          <div class="klt-abc-gross"><b style="--c:${farbe(x)}">${x}</b><div class="klt-abc-bild">${KLFig.F.abc[x] || ""}</div><div class="klt-abc-text"><div class="klt-fit">${esc(abc[x])}</div></div></div></div>`;
         einpassen($(".klt-abc-text", b), 24, 110);
         sprich(abc[x]);
       },
@@ -181,18 +188,20 @@
 
   /* ---------- Pferderennen: eigene Bildkarten ---------- */
   const PF = {
-    start: ["Startbox", "Ganz still sitzen – gleich geht's los!", '<rect x="22" y="4" width="20" height="56" rx="10"/><circle cx="32" cy="16" r="5" class="f"/><circle cx="32" cy="32" r="5" class="f"/><circle cx="32" cy="48" r="5" class="p"/>'],
-    galopp: ["Galopp", "Auf die Oberschenkel klopfen", '<path d="M18 50V28a14 14 0 0 1 28 0v22" class="dick"/><circle cx="18" cy="34" r="1.8" class="p"/><circle cx="18" cy="43" r="1.8" class="p"/><circle cx="46" cy="34" r="1.8" class="p"/><circle cx="46" cy="43" r="1.8" class="p"/><path d="M4 22h7M2 32h8M4 42h7"/>'],
-    rechts: ["Rechtskurve", "Nach rechts lehnen", '<path d="M18 54V36c0-10 8-16 18-16h10" class="dick"/><path d="M40 11l10 9-10 9" class="dick"/>'],
-    links: ["Linkskurve", "Nach links lehnen", '<path d="M46 54V36c0-10-8-16-18-16H18" class="dick"/><path d="M24 11l-10 9 10 9" class="dick"/>'],
-    huerde: ["Hürde", "Hochspringen oder Arme hochreißen", '<path d="M16 56V34M48 56V34M12 34h40M12 44h40" class="dick"/><path d="M8 28C14 8 50 8 56 28" stroke-dasharray="3 5"/><path d="M50 22l6 6 2-8" />'],
-    bruecke: ["Brücke", "Mit den Fäusten auf die Brust trommeln", '<path d="M6 46h52" class="dick"/><path d="M10 46c4-16 40-16 44 0" class="dick"/><path d="M18 40v6M26 36v10M32 35v11M38 36v10M46 40v6"/><path d="M6 54c4-3 8-3 12 0s8 3 12 0 8-3 12 0 8 3 12 0" class="wasser"/>'],
-    wasser: ["Wassergraben", "Mit dem Finger über die Lippen blubbern", '<path d="M6 30c5-4 9-4 13 0s9 4 13 0 9-4 13 0 9 4 13 0M6 42c5-4 9-4 13 0s9 4 13 0 9-4 13 0 9 4 13 0" class="dick wasser"/><path d="M24 12c3 5 5 8 5 11a5 5 0 0 1-10 0c0-3 2-6 5-11zM42 8c2 3 3 5 3 7a3 3 0 0 1-6 0c0-2 1-4 3-7z" class="f"/>'],
-    jubel: ["Zuschauer", "Klatschen und jubeln", '<circle cx="16" cy="30" r="6"/><circle cx="32" cy="24" r="6"/><circle cx="48" cy="30" r="6"/><path d="M6 54c1-9 5-14 10-14s9 5 10 14M22 54c1-11 5-18 10-18s9 7 10 18M38 54c1-9 5-14 10-14s9 5 10 14"/><path d="M32 6v6M22 9l3 4M42 9l-3 4" class="dick"/>'],
-    gerade: ["Zielgerade", "Ganz schnell klopfen", '<path d="M10 16l16 16-16 16M30 16l16 16-16 16" class="dick"/><path d="M50 14v36" class="dick"/>'],
-    ziel: ["Ziel!", "Arme hoch und jubeln", '<path d="M14 58V8" class="dick"/><path d="M14 10h36v24H14z"/><path d="M14 10h9v8h-9zM32 10h9v8h-9zM23 18h9v8h-9zM41 18h9v8h-9zM14 26h9v8h-9zM32 26h9v8h-9z" class="s"/>'],
+    start: ["Start", ""],
+    galopp: ["Galopp", "Klopfe auf deine Oberschenkel"],
+    rechts: ["Rechtskurve", "Lehne dich nach rechts"],
+    links: ["Linkskurve", "Lehne dich nach links"],
+    huerde: ["Hürde", "Spring hoch – Arme nach oben"],
+    bruecke: ["Brücke", "Trommle auf deine Brust"],
+    wasser: ["Wassergraben", "Blubbere mit dem Finger an den Lippen"],
+    jubel: ["Zuschauer", "Klatsche und juble"],
+    gerade: ["Zielgerade", "Klopfe ganz schnell"],
+    ziel: ["Ziel!", "Arme hoch und jubeln"],
   };
-  const pfKarte = (k, gross) => { const [n, b, d] = PF[k]; return `<div class="klt-pf${gross ? " gross" : ""}"><svg viewBox="0 0 64 64" aria-hidden="true">${d}</svg><b>${n}</b><span>${b}</span></div>`; };
+  const pfKarte = (k, gross) => k === "start"
+    ? `<div class="klt-pf gross klt-pf-start"><span>Auf die Plätze …</span><span>fertig …</span><b>los!</b></div>`
+    : `<div class="klt-pf${gross ? " gross" : ""}">${KLFig.F[k]}<b>${PF[k][0]}</b><span>${PF[k][1]}</span></div>`;
   function pferdModus() {
     const TEMPO = { langsam: 4.5, mittel: 3.2, schnell: 2.2 };
     let tempo = lsGet("pfTempo", "mittel"), folge = [], i = -1, t = 0, lauf = false;
@@ -211,7 +220,7 @@
         if (i < 0) { b.innerHTML = `<div class="klt-pf-alle">${["galopp", "rechts", "links", "huerde", "bruecke", "wasser", "jubel", "gerade", "ziel"].map(k => pfKarte(k)).join("")}</div>`; return; }
         const k = folge[i];
         b.innerHTML = `<div class="klt-pf-rennen"><div class="klt-bahn"><i style="width:${(i / (folge.length - 1)) * 100}%"></i></div>${pfKarte(k, true)}</div>`;
-        sprich(PF[k][0]);
+        sprich(k === "start" ? "Auf die Plätze, fertig, los!" : PF[k][0]);
       },
       weiter(b, d = 1) {
         if (!folge.length) folge = neueFolge();
@@ -236,17 +245,16 @@
     return M;
   }
 
-  /* ---------- Klatsch-Yoga: sechs Takte, A und B im Wechsel ---------- */
-  const KY = {
-    klatschen: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="24" width="13" height="31" rx="6.5" transform="rotate(14 22.5 39.5)"/><rect x="35" y="24" width="13" height="31" rx="6.5" transform="rotate(-14 41.5 39.5)"/><path d="M15 44l-5-6M49 44l5-6"/><path d="M32 6v9M21 10l4 6M43 10l-4 6" class="dick"/></svg>',
-    drehen: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M50 34a18 18 0 1 1-6-16" class="dick"/><path d="M46 8l-1 11-11-1" class="dick"/><circle cx="32" cy="34" r="4" class="p"/></svg>',
-    schnipsen: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 56V34l-6-10a4 4 0 0 1 7-4l6 9V14a4 4 0 0 1 8 0v18l8 4c4 2 5 6 4 10l-3 10"/><path d="M46 10l4-4M52 18h6M48 4v0" class="dick"/></svg>',
-  };
-  const KY_NAME = { klatschen: "klatschen", drehen: "drehen", schnipsen: "schnipsen" };
+  /* ---------- Klatsch-Yoga: A und B im Wechsel wie beim Pingpong, drei Tauschkarten zeigen, was eine Zahl ersetzt ---------- */
   function klatschModus() {
+    const F = KLFig.F;
+    const BEW = { klatschen: ["klatschen", F.klatschen], stampfen: ["stampfen", F.abc.Q], drehen: ["drehen", F.drehen], huepfen: ["hüpfen", F.abc.D], kniebeuge: ["Kniebeuge", F.abc.A], schnipsen: ["schnipsen", F.schnipsen] };
+    const REIHE = Object.keys(BEW);
     let stufe = lsGet("kyStufe", 1), takt = -1, t = 0, lauf = false, tempo = lsGet("kyTempo", 1.1);
-    const ersatz = n => (n === 1 && stufe >= 2) ? "klatschen" : (n === 2 && stufe >= 3) ? "drehen" : (n === 3 && stufe >= 4) ? "schnipsen" : null;
-    const zelle = (n, k) => { const e = ersatz(n); return `<div class="klt-ky-z ${k % 2 ? "b" : "a"}${k === takt ? " an" : ""}"><small>${k % 2 ? "B" : "A"}</small>${e ? KY[e] : `<b>${n}</b>`}</div>`; };
+    let wahl = lsGet("kyWahl", ["klatschen", "drehen", "schnipsen"]); if (!Array.isArray(wahl) || wahl.some(w => !BEW[w])) wahl = ["klatschen", "drehen", "schnipsen"];
+    const ersatz = n => stufe > n ? wahl[n - 1] : null;
+    const inhalt = n => { const e = ersatz(n); return e ? `<span class="klt-ky-bild b-${e}">${BEW[e][1]}</span><em>${BEW[e][0]}</em>` : `<span class="klt-ky-bild sagen">${F.sagen(n)}</span><em>${["eins", "zwei", "drei"][n - 1]}</em>`; };
+    const zelle = (n, k) => `<div class="klt-ky-z ${k % 2 ? "b" : "a"}${k === takt ? " an" : ""}${stufe > 1 && n === stufe - 1 ? " neu" : ""}" style="grid-column:${k + 2}/span 2;grid-row:${k % 2 ? 2 : 1}">${inhalt(n)}</div>`;
     const M = {
       pfeile: true,
       steuer: () => `<span class="klt-takte">${[1, 2, 3, 4].map(s => `<button class="klt-chip${s === stufe ? " an" : ""}" data-stufe="${s}">Stufe ${s}</button>`).join("")}</span>
@@ -254,8 +262,12 @@
         <span class="klt-takte">${[["langsam", 1.5], ["mittel", 1.1], ["schnell", .75]].map(([n, s]) => `<button class="klt-chip${s === tempo ? " an" : ""}" data-kytempo="${s}">${n}</button>`).join("")}</span>`,
       zeige(b) {
         b.innerHTML = `<div class="klt-ky"><h2>Stufe ${stufe}</h2>
-          <div class="klt-ky-reihe">${[1, 2, 3, 1, 2, 3].map(zelle).join("")}</div>
-          <div class="klt-ky-legende">${[1, 2, 3].map(n => { const e = ersatz(n); return `<span>${e ? `<i>${KY[e]}</i>statt ${n}: ${KY_NAME[e]}` : `<i class="zahl">${n}</i>sagen`}</span>`; }).join("")}</div></div>`;
+          <div class="klt-ky-feld">
+            <div class="klt-ky-kind a" style="grid-row:1"><b>A</b></div><div class="klt-ky-kind b" style="grid-row:2"><b>B</b></div>
+            ${[1, 2, 3, 1, 2, 3].map(zelle).join("")}
+          </div>
+          <div class="klt-ky-karten">${[1, 2, 3].map(n => { const e = ersatz(n), w = BEW[wahl[n - 1]];
+            return `<button class="klt-ky-karte${e ? " an" : ""}" data-wechsel="${n}" data-tip="Andere Bewegung wählen"><span class="zahl">${n}</span><i>→</i><span class="bild">${w[1]}</span><em>${w[0]}</em></button>`; }).join("")}</div></div>`;
       },
       lauf(b) {
         lauf = !lauf; clearInterval(t); const k = $("[data-lauf]", S.el); if (k) { k.classList.toggle("an", lauf); k.innerHTML = lauf ? I.pause : I.play; }
@@ -270,6 +282,8 @@
         const s = ev.target.closest("[data-stufe]"); if (s) { M.weiter(b, +s.dataset.stufe - stufe); return true; }
         const p = ev.target.closest("[data-kytempo]");
         if (p) { tempo = +p.dataset.kytempo; lsSet("kyTempo", tempo); $$("[data-kytempo]", S.el).forEach(x => x.classList.toggle("an", x === p)); if (lauf) { M.lauf(b); M.lauf(b); } return true; }
+        const w = ev.target.closest("[data-wechsel]");
+        if (w) { const n = +w.dataset.wechsel - 1; let i = REIHE.indexOf(wahl[n]); do i = (i + 1) % REIHE.length; while (wahl.includes(REIHE[i])); wahl[n] = REIHE[i]; lsSet("kyWahl", wahl); M.zeige(b); return true; }
       },
     };
     return M;
@@ -315,10 +329,11 @@
   }
 
   /* ---------- Folgen aus dem Text: Sonnengruß, Kopf–Schultern–Arme ---------- */
-  const SONNENGRUSS = ["Aufrecht stehen, Hände vor der Brust", "Arme nach oben strecken", "Nach vorn beugen, Hände zum Boden", "Rechtes Bein weit nach hinten",
-    "Auch das linke Bein nach hinten – gerade wie ein Brett", "Knie, Brust und Kinn ablegen", "Oberkörper aufrichten wie eine Kobra", "Po hoch wie ein Berg",
-    "Rechtes Bein nach vorn zwischen die Hände", "Linkes Bein dazu, nach vorn beugen", "Aufrichten, Arme nach oben", "Hände vor der Brust"];
-  const KSA = [["Stufe 1", ["Kopf", "Schultern", "Arme zur Seite"], "Beide Hände gleichzeitig."], ["Stufe 2", ["Kopf", "Schultern", "Arme zur Seite"], "Die linke Hand ist einen Schritt voraus."], ["Stufe 3", ["Kopf", "Schultern", "Arme zur Seite"], "Wie Stufe 2 – und dazu im Takt gehen."]];
+  const SONNENGRUSS = [["sgBrust", "Steh aufrecht. Hände vor die Brust."], ["sgHoch", "Streck die Arme nach oben."], ["sgVorbeuge", "Beug dich vor. Hände zum Boden."], ["sgAusfall", "Rechtes Bein weit nach hinten."],
+    ["sgBrett", "Linkes Bein dazu. Mach dich gerade wie ein Brett."], ["sgKnie", "Leg Knie, Brust und Kinn ab."], ["sgKobra", "Richte dich auf wie eine Kobra."], ["sgHund", "Po hoch wie ein Berg."],
+    ["sgAusfall", "Rechtes Bein nach vorn zwischen die Hände."], ["sgVorbeuge", "Linkes Bein dazu. Beug dich vor."], ["sgHoch", "Richte dich auf. Arme nach oben."], ["sgBrust", "Hände vor die Brust."]];
+  const KSA = [["Stufe 1", "Beide Hände gleichzeitig."], ["Stufe 2", "Die linke Hand ist einen Schritt voraus."], ["Stufe 3", "Wie Stufe 2 – und dazu im Takt gehen."]];
+  const KSA_BILD = [["kopfHaende", "Kopf"], ["schultern", "Schultern"], ["armeSeite", "Arme zur Seite"]];
 
   /* ---------- Reiter je Eintrag ---------- */
   function modi(e) {
@@ -336,8 +351,8 @@
       "klatsch-yoga": ["Stufen", klatschModus],
       "zehner": ["Zähler", zehnerModus],
       "dobble": ["Countdown", () => countdownModus("Aufdecken!")],
-      "sonnengruss": ["Folge", () => folien(SONNENGRUSS.map((s, i) => `<div class="klt-schritt"><b>${i + 1}</b><span>${esc(s)}</span></div>`), { auto: 8 })],
-      "kopf-schultern": ["Stufen", () => folien(KSA.map(([t, l, h]) => `<div class="klt-ksa"><h2>${t}</h2><div>${l.map((x, i) => `<span>${x}</span>${i < 2 ? "<i>→</i>" : ""}`).join("")}</div><p>${esc(h)}</p></div>`))],
+      "sonnengruss": ["Folge", () => folien(SONNENGRUSS.map(([f, s], i) => `<div class="klt-sg">${KLFig.F[f]}<div><b>${i + 1}</b><span>${esc(s)}</span></div></div>`), { auto: 8 })],
+      "kopf-schultern": ["Stufen", () => folien(KSA.map(([t, h]) => `<div class="klt-ksa"><h2>${t}</h2><div>${KSA_BILD.map(([f, x], i) => `<span>${KLFig.F[f]}<em>${x}</em></span>${i < 2 ? "<i>→</i>" : ""}`).join("")}</div><p>${esc(h)}</p></div>`))],
     }[e.tafel];
     if (sonder) m.unshift(sonder);   // das eigene Werkzeug zuerst, die Regeln daneben
     return m;

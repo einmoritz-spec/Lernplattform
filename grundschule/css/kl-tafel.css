@@ -39,21 +39,32 @@ body.klt-offen{overflow:hidden}
 .klt-wort input{width:190px;height:32px;border:0;outline:0;background:none;font:700 17px Andika,Nunito,sans-serif;color:var(--tinte)}
 .klt-wort:focus-within{box-shadow:inset 0 0 0 2px var(--w)}
 
+/* Piktogramme (js/kl-figuren.js) */
+.klf{color:var(--tinte);overflow:visible}
+.klt .klf-a{stroke:var(--w);fill:none}
+.klt .klf-h{stroke:var(--karte)}
+
 /* Folien mit Text */
 .klt-folie{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
 .klt-fit{max-width:100%;max-height:100%;line-height:1.35;animation:kltRein .25s ease-out}
 @keyframes kltRein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .klt-fit h1{margin:0 0 .45em;font:800 1.25em/1.1 Nunito,sans-serif;letter-spacing:-.01em}
-.klt-regeln{margin:0;padding:0;list-style:none;font-family:Andika,Nunito,sans-serif}
+.klt-regeln{margin:0;padding:0;list-style:none;font-family:Andika,Nunito,sans-serif;max-width:24em}
+.klt-regeln li+li{margin-top:.25em}
 .klt-regeln li{position:relative;padding:.18em 0 .18em 1.25em}
 .klt-regeln li::before{content:"";position:absolute;left:.1em;top:.52em;width:.55em;height:.55em;border-radius:.16em;background:var(--w)}
 .klt-regeln b{font-weight:700;color:var(--w)}
 .klt-schritt{display:flex;align-items:center;gap:.7em;font-family:Andika,Nunito,sans-serif;max-width:18em}
 .klt-schritt b{flex:none;width:1.7em;height:1.7em;border-radius:50%;display:grid;place-items:center;background:var(--w);color:#fff;font:800 .9em Nunito,sans-serif}
+.klt-sg{display:flex;align-items:center;gap:1em;font-family:Andika,Nunito,sans-serif}
+.klt-sg svg{flex:none;width:6em;height:6em}
+.klt-sg div{display:flex;flex-direction:column;gap:.3em;max-width:9.5em;line-height:1.25}
+.klt-sg b{width:1.5em;height:1.5em;border-radius:50%;display:grid;place-items:center;background:var(--w);color:#fff;font:800 .8em Nunito,sans-serif}
 .klt-ksa{text-align:center;font-family:Andika,Nunito,sans-serif}
 .klt-ksa h2{margin:0 0 .5em;font:800 .8em Nunito,sans-serif;color:var(--w)}
 .klt-ksa div{display:flex;align-items:center;justify-content:center;gap:.4em;white-space:nowrap}
-.klt-ksa span{padding:.25em .7em;border-radius:.4em;background:var(--karte);box-shadow:0 4px 18px rgba(30,38,51,.08)}
+.klt-ksa span{display:flex;flex-direction:column;align-items:center;padding:.3em .7em .4em;border-radius:.4em;background:var(--karte);box-shadow:0 4px 18px rgba(30,38,51,.08)}
+.klt-ksa span svg{width:3.4em;height:3.4em}.klt-ksa span em{font-style:normal;font-size:.62em}
 .klt-ksa i{font-style:normal;color:var(--hell)}
 .klt-ksa p{margin:.6em 0 0;font-size:.55em;color:var(--grau)}
 
@@ -85,56 +96,88 @@ body.klt-offen{overflow:hidden}
 .klt-ring{position:absolute;right:4px;bottom:4px;width:42px;height:42px}
 .klt-ring i{display:block;width:100%;height:100%;border-radius:50%;background:conic-gradient(var(--w) calc(var(--p)*360deg),color-mix(in srgb,var(--w) 14%,transparent) 0);-webkit-mask:radial-gradient(circle,transparent 56%,#000 57%);mask:radial-gradient(circle,transparent 56%,#000 57%)}
 
+/* Pinker Zeh: Farbe und Stelle am Körper */
+.klt-pz{display:flex;align-items:center;justify-content:center;gap:5vw}
+.klt-pz .klt-farbe{width:min(26vh,22vw)}
+.klt-pz-figur .klf{color:color-mix(in srgb,var(--hell) 62%,var(--papier))}
+.klt-pz-figur svg{display:block;height:min(46vh,40vw);width:auto;aspect-ratio:1}
+.klt-pz-ring{transform-box:fill-box;transform-origin:center;animation:kltPuls 1.1s ease-out infinite}
+@keyframes kltPuls{from{transform:scale(1);opacity:1}to{transform:scale(2.3);opacity:0}}
+.klt-obst{display:flex;justify-content:center;gap:4vw}
+.klt-obst svg{width:min(30vh,24vw);height:min(30vh,24vw);stroke:none;filter:drop-shadow(0 10px 18px rgba(30,38,51,.14))}
+.klt-obst.alle svg{width:min(20vh,16vw);height:min(20vh,16vw)}
+
 /* Bewegungs-ABC */
 .klt-abc{display:flex;flex-direction:column;align-items:center;gap:4vh;width:100%;height:100%;padding-top:2vh}
 .klt-abc-wort{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .klt-abc-wort span{width:54px;height:54px;border-radius:13px;display:grid;place-items:center;font:700 32px Andika,Nunito,sans-serif;color:var(--c);background:color-mix(in srgb,var(--c) 12%,var(--karte));transition:transform .2s}
 .klt-abc-wort span.fertig{opacity:.4}
 .klt-abc-wort span.an{background:var(--c);color:#fff;transform:scale(1.12)}
-.klt-abc-gross{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;gap:5vw}
-.klt-abc-gross>b{flex:none;width:min(46vh,34vw);aspect-ratio:1;border-radius:22%;display:grid;place-items:center;background:var(--c);color:#fff;font:700 min(34vh,25vw)/1 Andika,Nunito,sans-serif;box-shadow:0 16px 44px color-mix(in srgb,var(--c) 35%,transparent);animation:kltRuf .3s cubic-bezier(.2,.9,.3,1.2)}
-.klt-abc-text{flex:1;max-width:48vw;height:min(46vh,100%);display:flex;align-items:center}
+.klt-abc-gross{flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;gap:3.5vw}
+.klt-abc-gross>b{flex:none;width:min(32vh,19vw);aspect-ratio:1;border-radius:22%;display:grid;place-items:center;background:var(--c);color:#fff;font:700 min(24vh,14vw)/1 Andika,Nunito,sans-serif;box-shadow:0 16px 44px color-mix(in srgb,var(--c) 35%,transparent);animation:kltRuf .3s cubic-bezier(.2,.9,.3,1.2)}
+.klt-abc-bild{flex:none}.klt-abc-bild svg{display:block;width:min(38vh,23vw);height:min(38vh,23vw)}
+.klt-abc-text{flex:1;min-width:0;max-width:32vw;height:min(46vh,100%);display:flex;align-items:center;overflow:hidden}
 .klt-abc-text .klt-fit{font-family:Andika,Nunito,sans-serif;line-height:1.25}
 .klt-abc-alle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1vh 2.4vw;width:100%;max-height:100%}
 .klt-abc-alle div{display:flex;align-items:center;gap:.6em;font:400 clamp(13px,1.35vw,24px)/1.2 Andika,Nunito,sans-serif}
+.klt-abc-alle i{flex:none;width:2.6em;height:2.6em}.klt-abc-alle i svg{width:100%;height:100%}
 .klt-abc-alle b{flex:none;width:1.9em;height:1.9em;border-radius:.45em;display:grid;place-items:center;background:var(--c);color:#fff;font-weight:700;font-size:1.25em}
 
-/* Pferderennen: Bildkarten */
-.klt-pf{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.25em;padding:1.1em .8em 1em;border-radius:18px;background:var(--karte);box-shadow:0 4px 20px rgba(30,38,51,.07)}
-.klt-pf svg{width:4.2em;height:4.2em;stroke:var(--tinte);stroke-width:2.6;margin-bottom:.3em}
-.klt-pf svg .dick{stroke-width:4}
-.klt-pf svg .f{fill:color-mix(in srgb,var(--w) 30%,transparent)}
-.klt-pf svg .p{fill:var(--tinte);stroke:none}
-.klt-pf svg .s{fill:var(--tinte);stroke:none}
-.klt-pf svg .wasser{stroke:#2d8fd5}
+/* Pferderennen: Bildkarten mit Figur */
+.klt-pf{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.15em;padding:.7em .8em .9em;border-radius:18px;background:var(--karte);box-shadow:0 4px 20px rgba(30,38,51,.07)}
+.klt-pf svg{width:6.6em;height:6.6em}
 .klt-pf b{font:800 1.25em Nunito,sans-serif}
 .klt-pf span{font:400 .9em/1.3 Andika,Nunito,sans-serif;color:var(--grau)}
-.klt-pf-alle{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2vh 2vw;width:min(1300px,100%);font-size:clamp(12px,min(1.4vw,2.1vh),24px)}
-.klt-pf-alle .klt-pf svg{width:4.6em;height:4.6em}
-.klt-pf-rennen{display:flex;flex-direction:column;align-items:center;gap:4vh;width:100%}
+.klt-pf-alle{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.8vh 2vw;width:min(1300px,100%);font-size:clamp(12px,min(1.35vw,2vh),24px)}
+.klt-pf-rennen{display:flex;flex-direction:column;align-items:center;gap:3vh;width:100%}
 .klt-bahn{width:min(900px,90%);height:8px;border-radius:4px;background:var(--flaeche);overflow:hidden}
 .klt-bahn i{display:block;height:100%;border-radius:4px;background:var(--w);transition:width .4s}
-.klt-pf.gross{font-size:clamp(20px,3.2vw,52px);min-width:min(60vw,820px);padding:.9em 1.2em;animation:kltRuf .3s cubic-bezier(.2,.9,.3,1.2)}
-.klt-pf.gross svg{width:min(5.2em,34vh);height:min(5.2em,34vh)}
-.klt-pf.gross b{font-size:1.7em}
+.klt-pf.gross{font-size:clamp(20px,3vw,50px);min-width:min(62vw,860px);padding:.5em 1.2em .8em;animation:kltRuf .3s cubic-bezier(.2,.9,.3,1.2)}
+.klt-pf.gross svg{width:min(42vh,38vw);height:min(42vh,38vw)}
+.klt-pf.gross b{font-size:1.6em;line-height:1.1}
+.klt-pf.gross span{font-size:.8em}
+.klt-pf-start{justify-content:center;min-height:52vh;gap:.3em;animation:none!important}
+.klt-pf-start span,.klt-pf-start b{font:800 1.5em Nunito,sans-serif!important;color:var(--tinte)!important;opacity:0;animation:kltSpaet .3s ease-out forwards}
+.klt-pf-start span:nth-child(2){animation-delay:.9s}
+.klt-pf-start b{font-size:2.6em!important;color:var(--w)!important;animation-delay:1.8s}
 
-/* Klatsch-Yoga */
-.klt-ky{display:flex;flex-direction:column;align-items:center;gap:4vh;width:100%}
-.klt-ky h2{margin:0;font:800 clamp(22px,2.6vw,40px) Nunito,sans-serif;color:var(--grau)}
-.klt-ky-reihe{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1.4vw;width:min(1400px,100%)}
-.klt-ky-z{position:relative;container-type:inline-size;aspect-ratio:1;border-radius:22px;background:var(--karte);display:grid;place-items:center;box-shadow:0 4px 18px rgba(30,38,51,.07);border:3px solid transparent;transition:transform .15s,border-color .15s,background .15s}
-.klt-ky-z small{position:absolute;top:7cqw;left:7cqw;width:19cqw;height:19cqw;border-radius:50%;display:grid;place-items:center;font:800 10cqw Nunito,sans-serif;color:#fff}
-.klt-ky-z.a small{background:var(--w-aktivierend)}.klt-ky-z.b small{background:var(--w-konzentrierend)}
-.klt-ky-z b{font:800 52cqw/1 Nunito,sans-serif}
-.klt-ky-z svg{width:62%;height:62%;stroke:var(--tinte);stroke-width:3}
-.klt-ky-z svg .dick{stroke-width:4}
-.klt-ky-z svg .p{fill:var(--tinte);stroke:none}
-.klt-ky-z.an{transform:scale(1.07);border-color:var(--w);background:color-mix(in srgb,var(--w) 8%,var(--karte))}
-.klt-ky-legende{display:flex;gap:3vw;flex-wrap:wrap;justify-content:center;font:400 clamp(16px,1.7vw,30px) Andika,Nunito,sans-serif;color:var(--grau)}
-.klt-ky-legende span{display:flex;align-items:center;gap:.4em}
-.klt-ky-legende i{display:grid;place-items:center;width:1.7em;height:1.7em}
-.klt-ky-legende i svg{width:100%;height:100%;stroke:var(--tinte);stroke-width:3.5}
-.klt-ky-legende i.zahl{font:800 1.1em Nunito,sans-serif;font-style:normal;color:var(--tinte)}
+/* Klatsch-Yoga: A oben, B unten, die Takte laufen im Zickzack */
+.klt-ky{display:flex;flex-direction:column;align-items:center;gap:3vh;width:100%}
+.klt-ky h2{margin:0;font:800 clamp(20px,2.4vw,38px) Nunito,sans-serif;color:var(--grau)}
+.klt-ky-feld{--z:min(19vw,27vh);display:grid;grid-template-columns:auto repeat(7,calc(var(--z)*.56));grid-template-rows:var(--z) var(--z);gap:1.6vh 0;align-items:center;justify-items:center}
+.klt-ky-kind{grid-column:1;margin-right:1.6vw}
+.klt-ky-kind b{display:grid;place-items:center;width:calc(var(--z)*.46);height:calc(var(--z)*.46);border-radius:50%;font:800 calc(var(--z)*.26)/1 Nunito,sans-serif;color:#fff}
+.klt-ky-kind.a b{background:var(--w-aktivierend)}.klt-ky-kind.b b{background:var(--w-konzentrierend)}
+.klt-ky-z{position:relative;width:var(--z);height:var(--z);border-radius:calc(var(--z)*.14);background:var(--karte);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2%;box-shadow:0 4px 18px rgba(30,38,51,.07);border-bottom:calc(var(--z)*.045) solid var(--ky);transition:transform .15s,box-shadow .15s}
+.klt-ky-z.a{--ky:var(--w-aktivierend)}.klt-ky-z.b{--ky:var(--w-konzentrierend)}
+.klt-ky-bild{display:block;width:62%;height:62%}
+.klt-ky-bild svg{display:block;width:100%;height:100%}
+.klt-ky-bild.sagen{width:58%;height:58%}
+.klt-ky-z em{font:400 calc(var(--z)*.105)/1 Andika,Nunito,sans-serif;font-style:normal;color:var(--grau)}
+.klt-ky-z.an{transform:scale(1.08);box-shadow:0 0 0 calc(var(--z)*.03) var(--ky),0 12px 30px rgba(30,38,51,.16);z-index:1}
+.klt-ky-z.neu::after{content:"neu";position:absolute;top:6%;right:6%;padding:.1em .5em;border-radius:1em;background:var(--ky);color:#fff;font:800 calc(var(--z)*.085)/1.4 Nunito,sans-serif}
+/* Bewegung im Bild, solange der Takt auf der Karte steht */
+.klt-ky-z.an .klf-l{animation:kltKlatschL .45s ease-in-out infinite alternate}
+.klt-ky-z.an .klf-r{animation:kltKlatschR .45s ease-in-out infinite alternate}
+@keyframes kltKlatschL{from{transform:translateX(-7px)}to{transform:translateX(4px)}}
+@keyframes kltKlatschR{from{transform:translateX(7px)}to{transform:translateX(-4px)}}
+.klf-dreh{transform-box:fill-box;transform-origin:center}
+.klt-ky-z.an .klf-dreh{animation:kltDreh .9s linear infinite}
+@keyframes kltDreh{0%{transform:scaleX(1)}50%{transform:scaleX(-.15)}100%{transform:scaleX(1)}}
+.klt-ky-z.an .klf-funke{animation:kltFunke .45s steps(2,jump-none) infinite}
+@keyframes kltFunke{from{opacity:1}to{opacity:.15}}
+.klt-ky-z.an .b-stampfen svg,.klt-ky-z.an .b-huepfen svg,.klt-ky-z.an .b-kniebeuge svg{animation:kltWipp .45s ease-in-out infinite alternate}
+@keyframes kltWipp{from{transform:translateY(-4%)}to{transform:translateY(4%)}}
+/* Tauschkarten: welche Zahl wird wodurch ersetzt */
+.klt-ky-karten{display:flex;gap:1.6vw;flex-wrap:wrap;justify-content:center}
+.klt-ky-karte{position:relative;display:flex;align-items:center;gap:.5em;padding:.35em .9em .35em .45em;border-radius:1.2em;background:var(--karte);box-shadow:0 3px 14px rgba(30,38,51,.07);font:400 clamp(15px,1.7vw,28px) Andika,Nunito,sans-serif;color:var(--tinte);cursor:pointer;opacity:.38;transition:opacity .2s}
+.klt-ky-karte.an{opacity:1}
+.klt-ky-karte .zahl{display:grid;place-items:center;width:1.7em;height:1.7em;border-radius:50%;background:var(--flaeche);font:800 1.05em Nunito,sans-serif}
+.klt-ky-karte i{font-style:normal;color:var(--hell)}
+.klt-ky-karte .bild{width:2.1em;height:2.1em}
+.klt-ky-karte .bild svg{width:100%;height:100%}
+.klt-ky-karte em{font-style:normal}
+.klt-ky-karte:not(.an) .zahl{text-decoration:none}
 
 /* Zähler und Countdown */
 .klt-zehner{display:flex;flex-direction:column;align-items:center;gap:1vh}
@@ -151,11 +194,11 @@ body.klt-offen{overflow:hidden}
 .klt-count.los{font-size:clamp(60px,12vw,200px);color:var(--w)}
 
 @media (max-width:760px){
-  .klt-buehne{margin:0 12px}.klt-pfeil{display:none}.klt-titel{display:none}
+  .klt-buehne{margin:0 12px;overflow-y:auto}.klt-pf-alle{align-self:flex-start}.klt-pfeil{display:none}.klt-titel{display:none}
   .klt-abc-gross{flex-direction:column;gap:3vh}.klt-abc-gross>b{width:min(30vh,60vw);font-size:min(22vh,44vw)}.klt-abc-text{max-width:92vw;height:auto;flex:none}
   .klt-abc-alle{grid-template-columns:repeat(2,minmax(0,1fr))}
   .klt-pf-alle{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .klt-ky-reihe{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .klt-ky-feld{--z:min(21vw,20vh)}.klt-abc-bild svg{width:min(24vh,50vw);height:min(24vh,50vw)}.klt-sg{flex-direction:column;text-align:center}.klt-sg div{align-items:center}
   .klt-wort input{width:130px}
 }
 @media (prefers-reduced-motion:reduce){.klt *,.klt{animation:none!important;transition:none!important}}
