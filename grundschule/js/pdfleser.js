@@ -80,7 +80,9 @@
     hoch: '<svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg>',
     runter: '<svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>',
     weg: '<svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13"/></svg>',
-    zettel: '<svg viewBox="0 0 24 24"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg>'
+    zettel: '<svg viewBox="0 0 24 24"><path d="M5 4h14v10l-6 6H5z"/><path d="M19 14h-6v6"/></svg>',
+    zitat: '<svg viewBox="0 0 24 24"><path d="M9.5 7.5C7 8.3 5.5 10.3 5.5 13v4h5v-5h-3c0-1.6.9-2.7 2.5-3.2zM18.5 7.5c-2.5.8-4 2.8-4 5.5v4h5v-5h-3c0-1.6.9-2.7 2.5-3.2z"/></svg>',
+    haken: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
   };
   /* eigene Markierungen: Textmarker-Töne passend zu den Zetteln */
   const FARBEN = ["#ffe56b", "#ffaaa0", "#a9df8a", "#9fc9f5"], FARB_NAME = ["Gelb", "Rot", "Grün", "Blau"];
@@ -118,7 +120,7 @@
     document.body.appendChild(el); document.documentElement.classList.add("pl-auf");
     const fl = el.querySelector(".pl-fl");
     const sch = st_sch(o);
-    const st = offen = { el, fl, url, sch, titel: o.titel || "", blob: !!o.datei, zoom: 1, seitenEl: [], doc: null, beobachter: null, markiert: false, texte: new Map(), treffer: [], ti: -1 };
+    const st = offen = { el, fl, url, sch, titel: o.titel || "", zitat: o.zitat, blob: !!o.datei, zoom: 1, seitenEl: [], doc: null, beobachter: null, markiert: false, texte: new Map(), treffer: [], ti: -1 };
 
     el.addEventListener("click", e => {
       if (e.target === el) return schliessen();
@@ -409,13 +411,14 @@
   function markierLeiste(st) {
     const w = document.createElement("div"); w.className = "pl-wahl"; w.hidden = true;
     w.innerHTML = FARBEN.map((f, i) => `<button class="pl-f" data-c="${i}" style="--f:${f}" data-tip="${FARB_NAME[i]} markieren"></button>`).join("")
-      + `<button class="pl-k" data-w="zettel" data-tip="Zettel (n)">${ICON.zettel}</button><button class="pl-k" data-w="weg" data-tip="Entfernen (Entf)">${ICON.weg}</button>`;
+      + `<button class="pl-k" data-w="zitat" data-tip="Als Zitat kopieren (APA)">${ICON.zitat}</button><button class="pl-k" data-w="zettel" data-tip="Zettel (n)">${ICON.zettel}</button><button class="pl-k" data-w="weg" data-tip="Entfernen (Entf)">${ICON.weg}</button>`;
     st.el.querySelector(".pl-box").appendChild(w);
     w.addEventListener("pointerdown", e => e.preventDefault());   // Auswahl nicht verlieren
     w.addEventListener("click", e => {
       const b = e.target.closest("button"); if (!b) return;
       if (b.dataset.c != null) { st.wahl?.id ? umfaerben(st, st.wahl.id, +b.dataset.c) : neueMarke(st, +b.dataset.c); }
       else if (b.dataset.w === "weg" && st.wahl?.id) entfernen(st, st.wahl.id);
+      else if (b.dataset.w === "zitat") { zitatKopieren(st, b); return; }
       else if (b.dataset.w === "zettel") { const r = w.getBoundingClientRect(), p = st.wahl?.punkt || { x: r.left, y: r.bottom + 8 }; wahlZu(st); window.getSelection()?.removeAllRanges(); window.Zettel?.neu?.(p.x, p.y); return; }
       wahlZu(st);
     });
@@ -445,6 +448,41 @@
     });
     st.fl.addEventListener("scroll", () => { if (!w.hidden) wahlZu(st); }, { passive: true });
   }
+  /* Auswahl (oder angeklickte Markierung) als APA-Zitat in die Zwischenablage */
+  function zitatRoh(st) {
+    let text = "";
+    const frag = st.wahl.range.cloneContents(), w = document.createTreeWalker(frag, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+    for (let n = w.nextNode(); n; n = w.nextNode()) { if (n.nodeType === 3) text += n.data; else if (n.tagName === "BR") text += "\n"; }
+    return text;
+  }
+  function zitatText(st) {
+    let text = "", seiten = [];
+    if (st.wahl?.range) {
+      // Zeilenenden (<br> der Textebene) mitnehmen, damit Silbentrennung erkannt wird
+      const frag = st.wahl.range.cloneContents(), w = document.createTreeWalker(frag, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+      for (let n = w.nextNode(); n; n = w.nextNode()) { if (n.nodeType === 3) text += n.data; else if (n.tagName === "BR") text += "\n"; }
+      for (const q of st.wahl.range.getClientRects()) {
+        if (q.width < 1.5) continue;
+        const cx = q.left + q.width / 2, cy = q.top + q.height / 2;
+        const s = [...st.sicht].map(k => st.seitenEl[k - 1]).find(x => { const b = x.getBoundingClientRect(); return cx >= b.left && cx <= b.right && cy >= b.top && cy <= b.bottom; });
+        if (s && !seiten.includes(+s.dataset.n)) seiten.push(+s.dataset.n);
+      }
+    } else if (st.wahl?.id) { const m = marken(st.sch).find(x => x.id === st.wahl.id); if (m) { text = m.t; seiten = [m.s]; } }
+    text = text.trim(); if (!text) return "";
+    seiten.sort((a, b) => a - b);
+    const info = seiten.map(n => st.zitat?.(n)).filter(Boolean);
+    const k = info[0]?.k || { wer: st.titel, jahr: "o. J." };
+    return window.APA ? APA.zitat(text, k, info.length ? info.map(i => i.seite) : seiten) : "„" + text + "“";
+  }
+  async function zitatKopieren(st, knopf) {
+    const t = zitatText(st); if (!t) return;
+    let ok = false;
+    try { await navigator.clipboard.writeText(t); ok = true; } catch { }
+    if (!ok) { const ta = document.createElement("textarea"); ta.value = t; ta.style.cssText = "position:fixed;left:-9999px"; document.body.appendChild(ta); ta.select(); try { ok = document.execCommand("copy"); } catch { } ta.remove(); }
+    if (!ok) return;
+    knopf.innerHTML = ICON.haken; knopf.classList.add("ok"); knopf.dataset.tip = "Kopiert";
+    setTimeout(() => { window.getSelection()?.removeAllRanges(); wahlZu(st); knopf.innerHTML = ICON.zitat; knopf.classList.remove("ok"); knopf.dataset.tip = "Als Zitat kopieren (APA)"; }, 700);
+  }
   function leisteAn(st, r, mitWeg) {
     const w = st.el.querySelector(".pl-wahl"), box = st.el.querySelector(".pl-box").getBoundingClientRect();
     w.classList.toggle("mit-weg", mitWeg); w.hidden = false;
@@ -468,7 +506,8 @@
     }
     if (!proSeite.size) return;
     merken(st);
-    const alle = marken(st.sch), text = r.toString().replace(/\s+/g, " ").trim().slice(0, 300);
+    st.wahl = { ...st.wahl, range: r }; const roh = zitatRoh(st);
+    const alle = marken(st.sch), text = roh.slice(0, 2000);
     for (const [s, rs] of proSeite) {
       // Teilstücke derselben Zeile zusammenfassen
       rs.sort((a, b) => a[1] - b[1] || a[0] - b[0]);

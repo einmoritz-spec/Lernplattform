@@ -804,10 +804,11 @@ async function pdfHat(land, fach) { return !!(await pdfHole(land, fach)); }
 async function oeffneSeite(land, fach, seite, el) {
   const n = parseInt(seite, 10) || 1, seiten = seitenBereich(seite);
   const lp = Z.lp[land]?.[fach], titel = lp?.titel || lp?.name || "Lehrplan", sch = "lp:" + land + "|" + fach, angabe = (el?.textContent || "").match(/S\.\s*[\d–-]+/)?.[0] || "S. " + seite;
+  const zitat = lp?.apa_hrsg ? (n => ({ k: APA.kurzLehrplan(lp), seite: n })) : null;
   const datei = await pdfHole(land, fach);
-  if (datei) { pdfZeigen({ datei, seiten, titel, angabe, schluessel: sch, el }); return; }
+  if (datei) { pdfZeigen({ datei, seiten, titel, angabe, schluessel: sch, el, zitat }); return; }
   const mit = lp?.pdf;   // mitgelieferte Lesefassung, Seiten wie im Druck
-  if (mit) { pdfZeigen({ url: mit, seiten, titel, angabe, schluessel: sch, el }); return; }
+  if (mit) { pdfZeigen({ url: mit, seiten, titel, angabe, schluessel: sch, el, zitat }); return; }
   const url = Z.lp[land]?.[fach]?.url;
   if (url) { window.open(url + (url.endsWith(".pdf") || url.includes(".pdf?") ? "#page=" + n : ""), "_blank"); return; }
   // nicht mitgeliefert (z. B. Perspektivrahmen, Weitergabe nicht erlaubt): eigenes PDF wählen, bleibt nur in diesem Browser
@@ -815,7 +816,7 @@ async function oeffneSeite(land, fach, seite, el) {
   f.onchange = async () => {
     const d = f.files[0]; f.value = ""; if (!d) return;
     await pdfSpeichern(land, fach, d);
-    pdfZeigen({ datei: d, seiten, titel, angabe, schluessel: sch, el });
+    pdfZeigen({ datei: d, seiten, titel, angabe, schluessel: sch, el, zitat });
     if (location.hash.startsWith("#/lehrplan")) zeigeLehrplan(...location.hash.split("/").slice(2, 5));
   };
   f.click();
@@ -838,8 +839,8 @@ window.belegZiele = belegZiele;
 /* „S. 32–34“ → alle Seitenzahlen des Bereichs */
 const seitenBereich = ref => { const m = String(ref).match(/(\d+)\s*[–-]\s*(\d+)/); if (!m) return [parseInt(ref, 10) || 1]; const a = +m[1], b = Math.min(+m[2], a + 8); const l = []; for (let i = a; i <= b; i++) l.push(i); return l; };
 /* PDF im eingebauten Leser öffnen (fällt sonst auf den Browser zurück) */
-function pdfZeigen({ datei, url, seiten, titel, angabe, schluessel, el }) {
-  if (window.PdfLeser) { PdfLeser.oeffne({ datei, url, seite: seiten[0], seiten, titel, angabe, schluessel, kontext: el ? PdfLeser.kontextVon(el) : "" }); return; }
+function pdfZeigen({ datei, url, seiten, titel, angabe, schluessel, el, zitat }) {
+  if (window.PdfLeser) { PdfLeser.oeffne({ datei, url, seite: seiten[0], seiten, titel, angabe, schluessel, zitat, kontext: el ? PdfLeser.kontextVon(el) : "" }); return; }
   window.open((datei ? URL.createObjectURL(datei) : url) + "#page=" + seiten[0], "_blank");
 }
 /* Zettel-Sammlung: PDF über seinen Schlüssel wieder öffnen */
@@ -863,7 +864,10 @@ async function buchOeffne(id, ref, el, pdfSeite) {
   // der Link trägt nur die erste Seite, der Bereich steht im Linktext („S. 32–33“)
   const imText = el && /(\d+)\s*[–-]\s*(\d+)/.exec(el.textContent || ""), bereich = imText && imText[1] === String(parseInt(ref, 10)) ? imText[0] : ref;
   const seiten = pdfSeite ? [pdfSeite] : (b.material?.[ref] != null ? [buchSeite(b, ref)] : [...new Set(seitenBereich(bereich).map(z => buchSeite(b, String(z))))]);
-  const o = { seiten, titel: b.titel, angabe: ref ? (b.material?.[ref] != null ? ref : "S. " + bereich) : "", schluessel: "buch:" + id, el };
+  // Zitat kopieren: PDF-Seite → gedruckte Seitenzahl
+  const druckSeite = n => { const k = b.seitenkarte && Object.keys(b.seitenkarte).find(x => b.seitenkarte[x] === n && /^\d+$/.test(x)); return k ? +k : n - (b.versatz || 0); };
+  const zitat = n => ({ k: APA.kurzBuch(b), seite: druckSeite(n) });
+  const o = { seiten, titel: b.titel, angabe: ref ? (b.material?.[ref] != null ? ref : "S. " + bereich) : "", schluessel: "buch:" + id, el, zitat };
   const datei = await pdfHole("buch", id);
   if (datei) { pdfZeigen({ ...o, datei }); return; }
   if (b.web) { window.open(b.pdf, "_blank", "noopener"); return; }
@@ -1403,7 +1407,8 @@ function zsThemenChips(a, ohne) {
 async function zsOeffne(heftId, seite, el, pdfSeite) {
   const h = Z.hefte.find(x => x.id === heftId); if (!h) return;
   const datei = await pdfHole("heft", h.id);
-  if (datei) { pdfZeigen({ datei, seiten: [pdfSeite || ((+seite || 1) + h.versatz)], titel: h.titel || h.name || "Heft", angabe: seite ? "S. " + seite : "", schluessel: "heft:" + h.id, el }); return; }
+  const zitat = n => { const s = n - (h.versatz || 0), a = h.artikel.filter(x => x.seite <= s).sort((x, y) => y.seite - x.seite)[0]; return a ? { k: APA.kurzArtikel(a, h), seite: s } : null; };
+  if (datei) { pdfZeigen({ datei, seiten: [pdfSeite || ((+seite || 1) + h.versatz)], titel: h.titel || h.name || "Heft", angabe: seite ? "S. " + seite : "", schluessel: "heft:" + h.id, el, zitat }); return; }
   if (h.drive) window.open(`https://drive.google.com/file/d/${h.drive}/view`, "_blank", "noopener");
 }
 async function zsZeige(heftId, seite) {

@@ -59,7 +59,9 @@ html.pl-auf{overflow:hidden}
 .pl-f{width:22px;height:22px;border-radius:50%;border:0;background:var(--f);cursor:pointer;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);position:relative;margin:0 1px}
 .pl-f:hover{transform:scale(1.12)}
 .pl-wahl .pl-k{width:30px;height:30px}
-.pl-wahl .pl-k[data-w=zettel]{margin-left:4px;border-left:1px solid var(--linie,#e6e2da);border-radius:0 8px 8px 0}
+.pl-wahl .pl-k[data-w=zitat]{margin-left:4px;border-left:1px solid var(--linie,#e6e2da);border-radius:0 8px 8px 0}
+.pl-wahl .pl-k[data-w=zitat] svg{fill:currentColor;stroke:none;width:17px;height:17px}
+.pl-wahl .pl-k.ok{color:var(--akzent)}.pl-wahl .pl-k.ok svg{fill:none;stroke:currentColor;stroke-width:2.2}
 .pl-wahl:not(.mit-weg) [data-w=weg]{display:none}
 .pl-wahl [data-tip]::after{top:auto;bottom:calc(100% + 6px)}
 .pl-druck{position:fixed;width:1px;height:1px;left:-9999px;border:0}
