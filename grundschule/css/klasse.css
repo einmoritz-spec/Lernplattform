@@ -156,10 +156,8 @@ body.kw-voll .kw-t-uhr{height:min(calc(100dvh - 2 * var(--kw-pad)),52vw)}
 .kw-t-s1{stop-color:color-mix(in srgb,var(--tf) 7%,var(--karte))}.kw-t-s2{stop-color:color-mix(in srgb,var(--tf) 13%,var(--karte))}
 .kw-t-rest{fill:url(#kwTVerlauf);transition:fill .6s}
 .kw-t-v1{stop-color:color-mix(in srgb,var(--tf) 78%,#fff);transition:stop-color .6s}.kw-t-v2{stop-color:var(--tf);transition:stop-color .6s}
-.kw-t-zone{fill:none;stroke-width:4.6;stroke-linecap:butt;opacity:.9}
-.kw-t-zone.gelb{stroke:#f2b52b}.kw-t-zone.rot{stroke:#ec5a48}
-.zone-gelb .kw-t-v1{stop-color:#f9d982}.zone-gelb .kw-t-v2{stop-color:#f2b52b}
-.zone-rot .kw-t-v1{stop-color:#f7a092}.zone-rot .kw-t-v2{stop-color:#ec5a48}
+.kw-t-rest.gelb{fill:url(#kwTGelb)}
+.kw-t-rest.rot{fill:url(#kwTRot)}
 .kw-t-zeiger{stroke:color-mix(in srgb,var(--tf) 55%,#14181f);stroke-width:2.2;stroke-linecap:round}
 .zone-gelb .kw-t-zeiger,.zone-gelb .kw-t-kappe-punkt{stroke:#8a5f00;fill:#8a5f00}
 .zone-rot .kw-t-zeiger,.zone-rot .kw-t-kappe-punkt{stroke:#9b2a1d;fill:#9b2a1d}

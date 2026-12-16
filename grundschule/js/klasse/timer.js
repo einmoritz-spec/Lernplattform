@@ -13,6 +13,13 @@
   const C = 120, R_FL = 80, R_ST = 86;
   const pt = (r, a) => { a = (a - 90) * Math.PI / 180; return [C + r * Math.cos(a), C + r * Math.sin(a)]; };
   const f1 = n => n.toFixed(2);
+  /* Kreisausschnitt von a0 bis a1 (Anteile, 0 = oben, im Uhrzeigersinn) */
+  function teil(a0, a1, kl, r = R_FL) {
+    if (a1 - a0 <= 0.0005) return "";
+    if (a0 <= 0 && a1 >= .9995) return `<circle cx="${C}" cy="${C}" r="${r}" class="${kl}"/>`;
+    const [x0, y0] = pt(r, a0 * 360), [x1, y1] = pt(r, Math.min(.9999, a1) * 360);
+    return `<path class="${kl}" d="M${C} ${C}L${f1(x0)} ${f1(y0)}A${r} ${r} 0 ${a1 - a0 > .5 ? 1 : 0} 1 ${f1(x1)} ${f1(y1)}Z"/>`;
+  }
   function sektor(anteil, r = R_FL) {
     if (anteil <= 0.0005) return "";
     if (anteil >= .9995) return `<circle cx="${C}" cy="${C}" r="${r}" class="kw-t-rest"/>`;
@@ -41,11 +48,6 @@
     if (T.modus !== "ab" || !E().warnen || T.fertig || (!T.laeuft && T.rest === T.dauer)) return "";
     const z = zonen(), r = restMs(); return r <= z.rot ? "rot" : r <= z.gelb ? "gelb" : "";
   }
-  function bogen(von, bis, r, kl) { // von/bis als Anteil am Zifferblatt (0 = oben, im Uhrzeigersinn)
-    if (bis - von <= 0.0005) return "";
-    const [x1, y1] = pt(r, von * 360), [x2, y2] = pt(r, Math.min(.9999, bis) * 360);
-    return `<path d="M${f1(x1)} ${f1(y1)}A${r} ${r} 0 ${bis - von > .5 ? 1 : 0} 1 ${f1(x2)} ${f1(y2)}" class="${kl}"/>`;
-  }
   function restMs() { return T.laeuft || T.fertig || T.rest !== T.dauer ? T.rest : T.dauer; }
   /* Zeiger an der Kante der Fläche: schlank, mit Gegengewicht; zum Einstellen ein kleiner Griff am Rand */
   function zeiger(grad, griff) {
@@ -58,8 +60,11 @@
     let innen = "";
     if (ab) {
       const anteil = Math.min(1, restMs() / (max * 60e3));
-      innen = sektor(anteil) + (T.fertig ? "" : zeiger(anteil * 360, !T.laeuft));
-      if (E().warnen) { const z = zonen(), g = max * 60e3; innen = bogen(0, z.rot / g, R_FL + 3, "kw-t-zone rot") + bogen(z.rot / g, z.gelb / g, R_FL + 3, "kw-t-zone gelb") + innen; }
+      /* erst wenn die Zeit in der gelben Zone ist: Restfläche innen geteilt in Gelb und (letzter Teil) Rot */
+      const zn = zone(), g = max * 60e3;
+      if (zn) { const z = zonen(); innen = teil(0, Math.min(anteil, z.rot / g), "kw-t-rest rot") + teil(z.rot / g, anteil, "kw-t-rest gelb"); }
+      else innen = sektor(anteil);
+      innen += T.fertig ? "" : zeiger(anteil * 360, !T.laeuft);
     } else {
       const s = (T.gelaufen / 1000) % 60;
       innen = sektor(s / 60) + zeiger(s * 6, false);
@@ -70,6 +75,8 @@
         <radialGradient id="kwTVerlauf" cx="50%" cy="50%" r="50%"><stop offset="0" class="kw-t-v1"/><stop offset="1" class="kw-t-v2"/></radialGradient>
         <radialGradient id="kwTSpur" cx="50%" cy="50%" r="50%"><stop offset=".86" class="kw-t-s1"/><stop offset="1" class="kw-t-s2"/></radialGradient>
         <linearGradient id="kwTRand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="kw-t-r1"/><stop offset="1" class="kw-t-r2"/></linearGradient>
+        <radialGradient id="kwTGelb" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f9d982"/><stop offset="1" stop-color="#f2b52b"/></radialGradient>
+        <radialGradient id="kwTRot" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f7a092"/><stop offset="1" stop-color="#ec5a48"/></radialGradient>
         <radialGradient id="kwTKappe" cx="40%" cy="35%" r="70%"><stop offset="0" class="kw-t-k1"/><stop offset="1" class="kw-t-k2"/></radialGradient>
       </defs>
       <circle cx="${C}" cy="${C}" r="117" class="kw-t-rand"/>
