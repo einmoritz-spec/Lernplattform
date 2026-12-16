@@ -348,7 +348,7 @@ async function zeigeThema(fach, id) {
   const quellen = () => themaQuellen(t, id, abschnitte, aufgaben, [...lpRefs, ...kmkRefs, ...prRefs]);
   if (!quellen().length) $("#quellenKnopf").parentNode.remove();
   else $("#quellenKnopf").onclick = () => quellenAuf(t.titel, quellen());
-  $("#tafelKnopf").onclick = () => window.Tafel?.auf(t);
+  $("#tafelKnopf").onclick = () => window.Tafel?.auf({ ...t, fach, id });
   $("#merkKnopf").onclick = e => {
     const i = Z.merk.indexOf(key);
     i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1);
@@ -1489,7 +1489,7 @@ addEventListener("hashchange", e => {
   const alt = new URL(e.oldURL).hash, neu = location.hash;
   if (/^#\/klasse/.test(neu) && !/^#\/klasse/.test(alt)) try { sessionStorage.setItem("gsp.kwZurueck", alt || "#/"); } catch { }
 });
-const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "aktiv", "blatt", "raster", "liste", "stift"];
+const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "aktiv", "blatt", "thema", "raster", "liste", "stift"];
 let klasseLaden = null;
 function klasseVorbereiten() {
   return klasseLaden ||= (async () => {

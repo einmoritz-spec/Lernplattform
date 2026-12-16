@@ -3796,7 +3796,7 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
       ${itemZiel ? `<button data-km="item" class="gefahr">${IC.muell}<span>Dieses Element entfernen</span></button><hr>` : ""}
       ${b?.tx && Object.values(b.tx).some(v => v.t != null) ? `<button data-km="texte">${IC.rueck}<span>Geänderte Texte zurücksetzen</span></button>` : ""}
       ${planerZiel(b)?.[0] ? `<hr><button data-km="planer">${IC.kategorie}<span>Im Planer bearbeiten</span><kbd>Doppelklick</kbd></button>` : ""}
-      <hr><button data-km="merken">${IC.sichern}<span>Als eigenen Baustein speichern</span></button><button data-km="kopie">${IC.kopie}<span>Duplizieren</span><kbd>Strg+D</kbd></button><button data-km="hoch">${IC.hoch}<span>Nach oben</span><kbd>Alt+↑</kbd></button><button data-km="runter">${IC.runter}<span>Nach unten</span><kbd>Alt+↓</kbd></button><button data-km="loeschen" class="gefahr">${IC.muell}<span>Löschen</span><kbd>Entf</kbd></button></div>`}`;
+      <hr>${document.body.classList.contains("nur-ab") || geteilt ? "" : `<button data-km="tafel">${svgP("M3 4h18v12H3zM8 20l4-4 4 4")}<span>An die Tafel</span></button>`}<button data-km="merken">${IC.sichern}<span>Als eigenen Baustein speichern</span></button><button data-km="kopie">${IC.kopie}<span>Duplizieren</span><kbd>Strg+D</kbd></button><button data-km="hoch">${IC.hoch}<span>Nach oben</span><kbd>Alt+↑</kbd></button><button data-km="runter">${IC.runter}<span>Nach unten</span><kbd>Alt+↓</kbd></button><button data-km="loeschen" class="gefahr">${IC.muell}<span>Löschen</span><kbd>Entf</kbd></button></div>`}`;
   document.body.appendChild(pop);
   pop.style.left = Math.max(8, Math.min(innerWidth - pop.offsetWidth - 8, x)) + "px";
   pop.style.top = Math.max(8, Math.min(innerHeight - pop.offsetHeight - 8, y)) + "px";
@@ -3819,6 +3819,7 @@ function menueOeffnen(x, y, tr, zone, imText, mehrfach) {
     else if (km === "weg") formatAnwenden("weg");
     else if (km === "ganz") { textZiel = null; mehr = { bs: new Set([id]), tx: new Map() }; mehrMarken(); fmtZustand(); }
     else if (km === "alles") allesMarkieren();
+    else if (km === "tafel") zurTafel(id);
     else if (km === "merken") bausteinMerken(id);
     else if (km === "planer") planerFuer(doc.bs.find(x => x.id === id));
     else if (km === "mloeschen") entferneMehr();
@@ -4371,9 +4372,9 @@ function seitenFuer(art) {
   return { svgs: out, dims, W: L1.W, H: L1.H };
 }
 /* „An die Tafel“: Blatt (oder gewählte Aufgabe) im Tafeltool zeigen – Werkzeug Arbeitsblatt der aktiven Klasse (js/klasse/blatt.js liest einst „blatt“) */
-function zurTafel() {
+function zurTafel(bausteinId) {
   ABSpeicher.speichere(doc);
-  const b = selBaustein(), bId = b && !B[b.typ]?.umbruch && !b.frei ? b.id : "";
+  const b = bausteinId ? doc.bs.find(x => x.id === bausteinId) : selBaustein(), bId = b && !B[b.typ]?.umbruch && !b.frei ? b.id : "";
   let seite = 0;
   if (!bId) { const m = $$(".ab-seite").map(x => [x, x.getBoundingClientRect()]).find(([, r]) => r.bottom > innerHeight * .35); seite = m ? +m[0].dataset.seite || 0 : 0; }
   const neu = { doc: doc.id, b: bId, seite, zoom: "" };

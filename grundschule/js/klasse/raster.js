@@ -103,7 +103,9 @@
   /* Werkzeug eines Feldes wechseln; ein schon gezeigtes Werkzeug tauscht den Platz */
   function wahl(knopf, i) {
     const e = E();
-    KL.pop(knopf, `<div class="kw-fw-liste">${waehlbar().map(w => `<button data-w="${w}" class="${e.felder[i] === w ? "an" : ""}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${esc(W[w].name)}</span>${e.felder.includes(w) && e.felder[i] !== w ? `<small>${W[w].mehrfach ? "noch eins" : "tauschen"}</small>` : ""}</button>`).join("")}</div>`, p => {
+    const INHALT = new Set(["aktiv", "blatt", "thema"]), knopfHtml = w => `<button data-w="${w}" class="${e.felder[i] === w ? "an" : ""}">${ic(W[w].ic || "M4 4h16v16H4z")}<span>${esc(W[w].name)}</span>${e.felder.includes(w) && e.felder[i] !== w ? `<small>${W[w].mehrfach ? "noch eins" : "tauschen"}</small>` : ""}</button>`;
+    const gruppe = (n, l) => l.length ? `<div class="kw-fw-gruppe">${n}</div>${l.map(knopfHtml).join("")}` : "";
+    KL.pop(knopf, `<div class="kw-fw-liste">${gruppe("Werkzeuge", waehlbar().filter(w => !INHALT.has(w)))}${gruppe("Inhalte", waehlbar().filter(w => INHALT.has(w)))}</div>`, p => {
       p.classList.add("kw-fw-pop");
       p.onclick = ev => {
         const b = ev.target.closest("[data-w]"); if (!b) return;
@@ -114,13 +116,51 @@
     });
   }
 
+  /* Tafelbilder: die ganze Anordnung samt Inhalt der Felder (Blatt, Thema, Aktivierung …) je Klasse unter einem Namen sichern
+     und mit einem Tipp wieder aufrufen. Liegen in einst „tafelbilder“ – gehen beim Teilen „mit Einrichtung“ mit. */
+  const TB = () => einst("tafelbilder", { liste: [] });
+  const feldSchluessel = felder => [...new Set(felder.map((w, i) => { const n = felder.slice(0, i).filter(x => x === w).length; return n ? w + (n + 1) : w; }))];
+  const kopie = o => JSON.parse(JSON.stringify(o ?? {}));
+  function tbSichern(name) {
+    const e = E(), felder = belegung(e), ein = {};
+    feldSchluessel(felder).forEach(k => { ein[k] = kopie(einst(k, {})); });
+    TB().liste.push({ id: Math.random().toString(36).slice(2, 9), name, art: e.art, felder, teil: kopie(e.teil?.[e.art] || null), einst: ein });
+    speichern();
+  }
+  function tbLaden(id) {
+    const t = TB().liste.find(x => x.id === id); if (!t) return;
+    const e = E(); e.art = t.art; e.felder = [...t.felder];
+    if (t.teil) (e.teil ||= {})[t.art] = kopie(t.teil); else if (e.teil) delete e.teil[t.art];
+    for (const [k, v] of Object.entries(t.einst || {})) { const o = einst(k, {}); Object.keys(o).forEach(x => delete o[x]); Object.assign(o, kopie(v)); }
+    speichern(); $(".kw-pop")?.remove();
+    if (KL.aktiv === "raster" && el) { zeichne(); dispatchEvent(new Event("resize")); } else location.hash = "#/klasse/raster";
+  }
+  const tbHtml = () => { const l = TB().liste; return `<div class="kw-pop-titel kw-tb-titel">Tafelbilder</div><div class="kw-tb-liste">
+    ${l.map(t => `<span class="kw-tb"><button data-tb="${t.id}" data-tip="${esc(ARTEN[t.art]?.name || "")}">${esc(t.name)}</button><button data-tbx="${t.id}" aria-label="Löschen" data-tip="Löschen">${ic("M6 6l12 12M18 6 6 18")}</button></span>`).join("")}
+    <button class="kw-tb-neu" data-tbneu>${ic("M12 5v14M5 12h14")}${l.length ? "Sichern" : "Aktuelle Tafel sichern"}</button></div>`; };
+
   /* Auswahl der Anordnung (Knopf in der oberen Leiste) */
   KL.rasterWahl = knopf => {
     const e = E();
     KL.pop(knopf, `<div class="kw-pop-titel">Anordnung</div><div class="kw-ra-arten">${Object.entries(ARTEN).map(([k, a]) =>
-      `<button data-a="${k}" class="${e.art === k ? "an" : ""}"><svg viewBox="0 0 24 24" aria-hidden="true">${a.bild}</svg><span>${a.name}</span></button>`).join("")}</div>`, p => {
+      `<button data-a="${k}" class="${e.art === k ? "an" : ""}"><svg viewBox="0 0 24 24" aria-hidden="true">${a.bild}</svg><span>${a.name}</span></button>`).join("")}</div>
+      <div class="kw-tb-box">${tbHtml()}</div>`, p => {
       p.classList.add("kw-ra-pop");
-      p.onclick = ev => { const b = ev.target.closest("[data-a]"); if (!b) return; e.art = b.dataset.a; speichern(); p.remove(); zeichne(); };
+      const neu = () => { $(".kw-tb-box", p).innerHTML = tbHtml(); };
+      p.onclick = ev => {
+        const b = ev.target.closest("[data-a]");
+        if (b) { e.art = b.dataset.a; speichern(); p.remove(); if (KL.aktiv === "raster" && el) zeichne(); else location.hash = "#/klasse/raster"; return; }
+        const t = ev.target.closest("[data-tb]"); if (t) return tbLaden(t.dataset.tb);
+        const x = ev.target.closest("[data-tbx]"); if (x) { const l = TB().liste; l.splice(l.findIndex(y => y.id === x.dataset.tbx), 1); speichern(); return neu(); }
+        if (ev.target.closest("[data-tbneu]")) {
+          const k = ev.target.closest("[data-tbneu]"), f = document.createElement("input");
+          f.className = "kw-tb-name"; f.value = "Tafelbild " + (TB().liste.length + 1); f.maxLength = 40;
+          k.replaceWith(f); f.focus(); f.select();
+          let fertigt = false; const fertig = ok => { if (fertigt) return; fertigt = true; if (ok && f.value.trim()) tbSichern(f.value.trim()); neu(); };
+          f.onkeydown = ev2 => { ev2.stopPropagation(); if (ev2.key === "Enter") fertig(true); if (ev2.key === "Escape") fertig(false); };
+          f.onblur = () => fertig(true);
+        }
+      };
     });
   };
   KL.rasterBild = () => { const a = ARTEN[E().art] || ARTEN.zwei; return `<svg viewBox="0 0 24 24" aria-hidden="true" class="voll">${a.bild}</svg>`; };
