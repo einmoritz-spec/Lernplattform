@@ -103,6 +103,7 @@ baustein("kurzaufgaben", {
   such: "kurzaufgaben mach mit grammatik duden wortarten satzlehre wortfamilien wortfelder vokale konsonanten doppellaute",
   ic: "M5 5h3M10 5h9M5 11h3M10 11h9M5 17h3M10 17h9",
   neu: () => ({ ids: ["1-2"], sterne: true, z: "auto", form: "liste", anzahl: 6, herkunft: HERKUNFT }),
+  blatt: b => b.form === "karten" ? AB.BOGEN_BLATT() : null,
   gen,
   stufen: { leicht: { stufeSt: 1 }, mittel: { stufeSt: 2 }, knifflig: { stufeSt: 3 } },
   f: [
@@ -120,19 +121,15 @@ baustein("kurzaufgaben", {
   render(d, c) {
     const as = liste(d);
     if (!as.length) return { h: c.size * PT * 1.4, svg: txt(0, c.size * PT, "Keine Aufgabe gewählt.", { fam: c.fam, size: c.size, farbe: FARBE.grau }) };
-    const nn = c.nr ? AB.nummer(c.nr, c) : null, x0 = nn ? nn.w : 0, mehr = as.length > 1;
+    const nn = c.nr && d.form !== "karten" ? AB.nummer(c.nr, c) : null, x0 = nn ? nn.w : 0, mehr = as.length > 1;
     let y = 0, svg = nn ? nn.svg : "";
     const br = [];
     if (d.form === "karten") {
-      // Aufgabenkarten: zwei Spalten, gestrichelte Schnittlinien, jede Karte so hoch wie die höchste ihrer Reihe
-      const sp = 2, pad = 3, kw = (c.w - x0) / sp;
-      for (let i = 0; i < as.length; i += sp) {
-        const reihe = as.slice(i, i + sp).map((a, k) => ({ k, r: aufgabe(a, d, c, x0 + k * kw + pad, kw - 2 * pad, y + pad, mehr ? String(i + k + 1) : "") }));
-        const h = Math.max(...reihe.map(x => x.r.h)) + 2 * pad;
-        reihe.forEach(x => { svg += S.rect(x0 + x.k * kw, y, kw, h, { strich: "1.6 1.2", d: .3, farbe: FARBE.grau }) + x.r.svg; });
-        y += h; br.push(y);
-      }
-      return { h: y, svg, br };
+      /* Aufgabenkarten als Ausschneidebogen auf dem Papierraster (nur innen schneiden): zwei Spalten, alle Karten gleich groß */
+      const pad = 3, bw = AB.bogenKasten(c, d, 2, 1).w, B0 = AB.bogen(c, d);
+      const hoch = Math.max(...as.map((a, i) => aufgabe(a, d, c, 0, bw - 2 * pad, 0, mehr ? String(i + 1) : "").h)) + 2 * pad + (d.herkunft && !d.herkunftAus ? 3.4 : 0);
+      const zeilen = Math.max(1, Math.floor((B0.ok ? B0.H : B0.Hc) / (hoch + (B0.ok ? 2 * B0.m : 6))));
+      return AB.kartenBogen(c, d, 2, zeilen, as.length, (i, w, h) => { const r = aufgabe(as[i], d, c, pad, w - 2 * pad, pad, mehr ? String(i + 1) : ""); return r.svg; });
     }
     as.forEach((a, i) => {
       if (i) y += c.size * PT * .9;

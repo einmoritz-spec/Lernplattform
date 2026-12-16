@@ -75,10 +75,10 @@ const MODI = [
   ["bildwahl", "Richtiges Bild einkreisen", "Lies das Wort. Kreise das passende Bild ein.", "einkreisen", "M3 12a5 4 0 1 0 10 0 5 4 0 0 0-10 0M15 9h6v6h-6z"],
   ["wortwahl", "Richtiges Wort ankreuzen", "Wie heißt das? Kreuze das richtige Wort an.", "ankreuzen", "M3 5h7v7H3zM13 5h3v3h-3zM13 11h3v3h-3zM13 17h3v3h-3zM18 6.5h3M18 12.5h3M18 18.5h3"],
   ["luecke", "Fehlende Buchstaben", "Setze die fehlenden Buchstaben ein.", "schreiben", "M3 4h8v8H3zM3 18h3M8 18h2M12 18h3M17 18h4"],
-  ["karten", "Kärtchen zum Ausschneiden", "Schneide die Karten aus.", "schneiden", "M3 4h8v8H3zM13 4h8v8h-8zM3 14h8v6H3zM13 14h8v6h-8z"],
+  ["karten", "Kärtchen zum Ausschneiden", "", "schneiden", "M3 4h8v8H3zM13 4h8v8h-8zM3 14h8v6H3zM13 14h8v6h-8z"],
 ];
 const MODUS = Object.fromEntries(MODI.map(m => [m[0], m]));
-const ANW = MODI.map(m => m[2]);
+const ANW = [...MODI.map(m => m[2]).filter(Boolean), "Schneide die Karten aus."];   // frühere Voreinstellung der Kärtchen
 const SYMS = MODI.map(m => m[3]);
 const STD_GR = { verbinden: 20, wofuer: 18, beschriften: 30, zeichnen: 34, bildwahl: 22, wortwahl: 22, luecke: 28, karten: 42 };
 const passt = d => it => d.modus !== "wofuer" || it.z;
@@ -138,6 +138,7 @@ const SP = { t: "wahl", k: "spalten", l: "Pro Zeile", wenn: d => !["verbinden", 
 const ist = (...m) => d => m.includes(d.modus);
 
 baustein("bildwort", {
+  blatt: b => b.modus === "karten" ? AB.BOGEN_BLATT(6) : null,
   name: "Bild und Wort", kat: "sache", versteckt: true, such: "bild wort bilder verbinden beschriften zeichnen malen einkreisen ankreuzen memory kärtchen karten gartengeräte garten werkzeug wortschatz bildkarten",
   ic: "M3 4h8v8H3zM5.5 9.5l1.5-2 2 2.5M14 6h7M14 9h5M3 16h18M3 20h12",
   neu: () => ({ anw: ANW[0], sym: ["verbinden"], satz: "gartengeraete", modus: "verbinden", n: 6, items: [], fest: false, artikel: false, speicher: true, luecken: "vokale", kart: "paare", gr: 0, gross: "normal",
@@ -337,29 +338,31 @@ const R = {
     for (let r = 0; r < G.zeilen; r++) br.push(y0 + r * (zh + 6) + zh);
     return { h: y0 + G.zeilen * (zh + 6) - 6, svg, br };
   },
+  /* Ausschneidebogen auf dem Papierraster (nur innen schneiden): Karten etwa so groß wie „Bildgröße“, Zellen etwa quadratisch */
   karten(d, c, l, g, src) {
-    const sp = +d.spalten || Math.max(1, Math.floor(c.w / g)), k = +d.spalten ? c.w / sp : g, x0 = (c.w - sp * k) / 2, o = { fam: c.fam, size: Math.min(c.size * 1.35, k * .9) };
+    const B0 = AB.bogen(c, d), Wt = B0.ok ? B0.W : c.w, Ht = B0.ok ? B0.H : B0.Hc, rand = B0.ok ? 2 * B0.m : 6;
+    const sp = +d.spalten || Math.max(1, Math.round(Wt / (g + rand))), zeilen = Math.max(1, Math.round(Ht / (Wt / sp)));
+    const K = AB.bogenKasten(c, d, sp, zeilen), k = Math.min(K.w, K.h), o = { fam: c.fam, size: Math.min(c.size * 1.35, k * .9) };
     const karten = d.kart === "paare" ? l.flatMap((it, i) => [{ it, i, bild: true }, { it, i, wort: true }]) : l.map((it, i) => ({ it, i, bild: true, mit: d.kart === "mitwort" }));
-    const zeilen = Math.ceil(karten.length / sp), passend = (t, rand) => Math.min(o.size, (k - rand) / Math.max(1, txtBreite(t, { ...o, size: 1 })));
-    let svg = ""; const br = [];
-    karten.forEach((ka, n) => {
-      const x = x0 + (n % sp) * k, y = Math.floor(n / sp) * k, t = W(ka.it, d);
-      svg += hit(ka.i, x, y, k, k);
-      if (ka.bild) { const bg = ka.mit ? k * .62 : k * .78; svg += bild(src(ka.it), x + (k - bg) / 2, y + (ka.mit ? k * .08 : (k - bg) / 2), bg); if (ka.mit) svg += txt(x + k / 2, y + k * .9, t, { ...o, size: passend(t, 8), anchor: "mitte" }); }
+    const passend = (t, rand) => Math.min(o.size, (k - rand) / Math.max(1, txtBreite(t, { ...o, size: 1 })));
+    /* eine Schriftgröße für alle Karten des Bogens: lange Namen dürfen zweizeilig werden, alle übrigen richten sich nach dem kleinsten */
+    const wortWahl = t => { const sz = passend(t, 9); let wahl = { z: [t], g: sz };
+      if (sz < o.size * .75) for (const z of zeilenTeilen(t)) { const g2 = Math.min(...z.map(x2 => passend(x2, 9)), (k - 8) / ((z.length * 1.2 + .1) * PT)); if (g2 > wahl.g * 1.1) wahl = { z, g: g2 }; }
+      return wahl; };
+    const gWort = Math.min(o.size, ...karten.filter(ka => ka.wort).map(ka => wortWahl(W(ka.it, d)).g));
+    const gMit = Math.min(o.size, ...karten.filter(ka => ka.mit).map(ka => passend(W(ka.it, d), 8)));
+    return AB.kartenBogen(c, d, sp, zeilen, karten.length, (n, w, h) => {
+      const ka = karten[n], x = (w - k) / 2, y = (h - k) / 2, t = W(ka.it, d);
+      let svg = hit(ka.i, x, y, k, k);
+      if (ka.bild) { const bg = ka.mit ? k * .62 : k * .78; svg += bild(src(ka.it), x + (k - bg) / 2, y + (ka.mit ? k * .08 : (k - bg) / 2), bg); if (ka.mit) svg += txt(x + k / 2, y + k * .9, t, { ...o, size: gMit, anchor: "mitte" }); }
       else {
         /* lange Namen (z. B. „Gestreifte Guatemala-Vogelspinne“) lieber auf zwei Zeilen als winzig */
-        const sz = passend(t, 9);
-        let wahl = { z: [t], g: sz };
-        if (sz < o.size * .75) for (const z of zeilenTeilen(t)) { const g = Math.min(...z.map(x => passend(x, 9)), (k - 8) / ((z.length * 1.2 + .1) * PT)); if (g > wahl.g * 1.1) wahl = { z, g }; }
+        const wahl = wortWahl(t); wahl.g = Math.min(wahl.g, gWort);
         const zh = wahl.g * PT * 1.2, y0 = y + k / 2 - (wahl.z.length - 1) * zh / 2 + wahl.g * PT * .35;
         wahl.z.forEach((z, j) => { svg += txt(x + k / 2, y0 + j * zh, z, { ...o, size: wahl.g, anchor: "mitte" }); });
       }
+      return svg;
     });
-    const n = karten.length, voll = n % sp || sp, st = { strich: "1.5 1", d: .3, farbe: FARBE.grau };
-    for (let z = 0; z <= zeilen; z++) { const bisSp = z === zeilen ? voll : z === 0 ? Math.min(sp, n) : sp; svg += S.linie(x0, z * k, x0 + bisSp * k, z * k, st); }
-    for (let s2 = 0; s2 <= Math.min(sp, n); s2++) { const tief = s2 <= voll ? zeilen : zeilen - 1; svg += S.linie(x0 + s2 * k, 0, x0 + s2 * k, tief * k, st); }
-    for (let z = 0; z < zeilen; z++) br.push((z + 1) * k);
-    return { h: zeilen * k, svg, br };
   },
 };
 AB.lueckenVon = lueckenVon;
