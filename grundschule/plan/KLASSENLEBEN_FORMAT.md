@@ -81,3 +81,7 @@ Detailkarte legt der Knopf „Ins Tafeltool legen“ den Eintrag direkt dorthin.
 Für neue Einträge heißt das: Kinderregeln und, wo es etwas zu zeigen gibt, ein eigenes Tafel-Werkzeug gehören von Anfang an dazu;
 Bilder und Symbole werden so lange nachgebessert, bis Kinder sie ohne Erklärung verstehen. Die Tafelansicht muss auch verkleinert
 im Feld funktionieren (keine festen Pixelmaße, Bedienung nur in `.klt-oben`/`.klt-unten`).
+
+## Spielanleitung zum Drucken (seit 16. Dez. 2026)
+- Jedes Spiel in `spiele.md` (oder mit `auch: spiele/…`) mit „Für die Kinder“ erscheint automatisch im Arbeitsblatt-Baustein „Spielanleitung“ (Material › Klassenleben; ganz/halb/Viertel) und bekommt im Klassenleben den Knopf „Anleitung aufs Arbeitsblatt“. Die Daten schreibt `tools/klassenleben.py` nach `js/blatt/klassenleben-karten.js`.
+- Titel und Sätze aus „Für die Kinder“ müssen übersetzt werden: `python3 tools/sprachen_pruefen.py` zeigt fehlende Sätze, Übersetzungen in `js/blatt/sprachen-neu2.js` ergänzen.
