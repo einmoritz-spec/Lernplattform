@@ -2170,5 +2170,161 @@
  "flh:2": {
   "titel": "Blitzlesen: In jedem Satz ist ein Wort zu viel",
   "bild": "bilder/material/flh-2.webp"
+ },
+ "mia4:1": {
+  "titel": "Der Mal-Bus: So rechnest du",
+  "bild": "bilder/material/mia4-1.webp"
+ },
+ "mia4:2": {
+  "titel": "Es startet einfach",
+  "bild": "bilder/material/mia4-2-1.webp",
+  "bilder": [
+   "bilder/material/mia4-2-1.webp",
+   "bilder/material/mia4-2-2.webp"
+  ]
+ },
+ "mia4:3": {
+  "titel": "Nun anders herum!",
+  "bild": "bilder/material/mia4-3-1.webp",
+  "bilder": [
+   "bilder/material/mia4-3-1.webp",
+   "bilder/material/mia4-3-2.webp"
+  ]
+ },
+ "mia4:4": {
+  "titel": "Kreuz und quer",
+  "bild": "bilder/material/mia4-4-1.webp",
+  "bilder": [
+   "bilder/material/mia4-4-1.webp",
+   "bilder/material/mia4-4-2.webp"
+  ]
+ },
+ "mia4:5": {
+  "titel": "Kreuz und quer – aber schwer",
+  "bild": "bilder/material/mia4-5-1.webp",
+  "bilder": [
+   "bilder/material/mia4-5-1.webp",
+   "bilder/material/mia4-5-2.webp"
+  ]
+ },
+ "mia4:6": {
+  "titel": "Zahlen verloren",
+  "bild": "bilder/material/mia4-6-1.webp",
+  "bilder": [
+   "bilder/material/mia4-6-1.webp",
+   "bilder/material/mia4-6-2.webp"
+  ]
+ },
+ "mia4:7": {
+  "titel": "Noch mehr Zahlen verloren",
+  "bild": "bilder/material/mia4-7-1.webp",
+  "bilder": [
+   "bilder/material/mia4-7-1.webp",
+   "bilder/material/mia4-7-2.webp",
+   "bilder/material/mia4-7-3.webp"
+  ]
+ },
+ "mia3:1": {
+  "titel": "Plus und Mal",
+  "bild": "bilder/material/mia3-1.webp"
+ },
+ "mia3:2": {
+  "titel": "Einmaleins mit Zehnerzahlen (20 und 40 bis 80 und 90)",
+  "bild": "bilder/material/mia3-2-1.webp",
+  "bilder": [
+   "bilder/material/mia3-2-1.webp",
+   "bilder/material/mia3-2-2.webp",
+   "bilder/material/mia3-2-3.webp",
+   "bilder/material/mia3-2-4.webp"
+  ]
+ },
+ "mia3:3": {
+  "titel": "Gemischte Busse",
+  "bild": "bilder/material/mia3-3.webp"
+ },
+ "mia3:4": {
+  "titel": "Erst klein, dann groß",
+  "bild": "bilder/material/mia3-4-1.webp",
+  "bilder": [
+   "bilder/material/mia3-4-1.webp",
+   "bilder/material/mia3-4-2.webp"
+  ]
+ },
+ "mia3:5": {
+  "titel": "Setze fort",
+  "bild": "bilder/material/mia3-5.webp"
+ },
+ "mia1:1": {
+  "titel": "Kannst du die Reihe? (2er- und 4er-Reihe)",
+  "bild": "bilder/material/mia1-1-1.webp",
+  "bilder": [
+   "bilder/material/mia1-1-1.webp",
+   "bilder/material/mia1-1-2.webp"
+  ]
+ },
+ "mia1:2": {
+  "titel": "Finde die Aufgabe, Punktebilder",
+  "bild": "bilder/material/mia1-2-1.webp",
+  "bilder": [
+   "bilder/material/mia1-2-1.webp",
+   "bilder/material/mia1-2-2.webp",
+   "bilder/material/mia1-2-3.webp"
+  ]
+ },
+ "mia1:3": {
+  "titel": "Tauschaufgaben und Nachbaraufgaben",
+  "bild": "bilder/material/mia1-3-1.webp",
+  "bilder": [
+   "bilder/material/mia1-3-1.webp",
+   "bilder/material/mia1-3-2.webp"
+  ]
+ },
+ "mia1:4": {
+  "titel": "Geteilt rechnen und Umkehraufgaben",
+  "bild": "bilder/material/mia1-4-1.webp",
+  "bilder": [
+   "bilder/material/mia1-4-1.webp",
+   "bilder/material/mia1-4-2.webp",
+   "bilder/material/mia1-4-3.webp"
+  ]
+ },
+ "mia1:5": {
+  "titel": "Verwandte Aufgaben",
+  "bild": "bilder/material/mia1-5-1.webp",
+  "bilder": [
+   "bilder/material/mia1-5-1.webp",
+   "bilder/material/mia1-5-2.webp",
+   "bilder/material/mia1-5-3.webp"
+  ]
+ },
+ "miag:1": {
+  "titel": "Geldbeträge aufschreiben",
+  "bild": "bilder/material/miag-1-1.webp",
+  "bilder": [
+   "bilder/material/miag-1-1.webp",
+   "bilder/material/miag-1-2.webp"
+  ]
+ },
+ "miag:2": {
+  "titel": "Geldbeträge ergänzen",
+  "bild": "bilder/material/miag-2.webp"
+ },
+ "miag:3": {
+  "titel": "Geldbeträge addieren und subtrahieren",
+  "bild": "bilder/material/miag-3-1.webp",
+  "bilder": [
+   "bilder/material/miag-3-1.webp",
+   "bilder/material/miag-3-2.webp",
+   "bilder/material/miag-3-3.webp",
+   "bilder/material/miag-3-4.webp"
+  ]
+ },
+ "miag:4": {
+  "titel": "Einkaufen mit Mia",
+  "bild": "bilder/material/miag-4-1.webp",
+  "bilder": [
+   "bilder/material/miag-4-1.webp",
+   "bilder/material/miag-4-2.webp"
+  ]
  }
 }

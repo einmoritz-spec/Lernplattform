@@ -8199,5 +8199,101 @@
       "76": 8,
       "77": 8
     }
+  },
+  {
+    "id": "mia1",
+    "kurz": "Mieze Mia: Mal mit 2 und 4",
+    "titel": "Mathe mit Mieze Mia – Mia rechnet Mal mit 2 und 4 (Arbeitsheft)",
+    "autoren": "Emrich, F.",
+    "verlag": "ZUM-Wiki (wiki.zum.de)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 15,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "literatur/mathe/mia1.pdf",
+    "lizenz": "CC BY-SA 4.0 · Florian Emrich (ZUM-Wiki) · Heftseiten in Lesereihenfolge; Druckfehler berichtigt",
+    "apa": {
+      "autoren": [
+        "Emrich, F."
+      ],
+      "ohneJahr": true,
+      "titel": "Mathe mit Mieze Mia: Mia rechnet Mal mit 2 und 4",
+      "zusatz": "Arbeitsheft",
+      "verlag": "ZUM-Wiki"
+    }
+  },
+  {
+    "id": "mia3",
+    "kurz": "Mieze Mia: Mal mit großen Zahlen",
+    "titel": "Mathe mit Mieze Mia – Mia rechnet Mal mit großen Zahlen (Arbeitsheft)",
+    "autoren": "Emrich, F.",
+    "verlag": "ZUM-Wiki (wiki.zum.de)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 11,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "literatur/mathe/mia3.pdf",
+    "lizenz": "CC BY-SA 4.0 · Florian Emrich (ZUM-Wiki) · Heftseiten in Lesereihenfolge; Druckfehler berichtigt",
+    "apa": {
+      "autoren": [
+        "Emrich, F."
+      ],
+      "ohneJahr": true,
+      "titel": "Mathe mit Mieze Mia: Mia rechnet Mal mit großen Zahlen",
+      "zusatz": "Arbeitsheft",
+      "verlag": "ZUM-Wiki"
+    }
+  },
+  {
+    "id": "mia4",
+    "kurz": "Mieze Mia: Mal-Bus 1",
+    "titel": "Mathe mit Mieze Mia – Mia fährt den Mal-Bus 1 (Arbeitsheft)",
+    "autoren": "Emrich, F.",
+    "verlag": "ZUM-Wiki (wiki.zum.de)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 15,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "literatur/mathe/mia4.pdf",
+    "lizenz": "CC BY-SA 4.0 · Florian Emrich (ZUM-Wiki) · Heftseiten in Lesereihenfolge; Druckfehler berichtigt",
+    "apa": {
+      "autoren": [
+        "Emrich, F."
+      ],
+      "ohneJahr": true,
+      "titel": "Mathe mit Mieze Mia: Mia fährt den Mal-Bus 1",
+      "zusatz": "Arbeitsheft",
+      "verlag": "ZUM-Wiki"
+    }
+  },
+  {
+    "id": "miag",
+    "kurz": "Mieze Mia: Rechnen mit Geld",
+    "titel": "Mathe mit Mieze Mia – Mia rechnet mit Geld (Arbeitsheft)",
+    "autoren": "Emrich, F.",
+    "verlag": "ZUM-Wiki (wiki.zum.de)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 11,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "literatur/mathe/miag.pdf",
+    "lizenz": "CC BY-SA 4.0 · Florian Emrich (ZUM-Wiki) · Heftseiten in Lesereihenfolge; Druckfehler berichtigt",
+    "apa": {
+      "autoren": [
+        "Emrich, F."
+      ],
+      "ohneJahr": true,
+      "titel": "Mathe mit Mieze Mia: Mia rechnet mit Geld",
+      "zusatz": "Arbeitsheft",
+      "verlag": "ZUM-Wiki"
+    }
   }
 ]

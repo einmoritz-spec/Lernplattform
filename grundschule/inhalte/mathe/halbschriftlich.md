@@ -93,6 +93,9 @@ Schau dir die Zahlen genau an: Liegt eine Zahl nah an einem glatten Hunderter, h
 - **Strategie eines fiktiven Kindes prüfen:** Die Kinder überprüfen Zuordnung und Begründung und schlagen ggf. eine besser geeignete Strategie vor; in der Reflexion werden vor allem die Aufgaben aufgegriffen, bei denen die Kinder mit der Wahl nicht einverstanden waren. [[pkbhsplanadd 4]]
 - **Standortbestimmung vor der Reihe:** [[mat pkbsobadd:1]] [[mat pkbsobsub:1]] [[mat pkbsobmul:1]] [[mat pkbsobdiv:1]]
 
+### Mia rechnet Mal mit großen Zahlen (Kl. 3) [[mia3 1–9]]
+- **Einmaleins mit Zehnerzahlen:** Plus- und Malaufgabe zu Zehnerstangen [[mat mia3:1]], Maltabellen und Mal-Busse mit 20 und 40 bis 80 und 90 [[mat mia3:2]] [[mat mia3:3]] („Prüfe am Ende mit den Einmaleins-Tabellen!“), „Erst klein, dann groß“ in der Stellenwerttafel (4 · 5, dann 40 · 5: „Die kleinen Aufgaben helfen dir bei den großen Aufgaben!“) [[mat mia3:4]], Aufgabenreihen fortsetzen [[mat mia3:5]]. Im Baustein „Mal-Bus“ die Zahlen „Mit Zehnerzahlen“ wählen.
+
 ### Weitere Ideen
 - **Aufgabenpäckchen mit Mustern:** 27 · 4, 27 · 40, 27 · 400. [[ohne Beleg]]
 - **Rechenweg-Kärtchen:** Kärtchen mit Teilschritten in die richtige Reihenfolge bringen. [[ohne Beleg]]

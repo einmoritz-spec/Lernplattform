@@ -5,7 +5,7 @@ klassen: 2
 kurz: Malaufgaben verstehen, Kernaufgaben nutzen und das kleine Einmaleins sichern.
 lehrplan: lsa-m12-rechnen, lsa-m34-rechnen, he-m-zahl, th26-m-3, th10-m-3, th10-m-4, kmk-m-zo2
 bild: mathe/einmaleins.svg
-buch: pkarsv 24–29, 44–47, 53–55 | pkabk 3–4, 11 | pka1x1 1–2 | pkamdt 1–3 | pkamkh 1–2 | pkagmh 1–2 | pkaw100mv 1 | pkaw100mm 1
+buch: pkarsv 24–29, 44–47, 53–55 | pkabk 3–4, 11 | pka1x1 1–2 | pkamdt 1–3 | pkamkh 1–2 | pkagmh 1–2 | pkaw100mv 1 | pkaw100mm 1 | mia4 1–14 | mia1 1–13
 werkzeug: einmaleins, rechnen:mal, hundertertafel
 schlagworte: malnehmen, multiplizieren, Punktefeld, Kernaufgaben, Königsaufgaben, Quadratzahlaufgaben, Gruppensprache, Einmaleinsreihen, Tauschaufgabe, Nachbaraufgabe, Faktor, Produkt
 ---
@@ -116,6 +116,10 @@ Eine schwierige Aufgabe? Nimm eine **leichte Aufgabe** zu Hilfe: 6 · 7 ist 5 ·
 - Kernaufgaben einer Reihe linear oder in einem Punktefeld darstellen und vergleichen; Quadratzahlen durch quadratische Punktefelder darstellen; Aufgabe und Tauschaufgabe (3 Fünfer und 5 Dreier) untersuchen. [[pkarsv 45]]
 - Aufgabenkärtchen sortieren (leichte und schwierige Aufgaben); Beziehungen zwischen Nachbaraufgaben auf der Einmaleinstafel aufdecken; zu einer Aufgabe wie 5 · 6 andere finden, bei denen sie hilft (6 · 4, 4 · 6, 30 : 5, 30 : 6); Zweierpäckchen wie 10 · 8 und 9 · 8; Mal-Plus-Häuser und Mal-Mühlen. [[pkarsv 47]]
 - **Standortbestimmung „Geschickte Multiplikation“:** einfache Aufgabe markieren und lösen und mit ihrer Hilfe die schwierigere Aufgabe lösen. [[mat pkagms:1]]
+
+### Mal-Bus (Mathe mit Mieze Mia) [[mia4 1–14]] [[mia1 1–13]]
+- **Mal-Bus:** Auf dem Bus ist eine Tabelle aufgemalt. „Am äußeren Rand stehen Zahlen. Diese Zahlen musst du multiplizieren (malnehmen). Die Ergebnisse schreibst du in die mittleren Felder.“ Die Hefte steigern sich: Es startet einfach (innen ausrechnen) [[mat mia4:2]] – Nun anders herum! (Randzahlen finden) [[mat mia4:3]] – Kreuz und quer (Zahlen innen und außen fehlen, probieren) [[mat mia4:4]] [[mat mia4:5]] – Zahlen verloren (alle acht Zahlen einsetzen) [[mat mia4:6]] – Noch mehr Zahlen verloren (eine Zahl fehlt ganz) [[mat mia4:7]]. Alle Stufen gibt es auch im Arbeitsblatt-Baustein „Mal-Bus“, jede Aufgabe mit genau einer Lösung.
+- **Mia rechnet Mal mit 2 und 4:** Reihen, Plus- und Malaufgabe zum Bild, Punktebilder, Tausch- und Nachbaraufgaben, Geteilt rechnen, Umkehraufgaben und verwandte Aufgaben im Haus. [[mat mia1:1]] [[mat mia1:2]] [[mat mia1:3]] [[mat mia1:4]] [[mat mia1:5]]
 
 ### Weitere Ideen
 - **Einmaleins-Plakat:** Jede Reihe in der Hundertertafel färben – welche Muster entstehen? [[ohne Beleg]]
